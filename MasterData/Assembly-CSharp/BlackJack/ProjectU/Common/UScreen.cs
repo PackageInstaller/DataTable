@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common;
 
 public class UScreen
 {
-	private static int _0024LwA = -1;
+	private static int _0024CyA = -1;
 
-	private static int _0024mwA = -1;
+	private static int _0024dyA = -1;
 
 	public static int Width
 	{
 		get
 		{
-			if (_0024LwA <= 0)
+			if (_0024CyA <= 0)
 			{
 				return Screen.width;
 			}
-			return _0024LwA;
+			return _0024CyA;
 		}
 	}
 
@@ -24,17 +24,17 @@ public class UScreen
 	{
 		get
 		{
-			if (_0024mwA <= 0)
+			if (_0024dyA <= 0)
 			{
 				return Screen.height;
 			}
-			return _0024mwA;
+			return _0024dyA;
 		}
 	}
 
-	public static void _0024Bpb(int _1, int _1)
+	public static void _0024fpb(int _1, int _1)
 	{
-		_0024LwA = _1;
-		_0024mwA = _1;
+		_0024CyA = _1;
+		_0024dyA = _1;
 	}
 }

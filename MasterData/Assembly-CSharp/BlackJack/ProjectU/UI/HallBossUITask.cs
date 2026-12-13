@@ -45,7 +45,7 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 
 	public static bool IsHallBossOpen(bool _1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SouShenGuildHallBoss, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenGuildHallBoss, out var _))
 		{
 			if (_1)
 			{
@@ -53,7 +53,7 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 			}
 			return false;
 		}
-		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024QWd())
+		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024ABD())
 		{
 			if (item.Unlocked)
 			{
@@ -138,7 +138,7 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 			return;
 		}
 		m_bossChallengeInfoList.Clear();
-		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024QWd())
+		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024ABD())
 		{
 			if (item.CanDisplay)
 			{

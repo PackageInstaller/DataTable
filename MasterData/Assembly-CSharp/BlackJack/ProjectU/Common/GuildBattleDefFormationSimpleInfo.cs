@@ -6,29 +6,29 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleDefFormationSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024uiA;
+	private int _0024xiA;
 
 	public UserSummary DeployerSummary = new UserSummary();
 
 	[CompilerGenerated]
-	private int _0024UiA;
+	private int _0024XiA;
 
 	public List<int> CharacterIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024viA;
+	private int _0024yiA;
 
 	public int Index
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uiA;
+			return _0024xiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uiA = value;
+			_0024xiA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class GuildBattleDefFormationSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UiA;
+			return _0024XiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UiA = value;
+			_0024XiA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class GuildBattleDefFormationSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024viA;
+			return _0024yiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024viA = value;
+			_0024yiA = value;
 		}
 	}
 
@@ -67,7 +67,7 @@ public class GuildBattleDefFormationSimpleInfo
 	public GuildBattleDefFormationSimpleInfo(GuildBattleDefFormationSimpleInfo _1)
 	{
 		Index = _1.Index;
-		DeployerSummary = _1.DeployerSummary._0024pib();
+		DeployerSummary = _1.DeployerSummary._0024Rib();
 		BattlePower = _1.BattlePower;
 		CharacterIds.AddRange(_1.CharacterIds);
 		DefendTimes = _1.DefendTimes;

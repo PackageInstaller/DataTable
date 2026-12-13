@@ -48,12 +48,12 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_pool.Init(OnActorItemInit);
 		m_sortButton.onClick.AddListener(OnSortBtnClicked);
-		Singleton<EventManager>.Instance._0024NNb<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
+		Singleton<EventManager>.Instance._0024rNb<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
 	}
 
 	public void UnRegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024qNb<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
+		Singleton<EventManager>.Instance._0024TNb<int, bool>(EventID.JiangHuPracticeActorItemSlotClicked, OnActorItemClickInternal);
 	}
 
 	public void RefreshList(JianghuPracticeEditEventHeroGroupCtrl _1, JianghuPracticeDataModel _1, ConfigDataCliqueChallengeEventInfo _1, IEnumerable<int> _1)
@@ -86,11 +86,11 @@ public class JianghuPracticeEventHeroListUICtrl : UIControllerBase
 		switch (m_sortType)
 		{
 		case ESortType.Quality:
-			m_sortText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_StarLv);
+			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_StarLv);
 			m_allActors.Sort(HeroSortCriteria.OnSortByStarLevel);
 			break;
 		case ESortType.Condition:
-			m_sortText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Delegate_ConditionFit);
+			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_ConditionFit);
 			m_allActors.Sort(HeroSortCriteria.OnSortByCondition);
 			break;
 		}

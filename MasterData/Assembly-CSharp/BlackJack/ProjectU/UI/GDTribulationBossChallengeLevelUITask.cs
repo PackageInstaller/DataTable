@@ -214,7 +214,7 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 			};
 			gDBattleRecordResetNetTask.Send(action2);
 		};
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTBattleRecordResetTip), action, null);
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTBattleRecordResetTip), action, null);
 	}
 
 	private void OnNormalBattleButtonClick(int _1)

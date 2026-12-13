@@ -4,7 +4,7 @@ public class DiceDataSectionBase : DataSection
 {
 	public PlayerDiceInfo m_diceInfo = new PlayerDiceInfo();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Dice;
 	}
@@ -12,6 +12,6 @@ public class DiceDataSectionBase : DataSection
 	public override void ClearInitedData()
 	{
 		base.ClearInitedData();
-		m_diceInfo._0024sGb(0);
+		m_diceInfo._0024UGb(0);
 	}
 }

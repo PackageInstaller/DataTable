@@ -4,53 +4,53 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BackFlowDataContainerBase : IBackFlowDataContainerBase
 {
-	private BackFlowDataSectionBase _0024iOb;
+	private BackFlowDataSectionBase _0024ERb;
 
-	public virtual void _0024Xzd(BackFlowDataSectionBase _1)
+	public virtual void _0024veD(BackFlowDataSectionBase _1)
 	{
-		_0024iOb = _1;
+		_0024ERb = _1;
 	}
 
-	public int _0024kMe()
+	public int _0024ete()
 	{
-		return _0024iOb.m_headlinesInfo.ActivityId;
+		return _0024ERb.m_headlinesInfo.ActivityId;
 	}
 
-	public void _0024KMe(int _1)
+	public void _0024Ete(int _1)
 	{
-		_0024iOb.m_headlinesInfo.ActivityId = _1;
-		_0024iOb._0024scd();
+		_0024ERb.m_headlinesInfo.ActivityId = _1;
+		_0024ERb._0024uGd();
 	}
 
-	public List<int> _0024lMe()
+	public List<int> _0024fte()
 	{
-		return _0024iOb.m_headlinesInfo.ItemIds;
+		return _0024ERb.m_headlinesInfo.ItemIds;
 	}
 
-	public void _0024LMe(List<int> _1)
+	public void _0024Fte(List<int> _1)
 	{
-		_0024iOb.m_headlinesInfo.ItemIds.Clear();
+		_0024ERb.m_headlinesInfo.ItemIds.Clear();
 		if (_1 != null && _1.Count > 0)
 		{
-			_0024iOb.m_headlinesInfo.ItemIds.AddRange(_1);
+			_0024ERb.m_headlinesInfo.ItemIds.AddRange(_1);
 		}
-		_0024iOb._0024scd();
+		_0024ERb._0024uGd();
 	}
 
-	public List<int> _0024mMe()
+	public List<int> _0024gte()
 	{
-		return _0024iOb.m_headlinesInfo.ReceivedRewardItemIds;
+		return _0024ERb.m_headlinesInfo.ReceivedRewardItemIds;
 	}
 
-	public void _0024MMe(int _1)
+	public void _0024Gte(int _1)
 	{
-		_0024iOb.m_headlinesInfo.ReceivedRewardItemIds.Add(_1);
-		_0024iOb._0024scd();
+		_0024ERb.m_headlinesInfo.ReceivedRewardItemIds.Add(_1);
+		_0024ERb._0024uGd();
 	}
 
-	public void _0024nMe()
+	public void _0024hte()
 	{
-		_0024iOb.m_headlinesInfo.ReceivedRewardItemIds.Clear();
-		_0024iOb._0024scd();
+		_0024ERb.m_headlinesInfo.ReceivedRewardItemIds.Clear();
+		_0024ERb._0024uGd();
 	}
 }

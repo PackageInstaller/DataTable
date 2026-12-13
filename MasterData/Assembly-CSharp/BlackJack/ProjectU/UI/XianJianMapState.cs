@@ -72,10 +72,10 @@ public class XianJianMapState : MapBaseState
 	private IEnumerator LoadPreUI()
 	{
 		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024atb(loadingUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
 		yield return new WaitSeconds(1.1f);
 		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024atb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator LoadXianJianScene()
@@ -84,7 +84,7 @@ public class XianJianMapState : MapBaseState
 		if (XianJianMapTask.Instance() == null)
 		{
 			sceMapTask = XianJianMapTask.StartTask();
-			yield return WaitSceneTask._0024Dtb(sceMapTask, WaitUITaskNtfType.LoadComplete);
+			yield return WaitSceneTask._0024itb(sceMapTask, WaitUITaskNtfType.LoadComplete);
 		}
 		else
 		{
@@ -92,7 +92,7 @@ public class XianJianMapState : MapBaseState
 		}
 		yield return 1;
 		XianJianMapUITask xianJianMapUITask = sceMapTask.StartXianJianMapUITask();
-		yield return WaitUITask._0024atb(xianJianMapUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(xianJianMapUITask, WaitUITaskNtfType.LoadComplete);
 		sceMapTask.EnterWorldMapNextStep();
 		yield return 1;
 		if (m_stopLoading)

@@ -29,12 +29,12 @@ public class CArrayItemVariable<T> : IInstantiatedVariable
 					return cVariable._0024cB(_1).get_Item(_1);
 				}
 			}
-			return (T)instantiatedVariable._0024Auc(_1, _1);
+			return (T)instantiatedVariable._0024Wyc(_1, _1);
 		}
 		return default;
 	}
 
-	public void _0024buc(Agent _1, string _1)
+	public void _0024xyc(Agent _1, string _1)
 	{
 	}
 
@@ -47,38 +47,38 @@ public class CArrayItemVariable<T> : IInstantiatedVariable
 		}
 	}
 
-	public object _0024auc(Agent _1)
+	public object _0024wyc(Agent _1)
 	{
 		return null;
 	}
 
-	public object _0024Auc(Agent _1, int _1)
+	public object _0024Wyc(Agent _1, int _1)
 	{
 		return _0024dB(_1, _1);
 	}
 
-	public void _0024Buc(Agent _1, object _1)
+	public void _0024Xyc(Agent _1, object _1)
 	{
 	}
 
-	public void _0024cuc(Agent _1, object _1, int _1)
+	public void _0024yyc(Agent _1, object _1, int _1)
 	{
 		_0024DB(_1, (T)_1, _1);
 	}
 
-	public void _0024Cuc(Agent _1)
+	public void _0024Yyc(Agent _1)
 	{
 	}
 
-	public void _0024Duc(Agent _1)
+	public void _0024Zyc(Agent _1)
 	{
 	}
 
-	public void _0024euc(ISerializableNode _1)
+	public void _0024aYc(ISerializableNode _1)
 	{
 	}
 
-	public IInstantiatedVariable _0024duc()
+	public IInstantiatedVariable _0024zyc()
 	{
 		return new CArrayItemVariable<T>(_0024Qb, _0024qb);
 	}

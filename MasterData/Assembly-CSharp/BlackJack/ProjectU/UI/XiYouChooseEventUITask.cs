@@ -94,7 +94,7 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 
 	private void FillOwnedCanCopyCardList(List<int> _1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo != null && xiyouGameInfo.CardGroupInfo != null)
 		{
 			_1.AddRange(xiyouGameInfo.CardGroupInfo.MonsterCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
@@ -223,7 +223,7 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 		if (isConfirmSuccess)
 		{
 			OnClickClose(null);
-			Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+			Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 		}
 		else
 		{

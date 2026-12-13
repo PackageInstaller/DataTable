@@ -122,16 +122,16 @@ public class UnRealSeaCatalogueUICtrl_V5 : UIControllerBase
 		{
 			list.Add(ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(i));
 		}
-		m_txtName.text = ConfigDataUtils._0024kGb(mRootCtrl.m_belongtask.m_Cfg.NameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(mRootCtrl.m_belongtask.m_Cfg.NameStrKey);
 		float num = 0f;
 		float num2 = 0f;
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(mRootCtrl.m_belongtask.m_Cfg.ActivityID);
-		bool flag = iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime());
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(mRootCtrl.m_belongtask.m_Cfg.ActivityID);
+		bool flag = iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime());
 		int _2 = 0;
 		int num3 = -1;
 		foreach (ConfigDataUnrealSeaInfo item in list)
 		{
-			if (PlayerContext.GamePlayer._0024yTD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item.ID, out _2))
+			if (PlayerContext.GamePlayer._0024PzD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item.ID, out _2))
 			{
 				num3 = item.ID;
 				continue;
@@ -150,13 +150,13 @@ public class UnRealSeaCatalogueUICtrl_V5 : UIControllerBase
 			objectFromPool.transform.SetParent(m_Content.transform);
 			unRealSeaItemUICtrl.onSelect = OnSelectItem;
 			bool flag2 = item2.ID != _1;
-			bool flag3 = PlayerContext.GamePlayer._0024yTD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item2.ID, out _2);
+			bool flag3 = PlayerContext.GamePlayer._0024PzD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item2.ID, out _2);
 			bool flag4 = false;
 			bool flag5 = false;
 			bool flag6 = false;
 			if (item2.DialogSectionId > 0)
 			{
-				flag6 = (flag4 = (flag5 = PlayerContext.GamePlayer._0024xTD(item2.ID)));
+				flag6 = (flag4 = (flag5 = PlayerContext.GamePlayer._0024OzD(item2.ID)));
 			}
 			else
 			{
@@ -164,7 +164,7 @@ public class UnRealSeaCatalogueUICtrl_V5 : UIControllerBase
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
 					ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-					if (!PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaBattleSectionInfo.StartLevel))
+					if (!PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaBattleSectionInfo.StartLevel))
 					{
 						flag4 = (flag5 = false);
 					}
@@ -175,7 +175,7 @@ public class UnRealSeaCatalogueUICtrl_V5 : UIControllerBase
 						flag5 = true;
 						for (configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next); configDataUnrealSeaLevelInfo != null; configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next))
 						{
-							if (!PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID) && configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario)
+							if (!PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID) && configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario)
 							{
 								flag4 = (flag5 = false);
 							}
@@ -229,7 +229,7 @@ public class UnRealSeaCatalogueUICtrl_V5 : UIControllerBase
 	{
 		int _2 = 0;
 		int activityID = mRootCtrl.m_belongtask.m_Cfg.ActivityID;
-		if (!PlayerContext.GamePlayer._0024yTD(activityID, _1.ID, out _2))
+		if (!PlayerContext.GamePlayer._0024PzD(activityID, _1.ID, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -312,7 +312,7 @@ public class UnRealSeaCatalogueUICtrl_V5 : UIControllerBase
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;

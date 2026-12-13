@@ -74,9 +74,9 @@ public class CaveRaidResultUIController : UIControllerBase
 	public void UpdateView(bool _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = projectUPlayerContext.GamePlayer._0024BTd();
+		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = projectUPlayerContext.GamePlayer._0024Lyd();
 		m_killText.text = mountainSeasonStatisticsInfo.KillEnemyCount.ToString();
-		m_wishText.text = projectUPlayerContext.GamePlayer._0024bTd().Count.ToString();
+		m_wishText.text = projectUPlayerContext.GamePlayer._0024lyd().Count.ToString();
 		m_treasureText.text = mountainSeasonStatisticsInfo.ArtifactKinds.ToString();
 		m_buyText.text = mountainSeasonStatisticsInfo.ShopBuyTimes.ToString();
 		m_stoneText.text = GetGotStonCount(mountainSeasonStatisticsInfo).ToString();

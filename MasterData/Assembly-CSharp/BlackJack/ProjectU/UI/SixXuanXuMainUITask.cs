@@ -152,8 +152,8 @@ public class SixXuanXuMainUITask : UITask
 		{
 			if (flag && !(m_mainCtrl == null) && GameStaticVar.gamePlayer != null)
 			{
-				string text = RankingListHelper._0024vkb(m_rankType, m_entryId);
-				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+				string text = RankingListHelper._0024Ykb(m_rankType, m_entryId);
+				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 				m_mainCtrl.UpdateRankSummary(rankingListInfo?.PlayerList);
 			}
 		}, false, true);

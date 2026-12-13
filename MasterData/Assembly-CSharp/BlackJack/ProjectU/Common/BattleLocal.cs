@@ -13,7 +13,7 @@ public class BattleLocal
 
 	public BattlePVE4ArenaLocalParams m_arenaLocalParams;
 
-	public static BattleLocal _0024ceb(BattleType _1, BattleRecord _1)
+	public static BattleLocal _0024Deb(BattleType _1, BattleRecord _1)
 	{
 		return new BattleLocal
 		{

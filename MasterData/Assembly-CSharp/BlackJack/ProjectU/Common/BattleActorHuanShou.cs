@@ -15,42 +15,42 @@ public class BattleActorHuanShou : BattleActorChar
 	{
 	}
 
-	protected override void _0024iaC()
+	protected override void _0024DEC()
 	{
-		base._0024iaC();
+		base._0024DEC();
 		m_compHuanShouCrystal = _0024mj();
 		m_compList.Add(m_compHuanShouCrystal);
 	}
 
-	public override void _0024LaC()
+	public override void _0024hEC()
 	{
-		base._0024LaC();
-		_0024MaC();
+		base._0024hEC();
+		_0024iEC();
 	}
 
-	protected override IBattleActorCompBasicCtx _0024SaC()
+	protected override IBattleActorCompBasicCtx _0024oEC()
 	{
 		return new BattleActorCompBasicCtx(this, m_sourceType, BattleActorType.HuanShou, m_actorId);
 	}
 
-	protected override IBattleActorCompSkill _0024WaC()
+	protected override IBattleActorCompSkill _0024sEC()
 	{
 		return new BattleActorCompSkill4HuanShou(this);
 	}
 
-	public override void _0024ieC()
+	public override void _0024DIC()
 	{
-		base._0024ieC();
-		m_compHuanShouCrystal._0024mV();
+		base._0024DIC();
+		m_compHuanShouCrystal._0024LV();
 	}
 
-	protected override IBattleActorCompAction _0024meC()
+	protected override IBattleActorCompAction _0024HIC()
 	{
 		m_compHuanShouAction = new BattleActorCompAction4HuanShou(this);
 		return m_compHuanShouAction;
 	}
 
-	public override bool _0024hFC(FightCmdType _1, out int _1)
+	public override bool _0024DkC(FightCmdType _1, out int _1)
 	{
 		switch (_1)
 		{
@@ -69,22 +69,22 @@ public class BattleActorHuanShou : BattleActorChar
 
 	public int _0024kj()
 	{
-		return m_compHuanShouAction._0024jz();
+		return m_compHuanShouAction._0024Hz();
 	}
 
 	public int _0024Kj()
 	{
-		return m_compHuanShouAction._0024Jz();
+		return m_compHuanShouAction._0024iz();
 	}
 
 	public void _0024lj(int _1)
 	{
-		m_compHuanShouAction._0024iz(_1);
+		m_compHuanShouAction._0024Gz(_1);
 	}
 
 	public void _0024Lj(int _1)
 	{
-		m_compHuanShouAction._0024Iz(_1);
+		m_compHuanShouAction._0024hz(_1);
 	}
 
 	protected BattleActorCompHuanShouCrystal _0024mj()
@@ -95,7 +95,7 @@ public class BattleActorHuanShou : BattleActorChar
 	public void _0024Mj(int _1)
 	{
 		m_huanShouId = _1;
-		m_compHuanShouAction._0024kz(_1);
+		m_compHuanShouAction._0024Iz(_1);
 	}
 
 	public int _0024nj()

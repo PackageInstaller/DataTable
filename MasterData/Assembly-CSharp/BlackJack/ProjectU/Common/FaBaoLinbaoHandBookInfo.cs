@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoLinbaoHandBookInfo
 {
 	[CompilerGenerated]
-	private int _0024UEA;
+	private int _0024XEA;
 
 	[CompilerGenerated]
-	private int _0024vEA;
+	private int _0024yEA;
 
 	[CompilerGenerated]
-	private int _0024VEA;
+	private int _0024YEA;
 
 	[CompilerGenerated]
-	private ConfigDataFaBaoLinbaoHBInfo _0024wEA;
+	private ConfigDataFaBaoLinbaoHBInfo _0024zEA;
 
 	public int LinbaoHandBookId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UEA;
+			return _0024XEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UEA = value;
+			_0024XEA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class FaBaoLinbaoHandBookInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vEA;
+			return _0024yEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vEA = value;
+			_0024yEA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class FaBaoLinbaoHandBookInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VEA;
+			return _0024YEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VEA = value;
+			_0024YEA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class FaBaoLinbaoHandBookInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wEA;
+			return _0024zEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wEA = value;
+			_0024zEA = value;
 		}
 	}
 

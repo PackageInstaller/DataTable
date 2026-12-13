@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompChoose : BattleCompBase, IBattleCompChoose, IBattleCompBase
 {
-	private IBattleCompEventPipe _0024KV;
+	private IBattleCompEventPipe _0024NV;
 
 	protected Func<int, int, bool> m_chooseAction;
 
@@ -13,17 +13,17 @@ public class BattleCompChoose : BattleCompBase, IBattleCompChoose, IBattleCompBa
 	{
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		_0024KV = m_owner._0024ryC();
+		_0024NV = m_owner._0024tCd();
 		return true;
 	}
 
-	public virtual bool _0024dbd(int _1, int _1, int _1)
+	public virtual bool _0024fFd(int _1, int _1, int _1)
 	{
 		if (!m_chooseAction(_1, _1))
 		{
@@ -32,23 +32,23 @@ public class BattleCompChoose : BattleCompBase, IBattleCompChoose, IBattleCompBa
 		if (_1 == 0)
 		{
 			BattleEventChooseDialogConfirm battleEventChooseDialogConfirm = new BattleEventChooseDialogConfirm(_1);
-			_0024EyA(battleEventChooseDialogConfirm);
+			_0024gyA(battleEventChooseDialogConfirm);
 		}
 		m_chooseAction = null;
 		return true;
 	}
 
-	public void _0024Dbd()
+	public void _0024FFd()
 	{
 		m_chooseAction = null;
 	}
 
-	public bool _0024ebd()
+	public bool _0024gFd()
 	{
 		return m_chooseAction != null;
 	}
 
-	public bool _0024Ebd(Func<int, int, bool> _1)
+	public bool _0024GFd(Func<int, int, bool> _1)
 	{
 		if (m_chooseAction == null)
 		{

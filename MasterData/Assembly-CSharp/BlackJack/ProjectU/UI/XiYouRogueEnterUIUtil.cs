@@ -21,7 +21,7 @@ public static class XiYouRogueEnterUIUtil
 			{
 				return 0;
 			}
-			int num = gamePlayer._0024uUD(GameId)?.HighestPassedLevel ?? 0;
+			int num = gamePlayer._0024Lae(GameId)?.HighestPassedLevel ?? 0;
 			Dictionary<int, ConfigDataXiyouDifficultyEffectInfo> allConfigDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetAllConfigDataXiyouDifficultyEffectInfo();
 			int num2 = 0;
 			foreach (KeyValuePair<int, ConfigDataXiyouDifficultyEffectInfo> item in allConfigDataXiyouDifficultyEffectInfo)
@@ -83,13 +83,13 @@ public static class XiYouRogueEnterUIUtil
 		{
 			return 0;
 		}
-		if (!GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_Xiyou, 2001, out var _2) || _2.Count < 1)
+		if (!GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Xiyou, 2001, out var _2) || _2.Count < 1)
 		{
 			return 0;
 		}
 		if (_2.get_Item(0) != GameId)
 		{
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_Xiyou, 2001);
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Xiyou, 2001);
 			return 0;
 		}
 		if (_2.Count <= _1)
@@ -105,10 +105,10 @@ public static class XiYouRogueEnterUIUtil
 		{
 			return;
 		}
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_Xiyou, 2001, out var _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Xiyou, 2001, out var _2);
 		if (((_2 != null && _2.Count > 0) ? _2.get_Item(0) : (-1)) != GameId)
 		{
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_Xiyou, 2001);
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Xiyou, 2001);
 			_2?.Clear();
 		}
 		if (_2 == null)
@@ -130,8 +130,8 @@ public static class XiYouRogueEnterUIUtil
 		_2.set_Item(_1, _1);
 		if (flag)
 		{
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_Xiyou, 2001);
-			GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_Xiyou, 2001, _2);
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Xiyou, 2001);
+			GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Xiyou, 2001, _2);
 		}
 	}
 }

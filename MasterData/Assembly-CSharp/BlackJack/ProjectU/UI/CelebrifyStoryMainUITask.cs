@@ -61,7 +61,7 @@ public class CelebrifyStoryMainUITask(string _1) : UITask(typeof(CelebrifyStoryM
 	private void InitDataFromUIIntent(UIIntent _1)
 	{
 		_ = _1 is UIIntentCustom;
-		m_entryInfo = GameStaticVar.gamePlayer._0024MGD();
+		m_entryInfo = GameStaticVar.gamePlayer._0024lLD();
 	}
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
@@ -182,8 +182,8 @@ public class CelebrifyStoryMainUITask(string _1) : UITask(typeof(CelebrifyStoryM
 
 	private void OnGameStartBtnClick()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024MGD();
-		if (m_entryInfo == null || m_entryInfo._0024dFb())
+		m_entryInfo = GameStaticVar.gamePlayer._0024lLD();
+		if (m_entryInfo == null || m_entryInfo._0024EFb())
 		{
 			CelebrifyStoryStartUITask.StartUITask(m_currIntent);
 		}

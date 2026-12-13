@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ProcessFactory
 {
-	private static readonly ActionProcessBlockBar _0024vw = new ActionProcessBlockBar(-1);
+	private static readonly ActionProcessBlockBar _0024yw = new ActionProcessBlockBar(-1);
 
-	private static int _0024Vw;
+	private static int _0024Yw;
 
-	public static ActionProcess _0024OZA(ProcessType _1)
+	public static ActionProcess _0024qZA(ProcessType _1)
 	{
-		int num = _0024PZA();
+		int num = _0024rZA();
 		ActionProcess result = null;
 		switch (_1)
 		{
@@ -66,7 +66,7 @@ public static class ProcessFactory
 			result = new ActionProcessDetachBuf(num);
 			break;
 		case ProcessType.ProcessType_BlockBar:
-			result = _0024vw;
+			result = _0024yw;
 			break;
 		case ProcessType.ProcessType_TurnDir:
 			result = new ActionProcessTurnDir(num);
@@ -491,13 +491,13 @@ public static class ProcessFactory
 		return result;
 	}
 
-	public static T _0024pZA<T>(ProcessType _1) where T : ActionProcess
+	public static T _0024QZA<T>(ProcessType _1) where T : ActionProcess
 	{
-		return _0024OZA(_1) as T;
+		return _0024qZA(_1) as T;
 	}
 
-	private static int _0024PZA()
+	private static int _0024rZA()
 	{
-		return Interlocked.Increment(ref _0024Vw);
+		return Interlocked.Increment(ref _0024Yw);
 	}
 }

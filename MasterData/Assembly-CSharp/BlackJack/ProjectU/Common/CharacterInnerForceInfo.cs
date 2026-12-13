@@ -16,23 +16,23 @@ public class CharacterInnerForceInfo
 	public int Point;
 
 	[CompilerGenerated]
-	private InnerForceRefinedInfo _0024KjA;
+	private InnerForceRefinedInfo _0024NjA;
 
 	public InnerForceRefinedInfo RefinedInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KjA;
+			return _0024NjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KjA = value;
+			_0024NjA = value;
 		}
 	}
 
-	public static CharacterInnerForceInfo _0024zIb(int _1)
+	public static CharacterInnerForceInfo _0024Bjb(int _1)
 	{
 		CharacterInnerForceInfo characterInnerForceInfo = new CharacterInnerForceInfo();
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
@@ -68,7 +68,7 @@ public class CharacterInnerForceInfo
 		return characterInnerForceInfo;
 	}
 
-	public static CharacterInnerForceInfo _0024ZIb(CharInstanceInnerForceInfo _1)
+	public static CharacterInnerForceInfo _0024cjb(CharInstanceInnerForceInfo _1)
 	{
 		CharacterInnerForceInfo characterInnerForceInfo = new CharacterInnerForceInfo();
 		foreach (KeyValuePair<PropertiesId, int> totalProperty in _1.TotalProperties)
@@ -81,12 +81,12 @@ public class CharacterInnerForceInfo
 		return characterInnerForceInfo;
 	}
 
-	public void _0024ajb()
+	public void _0024Cjb()
 	{
 		Point = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_InnerForcePointMax);
 	}
 
-	public CharacterInnerForceInfo _0024Ajb()
+	public CharacterInnerForceInfo _0024djb()
 	{
 		CharacterInnerForceInfo characterInnerForceInfo = new CharacterInnerForceInfo();
 		foreach (KeyValuePair<PropertiesId, int> totalProperty in TotalProperties)
@@ -98,7 +98,7 @@ public class CharacterInnerForceInfo
 		characterInnerForceInfo.Point = Point;
 		if (RefinedInfo != null)
 		{
-			characterInnerForceInfo.RefinedInfo = RefinedInfo._0024bjb();
+			characterInnerForceInfo.RefinedInfo = RefinedInfo._0024Djb();
 		}
 		return characterInnerForceInfo;
 	}

@@ -91,11 +91,11 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		bool flag = false;
 		m_txtEnergyCount.text = "";
-		m_txtName.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			string arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel);
+			string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel);
 			m_txtLevel.text = $"[{arg}]";
 		}
 		else
@@ -108,7 +108,7 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 		m_goGot.SetActiveSafely(_1: false);
 		if (_1)
 		{
-			flag = projectUPlayerContext.GamePlayer._0024WTD(m_Cfg.ID);
+			flag = projectUPlayerContext.GamePlayer._0024ozD(m_Cfg.ID);
 			m_iEnergyCost = (flag ? m_Cfg.EnergySuccess : m_Cfg.FirstEnergySuccess);
 			m_txtEnergyCount.text = m_iEnergyCost.ToString();
 			CommonLogicUtil.ConvertDropIdToBagItemBase(flag ? m_Cfg.DropId : m_Cfg.FirstRewardDropId, out var _2);
@@ -136,7 +136,7 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 					m_goGot.transform.GetChild(i).SetActiveSafely(_1: false);
 				}
 			}
-			IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024ZTD(m_Cfg.ID);
+			IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024rzD(m_Cfg.ID);
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_Cfg.BattleSceneId);
 			if (configDataBattleSceneInfo2 != null)
 			{
@@ -204,7 +204,7 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(m_iEnergyCost))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(m_iEnergyCost))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();

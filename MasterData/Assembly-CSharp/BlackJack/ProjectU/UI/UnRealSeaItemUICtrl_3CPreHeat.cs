@@ -59,11 +59,11 @@ public sealed class UnRealSeaItemUICtrl_3CPreHeat : UIControllerBase
 			m_uiShowState.SetToUIStateExtra("None", true);
 			if (_1 > 0)
 			{
-				m_txtLockTime.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day)));
+				m_txtLockTime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day)));
 			}
 			else if (_1 > 0)
 			{
-				m_txtLockTime.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour)));
+				m_txtLockTime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour)));
 			}
 			else
 			{

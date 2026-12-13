@@ -129,7 +129,7 @@ public sealed class PlayerSimpleInfoUIController : UIControllerBase
 		m_frameState.SetToUIStateExtra(online ? "Online" : "Offline");
 		if (online)
 		{
-			m_frameText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendOnline);
+			m_frameText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendOnline);
 		}
 		else
 		{
@@ -153,7 +153,7 @@ public sealed class PlayerSimpleInfoUIController : UIControllerBase
 		m_discuss.SetActiveSafely(_1 && (_1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Chat || _1 == PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend));
 		m_peakArenaPVPButton.SetActiveSafely(IsShowPeakArenaPVPButton(_1, _1, _1));
 		m_peakArenaPlusPVPButton.SetActiveSafely(IsShowPeakArenaPlusPVPButton(_1, _1, _1));
-		GuildTitle guildTitle = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024PeD()) : GuildTitle.Oridinary);
+		GuildTitle guildTitle = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024ojD()) : GuildTitle.Oridinary);
 		m_recruitBtn.SetActiveSafely(guildTitle == GuildTitle.Chairman || guildTitle == GuildTitle.ViceChairman);
 		bool flag = !string.IsNullOrEmpty(_1.GuildName);
 		m_unionNameFrame.SetToUIStateExtra(flag ? "normal" : "gray");

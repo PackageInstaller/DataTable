@@ -20,16 +20,16 @@ public class BotGameFormationNameItemUIController : UIControllerBase
 
 	public void UpdateItem(int _1)
 	{
-		StaticActor staticActor = ((_1 != 0) ? (GameStaticVar.gamePlayer._0024QMD(BotGameUtility.GetCurEquipSeparatorType(), _1) as StaticActor) : null);
+		StaticActor staticActor = ((_1 != 0) ? (GameStaticVar.gamePlayer._0024GsD(BotGameUtility.GetCurEquipSeparatorType(), _1) as StaticActor) : null);
 		if (staticActor == null)
 		{
 			gameObject.SetActiveSafely(_1: false);
 			return;
 		}
 		gameObject.SetActiveSafely(_1: true);
-		m_nameText1.SetTextSafely(staticActor._0024mGd().Name.Substring(0, 1));
-		m_nameText2.SetTextSafely(staticActor._0024mGd().Name.Substring(1, staticActor._0024mGd().Name.Length - 1));
-		m_powerText.SetTextSafely(staticActor._0024GfC());
+		m_nameText1.SetTextSafely(staticActor._0024Old().Name.Substring(0, 1));
+		m_nameText2.SetTextSafely(staticActor._0024Old().Name.Substring(1, staticActor._0024Old().Name.Length - 1));
+		m_powerText.SetTextSafely(staticActor._0024dJC());
 	}
 
 	public void UpdateItem(CharSimplestInfo _1)

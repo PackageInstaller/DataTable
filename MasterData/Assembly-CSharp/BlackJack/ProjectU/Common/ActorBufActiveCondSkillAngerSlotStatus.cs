@@ -18,10 +18,10 @@ public class ActorBufActiveCondSkillAngerSlotStatus : ActorBufActiveCondBase
 		_0024hh = _1.CondParam3;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		IBattleActorCompOwner battleActorCompOwner = _1._0024al();
-		if (_0024Gh == 1 && battleActorCompOwner._0024XNC()._0024CdC(_0024gh) >= _0024hh)
+		if (_0024Gh == 1 && battleActorCompOwner._0024UsC()._0024yhC(_0024gh) >= _0024hh)
 		{
 			return true;
 		}

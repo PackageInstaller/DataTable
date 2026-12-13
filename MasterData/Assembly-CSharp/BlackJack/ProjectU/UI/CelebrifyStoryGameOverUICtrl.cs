@@ -73,7 +73,7 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 	[AutoBind("./Root/PropertyGroup3/Property6/ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_endPropVaule6;
 
-	private CelebrityStoryEntryInfo m_entryInfo => GameStaticVar.gamePlayer._0024MGD();
+	private CelebrityStoryEntryInfo m_entryInfo => GameStaticVar.gamePlayer._0024lLD();
 
 	public CelebrityStoryGameInfo CurGameInfo => m_entryInfo.CurGameInfo;
 
@@ -123,7 +123,7 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(CurGameInfo._0024hFb());
+		m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(CurGameInfo._0024IFb());
 		if (m_eventDescDict != null)
 		{
 			for (int i = 0; i < CurGameInfo.EventHisInfos.Count; i++)
@@ -135,7 +135,7 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 					if (m_eventDescDict.TryGetValue(eventId, out var value))
 					{
 						CelebrifyStoryEventDescItem celebrifyStoryEventDescItem = m_eventDescIetmPool.Allocate();
-						bool flag = eventId == CurGameInfo._0024hFb().EventId;
+						bool flag = eventId == CurGameInfo._0024IFb().EventId;
 						celebrifyStoryEventDescItem.UpdateItem(configDataCelebrifyStoryEventInfo.Rarity, value, null, flag && !m_isGoodEnd);
 					}
 					else
@@ -151,14 +151,14 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 		}
 		foreach (KeyValuePair<CelebrifyStoryOriginPropType, Text> item in m_endPropDict)
 		{
-			item.Value.SetTextSafely(CurGameInfo._0024EFb(item.Key));
+			item.Value.SetTextSafely(CurGameInfo._0024gFb(item.Key));
 		}
 		int curAge = CurGameInfo.CurAge;
-		if (CurGameInfo._0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin) < curAge)
+		if (CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin) < curAge)
 		{
 			m_endPropDict.get_Item(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin).SetTextSafely(curAge);
 		}
-		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024lGD(m_entryInfo.EntryId);
+		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024JLD(m_entryInfo.EntryId);
 		HashSet<int> hashSet = new HashSet<int>();
 		foreach (ConfigDataCelebrifyStoryOriginInfo item2 in list)
 		{
@@ -218,7 +218,7 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 	private void AddGoodEndDesc()
 	{
 		CelebrifyStoryEventDescItem celebrifyStoryEventDescItem = m_eventDescIetmPool.Allocate();
-		int num = CurGameInfo._0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
+		int num = CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
 		int curAge = CurGameInfo.CurAge;
 		int num2 = ((num >= curAge) ? num : curAge);
 		string text = string.Format(StringTableId.StringTableId_CelebrifyStoryEventAgeDesc.GetString(), num2, StringTableId.StringTableId_CelebrifyStoryEndTip.GetString());

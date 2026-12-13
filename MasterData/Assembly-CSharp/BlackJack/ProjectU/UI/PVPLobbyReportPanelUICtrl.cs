@@ -184,7 +184,7 @@ public class PVPLobbyReportPanelUICtrl : UIControllerBase
 				PVPLobbyBattleReport battleReport = pVPLobbyGetBattleRecordReqNetTask2.BattleReport;
 				if (battleReport.BattleRecord.m_isGiveUp && battleReport.BattleRecord.m_battleState <= 4)
 				{
-					string text = GameStaticVar.gamePlayer._0024PeD();
+					string text = GameStaticVar.gamePlayer._0024ojD();
 					if (battleReport.ReportInfo.AttackerInfo.UserId == text)
 					{
 						if (battleReport.ReportInfo.WinUserId == text)
@@ -209,11 +209,11 @@ public class PVPLobbyReportPanelUICtrl : UIControllerBase
 					}
 					else if (battleReport.ReportInfo.WinUserId == battleReport.ReportInfo.AttackerInfo.UserId)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_3), battleReport.ReportInfo.DefenderInfo.Name));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), battleReport.ReportInfo.DefenderInfo.Name));
 					}
 					else
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_3), battleReport.ReportInfo.AttackerInfo.Name));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), battleReport.ReportInfo.AttackerInfo.Name));
 					}
 				}
 				else
@@ -244,7 +244,7 @@ public class PVPLobbyReportPanelUICtrl : UIControllerBase
 	{
 		if (_1.Data != null)
 		{
-			Clipboard.Text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.Data.InstanceId);
+			Clipboard.Text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.Data.InstanceId);
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchCopyTip);
 		}
 	}

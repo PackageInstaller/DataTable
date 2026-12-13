@@ -59,9 +59,9 @@ public sealed class LevelDesUIController : UIControllerBase
 	public void InitLevelInfo(ConfigDataBattleLevelInfo _1)
 	{
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneID);
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_winDescText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
-		m_levelDescText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_winDescText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_levelDescText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		m_npcLevelText.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 	}
 
@@ -70,9 +70,9 @@ public sealed class LevelDesUIController : UIControllerBase
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.FuncTypeParam);
 		if (configDataBattleSceneInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-			m_winDescText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
-			m_levelDescText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			m_winDescText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+			m_levelDescText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 			m_npcLevelText.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext)
 			{

@@ -71,7 +71,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		if (Time.time > m_currTime)
 		{
 			m_currTime = Time.time + m_interval;
-			bool flag = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(m_buildingType).IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024Jpd());
+			bool flag = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType).IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd());
 			if (m_controller != null && !flag)
 			{
 				m_controller.RefreshUpdateSection(m_buildingType);
@@ -113,7 +113,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		}
 		m_cfgData = HomeUpgradeUtility.FindBuildingCfgByType(m_buildingType);
 		m_buildingId = m_cfgData.ID;
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(m_buildingType);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
 		if (homeBuilding.IsBuildingLevelMax())
 		{
 			OnUpgradeToMaxLevel();
@@ -164,7 +164,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 			}
 			else if (buildingUpgradeNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
 				PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
 				{
 					Pause();
@@ -181,7 +181,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 
 	public void OnUpgradeCancelBtnClicked(UIControllerBase _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024kVD(m_buildingId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Bbe(m_buildingId, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 		}
@@ -217,7 +217,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 			else if (buildingUpgradeCompleteNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
 			}
 			else
 			{
@@ -244,7 +244,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 			else if (buildingUpgradeCancelNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
 			}
 			else
 			{
@@ -256,7 +256,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 
 	private void ConfirmCallBack()
 	{
-		if (!GameStaticVar.gamePlayer._0024kVD(m_buildingId, out var _))
+		if (!GameStaticVar.gamePlayer._0024Bbe(m_buildingId, out var _))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeUpgradeHasCompleted);
 		}

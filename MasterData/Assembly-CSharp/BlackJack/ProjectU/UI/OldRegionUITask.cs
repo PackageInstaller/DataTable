@@ -153,8 +153,8 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 			TipWindowUITask.ShowTipWindow(7906, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		IGamePlayerCompConditionBase gamePlayerCompConditionBase = (m_playerContext.GamePlayer as IGamePlayerCompOwner)._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		if (gamePlayerCompConditionBase != null && !gamePlayerCompConditionBase._0024kkD(m_mainCtrl.m_curLvCfg.OpenCondition, out var _2))
+		IGamePlayerCompConditionBase gamePlayerCompConditionBase = (m_playerContext.GamePlayer as IGamePlayerCompOwner)._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		if (gamePlayerCompConditionBase != null && !gamePlayerCompConditionBase._0024aPD(m_mainCtrl.m_curLvCfg.OpenCondition, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -238,7 +238,7 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			int? curOldRegionID = m_playerContext.GamePlayer._0024ETd();
+			int? curOldRegionID = m_playerContext.GamePlayer._0024Oyd();
 			if (curOldRegionID.HasValue)
 			{
 				ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(curOldRegionID.Value);
@@ -271,9 +271,9 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 	public bool IsFirstEnter(int _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_OldRegionBattle, _1))
+		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_OldRegionBattle, _1))
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_OldRegionBattle, _1);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_OldRegionBattle, _1);
 			return true;
 		}
 		return false;

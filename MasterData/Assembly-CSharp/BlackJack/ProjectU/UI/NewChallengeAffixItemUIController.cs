@@ -36,7 +36,7 @@ public class NewChallengeAffixItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_text.text = ConfigDataUtils._0024kGb(m_affixInfoConf.NameStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(m_affixInfoConf.NameStrKey);
 		m_ctrl.SetToUIStateExtra("White");
 	}
 

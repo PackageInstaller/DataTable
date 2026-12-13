@@ -10,7 +10,7 @@ public class ActorBufNoSensationCategorySet : ActorBufBase, IActorBufNoSensation
 	{
 	}
 
-	public bool _0024CHC(ActorBufBase _1)
+	public bool _0024zLC(ActorBufBase _1)
 	{
 		return _1._0024dl(_0024NP());
 	}

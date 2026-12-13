@@ -16,7 +16,7 @@ public static class HuanShouHangUpUtil
 		if (_1)
 		{
 			int _2 = 0;
-			GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, m_huanShouHangUpRedPointParam, out _2);
+			GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, m_huanShouHangUpRedPointParam, out _2);
 			if (_2 != SBSectHomeUIUtil.GetCurSeasonID())
 			{
 				return false;
@@ -29,7 +29,7 @@ public static class HuanShouHangUpUtil
 		bool result = false;
 		foreach (int key in ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouResourcePointInfo().Keys)
 		{
-			if (GameStaticVar.gamePlayer._0024FXD(key) > 0)
+			if (GameStaticVar.gamePlayer._0024Dde(key) > 0)
 			{
 				result = true;
 			}
@@ -42,7 +42,7 @@ public static class HuanShouHangUpUtil
 		float num = 0f;
 		foreach (ConfigDataSBSectHuanShouResourcePointInfo value in ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouResourcePointInfo().Values)
 		{
-			float num2 = 100f * (float)GameStaticVar.gamePlayer._0024FXD(value.ID) / (float)value.MaxStoreAmount;
+			float num2 = 100f * (float)GameStaticVar.gamePlayer._0024Dde(value.ID) / (float)value.MaxStoreAmount;
 			if (num < num2)
 			{
 				num = num2;
@@ -73,14 +73,14 @@ public static class HuanShouHangUpUtil
 		List<int> list = new List<int>();
 		foreach (int key in ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouResourcePointInfo().Keys)
 		{
-			if (GameStaticVar.gamePlayer._0024FXD(key) > 0)
+			if (GameStaticVar.gamePlayer._0024Dde(key) > 0)
 			{
 				list.Add(key);
 			}
 		}
 		if (list.Count == 0)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.HuanShou_ResourcePoint_TakeAllResource, _1: true);
+			Singleton<EventManager>.Instance._0024VNb(EventID.HuanShou_ResourcePoint_TakeAllResource, _1: true);
 			if (_1 != null)
 			{
 				_1(obj: false);
@@ -94,11 +94,11 @@ public static class HuanShouHangUpUtil
 			if (huanShouTakeResourcePointNetTask2 != null && huanShouTakeResourcePointNetTask2.Result == 0)
 			{
 				ShowRewardUITask.StartUITask(huanShouTakeResourcePointNetTask2.ItemList);
-				Singleton<EventManager>.Instance._0024sNb(EventID.HuanShou_ResourcePoint_TakeAllResource, _1: true);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HuanShou_ResourcePoint_TakeAllResource, _1: true);
 			}
 			else
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.HuanShou_ResourcePoint_TakeAllResource, _1: false);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HuanShou_ResourcePoint_TakeAllResource, _1: false);
 			}
 			if (_1 != null)
 			{
@@ -110,7 +110,7 @@ public static class HuanShouHangUpUtil
 
 	public static void SetHuanShouHangUpEnterSeasonRedPoint(int _1)
 	{
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, m_huanShouHangUpRedPointParam);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, m_huanShouHangUpRedPointParam, _1);
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, m_huanShouHangUpRedPointParam);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, m_huanShouHangUpRedPointParam, _1);
 	}
 }

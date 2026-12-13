@@ -12,7 +12,7 @@ public class JianghuStarNumUIController : UIControllerBase
 
 	public void SetStarNumber(int _1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-		m_starGroup0.SetToUIStateExtra(staticActor._0024FbC().ToString());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		m_starGroup0.SetToUIStateExtra(staticActor._0024BFC().ToString());
 	}
 }

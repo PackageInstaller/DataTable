@@ -4,43 +4,43 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorStargazing
 {
-	bool _0024pgd(int _1, out int _1);
+	bool _0024RKd(int _1, out int _1);
 
-	bool _0024Pgd(int _1, bool _1 = false);
+	bool _0024sKd(int _1, bool _1 = false);
 
-	bool _0024qgd(int _1);
+	bool _0024SKd(int _1);
 
-	bool _0024Qgd(int _1, int _1, out int _1);
+	bool _0024tKd(int _1, int _1, out int _1);
 
-	ConfigDataCharacterStargazingLevelInfo _0024rgd(int _1, int _1);
+	ConfigDataCharacterStargazingLevelInfo _0024TKd(int _1, int _1);
 
-	int _0024Rgd(int _1);
+	int _0024uKd(int _1);
 
-	bool _0024sgd(out int _1);
+	bool _0024UKd(out int _1);
 
-	void _0024Sgd();
+	void _0024vKd();
 
-	int _0024tgd();
+	int _0024VKd();
 
-	int _0024Tgd();
+	int _0024wKd();
 
-	bool _0024ugd(int _1, out int _1);
+	bool _0024WKd(int _1, out int _1);
 
-	bool _0024Ugd(int _1);
+	bool _0024xKd(int _1);
 
-	void _0024vgd(int _1);
+	void _0024XKd(int _1);
 
-	bool _0024Vgd(out int _1);
+	bool _0024yKd(out int _1);
 
-	bool _0024wgd(int _1, out int _1);
+	bool _0024YKd(int _1, out int _1);
 
-	bool _0024Wgd(int _1, bool _1 = false);
+	bool _0024zKd(int _1, bool _1 = false);
 
-	void _0024xgd(int _1);
+	void _0024ZKd(int _1);
 
-	bool _0024Xgd(int _1, int _1, out int _1);
+	bool _0024ald(int _1, int _1, out int _1);
 
-	int _0024ygd(int _1);
+	int _0024Ald(int _1);
 
-	bool _0024Ygd(int _1);
+	bool _0024bld(int _1);
 }

@@ -20,7 +20,7 @@ public abstract class BehaviorTask
 			EBTStatus eBTStatus = (EBTStatus)obj;
 			behaviorTask._0024WD(agent, eBTStatus);
 			behaviorTask.m_status = eBTStatus;
-			behaviorTask._0024eUc(null);
+			behaviorTask._0024azc(null);
 		}
 		return true;
 	};
@@ -31,7 +31,7 @@ public abstract class BehaviorTask
 		{
 			behaviorTask._0024WD(agent, EBTStatus.BT_FAILURE);
 			behaviorTask.m_status = EBTStatus.BT_FAILURE;
-			behaviorTask._0024eUc(null);
+			behaviorTask._0024azc(null);
 		}
 		return true;
 	};
@@ -39,8 +39,8 @@ public abstract class BehaviorTask
 	protected static NodeHandler_t reset_handler_ = (BehaviorTask behaviorTask, Agent agent, object obj) =>
 	{
 		behaviorTask.m_status = EBTStatus.BT_INVALID;
-		behaviorTask._0024AUc(agent);
-		behaviorTask._0024eUc(null);
+		behaviorTask._0024WYc(agent);
+		behaviorTask._0024azc(null);
 		return true;
 	};
 
@@ -71,29 +71,29 @@ public abstract class BehaviorTask
 	{
 	}
 
-	public virtual void _0024Wuc(BehaviorNode _1)
+	public virtual void _0024SYc(BehaviorNode _1)
 	{
 		m_node = _1;
 		m_id = m_node._0024bD();
 	}
 
-	public virtual void _0024xuc()
+	public virtual void _0024tYc()
 	{
 		m_status = EBTStatus.BT_INVALID;
 		m_parent = null;
 		m_id = -1;
 	}
 
-	public virtual void _0024Xuc(BehaviorTask _1)
+	public virtual void _0024TYc(BehaviorTask _1)
 	{
 		_1.m_status = m_status;
 	}
 
-	public virtual void _0024yuc(ISerializableNode _1)
+	public virtual void _0024uYc(ISerializableNode _1)
 	{
 	}
 
-	public virtual void _0024Yuc(ISerializableNode _1)
+	public virtual void _0024UYc(ISerializableNode _1)
 	{
 	}
 
@@ -111,12 +111,12 @@ public abstract class BehaviorTask
 		return m_id;
 	}
 
-	public virtual int _0024zuc()
+	public virtual int _0024vYc()
 	{
 		return -1;
 	}
 
-	public virtual BehaviorTask _0024Zuc()
+	public virtual BehaviorTask _0024VYc()
 	{
 		return null;
 	}
@@ -143,14 +143,14 @@ public abstract class BehaviorTask
 		{
 			if (_0024LD(_1))
 			{
-				m_status = _0024BUc(_1, _1);
+				m_status = _0024XYc(_1, _1);
 			}
 			else
 			{
 				m_status = EBTStatus.BT_FAILURE;
-				if (_0024Zuc() != null)
+				if (_0024VYc() != null)
 				{
-					_0024BUc(_1, EBTStatus.BT_FAILURE);
+					_0024XYc(_1, EBTStatus.BT_FAILURE);
 				}
 			}
 			if (m_status != EBTStatus.BT_RUNNING)
@@ -159,7 +159,7 @@ public abstract class BehaviorTask
 			}
 			else
 			{
-				_0024mD()?._0024eUc(this);
+				_0024mD()?._0024azc(this);
 			}
 		}
 		else
@@ -181,7 +181,7 @@ public abstract class BehaviorTask
 			while (branchTask != null)
 			{
 				list.Add(branchTask);
-				if (branchTask._0024Zuc() == this)
+				if (branchTask._0024VYc() == this)
 				{
 					flag2 = true;
 					break;
@@ -192,7 +192,7 @@ public abstract class BehaviorTask
 			{
 				for (int num = list.Count - 1; num >= 0; num--)
 				{
-					flag = list.get_Item(num)._0024DUc(_1, _1: true);
+					flag = list.get_Item(num)._0024ZYc(_1, _1: true);
 					if (!flag)
 					{
 						break;
@@ -202,7 +202,7 @@ public abstract class BehaviorTask
 		}
 		else
 		{
-			flag = _0024DUc(_1, _1: true);
+			flag = _0024ZYc(_1, _1: true);
 		}
 		return flag;
 	}
@@ -217,7 +217,7 @@ public abstract class BehaviorTask
 				result = (BranchTask)parent;
 				break;
 			}
-			if (parent.m_node._0024suc())
+			if (parent.m_node._0024oYc())
 			{
 				break;
 			}
@@ -245,7 +245,7 @@ public abstract class BehaviorTask
 			EBTStatus eBTStatus = (EBTStatus)_1;
 			_1._0024WD(_1, eBTStatus);
 			_1.m_status = eBTStatus;
-			_1._0024eUc(null);
+			_1._0024azc(null);
 		}
 		return true;
 	}
@@ -256,7 +256,7 @@ public abstract class BehaviorTask
 		{
 			_1._0024WD(_1, EBTStatus.BT_FAILURE);
 			_1.m_status = EBTStatus.BT_FAILURE;
-			_1._0024eUc(null);
+			_1._0024azc(null);
 		}
 		return true;
 	}
@@ -264,15 +264,15 @@ public abstract class BehaviorTask
 	private static bool _0024oD(BehaviorTask _1, Agent _1, object _1)
 	{
 		_1.m_status = EBTStatus.BT_INVALID;
-		_1._0024AUc(_1);
-		_1._0024eUc(null);
+		_1._0024WYc(_1);
+		_1._0024azc(null);
 		return true;
 	}
 
 	public List<BehaviorTask> _0024OD(bool _1 = true)
 	{
 		List<BehaviorTask> list = new List<BehaviorTask>();
-		_0024aUc(_1: true, getRunningNodes_handler_, null, list);
+		_0024wYc(_1: true, getRunningNodes_handler_, null, list);
 		if (_1 && list.Count > 0)
 		{
 			List<BehaviorTask> list2 = new List<BehaviorTask>();
@@ -290,12 +290,12 @@ public abstract class BehaviorTask
 
 	public void _0024pD(Agent _1)
 	{
-		_0024aUc(_1: true, abort_handler_, _1, null);
+		_0024wYc(_1: true, abort_handler_, _1, null);
 	}
 
 	public void _0024PD(Agent _1)
 	{
-		_0024aUc(_1: true, reset_handler_, _1, null);
+		_0024wYc(_1: true, reset_handler_, _1, null);
 	}
 
 	public EBTStatus _0024qD()
@@ -323,18 +323,18 @@ public abstract class BehaviorTask
 		return m_parent;
 	}
 
-	public abstract void _0024aUc(bool _1, NodeHandler_t _1, Agent _1, object _1);
+	public abstract void _0024wYc(bool _1, NodeHandler_t _1, Agent _1, object _1);
 
 	public bool _0024SD(string _1, Agent _1, Dictionary<uint, IInstantiatedVariable> _1)
 	{
 		return m_node._0024DD(_1, _1, _1);
 	}
 
-	public virtual void _0024AUc(Agent _1)
+	public virtual void _0024WYc(Agent _1)
 	{
 	}
 
-	public virtual bool _0024bUc(Agent _1, string _1, Dictionary<uint, IInstantiatedVariable> _1)
+	public virtual bool _0024xYc(Agent _1, string _1, Dictionary<uint, IInstantiatedVariable> _1)
 	{
 		if (m_status == EBTStatus.BT_RUNNING && m_node._0024Pd() && !_0024SD(_1, _1, _1))
 		{
@@ -351,22 +351,22 @@ public abstract class BehaviorTask
 		m_bHasManagingParent = false;
 	}
 
-	protected virtual EBTStatus _0024BUc(Agent _1, EBTStatus _1)
+	protected virtual EBTStatus _0024XYc(Agent _1, EBTStatus _1)
 	{
-		return _0024cUc(_1, _1);
+		return _0024yYc(_1, _1);
 	}
 
-	protected virtual EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+	protected virtual EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 	{
 		return EBTStatus.BT_SUCCESS;
 	}
 
-	protected virtual bool _0024CUc(Agent _1)
+	protected virtual bool _0024YYc(Agent _1)
 	{
 		return true;
 	}
 
-	protected virtual void _0024dUc(Agent _1, EBTStatus _1)
+	protected virtual void _0024zYc(Agent _1, EBTStatus _1)
 	{
 	}
 
@@ -405,7 +405,7 @@ public abstract class BehaviorTask
 		}
 		else if (flag2)
 		{
-			result = (_1 as ReferencedBehavior)._0024HUc(_1);
+			result = (_1 as ReferencedBehavior)._0024Dzc(_1);
 		}
 		return result;
 	}
@@ -423,7 +423,7 @@ public abstract class BehaviorTask
 	{
 	}
 
-	protected virtual bool _0024DUc(Agent _1, bool _1)
+	protected virtual bool _0024ZYc(Agent _1, bool _1)
 	{
 		bool result = true;
 		if (m_node != null && m_node.PreconditionsCount > 0)
@@ -435,12 +435,12 @@ public abstract class BehaviorTask
 
 	public bool _0024wD(Agent _1)
 	{
-		bool flag = _0024DUc(_1, _1: false);
+		bool flag = _0024ZYc(_1, _1: false);
 		if (flag)
 		{
 			m_bHasManagingParent = false;
-			_0024eUc(null);
-			flag = _0024CUc(_1);
+			_0024azc(null);
+			flag = _0024YYc(_1);
 			if (!flag)
 			{
 				return false;
@@ -451,7 +451,7 @@ public abstract class BehaviorTask
 
 	public void _0024WD(Agent _1, EBTStatus _1)
 	{
-		_0024dUc(_1, _1);
+		_0024zYc(_1, _1);
 		if (m_node != null)
 		{
 			Effector.EPhase ePhase = Effector.EPhase.E_SUCCESS;
@@ -459,7 +459,7 @@ public abstract class BehaviorTask
 			{
 				ePhase = Effector.EPhase.E_FAILURE;
 			}
-			m_node._0024vuc(_1, ePhase);
+			m_node._0024rYc(_1, ePhase);
 		}
 	}
 
@@ -468,7 +468,7 @@ public abstract class BehaviorTask
 		m_bHasManagingParent = _1;
 	}
 
-	public virtual void _0024eUc(BehaviorTask _1)
+	public virtual void _0024azc(BehaviorTask _1)
 	{
 	}
 }

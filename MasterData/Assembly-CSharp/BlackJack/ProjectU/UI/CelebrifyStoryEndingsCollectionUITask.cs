@@ -59,7 +59,7 @@ public class CelebrifyStoryEndingsCollectionUITask(string _1) : UITask(typeof(Ce
 	private void InitDataFromUIIntent(UIIntent _1)
 	{
 		_ = _1 is UIIntentCustom;
-		m_entryInfo = GameStaticVar.gamePlayer._0024MGD();
+		m_entryInfo = GameStaticVar.gamePlayer._0024lLD();
 	}
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)

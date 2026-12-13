@@ -14,7 +14,7 @@ public class OPATJianghuRankRaceRewardItemUIController : OPATJianghuChallengePan
 	protected override bool CanGetReward()
 	{
 		int  = 0;
-		bool result = GameStaticVar.gamePlayer._0024aJD(m_challengeId, m_index + 1, m_rankCount, out );
+		bool result = GameStaticVar.gamePlayer._0024qOD(m_challengeId, m_index + 1, m_rankCount, out );
 		m_isGot =  == 12237;
 		return result;
 	}

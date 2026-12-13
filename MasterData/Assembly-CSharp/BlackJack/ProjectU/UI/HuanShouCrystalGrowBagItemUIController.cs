@@ -82,7 +82,7 @@ public class HuanShouCrystalGrowBagItemUIController : UIControllerBase
 		RefreshStage();
 		RefreshResetTag();
 		RefreshNewTag();
-		SetSelect(_1 != null && _1._0024uFe() == _1);
+		SetSelect(_1 != null && _1._0024gme() == _1);
 	}
 
 	public void SetEmpty()
@@ -104,7 +104,7 @@ public class HuanShouCrystalGrowBagItemUIController : UIControllerBase
 		string text = string.Empty;
 		if (m_crystal != null)
 		{
-			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024TFe();
+			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
 			if (configDataSBSectHuanShouCrystalInfo != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSBSectHuanShouCrystalInfo.ID);
@@ -119,19 +119,19 @@ public class HuanShouCrystalGrowBagItemUIController : UIControllerBase
 
 	private void RefreshLevel()
 	{
-		int num = ((m_crystal != null) ? m_crystal._0024UFe() : 0);
+		int num = ((m_crystal != null) ? m_crystal._0024Gme() : 0);
 		m_levelTxt.text = num.ToString();
 	}
 
 	private void RefreshStage()
 	{
-		int num = ((m_crystal == null) ? 1 : (m_crystal._0024vFe() + 1));
+		int num = ((m_crystal == null) ? 1 : (m_crystal._0024hme() + 1));
 		m_stageNumStateCtrl.SetToUIStateExtra(num.ToString());
 	}
 
 	private void RefreshResetTag()
 	{
-		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024xFe());
+		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024jme());
 	}
 
 	private void RefreshNewTag()

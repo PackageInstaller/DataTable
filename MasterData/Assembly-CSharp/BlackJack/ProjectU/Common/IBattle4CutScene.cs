@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattle4CutScene
 {
-	bool _0024TXC();
+	bool _0024Vcd();
 
-	bool _0024uXC();
+	bool _0024wcd();
 
-	void _0024UXC();
+	void _0024Wcd();
 }

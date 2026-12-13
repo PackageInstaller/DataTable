@@ -12,7 +12,7 @@ public static class ConfigDataHomeCharPopMsgReflection
 
 	static ConfigDataHomeCharPopMsgReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch5Db25maWdEYXRhSG9tZUNoYXJQb3BNc2cucHJvdG8SFEJsYWNrSmFjay5D\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\n            aW5lLnByb3RvInAKGENvbmZpZ0RhdGFIb21lQ2hhclBvcE1zZxIKCgJJRBgC\n            IAEoBRISCgpWZXJzaW9uVGFnGAMgASgFEhsKE0RlZlJhbmRvbURpYWxvZ3Vl\n            SUQYBCADKAUSFwoPQ2xpY2tEaWFsb2d1ZUlEGAUgAygFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch5Db25maWdEYXRhSG9tZUNoYXJQb3BNc2cucHJvdG8SFEJsYWNrSmFjay5D\r\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\r\n            aW5lLnByb3RvInAKGENvbmZpZ0RhdGFIb21lQ2hhclBvcE1zZxIKCgJJRBgC\r\n            IAEoBRISCgpWZXJzaW9uVGFnGAMgASgFEhsKE0RlZlJhbmRvbURpYWxvZ3Vl\r\n            SUQYBCADKAUSFwoPQ2xpY2tEaWFsb2d1ZUlEGAUgAygFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

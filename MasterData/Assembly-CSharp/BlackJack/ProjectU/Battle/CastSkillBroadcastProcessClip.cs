@@ -14,11 +14,11 @@ public class CastSkillBroadcastProcessClip : ProcessClip
 	{
 		if (isBegin)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.CombatFlow_OnCastSkillBegin, srcId, destLocation);
+			Singleton<EventManager>.Instance._0024wNb(EventID.CombatFlow_OnCastSkillBegin, srcId, destLocation);
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.CombatFlow_OnCastSkillEnd);
+			Singleton<EventManager>.Instance._0024vNb(EventID.CombatFlow_OnCastSkillEnd);
 		}
 		End();
 	}

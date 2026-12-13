@@ -162,46 +162,46 @@ public class GuideUITask : UITask
 
 	private void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024oNb<int, int, int>(EventID.GuideTipShow, OnGuideTipShow);
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideTipHide, OnGuideTipHide);
-		Singleton<EventManager>.Instance._0024oNb<int, Vector3, int>(EventID.GuideHintShow, OnGuideHintShow);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GuideHintShowNextClick, OnGuideHintShowNextClick);
-		Singleton<EventManager>.Instance._0024oNb<int, int, int>(EventID.GuideTipShowNextClick, OnGuideTipShowNextClick);
-		Singleton<EventManager>.Instance._0024NNb<int, List<Vector3>>(EventID.GuideHintShowByGrid, OnGuideHintShowByGrid);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GuideHintHide, OnGuideHintHide);
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideHintAllHide, OnGuideHintAllHide);
-		Singleton<EventManager>.Instance._0024nNb<RectTransform>(EventID.GuideTouchMaskShowByRect, OnGuideTouchMaskByRect);
-		Singleton<EventManager>.Instance._0024nNb<List<Vector3>>(EventID.GuideTouchMaskShowByVertexList, OnGuideTouchMaskByVertexList);
-		Singleton<EventManager>.Instance._0024nNb<Bounds>(EventID.GuideTouchMaskShowByBounds, OnGuideTouchMaskByBounds);
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideTouchMaskHide, OnGuideTouchMaskHide);
-		Singleton<EventManager>.Instance._0024NNb<GameObject, List<Vector3>>(EventID.GuideDragActorToGrid, OnGuideDragActorToGrid);
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideDragActorToGridEnd, OnGuideDragActorToGridEnd);
-		Singleton<EventManager>.Instance._0024nNb<List<int>>(EventID.GuideGraphicShow, OnGuideGraphicShow);
-		Singleton<EventManager>.Instance._0024nNb<Vector2>(EventID.GuideCenterBtnShow, OnGuideCenterBtnShow);
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideHideAll, OnGuideHideAll);
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideShowSkipBtn, OnShowSkipBtn);
+		Singleton<EventManager>.Instance._0024RNb<int, int, int>(EventID.GuideTipShow, OnGuideTipShow);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideTipHide, OnGuideTipHide);
+		Singleton<EventManager>.Instance._0024RNb<int, Vector3, int>(EventID.GuideHintShow, OnGuideHintShow);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideHintShowNextClick, OnGuideHintShowNextClick);
+		Singleton<EventManager>.Instance._0024RNb<int, int, int>(EventID.GuideTipShowNextClick, OnGuideTipShowNextClick);
+		Singleton<EventManager>.Instance._0024rNb<int, List<Vector3>>(EventID.GuideHintShowByGrid, OnGuideHintShowByGrid);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideHintHide, OnGuideHintHide);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideHintAllHide, OnGuideHintAllHide);
+		Singleton<EventManager>.Instance._0024QNb<RectTransform>(EventID.GuideTouchMaskShowByRect, OnGuideTouchMaskByRect);
+		Singleton<EventManager>.Instance._0024QNb<List<Vector3>>(EventID.GuideTouchMaskShowByVertexList, OnGuideTouchMaskByVertexList);
+		Singleton<EventManager>.Instance._0024QNb<Bounds>(EventID.GuideTouchMaskShowByBounds, OnGuideTouchMaskByBounds);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideTouchMaskHide, OnGuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024rNb<GameObject, List<Vector3>>(EventID.GuideDragActorToGrid, OnGuideDragActorToGrid);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideDragActorToGridEnd, OnGuideDragActorToGridEnd);
+		Singleton<EventManager>.Instance._0024QNb<List<int>>(EventID.GuideGraphicShow, OnGuideGraphicShow);
+		Singleton<EventManager>.Instance._0024QNb<Vector2>(EventID.GuideCenterBtnShow, OnGuideCenterBtnShow);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideHideAll, OnGuideHideAll);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideShowSkipBtn, OnShowSkipBtn);
 	}
 
 	private void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int, int, int>(EventID.GuideTipShow, OnGuideTipShow);
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideTipHide, OnGuideTipHide);
-		Singleton<EventManager>.Instance._0024QNb<int, Vector3, int>(EventID.GuideHintShow, OnGuideHintShow);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideHintShowNextClick, OnGuideHintShowNextClick);
-		Singleton<EventManager>.Instance._0024QNb<int, int, int>(EventID.GuideTipShowNextClick, OnGuideTipShowNextClick);
-		Singleton<EventManager>.Instance._0024qNb<int, List<Vector3>>(EventID.GuideHintShowByGrid, OnGuideHintShowByGrid);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideHintHide, OnGuideHintHide);
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideHintAllHide, OnGuideHintAllHide);
-		Singleton<EventManager>.Instance._0024PNb<RectTransform>(EventID.GuideTouchMaskShowByRect, OnGuideTouchMaskByRect);
-		Singleton<EventManager>.Instance._0024PNb<List<Vector3>>(EventID.GuideTouchMaskShowByVertexList, OnGuideTouchMaskByVertexList);
-		Singleton<EventManager>.Instance._0024PNb<Bounds>(EventID.GuideTouchMaskShowByBounds, OnGuideTouchMaskByBounds);
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideTouchMaskHide, OnGuideTouchMaskHide);
-		Singleton<EventManager>.Instance._0024qNb<GameObject, List<Vector3>>(EventID.GuideDragActorToGrid, OnGuideDragActorToGrid);
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideDragActorToGridEnd, OnGuideDragActorToGridEnd);
-		Singleton<EventManager>.Instance._0024PNb<List<int>>(EventID.GuideGraphicShow, OnGuideGraphicShow);
-		Singleton<EventManager>.Instance._0024PNb<Vector2>(EventID.GuideCenterBtnShow, OnGuideCenterBtnShow);
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideHideAll, OnGuideHideAll);
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideShowSkipBtn, OnShowSkipBtn);
+		Singleton<EventManager>.Instance._0024uNb<int, int, int>(EventID.GuideTipShow, OnGuideTipShow);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideTipHide, OnGuideTipHide);
+		Singleton<EventManager>.Instance._0024uNb<int, Vector3, int>(EventID.GuideHintShow, OnGuideHintShow);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideHintShowNextClick, OnGuideHintShowNextClick);
+		Singleton<EventManager>.Instance._0024uNb<int, int, int>(EventID.GuideTipShowNextClick, OnGuideTipShowNextClick);
+		Singleton<EventManager>.Instance._0024TNb<int, List<Vector3>>(EventID.GuideHintShowByGrid, OnGuideHintShowByGrid);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideHintHide, OnGuideHintHide);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideHintAllHide, OnGuideHintAllHide);
+		Singleton<EventManager>.Instance._0024tNb<RectTransform>(EventID.GuideTouchMaskShowByRect, OnGuideTouchMaskByRect);
+		Singleton<EventManager>.Instance._0024tNb<List<Vector3>>(EventID.GuideTouchMaskShowByVertexList, OnGuideTouchMaskByVertexList);
+		Singleton<EventManager>.Instance._0024tNb<Bounds>(EventID.GuideTouchMaskShowByBounds, OnGuideTouchMaskByBounds);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideTouchMaskHide, OnGuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024TNb<GameObject, List<Vector3>>(EventID.GuideDragActorToGrid, OnGuideDragActorToGrid);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideDragActorToGridEnd, OnGuideDragActorToGridEnd);
+		Singleton<EventManager>.Instance._0024tNb<List<int>>(EventID.GuideGraphicShow, OnGuideGraphicShow);
+		Singleton<EventManager>.Instance._0024tNb<Vector2>(EventID.GuideCenterBtnShow, OnGuideCenterBtnShow);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideHideAll, OnGuideHideAll);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideShowSkipBtn, OnShowSkipBtn);
 	}
 
 	private void OnGuideTipShow(int _1, int _1, int _1)
@@ -320,7 +320,7 @@ public class GuideUITask : UITask
 
 	private void OnMaskCenterPointerClick(PointerEventData _1)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideCenterBtnClicked);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideCenterBtnClicked);
 	}
 
 	private void OnMaskCenterPointerDown(PointerEventData _1)
@@ -329,7 +329,7 @@ public class GuideUITask : UITask
 
 	private void OnMaskCenterPointerUp(PointerEventData _1)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideCenterBtnClickedUp);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideCenterBtnClickedUp);
 	}
 
 	private void OnMaskCenterBeginDrag(PointerEventData _1)
@@ -354,7 +354,7 @@ public class GuideUITask : UITask
 
 	private void OnGraphicEnd()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideGraphicShowEnd);
 	}
 
 	protected override void UpdateView()

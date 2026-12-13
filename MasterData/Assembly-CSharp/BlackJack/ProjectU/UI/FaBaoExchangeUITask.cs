@@ -135,10 +135,10 @@ public class FaBaoExchangeUITask(string _1) : UITask(typeof(FaBaoExchangeUITask)
 					ConfigDataFaBaoLinbaoFragmentExchangeInfo configDataFaBaoLinbaoFragmentExchangeInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoFragmentExchangeInfo(item2.Key);
 					num += configDataFaBaoLinbaoFragmentExchangeInfo.ExchangeNum * item2.Value;
 				}
-				int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoLinbaoMaterialId);
+				int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoLinbaoMaterialId);
 				BagItem item = new BagItem(ItemType.ItemType_Material, num2, num);
 				ShowRewardUITask.StartUITask(new List<BagItem> { item });
-				Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				Stop();
 			}
 			else

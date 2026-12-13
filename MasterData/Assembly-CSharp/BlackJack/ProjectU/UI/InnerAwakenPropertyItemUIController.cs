@@ -40,7 +40,7 @@ public class InnerAwakenPropertyItemUIController : MonoBehaviour
 			ConfigDataInnerForceRefinedProperties configDataInnerForceRefinedProperties = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedProperties((int)_1);
 			if (configDataInnerForceRefinedProperties != null)
 			{
-				m_nameTxt.text = ConfigDataUtils._0024kGb(configDataInnerForceRefinedProperties.NameStrKey);
+				m_nameTxt.text = ConfigDataUtils._0024MGb(configDataInnerForceRefinedProperties.NameStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataInnerForceRefinedProperties.Icon);
 				m_iconBg.sprite = AssetUtility.GetSprite(configDataInnerForceRefinedProperties.IconGrey);
 				m_icon.SetNativeSize();

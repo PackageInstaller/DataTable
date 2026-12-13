@@ -23,7 +23,7 @@ public class PropGrowthUIController : UIControllerBase
 		CommonPropertyInfo propInfo = _1.m_propInfo;
 		UIUtility.SetCharacterPropImg(m_iconImage, propInfo.Id);
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPropertiesInfo((int)propInfo.Id);
-		m_labelText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_labelText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		m_addValueText.text = "+" + CharacterUtil.GetPropertyValueById((int)propInfo.Id, (int)(long)_1.m_growCoefficient);
 	}
 }

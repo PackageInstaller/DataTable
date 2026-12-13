@@ -117,7 +117,7 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 	protected override void UpdateDataCache()
 	{
 		m_unlockBoxList.Clear();
-		IEnumerable<ULRBoxInfo> enumerable = m_playerContext.GamePlayer._0024gYd();
+		IEnumerable<ULRBoxInfo> enumerable = m_playerContext.GamePlayer._0024DDD();
 		if (enumerable.Count() != 0)
 		{
 			m_unlockBoxList.AddRange(enumerable);
@@ -144,7 +144,7 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 		m_resList.Clear();
 		foreach (ULRBoxInfo unlockBox in m_unlockBoxList)
 		{
-			m_resList.Add(unlockBox._0024QMb().BoxAsset);
+			m_resList.Add(unlockBox._0024uMb().BoxAsset);
 		}
 		return m_resList;
 	}

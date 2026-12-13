@@ -121,7 +121,7 @@ public class JiuRuTowerRoundFightUIController : UIControllerBase
 		m_isClearLevel = !JiuRuTowerUtil.IsLevelClear(_1) | _1;
 		m_subLevelGroupCtrl.UpdatePanel(_1, _1, _1, _1, m_isClearLevel);
 		m_rewardPreviewButtonCtrl.SetToUIStateExtra(m_isClearLevel ? "Normal" : "Hide");
-		m_layerText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LayerUnit), UIUtility.GetSingleChineseNumber(configDataJiuruTowerLevelInfo.Level));
+		m_layerText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LayerUnit), UIUtility.GetSingleChineseNumber(configDataJiuruTowerLevelInfo.Level));
 	}
 
 	public void PlayerMoonAni(int _1)

@@ -37,7 +37,7 @@ public static class ComposeUtils
 		{
 			return;
 		}
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Recipe);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Recipe);
 		List<BagItem> list = new List<BagItem>();
 		if (enumerable != null)
 		{
@@ -125,7 +125,7 @@ public static class ComposeUtils
 		ConfigDataRecipeInfo configDataRecipeInfo = ConfigDataLoader.Instance.GetConfigDataRecipeInfo(_1.m_itemId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.m_itemId);
-		if ((_1.m_rarityAll || ((configDataItemInfo.Rarity != Rarity.Rarity_SSR || _1.m_raritySSR) && (configDataItemInfo.Rarity != Rarity.Rarity_SR || _1.m_raritySR) && (configDataItemInfo.Rarity != Rarity.Rarity_R || _1.m_rarityR) && (configDataItemInfo.Rarity != Rarity.Rarity_N || _1.m_rarityN))) && (_1.m_characterEquipAll || ((configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Cuirass || _1.m_characterCuirass) && (configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Helmet || _1.m_characterHelmet) && (configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Hangings || _1.m_characterHangings) && (configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Utensil || _1.m_characterUtensil))) && (_1.m_allRecipeInfo || !_1.m_recipeMatEnough || projectUPlayerContext.GamePlayer._0024ucD(configDataRecipeInfo.NeedItems)))
+		if ((_1.m_rarityAll || ((configDataItemInfo.Rarity != Rarity.Rarity_SSR || _1.m_raritySSR) && (configDataItemInfo.Rarity != Rarity.Rarity_SR || _1.m_raritySR) && (configDataItemInfo.Rarity != Rarity.Rarity_R || _1.m_rarityR) && (configDataItemInfo.Rarity != Rarity.Rarity_N || _1.m_rarityN))) && (_1.m_characterEquipAll || ((configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Cuirass || _1.m_characterCuirass) && (configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Helmet || _1.m_characterHelmet) && (configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Hangings || _1.m_characterHangings) && (configDataEnchantmentScrollInfo.Equip != CharacterEquipType.CharacterEquipType_Utensil || _1.m_characterUtensil))) && (_1.m_allRecipeInfo || !_1.m_recipeMatEnough || projectUPlayerContext.GamePlayer._0024ShD(configDataRecipeInfo.NeedItems)))
 		{
 			_1.Add(_1);
 		}
@@ -159,7 +159,7 @@ public static class ComposeUtils
 
 	public static int GetDecomposeItemCurrencyCount(BagItem _1, CurrencyType _1, bool _1 = false)
 	{
-		int num = BagItemHelper._0024kKB(_1);
+		int num = BagItemHelper._0024jLB(_1);
 		if (num == 0)
 		{
 			return 0;
@@ -183,9 +183,9 @@ public static class ComposeUtils
 	public static int GetScrollItemCount(BagItem _1)
 	{
 		int num = 0;
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 		{
-			foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item2 in item._0024Chd())
+			foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item2 in item._0024fLd())
 			{
 				if (item2.Value != null && item2.Value.m_itemId == _1.m_itemId)
 				{
@@ -206,7 +206,7 @@ public static class ComposeUtils
 			int decomposeItemCurrencyCount = GetDecomposeItemCurrencyCount(item.Key, CurrencyType.CurrencyType_HeavenDust, _1: true);
 			decomposeItemCurrencyCount *= value;
 			_1 += decomposeItemCurrencyCount;
-			CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024kKB(item.Key), out var _2);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024jLB(item.Key), out var _2);
 			foreach (BagItem reward in _2)
 			{
 				if (reward.m_type != ItemType.ItemType_Currency || reward.m_itemId != 7)
@@ -253,7 +253,7 @@ public static class ComposeUtils
 		}
 		int  = 0;
 		bool flag = projectUPlayerContext.GamePlayer.CanTripodSelect(1, _1: false, out );
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_SELECTRECIPE, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_SELECTRECIPE, flag ? 1 : 0);
 		return flag;
 	}
 
@@ -266,7 +266,7 @@ public static class ComposeUtils
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int  = 0;
 		bool flag = false;
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Recipe);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Recipe);
 		if (enumerable != null)
 		{
 			foreach (BagItem item in enumerable)
@@ -281,19 +281,19 @@ public static class ComposeUtils
 				if (!configDataRecipeInfo.IsComsumed || recipeItemByItemId.ItemConfig.ItemType == ItemType.ItemType_EnchantmentScroll)
 				{
 					bool flag3 = IsInComposeEnhanctReceiptSelectIds(item);
-					string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT_ID, item.m_itemId);
+					string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT_ID, item.m_itemId);
 					if (!flag3)
 					{
 						flag2 = projectUPlayerContext.GamePlayer.CanComposeItem(item.m_itemId, 1, out );
 					}
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
 					if (flag2)
 					{
 						flag = true;
 					}
-					text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT_NEW_ID, item.m_itemId);
+					text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT_NEW_ID, item.m_itemId);
 					flag2 = !IsInComposeEnhanctReceiptIds(item);
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
 					if (flag2)
 					{
 						flag = true;
@@ -303,7 +303,7 @@ public static class ComposeUtils
 		}
 		if (!flag)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_RECEIPT, 0);
 		}
 	}
 
@@ -316,7 +316,7 @@ public static class ComposeUtils
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int  = 0;
 		bool flag = false;
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Recipe);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Recipe);
 		if (enumerable != null)
 		{
 			foreach (BagItem item in enumerable)
@@ -331,8 +331,8 @@ public static class ComposeUtils
 				if (configDataRecipeInfo.IsComsumed && bagTypeByItemType == BagType.BagType_Special)
 				{
 					bool flag2 = projectUPlayerContext.GamePlayer.CanComposeItem(item.m_itemId, 1, out );
-					string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_Speical_ID, item.m_itemId);
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
+					string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_Speical_ID, item.m_itemId);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
 					if (flag2)
 					{
 						flag = true;
@@ -342,7 +342,7 @@ public static class ComposeUtils
 		}
 		if (!flag)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_Speical, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_Speical, 0);
 		}
 	}
 
@@ -355,7 +355,7 @@ public static class ComposeUtils
 			return;
 		}
 		bool flag = false;
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_WeaponRecipe);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_WeaponRecipe);
 		if (enumerable != null)
 		{
 			foreach (BagItem item in enumerable)
@@ -366,7 +366,7 @@ public static class ComposeUtils
 					continue;
 				}
 				int charId = weaponGradeInfoByItemId.CharId;
-				IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(charId);
+				IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(charId);
 				bool flag2 = false;
 				if (staticActor == null)
 				{
@@ -374,18 +374,18 @@ public static class ComposeUtils
 				}
 				else
 				{
-					int grade = staticActor._0024fid().Grade;
+					int grade = staticActor._0024HMd().Grade;
 					if (weaponGradeInfoByItemId.Grade != grade)
 					{
 						flag2 = false;
 					}
-					else if (projectUPlayerContext.GamePlayer._0024siD(charId, out ) & !IsInComposeWeaponGradeIds(weaponGradeInfoByItemId.ID))
+					else if (projectUPlayerContext.GamePlayer._0024iND(charId, out ) & !IsInComposeWeaponGradeIds(weaponGradeInfoByItemId.ID))
 					{
 						flag2 = true;
 					}
 				}
-				string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_WEAPON_ID, item.m_itemId);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
+				string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_WEAPON_ID, item.m_itemId);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
 				if (flag2)
 				{
 					flag = true;
@@ -394,7 +394,7 @@ public static class ComposeUtils
 		}
 		if (!flag)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_WEAPON, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_COMPOSE_LIANHUA_WEAPON, 0);
 		}
 	}
 
@@ -404,7 +404,7 @@ public static class ComposeUtils
 		{
 			return;
 		}
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Recipe);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Recipe);
 		if (enumerable == null)
 		{
 			return;
@@ -444,7 +444,7 @@ public static class ComposeUtils
 			return;
 		}
 		int  = 0;
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Recipe);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Recipe);
 		if (enumerable == null)
 		{
 			return;

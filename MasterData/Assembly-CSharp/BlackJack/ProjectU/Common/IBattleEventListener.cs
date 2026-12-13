@@ -103,11 +103,11 @@ public interface IBattleEventListener
 
 	void OnBattleRebuildFail();
 
-	void _0024UAd(ControllerId _1, bool _1);
+	void _0024Wfd(ControllerId _1, bool _1);
 
-	void _0024vAd(BattleCamp _1, bool _1);
+	void _0024xfd(BattleCamp _1, bool _1);
 
-	void _0024VAd(ControllerId _1, bool _1);
+	void _0024Xfd(ControllerId _1, bool _1);
 
 	void OnBattleSetAssist(ControllerId _1, int _1);
 

@@ -93,7 +93,7 @@ public sealed class ConfigDataTearlessGateFacultyInfo : IMessage<ConfigDataTearl
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public ConfigDataTearlessGateFacultyLevelInfo GetLevelCfg(int _1)
 	{

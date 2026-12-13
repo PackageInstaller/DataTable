@@ -85,7 +85,7 @@ public class FlopGameTalentTree2FaBaoListItemUIController : RollScrollItem
 
 	private void UpdateInfo()
 	{
-		m_isUnlock = GameStaticVar.gamePlayer._0024GnD(m_faBaoId)?._0024wjC() ?? false;
+		m_isUnlock = GameStaticVar.gamePlayer._0024WsD(m_faBaoId)?._0024SNC() ?? false;
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(m_faBaoId);
 		if (m_spine == null)
 		{
@@ -96,13 +96,13 @@ public class FlopGameTalentTree2FaBaoListItemUIController : RollScrollItem
 		{
 			m_spine.GetComponent<SkeletonGraphic>().color = (m_isUnlock ? Color.white : Color.grey);
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataFaBaoInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
 		ConfigDataTearlessGateFaBaoFacultyInfo configDataTearlessGateFaBaoFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(m_faBaoId);
 		int count = configDataTearlessGateFaBaoFacultyInfo.MissionIds.Count;
 		int num = 0;
 		foreach (int missionId in configDataTearlessGateFaBaoFacultyInfo.MissionIds)
 		{
-			if (GameStaticVar.gamePlayer._0024URD(missionId) == null)
+			if (GameStaticVar.gamePlayer._0024mxD(missionId) == null)
 			{
 				num++;
 			}

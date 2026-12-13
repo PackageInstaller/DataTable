@@ -74,7 +74,7 @@ public sealed class TeamLevelUpUIController : UIControllerBase
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
 			m_isOpenUIState = TeamLevekShowState.Show;
-			int num = projectUPlayerContext.GamePlayer._0024VdD();
+			int num = projectUPlayerContext.GamePlayer._0024uiD();
 			m_panelState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
 			{
 				m_isOpenUIState = TeamLevekShowState.ShowEnd;
@@ -82,7 +82,7 @@ public sealed class TeamLevelUpUIController : UIControllerBase
 			AudioPlayUtility.PlaySoundIndependently("UI_LevelUpWindow_Show");
 			m_beforeText.text = (num - 1).ToString();
 			m_afterText.text = num.ToString();
-			if (projectUPlayerContext.GamePlayer._0024VdD() == projectUPlayerContext.GamePlayer._0024wdD())
+			if (projectUPlayerContext.GamePlayer._0024uiD() == projectUPlayerContext.GamePlayer._0024UiD())
 			{
 				m_levelAddGroup.SetActiveSafely(_1: false);
 			}

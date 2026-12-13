@@ -33,9 +33,9 @@ public class VirtualActor : StaticActor
 
 	public static VirtualActor Create(int _1)
 	{
-		StaticActor.Builder._0024SnB(_1);
+		StaticActor.Builder._0024NoB(_1);
 		CharacterInfo characterInfo = new CharacterInfo(_1);
-		characterInfo._0024hgb();
+		characterInfo._0024Jgb();
 		characterInfo.Level = GetMaxLevel();
 		characterInfo.Star = GetMaxStar(_1);
 		StaticActorCharacterDCProvider staticActorCharacterDCProvider = new StaticActorCharacterDCProvider(new StaticActorCharacterDataContainer(characterInfo, new SoulItemInfo[3], new Dictionary<CharacterEquipType, InstanceBagItem>()));

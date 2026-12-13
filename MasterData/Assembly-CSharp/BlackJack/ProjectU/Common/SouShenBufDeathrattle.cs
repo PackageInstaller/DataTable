@@ -7,11 +7,11 @@ public class SouShenBufDeathrattle : SouShenBufTriggerEffect
 	{
 	}
 
-	protected override void _0024tQC(BattleEvent _1)
+	protected override void _0024VvC(BattleEvent _1)
 	{
 		if (_1 == null)
 		{
-			m_env._0024hsC(m_conf.P1, m_owner as BattleSouShenCard);
+			m_env._0024JWC(m_conf.P1, m_owner as BattleSouShenCard);
 		}
 	}
 }

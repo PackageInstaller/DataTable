@@ -46,12 +46,12 @@ public class EntrustSelectItemUIController : UIControllerBase
 		m_info = _1;
 		ConfigDataCliqueManual configDataCliqueManual = ConfigDataLoader.Instance.GetConfigDataCliqueManual(_1.cliqueId);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.actorId);
-		m_groupNameText.text = ((configDataCliqueManual != null) ? ConfigDataUtils._0024kGb(configDataCliqueManual.NameStrKey) : string.Empty);
+		m_groupNameText.text = ((configDataCliqueManual != null) ? ConfigDataUtils._0024MGb(configDataCliqueManual.NameStrKey) : string.Empty);
 		if (configDataCharacterInfo != null)
 		{
 			m_headImage.enabled = true;
 			m_headImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo().Head);
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		}
 		else
 		{

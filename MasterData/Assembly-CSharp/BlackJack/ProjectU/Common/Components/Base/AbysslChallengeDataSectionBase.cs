@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class AbysslChallengeDataSectionBase : DataSection
 {
-	private readonly List<IAbysslChallengeLevelBase> _0024bqb = new List<IAbysslChallengeLevelBase>();
+	private readonly List<IAbysslChallengeLevelBase> _0024XSb = new List<IAbysslChallengeLevelBase>();
 
 	public int m_sweepAvailableCount;
 
 	[CompilerGenerated]
-	private AbyssChallengeRoundInfo _0024Bqb;
+	private AbyssChallengeRoundInfo _0024ySb;
 
 	[CompilerGenerated]
-	private int _0024cqb;
+	private int _0024YSb;
 
 	public Dictionary<int, int> m_boss2RankP1 = new Dictionary<int, int>();
 
@@ -22,12 +22,12 @@ public abstract class AbysslChallengeDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Bqb;
+			return _0024ySb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Bqb = value;
+			_0024ySb = value;
 		}
 	}
 
@@ -36,16 +36,16 @@ public abstract class AbysslChallengeDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024cqb;
+			return _0024YSb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cqb = value;
+			_0024YSb = value;
 		}
 	}
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_AbysslChallenge;
 	}
@@ -53,34 +53,34 @@ public abstract class AbysslChallengeDataSectionBase : DataSection
 	public override void ClearInitedData()
 	{
 		base.ClearInitedData();
-		_0024bqb.Clear();
+		_0024XSb.Clear();
 		CurRoundInfo = null;
 	}
 
-	protected virtual bool _0024eEE(AbysslChallengeLevelBase _1)
+	protected virtual bool _0024ULE(AbysslChallengeLevelBase _1)
 	{
-		if (_0024bqb.Contains(_1))
+		if (_0024XSb.Contains(_1))
 		{
 			return false;
 		}
-		_1._0024Frc(() =>
+		_1._0024AVc(() =>
 		{
-			_0024scd();
+			_0024uGd();
 		});
-		_0024bqb.Add(_1);
+		_0024XSb.Add(_1);
 		return true;
 	}
 
-	public IEnumerable<T> _0024tPc<T>() where T : IAbysslChallengeLevelBase
+	public IEnumerable<T> _0024ouc<T>() where T : IAbysslChallengeLevelBase
 	{
-		foreach (IAbysslChallengeLevelBase item in _0024bqb)
+		foreach (IAbysslChallengeLevelBase item in _0024XSb)
 		{
 			yield return (T)item;
 		}
 	}
 
-	public T _0024TPc<T>(int _1) where T : IAbysslChallengeLevelBase
+	public T _0024Ouc<T>(int _1) where T : IAbysslChallengeLevelBase
 	{
-		return (T)_0024bqb.Find((IAbysslChallengeLevelBase abysslChallengeLevelBase) => abysslChallengeLevelBase._0024iEE() == _1);
+		return (T)_0024XSb.Find((IAbysslChallengeLevelBase abysslChallengeLevelBase) => abysslChallengeLevelBase._0024YLE() == _1);
 	}
 }

@@ -14,7 +14,7 @@ public class CTriditionalStyleStatisticsInfo
 
 	public int TotalScore;
 
-	public CTriditionalStyleStatisticsInfo _0024veb()
+	public CTriditionalStyleStatisticsInfo _0024Web()
 	{
 		return new CTriditionalStyleStatisticsInfo
 		{

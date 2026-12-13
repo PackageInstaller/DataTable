@@ -59,7 +59,7 @@ public class GuildBattleScoreRankingItemUIController : UIControllerBase
 			_ => "Other", 
 		}));
 		m_rankNumStateCtrl.SetToUIStateExtra(text);
-		m_rankNumText.text = ((!flag) ? (_1 + 1).ToString() : ConfigDataUtils._0024KGb(StringTableId.StringTableId_None));
+		m_rankNumText.text = ((!flag) ? (_1 + 1).ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_None));
 		m_nameText.text = m_guildInfo.GuildInfo.GuildName;
 		m_scoreText.text = m_guildInfo.Score.ToString();
 		m_distanceStateCtrl.SetToUIStateExtra((m_guildInfo.ReachDestinationTime == DateTime.MaxValue) ? "Value" : "Reached");

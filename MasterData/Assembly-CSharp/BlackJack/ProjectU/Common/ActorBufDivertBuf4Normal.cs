@@ -10,27 +10,27 @@ public abstract class ActorBufDivertBuf4Normal : ActorBufDivertBuf
 		m_bufFlow = m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024qGC()
+	protected override int _0024MlC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024QGC()
+	protected override int _0024nlC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024rGC()
+	protected override int _0024NlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024RGC()
+	protected override int _0024olC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override int _0024sGC()
+	protected override int _0024OlC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -39,7 +39,7 @@ public abstract class ActorBufDivertBuf4Normal : ActorBufDivertBuf
 		return -1;
 	}
 
-	protected override int _0024SGC()
+	protected override int _0024plC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -48,7 +48,7 @@ public abstract class ActorBufDivertBuf4Normal : ActorBufDivertBuf
 		return -1;
 	}
 
-	protected override int _0024tGC()
+	protected override int _0024PlC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{

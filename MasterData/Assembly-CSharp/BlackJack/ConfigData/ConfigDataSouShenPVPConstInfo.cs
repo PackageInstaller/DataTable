@@ -363,7 +363,7 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string MatchDescStrKey
@@ -378,7 +378,7 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		}
 	}
 
-	public string MatchDesc => ConfigDataUtils._0024kGb(MatchDescStrKey);
+	public string MatchDesc => ConfigDataUtils._0024MGb(MatchDescStrKey);
 
 	public bool IsMatchmakingOpen(DateTime _1)
 	{

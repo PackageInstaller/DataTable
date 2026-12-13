@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStatistics>
 {
 	[CompilerGenerated]
-	private int _0024yZ;
+	private int _0024baA;
 
 	[CompilerGenerated]
-	private int _0024YZ;
+	private int _0024BaA;
 
 	[CompilerGenerated]
-	private int _0024zZ;
+	private int _0024caA;
 
 	[CompilerGenerated]
-	private int _0024ZZ;
+	private int _0024CaA;
 
 	[CompilerGenerated]
-	private Grid2D _0024aaA;
+	private Grid2D _0024daA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024yZ;
+			return _0024baA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yZ = value;
+			_0024baA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024YZ;
+			return _0024BaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YZ = value;
+			_0024BaA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024zZ;
+			return _0024caA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zZ = value;
+			_0024caA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZZ;
+			return _0024CaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZZ = value;
+			_0024CaA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024aaA;
+			return _0024daA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aaA = value;
+			_0024daA = value;
 		}
 	}
 

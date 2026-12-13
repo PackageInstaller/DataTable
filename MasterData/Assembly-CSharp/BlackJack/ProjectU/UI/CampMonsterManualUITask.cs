@@ -159,7 +159,7 @@ public sealed class CampMonsterManualUITask(string _1) : UITask(typeof(CampDiary
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		int num = m_playerContext.GamePlayer._0024VgD();
+		int num = m_playerContext.GamePlayer._0024ulD();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
 		if (configDataPlayerCampLevelInfo != null)
 		{
@@ -168,7 +168,7 @@ public sealed class CampMonsterManualUITask(string _1) : UITask(typeof(CampDiary
 		}
 		if (m_curMode == DiaryUIMode.Memory)
 		{
-			int num2 = m_playerContext.GamePlayer._0024oYd();
+			int num2 = m_playerContext.GamePlayer._0024LDD();
 			int count = ConfigDataLoader.Instance.GetAllConfigDataCampDiaryMemory().Values.Count;
 			num2 = ((num2 > count) ? count : num2);
 			ConfigDataCampDiaryMemory configDataCampDiaryMemory = ConfigDataLoader.Instance.GetConfigDataCampDiaryMemory(num2);
@@ -307,7 +307,7 @@ public sealed class CampMonsterManualUITask(string _1) : UITask(typeof(CampDiary
 		RedPointComponent[] componentsInChildren = m_mainCtrl.GetComponentsInChildren<RedPointComponent>();
 		for (int i = 0; i < componentsInChildren.Length; i++)
 		{
-			componentsInChildren[i]._0024cpb();
+			componentsInChildren[i]._0024Fpb();
 		}
 	}
 

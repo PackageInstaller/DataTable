@@ -12,7 +12,7 @@ public static class ConfigDataMonsterManualReflection
 
 	static ConfigDataMonsterManualReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch1Db25maWdEYXRhTW9uc3Rlck1hbnVhbC5wcm90bxIUQmxhY2tKYWNrLkNv\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\n            bmUucHJvdG8iMwoXQ29uZmlnRGF0YU1vbnN0ZXJNYW51YWwSCgoCSUQYAiAB\n            KAUSDAoEUmFjZRgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch1Db25maWdEYXRhTW9uc3Rlck1hbnVhbC5wcm90bxIUQmxhY2tKYWNrLkNv\r\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\r\n            bmUucHJvdG8iMwoXQ29uZmlnRGF0YU1vbnN0ZXJNYW51YWwSCgoCSUQYAiAB\r\n            KAUSDAoEUmFjZRgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -283,7 +283,7 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -298,7 +298,7 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateBufInfo()

@@ -175,9 +175,9 @@ internal class GamePlotEntranceUIController : UIControllerBase
 			RedPointComponent redPoint = m_subEntranceCtrls.get_Item(_1).get_Item(j).m_redPoint;
 			if (redPoint != null)
 			{
-				redPoint._0024Dpb(0, tabCatalogInfoIdByTabIdx, _1: false);
-				redPoint._0024Dpb(1, num, _1: false);
-				redPoint._0024cpb();
+				redPoint._0024hpb(0, tabCatalogInfoIdByTabIdx, _1: false);
+				redPoint._0024hpb(1, num, _1: false);
+				redPoint._0024Fpb();
 			}
 		}
 		m_subEntryState.SetToUIStateExtra("Show");
@@ -209,8 +209,8 @@ internal class GamePlotEntranceUIController : UIControllerBase
 			if (component != null)
 			{
 				int tabCatalogInfoIdByTabIdx = GamePlotUtil.GetTabCatalogInfoIdByTabIdx(i);
-				component._0024Dpb(0, tabCatalogInfoIdByTabIdx);
-				component._0024cpb();
+				component._0024hpb(0, tabCatalogInfoIdByTabIdx);
+				component._0024Fpb();
 			}
 		}
 		if (_1 < BgStates.Count)

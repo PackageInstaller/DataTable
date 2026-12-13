@@ -6,29 +6,29 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateGameInfo
 {
 	[CompilerGenerated]
-	private int _0024ISA;
+	private int _0024ttA;
 
 	[CompilerGenerated]
-	private int _0024jSA;
+	private int _0024TtA;
 
 	[CompilerGenerated]
-	private int _0024JSA;
+	private int _0024utA;
 
 	public List<TearlessGateLevelInfo> LevelInfos = new List<TearlessGateLevelInfo>();
 
 	[CompilerGenerated]
-	private int _0024kSA;
+	private int _0024UtA;
 
 	[CompilerGenerated]
-	private int _0024KSA;
+	private int _0024vtA;
 
 	public Dictionary<int, TearlessGateLevelExtraInfo> Level2ExtraInfo = new Dictionary<int, TearlessGateLevelExtraInfo>();
 
 	[CompilerGenerated]
-	private int _0024lSA;
+	private int _0024VtA;
 
 	[CompilerGenerated]
-	private int _0024LSA;
+	private int _0024wtA;
 
 	public HashSet<int> DeadCharIds = new HashSet<int>();
 
@@ -39,24 +39,24 @@ public class TearlessGateGameInfo
 	public Dictionary<int, TearlessGateStatInfo> LevelStatInfo = new Dictionary<int, TearlessGateStatInfo>();
 
 	[CompilerGenerated]
-	private TearlessGateResidentShopInfo _0024mSA;
+	private TearlessGateResidentShopInfo _0024WtA;
 
 	public List<int> UsedFaBaoList = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024MSA;
+	private int _0024xtA;
 
 	public int GameConfId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ISA;
+			return _0024ttA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ISA = value;
+			_0024ttA = value;
 		}
 	}
 
@@ -65,12 +65,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jSA;
+			return _0024TtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jSA = value;
+			_0024TtA = value;
 		}
 	}
 
@@ -79,12 +79,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JSA;
+			return _0024utA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JSA = value;
+			_0024utA = value;
 		}
 	}
 
@@ -93,12 +93,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kSA;
+			return _0024UtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kSA = value;
+			_0024UtA = value;
 		}
 	}
 
@@ -107,12 +107,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KSA;
+			return _0024vtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KSA = value;
+			_0024vtA = value;
 		}
 	}
 
@@ -121,12 +121,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lSA;
+			return _0024VtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lSA = value;
+			_0024VtA = value;
 		}
 	}
 
@@ -135,12 +135,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LSA;
+			return _0024wtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LSA = value;
+			_0024wtA = value;
 		}
 	}
 
@@ -149,12 +149,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mSA;
+			return _0024WtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mSA = value;
+			_0024WtA = value;
 		}
 	}
 
@@ -163,12 +163,12 @@ public class TearlessGateGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MSA;
+			return _0024xtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MSA = value;
+			_0024xtA = value;
 		}
 	}
 }

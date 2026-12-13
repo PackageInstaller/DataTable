@@ -26,51 +26,51 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		_0024YJ = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		int num = _0024YJC();
+		int num = _0024voC();
 		_0024ak = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(num);
-		_0024Ak = m_owner._0024qcd();
+		_0024Ak = m_owner._0024sGd();
 		_0024zJ = new CharacterInnerPowerPropertiesProvider(num);
-		_0024zJ._0024WAb(_0024YJ._0024RnC());
-		_0024PV(_0024zJ);
+		_0024zJ._0024yAb(_0024YJ._0024ORC());
+		_0024pV(_0024zJ);
 		_0024ZJ = new CharacterInnerForcePropertiesProvider();
-		_0024ZJ._0024vAb(_0024YJ._0024snC());
-		_0024PV(_0024ZJ);
-		m_owner._0024Ocd()._0024zJC(this);
-		m_owner._0024lAC()._0024zJC(this);
-		m_owner._0024pcd()._0024gjC(this);
+		_0024ZJ._0024WAb(_0024YJ._0024pRC());
+		_0024pV(_0024ZJ);
+		m_owner._0024QGd()._0024VoC(this);
+		m_owner._0024hfC()._0024VoC(this);
+		m_owner._0024rGd()._0024CNC(this);
 		return true;
 	}
 
-	public void _0024UJC(InnerPowerBranch _1, int _1)
+	public void _0024roC(InnerPowerBranch _1, int _1)
 	{
-		_0024zJ._0024xAb(_0024YJ._0024RnC());
+		_0024zJ._0024YAb(_0024YJ._0024ORC());
 		if (_0024bk != null)
 		{
 			_0024bk();
 		}
 	}
 
-	public int _0024zfC()
+	public int _0024VJC()
 	{
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_InnerPowerInitialLevelUpperLimit;
 		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		foreach (ConfigDataInnerPowerUnitInfo item in _0024xv(InnerPowerUnitType.InnerPowerUnitType_WeaponLevel))
+		foreach (ConfigDataInnerPowerUnitInfo item in _0024Wv(InnerPowerUnitType.InnerPowerUnitType_WeaponLevel))
 		{
 			num = Math.Max(num, item.WeaponLevel);
 		}
 		return num;
 	}
 
-	public List<int> _0024ZfC()
+	public List<int> _0024wJC()
 	{
 		List<int> list = null;
-		foreach (ConfigDataInnerPowerUnitInfo item in _0024AFC())
+		foreach (ConfigDataInnerPowerUnitInfo item in _0024xJC())
 		{
 			int battleAssistId = item.BattleAssistId;
 			if (battleAssistId > 0)
@@ -89,9 +89,9 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		return list;
 	}
 
-	public bool _0024aFC()
+	public bool _0024WJC()
 	{
-		foreach (ConfigDataInnerPowerUnitInfo item in _0024AFC())
+		foreach (ConfigDataInnerPowerUnitInfo item in _0024xJC())
 		{
 			if (item.BattleAssistId > 0)
 			{
@@ -101,12 +101,12 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		return false;
 	}
 
-	public List<ConfigDataInnerPowerUnitInfo> _0024AFC()
+	public List<ConfigDataInnerPowerUnitInfo> _0024xJC()
 	{
 		List<ConfigDataInnerPowerUnitInfo> list = new List<ConfigDataInnerPowerUnitInfo>();
 		foreach (KeyValuePair<InnerPowerBranch, List<ConfigDataInnerPowerUnitInfo>> branch2Unit in _0024ak.Branch2Units)
 		{
-			int num = _0024YJ._0024RnC().get_Item(branch2Unit.Key);
+			int num = _0024YJ._0024ORC().get_Item(branch2Unit.Key);
 			foreach (ConfigDataInnerPowerUnitInfo item in branch2Unit.Value)
 			{
 				if (item.NeedCharLevel <= num)
@@ -118,11 +118,11 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		return list;
 	}
 
-	public IEnumerable<int> _0024vJC(bool _1, bool _1 = false)
+	public IEnumerable<int> _0024RoC(bool _1, bool _1 = false)
 	{
 		List<int> list = new List<int>(20);
 		List<int> list2 = new List<int>(20);
-		Dictionary<InnerPowerBranch, int> dictionary = _0024YJ._0024RnC();
+		Dictionary<InnerPowerBranch, int> dictionary = _0024YJ._0024ORC();
 		foreach (InnerPowerSkillInfo skill in _0024ak.Skills)
 		{
 			if (skill.Main <= dictionary.get_Item(InnerPowerBranch.InnerPowerBranch_Main) && skill.S1 <= dictionary.get_Item(InnerPowerBranch.InnerPowerBranch_Support1) && skill.S2 <= dictionary.get_Item(InnerPowerBranch.InnerPowerBranch_Support2))
@@ -137,10 +137,10 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 				}
 			}
 		}
-		for (int num = _0024Ak._0024wDC(); num >= 0; num--)
+		for (int num = _0024Ak._0024RiC(); num >= 0; num--)
 		{
 			bool flag = false;
-			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _0024Ak._0024xDC(num);
+			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _0024Ak._0024SiC(num);
 			if (configDataWeaponGradeInfo != null)
 			{
 				if (configDataWeaponGradeInfo.BeReplaceIsActive && list.Contains(configDataWeaponGradeInfo.BeReplaceSkillId))
@@ -166,8 +166,8 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 				}
 			}
 		}
-		list.AddRange(_0024Xv(_1: true, _1));
-		list2.AddRange(_0024Xv(_1: false, _1));
+		list.AddRange(_0024xv(_1: true, _1));
+		list2.AddRange(_0024xv(_1: false, _1));
 		if (!_1)
 		{
 			return list2;
@@ -175,30 +175,30 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		return list;
 	}
 
-	public void _0024VJC(Dictionary<PropertiesId, int> _1)
+	public void _0024soC(Dictionary<PropertiesId, int> _1)
 	{
-		_0024ZJ._0024wAb(_1);
+		_0024ZJ._0024XAb(_1);
 		if (_0024Bk != null)
 		{
 			_0024Bk();
 		}
 	}
 
-	public bool _0024bFC()
+	public bool _0024XJC()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_InnerForcePointMax);
-		return _0024YJ._0024tnC() >= configDataConfigableConstInt;
+		return _0024YJ._0024qRC() >= configDataConfigableConstInt;
 	}
 
-	public ConfigDataInnerForceArcaneSkillInfo _0024BFC(int _1)
+	public ConfigDataInnerForceArcaneSkillInfo _0024yJC(int _1)
 	{
-		int num = _0024YJC();
+		int num = _0024voC();
 		return ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(num, _1);
 	}
 
-	public bool _0024cFC()
+	public bool _0024YJC()
 	{
-		int num = _0024YJC();
+		int num = _0024voC();
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(num);
 		if (configDataInnerForceCharacterInfo == null)
 		{
@@ -207,32 +207,32 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		return configDataInnerForceCharacterInfo.ArcaneSkills.Count > 0;
 	}
 
-	public void _0024wJC(Action _1)
+	public void _0024SoC(Action _1)
 	{
 		_0024bk = (Action)Delegate.Combine(_0024bk, _1);
 	}
 
-	public void _0024WJC(Action _1)
+	public void _0024toC(Action _1)
 	{
 		_0024Bk = (Action)Delegate.Combine(_0024Bk, _1);
 	}
 
-	public IEnumerable<int> _0024xJC(bool _1)
+	public IEnumerable<int> _0024ToC(bool _1)
 	{
-		return _0024YJ._0024SnC(_1);
+		return _0024YJ._0024PRC(_1);
 	}
 
-	public Dictionary<InnerPowerBranch, int> _0024XJC()
+	public Dictionary<InnerPowerBranch, int> _0024uoC()
 	{
-		return _0024YJ._0024RnC();
+		return _0024YJ._0024ORC();
 	}
 
-	public int _0024yJC()
+	public int _0024UoC()
 	{
-		return _0024YJ._0024tnC();
+		return _0024YJ._0024qRC();
 	}
 
-	public List<ConfigDataInnerPowerUnitInfo> _0024xv(InnerPowerUnitType _1)
+	public List<ConfigDataInnerPowerUnitInfo> _0024Wv(InnerPowerUnitType _1)
 	{
 		List<ConfigDataInnerPowerUnitInfo> list = new List<ConfigDataInnerPowerUnitInfo>();
 		if (_0024ak == null)
@@ -241,7 +241,7 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		}
 		foreach (KeyValuePair<InnerPowerBranch, List<ConfigDataInnerPowerUnitInfo>> branch2Unit in _0024ak.Branch2Units)
 		{
-			int num = _0024YJ._0024RnC().get_Item(branch2Unit.Key);
+			int num = _0024YJ._0024ORC().get_Item(branch2Unit.Key);
 			foreach (ConfigDataInnerPowerUnitInfo item in branch2Unit.Value)
 			{
 				if (item.UnitType == _1 && item.NeedCharLevel <= num)
@@ -253,14 +253,14 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		return list;
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.InnerPower;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
-		List<ConfigDataInnerPowerUnitInfo> list = _0024xv(InnerPowerUnitType.InnerPowerUnitType_Buff);
+		List<ConfigDataInnerPowerUnitInfo> list = _0024Wv(InnerPowerUnitType.InnerPowerUnitType_Buff);
 		if (list.Count == 0)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
@@ -273,14 +273,14 @@ public class CommonActorCompInnerPower : ActorCompPropertiesProvider, ICommonAct
 		return list2;
 	}
 
-	protected virtual int _0024YJC()
+	protected virtual int _0024voC()
 	{
-		return m_owner._0024Qcd()._0024QeC();
+		return m_owner._0024SGd()._0024MIC();
 	}
 
-	private IEnumerable<int> _0024Xv(bool _1, bool _1 = false)
+	private IEnumerable<int> _0024xv(bool _1, bool _1 = false)
 	{
-		List<int> list = new List<int>(_0024YJ._0024SnC(_1));
+		List<int> list = new List<int>(_0024YJ._0024PRC(_1));
 		if (_1)
 		{
 			return list;

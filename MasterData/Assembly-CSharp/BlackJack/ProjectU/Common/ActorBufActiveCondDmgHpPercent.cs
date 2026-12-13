@@ -16,9 +16,9 @@ public class ActorBufActiveCondDmgHpPercent : ActorBufActiveCondBase
 		_0024KG = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		return PropertyCompare._0024mf((PropertyCompare.CompareOperator)_0024kG, battleActorChar._0024pBC().HpPercent, _0024KG);
+		return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_0024kG, battleActorChar._0024KgC().HpPercent, _0024KG);
 	}
 }

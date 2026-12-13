@@ -52,7 +52,7 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 
 	public static TreasureBoxAutoDecomposeUITask TryStartUITaskFromWorldCamp()
 	{
-		if (GameStaticVar.gamePlayer._0024LUd(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) || !HaveDecomposeTreasureBox())
+		if (GameStaticVar.gamePlayer._0024Vzd(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) || !HaveDecomposeTreasureBox())
 		{
 			return null;
 		}
@@ -63,7 +63,7 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 	{
 		foreach (int key in ConfigDataLoader.Instance.GetAllConfigDataTreasureBoxAutoDecomposeInfo().Keys)
 		{
-			if (GameStaticVar.gamePlayer._0024MOd(key, ItemType.ItemType_Item) > 0)
+			if (GameStaticVar.gamePlayer._0024Qtd(key, ItemType.ItemType_Item) > 0)
 			{
 				return true;
 			}
@@ -100,12 +100,12 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 	{
 		m_bagTreasureBoxItems.Clear();
 		m_previewDecomposedItems.Clear();
-		GameStaticVar.gamePlayer._0024NdD(out m_bagTreasureBoxItems, out var );
+		GameStaticVar.gamePlayer._0024miD(out m_bagTreasureBoxItems, out var );
 		foreach (ItemInfo item in )
 		{
 			m_previewDecomposedItems.Add(item.Clone());
 		}
-		m_previewDecomposedItems = BagItemHelper._0024qKB(m_previewDecomposedItems).ToList();
+		m_previewDecomposedItems = BagItemHelper._0024pLB(m_previewDecomposedItems).ToList();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -146,7 +146,7 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		GameStaticVar.gamePlayer._0024NUd(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose);
+		GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose);
 	}
 
 	private void OnAutoDecomposeConfirm(bool _1)
@@ -160,7 +160,7 @@ public sealed class TreasureBoxAutoDecomposeUITask(string _1) : UITask(typeof(Tr
 		{
 			if (treasureBoxAutoDecomposeNetTask.Result == 0)
 			{
-				ShowRewardUITask.StartUITask((from bagItem in BagItemHelper._0024NKB(treasureBoxAutoDecomposeNetTask.RewardItems)
+				ShowRewardUITask.StartUITask((from bagItem in BagItemHelper._0024MLB(treasureBoxAutoDecomposeNetTask.RewardItems)
 					orderby ConfigDataLoader.Instance.GetConfigDataItemInfo(bagItem.m_itemId)?.RewardSortIndex ?? 0 descending
 					select bagItem).ToList());
 				CloseUI(_1: true);

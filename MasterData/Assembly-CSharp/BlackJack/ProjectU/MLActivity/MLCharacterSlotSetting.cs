@@ -49,7 +49,7 @@ public class MLCharacterSlotSetting : MonoBehaviour
 		if (!string.IsNullOrEmpty(IdleAnimation))
 		{
 			mCharacterShow.AniPlayer.MaintainAnimation = IdleAnimation;
-			mCharacterShow.AniPlayer._0024HNb();
+			mCharacterShow.AniPlayer._0024lNb();
 		}
 	}
 
@@ -83,7 +83,7 @@ public class MLCharacterSlotSetting : MonoBehaviour
 	{
 		if (!string.IsNullOrEmpty(UnLockAnimation))
 		{
-			mCharacterShow.AniPlayer._0024GNb(UnLockAnimation);
+			mCharacterShow.AniPlayer._0024kNb(UnLockAnimation);
 		}
 	}
 

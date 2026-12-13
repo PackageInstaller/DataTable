@@ -185,7 +185,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 	{
 		if (CanAction(_1: false) && m_spareHeros.Count == 0)
 		{
-			m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StringTable_NoNeedAdjustHero), OnDialogEmptySpareTeamOkCallback);
+			m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_NoNeedAdjustHero), OnDialogEmptySpareTeamOkCallback);
 		}
 	}
 
@@ -195,7 +195,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 		{
 			return;
 		}
-		m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StringTable_ConfirmAdjustHero), () =>
+		m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_ConfirmAdjustHero), () =>
 		{
 			m_msgBoxId = 0;
 			if (Singleton<PeakArenaManager>.HasInstance)

@@ -13,16 +13,16 @@ public class ActorBufReviveAfterDeadWithSlaver : ActorBufTriggerable
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (m_owner._0024dBC() > 0)
+		if (m_owner._0024zFC() > 0)
 		{
-			FightCtx fightCtx = m_owner._0024OBC();
+			FightCtx fightCtx = m_owner._0024kgC();
 			AttackEffectInfo attackEffectInfo = null;
 			AttackInfo currentAttackInfo = fightCtx.CurrentAttackInfo;
 			if (currentAttackInfo != null)
 			{
-				AttackEffectInfo attackEffectInfo2 = currentAttackInfo._0024vyA(m_owner);
+				AttackEffectInfo attackEffectInfo2 = currentAttackInfo._0024WyA(m_owner);
 				if (attackEffectInfo2 != null && attackEffectInfo2.m_damageInfo != null && (attackEffectInfo2.m_damageInfo.m_damageFlag & 8) != 0)
 				{
 					attackEffectInfo = attackEffectInfo2;
@@ -32,7 +32,7 @@ public class ActorBufReviveAfterDeadWithSlaver : ActorBufTriggerable
 			{
 				foreach (KeyValuePair<int, AttackInfo> mapPassiveSkillAttackInfo in fightCtx.MapPassiveSkillAttackInfos)
 				{
-					AttackEffectInfo attackEffectInfo3 = mapPassiveSkillAttackInfo.Value._0024vyA(m_owner);
+					AttackEffectInfo attackEffectInfo3 = mapPassiveSkillAttackInfo.Value._0024WyA(m_owner);
 					if (attackEffectInfo3 != null && attackEffectInfo3.m_damageInfo != null && (attackEffectInfo3.m_damageInfo.m_damageFlag & 8) != 0)
 					{
 						attackEffectInfo = attackEffectInfo3;
@@ -48,89 +48,89 @@ public class ActorBufReviveAfterDeadWithSlaver : ActorBufTriggerable
 		return false;
 	}
 
-	protected override bool _0024uFC()
+	protected override bool _0024QkC()
 	{
 		return true;
 	}
 
-	protected override void _0024EgC()
+	protected override void _0024bKC()
 	{
-		base._0024EgC();
+		base._0024bKC();
 		IsBreakWhenOwnerIsDead = false;
 	}
 
-	public override bool _0024hgC()
+	public override bool _0024DKC()
 	{
-		ForceActive = base._0024CgC();
+		ForceActive = base._0024zkC();
 		return ForceActive;
 	}
 
-	public override bool _0024CgC()
+	public override bool _0024zkC()
 	{
 		return ForceActive;
 	}
 
-	public override bool _0024UFC()
+	public override bool _0024rkC()
 	{
-		if (!base._0024UFC())
+		if (!base._0024rkC())
 		{
 			return false;
 		}
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024tNC();
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024qsC();
 		int num = 0;
-		foreach (BattleActorChar item in battleActorEnv._0024NqC())
+		foreach (BattleActorChar item in battleActorEnv._0024qUC())
 		{
-			if (_0024qR(item))
+			if (_0024PR(item))
 			{
 				num++;
 			}
 		}
-		if (num >= _0024rR())
+		if (num >= _0024QR())
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected bool _0024qR(BattleActorChar _1)
+	protected bool _0024PR(BattleActorChar _1)
 	{
-		if (_1._0024QbC())
+		if (_1._0024MFC())
 		{
 			return false;
 		}
-		if (_1._0024sEC())
+		if (_1._0024ojC())
 		{
 			return false;
 		}
-		if (_1.MasterID != m_owner._0024EbC())
+		if (_1.MasterID != m_owner._0024AFC())
 		{
 			return false;
 		}
-		if (!_1._0024FcC(FightLogicFlag.FightLogicFlag_ReviveMaster))
+		if (!_1._0024bGC(FightLogicFlag.FightLogicFlag_ReviveMaster))
 		{
 			return false;
 		}
-		int num = _0024RR();
-		if (num > 0 && Grid2D._0024YEb(_1._0024pbC(), m_owner._0024pbC()) > num)
+		int num = _0024rR();
+		if (num > 0 && Grid2D._0024afb(_1._0024lFC(), m_owner._0024lFC()) > num)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		int num = m_owner._0024dBC();
+		int num = m_owner._0024zFC();
 		if (num <= 0)
 		{
 			return;
 		}
-		FightCtx fightCtx = m_owner._0024OBC();
+		FightCtx fightCtx = m_owner._0024kgC();
 		AttackEffectInfo attackEffectInfo = null;
 		AttackInfo currentAttackInfo = fightCtx.CurrentAttackInfo;
 		if (currentAttackInfo != null)
 		{
-			AttackEffectInfo attackEffectInfo2 = currentAttackInfo._0024vyA(m_owner);
+			AttackEffectInfo attackEffectInfo2 = currentAttackInfo._0024WyA(m_owner);
 			if (attackEffectInfo2 != null && attackEffectInfo2.m_damageInfo != null && (attackEffectInfo2.m_damageInfo.m_damageFlag & 8) != 0)
 			{
 				attackEffectInfo = attackEffectInfo2;
@@ -140,7 +140,7 @@ public class ActorBufReviveAfterDeadWithSlaver : ActorBufTriggerable
 		{
 			foreach (KeyValuePair<int, AttackInfo> mapPassiveSkillAttackInfo in fightCtx.MapPassiveSkillAttackInfos)
 			{
-				AttackEffectInfo attackEffectInfo3 = mapPassiveSkillAttackInfo.Value._0024vyA(m_owner);
+				AttackEffectInfo attackEffectInfo3 = mapPassiveSkillAttackInfo.Value._0024WyA(m_owner);
 				if (attackEffectInfo3 != null && attackEffectInfo3.m_damageInfo != null && (attackEffectInfo3.m_damageInfo.m_damageFlag & 8) != 0)
 				{
 					attackEffectInfo = attackEffectInfo3;
@@ -154,16 +154,16 @@ public class ActorBufReviveAfterDeadWithSlaver : ActorBufTriggerable
 		}
 		attackEffectInfo.m_damageInfo.m_damageFlag &= -17;
 		attackEffectInfo.m_damageInfo.m_damageFlag &= -9;
-		double num2 = (double)num * (double)_0024QR() / 10000.0;
+		double num2 = (double)num * (double)_0024qR() / 10000.0;
 		int num3 = Math.Max(1, (int)num2);
 		m_owner._0024li(num3, _0024wK());
-		m_owner._0024PBC();
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024tNC();
-		int num4 = _0024rR();
+		m_owner._0024lgC();
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024qsC();
+		int num4 = _0024QR();
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorChar item in battleActorEnv._0024NqC())
+		foreach (BattleActorChar item in battleActorEnv._0024qUC())
 		{
-			if (_0024qR(item))
+			if (_0024PR(item))
 			{
 				list.Add(item);
 			}
@@ -175,29 +175,29 @@ public class ActorBufReviveAfterDeadWithSlaver : ActorBufTriggerable
 			{
 				return num6;
 			}
-			int num7 = Grid2D._0024YEb(battleActorChar._0024pbC(), m_owner._0024pbC());
-			int num8 = Grid2D._0024YEb(battleActorChar2._0024pbC(), m_owner._0024pbC());
+			int num7 = Grid2D._0024afb(battleActorChar._0024lFC(), m_owner._0024lFC());
+			int num8 = Grid2D._0024afb(battleActorChar2._0024lFC(), m_owner._0024lFC());
 			int num9 = num7 - num8;
-			return (num9 != 0) ? num9 : (battleActorChar._0024EbC() - battleActorChar2._0024EbC());
+			return (num9 != 0) ? num9 : (battleActorChar._0024AFC() - battleActorChar2._0024AFC());
 		});
 		for (int num5 = 0; num5 < num4 && num5 < list.Count; num5++)
 		{
-			list.get_Item(num5)._0024SEC();
-			list.get_Item(num5)._0024oab(list.get_Item(num5), true);
+			list.get_Item(num5)._0024OjC();
+			list.get_Item(num5)._0024Pab(list.get_Item(num5), true);
 		}
 	}
 
-	protected int _0024QR()
+	protected int _0024qR()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024rR()
+	protected int _0024QR()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024RR()
+	protected int _0024rR()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{

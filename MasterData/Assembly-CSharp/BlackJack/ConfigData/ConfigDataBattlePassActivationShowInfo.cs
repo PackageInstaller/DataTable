@@ -130,7 +130,7 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TextShowStrKey
@@ -145,7 +145,7 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 		}
 	}
 
-	public string TextShow => ConfigDataUtils._0024kGb(TextShowStrKey);
+	public string TextShow => ConfigDataUtils._0024MGb(TextShowStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattlePassActivationShowInfo()

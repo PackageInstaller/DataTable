@@ -60,7 +60,7 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 		}
 	}
 
-	public string LoadingTitleText => ConfigDataUtils._0024kGb(LoadingTitleTextStrKey);
+	public string LoadingTitleText => ConfigDataUtils._0024MGb(LoadingTitleTextStrKey);
 
 	[DebuggerNonUserCode]
 	public string LoadingDescTextStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataLoadingTextInfo : IMessage<ConfigDataLoadingTextIn
 		}
 	}
 
-	public string LoadingDescText => ConfigDataUtils._0024kGb(LoadingDescTextStrKey);
+	public string LoadingDescText => ConfigDataUtils._0024MGb(LoadingDescTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataLoadingTextInfo()

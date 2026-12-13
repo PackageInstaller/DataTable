@@ -247,7 +247,7 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			souShenCardDetailSkillUIController.EventOnSkillItemClick = (Action<SouShenCardDetailSkillUIController>)Delegate.Combine(souShenCardDetailSkillUIController.EventOnSkillItemClick, new Action<SouShenCardDetailSkillUIController>(OnSkillItemClick));
 		}
 		int _3 = 0;
-		bool flag = !CheckSkillConflictLocal(m_characterInfo._0024FXd(), _1, out _3);
+		bool flag = !CheckSkillConflictLocal(m_characterInfo._0024PcD(), _1, out _3);
 		bool flag2 = m_selectedActiveSkills.Contains(_1) || m_selectedPassiveSkill.Contains(_1);
 		SkillStatus skillStatus = ((!(flag | flag2)) ? SkillStatus.Unlocked : SkillStatus.Learned);
 		souShenCardDetailSkillUIController.UpdateItem(_1, _1, skillStatus);
@@ -305,7 +305,7 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 
 	private void UpdateSkillCost()
 	{
-		m_costText.text = (m_characterInfo._0024GXd() / 100).ToString();
+		m_costText.text = (m_characterInfo._0024QcD() / 100).ToString();
 	}
 
 	private void OnSkillItemClick(SouShenCardDetailSkillUIController _1)
@@ -349,7 +349,7 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChooseOneShill);
 			return;
 		}
-		int num = m_characterInfo._0024FXd();
+		int num = m_characterInfo._0024PcD();
 		int skillId = m_curSkillItemCtrl.SkillId;
 		SkillTypeEnum skillType = m_curSkillItemCtrl.SkillType;
 		bool flag = IsInSelect(skillId, skillType);
@@ -358,7 +358,7 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 
 	private bool CanSelectSkill(int _1, SkillTypeEnum _1, bool _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024BzD(m_groupId, m_characterInfo._0024FXd(), _1, _1 == SkillTypeEnum.PositiveSkill, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Zee(m_groupId, m_characterInfo._0024PcD(), _1, _1 == SkillTypeEnum.PositiveSkill, _1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return false;
@@ -383,7 +383,7 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 				_1 = 13822;
 				return false;
 			}
-			if (CheckSkillConflictLocal(m_characterInfo._0024FXd(), _1, out _1))
+			if (CheckSkillConflictLocal(m_characterInfo._0024PcD(), _1, out _1))
 			{
 				return false;
 			}
@@ -411,7 +411,7 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 					num2 = configDataPassiveSkillInfo.SkillPointsCost;
 				}
 			}
-			if ((configDataSouShenCardInfo.InitCost + (m_characterInfo._0024LIB() + num2) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
+			if ((configDataSouShenCardInfo.InitCost + (m_characterInfo._0024XjB() + num2) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
 			{
 				_1 = 13823;
 				return false;
@@ -497,10 +497,10 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			list.Remove(_1);
 		}
 		Singleton<SouShenLocalDataManager>.Instance.SaveLocalCharCardSkill(m_cardId, list);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_characterInfo._0024FXd());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_characterInfo._0024PcD());
 		if (staticActor != null)
 		{
-			m_characterInfo._0024kIB(staticActor, list);
+			m_characterInfo._0024wjB(staticActor, list);
 		}
 		UpdateCharacterView(m_groupId, m_cardId, m_characterInfo);
 	}
@@ -517,8 +517,8 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			}
 			else
 			{
-				GameStaticVar.gamePlayer._0024BWd(m_groupId, m_cardId);
-				m_characterInfo = GameStaticVar.gamePlayer._0024bWd(m_groupId, m_cardId);
+				GameStaticVar.gamePlayer._0024LbD(m_groupId, m_cardId);
+				m_characterInfo = GameStaticVar.gamePlayer._0024lbD(m_groupId, m_cardId);
 				UpdateCharacterView(m_groupId, m_cardId, m_characterInfo);
 			}
 		};
@@ -537,8 +537,8 @@ public class SouShenCharacterSelectSkillUIController : UIControllerBase
 			}
 			else
 			{
-				GameStaticVar.gamePlayer._0024BWd(m_groupId, m_cardId);
-				m_characterInfo = GameStaticVar.gamePlayer._0024bWd(m_groupId, m_cardId);
+				GameStaticVar.gamePlayer._0024LbD(m_groupId, m_cardId);
+				m_characterInfo = GameStaticVar.gamePlayer._0024lbD(m_groupId, m_cardId);
 				UpdateCharacterView(m_groupId, m_cardId, m_characterInfo);
 			}
 		};

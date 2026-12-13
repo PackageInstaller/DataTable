@@ -175,7 +175,7 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 
 	protected override void UpdateDataCache()
 	{
-		m_gameInfo = GameStaticVar.gamePlayer._0024TUD();
+		m_gameInfo = GameStaticVar.gamePlayer._0024lae();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()

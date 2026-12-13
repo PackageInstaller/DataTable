@@ -309,7 +309,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 				return;
 			}
 			Dictionary<int, ConfigDataCharacterSkillEffectInfo> allConfigDataCharacterSkillEffectInfo = ConfigDataLoader.Instance.GetAllConfigDataCharacterSkillEffectInfo();
-			HashSet<int> hashSet = GameStaticVar.gamePlayer._0024uhD(m_characterShowInfo.m_confInfo.ID);
+			HashSet<int> hashSet = GameStaticVar.gamePlayer._0024kMD(m_characterShowInfo.m_confInfo.ID);
 			foreach (KeyValuePair<int, ConfigDataCharacterSkillEffectInfo> item in allConfigDataCharacterSkillEffectInfo)
 			{
 				if (item.Value.CharId == m_characterShowInfo.m_confInfo.ID)
@@ -626,7 +626,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 
 	private void EquipKillEffectInternal(int _1, bool _1, int _1)
 	{
-		new KillEffectEquipNetTask(m_characterShowInfo.m_info._0024QeC(), _1, _1, _1).Send((KillEffectEquipNetTask killEffectEquipNetTask) =>
+		new KillEffectEquipNetTask(m_characterShowInfo.m_info._0024MIC(), _1, _1, _1).Send((KillEffectEquipNetTask killEffectEquipNetTask) =>
 		{
 			if (killEffectEquipNetTask.Result == 0)
 			{
@@ -640,8 +640,8 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 	private void OnCharChange(int _1)
 	{
 		ShowOrHideLayer(_1: false, m_layerArray[3]);
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor;
-		m_characterShowInfo._0024uSb(staticActor);
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
+		m_characterShowInfo._0024YSb(staticActor);
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeChar);
 		StartUpdatePipeLine();
 	}
@@ -671,7 +671,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		ShowOrHideLayer(_1: true, m_layerArray[3]);
 		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: true));
 		m_charChooseUICtrl.InitStatus(CharacterChooseUIFilterType.Normal);
-		m_charChooseUICtrl.UpdateView(m_characterShowInfo.m_info._0024QeC());
+		m_charChooseUICtrl.UpdateView(m_characterShowInfo.m_info._0024MIC());
 	}
 
 	private void OnSkinToggleClick(UIControllerBase _1)
@@ -720,20 +720,20 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 		if (uIIntentReturnable.PrevTaskIntent is UIIntentReturnable uIIntentReturnable2)
 		{
-			uIIntentReturnable2.SetParam("CharacterCharID", m_characterShowInfo.m_info._0024QeC());
+			uIIntentReturnable2.SetParam("CharacterCharID", m_characterShowInfo.m_info._0024MIC());
 		}
 		ReturnPrevUITask();
 	}
 
 	private void CharacterSkinUIController_OnCurrency(ConfigDataCharacterSkinInfo _1, CurrencyType _1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SkinTicketNotEnoughToPay), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkinTicketNotEnoughToPay), () =>
 		{
 			GiftInfo giftInfo = null;
 			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo((int)_1);
 			if (configDataCurrencyInfo != null)
 			{
-				giftInfo = configDataCurrencyInfo.SellInGiftInfos.FirstOrDefault((GiftInfo giftInfo2) => GameStaticVar.gamePlayer._0024uTD(giftInfo2.GiftItemId, out var _));
+				giftInfo = configDataCurrencyInfo.SellInGiftInfos.FirstOrDefault((GiftInfo giftInfo2) => GameStaticVar.gamePlayer._0024LzD(giftInfo2.GiftItemId, out var _));
 			}
 			if (giftInfo != null)
 			{
@@ -750,7 +750,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 
 	private void CharacterSkinUIController_OnBuy(ConfigDataCharacterSkinInfo _1)
 	{
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuyAsk), ConfigDataUtils._0024kGb(_1.NameStrKey)), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyAsk), ConfigDataUtils._0024MGb(_1.NameStrKey)), () =>
 		{
 			CharacterSkinUIController_BuyAction(_1);
 		}, () =>
@@ -798,7 +798,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			bool flag = false;
 			if (m_characterShowInfo != null && m_characterShowInfo.m_info != null)
 			{
-				flag = m_characterShowInfo.m_info._0024SeC() == selectedSkillEffectData.Value.ConfigId;
+				flag = m_characterShowInfo.m_info._0024OIC() == selectedSkillEffectData.Value.ConfigId;
 			}
 			if (flag)
 			{
@@ -813,7 +813,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 
 	private void EquipSkillEffectInternal(int _1)
 	{
-		new SkillEffectEquipNetTask(m_characterShowInfo.m_info._0024QeC(), _1).Send((SkillEffectEquipNetTask skillEffectEquipNetTask) =>
+		new SkillEffectEquipNetTask(m_characterShowInfo.m_info._0024MIC(), _1).Send((SkillEffectEquipNetTask skillEffectEquipNetTask) =>
 		{
 			if (skillEffectEquipNetTask.Result == 0)
 			{
@@ -835,7 +835,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		int num2 = 26899100;
 		int skillEffectPreviewCharId = GetSkillEffectPreviewCharId(num2, num);
 		BattleType battleType = BattleType.BattleType_SkillEffectPreview;
-		GameStaticVar.gamePlayer._0024Hfd(battleType, skillEffectPreviewCharId);
+		GameStaticVar.gamePlayer._0024JJd(battleType, skillEffectPreviewCharId);
 		Singleton<BattleManager>.Instance.StartBattleLocal(battleType, num2);
 	}
 
@@ -864,19 +864,19 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 
 	public FixedStoreItem GetCharSkinStoreItem(ConfigDataCharacterSkinInfo _1)
 	{
-		m_playerContext.GamePlayer._0024Jpd();
-		FixedStore fixedStore = m_playerContext.GamePlayer._0024nOD(5);
+		m_playerContext.GamePlayer._0024NTd();
+		FixedStore fixedStore = m_playerContext.GamePlayer._0024duD(5);
 		if (fixedStore == null)
 		{
 			return null;
 		}
-		foreach (FixedStoreItem item in fixedStore._0024Hib())
+		foreach (FixedStoreItem item in fixedStore._0024kib())
 		{
-			if (!item._0024eib())
+			if (!item._0024Gib())
 			{
 				continue;
 			}
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024kHb().ItemId);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024MHb().ItemId);
 			if (configDataItemInfo != null && configDataItemInfo.FunType == ItemFunType.ItemFunType_AddCharacterSkin && configDataItemInfo.FunParams.Count > 0)
 			{
 				int num = configDataItemInfo.FunParams.get_Item(0);
@@ -900,27 +900,27 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD(num);
+			FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(num);
 			if (fixedStore == null)
 			{
 				Debug.Log("Miss FixedStore:" + num);
 				return false;
 			}
-			int num2 = _1._0024JHb();
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1._0024JHb());
+			int num2 = _1._0024mHb();
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1._0024mHb());
 			if (fixedStoreItem == null)
 			{
 				Debug.Log("in OnBuySkinGoods, Miss StoreItem:" + num2);
 				return false;
 			}
-			if (fixedStoreItem._0024THb())
+			if (fixedStoreItem._0024wHb())
 			{
 				Debug.Log("in OnBuySkinGoods, SelOut StoreItem:" + num2);
 				return false;
 			}
-			fixedStoreItem._0024kHb();
+			fixedStoreItem._0024MHb();
 			int _2 = int.MinValue;
-			if (GameStaticVar.gamePlayer._0024uRd(fixedStore, fixedStoreItem, 1, out _2))
+			if (GameStaticVar.gamePlayer._0024ywd(fixedStore, fixedStoreItem, 1, out _2))
 			{
 				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(num, num2, -1, 1);
 				storeBuyFixItemNetTask.OnAck = _1;
@@ -942,10 +942,10 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			break;
 		case 5002:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024KHb());
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024nHb());
 			if (configDataItemInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
 			}
 			else
 			{
@@ -966,7 +966,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		{
 			if ((task as CharacterSkinChangeNetTask).Result == 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChangeSkinSuccess));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChangeSkinSuccess));
 				EnablePipelineStateMask(PipeLineStateMaskType.ChangeSkin);
 				StartUpdatePipeLine();
 			}
@@ -993,7 +993,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		ConfigDataCharacterSkinInfo curSelSkinConf = m_mainCtrl.CurSelSkinConf;
 		if (curSelSkinConf.UnlockItemId > 0)
 		{
-			if (!GameStaticVar.gamePlayer._0024NhD(curSelSkinConf.OwnCharShowInfo.OwnerCharId, curSelSkinConf.ID, out var _2))
+			if (!GameStaticVar.gamePlayer._0024DMD(curSelSkinConf.OwnCharShowInfo.OwnerCharId, curSelSkinConf.ID, out var _2))
 			{
 				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 				return;
@@ -1018,8 +1018,8 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			Debug.LogError("OnUnLockCb curSkinId is zero !!!");
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(missionId);
-		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(missionId);
+		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(missionId);
 			missionCompletedConfirmReqNetTask.EventOnStop += OnMissionCompletedConfirmAck;
@@ -1072,7 +1072,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			switch (m_characterMode)
 			{
 			case CharacterMode.ShowOther:
-				AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
+				AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
 				break;
 			case CharacterMode.MyCharacter:
 				AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");

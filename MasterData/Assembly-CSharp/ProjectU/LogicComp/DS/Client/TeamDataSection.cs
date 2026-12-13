@@ -11,6 +11,6 @@ public class TeamDataSection : TeamDataSectionBase, IClientDataSection, IDataSec
 		TeamDataSectionNtf teamDataSectionNtf = _1 as TeamDataSectionNtf;
 		ClearInitedData();
 		m_stayAtTeamFlag = teamDataSectionNtf.StayAtTeamFlag;
-		_0024jcb((ushort)teamDataSectionNtf.Version, (ushort)teamDataSectionNtf.Version);
+		_0024Kcb((ushort)teamDataSectionNtf.Version, (ushort)teamDataSectionNtf.Version);
 	}
 }

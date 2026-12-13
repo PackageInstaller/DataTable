@@ -9,35 +9,35 @@ public class ActorBufExtraMove : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		_0024El()._0024JAd();
-		if (m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanExtraMove))
+		_0024El()._0024Lfd();
+		if (m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanExtraMove))
 		{
-			_0024El()._0024iab(m_owner, ProcessImmuneType.ExtraMove);
+			_0024El()._0024Jab(m_owner, ProcessImmuneType.ExtraMove);
 			return;
 		}
 		BattleActorBase owner = m_owner;
 		if (owner != null)
 		{
-			ActorBufExtraMove actorBufExtraMove = owner._0024IcC();
+			ActorBufExtraMove actorBufExtraMove = owner._0024eGC();
 			if (actorBufExtraMove != null && actorBufExtraMove != this)
 			{
 				return;
 			}
 		}
 		m_owner._0024rI(m_confInfo.FuncParams.get_Item(0));
-		int num = m_owner._0024dEC();
+		int num = m_owner._0024zIC();
 		if (num > 1000)
 		{
-			m_owner._0024bab();
-			m_owner._0024WZA(m_owner, 0, 0);
-			m_owner._0024bab();
+			m_owner._0024Cab();
+			m_owner._0024yZA(m_owner, 0, 0);
+			m_owner._0024Cab();
 		}
-		if (m_owner._0024KbC() is BattleTeamPlayer battleTeamPlayer && m_owner._0024iEC(m_owner._0024QeC()))
+		if (m_owner._0024GFC() is BattleTeamPlayer battleTeamPlayer && m_owner._0024ejC(m_owner._0024MIC()))
 		{
-			string text = battleTeamPlayer._0024IIA();
-			DebugUtility._0024Odb("PROU-266695 ActorBufExtraMove trigger, actorId:{0}, pos:{1}, curMovement:{2}, playerCtx:{3}, bufId:{4}", m_owner._0024EbC(), m_owner._0024WbC(), num, text, _0024wK());
+			string text = battleTeamPlayer._0024EIA();
+			DebugUtility._0024qdb("PROU-266695 ActorBufExtraMove trigger, actorId:{0}, pos:{1}, curMovement:{2}, playerCtx:{3}, bufId:{4}", m_owner._0024AFC(), m_owner._0024SFC(), num, text, _0024wK());
 		}
 	}
 }

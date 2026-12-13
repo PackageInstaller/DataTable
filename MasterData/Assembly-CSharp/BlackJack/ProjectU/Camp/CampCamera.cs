@@ -286,7 +286,7 @@ public class CampCamera(GameObject _1) : ManualCamera(_1)
 		}
 		if (flag)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.CampCameraClick, hitInfo.transform);
+			Singleton<EventManager>.Instance._0024VNb(EventID.CampCameraClick, hitInfo.transform);
 		}
 	}
 

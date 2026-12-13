@@ -82,7 +82,7 @@ public class PeakArenaKORwdUIController : UIControllerBase
 		if (_1.m_cfg != null)
 		{
 			_1.CreateItem();
-			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024cAD();
+			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AFD();
 			_1.SetNormal(PeakArenaUtils.GetKORank(m_iRound) == _1.m_cfg.Rank);
 		}
 	}

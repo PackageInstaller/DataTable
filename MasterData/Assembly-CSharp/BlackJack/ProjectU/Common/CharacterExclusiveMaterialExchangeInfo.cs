@@ -5,114 +5,30 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterExclusiveMaterialExchangeInfo
 {
 	[CompilerGenerated]
-	private int _0024YCA;
-
-	[CompilerGenerated]
-	private int _0024zCA;
-
-	[CompilerGenerated]
-	private int _0024ZCA;
-
-	[CompilerGenerated]
-	private int _0024adA;
-
-	[CompilerGenerated]
-	private int _0024AdA;
-
-	[CompilerGenerated]
-	private int _0024bdA;
-
-	[CompilerGenerated]
 	private int _0024BdA;
 
 	[CompilerGenerated]
 	private int _0024cdA;
 
+	[CompilerGenerated]
+	private int _0024CdA;
+
+	[CompilerGenerated]
+	private int _0024ddA;
+
+	[CompilerGenerated]
+	private int _0024DdA;
+
+	[CompilerGenerated]
+	private int _0024edA;
+
+	[CompilerGenerated]
+	private int _0024EdA;
+
+	[CompilerGenerated]
+	private int _0024fdA;
+
 	public int CharId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024YCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024YCA = value;
-		}
-	}
-
-	public int InnerPowerMaterialExchangeCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024zCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024zCA = value;
-		}
-	}
-
-	public int DivineWeaponMaterialExchangeCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024ZCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024ZCA = value;
-		}
-	}
-
-	public int InnerForceMaterialExchangeCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024adA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024adA = value;
-		}
-	}
-
-	public int ArcaneSkillMaterialExchangeCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024AdA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024AdA = value;
-		}
-	}
-
-	public int StarCrystalAttackExchangeCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024bdA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024bdA = value;
-		}
-	}
-
-	public int StarCrystalDefendExchangeCount
 	{
 		[CompilerGenerated]
 		get
@@ -126,7 +42,7 @@ public class CharacterExclusiveMaterialExchangeInfo
 		}
 	}
 
-	public int StarCrystalHpExchangeCount
+	public int InnerPowerMaterialExchangeCount
 	{
 		[CompilerGenerated]
 		get
@@ -137,6 +53,90 @@ public class CharacterExclusiveMaterialExchangeInfo
 		set
 		{
 			_0024cdA = value;
+		}
+	}
+
+	public int DivineWeaponMaterialExchangeCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024CdA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024CdA = value;
+		}
+	}
+
+	public int InnerForceMaterialExchangeCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ddA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ddA = value;
+		}
+	}
+
+	public int ArcaneSkillMaterialExchangeCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024DdA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024DdA = value;
+		}
+	}
+
+	public int StarCrystalAttackExchangeCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024edA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024edA = value;
+		}
+	}
+
+	public int StarCrystalDefendExchangeCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024EdA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024EdA = value;
+		}
+	}
+
+	public int StarCrystalHpExchangeCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024fdA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024fdA = value;
 		}
 	}
 }

@@ -92,7 +92,7 @@ public sealed class ConfigDataClimbTowerTreasureCardStoreEventInfo : IMessage<Co
 		}
 	}
 
-	public string TITLE => ConfigDataUtils._0024kGb(NameStrKey);
+	public string TITLE => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerTreasureCardStoreEventInfo()

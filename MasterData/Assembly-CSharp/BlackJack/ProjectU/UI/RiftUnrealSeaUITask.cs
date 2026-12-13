@@ -70,8 +70,8 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 
 	public static RiftUnrealSeaUITask StartUITaskByActivityId(int _1, UIIntent _1, int _1 = 0, Action _1 = null)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
-		ConfigDataRiftUnrealSeaInfo configDataRiftUnrealSeaInfo = GameStaticVar.gamePlayer._0024CRD();
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		ConfigDataRiftUnrealSeaInfo configDataRiftUnrealSeaInfo = GameStaticVar.gamePlayer._0024uWD();
 		int num = 0;
 		if (configDataRiftUnrealSeaInfo != null)
 		{
@@ -92,7 +92,7 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 			return null;
 		}
 		int activityID = configDataRiftUnrealSeaInfo.ActivityID;
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(activityID);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(activityID);
 		if (iLBOperationalActivityBase != null)
 		{
 			return StartUITask(_1, iLBOperationalActivityBase, _1, _1, _1, _1);
@@ -225,7 +225,7 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 			ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(item);
 			list2.AddRange(configDataRiftChapterInfo.RiftSectionIds);
 		}
-		List<int> list3 = GameStaticVar.gamePlayer._0024ofd();
+		List<int> list3 = GameStaticVar.gamePlayer._0024qJd();
 		foreach (int item2 in list2)
 		{
 			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(item2);
@@ -252,7 +252,7 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 		{
 			m_mainCtrl.InitPanel(m_riftUnrealSeaId, m_selectChapterId, m_activityInfo);
 		}
-		m_mainCtrl.UpdatePanel(m_activityInfo._0024dCe(), m_riftUnrealSeaId, m_selectChapterId, m_selectLevelId, m_selectLevelList, m_totalAchCount, m_compAchCount, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
+		m_mainCtrl.UpdatePanel(m_activityInfo._0024pIe(), m_riftUnrealSeaId, m_selectChapterId, m_selectLevelId, m_selectLevelList, m_totalAchCount, m_compAchCount, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		m_mainCtrl.UpdateRedPoint((m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume) && m_selectChapterId != 0);
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.SelectCatalogue))
 		{
@@ -277,11 +277,11 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 	{
 		m_selectLevelId = 0;
 		base.PostUpdateView();
-		int dayOfYear = UnnaturalTimeCalculator._0024RMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
@@ -305,7 +305,7 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 			m_selectChapterId = 0;
 			StartUpdatePipeLine();
 		}
-		else if (RiftUnrealSeaUtil.IsChapterUnlock(m_activityInfo._0024dCe(), _1, _1: true))
+		else if (RiftUnrealSeaUtil.IsChapterUnlock(m_activityInfo._0024pIe(), _1, _1: true))
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.SelectCatalogue);
 			m_selectChapterId = _1;
@@ -316,13 +316,13 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 	private void OnFightButtonClick(int _1, int _1, int _1)
 	{
 		Debug.Log("RiftUnrealSeaUITask.OnFightButtonClick");
-		if (m_activityInfo == null || !m_activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (m_activityInfo == null || !m_activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024DRD(_1, out _2);
+		GameStaticVar.gamePlayer._0024vWD(_1, out _2);
 		if (_2 != 0)
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
@@ -343,7 +343,7 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 	private void OnShopButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("RiftUnrealSeaUITask.OnShopButtonClick");
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(m_activityInfo._0024dCe());
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(m_activityInfo._0024pIe());
 		if (!storeId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
@@ -368,7 +368,7 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 	private void OnEquipSeparatorBtnClick(UIControllerBase _1)
 	{
 		Debug.Log("RiftUnrealSeaUITask.OnEquipSeparatorBtnClick");
-		if (m_activityInfo._0024iCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (m_activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
@@ -406,7 +406,7 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 	private void OnActivityJumpClick(UIControllerBase _1)
 	{
 		Debug.Log("RiftUnrealSeaUITask.OnActivityJumpClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_RiftNewChapter);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_RiftNewChapter);
 		if (iLBOperationalActivityBase != null)
 		{
 			OperateActivityUITask.StartTask(m_currIntent, iLBOperationalActivityBase, () =>
@@ -419,12 +419,12 @@ public class RiftUnrealSeaUITask(string _1) : UITask(typeof(RiftUnrealSeaUITask)
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Rift_OnSectionTypeDialogEnd, OnDialogEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Rift_OnSectionTypeDialogEnd, OnDialogEnd);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Rift_OnSectionTypeDialogEnd, OnDialogEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Rift_OnSectionTypeDialogEnd, OnDialogEnd);
 	}
 
 	private void OnDialogEnd()

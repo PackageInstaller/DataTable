@@ -65,8 +65,8 @@ public class NewBossChallengeRankRewardUIController : UIControllerBase
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		UIUtility.SetPlayerHead(null, m_charImage, m_rarityImage, m_headFrameDummy.transform, _1: false);
-		m_levelText.text = projectUPlayerContext.GamePlayer._0024VdD().ToString();
-		m_rankText.text = ((!RankingListUIUtil.IsMeInRank(_1)) ? "--" : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaRankNum), _1.CurrRank));
+		m_levelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
+		m_rankText.text = ((!RankingListUIUtil.IsMeInRank(_1)) ? "--" : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), _1.CurrRank));
 		m_nameText.text = RankingListUIUtil.GetBottomName(RankingListType.RankingListType_BossChallengeExTotalScore);
 		bool flag = RankingListUIUtil.HaveRank(_1) && RankingListUIUtil.IsMeInRank(_1);
 		Text rankChangeText = m_rankChangeText;

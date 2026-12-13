@@ -14,7 +14,7 @@ public class GuildMomentDataSectionBase : GuildSelfDataSectionBase
 		m_momentInfos.Clear();
 	}
 
-	public override GuildDataSectionId _0024Azc()
+	public override GuildDataSectionId _0024WdC()
 	{
 		return GuildDataSectionId.MomentDS;
 	}

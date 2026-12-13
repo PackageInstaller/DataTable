@@ -6,44 +6,44 @@ namespace BlackJack.ProjectU.Common;
 
 public class SkillAnger
 {
-	private readonly Dictionary<int, int> _0024sn = new Dictionary<int, int>();
+	private readonly Dictionary<int, int> _0024Nn = new Dictionary<int, int>();
 
-	private List<int> _0024Sn;
+	private List<int> _0024on;
 
-	private BattleActorChar _0024tn;
+	private BattleActorChar _0024On;
 
-	private bool _0024Tn;
+	private bool _0024pn;
 
 	public SkillAnger(BattleActorChar _1)
 	{
-		_0024tn = _1;
+		_0024On = _1;
 	}
 
-	public void _0024AY(ISkill _1, LogicEvent _1)
+	public void _0024zy(ISkill _1, LogicEvent _1)
 	{
-		if (!_1._0024EoC() || (_1._0024aoC() && !_1._0024FoC(out var _)))
+		if (!_1._0024BSC() || (_1._0024xsC() && !_1._0024CSC(out var _)))
 		{
 			return;
 		}
-		List<ConfigDataSkillAngerRaiseCondInfo> angerRaiseCondInfos = ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024foC()).AngerRaiseCondInfos;
+		List<ConfigDataSkillAngerRaiseCondInfo> angerRaiseCondInfos = ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024cSC()).AngerRaiseCondInfos;
 		switch (_1.m_eventId)
 		{
 		case LogicEventIDDefine.LogicEventIDDefine_PostActionExec:
 		{
 			foreach (ConfigDataSkillAngerRaiseCondInfo item in angerRaiseCondInfos)
 			{
-				if (item.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_Wait || (item.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_NoDirectDamage && _0024tn._0024OBC().ActiveSkillAttackInfo == null) || (item.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_AtSPLandform && _0024FY(item.Param1, 1)))
+				if (item.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_Wait || (item.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_NoDirectDamage && _0024On._0024kgC().ActiveSkillAttackInfo == null) || (item.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_AtSPLandform && _0024eY(item.Param1, 1)))
 				{
-					_0024bY(_1._0024foC(), item.AngerPoint);
+					_0024Zy(_1._0024cSC(), item.AngerPoint);
 					break;
 				}
 			}
 			break;
 		}
 		case LogicEventIDDefine.LogicEventIDDefine_PostCastSkill:
-			if ((_1 as LogicEventPostCastSkill).SkillId == _1._0024AoC())
+			if ((_1 as LogicEventPostCastSkill).SkillId == _1._0024XsC())
 			{
-				_0024cY(_1._0024foC());
+				_0024AY(_1._0024cSC());
 			}
 			break;
 		case LogicEventIDDefine.LogicEventIDDefine_KillTarget:
@@ -52,7 +52,7 @@ public class SkillAnger
 			{
 				if (item2.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_KillTarget)
 				{
-					_0024bY(_1._0024foC(), item2.AngerPoint);
+					_0024Zy(_1._0024cSC(), item2.AngerPoint);
 					break;
 				}
 			}
@@ -67,7 +67,7 @@ public class SkillAnger
 				{
 					if ((item3.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_DoubleHit && attackStage == AttackStage.NormalAttackStage_Double) || (item3.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_AttackFast && attackStage == AttackStage.NormalAttackStage_AttackFast) || (item3.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_FightBack && attackStage == AttackStage.NormalAttackStage_Fightback) || (item3.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_ChasingStrike && (attackStage == AttackStage.NormalAttackStage_ChasingStrike || attackStage == AttackStage.NormalAttackStage_ChasingStrikeFast)))
 					{
-						_0024bY(_1._0024foC(), item3.AngerPoint);
+						_0024Zy(_1._0024cSC(), item3.AngerPoint);
 						break;
 					}
 					if (item3.CondType != SkillAngerRaiseCondType.SkillAngerRaiseCondType_CombatWithTargetHasSpecialBuff || (attackStage != AttackStage.NormalAttackStage_First && attackStage != AttackStage.NormalAttackStage_Fightback))
@@ -82,9 +82,9 @@ public class SkillAnger
 					{
 						foreach (BufCategory category in configDataBufCategorySetInfo.Categories)
 						{
-							if (logicEventAttack.TargetActor._0024fCC(category))
+							if (logicEventAttack.TargetActor._0024AhC(category))
 							{
-								_0024bY(_1._0024foC(), item3.AngerPoint);
+								_0024Zy(_1._0024cSC(), item3.AngerPoint);
 								break;
 							}
 						}
@@ -102,9 +102,9 @@ public class SkillAnger
 				{
 					if (item4.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_ActorDead)
 					{
-						if (item4.Param1 == 0 || (item4.Param1 == 1 && BattleTeamTypeRelationship._0024FyA(actor, _0024tn)) || (item4.Param1 == 2 && !BattleTeamTypeRelationship._0024FyA(actor, _0024tn)))
+						if (item4.Param1 == 0 || (item4.Param1 == 1 && BattleTeamTypeRelationship._0024hyA(actor, _0024On)) || (item4.Param1 == 2 && !BattleTeamTypeRelationship._0024hyA(actor, _0024On)))
 						{
-							_0024bY(_1._0024foC(), item4.AngerPoint);
+							_0024Zy(_1._0024cSC(), item4.AngerPoint);
 						}
 						break;
 					}
@@ -115,7 +115,7 @@ public class SkillAnger
 		case LogicEventIDDefine.LogicEventIDDefine_Damage:
 		{
 			DamageInfo damageInfo2 = (_1 as LogicEventDamage).DamageInfo;
-			if ((!damageInfo2.m_isFromActiveSkill && !damageInfo2.m_isFromGuardAttack) || damageInfo2.m_srcActor != _0024tn || (damageInfo2.m_damageFlag & 0x20) == 0)
+			if ((!damageInfo2.m_isFromActiveSkill && !damageInfo2.m_isFromGuardAttack) || damageInfo2.m_srcActor != _0024On || (damageInfo2.m_damageFlag & 0x20) == 0)
 			{
 				break;
 			}
@@ -124,7 +124,7 @@ public class SkillAnger
 				{
 					if (item5.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_Damage)
 					{
-						_0024bY(_1._0024foC(), item5.AngerPoint);
+						_0024Zy(_1._0024cSC(), item5.AngerPoint);
 						if ((damageInfo2.m_damageFlag & 1) == 0)
 						{
 							break;
@@ -134,7 +134,7 @@ public class SkillAnger
 							{
 								if (item6.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_Critical)
 								{
-									_0024bY(_1._0024foC(), item6.AngerPoint);
+									_0024Zy(_1._0024cSC(), item6.AngerPoint);
 									break;
 								}
 							}
@@ -148,7 +148,7 @@ public class SkillAnger
 						{
 							num = 1;
 						}
-						_0024bY(_1._0024foC(), num);
+						_0024Zy(_1._0024cSC(), num);
 						break;
 					}
 				}
@@ -158,7 +158,7 @@ public class SkillAnger
 		case LogicEventIDDefine.LogicEventIDDefine_OnHit:
 		{
 			DamageInfo damageInfo3 = (_1 as LogicEventOnHit).DamageInfo;
-			if ((!damageInfo3.m_isFromActiveSkill && !damageInfo3.m_isFromGuardAttack) || damageInfo3.m_destActor != _0024tn)
+			if ((!damageInfo3.m_isFromActiveSkill && !damageInfo3.m_isFromGuardAttack) || damageInfo3.m_destActor != _0024On)
 			{
 				break;
 			}
@@ -167,7 +167,7 @@ public class SkillAnger
 				{
 					if (item7.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_Injured)
 					{
-						_0024bY(_1._0024foC(), item7.AngerPoint);
+						_0024Zy(_1._0024cSC(), item7.AngerPoint);
 						break;
 					}
 				}
@@ -177,7 +177,7 @@ public class SkillAnger
 		case LogicEventIDDefine.LogicEventIDDefine_Dodge:
 		{
 			DamageInfo damageInfo = (_1 as LogicEventDodge).DamageInfo;
-			if ((!damageInfo.m_isFromActiveSkill && !damageInfo.m_isFromGuardAttack) || damageInfo.m_destActor != _0024tn)
+			if ((!damageInfo.m_isFromActiveSkill && !damageInfo.m_isFromGuardAttack) || damageInfo.m_destActor != _0024On)
 			{
 				break;
 			}
@@ -186,7 +186,7 @@ public class SkillAnger
 				{
 					if (item8.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_Dodge)
 					{
-						_0024bY(_1._0024foC(), item8.AngerPoint);
+						_0024Zy(_1._0024cSC(), item8.AngerPoint);
 						break;
 					}
 				}
@@ -203,14 +203,14 @@ public class SkillAnger
 				{
 					if (item9.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_Treat)
 					{
-						_0024bY(_1._0024foC(), item9.AngerPoint);
+						_0024Zy(_1._0024cSC(), item9.AngerPoint);
 						break;
 					}
 				}
 				break;
 			}
 		case LogicEventIDDefine.LogicEventIDDefine_CooperateAttack:
-			if ((_1 as LogicEventCooperateAttack).Actor != _0024tn)
+			if ((_1 as LogicEventCooperateAttack).Actor != _0024On)
 			{
 				break;
 			}
@@ -219,14 +219,14 @@ public class SkillAnger
 				{
 					if (item10.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_CooperateAttack)
 					{
-						_0024bY(_1._0024foC(), item10.AngerPoint);
+						_0024Zy(_1._0024cSC(), item10.AngerPoint);
 						break;
 					}
 				}
 				break;
 			}
 		case LogicEventIDDefine.LogicEventIDDefine_CooperateDefend:
-			if ((_1 as LogicEventCooperateDefend).Actor != _0024tn)
+			if ((_1 as LogicEventCooperateDefend).Actor != _0024On)
 			{
 				break;
 			}
@@ -235,19 +235,19 @@ public class SkillAnger
 				{
 					if (item11.CondType == SkillAngerRaiseCondType.SkillAngerRaiseCondType_CooperateDefend)
 					{
-						_0024bY(_1._0024foC(), item11.AngerPoint);
+						_0024Zy(_1._0024cSC(), item11.AngerPoint);
 						break;
 					}
 				}
 				break;
 			}
 		case LogicEventIDDefine.LogicEventIDDefine_BufIsTrigger:
-			if (_1 is LogicEventBufIsTrigger logicEventBufIsTrigger && logicEventBufIsTrigger.Buf._0024al() == _0024tn && logicEventBufIsTrigger.Buf.SrcType == BufSrcType.PassiveSkill)
+			if (_1 is LogicEventBufIsTrigger logicEventBufIsTrigger && logicEventBufIsTrigger.Buf._0024al() == _0024On && logicEventBufIsTrigger.Buf.SrcType == BufSrcType.PassiveSkill)
 			{
 				ActorPassiveSkill actorPassiveSkill = logicEventBufIsTrigger.Buf._0024cl();
-				if (actorPassiveSkill != null && actorPassiveSkill._0024EoC())
+				if (actorPassiveSkill != null && actorPassiveSkill._0024BSC())
 				{
-					_0024cY(actorPassiveSkill._0024foC());
+					_0024AY(actorPassiveSkill._0024cSC());
 				}
 			}
 			break;
@@ -265,116 +265,116 @@ public class SkillAnger
 		}
 	}
 
-	public void _0024bY(int _1, int _1 = 1, bool _1 = false, bool _1 = false, bool _1 = false)
+	public void _0024Zy(int _1, int _1 = 1, bool _1 = false, bool _1 = false, bool _1 = false)
 	{
-		if ((_1 || !_0024tn._0024FcC(FightLogicFlag.FightLogicFlag_BanAngerGain)) && (_1 || _0024eY(_1)))
+		if ((_1 || !_0024On._0024bGC(FightLogicFlag.FightLogicFlag_BanAngerGain)) && (_1 || _0024CY(_1)))
 		{
-			if (_0024sn.ContainsKey(_1))
+			if (_0024Nn.ContainsKey(_1))
 			{
-				_0024sn.set_Item(_1, _0024sn.get_Item(_1) + _1);
+				_0024Nn.set_Item(_1, _0024Nn.get_Item(_1) + _1);
 			}
 			else
 			{
-				_0024sn.set_Item(_1, _1);
+				_0024Nn.set_Item(_1, _1);
 			}
 			ConfigDataSkillAngerSlotInfo configDataSkillAngerSlotInfo = ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1);
-			if (_0024CY(_1) >= configDataSkillAngerSlotInfo.AngerMax && !_1)
+			if (_0024bY(_1) >= configDataSkillAngerSlotInfo.AngerMax && !_1)
 			{
-				_0024sn.set_Item(_1, configDataSkillAngerSlotInfo.AngerMax);
+				_0024Nn.set_Item(_1, configDataSkillAngerSlotInfo.AngerMax);
 			}
-			_0024Tn = true;
+			_0024pn = true;
 		}
 	}
 
-	public void _0024BY(int _1, int _1, bool _1 = false)
+	public void _0024aY(int _1, int _1, bool _1 = false)
 	{
 		if (_1 >= 0)
 		{
-			if (_0024sn.ContainsKey(_1))
+			if (_0024Nn.ContainsKey(_1))
 			{
-				_0024sn.set_Item(_1, (_0024sn.get_Item(_1) - _1 > 0) ? (_0024sn.get_Item(_1) - _1) : 0);
+				_0024Nn.set_Item(_1, (_0024Nn.get_Item(_1) - _1 > 0) ? (_0024Nn.get_Item(_1) - _1) : 0);
 			}
 			else
 			{
-				_0024sn.set_Item(_1, 0);
+				_0024Nn.set_Item(_1, 0);
 			}
-			_0024Tn = true;
+			_0024pn = true;
 		}
 	}
 
-	private void _0024cY(int _1)
+	private void _0024AY(int _1)
 	{
 		ConfigDataSkillAngerSlotInfo configDataSkillAngerSlotInfo = ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1);
-		int num = _0024CY(_1) - configDataSkillAngerSlotInfo.AngerMax;
-		_0024sn.set_Item(_1, MathUtility.Clamp(num, 0, configDataSkillAngerSlotInfo.AngerMax));
-		_0024fY(_1);
-		_0024Tn = true;
+		int num = _0024bY(_1) - configDataSkillAngerSlotInfo.AngerMax;
+		_0024Nn.set_Item(_1, MathUtility.Clamp(num, 0, configDataSkillAngerSlotInfo.AngerMax));
+		_0024DY(_1);
+		_0024pn = true;
 	}
 
-	public int _0024CY(int _1)
+	public int _0024bY(int _1)
 	{
 		int value = 0;
-		_0024sn.TryGetValue(_1, out value);
+		_0024Nn.TryGetValue(_1, out value);
 		return value;
 	}
 
-	public void _0024dY(int _1, int _1)
+	public void _0024BY(int _1, int _1)
 	{
 		ConfigDataSkillAngerSlotInfo configDataSkillAngerSlotInfo = ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1);
-		_0024sn.set_Item(_1, MathUtility.Clamp(_1, 0, configDataSkillAngerSlotInfo.AngerMax));
-		_0024Tn = true;
+		_0024Nn.set_Item(_1, MathUtility.Clamp(_1, 0, configDataSkillAngerSlotInfo.AngerMax));
+		_0024pn = true;
 	}
 
-	public void _0024DY()
+	public void _0024cY()
 	{
-		if (_0024Sn != null)
+		if (_0024on != null)
 		{
-			_0024Sn.Clear();
+			_0024on.Clear();
 		}
 	}
 
-	private bool _0024eY(int _1)
+	private bool _0024CY(int _1)
 	{
-		if (_0024Sn == null)
+		if (_0024on == null)
 		{
 			return true;
 		}
-		return !_0024Sn.Contains(_1);
+		return !_0024on.Contains(_1);
 	}
 
-	private void _0024EY(int _1)
+	private void _0024dY(int _1)
 	{
-		if (_0024Sn != null && _0024Sn.Contains(_1))
+		if (_0024on != null && _0024on.Contains(_1))
 		{
-			_0024Sn.Remove(_1);
+			_0024on.Remove(_1);
 		}
 	}
 
-	private void _0024fY(int _1)
+	private void _0024DY(int _1)
 	{
-		if (_0024Sn == null)
+		if (_0024on == null)
 		{
-			_0024Sn = new List<int>();
+			_0024on = new List<int>();
 		}
-		if (!_0024Sn.Contains(_1))
+		if (!_0024on.Contains(_1))
 		{
-			_0024Sn.Add(_1);
+			_0024on.Add(_1);
 		}
 	}
 
-	private bool _0024FY(int _1, int _1)
+	private bool _0024eY(int _1, int _1)
 	{
-		IBattleActorCompGridCtx battleActorCompGridCtx = ((IBattleActorCompOwner)_0024tn)._0024vNC();
+		IBattleActorCompGridCtx battleActorCompGridCtx = ((IBattleActorCompOwner)_0024On)._0024ssC();
 		if (battleActorCompGridCtx == null)
 		{
 			return false;
 		}
-		BattleGrid battleGrid = battleActorCompGridCtx._0024WbC();
+		BattleGrid battleGrid = battleActorCompGridCtx._0024SFC();
 		if (battleGrid == null)
 		{
 			return false;
 		}
-		BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024oH();
+		BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024OH();
 		if (battleActorGroundBuf == null)
 		{
 			return false;
@@ -388,7 +388,7 @@ public class SkillAnger
 		case 0:
 			return true;
 		case 1:
-			if (BattleTeamTypeRelationship._0024FyA(_0024tn, battleActorGroundBuf))
+			if (BattleTeamTypeRelationship._0024hyA(_0024On, battleActorGroundBuf))
 			{
 				return true;
 			}
@@ -397,34 +397,34 @@ public class SkillAnger
 		return false;
 	}
 
-	public void _0024gY(TurnBackTimeSkillInfoOld _1)
+	public void _0024EY(TurnBackTimeSkillInfoOld _1)
 	{
-		_1.m_angerSlotId2AngerOld = new Dictionary<int, int>(_0024sn);
+		_1.m_angerSlotId2AngerOld = new Dictionary<int, int>(_0024Nn);
 	}
 
-	public void _0024GY(int _1)
+	public void _0024fY(int _1)
 	{
-		_0024sn.Remove(_1);
-		_0024Sn.Remove(_1);
-		_0024Tn = true;
+		_0024Nn.Remove(_1);
+		_0024on.Remove(_1);
+		_0024pn = true;
 	}
 
-	public void _0024hY(ActorSkillBase _1, ActorSkillBase _1)
+	public void _0024FY(ActorSkillBase _1, ActorSkillBase _1)
 	{
-		_0024EY(_1._0024foC());
-		int num = _0024CY(_1._0024foC());
-		_0024bY(_1._0024foC(), num, false, true);
-		_0024fY(_1._0024foC());
-		_0024GY(_1._0024foC());
+		_0024dY(_1._0024cSC());
+		int num = _0024bY(_1._0024cSC());
+		_0024Zy(_1._0024cSC(), num, false, true);
+		_0024DY(_1._0024cSC());
+		_0024fY(_1._0024cSC());
 	}
 
-	public bool _0024HY()
+	public bool _0024gY()
 	{
-		return _0024Tn;
+		return _0024pn;
 	}
 
-	public void _0024iY()
+	public void _0024GY()
 	{
-		_0024Tn = false;
+		_0024pn = false;
 	}
 }

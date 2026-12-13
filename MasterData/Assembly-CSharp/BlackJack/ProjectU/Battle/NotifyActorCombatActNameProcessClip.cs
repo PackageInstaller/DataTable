@@ -19,7 +19,7 @@ public class NotifyActorCombatActNameProcessClip : ProcessClip
 
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.ActorInfo_OnCombatActName, type, isFriendTeam);
+		Singleton<EventManager>.Instance._0024wNb(EventID.ActorInfo_OnCombatActName, type, isFriendTeam);
 		End();
 	}
 }

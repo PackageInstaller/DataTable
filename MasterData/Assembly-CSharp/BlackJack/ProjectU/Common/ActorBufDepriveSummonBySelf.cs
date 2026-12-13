@@ -12,43 +12,43 @@ public abstract class ActorBufDepriveSummonBySelf : ActorBufTriggerable
 	{
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = 0;
 		int num2 = _0024ao();
-		BattleTeamBase battleTeamBase = m_owner._0024KbC();
-		foreach (BattleActorBase item in _0024nFC())
+		BattleTeamBase battleTeamBase = m_owner._0024GFC();
+		foreach (BattleActorBase item in _0024JkC())
 		{
 			if (item.MasterID > 0)
 			{
 				item._0024zi(m_owner);
 				item._0024ii(battleTeamBase);
-				item._0024iAb(item);
+				item._0024JAb(item);
 				num++;
 				if (num2 > 0)
 				{
-					ActorBufTriggerHelper._0024yu(item, num2, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+					ActorBufTriggerHelper._0024Xu(item, num2, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 				}
 			}
 		}
@@ -57,12 +57,12 @@ public abstract class ActorBufDepriveSummonBySelf : ActorBufTriggerable
 			num2 = _0024Ao();
 			if (num2 > 0)
 			{
-				ActorBufTriggerHelper._0024yu(m_owner, num2, num, -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024Xu(m_owner, num2, num, -1, BufSrcType.BuffApply, m_owner, null, this);
 			}
 		}
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024YN(), _0024zN(), _0024ZN());
 	}

@@ -83,9 +83,9 @@ public class FoodBoxAppointEnergyUIController : UIControllerBase
 
 	public void UpdateView(bool _1 = false)
 	{
-		int num = GameStaticVar.gamePlayer._0024ADD();
+		int num = GameStaticVar.gamePlayer._0024ziD();
 		m_foodBoxValue.SetTextSafely(num);
-		int num2 = GameStaticVar.gamePlayer._0024Xod();
+		int num2 = GameStaticVar.gamePlayer._0024Btd();
 		m_energyValue.SetTextSafely(num2);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_AppointEnergyBoxMax);
 		m_countSlider.minValue = 1f;
@@ -96,7 +96,7 @@ public class FoodBoxAppointEnergyUIController : UIControllerBase
 		m_exchangeValue.SetTextSafely((int)m_countSlider.value);
 		string arg = UIUtility.TimeSpanToString(new TimeSpan(0, 0, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyBoxRegainTimeInterval)));
 		m_energyRefreshTip.SetTextSafely(string.Format(StringTableId.StringTableId_FoodBoxEnergyRefreshTip2.GetString().Replace("\\n", "\n"), arg));
-		int num3 = (int)Math.Ceiling(5f * (float)num / (float)GameStaticVar.gamePlayer._0024cDD());
+		int num3 = (int)Math.Ceiling(5f * (float)num / (float)GameStaticVar.gamePlayer._0024AID());
 		m_foodCountState.SetToUIStateExtra(num3.ToString(), true);
 		UpdateBtnState();
 		m_mainState.SetToUIStateExtra("Show", !_1);
@@ -128,9 +128,9 @@ public class FoodBoxAppointEnergyUIController : UIControllerBase
 	private void UpdateBtnState()
 	{
 		m_maxBtnState.SetToUIStateExtra((m_countSlider.value < m_countSlider.maxValue) ? "Normal" : "Grey");
-		int num = GameStaticVar.gamePlayer._0024ADD();
+		int num = GameStaticVar.gamePlayer._0024ziD();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_AppointEnergyBoxMax);
-		bool flag = m_countSlider.value >= 1f && m_countSlider.value <= (float)num && m_countSlider.value <= (float)(configDataConfigableConstInt - GameStaticVar.gamePlayer._0024Xod());
+		bool flag = m_countSlider.value >= 1f && m_countSlider.value <= (float)num && m_countSlider.value <= (float)(configDataConfigableConstInt - GameStaticVar.gamePlayer._0024Btd());
 		m_confirmBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 	}
 

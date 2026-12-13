@@ -176,7 +176,7 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 
 	protected void OnEventOnShowPlayerSummary(UserSummary _1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
@@ -204,7 +204,7 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 	private List<RankingListPlayerInfo> TestUIListData()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_AllChar);
-		return ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024BUd(text) : null)?.PlayerList;
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_AllChar);
+		return ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null)?.PlayerList;
 	}
 }

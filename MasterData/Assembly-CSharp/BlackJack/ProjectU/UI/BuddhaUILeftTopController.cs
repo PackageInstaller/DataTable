@@ -74,7 +74,7 @@ public class BuddhaUILeftTopController : UIControllerBase
 		}
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ((configDataBuddhaAffixLevelInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group) : null);
-		m_levelName.text = ((configDataBuddhaLevelGroupInfo != null) ? ConfigDataUtils._0024kGb(configDataBuddhaLevelGroupInfo.NameStrKey) : string.Empty);
+		m_levelName.text = ((configDataBuddhaLevelGroupInfo != null) ? ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.NameStrKey) : string.Empty);
 		m_scroll.verticalNormalizedPosition = 1f;
 	}
 

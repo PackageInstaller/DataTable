@@ -66,12 +66,12 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 		if (Time.time > m_currTime)
 		{
 			m_currTime = Time.time + m_interval;
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(m_buildingType);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
 			if (m_controller != null && homeBuilding.IsInLevelUp())
 			{
 				m_controller.RefreshTime(m_buildingType);
 			}
-			if (m_controller != null && homeBuilding.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024Jpd()))
+			if (m_controller != null && homeBuilding.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd()))
 			{
 				ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo = ConfigDataLoader.Instance.GetConfigDataHomeBuildingLevelInfo(homeBuilding.GetLevel());
 				m_controller.ChangeState(homeBuilding, configDataHomeBuildingLevelInfo);
@@ -139,7 +139,7 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 			else if (buildingUpgradeCompleteNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
 			}
 			else
 			{
@@ -164,7 +164,7 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 	protected override void UpdateView()
 	{
 		ConfigDataHomeBuildingInfo configDataHomeBuildingInfo = HomeUpgradeUtility.FindBuildingCfgByType(m_buildingType);
-		ConfigDataHomeBuildingLevelInfo levelConfInfo = configDataHomeBuildingInfo.GetLevelConfInfo(GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(m_buildingType).GetLevel());
+		ConfigDataHomeBuildingLevelInfo levelConfInfo = configDataHomeBuildingInfo.GetLevelConfInfo(GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType).GetLevel());
 		m_controller.UpdateView(configDataHomeBuildingInfo, levelConfInfo, m_buildingType, m_currIntent);
 		m_btnCtrl.UpdateStatus(m_buildingType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)

@@ -85,7 +85,7 @@ public class FaBaoSkillUIController : UIControllerBase
 	{
 		m_skillId = _1;
 		m_faBaoActor = _1;
-		m_fabaoConf = m_faBaoActor._0024AKd();
+		m_fabaoConf = m_faBaoActor._0024Dpd();
 		m_faBaoSkillConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSkillInfo(_1);
 		m_skillConf = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
 		ShowInfo();
@@ -165,7 +165,7 @@ public class FaBaoSkillUIController : UIControllerBase
 		if (m_faBaoSkillConf != null)
 		{
 			m_valueText.text = m_faBaoSkillConf.SkillEnergyCost.ToString();
-			m_conditionText.text = ConfigDataUtils._0024kGb(m_faBaoSkillConf.UnLockTipKey);
+			m_conditionText.text = ConfigDataUtils._0024MGb(m_faBaoSkillConf.UnLockTipKey);
 		}
 		int curlevel = GetCurlevel();
 		m_levelText.text = UIUtility.GetComplexChineseNumber(curlevel);
@@ -178,7 +178,7 @@ public class FaBaoSkillUIController : UIControllerBase
 		m_buffDescPanel.SetActiveSafely(_1: false);
 		BattleFaBaoHelper.GetFaBaoEquipSlotId(m_faBaoActor);
 		m_remindText.SetActiveSafely(_1: false);
-		m_faBaoActor._0024yjC();
+		m_faBaoActor._0024UNC();
 	}
 
 	public void ResetScrollRect()
@@ -190,15 +190,15 @@ public class FaBaoSkillUIController : UIControllerBase
 	{
 		m_textGroup.SetActiveSafely(_1: true);
 		m_itemPool.Deactive();
-		string text = ConfigDataUtils._0024kGb(m_skillConf.SkillDescStrKey);
+		string text = ConfigDataUtils._0024MGb(m_skillConf.SkillDescStrKey);
 		m_descText.SetActiveSafely(_1: true);
 		List<FaBaoSoulSlotInfo> list = new List<FaBaoSoulSlotInfo>();
 		if (m_faBaoActor != null)
 		{
-			foreach (int soulSlot in m_faBaoActor._0024AKd().SoulSlots)
+			foreach (int soulSlot in m_faBaoActor._0024Dpd().SoulSlots)
 			{
 				ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(soulSlot);
-				FaBaoSoulSlotInfo faBaoSoulSlotInfo = m_faBaoActor._0024ZjC(soulSlot, out var );
+				FaBaoSoulSlotInfo faBaoSoulSlotInfo = m_faBaoActor._0024wNC(soulSlot, out var );
 				if (faBaoSoulSlotInfo != null &&  == FaBaoSoulType.FaBaoSoulType_Linbao && faBaoSoulSlotInfo.LinbaoId != 0)
 				{
 					list.Add(faBaoSoulSlotInfo);
@@ -210,7 +210,7 @@ public class FaBaoSkillUIController : UIControllerBase
 			if (item != null && ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(item.LinbaoId) != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.LinbaoId);
-				string text2 = $"[{ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)}]{ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey)}";
+				string text2 = $"[{ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)}]{ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey)}";
 				text = text + "\n\n" + text2;
 			}
 		}

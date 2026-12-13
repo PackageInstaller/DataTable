@@ -43,7 +43,7 @@ public class FlopGameHeroItemUIController : UIControllerBase
 		m_index = _1;
 		m_itemCtrl.Initialize(_1, _1, CharacterListItemUIController.CharacterListItemType.CharacterChg);
 		m_panelState.SetToUIStateExtra("Normal");
-		bool flag = GameStaticVar.gamePlayer._0024fyd().DeadCharIds.Contains(m_chr.m_info._0024QeC());
+		bool flag = GameStaticVar.gamePlayer._0024pCD().DeadCharIds.Contains(m_chr.m_info._0024MIC());
 		m_cannotEngaged.SetActiveSafely(flag);
 	}
 

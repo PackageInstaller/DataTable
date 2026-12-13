@@ -7,31 +7,31 @@ namespace BlackJack.ProjectU.Common;
 public class CharSimplestInfo
 {
 	[CompilerGenerated]
-	private int _0024lcA;
+	private int _0024ocA;
 
 	[CompilerGenerated]
-	private int _0024LcA;
+	private int _0024OcA;
 
 	[CompilerGenerated]
-	private int _0024mcA;
+	private int _0024pcA;
 
 	[CompilerGenerated]
-	private int _0024McA;
+	private int _0024PcA;
 
 	[CompilerGenerated]
-	private int _0024ncA;
+	private int _0024qcA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lcA;
+			return _0024ocA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lcA = value;
+			_0024ocA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class CharSimplestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LcA;
+			return _0024OcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LcA = value;
+			_0024OcA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class CharSimplestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mcA;
+			return _0024pcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mcA = value;
+			_0024pcA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class CharSimplestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024McA;
+			return _0024PcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024McA = value;
+			_0024PcA = value;
 		}
 	}
 
@@ -82,21 +82,21 @@ public class CharSimplestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ncA;
+			return _0024qcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ncA = value;
+			_0024qcA = value;
 		}
 	}
 
-	public Rarity _0024ZFb()
+	public Rarity _0024cgb()
 	{
 		return CharacterHelper.GetRarity(CharId, Star);
 	}
 
-	public CharSimplestInfo _0024agb()
+	public CharSimplestInfo _0024Cgb()
 	{
 		return new CharSimplestInfo
 		{

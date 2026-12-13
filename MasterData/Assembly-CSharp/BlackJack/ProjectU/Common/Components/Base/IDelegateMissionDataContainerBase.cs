@@ -5,105 +5,105 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IDelegateMissionDataContainerBase
 {
-	void _0024xqe(int _1);
+	void _0024rWe(int _1);
 
-	PendingDelegateMissionInfo _0024Xqe();
+	PendingDelegateMissionInfo _0024RWe();
 
-	int _0024yqe();
+	int _0024sWe();
 
-	PendingDelegateMissionInfo _0024Yqe(int _1);
+	PendingDelegateMissionInfo _0024SWe(int _1);
 
-	ProcessingDelegateMissionInfo _0024zqe(HashSet<int> _1, DateTime _1);
+	ProcessingDelegateMissionInfo _0024tWe(HashSet<int> _1, DateTime _1);
 
-	ProcessingDelegateMissionInfo _0024Zqe(int _1);
+	ProcessingDelegateMissionInfo _0024TWe(int _1);
 
-	void _0024aQe(PendingDelegateMissionInfo _1);
+	void _0024uWe(PendingDelegateMissionInfo _1);
 
-	void _0024AQe(int _1);
+	void _0024UWe(int _1);
 
-	void _0024bQe(ProcessingDelegateMissionInfo _1);
+	void _0024vWe(ProcessingDelegateMissionInfo _1);
 
-	void _0024BQe(int _1);
+	void _0024VWe(int _1);
 
-	void _0024cQe(int _1);
+	void _0024wWe(int _1);
 
-	bool _0024CQe(int _1, int _1);
+	bool _0024WWe(int _1, int _1);
 
-	bool _0024dQe(int _1, DateTime _1);
+	bool _0024xWe(int _1, DateTime _1);
 
-	void _0024DQe(int _1);
+	void _0024XWe(int _1);
 
-	bool _0024eQe(int _1);
+	bool _0024yWe(int _1);
 
-	void _0024EQe(int _1);
+	void _0024YWe(int _1);
 
-	void _0024fQe(int _1);
+	void _0024zWe(int _1);
 
-	bool _0024FQe(int _1);
+	bool _0024ZWe(int _1);
 
-	void _0024gQe(int _1);
+	void _0024axe(int _1);
 
-	void _0024GQe(int _1);
+	void _0024Axe(int _1);
 
-	int _0024hQe();
+	int _0024bxe();
 
-	IEnumerable<int> _0024HQe();
+	IEnumerable<int> _0024Bxe();
 
-	IEnumerable<PendingDelegateMissionInfo> _0024iQe();
+	IEnumerable<PendingDelegateMissionInfo> _0024cxe();
 
-	IEnumerable<ProcessingDelegateMissionInfo> _0024IQe();
+	IEnumerable<ProcessingDelegateMissionInfo> _0024Cxe();
 
-	WaitUnlockDelegateMissionInfo _0024jQe(int _1);
+	WaitUnlockDelegateMissionInfo _0024dxe(int _1);
 
-	void _0024JQe(WaitUnlockDelegateMissionInfo _1, int _1, int _1);
+	void _0024Dxe(WaitUnlockDelegateMissionInfo _1, int _1, int _1);
 
-	IEnumerable<WaitUnlockDelegateMissionInfo> _0024kQe();
+	IEnumerable<WaitUnlockDelegateMissionInfo> _0024exe();
 
-	bool _0024KQe(int _1, int _1);
+	bool _0024Exe(int _1, int _1);
 
-	bool _0024lQe(int _1);
+	bool _0024fxe(int _1);
 
-	void _0024LQe(WaitUnlockDelegateMissionInfo _1);
+	void _0024Fxe(WaitUnlockDelegateMissionInfo _1);
 
-	List<WaitCooperateDelegateMissionInfo> _0024mQe();
+	List<WaitCooperateDelegateMissionInfo> _0024gxe();
 
-	WaitCooperateDelegateMissionInfo _0024MQe(int _1);
+	WaitCooperateDelegateMissionInfo _0024Gxe(int _1);
 
-	bool _0024nQe(WaitCooperateDelegateMissionInfo _1);
+	bool _0024hxe(WaitCooperateDelegateMissionInfo _1);
 
-	void _0024NQe(int _1);
+	void _0024Hxe(int _1);
 
-	void _0024oQe();
+	void _0024ixe();
 
-	void _0024OQe(int _1, string _1);
+	void _0024Ixe(int _1, string _1);
 
-	void _0024pQe(int _1, DateTime _1, ulong _1);
+	void _0024jxe(int _1, DateTime _1, ulong _1);
 
-	void _0024PQe(int _1, DateTime _1, ulong _1);
+	void _0024Jxe(int _1, DateTime _1, ulong _1);
 
-	void _0024qQe(int _1);
+	void _0024kxe(int _1);
 
-	void _0024QQe(int _1);
+	void _0024Kxe(int _1);
 
-	List<int> _0024rQe();
+	List<int> _0024lxe();
 
-	void _0024RQe();
+	void _0024Lxe();
 
-	void _0024sQe(int _1, int _1);
+	void _0024mxe(int _1, int _1);
 
-	int _0024SQe(int _1);
+	int _0024Mxe(int _1);
 
-	void _0024tQe();
+	void _0024nxe();
 
-	void _0024TQe(int _1);
+	void _0024Nxe(int _1);
 
-	int _0024uQe();
+	int _0024oxe();
 
-	void _0024UQe(int _1);
+	void _0024Oxe(int _1);
 
-	int _0024vQe();
+	int _0024pxe();
 
-	void _0024VQe(int _1, List<int> _1);
+	void _0024Pxe(int _1, List<int> _1);
 
-	List<int> _0024wQe(int _1);
+	List<int> _0024qxe(int _1);
 }

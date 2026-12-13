@@ -69,7 +69,7 @@ public class CookingIngredientDetailUIController : UIControllerBase
 
 	public void UpdateView(ConfigDataItemInfo _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024nOd(_1.ItemType, _1.ID);
+		int num = GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ID);
 		if (num == 0)
 		{
 			m_subState.SetToUIStateExtra("Notacquired");
@@ -79,13 +79,13 @@ public class CookingIngredientDetailUIController : UIControllerBase
 			m_subState.SetToUIStateExtra("Get");
 		}
 		string itemFrame = UIUtility.GetItemFrame(_1.Rarity);
-		m_titleText.text = ConfigDataUtils._0024kGb(_1.ItemNameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(_1.ItemNameStrKey);
 		m_getGroupIconImage.sprite = AssetUtility.GetSprite(_1.ItemIcon);
 		m_getGroupRarityBg.sprite = AssetUtility.GetSprite(itemFrame);
 		m_notAcquiredGroupIconImage.sprite = AssetUtility.GetSprite(_1.ItemIcon);
 		m_notAcquiredRarityBg.sprite = AssetUtility.GetSprite(itemFrame);
-		m_getItemDesc.text = ConfigDataUtils._0024kGb(_1.ItemDescStrKey);
-		m_notAcquireditemDesc.text = ConfigDataUtils._0024kGb(_1.ItemDescStrKey);
+		m_getItemDesc.text = ConfigDataUtils._0024MGb(_1.ItemDescStrKey);
+		m_notAcquireditemDesc.text = ConfigDataUtils._0024MGb(_1.ItemDescStrKey);
 		m_possessCountText.text = num.ToString();
 		GeneratePathList(_1);
 	}

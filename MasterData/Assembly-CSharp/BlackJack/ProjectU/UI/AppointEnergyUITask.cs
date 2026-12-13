@@ -163,14 +163,14 @@ public class AppointEnergyUITask(string _1) : UITask(typeof(AppointEnergyUITask)
 	{
 		if (_1 == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AppointTip4));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip4));
 			return;
 		}
 		new AppointAddEnergyFoodBoxNetTask(_1).Send((AppointAddEnergyFoodBoxNetTask appointAddEnergyFoodBoxNetTask) =>
 		{
 			if (appointAddEnergyFoodBoxNetTask.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.Appoint_ChgFish);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_ChgFish);
 				Stop();
 			}
 		});
@@ -201,7 +201,7 @@ public class AppointEnergyUITask(string _1) : UITask(typeof(AppointEnergyUITask)
 	{
 		if (_1 == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AppointTip4));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip4));
 			return;
 		}
 		AppointAddEnergyFishNetTask appointAddEnergyFishNetTask = new AppointAddEnergyFishNetTask(_1);
@@ -211,7 +211,7 @@ public class AppointEnergyUITask(string _1) : UITask(typeof(AppointEnergyUITask)
 			if (appointAddEnergyFishNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024RNb(EventID.Appoint_ChgFish);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_ChgFish);
 			}
 			else
 			{

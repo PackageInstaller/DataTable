@@ -18,7 +18,7 @@ public class SweepInstanceRift : SweepInstanceBase
 
 	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024xrD(m_sectionId, 1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024OWD(m_sectionId, 1, out var _2))
 		{
 			if (_1 != null)
 			{

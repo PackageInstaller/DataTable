@@ -221,7 +221,7 @@ public class StoreGoldPanel : StoreNormalPanel<StoreGoldWareItem, GoldWareItemDa
 
 	public static bool IsShouldShow(FixedStoreItem _1)
 	{
-		if (!_1._0024eib() || !IsItemCanShow(_1.LockType, _1._0024Aib()))
+		if (!_1._0024Gib() || !IsItemCanShow(_1.LockType, _1._0024dib()))
 		{
 			return false;
 		}
@@ -244,11 +244,11 @@ public class StoreGoldPanel : StoreNormalPanel<StoreGoldWareItem, GoldWareItemDa
 		{
 			return;
 		}
-		DateTime datetime = PlayerContext.GamePlayer._0024Jpd();
+		DateTime datetime = PlayerContext.GamePlayer._0024NTd();
 		List<GoldWareItemData> list = new List<GoldWareItemData>(0);
 		if (configDataStoreInfo.Type == StoreType.StoreType_Random)
 		{
-			PlayerContext.GamePlayer._0024aUd((int)m_showStoreId, out var _2, out var _);
+			PlayerContext.GamePlayer._0024kzd((int)m_showStoreId, out var _2, out var _);
 			if (_2 == null)
 			{
 				return;
@@ -256,9 +256,9 @@ public class StoreGoldPanel : StoreNormalPanel<StoreGoldWareItem, GoldWareItemDa
 			int idx = 0;
 			list = _2.Items.Select((RandomStoreItem randomStoreItem) => new GoldWareItemData
 			{
-				currencyType = randomStoreItem._0024Tkb(),
-				info = randomStoreItem._0024Ukb(),
-				price = randomStoreItem._0024ukb(),
+				currencyType = randomStoreItem._0024xkb(),
+				info = randomStoreItem._0024ykb(),
+				price = randomStoreItem._0024Xkb(),
 				storeitemId = randomStoreItem.Id,
 				storeitemIdx = idx++,
 				showrefresh = false,
@@ -272,37 +272,37 @@ public class StoreGoldPanel : StoreNormalPanel<StoreGoldWareItem, GoldWareItemDa
 			m_goRefreshcost.SetActiveSafely(_1: true);
 			m_btnExchange.SetActiveSafely(_1: false);
 			m_nextRefreshTime = _2.NextRefreshTime;
-			m_txtRefreshcost.text = _2._0024Pkb().ToString();
-			int num = PlayerContext.GamePlayer._0024DSD();
+			m_txtRefreshcost.text = _2._0024tkb().ToString();
+			int num = PlayerContext.GamePlayer._0024vXD();
 			int manualRefreshNums = _2.ManualRefreshNums;
 			m_txtRefrescount.text = $"{num - manualRefreshNums}/{num}";
 		}
 		else
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD((int)m_showStoreId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)m_showStoreId);
 			if (fixedStore != null)
 			{
 				int idx2 = 0;
-				list = (from fixedStoreItem in fixedStore._0024Hib()
+				list = (from fixedStoreItem in fixedStore._0024kib()
 					where IsShouldShow(fixedStoreItem)
 					select new GoldWareItemData
 					{
-						currencyType = fixedStoreItem._0024KHb(),
-						info = fixedStoreItem._0024kHb(),
-						price = fixedStoreItem._0024lHb(datetime),
-						storeitemId = fixedStoreItem._0024JHb(),
+						currencyType = fixedStoreItem._0024nHb(),
+						info = fixedStoreItem._0024MHb(),
+						price = fixedStoreItem._0024NHb(datetime),
+						storeitemId = fixedStoreItem._0024mHb(),
 						storeitemIdx = idx2++,
-						showrefresh = fixedStoreItem._0024vHb(),
-						refreshTime = fixedStoreItem._0024VHb(),
-						limittimes = fixedStoreItem._0024rHb(),
-						maxtimes = fixedStoreItem._0024RHb(),
+						showrefresh = fixedStoreItem._0024XHb(),
+						refreshTime = fixedStoreItem._0024yHb(),
+						limittimes = fixedStoreItem._0024THb(),
+						maxtimes = fixedStoreItem._0024uHb(),
 						refreshType = fixedStoreItem.RefreshType,
 						resetParam = fixedStoreItem.ResetParam,
 						lockedType = fixedStoreItem.LockType,
-						lockParam1 = fixedStoreItem._0024Aib(),
-						lockLevel = fixedStoreItem._0024bib(),
-						normalprice = fixedStoreItem._0024QHb(),
-						hasdiscount = fixedStoreItem._0024nHb(datetime),
+						lockParam1 = fixedStoreItem._0024dib(),
+						lockLevel = fixedStoreItem._0024Dib(),
+						normalprice = fixedStoreItem._0024tHb(),
+						hasdiscount = fixedStoreItem._0024PHb(datetime),
 						itemrandom = null,
 						itemfix = fixedStoreItem
 					}).ToList();
@@ -403,14 +403,14 @@ public class StoreGoldPanel : StoreNormalPanel<StoreGoldWareItem, GoldWareItemDa
 
 	private static bool IsItemCanShow(StoreItemUnlockType _1, int _1)
 	{
-		if (_1 == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && !GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024RRD((DistrictType)_1))
+		if (_1 == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && !GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024jxD((DistrictType)_1))
 		{
 			return false;
 		}
 		if (_1 == StoreItemUnlockType.StoreItemUnlockType_NewPlayer)
 		{
-			DateTime dateTime = GameStaticVar.gamePlayer._0024fDD(GameStaticVar.gamePlayer._0024DDD()).AddDays(_1);
-			if (GameStaticVar.gamePlayer._0024Jpd() > dateTime)
+			DateTime dateTime = GameStaticVar.gamePlayer._0024DID(GameStaticVar.gamePlayer._0024cID()).AddDays(_1);
+			if (GameStaticVar.gamePlayer._0024NTd() > dateTime)
 			{
 				return false;
 			}
@@ -429,17 +429,17 @@ public class StoreGoldPanel : StoreNormalPanel<StoreGoldWareItem, GoldWareItemDa
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024Jpd();
+		PlayerContext.GamePlayer._0024NTd();
 		if (configDataStoreInfo.Type != StoreType.StoreType_Random)
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024aUd((int)m_showStoreId, out var , out var _2);
+		PlayerContext.GamePlayer._0024kzd((int)m_showStoreId, out var , out var _2);
 		if ( == null)
 		{
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024CSD(, out _2))
+		if (PlayerContext.GamePlayer._0024uXD(, out _2))
 		{
 			StoreSendRefreshNetTask storeSendRefreshNetTask = new StoreSendRefreshNetTask(m_showStoreId);
 			storeSendRefreshNetTask.EventOnStop += (Task task) =>

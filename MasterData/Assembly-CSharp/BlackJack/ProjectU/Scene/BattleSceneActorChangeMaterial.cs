@@ -171,7 +171,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 			ToBlack(_1);
 			break;
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.Character_Materail_Change);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
 	}
 
 	public void SetTransparentAlpha(float _1, bool _1 = false, float _1 = 0f, Action _1 = null)
@@ -181,7 +181,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		if (_1)
 		{
 			mMeshRenderer.material = mFadeMaterial;
-			Singleton<EventManager>.Instance._0024RNb(EventID.Character_Materail_Change);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
 		}
 		if (_1 > float.Epsilon)
 		{
@@ -222,7 +222,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		ResetTweener(m_defaultTweener);
 		RefreshMaterialAndColor(mDefaultMat, m_normalColor);
 		EnableMeshRender();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Character_Materail_Change);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
 	}
 
 	private void ImmediatelyToTransparent()
@@ -239,7 +239,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		ResetTweener(m_defaultTweener);
 		RefreshMaterialAndColor(mDefaultMat, m_actionEndGrayColor);
 		EnableMeshRender();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Character_Materail_Change);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
 	}
 
 	private void ImmediatelyToOutBattleGray()

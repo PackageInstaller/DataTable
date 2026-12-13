@@ -14,26 +14,26 @@ public abstract class ActorBufAttachBuf2Targets : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
+		m_bufEffectTargetsCollector._0024RkC();
 		_0024ak();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		if (m_confInfo.GroundBufID > 0)
 		{
 			return true;
 		}
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024bab();
+		m_owner._0024Cab();
 		BattleActorChar battleActorChar = null;
-		if (_0024sFC())
+		if (_0024OkC())
 		{
 			battleActorChar = m_owner;
 		}
@@ -41,34 +41,34 @@ public abstract class ActorBufAttachBuf2Targets : ActorBufTriggerable
 		{
 			battleActorChar = ((_0024bl() != null) ? _0024bl() : m_owner);
 		}
-		ActorBufTriggerHelper._0024Xu(_0024nFC(), _0024rFC(), _0024RFC(), -1, BufSrcType.BuffApply, battleActorChar, null, this, IsParallelAttach, IsBreakWhenOwnerIsDead);
+		ActorBufTriggerHelper._0024xu(_0024JkC(), _0024NkC(), _0024okC(), -1, BufSrcType.BuffApply, battleActorChar, null, this, IsParallelAttach, IsBreakWhenOwnerIsDead);
 		if (m_confInfo.IsBatchAttachBuf == 1)
 		{
-			m_owner._0024qZA(m_owner, 1f);
+			m_owner._0024RZA(m_owner, 1f);
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
 	protected void _0024ak()
 	{
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected abstract int _0024rFC();
+	protected abstract int _0024NkC();
 
-	protected abstract int _0024RFC();
+	protected abstract int _0024okC();
 
-	protected virtual bool _0024sFC()
+	protected virtual bool _0024OkC()
 	{
 		return false;
 	}

@@ -76,7 +76,7 @@ public class UpgradeItemInputCtrl : UIControllerBase
 		m_panelState.SetToUIStateExtra("Show");
 		m_curItem = _1;
 		m_countTxt.text = _1.m_count.ToString();
-		m_txtName.text = ConfigDataUtils._0024kGb(_1.ItemConfig.ItemNameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey);
 		m_curCount = _1;
 		m_perexp = _1;
 		m_maxcount = _1;

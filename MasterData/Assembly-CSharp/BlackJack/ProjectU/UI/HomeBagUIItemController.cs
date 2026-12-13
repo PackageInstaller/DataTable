@@ -38,7 +38,7 @@ public class HomeBagUIItemController : UIControllerBase
 
 	private void ShowItemInternal()
 	{
-		m_nameText.text = ConfigDataUtils._0024kGb(BagItem.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(BagItem.ItemConfig.ItemNameStrKey);
 		m_iconImage.sprite = AssetUtility.GetSprite(BagItem.ItemConfig.ItemIcon);
 		UIUtility.SetRareImg(m_qualityImage, BagItem.ItemConfig.Rarity);
 		m_numText.text = BagItem.m_count.ToString();

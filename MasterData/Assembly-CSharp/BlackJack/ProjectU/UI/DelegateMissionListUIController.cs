@@ -184,15 +184,15 @@ public class DelegateMissionListUIController : UIControllerBase
 			int iD = item.ID;
 			if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MountainRiverMission, iD, false))
 			{
-				bool flag = GameStaticVar.gamePlayer._0024nKD(iD, out var _);
+				bool flag = GameStaticVar.gamePlayer._0024dqD(iD, out var _);
 				if (flag && !m_acceptableMissionIdList.Contains(iD))
 				{
 					m_acceptableMissionIdList.Add(iD);
 				}
-				bool flag2 = GameStaticVar.gamePlayer._0024GKD(iD) != null;
-				bool flag3 = GameStaticVar.gamePlayer._0024qKD(iD) != null;
-				bool flag4 = GameStaticVar.gamePlayer._0024JKD(iD);
-				bool flag5 = GameStaticVar.gamePlayer._0024KKD(iD) | flag2 | flag4 | flag3;
+				bool flag2 = GameStaticVar.gamePlayer._0024WPD(iD) != null;
+				bool flag3 = GameStaticVar.gamePlayer._0024gqD(iD) != null;
+				bool flag4 = GameStaticVar.gamePlayer._0024ZPD(iD);
+				bool flag5 = GameStaticVar.gamePlayer._0024AqD(iD) | flag2 | flag4 | flag3;
 				if ((flag || (!flag5 && DelegateUIUtility.CheckMissionAlwaysShow(item))) && !m_missionIdList.Contains(iD))
 				{
 					m_missionIdList.Add(item.ID);

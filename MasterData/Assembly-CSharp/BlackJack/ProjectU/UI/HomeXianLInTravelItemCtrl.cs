@@ -38,7 +38,7 @@ public class HomeXianLInTravelItemCtrl : UIControllerBase
 	public void ShowItem(int _1, TravelHomeBuilding _1)
 	{
 		m_chrId = _1;
-		m_actor = GameStaticVar.gamePlayer._0024ahD(m_chrId) as StaticActor;
+		m_actor = GameStaticVar.gamePlayer._0024qmD(m_chrId) as StaticActor;
 		HomeBuilding = _1;
 		ShowInternal();
 	}
@@ -61,8 +61,8 @@ public class HomeXianLInTravelItemCtrl : UIControllerBase
 		if (m_actor != null)
 		{
 			m_ctrl.SetToUIStateExtra("Normal");
-			Rarity rarity = m_actor._0024IbC();
-			m_charImage.sprite = AssetUtility.GetSprite(m_actor._0024mGd().GetCharacterCircleHeadIconPath(m_actor._0024ReC()));
+			Rarity rarity = m_actor._0024EFC();
+			m_charImage.sprite = AssetUtility.GetSprite(m_actor._0024Old().GetCharacterCircleHeadIconPath(m_actor._0024NIC()));
 			UIUtility.SetCircleRarityImgByCharId(m_actor.GetCharacterId(), rarity, m_rarityImage);
 			HomeTravelCharacterInfo characterInfo = HomeBuilding.GetCharacterInfo(m_chrId);
 			m_valueText.text = characterInfo.Level.ToString();

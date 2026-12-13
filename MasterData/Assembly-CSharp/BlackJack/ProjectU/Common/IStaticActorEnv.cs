@@ -4,45 +4,45 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorEnv
 {
-	void _0024tjd(string _1, params object[] _1);
+	void _0024wNd(string _1, params object[] _1);
 
-	void _0024Tjd(string _1, params object[] _1);
+	void _0024WNd(string _1, params object[] _1);
 
-	void _0024ujd(string _1, params object[] _1);
+	void _0024xNd(string _1, params object[] _1);
 
-	int _0024QeC();
+	int _0024MIC();
 
-	Rarity _0024IbC();
+	Rarity _0024EFC();
 
-	int _0024fbC();
+	int _0024bFC();
 
-	int _0024FbC();
+	int _0024BFC();
 
-	int _0024Ujd();
+	int _0024XNd();
 
-	int _0024wDC();
+	int _0024RiC();
 
-	bool _0024vjd(int _1);
+	bool _0024yNd(int _1);
 
-	int _0024GfC();
+	int _0024dJC();
 
-	int _0024thd(InnerPowerBranch _1);
+	int _0024VLd(InnerPowerBranch _1);
 
-	bool _0024oHd(bool _1, int _1, bool _1 = false);
+	bool _0024Qmd(bool _1, int _1, bool _1 = false);
 
-	long _0024Vjd(StatisticalDataType _1);
+	long _0024YNd(StatisticalDataType _1);
 
-	long _0024wjd(StatisticalDataType _1, int _1);
+	long _0024zNd(StatisticalDataType _1, int _1);
 
-	void _0024Wjd(StatisticalDataType _1, long _1);
+	void _0024ZNd(StatisticalDataType _1, long _1);
 
-	void _0024xjd(StatisticalDataType _1, int _1, long _1);
+	void _0024aod(StatisticalDataType _1, int _1, long _1);
 
-	long _0024Xjd(CharStatisticalDataType _1);
+	long _0024Aod(CharStatisticalDataType _1);
 
-	long _0024yjd(CharStatisticalDataType _1, int _1);
+	long _0024bod(CharStatisticalDataType _1, int _1);
 
-	void _0024Yjd(int _1, CharStatisticalDataType _1, long _1);
+	void _0024Bod(int _1, CharStatisticalDataType _1, long _1);
 
-	void _0024zjd(int _1, CharStatisticalDataType _1, int _1, long _1);
+	void _0024cod(int _1, CharStatisticalDataType _1, int _1, long _1);
 }

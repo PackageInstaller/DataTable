@@ -299,7 +299,7 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 	private void OnCardGroupButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnCardGroupButtonClick");
-		if (!GameStaticVar.gamePlayer._0024wYD(out var _2))
+		if (!GameStaticVar.gamePlayer._0024uee(out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 		}
@@ -323,7 +323,7 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnComposeButtonClick");
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024rzD(m_selectCardId, out _2))
+		if (!GameStaticVar.gamePlayer._0024pEe(m_selectCardId, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;

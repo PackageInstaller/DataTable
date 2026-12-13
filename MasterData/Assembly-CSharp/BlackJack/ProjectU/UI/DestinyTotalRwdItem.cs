@@ -60,9 +60,9 @@ public class DestinyTotalRwdItem : UIControllerBase
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		m_btnExchange.interactable = false;
 		m_txtValue.text = m_cfg.TotalLevel.ToString();
-		if (!m_staticActor._0024Ugd(m_cfg.TotalLevel))
+		if (!m_staticActor._0024xKd(m_cfg.TotalLevel))
 		{
-			if (m_cfg.TotalLevel > m_staticActor._0024Tgd())
+			if (m_cfg.TotalLevel > m_staticActor._0024wKd())
 			{
 				m_btnState.SetToUIStateExtra("Grey");
 			}
@@ -93,9 +93,9 @@ public class DestinyTotalRwdItem : UIControllerBase
 	private void OnExchange()
 	{
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		if (!m_staticActor._0024Ugd(m_cfg.TotalLevel) && m_cfg.TotalLevel <= m_staticActor._0024Tgd())
+		if (!m_staticActor._0024xKd(m_cfg.TotalLevel) && m_cfg.TotalLevel <= m_staticActor._0024wKd())
 		{
-			DestinyCharacterGetTotalRwdNetTask destinyCharacterGetTotalRwdNetTask = new DestinyCharacterGetTotalRwdNetTask(m_staticActor._0024QeC(), m_cfg.TotalLevel);
+			DestinyCharacterGetTotalRwdNetTask destinyCharacterGetTotalRwdNetTask = new DestinyCharacterGetTotalRwdNetTask(m_staticActor._0024MIC(), m_cfg.TotalLevel);
 			destinyCharacterGetTotalRwdNetTask.EventOnGetCharacterRwdTotalLvRewardAck = OnCharacterTotalLevelRewardAck;
 			destinyCharacterGetTotalRwdNetTask.Start();
 		}

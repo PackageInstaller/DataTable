@@ -47,13 +47,13 @@ public class XiYouStoryLineReviewItemController : UIControllerBase
 				m_titleText.SetTextSafely(configDataUnrealSeaBattleSectionInfo.Name);
 			}
 		}
-		bool flag = GameStaticVar.gamePlayer._0024GuD(_1.SectionType, _1.SectionId);
+		bool flag = GameStaticVar.gamePlayer._0024yzD(_1.SectionType, _1.SectionId);
 		m_unlockState.SetToUIStateExtra(flag ? "Common" : "Locking");
 	}
 
 	private void OnGotoBtnClick()
 	{
-		if (GameStaticVar.gamePlayer._0024GuD(m_sectionInfo.SectionType, m_sectionInfo.SectionId) && ActionOnGotoBtnClick != null)
+		if (GameStaticVar.gamePlayer._0024yzD(m_sectionInfo.SectionType, m_sectionInfo.SectionId) && ActionOnGotoBtnClick != null)
 		{
 			ActionOnGotoBtnClick(m_sectionInfo);
 		}

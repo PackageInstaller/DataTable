@@ -12,7 +12,7 @@ public static class ConfigDataCelebrifyStoryEventGroupInfoReflection
 
 	static ConfigDataCelebrifyStoryEventGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CixDb25maWdEYXRhQ2VsZWJyaWZ5U3RvcnlFdmVudEdyb3VwSW5mby5wcm90\n            bxIUQmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJv\n            dG8aE1N1YkRhdGFEZWZpbmUucHJvdG8iNAomQ29uZmlnRGF0YUNlbGVicmlm\n            eVN0b3J5RXZlbnRHcm91cEluZm8SCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CixDb25maWdEYXRhQ2VsZWJyaWZ5U3RvcnlFdmVudEdyb3VwSW5mby5wcm90\r\n            bxIUQmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJv\r\n            dG8aE1N1YkRhdGFEZWZpbmUucHJvdG8iNAomQ29uZmlnRGF0YUNlbGVicmlm\r\n            eVN0b3J5RXZlbnRHcm91cEluZm8SCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

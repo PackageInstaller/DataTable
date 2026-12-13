@@ -13,15 +13,15 @@ public class ActorBufActiveCondSrcActorMoveGridsCompare : ActorBufActiveCondBase
 		_0024Lh = _1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		int num = _1._0024al()._0024IEC();
+		int num = _1._0024al()._0024EjC();
 		BattleActorChar battleActorChar = _1._0024al();
 		if (battleActorChar != null)
 		{
-			foreach (ActorBufStoreValueBySkillFromMoveGrids item in battleActorChar._0024wBC<ActorBufStoreValueBySkillFromMoveGrids>(BufFuncType.BufFuncType_StoreValueBySkillFromMoveGrids))
+			foreach (ActorBufStoreValueBySkillFromMoveGrids item in battleActorChar._0024RgC<ActorBufStoreValueBySkillFromMoveGrids>(BufFuncType.BufFuncType_StoreValueBySkillFromMoveGrids))
 			{
-				if (PropertyCompare._0024Lf(_0024Lh, num, item.MoveGrid))
+				if (PropertyCompare._0024mf(_0024Lh, num, item.MoveGrid))
 				{
 					return true;
 				}

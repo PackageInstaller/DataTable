@@ -49,7 +49,7 @@ public class ComposeLianHuaMultiSuccessUIController : UIControllerBase
 
 	public void ShowWeaponSuccess(StaticActor _1, Action _1 = null)
 	{
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024WDC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
 		m_weaponSueecssEndAction = _1;
 		for (int i = 0; i < m_itemCtrlList.Count; i++)
 		{

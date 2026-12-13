@@ -56,21 +56,21 @@ public class DelegateDispatchDetailUIController : UIControllerBase
 		m_pool.ReleaseAll();
 		foreach (ILBProcessingDelegateMissionBase item in _1)
 		{
-			if (item._0024HlD() && item._0024ElD() != null && item._0024ElD().Type != DelegateType.DelegateType_Assist)
+			if (item._0024XqD() && item._0024UqD() != null && item._0024UqD().Type != DelegateType.DelegateType_Assist)
 			{
 				m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item);
 			}
 		}
 		foreach (ILBProcessingDelegateMissionBase item2 in _1)
 		{
-			if (!item2._0024HlD() && item2._0024ElD() != null && item2._0024ElD().Type != DelegateType.DelegateType_Assist)
+			if (!item2._0024XqD() && item2._0024UqD() != null && item2._0024UqD().Type != DelegateType.DelegateType_Assist)
 			{
 				m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item2);
 			}
 		}
 		foreach (ILBProcessingDelegateMissionBase item3 in _1)
 		{
-			if (item3._0024ElD() != null && item3._0024ElD().Type == DelegateType.DelegateType_Assist)
+			if (item3._0024UqD() != null && item3._0024UqD().Type == DelegateType.DelegateType_Assist)
 			{
 				m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item3);
 			}
@@ -80,7 +80,7 @@ public class DelegateDispatchDetailUIController : UIControllerBase
 			m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item4);
 		}
 		bool flag = true;
-		foreach (PendingDelegateMissionInfo item5 in GameStaticVar.gamePlayer._0024ClD())
+		foreach (PendingDelegateMissionInfo item5 in GameStaticVar.gamePlayer._0024SqD())
 		{
 			m_pool.FetchComponent<DelegateDispatchDetailItemUIController>().UpdateView(item5, flag);
 			flag = false;

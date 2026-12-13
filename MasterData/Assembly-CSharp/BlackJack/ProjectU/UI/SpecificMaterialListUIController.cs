@@ -58,7 +58,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 	{
 		m_specificItemPool.Deactive();
 		byte b = 0;
-		int num = InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024whd() ?? 0;
+		int num = InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024YLd() ?? 0;
 		if (num > 0)
 		{
 			b ^= 1;
@@ -71,7 +71,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num2 = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Sum((int num6) => GameStaticVar.gamePlayer._0024MOd(num6, ItemType.ItemType_Material));
+				num2 = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Sum((int num6) => GameStaticVar.gamePlayer._0024Qtd(num6, ItemType.ItemType_Material));
 				if (num2 > 0)
 				{
 					b ^= 2;
@@ -84,7 +84,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			}
 			m_specificItemPool.Allocate().FillInfo(num3, num2, _1: true, b == 2, _1: true);
 		}
-		int num5 = GameStaticVar.gamePlayer._0024ncD<BagItem>(ItemFunType.ItemFunType_InnerPowerPoint).Sum((BagItem bagItem) => bagItem.m_count);
+		int num5 = GameStaticVar.gamePlayer._0024LhD<BagItem>(ItemFunType.ItemFunType_InnerPowerPoint).Sum((BagItem bagItem) => bagItem.m_count);
 		if (num5 > 0)
 		{
 			b ^= 4;
@@ -105,7 +105,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024MOd(num4, ItemType.ItemType_Material));
+				num = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024Qtd(num4, ItemType.ItemType_Material));
 				if (num > 0)
 				{
 					b ^= 2;
@@ -118,7 +118,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			}
 			m_specificItemPool.Allocate().FillInfo(num2, num, _1: true, b == 2, _1: true);
 		}
-		num = GameStaticVar.gamePlayer._0024MOd(402022001, ItemType.ItemType_Material);
+		num = GameStaticVar.gamePlayer._0024Qtd(402022001, ItemType.ItemType_Material);
 		if (num > 0)
 		{
 			b ^= 4;
@@ -139,7 +139,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024MOd(num4, ItemType.ItemType_Material));
+				num = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024Qtd(num4, ItemType.ItemType_Material));
 				if (num > 0)
 				{
 					b ^= 2;
@@ -152,7 +152,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			}
 			m_specificItemPool.Allocate().FillInfo(num2, num, _1: true, b == 2, _1: true);
 		}
-		num = GameStaticVar.gamePlayer._0024MOd(402024901, ItemType.ItemType_Material);
+		num = GameStaticVar.gamePlayer._0024Qtd(402024901, ItemType.ItemType_Material);
 		if (num > 0)
 		{
 			b ^= 4;
@@ -173,7 +173,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
 			if (configDataCharacterExclusiveMaterialInfo != null)
 			{
-				num = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024MOd(num4, ItemType.ItemType_Material));
+				num = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Sum((int num4) => GameStaticVar.gamePlayer._0024Qtd(num4, ItemType.ItemType_Material));
 				if (num > 0)
 				{
 					b ^= 2;
@@ -186,7 +186,7 @@ public class SpecificMaterialListUIController : UIControllerBase
 			}
 			m_specificItemPool.Allocate().FillInfo(num2, num, _1: true, b == 2, _1: true);
 		}
-		num = GameStaticVar.gamePlayer._0024MOd(402024902, ItemType.ItemType_Material);
+		num = GameStaticVar.gamePlayer._0024Qtd(402024902, ItemType.ItemType_Material);
 		if (num > 0)
 		{
 			b ^= 4;

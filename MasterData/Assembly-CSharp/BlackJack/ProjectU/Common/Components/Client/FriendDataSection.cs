@@ -21,10 +21,10 @@ public class FriendDataSection : FriendDataSectionBase, IClientDataSection, IDat
 			m_canRecvRepUsers.Add(recvRepUser);
 		}
 		m_todayReceiveRepCount = friendDataSectionNtf.TodayReceiveRepCount;
-		m_businessCardInfoSet = PBTransformer._0024lZb(friendDataSectionNtf.SetInfo);
-		m_wordsAuspiciousInfo = PBTransformer._0024sZb(friendDataSectionNtf.WordsAuspiciousInfo);
+		m_businessCardInfoSet = PBTransformer._0024QZb(friendDataSectionNtf.SetInfo);
+		m_wordsAuspiciousInfo = PBTransformer._0024XZb(friendDataSectionNtf.WordsAuspiciousInfo);
 		m_friendAidCharIds.AddRange(friendDataSectionNtf.FriendAidCharIds);
 		m_friendAidDailyReputation = friendDataSectionNtf.FriendAidDailyReputation;
-		_0024jcb((ushort)friendDataSectionNtf.Version, (ushort)friendDataSectionNtf.Version);
+		_0024Kcb((ushort)friendDataSectionNtf.Version, (ushort)friendDataSectionNtf.Version);
 	}
 }

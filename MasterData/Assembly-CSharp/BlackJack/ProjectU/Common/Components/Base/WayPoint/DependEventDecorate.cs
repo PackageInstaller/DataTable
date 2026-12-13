@@ -7,13 +7,13 @@ public class DependEventDecorate : EventDecorateBase
 	{
 	}
 
-	public override bool _0024SfE(out int _1, int _1 = 0)
+	public override bool _0024jME(out int _1, int _1 = 0)
 	{
-		if (!base._0024SfE(out _1, _1))
+		if (!base._0024jME(out _1, _1))
 		{
 			return false;
 		}
-		IPointEvent pointEvent = _0024xfE()._0024sfE()._0024OJe(m_logicData.DependEvent);
+		IPointEvent pointEvent = _0024NME()._0024IME()._0024Iqe(m_logicData.DependEvent);
 		if (pointEvent == null)
 		{
 			return true;
@@ -22,14 +22,14 @@ public class DependEventDecorate : EventDecorateBase
 		{
 			return true;
 		}
-		TimesLimitEventDecorate timesLimitEventDecorate = eventDecorateBase._0024XfE<TimesLimitEventDecorate>();
-		if (timesLimitEventDecorate != null && timesLimitEventDecorate._0024wRc())
+		TimesLimitEventDecorate timesLimitEventDecorate = eventDecorateBase._0024oME<TimesLimitEventDecorate>();
+		if (timesLimitEventDecorate != null && timesLimitEventDecorate._0024swc())
 		{
 			_1 = 3120;
 			return false;
 		}
-		OptionEventDecorate optionEventDecorate = eventDecorateBase._0024XfE<OptionEventDecorate>();
-		if (optionEventDecorate != null && optionEventDecorate._0024sRc())
+		OptionEventDecorate optionEventDecorate = eventDecorateBase._0024oME<OptionEventDecorate>();
+		if (optionEventDecorate != null && optionEventDecorate._0024owc())
 		{
 			return false;
 		}

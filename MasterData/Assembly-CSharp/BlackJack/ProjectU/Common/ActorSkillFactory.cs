@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ActorSkillFactory
 {
-	public static ActorSkillBase _0024zfA(int _1, ISkillEnv _1)
+	public static ActorSkillBase _0024xfA(int _1, ISkillEnv _1)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = _0024AFA(_1);
+		ConfigDataSkillInfo configDataSkillInfo = _0024YfA(_1);
 		if (configDataSkillInfo == null)
 		{
 			return null;
@@ -77,34 +77,34 @@ public static class ActorSkillFactory
 		};
 	}
 
-	public static ActorPassiveSkill _0024ZfA(int _1, ISkillEnv _1)
+	public static ActorPassiveSkill _0024XfA(int _1, ISkillEnv _1)
 	{
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
 		if (configDataPassiveSkillInfo == null)
 		{
-			DebugUtility._0024Pdb("BattleActorCompPassiveSkill::InitPassiveSkill fail conf not exist passiveSkillId:{0}", _1);
+			DebugUtility._0024rdb("BattleActorCompPassiveSkill::InitPassiveSkill fail conf not exist passiveSkillId:{0}", _1);
 			return null;
 		}
 		return new ActorPassiveSkill(configDataPassiveSkillInfo, _1);
 	}
 
-	public static List<ActorSkillBase> _0024aFA(int _1, ISkillEnv _1)
+	public static List<ActorSkillBase> _0024yfA(int _1, ISkillEnv _1)
 	{
 		if (!ConfigDataLoader.Instance.IsHomologySkillParentId(_1))
 		{
-			DebugUtility._0024Pdb("CreateHomologySkillInstancesByParentId fail .homologySkillParentId:{0} not parentId", _1);
+			DebugUtility._0024rdb("CreateHomologySkillInstancesByParentId fail .homologySkillParentId:{0} not parentId", _1);
 			return null;
 		}
 		List<int> homologySkillChildIdsByParentId = ConfigDataLoader.Instance.GetHomologySkillChildIdsByParentId(_1);
 		if (homologySkillChildIdsByParentId == null || homologySkillChildIdsByParentId.Count == 0)
 		{
-			DebugUtility._0024Pdb("CreateHomologySkillInstancesByParentId fail .homologySkillParentId:{0} has no childId", _1);
+			DebugUtility._0024rdb("CreateHomologySkillInstancesByParentId fail .homologySkillParentId:{0} has no childId", _1);
 			return null;
 		}
 		List<ActorSkillBase> list = new List<ActorSkillBase>();
 		foreach (int item in homologySkillChildIdsByParentId)
 		{
-			ActorSkillBase actorSkillBase = _0024zfA(item, _1);
+			ActorSkillBase actorSkillBase = _0024xfA(item, _1);
 			if (actorSkillBase != null)
 			{
 				list.Add(actorSkillBase);
@@ -113,7 +113,7 @@ public static class ActorSkillFactory
 		return list;
 	}
 
-	private static ConfigDataSkillInfo _0024AFA(int _1)
+	private static ConfigDataSkillInfo _0024YfA(int _1)
 	{
 		return ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
 	}

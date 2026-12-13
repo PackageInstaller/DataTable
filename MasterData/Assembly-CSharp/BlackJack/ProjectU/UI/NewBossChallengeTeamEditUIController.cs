@@ -254,7 +254,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 			foreach (IStaticActor item in CustomizedCharacterUIUtility.GetStaticActorsPreview(CharDetailType))
 			{
 				StaticActor staticActor = item as StaticActor;
-				if (m_heroFiltrateInfo.FiltrateChar(staticActor._0024QeC()))
+				if (m_heroFiltrateInfo.FiltrateChar(staticActor._0024MIC()))
 				{
 					m_heroList.Add(staticActor);
 				}
@@ -281,7 +281,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 	{
 		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
 		m_curDifficultyTxt.SetTextSafely(configDataBossChallengeExLevelInfo.LevelDifficulty.ToString());
-		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024IfD(_1);
+		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024hkD(_1);
 		int num = enumerable?.Count() ?? 0;
 		foreach (CharAssistUint temAssistUint in m_temAssistUints)
 		{
@@ -292,19 +292,19 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		for (int i = 0; i < num; i++)
 		{
 			StaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(CharDetailType, enumerable.ElementAt(i)) as StaticActor;
-			m_temAssistUints.get_Item(i).m_charId = staticActor._0024QeC();
+			m_temAssistUints.get_Item(i).m_charId = staticActor._0024MIC();
 		}
 		for (int j = 0; j < m_teamMemberCtrlLst.Count; j++)
 		{
 			NewBossChallengeTeamMemeberItemUIController newBossChallengeTeamMemeberItemUIController = m_teamMemberCtrlLst.get_Item(j);
 			StaticActor staticActor2 = ((j >= num) ? null : (CustomizedCharacterUIUtility.GetStaticActor(CharDetailType, enumerable.ElementAt(j)) as StaticActor));
 			newBossChallengeTeamMemeberItemUIController.UpdateView(staticActor2);
-			if (staticActor2 != null && staticActor2._0024aFC())
+			if (staticActor2 != null && staticActor2._0024WJC())
 			{
 				m_temAssistUints2.Clear();
 				m_temAssistUints2.AddRange(m_temAssistUints);
 				int battleAssistId = FormationHelper.GetBattleAssistId(staticActor2);
-				if (BattleAssistHelper._0024wDb(battleAssistId, m_temAssistUints2, out var _))
+				if (BattleAssistHelper._0024XDb(battleAssistId, m_temAssistUints2, out var _))
 				{
 					m_assistActiveIdList.Add(battleAssistId);
 				}
@@ -342,7 +342,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 	{
 		if (_1 != null && EventOnHeroClick != null)
 		{
-			EventOnHeroClick(_1._0024QeC());
+			EventOnHeroClick(_1._0024MIC());
 		}
 	}
 
@@ -350,7 +350,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 	{
 		if (_1 != null && EventOnHeroDetailClick != null)
 		{
-			EventOnHeroDetailClick(_1._0024QeC());
+			EventOnHeroDetailClick(_1._0024MIC());
 		}
 	}
 
@@ -359,7 +359,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		List<int> list = null;
 		if (GodDemonUIUtil.IsGodDemon(_1))
 		{
-			list = GameStaticVar.gamePlayer._0024IfD(m_selectLevelId).ToList();
+			list = GameStaticVar.gamePlayer._0024hkD(m_selectLevelId).ToList();
 		}
 		HeroDetailCtrl.RefreshView(_1, _1: false, CharDetailType, list, _1: true);
 	}
@@ -402,7 +402,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		if (newBossChallengeTeamLevelItemUIController.ItemIndex < count)
 		{
 			int num = m_cfg.LevelList.get_Item(count - 1 - newBossChallengeTeamLevelItemUIController.ItemIndex);
-			IEnumerable<int> source = GameStaticVar.gamePlayer._0024IfD(num);
+			IEnumerable<int> source = GameStaticVar.gamePlayer._0024hkD(num);
 			BossChallengeExLevelInfo bossChallengeExLevelInfo = (m_challengeEntryInfo.LevelInfos.ContainsKey(num) ? m_challengeEntryInfo.LevelInfos.get_Item(num) : null);
 			IStaticActor staticActor = ((source.Count() <= 0) ? null : CustomizedCharacterUIUtility.GetStaticActorPreview(CharDetailType, source.ElementAt(0)));
 			newBossChallengeTeamLevelItemUIController.UpdateView(num, bossChallengeExLevelInfo, staticActor as StaticActor);
@@ -423,7 +423,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		NewBossChallengeTeamHeroItemUIController newBossChallengeTeamHeroItemUIController = _1 as NewBossChallengeTeamHeroItemUIController;
 		if (EventOnHeroClick != null)
 		{
-			EventOnHeroClick(newBossChallengeTeamHeroItemUIController.Actor._0024QeC());
+			EventOnHeroClick(newBossChallengeTeamHeroItemUIController.Actor._0024MIC());
 		}
 	}
 
@@ -433,7 +433,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		if (newBossChallengeTeamHeroItemUIController.ItemIndex < m_heroList.Count)
 		{
 			StaticActor staticActor = m_heroList.get_Item(newBossChallengeTeamHeroItemUIController.ItemIndex);
-			newBossChallengeTeamHeroItemUIController.UpdateView(staticActor, GetHeroBelongLevelInfo(staticActor._0024QeC()));
+			newBossChallengeTeamHeroItemUIController.UpdateView(staticActor, GetHeroBelongLevelInfo(staticActor._0024MIC()));
 			newBossChallengeTeamHeroItemUIController.UpdateSelect(m_selectCharId);
 		}
 	}
@@ -446,7 +446,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 			m_assistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(gameObject);
 			m_assistDetailUICtrl.AddPointDescComponent();
 		}
-		IEnumerable<int> source = GameStaticVar.gamePlayer._0024IfD(m_selectLevelId);
+		IEnumerable<int> source = GameStaticVar.gamePlayer._0024hkD(m_selectLevelId);
 		m_assistDetailUICtrl.UpdateInfo(_1.m_assistInfo.ID, _1: false, source.ToList());
 	}
 
@@ -469,7 +469,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 			foreach (IStaticActor item in staticActorsPreview)
 			{
 				StaticActor staticActor = item as StaticActor;
-				if (filtrateInfo.FiltrateChar(staticActor._0024QeC()))
+				if (filtrateInfo.FiltrateChar(staticActor._0024MIC()))
 				{
 					flag = true;
 					break;
@@ -503,7 +503,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 	{
 		foreach (KeyValuePair<int, BossChallengeExLevelInfo> levelInfo in m_challengeEntryInfo.LevelInfos)
 		{
-			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024IfD(levelInfo.Key);
+			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024hkD(levelInfo.Key);
 			if (enumerable != null && enumerable.Contains(_1))
 			{
 				return levelInfo.Value;

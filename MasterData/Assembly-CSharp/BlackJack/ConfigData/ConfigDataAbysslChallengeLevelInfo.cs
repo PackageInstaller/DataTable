@@ -299,7 +299,7 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public IEnumerable<ConfigDataAbysslChallengeDamageInfo> GetChallengeDamageInfos()
 	{

@@ -10,30 +10,30 @@ public class ActorSkillAttachBuf : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		m_owner._0024bab();
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
-		List<int> list = _0024joC();
+		m_owner._0024Cab();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		List<int> list = _0024gSC();
 		if (list.Count == 0)
 		{
 			return;
 		}
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			actionProcessAttackBase._0024KZA(skillPipeTarget._0024EbC());
+			actionProcessAttackBase._0024mZA(skillPipeTarget._0024AFC());
 		}
 		foreach (BattleActorBase skillPipeTarget2 in m_skillPipeTargetList)
 		{
 			foreach (int item in list)
 			{
-				skillPipeTarget2._0024jcC(item, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+				skillPipeTarget2._0024EGC(item, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 			}
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 
-	protected virtual List<int> _0024joC()
+	protected virtual List<int> _0024gSC()
 	{
 		return m_conf.FuncParams;
 	}

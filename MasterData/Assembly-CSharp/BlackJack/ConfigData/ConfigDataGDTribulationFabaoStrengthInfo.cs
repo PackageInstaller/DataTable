@@ -117,7 +117,7 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescFullStrKey
@@ -132,7 +132,7 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string DescFull => ConfigDataUtils._0024kGb(DescFullStrKey);
+	public string DescFull => ConfigDataUtils._0024MGb(DescFullStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -147,7 +147,7 @@ public sealed class ConfigDataGDTribulationFabaoStrengthInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationFabaoStrengthInfo()

@@ -38,13 +38,13 @@ public class TurnTableAllRewardUIController : UIControllerBase
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024DTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024vYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			return;
 		}
 		LBTurntableOperationalActivityBase lBTurntableOperationalActivityBase = iLBOperationalActivityBase as LBTurntableOperationalActivityBase;
-		int num = lBTurntableOperationalActivityBase?._0024pCe() ?? 0;
+		int num = lBTurntableOperationalActivityBase?._0024bje() ?? 0;
 		ConfigDataFateTurntablePool configDataFateTurntablePool = ConfigDataLoader.Instance.GetConfigDataFateTurntablePool(num);
 		if (lBTurntableOperationalActivityBase == null || configDataFateTurntablePool == null || null == m_itemParent)
 		{
@@ -60,7 +60,7 @@ public class TurnTableAllRewardUIController : UIControllerBase
 		for (int num3 = poolConf.Count - 1; num3 >= 0; num3--)
 		{
 			ConfigDataFateTurntableRewardInfo configDataFateTurntableRewardInfo = ConfigDataLoader.Instance.GetConfigDataFateTurntableRewardInfo(poolConf.get_Item(num3));
-			bool flag = lBTurntableOperationalActivityBase._0024OCe().Contains(configDataFateTurntableRewardInfo.ID);
+			bool flag = lBTurntableOperationalActivityBase._0024Aje().Contains(configDataFateTurntableRewardInfo.ID);
 			if (configDataFateTurntableRewardInfo != null)
 			{
 				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataFateTurntableRewardInfo.Reward, out var _2);

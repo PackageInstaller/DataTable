@@ -7,55 +7,55 @@ namespace BlackJack.ProjectU.Common;
 
 public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, ICommonActorComp, IStaticActorEquip
 {
-	private ConfigDataCharacterBaseInfo _0024uxA;
+	private ConfigDataCharacterBaseInfo _0024lzA;
 
-	private ICommonActorCompEquip _0024UxA;
+	private ICommonActorCompEquip _0024LzA;
 
-	private ICommonActorCompBasic _0024vxA;
+	private ICommonActorCompBasic _0024mzA;
 
-	private IStaticActorEquipDataContainer _0024VxA;
+	private IStaticActorEquipDataContainer _0024MzA;
 
 	public StaticActorCompEquip(IStaticActorCompOwner _1, IStaticActorEquipDataContainer _1)
 		: base(_1)
 	{
-		_0024VxA = _1;
+		_0024MzA = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024UxA = m_owner._0024Pcd();
-		_0024vxA = m_owner._0024Qcd();
+		_0024LzA = m_owner._0024RGd();
+		_0024mzA = m_owner._0024SGd();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		_0024uxA = _0024vxA._0024CIC();
+		_0024lzA = _0024mzA._0024zMC();
 		return true;
 	}
 
-	public bool _0024zGd(CharacterEquipType _1, out int _1)
+	public bool _0024BLd(CharacterEquipType _1, out int _1)
 	{
-		int num = _0024UxA._0024SIC(_1);
-		if (_0024uxA.GetEquipEnhanceInfo(_1, num) == null)
+		int num = _0024LzA._0024pnC(_1);
+		if (_0024lzA.GetEquipEnhanceInfo(_1, num) == null)
 		{
 			_1 = 3101;
 			return false;
 		}
-		if (_0024ehd(_1))
+		if (_0024GLd(_1))
 		{
 			_1 = 3500;
 			return false;
 		}
-		if (_0024yQb(_1))
+		if (_0024Brb(_1))
 		{
 			_1 = 3212;
 			return false;
@@ -64,51 +64,51 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 		return true;
 	}
 
-	public bool _0024ZGd(CharacterEquipType _1, out int _1)
+	public bool _0024cLd(CharacterEquipType _1, out int _1)
 	{
-		_0024UxA._0024TIC(_1);
-		int num = _0024vxA._0024QeC();
-		int num2 = _0024UxA._0024SIC(_1);
+		_0024LzA._0024qnC(_1);
+		int num = _0024mzA._0024MIC();
+		int num2 = _0024LzA._0024pnC(_1);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterEquipEnhance, num, (int)_1, num2);
-		m_env._0024Cjd(gameEventDefault);
+		m_env._0024FNd(gameEventDefault);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024ahd(InstanceBagItem _1, out int _1)
+	public bool _0024CLd(InstanceBagItem _1, out int _1)
 	{
-		return _0024UxA._0024vIC(_1, out _1);
+		return _0024LzA._0024RnC(_1, out _1);
 	}
 
-	public void _0024Ahd(InstanceBagItem _1)
+	public void _0024dLd(InstanceBagItem _1)
 	{
 		if (_1 == null)
 		{
-			_0024Urb("charId {0} equip enchantment scroll info is null" + _0024vxA._0024QeC());
+			_0024Xrb("charId {0} equip enchantment scroll info is null" + _0024mzA._0024MIC());
 			return;
 		}
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.m_itemId);
-		_0024VxA._0024LnC(configDataEnchantmentScrollInfo.Equip, _1);
-		_0024UxA._0024VIC(configDataEnchantmentScrollInfo.Equip, _1.m_itemId);
+		_0024MzA._0024IRC(configDataEnchantmentScrollInfo.Equip, _1);
+		_0024LzA._0024snC(configDataEnchantmentScrollInfo.Equip, _1.m_itemId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo2 = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.m_itemId);
-		int num = _0024vxA._0024QeC();
+		int num = _0024mzA._0024MIC();
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterEquipEnchantment, num, (int)configDataEnchantmentScrollInfo2.Equip, _1.m_itemId);
-		m_env._0024Cjd(gameEventDefault);
+		m_env._0024FNd(gameEventDefault);
 	}
 
-	public CharacterEquipInfo _0024bhd(CharacterEquipType _1)
+	public CharacterEquipInfo _0024DLd(CharacterEquipType _1)
 	{
-		return _0024VxA._0024xid(_1);
+		return _0024MzA._0024and(_1);
 	}
 
-	public IEnumerable<CharacterEquipInfo> _0024Bhd()
+	public IEnumerable<CharacterEquipInfo> _0024eLd()
 	{
-		return _0024VxA._0024yid();
+		return _0024MzA._0024bnd();
 	}
 
-	public InstanceBagItem _0024chd(CharacterEquipType _1)
+	public InstanceBagItem _0024ELd(CharacterEquipType _1)
 	{
-		Dictionary<CharacterEquipType, InstanceBagItem> dictionary = _0024UxA._0024XIC();
+		Dictionary<CharacterEquipType, InstanceBagItem> dictionary = _0024LzA._0024unC();
 		if (!dictionary.ContainsKey(_1))
 		{
 			return null;
@@ -116,64 +116,64 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 		return dictionary.get_Item(_1);
 	}
 
-	public Dictionary<CharacterEquipType, InstanceBagItem> _0024Chd()
+	public Dictionary<CharacterEquipType, InstanceBagItem> _0024fLd()
 	{
-		return _0024UxA._0024XIC();
+		return _0024LzA._0024unC();
 	}
 
-	public ConfigDataCharacterEquipEnhanceInfo _0024dhd(CharacterEquipType _1)
+	public ConfigDataCharacterEquipEnhanceInfo _0024FLd(CharacterEquipType _1)
 	{
-		int num = _0024vxA._0024QeC();
-		int num2 = _0024UxA._0024SIC(_1);
-		ConfigDataCharacterEquipEnhanceInfo equipEnhanceInfo = _0024uxA.GetEquipEnhanceInfo(_1, num2);
+		int num = _0024mzA._0024MIC();
+		int num2 = _0024LzA._0024pnC(_1);
+		ConfigDataCharacterEquipEnhanceInfo equipEnhanceInfo = _0024lzA.GetEquipEnhanceInfo(_1, num2);
 		if (equipEnhanceInfo == null)
 		{
-			_0024urb("charId:{0} 找不到武器:{1} 的强化：{2}信息", num, _1, num2);
+			_0024xrb("charId:{0} 找不到武器:{1} 的强化：{2}信息", num, _1, num2);
 		}
 		return equipEnhanceInfo;
 	}
 
-	public ConfigDataCharacterEquipEnhanceInfo _0024Dhd(int _1, CharacterEquipType _1)
+	public ConfigDataCharacterEquipEnhanceInfo _0024gLd(int _1, CharacterEquipType _1)
 	{
-		int num = _0024vxA._0024QeC();
-		ConfigDataCharacterEquipEnhanceInfo equipEnhanceInfo = _0024uxA.GetEquipEnhanceInfo(_1, _1);
+		int num = _0024mzA._0024MIC();
+		ConfigDataCharacterEquipEnhanceInfo equipEnhanceInfo = _0024lzA.GetEquipEnhanceInfo(_1, _1);
 		if (equipEnhanceInfo == null)
 		{
-			_0024urb("charId:{0} 找不到武器:{1} 的强化：{2}信息", num, _1, _1);
+			_0024xrb("charId:{0} 找不到武器:{1} 的强化：{2}信息", num, _1, _1);
 		}
 		return equipEnhanceInfo;
 	}
 
-	public bool _0024yQb(CharacterEquipType _1)
+	public bool _0024Brb(CharacterEquipType _1)
 	{
-		ConfigDataCharacterEquipEnhanceInfo configDataCharacterEquipEnhanceInfo = _0024dhd(_1);
-		return m_owner._0024Qcd()._0024fbC() < configDataCharacterEquipEnhanceInfo.CharacterLevelLimit;
+		ConfigDataCharacterEquipEnhanceInfo configDataCharacterEquipEnhanceInfo = _0024FLd(_1);
+		return m_owner._0024SGd()._0024bFC() < configDataCharacterEquipEnhanceInfo.CharacterLevelLimit;
 	}
 
-	public bool _0024ehd(CharacterEquipType _1)
+	public bool _0024GLd(CharacterEquipType _1)
 	{
-		int num = _0024UxA._0024SIC(_1);
-		if (_0024uxA.GetEquipEnhanceInfo(_1, num + 1) == null)
+		int num = _0024LzA._0024pnC(_1);
+		if (_0024lzA.GetEquipEnhanceInfo(_1, num + 1) == null)
 		{
 			return true;
 		}
-		int num2 = _0024Ehd(_1);
+		int num2 = _0024hLd(_1);
 		return num >= num2;
 	}
 
-	public int _0024Ehd(CharacterEquipType _1)
+	public int _0024hLd(CharacterEquipType _1)
 	{
-		return _0024uxA.EquipType2Infos.get_Item(_1).RarityInfos.Select((ConfigDataCharacterEquipRarityInfo configDataCharacterEquipRarityInfo) => configDataCharacterEquipRarityInfo.MaxSection).Max();
+		return _0024lzA.EquipType2Infos.get_Item(_1).RarityInfos.Select((ConfigDataCharacterEquipRarityInfo configDataCharacterEquipRarityInfo) => configDataCharacterEquipRarityInfo.MaxSection).Max();
 	}
 
-	public int _0024fhd(CharacterEquipType _1, int _1)
+	public int _0024HLd(CharacterEquipType _1, int _1)
 	{
-		int num = _0024Ehd(_1);
-		if (_0024uxA.EquipType2Infos.get_Item(_1).GetEquipEnhanceInfo(num).CharacterLevelLimit <= _0024vxA._0024fbC())
+		int num = _0024hLd(_1);
+		if (_0024lzA.EquipType2Infos.get_Item(_1).GetEquipEnhanceInfo(num).CharacterLevelLimit <= _0024mzA._0024bFC())
 		{
 			return num;
 		}
-		List<ConfigDataCharacterEquipRarityInfo> rarityInfos = _0024uxA.EquipType2Infos.get_Item(_1).RarityInfos;
+		List<ConfigDataCharacterEquipRarityInfo> rarityInfos = _0024lzA.EquipType2Infos.get_Item(_1).RarityInfos;
 		rarityInfos.Sort((ConfigDataCharacterEquipRarityInfo configDataCharacterEquipRarityInfo, ConfigDataCharacterEquipRarityInfo configDataCharacterEquipRarityInfo2) => configDataCharacterEquipRarityInfo.MaxSection.CompareTo(configDataCharacterEquipRarityInfo2.MaxSection));
 		int result = 0;
 		foreach (ConfigDataCharacterEquipRarityInfo item in rarityInfos)
@@ -191,9 +191,9 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 		return result;
 	}
 
-	public bool _0024Fhd(CharacterEquipType _1, out int _1)
+	public bool _0024iLd(CharacterEquipType _1, out int _1)
 	{
-		CharacterEquipInfo characterEquipInfo = _0024VxA._0024xid(_1);
+		CharacterEquipInfo characterEquipInfo = _0024MzA._0024and(_1);
 		if (characterEquipInfo == null)
 		{
 			_1 = 3506;
@@ -208,17 +208,17 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 		return true;
 	}
 
-	public void _0024ghd(CharacterEquipType _1)
+	public void _0024ILd(CharacterEquipType _1)
 	{
-		InstanceBagItem instanceBagItem = _0024VxA._0024Xid(_1);
-		_0024VxA._0024mnC(_1);
-		_0024UxA._0024WIC(_1);
-		int num = _0024vxA._0024QeC();
+		InstanceBagItem instanceBagItem = _0024MzA._0024And(_1);
+		_0024MzA._0024jRC(_1);
+		_0024LzA._0024tnC(_1);
+		int num = _0024mzA._0024MIC();
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterTakeDownJewelry, num, (int)_1, instanceBagItem?.m_itemId ?? 0);
-		m_env._0024Cjd(gameEventDefault);
+		m_env._0024FNd(gameEventDefault);
 	}
 
-	public bool _0024Ghd(int _1, out bool _1)
+	public bool _0024jLd(int _1, out bool _1)
 	{
 		_1 = false;
 		ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(_1);
@@ -227,7 +227,7 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 			return false;
 		}
 		List<int> list = new List<int>();
-		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024UxA._0024XIC())
+		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024LzA._0024unC())
 		{
 			if (item.Value != null)
 			{
@@ -239,7 +239,7 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 		return true;
 	}
 
-	public bool _0024hhd(int _1, out bool _1, out ConfigDataJewelrySuitInfo _1, out List<int> _1, out bool _1)
+	public bool _0024JLd(int _1, out bool _1, out ConfigDataJewelrySuitInfo _1, out List<int> _1, out bool _1)
 	{
 		_1 = false;
 		_1 = null;
@@ -251,7 +251,7 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 			return false;
 		}
 		List<int> list = new List<int>();
-		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024UxA._0024XIC())
+		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024LzA._0024unC())
 		{
 			if (item.Value != null)
 			{
@@ -263,18 +263,18 @@ public class StaticActorCompEquip : StaticActorCompBase, IStaticActorCompEquip, 
 		return true;
 	}
 
-	public void _0024Hhd(ConfigDataShenlinjindanInfo _1)
+	public void _0024kLd(ConfigDataShenlinjindanInfo _1)
 	{
 		foreach (CharacterEquipType value in Enum.GetValues(typeof(CharacterEquipType)))
 		{
-			while (_0024bhd(value).Section < _1.EquipEnhanceLevel && !_0024ehd(value))
+			while (_0024DLd(value).Section < _1.EquipEnhanceLevel && !_0024GLd(value))
 			{
-				if (_0024ZGd(value, out var _2))
+				if (_0024cLd(value, out var _2))
 				{
-					_0024Trb("UseShenlinjindan, EquipEnhance success, equipType={0} level={1}", value, _0024bhd(value).Section);
+					_0024Wrb("UseShenlinjindan, EquipEnhance success, equipType={0} level={1}", value, _0024DLd(value).Section);
 					continue;
 				}
-				_0024Urb("UseShenlinjindan, EquipEnhance failed, equipType={0} errCode={1}", value, _2);
+				_0024Xrb("UseShenlinjindan, EquipEnhance failed, equipType={0} errCode={1}", value, _2);
 				break;
 			}
 		}

@@ -29,17 +29,17 @@ public class NewPlayerGiftItemUIController : ScrollItemBaseUIController
 		m_rdComp.mDynamicParams.Clear();
 		m_rdComp.mDynamicParams.Add(num.ToString());
 		m_rdComp.mDynamicParams.Add(_1.IsFixStoreItem ? "free" : "pay");
-		m_rdComp._0024cpb();
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+		m_rdComp._0024Fpb();
+		int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
 		if (_1.IsFixStoreItem)
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.ItemGold.itemfix.Cfg.ID);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.ItemGold.itemfix.Cfg.ID, dayOfYear);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.ItemGold.itemfix.Cfg.ID);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.ItemGold.itemfix.Cfg.ID, dayOfYear);
 		}
 		else if (_1.ItemCfg.SpecialRedPoint != SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID, dayOfYear);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID, dayOfYear);
 		}
 	}
 

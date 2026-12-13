@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerChasm : IGamePlayerChasmBase
 {
-	IGlobalEventOfChasm _0024sPd();
+	IGlobalEventOfChasm _0024wud();
 
-	void _0024SPd(ProChasmInfo _1);
+	void _0024Wud(ProChasmInfo _1);
 
-	void _0024tPd(ProChasmInfo _1);
+	void _0024xud(ProChasmInfo _1);
 }

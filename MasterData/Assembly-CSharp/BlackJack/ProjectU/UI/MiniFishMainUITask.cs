@@ -121,21 +121,21 @@ public class MiniFishMainUITask(string _1) : UITask(typeof(MiniFishMainUITask).N
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", OnCoveredButtonClick);
 		}
-		Singleton<EventManager>.Instance._0024oNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
-		Singleton<EventManager>.Instance._0024oNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
-		Singleton<EventManager>.Instance._0024nNb<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
-		Singleton<EventManager>.Instance._0024nNb<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
-		Singleton<EventManager>.Instance._0024nNb<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
+		Singleton<EventManager>.Instance._0024RNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
+		Singleton<EventManager>.Instance._0024RNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
+		Singleton<EventManager>.Instance._0024QNb<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
+		Singleton<EventManager>.Instance._0024QNb<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
+		Singleton<EventManager>.Instance._0024QNb<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024QNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
-		Singleton<EventManager>.Instance._0024QNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
-		Singleton<EventManager>.Instance._0024PNb<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
-		Singleton<EventManager>.Instance._0024PNb<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
-		Singleton<EventManager>.Instance._0024PNb<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
+		Singleton<EventManager>.Instance._0024uNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
+		Singleton<EventManager>.Instance._0024uNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
+		Singleton<EventManager>.Instance._0024tNb<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
+		Singleton<EventManager>.Instance._0024tNb<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
+		Singleton<EventManager>.Instance._0024tNb<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
 	}
 
 	private void OnFishPointStartClick(ConfigDataFishInfo _1, ConfigDataFishPointInfo _1, Transform _1)
@@ -175,7 +175,7 @@ public class MiniFishMainUITask(string _1) : UITask(typeof(MiniFishMainUITask).N
 
 	private void OnCoveredButtonClick(UIControllerBase _1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FishGameQuit), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FishGameQuit), () =>
 		{
 			Singleton<FishGameContext>.Instance.EndGame(_1: true);
 		}, null);

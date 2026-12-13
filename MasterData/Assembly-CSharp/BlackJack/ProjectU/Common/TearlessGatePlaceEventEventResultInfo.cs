@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGatePlaceEventEventResultInfo : TearlessGateEventResultInfo
 {
 	[CompilerGenerated]
-	private TearlessGateGridInfo _0024jtA;
+	private TearlessGateGridInfo _0024TTA;
 
 	public TearlessGateGridInfo PlacedGridInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jtA;
+			return _0024TTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jtA = value;
+			_0024TTA = value;
 		}
 	}
 

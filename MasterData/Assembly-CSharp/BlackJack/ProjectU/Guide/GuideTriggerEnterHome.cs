@@ -9,13 +9,13 @@ public class GuideTriggerEnterHome : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.Home_Enter, TryTrigger);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Home_Enter, TryTrigger);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.Home_Enter, TryTrigger);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Home_Enter, TryTrigger);
 	}
 
 	protected override bool CheckTrigger()

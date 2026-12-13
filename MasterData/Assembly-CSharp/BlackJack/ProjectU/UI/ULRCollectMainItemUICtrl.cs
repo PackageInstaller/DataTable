@@ -42,12 +42,12 @@ public class ULRCollectMainItemUICtrl : ActivityEntrySceneItemBaseController
 
 	protected void OnClick()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.ULR_Type_Click, m_slot.m_type, m_slot.P1);
+		Singleton<EventManager>.Instance._0024wNb(EventID.ULR_Type_Click, m_slot.m_type, m_slot.P1);
 	}
 
 	private void ShowInternal()
 	{
-		m_text.text = ULRCollectUtils.GetNameByType(m_slot.m_type, m_boxInfo._0024QMb(), m_slot.P1);
+		m_text.text = ULRCollectUtils.GetNameByType(m_slot.m_type, m_boxInfo._0024uMb(), m_slot.P1);
 		m_ctrl.SetToUIStateExtra(IsUnlock ? "Normal" : "Lock");
 		m_redMark.SetActiveSafely(_1: false);
 		if (m_slot.m_type == ULRBoxPosIndex.ULRBoxPosIndex_EntryBox)

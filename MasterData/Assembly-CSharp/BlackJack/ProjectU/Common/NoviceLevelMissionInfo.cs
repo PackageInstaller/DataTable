@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class NoviceLevelMissionInfo
 {
 	[CompilerGenerated]
-	private NoviceLevelMissionStatus _0024OJA;
+	private NoviceLevelMissionStatus _0024zkA;
 
 	[CompilerGenerated]
-	private DateTime _0024pJA;
+	private DateTime _0024ZkA;
 
 	[CompilerGenerated]
-	private bool _0024PJA;
+	private bool _0024aKA;
 
 	[CompilerGenerated]
-	private int _0024qJA;
+	private int _0024AKA;
 
 	public HashSet<int> FreeRewards = new HashSet<int>();
 
@@ -27,12 +27,12 @@ public class NoviceLevelMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OJA;
+			return _0024zkA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OJA = value;
+			_0024zkA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class NoviceLevelMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pJA;
+			return _0024ZkA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pJA = value;
+			_0024ZkA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class NoviceLevelMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PJA;
+			return _0024aKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PJA = value;
+			_0024aKA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class NoviceLevelMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qJA;
+			return _0024AKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qJA = value;
+			_0024AKA = value;
 		}
 	}
 

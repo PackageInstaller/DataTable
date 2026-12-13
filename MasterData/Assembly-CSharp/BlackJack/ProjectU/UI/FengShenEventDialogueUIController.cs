@@ -357,7 +357,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		ConfigDataBackgroundInfo configDataBackgroundInfo = ((_1.Background > 0) ? ConfigDataLoader.Instance.GetConfigDataBackgroundInfo(_1.Background) : null);
 		if (configDataBackgroundInfo != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataBackgroundInfo.PlaceNameStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataBackgroundInfo.PlaceNameStrKey);
 			if (!string.IsNullOrEmpty(configDataBackgroundInfo.MatResPath))
 			{
 				m_backGroundImage.sprite = null;
@@ -530,7 +530,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		m_optionGroup.SetActiveSafely(_1: false);
 		if (BattleStaticVar.isInCutSceneState)
 		{
-			if (Singleton<BattleManager>.Instance.curBattle._0024eYC().IsCanSkipSceneAction)
+			if (Singleton<BattleManager>.Instance.curBattle._0024gdd().IsCanSkipSceneAction)
 			{
 				if (_1.PlayMode == DialogPlayMode.DialogPlayMode_Semiautomatic)
 				{
@@ -759,7 +759,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			float num = (float)m_curDialogInfo.AutoPlayDelayTime / 1000f;
 			if (IsAutoPlayDialog && m_curDialogInfo.PlayMode != DialogPlayMode.DialogPlayMode_Automatic && string.IsNullOrEmpty(m_curDialogInfo.Voice))
 			{
-				num += (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DialogDelayExtraTime) / 1000f;
+				num += (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DialogDelayExtraTime) / 1000f;
 			}
 			int curDialogId = m_curDialogInfo.ID;
 			m_endDialogTimerCallBackId = Singleton<TimerManager>.Instance.Start(num, () =>
@@ -831,7 +831,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		{
 		case BattleSceneActionType.BattleSceneActionType_TimeLine:
 		{
-			actionProcess = ProcessFactory._0024pZA<ActionProcessTimeLine>(ProcessType.ProcessType_TimeLine);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessTimeLine>(ProcessType.ProcessType_TimeLine);
 			int param1OrDefault = configDataBattleSceneActionInfo.GetParam1OrDefault(0);
 			int actor = ((param1OrDefault != 0) ? configDataBattleSceneActionInfo.GetParam2OrDefault(0) : 0);
 			if (param1OrDefault != 0 && configDataBattleSceneActionInfo.Param3 != null && configDataBattleSceneActionInfo.Param3.Count > 0)
@@ -845,18 +845,18 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			break;
 		}
 		case BattleSceneActionType.BattleSceneActionType_MorphAnimation:
-			actionProcess = ProcessFactory._0024pZA<ActionProcessMorphAnimation>(ProcessType.ProcessType_MorphAnimation);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessMorphAnimation>(ProcessType.ProcessType_MorphAnimation);
 			((ActionProcessMorphAnimation)actionProcess).m_fadeTime = configDataBattleSceneActionInfo.Param1.get_Item(0);
 			((ActionProcessMorphAnimation)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param2.get_Item(0);
 			((ActionProcessMorphAnimation)actionProcess).m_res = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_MorphAnimationQueue:
-			actionProcess = ProcessFactory._0024pZA<ActionProcessMorphAnimationQueue>(ProcessType.ProcessType_MorphAnimationQueue);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessMorphAnimationQueue>(ProcessType.ProcessType_MorphAnimationQueue);
 			((ActionProcessMorphAnimationQueue)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param2.get_Item(0);
 			((ActionProcessMorphAnimationQueue)actionProcess).m_eventStr = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_ActorAnimation:
-			actionProcess = ProcessFactory._0024pZA<ActionProcessActorAnimation>(ProcessType.ProcessType_ActorAnimation);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessActorAnimation>(ProcessType.ProcessType_ActorAnimation);
 			((ActionProcessActorAnimation)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param1.get_Item(0);
 			((ActionProcessActorAnimation)actionProcess).m_dramaBehaviorId = configDataBattleSceneActionInfo.Param2.get_Item(0);
 			((ActionProcessActorAnimation)actionProcess).m_lifeTime = 0;
@@ -867,19 +867,19 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			}
 			break;
 		case BattleSceneActionType.BattleSceneActionType_ActorAnimationEnd:
-			actionProcess = ProcessFactory._0024pZA<ActionProcessActorAnimationEnd>(ProcessType.ProcessType_ActorAnimationEnd);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessActorAnimationEnd>(ProcessType.ProcessType_ActorAnimationEnd);
 			((ActionProcessActorAnimationEnd)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param1.get_Item(0);
 			break;
 		case BattleSceneActionType.BattleSceneActionType_Sound:
-			actionProcess = ProcessFactory._0024pZA<ActionProcessPlaySound>(ProcessType.ProcessType_PlaySound);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessPlaySound>(ProcessType.ProcessType_PlaySound);
 			((ActionProcessPlaySound)actionProcess).m_resName = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_Music:
-			actionProcess = ProcessFactory._0024pZA<ActionProcessPlayMusic>(ProcessType.ProcessType_PlayMusic);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessPlayMusic>(ProcessType.ProcessType_PlayMusic);
 			((ActionProcessPlayMusic)actionProcess).m_bgm = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_CameraShake:
-			actionProcess = ProcessFactory._0024pZA<ActionProcessCameraShake>(ProcessType.ProcessType_CameraShake);
+			actionProcess = ProcessFactory._0024QZA<ActionProcessCameraShake>(ProcessType.ProcessType_CameraShake);
 			((ActionProcessCameraShake)actionProcess).m_amplitude = configDataBattleSceneActionInfo.GetParam1OrDefault(0);
 			((ActionProcessCameraShake)actionProcess).m_frequency = configDataBattleSceneActionInfo.GetParam2OrDefault(0);
 			((ActionProcessCameraShake)actionProcess).m_duration = configDataBattleSceneActionInfo.GetParam4OrDefault(0);
@@ -993,8 +993,8 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		if (m_autoPlayButton.gameObject.activeSelf && IsAutoPlayDialog)
 		{
 			SetAutoPlayDialogueInternal(_1: false);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Skip);
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxCancel);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Skip);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel);
 			DialogSkipBoxUITask.ShowDialogSkipBox(m_curDialogInfo.SkipMessageID, text, text2, () =>
 			{
 				OnHandleSkipCurDialog();
@@ -1003,8 +1003,8 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 		else
 		{
-			string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Skip);
-			string text4 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxCancel);
+			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Skip);
+			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel);
 			DialogSkipBoxUITask.ShowDialogSkipBox(m_curDialogInfo.SkipMessageID, text3, text4, OnHandleSkipCurDialog, null);
 		}
 	}

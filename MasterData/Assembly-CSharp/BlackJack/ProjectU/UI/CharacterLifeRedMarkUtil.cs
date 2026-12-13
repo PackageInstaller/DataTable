@@ -12,7 +12,7 @@ public static class CharacterLifeRedMarkUtil
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CharacterLifeText, _1.ID);
+		return projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CharacterLifeText, _1.ID);
 	}
 
 	public static bool HaveReaded(ConfigDataCharacterPerformanceInfo _1)
@@ -21,14 +21,14 @@ public static class CharacterLifeRedMarkUtil
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CharacterLifeVoice, _1.ID);
+		return projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CharacterLifeVoice, _1.ID);
 	}
 
 	public static void SetHaveReaded(ConfigDataCharacterLifeData _1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CharacterLifeText, _1.ID);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterLifeText, _1.ID);
 		}
 	}
 
@@ -36,7 +36,7 @@ public static class CharacterLifeRedMarkUtil
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CharacterLifeVoice, _1.ID);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterLifeVoice, _1.ID);
 		}
 	}
 }

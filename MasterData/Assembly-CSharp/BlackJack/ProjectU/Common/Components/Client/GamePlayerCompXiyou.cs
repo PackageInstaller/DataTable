@@ -7,9 +7,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompXiyou : GamePlayerCompXiyouBase, IGamePlayerCompXiyou, IGamePlayerCompXiyouBase, IGamePlayerComp, IGamePlayerXiyouBase, IXiyouGameEnv, IGamePlayerXiyou, ICustomizedProviderClientForBattle, ICustomizedProviderForBattle
 {
-	private IXiyouDataContainer _0024LDb;
+	private IXiyouDataContainer _0024JFb;
 
-	private IGamePlayerCompBattle _0024mDb;
+	private IGamePlayerCompBattle _0024kFb;
 
 	public GamePlayerCompXiyou(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -22,149 +22,149 @@ public sealed class GamePlayerCompXiyou : GamePlayerCompXiyouBase, IGamePlayerCo
 		{
 			return false;
 		}
-		_0024LDb = _0024kPB()._0024Fmd() as IXiyouDataContainer;
-		_0024mDb = _0024kPB()._0024ikD<IGamePlayerCompBattle>("Battle");
+		_0024JFb = _0024fQB()._0024IQd() as IXiyouDataContainer;
+		_0024kFb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
 		return true;
 	}
 
-	public void _0024Bzd(XiyouGameInfo _1)
+	public void _0024zDD(XiyouGameInfo _1)
 	{
-		_0024lMc(_1);
+		_0024dQc(_1);
 	}
 
-	public void _0024czd()
+	public void _0024ZDD()
 	{
-		_0024LMc();
+		_0024DQc();
 	}
 
-	public void _0024Czd(XiyouWayPointInfo _1)
+	public void _0024aeD(XiyouWayPointInfo _1)
 	{
-		_0024mMc(_1);
+		_0024eQc(_1);
 	}
 
-	public void _0024dzd(int _1, List<int> _1)
+	public void _0024AeD(int _1, List<int> _1)
 	{
-		_0024MMc(_1, _1);
+		_0024EQc(_1, _1);
 	}
 
-	public void _0024Dzd(int _1, List<int> _1, XiyouEventInfo _1)
+	public void _0024beD(int _1, List<int> _1, XiyouEventInfo _1)
 	{
-		_0024NMc(_1, _1, _1);
+		_0024FQc(_1, _1, _1);
 	}
 
-	public void _0024ezd(List<XiyouGetRewardReqParam> _1)
+	public void _0024BeD(List<XiyouGetRewardReqParam> _1)
 	{
-		_0024nMc(_1);
+		_0024fQc(_1);
 	}
 
-	public void _0024Ezd(XiyouOpenedCardPackInfo _1, int _1, int _1)
+	public void _0024ceD(XiyouOpenedCardPackInfo _1, int _1, int _1)
 	{
-		_0024oMc(_1);
+		_0024gQc(_1);
 		if (_1 != 0 && _1 != 0)
 		{
-			_0024rMc(_1, _1);
+			_0024jQc(_1, _1);
 		}
 	}
 
-	public void _0024fzd(List<int> _1)
+	public void _0024CeD(List<int> _1)
 	{
-		_0024OMc(_1);
+		_0024GQc(_1);
 	}
 
-	public void _0024Fzd(int _1, int _1)
+	public void _0024deD(int _1, int _1)
 	{
-		m_compBattleBase._0024Ifd(_1);
-		_0024yMc(_1);
+		m_compBattleBase._0024KJd(_1);
+		_0024qQc(_1);
 	}
 
-	public void _0024gzd(BattleRecord _1, XiyouWayPointBattleResultInfo _1)
+	public void _0024DeD(BattleRecord _1, XiyouWayPointBattleResultInfo _1)
 	{
 		if (_1.IsWin)
 		{
-			BattleResultStatInfo battleResultStatInfo = _0024mDb._0024Kpd();
-			_0024Anc(_1, _1, battleResultStatInfo._0024lEb());
+			BattleResultStatInfo battleResultStatInfo = _0024kFb._0024OTd();
+			_0024SQc(_1, _1, battleResultStatInfo._0024MEb());
 		}
-		m_compBattleBase._0024nfd();
+		m_compBattleBase._0024pJd();
 	}
 
-	public void _0024Gzd(int _1, XiyouGameRecordInfo _1)
+	public void _0024eeD(int _1, XiyouGameRecordInfo _1)
 	{
 		if (_1 != null)
 		{
 			if (_1 > 0)
 			{
-				_0024LDb._0024EeE(_1);
+				_0024JFb._0024vlE(_1);
 			}
 			else
 			{
-				_0024LDb._0024TaD(_1);
+				_0024JFb._0024sfD(_1);
 			}
 		}
 	}
 
-	public void _0024hzd(int _1)
+	public void _0024EeD(int _1)
 	{
-		_0024LDb._0024feE(_1);
+		_0024JFb._0024VlE(_1);
 	}
 
-	public int _0024Hzd()
+	public int _0024feD()
 	{
-		return _0024zMc();
+		return _0024rQc();
 	}
 
-	public int _0024izd()
+	public int _0024FeD()
 	{
-		return _0024Cnc();
+		return _0024UQc();
 	}
 
-	public int _0024Izd()
+	public int _0024geD()
 	{
-		return _0024dnc();
+		return _0024vQc();
 	}
 
-	public XiyouGameRecordInfo _0024jzd()
+	public XiyouGameRecordInfo _0024GeD()
 	{
-		return _0024Dnc();
+		return _0024VQc();
 	}
 
-	public DateTime _0024Jzd(int _1)
+	public DateTime _0024heD(int _1)
 	{
-		XiyouBossInfo xiyouBossInfo = _0024LDb._0024geE();
-		if (xiyouBossInfo == null || !xiyouBossInfo._0024mnb())
+		XiyouBossInfo xiyouBossInfo = _0024JFb._0024WlE();
+		if (xiyouBossInfo == null || !xiyouBossInfo._0024Pnb())
 		{
 			return DateTime.MinValue;
 		}
-		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024Mnb(_1);
+		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024qnb(_1);
 		if (xiyouBossBattleInfo == null)
 		{
 			return DateTime.MinValue;
 		}
-		int num = xiyouBossBattleInfo._0024Lnb();
+		int num = xiyouBossBattleInfo._0024pnb();
 		return xiyouBossInfo.UnlockTime.AddDays(num);
 	}
 
-	public void _0024kzd(int _1, int _1, int _1)
+	public void _0024HeD(int _1, int _1, int _1)
 	{
-		m_compBattleBase._0024Ifd(_1);
-		_0024Bnc(_1, _1);
+		m_compBattleBase._0024KJd(_1);
+		_0024TQc(_1, _1);
 	}
 
-	public void _0024Kzd(BattleRecord _1, XiyouBossBattleResultInfo _1)
+	public void _0024ieD(BattleRecord _1, XiyouBossBattleResultInfo _1)
 	{
 		if (_1.IsWin)
 		{
-			BattleResultStatInfo battleResultStatInfo = _0024mDb._0024Kpd();
-			_0024enc(_1, _1, battleResultStatInfo._0024lEb());
+			BattleResultStatInfo battleResultStatInfo = _0024kFb._0024OTd();
+			_0024wQc(_1, _1, battleResultStatInfo._0024MEb());
 		}
-		m_compBattleBase._0024nfd();
+		m_compBattleBase._0024pJd();
 	}
 
-	public void _0024lzd(int _1, int _1)
+	public void _0024IeD(int _1, int _1)
 	{
-		_0024rMc(_1, _1);
+		_0024jQc(_1, _1);
 	}
 
-	public bool _0024Lzd(int _1, int _1, out int _1)
+	public bool _0024jeD(int _1, int _1, out int _1)
 	{
 		ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(_1);
 		if (configDataXiyouChooseEventInfo == null)
@@ -183,7 +183,7 @@ public sealed class GamePlayerCompXiyou : GamePlayerCompXiyouBase, IGamePlayerCo
 			_1 = -111;
 			return false;
 		}
-		if (!_0024TMc(configDataXiyouChooseEffectInfo.ConditionList))
+		if (!_0024LQc(configDataXiyouChooseEffectInfo.ConditionList))
 		{
 			_1 = 14321;
 			return false;
@@ -192,14 +192,14 @@ public sealed class GamePlayerCompXiyou : GamePlayerCompXiyouBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024mzd(int _1, int _1)
+	public void _0024JeD(int _1, int _1)
 	{
 		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(_1);
 		if (configDataXiyouRelicsInfo == null || m_lbGame == null)
 		{
 			return;
 		}
-		_0024VMc().TryGetValue(_1, out var value);
+		_0024NQc().TryGetValue(_1, out var value);
 		int stackLimit = configDataXiyouRelicsInfo.StackLimit;
 		for (int i = 0; i < _1; i++)
 		{
@@ -207,31 +207,31 @@ public sealed class GamePlayerCompXiyou : GamePlayerCompXiyouBase, IGamePlayerCo
 			{
 				break;
 			}
-			_0024WMc(_0024KjB(_1));
+			_0024OQc(_0024JkB(_1));
 			value++;
 		}
 	}
 
-	private XiyouRelicInfo _0024KjB(int _1)
+	private XiyouRelicInfo _0024JkB(int _1)
 	{
 		return new XiyouRelicInfo(_1, 0uL);
 	}
 
-	public bool _0024Mod(BattleType _1, List<int> _1)
+	public bool _0024QSd(BattleType _1, List<int> _1)
 	{
 		return true;
 	}
 
-	public bool _0024nod(BattleType _1)
+	public bool _0024rSd(BattleType _1)
 	{
 		return false;
 	}
 
-	public void _0024Nod(BattleType _1, bool _1, ref bool _1, List<int> _1)
+	public void _0024RSd(BattleType _1, bool _1, ref bool _1, List<int> _1)
 	{
 	}
 
-	public bool _0024ood(BattleType _1, int _1)
+	public bool _0024sSd(BattleType _1, int _1)
 	{
 		return true;
 	}

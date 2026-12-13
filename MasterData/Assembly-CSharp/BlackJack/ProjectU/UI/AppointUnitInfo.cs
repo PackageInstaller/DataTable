@@ -52,7 +52,7 @@ public class AppointUnitInfo
 		if (m_config.RelatedLevelIdList.Count == 0)
 		{
 			int  = 0;
-			m_isComplete = GameStaticVar.gamePlayer._0024kkD(m_config.UnlockCond, out );
+			m_isComplete = GameStaticVar.gamePlayer._0024aPD(m_config.UnlockCond, out );
 			m_isOpen = m_isComplete;
 			return;
 		}
@@ -65,9 +65,9 @@ public class AppointUnitInfo
 			case GameFunctionType.GameFunctionType_CreateLife:
 			case GameFunctionType.GameFunctionType_ExpInstance:
 			{
-				SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024KKb(functionType);
-				flag = GameStaticVar.gamePlayer._0024hSD(secretsCopyType, item2);
-				bool flag2 = GameStaticVar.gamePlayer._0024fSD(secretsCopyType, item2);
+				SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024oKb(functionType);
+				flag = GameStaticVar.gamePlayer._0024YXD(secretsCopyType, item2);
+				bool flag2 = GameStaticVar.gamePlayer._0024WXD(secretsCopyType, item2);
 				if (flag)
 				{
 					m_isComplete = true;
@@ -87,7 +87,7 @@ public class AppointUnitInfo
 					break;
 				}
 				ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(configDataRiftLevelInfo.SectionId);
-				RiftChapterBehavieInfo riftChapterBehavieInfo = GameStaticVar.gamePlayer._0024Hvd(configDataRiftSectionInfo.ChapterInfo.ID);
+				RiftChapterBehavieInfo riftChapterBehavieInfo = GameStaticVar.gamePlayer._0024RZd(configDataRiftSectionInfo.ChapterInfo.ID);
 				RiftSectionBehavieInfo riftSectionInfo = RiftUtils.GetRiftSectionInfo(configDataRiftSectionInfo.ID, riftChapterBehavieInfo);
 				flag = riftSectionInfo.m_isCompleted;
 				bool isUnlock = riftSectionInfo.m_isUnlock;

@@ -25,10 +25,13 @@ from KalpaCommon import (
     DLL_DIR,
     HOTFIX_CSHARP_SUBDIR,
     HOTFIX_DLL_SUBDIR,
+    PLATFORM_NAME,
     ROOT_DIR,
     TABLES_SUBDIR,
     TARGET_BUNDLE_NAME,
+    assets_platform_dir,
     console,
+    hotupdate_platform_dir,
     mode_root,
 )
 from KalpaDecrypt import decrypt_asset_dir
@@ -65,7 +68,7 @@ def cmd_painting(args) -> int:
     try:
         root = mode_root(args.out)
         painting_dir = root / "Painting"
-        assets_dir = root / "Assets" / "Android"
+        assets_dir = assets_platform_dir(args.out)
 
         # 清单只拉一次，数据表/立绘资产共用
         manifest = None
@@ -118,7 +121,7 @@ def cmd_painting(args) -> int:
 
 def cmd_master(args) -> int:
     """数据表模式：
-    1. 检查/更新 HotUpdate/Default/Android/Assembly-CSharp.dll.bytes，解密重建为标准 .NET DLL，
+    1. 检查/更新 HotUpdate/Default/StandaloneWindows64/Assembly-CSharp.dll.bytes，解密重建为标准 .NET DLL，
        并使用 ilspycmd -r <dll_dir> 反编译到 MasterData/Assembly-CSharp/；
     2. 检查/下载 configdata_abs.b 并导出全部 JSON 配置表到 MasterData/Tables/。
     """
@@ -126,7 +129,7 @@ def cmd_master(args) -> int:
         root = mode_root(args.out)
         master_root = root / "MasterData"
         master_root.mkdir(parents=True, exist_ok=True)
-        assets_dir = root / "Assets" / "Android"
+        assets_dir = assets_platform_dir(args.out)
 
         # 1. 热更 Assembly-CSharp.dll.bytes 解密重建 + ilspycmd 反编译
         try:
@@ -214,16 +217,15 @@ def cmd_assets(args) -> int:
 
 
 def cmd_status(args) -> int:
-    root = Path(args.out)
-    for label, rel in (
-        ("Assets", "Assets"),
-        ("HotUpdate", "HotUpdate"),
-        ("MasterData/Tables", f"MasterData/{TABLES_SUBDIR}"),
-        ("MasterData/HotFix", f"MasterData/{HOTFIX_DLL_SUBDIR}"),
-        ("MasterData/Assembly-CSharp", f"MasterData/{HOTFIX_CSHARP_SUBDIR}"),
-        ("Painting", "Painting"),
+    root = mode_root(args.out)
+    for label, p in (
+        (f"Assets/{PLATFORM_NAME}", assets_platform_dir(args.out)),
+        (f"HotUpdate/Default/{PLATFORM_NAME}", hotupdate_platform_dir(args.out)),
+        ("MasterData/Tables", root / "MasterData" / TABLES_SUBDIR),
+        ("MasterData/HotFix", root / "MasterData" / HOTFIX_DLL_SUBDIR),
+        ("MasterData/Assembly-CSharp", root / "MasterData" / HOTFIX_CSHARP_SUBDIR),
+        ("Painting", root / "Painting"),
     ):
-        p = root / rel
         if not p.exists():
             console.print(f"{label}: (无)")
             continue
@@ -246,7 +248,7 @@ def cmd_find(args) -> int:
         return 1
     low = keyword.lower()
     root = mode_root(args.out)
-    assets_dir = root / "Assets" / "Android"
+    assets_dir = assets_platform_dir(args.out)
     painting_dir = root / "Painting"
 
     entries = load_painting_entries(assets_dir, root / "MasterData")

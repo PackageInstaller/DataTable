@@ -51,11 +51,11 @@ public class CampCharacterFood : CampCharacter
 			m_fishMissionRewardLst.Clear();
 			m_fishMissionSendCount = 0;
 			{
-				foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024TRD(MissionType.MissionType_DailyMission))
+				foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024lxD(MissionType.MissionType_DailyMission))
 				{
-					if ((item._0024GBe() == 1001 || item._0024GBe() == 1002 || item._0024GBe() == 1003) && item._0024hBe())
+					if ((item._0024SHe() == 1001 || item._0024SHe() == 1002 || item._0024SHe() == 1003) && item._0024tHe())
 					{
-						MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(item._0024GBe());
+						MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(item._0024SHe());
 						missionCompletedConfirmReqNetTask.EventOnStop += OnFoodNetTaskEnd;
 						missionCompletedConfirmReqNetTask.Start();
 						m_fishMissionSendCount++;
@@ -90,7 +90,7 @@ public class CampCharacterFood : CampCharacter
 		{
 			m_playerContext.EventOnAppointCompleteNtf += PlayerContextOnEventOnAppointCompleteNtf;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Appoint_StateChg, OnStateChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Appoint_StateChg, OnStateChg);
 	}
 
 	private void UnRegisterEvent()
@@ -99,7 +99,7 @@ public class CampCharacterFood : CampCharacter
 		{
 			m_playerContext.EventOnAppointCompleteNtf -= PlayerContextOnEventOnAppointCompleteNtf;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Appoint_StateChg, OnStateChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Appoint_StateChg, OnStateChg);
 	}
 
 	protected void OnStateChg()
@@ -115,7 +115,7 @@ public class CampCharacterFood : CampCharacter
 
 	protected static int DailyMissionRemainSeconds(DateTime _1, MissionCompleteCondInfo _1)
 	{
-		int num = UnnaturalTimeCalculator._0024SMb(_1);
+		int num = UnnaturalTimeCalculator._0024wMb(_1);
 		if (_1.P1 <= num && _1.P2 > num)
 		{
 			return 0;
@@ -151,7 +151,7 @@ public class CampCharacterFood : CampCharacter
 		}
 		if (m_fishMissionSendCount == 0)
 		{
-			m_fishMissionRewardLst = BagItemHelper._0024NKB(m_fishMissionRewardLst);
+			m_fishMissionRewardLst = BagItemHelper._0024MLB(m_fishMissionRewardLst);
 			if (m_fishMissionRewardLst.Count > 0)
 			{
 				ShowRewardUITask.StartUITask(m_fishMissionRewardLst);
@@ -201,22 +201,22 @@ public class CampCharacterFood : CampCharacter
 			return;
 		}
 		int index = UnityEngine.Random.Range(0, Config.DefRandomDialogueID.Count);
-		List<ILBGamePlayerProcessingMissionBase> list = playerContext.GamePlayer._0024tRD().ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = playerContext.GamePlayer._0024KxD().ToList();
 		if (list == null)
 		{
 			return;
 		}
-		DateTime dateTime = playerContext.GamePlayer._0024Jpd();
+		DateTime dateTime = playerContext.GamePlayer._0024NTd();
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		int num = int.MaxValue;
 		bool flag = false;
 		foreach (ILBGamePlayerProcessingMissionBase item in list)
 		{
-			if (item == null || (item._0024GBe() != 1002 && item._0024GBe() != 1003 && item._0024GBe() != 1004))
+			if (item == null || (item._0024SHe() != 1002 && item._0024SHe() != 1003 && item._0024SHe() != 1004))
 			{
 				continue;
 			}
-			foreach (MissionCompleteCondInfo completeCond in item._0024FBe().CompleteCondList)
+			foreach (MissionCompleteCondInfo completeCond in item._0024RHe().CompleteCondList)
 			{
 				if (completeCond.CondType == MissionCompleteCondType.MissionCompleteCondType_TimeSection)
 				{

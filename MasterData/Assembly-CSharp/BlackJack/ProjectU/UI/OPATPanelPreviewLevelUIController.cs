@@ -49,7 +49,7 @@ public class OPATPanelPreviewLevelUIController : OPATPanelBaseUIController
 			{
 				m_timeText.text = OperateActivityUIUtil.GetTimeStr(_1);
 			}
-			int num = ((_1._0024ECe().OperationalActivityParms.Count > 0) ? _1._0024ECe().OperationalActivityParms.get_Item(0).P2 : 0);
+			int num = ((_1._0024QIe().OperationalActivityParms.Count > 0) ? _1._0024QIe().OperationalActivityParms.get_Item(0).P2 : 0);
 			int _2 = 0;
 			int _3 = 0;
 			bool previewLevelRewardCount = PreviewLevelUIUtility.GetPreviewLevelRewardCount(num, out _2, out _3);
@@ -71,12 +71,12 @@ public class OPATPanelPreviewLevelUIController : OPATPanelBaseUIController
 	protected void OnClickOpenLevelGroup()
 	{
 		ILBOperationalActivityBase activityInfo = ActivityInfo;
-		if (activityInfo != null && activityInfo._0024ECe().OperationalActivityParms.Count > 0)
+		if (activityInfo != null && activityInfo._0024QIe().OperationalActivityParms.Count > 0)
 		{
-			int p = activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P2;
+			int p = activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2;
 			if (p != 0)
 			{
-				SelectCardPreviewLevelUITask.StartUITask(activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1, p);
+				SelectCardPreviewLevelUITask.StartUITask(activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1, p);
 			}
 		}
 	}

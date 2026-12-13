@@ -38,15 +38,15 @@ public class LeveItemUIController : UIControllerBase
 	private void UpdateInfo()
 	{
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_battleLevelInfo.BattleSceneID);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InvalidLevel);
-		m_levelName.text = ((configDataBattleSceneInfo == null) ? text : ConfigDataUtils._0024kGb(configDataBattleSceneInfo.SceneNameStrKey));
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InvalidLevel);
+		m_levelName.text = ((configDataBattleSceneInfo == null) ? text : ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey));
 	}
 
 	private void OnToggleClick(UIControllerBase _1)
 	{
 		if (m_battleLevelInfo != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.LevelUI_OnItemClick, m_battleLevelInfo);
+			Singleton<EventManager>.Instance._0024VNb(EventID.LevelUI_OnItemClick, m_battleLevelInfo);
 		}
 	}
 }

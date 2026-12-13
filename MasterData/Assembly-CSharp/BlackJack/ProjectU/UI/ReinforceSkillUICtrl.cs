@@ -143,15 +143,15 @@ public class ReinforceSkillUICtrl : UIControllerBase
 		if (m_reinforceConfig != null)
 		{
 			m_charId = _1;
-			m_staticActor = GameStaticVar.gamePlayer._0024ahD(m_charId);
+			m_staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId);
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_reinforceConfig.Skill4Star);
 			m_skillIcon0.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			m_skillIconGray0.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_reinforceConfig.Skill56Star);
 			m_skillIcon1.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			m_skillIconGray1.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
-			bool flag = m_staticActor._0024ICC().Any();
-			bool flag2 = flag && m_staticActor._0024FbC() > 4;
+			bool flag = m_staticActor._0024ehC().Any();
+			bool flag2 = flag && m_staticActor._0024BFC() > 4;
 			m_skillGrayState0.SetToUIStateExtra(flag ? "normal" : "gray");
 			m_skillGrayState1.SetToUIStateExtra(flag2 ? "normal" : "gray");
 			OnSkillSelectClick(flag2 ? 1 : 0);
@@ -174,16 +174,16 @@ public class ReinforceSkillUICtrl : UIControllerBase
 	{
 		if (m_staticActor == null)
 		{
-			m_staticActor = GameStaticVar.gamePlayer._0024ahD(m_charId);
+			m_staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId);
 		}
 		if (m_curSkillId == m_reinforceConfig.Skill4Star)
 		{
-			m_unlockMark.SetActiveSafely(m_staticActor._0024FbC() >= 4);
+			m_unlockMark.SetActiveSafely(m_staticActor._0024BFC() >= 4);
 			m_unlockText.SetTextSafely(StringTableId.StringTableId_ReinforceTips16.GetString());
 		}
 		else
 		{
-			m_unlockMark.SetActiveSafely(m_staticActor._0024FbC() >= 5);
+			m_unlockMark.SetActiveSafely(m_staticActor._0024BFC() >= 5);
 			m_unlockText.SetTextSafely(StringTableId.StringTableId_ReinforceTips17.GetString());
 		}
 		if (m_skillUIInfo == null)
@@ -192,7 +192,7 @@ public class ReinforceSkillUICtrl : UIControllerBase
 		}
 		else
 		{
-			m_skillUIInfo._0024vSb(m_curSkillId, SkillTypeEnum.PositiveSkill);
+			m_skillUIInfo._0024ZSb(m_curSkillId, SkillTypeEnum.PositiveSkill);
 		}
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(m_skillUIInfo, null, m_skillNameText, m_descText);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(m_skillUIInfo, m_cdText, m_categoryText, m_scopeText, m_rangeText);

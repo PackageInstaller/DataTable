@@ -51,7 +51,7 @@ public static class FeiHuaLingUIHelper
 
 	public static bool IsActivityOpen(bool _1)
 	{
-		return QuShuiLiuShangUIHelper.CheckAndHintEntryActivityOpenCommonLogic(GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_FeiHuaLing), _1);
+		return QuShuiLiuShangUIHelper.CheckAndHintEntryActivityOpenCommonLogic(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_FeiHuaLing), _1);
 	}
 
 	public static IEnumerable<ConfigDataFeiHuaLingInfo> GetShowFeiHuaLingCfgs(LBFeiHuaLingOperationalActivity _1)
@@ -60,7 +60,7 @@ public static class FeiHuaLingUIHelper
 		{
 			return Enumerable.Empty<ConfigDataFeiHuaLingInfo>();
 		}
-		int activityId = _1._0024dCe();
+		int activityId = _1._0024pIe();
 		return from configDataFeiHuaLingInfo in ConfigDataLoader.Instance.GetAllConfigDataFeiHuaLingInfo().Values
 			where configDataFeiHuaLingInfo.RelatedActivityId == activityId
 			orderby configDataFeiHuaLingInfo.OpenDay
@@ -73,7 +73,7 @@ public static class FeiHuaLingUIHelper
 		if (_1 != null)
 		{
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			DateTime dateTime = _1._0024FCe();
+			DateTime dateTime = _1._0024RIe();
 			result = (currServerTime - dateTime).Days;
 		}
 		return result;
@@ -86,7 +86,7 @@ public static class FeiHuaLingUIHelper
 			return false;
 		}
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (!(gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_FeiHuaLing) is LBFeiHuaLingOperationalActivity lBFeiHuaLingOperationalActivity))
+		if (!(gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_FeiHuaLing) is LBFeiHuaLingOperationalActivity lBFeiHuaLingOperationalActivity))
 		{
 			return false;
 		}
@@ -100,8 +100,8 @@ public static class FeiHuaLingUIHelper
 				break;
 			}
 			int missionId = configDataFeiHuaLingInfo.MissionId;
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = gamePlayer._0024URD(missionId);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = gamePlayer._0024mxD(missionId);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return true;
 			}
@@ -118,7 +118,7 @@ public static class FeiHuaLingUIHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.ContentStrKey);
+			return ConfigDataUtils._0024MGb(_1.ContentStrKey);
 		}
 		return string.Empty;
 	}

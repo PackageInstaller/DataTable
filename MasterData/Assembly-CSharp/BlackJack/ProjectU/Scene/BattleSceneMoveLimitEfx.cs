@@ -32,7 +32,7 @@ public class BattleSceneMoveLimitEfx
 	{
 		if (_1.OnlyForwardBackward.GetValueSafely(0, 0) > 0)
 		{
-			m_efxId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_OnlyForwardBackwardDefaultLimitEfxId);
+			m_efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OnlyForwardBackwardDefaultLimitEfxId);
 			int valueSafely = _1.OnlyForwardBackward.GetValueSafely(2, 0);
 			int valueSafely2 = _1.OnlyForwardBackward.GetValueSafely(3, 0);
 			m_efxSize = new Vector2(valueSafely, valueSafely2);
@@ -76,14 +76,14 @@ public class BattleSceneMoveLimitEfx
 	public void StartMove(Grid2D _1, bool _1, Action _1)
 	{
 		m_actionOnEnd = _1;
-		if (Grid2D._0024ZEb(_1, Grid2D.Null))
+		if (Grid2D._0024bfb(_1, Grid2D.Null))
 		{
 			SetEfxActive(_1: false);
 			m_curGridPos = _1;
 			m_isLerping = false;
 			NotifyOnEnd();
 		}
-		else if (!_1 || Grid2D._0024ZEb(m_curGridPos, Grid2D.Null) || Grid2D._0024ZEb(m_curGridPos, _1))
+		else if (!_1 || Grid2D._0024bfb(m_curGridPos, Grid2D.Null) || Grid2D._0024bfb(m_curGridPos, _1))
 		{
 			SetEfxActive(_1: true);
 			m_curGridPos = _1;

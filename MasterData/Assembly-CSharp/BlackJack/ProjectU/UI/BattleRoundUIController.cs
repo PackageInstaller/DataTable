@@ -41,13 +41,13 @@ public class BattleRoundUIController : UIControllerBase
 	[AutoBind("./TeamStartRoot/HeadImage", AutoBindAttribute.InitState.NotInit, false)]
 	protected Image m_headImage;
 
-	private BattleRuleType BattleRule => Singleton<BattleManager>.Instance.mainBattle._0024eYC().BattleRule;
+	private BattleRuleType BattleRule => Singleton<BattleManager>.Instance.mainBattle._0024gdd().BattleRule;
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		Singleton<EventManager>.Instance._0024ONb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-		Singleton<EventManager>.Instance._0024oNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
+		Singleton<EventManager>.Instance._0024sNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+		Singleton<EventManager>.Instance._0024RNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
 		gameObject.SetActiveSafely(_1: false);
 		m_campRoundUIState.SetActiveSafely(_1: false);
 		m_commonRoundBeginUIState.SetActiveSafely(_1: false);
@@ -57,8 +57,8 @@ public class BattleRoundUIController : UIControllerBase
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024rNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-		Singleton<EventManager>.Instance._0024QNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
+		Singleton<EventManager>.Instance._0024UNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+		Singleton<EventManager>.Instance._0024uNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
 	}
 
 	private void EventOnCampActionStarting(BattleCamp _1, bool _1, bool _1, Action _1)
@@ -73,7 +73,7 @@ public class BattleRoundUIController : UIControllerBase
 					Debug.Log($"[BattleAction] 第{BattleStaticVar.curTurnNum}回合开始");
 					gameObject.SetActiveSafely(_1: true);
 					m_commonRoundBeginUIState.SetActiveSafely(_1: true);
-					m_roundText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleTurn), (BattleStaticVar.curTurnNum > 30) ? BattleStaticVar.curTurnNum.ToString() : UIUtility.GetSingleChineseNumber(BattleStaticVar.curTurnNum));
+					m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleTurn), (BattleStaticVar.curTurnNum > 30) ? BattleStaticVar.curTurnNum.ToString() : UIUtility.GetSingleChineseNumber(BattleStaticVar.curTurnNum));
 					m_commonRoundBeginUIState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
 					{
 						EndCallBack();
@@ -88,7 +88,7 @@ public class BattleRoundUIController : UIControllerBase
 			{
 				gameObject.SetActiveSafely(_1: true);
 				m_campRoundUIState.SetActiveSafely(_1: true);
-				m_roundNumText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleTurn), (BattleStaticVar.curTurnNum > 30) ? BattleStaticVar.curTurnNum.ToString() : UIUtility.GetSingleChineseNumber(BattleStaticVar.curTurnNum));
+				m_roundNumText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleTurn), (BattleStaticVar.curTurnNum > 30) ? BattleStaticVar.curTurnNum.ToString() : UIUtility.GetSingleChineseNumber(BattleStaticVar.curTurnNum));
 				bool flag = TeamUtility.IsTeamCamp(TeamUtility.GetHostTeamType(), _1);
 				AudioPlayUtility.PlaySoundIndependently(flag ? "UI_Combat_YangZhiZhenLogo_Show" : "UI_Combat_YinZhiZhenLogo_Show");
 				m_campRoundUIState.SetToUIStateExtra(flag ? "MyRound" : "EnemyRound", _1: false, _1: true, delegate
@@ -112,13 +112,13 @@ public class BattleRoundUIController : UIControllerBase
 			return;
 		}
 		m_endAction = _1;
-		if (BattleRule == BattleRuleType.BattleRuleType_Rotation || BattleHelper._0024IUb() || (BattleStaticVar.isTeamUpMode && _1._0024QHA() == BattleStaticVar.hostTeamCamp))
+		if (BattleRule == BattleRuleType.BattleRuleType_Rotation || BattleHelper._0024nUb() || (BattleStaticVar.isTeamUpMode && _1._0024NHA() == BattleStaticVar.hostTeamCamp))
 		{
 			gameObject.SetActiveSafely(_1: true);
 			m_teamActionUIState.SetActiveSafely(_1: true);
 			bool flag = true;
-			ControllerId controllerId = _1._0024rHA();
-			FormationPlayerInfo formationPlayerInfo = Singleton<BattleManager>.Instance.mainBattle._0024sSC(controllerId);
+			ControllerId controllerId = _1._0024oHA();
+			FormationPlayerInfo formationPlayerInfo = Singleton<BattleManager>.Instance.mainBattle._0024UxC(controllerId);
 			if (formationPlayerInfo != null)
 			{
 				if (BattleStaticVar.battleType == BattleType.BattleType_GuildBattlePveHero || BattleStaticVar.battleType == BattleType.BattleType_GuildBattlePveMonster)
@@ -136,7 +136,7 @@ public class BattleRoundUIController : UIControllerBase
 					m_headImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(formationPlayerInfo.HeadIcon, formationPlayerInfo.BattleShowIcon));
 				}
 			}
-			if (BattleRule != BattleRuleType.BattleRuleType_Rotation && !BattleHelper._0024IUb())
+			if (BattleRule != BattleRuleType.BattleRuleType_Rotation && !BattleHelper._0024nUb())
 			{
 				SetPlayerSerialNumber(controllerId);
 			}
@@ -148,7 +148,7 @@ public class BattleRoundUIController : UIControllerBase
 			{
 				m_teamActionUIState.SetToUIStateExtra("MyAction");
 			}
-			else if (TeamUtility.IsFriendTeamType(_1._0024kHA()))
+			else if (TeamUtility.IsFriendTeamType(_1._0024hHA()))
 			{
 				m_teamActionUIState.SetToUIStateExtra(flag ? "FriendNpcAction" : "FriendAction");
 			}

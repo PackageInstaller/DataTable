@@ -28,7 +28,7 @@ public class GuildBuildHeroEquipLeftPanelItemUIController : UIControllerBase
 		if (_1 != null)
 		{
 			m_normalOrEmptyCommonUIStateController.SetToUIStateExtra("Normal");
-			UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, _1._0024QeC());
+			UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, _1._0024MIC());
 		}
 		else
 		{

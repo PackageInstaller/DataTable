@@ -91,7 +91,7 @@ public class XuanYuanEventTreasureStoreUIController : UIControllerBase
 			}
 			xuanYuanEventTreasureStoreItemUIController.UpdateItem(_1, _1, _1.get_Item(i));
 		}
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_towerId) : null);
 		if (climbTowerGame != null)
 		{
 			m_currency14Value.text = climbTowerGame.GetGameCurrencyCount(CurrencyType.CurrencyType_ClimbTowerCoin).ToString();

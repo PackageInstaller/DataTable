@@ -257,7 +257,7 @@ public class GuildBattleAttackUITask(string _1) : UITask(_1)
 		}
 		if (selectTeamInfo == null || selectTeamInfo.CharIds.Count <= 0)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleEmptyTeamTip), OnTeamEditButtonClick, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleEmptyTeamTip), OnTeamEditButtonClick, null);
 			return;
 		}
 		MessageBox.Show(StringTableId.StringTableId_GuildBattleAttackWarningBeforeBattleTip, () =>

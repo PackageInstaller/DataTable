@@ -105,7 +105,7 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item.SetSelect(item.m_huanShouPrefabInstance._0024YEc() == _1);
+				item.SetSelect(item.m_huanShouPrefabInstance._0024yhc() == _1);
 			}
 		}
 		m_activeSelectBeastItemIndex = _1;
@@ -153,8 +153,8 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 
 	private void RefreshBeastList()
 	{
-		m_beastList = GameStaticVar.gamePlayer._0024WXD();
-		int num = GameStaticVar.gamePlayer._0024cwd();
+		m_beastList = GameStaticVar.gamePlayer._0024Ude();
+		int num = GameStaticVar.gamePlayer._0024mAD();
 		m_selectedInstance = SBVBeastHelper.GetPlayerHuanShouPrefabInstance(num);
 		int num2 = 0;
 		foreach (SBSectHuanShouPrefabInstance beast in m_beastList)
@@ -200,10 +200,10 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 		try
 		{
 			int num = ((m_plateInfo != null) ? m_plateInfo.ID : 0);
-			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_selectedInstance._0024ege());
+			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_selectedInstance._0024qme());
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSBSectHuanShouBaseInfo.CharId);
 			m_activeBeasticon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
-			int num2 = m_selectedInstance._0024fge();
+			int num2 = m_selectedInstance._0024rme();
 			Image component = m_panItem.transform.Find("IconImage").GetComponent<Image>();
 			if (num2 == 0)
 			{
@@ -236,7 +236,7 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 			{
 				m_plateUI = HuanShouPlateUIController.CreateItemIcon(m_crystalRoot, m_plateInfo);
 			}
-			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024wXD().GetValueSafely(m_selectedInstance._0024Ege());
+			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024ude().GetValueSafely(m_selectedInstance._0024Qme());
 			m_plateUI.ShowView(valueSafely, _1: false);
 			m_plateUI.SetAllAddVisible(_1: false);
 		}

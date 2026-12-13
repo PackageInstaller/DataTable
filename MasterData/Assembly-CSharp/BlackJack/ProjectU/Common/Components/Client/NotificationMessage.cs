@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 public class NotificationMessage
 {
 	[CompilerGenerated]
-	private NotificationMessageType _0024wBb;
+	private NotificationMessageType _0024SDb;
 
 	[CompilerGenerated]
-	private IList<object> _0024WBb;
+	private IList<object> _0024tDb;
 
 	public NotificationMessageType MessageType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024wBb;
+			return _0024SDb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024wBb = value;
+			_0024SDb = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class NotificationMessage
 		[CompilerGenerated]
 		get
 		{
-			return _0024WBb;
+			return _0024tDb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WBb = value;
+			_0024tDb = value;
 		}
 	}
 

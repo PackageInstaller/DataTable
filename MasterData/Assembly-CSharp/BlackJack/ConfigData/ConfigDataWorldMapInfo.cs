@@ -252,7 +252,7 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -267,7 +267,7 @@ public sealed class ConfigDataWorldMapInfo : IMessage<ConfigDataWorldMapInfo>, I
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWorldMapInfo()

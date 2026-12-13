@@ -82,10 +82,10 @@ public class BattleSceneManager : Singleton<BattleSceneManager>
 		UpdateBattleMapInfo();
 		PreBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(BattleSceneInfo.PreBattleSceneId);
 		PostBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(BattleSceneInfo.PostBattleSceneId);
-		Singleton<EventManager>.Instance._0024nNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnResumeSceneDefaultEclipse);
-		Singleton<EventManager>.Instance._0024NNb<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnTimelineGameObjectHide);
-		Singleton<EventManager>.Instance._0024nNb<bool>(EventID.Battle_SetAllSceneObjActive, EventOnSetAllSceneObjActive);
-		Singleton<EventManager>.Instance._0024MNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
+		Singleton<EventManager>.Instance._0024QNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnResumeSceneDefaultEclipse);
+		Singleton<EventManager>.Instance._0024rNb<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnTimelineGameObjectHide);
+		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.Battle_SetAllSceneObjActive, EventOnSetAllSceneObjActive);
+		Singleton<EventManager>.Instance._0024qNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
 		m_moveLimitEfx.Init(BattleSceneInfo);
 		return true;
 	}
@@ -105,10 +105,10 @@ public class BattleSceneManager : Singleton<BattleSceneManager>
 		}
 		BattleSceneEclipse.ClearEclipseShader();
 		BattleSceneOverlay.ClearSceneColorShader();
-		Singleton<EventManager>.Instance._0024PNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnResumeSceneDefaultEclipse);
-		Singleton<EventManager>.Instance._0024qNb<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnTimelineGameObjectHide);
-		Singleton<EventManager>.Instance._0024PNb<bool>(EventID.Battle_SetAllSceneObjActive, EventOnSetAllSceneObjActive);
-		Singleton<EventManager>.Instance._0024pNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
+		Singleton<EventManager>.Instance._0024tNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnResumeSceneDefaultEclipse);
+		Singleton<EventManager>.Instance._0024TNb<GameObjectType, bool>(EventID.Timeline_GameObjectHide, EventOnTimelineGameObjectHide);
+		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.Battle_SetAllSceneObjActive, EventOnSetAllSceneObjActive);
+		Singleton<EventManager>.Instance._0024SNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
 		Singleton<BattleSceneManager>.DestroyInstance();
 		m_moveLimitEfx.UnInit();
 		m_sceneType = SceneType.None;
@@ -195,7 +195,7 @@ public class BattleSceneManager : Singleton<BattleSceneManager>
 
 	public void UpdateBattleSceneCamera(BattleBase _1, bool _1 = false)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = _1._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = _1._0024gdd();
 		Grid2D grid2D = ((BattleStaticVar.hostTeamCamp != BattleCamp.Defend) ? configDataBattleSceneInfo.GetAttackBattleCampCameraDefaultPos() : configDataBattleSceneInfo.GetDefendBattleCampCameraDefaultPos());
 		Vector3 posFollowGrid2D = BattleMapInfo.GetPosFollowGrid2D(grid2D);
 		UpdateBattleSceneCamera(posFollowGrid2D, _1);

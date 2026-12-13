@@ -6,12 +6,12 @@ namespace ProjectU.LogicBase.Utility;
 
 public static class ShuffleTools
 {
-	public static void _0024Vf<T>(IBattleActorEnv _1, List<T> _1, out List<T> _1)
+	public static void _0024wf<T>(IBattleActorEnv _1, List<T> _1, out List<T> _1)
 	{
 		_1 = _1.ToList();
 		for (int i = 0; i < _1.Count; i++)
 		{
-			int num = _1._0024NAd(_1.Count);
+			int num = _1._0024Pfd(_1.Count);
 			if (num != i)
 			{
 				T value = _1.get_Item(num);
@@ -21,12 +21,12 @@ public static class ShuffleTools
 		}
 	}
 
-	public static void _0024wf<T>(IBattleActorEnv _1, List<T> _1, out List<T> _1)
+	public static void _0024Wf<T>(IBattleActorEnv _1, List<T> _1, out List<T> _1)
 	{
 		int count = _1.Count;
 		for (int i = 0; i < count; i++)
 		{
-			int num = _1._0024NAd(count);
+			int num = _1._0024Pfd(count);
 			if (num != i)
 			{
 				T value = _1.get_Item(num);

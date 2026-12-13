@@ -31,9 +31,9 @@ public sealed class XianJianReviewItemUIController : UIControllerBase
 	public void ShowView(ConfigDataWayPointEventInfo _1, ConfigDataWayPointChapterInfo _1, int _1)
 	{
 		m_wayPointEventConf = _1;
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_levelText.text = _1.ChapterIndex + "-" + _1;
-		bool flag = m_playerContext.GamePlayer._0024LrD(_1.ID);
+		bool flag = m_playerContext.GamePlayer._0024dWD(_1.ID);
 		m_reviewButton.SetActiveSafely(flag);
 	}
 
@@ -46,7 +46,7 @@ public sealed class XianJianReviewItemUIController : UIControllerBase
 	private void OnReviewCb()
 	{
 		int wayPointId = EventConf.GetWayPointId();
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(wayPointId);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(wayPointId);
 		if (wayPointInfo == null)
 		{
 			Debug.LogError("in OnReviewCb, wayPointInfo is null !");
@@ -59,13 +59,13 @@ public sealed class XianJianReviewItemUIController : UIControllerBase
 		string format;
 		if (string.IsNullOrEmpty(text))
 		{
-			format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_EventReviewTip1);
-			format = string.Format(format, ConfigDataUtils._0024kGb(EventConf.NameStrKey));
+			format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventReviewTip1);
+			format = string.Format(format, ConfigDataUtils._0024MGb(EventConf.NameStrKey));
 		}
 		else
 		{
-			format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ReViewWayPointEventTip);
-			format = string.Format(format, ConfigDataUtils._0024kGb(EventConf.NameStrKey), text);
+			format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ReViewWayPointEventTip);
+			format = string.Format(format, ConfigDataUtils._0024MGb(EventConf.NameStrKey), text);
 		}
 		MessageBox.Show(format, () =>
 		{

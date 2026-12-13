@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouGameRecordInfo
 {
 	[CompilerGenerated]
-	private int _0024NUA;
+	private int _0024EWA;
 
 	[CompilerGenerated]
-	private int _0024oUA;
+	private int _0024fWA;
 
 	[CompilerGenerated]
-	private SouShenCardGroupInfo _0024OUA;
+	private SouShenCardGroupInfo _0024FWA;
 
 	[CompilerGenerated]
-	private List<XiyouRelicInfo> _0024pUA;
+	private List<XiyouRelicInfo> _0024gWA;
 
 	public int RecordId
 	{
@@ -35,12 +35,12 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NUA;
+			return _0024EWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NUA = value;
+			_0024EWA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oUA;
+			return _0024fWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oUA = value;
+			_0024fWA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OUA;
+			return _0024FWA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024OUA = value;
+			_0024FWA = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class XiyouGameRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pUA;
+			return _0024gWA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024pUA = value;
+			_0024gWA = value;
 		}
 	}
 
@@ -92,7 +92,7 @@ public class XiyouGameRecordInfo
 		RelicInfos = new List<XiyouRelicInfo>();
 	}
 
-	public bool _0024Knb()
+	public bool _0024onb()
 	{
 		if (CardGroupInfo == null)
 		{
@@ -101,12 +101,12 @@ public class XiyouGameRecordInfo
 		return true;
 	}
 
-	public List<XiyouRelicInfo> _0024lnb()
+	public List<XiyouRelicInfo> _0024Onb()
 	{
 		List<XiyouRelicInfo> list = new List<XiyouRelicInfo>();
 		foreach (XiyouRelicInfo relicInfo in RelicInfos)
 		{
-			if (XiyouGameInfo._0024Jnb(relicInfo) && relicInfo._0024Onb() != XiyouRelicsFuncType.XiyouRelicsFuncType_GoodLuckCharmByHp && relicInfo._0024Onb() != XiyouRelicsFuncType.XiyouRelicsFuncType_BufToMonsterRefinerByCoin)
+			if (XiyouGameInfo._0024nnb(relicInfo) && relicInfo._0024snb() != XiyouRelicsFuncType.XiyouRelicsFuncType_GoodLuckCharmByHp && relicInfo._0024snb() != XiyouRelicsFuncType.XiyouRelicsFuncType_BufToMonsterRefinerByCoin)
 			{
 				list.Add(relicInfo);
 			}

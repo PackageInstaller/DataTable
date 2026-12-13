@@ -58,8 +58,8 @@ public class YiJianLuNewChapterPanelUIController : UIControllerBase
 		}
 		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(_1));
 		m_rewardTimeText.SetTextSafely(OperateActivityUIUtil.GetRewardTimeStr(_1));
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
-		List<EmbedMissionInfoForClient> list = lBMissionOperationalActivityBase._0024BCe();
+		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		List<EmbedMissionInfoForClient> list = lBMissionOperationalActivityBase._0024NIe();
 		int num = 0;
 		float num2 = 0f;
 		m_rewardItemPool.Deactive();

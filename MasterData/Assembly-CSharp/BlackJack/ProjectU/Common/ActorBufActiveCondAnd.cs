@@ -33,7 +33,7 @@ public class ActorBufActiveCondAnd : ActorBufActiveCondWithActionCtx
 		}
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		foreach (ActorBufActiveCondBase activeCond in m_activeConds)
 		{
@@ -46,7 +46,7 @@ public class ActorBufActiveCondAnd : ActorBufActiveCondWithActionCtx
 			}
 			catch (Exception ex)
 			{
-				DebugUtility._0024Pdb("ActorBufActiveCondAnd::Check exception:{0} bufFuncType:{1} bufId:{2}", ex, _1._0024VK(), _0024wj());
+				DebugUtility._0024rdb("ActorBufActiveCondAnd::Check exception:{0} bufFuncType:{1} bufId:{2}", ex, _1._0024VK(), _0024wj());
 				return false;
 			}
 		}

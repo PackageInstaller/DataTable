@@ -31,7 +31,7 @@ public class CatBlindBoxRewardRecordItemController : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			m_nameTxt.text = $"{BagItemHelper._0024mKB(_1.RewardType, _1.RewardId)}*{_1.RewardCount}";
+			m_nameTxt.text = $"{BagItemHelper._0024lLB(_1.RewardType, _1.RewardId)}*{_1.RewardCount}";
 			m_dateTxt.text = new DateTime(_1.RewardTime).ToString("yyyy-MM-dd HH:mm:ss");
 		}
 	}

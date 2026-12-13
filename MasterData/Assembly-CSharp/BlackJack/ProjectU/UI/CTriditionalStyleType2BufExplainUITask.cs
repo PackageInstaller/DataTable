@@ -143,7 +143,7 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 				}
 			}
 		}
-		List<int> list = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024qSC(BattleStaticVar.hostTeamControllerId) : null);
+		List<int> list = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024SxC(BattleStaticVar.hostTeamControllerId) : null);
 		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(configDataCTriditionalStyleEntryInfo.ID);
 		List<ConfigDataCTriditionalStyleExtCharsInfo> list2 = new List<ConfigDataCTriditionalStyleExtCharsInfo>();
 		if (list != null)
@@ -166,7 +166,7 @@ public class CTriditionalStyleType2BufExplainUITask(string _1) : UITask(typeof(C
 		{
 			return;
 		}
-		List<ConfigDataCTriditionalStyleBufInfo> list3 = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024Fad() : null);
+		List<ConfigDataCTriditionalStyleBufInfo> list3 = ((Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null) ? Singleton<BattleManager>.Instance.mainBattle._0024HEd() : null);
 		List<ConfigDataCTriditionalStyleBufInfo> list4 = new List<ConfigDataCTriditionalStyleBufInfo>();
 		if (list3 != null)
 		{

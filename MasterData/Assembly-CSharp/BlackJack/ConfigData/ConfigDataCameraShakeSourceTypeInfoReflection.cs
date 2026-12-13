@@ -12,7 +12,7 @@ public static class ConfigDataCameraShakeSourceTypeInfoReflection
 
 	static ConfigDataCameraShakeSourceTypeInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CilDb25maWdEYXRhQ2FtZXJhU2hha2VTb3VyY2VUeXBlSW5mby5wcm90bxIU\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\n            E1N1YkRhdGFEZWZpbmUucHJvdG8idwojQ29uZmlnRGF0YUNhbWVyYVNoYWtl\n            U291cmNlVHlwZUluZm8SCgoCSUQYAiABKAUSMgoGUGFyYW1zGAMgAygLMiIu\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEuQ29uZmlnUGFyYW1zEhAKCEluY2x1ZGVa\n            GAQgASgIYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CilDb25maWdEYXRhQ2FtZXJhU2hha2VTb3VyY2VUeXBlSW5mby5wcm90bxIU\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\r\n            E1N1YkRhdGFEZWZpbmUucHJvdG8idwojQ29uZmlnRGF0YUNhbWVyYVNoYWtl\r\n            U291cmNlVHlwZUluZm8SCgoCSUQYAiABKAUSMgoGUGFyYW1zGAMgAygLMiIu\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEuQ29uZmlnUGFyYW1zEhAKCEluY2x1ZGVa\r\n            GAQgASgIYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -154,7 +154,7 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 		{
 		case SceneType.Arena:
 		{
-			int curDefensiveBattleMapId = m_playerContext.GamePlayer._0024KBD().CurDefensiveBattleMapId;
+			int curDefensiveBattleMapId = m_playerContext.GamePlayer._0024jGD().CurDefensiveBattleMapId;
 			ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(curDefensiveBattleMapId);
 			Grid2D grid2D = new Grid2D(configDataArenaBattleInfo.DefendCameraX, configDataArenaBattleInfo.DefendCameraY);
 			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(grid2D, true);

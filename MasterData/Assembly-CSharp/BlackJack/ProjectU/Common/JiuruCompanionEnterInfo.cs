@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class JiuruCompanionEnterInfo : IComparable<JiuruCompanionEnterInfo>
 {
 	[CompilerGenerated]
-	private int _0024YjA;
+	private int _0024BJA;
 
 	[CompilerGenerated]
-	private int _0024zjA;
+	private int _0024cJA;
 
 	[CompilerGenerated]
-	private int _0024ZjA;
+	private int _0024CJA;
 
 	public int EnterType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YjA;
+			return _0024BJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YjA = value;
+			_0024BJA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class JiuruCompanionEnterInfo : IComparable<JiuruCompanionEnterInfo>
 		[CompilerGenerated]
 		get
 		{
-			return _0024zjA;
+			return _0024cJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zjA = value;
+			_0024cJA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class JiuruCompanionEnterInfo : IComparable<JiuruCompanionEnterInfo>
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZjA;
+			return _0024CJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZjA = value;
+			_0024CJA = value;
 		}
 	}
 
@@ -70,13 +70,13 @@ public class JiuruCompanionEnterInfo : IComparable<JiuruCompanionEnterInfo>
 	}
 
 	[SpecialName]
-	public static bool _0024Fjb(JiuruCompanionEnterInfo _1, JiuruCompanionEnterInfo _1)
+	public static bool _0024ijb(JiuruCompanionEnterInfo _1, JiuruCompanionEnterInfo _1)
 	{
 		return _1.CompareTo(_1) < 0;
 	}
 
 	[SpecialName]
-	public static bool _0024gjb(JiuruCompanionEnterInfo _1, JiuruCompanionEnterInfo _1)
+	public static bool _0024Ijb(JiuruCompanionEnterInfo _1, JiuruCompanionEnterInfo _1)
 	{
 		return _1.CompareTo(_1) > 0;
 	}

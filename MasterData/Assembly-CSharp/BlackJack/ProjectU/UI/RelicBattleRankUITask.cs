@@ -169,8 +169,8 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 	private void SendGetRankingInfoReq(RankingListType _1, int _1, Action<bool> _1)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(_1, _1);
-		rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(_1, _1);
+		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null)
 		{
 			ClearBattleRecord(_1, _1);
@@ -193,8 +193,8 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 
 	private void GetRankRelicBattleRecord(RankingListType _1, int _1, Action<bool> _1 = null)
 	{
-		string text = RankingListHelper._0024vkb(_1, _1);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(_1, _1);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
 			if (_1 != null)
@@ -207,7 +207,7 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 		List<string> list = new List<string>();
 		if (_1 == RankingListType.RankingListType_RelicBattleTotalDamage || GetBattleRecord(_1, _1) != null)
 		{
-			singleUserId = GameStaticVar.gamePlayer._0024PeD();
+			singleUserId = GameStaticVar.gamePlayer._0024ojD();
 			list.Add(singleUserId);
 		}
 		else
@@ -219,7 +219,7 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 					list.Add(player.UserSummary.UserId);
 				}
 			}
-			list.Add(GameStaticVar.gamePlayer._0024PeD());
+			list.Add(GameStaticVar.gamePlayer._0024ojD());
 		}
 		int completeType = ((_1 == RankingListType.RankingListType_RelicBattleTotalDamage) ? 1 : ((_1 == RankingListType.RankingListType_RelicBattleCharDamage) ? 2 : 3));
 		int userIdistCount = list.Count;

@@ -59,7 +59,7 @@ public class UnRealSea3DBLZCNewsItemUIController : UIControllerBase
 			Debug.LogError("UnRealSea3DBLZCNewsItemUIController UpdateInfo settingCnf is null,id:" + _1);
 			return;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024fuD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2);
+		bool flag = GameStaticVar.gamePlayer._0024WzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2);
 		bool flag2 = _2 == 7327;
 		bool flag3 = m_newsCnf == _1;
 		CommonUIStateController mainStateController = m_mainStateController;

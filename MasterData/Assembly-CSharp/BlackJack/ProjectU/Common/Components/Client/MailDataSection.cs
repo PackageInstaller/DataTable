@@ -10,12 +10,12 @@ public class MailDataSection : MailDataSectionBase, IClientDataSection, IDataSec
 	{
 		ClearInitedData();
 		MailDataSectionNtf mailDataSectionNtf = _1 as MailDataSectionNtf;
-		PBTransformer._0024dBB(mailDataSectionNtf.Mails);
-		_0024jcb((ushort)mailDataSectionNtf.Version, (ushort)mailDataSectionNtf.Version);
+		PBTransformer._0024IBB(mailDataSectionNtf.Mails);
+		_0024Kcb((ushort)mailDataSectionNtf.Version, (ushort)mailDataSectionNtf.Version);
 		foreach (ProMail mail2 in mailDataSectionNtf.Mails)
 		{
-			Mail mail = PBTransformer._0024CBB(mail2);
-			int value = m_mailCache._0024xMb(mail);
+			Mail mail = PBTransformer._0024iBB(mail2);
+			int value = m_mailCache._0024Anb(mail);
 			m_instanceId2CacheIndex.Add(mail.InstanceId, value);
 		}
 	}
@@ -24,6 +24,6 @@ public class MailDataSection : MailDataSectionBase, IClientDataSection, IDataSec
 	{
 		base.ClearInitedData();
 		m_instanceId2CacheIndex.Clear();
-		m_mailCache._0024bnb();
+		m_mailCache._0024Enb();
 	}
 }

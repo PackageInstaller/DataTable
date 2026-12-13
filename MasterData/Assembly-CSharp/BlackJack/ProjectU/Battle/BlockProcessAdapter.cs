@@ -49,9 +49,9 @@ public class BlockProcessAdapter : ProcessAdapter
 			{
 				if (num < 0)
 				{
-					num = actionProcess.m_owner._0024EbC();
+					num = actionProcess.m_owner._0024AFC();
 				}
-				else if (num != actionProcess.m_owner._0024EbC())
+				else if (num != actionProcess.m_owner._0024AFC())
 				{
 					return false;
 				}
@@ -75,7 +75,7 @@ public class BlockProcessAdapter : ProcessAdapter
 		{
 			if (process is ActionProcessAttachBuf actionProcessAttachBuf)
 			{
-				new BattleResourceCollectContext((actionProcessAttachBuf.m_srcActor != null) ? actionProcessAttachBuf.m_srcActor._0024EbC() : 0).AddAttachBuf(_1, actionProcessAttachBuf, GetType().Name + ".AttachBuf");
+				new BattleResourceCollectContext((actionProcessAttachBuf.m_srcActor != null) ? actionProcessAttachBuf.m_srcActor._0024AFC() : 0).AddAttachBuf(_1, actionProcessAttachBuf, GetType().Name + ".AttachBuf");
 			}
 		}
 	}

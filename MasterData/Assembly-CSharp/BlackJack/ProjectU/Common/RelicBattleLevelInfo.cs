@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 public class RelicBattleLevelInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024WNA;
+	private readonly int _0024hOA;
 
 	[CompilerGenerated]
-	private bool _0024xNA;
+	private bool _0024HOA;
 
 	[CompilerGenerated]
-	private RelicBattleLevelRecordInfo _0024XNA;
+	private RelicBattleLevelRecordInfo _0024iOA;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024WNA;
+			return _0024hOA;
 		}
 	}
 
@@ -27,12 +27,12 @@ public class RelicBattleLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xNA;
+			return _0024HOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xNA = value;
+			_0024HOA = value;
 		}
 	}
 
@@ -41,21 +41,21 @@ public class RelicBattleLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XNA;
+			return _0024iOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XNA = value;
+			_0024iOA = value;
 		}
 	}
 
 	public RelicBattleLevelInfo(int _1)
 	{
-		_0024WNA = _1;
+		_0024hOA = _1;
 	}
 
-	public int _0024hKb()
+	public int _0024KKb()
 	{
 		if (BattleRecordInfo != null)
 		{
@@ -64,7 +64,7 @@ public class RelicBattleLevelInfo
 		return 0;
 	}
 
-	public int _0024HKb()
+	public int _0024lKb()
 	{
 		if (BattleRecordInfo != null)
 		{

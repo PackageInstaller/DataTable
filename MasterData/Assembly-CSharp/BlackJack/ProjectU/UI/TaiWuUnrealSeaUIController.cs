@@ -337,8 +337,8 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ((m_viewData != null) ? m_viewData.SettingConfig : null);
 			if (configDataUnrealSeaSetting != null && GameStaticVar.gamePlayer != null)
 			{
-				ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024BZD(configDataUnrealSeaSetting.ActivityID);
-				flag = configDataTaiWuXiShuaiEntryInfo != null && GameStaticVar.gamePlayer._0024TzD(configDataTaiWuXiShuaiEntryInfo.ID, out var _);
+				ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024ZEe(configDataUnrealSeaSetting.ActivityID);
+				flag = configDataTaiWuXiShuaiEntryInfo != null && GameStaticVar.gamePlayer._0024REe(configDataTaiWuXiShuaiEntryInfo.ID, out var _);
 				flag2 = flag && TaiWuXiShuaiMainUITask.HaveRedMark(configDataTaiWuXiShuaiEntryInfo.ID);
 			}
 			m_battleButton.gameObject.SetActiveSafely(flag);

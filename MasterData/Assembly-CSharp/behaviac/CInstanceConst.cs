@@ -9,12 +9,12 @@ public class CInstanceConst<T> : CInstanceMember<T>
 		_value = (T)AgentMeta._0024OB(_1, _1);
 	}
 
-	public override T _0024XTc(Agent _1)
+	public override T _0024Tyc(Agent _1)
 	{
 		return _value;
 	}
 
-	public override void _0024sTc(Agent _1, T _1)
+	public override void _0024oyc(Agent _1, T _1)
 	{
 		_value = _1;
 	}

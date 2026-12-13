@@ -19,7 +19,7 @@ public class GuildBattlePveGlobalInfo
 		}
 	}
 
-	public GuildBattleLevelGroupInfo _0024pIb(int _1, int _1)
+	public GuildBattleLevelGroupInfo _0024RIb(int _1, int _1)
 	{
 		if (_1 < 0 || _1 >= 3)
 		{
@@ -33,7 +33,7 @@ public class GuildBattlePveGlobalInfo
 		};
 	}
 
-	public GuildBattleLevelGroupInfo _0024PIb(int _1, int _1)
+	public GuildBattleLevelGroupInfo _0024sIb(int _1, int _1)
 	{
 		GuildBattleLevelGroupInfo[] array = null;
 		switch (_1)

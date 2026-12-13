@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterStargazingPropertiesProvider : CommonPropertiesProvider
 {
-	private int _0024hW;
+	private int _0024kW;
 
-	private readonly IEnumerable<CharacterStargazingStepInfo> _0024HW;
+	private readonly IEnumerable<CharacterStargazingStepInfo> _0024KW;
 
 	public CharacterStargazingPropertiesProvider(int _1, IEnumerable<CharacterStargazingStepInfo> _1)
 	{
-		_0024hW = _1;
-		_0024HW = _1;
+		_0024kW = _1;
+		_0024KW = _1;
 	}
 
-	public void _0024gbb()
+	public void _0024Hbb()
 	{
-		_0024Pbb();
-		foreach (CharacterStargazingStepInfo item in _0024HW)
+		_0024rbb();
+		foreach (CharacterStargazingStepInfo item in _0024KW)
 		{
 			int stepId = item.StepId;
 			int level = item.Level;
@@ -31,7 +31,7 @@ public class CharacterStargazingPropertiesProvider : CommonPropertiesProvider
 			{
 				foreach (CommonPropertyInfo property in characterStargazingLevelInfo.Properties)
 				{
-					_0024obb(new CommonPropertyInfo
+					_0024Pbb(new CommonPropertyInfo
 					{
 						Id = property.Id,
 						Value = property.Value
@@ -40,23 +40,23 @@ public class CharacterStargazingPropertiesProvider : CommonPropertiesProvider
 			}
 			else
 			{
-				DebugUtility._0024Pdb("CharacterStargazingPropertiesProvider::CalcProperties Stargazing Error, CharId={0} Step={1} Level={2}", _0024hW, stepId, level);
+				DebugUtility._0024rdb("CharacterStargazingPropertiesProvider::CalcProperties Stargazing Error, CharId={0} Step={1} Level={2}", _0024kW, stepId, level);
 			}
 		}
-		_0024Nbb();
+		_0024pbb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024Gbb()
+	public void _0024ibb()
 	{
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
-		_0024gbb();
+		_0024Hbb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

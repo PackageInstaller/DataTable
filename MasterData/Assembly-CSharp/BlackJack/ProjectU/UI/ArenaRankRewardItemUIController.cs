@@ -72,12 +72,12 @@ public class ArenaRankRewardItemUIController : UIControllerBase
 		m_switchState.SetToUIStateExtra((_1 % 2 == 1) ? "White" : "Normal");
 		if (_1.HighRank == _1.LowRank)
 		{
-			m_numState.SetToUIStateExtra(ArenaHelper._0024fDb(_1.HighRank), true);
+			m_numState.SetToUIStateExtra(ArenaHelper._0024GDb(_1.HighRank), true);
 			m_rankValue.SetActiveSafely(_1: false);
 		}
 		else
 		{
-			m_numState.SetToUIStateExtra(ArenaHelper._0024fDb(_1.HighRank), true);
+			m_numState.SetToUIStateExtra(ArenaHelper._0024GDb(_1.HighRank), true);
 			m_rankValue.text = $"{_1.HighRank}-{_1.LowRank}";
 			m_rankValue.SetActiveSafely(_1: true);
 		}

@@ -186,20 +186,20 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 	{
 		m_playerContext.EventOnBattlePassBuyGiftNtf += OnBattlePassBuyGiftNtf;
 		m_playerContext.EventOnGiftStoreBuyItemNtf += OnGiftStoreBuyItemNtf;
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
 	}
 
 	private void UnRegisterEvent()
 	{
 		m_playerContext.EventOnBattlePassBuyGiftNtf -= OnBattlePassBuyGiftNtf;
 		m_playerContext.EventOnGiftStoreBuyItemNtf -= OnGiftStoreBuyItemNtf;
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
 	}
 
 	private void OnBackButtonClick(UIControllerBase _1)

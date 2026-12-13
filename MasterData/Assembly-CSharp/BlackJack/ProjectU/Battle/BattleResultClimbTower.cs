@@ -16,10 +16,10 @@ public class BattleResultClimbTower : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024Gfd(0);
-		GameStaticVar.gamePlayer._0024Gfd(1);
-		m_towerId = GameStaticVar.gamePlayer._0024Gfd(2);
-		m_eventId = GameStaticVar.gamePlayer._0024Gfd(3);
+		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
+		GameStaticVar.gamePlayer._0024IJd(1);
+		m_towerId = GameStaticVar.gamePlayer._0024IJd(2);
+		m_eventId = GameStaticVar.gamePlayer._0024IJd(3);
 	}
 
 	protected override bool IsLevelCompleted()

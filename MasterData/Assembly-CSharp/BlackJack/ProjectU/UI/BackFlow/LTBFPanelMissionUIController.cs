@@ -85,9 +85,9 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 		foreach (KeyValuePair<int, bool> item in dictionary)
 		{
 			int num = ((missionDay >= item.Key && item.Value) ? 1 : 0);
-			Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, num, _1.ID, item.Key);
+			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, num, _1.ID, item.Key);
 		}
-		Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, _1.ID, "ScorePointReward");
+		Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, _1.ID, "ScorePointReward");
 		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(_1.BackFlowID);
 		if (rewardInfo == null)
 		{
@@ -98,7 +98,7 @@ public class LTBFPanelMissionUIController : LTBFPanelBaseUIController
 		{
 			if (OperateBackFlowUtil.CanGetScoreReward(backFlowPoint))
 			{
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, _1.ID, "ScorePointReward");
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, _1.ID, "ScorePointReward");
 				break;
 			}
 		}

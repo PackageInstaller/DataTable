@@ -15,9 +15,9 @@ public class ActorBufActiveCondStandOnEnclosure : ActorBufActiveCondBase
 		_0024Mh = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		BattleActorEnclosureBuf battleActorEnclosureBuf = _1._0024El()._0024UYC();
+		BattleActorEnclosureBuf battleActorEnclosureBuf = _1._0024El()._0024Wdd();
 		if (battleActorEnclosureBuf == null)
 		{
 			return false;
@@ -33,11 +33,11 @@ public class ActorBufActiveCondStandOnEnclosure : ActorBufActiveCondBase
 		}
 		if (_0024mh == 1)
 		{
-			return BattleTeamTypeRelationship._0024FyA(battleActorChar, battleActorEnclosureBuf);
+			return BattleTeamTypeRelationship._0024hyA(battleActorChar, battleActorEnclosureBuf);
 		}
 		if (_0024mh == 2)
 		{
-			return !BattleTeamTypeRelationship._0024FyA(battleActorChar, battleActorEnclosureBuf);
+			return !BattleTeamTypeRelationship._0024hyA(battleActorChar, battleActorEnclosureBuf);
 		}
 		if (_0024mh == 3)
 		{

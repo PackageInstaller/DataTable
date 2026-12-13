@@ -60,8 +60,8 @@ public class OPATJiangHuRaceTopPanelUIController : UIControllerBase
 		}
 		m_bgImage.sprite = AssetUtility.GetSprite(_1.BgImage);
 		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)m_sMatchInfo.RacingCliqueType);
-		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OPATJianghuRaceRankTip), configDataCliqueChallengeCliqueInfo.Name));
-		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
+		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankTip), configDataCliqueChallengeCliqueInfo.Name));
+		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
 		RankingListType fastRankType = JianghuPracticeUtil.GetFastRankType(m_sMatchInfo.RacingCliqueType);
 		List<int> levelListByStoryId = JianghuPracticeUtil.GetLevelListByStoryId((int)m_sMatchInfo.RacingCliqueType, CliqueChallengeMode.CliqueChallengeMode_Challenge);
 		for (int i = 0; i < m_topItemList.Count; i++)

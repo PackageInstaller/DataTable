@@ -14,28 +14,28 @@ public class LBXiyouRelic
 		m_env = _1;
 	}
 
-	protected void _0024qnc()
+	protected void _0024irc()
 	{
-		m_env._0024Eke(m_info);
+		m_env._0024Yqe(m_info);
 	}
 
-	public ConfigDataXiyouRelicsInfo _0024Qnc()
+	public ConfigDataXiyouRelicsInfo _0024Irc()
 	{
-		return m_info._0024onb();
+		return m_info._0024Rnb();
 	}
 
-	public int _0024rnc()
+	public int _0024jrc()
 	{
 		return m_info.m_id;
 	}
 
-	public ulong _0024Rnc()
+	public ulong _0024Jrc()
 	{
 		return m_info.m_insId;
 	}
 
-	public XiyouRelicsFuncType _0024snc()
+	public XiyouRelicsFuncType _0024krc()
 	{
-		return m_info._0024Onb();
+		return m_info._0024snb();
 	}
 }

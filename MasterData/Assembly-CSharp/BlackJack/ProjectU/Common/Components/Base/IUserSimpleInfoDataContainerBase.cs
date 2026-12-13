@@ -2,11 +2,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IUserSimpleInfoDataContainerBase
 {
-	UserSimpleInfo _0024lTe();
+	UserSimpleInfo _0024faE();
 
-	void _0024LTe(int _1);
+	void _0024FaE(int _1);
 
-	void _0024mTe(string _1);
+	void _0024gaE(string _1);
 
-	void _0024MTe(int _1);
+	void _0024GaE(int _1);
 }

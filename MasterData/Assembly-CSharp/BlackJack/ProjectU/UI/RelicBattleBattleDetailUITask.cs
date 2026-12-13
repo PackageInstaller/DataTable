@@ -114,7 +114,7 @@ public class RelicBattleBattleDetailUITask : UITask
 
 	private void GoToBattle(UIControllerBase _1)
 	{
-		if (!m_relicLevelInfo.FirstPass && !m_playerContext.GamePlayer._0024bDD(m_config.FirstPassEnergy))
+		if (!m_relicLevelInfo.FirstPass && !m_playerContext.GamePlayer._0024ZiD(m_config.FirstPassEnergy))
 		{
 			TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 			BuyEnergyUITask.StartUITask();

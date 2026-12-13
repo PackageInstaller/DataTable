@@ -4,18 +4,18 @@ public class BattleActorCompEventPipe(IBattleActorCompOwner _1) : BattleActorCom
 {
 	protected LogicEventPipe m_pipe = new LogicEventPipeDefault();
 
-	public void _0024vbC(ILogicEventListener _1)
+	public void _0024rFC(ILogicEventListener _1)
 	{
-		m_pipe._0024eKC(_1);
+		m_pipe._0024ApC(_1);
 	}
 
-	public void _0024VbC(ILogicEventListener _1)
+	public void _0024RFC(ILogicEventListener _1)
 	{
-		m_pipe._0024EKC(_1);
+		m_pipe._0024bpC(_1);
 	}
 
-	public void _0024wbC(LogicEvent _1)
+	public void _0024sFC(LogicEvent _1)
 	{
-		m_pipe._0024fKC(_1);
+		m_pipe._0024BpC(_1);
 	}
 }

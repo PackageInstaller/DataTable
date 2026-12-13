@@ -125,7 +125,7 @@ public class CharacterInnerUpgradeWeaponTipController : UIControllerBase
 			{
 				text = "AllAttributes";
 				CharacterUtil.ShowPropertyGroup(PropertyGroup, configDataInnerPowerUnitInfo.Properties);
-				string text2 = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VarstrInfo_3), configDataInnerPowerUnitInfo.WeaponLevel));
+				string text2 = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VarstrInfo_3), configDataInnerPowerUnitInfo.WeaponLevel));
 				PassiveInfoText.text = text2;
 				break;
 			}

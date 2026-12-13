@@ -11,17 +11,17 @@ public class ActorBufAttachBufOnBufDisperse : ActorBufTriggerable, IActorBufTrig
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorBufTriggerHelper._0024yu(m_owner, _0024Vk(), 1, -1, BufSrcType.BuffApply, m_owner, null, m_triggerBuf);
+		ActorBufTriggerHelper._0024Xu(m_owner, _0024Vk(), 1, -1, BufSrcType.BuffApply, m_owner, null, m_triggerBuf);
 	}
 
-	public void _0024yFC(ActorBufBase _1)
+	public void _0024UkC(ActorBufBase _1)
 	{
 		if (_1._0024wK() == _0024vk())
 		{
 			m_triggerBuf = _1;
-			_0024WFC();
+			_0024tkC();
 		}
 	}
 

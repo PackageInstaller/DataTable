@@ -144,18 +144,18 @@ public class FlopGameMissionCard : UIControllerBase
 	private void InflateInternal()
 	{
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(MissionConfigId);
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024URD(MissionConfigId);
-		SetTitle(ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey));
-		SetDescription(ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey));
-		int num = configDataMissionInfo._0024Pjb(0);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024mxD(MissionConfigId);
+		SetTitle(ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey));
+		SetDescription(ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey));
+		int num = configDataMissionInfo._0024tjb(0);
 		int num2 = 0;
 		GetRewardState getRewardButtonState;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			getRewardButtonState = ((!iLBGamePlayerProcessingMissionBase._0024hBe()) ? GetRewardState.DisableGet : GetRewardState.EnableGet);
-			num2 = iLBGamePlayerProcessingMissionBase._0024HBe();
+			getRewardButtonState = ((!iLBGamePlayerProcessingMissionBase._0024tHe()) ? GetRewardState.DisableGet : GetRewardState.EnableGet);
+			num2 = iLBGamePlayerProcessingMissionBase._0024THe();
 		}
-		else if (PlayerContext.GamePlayer._0024ZRD(MissionConfigId))
+		else if (PlayerContext.GamePlayer._0024rxD(MissionConfigId))
 		{
 			getRewardButtonState = GetRewardState.AlreadyGot;
 			num2 = num;
@@ -167,7 +167,7 @@ public class FlopGameMissionCard : UIControllerBase
 		SetGetRewardButtonState(getRewardButtonState);
 		SetProgressBar((num > 0) ? (1f * (float)num2 / (float)num) : 1f);
 		SetProgressNumber(num2, num);
-		int num3 = PlayerContext.GamePlayer._0024bSD(MissionConfigId);
+		int num3 = PlayerContext.GamePlayer._0024SXD(MissionConfigId);
 		FillRewardItems(num3);
 	}
 

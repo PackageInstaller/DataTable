@@ -12,7 +12,7 @@ public static class ConfigDataCharAssociationInfoReflection
 
 	static ConfigDataCharAssociationInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhQ2hhckFzc29jaWF0aW9uSW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iSQodQ29uZmlnRGF0YUNoYXJBc3NvY2lhdGlvbklu\n            Zm8SCgoCSUQYAiABKAUSDQoFQ2hhckEYAyABKAUSDQoFQ2hhckIYBCABKAVi\n            BnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhQ2hhckFzc29jaWF0aW9uSW5mby5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iSQodQ29uZmlnRGF0YUNoYXJBc3NvY2lhdGlvbklu\r\n            Zm8SCgoCSUQYAiABKAUSDQoFQ2hhckEYAyABKAUSDQoFQ2hhckIYBCABKAVi\r\n            BnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

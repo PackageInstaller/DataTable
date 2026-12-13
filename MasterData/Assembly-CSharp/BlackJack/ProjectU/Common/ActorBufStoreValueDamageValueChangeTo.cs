@@ -9,7 +9,7 @@ public class ActorBufStoreValueDamageValueChangeTo : ActorBufBase
 	{
 	}
 
-	public int _0024nS()
+	public int _0024MS()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

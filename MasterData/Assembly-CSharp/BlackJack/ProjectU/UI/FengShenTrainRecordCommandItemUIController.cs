@@ -123,8 +123,8 @@ public class FengShenTrainRecordCommandItemUIController : UIControllerBase
 	public void UpdateEndItem(bool _1 = true)
 	{
 		m_propRoot.SetActiveSafely(_1: false);
-		m_titleText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTrainRecordRestTip));
-		m_descText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTrainRecordRestDescTip));
+		m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTrainRecordRestTip));
+		m_descText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTrainRecordRestDescTip));
 		m_titleStateCtrl.SetToUIStateExtra("TrainningComplete");
 		m_stateCtrl.SetToUIStateExtra("Show", _1);
 	}

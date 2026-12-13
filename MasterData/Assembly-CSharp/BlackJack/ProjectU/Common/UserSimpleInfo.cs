@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class UserSimpleInfo
 {
 	[CompilerGenerated]
-	private string _0024TFA;
+	private string _0024WFA;
 
 	[CompilerGenerated]
-	private string _0024uFA;
+	private string _0024xFA;
 
 	[CompilerGenerated]
-	private int _0024UFA;
+	private int _0024XFA;
 
 	[CompilerGenerated]
-	private string _0024vFA;
+	private string _0024yFA;
 
 	[CompilerGenerated]
-	private int _0024VFA;
+	private int _0024YFA;
 
 	public string AuthId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TFA;
+			return _0024WFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TFA = value;
+			_0024WFA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class UserSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uFA;
+			return _0024xFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uFA = value;
+			_0024xFA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class UserSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UFA;
+			return _0024XFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UFA = value;
+			_0024XFA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class UserSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vFA;
+			return _0024yFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vFA = value;
+			_0024yFA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class UserSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VFA;
+			return _0024YFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VFA = value;
+			_0024YFA = value;
 		}
 	}
 }

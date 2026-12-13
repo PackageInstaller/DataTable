@@ -10,7 +10,7 @@ public class ActorBufDeleteFacilityBySelf : ActorBufTriggerable
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		return true;
 	}
@@ -18,15 +18,15 @@ public class ActorBufDeleteFacilityBySelf : ActorBufTriggerable
 	protected void _0024VN()
 	{
 		List<BattleActorFacilitie> list = new List<BattleActorFacilitie>();
-		List<BattleGrid> list2 = SkillFormHelper._0024Ay(_0024El(), _0024al()._0024WbC(), _0024al()._0024PbC(), _0024yN()) as List<BattleGrid>;
+		List<BattleGrid> list2 = SkillFormHelper._0024ay(_0024El(), _0024al()._0024SFC(), _0024al()._0024LFC(), _0024yN()) as List<BattleGrid>;
 		int num = 0;
-		foreach (BattleActorChar item in _0024El()._0024oqC())
+		foreach (BattleActorChar item in _0024El()._0024QUC())
 		{
 			if ((_0024WN() > 0 && num >= _0024WN()) || list2 == null || item == null)
 			{
 				break;
 			}
-			if (item._0024oeC() && list2.Contains(item._0024WbC()) && (_0024xN() != 1 || BattleTeamTypeRelationship._0024FyA(m_owner, item)) && (_0024xN() != 2 || !BattleTeamTypeRelationship._0024FyA(m_owner, item)) && item is BattleActorFacilitie battleActorFacilitie && battleActorFacilitie.Config.ID == _0024wN())
+			if (item._0024JIC() && list2.Contains(item._0024SFC()) && (_0024xN() != 1 || BattleTeamTypeRelationship._0024hyA(m_owner, item)) && (_0024xN() != 2 || !BattleTeamTypeRelationship._0024hyA(m_owner, item)) && item is BattleActorFacilitie battleActorFacilitie && battleActorFacilitie.Config.ID == _0024wN())
 			{
 				list.Add(battleActorFacilitie);
 				num++;
@@ -34,19 +34,19 @@ public class ActorBufDeleteFacilityBySelf : ActorBufTriggerable
 		}
 		for (int i = 0; i < list.Count; i++)
 		{
-			if (list.get_Item(i) != null && (!list.get_Item(i)._0024QbC() || !list.get_Item(i)._0024sEC()))
+			if (list.get_Item(i) != null && (!list.get_Item(i)._0024MFC() || !list.get_Item(i)._0024ojC()))
 			{
-				list.get_Item(i)._0024SEC();
-				list.get_Item(i)._0024oab(list.get_Item(i), true);
+				list.get_Item(i)._0024OjC();
+				list.get_Item(i)._0024Pab(list.get_Item(i), true);
 			}
 		}
 		list.Clear();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		_0024VN();
-		((IBattleActorCompOwner)m_owner)._0024tNC()._0024iZC();
+		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
 	}
 
 	protected int _0024wN()

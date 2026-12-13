@@ -88,7 +88,7 @@ public static class WorldMapUtil
 		{
 			return null;
 		}
-		int num = playerContext.GamePlayer._0024MYd();
+		int num = playerContext.GamePlayer._0024kDD();
 		return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
 	}
 
@@ -244,9 +244,9 @@ public static class WorldMapUtil
 
 	public static bool CanStartWayPointEventWithOption(int _1, int _1, int _1, out int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024srD(_1, _1, _1, out _1))
+		if (!GameStaticVar.gamePlayer._0024JWD(_1, _1, _1, out _1))
 		{
-			if (GameStaticVar.gamePlayer._0024SrD(_1, _1))
+			if (GameStaticVar.gamePlayer._0024kWD(_1, _1))
 			{
 				return true;
 			}
@@ -264,7 +264,7 @@ public static class WorldMapUtil
 		for (int i = 0; i < _1.Count - 1; i++)
 		{
 			int happeningEventIdOnWayPoint = GetHappeningEventIdOnWayPoint(_1.get_Item(i));
-			WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024KrD(_1.get_Item(i));
+			WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024cWD(_1.get_Item(i));
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(happeningEventIdOnWayPoint);
 			if (configDataWayPointEventInfo != null && !configDataWayPointEventInfo.FindPathSkip && wayPointInfo.m_state > WayPointState.Display)
 			{
@@ -360,7 +360,7 @@ public static class WorldMapUtil
 		}
 		RepeatedField<ConditionInfo> unlockCondition = configDataWayPointEventInfo.UnlockCondition;
 		int _2 = 1;
-		return playerContext.GamePlayer._0024kkD(unlockCondition, out _2);
+		return playerContext.GamePlayer._0024aPD(unlockCondition, out _2);
 	}
 
 	public static WorldChapterState GetChapterState(int _1)
@@ -370,7 +370,7 @@ public static class WorldMapUtil
 		{
 			return WorldChapterState.Unlock;
 		}
-		return playerContext.GamePlayer._0024OrD(_1)?._0024OfE() ?? WorldChapterState.Unlock;
+		return playerContext.GamePlayer._0024gWD(_1)?._0024fME() ?? WorldChapterState.Unlock;
 	}
 
 	public static void GetMapGroupEventAndMonsterCount(int _1, ref int _1, ref int _1, ref int _1, ref int _1)
@@ -396,14 +396,14 @@ public static class WorldMapUtil
 		_1 = treasureBoxEventProgress.Count;
 		foreach (int item in battleEventProgress)
 		{
-			if (playerContext.GamePlayer._0024LrD(item))
+			if (playerContext.GamePlayer._0024dWD(item))
 			{
 				_1++;
 			}
 		}
 		foreach (int item2 in treasureBoxEventProgress)
 		{
-			if (playerContext.GamePlayer._0024LrD(item2))
+			if (playerContext.GamePlayer._0024dWD(item2))
 			{
 				_1++;
 			}
@@ -509,7 +509,7 @@ public static class WorldMapUtil
 	{
 		_1.Clear();
 		_1.Clear();
-		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024LrD(8011000))
+		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024dWD(8011000))
 		{
 			_1 = new List<int> { 100100700, 100114500, 100111300, 0, 0 };
 			_1 = new List<int> { 0, 0, 111301, 0, 0 };
@@ -526,7 +526,7 @@ public static class WorldMapUtil
 	{
 		_1.Clear();
 		_1.Clear();
-		int num = GameStaticVar.gamePlayer._0024MYd();
+		int num = GameStaticVar.gamePlayer._0024kDD();
 		RepeatedField<int> showStageEventId = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num).ShowStageEventId;
 		if (showStageEventId.Count == 0)
 		{
@@ -536,7 +536,7 @@ public static class WorldMapUtil
 		int num2 = 0;
 		foreach (int item in showStageEventId)
 		{
-			if (GameStaticVar.gamePlayer._0024LrD(item))
+			if (GameStaticVar.gamePlayer._0024dWD(item))
 			{
 				num2 = item;
 			}
@@ -614,7 +614,7 @@ public static class WorldMapUtil
 
 	private static void ChangeFirst(List<int> _1)
 	{
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024ydD();
+		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024WiD();
 		if (num == 100100200)
 		{
 			num = 100100000;
@@ -633,15 +633,15 @@ public static class WorldMapUtil
 
 	private static int GetBattleComposeInfo(List<int> _1)
 	{
-		IEnumerable<IStaticActor> enumerable = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024AhD();
+		IEnumerable<IStaticActor> enumerable = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024QmD();
 		int num = 0;
 		int num2 = 0;
 		foreach (IStaticActor item in enumerable)
 		{
-			int num3 = item._0024QeC();
+			int num3 = item._0024MIC();
 			if (!_1.Contains(num3))
 			{
-				int num4 = item._0024GfC();
+				int num4 = item._0024dJC();
 				if (num4 > num2)
 				{
 					num = num3;
@@ -669,7 +669,7 @@ public static class WorldMapUtil
 				continue;
 			}
 			List<int> characterID = item.Value.CharacterID;
-			if (!playerContext.GamePlayer._0024YgD(item.Key, out _2))
+			if (!playerContext.GamePlayer._0024xlD(item.Key, out _2))
 			{
 				continue;
 			}
@@ -710,7 +710,7 @@ public static class WorldMapUtil
 				continue;
 			}
 			RepeatedField<int> characterID3 = item3.Value.CharacterID;
-			bool flag = playerContext.GamePlayer._0024YgD(item3.Key, out _2);
+			bool flag = playerContext.GamePlayer._0024xlD(item3.Key, out _2);
 			foreach (int item4 in characterID3)
 			{
 				ConfigDataCharacterInCamp configDataCharacterInCamp2 = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(item4);
@@ -732,11 +732,11 @@ public static class WorldMapUtil
 
 	public static bool CheckXianJianOpen()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_XianJian);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_XianJian);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(currServerTime))
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(currServerTime))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
 			return false;
 		}
 		return true;
@@ -744,11 +744,11 @@ public static class WorldMapUtil
 
 	public static bool CheckQianNvOpen()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_QianNv);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_QianNv);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(currServerTime))
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(currServerTime))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
 			return false;
 		}
 		return true;

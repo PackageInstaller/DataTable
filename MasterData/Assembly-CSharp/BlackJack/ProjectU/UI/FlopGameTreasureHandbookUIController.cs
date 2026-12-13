@@ -261,8 +261,8 @@ public class FlopGameTreasureHandbookUIController : UIControllerBase
 			}
 			else
 			{
-				m_itemNameTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateItemNotGet);
-				m_itemDescTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SecretTreasureNotGet);
+				m_itemNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateItemNotGet);
+				m_itemDescTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SecretTreasureNotGet);
 				m_itemIconCtrl.ShowUnknownState();
 				m_itemQualityImg.enabled = false;
 				m_itemFunctionGroup.SetActiveSafely(_1: false);
@@ -288,7 +288,7 @@ public class FlopGameTreasureHandbookUIController : UIControllerBase
 			}
 			else
 			{
-				m_itemStoryTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SecretTreasureNotGet);
+				m_itemStoryTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SecretTreasureNotGet);
 			}
 		}
 		else
@@ -314,7 +314,7 @@ public class FlopGameTreasureHandbookUIController : UIControllerBase
 				m_currItemData.GetReward(m_rewards);
 				if (m_rewards.Count > 0)
 				{
-					m_readBtnRewardImg.sprite = AssetUtility.GetSprite(BagItemHelper._0024lKB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId));
+					m_readBtnRewardImg.sprite = AssetUtility.GetSprite(BagItemHelper._0024kLB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId));
 				}
 				else
 				{

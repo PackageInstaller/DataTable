@@ -12,7 +12,7 @@ public static class ConfigDataRedPointItemInfoReflection
 
 	static ConfigDataRedPointItemInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiBDb25maWdEYXRhUmVkUG9pbnRJdGVtSW5mby5wcm90bxIUQmxhY2tKYWNr\n            LkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFE\n            ZWZpbmUucHJvdG8iKAoaQ29uZmlnRGF0YVJlZFBvaW50SXRlbUluZm8SCgoC\n            SUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiBDb25maWdEYXRhUmVkUG9pbnRJdGVtSW5mby5wcm90bxIUQmxhY2tKYWNr\r\n            LkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFE\r\n            ZWZpbmUucHJvdG8iKAoaQ29uZmlnRGF0YVJlZFBvaW50SXRlbUluZm8SCgoC\r\n            SUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

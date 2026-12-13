@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public class BiPVPRoudInfo
 {
 	[CompilerGenerated]
-	private int _0024Jz;
+	private int _0024Mz;
 
 	[CompilerGenerated]
-	private int _0024kz;
+	private int _0024nz;
 
 	[CompilerGenerated]
-	private int _0024Kz;
+	private int _0024Nz;
 
 	[CompilerGenerated]
-	private int _0024lz;
+	private int _0024oz;
 
 	[CompilerGenerated]
-	private bool _0024Lz;
+	private bool _0024Oz;
 
 	[CompilerGenerated]
-	private int _0024mz;
+	private int _0024pz;
 
 	public int Round
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Jz;
+			return _0024Mz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Jz = value;
+			_0024Mz = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class BiPVPRoudInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kz;
+			return _0024nz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kz = value;
+			_0024nz = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class BiPVPRoudInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Kz;
+			return _0024Nz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Kz = value;
+			_0024Nz = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class BiPVPRoudInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lz;
+			return _0024oz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lz = value;
+			_0024oz = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class BiPVPRoudInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Lz;
+			return _0024Oz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Lz = value;
+			_0024Oz = value;
 		}
 	}
 
@@ -98,16 +98,16 @@ public class BiPVPRoudInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mz;
+			return _0024pz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mz = value;
+			_0024pz = value;
 		}
 	}
 
-	public Dictionary<string, object> _0024gEb()
+	public Dictionary<string, object> _0024HEb()
 	{
 		return new Dictionary<string, object>
 		{

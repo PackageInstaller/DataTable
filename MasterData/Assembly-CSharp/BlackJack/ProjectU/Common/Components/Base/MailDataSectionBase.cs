@@ -10,7 +10,7 @@ public class MailDataSectionBase : DataSection
 
 	public int m_globalMailId;
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Mail;
 	}

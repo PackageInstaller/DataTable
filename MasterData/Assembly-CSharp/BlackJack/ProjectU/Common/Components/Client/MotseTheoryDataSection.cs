@@ -9,10 +9,10 @@ public class MotseTheoryDataSection : MotseTheoryDataSectionBase, IClientDataSec
 	public void InitFromPB(object _1)
 	{
 		MotseTheoryDataSectionNtf motseTheoryDataSectionNtf = _1 as MotseTheoryDataSectionNtf;
-		_0024jcb((ushort)motseTheoryDataSectionNtf.Version, (ushort)motseTheoryDataSectionNtf.Version);
+		_0024Kcb((ushort)motseTheoryDataSectionNtf.Version, (ushort)motseTheoryDataSectionNtf.Version);
 		foreach (ProMotseTheoryUnit unitInfo in motseTheoryDataSectionNtf.UnitInfos)
 		{
-			MotseTheoryUnit motseTheoryUnit = PBTransformer._0024HBB(unitInfo);
+			MotseTheoryUnit motseTheoryUnit = PBTransformer._0024vBB(unitInfo);
 			m_motseInfos.set_Item(motseTheoryUnit.Id, motseTheoryUnit);
 		}
 	}

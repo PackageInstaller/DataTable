@@ -15,7 +15,7 @@ public abstract class GamePlayerCompFuncLockBase : GamePlayerCompBase, IGamePlay
 		return "FuncLock";
 	}
 
-	public virtual bool _0024lsd(LockedGameFunction _1, int _1, string _1 = null)
+	public virtual bool _0024pWd(LockedGameFunction _1, int _1, string _1 = null)
 	{
 		throw new NotImplementedException();
 	}

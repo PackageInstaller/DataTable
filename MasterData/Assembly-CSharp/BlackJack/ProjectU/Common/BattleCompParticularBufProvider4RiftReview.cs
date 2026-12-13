@@ -12,32 +12,32 @@ public class BattleCompParticularBufProvider4RiftReview : BattleCompParticularBu
 	{
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		m_compBasic = m_owner._0024nyC();
+		m_compBasic = m_owner._0024pCd();
 		return true;
 	}
 
-	public override List<IBufProvider> _0024obd(BattleActorChar _1)
+	public override List<IBufProvider> _0024qFd(BattleActorChar _1)
 	{
-		int iD = m_compBasic._0024hzc().ID;
+		int iD = m_compBasic._0024dDC().ID;
 		ConfigDataRiftReviewLevelInfo configDataRiftReviewLevelInfoByBattleSceneId = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfoByBattleSceneId(iD);
 		if (configDataRiftReviewLevelInfoByBattleSceneId == null || configDataRiftReviewLevelInfoByBattleSceneId.AttackTeamBufGrids.Count == 0)
 		{
-			return base._0024obd(_1);
+			return base._0024qFd(_1);
 		}
-		List<IBufProvider> list = base._0024obd(_1);
-		Grid2D pos = _1._0024pbC();
+		List<IBufProvider> list = base._0024qFd(_1);
+		Grid2D pos = _1._0024lFC();
 		if (configDataRiftReviewLevelInfoByBattleSceneId.AttackTeamBufGrids.Exists((ConfActorPose confActorPose) => confActorPose.X == pos.X && confActorPose.Y == pos.Y))
 		{
 			int attackTeamBufId = configDataRiftReviewLevelInfoByBattleSceneId.AttackTeamBufId;
 			ParticularBufInfo particularBufInfo = new ParticularBufInfo
 			{
-				CharId = _1._0024QeC(),
+				CharId = _1._0024MIC(),
 				BufSrcType = BufSrcType.RiftReview,
 				BufId = attackTeamBufId,
 				Pos = pos

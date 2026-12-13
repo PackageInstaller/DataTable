@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenFinalStatisticsInfo
 {
 	[CompilerGenerated]
-	private bool _0024vfA;
+	private bool _0024yfA;
 
 	[CompilerGenerated]
-	private int _0024VfA;
+	private int _0024YfA;
 
 	[CompilerGenerated]
-	private int _0024wfA;
+	private int _0024zfA;
 
 	[CompilerGenerated]
-	private int _0024WfA;
+	private int _0024ZfA;
 
 	public List<int> SelectedAssists = new List<int>();
 
@@ -27,12 +27,12 @@ public class FengShenFinalStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vfA;
+			return _0024yfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vfA = value;
+			_0024yfA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class FengShenFinalStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VfA;
+			return _0024YfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VfA = value;
+			_0024YfA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class FengShenFinalStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wfA;
+			return _0024zfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wfA = value;
+			_0024zfA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class FengShenFinalStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WfA;
+			return _0024ZfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WfA = value;
+			_0024ZfA = value;
 		}
 	}
 }

@@ -6,10 +6,10 @@ public class EventSystemTest : MonoBehaviour
 {
 	private void Start()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.SkillTest1, Test1);
-		Singleton<EventManager>.Instance._0024MNb(EventID.SkillTest1, Test2);
-		Singleton<EventManager>.Instance._0024MNb(EventID.SkillTest1, Test1);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.SkillTest1, Test3);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SkillTest1, Test1);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SkillTest1, Test2);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SkillTest1, Test1);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.SkillTest1, Test3);
 	}
 
 	private void Update()

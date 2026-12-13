@@ -85,7 +85,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string MissionNote => ConfigDataUtils._0024kGb(MissionNoteStrKey);
+	public string MissionNote => ConfigDataUtils._0024MGb(MissionNoteStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -100,7 +100,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TripodDesStrKey
@@ -115,7 +115,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string TripodDes => ConfigDataUtils._0024kGb(TripodDesStrKey);
+	public string TripodDes => ConfigDataUtils._0024MGb(TripodDesStrKey);
 
 	[DebuggerNonUserCode]
 	public string BatchDesStrKey
@@ -130,7 +130,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string BatchDes => ConfigDataUtils._0024kGb(BatchDesStrKey);
+	public string BatchDes => ConfigDataUtils._0024MGb(BatchDesStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSpringFestivalMisson()

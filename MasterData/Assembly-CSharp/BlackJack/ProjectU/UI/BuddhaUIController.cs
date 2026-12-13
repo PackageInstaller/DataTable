@@ -270,7 +270,7 @@ public class BuddhaUIController : UIControllerBase
 		((null != m_enemyAssitDescTxt) ? m_enemyAssitDescTxt.transform.parent : null).SetActiveSafely(num2 > 0);
 		if (num2 > 0)
 		{
-			string input = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2).AssistDescStrKey);
+			string input = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2).AssistDescStrKey);
 			string pattern = "[+-]?\\d+%?";
 			string text = Regex.Replace(input, pattern, "<color=#D24E4DFF>$0</color>");
 			if (null != m_enemyAssitDescTxt)

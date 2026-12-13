@@ -53,13 +53,13 @@ public class BFPanelMissionThreeItemController : MonoBehaviour
 		}
 		m_btnStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Grey");
 		m_stateCtrl.SetToUIStateExtra(flag2 ? "Taken" : "Complete");
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(_1);
-		int num = m_curMission._0024Pjb(0);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
+		int num = m_curMission._0024tjb(0);
 		m_btnGet.SetActiveSafely(!flag2);
 		string text;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			text = iLBGamePlayerProcessingMissionBase._0024HBe().ToString();
+			text = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
 		}
 		else
 		{

@@ -12,12 +12,12 @@ public class BattleResultMoziScenario : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024Gfd(0);
+		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
 	}
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024puD(m_sectionId);
+		return GameStaticVar.gamePlayer._0024GZD(m_sectionId);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

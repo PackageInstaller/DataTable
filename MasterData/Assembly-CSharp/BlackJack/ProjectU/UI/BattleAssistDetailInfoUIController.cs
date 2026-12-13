@@ -82,10 +82,10 @@ public class BattleAssistDetailInfoUIController : UIControllerBase
 			battleAssistConditionBaseItemUIController2.Hide();
 		});
 		m_iconImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataBattleAssistInfo.Icon);
-		m_assistName.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
+		m_assistName.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleAssistInfo.EyeCharacter);
-		m_heroName.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+		m_heroName.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 		ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(configDataBattleAssistInfo.AssistActiveCondGroup);
 		if (configDataBattleAssistActiveCondGroupInfo != null)
 		{

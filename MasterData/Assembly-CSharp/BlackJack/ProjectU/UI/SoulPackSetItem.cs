@@ -105,7 +105,7 @@ public class SoulPackSetItem : ScrollItemBaseUIController
 			}
 			if (m_slotSoulCtrl[i] != null)
 			{
-				SoulItemInfo soulItemInfo = projectUPlayerContext.GamePlayer._0024lcD<SoulItemInfo>(PlanInfo.m_soulInstanceIds[i]);
+				SoulItemInfo soulItemInfo = projectUPlayerContext.GamePlayer._0024JhD<SoulItemInfo>(PlanInfo.m_soulInstanceIds[i]);
 				if (soulItemInfo != null)
 				{
 					m_slotSoulCtrl[i].SetItemInfo(soulItemInfo, _1: false, _1);
@@ -160,7 +160,7 @@ public class SoulPackSetItem : ScrollItemBaseUIController
 		}
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int  = 0;
-		if (!obj.GamePlayer._0024evD(PlanInfo.m_instanceId, !PlanInfo.m_isTop, out ))
+		if (!obj.GamePlayer._0024Vae(PlanInfo.m_instanceId, !PlanInfo.m_isTop, out ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			return;

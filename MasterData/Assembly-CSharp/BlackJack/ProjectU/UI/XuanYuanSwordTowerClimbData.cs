@@ -35,12 +35,12 @@ public class XuanYuanSwordTowerClimbData
 			{
 				return null;
 			}
-			if (m_curGameUserId != projectUPlayerContext.GamePlayer._0024PeD())
+			if (m_curGameUserId != projectUPlayerContext.GamePlayer._0024ojD())
 			{
 				m_curGameInfo = null;
 				return null;
 			}
-			IClimbTowerGame climbTowerGame = projectUPlayerContext.GamePlayer._0024OID(TowerId);
+			IClimbTowerGame climbTowerGame = projectUPlayerContext.GamePlayer._0024EoD(TowerId);
 			if (climbTowerGame == null && m_curGameInfo != null)
 			{
 				return m_curGameInfo;
@@ -69,7 +69,7 @@ public class XuanYuanSwordTowerClimbData
 			{
 				return 0;
 			}
-			return projectUPlayerContext.GamePlayer._0024yID(TowerId);
+			return projectUPlayerContext.GamePlayer._0024ooD(TowerId);
 		}
 	}
 
@@ -83,7 +83,7 @@ public class XuanYuanSwordTowerClimbData
 			{
 				return 0;
 			}
-			return projectUPlayerContext.GamePlayer._0024Mqd();
+			return projectUPlayerContext.GamePlayer._0024QUd();
 		}
 	}
 
@@ -92,14 +92,14 @@ public class XuanYuanSwordTowerClimbData
 		TowerId = _1;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			ClimbTowerSingleGameInfo climbTowerSingleGameInfo = projectUPlayerContext.GamePlayer._0024OID(_1)?.GetGameInfo();
+			ClimbTowerSingleGameInfo climbTowerSingleGameInfo = projectUPlayerContext.GamePlayer._0024EoD(_1)?.GetGameInfo();
 			if (m_curGameInfo == null || m_curGameInfo != climbTowerSingleGameInfo)
 			{
 				m_curGameInfo = climbTowerSingleGameInfo;
 				LastUnlockDifficulty = CurUnlockDifficulty;
 				LastTalentPoint = CurTalentPoint;
 				OpenedTowerResultUITask = false;
-				m_curGameUserId = projectUPlayerContext.GamePlayer._0024PeD();
+				m_curGameUserId = projectUPlayerContext.GamePlayer._0024ojD();
 				ResetSelectDatas();
 			}
 		}
@@ -125,12 +125,12 @@ public class XuanYuanSwordTowerClimbData
 	{
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo2 = ((configDataClimbTowerEventInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(configDataClimbTowerEventInfo.HardMysteryShow));
-		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(TowerId) : null)?.GetGameInfo();
+		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(TowerId) : null)?.GetGameInfo();
 		if (configDataClimbTowerEventInfo == null || configDataClimbTowerEventInfo2 == null || climbTowerSingleGameInfo == null)
 		{
 			return false;
 		}
-		return climbTowerSingleGameInfo.Difficulty >= ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ClimbTowerHideDescDifficulty);
+		return climbTowerSingleGameInfo.Difficulty >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerHideDescDifficulty);
 	}
 
 	public bool ChangeRestrictId(int _1)
@@ -140,7 +140,7 @@ public class XuanYuanSwordTowerClimbData
 			SelectRestrictIds = new List<int>();
 		}
 		bool flag = SelectRestrictIds.Contains(_1);
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ClimbTowerMaxLimitatorsCount);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerMaxLimitatorsCount);
 		if (!flag && SelectRestrictIds.Count >= num)
 		{
 			return false;

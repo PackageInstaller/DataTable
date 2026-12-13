@@ -10,22 +10,22 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerBasicInfo
 {
 	[CompilerGenerated]
-	private string _0024InA;
+	private string _0024tNA;
 
 	[CompilerGenerated]
-	private string _0024jnA;
+	private string _0024TNA;
 
 	[CompilerGenerated]
-	private int _0024JnA;
+	private int _0024uNA;
 
 	[CompilerGenerated]
-	private int _0024knA;
+	private int _0024UNA;
 
 	[CompilerGenerated]
-	private long _0024KnA;
+	private long _0024vNA;
 
 	[CompilerGenerated]
-	private int _0024lnA;
+	private int _0024VNA;
 
 	public long HeadIcon;
 
@@ -38,18 +38,18 @@ public class PlayerBasicInfo
 	public List<int> UnLockedHeadFrameIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024LnA;
+	private int _0024wNA;
 
 	public List<int> UnLockedPetIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024mnA;
+	private int _0024WNA;
 
 	[CompilerGenerated]
-	private int _0024MnA;
+	private int _0024xNA;
 
 	[CompilerGenerated]
-	private int _0024nnA;
+	private int _0024XNA;
 
 	public Dictionary<CurrencyType, long> Currencies = new Dictionary<CurrencyType, long>();
 
@@ -82,26 +82,26 @@ public class PlayerBasicInfo
 	public bool HasGuideChangeName;
 
 	[CompilerGenerated]
-	private int _0024NnA;
+	private int _0024yNA;
 
 	[CompilerGenerated]
-	private string _0024onA;
+	private string _0024YNA;
 
 	[CompilerGenerated]
-	private string _0024OnA;
+	private string _0024zNA;
 
 	public DateTime NextWeekFlushTime = DateTime.MinValue;
 
 	[CompilerGenerated]
-	private long _0024pnA;
+	private long _0024ZNA;
 
 	[CompilerGenerated]
-	private int _0024PnA;
+	private int _0024aoA;
 
 	public bool ArenaBattleInvitationFlag = true;
 
 	[CompilerGenerated]
-	private DateTime _0024qnA;
+	private DateTime _0024AoA;
 
 	public NoviceSpeedInfo NoviceSpeedInfo = new NoviceSpeedInfo();
 
@@ -112,13 +112,13 @@ public class PlayerBasicInfo
 	public Dictionary<int, DateTime> UnlockedBadgeAndTime = new Dictionary<int, DateTime>();
 
 	[CompilerGenerated]
-	private List<KeyValuePair<int, DateTime>> _0024QnA;
+	private List<KeyValuePair<int, DateTime>> _0024boA;
 
 	[CompilerGenerated]
-	private Dictionary<Rarity, int> _0024rnA;
+	private Dictionary<Rarity, int> _0024BoA;
 
 	[CompilerGenerated]
-	private int _0024RnA;
+	private int _0024coA;
 
 	public PlayerLostRewardRetrievalInfo RetrievalInfo = new PlayerLostRewardRetrievalInfo();
 
@@ -127,19 +127,19 @@ public class PlayerBasicInfo
 	public DateTime BanNameChangeEndTime = DateTime.MinValue;
 
 	[CompilerGenerated]
-	private int _0024snA;
+	private int _0024CoA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024InA;
+			return _0024tNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024InA = value;
+			_0024tNA = value;
 		}
 	}
 
@@ -148,12 +148,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jnA;
+			return _0024TNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jnA = value;
+			_0024TNA = value;
 		}
 	}
 
@@ -162,12 +162,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JnA;
+			return _0024uNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JnA = value;
+			_0024uNA = value;
 		}
 	}
 
@@ -176,12 +176,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024knA;
+			return _0024UNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024knA = value;
+			_0024UNA = value;
 		}
 	}
 
@@ -190,12 +190,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KnA;
+			return _0024vNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KnA = value;
+			_0024vNA = value;
 		}
 	}
 
@@ -204,12 +204,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lnA;
+			return _0024VNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lnA = value;
+			_0024VNA = value;
 		}
 	}
 
@@ -218,12 +218,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LnA;
+			return _0024wNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LnA = value;
+			_0024wNA = value;
 		}
 	}
 
@@ -232,12 +232,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mnA;
+			return _0024WNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mnA = value;
+			_0024WNA = value;
 		}
 	}
 
@@ -246,12 +246,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MnA;
+			return _0024xNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MnA = value;
+			_0024xNA = value;
 		}
 	}
 
@@ -260,12 +260,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nnA;
+			return _0024XNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nnA = value;
+			_0024XNA = value;
 		}
 	}
 
@@ -274,12 +274,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NnA;
+			return _0024yNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NnA = value;
+			_0024yNA = value;
 		}
 	}
 
@@ -288,12 +288,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024onA;
+			return _0024YNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024onA = value;
+			_0024YNA = value;
 		}
 	}
 
@@ -302,12 +302,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OnA;
+			return _0024zNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OnA = value;
+			_0024zNA = value;
 		}
 	}
 
@@ -316,12 +316,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pnA;
+			return _0024ZNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pnA = value;
+			_0024ZNA = value;
 		}
 	}
 
@@ -330,12 +330,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PnA;
+			return _0024aoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PnA = value;
+			_0024aoA = value;
 		}
 	}
 
@@ -344,12 +344,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qnA;
+			return _0024AoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qnA = value;
+			_0024AoA = value;
 		}
 	}
 
@@ -358,12 +358,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QnA;
+			return _0024boA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QnA = value;
+			_0024boA = value;
 		}
 	}
 
@@ -372,12 +372,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rnA;
+			return _0024BoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rnA = value;
+			_0024BoA = value;
 		}
 	}
 
@@ -386,12 +386,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RnA;
+			return _0024coA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RnA = value;
+			_0024coA = value;
 		}
 	}
 
@@ -400,12 +400,12 @@ public class PlayerBasicInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024snA;
+			return _0024CoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024snA = value;
+			_0024CoA = value;
 		}
 	}
 

@@ -5,66 +5,66 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class OldRegionDataContainerBase : IOldRegionDataContainerBase
 {
-	private OldRegionDataSectionBase _0024bPb;
+	private OldRegionDataSectionBase _0024Xsb;
 
-	public virtual void _0024uZd(OldRegionDataSectionBase _1)
+	public virtual void _0024RED(OldRegionDataSectionBase _1)
 	{
-		_0024bPb = _1;
+		_0024Xsb = _1;
 	}
 
-	public bool _0024owe(int _1)
+	public bool _0024WCE(int _1)
 	{
-		return _0024bPb._0024Hrc(_1);
+		return _0024Xsb._0024CVc(_1);
 	}
 
-	public int _0024Owe(int _1)
+	public int _0024xCE(int _1)
 	{
-		return _0024bPb._0024Irc(_1);
+		return _0024Xsb._0024DVc(_1);
 	}
 
-	public int _0024pwe(IEnumerable<int> _1)
+	public int _0024XCE(IEnumerable<int> _1)
 	{
-		return _0024bPb._0024jrc(_1);
+		return _0024Xsb._0024eVc(_1);
 	}
 
-	public int _0024qwe(int _1)
+	public int _0024YCE(int _1)
 	{
-		return _0024bPb._0024Jrc(_1);
+		return _0024Xsb._0024EVc(_1);
 	}
 
-	public void _0024Qwe(int _1, int _1)
+	public void _0024zCE(int _1, int _1)
 	{
-		_0024bPb._0024lrc(_1, _1);
+		_0024Xsb._0024gVc(_1, _1);
 	}
 
-	public void _0024Pwe(int _1, int _1)
+	public void _0024yCE(int _1, int _1)
 	{
-		_0024bPb._0024irc(_1, _1);
+		_0024Xsb._0024dVc(_1, _1);
 	}
 
-	public void _0024rwe()
+	public void _0024ZCE()
 	{
-		_0024bPb.m_highestInfos.Clear();
-		_0024bPb._0024scd();
+		_0024Xsb.m_highestInfos.Clear();
+		_0024Xsb._0024uGd();
 	}
 
-	public OldRegionHighestInfo _0024Rwe(OldRegionCopyBattleType _1)
+	public OldRegionHighestInfo _0024adE(OldRegionCopyBattleType _1)
 	{
-		return _0024bPb.m_highestInfos.Find((OldRegionHighestInfo oldRegionHighestInfo) => oldRegionHighestInfo.Type == _1);
+		return _0024Xsb.m_highestInfos.Find((OldRegionHighestInfo oldRegionHighestInfo) => oldRegionHighestInfo.Type == _1);
 	}
 
-	public void _0024swe(OldRegionCopyBattleType _1, int _1)
+	public void _0024AdE(OldRegionCopyBattleType _1, int _1)
 	{
-		_0024lpc(_1);
-		_0024Rwe(_1).Score = _1;
-		_0024bPb._0024scd();
+		_0024ftc(_1);
+		_0024adE(_1).Score = _1;
+		_0024Xsb._0024uGd();
 	}
 
-	public void _0024Swe(OldRegionCopyBattleType _1, IEnumerable<int> _1)
+	public void _0024bdE(OldRegionCopyBattleType _1, IEnumerable<int> _1)
 	{
-		_0024lpc(_1);
+		_0024ftc(_1);
 		bool flag = false;
-		OldRegionHighestInfo oldRegionHighestInfo = _0024Rwe(_1);
+		OldRegionHighestInfo oldRegionHighestInfo = _0024adE(_1);
 		foreach (int item in _1)
 		{
 			if (!oldRegionHighestInfo.BattleAchievementIndexes.Contains(item))
@@ -75,32 +75,32 @@ public class OldRegionDataContainerBase : IOldRegionDataContainerBase
 		}
 		if (flag)
 		{
-			_0024bPb._0024scd();
+			_0024Xsb._0024uGd();
 		}
 	}
 
-	public bool _0024twe()
+	public bool _0024BdE()
 	{
-		return _0024bPb.m_isHighestInfosInit;
+		return _0024Xsb.m_isHighestInfosInit;
 	}
 
-	public void _0024Twe(bool _1)
+	public void _0024cdE(bool _1)
 	{
-		_0024bPb.m_isHighestInfosInit = _1;
-		_0024bPb._0024scd();
+		_0024Xsb.m_isHighestInfosInit = _1;
+		_0024Xsb._0024uGd();
 	}
 
-	public IEnumerable<OldRegionLevelInfo> _0024uwe()
+	public IEnumerable<OldRegionLevelInfo> _0024CdE()
 	{
-		return _0024bPb._0024Krc();
+		return _0024Xsb._0024FVc();
 	}
 
-	protected void _0024lpc(OldRegionCopyBattleType _1)
+	protected void _0024ftc(OldRegionCopyBattleType _1)
 	{
-		if (_0024Rwe(_1) == null)
+		if (_0024adE(_1) == null)
 		{
-			_0024bPb.m_highestInfos.Add(new OldRegionHighestInfo(_1));
-			_0024bPb._0024scd();
+			_0024Xsb.m_highestInfos.Add(new OldRegionHighestInfo(_1));
+			_0024Xsb._0024uGd();
 		}
 	}
 }

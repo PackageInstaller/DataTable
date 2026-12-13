@@ -25,41 +25,41 @@ public class ActorCompEquipPropertiesProvider : ActorCompPropertiesProvider
 		foreach (CharacterEquipInstanceInfo item2 in _1)
 		{
 			CharacterEquipSectionPropertiesProvider characterEquipSectionPropertiesProvider = new CharacterEquipSectionPropertiesProvider(_1, item2.m_equipType);
-			characterEquipSectionPropertiesProvider._0024pAb(item2.m_section);
-			_0024PV(characterEquipSectionPropertiesProvider);
+			characterEquipSectionPropertiesProvider._0024QAb(item2.m_section);
+			_0024pV(characterEquipSectionPropertiesProvider);
 			_0024Wk.Add(characterEquipSectionPropertiesProvider);
 		}
-		_0024yk = _0024tV();
+		_0024yk = _0024SV();
 		_0024xk = new CharacterEquipSuitPropertiesProvider(_1);
-		_0024xk._0024QAb(_0024yk);
-		_0024PV(_0024xk);
+		_0024xk._0024sAb(_0024yk);
+		_0024pV(_0024xk);
 	}
 
-	public void _0024sV(CharacterEquipType _1, int _1)
+	public void _0024RV(CharacterEquipType _1, int _1)
 	{
 		_0024Xk.set_Item(_1, _1);
 		foreach (CharacterEquipSectionPropertiesProvider item in _0024Wk)
 		{
 			if (item.EquipType == _1)
 			{
-				item._0024PAb(_1);
+				item._0024rAb(_1);
 				break;
 			}
 		}
-		int num = _0024tV();
+		int num = _0024SV();
 		if (_0024yk != num)
 		{
 			_0024yk = num;
-			_0024xk._0024rAb(num);
+			_0024xk._0024SAb(num);
 		}
 	}
 
-	public List<ConfigDataCharacterEquipSuitInfo> _0024SV()
+	public List<ConfigDataCharacterEquipSuitInfo> _0024sV()
 	{
-		return _0024xk._0024SAb();
+		return _0024xk._0024uAb();
 	}
 
-	private int _0024tV()
+	private int _0024SV()
 	{
 		int num = int.MaxValue;
 		foreach (KeyValuePair<CharacterEquipType, int> item in _0024Xk)
@@ -72,8 +72,8 @@ public class ActorCompEquipPropertiesProvider : ActorCompPropertiesProvider
 		return num;
 	}
 
-	public IEnumerable<int> _0024TV()
+	public IEnumerable<int> _0024tV()
 	{
-		return _0024xk._0024sAb();
+		return _0024xk._0024TAb();
 	}
 }

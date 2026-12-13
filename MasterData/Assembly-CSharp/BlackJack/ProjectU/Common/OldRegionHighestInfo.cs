@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class OldRegionHighestInfo
 {
 	[CompilerGenerated]
-	private OldRegionCopyBattleType _0024hkA;
+	private OldRegionCopyBattleType _0024RKA;
 
 	[CompilerGenerated]
-	private int _0024HkA;
+	private int _0024sKA;
 
 	public List<int> BattleAchievementIndexes = new List<int>();
 
@@ -19,12 +19,12 @@ public class OldRegionHighestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hkA;
+			return _0024RKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hkA = value;
+			_0024RKA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class OldRegionHighestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HkA;
+			return _0024sKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HkA = value;
+			_0024sKA = value;
 		}
 	}
 

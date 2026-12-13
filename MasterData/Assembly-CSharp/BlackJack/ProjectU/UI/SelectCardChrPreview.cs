@@ -48,7 +48,7 @@ public sealed class SelectCardChrPreview : UIControllerBase
 			return;
 		}
 		m_heroWrap.SetActor(_1, EFlatActorRootType.SelectCard, EFlatActorResourceType.Character, EFlatActorType.Spine);
-		string text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		for (int i = 0; i < text.Length && i < 3; i++)
 		{
 			switch (i)

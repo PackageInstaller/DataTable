@@ -141,7 +141,7 @@ public sealed class ConfigDataBattleAssistActiveCondInfo : IMessage<ConfigDataBa
 		}
 	}
 
-	public string ConditionDesc => ConfigDataUtils._0024kGb(ConditionDescStrKey);
+	public string ConditionDesc => ConfigDataUtils._0024MGb(ConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleAssistActiveCondInfo()

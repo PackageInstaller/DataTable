@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class RechargeSignActivityInfo
 {
 	[CompilerGenerated]
-	private int _0024gKA;
+	private int _0024QlA;
 
 	[CompilerGenerated]
-	private bool _0024GKA;
+	private bool _0024rlA;
 
 	[CompilerGenerated]
-	private DateTime _0024hKA;
+	private DateTime _0024RlA;
 
 	[CompilerGenerated]
-	private int _0024HKA;
+	private int _0024slA;
 
 	[CompilerGenerated]
-	private DateTime _0024iKA;
+	private DateTime _0024SlA;
 
 	public List<int> GetRewardsDays = new List<int>();
 
@@ -28,12 +28,12 @@ public class RechargeSignActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gKA;
+			return _0024QlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gKA = value;
+			_0024QlA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class RechargeSignActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GKA;
+			return _0024rlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GKA = value;
+			_0024rlA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class RechargeSignActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hKA;
+			return _0024RlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hKA = value;
+			_0024RlA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class RechargeSignActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HKA;
+			return _0024slA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HKA = value;
+			_0024slA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class RechargeSignActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iKA;
+			return _0024SlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iKA = value;
+			_0024SlA = value;
 		}
 	}
 

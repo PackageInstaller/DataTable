@@ -224,7 +224,7 @@ public class ProjectUGameManager : GameManager
 		{
 			BlackJack.ConfigData.ConfigDataLoader.Init((IConfigDataLoader)ConfigDataLoader);
 		}
-		ConfigDataHelper._0024JGb(GameManager.Instance.ConfigDataLoader as IConfigDataLoader, GameManager.Instance.StringTableManager as IStringTableProvider);
+		ConfigDataHelper._0024mGb(GameManager.Instance.ConfigDataLoader as IConfigDataLoader, GameManager.Instance.StringTableManager as IStringTableProvider);
 		((ClientConfigDataLoader)ConfigDataLoader).UtilityInitialize();
 		ConfigDataBattleMapLoader.Init(m_gameClientSetting.ConfigDataSetting.ConfigDataAssetTargeRoot + "/Bin");
 	}
@@ -246,7 +246,7 @@ public class ProjectUGameManager : GameManager
 		if (_1 != null)
 		{
 			BlackJack.ConfigData.ConfigDataLoader.ReplaceForDebug((IConfigDataLoader)_1);
-			ConfigDataHelper._0024JGb(_1 as IConfigDataLoader, _1 as IStringTableProvider);
+			ConfigDataHelper._0024mGb(_1 as IConfigDataLoader, _1 as IStringTableProvider);
 			ConfigDataBattleMapLoader.Init(m_gameClientSetting.ConfigDataSetting.ConfigDataAssetTargeRoot + "/Bin");
 		}
 	}
@@ -296,7 +296,7 @@ public class ProjectUGameManager : GameManager
 		{
 			if (!_1)
 			{
-				text = projectUPlayerContext.GamePlayer._0024PeD();
+				text = projectUPlayerContext.GamePlayer._0024ojD();
 			}
 			return HttpUtil.GetUploadFileServerSaveName(Application.platform, Application.version, projectUPlayerContext.GetClientVersion(), "", projectUPlayerContext.ServerId, "", text, _1);
 		}

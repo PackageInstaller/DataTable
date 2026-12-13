@@ -56,7 +56,7 @@ public class BattleCardInstanceInfo
 		{
 			if (CardType == SouShenCardType.SouShenCardType_Character && CardLogicObj != null)
 			{
-				if (CardLogicObj._0024qLA() is SouShenCharacterSimpleCardInfo souShenCharacterSimpleCardInfo)
+				if (CardLogicObj._0024ULA() is SouShenCharacterSimpleCardInfo souShenCharacterSimpleCardInfo)
 				{
 					return Singleton<LoaderManager>.Instance.GetResource(UIUtility.GetPlayerSmallHeadIconImageName(CharCardConfig.CharacterId, souShenCharacterSimpleCardInfo.SkinId)) as Sprite;
 				}
@@ -77,7 +77,7 @@ public class BattleCardInstanceInfo
 			}
 			if (CardLogicObj != null)
 			{
-				return BattleStaticVar.mainBattle._0024frC(ControllerId, CardLogicObj);
+				return BattleStaticVar.mainBattle._0024HVC(ControllerId, CardLogicObj);
 			}
 			return CardInfoConfig.InitCost / 100;
 		}
@@ -93,7 +93,7 @@ public class BattleCardInstanceInfo
 		{
 			if (CardLogicObj != null)
 			{
-				return CardLogicObj._0024QLA();
+				return CardLogicObj._0024vLA();
 			}
 			return CardInfoConfig.InitCost / 100;
 		}
@@ -105,7 +105,7 @@ public class BattleCardInstanceInfo
 		{
 			if (CardLogicObj != null)
 			{
-				return CardLogicObj._0024OLA(SouShenTag.SouShenTag_Temp);
+				return CardLogicObj._0024tLA(SouShenTag.SouShenTag_Temp);
 			}
 			return false;
 		}
@@ -117,7 +117,7 @@ public class BattleCardInstanceInfo
 		{
 			if (CardLogicObj != null)
 			{
-				return CardLogicObj._0024OLA(SouShenTag.SouShenTag_TempReduceCost);
+				return CardLogicObj._0024tLA(SouShenTag.SouShenTag_TempReduceCost);
 			}
 			return false;
 		}
@@ -128,15 +128,15 @@ public class BattleCardInstanceInfo
 		CardInstanceId = _1;
 		CardConfigId = _1;
 		ControllerId = _1;
-		CardLogicObj = ((_1 == 0) ? null : BattleStaticVar.mainBattle._0024YQC(ControllerId, CardInstanceId));
+		CardLogicObj = ((_1 == 0) ? null : BattleStaticVar.mainBattle._0024bVC(ControllerId, CardInstanceId));
 		CardRecord = _1;
 		UpdateViewData();
 	}
 
 	public BattleCardInstanceInfo(BattleSouShenCard _1, ControllerId _1, CardRecord _1 = null)
 	{
-		CardInstanceId = _1._0024NLA();
-		CardConfigId = _1._0024nLA().ID;
+		CardInstanceId = _1._0024sLA();
+		CardConfigId = _1._0024RLA().ID;
 		ControllerId = _1;
 		CardLogicObj = _1;
 		CardRecord = _1;
@@ -147,7 +147,7 @@ public class BattleCardInstanceInfo
 	{
 		if (CardLogicObj != null)
 		{
-			CardLogicObj = BattleStaticVar.mainBattle._0024YQC(ControllerId, CardInstanceId);
+			CardLogicObj = BattleStaticVar.mainBattle._0024bVC(ControllerId, CardInstanceId);
 		}
 		m_currentCostManaInView = CurrentCostMana;
 	}

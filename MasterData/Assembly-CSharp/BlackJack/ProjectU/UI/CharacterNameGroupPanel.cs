@@ -30,7 +30,7 @@ public sealed class CharacterNameGroupPanel : UIControllerBase
 
 	public void ShowCharacter(StaticActor _1)
 	{
-		UpdateInfo(_1._0024mGd(), _1._0024IbC(), _1._0024FbC());
+		UpdateInfo(_1._0024Old(), _1._0024EFC(), _1._0024BFC());
 	}
 
 	public void ShowCharacter(ConfigDataCharacterInfo _1)
@@ -41,7 +41,7 @@ public sealed class CharacterNameGroupPanel : UIControllerBase
 	public void ShowCharacter(CharSimplestInfo _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
-		UpdateInfo(configDataCharacterInfo, _1._0024ZFb(), _1.Star);
+		UpdateInfo(configDataCharacterInfo, _1._0024cgb(), _1.Star);
 	}
 
 	private void UpdateInfo(ConfigDataCharacterInfo _1, Rarity _1, int _1)

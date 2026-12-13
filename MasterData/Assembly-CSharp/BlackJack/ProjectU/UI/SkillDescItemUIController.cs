@@ -89,23 +89,23 @@ public class SkillDescItemUIController : SKillDescItemBase
 	{
 		if (_1 != null)
 		{
-			m_skillId = _1._0024AoC();
+			m_skillId = _1._0024XsC();
 			gameObject.SetActiveSafely(_1: true);
 			m_skillTypeUIState.SetToUIStateExtra("PassiveSkill");
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(m_skillId);
 			if (configDataPassiveSkillInfo != null)
 			{
-				UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey));
-				string text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey);
+				UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
+				string text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey);
 				UpdateSkillDesc(m_skillDesc, text);
 				UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon, _1);
-				m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+				m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 				m_skillCdValue.text = "-";
 				m_skillSelectRangeValue.text = "-";
 				m_skillRangeValue.text = "-";
 				UpdateSkillCdInfo(m_cd2, _1, "CD2", _1);
 				UpdateSkillCastPointInfo(_1, configDataPassiveSkillInfo.SkillPointsCost);
-				UpdateSkillEnergyState(_1._0024EoC(), _1._0024YGA(), _1._0024zGA());
+				UpdateSkillEnergyState(_1._0024BSC(), _1._0024VGA(), _1._0024wGA());
 				UpdateSkillSwapInfo(configDataPassiveSkillInfo.SkillSwap);
 			}
 		}
@@ -119,11 +119,11 @@ public class SkillDescItemUIController : SKillDescItemBase
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
 		if (configDataPassiveSkillInfo != null)
 		{
-			UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey));
-			string text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey);
+			UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
+			string text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey);
 			UpdateSkillDesc(m_skillDesc, text);
 			UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon, _1);
-			m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+			m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 			m_skillCdValue.text = "-";
 			m_skillSelectRangeValue.text = "-";
 			m_skillRangeValue.text = "-";
@@ -142,7 +142,7 @@ public class SkillDescItemUIController : SKillDescItemBase
 		}
 		gameObject.SetActiveSafely(_1: true);
 		m_skillTypeUIState.SetToUIStateExtra("PositiveSkill");
-		m_skillId = _1._0024AoC();
+		m_skillId = _1._0024XsC();
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillId);
 		if (configDataSkillInfo == null)
 		{
@@ -154,7 +154,7 @@ public class SkillDescItemUIController : SKillDescItemBase
 		Color color2 = m_skillRangeValue.color;
 		if (_1 is ActorSkillBase actorSkillBase)
 		{
-			SkillFormType skillFormType3 = actorSkillBase._0024fEA();
+			SkillFormType skillFormType3 = actorSkillBase._0024dEA();
 			if (skillFormType != skillFormType3)
 			{
 				if (skillFormType3 > skillFormType)
@@ -167,9 +167,9 @@ public class SkillDescItemUIController : SKillDescItemBase
 				}
 				skillFormType = skillFormType3;
 			}
-			if (!actorSkillBase._0024dCA())
+			if (!actorSkillBase._0024ACA())
 			{
-				int num = (int)(long)actorSkillBase._0024SdA();
+				int num = (int)(long)actorSkillBase._0024qdA();
 				SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num);
 				if (skillFormType2 != effectFormByAdditionalRange)
 				{
@@ -185,16 +185,16 @@ public class SkillDescItemUIController : SKillDescItemBase
 				}
 			}
 		}
-		UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey));
-		string text = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillDescStrKey);
+		UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
+		string text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillDescStrKey);
 		UpdateSkillDesc(m_skillDesc, text);
 		UpdateSkillIcon(m_icon, configDataSkillInfo.Icon, _1);
-		m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillTypeDescStrKey);
-		m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+		m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
+		m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 		UpdateSkillCdInfo(m_cd1, _1, "CD1", _1);
 		UpdateSkillRangeInfo(skillFormType, color, skillFormType2, color2, _1);
 		UpdateSkillCastPointInfo(_1, configDataSkillInfo.SkillPointsCost);
-		UpdateSkillEnergyState(_1._0024EoC(), _1._0024YGA(), _1._0024zGA());
+		UpdateSkillEnergyState(_1._0024BSC(), _1._0024VGA(), _1._0024wGA());
 		UpdateSkillSwapInfo(configDataSkillInfo.SkillSwap);
 	}
 
@@ -206,12 +206,12 @@ public class SkillDescItemUIController : SKillDescItemBase
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
 		if (configDataSkillInfo != null)
 		{
-			UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey));
-			string text = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillDescStrKey);
+			UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
+			string text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillDescStrKey);
 			UpdateSkillDesc(m_skillDesc, text);
 			UpdateSkillIcon(m_icon, configDataSkillInfo.Icon, _1);
-			m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillTypeDescStrKey);
-			m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+			m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
+			m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 			UpdateSkillCdInfo(m_cd1, _1, "CD1");
 			SkillFormType gridSelectFormType = configDataSkillInfo.GridSelectFormType;
 			SkillFormType castAreaFormType = configDataSkillInfo.CastAreaFormType;
@@ -237,7 +237,7 @@ public class SkillDescItemUIController : SKillDescItemBase
 			{
 				flag = true;
 				string text = (_1 ? item.Value.BossSkillSelectRangeStrKey : item.Value.SkillSelectRangeStrKey);
-				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(text), _1);
+				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text), _1);
 				if (flag2)
 				{
 					break;
@@ -247,7 +247,7 @@ public class SkillDescItemUIController : SKillDescItemBase
 			{
 				flag2 = true;
 				string text2 = (_1 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
-				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(text2), _1);
+				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text2), _1);
 				if (flag)
 				{
 					break;
@@ -333,7 +333,7 @@ public class SkillDescItemUIController : SKillDescItemBase
 		{
 			return false;
 		}
-		if (_1._0024FoC(out var _2))
+		if (_1._0024CSC(out var _2))
 		{
 			return false;
 		}
@@ -341,7 +341,7 @@ public class SkillDescItemUIController : SKillDescItemBase
 		{
 			return true;
 		}
-		if (_1._0024aoC())
+		if (_1._0024xsC())
 		{
 			return _2 == 3215;
 		}

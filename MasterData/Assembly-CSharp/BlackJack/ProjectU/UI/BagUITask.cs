@@ -292,14 +292,14 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 
 	private void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -380,7 +380,7 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 				if (itemDiscardNetTask2.Result == 0)
 				{
 					StartUpdatePipeLine();
-					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip2));
+					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
 				}
 				else
 				{
@@ -445,7 +445,7 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 
 	private void OnAutoDecomposeBtnClick(UIControllerBase _1)
 	{
-		if (GameStaticVar.gamePlayer._0024LpD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose))
+		if (GameStaticVar.gamePlayer._0024BUD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose))
 		{
 			TreasureBoxAutoDecomposeUITask.StartUITask().ActionOnConfirmDecomposed = () =>
 			{
@@ -540,23 +540,23 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 		IEnumerable<BagItem> enumerable = null;
 		if (m_displayType == BagType.BagType_CharacterFragment)
 		{
-			enumerable = m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_CharacterFragment);
+			enumerable = m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_CharacterFragment);
 		}
 		else if (m_displayType == BagType.BagType_Item)
 		{
-			enumerable = m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_Item);
+			enumerable = m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_Item);
 		}
 		else if (m_displayType == BagType.BagType_EnchantmentScroll)
 		{
-			enumerable = m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_EnchantmentScroll);
+			enumerable = m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_EnchantmentScroll);
 		}
 		else if (m_displayType == BagType.BagType_Soul)
 		{
-			enumerable = m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_Soul);
+			enumerable = m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_Soul);
 		}
 		else if (m_displayType == BagType.BagType_Special)
 		{
-			enumerable = m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_Special);
+			enumerable = m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_Special);
 		}
 		if (enumerable != null)
 		{
@@ -732,13 +732,13 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 			ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId);
 			if (configDataShenlinjindanInfo.GetSpecificCharacter() != 0)
 			{
-				if (GameStaticVar.gamePlayer._0024ahD(configDataShenlinjindanInfo.GetSpecificCharacter()) is StaticActor staticActor)
+				if (GameStaticVar.gamePlayer._0024qmD(configDataShenlinjindanInfo.GetSpecificCharacter()) is StaticActor staticActor)
 				{
 					ImmediateDetailUITask.StartTask(staticActor, _1, null);
 					return;
 				}
-				string arg = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataShenlinjindanInfo.GetSpecificCharacter()).NameStrKey);
-				arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTipNoHero), arg);
+				string arg = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataShenlinjindanInfo.GetSpecificCharacter()).NameStrKey);
+				arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTipNoHero), arg);
 				TipWindowUITask.ShowTipWindow(arg);
 			}
 			else
@@ -791,7 +791,7 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 		}
 		else if (_1.FunType == ItemFunType.ItemFunType_AddSecretsDailyRewardTimes && _1.FunParams.Count > 1)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagTip1);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagTip1);
 			string arg = string.Empty;
 			foreach (KeyValuePair<int, ConfigDataSecretsInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSecretsInfo())
 			{
@@ -813,7 +813,7 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 		else if (_1.FunType == ItemFunType.ItemFunType_AddEnergy)
 		{
 			int num = _1.FunParams.GetValueSafely(0, 1) * _1;
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuyEnergyTip4), num));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip4), num));
 		}
 	}
 
@@ -829,7 +829,7 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 			return;
 		}
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024adD(soulRarityInfoByParticleId.Rarity, _1, out _2))
+		if (!m_playerContext.GamePlayer._0024YHD(soulRarityInfoByParticleId.Rarity, _1, out _2))
 		{
 			if (_2 == 3001)
 			{
@@ -939,7 +939,7 @@ public sealed class BagUITask(string _1) : UITask(typeof(BagUITask).Name)
 			int structParam2 = uIIntentCustom.GetStructParam<int>("ItemIdParam");
 			if (structParam != ItemType.ItemType_Unknow && structParam2 > 0)
 			{
-				m_displayType = BagItemHelper._0024pKB(structParam);
+				m_displayType = BagItemHelper._0024oLB(structParam);
 				m_currPipeLineCtx.AddUpdateMask(2);
 			}
 			else

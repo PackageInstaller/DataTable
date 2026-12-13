@@ -11,32 +11,32 @@ public class ActorCompStargazingPropertiesProvider : ActorCompPropertiesProvider
 	public ActorCompStargazingPropertiesProvider(ICommonActorCompOwner _1, IEnumerable<CharacterStargazingStepInfo> _1, CharacterStargazingStepInfo _1, int _1)
 		: base(_1)
 	{
-		int num = _1._0024Qcd()._0024QeC();
+		int num = _1._0024SGd()._0024MIC();
 		_0024BK = new CharacterStargazingPropertiesProvider(num, _1);
-		_0024PV(_0024BK);
+		_0024pV(_0024BK);
 		_0024cK = new CharacterBigStarStepPropertiesProvider(num, _1, _1);
-		_0024PV(_0024cK);
+		_0024pV(_0024cK);
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		_0024BK._0024gbb();
-		_0024cK._0024lAb();
+		_0024BK._0024Hbb();
+		_0024cK._0024MAb();
 		return true;
 	}
 
-	public void _0024yV()
+	public void _0024XV()
 	{
-		_0024BK._0024Gbb();
+		_0024BK._0024ibb();
 	}
 
-	public void _0024YV(int _1)
+	public void _0024yV(int _1)
 	{
-		_0024cK._0024mAb(_1);
+		_0024cK._0024NAb(_1);
 	}
 
-	public void _0024zV(CharacterStargazingStepInfo _1)
+	public void _0024YV(CharacterStargazingStepInfo _1)
 	{
-		_0024cK._0024LAb(_1);
+		_0024cK._0024nAb(_1);
 	}
 }

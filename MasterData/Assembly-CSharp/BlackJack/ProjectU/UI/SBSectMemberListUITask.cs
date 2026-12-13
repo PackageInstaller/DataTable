@@ -88,7 +88,7 @@ public class SBSectMemberListUITask(string _1) : UITask(typeof(SBSectMemberListU
 
 	protected override void UpdateDataCache()
 	{
-		GameStaticVar.gamePlayer._0024AyD();
+		GameStaticVar.gamePlayer._0024Yde();
 	}
 
 	protected override void UpdateView()

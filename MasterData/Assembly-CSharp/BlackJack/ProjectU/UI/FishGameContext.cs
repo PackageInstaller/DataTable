@@ -95,7 +95,7 @@ public class FishGameContext : Singleton<FishGameContext>
 			if (m_fishValScore >= FishLevelConf.FishScore && GetFishStatus != FishStatus.FishPower)
 			{
 				SetFishGetState(FishStatus.FishPower);
-				Singleton<EventManager>.Instance._0024RNb(EventID.Fish_GetState_Chg);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Fish_GetState_Chg);
 			}
 		}
 	}
@@ -103,7 +103,7 @@ public class FishGameContext : Singleton<FishGameContext>
 	private void SetFishGetState(FishStatus _1)
 	{
 		GetFishStatus = _1;
-		Singleton<EventManager>.Instance._0024sNb(EventID.Fish_GetState_Chg, GetFishStatus);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Fish_GetState_Chg, GetFishStatus);
 		Debug.Log($"[FishGameContext] GetFishStatus State From {GetFishStatus} ");
 		if (_1 == FishStatus.Normal)
 		{
@@ -117,7 +117,7 @@ public class FishGameContext : Singleton<FishGameContext>
 		{
 			m_preFinishGameState = m_finishGameState;
 			m_finishGameState = _1;
-			Singleton<EventManager>.Instance._0024sNb(EventID.Fish_State_Change, m_finishGameState);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Fish_State_Change, m_finishGameState);
 			Debug.Log($"[FishGameContext] Change State From {m_finishGameState} ");
 		}
 	}

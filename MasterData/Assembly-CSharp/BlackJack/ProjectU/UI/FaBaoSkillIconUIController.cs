@@ -42,8 +42,8 @@ public class FaBaoSkillIconUIController : UIControllerBase
 	public void ShowIcon(IFaBaoActor _1)
 	{
 		m_faBaoActor = _1;
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024AKd();
-		int num = ((_1._0024VjC() <= 0) ? 1 : _1._0024VjC());
+		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
+		int num = ((_1._0024sNC() <= 0) ? 1 : _1._0024sNC());
 		ConfigDataFaBaoLevelInfo levelInfo = configDataFaBaoInfo.GetLevelInfo(num);
 		m_skillInfo = levelInfo.SkillInfo;
 		m_faBaoSkillExt = levelInfo.FaBaoSkillExt;
@@ -67,7 +67,7 @@ public class FaBaoSkillIconUIController : UIControllerBase
 	{
 		if (EventOnClick != null)
 		{
-			EventOnClick(m_faBaoActor._0024AKd());
+			EventOnClick(m_faBaoActor._0024Dpd());
 		}
 	}
 }

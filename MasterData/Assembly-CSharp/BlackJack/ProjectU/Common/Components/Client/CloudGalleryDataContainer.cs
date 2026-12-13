@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class CloudGalleryDataContainer : CloudGalleryDataContainerBase, ICloudGalleryDataContainer, ICloudGalleryDataContainerBase
 {
-	private CloudGalleryDataSection _0024UDb;
+	private CloudGalleryDataSection _0024SFb;
 
-	public override void _0024FZd(CloudGalleryDataSectionBase _1)
+	public override void _0024dED(CloudGalleryDataSectionBase _1)
 	{
-		base._0024FZd(_1);
-		_0024UDb = _1 as CloudGalleryDataSection;
+		base._0024dED(_1);
+		_0024SFb = _1 as CloudGalleryDataSection;
 	}
 }

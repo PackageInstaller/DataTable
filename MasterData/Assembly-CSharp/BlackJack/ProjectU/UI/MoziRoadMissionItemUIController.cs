@@ -88,8 +88,8 @@ public class MoziRoadMissionItemUIController : UIControllerBase
 	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
 	{
 		m_mission = _1;
-		m_missionConfigId = _1._0024GBe();
-		m_missionInfo = _1._0024FBe();
+		m_missionConfigId = _1._0024SHe();
+		m_missionInfo = _1._0024RHe();
 		RefreshInfo();
 		RefreshDropItem();
 		RefreshProgressBar();
@@ -109,10 +109,10 @@ public class MoziRoadMissionItemUIController : UIControllerBase
 	{
 		if (m_missionInfo != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024kGb(m_missionInfo.TitleStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
 			float num = 0f;
 			Font font = m_descText.font;
-			string text = ConfigDataUtils._0024kGb(m_missionInfo.DescStrKey);
+			string text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
 			UnityEngine.CharacterInfo info = default;
 			font.RequestCharactersInTexture(text, m_descText.fontSize, m_descText.fontStyle);
 			string text2 = text;
@@ -130,14 +130,14 @@ public class MoziRoadMissionItemUIController : UIControllerBase
 
 	private void RefreshDropItem()
 	{
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, GameStaticVar.gamePlayer._0024bSD(m_missionConfigId), true);
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, GameStaticVar.gamePlayer._0024SXD(m_missionConfigId), true);
 	}
 
 	private void RefreshProgressBar()
 	{
-		int num = ((m_missionInfo == null) ? 1 : m_missionInfo._0024Pjb(0));
-		int num2 = ((m_mission != null) ? m_mission._0024HBe() : num);
-		bool flag = m_mission != null && m_mission._0024hBe();
+		int num = ((m_missionInfo == null) ? 1 : m_missionInfo._0024tjb(0));
+		int num2 = ((m_mission != null) ? m_mission._0024THe() : num);
+		bool flag = m_mission != null && m_mission._0024tHe();
 		bool flag2 = m_mission == null;
 		m_progressValueText.text = string.Format(s_profressValueFormat, Mathf.Min(num2, num), num);
 		if (flag2)

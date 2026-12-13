@@ -64,7 +64,7 @@ public class OldWorldClassicItemUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(m_itemConfig.m_functionType, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(m_itemConfig.m_functionType, out var _))
 		{
 			gameObject.SetActiveSafely(_1: false);
 			return;
@@ -84,23 +84,23 @@ public class OldWorldClassicItemUICtrl : UIControllerBase
 		switch (m_itemConfig.m_functionType)
 		{
 		case GameFunctionType.GameFunctionType_SpiritLight:
-			gamePlayer._0024nSD(out , out _2);
+			gamePlayer._0024EyD(out , out _2);
 			break;
 		case GameFunctionType.GameFunctionType_ExpInstance:
-			gamePlayer._0024NSD(out , out _2);
+			gamePlayer._0024fyD(out , out _2);
 			break;
 		case GameFunctionType.GameFunctionType_OldRegionBattle:
 		{
-			int? num = gamePlayer._0024ETd();
+			int? num = gamePlayer._0024Oyd();
 			if (num.HasValue)
 			{
-				gamePlayer._0024zUD(num.Value, out , out _2);
+				gamePlayer._0024Qae(num.Value, out , out _2);
 			}
 			break;
 		}
 		case GameFunctionType.GameFunctionType_JiuruTower:
 			_2 = ConfigDataLoader.Instance.GetTotalJiuruTowerLevelCount();
-			 = gamePlayer._0024QvD();
+			 = gamePlayer._0024iAe();
 			break;
 		default:
 			m_completeGroup.SetActiveSafely(_1: false);
@@ -119,7 +119,7 @@ public class OldWorldClassicItemUICtrl : UIControllerBase
 	{
 		if (!(m_rewardButton == null))
 		{
-			bool flag = GameStaticVar.gamePlayer._0024MxD(m_itemConfig.m_functionType, out var );
+			bool flag = GameStaticVar.gamePlayer._0024KCe(m_itemConfig.m_functionType, out var );
 			if ( == 2005 && m_itemConfig.m_functionType == GameFunctionType.GameFunctionType_Mountain)
 			{
 				flag = true;
@@ -139,13 +139,13 @@ public class OldWorldClassicItemUICtrl : UIControllerBase
 			return;
 		}
 		int homeSettingIndex = LocalUserConfig.Instance.Data.m_homeSettingIndex;
-		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeAuto, _1: false) && homeSettingIndex != 2 && GameStaticVar.gamePlayer._0024UVD();
+		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeAuto, _1: false) && homeSettingIndex != 2 && GameStaticVar.gamePlayer._0024mbe();
 		m_huaJingXianLianButton.SetActiveSafely(flag);
 		if (!flag)
 		{
 			return;
 		}
-		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024TVD();
+		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024lbe();
 		if (homeAutoData != null && homeAutoData.IsAutoDataFull())
 		{
 			if (m_huaJingXianLianCtrl != null)
@@ -155,7 +155,7 @@ public class OldWorldClassicItemUICtrl : UIControllerBase
 			m_huaJingXianRedMark.SetActive(value: false);
 			return;
 		}
-		int num = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_Home);
+		int num = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_Home);
 		m_huaJingXianRedMark.SetActive(num > 0);
 		if (homeSettingIndex == 0)
 		{
@@ -171,7 +171,7 @@ public class OldWorldClassicItemUICtrl : UIControllerBase
 			return;
 		}
 		DateTime startTime = homeAutoData.StartTime;
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeAutoFullHours) / 2;
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeAutoFullHours) / 2;
 		DateTime dateTime = startTime.AddHours(num2);
 		bool flag2 = homeAutoData.IsAuto && dateTime < GameStaticVar.playerContext.GetCurrServerTime();
 		m_huaJingXianLianButton.SetActiveSafely(flag2);

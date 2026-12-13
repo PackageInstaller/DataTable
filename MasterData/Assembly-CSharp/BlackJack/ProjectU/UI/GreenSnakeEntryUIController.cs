@@ -67,7 +67,7 @@ public class GreenSnakeEntryUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(snakeActivityInfo._0024dCe());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(snakeActivityInfo._0024pIe());
 		if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0)
 		{
 			int p = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2;
@@ -77,11 +77,11 @@ public class GreenSnakeEntryUIController : UIControllerBase
 			{
 				Debug.LogError("cardPoolConf == null: " + p);
 			}
-			else if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024LRD(p, out ))
+			else if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out ))
 			{
 				m_summonButton.SetActiveSafely(_1: true);
 			}
-			else if (GameStaticVar.gamePlayer._0024HRD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
+			else if (GameStaticVar.gamePlayer._0024zWD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
 			{
 				m_summonButton.SetActiveSafely(_1: false);
 			}
@@ -112,25 +112,25 @@ public class GreenSnakeEntryUIController : UIControllerBase
 	private void UpdateRedPoint()
 	{
 		GreenSnakeUtils.UpdateRedPoint();
-		int num = ((GreenSnakeUtils.GetSnakeActivityInfo() != null) ? GreenSnakeUtils.GetSnakeActivityInfo()._0024dCe() : 0);
+		int num = ((GreenSnakeUtils.GetSnakeActivityInfo() != null) ? GreenSnakeUtils.GetSnakeActivityInfo()._0024pIe() : 0);
 		m_storeRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(num));
 		foreach (RedPointComponent item in gameObject.GetComponentsInChildren<RedPointComponent>(includeInactive: true).ToList())
 		{
-			item._0024cpb();
+			item._0024Fpb();
 		}
 		bool flag = false;
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_GreenSnake);
 		int num2 = 0;
 		if (activityInfo != null)
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
 			num2 = ((OperateActivityUIUtil.IsActivityOpen(activityInfo) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
-			GameStaticVar.gamePlayer._0024LRD(num2, out var );
+			GameStaticVar.gamePlayer._0024dxD(num2, out var );
 			flag =  == 3625;
 		}
-		m_summonRedPoint._0024dpb(0, num2.ToString());
-		m_summonRedPoint._0024cpb();
-		Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD_UNLOCK_ID, (!flag) ? 1 : 0, num2);
+		m_summonRedPoint._0024Gpb(0, num2.ToString());
+		m_summonRedPoint._0024Fpb();
+		Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD_UNLOCK_ID, (!flag) ? 1 : 0, num2);
 		m_summonBtnState.SetToUIStateExtra(flag ? "Open" : "Normal");
 	}
 

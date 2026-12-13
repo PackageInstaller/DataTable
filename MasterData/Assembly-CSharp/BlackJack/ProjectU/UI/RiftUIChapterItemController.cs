@@ -77,8 +77,8 @@ public class RiftUIChapterItemController : EnhanceItem
 		{
 			m_chapterImg.sprite = AssetUtility.GetSprite(m_chapterConf.Image);
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(m_chapterConf.NameStrKey);
-		m_chapterText.text = ConfigDataUtils._0024kGb(m_chapterConf.ChapterIndexStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_chapterConf.NameStrKey);
+		m_chapterText.text = ConfigDataUtils._0024MGb(m_chapterConf.ChapterIndexStrKey);
 		m_uiStateController.SetToUIStateExtra(m_isCenter ? "Select" : "Unselect");
 		m_lockImg.gameObject.SetActiveSafely(!m_isUnLock);
 		bool flag = NewEventHintUIUtil.HaveUncompleteHideSection(m_chapterConf);

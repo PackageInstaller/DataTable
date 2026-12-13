@@ -7,45 +7,25 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaPlayerInfo
 {
 	[CompilerGenerated]
-	private bool _0024Ny;
+	private bool _0024Qy;
 
 	[CompilerGenerated]
-	private bool _0024oy;
+	private bool _0024ry;
 
 	[CompilerGenerated]
-	private List<ArenaPlayerSimpleInfo> _0024Oy;
-
-	[CompilerGenerated]
-	private int _0024py;
-
-	[CompilerGenerated]
-	private List<int> _0024Py;
-
-	[CompilerGenerated]
-	private ArenaPlayerSimpleInfo _0024qy;
-
-	[CompilerGenerated]
-	private ulong _0024Qy;
-
-	[CompilerGenerated]
-	private int _0024ry;
-
-	[CompilerGenerated]
-	private int _0024Ry;
-
-	public List<ArenaPlayerCharActionInfo> AttackCharActionInfos = new List<ArenaPlayerCharActionInfo>();
+	private List<ArenaPlayerSimpleInfo> _0024Ry;
 
 	[CompilerGenerated]
 	private int _0024sy;
 
 	[CompilerGenerated]
-	private ushort _0024Sy;
+	private List<int> _0024Sy;
 
 	[CompilerGenerated]
-	private int _0024ty;
+	private ArenaPlayerSimpleInfo _0024ty;
 
 	[CompilerGenerated]
-	private int _0024Ty;
+	private ulong _0024Ty;
 
 	[CompilerGenerated]
 	private int _0024uy;
@@ -53,11 +33,13 @@ public class ArenaPlayerInfo
 	[CompilerGenerated]
 	private int _0024Uy;
 
-	[CompilerGenerated]
-	private DateTime _0024vy;
+	public List<ArenaPlayerCharActionInfo> AttackCharActionInfos = new List<ArenaPlayerCharActionInfo>();
 
 	[CompilerGenerated]
-	private int _0024Vy;
+	private int _0024vy;
+
+	[CompilerGenerated]
+	private ushort _0024Vy;
 
 	[CompilerGenerated]
 	private int _0024wy;
@@ -69,28 +51,46 @@ public class ArenaPlayerInfo
 	private int _0024xy;
 
 	[CompilerGenerated]
-	private bool _0024Xy;
+	private int _0024Xy;
 
 	[CompilerGenerated]
-	private int _0024yy;
+	private DateTime _0024yy;
 
 	[CompilerGenerated]
 	private int _0024Yy;
 
-	public List<int> RewardReceivedLevel = new List<int>();
-
 	[CompilerGenerated]
 	private int _0024zy;
-
-	public List<int> OwnBattleMapIds = new List<int>();
-
-	public List<int> NextLevelRewardBattleMapIds = new List<int>();
 
 	[CompilerGenerated]
 	private int _0024Zy;
 
 	[CompilerGenerated]
 	private int _0024aY;
+
+	[CompilerGenerated]
+	private bool _0024AY;
+
+	[CompilerGenerated]
+	private int _0024bY;
+
+	[CompilerGenerated]
+	private int _0024BY;
+
+	public List<int> RewardReceivedLevel = new List<int>();
+
+	[CompilerGenerated]
+	private int _0024cY;
+
+	public List<int> OwnBattleMapIds = new List<int>();
+
+	public List<int> NextLevelRewardBattleMapIds = new List<int>();
+
+	[CompilerGenerated]
+	private int _0024CY;
+
+	[CompilerGenerated]
+	private int _0024dY;
 
 	public List<int> CompletedAchievementIds = new List<int>();
 
@@ -101,93 +101,9 @@ public class ArenaPlayerInfo
 	public Dictionary<int, ArenaDefensiveInfo> BattleMap2Defensive = new Dictionary<int, ArenaDefensiveInfo>();
 
 	[CompilerGenerated]
-	private int _0024AY;
+	private int _0024DY;
 
 	public bool IsInitialized
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Ny;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Ny = value;
-		}
-	}
-
-	public bool IsFirstRobotCompleted
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024oy;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024oy = value;
-		}
-	}
-
-	public List<ArenaPlayerSimpleInfo> Opponents
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Oy;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Oy = value;
-		}
-	}
-
-	public int VictoryPoints
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024py;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024py = value;
-		}
-	}
-
-	public List<int> ReceivedVictoryPointsRewardIndexes
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Py;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Py = value;
-		}
-	}
-
-	public ArenaPlayerSimpleInfo RevengeOpponent
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024qy;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024qy = value;
-		}
-	}
-
-	public ulong RevengeBattleReportInstanceId
 	{
 		[CompilerGenerated]
 		get
@@ -201,7 +117,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int MineRank
+	public bool IsFirstRobotCompleted
 	{
 		[CompilerGenerated]
 		get
@@ -215,7 +131,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int ConsecutiveVictoryTimes
+	public List<ArenaPlayerSimpleInfo> Opponents
 	{
 		[CompilerGenerated]
 		get
@@ -229,7 +145,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int LevelId
+	public int VictoryPoints
 	{
 		[CompilerGenerated]
 		get
@@ -243,7 +159,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public ushort Points
+	public List<int> ReceivedVictoryPointsRewardIndexes
 	{
 		[CompilerGenerated]
 		get
@@ -257,7 +173,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int TicketCount
+	public ArenaPlayerSimpleInfo RevengeOpponent
 	{
 		[CompilerGenerated]
 		get
@@ -271,7 +187,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int ManualFlushOpponentTimes
+	public ulong RevengeBattleReportInstanceId
 	{
 		[CompilerGenerated]
 		get
@@ -285,7 +201,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int BoughtTicketTimes
+	public int MineRank
 	{
 		[CompilerGenerated]
 		get
@@ -299,7 +215,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int SharedBattleRecordTimes
+	public int ConsecutiveVictoryTimes
 	{
 		[CompilerGenerated]
 		get
@@ -313,7 +229,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public DateTime NextFlushOpponentTime
+	public int LevelId
 	{
 		[CompilerGenerated]
 		get
@@ -327,7 +243,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int TodaySweepCount
+	public ushort Points
 	{
 		[CompilerGenerated]
 		get
@@ -341,7 +257,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int ThisWeekTotalBattleTimes
+	public int TicketCount
 	{
 		[CompilerGenerated]
 		get
@@ -355,7 +271,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int ThisWeekVictoryTimes
+	public int ManualFlushOpponentTimes
 	{
 		[CompilerGenerated]
 		get
@@ -369,7 +285,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int Season
+	public int BoughtTicketTimes
 	{
 		[CompilerGenerated]
 		get
@@ -383,7 +299,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public bool IsRoundRobin
+	public int SharedBattleRecordTimes
 	{
 		[CompilerGenerated]
 		get
@@ -397,7 +313,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int Round
+	public DateTime NextFlushOpponentTime
 	{
 		[CompilerGenerated]
 		get
@@ -411,7 +327,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int Level
+	public int TodaySweepCount
 	{
 		[CompilerGenerated]
 		get
@@ -425,7 +341,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int Exp
+	public int ThisWeekTotalBattleTimes
 	{
 		[CompilerGenerated]
 		get
@@ -439,7 +355,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int CurDefensiveBattleMapId
+	public int ThisWeekVictoryTimes
 	{
 		[CompilerGenerated]
 		get
@@ -453,7 +369,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int BetCoin
+	public int Season
 	{
 		[CompilerGenerated]
 		get
@@ -467,7 +383,7 @@ public class ArenaPlayerInfo
 		}
 	}
 
-	public int DefendExp
+	public bool IsRoundRobin
 	{
 		[CompilerGenerated]
 		get
@@ -478,6 +394,90 @@ public class ArenaPlayerInfo
 		set
 		{
 			_0024AY = value;
+		}
+	}
+
+	public int Round
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024bY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024bY = value;
+		}
+	}
+
+	public int Level
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024BY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024BY = value;
+		}
+	}
+
+	public int Exp
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024cY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024cY = value;
+		}
+	}
+
+	public int CurDefensiveBattleMapId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024CY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024CY = value;
+		}
+	}
+
+	public int BetCoin
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024dY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024dY = value;
+		}
+	}
+
+	public int DefendExp
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024DY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024DY = value;
 		}
 	}
 

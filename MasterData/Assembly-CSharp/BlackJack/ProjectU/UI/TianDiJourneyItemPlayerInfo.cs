@@ -31,7 +31,7 @@ public class TianDiJourneyItemPlayerInfo : TianDiJourneyUIDetailItemBase
 			m_enterObj.SetActiveSafely(_1: false);
 			m_levelTxt.SetActiveSafely(_1: true);
 			ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
-			m_levelTxt.text = string.Format(ConfigDataUtils._0024kGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), _1.KeyId);
+			m_levelTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), _1.KeyId);
 			break;
 		}
 		default:

@@ -153,14 +153,14 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 
 	protected override void RegisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 		GameStaticVar.playerContext.EventOnRecoverEnergy += OnRecoverEnergy;
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		GameStaticVar.playerContext.EventOnRecoverEnergy -= OnRecoverEnergy;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -180,7 +180,7 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>("lack");
-			int tab = ((GameStaticVar.gamePlayer._0024ADD() > 0) ? 1 : 0);
+			int tab = ((GameStaticVar.gamePlayer._0024ziD() > 0) ? 1 : 0);
 			m_mainCtrl.UpdateView(structParam);
 			m_foodBox2EnergyCtrl.UpdateView(structParam);
 			m_mainCtrl.SetTab(tab);
@@ -209,9 +209,9 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 
 	private void BuyEnegryUIController_OnUseItem(int _1, ItemType _1, int _1)
 	{
-		if (m_playerContext.GamePlayer._0024MOd(_1, ItemType.ItemType_Item) == 0 || _1 <= 0)
+		if (m_playerContext.GamePlayer._0024Qtd(_1, ItemType.ItemType_Item) == 0 || _1 <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_KaoYuNotEnough));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_KaoYuNotEnough));
 			return;
 		}
 		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(_1, _1, _1);
@@ -244,7 +244,7 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 			return;
 		}
 		int  = 0;
-		m_playerContext.GamePlayer._0024wDD(out );
+		m_playerContext.GamePlayer._0024UID(out );
 		switch ()
 		{
 		case 0:
@@ -255,7 +255,7 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 				BuyEnergyNetTask buyEnergyNetTask2 = task as BuyEnergyNetTask;
 				if (buyEnergyNetTask2.Result == 0)
 				{
-					ShowEnergySueecss(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyCount));
+					ShowEnergySueecss(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyCount));
 					BuyEnegryUIController_OnPause();
 				}
 				else
@@ -272,7 +272,7 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 		}
 		case 2007:
 		case 2008:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuyEnergyTip3));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip3));
 			break;
 		default:
 			CommonUtility.ShowErrorCodeStringInfo();
@@ -316,6 +316,6 @@ public sealed class BuyEnergyUITask(string _1) : UITask(typeof(BuyEnergyUITask).
 
 	private void ShowEnergySueecss(int _1)
 	{
-		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuyEnergyTip4), _1));
+		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip4), _1));
 	}
 }

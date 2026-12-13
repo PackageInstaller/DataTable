@@ -62,7 +62,7 @@ public class GuildBattlePVEUITask(string _1) : GuildBattleLevelBaseUITask(_1)
 			Debug.LogError("GuildBattlePVEUITask.StartUITask UnionBattle is not running");
 			return null;
 		}
-		int num = GameStaticVar.gamePlayer._0024gVD(_1);
+		int num = GameStaticVar.gamePlayer._0024XAe(_1);
 		if (ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(num) == null)
 		{
 			Debug.LogError("GuildBattlePVEUITask.StartUITask LevelInfo is Null");
@@ -120,7 +120,7 @@ public class GuildBattlePVEUITask(string _1) : GuildBattleLevelBaseUITask(_1)
 
 	protected override void UpdateDataCache()
 	{
-		m_levelId = m_playerContext.GamePlayer._0024gVD(m_levelGroupId);
+		m_levelId = m_playerContext.GamePlayer._0024XAe(m_levelGroupId);
 		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(m_levelId);
 		m_rewardList = GuildBattleUtil.GetRewardItemList(configDataGuildBattlePveLevelInfo.SuccessDropId);
 		m_battleSceneId = configDataGuildBattlePveLevelInfo.BattleSceneID;
@@ -154,7 +154,7 @@ public class GuildBattlePVEUITask(string _1) : GuildBattleLevelBaseUITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GuildBattlePVEMaxTimeHint);
 			return;
 		}
-		if (!gamePlayer._0024hVD(m_levelGroupId, out var _2, out var _, out var _))
+		if (!gamePlayer._0024YAe(m_levelGroupId, out var _2, out var _, out var _))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 			return;
@@ -181,7 +181,7 @@ public class GuildBattlePVEUITask(string _1) : GuildBattleLevelBaseUITask(_1)
 		};
 		if (MessageBox.NeedConfirm(GuildBattleUtil.IsInBattleStage() ? ENMessageBoxConfirmMask.GuildBattleBattleStagePveSweep : ENMessageBoxConfirmMask.GuildBattleDeployStagePveSweep))
 		{
-			MessageBox.Show((!GuildBattleUtil.IsInBattleStage()) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleDeployStagePveTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleBattleStagePveTip1), action, null, (bool flag) =>
+			MessageBox.Show((!GuildBattleUtil.IsInBattleStage()) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleDeployStagePveTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattleStagePveTip1), action, null, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(GuildBattleUtil.IsInBattleStage() ? ENMessageBoxConfirmMask.GuildBattleBattleStagePveSweep : ENMessageBoxConfirmMask.GuildBattleDeployStagePveSweep, !flag);
 			});
@@ -208,7 +208,7 @@ public class GuildBattlePVEUITask(string _1) : GuildBattleLevelBaseUITask(_1)
 		}
 		if (selectTeamInfo == null || selectTeamInfo.CharIds.Count <= 0)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleEmptyTeamTip), OnTeamEditButtonClick, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleEmptyTeamTip), OnTeamEditButtonClick, null);
 			return;
 		}
 		Action action = () =>
@@ -233,7 +233,7 @@ public class GuildBattlePVEUITask(string _1) : GuildBattleLevelBaseUITask(_1)
 		};
 		if (MessageBox.NeedConfirm(GuildBattleUtil.IsInBattleStage() ? ENMessageBoxConfirmMask.GuildBattleBattleStagePve : ENMessageBoxConfirmMask.GuildBattleDeployStagePve))
 		{
-			GuildBattleMessageBoxUITask.Show(m_levelId, (!GuildBattleUtil.IsInBattleStage()) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleDeployStagePveTip) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleBattleStagePveTip), action, null, (bool flag) =>
+			GuildBattleMessageBoxUITask.Show(m_levelId, (!GuildBattleUtil.IsInBattleStage()) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleDeployStagePveTip) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattleStagePveTip), action, null, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(GuildBattleUtil.IsInBattleStage() ? ENMessageBoxConfirmMask.GuildBattleBattleStagePve : ENMessageBoxConfirmMask.GuildBattleDeployStagePve, !flag);
 			});

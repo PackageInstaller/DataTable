@@ -168,10 +168,10 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		GetXianJianActivityState();
 		if (!m_activityIsOpen)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024JvD();
+		int num = m_playerContext.GamePlayer._0024bAe();
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 		if (num < value)
 		{
@@ -180,7 +180,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NewYearChallgeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NewYearChallgeLimit));
 		}
 	}
 
@@ -207,7 +207,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		GetXianJianActivityState();
 		if (m_activityIsOpen)
 		{
-			int num = m_playerContext.GamePlayer._0024JvD();
+			int num = m_playerContext.GamePlayer._0024bAe();
 			int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 			m_mainController.UpdateGameNumTxt(value - num, value);
 		}
@@ -241,20 +241,20 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 
 	private void UpdateAchievementViewData()
 	{
-		int num = m_playerContext.GamePlayer._0024KvD();
+		int num = m_playerContext.GamePlayer._0024cAe();
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		List<int> list2 = new List<int>();
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024tRD();
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024KxD();
 		foreach (int mission in ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(num).MissionList)
 		{
-			if (m_playerContext.GamePlayer._0024ZRD(mission))
+			if (m_playerContext.GamePlayer._0024rxD(mission))
 			{
 				list2.Add(mission);
 				continue;
 			}
 			foreach (ILBGamePlayerProcessingMissionBase item in enumerable)
 			{
-				if (item._0024GBe() == mission)
+				if (item._0024SHe() == mission)
 				{
 					list.Add(item);
 				}
@@ -273,7 +273,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 
 	private void GetXianJianActivityState()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_ShilipoGame);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_ShilipoGame);
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.Log("仙剑活动 is null");
@@ -281,7 +281,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		}
 		else
 		{
-			m_activityIsOpen = iLBOperationalActivityBase._0024JCe(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024iCe(m_playerContext.GetCurrServerTime());
+			m_activityIsOpen = iLBOperationalActivityBase._0024VIe(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024uIe(m_playerContext.GetCurrServerTime());
 		}
 	}
 

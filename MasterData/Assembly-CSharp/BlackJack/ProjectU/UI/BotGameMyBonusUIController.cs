@@ -77,8 +77,8 @@ public class BotGameMyBonusUIController : UIControllerBase
 
 	public void UpdateView(BotGameGSEntryInfo _1, BotGamePreviewBotItemInfo _1, UserSummary _1)
 	{
-		DateTime dateTime = _1._0024Sfb();
-		if (GameStaticVar.gamePlayer._0024Jpd() > dateTime)
+		DateTime dateTime = _1._0024ufb();
+		if (GameStaticVar.gamePlayer._0024NTd() > dateTime)
 		{
 			m_timeStateCtrl.SetToUIStateExtra("HuiGu");
 		}

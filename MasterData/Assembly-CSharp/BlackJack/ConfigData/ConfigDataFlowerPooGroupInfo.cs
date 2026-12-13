@@ -118,7 +118,7 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 		}
 	}
 
-	public string GroupName => ConfigDataUtils._0024kGb(GroupNameStrKey);
+	public string GroupName => ConfigDataUtils._0024MGb(GroupNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockCondTipStrKey
@@ -133,7 +133,7 @@ public sealed class ConfigDataFlowerPooGroupInfo : IMessage<ConfigDataFlowerPooG
 		}
 	}
 
-	public string UnlockCondTip => ConfigDataUtils._0024kGb(UnlockCondTipStrKey);
+	public string UnlockCondTip => ConfigDataUtils._0024MGb(UnlockCondTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFlowerPooGroupInfo()

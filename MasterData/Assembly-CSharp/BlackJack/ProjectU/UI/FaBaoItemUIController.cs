@@ -54,12 +54,12 @@ public class FaBaoItemUIController : UIControllerBase
 	public void ShowItem(ConfigDataFaBaoInfo _1)
 	{
 		ConfFaBaoInfo = _1;
-		m_faBaoActor = GameStaticVar.gamePlayer._0024GnD(_1.ID) as FaBaoActor;
-		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024wjC();
+		m_faBaoActor = GameStaticVar.gamePlayer._0024WsD(_1.ID) as FaBaoActor;
+		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024SNC();
 		m_isSel = false;
 		ShowInternal();
-		m_redCmp._0024dpb(0, _1.ID.ToString());
-		m_redCmp._0024cpb();
+		m_redCmp._0024Gpb(0, _1.ID.ToString());
+		m_redCmp._0024Fpb();
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -88,7 +88,7 @@ public class FaBaoItemUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_panelState.SetToUIStateExtra(IsUnlock ? "Normal" : "Lock");
-		m_nameText.text = ConfigDataUtils._0024kGb(ConfFaBaoInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(ConfFaBaoInfo.NameStrKey);
 		ShowIcon();
 		m_fire.SetActiveSafely(_1: false);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)ConfFaBaoInfo.ActorSign);
@@ -98,7 +98,7 @@ public class FaBaoItemUIController : UIControllerBase
 			m_fire.sprite = AssetUtility.GetSprite(configDataActorSignInfo.SmallRectIconPath);
 		}
 		SetSelect(_1: false);
-		m_text.text = UIUtility.GetComplexChineseNumber(m_faBaoActor._0024VjC());
+		m_text.text = UIUtility.GetComplexChineseNumber(m_faBaoActor._0024sNC());
 		m_faBaoLevel.SetActiveSafely(IsUnlock);
 	}
 

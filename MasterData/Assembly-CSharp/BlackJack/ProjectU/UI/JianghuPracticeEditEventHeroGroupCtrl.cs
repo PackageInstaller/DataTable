@@ -223,7 +223,7 @@ public class JianghuPracticeEditEventHeroGroupCtrl : UIControllerBase
 			if (delegateActorSlotUIController.actorId == _1 && !delegateActorSlotUIController.isEmpty)
 			{
 				m_dummyStates.get_Item(i).SetToUIStateExtra("Normal");
-				Singleton<EventManager>.Instance._0024SNb(EventID.JiangHuPracticeActorItemSlotClicked, _1, _1: true);
+				Singleton<EventManager>.Instance._0024wNb(EventID.JiangHuPracticeActorItemSlotClicked, _1, _1: true);
 			}
 		}
 	}

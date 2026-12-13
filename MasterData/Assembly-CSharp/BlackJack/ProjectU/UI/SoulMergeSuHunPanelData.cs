@@ -335,7 +335,7 @@ public class SoulMergeSuHunPanelData
 		for (int i = 0; i < MaterialList.Count; i++)
 		{
 			long num = MaterialList.get_Item(i);
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(num);
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(num);
 			if (soulItemInfo != null && soulItemInfo.Label == 6)
 			{
 				m_labelMaterialIdList.Add(num);
@@ -383,7 +383,7 @@ public class SoulMergeSuHunPanelData
 		PropDic.Clear();
 		for (int i = 0; i < MaterialList.Count; i++)
 		{
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(MaterialList.get_Item(i));
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(MaterialList.get_Item(i));
 			if (soulItemInfo == null)
 			{
 				continue;
@@ -422,7 +422,7 @@ public class SoulMergeSuHunPanelData
 
 	private bool IsInItemBag(long _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(_1) != null;
+		bool flag = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1) != null;
 		if (!flag)
 		{
 			Debug.LogError("ERROR: suhun prop material not in itembag:" + _1);

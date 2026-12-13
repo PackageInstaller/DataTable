@@ -6,17 +6,17 @@ namespace BlackJack.ProjectU.Common;
 
 public static class GuildBattleHelper
 {
-	private static int _0024qIA = 100;
+	private static int _0024tIA = 100;
 
-	public static int _0024qIb(GuildBattleGrade _1, int _1)
+	public static int _0024SIb(GuildBattleGrade _1, int _1)
 	{
-		return (int)_1 * _0024qIA + _1;
+		return (int)_1 * _0024tIA + _1;
 	}
 
-	public static bool _0024QIb(int _1, out GuildBattleGrade _1, out int _1)
+	public static bool _0024tIb(int _1, out GuildBattleGrade _1, out int _1)
 	{
-		_1 %= _0024qIA;
-		_1 = (GuildBattleGrade)(_1 / _0024qIA);
+		_1 %= _0024tIA;
+		_1 = (GuildBattleGrade)(_1 / _0024tIA);
 		if (!Enum.IsDefined(typeof(GuildBattleGrade), _1))
 		{
 			return false;
@@ -29,7 +29,7 @@ public static class GuildBattleHelper
 		return true;
 	}
 
-	public static ConfigDataGuildBattleInfo _0024rIb(DateTime _1)
+	public static ConfigDataGuildBattleInfo _0024TIb(DateTime _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataGuildBattleInfo> item in ConfigDataLoader.Instance.GetAllConfigDataGuildBattleInfo())
 		{
@@ -42,12 +42,12 @@ public static class GuildBattleHelper
 		return null;
 	}
 
-	public static ConfigDataGuildBattleInfo _0024RIb(int _1)
+	public static ConfigDataGuildBattleInfo _0024uIb(int _1)
 	{
 		return ConfigDataLoader.Instance.GetConfigDataGuildBattleInfo(_1 + 1);
 	}
 
-	public static List<int> _0024sIb(List<int> _1)
+	public static List<int> _0024UIb(List<int> _1)
 	{
 		List<int> list = new List<int>();
 		Dictionary<GuildBattleFetterAttrType, int> dictionary = new Dictionary<GuildBattleFetterAttrType, int>();
@@ -89,7 +89,7 @@ public static class GuildBattleHelper
 		return list;
 	}
 
-	public static bool _0024SIb(GuildBattleStage _1)
+	public static bool _0024vIb(GuildBattleStage _1)
 	{
 		if (_1 != GuildBattleStage.Battle_1 && _1 != GuildBattleStage.Battle_2 && _1 != GuildBattleStage.Battle_3)
 		{
@@ -98,12 +98,12 @@ public static class GuildBattleHelper
 		return true;
 	}
 
-	public static bool _0024tIb(int _1)
+	public static bool _0024VIb(int _1)
 	{
 		return _1 >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleRaceDistance);
 	}
 
-	private static int _0024TIb(IGuildBattleBalanceUnit _1, IGuildBattleBalanceUnit _1)
+	private static int _0024wIb(IGuildBattleBalanceUnit _1, IGuildBattleBalanceUnit _1)
 	{
 		if (_1.ReachDestinationTime != _1.ReachDestinationTime)
 		{
@@ -136,7 +136,7 @@ public static class GuildBattleHelper
 		return 0;
 	}
 
-	private static int _0024uIb(IGuildBattleBalanceUnit _1, IGuildBattleBalanceUnit _1)
+	private static int _0024WIb(IGuildBattleBalanceUnit _1, IGuildBattleBalanceUnit _1)
 	{
 		if (_1.ReachDestinationTime != _1.ReachDestinationTime)
 		{
@@ -173,28 +173,28 @@ public static class GuildBattleHelper
 		return 0;
 	}
 
-	public static void _0024UIb(List<IGuildBattleBalanceUnit> _1)
+	public static void _0024xIb(List<IGuildBattleBalanceUnit> _1)
 	{
-		_1.Sort((IGuildBattleBalanceUnit guildBattleBalanceUnit, IGuildBattleBalanceUnit guildBattleBalanceUnit2) => _0024TIb(guildBattleBalanceUnit, guildBattleBalanceUnit2));
+		_1.Sort((IGuildBattleBalanceUnit guildBattleBalanceUnit, IGuildBattleBalanceUnit guildBattleBalanceUnit2) => _0024wIb(guildBattleBalanceUnit, guildBattleBalanceUnit2));
 	}
 
-	public static void _0024vIb(List<IGuildBattleBalanceUnit> _1)
+	public static void _0024XIb(List<IGuildBattleBalanceUnit> _1)
 	{
-		_1.Sort((IGuildBattleBalanceUnit guildBattleBalanceUnit, IGuildBattleBalanceUnit guildBattleBalanceUnit2) => _0024uIb(guildBattleBalanceUnit, guildBattleBalanceUnit2));
+		_1.Sort((IGuildBattleBalanceUnit guildBattleBalanceUnit, IGuildBattleBalanceUnit guildBattleBalanceUnit2) => _0024WIb(guildBattleBalanceUnit, guildBattleBalanceUnit2));
 	}
 
-	public static Grid2D _0024VIb(ConfigDataBattleSceneInfo _1, int _1)
+	public static Grid2D _0024yIb(ConfigDataBattleSceneInfo _1, int _1)
 	{
 		ConfActorPose defendSetupPositionByIndex = _1.GetDefendSetupPositionByIndex(_1);
 		if (defendSetupPositionByIndex == null)
 		{
-			DebugUtility._0024Pdb("公会战地图防守位置索引越界 BattleSceneId:" + _1.ID + "index:" + _1);
+			DebugUtility._0024rdb("公会战地图防守位置索引越界 BattleSceneId:" + _1.ID + "index:" + _1);
 			return Grid2D.Null;
 		}
 		return new Grid2D(defendSetupPositionByIndex.X, defendSetupPositionByIndex.Y);
 	}
 
-	public static List<PlayerTeamBattleFormationInfo.Item> _0024wIb(GuildBattleAttackBattleInfo _1)
+	public static List<PlayerTeamBattleFormationInfo.Item> _0024YIb(GuildBattleAttackBattleInfo _1)
 	{
 		List<PlayerTeamBattleFormationInfo.Item> list = new List<PlayerTeamBattleFormationInfo.Item>();
 		foreach (PlayerTeamBattleFormationInfo.Item actorDetailInfo in _1.FormationInfo.ActorDetailInfos)

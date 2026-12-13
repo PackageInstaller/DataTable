@@ -92,15 +92,15 @@ public class PlayerChatItemUIController : ChatItemUIController
 
 	private void Register()
 	{
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.VoiceChatMessagePlay, EventOnVoiceChatMessagePlay);
-		Singleton<EventManager>.Instance._0024MNb(EventID.VoiceChatMessageStop, EventOnVoiceChatMessageStop);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.VoiceChatMessagePlay, EventOnVoiceChatMessagePlay);
+		Singleton<EventManager>.Instance._0024qNb(EventID.VoiceChatMessageStop, EventOnVoiceChatMessageStop);
 		MonoSingleton<GVoiceProxy>.Instance.OnApplyMessageKeyCompleteEvent += ApplyMessageKeyCompleteEventHandler;
 	}
 
 	private void UnRegister()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.VoiceChatMessagePlay, EventOnVoiceChatMessagePlay);
-		Singleton<EventManager>.Instance._0024pNb(EventID.VoiceChatMessageStop, EventOnVoiceChatMessageStop);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.VoiceChatMessagePlay, EventOnVoiceChatMessagePlay);
+		Singleton<EventManager>.Instance._0024SNb(EventID.VoiceChatMessageStop, EventOnVoiceChatMessageStop);
 		MonoSingleton<GVoiceProxy>.Instance.OnApplyMessageKeyCompleteEvent -= ApplyMessageKeyCompleteEventHandler;
 	}
 
@@ -128,12 +128,12 @@ public class PlayerChatItemUIController : ChatItemUIController
 			ISectionTeam sectionTeam = null;
 			if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 			{
-				sectionTeam = projectUPlayerContext.GamePlayer._0024zXd();
+				sectionTeam = projectUPlayerContext.GamePlayer._0024jCD();
 				if (sectionTeam != null)
 				{
-					string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TeamLeader);
-					string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TeamMember);
-					m_title.text = ((sectionTeam._0024HDd().UserId == _1.m_playerInfo.UserId) ? text : text2);
+					string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamLeader);
+					string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamMember);
+					m_title.text = ((sectionTeam._0024Jid().UserId == _1.m_playerInfo.UserId) ? text : text2);
 				}
 			}
 			m_titleRoot.SetActiveSafely(sectionTeam != null);
@@ -200,26 +200,26 @@ public class PlayerChatItemUIController : ChatItemUIController
 				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(chatContentGuildDelegateMission.DelegateMissionId);
 				if (configDataDelegateMissionInfo.Type == DelegateType.DelegateType_Normal)
 				{
-					string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MountainRiversShare);
-					string arg = ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.NameStrKey);
+					string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MountainRiversShare);
+					string arg = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
 					text = string.Format(format, arg);
 				}
 				else if (configDataDelegateMissionInfo.Type == DelegateType.DelegateType_Assist)
 				{
-					string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MountainRiversAssist);
-					string arg2 = ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.NameStrKey);
+					string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MountainRiversAssist);
+					string arg2 = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
 					string arg3 = "";
 					int assistActorid = GuildUIUtil.GetAssistActorid(chatContentGuildDelegateMission.DelegateMissionId);
 					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(assistActorid);
 					if (configDataCharacterInfo != null)
 					{
-						arg3 = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+						arg3 = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 					}
 					text = string.Format(format2, arg2, arg3);
 				}
 				else
 				{
-					text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnknownMountainRiverTask);
+					text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnknownMountainRiverTask);
 				}
 			}
 			m_contentText.SetBattleHeroEquipmentContentText(text);
@@ -232,11 +232,11 @@ public class PlayerChatItemUIController : ChatItemUIController
 				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(chatContentGuildHelpDelegateMission.DelegateMissionId);
 				if (configDataDelegateMissionInfo2.Type == DelegateType.DelegateType_Normal)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MountainRiversShare_Success), chatContentGuildHelpDelegateMission.TargetName);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MountainRiversShare_Success), chatContentGuildHelpDelegateMission.TargetName);
 				}
 				else if (configDataDelegateMissionInfo2.Type == DelegateType.DelegateType_Assist)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MountainRiversAssist_Success), chatContentGuildHelpDelegateMission.TargetName);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MountainRiversAssist_Success), chatContentGuildHelpDelegateMission.TargetName);
 				}
 			}
 			m_contentText.SetContent(text);
@@ -248,15 +248,15 @@ public class PlayerChatItemUIController : ChatItemUIController
 			{
 				if (chatContentArenaSharedReport.RecordType == BattleRecordType.ArenaBattle)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaShare), chatContentArenaSharedReport.TargetName, chatContentArenaSharedReport.ReportInstanceId);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaShare), chatContentArenaSharedReport.TargetName, chatContentArenaSharedReport.ReportInstanceId);
 				}
 				else if (chatContentArenaSharedReport.RecordType == BattleRecordType.PeakArena)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_7), chatContentArenaSharedReport.TargetName, chatContentArenaSharedReport.ReportInstanceId);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_7), chatContentArenaSharedReport.TargetName, chatContentArenaSharedReport.ReportInstanceId);
 				}
 				else if (chatContentArenaSharedReport.RecordType == BattleRecordType.PeakArenaPlus)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_7), chatContentArenaSharedReport.TargetName, chatContentArenaSharedReport.ReportInstanceId);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_7), chatContentArenaSharedReport.TargetName, chatContentArenaSharedReport.ReportInstanceId);
 				}
 			}
 			m_contentText.SetBattleHeroEquipmentContentText(text);
@@ -268,11 +268,11 @@ public class PlayerChatItemUIController : ChatItemUIController
 			{
 				if (chatContentSharedBattleReportCommon.Report.BattleType == BattleType.BattleType_SelfBuildSect)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectReportShareTip1), chatContentSharedBattleReportCommon.Report._0024ACd(m_chatInfo.m_playerInfo.UserId), chatContentSharedBattleReportCommon.Report.InstanceId);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectReportShareTip1), chatContentSharedBattleReportCommon.Report._0024Chd(m_chatInfo.m_playerInfo.UserId), chatContentSharedBattleReportCommon.Report.InstanceId);
 				}
 				else if (chatContentSharedBattleReportCommon.Report.BattleType == BattleType.BattleType_SouShenPVPFast)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenReportShareTip), chatContentSharedBattleReportCommon.Report._0024ACd(m_chatInfo.m_playerInfo.UserId), chatContentSharedBattleReportCommon.Report.InstanceId);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenReportShareTip), chatContentSharedBattleReportCommon.Report._0024Chd(m_chatInfo.m_playerInfo.UserId), chatContentSharedBattleReportCommon.Report.InstanceId);
 				}
 			}
 			m_contentText.SetBattleHeroEquipmentContentText(text);
@@ -282,7 +282,7 @@ public class PlayerChatItemUIController : ChatItemUIController
 			m_voiceGroup.SetActiveSafely(_1: false);
 			if (m_chatInfo is ChatContentGuildRecruit chatContentGuildRecruit)
 			{
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildRecruitChatTip), chatContentGuildRecruit.GuildId, chatContentGuildRecruit.GuildName);
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildRecruitChatTip), chatContentGuildRecruit.GuildId, chatContentGuildRecruit.GuildName);
 			}
 			m_contentText.SetBattleHeroEquipmentContentText(text);
 			break;

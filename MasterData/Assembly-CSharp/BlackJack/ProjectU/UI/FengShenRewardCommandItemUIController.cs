@@ -58,7 +58,7 @@ public class FengShenRewardCommandItemUIController : UIControllerBase
 		if (_1.LifeTime != 0)
 		{
 			m_timeRoot.SetActiveSafely(_1: true);
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Day), m_info.LifeTime));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Day), m_info.LifeTime));
 		}
 		else
 		{

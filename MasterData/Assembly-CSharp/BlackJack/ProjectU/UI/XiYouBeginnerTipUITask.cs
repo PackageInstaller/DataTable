@@ -117,7 +117,7 @@ public class XiYouBeginnerTipUITask(string _1) : UITask(typeof(XiYouBeginnerTipU
 
 	protected override void PostUpdateView()
 	{
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_Xiyou, 100, 1);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_Xiyou, 100, 1);
 	}
 
 	private void OnBackButtonClick(UIControllerBase _1)

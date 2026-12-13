@@ -125,7 +125,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 	public void UpdateView(int _1, CharacterStargazingStepInfo _1, bool _1 = true)
 	{
 		m_charId = _1;
-		m_actor = GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor;
+		m_actor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
 		m_stepInfo = _1;
 		m_confStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(m_stepInfo.StepId);
 		if (_1)
@@ -167,7 +167,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		int  = 0;
 		m_minLevel = m_stepInfo.Level;
 		m_curLevel = m_minLevel;
-		for (int i = m_stepInfo.Level + 1; i <= m_confStepInfo.LevelNum && GameStaticVar.gamePlayer._0024piD(m_charId, m_stepInfo.StepId, i, out ); i++)
+		for (int i = m_stepInfo.Level + 1; i <= m_confStepInfo.LevelNum && GameStaticVar.gamePlayer._0024fND(m_charId, m_stepInfo.StepId, i, out ); i++)
 		{
 			m_curLevel = i;
 		}
@@ -202,7 +202,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 			int num = (int)BagUtilty.GetItemNum(confItem.ItemId, confItem.ItemType);
 			if (confItem.ItemId == 405000033)
 			{
-				num = m_actor._0024jgd();
+				num = m_actor._0024LKd();
 			}
 			destinyOneGradeMatItemUIController.ShowView(confItem, num);
 		}
@@ -211,7 +211,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 
 	private void RefreshOneKeyCompleteView()
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId3);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId3);
 		if ((bool)m_oneKeyCompletionView)
 		{
 			m_oneKeyCompletionView.Refresh(m_confItems, num);
@@ -222,7 +222,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 	{
 		m_confItems.Clear();
 		ImmediateGradeUtils.CalculateDestinyMat(m_actor, m_stepInfo, _1, m_confItems);
-		m_confItems = BagItemHelper._0024qKB(m_confItems);
+		m_confItems = BagItemHelper._0024pLB(m_confItems);
 	}
 
 	private void ShowBasic()
@@ -255,8 +255,8 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 
 	private void ShowProp()
 	{
-		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_actor._0024rgd(m_stepInfo.StepId, m_minLevel);
-		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo2 = m_actor._0024rgd(m_stepInfo.StepId, m_curLevel);
+		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_actor._0024TKd(m_stepInfo.StepId, m_minLevel);
+		ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo2 = m_actor._0024TKd(m_stepInfo.StepId, m_curLevel);
 		m_propItemCtrlLst.ForEach((DestinyOneGradePropItemUIController destinyOneGradePropItemUIController) =>
 		{
 			destinyOneGradePropItemUIController.SetActiveSafely(_1: false);
@@ -267,7 +267,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		}
 		else if (configDataCharacterStargazingLevelInfo2.Properties.Count > 0)
 		{
-			string[] array = ConfigDataUtils._0024kGb(configDataCharacterStargazingLevelInfo2.Descript2StrKey).Split('/');
+			string[] array = ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo2.Descript2StrKey).Split('/');
 			for (int num = 0; num < configDataCharacterStargazingLevelInfo2.Properties.Count; num++)
 			{
 				CommonPropertyInfo commonPropertyInfo = configDataCharacterStargazingLevelInfo2.Properties.get_Item(num);
@@ -282,7 +282,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		}
 		else
 		{
-			m_propItemCtrlLst.get_Item(0).ShowProperty(null, 0, 0, (configDataCharacterStargazingLevelInfo != null) ? ConfigDataUtils._0024kGb(configDataCharacterStargazingLevelInfo.Descript2StrKey) : null, ConfigDataUtils._0024kGb(configDataCharacterStargazingLevelInfo2.Descript2StrKey));
+			m_propItemCtrlLst.get_Item(0).ShowProperty(null, 0, 0, (configDataCharacterStargazingLevelInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo.Descript2StrKey) : null, ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo2.Descript2StrKey));
 		}
 	}
 
@@ -313,7 +313,7 @@ public sealed class DestinyOneGradeUIController : UIControllerBase
 		bool flag = m_curLevel > m_minLevel;
 		m_confirmButton.GetComponent<CommonUIStateController>();
 		m_confirmButton.SetActiveSafely(flag);
-		bool flag2 = GameStaticVar.gamePlayer._0024piD(m_actor._0024QeC(), m_stepInfo.StepId, m_curLevel, out var _);
+		bool flag2 = GameStaticVar.gamePlayer._0024fND(m_actor._0024MIC(), m_stepInfo.StepId, m_curLevel, out var _);
 		if (flag)
 		{
 			if (flag2)

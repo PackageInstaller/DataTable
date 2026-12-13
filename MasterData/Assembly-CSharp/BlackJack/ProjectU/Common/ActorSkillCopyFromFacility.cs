@@ -10,14 +10,14 @@ public class ActorSkillCopyFromFacility : ActorSkillCopy
 	{
 	}
 
-	protected override BattleActorChar _0024XOC(BattleGrid _1)
+	protected override BattleActorChar _0024utC(BattleGrid _1)
 	{
-		BattleActorFacilitie battleActorFacilitie = _1._0024NH();
+		BattleActorFacilitie battleActorFacilitie = _1._0024oH();
 		if (battleActorFacilitie == null)
 		{
 			return null;
 		}
-		int num = _0024lfA();
+		int num = _0024jfA();
 		if (num > 0 && battleActorFacilitie.Config.ID != num)
 		{
 			return null;
@@ -25,62 +25,62 @@ public class ActorSkillCopyFromFacility : ActorSkillCopy
 		return battleActorFacilitie.StashedActor;
 	}
 
-	protected override bool _0024yOC(BattleActorChar _1)
+	protected override bool _0024UtC(BattleActorChar _1)
 	{
 		return true;
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		base._0024IoC(_1, _1, _1);
+		base._0024FSC(_1, _1, _1);
 		if (m_execResult)
 		{
-			BattleActorFacilitie battleActorFacilitie = _1._0024NH();
+			BattleActorFacilitie battleActorFacilitie = _1._0024oH();
 			if (battleActorFacilitie != null)
 			{
-				battleActorFacilitie._0024SEC();
-				battleActorFacilitie._0024oab(battleActorFacilitie, false);
+				battleActorFacilitie._0024OjC();
+				battleActorFacilitie._0024Pab(battleActorFacilitie, false);
 			}
-			m_owner._0024aI()?._0024ci();
+			m_owner._0024aI()?._0024Ci();
 		}
 	}
 
-	protected override bool _0024YOC()
+	protected override bool _0024vtC()
 	{
 		return false;
 	}
 
-	protected override bool _0024zOC()
+	protected override bool _0024VtC()
 	{
 		return false;
 	}
 
-	protected override bool _0024ZOC()
+	protected override bool _0024wtC()
 	{
 		return true;
 	}
 
-	protected override bool _0024apC()
+	protected override bool _0024WtC()
 	{
 		return false;
 	}
 
-	protected override bool _0024ApC()
+	protected override bool _0024xtC()
 	{
 		return true;
 	}
 
-	protected override bool _0024bpC()
+	protected override bool _0024XtC()
 	{
 		return false;
 	}
 
-	protected override int _0024BpC()
+	protected override int _0024ytC()
 	{
 		return 2;
 	}
 
-	protected override bool _0024cpC()
+	protected override bool _0024YtC()
 	{
 		if (m_conf.FuncParams.Count > 7)
 		{
@@ -89,7 +89,7 @@ public class ActorSkillCopyFromFacility : ActorSkillCopy
 		return false;
 	}
 
-	protected int _0024lfA()
+	protected int _0024jfA()
 	{
 		if (m_conf.FuncParams.Count > 6)
 		{

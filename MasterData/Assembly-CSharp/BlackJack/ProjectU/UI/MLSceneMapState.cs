@@ -57,7 +57,7 @@ public class MLSceneMapState : MapBaseState
 		}
 		CommonUITask.Instance.InitWhenEnterMap();
 		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024atb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
 		MLActivityHudTask hudtask = sceneTask.StartHudUITask();
 		while (!hudtask.IsLayerInStack())
 		{

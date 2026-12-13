@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class TianDiJourneyMilestoneItemGenHelper
 {
-	public static TianDiJourneyMilestoneItem _0024pMb(params string[] _1)
+	public static TianDiJourneyMilestoneItem _0024SMb(params string[] _1)
 	{
 		if (_1.Length < 3)
 		{

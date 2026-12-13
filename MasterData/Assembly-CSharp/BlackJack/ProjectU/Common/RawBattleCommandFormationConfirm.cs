@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandFormationConfirm : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private long _0024YgA;
+	private long _0024BGA;
 
 	public long ExecuteTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YgA;
+			return _0024BGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YgA = value;
+			_0024BGA = value;
 		}
 	}
 
@@ -28,6 +28,6 @@ public class RawBattleCommandFormationConfirm : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()}";
 	}
 }

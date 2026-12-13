@@ -143,7 +143,7 @@ public class FriendBigItemUIController : UIControllerBase
 		if (_1.Online)
 		{
 			m_friendIconImage.gameObject.SetActive(value: true);
-			m_friendOnlineLongText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendOnline);
+			m_friendOnlineLongText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendOnline);
 			m_charStateCtrl.SetToUIStateExtra("Light");
 			m_friendOnlineUIStateController.SetToUIStateExtra("Online");
 		}
@@ -264,7 +264,7 @@ public class FriendBigItemUIController : UIControllerBase
 	{
 		string userId = _1.UserId;
 		ProjectUPlayerContext projectUPlayerContext = ((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext;
-		bool flag = projectUPlayerContext.GamePlayer._0024UOD(userId, out var _2);
+		bool flag = projectUPlayerContext.GamePlayer._0024KuD(userId, out var _2);
 		if (!flag && _2 == 4156)
 		{
 			flag = true;
@@ -274,7 +274,7 @@ public class FriendBigItemUIController : UIControllerBase
 		{
 			m_friendshipPointState = FriendshipPointState.Receive;
 		}
-		else if (projectUPlayerContext.GamePlayer._0024TOD(userId, out _3))
+		else if (projectUPlayerContext.GamePlayer._0024JuD(userId, out _3))
 		{
 			m_friendshipPointState = FriendshipPointState.Send;
 		}

@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class CharInstanceGodDemonRefInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024VBA;
+	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024YBA;
 
 	[CompilerGenerated]
-	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024wBA;
+	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024zBA;
 
 	public Dictionary<int, CharInstanceGodDemonSlotInfo> GodDemonAttackLinks
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024VBA;
+			return _0024YBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VBA = value;
+			_0024YBA = value;
 		}
 	}
 
@@ -30,16 +30,16 @@ public class CharInstanceGodDemonRefInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wBA;
+			return _0024zBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wBA = value;
+			_0024zBA = value;
 		}
 	}
 
-	public CharInstanceGodDemonRefInfo _0024WFb()
+	public CharInstanceGodDemonRefInfo _0024zFb()
 	{
 		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = new CharInstanceGodDemonRefInfo();
 		if (GodDemonAttackLinks != null)
@@ -47,7 +47,7 @@ public class CharInstanceGodDemonRefInfo
 			charInstanceGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonAttackLink in GodDemonAttackLinks)
 			{
-				charInstanceGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024yFb());
+				charInstanceGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024Agb());
 			}
 		}
 		if (GodDemonDefendLinks != null)
@@ -55,13 +55,13 @@ public class CharInstanceGodDemonRefInfo
 			charInstanceGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonDefendLink in GodDemonDefendLinks)
 			{
-				charInstanceGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024yFb());
+				charInstanceGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024Agb());
 			}
 		}
 		return charInstanceGodDemonRefInfo;
 	}
 
-	public bool _0024xFb()
+	public bool _0024ZFb()
 	{
 		if (GodDemonAttackLinks != null && GodDemonAttackLinks.Count > 0)
 		{
@@ -78,18 +78,18 @@ public class CharInstanceGodDemonRefInfo
 	{
 		if (!(_1 is CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo))
 		{
-			if (!_0024xFb())
+			if (!_0024ZFb())
 			{
 				return false;
 			}
 		}
 		else
 		{
-			if (!_0024XFb(GodDemonAttackLinks, charInstanceGodDemonRefInfo.GodDemonAttackLinks))
+			if (!_0024agb(GodDemonAttackLinks, charInstanceGodDemonRefInfo.GodDemonAttackLinks))
 			{
 				return false;
 			}
-			if (!_0024XFb(GodDemonDefendLinks, charInstanceGodDemonRefInfo.GodDemonDefendLinks))
+			if (!_0024agb(GodDemonDefendLinks, charInstanceGodDemonRefInfo.GodDemonDefendLinks))
 			{
 				return false;
 			}
@@ -102,7 +102,7 @@ public class CharInstanceGodDemonRefInfo
 		return base.GetHashCode();
 	}
 
-	private bool _0024XFb(Dictionary<int, CharInstanceGodDemonSlotInfo> _1, Dictionary<int, CharInstanceGodDemonSlotInfo> _1)
+	private bool _0024agb(Dictionary<int, CharInstanceGodDemonSlotInfo> _1, Dictionary<int, CharInstanceGodDemonSlotInfo> _1)
 	{
 		if (_1 == null)
 		{

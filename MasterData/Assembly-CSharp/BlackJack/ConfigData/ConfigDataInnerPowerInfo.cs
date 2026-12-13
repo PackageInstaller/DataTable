@@ -183,7 +183,7 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public int GetMaxInnerPowerUnitLevel(InnerPowerBranch _1)
 	{

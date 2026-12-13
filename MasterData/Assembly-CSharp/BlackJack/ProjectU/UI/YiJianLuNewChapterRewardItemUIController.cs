@@ -63,8 +63,8 @@ public class YiJianLuNewChapterRewardItemUIController : UIControllerBase
 	{
 		m_itemMissionCnf = _1;
 		m_missionInfo = _1;
-		int index = _1._0024ECe().OperationalActivityParms.IndexOf(_1);
-		int num = _1._0024ECe().Reward.get_Item(index);
+		int index = _1._0024QIe().OperationalActivityParms.IndexOf(_1);
+		int num = _1._0024QIe().Reward.get_Item(index);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(num, list);
 		if (list.Count != 0)

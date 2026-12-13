@@ -56,11 +56,11 @@ public class ArrestWarrantResultUIController : UIControllerBase
 	public void UpdateView(BattleResultDataCollection _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, projectUPlayerContext.GamePlayer._0024VdD(), projectUPlayerContext.GamePlayer._0024WdD(), _1.prePlayerLevel, _1.prePlayerExp).ToString();
-		m_levelText.text = projectUPlayerContext.GamePlayer._0024VdD().ToString();
+		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, projectUPlayerContext.GamePlayer._0024uiD(), projectUPlayerContext.GamePlayer._0024viD(), _1.prePlayerLevel, _1.prePlayerExp).ToString();
+		m_levelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
 		m_moneyText.text = _1.secretInfo.Gold.ToString();
-		int levelMaxExp = GetLevelMaxExp(projectUPlayerContext.GamePlayer._0024VdD());
-		m_expFillImage.fillAmount = ((levelMaxExp > 0) ? ((float)projectUPlayerContext.GamePlayer._0024WdD() / (float)levelMaxExp) : 1f);
+		int levelMaxExp = GetLevelMaxExp(projectUPlayerContext.GamePlayer._0024uiD());
+		m_expFillImage.fillAmount = ((levelMaxExp > 0) ? ((float)projectUPlayerContext.GamePlayer._0024viD() / (float)levelMaxExp) : 1f);
 		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, OnShowStateEnded);
 		m_bossCtrl.SetInfo(_1.bossInfoList);
 		m_enemyListCtrl.SetInfo(_1.enemyInfoList);

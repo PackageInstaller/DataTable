@@ -10,9 +10,9 @@ public sealed class RiftReviewDataSection : RiftReviewDataSectionBase, IClientDa
 	{
 		ClearInitedData();
 		RiftReviewDataSectionNtf riftReviewDataSectionNtf = _1 as RiftReviewDataSectionNtf;
-		_0024jcb((ushort)riftReviewDataSectionNtf.Version, (ushort)riftReviewDataSectionNtf.Version);
-		m_sectionInfos.AddRange(PBTransformer._0024wdB(riftReviewDataSectionNtf.SectionInfos));
-		m_achievementDialogInfos.AddRange(PBTransformer._0024ydB(riftReviewDataSectionNtf.AchievementDialogInfos));
+		_0024Kcb((ushort)riftReviewDataSectionNtf.Version, (ushort)riftReviewDataSectionNtf.Version);
+		m_sectionInfos.AddRange(PBTransformer._0024JDB(riftReviewDataSectionNtf.SectionInfos));
+		m_achievementDialogInfos.AddRange(PBTransformer._0024LDB(riftReviewDataSectionNtf.AchievementDialogInfos));
 	}
 
 	public override void ClearInitedData()

@@ -100,7 +100,7 @@ public class XiYouChallengeRecordItemUIController : UIControllerBase
 			m_heroCardCount.SetTextSafely(_1.CardGroupInfo.CharacterCards.Count);
 			m_monsterCardCount.SetTextSafely(_1.CardGroupInfo.MonsterCardIds.Sum((KeyValuePair<int, int> keyValuePair) => keyValuePair.Value));
 			m_spellCardCount.SetTextSafely(_1.CardGroupInfo.SpellCardIds.Sum((KeyValuePair<int, int> keyValuePair) => keyValuePair.Value));
-			ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1.CardGroupInfo._0024nLb());
+			ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1.CardGroupInfo._0024QLb());
 			int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
 			UIUtility.SetItemIcon(m_heroImage, num, ItemType.ItemType_Character);
 			m_skillImage.SetSpriteSafely(AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon));

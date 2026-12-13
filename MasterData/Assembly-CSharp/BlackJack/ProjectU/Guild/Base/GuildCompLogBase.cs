@@ -23,13 +23,13 @@ public abstract class GuildCompLogBase : GuildCompBase, IGuildCompLogBase, IGuil
 		{
 			return false;
 		}
-		m_compEventPipeBase = _0024DG()._0024NXc();
-		m_compBasicBase = _0024DG()._0024lXc();
+		m_compEventPipeBase = _0024eG()._0024JcC();
+		m_compBasicBase = _0024eG()._0024hcC();
 		return true;
 	}
 
-	public IEnumerable<GuildLogInfo> _0024fxc()
+	public IEnumerable<GuildLogInfo> _0024bBC()
 	{
-		return m_dcBase._0024DYc();
+		return m_dcBase._0024ZCC();
 	}
 }

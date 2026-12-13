@@ -26,11 +26,11 @@ public class ExchangePositionProcessClip : ActionProcessClip
 		BattleActorInfo actorWithRawLocation2 = BattleActorInfoManager.Instance.GetActorWithRawLocation(targetActorLocation, _1: true);
 		if (actorWithRawLocation != null)
 		{
-			BattleHelper._0024bUb(actorWithRawLocation.ActorId, targetActorLocation, !isInstant);
+			BattleHelper._0024FUb(actorWithRawLocation.ActorId, targetActorLocation, !isInstant);
 		}
 		if (actorWithRawLocation2 != null)
 		{
-			BattleHelper._0024bUb(actorWithRawLocation2.ActorId, location, !isInstant);
+			BattleHelper._0024FUb(actorWithRawLocation2.ActorId, location, !isInstant);
 		}
 		End();
 	}

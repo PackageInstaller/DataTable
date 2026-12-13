@@ -34,18 +34,18 @@ public class BattleFaBaoItemBuffUIController : UIControllerBase
 			Debug.LogError("BattleFaBaoItemBuffUIController, get conf error !!! id: " + _1);
 			return;
 		}
-		m_skillNameText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey);
+		m_skillNameText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
 		if (configDataActorBufInfo.OtherBuffFlag)
 		{
-			m_infoText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip9);
-			m_dispersedText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip4);
-			m_spreadText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip6);
-			m_stealText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip8);
+			m_infoText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
+			m_dispersedText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4);
+			m_spreadText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6);
+			m_stealText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip9);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
 			if (configDataActorBufInfo.Categories.Count != 0)
 			{
 				foreach (BufCategory category in configDataActorBufInfo.Categories)
@@ -53,10 +53,10 @@ public class BattleFaBaoItemBuffUIController : UIControllerBase
 					switch (category)
 					{
 					case BufCategory.BufCategory_Enhance:
-						text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip1);
+						text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip1);
 						goto end_IL_0103;
 					case BufCategory.BufCategory_Weak:
-						text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip2);
+						text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip2);
 						goto end_IL_0103;
 					}
 					continue;
@@ -65,9 +65,9 @@ public class BattleFaBaoItemBuffUIController : UIControllerBase
 				}
 			}
 			m_infoText.text = text;
-			m_dispersedText.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip4));
-			m_spreadText.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip6));
-			m_stealText.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip8));
+			m_dispersedText.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4));
+			m_spreadText.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6));
+			m_stealText.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8));
 		}
 		ShowOrHidePanel(_1: true);
 	}

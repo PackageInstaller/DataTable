@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class UpdateCache<T> : CacheObject where T : class
 {
 	[CompilerGenerated]
-	private T _0024ZTA;
+	private T _0024QVA;
 
 	public T Data
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZTA;
+			return _0024QVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZTA = value;
+			_0024QVA = value;
 		}
 	}
 
@@ -26,12 +26,12 @@ public class UpdateCache<T> : CacheObject where T : class
 		Data = _1;
 	}
 
-	public bool _0024wMb()
+	public bool _0024ZMb()
 	{
 		return Data != null;
 	}
 
-	public void _0024WMb()
+	public void _0024anb()
 	{
 		Data = null;
 		Dirty = true;

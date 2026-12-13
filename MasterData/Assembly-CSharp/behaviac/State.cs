@@ -10,37 +10,37 @@ public class State : BehaviorNode
 
 		public bool IsEndState => ((State)_0024rD()).IsEndState;
 
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
-		public override int _0024zuc()
+		public override int _0024vYc()
 		{
 			return m_nextStateId;
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
 			m_nextStateId = -1;
 			return true;
 		}
 
-		protected override void _0024dUc(Agent _1, EBTStatus _1)
+		protected override void _0024zYc(Agent _1, EBTStatus _1)
 		{
 		}
 
-		protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 		{
 			return ((State)_0024rD())._0024Ue(_1, out m_nextStateId);
 		}
@@ -54,9 +54,9 @@ public class State : BehaviorNode
 
 	public bool IsEndState => m_bIsEndState;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -71,7 +71,7 @@ public class State : BehaviorNode
 		}
 	}
 
-	public override void _0024Tuc(BehaviorNode _1, bool _1, bool _1, bool _1)
+	public override void _0024PYc(BehaviorNode _1, bool _1, bool _1, bool _1)
 	{
 		if (_1)
 		{
@@ -84,17 +84,17 @@ public class State : BehaviorNode
 		}
 		else
 		{
-			base._0024Tuc(_1, _1, _1, _1);
+			base._0024PYc(_1, _1, _1, _1);
 		}
 	}
 
-	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public override bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		if (!(_1._0024rD() is State))
 		{
 			return false;
 		}
-		return base._0024Ruc(_1, _1);
+		return base._0024NYc(_1, _1);
 	}
 
 	public EBTStatus _0024ue(Agent _1)
@@ -102,16 +102,16 @@ public class State : BehaviorNode
 		EBTStatus result = EBTStatus.BT_RUNNING;
 		if (m_method != null)
 		{
-			m_method._0024MTc(_1);
+			m_method._0024Iyc(_1);
 		}
 		else
 		{
-			result = _0024Uuc(_1, EBTStatus.BT_RUNNING);
+			result = _0024QYc(_1, EBTStatus.BT_RUNNING);
 		}
 		return result;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new StateTask();
 	}
@@ -139,10 +139,10 @@ public class State : BehaviorNode
 			for (int i = 0; i < _1.Count; i++)
 			{
 				Transition transition = _1.get_Item(i);
-				if (transition._0024quc(_1, _1))
+				if (transition._0024mYc(_1, _1))
 				{
 					_1 = transition.TargetStateId;
-					transition._0024vuc(_1, Effector.EPhase.E_BOTH);
+					transition._0024rYc(_1, Effector.EPhase.E_BOTH);
 					result = true;
 					break;
 				}

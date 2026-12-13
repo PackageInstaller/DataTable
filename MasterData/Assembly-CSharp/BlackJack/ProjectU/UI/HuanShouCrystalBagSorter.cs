@@ -52,25 +52,25 @@ public class HuanShouCrystalBagSorter
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024UFe() - _1._0024UFe();
+		num = _1._0024Gme() - _1._0024Gme();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024vFe() - _1._0024vFe();
+		num = _1._0024hme() - _1._0024hme();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return -1;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return 1;
 		}
-		num = _1._0024TFe().Type - _1._0024TFe().Type;
+		num = _1._0024Fme().Type - _1._0024Fme().Type;
 		if (num != 0)
 		{
 			return num;
@@ -94,25 +94,25 @@ public class HuanShouCrystalBagSorter
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024UFe() - _1._0024UFe();
+		num = _1._0024Gme() - _1._0024Gme();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024vFe() - _1._0024vFe();
+		num = _1._0024hme() - _1._0024hme();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return -1;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return 1;
 		}
-		num = _1._0024TFe().Type - _1._0024TFe().Type;
+		num = _1._0024Fme().Type - _1._0024Fme().Type;
 		if (num != 0)
 		{
 			return num;
@@ -136,25 +136,25 @@ public class HuanShouCrystalBagSorter
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024UFe() - _1._0024UFe();
+		num = _1._0024Gme() - _1._0024Gme();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024vFe() - _1._0024vFe();
+		num = _1._0024hme() - _1._0024hme();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return -1;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return 1;
 		}
-		num = _1._0024TFe().Type - _1._0024TFe().Type;
+		num = _1._0024Fme().Type - _1._0024Fme().Type;
 		if (num != 0)
 		{
 			return num;
@@ -178,17 +178,17 @@ public class HuanShouCrystalBagSorter
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024vFe() - _1._0024vFe();
+		num = _1._0024hme() - _1._0024hme();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024UFe() - _1._0024UFe();
+		num = _1._0024Gme() - _1._0024Gme();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024TFe().Type - _1._0024TFe().Type;
+		num = _1._0024Fme().Type - _1._0024Fme().Type;
 		if (num != 0)
 		{
 			return num;
@@ -211,26 +211,26 @@ public class HuanShouCrystalBagSorter
 		{
 			return 1;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return -1;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024TFe().Type - _1._0024TFe().Type;
+		num = _1._0024Fme().Type - _1._0024Fme().Type;
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024UFe() - _1._0024UFe();
+		num = _1._0024Gme() - _1._0024Gme();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024vFe() - _1._0024vFe();
+		num = _1._0024hme() - _1._0024hme();
 		if (num != 0)
 		{
 			return num;
@@ -259,25 +259,25 @@ public class HuanShouCrystalBagSorter
 		{
 			return num;
 		}
-		num = _1._0024UFe() - _1._0024UFe();
+		num = _1._0024Gme() - _1._0024Gme();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024vFe() - _1._0024vFe();
+		num = _1._0024hme() - _1._0024hme();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return -1;
 		}
-		if (_1._0024TFe() == null)
+		if (_1._0024Fme() == null)
 		{
 			return 1;
 		}
-		num = _1._0024TFe().Type - _1._0024TFe().Type;
+		num = _1._0024Fme().Type - _1._0024Fme().Type;
 		if (num != 0)
 		{
 			return num;
@@ -303,11 +303,11 @@ public class HuanShouCrystalBagSorter
 	private int CompareId(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
 	{
 		int num = 0;
-		num = _1._0024TFe().ID - _1._0024TFe().ID;
+		num = _1._0024Fme().ID - _1._0024Fme().ID;
 		if (num != 0)
 		{
 			return num;
 		}
-		return (int)(_1._0024uFe() - _1._0024uFe());
+		return (int)(_1._0024gme() - _1._0024gme());
 	}
 }

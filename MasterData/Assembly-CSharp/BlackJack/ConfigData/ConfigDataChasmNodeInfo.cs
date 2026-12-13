@@ -160,7 +160,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -175,7 +175,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossNameStrKey
@@ -190,7 +190,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 	}
 
-	public string BossName => ConfigDataUtils._0024kGb(BossNameStrKey);
+	public string BossName => ConfigDataUtils._0024MGb(BossNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataChasmNodeInfo()

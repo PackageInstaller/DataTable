@@ -6,45 +6,45 @@ namespace BlackJack.ProjectU.Common;
 
 public class UnionStaticActorPool : StaticActorPoolBase
 {
-	private readonly List<IStaticActorPool> _0024EyA = new List<IStaticActorPool>();
+	private readonly List<IStaticActorPool> _0024zZA = new List<IStaticActorPool>();
 
 	public UnionStaticActorPool(IGamePlayerCharacterBase _1, IEnumerable<int> _1, int _1)
 	{
 		foreach (int item2 in _1)
 		{
-			IStaticActorPool item = _1._0024OhD(item2, _1);
-			_0024EyA.Add(item);
+			IStaticActorPool item = _1._0024EMD(item2, _1);
+			_0024zZA.Add(item);
 		}
 	}
 
-	public override IEnumerable<IStaticActor> _0024Lld()
+	public override IEnumerable<IStaticActor> _0024OPd()
 	{
-		foreach (IStaticActorPool item in _0024EyA)
+		foreach (IStaticActorPool item in _0024zZA)
 		{
-			foreach (IStaticActor item2 in item._0024Lld())
+			foreach (IStaticActor item2 in item._0024OPd())
 			{
 				yield return item2;
 			}
 		}
 	}
 
-	public override bool _0024nld(out EquipSeparatorType _1)
+	public override bool _0024qPd(out EquipSeparatorType _1)
 	{
-		foreach (IStaticActorPool item in _0024EyA)
+		foreach (IStaticActorPool item in _0024zZA)
 		{
-			if (item._0024nld(out _1))
+			if (item._0024qPd(out _1))
 			{
 				return true;
 			}
 		}
-		return base._0024nld(out _1);
+		return base._0024qPd(out _1);
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
-		foreach (IStaticActorPool item in _0024EyA)
+		foreach (IStaticActorPool item in _0024zZA)
 		{
-			if (item._0024mld(_1))
+			if (item._0024pPd(_1))
 			{
 				return true;
 			}
@@ -52,11 +52,11 @@ public class UnionStaticActorPool : StaticActorPoolBase
 		return false;
 	}
 
-	public override IStaticActor _0024Mld(int _1)
+	public override IStaticActor _0024PPd(int _1)
 	{
-		foreach (IStaticActorPool item in _0024EyA)
+		foreach (IStaticActorPool item in _0024zZA)
 		{
-			IStaticActor staticActor = item._0024Mld(_1);
+			IStaticActor staticActor = item._0024PPd(_1);
 			if (staticActor != null)
 			{
 				return staticActor;

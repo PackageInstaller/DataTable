@@ -55,8 +55,8 @@ public class OPATPanelRiftChallengeUIController : OPATPanelBaseUIController
 		{
 			m_timeTextReward.text = OperateActivityUIUtil.GetRewardTimeStr(_1);
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
-		List<EmbedMissionInfoForClient> list = lBMissionOperationalActivityBase._0024BCe();
+		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		List<EmbedMissionInfoForClient> list = lBMissionOperationalActivityBase._0024NIe();
 		if (operationalActivityParms.Count != list.Count)
 		{
 			Debug.LogError("UpdateInfo: missions count not match missionInfos count, missions count=" + operationalActivityParms.Count + ", missionInfos count=" + list.Count);
@@ -90,7 +90,7 @@ public class OPATPanelRiftChallengeUIController : OPATPanelBaseUIController
 		if (m_onPanelItemClickCb != null)
 		{
 			ILBOperationalActivityBase activityInfo = ActivityInfo;
-			if (activityInfo != null && activityInfo._0024hCe(GameStaticVar.gamePlayer._0024Jpd()))
+			if (activityInfo != null && activityInfo._0024tIe(GameStaticVar.gamePlayer._0024NTd()))
 			{
 				m_onPanelItemClickCb(activityInfo, null);
 			}
@@ -106,7 +106,7 @@ public class OPATPanelRiftChallengeUIController : OPATPanelBaseUIController
 		if (m_onPanelItemClickCb != null)
 		{
 			ILBOperationalActivityBase activityInfo = ActivityInfo;
-			if (activityInfo != null && activityInfo._0024hCe(GameStaticVar.gamePlayer._0024Jpd()))
+			if (activityInfo != null && activityInfo._0024tIe(GameStaticVar.gamePlayer._0024NTd()))
 			{
 				m_onPanelItemClickCb(activityInfo, _1);
 			}

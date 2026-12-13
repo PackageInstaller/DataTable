@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameBattleDisplayCharInfo
 {
 	[CompilerGenerated]
-	private int _0024iAA;
+	private int _0024lAA;
 
 	[CompilerGenerated]
-	private int _0024IAA;
+	private int _0024LAA;
 
 	[CompilerGenerated]
-	private int _0024jAA;
+	private int _0024mAA;
 
 	[CompilerGenerated]
-	private int _0024JAA;
+	private int _0024MAA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iAA;
+			return _0024lAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iAA = value;
+			_0024lAA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class BotGameBattleDisplayCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IAA;
+			return _0024LAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IAA = value;
+			_0024LAA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class BotGameBattleDisplayCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jAA;
+			return _0024mAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jAA = value;
+			_0024mAA = value;
 		}
 	}
 
@@ -63,16 +63,16 @@ public class BotGameBattleDisplayCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JAA;
+			return _0024MAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JAA = value;
+			_0024MAA = value;
 		}
 	}
 
-	public BotGameBattleDisplayCharInfo _0024Ofb()
+	public BotGameBattleDisplayCharInfo _0024qfb()
 	{
 		return new BotGameBattleDisplayCharInfo
 		{

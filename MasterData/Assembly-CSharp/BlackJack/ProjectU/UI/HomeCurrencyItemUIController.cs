@@ -30,8 +30,8 @@ public class HomeCurrencyItemUIController : UIControllerBase
 	{
 		ConfItem = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		m_coinIcon.sprite = AssetUtility.GetSprite(ConfItem.ItemIcon);
-		int num = GameStaticVar.gamePlayer._0024iCD(ConfItem.ItemType, _1);
-		int num2 = GameStaticVar.gamePlayer._0024nOd(ConfItem.ItemType, _1);
+		int num = GameStaticVar.gamePlayer._0024GHD(ConfItem.ItemType, _1);
+		int num2 = GameStaticVar.gamePlayer._0024rtd(ConfItem.ItemType, _1);
 		m_text1.text = num2.ToString();
 		m_text2.text = num.ToString();
 		if (num2 >= num)

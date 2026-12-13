@@ -61,8 +61,8 @@ public abstract class SweepInstanceBase
 		{
 			if (flag)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
-				Singleton<EventManager>.Instance._0024RNb(EventID.RepetitiveSweepComplete);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024vNb(EventID.RepetitiveSweepComplete);
 				UpdateData();
 				UpdateTotalBattleResult();
 			}
@@ -175,7 +175,7 @@ public abstract class SweepInstanceBase
 		}
 		else if (_1)
 		{
-			_1.Add(_1._0024bCd());
+			_1.Add(_1._0024dhd());
 		}
 		else
 		{
@@ -204,7 +204,7 @@ public abstract class SweepInstanceBase
 		BattleResultDataCollection battleResultDataCollection = m_datas.get_Item(_1);
 		if (_1 == 0 || _1 == m_datas.Count - 1)
 		{
-			return LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024VdD(), gamePlayer._0024WdD(), battleResultDataCollection.prePlayerLevel, battleResultDataCollection.prePlayerExp);
+			return LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024uiD(), gamePlayer._0024viD(), battleResultDataCollection.prePlayerLevel, battleResultDataCollection.prePlayerExp);
 		}
 		BattleResultDataCollection battleResultDataCollection2 = m_datas.get_Item(_1 + 1);
 		return LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, battleResultDataCollection2.prePlayerLevel, battleResultDataCollection2.prePlayerExp, battleResultDataCollection.prePlayerLevel, battleResultDataCollection.prePlayerExp);
@@ -270,7 +270,7 @@ public abstract class SweepInstanceBase
 	private bool HashEnoughEnergy(int _1, out int _1)
 	{
 		int totalEnergyNeeded = GetTotalEnergyNeeded(_1);
-		int num = GameStaticVar.gamePlayer._0024aDD();
+		int num = GameStaticVar.gamePlayer._0024YiD();
 		bool flag = num >= totalEnergyNeeded;
 		_1 = ((!flag) ? (totalEnergyNeeded - num) : 0);
 		return flag;

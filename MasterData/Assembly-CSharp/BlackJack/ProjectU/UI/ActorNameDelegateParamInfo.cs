@@ -10,7 +10,7 @@ public class ActorNameDelegateParamInfo : DelegateConditionParamInfo
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		if (configDataCharacterInfo != null)
 		{
-			return ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			return ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		}
 		return string.Empty;
 	}

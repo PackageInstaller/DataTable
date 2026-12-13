@@ -7,12 +7,12 @@ public class TearlessGateBufAttachLayerBufOnStage : TearlessGateBufTriggerable
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024jie(_0024ZJc());
+		m_env._0024voe(_0024zmc());
 	}
 
-	private int _0024ZJc()
+	private int _0024zmc()
 	{
 		return Config.P1;
 	}

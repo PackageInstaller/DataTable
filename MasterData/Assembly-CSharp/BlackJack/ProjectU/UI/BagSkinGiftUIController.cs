@@ -233,11 +233,11 @@ public sealed class BagSkinGiftUIController : UIControllerBase
 		}
 		bool flag = false;
 		bool flag2 = false;
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1.OwnCharShowInfo.OwnerCharId);
-		flag = m_playerContext.GamePlayer._0024MhD(_1.ID);
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.OwnCharShowInfo.OwnerCharId);
+		flag = m_playerContext.GamePlayer._0024CMD(_1.ID);
 		if (staticActor != null)
 		{
-			flag2 = staticActor._0024ReC() == _1.ID;
+			flag2 = staticActor._0024NIC() == _1.ID;
 		}
 		characterSkinItemUIController.ShowGiftItem(_1, flag, flag2);
 		return characterSkinItemUIController;
@@ -246,7 +246,7 @@ public sealed class BagSkinGiftUIController : UIControllerBase
 	private void UpdateTitle()
 	{
 		m_valueText.text = m_selectBagItems.Count + "/" + m_showBagItems.Count;
-		m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SkinGiftTip1), m_configDataItem.SelectCount);
+		m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkinGiftTip1), m_configDataItem.SelectCount);
 	}
 
 	private void OnSkinItemClick(CharacterSkinItemUIController _1)

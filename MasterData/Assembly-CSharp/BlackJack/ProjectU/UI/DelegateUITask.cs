@@ -160,36 +160,36 @@ public class DelegateUITask : UITask
 	{
 		base.RegisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024pJd(OnDelegateMissionSlotUpdate);
-		obj.GamePlayer._0024oJd(OnAddNewUnlockDelegateMission);
-		obj.GamePlayer._0024kJd(OnEventDistrictOpenChange);
-		obj.GamePlayer._0024lJd(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024sod(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024rod(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024nod(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024ood(OnEventDistrictOpenChange);
 		obj.EventOnProcessingDelegateMissionCompleted += OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate += OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf += OnCooperateDelegateMissionAssisted;
 		obj.EventOnSharedDelegateMissionAssistedNtf += OnSharedDelegateMissionAssisted;
 		obj.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		obj.EventOnUpPendingDelegateMissionIndexAck += OnUpPendingDelegateMissionIndex;
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Delegate_CancelComplete, OnCancelComplete);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Delegate_CancelComplete, OnCancelComplete);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		base.UnregisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024PJd(OnDelegateMissionSlotUpdate);
-		obj.GamePlayer._0024OJd(OnAddNewUnlockDelegateMission);
-		obj.GamePlayer._0024KJd(OnEventDistrictOpenChange);
-		obj.GamePlayer._0024LJd(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024Sod(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024Rod(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024Nod(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024Ood(OnEventDistrictOpenChange);
 		obj.EventOnProcessingDelegateMissionCompleted -= OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate -= OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf -= OnCooperateDelegateMissionAssisted;
 		obj.EventOnSharedDelegateMissionAssistedNtf -= OnSharedDelegateMissionAssisted;
 		obj.EventOnUpPendingDelegateMissionIndexAck -= OnUpPendingDelegateMissionIndex;
 		obj.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Delegate_CancelComplete, OnCancelComplete);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Delegate_CancelComplete, OnCancelComplete);
 	}
 
 	private void OnLocalRedPointUpdate(int _1)
@@ -301,8 +301,8 @@ public class DelegateUITask : UITask
 	{
 		UpdateDelegateMissionList();
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_mainCtrl.UpdateSlots(projectUPlayerContext.GamePlayer._0024EKD(), m_dispatchingMissionList, m_currPipeLineCtx.m_isInitPipeLine);
-		m_mainCtrl.UpdateDistricts(m_districtInfoMap, m_dispatchingMissionList.Select((ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase) => ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(iLBProcessingDelegateMissionBase._0024elD())));
+		m_mainCtrl.UpdateSlots(projectUPlayerContext.GamePlayer._0024UPD(), m_dispatchingMissionList, m_currPipeLineCtx.m_isInitPipeLine);
+		m_mainCtrl.UpdateDistricts(m_districtInfoMap, m_dispatchingMissionList.Select((ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase) => ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(iLBProcessingDelegateMissionBase._0024uqD())));
 		m_mainCtrl.UpdateProgress();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
@@ -315,11 +315,11 @@ public class DelegateUITask : UITask
 	{
 		List<int> list = new List<int>();
 		m_dispatchingMissionList.Clear();
-		foreach (ILBProcessingDelegateMissionBase item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024wPD())
 		{
-			if (!list.Contains(item._0024elD()))
+			if (!list.Contains(item._0024uqD()))
 			{
-				list.Add(item._0024elD());
+				list.Add(item._0024uqD());
 				m_dispatchingMissionList.Add(item);
 			}
 			else
@@ -336,9 +336,9 @@ public class DelegateUITask : UITask
 	private void HandleReceiveQueue(bool _1)
 	{
 		ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase = null;
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024elD()).Type != DelegateType.DelegateType_Assist && item._0024HlD())
+			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024uqD()).Type != DelegateType.DelegateType_Assist && item._0024XqD())
 			{
 				iLBProcessingDelegateMissionBase = item;
 				break;
@@ -357,32 +357,32 @@ public class DelegateUITask : UITask
 	{
 		ProjectUPlayerContext playerCtx = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		List<BattleResultDataCollection.ActorResultInfo> actorList = new List<BattleResultDataCollection.ActorResultInfo>();
-		foreach (int item2 in _1._0024flD())
+		foreach (int item2 in _1._0024vqD())
 		{
-			IStaticActor staticActor = playerCtx.GamePlayer._0024ahD(item2);
+			IStaticActor staticActor = playerCtx.GamePlayer._0024qmD(item2);
 			if (staticActor != null)
 			{
 				BattleResultDataCollection.ActorResultInfo item = new BattleResultDataCollection.ActorResultInfo
 				{
-					id = staticActor._0024QeC(),
-					preExp = staticActor._0024bGd(),
-					preLevel = staticActor._0024fbC()
+					id = staticActor._0024MIC(),
+					preExp = staticActor._0024Dld(),
+					preLevel = staticActor._0024bFC()
 				};
 				actorList.Add(item);
 			}
 		}
-		long preGold = playerCtx.GamePlayer._0024BeD(CurrencyType.CurrencyType_Gold);
+		long preGold = playerCtx.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
 		DelegateDistrictInfo districtInfo = null;
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024elD());
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024uqD());
 		m_districtInfoMap.TryGetValue((int)configDataDelegateMissionInfo.District, out districtInfo);
-		PrestigeLevel prePrestigeLevel = playerCtx.GamePlayer._0024rRD((DistrictType)districtInfo.configInfo.ID);
-		int prePrestigeValue = playerCtx.GamePlayer._0024QRD(configDataDelegateMissionInfo.District);
-		int missionConfigId = _1._0024elD();
+		PrestigeLevel prePrestigeLevel = playerCtx.GamePlayer._0024IxD((DistrictType)districtInfo.configInfo.ID);
+		int prePrestigeValue = playerCtx.GamePlayer._0024ixD(configDataDelegateMissionInfo.District);
+		int missionConfigId = _1._0024uqD();
 		DelegateCompleteMissionNetTask task = new DelegateCompleteMissionNetTask(missionConfigId);
 		task.Start(() =>
 		{
-			long num = playerCtx.GamePlayer._0024BeD(CurrencyType.CurrencyType_Gold) - preGold;
-			PrestigeLevel curPrestigeLevel = playerCtx.GamePlayer._0024rRD((DistrictType)districtInfo.configInfo.ID);
+			long num = playerCtx.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) - preGold;
+			PrestigeLevel curPrestigeLevel = playerCtx.GamePlayer._0024IxD((DistrictType)districtInfo.configInfo.ID);
 			districtInfo.RefreshState();
 			int num2 = Mathf.Max(0, districtInfo.prestigeValue - prePrestigeValue);
 			if (curPrestigeLevel != prePrestigeLevel)

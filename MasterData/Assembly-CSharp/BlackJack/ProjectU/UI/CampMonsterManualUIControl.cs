@@ -73,9 +73,9 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 
 	public void RefreshTipUI()
 	{
-		bool flag = m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Memory, out var );
+		bool flag = m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Memory, out var );
 		m_memoryTipBtn.SetActiveSafely(!flag);
-		flag = m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Achievement, out );
+		flag = m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Achievement, out );
 		m_achTipBtn.SetActiveSafely(!flag);
 	}
 
@@ -160,7 +160,7 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 	{
 		if (_1 == DiaryUIMode.Memory)
 		{
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Memory, out var _))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Memory, out var _))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Memory);
 			}
@@ -178,7 +178,7 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 		{
 			ConfigDataWayPointChapterInfo value = item.Value;
 			bool  = false;
-			if (m_playerContext.GamePlayer._0024DGD(value.ID))
+			if (m_playerContext.GamePlayer._0024cLD(value.ID))
 			{
 				CampDiaryChapterItemUIController campDiaryChapterItemUIController = m_chapterItemPool.Allocate(out );
 				if ()

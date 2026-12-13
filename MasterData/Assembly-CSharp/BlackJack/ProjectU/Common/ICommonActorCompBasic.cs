@@ -6,35 +6,35 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompBasic : ICommonActorComp, ICommonActorBasic
 {
-	int _0024YiC();
+	int _0024vMC();
 
-	void _0024ziC();
+	void _0024VMC();
 
-	void _0024ZiC(int _1);
+	void _0024wMC(int _1);
 
-	void _0024aIC();
+	void _0024WMC();
 
-	void _0024AIC(Action _1);
+	void _0024xMC(Action _1);
 
-	void _0024bIC(Action _1);
+	void _0024XMC(Action _1);
 
-	void _0024BIC(Action _1);
+	void _0024yMC(Action _1);
 
-	void _0024cIC(Action _1);
+	void _0024YMC(Action _1);
 
-	ConfigDataCharacterBaseInfo _0024CIC();
+	ConfigDataCharacterBaseInfo _0024zMC();
 
-	ConfigDataCharacterInfo _0024dIC();
+	ConfigDataCharacterInfo _0024ZMC();
 
-	void _0024DIC(ActorSign? _1);
+	void _0024anC(ActorSign? _1);
 
-	void _0024eIC(CareerType? _1);
+	void _0024AnC(CareerType? _1);
 
-	void _0024EIC(List<int> _1);
+	void _0024bnC(List<int> _1);
 
-	void _0024fIC(int? _1);
+	void _0024BnC(int? _1);
 
-	void _0024FIC(int _1);
+	void _0024cnC(int _1);
 
-	void _0024gIC(int _1);
+	void _0024CnC(int _1);
 }

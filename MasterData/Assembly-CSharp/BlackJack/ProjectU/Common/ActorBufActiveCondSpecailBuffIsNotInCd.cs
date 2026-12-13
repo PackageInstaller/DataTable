@@ -17,11 +17,11 @@ public class ActorBufActiveCondSpecailBuffIsNotInCd : ActorBufActiveCondBase
 		_0024Kh.Add(_1.CondParam5);
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		foreach (int item in _0024Kh)
 		{
-			ActorBufBase actorBufBase = _1._0024al()._0024QBC(item);
+			ActorBufBase actorBufBase = _1._0024al()._0024mgC(item);
 			if (actorBufBase != null && actorBufBase._0024ml() > 0)
 			{
 				return false;

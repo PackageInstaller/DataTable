@@ -27,8 +27,8 @@ public class SBSectPlaqueStylePlaqueItemUIController : ScrollItemBaseUIControlle
 		m_plaqueId = _1;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = _1 == projectUPlayerContext.GamePlayer._0024kyD();
-			bool flag2 = projectUPlayerContext.GamePlayer._0024KyD().Contains(_1);
+			bool flag = _1 == projectUPlayerContext.GamePlayer._0024iDe();
+			bool flag2 = projectUPlayerContext.GamePlayer._0024IDe().Contains(_1);
 			CommonUIStateController stateCtrl = m_stateCtrl;
 			string text;
 			if (flag2)
@@ -59,7 +59,7 @@ public class SBSectPlaqueStylePlaqueItemUIController : ScrollItemBaseUIControlle
 				component.mDynamicParams.Clear();
 			}
 			component.mDynamicParams.Add(m_plaqueId.ToString());
-			component._0024cpb();
+			component._0024Fpb();
 		}
 	}
 }

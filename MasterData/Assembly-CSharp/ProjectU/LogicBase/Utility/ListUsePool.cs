@@ -11,21 +11,21 @@ public class ListUsePool<T> : List<T>
 	{
 	}
 
-	public void _0024Hf()
+	public void _0024if()
 	{
 		if (BelongPool != null)
 		{
-			BelongPool._0024Jf(this);
+			BelongPool._0024kf(this);
 		}
 	}
 
-	public void _0024if(ListPool<T> _1)
+	public void _0024If(ListPool<T> _1)
 	{
 		Clear();
 		BelongPool = _1;
 	}
 
-	public void _0024If()
+	public void _0024jf()
 	{
 		Clear();
 		BelongPool = null;

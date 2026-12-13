@@ -23,76 +23,76 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 
 	protected IGamePlayerCompBagBase m_compBagBase;
 
-	private IGamePlayerCompArenaBase _0024IKb;
+	private IGamePlayerCompArenaBase _0024jnb;
 
 	protected IGamePlayerCompOperationalActivityBase m_compOperationalActivityBase;
 
-	private IGamePlayerCompBattlePassBase _0024jKb;
+	private IGamePlayerCompBattlePassBase _0024Jnb;
 
-	private IGamePlayerCompCharacterBase _0024JKb;
+	private IGamePlayerCompCharacterBase _0024knb;
 
-	private IGamePlayerCompDataStatisticsBase _0024kKb;
+	private IGamePlayerCompDataStatisticsBase _0024Knb;
 
-	private IGamePlayerCompSelfBuildSectBase _0024KKb;
+	private IGamePlayerCompSelfBuildSectBase _0024lnb;
 
-	private IGamePlayerCompFishBase _0024lKb;
+	private IGamePlayerCompFishBase _0024Lnb;
 
 	protected IOperateLog m_operateLog;
 
-	private Func<int> _0024LKb;
+	private Func<int> _0024mnb;
 
 	protected List<ILBGamePlayerProcessingMissionBase> m_lbProcessingMissions = new List<ILBGamePlayerProcessingMissionBase>();
 
-	private List<int> _0024mKb = new List<int>();
+	private List<int> _0024Mnb = new List<int>();
 
 	[CompilerGenerated]
-	private Action<int, int> _0024MKb;
+	private Action<int, int> _0024nnb;
 
 	[CompilerGenerated]
-	private Action<ILBGamePlayerProcessingMissionBase, bool> _0024nKb;
+	private Action<ILBGamePlayerProcessingMissionBase, bool> _0024Nnb;
 
 	[CompilerGenerated]
-	private Action _0024NKb;
+	private Action _0024onb;
 
 	[CompilerGenerated]
-	private Action<ILBGamePlayerProcessingMissionBase> _0024oKb;
+	private Action<ILBGamePlayerProcessingMissionBase> _0024Onb;
 
 	[CompilerGenerated]
-	private Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> _0024OKb;
+	private Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> _0024pnb;
 
 	[CompilerGenerated]
-	private Action<ILBGamePlayerProcessingMissionBase> _0024pKb;
+	private Action<ILBGamePlayerProcessingMissionBase> _0024Pnb;
 
 	[CompilerGenerated]
-	private Action<ILBGamePlayerProcessingMissionBase, int, int> _0024PKb;
+	private Action<ILBGamePlayerProcessingMissionBase, int, int> _0024qnb;
 
-	private static readonly List<ILBGamePlayerProcessingMissionBase> _0024qKb = new List<ILBGamePlayerProcessingMissionBase>();
+	private static readonly List<ILBGamePlayerProcessingMissionBase> _0024Qnb = new List<ILBGamePlayerProcessingMissionBase>();
 
 	public event Action<int, int> EventOnAcceptPrayerMission
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<int, int> action = _0024MKb;
+			Action<int, int> action = _0024nnb;
 			Action<int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int> value2 = (Action<int, int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024MKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024nnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int, int> action = _0024MKb;
+			Action<int, int> action = _0024nnb;
 			Action<int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int> value2 = (Action<int, int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024MKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024nnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -103,26 +103,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		[CompilerGenerated]
 		add
 		{
-			Action<ILBGamePlayerProcessingMissionBase, bool> action = _0024nKb;
+			Action<ILBGamePlayerProcessingMissionBase, bool> action = _0024Nnb;
 			Action<ILBGamePlayerProcessingMissionBase, bool> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase, bool> value2 = (Action<ILBGamePlayerProcessingMissionBase, bool>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024nKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Nnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ILBGamePlayerProcessingMissionBase, bool> action = _0024nKb;
+			Action<ILBGamePlayerProcessingMissionBase, bool> action = _0024Nnb;
 			Action<ILBGamePlayerProcessingMissionBase, bool> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase, bool> value2 = (Action<ILBGamePlayerProcessingMissionBase, bool>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024nKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Nnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -133,26 +133,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024NKb;
+			Action action = _0024onb;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024NKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024onb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024NKb;
+			Action action = _0024onb;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024NKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024onb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -163,26 +163,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		[CompilerGenerated]
 		add
 		{
-			Action<ILBGamePlayerProcessingMissionBase> action = _0024oKb;
+			Action<ILBGamePlayerProcessingMissionBase> action = _0024Onb;
 			Action<ILBGamePlayerProcessingMissionBase> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase> value2 = (Action<ILBGamePlayerProcessingMissionBase>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024oKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Onb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ILBGamePlayerProcessingMissionBase> action = _0024oKb;
+			Action<ILBGamePlayerProcessingMissionBase> action = _0024Onb;
 			Action<ILBGamePlayerProcessingMissionBase> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase> value2 = (Action<ILBGamePlayerProcessingMissionBase>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024oKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Onb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -193,26 +193,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		[CompilerGenerated]
 		add
 		{
-			Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> action = _0024OKb;
+			Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> action = _0024pnb;
 			Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> value2 = (Action<ILBGamePlayerProcessingMissionBase, List<BagItem>>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024pnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> action = _0024OKb;
+			Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> action = _0024pnb;
 			Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> value2 = (Action<ILBGamePlayerProcessingMissionBase, List<BagItem>>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024pnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -223,26 +223,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		[CompilerGenerated]
 		add
 		{
-			Action<ILBGamePlayerProcessingMissionBase> action = _0024pKb;
+			Action<ILBGamePlayerProcessingMissionBase> action = _0024Pnb;
 			Action<ILBGamePlayerProcessingMissionBase> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase> value2 = (Action<ILBGamePlayerProcessingMissionBase>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024pKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Pnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ILBGamePlayerProcessingMissionBase> action = _0024pKb;
+			Action<ILBGamePlayerProcessingMissionBase> action = _0024Pnb;
 			Action<ILBGamePlayerProcessingMissionBase> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase> value2 = (Action<ILBGamePlayerProcessingMissionBase>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024pKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Pnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -253,26 +253,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		[CompilerGenerated]
 		add
 		{
-			Action<ILBGamePlayerProcessingMissionBase, int, int> action = _0024PKb;
+			Action<ILBGamePlayerProcessingMissionBase, int, int> action = _0024qnb;
 			Action<ILBGamePlayerProcessingMissionBase, int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase, int, int> value2 = (Action<ILBGamePlayerProcessingMissionBase, int, int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024PKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024qnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ILBGamePlayerProcessingMissionBase, int, int> action = _0024PKb;
+			Action<ILBGamePlayerProcessingMissionBase, int, int> action = _0024qnb;
 			Action<ILBGamePlayerProcessingMissionBase, int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<ILBGamePlayerProcessingMissionBase, int, int> value2 = (Action<ILBGamePlayerProcessingMissionBase, int, int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024PKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024qnb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -285,81 +285,81 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			return false;
 		}
 		m_lbProcessingMissions.Clear();
-		m_dcBase = _0024kPB()._0024Zld();
-		_0024LKb = m_dcBase._0024rve();
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compEventPipeBase._0024ZMD(this);
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compResourceBase = _0024kPB()._0024ikD<IGamePlayerCompResourceBase>("Resource");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		_0024IKb = _0024kPB()._0024ikD<IGamePlayerCompArenaBase>("Arena");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		_0024jKb = _0024kPB()._0024ikD<IGamePlayerCompBattlePassBase>("BattlePass");
-		_0024JKb = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		_0024kKb = _0024kPB()._0024ikD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
-		_0024KKb = _0024kPB()._0024ikD<IGamePlayerCompSelfBuildSectBase>("SelfBuildSect");
-		_0024lKb = _0024kPB()._0024ikD<IGamePlayerCompFishBase>("Fish");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
+		m_dcBase = _0024fQB()._0024Cqd();
+		_0024mnb = m_dcBase._0024ZBE();
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compEventPipeBase._0024PsD(this);
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compResourceBase = _0024fQB()._0024ypD<IGamePlayerCompResourceBase>("Resource");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		_0024jnb = _0024fQB()._0024ypD<IGamePlayerCompArenaBase>("Arena");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		_0024Jnb = _0024fQB()._0024ypD<IGamePlayerCompBattlePassBase>("BattlePass");
+		_0024knb = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		_0024Knb = _0024fQB()._0024ypD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
+		_0024lnb = _0024fQB()._0024ypD<IGamePlayerCompSelfBuildSectBase>("SelfBuildSect");
+		_0024Lnb = _0024fQB()._0024ypD<IGamePlayerCompFishBase>("Fish");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			switch (iLBOperationalActivityBase._0024eCe())
+			switch (iLBOperationalActivityBase._0024qIe())
 			{
 			case OperationalActivityType.OperationalActivityType_BattlePass:
-				_0024pyB(iLBOperationalActivityBase._0024dCe());
+				_0024oAc(iLBOperationalActivityBase._0024pIe());
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney:
-				_0024UyB();
+				_0024TAc();
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestivalLionDance:
-				_0024uyB();
+				_0024tAc();
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious:
-				_0024TyB();
+				_0024SAc();
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestival:
-				_0024lKb._0024JOD();
-				_0024Obe();
+				_0024Lnb._0024ZTD();
+				_0024AHe();
 				break;
 			case OperationalActivityType.OperationalActivityType_GuildConvene:
-				_0024VyB(iLBOperationalActivityBase._0024dCe(), _1: true);
+				_0024UAc(iLBOperationalActivityBase._0024pIe(), _1: true);
 				break;
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value))
+			if (ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
 			{
 				foreach (int item2 in value)
 				{
-					_0024ibe(item2);
+					_0024uhe(item2);
 				}
 			}
-			switch (iLBOperationalActivityBase._0024eCe())
+			switch (iLBOperationalActivityBase._0024qIe())
 			{
 			case OperationalActivityType.OperationalActivityType_BattlePass:
-				_0024PyB(iLBOperationalActivityBase._0024dCe());
+				_0024OAc(iLBOperationalActivityBase._0024pIe());
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestival:
-				_0024Obe();
+				_0024AHe();
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney:
-				_0024Kbe(MissionType.MissionType_SpringFestivalMakeMoneyInfo);
+				_0024Whe(MissionType.MissionType_SpringFestivalMakeMoneyInfo);
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestivalLionDance:
-				_0024Kbe(MissionType.MissionType_SpringFestivalLionDance);
+				_0024Whe(MissionType.MissionType_SpringFestivalLionDance);
 				break;
 			case OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious:
-				_0024Kbe(MissionType.MissionType_SpringFestivalWordsAuspicious);
+				_0024Whe(MissionType.MissionType_SpringFestivalWordsAuspicious);
 				break;
 			case OperationalActivityType.OperationalActivityType_GuildConvene:
-				_0024VyB(iLBOperationalActivityBase._0024dCe(), _1: true);
+				_0024UAc(iLBOperationalActivityBase._0024pIe(), _1: true);
 				break;
 			}
 		};
 		m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (!ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value))
+			if (!ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
 			{
 				return;
 			}
@@ -368,12 +368,12 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 				ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item3);
 				if (configDataMissionInfo != null && configDataMissionInfo.IsActivate != 0)
 				{
-					_0024cSD(item3, out var _, out var _);
+					_0024TXD(item3, out var _, out var _);
 				}
 			}
 		};
 		List<int> list = null;
-		foreach (ProcessingMissionInfo item4 in m_dcBase._0024Nve())
+		foreach (ProcessingMissionInfo item4 in m_dcBase._0024wBE())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataMissionInfo(item4.m_id) == null)
 			{
@@ -385,7 +385,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			}
 			else
 			{
-				ILBGamePlayerProcessingMissionBase item = _0024nbe(item4);
+				ILBGamePlayerProcessingMissionBase item = _0024zhe(item4);
 				m_lbProcessingMissions.Add(item);
 			}
 		}
@@ -393,47 +393,47 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			foreach (int item5 in list)
 			{
-				m_dcBase._0024nve(item5);
+				m_dcBase._0024VBE(item5);
 			}
 		}
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		List<int> list = new List<int>();
 		foreach (ILBGamePlayerProcessingMissionBase lbProcessingMission in m_lbProcessingMissions)
 		{
-			list.Add(lbProcessingMission._0024GBe());
+			list.Add(lbProcessingMission._0024SHe());
 		}
 		foreach (int item in list)
 		{
-			_0024URD(item)?._0024kBe();
+			_0024mxD(item)?._0024wHe();
 		}
 		foreach (ILBGamePlayerProcessingMissionBase lbProcessingMission2 in m_lbProcessingMissions)
 		{
-			if (!lbProcessingMission2._0024hBe())
+			if (!lbProcessingMission2._0024tHe())
 			{
-				m_compEventPipeBase._0024ZMD(lbProcessingMission2 as LBGamePlayerProcessingMissionBase);
+				m_compEventPipeBase._0024PsD(lbProcessingMission2 as LBGamePlayerProcessingMissionBase);
 			}
 		}
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			_0024LyB();
+			_0024KAc();
 			foreach (ConfigDataMissionInfo activateMission in ConfigDataLoader.Instance.GetActivateMissionList())
 			{
-				if (MissionHelper._0024njb(activateMission.MissionType))
+				if (MissionHelper._0024Qjb(activateMission.MissionType))
 				{
-					_0024cSD(activateMission.ID, out var _, out var _);
+					_0024TXD(activateMission.ID, out var _, out var _);
 				}
 			}
-			m_dcBase._0024Vve(m_compBasicCtxBase._0024VdD());
-			m_dcBase._0024FVe(0);
-			m_dcBase._0024hVe();
+			m_dcBase._0024ecE(m_compBasicCtxBase._0024uiD());
+			m_dcBase._0024ocE(0);
+			m_dcBase._0024PcE();
 		};
 		m_compBasicCtxBase.EventOnPlayerLevelUp += delegate
 		{
@@ -442,10 +442,10 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			{
 				foreach (ConfigDataMissionInfo item2 in activateMissionListByAcceptCondType)
 				{
-					_0024cSD(item2.ID, out var _, out var _);
+					_0024TXD(item2.ID, out var _, out var _);
 				}
 			}
-			_0024WyB();
+			_0024VAc();
 		};
 		m_compFuncOpenBase.EventGameFuncOpen += delegate
 		{
@@ -454,7 +454,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			{
 				foreach (ConfigDataMissionInfo item3 in activateMissionListByAcceptCondType)
 				{
-					_0024cSD(item3.ID, out var _, out var _);
+					_0024TXD(item3.ID, out var _, out var _);
 				}
 			}
 		};
@@ -465,55 +465,55 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			{
 				foreach (ConfigDataMissionInfo item4 in activateMissionListByAcceptCondType)
 				{
-					_0024cSD(item4.ID, out var _, out var _);
+					_0024TXD(item4.ID, out var _, out var _);
 				}
 			}
 		};
 		m_compBasicCtxBase.EventOnWeekRefresh += () =>
 		{
-			_0024myB();
+			_0024lAc();
 			foreach (ConfigDataMissionInfo activateMission2 in ConfigDataLoader.Instance.GetActivateMissionList())
 			{
-				if (MissionHelper._0024Njb(activateMission2.MissionType))
+				if (MissionHelper._0024rjb(activateMission2.MissionType))
 				{
-					_0024cSD(activateMission2.ID, out var _, out var _);
+					_0024TXD(activateMission2.ID, out var _, out var _);
 				}
 			}
 		};
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
-		m_compBasicCtxBase._0024Jpd();
-		_0024ryB();
-		_0024RyB();
-		_0024syB();
-		_0024ByB();
-		_0024mKb.Clear();
+		base._0024DUd(_1);
+		m_compBasicCtxBase._0024NTd();
+		_0024qAc();
+		_0024QAc();
+		_0024rAc();
+		_0024AAc();
+		_0024Mnb.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase lbProcessingMission in m_lbProcessingMissions)
 		{
-			if (lbProcessingMission._0024jBe())
+			if (lbProcessingMission._0024vHe())
 			{
-				_0024mKb.Add(lbProcessingMission._0024GBe());
+				_0024Mnb.Add(lbProcessingMission._0024SHe());
 			}
 		}
-		foreach (int item in _0024mKb)
+		foreach (int item in _0024Mnb)
 		{
-			_0024URD(item)?._0024JBe();
+			_0024mxD(item)?._0024VHe();
 		}
 	}
 
-	private void _0024ByB()
+	private void _0024AAc()
 	{
-		foreach (ConfigDataMissionInfo item in _0024cyB())
+		foreach (ConfigDataMissionInfo item in _0024bAc())
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	private IEnumerable<ConfigDataMissionInfo> _0024cyB()
+	private IEnumerable<ConfigDataMissionInfo> _0024bAc()
 	{
 		List<ConfigDataMissionInfo> activateMissionListByAcceptCondType = ConfigDataLoader.Instance.GetActivateMissionListByAcceptCondType(MissionAcceptCondType.MissionAcceptCondType_TimePeriod);
 		foreach (ConfigDataMissionInfo item in activateMissionListByAcceptCondType)
@@ -535,26 +535,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return "Mission";
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public IEnumerable<ILBGamePlayerProcessingMissionBase> _0024tRD()
+	public IEnumerable<ILBGamePlayerProcessingMissionBase> _0024KxD()
 	{
 		return m_lbProcessingMissions;
 	}
 
-	public IEnumerable<ILBGamePlayerProcessingMissionBase> _0024TRD(MissionType _1)
+	public IEnumerable<ILBGamePlayerProcessingMissionBase> _0024lxD(MissionType _1)
 	{
 		List<ILBGamePlayerProcessingMissionBase> list = null;
 		foreach (ILBGamePlayerProcessingMissionBase lbProcessingMission in m_lbProcessingMissions)
 		{
-			if (lbProcessingMission != null && lbProcessingMission._0024FBe().MissionType == _1)
+			if (lbProcessingMission != null && lbProcessingMission._0024RHe().MissionType == _1)
 			{
 				if (list == null)
 				{
@@ -567,48 +567,48 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			return list;
 		}
-		return _0024qKb;
+		return _0024Qnb;
 	}
 
-	public IEnumerable<int> _0024uRD()
+	public IEnumerable<int> _0024LxD()
 	{
-		return m_dcBase._0024Qve();
+		return m_dcBase._0024zBE();
 	}
 
-	public bool _0024ZRD(int _1)
+	public bool _0024rxD(int _1)
 	{
-		return m_dcBase._0024qve(_1);
+		return m_dcBase._0024YBE(_1);
 	}
 
-	public bool _0024asD(int _1)
+	public bool _0024RxD(int _1)
 	{
-		if (_0024ZRD(_1))
+		if (_0024rxD(_1))
 		{
 			return true;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(_1);
-		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(_1);
+		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public bool _0024vsD(int _1)
+	public bool _0024MXD(int _1)
 	{
-		return m_lbProcessingMissions.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024GBe() == _1) != null;
+		return m_lbProcessingMissions.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024SHe() == _1) != null;
 	}
 
-	public bool _0024VsD(ILBGamePlayerProcessingMissionBase _1)
+	public bool _0024nXD(ILBGamePlayerProcessingMissionBase _1)
 	{
-		int num = _1?._0024gBe() ?? 0;
+		int num = _1?._0024sHe() ?? 0;
 		if (num <= 0)
 		{
 			return false;
 		}
-		foreach (ItemInfo item in DropHelper._0024SGb(num))
+		foreach (ItemInfo item in DropHelper._0024vGb(num))
 		{
-			if (m_compBagBase._0024hCD(item.ItemType, item.ItemId, item.Count))
+			if (m_compBagBase._0024FHD(item.ItemType, item.ItemId, item.Count))
 			{
 				return true;
 			}
@@ -616,30 +616,30 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return false;
 	}
 
-	public int _0024wsD(int _1)
+	public int _0024NXD(int _1)
 	{
-		return m_dcBase._0024sve(_1);
+		return m_dcBase._0024AcE(_1);
 	}
 
-	public NoviceStageStatus _0024WsD(int _1, int _1)
+	public NoviceStageStatus _0024oXD(int _1, int _1)
 	{
 		ConfigDataNoviceMissionRewardInfo configDataNoviceMissionRewardInfo = ConfigDataLoader.Instance.GetConfigDataNoviceMissionRewardInfo(_1);
 		if (configDataNoviceMissionRewardInfo == null || _1 >= configDataNoviceMissionRewardInfo.NovicePoints.Count || _1 < 0)
 		{
 			return NoviceStageStatus.Unreached;
 		}
-		if (_0024wsD(_1) < configDataNoviceMissionRewardInfo.NovicePoints.get_Item(_1))
+		if (_0024NXD(_1) < configDataNoviceMissionRewardInfo.NovicePoints.get_Item(_1))
 		{
 			return NoviceStageStatus.Unreached;
 		}
-		if (m_dcBase._0024Sve(_1, _1))
+		if (m_dcBase._0024bcE(_1, _1))
 		{
 			return NoviceStageStatus.RewardReceived;
 		}
 		return NoviceStageStatus.Reached;
 	}
 
-	public List<ILBGamePlayerProcessingMissionBase> _0024xsD(int _1)
+	public List<ILBGamePlayerProcessingMissionBase> _0024OXD(int _1)
 	{
 		ConfigDataNoviceMissionInfo configDataNoviceMissionInfo = ConfigDataLoader.Instance.GetConfigDataNoviceMissionInfo(_1);
 		if (configDataNoviceMissionInfo == null)
@@ -649,7 +649,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		foreach (int item in configDataNoviceMissionInfo.AcceptQuest)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(item);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(item);
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
 				list.Add(iLBGamePlayerProcessingMissionBase);
@@ -658,7 +658,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return list;
 	}
 
-	public List<int> _0024XsD(int _1)
+	public List<int> _0024pXD(int _1)
 	{
 		ConfigDataNoviceMissionInfo configDataNoviceMissionInfo = ConfigDataLoader.Instance.GetConfigDataNoviceMissionInfo(_1);
 		if (configDataNoviceMissionInfo == null)
@@ -668,7 +668,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		List<int> list = new List<int>();
 		foreach (int item in configDataNoviceMissionInfo.AcceptQuest)
 		{
-			if (_0024ZRD(item))
+			if (_0024rxD(item))
 			{
 				list.Add(item);
 			}
@@ -676,18 +676,18 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return list;
 	}
 
-	public DateTime _0024ysD()
+	public DateTime _0024PXD()
 	{
 		ConfigDataNoviceMissionInfo configDataNoviceMissionInfo = ConfigDataLoader.Instance.GetConfigDataNoviceMissionInfo(1);
-		return m_compBasicCtxBase._0024DDD().AddSeconds(configDataNoviceMissionInfo.DeactivateTime);
+		return m_compBasicCtxBase._0024cID().AddSeconds(configDataNoviceMissionInfo.DeactivateTime);
 	}
 
-	public bool _0024YsD()
+	public bool _0024qXD()
 	{
-		return m_compBasicCtxBase._0024Jpd() > _0024ysD();
+		return m_compBasicCtxBase._0024NTd() > _0024PXD();
 	}
 
-	public bool _0024CyB(int _1)
+	public bool _0024BAc(int _1)
 	{
 		int num = -1;
 		foreach (KeyValuePair<int, ConfigDataNoviceMissionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataNoviceMissionInfo())
@@ -702,16 +702,16 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			return false;
 		}
-		if (num > _0024zsD() + 1)
+		if (num > _0024QXD() + 1)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024dyB(int _1)
+	public bool _0024cAc(int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_BackFlow);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
 		if (iLBOperationalActivityBase == null || configDataMissionInfo == null)
 		{
@@ -722,26 +722,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			return false;
 		}
 		MissionAcceptCondInfo missionAcceptCondInfo = configDataMissionInfo.AcceptCondList.get_Item(0);
-		DateTime dateTime = iLBOperationalActivityBase._0024FCe();
-		DateTime dateTime2 = m_compBasicCtxBase._0024Jpd();
-		DateTime dateTime3 = m_compBasicCtxBase._0024fDD(dateTime2);
-		DateTime dateTime4 = m_compBasicCtxBase._0024fDD(dateTime);
+		DateTime dateTime = iLBOperationalActivityBase._0024RIe();
+		DateTime dateTime2 = m_compBasicCtxBase._0024NTd();
+		DateTime dateTime3 = m_compBasicCtxBase._0024DID(dateTime2);
+		DateTime dateTime4 = m_compBasicCtxBase._0024DID(dateTime);
 		return (dateTime3 - dateTime4).Days + 1 >= missionAcceptCondInfo.P2;
 	}
 
-	public bool _0024yRD(int _1, out int _1)
+	public bool _0024PxD(int _1, out int _1)
 	{
-		if (m_dcBase._0024EVe() < _1)
+		if (m_dcBase._0024ncE() < _1)
 		{
 			_1 = 4618;
 			return false;
 		}
-		if (m_dcBase._0024gVe(_1))
+		if (m_dcBase._0024OcE(_1))
 		{
 			_1 = 4619;
 			return false;
 		}
-		ConfigDataDailyMissionScoreRewardInfo rewardInfo = ConfigDataDailyMissionScoreRewardInfo.GetRewardInfo(m_dcBase._0024wve());
+		ConfigDataDailyMissionScoreRewardInfo rewardInfo = ConfigDataDailyMissionScoreRewardInfo.GetRewardInfo(m_dcBase._0024EcE());
 		if (rewardInfo == null)
 		{
 			_1 = 3101;
@@ -756,31 +756,31 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return true;
 	}
 
-	public void _0024YRD(int _1)
+	public void _0024qxD(int _1)
 	{
-		_0024URD(_1)?._0024kBe();
+		_0024mxD(_1)?._0024wHe();
 	}
 
-	public bool _0024ibe(int _1)
+	public bool _0024uhe(int _1)
 	{
-		if (_0024ZRD(_1))
+		if (_0024rxD(_1))
 		{
-			return _0024Lbe(_1);
+			return _0024Xhe(_1);
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(_1);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			return _0024mbe(iLBGamePlayerProcessingMissionBase._0024GBe());
+			return _0024yhe(iLBGamePlayerProcessingMissionBase._0024SHe());
 		}
 		return false;
 	}
 
-	public ILBGamePlayerProcessingMissionBase _0024URD(int _1)
+	public ILBGamePlayerProcessingMissionBase _0024mxD(int _1)
 	{
-		return m_lbProcessingMissions.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024GBe() == _1);
+		return m_lbProcessingMissions.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024SHe() == _1);
 	}
 
-	public bool _0024Ibe(int _1, out int _1, bool _1 = true)
+	public bool _0024Uhe(int _1, out int _1, bool _1 = true)
 	{
 		_1 = 0;
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
@@ -789,21 +789,21 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			_1 = 4603;
 			return false;
 		}
-		if (_0024ZRD(_1))
+		if (_0024rxD(_1))
 		{
 			_1 = 4600;
 			return false;
 		}
-		if (_0024vsD(_1))
+		if (_0024MXD(_1))
 		{
 			_1 = 4601;
 			return false;
 		}
 		if (configDataMissionInfo.MissionType == MissionType.MissionType_StrangeMazeDaily || configDataMissionInfo.MissionType == MissionType.MissionType_StrangeMazeChallenge)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(configDataMissionInfo.RelatedActivityId);
-			DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(dateTime))
+			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(configDataMissionInfo.RelatedActivityId);
+			DateTime dateTime = m_compBasicCtxBase._0024NTd();
+			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(dateTime))
 			{
 				_1 = 6907;
 				return false;
@@ -816,7 +816,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 				_1 = 6906;
 				return false;
 			}
-			if (m_compOperationalActivityBase._0024eTD(value) == null)
+			if (m_compOperationalActivityBase._0024VYD(value) == null)
 			{
 				_1 = 6907;
 				return false;
@@ -829,38 +829,38 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 				_1 = 6906;
 				return false;
 			}
-			if (m_compOperationalActivityBase._0024eTD(value2) == null)
+			if (m_compOperationalActivityBase._0024VYD(value2) == null)
 			{
 				_1 = 6907;
 				return false;
 			}
 		}
-		if ((configDataMissionInfo.MissionType == MissionType.MissionType_SBSectReputationSeason || configDataMissionInfo.MissionType == MissionType.MissionType_SBSectReputationWeekly) && !_0024KKb._0024Ffe(out _1))
+		if ((configDataMissionInfo.MissionType == MissionType.MissionType_SBSectReputationSeason || configDataMissionInfo.MissionType == MissionType.MissionType_SBSectReputationWeekly) && !_0024lnb._0024Rle(out _1))
 		{
 			return false;
 		}
 		if (configDataMissionInfo.RelatedActivityId > 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase2 = m_compOperationalActivityBase._0024eTD(configDataMissionInfo.RelatedActivityId);
-			DateTime dateTime2 = m_compBasicCtxBase._0024Jpd();
-			if (iLBOperationalActivityBase2 == null || !iLBOperationalActivityBase2._0024hCe(dateTime2))
+			ILBOperationalActivityBase iLBOperationalActivityBase2 = m_compOperationalActivityBase._0024VYD(configDataMissionInfo.RelatedActivityId);
+			DateTime dateTime2 = m_compBasicCtxBase._0024NTd();
+			if (iLBOperationalActivityBase2 == null || !iLBOperationalActivityBase2._0024tIe(dateTime2))
 			{
 				_1 = 6907;
 				return false;
 			}
-			if (!iLBOperationalActivityBase2._0024mCe(_1, out _1))
+			if (!iLBOperationalActivityBase2._0024yIe(_1, out _1))
 			{
 				return false;
 			}
 		}
 		if (_1)
 		{
-			return _0024jbe(_1, out _1);
+			return _0024vhe(_1, out _1);
 		}
 		return true;
 	}
 
-	public bool _0024jbe(int _1, out int _1)
+	public bool _0024vhe(int _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
@@ -869,14 +869,14 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			_1 = 4603;
 			return false;
 		}
-		if (!_0024DyB(configDataMissionInfo))
+		if (!_0024CAc(configDataMissionInfo))
 		{
 			_1 = 4613;
 			return false;
 		}
 		foreach (MissionAcceptCondInfo acceptCond in configDataMissionInfo.AcceptCondList)
 		{
-			if (!_0024fyB(acceptCond))
+			if (!_0024eAc(acceptCond))
 			{
 				_1 = 4604;
 				return false;
@@ -885,13 +885,13 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return true;
 	}
 
-	private bool _0024DyB(ConfigDataMissionInfo _1)
+	private bool _0024CAc(ConfigDataMissionInfo _1)
 	{
 		if (string.IsNullOrEmpty(_1.StartTimeStr) && string.IsNullOrEmpty(_1.EndTimeStr))
 		{
 			return true;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		if (dateTime < _1.StartTime)
 		{
 			return false;
@@ -903,41 +903,41 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return true;
 	}
 
-	public bool _0024cSD(int _1, out ILBGamePlayerProcessingMissionBase _1, out int _1, bool _1 = true, bool _1 = false)
+	public bool _0024TXD(int _1, out ILBGamePlayerProcessingMissionBase _1, out int _1, bool _1 = true, bool _1 = false)
 	{
 		_1 = null;
 		_1 = 0;
-		if (!_0024Ibe(_1, out _1, _1))
+		if (!_0024Uhe(_1, out _1, _1))
 		{
 			return false;
 		}
-		ProcessingMissionInfo processingMissionInfo = _0024hyB(_1);
-		_0024obe(processingMissionInfo, out _1, _1);
-		_0024gyB(_1);
-		_0024lPB("accept mission, missionType={0} MissionId={1}", _1._0024FBe().MissionType, _1);
+		ProcessingMissionInfo processingMissionInfo = _0024gAc(_1);
+		_0024aHe(processingMissionInfo, out _1, _1);
+		_0024fAc(_1);
+		_0024gQB("accept mission, missionType={0} MissionId={1}", _1._0024RHe().MissionType, _1);
 		return true;
 	}
 
-	public bool _0024XRD(int _1, out int _1)
+	public bool _0024pxD(int _1, out int _1)
 	{
 		_1 = 0;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(_1);
 		if (iLBGamePlayerProcessingMissionBase == null)
 		{
 			_1 = 4609;
 			return false;
 		}
-		if (iLBGamePlayerProcessingMissionBase._0024hBe())
+		if (iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			_1 = 0;
 			return true;
 		}
-		m_dcBase._0024Ove(iLBGamePlayerProcessingMissionBase._0024GBe(), iLBGamePlayerProcessingMissionBase._0024iBe());
-		_0024rbe(iLBGamePlayerProcessingMissionBase);
+		m_dcBase._0024xBE(iLBGamePlayerProcessingMissionBase._0024SHe(), iLBGamePlayerProcessingMissionBase._0024uHe());
+		_0024dHe(iLBGamePlayerProcessingMissionBase);
 		return true;
 	}
 
-	public virtual GameFunctionType _0024Qtd(MissionType _1)
+	public virtual GameFunctionType _0024Ayd(MissionType _1)
 	{
 		GameFunctionType result = GameFunctionType.GameFunctionType_None;
 		switch (_1)
@@ -967,47 +967,47 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return result;
 	}
 
-	public IEnumerable<ConfigDataMissionInfo> _0024Jbe()
+	public IEnumerable<ConfigDataMissionInfo> _0024Vhe()
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in _0024tRD())
+		foreach (ILBGamePlayerProcessingMissionBase item in _0024KxD())
 		{
-			if (item._0024hBe() && MissionHelper._0024Ojb(item._0024FBe().MissionType))
+			if (item._0024tHe() && MissionHelper._0024sjb(item._0024RHe().MissionType))
 			{
-				yield return item._0024FBe();
+				yield return item._0024RHe();
 			}
 		}
 	}
 
-	public bool _0024kbe(out int _1)
+	public bool _0024whe(out int _1)
 	{
-		if (!_0024IKb._0024kBD())
+		if (!_0024jnb._0024IGD())
 		{
 			_1 = 4002;
 			return false;
 		}
-		int num = _0024IKb._0024acD();
+		int num = _0024jnb._0024YGD();
 		if (ConfigDataLoader.Instance.GetConfigDataArenaSeasonInfo(num) == null)
 		{
 			_1 = 4603;
 			return false;
 		}
-		_0024IyB(num);
+		_0024HAc(num);
 		_1 = 0;
 		return true;
 	}
 
-	public void _0024Kbe(MissionType _1, bool _1 = true)
+	public void _0024Whe(MissionType _1, bool _1 = true)
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in _0024TRD(_1))
+		foreach (ILBGamePlayerProcessingMissionBase item in _0024lxD(_1))
 		{
-			_0024mbe(item._0024GBe());
+			_0024yhe(item._0024SHe());
 		}
 		if (!_1)
 		{
 			return;
 		}
 		List<int> list = null;
-		foreach (int item2 in _0024uRD())
+		foreach (int item2 in _0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
 			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == _1)
@@ -1025,41 +1025,41 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (int item3 in list)
 		{
-			_0024Lbe(item3);
+			_0024Xhe(item3);
 		}
 	}
 
-	public void _0024lbe(int _1, int _1, string _1)
+	public void _0024xhe(int _1, int _1, string _1)
 	{
-		m_dcBase._0024Rve(_1, _1);
-		m_operateLog.OutputActivityFreshProgressStatusOperateLog(_1, _1, m_dcBase._0024sve(_1), GameFunctionType.GameFunctionType_SevenActivity, _1);
+		m_dcBase._0024acE(_1, _1);
+		m_operateLog.OutputActivityFreshProgressStatusOperateLog(_1, _1, m_dcBase._0024AcE(_1), GameFunctionType.GameFunctionType_SevenActivity, _1);
 	}
 
-	public void _0024eyB(int _1)
+	public void _0024dAc(int _1)
 	{
-		m_compOperationalActivityBase._0024Qde(_1);
+		m_compOperationalActivityBase._0024CJe(_1);
 	}
 
-	public void _0024EyB(int _1, int _1)
+	public void _0024DAc(int _1, int _1)
 	{
-		_0024kPB()._0024nLd()?._0024pVe(_1, _1);
+		_0024fQB()._0024qqd()?._0024XcE(_1, _1);
 	}
 
-	public bool _0024fyB(MissionAcceptCondInfo _1)
+	public bool _0024eAc(MissionAcceptCondInfo _1)
 	{
 		switch (_1.CondType)
 		{
 		case MissionAcceptCondType.MissionAcceptCondType_PlayerLevel:
-			return m_compBasicCtxBase._0024VdD() >= _1.P1;
+			return m_compBasicCtxBase._0024uiD() >= _1.P1;
 		case MissionAcceptCondType.MissionAcceptCondType_PreMission:
-			return _0024ZRD(_1.P1);
+			return _0024rxD(_1.P1);
 		case MissionAcceptCondType.MissionAcceptCondType_TimePeriod:
 		{
-			DateTime dateTime2 = m_compBasicCtxBase._0024Jpd();
-			DayOfWeek dayOfWeek = m_compBasicCtxBase._0024EDD();
+			DateTime dateTime2 = m_compBasicCtxBase._0024NTd();
+			DayOfWeek dayOfWeek = m_compBasicCtxBase._0024dID();
 			if (_1.P1 == 0 || (dayOfWeek == DayOfWeek.Sunday && _1.P1 == 7) || dayOfWeek == (DayOfWeek)_1.P1)
 			{
-				int num = UnnaturalTimeCalculator._0024SMb(dateTime2);
+				int num = UnnaturalTimeCalculator._0024wMb(dateTime2);
 				if (_1.P2 <= num && _1.P3 > num)
 				{
 					return true;
@@ -1070,79 +1070,79 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		case MissionAcceptCondType.MissionAcceptCondType_GameFunctionOpen:
 		{
 			int _2;
-			return m_compFuncOpenBase._0024lpD((GameFunctionType)_1.P1, out _2);
+			return m_compFuncOpenBase._0024bUD((GameFunctionType)_1.P1, out _2);
 		}
 		case MissionAcceptCondType.MissionAcceptCondType_MonthCardValid:
-			return m_compResourceBase._0024juD(_1.P1);
+			return m_compResourceBase._0024AZD(_1.P1);
 		case MissionAcceptCondType.MissionAcceptCondType_ArenaSeason:
-			return _0024IKb._0024acD() == _1.P1;
+			return _0024jnb._0024YGD() == _1.P1;
 		case MissionAcceptCondType.MissionAcceptCondType_BackFlowEnabled:
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase2 = m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_BackFlow);
+			ILBOperationalActivityBase iLBOperationalActivityBase2 = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
 			if (iLBOperationalActivityBase2 != null)
 			{
-				return iLBOperationalActivityBase2._0024dCe() == _1.P1;
+				return iLBOperationalActivityBase2._0024pIe() == _1.P1;
 			}
 			return false;
 		}
 		case MissionAcceptCondType.MissionAcceptCondType_HasSkin:
 		{
 			int p = _1.P1;
-			return _0024JKb._0024MhD(p);
+			return _0024knb._0024CMD(p);
 		}
 		case MissionAcceptCondType.MissionAcceptCondType_ActivityInTime:
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(_1.P1);
-			DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-			return iLBOperationalActivityBase?._0024hCe(dateTime) ?? false;
+			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1.P1);
+			DateTime dateTime = m_compBasicCtxBase._0024NTd();
+			return iLBOperationalActivityBase?._0024tIe(dateTime) ?? false;
 		}
 		}
 		return false;
 	}
 
-	public bool _0024Lbe(int _1)
+	public bool _0024Xhe(int _1)
 	{
-		bool flag = m_dcBase._0024Pve(_1);
+		bool flag = m_dcBase._0024yBE(_1);
 		if (flag)
 		{
-			_0024lPB("RemoveCompletedMission success, missionId={0}", _1);
+			_0024gQB("RemoveCompletedMission success, missionId={0}", _1);
 		}
 		else
 		{
-			_0024mPB("RemoveCompletedMission failed, missionId={0}", _1);
+			_0024hQB("RemoveCompletedMission failed, missionId={0}", _1);
 		}
 		return flag;
 	}
 
-	public bool _0024mbe(int _1)
+	public bool _0024yhe(int _1)
 	{
-		if (!m_dcBase._0024nve(_1))
+		if (!m_dcBase._0024VBE(_1))
 		{
-			_0024mPB("Remove DC Processing Mission Failed, UserId:{0} ConfigId:{1}", m_compBasicCtxBase._0024PeD(), _1);
+			_0024hQB("Remove DC Processing Mission Failed, UserId:{0} ConfigId:{1}", m_compBasicCtxBase._0024ojD(), _1);
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(_1);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			_0024FyB(iLBGamePlayerProcessingMissionBase._0024FBe().MissionType, iLBGamePlayerProcessingMissionBase._0024GBe());
+			_0024EAc(iLBGamePlayerProcessingMissionBase._0024RHe().MissionType, iLBGamePlayerProcessingMissionBase._0024SHe());
 			m_lbProcessingMissions.Remove(iLBGamePlayerProcessingMissionBase);
-			m_compEventPipeBase._0024anD(iLBGamePlayerProcessingMissionBase as LBGamePlayerProcessingMissionBase);
-			_0024lPB("RemoveProcessingMission success, MissionId={0}", _1);
+			m_compEventPipeBase._0024qsD(iLBGamePlayerProcessingMissionBase as LBGamePlayerProcessingMissionBase);
+			_0024gQB("RemoveProcessingMission success, MissionId={0}", _1);
 		}
 		else
 		{
-			_0024mPB("Remove LB Processing Mission Failed, UserId:{0} ConfigId:{1}", m_compBasicCtxBase._0024PeD(), _1);
+			_0024hQB("Remove LB Processing Mission Failed, UserId:{0} ConfigId:{1}", m_compBasicCtxBase._0024ojD(), _1);
 		}
 		return true;
 	}
 
-	public void _0024Mbe(int _1)
+	public void _0024Yhe(int _1)
 	{
-		m_dcBase._0024FVe(_1);
+		m_dcBase._0024ocE(_1);
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -1162,7 +1162,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		case GameEventIdDefine.ArenaSeasonRefresh:
 		{
 			GameEventDefault gameEventDefault2 = _1 as GameEventDefault;
-			_0024IyB(gameEventDefault2.m_p1);
+			_0024HAc(gameEventDefault2.m_p1);
 			break;
 		}
 		case GameEventIdDefine.CharAddSkin:
@@ -1170,25 +1170,25 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			GameEventDefault obj = _1 as GameEventDefault;
 			int p2 = obj.m_p1;
 			int p3 = obj.m_p2;
-			_0024kyB(p2, p3);
+			_0024jAc(p2, p3);
 			break;
 		}
 		case GameEventIdDefine.CharacterAdd:
 		{
 			int p = (_1 as GameEventDefault).m_p1;
-			_0024KyB(p);
+			_0024JAc(p);
 			break;
 		}
 		case GameEventIdDefine.BuyItemFromGiftStore:
 		{
 			GameEventDefault gameEventDefault = _1 as GameEventDefault;
-			_0024lyB(gameEventDefault.m_p1);
+			_0024kAc(gameEventDefault.m_p1);
 			break;
 		}
 		}
 	}
 
-	private void _0024FyB(MissionType _1, int _1)
+	private void _0024EAc(MissionType _1, int _1)
 	{
 		switch (_1)
 		{
@@ -1204,31 +1204,31 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 	}
 
-	private void _0024gyB(ILBGamePlayerProcessingMissionBase _1)
+	private void _0024fAc(ILBGamePlayerProcessingMissionBase _1)
 	{
-		switch (_1._0024FBe().MissionType)
+		switch (_1._0024RHe().MissionType)
 		{
 		case MissionType.MissionType_SpringFestivalPrayer:
-			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_SpringFestivalPrayer, _1._0024GBe(), ActivityStatusType.ActivityStatusType_Accept);
+			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_SpringFestivalPrayer, _1._0024SHe(), ActivityStatusType.ActivityStatusType_Accept);
 			break;
 		case MissionType.MissionType_SpringFestivalLionDance:
-			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_SpringFestivalLionDance, _1._0024GBe(), ActivityStatusType.ActivityStatusType_Accept);
+			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_SpringFestivalLionDance, _1._0024SHe(), ActivityStatusType.ActivityStatusType_Accept);
 			break;
 		case MissionType.MissionType_SpringFestivalMakeMoneyInfo:
-			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_SpringFestivalMakeMoney, _1._0024GBe(), ActivityStatusType.ActivityStatusType_Accept);
+			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_SpringFestivalMakeMoney, _1._0024SHe(), ActivityStatusType.ActivityStatusType_Accept);
 			break;
 		case MissionType.MissionType_GuildConvene:
-			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_GuildConvene, _1._0024GBe(), ActivityStatusType.ActivityStatusType_Accept);
+			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_GuildConvene, _1._0024SHe(), ActivityStatusType.ActivityStatusType_Accept);
 			break;
 		case MissionType.MissionType_BackFlow:
-			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_BackFlow, _1._0024GBe(), ActivityStatusType.ActivityStatusType_Accept);
+			m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_BackFlow, _1._0024SHe(), ActivityStatusType.ActivityStatusType_Accept);
 			break;
 		}
 	}
 
-	private IEnumerable<int> _0024GyB()
+	private IEnumerable<int> _0024FAc()
 	{
-		foreach (int item in _0024uRD())
+		foreach (int item in _0024LxD())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataMissionInfo(item).MissionType == MissionType.MissionType_SpringFestivalPrayer)
 			{
@@ -1237,7 +1237,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 	}
 
-	private ProcessingMissionInfo _0024hyB(int _1)
+	private ProcessingMissionInfo _0024gAc(int _1)
 	{
 		return new ProcessingMissionInfo
 		{
@@ -1248,14 +1248,14 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		};
 	}
 
-	protected virtual ILBGamePlayerProcessingMissionBase _0024nbe(ProcessingMissionInfo _1)
+	protected virtual ILBGamePlayerProcessingMissionBase _0024zhe(ProcessingMissionInfo _1)
 	{
-		return new LBGamePlayerProcessingMissionBase(_1, this, _0024kPB()._0024IkD());
+		return new LBGamePlayerProcessingMissionBase(_1, this, _0024fQB()._0024YpD());
 	}
 
-	protected virtual void _0024Nbe(ILBGamePlayerProcessingMissionBase _1)
+	protected virtual void _0024Zhe(ILBGamePlayerProcessingMissionBase _1)
 	{
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
+		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
 		for (int i = 0; i < configDataMissionInfo.PostEventList.Count; i++)
 		{
 			MissionPostEventInfo missionPostEventInfo = configDataMissionInfo.PostEventList.get_Item(i);
@@ -1263,55 +1263,55 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			{
 			case MissionPostEventType.MissionPostEventType_PushMission:
 			{
-				_0024cSD(missionPostEventInfo.P1, out var _, out var _);
+				_0024TXD(missionPostEventInfo.P1, out var _, out var _);
 				break;
 			}
 			case MissionPostEventType.MissionPostEventType_NoviceAddScore:
-				_0024lbe(missionPostEventInfo.P1, missionPostEventInfo.P2, configDataMissionInfo.ID.ToString());
+				_0024xhe(missionPostEventInfo.P1, missionPostEventInfo.P2, configDataMissionInfo.ID.ToString());
 				break;
 			case MissionPostEventType.MissionPostEventType_BackFlowAddScore:
-				_0024eyB(missionPostEventInfo.P1);
+				_0024dAc(missionPostEventInfo.P1);
 				break;
 			case MissionPostEventType.MissionPostEventType_MoziAddScore:
-				_0024EyB(missionPostEventInfo.P1, missionPostEventInfo.P2);
+				_0024DAc(missionPostEventInfo.P1, missionPostEventInfo.P2);
 				break;
 			case MissionPostEventType.MissionPostEventType_BattlePassAddExp:
-				_0024jKb._0024TED(missionPostEventInfo.P1);
+				_0024Jnb._0024sJD(missionPostEventInfo.P1);
 				break;
 			case MissionPostEventType.MissionPostEventType_NoviceLevelAddScore:
-				_0024xyB(missionPostEventInfo.P1);
+				_0024wAc(missionPostEventInfo.P1);
 				break;
 			case MissionPostEventType.MissionPostEventType_AddActivityActiveValue:
-				_0024XyB(missionPostEventInfo.P1, missionPostEventInfo.P2);
+				_0024WAc(missionPostEventInfo.P1, missionPostEventInfo.P2);
 				break;
 			case MissionPostEventType.MissionPostEventType_DailyMissionAddScore:
-				_0024NyB(missionPostEventInfo.P1);
+				_0024MAc(missionPostEventInfo.P1);
 				break;
 			}
 		}
 	}
 
-	protected virtual void _0024obe(ProcessingMissionInfo _1, out ILBGamePlayerProcessingMissionBase _1, bool _1 = false)
+	protected virtual void _0024aHe(ProcessingMissionInfo _1, out ILBGamePlayerProcessingMissionBase _1, bool _1 = false)
 	{
-		_1 = _0024nbe(_1);
-		m_dcBase._0024Mve(_1);
+		_1 = _0024zhe(_1);
+		m_dcBase._0024vBE(_1);
 		m_lbProcessingMissions.Add(_1);
-		m_compEventPipeBase._0024ZMD(_1 as LBGamePlayerProcessingMissionBase);
-		_0024CYB(_1, _1);
-		_1._0024kBe();
+		m_compEventPipeBase._0024PsD(_1 as LBGamePlayerProcessingMissionBase);
+		_0024Bbc(_1, _1);
+		_1._0024wHe();
 	}
 
-	public int _0024zsD()
+	public int _0024QXD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024DDD();
-		DateTime dateTime2 = m_compBasicCtxBase._0024Jpd();
-		DateTime dateTime3 = m_compBasicCtxBase._0024fDD(dateTime);
-		return (m_compBasicCtxBase._0024fDD(dateTime2) - dateTime3).Days;
+		DateTime dateTime = m_compBasicCtxBase._0024cID();
+		DateTime dateTime2 = m_compBasicCtxBase._0024NTd();
+		DateTime dateTime3 = m_compBasicCtxBase._0024DID(dateTime);
+		return (m_compBasicCtxBase._0024DID(dateTime2) - dateTime3).Days;
 	}
 
-	public bool _0024ZsD(int _1, int _1, out int _1)
+	public bool _0024rXD(int _1, int _1, out int _1)
 	{
-		if (_0024YsD())
+		if (_0024qXD())
 		{
 			_1 = 4608;
 			return false;
@@ -1333,12 +1333,12 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			_1 = -111;
 			return false;
 		}
-		if (_0024wsD(_1) < configDataNoviceMissionRewardInfo.ExtraPoints.get_Item(num))
+		if (_0024NXD(_1) < configDataNoviceMissionRewardInfo.ExtraPoints.get_Item(num))
 		{
 			_1 = 4606;
 			return false;
 		}
-		if (m_dcBase._0024Tve(_1, _1))
+		if (m_dcBase._0024ccE(_1, _1))
 		{
 			_1 = 4607;
 			return false;
@@ -1347,17 +1347,17 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return true;
 	}
 
-	public int _0024aSD()
+	public int _0024RXD()
 	{
-		return m_dcBase._0024vve();
+		return m_dcBase._0024DcE();
 	}
 
-	public int _0024ASD()
+	public int _0024sXD()
 	{
-		return m_dcBase._0024wve();
+		return m_dcBase._0024EcE();
 	}
 
-	public int _0024bSD(int _1)
+	public int _0024SXD(int _1)
 	{
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
 		if (configDataMissionInfo == null)
@@ -1377,26 +1377,26 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			return 0;
 		}
-		int num = _0024ASD();
+		int num = _0024sXD();
 		if (configDataMissionInfo.MissionType == MissionType.MissionType_NoviceLevelMission)
 		{
-			num = m_compBasicCtxBase._0024VdD();
+			num = m_compBasicCtxBase._0024uiD();
 		}
 		return ConfigDataLoader.Instance.GetMissionLevelRewardDropId(configDataMissionLevelRewardInfo, num);
 	}
 
-	public DateTime _0024BSD()
+	public DateTime _0024tXD()
 	{
-		return m_dcBase._0024Wve();
+		return m_dcBase._0024fcE();
 	}
 
-	public void _0024HyB()
+	public void _0024GAc()
 	{
 		foreach (KeyValuePair<int, ConfigDataNoviceMissionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataNoviceMissionInfo())
 		{
 			foreach (int item2 in item.Value.AcceptQuest)
 			{
-				if (_0024cSD(item2, out var _, out var _))
+				if (_0024TXD(item2, out var _, out var _))
 				{
 					m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_Fresh, item2, ActivityStatusType.ActivityStatusType_Accept);
 				}
@@ -1404,13 +1404,13 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 	}
 
-	public void _0024iyB()
+	public void _0024hAc()
 	{
 		foreach (KeyValuePair<int, ConfigDataNoviceMissionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataNoviceMissionInfo())
 		{
 			foreach (int item2 in item.Value.AcceptQuest)
 			{
-				if (_0024ibe(item2))
+				if (_0024uhe(item2))
 				{
 					m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_Fresh, item2, ActivityStatusType.ActivityStatusType_Expired);
 				}
@@ -1418,19 +1418,19 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 	}
 
-	private void _0024IyB(int _1)
+	private void _0024HAc(int _1)
 	{
-		_0024jyB(_1);
-		_0024JyB(_1);
+		_0024iAc(_1);
+		_0024IAc(_1);
 	}
 
-	private void _0024jyB(int _1)
+	private void _0024iAc(int _1)
 	{
 		List<int> list = new List<int>();
-		foreach (int item in _0024uRD())
+		foreach (int item in _0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item);
-			if (configDataMissionInfo != null && MissionHelper._0024Ojb(configDataMissionInfo.MissionType))
+			if (configDataMissionInfo != null && MissionHelper._0024sjb(configDataMissionInfo.MissionType))
 			{
 				list.Add(item);
 			}
@@ -1439,18 +1439,18 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			foreach (int item2 in list)
 			{
-				if (_0024Lbe(item2))
+				if (_0024Xhe(item2))
 				{
-					_0024lPB("RemoveCompletedMission, missionId={0}", item2);
+					_0024gQB("RemoveCompletedMission, missionId={0}", item2);
 				}
 			}
 		}
 		List<int> list2 = new List<int>();
 		foreach (ILBGamePlayerProcessingMissionBase lbProcessingMission in m_lbProcessingMissions)
 		{
-			if (MissionHelper._0024Ojb(lbProcessingMission._0024FBe().MissionType))
+			if (MissionHelper._0024sjb(lbProcessingMission._0024RHe().MissionType))
 			{
-				list2.Add(lbProcessingMission._0024GBe());
+				list2.Add(lbProcessingMission._0024SHe());
 			}
 		}
 		if (list2.Count <= 0)
@@ -1459,69 +1459,69 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (int item3 in list2)
 		{
-			if (_0024mbe(item3))
+			if (_0024yhe(item3))
 			{
-				_0024lPB("RemoveProcessingMissionByConfigId, missionId={0}", item3);
+				_0024gQB("RemoveProcessingMissionByConfigId, missionId={0}", item3);
 			}
 		}
 	}
 
-	private void _0024JyB(int _1)
+	private void _0024IAc(int _1)
 	{
 		List<KeyValuePair<int, int>> arenaSeasonMissionIds = ConfigDataLoader.Instance.GetArenaSeasonMissionIds(_1);
 		if (arenaSeasonMissionIds == null)
 		{
 			return;
 		}
-		DateTime dateTime = _0024IKb._0024JBD();
+		DateTime dateTime = _0024jnb._0024iGD();
 		foreach (KeyValuePair<int, int> item in arenaSeasonMissionIds)
 		{
 			int key = item.Key;
 			int value = item.Value;
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(key);
-			if (configDataMissionInfo != null && MissionHelper._0024Ojb(configDataMissionInfo.MissionType))
+			if (configDataMissionInfo != null && MissionHelper._0024sjb(configDataMissionInfo.MissionType))
 			{
-				_0024cSD(configDataMissionInfo.ID, out var _, out var _);
+				_0024TXD(configDataMissionInfo.ID, out var _, out var _);
 				if (configDataMissionInfo.MissionType == MissionType.MissionType_ArenaCopreation && value != 0)
 				{
-					m_dcBase._0024HVe(key, dateTime.AddDays(value));
+					m_dcBase._0024qcE(key, dateTime.AddDays(value));
 				}
 			}
 		}
 	}
 
-	private void _0024kyB(int _1, int _1)
+	private void _0024jAc(int _1, int _1)
 	{
 		foreach (ConfigDataMissionInfo item in ConfigDataLoader.Instance.GetActivateMissionListByAcceptCondType(MissionAcceptCondType.MissionAcceptCondType_HasSkin))
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	private void _0024KyB(int _1)
+	private void _0024JAc(int _1)
 	{
 		foreach (ConfigDataMissionInfo item in ConfigDataLoader.Instance.GetActivateMissionListByAcceptCondType(MissionAcceptCondType.MissionAcceptCondType_HasSkin))
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	private void _0024lyB(int _1)
+	private void _0024kAc(int _1)
 	{
 		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
 		if (configDataGiftStoreItemInfo != null && configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_NoviceLevelMission)
 		{
-			_0024ZyB();
+			_0024YAc();
 		}
 	}
 
-	private void _0024LyB()
+	private void _0024KAc()
 	{
 		List<int> list = new List<int>();
-		foreach (int item in _0024uRD())
+		foreach (int item in _0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item);
-			if (configDataMissionInfo != null && MissionHelper._0024njb(configDataMissionInfo.MissionType))
+			if (configDataMissionInfo != null && MissionHelper._0024Qjb(configDataMissionInfo.MissionType))
 			{
 				list.Add(item);
 			}
@@ -1530,15 +1530,15 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			foreach (int item2 in list)
 			{
-				_0024Lbe(item2);
+				_0024Xhe(item2);
 			}
 		}
 		List<int> list2 = new List<int>();
 		foreach (ILBGamePlayerProcessingMissionBase lbProcessingMission in m_lbProcessingMissions)
 		{
-			if (MissionHelper._0024njb(lbProcessingMission._0024FBe().MissionType))
+			if (MissionHelper._0024Qjb(lbProcessingMission._0024RHe().MissionType))
 			{
-				list2.Add(lbProcessingMission._0024GBe());
+				list2.Add(lbProcessingMission._0024SHe());
 			}
 		}
 		if (list2.Count <= 0)
@@ -1547,17 +1547,17 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (int item3 in list2)
 		{
-			_0024mbe(item3);
+			_0024yhe(item3);
 		}
 	}
 
-	private void _0024myB()
+	private void _0024lAc()
 	{
 		List<int> list = new List<int>();
-		foreach (int item in _0024uRD())
+		foreach (int item in _0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item);
-			if (configDataMissionInfo != null && MissionHelper._0024Njb(configDataMissionInfo.MissionType))
+			if (configDataMissionInfo != null && MissionHelper._0024rjb(configDataMissionInfo.MissionType))
 			{
 				list.Add(item);
 			}
@@ -1566,15 +1566,15 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			foreach (int item2 in list)
 			{
-				_0024Lbe(item2);
+				_0024Xhe(item2);
 			}
 		}
 		List<int> list2 = new List<int>();
 		foreach (ILBGamePlayerProcessingMissionBase lbProcessingMission in m_lbProcessingMissions)
 		{
-			if (MissionHelper._0024Njb(lbProcessingMission._0024FBe().MissionType))
+			if (MissionHelper._0024rjb(lbProcessingMission._0024RHe().MissionType))
 			{
-				list2.Add(lbProcessingMission._0024GBe());
+				list2.Add(lbProcessingMission._0024SHe());
 			}
 		}
 		if (list2.Count <= 0)
@@ -1583,37 +1583,37 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (int item3 in list2)
 		{
-			_0024mbe(item3);
+			_0024yhe(item3);
 		}
 	}
 
-	protected bool _0024MyB()
+	protected bool _0024LAc()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_ShilipoGame);
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024JCe(dateTime))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_ShilipoGame);
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024VIe(dateTime))
 		{
-			return !iLBOperationalActivityBase._0024ICe(dateTime);
+			return !iLBOperationalActivityBase._0024UIe(dateTime);
 		}
 		return false;
 	}
 
-	protected bool _0024nyB(int _1)
+	protected bool _0024mAc(int _1)
 	{
 		if (!ConfigDataBattlePassInfo.MissionId2OperationalActivityIdDic.TryGetValue(_1, out var value))
 		{
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(value);
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		return iLBOperationalActivityBase?._0024hCe(dateTime) ?? false;
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(value);
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		return iLBOperationalActivityBase?._0024tIe(dateTime) ?? false;
 	}
 
-	private void _0024NyB(int _1)
+	private void _0024MAc(int _1)
 	{
-		int num = m_dcBase._0024EVe();
-		m_dcBase._0024fVe(_1);
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.DailyMissionScoreChange, _1));
+		int num = m_dcBase._0024ncE();
+		m_dcBase._0024NcE(_1);
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.DailyMissionScoreChange, _1));
 		Dictionary<string, string> dictionary = new Dictionary<string, string> { 
 		{
 			"activenum",
@@ -1627,7 +1627,7 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 	}
 
-	protected void _0024oyB(int _1)
+	protected void _0024nAc(int _1)
 	{
 		ConfigDataBattlePassInfo configDataBattlePassInfo = ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_1);
 		if (configDataBattlePassInfo == null)
@@ -1636,11 +1636,11 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (int mission in configDataBattlePassInfo.MissionList)
 		{
-			_0024cSD(mission, out var _, out var _);
+			_0024TXD(mission, out var _, out var _);
 		}
 	}
 
-	protected void _0024OyB(int _1)
+	protected void _0024NAc(int _1)
 	{
 		ConfigDataBattlePassInfo configDataBattlePassInfo = ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_1);
 		if (configDataBattlePassInfo == null)
@@ -1649,41 +1649,41 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (int mission in configDataBattlePassInfo.MissionList)
 		{
-			_0024ibe(mission);
+			_0024uhe(mission);
 		}
 	}
 
-	private void _0024pyB(int _1)
+	private void _0024oAc(int _1)
 	{
 		if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(_1, out var value))
 		{
-			_0024oyB(value);
-			m_dcBase._0024xve(_0024qyB());
+			_0024nAc(value);
+			m_dcBase._0024FcE(_0024pAc());
 		}
 	}
 
-	private void _0024PyB(int _1)
+	private void _0024OAc(int _1)
 	{
 		if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(_1, out var value))
 		{
-			_0024OyB(value);
-			m_dcBase._0024xve(_0024qyB());
+			_0024NAc(value);
+			m_dcBase._0024FcE(_0024pAc());
 		}
 	}
 
-	protected DateTime _0024qyB()
+	protected DateTime _0024pAc()
 	{
 		DayOfWeek dayOfWeek = DayOfWeek.Wednesday;
 		int num = 5;
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_BattlePass);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_BattlePass);
 		if (iLBOperationalActivityBase == null)
 		{
 			return DateTime.MaxValue;
 		}
 		DateTime maxValue = DateTime.MaxValue;
-		DateTime dateTime = iLBOperationalActivityBase._0024FCe();
-		DateTime dateTime2 = iLBOperationalActivityBase._0024gCe();
-		DateTime dateTime3 = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = iLBOperationalActivityBase._0024RIe();
+		DateTime dateTime2 = iLBOperationalActivityBase._0024sIe();
+		DateTime dateTime3 = m_compBasicCtxBase._0024NTd();
 		DateTime dateTime4 = dateTime.Date.AddDays(0 - dateTime.DayOfWeek).AddDays((double)(7 + dayOfWeek)).AddHours(num);
 		if (dateTime3 < dateTime4)
 		{
@@ -1697,21 +1697,21 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return (maxValue < dateTime2) ? maxValue : DateTime.MaxValue;
 	}
 
-	protected void _0024QyB()
+	protected void _0024PAc()
 	{
-		_0024lPB("GamePlayerCompMissionBase::RefreshBattlePassWeeklyMission userId={0}", m_compBasicCtxBase._0024PeD());
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_BattlePass);
+		_0024gQB("GamePlayerCompMissionBase::RefreshBattlePassWeeklyMission userId={0}", m_compBasicCtxBase._0024ojD());
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_BattlePass);
 		if (iLBOperationalActivityBase == null)
 		{
-			m_dcBase._0024xve(DateTime.MaxValue);
-			_0024lPB("GamePlayerCompMissionBase::RefreshBattlePassWeeklyMission has not battle pass activity. stop refresh mission. userId={0}", m_compBasicCtxBase._0024PeD());
+			m_dcBase._0024FcE(DateTime.MaxValue);
+			_0024gQB("GamePlayerCompMissionBase::RefreshBattlePassWeeklyMission has not battle pass activity. stop refresh mission. userId={0}", m_compBasicCtxBase._0024ojD());
 			return;
 		}
 		int value = 0;
-		if (!ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024dCe(), out value))
+		if (!ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024pIe(), out value))
 		{
-			m_dcBase._0024xve(DateTime.MaxValue);
-			_0024lPB("GamePlayerCompMissionBase::RefreshBattlePassWeeklyMission config error. stop refresh mission. userId={0}", m_compBasicCtxBase._0024PeD());
+			m_dcBase._0024FcE(DateTime.MaxValue);
+			_0024gQB("GamePlayerCompMissionBase::RefreshBattlePassWeeklyMission config error. stop refresh mission. userId={0}", m_compBasicCtxBase._0024ojD());
 			return;
 		}
 		foreach (int mission in ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(value).MissionList)
@@ -1719,50 +1719,50 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(mission);
 			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_BattlePassWeekly)
 			{
-				_0024ibe(mission);
-				_0024cSD(mission, out var _, out var _);
+				_0024uhe(mission);
+				_0024TXD(mission, out var _, out var _);
 			}
 		}
-		_0024jKb._0024NED();
+		_0024Jnb._0024mJD();
 	}
 
-	protected void _0024ryB()
+	protected void _0024qAc()
 	{
-		if (m_dcBase._0024Wve() <= m_compBasicCtxBase._0024Jpd())
+		if (m_dcBase._0024fcE() <= m_compBasicCtxBase._0024NTd())
 		{
-			_0024QyB();
-			m_dcBase._0024xve(_0024qyB());
+			_0024PAc();
+			m_dcBase._0024FcE(_0024pAc());
 		}
 	}
 
-	private void _0024RyB()
+	private void _0024QAc()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		if (!(dateTime < m_dcBase._0024Xve()))
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		if (!(dateTime < m_dcBase._0024gcE()))
 		{
 			List<MissionType> list = new List<MissionType> { MissionType.MissionType_SBSectReputationWeekly };
-			_0024SyB(null, list);
+			_0024RAc(null, list);
 			ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_WeeklyMissionRefreshDayOfWeek;
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
 			int num = 5;
 			DateTime nextWeekTime = TimeCaculate.GetNextWeekTime(dateTime, configDataConfigableConstInt, num);
-			m_dcBase._0024yve(nextWeekTime);
+			m_dcBase._0024GcE(nextWeekTime);
 		}
 	}
 
-	private void _0024syB()
+	private void _0024rAc()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		if (!(dateTime < m_dcBase._0024Yve()))
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		if (!(dateTime < m_dcBase._0024hcE()))
 		{
 			List<MissionType> list = new List<MissionType> { MissionType.MissionType_SBSectReputationWeekly };
-			_0024SyB(list, null);
-			DateTime dateTime2 = UnnaturalTimeCalculator._0024TMb(dateTime);
-			m_dcBase._0024zve(dateTime2);
+			_0024RAc(list, null);
+			DateTime dateTime2 = UnnaturalTimeCalculator._0024xMb(dateTime);
+			m_dcBase._0024HcE(dateTime2);
 		}
 	}
 
-	private void _0024SyB(IEnumerable<MissionType> _1, IEnumerable<MissionType> _1)
+	private void _0024RAc(IEnumerable<MissionType> _1, IEnumerable<MissionType> _1)
 	{
 		List<int> allWeeklyMissions = ConfigDataLoader.Instance.GetAllWeeklyMissions();
 		if (allWeeklyMissions.Count == 0)
@@ -1787,65 +1787,65 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 					continue;
 				}
 			}
-			_0024ibe(item);
-			_0024cSD(item, out var _, out var _);
+			_0024uhe(item);
+			_0024TXD(item, out var _, out var _);
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.RefreshWeeklyMission));
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.RefreshWeeklyMission));
 	}
 
-	protected bool _0024tyB(int _1)
+	protected bool _0024sAc(int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		if (iLBOperationalActivityBase._0024JCe(dateTime))
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		if (iLBOperationalActivityBase._0024VIe(dateTime))
 		{
-			return !iLBOperationalActivityBase._0024ICe(dateTime);
+			return !iLBOperationalActivityBase._0024UIe(dateTime);
 		}
 		return false;
 	}
 
-	private void _0024TyB()
+	private void _0024SAc()
 	{
 		foreach (ConfigDataMissionInfo item in ConfigDataLoader.Instance.GetAllMissionListByMissionType(MissionType.MissionType_SpringFestivalWordsAuspicious))
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	private void _0024uyB()
+	private void _0024tAc()
 	{
 		foreach (ConfigDataMissionInfo item in ConfigDataLoader.Instance.GetAllMissionListByMissionType(MissionType.MissionType_SpringFestivalLionDance))
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	private void _0024UyB()
+	private void _0024TAc()
 	{
 		foreach (ConfigDataMissionInfo item in ConfigDataLoader.Instance.GetAllMissionListByMissionType(MissionType.MissionType_SpringFestivalMakeMoneyInfo))
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	protected virtual void _0024Obe()
+	protected virtual void _0024AHe()
 	{
-		if (!_0024vyB())
+		if (!_0024uAc())
 		{
-			_0024Kbe(MissionType.MissionType_SpringFestivalPrayer);
+			_0024Whe(MissionType.MissionType_SpringFestivalPrayer);
 		}
 	}
 
-	protected bool _0024vyB()
+	protected bool _0024uAc()
 	{
-		return m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestival) != null;
+		return m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival) != null;
 	}
 
-	protected void _0024VyB(int _1, bool _1)
+	protected void _0024UAc(int _1, bool _1)
 	{
 		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
 		if (configDataOperationalActivityInfo == null)
@@ -1860,28 +1860,28 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			int errCode;
 			configDataGuildConveneInfo.Missions.ForEach((int num) =>
 			{
-				_0024cSD(num, out lb, out errCode);
+				_0024TXD(num, out lb, out errCode);
 			});
 		}
 		else
 		{
 			configDataGuildConveneInfo.Missions.ForEach((int num) =>
 			{
-				_0024ibe(num);
+				_0024uhe(num);
 			});
 		}
 	}
 
-	protected bool _0024wyB(int _1, out int _1)
+	protected bool _0024vAc(int _1, out int _1)
 	{
 		if (!ConfigDataGuildConveneInfo.MissionId2ActivityIdDic.TryGetValue(_1, out var value))
 		{
 			_1 = -33;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(value);
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024ICe(dateTime))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(value);
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024UIe(dateTime))
 		{
 			_1 = 6915;
 			return false;
@@ -1890,13 +1890,13 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return true;
 	}
 
-	protected void _0024WyB()
+	protected void _0024VAc()
 	{
-		if (m_dcBase._0024Zve() != NoviceLevelMissionStatus.Init)
+		if (m_dcBase._0024icE() != NoviceLevelMissionStatus.Init)
 		{
 			return;
 		}
-		int num = m_compBasicCtxBase._0024VdD();
+		int num = m_compBasicCtxBase._0024uiD();
 		int minLevelRequire = ConfigDataNoviceLevelMissionInfo.GetMinLevelRequire();
 		if (num < minLevelRequire)
 		{
@@ -1906,86 +1906,86 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			foreach (int item2 in item.Value.AcceptQuest)
 			{
-				if (_0024cSD(item2, out var _, out var _))
+				if (_0024TXD(item2, out var _, out var _))
 				{
 					m_operateLog.OutputActivityOperateLog(ActivityType.ActivityType_NoviceLevelMission, item2, ActivityStatusType.ActivityStatusType_Accept);
 				}
 			}
 		}
-		m_dcBase._0024aVe(NoviceLevelMissionStatus.Opened);
-		m_dcBase._0024bVe(m_compBasicCtxBase._0024Jpd());
+		m_dcBase._0024IcE(NoviceLevelMissionStatus.Opened);
+		m_dcBase._0024JcE(m_compBasicCtxBase._0024NTd());
 	}
 
-	private void _0024xyB(int _1)
+	private void _0024wAc(int _1)
 	{
-		m_dcBase._0024cVe(_1);
+		m_dcBase._0024KcE(_1);
 	}
 
-	private void _0024XyB(int _1, int _1)
+	private void _0024WAc(int _1, int _1)
 	{
-		long num = _0024kKb._0024WkD(StatisticalDataType.ActivityActiveValue, _1);
+		long num = _0024Knb._0024MPD(StatisticalDataType.ActivityActiveValue, _1);
 		num += _1;
-		_0024kKb._0024XkD(StatisticalDataType.ActivityActiveValue, _1, num);
+		_0024Knb._0024NPD(StatisticalDataType.ActivityActiveValue, _1, num);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.AddActivityActiveValue, _1);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 	}
 
-	public void _0024pbe(int _1, int _1)
+	public void _0024bHe(int _1, int _1)
 	{
-		_0024lPB("GMAddActivityActiveValue, activityId={0}, addValue={1}", _1, _1);
-		_0024XyB(_1, _1);
+		_0024gQB("GMAddActivityActiveValue, activityId={0}, addValue={1}", _1, _1);
+		_0024WAc(_1, _1);
 	}
 
-	public void _0024Pbe()
+	public void _0024BHe()
 	{
 		ILBGamePlayerProcessingMissionBase ;
 		int _2;
 		foreach (ConfigDataMissionInfo item in ConfigDataLoader.Instance.GetAllMissionListByMissionType(MissionType.MissionType_SBSectReputationSeason))
 		{
-			_0024cSD(item.ID, out , out _2);
+			_0024TXD(item.ID, out , out _2);
 		}
 		foreach (ConfigDataMissionInfo item2 in ConfigDataLoader.Instance.GetAllMissionListByMissionType(MissionType.MissionType_SBSectReputationWeekly))
 		{
-			_0024cSD(item2.ID, out , out _2);
+			_0024TXD(item2.ID, out , out _2);
 		}
 	}
 
-	public DateTime _0024VRD()
+	public DateTime _0024nxD()
 	{
 		return DateTime.MaxValue;
 	}
 
-	protected bool _0024yyB()
+	protected bool _0024xAc()
 	{
-		return _0024VRD() <= m_compBasicCtxBase._0024Jpd();
+		return _0024nxD() <= m_compBasicCtxBase._0024NTd();
 	}
 
-	public bool _0024wRD()
+	public bool _0024NxD()
 	{
-		if (m_dcBase._0024Zve() == NoviceLevelMissionStatus.Opened)
+		if (m_dcBase._0024icE() == NoviceLevelMissionStatus.Opened)
 		{
-			return !_0024yyB();
+			return !_0024xAc();
 		}
 		return false;
 	}
 
-	protected bool _0024YyB(int _1)
+	protected bool _0024XAc(int _1)
 	{
-		if (!_0024wRD())
+		if (!_0024NxD())
 		{
 			return false;
 		}
 		int levelByMissionId = ConfigDataNoviceLevelMissionInfo.GetLevelByMissionId(_1);
-		if (m_compBasicCtxBase._0024VdD() < levelByMissionId)
+		if (m_compBasicCtxBase._0024uiD() < levelByMissionId)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024WRD(int _1, bool _1, out int _1)
+	public bool _0024oxD(int _1, bool _1, out int _1)
 	{
-		if (!_0024wRD())
+		if (!_0024NxD())
 		{
 			_1 = 4614;
 			return false;
@@ -1995,17 +1995,17 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			_1 = -33;
 			return false;
 		}
-		if (!_1 && !m_dcBase._0024CVe())
+		if (!_1 && !m_dcBase._0024lcE())
 		{
 			_1 = 4615;
 			return false;
 		}
-		if (m_dcBase._0024BVe() < _1)
+		if (m_dcBase._0024kcE() < _1)
 		{
 			_1 = 4616;
 			return false;
 		}
-		if (m_dcBase._0024DVe(_1, _1))
+		if (m_dcBase._0024mcE(_1, _1))
 		{
 			_1 = 4617;
 			return false;
@@ -2014,19 +2014,19 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return true;
 	}
 
-	protected void _0024zyB(int _1, bool _1)
+	protected void _0024yAc(int _1, bool _1)
 	{
-		m_dcBase._0024eVe(_1, _1);
+		m_dcBase._0024McE(_1, _1);
 	}
 
-	public bool _0024xRD(out int _1)
+	public bool _0024OxD(out int _1)
 	{
-		if (!_0024wRD())
+		if (!_0024NxD())
 		{
 			_1 = 7121;
 			return false;
 		}
-		if (m_dcBase._0024CVe())
+		if (m_dcBase._0024lcE())
 		{
 			_1 = 7122;
 			return false;
@@ -2035,113 +2035,113 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		return true;
 	}
 
-	public bool _0024qbe(int _1, out int _1)
+	public bool _0024cHe(int _1, out int _1)
 	{
-		if (!_0024wRD())
+		if (!_0024NxD())
 		{
 			_1 = 4614;
 			return false;
 		}
-		int num = m_dcBase._0024BVe();
-		_0024xyB(_1 - num);
+		int num = m_dcBase._0024kcE();
+		_0024wAc(_1 - num);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024Qbe(out int _1)
+	public bool _0024CHe(out int _1)
 	{
-		if (!_0024wRD())
+		if (!_0024NxD())
 		{
 			_1 = 4614;
 			return false;
 		}
-		_0024ZyB();
+		_0024YAc();
 		_1 = 0;
 		return true;
 	}
 
-	private void _0024ZyB()
+	private void _0024YAc()
 	{
-		m_dcBase._0024dVe();
+		m_dcBase._0024LcE();
 	}
 
-	public virtual void _0024rbe(ILBGamePlayerProcessingMissionBase _1)
+	public virtual void _0024dHe(ILBGamePlayerProcessingMissionBase _1)
 	{
-		m_dcBase._0024ove(_1._0024GBe());
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.MissionWaitForConfirm, _1._0024GBe()));
-		m_compEventPipeBase._0024anD(_1 as IGameEventPipeListener);
-		_0024lPB("OnMissionCompleteWait, userid={0}, missionId={1}", m_compBasicCtxBase._0024PeD(), _1._0024GBe());
-		_0024DYB(_1);
+		m_dcBase._0024WBE(_1._0024SHe());
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.MissionWaitForConfirm, _1._0024SHe()));
+		m_compEventPipeBase._0024qsD(_1 as IGameEventPipeListener);
+		_0024gQB("OnMissionCompleteWait, userid={0}, missionId={1}", m_compBasicCtxBase._0024ojD(), _1._0024SHe());
+		_0024Cbc(_1);
 	}
 
-	public virtual void _0024Rbe(ILBGamePlayerProcessingMissionBase _1, int _1)
+	public virtual void _0024DHe(ILBGamePlayerProcessingMissionBase _1, int _1)
 	{
-		int num = _1._0024HBe();
+		int num = _1._0024THe();
 		int num2 = _1 - num;
-		m_dcBase._0024Ove(_1._0024GBe(), _1);
-		_0024eYB(_1, _1, num2);
-		_0024lPB("OnMissionCompleteCondProgressUpdate, userid={0}, missionId={1} progress={2} addProgress={3}", m_compBasicCtxBase._0024PeD(), _1._0024GBe(), _1, num2);
+		m_dcBase._0024xBE(_1._0024SHe(), _1);
+		_0024dbc(_1, _1, num2);
+		_0024gQB("OnMissionCompleteCondProgressUpdate, userid={0}, missionId={1} progress={2} addProgress={3}", m_compBasicCtxBase._0024ojD(), _1._0024SHe(), _1, num2);
 	}
 
-	public virtual void _0024sbe(ILBGamePlayerProcessingMissionBase _1)
+	public virtual void _0024eHe(ILBGamePlayerProcessingMissionBase _1)
 	{
-		_0024lPB("OnMissionFail, id={0}", _1._0024GBe());
-		_0024mbe(_1._0024GBe());
-		_0024EYB(_1);
+		_0024gQB("OnMissionFail, id={0}", _1._0024SHe());
+		_0024yhe(_1._0024SHe());
+		_0024Dbc(_1);
 	}
 
-	public void _0024Sbe(int _1)
+	public void _0024EHe(int _1)
 	{
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(_1);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			_0024tbe(iLBGamePlayerProcessingMissionBase, null);
+			_0024fHe(iLBGamePlayerProcessingMissionBase, null);
 		}
 	}
 
-	protected virtual void _0024tbe(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
+	protected virtual void _0024fHe(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
 	{
-		_0024mbe(_1._0024GBe());
-		m_dcBase._0024pve(_1._0024GBe());
-		if (MissionHelper._0024ojb(_1._0024FBe().MissionType))
+		_0024yhe(_1._0024SHe());
+		m_dcBase._0024XBE(_1._0024SHe());
+		if (MissionHelper._0024Rjb(_1._0024RHe().MissionType))
 		{
-			m_dcBase._0024Uve(1);
+			m_dcBase._0024dcE(1);
 		}
-		_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new GameEventDefault(GameEventIdDefine.CompleteMission, _1._0024GBe()));
-		_0024fYB(_1, _1);
-		_0024Nbe(_1);
-		_0024lPB("OnMissionCompletedConfirm, userid={0}, missionId={1}", m_compBasicCtxBase._0024PeD(), _1._0024GBe());
+		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.CompleteMission, _1._0024SHe()));
+		_0024ebc(_1, _1);
+		_0024Zhe(_1);
+		_0024gQB("OnMissionCompletedConfirm, userid={0}, missionId={1}", m_compBasicCtxBase._0024ojD(), _1._0024SHe());
 	}
 
-	protected virtual void _0024Tbe(int _1)
+	protected virtual void _0024FHe(int _1)
 	{
 		List<ConfigDataMissionInfo> activateMissionListByAcceptCondType = ConfigDataLoader.Instance.GetActivateMissionListByAcceptCondType(MissionAcceptCondType.MissionAcceptCondType_PlayerLevel);
 		if (activateMissionListByAcceptCondType != null)
 		{
 			foreach (ConfigDataMissionInfo item in activateMissionListByAcceptCondType)
 			{
-				_0024cSD(item.ID, out var _, out var _);
+				_0024TXD(item.ID, out var _, out var _);
 			}
 		}
-		_0024WyB();
+		_0024VAc();
 	}
 
-	protected virtual void _0024ube()
+	protected virtual void _0024gHe()
 	{
-		_0024LyB();
+		_0024KAc();
 		foreach (ConfigDataMissionInfo activateMission in ConfigDataLoader.Instance.GetActivateMissionList())
 		{
-			if (MissionHelper._0024njb(activateMission.MissionType))
+			if (MissionHelper._0024Qjb(activateMission.MissionType))
 			{
-				_0024cSD(activateMission.ID, out var _, out var _);
+				_0024TXD(activateMission.ID, out var _, out var _);
 			}
 		}
-		m_dcBase._0024Vve(m_compBasicCtxBase._0024VdD());
-		m_dcBase._0024FVe(0);
-		m_dcBase._0024hVe();
+		m_dcBase._0024ecE(m_compBasicCtxBase._0024uiD());
+		m_dcBase._0024ocE(0);
+		m_dcBase._0024PcE();
 	}
 
-	protected void _0024aYB(GameFunctionType _1)
+	protected void _0024zAc(GameFunctionType _1)
 	{
 		List<ConfigDataMissionInfo> activateMissionListByAcceptCondType = ConfigDataLoader.Instance.GetActivateMissionListByAcceptCondType(MissionAcceptCondType.MissionAcceptCondType_GameFunctionOpen);
 		if (activateMissionListByAcceptCondType == null)
@@ -2150,11 +2150,11 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (ConfigDataMissionInfo item in activateMissionListByAcceptCondType)
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	protected void _0024AYB(int _1, bool _1)
+	protected void _0024ZAc(int _1, bool _1)
 	{
 		List<ConfigDataMissionInfo> activateMissionListByAcceptCondType = ConfigDataLoader.Instance.GetActivateMissionListByAcceptCondType(MissionAcceptCondType.MissionAcceptCondType_MonthCardValid);
 		if (activateMissionListByAcceptCondType == null)
@@ -2163,85 +2163,85 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 		}
 		foreach (ConfigDataMissionInfo item in activateMissionListByAcceptCondType)
 		{
-			_0024cSD(item.ID, out var _, out var _);
+			_0024TXD(item.ID, out var _, out var _);
 		}
 	}
 
-	protected virtual void _0024Ube(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
+	protected virtual void _0024GHe(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
 	{
 	}
 
-	protected virtual void _0024vbe(int _1, int _1)
+	protected virtual void _0024hHe(int _1, int _1)
 	{
-		m_dcBase._0024tve(_1, _1);
+		m_dcBase._0024BcE(_1, _1);
 	}
 
-	protected void _0024bYB(int _1, int _1)
+	protected void _0024abc(int _1, int _1)
 	{
-		m_dcBase._0024uve(_1, _1);
+		m_dcBase._0024CcE(_1, _1);
 	}
 
-	protected virtual void _0024Vbe(ILBOperationalActivityBase _1)
+	protected virtual void _0024HHe(ILBOperationalActivityBase _1)
 	{
-		switch (_1._0024eCe())
+		switch (_1._0024qIe())
 		{
 		case OperationalActivityType.OperationalActivityType_BattlePass:
-			_0024pyB(_1._0024dCe());
+			_0024oAc(_1._0024pIe());
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney:
-			_0024UyB();
+			_0024TAc();
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestivalLionDance:
-			_0024uyB();
+			_0024tAc();
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious:
-			_0024TyB();
+			_0024SAc();
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestival:
-			_0024lKb._0024JOD();
-			_0024Obe();
+			_0024Lnb._0024ZTD();
+			_0024AHe();
 			break;
 		case OperationalActivityType.OperationalActivityType_GuildConvene:
-			_0024VyB(_1._0024dCe(), _1: true);
+			_0024UAc(_1._0024pIe(), _1: true);
 			break;
 		}
 	}
 
-	private void _0024BYB(ILBOperationalActivityBase _1)
+	private void _0024Abc(ILBOperationalActivityBase _1)
 	{
-		if (ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(_1._0024dCe(), out var value))
+		if (ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(_1._0024pIe(), out var value))
 		{
 			foreach (int item in value)
 			{
-				_0024ibe(item);
+				_0024uhe(item);
 			}
 		}
-		switch (_1._0024eCe())
+		switch (_1._0024qIe())
 		{
 		case OperationalActivityType.OperationalActivityType_BattlePass:
-			_0024PyB(_1._0024dCe());
+			_0024OAc(_1._0024pIe());
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestival:
-			_0024Obe();
+			_0024AHe();
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney:
-			_0024Kbe(MissionType.MissionType_SpringFestivalMakeMoneyInfo);
+			_0024Whe(MissionType.MissionType_SpringFestivalMakeMoneyInfo);
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestivalLionDance:
-			_0024Kbe(MissionType.MissionType_SpringFestivalLionDance);
+			_0024Whe(MissionType.MissionType_SpringFestivalLionDance);
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious:
-			_0024Kbe(MissionType.MissionType_SpringFestivalWordsAuspicious);
+			_0024Whe(MissionType.MissionType_SpringFestivalWordsAuspicious);
 			break;
 		case OperationalActivityType.OperationalActivityType_GuildConvene:
-			_0024VyB(_1._0024dCe(), _1: true);
+			_0024UAc(_1._0024pIe(), _1: true);
 			break;
 		}
 	}
 
-	private void _0024cYB(ILBOperationalActivityBase _1)
+	private void _0024bbc(ILBOperationalActivityBase _1)
 	{
-		if (!ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(_1._0024dCe(), out var value))
+		if (!ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(_1._0024pIe(), out var value))
 		{
 			return;
 		}
@@ -2250,115 +2250,115 @@ public class GamePlayerCompMissionBase(IGamePlayerCompOwner _1) : GamePlayerComp
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item);
 			if (configDataMissionInfo != null && configDataMissionInfo.IsActivate != 0)
 			{
-				_0024cSD(item, out var _, out var _);
+				_0024TXD(item, out var _, out var _);
 			}
 		}
 	}
 
-	protected virtual void _0024wbe()
+	protected virtual void _0024iHe()
 	{
-		_0024myB();
+		_0024lAc();
 		foreach (ConfigDataMissionInfo activateMission in ConfigDataLoader.Instance.GetActivateMissionList())
 		{
-			if (MissionHelper._0024Njb(activateMission.MissionType))
+			if (MissionHelper._0024rjb(activateMission.MissionType))
 			{
-				_0024cSD(activateMission.ID, out var _, out var _);
+				_0024TXD(activateMission.ID, out var _, out var _);
 			}
 		}
 	}
 
-	protected void _0024CYB(ILBGamePlayerProcessingMissionBase _1, bool _1 = false)
+	protected void _0024Bbc(ILBGamePlayerProcessingMissionBase _1, bool _1 = false)
 	{
-		if (_0024nKb != null)
+		if (_0024Nnb != null)
 		{
-			_0024nKb(_1, _1);
+			_0024Nnb(_1, _1);
 		}
 	}
 
-	protected void _0024dYB()
+	protected void _0024cbc()
 	{
-		if (_0024NKb != null)
+		if (_0024onb != null)
 		{
-			_0024NKb();
+			_0024onb();
 		}
 	}
 
-	protected void _0024DYB(ILBGamePlayerProcessingMissionBase _1)
+	protected void _0024Cbc(ILBGamePlayerProcessingMissionBase _1)
 	{
-		if (_0024oKb != null)
+		if (_0024Onb != null)
 		{
-			_0024oKb(_1);
+			_0024Onb(_1);
 		}
 	}
 
-	protected void _0024eYB(ILBGamePlayerProcessingMissionBase _1, int _1, int _1)
+	protected void _0024dbc(ILBGamePlayerProcessingMissionBase _1, int _1, int _1)
 	{
-		if (_0024PKb != null)
+		if (_0024qnb != null)
 		{
-			_0024PKb(_1, _1, _1);
+			_0024qnb(_1, _1, _1);
 		}
 	}
 
-	protected void _0024EYB(ILBGamePlayerProcessingMissionBase _1)
+	protected void _0024Dbc(ILBGamePlayerProcessingMissionBase _1)
 	{
-		if (_0024pKb != null)
+		if (_0024Pnb != null)
 		{
-			_0024pKb(_1);
+			_0024Pnb(_1);
 		}
 	}
 
-	protected void _0024fYB(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
+	protected void _0024ebc(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
 	{
-		if (_0024OKb != null)
+		if (_0024pnb != null)
 		{
-			_0024OKb(_1, _1);
+			_0024pnb(_1, _1);
 		}
 	}
 
-	protected void _0024FYB(int _1, int _1)
+	protected void _0024Ebc(int _1, int _1)
 	{
-		if (_0024MKb != null)
+		if (_0024nnb != null)
 		{
-			_0024MKb(_1, _1);
+			_0024nnb(_1, _1);
 		}
 	}
 
-	public void _0024vRD(IEnumerable<GlobalMissionInfo> _1)
+	public void _0024MxD(IEnumerable<GlobalMissionInfo> _1)
 	{
 		foreach (GlobalMissionInfo item in _1)
 		{
-			if (_0024ZRD(item.Id))
+			if (_0024rxD(item.Id))
 			{
 				continue;
 			}
-			ILBGamePlayerProcessingMissionBase _2 = _0024URD(item.Id);
-			if (_2 == null || !_2._0024hBe())
+			ILBGamePlayerProcessingMissionBase _2 = _0024mxD(item.Id);
+			if (_2 == null || !_2._0024tHe())
 			{
-				if (_2 == null && !_0024cSD(item.Id, out _2, out var _3, _1: false))
+				if (_2 == null && !_0024TXD(item.Id, out _2, out var _3, _1: false))
 				{
-					_0024mPB("AcceptMission global failed, id={0} erreCode={1}", item.Id, _3);
+					_0024hQB("AcceptMission global failed, id={0} erreCode={1}", item.Id, _3);
 				}
-				if (_2 != null && _2._0024HBe() < item.Progress)
+				if (_2 != null && _2._0024THe() < item.Progress)
 				{
-					m_dcBase._0024Ove(_2._0024GBe(), item.Progress);
-					_0024lPB("global mission update progress, id={0} progress={1}", _2._0024GBe(), _2._0024HBe());
-					_2._0024kBe();
+					m_dcBase._0024xBE(_2._0024SHe(), item.Progress);
+					_0024gQB("global mission update progress, id={0} progress={1}", _2._0024SHe(), _2._0024THe());
+					_2._0024wHe();
 				}
 			}
 		}
 		foreach (ConfigDataMissionInfo config in ConfigDataLoader.Instance.GetAllGlobalMissionConfigs())
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(config.ID);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(config.ID);
 			if (iLBGamePlayerProcessingMissionBase != null && _1.FirstOrDefault((GlobalMissionInfo globalMissionInfo) => globalMissionInfo.Id == config.ID) == null)
 			{
-				_0024mbe(iLBGamePlayerProcessingMissionBase._0024GBe());
+				_0024yhe(iLBGamePlayerProcessingMissionBase._0024SHe());
 			}
 		}
 	}
 
-	protected int _0024gYB(int _1)
+	protected int _0024fbc(int _1)
 	{
-		int num = m_compBasicCtxBase._0024VdD();
+		int num = m_compBasicCtxBase._0024uiD();
 		ConfigDataLostExpRetrievalInfo configDataLostExpRetrievalInfo = null;
 		foreach (KeyValuePair<int, ConfigDataLostExpRetrievalInfo> item in ConfigDataLoader.Instance.GetAllConfigDataLostExpRetrievalInfo())
 		{

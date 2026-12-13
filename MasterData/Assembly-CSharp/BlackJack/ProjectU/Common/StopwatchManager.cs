@@ -34,36 +34,36 @@ public class StopwatchManager
 		public string log => $"[RuningTime - {_watchID:D2}] {_msg} {_time} ";
 	}
 
-	private static Dictionary<int, Stopwatch> _0024zx = new Dictionary<int, Stopwatch>(128);
+	private static Dictionary<int, Stopwatch> _0024cX = new Dictionary<int, Stopwatch>(128);
 
-	private static bool _0024Zx = false;
+	private static bool _0024CX = false;
 
-	private static List<Result> _0024aX = new List<Result>(512);
+	private static List<Result> _0024dX = new List<Result>(512);
 
-	public static void _0024tdb(int _1)
+	public static void _0024Udb(int _1)
 	{
-		if (_0024Zx)
+		if (_0024CX)
 		{
-			if (!_0024zx.TryGetValue(_1, out var value))
+			if (!_0024cX.TryGetValue(_1, out var value))
 			{
 				value = new Stopwatch();
-				_0024zx.Add(_1, value);
+				_0024cX.Add(_1, value);
 			}
 			value.Reset();
 			value.Start();
 		}
 	}
 
-	public static void _0024Tdb(int _1, string _1)
+	public static void _0024vdb(int _1, string _1)
 	{
-		if (_0024Zx && _0024zx.TryGetValue(_1, out var value))
+		if (_0024CX && _0024cX.TryGetValue(_1, out var value))
 		{
 			value.Stop();
-			_0024aX.Add(new Result(_1, _1, value.Elapsed.TotalSeconds));
+			_0024dX.Add(new Result(_1, _1, value.Elapsed.TotalSeconds));
 		}
 	}
 
-	private static int _0024udb(StatisticResult _1, StatisticResult _1)
+	private static int _0024Vdb(StatisticResult _1, StatisticResult _1)
 	{
 		if (!(_1._totalTime > _1._totalTime))
 		{
@@ -72,14 +72,14 @@ public class StopwatchManager
 		return -1;
 	}
 
-	public static void _0024Udb()
+	public static void _0024wdb()
 	{
-		if (!_0024Zx || _0024aX.Count == 0)
+		if (!_0024CX || _0024dX.Count == 0)
 		{
 			return;
 		}
 		Dictionary<string, List<double>> dictionary = new Dictionary<string, List<double>>();
-		foreach (Result item in _0024aX)
+		foreach (Result item in _0024dX)
 		{
 			string key = item.key;
 			if (!dictionary.TryGetValue(key, out var value))
@@ -106,25 +106,25 @@ public class StopwatchManager
 		list.Sort((StatisticResult statisticResult, StatisticResult statisticResult2) => (!(statisticResult._totalTime > statisticResult2._totalTime)) ? 1 : (-1));
 		string text = $"[Device:] {SystemInfo.deviceName},{SystemInfo.deviceModel},{SystemInfo.deviceType};\n[Processor:] {SystemInfo.processorType},{SystemInfo.processorFrequency}MHz,{SystemInfo.processorCount}Cores;\n[Memory:]{SystemInfo.systemMemorySize}MB;\n[MaxTextureSize:] {SystemInfo.maxTextureSize};\n[OperatingSystem:] {SystemInfo.operatingSystem};\n[Graphic:] {SystemInfo.graphicsDeviceName},{SystemInfo.graphicsDeviceType},{SystemInfo.graphicsMemorySize}MB";
 		Debug.Log(text);
-		_0024Vdb(Debug.Log, _0024aX, list);
+		_0024xdb(Debug.Log, _0024dX, list);
 		string text2 = string.Format("{0}{1}{2}_{3}{4:D2}{5:D2}_{6:D2}{7:D2}{8:D2}.log", Application.persistentDataPath, Path.AltDirectorySeparatorChar, "RunningTime", DateTime.Now.Year, DateTime.Now.Month, DateTime.Now.Day, DateTime.Now.Hour, DateTime.Now.Minute, DateTime.Now.Second);
 		StreamWriter streamWriter = new StreamWriter(text2);
 		streamWriter.WriteLine(text2);
 		streamWriter.WriteLine(text);
 		streamWriter.WriteLine();
-		_0024Vdb(streamWriter.WriteLine, _0024aX, list);
+		_0024xdb(streamWriter.WriteLine, _0024dX, list);
 		streamWriter.WriteLine();
 		streamWriter.WriteLine("File closed.");
 		streamWriter.Close();
-		_0024aX.Clear();
+		_0024dX.Clear();
 	}
 
-	public static void _0024vdb(bool _1 = true)
+	public static void _0024Wdb(bool _1 = true)
 	{
-		_0024Zx = _1;
+		_0024CX = _1;
 	}
 
-	private static void _0024Vdb(Action<string> _1, List<Result> _1, List<StatisticResult> _1)
+	private static void _0024xdb(Action<string> _1, List<Result> _1, List<StatisticResult> _1)
 	{
 		_1("--------------------- LOG ------------------------");
 		foreach (Result item in _1)

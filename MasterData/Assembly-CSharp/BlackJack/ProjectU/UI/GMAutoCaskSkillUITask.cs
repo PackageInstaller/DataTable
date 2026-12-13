@@ -103,21 +103,21 @@ public class GMAutoCaskSkillUITask : UITask
 		m_heroData.Clear();
 		m_fabaoData.Clear();
 		GMAutoCaskSkillInfo item = default;
-		foreach (IStaticActor item3 in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item3 in GameStaticVar.gamePlayer._0024QmD())
 		{
-			if (item3._0024QeC() != 199999999)
+			if (item3._0024MIC() != 199999999)
 			{
-				item.id = item3._0024QeC();
-				item.name = item3._0024mGd().Name;
+				item.id = item3._0024MIC();
+				item.name = item3._0024Old().Name;
 				item.state = false;
 				m_heroData.Add(item);
 			}
 		}
 		GMAutoCaskSkillInfo item2 = default;
-		foreach (IFaBaoActor item4 in GameStaticVar.gamePlayer._0024gnD())
+		foreach (IFaBaoActor item4 in GameStaticVar.gamePlayer._0024wsD())
 		{
-			item2.id = item4._0024vjC();
-			item2.name = item4._0024AKd().Name;
+			item2.id = item4._0024RNC();
+			item2.name = item4._0024Dpd().Name;
 			item2.state = false;
 			m_fabaoData.Add(item2);
 		}
@@ -237,7 +237,7 @@ public class GMAutoCaskSkillUITask : UITask
 		{
 			if (heroDatum.state)
 			{
-				list.Add(gamePlayer._0024ahD(heroDatum.id));
+				list.Add(gamePlayer._0024qmD(heroDatum.id));
 			}
 		}
 		List<IFaBaoActor> list2 = new List<IFaBaoActor>();
@@ -245,7 +245,7 @@ public class GMAutoCaskSkillUITask : UITask
 		{
 			if (fabaoDatum.state)
 			{
-				list2.Add(gamePlayer._0024GnD(fabaoDatum.id));
+				list2.Add(gamePlayer._0024WsD(fabaoDatum.id));
 			}
 		}
 		if (!list.IsNullOrEmpty() || !list2.IsNullOrEmpty())

@@ -4,75 +4,75 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompOwner
 {
-	IBattleCompBasicCtx _0024nyC();
+	IBattleCompBasicCtx _0024pCd();
 
-	IBattleCompController _0024NyC();
+	IBattleCompController _0024PCd();
 
-	IBattleCompProcessQueue _0024oyC();
+	IBattleCompProcessQueue _0024qCd();
 
-	IBattleCompMap _0024OyC();
+	IBattleCompMap _0024QCd();
 
-	IBattleCompActorContainer _0024pyC();
+	IBattleCompActorContainer _0024rCd();
 
-	IBattleCompFormationSetupBase _0024PyC();
+	IBattleCompFormationSetupBase _0024RCd();
 
-	IBattleCompCutscene _0024qyC();
+	IBattleCompCutscene _0024sCd();
 
-	IBattleCompEventTrigger _0024QyC();
+	IBattleCompEventTrigger _0024SCd();
 
-	IBattleCompEventPipe _0024ryC();
+	IBattleCompEventPipe _0024tCd();
 
-	IBattleCompFightBase _0024RyC();
+	IBattleCompFightBase _0024TCd();
 
-	IBattleCompRule _0024syC();
+	IBattleCompRule _0024uCd();
 
-	IBattleCompReferee _0024SyC();
+	IBattleCompReferee _0024UCd();
 
-	IBattleCompRecord _0024tyC();
+	IBattleCompRecord _0024vCd();
 
-	IBattleCompSceneActionHandler _0024TyC();
+	IBattleCompSceneActionHandler _0024VCd();
 
-	IBattleCompEventDispatcher _0024uyC();
+	IBattleCompEventDispatcher _0024wCd();
 
-	IBattleCompReplay _0024UyC();
+	IBattleCompReplay _0024WCd();
 
-	IBattleCompRebuild _0024vyC();
+	IBattleCompRebuild _0024xCd();
 
-	void _0024VyC();
+	void _0024XCd();
 
-	IBattleCompChoose _0024wyC();
+	IBattleCompChoose _0024yCd();
 
-	IBattleCompAchievement _0024WyC();
+	IBattleCompAchievement _0024YCd();
 
-	IBattleCompTreasureBox _0024xyC();
+	IBattleCompTreasureBox _0024zCd();
 
-	IBattleCompStat _0024XyC();
+	IBattleCompStat _0024ZCd();
 
-	IBattleCompAssist _0024yyC();
+	IBattleCompAssist _0024add();
 
-	IBattleCompTeamVote _0024YyC();
+	IBattleCompTeamVote _0024Add();
 
-	IBattleCompBanPick _0024zyC();
+	IBattleCompBanPick _0024bdd();
 
-	IBattleCompSouShenCardGroup _0024ZyC();
+	IBattleCompSouShenCardGroup _0024Bdd();
 
-	IBattleCompSouShenBattleEventPipe _0024aYC();
+	IBattleCompSouShenBattleEventPipe _0024cdd();
 
-	IBattleCompHpInherit _0024AYC();
+	IBattleCompHpInherit _0024Cdd();
 
-	IBattleCompFaBao _0024bYC();
+	IBattleCompFaBao _0024ddd();
 
-	IBattleCompPlayerEnv _0024BYC();
+	IBattleCompPlayerEnv _0024Ddd();
 
-	IBattleCompParticularBufProvider _0024cYC();
+	IBattleCompParticularBufProvider _0024edd();
 
-	BattleType _0024Qzc();
+	BattleType _0024MDC();
 
-	int _0024rzc(GameInitParamType _1);
+	int _0024nDC(GameInitParamType _1);
 
-	IBattleCompMoralePoint _0024CYC();
+	IBattleCompMoralePoint _0024Edd();
 
-	IBattleCompExploreLevel _0024dYC();
+	IBattleCompExploreLevel _0024fdd();
 
-	IBattleCompSelectBuf _0024DYC();
+	IBattleCompSelectBuf _0024Fdd();
 }

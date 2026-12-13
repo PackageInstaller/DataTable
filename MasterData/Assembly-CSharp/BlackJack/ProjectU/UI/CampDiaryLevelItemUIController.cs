@@ -64,15 +64,15 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 
 	private void SetWayPointEventInfo(ConfigDataWayPointEventInfo _1, bool _1 = true)
 	{
-		bool flag = m_playerContext.GamePlayer._0024LrD(_1.ID);
+		bool flag = m_playerContext.GamePlayer._0024dWD(_1.ID);
 		int _2 = 0;
-		bool flag2 = m_playerContext.GamePlayer._0024lrD(_1.ID, out _2);
+		bool flag2 = m_playerContext.GamePlayer._0024CWD(_1.ID, out _2);
 		m_panelState.SetToUIStateExtra("Chapter");
 		m_buttonGroup.SetActiveSafely(_1: false);
 		m_chapterNameText.color = m_color1;
 		if (flag2)
 		{
-			m_chapterNameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			m_chapterNameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 			m_labelImage.SetToUIStateExtra(_1 ? "Main" : "Branch");
 			if (flag)
 			{
@@ -87,9 +87,9 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 				return;
 			}
 			m_rewardBox.SetActiveSafely(_1: true);
-			m_numText.text = m_playerContext.GamePlayer._0024MrD(_1.ID).Count + "/" + configDataBattleSceneInfo.BattleTreasureBoxIds.Count;
+			m_numText.text = m_playerContext.GamePlayer._0024eWD(_1.ID).Count + "/" + configDataBattleSceneInfo.BattleTreasureBoxIds.Count;
 			m_rewardBox.onClick.RemoveAllListeners();
-			if (m_playerContext.GamePlayer._0024MrD(_1.ID).Count == 0)
+			if (m_playerContext.GamePlayer._0024eWD(_1.ID).Count == 0)
 			{
 				m_rewardBox.onClick.AddListener(() =>
 				{
@@ -115,9 +115,9 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 		}
 		CommonUIStateController component = m_buttonGroup.GetComponent<CommonUIStateController>();
 		m_rewardBox.SetActiveSafely(_1: false);
-		m_chapterNameText.text = ConfigDataUtils._0024kGb(configDataOperationInCamp.Title2StrKey);
+		m_chapterNameText.text = ConfigDataUtils._0024MGb(configDataOperationInCamp.Title2StrKey);
 		m_panelState.SetToUIStateExtra("Chapter");
-		if (m_playerContext.GamePlayer._0024cGD(_1.P1))
+		if (m_playerContext.GamePlayer._0024ALD(_1.P1))
 		{
 			m_labelImage.SetToUIStateExtra("Chat");
 			component.SetToUIStateExtra("Play");
@@ -127,7 +127,7 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 		m_chapterNameText.text = "----------";
 		m_chapterNameText.color = m_color2;
 		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024kkD(configDataOperationInCamp.DisappearCondition, out _2);
+		bool flag = m_playerContext.GamePlayer._0024aPD(configDataOperationInCamp.DisappearCondition, out _2);
 		component.SetActiveSafely(_1: false);
 		if (flag)
 		{
@@ -197,7 +197,7 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 	private void OnWayPointEventCb(ConfigDataWayPointEventInfo _1)
 	{
 		int wayPointId = _1.GetWayPointId();
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(wayPointId);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(wayPointId);
 		WayPointEventInfo info = new WayPointEventInfo(_1.ID, wayPointInfo);
 		Singleton<HappeningManager>.Instance.Happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, info, wayPointInfo, null, info.m_battleSceneId);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(info.m_battleSceneId);
@@ -205,13 +205,13 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 		string format;
 		if (string.IsNullOrEmpty(text))
 		{
-			format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_EventReviewTip1);
-			format = string.Format(format, ConfigDataUtils._0024kGb(_1.NameStrKey));
+			format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventReviewTip1);
+			format = string.Format(format, ConfigDataUtils._0024MGb(_1.NameStrKey));
 		}
 		else
 		{
-			format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ReViewWayPointEventTip);
-			format = string.Format(format, ConfigDataUtils._0024kGb(_1.NameStrKey), text);
+			format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ReViewWayPointEventTip);
+			format = string.Format(format, ConfigDataUtils._0024MGb(_1.NameStrKey), text);
 		}
 		MessageBox.Show(format, () =>
 		{
@@ -221,12 +221,12 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 
 	private void OnOperationCb(ConfigDataOperationInCamp _1)
 	{
-		if (!m_playerContext.GamePlayer._0024cGD(_1.ID))
+		if (!m_playerContext.GamePlayer._0024ALD(_1.ID))
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampDiaryTip3);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiaryTip3);
 			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataCurrencyInfo.Type2Data.get_Item(_1.ReCallCurrencyType);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCurrencyInfo.ID);
-			string arg = ((configDataItemInfo != null) ? ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey) : "");
+			string arg = ((configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : "");
 			MessageBox.Show(string.Format(format, arg, _1.ReCallCost), () =>
 			{
 				CheckMoneyOperation(_1);
@@ -240,7 +240,7 @@ public sealed class CampDiaryLevelItemUIController : UIControllerBase
 
 	private void CheckMoneyOperation(ConfigDataOperationInCamp _1)
 	{
-		if (!m_playerContext.GamePlayer._0024cGD(_1.ID))
+		if (!m_playerContext.GamePlayer._0024ALD(_1.ID))
 		{
 			if (UIUtility.IsCurrencyEnough(_1.ReCallCurrencyType, _1.ReCallCost))
 			{

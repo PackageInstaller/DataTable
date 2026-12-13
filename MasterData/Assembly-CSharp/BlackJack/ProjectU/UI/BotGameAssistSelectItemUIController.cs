@@ -85,7 +85,7 @@ public class BotGameAssistSelectItemUIController : UIControllerBase
 
 	private const int MaxSkillCount = 3;
 
-	public int CharId => m_charInfo._0024yfb();
+	public int CharId => m_charInfo._0024Zfb();
 
 	public string UserId => m_charInfo.UserId;
 
@@ -125,27 +125,27 @@ public class BotGameAssistSelectItemUIController : UIControllerBase
 	{
 		m_charInfo = _1;
 		m_userInfo = _1;
-		m_actor = StaticActor.Builder._0024UnB(m_charInfo.CharInfo) as StaticActor;
-		CharSimpleInfo charSimpleInfo = m_actor._0024OGD();
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charInfo._0024yfb());
+		m_actor = StaticActor.Builder._0024PoB(m_charInfo.CharInfo) as StaticActor;
+		CharSimpleInfo charSimpleInfo = m_actor._0024nLD();
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charInfo._0024Zfb());
 		if (configDataCharacterInfo != null)
 		{
 			m_charImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_charInfo.CharInfo.m_currentSkin));
 			ActorSignCareerCtrl.SetInfo(m_charInfo.CharInfo, m_propertyDummy);
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 			m_levelValueText.text = m_charInfo.CharInfo.m_level.ToString();
 		}
-		Rarity rarity = m_actor._0024IbC();
+		Rarity rarity = m_actor._0024EFC();
 		int charId = m_charInfo.CharInfo.m_charId;
 		UpdateQuality(rarity, charId);
 		UIUtility.SetCharacterRareBg(m_qualityImage, rarity, charId);
 		UpdateGodWeapon(charSimpleInfo);
 		Update3CFrame(charSimpleInfo);
-		m_starGroup.SetToUIStateExtra(m_actor._0024FbC().ToString());
+		m_starGroup.SetToUIStateExtra(m_actor._0024BFC().ToString());
 		UpdateSkillInfo(charSimpleInfo);
 		m_playerNameText.text = _1.UserInfoRT.Name;
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.UserInfoRT.EquipTitleId);
-		m_overallPowerText.text = m_actor._0024GfC().ToString();
+		m_overallPowerText.text = m_actor._0024dJC().ToString();
 		if (m_userInfo != null)
 		{
 			CommonUIStateController rankStateCtrl = m_rankStateCtrl;
@@ -165,7 +165,7 @@ public class BotGameAssistSelectItemUIController : UIControllerBase
 			rankStateCtrl.SetToUIStateExtra(text);
 			m_rankText.SetTextSafely(m_userInfo.Rank);
 		}
-		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(_1)));
+		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(_1)));
 	}
 
 	private void UpdateSkillInfo(CharSimpleInfo _1)
@@ -289,7 +289,7 @@ public class BotGameAssistSelectItemUIController : UIControllerBase
 		{
 			string userId = m_charInfo.UserId;
 			string arg = m_userInfo.UserInfoRT.Name;
-			int arg2 = m_charInfo._0024yfb();
+			int arg2 = m_charInfo._0024Zfb();
 			EventOnHelperSelect(userId, arg, arg2);
 		}
 	}

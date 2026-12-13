@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class DanmakuEntry
 {
 	[CompilerGenerated]
-	private string _0024ieA;
+	private string _0024leA;
 
 	[CompilerGenerated]
-	private string _0024IeA;
+	private string _0024LeA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ieA;
+			return _0024leA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ieA = value;
+			_0024leA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class DanmakuEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024IeA;
+			return _0024LeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IeA = value;
+			_0024LeA = value;
 		}
 	}
 }

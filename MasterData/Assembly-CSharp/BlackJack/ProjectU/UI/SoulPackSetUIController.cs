@@ -237,11 +237,11 @@ public sealed class SoulPackSetUIController : UIControllerBase
 		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_charId);
 		if (staticActor != null)
 		{
-			m_weaponInfo = staticActor._0024fid();
+			m_weaponInfo = staticActor._0024HMd();
 		}
 		if (CurrentSelectPlan != null)
 		{
-			CurrentSelectPlan = m_playerContext.GamePlayer._0024AvD(m_curPlanInstanceID);
+			CurrentSelectPlan = m_playerContext.GamePlayer._0024sae(m_curPlanInstanceID);
 		}
 	}
 
@@ -353,7 +353,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 
 	private void ShowSoulSetlist(bool _1 = false)
 	{
-		List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024ZUD();
+		List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024rae();
 		m_soulStonePackCountFromServer = Enumerable.Count(list);
 		m_bagItems.Clear();
 		m_itemCtrlList.Clear();
@@ -392,7 +392,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 				bool flag = false;
 				for (int i = 0; i < item.m_soulInstanceIds.Length; i++)
 				{
-					SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(item.m_soulInstanceIds[i]);
+					SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(item.m_soulInstanceIds[i]);
 					if (soulItemInfo != null && m_filterCtrl.CheckIsSelected(soulItemInfo.Config.SoulNameId))
 					{
 						flag = true;
@@ -407,7 +407,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			bool flag2 = false;
 			for (int j = 0; j < item.m_soulInstanceIds.Length; j++)
 			{
-				if (SoulFilterPlanFilterUIUtil.MatchSoulFilterPlan(m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(item.m_soulInstanceIds[j]), m_sortAndFilterCtrl.FilterPlanData.DicFilterValues))
+				if (SoulFilterPlanFilterUIUtil.MatchSoulFilterPlan(m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(item.m_soulInstanceIds[j]), m_sortAndFilterCtrl.FilterPlanData.DicFilterValues))
 				{
 					flag2 = true;
 					break;
@@ -431,7 +431,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			}
 			for (int l = 0; l < m_nofilterbagItems.get_Item(k).m_soulInstanceIds.Length; l++)
 			{
-				SoulItemInfo soulItemInfo2 = m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(m_nofilterbagItems.get_Item(k).m_soulInstanceIds[l]);
+				SoulItemInfo soulItemInfo2 = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(m_nofilterbagItems.get_Item(k).m_soulInstanceIds[l]);
 				if (soulItemInfo2 != null)
 				{
 					m_SetSoulItems.Add(soulItemInfo2);
@@ -547,7 +547,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 	public void UpdateSuitPropShow()
 	{
 		string text = "";
-		text = ((m_curActorPlan == null || m_curActorPlan.m_instanceId == 0) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip10) : m_curActorPlan.m_name);
+		text = ((m_curActorPlan == null || m_curActorPlan.m_instanceId == 0) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip10) : m_curActorPlan.m_name);
 		string text2 = "";
 		if (CurrentSelectPlan != null && CurrentSelectPlan != m_curActorPlan)
 		{
@@ -618,15 +618,15 @@ public sealed class SoulPackSetUIController : UIControllerBase
 	{
 		if (m_curActorPlan.m_instanceId == 0)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip11), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip11), () =>
 			{
 				BelongTask.Pause();
-				m_curActorPlanCache.m_name = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetDefName);
+				m_curActorPlanCache.m_name = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetDefName);
 				SoulPackSetBuildUITask.StartTask(null, BelongTask.CurrentIntent, m_charDataType, m_equipType);
 			}, () =>
 			{
 				OnSave();
-			}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_New), ConfigDataUtils._0024KGb(StringTableId.StringTableId_Save), MessageBoxType.Normal, _1: true);
+			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_New), ConfigDataUtils._0024nGb(StringTableId.StringTableId_Save), MessageBoxType.Normal, _1: true);
 		}
 		else
 		{
@@ -651,7 +651,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 		string text = string.Empty;
 		if (num != 0L)
 		{
-			SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(num);
+			SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(num);
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulItemInfo.Config.SoulNameId);
 			text = ConfigDataHelper.StringTableProvider.GetStringInDefaultStringTable(configDataSoulSuitInfo.NameStrKey);
 		}
@@ -661,7 +661,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			{
 				m_curActorPlan.m_name = text2;
 				int  = 0;
-				if (!m_playerContext.GamePlayer._0024CvD(m_curActorPlan, out ))
+				if (!m_playerContext.GamePlayer._0024uae(m_curActorPlan, out ))
 				{
 					TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 				}
@@ -699,7 +699,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 	{
 		if (CurrentSelectPlan != null && CurrentSelectPlan.m_instanceId != 0)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip4), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip4), () =>
 			{
 				SoulPlanDelReq();
 			}, () =>
@@ -716,7 +716,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			return;
 		}
 		int  = 0;
-		if (!m_playerContext.GamePlayer._0024dvD(CurrentSelectPlan.m_instanceId, out ))
+		if (!m_playerContext.GamePlayer._0024Uae(CurrentSelectPlan.m_instanceId, out ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			return;
@@ -762,7 +762,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			m_insertTipCtrl.Show(equipedSoulLst, SoulPlanApply, m_charDataType);
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip5), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip5), () =>
 		{
 			SoulPlanApply();
 		}, () =>
@@ -810,7 +810,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 	{
 		m_charId = m_weaponInfo.CharacterId;
 		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_charId);
-		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024mGd().GetCharacterHeadIconPath(staticActor._0024ReC()));
+		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
 	}
 
 	private void ShowSlotsInsertInfo(GameObject[] _1, long[] _1)
@@ -974,7 +974,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 
 	private void ShowProp()
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_weaponInfo.CharacterId)._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_weaponInfo.CharacterId)._0024gMd();
 		m_PropItems.ClearItem();
 		m_PropMap.Clear();
 		CollectProperty(source.Select((KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair) => keyValuePair.Value).ToList(), m_PropMap);
@@ -984,7 +984,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			m_PlanSouls.Clear();
 			for (int num = 0; num < CurrentSelectPlan.m_soulInstanceIds.Length; num++)
 			{
-				m_PlanSouls.Add(m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(CurrentSelectPlan.m_soulInstanceIds[num]));
+				m_PlanSouls.Add(m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(CurrentSelectPlan.m_soulInstanceIds[num]));
 			}
 			CollectProperty(m_PlanSouls, m_PropMap, _1: true);
 			flag = true;
@@ -1029,10 +1029,10 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulSuitProp);
 			if (configDataSoulSuitInfo != null)
 			{
-				string text = ConfigDataUtils._0024kGb(configDataSoulSuitInfo.NameStrKey);
+				string text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.NameStrKey);
 				m_nameText.text = text;
-				SoulUIUtil.ShowSuitText(m_suit2state, m_suit2Text, ConfigDataUtils._0024kGb(configDataSoulSuitInfo.TweDesStrKey),  >= 2);
-				SoulUIUtil.ShowSuitText(m_suit4state, m_suit4Text, ConfigDataUtils._0024kGb(configDataSoulSuitInfo.ThreeDesStrKey),  >= 3);
+				SoulUIUtil.ShowSuitText(m_suit2state, m_suit2Text, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.TweDesStrKey),  >= 2);
+				SoulUIUtil.ShowSuitText(m_suit4state, m_suit4Text, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey),  >= 3);
 			}
 		}
 		else
@@ -1045,7 +1045,7 @@ public sealed class SoulPackSetUIController : UIControllerBase
 	{
 		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_weaponInfo.CharacterId);
 		int  = 0;
-		int soulSuitProp = SoulUIUtil.GetSoulSuitProp((from keyValuePair in staticActor._0024Did()
+		int soulSuitProp = SoulUIUtil.GetSoulSuitProp((from keyValuePair in staticActor._0024gMd()
 			select keyValuePair.Value).ToList(), null, ref );
 		string text = null;
 		string text2 = null;
@@ -1055,10 +1055,10 @@ public sealed class SoulPackSetUIController : UIControllerBase
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulSuitProp);
 			if (configDataSoulSuitInfo != null)
 			{
-				string text3 = ConfigDataUtils._0024kGb(configDataSoulSuitInfo.NameStrKey);
+				string text3 = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.NameStrKey);
 				m_nameText.text = text3;
-				text = ConfigDataUtils._0024kGb(configDataSoulSuitInfo.TweDesStrKey);
-				text2 = ConfigDataUtils._0024kGb(configDataSoulSuitInfo.ThreeDesStrKey);
+				text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.TweDesStrKey);
+				text2 = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey);
 			}
 		}
 		m_sucCtrl.ShowPropModCompare(m_PropMap, , text, text2);
@@ -1102,28 +1102,28 @@ public sealed class SoulPackSetUIController : UIControllerBase
 		{
 			if (item.Key == PropertiesId.PropertiesId_AttackMult_S)
 			{
-				zero += staticActor._0024dJC() * item.Value.cur / new Fix64(10000);
-				zero2 += staticActor._0024dJC() * item.Value.next / new Fix64(10000);
+				zero += staticActor._0024ZNC() * item.Value.cur / new Fix64(10000);
+				zero2 += staticActor._0024ZNC() * item.Value.next / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_SpiritMult_S)
 			{
-				zero3 += staticActor._0024eJC() * item.Value.cur / new Fix64(10000);
-				zero4 += staticActor._0024eJC() * item.Value.next / new Fix64(10000);
+				zero3 += staticActor._0024AoC() * item.Value.cur / new Fix64(10000);
+				zero4 += staticActor._0024AoC() * item.Value.next / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_PhysicDefendMult_S)
 			{
-				zero5 += staticActor._0024DJC() * item.Value.cur / new Fix64(10000);
-				zero6 += staticActor._0024DJC() * item.Value.next / new Fix64(10000);
+				zero5 += staticActor._0024aoC() * item.Value.cur / new Fix64(10000);
+				zero6 += staticActor._0024aoC() * item.Value.next / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_MagicDefendMult_S)
 			{
-				zero7 += staticActor._0024EJC() * item.Value.cur / new Fix64(10000);
-				zero8 += staticActor._0024EJC() * item.Value.next / new Fix64(10000);
+				zero7 += staticActor._0024boC() * item.Value.cur / new Fix64(10000);
+				zero8 += staticActor._0024boC() * item.Value.next / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_HpMaxMult_S)
 			{
-				zero9 += staticActor._0024CJC() * item.Value.cur / new Fix64(10000);
-				zero10 += staticActor._0024CJC() * item.Value.next / new Fix64(10000);
+				zero9 += staticActor._0024zNC() * item.Value.cur / new Fix64(10000);
+				zero10 += staticActor._0024zNC() * item.Value.next / new Fix64(10000);
 			}
 		}
 		MergePropertyItem(PropertiesId.PropertiesId_AttackAdditional_S, _1, zero, zero2);

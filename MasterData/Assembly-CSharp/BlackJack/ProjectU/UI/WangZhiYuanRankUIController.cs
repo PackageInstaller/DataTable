@@ -97,7 +97,7 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 			}
 		}
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024kGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
 		m_rankTitle.SetTextSafely(text);
 		if (_1)
 		{
@@ -181,14 +181,14 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 	{
 		if (m_rankingListInfo != null && m_rankingListInfo.PlayerList != null)
 		{
-			RankingListPlayerInfo rankingListPlayerInfo = m_rankingListInfo.PlayerList.FirstOrDefault((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && rankingListPlayerInfo2.UserSummary.UserId == GameStaticVar.gamePlayer._0024PeD());
+			RankingListPlayerInfo rankingListPlayerInfo = m_rankingListInfo.PlayerList.FirstOrDefault((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && rankingListPlayerInfo2.UserSummary.UserId == GameStaticVar.gamePlayer._0024ojD());
 			if (rankingListPlayerInfo == null)
 			{
 				rankingListPlayerInfo = new RankingListPlayerInfo
 				{
 					UserSummary = new UserSummary
 					{
-						UserId = GameStaticVar.gamePlayer._0024PeD()
+						UserId = GameStaticVar.gamePlayer._0024ojD()
 					}
 				};
 			}
@@ -232,7 +232,7 @@ public class WangZhiYuanRankUIController : AbyssChallengeRankingListUIController
 		{
 			Debug.LogWarning($"WangZhiYuanRankUIController {RankingListType.RankingListType_AbyssReappearDamage} PlayerClick userSummary Error index={_1}");
 		}
-		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024PeD()))
+		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD()))
 		{
 			GuildBattleMainUIUtil.ShowPlayerSimpleInfoUITask(playerSummaryInfo.UserId);
 		}

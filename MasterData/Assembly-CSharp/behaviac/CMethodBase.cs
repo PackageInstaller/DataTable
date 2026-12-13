@@ -35,12 +35,12 @@ public class CMethodBase
 		return _0024Pe;
 	}
 
-	public virtual bool _0024Kuc()
+	public virtual bool _0024GYc()
 	{
 		return false;
 	}
 
-	public virtual CMethodBase _0024luc()
+	public virtual CMethodBase _0024hYc()
 	{
 		return new CMethodBase(this);
 	}

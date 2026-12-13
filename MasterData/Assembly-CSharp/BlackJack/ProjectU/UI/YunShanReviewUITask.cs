@@ -130,7 +130,7 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		m_levelList.Clear();
 		foreach (ConfigDataYunShanEventInfo value in ConfigDataLoader.Instance.GetAllConfigDataYunShanEventInfo().Values)
 		{
-			if (value.Area == m_curAreaId && value.IsMaster && GameStaticVar.gamePlayer._0024fAD(entryId, value.ID))
+			if (value.Area == m_curAreaId && value.IsMaster && GameStaticVar.gamePlayer._0024DFD(entryId, value.ID))
 			{
 				m_levelList.Add(value.ID);
 			}
@@ -178,7 +178,7 @@ public class YunShanReviewUITask(string _1) : UITask(typeof(YunShanReviewUITask)
 		if (configDataYunShanEventInfo.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Battle)
 		{
 			Singleton<HappeningManager>.Instance.StartHappening(BattleType.BattleType_YunShanReview, configDataYunShanEventInfo.Param, ConfigDataLoader.Instance.GetConfigDataDialogueInfo(configDataYunShanEventInfo.DialogBeforeId));
-			GameStaticVar.gamePlayer._0024Hfd(BattleType.BattleType_YunShanReview, configDataYunShanAreaInfo.EntryId, _1, configDataYunShanEventInfo.Param);
+			GameStaticVar.gamePlayer._0024JJd(BattleType.BattleType_YunShanReview, configDataYunShanAreaInfo.EntryId, _1, configDataYunShanEventInfo.Param);
 		}
 		else if (configDataYunShanEventInfo.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Dialogue)
 		{

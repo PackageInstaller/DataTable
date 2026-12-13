@@ -36,7 +36,7 @@ public class GuildBattleStageItemController : ScrollItemBaseUIController
 		{
 			m_items.get_Item(j).SetActiveSafely(_1: false);
 		}
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleBattle);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattle);
 		m_stageTxt.text = string.Format(format, UIUtility.GetSingleChineseNumber((int)(_1.Stage - 4)));
 	}
 }

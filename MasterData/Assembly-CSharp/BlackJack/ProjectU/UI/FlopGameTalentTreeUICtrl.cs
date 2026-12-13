@@ -86,7 +86,7 @@ public class FlopGameTalentTreeUICtrl : UIControllerBase
 	public void InitCurrencyViews()
 	{
 		m_currencyItemIds.Clear();
-		m_currencyItemIds.Add(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_TearlessGateTalentMaterial));
+		m_currencyItemIds.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateTalentMaterial));
 		m_currencyItemsUICtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyRoot);
 	}
 

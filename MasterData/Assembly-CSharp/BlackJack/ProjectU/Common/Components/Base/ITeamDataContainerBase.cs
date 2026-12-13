@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ITeamDataContainerBase
 {
-	bool _0024JcE();
+	bool _0024sIE();
 
-	void _0024kcE(bool _1);
+	void _0024SIE(bool _1);
 }

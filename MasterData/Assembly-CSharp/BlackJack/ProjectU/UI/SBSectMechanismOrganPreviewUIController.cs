@@ -39,7 +39,7 @@ public class SBSectMechanismOrganPreviewUIController : UIControllerBase
 			m_id = _1;
 			m_selectedObj.SetActiveSafely(_1 == _1);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			m_name.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey);
+			m_name.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
 		}
 
 		private void OnButtonClick()
@@ -103,15 +103,15 @@ public class SBSectMechanismOrganPreviewUIController : UIControllerBase
 			featureTabItemUIController.UpdateItem(item, _1);
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectOrganFeatureLopTip), _1);
+		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganFeatureLopTip), _1);
 		stringBuilder.AppendFormat("<color=#{0}>", (_1 >= _1) ? "3EA13BFF" : "FD4C4CFF");
 		stringBuilder.Append("(");
-		stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectOrganLevelTip), _1);
+		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganLevelTip), _1);
 		stringBuilder.Append(")");
 		stringBuilder.Append("</color>");
 		m_requestText.text = stringBuilder.ToString();
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-		m_skillDescText.SetContentText(ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey));
+		m_skillDescText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
 	}
 
 	private void OnFeatureTabItemClick(int _1)

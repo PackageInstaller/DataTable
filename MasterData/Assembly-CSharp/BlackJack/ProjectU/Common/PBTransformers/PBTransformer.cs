@@ -14,9 +14,9 @@ namespace BlackJack.ProjectU.Common.PBTransformers;
 
 public static class PBTransformer
 {
-	private static readonly DateTime _0024oab = new DateTime(1970, 1, 1, 0, 0, 0, DateTimeKind.Utc);
+	private static readonly DateTime _0024Jcb = new DateTime(1970, 1, 1, 0, 0, 0, DateTimeKind.Utc);
 
-	public static AbyssReappearLevelInfo _0024Svb(ProAbyssReappearLevelInfo _1)
+	public static AbyssReappearLevelInfo _0024xvb(ProAbyssReappearLevelInfo _1)
 	{
 		return new AbyssReappearLevelInfo(_1.LevelId)
 		{
@@ -26,7 +26,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProAbyssReappearLevelInfo _0024tvb(AbyssReappearLevelInfo _1)
+	public static ProAbyssReappearLevelInfo _0024Xvb(AbyssReappearLevelInfo _1)
 	{
 		return new ProAbyssReappearLevelInfo
 		{
@@ -37,29 +37,29 @@ public static class PBTransformer
 		};
 	}
 
-	public static AbyssReappearLevelCompletedInfo _0024Tvb(ProAbyssReappearLevelCompletedInfo _1)
+	public static AbyssReappearLevelCompletedInfo _0024yvb(ProAbyssReappearLevelCompletedInfo _1)
 	{
 		AbyssReappearLevelCompletedInfo abyssReappearLevelCompletedInfo = new AbyssReappearLevelCompletedInfo();
 		foreach (ProCharSimpleInfo completedTopDamageCharInfo in _1.CompletedTopDamageCharInfos)
 		{
-			CharSimpleInfo item = _0024iXb(completedTopDamageCharInfo);
+			CharSimpleInfo item = _0024NXb(completedTopDamageCharInfo);
 			abyssReappearLevelCompletedInfo.CompletedTopDamageCharInfos.Add(item);
 		}
 		return abyssReappearLevelCompletedInfo;
 	}
 
-	public static ProAbyssReappearLevelCompletedInfo _0024uvb(AbyssReappearLevelCompletedInfo _1)
+	public static ProAbyssReappearLevelCompletedInfo _0024Yvb(AbyssReappearLevelCompletedInfo _1)
 	{
 		ProAbyssReappearLevelCompletedInfo proAbyssReappearLevelCompletedInfo = new ProAbyssReappearLevelCompletedInfo();
 		foreach (CharSimpleInfo completedTopDamageCharInfo in _1.CompletedTopDamageCharInfos)
 		{
-			ProCharSimpleInfo item = _0024IXb(completedTopDamageCharInfo);
+			ProCharSimpleInfo item = _0024oXb(completedTopDamageCharInfo);
 			proAbyssReappearLevelCompletedInfo.CompletedTopDamageCharInfos.Add(item);
 		}
 		return proAbyssReappearLevelCompletedInfo;
 	}
 
-	public static AbysslChallengeOpenLevelInfo _0024Uvb(ProAbysslChallengeOpenLevelInfo _1)
+	public static AbysslChallengeOpenLevelInfo _0024zvb(ProAbysslChallengeOpenLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -73,7 +73,7 @@ public static class PBTransformer
 		return abysslChallengeOpenLevelInfo;
 	}
 
-	public static ProAbysslChallengeOpenLevelInfo _0024vvb(AbysslChallengeOpenLevelInfo _1)
+	public static ProAbysslChallengeOpenLevelInfo _0024Zvb(AbysslChallengeOpenLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -87,33 +87,33 @@ public static class PBTransformer
 		return proAbysslChallengeOpenLevelInfo;
 	}
 
-	public static AbysslChallengeLevelCompletedInfo _0024Vvb(ProAbysslChallengeLevelCompletedInfo _1)
+	public static AbysslChallengeLevelCompletedInfo _0024aVb(ProAbysslChallengeLevelCompletedInfo _1)
 	{
 		AbysslChallengeLevelCompletedInfo abysslChallengeLevelCompletedInfo = new AbysslChallengeLevelCompletedInfo();
 		foreach (ProCharSimpleInfo completedTopDamageCharInfo in _1.CompletedTopDamageCharInfos)
 		{
-			abysslChallengeLevelCompletedInfo.CompletedCharSimpleInfos.Add(_0024iXb(completedTopDamageCharInfo));
+			abysslChallengeLevelCompletedInfo.CompletedCharSimpleInfos.Add(_0024NXb(completedTopDamageCharInfo));
 		}
 		foreach (ProAbysslChallengeCompletedTopDamageCharInfos oldCompletedTopDamageCharInfo in _1.OldCompletedTopDamageCharInfos)
 		{
 			List<CharSimpleInfo> list = new List<CharSimpleInfo>();
 			foreach (ProCharSimpleInfo charInfo in oldCompletedTopDamageCharInfo.CharInfos)
 			{
-				CharSimpleInfo item = _0024iXb(charInfo);
+				CharSimpleInfo item = _0024NXb(charInfo);
 				list.Add(item);
 			}
 			abysslChallengeLevelCompletedInfo.OldCompletedCharSimpleInfos.set_Item(oldCompletedTopDamageCharInfo.RankIndex, list);
 		}
 		foreach (ProPlayerTeamBattleFormationReInforceItem reInforceSkill in _1.ReInforceSkills)
 		{
-			abysslChallengeLevelCompletedInfo.ReInforceSkills.Add(_0024Mwb(reInforceSkill));
+			abysslChallengeLevelCompletedInfo.ReInforceSkills.Add(_0024swb(reInforceSkill));
 		}
 		foreach (ProAbysslChallengeCompletedTopDamageReInforceSkills oldReInforceSkill in _1.OldReInforceSkills)
 		{
 			List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 			foreach (ProPlayerTeamBattleFormationReInforceItem reInforceSkill2 in oldReInforceSkill.ReInforceSkills)
 			{
-				PlayerTeamBattleFormationInfo.ReInforceItem item2 = _0024Mwb(reInforceSkill2);
+				PlayerTeamBattleFormationInfo.ReInforceItem item2 = _0024swb(reInforceSkill2);
 				list2.Add(item2);
 			}
 			abysslChallengeLevelCompletedInfo.OldReInforceSkills.set_Item(oldReInforceSkill.RankIndex, list2);
@@ -122,12 +122,12 @@ public static class PBTransformer
 		return abysslChallengeLevelCompletedInfo;
 	}
 
-	public static ProAbysslChallengeLevelCompletedInfo _0024wvb(AbysslChallengeLevelCompletedInfo _1)
+	public static ProAbysslChallengeLevelCompletedInfo _0024AVb(AbysslChallengeLevelCompletedInfo _1)
 	{
 		ProAbysslChallengeLevelCompletedInfo proAbysslChallengeLevelCompletedInfo = new ProAbysslChallengeLevelCompletedInfo();
 		foreach (CharSimpleInfo completedCharSimpleInfo in _1.CompletedCharSimpleInfos)
 		{
-			proAbysslChallengeLevelCompletedInfo.CompletedTopDamageCharInfos.Add(_0024IXb(completedCharSimpleInfo));
+			proAbysslChallengeLevelCompletedInfo.CompletedTopDamageCharInfos.Add(_0024oXb(completedCharSimpleInfo));
 		}
 		foreach (KeyValuePair<int, List<CharSimpleInfo>> oldCompletedCharSimpleInfo in _1.OldCompletedCharSimpleInfos)
 		{
@@ -135,13 +135,13 @@ public static class PBTransformer
 			proAbysslChallengeCompletedTopDamageCharInfos.RankIndex = oldCompletedCharSimpleInfo.Key;
 			foreach (CharSimpleInfo item in oldCompletedCharSimpleInfo.Value)
 			{
-				proAbysslChallengeCompletedTopDamageCharInfos.CharInfos.Add(_0024IXb(item));
+				proAbysslChallengeCompletedTopDamageCharInfos.CharInfos.Add(_0024oXb(item));
 			}
 			proAbysslChallengeLevelCompletedInfo.OldCompletedTopDamageCharInfos.Add(proAbysslChallengeCompletedTopDamageCharInfos);
 		}
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem reInforceSkill in _1.ReInforceSkills)
 		{
-			proAbysslChallengeLevelCompletedInfo.ReInforceSkills.Add(_0024nwb(reInforceSkill));
+			proAbysslChallengeLevelCompletedInfo.ReInforceSkills.Add(_0024Swb(reInforceSkill));
 		}
 		foreach (KeyValuePair<int, List<PlayerTeamBattleFormationInfo.ReInforceItem>> oldReInforceSkill in _1.OldReInforceSkills)
 		{
@@ -149,7 +149,7 @@ public static class PBTransformer
 			proAbysslChallengeCompletedTopDamageReInforceSkills.RankIndex = oldReInforceSkill.Key;
 			foreach (PlayerTeamBattleFormationInfo.ReInforceItem item2 in oldReInforceSkill.Value)
 			{
-				proAbysslChallengeCompletedTopDamageReInforceSkills.ReInforceSkills.Add(_0024nwb(item2));
+				proAbysslChallengeCompletedTopDamageReInforceSkills.ReInforceSkills.Add(_0024Swb(item2));
 			}
 			proAbysslChallengeLevelCompletedInfo.OldReInforceSkills.Add(proAbysslChallengeCompletedTopDamageReInforceSkills);
 		}
@@ -157,7 +157,7 @@ public static class PBTransformer
 		return proAbysslChallengeLevelCompletedInfo;
 	}
 
-	public static AbyssChallengeRoundGlobalInfo _0024Wvb(ProAbyssChallengeRoundGlobalInfo _1)
+	public static AbyssChallengeRoundGlobalInfo _0024bVb(ProAbyssChallengeRoundGlobalInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -194,7 +194,7 @@ public static class PBTransformer
 		return abyssChallengeRoundGlobalInfo;
 	}
 
-	public static ProAbyssChallengeRoundGlobalInfo _0024xvb(AbyssChallengeRoundGlobalInfo _1)
+	public static ProAbyssChallengeRoundGlobalInfo _0024BVb(AbyssChallengeRoundGlobalInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -241,7 +241,7 @@ public static class PBTransformer
 		return proAbyssChallengeRoundGlobalInfo;
 	}
 
-	public static AbyssChallengeRoundInfo _0024Xvb(ProAbyssChallengeCurRoundInfo _1)
+	public static AbyssChallengeRoundInfo _0024cVb(ProAbyssChallengeCurRoundInfo _1)
 	{
 		if (_1 == null || _1.BaseInfo == null)
 		{
@@ -278,13 +278,13 @@ public static class PBTransformer
 		abyssChallengeRoundInfo.FirstHalfRewardGet = _1.FirstHalfRewardGet;
 		foreach (ProCharSimpleInfo firstHalfCharSimpleInfo in _1.FirstHalfCharSimpleInfos)
 		{
-			CharSimpleInfo item2 = _0024iXb(firstHalfCharSimpleInfo);
+			CharSimpleInfo item2 = _0024NXb(firstHalfCharSimpleInfo);
 			abyssChallengeRoundInfo.FirstHalfCharSimpleInfos.Add(item2);
 		}
 		abyssChallengeRoundInfo.FirstHalfAchievementIds.AddRange(_1.FirstHalfAchievementIds);
 		abyssChallengeRoundInfo.SecondTopDamage = _1.SecondTopDamage;
 		abyssChallengeRoundInfo.SecondFormationCharIds.AddRange(_1.SecondFormationCharIds);
-		abyssChallengeRoundInfo.SecondCompetedInfo = _0024Yvb(_1.SecondCompetedInfo);
+		abyssChallengeRoundInfo.SecondCompetedInfo = _0024dVb(_1.SecondCompetedInfo);
 		abyssChallengeRoundInfo.WeekSweepTimes = _1.WeekSweepTimes;
 		abyssChallengeRoundInfo.TotalSweepTimes = _1.TotalSweepTimes;
 		abyssChallengeRoundInfo.SweepRewardNum = _1.SweepRewardNum;
@@ -292,25 +292,25 @@ public static class PBTransformer
 		return abyssChallengeRoundInfo;
 	}
 
-	public static ProAbyssChallengeCurRoundInfo _0024yvb(AbyssChallengeRoundInfo _1)
+	public static ProAbyssChallengeCurRoundInfo _0024CVb(AbyssChallengeRoundInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
 		ProAbyssChallengeCurRoundInfo proAbyssChallengeCurRoundInfo = new ProAbyssChallengeCurRoundInfo();
-		proAbyssChallengeCurRoundInfo.BaseInfo = _0024xvb(_1);
+		proAbyssChallengeCurRoundInfo.BaseInfo = _0024BVb(_1);
 		proAbyssChallengeCurRoundInfo.FirstHalfPass = _1.FirstHalfPass;
 		proAbyssChallengeCurRoundInfo.FirstHalfRewardGet = _1.FirstHalfRewardGet;
 		foreach (CharSimpleInfo firstHalfCharSimpleInfo in _1.FirstHalfCharSimpleInfos)
 		{
-			ProCharSimpleInfo item = _0024IXb(firstHalfCharSimpleInfo);
+			ProCharSimpleInfo item = _0024oXb(firstHalfCharSimpleInfo);
 			proAbyssChallengeCurRoundInfo.FirstHalfCharSimpleInfos.Add(item);
 		}
 		proAbyssChallengeCurRoundInfo.FirstHalfAchievementIds.AddRange(_1.FirstHalfAchievementIds);
 		proAbyssChallengeCurRoundInfo.SecondTopDamage = _1.SecondTopDamage;
 		proAbyssChallengeCurRoundInfo.SecondFormationCharIds.AddRange(_1.SecondFormationCharIds);
-		proAbyssChallengeCurRoundInfo.SecondCompetedInfo = _0024zvb(_1.SecondCompetedInfo);
+		proAbyssChallengeCurRoundInfo.SecondCompetedInfo = _0024DVb(_1.SecondCompetedInfo);
 		proAbyssChallengeCurRoundInfo.WeekSweepTimes = _1.WeekSweepTimes;
 		proAbyssChallengeCurRoundInfo.TotalSweepTimes = _1.TotalSweepTimes;
 		proAbyssChallengeCurRoundInfo.SweepRewardNum = _1.SweepRewardNum;
@@ -318,35 +318,35 @@ public static class PBTransformer
 		return proAbyssChallengeCurRoundInfo;
 	}
 
-	public static AbysslChallengeNewHardCompletedInfo _0024Yvb(ProAbysslChallengeNewHardCompletedInfo _1)
+	public static AbysslChallengeNewHardCompletedInfo _0024dVb(ProAbysslChallengeNewHardCompletedInfo _1)
 	{
 		AbysslChallengeNewHardCompletedInfo abysslChallengeNewHardCompletedInfo = new AbysslChallengeNewHardCompletedInfo();
 		foreach (ProCharSimpleInfo charSimpleInfo in _1.CharSimpleInfos)
 		{
-			abysslChallengeNewHardCompletedInfo.CharSimpleInfos.Add(_0024iXb(charSimpleInfo));
+			abysslChallengeNewHardCompletedInfo.CharSimpleInfos.Add(_0024NXb(charSimpleInfo));
 		}
 		foreach (ProPlayerTeamBattleFormationReInforceItem reInforceSkill in _1.ReInforceSkills)
 		{
-			abysslChallengeNewHardCompletedInfo.ReInforceSkills.Add(_0024Mwb(reInforceSkill));
+			abysslChallengeNewHardCompletedInfo.ReInforceSkills.Add(_0024swb(reInforceSkill));
 		}
 		return abysslChallengeNewHardCompletedInfo;
 	}
 
-	public static ProAbysslChallengeNewHardCompletedInfo _0024zvb(AbysslChallengeNewHardCompletedInfo _1)
+	public static ProAbysslChallengeNewHardCompletedInfo _0024DVb(AbysslChallengeNewHardCompletedInfo _1)
 	{
 		ProAbysslChallengeNewHardCompletedInfo proAbysslChallengeNewHardCompletedInfo = new ProAbysslChallengeNewHardCompletedInfo();
 		foreach (CharSimpleInfo charSimpleInfo in _1.CharSimpleInfos)
 		{
-			proAbysslChallengeNewHardCompletedInfo.CharSimpleInfos.Add(_0024IXb(charSimpleInfo));
+			proAbysslChallengeNewHardCompletedInfo.CharSimpleInfos.Add(_0024oXb(charSimpleInfo));
 		}
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem reInforceSkill in _1.ReInforceSkills)
 		{
-			proAbysslChallengeNewHardCompletedInfo.ReInforceSkills.Add(_0024nwb(reInforceSkill));
+			proAbysslChallengeNewHardCompletedInfo.ReInforceSkills.Add(_0024Swb(reInforceSkill));
 		}
 		return proAbysslChallengeNewHardCompletedInfo;
 	}
 
-	public static ActivityCampUnitInfo _0024Zvb(ProActivityCampInfo _1)
+	public static ActivityCampUnitInfo _0024eVb(ProActivityCampInfo _1)
 	{
 		return new ActivityCampUnitInfo(_1.Id)
 		{
@@ -356,7 +356,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProActivityCampInfo _0024aVb(ActivityCampUnitInfo _1)
+	public static ProActivityCampInfo _0024EVb(ActivityCampUnitInfo _1)
 	{
 		return new ProActivityCampInfo
 		{
@@ -367,7 +367,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ActivityOperationInCampInfo _0024AVb(ProActivityOperationInfo _1)
+	public static ActivityOperationInCampInfo _0024fVb(ProActivityOperationInfo _1)
 	{
 		return new ActivityOperationInCampInfo(_1.OperationId)
 		{
@@ -376,7 +376,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProActivityOperationInfo _0024bVb(ActivityOperationInCampInfo _1)
+	public static ProActivityOperationInfo _0024FVb(ActivityOperationInCampInfo _1)
 	{
 		return new ProActivityOperationInfo
 		{
@@ -386,7 +386,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ArenaPlayerInfo _0024BVb(ProArenaPlayerInfo _1)
+	public static ArenaPlayerInfo _0024gVb(ProArenaPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -423,7 +423,7 @@ public static class PBTransformer
 		arenaPlayerInfo.MineRank = _1.MineRank;
 		foreach (ProArenaCharActionInfo attackActionInfo in _1.AttackActionInfos)
 		{
-			arenaPlayerInfo.AttackCharActionInfos.Add(_0024DVb(attackActionInfo));
+			arenaPlayerInfo.AttackCharActionInfos.Add(_0024iVb(attackActionInfo));
 		}
 		arenaPlayerInfo.CompletedAchievementIds.AddRange(_1.CompletedAchievementIds);
 		foreach (ProDictionary defendAchievementId2SuccessTime in _1.DefendAchievementId2SuccessTimes)
@@ -432,16 +432,16 @@ public static class PBTransformer
 		}
 		foreach (ProArenaDefensiveInfo defensiveInfo in _1.DefensiveInfos)
 		{
-			arenaPlayerInfo.BattleMap2Defensive.set_Item(defensiveInfo.ArenaBattleId, _0024CVb(defensiveInfo));
+			arenaPlayerInfo.BattleMap2Defensive.set_Item(defensiveInfo.ArenaBattleId, _0024hVb(defensiveInfo));
 		}
 		foreach (ProArenaPlayerSimpleInfo opponent in _1.Opponents)
 		{
-			arenaPlayerInfo.Opponents.Add(_0024gVb(opponent));
+			arenaPlayerInfo.Opponents.Add(_0024KVb(opponent));
 		}
 		return arenaPlayerInfo;
 	}
 
-	public static ProArenaPlayerInfo _0024cVb(ArenaPlayerInfo _1)
+	public static ProArenaPlayerInfo _0024GVb(ArenaPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -478,7 +478,7 @@ public static class PBTransformer
 		proArenaPlayerInfo.MineRank = _1.MineRank;
 		foreach (ArenaPlayerCharActionInfo attackCharActionInfo in _1.AttackCharActionInfos)
 		{
-			proArenaPlayerInfo.AttackActionInfos.Add(_0024eVb(attackCharActionInfo));
+			proArenaPlayerInfo.AttackActionInfos.Add(_0024IVb(attackCharActionInfo));
 		}
 		proArenaPlayerInfo.CompletedAchievementIds.AddRange(proArenaPlayerInfo.CompletedAchievementIds);
 		foreach (KeyValuePair<int, int> defendMapId2SuccessTime in _1.DefendMapId2SuccessTimes)
@@ -492,40 +492,40 @@ public static class PBTransformer
 		}
 		foreach (ArenaPlayerSimpleInfo opponent in _1.Opponents)
 		{
-			proArenaPlayerInfo.Opponents.Add(_0024FVb(opponent));
+			proArenaPlayerInfo.Opponents.Add(_0024kVb(opponent));
 		}
 		foreach (KeyValuePair<int, ArenaDefensiveInfo> item2 in _1.BattleMap2Defensive)
 		{
-			proArenaPlayerInfo.DefensiveInfos.Add(_0024dVb(item2.Value));
+			proArenaPlayerInfo.DefensiveInfos.Add(_0024HVb(item2.Value));
 		}
 		return proArenaPlayerInfo;
 	}
 
-	public static ArenaDefensiveInfo _0024CVb(ProArenaDefensiveInfo _1)
+	public static ArenaDefensiveInfo _0024hVb(ProArenaDefensiveInfo _1)
 	{
 		ArenaDefensiveInfo arenaDefensiveInfo = new ArenaDefensiveInfo();
 		arenaDefensiveInfo.ArenaBattleId = _1.ArenaBattleId;
 		arenaDefensiveInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (ProArenaCharActionInfo defenderCharactere in _1.DefenderCharacteres)
 		{
-			arenaDefensiveInfo.CharActionInfos.Add(_0024DVb(defenderCharactere));
+			arenaDefensiveInfo.CharActionInfos.Add(_0024iVb(defenderCharactere));
 		}
 		return arenaDefensiveInfo;
 	}
 
-	public static ProArenaDefensiveInfo _0024dVb(ArenaDefensiveInfo _1)
+	public static ProArenaDefensiveInfo _0024HVb(ArenaDefensiveInfo _1)
 	{
 		ProArenaDefensiveInfo proArenaDefensiveInfo = new ProArenaDefensiveInfo();
 		proArenaDefensiveInfo.ArenaBattleId = _1.ArenaBattleId;
 		proArenaDefensiveInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (ArenaPlayerCharActionInfo charActionInfo in _1.CharActionInfos)
 		{
-			proArenaDefensiveInfo.DefenderCharacteres.Add(_0024eVb(charActionInfo));
+			proArenaDefensiveInfo.DefenderCharacteres.Add(_0024IVb(charActionInfo));
 		}
 		return proArenaDefensiveInfo;
 	}
 
-	public static ArenaPlayerCharActionInfo _0024DVb(ProArenaCharActionInfo _1)
+	public static ArenaPlayerCharActionInfo _0024iVb(ProArenaCharActionInfo _1)
 	{
 		ArenaPlayerCharActionInfo arenaPlayerCharActionInfo = new ArenaPlayerCharActionInfo();
 		arenaPlayerCharActionInfo.CharId = _1.CharId;
@@ -536,7 +536,7 @@ public static class PBTransformer
 		return arenaPlayerCharActionInfo;
 	}
 
-	public static ProArenaCharActionInfo _0024eVb(ArenaPlayerCharActionInfo _1)
+	public static ProArenaCharActionInfo _0024IVb(ArenaPlayerCharActionInfo _1)
 	{
 		ProArenaCharActionInfo proArenaCharActionInfo = new ProArenaCharActionInfo();
 		proArenaCharActionInfo.CharId = _1.CharId;
@@ -547,7 +547,7 @@ public static class PBTransformer
 		return proArenaCharActionInfo;
 	}
 
-	public static ArenaBattleInfo _0024EVb(ProArenaBattleInfo _1)
+	public static ArenaBattleInfo _0024jVb(ProArenaBattleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -558,17 +558,17 @@ public static class PBTransformer
 		arenaBattleInfo.Difficulty = (ArenaOpponentDifficulty)_1.OpponentIndex;
 		arenaBattleInfo.Snapshot.ArenaBattleId = _1.ArenaBattleId;
 		arenaBattleInfo.Snapshot.BattleAssistId = _1.BattleAssistId;
-		arenaBattleInfo.Snapshot.PlayerInfo = _0024gVb(_1.OpponentInfo);
+		arenaBattleInfo.Snapshot.PlayerInfo = _0024KVb(_1.OpponentInfo);
 		arenaBattleInfo.IsAutoBattle = _1.IsAutoBattle;
 		arenaBattleInfo.Status = (ArenaBattleReportStatus)_1.Status;
 		foreach (ProPlayerTeamBattleFormationMember member in _1.Members)
 		{
-			arenaBattleInfo.Snapshot.Members.Add(_0024iwb(member));
+			arenaBattleInfo.Snapshot.Members.Add(_0024Nwb(member));
 		}
 		return arenaBattleInfo;
 	}
 
-	public static ProArenaBattleInfo _0024fVb(ArenaBattleInfo _1)
+	public static ProArenaBattleInfo _0024JVb(ArenaBattleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -581,15 +581,15 @@ public static class PBTransformer
 		proArenaBattleInfo.BattleAssistId = _1.Snapshot.BattleAssistId;
 		proArenaBattleInfo.ArenaBattleId = _1.Snapshot.ArenaBattleId;
 		proArenaBattleInfo.Status = (int)_1.Status;
-		proArenaBattleInfo.OpponentInfo = _0024FVb(_1.Snapshot.PlayerInfo);
+		proArenaBattleInfo.OpponentInfo = _0024kVb(_1.Snapshot.PlayerInfo);
 		foreach (PlayerTeamBattleFormationInfo.Item member in _1.Snapshot.Members)
 		{
-			proArenaBattleInfo.Members.Add(_0024jwb(member));
+			proArenaBattleInfo.Members.Add(_0024Owb(member));
 		}
 		return proArenaBattleInfo;
 	}
 
-	public static ProArenaPlayerSimpleInfo _0024FVb(ArenaPlayerSimpleInfo _1)
+	public static ProArenaPlayerSimpleInfo _0024kVb(ArenaPlayerSimpleInfo _1)
 	{
 		ProArenaPlayerSimpleInfo proArenaPlayerSimpleInfo = new ProArenaPlayerSimpleInfo();
 		proArenaPlayerSimpleInfo.SimpeInfo = new ProPlayerSimplestInfo();
@@ -604,7 +604,7 @@ public static class PBTransformer
 		return proArenaPlayerSimpleInfo;
 	}
 
-	public static ArenaPlayerSimpleInfo _0024gVb(ProArenaPlayerSimpleInfo _1)
+	public static ArenaPlayerSimpleInfo _0024KVb(ProArenaPlayerSimpleInfo _1)
 	{
 		return new ArenaPlayerSimpleInfo
 		{
@@ -619,7 +619,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProArenaTopRankPlayer _0024GVb(ArenaTopRankPlayer _1)
+	public static ProArenaTopRankPlayer _0024lVb(ArenaTopRankPlayer _1)
 	{
 		ProArenaTopRankPlayer proArenaTopRankPlayer = new ProArenaTopRankPlayer();
 		proArenaTopRankPlayer.SimpeInfo = new ProPlayerSimplestInfo();
@@ -632,7 +632,7 @@ public static class PBTransformer
 		return proArenaTopRankPlayer;
 	}
 
-	public static ArenaTopRankPlayer _0024hVb(ProArenaTopRankPlayer _1)
+	public static ArenaTopRankPlayer _0024LVb(ProArenaTopRankPlayer _1)
 	{
 		return new ArenaTopRankPlayer
 		{
@@ -645,27 +645,27 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProArenaTopRankUserSummary _0024HVb(ArenaTopRankUserSummary _1)
+	public static ProArenaTopRankUserSummary _0024mVb(ArenaTopRankUserSummary _1)
 	{
 		return new ProArenaTopRankUserSummary
 		{
-			UserSummary = _0024IZb(_1.UserSummary),
+			UserSummary = _0024oZb(_1.UserSummary),
 			ArenaLevel = _1.LevelId,
 			ArenaPoints = _1.ArenaPoints
 		};
 	}
 
-	public static ArenaTopRankUserSummary _0024iVb(ProArenaTopRankUserSummary _1)
+	public static ArenaTopRankUserSummary _0024MVb(ProArenaTopRankUserSummary _1)
 	{
 		return new ArenaTopRankUserSummary
 		{
-			UserSummary = _0024jZb(_1.UserSummary),
+			UserSummary = _0024OZb(_1.UserSummary),
 			LevelId = (byte)_1.ArenaLevel,
 			ArenaPoints = (ushort)_1.ArenaPoints
 		};
 	}
 
-	public static ArenaBattleReportInfo _0024IVb(ProArenaBattleReportInfo _1)
+	public static ArenaBattleReportInfo _0024nVb(ProArenaBattleReportInfo _1)
 	{
 		return new ArenaBattleReportInfo
 		{
@@ -676,13 +676,13 @@ public static class PBTransformer
 			Status = (ArenaBattleReportStatus)_1.Status,
 			Difficulty = (ArenaOpponentDifficulty)_1.Difficulty,
 			CreateTime = _1.CreateTime,
-			AttackerInfo = _0024kVb(_1.AttackerInfo),
-			DefenderInfo = _0024kVb(_1.DefenderInfo),
+			AttackerInfo = _0024OVb(_1.AttackerInfo),
+			DefenderInfo = _0024OVb(_1.DefenderInfo),
 			BattleReportVersion = _1.BattleReportVersion
 		};
 	}
 
-	public static ProArenaBattleReportInfo _0024jVb(ArenaBattleReportInfo _1)
+	public static ProArenaBattleReportInfo _0024NVb(ArenaBattleReportInfo _1)
 	{
 		return new ProArenaBattleReportInfo
 		{
@@ -693,13 +693,13 @@ public static class PBTransformer
 			Status = (int)_1.Status,
 			Difficulty = (int)_1.Difficulty,
 			CreateTime = _1.CreateTime,
-			AttackerInfo = _0024JVb(_1.AttackerInfo),
-			DefenderInfo = _0024JVb(_1.DefenderInfo),
+			AttackerInfo = _0024oVb(_1.AttackerInfo),
+			DefenderInfo = _0024oVb(_1.DefenderInfo),
 			BattleReportVersion = _1.BattleReportVersion
 		};
 	}
 
-	public static ProArenaReportPlayerSimpleInfo _0024JVb(ArenaReportPlayerSimpleInfo _1)
+	public static ProArenaReportPlayerSimpleInfo _0024oVb(ArenaReportPlayerSimpleInfo _1)
 	{
 		ProArenaReportPlayerSimpleInfo proArenaReportPlayerSimpleInfo = new ProArenaReportPlayerSimpleInfo();
 		proArenaReportPlayerSimpleInfo.SimpleInfo = new ProPlayerSimplestInfo();
@@ -713,7 +713,7 @@ public static class PBTransformer
 		return proArenaReportPlayerSimpleInfo;
 	}
 
-	public static ArenaReportPlayerSimpleInfo _0024kVb(ProArenaReportPlayerSimpleInfo _1)
+	public static ArenaReportPlayerSimpleInfo _0024OVb(ProArenaReportPlayerSimpleInfo _1)
 	{
 		return new ArenaReportPlayerSimpleInfo
 		{
@@ -727,7 +727,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProArenaHistoryInfo _0024KVb(ArenaSeasonHistoryInfo _1)
+	public static ProArenaHistoryInfo _0024pVb(ArenaSeasonHistoryInfo _1)
 	{
 		return new ProArenaHistoryInfo
 		{
@@ -738,7 +738,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ArenaSeasonHistoryInfo _0024lVb(ProArenaHistoryInfo _1)
+	public static ArenaSeasonHistoryInfo _0024PVb(ProArenaHistoryInfo _1)
 	{
 		return new ArenaSeasonHistoryInfo
 		{
@@ -749,7 +749,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BackFlowHeadlinesInfo _0024LVb(ProBackFlowHeadlinesInfo _1)
+	public static BackFlowHeadlinesInfo _0024qVb(ProBackFlowHeadlinesInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -762,7 +762,7 @@ public static class PBTransformer
 		return backFlowHeadlinesInfo;
 	}
 
-	public static ProBackFlowHeadlinesInfo _0024mVb(BackFlowHeadlinesInfo _1)
+	public static ProBackFlowHeadlinesInfo _0024QVb(BackFlowHeadlinesInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -775,7 +775,7 @@ public static class PBTransformer
 		return proBackFlowHeadlinesInfo;
 	}
 
-	public static BagItem _0024MVb(ProBagItemInfo _1)
+	public static BagItem _0024rVb(ProBagItemInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -789,7 +789,7 @@ public static class PBTransformer
 		{
 			if (_1.SoulInfo == null)
 			{
-				DebugUtility._0024Pdb("proInfo.SoulInfo null id:" + _1.ID);
+				DebugUtility._0024rdb("proInfo.SoulInfo null id:" + _1.ID);
 				return new BagItem((ItemType)_1.ItemType, _1.ID, _1.Count);
 			}
 			SoulItemInfo soulItemInfo = new SoulItemInfo(itemType, _1.ID, _1.SoulInfo.InstanceId);
@@ -818,12 +818,12 @@ public static class PBTransformer
 		case ItemType.ItemType_HuanShouCrystal:
 			if (_1.SBSectHuanShouCrystalInfo == null)
 			{
-				DebugUtility._0024Pdb("proInfo.SBSectHuanShouCrystalInfo null id:" + _1.ID);
+				DebugUtility._0024rdb("proInfo.SBSectHuanShouCrystalInfo null id:" + _1.ID);
 				return new BagItem((ItemType)_1.ItemType, _1.ID, _1.Count);
 			}
 			bagItem = new SBSectHuanShouCrystalItemInfo(itemType, _1.ID, _1.SBSectHuanShouCrystalInfo.InstanceId)
 			{
-				InstanceInfo = _0024jeB(_1.SBSectHuanShouCrystalInfo.InstanceInfo)
+				InstanceInfo = _0024WeB(_1.SBSectHuanShouCrystalInfo.InstanceInfo)
 			};
 			break;
 		default:
@@ -834,7 +834,7 @@ public static class PBTransformer
 		return bagItem;
 	}
 
-	public static ProBagItemInfo _0024nVb(BagItem _1)
+	public static ProBagItemInfo _0024RVb(BagItem _1)
 	{
 		if (_1 == null)
 		{
@@ -882,7 +882,7 @@ public static class PBTransformer
 			SBSectHuanShouCrystalItemInfo sBSectHuanShouCrystalItemInfo = _1 as SBSectHuanShouCrystalItemInfo;
 			proBagItemInfo.SBSectHuanShouCrystalInfo = new ProSBSectHuanShouCrystalItemInfo();
 			proBagItemInfo.SBSectHuanShouCrystalInfo.InstanceId = _1.InstanceId;
-			proBagItemInfo.SBSectHuanShouCrystalInfo.InstanceInfo = _0024JeB(sBSectHuanShouCrystalItemInfo.InstanceInfo);
+			proBagItemInfo.SBSectHuanShouCrystalInfo.InstanceInfo = _0024xeB(sBSectHuanShouCrystalItemInfo.InstanceInfo);
 			break;
 		}
 		}
@@ -893,27 +893,27 @@ public static class PBTransformer
 		return proBagItemInfo;
 	}
 
-	public static List<BagItem> _0024NVb(IEnumerable<ProBagItemInfo> _1)
+	public static List<BagItem> _0024sVb(IEnumerable<ProBagItemInfo> _1)
 	{
 		List<BagItem> list = new List<BagItem>();
 		foreach (ProBagItemInfo item in _1)
 		{
-			list.Add(_0024MVb(item));
+			list.Add(_0024rVb(item));
 		}
 		return list;
 	}
 
-	public static List<ProBagItemInfo> _0024oVb(IEnumerable<BagItem> _1)
+	public static List<ProBagItemInfo> _0024SVb(IEnumerable<BagItem> _1)
 	{
 		List<ProBagItemInfo> list = new List<ProBagItemInfo>();
 		foreach (BagItem item in _1)
 		{
-			list.Add(_0024nVb(item));
+			list.Add(_0024RVb(item));
 		}
 		return list;
 	}
 
-	public static ProItemInfo _0024OVb(ItemInfo _1)
+	public static ProItemInfo _0024tVb(ItemInfo _1)
 	{
 		return new ProItemInfo
 		{
@@ -923,17 +923,17 @@ public static class PBTransformer
 		};
 	}
 
-	public static List<ProItemInfo> _0024pVb(IEnumerable<ItemInfo> _1)
+	public static List<ProItemInfo> _0024TVb(IEnumerable<ItemInfo> _1)
 	{
 		List<ProItemInfo> list = new List<ProItemInfo>();
 		foreach (ItemInfo item in _1)
 		{
-			list.Add(_0024OVb(item));
+			list.Add(_0024tVb(item));
 		}
 		return list;
 	}
 
-	public static ItemInfo _0024PVb(ProItemInfo _1)
+	public static ItemInfo _0024uVb(ProItemInfo _1)
 	{
 		return new ItemInfo
 		{
@@ -943,17 +943,17 @@ public static class PBTransformer
 		};
 	}
 
-	public static List<ItemInfo> _0024qVb(IEnumerable<ProItemInfo> _1)
+	public static List<ItemInfo> _0024UVb(IEnumerable<ProItemInfo> _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
 		foreach (ProItemInfo item in _1)
 		{
-			list.Add(_0024PVb(item));
+			list.Add(_0024uVb(item));
 		}
 		return list;
 	}
 
-	public static ProBaoQingTianQuestionInfo _0024QVb(BaoQingTianQuestionInfo _1)
+	public static ProBaoQingTianQuestionInfo _0024vVb(BaoQingTianQuestionInfo _1)
 	{
 		return new ProBaoQingTianQuestionInfo
 		{
@@ -962,7 +962,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BaoQingTianQuestionInfo _0024rVb(ProBaoQingTianQuestionInfo _1)
+	public static BaoQingTianQuestionInfo _0024VVb(ProBaoQingTianQuestionInfo _1)
 	{
 		return new BaoQingTianQuestionInfo
 		{
@@ -971,7 +971,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBaoQingTianCaseInfo _0024RVb(BaoQingTianCaseInfo _1)
+	public static ProBaoQingTianCaseInfo _0024wVb(BaoQingTianCaseInfo _1)
 	{
 		ProBaoQingTianCaseInfo proBaoQingTianCaseInfo = new ProBaoQingTianCaseInfo();
 		proBaoQingTianCaseInfo.Id = _1.Id;
@@ -980,13 +980,13 @@ public static class PBTransformer
 		proBaoQingTianCaseInfo.QuestionClueIds.AddRange(_1.QuestionClueIds);
 		foreach (BaoQingTianQuestionInfo questionInfo in _1.QuestionInfos)
 		{
-			proBaoQingTianCaseInfo.QuestionInfos.Add(_0024QVb(questionInfo));
+			proBaoQingTianCaseInfo.QuestionInfos.Add(_0024vVb(questionInfo));
 		}
 		proBaoQingTianCaseInfo.IsCompletedCourtBattle = _1.IsCompletedCourtBattle;
 		return proBaoQingTianCaseInfo;
 	}
 
-	public static BaoQingTianCaseInfo _0024sVb(ProBaoQingTianCaseInfo _1)
+	public static BaoQingTianCaseInfo _0024WVb(ProBaoQingTianCaseInfo _1)
 	{
 		BaoQingTianCaseInfo baoQingTianCaseInfo = new BaoQingTianCaseInfo();
 		baoQingTianCaseInfo.Id = _1.Id;
@@ -995,49 +995,49 @@ public static class PBTransformer
 		baoQingTianCaseInfo.QuestionClueIds.AddRange(_1.QuestionClueIds);
 		foreach (ProBaoQingTianQuestionInfo questionInfo in _1.QuestionInfos)
 		{
-			baoQingTianCaseInfo.QuestionInfos.Add(_0024rVb(questionInfo));
+			baoQingTianCaseInfo.QuestionInfos.Add(_0024VVb(questionInfo));
 		}
 		baoQingTianCaseInfo.IsCompletedCourtBattle = _1.IsCompletedCourtBattle;
 		return baoQingTianCaseInfo;
 	}
 
-	public static IEnumerable<IBattleCommand> _0024SVb(IEnumerable<ProBattleCommand> _1)
+	public static IEnumerable<IBattleCommand> _0024xVb(IEnumerable<ProBattleCommand> _1)
 	{
 		List<IBattleCommand> list = new List<IBattleCommand>(_1.Count());
 		foreach (ProBattleCommand item in _1)
 		{
-			list.Add(_0024TVb(item));
+			list.Add(_0024yVb(item));
 		}
 		return list;
 	}
 
-	public static ProBattleCommand _0024tVb(IBattleCommand _1)
+	public static ProBattleCommand _0024XVb(IBattleCommand _1)
 	{
 		return new ProBattleCommand
 		{
-			StepNum = _1._0024odd(),
-			rawBattleCommand = _0024uVb(_1._0024Ndd())
+			StepNum = _1._0024qHd(),
+			rawBattleCommand = _0024YVb(_1._0024PHd())
 		};
 	}
 
-	public static IBattleCommand _0024TVb(ProBattleCommand _1)
+	public static IBattleCommand _0024yVb(ProBattleCommand _1)
 	{
-		return new BattleCommand(_0024UVb(_1.rawBattleCommand), _1.StepNum);
+		return new BattleCommand(_0024zVb(_1.rawBattleCommand), _1.StepNum);
 	}
 
-	public static ProRawBattleCommand _0024uVb(IRawBattleCommand _1)
+	public static ProRawBattleCommand _0024YVb(IRawBattleCommand _1)
 	{
 		ProRawBattleCommand proRawBattleCommand = new ProRawBattleCommand();
-		proRawBattleCommand.CommandId = (int)_1._0024ndd();
-		switch (_1._0024ndd())
+		proRawBattleCommand.CommandId = (int)_1._0024pHd();
+		switch (_1._0024pHd())
 		{
 		case BattleCommandType.SetPlayerActorInFormation:
 		{
 			RawBattleCommandSetPlayerActorInFormation rawBattleCommandSetPlayerActorInFormation = _1 as RawBattleCommandSetPlayerActorInFormation;
 			ProRawBattleCommandSetActorInFormation proRawBattleCommandSetActorInFormation = new ProRawBattleCommandSetActorInFormation();
-			proRawBattleCommandSetActorInFormation.ControllerId = (int)rawBattleCommandSetPlayerActorInFormation._0024Mdd();
-			proRawBattleCommandSetActorInFormation.CharInstanceInfo = _0024Owb(rawBattleCommandSetPlayerActorInFormation.CharInstanceInfo);
-			proRawBattleCommandSetActorInFormation.Location = _0024Ewb(rawBattleCommandSetPlayerActorInFormation.Location);
+			proRawBattleCommandSetActorInFormation.ControllerId = (int)rawBattleCommandSetPlayerActorInFormation._0024OHd();
+			proRawBattleCommandSetActorInFormation.CharInstanceInfo = _0024uwb(rawBattleCommandSetPlayerActorInFormation.CharInstanceInfo);
+			proRawBattleCommandSetActorInFormation.Location = _0024kwb(rawBattleCommandSetPlayerActorInFormation.Location);
 			proRawBattleCommand.CommandBody = proRawBattleCommandSetActorInFormation.ToByteArray();
 			break;
 		}
@@ -1045,7 +1045,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandRemovePlayerActorInFormation rawBattleCommandRemovePlayerActorInFormation = _1 as RawBattleCommandRemovePlayerActorInFormation;
 			ProRawBattleCommandRemoveActorInFormation proRawBattleCommandRemoveActorInFormation = new ProRawBattleCommandRemoveActorInFormation();
-			proRawBattleCommandRemoveActorInFormation.ControllerId = (int)rawBattleCommandRemovePlayerActorInFormation._0024Mdd();
+			proRawBattleCommandRemoveActorInFormation.ControllerId = (int)rawBattleCommandRemovePlayerActorInFormation._0024OHd();
 			proRawBattleCommandRemoveActorInFormation.ActorId = rawBattleCommandRemovePlayerActorInFormation.ActorId;
 			proRawBattleCommand.CommandBody = proRawBattleCommandRemoveActorInFormation.ToByteArray();
 			break;
@@ -1054,9 +1054,9 @@ public static class PBTransformer
 		{
 			RawBattleCommandMovePlayerActorInFormation rawBattleCommandMovePlayerActorInFormation = _1 as RawBattleCommandMovePlayerActorInFormation;
 			ProRawBattleCommandMoveActorInFormation proRawBattleCommandMoveActorInFormation = new ProRawBattleCommandMoveActorInFormation();
-			proRawBattleCommandMoveActorInFormation.ControllerId = (int)_1._0024Mdd();
+			proRawBattleCommandMoveActorInFormation.ControllerId = (int)_1._0024OHd();
 			proRawBattleCommandMoveActorInFormation.ActorId = rawBattleCommandMovePlayerActorInFormation.ActorId;
-			proRawBattleCommandMoveActorInFormation.Location = _0024Ewb(rawBattleCommandMovePlayerActorInFormation.Location);
+			proRawBattleCommandMoveActorInFormation.Location = _0024kwb(rawBattleCommandMovePlayerActorInFormation.Location);
 			proRawBattleCommand.CommandBody = proRawBattleCommandMoveActorInFormation.ToByteArray();
 			break;
 		}
@@ -1064,7 +1064,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandFormationConfirm rawBattleCommandFormationConfirm = _1 as RawBattleCommandFormationConfirm;
 			ProRawBattleCommandFormationConfirm proRawBattleCommandFormationConfirm = new ProRawBattleCommandFormationConfirm();
-			proRawBattleCommandFormationConfirm.ControllerId = (int)rawBattleCommandFormationConfirm._0024Mdd();
+			proRawBattleCommandFormationConfirm.ControllerId = (int)rawBattleCommandFormationConfirm._0024OHd();
 			proRawBattleCommandFormationConfirm.ExecuteTime = rawBattleCommandFormationConfirm.ExecuteTime;
 			proRawBattleCommand.CommandBody = proRawBattleCommandFormationConfirm.ToByteArray();
 			break;
@@ -1073,7 +1073,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandCancelFormationConfirm rawBattleCommandCancelFormationConfirm = _1 as RawBattleCommandCancelFormationConfirm;
 			ProRawBattleCommandCancelFormationConfirm proRawBattleCommandCancelFormationConfirm = new ProRawBattleCommandCancelFormationConfirm();
-			proRawBattleCommandCancelFormationConfirm.ControllerId = (int)rawBattleCommandCancelFormationConfirm._0024Mdd();
+			proRawBattleCommandCancelFormationConfirm.ControllerId = (int)rawBattleCommandCancelFormationConfirm._0024OHd();
 			proRawBattleCommand.CommandBody = proRawBattleCommandCancelFormationConfirm.ToByteArray();
 			break;
 		}
@@ -1081,7 +1081,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandActorSelectSkill rawBattleCommandActorSelectSkill = _1 as RawBattleCommandActorSelectSkill;
 			ProRawBattleCommandActorSelectSkill proRawBattleCommandActorSelectSkill = new ProRawBattleCommandActorSelectSkill();
-			proRawBattleCommandActorSelectSkill.ControllerId = (int)rawBattleCommandActorSelectSkill._0024Mdd();
+			proRawBattleCommandActorSelectSkill.ControllerId = (int)rawBattleCommandActorSelectSkill._0024OHd();
 			proRawBattleCommandActorSelectSkill.ActorId = rawBattleCommandActorSelectSkill.ActorId;
 			proRawBattleCommandActorSelectSkill.SkillType = (int)rawBattleCommandActorSelectSkill.SkillType;
 			proRawBattleCommandActorSelectSkill.SkillId = rawBattleCommandActorSelectSkill.SkillId;
@@ -1093,13 +1093,13 @@ public static class PBTransformer
 		{
 			RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill = _1 as RawBattleCommandActorCastSkill;
 			ProRawBattleCommandCastSkill proRawBattleCommandCastSkill = new ProRawBattleCommandCastSkill();
-			proRawBattleCommandCastSkill.ControllerId = (int)rawBattleCommandActorCastSkill._0024Mdd();
+			proRawBattleCommandCastSkill.ControllerId = (int)rawBattleCommandActorCastSkill._0024OHd();
 			proRawBattleCommandCastSkill.FightStep = rawBattleCommandActorCastSkill.FightStep;
 			proRawBattleCommandCastSkill.ActorId = rawBattleCommandActorCastSkill.ActorId;
 			proRawBattleCommandCastSkill.SkillId = rawBattleCommandActorCastSkill.SkillId;
-			proRawBattleCommandCastSkill.MoveLocation = _0024Ewb(rawBattleCommandActorCastSkill.MoveLocation);
-			proRawBattleCommandCastSkill.CastLocation1 = _0024Ewb(rawBattleCommandActorCastSkill.CastLocation1);
-			proRawBattleCommandCastSkill.CastLocation2 = _0024Ewb(rawBattleCommandActorCastSkill.CastLocation2);
+			proRawBattleCommandCastSkill.MoveLocation = _0024kwb(rawBattleCommandActorCastSkill.MoveLocation);
+			proRawBattleCommandCastSkill.CastLocation1 = _0024kwb(rawBattleCommandActorCastSkill.CastLocation1);
+			proRawBattleCommandCastSkill.CastLocation2 = _0024kwb(rawBattleCommandActorCastSkill.CastLocation2);
 			proRawBattleCommandCastSkill.UsedPublicInputTimeOut = rawBattleCommandActorCastSkill.UsedPublicInputTimeOut;
 			proRawBattleCommandCastSkill.ExecuteTime = rawBattleCommandActorCastSkill.ExecuteTime;
 			proRawBattleCommand.CommandBody = proRawBattleCommandCastSkill.ToByteArray();
@@ -1110,9 +1110,9 @@ public static class PBTransformer
 			RawBattleCommandActorWait rawBattleCommandActorWait = _1 as RawBattleCommandActorWait;
 			ProRawBattleCommandWait proRawBattleCommandWait = new ProRawBattleCommandWait();
 			proRawBattleCommandWait.FightStep = rawBattleCommandActorWait.FightStep;
-			proRawBattleCommandWait.ControllerId = (int)rawBattleCommandActorWait._0024Mdd();
+			proRawBattleCommandWait.ControllerId = (int)rawBattleCommandActorWait._0024OHd();
 			proRawBattleCommandWait.ActorId = rawBattleCommandActorWait.ActorId;
-			proRawBattleCommandWait.MoveLocation = _0024Ewb(rawBattleCommandActorWait.MoveLocation);
+			proRawBattleCommandWait.MoveLocation = _0024kwb(rawBattleCommandActorWait.MoveLocation);
 			proRawBattleCommandWait.UsedPublicInputTimeOut = rawBattleCommandActorWait.UsedPublicInputTimeOut;
 			proRawBattleCommandWait.ExecuteTime = rawBattleCommandActorWait.ExecuteTime;
 			proRawBattleCommand.CommandBody = proRawBattleCommandWait.ToByteArray();
@@ -1122,7 +1122,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandSetTrusteeship rawBattleCommandSetTrusteeship = _1 as RawBattleCommandSetTrusteeship;
 			ProRawBattleCommandSetTrusteeship proRawBattleCommandSetTrusteeship = new ProRawBattleCommandSetTrusteeship();
-			proRawBattleCommandSetTrusteeship.ControllerId = (int)rawBattleCommandSetTrusteeship._0024Mdd();
+			proRawBattleCommandSetTrusteeship.ControllerId = (int)rawBattleCommandSetTrusteeship._0024OHd();
 			proRawBattleCommandSetTrusteeship.IsTrusteeship = rawBattleCommandSetTrusteeship.IsTrusteeship;
 			proRawBattleCommand.CommandBody = proRawBattleCommandSetTrusteeship.ToByteArray();
 			break;
@@ -1131,7 +1131,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandGiveUp rawBattleCommandGiveUp = _1 as RawBattleCommandGiveUp;
 			ProRawBattleCommandGiveUp proRawBattleCommandGiveUp = new ProRawBattleCommandGiveUp();
-			proRawBattleCommandGiveUp.ControllerId = (int)rawBattleCommandGiveUp._0024Mdd();
+			proRawBattleCommandGiveUp.ControllerId = (int)rawBattleCommandGiveUp._0024OHd();
 			proRawBattleCommandGiveUp.GiveUpType = (int)rawBattleCommandGiveUp.GiveUpType;
 			proRawBattleCommand.CommandBody = proRawBattleCommandGiveUp.ToByteArray();
 			break;
@@ -1140,7 +1140,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandSetBattleAssist rawBattleCommandSetBattleAssist = _1 as RawBattleCommandSetBattleAssist;
 			ProRawBattleCommandSetBattleAssist proRawBattleCommandSetBattleAssist = new ProRawBattleCommandSetBattleAssist();
-			proRawBattleCommandSetBattleAssist.ControllerId = (int)rawBattleCommandSetBattleAssist._0024Mdd();
+			proRawBattleCommandSetBattleAssist.ControllerId = (int)rawBattleCommandSetBattleAssist._0024OHd();
 			proRawBattleCommandSetBattleAssist.BattleAssistId = rawBattleCommandSetBattleAssist.BattleAssistId;
 			proRawBattleCommand.CommandBody = proRawBattleCommandSetBattleAssist.ToByteArray();
 			break;
@@ -1149,7 +1149,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandConnectStatusUpdate rawBattleCommandConnectStatusUpdate = _1 as RawBattleCommandConnectStatusUpdate;
 			ProRawBattleCommandConnectStatusUpdate proRawBattleCommandConnectStatusUpdate = new ProRawBattleCommandConnectStatusUpdate();
-			proRawBattleCommandConnectStatusUpdate.ControllerId = (int)rawBattleCommandConnectStatusUpdate._0024Mdd();
+			proRawBattleCommandConnectStatusUpdate.ControllerId = (int)rawBattleCommandConnectStatusUpdate._0024OHd();
 			proRawBattleCommandConnectStatusUpdate.IsConnected = rawBattleCommandConnectStatusUpdate.IsConnected;
 			proRawBattleCommand.CommandBody = proRawBattleCommandConnectStatusUpdate.ToByteArray();
 			break;
@@ -1158,7 +1158,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandStartTeamQuitVote rawBattleCommandStartTeamQuitVote = _1 as RawBattleCommandStartTeamQuitVote;
 			ProRawBattleCommandStartTeamQuitVote proRawBattleCommandStartTeamQuitVote = new ProRawBattleCommandStartTeamQuitVote();
-			proRawBattleCommandStartTeamQuitVote.ControllerId = (int)rawBattleCommandStartTeamQuitVote._0024Mdd();
+			proRawBattleCommandStartTeamQuitVote.ControllerId = (int)rawBattleCommandStartTeamQuitVote._0024OHd();
 			proRawBattleCommand.CommandBody = proRawBattleCommandStartTeamQuitVote.ToByteArray();
 			break;
 		}
@@ -1166,7 +1166,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandJoinTeamQuitVote rawBattleCommandJoinTeamQuitVote = _1 as RawBattleCommandJoinTeamQuitVote;
 			ProRawBattleCommandJoinTeamQuitVote proRawBattleCommandJoinTeamQuitVote = new ProRawBattleCommandJoinTeamQuitVote();
-			proRawBattleCommandJoinTeamQuitVote.ControllerId = (int)rawBattleCommandJoinTeamQuitVote._0024Mdd();
+			proRawBattleCommandJoinTeamQuitVote.ControllerId = (int)rawBattleCommandJoinTeamQuitVote._0024OHd();
 			proRawBattleCommandJoinTeamQuitVote.Status = (int)rawBattleCommandJoinTeamQuitVote.Status;
 			proRawBattleCommand.CommandBody = proRawBattleCommandJoinTeamQuitVote.ToByteArray();
 			break;
@@ -1175,7 +1175,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandGetReady rawBattleCommandGetReady = _1 as RawBattleCommandGetReady;
 			ProRawBattleCommandGetReady proRawBattleCommandGetReady = new ProRawBattleCommandGetReady();
-			proRawBattleCommandGetReady.ControllerId = (int)rawBattleCommandGetReady._0024Mdd();
+			proRawBattleCommandGetReady.ControllerId = (int)rawBattleCommandGetReady._0024OHd();
 			proRawBattleCommandGetReady.GetReadyTime = rawBattleCommandGetReady.GetReadyTime;
 			proRawBattleCommand.CommandBody = proRawBattleCommandGetReady.ToByteArray();
 			break;
@@ -1185,7 +1185,7 @@ public static class PBTransformer
 			RawBattleCommandBanPick rawBattleCommandBanPick = _1 as RawBattleCommandBanPick;
 			ProRawBattleCommandBanPick proRawBattleCommandBanPick = new ProRawBattleCommandBanPick
 			{
-				ControllerId = (int)rawBattleCommandBanPick._0024Mdd(),
+				ControllerId = (int)rawBattleCommandBanPick._0024OHd(),
 				BanPickType = rawBattleCommandBanPick.BanPickType,
 				UsedPublicBanPickTimeOut = rawBattleCommandBanPick.UsedPublicBanPickTimeOut
 			};
@@ -1193,7 +1193,7 @@ public static class PBTransformer
 			proRawBattleCommandBanPick.ExecuteTime = rawBattleCommandBanPick.ExecuteTime;
 			foreach (CharInstanceInfo pickedCharInfo in rawBattleCommandBanPick.PickedCharInfos)
 			{
-				proRawBattleCommandBanPick.PickedCharInfos.Add(_0024Owb(pickedCharInfo));
+				proRawBattleCommandBanPick.PickedCharInfos.Add(_0024uwb(pickedCharInfo));
 			}
 			proRawBattleCommand.CommandBody = proRawBattleCommandBanPick.ToByteArray();
 			break;
@@ -1203,7 +1203,7 @@ public static class PBTransformer
 			RawBattleCommandSetFirstAction rawBattleCommandSetFirstAction = _1 as RawBattleCommandSetFirstAction;
 			ProRawBattleCommandSetFirstAction message = new ProRawBattleCommandSetFirstAction
 			{
-				ControllerId = (int)rawBattleCommandSetFirstAction._0024Mdd(),
+				ControllerId = (int)rawBattleCommandSetFirstAction._0024OHd(),
 				IsFirstAction = rawBattleCommandSetFirstAction.IsFirstAction,
 				ExecuteTime = rawBattleCommandSetFirstAction.ExecuteTime
 			};
@@ -1215,7 +1215,7 @@ public static class PBTransformer
 			RawBattleCommandUpdatePrepareTeam rawBattleCommandUpdatePrepareTeam = _1 as RawBattleCommandUpdatePrepareTeam;
 			ProRawBattleCommandUpdatePrepareTeam proRawBattleCommandUpdatePrepareTeam = new ProRawBattleCommandUpdatePrepareTeam
 			{
-				ControllerId = (int)rawBattleCommandUpdatePrepareTeam._0024Mdd(),
+				ControllerId = (int)rawBattleCommandUpdatePrepareTeam._0024OHd(),
 				ExecuteTime = rawBattleCommandUpdatePrepareTeam.ExecuteTime
 			};
 			proRawBattleCommandUpdatePrepareTeam.BoxCharIds.AddRange(rawBattleCommandUpdatePrepareTeam.BoxCharIds);
@@ -1226,7 +1226,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandCardExchangeHandCard rawBattleCommandCardExchangeHandCard = _1 as RawBattleCommandCardExchangeHandCard;
 			ProRawBattleCommandCardExchangeHandCard proRawBattleCommandCardExchangeHandCard = new ProRawBattleCommandCardExchangeHandCard();
-			proRawBattleCommandCardExchangeHandCard.ControllerId = (int)rawBattleCommandCardExchangeHandCard._0024Mdd();
+			proRawBattleCommandCardExchangeHandCard.ControllerId = (int)rawBattleCommandCardExchangeHandCard._0024OHd();
 			List<int> instanceCardIds = rawBattleCommandCardExchangeHandCard.InstanceCardIds;
 			if (instanceCardIds != null && instanceCardIds.Count > 0)
 			{
@@ -1240,9 +1240,9 @@ public static class PBTransformer
 		{
 			RawBattleCommandCardPlayCard rawBattleCommandCardPlayCard = _1 as RawBattleCommandCardPlayCard;
 			ProRawBattleCommandCardPlayCard proRawBattleCommandCardPlayCard = new ProRawBattleCommandCardPlayCard();
-			proRawBattleCommandCardPlayCard.ControllerId = (int)rawBattleCommandCardPlayCard._0024Mdd();
-			proRawBattleCommandCardPlayCard.Param1 = _0024Ewb(rawBattleCommandCardPlayCard.Pos1);
-			proRawBattleCommandCardPlayCard.Param2 = _0024Ewb(rawBattleCommandCardPlayCard.Pos2);
+			proRawBattleCommandCardPlayCard.ControllerId = (int)rawBattleCommandCardPlayCard._0024OHd();
+			proRawBattleCommandCardPlayCard.Param1 = _0024kwb(rawBattleCommandCardPlayCard.Pos1);
+			proRawBattleCommandCardPlayCard.Param2 = _0024kwb(rawBattleCommandCardPlayCard.Pos2);
 			proRawBattleCommandCardPlayCard.CardInstanceId = rawBattleCommandCardPlayCard.CardInstanceId;
 			proRawBattleCommandCardPlayCard.FightStep = rawBattleCommandCardPlayCard.FightStep;
 			proRawBattleCommandCardPlayCard.ExtraIntParam = rawBattleCommandCardPlayCard.ExtraIntParam;
@@ -1253,7 +1253,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandCardEndTurn rawBattleCommandCardEndTurn = _1 as RawBattleCommandCardEndTurn;
 			ProRawBattleCommandCardEndTurn proRawBattleCommandCardEndTurn = new ProRawBattleCommandCardEndTurn();
-			proRawBattleCommandCardEndTurn.ControllerId = (int)rawBattleCommandCardEndTurn._0024Mdd();
+			proRawBattleCommandCardEndTurn.ControllerId = (int)rawBattleCommandCardEndTurn._0024OHd();
 			proRawBattleCommandCardEndTurn.TeamId = rawBattleCommandCardEndTurn.TeamId;
 			proRawBattleCommandCardEndTurn.FightStep = rawBattleCommandCardEndTurn.FightStep;
 			proRawBattleCommandCardEndTurn.NextTurnInputTimeout = rawBattleCommandCardEndTurn.NextTurnInputTimeout;
@@ -1265,9 +1265,9 @@ public static class PBTransformer
 		{
 			RawBattleCommandCardCastMonsterRefinerSpell rawBattleCommandCardCastMonsterRefinerSpell = _1 as RawBattleCommandCardCastMonsterRefinerSpell;
 			ProRawBattleCommandCardCastMonsterRefinerSpell proRawBattleCommandCardCastMonsterRefinerSpell = new ProRawBattleCommandCardCastMonsterRefinerSpell();
-			proRawBattleCommandCardCastMonsterRefinerSpell.ControllerId = (int)rawBattleCommandCardCastMonsterRefinerSpell._0024Mdd();
-			proRawBattleCommandCardCastMonsterRefinerSpell.Param1 = _0024Ewb(rawBattleCommandCardCastMonsterRefinerSpell.Pos1);
-			proRawBattleCommandCardCastMonsterRefinerSpell.Param2 = _0024Ewb(rawBattleCommandCardCastMonsterRefinerSpell.Pos2);
+			proRawBattleCommandCardCastMonsterRefinerSpell.ControllerId = (int)rawBattleCommandCardCastMonsterRefinerSpell._0024OHd();
+			proRawBattleCommandCardCastMonsterRefinerSpell.Param1 = _0024kwb(rawBattleCommandCardCastMonsterRefinerSpell.Pos1);
+			proRawBattleCommandCardCastMonsterRefinerSpell.Param2 = _0024kwb(rawBattleCommandCardCastMonsterRefinerSpell.Pos2);
 			proRawBattleCommandCardCastMonsterRefinerSpell.FightStep = rawBattleCommandCardCastMonsterRefinerSpell.FightStep;
 			proRawBattleCommandCardCastMonsterRefinerSpell.ExtraIntParam = rawBattleCommandCardCastMonsterRefinerSpell.ExtraIntParam;
 			proRawBattleCommand.CommandBody = proRawBattleCommandCardCastMonsterRefinerSpell.ToByteArray();
@@ -1277,7 +1277,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandGMCmd rawBattleCommandGMCmd = _1 as RawBattleCommandGMCmd;
 			ProRawBattleCommandGMCmd proRawBattleCommandGMCmd = new ProRawBattleCommandGMCmd();
-			proRawBattleCommandGMCmd.ControllerId = (int)rawBattleCommandGMCmd._0024Mdd();
+			proRawBattleCommandGMCmd.ControllerId = (int)rawBattleCommandGMCmd._0024OHd();
 			proRawBattleCommandGMCmd.FightStep = rawBattleCommandGMCmd.FightStep;
 			proRawBattleCommandGMCmd.StrCmd = rawBattleCommandGMCmd.StrCmd;
 			proRawBattleCommand.CommandBody = proRawBattleCommandGMCmd.ToByteArray();
@@ -1287,7 +1287,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandSetReInforceActorInFormation rawBattleCommandSetReInforceActorInFormation = _1 as RawBattleCommandSetReInforceActorInFormation;
 			ProRawBattleCommandSetReInforceActorInFormation proRawBattleCommandSetReInforceActorInFormation = new ProRawBattleCommandSetReInforceActorInFormation();
-			proRawBattleCommandSetReInforceActorInFormation.ControllerId = (int)rawBattleCommandSetReInforceActorInFormation._0024Mdd();
+			proRawBattleCommandSetReInforceActorInFormation.ControllerId = (int)rawBattleCommandSetReInforceActorInFormation._0024OHd();
 			proRawBattleCommandSetReInforceActorInFormation.CharId = rawBattleCommandSetReInforceActorInFormation.CharId;
 			proRawBattleCommandSetReInforceActorInFormation.SkillId = rawBattleCommandSetReInforceActorInFormation.SkillId;
 			proRawBattleCommandSetReInforceActorInFormation.SkinId = rawBattleCommandSetReInforceActorInFormation.SkinId;
@@ -1299,7 +1299,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandRemoveReInforceActorInFormation rawBattleCommandRemoveReInforceActorInFormation = _1 as RawBattleCommandRemoveReInforceActorInFormation;
 			ProRawBattleCommandRemoveReInforceActorInFormation proRawBattleCommandRemoveReInforceActorInFormation = new ProRawBattleCommandRemoveReInforceActorInFormation();
-			proRawBattleCommandRemoveReInforceActorInFormation.ControllerId = (int)rawBattleCommandRemoveReInforceActorInFormation._0024Mdd();
+			proRawBattleCommandRemoveReInforceActorInFormation.ControllerId = (int)rawBattleCommandRemoveReInforceActorInFormation._0024OHd();
 			proRawBattleCommandRemoveReInforceActorInFormation.CharId = rawBattleCommandRemoveReInforceActorInFormation.CharId;
 			proRawBattleCommandRemoveReInforceActorInFormation.SkillId = rawBattleCommandRemoveReInforceActorInFormation.SkillId;
 			proRawBattleCommand.CommandBody = proRawBattleCommandRemoveReInforceActorInFormation.ToByteArray();
@@ -1309,7 +1309,7 @@ public static class PBTransformer
 		{
 			RawBattleCommandMoveReInforceActorInFormation rawBattleCommandMoveReInforceActorInFormation = _1 as RawBattleCommandMoveReInforceActorInFormation;
 			ProRawBattleCommandMoveReInforceActorInFormation proRawBattleCommandMoveReInforceActorInFormation = new ProRawBattleCommandMoveReInforceActorInFormation();
-			proRawBattleCommandMoveReInforceActorInFormation.ControllerId = (int)rawBattleCommandMoveReInforceActorInFormation._0024Mdd();
+			proRawBattleCommandMoveReInforceActorInFormation.ControllerId = (int)rawBattleCommandMoveReInforceActorInFormation._0024OHd();
 			proRawBattleCommandMoveReInforceActorInFormation.SkillId1 = rawBattleCommandMoveReInforceActorInFormation.SkillId1;
 			proRawBattleCommandMoveReInforceActorInFormation.SkillId2 = rawBattleCommandMoveReInforceActorInFormation.SkillId2;
 			proRawBattleCommand.CommandBody = proRawBattleCommandMoveReInforceActorInFormation.ToByteArray();
@@ -1321,7 +1321,7 @@ public static class PBTransformer
 		return proRawBattleCommand;
 	}
 
-	public static IRawBattleCommand _0024UVb(ProRawBattleCommand _1)
+	public static IRawBattleCommand _0024zVb(ProRawBattleCommand _1)
 	{
 		try
 		{
@@ -1330,96 +1330,96 @@ public static class PBTransformer
 			{
 			case BattleCommandType.SetPlayerActorInFormation:
 			{
-				ProRawBattleCommandSetActorInFormation proRawBattleCommandSetActorInFormation = _0024VVb<ProRawBattleCommandSetActorInFormation>(_1.CommandBody);
-				return new RawBattleCommandSetPlayerActorInFormation((ControllerId)proRawBattleCommandSetActorInFormation.ControllerId, _0024Pwb(proRawBattleCommandSetActorInFormation.CharInstanceInfo), _0024ewb(proRawBattleCommandSetActorInFormation.Location));
+				ProRawBattleCommandSetActorInFormation proRawBattleCommandSetActorInFormation = _0024awb<ProRawBattleCommandSetActorInFormation>(_1.CommandBody);
+				return new RawBattleCommandSetPlayerActorInFormation((ControllerId)proRawBattleCommandSetActorInFormation.ControllerId, _0024vwb(proRawBattleCommandSetActorInFormation.CharInstanceInfo), _0024Jwb(proRawBattleCommandSetActorInFormation.Location));
 			}
 			case BattleCommandType.MovePlayerActorInFormation:
 			{
-				ProRawBattleCommandMoveActorInFormation proRawBattleCommandMoveActorInFormation = _0024VVb<ProRawBattleCommandMoveActorInFormation>(_1.CommandBody);
-				return new RawBattleCommandMovePlayerActorInFormation((ControllerId)proRawBattleCommandMoveActorInFormation.ControllerId, proRawBattleCommandMoveActorInFormation.ActorId, _0024ewb(proRawBattleCommandMoveActorInFormation.Location));
+				ProRawBattleCommandMoveActorInFormation proRawBattleCommandMoveActorInFormation = _0024awb<ProRawBattleCommandMoveActorInFormation>(_1.CommandBody);
+				return new RawBattleCommandMovePlayerActorInFormation((ControllerId)proRawBattleCommandMoveActorInFormation.ControllerId, proRawBattleCommandMoveActorInFormation.ActorId, _0024Jwb(proRawBattleCommandMoveActorInFormation.Location));
 			}
 			case BattleCommandType.RemovePlayerActorInFormation:
 			{
-				ProRawBattleCommandRemoveActorInFormation proRawBattleCommandRemoveActorInFormation = _0024VVb<ProRawBattleCommandRemoveActorInFormation>(_1.CommandBody);
+				ProRawBattleCommandRemoveActorInFormation proRawBattleCommandRemoveActorInFormation = _0024awb<ProRawBattleCommandRemoveActorInFormation>(_1.CommandBody);
 				return new RawBattleCommandRemovePlayerActorInFormation((ControllerId)proRawBattleCommandRemoveActorInFormation.ControllerId, proRawBattleCommandRemoveActorInFormation.ActorId);
 			}
 			case BattleCommandType.SelectSkill:
 			{
-				ProRawBattleCommandActorSelectSkill proRawBattleCommandActorSelectSkill = _0024VVb<ProRawBattleCommandActorSelectSkill>(_1.CommandBody);
+				ProRawBattleCommandActorSelectSkill proRawBattleCommandActorSelectSkill = _0024awb<ProRawBattleCommandActorSelectSkill>(_1.CommandBody);
 				return new RawBattleCommandActorSelectSkill((ControllerId)proRawBattleCommandActorSelectSkill.ControllerId, proRawBattleCommandActorSelectSkill.ActorId, (SkillTypeEnum)proRawBattleCommandActorSelectSkill.SkillType, proRawBattleCommandActorSelectSkill.SkillId, proRawBattleCommandActorSelectSkill.IsSelect);
 			}
 			case BattleCommandType.FormationConfirm:
 			{
-				ProRawBattleCommandFormationConfirm proRawBattleCommandFormationConfirm = _0024VVb<ProRawBattleCommandFormationConfirm>(_1.CommandBody);
+				ProRawBattleCommandFormationConfirm proRawBattleCommandFormationConfirm = _0024awb<ProRawBattleCommandFormationConfirm>(_1.CommandBody);
 				return new RawBattleCommandFormationConfirm((ControllerId)proRawBattleCommandFormationConfirm.ControllerId)
 				{
 					ExecuteTime = proRawBattleCommandFormationConfirm.ExecuteTime
 				};
 			}
 			case BattleCommandType.CancelFormationConfirm:
-				return new RawBattleCommandCancelFormationConfirm((ControllerId)_0024VVb<ProRawBattleCommandCancelFormationConfirm>(_1.CommandBody).ControllerId);
+				return new RawBattleCommandCancelFormationConfirm((ControllerId)_0024awb<ProRawBattleCommandCancelFormationConfirm>(_1.CommandBody).ControllerId);
 			case BattleCommandType.Wait:
 			{
-				ProRawBattleCommandWait proRawBattleCommandWait = _0024VVb<ProRawBattleCommandWait>(_1.CommandBody);
-				return new RawBattleCommandActorWait((ControllerId)proRawBattleCommandWait.ControllerId, proRawBattleCommandWait.FightStep, proRawBattleCommandWait.ActorId, _0024ewb(proRawBattleCommandWait.MoveLocation), proRawBattleCommandWait.UsedPublicInputTimeOut)
+				ProRawBattleCommandWait proRawBattleCommandWait = _0024awb<ProRawBattleCommandWait>(_1.CommandBody);
+				return new RawBattleCommandActorWait((ControllerId)proRawBattleCommandWait.ControllerId, proRawBattleCommandWait.FightStep, proRawBattleCommandWait.ActorId, _0024Jwb(proRawBattleCommandWait.MoveLocation), proRawBattleCommandWait.UsedPublicInputTimeOut)
 				{
 					ExecuteTime = proRawBattleCommandWait.ExecuteTime
 				};
 			}
 			case BattleCommandType.CastSkill:
 			{
-				ProRawBattleCommandCastSkill proRawBattleCommandCastSkill = _0024VVb<ProRawBattleCommandCastSkill>(_1.CommandBody);
-				return new RawBattleCommandActorCastSkill((ControllerId)proRawBattleCommandCastSkill.ControllerId, proRawBattleCommandCastSkill.FightStep, proRawBattleCommandCastSkill.ActorId, proRawBattleCommandCastSkill.SkillId, _0024ewb(proRawBattleCommandCastSkill.MoveLocation), _0024ewb(proRawBattleCommandCastSkill.CastLocation1), _0024ewb(proRawBattleCommandCastSkill.CastLocation2), proRawBattleCommandCastSkill.UsedPublicInputTimeOut)
+				ProRawBattleCommandCastSkill proRawBattleCommandCastSkill = _0024awb<ProRawBattleCommandCastSkill>(_1.CommandBody);
+				return new RawBattleCommandActorCastSkill((ControllerId)proRawBattleCommandCastSkill.ControllerId, proRawBattleCommandCastSkill.FightStep, proRawBattleCommandCastSkill.ActorId, proRawBattleCommandCastSkill.SkillId, _0024Jwb(proRawBattleCommandCastSkill.MoveLocation), _0024Jwb(proRawBattleCommandCastSkill.CastLocation1), _0024Jwb(proRawBattleCommandCastSkill.CastLocation2), proRawBattleCommandCastSkill.UsedPublicInputTimeOut)
 				{
 					ExecuteTime = proRawBattleCommandCastSkill.ExecuteTime
 				};
 			}
 			case BattleCommandType.SetTrusteeship:
 			{
-				ProRawBattleCommandSetTrusteeship proRawBattleCommandSetTrusteeship = _0024VVb<ProRawBattleCommandSetTrusteeship>(_1.CommandBody);
+				ProRawBattleCommandSetTrusteeship proRawBattleCommandSetTrusteeship = _0024awb<ProRawBattleCommandSetTrusteeship>(_1.CommandBody);
 				return new RawBattleCommandSetTrusteeship((ControllerId)proRawBattleCommandSetTrusteeship.ControllerId, proRawBattleCommandSetTrusteeship.IsTrusteeship);
 			}
 			case BattleCommandType.SetBattleAssist:
 			{
-				ProRawBattleCommandSetBattleAssist proRawBattleCommandSetBattleAssist = _0024VVb<ProRawBattleCommandSetBattleAssist>(_1.CommandBody);
+				ProRawBattleCommandSetBattleAssist proRawBattleCommandSetBattleAssist = _0024awb<ProRawBattleCommandSetBattleAssist>(_1.CommandBody);
 				return new RawBattleCommandSetBattleAssist((ControllerId)proRawBattleCommandSetBattleAssist.ControllerId, proRawBattleCommandSetBattleAssist.BattleAssistId);
 			}
 			case BattleCommandType.ConnectStatusUpdate:
 			{
-				ProRawBattleCommandConnectStatusUpdate proRawBattleCommandConnectStatusUpdate = _0024VVb<ProRawBattleCommandConnectStatusUpdate>(_1.CommandBody);
+				ProRawBattleCommandConnectStatusUpdate proRawBattleCommandConnectStatusUpdate = _0024awb<ProRawBattleCommandConnectStatusUpdate>(_1.CommandBody);
 				return new RawBattleCommandConnectStatusUpdate((ControllerId)proRawBattleCommandConnectStatusUpdate.ControllerId, proRawBattleCommandConnectStatusUpdate.IsConnected);
 			}
 			case BattleCommandType.GiveUp:
 			{
-				ProRawBattleCommandGiveUp proRawBattleCommandGiveUp = _0024VVb<ProRawBattleCommandGiveUp>(_1.CommandBody);
+				ProRawBattleCommandGiveUp proRawBattleCommandGiveUp = _0024awb<ProRawBattleCommandGiveUp>(_1.CommandBody);
 				return new RawBattleCommandGiveUp((ControllerId)proRawBattleCommandGiveUp.ControllerId, (GiveUpType)proRawBattleCommandGiveUp.GiveUpType);
 			}
 			case BattleCommandType.StartTeamQuitVote:
-				return new RawBattleCommandStartTeamQuitVote((ControllerId)_0024VVb<ProRawBattleCommandStartTeamQuitVote>(_1.CommandBody).ControllerId);
+				return new RawBattleCommandStartTeamQuitVote((ControllerId)_0024awb<ProRawBattleCommandStartTeamQuitVote>(_1.CommandBody).ControllerId);
 			case BattleCommandType.JoinTeamQuitVote:
 			{
-				ProRawBattleCommandJoinTeamQuitVote proRawBattleCommandJoinTeamQuitVote = _0024VVb<ProRawBattleCommandJoinTeamQuitVote>(_1.CommandBody);
+				ProRawBattleCommandJoinTeamQuitVote proRawBattleCommandJoinTeamQuitVote = _0024awb<ProRawBattleCommandJoinTeamQuitVote>(_1.CommandBody);
 				return new RawBattleCommandJoinTeamQuitVote((ControllerId)proRawBattleCommandJoinTeamQuitVote.ControllerId, (TeamVoteStatus)proRawBattleCommandJoinTeamQuitVote.Status);
 			}
 			case BattleCommandType.GetReady:
 			{
-				ProRawBattleCommandGetReady proRawBattleCommandGetReady = _0024VVb<ProRawBattleCommandGetReady>(_1.CommandBody);
+				ProRawBattleCommandGetReady proRawBattleCommandGetReady = _0024awb<ProRawBattleCommandGetReady>(_1.CommandBody);
 				return new RawBattleCommandGetReady((ControllerId)proRawBattleCommandGetReady.ControllerId, proRawBattleCommandGetReady.GetReadyTime);
 			}
 			case BattleCommandType.BanPick:
 			{
-				ProRawBattleCommandBanPick proRawBattleCommandBanPick = _0024VVb<ProRawBattleCommandBanPick>(_1.CommandBody);
+				ProRawBattleCommandBanPick proRawBattleCommandBanPick = _0024awb<ProRawBattleCommandBanPick>(_1.CommandBody);
 				RawBattleCommandBanPick rawBattleCommandBanPick = new RawBattleCommandBanPick((ControllerId)proRawBattleCommandBanPick.ControllerId, proRawBattleCommandBanPick.BanPickType, proRawBattleCommandBanPick.TargetCharIds, proRawBattleCommandBanPick.UsedPublicBanPickTimeOut);
 				rawBattleCommandBanPick.ExecuteTime = proRawBattleCommandBanPick.ExecuteTime;
 				foreach (ProCharInstanceInfo pickedCharInfo in proRawBattleCommandBanPick.PickedCharInfos)
 				{
-					rawBattleCommandBanPick.PickedCharInfos.Add(_0024Pwb(pickedCharInfo));
+					rawBattleCommandBanPick.PickedCharInfos.Add(_0024vwb(pickedCharInfo));
 				}
 				return rawBattleCommandBanPick;
 			}
 			case BattleCommandType.SetFirstAction:
 			{
-				ProRawBattleCommandSetFirstAction proRawBattleCommandSetFirstAction = _0024VVb<ProRawBattleCommandSetFirstAction>(_1.CommandBody);
+				ProRawBattleCommandSetFirstAction proRawBattleCommandSetFirstAction = _0024awb<ProRawBattleCommandSetFirstAction>(_1.CommandBody);
 				return new RawBattleCommandSetFirstAction((ControllerId)proRawBattleCommandSetFirstAction.ControllerId, proRawBattleCommandSetFirstAction.IsFirstAction)
 				{
 					ExecuteTime = proRawBattleCommandSetFirstAction.ExecuteTime
@@ -1427,7 +1427,7 @@ public static class PBTransformer
 			}
 			case BattleCommandType.UpdatePrepareTeam:
 			{
-				ProRawBattleCommandUpdatePrepareTeam proRawBattleCommandUpdatePrepareTeam = _0024VVb<ProRawBattleCommandUpdatePrepareTeam>(_1.CommandBody);
+				ProRawBattleCommandUpdatePrepareTeam proRawBattleCommandUpdatePrepareTeam = _0024awb<ProRawBattleCommandUpdatePrepareTeam>(_1.CommandBody);
 				return new RawBattleCommandUpdatePrepareTeam((ControllerId)proRawBattleCommandUpdatePrepareTeam.ControllerId, proRawBattleCommandUpdatePrepareTeam.BoxCharIds)
 				{
 					ExecuteTime = proRawBattleCommandUpdatePrepareTeam.ExecuteTime
@@ -1435,7 +1435,7 @@ public static class PBTransformer
 			}
 			case BattleCommandType.CardExchangeHandCard:
 			{
-				ProRawBattleCommandCardExchangeHandCard proRawBattleCommandCardExchangeHandCard = _0024VVb<ProRawBattleCommandCardExchangeHandCard>(_1.CommandBody);
+				ProRawBattleCommandCardExchangeHandCard proRawBattleCommandCardExchangeHandCard = _0024awb<ProRawBattleCommandCardExchangeHandCard>(_1.CommandBody);
 				return new RawBattleCommandCardExchangeHandCard((ControllerId)proRawBattleCommandCardExchangeHandCard.ControllerId, proRawBattleCommandCardExchangeHandCard.InstanceCardIds)
 				{
 					ExecuteTime = proRawBattleCommandCardExchangeHandCard.ExecuteTime
@@ -1443,12 +1443,12 @@ public static class PBTransformer
 			}
 			case BattleCommandType.CardPlayCard:
 			{
-				ProRawBattleCommandCardPlayCard proRawBattleCommandCardPlayCard = _0024VVb<ProRawBattleCommandCardPlayCard>(_1.CommandBody);
-				return new RawBattleCommandCardPlayCard((ControllerId)proRawBattleCommandCardPlayCard.ControllerId, proRawBattleCommandCardPlayCard.FightStep, _0024ewb(proRawBattleCommandCardPlayCard.Param1), _0024ewb(proRawBattleCommandCardPlayCard.Param2), proRawBattleCommandCardPlayCard.CardInstanceId, proRawBattleCommandCardPlayCard.ExtraIntParam);
+				ProRawBattleCommandCardPlayCard proRawBattleCommandCardPlayCard = _0024awb<ProRawBattleCommandCardPlayCard>(_1.CommandBody);
+				return new RawBattleCommandCardPlayCard((ControllerId)proRawBattleCommandCardPlayCard.ControllerId, proRawBattleCommandCardPlayCard.FightStep, _0024Jwb(proRawBattleCommandCardPlayCard.Param1), _0024Jwb(proRawBattleCommandCardPlayCard.Param2), proRawBattleCommandCardPlayCard.CardInstanceId, proRawBattleCommandCardPlayCard.ExtraIntParam);
 			}
 			case BattleCommandType.CardEndTurn:
 			{
-				ProRawBattleCommandCardEndTurn proRawBattleCommandCardEndTurn = _0024VVb<ProRawBattleCommandCardEndTurn>(_1.CommandBody);
+				ProRawBattleCommandCardEndTurn proRawBattleCommandCardEndTurn = _0024awb<ProRawBattleCommandCardEndTurn>(_1.CommandBody);
 				return new RawBattleCommandCardEndTurn((ControllerId)proRawBattleCommandCardEndTurn.ControllerId, proRawBattleCommandCardEndTurn.FightStep, proRawBattleCommandCardEndTurn.TeamId, proRawBattleCommandCardEndTurn.NextTurnInputTimeout)
 				{
 					ExecuteTime = proRawBattleCommandCardEndTurn.ExecuteTime
@@ -1456,27 +1456,27 @@ public static class PBTransformer
 			}
 			case BattleCommandType.CardCastMonsterRefinerSpell:
 			{
-				ProRawBattleCommandCardCastMonsterRefinerSpell proRawBattleCommandCardCastMonsterRefinerSpell = _0024VVb<ProRawBattleCommandCardCastMonsterRefinerSpell>(_1.CommandBody);
-				return new RawBattleCommandCardCastMonsterRefinerSpell((ControllerId)proRawBattleCommandCardCastMonsterRefinerSpell.ControllerId, proRawBattleCommandCardCastMonsterRefinerSpell.FightStep, _0024ewb(proRawBattleCommandCardCastMonsterRefinerSpell.Param1), _0024ewb(proRawBattleCommandCardCastMonsterRefinerSpell.Param2), proRawBattleCommandCardCastMonsterRefinerSpell.ExtraIntParam);
+				ProRawBattleCommandCardCastMonsterRefinerSpell proRawBattleCommandCardCastMonsterRefinerSpell = _0024awb<ProRawBattleCommandCardCastMonsterRefinerSpell>(_1.CommandBody);
+				return new RawBattleCommandCardCastMonsterRefinerSpell((ControllerId)proRawBattleCommandCardCastMonsterRefinerSpell.ControllerId, proRawBattleCommandCardCastMonsterRefinerSpell.FightStep, _0024Jwb(proRawBattleCommandCardCastMonsterRefinerSpell.Param1), _0024Jwb(proRawBattleCommandCardCastMonsterRefinerSpell.Param2), proRawBattleCommandCardCastMonsterRefinerSpell.ExtraIntParam);
 			}
 			case BattleCommandType.GMCmd:
 			{
-				ProRawBattleCommandGMCmd proRawBattleCommandGMCmd = _0024VVb<ProRawBattleCommandGMCmd>(_1.CommandBody);
+				ProRawBattleCommandGMCmd proRawBattleCommandGMCmd = _0024awb<ProRawBattleCommandGMCmd>(_1.CommandBody);
 				return new RawBattleCommandGMCmd((ControllerId)proRawBattleCommandGMCmd.ControllerId, proRawBattleCommandGMCmd.FightStep, proRawBattleCommandGMCmd.StrCmd);
 			}
 			case BattleCommandType.SetReInforceActorInFormation:
 			{
-				ProRawBattleCommandSetReInforceActorInFormation proRawBattleCommandSetReInforceActorInFormation = _0024VVb<ProRawBattleCommandSetReInforceActorInFormation>(_1.CommandBody);
+				ProRawBattleCommandSetReInforceActorInFormation proRawBattleCommandSetReInforceActorInFormation = _0024awb<ProRawBattleCommandSetReInforceActorInFormation>(_1.CommandBody);
 				return new RawBattleCommandSetReInforceActorInFormation((ControllerId)proRawBattleCommandSetReInforceActorInFormation.ControllerId, proRawBattleCommandSetReInforceActorInFormation.CharId, proRawBattleCommandSetReInforceActorInFormation.SkillId, proRawBattleCommandSetReInforceActorInFormation.SkinId, proRawBattleCommandSetReInforceActorInFormation.Star);
 			}
 			case BattleCommandType.RemoveReInforceActorInFormation:
 			{
-				ProRawBattleCommandRemoveReInforceActorInFormation proRawBattleCommandRemoveReInforceActorInFormation = _0024VVb<ProRawBattleCommandRemoveReInforceActorInFormation>(_1.CommandBody);
+				ProRawBattleCommandRemoveReInforceActorInFormation proRawBattleCommandRemoveReInforceActorInFormation = _0024awb<ProRawBattleCommandRemoveReInforceActorInFormation>(_1.CommandBody);
 				return new RawBattleCommandRemoveReInforceActorInFormation((ControllerId)proRawBattleCommandRemoveReInforceActorInFormation.ControllerId, proRawBattleCommandRemoveReInforceActorInFormation.CharId, proRawBattleCommandRemoveReInforceActorInFormation.SkillId);
 			}
 			case BattleCommandType.MoveReInforceActorInFormation:
 			{
-				ProRawBattleCommandMoveReInforceActorInFormation proRawBattleCommandMoveReInforceActorInFormation = _0024VVb<ProRawBattleCommandMoveReInforceActorInFormation>(_1.CommandBody);
+				ProRawBattleCommandMoveReInforceActorInFormation proRawBattleCommandMoveReInforceActorInFormation = _0024awb<ProRawBattleCommandMoveReInforceActorInFormation>(_1.CommandBody);
 				return new RawBattleCommandMoveReInforceActorInFormation((ControllerId)proRawBattleCommandMoveReInforceActorInFormation.ControllerId, proRawBattleCommandMoveReInforceActorInFormation.SkillId1, proRawBattleCommandMoveReInforceActorInFormation.SkillId2);
 			}
 			default:
@@ -1489,51 +1489,51 @@ public static class PBTransformer
 		}
 	}
 
-	public static IRawBattleCommand _0024vVb(ByteString _1)
+	public static IRawBattleCommand _0024ZVb(ByteString _1)
 	{
 		try
 		{
-			return _0024UVb(_0024VVb<ProRawBattleCommand>(_1));
+			return _0024zVb(_0024awb<ProRawBattleCommand>(_1));
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024Pdb("ParseRawBattleCommand fail " + ex);
+			DebugUtility._0024rdb("ParseRawBattleCommand fail " + ex);
 			throw;
 		}
 	}
 
-	public static T _0024VVb<T>(ByteString _1)
+	public static T _0024awb<T>(ByteString _1)
 	{
 		return ((T)ProtobufGoogleHelper.DeserializeMsgByType(typeof(T), _1)) ?? throw new Exception("DeserializeMsg fail");
 	}
 
-	public static BattleLocal _0024wVb(ProBattleLocal _1)
+	public static BattleLocal _0024Awb(ProBattleLocal _1)
 	{
 		BattleLocal battleLocal = new BattleLocal();
 		battleLocal.m_saveDateTime = new DateTime(_1.SaveDateTime);
-		battleLocal.m_battleRecord = _0024yVb(_1.BattleRecord);
+		battleLocal.m_battleRecord = _0024Cwb(_1.BattleRecord);
 		battleLocal.m_battleType = (BattleType)_1.BattleType;
 		if (_1.ArenaLocalParams != null)
 		{
-			battleLocal.m_arenaLocalParams = _0024xVb(_1.ArenaLocalParams);
+			battleLocal.m_arenaLocalParams = _0024Bwb(_1.ArenaLocalParams);
 		}
 		return battleLocal;
 	}
 
-	public static ProBattleLocal _0024WVb(BattleLocal _1)
+	public static ProBattleLocal _0024bwb(BattleLocal _1)
 	{
 		ProBattleLocal proBattleLocal = new ProBattleLocal();
 		proBattleLocal.SaveDateTime = _1.m_saveDateTime.Ticks;
-		proBattleLocal.BattleRecord = _0024YVb(_1.m_battleRecord);
+		proBattleLocal.BattleRecord = _0024dwb(_1.m_battleRecord);
 		proBattleLocal.BattleType = (int)_1.m_battleType;
 		if (_1.m_arenaLocalParams != null)
 		{
-			proBattleLocal.ArenaLocalParams = _0024XVb(_1.m_arenaLocalParams);
+			proBattleLocal.ArenaLocalParams = _0024cwb(_1.m_arenaLocalParams);
 		}
 		return proBattleLocal;
 	}
 
-	public static BattlePVE4ArenaLocalParams _0024xVb(ProBattlePVE4ArenaLocalParams _1)
+	public static BattlePVE4ArenaLocalParams _0024Bwb(ProBattlePVE4ArenaLocalParams _1)
 	{
 		return new BattlePVE4ArenaLocalParams
 		{
@@ -1541,7 +1541,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBattlePVE4ArenaLocalParams _0024XVb(BattlePVE4ArenaLocalParams _1)
+	public static ProBattlePVE4ArenaLocalParams _0024cwb(BattlePVE4ArenaLocalParams _1)
 	{
 		return new ProBattlePVE4ArenaLocalParams
 		{
@@ -1549,7 +1549,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BattleRecord _0024yVb(ProBattleRecord _1)
+	public static BattleRecord _0024Cwb(ProBattleRecord _1)
 	{
 		if (_1 == null)
 		{
@@ -1557,7 +1557,7 @@ public static class PBTransformer
 		}
 		BattleRecord battleRecord = ((_1.ReportInfo == null || _1.ReportInfo.InstanceId == 0) ? new BattleRecord() : new ArenaBattleReport
 		{
-			ReportInfo = _0024IVb(_1.ReportInfo)
+			ReportInfo = _0024nVb(_1.ReportInfo)
 		});
 		battleRecord.m_sign = _1.Sign;
 		battleRecord.m_battleType = (BattleType)_1.BattleType;
@@ -1578,11 +1578,11 @@ public static class PBTransformer
 		battleRecord.m_battleState = _1.BattleState;
 		foreach (ProPlayerTeamBattleFormationInfo playerTeamBattleFormation in _1.PlayerTeamBattleFormations)
 		{
-			battleRecord.m_playerFormationList.Add(_0024gwb(playerTeamBattleFormation));
+			battleRecord.m_playerFormationList.Add(_0024Lwb(playerTeamBattleFormation));
 		}
 		foreach (ProFightCmd fightCmd in _1.FightCmdList)
 		{
-			battleRecord._0024xeb(_0024ZVb(fightCmd));
+			battleRecord._0024Yeb(_0024ewb(fightCmd));
 		}
 		battleRecord.m_controlTypes.Clear();
 		foreach (int controlType in _1.ControlTypes)
@@ -1593,57 +1593,57 @@ public static class PBTransformer
 		battleRecord.m_defendCampBattleAssist.AddRange(_1.DefendBattleAssist);
 		foreach (ProParticularBufInfo attckCampParticularBufInfo in _1.AttckCampParticularBufInfos)
 		{
-			battleRecord.m_attackCampParticularBufInfos.Add(_0024Vwb(attckCampParticularBufInfo));
+			battleRecord.m_attackCampParticularBufInfos.Add(_0024bWb(attckCampParticularBufInfo));
 		}
 		foreach (ProParticularBufInfo defendCampParticularBufInfo in _1.DefendCampParticularBufInfos)
 		{
-			battleRecord.m_defendCampParticularBufInfos.Add(_0024Vwb(defendCampParticularBufInfo));
+			battleRecord.m_defendCampParticularBufInfos.Add(_0024bWb(defendCampParticularBufInfo));
 		}
 		foreach (ProPlayerEnvironmentInfo playerEnvInfo in _1.PlayerEnvInfos)
 		{
-			battleRecord.m_playerEnvironmentInfos.Add(_0024Wwb(playerEnvInfo));
+			battleRecord.m_playerEnvironmentInfos.Add(_0024cWb(playerEnvInfo));
 		}
 		battleRecord.m_eventTriggerIds.AddRange(_1.EventTriggerIds);
 		battleRecord.m_ctxParams.AddRange(_1.CtxPrarms);
 		if (_1.ExtraInfoType == 1)
 		{
-			ProBattleRecordBanPickExtraInfo proBattleRecordBanPickExtraInfo = _0024VVb<ProBattleRecordBanPickExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024iCB(proBattleRecordBanPickExtraInfo);
+			ProBattleRecordBanPickExtraInfo proBattleRecordBanPickExtraInfo = _0024awb<ProBattleRecordBanPickExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024VCB(proBattleRecordBanPickExtraInfo);
 		}
 		else if (_1.ExtraInfoType == 2)
 		{
-			ProBattleRecordSBSectExtraInfo proBattleRecordSBSectExtraInfo = _0024VVb<ProBattleRecordSBSectExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024bwb(proBattleRecordSBSectExtraInfo);
+			ProBattleRecordSBSectExtraInfo proBattleRecordSBSectExtraInfo = _0024awb<ProBattleRecordSBSectExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024Fwb(proBattleRecordSBSectExtraInfo);
 		}
 		else if (_1.ExtraInfoType == 3)
 		{
-			ProBattleRecordSouShenCardExtraInfo proBattleRecordSouShenCardExtraInfo = _0024VVb<ProBattleRecordSouShenCardExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024IEB(proBattleRecordSouShenCardExtraInfo);
+			ProBattleRecordSouShenCardExtraInfo proBattleRecordSouShenCardExtraInfo = _0024awb<ProBattleRecordSouShenCardExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024wEB(proBattleRecordSouShenCardExtraInfo);
 		}
 		else if (_1.ExtraInfoType == 4)
 		{
-			ProBattleRecordPVPGradeExtraInfo proBattleRecordPVPGradeExtraInfo = _0024VVb<ProBattleRecordPVPGradeExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024hCB(proBattleRecordPVPGradeExtraInfo);
+			ProBattleRecordPVPGradeExtraInfo proBattleRecordPVPGradeExtraInfo = _0024awb<ProBattleRecordPVPGradeExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024UCB(proBattleRecordPVPGradeExtraInfo);
 		}
 		else if (_1.ExtraInfoType == 5)
 		{
-			ProBattleRecordRelicExtraInfo proBattleRecordRelicExtraInfo = _0024VVb<ProBattleRecordRelicExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024RdB(proBattleRecordRelicExtraInfo);
+			ProBattleRecordRelicExtraInfo proBattleRecordRelicExtraInfo = _0024awb<ProBattleRecordRelicExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024fDB(proBattleRecordRelicExtraInfo);
 		}
 		else if (_1.ExtraInfoType == 6)
 		{
-			ProBattleRecordCTriditionalStyleExtraInfo proBattleRecordCTriditionalStyleExtraInfo = _0024VVb<ProBattleRecordCTriditionalStyleExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024bXb(proBattleRecordCTriditionalStyleExtraInfo);
+			ProBattleRecordCTriditionalStyleExtraInfo proBattleRecordCTriditionalStyleExtraInfo = _0024awb<ProBattleRecordCTriditionalStyleExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024GXb(proBattleRecordCTriditionalStyleExtraInfo);
 		}
 		else if (_1.ExtraInfoType == 7)
 		{
-			ProBattleRecordGDTribulationExtraInfo proBattleRecordGDTribulationExtraInfo = _0024VVb<ProBattleRecordGDTribulationExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024YZb(proBattleRecordGDTribulationExtraInfo);
+			ProBattleRecordGDTribulationExtraInfo proBattleRecordGDTribulationExtraInfo = _0024awb<ProBattleRecordGDTribulationExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024eaB(proBattleRecordGDTribulationExtraInfo);
 		}
 		else if (_1.ExtraInfoType == 8)
 		{
-			ProBattleRecordSixXuanXuExtraInfo proBattleRecordSixXuanXuExtraInfo = _0024VVb<ProBattleRecordSixXuanXuExtraInfo>(_1.ExtraInfo);
-			battleRecord.m_extraInfo = _0024cwb(proBattleRecordSixXuanXuExtraInfo);
+			ProBattleRecordSixXuanXuExtraInfo proBattleRecordSixXuanXuExtraInfo = _0024awb<ProBattleRecordSixXuanXuExtraInfo>(_1.ExtraInfo);
+			battleRecord.m_extraInfo = _0024Hwb(proBattleRecordSixXuanXuExtraInfo);
 		}
 		foreach (ProDictionary item in _1.ActorId2HpRemainPercent)
 		{
@@ -1666,7 +1666,7 @@ public static class PBTransformer
 		return battleRecord;
 	}
 
-	public static ProBattleRecord _0024YVb(BattleRecord _1)
+	public static ProBattleRecord _0024dwb(BattleRecord _1)
 	{
 		if (_1 == null)
 		{
@@ -1687,11 +1687,11 @@ public static class PBTransformer
 		proBattleRecord.KillEnemys.AddRange(_1.m_attackerKillEnemyList);
 		foreach (PlayerTeamBattleFormationInfo playerFormation in _1.m_playerFormationList)
 		{
-			proBattleRecord.PlayerTeamBattleFormations.Add(_0024Gwb(playerFormation));
+			proBattleRecord.PlayerTeamBattleFormations.Add(_0024mwb(playerFormation));
 		}
-		foreach (FightCmd item in _1._0024Xeb())
+		foreach (FightCmd item in _1._0024zeb())
 		{
-			proBattleRecord.FightCmdList.Add(_0024zVb(item));
+			proBattleRecord.FightCmdList.Add(_0024Dwb(item));
 		}
 		proBattleRecord.IsGiveUp = _1.m_isGiveUp;
 		proBattleRecord.BattleState = _1.m_battleState;
@@ -1703,29 +1703,29 @@ public static class PBTransformer
 		proBattleRecord.DefendBattleAssist.AddRange(_1.m_defendCampBattleAssist);
 		foreach (ParticularBufInfo attackCampParticularBufInfo in _1.m_attackCampParticularBufInfos)
 		{
-			proBattleRecord.AttckCampParticularBufInfos.Add(_0024vwb(attackCampParticularBufInfo));
+			proBattleRecord.AttckCampParticularBufInfos.Add(_0024AWb(attackCampParticularBufInfo));
 		}
 		foreach (ParticularBufInfo defendCampParticularBufInfo in _1.m_defendCampParticularBufInfos)
 		{
-			proBattleRecord.DefendCampParticularBufInfos.Add(_0024vwb(defendCampParticularBufInfo));
+			proBattleRecord.DefendCampParticularBufInfos.Add(_0024AWb(defendCampParticularBufInfo));
 		}
 		foreach (PlayerEnvironmentInfo playerEnvironmentInfo in _1.m_playerEnvironmentInfos)
 		{
-			proBattleRecord.PlayerEnvInfos.Add(_0024wwb(playerEnvironmentInfo));
+			proBattleRecord.PlayerEnvInfos.Add(_0024BWb(playerEnvironmentInfo));
 		}
 		if (_1 is ArenaBattleReport)
 		{
 			ArenaBattleReport arenaBattleReport = _1 as ArenaBattleReport;
-			proBattleRecord.ReportInfo = _0024jVb(arenaBattleReport.ReportInfo);
+			proBattleRecord.ReportInfo = _0024NVb(arenaBattleReport.ReportInfo);
 		}
 		proBattleRecord.EventTriggerIds.AddRange(_1.m_eventTriggerIds);
 		proBattleRecord.CtxPrarms.AddRange(_1.m_ctxParams);
 		if (_1.m_extraInfo != null)
 		{
-			proBattleRecord.ExtraInfoType = _1.m_extraInfo._0024CCd();
+			proBattleRecord.ExtraInfoType = _1.m_extraInfo._0024Ehd();
 			if (proBattleRecord.ExtraInfoType == 1)
 			{
-				ProBattleRecordBanPickExtraInfo proBattleRecordBanPickExtraInfo = _0024ICB(_1.m_extraInfo as BattleRecordBanPickExtraInfo);
+				ProBattleRecordBanPickExtraInfo proBattleRecordBanPickExtraInfo = _0024wCB(_1.m_extraInfo as BattleRecordBanPickExtraInfo);
 				if (proBattleRecordBanPickExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordBanPickExtraInfo.ToByteArray();
@@ -1733,7 +1733,7 @@ public static class PBTransformer
 			}
 			else if (proBattleRecord.ExtraInfoType == 2)
 			{
-				ProBattleRecordSBSectExtraInfo proBattleRecordSBSectExtraInfo = _0024Bwb(_1.m_extraInfo as BattleRecordSBSectExtraInfo);
+				ProBattleRecordSBSectExtraInfo proBattleRecordSBSectExtraInfo = _0024gwb(_1.m_extraInfo as BattleRecordSBSectExtraInfo);
 				if (proBattleRecordSBSectExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordSBSectExtraInfo.ToByteArray();
@@ -1741,7 +1741,7 @@ public static class PBTransformer
 			}
 			else if (proBattleRecord.ExtraInfoType == 3)
 			{
-				ProBattleRecordSouShenCardExtraInfo proBattleRecordSouShenCardExtraInfo = _0024jEB(_1.m_extraInfo as BattleRecordSouShenCardExtraInfo);
+				ProBattleRecordSouShenCardExtraInfo proBattleRecordSouShenCardExtraInfo = _0024WEB(_1.m_extraInfo as BattleRecordSouShenCardExtraInfo);
 				if (proBattleRecordSouShenCardExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordSouShenCardExtraInfo.ToByteArray();
@@ -1749,7 +1749,7 @@ public static class PBTransformer
 			}
 			else if (proBattleRecord.ExtraInfoType == 4)
 			{
-				ProBattleRecordPVPGradeExtraInfo proBattleRecordPVPGradeExtraInfo = _0024HCB(_1.m_extraInfo as BattleRecordPVPGradeExtraInfo);
+				ProBattleRecordPVPGradeExtraInfo proBattleRecordPVPGradeExtraInfo = _0024vCB(_1.m_extraInfo as BattleRecordPVPGradeExtraInfo);
 				if (proBattleRecordPVPGradeExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordPVPGradeExtraInfo.ToByteArray();
@@ -1757,7 +1757,7 @@ public static class PBTransformer
 			}
 			else if (proBattleRecord.ExtraInfoType == 5)
 			{
-				ProBattleRecordRelicExtraInfo proBattleRecordRelicExtraInfo = _0024sdB(_1.m_extraInfo as BattleRecordRelicExtraInfo);
+				ProBattleRecordRelicExtraInfo proBattleRecordRelicExtraInfo = _0024FDB(_1.m_extraInfo as BattleRecordRelicExtraInfo);
 				if (proBattleRecordRelicExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordRelicExtraInfo.ToByteArray();
@@ -1765,7 +1765,7 @@ public static class PBTransformer
 			}
 			else if (proBattleRecord.ExtraInfoType == 6)
 			{
-				ProBattleRecordCTriditionalStyleExtraInfo proBattleRecordCTriditionalStyleExtraInfo = _0024BXb(_1.m_extraInfo as BattleRecordCTriditionalStyleExtraInfo);
+				ProBattleRecordCTriditionalStyleExtraInfo proBattleRecordCTriditionalStyleExtraInfo = _0024hXb(_1.m_extraInfo as BattleRecordCTriditionalStyleExtraInfo);
 				if (proBattleRecordCTriditionalStyleExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordCTriditionalStyleExtraInfo.ToByteArray();
@@ -1773,7 +1773,7 @@ public static class PBTransformer
 			}
 			else if (proBattleRecord.ExtraInfoType == 7)
 			{
-				ProBattleRecordGDTribulationExtraInfo proBattleRecordGDTribulationExtraInfo = _0024zZb(_1.m_extraInfo as BattleRecordGDTribulationExtraInfo);
+				ProBattleRecordGDTribulationExtraInfo proBattleRecordGDTribulationExtraInfo = _0024EaB(_1.m_extraInfo as BattleRecordGDTribulationExtraInfo);
 				if (proBattleRecordGDTribulationExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordGDTribulationExtraInfo.ToByteArray();
@@ -1781,7 +1781,7 @@ public static class PBTransformer
 			}
 			else if (proBattleRecord.ExtraInfoType == 8)
 			{
-				ProBattleRecordSixXuanXuExtraInfo proBattleRecordSixXuanXuExtraInfo = _0024Cwb(_1.m_extraInfo as BattleRecordSixXuanXuExtraInfo);
+				ProBattleRecordSixXuanXuExtraInfo proBattleRecordSixXuanXuExtraInfo = _0024iwb(_1.m_extraInfo as BattleRecordSixXuanXuExtraInfo);
 				if (proBattleRecordSixXuanXuExtraInfo != null)
 				{
 					proBattleRecord.ExtraInfo = proBattleRecordSixXuanXuExtraInfo.ToByteArray();
@@ -1790,58 +1790,58 @@ public static class PBTransformer
 		}
 		foreach (KeyValuePair<int, int> item2 in _1.m_actorId2HpRemainPercent)
 		{
-			proBattleRecord.ActorId2HpRemainPercent.Add(_0024kYb(item2));
+			proBattleRecord.ActorId2HpRemainPercent.Add(_0024PYb(item2));
 		}
 		foreach (KeyValuePair<int, int> item3 in _1.m_charId2HpRemainPercent)
 		{
-			proBattleRecord.CharId2HpRemainPercent.Add(_0024kYb(item3));
+			proBattleRecord.CharId2HpRemainPercent.Add(_0024PYb(item3));
 		}
 		foreach (KeyValuePair<int, int> item4 in _1.m_actorId2HpRemainValue)
 		{
-			proBattleRecord.ActorId2HpRemainValue.Add(_0024kYb(item4));
+			proBattleRecord.ActorId2HpRemainValue.Add(_0024PYb(item4));
 		}
 		foreach (KeyValuePair<int, int> item5 in _1.m_charId2HpRemainValue)
 		{
-			proBattleRecord.CharId2HpRemainValue.Add(_0024kYb(item5));
+			proBattleRecord.CharId2HpRemainValue.Add(_0024PYb(item5));
 		}
 		proBattleRecord.PlayerControlNPCByGM = _1.m_playerControlNPCByGM;
 		proBattleRecord.BattleTurnCount = _1.m_battleTurnCount;
 		return proBattleRecord;
 	}
 
-	public static ProFightCmd _0024zVb(FightCmd _1)
+	public static ProFightCmd _0024Dwb(FightCmd _1)
 	{
 		ProFightCmd proFightCmd = new ProFightCmd();
 		proFightCmd.ActorId = _1.m_actorId;
 		proFightCmd.CmdType = (int)_1.m_cmdType;
-		proFightCmd.MoveLocation = _0024Ewb(_1.m_moveTo);
+		proFightCmd.MoveLocation = _0024kwb(_1.m_moveTo);
 		proFightCmd.Param1 = _1.m_param1;
 		proFightCmd.Param2 = _1.m_param2;
 		proFightCmd.Param3 = _1.m_param3;
 		proFightCmd.Param4 = _1.m_param4;
 		proFightCmd.ParamList.AddRange(_1.m_paramList);
 		proFightCmd.StrParam = _1.m_strParam;
-		proFightCmd.ExtraInfo = _0024awb(_1.m_extraInfo);
+		proFightCmd.ExtraInfo = _0024Ewb(_1.m_extraInfo);
 		return proFightCmd;
 	}
 
-	public static FightCmd _0024ZVb(ProFightCmd _1)
+	public static FightCmd _0024ewb(ProFightCmd _1)
 	{
 		FightCmd fightCmd = new FightCmd();
 		fightCmd.m_actorId = _1.ActorId;
 		fightCmd.m_cmdType = (FightCmdType)_1.CmdType;
-		fightCmd.m_moveTo = _0024ewb(_1.MoveLocation);
+		fightCmd.m_moveTo = _0024Jwb(_1.MoveLocation);
 		fightCmd.m_param1 = _1.Param1;
 		fightCmd.m_param2 = _1.Param2;
 		fightCmd.m_param3 = _1.Param3;
 		fightCmd.m_param4 = _1.Param4;
 		fightCmd.m_paramList.AddRange(_1.ParamList);
 		fightCmd.m_strParam = _1.StrParam;
-		fightCmd.m_extraInfo = _0024Awb(_1.ExtraInfo);
+		fightCmd.m_extraInfo = _0024fwb(_1.ExtraInfo);
 		return fightCmd;
 	}
 
-	public static ProFightCmdExtraInfo _0024awb(FightCmdExtraInfo _1)
+	public static ProFightCmdExtraInfo _0024Ewb(FightCmdExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1855,7 +1855,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FightCmdExtraInfo _0024Awb(ProFightCmdExtraInfo _1)
+	public static FightCmdExtraInfo _0024fwb(ProFightCmdExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1869,7 +1869,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BattleRecordSBSectExtraInfo _0024bwb(ProBattleRecordSBSectExtraInfo _1)
+	public static BattleRecordSBSectExtraInfo _0024Fwb(ProBattleRecordSBSectExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1880,13 +1880,13 @@ public static class PBTransformer
 		{
 			foreach (ProSBSectDefenceOrganInfo defenceOrgan in _1.DefenceOrgans)
 			{
-				battleRecordSBSectExtraInfo.m_defenceOrgans.Add(_0024SDB(defenceOrgan));
+				battleRecordSBSectExtraInfo.m_defenceOrgans.Add(_0024geB(defenceOrgan));
 			}
 		}
 		return battleRecordSBSectExtraInfo;
 	}
 
-	public static ProBattleRecordSBSectExtraInfo _0024Bwb(BattleRecordSBSectExtraInfo _1)
+	public static ProBattleRecordSBSectExtraInfo _0024gwb(BattleRecordSBSectExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1897,13 +1897,13 @@ public static class PBTransformer
 		{
 			foreach (SBSectDefenceOrganInfo defenceOrgan in _1.m_defenceOrgans)
 			{
-				proBattleRecordSBSectExtraInfo.DefenceOrgans.Add(_0024tDB(defenceOrgan));
+				proBattleRecordSBSectExtraInfo.DefenceOrgans.Add(_0024GeB(defenceOrgan));
 			}
 		}
 		return proBattleRecordSBSectExtraInfo;
 	}
 
-	public static BattleRecordSixXuanXuExtraInfo _0024cwb(ProBattleRecordSixXuanXuExtraInfo _1)
+	public static BattleRecordSixXuanXuExtraInfo _0024Hwb(ProBattleRecordSixXuanXuExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1916,7 +1916,7 @@ public static class PBTransformer
 		return battleRecordSixXuanXuExtraInfo;
 	}
 
-	public static ProBattleRecordSixXuanXuExtraInfo _0024Cwb(BattleRecordSixXuanXuExtraInfo _1)
+	public static ProBattleRecordSixXuanXuExtraInfo _0024iwb(BattleRecordSixXuanXuExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1929,7 +1929,7 @@ public static class PBTransformer
 		return proBattleRecordSixXuanXuExtraInfo;
 	}
 
-	public static BattleBeginInfo _0024dwb(ProBattleBeginInfo _1)
+	public static BattleBeginInfo _0024Iwb(ProBattleBeginInfo _1)
 	{
 		return new BattleBeginInfo
 		{
@@ -1937,7 +1937,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBattleBeginInfo _0024Dwb(BattleBeginInfo _1)
+	public static ProBattleBeginInfo _0024jwb(BattleBeginInfo _1)
 	{
 		return new ProBattleBeginInfo
 		{
@@ -1945,12 +1945,12 @@ public static class PBTransformer
 		};
 	}
 
-	public static Grid2D _0024ewb(ProGrid2D _1)
+	public static Grid2D _0024Jwb(ProGrid2D _1)
 	{
 		return new Grid2D(_1.X, _1.Y);
 	}
 
-	public static ProGrid2D _0024Ewb(Grid2D _1)
+	public static ProGrid2D _0024kwb(Grid2D _1)
 	{
 		return new ProGrid2D
 		{
@@ -1959,53 +1959,53 @@ public static class PBTransformer
 		};
 	}
 
-	public static List<PlayerTeamBattleFormationInfo> _0024fwb(IEnumerable<ProPlayerTeamBattleFormationInfo> _1)
+	public static List<PlayerTeamBattleFormationInfo> _0024Kwb(IEnumerable<ProPlayerTeamBattleFormationInfo> _1)
 	{
 		List<PlayerTeamBattleFormationInfo> list = new List<PlayerTeamBattleFormationInfo>(_1.Count());
 		foreach (ProPlayerTeamBattleFormationInfo item in _1)
 		{
-			list.Add(_0024gwb(item));
+			list.Add(_0024Lwb(item));
 		}
 		return list;
 	}
 
-	public static IEnumerable<ProPlayerTeamBattleFormationInfo> _0024Fwb(IEnumerable<PlayerTeamBattleFormationInfo> _1)
+	public static IEnumerable<ProPlayerTeamBattleFormationInfo> _0024lwb(IEnumerable<PlayerTeamBattleFormationInfo> _1)
 	{
 		List<ProPlayerTeamBattleFormationInfo> list = new List<ProPlayerTeamBattleFormationInfo>(_1.Count());
 		foreach (PlayerTeamBattleFormationInfo item in _1)
 		{
-			list.Add(_0024Gwb(item));
+			list.Add(_0024mwb(item));
 		}
 		return list;
 	}
 
-	public static PlayerTeamBattleFormationInfo _0024gwb(ProPlayerTeamBattleFormationInfo _1)
+	public static PlayerTeamBattleFormationInfo _0024Lwb(ProPlayerTeamBattleFormationInfo _1)
 	{
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = new PlayerTeamBattleFormationInfo();
 		playerTeamBattleFormationInfo.m_playerCtxKey = _1.PlayerCtxKey;
 		foreach (ProPlayerTeamBattleFormationMember formationItem in _1.FormationItems)
 		{
-			playerTeamBattleFormationInfo.m_members.Add(_0024iwb(formationItem));
+			playerTeamBattleFormationInfo.m_members.Add(_0024Nwb(formationItem));
 		}
 		foreach (ProPlayerTeamBattleFormationFaBaoItem formationFaBaoItem in _1.FormationFaBaoItems)
 		{
-			playerTeamBattleFormationInfo.m_fabaoItems.Add(_0024kwb(formationFaBaoItem));
+			playerTeamBattleFormationInfo.m_fabaoItems.Add(_0024Pwb(formationFaBaoItem));
 		}
 		foreach (ProPlayerTeamBattleFormationReInforceItem formationReInforceItem in _1.FormationReInforceItems)
 		{
-			playerTeamBattleFormationInfo.m_reforceItems.Add(_0024Mwb(formationReInforceItem));
+			playerTeamBattleFormationInfo.m_reforceItems.Add(_0024swb(formationReInforceItem));
 		}
-		playerTeamBattleFormationInfo.m_huanShouItem = _0024lwb(_1.HuanShouItem);
-		playerTeamBattleFormationInfo.m_cardGroupInfo = _0024BEB(_1.CardGroupInfo);
+		playerTeamBattleFormationInfo.m_huanShouItem = _0024Qwb(_1.HuanShouItem);
+		playerTeamBattleFormationInfo.m_cardGroupInfo = _0024pEB(_1.CardGroupInfo);
 		playerTeamBattleFormationInfo.m_souShenNPCMonsterRefinerId = _1.SouShenNPCMonsterRefinerId;
 		foreach (ProXiyouRelicInfo item2 in _1.XiyouRelicInfo)
 		{
-			XiyouRelicInfo item = _0024XgB(item2);
+			XiyouRelicInfo item = _0024bhB(item2);
 			playerTeamBattleFormationInfo.m_xiyouRelicInfos.Add(item);
 		}
 		playerTeamBattleFormationInfo.m_battleCamp = (BattleCamp)_1.BattleCamp;
 		playerTeamBattleFormationInfo.m_controllerId = (ControllerId)_1.ControllerId;
-		playerTeamBattleFormationInfo.m_playerInfo = _0024hwb(_1.PlayerInfo);
+		playerTeamBattleFormationInfo.m_playerInfo = _0024Mwb(_1.PlayerInfo);
 		playerTeamBattleFormationInfo.IsRealPlayer = _1.IsRealPlayer;
 		playerTeamBattleFormationInfo.m_initBattleAssist = _1.InitBattleAssist;
 		playerTeamBattleFormationInfo.m_fabaoRuleId = _1.FaBaoRuleId;
@@ -2018,33 +2018,33 @@ public static class PBTransformer
 		return playerTeamBattleFormationInfo;
 	}
 
-	public static ProPlayerTeamBattleFormationInfo _0024Gwb(PlayerTeamBattleFormationInfo _1)
+	public static ProPlayerTeamBattleFormationInfo _0024mwb(PlayerTeamBattleFormationInfo _1)
 	{
 		ProPlayerTeamBattleFormationInfo proPlayerTeamBattleFormationInfo = new ProPlayerTeamBattleFormationInfo();
 		proPlayerTeamBattleFormationInfo.PlayerCtxKey = _1.m_playerCtxKey;
 		foreach (PlayerTeamBattleFormationInfo.Item member in _1.m_members)
 		{
-			proPlayerTeamBattleFormationInfo.FormationItems.Add(_0024jwb(member));
+			proPlayerTeamBattleFormationInfo.FormationItems.Add(_0024Owb(member));
 		}
 		foreach (PlayerTeamBattleFormationInfo.FaBaoItem fabaoItem in _1.m_fabaoItems)
 		{
-			proPlayerTeamBattleFormationInfo.FormationFaBaoItems.Add(_0024Kwb(fabaoItem));
+			proPlayerTeamBattleFormationInfo.FormationFaBaoItems.Add(_0024qwb(fabaoItem));
 		}
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem reforceItem in _1.m_reforceItems)
 		{
-			proPlayerTeamBattleFormationInfo.FormationReInforceItems.Add(_0024nwb(reforceItem));
+			proPlayerTeamBattleFormationInfo.FormationReInforceItems.Add(_0024Swb(reforceItem));
 		}
-		proPlayerTeamBattleFormationInfo.HuanShouItem = _0024Lwb(_1.m_huanShouItem);
-		proPlayerTeamBattleFormationInfo.CardGroupInfo = _0024cEB(_1.m_cardGroupInfo);
+		proPlayerTeamBattleFormationInfo.HuanShouItem = _0024rwb(_1.m_huanShouItem);
+		proPlayerTeamBattleFormationInfo.CardGroupInfo = _0024PEB(_1.m_cardGroupInfo);
 		proPlayerTeamBattleFormationInfo.SouShenNPCMonsterRefinerId = _1.m_souShenNPCMonsterRefinerId;
 		foreach (XiyouRelicInfo xiyouRelicInfo in _1.m_xiyouRelicInfos)
 		{
-			ProXiyouRelicInfo item = _0024xgB(xiyouRelicInfo);
+			ProXiyouRelicInfo item = _0024AhB(xiyouRelicInfo);
 			proPlayerTeamBattleFormationInfo.XiyouRelicInfo.Add(item);
 		}
 		proPlayerTeamBattleFormationInfo.BattleCamp = (int)_1.m_battleCamp;
 		proPlayerTeamBattleFormationInfo.ControllerId = (int)_1.m_controllerId;
-		proPlayerTeamBattleFormationInfo.PlayerInfo = _0024Hwb(_1.m_playerInfo);
+		proPlayerTeamBattleFormationInfo.PlayerInfo = _0024nwb(_1.m_playerInfo);
 		proPlayerTeamBattleFormationInfo.IsRealPlayer = _1.IsRealPlayer;
 		proPlayerTeamBattleFormationInfo.InitBattleAssist = _1.m_initBattleAssist;
 		proPlayerTeamBattleFormationInfo.FaBaoRuleId = _1.m_fabaoRuleId;
@@ -2062,7 +2062,7 @@ public static class PBTransformer
 		return proPlayerTeamBattleFormationInfo;
 	}
 
-	public static FormationPlayerInfo _0024hwb(ProFormationPlayerInfo _1)
+	public static FormationPlayerInfo _0024Mwb(ProFormationPlayerInfo _1)
 	{
 		FormationPlayerInfo formationPlayerInfo = new FormationPlayerInfo();
 		formationPlayerInfo.UserId = _1.UserId;
@@ -2075,7 +2075,7 @@ public static class PBTransformer
 		return formationPlayerInfo;
 	}
 
-	public static ProFormationPlayerInfo _0024Hwb(FormationPlayerInfo _1)
+	public static ProFormationPlayerInfo _0024nwb(FormationPlayerInfo _1)
 	{
 		ProFormationPlayerInfo proFormationPlayerInfo = new ProFormationPlayerInfo();
 		proFormationPlayerInfo.UserId = _1.UserId;
@@ -2088,75 +2088,75 @@ public static class PBTransformer
 		return proFormationPlayerInfo;
 	}
 
-	public static PlayerTeamBattleFormationInfo.Item _0024iwb(ProPlayerTeamBattleFormationMember _1)
+	public static PlayerTeamBattleFormationInfo.Item _0024Nwb(ProPlayerTeamBattleFormationMember _1)
 	{
 		PlayerTeamBattleFormationInfo.Item item = new PlayerTeamBattleFormationInfo.Item();
 		item.m_actorId = _1.ActorId;
-		item.m_charIntanceInfo = _0024Pwb(_1.CharInstanceInfo);
+		item.m_charIntanceInfo = _0024vwb(_1.CharInstanceInfo);
 		if (_1.Location != null)
 		{
-			item.m_location = _0024ewb(_1.Location);
+			item.m_location = _0024Jwb(_1.Location);
 		}
 		item.m_actionValue = _1.ActionValue;
 		item.m_aiTacticId = _1.AiTacticId;
 		return item;
 	}
 
-	public static List<PlayerTeamBattleFormationInfo.Item> _0024Iwb(IEnumerable<ProPlayerTeamBattleFormationMember> _1)
+	public static List<PlayerTeamBattleFormationInfo.Item> _0024owb(IEnumerable<ProPlayerTeamBattleFormationMember> _1)
 	{
 		List<PlayerTeamBattleFormationInfo.Item> list = new List<PlayerTeamBattleFormationInfo.Item>();
 		foreach (ProPlayerTeamBattleFormationMember item in _1)
 		{
-			list.Add(_0024iwb(item));
+			list.Add(_0024Nwb(item));
 		}
 		return list;
 	}
 
-	public static ProPlayerTeamBattleFormationMember _0024jwb(PlayerTeamBattleFormationInfo.Item _1)
+	public static ProPlayerTeamBattleFormationMember _0024Owb(PlayerTeamBattleFormationInfo.Item _1)
 	{
 		ProPlayerTeamBattleFormationMember proPlayerTeamBattleFormationMember = new ProPlayerTeamBattleFormationMember();
 		proPlayerTeamBattleFormationMember.ActorId = _1.m_actorId;
-		proPlayerTeamBattleFormationMember.CharInstanceInfo = _0024Owb(_1.m_charIntanceInfo);
+		proPlayerTeamBattleFormationMember.CharInstanceInfo = _0024uwb(_1.m_charIntanceInfo);
 		if (_1.m_location.HasValue)
 		{
-			proPlayerTeamBattleFormationMember.Location = _0024Ewb(_1.m_location.Value);
+			proPlayerTeamBattleFormationMember.Location = _0024kwb(_1.m_location.Value);
 		}
 		proPlayerTeamBattleFormationMember.ActionValue = _1.m_actionValue;
 		proPlayerTeamBattleFormationMember.AiTacticId = _1.m_aiTacticId;
 		return proPlayerTeamBattleFormationMember;
 	}
 
-	public static List<PlayerTeamBattleFormationInfo.FaBaoItem> _0024Jwb(IEnumerable<ProPlayerTeamBattleFormationFaBaoItem> _1)
+	public static List<PlayerTeamBattleFormationInfo.FaBaoItem> _0024pwb(IEnumerable<ProPlayerTeamBattleFormationFaBaoItem> _1)
 	{
 		List<PlayerTeamBattleFormationInfo.FaBaoItem> list = new List<PlayerTeamBattleFormationInfo.FaBaoItem>();
 		foreach (ProPlayerTeamBattleFormationFaBaoItem item in _1)
 		{
-			list.Add(_0024kwb(item));
+			list.Add(_0024Pwb(item));
 		}
 		return list;
 	}
 
-	public static PlayerTeamBattleFormationInfo.FaBaoItem _0024kwb(ProPlayerTeamBattleFormationFaBaoItem _1)
+	public static PlayerTeamBattleFormationInfo.FaBaoItem _0024Pwb(ProPlayerTeamBattleFormationFaBaoItem _1)
 	{
 		return new PlayerTeamBattleFormationInfo.FaBaoItem
 		{
 			m_actorId = _1.ActorId,
 			m_slotId = _1.SlotId,
-			m_faBaoInstanceInfo = _0024Szb(_1.FaBaoInstanceInfo)
+			m_faBaoInstanceInfo = _0024yzb(_1.FaBaoInstanceInfo)
 		};
 	}
 
-	public static ProPlayerTeamBattleFormationFaBaoItem _0024Kwb(PlayerTeamBattleFormationInfo.FaBaoItem _1)
+	public static ProPlayerTeamBattleFormationFaBaoItem _0024qwb(PlayerTeamBattleFormationInfo.FaBaoItem _1)
 	{
 		return new ProPlayerTeamBattleFormationFaBaoItem
 		{
 			ActorId = _1.m_actorId,
 			SlotId = _1.m_slotId,
-			FaBaoInstanceInfo = _0024tzb(_1.m_faBaoInstanceInfo)
+			FaBaoInstanceInfo = _0024Yzb(_1.m_faBaoInstanceInfo)
 		};
 	}
 
-	public static PlayerTeamBattleFormationInfo.HuanShouItem _0024lwb(ProPlayerTeamBattleFormationHuanShouItem _1)
+	public static PlayerTeamBattleFormationInfo.HuanShouItem _0024Qwb(ProPlayerTeamBattleFormationHuanShouItem _1)
 	{
 		if (_1 == null)
 		{
@@ -2165,11 +2165,11 @@ public static class PBTransformer
 		return new PlayerTeamBattleFormationInfo.HuanShouItem
 		{
 			m_prefabIndex = _1.PrefabIndex,
-			m_huanShouInstanceInfo = _0024oeB(_1.HuanShouInstanceInfo)
+			m_huanShouInstanceInfo = _0024BEB(_1.HuanShouInstanceInfo)
 		};
 	}
 
-	public static ProPlayerTeamBattleFormationHuanShouItem _0024Lwb(PlayerTeamBattleFormationInfo.HuanShouItem _1)
+	public static ProPlayerTeamBattleFormationHuanShouItem _0024rwb(PlayerTeamBattleFormationInfo.HuanShouItem _1)
 	{
 		if (_1 == null)
 		{
@@ -2178,21 +2178,21 @@ public static class PBTransformer
 		return new ProPlayerTeamBattleFormationHuanShouItem
 		{
 			PrefabIndex = _1.m_prefabIndex,
-			HuanShouInstanceInfo = _0024OeB(_1.m_huanShouInstanceInfo)
+			HuanShouInstanceInfo = _0024cEB(_1.m_huanShouInstanceInfo)
 		};
 	}
 
-	public static List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024mwb(IEnumerable<ProPlayerTeamBattleFormationReInforceItem> _1)
+	public static List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024Rwb(IEnumerable<ProPlayerTeamBattleFormationReInforceItem> _1)
 	{
 		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 		foreach (ProPlayerTeamBattleFormationReInforceItem item in _1)
 		{
-			list.Add(_0024Mwb(item));
+			list.Add(_0024swb(item));
 		}
 		return list;
 	}
 
-	public static PlayerTeamBattleFormationInfo.ReInforceItem _0024Mwb(ProPlayerTeamBattleFormationReInforceItem _1)
+	public static PlayerTeamBattleFormationInfo.ReInforceItem _0024swb(ProPlayerTeamBattleFormationReInforceItem _1)
 	{
 		return new PlayerTeamBattleFormationInfo.ReInforceItem
 		{
@@ -2203,7 +2203,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPlayerTeamBattleFormationReInforceItem _0024nwb(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	public static ProPlayerTeamBattleFormationReInforceItem _0024Swb(PlayerTeamBattleFormationInfo.ReInforceItem _1)
 	{
 		return new ProPlayerTeamBattleFormationReInforceItem
 		{
@@ -2214,7 +2214,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharacterStargazingStepInstanceInfo _0024Nwb(CharacterStargazingStepInfo _1)
+	public static ProCharacterStargazingStepInstanceInfo _0024twb(CharacterStargazingStepInfo _1)
 	{
 		return new ProCharacterStargazingStepInstanceInfo
 		{
@@ -2223,7 +2223,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharacterStargazingStepInfo _0024owb(ProCharacterStargazingStepInstanceInfo _1)
+	public static CharacterStargazingStepInfo _0024Twb(ProCharacterStargazingStepInstanceInfo _1)
 	{
 		return new CharacterStargazingStepInfo
 		{
@@ -2232,7 +2232,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharInstanceInfo _0024Owb(CharInstanceInfo _1)
+	public static ProCharInstanceInfo _0024uwb(CharInstanceInfo _1)
 	{
 		ProCharInstanceInfo proCharInstanceInfo = new ProCharInstanceInfo();
 		proCharInstanceInfo.BtName = _1.m_btName;
@@ -2248,19 +2248,19 @@ public static class PBTransformer
 		proCharInstanceInfo.InnerPowerMain = _1.m_innerPowerInfo.Branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Main);
 		proCharInstanceInfo.InnerPowerSupport1 = _1.m_innerPowerInfo.Branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Support1);
 		proCharInstanceInfo.InnerPowerSupport2 = _1.m_innerPowerInfo.Branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Support2);
-		proCharInstanceInfo.InnerForceInfo = _0024lWb(_1.m_innerPowerInfo.InnerForceInfo);
+		proCharInstanceInfo.InnerForceInfo = _0024QWb(_1.m_innerPowerInfo.InnerForceInfo);
 		proCharInstanceInfo.SkillIds.AddRange(_1.m_selectedSkillIds);
 		proCharInstanceInfo.PassiveSkillIds.AddRange(_1.m_selectedPassiveSkillIds);
 		proCharInstanceInfo.ReInforceIds.AddRange(_1.m_reinforceIds);
 		if (_1.m_weapon != null)
 		{
-			proCharInstanceInfo.Weapon = _0024Qwb(_1.m_weapon);
+			proCharInstanceInfo.Weapon = _0024wwb(_1.m_weapon);
 		}
 		if (_1.m_equips != null)
 		{
 			foreach (CharacterEquipInstanceInfo equip in _1.m_equips)
 			{
-				ProCharacterEquipInstanceInfo item = _0024Rwb(equip);
+				ProCharacterEquipInstanceInfo item = _0024xwb(equip);
 				proCharInstanceInfo.Equips.Add(item);
 			}
 		}
@@ -2285,16 +2285,16 @@ public static class PBTransformer
 			proCharacterFetterInfo.StargazingIndex = fettersInfo.StargazingIndex;
 			proCharInstanceInfo.FetterInfos.Add(proCharacterFetterInfo);
 		}
-		proCharInstanceInfo.StarCrystalInfo = _0024iWb(_1.m_starCrystalInfo);
-		proCharInstanceInfo.DivineWeaponUnitInfos.AddRange(_0024jWb(_1.m_divineWeaponUnitInfo));
+		proCharInstanceInfo.StarCrystalInfo = _0024NWb(_1.m_starCrystalInfo);
+		proCharInstanceInfo.DivineWeaponUnitInfos.AddRange(_0024OWb(_1.m_divineWeaponUnitInfo));
 		proCharInstanceInfo.IsBasicInfo = _1.m_isBasicInfo;
-		proCharInstanceInfo.GodDemonInfo = _0024nWb(_1.GodDemonInfo);
+		proCharInstanceInfo.GodDemonInfo = _0024SWb(_1.GodDemonInfo);
 		proCharInstanceInfo.SourceFrom = (int)_1.SourceFrom;
 		proCharInstanceInfo.PVPBloodTitleId = _1.PVPBloodTitleId;
 		return proCharInstanceInfo;
 	}
 
-	public static ProCharInstanceInfo _0024pwb(CharInstanceInfo _1)
+	public static ProCharInstanceInfo _0024Uwb(CharInstanceInfo _1)
 	{
 		return new ProCharInstanceInfo
 		{
@@ -2307,11 +2307,11 @@ public static class PBTransformer
 			IsBasicInfo = true,
 			SourceFrom = (int)_1.SourceFrom,
 			PVPBloodTitleId = _1.PVPBloodTitleId,
-			GodDemonInfo = _0024nWb(_1.GodDemonInfo)
+			GodDemonInfo = _0024SWb(_1.GodDemonInfo)
 		};
 	}
 
-	public static CharInstanceInfo _0024Pwb(ProCharInstanceInfo _1)
+	public static CharInstanceInfo _0024vwb(ProCharInstanceInfo _1)
 	{
 		CharInstanceInfo charInstanceInfo = new CharInstanceInfo();
 		charInstanceInfo.m_btName = _1.BtName;
@@ -2329,20 +2329,20 @@ public static class PBTransformer
 		charInstanceInfo.m_reinforceIds.AddRange(_1.ReInforceIds);
 		if (_1.Weapon != null)
 		{
-			charInstanceInfo.m_weapon = _0024qwb(_1.Weapon);
+			charInstanceInfo.m_weapon = _0024Vwb(_1.Weapon);
 		}
 		charInstanceInfo.m_innerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Main, _1.InnerPowerMain);
 		charInstanceInfo.m_innerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support1, _1.InnerPowerSupport1);
 		charInstanceInfo.m_innerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, _1.InnerPowerSupport2);
 		if (_1.InnerForceInfo != null)
 		{
-			charInstanceInfo.m_innerPowerInfo.InnerForceInfo = _0024LWb(_1.InnerForceInfo);
+			charInstanceInfo.m_innerPowerInfo.InnerForceInfo = _0024rWb(_1.InnerForceInfo);
 		}
 		if (_1.Equips != null)
 		{
 			foreach (ProCharacterEquipInstanceInfo equip in _1.Equips)
 			{
-				CharacterEquipInstanceInfo item = _0024rwb(equip);
+				CharacterEquipInstanceInfo item = _0024Wwb(equip);
 				charInstanceInfo.m_equips.Add(item);
 			}
 		}
@@ -2375,27 +2375,27 @@ public static class PBTransformer
 		}
 		if (_1.StarCrystalInfo != null)
 		{
-			charInstanceInfo.m_starCrystalInfo = _0024IWb(_1.StarCrystalInfo);
+			charInstanceInfo.m_starCrystalInfo = _0024oWb(_1.StarCrystalInfo);
 		}
 		if (_1.DivineWeaponUnitInfos != null)
 		{
-			charInstanceInfo.m_divineWeaponUnitInfo = _0024JWb(_1.DivineWeaponUnitInfos);
+			charInstanceInfo.m_divineWeaponUnitInfo = _0024pWb(_1.DivineWeaponUnitInfos);
 		}
 		charInstanceInfo.m_isBasicInfo = _1.IsBasicInfo;
-		charInstanceInfo.GodDemonInfo = _0024NWb(_1.GodDemonInfo);
+		charInstanceInfo.GodDemonInfo = _0024tWb(_1.GodDemonInfo);
 		charInstanceInfo.SourceFrom = (CharInstanceSourceFrom)_1.SourceFrom;
 		charInstanceInfo.PVPBloodTitleId = _1.PVPBloodTitleId;
 		return charInstanceInfo;
 	}
 
-	public static WeaponInstanceInfo _0024qwb(ProWeaponInstanceInfo _1)
+	public static WeaponInstanceInfo _0024Vwb(ProWeaponInstanceInfo _1)
 	{
 		WeaponInstanceInfo weaponInstanceInfo = new WeaponInstanceInfo(_1.Charid);
 		weaponInstanceInfo.WeaponId = _1.WeaponId;
 		weaponInstanceInfo.EnhanceLevel = _1.EnhanceLevel;
-		weaponInstanceInfo.SoulItemInfos[0] = _0024MVb(_1.Soul1) as SoulItemInfo;
-		weaponInstanceInfo.SoulItemInfos[1] = _0024MVb(_1.Soul2) as SoulItemInfo;
-		weaponInstanceInfo.SoulItemInfos[2] = _0024MVb(_1.Soul3) as SoulItemInfo;
+		weaponInstanceInfo.SoulItemInfos[0] = _0024rVb(_1.Soul1) as SoulItemInfo;
+		weaponInstanceInfo.SoulItemInfos[1] = _0024rVb(_1.Soul2) as SoulItemInfo;
+		weaponInstanceInfo.SoulItemInfos[2] = _0024rVb(_1.Soul3) as SoulItemInfo;
 		weaponInstanceInfo.Grade = _1.Grade;
 		if (_1.OutSideEnhanceInfo != null)
 		{
@@ -2415,15 +2415,15 @@ public static class PBTransformer
 		return weaponInstanceInfo;
 	}
 
-	public static ProWeaponInstanceInfo _0024Qwb(WeaponInstanceInfo _1)
+	public static ProWeaponInstanceInfo _0024wwb(WeaponInstanceInfo _1)
 	{
 		ProWeaponInstanceInfo proWeaponInstanceInfo = new ProWeaponInstanceInfo();
 		proWeaponInstanceInfo.Charid = _1.CharId;
 		proWeaponInstanceInfo.WeaponId = _1.WeaponId;
 		proWeaponInstanceInfo.EnhanceLevel = _1.EnhanceLevel;
-		proWeaponInstanceInfo.Soul1 = _0024nVb(_1.SoulItemInfos[0]);
-		proWeaponInstanceInfo.Soul2 = _0024nVb(_1.SoulItemInfos[1]);
-		proWeaponInstanceInfo.Soul3 = _0024nVb(_1.SoulItemInfos[2]);
+		proWeaponInstanceInfo.Soul1 = _0024RVb(_1.SoulItemInfos[0]);
+		proWeaponInstanceInfo.Soul2 = _0024RVb(_1.SoulItemInfos[1]);
+		proWeaponInstanceInfo.Soul3 = _0024RVb(_1.SoulItemInfos[2]);
 		proWeaponInstanceInfo.Grade = _1.Grade;
 		if (_1.OutSideEnhance != null)
 		{
@@ -2448,27 +2448,27 @@ public static class PBTransformer
 		return proWeaponInstanceInfo;
 	}
 
-	public static CharacterEquipInstanceInfo _0024rwb(ProCharacterEquipInstanceInfo _1)
+	public static CharacterEquipInstanceInfo _0024Wwb(ProCharacterEquipInstanceInfo _1)
 	{
 		return new CharacterEquipInstanceInfo(_1.CharId, (CharacterEquipType)_1.EquipType)
 		{
-			m_scrollInfo = (_0024MVb(_1.ScrollInfo) as InstanceBagItem),
+			m_scrollInfo = (_0024rVb(_1.ScrollInfo) as InstanceBagItem),
 			m_section = _1.Section
 		};
 	}
 
-	public static ProCharacterEquipInstanceInfo _0024Rwb(CharacterEquipInstanceInfo _1)
+	public static ProCharacterEquipInstanceInfo _0024xwb(CharacterEquipInstanceInfo _1)
 	{
 		return new ProCharacterEquipInstanceInfo
 		{
 			CharId = _1.m_charId,
 			EquipType = (int)_1.m_equipType,
 			Section = _1.m_section,
-			ScrollInfo = _0024nVb(_1.m_scrollInfo)
+			ScrollInfo = _0024RVb(_1.m_scrollInfo)
 		};
 	}
 
-	public static ProBattleProcessInfo _0024swb(BattleProcessInfo _1)
+	public static ProBattleProcessInfo _0024Xwb(BattleProcessInfo _1)
 	{
 		ProBattleProcessInfo proBattleProcessInfo = new ProBattleProcessInfo();
 		proBattleProcessInfo.BattleType = (int)_1.m_battleType;
@@ -2480,13 +2480,13 @@ public static class PBTransformer
 		proBattleProcessInfo.ControllerId = (int)_1.m_controllerId;
 		if (_1.m_friendAidBattleInfo != null)
 		{
-			proBattleProcessInfo.FriendAidBattleInfo = _0024twb(_1.m_friendAidBattleInfo);
+			proBattleProcessInfo.FriendAidBattleInfo = _0024Ywb(_1.m_friendAidBattleInfo);
 		}
 		if (_1.m_botGameAidBattleInfo != null)
 		{
 			foreach (BotGameAidBattleInfo item in _1.m_botGameAidBattleInfo)
 			{
-				ProBotGameAidBattleInfo proBotGameAidBattleInfo = _0024sxb(item);
+				ProBotGameAidBattleInfo proBotGameAidBattleInfo = _0024Xxb(item);
 				if (proBotGameAidBattleInfo != null)
 				{
 					proBattleProcessInfo.BotGameAidBattleInfos.Add(proBotGameAidBattleInfo);
@@ -2496,7 +2496,7 @@ public static class PBTransformer
 		return proBattleProcessInfo;
 	}
 
-	public static BattleProcessInfo _0024Swb(ProBattleProcessInfo _1)
+	public static BattleProcessInfo _0024ywb(ProBattleProcessInfo _1)
 	{
 		BattleProcessInfo battleProcessInfo = new BattleProcessInfo();
 		battleProcessInfo.m_battleType = (BattleType)_1.BattleType;
@@ -2511,7 +2511,7 @@ public static class PBTransformer
 		battleProcessInfo.m_controllerId = (ControllerId)_1.ControllerId;
 		if (_1.FriendAidBattleInfo != null)
 		{
-			battleProcessInfo.m_friendAidBattleInfo = _0024Twb(_1.FriendAidBattleInfo);
+			battleProcessInfo.m_friendAidBattleInfo = _0024zwb(_1.FriendAidBattleInfo);
 		}
 		if (_1.BotGameAidBattleInfos != null && _1.BotGameAidBattleInfos.Count > 0)
 		{
@@ -2521,7 +2521,7 @@ public static class PBTransformer
 			}
 			foreach (ProBotGameAidBattleInfo botGameAidBattleInfo2 in _1.BotGameAidBattleInfos)
 			{
-				BotGameAidBattleInfo botGameAidBattleInfo = _0024Sxb(botGameAidBattleInfo2);
+				BotGameAidBattleInfo botGameAidBattleInfo = _0024yxb(botGameAidBattleInfo2);
 				if (botGameAidBattleInfo != null)
 				{
 					battleProcessInfo.m_botGameAidBattleInfo.Add(botGameAidBattleInfo);
@@ -2531,7 +2531,7 @@ public static class PBTransformer
 		return battleProcessInfo;
 	}
 
-	public static ProFriendAidBattleInfo _0024twb(FriendAidBattleInfo _1)
+	public static ProFriendAidBattleInfo _0024Ywb(FriendAidBattleInfo _1)
 	{
 		ProFriendAidBattleInfo proFriendAidBattleInfo = new ProFriendAidBattleInfo
 		{
@@ -2543,12 +2543,12 @@ public static class PBTransformer
 		};
 		if (_1.m_charInfo != null)
 		{
-			proFriendAidBattleInfo.CharInfo = _0024Owb(_1.m_charInfo);
+			proFriendAidBattleInfo.CharInfo = _0024uwb(_1.m_charInfo);
 		}
 		return proFriendAidBattleInfo;
 	}
 
-	public static FriendAidBattleInfo _0024Twb(ProFriendAidBattleInfo _1)
+	public static FriendAidBattleInfo _0024zwb(ProFriendAidBattleInfo _1)
 	{
 		FriendAidBattleInfo friendAidBattleInfo = new FriendAidBattleInfo
 		{
@@ -2560,12 +2560,12 @@ public static class PBTransformer
 		};
 		if (_1.CharInfo != null)
 		{
-			friendAidBattleInfo.m_charInfo = _0024Pwb(_1.CharInfo);
+			friendAidBattleInfo.m_charInfo = _0024vwb(_1.CharInfo);
 		}
 		return friendAidBattleInfo;
 	}
 
-	public static ProBattleFormationArchiveInfo _0024uwb(BattleFormationArchiveInfo _1)
+	public static ProBattleFormationArchiveInfo _0024Zwb(BattleFormationArchiveInfo _1)
 	{
 		ProBattleFormationArchiveInfo proBattleFormationArchiveInfo = new ProBattleFormationArchiveInfo();
 		proBattleFormationArchiveInfo.ArchType = (int)_1.m_archiveType;
@@ -2574,12 +2574,12 @@ public static class PBTransformer
 		proBattleFormationArchiveInfo.ForceActionOrderCharIds.AddRange(_1.m_forceActionOrderCharIds);
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem reforceItem in _1.m_reforceItems)
 		{
-			proBattleFormationArchiveInfo.FormationReInforceItems.Add(_0024nwb(reforceItem));
+			proBattleFormationArchiveInfo.FormationReInforceItems.Add(_0024Swb(reforceItem));
 		}
 		return proBattleFormationArchiveInfo;
 	}
 
-	public static BattleFormationArchiveInfo _0024Uwb(ProBattleFormationArchiveInfo _1)
+	public static BattleFormationArchiveInfo _0024aWb(ProBattleFormationArchiveInfo _1)
 	{
 		BattleFormationArchiveInfo battleFormationArchiveInfo = new BattleFormationArchiveInfo();
 		battleFormationArchiveInfo.m_archiveType = (BattleFormationArchiveType)_1.ArchType;
@@ -2588,12 +2588,12 @@ public static class PBTransformer
 		battleFormationArchiveInfo.m_forceActionOrderCharIds.AddRange(_1.ForceActionOrderCharIds);
 		foreach (ProPlayerTeamBattleFormationReInforceItem formationReInforceItem in _1.FormationReInforceItems)
 		{
-			battleFormationArchiveInfo.m_reforceItems.Add(_0024Mwb(formationReInforceItem));
+			battleFormationArchiveInfo.m_reforceItems.Add(_0024swb(formationReInforceItem));
 		}
 		return battleFormationArchiveInfo;
 	}
 
-	public static ProParticularBufInfo _0024vwb(ParticularBufInfo _1)
+	public static ProParticularBufInfo _0024AWb(ParticularBufInfo _1)
 	{
 		return new ProParticularBufInfo
 		{
@@ -2603,7 +2603,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ParticularBufInfo _0024Vwb(ProParticularBufInfo _1)
+	public static ParticularBufInfo _0024bWb(ProParticularBufInfo _1)
 	{
 		return new ParticularBufInfo
 		{
@@ -2613,7 +2613,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPlayerEnvironmentInfo _0024wwb(PlayerEnvironmentInfo _1)
+	public static ProPlayerEnvironmentInfo _0024BWb(PlayerEnvironmentInfo _1)
 	{
 		ProPlayerEnvironmentInfo proPlayerEnvironmentInfo = new ProPlayerEnvironmentInfo
 		{
@@ -2635,7 +2635,7 @@ public static class PBTransformer
 		return proPlayerEnvironmentInfo;
 	}
 
-	public static PlayerEnvironmentInfo _0024Wwb(ProPlayerEnvironmentInfo _1)
+	public static PlayerEnvironmentInfo _0024cWb(ProPlayerEnvironmentInfo _1)
 	{
 		PlayerEnvironmentInfo playerEnvironmentInfo = new PlayerEnvironmentInfo
 		{
@@ -2657,7 +2657,7 @@ public static class PBTransformer
 		return playerEnvironmentInfo;
 	}
 
-	public static ProCharacterBattleStatistics _0024xwb(CharacterBattleStatistics _1)
+	public static ProCharacterBattleStatistics _0024CWb(CharacterBattleStatistics _1)
 	{
 		ProCharacterBattleStatistics proCharacterBattleStatistics = new ProCharacterBattleStatistics();
 		proCharacterBattleStatistics.CharId = _1.CharId;
@@ -2686,7 +2686,7 @@ public static class PBTransformer
 		proCharacterBattleStatistics.KillerId = _1.KillerId;
 		proCharacterBattleStatistics.DeadTurn = _1.DeadTurn;
 		proCharacterBattleStatistics.MaxDamage = _1.MaxDamage;
-		proCharacterBattleStatistics.MaxDamageSource = _0024ywb(_1.MaxDamageSource);
+		proCharacterBattleStatistics.MaxDamageSource = _0024DWb(_1.MaxDamageSource);
 		foreach (KeyValuePair<int, int> item2 in _1.Turn2KillEnemyCount)
 		{
 			proCharacterBattleStatistics.Turn2KillEnemyCount.Add(item2.Key, item2.Value);
@@ -2698,7 +2698,7 @@ public static class PBTransformer
 		return proCharacterBattleStatistics;
 	}
 
-	public static CharacterBattleStatistics _0024Xwb(ProCharacterBattleStatistics _1)
+	public static CharacterBattleStatistics _0024dWb(ProCharacterBattleStatistics _1)
 	{
 		CharacterBattleStatistics characterBattleStatistics = new CharacterBattleStatistics();
 		characterBattleStatistics.CharId = _1.CharId;
@@ -2727,7 +2727,7 @@ public static class PBTransformer
 		characterBattleStatistics.KillerId = _1.KillerId;
 		characterBattleStatistics.DeadTurn = _1.DeadTurn;
 		characterBattleStatistics.MaxDamage = _1.MaxDamage;
-		characterBattleStatistics.MaxDamageSource = _0024Ywb(_1.MaxDamageSource);
+		characterBattleStatistics.MaxDamageSource = _0024eWb(_1.MaxDamageSource);
 		foreach (KeyValuePair<int, int> item2 in _1.Turn2KillEnemyCount)
 		{
 			characterBattleStatistics.Turn2KillEnemyCount.Add(item2.Key, item2.Value);
@@ -2739,7 +2739,7 @@ public static class PBTransformer
 		return characterBattleStatistics;
 	}
 
-	public static ProDamageSourceInfo _0024ywb(DamageSourceInfo _1)
+	public static ProDamageSourceInfo _0024DWb(DamageSourceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -2752,7 +2752,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static DamageSourceInfo _0024Ywb(ProDamageSourceInfo _1)
+	public static DamageSourceInfo _0024eWb(ProDamageSourceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -2765,47 +2765,47 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPlayerBattleStatistics _0024zwb(PlayerBattleStatistics _1)
+	public static ProPlayerBattleStatistics _0024EWb(PlayerBattleStatistics _1)
 	{
 		ProPlayerBattleStatistics proPlayerBattleStatistics = new ProPlayerBattleStatistics();
 		foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in _1.ChacterBattleStatisticsInfos)
 		{
-			proPlayerBattleStatistics.CharStatisticsInfos.Add(_0024xwb(chacterBattleStatisticsInfo));
+			proPlayerBattleStatistics.CharStatisticsInfos.Add(_0024CWb(chacterBattleStatisticsInfo));
 		}
 		return proPlayerBattleStatistics;
 	}
 
-	public static PlayerBattleStatistics _0024Zwb(ProPlayerBattleStatistics _1)
+	public static PlayerBattleStatistics _0024fWb(ProPlayerBattleStatistics _1)
 	{
 		PlayerBattleStatistics playerBattleStatistics = new PlayerBattleStatistics();
 		foreach (ProCharacterBattleStatistics charStatisticsInfo in _1.CharStatisticsInfos)
 		{
-			playerBattleStatistics.ChacterBattleStatisticsInfos.Add(_0024Xwb(charStatisticsInfo));
+			playerBattleStatistics.ChacterBattleStatisticsInfos.Add(_0024dWb(charStatisticsInfo));
 		}
 		return playerBattleStatistics;
 	}
 
-	public static ProNpcBattleStatistics _0024aWb(NpcBattleStatistics _1)
+	public static ProNpcBattleStatistics _0024FWb(NpcBattleStatistics _1)
 	{
 		ProNpcBattleStatistics proNpcBattleStatistics = new ProNpcBattleStatistics();
 		foreach (CharacterBattleStatistics characterBattleStatisticsInfo in _1.CharacterBattleStatisticsInfos)
 		{
-			proNpcBattleStatistics.CharStatisticsInfos.Add(_0024xwb(characterBattleStatisticsInfo));
+			proNpcBattleStatistics.CharStatisticsInfos.Add(_0024CWb(characterBattleStatisticsInfo));
 		}
 		return proNpcBattleStatistics;
 	}
 
-	public static NpcBattleStatistics _0024AWb(ProNpcBattleStatistics _1)
+	public static NpcBattleStatistics _0024gWb(ProNpcBattleStatistics _1)
 	{
 		NpcBattleStatistics npcBattleStatistics = new NpcBattleStatistics();
 		foreach (ProCharacterBattleStatistics charStatisticsInfo in _1.CharStatisticsInfos)
 		{
-			npcBattleStatistics.CharacterBattleStatisticsInfos.Add(_0024Xwb(charStatisticsInfo));
+			npcBattleStatistics.CharacterBattleStatisticsInfos.Add(_0024dWb(charStatisticsInfo));
 		}
 		return npcBattleStatistics;
 	}
 
-	public static ProBattleResultStatInfo _0024bWb(BattleResultStatInfo _1)
+	public static ProBattleResultStatInfo _0024GWb(BattleResultStatInfo _1)
 	{
 		ProBattleResultStatInfo proBattleResultStatInfo = new ProBattleResultStatInfo();
 		proBattleResultStatInfo.BattleSceneId = _1.m_battleSceneId;
@@ -2819,12 +2819,12 @@ public static class PBTransformer
 		}
 		foreach (KeyValuePair<string, PlayerBattleStatistics> userId2BattleStatistic in _1.m_userId2BattleStatistics)
 		{
-			ProPlayerBattleStatistics value = _0024zwb(userId2BattleStatistic.Value);
+			ProPlayerBattleStatistics value = _0024EWb(userId2BattleStatistic.Value);
 			proBattleResultStatInfo.UserId2BattleStatistics.Add(userId2BattleStatistic.Key, value);
 		}
 		foreach (KeyValuePair<int, NpcBattleStatistics> npcCharId2BattleStatistic in _1.m_npcCharId2BattleStatistics)
 		{
-			proBattleResultStatInfo.NpcCharId2BattleStatistics.Add(npcCharId2BattleStatistic.Key, _0024aWb(npcCharId2BattleStatistic.Value));
+			proBattleResultStatInfo.NpcCharId2BattleStatistics.Add(npcCharId2BattleStatistic.Key, _0024FWb(npcCharId2BattleStatistic.Value));
 		}
 		if (_1.m_completedAchievementIds != null)
 		{
@@ -2840,25 +2840,25 @@ public static class PBTransformer
 		}
 		foreach (KeyValuePair<string, List<int>> userId2FormationCharId in _1.m_userId2FormationCharIds)
 		{
-			ProInt32List value2 = _0024lYb(userId2FormationCharId.Value);
+			ProInt32List value2 = _0024QYb(userId2FormationCharId.Value);
 			proBattleResultStatInfo.UserId2FormationCharIds.Add(userId2FormationCharId.Key, value2);
 		}
 		foreach (ActorHpRemainWhenBattleEnd actorHpRemainWhenBattleEndInfo in _1.m_actorHpRemainWhenBattleEndInfos)
 		{
-			proBattleResultStatInfo.ActorHpRemainWhenBattleEndInfos.Add(_0024kWb(actorHpRemainWhenBattleEndInfo));
+			proBattleResultStatInfo.ActorHpRemainWhenBattleEndInfos.Add(_0024PWb(actorHpRemainWhenBattleEndInfo));
 		}
-		proBattleResultStatInfo.StatWithCondInfo = _0024eWb(_1.m_statWithCondInfos);
+		proBattleResultStatInfo.StatWithCondInfo = _0024JWb(_1.m_statWithCondInfos);
 		foreach (KeyValuePair<string, PlayerSouShenCardStatistics> item in _1.m_souShenCardStat)
 		{
-			ProPlayerSouShenCardStatistics proPlayerSouShenCardStatistics = _0024gWb(item.Value);
+			ProPlayerSouShenCardStatistics proPlayerSouShenCardStatistics = _0024LWb(item.Value);
 			proPlayerSouShenCardStatistics.UserId = item.Key;
 			proBattleResultStatInfo.PlayerSouShenCardStat.Add(proPlayerSouShenCardStatistics);
 		}
-		proBattleResultStatInfo.CTriditionalStyleStatisticsInfo = _0024dWb(_1.m_cTriditionalStyleStatisticsInfo);
+		proBattleResultStatInfo.CTriditionalStyleStatisticsInfo = _0024IWb(_1.m_cTriditionalStyleStatisticsInfo);
 		return proBattleResultStatInfo;
 	}
 
-	public static BattleResultStatInfo _0024BWb(ProBattleResultStatInfo _1)
+	public static BattleResultStatInfo _0024hWb(ProBattleResultStatInfo _1)
 	{
 		BattleResultStatInfo battleResultStatInfo = new BattleResultStatInfo();
 		battleResultStatInfo.m_battleSceneId = _1.BattleSceneId;
@@ -2873,12 +2873,12 @@ public static class PBTransformer
 		battleResultStatInfo.m_attackerKillEnemyList.AddRange(_1.AttackerKillEnemyList);
 		foreach (KeyValuePair<string, ProPlayerBattleStatistics> userId2BattleStatistic in _1.UserId2BattleStatistics)
 		{
-			PlayerBattleStatistics value = _0024Zwb(userId2BattleStatistic.Value);
+			PlayerBattleStatistics value = _0024fWb(userId2BattleStatistic.Value);
 			battleResultStatInfo.m_userId2BattleStatistics.Add(userId2BattleStatistic.Key, value);
 		}
 		foreach (KeyValuePair<int, ProNpcBattleStatistics> npcCharId2BattleStatistic in _1.NpcCharId2BattleStatistics)
 		{
-			battleResultStatInfo.m_npcCharId2BattleStatistics.Add(npcCharId2BattleStatistic.Key, _0024AWb(npcCharId2BattleStatistic.Value));
+			battleResultStatInfo.m_npcCharId2BattleStatistics.Add(npcCharId2BattleStatistic.Key, _0024gWb(npcCharId2BattleStatistic.Value));
 		}
 		if (battleResultStatInfo.m_completedAchievementIds == null)
 		{
@@ -2897,24 +2897,24 @@ public static class PBTransformer
 		battleResultStatInfo.m_gainedTreasureBoxIds.AddRange(_1.GainedTreasureBoxIds);
 		foreach (KeyValuePair<string, ProInt32List> userId2FormationCharId in _1.UserId2FormationCharIds)
 		{
-			List<int> value2 = _0024LYb(userId2FormationCharId.Value);
+			List<int> value2 = _0024rYb(userId2FormationCharId.Value);
 			battleResultStatInfo.m_userId2FormationCharIds.Add(userId2FormationCharId.Key, value2);
 		}
 		foreach (ProActorHpRemainWhenBattleEnd actorHpRemainWhenBattleEndInfo in _1.ActorHpRemainWhenBattleEndInfos)
 		{
-			battleResultStatInfo.m_actorHpRemainWhenBattleEndInfos.Add(_0024KWb(actorHpRemainWhenBattleEndInfo));
+			battleResultStatInfo.m_actorHpRemainWhenBattleEndInfos.Add(_0024qWb(actorHpRemainWhenBattleEndInfo));
 		}
-		battleResultStatInfo.m_statWithCondInfos.AddRange(_0024EWb(_1.StatWithCondInfo));
+		battleResultStatInfo.m_statWithCondInfos.AddRange(_0024kWb(_1.StatWithCondInfo));
 		foreach (ProPlayerSouShenCardStatistics item in _1.PlayerSouShenCardStat)
 		{
-			PlayerSouShenCardStatistics value3 = _0024GWb(item);
+			PlayerSouShenCardStatistics value3 = _0024mWb(item);
 			battleResultStatInfo.m_souShenCardStat.set_Item(item.UserId, value3);
 		}
-		battleResultStatInfo.m_cTriditionalStyleStatisticsInfo = _0024DWb(_1.CTriditionalStyleStatisticsInfo);
+		battleResultStatInfo.m_cTriditionalStyleStatisticsInfo = _0024jWb(_1.CTriditionalStyleStatisticsInfo);
 		return battleResultStatInfo;
 	}
 
-	public static BattleStatisticsInfo _0024cWb(ProBattleStatisticsInfo _1)
+	public static BattleStatisticsInfo _0024HWb(ProBattleStatisticsInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -2926,25 +2926,25 @@ public static class PBTransformer
 		};
 		foreach (KeyValuePair<string, ProPlayerBattleStatistics> playerStatisticsInfo in _1.PlayerStatisticsInfos)
 		{
-			battleStatisticsInfo.PlayerStatisticsInfos.Add(playerStatisticsInfo.Key, _0024Zwb(playerStatisticsInfo.Value));
+			battleStatisticsInfo.PlayerStatisticsInfos.Add(playerStatisticsInfo.Key, _0024fWb(playerStatisticsInfo.Value));
 		}
 		foreach (KeyValuePair<int, ProNpcBattleStatistics> npcStatisticsInfo in _1.NpcStatisticsInfos)
 		{
-			battleStatisticsInfo.NpcStatisticsInfos.Add(npcStatisticsInfo.Key, _0024AWb(npcStatisticsInfo.Value));
+			battleStatisticsInfo.NpcStatisticsInfos.Add(npcStatisticsInfo.Key, _0024gWb(npcStatisticsInfo.Value));
 		}
 		foreach (KeyValuePair<string, ProPlayerSouShenCardStatistics> souShenCardStat in _1.SouShenCardStats)
 		{
-			battleStatisticsInfo.SouShenCardStats.Add(souShenCardStat.Key, _0024GWb(souShenCardStat.Value));
+			battleStatisticsInfo.SouShenCardStats.Add(souShenCardStat.Key, _0024mWb(souShenCardStat.Value));
 		}
 		foreach (KeyValuePair<int, ProBattleActorSnapshotStatistics> actorSnapshotInfo in _1.ActorSnapshotInfos)
 		{
-			battleStatisticsInfo.ActorSnapshotInfos.Add(actorSnapshotInfo.Key, _0024MWb(actorSnapshotInfo.Value));
+			battleStatisticsInfo.ActorSnapshotInfos.Add(actorSnapshotInfo.Key, _0024sWb(actorSnapshotInfo.Value));
 		}
-		battleStatisticsInfo.CTriditionalStyleStatisticsInfo = _0024DWb(_1.CTriditionalStyleStatisticsInfo);
+		battleStatisticsInfo.CTriditionalStyleStatisticsInfo = _0024jWb(_1.CTriditionalStyleStatisticsInfo);
 		return battleStatisticsInfo;
 	}
 
-	public static ProBattleStatisticsInfo _0024CWb(BattleStatisticsInfo _1)
+	public static ProBattleStatisticsInfo _0024iWb(BattleStatisticsInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -2956,25 +2956,25 @@ public static class PBTransformer
 		};
 		foreach (KeyValuePair<string, PlayerBattleStatistics> playerStatisticsInfo in _1.PlayerStatisticsInfos)
 		{
-			proBattleStatisticsInfo.PlayerStatisticsInfos.Add(playerStatisticsInfo.Key, _0024zwb(playerStatisticsInfo.Value));
+			proBattleStatisticsInfo.PlayerStatisticsInfos.Add(playerStatisticsInfo.Key, _0024EWb(playerStatisticsInfo.Value));
 		}
 		foreach (KeyValuePair<int, NpcBattleStatistics> npcStatisticsInfo in _1.NpcStatisticsInfos)
 		{
-			proBattleStatisticsInfo.NpcStatisticsInfos.Add(npcStatisticsInfo.Key, _0024aWb(npcStatisticsInfo.Value));
+			proBattleStatisticsInfo.NpcStatisticsInfos.Add(npcStatisticsInfo.Key, _0024FWb(npcStatisticsInfo.Value));
 		}
 		foreach (KeyValuePair<string, PlayerSouShenCardStatistics> souShenCardStat in _1.SouShenCardStats)
 		{
-			proBattleStatisticsInfo.SouShenCardStats.Add(souShenCardStat.Key, _0024gWb(souShenCardStat.Value));
+			proBattleStatisticsInfo.SouShenCardStats.Add(souShenCardStat.Key, _0024LWb(souShenCardStat.Value));
 		}
 		foreach (KeyValuePair<int, BattleActorSnapshotStatistics> actorSnapshotInfo in _1.ActorSnapshotInfos)
 		{
-			proBattleStatisticsInfo.ActorSnapshotInfos.Add(actorSnapshotInfo.Key, _0024mWb(actorSnapshotInfo.Value));
+			proBattleStatisticsInfo.ActorSnapshotInfos.Add(actorSnapshotInfo.Key, _0024RWb(actorSnapshotInfo.Value));
 		}
-		proBattleStatisticsInfo.CTriditionalStyleStatisticsInfo = _0024dWb(_1.CTriditionalStyleStatisticsInfo);
+		proBattleStatisticsInfo.CTriditionalStyleStatisticsInfo = _0024IWb(_1.CTriditionalStyleStatisticsInfo);
 		return proBattleStatisticsInfo;
 	}
 
-	public static ProCTriditionalStyleStatisticsInfo _0024dWb(CTriditionalStyleStatisticsInfo _1)
+	public static ProCTriditionalStyleStatisticsInfo _0024IWb(CTriditionalStyleStatisticsInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -2991,7 +2991,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CTriditionalStyleStatisticsInfo _0024DWb(ProCTriditionalStyleStatisticsInfo _1)
+	public static CTriditionalStyleStatisticsInfo _0024jWb(ProCTriditionalStyleStatisticsInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3008,7 +3008,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBattleStatWithCondInfo _0024eWb(IEnumerable<IBattleStatWithCondInfo> _1)
+	public static ProBattleStatWithCondInfo _0024JWb(IEnumerable<IBattleStatWithCondInfo> _1)
 	{
 		if (!_1.Any())
 		{
@@ -3019,13 +3019,13 @@ public static class PBTransformer
 		{
 			if (item is BattleStatWithCondForActorInfo)
 			{
-				proBattleStatWithCondInfo.ActorInfos.Add(_0024fWb(item as BattleStatWithCondForActorInfo));
+				proBattleStatWithCondInfo.ActorInfos.Add(_0024KWb(item as BattleStatWithCondForActorInfo));
 			}
 		}
 		return proBattleStatWithCondInfo;
 	}
 
-	public static IEnumerable<IBattleStatWithCondInfo> _0024EWb(ProBattleStatWithCondInfo _1)
+	public static IEnumerable<IBattleStatWithCondInfo> _0024kWb(ProBattleStatWithCondInfo _1)
 	{
 		List<IBattleStatWithCondInfo> list = new List<IBattleStatWithCondInfo>();
 		if (_1 == null)
@@ -3034,12 +3034,12 @@ public static class PBTransformer
 		}
 		foreach (ProBattleStatWithCondForActorInfo actorInfo in _1.ActorInfos)
 		{
-			list.Add(_0024FWb(actorInfo));
+			list.Add(_0024lWb(actorInfo));
 		}
 		return list;
 	}
 
-	public static ProBattleStatWithCondForActorInfo _0024fWb(BattleStatWithCondForActorInfo _1)
+	public static ProBattleStatWithCondForActorInfo _0024KWb(BattleStatWithCondForActorInfo _1)
 	{
 		return new ProBattleStatWithCondForActorInfo
 		{
@@ -3047,12 +3047,12 @@ public static class PBTransformer
 			CharacterId = _1.m_characterId,
 			ActorId = _1.m_actorId,
 			Turn = _1.m_turn,
-			Location = _1.m_location._0024WEb(),
+			Location = _1.m_location._0024yEb(),
 			FacilitieState = _1.m_facilitieState
 		};
 	}
 
-	public static BattleStatWithCondForActorInfo _0024FWb(ProBattleStatWithCondForActorInfo _1)
+	public static BattleStatWithCondForActorInfo _0024lWb(ProBattleStatWithCondForActorInfo _1)
 	{
 		return new BattleStatWithCondForActorInfo(_1.CondId)
 		{
@@ -3064,7 +3064,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPlayerSouShenCardStatistics _0024gWb(PlayerSouShenCardStatistics _1)
+	public static ProPlayerSouShenCardStatistics _0024LWb(PlayerSouShenCardStatistics _1)
 	{
 		ProPlayerSouShenCardStatistics proPlayerSouShenCardStatistics = new ProPlayerSouShenCardStatistics();
 		proPlayerSouShenCardStatistics.RemainLibCardCount = _1.RemainLibCardCount;
@@ -3075,7 +3075,7 @@ public static class PBTransformer
 		proPlayerSouShenCardStatistics.MillingCardCount = _1.MillingCardCount;
 		foreach (SouShenCardStat cardStat in _1.CardStats)
 		{
-			proPlayerSouShenCardStatistics.CardStats.Add(_0024hWb(cardStat));
+			proPlayerSouShenCardStatistics.CardStats.Add(_0024MWb(cardStat));
 		}
 		foreach (KeyValuePair<int, int> item in _1.SkillId2Damage)
 		{
@@ -3102,7 +3102,7 @@ public static class PBTransformer
 		return proPlayerSouShenCardStatistics;
 	}
 
-	public static PlayerSouShenCardStatistics _0024GWb(ProPlayerSouShenCardStatistics _1)
+	public static PlayerSouShenCardStatistics _0024mWb(ProPlayerSouShenCardStatistics _1)
 	{
 		PlayerSouShenCardStatistics playerSouShenCardStatistics = new PlayerSouShenCardStatistics();
 		playerSouShenCardStatistics.RemainLibCardCount = _1.RemainLibCardCount;
@@ -3113,7 +3113,7 @@ public static class PBTransformer
 		playerSouShenCardStatistics.MillingCardCount = _1.MillingCardCount;
 		foreach (ProSouShenCardStat cardStat in _1.CardStats)
 		{
-			playerSouShenCardStatistics.CardStats.Add(_0024HWb(cardStat));
+			playerSouShenCardStatistics.CardStats.Add(_0024nWb(cardStat));
 		}
 		foreach (KeyValuePair<int, int> item in _1.SkillId2Damage)
 		{
@@ -3140,7 +3140,7 @@ public static class PBTransformer
 		return playerSouShenCardStatistics;
 	}
 
-	public static ProSouShenCardStat _0024hWb(SouShenCardStat _1)
+	public static ProSouShenCardStat _0024MWb(SouShenCardStat _1)
 	{
 		return new ProSouShenCardStat
 		{
@@ -3155,7 +3155,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenCardStat _0024HWb(ProSouShenCardStat _1)
+	public static SouShenCardStat _0024nWb(ProSouShenCardStat _1)
 	{
 		return new SouShenCardStat
 		{
@@ -3170,17 +3170,17 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharInstanceStarCrystalInfo _0024iWb(CharInstanceStarCrystalInfo _1)
+	public static ProCharInstanceStarCrystalInfo _0024NWb(CharInstanceStarCrystalInfo _1)
 	{
 		ProCharInstanceStarCrystalInfo proCharInstanceStarCrystalInfo = new ProCharInstanceStarCrystalInfo();
 		foreach (KeyValuePair<int, int> item in _1.StarCrystalSlot)
 		{
-			proCharInstanceStarCrystalInfo.StarCrystalSlot.Add(_0024kYb(item));
+			proCharInstanceStarCrystalInfo.StarCrystalSlot.Add(_0024PYb(item));
 		}
 		return proCharInstanceStarCrystalInfo;
 	}
 
-	public static CharInstanceStarCrystalInfo _0024IWb(ProCharInstanceStarCrystalInfo _1)
+	public static CharInstanceStarCrystalInfo _0024oWb(ProCharInstanceStarCrystalInfo _1)
 	{
 		CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = new CharInstanceStarCrystalInfo();
 		foreach (ProDictionary item in _1.StarCrystalSlot)
@@ -3190,7 +3190,7 @@ public static class PBTransformer
 		return charInstanceStarCrystalInfo;
 	}
 
-	public static List<ProDivineWeaponEnhanceUnitInfo> _0024jWb(CharInstanceDivineWeaponInfo _1)
+	public static List<ProDivineWeaponEnhanceUnitInfo> _0024OWb(CharInstanceDivineWeaponInfo _1)
 	{
 		List<ProDivineWeaponEnhanceUnitInfo> list = new List<ProDivineWeaponEnhanceUnitInfo>();
 		foreach (CharacterDivineWeaponEnhanceUnitInfo unitInfo in _1.UnitInfos)
@@ -3203,7 +3203,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static CharInstanceDivineWeaponInfo _0024JWb(List<ProDivineWeaponEnhanceUnitInfo> _1)
+	public static CharInstanceDivineWeaponInfo _0024pWb(List<ProDivineWeaponEnhanceUnitInfo> _1)
 	{
 		CharInstanceDivineWeaponInfo charInstanceDivineWeaponInfo = new CharInstanceDivineWeaponInfo();
 		foreach (ProDivineWeaponEnhanceUnitInfo item in _1)
@@ -3213,7 +3213,7 @@ public static class PBTransformer
 		return charInstanceDivineWeaponInfo;
 	}
 
-	public static ProActorHpRemainWhenBattleEnd _0024kWb(ActorHpRemainWhenBattleEnd _1)
+	public static ProActorHpRemainWhenBattleEnd _0024PWb(ActorHpRemainWhenBattleEnd _1)
 	{
 		return new ProActorHpRemainWhenBattleEnd
 		{
@@ -3226,7 +3226,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ActorHpRemainWhenBattleEnd _0024KWb(ProActorHpRemainWhenBattleEnd _1)
+	public static ActorHpRemainWhenBattleEnd _0024qWb(ProActorHpRemainWhenBattleEnd _1)
 	{
 		return new ActorHpRemainWhenBattleEnd
 		{
@@ -3239,7 +3239,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharacterInnerForceInstanceInfo _0024lWb(CharInstanceInnerForceInfo _1)
+	public static ProCharacterInnerForceInstanceInfo _0024QWb(CharInstanceInnerForceInfo _1)
 	{
 		ProCharacterInnerForceInstanceInfo proCharacterInnerForceInstanceInfo = new ProCharacterInnerForceInstanceInfo();
 		foreach (KeyValuePair<PropertiesId, int> totalProperty in _1.TotalProperties)
@@ -3256,7 +3256,7 @@ public static class PBTransformer
 		return proCharacterInnerForceInstanceInfo;
 	}
 
-	public static CharInstanceInnerForceInfo _0024LWb(ProCharacterInnerForceInstanceInfo _1)
+	public static CharInstanceInnerForceInfo _0024rWb(ProCharacterInnerForceInstanceInfo _1)
 	{
 		CharInstanceInnerForceInfo charInstanceInnerForceInfo = new CharInstanceInnerForceInfo();
 		foreach (ProDictionary totalProperty in _1.TotalProperties)
@@ -3269,7 +3269,7 @@ public static class PBTransformer
 		return charInstanceInnerForceInfo;
 	}
 
-	public static ProBattleActorSnapshotStatistics _0024mWb(BattleActorSnapshotStatistics _1)
+	public static ProBattleActorSnapshotStatistics _0024RWb(BattleActorSnapshotStatistics _1)
 	{
 		if (_1 == null)
 		{
@@ -3281,11 +3281,11 @@ public static class PBTransformer
 			ActorId = _1.ActorId,
 			Hp = _1.Hp,
 			Shield = _1.Shield,
-			Location = _1.Location._0024WEb()
+			Location = _1.Location._0024yEb()
 		};
 	}
 
-	public static BattleActorSnapshotStatistics _0024MWb(ProBattleActorSnapshotStatistics _1)
+	public static BattleActorSnapshotStatistics _0024sWb(ProBattleActorSnapshotStatistics _1)
 	{
 		if (_1 == null)
 		{
@@ -3301,7 +3301,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharInstanceGodDemonRefInfo _0024nWb(CharInstanceGodDemonRefInfo _1)
+	public static ProCharInstanceGodDemonRefInfo _0024SWb(CharInstanceGodDemonRefInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3312,7 +3312,7 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonAttackLink in _1.GodDemonAttackLinks)
 			{
-				ProCharInstanceGodDemonSlotInfo proCharInstanceGodDemonSlotInfo = _0024oWb(godDemonAttackLink.Value);
+				ProCharInstanceGodDemonSlotInfo proCharInstanceGodDemonSlotInfo = _0024TWb(godDemonAttackLink.Value);
 				if (proCharInstanceGodDemonSlotInfo != null)
 				{
 					proCharInstanceGodDemonRefInfo.GodDemonAttackLinks.Add(proCharInstanceGodDemonSlotInfo);
@@ -3323,7 +3323,7 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonDefendLink in _1.GodDemonDefendLinks)
 			{
-				ProCharInstanceGodDemonSlotInfo proCharInstanceGodDemonSlotInfo2 = _0024oWb(godDemonDefendLink.Value);
+				ProCharInstanceGodDemonSlotInfo proCharInstanceGodDemonSlotInfo2 = _0024TWb(godDemonDefendLink.Value);
 				if (proCharInstanceGodDemonSlotInfo2 != null)
 				{
 					proCharInstanceGodDemonRefInfo.GodDemonDefendLinks.Add(proCharInstanceGodDemonSlotInfo2);
@@ -3333,7 +3333,7 @@ public static class PBTransformer
 		return proCharInstanceGodDemonRefInfo;
 	}
 
-	public static CharInstanceGodDemonRefInfo _0024NWb(ProCharInstanceGodDemonRefInfo _1)
+	public static CharInstanceGodDemonRefInfo _0024tWb(ProCharInstanceGodDemonRefInfo _1)
 	{
 		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = new CharInstanceGodDemonRefInfo();
 		if (_1 == null)
@@ -3345,7 +3345,7 @@ public static class PBTransformer
 			charInstanceGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (ProCharInstanceGodDemonSlotInfo godDemonAttackLink in _1.GodDemonAttackLinks)
 			{
-				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo = _0024OWb(godDemonAttackLink);
+				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo = _0024uWb(godDemonAttackLink);
 				if (charInstanceGodDemonSlotInfo != null)
 				{
 					charInstanceGodDemonRefInfo.GodDemonAttackLinks.set_Item(charInstanceGodDemonSlotInfo.SlotId, charInstanceGodDemonSlotInfo);
@@ -3357,7 +3357,7 @@ public static class PBTransformer
 			charInstanceGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (ProCharInstanceGodDemonSlotInfo godDemonDefendLink in _1.GodDemonDefendLinks)
 			{
-				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo2 = _0024OWb(godDemonDefendLink);
+				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo2 = _0024uWb(godDemonDefendLink);
 				if (charInstanceGodDemonSlotInfo2 != null)
 				{
 					charInstanceGodDemonRefInfo.GodDemonDefendLinks.set_Item(charInstanceGodDemonSlotInfo2.SlotId, charInstanceGodDemonSlotInfo2);
@@ -3367,7 +3367,7 @@ public static class PBTransformer
 		return charInstanceGodDemonRefInfo;
 	}
 
-	public static ProCharInstanceGodDemonSlotInfo _0024oWb(CharInstanceGodDemonSlotInfo _1)
+	public static ProCharInstanceGodDemonSlotInfo _0024TWb(CharInstanceGodDemonSlotInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3382,7 +3382,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharInstanceGodDemonSlotInfo _0024OWb(ProCharInstanceGodDemonSlotInfo _1)
+	public static CharInstanceGodDemonSlotInfo _0024uWb(ProCharInstanceGodDemonSlotInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3397,7 +3397,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBattleReportWallDailyInfo _0024pWb(BattleReportWallDailyOneDayInfo _1, string _1, int _1)
+	public static ProBattleReportWallDailyInfo _0024UWb(BattleReportWallDailyOneDayInfo _1, string _1, int _1)
 	{
 		ProBattleReportWallDailyInfo proBattleReportWallDailyInfo = new ProBattleReportWallDailyInfo();
 		proBattleReportWallDailyInfo.DailyDate = _1.DayTime.Ticks;
@@ -3406,31 +3406,31 @@ public static class PBTransformer
 		{
 			foreach (BattleReportWallDataInfo dataInfo in _1.DataInfos)
 			{
-				proBattleReportWallDailyInfo.Infos.Add(_0024qWb(dataInfo, _1));
+				proBattleReportWallDailyInfo.Infos.Add(_0024VWb(dataInfo, _1));
 			}
 		}
 		else
 		{
 			for (int i = count - _1; i < count; i++)
 			{
-				proBattleReportWallDailyInfo.Infos.Add(_0024qWb(_1.DataInfos.get_Item(i), _1));
+				proBattleReportWallDailyInfo.Infos.Add(_0024VWb(_1.DataInfos.get_Item(i), _1));
 			}
 		}
 		return proBattleReportWallDailyInfo;
 	}
 
-	public static ProBattleReportWallWeeklyInfo _0024PWb(BattleReportWallWeeklyInfo _1, string _1)
+	public static ProBattleReportWallWeeklyInfo _0024vWb(BattleReportWallWeeklyInfo _1, string _1)
 	{
 		ProBattleReportWallWeeklyInfo proBattleReportWallWeeklyInfo = new ProBattleReportWallWeeklyInfo();
 		proBattleReportWallWeeklyInfo.LastRefreshSuccTime = _1.LastRefreshSuccTime.Ticks;
 		foreach (BattleReportWallDataInfo dataInfo in _1.DataInfos)
 		{
-			proBattleReportWallWeeklyInfo.Infos.Add(_0024qWb(dataInfo, _1));
+			proBattleReportWallWeeklyInfo.Infos.Add(_0024VWb(dataInfo, _1));
 		}
 		return proBattleReportWallWeeklyInfo;
 	}
 
-	public static ProBattleReportWallShowInfo _0024qWb(BattleReportWallDataInfo _1, string _1)
+	public static ProBattleReportWallShowInfo _0024VWb(BattleReportWallDataInfo _1, string _1)
 	{
 		ProBattleReportWallShowInfo proBattleReportWallShowInfo = new ProBattleReportWallShowInfo();
 		proBattleReportWallShowInfo.InstanceId = _1.CacheInfo.InstanceId;
@@ -3444,29 +3444,29 @@ public static class PBTransformer
 		return proBattleReportWallShowInfo;
 	}
 
-	public static BattleReportWallDailyOneDayShowInfo _0024QWb(ProBattleReportWallDailyInfo _1)
+	public static BattleReportWallDailyOneDayShowInfo _0024wWb(ProBattleReportWallDailyInfo _1)
 	{
 		BattleReportWallDailyOneDayShowInfo battleReportWallDailyOneDayShowInfo = new BattleReportWallDailyOneDayShowInfo();
 		battleReportWallDailyOneDayShowInfo.DayTime = new DateTime(_1.DailyDate);
 		foreach (ProBattleReportWallShowInfo info in _1.Infos)
 		{
-			battleReportWallDailyOneDayShowInfo.Infos.Add(_0024RWb(info));
+			battleReportWallDailyOneDayShowInfo.Infos.Add(_0024xWb(info));
 		}
 		return battleReportWallDailyOneDayShowInfo;
 	}
 
-	public static BattleReportWallWeeklyShowInfo _0024rWb(ProBattleReportWallWeeklyInfo _1)
+	public static BattleReportWallWeeklyShowInfo _0024WWb(ProBattleReportWallWeeklyInfo _1)
 	{
 		BattleReportWallWeeklyShowInfo battleReportWallWeeklyShowInfo = new BattleReportWallWeeklyShowInfo();
 		battleReportWallWeeklyShowInfo.LastRefreshSuccTime = new DateTime(_1.LastRefreshSuccTime);
 		foreach (ProBattleReportWallShowInfo info in _1.Infos)
 		{
-			battleReportWallWeeklyShowInfo.Infos.Add(_0024RWb(info));
+			battleReportWallWeeklyShowInfo.Infos.Add(_0024xWb(info));
 		}
 		return battleReportWallWeeklyShowInfo;
 	}
 
-	public static BattleReportWallShowInfo _0024RWb(ProBattleReportWallShowInfo _1)
+	public static BattleReportWallShowInfo _0024xWb(ProBattleReportWallShowInfo _1)
 	{
 		BattleReportWallShowInfo battleReportWallShowInfo = new BattleReportWallShowInfo();
 		battleReportWallShowInfo.InstanceId = _1.InstanceId;
@@ -3480,7 +3480,7 @@ public static class PBTransformer
 		return battleReportWallShowInfo;
 	}
 
-	public static ProBossChallengeExResultScoreInfo _0024sWb(BossChallengeExResultScoreInfo _1)
+	public static ProBossChallengeExResultScoreInfo _0024XWb(BossChallengeExResultScoreInfo _1)
 	{
 		return new ProBossChallengeExResultScoreInfo
 		{
@@ -3489,7 +3489,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BossChallengeExResultScoreInfo _0024SWb(ProBossChallengeExResultScoreInfo _1)
+	public static BossChallengeExResultScoreInfo _0024yWb(ProBossChallengeExResultScoreInfo _1)
 	{
 		return new BossChallengeExResultScoreInfo
 		{
@@ -3498,7 +3498,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBossChallengeExResultLevelInfo _0024tWb(BossChallengeExResultLevelInfo _1)
+	public static ProBossChallengeExResultLevelInfo _0024YWb(BossChallengeExResultLevelInfo _1)
 	{
 		ProBossChallengeExResultLevelInfo proBossChallengeExResultLevelInfo = new ProBossChallengeExResultLevelInfo
 		{
@@ -3507,12 +3507,12 @@ public static class PBTransformer
 		};
 		foreach (CharSimpleInfo usedCharSimpleInfo in _1.UsedCharSimpleInfos)
 		{
-			proBossChallengeExResultLevelInfo.UsedCharSimpleInfos.Add(_0024IXb(usedCharSimpleInfo));
+			proBossChallengeExResultLevelInfo.UsedCharSimpleInfos.Add(_0024oXb(usedCharSimpleInfo));
 		}
 		return proBossChallengeExResultLevelInfo;
 	}
 
-	public static BossChallengeExResultLevelInfo _0024TWb(ProBossChallengeExResultLevelInfo _1)
+	public static BossChallengeExResultLevelInfo _0024zWb(ProBossChallengeExResultLevelInfo _1)
 	{
 		BossChallengeExResultLevelInfo bossChallengeExResultLevelInfo = new BossChallengeExResultLevelInfo
 		{
@@ -3521,38 +3521,38 @@ public static class PBTransformer
 		};
 		foreach (ProCharSimpleInfo usedCharSimpleInfo in _1.UsedCharSimpleInfos)
 		{
-			bossChallengeExResultLevelInfo.UsedCharSimpleInfos.Add(_0024iXb(usedCharSimpleInfo));
+			bossChallengeExResultLevelInfo.UsedCharSimpleInfos.Add(_0024NXb(usedCharSimpleInfo));
 		}
 		return bossChallengeExResultLevelInfo;
 	}
 
-	public static ProBossChallengeExResultInfo _0024uWb(BossChallengeExResultInfo _1)
+	public static ProBossChallengeExResultInfo _0024ZWb(BossChallengeExResultInfo _1)
 	{
 		ProBossChallengeExResultInfo proBossChallengeExResultInfo = new ProBossChallengeExResultInfo
 		{
-			ScoreInfo = _0024sWb(_1.ScoreInfo)
+			ScoreInfo = _0024XWb(_1.ScoreInfo)
 		};
 		foreach (BossChallengeExResultLevelInfo levelInfo in _1.LevelInfos)
 		{
-			proBossChallengeExResultInfo.LevelInfos.Add(_0024tWb(levelInfo));
+			proBossChallengeExResultInfo.LevelInfos.Add(_0024YWb(levelInfo));
 		}
 		return proBossChallengeExResultInfo;
 	}
 
-	public static BossChallengeExResultInfo _0024UWb(ProBossChallengeExResultInfo _1)
+	public static BossChallengeExResultInfo _0024axb(ProBossChallengeExResultInfo _1)
 	{
 		BossChallengeExResultInfo bossChallengeExResultInfo = new BossChallengeExResultInfo
 		{
-			ScoreInfo = _0024SWb(_1.ScoreInfo)
+			ScoreInfo = _0024yWb(_1.ScoreInfo)
 		};
 		foreach (ProBossChallengeExResultLevelInfo levelInfo in _1.LevelInfos)
 		{
-			bossChallengeExResultInfo.LevelInfos.Add(_0024TWb(levelInfo));
+			bossChallengeExResultInfo.LevelInfos.Add(_0024zWb(levelInfo));
 		}
 		return bossChallengeExResultInfo;
 	}
 
-	public static ProBossChallengeExLevelInfo _0024vWb(BossChallengeExLevelInfo _1)
+	public static ProBossChallengeExLevelInfo _0024Axb(BossChallengeExLevelInfo _1)
 	{
 		ProBossChallengeExLevelInfo proBossChallengeExLevelInfo = new ProBossChallengeExLevelInfo
 		{
@@ -3562,12 +3562,12 @@ public static class PBTransformer
 		};
 		foreach (CharSimpleInfo usedCharSimpleInfo in _1.UsedCharSimpleInfos)
 		{
-			proBossChallengeExLevelInfo.UsedCharSimpleInfos.Add(_0024IXb(usedCharSimpleInfo));
+			proBossChallengeExLevelInfo.UsedCharSimpleInfos.Add(_0024oXb(usedCharSimpleInfo));
 		}
 		return proBossChallengeExLevelInfo;
 	}
 
-	public static BossChallengeExLevelInfo _0024VWb(ProBossChallengeExLevelInfo _1)
+	public static BossChallengeExLevelInfo _0024bxb(ProBossChallengeExLevelInfo _1)
 	{
 		BossChallengeExLevelInfo bossChallengeExLevelInfo = new BossChallengeExLevelInfo
 		{
@@ -3577,44 +3577,44 @@ public static class PBTransformer
 		};
 		foreach (ProCharSimpleInfo usedCharSimpleInfo in _1.UsedCharSimpleInfos)
 		{
-			bossChallengeExLevelInfo.UsedCharSimpleInfos.Add(_0024iXb(usedCharSimpleInfo));
+			bossChallengeExLevelInfo.UsedCharSimpleInfos.Add(_0024NXb(usedCharSimpleInfo));
 		}
 		return bossChallengeExLevelInfo;
 	}
 
-	public static ProBossChallengeExEntryInfo _0024wWb(BossChallengeExEntryInfo _1)
+	public static ProBossChallengeExEntryInfo _0024Bxb(BossChallengeExEntryInfo _1)
 	{
 		ProBossChallengeExEntryInfo proBossChallengeExEntryInfo = new ProBossChallengeExEntryInfo
 		{
 			Id = _1.Id,
 			SweepTimes = _1.SweepTimes,
-			NormalBestResult = _0024uWb(_1.NormalBestResult),
-			ChallengeBestResult = _0024uWb(_1.ChallengeBestResult)
+			NormalBestResult = _0024ZWb(_1.NormalBestResult),
+			ChallengeBestResult = _0024ZWb(_1.ChallengeBestResult)
 		};
 		foreach (KeyValuePair<int, BossChallengeExLevelInfo> levelInfo in _1.LevelInfos)
 		{
-			proBossChallengeExEntryInfo.LevelInfos.Add(_0024vWb(levelInfo.Value));
+			proBossChallengeExEntryInfo.LevelInfos.Add(_0024Axb(levelInfo.Value));
 		}
 		return proBossChallengeExEntryInfo;
 	}
 
-	public static BossChallengeExEntryInfo _0024WWb(ProBossChallengeExEntryInfo _1)
+	public static BossChallengeExEntryInfo _0024cxb(ProBossChallengeExEntryInfo _1)
 	{
 		BossChallengeExEntryInfo bossChallengeExEntryInfo = new BossChallengeExEntryInfo
 		{
 			Id = _1.Id,
 			SweepTimes = _1.SweepTimes,
-			NormalBestResult = _0024UWb(_1.NormalBestResult),
-			ChallengeBestResult = _0024UWb(_1.ChallengeBestResult)
+			NormalBestResult = _0024axb(_1.NormalBestResult),
+			ChallengeBestResult = _0024axb(_1.ChallengeBestResult)
 		};
 		foreach (ProBossChallengeExLevelInfo levelInfo in _1.LevelInfos)
 		{
-			bossChallengeExEntryInfo.LevelInfos.Add(levelInfo.Id, _0024VWb(levelInfo));
+			bossChallengeExEntryInfo.LevelInfos.Add(levelInfo.Id, _0024bxb(levelInfo));
 		}
 		return bossChallengeExEntryInfo;
 	}
 
-	public static ProBossChallengeExtSignFormationsInfo _0024xWb(ActorSign _1, BossChallengeExSignFormationInfo _1)
+	public static ProBossChallengeExtSignFormationsInfo _0024Cxb(ActorSign _1, BossChallengeExSignFormationInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3635,7 +3635,7 @@ public static class PBTransformer
 		return proBossChallengeExtSignFormationsInfo;
 	}
 
-	public static BossChallengeExSignFormationInfo _0024XWb(ProBossChallengeExtSignFormationsInfo _1)
+	public static BossChallengeExSignFormationInfo _0024dxb(ProBossChallengeExtSignFormationsInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3651,17 +3651,17 @@ public static class PBTransformer
 		return bossChallengeExSignFormationInfo;
 	}
 
-	public static BossChallengeEntryInfo _0024yWb(ProBossChallengeEntryInfo _1)
+	public static BossChallengeEntryInfo _0024Dxb(ProBossChallengeEntryInfo _1)
 	{
 		List<BossChallengeNodeInfo> list = new List<BossChallengeNodeInfo>();
 		foreach (ProBossChallengeNodeInfo nodeInfo in _1.NodeInfos)
 		{
-			list.Add(_0024zWb(nodeInfo));
+			list.Add(_0024Exb(nodeInfo));
 		}
 		return new BossChallengeEntryInfo(_1.EntryId, _1.HistoryMaxScore, list);
 	}
 
-	public static ProBossChallengeEntryInfo _0024YWb(BossChallengeEntryInfo _1)
+	public static ProBossChallengeEntryInfo _0024exb(BossChallengeEntryInfo _1)
 	{
 		ProBossChallengeEntryInfo proBossChallengeEntryInfo = new ProBossChallengeEntryInfo
 		{
@@ -3670,17 +3670,17 @@ public static class PBTransformer
 		};
 		foreach (KeyValuePair<int, BossChallengeNodeInfo> nodeInfo in _1.NodeInfos)
 		{
-			proBossChallengeEntryInfo.NodeInfos.Add(_0024ZWb(nodeInfo.Value));
+			proBossChallengeEntryInfo.NodeInfos.Add(_0024fxb(nodeInfo.Value));
 		}
 		return proBossChallengeEntryInfo;
 	}
 
-	public static BossChallengeNodeInfo _0024zWb(ProBossChallengeNodeInfo _1)
+	public static BossChallengeNodeInfo _0024Exb(ProBossChallengeNodeInfo _1)
 	{
 		return new BossChallengeNodeInfo(_1.NodeId, _1.NodeScore, _1.UsedCharIds);
 	}
 
-	public static ProBossChallengeNodeInfo _0024ZWb(BossChallengeNodeInfo _1)
+	public static ProBossChallengeNodeInfo _0024fxb(BossChallengeNodeInfo _1)
 	{
 		ProBossChallengeNodeInfo proBossChallengeNodeInfo = new ProBossChallengeNodeInfo
 		{
@@ -3694,7 +3694,7 @@ public static class PBTransformer
 		return proBossChallengeNodeInfo;
 	}
 
-	public static ProBotGameBattleDisplayCharInfo _0024axb(BotGameBattleDisplayCharInfo _1)
+	public static ProBotGameBattleDisplayCharInfo _0024Fxb(BotGameBattleDisplayCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3709,7 +3709,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BotGameBattleDisplayCharInfo _0024Axb(ProBotGameBattleDisplayCharInfo _1)
+	public static BotGameBattleDisplayCharInfo _0024gxb(ProBotGameBattleDisplayCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3724,7 +3724,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBotGameBattleDisplayInfo _0024bxb(BotGameBattleDisplayInfo _1)
+	public static ProBotGameBattleDisplayInfo _0024Gxb(BotGameBattleDisplayInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3740,7 +3740,7 @@ public static class PBTransformer
 		{
 			foreach (BotGameBattleDisplayCharInfo charInfo in _1.CharInfos)
 			{
-				ProBotGameBattleDisplayCharInfo proBotGameBattleDisplayCharInfo = _0024axb(charInfo);
+				ProBotGameBattleDisplayCharInfo proBotGameBattleDisplayCharInfo = _0024Fxb(charInfo);
 				if (proBotGameBattleDisplayCharInfo != null)
 				{
 					proBotGameBattleDisplayInfo.CharInfos.Add(proBotGameBattleDisplayCharInfo);
@@ -3750,7 +3750,7 @@ public static class PBTransformer
 		return proBotGameBattleDisplayInfo;
 	}
 
-	public static BotGameBattleDisplayInfo _0024Bxb(ProBotGameBattleDisplayInfo _1)
+	public static BotGameBattleDisplayInfo _0024hxb(ProBotGameBattleDisplayInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3764,7 +3764,7 @@ public static class PBTransformer
 		};
 		foreach (ProBotGameBattleDisplayCharInfo charInfo in _1.CharInfos)
 		{
-			BotGameBattleDisplayCharInfo botGameBattleDisplayCharInfo = _0024Axb(charInfo);
+			BotGameBattleDisplayCharInfo botGameBattleDisplayCharInfo = _0024gxb(charInfo);
 			if (botGameBattleDisplayCharInfo != null)
 			{
 				botGameBattleDisplayInfo.CharInfos.Add(botGameBattleDisplayCharInfo);
@@ -3773,7 +3773,7 @@ public static class PBTransformer
 		return botGameBattleDisplayInfo;
 	}
 
-	public static ProBotGameJoinModeInfo _0024cxb(BotGameJoinModeInfo _1)
+	public static ProBotGameJoinModeInfo _0024Hxb(BotGameJoinModeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3798,7 +3798,7 @@ public static class PBTransformer
 		return proBotGameJoinModeInfo;
 	}
 
-	public static BotGameJoinModeInfo _0024Cxb(ProBotGameJoinModeInfo _1)
+	public static BotGameJoinModeInfo _0024ixb(ProBotGameJoinModeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3825,7 +3825,7 @@ public static class PBTransformer
 		return botGameJoinModeInfo;
 	}
 
-	public static ProBotGameBottedInfo _0024dxb(BotGameBottedInfo _1)
+	public static ProBotGameBottedInfo _0024Ixb(BotGameBottedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3853,7 +3853,7 @@ public static class PBTransformer
 		return proBotGameBottedInfo;
 	}
 
-	public static BotGameBottedInfo _0024Dxb(ProBotGameBottedInfo _1)
+	public static BotGameBottedInfo _0024jxb(ProBotGameBottedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3883,7 +3883,7 @@ public static class PBTransformer
 		return botGameBottedInfo;
 	}
 
-	public static ProBotGameDisplayInfo _0024exb(BotGameDisplayInfo _1)
+	public static ProBotGameDisplayInfo _0024Jxb(BotGameDisplayInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3901,14 +3901,14 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, BotGameJoinModeInfo> joinModeInfo in _1.JoinModeInfos)
 			{
-				proBotGameDisplayInfo.JoinModeInfos.Add(joinModeInfo.Key, _0024cxb(joinModeInfo.Value));
+				proBotGameDisplayInfo.JoinModeInfos.Add(joinModeInfo.Key, _0024Hxb(joinModeInfo.Value));
 			}
 		}
 		if (_1.FormationPosInfos != null)
 		{
 			foreach (CharSimplestInfo formationPosInfo in _1.FormationPosInfos)
 			{
-				proBotGameDisplayInfo.FormationPosInfos.Add(_0024JXb(formationPosInfo));
+				proBotGameDisplayInfo.FormationPosInfos.Add(_0024pXb(formationPosInfo));
 			}
 		}
 		proBotGameDisplayInfo.UserId = _1.UserId;
@@ -3916,7 +3916,7 @@ public static class PBTransformer
 		return proBotGameDisplayInfo;
 	}
 
-	public static BotGameDisplayInfo _0024Exb(ProBotGameDisplayInfo _1)
+	public static BotGameDisplayInfo _0024kxb(ProBotGameDisplayInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3936,7 +3936,7 @@ public static class PBTransformer
 			botGameDisplayInfo.JoinModeInfos = new Dictionary<int, BotGameJoinModeInfo>();
 			foreach (KeyValuePair<int, ProBotGameJoinModeInfo> joinModeInfo in _1.JoinModeInfos)
 			{
-				botGameDisplayInfo.JoinModeInfos.Add(joinModeInfo.Key, _0024Cxb(joinModeInfo.Value));
+				botGameDisplayInfo.JoinModeInfos.Add(joinModeInfo.Key, _0024ixb(joinModeInfo.Value));
 			}
 		}
 		if (_1.FormationPosInfos != null)
@@ -3944,7 +3944,7 @@ public static class PBTransformer
 			botGameDisplayInfo.FormationPosInfos = new List<CharSimplestInfo>();
 			foreach (ProCharSimplestInfo formationPosInfo in _1.FormationPosInfos)
 			{
-				botGameDisplayInfo.FormationPosInfos.Add(_0024jXb(formationPosInfo));
+				botGameDisplayInfo.FormationPosInfos.Add(_0024OXb(formationPosInfo));
 			}
 		}
 		botGameDisplayInfo.UserId = _1.UserId;
@@ -3952,7 +3952,7 @@ public static class PBTransformer
 		return botGameDisplayInfo;
 	}
 
-	public static ProBotGameMissionRedisInfo _0024fxb(BotGameMissionRedisInfo _1)
+	public static ProBotGameMissionRedisInfo _0024Kxb(BotGameMissionRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3972,7 +3972,7 @@ public static class PBTransformer
 		return proBotGameMissionRedisInfo;
 	}
 
-	public static BotGameMissionRedisInfo _0024Fxb(ProBotGameMissionRedisInfo _1)
+	public static BotGameMissionRedisInfo _0024lxb(ProBotGameMissionRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -3993,7 +3993,7 @@ public static class PBTransformer
 		return botGameMissionRedisInfo;
 	}
 
-	public static ProBotGameBattleMissionRedisInfo _0024gxb(BotGameBattleMissionRedisInfo _1)
+	public static ProBotGameBattleMissionRedisInfo _0024Lxb(BotGameBattleMissionRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4012,7 +4012,7 @@ public static class PBTransformer
 		return proBotGameBattleMissionRedisInfo;
 	}
 
-	public static BotGameBattleMissionRedisInfo _0024Gxb(ProBotGameBattleMissionRedisInfo _1)
+	public static BotGameBattleMissionRedisInfo _0024mxb(ProBotGameBattleMissionRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4032,7 +4032,7 @@ public static class PBTransformer
 		return botGameBattleMissionRedisInfo;
 	}
 
-	public static ProBotGameGSEntryInfo _0024hxb(BotGameGSEntryInfo _1)
+	public static ProBotGameGSEntryInfo _0024Mxb(BotGameGSEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4053,7 +4053,7 @@ public static class PBTransformer
 				proBotGameGSEntryInfo.BattleMissionRewardGet.Add(item2.Key, item2.Value);
 			}
 		}
-		proBotGameGSEntryInfo.DisplayInfo = _0024exb(_1.DisplayInfo);
+		proBotGameGSEntryInfo.DisplayInfo = _0024Jxb(_1.DisplayInfo);
 		proBotGameGSEntryInfo.EntryId = _1.EntryId;
 		proBotGameGSEntryInfo.IsJoin = _1.IsJoin;
 		proBotGameGSEntryInfo.IsSyncInstance = _1.IsSyncInstance;
@@ -4065,7 +4065,7 @@ public static class PBTransformer
 		return proBotGameGSEntryInfo;
 	}
 
-	public static BotGameGSEntryInfo _0024Hxb(ProBotGameGSEntryInfo _1)
+	public static BotGameGSEntryInfo _0024nxb(ProBotGameGSEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4088,7 +4088,7 @@ public static class PBTransformer
 				botGameGSEntryInfo.BattleMissionRewardGet.Add(item2.Key, item2.Value);
 			}
 		}
-		botGameGSEntryInfo.DisplayInfo = _0024Exb(_1.DisplayInfo);
+		botGameGSEntryInfo.DisplayInfo = _0024kxb(_1.DisplayInfo);
 		botGameGSEntryInfo.IsJoin = _1.IsJoin;
 		botGameGSEntryInfo.IsSyncInstance = _1.IsSyncInstance;
 		botGameGSEntryInfo.BattleRewardScore = _1.BattleRewardScore;
@@ -4099,7 +4099,7 @@ public static class PBTransformer
 		return botGameGSEntryInfo;
 	}
 
-	public static ProBotGameSeasonRedisInfo _0024ixb(BotGameSeasonRedisInfo _1)
+	public static ProBotGameSeasonRedisInfo _0024Nxb(BotGameSeasonRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4110,14 +4110,14 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, BotGameMissionRedisInfo> globalMissionInf in _1.GlobalMissionInfs)
 			{
-				proBotGameSeasonRedisInfo.GlobalMissionInfs.Add(globalMissionInf.Key, _0024fxb(globalMissionInf.Value));
+				proBotGameSeasonRedisInfo.GlobalMissionInfs.Add(globalMissionInf.Key, _0024Kxb(globalMissionInf.Value));
 			}
 		}
 		if (_1.BattleMissionInfos != null)
 		{
 			foreach (KeyValuePair<int, BotGameBattleMissionRedisInfo> battleMissionInfo in _1.BattleMissionInfos)
 			{
-				proBotGameSeasonRedisInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024gxb(battleMissionInfo.Value));
+				proBotGameSeasonRedisInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024Lxb(battleMissionInfo.Value));
 			}
 		}
 		proBotGameSeasonRedisInfo.EntryId = _1.EntryId;
@@ -4125,7 +4125,7 @@ public static class PBTransformer
 		return proBotGameSeasonRedisInfo;
 	}
 
-	public static BotGameSeasonRedisInfo _0024Ixb(ProBotGameSeasonRedisInfo _1)
+	public static BotGameSeasonRedisInfo _0024oxb(ProBotGameSeasonRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4137,7 +4137,7 @@ public static class PBTransformer
 			botGameSeasonRedisInfo.GlobalMissionInfs = new Dictionary<int, BotGameMissionRedisInfo>();
 			foreach (KeyValuePair<int, ProBotGameMissionRedisInfo> globalMissionInf in _1.GlobalMissionInfs)
 			{
-				botGameSeasonRedisInfo.GlobalMissionInfs.Add(globalMissionInf.Key, _0024Fxb(globalMissionInf.Value));
+				botGameSeasonRedisInfo.GlobalMissionInfs.Add(globalMissionInf.Key, _0024lxb(globalMissionInf.Value));
 			}
 		}
 		if (_1.BattleMissionInfos != null)
@@ -4145,7 +4145,7 @@ public static class PBTransformer
 			botGameSeasonRedisInfo.BattleMissionInfos = new Dictionary<int, BotGameBattleMissionRedisInfo>();
 			foreach (KeyValuePair<int, ProBotGameBattleMissionRedisInfo> battleMissionInfo in _1.BattleMissionInfos)
 			{
-				botGameSeasonRedisInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024Gxb(battleMissionInfo.Value));
+				botGameSeasonRedisInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024mxb(battleMissionInfo.Value));
 			}
 		}
 		botGameSeasonRedisInfo.EntryId = _1.EntryId;
@@ -4153,7 +4153,7 @@ public static class PBTransformer
 		return botGameSeasonRedisInfo;
 	}
 
-	public static ProBotGamePlayerRedisInfo _0024jxb(BotGamePlayerRedisInfo _1)
+	public static ProBotGamePlayerRedisInfo _0024Oxb(BotGamePlayerRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4161,13 +4161,13 @@ public static class PBTransformer
 		}
 		return new ProBotGamePlayerRedisInfo
 		{
-			DisplayInfo = _0024exb(_1.DisplayInfo),
+			DisplayInfo = _0024Jxb(_1.DisplayInfo),
 			UserId = _1.UserId,
-			BottedInfo = _0024dxb(_1.BottedInfo)
+			BottedInfo = _0024Ixb(_1.BottedInfo)
 		};
 	}
 
-	public static BotGamePlayerRedisInfo _0024Jxb(ProBotGamePlayerRedisInfo _1)
+	public static BotGamePlayerRedisInfo _0024pxb(ProBotGamePlayerRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4175,13 +4175,13 @@ public static class PBTransformer
 		}
 		return new BotGamePlayerRedisInfo
 		{
-			DisplayInfo = _0024Exb(_1.DisplayInfo),
+			DisplayInfo = _0024kxb(_1.DisplayInfo),
 			UserId = _1.UserId,
-			BottedInfo = _0024Dxb(_1.BottedInfo)
+			BottedInfo = _0024jxb(_1.BottedInfo)
 		};
 	}
 
-	public static ProBotGameCSSPlayerInfo _0024kxb(BotGameCSSPlayerInfo _1)
+	public static ProBotGameCSSPlayerInfo _0024Pxb(BotGameCSSPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4189,17 +4189,17 @@ public static class PBTransformer
 		}
 		return new ProBotGameCSSPlayerInfo
 		{
-			DisplayInfo = _0024exb(_1.DisplayInfo),
+			DisplayInfo = _0024Jxb(_1.DisplayInfo),
 			EntryId = _1.EntryId,
 			IsJoin = _1.IsJoin,
 			JoinTime = _1.JoinTime.Ticks,
 			UserId = _1.UserId,
-			BottedInfo = _0024dxb(_1.BottedInfo),
-			BestBattleDisplayInfo = _0024bxb(_1.BestBattleDisplayInfo)
+			BottedInfo = _0024Ixb(_1.BottedInfo),
+			BestBattleDisplayInfo = _0024Gxb(_1.BestBattleDisplayInfo)
 		};
 	}
 
-	public static BotGameCSSPlayerInfo _0024Kxb(ProBotGameCSSPlayerInfo _1)
+	public static BotGameCSSPlayerInfo _0024qxb(ProBotGameCSSPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4207,17 +4207,17 @@ public static class PBTransformer
 		}
 		return new BotGameCSSPlayerInfo
 		{
-			DisplayInfo = _0024Exb(_1.DisplayInfo),
+			DisplayInfo = _0024kxb(_1.DisplayInfo),
 			EntryId = _1.EntryId,
 			IsJoin = _1.IsJoin,
 			JoinTime = new DateTime(_1.JoinTime),
 			UserId = _1.UserId,
-			BottedInfo = _0024Dxb(_1.BottedInfo),
-			BestBattleDisplayInfo = _0024Bxb(_1.BestBattleDisplayInfo)
+			BottedInfo = _0024jxb(_1.BottedInfo),
+			BestBattleDisplayInfo = _0024hxb(_1.BestBattleDisplayInfo)
 		};
 	}
 
-	public static ProBotGameCSSMissionInfo _0024lxb(BotGameCSSMissionInfo _1)
+	public static ProBotGameCSSMissionInfo _0024Qxb(BotGameCSSMissionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4243,7 +4243,7 @@ public static class PBTransformer
 		return proBotGameCSSMissionInfo;
 	}
 
-	public static BotGameCSSMissionInfo _0024Lxb(ProBotGameCSSMissionInfo _1)
+	public static BotGameCSSMissionInfo _0024rxb(ProBotGameCSSMissionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4271,7 +4271,7 @@ public static class PBTransformer
 		return botGameCSSMissionInfo;
 	}
 
-	public static ProBotGameCSSBattleMissionInfo _0024mxb(BotGameCSSBattleMissionInfo _1)
+	public static ProBotGameCSSBattleMissionInfo _0024Rxb(BotGameCSSBattleMissionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4297,7 +4297,7 @@ public static class PBTransformer
 		return proBotGameCSSBattleMissionInfo;
 	}
 
-	public static BotGameCSSBattleMissionInfo _0024Mxb(ProBotGameCSSBattleMissionInfo _1)
+	public static BotGameCSSBattleMissionInfo _0024sxb(ProBotGameCSSBattleMissionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4324,7 +4324,7 @@ public static class PBTransformer
 		return botGameCSSBattleMissionInfo;
 	}
 
-	public static ProBotGameCSSSeasonInfo _0024nxb(BotGameCSSSeasonInfo _1)
+	public static ProBotGameCSSSeasonInfo _0024Sxb(BotGameCSSSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4335,14 +4335,14 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, BotGameCSSMissionInfo> globalMissionInfo in _1.GlobalMissionInfos)
 			{
-				proBotGameCSSSeasonInfo.GlobalMissionInfos.Add(globalMissionInfo.Key, _0024lxb(globalMissionInfo.Value));
+				proBotGameCSSSeasonInfo.GlobalMissionInfos.Add(globalMissionInfo.Key, _0024Qxb(globalMissionInfo.Value));
 			}
 		}
 		if (_1.BattleMissionInfos != null)
 		{
 			foreach (KeyValuePair<int, BotGameCSSBattleMissionInfo> battleMissionInfo in _1.BattleMissionInfos)
 			{
-				proBotGameCSSSeasonInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024mxb(battleMissionInfo.Value));
+				proBotGameCSSSeasonInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024Rxb(battleMissionInfo.Value));
 			}
 		}
 		proBotGameCSSSeasonInfo.EntryId = _1.EntryId;
@@ -4354,7 +4354,7 @@ public static class PBTransformer
 		return proBotGameCSSSeasonInfo;
 	}
 
-	public static BotGameCSSSeasonInfo _0024Nxb(ProBotGameCSSSeasonInfo _1)
+	public static BotGameCSSSeasonInfo _0024txb(ProBotGameCSSSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4366,7 +4366,7 @@ public static class PBTransformer
 			botGameCSSSeasonInfo.GlobalMissionInfos = new Dictionary<int, BotGameCSSMissionInfo>();
 			foreach (KeyValuePair<int, ProBotGameCSSMissionInfo> globalMissionInfo in _1.GlobalMissionInfos)
 			{
-				botGameCSSSeasonInfo.GlobalMissionInfos.Add(globalMissionInfo.Key, _0024Lxb(globalMissionInfo.Value));
+				botGameCSSSeasonInfo.GlobalMissionInfos.Add(globalMissionInfo.Key, _0024rxb(globalMissionInfo.Value));
 			}
 		}
 		if (_1.BattleMissionInfos != null)
@@ -4374,7 +4374,7 @@ public static class PBTransformer
 			botGameCSSSeasonInfo.BattleMissionInfos = new Dictionary<int, BotGameCSSBattleMissionInfo>();
 			foreach (KeyValuePair<int, ProBotGameCSSBattleMissionInfo> battleMissionInfo in _1.BattleMissionInfos)
 			{
-				botGameCSSSeasonInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024Mxb(battleMissionInfo.Value));
+				botGameCSSSeasonInfo.BattleMissionInfos.Add(battleMissionInfo.Key, _0024sxb(battleMissionInfo.Value));
 			}
 		}
 		botGameCSSSeasonInfo.CurStage = (BotGameSeasonStage)_1.CurStage;
@@ -4385,7 +4385,7 @@ public static class PBTransformer
 		return botGameCSSSeasonInfo;
 	}
 
-	public static ProBotGamePreviewBotItemInfo _0024oxb(BotGamePreviewBotItemInfo _1)
+	public static ProBotGamePreviewBotItemInfo _0024Txb(BotGamePreviewBotItemInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4393,7 +4393,7 @@ public static class PBTransformer
 		}
 		return new ProBotGamePreviewBotItemInfo
 		{
-			DisplayInfo = _0024exb(_1.DisplayInfo),
+			DisplayInfo = _0024Jxb(_1.DisplayInfo),
 			Rank = _1.Rank,
 			Score = _1.Score,
 			BeBotPoints = _1.BeBotPoints,
@@ -4401,7 +4401,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BotGamePreviewBotItemInfo _0024Oxb(ProBotGamePreviewBotItemInfo _1)
+	public static BotGamePreviewBotItemInfo _0024uxb(ProBotGamePreviewBotItemInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4409,7 +4409,7 @@ public static class PBTransformer
 		}
 		return new BotGamePreviewBotItemInfo
 		{
-			DisplayInfo = _0024Exb(_1.DisplayInfo),
+			DisplayInfo = _0024kxb(_1.DisplayInfo),
 			Rank = _1.Rank,
 			Score = _1.Score,
 			BeBotPoints = _1.BeBotPoints,
@@ -4417,7 +4417,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBotGameChampionRedisInfo _0024pxb(BotGameChampionRedisInfo _1)
+	public static ProBotGameChampionRedisInfo _0024Uxb(BotGameChampionRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4431,25 +4431,25 @@ public static class PBTransformer
 		proBotGameChampionRedisInfo.UserId = _1.UserId;
 		proBotGameChampionRedisInfo.Name = _1.Name;
 		proBotGameChampionRedisInfo.EquipTitleId = _1.EquipTitleId;
-		proBotGameChampionRedisInfo.BattleDisplayInfo = _0024bxb(_1.BattleDisplayInfo);
+		proBotGameChampionRedisInfo.BattleDisplayInfo = _0024Gxb(_1.BattleDisplayInfo);
 		if (_1.FormationPosInfos != null)
 		{
 			foreach (CharSimplestInfo formationPosInfo in _1.FormationPosInfos)
 			{
-				proBotGameChampionRedisInfo.FormationPosInfos.Add(_0024JXb(formationPosInfo));
+				proBotGameChampionRedisInfo.FormationPosInfos.Add(_0024pXb(formationPosInfo));
 			}
 		}
 		if (_1.JoinModeInfos != null)
 		{
 			foreach (BotGameJoinModeInfo joinModeInfo in _1.JoinModeInfos)
 			{
-				proBotGameChampionRedisInfo.JoinModeInfos.Add(_0024cxb(joinModeInfo));
+				proBotGameChampionRedisInfo.JoinModeInfos.Add(_0024Hxb(joinModeInfo));
 			}
 		}
 		return proBotGameChampionRedisInfo;
 	}
 
-	public static BotGameChampionRedisInfo _0024Pxb(ProBotGameChampionRedisInfo _1)
+	public static BotGameChampionRedisInfo _0024vxb(ProBotGameChampionRedisInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4463,13 +4463,13 @@ public static class PBTransformer
 		botGameChampionRedisInfo.UserId = _1.UserId;
 		botGameChampionRedisInfo.Name = _1.Name;
 		botGameChampionRedisInfo.EquipTitleId = _1.EquipTitleId;
-		botGameChampionRedisInfo.BattleDisplayInfo = _0024Bxb(_1.BattleDisplayInfo);
+		botGameChampionRedisInfo.BattleDisplayInfo = _0024hxb(_1.BattleDisplayInfo);
 		if (_1.FormationPosInfos != null && _1.FormationPosInfos.Count > 0)
 		{
 			botGameChampionRedisInfo.FormationPosInfos = new List<CharSimplestInfo>();
 			foreach (ProCharSimplestInfo formationPosInfo in _1.FormationPosInfos)
 			{
-				botGameChampionRedisInfo.FormationPosInfos.Add(_0024jXb(formationPosInfo));
+				botGameChampionRedisInfo.FormationPosInfos.Add(_0024OXb(formationPosInfo));
 			}
 		}
 		if (_1.JoinModeInfos != null && _1.JoinModeInfos.Count > 0)
@@ -4477,13 +4477,13 @@ public static class PBTransformer
 			botGameChampionRedisInfo.JoinModeInfos = new List<BotGameJoinModeInfo>();
 			foreach (ProBotGameJoinModeInfo joinModeInfo in _1.JoinModeInfos)
 			{
-				botGameChampionRedisInfo.JoinModeInfos.Add(_0024Cxb(joinModeInfo));
+				botGameChampionRedisInfo.JoinModeInfos.Add(_0024ixb(joinModeInfo));
 			}
 		}
 		return botGameChampionRedisInfo;
 	}
 
-	public static ProBotGameAssistUserInfo _0024qxb(BotGameAssistUserInfo _1)
+	public static ProBotGameAssistUserInfo _0024Vxb(BotGameAssistUserInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4491,30 +4491,30 @@ public static class PBTransformer
 		}
 		return new ProBotGameAssistUserInfo
 		{
-			DisplayInfo = _0024exb(_1.DisplayInfo),
+			DisplayInfo = _0024Jxb(_1.DisplayInfo),
 			Rank = _1.Rank,
-			UserInfoRT = _0024IZb(_1.UserInfoRT)
+			UserInfoRT = _0024oZb(_1.UserInfoRT)
 		};
 	}
 
-	public static BotGameAssistUserInfo _0024Qxb(ProBotGameAssistUserInfo _1)
+	public static BotGameAssistUserInfo _0024wxb(ProBotGameAssistUserInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
 		BotGameAssistUserInfo botGameAssistUserInfo = new BotGameAssistUserInfo();
-		botGameAssistUserInfo.DisplayInfo = _0024Exb(_1.DisplayInfo);
+		botGameAssistUserInfo.DisplayInfo = _0024kxb(_1.DisplayInfo);
 		if (botGameAssistUserInfo.DisplayInfo == null)
 		{
 			return null;
 		}
 		botGameAssistUserInfo.Rank = _1.Rank;
-		botGameAssistUserInfo.UserInfoRT = _0024jZb(_1.UserInfoRT);
+		botGameAssistUserInfo.UserInfoRT = _0024OZb(_1.UserInfoRT);
 		return botGameAssistUserInfo;
 	}
 
-	public static ProBotGameAssistCharInfo _0024rxb(BotGameAssistCharInfo _1)
+	public static ProBotGameAssistCharInfo _0024Wxb(BotGameAssistCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4523,11 +4523,11 @@ public static class PBTransformer
 		return new ProBotGameAssistCharInfo
 		{
 			UserId = _1.UserId,
-			CharInfo = _0024Owb(_1.CharInfo)
+			CharInfo = _0024uwb(_1.CharInfo)
 		};
 	}
 
-	public static BotGameAssistCharInfo _0024Rxb(ProBotGameAssistCharInfo _1)
+	public static BotGameAssistCharInfo _0024xxb(ProBotGameAssistCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4535,7 +4535,7 @@ public static class PBTransformer
 		}
 		BotGameAssistCharInfo botGameAssistCharInfo = new BotGameAssistCharInfo();
 		botGameAssistCharInfo.UserId = _1.UserId;
-		botGameAssistCharInfo.CharInfo = _0024Pwb(_1.CharInfo);
+		botGameAssistCharInfo.CharInfo = _0024vwb(_1.CharInfo);
 		if (botGameAssistCharInfo.CharInfo == null)
 		{
 			return null;
@@ -4543,7 +4543,7 @@ public static class PBTransformer
 		return botGameAssistCharInfo;
 	}
 
-	public static ProBotGameAidBattleInfo _0024sxb(BotGameAidBattleInfo _1)
+	public static ProBotGameAidBattleInfo _0024Xxb(BotGameAidBattleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4552,12 +4552,12 @@ public static class PBTransformer
 		return new ProBotGameAidBattleInfo
 		{
 			UserId = _1.UserId,
-			CharInfo = _0024Owb(_1.CharInfo),
+			CharInfo = _0024uwb(_1.CharInfo),
 			IsConfirm = _1.IsConfirm
 		};
 	}
 
-	public static BotGameAidBattleInfo _0024Sxb(ProBotGameAidBattleInfo _1)
+	public static BotGameAidBattleInfo _0024yxb(ProBotGameAidBattleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4566,12 +4566,12 @@ public static class PBTransformer
 		return new BotGameAidBattleInfo
 		{
 			UserId = _1.UserId,
-			CharInfo = _0024Pwb(_1.CharInfo),
+			CharInfo = _0024vwb(_1.CharInfo),
 			IsConfirm = _1.IsConfirm
 		};
 	}
 
-	public static ProBotGameAidLogInfo _0024txb(BotGameAidLogInfo _1)
+	public static ProBotGameAidLogInfo _0024Yxb(BotGameAidLogInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4596,7 +4596,7 @@ public static class PBTransformer
 		return proBotGameAidLogInfo;
 	}
 
-	public static BotGameAidLogInfo _0024Txb(ProBotGameAidLogInfo _1)
+	public static BotGameAidLogInfo _0024zxb(ProBotGameAidLogInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4622,7 +4622,7 @@ public static class PBTransformer
 		return botGameAidLogInfo;
 	}
 
-	public static BuddhaLevelInfo _0024uxb(ProBuddhaLevelInfo _1)
+	public static BuddhaLevelInfo _0024Zxb(ProBuddhaLevelInfo _1)
 	{
 		BuddhaLevelInfo buddhaLevelInfo = new BuddhaLevelInfo(_1.Id);
 		buddhaLevelInfo.HighestDifficulty = _1.HighestDifficulty;
@@ -4632,7 +4632,7 @@ public static class PBTransformer
 		return buddhaLevelInfo;
 	}
 
-	public static ProBuddhaLevelInfo _0024Uxb(BuddhaLevelInfo _1)
+	public static ProBuddhaLevelInfo _0024aXb(BuddhaLevelInfo _1)
 	{
 		ProBuddhaLevelInfo proBuddhaLevelInfo = new ProBuddhaLevelInfo();
 		proBuddhaLevelInfo.Id = _1.Id;
@@ -4643,28 +4643,28 @@ public static class PBTransformer
 		return proBuddhaLevelInfo;
 	}
 
-	public static BuddhaLevelGroupInfo _0024vxb(ProBuddhaLevelGroupInfo _1)
+	public static BuddhaLevelGroupInfo _0024AXb(ProBuddhaLevelGroupInfo _1)
 	{
 		BuddhaLevelGroupInfo buddhaLevelGroupInfo = new BuddhaLevelGroupInfo(_1.Id);
 		foreach (ProBuddhaLevelInfo levelInfo in _1.LevelInfos)
 		{
-			buddhaLevelGroupInfo.LevelId2Infos.set_Item(levelInfo.Id, _0024uxb(levelInfo));
+			buddhaLevelGroupInfo.LevelId2Infos.set_Item(levelInfo.Id, _0024Zxb(levelInfo));
 		}
 		return buddhaLevelGroupInfo;
 	}
 
-	public static ProBuddhaLevelGroupInfo _0024Vxb(BuddhaLevelGroupInfo _1)
+	public static ProBuddhaLevelGroupInfo _0024bXb(BuddhaLevelGroupInfo _1)
 	{
 		ProBuddhaLevelGroupInfo proBuddhaLevelGroupInfo = new ProBuddhaLevelGroupInfo();
 		proBuddhaLevelGroupInfo.Id = _1.Id;
 		foreach (KeyValuePair<int, BuddhaLevelInfo> levelId2Info in _1.LevelId2Infos)
 		{
-			proBuddhaLevelGroupInfo.LevelInfos.Add(_0024Uxb(levelId2Info.Value));
+			proBuddhaLevelGroupInfo.LevelInfos.Add(_0024aXb(levelId2Info.Value));
 		}
 		return proBuddhaLevelGroupInfo;
 	}
 
-	public static BuddhaUnitInfo _0024wxb(ProBuddhaUnitInfo _1)
+	public static BuddhaUnitInfo _0024BXb(ProBuddhaUnitInfo _1)
 	{
 		BuddhaUnitInfo buddhaUnitInfo = new BuddhaUnitInfo(_1.Id);
 		buddhaUnitInfo.SupportPoint = _1.SupportPoint;
@@ -4673,12 +4673,12 @@ public static class PBTransformer
 		buddhaUnitInfo.BoughtAffixIds.AddRange(_1.BoughtAffixIds);
 		foreach (ProBuddhaLevelGroupInfo levelGroupInfo in _1.LevelGroupInfos)
 		{
-			buddhaUnitInfo.LevelGroupId2Infos.set_Item(levelGroupInfo.Id, _0024vxb(levelGroupInfo));
+			buddhaUnitInfo.LevelGroupId2Infos.set_Item(levelGroupInfo.Id, _0024AXb(levelGroupInfo));
 		}
 		return buddhaUnitInfo;
 	}
 
-	public static ProBuddhaUnitInfo _0024Wxb(BuddhaUnitInfo _1)
+	public static ProBuddhaUnitInfo _0024cXb(BuddhaUnitInfo _1)
 	{
 		ProBuddhaUnitInfo proBuddhaUnitInfo = new ProBuddhaUnitInfo();
 		proBuddhaUnitInfo.Id = _1.Id;
@@ -4688,12 +4688,12 @@ public static class PBTransformer
 		proBuddhaUnitInfo.BoughtAffixIds.AddRange(_1.BoughtAffixIds);
 		foreach (KeyValuePair<int, BuddhaLevelGroupInfo> levelGroupId2Info in _1.LevelGroupId2Infos)
 		{
-			proBuddhaUnitInfo.LevelGroupInfos.Add(_0024Vxb(levelGroupId2Info.Value));
+			proBuddhaUnitInfo.LevelGroupInfos.Add(_0024bXb(levelGroupId2Info.Value));
 		}
 		return proBuddhaUnitInfo;
 	}
 
-	public static BuddhaHighestInfo _0024xxb(ProBuddhaHighestInfo _1)
+	public static BuddhaHighestInfo _0024CXb(ProBuddhaHighestInfo _1)
 	{
 		BuddhaHighestInfo buddhaHighestInfo = new BuddhaHighestInfo((OldRegionCopyBattleType)_1.Type);
 		buddhaHighestInfo.Difficulty = _1.Difficulty;
@@ -4702,7 +4702,7 @@ public static class PBTransformer
 		return buddhaHighestInfo;
 	}
 
-	public static ProBuddhaHighestInfo _0024Xxb(BuddhaHighestInfo _1)
+	public static ProBuddhaHighestInfo _0024dXb(BuddhaHighestInfo _1)
 	{
 		ProBuddhaHighestInfo proBuddhaHighestInfo = new ProBuddhaHighestInfo();
 		proBuddhaHighestInfo.Type = (int)_1.Type;
@@ -4712,7 +4712,7 @@ public static class PBTransformer
 		return proBuddhaHighestInfo;
 	}
 
-	public static ProCTriditionalStyleEntryInfo _0024yxb(CTriditionalStyleEntryInfo _1)
+	public static ProCTriditionalStyleEntryInfo _0024DXb(CTriditionalStyleEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4722,7 +4722,7 @@ public static class PBTransformer
 		proCTriditionalStyleEntryInfo.Id = _1.Id;
 		foreach (KeyValuePair<int, CTriditionalStyleLevelInfo> levelInfo in _1.LevelInfos)
 		{
-			ProCTriditionalStyleLevelInfo proCTriditionalStyleLevelInfo = _0024zxb(levelInfo.Value);
+			ProCTriditionalStyleLevelInfo proCTriditionalStyleLevelInfo = _0024EXb(levelInfo.Value);
 			if (proCTriditionalStyleLevelInfo != null)
 			{
 				proCTriditionalStyleEntryInfo.LevelInfos.Add(proCTriditionalStyleLevelInfo);
@@ -4752,7 +4752,7 @@ public static class PBTransformer
 		return proCTriditionalStyleEntryInfo;
 	}
 
-	public static CTriditionalStyleEntryInfo _0024Yxb(ProCTriditionalStyleEntryInfo _1)
+	public static CTriditionalStyleEntryInfo _0024eXb(ProCTriditionalStyleEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4761,7 +4761,7 @@ public static class PBTransformer
 		CTriditionalStyleEntryInfo cTriditionalStyleEntryInfo = new CTriditionalStyleEntryInfo(_1.Id);
 		foreach (ProCTriditionalStyleLevelInfo levelInfo in _1.LevelInfos)
 		{
-			CTriditionalStyleLevelInfo cTriditionalStyleLevelInfo = _0024Zxb(levelInfo);
+			CTriditionalStyleLevelInfo cTriditionalStyleLevelInfo = _0024fXb(levelInfo);
 			if (cTriditionalStyleLevelInfo != null)
 			{
 				cTriditionalStyleEntryInfo.LevelInfos.set_Item(cTriditionalStyleLevelInfo.LevelId, cTriditionalStyleLevelInfo);
@@ -4781,7 +4781,7 @@ public static class PBTransformer
 		return cTriditionalStyleEntryInfo;
 	}
 
-	public static ProCTriditionalStyleLevelInfo _0024zxb(CTriditionalStyleLevelInfo _1)
+	public static ProCTriditionalStyleLevelInfo _0024EXb(CTriditionalStyleLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4802,7 +4802,7 @@ public static class PBTransformer
 		return proCTriditionalStyleLevelInfo;
 	}
 
-	public static CTriditionalStyleLevelInfo _0024Zxb(ProCTriditionalStyleLevelInfo _1)
+	public static CTriditionalStyleLevelInfo _0024fXb(ProCTriditionalStyleLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4817,7 +4817,7 @@ public static class PBTransformer
 		return cTriditionalStyleLevelInfo;
 	}
 
-	public static ProCTriditionalStyleCompletedInfo _0024aXb(CTriditionalStyleCompletedInfo _1)
+	public static ProCTriditionalStyleCompletedInfo _0024FXb(CTriditionalStyleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4827,7 +4827,7 @@ public static class PBTransformer
 		proCTriditionalStyleCompletedInfo.EntryId = _1.EntryId;
 		foreach (CharSimpleInfo charInfo in _1.CharInfos)
 		{
-			ProCharSimpleInfo proCharSimpleInfo = _0024IXb(charInfo);
+			ProCharSimpleInfo proCharSimpleInfo = _0024oXb(charInfo);
 			if (proCharSimpleInfo != null)
 			{
 				proCTriditionalStyleCompletedInfo.CharInfos.Add(proCharSimpleInfo);
@@ -4836,7 +4836,7 @@ public static class PBTransformer
 		return proCTriditionalStyleCompletedInfo;
 	}
 
-	public static CTriditionalStyleCompletedInfo _0024AXb(ProCTriditionalStyleCompletedInfo _1)
+	public static CTriditionalStyleCompletedInfo _0024gXb(ProCTriditionalStyleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4845,7 +4845,7 @@ public static class PBTransformer
 		CTriditionalStyleCompletedInfo cTriditionalStyleCompletedInfo = new CTriditionalStyleCompletedInfo(_1.EntryId);
 		foreach (ProCharSimpleInfo charInfo in _1.CharInfos)
 		{
-			CharSimpleInfo charSimpleInfo = _0024iXb(charInfo);
+			CharSimpleInfo charSimpleInfo = _0024NXb(charInfo);
 			if (charSimpleInfo != null)
 			{
 				cTriditionalStyleCompletedInfo.CharInfos.Add(charSimpleInfo);
@@ -4854,7 +4854,7 @@ public static class PBTransformer
 		return cTriditionalStyleCompletedInfo;
 	}
 
-	public static BattleRecordCTriditionalStyleExtraInfo _0024bXb(ProBattleRecordCTriditionalStyleExtraInfo _1)
+	public static BattleRecordCTriditionalStyleExtraInfo _0024GXb(ProBattleRecordCTriditionalStyleExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4868,7 +4868,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBattleRecordCTriditionalStyleExtraInfo _0024BXb(BattleRecordCTriditionalStyleExtraInfo _1)
+	public static ProBattleRecordCTriditionalStyleExtraInfo _0024hXb(BattleRecordCTriditionalStyleExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4882,7 +4882,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCTriditionalStyleExtCompletedInfo _0024cXb(CTriditionalStyleExtCompletedInfo _1)
+	public static ProCTriditionalStyleExtCompletedInfo _0024HXb(CTriditionalStyleExtCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4893,7 +4893,7 @@ public static class PBTransformer
 		{
 			foreach (CharSimpleInfo charInfo in _1.CharInfos)
 			{
-				proCTriditionalStyleExtCompletedInfo.CharInfos.Add(_0024IXb(charInfo));
+				proCTriditionalStyleExtCompletedInfo.CharInfos.Add(_0024oXb(charInfo));
 			}
 		}
 		proCTriditionalStyleExtCompletedInfo.EntryId = _1.EntryId;
@@ -4901,7 +4901,7 @@ public static class PBTransformer
 		return proCTriditionalStyleExtCompletedInfo;
 	}
 
-	public static CTriditionalStyleExtCompletedInfo _0024CXb(ProCTriditionalStyleExtCompletedInfo _1)
+	public static CTriditionalStyleExtCompletedInfo _0024iXb(ProCTriditionalStyleExtCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4912,13 +4912,13 @@ public static class PBTransformer
 		{
 			foreach (ProCharSimpleInfo charInfo in _1.CharInfos)
 			{
-				cTriditionalStyleExtCompletedInfo.CharInfos.Add(_0024iXb(charInfo));
+				cTriditionalStyleExtCompletedInfo.CharInfos.Add(_0024NXb(charInfo));
 			}
 		}
 		return cTriditionalStyleExtCompletedInfo;
 	}
 
-	public static ProCelebrityStoryEntryInfo _0024dXb(CelebrityStoryEntryInfo _1)
+	public static ProCelebrityStoryEntryInfo _0024IXb(CelebrityStoryEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4948,11 +4948,11 @@ public static class PBTransformer
 			}
 		}
 		proCelebrityStoryEntryInfo.EntryId = _1.EntryId;
-		proCelebrityStoryEntryInfo.CurGameInfo = _0024gXb(_1.CurGameInfo);
+		proCelebrityStoryEntryInfo.CurGameInfo = _0024LXb(_1.CurGameInfo);
 		return proCelebrityStoryEntryInfo;
 	}
 
-	public static CelebrityStoryEntryInfo _0024DXb(ProCelebrityStoryEntryInfo _1)
+	public static CelebrityStoryEntryInfo _0024jXb(ProCelebrityStoryEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -4985,11 +4985,11 @@ public static class PBTransformer
 			}
 		}
 		celebrityStoryEntryInfo.EntryId = _1.EntryId;
-		celebrityStoryEntryInfo.CurGameInfo = _0024GXb(_1.CurGameInfo);
+		celebrityStoryEntryInfo.CurGameInfo = _0024mXb(_1.CurGameInfo);
 		return celebrityStoryEntryInfo;
 	}
 
-	public static ProCelebrityStoryEventInfo _0024eXb(CelebrityStoryEventInfo _1)
+	public static ProCelebrityStoryEventInfo _0024JXb(CelebrityStoryEventInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5011,7 +5011,7 @@ public static class PBTransformer
 		return proCelebrityStoryEventInfo;
 	}
 
-	public static CelebrityStoryEventInfo _0024EXb(ProCelebrityStoryEventInfo _1)
+	public static CelebrityStoryEventInfo _0024kXb(ProCelebrityStoryEventInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5034,7 +5034,7 @@ public static class PBTransformer
 		return celebrityStoryEventInfo;
 	}
 
-	public static ProCelebrityStoryBattleCompletedInfo _0024fXb(CelebrityStoryBattleCompletedInfo _1)
+	public static ProCelebrityStoryBattleCompletedInfo _0024KXb(CelebrityStoryBattleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5056,7 +5056,7 @@ public static class PBTransformer
 		return proCelebrityStoryBattleCompletedInfo;
 	}
 
-	public static CelebrityStoryBattleCompletedInfo _0024FXb(ProCelebrityStoryBattleCompletedInfo _1)
+	public static CelebrityStoryBattleCompletedInfo _0024lXb(ProCelebrityStoryBattleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5079,7 +5079,7 @@ public static class PBTransformer
 		return celebrityStoryBattleCompletedInfo;
 	}
 
-	public static ProCelebrityStoryGameInfo _0024gXb(CelebrityStoryGameInfo _1)
+	public static ProCelebrityStoryGameInfo _0024LXb(CelebrityStoryGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5104,7 +5104,7 @@ public static class PBTransformer
 		{
 			foreach (CelebrityStoryEventInfo eventHisInfo in _1.EventHisInfos)
 			{
-				proCelebrityStoryGameInfo.EventHisInfos.Add(_0024eXb(eventHisInfo));
+				proCelebrityStoryGameInfo.EventHisInfos.Add(_0024JXb(eventHisInfo));
 			}
 		}
 		if (_1.CelebrityProps != null)
@@ -5144,7 +5144,7 @@ public static class PBTransformer
 		return proCelebrityStoryGameInfo;
 	}
 
-	public static CelebrityStoryGameInfo _0024GXb(ProCelebrityStoryGameInfo _1)
+	public static CelebrityStoryGameInfo _0024mXb(ProCelebrityStoryGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5172,7 +5172,7 @@ public static class PBTransformer
 			celebrityStoryGameInfo.EventHisInfos = new List<CelebrityStoryEventInfo>();
 			foreach (ProCelebrityStoryEventInfo eventHisInfo in _1.EventHisInfos)
 			{
-				celebrityStoryGameInfo.EventHisInfos.Add(_0024EXb(eventHisInfo));
+				celebrityStoryGameInfo.EventHisInfos.Add(_0024kXb(eventHisInfo));
 			}
 		}
 		if (_1.CelebrityProps != null)
@@ -5216,7 +5216,7 @@ public static class PBTransformer
 		return celebrityStoryGameInfo;
 	}
 
-	private static Property _0024hXb(ProProperty _1)
+	private static Property _0024MXb(ProProperty _1)
 	{
 		return new Property
 		{
@@ -5235,7 +5235,7 @@ public static class PBTransformer
 		};
 	}
 
-	private static ProProperty _0024HXb(Property _1)
+	private static ProProperty _0024nXb(Property _1)
 	{
 		return new ProProperty
 		{
@@ -5254,7 +5254,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharSimpleInfo _0024iXb(ProCharSimpleInfo _1)
+	public static CharSimpleInfo _0024NXb(ProCharSimpleInfo _1)
 	{
 		CharSimpleInfo charSimpleInfo = new CharSimpleInfo
 		{
@@ -5267,20 +5267,20 @@ public static class PBTransformer
 		charSimpleInfo.SelectedActiveSkillIds.AddRange(_1.SelectedActiveSkillIds);
 		charSimpleInfo.SelectedPassiveSkillIds.AddRange(_1.SelectedPassiveSkillIds);
 		charSimpleInfo.TalentSkillId = _1.TalentSkillId;
-		charSimpleInfo.Property = _0024hXb(_1.Property);
-		charSimpleInfo.WeaponInstanceInfo = _0024qwb(_1.WeaponInstanceInfo);
+		charSimpleInfo.Property = _0024MXb(_1.Property);
+		charSimpleInfo.WeaponInstanceInfo = _0024Vwb(_1.WeaponInstanceInfo);
 		foreach (ProCharacterEquipInfo equipInfo in _1.EquipInfos)
 		{
-			charSimpleInfo.EquipInfos.set_Item((CharacterEquipType)equipInfo.EquipType, _0024mXb(equipInfo));
+			charSimpleInfo.EquipInfos.set_Item((CharacterEquipType)equipInfo.EquipType, _0024RXb(equipInfo));
 		}
-		charSimpleInfo.CharInstanceStarCrystalInfo = _0024IWb(_1.StarCrystalInfo);
-		charSimpleInfo.DivineWeaponSimpleInfo = _0024kXb(_1.DivineWeaponSimpleInfo);
+		charSimpleInfo.CharInstanceStarCrystalInfo = _0024oWb(_1.StarCrystalInfo);
+		charSimpleInfo.DivineWeaponSimpleInfo = _0024PXb(_1.DivineWeaponSimpleInfo);
 		charSimpleInfo.HaveInnerForceArcaneSkill = _1.HaveInnerForceArcaneSkill;
-		charSimpleInfo.GodDemonInfo = _0024NWb(_1.GodDemonInfo);
+		charSimpleInfo.GodDemonInfo = _0024tWb(_1.GodDemonInfo);
 		return charSimpleInfo;
 	}
 
-	public static ProCharSimpleInfo _0024IXb(CharSimpleInfo _1)
+	public static ProCharSimpleInfo _0024oXb(CharSimpleInfo _1)
 	{
 		ProCharSimpleInfo proCharSimpleInfo = new ProCharSimpleInfo
 		{
@@ -5293,20 +5293,20 @@ public static class PBTransformer
 		proCharSimpleInfo.SelectedActiveSkillIds.AddRange(_1.SelectedActiveSkillIds);
 		proCharSimpleInfo.SelectedPassiveSkillIds.AddRange(_1.SelectedPassiveSkillIds);
 		proCharSimpleInfo.TalentSkillId = _1.TalentSkillId;
-		proCharSimpleInfo.Property = _0024HXb(_1.Property);
-		proCharSimpleInfo.WeaponInstanceInfo = _0024Qwb(_1.WeaponInstanceInfo);
+		proCharSimpleInfo.Property = _0024nXb(_1.Property);
+		proCharSimpleInfo.WeaponInstanceInfo = _0024wwb(_1.WeaponInstanceInfo);
 		foreach (KeyValuePair<CharacterEquipType, CharacterEquipInfo> equipInfo in _1.EquipInfos)
 		{
-			proCharSimpleInfo.EquipInfos.Add(_0024MXb(equipInfo.Value));
+			proCharSimpleInfo.EquipInfos.Add(_0024sXb(equipInfo.Value));
 		}
-		proCharSimpleInfo.StarCrystalInfo = _0024iWb(_1.CharInstanceStarCrystalInfo);
-		proCharSimpleInfo.DivineWeaponSimpleInfo = _0024KXb(_1.DivineWeaponSimpleInfo);
+		proCharSimpleInfo.StarCrystalInfo = _0024NWb(_1.CharInstanceStarCrystalInfo);
+		proCharSimpleInfo.DivineWeaponSimpleInfo = _0024qXb(_1.DivineWeaponSimpleInfo);
 		proCharSimpleInfo.HaveInnerForceArcaneSkill = _1.HaveInnerForceArcaneSkill;
-		proCharSimpleInfo.GodDemonInfo = _0024nWb(_1.GodDemonInfo);
+		proCharSimpleInfo.GodDemonInfo = _0024SWb(_1.GodDemonInfo);
 		return proCharSimpleInfo;
 	}
 
-	public static CharSimplestInfo _0024jXb(ProCharSimplestInfo _1)
+	public static CharSimplestInfo _0024OXb(ProCharSimplestInfo _1)
 	{
 		return new CharSimplestInfo
 		{
@@ -5318,7 +5318,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharSimplestInfo _0024JXb(CharSimplestInfo _1)
+	public static ProCharSimplestInfo _0024pXb(CharSimplestInfo _1)
 	{
 		return new ProCharSimplestInfo
 		{
@@ -5330,14 +5330,14 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharDivineWeaponSimpleInfo _0024kXb(ProDivineWeaponSimpleInfo _1)
+	public static CharDivineWeaponSimpleInfo _0024PXb(ProDivineWeaponSimpleInfo _1)
 	{
 		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = new CharDivineWeaponSimpleInfo(_1.SkillUnitId, _1.SkillUnitLevel);
 		charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.AddRange(_1.UnitIdsForUnlockStarCrystalSlot);
 		return charDivineWeaponSimpleInfo;
 	}
 
-	public static ProDivineWeaponSimpleInfo _0024KXb(CharDivineWeaponSimpleInfo _1)
+	public static ProDivineWeaponSimpleInfo _0024qXb(CharDivineWeaponSimpleInfo _1)
 	{
 		ProDivineWeaponSimpleInfo proDivineWeaponSimpleInfo = new ProDivineWeaponSimpleInfo();
 		proDivineWeaponSimpleInfo.SkillUnitId = _1.SkillUnitId;
@@ -5346,7 +5346,7 @@ public static class PBTransformer
 		return proDivineWeaponSimpleInfo;
 	}
 
-	public static CharacterInfo _0024lXb(ProCharacterInfo _1)
+	public static CharacterInfo _0024QXb(ProCharacterInfo _1)
 	{
 		CharacterInfo info = new CharacterInfo(_1.CharId);
 		info.Level = _1.Level;
@@ -5368,25 +5368,25 @@ public static class PBTransformer
 		info.SelectedActiveSkillIds.AddRange(_1.SelectedActiveSkillIds);
 		info.SelectedPassiveSkillIds.AddRange(_1.SelectedPassiveSkillIds);
 		info.ReInforceIds.AddRange(_1.ReInforceIds);
-		info.Weapon = _0024OXb(_1.Weapon);
+		info.Weapon = _0024uXb(_1.Weapon);
 		foreach (ProCharacterEquipInfo equipInfo in _1.EquipInfos)
 		{
-			info.EquipInfos.Add((CharacterEquipType)equipInfo.EquipType, _0024mXb(equipInfo));
+			info.EquipInfos.Add((CharacterEquipType)equipInfo.EquipType, _0024RXb(equipInfo));
 		}
 		info.InnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Main, _1.InnerPowerMain);
 		info.InnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support1, _1.InnerPowerSupport1);
 		info.InnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, _1.InnerPowerSupport2);
 		info.InnerPowerInfo.UseCommonPoint = _1.UseCommonInnerPowerPointCount;
-		info.InnerPowerInfo.InnerForceInfo = _0024WXb(_1.InnerForceInfo);
-		info.m_listStarInfo = _0024QXb(_1.ListStarInfo);
-		info.m_divineWeaponInfo = _0024SXb(_1.CharId, _1.DivineWeaponUnitInfos);
-		info.m_starCrystalInfo = _0024TXb(_1.StarCrystalInfo);
-		info.GodDemonInfo = _0024zXb(_1.GodDemonInfo);
+		info.InnerPowerInfo.InnerForceInfo = _0024cyb(_1.InnerForceInfo);
+		info.m_listStarInfo = _0024wXb(_1.ListStarInfo);
+		info.m_divineWeaponInfo = _0024yXb(_1.CharId, _1.DivineWeaponUnitInfos);
+		info.m_starCrystalInfo = _0024zXb(_1.StarCrystalInfo);
+		info.GodDemonInfo = _0024Eyb(_1.GodDemonInfo);
 		info.PVPBloodTitleId = _1.PVPBloodTitleId;
 		return info;
 	}
 
-	public static ProCharacterInfo _0024LXb(CharacterInfo _1)
+	public static ProCharacterInfo _0024rXb(CharacterInfo _1)
 	{
 		ProCharacterInfo proCharacterInfo = new ProCharacterInfo();
 		proCharacterInfo.CharId = _1.CharId;
@@ -5403,25 +5403,25 @@ public static class PBTransformer
 		proCharacterInfo.SelectedActiveSkillIds.AddRange(_1.SelectedActiveSkillIds);
 		proCharacterInfo.SelectedPassiveSkillIds.AddRange(_1.SelectedPassiveSkillIds);
 		proCharacterInfo.ReInforceIds.AddRange(_1.ReInforceIds);
-		proCharacterInfo.Weapon = _0024oXb(_1.Weapon);
+		proCharacterInfo.Weapon = _0024TXb(_1.Weapon);
 		foreach (CharacterEquipInfo value in _1.EquipInfos.Values)
 		{
-			proCharacterInfo.EquipInfos.Add(_0024MXb(value));
+			proCharacterInfo.EquipInfos.Add(_0024sXb(value));
 		}
 		proCharacterInfo.InnerPowerMain = _1.InnerPowerInfo.Branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Main);
 		proCharacterInfo.InnerPowerSupport1 = _1.InnerPowerInfo.Branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Support1);
 		proCharacterInfo.InnerPowerSupport2 = _1.InnerPowerInfo.Branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Support2);
 		proCharacterInfo.UseCommonInnerPowerPointCount = _1.InnerPowerInfo.UseCommonPoint;
-		proCharacterInfo.InnerForceInfo = _0024wXb(_1.InnerPowerInfo.InnerForceInfo);
-		proCharacterInfo.ListStarInfo = _0024qXb(_1.m_listStarInfo);
-		proCharacterInfo.DivineWeaponUnitInfos.AddRange(_0024sXb(_1.m_divineWeaponInfo));
-		proCharacterInfo.StarCrystalInfo = _0024tXb(_1.m_starCrystalInfo);
-		proCharacterInfo.GodDemonInfo = _0024ZXb(_1.GodDemonInfo);
+		proCharacterInfo.InnerForceInfo = _0024Byb(_1.InnerPowerInfo.InnerForceInfo);
+		proCharacterInfo.ListStarInfo = _0024VXb(_1.m_listStarInfo);
+		proCharacterInfo.DivineWeaponUnitInfos.AddRange(_0024XXb(_1.m_divineWeaponInfo));
+		proCharacterInfo.StarCrystalInfo = _0024YXb(_1.m_starCrystalInfo);
+		proCharacterInfo.GodDemonInfo = _0024fyb(_1.GodDemonInfo);
 		proCharacterInfo.PVPBloodTitleId = _1.PVPBloodTitleId;
 		return proCharacterInfo;
 	}
 
-	public static CharacterEquipInfo _0024mXb(ProCharacterEquipInfo _1)
+	public static CharacterEquipInfo _0024RXb(ProCharacterEquipInfo _1)
 	{
 		return new CharacterEquipInfo(_1.CharId, (CharacterEquipType)_1.EquipType)
 		{
@@ -5431,7 +5431,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharacterEquipInfo _0024MXb(CharacterEquipInfo _1)
+	public static ProCharacterEquipInfo _0024sXb(CharacterEquipInfo _1)
 	{
 		return new ProCharacterEquipInfo
 		{
@@ -5443,7 +5443,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CommonPropertyInfo _0024nXb(ProPropertyInfo _1)
+	public static CommonPropertyInfo _0024SXb(ProPropertyInfo _1)
 	{
 		return new CommonPropertyInfo
 		{
@@ -5452,7 +5452,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPropertyInfo _0024NXb(CommonPropertyInfo _1)
+	public static ProPropertyInfo _0024tXb(CommonPropertyInfo _1)
 	{
 		return new ProPropertyInfo
 		{
@@ -5461,7 +5461,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProWeaponInfo _0024oXb(WeaponInfo _1)
+	public static ProWeaponInfo _0024TXb(WeaponInfo _1)
 	{
 		ProWeaponInfo proWeaponInfo = new ProWeaponInfo();
 		proWeaponInfo.CharId = _1.CharacterId;
@@ -5491,7 +5491,7 @@ public static class PBTransformer
 		return proWeaponInfo;
 	}
 
-	public static WeaponInfo _0024OXb(ProWeaponInfo _1)
+	public static WeaponInfo _0024uXb(ProWeaponInfo _1)
 	{
 		WeaponInfo weaponInfo = new WeaponInfo(_1.CharId);
 		weaponInfo.EnhanceLevel = _1.EnhanceLevel;
@@ -5515,7 +5515,7 @@ public static class PBTransformer
 		return weaponInfo;
 	}
 
-	public static ProCharacterStargazingStepInfo _0024pXb(CharacterStargazingStepInfo _1)
+	public static ProCharacterStargazingStepInfo _0024UXb(CharacterStargazingStepInfo _1)
 	{
 		return new ProCharacterStargazingStepInfo
 		{
@@ -5524,7 +5524,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharacterStargazingStepInfo _0024PXb(ProCharacterStargazingStepInfo _1)
+	public static CharacterStargazingStepInfo _0024vXb(ProCharacterStargazingStepInfo _1)
 	{
 		return new CharacterStargazingStepInfo
 		{
@@ -5533,22 +5533,22 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharacterListStarInfo _0024qXb(CharacterListStarInfo _1)
+	public static ProCharacterListStarInfo _0024VXb(CharacterListStarInfo _1)
 	{
 		ProCharacterListStarInfo proCharacterListStarInfo = new ProCharacterListStarInfo();
 		foreach (CharacterStargazingStepInfo stargazingInfo in _1.StargazingInfos)
 		{
-			proCharacterListStarInfo.StargazingInfos.Add(_0024pXb(stargazingInfo));
+			proCharacterListStarInfo.StargazingInfos.Add(_0024UXb(stargazingInfo));
 		}
 		foreach (CharacterAchievementInfo achievementInfo in _1.AchievementInfos)
 		{
-			proCharacterListStarInfo.AchievementInfos.Add(_0024rXb(achievementInfo));
+			proCharacterListStarInfo.AchievementInfos.Add(_0024WXb(achievementInfo));
 		}
 		proCharacterListStarInfo.CollectionReward = _1.CollectReward;
 		proCharacterListStarInfo.Footprint = _1.Footprint;
 		foreach (KeyValuePair<int, bool> item in _1.StargazingLevelRewardStatus)
 		{
-			proCharacterListStarInfo.StargazingLevelRewardStatus.Add(_0024KYb(item));
+			proCharacterListStarInfo.StargazingLevelRewardStatus.Add(_0024qYb(item));
 		}
 		proCharacterListStarInfo.BigStarStepInfos.AddRange(_1.BigStarStepInfos.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new ProCharacterStargazingStepInfo
 		{
@@ -5559,16 +5559,16 @@ public static class PBTransformer
 		return proCharacterListStarInfo;
 	}
 
-	public static CharacterListStarInfo _0024QXb(ProCharacterListStarInfo _1)
+	public static CharacterListStarInfo _0024wXb(ProCharacterListStarInfo _1)
 	{
 		CharacterListStarInfo characterListStarInfo = new CharacterListStarInfo();
 		foreach (ProCharacterStargazingStepInfo stargazingInfo in _1.StargazingInfos)
 		{
-			characterListStarInfo.StargazingInfos.Add(_0024PXb(stargazingInfo));
+			characterListStarInfo.StargazingInfos.Add(_0024vXb(stargazingInfo));
 		}
 		foreach (ProCharacterAchievementInfo achievementInfo in _1.AchievementInfos)
 		{
-			characterListStarInfo.AchievementInfos.Add(_0024RXb(achievementInfo));
+			characterListStarInfo.AchievementInfos.Add(_0024xXb(achievementInfo));
 		}
 		characterListStarInfo.CollectReward = _1.CollectionReward;
 		characterListStarInfo.Footprint = _1.Footprint;
@@ -5585,7 +5585,7 @@ public static class PBTransformer
 		return characterListStarInfo;
 	}
 
-	public static ProCharacterAchievementInfo _0024rXb(CharacterAchievementInfo _1)
+	public static ProCharacterAchievementInfo _0024WXb(CharacterAchievementInfo _1)
 	{
 		return new ProCharacterAchievementInfo
 		{
@@ -5597,7 +5597,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharacterAchievementInfo _0024RXb(ProCharacterAchievementInfo _1)
+	public static CharacterAchievementInfo _0024xXb(ProCharacterAchievementInfo _1)
 	{
 		return new CharacterAchievementInfo
 		{
@@ -5609,7 +5609,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static List<ProDivineWeaponEnhanceUnitInfo> _0024sXb(CharacterDivineWeaponInfo _1)
+	public static List<ProDivineWeaponEnhanceUnitInfo> _0024XXb(CharacterDivineWeaponInfo _1)
 	{
 		List<ProDivineWeaponEnhanceUnitInfo> list = new List<ProDivineWeaponEnhanceUnitInfo>();
 		if (_1 == null)
@@ -5626,7 +5626,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static CharacterDivineWeaponInfo _0024SXb(int _1, List<ProDivineWeaponEnhanceUnitInfo> _1)
+	public static CharacterDivineWeaponInfo _0024yXb(int _1, List<ProDivineWeaponEnhanceUnitInfo> _1)
 	{
 		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = null;
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
@@ -5663,25 +5663,25 @@ public static class PBTransformer
 		return characterDivineWeaponInfo;
 	}
 
-	public static ProCharacterStarCrystalInfo _0024tXb(CharacterStarCrystalInfo _1)
+	public static ProCharacterStarCrystalInfo _0024YXb(CharacterStarCrystalInfo _1)
 	{
 		ProCharacterStarCrystalInfo proCharacterStarCrystalInfo = new ProCharacterStarCrystalInfo();
 		foreach (KeyValuePair<int, int> item in _1.StarCrystalSlot)
 		{
-			proCharacterStarCrystalInfo.StarCrystalSlot.Add(_0024kYb(item));
+			proCharacterStarCrystalInfo.StarCrystalSlot.Add(_0024PYb(item));
 		}
 		foreach (KeyValuePair<int, int> item2 in _1.StarCrystalSlotRandomResult)
 		{
-			proCharacterStarCrystalInfo.StarCrystalSlotRandomResult.Add(_0024kYb(item2));
+			proCharacterStarCrystalInfo.StarCrystalSlotRandomResult.Add(_0024PYb(item2));
 		}
 		foreach (KeyValuePair<int, int> item3 in _1.StarCrystalSparkleStep)
 		{
-			proCharacterStarCrystalInfo.StarCrystalSparkleStep.Add(_0024kYb(item3));
+			proCharacterStarCrystalInfo.StarCrystalSparkleStep.Add(_0024PYb(item3));
 		}
 		return proCharacterStarCrystalInfo;
 	}
 
-	public static CharacterStarCrystalInfo _0024TXb(ProCharacterStarCrystalInfo _1)
+	public static CharacterStarCrystalInfo _0024zXb(ProCharacterStarCrystalInfo _1)
 	{
 		CharacterStarCrystalInfo characterStarCrystalInfo = new CharacterStarCrystalInfo();
 		foreach (ProDictionary item in _1.StarCrystalSlot)
@@ -5699,7 +5699,7 @@ public static class PBTransformer
 		return characterStarCrystalInfo;
 	}
 
-	public static ProInnerForceRefinedUnitInfo _0024uXb(InnerForceRefinedUnitInfo _1)
+	public static ProInnerForceRefinedUnitInfo _0024ZXb(InnerForceRefinedUnitInfo _1)
 	{
 		return new ProInnerForceRefinedUnitInfo
 		{
@@ -5711,7 +5711,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static InnerForceRefinedUnitInfo _0024UXb(ProInnerForceRefinedUnitInfo _1)
+	public static InnerForceRefinedUnitInfo _0024ayb(ProInnerForceRefinedUnitInfo _1)
 	{
 		return new InnerForceRefinedUnitInfo
 		{
@@ -5723,7 +5723,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProInnerForceRefinedInfo _0024vXb(InnerForceRefinedInfo _1)
+	public static ProInnerForceRefinedInfo _0024Ayb(InnerForceRefinedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5736,7 +5736,7 @@ public static class PBTransformer
 		proInnerForceRefinedInfo.CurrCount = _1.CurrCount;
 		foreach (InnerForceRefinedUnitInfo unitInfo in _1.UnitInfos)
 		{
-			proInnerForceRefinedInfo.UnitInfos.Add(_0024uXb(unitInfo));
+			proInnerForceRefinedInfo.UnitInfos.Add(_0024ZXb(unitInfo));
 		}
 		foreach (KeyValuePair<PropertiesId, int> item in _1.TotalPropertiesSnap)
 		{
@@ -5746,7 +5746,7 @@ public static class PBTransformer
 		return proInnerForceRefinedInfo;
 	}
 
-	public static InnerForceRefinedInfo _0024VXb(ProInnerForceRefinedInfo _1)
+	public static InnerForceRefinedInfo _0024byb(ProInnerForceRefinedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5759,7 +5759,7 @@ public static class PBTransformer
 		innerForceRefinedInfo.CurrCount = _1.CurrCount;
 		foreach (ProInnerForceRefinedUnitInfo unitInfo in _1.UnitInfos)
 		{
-			innerForceRefinedInfo.UnitInfos.Add(_0024UXb(unitInfo));
+			innerForceRefinedInfo.UnitInfos.Add(_0024ayb(unitInfo));
 		}
 		foreach (KeyValuePair<int, int> item in _1.TotalPropertiesSnap)
 		{
@@ -5769,7 +5769,7 @@ public static class PBTransformer
 		return innerForceRefinedInfo;
 	}
 
-	public static ProCharacterInnerForceInfo _0024wXb(CharacterInnerForceInfo _1)
+	public static ProCharacterInnerForceInfo _0024Byb(CharacterInnerForceInfo _1)
 	{
 		ProCharacterInnerForceInfo proCharacterInnerForceInfo = new ProCharacterInnerForceInfo();
 		foreach (KeyValuePair<PropertiesId, int> totalProperty in _1.TotalProperties)
@@ -5783,11 +5783,11 @@ public static class PBTransformer
 		proCharacterInnerForceInfo.ActiveArcaneSkillIds.AddRange(_1.ActiveArcaneSkillIds);
 		proCharacterInnerForceInfo.PassiveArcaneSkillIds.AddRange(_1.PassiveArcaneSkillIds);
 		proCharacterInnerForceInfo.Point = _1.Point;
-		proCharacterInnerForceInfo.RefinedInfo = _0024vXb(_1.RefinedInfo);
+		proCharacterInnerForceInfo.RefinedInfo = _0024Ayb(_1.RefinedInfo);
 		return proCharacterInnerForceInfo;
 	}
 
-	public static CharacterInnerForceInfo _0024WXb(ProCharacterInnerForceInfo _1)
+	public static CharacterInnerForceInfo _0024cyb(ProCharacterInnerForceInfo _1)
 	{
 		CharacterInnerForceInfo characterInnerForceInfo = new CharacterInnerForceInfo();
 		foreach (ProDictionary totalProperty in _1.TotalProperties)
@@ -5797,11 +5797,11 @@ public static class PBTransformer
 		characterInnerForceInfo.ActiveArcaneSkillIds.AddRange(_1.ActiveArcaneSkillIds);
 		characterInnerForceInfo.PassiveArcaneSkillIds.AddRange(_1.PassiveArcaneSkillIds);
 		characterInnerForceInfo.Point = _1.Point;
-		characterInnerForceInfo.RefinedInfo = _0024VXb(_1.RefinedInfo);
+		characterInnerForceInfo.RefinedInfo = _0024byb(_1.RefinedInfo);
 		return characterInnerForceInfo;
 	}
 
-	public static ProCharacterExclusiveMaterialExchangeInfo _0024xXb(CharacterExclusiveMaterialExchangeInfo _1)
+	public static ProCharacterExclusiveMaterialExchangeInfo _0024Cyb(CharacterExclusiveMaterialExchangeInfo _1)
 	{
 		return new ProCharacterExclusiveMaterialExchangeInfo
 		{
@@ -5816,7 +5816,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharacterExclusiveMaterialExchangeInfo _0024XXb(ProCharacterExclusiveMaterialExchangeInfo _1)
+	public static CharacterExclusiveMaterialExchangeInfo _0024dyb(ProCharacterExclusiveMaterialExchangeInfo _1)
 	{
 		return new CharacterExclusiveMaterialExchangeInfo
 		{
@@ -5831,7 +5831,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static KillEffectInfo _0024yXb(ProKillEffectInfo _1)
+	public static KillEffectInfo _0024Dyb(ProKillEffectInfo _1)
 	{
 		return new KillEffectInfo(_1.KillEffectId)
 		{
@@ -5840,7 +5840,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProKillEffectInfo _0024YXb(KillEffectInfo _1)
+	public static ProKillEffectInfo _0024eyb(KillEffectInfo _1)
 	{
 		return new ProKillEffectInfo
 		{
@@ -5850,7 +5850,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CharacterGodDemonRefInfo _0024zXb(ProCharacterGodDemonRefInfo _1)
+	public static CharacterGodDemonRefInfo _0024Eyb(ProCharacterGodDemonRefInfo _1)
 	{
 		CharacterGodDemonRefInfo characterGodDemonRefInfo = new CharacterGodDemonRefInfo();
 		if (_1 == null)
@@ -5862,7 +5862,7 @@ public static class PBTransformer
 			characterGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (ProCharacterGodDemonSlotInfo godDemonAttackLink in _1.GodDemonAttackLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = _0024ayb(godDemonAttackLink);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = _0024Fyb(godDemonAttackLink);
 				if (characterGodDemonSlotInfo != null)
 				{
 					characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(characterGodDemonSlotInfo.SlotId, characterGodDemonSlotInfo);
@@ -5874,7 +5874,7 @@ public static class PBTransformer
 			characterGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (ProCharacterGodDemonSlotInfo godDemonDefendLink in _1.GodDemonDefendLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = _0024ayb(godDemonDefendLink);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = _0024Fyb(godDemonDefendLink);
 				if (characterGodDemonSlotInfo2 != null)
 				{
 					characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(characterGodDemonSlotInfo2.SlotId, characterGodDemonSlotInfo2);
@@ -5884,7 +5884,7 @@ public static class PBTransformer
 		return characterGodDemonRefInfo;
 	}
 
-	public static ProCharacterGodDemonRefInfo _0024ZXb(CharacterGodDemonRefInfo _1)
+	public static ProCharacterGodDemonRefInfo _0024fyb(CharacterGodDemonRefInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5895,7 +5895,7 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonAttackLink in _1.GodDemonAttackLinks)
 			{
-				ProCharacterGodDemonSlotInfo proCharacterGodDemonSlotInfo = _0024Ayb(godDemonAttackLink.Value);
+				ProCharacterGodDemonSlotInfo proCharacterGodDemonSlotInfo = _0024gyb(godDemonAttackLink.Value);
 				if (proCharacterGodDemonSlotInfo != null)
 				{
 					proCharacterGodDemonRefInfo.GodDemonAttackLinks.Add(proCharacterGodDemonSlotInfo);
@@ -5906,7 +5906,7 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonDefendLink in _1.GodDemonDefendLinks)
 			{
-				ProCharacterGodDemonSlotInfo proCharacterGodDemonSlotInfo2 = _0024Ayb(godDemonDefendLink.Value);
+				ProCharacterGodDemonSlotInfo proCharacterGodDemonSlotInfo2 = _0024gyb(godDemonDefendLink.Value);
 				if (proCharacterGodDemonSlotInfo2 != null)
 				{
 					proCharacterGodDemonRefInfo.GodDemonDefendLinks.Add(proCharacterGodDemonSlotInfo2);
@@ -5916,7 +5916,7 @@ public static class PBTransformer
 		return proCharacterGodDemonRefInfo;
 	}
 
-	public static CharacterGodDemonSlotInfo _0024ayb(ProCharacterGodDemonSlotInfo _1)
+	public static CharacterGodDemonSlotInfo _0024Fyb(ProCharacterGodDemonSlotInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5930,7 +5930,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharacterGodDemonSlotInfo _0024Ayb(CharacterGodDemonSlotInfo _1)
+	public static ProCharacterGodDemonSlotInfo _0024gyb(CharacterGodDemonSlotInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -5945,21 +5945,21 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSelfChasmInfo _0024byb(SelfChasmInfo _1)
+	public static ProSelfChasmInfo _0024Gyb(SelfChasmInfo _1)
 	{
 		ProSelfChasmInfo proSelfChasmInfo = new ProSelfChasmInfo();
 		proSelfChasmInfo.NodeGetRewards.AddRange(_1.m_nodeGetRewards);
 		return proSelfChasmInfo;
 	}
 
-	public static SelfChasmInfo _0024Byb(ProSelfChasmInfo _1)
+	public static SelfChasmInfo _0024hyb(ProSelfChasmInfo _1)
 	{
 		SelfChasmInfo selfChasmInfo = new SelfChasmInfo();
 		selfChasmInfo.m_nodeGetRewards.AddRange(_1.NodeGetRewards);
 		return selfChasmInfo;
 	}
 
-	public static ProChasmSubmitInfo _0024cyb(ChasmSubmitInfo _1)
+	public static ProChasmSubmitInfo _0024Hyb(ChasmSubmitInfo _1)
 	{
 		return new ProChasmSubmitInfo
 		{
@@ -5969,7 +5969,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ChasmSubmitInfo _0024Cyb(ProChasmSubmitInfo _1)
+	public static ChasmSubmitInfo _0024iyb(ProChasmSubmitInfo _1)
 	{
 		return new ChasmSubmitInfo
 		{
@@ -5979,7 +5979,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ChatReportEntry _0024dyb(ProChatReportEntry _1)
+	public static ChatReportEntry _0024Iyb(ProChatReportEntry _1)
 	{
 		return new ChatReportEntry
 		{
@@ -5990,7 +5990,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProChatReportEntry _0024Dyb(ChatReportEntry _1)
+	public static ProChatReportEntry _0024jyb(ChatReportEntry _1)
 	{
 		return new ProChatReportEntry
 		{
@@ -6001,7 +6001,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProChatContentText _0024eyb(ChatContentText _1)
+	public static ProChatContentText _0024Jyb(ChatContentText _1)
 	{
 		ProChatContentText proChatContentText = new ProChatContentText
 		{
@@ -6010,12 +6010,12 @@ public static class PBTransformer
 		};
 		foreach (FormatStringParamInfo formatStrParam in _1.m_formatStrParamList)
 		{
-			proChatContentText.FormatStrParamList.Add(_0024DcB(formatStrParam));
+			proChatContentText.FormatStrParamList.Add(_0024rcB(formatStrParam));
 		}
 		return proChatContentText;
 	}
 
-	public static ChatContentText _0024Eyb(ProChatContentText _1)
+	public static ChatContentText _0024kyb(ProChatContentText _1)
 	{
 		ChatContentText chatContentText = new ChatContentText
 		{
@@ -6024,12 +6024,12 @@ public static class PBTransformer
 		};
 		foreach (ProFormatStringParamInfo formatStrParam in _1.FormatStrParamList)
 		{
-			chatContentText.m_formatStrParamList.Add(_0024dcB(formatStrParam));
+			chatContentText.m_formatStrParamList.Add(_0024QcB(formatStrParam));
 		}
 		return chatContentText;
 	}
 
-	public static ProChatContentGuildDelegateMission _0024fyb(ChatContentGuildDelegateMission _1)
+	public static ProChatContentGuildDelegateMission _0024Kyb(ChatContentGuildDelegateMission _1)
 	{
 		return new ProChatContentGuildDelegateMission
 		{
@@ -6037,7 +6037,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ChatContentGuildDelegateMission _0024Fyb(ProChatContentGuildDelegateMission _1)
+	public static ChatContentGuildDelegateMission _0024lyb(ProChatContentGuildDelegateMission _1)
 	{
 		return new ChatContentGuildDelegateMission
 		{
@@ -6045,7 +6045,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProChatContentGuildHelpDelegateMission _0024gyb(ChatContentGuildHelpDelegateMission _1)
+	public static ProChatContentGuildHelpDelegateMission _0024Lyb(ChatContentGuildHelpDelegateMission _1)
 	{
 		return new ProChatContentGuildHelpDelegateMission
 		{
@@ -6054,7 +6054,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ChatContentGuildHelpDelegateMission _0024Gyb(ProChatContentGuildHelpDelegateMission _1)
+	public static ChatContentGuildHelpDelegateMission _0024myb(ProChatContentGuildHelpDelegateMission _1)
 	{
 		return new ChatContentGuildHelpDelegateMission
 		{
@@ -6063,7 +6063,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProChatContentArenaSharedReport _0024hyb(ChatContentArenaSharedReport _1)
+	public static ProChatContentArenaSharedReport _0024Myb(ChatContentArenaSharedReport _1)
 	{
 		return new ProChatContentArenaSharedReport
 		{
@@ -6073,7 +6073,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ChatContentArenaSharedReport _0024Hyb(ProChatContentArenaSharedReport _1)
+	public static ChatContentArenaSharedReport _0024nyb(ProChatContentArenaSharedReport _1)
 	{
 		return new ChatContentArenaSharedReport
 		{
@@ -6083,7 +6083,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProChatContentVoiceFile _0024iyb(ChatContentVoiceFile _1)
+	public static ProChatContentVoiceFile _0024Nyb(ChatContentVoiceFile _1)
 	{
 		return new ProChatContentVoiceFile
 		{
@@ -6093,7 +6093,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ChatContentVoiceFile _0024Iyb(ProChatContentVoiceFile _1)
+	public static ChatContentVoiceFile _0024oyb(ProChatContentVoiceFile _1)
 	{
 		return new ChatContentVoiceFile
 		{
@@ -6103,7 +6103,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProChatContentGuildRecruit _0024jyb(ChatContentGuildRecruit _1)
+	public static ProChatContentGuildRecruit _0024Oyb(ChatContentGuildRecruit _1)
 	{
 		return new ProChatContentGuildRecruit
 		{
@@ -6112,7 +6112,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ChatContentGuildRecruit _0024Jyb(ProChatContentGuildRecruit _1)
+	public static ChatContentGuildRecruit _0024pyb(ProChatContentGuildRecruit _1)
 	{
 		return new ChatContentGuildRecruit
 		{
@@ -6121,7 +6121,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProChatInfo _0024kyb(ChatInfo _1)
+	public static ProChatInfo _0024Pyb(ChatInfo _1)
 	{
 		ChatContentType contentType = _1.m_contentType;
 		ProChatInfo proChatInfo = new ProChatInfo
@@ -6132,67 +6132,67 @@ public static class PBTransformer
 		proChatInfo.SendTime = _1.m_sendTime.Ticks;
 		if (_1.m_playerInfo != null)
 		{
-			proChatInfo.ProPlayerInfo = _0024IZb(_1.m_playerInfo);
+			proChatInfo.ProPlayerInfo = _0024oZb(_1.m_playerInfo);
 		}
 		proChatInfo.Content = new ProChatCententInfo();
 		switch (contentType)
 		{
 		case ChatContentType.Text:
-			proChatInfo.Content.ChatContentText = _0024eyb(_1 as ChatContentText);
+			proChatInfo.Content.ChatContentText = _0024Jyb(_1 as ChatContentText);
 			break;
 		case ChatContentType.GuildDelegateMission:
-			proChatInfo.Content.ChatContentGuildDelegateMission = _0024fyb(_1 as ChatContentGuildDelegateMission);
+			proChatInfo.Content.ChatContentGuildDelegateMission = _0024Kyb(_1 as ChatContentGuildDelegateMission);
 			break;
 		case ChatContentType.GuildHelpDelegateMission:
-			proChatInfo.Content.ChatContentGuildHelpDelegateMission = _0024gyb(_1 as ChatContentGuildHelpDelegateMission);
+			proChatInfo.Content.ChatContentGuildHelpDelegateMission = _0024Lyb(_1 as ChatContentGuildHelpDelegateMission);
 			break;
 		case ChatContentType.SharedArenaReport:
-			proChatInfo.Content.ChatContentArenaSharedReport = _0024hyb(_1 as ChatContentArenaSharedReport);
+			proChatInfo.Content.ChatContentArenaSharedReport = _0024Myb(_1 as ChatContentArenaSharedReport);
 			break;
 		case ChatContentType.VoiceFile:
-			proChatInfo.Content.ChatContentVoiceFile = _0024iyb(_1 as ChatContentVoiceFile);
+			proChatInfo.Content.ChatContentVoiceFile = _0024Nyb(_1 as ChatContentVoiceFile);
 			break;
 		case ChatContentType.GuildRecruit:
-			proChatInfo.Content.ChatContentGuildRecruit = _0024jyb(_1 as ChatContentGuildRecruit);
+			proChatInfo.Content.ChatContentGuildRecruit = _0024Oyb(_1 as ChatContentGuildRecruit);
 			break;
 		case ChatContentType.SharedBattleReportCommon:
 			proChatInfo.Content.ChatContentSharedBattleReportCommon = new ProChatContentSharedBattleReportCommon
 			{
-				Report = _0024wAB((_1 as ChatContentSharedBattleReportCommon).Report)
+				Report = _0024BbB((_1 as ChatContentSharedBattleReportCommon).Report)
 			};
 			break;
 		}
 		return proChatInfo;
 	}
 
-	public static ChatInfo _0024Kyb(ProChatInfo _1)
+	public static ChatInfo _0024qyb(ProChatInfo _1)
 	{
 		ChatContentType chatContentType = (ChatContentType)_1.ChatContentType;
 		ChatInfo chatInfo = null;
 		switch (chatContentType)
 		{
 		case ChatContentType.Text:
-			chatInfo = _0024Eyb(_1.Content.ChatContentText);
+			chatInfo = _0024kyb(_1.Content.ChatContentText);
 			break;
 		case ChatContentType.GuildDelegateMission:
-			chatInfo = _0024Fyb(_1.Content.ChatContentGuildDelegateMission);
+			chatInfo = _0024lyb(_1.Content.ChatContentGuildDelegateMission);
 			break;
 		case ChatContentType.GuildHelpDelegateMission:
-			chatInfo = _0024Gyb(_1.Content.ChatContentGuildHelpDelegateMission);
+			chatInfo = _0024myb(_1.Content.ChatContentGuildHelpDelegateMission);
 			break;
 		case ChatContentType.SharedArenaReport:
-			chatInfo = _0024Hyb(_1.Content.ChatContentArenaSharedReport);
+			chatInfo = _0024nyb(_1.Content.ChatContentArenaSharedReport);
 			break;
 		case ChatContentType.VoiceFile:
-			chatInfo = _0024Iyb(_1.Content.ChatContentVoiceFile);
+			chatInfo = _0024oyb(_1.Content.ChatContentVoiceFile);
 			break;
 		case ChatContentType.GuildRecruit:
-			chatInfo = _0024Jyb(_1.Content.ChatContentGuildRecruit);
+			chatInfo = _0024pyb(_1.Content.ChatContentGuildRecruit);
 			break;
 		case ChatContentType.SharedBattleReportCommon:
 			chatInfo = new ChatContentSharedBattleReportCommon
 			{
-				Report = _0024VAB(_1.Content.ChatContentSharedBattleReportCommon.Report)
+				Report = _0024bbB(_1.Content.ChatContentSharedBattleReportCommon.Report)
 			};
 			break;
 		}
@@ -6203,13 +6203,13 @@ public static class PBTransformer
 			chatInfo.m_sendTime = new DateTime(_1.SendTime);
 			if (_1.ProPlayerInfo != null)
 			{
-				chatInfo.m_playerInfo = _0024jZb(_1.ProPlayerInfo);
+				chatInfo.m_playerInfo = _0024OZb(_1.ProPlayerInfo);
 			}
 		}
 		return chatInfo;
 	}
 
-	public static ProClimbTowerEventInfo _0024lyb(ClimbTowerEventInfo _1)
+	public static ProClimbTowerEventInfo _0024Qyb(ClimbTowerEventInfo _1)
 	{
 		ProClimbTowerEventInfo proClimbTowerEventInfo = new ProClimbTowerEventInfo();
 		proClimbTowerEventInfo.EventId = _1.EventId;
@@ -6220,7 +6220,7 @@ public static class PBTransformer
 		return proClimbTowerEventInfo;
 	}
 
-	public static ClimbTowerEventInfo _0024Lyb(ProClimbTowerEventInfo _1)
+	public static ClimbTowerEventInfo _0024ryb(ProClimbTowerEventInfo _1)
 	{
 		ClimbTowerEventInfo climbTowerEventInfo = new ClimbTowerEventInfo();
 		climbTowerEventInfo.EventId = _1.EventId;
@@ -6231,7 +6231,7 @@ public static class PBTransformer
 		return climbTowerEventInfo;
 	}
 
-	public static ProClimbTowerWayPointInitInfo _0024myb(ClimbTowerWayPointInitInfo _1)
+	public static ProClimbTowerWayPointInitInfo _0024Ryb(ClimbTowerWayPointInitInfo _1)
 	{
 		return new ProClimbTowerWayPointInitInfo
 		{
@@ -6240,7 +6240,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ClimbTowerWayPointInitInfo _0024Myb(ProClimbTowerWayPointInitInfo _1)
+	public static ClimbTowerWayPointInitInfo _0024syb(ProClimbTowerWayPointInitInfo _1)
 	{
 		return new ClimbTowerWayPointInitInfo
 		{
@@ -6249,7 +6249,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProClimbTowerTreasureCardInfo _0024nyb(ClimbTowerTreasureCardInfo _1)
+	public static ProClimbTowerTreasureCardInfo _0024Syb(ClimbTowerTreasureCardInfo _1)
 	{
 		return new ProClimbTowerTreasureCardInfo
 		{
@@ -6258,7 +6258,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ClimbTowerTreasureCardInfo _0024Nyb(ProClimbTowerTreasureCardInfo _1)
+	public static ClimbTowerTreasureCardInfo _0024tyb(ProClimbTowerTreasureCardInfo _1)
 	{
 		return new ClimbTowerTreasureCardInfo
 		{
@@ -6267,7 +6267,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProClimbTowerSingleGameInfo _0024oyb(ClimbTowerSingleGameInfo _1)
+	public static ProClimbTowerSingleGameInfo _0024Tyb(ClimbTowerSingleGameInfo _1)
 	{
 		ProClimbTowerSingleGameInfo proClimbTowerSingleGameInfo = new ProClimbTowerSingleGameInfo
 		{
@@ -6288,16 +6288,16 @@ public static class PBTransformer
 		}
 		foreach (ClimbTowerTreasureCardInfo treasureCardInfo in _1.TreasureCardInfos)
 		{
-			proClimbTowerSingleGameInfo.TreasureCardInfos.Add(_0024nyb(treasureCardInfo));
+			proClimbTowerSingleGameInfo.TreasureCardInfos.Add(_0024Syb(treasureCardInfo));
 		}
 		proClimbTowerSingleGameInfo.WayPointRoute.AddRange(_1.WayPointRoute);
 		foreach (ClimbTowerWayPointInitInfo nextFloorWayPointInitInfo in _1.NextFloorWayPointInitInfos)
 		{
-			proClimbTowerSingleGameInfo.NextFloorWayPointInitInfos.Add(_0024myb(nextFloorWayPointInitInfo));
+			proClimbTowerSingleGameInfo.NextFloorWayPointInitInfos.Add(_0024Ryb(nextFloorWayPointInitInfo));
 		}
 		if (_1.CurrEventInfo != null)
 		{
-			proClimbTowerSingleGameInfo.CurrEventInfo = _0024lyb(_1.CurrEventInfo);
+			proClimbTowerSingleGameInfo.CurrEventInfo = _0024Qyb(_1.CurrEventInfo);
 		}
 		proClimbTowerSingleGameInfo.BattleCount = _1.BattleCount;
 		proClimbTowerSingleGameInfo.UsedLimitators.AddRange(_1.UsedLimitators);
@@ -6305,7 +6305,7 @@ public static class PBTransformer
 		return proClimbTowerSingleGameInfo;
 	}
 
-	public static ClimbTowerSingleGameInfo _0024Oyb(ProClimbTowerSingleGameInfo _1)
+	public static ClimbTowerSingleGameInfo _0024uyb(ProClimbTowerSingleGameInfo _1)
 	{
 		ClimbTowerSingleGameInfo climbTowerSingleGameInfo = new ClimbTowerSingleGameInfo
 		{
@@ -6326,16 +6326,16 @@ public static class PBTransformer
 		}
 		foreach (ProClimbTowerTreasureCardInfo treasureCardInfo in _1.TreasureCardInfos)
 		{
-			climbTowerSingleGameInfo.TreasureCardInfos.Add(_0024Nyb(treasureCardInfo));
+			climbTowerSingleGameInfo.TreasureCardInfos.Add(_0024tyb(treasureCardInfo));
 		}
 		climbTowerSingleGameInfo.WayPointRoute.AddRange(_1.WayPointRoute);
 		foreach (ProClimbTowerWayPointInitInfo nextFloorWayPointInitInfo in _1.NextFloorWayPointInitInfos)
 		{
-			climbTowerSingleGameInfo.NextFloorWayPointInitInfos.Add(_0024Myb(nextFloorWayPointInitInfo));
+			climbTowerSingleGameInfo.NextFloorWayPointInitInfos.Add(_0024syb(nextFloorWayPointInitInfo));
 		}
 		if (_1.CurrEventInfo != null)
 		{
-			climbTowerSingleGameInfo.CurrEventInfo = _0024Lyb(_1.CurrEventInfo);
+			climbTowerSingleGameInfo.CurrEventInfo = _0024ryb(_1.CurrEventInfo);
 		}
 		climbTowerSingleGameInfo.BattleCount = _1.BattleCount;
 		climbTowerSingleGameInfo.UsedLimitators.AddRange(_1.UsedLimitators);
@@ -6343,35 +6343,35 @@ public static class PBTransformer
 		return climbTowerSingleGameInfo;
 	}
 
-	public static ProClimbTowerBattleEventParam _0024pyb(ClimbTowerBattleEventParam _1)
+	public static ProClimbTowerBattleEventParam _0024Uyb(ClimbTowerBattleEventParam _1)
 	{
 		ProClimbTowerBattleEventParam proClimbTowerBattleEventParam = new ProClimbTowerBattleEventParam();
 		if (_1.BattleReport != null)
 		{
-			proClimbTowerBattleEventParam.BattleReport = _0024YVb(_1.BattleReport);
+			proClimbTowerBattleEventParam.BattleReport = _0024dwb(_1.BattleReport);
 		}
 		if (_1.StatisticsInfo != null)
 		{
-			proClimbTowerBattleEventParam.StatisticsInfo = _0024CWb(_1.StatisticsInfo);
+			proClimbTowerBattleEventParam.StatisticsInfo = _0024iWb(_1.StatisticsInfo);
 		}
 		return proClimbTowerBattleEventParam;
 	}
 
-	public static ClimbTowerBattleEventParam _0024Pyb(ProClimbTowerBattleEventParam _1)
+	public static ClimbTowerBattleEventParam _0024vyb(ProClimbTowerBattleEventParam _1)
 	{
 		ClimbTowerBattleEventParam climbTowerBattleEventParam = new ClimbTowerBattleEventParam();
 		if (_1.BattleReport != null)
 		{
-			climbTowerBattleEventParam.BattleReport = _0024yVb(_1.BattleReport);
+			climbTowerBattleEventParam.BattleReport = _0024Cwb(_1.BattleReport);
 		}
 		if (_1.StatisticsInfo != null)
 		{
-			climbTowerBattleEventParam.StatisticsInfo = _0024cWb(_1.StatisticsInfo);
+			climbTowerBattleEventParam.StatisticsInfo = _0024HWb(_1.StatisticsInfo);
 		}
 		return climbTowerBattleEventParam;
 	}
 
-	public static ProClimbTowerTreasureCardDropEventParam _0024qyb(ClimbTowerTreasureCardDropEventParam _1)
+	public static ProClimbTowerTreasureCardDropEventParam _0024Vyb(ClimbTowerTreasureCardDropEventParam _1)
 	{
 		return new ProClimbTowerTreasureCardDropEventParam
 		{
@@ -6379,7 +6379,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ClimbTowerTreasureCardDropEventParam _0024Qyb(ProClimbTowerTreasureCardDropEventParam _1)
+	public static ClimbTowerTreasureCardDropEventParam _0024wyb(ProClimbTowerTreasureCardDropEventParam _1)
 	{
 		return new ClimbTowerTreasureCardDropEventParam
 		{
@@ -6387,7 +6387,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProClimbTowerChooseEventParam _0024ryb(ClimbTowerChooseEventParam _1)
+	public static ProClimbTowerChooseEventParam _0024Wyb(ClimbTowerChooseEventParam _1)
 	{
 		return new ProClimbTowerChooseEventParam
 		{
@@ -6395,23 +6395,23 @@ public static class PBTransformer
 		};
 	}
 
-	public static ClimbTowerBattleEventResult _0024Ryb(ProClimbTowerBattleEventResult _1)
+	public static ClimbTowerBattleEventResult _0024xyb(ProClimbTowerBattleEventResult _1)
 	{
 		ClimbTowerBattleEventResult climbTowerBattleEventResult = new ClimbTowerBattleEventResult();
 		climbTowerBattleEventResult.IsWin = _1.IsWin;
-		climbTowerBattleEventResult.CompletedRewards.AddRange(_0024NVb(_1.CompletedRewards));
+		climbTowerBattleEventResult.CompletedRewards.AddRange(_0024sVb(_1.CompletedRewards));
 		return climbTowerBattleEventResult;
 	}
 
-	public static ProClimbTowerBattleEventResult _0024syb(ClimbTowerBattleEventResult _1)
+	public static ProClimbTowerBattleEventResult _0024Xyb(ClimbTowerBattleEventResult _1)
 	{
 		ProClimbTowerBattleEventResult proClimbTowerBattleEventResult = new ProClimbTowerBattleEventResult();
 		proClimbTowerBattleEventResult.IsWin = _1.IsWin;
-		proClimbTowerBattleEventResult.CompletedRewards.AddRange(_0024oVb(_1.CompletedRewards));
+		proClimbTowerBattleEventResult.CompletedRewards.AddRange(_0024SVb(_1.CompletedRewards));
 		return proClimbTowerBattleEventResult;
 	}
 
-	public static ClimbTowerChooseEventParam _0024Syb(ProClimbTowerChooseEventParam _1)
+	public static ClimbTowerChooseEventParam _0024yyb(ProClimbTowerChooseEventParam _1)
 	{
 		return new ClimbTowerChooseEventParam
 		{
@@ -6419,7 +6419,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProClimbTowerChooseEventResult _0024tyb(ClimbTowerChooseEventResult _1)
+	public static ProClimbTowerChooseEventResult _0024Yyb(ClimbTowerChooseEventResult _1)
 	{
 		return new ProClimbTowerChooseEventResult
 		{
@@ -6428,7 +6428,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ClimbTowerChooseEventResult _0024Tyb(ProClimbTowerChooseEventResult _1)
+	public static ClimbTowerChooseEventResult _0024zyb(ProClimbTowerChooseEventResult _1)
 	{
 		return new ClimbTowerChooseEventResult
 		{
@@ -6437,21 +6437,21 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProClimbTowerTreaureBoxEventResult _0024uyb(ClimbTowerTreaureBoxEventResult _1)
+	public static ProClimbTowerTreaureBoxEventResult _0024Zyb(ClimbTowerTreaureBoxEventResult _1)
 	{
 		ProClimbTowerTreaureBoxEventResult proClimbTowerTreaureBoxEventResult = new ProClimbTowerTreaureBoxEventResult();
-		proClimbTowerTreaureBoxEventResult.CompletedRewards.AddRange(_0024oVb(_1.CompletedRewards));
+		proClimbTowerTreaureBoxEventResult.CompletedRewards.AddRange(_0024SVb(_1.CompletedRewards));
 		return proClimbTowerTreaureBoxEventResult;
 	}
 
-	public static ClimbTowerTreaureBoxEventResult _0024Uyb(ProClimbTowerTreaureBoxEventResult _1)
+	public static ClimbTowerTreaureBoxEventResult _0024aYb(ProClimbTowerTreaureBoxEventResult _1)
 	{
 		ClimbTowerTreaureBoxEventResult climbTowerTreaureBoxEventResult = new ClimbTowerTreaureBoxEventResult();
-		climbTowerTreaureBoxEventResult.CompletedRewards.AddRange(_0024NVb(_1.CompletedRewards));
+		climbTowerTreaureBoxEventResult.CompletedRewards.AddRange(_0024sVb(_1.CompletedRewards));
 		return climbTowerTreaureBoxEventResult;
 	}
 
-	public static ProClimbTowerTreasureCardDropEventResult _0024vyb(ClimbTowerTreasureCardDropEventResult _1)
+	public static ProClimbTowerTreasureCardDropEventResult _0024AYb(ClimbTowerTreasureCardDropEventResult _1)
 	{
 		return new ProClimbTowerTreasureCardDropEventResult
 		{
@@ -6459,7 +6459,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ClimbTowerTreasureCardDropEventResult _0024Vyb(ProClimbTowerTreasureCardDropEventResult _1)
+	public static ClimbTowerTreasureCardDropEventResult _0024bYb(ProClimbTowerTreasureCardDropEventResult _1)
 	{
 		return new ClimbTowerTreasureCardDropEventResult
 		{
@@ -6467,7 +6467,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProClimbTowerGlobalGameInfo _0024wyb(ClimbTowerGlobalGameInfo _1)
+	public static ProClimbTowerGlobalGameInfo _0024BYb(ClimbTowerGlobalGameInfo _1)
 	{
 		ProClimbTowerGlobalGameInfo proClimbTowerGlobalGameInfo = new ProClimbTowerGlobalGameInfo
 		{
@@ -6483,7 +6483,7 @@ public static class PBTransformer
 		return proClimbTowerGlobalGameInfo;
 	}
 
-	public static ClimbTowerGlobalGameInfo _0024Wyb(ProClimbTowerGlobalGameInfo _1)
+	public static ClimbTowerGlobalGameInfo _0024cYb(ProClimbTowerGlobalGameInfo _1)
 	{
 		ClimbTowerGlobalGameInfo climbTowerGlobalGameInfo = new ClimbTowerGlobalGameInfo
 		{
@@ -6499,7 +6499,7 @@ public static class PBTransformer
 		return climbTowerGlobalGameInfo;
 	}
 
-	public static ProClimbTowerTalentInfo _0024xyb(ClimbTowerTalentInfo _1)
+	public static ProClimbTowerTalentInfo _0024CYb(ClimbTowerTalentInfo _1)
 	{
 		ProClimbTowerTalentInfo proClimbTowerTalentInfo = new ProClimbTowerTalentInfo();
 		proClimbTowerTalentInfo.TalentPoints = _1.TalentPoints;
@@ -6508,7 +6508,7 @@ public static class PBTransformer
 		return proClimbTowerTalentInfo;
 	}
 
-	public static ClimbTowerTalentInfo _0024Xyb(ProClimbTowerTalentInfo _1)
+	public static ClimbTowerTalentInfo _0024dYb(ProClimbTowerTalentInfo _1)
 	{
 		ClimbTowerTalentInfo climbTowerTalentInfo = new ClimbTowerTalentInfo
 		{
@@ -6522,7 +6522,7 @@ public static class PBTransformer
 		return climbTowerTalentInfo;
 	}
 
-	public static CliqueChallengeEventInfo _0024yyb(ProCliqueChallengeEventInfo _1)
+	public static CliqueChallengeEventInfo _0024DYb(ProCliqueChallengeEventInfo _1)
 	{
 		CliqueChallengeEventInfo cliqueChallengeEventInfo = new CliqueChallengeEventInfo();
 		cliqueChallengeEventInfo.CliqueType = (CliqueChallengeCliqueType)_1.CliqueType;
@@ -6535,7 +6535,7 @@ public static class PBTransformer
 		return cliqueChallengeEventInfo;
 	}
 
-	public static ProCliqueChallengeEventInfo _0024Yyb(CliqueChallengeEventInfo _1)
+	public static ProCliqueChallengeEventInfo _0024eYb(CliqueChallengeEventInfo _1)
 	{
 		ProCliqueChallengeEventInfo proCliqueChallengeEventInfo = new ProCliqueChallengeEventInfo();
 		proCliqueChallengeEventInfo.CliqueType = (int)_1.CliqueType;
@@ -6545,11 +6545,11 @@ public static class PBTransformer
 		return proCliqueChallengeEventInfo;
 	}
 
-	public static CliqueChallengeLevelInfo _0024zyb(ProCliqueChallengeLevelInfo _1)
+	public static CliqueChallengeLevelInfo _0024EYb(ProCliqueChallengeLevelInfo _1)
 	{
 		if (_1 == null)
 		{
-			DebugUtility._0024Pdb("ProCliqueChallengeLevelInfo is null");
+			DebugUtility._0024rdb("ProCliqueChallengeLevelInfo is null");
 			return null;
 		}
 		CliqueChallengeLevelInfo cliqueChallengeLevelInfo = new CliqueChallengeLevelInfo
@@ -6559,12 +6559,12 @@ public static class PBTransformer
 		};
 		foreach (ProCharSimpleInfo charInfo in _1.CharInfos)
 		{
-			cliqueChallengeLevelInfo.UsedCharSimpleInfos.Add(_0024iXb(charInfo));
+			cliqueChallengeLevelInfo.UsedCharSimpleInfos.Add(_0024NXb(charInfo));
 		}
 		return cliqueChallengeLevelInfo;
 	}
 
-	public static CliqueChallengeScoreInfoSummary _0024Zyb(ProCliqueChallengeScoreInfoSummary _1)
+	public static CliqueChallengeScoreInfoSummary _0024fYb(ProCliqueChallengeScoreInfoSummary _1)
 	{
 		if (_1 == null)
 		{
@@ -6577,26 +6577,26 @@ public static class PBTransformer
 		};
 	}
 
-	public static CliqueChallengeScoreInfoFacade _0024aYb(ProCliqueChallengeScoreInfoFacade _1)
+	public static CliqueChallengeScoreInfoFacade _0024FYb(ProCliqueChallengeScoreInfoFacade _1)
 	{
 		if (_1.SummaryScoreInfo.LastPassLevelId == 0)
 		{
 			return null;
 		}
 		CliqueChallengeScoreInfoFacade cliqueChallengeScoreInfoFacade = new CliqueChallengeScoreInfoFacade();
-		cliqueChallengeScoreInfoFacade.Summary = _0024Zyb(_1.SummaryScoreInfo);
+		cliqueChallengeScoreInfoFacade.Summary = _0024fYb(_1.SummaryScoreInfo);
 		foreach (ProCliqueChallengeLevelInfo levelInfo in _1.LevelInfos)
 		{
-			cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos.Add(_0024zyb(levelInfo));
+			cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos.Add(_0024EYb(levelInfo));
 		}
 		return cliqueChallengeScoreInfoFacade;
 	}
 
-	public static ProCliqueChallengeScoreInfoSummary _0024AYb(CliqueChallengeScoreInfoSummary _1)
+	public static ProCliqueChallengeScoreInfoSummary _0024gYb(CliqueChallengeScoreInfoSummary _1)
 	{
 		if (_1 == null)
 		{
-			DebugUtility._0024Pdb("CliqueChallengeScoreInfoSummary is null");
+			DebugUtility._0024rdb("CliqueChallengeScoreInfoSummary is null");
 			return null;
 		}
 		return new ProCliqueChallengeScoreInfoSummary
@@ -6606,11 +6606,11 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCliqueChallengeLevelInfo _0024bYb(CliqueChallengeLevelInfo _1)
+	public static ProCliqueChallengeLevelInfo _0024GYb(CliqueChallengeLevelInfo _1)
 	{
 		if (_1 == null)
 		{
-			DebugUtility._0024Pdb("CliqueChallengeLevelInfo is null");
+			DebugUtility._0024rdb("CliqueChallengeLevelInfo is null");
 			return null;
 		}
 		ProCliqueChallengeLevelInfo proCliqueChallengeLevelInfo = new ProCliqueChallengeLevelInfo
@@ -6620,40 +6620,40 @@ public static class PBTransformer
 		};
 		foreach (CharSimpleInfo usedCharSimpleInfo in _1.UsedCharSimpleInfos)
 		{
-			proCliqueChallengeLevelInfo.CharInfos.Add(_0024IXb(usedCharSimpleInfo));
+			proCliqueChallengeLevelInfo.CharInfos.Add(_0024oXb(usedCharSimpleInfo));
 		}
 		return proCliqueChallengeLevelInfo;
 	}
 
-	public static ProCliqueChallengeScoreInfoFacade _0024BYb(CliqueChallengeScoreInfoFacade _1)
+	public static ProCliqueChallengeScoreInfoFacade _0024hYb(CliqueChallengeScoreInfoFacade _1)
 	{
 		if (_1 == null)
 		{
-			DebugUtility._0024Pdb("CliqueChallengeScoreInfoFacade is null");
+			DebugUtility._0024rdb("CliqueChallengeScoreInfoFacade is null");
 			return null;
 		}
 		ProCliqueChallengeScoreInfoFacade proCliqueChallengeScoreInfoFacade = new ProCliqueChallengeScoreInfoFacade
 		{
-			SummaryScoreInfo = _0024AYb(_1.Summary)
+			SummaryScoreInfo = _0024gYb(_1.Summary)
 		};
 		foreach (CliqueChallengeLevelInfo challengeHighestScoreLevelInfo in _1.ChallengeHighestScoreLevelInfos)
 		{
-			proCliqueChallengeScoreInfoFacade.LevelInfos.Add(_0024bYb(challengeHighestScoreLevelInfo));
+			proCliqueChallengeScoreInfoFacade.LevelInfos.Add(_0024GYb(challengeHighestScoreLevelInfo));
 		}
 		return proCliqueChallengeScoreInfoFacade;
 	}
 
-	public static ProCliqueChallengeEntryInfo _0024cYb(CliqueChallengeEntryInfo _1)
+	public static ProCliqueChallengeEntryInfo _0024HYb(CliqueChallengeEntryInfo _1)
 	{
 		ProCliqueChallengeEntryInfo proCliqueChallengeEntryInfo = new ProCliqueChallengeEntryInfo();
 		if (_1 == null)
 		{
-			DebugUtility._0024Pdb("CliqueChallengeEntryInfo is null");
+			DebugUtility._0024rdb("CliqueChallengeEntryInfo is null");
 			return proCliqueChallengeEntryInfo;
 		}
 		proCliqueChallengeEntryInfo.Id = _1.Id;
-		proCliqueChallengeEntryInfo.BestResult = _0024BYb(_1.BestResult);
-		proCliqueChallengeEntryInfo.EnergyBestResult = _0024BYb(_1.EnergyBestResult);
+		proCliqueChallengeEntryInfo.BestResult = _0024hYb(_1.BestResult);
+		proCliqueChallengeEntryInfo.EnergyBestResult = _0024hYb(_1.EnergyBestResult);
 		List<ProCliqueChallengeLevelInfo> list = new List<ProCliqueChallengeLevelInfo>();
 		foreach (KeyValuePair<int, CliqueChallengeLevelInfo> levelInfo in _1.LevelInfos)
 		{
@@ -6667,27 +6667,27 @@ public static class PBTransformer
 		return proCliqueChallengeEntryInfo;
 	}
 
-	public static CliqueChallengeEntryInfo _0024CYb(ProCliqueChallengeEntryInfo _1)
+	public static CliqueChallengeEntryInfo _0024iYb(ProCliqueChallengeEntryInfo _1)
 	{
 		if (_1 == null)
 		{
-			DebugUtility._0024Pdb("ProCliqueChallengeEntryInfo is null");
+			DebugUtility._0024rdb("ProCliqueChallengeEntryInfo is null");
 			return null;
 		}
 		CliqueChallengeEntryInfo cliqueChallengeEntryInfo = new CliqueChallengeEntryInfo
 		{
 			Id = _1.Id,
-			BestResult = _0024aYb(_1.BestResult),
-			EnergyBestResult = _0024aYb(_1.EnergyBestResult)
+			BestResult = _0024FYb(_1.BestResult),
+			EnergyBestResult = _0024FYb(_1.EnergyBestResult)
 		};
 		foreach (ProCliqueChallengeLevelInfo levelInfo in _1.LevelInfos)
 		{
-			cliqueChallengeEntryInfo.LevelInfos.set_Item(levelInfo.Id, _0024zyb(levelInfo));
+			cliqueChallengeEntryInfo.LevelInfos.set_Item(levelInfo.Id, _0024EYb(levelInfo));
 		}
 		return cliqueChallengeEntryInfo;
 	}
 
-	public static CliqueChallengeSparringMatchInfo _0024dYb(ProCliqueChallengeSparringMatchInfo _1)
+	public static CliqueChallengeSparringMatchInfo _0024IYb(ProCliqueChallengeSparringMatchInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -6703,7 +6703,7 @@ public static class PBTransformer
 		return cliqueChallengeSparringMatchInfo;
 	}
 
-	public static ProCliqueChallengeSparringMatchInfo _0024DYb(CliqueChallengeSparringMatchInfo _1)
+	public static ProCliqueChallengeSparringMatchInfo _0024jYb(CliqueChallengeSparringMatchInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -6719,7 +6719,7 @@ public static class PBTransformer
 		return proCliqueChallengeSparringMatchInfo;
 	}
 
-	public static CliqueChallengeSMatchChallengeInfo _0024eYb(ProCliqueChallengeSMatchChallengeInfo _1)
+	public static CliqueChallengeSMatchChallengeInfo _0024JYb(ProCliqueChallengeSMatchChallengeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -6733,7 +6733,7 @@ public static class PBTransformer
 		return cliqueChallengeSMatchChallengeInfo;
 	}
 
-	public static ProCliqueChallengeSMatchChallengeInfo _0024EYb(CliqueChallengeSMatchChallengeInfo _1)
+	public static ProCliqueChallengeSMatchChallengeInfo _0024kYb(CliqueChallengeSMatchChallengeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -6747,7 +6747,7 @@ public static class PBTransformer
 		return proCliqueChallengeSMatchChallengeInfo;
 	}
 
-	public static ProCliqueChallengeCollectLimitOpenInfo _0024fYb(CliqueChallengeCollectLimitOpenInfo _1)
+	public static ProCliqueChallengeCollectLimitOpenInfo _0024KYb(CliqueChallengeCollectLimitOpenInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -6762,7 +6762,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CliqueChallengeCollectLimitOpenInfo _0024FYb(ProCliqueChallengeCollectLimitOpenInfo _1)
+	public static CliqueChallengeCollectLimitOpenInfo _0024lYb(ProCliqueChallengeCollectLimitOpenInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -6771,12 +6771,12 @@ public static class PBTransformer
 		return new CliqueChallengeCollectLimitOpenInfo((CliqueChallengeCliqueType)_1.CliqueType, new DateTime(_1.StartDate), new DateTime(_1.EndDate), _1.Source);
 	}
 
-	public static CliqueMissionInfo _0024gYb(ProCliqueMissionInfo _1)
+	public static CliqueMissionInfo _0024LYb(ProCliqueMissionInfo _1)
 	{
 		return new CliqueMissionInfo(_1.Id, (CliqueMissionState)_1.State);
 	}
 
-	public static ProCliqueMissionInfo _0024GYb(CliqueMissionInfo _1)
+	public static ProCliqueMissionInfo _0024mYb(CliqueMissionInfo _1)
 	{
 		return new ProCliqueMissionInfo
 		{
@@ -6785,14 +6785,14 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCloudGalleryEntryInfo _0024hYb(CloudGalleryEntryInfo _1)
+	public static ProCloudGalleryEntryInfo _0024MYb(CloudGalleryEntryInfo _1)
 	{
 		ProCloudGalleryEntryInfo proCloudGalleryEntryInfo = new ProCloudGalleryEntryInfo();
 		proCloudGalleryEntryInfo.EntryId = _1.EntryId;
 		proCloudGalleryEntryInfo.DifficultyId = _1.DifficultyId;
 		foreach (CloudGalleryLevelInfo levelInfo in _1.LevelInfoList)
 		{
-			ProCloudGalleryLevelInfo item = _0024iYb(levelInfo);
+			ProCloudGalleryLevelInfo item = _0024NYb(levelInfo);
 			proCloudGalleryEntryInfo.LevelInfoList.Add(item);
 		}
 		proCloudGalleryEntryInfo.CompletedDifficultyIdList.AddRange(_1.CompletedDifficultyIdList);
@@ -6801,13 +6801,13 @@ public static class PBTransformer
 		return proCloudGalleryEntryInfo;
 	}
 
-	public static CloudGalleryEntryInfo _0024HYb(ProCloudGalleryEntryInfo _1)
+	public static CloudGalleryEntryInfo _0024nYb(ProCloudGalleryEntryInfo _1)
 	{
 		CloudGalleryEntryInfo cloudGalleryEntryInfo = new CloudGalleryEntryInfo(_1.EntryId);
 		cloudGalleryEntryInfo.DifficultyId = _1.DifficultyId;
 		foreach (ProCloudGalleryLevelInfo levelInfo in _1.LevelInfoList)
 		{
-			CloudGalleryLevelInfo item = _0024IYb(levelInfo);
+			CloudGalleryLevelInfo item = _0024oYb(levelInfo);
 			cloudGalleryEntryInfo.LevelInfoList.Add(item);
 		}
 		cloudGalleryEntryInfo.CompletedDifficultyIdList.AddRange(_1.CompletedDifficultyIdList);
@@ -6816,7 +6816,7 @@ public static class PBTransformer
 		return cloudGalleryEntryInfo;
 	}
 
-	public static ProCloudGalleryLevelInfo _0024iYb(CloudGalleryLevelInfo _1)
+	public static ProCloudGalleryLevelInfo _0024NYb(CloudGalleryLevelInfo _1)
 	{
 		ProCloudGalleryLevelInfo proCloudGalleryLevelInfo = new ProCloudGalleryLevelInfo();
 		proCloudGalleryLevelInfo.LevelId = _1.LevelId;
@@ -6825,7 +6825,7 @@ public static class PBTransformer
 		return proCloudGalleryLevelInfo;
 	}
 
-	public static CloudGalleryLevelInfo _0024IYb(ProCloudGalleryLevelInfo _1)
+	public static CloudGalleryLevelInfo _0024oYb(ProCloudGalleryLevelInfo _1)
 	{
 		CloudGalleryLevelInfo cloudGalleryLevelInfo = new CloudGalleryLevelInfo(_1.LevelId);
 		cloudGalleryLevelInfo.ObtainedScore = _1.ObtainedScore;
@@ -6833,7 +6833,7 @@ public static class PBTransformer
 		return cloudGalleryLevelInfo;
 	}
 
-	public static CharCommentEntry _0024jYb(ProCharCommentEntry _1)
+	public static CharCommentEntry _0024OYb(ProCharCommentEntry _1)
 	{
 		return new CharCommentEntry
 		{
@@ -6847,7 +6847,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCharCommentEntry _0024JYb(CharCommentEntry _1)
+	public static ProCharCommentEntry _0024pYb(CharCommentEntry _1)
 	{
 		return new ProCharCommentEntry
 		{
@@ -6861,7 +6861,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProDictionary _0024kYb(KeyValuePair<int, int> _1)
+	public static ProDictionary _0024PYb(KeyValuePair<int, int> _1)
 	{
 		return new ProDictionary
 		{
@@ -6870,7 +6870,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProInt2BoolPair _0024KYb(KeyValuePair<int, bool> _1)
+	public static ProInt2BoolPair _0024qYb(KeyValuePair<int, bool> _1)
 	{
 		return new ProInt2BoolPair
 		{
@@ -6879,21 +6879,21 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProInt32List _0024lYb(List<int> _1)
+	public static ProInt32List _0024QYb(List<int> _1)
 	{
 		ProInt32List proInt32List = new ProInt32List();
 		proInt32List.Values.AddRange(_1);
 		return proInt32List;
 	}
 
-	public static List<int> _0024LYb(ProInt32List _1)
+	public static List<int> _0024rYb(ProInt32List _1)
 	{
 		List<int> list = new List<int>();
 		list.AddRange(_1.Values);
 		return list;
 	}
 
-	public static PlayerSimpleInfo _0024mYb(ProPlayerSimplestInfo _1)
+	public static PlayerSimpleInfo _0024RYb(ProPlayerSimplestInfo _1)
 	{
 		return new PlayerSimpleInfo
 		{
@@ -6906,7 +6906,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static void _0024MYb(ProPlayerSimplestInfo _1, PlayerSimpleInfo _1)
+	public static void _0024sYb(ProPlayerSimplestInfo _1, PlayerSimpleInfo _1)
 	{
 		_1.UserId = _1.UserId;
 		_1.Name = _1.PlayerName;
@@ -6916,7 +6916,7 @@ public static class PBTransformer
 		_1.BattleShowIcon = _1.BattleShowIcon;
 	}
 
-	public static ProPlayerSimplestInfo _0024nYb(PlayerSimpleInfo _1)
+	public static ProPlayerSimplestInfo _0024SYb(PlayerSimpleInfo _1)
 	{
 		return new ProPlayerSimplestInfo
 		{
@@ -6929,7 +6929,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static AddCurrencyRule _0024NYb(ProAddCurrencyRule _1)
+	public static AddCurrencyRule _0024tYb(ProAddCurrencyRule _1)
 	{
 		return new AddCurrencyRule
 		{
@@ -6938,7 +6938,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProAddCurrencyRule _0024oYb(AddCurrencyRule _1)
+	public static ProAddCurrencyRule _0024TYb(AddCurrencyRule _1)
 	{
 		return new ProAddCurrencyRule
 		{
@@ -6947,7 +6947,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FriendAidRewardInfo _0024OYb(ProFriendAidRewardInfo _1)
+	public static FriendAidRewardInfo _0024uYb(ProFriendAidRewardInfo _1)
 	{
 		return new FriendAidRewardInfo
 		{
@@ -6961,7 +6961,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFriendAidRewardInfo _0024pYb(FriendAidRewardInfo _1)
+	public static ProFriendAidRewardInfo _0024UYb(FriendAidRewardInfo _1)
 	{
 		return new ProFriendAidRewardInfo
 		{
@@ -6975,7 +6975,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static Dictionary<int, int> _0024PYb(MapField<int, int> _1)
+	public static Dictionary<int, int> _0024vYb(MapField<int, int> _1)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (KeyValuePair<int, int> item in _1)
@@ -6985,7 +6985,7 @@ public static class PBTransformer
 		return dictionary;
 	}
 
-	public static CustomizedCharacterInfo _0024qYb(ProCustomizedCharacterInfo _1)
+	public static CustomizedCharacterInfo _0024VYb(ProCustomizedCharacterInfo _1)
 	{
 		CustomizedCharacterInfo customizedCharacterInfo = new CustomizedCharacterInfo
 		{
@@ -7013,7 +7013,7 @@ public static class PBTransformer
 		return customizedCharacterInfo;
 	}
 
-	public static ProCustomizedCharacterInfo _0024QYb(CustomizedCharacterInfo _1)
+	public static ProCustomizedCharacterInfo _0024wYb(CustomizedCharacterInfo _1)
 	{
 		ProCustomizedCharacterInfo proCustomizedCharacterInfo = new ProCustomizedCharacterInfo();
 		proCustomizedCharacterInfo.CharId = _1.CharId;
@@ -7036,7 +7036,7 @@ public static class PBTransformer
 		return proCustomizedCharacterInfo;
 	}
 
-	private static DanmakuEntry _0024rYb(ProDanmakuEntry _1)
+	private static DanmakuEntry _0024WYb(ProDanmakuEntry _1)
 	{
 		return new DanmakuEntry
 		{
@@ -7045,7 +7045,7 @@ public static class PBTransformer
 		};
 	}
 
-	private static ProDanmakuEntry _0024RYb(DanmakuEntry _1)
+	private static ProDanmakuEntry _0024xYb(DanmakuEntry _1)
 	{
 		return new ProDanmakuEntry
 		{
@@ -7054,7 +7054,7 @@ public static class PBTransformer
 		};
 	}
 
-	private static TurnDanmaku _0024sYb(ProTurnDanmaku _1)
+	private static TurnDanmaku _0024XYb(ProTurnDanmaku _1)
 	{
 		TurnDanmaku turnDanmaku = new TurnDanmaku
 		{
@@ -7062,13 +7062,13 @@ public static class PBTransformer
 		};
 		foreach (ProDanmakuEntry entry in _1.Entries)
 		{
-			DanmakuEntry value = _0024rYb(entry);
+			DanmakuEntry value = _0024WYb(entry);
 			turnDanmaku.Entries.AddLast(value);
 		}
 		return turnDanmaku;
 	}
 
-	private static ProTurnDanmaku _0024SYb(TurnDanmaku _1)
+	private static ProTurnDanmaku _0024yYb(TurnDanmaku _1)
 	{
 		ProTurnDanmaku proTurnDanmaku = new ProTurnDanmaku
 		{
@@ -7076,35 +7076,35 @@ public static class PBTransformer
 		};
 		foreach (DanmakuEntry entry in _1.Entries)
 		{
-			ProDanmakuEntry item = _0024RYb(entry);
+			ProDanmakuEntry item = _0024xYb(entry);
 			proTurnDanmaku.Entries.Add(item);
 		}
 		return proTurnDanmaku;
 	}
 
-	public static LevelDanmaku _0024tYb(ProLevelDanmaku _1)
+	public static LevelDanmaku _0024YYb(ProLevelDanmaku _1)
 	{
 		LevelDanmaku levelDanmaku = new LevelDanmaku();
 		foreach (ProTurnDanmaku turnDanmaku in _1.TurnDanmakus)
 		{
-			TurnDanmaku item = _0024sYb(turnDanmaku);
+			TurnDanmaku item = _0024XYb(turnDanmaku);
 			levelDanmaku.TurnDanmakus.Add(item);
 		}
 		return levelDanmaku;
 	}
 
-	public static ProLevelDanmaku _0024TYb(LevelDanmaku _1)
+	public static ProLevelDanmaku _0024zYb(LevelDanmaku _1)
 	{
 		ProLevelDanmaku proLevelDanmaku = new ProLevelDanmaku();
 		foreach (TurnDanmaku turnDanmaku in _1.TurnDanmakus)
 		{
-			ProTurnDanmaku item = _0024SYb(turnDanmaku);
+			ProTurnDanmaku item = _0024yYb(turnDanmaku);
 			proLevelDanmaku.TurnDanmakus.Add(item);
 		}
 		return proLevelDanmaku;
 	}
 
-	public static PostDanmakuEntry _0024uYb(ProPostDanmakuEntry _1)
+	public static PostDanmakuEntry _0024ZYb(ProPostDanmakuEntry _1)
 	{
 		return new PostDanmakuEntry
 		{
@@ -7113,7 +7113,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPostDanmakuEntry _0024UYb(PostDanmakuEntry _1)
+	public static ProPostDanmakuEntry _0024azb(PostDanmakuEntry _1)
 	{
 		return new ProPostDanmakuEntry
 		{
@@ -7122,7 +7122,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static DelegateMissionGuildSharedInfo _0024vYb(ProDelegateMissionGuildSharedInfo _1)
+	public static DelegateMissionGuildSharedInfo _0024Azb(ProDelegateMissionGuildSharedInfo _1)
 	{
 		DelegateMissionGuildSharedInfo delegateMissionGuildSharedInfo = new DelegateMissionGuildSharedInfo();
 		delegateMissionGuildSharedInfo.Seq = _1.Seq;
@@ -7131,7 +7131,7 @@ public static class PBTransformer
 		return delegateMissionGuildSharedInfo;
 	}
 
-	public static ProDelegateMissionGuildSharedInfo _0024VYb(DelegateMissionGuildSharedInfo _1)
+	public static ProDelegateMissionGuildSharedInfo _0024bzb(DelegateMissionGuildSharedInfo _1)
 	{
 		ProDelegateMissionGuildSharedInfo proDelegateMissionGuildSharedInfo = new ProDelegateMissionGuildSharedInfo();
 		proDelegateMissionGuildSharedInfo.Seq = _1.Seq;
@@ -7140,7 +7140,7 @@ public static class PBTransformer
 		return proDelegateMissionGuildSharedInfo;
 	}
 
-	public static DelegateMissionGuildCooperateInfo _0024wYb(ProDelegateMissionGuildCooperateInfo _1)
+	public static DelegateMissionGuildCooperateInfo _0024Bzb(ProDelegateMissionGuildCooperateInfo _1)
 	{
 		return new DelegateMissionGuildCooperateInfo
 		{
@@ -7149,7 +7149,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProDelegateMissionGuildCooperateInfo _0024WYb(DelegateMissionGuildCooperateInfo _1)
+	public static ProDelegateMissionGuildCooperateInfo _0024czb(DelegateMissionGuildCooperateInfo _1)
 	{
 		return new ProDelegateMissionGuildCooperateInfo
 		{
@@ -7158,7 +7158,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PendingDelegateMissionInfo _0024xYb(ProPendingDelegateMissionInfo _1)
+	public static PendingDelegateMissionInfo _0024Czb(ProPendingDelegateMissionInfo _1)
 	{
 		PendingDelegateMissionInfo pendingDelegateMissionInfo = new PendingDelegateMissionInfo
 		{
@@ -7168,12 +7168,12 @@ public static class PBTransformer
 		pendingDelegateMissionInfo.Characters.AddRange(_1.Characters);
 		if (_1.GuildSharedInfo != null)
 		{
-			pendingDelegateMissionInfo.GuildSharedInfo = _0024vYb(_1.GuildSharedInfo);
+			pendingDelegateMissionInfo.GuildSharedInfo = _0024Azb(_1.GuildSharedInfo);
 		}
 		return pendingDelegateMissionInfo;
 	}
 
-	public static ProPendingDelegateMissionInfo _0024XYb(PendingDelegateMissionInfo _1)
+	public static ProPendingDelegateMissionInfo _0024dzb(PendingDelegateMissionInfo _1)
 	{
 		ProPendingDelegateMissionInfo proPendingDelegateMissionInfo = new ProPendingDelegateMissionInfo
 		{
@@ -7183,12 +7183,12 @@ public static class PBTransformer
 		proPendingDelegateMissionInfo.Characters.AddRange(_1.Characters);
 		if (_1.GuildSharedInfo != null)
 		{
-			proPendingDelegateMissionInfo.GuildSharedInfo = _0024VYb(_1.GuildSharedInfo);
+			proPendingDelegateMissionInfo.GuildSharedInfo = _0024bzb(_1.GuildSharedInfo);
 		}
 		return proPendingDelegateMissionInfo;
 	}
 
-	public static ProcessingDelegateMissionInfo _0024yYb(ProProcessingDelegateMissionInfo _1)
+	public static ProcessingDelegateMissionInfo _0024Dzb(ProProcessingDelegateMissionInfo _1)
 	{
 		ProcessingDelegateMissionInfo processingDelegateMissionInfo = new ProcessingDelegateMissionInfo
 		{
@@ -7201,16 +7201,16 @@ public static class PBTransformer
 		processingDelegateMissionInfo.m_characters.AddRange(_1.Characters);
 		if (_1.GuildSharedInfo != null)
 		{
-			processingDelegateMissionInfo.m_guildSharedInfo = _0024vYb(_1.GuildSharedInfo);
+			processingDelegateMissionInfo.m_guildSharedInfo = _0024Azb(_1.GuildSharedInfo);
 		}
 		if (_1.GuildCooperateInfo != null)
 		{
-			processingDelegateMissionInfo.m_guildCooperateInfo = _0024wYb(_1.GuildCooperateInfo);
+			processingDelegateMissionInfo.m_guildCooperateInfo = _0024Bzb(_1.GuildCooperateInfo);
 		}
 		return processingDelegateMissionInfo;
 	}
 
-	public static ProProcessingDelegateMissionInfo _0024YYb(ProcessingDelegateMissionInfo _1)
+	public static ProProcessingDelegateMissionInfo _0024ezb(ProcessingDelegateMissionInfo _1)
 	{
 		ProProcessingDelegateMissionInfo proProcessingDelegateMissionInfo = new ProProcessingDelegateMissionInfo
 		{
@@ -7223,16 +7223,16 @@ public static class PBTransformer
 		proProcessingDelegateMissionInfo.Characters.AddRange(_1.m_characters);
 		if (_1.m_guildSharedInfo != null)
 		{
-			proProcessingDelegateMissionInfo.GuildSharedInfo = _0024VYb(_1.m_guildSharedInfo);
+			proProcessingDelegateMissionInfo.GuildSharedInfo = _0024bzb(_1.m_guildSharedInfo);
 		}
 		if (_1.m_guildCooperateInfo != null)
 		{
-			proProcessingDelegateMissionInfo.GuildCooperateInfo = _0024WYb(_1.m_guildCooperateInfo);
+			proProcessingDelegateMissionInfo.GuildCooperateInfo = _0024czb(_1.m_guildCooperateInfo);
 		}
 		return proProcessingDelegateMissionInfo;
 	}
 
-	public static WaitCooperateDelegateMissionInfo _0024zYb(ProWaitCooperateDelegateMissionInfo _1)
+	public static WaitCooperateDelegateMissionInfo _0024Ezb(ProWaitCooperateDelegateMissionInfo _1)
 	{
 		WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo = new WaitCooperateDelegateMissionInfo();
 		waitCooperateDelegateMissionInfo.m_id = _1.Id;
@@ -7241,7 +7241,7 @@ public static class PBTransformer
 		return waitCooperateDelegateMissionInfo;
 	}
 
-	public static ProWaitCooperateDelegateMissionInfo _0024ZYb(WaitCooperateDelegateMissionInfo _1)
+	public static ProWaitCooperateDelegateMissionInfo _0024fzb(WaitCooperateDelegateMissionInfo _1)
 	{
 		ProWaitCooperateDelegateMissionInfo proWaitCooperateDelegateMissionInfo = new ProWaitCooperateDelegateMissionInfo();
 		proWaitCooperateDelegateMissionInfo.Id = _1.m_id;
@@ -7250,71 +7250,71 @@ public static class PBTransformer
 		return proWaitCooperateDelegateMissionInfo;
 	}
 
-	public static ProDunHuangMuralInfo _0024azb(DunHuangMuralInfo _1)
+	public static ProDunHuangMuralInfo _0024Fzb(DunHuangMuralInfo _1)
 	{
 		ProDunHuangMuralInfo proDunHuangMuralInfo = new ProDunHuangMuralInfo();
 		proDunHuangMuralInfo.UnlockedColors.AddRange(_1.UnlockedColors);
 		foreach (DunHuangMuralRegionInfo paintRegionInfo in _1.PaintRegionInfos)
 		{
-			proDunHuangMuralInfo.PaintRegionInfos.Add(_0024bzb(paintRegionInfo));
+			proDunHuangMuralInfo.PaintRegionInfos.Add(_0024Gzb(paintRegionInfo));
 		}
 		proDunHuangMuralInfo.SharedMuralIds.AddRange(_1.SharedMuralIds);
 		return proDunHuangMuralInfo;
 	}
 
-	public static DunHuangMuralInfo _0024Azb(ProDunHuangMuralInfo _1)
+	public static DunHuangMuralInfo _0024gzb(ProDunHuangMuralInfo _1)
 	{
 		DunHuangMuralInfo dunHuangMuralInfo = new DunHuangMuralInfo();
 		dunHuangMuralInfo.UnlockedColors.AddRange(_1.UnlockedColors);
 		foreach (ProDunHuangMuralRegionInfo paintRegionInfo in _1.PaintRegionInfos)
 		{
-			dunHuangMuralInfo.PaintRegionInfos.Add(_0024Bzb(paintRegionInfo));
+			dunHuangMuralInfo.PaintRegionInfos.Add(_0024hzb(paintRegionInfo));
 		}
 		dunHuangMuralInfo.SharedMuralIds.AddRange(_1.SharedMuralIds);
 		return dunHuangMuralInfo;
 	}
 
-	public static ProDunHuangMuralRegionInfo _0024bzb(DunHuangMuralRegionInfo _1)
+	public static ProDunHuangMuralRegionInfo _0024Gzb(DunHuangMuralRegionInfo _1)
 	{
 		return new ProDunHuangMuralRegionInfo
 		{
 			RegionId = _1.RegionId,
 			SelectedColorId = _1.SelectedColorId,
-			CurrentColor = _0024dzb(_1.CurrentColor)
+			CurrentColor = _0024Izb(_1.CurrentColor)
 		};
 	}
 
-	public static DunHuangMuralRegionInfo _0024Bzb(ProDunHuangMuralRegionInfo _1)
+	public static DunHuangMuralRegionInfo _0024hzb(ProDunHuangMuralRegionInfo _1)
 	{
 		return new DunHuangMuralRegionInfo
 		{
 			RegionId = _1.RegionId,
 			SelectedColorId = _1.SelectedColorId,
-			CurrentColor = _0024Dzb(_1.CurrentColor)
+			CurrentColor = _0024jzb(_1.CurrentColor)
 		};
 	}
 
-	public static List<ProDunHuangMuralRegionInfo> _0024czb(IEnumerable<DunHuangMuralRegionInfo> _1)
+	public static List<ProDunHuangMuralRegionInfo> _0024Hzb(IEnumerable<DunHuangMuralRegionInfo> _1)
 	{
 		List<ProDunHuangMuralRegionInfo> list = new List<ProDunHuangMuralRegionInfo>();
 		foreach (DunHuangMuralRegionInfo item in _1)
 		{
-			list.Add(_0024bzb(item));
+			list.Add(_0024Gzb(item));
 		}
 		return list;
 	}
 
-	public static List<DunHuangMuralRegionInfo> _0024Czb(IEnumerable<ProDunHuangMuralRegionInfo> _1)
+	public static List<DunHuangMuralRegionInfo> _0024izb(IEnumerable<ProDunHuangMuralRegionInfo> _1)
 	{
 		List<DunHuangMuralRegionInfo> list = new List<DunHuangMuralRegionInfo>();
 		foreach (ProDunHuangMuralRegionInfo item in _1)
 		{
-			list.Add(_0024Bzb(item));
+			list.Add(_0024hzb(item));
 		}
 		return list;
 	}
 
-	public static ProDunHuangPaintColorRGBInfo _0024dzb(DunHuangPaintColorRGBInfo _1)
+	public static ProDunHuangPaintColorRGBInfo _0024Izb(DunHuangPaintColorRGBInfo _1)
 	{
 		return new ProDunHuangPaintColorRGBInfo
 		{
@@ -7325,7 +7325,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static DunHuangPaintColorRGBInfo _0024Dzb(ProDunHuangPaintColorRGBInfo _1)
+	public static DunHuangPaintColorRGBInfo _0024jzb(ProDunHuangPaintColorRGBInfo _1)
 	{
 		return new DunHuangPaintColorRGBInfo
 		{
@@ -7336,7 +7336,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static EightDiagramFightRecord _0024ezb(ProEightDiagramFightRecord _1)
+	public static EightDiagramFightRecord _0024Jzb(ProEightDiagramFightRecord _1)
 	{
 		return new EightDiagramFightRecord
 		{
@@ -7345,7 +7345,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProEightDiagramFightRecord _0024Ezb(EightDiagramFightRecord _1)
+	public static ProEightDiagramFightRecord _0024kzb(EightDiagramFightRecord _1)
 	{
 		return new ProEightDiagramFightRecord
 		{
@@ -7354,7 +7354,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static EightDiagramRewardInfo _0024fzb(ProEightDiagramRewardInfo _1)
+	public static EightDiagramRewardInfo _0024Kzb(ProEightDiagramRewardInfo _1)
 	{
 		return new EightDiagramRewardInfo
 		{
@@ -7364,7 +7364,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProEightDiagramRewardInfo _0024Fzb(EightDiagramRewardInfo _1)
+	public static ProEightDiagramRewardInfo _0024lzb(EightDiagramRewardInfo _1)
 	{
 		return new ProEightDiagramRewardInfo
 		{
@@ -7374,32 +7374,32 @@ public static class PBTransformer
 		};
 	}
 
-	public static EquipSeparatorEntityInfo _0024gzb(ProEquipSeparatorEntityInfo _1)
+	public static EquipSeparatorEntityInfo _0024Lzb(ProEquipSeparatorEntityInfo _1)
 	{
 		EquipSeparatorEntityInfo equipSeparatorEntityInfo = new EquipSeparatorEntityInfo((EquipSeparatorType)_1.ESType);
 		equipSeparatorEntityInfo.NewCharacterIds.AddRange(_1.NewCharacterIds);
 		foreach (ProEquipSeparatorCharacterInfo allCharacter in _1.AllCharacters)
 		{
-			EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024hzb(allCharacter);
+			EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = _0024Mzb(allCharacter);
 			equipSeparatorEntityInfo.AllCharacters.set_Item(equipSeparatorCharacterInfo.CharId, equipSeparatorCharacterInfo);
 		}
 		return equipSeparatorEntityInfo;
 	}
 
-	public static ProEquipSeparatorEntityInfo _0024Gzb(EquipSeparatorEntityInfo _1)
+	public static ProEquipSeparatorEntityInfo _0024mzb(EquipSeparatorEntityInfo _1)
 	{
 		ProEquipSeparatorEntityInfo proEquipSeparatorEntityInfo = new ProEquipSeparatorEntityInfo();
 		proEquipSeparatorEntityInfo.ESType = (int)_1.ESType;
 		proEquipSeparatorEntityInfo.NewCharacterIds.AddRange(_1.NewCharacterIds);
 		foreach (EquipSeparatorCharacterInfo value in _1.AllCharacters.Values)
 		{
-			ProEquipSeparatorCharacterInfo item = _0024Hzb(value);
+			ProEquipSeparatorCharacterInfo item = _0024nzb(value);
 			proEquipSeparatorEntityInfo.AllCharacters.Add(item);
 		}
 		return proEquipSeparatorEntityInfo;
 	}
 
-	public static EquipSeparatorCharacterInfo _0024hzb(ProEquipSeparatorCharacterInfo _1)
+	public static EquipSeparatorCharacterInfo _0024Mzb(ProEquipSeparatorCharacterInfo _1)
 	{
 		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = new EquipSeparatorCharacterInfo(_1.CharId);
 		if (_1.ActiveSkillIds.Count > 0)
@@ -7424,11 +7424,11 @@ public static class PBTransformer
 		equipSeparatorCharacterInfo.EnhanceFabaoId = _1.EnhanceFabaoId;
 		equipSeparatorCharacterInfo.EnhanceSlot = _1.EnhanceSlot;
 		equipSeparatorCharacterInfo.BigStarStepId = _1.BigStarStepId;
-		equipSeparatorCharacterInfo.GodDemonInfo = _0024zXb(_1.GodDemonInfo);
+		equipSeparatorCharacterInfo.GodDemonInfo = _0024Eyb(_1.GodDemonInfo);
 		return equipSeparatorCharacterInfo;
 	}
 
-	public static ProEquipSeparatorCharacterInfo _0024Hzb(EquipSeparatorCharacterInfo _1)
+	public static ProEquipSeparatorCharacterInfo _0024nzb(EquipSeparatorCharacterInfo _1)
 	{
 		ProEquipSeparatorCharacterInfo proEquipSeparatorCharacterInfo = new ProEquipSeparatorCharacterInfo();
 		proEquipSeparatorCharacterInfo.CharId = _1.CharId;
@@ -7451,45 +7451,45 @@ public static class PBTransformer
 		proEquipSeparatorCharacterInfo.EnhanceFabaoId = _1.EnhanceFabaoId;
 		proEquipSeparatorCharacterInfo.EnhanceSlot = _1.EnhanceSlot;
 		proEquipSeparatorCharacterInfo.BigStarStepId = _1.BigStarStepId;
-		proEquipSeparatorCharacterInfo.GodDemonInfo = _0024ZXb(_1.GodDemonInfo);
+		proEquipSeparatorCharacterInfo.GodDemonInfo = _0024fyb(_1.GodDemonInfo);
 		return proEquipSeparatorCharacterInfo;
 	}
 
-	public static ProExchangeStoreInfo _0024izb(ExchangeStore _1)
+	public static ProExchangeStoreInfo _0024Nzb(ExchangeStore _1)
 	{
 		ProExchangeStoreInfo proExchangeStoreInfo = new ProExchangeStoreInfo();
-		proExchangeStoreInfo.StoreId = _1._0024shb();
-		foreach (ExchangeStoreItem item in _1._0024Shb())
+		proExchangeStoreInfo.StoreId = _1._0024Uhb();
+		foreach (ExchangeStoreItem item in _1._0024vhb())
 		{
-			proExchangeStoreInfo.ExchangeStoreItems.Add(_0024jzb(item));
+			proExchangeStoreInfo.ExchangeStoreItems.Add(_0024Ozb(item));
 		}
 		return proExchangeStoreInfo;
 	}
 
-	public static ExchangeStore _0024Izb(ProExchangeStoreInfo _1)
+	public static ExchangeStore _0024ozb(ProExchangeStoreInfo _1)
 	{
 		ExchangeStore exchangeStore = new ExchangeStore(_1.StoreId);
 		foreach (ProExchangeStoreItemInfo exchangeStoreItem2 in _1.ExchangeStoreItems)
 		{
-			ExchangeStoreItem exchangeStoreItem = _0024Jzb(exchangeStoreItem2);
+			ExchangeStoreItem exchangeStoreItem = _0024pzb(exchangeStoreItem2);
 			if (exchangeStoreItem != null)
 			{
-				exchangeStore._0024Rhb(exchangeStoreItem);
+				exchangeStore._0024uhb(exchangeStoreItem);
 			}
 		}
 		return exchangeStore;
 	}
 
-	public static ProExchangeStoreItemInfo _0024jzb(ExchangeStoreItem _1)
+	public static ProExchangeStoreItemInfo _0024Ozb(ExchangeStoreItem _1)
 	{
 		return new ProExchangeStoreItemInfo
 		{
-			StoreItemId = _1._0024Ehb(),
-			SellNum = _1._0024Ghb()
+			StoreItemId = _1._0024hhb(),
+			SellNum = _1._0024jhb()
 		};
 	}
 
-	public static ExchangeStoreItem _0024Jzb(ProExchangeStoreItemInfo _1)
+	public static ExchangeStoreItem _0024pzb(ProExchangeStoreItemInfo _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(_1.StoreItemId) != null)
 		{
@@ -7498,7 +7498,7 @@ public static class PBTransformer
 		return null;
 	}
 
-	public static FaBaoChallengeDifficultyInfo _0024kzb(ProFaBaoChallengeDifficultyInfo _1)
+	public static FaBaoChallengeDifficultyInfo _0024Pzb(ProFaBaoChallengeDifficultyInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7512,7 +7512,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFaBaoChallengeDifficultyInfo _0024Kzb(FaBaoChallengeDifficultyInfo _1)
+	public static ProFaBaoChallengeDifficultyInfo _0024qzb(FaBaoChallengeDifficultyInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7526,7 +7526,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FaBaoInfo _0024lzb(ProFaBaoInfo _1)
+	public static FaBaoInfo _0024Qzb(ProFaBaoInfo _1)
 	{
 		FaBaoInfo faBaoInfo = new FaBaoInfo();
 		faBaoInfo.FaBaoId = _1.FaBaoId;
@@ -7534,14 +7534,14 @@ public static class PBTransformer
 		faBaoInfo.Points = _1.Points;
 		if (_1.CurLevel != null)
 		{
-			faBaoInfo.CurLevel = _0024Mzb(_1.CurLevel);
+			faBaoInfo.CurLevel = _0024szb(_1.CurLevel);
 		}
 		if (_1.SoulSlotInfos != null && _1.SoulSlotInfos.Any())
 		{
 			Dictionary<int, FaBaoSoulSlotInfo> dictionary = (faBaoInfo.SoulSlotInfos = new Dictionary<int, FaBaoSoulSlotInfo>());
 			foreach (ProFaBaoSoulSlotInfo soulSlotInfo in _1.SoulSlotInfos)
 			{
-				FaBaoSoulSlotInfo faBaoSoulSlotInfo = _0024Ozb(soulSlotInfo);
+				FaBaoSoulSlotInfo faBaoSoulSlotInfo = _0024uzb(soulSlotInfo);
 				dictionary.Add(faBaoSoulSlotInfo.SlotId, faBaoSoulSlotInfo);
 			}
 		}
@@ -7550,25 +7550,25 @@ public static class PBTransformer
 			Dictionary<int, FaBaoEnchantSlotInfo> dictionary3 = (faBaoInfo.EnchantSlotInfos = new Dictionary<int, FaBaoEnchantSlotInfo>());
 			foreach (ProFaBaoEnchantSlotInfo enchantSlotInfo in _1.EnchantSlotInfos)
 			{
-				FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024Pzb(enchantSlotInfo);
+				FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024vzb(enchantSlotInfo);
 				dictionary3.Add(faBaoEnchantSlotInfo.SlotId, faBaoEnchantSlotInfo);
 			}
 		}
 		return faBaoInfo;
 	}
 
-	public static List<FaBaoInfo> _0024Lzb(List<ProFaBaoInfo> _1)
+	public static List<FaBaoInfo> _0024rzb(List<ProFaBaoInfo> _1)
 	{
 		List<FaBaoInfo> list = new List<FaBaoInfo>();
 		foreach (ProFaBaoInfo item2 in _1)
 		{
-			FaBaoInfo item = _0024lzb(item2);
+			FaBaoInfo item = _0024Qzb(item2);
 			list.Add(item);
 		}
 		return list;
 	}
 
-	public static ProFaBaoInfo _0024mzb(FaBaoInfo _1)
+	public static ProFaBaoInfo _0024Rzb(FaBaoInfo _1)
 	{
 		ProFaBaoInfo proFaBaoInfo = new ProFaBaoInfo();
 		proFaBaoInfo.FaBaoId = _1.FaBaoId;
@@ -7576,13 +7576,13 @@ public static class PBTransformer
 		proFaBaoInfo.Points = _1.Points;
 		if (_1.CurLevel != null)
 		{
-			proFaBaoInfo.CurLevel = _0024nzb(_1.CurLevel);
+			proFaBaoInfo.CurLevel = _0024Szb(_1.CurLevel);
 		}
 		if (_1.SoulSlotInfos != null)
 		{
 			foreach (FaBaoSoulSlotInfo value in _1.SoulSlotInfos.Values)
 			{
-				ProFaBaoSoulSlotInfo item = _0024pzb(value);
+				ProFaBaoSoulSlotInfo item = _0024Uzb(value);
 				proFaBaoInfo.SoulSlotInfos.Add(item);
 			}
 		}
@@ -7590,14 +7590,14 @@ public static class PBTransformer
 		{
 			foreach (FaBaoEnchantSlotInfo value2 in _1.EnchantSlotInfos.Values)
 			{
-				ProFaBaoEnchantSlotInfo item2 = _0024qzb(value2);
+				ProFaBaoEnchantSlotInfo item2 = _0024Vzb(value2);
 				proFaBaoInfo.EnchantSlotInfos.Add(item2);
 			}
 		}
 		return proFaBaoInfo;
 	}
 
-	public static FaBaoLevelInfo _0024Mzb(ProFaBaoLevelInfo _1)
+	public static FaBaoLevelInfo _0024szb(ProFaBaoLevelInfo _1)
 	{
 		FaBaoLevelInfo faBaoLevelInfo = new FaBaoLevelInfo();
 		faBaoLevelInfo.Level = _1.Level;
@@ -7606,14 +7606,14 @@ public static class PBTransformer
 		{
 			foreach (ProFaBaoForgeSlotInfo forgeSlotInfo in _1.ForgeSlotInfos)
 			{
-				FaBaoForgeSlotInfo faBaoForgeSlotInfo = _0024Nzb(forgeSlotInfo);
+				FaBaoForgeSlotInfo faBaoForgeSlotInfo = _0024tzb(forgeSlotInfo);
 				dictionary.Add(faBaoForgeSlotInfo.SlotId, faBaoForgeSlotInfo);
 			}
 		}
 		return faBaoLevelInfo;
 	}
 
-	public static ProFaBaoLevelInfo _0024nzb(FaBaoLevelInfo _1)
+	public static ProFaBaoLevelInfo _0024Szb(FaBaoLevelInfo _1)
 	{
 		ProFaBaoLevelInfo proFaBaoLevelInfo = new ProFaBaoLevelInfo();
 		proFaBaoLevelInfo.Level = _1.Level;
@@ -7621,14 +7621,14 @@ public static class PBTransformer
 		{
 			foreach (FaBaoForgeSlotInfo value in _1.ForgeSlotInfos.Values)
 			{
-				ProFaBaoForgeSlotInfo item = _0024ozb(value);
+				ProFaBaoForgeSlotInfo item = _0024Tzb(value);
 				proFaBaoLevelInfo.ForgeSlotInfos.Add(item);
 			}
 		}
 		return proFaBaoLevelInfo;
 	}
 
-	public static FaBaoForgeSlotInfo _0024Nzb(ProFaBaoForgeSlotInfo _1)
+	public static FaBaoForgeSlotInfo _0024tzb(ProFaBaoForgeSlotInfo _1)
 	{
 		return new FaBaoForgeSlotInfo
 		{
@@ -7637,7 +7637,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFaBaoForgeSlotInfo _0024ozb(FaBaoForgeSlotInfo _1)
+	public static ProFaBaoForgeSlotInfo _0024Tzb(FaBaoForgeSlotInfo _1)
 	{
 		return new ProFaBaoForgeSlotInfo
 		{
@@ -7646,7 +7646,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FaBaoSoulSlotInfo _0024Ozb(ProFaBaoSoulSlotInfo _1)
+	public static FaBaoSoulSlotInfo _0024uzb(ProFaBaoSoulSlotInfo _1)
 	{
 		return new FaBaoSoulSlotInfo
 		{
@@ -7658,7 +7658,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFaBaoSoulSlotInfo _0024pzb(FaBaoSoulSlotInfo _1)
+	public static ProFaBaoSoulSlotInfo _0024Uzb(FaBaoSoulSlotInfo _1)
 	{
 		return new ProFaBaoSoulSlotInfo
 		{
@@ -7670,7 +7670,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FaBaoEnchantSlotInfo _0024Pzb(ProFaBaoEnchantSlotInfo _1)
+	public static FaBaoEnchantSlotInfo _0024vzb(ProFaBaoEnchantSlotInfo _1)
 	{
 		return new FaBaoEnchantSlotInfo
 		{
@@ -7679,7 +7679,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFaBaoEnchantSlotInfo _0024qzb(FaBaoEnchantSlotInfo _1)
+	public static ProFaBaoEnchantSlotInfo _0024Vzb(FaBaoEnchantSlotInfo _1)
 	{
 		return new ProFaBaoEnchantSlotInfo
 		{
@@ -7688,7 +7688,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FaBaoLinbaoHandBookInfo _0024Qzb(ProFaBaoLinbaoHandbookInfo _1)
+	public static FaBaoLinbaoHandBookInfo _0024wzb(ProFaBaoLinbaoHandbookInfo _1)
 	{
 		return new FaBaoLinbaoHandBookInfo(_1.LinbaoHandBookId, _1.LinbaoId)
 		{
@@ -7696,7 +7696,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFaBaoLinbaoHandbookInfo _0024rzb(FaBaoLinbaoHandBookInfo _1)
+	public static ProFaBaoLinbaoHandbookInfo _0024Wzb(FaBaoLinbaoHandBookInfo _1)
 	{
 		return new ProFaBaoLinbaoHandbookInfo
 		{
@@ -7706,7 +7706,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FaBaoCarryInfo _0024Rzb(ProFaBaoCarryInfo _1)
+	public static FaBaoCarryInfo _0024xzb(ProFaBaoCarryInfo _1)
 	{
 		FaBaoCarryInfo faBaoCarryInfo = new FaBaoCarryInfo();
 		faBaoCarryInfo.CarryId = _1.CarryId;
@@ -7714,7 +7714,7 @@ public static class PBTransformer
 		return faBaoCarryInfo;
 	}
 
-	public static ProFaBaoCarryInfo _0024szb(FaBaoCarryInfo _1)
+	public static ProFaBaoCarryInfo _0024Xzb(FaBaoCarryInfo _1)
 	{
 		ProFaBaoCarryInfo proFaBaoCarryInfo = new ProFaBaoCarryInfo();
 		proFaBaoCarryInfo.CarryId = _1.CarryId;
@@ -7725,7 +7725,7 @@ public static class PBTransformer
 		return proFaBaoCarryInfo;
 	}
 
-	public static FaBaoInstanceInfo _0024Szb(ProFaBaoInstanceInfo _1)
+	public static FaBaoInstanceInfo _0024yzb(ProFaBaoInstanceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7738,14 +7738,14 @@ public static class PBTransformer
 		};
 		if (_1.CurLevel != null)
 		{
-			faBaoInstanceInfo.CurLevel = _0024Mzb(_1.CurLevel);
+			faBaoInstanceInfo.CurLevel = _0024szb(_1.CurLevel);
 		}
 		if (_1.SoulSlotInfos != null)
 		{
 			faBaoInstanceInfo.SoulSlotInfos = new Dictionary<int, FaBaoSoulSlotInfo>();
 			foreach (ProFaBaoSoulSlotInfo soulSlotInfo in _1.SoulSlotInfos)
 			{
-				FaBaoSoulSlotInfo faBaoSoulSlotInfo = _0024Ozb(soulSlotInfo);
+				FaBaoSoulSlotInfo faBaoSoulSlotInfo = _0024uzb(soulSlotInfo);
 				faBaoInstanceInfo.SoulSlotInfos.Add(faBaoSoulSlotInfo.SlotId, faBaoSoulSlotInfo);
 			}
 		}
@@ -7754,14 +7754,14 @@ public static class PBTransformer
 			faBaoInstanceInfo.EnchantSlotInfos = new Dictionary<int, FaBaoEnchantSlotInfo>();
 			foreach (ProFaBaoEnchantSlotInfo enchantSlotInfo in _1.EnchantSlotInfos)
 			{
-				FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024Pzb(enchantSlotInfo);
+				FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024vzb(enchantSlotInfo);
 				faBaoInstanceInfo.EnchantSlotInfos.Add(faBaoEnchantSlotInfo.SlotId, faBaoEnchantSlotInfo);
 			}
 		}
 		return faBaoInstanceInfo;
 	}
 
-	public static ProFaBaoInstanceInfo _0024tzb(FaBaoInstanceInfo _1)
+	public static ProFaBaoInstanceInfo _0024Yzb(FaBaoInstanceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7774,31 +7774,31 @@ public static class PBTransformer
 		};
 		if (_1.CurLevel != null)
 		{
-			proFaBaoInstanceInfo.CurLevel = _0024nzb(_1.CurLevel);
+			proFaBaoInstanceInfo.CurLevel = _0024Szb(_1.CurLevel);
 		}
 		if (_1.SoulSlotInfos != null)
 		{
 			foreach (FaBaoSoulSlotInfo value in _1.SoulSlotInfos.Values)
 			{
-				proFaBaoInstanceInfo.SoulSlotInfos.Add(_0024pzb(value));
+				proFaBaoInstanceInfo.SoulSlotInfos.Add(_0024Uzb(value));
 			}
 		}
 		if (_1.EnchantSlotInfos != null)
 		{
 			foreach (FaBaoEnchantSlotInfo value2 in _1.EnchantSlotInfos.Values)
 			{
-				proFaBaoInstanceInfo.EnchantSlotInfos.Add(_0024qzb(value2));
+				proFaBaoInstanceInfo.EnchantSlotInfos.Add(_0024Vzb(value2));
 			}
 		}
 		return proFaBaoInstanceInfo;
 	}
 
-	public static FaBaoModeLimitOpenInfo _0024Tzb(ProFaBaoModeLimitOpenInfo _1)
+	public static FaBaoModeLimitOpenInfo _0024zzb(ProFaBaoModeLimitOpenInfo _1)
 	{
 		return new FaBaoModeLimitOpenInfo(_1.LimitModeId, new DateTime(_1.StartDate), new DateTime(_1.EndDate), _1.SourceFrom);
 	}
 
-	public static ProFaBaoModeLimitOpenInfo _0024uzb(FaBaoModeLimitOpenInfo _1)
+	public static ProFaBaoModeLimitOpenInfo _0024Zzb(FaBaoModeLimitOpenInfo _1)
 	{
 		return new ProFaBaoModeLimitOpenInfo
 		{
@@ -7809,7 +7809,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FengShenRoundInfo _0024Uzb(ProFengShenRoundInfo _1)
+	public static FengShenRoundInfo _0024aZb(ProFengShenRoundInfo _1)
 	{
 		FengShenRoundInfo fengShenRoundInfo = new FengShenRoundInfo();
 		fengShenRoundInfo.Round = _1.Round;
@@ -7822,7 +7822,7 @@ public static class PBTransformer
 		fengShenRoundInfo.IsBattleWin = _1.IsBattleWin;
 		foreach (ProFengShenActorInfo actor in _1.Actors)
 		{
-			FengShenActorInfo fengShenActorInfo = _0024Xzb(actor);
+			FengShenActorInfo fengShenActorInfo = _0024dZb(actor);
 			fengShenRoundInfo.Actors.Add(fengShenActorInfo.CharId, fengShenActorInfo);
 		}
 		fengShenRoundInfo.SelectedFaBao.AddRange(_1.SelectedFaBao);
@@ -7835,15 +7835,15 @@ public static class PBTransformer
 			fengShenRoundInfo.LearnedPracticeNodes.Add(learnedPracticeNode);
 		}
 		fengShenRoundInfo.Gold = _1.Gold;
-		fengShenRoundInfo.DailyExtraAddGoldInfos.AddRange(_0024Yzb(_1.DailyExtraAddGoldInfos));
+		fengShenRoundInfo.DailyExtraAddGoldInfos.AddRange(_0024eZb(_1.DailyExtraAddGoldInfos));
 		if (_1.TrainingInfo != null)
 		{
-			fengShenRoundInfo.TrainingInfo = _0024Wzb(_1.TrainingInfo);
+			fengShenRoundInfo.TrainingInfo = _0024cZb(_1.TrainingInfo);
 		}
-		fengShenRoundInfo.MapEvents.AddRange(_0024DZb(_1.MapEvents));
+		fengShenRoundInfo.MapEvents.AddRange(_0024jZb(_1.MapEvents));
 		foreach (ProFengShenBattleScheduleInfo battleScheduleEvent in _1.BattleScheduleEvents)
 		{
-			FengShenBattleScheduleInfo fengShenBattleScheduleInfo = _0024Vzb(battleScheduleEvent);
+			FengShenBattleScheduleInfo fengShenBattleScheduleInfo = _0024bZb(battleScheduleEvent);
 			if (fengShenBattleScheduleInfo != null)
 			{
 				fengShenRoundInfo.BattleScheduleEvents.Add(fengShenBattleScheduleInfo);
@@ -7853,7 +7853,7 @@ public static class PBTransformer
 		return fengShenRoundInfo;
 	}
 
-	public static ProFengShenRoundInfo _0024vzb(FengShenRoundInfo _1)
+	public static ProFengShenRoundInfo _0024AZb(FengShenRoundInfo _1)
 	{
 		ProFengShenRoundInfo proFengShenRoundInfo = new ProFengShenRoundInfo();
 		proFengShenRoundInfo.Round = _1.Round;
@@ -7866,7 +7866,7 @@ public static class PBTransformer
 		proFengShenRoundInfo.IsBattleWin = _1.IsBattleWin;
 		foreach (FengShenActorInfo value in _1.Actors.Values)
 		{
-			proFengShenRoundInfo.Actors.Add(_0024yzb(value));
+			proFengShenRoundInfo.Actors.Add(_0024DZb(value));
 		}
 		proFengShenRoundInfo.SelectedFaBao.AddRange(_1.SelectedFaBao);
 		foreach (int item in _1.GainedFaBao)
@@ -7878,15 +7878,15 @@ public static class PBTransformer
 			proFengShenRoundInfo.LearnedPracticeNodes.Add(learnedPracticeNode);
 		}
 		proFengShenRoundInfo.Gold = _1.Gold;
-		proFengShenRoundInfo.DailyExtraAddGoldInfos.AddRange(_0024zzb(_1.DailyExtraAddGoldInfos));
+		proFengShenRoundInfo.DailyExtraAddGoldInfos.AddRange(_0024EZb(_1.DailyExtraAddGoldInfos));
 		if (_1.TrainingInfo != null)
 		{
-			proFengShenRoundInfo.TrainingInfo = _0024xzb(_1.TrainingInfo);
+			proFengShenRoundInfo.TrainingInfo = _0024CZb(_1.TrainingInfo);
 		}
-		proFengShenRoundInfo.MapEvents.AddRange(_0024eZb(_1.MapEvents));
+		proFengShenRoundInfo.MapEvents.AddRange(_0024JZb(_1.MapEvents));
 		foreach (FengShenBattleScheduleInfo battleScheduleEvent in _1.BattleScheduleEvents)
 		{
-			ProFengShenBattleScheduleInfo proFengShenBattleScheduleInfo = _0024wzb(battleScheduleEvent);
+			ProFengShenBattleScheduleInfo proFengShenBattleScheduleInfo = _0024BZb(battleScheduleEvent);
 			if (proFengShenBattleScheduleInfo != null)
 			{
 				proFengShenRoundInfo.BattleScheduleEvents.Add(proFengShenBattleScheduleInfo);
@@ -7896,7 +7896,7 @@ public static class PBTransformer
 		return proFengShenRoundInfo;
 	}
 
-	public static FengShenBattleScheduleInfo _0024Vzb(ProFengShenBattleScheduleInfo _1)
+	public static FengShenBattleScheduleInfo _0024bZb(ProFengShenBattleScheduleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7909,7 +7909,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFengShenBattleScheduleInfo _0024wzb(FengShenBattleScheduleInfo _1)
+	public static ProFengShenBattleScheduleInfo _0024BZb(FengShenBattleScheduleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7923,7 +7923,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FengShenTrainingInfo _0024Wzb(ProFengShenTrainingInfo _1)
+	public static FengShenTrainingInfo _0024cZb(ProFengShenTrainingInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7940,23 +7940,23 @@ public static class PBTransformer
 		}
 		foreach (ProFengShenTrainingInstructionInfo instructionInfo in _1.InstructionInfos)
 		{
-			fengShenTrainingInfo.InstructionInfos.Add(_0024Zzb(instructionInfo));
+			fengShenTrainingInfo.InstructionInfos.Add(_0024fZb(instructionInfo));
 		}
 		foreach (ProFengShenTrainingExecInstructionInfo execInstructionInfo in _1.ExecInstructionInfos)
 		{
-			fengShenTrainingInfo.ExecInstructionInfos.Add(_0024AZb(execInstructionInfo));
+			fengShenTrainingInfo.ExecInstructionInfos.Add(_0024gZb(execInstructionInfo));
 		}
 		fengShenTrainingInfo.TrainingEventCD = _1.TrainingEventCD;
 		fengShenTrainingInfo.TrainingSkillIds.AddRange(_1.TrainingBufIds);
 		fengShenTrainingInfo.UsedTrainingSkillId = _1.UsedTrainingBufId;
 		foreach (ProFengShenTrainingBufInfo eventBuf in _1.EventBufs)
 		{
-			fengShenTrainingInfo.EventEffectGroups.Add(_0024BZb(eventBuf));
+			fengShenTrainingInfo.EventEffectGroups.Add(_0024hZb(eventBuf));
 		}
 		return fengShenTrainingInfo;
 	}
 
-	public static ProFengShenTrainingInfo _0024xzb(FengShenTrainingInfo _1)
+	public static ProFengShenTrainingInfo _0024CZb(FengShenTrainingInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -7973,23 +7973,23 @@ public static class PBTransformer
 		}
 		foreach (FengShenTrainingInstructionInfo instructionInfo in _1.InstructionInfos)
 		{
-			proFengShenTrainingInfo.InstructionInfos.Add(_0024aZb(instructionInfo));
+			proFengShenTrainingInfo.InstructionInfos.Add(_0024FZb(instructionInfo));
 		}
 		foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in _1.ExecInstructionInfos)
 		{
-			proFengShenTrainingInfo.ExecInstructionInfos.Add(_0024bZb(execInstructionInfo));
+			proFengShenTrainingInfo.ExecInstructionInfos.Add(_0024GZb(execInstructionInfo));
 		}
 		proFengShenTrainingInfo.TrainingEventCD = _1.TrainingEventCD;
 		proFengShenTrainingInfo.TrainingBufIds.AddRange(_1.TrainingSkillIds);
 		proFengShenTrainingInfo.UsedTrainingBufId = _1.UsedTrainingSkillId;
 		foreach (FengShenEffectGroupInfo eventEffectGroup in _1.EventEffectGroups)
 		{
-			proFengShenTrainingInfo.EventBufs.Add(_0024cZb(eventEffectGroup));
+			proFengShenTrainingInfo.EventBufs.Add(_0024HZb(eventEffectGroup));
 		}
 		return proFengShenTrainingInfo;
 	}
 
-	public static FengShenActorInfo _0024Xzb(ProFengShenActorInfo _1)
+	public static FengShenActorInfo _0024dZb(ProFengShenActorInfo _1)
 	{
 		FengShenActorInfo fengShenActorInfo = new FengShenActorInfo();
 		fengShenActorInfo.CharId = _1.CharId;
@@ -8004,7 +8004,7 @@ public static class PBTransformer
 		return fengShenActorInfo;
 	}
 
-	public static ProFengShenActorInfo _0024yzb(FengShenActorInfo _1)
+	public static ProFengShenActorInfo _0024DZb(FengShenActorInfo _1)
 	{
 		ProFengShenActorInfo proFengShenActorInfo = new ProFengShenActorInfo();
 		proFengShenActorInfo.CharId = _1.CharId;
@@ -8019,7 +8019,7 @@ public static class PBTransformer
 		return proFengShenActorInfo;
 	}
 
-	public static IEnumerable<FengShenDailyExtraAddGoldEffectInfo> _0024Yzb(List<ProFengShenDailyExtraAddGoldEffectInfo> _1)
+	public static IEnumerable<FengShenDailyExtraAddGoldEffectInfo> _0024eZb(List<ProFengShenDailyExtraAddGoldEffectInfo> _1)
 	{
 		foreach (ProFengShenDailyExtraAddGoldEffectInfo item in _1)
 		{
@@ -8030,7 +8030,7 @@ public static class PBTransformer
 		}
 	}
 
-	public static IEnumerable<ProFengShenDailyExtraAddGoldEffectInfo> _0024zzb(List<FengShenDailyExtraAddGoldEffectInfo> _1)
+	public static IEnumerable<ProFengShenDailyExtraAddGoldEffectInfo> _0024EZb(List<FengShenDailyExtraAddGoldEffectInfo> _1)
 	{
 		foreach (FengShenDailyExtraAddGoldEffectInfo item in _1)
 		{
@@ -8041,7 +8041,7 @@ public static class PBTransformer
 		}
 	}
 
-	public static FengShenTrainingInstructionInfo _0024Zzb(ProFengShenTrainingInstructionInfo _1)
+	public static FengShenTrainingInstructionInfo _0024fZb(ProFengShenTrainingInstructionInfo _1)
 	{
 		return new FengShenTrainingInstructionInfo
 		{
@@ -8050,7 +8050,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFengShenTrainingInstructionInfo _0024aZb(FengShenTrainingInstructionInfo _1)
+	public static ProFengShenTrainingInstructionInfo _0024FZb(FengShenTrainingInstructionInfo _1)
 	{
 		return new ProFengShenTrainingInstructionInfo
 		{
@@ -8059,7 +8059,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FengShenTrainingExecInstructionInfo _0024AZb(ProFengShenTrainingExecInstructionInfo _1)
+	public static FengShenTrainingExecInstructionInfo _0024gZb(ProFengShenTrainingExecInstructionInfo _1)
 	{
 		return new FengShenTrainingExecInstructionInfo
 		{
@@ -8069,7 +8069,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFengShenTrainingExecInstructionInfo _0024bZb(FengShenTrainingExecInstructionInfo _1)
+	public static ProFengShenTrainingExecInstructionInfo _0024GZb(FengShenTrainingExecInstructionInfo _1)
 	{
 		return new ProFengShenTrainingExecInstructionInfo
 		{
@@ -8079,7 +8079,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FengShenEffectGroupInfo _0024BZb(ProFengShenTrainingBufInfo _1)
+	public static FengShenEffectGroupInfo _0024hZb(ProFengShenTrainingBufInfo _1)
 	{
 		return new FengShenEffectGroupInfo
 		{
@@ -8088,7 +8088,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFengShenTrainingBufInfo _0024cZb(FengShenEffectGroupInfo _1)
+	public static ProFengShenTrainingBufInfo _0024HZb(FengShenEffectGroupInfo _1)
 	{
 		return new ProFengShenTrainingBufInfo
 		{
@@ -8097,7 +8097,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FengShenMapEventInfo _0024CZb(ProFengShenMapEventInfo _1)
+	public static FengShenMapEventInfo _0024iZb(ProFengShenMapEventInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8111,7 +8111,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFengShenMapEventInfo _0024dZb(FengShenMapEventInfo _1)
+	public static ProFengShenMapEventInfo _0024IZb(FengShenMapEventInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8125,7 +8125,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static IEnumerable<FengShenMapEventInfo> _0024DZb(IEnumerable<ProFengShenMapEventInfo> _1)
+	public static IEnumerable<FengShenMapEventInfo> _0024jZb(IEnumerable<ProFengShenMapEventInfo> _1)
 	{
 		return _1?.Select((ProFengShenMapEventInfo proFengShenMapEventInfo) => (proFengShenMapEventInfo == null) ? null : new FengShenMapEventInfo
 		{
@@ -8135,7 +8135,7 @@ public static class PBTransformer
 		});
 	}
 
-	public static IEnumerable<ProFengShenMapEventInfo> _0024eZb(IEnumerable<FengShenMapEventInfo> _1)
+	public static IEnumerable<ProFengShenMapEventInfo> _0024JZb(IEnumerable<FengShenMapEventInfo> _1)
 	{
 		return _1?.Select((FengShenMapEventInfo fengShenMapEventInfo) => (fengShenMapEventInfo == null) ? null : new ProFengShenMapEventInfo
 		{
@@ -8145,42 +8145,42 @@ public static class PBTransformer
 		});
 	}
 
-	public static ProFixedStoreInfo _0024EZb(FixedStore _1)
+	public static ProFixedStoreInfo _0024kZb(FixedStore _1)
 	{
 		ProFixedStoreInfo proFixedStoreInfo = new ProFixedStoreInfo();
-		proFixedStoreInfo.StoreId = _1._0024hib();
-		foreach (FixedStoreItem item in _1._0024Hib())
+		proFixedStoreInfo.StoreId = _1._0024Jib();
+		foreach (FixedStoreItem item in _1._0024kib())
 		{
-			proFixedStoreInfo.FixedStoreItems.Add(_0024FZb(item));
+			proFixedStoreInfo.FixedStoreItems.Add(_0024lZb(item));
 		}
 		return proFixedStoreInfo;
 	}
 
-	public static FixedStore _0024fZb(ProFixedStoreInfo _1)
+	public static FixedStore _0024KZb(ProFixedStoreInfo _1)
 	{
 		FixedStore fixedStore = new FixedStore(_1.StoreId);
 		foreach (ProFixedStoreItemInfo fixedStoreItem2 in _1.FixedStoreItems)
 		{
-			FixedStoreItem fixedStoreItem = _0024gZb(fixedStoreItem2);
+			FixedStoreItem fixedStoreItem = _0024LZb(fixedStoreItem2);
 			if (fixedStoreItem != null)
 			{
-				fixedStore._0024Gib(fixedStoreItem);
+				fixedStore._0024jib(fixedStoreItem);
 			}
 		}
 		return fixedStore;
 	}
 
-	public static ProFixedStoreItemInfo _0024FZb(FixedStoreItem _1)
+	public static ProFixedStoreItemInfo _0024lZb(FixedStoreItem _1)
 	{
 		return new ProFixedStoreItemInfo
 		{
-			StoreItemId = _1._0024JHb(),
-			NextRefreshTime = _1._0024VHb().Ticks,
-			SellNum = _1._0024rHb()
+			StoreItemId = _1._0024mHb(),
+			NextRefreshTime = _1._0024yHb().Ticks,
+			SellNum = _1._0024THb()
 		};
 	}
 
-	public static FixedStoreItem _0024gZb(ProFixedStoreItemInfo _1)
+	public static FixedStoreItem _0024LZb(ProFixedStoreItemInfo _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(_1.StoreItemId) != null)
 		{
@@ -8189,45 +8189,45 @@ public static class PBTransformer
 		return null;
 	}
 
-	public static ProUserSocialRelationInfo _0024GZb(UserSocialRelationInfo _1)
+	public static ProUserSocialRelationInfo _0024mZb(UserSocialRelationInfo _1)
 	{
 		ProUserSocialRelationInfo proUserSocialRelationInfo = new ProUserSocialRelationInfo();
 		proUserSocialRelationInfo.Flag = (int)_1.Flag;
 		foreach (UserSummary friend in _1.Friends)
 		{
-			proUserSocialRelationInfo.Friends.Add(_0024IZb(friend));
+			proUserSocialRelationInfo.Friends.Add(_0024oZb(friend));
 		}
 		foreach (UserSummary block in _1.Blocks)
 		{
-			proUserSocialRelationInfo.Blacklist.Add(_0024IZb(block));
+			proUserSocialRelationInfo.Blacklist.Add(_0024oZb(block));
 		}
 		foreach (UserSummary invited in _1.Inviteds)
 		{
-			proUserSocialRelationInfo.Invited.Add(_0024IZb(invited));
+			proUserSocialRelationInfo.Invited.Add(_0024oZb(invited));
 		}
 		return proUserSocialRelationInfo;
 	}
 
-	public static UserSocialRelationInfo _0024hZb(ProUserSocialRelationInfo _1)
+	public static UserSocialRelationInfo _0024MZb(ProUserSocialRelationInfo _1)
 	{
 		UserSocialRelationInfo userSocialRelationInfo = new UserSocialRelationInfo();
 		userSocialRelationInfo.Flag = (FriendSocialRelationFlag)_1.Flag;
 		foreach (ProUserSummary friend in _1.Friends)
 		{
-			userSocialRelationInfo.Friends.Add(_0024jZb(friend));
+			userSocialRelationInfo.Friends.Add(_0024OZb(friend));
 		}
 		foreach (ProUserSummary item in _1.Blacklist)
 		{
-			userSocialRelationInfo.Blocks.Add(_0024jZb(item));
+			userSocialRelationInfo.Blocks.Add(_0024OZb(item));
 		}
 		foreach (ProUserSummary item2 in _1.Invited)
 		{
-			userSocialRelationInfo.Inviteds.Add(_0024jZb(item2));
+			userSocialRelationInfo.Inviteds.Add(_0024OZb(item2));
 		}
 		return userSocialRelationInfo;
 	}
 
-	public static ProRawUserSocialRelationInfo _0024HZb(RawUserSocialRelationInfo _1)
+	public static ProRawUserSocialRelationInfo _0024nZb(RawUserSocialRelationInfo _1)
 	{
 		ProRawUserSocialRelationInfo proRawUserSocialRelationInfo = new ProRawUserSocialRelationInfo();
 		proRawUserSocialRelationInfo.Flag = (int)_1.Flag;
@@ -8246,7 +8246,7 @@ public static class PBTransformer
 		return proRawUserSocialRelationInfo;
 	}
 
-	public static RawUserSocialRelationInfo _0024iZb(ProRawUserSocialRelationInfo _1)
+	public static RawUserSocialRelationInfo _0024NZb(ProRawUserSocialRelationInfo _1)
 	{
 		RawUserSocialRelationInfo rawUserSocialRelationInfo = new RawUserSocialRelationInfo();
 		rawUserSocialRelationInfo.Flag = (FriendSocialRelationFlag)_1.Flag;
@@ -8265,7 +8265,7 @@ public static class PBTransformer
 		return rawUserSocialRelationInfo;
 	}
 
-	public static ProUserSummary _0024IZb(UserSummary _1)
+	public static ProUserSummary _0024oZb(UserSummary _1)
 	{
 		if (_1 == null)
 		{
@@ -8300,7 +8300,7 @@ public static class PBTransformer
 		return proUserSummary;
 	}
 
-	public static UserSummary _0024jZb(ProUserSummary _1)
+	public static UserSummary _0024OZb(ProUserSummary _1)
 	{
 		if (_1 == null)
 		{
@@ -8331,11 +8331,11 @@ public static class PBTransformer
 		return userSummary;
 	}
 
-	public static ProTeamSummary _0024JZb(TeamSummary _1)
+	public static ProTeamSummary _0024pZb(TeamSummary _1)
 	{
 		return new ProTeamSummary
 		{
-			Summary = _0024IZb(_1.Sumamry),
+			Summary = _0024oZb(_1.Sumamry),
 			ShowCharId = _1.ShowCharId,
 			WeaponId = _1.WeaponId,
 			WeaponGrade = _1.WeaponGrade,
@@ -8343,11 +8343,11 @@ public static class PBTransformer
 		};
 	}
 
-	public static TeamSummary _0024kZb(ProTeamSummary _1)
+	public static TeamSummary _0024PZb(ProTeamSummary _1)
 	{
 		return new TeamSummary
 		{
-			Sumamry = _0024jZb(_1.Summary),
+			Sumamry = _0024OZb(_1.Summary),
 			ShowCharId = _1.ShowCharId,
 			WeaponId = _1.WeaponId,
 			WeaponGrade = _1.WeaponGrade,
@@ -8355,7 +8355,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBusinessCardInfoSet _0024KZb(BusinessCardInfoSet _1)
+	public static ProBusinessCardInfoSet _0024qZb(BusinessCardInfoSet _1)
 	{
 		ProBusinessCardInfoSet proBusinessCardInfoSet = new ProBusinessCardInfoSet();
 		proBusinessCardInfoSet.Desc = _1.Desc;
@@ -8366,7 +8366,7 @@ public static class PBTransformer
 		return proBusinessCardInfoSet;
 	}
 
-	public static BusinessCardInfoSet _0024lZb(ProBusinessCardInfoSet _1)
+	public static BusinessCardInfoSet _0024QZb(ProBusinessCardInfoSet _1)
 	{
 		BusinessCardInfoSet businessCardInfoSet = new BusinessCardInfoSet();
 		businessCardInfoSet.Desc = _1.Desc;
@@ -8377,27 +8377,27 @@ public static class PBTransformer
 		return businessCardInfoSet;
 	}
 
-	public static ProPlayerDetailInfo _0024LZb(PlayerBusinessCardInfo _1)
+	public static ProPlayerDetailInfo _0024rZb(PlayerBusinessCardInfo _1)
 	{
 		ProPlayerDetailInfo proPlayerDetailInfo = new ProPlayerDetailInfo
 		{
 			BattlePower = _1.BattlePower,
-			CardInfoSet = _0024KZb(_1.CardInfoSet),
+			CardInfoSet = _0024qZb(_1.CardInfoSet),
 			RiftStars = _1.RiftStars,
 			RiftAchievementCount = _1.RiftAchievementCount,
 			MissionAchievementCount = _1.MissionAchievementCount
 		};
 		foreach (CharSimplestInfo character in _1.Characters)
 		{
-			proPlayerDetailInfo.Characters.Add(_0024JXb(character));
+			proPlayerDetailInfo.Characters.Add(_0024pXb(character));
 		}
 		foreach (KeyValuePair<BusinessCardDisPlayCharacterSite, CharSimplestInfo> item in _1.DisplayCharacterDic)
 		{
-			proPlayerDetailInfo.Site2DisplayCharacterMap.Add((int)item.Key, _0024JXb(item.Value));
+			proPlayerDetailInfo.Site2DisplayCharacterMap.Add((int)item.Key, _0024pXb(item.Value));
 		}
 		foreach (PeakArenaInfo peakArenaInfo in _1.PeakArenaInfos)
 		{
-			proPlayerDetailInfo.PeakArenaInfos.Add(_0024mZb(peakArenaInfo));
+			proPlayerDetailInfo.PeakArenaInfos.Add(_0024RZb(peakArenaInfo));
 		}
 		proPlayerDetailInfo.SelectedPeakArenaIndex = _1.SelectedPeakArenaIndex;
 		foreach (KeyValuePair<int, DateTime> equipBadge in _1.EquipBadges)
@@ -8413,7 +8413,7 @@ public static class PBTransformer
 		return proPlayerDetailInfo;
 	}
 
-	public static ProPeakArenaInfo _0024mZb(PeakArenaInfo _1)
+	public static ProPeakArenaInfo _0024RZb(PeakArenaInfo _1)
 	{
 		return new ProPeakArenaInfo
 		{
@@ -8425,7 +8425,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaInfo _0024MZb(ProPeakArenaInfo _1)
+	public static PeakArenaInfo _0024sZb(ProPeakArenaInfo _1)
 	{
 		return new PeakArenaInfo
 		{
@@ -8437,27 +8437,27 @@ public static class PBTransformer
 		};
 	}
 
-	public static PlayerBusinessCardInfo _0024nZb(ProPlayerDetailInfo _1)
+	public static PlayerBusinessCardInfo _0024SZb(ProPlayerDetailInfo _1)
 	{
 		PlayerBusinessCardInfo playerBusinessCardInfo = new PlayerBusinessCardInfo
 		{
 			BattlePower = _1.BattlePower,
-			CardInfoSet = _0024lZb(_1.CardInfoSet),
+			CardInfoSet = _0024QZb(_1.CardInfoSet),
 			RiftStars = _1.RiftStars,
 			RiftAchievementCount = _1.RiftAchievementCount,
 			MissionAchievementCount = _1.MissionAchievementCount
 		};
 		foreach (ProCharSimplestInfo character in _1.Characters)
 		{
-			playerBusinessCardInfo.Characters.Add(_0024jXb(character));
+			playerBusinessCardInfo.Characters.Add(_0024OXb(character));
 		}
 		foreach (KeyValuePair<int, ProCharSimplestInfo> item in _1.Site2DisplayCharacterMap)
 		{
-			playerBusinessCardInfo.DisplayCharacterDic.Add((BusinessCardDisPlayCharacterSite)item.Key, _0024jXb(item.Value));
+			playerBusinessCardInfo.DisplayCharacterDic.Add((BusinessCardDisPlayCharacterSite)item.Key, _0024OXb(item.Value));
 		}
 		foreach (ProPeakArenaInfo peakArenaInfo in _1.PeakArenaInfos)
 		{
-			playerBusinessCardInfo.PeakArenaInfos.Add(_0024MZb(peakArenaInfo));
+			playerBusinessCardInfo.PeakArenaInfos.Add(_0024sZb(peakArenaInfo));
 		}
 		playerBusinessCardInfo.SelectedPeakArenaIndex = _1.SelectedPeakArenaIndex;
 		playerBusinessCardInfo.EquipBadges.Clear();
@@ -8470,25 +8470,25 @@ public static class PBTransformer
 		return playerBusinessCardInfo;
 	}
 
-	public static ProBusinessCard _0024NZb(BusinessCard _1)
+	public static ProBusinessCard _0024tZb(BusinessCard _1)
 	{
 		return new ProBusinessCard
 		{
-			Summary = _0024IZb(_1.Summary),
-			DetailInfo = _0024LZb(_1.CardInfo)
+			Summary = _0024oZb(_1.Summary),
+			DetailInfo = _0024rZb(_1.CardInfo)
 		};
 	}
 
-	public static BusinessCard _0024oZb(ProBusinessCard _1)
+	public static BusinessCard _0024TZb(ProBusinessCard _1)
 	{
 		return new BusinessCard
 		{
-			Summary = _0024jZb(_1.Summary),
-			CardInfo = _0024nZb(_1.DetailInfo)
+			Summary = _0024OZb(_1.Summary),
+			CardInfo = _0024SZb(_1.DetailInfo)
 		};
 	}
 
-	public static ProCoupletsInfo _0024OZb(CoupletsInfo _1)
+	public static ProCoupletsInfo _0024uZb(CoupletsInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8506,7 +8506,7 @@ public static class PBTransformer
 		return proCoupletsInfo;
 	}
 
-	public static CoupletsInfo _0024pZb(ProCoupletsInfo _1)
+	public static CoupletsInfo _0024UZb(ProCoupletsInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8522,7 +8522,7 @@ public static class PBTransformer
 		return coupletsInfo;
 	}
 
-	public static ProReceiveWordInfo _0024PZb(ReceiveWordInfo _1)
+	public static ProReceiveWordInfo _0024vZb(ReceiveWordInfo _1)
 	{
 		return new ProReceiveWordInfo
 		{
@@ -8532,7 +8532,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ReceiveWordInfo _0024qZb(ProReceiveWordInfo _1)
+	public static ReceiveWordInfo _0024VZb(ProReceiveWordInfo _1)
 	{
 		return new ReceiveWordInfo
 		{
@@ -8542,31 +8542,31 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProAskWordInfo _0024QZb(AskWordInfo _1)
+	public static ProAskWordInfo _0024wZb(AskWordInfo _1)
 	{
 		ProAskWordInfo proAskWordInfo = new ProAskWordInfo();
 		proAskWordInfo.PlayerUserId = _1.m_playerUserId;
 		proAskWordInfo.AskWordId = _1.m_askWordId;
 		if (_1.m_userSummary != null)
 		{
-			proAskWordInfo.UserSummary = _0024IZb(_1.m_userSummary);
+			proAskWordInfo.UserSummary = _0024oZb(_1.m_userSummary);
 		}
 		return proAskWordInfo;
 	}
 
-	public static AskWordInfo _0024rZb(ProAskWordInfo _1)
+	public static AskWordInfo _0024WZb(ProAskWordInfo _1)
 	{
 		AskWordInfo askWordInfo = new AskWordInfo();
 		askWordInfo.m_playerUserId = _1.PlayerUserId;
 		askWordInfo.m_askWordId = _1.AskWordId;
 		if (_1.UserSummary != null)
 		{
-			askWordInfo.m_userSummary = _0024jZb(_1.UserSummary);
+			askWordInfo.m_userSummary = _0024OZb(_1.UserSummary);
 		}
 		return askWordInfo;
 	}
 
-	public static ProWordsAuspiciousInfo _0024RZb(WordsAuspiciousInfo _1)
+	public static ProWordsAuspiciousInfo _0024xZb(WordsAuspiciousInfo _1)
 	{
 		ProWordsAuspiciousInfo proWordsAuspiciousInfo = new ProWordsAuspiciousInfo();
 		foreach (KeyValuePair<int, int> item in _1.m_wordId2CountDic)
@@ -8575,14 +8575,14 @@ public static class PBTransformer
 		}
 		proWordsAuspiciousInfo.ActivityId = _1.m_activityId;
 		proWordsAuspiciousInfo.Friend4PlayerGiveWordList.AddRange(_1.m_friend4PlayerGiveWordList);
-		proWordsAuspiciousInfo.ProcessingCoupletsInfo = _0024OZb(_1.m_processingCoupletsInfo);
+		proWordsAuspiciousInfo.ProcessingCoupletsInfo = _0024uZb(_1.m_processingCoupletsInfo);
 		proWordsAuspiciousInfo.CompletedCoupletsList.AddRange(_1.m_completedCoupletsList);
 		proWordsAuspiciousInfo.WordConfirmCount = _1.m_wordConfirmCount;
 		proWordsAuspiciousInfo.ReceiveWordFromSystemList.AddRange(_1.m_receiveWordFromSystemList);
 		return proWordsAuspiciousInfo;
 	}
 
-	public static WordsAuspiciousInfo _0024sZb(ProWordsAuspiciousInfo _1)
+	public static WordsAuspiciousInfo _0024XZb(ProWordsAuspiciousInfo _1)
 	{
 		WordsAuspiciousInfo wordsAuspiciousInfo = new WordsAuspiciousInfo();
 		if (_1.WordId2CountMap != null)
@@ -8593,7 +8593,7 @@ public static class PBTransformer
 			}
 		}
 		wordsAuspiciousInfo.m_activityId = _1.ActivityId;
-		wordsAuspiciousInfo.m_processingCoupletsInfo = _0024pZb(_1.ProcessingCoupletsInfo);
+		wordsAuspiciousInfo.m_processingCoupletsInfo = _0024UZb(_1.ProcessingCoupletsInfo);
 		wordsAuspiciousInfo.m_completedCoupletsList.AddRange(_1.CompletedCoupletsList);
 		wordsAuspiciousInfo.m_friend4PlayerGiveWordList.AddRange(_1.Friend4PlayerGiveWordList);
 		wordsAuspiciousInfo.m_wordConfirmCount = _1.WordConfirmCount;
@@ -8601,7 +8601,7 @@ public static class PBTransformer
 		return wordsAuspiciousInfo;
 	}
 
-	public static ProFriendAidCharSimpleInfo _0024SZb(FriendAidCharSimpleInfo _1)
+	public static ProFriendAidCharSimpleInfo _0024yZb(FriendAidCharSimpleInfo _1)
 	{
 		return new ProFriendAidCharSimpleInfo
 		{
@@ -8610,12 +8610,12 @@ public static class PBTransformer
 			IsFriend = _1.IsFriend,
 			LogoutTime = _1.LogoutTime.Ticks,
 			Online = _1.Online,
-			CharSimpleInfo = _0024IXb(_1.CharSimpleInfo),
+			CharSimpleInfo = _0024oXb(_1.CharSimpleInfo),
 			EquipTitleId = _1.EquipTitleId
 		};
 	}
 
-	public static FriendAidCharSimpleInfo _0024tZb(ProFriendAidCharSimpleInfo _1)
+	public static FriendAidCharSimpleInfo _0024YZb(ProFriendAidCharSimpleInfo _1)
 	{
 		FriendAidCharSimpleInfo friendAidCharSimpleInfo = new FriendAidCharSimpleInfo
 		{
@@ -8624,7 +8624,7 @@ public static class PBTransformer
 			IsFriend = _1.IsFriend,
 			LogoutTime = new DateTime(_1.LogoutTime),
 			Online = _1.Online,
-			CharSimpleInfo = _0024iXb(_1.CharSimpleInfo),
+			CharSimpleInfo = _0024NXb(_1.CharSimpleInfo),
 			EquipTitleId = _1.EquipTitleId
 		};
 		if (friendAidCharSimpleInfo.CharSimpleInfo != null)
@@ -8635,7 +8635,7 @@ public static class PBTransformer
 		return friendAidCharSimpleInfo;
 	}
 
-	public static ProFundInfo _0024TZb(FundInfo _1)
+	public static ProFundInfo _0024zZb(FundInfo _1)
 	{
 		ProFundInfo proFundInfo = new ProFundInfo();
 		proFundInfo.Id = _1.Id;
@@ -8648,7 +8648,7 @@ public static class PBTransformer
 		return proFundInfo;
 	}
 
-	public static FundInfo _0024uZb(ProFundInfo _1)
+	public static FundInfo _0024ZZb(ProFundInfo _1)
 	{
 		FundInfo fundInfo = new FundInfo();
 		fundInfo.Id = _1.Id;
@@ -8661,7 +8661,7 @@ public static class PBTransformer
 		return fundInfo;
 	}
 
-	public static ProGDTribulationEntryInfo _0024UZb(GDTribulationEntryInfo _1)
+	public static ProGDTribulationEntryInfo _0024aaB(GDTribulationEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8672,7 +8672,7 @@ public static class PBTransformer
 		proGDTribulationEntryInfo.ResidentConverted = _1.ResidentConverted;
 		foreach (KeyValuePair<int, GDTribulationLevelInfo> levelInfo in _1.LevelInfos)
 		{
-			ProGDTribulationLevelInfo proGDTribulationLevelInfo = _0024VZb(levelInfo.Value);
+			ProGDTribulationLevelInfo proGDTribulationLevelInfo = _0024baB(levelInfo.Value);
 			if (proGDTribulationLevelInfo != null)
 			{
 				proGDTribulationEntryInfo.LevelInfos.Add(proGDTribulationLevelInfo);
@@ -8682,7 +8682,7 @@ public static class PBTransformer
 		proGDTribulationEntryInfo.BossBattleGetCreditStage = _1.BossBattleGetCreditStage;
 		foreach (KeyValuePair<int, GDTribulationSPCharInfo> sPCharInfo in _1.SPCharInfos)
 		{
-			ProGDTribulationSPCharInfo proGDTribulationSPCharInfo = _0024WZb(sPCharInfo.Value);
+			ProGDTribulationSPCharInfo proGDTribulationSPCharInfo = _0024caB(sPCharInfo.Value);
 			if (proGDTribulationSPCharInfo != null)
 			{
 				proGDTribulationEntryInfo.SPCharInfos.Add(proGDTribulationSPCharInfo);
@@ -8708,7 +8708,7 @@ public static class PBTransformer
 		return proGDTribulationEntryInfo;
 	}
 
-	public static GDTribulationEntryInfo _0024vZb(ProGDTribulationEntryInfo _1)
+	public static GDTribulationEntryInfo _0024AaB(ProGDTribulationEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8718,7 +8718,7 @@ public static class PBTransformer
 		gDTribulationEntryInfo.ResidentConverted = _1.ResidentConverted;
 		foreach (ProGDTribulationLevelInfo levelInfo in _1.LevelInfos)
 		{
-			GDTribulationLevelInfo gDTribulationLevelInfo = _0024wZb(levelInfo);
+			GDTribulationLevelInfo gDTribulationLevelInfo = _0024BaB(levelInfo);
 			if (gDTribulationLevelInfo != null)
 			{
 				gDTribulationEntryInfo.LevelInfos.set_Item(gDTribulationLevelInfo.LevelID, gDTribulationLevelInfo);
@@ -8728,7 +8728,7 @@ public static class PBTransformer
 		gDTribulationEntryInfo.BossBattleGetCreditStage = _1.BossBattleGetCreditStage;
 		foreach (ProGDTribulationSPCharInfo sPCharInfo in _1.SPCharInfos)
 		{
-			GDTribulationSPCharInfo gDTribulationSPCharInfo = _0024xZb(sPCharInfo);
+			GDTribulationSPCharInfo gDTribulationSPCharInfo = _0024CaB(sPCharInfo);
 			if (gDTribulationSPCharInfo != null)
 			{
 				gDTribulationEntryInfo.SPCharInfos.set_Item(gDTribulationSPCharInfo.CharId, gDTribulationSPCharInfo);
@@ -8749,7 +8749,7 @@ public static class PBTransformer
 		return gDTribulationEntryInfo;
 	}
 
-	public static ProGDTribulationLevelInfo _0024VZb(GDTribulationLevelInfo _1)
+	public static ProGDTribulationLevelInfo _0024baB(GDTribulationLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8767,7 +8767,7 @@ public static class PBTransformer
 		}
 		foreach (GDTribulationBattleRecordInfo battleRecordInfo in _1.BattleRecordInfos)
 		{
-			ProGDTribulationBattleRecordInfo proGDTribulationBattleRecordInfo = _0024XZb(battleRecordInfo);
+			ProGDTribulationBattleRecordInfo proGDTribulationBattleRecordInfo = _0024daB(battleRecordInfo);
 			if (proGDTribulationBattleRecordInfo != null)
 			{
 				proGDTribulationLevelInfo.BattleRecordInfos.Add(proGDTribulationBattleRecordInfo);
@@ -8776,7 +8776,7 @@ public static class PBTransformer
 		return proGDTribulationLevelInfo;
 	}
 
-	public static GDTribulationLevelInfo _0024wZb(ProGDTribulationLevelInfo _1)
+	public static GDTribulationLevelInfo _0024BaB(ProGDTribulationLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8790,7 +8790,7 @@ public static class PBTransformer
 		}
 		foreach (ProGDTribulationBattleRecordInfo battleRecordInfo in _1.BattleRecordInfos)
 		{
-			GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo = _0024yZb(battleRecordInfo);
+			GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo = _0024DaB(battleRecordInfo);
 			if (gDTribulationBattleRecordInfo != null)
 			{
 				gDTribulationLevelInfo.BattleRecordInfos.Add(gDTribulationBattleRecordInfo);
@@ -8799,7 +8799,7 @@ public static class PBTransformer
 		return gDTribulationLevelInfo;
 	}
 
-	public static ProGDTribulationSPCharInfo _0024WZb(GDTribulationSPCharInfo _1)
+	public static ProGDTribulationSPCharInfo _0024caB(GDTribulationSPCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8814,7 +8814,7 @@ public static class PBTransformer
 		return proGDTribulationSPCharInfo;
 	}
 
-	public static GDTribulationSPCharInfo _0024xZb(ProGDTribulationSPCharInfo _1)
+	public static GDTribulationSPCharInfo _0024CaB(ProGDTribulationSPCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8828,7 +8828,7 @@ public static class PBTransformer
 		return gDTribulationSPCharInfo;
 	}
 
-	public static ProGDTribulationBattleRecordInfo _0024XZb(GDTribulationBattleRecordInfo _1)
+	public static ProGDTribulationBattleRecordInfo _0024daB(GDTribulationBattleRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8837,7 +8837,7 @@ public static class PBTransformer
 		ProGDTribulationBattleRecordInfo proGDTribulationBattleRecordInfo = new ProGDTribulationBattleRecordInfo();
 		foreach (CharSimpleInfo charInfo in _1.CharInfos)
 		{
-			ProCharSimpleInfo proCharSimpleInfo = _0024IXb(charInfo);
+			ProCharSimpleInfo proCharSimpleInfo = _0024oXb(charInfo);
 			if (proCharSimpleInfo != null)
 			{
 				proGDTribulationBattleRecordInfo.CharInfos.Add(proCharSimpleInfo);
@@ -8845,7 +8845,7 @@ public static class PBTransformer
 		}
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem reInforceSkill in _1.ReInforceSkills)
 		{
-			ProPlayerTeamBattleFormationReInforceItem proPlayerTeamBattleFormationReInforceItem = _0024nwb(reInforceSkill);
+			ProPlayerTeamBattleFormationReInforceItem proPlayerTeamBattleFormationReInforceItem = _0024Swb(reInforceSkill);
 			if (proPlayerTeamBattleFormationReInforceItem != null)
 			{
 				proGDTribulationBattleRecordInfo.ReInforceSkills.Add(proPlayerTeamBattleFormationReInforceItem);
@@ -8865,7 +8865,7 @@ public static class PBTransformer
 		return proGDTribulationBattleRecordInfo;
 	}
 
-	public static GDTribulationBattleRecordInfo _0024yZb(ProGDTribulationBattleRecordInfo _1)
+	public static GDTribulationBattleRecordInfo _0024DaB(ProGDTribulationBattleRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8874,7 +8874,7 @@ public static class PBTransformer
 		GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo = new GDTribulationBattleRecordInfo();
 		foreach (ProCharSimpleInfo charInfo in _1.CharInfos)
 		{
-			CharSimpleInfo charSimpleInfo = _0024iXb(charInfo);
+			CharSimpleInfo charSimpleInfo = _0024NXb(charInfo);
 			if (charSimpleInfo != null)
 			{
 				gDTribulationBattleRecordInfo.CharInfos.Add(charSimpleInfo);
@@ -8882,7 +8882,7 @@ public static class PBTransformer
 		}
 		foreach (ProPlayerTeamBattleFormationReInforceItem reInforceSkill in _1.ReInforceSkills)
 		{
-			PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem = _0024Mwb(reInforceSkill);
+			PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem = _0024swb(reInforceSkill);
 			if (reInforceItem != null)
 			{
 				gDTribulationBattleRecordInfo.ReInforceSkills.Add(reInforceItem);
@@ -8899,7 +8899,7 @@ public static class PBTransformer
 		return gDTribulationBattleRecordInfo;
 	}
 
-	public static BattleRecordGDTribulationExtraInfo _0024YZb(ProBattleRecordGDTribulationExtraInfo _1)
+	public static BattleRecordGDTribulationExtraInfo _0024eaB(ProBattleRecordGDTribulationExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8913,7 +8913,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBattleRecordGDTribulationExtraInfo _0024zZb(BattleRecordGDTribulationExtraInfo _1)
+	public static ProBattleRecordGDTribulationExtraInfo _0024EaB(BattleRecordGDTribulationExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8927,7 +8927,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGDTribulationBossBattleCompletedInfo _0024ZZb(GDTribulationBossBattleCompletedInfo _1)
+	public static ProGDTribulationBossBattleCompletedInfo _0024faB(GDTribulationBossBattleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -8945,7 +8945,7 @@ public static class PBTransformer
 			proGDTribulationLevelSampleInfo.LevelID = levelRecordInfo.Key;
 			foreach (GDTribulationBattleRecordInfo item in value)
 			{
-				ProGDTribulationBattleRecordInfo proGDTribulationBattleRecordInfo = _0024XZb(item);
+				ProGDTribulationBattleRecordInfo proGDTribulationBattleRecordInfo = _0024daB(item);
 				if (proGDTribulationBattleRecordInfo != null)
 				{
 					proGDTribulationLevelSampleInfo.BattleRecordInfos.Add(proGDTribulationBattleRecordInfo);
@@ -8959,7 +8959,7 @@ public static class PBTransformer
 		return proGDTribulationBossBattleCompletedInfo;
 	}
 
-	public static GDTribulationBossBattleCompletedInfo _0024aaB(ProGDTribulationBossBattleCompletedInfo _1, int _1, string _1)
+	public static GDTribulationBossBattleCompletedInfo _0024FaB(ProGDTribulationBossBattleCompletedInfo _1, int _1, string _1)
 	{
 		if (_1 == null)
 		{
@@ -8977,7 +8977,7 @@ public static class PBTransformer
 			List<GDTribulationBattleRecordInfo> list = new List<GDTribulationBattleRecordInfo>();
 			foreach (ProGDTribulationBattleRecordInfo battleRecordInfo in levelRecordInfo.BattleRecordInfos)
 			{
-				GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo = _0024yZb(battleRecordInfo);
+				GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo = _0024DaB(battleRecordInfo);
 				if (gDTribulationBattleRecordInfo != null)
 				{
 					list.Add(gDTribulationBattleRecordInfo);
@@ -8991,7 +8991,7 @@ public static class PBTransformer
 		return gDTribulationBossBattleCompletedInfo;
 	}
 
-	public static GDTribulationChallengeActInfo _0024AaB(ProGDTribulationChallengeActInfo _1)
+	public static GDTribulationChallengeActInfo _0024gaB(ProGDTribulationChallengeActInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -9005,7 +9005,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGDTribulationChallengeActInfo _0024baB(GDTribulationChallengeActInfo _1)
+	public static ProGDTribulationChallengeActInfo _0024GaB(GDTribulationChallengeActInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -9019,19 +9019,19 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGameSessionInitInfo _0024BaB(GameSessionInitInfo _1, bool _1 = false)
+	public static ProGameSessionInitInfo _0024haB(GameSessionInitInfo _1, bool _1 = false)
 	{
 		ProGameSessionInitInfo proGameSessionInitInfo = new ProGameSessionInitInfo();
 		proGameSessionInitInfo.BattleType = (int)_1.BattleType;
 		proGameSessionInitInfo.BattleParams.AddRange(_1.BattleParams);
 		proGameSessionInitInfo.BattleSceneId = _1.BattleSceneId;
 		proGameSessionInitInfo.BattleRandomSeed = _1.BattleRandomSeed;
-		proGameSessionInitInfo.FormationInfos.AddRange(_0024Fwb(_1.Formations));
-		proGameSessionInitInfo.ControllerInfos.AddRange(_0024DaB(_1.ControllerInfos, _1));
+		proGameSessionInitInfo.FormationInfos.AddRange(_0024lwb(_1.Formations));
+		proGameSessionInitInfo.ControllerInfos.AddRange(_0024jaB(_1.ControllerInfos, _1));
 		proGameSessionInitInfo.PublicBoxPlayerCount = _1.PublicBoxPlayerCount;
 		foreach (PlayerEnvironmentInfo playerEnvInfo in _1.PlayerEnvInfos)
 		{
-			proGameSessionInitInfo.PlayerEnvInfos.Add(_0024wwb(playerEnvInfo));
+			proGameSessionInitInfo.PlayerEnvInfos.Add(_0024BWb(playerEnvInfo));
 		}
 		proGameSessionInitInfo.TeamType = (int)_1.TeamType;
 		proGameSessionInitInfo.TeamId = _1.TeamId;
@@ -9053,19 +9053,19 @@ public static class PBTransformer
 		return proGameSessionInitInfo;
 	}
 
-	public static GameSessionInitInfo _0024caB(ProGameSessionInitInfo _1)
+	public static GameSessionInitInfo _0024HaB(ProGameSessionInitInfo _1)
 	{
 		GameSessionInitInfo gameSessionInitInfo = new GameSessionInitInfo();
 		gameSessionInitInfo.BattleType = (BattleType)_1.BattleType;
 		gameSessionInitInfo.BattleParams.AddRange(_1.BattleParams);
 		gameSessionInitInfo.BattleSceneId = _1.BattleSceneId;
 		gameSessionInitInfo.BattleRandomSeed = _1.BattleRandomSeed;
-		gameSessionInitInfo.Formations = _0024fwb(_1.FormationInfos);
-		gameSessionInitInfo.ControllerInfos = _0024eaB(_1.ControllerInfos);
+		gameSessionInitInfo.Formations = _0024Kwb(_1.FormationInfos);
+		gameSessionInitInfo.ControllerInfos = _0024JaB(_1.ControllerInfos);
 		gameSessionInitInfo.PlayerEnvInfos = new List<PlayerEnvironmentInfo>();
 		foreach (ProPlayerEnvironmentInfo playerEnvInfo in _1.PlayerEnvInfos)
 		{
-			gameSessionInitInfo.PlayerEnvInfos.Add(_0024Wwb(playerEnvInfo));
+			gameSessionInitInfo.PlayerEnvInfos.Add(_0024cWb(playerEnvInfo));
 		}
 		gameSessionInitInfo.TeamType = (TeamType)_1.TeamType;
 		gameSessionInitInfo.TeamId = _1.TeamId;
@@ -9087,7 +9087,7 @@ public static class PBTransformer
 		return gameSessionInitInfo;
 	}
 
-	public static ProGameSessionControllerBasicInfo _0024CaB(GameSessionControllerBasicInfo _1)
+	public static ProGameSessionControllerBasicInfo _0024iaB(GameSessionControllerBasicInfo _1)
 	{
 		return new ProGameSessionControllerBasicInfo
 		{
@@ -9102,7 +9102,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static GameSessionControllerBasicInfo _0024daB(ProGameSessionControllerBasicInfo _1)
+	public static GameSessionControllerBasicInfo _0024IaB(ProGameSessionControllerBasicInfo _1)
 	{
 		return new GameSessionControllerBasicInfo
 		{
@@ -9117,30 +9117,30 @@ public static class PBTransformer
 		};
 	}
 
-	public static IEnumerable<ProGameSessionControllerInfo> _0024DaB(IEnumerable<GameSessionControllerInfo> _1, bool _1)
+	public static IEnumerable<ProGameSessionControllerInfo> _0024jaB(IEnumerable<GameSessionControllerInfo> _1, bool _1)
 	{
 		List<ProGameSessionControllerInfo> list = new List<ProGameSessionControllerInfo>(_1.Count());
 		foreach (GameSessionControllerInfo item in _1)
 		{
-			list.Add(_0024EaB(item, _1));
+			list.Add(_0024kaB(item, _1));
 		}
 		return list;
 	}
 
-	public static List<GameSessionControllerInfo> _0024eaB(IEnumerable<ProGameSessionControllerInfo> _1)
+	public static List<GameSessionControllerInfo> _0024JaB(IEnumerable<ProGameSessionControllerInfo> _1)
 	{
 		List<GameSessionControllerInfo> list = new List<GameSessionControllerInfo>(_1.Count());
 		foreach (ProGameSessionControllerInfo item in _1)
 		{
-			list.Add(_0024faB(item));
+			list.Add(_0024KaB(item));
 		}
 		return list;
 	}
 
-	public static ProGameSessionControllerInfo _0024EaB(GameSessionControllerInfo _1, bool _1)
+	public static ProGameSessionControllerInfo _0024kaB(GameSessionControllerInfo _1, bool _1)
 	{
 		ProGameSessionControllerInfo proGameSessionControllerInfo = new ProGameSessionControllerInfo();
-		proGameSessionControllerInfo.BasicInfo = _0024CaB(_1.BasicInfo);
+		proGameSessionControllerInfo.BasicInfo = _0024iaB(_1.BasicInfo);
 		proGameSessionControllerInfo.ExtraInfoType = _1.ExtraInfoType;
 		if (_1.ExtraInfoType == 1)
 		{
@@ -9162,35 +9162,35 @@ public static class PBTransformer
 			{
 				rawPeakArenaExtraInfo.SelfPlayerBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo.SelfPlayerBox.Add(_0024pwb(charInstanceInfo));
+					proExtraInfo.SelfPlayerBox.Add(_0024Uwb(charInstanceInfo));
 				});
 				rawPeakArenaExtraInfo.PublicPlayerBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo.PublicPlayerBox.Add(_0024pwb(charInstanceInfo));
+					proExtraInfo.PublicPlayerBox.Add(_0024Uwb(charInstanceInfo));
 				});
 				rawPeakArenaExtraInfo.PrepareTeamBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo.PrepareTeamBox.Add(_0024pwb(charInstanceInfo));
+					proExtraInfo.PrepareTeamBox.Add(_0024Uwb(charInstanceInfo));
 				});
 			}
 			else
 			{
 				rawPeakArenaExtraInfo.SelfPlayerBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo.SelfPlayerBox.Add(_0024Owb(charInstanceInfo));
+					proExtraInfo.SelfPlayerBox.Add(_0024uwb(charInstanceInfo));
 				});
 				rawPeakArenaExtraInfo.PublicPlayerBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo.PublicPlayerBox.Add(_0024Owb(charInstanceInfo));
+					proExtraInfo.PublicPlayerBox.Add(_0024uwb(charInstanceInfo));
 				});
 				rawPeakArenaExtraInfo.PrepareTeamBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo.PrepareTeamBox.Add(_0024Owb(charInstanceInfo));
+					proExtraInfo.PrepareTeamBox.Add(_0024uwb(charInstanceInfo));
 				});
 			}
 			rawPeakArenaExtraInfo.AllPublicPlayerBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 			{
-				proExtraInfo.AllPublicPlayerBox.Add(_0024Owb(charInstanceInfo));
+				proExtraInfo.AllPublicPlayerBox.Add(_0024uwb(charInstanceInfo));
 			});
 			proExtraInfo.InitSelfCharIds.AddRange(rawPeakArenaExtraInfo.InitSelfCharIds);
 			proExtraInfo.InitPublicCharIds.AddRange(rawPeakArenaExtraInfo.InitPublicCharIds);
@@ -9212,14 +9212,14 @@ public static class PBTransformer
 			{
 				rawPeakArenaLobbyExtraInfo.SelfPlayerBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo2.SelfPlayerBox.Add(_0024pwb(charInstanceInfo));
+					proExtraInfo2.SelfPlayerBox.Add(_0024Uwb(charInstanceInfo));
 				});
 			}
 			else
 			{
 				rawPeakArenaLobbyExtraInfo.SelfPlayerBox.ForEach((CharInstanceInfo charInstanceInfo) =>
 				{
-					proExtraInfo2.SelfPlayerBox.Add(_0024Owb(charInstanceInfo));
+					proExtraInfo2.SelfPlayerBox.Add(_0024uwb(charInstanceInfo));
 				});
 			}
 			if (rawPeakArenaLobbyExtraInfo.IgnoreCharIds != null)
@@ -9231,14 +9231,14 @@ public static class PBTransformer
 		return proGameSessionControllerInfo;
 	}
 
-	public static GameSessionControllerInfo _0024faB(ProGameSessionControllerInfo _1)
+	public static GameSessionControllerInfo _0024KaB(ProGameSessionControllerInfo _1)
 	{
 		GameSessionControllerInfo gameSessionControllerInfo = new GameSessionControllerInfo();
-		gameSessionControllerInfo.BasicInfo = _0024daB(_1.BasicInfo);
+		gameSessionControllerInfo.BasicInfo = _0024IaB(_1.BasicInfo);
 		gameSessionControllerInfo.ExtraInfoType = _1.ExtraInfoType;
 		if (gameSessionControllerInfo.ExtraInfoType == 1)
 		{
-			ProRawPeakArenaExtraInfo proRawPeakArenaExtraInfo = _0024VVb<ProRawPeakArenaExtraInfo>(_1.ExtraInfo);
+			ProRawPeakArenaExtraInfo proRawPeakArenaExtraInfo = _0024awb<ProRawPeakArenaExtraInfo>(_1.ExtraInfo);
 			RawPeakArenaExtraInfo extraInfo = new RawPeakArenaExtraInfo
 			{
 				Rank = proRawPeakArenaExtraInfo.Rank,
@@ -9251,19 +9251,19 @@ public static class PBTransformer
 			extraInfo.AchieveTagIds.AddRange(proRawPeakArenaExtraInfo.AchieveTagIds);
 			proRawPeakArenaExtraInfo.SelfPlayerBox.ForEach((ProCharInstanceInfo proCharInstanceInfo) =>
 			{
-				extraInfo.SelfPlayerBox.Add(_0024Pwb(proCharInstanceInfo));
+				extraInfo.SelfPlayerBox.Add(_0024vwb(proCharInstanceInfo));
 			});
 			proRawPeakArenaExtraInfo.PublicPlayerBox.ForEach((ProCharInstanceInfo proCharInstanceInfo) =>
 			{
-				extraInfo.PublicPlayerBox.Add(_0024Pwb(proCharInstanceInfo));
+				extraInfo.PublicPlayerBox.Add(_0024vwb(proCharInstanceInfo));
 			});
 			proRawPeakArenaExtraInfo.PrepareTeamBox.ForEach((ProCharInstanceInfo proCharInstanceInfo) =>
 			{
-				extraInfo.PrepareTeamBox.Add(_0024Pwb(proCharInstanceInfo));
+				extraInfo.PrepareTeamBox.Add(_0024vwb(proCharInstanceInfo));
 			});
 			proRawPeakArenaExtraInfo.AllPublicPlayerBox.ForEach((ProCharInstanceInfo proCharInstanceInfo) =>
 			{
-				extraInfo.AllPublicPlayerBox.Add(_0024Pwb(proCharInstanceInfo));
+				extraInfo.AllPublicPlayerBox.Add(_0024vwb(proCharInstanceInfo));
 			});
 			extraInfo.InitSelfCharIds.AddRange(proRawPeakArenaExtraInfo.InitSelfCharIds);
 			extraInfo.InitPublicCharIds.AddRange(proRawPeakArenaExtraInfo.InitPublicCharIds);
@@ -9272,7 +9272,7 @@ public static class PBTransformer
 		}
 		else if (gameSessionControllerInfo.ExtraInfoType == 2)
 		{
-			ProRawPeakArenaLobbyExtraInfo proRawPeakArenaLobbyExtraInfo = _0024VVb<ProRawPeakArenaLobbyExtraInfo>(_1.ExtraInfo);
+			ProRawPeakArenaLobbyExtraInfo proRawPeakArenaLobbyExtraInfo = _0024awb<ProRawPeakArenaLobbyExtraInfo>(_1.ExtraInfo);
 			RawPeakArenaLobbyExtraInfo extraInfo2 = new RawPeakArenaLobbyExtraInfo();
 			extraInfo2.AchieveTagIds.AddRange(proRawPeakArenaLobbyExtraInfo.AchieveTagIds);
 			extraInfo2.Grade = proRawPeakArenaLobbyExtraInfo.Grade;
@@ -9281,14 +9281,14 @@ public static class PBTransformer
 			extraInfo2.IgnoreCharIds.AddRange(proRawPeakArenaLobbyExtraInfo.IgnoreCharIds);
 			proRawPeakArenaLobbyExtraInfo.SelfPlayerBox.ForEach((ProCharInstanceInfo proCharInstanceInfo) =>
 			{
-				extraInfo2.SelfPlayerBox.Add(_0024Pwb(proCharInstanceInfo));
+				extraInfo2.SelfPlayerBox.Add(_0024vwb(proCharInstanceInfo));
 			});
 			gameSessionControllerInfo.ExtraInfo = extraInfo2;
 		}
 		return gameSessionControllerInfo;
 	}
 
-	public static ProGiftStoreItem _0024FaB(GiftStoreItem _1)
+	public static ProGiftStoreItem _0024laB(GiftStoreItem _1)
 	{
 		return new ProGiftStoreItem
 		{
@@ -9299,7 +9299,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static GiftStoreItem _0024gaB(ProGiftStoreItem _1)
+	public static GiftStoreItem _0024LaB(ProGiftStoreItem _1)
 	{
 		return new GiftStoreItem
 		{
@@ -9310,15 +9310,15 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProOrderReward _0024GaB(OrderReward _1)
+	public static ProOrderReward _0024maB(OrderReward _1)
 	{
 		ProOrderReward proOrderReward = new ProOrderReward();
 		proOrderReward.OrderId = _1.Id;
-		proOrderReward.Rewards.AddRange(_0024pVb(_1.Rewards));
+		proOrderReward.Rewards.AddRange(_0024TVb(_1.Rewards));
 		return proOrderReward;
 	}
 
-	public static OrderReward _0024haB(ProOrderReward _1)
+	public static OrderReward _0024MaB(ProOrderReward _1)
 	{
 		OrderReward orderReward = new OrderReward
 		{
@@ -9337,7 +9337,7 @@ public static class PBTransformer
 		return orderReward;
 	}
 
-	public static GlobalMissionInfo _0024HaB(ProGlobalMissionInfo _1)
+	public static GlobalMissionInfo _0024naB(ProGlobalMissionInfo _1)
 	{
 		return new GlobalMissionInfo
 		{
@@ -9346,7 +9346,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGlobalMissionInfo _0024iaB(GlobalMissionInfo _1)
+	public static ProGlobalMissionInfo _0024NaB(GlobalMissionInfo _1)
 	{
 		return new ProGlobalMissionInfo
 		{
@@ -9355,35 +9355,35 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildBattleEntityBasicInfo _0024IaB(ProGuildBattleEntityBasicInfo _1)
+	public static GuildBattleEntityBasicInfo _0024oaB(ProGuildBattleEntityBasicInfo _1)
 	{
 		GuildBattleEntityBasicInfo guildBattleEntityBasicInfo = new GuildBattleEntityBasicInfo();
-		guildBattleEntityBasicInfo.GuildInfo = _0024KdB(_1.GuildInfo);
+		guildBattleEntityBasicInfo.GuildInfo = _0024ydB(_1.GuildInfo);
 		guildBattleEntityBasicInfo.GradeScore = _1.GradeScore;
-		guildBattleEntityBasicInfo._0024lIb(_1.Version);
+		guildBattleEntityBasicInfo._0024NIb(_1.Version);
 		return guildBattleEntityBasicInfo;
 	}
 
-	public static ProGuildBattleEntityBasicInfo _0024jaB(GuildBattleEntityBasicInfo _1)
+	public static ProGuildBattleEntityBasicInfo _0024OaB(GuildBattleEntityBasicInfo _1)
 	{
 		return new ProGuildBattleEntityBasicInfo
 		{
 			Version = _1.Version,
-			GuildInfo = _0024ldB(_1.GuildInfo),
+			GuildInfo = _0024YdB(_1.GuildInfo),
 			GradeScore = _1.GradeScore
 		};
 	}
 
-	public static GuildBattleEntityApplyInfo _0024JaB(ProGuildBattleEntityApplyInfo _1)
+	public static GuildBattleEntityApplyInfo _0024paB(ProGuildBattleEntityApplyInfo _1)
 	{
 		GuildBattleEntityApplyInfo guildBattleEntityApplyInfo = new GuildBattleEntityApplyInfo();
 		guildBattleEntityApplyInfo.IsApply = _1.IsApply;
 		guildBattleEntityApplyInfo.IsAutoApply = _1.IsAutoApply;
-		guildBattleEntityApplyInfo._0024lIb(_1.Version);
+		guildBattleEntityApplyInfo._0024NIb(_1.Version);
 		return guildBattleEntityApplyInfo;
 	}
 
-	public static ProGuildBattleEntityApplyInfo _0024kaB(GuildBattleEntityApplyInfo _1)
+	public static ProGuildBattleEntityApplyInfo _0024PaB(GuildBattleEntityApplyInfo _1)
 	{
 		return new ProGuildBattleEntityApplyInfo
 		{
@@ -9393,18 +9393,18 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildBattleEntityBalanceInfo _0024KaB(ProGuildBattleEntityBalanceInfo _1)
+	public static GuildBattleEntityBalanceInfo _0024qaB(ProGuildBattleEntityBalanceInfo _1)
 	{
 		GuildBattleEntityBalanceInfo guildBattleEntityBalanceInfo = new GuildBattleEntityBalanceInfo();
 		guildBattleEntityBalanceInfo.LastSeasonRank = _1.LastSeasonRank;
 		guildBattleEntityBalanceInfo.LastSeasonGradeScore = _1.LastSeasonGradeScore;
 		guildBattleEntityBalanceInfo.GetRewardState = (GuildBattleGetRewardState)_1.GetRewardState;
 		guildBattleEntityBalanceInfo.GradeProtectUseTimes = _1.GradeProtectUseTimes;
-		guildBattleEntityBalanceInfo._0024lIb(_1.Version);
+		guildBattleEntityBalanceInfo._0024NIb(_1.Version);
 		return guildBattleEntityBalanceInfo;
 	}
 
-	public static ProGuildBattleEntityBalanceInfo _0024laB(GuildBattleEntityBalanceInfo _1)
+	public static ProGuildBattleEntityBalanceInfo _0024QaB(GuildBattleEntityBalanceInfo _1)
 	{
 		return new ProGuildBattleEntityBalanceInfo
 		{
@@ -9416,48 +9416,48 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildBattleEntityStaticInfo _0024LaB(ProGuildBattleEntityStaticInfo _1)
+	public static GuildBattleEntityStaticInfo _0024raB(ProGuildBattleEntityStaticInfo _1)
 	{
 		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = new GuildBattleEntityStaticInfo();
 		if (_1.BasicInfo != null)
 		{
-			guildBattleEntityStaticInfo.BasicInfo = _0024IaB(_1.BasicInfo);
+			guildBattleEntityStaticInfo.BasicInfo = _0024oaB(_1.BasicInfo);
 		}
 		if (_1.ApplyInfo != null)
 		{
-			guildBattleEntityStaticInfo.ApplyInfo = _0024JaB(_1.ApplyInfo);
+			guildBattleEntityStaticInfo.ApplyInfo = _0024paB(_1.ApplyInfo);
 		}
 		if (_1.BalanceInfo != null)
 		{
-			guildBattleEntityStaticInfo.BalanceInfo = _0024KaB(_1.BalanceInfo);
+			guildBattleEntityStaticInfo.BalanceInfo = _0024qaB(_1.BalanceInfo);
 		}
 		return guildBattleEntityStaticInfo;
 	}
 
-	public static ProGuildBattleEntityStaticInfo _0024maB(GuildBattleEntityStaticInfo _1)
+	public static ProGuildBattleEntityStaticInfo _0024RaB(GuildBattleEntityStaticInfo _1)
 	{
 		ProGuildBattleEntityStaticInfo proGuildBattleEntityStaticInfo = new ProGuildBattleEntityStaticInfo();
 		if (_1.BasicInfo != null)
 		{
-			proGuildBattleEntityStaticInfo.BasicInfo = _0024jaB(_1.BasicInfo);
+			proGuildBattleEntityStaticInfo.BasicInfo = _0024OaB(_1.BasicInfo);
 		}
 		if (_1.ApplyInfo != null)
 		{
-			proGuildBattleEntityStaticInfo.ApplyInfo = _0024kaB(_1.ApplyInfo);
+			proGuildBattleEntityStaticInfo.ApplyInfo = _0024PaB(_1.ApplyInfo);
 		}
 		return proGuildBattleEntityStaticInfo;
 	}
 
-	public static GuildBattleEntitySeasonInfo _0024MaB(ProGuildBattleEntitySeasonInfo _1)
+	public static GuildBattleEntitySeasonInfo _0024saB(ProGuildBattleEntitySeasonInfo _1)
 	{
 		GuildBattleEntitySeasonInfo guildBattleEntitySeasonInfo = new GuildBattleEntitySeasonInfo();
 		guildBattleEntitySeasonInfo.ConfigId = _1.ConfigId;
 		guildBattleEntitySeasonInfo.Stage = (GuildBattleStage)_1.Stage;
-		guildBattleEntitySeasonInfo._0024lIb(_1.Version);
+		guildBattleEntitySeasonInfo._0024NIb(_1.Version);
 		return guildBattleEntitySeasonInfo;
 	}
 
-	public static ProGuildBattleEntitySeasonInfo _0024naB(GuildBattleEntitySeasonInfo _1)
+	public static ProGuildBattleEntitySeasonInfo _0024SaB(GuildBattleEntitySeasonInfo _1)
 	{
 		return new ProGuildBattleEntitySeasonInfo
 		{
@@ -9467,7 +9467,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildBattleEntityScoreInfo _0024NaB(ProGuildBattleEntityScoreInfo _1)
+	public static GuildBattleEntityScoreInfo _0024taB(ProGuildBattleEntityScoreInfo _1)
 	{
 		GuildBattleEntityScoreInfo guildBattleEntityScoreInfo = new GuildBattleEntityScoreInfo();
 		guildBattleEntityScoreInfo.Score = _1.Score;
@@ -9477,11 +9477,11 @@ public static class PBTransformer
 		guildBattleEntityScoreInfo.LastBattleStageRank = _1.LastBattleStageRank;
 		guildBattleEntityScoreInfo.LastBattleStageDistanceAddByFormation = _1.LastBattleStageDistanceAddByFormation;
 		guildBattleEntityScoreInfo.SeasonTotalScore = _1.SeasonTotalScore;
-		guildBattleEntityScoreInfo._0024lIb(_1.Version);
+		guildBattleEntityScoreInfo._0024NIb(_1.Version);
 		return guildBattleEntityScoreInfo;
 	}
 
-	public static ProGuildBattleEntityScoreInfo _0024oaB(GuildBattleEntityScoreInfo _1)
+	public static ProGuildBattleEntityScoreInfo _0024TaB(GuildBattleEntityScoreInfo _1)
 	{
 		return new ProGuildBattleEntityScoreInfo
 		{
@@ -9496,11 +9496,11 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildBattleEntityGroupInfo.EntitySummary _0024OaB(ProGuildBattleEntitySummary _1)
+	public static GuildBattleEntityGroupInfo.EntitySummary _0024uaB(ProGuildBattleEntitySummary _1)
 	{
 		return new GuildBattleEntityGroupInfo.EntitySummary
 		{
-			GuildInfo = _0024KdB(_1.GuildInfo),
+			GuildInfo = _0024ydB(_1.GuildInfo),
 			IsRobot = _1.IsRobot,
 			GradeScore = _1.GradeScore,
 			Score = _1.Score,
@@ -9512,10 +9512,10 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildBattleEntityAttackInstructionInfo _0024paB(ProGuildBattleEntityAttackInstructionInfo _1)
+	public static GuildBattleEntityAttackInstructionInfo _0024UaB(ProGuildBattleEntityAttackInstructionInfo _1)
 	{
 		GuildBattleEntityAttackInstructionInfo guildBattleEntityAttackInstructionInfo = new GuildBattleEntityAttackInstructionInfo();
-		guildBattleEntityAttackInstructionInfo._0024lIb(_1.Version);
+		guildBattleEntityAttackInstructionInfo._0024NIb(_1.Version);
 		foreach (KeyValuePair<ulong, int> instruction in _1.Instructions)
 		{
 			guildBattleEntityAttackInstructionInfo.Instructions.Add(instruction.Key, instruction.Value);
@@ -9523,7 +9523,7 @@ public static class PBTransformer
 		return guildBattleEntityAttackInstructionInfo;
 	}
 
-	public static ProGuildBattleEntityAttackInstructionInfo _0024PaB(GuildBattleEntityAttackInstructionInfo _1)
+	public static ProGuildBattleEntityAttackInstructionInfo _0024vaB(GuildBattleEntityAttackInstructionInfo _1)
 	{
 		ProGuildBattleEntityAttackInstructionInfo proGuildBattleEntityAttackInstructionInfo = new ProGuildBattleEntityAttackInstructionInfo();
 		proGuildBattleEntityAttackInstructionInfo.Version = _1.Version;
@@ -9534,7 +9534,7 @@ public static class PBTransformer
 		return proGuildBattleEntityAttackInstructionInfo;
 	}
 
-	public static GuildBattleDefFormationSimpleInfo _0024qaB(ProGuildBattleDefFormationSimpleInfo _1)
+	public static GuildBattleDefFormationSimpleInfo _0024VaB(ProGuildBattleDefFormationSimpleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -9542,14 +9542,14 @@ public static class PBTransformer
 		}
 		GuildBattleDefFormationSimpleInfo guildBattleDefFormationSimpleInfo = new GuildBattleDefFormationSimpleInfo();
 		guildBattleDefFormationSimpleInfo.Index = _1.Index;
-		guildBattleDefFormationSimpleInfo.DeployerSummary = _0024jZb(_1.DeployerSummary);
+		guildBattleDefFormationSimpleInfo.DeployerSummary = _0024OZb(_1.DeployerSummary);
 		guildBattleDefFormationSimpleInfo.BattlePower = _1.BattlePower;
 		guildBattleDefFormationSimpleInfo.CharacterIds.AddRange(_1.CharacterIds);
 		guildBattleDefFormationSimpleInfo.DefendTimes = _1.DefendTimes;
 		return guildBattleDefFormationSimpleInfo;
 	}
 
-	public static ProGuildBattleDefFormationSimpleInfo _0024QaB(GuildBattleDefFormationSimpleInfo _1)
+	public static ProGuildBattleDefFormationSimpleInfo _0024waB(GuildBattleDefFormationSimpleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -9557,21 +9557,21 @@ public static class PBTransformer
 		}
 		ProGuildBattleDefFormationSimpleInfo proGuildBattleDefFormationSimpleInfo = new ProGuildBattleDefFormationSimpleInfo();
 		proGuildBattleDefFormationSimpleInfo.Index = _1.Index;
-		proGuildBattleDefFormationSimpleInfo.DeployerSummary = _0024IZb(_1.DeployerSummary);
+		proGuildBattleDefFormationSimpleInfo.DeployerSummary = _0024oZb(_1.DeployerSummary);
 		proGuildBattleDefFormationSimpleInfo.BattlePower = _1.BattlePower;
 		proGuildBattleDefFormationSimpleInfo.CharacterIds.AddRange(_1.CharacterIds);
 		proGuildBattleDefFormationSimpleInfo.DefendTimes = _1.DefendTimes;
 		return proGuildBattleDefFormationSimpleInfo;
 	}
 
-	public static List<GuildBattleDefFormationSimpleInfo> _0024raB(List<ProGuildBattleDefFormationSimpleInfo> _1)
+	public static List<GuildBattleDefFormationSimpleInfo> _0024WaB(List<ProGuildBattleDefFormationSimpleInfo> _1)
 	{
 		List<GuildBattleDefFormationSimpleInfo> list = new List<GuildBattleDefFormationSimpleInfo>();
 		int i = 0;
 		foreach (ProGuildBattleDefFormationSimpleInfo item in _1)
 		{
 			GuildBattleDefFormationSimpleInfo guildBattleDefFormationSimpleInfo;
-			for (guildBattleDefFormationSimpleInfo = _0024qaB(item); i < guildBattleDefFormationSimpleInfo.Index; i++)
+			for (guildBattleDefFormationSimpleInfo = _0024VaB(item); i < guildBattleDefFormationSimpleInfo.Index; i++)
 			{
 				list.Add(null);
 			}
@@ -9585,20 +9585,20 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static List<ProGuildBattleDefFormationSimpleInfo> _0024RaB(List<GuildBattleDefFormationSimpleInfo> _1)
+	public static List<ProGuildBattleDefFormationSimpleInfo> _0024xaB(List<GuildBattleDefFormationSimpleInfo> _1)
 	{
 		List<ProGuildBattleDefFormationSimpleInfo> list = new List<ProGuildBattleDefFormationSimpleInfo>();
 		foreach (GuildBattleDefFormationSimpleInfo item in _1)
 		{
 			if (item != null)
 			{
-				list.Add(_0024QaB(item));
+				list.Add(_0024waB(item));
 			}
 		}
 		return list;
 	}
 
-	public static GuildBattleDefFormationDetailInfo _0024saB(ProGuildBattleDefFormationDetailInfo _1)
+	public static GuildBattleDefFormationDetailInfo _0024XaB(ProGuildBattleDefFormationDetailInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -9607,17 +9607,17 @@ public static class PBTransformer
 		GuildBattleDefFormationDetailInfo guildBattleDefFormationDetailInfo = new GuildBattleDefFormationDetailInfo();
 		if (_1.SimpleInfo != null)
 		{
-			guildBattleDefFormationDetailInfo.SimpleInfo = _0024qaB(_1.SimpleInfo);
+			guildBattleDefFormationDetailInfo.SimpleInfo = _0024VaB(_1.SimpleInfo);
 		}
 		guildBattleDefFormationDetailInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (ProPlayerTeamBattleFormationMember actorDetailInfo in _1.ActorDetailInfos)
 		{
-			guildBattleDefFormationDetailInfo.ActorDetailInfos.Add(_0024iwb(actorDetailInfo));
+			guildBattleDefFormationDetailInfo.ActorDetailInfos.Add(_0024Nwb(actorDetailInfo));
 		}
 		return guildBattleDefFormationDetailInfo;
 	}
 
-	public static ProGuildBattleDefFormationDetailInfo _0024SaB(GuildBattleDefFormationDetailInfo _1)
+	public static ProGuildBattleDefFormationDetailInfo _0024yaB(GuildBattleDefFormationDetailInfo _1)
 	{
 		ProGuildBattleDefFormationDetailInfo proGuildBattleDefFormationDetailInfo = new ProGuildBattleDefFormationDetailInfo();
 		if (_1 == null)
@@ -9626,20 +9626,20 @@ public static class PBTransformer
 		}
 		if (_1.SimpleInfo != null)
 		{
-			proGuildBattleDefFormationDetailInfo.SimpleInfo = _0024QaB(_1.SimpleInfo);
+			proGuildBattleDefFormationDetailInfo.SimpleInfo = _0024waB(_1.SimpleInfo);
 		}
 		proGuildBattleDefFormationDetailInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (PlayerTeamBattleFormationInfo.Item actorDetailInfo in _1.ActorDetailInfos)
 		{
 			if (actorDetailInfo != null)
 			{
-				proGuildBattleDefFormationDetailInfo.ActorDetailInfos.Add(_0024jwb(actorDetailInfo));
+				proGuildBattleDefFormationDetailInfo.ActorDetailInfos.Add(_0024Owb(actorDetailInfo));
 			}
 		}
 		return proGuildBattleDefFormationDetailInfo;
 	}
 
-	public static ProGuildBattleSetDefFormationActorInfo _0024taB(GuildBattleSetDefFormationActorInfo _1)
+	public static ProGuildBattleSetDefFormationActorInfo _0024YaB(GuildBattleSetDefFormationActorInfo _1)
 	{
 		ProGuildBattleSetDefFormationActorInfo proGuildBattleSetDefFormationActorInfo = new ProGuildBattleSetDefFormationActorInfo();
 		proGuildBattleSetDefFormationActorInfo.CharacterId = _1.CharacterId;
@@ -9650,7 +9650,7 @@ public static class PBTransformer
 		return proGuildBattleSetDefFormationActorInfo;
 	}
 
-	public static GuildBattleSetDefFormationActorInfo _0024TaB(ProGuildBattleSetDefFormationActorInfo _1)
+	public static GuildBattleSetDefFormationActorInfo _0024zaB(ProGuildBattleSetDefFormationActorInfo _1)
 	{
 		GuildBattleSetDefFormationActorInfo guildBattleSetDefFormationActorInfo = new GuildBattleSetDefFormationActorInfo();
 		guildBattleSetDefFormationActorInfo.CharacterId = _1.CharacterId;
@@ -9661,7 +9661,7 @@ public static class PBTransformer
 		return guildBattleSetDefFormationActorInfo;
 	}
 
-	public static ProGuildBattleSetDefFormationInfo _0024uaB(GuildBattleSetDefFormationInfo _1)
+	public static ProGuildBattleSetDefFormationInfo _0024ZaB(GuildBattleSetDefFormationInfo _1)
 	{
 		ProGuildBattleSetDefFormationInfo proGuildBattleSetDefFormationInfo = new ProGuildBattleSetDefFormationInfo();
 		proGuildBattleSetDefFormationInfo.BattleAssistId = _1.BattleAssistId;
@@ -9669,13 +9669,13 @@ public static class PBTransformer
 		{
 			foreach (GuildBattleSetDefFormationActorInfo actor in _1.Actors)
 			{
-				proGuildBattleSetDefFormationInfo.Actors.Add(_0024taB(actor));
+				proGuildBattleSetDefFormationInfo.Actors.Add(_0024YaB(actor));
 			}
 		}
 		return proGuildBattleSetDefFormationInfo;
 	}
 
-	public static GuildBattleSetDefFormationInfo _0024UaB(ProGuildBattleSetDefFormationInfo _1)
+	public static GuildBattleSetDefFormationInfo _0024aAB(ProGuildBattleSetDefFormationInfo _1)
 	{
 		GuildBattleSetDefFormationInfo guildBattleSetDefFormationInfo = new GuildBattleSetDefFormationInfo();
 		guildBattleSetDefFormationInfo.BattleAssistId = _1.BattleAssistId;
@@ -9683,13 +9683,13 @@ public static class PBTransformer
 		{
 			foreach (ProGuildBattleSetDefFormationActorInfo actor in _1.Actors)
 			{
-				guildBattleSetDefFormationInfo.Actors.Add(_0024TaB(actor));
+				guildBattleSetDefFormationInfo.Actors.Add(_0024zaB(actor));
 			}
 		}
 		return guildBattleSetDefFormationInfo;
 	}
 
-	public static GuildBattleAttackIndexInfo _0024vaB(ProGuildBattleAttackIndexInfo _1)
+	public static GuildBattleAttackIndexInfo _0024AAB(ProGuildBattleAttackIndexInfo _1)
 	{
 		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = new GuildBattleAttackIndexInfo();
 		guildBattleAttackIndexInfo.AttackIdx = _1.AttackIdx;
@@ -9707,7 +9707,7 @@ public static class PBTransformer
 		return guildBattleAttackIndexInfo;
 	}
 
-	public static ProGuildBattleAttackIndexInfo _0024VaB(GuildBattleAttackIndexInfo _1)
+	public static ProGuildBattleAttackIndexInfo _0024bAB(GuildBattleAttackIndexInfo _1)
 	{
 		ProGuildBattleAttackIndexInfo proGuildBattleAttackIndexInfo = new ProGuildBattleAttackIndexInfo();
 		proGuildBattleAttackIndexInfo.AttackIdx = _1.AttackIdx;
@@ -9724,48 +9724,48 @@ public static class PBTransformer
 		return proGuildBattleAttackIndexInfo;
 	}
 
-	public static GuildBattleEntityAttackInfo _0024waB(ProGuildBattleEntityAttackInfo _1)
+	public static GuildBattleEntityAttackInfo _0024BAB(ProGuildBattleEntityAttackInfo _1)
 	{
 		GuildBattleEntityAttackInfo guildBattleEntityAttackInfo = new GuildBattleEntityAttackInfo();
-		guildBattleEntityAttackInfo._0024lIb(_1.Version);
-		guildBattleEntityAttackInfo.AttackIndexInfo = _0024vaB(_1.AttackIndexInfo);
+		guildBattleEntityAttackInfo._0024NIb(_1.Version);
+		guildBattleEntityAttackInfo.AttackIndexInfo = _0024AAB(_1.AttackIndexInfo);
 		return guildBattleEntityAttackInfo;
 	}
 
-	public static ProGuildBattleEntityAttackInfo _0024WaB(GuildBattleEntityAttackInfo _1)
+	public static ProGuildBattleEntityAttackInfo _0024cAB(GuildBattleEntityAttackInfo _1)
 	{
 		return new ProGuildBattleEntityAttackInfo
 		{
 			Version = _1.Version,
-			AttackIndexInfo = _0024VaB(_1.AttackIndexInfo)
+			AttackIndexInfo = _0024bAB(_1.AttackIndexInfo)
 		};
 	}
 
-	public static GuildBattleAttackBattleInfo _0024xaB(ProGuildBattleAttackBattleInfo _1)
+	public static GuildBattleAttackBattleInfo _0024CAB(ProGuildBattleAttackBattleInfo _1)
 	{
 		GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = new GuildBattleAttackBattleInfo();
 		guildBattleAttackBattleInfo.TargetGuildId = _1.TargetGuildId;
 		guildBattleAttackBattleInfo.BattleExpiredTime = new DateTime(_1.BattleExpiredTime);
-		guildBattleAttackBattleInfo.FormationInfo = _0024saB(_1.FormationInfo);
-		guildBattleAttackBattleInfo.AttackIndexInfo = _0024vaB(_1.AttackIndexInfo);
+		guildBattleAttackBattleInfo.FormationInfo = _0024XaB(_1.FormationInfo);
+		guildBattleAttackBattleInfo.AttackIndexInfo = _0024AAB(_1.AttackIndexInfo);
 		guildBattleAttackBattleInfo.TalentTriggers.AddRange(_1.TalentTriggers);
 		guildBattleAttackBattleInfo.TalentExtraDropIds.AddRange(_1.TalentExtraDropIds);
 		return guildBattleAttackBattleInfo;
 	}
 
-	public static ProGuildBattleAttackBattleInfo _0024XaB(GuildBattleAttackBattleInfo _1)
+	public static ProGuildBattleAttackBattleInfo _0024dAB(GuildBattleAttackBattleInfo _1)
 	{
 		ProGuildBattleAttackBattleInfo proGuildBattleAttackBattleInfo = new ProGuildBattleAttackBattleInfo();
 		proGuildBattleAttackBattleInfo.TargetGuildId = _1.TargetGuildId;
 		proGuildBattleAttackBattleInfo.BattleExpiredTime = _1.BattleExpiredTime.Ticks;
-		proGuildBattleAttackBattleInfo.FormationInfo = _0024SaB(_1.FormationInfo);
-		proGuildBattleAttackBattleInfo.AttackIndexInfo = _0024VaB(_1.AttackIndexInfo);
+		proGuildBattleAttackBattleInfo.FormationInfo = _0024yaB(_1.FormationInfo);
+		proGuildBattleAttackBattleInfo.AttackIndexInfo = _0024bAB(_1.AttackIndexInfo);
 		proGuildBattleAttackBattleInfo.TalentTriggers.AddRange(_1.TalentTriggers);
 		proGuildBattleAttackBattleInfo.TalentExtraDropIds.AddRange(_1.TalentExtraDropIds);
 		return proGuildBattleAttackBattleInfo;
 	}
 
-	public static GuildExpeditionTeamInfo _0024yaB(ProGuildMemberExpeditionTeamInfo _1)
+	public static GuildExpeditionTeamInfo _0024DAB(ProGuildMemberExpeditionTeamInfo _1)
 	{
 		GuildExpeditionTeamInfo guildExpeditionTeamInfo = new GuildExpeditionTeamInfo();
 		guildExpeditionTeamInfo.ColdState = _1.ColdState;
@@ -9773,7 +9773,7 @@ public static class PBTransformer
 		return guildExpeditionTeamInfo;
 	}
 
-	public static ProGuildMemberExpeditionTeamInfo _0024YaB(GuildExpeditionTeamInfo _1)
+	public static ProGuildMemberExpeditionTeamInfo _0024eAB(GuildExpeditionTeamInfo _1)
 	{
 		ProGuildMemberExpeditionTeamInfo proGuildMemberExpeditionTeamInfo = new ProGuildMemberExpeditionTeamInfo();
 		proGuildMemberExpeditionTeamInfo.ColdState = _1.ColdState;
@@ -9781,7 +9781,7 @@ public static class PBTransformer
 		return proGuildMemberExpeditionTeamInfo;
 	}
 
-	public static GuildBattlePVEBattleInfo _0024zaB(ProGuildBattlePVEBattleInfo _1)
+	public static GuildBattlePVEBattleInfo _0024EAB(ProGuildBattlePVEBattleInfo _1)
 	{
 		GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = new GuildBattlePVEBattleInfo();
 		guildBattlePVEBattleInfo.StartSeasonId = _1.StartSeasonId;
@@ -9794,7 +9794,7 @@ public static class PBTransformer
 		{
 			if (actorDetailInfo != null)
 			{
-				guildBattlePVEBattleInfo.ActorDetailInfos.Add(_0024iwb(actorDetailInfo));
+				guildBattlePVEBattleInfo.ActorDetailInfos.Add(_0024Nwb(actorDetailInfo));
 			}
 		}
 		guildBattlePVEBattleInfo.EnvBufIds.AddRange(_1.EnvBufIds);
@@ -9803,7 +9803,7 @@ public static class PBTransformer
 		return guildBattlePVEBattleInfo;
 	}
 
-	public static ProGuildBattlePVEBattleInfo _0024ZaB(GuildBattlePVEBattleInfo _1)
+	public static ProGuildBattlePVEBattleInfo _0024fAB(GuildBattlePVEBattleInfo _1)
 	{
 		ProGuildBattlePVEBattleInfo proGuildBattlePVEBattleInfo = new ProGuildBattlePVEBattleInfo();
 		proGuildBattlePVEBattleInfo.StartSeasonId = _1.StartSeasonId;
@@ -9816,7 +9816,7 @@ public static class PBTransformer
 		{
 			if (actorDetailInfo != null)
 			{
-				proGuildBattlePVEBattleInfo.ActorDetailInfos.Add(_0024jwb(actorDetailInfo));
+				proGuildBattlePVEBattleInfo.ActorDetailInfos.Add(_0024Owb(actorDetailInfo));
 			}
 		}
 		proGuildBattlePVEBattleInfo.EnvBufIds.AddRange(_1.EnvBufIds);
@@ -9825,7 +9825,7 @@ public static class PBTransformer
 		return proGuildBattlePVEBattleInfo;
 	}
 
-	public static ProGuildBattlePveGlobalInfo _0024aAB(GuildBattlePveGlobalInfo _1)
+	public static ProGuildBattlePveGlobalInfo _0024FAB(GuildBattlePveGlobalInfo _1)
 	{
 		ProGuildBattlePveGlobalInfo proGuildBattlePveGlobalInfo = new ProGuildBattlePveGlobalInfo();
 		for (int i = 0; i < _1.Library1.Length; i++)
@@ -9847,7 +9847,7 @@ public static class PBTransformer
 		return proGuildBattlePveGlobalInfo;
 	}
 
-	public static GuildMemberInfo _0024AAB(ProGuildMemberInfo _1)
+	public static GuildMemberInfo _0024gAB(ProGuildMemberInfo _1)
 	{
 		GuildMemberInfo guildMemberInfo = new GuildMemberInfo
 		{
@@ -9866,12 +9866,12 @@ public static class PBTransformer
 		};
 		if (_1.Summary != null)
 		{
-			guildMemberInfo.Summary = _0024jZb(_1.Summary);
+			guildMemberInfo.Summary = _0024OZb(_1.Summary);
 		}
 		return guildMemberInfo;
 	}
 
-	public static ProGuildMemberInfo _0024bAB(GuildMemberInfo _1)
+	public static ProGuildMemberInfo _0024GAB(GuildMemberInfo _1)
 	{
 		ProGuildMemberInfo proGuildMemberInfo = new ProGuildMemberInfo
 		{
@@ -9890,12 +9890,12 @@ public static class PBTransformer
 		};
 		if (_1.Summary != null)
 		{
-			proGuildMemberInfo.Summary = _0024IZb(_1.Summary);
+			proGuildMemberInfo.Summary = _0024oZb(_1.Summary);
 		}
 		return proGuildMemberInfo;
 	}
 
-	public static GuildBasicInfo _0024BAB(ProGuildBasicInfo _1)
+	public static GuildBasicInfo _0024hAB(ProGuildBasicInfo _1)
 	{
 		return new GuildBasicInfo
 		{
@@ -9919,7 +9919,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGuildBasicInfo _0024cAB(GuildBasicInfo _1)
+	public static ProGuildBasicInfo _0024HAB(GuildBasicInfo _1)
 	{
 		return new ProGuildBasicInfo
 		{
@@ -9943,14 +9943,14 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildSummaryInfo _0024CAB(ProGuildSummaryInfo _1)
+	public static GuildSummaryInfo _0024iAB(ProGuildSummaryInfo _1)
 	{
 		return new GuildSummaryInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
 			Announcement = _1.Announcement,
-			Chairman = _0024AAB(_1.Chairman),
+			Chairman = _0024gAB(_1.Chairman),
 			MemberCount = _1.MemberCount,
 			AutoJoin = _1.AutoJoin,
 			LastWeekActivities = _1.LastWeekActivities,
@@ -9964,14 +9964,14 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGuildSummaryInfo _0024dAB(GuildSummaryInfo _1)
+	public static ProGuildSummaryInfo _0024IAB(GuildSummaryInfo _1)
 	{
 		return new ProGuildSummaryInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
 			Announcement = _1.Announcement,
-			Chairman = _0024bAB(_1.Chairman),
+			Chairman = _0024GAB(_1.Chairman),
 			MemberCount = _1.MemberCount,
 			AutoJoin = _1.AutoJoin,
 			LastWeekActivities = _1.LastWeekActivities,
@@ -9985,12 +9985,12 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildMomentInfo _0024DAB(ProGuildMomentInfo _1)
+	public static GuildMomentInfo _0024jAB(ProGuildMomentInfo _1)
 	{
 		GuildMomentInfo guildMomentInfo = null;
 		if (_1.MomentType == 1)
 		{
-			ProMomentOfCooperateDelegateMission proMomentOfCooperateDelegateMission = _0024VVb<ProMomentOfCooperateDelegateMission>(_1.MomentInfo);
+			ProMomentOfCooperateDelegateMission proMomentOfCooperateDelegateMission = _0024awb<ProMomentOfCooperateDelegateMission>(_1.MomentInfo);
 			guildMomentInfo = new MomentOfCooperateDelegateMission
 			{
 				DelegateMissionId = proMomentOfCooperateDelegateMission.DelegateMissionId,
@@ -9999,7 +9999,7 @@ public static class PBTransformer
 		}
 		else if (_1.MomentType == 2)
 		{
-			ProMomentOfAssistDelegateMission proMomentOfAssistDelegateMission = _0024VVb<ProMomentOfAssistDelegateMission>(_1.MomentInfo);
+			ProMomentOfAssistDelegateMission proMomentOfAssistDelegateMission = _0024awb<ProMomentOfAssistDelegateMission>(_1.MomentInfo);
 			MomentOfAssistDelegateMission momentOfAssistDelegateMission = new MomentOfAssistDelegateMission();
 			momentOfAssistDelegateMission.DelegateMissionId = proMomentOfAssistDelegateMission.DelegateMissionId;
 			momentOfAssistDelegateMission.IsPending = proMomentOfAssistDelegateMission.IsPending;
@@ -10008,34 +10008,34 @@ public static class PBTransformer
 		}
 		else if (_1.MomentType == 4)
 		{
-			ProMomentOfSystemLog proMomentOfSystemLog = _0024VVb<ProMomentOfSystemLog>(_1.MomentInfo);
+			ProMomentOfSystemLog proMomentOfSystemLog = _0024awb<ProMomentOfSystemLog>(_1.MomentInfo);
 			guildMomentInfo = new MomentOfSystemLog
 			{
-				LogInfo = _0024FAB(proMomentOfSystemLog.LogInfo)
+				LogInfo = _0024lAB(proMomentOfSystemLog.LogInfo)
 			};
 		}
 		else if (_1.MomentType == 3)
 		{
-			ProMomentOfSharedArenaBattle proMomentOfSharedArenaBattle = _0024VVb<ProMomentOfSharedArenaBattle>(_1.MomentInfo);
+			ProMomentOfSharedArenaBattle proMomentOfSharedArenaBattle = _0024awb<ProMomentOfSharedArenaBattle>(_1.MomentInfo);
 			guildMomentInfo = new MomentOfSharedArenaBattle
 			{
-				ReportInfo = _0024IVb(proMomentOfSharedArenaBattle.ReportInfo)
+				ReportInfo = _0024nVb(proMomentOfSharedArenaBattle.ReportInfo)
 			};
 		}
 		else if (_1.MomentType == 5)
 		{
-			ProMomentOfSharedPeakArenaBattle proMomentOfSharedPeakArenaBattle = _0024VVb<ProMomentOfSharedPeakArenaBattle>(_1.MomentInfo);
+			ProMomentOfSharedPeakArenaBattle proMomentOfSharedPeakArenaBattle = _0024awb<ProMomentOfSharedPeakArenaBattle>(_1.MomentInfo);
 			guildMomentInfo = new MomentOfSharedPeakArenaBattle
 			{
-				ReportInfo = _0024scB(proMomentOfSharedPeakArenaBattle.ReportInfo)
+				ReportInfo = _0024FCB(proMomentOfSharedPeakArenaBattle.ReportInfo)
 			};
 		}
 		else if (_1.MomentType == 6)
 		{
-			ProMomentOfSharedBattleReportCommon proMomentOfSharedBattleReportCommon = _0024VVb<ProMomentOfSharedBattleReportCommon>(_1.MomentInfo);
+			ProMomentOfSharedBattleReportCommon proMomentOfSharedBattleReportCommon = _0024awb<ProMomentOfSharedBattleReportCommon>(_1.MomentInfo);
 			guildMomentInfo = new MomentOfSharedBattleReportCommon
 			{
-				ReportInfo = _0024VAB(proMomentOfSharedBattleReportCommon.ReportInfo)
+				ReportInfo = _0024bbB(proMomentOfSharedBattleReportCommon.ReportInfo)
 			};
 		}
 		guildMomentInfo.UserId = _1.UserId;
@@ -10045,7 +10045,7 @@ public static class PBTransformer
 		return guildMomentInfo;
 	}
 
-	public static ProGuildMomentInfo _0024eAB(GuildMomentInfo _1)
+	public static ProGuildMomentInfo _0024JAB(GuildMomentInfo _1)
 	{
 		ProGuildMomentInfo proGuildMomentInfo = new ProGuildMomentInfo();
 		proGuildMomentInfo.UserId = _1.UserId;
@@ -10083,7 +10083,7 @@ public static class PBTransformer
 			MomentOfSharedArenaBattle momentOfSharedArenaBattle = _1 as MomentOfSharedArenaBattle;
 			ProMomentOfSharedArenaBattle message4 = new ProMomentOfSharedArenaBattle
 			{
-				ReportInfo = _0024jVb(momentOfSharedArenaBattle.ReportInfo)
+				ReportInfo = _0024NVb(momentOfSharedArenaBattle.ReportInfo)
 			};
 			proGuildMomentInfo.MomentInfo = message4.ToByteArray();
 			break;
@@ -10093,7 +10093,7 @@ public static class PBTransformer
 			MomentOfSystemLog momentOfSystemLog = _1 as MomentOfSystemLog;
 			ProMomentOfSystemLog message3 = new ProMomentOfSystemLog
 			{
-				LogInfo = _0024gAB(momentOfSystemLog.LogInfo)
+				LogInfo = _0024LAB(momentOfSystemLog.LogInfo)
 			};
 			proGuildMomentInfo.MomentInfo = message3.ToByteArray();
 			break;
@@ -10103,7 +10103,7 @@ public static class PBTransformer
 			MomentOfSharedPeakArenaBattle momentOfSharedPeakArenaBattle = _1 as MomentOfSharedPeakArenaBattle;
 			ProMomentOfSharedPeakArenaBattle message2 = new ProMomentOfSharedPeakArenaBattle
 			{
-				ReportInfo = _0024ScB(momentOfSharedPeakArenaBattle.ReportInfo)
+				ReportInfo = _0024gCB(momentOfSharedPeakArenaBattle.ReportInfo)
 			};
 			proGuildMomentInfo.MomentInfo = message2.ToByteArray();
 			break;
@@ -10113,7 +10113,7 @@ public static class PBTransformer
 			MomentOfSharedBattleReportCommon momentOfSharedBattleReportCommon = _1 as MomentOfSharedBattleReportCommon;
 			ProMomentOfSharedBattleReportCommon message = new ProMomentOfSharedBattleReportCommon
 			{
-				ReportInfo = _0024wAB(momentOfSharedBattleReportCommon.ReportInfo)
+				ReportInfo = _0024BbB(momentOfSharedBattleReportCommon.ReportInfo)
 			};
 			proGuildMomentInfo.MomentInfo = message.ToByteArray();
 			break;
@@ -10122,7 +10122,7 @@ public static class PBTransformer
 		return proGuildMomentInfo;
 	}
 
-	public static GuildMissionInfo _0024EAB(ProGuildMissionInfo _1)
+	public static GuildMissionInfo _0024kAB(ProGuildMissionInfo _1)
 	{
 		GuildMissionInfo guildMissionInfo = new GuildMissionInfo();
 		guildMissionInfo.MissionId = _1.MissionId;
@@ -10134,7 +10134,7 @@ public static class PBTransformer
 		return guildMissionInfo;
 	}
 
-	public static ProGuildMissionInfo _0024fAB(GuildMissionInfo _1)
+	public static ProGuildMissionInfo _0024KAB(GuildMissionInfo _1)
 	{
 		ProGuildMissionInfo proGuildMissionInfo = new ProGuildMissionInfo();
 		proGuildMissionInfo.MissionId = _1.MissionId;
@@ -10146,7 +10146,7 @@ public static class PBTransformer
 		return proGuildMissionInfo;
 	}
 
-	public static GuildLogInfo _0024FAB(ProGuildLogInfo _1)
+	public static GuildLogInfo _0024lAB(ProGuildLogInfo _1)
 	{
 		GuildLogInfo guildLogInfo = new GuildLogInfo();
 		guildLogInfo.m_modeId = _1.ModeId;
@@ -10155,7 +10155,7 @@ public static class PBTransformer
 		return guildLogInfo;
 	}
 
-	public static ProGuildLogInfo _0024gAB(GuildLogInfo _1)
+	public static ProGuildLogInfo _0024LAB(GuildLogInfo _1)
 	{
 		ProGuildLogInfo proGuildLogInfo = new ProGuildLogInfo();
 		proGuildLogInfo.ModeId = _1.m_modeId;
@@ -10164,7 +10164,7 @@ public static class PBTransformer
 		return proGuildLogInfo;
 	}
 
-	public static GuildExpeditionFightInfo _0024GAB(ProGuildExpeditionFightInfo _1)
+	public static GuildExpeditionFightInfo _0024mAB(ProGuildExpeditionFightInfo _1)
 	{
 		GuildExpeditionFightInfo guildExpeditionFightInfo = new GuildExpeditionFightInfo();
 		guildExpeditionFightInfo.Fight = _1.Fight;
@@ -10173,7 +10173,7 @@ public static class PBTransformer
 		return guildExpeditionFightInfo;
 	}
 
-	public static ProGuildExpeditionFightInfo _0024hAB(GuildExpeditionFightInfo _1)
+	public static ProGuildExpeditionFightInfo _0024MAB(GuildExpeditionFightInfo _1)
 	{
 		ProGuildExpeditionFightInfo proGuildExpeditionFightInfo = new ProGuildExpeditionFightInfo();
 		proGuildExpeditionFightInfo.Fight = _1.Fight;
@@ -10182,7 +10182,7 @@ public static class PBTransformer
 		return proGuildExpeditionFightInfo;
 	}
 
-	public static ExpeditionBossInfo _0024HAB(ProExpeditionInfo _1)
+	public static ExpeditionBossInfo _0024nAB(ProExpeditionInfo _1)
 	{
 		ExpeditionBossInfo expeditionBossInfo = new ExpeditionBossInfo
 		{
@@ -10194,12 +10194,12 @@ public static class PBTransformer
 		expeditionBossInfo.FightMemebers.AddRange(_1.FightMemebers);
 		foreach (ProGuildExpeditionFightInfo item in _1.Record)
 		{
-			expeditionBossInfo.ExpeditionFightRecords.Add(_0024GAB(item));
+			expeditionBossInfo.ExpeditionFightRecords.Add(_0024mAB(item));
 		}
 		return expeditionBossInfo;
 	}
 
-	public static ProExpeditionInfo _0024iAB(ExpeditionBossInfo _1)
+	public static ProExpeditionInfo _0024NAB(ExpeditionBossInfo _1)
 	{
 		ProExpeditionInfo proExpeditionInfo = new ProExpeditionInfo
 		{
@@ -10211,41 +10211,41 @@ public static class PBTransformer
 		proExpeditionInfo.FightMemebers.AddRange(_1.FightMemebers);
 		foreach (GuildExpeditionFightInfo expeditionFightRecord in _1.ExpeditionFightRecords)
 		{
-			proExpeditionInfo.Record.Add(_0024hAB(expeditionFightRecord));
+			proExpeditionInfo.Record.Add(_0024MAB(expeditionFightRecord));
 		}
 		return proExpeditionInfo;
 	}
 
-	public static GuildExpeditionActivityInfo _0024IAB(ProGuildExpeditionActivityInfo _1)
+	public static GuildExpeditionActivityInfo _0024oAB(ProGuildExpeditionActivityInfo _1)
 	{
 		GuildExpeditionActivityInfo guildExpeditionActivityInfo = new GuildExpeditionActivityInfo();
 		foreach (ProExpeditionInfo expedtionInfo in _1.ExpedtionInfos)
 		{
-			guildExpeditionActivityInfo.ExpedtionInfos.Add(_0024HAB(expedtionInfo));
+			guildExpeditionActivityInfo.ExpedtionInfos.Add(_0024nAB(expedtionInfo));
 		}
 		guildExpeditionActivityInfo.BossGroupId = _1.BossGroupId;
 		guildExpeditionActivityInfo.BossLevelId = _1.BossLevelId;
 		return guildExpeditionActivityInfo;
 	}
 
-	public static ProGuildExpeditionActivityInfo _0024jAB(GuildExpeditionActivityInfo _1)
+	public static ProGuildExpeditionActivityInfo _0024OAB(GuildExpeditionActivityInfo _1)
 	{
 		ProGuildExpeditionActivityInfo proGuildExpeditionActivityInfo = new ProGuildExpeditionActivityInfo();
 		foreach (ExpeditionBossInfo expedtionInfo in _1.ExpedtionInfos)
 		{
-			proGuildExpeditionActivityInfo.ExpedtionInfos.Add(_0024iAB(expedtionInfo));
+			proGuildExpeditionActivityInfo.ExpedtionInfos.Add(_0024NAB(expedtionInfo));
 		}
 		proGuildExpeditionActivityInfo.BossGroupId = _1.BossGroupId;
 		proGuildExpeditionActivityInfo.BossLevelId = _1.BossLevelId;
 		return proGuildExpeditionActivityInfo;
 	}
 
-	public static GuildActivityInfo _0024JAB(ProGuildActivityInfo _1)
+	public static GuildActivityInfo _0024pAB(ProGuildActivityInfo _1)
 	{
 		GuildActivityInfo guildActivityInfo = null;
 		if (_1.ExpeditionInfo != null)
 		{
-			guildActivityInfo = _0024IAB(_1.ExpeditionInfo);
+			guildActivityInfo = _0024oAB(_1.ExpeditionInfo);
 		}
 		guildActivityInfo.ActivityId = _1.ActivityId;
 		guildActivityInfo.StartTime = new DateTime(_1.StartTime);
@@ -10255,7 +10255,7 @@ public static class PBTransformer
 		return guildActivityInfo;
 	}
 
-	public static ProGuildActivityInfo _0024kAB(GuildActivityInfo _1)
+	public static ProGuildActivityInfo _0024PAB(GuildActivityInfo _1)
 	{
 		ProGuildActivityInfo proGuildActivityInfo = new ProGuildActivityInfo();
 		proGuildActivityInfo.ActivityType = (int)_1.ActivityType;
@@ -10266,21 +10266,21 @@ public static class PBTransformer
 		if (_1.ActivityType == GuildActivityType.GuildActivityType_ExpeditionFight)
 		{
 			GuildExpeditionActivityInfo guildExpeditionActivityInfo = _1 as GuildExpeditionActivityInfo;
-			proGuildActivityInfo.ExpeditionInfo = _0024jAB(guildExpeditionActivityInfo);
+			proGuildActivityInfo.ExpeditionInfo = _0024OAB(guildExpeditionActivityInfo);
 		}
 		return proGuildActivityInfo;
 	}
 
-	public static GuildRedPointInfo _0024KAB(ProGuildRedPointInfo _1)
+	public static GuildRedPointInfo _0024qAB(ProGuildRedPointInfo _1)
 	{
 		GuildRedPointInfo guildRedPointInfo = null;
-		guildRedPointInfo = ((_1.RedPointType != 3) ? new GuildRedPointInfo() : _0024LAB(_1.MissionInfo));
+		guildRedPointInfo = ((_1.RedPointType != 3) ? new GuildRedPointInfo() : _0024rAB(_1.MissionInfo));
 		guildRedPointInfo.RedPointType = (GuildRedPointType)_1.RedPointType;
 		guildRedPointInfo.DataSectionId = (GuildDataSectionId)_1.GuildDataSectionId;
 		return guildRedPointInfo;
 	}
 
-	public static ProGuildRedPointInfo _0024lAB(GuildRedPointInfo _1)
+	public static ProGuildRedPointInfo _0024QAB(GuildRedPointInfo _1)
 	{
 		ProGuildRedPointInfo proGuildRedPointInfo = new ProGuildRedPointInfo
 		{
@@ -10290,13 +10290,13 @@ public static class PBTransformer
 		switch (_1.RedPointType)
 		{
 		case GuildRedPointType.PushlishDelegateMission:
-			proGuildRedPointInfo.MissionInfo = _0024mAB(_1 as GuildRedPointPushlishDelegateMissionInfo);
+			proGuildRedPointInfo.MissionInfo = _0024RAB(_1 as GuildRedPointPushlishDelegateMissionInfo);
 			break;
 		}
 		return proGuildRedPointInfo;
 	}
 
-	public static GuildRedPointPushlishDelegateMissionInfo _0024LAB(ProGuildRedPointPushlishDelegateMissionInfo _1)
+	public static GuildRedPointPushlishDelegateMissionInfo _0024rAB(ProGuildRedPointPushlishDelegateMissionInfo _1)
 	{
 		return new GuildRedPointPushlishDelegateMissionInfo
 		{
@@ -10305,7 +10305,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGuildRedPointPushlishDelegateMissionInfo _0024mAB(GuildRedPointPushlishDelegateMissionInfo _1)
+	public static ProGuildRedPointPushlishDelegateMissionInfo _0024RAB(GuildRedPointPushlishDelegateMissionInfo _1)
 	{
 		return new ProGuildRedPointPushlishDelegateMissionInfo
 		{
@@ -10314,7 +10314,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildInviteInfo _0024MAB(ProGuildInviteInfo _1)
+	public static GuildInviteInfo _0024sAB(ProGuildInviteInfo _1)
 	{
 		return new GuildInviteInfo
 		{
@@ -10323,7 +10323,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGuildInviteInfo _0024nAB(GuildInviteInfo _1)
+	public static ProGuildInviteInfo _0024SAB(GuildInviteInfo _1)
 	{
 		return new ProGuildInviteInfo
 		{
@@ -10332,7 +10332,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildConveneOperationalActivityInfo _0024NAB(ProGuildConveneOperationalActivityInfo _1)
+	public static GuildConveneOperationalActivityInfo _0024tAB(ProGuildConveneOperationalActivityInfo _1)
 	{
 		return new GuildConveneOperationalActivityInfo
 		{
@@ -10342,7 +10342,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGuildConveneOperationalActivityInfo _0024oAB(GuildConveneOperationalActivityInfo _1)
+	public static ProGuildConveneOperationalActivityInfo _0024TAB(GuildConveneOperationalActivityInfo _1)
 	{
 		return new ProGuildConveneOperationalActivityInfo
 		{
@@ -10352,7 +10352,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildTalentStatusInfo _0024OAB(ProGuildTalentStatusInfo _1)
+	public static GuildTalentStatusInfo _0024uAB(ProGuildTalentStatusInfo _1)
 	{
 		return new GuildTalentStatusInfo
 		{
@@ -10362,7 +10362,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProGuildTalentStatusInfo _0024pAB(GuildTalentStatusInfo _1)
+	public static ProGuildTalentStatusInfo _0024UAB(GuildTalentStatusInfo _1)
 	{
 		return new ProGuildTalentStatusInfo
 		{
@@ -10372,24 +10372,24 @@ public static class PBTransformer
 		};
 	}
 
-	public static GuildBattleReportAttackerInfo _0024PAB(ProGuildBattleReportAttackerInfo _1)
+	public static GuildBattleReportAttackerInfo _0024vAB(ProGuildBattleReportAttackerInfo _1)
 	{
 		GuildBattleReportAttackerInfo guildBattleReportAttackerInfo = new GuildBattleReportAttackerInfo();
-		_0024MYb(_1.SimpleInfo, guildBattleReportAttackerInfo);
+		_0024sYb(_1.SimpleInfo, guildBattleReportAttackerInfo);
 		guildBattleReportAttackerInfo.Score = _1.Score;
 		return guildBattleReportAttackerInfo;
 	}
 
-	public static ProGuildBattleReportAttackerInfo _0024qAB(GuildBattleReportAttackerInfo _1)
+	public static ProGuildBattleReportAttackerInfo _0024VAB(GuildBattleReportAttackerInfo _1)
 	{
 		return new ProGuildBattleReportAttackerInfo
 		{
-			SimpleInfo = _0024nYb(_1),
+			SimpleInfo = _0024SYb(_1),
 			Score = _1.Score
 		};
 	}
 
-	public static GuildBattleReportInfo _0024QAB(ProGuildBattleReportInfo _1)
+	public static GuildBattleReportInfo _0024wAB(ProGuildBattleReportInfo _1)
 	{
 		return new GuildBattleReportInfo
 		{
@@ -10399,13 +10399,13 @@ public static class PBTransformer
 			GuildId = _1.GuildId,
 			BattleType = (GuildBattleReportBattleType)_1.BattleType,
 			BattleSceneId = _1.BattleSceneId,
-			AttackerInfo = _0024PAB(_1.AttackerInfo),
+			AttackerInfo = _0024vAB(_1.AttackerInfo),
 			DefenderName = _1.DefenderName,
 			DefenderGuildName = _1.DefenderGuildName
 		};
 	}
 
-	public static ProGuildBattleReportInfo _0024rAB(GuildBattleReportInfo _1)
+	public static ProGuildBattleReportInfo _0024WAB(GuildBattleReportInfo _1)
 	{
 		return new ProGuildBattleReportInfo
 		{
@@ -10415,142 +10415,142 @@ public static class PBTransformer
 			GuildId = _1.GuildId,
 			BattleType = (int)_1.BattleType,
 			BattleSceneId = _1.BattleSceneId,
-			AttackerInfo = _0024qAB(_1.AttackerInfo),
+			AttackerInfo = _0024VAB(_1.AttackerInfo),
 			DefenderName = _1.DefenderName,
 			DefenderGuildName = _1.DefenderGuildName
 		};
 	}
 
-	public static GuildBattleSeasonRecordGuildInfo _0024RAB(ProGuildBattleSeasonRecordGuildInfo _1)
+	public static GuildBattleSeasonRecordGuildInfo _0024xAB(ProGuildBattleSeasonRecordGuildInfo _1)
 	{
 		return new GuildBattleSeasonRecordGuildInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
 			Distance = _1.Distance,
-			Chairman = _0024mYb(_1.Chairman)
+			Chairman = _0024RYb(_1.Chairman)
 		};
 	}
 
-	public static ProGuildBattleSeasonRecordGuildInfo _0024sAB(GuildBattleSeasonRecordGuildInfo _1)
+	public static ProGuildBattleSeasonRecordGuildInfo _0024XAB(GuildBattleSeasonRecordGuildInfo _1)
 	{
 		return new ProGuildBattleSeasonRecordGuildInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
 			Distance = _1.Distance,
-			Chairman = _0024nYb(_1.Chairman)
+			Chairman = _0024SYb(_1.Chairman)
 		};
 	}
 
-	public static GuildBattleSeasonRecord _0024SAB(ProGuildBattleSeasonRecord _1)
+	public static GuildBattleSeasonRecord _0024yAB(ProGuildBattleSeasonRecord _1)
 	{
 		GuildBattleSeasonRecord guildBattleSeasonRecord = new GuildBattleSeasonRecord();
 		guildBattleSeasonRecord.SeasonId = _1.SeasonId;
 		guildBattleSeasonRecord.SeasonStartDate = _1.SeasonStartDate;
 		foreach (ProGuildBattleSeasonRecordGuildInfo guildInfo in _1.GuildInfos)
 		{
-			guildBattleSeasonRecord.GuildInfos.Add(_0024RAB(guildInfo));
+			guildBattleSeasonRecord.GuildInfos.Add(_0024xAB(guildInfo));
 		}
 		return guildBattleSeasonRecord;
 	}
 
-	public static ProGuildBattleSeasonRecord _0024tAB(GuildBattleSeasonRecord _1)
+	public static ProGuildBattleSeasonRecord _0024YAB(GuildBattleSeasonRecord _1)
 	{
 		ProGuildBattleSeasonRecord proGuildBattleSeasonRecord = new ProGuildBattleSeasonRecord();
 		proGuildBattleSeasonRecord.SeasonId = _1.SeasonId;
 		proGuildBattleSeasonRecord.SeasonStartDate = _1.SeasonStartDate;
 		foreach (GuildBattleSeasonRecordGuildInfo guildInfo in _1.GuildInfos)
 		{
-			proGuildBattleSeasonRecord.GuildInfos.Add(_0024sAB(guildInfo));
+			proGuildBattleSeasonRecord.GuildInfos.Add(_0024XAB(guildInfo));
 		}
 		return proGuildBattleSeasonRecord;
 	}
 
-	public static GuildBattleStageRecordGuildInfo _0024TAB(ProGuildBattleStageRecordGuildInfo _1)
+	public static GuildBattleStageRecordGuildInfo _0024zAB(ProGuildBattleStageRecordGuildInfo _1)
 	{
 		return new GuildBattleStageRecordGuildInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
-			Chairman = _0024mYb(_1.Chairman),
+			Chairman = _0024RYb(_1.Chairman),
 			Score = _1.Score,
 			Distance = _1.Distance,
 			LastDistance = _1.LastDistance
 		};
 	}
 
-	public static ProGuildBattleStageRecordGuildInfo _0024uAB(GuildBattleStageRecordGuildInfo _1)
+	public static ProGuildBattleStageRecordGuildInfo _0024ZAB(GuildBattleStageRecordGuildInfo _1)
 	{
 		return new ProGuildBattleStageRecordGuildInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
-			Chairman = _0024nYb(_1.Chairman),
+			Chairman = _0024SYb(_1.Chairman),
 			Score = _1.Score,
 			Distance = _1.Distance,
 			LastDistance = _1.LastDistance
 		};
 	}
 
-	public static GuildBattleStageRecordInfo _0024UAB(ProGuildBattleStageRecordInfo _1)
+	public static GuildBattleStageRecordInfo _0024abB(ProGuildBattleStageRecordInfo _1)
 	{
 		GuildBattleStageRecordInfo guildBattleStageRecordInfo = new GuildBattleStageRecordInfo();
 		guildBattleStageRecordInfo.Stage = (GuildBattleStage)_1.Stage;
 		foreach (ProGuildBattleStageRecordGuildInfo guildInfo in _1.GuildInfos)
 		{
-			guildBattleStageRecordInfo.GuildInfos.Add(_0024TAB(guildInfo));
+			guildBattleStageRecordInfo.GuildInfos.Add(_0024zAB(guildInfo));
 		}
 		return guildBattleStageRecordInfo;
 	}
 
-	public static ProGuildBattleStageRecordInfo _0024vAB(GuildBattleStageRecordInfo _1)
+	public static ProGuildBattleStageRecordInfo _0024AbB(GuildBattleStageRecordInfo _1)
 	{
 		ProGuildBattleStageRecordInfo proGuildBattleStageRecordInfo = new ProGuildBattleStageRecordInfo();
 		proGuildBattleStageRecordInfo.Stage = (int)_1.Stage;
 		foreach (GuildBattleStageRecordGuildInfo guildInfo in _1.GuildInfos)
 		{
-			proGuildBattleStageRecordInfo.GuildInfos.Add(_0024uAB(guildInfo));
+			proGuildBattleStageRecordInfo.GuildInfos.Add(_0024ZAB(guildInfo));
 		}
 		return proGuildBattleStageRecordInfo;
 	}
 
-	public static BattleReportSharedCommonInfo _0024VAB(ProBattleReportSharedCommonInfo _1)
+	public static BattleReportSharedCommonInfo _0024bbB(ProBattleReportSharedCommonInfo _1)
 	{
 		return new BattleReportSharedCommonInfo
 		{
 			InstanceId = _1.InstanceId,
 			CreateTime = _1.CreateTime,
 			BattleReportVersion = _1.BattleReportVersion,
-			AttackerInfo = _0024mYb(_1.AttackerInfo),
-			DefenderInfo = _0024mYb(_1.DefenderInfo),
+			AttackerInfo = _0024RYb(_1.AttackerInfo),
+			DefenderInfo = _0024RYb(_1.DefenderInfo),
 			BattleType = (BattleType)_1.BattleType,
 			WinnerUserId = _1.WinnerUserId
 		};
 	}
 
-	public static ProBattleReportSharedCommonInfo _0024wAB(BattleReportSharedCommonInfo _1)
+	public static ProBattleReportSharedCommonInfo _0024BbB(BattleReportSharedCommonInfo _1)
 	{
 		return new ProBattleReportSharedCommonInfo
 		{
 			InstanceId = _1.InstanceId,
 			CreateTime = _1.CreateTime,
 			BattleReportVersion = _1.BattleReportVersion,
-			AttackerInfo = _0024nYb(_1.AttackerInfo),
-			DefenderInfo = _0024nYb(_1.DefenderInfo),
+			AttackerInfo = _0024SYb(_1.AttackerInfo),
+			DefenderInfo = _0024SYb(_1.DefenderInfo),
 			BattleType = (int)_1.BattleType,
 			WinnerUserId = _1.WinnerUserId
 		};
 	}
 
-	private static T _0024WAB<T>(ProHomeBuilding _1) where T : HomeBuilding, new()
+	private static T _0024cbB<T>(ProHomeBuilding _1) where T : HomeBuilding, new()
 	{
 		T val = new T();
 		val.InitFromGenerics(_1.Id, _1.Level, new DateTime(_1.LevelUpEndTime));
 		return val;
 	}
 
-	private static ProFlowerPoolInfo _0024xAB(FlowerPoolHomeBuilding _1)
+	private static ProFlowerPoolInfo _0024CbB(FlowerPoolHomeBuilding _1)
 	{
 		ProFlowerPoolInfo proFlowerPoolInfo = new ProFlowerPoolInfo();
 		proFlowerPoolInfo.ProcessingUnlockNode = _1.ProcessingUnlockNode;
@@ -10559,14 +10559,14 @@ public static class PBTransformer
 		return proFlowerPoolInfo;
 	}
 
-	private static FlowerPoolHomeBuilding _0024XAB(ProHomeBuilding _1, ProFlowerPoolInfo _1)
+	private static FlowerPoolHomeBuilding _0024dbB(ProHomeBuilding _1, ProFlowerPoolInfo _1)
 	{
 		FlowerPoolHomeBuilding flowerPoolHomeBuilding = new FlowerPoolHomeBuilding(_1.Id, _1.Level, new DateTime(_1.LevelUpEndTime));
 		flowerPoolHomeBuilding.InitSelfData(_1.ProcessingUnlockNode, new DateTime(_1.UnlockEndTime), _1.UnlockNodes);
 		return flowerPoolHomeBuilding;
 	}
 
-	private static ProCookingInfo _0024yAB(CookingHomeBuilding _1)
+	private static ProCookingInfo _0024DbB(CookingHomeBuilding _1)
 	{
 		ProCookingInfo proCookingInfo = new ProCookingInfo();
 		foreach (FoodInfo foodInfo in _1.FoodInfos)
@@ -10592,7 +10592,7 @@ public static class PBTransformer
 		return proCookingInfo;
 	}
 
-	private static CookingHomeBuilding _0024YAB(ProHomeBuilding _1, ProCookingInfo _1)
+	private static CookingHomeBuilding _0024ebB(ProHomeBuilding _1, ProCookingInfo _1)
 	{
 		CookingHomeBuilding cookingHomeBuilding = new CookingHomeBuilding(_1.Id, _1.Level, new DateTime(_1.LevelUpEndTime));
 		List<FoodInfo> list = new List<FoodInfo>();
@@ -10619,23 +10619,23 @@ public static class PBTransformer
 		return cookingHomeBuilding;
 	}
 
-	private static ProHomeBuildingPlantInfo _0024zAB(PlantHomeBuilding _1)
+	private static ProHomeBuildingPlantInfo _0024EbB(PlantHomeBuilding _1)
 	{
 		ProHomeBuildingPlantInfo proHomeBuildingPlantInfo = new ProHomeBuildingPlantInfo();
-		proHomeBuildingPlantInfo.PlantInfos.AddRange(_0024cbB(_1.GetPlants()));
-		proHomeBuildingPlantInfo.SeedEvents.AddRange(_0024abB(_1.GetSeedEventInfos()));
+		proHomeBuildingPlantInfo.PlantInfos.AddRange(_0024HbB(_1.GetPlants()));
+		proHomeBuildingPlantInfo.SeedEvents.AddRange(_0024FbB(_1.GetSeedEventInfos()));
 		return proHomeBuildingPlantInfo;
 	}
 
-	private static PlantHomeBuilding _0024ZAB(ProHomeBuilding _1, ProHomeBuildingPlantInfo _1)
+	private static PlantHomeBuilding _0024fbB(ProHomeBuilding _1, ProHomeBuildingPlantInfo _1)
 	{
 		PlantHomeBuilding plantHomeBuilding = new PlantHomeBuilding(_1.Id, _1.Level, new DateTime(_1.LevelUpEndTime));
-		plantHomeBuilding.InitPlantsData(_0024dbB(_1.PlantInfos));
-		plantHomeBuilding.AddSeedEvent(_0024AbB(_1.SeedEvents));
+		plantHomeBuilding.InitPlantsData(_0024IbB(_1.PlantInfos));
+		plantHomeBuilding.AddSeedEvent(_0024gbB(_1.SeedEvents));
 		return plantHomeBuilding;
 	}
 
-	public static IEnumerable<ProHomePlantSeedEventInfo> _0024abB(IEnumerable<PlantSeedEventInfo> _1)
+	public static IEnumerable<ProHomePlantSeedEventInfo> _0024FbB(IEnumerable<PlantSeedEventInfo> _1)
 	{
 		List<ProHomePlantSeedEventInfo> list = new List<ProHomePlantSeedEventInfo>();
 		foreach (PlantSeedEventInfo item in _1)
@@ -10652,7 +10652,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<PlantSeedEventInfo> _0024AbB(IEnumerable<ProHomePlantSeedEventInfo> _1)
+	public static IEnumerable<PlantSeedEventInfo> _0024gbB(IEnumerable<ProHomePlantSeedEventInfo> _1)
 	{
 		List<PlantSeedEventInfo> list = new List<PlantSeedEventInfo>();
 		foreach (ProHomePlantSeedEventInfo item in _1)
@@ -10669,7 +10669,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static ProHomeBuilding _0024bbB(HomeBuilding _1)
+	public static ProHomeBuilding _0024GbB(HomeBuilding _1)
 	{
 		ProHomeBuilding proHomeBuilding = new ProHomeBuilding
 		{
@@ -10681,19 +10681,19 @@ public static class PBTransformer
 		switch (_1.BuildingType)
 		{
 		case HomeBuildingType.HomeBuildingType_FlowerPool:
-			proHomeBuilding.FlowerPoolInfo = _0024xAB(_1 as FlowerPoolHomeBuilding);
+			proHomeBuilding.FlowerPoolInfo = _0024CbB(_1 as FlowerPoolHomeBuilding);
 			break;
 		case HomeBuildingType.HomeBuildingType_Plant:
-			proHomeBuilding.PlantInfo = _0024zAB(_1 as PlantHomeBuilding);
+			proHomeBuilding.PlantInfo = _0024EbB(_1 as PlantHomeBuilding);
 			break;
 		case HomeBuildingType.HomeBuildingType_Cook:
-			proHomeBuilding.CookingInfo = _0024yAB(_1 as CookingHomeBuilding);
+			proHomeBuilding.CookingInfo = _0024DbB(_1 as CookingHomeBuilding);
 			break;
 		case HomeBuildingType.HomeBuildingType_Travel:
-			proHomeBuilding.TravelInfo = _0024GbB(_1 as TravelHomeBuilding);
+			proHomeBuilding.TravelInfo = _0024mbB(_1 as TravelHomeBuilding);
 			break;
 		default:
-			DebugUtility._0024Pdb("HomePBTransformer ToPB failed, type={0}, not found", _1.BuildingType);
+			DebugUtility._0024rdb("HomePBTransformer ToPB failed, type={0}, not found", _1.BuildingType);
 			break;
 		case HomeBuildingType.HomeBuildingType_WareHouse:
 		case HomeBuildingType.HomeBuildingType_Store:
@@ -10707,47 +10707,47 @@ public static class PBTransformer
 		return proHomeBuilding;
 	}
 
-	public static HomeBuilding _0024BbB(ProHomeBuilding _1)
+	public static HomeBuilding _0024hbB(ProHomeBuilding _1)
 	{
 		HomeBuilding result = null;
 		HomeBuildingType buildingType = (HomeBuildingType)_1.BuildingType;
 		switch (buildingType)
 		{
 		case HomeBuildingType.HomeBuildingType_FlowerPool:
-			result = _0024XAB(_1, _1.FlowerPoolInfo);
+			result = _0024dbB(_1, _1.FlowerPoolInfo);
 			break;
 		case HomeBuildingType.HomeBuildingType_Plant:
-			result = _0024ZAB(_1, _1.PlantInfo);
+			result = _0024fbB(_1, _1.PlantInfo);
 			break;
 		case HomeBuildingType.HomeBuildingType_Cook:
-			result = _0024YAB(_1, _1.CookingInfo);
+			result = _0024ebB(_1, _1.CookingInfo);
 			break;
 		case HomeBuildingType.HomeBuildingType_WareHouse:
-			result = _0024WAB<WareHouseHomeBuilding>(_1);
+			result = _0024cbB<WareHouseHomeBuilding>(_1);
 			break;
 		case HomeBuildingType.HomeBuildingType_Store:
-			result = _0024WAB<StoreHomeBuilding>(_1);
+			result = _0024cbB<StoreHomeBuilding>(_1);
 			break;
 		case HomeBuildingType.HomeBuildingType_Regret:
-			result = _0024WAB<RegretHomeBuilding>(_1);
+			result = _0024cbB<RegretHomeBuilding>(_1);
 			break;
 		case HomeBuildingType.HomeBuildingType_SecretsDailySweep:
-			result = _0024WAB<SecretsDailySweepHomeBuilding>(_1);
+			result = _0024cbB<SecretsDailySweepHomeBuilding>(_1);
 			break;
 		case HomeBuildingType.HomeBuildingType_DelegateMission:
-			result = _0024WAB<DelegateMissionHomeBuilding>(_1);
+			result = _0024cbB<DelegateMissionHomeBuilding>(_1);
 			break;
 		case HomeBuildingType.HomeBuildingType_Prestige:
-			result = _0024WAB<PrestigeHomeBuilding>(_1);
+			result = _0024cbB<PrestigeHomeBuilding>(_1);
 			break;
 		case HomeBuildingType.HomeBuildingType_Mountain:
-			result = _0024WAB<MountainHomeBuilding>(_1);
+			result = _0024cbB<MountainHomeBuilding>(_1);
 			break;
 		case HomeBuildingType.HomeBuildingType_Travel:
-			result = _0024hbB(_1, _1.TravelInfo);
+			result = _0024MbB(_1, _1.TravelInfo);
 			break;
 		default:
-			DebugUtility._0024Pdb("HomePBTransformer fromPB failed, type={0}, not found", buildingType);
+			DebugUtility._0024rdb("HomePBTransformer fromPB failed, type={0}, not found", buildingType);
 			break;
 		case HomeBuildingType.HomeBuildingType_None:
 			break;
@@ -10755,18 +10755,18 @@ public static class PBTransformer
 		return result;
 	}
 
-	public static IEnumerable<ProHomePlantInfo> _0024cbB(IEnumerable<PlantInfo> _1)
+	public static IEnumerable<ProHomePlantInfo> _0024HbB(IEnumerable<PlantInfo> _1)
 	{
 		List<ProHomePlantInfo> list = new List<ProHomePlantInfo>();
 		foreach (PlantInfo item2 in _1)
 		{
-			ProHomePlantInfo item = _0024CbB(item2);
+			ProHomePlantInfo item = _0024ibB(item2);
 			list.Add(item);
 		}
 		return list;
 	}
 
-	public static ProHomePlantInfo _0024CbB(PlantInfo _1)
+	public static ProHomePlantInfo _0024ibB(PlantInfo _1)
 	{
 		ProHomePlantInfo proHomePlantInfo = new ProHomePlantInfo();
 		proHomePlantInfo.BuildingId = _1.BuildingId;
@@ -10778,7 +10778,7 @@ public static class PBTransformer
 		return proHomePlantInfo;
 	}
 
-	public static List<PlantInfo> _0024dbB(List<ProHomePlantInfo> _1)
+	public static List<PlantInfo> _0024IbB(List<ProHomePlantInfo> _1)
 	{
 		List<PlantInfo> list = new List<PlantInfo>();
 		foreach (ProHomePlantInfo item in _1)
@@ -10790,7 +10790,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static ProHomeSceneCustsomizeObjectInfo _0024DbB(HomeSceneCustsomizeObjectInfo _1)
+	public static ProHomeSceneCustsomizeObjectInfo _0024jbB(HomeSceneCustsomizeObjectInfo _1)
 	{
 		return new ProHomeSceneCustsomizeObjectInfo
 		{
@@ -10800,7 +10800,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static HomeSceneCustsomizeObjectInfo _0024ebB(ProHomeSceneCustsomizeObjectInfo _1)
+	public static HomeSceneCustsomizeObjectInfo _0024JbB(ProHomeSceneCustsomizeObjectInfo _1)
 	{
 		return new HomeSceneCustsomizeObjectInfo
 		{
@@ -10810,7 +10810,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProMusicGameSongPlayResult _0024EbB(MusicGameSongPlayResult _1)
+	public static ProMusicGameSongPlayResult _0024kbB(MusicGameSongPlayResult _1)
 	{
 		return new ProMusicGameSongPlayResult
 		{
@@ -10822,7 +10822,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static MusicGameSongPlayResult _0024fbB(ProMusicGameSongPlayResult _1)
+	public static MusicGameSongPlayResult _0024KbB(ProMusicGameSongPlayResult _1)
 	{
 		return new MusicGameSongPlayResult
 		{
@@ -10834,7 +10834,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProMusicGameSongInfo _0024FbB(MusicGameSongInfo _1)
+	public static ProMusicGameSongInfo _0024lbB(MusicGameSongInfo _1)
 	{
 		return new ProMusicGameSongInfo
 		{
@@ -10844,7 +10844,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static MusicGameSongInfo _0024gbB(ProMusicGameSongInfo _1)
+	public static MusicGameSongInfo _0024LbB(ProMusicGameSongInfo _1)
 	{
 		return new MusicGameSongInfo
 		{
@@ -10854,7 +10854,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProHomeBuildingTravelInfo _0024GbB(TravelHomeBuilding _1)
+	public static ProHomeBuildingTravelInfo _0024mbB(TravelHomeBuilding _1)
 	{
 		if (_1 == null)
 		{
@@ -10863,20 +10863,20 @@ public static class PBTransformer
 		ProHomeBuildingTravelInfo proHomeBuildingTravelInfo = new ProHomeBuildingTravelInfo();
 		foreach (HomeTravelInfo travelInfo in _1.GetTravelInfos())
 		{
-			proHomeBuildingTravelInfo.Travels.Add(_0024HbB(travelInfo));
+			proHomeBuildingTravelInfo.Travels.Add(_0024nbB(travelInfo));
 		}
-		proHomeBuildingTravelInfo.Characters.AddRange(_0024JbB(_1.GetCharacterInfos()));
-		proHomeBuildingTravelInfo.Citys.AddRange(_0024KbB(_1.GetCityInfos()));
-		proHomeBuildingTravelInfo.Notes.AddRange(_0024LbB(_1.GetNoteInfos()));
-		proHomeBuildingTravelInfo.AchievementInfos.AddRange(_0024MbB(_1.GetAchievementInfos()));
+		proHomeBuildingTravelInfo.Characters.AddRange(_0024pbB(_1.GetCharacterInfos()));
+		proHomeBuildingTravelInfo.Citys.AddRange(_0024qbB(_1.GetCityInfos()));
+		proHomeBuildingTravelInfo.Notes.AddRange(_0024rbB(_1.GetNoteInfos()));
+		proHomeBuildingTravelInfo.AchievementInfos.AddRange(_0024sbB(_1.GetAchievementInfos()));
 		foreach (HomeTravelHistoryInfo travelHistory in _1.m_travelHistorys)
 		{
-			proHomeBuildingTravelInfo.TravelHistorys.Add(_0024NbB(travelHistory));
+			proHomeBuildingTravelInfo.TravelHistorys.Add(_0024tbB(travelHistory));
 		}
 		return proHomeBuildingTravelInfo;
 	}
 
-	public static TravelHomeBuilding _0024hbB(ProHomeBuilding _1, ProHomeBuildingTravelInfo _1)
+	public static TravelHomeBuilding _0024MbB(ProHomeBuilding _1, ProHomeBuildingTravelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -10885,20 +10885,20 @@ public static class PBTransformer
 		TravelHomeBuilding travelHomeBuilding = new TravelHomeBuilding(_1.Id, _1.Level, new DateTime(_1.LevelUpEndTime));
 		foreach (ProHomeTravelInfo travel in _1.Travels)
 		{
-			travelHomeBuilding.m_delegates.Add(_0024ibB(travel));
+			travelHomeBuilding.m_delegates.Add(_0024NbB(travel));
 		}
-		travelHomeBuilding.m_characters.AddRange(_0024kbB(_1.Characters));
-		travelHomeBuilding.m_citys.AddRange(_0024lbB(_1.Citys));
-		travelHomeBuilding.m_notes.AddRange(_0024mbB(_1.Notes));
-		travelHomeBuilding.m_achievements.AddRange(_0024nbB(_1.AchievementInfos));
+		travelHomeBuilding.m_characters.AddRange(_0024PbB(_1.Characters));
+		travelHomeBuilding.m_citys.AddRange(_0024QbB(_1.Citys));
+		travelHomeBuilding.m_notes.AddRange(_0024RbB(_1.Notes));
+		travelHomeBuilding.m_achievements.AddRange(_0024SbB(_1.AchievementInfos));
 		foreach (ProHomeTravelHistoryInfo travelHistory in _1.TravelHistorys)
 		{
-			travelHomeBuilding.m_travelHistorys.Add(_0024obB(travelHistory));
+			travelHomeBuilding.m_travelHistorys.Add(_0024TbB(travelHistory));
 		}
 		return travelHomeBuilding;
 	}
 
-	public static ProHomeTravelInfo _0024HbB(HomeTravelInfo _1)
+	public static ProHomeTravelInfo _0024nbB(HomeTravelInfo _1)
 	{
 		ProHomeTravelInfo proHomeTravelInfo = new ProHomeTravelInfo();
 		proHomeTravelInfo.CityId = _1.CityId;
@@ -10906,17 +10906,17 @@ public static class PBTransformer
 		proHomeTravelInfo.StartTime = _1.StartTime.Ticks;
 		proHomeTravelInfo.EndTime = _1.EndTime.Ticks;
 		proHomeTravelInfo.EventIds.AddRange(_1.EventIds);
-		proHomeTravelInfo.EventTextProcesses.AddRange(_0024IbB(_1.EventTextProcesses));
+		proHomeTravelInfo.EventTextProcesses.AddRange(_0024obB(_1.EventTextProcesses));
 		foreach (KeyValuePair<int, bool> completeAchievementId in _1.CompleteAchievementIds)
 		{
-			proHomeTravelInfo.CompleteAchievementIds.Add(_0024KYb(completeAchievementId));
+			proHomeTravelInfo.CompleteAchievementIds.Add(_0024qYb(completeAchievementId));
 		}
 		proHomeTravelInfo.CustomId = _1.CustomId;
 		proHomeTravelInfo.FoodIds.AddRange(_1.FoodIds);
 		return proHomeTravelInfo;
 	}
 
-	public static HomeTravelInfo _0024ibB(ProHomeTravelInfo _1)
+	public static HomeTravelInfo _0024NbB(ProHomeTravelInfo _1)
 	{
 		HomeTravelInfo homeTravelInfo = new HomeTravelInfo();
 		homeTravelInfo.CityId = _1.CityId;
@@ -10924,7 +10924,7 @@ public static class PBTransformer
 		homeTravelInfo.StartTime = new DateTime(_1.StartTime);
 		homeTravelInfo.EndTime = new DateTime(_1.EndTime);
 		homeTravelInfo.EventIds.AddRange(_1.EventIds);
-		homeTravelInfo.EventTextProcesses.AddRange(_0024jbB(_1.EventTextProcesses));
+		homeTravelInfo.EventTextProcesses.AddRange(_0024ObB(_1.EventTextProcesses));
 		foreach (ProInt2BoolPair completeAchievementId in _1.CompleteAchievementIds)
 		{
 			homeTravelInfo.CompleteAchievementIds.Add(completeAchievementId.Key, completeAchievementId.Value);
@@ -10934,7 +10934,7 @@ public static class PBTransformer
 		return homeTravelInfo;
 	}
 
-	public static IEnumerable<ProHomeTravelEventTextProcessInfo> _0024IbB(IEnumerable<HomeTravelEventTextProcess> _1)
+	public static IEnumerable<ProHomeTravelEventTextProcessInfo> _0024obB(IEnumerable<HomeTravelEventTextProcess> _1)
 	{
 		List<ProHomeTravelEventTextProcessInfo> list = new List<ProHomeTravelEventTextProcessInfo>();
 		foreach (HomeTravelEventTextProcess item in _1)
@@ -10948,7 +10948,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<HomeTravelEventTextProcess> _0024jbB(IEnumerable<ProHomeTravelEventTextProcessInfo> _1)
+	public static IEnumerable<HomeTravelEventTextProcess> _0024ObB(IEnumerable<ProHomeTravelEventTextProcessInfo> _1)
 	{
 		List<HomeTravelEventTextProcess> list = new List<HomeTravelEventTextProcess>();
 		foreach (ProHomeTravelEventTextProcessInfo item in _1)
@@ -10962,7 +10962,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<ProHomeTravelCharacterInfo> _0024JbB(IEnumerable<HomeTravelCharacterInfo> _1)
+	public static IEnumerable<ProHomeTravelCharacterInfo> _0024pbB(IEnumerable<HomeTravelCharacterInfo> _1)
 	{
 		List<ProHomeTravelCharacterInfo> list = new List<ProHomeTravelCharacterInfo>();
 		foreach (HomeTravelCharacterInfo item in _1)
@@ -10975,7 +10975,7 @@ public static class PBTransformer
 			proHomeTravelCharacterInfo.DailyReceivedGiftCount = item.DailyReceivedGiftCount;
 			foreach (KeyValuePair<int, int> item2 in item.ReceivedGiftStatisticalInfo)
 			{
-				proHomeTravelCharacterInfo.ReceivedGiftStatisticalInfo.Add(_0024kYb(item2));
+				proHomeTravelCharacterInfo.ReceivedGiftStatisticalInfo.Add(_0024PYb(item2));
 			}
 			proHomeTravelCharacterInfo.ReceivedLevelRewards.AddRange(item.ReceivedLevelRewards);
 			list.Add(proHomeTravelCharacterInfo);
@@ -10983,7 +10983,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<HomeTravelCharacterInfo> _0024kbB(IEnumerable<ProHomeTravelCharacterInfo> _1)
+	public static IEnumerable<HomeTravelCharacterInfo> _0024PbB(IEnumerable<ProHomeTravelCharacterInfo> _1)
 	{
 		List<HomeTravelCharacterInfo> list = new List<HomeTravelCharacterInfo>();
 		foreach (ProHomeTravelCharacterInfo item in _1)
@@ -11004,7 +11004,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<ProHomeTravelCityInfo> _0024KbB(IEnumerable<HomeTravelCityInfo> _1)
+	public static IEnumerable<ProHomeTravelCityInfo> _0024qbB(IEnumerable<HomeTravelCityInfo> _1)
 	{
 		List<ProHomeTravelCityInfo> list = new List<ProHomeTravelCityInfo>();
 		foreach (HomeTravelCityInfo item in _1)
@@ -11018,7 +11018,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<HomeTravelCityInfo> _0024lbB(IEnumerable<ProHomeTravelCityInfo> _1)
+	public static IEnumerable<HomeTravelCityInfo> _0024QbB(IEnumerable<ProHomeTravelCityInfo> _1)
 	{
 		List<HomeTravelCityInfo> list = new List<HomeTravelCityInfo>();
 		foreach (ProHomeTravelCityInfo item in _1)
@@ -11032,7 +11032,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<ProHomeTravelNoteInfo> _0024LbB(IEnumerable<HomeTravelNoteInfo> _1)
+	public static IEnumerable<ProHomeTravelNoteInfo> _0024rbB(IEnumerable<HomeTravelNoteInfo> _1)
 	{
 		List<ProHomeTravelNoteInfo> list = new List<ProHomeTravelNoteInfo>();
 		foreach (HomeTravelNoteInfo item in _1)
@@ -11045,7 +11045,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<HomeTravelNoteInfo> _0024mbB(IEnumerable<ProHomeTravelNoteInfo> _1)
+	public static IEnumerable<HomeTravelNoteInfo> _0024RbB(IEnumerable<ProHomeTravelNoteInfo> _1)
 	{
 		List<HomeTravelNoteInfo> list = new List<HomeTravelNoteInfo>();
 		foreach (ProHomeTravelNoteInfo item in _1)
@@ -11058,7 +11058,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<ProHomeTravelNoteAchievementInfo> _0024MbB(IEnumerable<HomeTravelNoteAchievementInfo> _1)
+	public static IEnumerable<ProHomeTravelNoteAchievementInfo> _0024sbB(IEnumerable<HomeTravelNoteAchievementInfo> _1)
 	{
 		List<ProHomeTravelNoteAchievementInfo> list = new List<ProHomeTravelNoteAchievementInfo>();
 		foreach (HomeTravelNoteAchievementInfo item in _1)
@@ -11074,7 +11074,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<HomeTravelNoteAchievementInfo> _0024nbB(IEnumerable<ProHomeTravelNoteAchievementInfo> _1)
+	public static IEnumerable<HomeTravelNoteAchievementInfo> _0024SbB(IEnumerable<ProHomeTravelNoteAchievementInfo> _1)
 	{
 		List<HomeTravelNoteAchievementInfo> list = new List<HomeTravelNoteAchievementInfo>();
 		foreach (ProHomeTravelNoteAchievementInfo item in _1)
@@ -11090,7 +11090,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static ProHomeTravelHistoryInfo _0024NbB(HomeTravelHistoryInfo _1)
+	public static ProHomeTravelHistoryInfo _0024tbB(HomeTravelHistoryInfo _1)
 	{
 		ProHomeTravelHistoryInfo proHomeTravelHistoryInfo = new ProHomeTravelHistoryInfo();
 		proHomeTravelHistoryInfo.CityId = _1.CityId;
@@ -11099,15 +11099,15 @@ public static class PBTransformer
 		proHomeTravelHistoryInfo.CityExp = _1.CityExp;
 		proHomeTravelHistoryInfo.CharacterExp = _1.CharacterExp;
 		proHomeTravelHistoryInfo.CharacterIds.AddRange(_1.CharacterIds);
-		proHomeTravelHistoryInfo.CityReward.AddRange(_0024pVb(_1.CityReward));
-		proHomeTravelHistoryInfo.EventTextInfos.AddRange(_0024ObB(_1.EventTextInfos));
-		proHomeTravelHistoryInfo.CitySpecialReward.AddRange(_0024pVb(_1.CitySpecialReward));
+		proHomeTravelHistoryInfo.CityReward.AddRange(_0024TVb(_1.CityReward));
+		proHomeTravelHistoryInfo.EventTextInfos.AddRange(_0024ubB(_1.EventTextInfos));
+		proHomeTravelHistoryInfo.CitySpecialReward.AddRange(_0024TVb(_1.CitySpecialReward));
 		proHomeTravelHistoryInfo.CustomId = _1.CustomId;
 		proHomeTravelHistoryInfo.FoodIds.AddRange(_1.FoodIds);
 		return proHomeTravelHistoryInfo;
 	}
 
-	public static HomeTravelHistoryInfo _0024obB(ProHomeTravelHistoryInfo _1)
+	public static HomeTravelHistoryInfo _0024TbB(ProHomeTravelHistoryInfo _1)
 	{
 		HomeTravelHistoryInfo homeTravelHistoryInfo = new HomeTravelHistoryInfo();
 		homeTravelHistoryInfo.CityId = _1.CityId;
@@ -11116,15 +11116,15 @@ public static class PBTransformer
 		homeTravelHistoryInfo.CityExp = _1.CityExp;
 		homeTravelHistoryInfo.CharacterExp = _1.CharacterExp;
 		homeTravelHistoryInfo.CharacterIds.AddRange(_1.CharacterIds);
-		homeTravelHistoryInfo.CityReward.AddRange(_0024qVb(_1.CityReward));
-		homeTravelHistoryInfo.EventTextInfos.AddRange(_0024pbB(_1.EventTextInfos));
-		homeTravelHistoryInfo.CitySpecialReward.AddRange(_0024qVb(_1.CitySpecialReward));
+		homeTravelHistoryInfo.CityReward.AddRange(_0024UVb(_1.CityReward));
+		homeTravelHistoryInfo.EventTextInfos.AddRange(_0024UbB(_1.EventTextInfos));
+		homeTravelHistoryInfo.CitySpecialReward.AddRange(_0024UVb(_1.CitySpecialReward));
 		homeTravelHistoryInfo.CustomId = _1.CustomId;
 		homeTravelHistoryInfo.FoodIds.AddRange(_1.FoodIds);
 		return homeTravelHistoryInfo;
 	}
 
-	public static IEnumerable<ProHomeTravelEventTextHistoryInfo> _0024ObB(IEnumerable<HomeTravelEventTextHistoryInfo> _1)
+	public static IEnumerable<ProHomeTravelEventTextHistoryInfo> _0024ubB(IEnumerable<HomeTravelEventTextHistoryInfo> _1)
 	{
 		List<ProHomeTravelEventTextHistoryInfo> list = new List<ProHomeTravelEventTextHistoryInfo>();
 		foreach (HomeTravelEventTextHistoryInfo item in _1)
@@ -11133,13 +11133,13 @@ public static class PBTransformer
 			proHomeTravelEventTextHistoryInfo.TextId = item.TextId;
 			proHomeTravelEventTextHistoryInfo.AchievementId = item.AchievementId;
 			proHomeTravelEventTextHistoryInfo.IsNewAchievement = item.IsNewAchievement;
-			proHomeTravelEventTextHistoryInfo.Reward.AddRange(_0024pVb(item.Reward));
+			proHomeTravelEventTextHistoryInfo.Reward.AddRange(_0024TVb(item.Reward));
 			list.Add(proHomeTravelEventTextHistoryInfo);
 		}
 		return list;
 	}
 
-	public static IEnumerable<HomeTravelEventTextHistoryInfo> _0024pbB(IEnumerable<ProHomeTravelEventTextHistoryInfo> _1)
+	public static IEnumerable<HomeTravelEventTextHistoryInfo> _0024UbB(IEnumerable<ProHomeTravelEventTextHistoryInfo> _1)
 	{
 		List<HomeTravelEventTextHistoryInfo> list = new List<HomeTravelEventTextHistoryInfo>();
 		foreach (ProHomeTravelEventTextHistoryInfo item in _1)
@@ -11148,13 +11148,13 @@ public static class PBTransformer
 			homeTravelEventTextHistoryInfo.TextId = item.TextId;
 			homeTravelEventTextHistoryInfo.AchievementId = item.AchievementId;
 			homeTravelEventTextHistoryInfo.IsNewAchievement = item.IsNewAchievement;
-			homeTravelEventTextHistoryInfo.Reward.AddRange(_0024qVb(item.Reward));
+			homeTravelEventTextHistoryInfo.Reward.AddRange(_0024UVb(item.Reward));
 			list.Add(homeTravelEventTextHistoryInfo);
 		}
 		return list;
 	}
 
-	public static ProHomeAutoTravelData _0024PbB(HomeAutoTravelData _1)
+	public static ProHomeAutoTravelData _0024vbB(HomeAutoTravelData _1)
 	{
 		ProHomeAutoTravelData proHomeAutoTravelData = new ProHomeAutoTravelData();
 		proHomeAutoTravelData.CityId = _1.CityId;
@@ -11162,7 +11162,7 @@ public static class PBTransformer
 		return proHomeAutoTravelData;
 	}
 
-	public static HomeAutoTravelData _0024qbB(ProHomeAutoTravelData _1)
+	public static HomeAutoTravelData _0024VbB(ProHomeAutoTravelData _1)
 	{
 		HomeAutoTravelData homeAutoTravelData = new HomeAutoTravelData();
 		homeAutoTravelData.CityId = _1.CityId;
@@ -11170,7 +11170,7 @@ public static class PBTransformer
 		return homeAutoTravelData;
 	}
 
-	public static ProHomeAutoData _0024QbB(HomeAutoData _1)
+	public static ProHomeAutoData _0024wbB(HomeAutoData _1)
 	{
 		if (_1 == null)
 		{
@@ -11182,12 +11182,12 @@ public static class PBTransformer
 		proHomeAutoData.FoodId = _1.FoodId;
 		foreach (HomeAutoTravelData travelData in _1.TravelDatas)
 		{
-			proHomeAutoData.TravelDatas.Add(_0024PbB(travelData));
+			proHomeAutoData.TravelDatas.Add(_0024vbB(travelData));
 		}
 		return proHomeAutoData;
 	}
 
-	public static HomeAutoData _0024rbB(ProHomeAutoData _1)
+	public static HomeAutoData _0024WbB(ProHomeAutoData _1)
 	{
 		if (_1 == null)
 		{
@@ -11199,12 +11199,12 @@ public static class PBTransformer
 		homeAutoData.FoodId = _1.FoodId;
 		foreach (ProHomeAutoTravelData travelData in _1.TravelDatas)
 		{
-			homeAutoData.TravelDatas.Add(_0024qbB(travelData));
+			homeAutoData.TravelDatas.Add(_0024VbB(travelData));
 		}
 		return homeAutoData;
 	}
 
-	public static HotSpringRoleInfo _0024RbB(ProHotSpringRoleInfo _1)
+	public static HotSpringRoleInfo _0024xbB(ProHotSpringRoleInfo _1)
 	{
 		HotSpringRoleInfo hotSpringRoleInfo = new HotSpringRoleInfo();
 		hotSpringRoleInfo.RoleId = _1.RoleId;
@@ -11220,7 +11220,7 @@ public static class PBTransformer
 		return hotSpringRoleInfo;
 	}
 
-	public static ProHotSpringRoleInfo _0024sbB(HotSpringRoleInfo _1)
+	public static ProHotSpringRoleInfo _0024XbB(HotSpringRoleInfo _1)
 	{
 		ProHotSpringRoleInfo proHotSpringRoleInfo = new ProHotSpringRoleInfo();
 		proHotSpringRoleInfo.RoleId = _1.RoleId;
@@ -11233,7 +11233,7 @@ public static class PBTransformer
 		return proHotSpringRoleInfo;
 	}
 
-	public static HotSpringRoleInteractInfo _0024SbB(ProHotSpringRoleInteractInfo _1)
+	public static HotSpringRoleInteractInfo _0024ybB(ProHotSpringRoleInteractInfo _1)
 	{
 		return new HotSpringRoleInteractInfo
 		{
@@ -11245,7 +11245,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProHotSpringRoleInteractInfo _0024tbB(HotSpringRoleInteractInfo _1)
+	public static ProHotSpringRoleInteractInfo _0024YbB(HotSpringRoleInteractInfo _1)
 	{
 		return new ProHotSpringRoleInteractInfo
 		{
@@ -11257,7 +11257,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static HotSpringGameStatisticInfo _0024TbB(ProHotSpringGameStatisticInfo _1)
+	public static HotSpringGameStatisticInfo _0024zbB(ProHotSpringGameStatisticInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11269,13 +11269,13 @@ public static class PBTransformer
 		{
 			if (roleInfo != null)
 			{
-				hotSpringGameStatisticInfo.RoleInfos.Add(_0024SbB(roleInfo));
+				hotSpringGameStatisticInfo.RoleInfos.Add(_0024ybB(roleInfo));
 			}
 		}
 		return hotSpringGameStatisticInfo;
 	}
 
-	public static ProHotSpringGameStatisticInfo _0024ubB(HotSpringGameStatisticInfo _1)
+	public static ProHotSpringGameStatisticInfo _0024ZbB(HotSpringGameStatisticInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11287,13 +11287,13 @@ public static class PBTransformer
 		{
 			if (roleInfo != null)
 			{
-				proHotSpringGameStatisticInfo.RoleInfos.Add(_0024tbB(roleInfo));
+				proHotSpringGameStatisticInfo.RoleInfos.Add(_0024YbB(roleInfo));
 			}
 		}
 		return proHotSpringGameStatisticInfo;
 	}
 
-	public static List<HotSpringBroadcastInfo> _0024UbB(List<ProHotSpringBroadcastInfo> _1)
+	public static List<HotSpringBroadcastInfo> _0024aBB(List<ProHotSpringBroadcastInfo> _1)
 	{
 		List<HotSpringBroadcastInfo> list = new List<HotSpringBroadcastInfo>();
 		foreach (ProHotSpringBroadcastInfo item2 in _1)
@@ -11309,7 +11309,7 @@ public static class PBTransformer
 		return list;
 	}
 
-	public static IEnumerable<ProHotSpringBroadcastInfo> _0024vbB(List<HotSpringBroadcastInfo> _1)
+	public static IEnumerable<ProHotSpringBroadcastInfo> _0024ABB(List<HotSpringBroadcastInfo> _1)
 	{
 		foreach (HotSpringBroadcastInfo item in _1)
 		{
@@ -11322,7 +11322,7 @@ public static class PBTransformer
 		}
 	}
 
-	public static JewelryPlanInfo _0024VbB(ProJewelryPlanInfo _1)
+	public static JewelryPlanInfo _0024bBB(ProJewelryPlanInfo _1)
 	{
 		return new JewelryPlanInfo
 		{
@@ -11333,7 +11333,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProJewelryPlanInfo _0024wbB(JewelryPlanInfo _1)
+	public static ProJewelryPlanInfo _0024BBB(JewelryPlanInfo _1)
 	{
 		ProJewelryPlanInfo proJewelryPlanInfo = new ProJewelryPlanInfo();
 		proJewelryPlanInfo.CharId = _1.m_charId;
@@ -11343,7 +11343,7 @@ public static class PBTransformer
 		return proJewelryPlanInfo;
 	}
 
-	public static ProJiuRuProEntryInfo _0024WbB(JiuRuProEntryInfo _1)
+	public static ProJiuRuProEntryInfo _0024cBB(JiuRuProEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11368,7 +11368,7 @@ public static class PBTransformer
 		return proJiuRuProEntryInfo;
 	}
 
-	public static JiuRuProEntryInfo _0024xbB(ProJiuRuProEntryInfo _1)
+	public static JiuRuProEntryInfo _0024CBB(ProJiuRuProEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11393,7 +11393,7 @@ public static class PBTransformer
 		return jiuRuProEntryInfo;
 	}
 
-	public static ProJiuRuProBattleCompletedInfo _0024XbB(JiuRuProBattleCompletedInfo _1)
+	public static ProJiuRuProBattleCompletedInfo _0024dBB(JiuRuProBattleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11404,14 +11404,14 @@ public static class PBTransformer
 		{
 			foreach (CharSimpleInfo charInfo in _1.CharInfos)
 			{
-				proJiuRuProBattleCompletedInfo.CharInfos.Add(_0024IXb(charInfo));
+				proJiuRuProBattleCompletedInfo.CharInfos.Add(_0024oXb(charInfo));
 			}
 		}
 		proJiuRuProBattleCompletedInfo.EntryId = _1.EntryId;
 		return proJiuRuProBattleCompletedInfo;
 	}
 
-	public static JiuRuProBattleCompletedInfo _0024ybB(ProJiuRuProBattleCompletedInfo _1)
+	public static JiuRuProBattleCompletedInfo _0024DBB(ProJiuRuProBattleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11422,14 +11422,14 @@ public static class PBTransformer
 		{
 			foreach (ProCharSimpleInfo charInfo in _1.CharInfos)
 			{
-				jiuRuProBattleCompletedInfo.CharInfos.Add(_0024iXb(charInfo));
+				jiuRuProBattleCompletedInfo.CharInfos.Add(_0024NXb(charInfo));
 			}
 		}
 		jiuRuProBattleCompletedInfo.EntryId = _1.EntryId;
 		return jiuRuProBattleCompletedInfo;
 	}
 
-	public static JiuruCompanionEnterInfo _0024YbB(ProJiuruCompanionEnterInfo _1)
+	public static JiuruCompanionEnterInfo _0024eBB(ProJiuruCompanionEnterInfo _1)
 	{
 		return new JiuruCompanionEnterInfo
 		{
@@ -11439,7 +11439,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProJiuruCompanionEnterInfo _0024zbB(JiuruCompanionEnterInfo _1)
+	public static ProJiuruCompanionEnterInfo _0024EBB(JiuruCompanionEnterInfo _1)
 	{
 		return new ProJiuruCompanionEnterInfo
 		{
@@ -11449,7 +11449,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static JiuruTowerFormationInfo _0024ZbB(ProJiuruTowerFormationInfo _1)
+	public static JiuruTowerFormationInfo _0024fBB(ProJiuruTowerFormationInfo _1)
 	{
 		JiuruTowerFormationInfo jiuruTowerFormationInfo = new JiuruTowerFormationInfo(_1.SubLevelId);
 		foreach (int formation in _1.Formations)
@@ -11459,7 +11459,7 @@ public static class PBTransformer
 		return jiuruTowerFormationInfo;
 	}
 
-	public static ProJiuruTowerFormationInfo _0024aBB(JiuruTowerFormationInfo _1)
+	public static ProJiuruTowerFormationInfo _0024FBB(JiuruTowerFormationInfo _1)
 	{
 		ProJiuruTowerFormationInfo proJiuruTowerFormationInfo = new ProJiuruTowerFormationInfo();
 		proJiuruTowerFormationInfo.SubLevelId = _1.SubLevelId;
@@ -11467,7 +11467,7 @@ public static class PBTransformer
 		return proJiuruTowerFormationInfo;
 	}
 
-	public static LockGameFuncParam _0024ABB(ProLockGameFuncParam _1)
+	public static LockGameFuncParam _0024gBB(ProLockGameFuncParam _1)
 	{
 		LockGameFuncParam lockGameFuncParam = new LockGameFuncParam();
 		lockGameFuncParam.P1 = _1.P1;
@@ -11475,7 +11475,7 @@ public static class PBTransformer
 		return lockGameFuncParam;
 	}
 
-	public static ProLockGameFuncParam _0024bBB(LockGameFuncParam _1)
+	public static ProLockGameFuncParam _0024GBB(LockGameFuncParam _1)
 	{
 		ProLockGameFuncParam proLockGameFuncParam = new ProLockGameFuncParam();
 		proLockGameFuncParam.P1 = _1.P1;
@@ -11483,7 +11483,7 @@ public static class PBTransformer
 		return proLockGameFuncParam;
 	}
 
-	public static ProMail _0024BBB(Mail _1)
+	public static ProMail _0024hBB(Mail _1)
 	{
 		ProMail pbMail = new ProMail();
 		if (_1.MailType == MailType.MailType_Custom)
@@ -11500,7 +11500,7 @@ public static class PBTransformer
 			{
 				customMail.Attachments.ForEach((ItemInfo itemInfo) =>
 				{
-					pbMail.CustomInfo.Attachments.Add(_0024OVb(itemInfo));
+					pbMail.CustomInfo.Attachments.Add(_0024tVb(itemInfo));
 				});
 			}
 		}
@@ -11516,21 +11516,21 @@ public static class PBTransformer
 		pbMail.Status = (int)_1.Status;
 		pbMail.SendTime = _1.SendTime.Ticks;
 		pbMail.ReadedOrGotAttachmentTime = _1.ReadTime.Ticks;
-		pbMail.ExtParams = string.Copy(_1._0024Mjb());
+		pbMail.ExtParams = string.Copy(_1._0024pjb());
 		return pbMail;
 	}
 
-	public static List<ProMail> _0024cBB(List<Mail> _1)
+	public static List<ProMail> _0024HBB(List<Mail> _1)
 	{
 		List<ProMail> list = new List<ProMail>();
 		foreach (Mail item in _1)
 		{
-			list.Add(_0024BBB(item));
+			list.Add(_0024hBB(item));
 		}
 		return list;
 	}
 
-	public static Mail _0024CBB(ProMail _1)
+	public static Mail _0024iBB(ProMail _1)
 	{
 		Mail mail = null;
 		if (_1.MailType == 1)
@@ -11546,7 +11546,7 @@ public static class PBTransformer
 			{
 				_1.CustomInfo.Attachments.ForEach((ProItemInfo proItemInfo) =>
 				{
-					info.Attachments.Add(_0024PVb(proItemInfo));
+					info.Attachments.Add(_0024uVb(proItemInfo));
 				});
 			}
 			mail = info;
@@ -11560,45 +11560,45 @@ public static class PBTransformer
 		mail.Status = (MailStatus)_1.Status;
 		mail.SendTime = new DateTime(_1.SendTime);
 		mail.ReadTime = new DateTime(_1.ReadedOrGotAttachmentTime);
-		mail._0024mjb(_1.ExtParams);
+		mail._0024Ojb(_1.ExtParams);
 		return mail;
 	}
 
-	public static List<Mail> _0024dBB(List<ProMail> _1)
+	public static List<Mail> _0024IBB(List<ProMail> _1)
 	{
 		List<Mail> list = new List<Mail>();
 		foreach (ProMail item in _1)
 		{
-			list.Add(_0024CBB(item));
+			list.Add(_0024iBB(item));
 		}
 		return list;
 	}
 
-	public static MailAttachmentInfo _0024DBB(ProMailAttachmentInfo _1)
+	public static MailAttachmentInfo _0024jBB(ProMailAttachmentInfo _1)
 	{
 		MailAttachmentInfo mailAttachmentInfo = new MailAttachmentInfo();
 		mailAttachmentInfo.InstanceId = _1.InstanceId;
-		mailAttachmentInfo.Attachment = _0024NVb(_1.Attachment);
+		mailAttachmentInfo.Attachment = _0024sVb(_1.Attachment);
 		foreach (ProAddCurrencyRule addCurrencyRule in _1.AddCurrencyRules)
 		{
-			mailAttachmentInfo.AddCurrencyRules.Add(_0024NYb(addCurrencyRule));
+			mailAttachmentInfo.AddCurrencyRules.Add(_0024tYb(addCurrencyRule));
 		}
 		return mailAttachmentInfo;
 	}
 
-	public static ProMailAttachmentInfo _0024eBB(MailAttachmentInfo _1)
+	public static ProMailAttachmentInfo _0024JBB(MailAttachmentInfo _1)
 	{
 		ProMailAttachmentInfo proMailAttachmentInfo = new ProMailAttachmentInfo();
 		proMailAttachmentInfo.InstanceId = _1.InstanceId;
-		proMailAttachmentInfo.Attachment.AddRange(_0024oVb(_1.Attachment));
+		proMailAttachmentInfo.Attachment.AddRange(_0024SVb(_1.Attachment));
 		foreach (AddCurrencyRule addCurrencyRule in _1.AddCurrencyRules)
 		{
-			proMailAttachmentInfo.AddCurrencyRules.Add(_0024oYb(addCurrencyRule));
+			proMailAttachmentInfo.AddCurrencyRules.Add(_0024TYb(addCurrencyRule));
 		}
 		return proMailAttachmentInfo;
 	}
 
-	public static ProcessingMissionInfo _0024EBB(ProProcessingMissionInfo _1)
+	public static ProcessingMissionInfo _0024sBB(ProProcessingMissionInfo _1)
 	{
 		return new ProcessingMissionInfo
 		{
@@ -11609,7 +11609,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProProcessingMissionInfo _0024fBB(ProcessingMissionInfo _1)
+	public static ProProcessingMissionInfo _0024SBB(ProcessingMissionInfo _1)
 	{
 		return new ProProcessingMissionInfo
 		{
@@ -11620,7 +11620,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static NoviceMissionInfo _0024FBB(ProNoviceMissionInfo _1)
+	public static NoviceMissionInfo _0024tBB(ProNoviceMissionInfo _1)
 	{
 		NoviceMissionInfo noviceMissionInfo = new NoviceMissionInfo
 		{
@@ -11638,7 +11638,7 @@ public static class PBTransformer
 		return noviceMissionInfo;
 	}
 
-	public static ProNoviceMissionInfo _0024gBB(NoviceMissionInfo _1)
+	public static ProNoviceMissionInfo _0024TBB(NoviceMissionInfo _1)
 	{
 		ProNoviceMissionInfo proNoviceMissionInfo = new ProNoviceMissionInfo
 		{
@@ -11657,7 +11657,7 @@ public static class PBTransformer
 		return proNoviceMissionInfo;
 	}
 
-	public static NoviceLevelMissionInfo _0024GBB(ProNoviceLevelMissionInfo _1)
+	public static NoviceLevelMissionInfo _0024uBB(ProNoviceLevelMissionInfo _1)
 	{
 		NoviceLevelMissionInfo noviceLevelMissionInfo = new NoviceLevelMissionInfo
 		{
@@ -11677,7 +11677,7 @@ public static class PBTransformer
 		return noviceLevelMissionInfo;
 	}
 
-	public static ProNoviceLevelMissionInfo _0024hBB(NoviceLevelMissionInfo _1)
+	public static ProNoviceLevelMissionInfo _0024UBB(NoviceLevelMissionInfo _1)
 	{
 		ProNoviceLevelMissionInfo proNoviceLevelMissionInfo = new ProNoviceLevelMissionInfo();
 		proNoviceLevelMissionInfo.Status = (int)_1.Status;
@@ -11689,7 +11689,7 @@ public static class PBTransformer
 		return proNoviceLevelMissionInfo;
 	}
 
-	public static MotseTheoryUnit _0024HBB(ProMotseTheoryUnit _1)
+	public static MotseTheoryUnit _0024vBB(ProMotseTheoryUnit _1)
 	{
 		MotseTheoryUnit info = new MotseTheoryUnit();
 		info.Id = _1.Id;
@@ -11708,7 +11708,7 @@ public static class PBTransformer
 		return info;
 	}
 
-	public static ProMotseTheoryUnit _0024iBB(MotseTheoryUnit _1)
+	public static ProMotseTheoryUnit _0024VBB(MotseTheoryUnit _1)
 	{
 		ProMotseTheoryUnit proMotseTheoryUnit = new ProMotseTheoryUnit();
 		proMotseTheoryUnit.Id = _1.Id;
@@ -11721,7 +11721,7 @@ public static class PBTransformer
 		return proMotseTheoryUnit;
 	}
 
-	public static MountainBattleNodeInfo _0024IBB(ProMountainBattleNodeInfo _1)
+	public static MountainBattleNodeInfo _0024wBB(ProMountainBattleNodeInfo _1)
 	{
 		return new MountainBattleNodeInfo
 		{
@@ -11732,7 +11732,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProMountainBattleNodeInfo _0024jBB(MountainBattleNodeInfo _1)
+	public static ProMountainBattleNodeInfo _0024WBB(MountainBattleNodeInfo _1)
 	{
 		return new ProMountainBattleNodeInfo
 		{
@@ -11742,29 +11742,29 @@ public static class PBTransformer
 		};
 	}
 
-	public static MountainEventNodeInfo _0024JBB(ProMountainEventNodeInfo _1)
+	public static MountainEventNodeInfo _0024xBB(ProMountainEventNodeInfo _1)
 	{
 		MountainEventNodeInfo info = new MountainEventNodeInfo();
 		info.NodeId = _1.Node;
 		_1.EventInfos.ForEach((ProMountainEventInfo proMountainEventInfo) =>
 		{
-			info.EventInfos.Add(_0024KBB(proMountainEventInfo));
+			info.EventInfos.Add(_0024yBB(proMountainEventInfo));
 		});
 		return info;
 	}
 
-	public static ProMountainEventNodeInfo _0024kBB(MountainEventNodeInfo _1)
+	public static ProMountainEventNodeInfo _0024XBB(MountainEventNodeInfo _1)
 	{
 		ProMountainEventNodeInfo pbInfo = new ProMountainEventNodeInfo();
 		pbInfo.Node = _1.NodeId;
 		_1.EventInfos.ForEach((MountainEventInfo mountainEventInfo) =>
 		{
-			pbInfo.EventInfos.Add(_0024lBB(mountainEventInfo));
+			pbInfo.EventInfos.Add(_0024YBB(mountainEventInfo));
 		});
 		return pbInfo;
 	}
 
-	public static MountainEventInfo _0024KBB(ProMountainEventInfo _1)
+	public static MountainEventInfo _0024yBB(ProMountainEventInfo _1)
 	{
 		MountainEventInfo info = new MountainEventInfo();
 		info.EventType = (MountainEventNodeType)_1.EventType;
@@ -11778,7 +11778,7 @@ public static class PBTransformer
 		return info;
 	}
 
-	public static ProMountainEventInfo _0024lBB(MountainEventInfo _1)
+	public static ProMountainEventInfo _0024YBB(MountainEventInfo _1)
 	{
 		ProMountainEventInfo pbInfo = new ProMountainEventInfo();
 		pbInfo.EventType = (int)_1.EventType;
@@ -11792,7 +11792,7 @@ public static class PBTransformer
 		return pbInfo;
 	}
 
-	public static ProOldRegionCopyInfo _0024LBB(OldRegionCopyInfo _1)
+	public static ProOldRegionCopyInfo _0024zBB(OldRegionCopyInfo _1)
 	{
 		return new ProOldRegionCopyInfo
 		{
@@ -11801,7 +11801,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static OldRegionCopyInfo _0024mBB(ProOldRegionCopyInfo _1)
+	public static OldRegionCopyInfo _0024ZBB(ProOldRegionCopyInfo _1)
 	{
 		return new OldRegionCopyInfo
 		{
@@ -11810,7 +11810,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProOldRegionLevelInfo _0024MBB(OldRegionLevelInfo _1)
+	public static ProOldRegionLevelInfo _0024acB(OldRegionLevelInfo _1)
 	{
 		return new ProOldRegionLevelInfo
 		{
@@ -11819,7 +11819,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static OldRegionLevelInfo _0024nBB(ProOldRegionLevelInfo _1)
+	public static OldRegionLevelInfo _0024AcB(ProOldRegionLevelInfo _1)
 	{
 		return new OldRegionLevelInfo
 		{
@@ -11828,7 +11828,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProOldRegionHighestInfo _0024NBB(OldRegionHighestInfo _1)
+	public static ProOldRegionHighestInfo _0024bcB(OldRegionHighestInfo _1)
 	{
 		ProOldRegionHighestInfo proOldRegionHighestInfo = new ProOldRegionHighestInfo();
 		proOldRegionHighestInfo.Type = (int)_1.Type;
@@ -11837,7 +11837,7 @@ public static class PBTransformer
 		return proOldRegionHighestInfo;
 	}
 
-	public static OldRegionHighestInfo _0024oBB(ProOldRegionHighestInfo _1)
+	public static OldRegionHighestInfo _0024BcB(ProOldRegionHighestInfo _1)
 	{
 		OldRegionHighestInfo oldRegionHighestInfo = new OldRegionHighestInfo((OldRegionCopyBattleType)_1.Type);
 		oldRegionHighestInfo.Score = _1.Score;
@@ -11845,7 +11845,7 @@ public static class PBTransformer
 		return oldRegionHighestInfo;
 	}
 
-	public static OperationalActivityEmbedMission _0024OBB(ProOperationalActivityEmbedMission _1)
+	public static OperationalActivityEmbedMission _0024ccB(ProOperationalActivityEmbedMission _1)
 	{
 		return new OperationalActivityEmbedMission
 		{
@@ -11854,7 +11854,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProOperationalActivityEmbedMission _0024pBB(OperationalActivityEmbedMission _1)
+	public static ProOperationalActivityEmbedMission _0024CcB(OperationalActivityEmbedMission _1)
 	{
 		return new ProOperationalActivityEmbedMission
 		{
@@ -11863,7 +11863,7 @@ public static class PBTransformer
 		};
 	}
 
-	private static ProPrayerInfo _0024PBB(PrayerInfo _1)
+	private static ProPrayerInfo _0024dcB(PrayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11887,7 +11887,7 @@ public static class PBTransformer
 		return proPrayerInfo;
 	}
 
-	private static ProDecorateHouseInfo _0024qBB(DecorateHouseInfo _1)
+	private static ProDecorateHouseInfo _0024DcB(DecorateHouseInfo _1)
 	{
 		return new ProDecorateHouseInfo
 		{
@@ -11896,7 +11896,7 @@ public static class PBTransformer
 		};
 	}
 
-	private static DecorateHouseInfo _0024QBB(ProDecorateHouseInfo _1)
+	private static DecorateHouseInfo _0024ecB(ProDecorateHouseInfo _1)
 	{
 		return new DecorateHouseInfo
 		{
@@ -11905,7 +11905,7 @@ public static class PBTransformer
 		};
 	}
 
-	private static ProLionDanceInfo _0024rBB(LionDanceInfo _1)
+	private static ProLionDanceInfo _0024EcB(LionDanceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11927,7 +11927,7 @@ public static class PBTransformer
 		return proLionDanceInfo;
 	}
 
-	private static LionDanceInfo _0024RBB(ProLionDanceInfo _1)
+	private static LionDanceInfo _0024fcB(ProLionDanceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11949,7 +11949,7 @@ public static class PBTransformer
 		return lionDanceInfo;
 	}
 
-	private static ProMakeMoneyInfo _0024sBB(MakeMoneyInfo _1)
+	private static ProMakeMoneyInfo _0024FcB(MakeMoneyInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11973,7 +11973,7 @@ public static class PBTransformer
 		return proMakeMoneyInfo;
 	}
 
-	private static PrayerInfo _0024SBB(ProPrayerInfo _1)
+	private static PrayerInfo _0024gcB(ProPrayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -11997,7 +11997,7 @@ public static class PBTransformer
 		return prayerInfo;
 	}
 
-	private static MakeMoneyInfo _0024tBB(ProMakeMoneyInfo _1)
+	private static MakeMoneyInfo _0024GcB(ProMakeMoneyInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12021,7 +12021,7 @@ public static class PBTransformer
 		return makeMoneyInfo;
 	}
 
-	public static OperationalActivityInfoBase _0024TBB(ProOperationalActivityInfo _1)
+	public static OperationalActivityInfoBase _0024hcB(ProOperationalActivityInfo _1)
 	{
 		OperationalActivityInfoBase operationalActivityInfoBase = null;
 		if (_1.MissionInfo != null)
@@ -12029,7 +12029,7 @@ public static class PBTransformer
 			MissionOperationalActivityInfo missionOperationalActivityInfo = new MissionOperationalActivityInfo();
 			foreach (ProOperationalActivityEmbedMission mission in _1.MissionInfo.Missions)
 			{
-				missionOperationalActivityInfo.Missions.Add(_0024OBB(mission));
+				missionOperationalActivityInfo.Missions.Add(_0024ccB(mission));
 			}
 			operationalActivityInfoBase = missionOperationalActivityInfo;
 		}
@@ -12059,7 +12059,7 @@ public static class PBTransformer
 				{
 					IsCanGet = _1.RechargeBenefitInfo.IsCanGet,
 					RechargeMoneyCount = _1.RechargeBenefitInfo.RechargeMoneyCount,
-					Rewards = _0024qVb(_1.RechargeBenefitInfo.Rewards)
+					Rewards = _0024UVb(_1.RechargeBenefitInfo.Rewards)
 				}
 			};
 		}
@@ -12087,17 +12087,17 @@ public static class PBTransformer
 			ProSpringFestivalOperationalActivityInfo springFestivalInfo = _1.SpringFestivalInfo;
 			operationalActivityInfoBase = new SpringFestivalActivityInfo
 			{
-				DecorateHouseInfo = _0024QBB(springFestivalInfo.DecorateHouse),
-				PrayerInfo = _0024SBB(springFestivalInfo.PrayerInfo)
+				DecorateHouseInfo = _0024ecB(springFestivalInfo.DecorateHouse),
+				PrayerInfo = _0024gcB(springFestivalInfo.PrayerInfo)
 			};
 		}
 		else if (_1.MakeMoneyInfo != null)
 		{
-			operationalActivityInfoBase = _0024tBB(_1.MakeMoneyInfo);
+			operationalActivityInfoBase = _0024GcB(_1.MakeMoneyInfo);
 		}
 		else if (_1.LionDanceInfo != null)
 		{
-			operationalActivityInfoBase = _0024RBB(_1.LionDanceInfo);
+			operationalActivityInfoBase = _0024fcB(_1.LionDanceInfo);
 		}
 		else if (_1.EnchantmentScrollSelectInfo != null)
 		{
@@ -12128,7 +12128,7 @@ public static class PBTransformer
 			RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo = new RechargeSignOperationalActivityInfo();
 			foreach (ProRechargeSignActivityInfo signInfo in _1.RechargeSignInfo.SignInfos)
 			{
-				rechargeSignOperationalActivityInfo.SignInfos.Add(_0024XBB(signInfo));
+				rechargeSignOperationalActivityInfo.SignInfos.Add(_0024lcB(signInfo));
 			}
 			operationalActivityInfoBase = rechargeSignOperationalActivityInfo;
 		}
@@ -12146,7 +12146,7 @@ public static class PBTransformer
 			AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo = new AccumulateSelectCardActivityInfo();
 			foreach (ProAccumulateSelectCardPhaseInfo phaseInfo in _1.AccumulateSelectCard.PhaseInfos)
 			{
-				accumulateSelectCardActivityInfo.PhaseInfos.Add(_0024YBB(phaseInfo));
+				accumulateSelectCardActivityInfo.PhaseInfos.Add(_0024mcB(phaseInfo));
 			}
 			operationalActivityInfoBase = accumulateSelectCardActivityInfo;
 		}
@@ -12177,17 +12177,17 @@ public static class PBTransformer
 		return operationalActivityInfoBase;
 	}
 
-	public static RechargeBenefitLinkInfo _0024uBB(ProRechargeBenefitOperationalActivityInfo _1)
+	public static RechargeBenefitLinkInfo _0024HcB(ProRechargeBenefitOperationalActivityInfo _1)
 	{
 		return new RechargeBenefitLinkInfo
 		{
 			IsCanGet = _1.IsCanGet,
 			RechargeMoneyCount = _1.RechargeMoneyCount,
-			Rewards = _0024qVb(_1.Rewards)
+			Rewards = _0024UVb(_1.Rewards)
 		};
 	}
 
-	public static ProOperationalActivityBasInfo _0024UBB(OperationalActivityInfoBase _1)
+	public static ProOperationalActivityBasInfo _0024icB(OperationalActivityInfoBase _1)
 	{
 		return new ProOperationalActivityBasInfo
 		{
@@ -12203,10 +12203,10 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProOperationalActivityInfo _0024vBB(OperationalActivityInfoBase _1)
+	public static ProOperationalActivityInfo _0024IcB(OperationalActivityInfoBase _1)
 	{
 		ProOperationalActivityInfo proOperationalActivityInfo = new ProOperationalActivityInfo();
-		proOperationalActivityInfo.OperationalActivityBasInfo = _0024UBB(_1);
+		proOperationalActivityInfo.OperationalActivityBasInfo = _0024icB(_1);
 		MissionOperationalActivityInfo missionOperationalActivityInfo = _1 as MissionOperationalActivityInfo;
 		ExchangeOperationalActivityInfo exchangeOperationalActivityInfo = _1 as ExchangeOperationalActivityInfo;
 		TurntableOperationalActivityInfo turntableOperationalActivityInfo = _1 as TurntableOperationalActivityInfo;
@@ -12230,7 +12230,7 @@ public static class PBTransformer
 			proOperationalActivityInfo.MissionInfo = new ProMissionOperationalActivityInfo();
 			foreach (OperationalActivityEmbedMission mission in missionOperationalActivityInfo.Missions)
 			{
-				proOperationalActivityInfo.MissionInfo.Missions.Add(_0024pBB(mission));
+				proOperationalActivityInfo.MissionInfo.Missions.Add(_0024CcB(mission));
 			}
 		}
 		else if (exchangeOperationalActivityInfo != null)
@@ -12254,7 +12254,7 @@ public static class PBTransformer
 		}
 		else if (rechargeBenefitOperationActivityInfo != null)
 		{
-			proOperationalActivityInfo.RechargeBenefitInfo = _0024VBB(rechargeBenefitOperationActivityInfo.LinkInfo);
+			proOperationalActivityInfo.RechargeBenefitInfo = _0024jcB(rechargeBenefitOperationActivityInfo.LinkInfo);
 		}
 		else if (shareOperationalActivityInfo != null)
 		{
@@ -12276,17 +12276,17 @@ public static class PBTransformer
 		{
 			proOperationalActivityInfo.SpringFestivalInfo = new ProSpringFestivalOperationalActivityInfo
 			{
-				DecorateHouse = _0024qBB(springFestivalActivityInfo.DecorateHouseInfo),
-				PrayerInfo = _0024PBB(springFestivalActivityInfo.PrayerInfo)
+				DecorateHouse = _0024DcB(springFestivalActivityInfo.DecorateHouseInfo),
+				PrayerInfo = _0024dcB(springFestivalActivityInfo.PrayerInfo)
 			};
 		}
 		else if (lionDanceInfo != null)
 		{
-			proOperationalActivityInfo.LionDanceInfo = _0024rBB(lionDanceInfo);
+			proOperationalActivityInfo.LionDanceInfo = _0024EcB(lionDanceInfo);
 		}
 		else if (makeMoneyInfo != null)
 		{
-			proOperationalActivityInfo.MakeMoneyInfo = _0024sBB(makeMoneyInfo);
+			proOperationalActivityInfo.MakeMoneyInfo = _0024FcB(makeMoneyInfo);
 		}
 		else if (enchantmentScrollSelectActivityInfo != null)
 		{
@@ -12312,7 +12312,7 @@ public static class PBTransformer
 			proOperationalActivityInfo.RechargeSignInfo = new ProRechargeSignOperationalActivityInfo();
 			foreach (RechargeSignActivityInfo signInfo in rechargeSignOperationalActivityInfo.SignInfos)
 			{
-				ProRechargeSignActivityInfo proRechargeSignActivityInfo = _0024xBB(signInfo);
+				ProRechargeSignActivityInfo proRechargeSignActivityInfo = _0024KcB(signInfo);
 				if (proRechargeSignActivityInfo != null)
 				{
 					proOperationalActivityInfo.RechargeSignInfo.SignInfos.Add(proRechargeSignActivityInfo);
@@ -12329,7 +12329,7 @@ public static class PBTransformer
 			proOperationalActivityInfo.AccumulateSelectCard = new ProAccumulateSelectCardOperationalActivityInfo();
 			foreach (AccumulateSelectCardPhaseInfo phaseInfo in accumulateSelectCardActivityInfo.PhaseInfos)
 			{
-				proOperationalActivityInfo.AccumulateSelectCard.PhaseInfos.Add(_0024yBB(phaseInfo));
+				proOperationalActivityInfo.AccumulateSelectCard.PhaseInfos.Add(_0024LcB(phaseInfo));
 			}
 		}
 		else if (selectWishJewelryActivityInfo != null)
@@ -12346,16 +12346,16 @@ public static class PBTransformer
 		return proOperationalActivityInfo;
 	}
 
-	public static ProRechargeBenefitOperationalActivityInfo _0024VBB(RechargeBenefitLinkInfo _1)
+	public static ProRechargeBenefitOperationalActivityInfo _0024jcB(RechargeBenefitLinkInfo _1)
 	{
 		ProRechargeBenefitOperationalActivityInfo proRechargeBenefitOperationalActivityInfo = new ProRechargeBenefitOperationalActivityInfo();
 		proRechargeBenefitOperationalActivityInfo.IsCanGet = _1.IsCanGet;
 		proRechargeBenefitOperationalActivityInfo.RechargeMoneyCount = _1.RechargeMoneyCount;
-		proRechargeBenefitOperationalActivityInfo.Rewards.AddRange(_0024pVb(_1.Rewards));
+		proRechargeBenefitOperationalActivityInfo.Rewards.AddRange(_0024TVb(_1.Rewards));
 		return proRechargeBenefitOperationalActivityInfo;
 	}
 
-	public static ProWebInfoShowControl _0024wBB(WebInfoShowControl _1)
+	public static ProWebInfoShowControl _0024JcB(WebInfoShowControl _1)
 	{
 		return new ProWebInfoShowControl
 		{
@@ -12364,7 +12364,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static WebInfoShowControl _0024WBB(ProWebInfoShowControl _1)
+	public static WebInfoShowControl _0024kcB(ProWebInfoShowControl _1)
 	{
 		WebInfoShowControl webInfoShowControl = new WebInfoShowControl();
 		DateTime beginTime = new DateTime(_1.BeginTime);
@@ -12374,7 +12374,7 @@ public static class PBTransformer
 		return webInfoShowControl;
 	}
 
-	public static ProRechargeSignActivityInfo _0024xBB(RechargeSignActivityInfo _1)
+	public static ProRechargeSignActivityInfo _0024KcB(RechargeSignActivityInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12390,7 +12390,7 @@ public static class PBTransformer
 		return proRechargeSignActivityInfo;
 	}
 
-	public static RechargeSignActivityInfo _0024XBB(ProRechargeSignActivityInfo _1)
+	public static RechargeSignActivityInfo _0024lcB(ProRechargeSignActivityInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12406,34 +12406,34 @@ public static class PBTransformer
 		return rechargeSignActivityInfo;
 	}
 
-	private static ProAccumulateSelectCardPhaseInfo _0024yBB(AccumulateSelectCardPhaseInfo _1)
+	private static ProAccumulateSelectCardPhaseInfo _0024LcB(AccumulateSelectCardPhaseInfo _1)
 	{
 		ProAccumulateSelectCardPhaseInfo proAccumulateSelectCardPhaseInfo = new ProAccumulateSelectCardPhaseInfo();
 		proAccumulateSelectCardPhaseInfo.PhaseId = _1.PhaseId;
 		proAccumulateSelectCardPhaseInfo.PhaseCompleteTime = _1.PhaseLastSelectCardTime.Ticks;
 		foreach (AccumulateSelectCardMilestoneInfo milestoneInfo in _1.MilestoneInfos)
 		{
-			proAccumulateSelectCardPhaseInfo.MilestoneInfos.Add(_0024zBB(milestoneInfo));
+			proAccumulateSelectCardPhaseInfo.MilestoneInfos.Add(_0024McB(milestoneInfo));
 		}
 		proAccumulateSelectCardPhaseInfo.PhaseSelectCardCount = _1.PhaseSelectCardCount;
 		proAccumulateSelectCardPhaseInfo.HasClaimedPhaseReward = _1.HasClaimedPhaseReward;
 		return proAccumulateSelectCardPhaseInfo;
 	}
 
-	public static AccumulateSelectCardPhaseInfo _0024YBB(ProAccumulateSelectCardPhaseInfo _1)
+	public static AccumulateSelectCardPhaseInfo _0024mcB(ProAccumulateSelectCardPhaseInfo _1)
 	{
 		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = new AccumulateSelectCardPhaseInfo(_1.PhaseId);
 		accumulateSelectCardPhaseInfo.PhaseLastSelectCardTime = new DateTime(_1.PhaseCompleteTime);
 		foreach (ProAccumulateSelectCardMilestoneInfo milestoneInfo in _1.MilestoneInfos)
 		{
-			accumulateSelectCardPhaseInfo.MilestoneInfos.Add(_0024ZBB(milestoneInfo));
+			accumulateSelectCardPhaseInfo.MilestoneInfos.Add(_0024ncB(milestoneInfo));
 		}
 		accumulateSelectCardPhaseInfo.PhaseSelectCardCount = _1.PhaseSelectCardCount;
 		accumulateSelectCardPhaseInfo.HasClaimedPhaseReward = _1.HasClaimedPhaseReward;
 		return accumulateSelectCardPhaseInfo;
 	}
 
-	public static ProAccumulateSelectCardMilestoneInfo _0024zBB(AccumulateSelectCardMilestoneInfo _1)
+	public static ProAccumulateSelectCardMilestoneInfo _0024McB(AccumulateSelectCardMilestoneInfo _1)
 	{
 		return new ProAccumulateSelectCardMilestoneInfo
 		{
@@ -12443,7 +12443,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static AccumulateSelectCardMilestoneInfo _0024ZBB(ProAccumulateSelectCardMilestoneInfo _1)
+	public static AccumulateSelectCardMilestoneInfo _0024ncB(ProAccumulateSelectCardMilestoneInfo _1)
 	{
 		return new AccumulateSelectCardMilestoneInfo(_1.MilestoneId)
 		{
@@ -12452,7 +12452,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static RiftChapterInfo _0024acB(ProRiftChapterInfo _1)
+	public static RiftChapterInfo _0024NcB(ProRiftChapterInfo _1)
 	{
 		RiftChapterInfo riftChapterInfo = new RiftChapterInfo();
 		riftChapterInfo.m_id = _1.ChapterId;
@@ -12460,7 +12460,7 @@ public static class PBTransformer
 		return riftChapterInfo;
 	}
 
-	public static ProRiftChapterInfo _0024AcB(RiftChapterInfo _1)
+	public static ProRiftChapterInfo _0024ocB(RiftChapterInfo _1)
 	{
 		ProRiftChapterInfo proRiftChapterInfo = new ProRiftChapterInfo();
 		proRiftChapterInfo.ChapterId = _1.m_id;
@@ -12468,7 +12468,7 @@ public static class PBTransformer
 		return proRiftChapterInfo;
 	}
 
-	public static RiftBattleLevelInfo _0024bcB(ProRiftSectionLevelInfo _1)
+	public static RiftBattleLevelInfo _0024OcB(ProRiftSectionLevelInfo _1)
 	{
 		return new RiftBattleLevelInfo(_1.SeciontId)
 		{
@@ -12477,7 +12477,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProRiftSectionLevelInfo _0024BcB(RiftBattleLevelInfo _1)
+	public static ProRiftSectionLevelInfo _0024pcB(RiftBattleLevelInfo _1)
 	{
 		return new ProRiftSectionLevelInfo
 		{
@@ -12487,7 +12487,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProMarquee _0024ccB(Marquee _1)
+	public static ProMarquee _0024PcB(Marquee _1)
 	{
 		return new ProMarquee
 		{
@@ -12497,7 +12497,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static Marquee _0024CcB(ProMarquee _1)
+	public static Marquee _0024qcB(ProMarquee _1)
 	{
 		return new Marquee
 		{
@@ -12507,7 +12507,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static FormatStringParamInfo _0024dcB(ProFormatStringParamInfo _1)
+	public static FormatStringParamInfo _0024QcB(ProFormatStringParamInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12522,7 +12522,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProFormatStringParamInfo _0024DcB(FormatStringParamInfo _1)
+	public static ProFormatStringParamInfo _0024rcB(FormatStringParamInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12537,7 +12537,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PVPLobbyBattleReportInfo _0024ecB(ProPVPLobbyBattleReportInfo _1)
+	public static PVPLobbyBattleReportInfo _0024RcB(ProPVPLobbyBattleReportInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12548,8 +12548,8 @@ public static class PBTransformer
 		pVPLobbyBattleReportInfo.BattleMode = (PVPLobbyBattleModeType)_1.BattleMode;
 		pVPLobbyBattleReportInfo.ReportName = _1.ReportName;
 		pVPLobbyBattleReportInfo.CreateTime = _1.CreateTime;
-		pVPLobbyBattleReportInfo.AttackerInfo = _0024FcB(_1.AttackerInfo);
-		pVPLobbyBattleReportInfo.DefenderInfo = _0024FcB(_1.DefenderInfo);
+		pVPLobbyBattleReportInfo.AttackerInfo = _0024tcB(_1.AttackerInfo);
+		pVPLobbyBattleReportInfo.DefenderInfo = _0024tcB(_1.DefenderInfo);
 		pVPLobbyBattleReportInfo.BattleReportVersion = _1.BattleReportVersion;
 		pVPLobbyBattleReportInfo.BattleLastMillisecond = _1.BattleLastMillisecond;
 		pVPLobbyBattleReportInfo.WinUserId = _1.WinUserId;
@@ -12560,15 +12560,15 @@ public static class PBTransformer
 		return pVPLobbyBattleReportInfo;
 	}
 
-	public static ProPVPLobbyBattleReportInfo _0024EcB(PVPLobbyBattleReportInfo _1)
+	public static ProPVPLobbyBattleReportInfo _0024scB(PVPLobbyBattleReportInfo _1)
 	{
 		ProPVPLobbyBattleReportInfo proPVPLobbyBattleReportInfo = new ProPVPLobbyBattleReportInfo();
 		proPVPLobbyBattleReportInfo.InstanceId = _1.InstanceId;
 		proPVPLobbyBattleReportInfo.BattleMode = (int)_1.BattleMode;
 		proPVPLobbyBattleReportInfo.ReportName = _1.ReportName;
 		proPVPLobbyBattleReportInfo.CreateTime = _1.CreateTime;
-		proPVPLobbyBattleReportInfo.AttackerInfo = _0024fcB(_1.AttackerInfo);
-		proPVPLobbyBattleReportInfo.DefenderInfo = _0024fcB(_1.DefenderInfo);
+		proPVPLobbyBattleReportInfo.AttackerInfo = _0024ScB(_1.AttackerInfo);
+		proPVPLobbyBattleReportInfo.DefenderInfo = _0024ScB(_1.DefenderInfo);
 		proPVPLobbyBattleReportInfo.BattleReportVersion = _1.BattleReportVersion;
 		proPVPLobbyBattleReportInfo.BattleLastMillisecond = _1.BattleLastMillisecond;
 		proPVPLobbyBattleReportInfo.WinUserId = _1.WinUserId;
@@ -12579,7 +12579,7 @@ public static class PBTransformer
 		return proPVPLobbyBattleReportInfo;
 	}
 
-	public static ProPVPLobbyPlayerSimpleInfo _0024fcB(PVPLobbyPlayerSimpleInfo _1)
+	public static ProPVPLobbyPlayerSimpleInfo _0024ScB(PVPLobbyPlayerSimpleInfo _1)
 	{
 		ProPVPLobbyPlayerSimpleInfo proPVPLobbyPlayerSimpleInfo = new ProPVPLobbyPlayerSimpleInfo();
 		proPVPLobbyPlayerSimpleInfo.SimpleInfo = new ProPlayerSimplestInfo();
@@ -12599,7 +12599,7 @@ public static class PBTransformer
 		return proPVPLobbyPlayerSimpleInfo;
 	}
 
-	public static PVPLobbyPlayerSimpleInfo _0024FcB(ProPVPLobbyPlayerSimpleInfo _1)
+	public static PVPLobbyPlayerSimpleInfo _0024tcB(ProPVPLobbyPlayerSimpleInfo _1)
 	{
 		PVPLobbyPlayerSimpleInfo pVPLobbyPlayerSimpleInfo = new PVPLobbyPlayerSimpleInfo();
 		pVPLobbyPlayerSimpleInfo.UserId = _1.SimpleInfo.UserId;
@@ -12615,7 +12615,7 @@ public static class PBTransformer
 		return pVPLobbyPlayerSimpleInfo;
 	}
 
-	public static ProPVPLobbyRoomInitInfo _0024gcB(PVPLobbyRoomInitInfo _1)
+	public static ProPVPLobbyRoomInitInfo _0024TcB(PVPLobbyRoomInitInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12644,7 +12644,7 @@ public static class PBTransformer
 		return proPVPLobbyRoomInitInfo;
 	}
 
-	public static PVPLobbyRoomInitInfo _0024GcB(ProPVPLobbyRoomInitInfo _1)
+	public static PVPLobbyRoomInitInfo _0024ucB(ProPVPLobbyRoomInitInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12675,19 +12675,19 @@ public static class PBTransformer
 		return pVPLobbyRoomInitInfo;
 	}
 
-	public static ProPVPLobbyRoomBaseInfo _0024hcB(PVPLobbyRoomBaseInfo _1)
+	public static ProPVPLobbyRoomBaseInfo _0024UcB(PVPLobbyRoomBaseInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
 		ProPVPLobbyRoomBaseInfo proPVPLobbyRoomBaseInfo = new ProPVPLobbyRoomBaseInfo();
-		proPVPLobbyRoomBaseInfo.InitInfo = _0024gcB(_1.InitInfo);
+		proPVPLobbyRoomBaseInfo.InitInfo = _0024TcB(_1.InitInfo);
 		if (_1.PlayerInfos != null)
 		{
 			foreach (KeyValuePair<string, PVPLobbyRoomPlayerBaseInfo> playerInfo in _1.PlayerInfos)
 			{
-				proPVPLobbyRoomBaseInfo.PlayerInfos.Add(playerInfo.Key, _0024icB(playerInfo.Value));
+				proPVPLobbyRoomBaseInfo.PlayerInfos.Add(playerInfo.Key, _0024VcB(playerInfo.Value));
 			}
 		}
 		proPVPLobbyRoomBaseInfo.HostUserId = _1.HostUserId;
@@ -12707,20 +12707,20 @@ public static class PBTransformer
 		return proPVPLobbyRoomBaseInfo;
 	}
 
-	public static PVPLobbyRoomBaseInfo _0024HcB(ProPVPLobbyRoomBaseInfo _1)
+	public static PVPLobbyRoomBaseInfo _0024vcB(ProPVPLobbyRoomBaseInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
 		PVPLobbyRoomBaseInfo pVPLobbyRoomBaseInfo = new PVPLobbyRoomBaseInfo();
-		pVPLobbyRoomBaseInfo.InitInfo = _0024GcB(_1.InitInfo);
+		pVPLobbyRoomBaseInfo.InitInfo = _0024ucB(_1.InitInfo);
 		if (_1.PlayerInfos != null)
 		{
 			pVPLobbyRoomBaseInfo.PlayerInfos = new Dictionary<string, PVPLobbyRoomPlayerBaseInfo>();
 			foreach (KeyValuePair<string, ProPVPLobbyRoomPlayerBaseInfo> playerInfo in _1.PlayerInfos)
 			{
-				pVPLobbyRoomBaseInfo.PlayerInfos.Add(playerInfo.Key, _0024IcB(playerInfo.Value));
+				pVPLobbyRoomBaseInfo.PlayerInfos.Add(playerInfo.Key, _0024wcB(playerInfo.Value));
 			}
 		}
 		pVPLobbyRoomBaseInfo.HostUserId = _1.HostUserId;
@@ -12740,7 +12740,7 @@ public static class PBTransformer
 		return pVPLobbyRoomBaseInfo;
 	}
 
-	public static ProPVPLobbyRoomPlayerBaseInfo _0024icB(PVPLobbyRoomPlayerBaseInfo _1)
+	public static ProPVPLobbyRoomPlayerBaseInfo _0024VcB(PVPLobbyRoomPlayerBaseInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12754,14 +12754,14 @@ public static class PBTransformer
 				proPVPLobbyRoomPlayerBaseInfo.AchieveTagIds.Add(achieveTagId);
 			}
 		}
-		proPVPLobbyRoomPlayerBaseInfo.BaseInfo = _0024nYb(_1.BaseInfo);
+		proPVPLobbyRoomPlayerBaseInfo.BaseInfo = _0024SYb(_1.BaseInfo);
 		proPVPLobbyRoomPlayerBaseInfo.Grade = _1.Grade;
 		proPVPLobbyRoomPlayerBaseInfo.Score = _1.Score;
 		proPVPLobbyRoomPlayerBaseInfo.Star = _1.Star;
 		return proPVPLobbyRoomPlayerBaseInfo;
 	}
 
-	public static PVPLobbyRoomPlayerBaseInfo _0024IcB(ProPVPLobbyRoomPlayerBaseInfo _1)
+	public static PVPLobbyRoomPlayerBaseInfo _0024wcB(ProPVPLobbyRoomPlayerBaseInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -12776,21 +12776,21 @@ public static class PBTransformer
 				pVPLobbyRoomPlayerBaseInfo.AchieveTagIds.Add(achieveTagId);
 			}
 		}
-		pVPLobbyRoomPlayerBaseInfo.BaseInfo = _0024mYb(_1.BaseInfo);
+		pVPLobbyRoomPlayerBaseInfo.BaseInfo = _0024RYb(_1.BaseInfo);
 		pVPLobbyRoomPlayerBaseInfo.Grade = _1.Grade;
 		pVPLobbyRoomPlayerBaseInfo.Score = _1.Score;
 		pVPLobbyRoomPlayerBaseInfo.Star = _1.Star;
 		return pVPLobbyRoomPlayerBaseInfo;
 	}
 
-	public static ProGSPVPLobbyInfo _0024jcB(GSPVPLobbyInfo _1)
+	public static ProGSPVPLobbyInfo _0024WcB(GSPVPLobbyInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
 		ProGSPVPLobbyInfo proGSPVPLobbyInfo = new ProGSPVPLobbyInfo();
-		proGSPVPLobbyInfo.CurRoomInfo = _0024hcB(_1.CurRoomInfo);
+		proGSPVPLobbyInfo.CurRoomInfo = _0024UcB(_1.CurRoomInfo);
 		if (_1.TeamBoxInfos != null)
 		{
 			foreach (KeyValuePair<int, List<int>> teamBoxInfo in _1.TeamBoxInfos)
@@ -12812,14 +12812,14 @@ public static class PBTransformer
 		return proGSPVPLobbyInfo;
 	}
 
-	public static GSPVPLobbyInfo _0024JcB(ProGSPVPLobbyInfo _1)
+	public static GSPVPLobbyInfo _0024xcB(ProGSPVPLobbyInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
 		GSPVPLobbyInfo gSPVPLobbyInfo = new GSPVPLobbyInfo();
-		gSPVPLobbyInfo.CurRoomInfo = _0024HcB(_1.CurRoomInfo);
+		gSPVPLobbyInfo.CurRoomInfo = _0024vcB(_1.CurRoomInfo);
 		foreach (KeyValuePair<int, ProInt32List> teamBoxInfo in _1.TeamBoxInfos)
 		{
 			List<int> list = new List<int>();
@@ -12841,7 +12841,7 @@ public static class PBTransformer
 		return gSPVPLobbyInfo;
 	}
 
-	public static ProPVPLobbyRoomUpdateState _0024kcB(PVPLobbyRoomUpdateState _1)
+	public static ProPVPLobbyRoomUpdateState _0024XcB(PVPLobbyRoomUpdateState _1)
 	{
 		if (_1 == null)
 		{
@@ -12867,14 +12867,14 @@ public static class PBTransformer
 				proPVPLobbyRoomUpdateState.DisconnectUserIds.Add(disconnectUserId);
 			}
 		}
-		proPVPLobbyRoomUpdateState.InitInfo = _0024gcB(_1.InitInfo);
+		proPVPLobbyRoomUpdateState.InitInfo = _0024TcB(_1.InitInfo);
 		proPVPLobbyRoomUpdateState.RemoveUserId = _1.RemoveUserId;
-		proPVPLobbyRoomUpdateState.AddUserInfo = _0024icB(_1.AddUserInfo);
+		proPVPLobbyRoomUpdateState.AddUserInfo = _0024VcB(_1.AddUserInfo);
 		proPVPLobbyRoomUpdateState.GameSessionId = _1.GameSessionId;
 		return proPVPLobbyRoomUpdateState;
 	}
 
-	public static PVPLobbyRoomUpdateState _0024KcB(ProPVPLobbyRoomUpdateState _1)
+	public static PVPLobbyRoomUpdateState _0024ycB(ProPVPLobbyRoomUpdateState _1)
 	{
 		if (_1 == null)
 		{
@@ -12899,14 +12899,14 @@ public static class PBTransformer
 			pVPLobbyRoomUpdateState.DisconnectUserIds = new List<string>();
 			pVPLobbyRoomUpdateState.DisconnectUserIds.AddRange(_1.DisconnectUserIds);
 		}
-		pVPLobbyRoomUpdateState.InitInfo = _0024GcB(_1.InitInfo);
+		pVPLobbyRoomUpdateState.InitInfo = _0024ucB(_1.InitInfo);
 		pVPLobbyRoomUpdateState.RemoveUserId = _1.RemoveUserId;
-		pVPLobbyRoomUpdateState.AddUserInfo = _0024IcB(_1.AddUserInfo);
+		pVPLobbyRoomUpdateState.AddUserInfo = _0024wcB(_1.AddUserInfo);
 		pVPLobbyRoomUpdateState.GameSessionId = _1.GameSessionId;
 		return pVPLobbyRoomUpdateState;
 	}
 
-	public static PassLevelRecordCharInfo _0024lcB(ProPassLevelRecordCharInfo _1)
+	public static PassLevelRecordCharInfo _0024YcB(ProPassLevelRecordCharInfo _1)
 	{
 		return new PassLevelRecordCharInfo
 		{
@@ -12917,7 +12917,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPassLevelRecordCharInfo _0024LcB(PassLevelRecordCharInfo _1)
+	public static ProPassLevelRecordCharInfo _0024zcB(PassLevelRecordCharInfo _1)
 	{
 		return new ProPassLevelRecordCharInfo
 		{
@@ -12928,7 +12928,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PassLevelRecordSummaryInfo _0024mcB(ProPassLevelRecordSummaryInfo _1)
+	public static PassLevelRecordSummaryInfo _0024ZcB(ProPassLevelRecordSummaryInfo _1)
 	{
 		PassLevelRecordSummaryInfo passLevelRecordSummaryInfo = new PassLevelRecordSummaryInfo
 		{
@@ -12940,13 +12940,13 @@ public static class PBTransformer
 		{
 			if (charInfo != null)
 			{
-				passLevelRecordSummaryInfo.CharInfoList.Add(_0024lcB(charInfo));
+				passLevelRecordSummaryInfo.CharInfoList.Add(_0024YcB(charInfo));
 			}
 		}
 		return passLevelRecordSummaryInfo;
 	}
 
-	public static ProPassLevelRecordSummaryInfo _0024McB(PassLevelRecordSummaryInfo _1)
+	public static ProPassLevelRecordSummaryInfo _0024aCB(PassLevelRecordSummaryInfo _1)
 	{
 		ProPassLevelRecordSummaryInfo proPassLevelRecordSummaryInfo = new ProPassLevelRecordSummaryInfo
 		{
@@ -12958,13 +12958,13 @@ public static class PBTransformer
 		{
 			if (charInfo != null)
 			{
-				proPassLevelRecordSummaryInfo.CharInfoList.Add(_0024LcB(charInfo));
+				proPassLevelRecordSummaryInfo.CharInfoList.Add(_0024zcB(charInfo));
 			}
 		}
 		return proPassLevelRecordSummaryInfo;
 	}
 
-	public static PeakArenaMatchStats _0024ncB(ProPeakArenaMatchStats _1)
+	public static PeakArenaMatchStats _0024ACB(ProPeakArenaMatchStats _1)
 	{
 		if (_1 == null)
 		{
@@ -12979,7 +12979,7 @@ public static class PBTransformer
 		return peakArenaMatchStats;
 	}
 
-	public static ProPeakArenaMatchStats _0024NcB(PeakArenaMatchStats _1)
+	public static ProPeakArenaMatchStats _0024bCB(PeakArenaMatchStats _1)
 	{
 		if (_1 == null)
 		{
@@ -12994,7 +12994,7 @@ public static class PBTransformer
 		return proPeakArenaMatchStats;
 	}
 
-	public static PeakArenaSeasonInfo _0024ocB(ProPeakArenaSeasonInfo _1)
+	public static PeakArenaSeasonInfo _0024BCB(ProPeakArenaSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13005,18 +13005,18 @@ public static class PBTransformer
 		peakArenaSeasonInfo.WeekFirstWinRewardStatus = _1.WeekFirstWinRewardStatus;
 		peakArenaSeasonInfo.ReachGradeRewardAcquired.AddRange(_1.ReachGradeRewardAcquired);
 		peakArenaSeasonInfo.WeekGradeRewardAcquired.AddRange(_1.WeekGradeRewardAcquired);
-		peakArenaSeasonInfo.RankingMatch = _0024ncB(_1.RankingMatch);
-		peakArenaSeasonInfo.LeisureMatch = _0024ncB(_1.LeisureMatch);
+		peakArenaSeasonInfo.RankingMatch = _0024ACB(_1.RankingMatch);
+		peakArenaSeasonInfo.LeisureMatch = _0024ACB(_1.LeisureMatch);
 		foreach (ProDictionary historicalScoreInfo in _1.HistoricalScoreInfos)
 		{
 			peakArenaSeasonInfo.HistoricalScoreInfos.Add(historicalScoreInfo.Key, historicalScoreInfo.Value);
 		}
-		peakArenaSeasonInfo.BetInfo = _0024kCB(_1.BetInfo);
+		peakArenaSeasonInfo.BetInfo = _0024XCB(_1.BetInfo);
 		peakArenaSeasonInfo.ProtectItemUseCount = _1.ProtectItemUseCount;
 		return peakArenaSeasonInfo;
 	}
 
-	public static ProPeakArenaSeasonInfo _0024OcB(PeakArenaSeasonInfo _1)
+	public static ProPeakArenaSeasonInfo _0024cCB(PeakArenaSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13027,18 +13027,18 @@ public static class PBTransformer
 		proPeakArenaSeasonInfo.WeekFirstWinDate = _1.WeekFirstWinDate.Ticks;
 		proPeakArenaSeasonInfo.ReachGradeRewardAcquired.AddRange(_1.ReachGradeRewardAcquired);
 		proPeakArenaSeasonInfo.WeekGradeRewardAcquired.AddRange(_1.WeekGradeRewardAcquired);
-		proPeakArenaSeasonInfo.LeisureMatch = _0024NcB(_1.LeisureMatch);
-		proPeakArenaSeasonInfo.RankingMatch = _0024NcB(_1.RankingMatch);
+		proPeakArenaSeasonInfo.LeisureMatch = _0024bCB(_1.LeisureMatch);
+		proPeakArenaSeasonInfo.RankingMatch = _0024bCB(_1.RankingMatch);
 		foreach (KeyValuePair<int, int> historicalScoreInfo in _1.HistoricalScoreInfos)
 		{
-			proPeakArenaSeasonInfo.HistoricalScoreInfos.Add(_0024kYb(historicalScoreInfo));
+			proPeakArenaSeasonInfo.HistoricalScoreInfos.Add(_0024PYb(historicalScoreInfo));
 		}
-		proPeakArenaSeasonInfo.BetInfo = _0024KCB(_1.BetInfo);
+		proPeakArenaSeasonInfo.BetInfo = _0024yCB(_1.BetInfo);
 		proPeakArenaSeasonInfo.ProtectItemUseCount = _1.ProtectItemUseCount;
 		return proPeakArenaSeasonInfo;
 	}
 
-	public static PeakArenaPlayerInfo _0024pcB(ProPeakArenaPlayerInfo _1)
+	public static PeakArenaPlayerInfo _0024CCB(ProPeakArenaPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13068,7 +13068,7 @@ public static class PBTransformer
 		{
 			_1.PublicBoxCharInfos.ForEach((ProPeakArenaSelectedPublicBoxCharacterInfo proPeakArenaSelectedPublicBoxCharacterInfo) =>
 			{
-				info.PublicBoxCharInfos.Add(_0024ucB(proPeakArenaSelectedPublicBoxCharacterInfo));
+				info.PublicBoxCharInfos.Add(_0024HCB(proPeakArenaSelectedPublicBoxCharacterInfo));
 			});
 		}
 		if (_1.SelfPreparedCharInfos.Count > 0)
@@ -13095,7 +13095,7 @@ public static class PBTransformer
 		{
 			foreach (ProPeakArenaPublicBoxCharacterCustomInfo publicBoxCharCustomInfo in _1.PublicBoxCharCustomInfos)
 			{
-				PeakArenaPublicBoxCharacterCustomInfo peakArenaPublicBoxCharacterCustomInfo = _0024vcB(publicBoxCharCustomInfo);
+				PeakArenaPublicBoxCharacterCustomInfo peakArenaPublicBoxCharacterCustomInfo = _0024ICB(publicBoxCharCustomInfo);
 				if (peakArenaPublicBoxCharacterCustomInfo != null)
 				{
 					info.PublicBoxCharCustomInfos.set_Item(peakArenaPublicBoxCharacterCustomInfo.CharId, peakArenaPublicBoxCharacterCustomInfo);
@@ -13105,7 +13105,7 @@ public static class PBTransformer
 		return info;
 	}
 
-	public static ProPeakArenaPlayerInfo _0024PcB(PeakArenaPlayerInfo _1)
+	public static ProPeakArenaPlayerInfo _0024dCB(PeakArenaPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13135,7 +13135,7 @@ public static class PBTransformer
 		{
 			_1.PublicBoxCharInfos.ForEach((PeakArenaSelectedPublicBoxCharacterInfo peakArenaSelectedPublicBoxCharacterInfo) =>
 			{
-				pbInfo.PublicBoxCharInfos.Add(_0024UcB(peakArenaSelectedPublicBoxCharacterInfo));
+				pbInfo.PublicBoxCharInfos.Add(_0024iCB(peakArenaSelectedPublicBoxCharacterInfo));
 			});
 		}
 		if (_1.SelfPreparedCharInfos.Count > 0)
@@ -13160,7 +13160,7 @@ public static class PBTransformer
 		}
 		foreach (KeyValuePair<int, PeakArenaPublicBoxCharacterCustomInfo> publicBoxCharCustomInfo in _1.PublicBoxCharCustomInfos)
 		{
-			ProPeakArenaPublicBoxCharacterCustomInfo proPeakArenaPublicBoxCharacterCustomInfo = _0024VcB(publicBoxCharCustomInfo.Value);
+			ProPeakArenaPublicBoxCharacterCustomInfo proPeakArenaPublicBoxCharacterCustomInfo = _0024jCB(publicBoxCharCustomInfo.Value);
 			if (proPeakArenaPublicBoxCharacterCustomInfo != null)
 			{
 				pbInfo.PublicBoxCharCustomInfos.Add(proPeakArenaPublicBoxCharacterCustomInfo);
@@ -13169,7 +13169,7 @@ public static class PBTransformer
 		return pbInfo;
 	}
 
-	public static PeakArenaRankListPlayerInfo _0024qcB(ProPeakArenaRankListPlayerInfo _1)
+	public static PeakArenaRankListPlayerInfo _0024DCB(ProPeakArenaRankListPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13186,7 +13186,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaRankListPlayerInfo _0024QcB(PeakArenaRankListPlayerInfo _1)
+	public static ProPeakArenaRankListPlayerInfo _0024eCB(PeakArenaRankListPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13203,7 +13203,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaRankListUserSummary _0024rcB(ProPeakArenaRankListUserSummary _1)
+	public static PeakArenaRankListUserSummary _0024ECB(ProPeakArenaRankListUserSummary _1)
 	{
 		if (_1 == null)
 		{
@@ -13211,14 +13211,14 @@ public static class PBTransformer
 		}
 		return new PeakArenaRankListUserSummary
 		{
-			UserSummary = _0024jZb(_1.UserSummary),
+			UserSummary = _0024OZb(_1.UserSummary),
 			Score = _1.Score,
 			Star = _1.Star,
 			Grade = _1.Grade
 		};
 	}
 
-	public static ProPeakArenaRankListUserSummary _0024RcB(PeakArenaRankListUserSummary _1)
+	public static ProPeakArenaRankListUserSummary _0024fCB(PeakArenaRankListUserSummary _1)
 	{
 		if (_1 == null)
 		{
@@ -13226,14 +13226,14 @@ public static class PBTransformer
 		}
 		return new ProPeakArenaRankListUserSummary
 		{
-			UserSummary = _0024IZb(_1.UserSummary),
+			UserSummary = _0024oZb(_1.UserSummary),
 			Score = _1.Score,
 			Star = _1.Star,
 			Grade = _1.Grade
 		};
 	}
 
-	public static PeakArenaBattleReportInfo _0024scB(ProPeakArenaBattleReportInfo _1)
+	public static PeakArenaBattleReportInfo _0024FCB(ProPeakArenaBattleReportInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13247,15 +13247,15 @@ public static class PBTransformer
 			BattleType = _1.BattleType,
 			ReportName = _1.ReportName,
 			CreateTime = _1.CreateTime,
-			AttackerInfo = _0024TcB(_1.AttackerInfo),
-			DefenderInfo = _0024TcB(_1.DefenderInfo),
+			AttackerInfo = _0024hCB(_1.AttackerInfo),
+			DefenderInfo = _0024hCB(_1.DefenderInfo),
 			BattleReportVersion = _1.BattleReportVersion,
 			BattleLastMillisecond = _1.BattleLastMillisecond,
 			WinUserId = _1.WinUserId
 		};
 	}
 
-	public static ProPeakArenaBattleReportInfo _0024ScB(PeakArenaBattleReportInfo _1)
+	public static ProPeakArenaBattleReportInfo _0024gCB(PeakArenaBattleReportInfo _1)
 	{
 		return new ProPeakArenaBattleReportInfo
 		{
@@ -13265,15 +13265,15 @@ public static class PBTransformer
 			BattleType = _1.BattleType,
 			ReportName = _1.ReportName,
 			CreateTime = _1.CreateTime,
-			AttackerInfo = _0024tcB(_1.AttackerInfo),
-			DefenderInfo = _0024tcB(_1.DefenderInfo),
+			AttackerInfo = _0024GCB(_1.AttackerInfo),
+			DefenderInfo = _0024GCB(_1.DefenderInfo),
 			BattleReportVersion = _1.BattleReportVersion,
 			BattleLastMillisecond = _1.BattleLastMillisecond,
 			WinUserId = _1.WinUserId
 		};
 	}
 
-	public static ProPeakArenaReportPlayerSimpleInfo _0024tcB(PeakArenaPlayerSimpleInfo _1)
+	public static ProPeakArenaReportPlayerSimpleInfo _0024GCB(PeakArenaPlayerSimpleInfo _1)
 	{
 		ProPeakArenaReportPlayerSimpleInfo proPeakArenaReportPlayerSimpleInfo = new ProPeakArenaReportPlayerSimpleInfo();
 		proPeakArenaReportPlayerSimpleInfo.SimpleInfo = new ProPlayerSimplestInfo();
@@ -13295,7 +13295,7 @@ public static class PBTransformer
 		return proPeakArenaReportPlayerSimpleInfo;
 	}
 
-	public static PeakArenaPlayerSimpleInfo _0024TcB(ProPeakArenaReportPlayerSimpleInfo _1)
+	public static PeakArenaPlayerSimpleInfo _0024hCB(ProPeakArenaReportPlayerSimpleInfo _1)
 	{
 		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo = new PeakArenaPlayerSimpleInfo();
 		peakArenaPlayerSimpleInfo.UserId = _1.SimpleInfo.UserId;
@@ -13313,25 +13313,25 @@ public static class PBTransformer
 		return peakArenaPlayerSimpleInfo;
 	}
 
-	public static PeakArenaSelectedPublicBoxCharacterInfo _0024ucB(ProPeakArenaSelectedPublicBoxCharacterInfo _1)
+	public static PeakArenaSelectedPublicBoxCharacterInfo _0024HCB(ProPeakArenaSelectedPublicBoxCharacterInfo _1)
 	{
 		return new PeakArenaSelectedPublicBoxCharacterInfo
 		{
 			UserId = _1.UserId,
-			CharInstance = _0024Pwb(_1.CharInstance)
+			CharInstance = _0024vwb(_1.CharInstance)
 		};
 	}
 
-	public static ProPeakArenaSelectedPublicBoxCharacterInfo _0024UcB(PeakArenaSelectedPublicBoxCharacterInfo _1)
+	public static ProPeakArenaSelectedPublicBoxCharacterInfo _0024iCB(PeakArenaSelectedPublicBoxCharacterInfo _1)
 	{
 		return new ProPeakArenaSelectedPublicBoxCharacterInfo
 		{
 			UserId = _1.UserId,
-			CharInstance = _0024Owb(_1.CharInstance)
+			CharInstance = _0024uwb(_1.CharInstance)
 		};
 	}
 
-	public static PeakArenaPublicBoxCharacterCustomInfo _0024vcB(ProPeakArenaPublicBoxCharacterCustomInfo _1)
+	public static PeakArenaPublicBoxCharacterCustomInfo _0024ICB(ProPeakArenaPublicBoxCharacterCustomInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13343,7 +13343,7 @@ public static class PBTransformer
 		return peakArenaPublicBoxCharacterCustomInfo;
 	}
 
-	public static ProPeakArenaPublicBoxCharacterCustomInfo _0024VcB(PeakArenaPublicBoxCharacterCustomInfo _1)
+	public static ProPeakArenaPublicBoxCharacterCustomInfo _0024jCB(PeakArenaPublicBoxCharacterCustomInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13356,7 +13356,7 @@ public static class PBTransformer
 		return proPeakArenaPublicBoxCharacterCustomInfo;
 	}
 
-	public static BanPickInfo _0024wcB(ProBanPickInfo _1)
+	public static BanPickInfo _0024JCB(ProBanPickInfo _1)
 	{
 		BanPickInfo banPickInfo = new BanPickInfo();
 		banPickInfo.m_playerCtxKey = _1.UserId;
@@ -13366,7 +13366,7 @@ public static class PBTransformer
 		return banPickInfo;
 	}
 
-	public static ProBanPickInfo _0024WcB(BanPickInfo _1)
+	public static ProBanPickInfo _0024kCB(BanPickInfo _1)
 	{
 		ProBanPickInfo proBanPickInfo = new ProBanPickInfo();
 		proBanPickInfo.UserId = _1.m_playerCtxKey;
@@ -13376,7 +13376,7 @@ public static class PBTransformer
 		return proBanPickInfo;
 	}
 
-	public static ProPeakArenaBattleTeam _0024xcB(PlayerPeakArenaBattleTeam _1)
+	public static ProPeakArenaBattleTeam _0024KCB(PlayerPeakArenaBattleTeam _1)
 	{
 		if (_1 == null)
 		{
@@ -13389,7 +13389,7 @@ public static class PBTransformer
 		return proPeakArenaBattleTeam;
 	}
 
-	public static PlayerPeakArenaBattleTeam _0024XcB(ProPeakArenaBattleTeam _1)
+	public static PlayerPeakArenaBattleTeam _0024lCB(ProPeakArenaBattleTeam _1)
 	{
 		if (_1 == null)
 		{
@@ -13402,7 +13402,7 @@ public static class PBTransformer
 		return playerPeakArenaBattleTeam;
 	}
 
-	public static ProPeakArenaPlayOffPlayerInfo _0024ycB(PeakArenaPlayOffPlayerInfo _1)
+	public static ProPeakArenaPlayOffPlayerInfo _0024LCB(PeakArenaPlayOffPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13412,11 +13412,11 @@ public static class PBTransformer
 		{
 			UserId = _1.UserId,
 			Jetton = _1.Jetton,
-			BattleTeam = _0024xcB(_1.BattleTeam)
+			BattleTeam = _0024KCB(_1.BattleTeam)
 		};
 	}
 
-	public static PeakArenaPlayOffPlayerInfo _0024YcB(ProPeakArenaPlayOffPlayerInfo _1)
+	public static PeakArenaPlayOffPlayerInfo _0024mCB(ProPeakArenaPlayOffPlayerInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13426,11 +13426,11 @@ public static class PBTransformer
 		{
 			UserId = _1.UserId,
 			Jetton = _1.Jetton,
-			BattleTeam = _0024XcB(_1.BattleTeam)
+			BattleTeam = _0024lCB(_1.BattleTeam)
 		};
 	}
 
-	public static ProPeakArenaPlayOffBattleInfo _0024zcB(PeakArenaPlayOffBattleInfo _1)
+	public static ProPeakArenaPlayOffBattleInfo _0024MCB(PeakArenaPlayOffBattleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13447,7 +13447,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaPlayOffBattleInfo _0024ZcB(ProPeakArenaPlayOffBattleInfo _1)
+	public static PeakArenaPlayOffBattleInfo _0024nCB(ProPeakArenaPlayOffBattleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13464,7 +13464,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaPlayOffMatchupInfo _0024aCB(PeakArenaPlayOffMatchupInfo _1)
+	public static ProPeakArenaPlayOffMatchupInfo _0024NCB(PeakArenaPlayOffMatchupInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13474,8 +13474,8 @@ public static class PBTransformer
 		{
 			Round = _1.Round,
 			MatchupId = _1.MatchupId,
-			PlayerOnLeft = _0024ycB(_1.PlayerOnLeft),
-			PlayerOnRight = _0024ycB(_1.PlayerOnRight),
+			PlayerOnLeft = _0024LCB(_1.PlayerOnLeft),
+			PlayerOnRight = _0024LCB(_1.PlayerOnRight),
 			WinnerId = _1.WinnerId,
 			NextMatchupId = _1.NextMatchupId,
 			PrevLeftMatchupId = _1.PrevLeftMatchupId,
@@ -13483,12 +13483,12 @@ public static class PBTransformer
 		};
 		_1.BattleInfos.ForEach((PeakArenaPlayOffBattleInfo peakArenaPlayOffBattleInfo) =>
 		{
-			pbInfo.BattleInfos.Add(_0024zcB(peakArenaPlayOffBattleInfo));
+			pbInfo.BattleInfos.Add(_0024MCB(peakArenaPlayOffBattleInfo));
 		});
 		return pbInfo;
 	}
 
-	public static PeakArenaPlayOffMatchupInfo _0024ACB(ProPeakArenaPlayOffMatchupInfo _1)
+	public static PeakArenaPlayOffMatchupInfo _0024oCB(ProPeakArenaPlayOffMatchupInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13498,8 +13498,8 @@ public static class PBTransformer
 		{
 			Round = _1.Round,
 			MatchupId = _1.MatchupId,
-			PlayerOnLeft = _0024YcB(_1.PlayerOnLeft),
-			PlayerOnRight = _0024YcB(_1.PlayerOnRight),
+			PlayerOnLeft = _0024mCB(_1.PlayerOnLeft),
+			PlayerOnRight = _0024mCB(_1.PlayerOnRight),
 			WinnerId = _1.WinnerId,
 			NextMatchupId = _1.NextMatchupId,
 			PrevLeftMatchupId = _1.PrevLeftMatchupId,
@@ -13507,12 +13507,12 @@ public static class PBTransformer
 		};
 		_1.BattleInfos.ForEach((ProPeakArenaPlayOffBattleInfo proPeakArenaPlayOffBattleInfo) =>
 		{
-			info.BattleInfos.Add(_0024ZcB(proPeakArenaPlayOffBattleInfo));
+			info.BattleInfos.Add(_0024nCB(proPeakArenaPlayOffBattleInfo));
 		});
 		return info;
 	}
 
-	public static ProPeakArenaGlobalSeasonInfo _0024bCB(PeakArenaGlobalSeasonInfo _1)
+	public static ProPeakArenaGlobalSeasonInfo _0024OCB(PeakArenaGlobalSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13525,12 +13525,12 @@ public static class PBTransformer
 		};
 		_1.MatchupInfos.ForEach((PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo) =>
 		{
-			pbInfo.MatchupInfos.Add(_0024aCB(peakArenaPlayOffMatchupInfo));
+			pbInfo.MatchupInfos.Add(_0024NCB(peakArenaPlayOffMatchupInfo));
 		});
 		return pbInfo;
 	}
 
-	public static PeakArenaGlobalSeasonInfo _0024BCB(ProPeakArenaGlobalSeasonInfo _1)
+	public static PeakArenaGlobalSeasonInfo _0024pCB(ProPeakArenaGlobalSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13543,12 +13543,12 @@ public static class PBTransformer
 		};
 		_1.MatchupInfos.ForEach((ProPeakArenaPlayOffMatchupInfo proPeakArenaPlayOffMatchupInfo) =>
 		{
-			info.MatchupInfos.Add(_0024ACB(proPeakArenaPlayOffMatchupInfo));
+			info.MatchupInfos.Add(_0024oCB(proPeakArenaPlayOffMatchupInfo));
 		});
 		return info;
 	}
 
-	public static PeakArenaPlayerPlayOffInfo _0024cCB(ProPlayerPlayOffInfo _1)
+	public static PeakArenaPlayerPlayOffInfo _0024PCB(ProPlayerPlayOffInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13563,7 +13563,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPlayerPlayOffInfo _0024CCB(PeakArenaPlayerPlayOffInfo _1)
+	public static ProPlayerPlayOffInfo _0024qCB(PeakArenaPlayerPlayOffInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13578,7 +13578,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BanPickCmd _0024dCB(ProBanPickCmd _1)
+	public static BanPickCmd _0024QCB(ProBanPickCmd _1)
 	{
 		BanPickCmd banPickCmd = new BanPickCmd();
 		banPickCmd.m_cmdType = (BanPickCmdType)_1.CmdType;
@@ -13587,7 +13587,7 @@ public static class PBTransformer
 		return banPickCmd;
 	}
 
-	public static ProBanPickCmd _0024DCB(BanPickCmd _1)
+	public static ProBanPickCmd _0024rCB(BanPickCmd _1)
 	{
 		ProBanPickCmd proBanPickCmd = new ProBanPickCmd();
 		proBanPickCmd.CmdType = (int)_1.m_cmdType;
@@ -13596,7 +13596,7 @@ public static class PBTransformer
 		return proBanPickCmd;
 	}
 
-	public static BanPickSimpleCharInfo _0024eCB(ProBanPickSimpleCharInfo _1)
+	public static BanPickSimpleCharInfo _0024RCB(ProBanPickSimpleCharInfo _1)
 	{
 		return new BanPickSimpleCharInfo
 		{
@@ -13608,7 +13608,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBanPickSimpleCharInfo _0024ECB(BanPickSimpleCharInfo _1)
+	public static ProBanPickSimpleCharInfo _0024sCB(BanPickSimpleCharInfo _1)
 	{
 		return new ProBanPickSimpleCharInfo
 		{
@@ -13620,7 +13620,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static BiPVPRoudInfo _0024fCB(ProBiPVPRoudInfo _1)
+	public static BiPVPRoudInfo _0024SCB(ProBiPVPRoudInfo _1)
 	{
 		return new BiPVPRoudInfo
 		{
@@ -13633,7 +13633,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBiPVPRoudInfo _0024FCB(BiPVPRoudInfo _1)
+	public static ProBiPVPRoudInfo _0024tCB(BiPVPRoudInfo _1)
 	{
 		return new ProBiPVPRoudInfo
 		{
@@ -13646,30 +13646,30 @@ public static class PBTransformer
 		};
 	}
 
-	public static BiPVPGradeInfo _0024gCB(ProBiPVPGradeInfo _1)
+	public static BiPVPGradeInfo _0024TCB(ProBiPVPGradeInfo _1)
 	{
 		BiPVPGradeInfo biPVPGradeInfo = new BiPVPGradeInfo();
 		biPVPGradeInfo.Adjustment = _1.Adjustment;
 		foreach (ProBiPVPRoudInfo biRoundInfo in _1.BiRoundInfos)
 		{
-			BiPVPRoudInfo item = _0024fCB(biRoundInfo);
+			BiPVPRoudInfo item = _0024SCB(biRoundInfo);
 			biPVPGradeInfo.BiRoundInfos.Add(item);
 		}
 		return biPVPGradeInfo;
 	}
 
-	public static ProBiPVPGradeInfo _0024GCB(BiPVPGradeInfo _1)
+	public static ProBiPVPGradeInfo _0024uCB(BiPVPGradeInfo _1)
 	{
 		ProBiPVPGradeInfo proBiPVPGradeInfo = new ProBiPVPGradeInfo();
 		proBiPVPGradeInfo.Adjustment = _1.Adjustment;
 		foreach (BiPVPRoudInfo biRoundInfo in _1.BiRoundInfos)
 		{
-			proBiPVPGradeInfo.BiRoundInfos.Add(_0024FCB(biRoundInfo));
+			proBiPVPGradeInfo.BiRoundInfos.Add(_0024tCB(biRoundInfo));
 		}
 		return proBiPVPGradeInfo;
 	}
 
-	public static BattleRecordPVPGradeExtraInfo _0024hCB(ProBattleRecordPVPGradeExtraInfo _1)
+	public static BattleRecordPVPGradeExtraInfo _0024UCB(ProBattleRecordPVPGradeExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13678,13 +13678,13 @@ public static class PBTransformer
 		BattleRecordPVPGradeExtraInfo battleRecordPVPGradeExtraInfo = new BattleRecordPVPGradeExtraInfo();
 		foreach (ProBiPVPGradeInfo gradeInfo in _1.GradeInfos)
 		{
-			BiPVPGradeInfo value = _0024gCB(gradeInfo);
+			BiPVPGradeInfo value = _0024TCB(gradeInfo);
 			battleRecordPVPGradeExtraInfo.PlayerBiGradeInfos.set_Item(gradeInfo.UserId, value);
 		}
 		return battleRecordPVPGradeExtraInfo;
 	}
 
-	public static ProBattleRecordPVPGradeExtraInfo _0024HCB(BattleRecordPVPGradeExtraInfo _1)
+	public static ProBattleRecordPVPGradeExtraInfo _0024vCB(BattleRecordPVPGradeExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13693,14 +13693,14 @@ public static class PBTransformer
 		ProBattleRecordPVPGradeExtraInfo proBattleRecordPVPGradeExtraInfo = new ProBattleRecordPVPGradeExtraInfo();
 		foreach (KeyValuePair<string, BiPVPGradeInfo> playerBiGradeInfo in _1.PlayerBiGradeInfos)
 		{
-			ProBiPVPGradeInfo proBiPVPGradeInfo = _0024GCB(playerBiGradeInfo.Value);
+			ProBiPVPGradeInfo proBiPVPGradeInfo = _0024uCB(playerBiGradeInfo.Value);
 			proBiPVPGradeInfo.UserId = playerBiGradeInfo.Key;
 			proBattleRecordPVPGradeExtraInfo.GradeInfos.Add(proBiPVPGradeInfo);
 		}
 		return proBattleRecordPVPGradeExtraInfo;
 	}
 
-	public static BattleRecordBanPickExtraInfo _0024iCB(ProBattleRecordBanPickExtraInfo _1)
+	public static BattleRecordBanPickExtraInfo _0024VCB(ProBattleRecordBanPickExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13713,26 +13713,26 @@ public static class PBTransformer
 			List<BanPickSimpleCharInfo> charList = new List<BanPickSimpleCharInfo>();
 			playerCharInfo.CharInfoList.ForEach((ProBanPickSimpleCharInfo proBanPickSimpleCharInfo) =>
 			{
-				charList.Add(_0024eCB(proBanPickSimpleCharInfo));
+				charList.Add(_0024RCB(proBanPickSimpleCharInfo));
 			});
 			battleRecordBanPickExtraInfo.m_playerCharInfos.Add(controllerId, charList);
 		}
 		foreach (ProBanPickCmd banPickCmd in _1.BanPickCmdList)
 		{
-			battleRecordBanPickExtraInfo.m_banPickCmdList.Add(_0024dCB(banPickCmd));
+			battleRecordBanPickExtraInfo.m_banPickCmdList.Add(_0024QCB(banPickCmd));
 		}
 		if (_1.GradeInfos != null)
 		{
 			foreach (ProBiPVPGradeInfo gradeInfo in _1.GradeInfos)
 			{
-				BiPVPGradeInfo value = _0024gCB(gradeInfo);
+				BiPVPGradeInfo value = _0024TCB(gradeInfo);
 				battleRecordBanPickExtraInfo.PlayerBiGradeInfos.set_Item(gradeInfo.UserId, value);
 			}
 		}
 		return battleRecordBanPickExtraInfo;
 	}
 
-	public static ProBattleRecordBanPickExtraInfo _0024ICB(BattleRecordBanPickExtraInfo _1)
+	public static ProBattleRecordBanPickExtraInfo _0024wCB(BattleRecordBanPickExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13747,24 +13747,24 @@ public static class PBTransformer
 			};
 			playerCharInfo.Value.ForEach((BanPickSimpleCharInfo banPickSimpleCharInfo) =>
 			{
-				pbPlayerCharInfo.CharInfoList.Add(_0024ECB(banPickSimpleCharInfo));
+				pbPlayerCharInfo.CharInfoList.Add(_0024sCB(banPickSimpleCharInfo));
 			});
 			proBattleRecordBanPickExtraInfo.PlayerCharInfoList.Add(pbPlayerCharInfo);
 		}
 		foreach (BanPickCmd banPickCmd in _1.m_banPickCmdList)
 		{
-			proBattleRecordBanPickExtraInfo.BanPickCmdList.Add(_0024DCB(banPickCmd));
+			proBattleRecordBanPickExtraInfo.BanPickCmdList.Add(_0024rCB(banPickCmd));
 		}
 		foreach (KeyValuePair<string, BiPVPGradeInfo> playerBiGradeInfo in _1.PlayerBiGradeInfos)
 		{
-			ProBiPVPGradeInfo proBiPVPGradeInfo = _0024GCB(playerBiGradeInfo.Value);
+			ProBiPVPGradeInfo proBiPVPGradeInfo = _0024uCB(playerBiGradeInfo.Value);
 			proBiPVPGradeInfo.UserId = playerBiGradeInfo.Key;
 			proBattleRecordBanPickExtraInfo.GradeInfos.Add(proBiPVPGradeInfo);
 		}
 		return proBattleRecordBanPickExtraInfo;
 	}
 
-	public static PeakArenaMatchupBet _0024jCB(ProPeakArenaMatchupBet _1)
+	public static PeakArenaMatchupBet _0024WCB(ProPeakArenaMatchupBet _1)
 	{
 		return new PeakArenaMatchupBet
 		{
@@ -13775,7 +13775,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaMatchupBet _0024JCB(PeakArenaMatchupBet _1)
+	public static ProPeakArenaMatchupBet _0024xCB(PeakArenaMatchupBet _1)
 	{
 		return new ProPeakArenaMatchupBet
 		{
@@ -13786,7 +13786,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaBetInfo _0024kCB(ProPeakArenaBetInfo _1)
+	public static PeakArenaBetInfo _0024XCB(ProPeakArenaBetInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13800,12 +13800,12 @@ public static class PBTransformer
 		};
 		foreach (ProPeakArenaMatchupBet bet in _1.Bets)
 		{
-			peakArenaBetInfo.Bets.Add(_0024jCB(bet));
+			peakArenaBetInfo.Bets.Add(_0024WCB(bet));
 		}
 		return peakArenaBetInfo;
 	}
 
-	public static ProPeakArenaBetInfo _0024KCB(PeakArenaBetInfo _1)
+	public static ProPeakArenaBetInfo _0024yCB(PeakArenaBetInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13819,12 +13819,12 @@ public static class PBTransformer
 		};
 		foreach (PeakArenaMatchupBet bet in _1.Bets)
 		{
-			proPeakArenaBetInfo.Bets.Add(_0024JCB(bet));
+			proPeakArenaBetInfo.Bets.Add(_0024xCB(bet));
 		}
 		return proPeakArenaBetInfo;
 	}
 
-	public static ProPeakArenaPlayerSeasonInfo _0024lCB(PeakArenaPlayerSeasonInfo _1)
+	public static ProPeakArenaPlayerSeasonInfo _0024YCB(PeakArenaPlayerSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13835,14 +13835,14 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, PeakArenaCharacterSeasonInfo> charInfo in _1.CharInfos)
 			{
-				proPeakArenaPlayerSeasonInfo.CharInfos.Add(charInfo.Key, _0024mCB(charInfo.Value));
+				proPeakArenaPlayerSeasonInfo.CharInfos.Add(charInfo.Key, _0024ZCB(charInfo.Value));
 			}
 		}
 		if (_1.MapInfos != null)
 		{
 			foreach (KeyValuePair<int, PeakArenaBattleMapInfo> mapInfo in _1.MapInfos)
 			{
-				proPeakArenaPlayerSeasonInfo.MapInfos.Add(mapInfo.Key, _0024nCB(mapInfo.Value));
+				proPeakArenaPlayerSeasonInfo.MapInfos.Add(mapInfo.Key, _0024AdB(mapInfo.Value));
 			}
 		}
 		proPeakArenaPlayerSeasonInfo.SeasonId = _1.SeasonId;
@@ -13856,7 +13856,7 @@ public static class PBTransformer
 		return proPeakArenaPlayerSeasonInfo;
 	}
 
-	public static PeakArenaPlayerSeasonInfo _0024LCB(ProPeakArenaPlayerSeasonInfo _1)
+	public static PeakArenaPlayerSeasonInfo _0024zCB(ProPeakArenaPlayerSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13868,7 +13868,7 @@ public static class PBTransformer
 			peakArenaPlayerSeasonInfo.CharInfos = new Dictionary<int, PeakArenaCharacterSeasonInfo>();
 			foreach (KeyValuePair<int, ProPeakArenaCharacterSeasonInfo> charInfo in _1.CharInfos)
 			{
-				peakArenaPlayerSeasonInfo.CharInfos.Add(charInfo.Key, _0024MCB(charInfo.Value));
+				peakArenaPlayerSeasonInfo.CharInfos.Add(charInfo.Key, _0024adB(charInfo.Value));
 			}
 		}
 		if (_1.MapInfos != null)
@@ -13876,7 +13876,7 @@ public static class PBTransformer
 			peakArenaPlayerSeasonInfo.MapInfos = new Dictionary<int, PeakArenaBattleMapInfo>();
 			foreach (KeyValuePair<int, ProPeakArenaBattleMapInfo> mapInfo in _1.MapInfos)
 			{
-				peakArenaPlayerSeasonInfo.MapInfos.Add(mapInfo.Key, _0024NCB(mapInfo.Value));
+				peakArenaPlayerSeasonInfo.MapInfos.Add(mapInfo.Key, _0024bdB(mapInfo.Value));
 			}
 		}
 		peakArenaPlayerSeasonInfo.SeasonId = _1.SeasonId;
@@ -13890,7 +13890,7 @@ public static class PBTransformer
 		return peakArenaPlayerSeasonInfo;
 	}
 
-	public static ProPeakArenaCharacterSeasonInfo _0024mCB(PeakArenaCharacterSeasonInfo _1)
+	public static ProPeakArenaCharacterSeasonInfo _0024ZCB(PeakArenaCharacterSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13908,7 +13908,7 @@ public static class PBTransformer
 		return proPeakArenaCharacterSeasonInfo;
 	}
 
-	public static PeakArenaCharacterSeasonInfo _0024MCB(ProPeakArenaCharacterSeasonInfo _1)
+	public static PeakArenaCharacterSeasonInfo _0024adB(ProPeakArenaCharacterSeasonInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13927,7 +13927,7 @@ public static class PBTransformer
 		return peakArenaCharacterSeasonInfo;
 	}
 
-	public static ProPeakArenaBattleMapInfo _0024nCB(PeakArenaBattleMapInfo _1)
+	public static ProPeakArenaBattleMapInfo _0024AdB(PeakArenaBattleMapInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13941,7 +13941,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaBattleMapInfo _0024NCB(ProPeakArenaBattleMapInfo _1)
+	public static PeakArenaBattleMapInfo _0024bdB(ProPeakArenaBattleMapInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13955,7 +13955,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaCharacterTotalInfo _0024oCB(PeakArenaCharacterTotalInfo _1)
+	public static ProPeakArenaCharacterTotalInfo _0024BdB(PeakArenaCharacterTotalInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -13982,7 +13982,7 @@ public static class PBTransformer
 		return proPeakArenaCharacterTotalInfo;
 	}
 
-	public static PeakArenaCharacterTotalInfo _0024OCB(ProPeakArenaCharacterTotalInfo _1)
+	public static PeakArenaCharacterTotalInfo _0024cdB(ProPeakArenaCharacterTotalInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14009,7 +14009,7 @@ public static class PBTransformer
 		return peakArenaCharacterTotalInfo;
 	}
 
-	public static ProPeakArenaAchieveInfo _0024pCB(PeakArenaAchieveInfo _1)
+	public static ProPeakArenaAchieveInfo _0024CdB(PeakArenaAchieveInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14034,13 +14034,13 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, PeakArenaAchieveGradeDataInfo> gradeDatInfo in _1.GradeDatInfos)
 			{
-				proPeakArenaAchieveInfo.GradeDatInfos.Add(gradeDatInfo.Key, _0024qCB(gradeDatInfo.Value));
+				proPeakArenaAchieveInfo.GradeDatInfos.Add(gradeDatInfo.Key, _0024DdB(gradeDatInfo.Value));
 			}
 		}
 		return proPeakArenaAchieveInfo;
 	}
 
-	public static PeakArenaAchieveInfo _0024PCB(ProPeakArenaAchieveInfo _1)
+	public static PeakArenaAchieveInfo _0024ddB(ProPeakArenaAchieveInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14065,13 +14065,13 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, ProPeakArenaAchieveGradeDataInfo> gradeDatInfo in _1.GradeDatInfos)
 			{
-				peakArenaAchieveInfo.GradeDatInfos.Add(gradeDatInfo.Key, _0024QCB(gradeDatInfo.Value));
+				peakArenaAchieveInfo.GradeDatInfos.Add(gradeDatInfo.Key, _0024edB(gradeDatInfo.Value));
 			}
 		}
 		return peakArenaAchieveInfo;
 	}
 
-	public static ProPeakArenaAchieveGradeDataInfo _0024qCB(PeakArenaAchieveGradeDataInfo _1)
+	public static ProPeakArenaAchieveGradeDataInfo _0024DdB(PeakArenaAchieveGradeDataInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14087,7 +14087,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaAchieveGradeDataInfo _0024QCB(ProPeakArenaAchieveGradeDataInfo _1)
+	public static PeakArenaAchieveGradeDataInfo _0024edB(ProPeakArenaAchieveGradeDataInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14103,7 +14103,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaMvpInfo _0024rCB(PeakArenaMvpInfo _1)
+	public static ProPeakArenaMvpInfo _0024EdB(PeakArenaMvpInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14134,7 +14134,7 @@ public static class PBTransformer
 		return proPeakArenaMvpInfo;
 	}
 
-	public static PeakArenaMvpInfo _0024RCB(ProPeakArenaMvpInfo _1)
+	public static PeakArenaMvpInfo _0024fdB(ProPeakArenaMvpInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14160,7 +14160,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaTeamCharInfo _0024sCB(PeakArenaTeamCharInfo _1)
+	public static ProPeakArenaTeamCharInfo _0024FdB(PeakArenaTeamCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14175,7 +14175,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaTeamCharInfo _0024SCB(ProPeakArenaTeamCharInfo _1)
+	public static PeakArenaTeamCharInfo _0024gdB(ProPeakArenaTeamCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14190,7 +14190,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaSideCharInfo _0024tCB(PeakArenaSideCharInfo _1)
+	public static ProPeakArenaSideCharInfo _0024GdB(PeakArenaSideCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14209,7 +14209,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static PeakArenaSideCharInfo _0024TCB(ProPeakArenaSideCharInfo _1)
+	public static PeakArenaSideCharInfo _0024hdB(ProPeakArenaSideCharInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14228,7 +14228,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProPeakArenaSideDetailInfo _0024uCB(PeakArenaSideDetailInfo _1)
+	public static ProPeakArenaSideDetailInfo _0024HdB(PeakArenaSideDetailInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14244,13 +14244,13 @@ public static class PBTransformer
 		{
 			foreach (PeakArenaSideCharInfo charInfo in _1.CharInfos)
 			{
-				proPeakArenaSideDetailInfo.CharInfos.Add(_0024tCB(charInfo));
+				proPeakArenaSideDetailInfo.CharInfos.Add(_0024GdB(charInfo));
 			}
 		}
 		return proPeakArenaSideDetailInfo;
 	}
 
-	public static PeakArenaSideDetailInfo _0024UCB(ProPeakArenaSideDetailInfo _1)
+	public static PeakArenaSideDetailInfo _0024idB(ProPeakArenaSideDetailInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14264,12 +14264,12 @@ public static class PBTransformer
 		peakArenaSideDetailInfo.Nameplate = _1.Nameplate;
 		foreach (ProPeakArenaSideCharInfo charInfo in _1.CharInfos)
 		{
-			peakArenaSideDetailInfo.CharInfos.Add(_0024TCB(charInfo));
+			peakArenaSideDetailInfo.CharInfos.Add(_0024hdB(charInfo));
 		}
 		return peakArenaSideDetailInfo;
 	}
 
-	public static ProPeakArenaBattleDataInfo _0024vCB(PeakArenaBattleDataInfo _1)
+	public static ProPeakArenaBattleDataInfo _0024IdB(PeakArenaBattleDataInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14295,30 +14295,30 @@ public static class PBTransformer
 		proPeakArenaBattleDataInfo.AliveChars = _1.AliveChars;
 		if (_1.ArenaInfo != null)
 		{
-			proPeakArenaBattleDataInfo.ArenaInfo = _0024mZb(_1.ArenaInfo);
+			proPeakArenaBattleDataInfo.ArenaInfo = _0024RZb(_1.ArenaInfo);
 		}
 		if (_1.MvpInfo != null)
 		{
-			proPeakArenaBattleDataInfo.MvpInfo = _0024rCB(_1.MvpInfo);
+			proPeakArenaBattleDataInfo.MvpInfo = _0024EdB(_1.MvpInfo);
 		}
 		if (_1.TeamCharInfos != null)
 		{
 			foreach (PeakArenaTeamCharInfo teamCharInfo in _1.TeamCharInfos)
 			{
-				proPeakArenaBattleDataInfo.TeamCharInfos.Add(_0024sCB(teamCharInfo));
+				proPeakArenaBattleDataInfo.TeamCharInfos.Add(_0024FdB(teamCharInfo));
 			}
 		}
 		if (_1.SideDetailInfos != null)
 		{
 			foreach (PeakArenaSideDetailInfo sideDetailInfo in _1.SideDetailInfos)
 			{
-				proPeakArenaBattleDataInfo.SideDetailInfos.Add(_0024uCB(sideDetailInfo));
+				proPeakArenaBattleDataInfo.SideDetailInfos.Add(_0024HdB(sideDetailInfo));
 			}
 		}
 		return proPeakArenaBattleDataInfo;
 	}
 
-	public static PeakArenaBattleDataInfo _0024VCB(ProPeakArenaBattleDataInfo _1)
+	public static PeakArenaBattleDataInfo _0024jdB(ProPeakArenaBattleDataInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14344,24 +14344,24 @@ public static class PBTransformer
 		peakArenaBattleDataInfo.AliveChars = _1.AliveChars;
 		if (_1.ArenaInfo != null)
 		{
-			peakArenaBattleDataInfo.ArenaInfo = _0024MZb(_1.ArenaInfo);
+			peakArenaBattleDataInfo.ArenaInfo = _0024sZb(_1.ArenaInfo);
 		}
 		if (_1.MvpInfo != null)
 		{
-			peakArenaBattleDataInfo.MvpInfo = _0024RCB(_1.MvpInfo);
+			peakArenaBattleDataInfo.MvpInfo = _0024fdB(_1.MvpInfo);
 		}
 		foreach (ProPeakArenaTeamCharInfo teamCharInfo in _1.TeamCharInfos)
 		{
-			peakArenaBattleDataInfo.TeamCharInfos.Add(_0024SCB(teamCharInfo));
+			peakArenaBattleDataInfo.TeamCharInfos.Add(_0024gdB(teamCharInfo));
 		}
 		foreach (ProPeakArenaSideDetailInfo sideDetailInfo in _1.SideDetailInfos)
 		{
-			peakArenaBattleDataInfo.SideDetailInfos.Add(_0024UCB(sideDetailInfo));
+			peakArenaBattleDataInfo.SideDetailInfos.Add(_0024idB(sideDetailInfo));
 		}
 		return peakArenaBattleDataInfo;
 	}
 
-	public static NoviceSpeedBuffInfo _0024wCB(ProNoviceSpeedBuffInfo _1)
+	public static NoviceSpeedBuffInfo _0024JdB(ProNoviceSpeedBuffInfo _1)
 	{
 		return new NoviceSpeedBuffInfo
 		{
@@ -14371,7 +14371,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProNoviceSpeedBuffInfo _0024WCB(NoviceSpeedBuffInfo _1)
+	public static ProNoviceSpeedBuffInfo _0024kdB(NoviceSpeedBuffInfo _1)
 	{
 		return new ProNoviceSpeedBuffInfo
 		{
@@ -14381,29 +14381,29 @@ public static class PBTransformer
 		};
 	}
 
-	public static NoviceSpeedInfo _0024xCB(ProNoviceSpeedInfo _1)
+	public static NoviceSpeedInfo _0024KdB(ProNoviceSpeedInfo _1)
 	{
 		NoviceSpeedInfo noviceSpeedInfo = new NoviceSpeedInfo();
 		if (_1.CurrBuffInfo != null)
 		{
-			noviceSpeedInfo.CurrBuffInfo = _0024wCB(_1.CurrBuffInfo);
+			noviceSpeedInfo.CurrBuffInfo = _0024JdB(_1.CurrBuffInfo);
 		}
 		noviceSpeedInfo.HistoryBuffIds.AddRange(_1.HistoryBuffIds);
 		return noviceSpeedInfo;
 	}
 
-	public static ProNoviceSpeedInfo _0024XCB(NoviceSpeedInfo _1)
+	public static ProNoviceSpeedInfo _0024ldB(NoviceSpeedInfo _1)
 	{
 		ProNoviceSpeedInfo proNoviceSpeedInfo = new ProNoviceSpeedInfo();
 		if (_1.CurrBuffInfo != null)
 		{
-			proNoviceSpeedInfo.CurrBuffInfo = _0024WCB(_1.CurrBuffInfo);
+			proNoviceSpeedInfo.CurrBuffInfo = _0024kdB(_1.CurrBuffInfo);
 		}
 		proNoviceSpeedInfo.HistoryBuffIds.AddRange(_1.HistoryBuffIds);
 		return proNoviceSpeedInfo;
 	}
 
-	public static ProPlayerRedPointInfo _0024yCB(PlayerBasicRedPointInfo _1)
+	public static ProPlayerRedPointInfo _0024LdB(PlayerBasicRedPointInfo _1)
 	{
 		ProPlayerRedPointInfo proPlayerRedPointInfo = new ProPlayerRedPointInfo();
 		proPlayerRedPointInfo.Inited = false;
@@ -14416,7 +14416,7 @@ public static class PBTransformer
 		return proPlayerRedPointInfo;
 	}
 
-	public static PlayerBasicRedPointInfo _0024YCB(ProPlayerRedPointInfo _1)
+	public static PlayerBasicRedPointInfo _0024mdB(ProPlayerRedPointInfo _1)
 	{
 		PlayerBasicRedPointInfo playerBasicRedPointInfo = new PlayerBasicRedPointInfo();
 		if (_1 == null)
@@ -14431,14 +14431,14 @@ public static class PBTransformer
 		return playerBasicRedPointInfo;
 	}
 
-	public static PlayerBasicInfo _0024zCB(ProPlayerBasicInfo _1)
+	public static PlayerBasicInfo _0024MdB(ProPlayerBasicInfo _1)
 	{
 		PlayerBasicInfo _2 = new PlayerBasicInfo();
-		_0024ZCB(_1, ref _2);
+		_0024ndB(_1, ref _2);
 		return _2;
 	}
 
-	public static void _0024ZCB(ProPlayerBasicInfo _1, ref PlayerBasicInfo _1)
+	public static void _0024ndB(ProPlayerBasicInfo _1, ref PlayerBasicInfo _1)
 	{
 		_1.UserId = _1.UserId;
 		_1.PlayerName = _1.PlayerName;
@@ -14504,7 +14504,7 @@ public static class PBTransformer
 		_1.ServerCreateTime = new DateTime(_1.ServerCreateTime);
 		if (_1.NoviceSpeedInfo != null)
 		{
-			_1.NoviceSpeedInfo = _0024xCB(_1.NoviceSpeedInfo);
+			_1.NoviceSpeedInfo = _0024KdB(_1.NoviceSpeedInfo);
 		}
 		_1.PeakArenaFlag.Bits.Clear();
 		_1.PeakArenaFlag.Bits.AddRange(_1.PeakArenaFlag);
@@ -14527,7 +14527,7 @@ public static class PBTransformer
 		}
 	}
 
-	public static ProPlayerBasicInfo _0024adB(PlayerBasicInfo _1)
+	public static ProPlayerBasicInfo _0024NdB(PlayerBasicInfo _1)
 	{
 		ProPlayerBasicInfo proPlayerBasicInfo = new ProPlayerBasicInfo();
 		proPlayerBasicInfo.UserId = _1.UserId;
@@ -14589,7 +14589,7 @@ public static class PBTransformer
 		proPlayerBasicInfo.ServerCreateTime = _1.ServerCreateTime.Ticks;
 		if (_1.NoviceSpeedInfo != null)
 		{
-			proPlayerBasicInfo.NoviceSpeedInfo = _0024XCB(_1.NoviceSpeedInfo);
+			proPlayerBasicInfo.NoviceSpeedInfo = _0024ldB(_1.NoviceSpeedInfo);
 		}
 		proPlayerBasicInfo.PeakArenaFlag.AddRange(_1.PeakArenaFlag.Bits);
 		proPlayerBasicInfo.EquipTitleId = _1.EquipTitleId;
@@ -14610,7 +14610,7 @@ public static class PBTransformer
 		return proPlayerBasicInfo;
 	}
 
-	public static DistrictPrestigeInfo _0024AdB(ProDistrictPrestigeInfo _1)
+	public static DistrictPrestigeInfo _0024odB(ProDistrictPrestigeInfo _1)
 	{
 		return new DistrictPrestigeInfo
 		{
@@ -14619,7 +14619,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProDistrictPrestigeInfo _0024bdB(DistrictPrestigeInfo _1)
+	public static ProDistrictPrestigeInfo _0024OdB(DistrictPrestigeInfo _1)
 	{
 		return new ProDistrictPrestigeInfo
 		{
@@ -14628,7 +14628,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProgressRewardInfo _0024BdB(ProProgressRewardInfo _1)
+	public static ProgressRewardInfo _0024pdB(ProProgressRewardInfo _1)
 	{
 		ProgressRewardInfo progressRewardInfo = new ProgressRewardInfo();
 		progressRewardInfo.Id = _1.Id;
@@ -14636,7 +14636,7 @@ public static class PBTransformer
 		return progressRewardInfo;
 	}
 
-	public static ProProgressRewardInfo _0024cdB(ProgressRewardInfo _1)
+	public static ProProgressRewardInfo _0024PdB(ProgressRewardInfo _1)
 	{
 		ProProgressRewardInfo proProgressRewardInfo = new ProProgressRewardInfo();
 		proProgressRewardInfo.Id = _1.Id;
@@ -14644,7 +14644,7 @@ public static class PBTransformer
 		return proProgressRewardInfo;
 	}
 
-	public static ProMachinePrizePool _0024CdB(PinBallPrizePool _1)
+	public static ProMachinePrizePool _0024qdB(PinBallPrizePool _1)
 	{
 		ProMachinePrizePool proMachinePrizePool = new ProMachinePrizePool
 		{
@@ -14663,7 +14663,7 @@ public static class PBTransformer
 		return proMachinePrizePool;
 	}
 
-	public static ProPinBallMachine _0024ddB(PinBallSlotMachine _1)
+	public static ProPinBallMachine _0024QdB(PinBallSlotMachine _1)
 	{
 		ProPinBallMachine pb = new ProPinBallMachine
 		{
@@ -14672,22 +14672,22 @@ public static class PBTransformer
 		};
 		_1.PinBallPrizePools.ForEach((PinBallPrizePool pinBallPrizePool) =>
 		{
-			pb.PrizePools.Add(_0024CdB(pinBallPrizePool));
+			pb.PrizePools.Add(_0024qdB(pinBallPrizePool));
 		});
 		return pb;
 	}
 
-	public static ProRaffle _0024DdB(Raffle _1)
+	public static ProRaffle _0024rdB(Raffle _1)
 	{
 		ProRaffle pb = new ProRaffle();
 		_1.PinBallSlotMachines.ForEach((PinBallSlotMachine pinBallSlotMachine) =>
 		{
-			pb.PinBallMachines.Add(_0024ddB(pinBallSlotMachine));
+			pb.PinBallMachines.Add(_0024QdB(pinBallSlotMachine));
 		});
 		return pb;
 	}
 
-	public static PinBallPrizePool _0024edB(ProMachinePrizePool _1)
+	public static PinBallPrizePool _0024RdB(ProMachinePrizePool _1)
 	{
 		List<PrizeRecord> list = new List<PrizeRecord>();
 		foreach (ProPrizeRecord prizeRecord in _1.PrizeRecords)
@@ -14701,27 +14701,27 @@ public static class PBTransformer
 		return new PinBallPrizePool(_1.Id, _1.AlreadyGetNormalPrizeIdAndCount, _1.AlreadyGetGrandPrizeIdAndCount, list);
 	}
 
-	public static PinBallSlotMachine _0024EdB(ProPinBallMachine _1)
+	public static PinBallSlotMachine _0024sdB(ProPinBallMachine _1)
 	{
 		List<PinBallPrizePool> prizePools = new List<PinBallPrizePool>();
 		_1.PrizePools.ForEach((ProMachinePrizePool proMachinePrizePool) =>
 		{
-			prizePools.Add(_0024edB(proMachinePrizePool));
+			prizePools.Add(_0024RdB(proMachinePrizePool));
 		});
 		return new PinBallSlotMachine(_1.Id, _1.AffiliatedActivityId, prizePools);
 	}
 
-	public static Raffle _0024fdB(ProRaffle _1)
+	public static Raffle _0024SdB(ProRaffle _1)
 	{
 		List<PinBallSlotMachine> machines = new List<PinBallSlotMachine>();
 		_1.PinBallMachines.ForEach((ProPinBallMachine proPinBallMachine) =>
 		{
-			machines.Add(_0024EdB(proPinBallMachine));
+			machines.Add(_0024sdB(proPinBallMachine));
 		});
 		return new Raffle(machines);
 	}
 
-	public static ProRandomStore _0024FdB(RandomStore _1)
+	public static ProRandomStore _0024tdB(RandomStore _1)
 	{
 		ProRandomStore proRandomStore = new ProRandomStore
 		{
@@ -14731,22 +14731,22 @@ public static class PBTransformer
 		};
 		foreach (RandomStoreItem item in _1.Items)
 		{
-			proRandomStore.Items.Add(_0024HdB(item));
+			proRandomStore.Items.Add(_0024vdB(item));
 		}
 		return proRandomStore;
 	}
 
-	public static List<ProRandomStore> _0024gdB(List<RandomStore> _1)
+	public static List<ProRandomStore> _0024TdB(List<RandomStore> _1)
 	{
 		List<ProRandomStore> list = new List<ProRandomStore>();
 		foreach (RandomStore item in _1)
 		{
-			list.Add(_0024FdB(item));
+			list.Add(_0024tdB(item));
 		}
 		return list;
 	}
 
-	public static RandomStore _0024GdB(ProRandomStore _1)
+	public static RandomStore _0024udB(ProRandomStore _1)
 	{
 		RandomStore randomStore = new RandomStore
 		{
@@ -14756,7 +14756,7 @@ public static class PBTransformer
 		};
 		foreach (ProRandomStoreItem item in _1.Items)
 		{
-			RandomStoreItem randomStoreItem = _0024idB(item);
+			RandomStoreItem randomStoreItem = _0024VdB(item);
 			if (randomStoreItem != null)
 			{
 				randomStore.Items.Add(randomStoreItem);
@@ -14765,17 +14765,17 @@ public static class PBTransformer
 		return randomStore;
 	}
 
-	public static List<RandomStore> _0024hdB(List<ProRandomStore> _1)
+	public static List<RandomStore> _0024UdB(List<ProRandomStore> _1)
 	{
 		List<RandomStore> list = new List<RandomStore>();
 		foreach (ProRandomStore item in _1)
 		{
-			list.Add(_0024GdB(item));
+			list.Add(_0024udB(item));
 		}
 		return list;
 	}
 
-	public static ProRandomStoreItem _0024HdB(RandomStoreItem _1)
+	public static ProRandomStoreItem _0024vdB(RandomStoreItem _1)
 	{
 		return new ProRandomStoreItem
 		{
@@ -14784,7 +14784,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static RandomStoreItem _0024idB(ProRandomStoreItem _1)
+	public static RandomStoreItem _0024VdB(ProRandomStoreItem _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataRandomStoreItemInfo(_1.Id) != null)
 		{
@@ -14797,7 +14797,7 @@ public static class PBTransformer
 		return null;
 	}
 
-	public static ProRankingListInfo _0024IdB(RankingListInfo _1)
+	public static ProRankingListInfo _0024wdB(RankingListInfo _1)
 	{
 		ProRankingListInfo proRankingListInfo = new ProRankingListInfo
 		{
@@ -14812,29 +14812,29 @@ public static class PBTransformer
 		{
 			foreach (RankingListPlayerInfo player in _1.PlayerList)
 			{
-				proRankingListInfo.PlayerList.Add(_0024jdB(player));
+				proRankingListInfo.PlayerList.Add(_0024WdB(player));
 			}
 		}
 		if (_1.GuildList != null)
 		{
 			foreach (GuildSimpleInfo guild in _1.GuildList)
 			{
-				proRankingListInfo.GuildList.Add(_0024ldB(guild));
+				proRankingListInfo.GuildList.Add(_0024YdB(guild));
 			}
 		}
 		return proRankingListInfo;
 	}
 
-	private static ProRankingListPlayerInfo _0024jdB(RankingListPlayerInfo _1)
+	private static ProRankingListPlayerInfo _0024WdB(RankingListPlayerInfo _1)
 	{
 		return new ProRankingListPlayerInfo
 		{
-			UserSummary = _0024IZb(_1.UserSummary),
+			UserSummary = _0024oZb(_1.UserSummary),
 			Score = _1.Score
 		};
 	}
 
-	public static RankingListInfo _0024JdB(ProRankingListInfo _1)
+	public static RankingListInfo _0024xdB(ProRankingListInfo _1)
 	{
 		RankingListInfo rankingListInfo = new RankingListInfo
 		{
@@ -14849,47 +14849,47 @@ public static class PBTransformer
 		};
 		foreach (ProRankingListPlayerInfo player in _1.PlayerList)
 		{
-			rankingListInfo.PlayerList.Add(_0024kdB(player));
+			rankingListInfo.PlayerList.Add(_0024XdB(player));
 		}
 		foreach (ProGuildSimpleInfo guild in _1.GuildList)
 		{
-			rankingListInfo.GuildList.Add(_0024KdB(guild));
+			rankingListInfo.GuildList.Add(_0024ydB(guild));
 		}
 		return rankingListInfo;
 	}
 
-	private static RankingListPlayerInfo _0024kdB(ProRankingListPlayerInfo _1)
+	private static RankingListPlayerInfo _0024XdB(ProRankingListPlayerInfo _1)
 	{
 		return new RankingListPlayerInfo
 		{
-			UserSummary = _0024jZb(_1.UserSummary),
+			UserSummary = _0024OZb(_1.UserSummary),
 			Score = _1.Score
 		};
 	}
 
-	public static GuildSimpleInfo _0024KdB(ProGuildSimpleInfo _1)
+	public static GuildSimpleInfo _0024ydB(ProGuildSimpleInfo _1)
 	{
 		return new GuildSimpleInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
 			Fight = _1.Fight,
-			Chairman = _0024jZb(_1.Chairman)
+			Chairman = _0024OZb(_1.Chairman)
 		};
 	}
 
-	public static ProGuildSimpleInfo _0024ldB(GuildSimpleInfo _1)
+	public static ProGuildSimpleInfo _0024YdB(GuildSimpleInfo _1)
 	{
 		return new ProGuildSimpleInfo
 		{
 			GuildId = _1.GuildId,
 			GuildName = _1.GuildName,
 			Fight = _1.Fight,
-			Chairman = _0024IZb(_1.Chairman)
+			Chairman = _0024oZb(_1.Chairman)
 		};
 	}
 
-	public static ProRedPointCharSetUpInfo _0024LdB(RedPointCharSetUpInfo _1)
+	public static ProRedPointCharSetUpInfo _0024zdB(RedPointCharSetUpInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14919,7 +14919,7 @@ public static class PBTransformer
 		return proRedPointCharSetUpInfo;
 	}
 
-	public static RedPointCharSetUpInfo _0024mdB(ProRedPointCharSetUpInfo _1)
+	public static RedPointCharSetUpInfo _0024ZdB(ProRedPointCharSetUpInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14949,7 +14949,7 @@ public static class PBTransformer
 		return redPointCharSetUpInfo;
 	}
 
-	public static ProRedPointSystemInfo _0024MdB(RedPointSystemInfo _1)
+	public static ProRedPointSystemInfo _0024aDB(RedPointSystemInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14957,12 +14957,12 @@ public static class PBTransformer
 		}
 		return new ProRedPointSystemInfo
 		{
-			CharsSetUpInfo = _0024LdB(_1.CharsSetUpInfo),
+			CharsSetUpInfo = _0024zdB(_1.CharsSetUpInfo),
 			CharSetupInited = _1.CharSetupInited
 		};
 	}
 
-	public static RedPointSystemInfo _0024ndB(ProRedPointSystemInfo _1)
+	public static RedPointSystemInfo _0024ADB(ProRedPointSystemInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14970,12 +14970,12 @@ public static class PBTransformer
 		}
 		return new RedPointSystemInfo
 		{
-			CharsSetUpInfo = _0024mdB(_1.CharsSetUpInfo),
+			CharsSetUpInfo = _0024ZdB(_1.CharsSetUpInfo),
 			CharSetupInited = _1.CharSetupInited
 		};
 	}
 
-	public static ProRelicBattleEntryInfo _0024NdB(RelicBattleEntryInfo _1)
+	public static ProRelicBattleEntryInfo _0024bDB(RelicBattleEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -14985,7 +14985,7 @@ public static class PBTransformer
 		proRelicBattleEntryInfo.Id = _1.Id;
 		foreach (KeyValuePair<int, RelicBattleLevelInfo> levelInfo in _1.LevelInfos)
 		{
-			ProRelicBattleLevelInfo proRelicBattleLevelInfo = _0024OdB(levelInfo.Value);
+			ProRelicBattleLevelInfo proRelicBattleLevelInfo = _0024cDB(levelInfo.Value);
 			if (proRelicBattleLevelInfo != null)
 			{
 				proRelicBattleEntryInfo.LevelInfos.Add(proRelicBattleLevelInfo);
@@ -15028,7 +15028,7 @@ public static class PBTransformer
 		return proRelicBattleEntryInfo;
 	}
 
-	public static RelicBattleEntryInfo _0024odB(ProRelicBattleEntryInfo _1)
+	public static RelicBattleEntryInfo _0024BDB(ProRelicBattleEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15037,7 +15037,7 @@ public static class PBTransformer
 		RelicBattleEntryInfo relicBattleEntryInfo = new RelicBattleEntryInfo(_1.Id);
 		foreach (ProRelicBattleLevelInfo levelInfo in _1.LevelInfos)
 		{
-			RelicBattleLevelInfo relicBattleLevelInfo = _0024pdB(levelInfo);
+			RelicBattleLevelInfo relicBattleLevelInfo = _0024CDB(levelInfo);
 			if (relicBattleLevelInfo != null)
 			{
 				relicBattleEntryInfo.LevelInfos.set_Item(relicBattleLevelInfo.LevelId, relicBattleLevelInfo);
@@ -15065,7 +15065,7 @@ public static class PBTransformer
 		return relicBattleEntryInfo;
 	}
 
-	public static ProRelicBattleLevelInfo _0024OdB(RelicBattleLevelInfo _1)
+	public static ProRelicBattleLevelInfo _0024cDB(RelicBattleLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15076,7 +15076,7 @@ public static class PBTransformer
 		proRelicBattleLevelInfo.FirstPass = _1.FirstPass;
 		if (_1.BattleRecordInfo != null)
 		{
-			ProRelicBattleLevelRecordInfo proRelicBattleLevelRecordInfo = _0024PdB(_1.BattleRecordInfo);
+			ProRelicBattleLevelRecordInfo proRelicBattleLevelRecordInfo = _0024dDB(_1.BattleRecordInfo);
 			if (proRelicBattleLevelRecordInfo != null)
 			{
 				proRelicBattleLevelInfo.BattleRecordInfo = proRelicBattleLevelRecordInfo;
@@ -15085,7 +15085,7 @@ public static class PBTransformer
 		return proRelicBattleLevelInfo;
 	}
 
-	public static RelicBattleLevelInfo _0024pdB(ProRelicBattleLevelInfo _1)
+	public static RelicBattleLevelInfo _0024CDB(ProRelicBattleLevelInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15095,7 +15095,7 @@ public static class PBTransformer
 		relicBattleLevelInfo.FirstPass = _1.FirstPass;
 		if (_1.BattleRecordInfo != null)
 		{
-			RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = _0024qdB(_1.BattleRecordInfo);
+			RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = _0024DDB(_1.BattleRecordInfo);
 			if (relicBattleLevelRecordInfo != null)
 			{
 				relicBattleLevelInfo.BattleRecordInfo = relicBattleLevelRecordInfo;
@@ -15104,7 +15104,7 @@ public static class PBTransformer
 		return relicBattleLevelInfo;
 	}
 
-	public static ProRelicBattleLevelRecordInfo _0024PdB(RelicBattleLevelRecordInfo _1)
+	public static ProRelicBattleLevelRecordInfo _0024dDB(RelicBattleLevelRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15114,7 +15114,7 @@ public static class PBTransformer
 		proRelicBattleLevelRecordInfo.LevelId = _1.LevelId;
 		foreach (CharSimpleInfo charInfo in _1.CharInfos)
 		{
-			ProCharSimpleInfo proCharSimpleInfo = _0024IXb(charInfo);
+			ProCharSimpleInfo proCharSimpleInfo = _0024oXb(charInfo);
 			if (proCharSimpleInfo != null)
 			{
 				proRelicBattleLevelRecordInfo.CharInfos.Add(proCharSimpleInfo);
@@ -15129,7 +15129,7 @@ public static class PBTransformer
 		return proRelicBattleLevelRecordInfo;
 	}
 
-	public static RelicBattleLevelRecordInfo _0024qdB(ProRelicBattleLevelRecordInfo _1)
+	public static RelicBattleLevelRecordInfo _0024DDB(ProRelicBattleLevelRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15138,7 +15138,7 @@ public static class PBTransformer
 		RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = new RelicBattleLevelRecordInfo(_1.LevelId);
 		foreach (ProCharSimpleInfo charInfo in _1.CharInfos)
 		{
-			CharSimpleInfo charSimpleInfo = _0024iXb(charInfo);
+			CharSimpleInfo charSimpleInfo = _0024NXb(charInfo);
 			if (charSimpleInfo != null)
 			{
 				relicBattleLevelRecordInfo.CharInfos.Add(charSimpleInfo);
@@ -15153,7 +15153,7 @@ public static class PBTransformer
 		return relicBattleLevelRecordInfo;
 	}
 
-	public static ProRelicBattleCompletedInfo _0024QdB(RelicBattleCompletedInfo _1)
+	public static ProRelicBattleCompletedInfo _0024eDB(RelicBattleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15166,7 +15166,7 @@ public static class PBTransformer
 		{
 			foreach (RelicBattleLevelRecordInfo recordInfo in _1.RecordInfos)
 			{
-				ProRelicBattleLevelRecordInfo proRelicBattleLevelRecordInfo = _0024PdB(recordInfo);
+				ProRelicBattleLevelRecordInfo proRelicBattleLevelRecordInfo = _0024dDB(recordInfo);
 				if (proRelicBattleLevelRecordInfo != null)
 				{
 					proRelicBattleCompletedInfo.RecordInfos.Add(proRelicBattleLevelRecordInfo);
@@ -15176,7 +15176,7 @@ public static class PBTransformer
 		return proRelicBattleCompletedInfo;
 	}
 
-	public static RelicBattleCompletedInfo _0024rdB(ProRelicBattleCompletedInfo _1)
+	public static RelicBattleCompletedInfo _0024EDB(ProRelicBattleCompletedInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15188,7 +15188,7 @@ public static class PBTransformer
 		{
 			foreach (ProRelicBattleLevelRecordInfo recordInfo in _1.RecordInfos)
 			{
-				RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = _0024qdB(recordInfo);
+				RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = _0024DDB(recordInfo);
 				if (relicBattleLevelRecordInfo != null)
 				{
 					relicBattleCompletedInfo.RecordInfos.Add(relicBattleLevelRecordInfo);
@@ -15198,7 +15198,7 @@ public static class PBTransformer
 		return relicBattleCompletedInfo;
 	}
 
-	public static BattleRecordRelicExtraInfo _0024RdB(ProBattleRecordRelicExtraInfo _1)
+	public static BattleRecordRelicExtraInfo _0024fDB(ProBattleRecordRelicExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15212,7 +15212,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProBattleRecordRelicExtraInfo _0024sdB(BattleRecordRelicExtraInfo _1)
+	public static ProBattleRecordRelicExtraInfo _0024FDB(BattleRecordRelicExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15226,7 +15226,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static RelicBattleEntryRankInfo _0024SdB(ProRelicBattleEntryRankInfo _1)
+	public static RelicBattleEntryRankInfo _0024gDB(ProRelicBattleEntryRankInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15241,7 +15241,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProRelicBattleEntryRankInfo _0024tdB(RelicBattleEntryRankInfo _1)
+	public static ProRelicBattleEntryRankInfo _0024GDB(RelicBattleEntryRankInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15256,7 +15256,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProMonthCard _0024TdB(MonthCard _1)
+	public static ProMonthCard _0024hDB(MonthCard _1)
 	{
 		return new ProMonthCard
 		{
@@ -15265,7 +15265,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static MonthCard _0024udB(ProMonthCard _1)
+	public static MonthCard _0024HDB(ProMonthCard _1)
 	{
 		return new MonthCard
 		{
@@ -15274,7 +15274,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProRiftReviewSectionInfo _0024UdB(RiftReviewSectionInfo _1)
+	public static ProRiftReviewSectionInfo _0024iDB(RiftReviewSectionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15286,12 +15286,12 @@ public static class PBTransformer
 		};
 		foreach (ItemInfo getReward in _1.m_getRewards)
 		{
-			proRiftReviewSectionInfo.GetRewards.Add(_0024OVb(getReward));
+			proRiftReviewSectionInfo.GetRewards.Add(_0024tVb(getReward));
 		}
 		return proRiftReviewSectionInfo;
 	}
 
-	public static RiftReviewSectionInfo _0024vdB(ProRiftReviewSectionInfo _1)
+	public static RiftReviewSectionInfo _0024IDB(ProRiftReviewSectionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15303,32 +15303,32 @@ public static class PBTransformer
 		};
 		foreach (ProItemInfo getReward in _1.GetRewards)
 		{
-			riftReviewSectionInfo.m_getRewards.Add(_0024PVb(getReward));
+			riftReviewSectionInfo.m_getRewards.Add(_0024uVb(getReward));
 		}
 		return riftReviewSectionInfo;
 	}
 
-	public static List<ProRiftReviewSectionInfo> _0024VdB(IEnumerable<RiftReviewSectionInfo> _1)
+	public static List<ProRiftReviewSectionInfo> _0024jDB(IEnumerable<RiftReviewSectionInfo> _1)
 	{
 		List<ProRiftReviewSectionInfo> list = new List<ProRiftReviewSectionInfo>();
 		foreach (RiftReviewSectionInfo item in _1)
 		{
-			list.Add(_0024UdB(item));
+			list.Add(_0024iDB(item));
 		}
 		return list;
 	}
 
-	public static List<RiftReviewSectionInfo> _0024wdB(IEnumerable<ProRiftReviewSectionInfo> _1)
+	public static List<RiftReviewSectionInfo> _0024JDB(IEnumerable<ProRiftReviewSectionInfo> _1)
 	{
 		List<RiftReviewSectionInfo> list = new List<RiftReviewSectionInfo>();
 		foreach (ProRiftReviewSectionInfo item in _1)
 		{
-			list.Add(_0024vdB(item));
+			list.Add(_0024IDB(item));
 		}
 		return list;
 	}
 
-	public static ProRiftReviewAchievementDialogueInfo _0024WdB(RiftReviewAchievementDialogueInfo _1)
+	public static ProRiftReviewAchievementDialogueInfo _0024kDB(RiftReviewAchievementDialogueInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15340,7 +15340,7 @@ public static class PBTransformer
 		return proRiftReviewAchievementDialogueInfo;
 	}
 
-	public static RiftReviewAchievementDialogueInfo _0024xdB(ProRiftReviewAchievementDialogueInfo _1)
+	public static RiftReviewAchievementDialogueInfo _0024KDB(ProRiftReviewAchievementDialogueInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15352,27 +15352,27 @@ public static class PBTransformer
 		return riftReviewAchievementDialogueInfo;
 	}
 
-	public static List<ProRiftReviewAchievementDialogueInfo> _0024XdB(IEnumerable<RiftReviewAchievementDialogueInfo> _1)
+	public static List<ProRiftReviewAchievementDialogueInfo> _0024lDB(IEnumerable<RiftReviewAchievementDialogueInfo> _1)
 	{
 		List<ProRiftReviewAchievementDialogueInfo> list = new List<ProRiftReviewAchievementDialogueInfo>();
 		foreach (RiftReviewAchievementDialogueInfo item in _1)
 		{
-			list.Add(_0024WdB(item));
+			list.Add(_0024kDB(item));
 		}
 		return list;
 	}
 
-	public static List<RiftReviewAchievementDialogueInfo> _0024ydB(IEnumerable<ProRiftReviewAchievementDialogueInfo> _1)
+	public static List<RiftReviewAchievementDialogueInfo> _0024LDB(IEnumerable<ProRiftReviewAchievementDialogueInfo> _1)
 	{
 		List<RiftReviewAchievementDialogueInfo> list = new List<RiftReviewAchievementDialogueInfo>();
 		foreach (ProRiftReviewAchievementDialogueInfo item in _1)
 		{
-			list.Add(_0024xdB(item));
+			list.Add(_0024KDB(item));
 		}
 		return list;
 	}
 
-	public static ArrestWarrantInfo _0024YdB(ProArrestWarrantInfo _1)
+	public static ArrestWarrantInfo _0024mDB(ProArrestWarrantInfo _1)
 	{
 		ArrestWarrantInfo arrestWarrantInfo = new ArrestWarrantInfo();
 		foreach (ProDictionary historyGold in _1.HistoryGolds)
@@ -15382,7 +15382,7 @@ public static class PBTransformer
 		return arrestWarrantInfo;
 	}
 
-	public static ProArrestWarrantInfo _0024zdB(ArrestWarrantInfo _1)
+	public static ProArrestWarrantInfo _0024MDB(ArrestWarrantInfo _1)
 	{
 		ProArrestWarrantInfo proArrestWarrantInfo = new ProArrestWarrantInfo();
 		foreach (KeyValuePair<int, int> historyGoldNum in _1.m_historyGoldNums)
@@ -15396,7 +15396,7 @@ public static class PBTransformer
 		return proArrestWarrantInfo;
 	}
 
-	public static SecretsDailyCopyInfo _0024ZdB(ProSecretsDailyCopyInfo _1)
+	public static SecretsDailyCopyInfo _0024nDB(ProSecretsDailyCopyInfo _1)
 	{
 		SecretsDailyCopyInfo secretsDailyCopyInfo = new SecretsDailyCopyInfo
 		{
@@ -15411,12 +15411,12 @@ public static class PBTransformer
 		}
 		if (_1.ArrestWarrantInfo != null)
 		{
-			secretsDailyCopyInfo.m_arrestWarrantInfo = _0024YdB(_1.ArrestWarrantInfo);
+			secretsDailyCopyInfo.m_arrestWarrantInfo = _0024mDB(_1.ArrestWarrantInfo);
 		}
 		return secretsDailyCopyInfo;
 	}
 
-	public static ProSecretsDailyCopyInfo _0024aDB(SecretsDailyCopyInfo _1)
+	public static ProSecretsDailyCopyInfo _0024NDB(SecretsDailyCopyInfo _1)
 	{
 		ProSecretsDailyCopyInfo proSecretsDailyCopyInfo = new ProSecretsDailyCopyInfo
 		{
@@ -15431,12 +15431,12 @@ public static class PBTransformer
 		}
 		if (_1.m_arrestWarrantInfo != null)
 		{
-			proSecretsDailyCopyInfo.ArrestWarrantInfo = _0024zdB(_1.m_arrestWarrantInfo);
+			proSecretsDailyCopyInfo.ArrestWarrantInfo = _0024MDB(_1.m_arrestWarrantInfo);
 		}
 		return proSecretsDailyCopyInfo;
 	}
 
-	public static ProSelectedCardUnit _0024ADB(SelectedCardUnit _1)
+	public static ProSelectedCardUnit _0024oDB(SelectedCardUnit _1)
 	{
 		ProSelectedCardUnit proSelectedCardUnit = new ProSelectedCardUnit();
 		proSelectedCardUnit.PoolId = _1.m_cardPoolId;
@@ -15457,7 +15457,7 @@ public static class PBTransformer
 		return proSelectedCardUnit;
 	}
 
-	public static SelectedCardUnit _0024bDB(ProSelectedCardUnit _1)
+	public static SelectedCardUnit _0024ODB(ProSelectedCardUnit _1)
 	{
 		SelectedCardUnit selectedCardUnit = new SelectedCardUnit(_1.PoolId);
 		selectedCardUnit.m_times = _1.Times;
@@ -15475,7 +15475,7 @@ public static class PBTransformer
 		return selectedCardUnit;
 	}
 
-	public static ProSelectedPoolStatistics _0024BDB(SelectedPoolStatistics _1)
+	public static ProSelectedPoolStatistics _0024pDB(SelectedPoolStatistics _1)
 	{
 		ProSelectedPoolStatistics proSelectedPoolStatistics = new ProSelectedPoolStatistics();
 		proSelectedPoolStatistics.PoolId = _1.m_poolId;
@@ -15493,7 +15493,7 @@ public static class PBTransformer
 		return proSelectedPoolStatistics;
 	}
 
-	public static SelectedPoolStatistics _0024cDB(ProSelectedPoolStatistics _1)
+	public static SelectedPoolStatistics _0024PDB(ProSelectedPoolStatistics _1)
 	{
 		SelectedPoolStatistics selectedPoolStatistics = new SelectedPoolStatistics(_1.PoolId);
 		selectedPoolStatistics.m_times = _1.TotalTimes;
@@ -15508,7 +15508,7 @@ public static class PBTransformer
 		return selectedPoolStatistics;
 	}
 
-	public static ProCardPoolInfo _0024CDB(CardPoolInfo _1)
+	public static ProCardPoolInfo _0024qDB(CardPoolInfo _1)
 	{
 		ProCardPoolInfo proCardPoolInfo = new ProCardPoolInfo();
 		proCardPoolInfo.PoolId = _1.Id;
@@ -15529,7 +15529,7 @@ public static class PBTransformer
 		proCardPoolInfo.CustomResetTimes = _1.CustomResetTimes;
 		foreach (SelectCardExchangeInfo newExchangeTime in _1.NewExchangeTimes)
 		{
-			ProSelectCardExchangeInfo proSelectCardExchangeInfo = _0024GDB(newExchangeTime);
+			ProSelectCardExchangeInfo proSelectCardExchangeInfo = _0024uDB(newExchangeTime);
 			if (proSelectCardExchangeInfo != null)
 			{
 				proCardPoolInfo.NewExchangeTimes.Add(proSelectCardExchangeInfo);
@@ -15538,7 +15538,7 @@ public static class PBTransformer
 		return proCardPoolInfo;
 	}
 
-	public static CardPoolInfo _0024dDB(ProCardPoolInfo _1)
+	public static CardPoolInfo _0024QDB(ProCardPoolInfo _1)
 	{
 		CardPoolInfo cardPoolInfo = new CardPoolInfo(_1.PoolId);
 		cardPoolInfo.SingleSelectedTimes = _1.SingleSeletedTimes;
@@ -15554,7 +15554,7 @@ public static class PBTransformer
 		cardPoolInfo.CustomResetTimes = _1.CustomResetTimes;
 		foreach (ProSelectCardExchangeInfo newExchangeTime in _1.NewExchangeTimes)
 		{
-			SelectCardExchangeInfo selectCardExchangeInfo = _0024hDB(newExchangeTime);
+			SelectCardExchangeInfo selectCardExchangeInfo = _0024UDB(newExchangeTime);
 			if (selectCardExchangeInfo != null)
 			{
 				cardPoolInfo.NewExchangeTimes.Add(selectCardExchangeInfo);
@@ -15563,7 +15563,7 @@ public static class PBTransformer
 		return cardPoolInfo;
 	}
 
-	public static CardGuaranteeTimesInfo _0024DDB(ProCardGuaranteeTimesInfo _1)
+	public static CardGuaranteeTimesInfo _0024rDB(ProCardGuaranteeTimesInfo _1)
 	{
 		return new CardGuaranteeTimesInfo
 		{
@@ -15574,7 +15574,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCardGuaranteeTimesInfo _0024eDB(CardGuaranteeTimesInfo _1)
+	public static ProCardGuaranteeTimesInfo _0024RDB(CardGuaranteeTimesInfo _1)
 	{
 		return new ProCardGuaranteeTimesInfo
 		{
@@ -15585,7 +15585,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SelectCardCostTypeResult _0024EDB(ProSelectCardCostTypeResultInfo _1)
+	public static SelectCardCostTypeResult _0024sDB(ProSelectCardCostTypeResultInfo _1)
 	{
 		return new SelectCardCostTypeResult
 		{
@@ -15597,7 +15597,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSelectCardCostTypeResultInfo _0024fDB(SelectCardCostTypeResult _1)
+	public static ProSelectCardCostTypeResultInfo _0024SDB(SelectCardCostTypeResult _1)
 	{
 		return new ProSelectCardCostTypeResultInfo
 		{
@@ -15609,7 +15609,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static CondCardPoolUnlockInfo _0024FDB(ProCondCardPoolUnlockInfo _1)
+	public static CondCardPoolUnlockInfo _0024tDB(ProCondCardPoolUnlockInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15622,7 +15622,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProCondCardPoolUnlockInfo _0024gDB(CondCardPoolUnlockInfo _1)
+	public static ProCondCardPoolUnlockInfo _0024TDB(CondCardPoolUnlockInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15635,7 +15635,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSelectCardExchangeInfo _0024GDB(SelectCardExchangeInfo _1)
+	public static ProSelectCardExchangeInfo _0024uDB(SelectCardExchangeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15650,7 +15650,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SelectCardExchangeInfo _0024hDB(ProSelectCardExchangeInfo _1)
+	public static SelectCardExchangeInfo _0024UDB(ProSelectCardExchangeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15665,7 +15665,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static WishJewelrySelectResultInfo _0024HDB(ProWishJewelrySelectResultInfo _1, int _1, int _1, bool _1, int _1)
+	public static WishJewelrySelectResultInfo _0024vDB(ProWishJewelrySelectResultInfo _1, int _1, int _1, bool _1, int _1)
 	{
 		WishJewelrySelectResultInfo wishJewelrySelectResultInfo = new WishJewelrySelectResultInfo(_1, _1, _1, _1);
 		if (_1 == null)
@@ -15680,7 +15680,7 @@ public static class PBTransformer
 		wishJewelrySelectResultInfo.IncSelectedFillItemIds.AddRange(_1.IncSelectedFillItemIds);
 		foreach (ProWishJewelrySelectRecordInfo incSelectedRecordInfo in _1.IncSelectedRecordInfos)
 		{
-			WishJewelrySelectRecordInfo wishJewelrySelectRecordInfo = _0024JDB(incSelectedRecordInfo);
+			WishJewelrySelectRecordInfo wishJewelrySelectRecordInfo = _0024xDB(incSelectedRecordInfo);
 			if (wishJewelrySelectRecordInfo != null)
 			{
 				wishJewelrySelectResultInfo.IncSelectedRecordInfos.Add(wishJewelrySelectRecordInfo);
@@ -15690,7 +15690,7 @@ public static class PBTransformer
 		wishJewelrySelectResultInfo.LastSelectedTime = new DateTime(_1.LastSelectedTime);
 		foreach (ProBagItemInfo getItem in _1.GetItems)
 		{
-			BagItem bagItem = _0024MVb(getItem);
+			BagItem bagItem = _0024rVb(getItem);
 			if (bagItem != null)
 			{
 				wishJewelrySelectResultInfo.GetItems.Add(bagItem);
@@ -15699,7 +15699,7 @@ public static class PBTransformer
 		return wishJewelrySelectResultInfo;
 	}
 
-	public static ProWishJewelrySelectResultInfo _0024iDB(WishJewelrySelectResultInfo _1)
+	public static ProWishJewelrySelectResultInfo _0024VDB(WishJewelrySelectResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15714,7 +15714,7 @@ public static class PBTransformer
 		proWishJewelrySelectResultInfo.IncSelectedFillItemIds.AddRange(_1.IncSelectedFillItemIds);
 		foreach (WishJewelrySelectRecordInfo incSelectedRecordInfo in _1.IncSelectedRecordInfos)
 		{
-			ProWishJewelrySelectRecordInfo proWishJewelrySelectRecordInfo = _0024kDB(incSelectedRecordInfo);
+			ProWishJewelrySelectRecordInfo proWishJewelrySelectRecordInfo = _0024XDB(incSelectedRecordInfo);
 			if (proWishJewelrySelectRecordInfo != null)
 			{
 				proWishJewelrySelectResultInfo.IncSelectedRecordInfos.Add(proWishJewelrySelectRecordInfo);
@@ -15724,7 +15724,7 @@ public static class PBTransformer
 		proWishJewelrySelectResultInfo.LastSelectedTime = _1.LastSelectedTime.Ticks;
 		foreach (BagItem getItem in _1.GetItems)
 		{
-			ProBagItemInfo proBagItemInfo = _0024nVb(getItem);
+			ProBagItemInfo proBagItemInfo = _0024RVb(getItem);
 			if (proBagItemInfo != null)
 			{
 				proWishJewelrySelectResultInfo.GetItems.Add(proBagItemInfo);
@@ -15733,7 +15733,7 @@ public static class PBTransformer
 		return proWishJewelrySelectResultInfo;
 	}
 
-	public static WishJewelryPoolInfo _0024IDB(ProWishJewelryPoolInfo _1)
+	public static WishJewelryPoolInfo _0024wDB(ProWishJewelryPoolInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15750,7 +15750,7 @@ public static class PBTransformer
 		wishJewelryPoolInfo.SelectedTrackItemIds.AddRange(_1.SelectedTrackItemIds);
 		foreach (ProWishJewelrySelectRecordInfo selectedRecordInfo in _1.SelectedRecordInfos)
 		{
-			WishJewelrySelectRecordInfo wishJewelrySelectRecordInfo = _0024JDB(selectedRecordInfo);
+			WishJewelrySelectRecordInfo wishJewelrySelectRecordInfo = _0024xDB(selectedRecordInfo);
 			if (wishJewelrySelectRecordInfo != null)
 			{
 				wishJewelryPoolInfo.SelectedRecordInfos.Add(wishJewelrySelectRecordInfo);
@@ -15761,7 +15761,7 @@ public static class PBTransformer
 		return wishJewelryPoolInfo;
 	}
 
-	public static ProWishJewelryPoolInfo _0024jDB(WishJewelryPoolInfo _1)
+	public static ProWishJewelryPoolInfo _0024WDB(WishJewelryPoolInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15787,7 +15787,7 @@ public static class PBTransformer
 		{
 			foreach (WishJewelrySelectRecordInfo selectedRecordInfo in _1.SelectedRecordInfos)
 			{
-				ProWishJewelrySelectRecordInfo proWishJewelrySelectRecordInfo = _0024kDB(selectedRecordInfo);
+				ProWishJewelrySelectRecordInfo proWishJewelrySelectRecordInfo = _0024XDB(selectedRecordInfo);
 				if (proWishJewelrySelectRecordInfo != null)
 				{
 					proWishJewelryPoolInfo.SelectedRecordInfos.Add(proWishJewelrySelectRecordInfo);
@@ -15799,7 +15799,7 @@ public static class PBTransformer
 		return proWishJewelryPoolInfo;
 	}
 
-	public static WishJewelrySelectRecordInfo _0024JDB(ProWishJewelrySelectRecordInfo _1)
+	public static WishJewelrySelectRecordInfo _0024xDB(ProWishJewelrySelectRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15813,7 +15813,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProWishJewelrySelectRecordInfo _0024kDB(WishJewelrySelectRecordInfo _1)
+	public static ProWishJewelrySelectRecordInfo _0024XDB(WishJewelrySelectRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -15827,7 +15827,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectCustomizedActorInfo _0024KDB(ProSBSectCustomizedActorInfo _1)
+	public static SBSectCustomizedActorInfo _0024yDB(ProSBSectCustomizedActorInfo _1)
 	{
 		SBSectCustomizedActorInfo sBSectCustomizedActorInfo = new SBSectCustomizedActorInfo();
 		sBSectCustomizedActorInfo.Level = _1.Level;
@@ -15861,7 +15861,7 @@ public static class PBTransformer
 		return sBSectCustomizedActorInfo;
 	}
 
-	public static ProSBSectCustomizedActorInfo _0024lDB(SBSectCustomizedActorInfo _1)
+	public static ProSBSectCustomizedActorInfo _0024YDB(SBSectCustomizedActorInfo _1)
 	{
 		ProSBSectCustomizedActorInfo proSBSectCustomizedActorInfo = new ProSBSectCustomizedActorInfo();
 		proSBSectCustomizedActorInfo.Level = _1.Level;
@@ -15895,7 +15895,7 @@ public static class PBTransformer
 		return proSBSectCustomizedActorInfo;
 	}
 
-	public static SBSectCharacterInfo _0024LDB(ProSBSectCharacterInfo _1)
+	public static SBSectCharacterInfo _0024zDB(ProSBSectCharacterInfo _1)
 	{
 		SBSectCharacterInfo sBSectCharacterInfo = new SBSectCharacterInfo
 		{
@@ -15923,7 +15923,7 @@ public static class PBTransformer
 		return sBSectCharacterInfo;
 	}
 
-	public static ProSBSectCharacterInfo _0024mDB(SBSectCharacterInfo _1)
+	public static ProSBSectCharacterInfo _0024ZDB(SBSectCharacterInfo _1)
 	{
 		ProSBSectCharacterInfo proSBSectCharacterInfo = new ProSBSectCharacterInfo();
 		proSBSectCharacterInfo.CharId = _1.CharId;
@@ -15946,7 +15946,7 @@ public static class PBTransformer
 		return proSBSectCharacterInfo;
 	}
 
-	public static ProSBSectSeasonInfo _0024MDB(SBSectSeasonInfo _1)
+	public static ProSBSectSeasonInfo _0024aeB(SBSectSeasonInfo _1)
 	{
 		ProSBSectSeasonInfo proSBSectSeasonInfo = new ProSBSectSeasonInfo();
 		proSBSectSeasonInfo.SeasonId = _1.SeasonId;
@@ -15961,7 +15961,7 @@ public static class PBTransformer
 		proSBSectSeasonInfo.ChallengeCoolDownEnd = _1.ChallengeCoolDownEnd.Ticks;
 		foreach (SBSectCityInfo value in _1.CityInfos.Values)
 		{
-			proSBSectSeasonInfo.CityInfos.Add(_0024oDB(value));
+			proSBSectSeasonInfo.CityInfos.Add(_0024BeB(value));
 		}
 		proSBSectSeasonInfo.HasGotDefenceReward = _1.HasGotDefenceReward;
 		if (_1.FormationCharacters.Count > 0)
@@ -15978,7 +15978,7 @@ public static class PBTransformer
 		}
 		if (_1.DefenceInfo != null)
 		{
-			proSBSectSeasonInfo.DefenceInfo = _0024xDB(_1.DefenceInfo);
+			proSBSectSeasonInfo.DefenceInfo = _0024KeB(_1.DefenceInfo);
 		}
 		proSBSectSeasonInfo.FirstMatch = _1.FirstMatch;
 		proSBSectSeasonInfo.ForceReachMatchRobotNum = _1.ForceReachMatchRobotNum;
@@ -16007,11 +16007,11 @@ public static class PBTransformer
 		}
 		if (_1.ChallengeInfo != null)
 		{
-			proSBSectSeasonInfo.ChallengeInfo = _0024zDB(_1.ChallengeInfo);
+			proSBSectSeasonInfo.ChallengeInfo = _0024MeB(_1.ChallengeInfo);
 		}
 		if (_1.HuanShouSeasonInfo != null)
 		{
-			proSBSectSeasonInfo.HuanShouSeasonInfo = _0024MeB(_1.HuanShouSeasonInfo);
+			proSBSectSeasonInfo.HuanShouSeasonInfo = _0024aEB(_1.HuanShouSeasonInfo);
 		}
 		proSBSectSeasonInfo.ReportIds.AddRange(_1.ReportIds);
 		proSBSectSeasonInfo.LastReportUpdateTime = _1.LastReportUpdateTime.Ticks;
@@ -16019,7 +16019,7 @@ public static class PBTransformer
 		return proSBSectSeasonInfo;
 	}
 
-	public static SBSectSeasonInfo _0024nDB(ProSBSectSeasonInfo _1)
+	public static SBSectSeasonInfo _0024AeB(ProSBSectSeasonInfo _1)
 	{
 		SBSectSeasonInfo sBSectSeasonInfo = new SBSectSeasonInfo();
 		sBSectSeasonInfo.SeasonId = _1.SeasonId;
@@ -16040,7 +16040,7 @@ public static class PBTransformer
 		}
 		foreach (ProSBSectCityInfo cityInfo in _1.CityInfos)
 		{
-			SBSectCityInfo sBSectCityInfo = _0024NDB(cityInfo);
+			SBSectCityInfo sBSectCityInfo = _0024beB(cityInfo);
 			sBSectSeasonInfo.CityInfos.Add(sBSectCityInfo.Id, sBSectCityInfo);
 		}
 		sBSectSeasonInfo.HasGotDefenceReward = _1.HasGotDefenceReward;
@@ -16050,7 +16050,7 @@ public static class PBTransformer
 		}
 		if (_1.DefenceInfo != null)
 		{
-			sBSectSeasonInfo.DefenceInfo = _0024WDB(_1.DefenceInfo);
+			sBSectSeasonInfo.DefenceInfo = _0024keB(_1.DefenceInfo);
 		}
 		sBSectSeasonInfo.FirstMatch = _1.FirstMatch;
 		sBSectSeasonInfo.ForceReachMatchRobotNum = _1.ForceReachMatchRobotNum;
@@ -16081,11 +16081,11 @@ public static class PBTransformer
 		}
 		if (_1.ChallengeInfo != null)
 		{
-			sBSectSeasonInfo.ChallengeInfo = _0024YDB(_1.ChallengeInfo);
+			sBSectSeasonInfo.ChallengeInfo = _0024meB(_1.ChallengeInfo);
 		}
 		if (_1.HuanShouSeasonInfo != null)
 		{
-			sBSectSeasonInfo.HuanShouSeasonInfo = _0024meB(_1.HuanShouSeasonInfo);
+			sBSectSeasonInfo.HuanShouSeasonInfo = _0024ZeB(_1.HuanShouSeasonInfo);
 		}
 		sBSectSeasonInfo.ReportIds.AddRange(_1.ReportIds);
 		sBSectSeasonInfo.LastReportUpdateTime = new DateTime(_1.LastReportUpdateTime);
@@ -16093,7 +16093,7 @@ public static class PBTransformer
 		return sBSectSeasonInfo;
 	}
 
-	public static SBSectCityInfo _0024NDB(ProSBSectCityInfo _1)
+	public static SBSectCityInfo _0024beB(ProSBSectCityInfo _1)
 	{
 		return new SBSectCityInfo
 		{
@@ -16102,7 +16102,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectCityInfo _0024oDB(SBSectCityInfo _1)
+	public static ProSBSectCityInfo _0024BeB(SBSectCityInfo _1)
 	{
 		return new ProSBSectCityInfo
 		{
@@ -16111,7 +16111,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectDefencePlayerInfo _0024ODB(ProSBSectDefencePlayerInfo _1)
+	public static SBSectDefencePlayerInfo _0024ceB(ProSBSectDefencePlayerInfo _1)
 	{
 		return new SBSectDefencePlayerInfo
 		{
@@ -16125,7 +16125,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectDefencePlayerInfo _0024pDB(SBSectDefencePlayerInfo _1)
+	public static ProSBSectDefencePlayerInfo _0024CeB(SBSectDefencePlayerInfo _1)
 	{
 		return new ProSBSectDefencePlayerInfo
 		{
@@ -16139,7 +16139,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectDefencePlayerSummaryInfo _0024PDB(ProSBSectDefencePlayerSummaryInfo _1)
+	public static SBSectDefencePlayerSummaryInfo _0024deB(ProSBSectDefencePlayerSummaryInfo _1)
 	{
 		return new SBSectDefencePlayerSummaryInfo
 		{
@@ -16151,7 +16151,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectDefencePlayerSummaryInfo _0024qDB(SBSectDefencePlayerSummaryInfo _1)
+	public static ProSBSectDefencePlayerSummaryInfo _0024DeB(SBSectDefencePlayerSummaryInfo _1)
 	{
 		return new ProSBSectDefencePlayerSummaryInfo
 		{
@@ -16163,104 +16163,104 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectDefenceCharInfo _0024QDB(ProSBSectDefenceCharInfo _1)
+	public static SBSectDefenceCharInfo _0024eeB(ProSBSectDefenceCharInfo _1)
 	{
 		SBSectDefenceCharInfo sBSectDefenceCharInfo = new SBSectDefenceCharInfo();
 		if (_1.InstanceInfo != null)
 		{
-			sBSectDefenceCharInfo.InstanceInfo = _0024Pwb(_1.InstanceInfo);
+			sBSectDefenceCharInfo.InstanceInfo = _0024vwb(_1.InstanceInfo);
 		}
-		sBSectDefenceCharInfo.Position = ((_1.Position == null) ? Grid2D.Null : _0024ewb(_1.Position));
+		sBSectDefenceCharInfo.Position = ((_1.Position == null) ? Grid2D.Null : _0024Jwb(_1.Position));
 		sBSectDefenceCharInfo.ActionValue = _1.ActionValue;
 		sBSectDefenceCharInfo.AiTacticId = _1.AiTacticId;
 		return sBSectDefenceCharInfo;
 	}
 
-	public static ProSBSectDefenceCharInfo _0024rDB(SBSectDefenceCharInfo _1)
+	public static ProSBSectDefenceCharInfo _0024EeB(SBSectDefenceCharInfo _1)
 	{
 		ProSBSectDefenceCharInfo proSBSectDefenceCharInfo = new ProSBSectDefenceCharInfo();
 		if (_1.InstanceInfo != null)
 		{
-			proSBSectDefenceCharInfo.InstanceInfo = _0024Owb(_1.InstanceInfo);
+			proSBSectDefenceCharInfo.InstanceInfo = _0024uwb(_1.InstanceInfo);
 		}
-		if (Grid2D._0024afb(_1.Position, Grid2D.Null))
+		if (Grid2D._0024Bfb(_1.Position, Grid2D.Null))
 		{
-			proSBSectDefenceCharInfo.Position = _0024Ewb(_1.Position);
+			proSBSectDefenceCharInfo.Position = _0024kwb(_1.Position);
 		}
 		proSBSectDefenceCharInfo.ActionValue = _1.ActionValue;
 		proSBSectDefenceCharInfo.AiTacticId = _1.AiTacticId;
 		return proSBSectDefenceCharInfo;
 	}
 
-	public static SBSectDefenceCharSimpleInfo _0024RDB(ProSBSectDefenceCharSimpleInfo _1)
+	public static SBSectDefenceCharSimpleInfo _0024feB(ProSBSectDefenceCharSimpleInfo _1)
 	{
 		return new SBSectDefenceCharSimpleInfo
 		{
 			CharId = _1.CharId,
-			Position = ((_1.Position == null) ? Grid2D.Null : _0024ewb(_1.Position)),
+			Position = ((_1.Position == null) ? Grid2D.Null : _0024Jwb(_1.Position)),
 			ActionValue = _1.ActionValue,
 			AiTacticId = _1.AiTacticId
 		};
 	}
 
-	public static ProSBSectDefenceCharSimpleInfo _0024sDB(SBSectDefenceCharSimpleInfo _1)
+	public static ProSBSectDefenceCharSimpleInfo _0024FeB(SBSectDefenceCharSimpleInfo _1)
 	{
 		ProSBSectDefenceCharSimpleInfo proSBSectDefenceCharSimpleInfo = new ProSBSectDefenceCharSimpleInfo();
 		proSBSectDefenceCharSimpleInfo.CharId = _1.CharId;
-		if (Grid2D._0024afb(_1.Position, Grid2D.Null))
+		if (Grid2D._0024Bfb(_1.Position, Grid2D.Null))
 		{
-			proSBSectDefenceCharSimpleInfo.Position = _0024Ewb(_1.Position);
+			proSBSectDefenceCharSimpleInfo.Position = _0024kwb(_1.Position);
 		}
 		proSBSectDefenceCharSimpleInfo.ActionValue = _1.ActionValue;
 		proSBSectDefenceCharSimpleInfo.AiTacticId = _1.AiTacticId;
 		return proSBSectDefenceCharSimpleInfo;
 	}
 
-	public static SBSectDefenceOrganInfo _0024SDB(ProSBSectDefenceOrganInfo _1)
+	public static SBSectDefenceOrganInfo _0024geB(ProSBSectDefenceOrganInfo _1)
 	{
 		return new SBSectDefenceOrganInfo
 		{
 			Id = _1.Id,
 			Level = _1.Level,
-			Position = ((_1.Position == null) ? Grid2D.Null : _0024ewb(_1.Position)),
+			Position = ((_1.Position == null) ? Grid2D.Null : _0024Jwb(_1.Position)),
 			ActorId = _1.ActorId
 		};
 	}
 
-	public static ProSBSectDefenceOrganInfo _0024tDB(SBSectDefenceOrganInfo _1)
+	public static ProSBSectDefenceOrganInfo _0024GeB(SBSectDefenceOrganInfo _1)
 	{
 		ProSBSectDefenceOrganInfo proSBSectDefenceOrganInfo = new ProSBSectDefenceOrganInfo();
 		proSBSectDefenceOrganInfo.Id = _1.Id;
 		proSBSectDefenceOrganInfo.Level = _1.Level;
-		if (Grid2D._0024afb(_1.Position, Grid2D.Null))
+		if (Grid2D._0024Bfb(_1.Position, Grid2D.Null))
 		{
-			proSBSectDefenceOrganInfo.Position = _0024Ewb(_1.Position);
+			proSBSectDefenceOrganInfo.Position = _0024kwb(_1.Position);
 		}
 		proSBSectDefenceOrganInfo.ActorId = _1.ActorId;
 		return proSBSectDefenceOrganInfo;
 	}
 
-	public static SBSectDefenceOrganSimpleInfo _0024TDB(ProSBSectDefenceOrganSimpleInfo _1)
+	public static SBSectDefenceOrganSimpleInfo _0024heB(ProSBSectDefenceOrganSimpleInfo _1)
 	{
 		return new SBSectDefenceOrganSimpleInfo
 		{
 			Id = _1.Id,
-			Position = ((_1.Position == null) ? Grid2D.Null : _0024ewb(_1.Position))
+			Position = ((_1.Position == null) ? Grid2D.Null : _0024Jwb(_1.Position))
 		};
 	}
 
-	public static ProSBSectDefenceOrganSimpleInfo _0024uDB(SBSectDefenceOrganSimpleInfo _1)
+	public static ProSBSectDefenceOrganSimpleInfo _0024HeB(SBSectDefenceOrganSimpleInfo _1)
 	{
 		ProSBSectDefenceOrganSimpleInfo proSBSectDefenceOrganSimpleInfo = new ProSBSectDefenceOrganSimpleInfo();
 		proSBSectDefenceOrganSimpleInfo.Id = _1.Id;
-		if (Grid2D._0024afb(_1.Position, Grid2D.Null))
+		if (Grid2D._0024Bfb(_1.Position, Grid2D.Null))
 		{
-			proSBSectDefenceOrganSimpleInfo.Position = _0024Ewb(_1.Position);
+			proSBSectDefenceOrganSimpleInfo.Position = _0024kwb(_1.Position);
 		}
 		return proSBSectDefenceOrganSimpleInfo;
 	}
 
-	public static SBSectCityDefenceInfo _0024UDB(ProSBSectCityDefenceInfo _1)
+	public static SBSectCityDefenceInfo _0024ieB(ProSBSectCityDefenceInfo _1)
 	{
 		SBSectCityDefenceInfo sBSectCityDefenceInfo = new SBSectCityDefenceInfo();
 		sBSectCityDefenceInfo.Id = _1.Id;
@@ -16269,7 +16269,7 @@ public static class PBTransformer
 		sBSectCityDefenceInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (ProSBSectDefenceCharInfo charInfo in _1.CharInfos)
 		{
-			SBSectDefenceCharInfo sBSectDefenceCharInfo = _0024QDB(charInfo);
+			SBSectDefenceCharInfo sBSectDefenceCharInfo = _0024eeB(charInfo);
 			if (sBSectDefenceCharInfo.InstanceInfo != null)
 			{
 				sBSectCityDefenceInfo.CharInfos.Add(sBSectDefenceCharInfo);
@@ -16277,12 +16277,12 @@ public static class PBTransformer
 		}
 		foreach (ProSBSectDefenceOrganInfo organInfo in _1.OrganInfos)
 		{
-			sBSectCityDefenceInfo.OrganInfos.Add(_0024SDB(organInfo));
+			sBSectCityDefenceInfo.OrganInfos.Add(_0024geB(organInfo));
 		}
 		return sBSectCityDefenceInfo;
 	}
 
-	public static ProSBSectCityDefenceInfo _0024vDB(SBSectCityDefenceInfo _1)
+	public static ProSBSectCityDefenceInfo _0024IeB(SBSectCityDefenceInfo _1)
 	{
 		ProSBSectCityDefenceInfo proSBSectCityDefenceInfo = new ProSBSectCityDefenceInfo();
 		proSBSectCityDefenceInfo.Id = _1.Id;
@@ -16291,16 +16291,16 @@ public static class PBTransformer
 		proSBSectCityDefenceInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (SBSectDefenceCharInfo charInfo in _1.CharInfos)
 		{
-			proSBSectCityDefenceInfo.CharInfos.Add(_0024rDB(charInfo));
+			proSBSectCityDefenceInfo.CharInfos.Add(_0024EeB(charInfo));
 		}
 		foreach (SBSectDefenceOrganInfo organInfo in _1.OrganInfos)
 		{
-			proSBSectCityDefenceInfo.OrganInfos.Add(_0024tDB(organInfo));
+			proSBSectCityDefenceInfo.OrganInfos.Add(_0024GeB(organInfo));
 		}
 		return proSBSectCityDefenceInfo;
 	}
 
-	public static SBSectCityDefenceSimpleInfo _0024VDB(ProSBSectCityDefenceSimpleInfo _1)
+	public static SBSectCityDefenceSimpleInfo _0024jeB(ProSBSectCityDefenceSimpleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16312,16 +16312,16 @@ public static class PBTransformer
 		sBSectCityDefenceSimpleInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (ProSBSectDefenceCharSimpleInfo charSimpleInfo in _1.CharSimpleInfos)
 		{
-			sBSectCityDefenceSimpleInfo.CharSimpleInfos.Add(_0024RDB(charSimpleInfo));
+			sBSectCityDefenceSimpleInfo.CharSimpleInfos.Add(_0024feB(charSimpleInfo));
 		}
 		foreach (ProSBSectDefenceOrganSimpleInfo organSimpleInfo in _1.OrganSimpleInfos)
 		{
-			sBSectCityDefenceSimpleInfo.OrganSimpleInfos.Add(_0024TDB(organSimpleInfo));
+			sBSectCityDefenceSimpleInfo.OrganSimpleInfos.Add(_0024heB(organSimpleInfo));
 		}
 		return sBSectCityDefenceSimpleInfo;
 	}
 
-	public static ProSBSectCityDefenceSimpleInfo _0024wDB(SBSectCityDefenceSimpleInfo _1)
+	public static ProSBSectCityDefenceSimpleInfo _0024JeB(SBSectCityDefenceSimpleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16333,45 +16333,45 @@ public static class PBTransformer
 		proSBSectCityDefenceSimpleInfo.BattleAssistId = _1.BattleAssistId;
 		foreach (SBSectDefenceCharSimpleInfo charSimpleInfo in _1.CharSimpleInfos)
 		{
-			proSBSectCityDefenceSimpleInfo.CharSimpleInfos.Add(_0024sDB(charSimpleInfo));
+			proSBSectCityDefenceSimpleInfo.CharSimpleInfos.Add(_0024FeB(charSimpleInfo));
 		}
 		foreach (SBSectDefenceOrganSimpleInfo organSimpleInfo in _1.OrganSimpleInfos)
 		{
-			proSBSectCityDefenceSimpleInfo.OrganSimpleInfos.Add(_0024uDB(organSimpleInfo));
+			proSBSectCityDefenceSimpleInfo.OrganSimpleInfos.Add(_0024HeB(organSimpleInfo));
 		}
 		return proSBSectCityDefenceSimpleInfo;
 	}
 
-	public static SBSectDefenceInfo _0024WDB(ProSBSectDefenceInfo _1)
+	public static SBSectDefenceInfo _0024keB(ProSBSectDefenceInfo _1)
 	{
 		SBSectDefenceInfo sBSectDefenceInfo = new SBSectDefenceInfo();
 		if (_1.PlayerInfo != null)
 		{
-			sBSectDefenceInfo.PlayerInfo = _0024ODB(_1.PlayerInfo);
+			sBSectDefenceInfo.PlayerInfo = _0024ceB(_1.PlayerInfo);
 		}
 		foreach (ProSBSectCityDefenceInfo cityDefenceInfo in _1.CityDefenceInfos)
 		{
-			SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024UDB(cityDefenceInfo);
+			SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024ieB(cityDefenceInfo);
 			sBSectDefenceInfo.CityDefenceInfos.Add(sBSectCityDefenceInfo.Id, sBSectCityDefenceInfo);
 		}
 		return sBSectDefenceInfo;
 	}
 
-	public static ProSBSectDefenceInfo _0024xDB(SBSectDefenceInfo _1)
+	public static ProSBSectDefenceInfo _0024KeB(SBSectDefenceInfo _1)
 	{
 		ProSBSectDefenceInfo proSBSectDefenceInfo = new ProSBSectDefenceInfo();
 		if (_1.PlayerInfo != null)
 		{
-			proSBSectDefenceInfo.PlayerInfo = _0024pDB(_1.PlayerInfo);
+			proSBSectDefenceInfo.PlayerInfo = _0024CeB(_1.PlayerInfo);
 		}
 		foreach (SBSectCityDefenceInfo value in _1.CityDefenceInfos.Values)
 		{
-			proSBSectDefenceInfo.CityDefenceInfos.Add(_0024vDB(value));
+			proSBSectDefenceInfo.CityDefenceInfos.Add(_0024IeB(value));
 		}
 		return proSBSectDefenceInfo;
 	}
 
-	public static SBSectCityChallengeInfo _0024XDB(ProSBSectCityChallengeInfo _1)
+	public static SBSectCityChallengeInfo _0024leB(ProSBSectCityChallengeInfo _1)
 	{
 		SBSectCityChallengeInfo sBSectCityChallengeInfo = new SBSectCityChallengeInfo();
 		sBSectCityChallengeInfo.Id = _1.Id;
@@ -16384,7 +16384,7 @@ public static class PBTransformer
 		return sBSectCityChallengeInfo;
 	}
 
-	public static ProSBSectCityChallengeInfo _0024yDB(SBSectCityChallengeInfo _1)
+	public static ProSBSectCityChallengeInfo _0024LeB(SBSectCityChallengeInfo _1)
 	{
 		ProSBSectCityChallengeInfo proSBSectCityChallengeInfo = new ProSBSectCityChallengeInfo();
 		proSBSectCityChallengeInfo.Id = _1.Id;
@@ -16394,17 +16394,17 @@ public static class PBTransformer
 		return proSBSectCityChallengeInfo;
 	}
 
-	public static SBSectChallengeInfo _0024YDB(ProSBSectChallengeInfo _1)
+	public static SBSectChallengeInfo _0024meB(ProSBSectChallengeInfo _1)
 	{
 		SBSectChallengeInfo sBSectChallengeInfo = new SBSectChallengeInfo();
 		sBSectChallengeInfo.InstanceId = _1.InstanceId;
 		if (_1.DefenderInfo != null)
 		{
-			sBSectChallengeInfo.DefenderInfo = _0024WDB(_1.DefenderInfo);
+			sBSectChallengeInfo.DefenderInfo = _0024keB(_1.DefenderInfo);
 		}
 		if (_1.DefenderSummaryInfo != null)
 		{
-			sBSectChallengeInfo.DefenderSummaryInfo = _0024PDB(_1.DefenderSummaryInfo);
+			sBSectChallengeInfo.DefenderSummaryInfo = _0024deB(_1.DefenderSummaryInfo);
 		}
 		sBSectChallengeInfo.Status = (SBSectChallengeStatus)_1.Status;
 		sBSectChallengeInfo.StatusTimeoutTime = new DateTime(_1.StatusTimeoutTime);
@@ -16420,27 +16420,27 @@ public static class PBTransformer
 		}
 		foreach (ProSBSectCityChallengeInfo cityChallengeInfo in _1.CityChallengeInfos)
 		{
-			SBSectCityChallengeInfo sBSectCityChallengeInfo = _0024XDB(cityChallengeInfo);
+			SBSectCityChallengeInfo sBSectCityChallengeInfo = _0024leB(cityChallengeInfo);
 			sBSectChallengeInfo.CityChallengeInfos.Add(sBSectCityChallengeInfo.Id, sBSectCityChallengeInfo);
 		}
 		foreach (ProBagItemInfo rewardRecord in _1.RewardRecords)
 		{
-			sBSectChallengeInfo.RewardRecords.Add(_0024MVb(rewardRecord));
+			sBSectChallengeInfo.RewardRecords.Add(_0024rVb(rewardRecord));
 		}
 		return sBSectChallengeInfo;
 	}
 
-	public static ProSBSectChallengeInfo _0024zDB(SBSectChallengeInfo _1)
+	public static ProSBSectChallengeInfo _0024MeB(SBSectChallengeInfo _1)
 	{
 		ProSBSectChallengeInfo proSBSectChallengeInfo = new ProSBSectChallengeInfo();
 		proSBSectChallengeInfo.InstanceId = _1.InstanceId;
 		if (_1.DefenderInfo != null)
 		{
-			proSBSectChallengeInfo.DefenderInfo = _0024xDB(_1.DefenderInfo);
+			proSBSectChallengeInfo.DefenderInfo = _0024KeB(_1.DefenderInfo);
 		}
 		if (_1.DefenderSummaryInfo != null)
 		{
-			proSBSectChallengeInfo.DefenderSummaryInfo = _0024qDB(_1.DefenderSummaryInfo);
+			proSBSectChallengeInfo.DefenderSummaryInfo = _0024DeB(_1.DefenderSummaryInfo);
 		}
 		proSBSectChallengeInfo.Status = (int)_1.Status;
 		proSBSectChallengeInfo.StatusTimeoutTime = _1.StatusTimeoutTime.Ticks;
@@ -16453,16 +16453,16 @@ public static class PBTransformer
 		proSBSectChallengeInfo.DeadCharIds.AddRange(_1.DeadCharIds);
 		foreach (SBSectCityChallengeInfo value in _1.CityChallengeInfos.Values)
 		{
-			proSBSectChallengeInfo.CityChallengeInfos.Add(_0024yDB(value));
+			proSBSectChallengeInfo.CityChallengeInfos.Add(_0024LeB(value));
 		}
 		foreach (BagItem rewardRecord in _1.RewardRecords)
 		{
-			proSBSectChallengeInfo.RewardRecords.Add(_0024nVb(rewardRecord));
+			proSBSectChallengeInfo.RewardRecords.Add(_0024RVb(rewardRecord));
 		}
 		return proSBSectChallengeInfo;
 	}
 
-	public static SBSectAttackCityBattleResult _0024ZDB(ProSBSectAttackCityBattleResult _1)
+	public static SBSectAttackCityBattleResult _0024neB(ProSBSectAttackCityBattleResult _1)
 	{
 		return new SBSectAttackCityBattleResult
 		{
@@ -16471,11 +16471,11 @@ public static class PBTransformer
 			AddMorale = _1.AddMorale,
 			AddReputation = _1.AddReputation,
 			GetReputation = _1.GetReputation,
-			Rewards = _0024NVb(_1.Rewards)
+			Rewards = _0024sVb(_1.Rewards)
 		};
 	}
 
-	public static ProSBSectAttackCityBattleResult _0024aeB(SBSectAttackCityBattleResult _1)
+	public static ProSBSectAttackCityBattleResult _0024NeB(SBSectAttackCityBattleResult _1)
 	{
 		ProSBSectAttackCityBattleResult proSBSectAttackCityBattleResult = new ProSBSectAttackCityBattleResult();
 		proSBSectAttackCityBattleResult.IsWin = _1.IsWin;
@@ -16485,12 +16485,12 @@ public static class PBTransformer
 		proSBSectAttackCityBattleResult.GetReputation = _1.GetReputation;
 		if (_1.Rewards != null)
 		{
-			proSBSectAttackCityBattleResult.Rewards.AddRange(_0024oVb(_1.Rewards));
+			proSBSectAttackCityBattleResult.Rewards.AddRange(_0024SVb(_1.Rewards));
 		}
 		return proSBSectAttackCityBattleResult;
 	}
 
-	public static SBSectOrganSurgeryInfo _0024AeB(ProSBSectOrganSurgeryInfo _1)
+	public static SBSectOrganSurgeryInfo _0024oeB(ProSBSectOrganSurgeryInfo _1)
 	{
 		return new SBSectOrganSurgeryInfo
 		{
@@ -16499,7 +16499,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectOrganSurgeryInfo _0024beB(SBSectOrganSurgeryInfo _1)
+	public static ProSBSectOrganSurgeryInfo _0024OeB(SBSectOrganSurgeryInfo _1)
 	{
 		return new ProSBSectOrganSurgeryInfo
 		{
@@ -16508,7 +16508,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectOrganInfo _0024BeB(ProSBSectOrganInfo _1)
+	public static SBSectOrganInfo _0024peB(ProSBSectOrganInfo _1)
 	{
 		return new SBSectOrganInfo
 		{
@@ -16517,7 +16517,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectOrganInfo _0024ceB(SBSectOrganInfo _1)
+	public static ProSBSectOrganInfo _0024PeB(SBSectOrganInfo _1)
 	{
 		return new ProSBSectOrganInfo
 		{
@@ -16526,7 +16526,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static List<SBSectRankListUserSummaryInfo> _0024CeB(IEnumerable<ProSBSectRankListUserSummary> _1)
+	public static List<SBSectRankListUserSummaryInfo> _0024qeB(IEnumerable<ProSBSectRankListUserSummary> _1)
 	{
 		List<SBSectRankListUserSummaryInfo> list = new List<SBSectRankListUserSummaryInfo>();
 		foreach (ProSBSectRankListUserSummary item2 in _1)
@@ -16534,14 +16534,14 @@ public static class PBTransformer
 			SBSectRankListUserSummaryInfo item = new SBSectRankListUserSummaryInfo
 			{
 				Force = item2.Force,
-				UserSummary = _0024jZb(item2.UserSummary)
+				UserSummary = _0024OZb(item2.UserSummary)
 			};
 			list.Add(item);
 		}
 		return list;
 	}
 
-	public static SBSectDefenceInfo4Export _0024deB(ProSBSectDefenceInfo4Export _1)
+	public static SBSectDefenceInfo4Export _0024QeB(ProSBSectDefenceInfo4Export _1)
 	{
 		SBSectDefenceInfo4Export sBSectDefenceInfo4Export = new SBSectDefenceInfo4Export();
 		sBSectDefenceInfo4Export.SeasonId = _1.SeasonId;
@@ -16554,7 +16554,7 @@ public static class PBTransformer
 			sBSectDenfenseCharInfo4Export.CharId = charExportInfo.CharId;
 			sBSectDenfenseCharInfo4Export.Level = charExportInfo.Level;
 			sBSectDenfenseCharInfo4Export.Star = charExportInfo.Star;
-			sBSectDenfenseCharInfo4Export.Position = _0024ewb(charExportInfo.Position);
+			sBSectDenfenseCharInfo4Export.Position = _0024Jwb(charExportInfo.Position);
 			sBSectDenfenseCharInfo4Export.ActionValue = charExportInfo.ActionValue;
 			sBSectDenfenseCharInfo4Export.TacticId = charExportInfo.TacticId;
 			sBSectDefenceInfo4Export.CharExportInfos.Add(sBSectDenfenseCharInfo4Export);
@@ -16563,14 +16563,14 @@ public static class PBTransformer
 		{
 			SBSectDenfenseOrganInfo4Export sBSectDenfenseOrganInfo4Export = new SBSectDenfenseOrganInfo4Export();
 			sBSectDenfenseOrganInfo4Export.Id = organExportInfo.Id;
-			sBSectDenfenseOrganInfo4Export.Position = _0024ewb(organExportInfo.Position);
+			sBSectDenfenseOrganInfo4Export.Position = _0024Jwb(organExportInfo.Position);
 			sBSectDenfenseOrganInfo4Export.Level = organExportInfo.Level;
 			sBSectDefenceInfo4Export.OrganExportInfos.Add(sBSectDenfenseOrganInfo4Export);
 		}
 		return sBSectDefenceInfo4Export;
 	}
 
-	public static ProSBSectDefenceInfo4Export _0024DeB(SBSectDefenceInfo4Export _1)
+	public static ProSBSectDefenceInfo4Export _0024reB(SBSectDefenceInfo4Export _1)
 	{
 		ProSBSectDefenceInfo4Export proSBSectDefenceInfo4Export = new ProSBSectDefenceInfo4Export();
 		proSBSectDefenceInfo4Export.SeasonId = _1.SeasonId;
@@ -16583,7 +16583,7 @@ public static class PBTransformer
 			proSBSectDenfenseCharInfo4Export.CharId = charExportInfo.CharId;
 			proSBSectDenfenseCharInfo4Export.Level = charExportInfo.Level;
 			proSBSectDenfenseCharInfo4Export.Star = charExportInfo.Star;
-			proSBSectDenfenseCharInfo4Export.Position = _0024Ewb(charExportInfo.Position);
+			proSBSectDenfenseCharInfo4Export.Position = _0024kwb(charExportInfo.Position);
 			proSBSectDenfenseCharInfo4Export.ActionValue = charExportInfo.ActionValue;
 			proSBSectDenfenseCharInfo4Export.TacticId = charExportInfo.TacticId;
 			proSBSectDefenceInfo4Export.CharExportInfos.Add(proSBSectDenfenseCharInfo4Export);
@@ -16592,21 +16592,21 @@ public static class PBTransformer
 		{
 			ProSBSectDenfenseOrganInfo4Export proSBSectDenfenseOrganInfo4Export = new ProSBSectDenfenseOrganInfo4Export();
 			proSBSectDenfenseOrganInfo4Export.Id = organExportInfo.Id;
-			proSBSectDenfenseOrganInfo4Export.Position = _0024Ewb(organExportInfo.Position);
+			proSBSectDenfenseOrganInfo4Export.Position = _0024kwb(organExportInfo.Position);
 			proSBSectDenfenseOrganInfo4Export.Level = organExportInfo.Level;
 			proSBSectDefenceInfo4Export.OrganExportInfos.Add(proSBSectDenfenseOrganInfo4Export);
 		}
 		return proSBSectDefenceInfo4Export;
 	}
 
-	public static SBSectChallengeReportInfo _0024eeB(ProSBSectChallengeReportInfo _1)
+	public static SBSectChallengeReportInfo _0024ReB(ProSBSectChallengeReportInfo _1)
 	{
 		SBSectChallengeReportInfo sBSectChallengeReportInfo = new SBSectChallengeReportInfo();
 		sBSectChallengeReportInfo.Id = _1.InstanceId;
 		sBSectChallengeReportInfo.ChallengeId = _1.ChallengeId;
 		sBSectChallengeReportInfo.SeasonId = _1.SeasonId;
-		sBSectChallengeReportInfo.AttackPlayer = _0024geB(_1.AttackPlayer);
-		sBSectChallengeReportInfo.DefencePlayer = _0024geB(_1.DefencePlayer);
+		sBSectChallengeReportInfo.AttackPlayer = _0024TeB(_1.AttackPlayer);
+		sBSectChallengeReportInfo.DefencePlayer = _0024TeB(_1.DefencePlayer);
 		sBSectChallengeReportInfo.IsRobot = _1.IsRobot;
 		sBSectChallengeReportInfo.BeginTime = new DateTime(_1.BeginTime);
 		sBSectChallengeReportInfo.EndTime = new DateTime(_1.EndTime);
@@ -16619,20 +16619,20 @@ public static class PBTransformer
 			sBSectChallengeReportInfo.CityReports = new List<SBSectChallengeReportCityInfo>();
 			foreach (ProSBSectChallengeReportCityInfo cityReport in _1.CityReports)
 			{
-				sBSectChallengeReportInfo.CityReports.Add(_0024feB(cityReport));
+				sBSectChallengeReportInfo.CityReports.Add(_0024SeB(cityReport));
 			}
 		}
 		return sBSectChallengeReportInfo;
 	}
 
-	public static ProSBSectChallengeReportInfo _0024EeB(SBSectChallengeReportInfo _1)
+	public static ProSBSectChallengeReportInfo _0024seB(SBSectChallengeReportInfo _1)
 	{
 		ProSBSectChallengeReportInfo proSBSectChallengeReportInfo = new ProSBSectChallengeReportInfo();
 		proSBSectChallengeReportInfo.InstanceId = _1.Id;
 		proSBSectChallengeReportInfo.ChallengeId = _1.ChallengeId;
 		proSBSectChallengeReportInfo.SeasonId = _1.SeasonId;
-		proSBSectChallengeReportInfo.AttackPlayer = _0024GeB(_1.AttackPlayer);
-		proSBSectChallengeReportInfo.DefencePlayer = _0024GeB(_1.DefencePlayer);
+		proSBSectChallengeReportInfo.AttackPlayer = _0024ueB(_1.AttackPlayer);
+		proSBSectChallengeReportInfo.DefencePlayer = _0024ueB(_1.DefencePlayer);
 		proSBSectChallengeReportInfo.IsRobot = _1.IsRobot;
 		proSBSectChallengeReportInfo.BeginTime = _1.BeginTime.Ticks;
 		proSBSectChallengeReportInfo.EndTime = _1.EndTime.Ticks;
@@ -16644,13 +16644,13 @@ public static class PBTransformer
 		{
 			foreach (SBSectChallengeReportCityInfo cityReport in _1.CityReports)
 			{
-				proSBSectChallengeReportInfo.CityReports.Add(_0024FeB(cityReport));
+				proSBSectChallengeReportInfo.CityReports.Add(_0024teB(cityReport));
 			}
 		}
 		return proSBSectChallengeReportInfo;
 	}
 
-	public static SBSectChallengeReportCityInfo _0024feB(ProSBSectChallengeReportCityInfo _1)
+	public static SBSectChallengeReportCityInfo _0024SeB(ProSBSectChallengeReportCityInfo _1)
 	{
 		return new SBSectChallengeReportCityInfo
 		{
@@ -16660,7 +16660,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectChallengeReportCityInfo _0024FeB(SBSectChallengeReportCityInfo _1)
+	public static ProSBSectChallengeReportCityInfo _0024teB(SBSectChallengeReportCityInfo _1)
 	{
 		return new ProSBSectChallengeReportCityInfo
 		{
@@ -16670,24 +16670,24 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectPlayerSimpleInfo _0024geB(ProSBSectPlayerSimpleInfo _1)
+	public static SBSectPlayerSimpleInfo _0024TeB(ProSBSectPlayerSimpleInfo _1)
 	{
 		SBSectPlayerSimpleInfo sBSectPlayerSimpleInfo = new SBSectPlayerSimpleInfo();
-		_0024MYb(_1.SimpeInfo, sBSectPlayerSimpleInfo);
+		_0024sYb(_1.SimpeInfo, sBSectPlayerSimpleInfo);
 		sBSectPlayerSimpleInfo.PlaqueStyleId = _1.PlaqueStyleId;
 		return sBSectPlayerSimpleInfo;
 	}
 
-	public static ProSBSectPlayerSimpleInfo _0024GeB(SBSectPlayerSimpleInfo _1)
+	public static ProSBSectPlayerSimpleInfo _0024ueB(SBSectPlayerSimpleInfo _1)
 	{
 		return new ProSBSectPlayerSimpleInfo
 		{
-			SimpeInfo = _0024nYb(_1),
+			SimpeInfo = _0024SYb(_1),
 			PlaqueStyleId = _1.PlaqueStyleId
 		};
 	}
 
-	public static SBSectHuanShouCrystalTermInfo _0024heB(ProSBSectHuanShouCrystalTermInfo _1)
+	public static SBSectHuanShouCrystalTermInfo _0024UeB(ProSBSectHuanShouCrystalTermInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16702,7 +16702,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectHuanShouCrystalTermInfo _0024HeB(SBSectHuanShouCrystalTermInfo _1)
+	public static ProSBSectHuanShouCrystalTermInfo _0024veB(SBSectHuanShouCrystalTermInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16717,7 +16717,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectHuanShouCrystalPlanInfo _0024ieB(ProSBSectHuanShouCrystalPlanInfo _1)
+	public static SBSectHuanShouCrystalPlanInfo _0024VeB(ProSBSectHuanShouCrystalPlanInfo _1)
 	{
 		SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = new SBSectHuanShouCrystalPlanInfo();
 		sBSectHuanShouCrystalPlanInfo.PlanIdx = _1.PlanIdx;
@@ -16727,7 +16727,7 @@ public static class PBTransformer
 		return sBSectHuanShouCrystalPlanInfo;
 	}
 
-	public static ProSBSectHuanShouCrystalPlanInfo _0024IeB(SBSectHuanShouCrystalPlanInfo _1)
+	public static ProSBSectHuanShouCrystalPlanInfo _0024weB(SBSectHuanShouCrystalPlanInfo _1)
 	{
 		ProSBSectHuanShouCrystalPlanInfo proSBSectHuanShouCrystalPlanInfo = new ProSBSectHuanShouCrystalPlanInfo();
 		proSBSectHuanShouCrystalPlanInfo.PlanIdx = _1.PlanIdx;
@@ -16737,7 +16737,7 @@ public static class PBTransformer
 		return proSBSectHuanShouCrystalPlanInfo;
 	}
 
-	public static SBSectHuanShouCrystalInfo _0024jeB(ProSBSectHuanShouCrystalInfo _1)
+	public static SBSectHuanShouCrystalInfo _0024WeB(ProSBSectHuanShouCrystalInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16751,15 +16751,15 @@ public static class PBTransformer
 		sBSectHuanShouCrystalInfo.OriginElement = (ActorSign)_1.OriginElem;
 		foreach (ProSBSectHuanShouCrystalTermInfo term in _1.Terms)
 		{
-			SBSectHuanShouCrystalTermInfo item = _0024heB(term);
+			SBSectHuanShouCrystalTermInfo item = _0024UeB(term);
 			sBSectHuanShouCrystalInfo.TermList.Add(item);
 		}
-		sBSectHuanShouCrystalInfo.ReforgeTerm = _0024heB(_1.ReforgeTerm);
+		sBSectHuanShouCrystalInfo.ReforgeTerm = _0024UeB(_1.ReforgeTerm);
 		sBSectHuanShouCrystalInfo.RemovedTermTypes.AddRange(_1.RemovedTermTypes);
 		return sBSectHuanShouCrystalInfo;
 	}
 
-	public static ProSBSectHuanShouCrystalInfo _0024JeB(SBSectHuanShouCrystalInfo _1)
+	public static ProSBSectHuanShouCrystalInfo _0024xeB(SBSectHuanShouCrystalInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16773,18 +16773,18 @@ public static class PBTransformer
 		proSBSectHuanShouCrystalInfo.OriginElem = (int)_1.OriginElement;
 		foreach (SBSectHuanShouCrystalTermInfo term in _1.TermList)
 		{
-			ProSBSectHuanShouCrystalTermInfo proSBSectHuanShouCrystalTermInfo = _0024HeB(term);
+			ProSBSectHuanShouCrystalTermInfo proSBSectHuanShouCrystalTermInfo = _0024veB(term);
 			if (proSBSectHuanShouCrystalTermInfo != null)
 			{
 				proSBSectHuanShouCrystalInfo.Terms.Add(proSBSectHuanShouCrystalTermInfo);
 			}
 		}
-		proSBSectHuanShouCrystalInfo.ReforgeTerm = _0024HeB(_1.ReforgeTerm);
+		proSBSectHuanShouCrystalInfo.ReforgeTerm = _0024veB(_1.ReforgeTerm);
 		proSBSectHuanShouCrystalInfo.RemovedTermTypes.AddRange(_1.RemovedTermTypes);
 		return proSBSectHuanShouCrystalInfo;
 	}
 
-	public static SBSectHuanShouPrefabInfo _0024keB(ProSBSectHuanShouPrefabInfo _1)
+	public static SBSectHuanShouPrefabInfo _0024XeB(ProSBSectHuanShouPrefabInfo _1)
 	{
 		return new SBSectHuanShouPrefabInfo(_1.PrefabIdx)
 		{
@@ -16795,7 +16795,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSBSectHuanShouPrefabInfo _0024KeB(SBSectHuanShouPrefabInfo _1)
+	public static ProSBSectHuanShouPrefabInfo _0024yeB(SBSectHuanShouPrefabInfo _1)
 	{
 		return new ProSBSectHuanShouPrefabInfo
 		{
@@ -16807,7 +16807,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SBSectHuanShouSnapshotInfo _0024leB(ProSBSectHuanShouSnapshotInfo _1)
+	public static SBSectHuanShouSnapshotInfo _0024YeB(ProSBSectHuanShouSnapshotInfo _1)
 	{
 		SBSectHuanShouSnapshotInfo sBSectHuanShouSnapshotInfo = new SBSectHuanShouSnapshotInfo();
 		sBSectHuanShouSnapshotInfo.CrystalPlateId = _1.CrystalPlateId;
@@ -16815,7 +16815,7 @@ public static class PBTransformer
 		sBSectHuanShouSnapshotInfo.SavedSeason = _1.SavedSeason;
 		foreach (ProSBSectHuanShouCrystalSlotInfo crystalSlotSnapshot in _1.CrystalSlotSnapshots)
 		{
-			SBSectHuanShouCrystalInfo value = _0024jeB(crystalSlotSnapshot.CrystalInfo);
+			SBSectHuanShouCrystalInfo value = _0024WeB(crystalSlotSnapshot.CrystalInfo);
 			if (sBSectHuanShouSnapshotInfo.CrystalSlotSnapshots.Count <= crystalSlotSnapshot.SlotIdx)
 			{
 				int num = crystalSlotSnapshot.SlotIdx - sBSectHuanShouSnapshotInfo.CrystalSlotSnapshots.Count + 1;
@@ -16829,7 +16829,7 @@ public static class PBTransformer
 		return sBSectHuanShouSnapshotInfo;
 	}
 
-	public static ProSBSectHuanShouSnapshotInfo _0024LeB(SBSectHuanShouSnapshotInfo _1)
+	public static ProSBSectHuanShouSnapshotInfo _0024zeB(SBSectHuanShouSnapshotInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16841,7 +16841,7 @@ public static class PBTransformer
 		proSBSectHuanShouSnapshotInfo.SavedSeason = _1.SavedSeason;
 		for (int i = 0; i < _1.CrystalSlotSnapshots.Count; i++)
 		{
-			ProSBSectHuanShouCrystalInfo crystalInfo = _0024JeB(_1.CrystalSlotSnapshots.get_Item(i));
+			ProSBSectHuanShouCrystalInfo crystalInfo = _0024xeB(_1.CrystalSlotSnapshots.get_Item(i));
 			proSBSectHuanShouSnapshotInfo.CrystalSlotSnapshots.Add(new ProSBSectHuanShouCrystalSlotInfo
 			{
 				SlotIdx = i,
@@ -16851,7 +16851,7 @@ public static class PBTransformer
 		return proSBSectHuanShouSnapshotInfo;
 	}
 
-	public static SBSectHuanShouSeasonInfo _0024meB(ProSBSectHuanShouSeasonInfo _1)
+	public static SBSectHuanShouSeasonInfo _0024ZeB(ProSBSectHuanShouSeasonInfo _1)
 	{
 		SBSectHuanShouSeasonInfo sBSectHuanShouSeasonInfo = new SBSectHuanShouSeasonInfo();
 		if (_1.CrystalPlanList != null)
@@ -16860,7 +16860,7 @@ public static class PBTransformer
 			{
 				if (crystalPlan != null)
 				{
-					sBSectHuanShouSeasonInfo.CrystalPlanInfoSlots.set_Item(crystalPlan.PlanIdx, _0024ieB(crystalPlan));
+					sBSectHuanShouSeasonInfo.CrystalPlanInfoSlots.set_Item(crystalPlan.PlanIdx, _0024VeB(crystalPlan));
 				}
 			}
 		}
@@ -16868,7 +16868,7 @@ public static class PBTransformer
 		{
 			for (int i = 0; i < _1.HuanShouPrefabList.Count; i++)
 			{
-				sBSectHuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1.HuanShouPrefabList.get_Item(i).PrefabIdx, _0024keB(_1.HuanShouPrefabList.get_Item(i)));
+				sBSectHuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1.HuanShouPrefabList.get_Item(i).PrefabIdx, _0024XeB(_1.HuanShouPrefabList.get_Item(i)));
 			}
 		}
 		if (_1.ResourcePointStartProduceTsInfos != null)
@@ -16883,21 +16883,21 @@ public static class PBTransformer
 		return sBSectHuanShouSeasonInfo;
 	}
 
-	public static ProSBSectHuanShouSeasonInfo _0024MeB(SBSectHuanShouSeasonInfo _1)
+	public static ProSBSectHuanShouSeasonInfo _0024aEB(SBSectHuanShouSeasonInfo _1)
 	{
 		ProSBSectHuanShouSeasonInfo proSBSectHuanShouSeasonInfo = new ProSBSectHuanShouSeasonInfo();
 		if (_1.CrystalPlanInfoSlots != null)
 		{
 			foreach (KeyValuePair<int, SBSectHuanShouCrystalPlanInfo> crystalPlanInfoSlot in _1.CrystalPlanInfoSlots)
 			{
-				proSBSectHuanShouSeasonInfo.CrystalPlanList.Add(_0024IeB(crystalPlanInfoSlot.Value));
+				proSBSectHuanShouSeasonInfo.CrystalPlanList.Add(_0024weB(crystalPlanInfoSlot.Value));
 			}
 		}
 		if (_1.HuanShouPrefabInfoSlots != null)
 		{
 			foreach (KeyValuePair<int, SBSectHuanShouPrefabInfo> huanShouPrefabInfoSlot in _1.HuanShouPrefabInfoSlots)
 			{
-				proSBSectHuanShouSeasonInfo.HuanShouPrefabList.Add(_0024KeB(huanShouPrefabInfoSlot.Value));
+				proSBSectHuanShouSeasonInfo.HuanShouPrefabList.Add(_0024yeB(huanShouPrefabInfoSlot.Value));
 			}
 		}
 		if (_1.ResourcePointProduceStartTs != null)
@@ -16916,14 +16916,14 @@ public static class PBTransformer
 		return proSBSectHuanShouSeasonInfo;
 	}
 
-	public static SBSectHuanShouCommonInfo _0024neB(ProSBSectHuanShouCommonInfo _1)
+	public static SBSectHuanShouCommonInfo _0024AEB(ProSBSectHuanShouCommonInfo _1)
 	{
 		SBSectHuanShouCommonInfo sBSectHuanShouCommonInfo = new SBSectHuanShouCommonInfo();
 		if (_1.HuanShouSnapshotList != null)
 		{
 			foreach (ProSBSectHuanShouSnapshotInfo huanShouSnapshot in _1.HuanShouSnapshotList)
 			{
-				SBSectHuanShouSnapshotInfo value = _0024leB(huanShouSnapshot);
+				SBSectHuanShouSnapshotInfo value = _0024YeB(huanShouSnapshot);
 				if (sBSectHuanShouCommonInfo.SnapshotList.Count <= huanShouSnapshot.SnapshotIdx)
 				{
 					int num = huanShouSnapshot.SnapshotIdx - sBSectHuanShouCommonInfo.SnapshotList.Count + 1;
@@ -16942,14 +16942,14 @@ public static class PBTransformer
 		return sBSectHuanShouCommonInfo;
 	}
 
-	public static ProSBSectHuanShouCommonInfo _0024NeB(SBSectHuanShouCommonInfo _1)
+	public static ProSBSectHuanShouCommonInfo _0024bEB(SBSectHuanShouCommonInfo _1)
 	{
 		ProSBSectHuanShouCommonInfo proSBSectHuanShouCommonInfo = new ProSBSectHuanShouCommonInfo();
 		if (_1.SnapshotList != null)
 		{
 			for (int i = 0; i < _1.SnapshotList.Count; i++)
 			{
-				ProSBSectHuanShouSnapshotInfo proSBSectHuanShouSnapshotInfo = _0024LeB(_1.SnapshotList.get_Item(i));
+				ProSBSectHuanShouSnapshotInfo proSBSectHuanShouSnapshotInfo = _0024zeB(_1.SnapshotList.get_Item(i));
 				if (proSBSectHuanShouSnapshotInfo != null)
 				{
 					proSBSectHuanShouSnapshotInfo.SnapshotIdx = i;
@@ -16964,7 +16964,7 @@ public static class PBTransformer
 		return proSBSectHuanShouCommonInfo;
 	}
 
-	public static SBSectHuanShouBattleInstanceInfo _0024oeB(ProSBSectHuanShouBattleInstanceInfo _1)
+	public static SBSectHuanShouBattleInstanceInfo _0024BEB(ProSBSectHuanShouBattleInstanceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -16988,7 +16988,7 @@ public static class PBTransformer
 		return sBSectHuanShouBattleInstanceInfo;
 	}
 
-	public static ProSBSectHuanShouBattleInstanceInfo _0024OeB(SBSectHuanShouBattleInstanceInfo _1)
+	public static ProSBSectHuanShouBattleInstanceInfo _0024cEB(SBSectHuanShouBattleInstanceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17020,7 +17020,7 @@ public static class PBTransformer
 		return proSBSectHuanShouBattleInstanceInfo;
 	}
 
-	public static ProSimulationGameTuneTitleInfo _0024peB(SimulationGameTuneTitleInfo _1)
+	public static ProSimulationGameTuneTitleInfo _0024CEB(SimulationGameTuneTitleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17039,7 +17039,7 @@ public static class PBTransformer
 		return proSimulationGameTuneTitleInfo;
 	}
 
-	public static SimulationGameTuneTitleInfo _0024PeB(ProSimulationGameTuneTitleInfo _1)
+	public static SimulationGameTuneTitleInfo _0024dEB(ProSimulationGameTuneTitleInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17057,7 +17057,7 @@ public static class PBTransformer
 		return simulationGameTuneTitleInfo;
 	}
 
-	public static ProSimulationGameHallTechInfo _0024qeB(SimulationGameHallTechInfo _1)
+	public static ProSimulationGameHallTechInfo _0024DEB(SimulationGameHallTechInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17070,7 +17070,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SimulationGameHallTechInfo _0024QeB(ProSimulationGameHallTechInfo _1)
+	public static SimulationGameHallTechInfo _0024eEB(ProSimulationGameHallTechInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17079,7 +17079,7 @@ public static class PBTransformer
 		return new SimulationGameHallTechInfo(_1.CurTech);
 	}
 
-	public static ProSimulationGameInfo _0024reB(SimulationGameInfo _1)
+	public static ProSimulationGameInfo _0024EEB(SimulationGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17091,14 +17091,14 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, SimulationGameHallTechInfo> hallTech in _1.HallTechs)
 			{
-				proSimulationGameInfo.HallTechs.Add(hallTech.Key, _0024qeB(hallTech.Value));
+				proSimulationGameInfo.HallTechs.Add(hallTech.Key, _0024DEB(hallTech.Value));
 			}
 		}
 		if (_1.UnlockedTuneTitles != null)
 		{
 			foreach (KeyValuePair<int, SimulationGameTuneTitleInfo> unlockedTuneTitle in _1.UnlockedTuneTitles)
 			{
-				proSimulationGameInfo.UnlockedTuneTitles.Add(unlockedTuneTitle.Key, _0024peB(unlockedTuneTitle.Value));
+				proSimulationGameInfo.UnlockedTuneTitles.Add(unlockedTuneTitle.Key, _0024CEB(unlockedTuneTitle.Value));
 			}
 		}
 		if (_1.UnlockedActorIds != null)
@@ -17129,7 +17129,7 @@ public static class PBTransformer
 		return proSimulationGameInfo;
 	}
 
-	public static SimulationGameInfo _0024ReB(ProSimulationGameInfo _1)
+	public static SimulationGameInfo _0024fEB(ProSimulationGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17140,14 +17140,14 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, ProSimulationGameHallTechInfo> hallTech in _1.HallTechs)
 			{
-				simulationGameInfo.HallTechs.Add(hallTech.Key, _0024QeB(hallTech.Value));
+				simulationGameInfo.HallTechs.Add(hallTech.Key, _0024eEB(hallTech.Value));
 			}
 		}
 		if (_1.UnlockedTuneTitles != null)
 		{
 			foreach (KeyValuePair<int, ProSimulationGameTuneTitleInfo> unlockedTuneTitle in _1.UnlockedTuneTitles)
 			{
-				simulationGameInfo.UnlockedTuneTitles.Add(unlockedTuneTitle.Key, _0024PeB(unlockedTuneTitle.Value));
+				simulationGameInfo.UnlockedTuneTitles.Add(unlockedTuneTitle.Key, _0024dEB(unlockedTuneTitle.Value));
 			}
 		}
 		if (_1.UnlockedActorIds != null)
@@ -17178,7 +17178,7 @@ public static class PBTransformer
 		return simulationGameInfo;
 	}
 
-	public static ProSimulationGameOperateInfo _0024seB(SimulationGameOperateInfo _1)
+	public static ProSimulationGameOperateInfo _0024FEB(SimulationGameOperateInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17207,7 +17207,7 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, SimulationGameTuneTitleInfo> newTuneTitle in _1.NewTuneTitles)
 			{
-				proSimulationGameOperateInfo.NewTuneTitles.Add(newTuneTitle.Key, _0024peB(newTuneTitle.Value));
+				proSimulationGameOperateInfo.NewTuneTitles.Add(newTuneTitle.Key, _0024CEB(newTuneTitle.Value));
 			}
 		}
 		if (_1.NewUnlockCommentIds != null)
@@ -17227,7 +17227,7 @@ public static class PBTransformer
 		return proSimulationGameOperateInfo;
 	}
 
-	public static SimulationGameOperateInfo _0024SeB(ProSimulationGameOperateInfo _1)
+	public static SimulationGameOperateInfo _0024gEB(ProSimulationGameOperateInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17256,7 +17256,7 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, ProSimulationGameTuneTitleInfo> newTuneTitle in _1.NewTuneTitles)
 			{
-				simulationGameOperateInfo.NewTuneTitles.Add(newTuneTitle.Key, _0024PeB(newTuneTitle.Value));
+				simulationGameOperateInfo.NewTuneTitles.Add(newTuneTitle.Key, _0024dEB(newTuneTitle.Value));
 			}
 		}
 		if (_1.NewUnlockCommentIds != null)
@@ -17276,7 +17276,7 @@ public static class PBTransformer
 		return simulationGameOperateInfo;
 	}
 
-	public static ProSixXuanXuEntryInfo _0024teB(SixXuanXuEntryInfo _1)
+	public static ProSixXuanXuEntryInfo _0024GEB(SixXuanXuEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17291,12 +17291,12 @@ public static class PBTransformer
 		proSixXuanXuEntryInfo.LastRankScore = _1.LastRankScore;
 		foreach (SixXuanXuLevelRecordInfo value in _1.LevelRecords.Values)
 		{
-			proSixXuanXuEntryInfo.LevelRecords.Add(_0024veB(value));
+			proSixXuanXuEntryInfo.LevelRecords.Add(_0024IEB(value));
 		}
 		return proSixXuanXuEntryInfo;
 	}
 
-	public static SixXuanXuEntryInfo _0024TeB(ProSixXuanXuEntryInfo _1)
+	public static SixXuanXuEntryInfo _0024hEB(ProSixXuanXuEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17323,7 +17323,7 @@ public static class PBTransformer
 		}
 		foreach (ProSixXuanXuLevelRecordInfo levelRecord in _1.LevelRecords)
 		{
-			SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024VeB(levelRecord);
+			SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024jEB(levelRecord);
 			if (sixXuanXuLevelRecordInfo != null)
 			{
 				sixXuanXuEntryInfo.LevelRecords.set_Item(sixXuanXuLevelRecordInfo.LevelId, sixXuanXuLevelRecordInfo);
@@ -17332,7 +17332,7 @@ public static class PBTransformer
 		return sixXuanXuEntryInfo;
 	}
 
-	public static ProSixXuanXuChallengeRecordInfo _0024ueB(SixXuanXuChallengeRecordInfo _1)
+	public static ProSixXuanXuChallengeRecordInfo _0024HEB(SixXuanXuChallengeRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17342,13 +17342,13 @@ public static class PBTransformer
 		proSixXuanXuChallengeRecordInfo.Damage = _1.Damage;
 		foreach (CharSimpleInfo charInfo in _1.CharInfos)
 		{
-			proSixXuanXuChallengeRecordInfo.CharInfos.Add(_0024IXb(charInfo));
+			proSixXuanXuChallengeRecordInfo.CharInfos.Add(_0024oXb(charInfo));
 		}
 		proSixXuanXuChallengeRecordInfo.EquippedTalismanIds.AddRange(_1.EquippedTalismanIds);
 		return proSixXuanXuChallengeRecordInfo;
 	}
 
-	public static SixXuanXuChallengeRecordInfo _0024UeB(ProSixXuanXuChallengeRecordInfo _1)
+	public static SixXuanXuChallengeRecordInfo _0024iEB(ProSixXuanXuChallengeRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17358,7 +17358,7 @@ public static class PBTransformer
 		sixXuanXuChallengeRecordInfo.Damage = _1.Damage;
 		foreach (ProCharSimpleInfo charInfo in _1.CharInfos)
 		{
-			sixXuanXuChallengeRecordInfo.CharInfos.Add(_0024iXb(charInfo));
+			sixXuanXuChallengeRecordInfo.CharInfos.Add(_0024NXb(charInfo));
 		}
 		foreach (int equippedTalismanId in _1.EquippedTalismanIds)
 		{
@@ -17367,7 +17367,7 @@ public static class PBTransformer
 		return sixXuanXuChallengeRecordInfo;
 	}
 
-	public static ProSixXuanXuLevelRecordInfo _0024veB(SixXuanXuLevelRecordInfo _1)
+	public static ProSixXuanXuLevelRecordInfo _0024IEB(SixXuanXuLevelRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17377,11 +17377,11 @@ public static class PBTransformer
 		{
 			LevelId = _1.LevelId,
 			Completed = _1.Completed,
-			ChallengeRecord = _0024ueB(_1.ChallengeRecord)
+			ChallengeRecord = _0024HEB(_1.ChallengeRecord)
 		};
 	}
 
-	public static SixXuanXuLevelRecordInfo _0024VeB(ProSixXuanXuLevelRecordInfo _1)
+	public static SixXuanXuLevelRecordInfo _0024jEB(ProSixXuanXuLevelRecordInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17391,11 +17391,11 @@ public static class PBTransformer
 		{
 			LevelId = _1.LevelId,
 			Completed = _1.Completed,
-			ChallengeRecord = _0024UeB(_1.ChallengeRecord)
+			ChallengeRecord = _0024iEB(_1.ChallengeRecord)
 		};
 	}
 
-	public static ProSixXuanXuRankDetailInfo _0024weB(SixXuanXuRankDetailInfo _1)
+	public static ProSixXuanXuRankDetailInfo _0024JEB(SixXuanXuRankDetailInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17410,13 +17410,13 @@ public static class PBTransformer
 			proSixXuanXuRankDetailInfo.ChallengeRecords.Add(new ProSixXuanXuChallengeRecordItem
 			{
 				LevelId = challengeRecord.Key,
-				Record = _0024ueB(challengeRecord.Value)
+				Record = _0024HEB(challengeRecord.Value)
 			});
 		}
 		return proSixXuanXuRankDetailInfo;
 	}
 
-	public static SixXuanXuRankDetailInfo _0024WeB(ProSixXuanXuRankDetailInfo _1)
+	public static SixXuanXuRankDetailInfo _0024kEB(ProSixXuanXuRankDetailInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17430,13 +17430,13 @@ public static class PBTransformer
 		{
 			if (challengeRecord != null)
 			{
-				sixXuanXuRankDetailInfo.ChallengeRecords.set_Item(challengeRecord.LevelId, _0024UeB(challengeRecord.Record));
+				sixXuanXuRankDetailInfo.ChallengeRecords.set_Item(challengeRecord.LevelId, _0024iEB(challengeRecord.Record));
 			}
 		}
 		return sixXuanXuRankDetailInfo;
 	}
 
-	public static SixXuanXuBattleFinishResult _0024xeB(SixXuanXuBattleFinishAck _1)
+	public static SixXuanXuBattleFinishResult _0024KEB(SixXuanXuBattleFinishAck _1)
 	{
 		if (_1 == null)
 		{
@@ -17449,19 +17449,19 @@ public static class PBTransformer
 		sixXuanXuBattleFinishResult.IsFirstComplete = _1.IsFirstComplete;
 		sixXuanXuBattleFinishResult.IsRecordUpdated = _1.IsRecordUpdated;
 		sixXuanXuBattleFinishResult.RankScore = _1.RankScore;
-		sixXuanXuBattleFinishResult.Rewards.AddRange(_0024NVb(_1.Rewards));
+		sixXuanXuBattleFinishResult.Rewards.AddRange(_0024sVb(_1.Rewards));
 		sixXuanXuBattleFinishResult.UnlockedTalismanIds.AddRange(_1.UnlockedTalismanIds);
 		sixXuanXuBattleFinishResult.ClaimedDamageRewardStageIds.AddRange(_1.ClaimedDamageRewardStageIds);
-		sixXuanXuBattleFinishResult.UpdatedLevelRecord = _0024VeB(_1.LevelRecord);
+		sixXuanXuBattleFinishResult.UpdatedLevelRecord = _0024jEB(_1.LevelRecord);
 		return sixXuanXuBattleFinishResult;
 	}
 
-	public static SouShenSelectCardInfo _0024XeB(ProSouShenSelectCardInfo _1)
+	public static SouShenSelectCardInfo _0024lEB(ProSouShenSelectCardInfo _1)
 	{
 		SouShenSelectCardInfo souShenSelectCardInfo = new SouShenSelectCardInfo();
 		foreach (ProSouShenCardPoolInfo cardPool in _1.CardPools)
 		{
-			SouShenCardPoolInfo souShenCardPoolInfo = _0024YeB(cardPool);
+			SouShenCardPoolInfo souShenCardPoolInfo = _0024mEB(cardPool);
 			souShenSelectCardInfo.CardPools.set_Item(souShenCardPoolInfo.Id, souShenCardPoolInfo);
 		}
 		foreach (ProDictionary item in _1.ContinuousSelectTimesWithoutRare)
@@ -17471,12 +17471,12 @@ public static class PBTransformer
 		return souShenSelectCardInfo;
 	}
 
-	public static ProSouShenSelectCardInfo _0024yeB(SouShenSelectCardInfo _1)
+	public static ProSouShenSelectCardInfo _0024LEB(SouShenSelectCardInfo _1)
 	{
 		ProSouShenSelectCardInfo proSouShenSelectCardInfo = new ProSouShenSelectCardInfo();
 		foreach (KeyValuePair<int, SouShenCardPoolInfo> cardPool in _1.CardPools)
 		{
-			ProSouShenCardPoolInfo item = _0024zeB(cardPool.Value);
+			ProSouShenCardPoolInfo item = _0024MEB(cardPool.Value);
 			proSouShenSelectCardInfo.CardPools.Add(item);
 		}
 		foreach (KeyValuePair<SouShenSelectCardPoolType, int> item2 in _1.ContinuousSelectTimesWithoutRare)
@@ -17489,7 +17489,7 @@ public static class PBTransformer
 		return proSouShenSelectCardInfo;
 	}
 
-	public static SouShenCardPoolInfo _0024YeB(ProSouShenCardPoolInfo _1)
+	public static SouShenCardPoolInfo _0024mEB(ProSouShenCardPoolInfo _1)
 	{
 		return new SouShenCardPoolInfo(_1.PoolId)
 		{
@@ -17499,7 +17499,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSouShenCardPoolInfo _0024zeB(SouShenCardPoolInfo _1)
+	public static ProSouShenCardPoolInfo _0024MEB(SouShenCardPoolInfo _1)
 	{
 		return new ProSouShenCardPoolInfo
 		{
@@ -17510,7 +17510,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenActiveTaskInfo _0024ZeB(ProSouShenActiveTaskInfo _1)
+	public static SouShenActiveTaskInfo _0024nEB(ProSouShenActiveTaskInfo _1)
 	{
 		return new SouShenActiveTaskInfo
 		{
@@ -17519,7 +17519,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSouShenActiveTaskInfo _0024aEB(SouShenActiveTaskInfo _1)
+	public static ProSouShenActiveTaskInfo _0024NEB(SouShenActiveTaskInfo _1)
 	{
 		return new ProSouShenActiveTaskInfo
 		{
@@ -17528,7 +17528,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenGuildHallInfo _0024AEB(ProSouShenGuildHallInfo _1)
+	public static SouShenGuildHallInfo _0024oEB(ProSouShenGuildHallInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17550,28 +17550,28 @@ public static class PBTransformer
 		}
 		foreach (ProSouShenCardGroupInfo cardGroup in _1.CardGroups)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = _0024BEB(cardGroup);
+			SouShenCardGroupInfo souShenCardGroupInfo = _0024pEB(cardGroup);
 			souShenGuildHallInfo.CardGroups.set_Item(souShenCardGroupInfo.GroupId, souShenCardGroupInfo);
 		}
 		foreach (ProSouShenGuildHallMonsterRefinerInfo onlinedMonsterRefiner in _1.OnlinedMonsterRefiners)
 		{
-			SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = _0024EEB(onlinedMonsterRefiner);
+			SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = _0024sEB(onlinedMonsterRefiner);
 			souShenGuildHallInfo.OnlinedMonsterRefiners.set_Item(souShenGuildHallMonsterRefinerInfo.ID, souShenGuildHallMonsterRefinerInfo);
 		}
 		foreach (ProSouShenGuildHallMonsterRefinerInfo canOnlinedMonsterRefiner in _1.CanOnlinedMonsterRefiners)
 		{
-			SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo2 = _0024EEB(canOnlinedMonsterRefiner);
+			SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo2 = _0024sEB(canOnlinedMonsterRefiner);
 			souShenGuildHallInfo.WaitOnlinedMonsterRefiners.set_Item(souShenGuildHallMonsterRefinerInfo2.ID, souShenGuildHallMonsterRefinerInfo2);
 		}
 		souShenGuildHallInfo.GuildHallMonsterRefinerLastFresh = new DateTime(_1.GuildHallMonsterRefinerLastFresh);
 		foreach (ProSouShenBossChallengeInfo bossChallenge in _1.BossChallenges)
 		{
-			SouShenBossChallengeInfo souShenBossChallengeInfo = _0024FEB(bossChallenge);
+			SouShenBossChallengeInfo souShenBossChallengeInfo = _0024tEB(bossChallenge);
 			souShenGuildHallInfo.BossChallenges.set_Item(souShenBossChallengeInfo.Id, souShenBossChallengeInfo);
 		}
 		foreach (ProSouShenMissionNPCInfo missionNPC in _1.MissionNPCs)
 		{
-			SouShenMissionNPCInfo souShenMissionNPCInfo = _0024GEB(missionNPC);
+			SouShenMissionNPCInfo souShenMissionNPCInfo = _0024uEB(missionNPC);
 			souShenGuildHallInfo.MissionNPCs.set_Item(souShenMissionNPCInfo.ID, souShenMissionNPCInfo);
 		}
 		souShenGuildHallInfo.BattleSelectCardGroupId = _1.BattleSelectCardGroupId;
@@ -17581,14 +17581,14 @@ public static class PBTransformer
 			souShenGuildHallInfo.PVPInfo.WeekFirstWinDate = new DateTime(_1.PVPInfo.WeekFirstWinDate);
 			foreach (ProSouShenPVPBattleReportInfo battleReport in _1.PVPInfo.BattleReports)
 			{
-				SouShenPVPBattleReportInfo item = _0024OEB(battleReport);
+				SouShenPVPBattleReportInfo item = _0024cfB(battleReport);
 				souShenGuildHallInfo.PVPInfo.BattleReports.Add(item);
 			}
 		}
 		return souShenGuildHallInfo;
 	}
 
-	public static ProSouShenGuildHallInfo _0024bEB(SouShenGuildHallInfo _1)
+	public static ProSouShenGuildHallInfo _0024OEB(SouShenGuildHallInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17598,7 +17598,7 @@ public static class PBTransformer
 		proSouShenGuildHallInfo.ResourceInited = _1.ResourceInited;
 		if (_1.DLCTime != null)
 		{
-			proSouShenGuildHallInfo.DLCTime = _1.DLCTime._0024ylb();
+			proSouShenGuildHallInfo.DLCTime = _1.DLCTime._0024BLb();
 		}
 		foreach (KeyValuePair<int, int> monsterCardId in _1.MonsterCardIds)
 		{
@@ -17620,28 +17620,28 @@ public static class PBTransformer
 		}
 		foreach (KeyValuePair<int, SouShenCardGroupInfo> cardGroup in _1.CardGroups)
 		{
-			ProSouShenCardGroupInfo item3 = _0024cEB(cardGroup.Value);
+			ProSouShenCardGroupInfo item3 = _0024PEB(cardGroup.Value);
 			proSouShenGuildHallInfo.CardGroups.Add(item3);
 		}
 		foreach (KeyValuePair<int, SouShenGuildHallMonsterRefinerInfo> onlinedMonsterRefiner in _1.OnlinedMonsterRefiners)
 		{
-			ProSouShenGuildHallMonsterRefinerInfo item4 = _0024fEB(onlinedMonsterRefiner.Value);
+			ProSouShenGuildHallMonsterRefinerInfo item4 = _0024SEB(onlinedMonsterRefiner.Value);
 			proSouShenGuildHallInfo.OnlinedMonsterRefiners.Add(item4);
 		}
 		foreach (KeyValuePair<int, SouShenGuildHallMonsterRefinerInfo> waitOnlinedMonsterRefiner in _1.WaitOnlinedMonsterRefiners)
 		{
-			ProSouShenGuildHallMonsterRefinerInfo item5 = _0024fEB(waitOnlinedMonsterRefiner.Value);
+			ProSouShenGuildHallMonsterRefinerInfo item5 = _0024SEB(waitOnlinedMonsterRefiner.Value);
 			proSouShenGuildHallInfo.CanOnlinedMonsterRefiners.Add(item5);
 		}
 		proSouShenGuildHallInfo.GuildHallMonsterRefinerLastFresh = _1.GuildHallMonsterRefinerLastFresh.Ticks;
 		foreach (KeyValuePair<int, SouShenBossChallengeInfo> bossChallenge in _1.BossChallenges)
 		{
-			ProSouShenBossChallengeInfo item6 = _0024gEB(bossChallenge.Value);
+			ProSouShenBossChallengeInfo item6 = _0024TEB(bossChallenge.Value);
 			proSouShenGuildHallInfo.BossChallenges.Add(item6);
 		}
 		foreach (KeyValuePair<int, SouShenMissionNPCInfo> missionNPC in _1.MissionNPCs)
 		{
-			ProSouShenMissionNPCInfo item7 = _0024hEB(missionNPC.Value);
+			ProSouShenMissionNPCInfo item7 = _0024UEB(missionNPC.Value);
 			proSouShenGuildHallInfo.MissionNPCs.Add(item7);
 		}
 		proSouShenGuildHallInfo.BattleSelectCardGroupId = _1.BattleSelectCardGroupId;
@@ -17655,14 +17655,14 @@ public static class PBTransformer
 			proSouShenGuildHallInfo.PVPInfo.WeekFirstWinDate = _1.PVPInfo.WeekFirstWinDate.Ticks;
 			foreach (SouShenPVPBattleReportInfo battleReport in _1.PVPInfo.BattleReports)
 			{
-				ProSouShenPVPBattleReportInfo item8 = _0024pEB(battleReport);
+				ProSouShenPVPBattleReportInfo item8 = _0024CfB(battleReport);
 				proSouShenGuildHallInfo.PVPInfo.BattleReports.Add(item8);
 			}
 		}
 		return proSouShenGuildHallInfo;
 	}
 
-	public static SouShenCardGroupInfo _0024BEB(ProSouShenCardGroupInfo _1)
+	public static SouShenCardGroupInfo _0024pEB(ProSouShenCardGroupInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17679,7 +17679,7 @@ public static class PBTransformer
 		souShenCardGroupInfo.IsFixedCardSequence = _1.IsFixedCardSequence;
 		foreach (ProSouShenCardGroupCharacterInfo characterCard in _1.CharacterCards)
 		{
-			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = _0024CEB(characterCard);
+			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = _0024qEB(characterCard);
 			souShenCardGroupInfo.CharacterCards.set_Item(souShenCardGroupCharacterInfo.Id, souShenCardGroupCharacterInfo);
 		}
 		foreach (ProDictionary monsterCardId in _1.MonsterCardIds)
@@ -17693,7 +17693,7 @@ public static class PBTransformer
 		return souShenCardGroupInfo;
 	}
 
-	public static ProSouShenCardGroupInfo _0024cEB(SouShenCardGroupInfo _1)
+	public static ProSouShenCardGroupInfo _0024PEB(SouShenCardGroupInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17710,7 +17710,7 @@ public static class PBTransformer
 		proSouShenCardGroupInfo.IsFixedCardSequence = _1.IsFixedCardSequence;
 		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in _1.CharacterCards)
 		{
-			ProSouShenCardGroupCharacterInfo item = _0024dEB(characterCard.Value);
+			ProSouShenCardGroupCharacterInfo item = _0024QEB(characterCard.Value);
 			proSouShenCardGroupInfo.CharacterCards.Add(item);
 		}
 		foreach (KeyValuePair<int, int> monsterCardId in _1.MonsterCardIds)
@@ -17734,7 +17734,7 @@ public static class PBTransformer
 		return proSouShenCardGroupInfo;
 	}
 
-	public static SouShenCardGroupCharacterInfo _0024CEB(ProSouShenCardGroupCharacterInfo _1)
+	public static SouShenCardGroupCharacterInfo _0024qEB(ProSouShenCardGroupCharacterInfo _1)
 	{
 		SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = new SouShenCardGroupCharacterInfo();
 		souShenCardGroupCharacterInfo.Id = _1.Id;
@@ -17744,7 +17744,7 @@ public static class PBTransformer
 		return souShenCardGroupCharacterInfo;
 	}
 
-	public static ProSouShenCardGroupCharacterInfo _0024dEB(SouShenCardGroupCharacterInfo _1)
+	public static ProSouShenCardGroupCharacterInfo _0024QEB(SouShenCardGroupCharacterInfo _1)
 	{
 		ProSouShenCardGroupCharacterInfo proSouShenCardGroupCharacterInfo = new ProSouShenCardGroupCharacterInfo();
 		proSouShenCardGroupCharacterInfo.Id = _1.Id;
@@ -17754,7 +17754,7 @@ public static class PBTransformer
 		return proSouShenCardGroupCharacterInfo;
 	}
 
-	public static SouShenCardGroupExportInfo _0024DEB(ProSouShenCardGroupExportInfo _1)
+	public static SouShenCardGroupExportInfo _0024rEB(ProSouShenCardGroupExportInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17765,7 +17765,7 @@ public static class PBTransformer
 		souShenCardGroupExportInfo.MonsterRefinerSkillIds.AddRange(_1.MonsterRefinerSkillIds);
 		foreach (ProSouShenCardGroupCharacterInfo characterCard in _1.CharacterCards)
 		{
-			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = _0024CEB(characterCard);
+			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = _0024qEB(characterCard);
 			souShenCardGroupExportInfo.CharacterCards.set_Item(souShenCardGroupCharacterInfo.Id, souShenCardGroupCharacterInfo);
 		}
 		foreach (ProDictionary monsterCardId in _1.MonsterCardIds)
@@ -17779,7 +17779,7 @@ public static class PBTransformer
 		return souShenCardGroupExportInfo;
 	}
 
-	public static ProSouShenCardGroupExportInfo _0024eEB(SouShenCardGroupExportInfo _1)
+	public static ProSouShenCardGroupExportInfo _0024REB(SouShenCardGroupExportInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17790,7 +17790,7 @@ public static class PBTransformer
 		proSouShenCardGroupExportInfo.MonsterRefinerSkillIds.AddRange(_1.MonsterRefinerSkillIds);
 		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in _1.CharacterCards)
 		{
-			ProSouShenCardGroupCharacterInfo item = _0024dEB(characterCard.Value);
+			ProSouShenCardGroupCharacterInfo item = _0024QEB(characterCard.Value);
 			proSouShenCardGroupExportInfo.CharacterCards.Add(item);
 		}
 		foreach (KeyValuePair<int, int> monsterCardId in _1.MonsterCardIds)
@@ -17814,7 +17814,7 @@ public static class PBTransformer
 		return proSouShenCardGroupExportInfo;
 	}
 
-	public static SouShenGuildHallMonsterRefinerInfo _0024EEB(ProSouShenGuildHallMonsterRefinerInfo _1)
+	public static SouShenGuildHallMonsterRefinerInfo _0024sEB(ProSouShenGuildHallMonsterRefinerInfo _1)
 	{
 		DateTime value = new DateTime(_1.WeightRestoreTime);
 		SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = new SouShenGuildHallMonsterRefinerInfo(_1.Id, _1.RolledCardIds, value);
@@ -17825,7 +17825,7 @@ public static class PBTransformer
 		return souShenGuildHallMonsterRefinerInfo;
 	}
 
-	public static ProSouShenGuildHallMonsterRefinerInfo _0024fEB(SouShenGuildHallMonsterRefinerInfo _1)
+	public static ProSouShenGuildHallMonsterRefinerInfo _0024SEB(SouShenGuildHallMonsterRefinerInfo _1)
 	{
 		ProSouShenGuildHallMonsterRefinerInfo proSouShenGuildHallMonsterRefinerInfo = new ProSouShenGuildHallMonsterRefinerInfo();
 		proSouShenGuildHallMonsterRefinerInfo.Id = _1.ID;
@@ -17834,7 +17834,7 @@ public static class PBTransformer
 		return proSouShenGuildHallMonsterRefinerInfo;
 	}
 
-	public static SouShenBossChallengeInfo _0024FEB(ProSouShenBossChallengeInfo _1)
+	public static SouShenBossChallengeInfo _0024tEB(ProSouShenBossChallengeInfo _1)
 	{
 		SouShenBossChallengeInfo souShenBossChallengeInfo = new SouShenBossChallengeInfo(_1.Id, _1.Unlocked, _1.DamageMax);
 		if (souShenBossChallengeInfo.BossChallengeInfoConf == null)
@@ -17844,7 +17844,7 @@ public static class PBTransformer
 		return souShenBossChallengeInfo;
 	}
 
-	public static ProSouShenBossChallengeInfo _0024gEB(SouShenBossChallengeInfo _1)
+	public static ProSouShenBossChallengeInfo _0024TEB(SouShenBossChallengeInfo _1)
 	{
 		return new ProSouShenBossChallengeInfo
 		{
@@ -17854,7 +17854,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenMissionNPCInfo _0024GEB(ProSouShenMissionNPCInfo _1)
+	public static SouShenMissionNPCInfo _0024uEB(ProSouShenMissionNPCInfo _1)
 	{
 		return new SouShenMissionNPCInfo(_1.Id)
 		{
@@ -17863,7 +17863,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSouShenMissionNPCInfo _0024hEB(SouShenMissionNPCInfo _1)
+	public static ProSouShenMissionNPCInfo _0024UEB(SouShenMissionNPCInfo _1)
 	{
 		return new ProSouShenMissionNPCInfo
 		{
@@ -17873,7 +17873,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenBattleResultInfo _0024HEB(ProSouShenBattleResultInfo _1)
+	public static SouShenBattleResultInfo _0024vEB(ProSouShenBattleResultInfo _1)
 	{
 		SouShenBattleResultInfo souShenBattleResultInfo = new SouShenBattleResultInfo();
 		souShenBattleResultInfo.FromGuildHall = _1.FromGuildHall;
@@ -17887,7 +17887,7 @@ public static class PBTransformer
 		}
 		foreach (ProBagItemInfo reward in _1.Rewards)
 		{
-			BagItem bagItem = _0024MVb(reward);
+			BagItem bagItem = _0024rVb(reward);
 			if (bagItem != null)
 			{
 				souShenBattleResultInfo.Rewards.Add(bagItem);
@@ -17904,7 +17904,7 @@ public static class PBTransformer
 		return souShenBattleResultInfo;
 	}
 
-	public static ProSouShenBattleResultInfo _0024iEB(SouShenBattleResultInfo _1)
+	public static ProSouShenBattleResultInfo _0024VEB(SouShenBattleResultInfo _1)
 	{
 		ProSouShenBattleResultInfo proSouShenBattleResultInfo = new ProSouShenBattleResultInfo();
 		proSouShenBattleResultInfo.FromGuildHall = _1.FromGuildHall;
@@ -17918,7 +17918,7 @@ public static class PBTransformer
 		}
 		foreach (BagItem reward in _1.Rewards)
 		{
-			ProBagItemInfo proBagItemInfo = _0024nVb(reward);
+			ProBagItemInfo proBagItemInfo = _0024RVb(reward);
 			if (proBagItemInfo != null)
 			{
 				proSouShenBattleResultInfo.Rewards.Add(proBagItemInfo);
@@ -17935,7 +17935,7 @@ public static class PBTransformer
 		return proSouShenBattleResultInfo;
 	}
 
-	public static BattleRecordSouShenCardExtraInfo _0024IEB(ProBattleRecordSouShenCardExtraInfo _1)
+	public static BattleRecordSouShenCardExtraInfo _0024wEB(ProBattleRecordSouShenCardExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17944,12 +17944,12 @@ public static class PBTransformer
 		BattleRecordSouShenCardExtraInfo battleRecordSouShenCardExtraInfo = new BattleRecordSouShenCardExtraInfo();
 		foreach (ProSouShenCardRecord playerCardRecord in _1.PlayerCardRecords)
 		{
-			battleRecordSouShenCardExtraInfo.m_playerCardRecords.Add(_0024JEB(playerCardRecord));
+			battleRecordSouShenCardExtraInfo.m_playerCardRecords.Add(_0024xEB(playerCardRecord));
 		}
 		return battleRecordSouShenCardExtraInfo;
 	}
 
-	public static ProBattleRecordSouShenCardExtraInfo _0024jEB(BattleRecordSouShenCardExtraInfo _1)
+	public static ProBattleRecordSouShenCardExtraInfo _0024WEB(BattleRecordSouShenCardExtraInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -17958,12 +17958,12 @@ public static class PBTransformer
 		ProBattleRecordSouShenCardExtraInfo proBattleRecordSouShenCardExtraInfo = new ProBattleRecordSouShenCardExtraInfo();
 		foreach (BattleRecordSouShenCardExtraInfo.SouShenCardRecord playerCardRecord in _1.m_playerCardRecords)
 		{
-			proBattleRecordSouShenCardExtraInfo.PlayerCardRecords.Add(_0024kEB(playerCardRecord));
+			proBattleRecordSouShenCardExtraInfo.PlayerCardRecords.Add(_0024XEB(playerCardRecord));
 		}
 		return proBattleRecordSouShenCardExtraInfo;
 	}
 
-	public static BattleRecordSouShenCardExtraInfo.SouShenCardRecord _0024JEB(ProSouShenCardRecord _1)
+	public static BattleRecordSouShenCardExtraInfo.SouShenCardRecord _0024xEB(ProSouShenCardRecord _1)
 	{
 		BattleRecordSouShenCardExtraInfo.SouShenCardRecord souShenCardRecord = new BattleRecordSouShenCardExtraInfo.SouShenCardRecord();
 		souShenCardRecord.ControllerId = (ControllerId)_1.ControllerId;
@@ -17972,12 +17972,12 @@ public static class PBTransformer
 		souShenCardRecord.AfterExchangeHandCardList.AddRange(_1.AfterExchangeHandCardList);
 		foreach (ProSouShenCardTurnRecord eachTurnCardRecord in _1.EachTurnCardRecordList)
 		{
-			souShenCardRecord.EachTurnCardRecordList.Add(_0024KEB(eachTurnCardRecord));
+			souShenCardRecord.EachTurnCardRecordList.Add(_0024yEB(eachTurnCardRecord));
 		}
 		return souShenCardRecord;
 	}
 
-	public static ProSouShenCardRecord _0024kEB(BattleRecordSouShenCardExtraInfo.SouShenCardRecord _1)
+	public static ProSouShenCardRecord _0024XEB(BattleRecordSouShenCardExtraInfo.SouShenCardRecord _1)
 	{
 		ProSouShenCardRecord proSouShenCardRecord = new ProSouShenCardRecord();
 		proSouShenCardRecord.ControllerId = (int)_1.ControllerId;
@@ -17986,12 +17986,12 @@ public static class PBTransformer
 		proSouShenCardRecord.AfterExchangeHandCardList.AddRange(_1.AfterExchangeHandCardList);
 		foreach (BattleRecordSouShenCardExtraInfo.SouShenCardTurnRecord eachTurnCardRecord in _1.EachTurnCardRecordList)
 		{
-			proSouShenCardRecord.EachTurnCardRecordList.Add(_0024lEB(eachTurnCardRecord));
+			proSouShenCardRecord.EachTurnCardRecordList.Add(_0024YEB(eachTurnCardRecord));
 		}
 		return proSouShenCardRecord;
 	}
 
-	public static BattleRecordSouShenCardExtraInfo.SouShenCardTurnRecord _0024KEB(ProSouShenCardTurnRecord _1)
+	public static BattleRecordSouShenCardExtraInfo.SouShenCardTurnRecord _0024yEB(ProSouShenCardTurnRecord _1)
 	{
 		BattleRecordSouShenCardExtraInfo.SouShenCardTurnRecord souShenCardTurnRecord = new BattleRecordSouShenCardExtraInfo.SouShenCardTurnRecord();
 		souShenCardTurnRecord.Turn = _1.Turn;
@@ -18001,7 +18001,7 @@ public static class PBTransformer
 		return souShenCardTurnRecord;
 	}
 
-	public static ProSouShenCardTurnRecord _0024lEB(BattleRecordSouShenCardExtraInfo.SouShenCardTurnRecord _1)
+	public static ProSouShenCardTurnRecord _0024YEB(BattleRecordSouShenCardExtraInfo.SouShenCardTurnRecord _1)
 	{
 		ProSouShenCardTurnRecord proSouShenCardTurnRecord = new ProSouShenCardTurnRecord();
 		proSouShenCardTurnRecord.Turn = _1.Turn;
@@ -18011,7 +18011,7 @@ public static class PBTransformer
 		return proSouShenCardTurnRecord;
 	}
 
-	public static SouShenAchievementTypeInfo _0024LEB(ProSouShenAchieveTypeInfo _1)
+	public static SouShenAchievementTypeInfo _0024zEB(ProSouShenAchieveTypeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18025,7 +18025,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSouShenAchieveTypeInfo _0024mEB(SouShenAchievementTypeInfo _1)
+	public static ProSouShenAchieveTypeInfo _0024ZEB(SouShenAchievementTypeInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18039,7 +18039,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenExploreClientData _0024MEB(ProSouShenExploreClientData _1)
+	public static SouShenExploreClientData _0024afB(ProSouShenExploreClientData _1)
 	{
 		return new SouShenExploreClientData
 		{
@@ -18052,7 +18052,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSouShenExploreClientData _0024nEB(SouShenExploreClientData _1)
+	public static ProSouShenExploreClientData _0024AfB(SouShenExploreClientData _1)
 	{
 		return new ProSouShenExploreClientData
 		{
@@ -18065,7 +18065,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenPVPAlterEffectInfo _0024NEB(ProSouShenPVPAlterEffectInfo _1)
+	public static SouShenPVPAlterEffectInfo _0024bfB(ProSouShenPVPAlterEffectInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18075,7 +18075,7 @@ public static class PBTransformer
 		return new SouShenPVPAlterEffectInfo(_1.Id, value);
 	}
 
-	public static ProSouShenPVPAlterEffectInfo _0024oEB(SouShenPVPAlterEffectInfo _1)
+	public static ProSouShenPVPAlterEffectInfo _0024BfB(SouShenPVPAlterEffectInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18088,7 +18088,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SouShenPVPBattleReportInfo _0024OEB(ProSouShenPVPBattleReportInfo _1)
+	public static SouShenPVPBattleReportInfo _0024cfB(ProSouShenPVPBattleReportInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18100,14 +18100,14 @@ public static class PBTransformer
 			CreateTime = _1.CreateTime,
 			BattleReportVersion = _1.BattleReportVersion,
 			BattleType = (BattleType)_1.BattleType,
-			AttackerInfo = _0024qEB(_1.AttackerInfo),
-			DefenderInfo = _0024qEB(_1.DefenderInfo),
+			AttackerInfo = _0024DfB(_1.AttackerInfo),
+			DefenderInfo = _0024DfB(_1.DefenderInfo),
 			WinUserId = _1.WinUserId,
 			BattleSceneId = _1.BattleSceneId
 		};
 	}
 
-	public static ProSouShenPVPBattleReportInfo _0024pEB(SouShenPVPBattleReportInfo _1)
+	public static ProSouShenPVPBattleReportInfo _0024CfB(SouShenPVPBattleReportInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18119,14 +18119,14 @@ public static class PBTransformer
 			CreateTime = _1.CreateTime,
 			BattleReportVersion = _1.BattleReportVersion,
 			BattleType = (int)_1.BattleType,
-			AttackerInfo = _0024PEB(_1.AttackerInfo),
-			DefenderInfo = _0024PEB(_1.DefenderInfo),
+			AttackerInfo = _0024dfB(_1.AttackerInfo),
+			DefenderInfo = _0024dfB(_1.DefenderInfo),
 			WinUserId = _1.WinUserId,
 			BattleSceneId = _1.BattleSceneId
 		};
 	}
 
-	public static ProSouShenPVPPlayerSimpleInfo _0024PEB(SouShenPVPPlayerSimpleInfo _1)
+	public static ProSouShenPVPPlayerSimpleInfo _0024dfB(SouShenPVPPlayerSimpleInfo _1)
 	{
 		ProSouShenPVPPlayerSimpleInfo proSouShenPVPPlayerSimpleInfo = new ProSouShenPVPPlayerSimpleInfo();
 		proSouShenPVPPlayerSimpleInfo.SimpleInfo = new ProPlayerSimplestInfo();
@@ -18139,7 +18139,7 @@ public static class PBTransformer
 		return proSouShenPVPPlayerSimpleInfo;
 	}
 
-	public static SouShenPVPPlayerSimpleInfo _0024qEB(ProSouShenPVPPlayerSimpleInfo _1)
+	public static SouShenPVPPlayerSimpleInfo _0024DfB(ProSouShenPVPPlayerSimpleInfo _1)
 	{
 		return new SouShenPVPPlayerSimpleInfo
 		{
@@ -18152,7 +18152,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SoulPlanInfo _0024QEB(ProSoulPlanInfo _1)
+	public static SoulPlanInfo _0024efB(ProSoulPlanInfo _1)
 	{
 		SoulPlanInfo soulPlanInfo = new SoulPlanInfo();
 		soulPlanInfo.m_instanceId = _1.InstanceId;
@@ -18166,7 +18166,7 @@ public static class PBTransformer
 		return soulPlanInfo;
 	}
 
-	public static ProSoulPlanInfo _0024rEB(SoulPlanInfo _1)
+	public static ProSoulPlanInfo _0024EfB(SoulPlanInfo _1)
 	{
 		ProSoulPlanInfo proSoulPlanInfo = new ProSoulPlanInfo();
 		proSoulPlanInfo.InstanceId = _1.m_instanceId;
@@ -18176,7 +18176,7 @@ public static class PBTransformer
 		return proSoulPlanInfo;
 	}
 
-	public static SoulFilterPlanInfo _0024REB(ProSoulFilterPlanInfo _1)
+	public static SoulFilterPlanInfo _0024ffB(ProSoulFilterPlanInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18192,7 +18192,7 @@ public static class PBTransformer
 		return soulFilterPlanInfo;
 	}
 
-	public static ProSoulFilterPlanInfo _0024sEB(SoulFilterPlanInfo _1)
+	public static ProSoulFilterPlanInfo _0024FfB(SoulFilterPlanInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18208,18 +18208,18 @@ public static class PBTransformer
 		return proSoulFilterPlanInfo;
 	}
 
-	public static ActorSignCultivateInfo _0024SEB(ProActorSignCultivateInfo _1)
+	public static ActorSignCultivateInfo _0024gfB(ProActorSignCultivateInfo _1)
 	{
 		ActorSignCultivateInfo.Builder builder = new ActorSignCultivateInfo.Builder(_1.ActorSign);
-		builder._0024kmb(_1.Level)._0024Kmb(_1.WeaponLevel)._0024lmb(_1.WeaponGrade)
-			._0024Lmb(_1.InnerPowerInfos)
-			._0024mmb(_1.EquipInfos)
-			._0024Mmb(_1.StargazingInfos)
-			._0024nmb(_1.BigStarStepInfos);
+		builder._0024Nmb(_1.Level)._0024omb(_1.WeaponLevel)._0024Omb(_1.WeaponGrade)
+			._0024pmb(_1.InnerPowerInfos)
+			._0024Pmb(_1.EquipInfos)
+			._0024qmb(_1.StargazingInfos)
+			._0024Qmb(_1.BigStarStepInfos);
 		return builder.ActorSignCultivateInfo;
 	}
 
-	public static ProActorSignCultivateInfo _0024tEB(ActorSignCultivateInfo _1)
+	public static ProActorSignCultivateInfo _0024GfB(ActorSignCultivateInfo _1)
 	{
 		ProActorSignCultivateInfo proActorSignCultivateInfo = new ProActorSignCultivateInfo();
 		proActorSignCultivateInfo.ActorSign = _1.ActorSign;
@@ -18239,7 +18239,7 @@ public static class PBTransformer
 		return proActorSignCultivateInfo;
 	}
 
-	public static ProStorySummarySpecialItemInfo _0024TEB(StorySummarySpecialItemInfo _1)
+	public static ProStorySummarySpecialItemInfo _0024hfB(StorySummarySpecialItemInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18253,7 +18253,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static StorySummarySpecialItemInfo _0024uEB(ProStorySummarySpecialItemInfo _1)
+	public static StorySummarySpecialItemInfo _0024HfB(ProStorySummarySpecialItemInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18267,7 +18267,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProStorySummaryItemOfClientInfo _0024UEB(StorySummaryItemOfClientInfo _1)
+	public static ProStorySummaryItemOfClientInfo _0024ifB(StorySummaryItemOfClientInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18279,7 +18279,7 @@ public static class PBTransformer
 		{
 			foreach (KeyValuePair<int, StorySummarySpecialItemInfo> specialItemInfo in _1.SpecialItemInfos)
 			{
-				ProStorySummarySpecialItemInfo proStorySummarySpecialItemInfo = _0024TEB(specialItemInfo.Value);
+				ProStorySummarySpecialItemInfo proStorySummarySpecialItemInfo = _0024hfB(specialItemInfo.Value);
 				if (proStorySummarySpecialItemInfo != null)
 				{
 					proStorySummaryItemOfClientInfo.SpecialItemInfos.Add(proStorySummarySpecialItemInfo);
@@ -18291,7 +18291,7 @@ public static class PBTransformer
 		return proStorySummaryItemOfClientInfo;
 	}
 
-	public static StorySummaryItemOfClientInfo _0024vEB(ProStorySummaryItemOfClientInfo _1)
+	public static StorySummaryItemOfClientInfo _0024IfB(ProStorySummaryItemOfClientInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18302,7 +18302,7 @@ public static class PBTransformer
 		{
 			foreach (ProStorySummarySpecialItemInfo specialItemInfo in _1.SpecialItemInfos)
 			{
-				StorySummarySpecialItemInfo storySummarySpecialItemInfo = _0024uEB(specialItemInfo);
+				StorySummarySpecialItemInfo storySummarySpecialItemInfo = _0024HfB(specialItemInfo);
 				if (storySummarySpecialItemInfo != null)
 				{
 					storySummaryItemOfClientInfo.SpecialItemInfos.set_Item(storySummarySpecialItemInfo.ItemId, storySummarySpecialItemInfo);
@@ -18314,7 +18314,7 @@ public static class PBTransformer
 		return storySummaryItemOfClientInfo;
 	}
 
-	public static Survey _0024VEB(ProSurvey _1)
+	public static Survey _0024jfB(ProSurvey _1)
 	{
 		if (_1 == null)
 		{
@@ -18332,7 +18332,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProSurvey _0024wEB(Survey _1)
+	public static ProSurvey _0024JfB(Survey _1)
 	{
 		if (_1 == null)
 		{
@@ -18350,7 +18350,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static SwordCompetitionChapterInfo _0024WEB(ProSwordCompetitionChapterInfo _1)
+	public static SwordCompetitionChapterInfo _0024kfB(ProSwordCompetitionChapterInfo _1)
 	{
 		SwordCompetitionChapterInfo swordCompetitionChapterInfo = new SwordCompetitionChapterInfo();
 		swordCompetitionChapterInfo.ChapterId = _1.ChapterId;
@@ -18358,7 +18358,7 @@ public static class PBTransformer
 		return swordCompetitionChapterInfo;
 	}
 
-	public static ProSwordCompetitionChapterInfo _0024xEB(SwordCompetitionChapterInfo _1)
+	public static ProSwordCompetitionChapterInfo _0024KfB(SwordCompetitionChapterInfo _1)
 	{
 		ProSwordCompetitionChapterInfo proSwordCompetitionChapterInfo = new ProSwordCompetitionChapterInfo();
 		proSwordCompetitionChapterInfo.ChapterId = _1.ChapterId;
@@ -18366,7 +18366,7 @@ public static class PBTransformer
 		return proSwordCompetitionChapterInfo;
 	}
 
-	public static ProTaiWuXiShuaiEntryInfo _0024XEB(TaiWuXiShuaiEntryInfo _1)
+	public static ProTaiWuXiShuaiEntryInfo _0024lfB(TaiWuXiShuaiEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18379,22 +18379,22 @@ public static class PBTransformer
 		proTaiWuXiShuaiEntryInfo.HandbookRewardOfNum = _1.HandbookRewardOfNum;
 		foreach (TaiWuXiShuaiCatchNodeState value in _1.CatchNodeStates.Values)
 		{
-			proTaiWuXiShuaiEntryInfo.CatchNodeStates.Add(_0024ZEB(value));
+			proTaiWuXiShuaiEntryInfo.CatchNodeStates.Add(_0024nfB(value));
 		}
 		foreach (TaiWuXiShuaiCricketInfo value2 in _1.CricketInfos.Values)
 		{
-			proTaiWuXiShuaiEntryInfo.CricketInfos.Add(_0024AfB(value2));
+			proTaiWuXiShuaiEntryInfo.CricketInfos.Add(_0024ofB(value2));
 		}
 		proTaiWuXiShuaiEntryInfo.CommonCricketUids.AddRange(_1.CommonCricketUids);
 		foreach (TaiWuXiShuaiHandbookInfo handbookInfo in _1.HandbookInfos)
 		{
-			proTaiWuXiShuaiEntryInfo.HandbookInfos.Add(_0024BfB(handbookInfo));
+			proTaiWuXiShuaiEntryInfo.HandbookInfos.Add(_0024pfB(handbookInfo));
 		}
 		foreach (KeyValuePair<int, int> toolInfo in _1.ToolInfos)
 		{
 			if (toolInfo.Key > 0 && toolInfo.Value > 0)
 			{
-				proTaiWuXiShuaiEntryInfo.ToolInfos.Add(_0024CfB(toolInfo.Key, toolInfo.Value));
+				proTaiWuXiShuaiEntryInfo.ToolInfos.Add(_0024qfB(toolInfo.Key, toolInfo.Value));
 			}
 		}
 		foreach (KeyValuePair<int, bool> passedMasterNodeId in _1.PassedMasterNodeIds)
@@ -18406,11 +18406,11 @@ public static class PBTransformer
 			});
 		}
 		proTaiWuXiShuaiEntryInfo.ReceivedTreasureNodeIds.AddRange(_1.ReceivedTreasureNodeIds);
-		proTaiWuXiShuaiEntryInfo.CurCaptureSeason = _0024YEB(_1.CurCaptureSeason);
+		proTaiWuXiShuaiEntryInfo.CurCaptureSeason = _0024mfB(_1.CurCaptureSeason);
 		return proTaiWuXiShuaiEntryInfo;
 	}
 
-	public static TaiWuXiShuaiEntryInfo _0024yEB(ProTaiWuXiShuaiEntryInfo _1)
+	public static TaiWuXiShuaiEntryInfo _0024LfB(ProTaiWuXiShuaiEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18423,7 +18423,7 @@ public static class PBTransformer
 		taiWuXiShuaiEntryInfo.HandbookRewardOfNum = _1.HandbookRewardOfNum;
 		foreach (ProTaiWuXiShuaiCatchNodeState catchNodeState in _1.CatchNodeStates)
 		{
-			TaiWuXiShuaiCatchNodeState taiWuXiShuaiCatchNodeState = _0024afB(catchNodeState);
+			TaiWuXiShuaiCatchNodeState taiWuXiShuaiCatchNodeState = _0024NfB(catchNodeState);
 			if (taiWuXiShuaiCatchNodeState != null)
 			{
 				taiWuXiShuaiEntryInfo.CatchNodeStates.set_Item(taiWuXiShuaiCatchNodeState.CatchNodeId, taiWuXiShuaiCatchNodeState);
@@ -18431,7 +18431,7 @@ public static class PBTransformer
 		}
 		foreach (ProTaiWuXiShuaiCricketInfo cricketInfo in _1.CricketInfos)
 		{
-			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = _0024bfB(cricketInfo);
+			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = _0024OfB(cricketInfo);
 			if (taiWuXiShuaiCricketInfo != null)
 			{
 				taiWuXiShuaiEntryInfo.CricketInfos.set_Item(taiWuXiShuaiCricketInfo.CricketUid, taiWuXiShuaiCricketInfo);
@@ -18441,7 +18441,7 @@ public static class PBTransformer
 		taiWuXiShuaiEntryInfo.CommonCricketUids.AddRange(_1.CommonCricketUids);
 		foreach (ProTaiWuXiShuaiHandbookInfo handbookInfo in _1.HandbookInfos)
 		{
-			taiWuXiShuaiEntryInfo.HandbookInfos.Add(_0024cfB(handbookInfo));
+			taiWuXiShuaiEntryInfo.HandbookInfos.Add(_0024PfB(handbookInfo));
 		}
 		foreach (ProTaiWuXiShuaiToolInfo toolInfo in _1.ToolInfos)
 		{
@@ -18461,11 +18461,11 @@ public static class PBTransformer
 		{
 			taiWuXiShuaiEntryInfo.ReceivedTreasureNodeIds.Add(receivedTreasureNodeId);
 		}
-		taiWuXiShuaiEntryInfo.CurCaptureSeason = _0024zEB(_1.CurCaptureSeason);
+		taiWuXiShuaiEntryInfo.CurCaptureSeason = _0024MfB(_1.CurCaptureSeason);
 		return taiWuXiShuaiEntryInfo;
 	}
 
-	public static ProTaiWuXiShuaiCaptureSessionInfo _0024YEB(TaiWuXiShuaiCaptureSessionInfo _1)
+	public static ProTaiWuXiShuaiCaptureSessionInfo _0024mfB(TaiWuXiShuaiCaptureSessionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18486,7 +18486,7 @@ public static class PBTransformer
 		{
 			foreach (TaiWuXiShuaiCaptureGridInfo gridInfo in _1.GridInfos)
 			{
-				proTaiWuXiShuaiCaptureSessionInfo.GridInfos.Add(_0024dfB(gridInfo));
+				proTaiWuXiShuaiCaptureSessionInfo.GridInfos.Add(_0024QfB(gridInfo));
 			}
 		}
 		if (_1.UsedToolCounts != null)
@@ -18503,7 +18503,7 @@ public static class PBTransformer
 		return proTaiWuXiShuaiCaptureSessionInfo;
 	}
 
-	public static TaiWuXiShuaiCaptureSessionInfo _0024zEB(ProTaiWuXiShuaiCaptureSessionInfo _1)
+	public static TaiWuXiShuaiCaptureSessionInfo _0024MfB(ProTaiWuXiShuaiCaptureSessionInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18522,7 +18522,7 @@ public static class PBTransformer
 		};
 		foreach (ProTaiWuXiShuaiCaptureGridInfo gridInfo in _1.GridInfos)
 		{
-			TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo = _0024DfB(gridInfo);
+			TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo = _0024rfB(gridInfo);
 			if (taiWuXiShuaiCaptureGridInfo != null)
 			{
 				taiWuXiShuaiCaptureSessionInfo.GridInfos.Add(taiWuXiShuaiCaptureGridInfo);
@@ -18538,7 +18538,7 @@ public static class PBTransformer
 		return taiWuXiShuaiCaptureSessionInfo;
 	}
 
-	public static ProTaiWuXiShuaiCatchNodeState _0024ZEB(TaiWuXiShuaiCatchNodeState _1)
+	public static ProTaiWuXiShuaiCatchNodeState _0024nfB(TaiWuXiShuaiCatchNodeState _1)
 	{
 		if (_1 == null)
 		{
@@ -18552,7 +18552,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TaiWuXiShuaiCatchNodeState _0024afB(ProTaiWuXiShuaiCatchNodeState _1)
+	public static TaiWuXiShuaiCatchNodeState _0024NfB(ProTaiWuXiShuaiCatchNodeState _1)
 	{
 		if (_1 == null)
 		{
@@ -18566,7 +18566,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTaiWuXiShuaiCricketInfo _0024AfB(TaiWuXiShuaiCricketInfo _1)
+	public static ProTaiWuXiShuaiCricketInfo _0024ofB(TaiWuXiShuaiCricketInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18581,13 +18581,13 @@ public static class PBTransformer
 			SpecialId = _1.SpecialId,
 			Grade = _1.Grade,
 			Identified = _1.Identified,
-			GotTime = _0024hfB(_1.GotTime),
+			GotTime = _0024UfB(_1.GotTime),
 			FromCatchNodeId = _1.FromCatchNodeId,
 			FromCatchPointId = _1.FromCatchPointId
 		};
 	}
 
-	public static TaiWuXiShuaiCricketInfo _0024bfB(ProTaiWuXiShuaiCricketInfo _1)
+	public static TaiWuXiShuaiCricketInfo _0024OfB(ProTaiWuXiShuaiCricketInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18602,13 +18602,13 @@ public static class PBTransformer
 			SpecialId = _1.SpecialId,
 			Grade = _1.Grade,
 			Identified = _1.Identified,
-			GotTime = _0024HfB(_1.GotTime),
+			GotTime = _0024vfB(_1.GotTime),
 			FromCatchNodeId = _1.FromCatchNodeId,
 			FromCatchPointId = _1.FromCatchPointId
 		};
 	}
 
-	public static ProTaiWuXiShuaiHandbookInfo _0024BfB(TaiWuXiShuaiHandbookInfo _1)
+	public static ProTaiWuXiShuaiHandbookInfo _0024pfB(TaiWuXiShuaiHandbookInfo _1)
 	{
 		return new ProTaiWuXiShuaiHandbookInfo
 		{
@@ -18622,7 +18622,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TaiWuXiShuaiHandbookInfo _0024cfB(ProTaiWuXiShuaiHandbookInfo _1)
+	public static TaiWuXiShuaiHandbookInfo _0024PfB(ProTaiWuXiShuaiHandbookInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18640,7 +18640,7 @@ public static class PBTransformer
 		};
 	}
 
-	private static ProTaiWuXiShuaiToolInfo _0024CfB(int _1, int _1)
+	private static ProTaiWuXiShuaiToolInfo _0024qfB(int _1, int _1)
 	{
 		return new ProTaiWuXiShuaiToolInfo
 		{
@@ -18649,7 +18649,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTaiWuXiShuaiCaptureGridInfo _0024dfB(TaiWuXiShuaiCaptureGridInfo _1)
+	public static ProTaiWuXiShuaiCaptureGridInfo _0024QfB(TaiWuXiShuaiCaptureGridInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18660,13 +18660,13 @@ public static class PBTransformer
 			GridIndex = _1.GridIndex,
 			CatchPointId = _1.CatchPointId,
 			IsKingGrid = _1.IsKingGrid,
-			CricketInfo = _0024AfB(_1.CricketInfo),
+			CricketInfo = _0024ofB(_1.CricketInfo),
 			ColorRevealed = _1.ColorRevealed,
 			BestRevealed = _1.BestRevealed
 		};
 	}
 
-	public static TaiWuXiShuaiCaptureGridInfo _0024DfB(ProTaiWuXiShuaiCaptureGridInfo _1)
+	public static TaiWuXiShuaiCaptureGridInfo _0024rfB(ProTaiWuXiShuaiCaptureGridInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18677,13 +18677,13 @@ public static class PBTransformer
 			GridIndex = _1.GridIndex,
 			CatchPointId = _1.CatchPointId,
 			IsKingGrid = _1.IsKingGrid,
-			CricketInfo = _0024bfB(_1.CricketInfo),
+			CricketInfo = _0024OfB(_1.CricketInfo),
 			ColorRevealed = _1.ColorRevealed,
 			BestRevealed = _1.BestRevealed
 		};
 	}
 
-	public static ProTaiWuXiShuaiBattleSettlementResult _0024efB(TaiWuXiShuaiBattleSettlementResult _1)
+	public static ProTaiWuXiShuaiBattleSettlementResult _0024RfB(TaiWuXiShuaiBattleSettlementResult _1)
 	{
 		if (_1 == null)
 		{
@@ -18698,12 +18698,12 @@ public static class PBTransformer
 		};
 		foreach (TaiWuXiShuaiBattleSettlementMatchInfo matchInfo in _1.MatchInfos)
 		{
-			proTaiWuXiShuaiBattleSettlementResult.MatchInfos.Add(_0024EfB(matchInfo));
+			proTaiWuXiShuaiBattleSettlementResult.MatchInfos.Add(_0024sfB(matchInfo));
 		}
 		return proTaiWuXiShuaiBattleSettlementResult;
 	}
 
-	public static ProTaiWuXiShuaiBattleSettlementMatchInfo _0024EfB(TaiWuXiShuaiBattleSettlementMatchInfo _1)
+	public static ProTaiWuXiShuaiBattleSettlementMatchInfo _0024sfB(TaiWuXiShuaiBattleSettlementMatchInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18719,7 +18719,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TaiWuXiShuaiBattleSettlementResult _0024ffB(ProTaiWuXiShuaiBattleSettlementResult _1)
+	public static TaiWuXiShuaiBattleSettlementResult _0024SfB(ProTaiWuXiShuaiBattleSettlementResult _1)
 	{
 		if (_1 == null)
 		{
@@ -18734,12 +18734,12 @@ public static class PBTransformer
 		};
 		foreach (ProTaiWuXiShuaiBattleSettlementMatchInfo matchInfo in _1.MatchInfos)
 		{
-			taiWuXiShuaiBattleSettlementResult.MatchInfos.Add(_0024FfB(matchInfo));
+			taiWuXiShuaiBattleSettlementResult.MatchInfos.Add(_0024tfB(matchInfo));
 		}
 		return taiWuXiShuaiBattleSettlementResult;
 	}
 
-	public static TaiWuXiShuaiBattleSettlementMatchInfo _0024FfB(ProTaiWuXiShuaiBattleSettlementMatchInfo _1)
+	public static TaiWuXiShuaiBattleSettlementMatchInfo _0024tfB(ProTaiWuXiShuaiBattleSettlementMatchInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18755,7 +18755,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTaiWuXiShuaiBattleCalcResult _0024gfB(TaiWuXiShuaiBattleCalcResult _1)
+	public static ProTaiWuXiShuaiBattleCalcResult _0024TfB(TaiWuXiShuaiBattleCalcResult _1)
 	{
 		if (_1 == null)
 		{
@@ -18764,7 +18764,7 @@ public static class PBTransformer
 		ProTaiWuXiShuaiBattleCalcResult proTaiWuXiShuaiBattleCalcResult = new ProTaiWuXiShuaiBattleCalcResult();
 		if (_1.SettlementResult != null)
 		{
-			proTaiWuXiShuaiBattleCalcResult.SettlementResult = _0024efB(_1.SettlementResult);
+			proTaiWuXiShuaiBattleCalcResult.SettlementResult = _0024RfB(_1.SettlementResult);
 		}
 		if (_1.ReplayResult != null && _1.ReplayResult.SelfCrickets != null)
 		{
@@ -18779,7 +18779,7 @@ public static class PBTransformer
 		return proTaiWuXiShuaiBattleCalcResult;
 	}
 
-	public static TaiWuXiShuaiBattleCalcResult _0024GfB(ProTaiWuXiShuaiBattleCalcResult _1)
+	public static TaiWuXiShuaiBattleCalcResult _0024ufB(ProTaiWuXiShuaiBattleCalcResult _1)
 	{
 		if (_1 == null)
 		{
@@ -18787,7 +18787,7 @@ public static class PBTransformer
 		}
 		TaiWuXiShuaiBattleCalcResult taiWuXiShuaiBattleCalcResult = new TaiWuXiShuaiBattleCalcResult
 		{
-			SettlementResult = _0024ffB(_1.SettlementResult)
+			SettlementResult = _0024SfB(_1.SettlementResult)
 		};
 		foreach (long selfCricketUid in _1.SelfCricketUids)
 		{
@@ -18799,25 +18799,25 @@ public static class PBTransformer
 		return taiWuXiShuaiBattleCalcResult;
 	}
 
-	private static int _0024hfB(DateTime _1)
+	private static int _0024UfB(DateTime _1)
 	{
 		if (_1 == default(DateTime))
 		{
 			return 0;
 		}
-		return (int)(((_1.Kind == DateTimeKind.Utc) ? _1 : _1.ToUniversalTime()) - _0024oab).TotalSeconds;
+		return (int)(((_1.Kind == DateTimeKind.Utc) ? _1 : _1.ToUniversalTime()) - _0024Jcb).TotalSeconds;
 	}
 
-	private static DateTime _0024HfB(int _1)
+	private static DateTime _0024vfB(int _1)
 	{
 		if (_1 > 0)
 		{
-			return _0024oab.AddSeconds(_1);
+			return _0024Jcb.AddSeconds(_1);
 		}
 		return default;
 	}
 
-	public static TeamSetting _0024ifB(ProTeamSetting _1)
+	public static TeamSetting _0024VfB(ProTeamSetting _1)
 	{
 		return new TeamSetting
 		{
@@ -18828,7 +18828,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTeamSetting _0024IfB(TeamSetting _1)
+	public static ProTeamSetting _0024wfB(TeamSetting _1)
 	{
 		return new ProTeamSetting
 		{
@@ -18839,7 +18839,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static JoinTeamInfo _0024jfB(ProJoinTeamInfo _1)
+	public static JoinTeamInfo _0024WfB(ProJoinTeamInfo _1)
 	{
 		JoinTeamInfo joinTeamInfo = new JoinTeamInfo();
 		joinTeamInfo.GuildId = _1.GuildId;
@@ -18848,7 +18848,7 @@ public static class PBTransformer
 		return joinTeamInfo;
 	}
 
-	public static ProJoinTeamInfo _0024JfB(JoinTeamInfo _1)
+	public static ProJoinTeamInfo _0024xfB(JoinTeamInfo _1)
 	{
 		ProJoinTeamInfo proJoinTeamInfo = new ProJoinTeamInfo();
 		proJoinTeamInfo.GuildId = _1.GuildId;
@@ -18857,27 +18857,27 @@ public static class PBTransformer
 		return proJoinTeamInfo;
 	}
 
-	public static SectionTeamMember _0024kfB(ProTeamMember _1)
+	public static SectionTeamMember _0024XfB(ProTeamMember _1)
 	{
 		return new SectionTeamMember
 		{
-			Summary = _0024kZb(_1.Summary),
+			Summary = _0024PZb(_1.Summary),
 			Position = _1.Position,
 			IsReady = _1.IsReady
 		};
 	}
 
-	public static ProTeamMember _0024KfB(ISectionTeamMember _1)
+	public static ProTeamMember _0024yfB(ISectionTeamMember _1)
 	{
 		return new ProTeamMember
 		{
-			Summary = _0024JZb(_1.Summary),
+			Summary = _0024pZb(_1.Summary),
 			Position = _1.Position,
 			IsReady = _1.IsReady
 		};
 	}
 
-	public static TeamMemberPositionInfo _0024lfB(ProTeamMemberPositionInfo _1)
+	public static TeamMemberPositionInfo _0024YfB(ProTeamMemberPositionInfo _1)
 	{
 		return new TeamMemberPositionInfo
 		{
@@ -18886,7 +18886,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTeamMemberPositionInfo _0024LfB(TeamMemberPositionInfo _1)
+	public static ProTeamMemberPositionInfo _0024zfB(TeamMemberPositionInfo _1)
 	{
 		return new ProTeamMemberPositionInfo
 		{
@@ -18895,11 +18895,11 @@ public static class PBTransformer
 		};
 	}
 
-	public static TeamInviteInfo _0024mfB(ProTeamInviteInfo _1)
+	public static TeamInviteInfo _0024ZfB(ProTeamInviteInfo _1)
 	{
 		return new TeamInviteInfo
 		{
-			Inviter = _0024kfB(_1.Inviter),
+			Inviter = _0024XfB(_1.Inviter),
 			SectionId = _1.SectionId,
 			TeamInstanceId = _1.TeamInstanceId,
 			GameFunctionType = (GameFunctionType)_1.GameFunctionType,
@@ -18907,11 +18907,11 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTeamInviteInfo _0024MfB(TeamInviteInfo _1)
+	public static ProTeamInviteInfo _0024aFB(TeamInviteInfo _1)
 	{
 		return new ProTeamInviteInfo
 		{
-			Inviter = _0024KfB(_1.Inviter),
+			Inviter = _0024yfB(_1.Inviter),
 			SectionId = _1.SectionId,
 			TeamInstanceId = _1.TeamInstanceId,
 			GameFunctionType = (int)_1.GameFunctionType,
@@ -18919,39 +18919,39 @@ public static class PBTransformer
 		};
 	}
 
-	public static SectionTeam _0024nfB(ProTeam _1)
+	public static SectionTeam _0024AFB(ProTeam _1)
 	{
 		int num = 3;
 		SectionTeam sectionTeam = new SectionTeam(_1.TeamInstanceId, num, (GameFunctionType)_1.GameFunctionType, _1.SectionId);
 		foreach (ProTeamMember member in _1.Members)
 		{
-			sectionTeam._0024xdd(_0024kfB(member));
+			sectionTeam._0024zHd(_0024XfB(member));
 		}
-		sectionTeam.Setting = _0024ifB(_1.Setting);
-		sectionTeam._0024hDd(_1.LeaderUserId, _1: false);
+		sectionTeam.Setting = _0024VfB(_1.Setting);
+		sectionTeam._0024jid(_1.LeaderUserId, _1: false);
 		sectionTeam.LeaderKickOutTime = new DateTime(_1.LeaderKickOutTime);
 		return sectionTeam;
 	}
 
-	public static ProTeam _0024NfB(ISectionTeam _1)
+	public static ProTeam _0024bFB(ISectionTeam _1)
 	{
 		ProTeam proTeam = new ProTeam
 		{
 			GameFunctionType = (int)_1.FunctionType,
 			SectionId = _1.SectionId,
 			TeamInstanceId = _1.InstanceId,
-			LeaderUserId = _1._0024HDd().UserId,
+			LeaderUserId = _1._0024Jid().UserId,
 			LeaderKickOutTime = _1.LeaderKickOutTime.Ticks
 		};
-		proTeam.Setting = _0024IfB(_1.Setting);
-		foreach (ISectionTeamMember item in _1._0024Zdd())
+		proTeam.Setting = _0024wfB(_1.Setting);
+		foreach (ISectionTeamMember item in _1._0024Bid())
 		{
-			proTeam.Members.Add(_0024KfB(item as SectionTeamMember));
+			proTeam.Members.Add(_0024yfB(item as SectionTeamMember));
 		}
 		return proTeam;
 	}
 
-	public static TearlessGateGameInfo _0024ofB(ProTearlessGateGameInfo _1)
+	public static TearlessGateGameInfo _0024BFB(ProTearlessGateGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -18965,8 +18965,8 @@ public static class PBTransformer
 			TotalLevel = _1.TotalLevel,
 			FatigueValue = _1.FatigueValue,
 			MaxFatigueValue = _1.MaxFatigueValue,
-			StatInfo = _0024pfB(_1.StatInfo),
-			ResidentShopInfo = _0024rfB(_1.ResidentShopInfo),
+			StatInfo = _0024CFB(_1.StatInfo),
+			ResidentShopInfo = _0024EFB(_1.ResidentShopInfo),
 			FabaoEnergy = _1.FabaoEnergy
 		};
 		if (_1.LevelInfos != null && _1.LevelInfos.Count > 0)
@@ -18977,7 +18977,7 @@ public static class PBTransformer
 				{
 					break;
 				}
-				tearlessGateGameInfo.LevelInfos.Add(_0024qfB(levelInfo));
+				tearlessGateGameInfo.LevelInfos.Add(_0024DFB(levelInfo));
 			}
 		}
 		foreach (int deadCharId in _1.DeadCharIds)
@@ -18989,14 +18989,14 @@ public static class PBTransformer
 		{
 			if (item.Value != null)
 			{
-				tearlessGateGameInfo.LevelStatInfo.Add(item.Key, _0024pfB(item.Value));
+				tearlessGateGameInfo.LevelStatInfo.Add(item.Key, _0024CFB(item.Value));
 			}
 		}
 		tearlessGateGameInfo.UsedFaBaoList.AddRange(_1.UsedFaBaoList);
 		return tearlessGateGameInfo;
 	}
 
-	public static ProTearlessGateGameInfo _0024OfB(TearlessGateGameInfo _1)
+	public static ProTearlessGateGameInfo _0024cFB(TearlessGateGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19010,8 +19010,8 @@ public static class PBTransformer
 			TotalLevel = _1.TotalLevel,
 			FatigueValue = _1.FatigueValue,
 			MaxFatigueValue = _1.MaxFatigueValue,
-			StatInfo = _0024PfB(_1.StatInfo),
-			ResidentShopInfo = _0024RfB(_1.ResidentShopInfo),
+			StatInfo = _0024dFB(_1.StatInfo),
+			ResidentShopInfo = _0024fFB(_1.ResidentShopInfo),
 			FabaoEnergy = _1.FabaoEnergy
 		};
 		if (_1.LevelInfos != null && _1.LevelInfos.Count > 0)
@@ -19022,7 +19022,7 @@ public static class PBTransformer
 				{
 					break;
 				}
-				proTearlessGateGameInfo.LevelInfos.Add(_0024QfB(levelInfo));
+				proTearlessGateGameInfo.LevelInfos.Add(_0024eFB(levelInfo));
 			}
 		}
 		proTearlessGateGameInfo.DeadCharIds.AddRange(_1.DeadCharIds);
@@ -19031,14 +19031,14 @@ public static class PBTransformer
 		{
 			if (item.Value != null)
 			{
-				proTearlessGateGameInfo.LevelStatInfo.Add(item.Key, _0024PfB(item.Value));
+				proTearlessGateGameInfo.LevelStatInfo.Add(item.Key, _0024dFB(item.Value));
 			}
 		}
 		proTearlessGateGameInfo.UsedFaBaoList.AddRange(_1.UsedFaBaoList);
 		return proTearlessGateGameInfo;
 	}
 
-	public static TearlessGateStatInfo _0024pfB(ProTearlessGateStatInfo _1)
+	public static TearlessGateStatInfo _0024CFB(ProTearlessGateStatInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19071,7 +19071,7 @@ public static class PBTransformer
 		return tearlessGateStatInfo;
 	}
 
-	public static ProTearlessGateStatInfo _0024PfB(TearlessGateStatInfo _1)
+	public static ProTearlessGateStatInfo _0024dFB(TearlessGateStatInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19104,7 +19104,7 @@ public static class PBTransformer
 		return proTearlessGateStatInfo;
 	}
 
-	public static TearlessGateLevelInfo _0024qfB(ProTearlessGateLevelInfo _1)
+	public static TearlessGateLevelInfo _0024DFB(ProTearlessGateLevelInfo _1)
 	{
 		ConfigDataTearlessGateLevelGenInfo configDataTearlessGateLevelGenInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateLevelGenInfo(_1.LevelGenConfId);
 		if (configDataTearlessGateLevelGenInfo == null)
@@ -19121,7 +19121,7 @@ public static class PBTransformer
 		{
 			if (grid != null && grid.Pos != null)
 			{
-				tearlessGateLevelInfo.GridInfos[grid.Pos.X, grid.Pos.Y] = _0024sfB(grid);
+				tearlessGateLevelInfo.GridInfos[grid.Pos.X, grid.Pos.Y] = _0024FFB(grid);
 			}
 		}
 		for (int i = 0; i < configDataTearlessGateLevelGroundInfo.RowCount; i++)
@@ -19143,7 +19143,7 @@ public static class PBTransformer
 		return tearlessGateLevelInfo;
 	}
 
-	public static ProTearlessGateLevelInfo _0024QfB(TearlessGateLevelInfo _1)
+	public static ProTearlessGateLevelInfo _0024eFB(TearlessGateLevelInfo _1)
 	{
 		ProTearlessGateLevelInfo proTearlessGateLevelInfo = new ProTearlessGateLevelInfo
 		{
@@ -19155,14 +19155,14 @@ public static class PBTransformer
 		{
 			if (tearlessGateGridInfo != null && tearlessGateGridInfo.GridState >= TearlessGateGridState.Reveal)
 			{
-				proTearlessGateLevelInfo.Grids.Add(_0024SfB(tearlessGateGridInfo));
+				proTearlessGateLevelInfo.Grids.Add(_0024gFB(tearlessGateGridInfo));
 			}
 		}
 		proTearlessGateLevelInfo.BufIds.AddRange(_1.BufIds);
 		return proTearlessGateLevelInfo;
 	}
 
-	public static TearlessGateResidentShopInfo _0024rfB(ProTearlessGateResidentShopInfo _1)
+	public static TearlessGateResidentShopInfo _0024EFB(ProTearlessGateResidentShopInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19177,13 +19177,13 @@ public static class PBTransformer
 		{
 			foreach (ProTearlessGateStoreItemInfo storeItem in _1.StoreItems)
 			{
-				tearlessGateResidentShopInfo.StoreItems.Add(_0024iFB(storeItem));
+				tearlessGateResidentShopInfo.StoreItems.Add(_0024VFB(storeItem));
 			}
 		}
 		return tearlessGateResidentShopInfo;
 	}
 
-	public static ProTearlessGateResidentShopInfo _0024RfB(TearlessGateResidentShopInfo _1)
+	public static ProTearlessGateResidentShopInfo _0024fFB(TearlessGateResidentShopInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19198,20 +19198,20 @@ public static class PBTransformer
 		{
 			foreach (TearlessGateStoreItem storeItem in _1.StoreItems)
 			{
-				proTearlessGateResidentShopInfo.StoreItems.Add(_0024IFB(storeItem));
+				proTearlessGateResidentShopInfo.StoreItems.Add(_0024wFB(storeItem));
 			}
 		}
 		return proTearlessGateResidentShopInfo;
 	}
 
-	public static TearlessGateGridInfo _0024sfB(ProTearlessGateGridInfo _1)
+	public static TearlessGateGridInfo _0024FFB(ProTearlessGateGridInfo _1)
 	{
 		TearlessGateGridInfo tearlessGateGridInfo;
 		if (_1.BattleGridInfo == null)
 		{
 			if (_1.ShopGridInfo != null)
 			{
-				tearlessGateGridInfo = _0024hFB(_1.ShopGridInfo);
+				tearlessGateGridInfo = _0024UFB(_1.ShopGridInfo);
 			}
 			else
 			{
@@ -19230,7 +19230,7 @@ public static class PBTransformer
 			tearlessGateBattleGridInfo.BufIds.AddRange(_1.BattleGridInfo.BufIds);
 			tearlessGateGridInfo = tearlessGateBattleGridInfo;
 		}
-		tearlessGateGridInfo.Pos = ((_1.Pos == null) ? Grid2D.Null : _0024ewb(_1.Pos));
+		tearlessGateGridInfo.Pos = ((_1.Pos == null) ? Grid2D.Null : _0024Jwb(_1.Pos));
 		tearlessGateGridInfo.EventId = _1.EventId;
 		tearlessGateGridInfo.GridState = (TearlessGateGridState)_1.GridState;
 		tearlessGateGridInfo.StateParam = _1.StateParam;
@@ -19239,11 +19239,11 @@ public static class PBTransformer
 		return tearlessGateGridInfo;
 	}
 
-	public static ProTearlessGateGridInfo _0024SfB(TearlessGateGridInfo _1)
+	public static ProTearlessGateGridInfo _0024gFB(TearlessGateGridInfo _1)
 	{
 		ProTearlessGateGridInfo proTearlessGateGridInfo = new ProTearlessGateGridInfo
 		{
-			Pos = _0024Ewb(_1.Pos),
+			Pos = _0024kwb(_1.Pos),
 			EventId = _1.EventId,
 			GridState = (int)_1.GridState,
 			StateParam = _1.StateParam,
@@ -19262,7 +19262,7 @@ public static class PBTransformer
 		}
 		if (_1 is TearlessGateRandomShopGridInfo tearlessGateRandomShopGridInfo)
 		{
-			proTearlessGateGridInfo.ShopGridInfo = _0024HFB(tearlessGateRandomShopGridInfo);
+			proTearlessGateGridInfo.ShopGridInfo = _0024vFB(tearlessGateRandomShopGridInfo);
 		}
 		if (_1 is TearlessGateChooseGridInfo tearlessGateChooseGridInfo)
 		{
@@ -19274,17 +19274,17 @@ public static class PBTransformer
 		return proTearlessGateGridInfo;
 	}
 
-	public static TearlessGateResultInfo _0024tfB(ProTearlessGateResultInfo _1)
+	public static TearlessGateResultInfo _0024GFB(ProTearlessGateResultInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
-		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : _0024ewb(_1.Pos));
+		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : _0024Jwb(_1.Pos));
 		return new TearlessGateResultInfo((TearlessGateResultType)_1.ResultType, grid2D);
 	}
 
-	public static ProTearlessGateResultInfo _0024TfB(TearlessGateResultInfo _1)
+	public static ProTearlessGateResultInfo _0024hFB(TearlessGateResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19293,21 +19293,21 @@ public static class PBTransformer
 		return new ProTearlessGateResultInfo
 		{
 			ResultType = (int)_1.ResultType,
-			Pos = _0024Ewb(_1.Pos)
+			Pos = _0024kwb(_1.Pos)
 		};
 	}
 
-	public static TearlessGateEventResultInfo _0024ufB(ProTearlessGateEventResultInfo _1)
+	public static TearlessGateEventResultInfo _0024HFB(ProTearlessGateEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicResultInfo == null)
 		{
 			return null;
 		}
-		Grid2D grid2D = ((_1.BasicResultInfo.Pos == null) ? Grid2D.Null : _0024ewb(_1.BasicResultInfo.Pos));
+		Grid2D grid2D = ((_1.BasicResultInfo.Pos == null) ? Grid2D.Null : _0024Jwb(_1.BasicResultInfo.Pos));
 		return new TearlessGateEventResultInfo((TearlessGateResultType)_1.BasicResultInfo.ResultType, grid2D, _1.EventId);
 	}
 
-	public static ProTearlessGateEventResultInfo _0024UfB(TearlessGateEventResultInfo _1)
+	public static ProTearlessGateEventResultInfo _0024iFB(TearlessGateEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19316,21 +19316,21 @@ public static class PBTransformer
 		return new ProTearlessGateEventResultInfo
 		{
 			EventId = _1.EventId,
-			BasicResultInfo = _0024TfB(_1)
+			BasicResultInfo = _0024hFB(_1)
 		};
 	}
 
-	public static TearlessGateDestinationEventResultInfo _0024vfB(ProTearlessGateDestinationEventResultInfo _1)
+	public static TearlessGateDestinationEventResultInfo _0024IFB(ProTearlessGateDestinationEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
-		return new TearlessGateDestinationEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId, _1.NextLevelGroupConfId, (_1.NextLevelInfo == null) ? null : _0024qfB(_1.NextLevelInfo), _0024rfB(_1.ResidentShopInfo));
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
+		return new TearlessGateDestinationEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId, _1.NextLevelGroupConfId, (_1.NextLevelInfo == null) ? null : _0024DFB(_1.NextLevelInfo), _0024EFB(_1.ResidentShopInfo));
 	}
 
-	public static ProTearlessGateDestinationEventResultInfo _0024VfB(TearlessGateDestinationEventResultInfo _1)
+	public static ProTearlessGateDestinationEventResultInfo _0024jFB(TearlessGateDestinationEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19338,32 +19338,32 @@ public static class PBTransformer
 		}
 		return new ProTearlessGateDestinationEventResultInfo
 		{
-			BasicEventResultInfo = _0024UfB(_1),
+			BasicEventResultInfo = _0024iFB(_1),
 			NextLevelGroupConfId = _1.NextLevelGroupConfId,
-			NextLevelInfo = ((_1.NextLevelInfo == null) ? null : _0024QfB(_1.NextLevelInfo)),
-			ResidentShopInfo = _0024RfB(_1.ResidentShopInfo)
+			NextLevelInfo = ((_1.NextLevelInfo == null) ? null : _0024eFB(_1.NextLevelInfo)),
+			ResidentShopInfo = _0024fFB(_1.ResidentShopInfo)
 		};
 	}
 
-	public static TearlessGateDropEventResultInfo _0024wfB(ProTearlessGateDropEventResultInfo _1)
+	public static TearlessGateDropEventResultInfo _0024JFB(ProTearlessGateDropEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicEventResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
 		TearlessGateDropEventResultInfo tearlessGateDropEventResultInfo = new TearlessGateDropEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId);
 		foreach (ProBagItemInfo dropItem in _1.DropItems)
 		{
 			if (dropItem != null)
 			{
-				tearlessGateDropEventResultInfo.DropItems.Add(_0024MVb(dropItem));
+				tearlessGateDropEventResultInfo.DropItems.Add(_0024rVb(dropItem));
 			}
 		}
 		return tearlessGateDropEventResultInfo;
 	}
 
-	public static ProTearlessGateDropEventResultInfo _0024WfB(TearlessGateDropEventResultInfo _1)
+	public static ProTearlessGateDropEventResultInfo _0024kFB(TearlessGateDropEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19371,37 +19371,37 @@ public static class PBTransformer
 		}
 		ProTearlessGateDropEventResultInfo proTearlessGateDropEventResultInfo = new ProTearlessGateDropEventResultInfo
 		{
-			BasicEventResultInfo = _0024UfB(_1)
+			BasicEventResultInfo = _0024iFB(_1)
 		};
 		foreach (BagItem dropItem in _1.DropItems)
 		{
 			if (dropItem != null)
 			{
-				proTearlessGateDropEventResultInfo.DropItems.Add(_0024nVb(dropItem));
+				proTearlessGateDropEventResultInfo.DropItems.Add(_0024RVb(dropItem));
 			}
 		}
 		return proTearlessGateDropEventResultInfo;
 	}
 
-	public static TearlessGateRevealGridEventResultInfo _0024xfB(ProTearlessGateRevealGridEventResultInfo _1)
+	public static TearlessGateRevealGridEventResultInfo _0024KFB(ProTearlessGateRevealGridEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicEventResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
 		TearlessGateRevealGridEventResultInfo tearlessGateRevealGridEventResultInfo = new TearlessGateRevealGridEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId);
 		foreach (ProTearlessGateGridInfo revealedGridInfo in _1.RevealedGridInfos)
 		{
 			if (revealedGridInfo != null)
 			{
-				tearlessGateRevealGridEventResultInfo.RevealedGridInfos.Add(_0024sfB(revealedGridInfo));
+				tearlessGateRevealGridEventResultInfo.RevealedGridInfos.Add(_0024FFB(revealedGridInfo));
 			}
 		}
 		return tearlessGateRevealGridEventResultInfo;
 	}
 
-	public static ProTearlessGateRevealGridEventResultInfo _0024XfB(TearlessGateRevealGridEventResultInfo _1)
+	public static ProTearlessGateRevealGridEventResultInfo _0024lFB(TearlessGateRevealGridEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19409,44 +19409,44 @@ public static class PBTransformer
 		}
 		ProTearlessGateRevealGridEventResultInfo proTearlessGateRevealGridEventResultInfo = new ProTearlessGateRevealGridEventResultInfo
 		{
-			BasicEventResultInfo = _0024UfB(_1)
+			BasicEventResultInfo = _0024iFB(_1)
 		};
 		foreach (TearlessGateGridInfo revealedGridInfo in _1.RevealedGridInfos)
 		{
 			if (revealedGridInfo != null)
 			{
-				proTearlessGateRevealGridEventResultInfo.RevealedGridInfos.Add(_0024SfB(revealedGridInfo));
+				proTearlessGateRevealGridEventResultInfo.RevealedGridInfos.Add(_0024gFB(revealedGridInfo));
 			}
 		}
 		return proTearlessGateRevealGridEventResultInfo;
 	}
 
-	public static TearlessGatePerfectExplorationEventResultInfo _0024yfB(ProTearlessGatePerfectExplorationEventResultInfo _1)
+	public static TearlessGatePerfectExplorationEventResultInfo _0024LFB(ProTearlessGatePerfectExplorationEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicEventResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
 		TearlessGatePerfectExplorationEventResultInfo tearlessGatePerfectExplorationEventResultInfo = new TearlessGatePerfectExplorationEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId);
 		foreach (ProTearlessGateGridInfo revealedGridInfo in _1.RevealedGridInfos)
 		{
 			if (revealedGridInfo != null)
 			{
-				tearlessGatePerfectExplorationEventResultInfo.RevealedGridInfos.Add(_0024sfB(revealedGridInfo));
+				tearlessGatePerfectExplorationEventResultInfo.RevealedGridInfos.Add(_0024FFB(revealedGridInfo));
 			}
 		}
 		foreach (ProBagItemInfo rewardItem in _1.RewardItems)
 		{
 			if (rewardItem != null)
 			{
-				tearlessGatePerfectExplorationEventResultInfo.RewardItems.Add(_0024MVb(rewardItem));
+				tearlessGatePerfectExplorationEventResultInfo.RewardItems.Add(_0024rVb(rewardItem));
 			}
 		}
 		return tearlessGatePerfectExplorationEventResultInfo;
 	}
 
-	public static ProTearlessGatePerfectExplorationEventResultInfo _0024YfB(TearlessGatePerfectExplorationEventResultInfo _1)
+	public static ProTearlessGatePerfectExplorationEventResultInfo _0024mFB(TearlessGatePerfectExplorationEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19454,32 +19454,32 @@ public static class PBTransformer
 		}
 		ProTearlessGatePerfectExplorationEventResultInfo proTearlessGatePerfectExplorationEventResultInfo = new ProTearlessGatePerfectExplorationEventResultInfo
 		{
-			BasicEventResultInfo = _0024UfB(_1)
+			BasicEventResultInfo = _0024iFB(_1)
 		};
 		foreach (TearlessGateGridInfo revealedGridInfo in _1.RevealedGridInfos)
 		{
 			if (revealedGridInfo != null)
 			{
-				proTearlessGatePerfectExplorationEventResultInfo.RevealedGridInfos.Add(_0024SfB(revealedGridInfo));
+				proTearlessGatePerfectExplorationEventResultInfo.RevealedGridInfos.Add(_0024gFB(revealedGridInfo));
 			}
 		}
 		foreach (BagItem rewardItem in _1.RewardItems)
 		{
 			if (rewardItem != null)
 			{
-				proTearlessGatePerfectExplorationEventResultInfo.RewardItems.Add(_0024nVb(rewardItem));
+				proTearlessGatePerfectExplorationEventResultInfo.RewardItems.Add(_0024RVb(rewardItem));
 			}
 		}
 		return proTearlessGatePerfectExplorationEventResultInfo;
 	}
 
-	public static TearlessGateReviveCharacterEventResultInfo _0024zfB(ProTearlessGateReviveCharacterEventResultInfo _1)
+	public static TearlessGateReviveCharacterEventResultInfo _0024MFB(ProTearlessGateReviveCharacterEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicEventResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
 		TearlessGateReviveCharacterEventResultInfo tearlessGateReviveCharacterEventResultInfo = new TearlessGateReviveCharacterEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId);
 		if (_1.ReviveCharIdList != null)
 		{
@@ -19488,7 +19488,7 @@ public static class PBTransformer
 		return tearlessGateReviveCharacterEventResultInfo;
 	}
 
-	public static ProTearlessGateReviveCharacterEventResultInfo _0024ZfB(TearlessGateReviveCharacterEventResultInfo _1)
+	public static ProTearlessGateReviveCharacterEventResultInfo _0024nFB(TearlessGateReviveCharacterEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19496,7 +19496,7 @@ public static class PBTransformer
 		}
 		ProTearlessGateReviveCharacterEventResultInfo proTearlessGateReviveCharacterEventResultInfo = new ProTearlessGateReviveCharacterEventResultInfo
 		{
-			BasicEventResultInfo = _0024UfB(_1)
+			BasicEventResultInfo = _0024iFB(_1)
 		};
 		if (_1.ReviveCharIdList != null)
 		{
@@ -19505,25 +19505,25 @@ public static class PBTransformer
 		return proTearlessGateReviveCharacterEventResultInfo;
 	}
 
-	public static TearlessGateBattleEventResultInfo _0024aFB(ProTearlessGateBattleEventResultInfo _1)
+	public static TearlessGateBattleEventResultInfo _0024NFB(ProTearlessGateBattleEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicEventResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
 		TearlessGateBattleEventResultInfo tearlessGateBattleEventResultInfo = new TearlessGateBattleEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId);
 		foreach (ProBagItemInfo rewardItem in _1.RewardItems)
 		{
 			if (rewardItem != null)
 			{
-				tearlessGateBattleEventResultInfo.RewardItems.Add(_0024MVb(rewardItem));
+				tearlessGateBattleEventResultInfo.RewardItems.Add(_0024rVb(rewardItem));
 			}
 		}
 		return tearlessGateBattleEventResultInfo;
 	}
 
-	public static ProTearlessGateBattleEventResultInfo _0024AFB(TearlessGateBattleEventResultInfo _1)
+	public static ProTearlessGateBattleEventResultInfo _0024oFB(TearlessGateBattleEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19531,30 +19531,30 @@ public static class PBTransformer
 		}
 		ProTearlessGateBattleEventResultInfo proTearlessGateBattleEventResultInfo = new ProTearlessGateBattleEventResultInfo
 		{
-			BasicEventResultInfo = _0024UfB(_1)
+			BasicEventResultInfo = _0024iFB(_1)
 		};
 		foreach (BagItem rewardItem in _1.RewardItems)
 		{
 			if (rewardItem != null)
 			{
-				proTearlessGateBattleEventResultInfo.RewardItems.Add(_0024nVb(rewardItem));
+				proTearlessGateBattleEventResultInfo.RewardItems.Add(_0024RVb(rewardItem));
 			}
 		}
 		return proTearlessGateBattleEventResultInfo;
 	}
 
-	public static TearlessGatePlaceEventEventResultInfo _0024bFB(ProTearlessGatePlaceEventEventResultInfo _1)
+	public static TearlessGatePlaceEventEventResultInfo _0024OFB(ProTearlessGatePlaceEventEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicEventResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
-		TearlessGateGridInfo tearlessGateGridInfo = ((_1.PlacedGridInfo == null) ? null : _0024sfB(_1.PlacedGridInfo));
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
+		TearlessGateGridInfo tearlessGateGridInfo = ((_1.PlacedGridInfo == null) ? null : _0024FFB(_1.PlacedGridInfo));
 		return new TearlessGatePlaceEventEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId, tearlessGateGridInfo);
 	}
 
-	public static ProTearlessGatePlaceEventEventResultInfo _0024BFB(TearlessGatePlaceEventEventResultInfo _1)
+	public static ProTearlessGatePlaceEventEventResultInfo _0024pFB(TearlessGatePlaceEventEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19562,51 +19562,51 @@ public static class PBTransformer
 		}
 		ProTearlessGatePlaceEventEventResultInfo proTearlessGatePlaceEventEventResultInfo = new ProTearlessGatePlaceEventEventResultInfo
 		{
-			BasicEventResultInfo = _0024UfB(_1)
+			BasicEventResultInfo = _0024iFB(_1)
 		};
 		if (_1.PlacedGridInfo != null)
 		{
-			proTearlessGatePlaceEventEventResultInfo.PlacedGridInfo = _0024SfB(_1.PlacedGridInfo);
+			proTearlessGatePlaceEventEventResultInfo.PlacedGridInfo = _0024gFB(_1.PlacedGridInfo);
 		}
 		return proTearlessGatePlaceEventEventResultInfo;
 	}
 
-	public static TearlessGateChangeItemRarityEventResultInfo _0024cFB(ProTearlessGateChangeItemRarityEventResultInfo _1)
+	public static TearlessGateChangeItemRarityEventResultInfo _0024PFB(ProTearlessGateChangeItemRarityEventResultInfo _1)
 	{
 		if (_1 == null || _1.BasicEventResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024ufB(_1.BasicEventResultInfo);
+		TearlessGateEventResultInfo tearlessGateEventResultInfo = _0024HFB(_1.BasicEventResultInfo);
 		TearlessGateChangeItemRarityEventResultInfo tearlessGateChangeItemRarityEventResultInfo = new TearlessGateChangeItemRarityEventResultInfo(tearlessGateEventResultInfo.Pos, tearlessGateEventResultInfo.EventId);
 		tearlessGateChangeItemRarityEventResultInfo.FromItemIdList.AddRange(_1.FromItemIdList);
-		tearlessGateChangeItemRarityEventResultInfo.ToItemList.AddRange(_0024NVb(_1.ToItemList));
+		tearlessGateChangeItemRarityEventResultInfo.ToItemList.AddRange(_0024sVb(_1.ToItemList));
 		return tearlessGateChangeItemRarityEventResultInfo;
 	}
 
-	public static ProTearlessGateChangeItemRarityEventResultInfo _0024CFB(TearlessGateChangeItemRarityEventResultInfo _1)
+	public static ProTearlessGateChangeItemRarityEventResultInfo _0024qFB(TearlessGateChangeItemRarityEventResultInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
 		ProTearlessGateChangeItemRarityEventResultInfo proTearlessGateChangeItemRarityEventResultInfo = new ProTearlessGateChangeItemRarityEventResultInfo();
-		proTearlessGateChangeItemRarityEventResultInfo.BasicEventResultInfo = _0024UfB(_1);
+		proTearlessGateChangeItemRarityEventResultInfo.BasicEventResultInfo = _0024iFB(_1);
 		proTearlessGateChangeItemRarityEventResultInfo.FromItemIdList.AddRange(_1.FromItemIdList);
-		proTearlessGateChangeItemRarityEventResultInfo.ToItemList.AddRange(_0024oVb(_1.ToItemList));
+		proTearlessGateChangeItemRarityEventResultInfo.ToItemList.AddRange(_0024SVb(_1.ToItemList));
 		return proTearlessGateChangeItemRarityEventResultInfo;
 	}
 
-	public static TearlessGateGameStartResultInfo _0024dFB(ProTearlessGateGameStartResultInfo _1)
+	public static TearlessGateGameStartResultInfo _0024QFB(ProTearlessGateGameStartResultInfo _1)
 	{
 		if (_1 == null || _1.GameInfo == null)
 		{
 			return null;
 		}
-		return new TearlessGateGameStartResultInfo(_0024ofB(_1.GameInfo));
+		return new TearlessGateGameStartResultInfo(_0024BFB(_1.GameInfo));
 	}
 
-	public static ProTearlessGateGameStartResultInfo _0024DFB(TearlessGateGameStartResultInfo _1)
+	public static ProTearlessGateGameStartResultInfo _0024rFB(TearlessGateGameStartResultInfo _1)
 	{
 		if (_1 == null || _1.GameInfo == null)
 		{
@@ -19614,20 +19614,20 @@ public static class PBTransformer
 		}
 		return new ProTearlessGateGameStartResultInfo
 		{
-			GameInfo = _0024OfB(_1.GameInfo)
+			GameInfo = _0024cFB(_1.GameInfo)
 		};
 	}
 
-	public static TearlessGateEnterHiddenLevelResultInfo _0024eFB(ProTearlessGateEnterHiddenLevelResultInfo _1)
+	public static TearlessGateEnterHiddenLevelResultInfo _0024RFB(ProTearlessGateEnterHiddenLevelResultInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
-		return new TearlessGateEnterHiddenLevelResultInfo((_1.LevelInfo == null) ? null : _0024qfB(_1.LevelInfo));
+		return new TearlessGateEnterHiddenLevelResultInfo((_1.LevelInfo == null) ? null : _0024DFB(_1.LevelInfo));
 	}
 
-	public static ProTearlessGateEnterHiddenLevelResultInfo _0024EFB(TearlessGateEnterHiddenLevelResultInfo _1)
+	public static ProTearlessGateEnterHiddenLevelResultInfo _0024sFB(TearlessGateEnterHiddenLevelResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19636,23 +19636,23 @@ public static class PBTransformer
 		ProTearlessGateEnterHiddenLevelResultInfo proTearlessGateEnterHiddenLevelResultInfo = new ProTearlessGateEnterHiddenLevelResultInfo();
 		if (_1.LevelInfo != null)
 		{
-			proTearlessGateEnterHiddenLevelResultInfo.LevelInfo = _0024QfB(_1.LevelInfo);
+			proTearlessGateEnterHiddenLevelResultInfo.LevelInfo = _0024eFB(_1.LevelInfo);
 		}
 		return proTearlessGateEnterHiddenLevelResultInfo;
 	}
 
-	public static TearlessGateReplaceGridResultInfo _0024fFB(ProTearlessGateReplaceGridResultInfo _1)
+	public static TearlessGateReplaceGridResultInfo _0024SFB(ProTearlessGateReplaceGridResultInfo _1)
 	{
 		if (_1 == null || _1.BasicResultInfo == null)
 		{
 			return null;
 		}
-		TearlessGateResultInfo tearlessGateResultInfo = _0024tfB(_1.BasicResultInfo);
-		TearlessGateGridInfo tearlessGateGridInfo = ((_1.GridInfo == null) ? null : _0024sfB(_1.GridInfo));
+		TearlessGateResultInfo tearlessGateResultInfo = _0024GFB(_1.BasicResultInfo);
+		TearlessGateGridInfo tearlessGateGridInfo = ((_1.GridInfo == null) ? null : _0024FFB(_1.GridInfo));
 		return new TearlessGateReplaceGridResultInfo(tearlessGateResultInfo.Pos, tearlessGateGridInfo);
 	}
 
-	public static ProTearlessGateReplaceGridResultInfo _0024FFB(TearlessGateReplaceGridResultInfo _1)
+	public static ProTearlessGateReplaceGridResultInfo _0024tFB(TearlessGateReplaceGridResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19660,12 +19660,12 @@ public static class PBTransformer
 		}
 		return new ProTearlessGateReplaceGridResultInfo
 		{
-			BasicResultInfo = _0024TfB(_1),
-			GridInfo = ((_1.GridInfo == null) ? null : _0024SfB(_1.GridInfo))
+			BasicResultInfo = _0024hFB(_1),
+			GridInfo = ((_1.GridInfo == null) ? null : _0024gFB(_1.GridInfo))
 		};
 	}
 
-	public static TearlessGateResultInfo _0024gFB(ProTearlessGateCommonResultInfo _1)
+	public static TearlessGateResultInfo _0024TFB(ProTearlessGateCommonResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19674,76 +19674,76 @@ public static class PBTransformer
 		TearlessGateResultInfo result = null;
 		if (_1.CommonResultInfo != null)
 		{
-			result = _0024tfB(_1.CommonResultInfo);
+			result = _0024GFB(_1.CommonResultInfo);
 		}
 		else if (_1.CommonEventResultInfo != null)
 		{
-			result = _0024ufB(_1.CommonEventResultInfo);
+			result = _0024HFB(_1.CommonEventResultInfo);
 		}
 		else if (_1.DestinationResultInfo != null)
 		{
-			result = _0024vfB(_1.DestinationResultInfo);
+			result = _0024IFB(_1.DestinationResultInfo);
 		}
 		else if (_1.DropResultInfo != null)
 		{
-			result = _0024wfB(_1.DropResultInfo);
+			result = _0024JFB(_1.DropResultInfo);
 		}
 		else if (_1.RevealGridResultInfo != null)
 		{
-			result = _0024xfB(_1.RevealGridResultInfo);
+			result = _0024KFB(_1.RevealGridResultInfo);
 		}
 		else if (_1.ReviveCharacterEventResultInfo != null)
 		{
-			result = _0024zfB(_1.ReviveCharacterEventResultInfo);
+			result = _0024MFB(_1.ReviveCharacterEventResultInfo);
 		}
 		else if (_1.PerfectExplorationResultInfo != null)
 		{
-			result = _0024yfB(_1.PerfectExplorationResultInfo);
+			result = _0024LFB(_1.PerfectExplorationResultInfo);
 		}
 		else if (_1.BattleEventResultInfo != null)
 		{
-			result = _0024aFB(_1.BattleEventResultInfo);
+			result = _0024NFB(_1.BattleEventResultInfo);
 		}
 		else if (_1.PlaceEventEventResultInfo != null)
 		{
-			result = _0024bFB(_1.PlaceEventEventResultInfo);
+			result = _0024OFB(_1.PlaceEventEventResultInfo);
 		}
 		else if (_1.ReplaceGridResultInfo != null)
 		{
-			result = _0024fFB(_1.ReplaceGridResultInfo);
+			result = _0024SFB(_1.ReplaceGridResultInfo);
 		}
 		else if (_1.DamageUnitResultInfo != null)
 		{
-			result = _0024kFB(_1.DamageUnitResultInfo);
+			result = _0024XFB(_1.DamageUnitResultInfo);
 		}
 		else if (_1.HealResultInfo != null)
 		{
-			result = _0024nFB(_1.HealResultInfo);
+			result = _0024AgB(_1.HealResultInfo);
 		}
 		else if (_1.GameStartResultInfo != null)
 		{
-			result = _0024dFB(_1.GameStartResultInfo);
+			result = _0024QFB(_1.GameStartResultInfo);
 		}
 		else if (_1.EnterHiddenLevelResultInfo != null)
 		{
-			result = _0024eFB(_1.EnterHiddenLevelResultInfo);
+			result = _0024RFB(_1.EnterHiddenLevelResultInfo);
 		}
 		else if (_1.MonsterBufChangeResultInfo != null)
 		{
-			result = _0024qFB(_1.MonsterBufChangeResultInfo);
+			result = _0024DgB(_1.MonsterBufChangeResultInfo);
 		}
 		else if (_1.CurLevelBufChangeResultInfo != null)
 		{
-			result = _0024rFB(_1.CurLevelBufChangeResultInfo);
+			result = _0024EgB(_1.CurLevelBufChangeResultInfo);
 		}
 		else if (_1.ChangeItemRarityEventResultInfo != null)
 		{
-			result = _0024cFB(_1.ChangeItemRarityEventResultInfo);
+			result = _0024PFB(_1.ChangeItemRarityEventResultInfo);
 		}
 		return result;
 	}
 
-	public static ProTearlessGateCommonResultInfo _0024GFB(TearlessGateResultInfo _1)
+	public static ProTearlessGateCommonResultInfo _0024uFB(TearlessGateResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -19753,49 +19753,49 @@ public static class PBTransformer
 		switch (_1.ResultType)
 		{
 		case TearlessGateResultType.Destination:
-			proTearlessGateCommonResultInfo.DestinationResultInfo = _0024VfB(_1 as TearlessGateDestinationEventResultInfo);
+			proTearlessGateCommonResultInfo.DestinationResultInfo = _0024jFB(_1 as TearlessGateDestinationEventResultInfo);
 			break;
 		case TearlessGateResultType.Drop:
-			proTearlessGateCommonResultInfo.DropResultInfo = _0024WfB(_1 as TearlessGateDropEventResultInfo);
+			proTearlessGateCommonResultInfo.DropResultInfo = _0024kFB(_1 as TearlessGateDropEventResultInfo);
 			break;
 		case TearlessGateResultType.RevealGrid:
-			proTearlessGateCommonResultInfo.RevealGridResultInfo = _0024XfB(_1 as TearlessGateRevealGridEventResultInfo);
+			proTearlessGateCommonResultInfo.RevealGridResultInfo = _0024lFB(_1 as TearlessGateRevealGridEventResultInfo);
 			break;
 		case TearlessGateResultType.ReviveCharacter:
-			proTearlessGateCommonResultInfo.ReviveCharacterEventResultInfo = _0024ZfB(_1 as TearlessGateReviveCharacterEventResultInfo);
+			proTearlessGateCommonResultInfo.ReviveCharacterEventResultInfo = _0024nFB(_1 as TearlessGateReviveCharacterEventResultInfo);
 			break;
 		case TearlessGateResultType.PerfectExploration:
-			proTearlessGateCommonResultInfo.PerfectExplorationResultInfo = _0024YfB(_1 as TearlessGatePerfectExplorationEventResultInfo);
+			proTearlessGateCommonResultInfo.PerfectExplorationResultInfo = _0024mFB(_1 as TearlessGatePerfectExplorationEventResultInfo);
 			break;
 		case TearlessGateResultType.ReplaceGrid:
-			proTearlessGateCommonResultInfo.ReplaceGridResultInfo = _0024FFB(_1 as TearlessGateReplaceGridResultInfo);
+			proTearlessGateCommonResultInfo.ReplaceGridResultInfo = _0024tFB(_1 as TearlessGateReplaceGridResultInfo);
 			break;
 		case TearlessGateResultType.Damage:
-			proTearlessGateCommonResultInfo.DamageUnitResultInfo = _0024KFB(_1 as TearlessGateDamageUnitResultInfo);
+			proTearlessGateCommonResultInfo.DamageUnitResultInfo = _0024yFB(_1 as TearlessGateDamageUnitResultInfo);
 			break;
 		case TearlessGateResultType.Heal:
-			proTearlessGateCommonResultInfo.HealResultInfo = _0024NFB(_1 as TearlessGateHealResultInfo);
+			proTearlessGateCommonResultInfo.HealResultInfo = _0024bgB(_1 as TearlessGateHealResultInfo);
 			break;
 		case TearlessGateResultType.Battle:
-			proTearlessGateCommonResultInfo.BattleEventResultInfo = _0024AFB(_1 as TearlessGateBattleEventResultInfo);
+			proTearlessGateCommonResultInfo.BattleEventResultInfo = _0024oFB(_1 as TearlessGateBattleEventResultInfo);
 			break;
 		case TearlessGateResultType.PlaceEvent:
-			proTearlessGateCommonResultInfo.PlaceEventEventResultInfo = _0024BFB(_1 as TearlessGatePlaceEventEventResultInfo);
+			proTearlessGateCommonResultInfo.PlaceEventEventResultInfo = _0024pFB(_1 as TearlessGatePlaceEventEventResultInfo);
 			break;
 		case TearlessGateResultType.GameStart:
-			proTearlessGateCommonResultInfo.GameStartResultInfo = _0024DFB(_1 as TearlessGateGameStartResultInfo);
+			proTearlessGateCommonResultInfo.GameStartResultInfo = _0024rFB(_1 as TearlessGateGameStartResultInfo);
 			break;
 		case TearlessGateResultType.EnterHiddenLevel:
-			proTearlessGateCommonResultInfo.EnterHiddenLevelResultInfo = _0024EFB(_1 as TearlessGateEnterHiddenLevelResultInfo);
+			proTearlessGateCommonResultInfo.EnterHiddenLevelResultInfo = _0024sFB(_1 as TearlessGateEnterHiddenLevelResultInfo);
 			break;
 		case TearlessGateResultType.MonsterBuf:
-			proTearlessGateCommonResultInfo.MonsterBufChangeResultInfo = _0024QFB(_1 as TearlessGateMonsterBufChangeResultInfo);
+			proTearlessGateCommonResultInfo.MonsterBufChangeResultInfo = _0024egB(_1 as TearlessGateMonsterBufChangeResultInfo);
 			break;
 		case TearlessGateResultType.CurLevelBuf:
-			proTearlessGateCommonResultInfo.CurLevelBufChangeResultInfo = _0024RFB(_1 as TearlessGateCurLevelBufChangeResultInfo);
+			proTearlessGateCommonResultInfo.CurLevelBufChangeResultInfo = _0024fgB(_1 as TearlessGateCurLevelBufChangeResultInfo);
 			break;
 		case TearlessGateResultType.ChangeItemRarity:
-			proTearlessGateCommonResultInfo.ChangeItemRarityEventResultInfo = _0024CFB(_1 as TearlessGateChangeItemRarityEventResultInfo);
+			proTearlessGateCommonResultInfo.ChangeItemRarityEventResultInfo = _0024qFB(_1 as TearlessGateChangeItemRarityEventResultInfo);
 			break;
 		case TearlessGateResultType.Dialog:
 		case TearlessGateResultType.Shop:
@@ -19805,7 +19805,7 @@ public static class PBTransformer
 		case TearlessGateResultType.KillMonster:
 		case TearlessGateResultType.Chain:
 		case TearlessGateResultType.ChangeFabaoEnergy:
-			proTearlessGateCommonResultInfo.CommonEventResultInfo = _0024UfB(_1 as TearlessGateEventResultInfo);
+			proTearlessGateCommonResultInfo.CommonEventResultInfo = _0024iFB(_1 as TearlessGateEventResultInfo);
 			break;
 		default:
 			return null;
@@ -19813,7 +19813,7 @@ public static class PBTransformer
 		return proTearlessGateCommonResultInfo;
 	}
 
-	public static TearlessGateRandomShopGridInfo _0024hFB(ProTearlessGateRandomShopGridInfo _1)
+	public static TearlessGateRandomShopGridInfo _0024UFB(ProTearlessGateRandomShopGridInfo _1)
 	{
 		TearlessGateRandomShopGridInfo tearlessGateRandomShopGridInfo = new TearlessGateRandomShopGridInfo
 		{
@@ -19821,24 +19821,24 @@ public static class PBTransformer
 		};
 		foreach (ProTearlessGateStoreItemInfo storeItem in _1.StoreItems)
 		{
-			tearlessGateRandomShopGridInfo.StoreItems.Add(_0024iFB(storeItem));
+			tearlessGateRandomShopGridInfo.StoreItems.Add(_0024VFB(storeItem));
 		}
 		return tearlessGateRandomShopGridInfo;
 	}
 
-	public static ProTearlessGateRandomShopGridInfo _0024HFB(TearlessGateRandomShopGridInfo _1)
+	public static ProTearlessGateRandomShopGridInfo _0024vFB(TearlessGateRandomShopGridInfo _1)
 	{
 		ProTearlessGateRandomShopGridInfo proTearlessGateRandomShopGridInfo = new ProTearlessGateRandomShopGridInfo();
 		proTearlessGateRandomShopGridInfo.RandomRuleId = _1.RandomRuleId;
 		foreach (TearlessGateStoreItem storeItem in _1.StoreItems)
 		{
-			ProTearlessGateStoreItemInfo item = _0024IFB(storeItem);
+			ProTearlessGateStoreItemInfo item = _0024wFB(storeItem);
 			proTearlessGateRandomShopGridInfo.StoreItems.Add(item);
 		}
 		return proTearlessGateRandomShopGridInfo;
 	}
 
-	public static TearlessGateStoreItem _0024iFB(ProTearlessGateStoreItemInfo _1)
+	public static TearlessGateStoreItem _0024VFB(ProTearlessGateStoreItemInfo _1)
 	{
 		return new TearlessGateStoreItem
 		{
@@ -19848,7 +19848,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTearlessGateStoreItemInfo _0024IFB(TearlessGateStoreItem _1)
+	public static ProTearlessGateStoreItemInfo _0024wFB(TearlessGateStoreItem _1)
 	{
 		return new ProTearlessGateStoreItemInfo
 		{
@@ -19858,139 +19858,139 @@ public static class PBTransformer
 		};
 	}
 
-	public static TearlessGateDamageInfo _0024jFB(ProTearlessGateDamageInfo _1)
+	public static TearlessGateDamageInfo _0024WFB(ProTearlessGateDamageInfo _1)
 	{
 		return new TearlessGateDamageInfo
 		{
 			Damage = _1.Damage,
 			ReduceMaxHp = _1.ReduceMaxHp,
-			Target = _0024ewb(_1.Target),
+			Target = _0024Jwb(_1.Target),
 			DamageFlag = _1.DamageFlag
 		};
 	}
 
-	public static ProTearlessGateDamageInfo _0024JFB(TearlessGateDamageInfo _1)
+	public static ProTearlessGateDamageInfo _0024xFB(TearlessGateDamageInfo _1)
 	{
 		return new ProTearlessGateDamageInfo
 		{
 			Damage = _1.Damage,
 			ReduceMaxHp = _1.ReduceMaxHp,
-			Target = _0024Ewb(_1.Target),
+			Target = _0024kwb(_1.Target),
 			DamageFlag = _1.DamageFlag
 		};
 	}
 
-	public static TearlessGateDamageUnitResultInfo _0024kFB(ProTearlessGateDamageUnitResultInfo _1)
+	public static TearlessGateDamageUnitResultInfo _0024XFB(ProTearlessGateDamageUnitResultInfo _1)
 	{
 		TearlessGateDamageUnitResultInfo tearlessGateDamageUnitResultInfo = new TearlessGateDamageUnitResultInfo();
 		tearlessGateDamageUnitResultInfo.ResultType = (TearlessGateResultType)_1.BasicResultInfo.ResultType;
-		tearlessGateDamageUnitResultInfo.Pos = _0024ewb(_1.BasicResultInfo.Pos);
+		tearlessGateDamageUnitResultInfo.Pos = _0024Jwb(_1.BasicResultInfo.Pos);
 		tearlessGateDamageUnitResultInfo.DamageId = _1.DamageId;
 		foreach (ProTearlessGateDamageViewInfo damageViewInfo in _1.DamageViewInfos)
 		{
-			tearlessGateDamageUnitResultInfo.DamageViewInfos.Add(_0024lFB(damageViewInfo));
+			tearlessGateDamageUnitResultInfo.DamageViewInfos.Add(_0024YFB(damageViewInfo));
 		}
 		return tearlessGateDamageUnitResultInfo;
 	}
 
-	public static ProTearlessGateDamageUnitResultInfo _0024KFB(TearlessGateDamageUnitResultInfo _1)
+	public static ProTearlessGateDamageUnitResultInfo _0024yFB(TearlessGateDamageUnitResultInfo _1)
 	{
 		ProTearlessGateDamageUnitResultInfo proTearlessGateDamageUnitResultInfo = new ProTearlessGateDamageUnitResultInfo();
-		proTearlessGateDamageUnitResultInfo.BasicResultInfo = _0024TfB(_1);
+		proTearlessGateDamageUnitResultInfo.BasicResultInfo = _0024hFB(_1);
 		proTearlessGateDamageUnitResultInfo.DamageId = _1.DamageId;
 		foreach (TearlessGateDamageViewInfo damageViewInfo in _1.DamageViewInfos)
 		{
-			proTearlessGateDamageUnitResultInfo.DamageViewInfos.Add(_0024LFB(damageViewInfo));
+			proTearlessGateDamageUnitResultInfo.DamageViewInfos.Add(_0024zFB(damageViewInfo));
 		}
 		return proTearlessGateDamageUnitResultInfo;
 	}
 
-	public static TearlessGateDamageViewInfo _0024lFB(ProTearlessGateDamageViewInfo _1)
+	public static TearlessGateDamageViewInfo _0024YFB(ProTearlessGateDamageViewInfo _1)
 	{
 		return new TearlessGateDamageViewInfo
 		{
-			Damage = _0024jFB(_1.Damage),
+			Damage = _0024WFB(_1.Damage),
 			CurrHp = _1.CurrHp,
 			MaxHp = _1.MaxHp
 		};
 	}
 
-	public static ProTearlessGateDamageViewInfo _0024LFB(TearlessGateDamageViewInfo _1)
+	public static ProTearlessGateDamageViewInfo _0024zFB(TearlessGateDamageViewInfo _1)
 	{
 		return new ProTearlessGateDamageViewInfo
 		{
-			Damage = _0024JFB(_1.Damage),
+			Damage = _0024xFB(_1.Damage),
 			CurrHp = _1.CurrHp,
 			MaxHp = _1.MaxHp
 		};
 	}
 
-	public static TearlessGateHealInfo _0024mFB(ProTearlessGateHealInfo _1)
+	public static TearlessGateHealInfo _0024ZFB(ProTearlessGateHealInfo _1)
 	{
 		return new TearlessGateHealInfo
 		{
 			HealHp = _1.HealHp,
 			HealMaxHp = _1.HealMaxHp,
-			SrcGrid = _0024ewb(_1.SrcGrid),
-			DestGrid = _0024ewb(_1.DestGrid)
+			SrcGrid = _0024Jwb(_1.SrcGrid),
+			DestGrid = _0024Jwb(_1.DestGrid)
 		};
 	}
 
-	public static ProTearlessGateHealInfo _0024MFB(TearlessGateHealInfo _1)
+	public static ProTearlessGateHealInfo _0024agB(TearlessGateHealInfo _1)
 	{
 		return new ProTearlessGateHealInfo
 		{
 			HealHp = _1.HealHp,
 			HealMaxHp = _1.HealMaxHp,
-			SrcGrid = _0024Ewb(_1.SrcGrid),
-			DestGrid = _0024Ewb(_1.DestGrid)
+			SrcGrid = _0024kwb(_1.SrcGrid),
+			DestGrid = _0024kwb(_1.DestGrid)
 		};
 	}
 
-	public static TearlessGateHealResultInfo _0024nFB(ProTearlessGateHealResultInfo _1)
+	public static TearlessGateHealResultInfo _0024AgB(ProTearlessGateHealResultInfo _1)
 	{
 		TearlessGateHealResultInfo tearlessGateHealResultInfo = new TearlessGateHealResultInfo();
 		tearlessGateHealResultInfo.ResultType = (TearlessGateResultType)_1.BasicResultInfo.ResultType;
-		tearlessGateHealResultInfo.Pos = _0024ewb(_1.BasicResultInfo.Pos);
+		tearlessGateHealResultInfo.Pos = _0024Jwb(_1.BasicResultInfo.Pos);
 		foreach (ProTearlessGateHealViewInfo healViewInfo in _1.HealViewInfos)
 		{
-			tearlessGateHealResultInfo.HealViewInfos.Add(_0024oFB(healViewInfo));
+			tearlessGateHealResultInfo.HealViewInfos.Add(_0024BgB(healViewInfo));
 		}
 		return tearlessGateHealResultInfo;
 	}
 
-	public static ProTearlessGateHealResultInfo _0024NFB(TearlessGateHealResultInfo _1)
+	public static ProTearlessGateHealResultInfo _0024bgB(TearlessGateHealResultInfo _1)
 	{
 		ProTearlessGateHealResultInfo proTearlessGateHealResultInfo = new ProTearlessGateHealResultInfo();
-		proTearlessGateHealResultInfo.BasicResultInfo = _0024TfB(_1);
+		proTearlessGateHealResultInfo.BasicResultInfo = _0024hFB(_1);
 		foreach (TearlessGateHealViewInfo healViewInfo in _1.HealViewInfos)
 		{
-			proTearlessGateHealResultInfo.HealViewInfos.Add(_0024OFB(healViewInfo));
+			proTearlessGateHealResultInfo.HealViewInfos.Add(_0024cgB(healViewInfo));
 		}
 		return proTearlessGateHealResultInfo;
 	}
 
-	public static TearlessGateHealViewInfo _0024oFB(ProTearlessGateHealViewInfo _1)
+	public static TearlessGateHealViewInfo _0024BgB(ProTearlessGateHealViewInfo _1)
 	{
 		return new TearlessGateHealViewInfo
 		{
-			HealInfo = _0024mFB(_1.HealInfo),
+			HealInfo = _0024ZFB(_1.HealInfo),
 			Hp = _1.Hp,
 			MaxHp = _1.MaxHp
 		};
 	}
 
-	public static ProTearlessGateHealViewInfo _0024OFB(TearlessGateHealViewInfo _1)
+	public static ProTearlessGateHealViewInfo _0024cgB(TearlessGateHealViewInfo _1)
 	{
 		return new ProTearlessGateHealViewInfo
 		{
-			HealInfo = _0024MFB(_1.HealInfo),
+			HealInfo = _0024agB(_1.HealInfo),
 			Hp = _1.Hp,
 			MaxHp = _1.MaxHp
 		};
 	}
 
-	public static TearlessGateFinishStatInfo _0024pFB(ProTearlessGateFinishStatInfo _1)
+	public static TearlessGateFinishStatInfo _0024CgB(ProTearlessGateFinishStatInfo _1)
 	{
 		return new TearlessGateFinishStatInfo
 		{
@@ -20003,7 +20003,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTearlessGateFinishStatInfo _0024PFB(TearlessGateFinishStatInfo _1)
+	public static ProTearlessGateFinishStatInfo _0024dgB(TearlessGateFinishStatInfo _1)
 	{
 		return new ProTearlessGateFinishStatInfo
 		{
@@ -20016,26 +20016,26 @@ public static class PBTransformer
 		};
 	}
 
-	public static TearlessGateMonsterBufChangeResultInfo _0024qFB(ProTearlessGateMonsterBufChangeResultInfo _1)
+	public static TearlessGateMonsterBufChangeResultInfo _0024DgB(ProTearlessGateMonsterBufChangeResultInfo _1)
 	{
-		return new TearlessGateMonsterBufChangeResultInfo(_0024ewb(_1.BasicResultInfo.Pos))
+		return new TearlessGateMonsterBufChangeResultInfo(_0024Jwb(_1.BasicResultInfo.Pos))
 		{
 			IsAdd = _1.IsAdd,
 			BufId = _1.BufId
 		};
 	}
 
-	public static ProTearlessGateMonsterBufChangeResultInfo _0024QFB(TearlessGateMonsterBufChangeResultInfo _1)
+	public static ProTearlessGateMonsterBufChangeResultInfo _0024egB(TearlessGateMonsterBufChangeResultInfo _1)
 	{
 		return new ProTearlessGateMonsterBufChangeResultInfo
 		{
-			BasicResultInfo = _0024TfB(_1),
+			BasicResultInfo = _0024hFB(_1),
 			IsAdd = _1.IsAdd,
 			BufId = _1.BufId
 		};
 	}
 
-	public static TearlessGateCurLevelBufChangeResultInfo _0024rFB(ProTearlessGateCurLevelBufChangeResultInfo _1)
+	public static TearlessGateCurLevelBufChangeResultInfo _0024EgB(ProTearlessGateCurLevelBufChangeResultInfo _1)
 	{
 		return new TearlessGateCurLevelBufChangeResultInfo
 		{
@@ -20044,7 +20044,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTearlessGateCurLevelBufChangeResultInfo _0024RFB(TearlessGateCurLevelBufChangeResultInfo _1)
+	public static ProTearlessGateCurLevelBufChangeResultInfo _0024fgB(TearlessGateCurLevelBufChangeResultInfo _1)
 	{
 		return new ProTearlessGateCurLevelBufChangeResultInfo
 		{
@@ -20053,14 +20053,14 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiJourneyMilestoneItem _0024sFB(ProTianDiJourneyMilestoneItemInfo _1)
+	public static TianDiJourneyMilestoneItem _0024FgB(ProTianDiJourneyMilestoneItemInfo _1)
 	{
 		TianDiJourneyMilestoneItem tianDiJourneyMilestoneItem = null;
 		switch (_1.MilestoneItemType)
 		{
 		case 2:
 		{
-			ProTianDiJourneyMilestoneOfArena proTianDiJourneyMilestoneOfArena = _0024VVb<ProTianDiJourneyMilestoneOfArena>(_1.ExtraInfo);
+			ProTianDiJourneyMilestoneOfArena proTianDiJourneyMilestoneOfArena = _0024awb<ProTianDiJourneyMilestoneOfArena>(_1.ExtraInfo);
 			tianDiJourneyMilestoneItem = new TianDiJourneyMilestoneItem_ArenaRecord
 			{
 				SeasonId = proTianDiJourneyMilestoneOfArena.SeasonId,
@@ -20072,7 +20072,7 @@ public static class PBTransformer
 		}
 		case 4:
 		{
-			ProTianDiJourneyMilestoneOfPeakArenaRank proTianDiJourneyMilestoneOfPeakArenaRank = _0024VVb<ProTianDiJourneyMilestoneOfPeakArenaRank>(_1.ExtraInfo);
+			ProTianDiJourneyMilestoneOfPeakArenaRank proTianDiJourneyMilestoneOfPeakArenaRank = _0024awb<ProTianDiJourneyMilestoneOfPeakArenaRank>(_1.ExtraInfo);
 			tianDiJourneyMilestoneItem = new TianDiJourneyMilestoneItem_PeakArenaRank
 			{
 				Grade = proTianDiJourneyMilestoneOfPeakArenaRank.Grade,
@@ -20082,7 +20082,7 @@ public static class PBTransformer
 		}
 		case 6:
 		{
-			ProTianDiJourneyMilestoneOfPeakArenaPlayoff proTianDiJourneyMilestoneOfPeakArenaPlayoff = _0024VVb<ProTianDiJourneyMilestoneOfPeakArenaPlayoff>(_1.ExtraInfo);
+			ProTianDiJourneyMilestoneOfPeakArenaPlayoff proTianDiJourneyMilestoneOfPeakArenaPlayoff = _0024awb<ProTianDiJourneyMilestoneOfPeakArenaPlayoff>(_1.ExtraInfo);
 			tianDiJourneyMilestoneItem = new TianDiJourneyMilestoneItem_PeakArenaPlayOff
 			{
 				Rank = proTianDiJourneyMilestoneOfPeakArenaPlayoff.Rank
@@ -20098,7 +20098,7 @@ public static class PBTransformer
 		case 13:
 		case 14:
 		{
-			ProTianDiJourneyMilestoneOfColloect proTianDiJourneyMilestoneOfColloect = _0024VVb<ProTianDiJourneyMilestoneOfColloect>(_1.ExtraInfo);
+			ProTianDiJourneyMilestoneOfColloect proTianDiJourneyMilestoneOfColloect = _0024awb<ProTianDiJourneyMilestoneOfColloect>(_1.ExtraInfo);
 			tianDiJourneyMilestoneItem = new TianDiJourneyMilestoneItem_Collect
 			{
 				CollectCount = proTianDiJourneyMilestoneOfColloect.CollectCount
@@ -20107,7 +20107,7 @@ public static class PBTransformer
 		}
 		case 18:
 		{
-			ProTianDiJourneyMilestoneOfCliqueChallenge proTianDiJourneyMilestoneOfCliqueChallenge = _0024VVb<ProTianDiJourneyMilestoneOfCliqueChallenge>(_1.ExtraInfo);
+			ProTianDiJourneyMilestoneOfCliqueChallenge proTianDiJourneyMilestoneOfCliqueChallenge = _0024awb<ProTianDiJourneyMilestoneOfCliqueChallenge>(_1.ExtraInfo);
 			tianDiJourneyMilestoneItem = new TianDiJourneyMilestoneItem_CliqueChallenge
 			{
 				CliqueType = proTianDiJourneyMilestoneOfCliqueChallenge.CliqueType,
@@ -20117,7 +20117,7 @@ public static class PBTransformer
 		}
 		case 35:
 		{
-			ProTianDiJourneyMilestoneOfBotGame proTianDiJourneyMilestoneOfBotGame = _0024VVb<ProTianDiJourneyMilestoneOfBotGame>(_1.ExtraInfo);
+			ProTianDiJourneyMilestoneOfBotGame proTianDiJourneyMilestoneOfBotGame = _0024awb<ProTianDiJourneyMilestoneOfBotGame>(_1.ExtraInfo);
 			tianDiJourneyMilestoneItem = new TianDiJourneyMilestoneItem_BotGameSeason
 			{
 				Rank = proTianDiJourneyMilestoneOfBotGame.Rank,
@@ -20138,7 +20138,7 @@ public static class PBTransformer
 		return tianDiJourneyMilestoneItem;
 	}
 
-	public static ProTianDiJourneyMilestoneItemInfo _0024SFB(TianDiJourneyMilestoneItem _1)
+	public static ProTianDiJourneyMilestoneItemInfo _0024ggB(TianDiJourneyMilestoneItem _1)
 	{
 		ProTianDiJourneyMilestoneItemInfo proTianDiJourneyMilestoneItemInfo = new ProTianDiJourneyMilestoneItemInfo();
 		proTianDiJourneyMilestoneItemInfo.MilestoneItemType = (int)_1.MilestoneItemType;
@@ -20226,7 +20226,7 @@ public static class PBTransformer
 		return proTianDiJourneyMilestoneItemInfo;
 	}
 
-	public static TianDiJourneyMilestoneRankQueryItem _0024tFB(ProTianDiJourneyMilestoneRankQueryItem _1)
+	public static TianDiJourneyMilestoneRankQueryItem _0024GgB(ProTianDiJourneyMilestoneRankQueryItem _1)
 	{
 		return new TianDiJourneyMilestoneRankQueryItem
 		{
@@ -20236,7 +20236,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiJourneyMilestoneRankQueryItem _0024TFB(TianDiJourneyMilestoneRankQueryItem _1)
+	public static ProTianDiJourneyMilestoneRankQueryItem _0024hgB(TianDiJourneyMilestoneRankQueryItem _1)
 	{
 		return new ProTianDiJourneyMilestoneRankQueryItem
 		{
@@ -20246,7 +20246,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiJourneyOperationalActivityHistory _0024uFB(ProTianDiJourneyActivityHistory _1)
+	public static TianDiJourneyOperationalActivityHistory _0024HgB(ProTianDiJourneyActivityHistory _1)
 	{
 		return new TianDiJourneyOperationalActivityHistory
 		{
@@ -20256,7 +20256,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiJourneyActivityHistory _0024UFB(TianDiJourneyOperationalActivityHistory _1)
+	public static ProTianDiJourneyActivityHistory _0024igB(TianDiJourneyOperationalActivityHistory _1)
 	{
 		return new ProTianDiJourneyActivityHistory
 		{
@@ -20266,7 +20266,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiJourneyClimbTowerRecord _0024vFB(ProTianDiJourneyClimbTowerRecord _1)
+	public static TianDiJourneyClimbTowerRecord _0024IgB(ProTianDiJourneyClimbTowerRecord _1)
 	{
 		return new TianDiJourneyClimbTowerRecord
 		{
@@ -20275,7 +20275,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiJourneyClimbTowerRecord _0024VFB(TianDiJourneyClimbTowerRecord _1)
+	public static ProTianDiJourneyClimbTowerRecord _0024jgB(TianDiJourneyClimbTowerRecord _1)
 	{
 		return new ProTianDiJourneyClimbTowerRecord
 		{
@@ -20284,7 +20284,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiJourneyAbyssChallengeHardItem _0024wFB(ProTianDiJourneyAbyssChallengeHardItem _1)
+	public static TianDiJourneyAbyssChallengeHardItem _0024JgB(ProTianDiJourneyAbyssChallengeHardItem _1)
 	{
 		return new TianDiJourneyAbyssChallengeHardItem
 		{
@@ -20298,7 +20298,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiJourneyAbyssChallengeHardItem _0024WFB(TianDiJourneyAbyssChallengeHardItem _1)
+	public static ProTianDiJourneyAbyssChallengeHardItem _0024kgB(TianDiJourneyAbyssChallengeHardItem _1)
 	{
 		return new ProTianDiJourneyAbyssChallengeHardItem
 		{
@@ -20312,7 +20312,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiJourneySBSectSeasonRecord _0024xFB(ProTianDiJourneySBSectSeasonRecord _1)
+	public static TianDiJourneySBSectSeasonRecord _0024KgB(ProTianDiJourneySBSectSeasonRecord _1)
 	{
 		return new TianDiJourneySBSectSeasonRecord
 		{
@@ -20321,7 +20321,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiJourneySBSectSeasonRecord _0024XFB(TianDiJourneySBSectSeasonRecord _1)
+	public static ProTianDiJourneySBSectSeasonRecord _0024lgB(TianDiJourneySBSectSeasonRecord _1)
 	{
 		return new ProTianDiJourneySBSectSeasonRecord
 		{
@@ -20330,7 +20330,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiJourneyGDTribulationBossRecord _0024yFB(ProTianDiJourneyGDTribulationBossRecord _1)
+	public static TianDiJourneyGDTribulationBossRecord _0024LgB(ProTianDiJourneyGDTribulationBossRecord _1)
 	{
 		if (_1 == null)
 		{
@@ -20346,7 +20346,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiJourneyGDTribulationBossRecord _0024YFB(TianDiJourneyGDTribulationBossRecord _1)
+	public static ProTianDiJourneyGDTribulationBossRecord _0024mgB(TianDiJourneyGDTribulationBossRecord _1)
 	{
 		if (_1 == null)
 		{
@@ -20362,7 +20362,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiZhanJiEntryInfo _0024zFB(TianDiZhanJiEntryInfo _1)
+	public static ProTianDiZhanJiEntryInfo _0024MgB(TianDiZhanJiEntryInfo _1)
 	{
 		return new ProTianDiZhanJiEntryInfo
 		{
@@ -20371,7 +20371,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiZhanJiEntryInfo _0024ZFB(ProTianDiZhanJiEntryInfo _1)
+	public static TianDiZhanJiEntryInfo _0024ngB(ProTianDiZhanJiEntryInfo _1)
 	{
 		return new TianDiZhanJiEntryInfo
 		{
@@ -20380,7 +20380,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiZhanJiChallengeLevelInfo _0024agB(TianDiZhanJiChallengeLevelInfo _1)
+	public static ProTianDiZhanJiChallengeLevelInfo _0024NgB(TianDiZhanJiChallengeLevelInfo _1)
 	{
 		ProTianDiZhanJiChallengeLevelInfo proTianDiZhanJiChallengeLevelInfo = new ProTianDiZhanJiChallengeLevelInfo();
 		proTianDiZhanJiChallengeLevelInfo.Id = _1.Id;
@@ -20390,11 +20390,11 @@ public static class PBTransformer
 			proTianDiZhanJiChallengeLevelInfo.PickAffixIds.Add(affixId);
 		}
 		proTianDiZhanJiChallengeLevelInfo.BattleSceneLevel = _1.BattleSceneLevel;
-		proTianDiZhanJiChallengeLevelInfo.DetailScoreInfo = _0024cgB(_1.DetailScoreInfo);
+		proTianDiZhanJiChallengeLevelInfo.DetailScoreInfo = _0024PgB(_1.DetailScoreInfo);
 		return proTianDiZhanJiChallengeLevelInfo;
 	}
 
-	public static TianDiZhanJiChallengeLevelInfo _0024AgB(ProTianDiZhanJiChallengeLevelInfo _1)
+	public static TianDiZhanJiChallengeLevelInfo _0024ogB(ProTianDiZhanJiChallengeLevelInfo _1)
 	{
 		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = new TianDiZhanJiChallengeLevelInfo();
 		tianDiZhanJiChallengeLevelInfo.Id = _1.Id;
@@ -20404,11 +20404,11 @@ public static class PBTransformer
 			tianDiZhanJiChallengeLevelInfo.AffixIds.Add(pickAffixId);
 		}
 		tianDiZhanJiChallengeLevelInfo.BattleSceneLevel = _1.BattleSceneLevel;
-		tianDiZhanJiChallengeLevelInfo.DetailScoreInfo = _0024CgB(_1.DetailScoreInfo);
+		tianDiZhanJiChallengeLevelInfo.DetailScoreInfo = _0024qgB(_1.DetailScoreInfo);
 		return tianDiZhanJiChallengeLevelInfo;
 	}
 
-	public static ProTianDiZhanJiChallengeLevelCharacterScoreInfo _0024bgB(TianDiZhanJiChallengeLevelCharacterScoreInfo _1)
+	public static ProTianDiZhanJiChallengeLevelCharacterScoreInfo _0024OgB(TianDiZhanJiChallengeLevelCharacterScoreInfo _1)
 	{
 		return new ProTianDiZhanJiChallengeLevelCharacterScoreInfo
 		{
@@ -20418,7 +20418,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static TianDiZhanJiChallengeLevelCharacterScoreInfo _0024BgB(ProTianDiZhanJiChallengeLevelCharacterScoreInfo _1)
+	public static TianDiZhanJiChallengeLevelCharacterScoreInfo _0024pgB(ProTianDiZhanJiChallengeLevelCharacterScoreInfo _1)
 	{
 		return new TianDiZhanJiChallengeLevelCharacterScoreInfo
 		{
@@ -20428,37 +20428,37 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProTianDiZhanJiChallengeLevelDetailScoreInfo _0024cgB(TianDiZhanJiChallengeLevelDetailScoreInfo _1)
+	public static ProTianDiZhanJiChallengeLevelDetailScoreInfo _0024PgB(TianDiZhanJiChallengeLevelDetailScoreInfo _1)
 	{
 		ProTianDiZhanJiChallengeLevelDetailScoreInfo proTianDiZhanJiChallengeLevelDetailScoreInfo = new ProTianDiZhanJiChallengeLevelDetailScoreInfo();
 		foreach (TianDiZhanJiChallengeLevelCharacterScoreInfo characterScoreInfo in _1.CharacterScoreInfos)
 		{
-			proTianDiZhanJiChallengeLevelDetailScoreInfo.CharacterScoreInfos.Add(_0024bgB(characterScoreInfo));
+			proTianDiZhanJiChallengeLevelDetailScoreInfo.CharacterScoreInfos.Add(_0024OgB(characterScoreInfo));
 		}
 		proTianDiZhanJiChallengeLevelDetailScoreInfo.KillMonsterScore = _1.KillMonsterScore;
 		proTianDiZhanJiChallengeLevelDetailScoreInfo.PickUpItemScore = _1.PickUpItemScore;
 		return proTianDiZhanJiChallengeLevelDetailScoreInfo;
 	}
 
-	public static TianDiZhanJiChallengeLevelDetailScoreInfo _0024CgB(ProTianDiZhanJiChallengeLevelDetailScoreInfo _1)
+	public static TianDiZhanJiChallengeLevelDetailScoreInfo _0024qgB(ProTianDiZhanJiChallengeLevelDetailScoreInfo _1)
 	{
 		TianDiZhanJiChallengeLevelDetailScoreInfo tianDiZhanJiChallengeLevelDetailScoreInfo = new TianDiZhanJiChallengeLevelDetailScoreInfo();
 		foreach (ProTianDiZhanJiChallengeLevelCharacterScoreInfo characterScoreInfo in _1.CharacterScoreInfos)
 		{
-			tianDiZhanJiChallengeLevelDetailScoreInfo.CharacterScoreInfos.Add(_0024BgB(characterScoreInfo));
+			tianDiZhanJiChallengeLevelDetailScoreInfo.CharacterScoreInfos.Add(_0024pgB(characterScoreInfo));
 		}
 		tianDiZhanJiChallengeLevelDetailScoreInfo.KillMonsterScore = _1.KillMonsterScore;
 		tianDiZhanJiChallengeLevelDetailScoreInfo.PickUpItemScore = _1.PickUpItemScore;
 		return tianDiZhanJiChallengeLevelDetailScoreInfo;
 	}
 
-	public static ULRBoxInfo _0024dgB(ProULRBoxInfo _1)
+	public static ULRBoxInfo _0024GGB(ProULRBoxInfo _1)
 	{
 		DateTime dateTime = new DateTime(_1.UnlockDate);
 		return new ULRBoxInfo(_1.BoxId, dateTime, _1.ULRVersion);
 	}
 
-	public static ProULRBoxInfo _0024DgB(ULRBoxInfo _1)
+	public static ProULRBoxInfo _0024hGB(ULRBoxInfo _1)
 	{
 		return new ProULRBoxInfo
 		{
@@ -20468,7 +20468,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProVoteEntryInfo _0024egB(VoteEntryInfo _1)
+	public static ProVoteEntryInfo _0024HGB(VoteEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20482,7 +20482,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static VoteEntryInfo _0024EgB(ProVoteEntryInfo _1)
+	public static VoteEntryInfo _0024iGB(ProVoteEntryInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20496,7 +20496,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProVoteResultInfo _0024fgB(VoteResultInfo _1)
+	public static ProVoteResultInfo _0024IGB(VoteResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20514,7 +20514,7 @@ public static class PBTransformer
 		return proVoteResultInfo;
 	}
 
-	public static VoteResultInfo _0024FgB(ProVoteResultInfo _1)
+	public static VoteResultInfo _0024jGB(ProVoteResultInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20533,7 +20533,7 @@ public static class PBTransformer
 		return voteResultInfo;
 	}
 
-	public static RandomEvent _0024ggB(ProRandomEvent _1)
+	public static RandomEvent _0024JGB(ProRandomEvent _1)
 	{
 		return new RandomEvent(_1.EventId)
 		{
@@ -20542,7 +20542,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProRandomEvent _0024GgB(RandomEvent _1)
+	public static ProRandomEvent _0024kGB(RandomEvent _1)
 	{
 		return new ProRandomEvent
 		{
@@ -20552,7 +20552,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProWorldInfo _0024hgB(WorldInfo _1)
+	public static ProWorldInfo _0024KGB(WorldInfo _1)
 	{
 		return new ProWorldInfo
 		{
@@ -20561,7 +20561,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static WorldInfo _0024HgB(ProWorldInfo _1)
+	public static WorldInfo _0024lGB(ProWorldInfo _1)
 	{
 		return new WorldInfo(_1.Id)
 		{
@@ -20569,7 +20569,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static WayPointChapterInfo _0024igB(ProWayPointChapterInfo _1)
+	public static WayPointChapterInfo _0024LGB(ProWayPointChapterInfo _1)
 	{
 		return new WayPointChapterInfo
 		{
@@ -20580,7 +20580,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProWayPointChapterInfo _0024IgB(WayPointChapterInfo _1)
+	public static ProWayPointChapterInfo _0024mGB(WayPointChapterInfo _1)
 	{
 		return new ProWayPointChapterInfo
 		{
@@ -20591,7 +20591,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static WorldWayPointEventInfo _0024jgB(ProWorldWayPointEventInfo _1)
+	public static WorldWayPointEventInfo _0024MGB(ProWorldWayPointEventInfo _1)
 	{
 		return new WorldWayPointEventInfo(_1.EventId)
 		{
@@ -20603,7 +20603,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProWorldWayPointEventInfo _0024JgB(WorldWayPointEventInfo _1)
+	public static ProWorldWayPointEventInfo _0024nGB(WorldWayPointEventInfo _1)
 	{
 		return new ProWorldWayPointEventInfo
 		{
@@ -20616,7 +20616,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static WuDaoCupSectPassRecord _0024kgB(ProWuDaoCupSectPassRecord _1)
+	public static WuDaoCupSectPassRecord _0024NGB(ProWuDaoCupSectPassRecord _1)
 	{
 		return new WuDaoCupSectPassRecord
 		{
@@ -20626,7 +20626,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProWuDaoCupSectPassRecord _0024KgB(WuDaoCupSectPassRecord _1)
+	public static ProWuDaoCupSectPassRecord _0024oGB(WuDaoCupSectPassRecord _1)
 	{
 		return new ProWuDaoCupSectPassRecord
 		{
@@ -20636,7 +20636,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static RewardSlotKey _0024lgB(ProWuDaoCupRewardSlot _1)
+	public static RewardSlotKey _0024OGB(ProWuDaoCupRewardSlot _1)
 	{
 		return new RewardSlotKey
 		{
@@ -20645,7 +20645,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProWuDaoCupRewardSlot _0024LgB(RewardSlotKey _1)
+	public static ProWuDaoCupRewardSlot _0024pGB(RewardSlotKey _1)
 	{
 		return new ProWuDaoCupRewardSlot
 		{
@@ -20654,7 +20654,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static XiyouEventInfo _0024mgB(ProXiyouCommonEventInfo _1)
+	public static XiyouEventInfo _0024PGB(ProXiyouCommonEventInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20677,7 +20677,7 @@ public static class PBTransformer
 				{
 					Index = effectExtraInfo2.Index,
 					EffectIndex = effectExtraInfo2.EffectIndex,
-					Relic = _0024XgB(effectExtraInfo2.Relic)
+					Relic = _0024bhB(effectExtraInfo2.Relic)
 				};
 				effectExtraInfo.IntParams.AddRange(effectExtraInfo2.IntParams);
 				xiyouChooseEventInfo.EffectExtraInfos.Add(effectExtraInfo);
@@ -20701,7 +20701,7 @@ public static class PBTransformer
 					Price = shopItem.Price,
 					BuyTimes = shopItem.BuyTimes,
 					BuyTimesMax = shopItem.BuyTimesMax,
-					Relic = _0024XgB(shopItem.Relic)
+					Relic = _0024bhB(shopItem.Relic)
 				});
 			}
 			result = xiyouShopEventInfo;
@@ -20726,7 +20726,7 @@ public static class PBTransformer
 				};
 				foreach (ProXiyouRelicInfo relic in rewardItem2.Relics)
 				{
-					rewardItem.Relics.Add(_0024XgB(relic));
+					rewardItem.Relics.Add(_0024bhB(relic));
 				}
 				xiyouRewardEventInfo.RewardItems.Add(rewardItem);
 			}
@@ -20752,7 +20752,7 @@ public static class PBTransformer
 		return result;
 	}
 
-	public static ProXiyouCommonEventInfo _0024MgB(XiyouEventInfo _1)
+	public static ProXiyouCommonEventInfo _0024qGB(XiyouEventInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20797,7 +20797,7 @@ public static class PBTransformer
 				{
 					Index = effectExtraInfo.Index,
 					EffectIndex = effectExtraInfo.EffectIndex,
-					Relic = _0024xgB(effectExtraInfo.Relic)
+					Relic = _0024AhB(effectExtraInfo.Relic)
 				};
 				proXiyouChooseEffectExtraInfo.IntParams.AddRange(effectExtraInfo.IntParams);
 				proXiyouCommonEventInfo.ChooseEventInfo.EffectExtraInfos.Add(proXiyouChooseEffectExtraInfo);
@@ -20820,7 +20820,7 @@ public static class PBTransformer
 					Price = shopItem.Price,
 					BuyTimes = shopItem.BuyTimes,
 					BuyTimesMax = shopItem.BuyTimesMax,
-					Relic = _0024xgB(shopItem.Relic)
+					Relic = _0024AhB(shopItem.Relic)
 				});
 			}
 			break;
@@ -20844,7 +20844,7 @@ public static class PBTransformer
 				};
 				foreach (XiyouRelicInfo relic in rewardItem.Relics)
 				{
-					proXiyouRewardEventItemInfo.Relics.Add(_0024xgB(relic));
+					proXiyouRewardEventItemInfo.Relics.Add(_0024AhB(relic));
 				}
 				proXiyouCommonEventInfo.RewardEventInfo.RewardItems.Add(proXiyouRewardEventItemInfo);
 			}
@@ -20853,7 +20853,7 @@ public static class PBTransformer
 		return proXiyouCommonEventInfo;
 	}
 
-	public static XiyouWayPointInfo _0024ngB(ProXiyouWayPointInfo _1)
+	public static XiyouWayPointInfo _0024QGB(ProXiyouWayPointInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20865,11 +20865,11 @@ public static class PBTransformer
 			Index = _1.Index,
 			Type = (XiyouWayPointType)_1.Type,
 			IsLevelPostEventComplete = _1.IsLevelPostEventComplete,
-			EventInfo = _0024mgB(_1.CommonEventInfo)
+			EventInfo = _0024PGB(_1.CommonEventInfo)
 		};
 	}
 
-	public static ProXiyouWayPointInfo _0024NgB(XiyouWayPointInfo _1)
+	public static ProXiyouWayPointInfo _0024rGB(XiyouWayPointInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20881,43 +20881,43 @@ public static class PBTransformer
 			Index = _1.Index,
 			Type = (int)_1.Type,
 			IsLevelPostEventComplete = _1.IsLevelPostEventComplete,
-			CommonEventInfo = _0024MgB(_1.EventInfo)
+			CommonEventInfo = _0024qGB(_1.EventInfo)
 		};
 	}
 
-	public static XiyouMapInfo _0024ogB(ProXiyouMapInfo _1)
+	public static XiyouMapInfo _0024RGB(ProXiyouMapInfo _1)
 	{
 		XiyouMapInfo xiyouMapInfo = new XiyouMapInfo();
 		foreach (ProInt32List linkInfo in _1.LinkInfoList)
 		{
-			xiyouMapInfo.LinkInfoList.Add(_0024LYb(linkInfo));
+			xiyouMapInfo.LinkInfoList.Add(_0024rYb(linkInfo));
 		}
 		foreach (ProInt32List wayPointGroupConfId in _1.WayPointGroupConfIdList)
 		{
-			xiyouMapInfo.WayPointGroupConfIdList.Add(_0024LYb(wayPointGroupConfId));
+			xiyouMapInfo.WayPointGroupConfIdList.Add(_0024rYb(wayPointGroupConfId));
 		}
 		return xiyouMapInfo;
 	}
 
-	public static ProXiyouMapInfo _0024OgB(XiyouMapInfo _1)
+	public static ProXiyouMapInfo _0024sGB(XiyouMapInfo _1)
 	{
 		ProXiyouMapInfo proXiyouMapInfo = new ProXiyouMapInfo();
 		foreach (List<int> linkInfo in _1.LinkInfoList)
 		{
-			proXiyouMapInfo.LinkInfoList.Add(_0024lYb(linkInfo));
+			proXiyouMapInfo.LinkInfoList.Add(_0024QYb(linkInfo));
 		}
 		foreach (List<int> wayPointGroupConfId in _1.WayPointGroupConfIdList)
 		{
-			proXiyouMapInfo.WayPointGroupConfIdList.Add(_0024lYb(wayPointGroupConfId));
+			proXiyouMapInfo.WayPointGroupConfIdList.Add(_0024QYb(wayPointGroupConfId));
 		}
 		return proXiyouMapInfo;
 	}
 
-	public static XiyouCardShopInfo _0024pgB(ProXiyouCardShopInfo _1)
+	public static XiyouCardShopInfo _0024SGB(ProXiyouCardShopInfo _1)
 	{
 		XiyouCardShopInfo xiyouCardShopInfo = new XiyouCardShopInfo
 		{
-			OpenedPackInfo = _0024rgB(_1.OpenedPackInfo),
+			OpenedPackInfo = _0024UGB(_1.OpenedPackInfo),
 			PackCoinCount = _1.PackCoinCount,
 			CustomizeCardTimes = _1.CustomizeCardTimes
 		};
@@ -20928,11 +20928,11 @@ public static class PBTransformer
 		return xiyouCardShopInfo;
 	}
 
-	public static ProXiyouCardShopInfo _0024PgB(XiyouCardShopInfo _1)
+	public static ProXiyouCardShopInfo _0024tGB(XiyouCardShopInfo _1)
 	{
 		ProXiyouCardShopInfo proXiyouCardShopInfo = new ProXiyouCardShopInfo
 		{
-			OpenedPackInfo = _0024RgB(_1.OpenedPackInfo),
+			OpenedPackInfo = _0024vGB(_1.OpenedPackInfo),
 			PackCoinCount = _1.PackCoinCount,
 			CustomizeCardTimes = _1.CustomizeCardTimes
 		};
@@ -20943,7 +20943,7 @@ public static class PBTransformer
 		return proXiyouCardShopInfo;
 	}
 
-	public static XiyouGameInfo _0024qgB(ProXiyouGameInfo _1)
+	public static XiyouGameInfo _0024TGB(ProXiyouGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20957,17 +20957,17 @@ public static class PBTransformer
 			Gold = _1.Gold,
 			IsFinish = _1.IsFinish,
 			MonsterRefinerId = _1.MonsterRefinerId,
-			CardGroupInfo = _0024BEB(_1.CardGroupInfo),
-			CurWayPoint = _0024ngB(_1.CurWayPoint),
-			MapInfo = _0024ogB(_1.MapInfo),
-			CardShopInfo = _0024pgB(_1.CardShopInfo),
+			CardGroupInfo = _0024pEB(_1.CardGroupInfo),
+			CurWayPoint = _0024QGB(_1.CurWayPoint),
+			MapInfo = _0024RGB(_1.MapInfo),
+			CardShopInfo = _0024SGB(_1.CardShopInfo),
 			RandomSeed = _1.RandomSeed,
 			MosterRefinerCurHp = _1.MosterRefinerCurHp,
 			MosterRefinerHpMax = _1.MosterRefinerHpMax
 		};
 		foreach (ProXiyouRelicInfo relicInfo in _1.RelicInfos)
 		{
-			xiyouGameInfo.RelicInfos.Add(_0024XgB(relicInfo));
+			xiyouGameInfo.RelicInfos.Add(_0024bhB(relicInfo));
 		}
 		xiyouGameInfo.FacultyIds.AddRange(_1.FacultyIds);
 		xiyouGameInfo.SelectedWayPointIdxList.AddRange(_1.SelectedWayPointIdxList);
@@ -20979,7 +20979,7 @@ public static class PBTransformer
 		return xiyouGameInfo;
 	}
 
-	public static ProXiyouGameInfo _0024QgB(XiyouGameInfo _1)
+	public static ProXiyouGameInfo _0024uGB(XiyouGameInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -20993,17 +20993,17 @@ public static class PBTransformer
 			Gold = _1.Gold,
 			IsFinish = _1.IsFinish,
 			MonsterRefinerId = _1.MonsterRefinerId,
-			CardGroupInfo = _0024cEB(_1.CardGroupInfo),
-			CurWayPoint = _0024NgB(_1.CurWayPoint),
-			MapInfo = _0024OgB(_1.MapInfo),
-			CardShopInfo = _0024PgB(_1.CardShopInfo),
+			CardGroupInfo = _0024PEB(_1.CardGroupInfo),
+			CurWayPoint = _0024rGB(_1.CurWayPoint),
+			MapInfo = _0024sGB(_1.MapInfo),
+			CardShopInfo = _0024tGB(_1.CardShopInfo),
 			RandomSeed = _1.RandomSeed,
 			MosterRefinerCurHp = _1.MosterRefinerCurHp,
 			MosterRefinerHpMax = _1.MosterRefinerHpMax
 		};
 		foreach (XiyouRelicInfo relicInfo in _1.RelicInfos)
 		{
-			proXiyouGameInfo.RelicInfos.Add(_0024xgB(relicInfo));
+			proXiyouGameInfo.RelicInfos.Add(_0024AhB(relicInfo));
 		}
 		proXiyouGameInfo.FacultyIds.AddRange(_1.FacultyIds);
 		proXiyouGameInfo.SelectedWayPointIdxList.AddRange(_1.SelectedWayPointIdxList);
@@ -21015,7 +21015,7 @@ public static class PBTransformer
 		return proXiyouGameInfo;
 	}
 
-	public static XiyouOpenedCardPackInfo _0024rgB(ProXiyouOpenedCardPackInfo _1)
+	public static XiyouOpenedCardPackInfo _0024UGB(ProXiyouOpenedCardPackInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -21029,7 +21029,7 @@ public static class PBTransformer
 		return xiyouOpenedCardPackInfo;
 	}
 
-	public static ProXiyouOpenedCardPackInfo _0024RgB(XiyouOpenedCardPackInfo _1)
+	public static ProXiyouOpenedCardPackInfo _0024vGB(XiyouOpenedCardPackInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -21043,53 +21043,53 @@ public static class PBTransformer
 		return proXiyouOpenedCardPackInfo;
 	}
 
-	public static ProXiyouWayPointBattleResultInfo _0024sgB(XiyouWayPointBattleResultInfo _1)
+	public static ProXiyouWayPointBattleResultInfo _0024VGB(XiyouWayPointBattleResultInfo _1)
 	{
 		ProXiyouWayPointBattleResultInfo proXiyouWayPointBattleResultInfo = new ProXiyouWayPointBattleResultInfo();
 		proXiyouWayPointBattleResultInfo.EventId = _1.EventId;
 		proXiyouWayPointBattleResultInfo.IsWin = _1.IsWin;
-		proXiyouWayPointBattleResultInfo.Rewards.AddRange(_0024oVb(_1.Rewards));
+		proXiyouWayPointBattleResultInfo.Rewards.AddRange(_0024SVb(_1.Rewards));
 		proXiyouWayPointBattleResultInfo.AchievementIds.AddRange(_1.AchievementIds);
 		proXiyouWayPointBattleResultInfo.MosterRefinerCurHp = _1.MosterRefinerCurHp;
 		return proXiyouWayPointBattleResultInfo;
 	}
 
-	public static XiyouWayPointBattleResultInfo _0024SgB(ProXiyouWayPointBattleResultInfo _1)
+	public static XiyouWayPointBattleResultInfo _0024wGB(ProXiyouWayPointBattleResultInfo _1)
 	{
 		XiyouWayPointBattleResultInfo xiyouWayPointBattleResultInfo = new XiyouWayPointBattleResultInfo();
 		xiyouWayPointBattleResultInfo.EventId = _1.EventId;
 		xiyouWayPointBattleResultInfo.IsWin = _1.IsWin;
-		xiyouWayPointBattleResultInfo.Rewards.AddRange(_0024NVb(_1.Rewards));
+		xiyouWayPointBattleResultInfo.Rewards.AddRange(_0024sVb(_1.Rewards));
 		xiyouWayPointBattleResultInfo.AchievementIds.AddRange(_1.AchievementIds);
 		xiyouWayPointBattleResultInfo.MosterRefinerCurHp = _1.MosterRefinerCurHp;
 		return xiyouWayPointBattleResultInfo;
 	}
 
-	public static ProXiyouBossBattleResultInfo _0024tgB(XiyouBossBattleResultInfo _1)
+	public static ProXiyouBossBattleResultInfo _0024WGB(XiyouBossBattleResultInfo _1)
 	{
 		ProXiyouBossBattleResultInfo proXiyouBossBattleResultInfo = new ProXiyouBossBattleResultInfo();
 		proXiyouBossBattleResultInfo.GameRecordId = _1.GameRecordId;
 		proXiyouBossBattleResultInfo.IsWin = _1.IsWin;
-		proXiyouBossBattleResultInfo.Rewards.AddRange(_0024oVb(_1.Rewards));
+		proXiyouBossBattleResultInfo.Rewards.AddRange(_0024SVb(_1.Rewards));
 		proXiyouBossBattleResultInfo.BattleDamage = _1.BattleDamage;
 		proXiyouBossBattleResultInfo.DamageRewardId.AddRange(_1.DamageRewards);
 		proXiyouBossBattleResultInfo.AchievementIds.AddRange(_1.AchievementIds);
 		return proXiyouBossBattleResultInfo;
 	}
 
-	public static XiyouBossBattleResultInfo _0024TgB(ProXiyouBossBattleResultInfo _1)
+	public static XiyouBossBattleResultInfo _0024xGB(ProXiyouBossBattleResultInfo _1)
 	{
 		XiyouBossBattleResultInfo xiyouBossBattleResultInfo = new XiyouBossBattleResultInfo();
 		xiyouBossBattleResultInfo.GameRecordId = _1.GameRecordId;
 		xiyouBossBattleResultInfo.IsWin = _1.IsWin;
-		xiyouBossBattleResultInfo.Rewards.AddRange(_0024NVb(_1.Rewards));
+		xiyouBossBattleResultInfo.Rewards.AddRange(_0024sVb(_1.Rewards));
 		xiyouBossBattleResultInfo.BattleDamage = _1.BattleDamage;
 		xiyouBossBattleResultInfo.DamageRewards.AddRange(_1.DamageRewardId);
 		xiyouBossBattleResultInfo.AchievementIds.AddRange(_1.AchievementIds);
 		return xiyouBossBattleResultInfo;
 	}
 
-	public static ProXiyouBossBattleInfo _0024ugB(XiyouBossBattleInfo _1)
+	public static ProXiyouBossBattleInfo _0024XGB(XiyouBossBattleInfo _1)
 	{
 		return new ProXiyouBossBattleInfo
 		{
@@ -21098,12 +21098,12 @@ public static class PBTransformer
 		};
 	}
 
-	public static XiyouBossBattleInfo _0024UgB(ProXiyouBossBattleInfo _1)
+	public static XiyouBossBattleInfo _0024yGB(ProXiyouBossBattleInfo _1)
 	{
 		return new XiyouBossBattleInfo(_1.Id, _1.DamageMax);
 	}
 
-	public static ProXiyouBossInfo _0024vgB(XiyouBossInfo _1)
+	public static ProXiyouBossInfo _0024YGB(XiyouBossInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -21113,13 +21113,13 @@ public static class PBTransformer
 		proXiyouBossInfo.UnlockTime = _1.UnlockTime.Ticks;
 		foreach (XiyouBossBattleInfo value in _1.BossBattleInfos.Values)
 		{
-			ProXiyouBossBattleInfo item = _0024ugB(value);
+			ProXiyouBossBattleInfo item = _0024XGB(value);
 			proXiyouBossInfo.BossBattleInfos.Add(item);
 		}
 		return proXiyouBossInfo;
 	}
 
-	public static XiyouBossInfo _0024VgB(ProXiyouBossInfo _1)
+	public static XiyouBossInfo _0024zGB(ProXiyouBossInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -21129,38 +21129,38 @@ public static class PBTransformer
 		xiyouBossInfo.UnlockTime = new DateTime(_1.UnlockTime);
 		foreach (ProXiyouBossBattleInfo bossBattleInfo in _1.BossBattleInfos)
 		{
-			XiyouBossBattleInfo xiyouBossBattleInfo = _0024UgB(bossBattleInfo);
+			XiyouBossBattleInfo xiyouBossBattleInfo = _0024yGB(bossBattleInfo);
 			xiyouBossInfo.BossBattleInfos.set_Item(xiyouBossBattleInfo.Id, xiyouBossBattleInfo);
 		}
 		return xiyouBossInfo;
 	}
 
-	public static ProXiyouGameRecordSaveInfo _0024wgB(XiyouGameRecordInfo _1)
+	public static ProXiyouGameRecordSaveInfo _0024ZGB(XiyouGameRecordInfo _1)
 	{
 		ProXiyouGameRecordSaveInfo proXiyouGameRecordSaveInfo = new ProXiyouGameRecordSaveInfo();
 		proXiyouGameRecordSaveInfo.DifficultyConfId = _1.DifficultyConfId;
 		proXiyouGameRecordSaveInfo.GameConfId = _1.GameConfId;
-		proXiyouGameRecordSaveInfo.CardGroup = _0024cEB(_1.CardGroupInfo);
+		proXiyouGameRecordSaveInfo.CardGroup = _0024PEB(_1.CardGroupInfo);
 		foreach (XiyouRelicInfo relicInfo in _1.RelicInfos)
 		{
-			proXiyouGameRecordSaveInfo.RelicInfos.Add(_0024xgB(relicInfo));
+			proXiyouGameRecordSaveInfo.RelicInfos.Add(_0024AhB(relicInfo));
 		}
 		return proXiyouGameRecordSaveInfo;
 	}
 
-	public static XiyouGameRecordInfo _0024WgB(ProXiyouGameRecordSaveInfo _1)
+	public static XiyouGameRecordInfo _0024ahB(ProXiyouGameRecordSaveInfo _1)
 	{
-		XiyouGameRecordInfo xiyouGameRecordInfo = new XiyouGameRecordInfo(_0024BEB(_1.CardGroup));
+		XiyouGameRecordInfo xiyouGameRecordInfo = new XiyouGameRecordInfo(_0024pEB(_1.CardGroup));
 		xiyouGameRecordInfo.DifficultyConfId = _1.DifficultyConfId;
 		xiyouGameRecordInfo.GameConfId = _1.GameConfId;
 		foreach (ProXiyouRelicInfo relicInfo in _1.RelicInfos)
 		{
-			xiyouGameRecordInfo.RelicInfos.Add(_0024XgB(relicInfo));
+			xiyouGameRecordInfo.RelicInfos.Add(_0024bhB(relicInfo));
 		}
 		return xiyouGameRecordInfo;
 	}
 
-	public static ProXiyouRelicInfo _0024xgB(XiyouRelicInfo _1)
+	public static ProXiyouRelicInfo _0024AhB(XiyouRelicInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -21173,7 +21173,7 @@ public static class PBTransformer
 		return proXiyouRelicInfo;
 	}
 
-	public static XiyouRelicInfo _0024XgB(ProXiyouRelicInfo _1)
+	public static XiyouRelicInfo _0024bhB(ProXiyouRelicInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -21184,7 +21184,7 @@ public static class PBTransformer
 		return xiyouRelicInfo;
 	}
 
-	public static XiyouGlobalInfo _0024ygB(ProXiyouGlobalInfo _1)
+	public static XiyouGlobalInfo _0024BhB(ProXiyouGlobalInfo _1)
 	{
 		XiyouGlobalInfo xiyouGlobalInfo = new XiyouGlobalInfo();
 		xiyouGlobalInfo.GameConfId = _1.GameConfId;
@@ -21195,7 +21195,7 @@ public static class PBTransformer
 		return xiyouGlobalInfo;
 	}
 
-	public static ProXiyouGlobalInfo _0024YgB(XiyouGlobalInfo _1)
+	public static ProXiyouGlobalInfo _0024chB(XiyouGlobalInfo _1)
 	{
 		ProXiyouGlobalInfo proXiyouGlobalInfo = new ProXiyouGlobalInfo();
 		proXiyouGlobalInfo.GameConfId = _1.GameConfId;
@@ -21206,7 +21206,7 @@ public static class PBTransformer
 		return proXiyouGlobalInfo;
 	}
 
-	public static ProYunShanEntryInfo _0024zgB(YunShanEntryInfo _1)
+	public static ProYunShanEntryInfo _0024ChB(YunShanEntryInfo _1)
 	{
 		ProYunShanEntryInfo proYunShanEntryInfo = new ProYunShanEntryInfo();
 		proYunShanEntryInfo.Id = _1.Id;
@@ -21216,20 +21216,20 @@ public static class PBTransformer
 		proYunShanEntryInfo.ReceivedRewardAreas.AddRange(_1.ReceivedRewardAreas);
 		foreach (KeyValuePair<int, YunShanActorInfo> actor in _1.Actors)
 		{
-			proYunShanEntryInfo.Actors.Add(_0024aGB(actor.Value));
+			proYunShanEntryInfo.Actors.Add(_0024DhB(actor.Value));
 		}
 		foreach (KeyValuePair<int, YunShanGuardInfo> guard in _1.Guards)
 		{
-			proYunShanEntryInfo.Guards.Add(_0024bGB(guard.Value));
+			proYunShanEntryInfo.Guards.Add(_0024EhB(guard.Value));
 		}
 		proYunShanEntryInfo.FinishedEvents.AddRange(_1.FinishedEvents);
 		proYunShanEntryInfo.FinishedRepeats.AddRange(_1.FinishedRepeats);
-		proYunShanEntryInfo.RefineDemonInfo = _0024eGB(_1.RefineDemonInfo);
-		proYunShanEntryInfo.ClientData = _0024gGB(_1.ClientData);
+		proYunShanEntryInfo.RefineDemonInfo = _0024HhB(_1.RefineDemonInfo);
+		proYunShanEntryInfo.ClientData = _0024JhB(_1.ClientData);
 		return proYunShanEntryInfo;
 	}
 
-	public static YunShanEntryInfo _0024ZgB(ProYunShanEntryInfo _1)
+	public static YunShanEntryInfo _0024dhB(ProYunShanEntryInfo _1)
 	{
 		YunShanEntryInfo yunShanEntryInfo = new YunShanEntryInfo();
 		yunShanEntryInfo.Id = _1.Id;
@@ -21242,12 +21242,12 @@ public static class PBTransformer
 		}
 		foreach (ProYunShanActorInfo actor in _1.Actors)
 		{
-			YunShanActorInfo yunShanActorInfo = _0024AGB(actor);
+			YunShanActorInfo yunShanActorInfo = _0024ehB(actor);
 			yunShanEntryInfo.Actors.Add(yunShanActorInfo.CharId, yunShanActorInfo);
 		}
 		foreach (ProYunShanGuardInfo guard in _1.Guards)
 		{
-			YunShanGuardInfo yunShanGuardInfo = _0024BGB(guard);
+			YunShanGuardInfo yunShanGuardInfo = _0024fhB(guard);
 			yunShanEntryInfo.Guards.Add(yunShanGuardInfo.InstanceId, yunShanGuardInfo);
 		}
 		foreach (int finishedEvent in _1.FinishedEvents)
@@ -21260,38 +21260,38 @@ public static class PBTransformer
 		}
 		if (_1.RefineDemonInfo != null)
 		{
-			yunShanEntryInfo.RefineDemonInfo = _0024EGB(_1.RefineDemonInfo);
+			yunShanEntryInfo.RefineDemonInfo = _0024ihB(_1.RefineDemonInfo);
 		}
 		if (_1.ClientData != null)
 		{
-			yunShanEntryInfo.ClientData = _0024GGB(_1.ClientData);
+			yunShanEntryInfo.ClientData = _0024khB(_1.ClientData);
 		}
 		return yunShanEntryInfo;
 	}
 
-	public static ProYunShanActorInfo _0024aGB(YunShanActorInfo _1)
+	public static ProYunShanActorInfo _0024DhB(YunShanActorInfo _1)
 	{
 		ProYunShanActorInfo proYunShanActorInfo = new ProYunShanActorInfo();
 		proYunShanActorInfo.CharId = _1.CharId;
 		proYunShanActorInfo.CanUse = _1.CanUse;
 		proYunShanActorInfo.Skills.AddRange(_1.Skills);
 		proYunShanActorInfo.PassiveSkills.AddRange(_1.PassiveSkills);
-		proYunShanActorInfo.Guards.AddRange(_1._0024snb());
+		proYunShanActorInfo.Guards.AddRange(_1._0024Vnb());
 		return proYunShanActorInfo;
 	}
 
-	public static YunShanActorInfo _0024AGB(ProYunShanActorInfo _1)
+	public static YunShanActorInfo _0024ehB(ProYunShanActorInfo _1)
 	{
 		YunShanActorInfo yunShanActorInfo = new YunShanActorInfo();
 		yunShanActorInfo.CharId = _1.CharId;
 		yunShanActorInfo.CanUse = _1.CanUse;
 		yunShanActorInfo.Skills.AddRange(_1.Skills);
 		yunShanActorInfo.PassiveSkills.AddRange(_1.PassiveSkills);
-		yunShanActorInfo._0024Rnb(_1.Guards);
+		yunShanActorInfo._0024vnb(_1.Guards);
 		return yunShanActorInfo;
 	}
 
-	public static ProYunShanGuardInfo _0024bGB(YunShanGuardInfo _1)
+	public static ProYunShanGuardInfo _0024EhB(YunShanGuardInfo _1)
 	{
 		return new ProYunShanGuardInfo
 		{
@@ -21300,7 +21300,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static YunShanGuardInfo _0024BGB(ProYunShanGuardInfo _1)
+	public static YunShanGuardInfo _0024fhB(ProYunShanGuardInfo _1)
 	{
 		return new YunShanGuardInfo
 		{
@@ -21309,25 +21309,25 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProYunShanEventBattleParam _0024cGB(YunShanEventBattleParam _1)
+	public static ProYunShanEventBattleParam _0024FhB(YunShanEventBattleParam _1)
 	{
 		return new ProYunShanEventBattleParam
 		{
-			Record = _0024YVb(_1.Record),
-			StatisticsInfo = _0024CWb(_1.StatisticsInfo)
+			Record = _0024dwb(_1.Record),
+			StatisticsInfo = _0024iWb(_1.StatisticsInfo)
 		};
 	}
 
-	public static YunShanEventBattleParam _0024CGB(ProYunShanEventBattleParam _1)
+	public static YunShanEventBattleParam _0024ghB(ProYunShanEventBattleParam _1)
 	{
 		return new YunShanEventBattleParam
 		{
-			Record = _0024yVb(_1.Record),
-			StatisticsInfo = _0024cWb(_1.StatisticsInfo)
+			Record = _0024Cwb(_1.Record),
+			StatisticsInfo = _0024HWb(_1.StatisticsInfo)
 		};
 	}
 
-	public static ProYunShanEventBattleResult _0024dGB(YunShanEventBattleResult _1)
+	public static ProYunShanEventBattleResult _0024GhB(YunShanEventBattleResult _1)
 	{
 		return new ProYunShanEventBattleResult
 		{
@@ -21335,7 +21335,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static YunShanEventBattleResult _0024DGB(ProYunShanEventBattleResult _1)
+	public static YunShanEventBattleResult _0024hhB(ProYunShanEventBattleResult _1)
 	{
 		return new YunShanEventBattleResult
 		{
@@ -21343,7 +21343,7 @@ public static class PBTransformer
 		};
 	}
 
-	public static ProYunShanRefineDemonInfo _0024eGB(YunShanRefineDemonInfo _1)
+	public static ProYunShanRefineDemonInfo _0024HhB(YunShanRefineDemonInfo _1)
 	{
 		ProYunShanRefineDemonInfo proYunShanRefineDemonInfo = new ProYunShanRefineDemonInfo();
 		proYunShanRefineDemonInfo.BestRecordScore = _1.BestRecordScore;
@@ -21357,7 +21357,7 @@ public static class PBTransformer
 		return proYunShanRefineDemonInfo;
 	}
 
-	public static YunShanRefineDemonInfo _0024EGB(ProYunShanRefineDemonInfo _1)
+	public static YunShanRefineDemonInfo _0024ihB(ProYunShanRefineDemonInfo _1)
 	{
 		YunShanRefineDemonInfo yunShanRefineDemonInfo = new YunShanRefineDemonInfo();
 		yunShanRefineDemonInfo.BestRecordScore = _1.BestRecordScore;
@@ -21371,7 +21371,7 @@ public static class PBTransformer
 		return yunShanRefineDemonInfo;
 	}
 
-	public static ProYunShanRefineDemonSingleGameStatistic _0024fGB(YunShanRefineDemonSingleGameStatistic _1)
+	public static ProYunShanRefineDemonSingleGameStatistic _0024IhB(YunShanRefineDemonSingleGameStatistic _1)
 	{
 		if (_1 == null)
 		{
@@ -21388,7 +21388,7 @@ public static class PBTransformer
 		return proYunShanRefineDemonSingleGameStatistic;
 	}
 
-	public static YunShanRefineDemonSingleGameStatistic _0024FGB(ProYunShanRefineDemonSingleGameStatistic _1)
+	public static YunShanRefineDemonSingleGameStatistic _0024jhB(ProYunShanRefineDemonSingleGameStatistic _1)
 	{
 		if (_1 == null)
 		{
@@ -21405,7 +21405,7 @@ public static class PBTransformer
 		return yunShanRefineDemonSingleGameStatistic;
 	}
 
-	public static ProYunShanClientData _0024gGB(YunShanClientData _1)
+	public static ProYunShanClientData _0024JhB(YunShanClientData _1)
 	{
 		ProYunShanClientData proYunShanClientData = new ProYunShanClientData();
 		proYunShanClientData.TeamLevel = _1.TeamLevel;
@@ -21414,7 +21414,7 @@ public static class PBTransformer
 		return proYunShanClientData;
 	}
 
-	public static YunShanClientData _0024GGB(ProYunShanClientData _1)
+	public static YunShanClientData _0024khB(ProYunShanClientData _1)
 	{
 		if (_1 == null)
 		{

@@ -79,7 +79,7 @@ public class ArenaResultUIController : BattleResultProcessUIController
 		m_fillCtrl.funcOnGetMaxValue = OnGetMaxValue;
 		m_fillCtrl.actionOnIdChanged = OnLevelChanged;
 		m_fillCtrl.actionOnEnd = OnExpChangeEnd;
-		ArenaPlayerInfo arenaPlayerInfo = GameStaticVar.gamePlayer._0024KBD();
+		ArenaPlayerInfo arenaPlayerInfo = GameStaticVar.gamePlayer._0024jGD();
 		if (arenaPlayerInfo != null)
 		{
 			m_seasonId = arenaPlayerInfo.Season;
@@ -137,11 +137,11 @@ public class ArenaResultUIController : BattleResultProcessUIController
 	{
 		m_canClickBtn = true;
 		m_preLevel = _1.preArenaLevel;
-		m_postLevel = GameStaticVar.gamePlayer._0024gOd();
-		m_remainTimeText.text = ArenaHelper._0024FDb(m_seasonId);
+		m_postLevel = GameStaticVar.gamePlayer._0024ktd();
+		m_remainTimeText.text = ArenaHelper._0024hDb(m_seasonId);
 		SetLevel(m_preLevelIcon, m_preLevelText, m_seasonId, m_preLevel);
-		m_fillCtrl.Ready(m_preLevel, _1.preArenaExp, m_postLevel, GameStaticVar.gamePlayer._0024fOd(), LevelExpUtility.GetMaxArenaLevel(m_seasonId));
-		int num = GameStaticVar.gamePlayer._0024eOd() - _1.preVictoryPoint;
+		m_fillCtrl.Ready(m_preLevel, _1.preArenaExp, m_postLevel, GameStaticVar.gamePlayer._0024jtd(), LevelExpUtility.GetMaxArenaLevel(m_seasonId));
+		int num = GameStaticVar.gamePlayer._0024itd() - _1.preVictoryPoint;
 		m_winPointAddText.text = ((num >= 0) ? ("+" + num) : num.ToString());
 		int num2 = _1.reputationValue - _1.preReputationValue;
 		string text;
@@ -194,7 +194,7 @@ public class ArenaResultUIController : BattleResultProcessUIController
 		}
 		if (configDataArenaSeasonLevelInfo != null)
 		{
-			_1.text = ConfigDataUtils._0024kGb(configDataArenaSeasonLevelInfo.LevelTextStrKey);
+			_1.text = ConfigDataUtils._0024MGb(configDataArenaSeasonLevelInfo.LevelTextStrKey);
 			_1.sprite = AssetUtility.GetSprite(configDataArenaSeasonLevelInfo.Icon);
 		}
 		else

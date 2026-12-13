@@ -64,7 +64,7 @@ public class NewCharacterManager
 			m_newCharacterPass.EnableBrightenEffect = m_birghtenEffectEnable;
 			m_newCharacterPass.UpdateBrightenQualityMode = m_brightenEffectQualityMode;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Character_Materail_Change, SetDataDirty);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Character_Materail_Change, SetDataDirty);
 	}
 
 	public void AddActor(int _1, ActorBase _1)
@@ -154,6 +154,6 @@ public class NewCharacterManager
 	{
 		m_actorDict.Clear();
 		m_newCharacterPass = null;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Character_Materail_Change, SetDataDirty);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Character_Materail_Change, SetDataDirty);
 	}
 }

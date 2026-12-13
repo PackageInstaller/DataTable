@@ -276,7 +276,7 @@ public sealed class ConfigDataGroundBufInfo : IMessage<ConfigDataGroundBufInfo>,
 		}
 	}
 
-	public string NameDesc => ConfigDataUtils._0024kGb(NameDescStrKey);
+	public string NameDesc => ConfigDataUtils._0024MGb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDescStrKey
@@ -291,7 +291,7 @@ public sealed class ConfigDataGroundBufInfo : IMessage<ConfigDataGroundBufInfo>,
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024kGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGroundBufInfo()

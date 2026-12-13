@@ -152,7 +152,7 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 	private void OnEventCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
 	{
 		m_mainCtrl.m_detailCtrl.RefreshView();
-		if (m_playerContext.GamePlayer._0024ahD(_1) is StaticActor staticActor)
+		if (m_playerContext.GamePlayer._0024qmD(_1) is StaticActor staticActor)
 		{
 			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true));
 		}
@@ -164,7 +164,7 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 		{
 			SaveIntent();
 			Pause();
-			SoulInsertUITask.StartTask(_1._0024fid(), 0, m_currIntent, false);
+			SoulInsertUITask.StartTask(_1._0024HMd(), 0, m_currIntent, false);
 		}
 	}
 
@@ -172,12 +172,12 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment))
 		{
-			CharacterEquipInfo characterEquipInfo = _1._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass);
+			CharacterEquipInfo characterEquipInfo = _1._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass);
 			if (characterEquipInfo != null)
 			{
 				SaveIntent();
 				Pause();
-				CharacterEquipForgeUITask.StartTask(_1._0024QeC(), characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, false);
+				CharacterEquipForgeUITask.StartTask(_1._0024MIC(), characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, false);
 			}
 		}
 	}
@@ -201,9 +201,9 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 	private void InitHeroListInfo()
 	{
 		m_unlockedList.Clear();
-		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AhD())
+		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
 		{
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024QeC()) != null)
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024MIC()) != null)
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_unlockedList.Add(item);

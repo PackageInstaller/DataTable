@@ -9,37 +9,37 @@ public class TearlessGateBufMonsterBattleAssist : TearlessGateBufBase
 	{
 	}
 
-	public bool _0024hkc(TearlessGateMonster _1)
+	public bool _0024GMc(TearlessGateMonster _1)
 	{
-		if (!_0024sIe())
+		if (!_0024epe())
 		{
 			return false;
 		}
-		int num = _0024ikc();
-		Grid2D grid2D = _1._0024Kie();
-		Grid2D grid2D2 = _0024akc();
+		int num = _0024HMc();
+		Grid2D grid2D = _1._0024Woe();
+		Grid2D grid2D2 = _0024Zmc();
 		return num switch
 		{
-			1 => Grid2D._0024ZEb(grid2D, grid2D2), 
-			2 => Grid2D._0024afb(grid2D, grid2D2), 
+			1 => Grid2D._0024bfb(grid2D, grid2D2), 
+			2 => Grid2D._0024Bfb(grid2D, grid2D2), 
 			3 => true, 
-			4 => _1._0024cKc().MonsterId == _0024Ikc(), 
-			5 => ConfigDataLoader.Instance.GetConfigDataTearlessGateMonsterGroupInfo(_0024Ikc())?.BattleEvents.Contains(_1._0024cKc().MonsterId) ?? false, 
+			4 => _1._0024Bnc().MonsterId == _0024iMc(), 
+			5 => ConfigDataLoader.Instance.GetConfigDataTearlessGateMonsterGroupInfo(_0024iMc())?.BattleEvents.Contains(_1._0024Bnc().MonsterId) ?? false, 
 			_ => false, 
 		};
 	}
 
-	public int _0024Hkc()
+	public int _0024hMc()
 	{
 		return Config.P1;
 	}
 
-	private int _0024ikc()
+	private int _0024HMc()
 	{
 		return Config.P2;
 	}
 
-	private int _0024Ikc()
+	private int _0024iMc()
 	{
 		return Config.P3;
 	}

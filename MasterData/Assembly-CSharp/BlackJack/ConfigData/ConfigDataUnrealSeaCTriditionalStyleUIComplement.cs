@@ -104,7 +104,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 		}
 	}
 
-	public string MapPointName => ConfigDataUtils._0024kGb(MapPointNameStrKey);
+	public string MapPointName => ConfigDataUtils._0024MGb(MapPointNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string StroyDescStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 		}
 	}
 
-	public string StroyDesc => ConfigDataUtils._0024kGb(StroyDescStrKey);
+	public string StroyDesc => ConfigDataUtils._0024MGb(StroyDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaCTriditionalStyleUIComplement()

@@ -157,15 +157,15 @@ public class ULRCollectCharacterUIController : UIControllerBase
 		UpdateLevelList();
 		ConfigDataULRBoxStoryInfo configDataULRBoxStoryInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxStoryInfo(_1);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(configDataUnrealSeaSetting.ActivityID);
-		m_reviewObj.SetActiveSafely(iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()));
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
+		m_reviewObj.SetActiveSafely(iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()));
 		m_image.sprite = AssetUtility.GetSprite(configDataULRBoxStoryInfo.Asset);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataULRBoxStoryInfo.CharId);
 		if (configDataCharacterInfo != null)
 		{
 			m_gaidenImage.sprite = UIUtility.GetHeadIconWithSkin(configDataCharacterInfo.ID);
 			m_acticityNameText.SetTextSafely(configDataUnrealSeaSetting.Name);
-			m_gaidenText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ULRGaidenTip), configDataCharacterInfo.Name));
+			m_gaidenText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ULRGaidenTip), configDataCharacterInfo.Name));
 		}
 	}
 

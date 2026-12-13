@@ -25,7 +25,7 @@ public class PeakArenaDrawPlayerInfo
 		battleShowIcon = _1.BattleShowIcon;
 		level = _1.Level;
 		name = _1.Name;
-		isWin = _1._0024Zeb(userId);
+		isWin = _1._0024bEb(userId);
 		damage = _1;
 	}
 }

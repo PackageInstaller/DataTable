@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompSceneActionHandler4CTriditionalStyle(IBattleCompOwner _1) : BattleCompSceneActionHandler(_1)
 {
-	private readonly List<ExploreLevelUpEvent> _0024cU = new List<ExploreLevelUpEvent>();
+	private readonly List<ExploreLevelUpEvent> _0024FU = new List<ExploreLevelUpEvent>();
 
-	private IBattleCompChoose _0024CU;
+	private IBattleCompChoose _0024gU;
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		_0024CU = m_owner._0024wyC();
+		_0024gU = m_owner._0024yCd();
 		if (m_compSelectBuf == null)
 		{
 			return false;
@@ -22,45 +22,45 @@ public class BattleCompSceneActionHandler4CTriditionalStyle(IBattleCompOwner _1)
 		return true;
 	}
 
-	public override bool _0024SwC()
+	public override bool _0024UAd()
 	{
-		if (base._0024SwC())
+		if (base._0024UAd())
 		{
 			return true;
 		}
-		return _0024cU.Count > 0;
+		return _0024FU.Count > 0;
 	}
 
-	public override bool _0024twC()
+	public override bool _0024vAd()
 	{
 		if (m_isBlock)
 		{
 			return true;
 		}
-		if (_0024cU.Count > 0)
+		if (_0024FU.Count > 0)
 		{
-			ExploreLevelUpEvent levelUpEvent = _0024cU.get_Item(0);
-			_0024cU.RemoveAt(0);
-			if (m_compSelectBuf._0024Ncd(levelUpEvent))
+			ExploreLevelUpEvent levelUpEvent = _0024FU.get_Item(0);
+			_0024FU.RemoveAt(0);
+			if (m_compSelectBuf._0024PGd(levelUpEvent))
 			{
-				m_compProcessQueue._0024HAb(levelUpEvent.m_level, levelUpEvent.m_isLevelUp, levelUpEvent.m_bufList);
-				m_compProcessQueue._0024AZc();
+				m_compProcessQueue._0024jAb(levelUpEvent.m_level, levelUpEvent.m_isLevelUp, levelUpEvent.m_bufList);
+				m_compProcessQueue._0024WDC();
 				m_isBlock = true;
-				_0024CU._0024Ebd((int num2, int num) =>
+				_0024gU._0024GFd((int num2, int num) =>
 				{
-					_0024uRA(num, ChooseType.CTriditionalStyle_Buf);
-					_0024tTA(levelUpEvent, num);
+					_0024wRA(num, ChooseType.CTriditionalStyle_Buf);
+					_0024UTA(levelUpEvent, num);
 					m_isBlock = false;
 					return true;
 				});
-				_0024URA();
+				_0024WRA();
 				return true;
 			}
 		}
-		return base._0024twC();
+		return base._0024vAd();
 	}
 
-	public void _0024STA(int _1, bool _1, List<int> _1)
+	public void _0024uTA(int _1, bool _1, List<int> _1)
 	{
 		ExploreLevelUpEvent exploreLevelUpEvent = new ExploreLevelUpEvent
 		{
@@ -68,16 +68,16 @@ public class BattleCompSceneActionHandler4CTriditionalStyle(IBattleCompOwner _1)
 			m_isLevelUp = _1
 		};
 		exploreLevelUpEvent.m_bufGroupList.AddRange(_1);
-		_0024cU.Add(exploreLevelUpEvent);
+		_0024FU.Add(exploreLevelUpEvent);
 	}
 
-	private void _0024tTA(ExploreLevelUpEvent _1, int _1)
+	private void _0024UTA(ExploreLevelUpEvent _1, int _1)
 	{
-		DebugUtility._0024Odb("SelectBufIndex, level:{0}, index:{1}, count:{2}", _1.m_level, _1, _1.m_bufList.Count);
+		DebugUtility._0024qdb("SelectBufIndex, level:{0}, index:{1}, count:{2}", _1.m_level, _1, _1.m_bufList.Count);
 		if (_1 < _1.m_bufList.Count)
 		{
 			int num = _1.m_bufList.get_Item(_1);
-			m_compSelectBuf._0024Mcd(num);
+			m_compSelectBuf._0024OGd(num);
 		}
 	}
 }

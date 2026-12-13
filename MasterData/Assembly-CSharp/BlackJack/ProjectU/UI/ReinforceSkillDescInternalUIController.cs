@@ -113,12 +113,12 @@ public class ReinforceSkillDescInternalUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
 		SkillFormType skillFormType = configDataSkillInfo.GridSelectFormType;
 		SkillFormType skillFormType2 = configDataSkillInfo.CastAreaFormType;
 		Color color = m_skillSelectRangeText.color;
 		Color color2 = m_skillRangeText.color;
-		SkillFormType skillFormType3 = actorSkillBase._0024fEA();
+		SkillFormType skillFormType3 = actorSkillBase._0024dEA();
 		if (skillFormType != skillFormType3)
 		{
 			if (skillFormType3 > skillFormType)
@@ -131,9 +131,9 @@ public class ReinforceSkillDescInternalUIController : UIControllerBase
 			}
 			skillFormType = skillFormType3;
 		}
-		if (!actorSkillBase._0024dCA())
+		if (!actorSkillBase._0024ACA())
 		{
-			int num = (int)(long)actorSkillBase._0024SdA();
+			int num = (int)(long)actorSkillBase._0024qdA();
 			SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num);
 			if (skillFormType2 != effectFormByAdditionalRange)
 			{
@@ -164,7 +164,7 @@ public class ReinforceSkillDescInternalUIController : UIControllerBase
 			{
 				flag = true;
 				string text = (_1 ? item.Value.BossSkillSelectRangeStrKey : item.Value.SkillSelectRangeStrKey);
-				m_skillSelectRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(text), _1);
+				m_skillSelectRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text), _1);
 				if (flag2)
 				{
 					break;
@@ -174,7 +174,7 @@ public class ReinforceSkillDescInternalUIController : UIControllerBase
 			{
 				flag2 = true;
 				string text2 = (_1 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
-				m_skillRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(text2), _1);
+				m_skillRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text2), _1);
 				if (flag)
 				{
 					break;

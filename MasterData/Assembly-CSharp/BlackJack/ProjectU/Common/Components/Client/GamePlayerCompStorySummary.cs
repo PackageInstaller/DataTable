@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompStorySummary : GamePlayerCompStorySummaryBase, IGamePlayerCompStorySummary, IGamePlayerCompStorySummaryBase, IGamePlayerComp, IGamePlayerStorySummaryBase, IGamePlayerStorySummary
 {
-	private IStorySummaryDataContainer _0024Vdb;
+	private IStorySummaryDataContainer _0024sfb;
 
 	public GamePlayerCompStorySummary(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -19,42 +19,42 @@ public sealed class GamePlayerCompStorySummary : GamePlayerCompStorySummaryBase,
 		{
 			return false;
 		}
-		_0024Vdb = _0024kPB()._0024qmd() as IStorySummaryDataContainer;
+		_0024sfb = _0024fQB()._0024tQd() as IStorySummaryDataContainer;
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
-		_0024NIB();
+		_0024ZjB();
 		return true;
 	}
 
-	public List<StorySummarySpecialItemInfo> _0024mXd(int _1)
+	public List<StorySummarySpecialItemInfo> _0024wcD(int _1)
 	{
 		List<StorySummarySpecialItemInfo> list = new List<StorySummarySpecialItemInfo>();
-		if (_0024Vdb._0024KaD().ItemInfos.TryGetValue(_1, out var value))
+		if (_0024sfb._0024ifD().ItemInfos.TryGetValue(_1, out var value))
 		{
 			list.AddRange(value.SpecialItemInfos.Values);
 		}
 		return list;
 	}
 
-	public void _0024MXd(int _1, out int _1, out int _1)
+	public void _0024WcD(int _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
-		StorySummaryEntryOfClientInfo storySummaryEntryOfClientInfo = _0024Vdb._0024KaD();
+		StorySummaryEntryOfClientInfo storySummaryEntryOfClientInfo = _0024sfb._0024ifD();
 		if (storySummaryEntryOfClientInfo.FlatCataLogs.TryGetValue(_1, out var value))
 		{
-			_0024nIB(storySummaryEntryOfClientInfo, value, out _1, out _1, 1);
+			_0024zjB(storySummaryEntryOfClientInfo, value, out _1, out _1, 1);
 		}
 	}
 
-	private void _0024nIB(StorySummaryEntryOfClientInfo _1, StorySummaryCataLogOfClientInfo _1, out int _1, out int _1, int _1)
+	private void _0024zjB(StorySummaryEntryOfClientInfo _1, StorySummaryCataLogOfClientInfo _1, out int _1, out int _1, int _1)
 	{
 		_1 = 0;
 		_1 = 0;
@@ -72,20 +72,20 @@ public sealed class GamePlayerCompStorySummary : GamePlayerCompStorySummaryBase,
 		}
 		foreach (StorySummaryCataLogOfClientInfo child in _1.Children)
 		{
-			_0024nIB(_1, child, out var _2, out var _3, _1 + 1);
+			_0024zjB(_1, child, out var _2, out var _3, _1 + 1);
 			_1 += _2;
 			_1 += _3;
 		}
 	}
 
-	public void _0024nXd(int _1, int _1)
+	public void _0024xcD(int _1, int _1)
 	{
-		_0024mGc(_1, _1);
+		_0024Ljc(_1, _1);
 	}
 
-	private void _0024NIB()
+	private void _0024ZjB()
 	{
-		StorySummaryEntryOfClientInfo storySummaryEntryOfClientInfo = _0024Vdb._0024KaD();
+		StorySummaryEntryOfClientInfo storySummaryEntryOfClientInfo = _0024sfb._0024ifD();
 		foreach (KeyValuePair<int, ConfigDataStorySumEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataStorySumEntryInfo())
 		{
 			foreach (int dirId in item.Value.DirIds)
@@ -93,13 +93,13 @@ public sealed class GamePlayerCompStorySummary : GamePlayerCompStorySummaryBase,
 				if (ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(dirId) != null)
 				{
 					StorySummaryCataLogOfClientInfo storySummaryCataLogOfClientInfo = new StorySummaryCataLogOfClientInfo(dirId);
-					_0024oIB(storySummaryEntryOfClientInfo, storySummaryCataLogOfClientInfo, 1);
+					_0024aJB(storySummaryEntryOfClientInfo, storySummaryCataLogOfClientInfo, 1);
 				}
 			}
 		}
 	}
 
-	private void _0024oIB(StorySummaryEntryOfClientInfo _1, StorySummaryCataLogOfClientInfo _1, int _1)
+	private void _0024aJB(StorySummaryEntryOfClientInfo _1, StorySummaryCataLogOfClientInfo _1, int _1)
 	{
 		if (_1 == null || _1 == null || _1 > 100)
 		{
@@ -112,7 +112,7 @@ public sealed class GamePlayerCompStorySummary : GamePlayerCompStorySummaryBase,
 			{
 				StorySummaryCataLogOfClientInfo storySummaryCataLogOfClientInfo = new StorySummaryCataLogOfClientInfo(childId);
 				_1.Children.Add(storySummaryCataLogOfClientInfo);
-				_0024oIB(_1, storySummaryCataLogOfClientInfo, _1 + 1);
+				_0024aJB(_1, storySummaryCataLogOfClientInfo, _1 + 1);
 			}
 		}
 	}

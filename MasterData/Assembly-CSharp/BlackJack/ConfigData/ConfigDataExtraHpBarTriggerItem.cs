@@ -117,7 +117,7 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 		}
 	}
 
-	public string DisplayInfo => ConfigDataUtils._0024kGb(DisplayInfoStrKey);
+	public string DisplayInfo => ConfigDataUtils._0024MGb(DisplayInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataExtraHpBarTriggerItem()

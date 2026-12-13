@@ -7,31 +7,31 @@ namespace BlackJack.ProjectU.Common;
 public abstract class GuildActivityInfo
 {
 	[CompilerGenerated]
-	private ulong _0024ZHA;
+	private ulong _0024CiA;
 
 	[CompilerGenerated]
-	private GuildActivityType _0024aiA;
+	private GuildActivityType _0024diA;
 
 	[CompilerGenerated]
-	private int _0024AiA;
+	private int _0024DiA;
 
 	[CompilerGenerated]
-	private DateTime _0024biA;
+	private DateTime _0024eiA;
 
 	[CompilerGenerated]
-	private DateTime _0024BiA;
+	private DateTime _0024EiA;
 
 	public ulong InstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZHA;
+			return _0024CiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZHA = value;
+			_0024CiA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public abstract class GuildActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aiA;
+			return _0024diA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aiA = value;
+			_0024diA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public abstract class GuildActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AiA;
+			return _0024DiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AiA = value;
+			_0024DiA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public abstract class GuildActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024biA;
+			return _0024eiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024biA = value;
+			_0024eiA = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public abstract class GuildActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BiA;
+			return _0024EiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BiA = value;
+			_0024EiA = value;
 		}
 	}
 }

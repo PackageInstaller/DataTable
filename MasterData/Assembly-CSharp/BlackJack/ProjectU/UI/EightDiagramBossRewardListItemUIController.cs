@@ -43,7 +43,7 @@ public class EightDiagramBossRewardListItemUIController : UIControllerBase
 		m_levelInfo = _1;
 		if (m_levelNameText != null)
 		{
-			m_levelNameText.text = ConfigDataUtils._0024kGb(m_levelInfo.NameStrKey);
+			m_levelNameText.text = ConfigDataUtils._0024MGb(m_levelInfo.NameStrKey);
 		}
 		if (_1)
 		{
@@ -56,7 +56,7 @@ public class EightDiagramBossRewardListItemUIController : UIControllerBase
 	{
 		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.NormalDropId, out var );
 		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.HardDropId, out var _2);
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024xQd(m_levelInfo.ID);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_levelInfo.ID);
 		if (eightDiagramRewardInfo == null)
 		{
 			eightDiagramRewardInfo = new EightDiagramRewardInfo();
@@ -74,7 +74,7 @@ public class EightDiagramBossRewardListItemUIController : UIControllerBase
 
 	private void UpdateBossInfo()
 	{
-		m_bossLevelNameText.text = ConfigDataUtils._0024kGb(m_levelInfo.NameStrKey);
+		m_bossLevelNameText.text = ConfigDataUtils._0024MGb(m_levelInfo.NameStrKey);
 		string rewardBossImage = m_levelInfo.RewardBossImage;
 		if (!string.IsNullOrEmpty(rewardBossImage))
 		{

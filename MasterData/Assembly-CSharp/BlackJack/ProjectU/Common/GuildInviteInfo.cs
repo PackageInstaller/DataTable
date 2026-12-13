@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildInviteInfo
 {
 	[CompilerGenerated]
-	private ulong _0024AjA;
+	private ulong _0024DjA;
 
 	[CompilerGenerated]
-	private DateTime _0024bjA;
+	private DateTime _0024ejA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024AjA;
+			return _0024DjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AjA = value;
+			_0024DjA = value;
 		}
 	}
 
@@ -30,16 +30,16 @@ public class GuildInviteInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bjA;
+			return _0024ejA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bjA = value;
+			_0024ejA = value;
 		}
 	}
 
-	public bool _0024YIb(DateTime _1)
+	public bool _0024bjb(DateTime _1)
 	{
 		return _1 >= ExpiredTime;
 	}

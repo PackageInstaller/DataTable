@@ -127,7 +127,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 		}
 		if (m_uiParam.From == TravelLogUIFrom.Traveling)
 		{
-			m_playerContext.GamePlayer._0024skd(OnEventHomeTravelEventTextTimeEnd);
+			m_playerContext.GamePlayer._0024vOd(OnEventHomeTravelEventTextTimeEnd);
 		}
 	}
 
@@ -136,7 +136,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 		base.ClearAllContextAndRes();
 		if (m_uiParam.From == TravelLogUIFrom.Traveling)
 		{
-			m_playerContext.GamePlayer._0024Skd(OnEventHomeTravelEventTextTimeEnd);
+			m_playerContext.GamePlayer._0024VOd(OnEventHomeTravelEventTextTimeEnd);
 		}
 	}
 
@@ -190,21 +190,21 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 		{
 			return;
 		}
-		DateTime dateTime = m_playerContext.GamePlayer._0024Jpd();
+		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
 		if (travelInfo.IsTravelComplete(dateTime))
 		{
 			TravelUIUtility.ShowTip6();
 			return;
 		}
-		m_playerContext.GamePlayer._0024PwD(cityId, out var _2);
+		m_playerContext.GamePlayer._0024hBe(cityId, out var _2);
 		if (_2 != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
 		}
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc07);
-		string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc08);
-		string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc09);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc07);
+		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc08);
+		string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc09);
 		Action action = Withdraw;
 		MessageBox.Show(text, null, action, text2, text3);
 	}
@@ -222,7 +222,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 	{
 		m_uiParam = _1.GetClassParam<TravelLogUIParam>("data");
 		Log("from " + m_uiParam.From);
-		m_travelBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		m_timer = 0f;
 		m_refreshCityResReward = true;
 	}
@@ -269,7 +269,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 
 	public void RefreshSlider(HomeTravelInfo _1)
 	{
-		DateTime dateTime = m_playerContext.GamePlayer._0024Jpd();
+		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
 		float num = Mathf.Max(0f, (float)(_1.EndTime - _1.StartTime).TotalSeconds);
 		float num2 = Mathf.Clamp((float)(dateTime - _1.StartTime).TotalSeconds, 0f, num);
 		m_uiCtrl.AnimSlider(num, num2);
@@ -277,7 +277,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 
 	public void RefreshCityResReward(HomeTravelInfo _1)
 	{
-		DateTime dateTime = m_playerContext.GamePlayer._0024Jpd();
+		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
 		if (dateTime < _1.StartTime)
 		{
 			dateTime = _1.StartTime;
@@ -286,7 +286,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 		{
 			dateTime = _1.EndTime;
 		}
-		List<ItemInfo> list = m_playerContext.GamePlayer._0024uwD(_1: false, _1, dateTime);
+		List<ItemInfo> list = m_playerContext.GamePlayer._0024LBe(_1: false, _1, dateTime);
 		if (list.IsNullOrEmpty())
 		{
 			m_uiCtrl.m_txtResAmount.SetTextSafely(0);
@@ -323,7 +323,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 		if (travelInfo != null)
 		{
 			RefreshCityResReward(travelInfo);
-			if (travelInfo.IsTravelComplete(m_playerContext.GamePlayer._0024Jpd()))
+			if (travelInfo.IsTravelComplete(m_playerContext.GamePlayer._0024NTd()))
 			{
 				m_refreshCityResReward = false;
 			}
@@ -379,7 +379,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 			Debug.LogError("不能撤回自定义游历时的队伍! " + travelInfo.CustomId);
 			return;
 		}
-		DateTime dateTime = m_playerContext.GamePlayer._0024Jpd();
+		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
 		if (travelInfo.IsTravelComplete(dateTime))
 		{
 			TravelUIUtility.ShowTip6();
@@ -405,7 +405,7 @@ public class TravelLogUITask(string _1) : UITask(typeof(TravelLogUITask).Name)
 							HistoryInfo = retTask.RespHistoryInfo,
 							AutoCompleteNext = false
 						});
-						Singleton<EventManager>.Instance._0024sNb(EventID.HomeTravel_RefreshCityMapByCityId, cityId);
+						Singleton<EventManager>.Instance._0024VNb(EventID.HomeTravel_RefreshCityMapByCityId, cityId);
 					});
 				}
 				else

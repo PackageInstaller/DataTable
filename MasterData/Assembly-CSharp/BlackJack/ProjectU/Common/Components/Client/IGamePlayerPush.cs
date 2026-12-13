@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerPush : IGamePlayerPushBase
 {
-	IEnumerable<SystemPushType> _0024Wud();
+	IEnumerable<SystemPushType> _0024Gzd();
 
-	bool _0024xud();
+	bool _0024hzd();
 
-	void _0024Xud();
+	void _0024Hzd();
 }

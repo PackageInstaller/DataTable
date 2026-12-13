@@ -91,7 +91,7 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		{
 			foreach (ILBOperationalActivityBase item in _1)
 			{
-				if (item._0024DCe() == num)
+				if (item._0024PIe() == num)
 				{
 					iLBOperationalActivityBase = item;
 					break;
@@ -114,7 +114,7 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 
 	public void UpdateInfo(ILBOperationalActivityBase _1)
 	{
-		ulong num = _1?._0024DCe() ?? 0;
+		ulong num = _1?._0024PIe() ?? 0;
 		int childCount = m_typeBtnParent.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
@@ -155,7 +155,7 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 	public void SetSelectState(ILBOperationalActivityBase _1)
 	{
 		m_lastSelectInfo = _1;
-		ulong item = _1?._0024DCe() ?? 0;
+		ulong item = _1?._0024PIe() ?? 0;
 		int childCount = m_typeBtnParent.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
@@ -219,9 +219,9 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		}
 		foreach (ILBOperationalActivityBase item in _1)
 		{
-			if (item != null && item._0024ECe() != null && !list.Contains(item._0024ECe().ActivityBigType))
+			if (item != null && item._0024QIe() != null && !list.Contains(item._0024QIe().ActivityBigType))
 			{
-				list.Add(item._0024ECe().ActivityBigType);
+				list.Add(item._0024QIe().ActivityBigType);
 			}
 		}
 		return list;
@@ -237,9 +237,9 @@ public class OPATBtnParentNewUIController : MonoBehaviour
 		for (int i = 0; i < _1.Count; i++)
 		{
 			ILBOperationalActivityBase iLBOperationalActivityBase = _1.get_Item(i);
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ECe() != null && iLBOperationalActivityBase._0024ECe().ActivityBigType == _1)
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024QIe() != null && iLBOperationalActivityBase._0024QIe().ActivityBigType == _1)
 			{
-				list.Add(iLBOperationalActivityBase._0024DCe());
+				list.Add(iLBOperationalActivityBase._0024PIe());
 			}
 		}
 		return list;

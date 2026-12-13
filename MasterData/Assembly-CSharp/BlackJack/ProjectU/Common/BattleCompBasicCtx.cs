@@ -358,22 +358,22 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		}
 		if (_1 != null && _1.Count > 0)
 		{
-			_0024rh();
+			_0024Rh();
 			if (_1.Count > _0024iF)
 			{
-				DebugUtility._0024Pdb("ctxParams.Count > CtxParamCountMax:{0}", _0024iF);
+				DebugUtility._0024rdb("ctxParams.Count > CtxParamCountMax:{0}", _0024iF);
 			}
 			for (int i = 0; i < _1.Count && i < _0024iF; i++)
 			{
 				m_ctxParams.set_Item(i, _1.get_Item(i));
 			}
 		}
-		_0024Rh();
+		_0024sh();
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
@@ -381,52 +381,52 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		{
 			m_random.SetSeed(new Fix64(m_beginInfo.m_randomSeed));
 		}
-		m_compCutscene = m_owner._0024qyC();
-		m_compFormationSetup = m_owner._0024PyC();
-		m_compProcessQueue = m_owner._0024oyC();
-		m_compFight = m_owner._0024RyC();
-		m_compReferee = m_owner._0024SyC();
-		m_compRecord = m_owner._0024tyC();
-		m_compRebuild = m_owner._0024vyC();
-		m_compBanPick = m_owner._0024zyC();
-		m_compStat = m_owner._0024XyC();
+		m_compCutscene = m_owner._0024sCd();
+		m_compFormationSetup = m_owner._0024RCd();
+		m_compProcessQueue = m_owner._0024qCd();
+		m_compFight = m_owner._0024TCd();
+		m_compReferee = m_owner._0024UCd();
+		m_compRecord = m_owner._0024vCd();
+		m_compRebuild = m_owner._0024xCd();
+		m_compBanPick = m_owner._0024bdd();
+		m_compStat = m_owner._0024ZCd();
 		return true;
 	}
 
-	public override void _0024gzc()
+	public override void _0024cDC()
 	{
-		base._0024gzc();
+		base._0024cDC();
 		m_state = BattleState.Started;
 	}
 
-	public override void _0024Gzc(uint _1)
+	public override void _0024CDC(uint _1)
 	{
-		if (!m_owner._0024wyC()._0024ebd())
+		if (!m_owner._0024yCd()._0024gFd())
 		{
-			_0024kh();
-			_0024mh();
+			_0024Kh();
+			_0024Mh();
 			switch (m_state)
 			{
 			case BattleState.Started:
-				_0024gh(_1);
-				break;
-			case BattleState.InPreCutscene:
 				_0024Gh(_1);
 				break;
-			case BattleState.InBanPick:
+			case BattleState.InPreCutscene:
 				_0024hh(_1);
 				break;
-			case BattleState.InFormationSetup:
-				_0024ih(_1);
+			case BattleState.InBanPick:
+				_0024Hh(_1);
 				break;
-			case BattleState.InFight:
+			case BattleState.InFormationSetup:
 				_0024Ih(_1);
 				break;
+			case BattleState.InFight:
+				_0024jh(_1);
+				break;
 			case BattleState.InPostCutscene:
-				_0024Jh(_1);
+				_0024kh(_1);
 				break;
 			case BattleState.AllPlayerReady:
-				_0024Hh(_1);
+				_0024ih(_1);
 				break;
 			case BattleState.None:
 			case BattleState.Ended:
@@ -435,58 +435,58 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		}
 	}
 
-	public ConfigDataBattleSceneInfo _0024hzc()
+	public ConfigDataBattleSceneInfo _0024dDC()
 	{
 		return m_confInfo;
 	}
 
-	public uint _0024Hzc()
+	public uint _0024DDC()
 	{
 		return m_curBattleTime;
 	}
 
-	public bool _0024izc()
+	public bool _0024eDC()
 	{
 		return m_state == BattleState.Ended;
 	}
 
-	public uint _0024Izc()
+	public uint _0024EDC()
 	{
 		return m_timeOutTolerance;
 	}
 
-	public int _0024jzc(int _1)
+	public int _0024fDC(int _1)
 	{
 		if (_0024GF)
 		{
 			return 0;
 		}
 		int num = (int)(long)m_random.Next((Fix64)_1);
-		_0024Fh(num);
+		_0024gh(num);
 		return num;
 	}
 
-	public int _0024Jzc()
+	public int _0024FDC()
 	{
 		return (int)(long)m_random.GetLastResult();
 	}
 
-	public int _0024kzc(int _1, int _1)
+	public int _0024gDC(int _1, int _1)
 	{
 		if (_0024GF)
 		{
 			return 0;
 		}
 		int num = m_random.Next(_1, _1);
-		_0024Fh(num);
+		_0024gh(num);
 		return num;
 	}
 
-	private void _0024Fh(int _1)
+	private void _0024gh(int _1)
 	{
 	}
 
-	public Func<int, int> _0024Kzc()
+	public Func<int, int> _0024GDC()
 	{
 		return (int num2) =>
 		{
@@ -495,17 +495,17 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 				return 0;
 			}
 			int num = (int)(long)m_random.Next((Fix64)num2);
-			_0024Fh(num);
+			_0024gh(num);
 			return num;
 		};
 	}
 
-	public string _0024lzc()
+	public string _0024hDC()
 	{
 		return $"--RAND :{m_random} RAND--\r\n";
 	}
 
-	public int _0024Lzc()
+	public int _0024HDC()
 	{
 		if (m_beginInfo == null)
 		{
@@ -514,32 +514,32 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		return m_beginInfo.m_randomSeed;
 	}
 
-	public void _0024mzc(int _1)
+	public void _0024iDC(int _1)
 	{
 		m_random.SetSeed((Fix64)_1);
 	}
 
-	public void _0024Mzc(bool _1)
+	public void _0024IDC(bool _1)
 	{
 		_0024GF = _1;
 	}
 
-	public bool _0024nzc()
+	public bool _0024jDC()
 	{
 		return _0024GF;
 	}
 
-	public int _0024Nzc()
+	public int _0024JDC()
 	{
 		return _0024HF;
 	}
 
-	protected void _0024gh(uint _1)
+	protected void _0024Gh(uint _1)
 	{
-		int num = _0024Mh();
-		if (!m_skipPreCutScene && num != 0 && !_0024Nh())
+		int num = _0024nh();
+		if (!m_skipPreCutScene && num != 0 && !_0024oh())
 		{
-			Battle4CutScene battle4CutScene = m_compCutscene._0024kTC(num);
+			Battle4CutScene battle4CutScene = m_compCutscene._0024MyC(num);
 			if (battle4CutScene != null)
 			{
 				m_state = BattleState.InPreCutscene;
@@ -547,96 +547,96 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 				{
 					_0024CF(battle4CutScene);
 				}
-				battle4CutScene._0024cyC();
+				battle4CutScene._0024eCd();
 			}
 			else
 			{
-				DebugUtility._0024Pdb($"PreCutscene is null sceneId:{num}");
+				DebugUtility._0024rdb($"PreCutscene is null sceneId:{num}");
 			}
 		}
 		else if (m_compBanPick != null)
 		{
-			m_compBanPick._0024FSC();
+			m_compBanPick._0024ixC();
 			m_state = BattleState.InBanPick;
 		}
 		else if (m_compFormationSetup is BattleCompFormationSetupPVPSouShenCard)
 		{
 			m_state = BattleState.AllPlayerReady;
-			DebugUtility._0024Odb("BattleCompBasicCtx change state to BattleState.AllPlayerReady");
+			DebugUtility._0024qdb("BattleCompBasicCtx change state to BattleState.AllPlayerReady");
 		}
 		else
 		{
-			m_compFormationSetup._0024pSC();
+			m_compFormationSetup._0024RxC();
 			m_state = BattleState.InFormationSetup;
-			DebugUtility._0024Odb("BattleCompBasicCtx change state to BattleState.InFormationSetup");
-		}
-	}
-
-	protected void _0024Gh(uint _1)
-	{
-		if (!m_compCutscene._0024JTC())
-		{
-			if (_0024dF != null)
-			{
-				_0024dF();
-			}
-			m_compProcessQueue._0024dZc(ProcessFactory._0024pZA<ActionProcessBlockBar>(ProcessType.ProcessType_BlockBar));
-			m_compProcessQueue._0024AZc();
-			if (m_compBanPick != null)
-			{
-				m_compBanPick._0024FSC();
-				m_state = BattleState.InBanPick;
-			}
-			else
-			{
-				m_compFormationSetup._0024pSC();
-				m_state = BattleState.InFormationSetup;
-			}
+			DebugUtility._0024qdb("BattleCompBasicCtx change state to BattleState.InFormationSetup");
 		}
 	}
 
 	protected void _0024hh(uint _1)
 	{
-		if (m_compBanPick._0024gSC())
+		if (!m_compCutscene._0024myC())
 		{
-			m_compFormationSetup._0024pSC();
-			m_state = BattleState.InFormationSetup;
+			if (_0024dF != null)
+			{
+				_0024dF();
+			}
+			m_compProcessQueue._0024YDC(ProcessFactory._0024QZA<ActionProcessBlockBar>(ProcessType.ProcessType_BlockBar));
+			m_compProcessQueue._0024WDC();
+			if (m_compBanPick != null)
+			{
+				m_compBanPick._0024ixC();
+				m_state = BattleState.InBanPick;
+			}
+			else
+			{
+				m_compFormationSetup._0024RxC();
+				m_state = BattleState.InFormationSetup;
+			}
 		}
 	}
 
 	protected void _0024Hh(uint _1)
 	{
-		if (m_compFormationSetup._0024TSC())
+		if (m_compBanPick._0024IxC())
 		{
-			m_compFormationSetup._0024pSC();
+			m_compFormationSetup._0024RxC();
 			m_state = BattleState.InFormationSetup;
-			DebugUtility._0024Odb("BattleCompBasicCtx change state to BattleState.InFormationSetup");
 		}
 	}
 
 	protected void _0024ih(uint _1)
 	{
-		if (m_compFormationSetup._0024CtC())
+		if (m_compFormationSetup._0024wxC())
 		{
-			m_compFight._0024eUC();
-			m_state = BattleState.InFight;
-			_0024hF = DateTime.Now;
-			DebugUtility._0024Odb("BattleCompBasicCtx change state to BattleState.InFight");
+			m_compFormationSetup._0024RxC();
+			m_state = BattleState.InFormationSetup;
+			DebugUtility._0024qdb("BattleCompBasicCtx change state to BattleState.InFormationSetup");
 		}
 	}
 
 	protected void _0024Ih(uint _1)
 	{
-		if (!m_compFight._0024EUC() || !m_compReferee._0024jVC())
+		if (m_compFormationSetup._0024fXC())
+		{
+			m_compFight._0024gzC();
+			m_state = BattleState.InFight;
+			_0024hF = DateTime.Now;
+			DebugUtility._0024qdb("BattleCompBasicCtx change state to BattleState.InFight");
+		}
+	}
+
+	protected void _0024jh(uint _1)
+	{
+		if (!m_compFight._0024GzC() || !m_compReferee._0024lad())
 		{
 			return;
 		}
-		if (m_compReferee._0024JVC() == BattleTeamType.TeamA)
+		if (m_compReferee._0024Lad() == BattleTeamType.TeamA)
 		{
-			int num = _0024nh();
-			if (num != 0 && !_0024oh())
+			int num = _0024Nh();
+			if (num != 0 && !_0024Oh())
 			{
-				Battle4CutScene battle4CutScene = m_compCutscene._0024kTC(num);
+				Battle4CutScene battle4CutScene = m_compCutscene._0024MyC(num);
 				if (battle4CutScene != null)
 				{
 					m_state = BattleState.InPostCutscene;
@@ -644,26 +644,26 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 					{
 						_0024DF(battle4CutScene);
 					}
-					battle4CutScene._0024cyC();
+					battle4CutScene._0024eCd();
 					return;
 				}
-				DebugUtility._0024Pdb($"PostCutscene is null sceneId:{num}");
+				DebugUtility._0024rdb($"PostCutscene is null sceneId:{num}");
 			}
 		}
-		_0024Ph();
+		_0024qh();
 		if (_0024EF != null)
 		{
-			_0024jh();
-			_0024EF(m_compRecord._0024VwC());
+			_0024Jh();
+			_0024EF(m_compRecord._0024XAd());
 		}
 	}
 
-	public void _0024jh()
+	public void _0024Jh()
 	{
-		BattleRecord battleRecord = m_compRecord._0024VwC();
+		BattleRecord battleRecord = m_compRecord._0024XAd();
 		if (battleRecord != null && battleRecord.m_winTeam == BattleTeamType.TeamA)
 		{
-			BattleResultStatInfo battleResultStatInfo = (m_owner as BattleBase)._0024eyC();
+			BattleResultStatInfo battleResultStatInfo = (m_owner as BattleBase)._0024gCd();
 			if (battleResultStatInfo != null)
 			{
 				battleRecord.m_achievements.Clear();
@@ -672,34 +672,34 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		}
 	}
 
-	protected void _0024Jh(uint _1)
+	protected void _0024kh(uint _1)
 	{
-		if (!m_compCutscene._0024JTC())
+		if (!m_compCutscene._0024myC())
 		{
 			if (_0024eF != null)
 			{
 				_0024eF();
 			}
-			_0024Ph();
+			_0024qh();
 			if (_0024EF != null)
 			{
-				_0024jh();
-				_0024EF(m_compRecord._0024VwC());
+				_0024Jh();
+				_0024EF(m_compRecord._0024XAd());
 			}
 		}
 	}
 
-	protected void _0024kh()
+	protected void _0024Kh()
 	{
 		if (m_compRebuild != null)
 		{
 			switch (m_rebuildState)
 			{
 			case BattleRebuildState.BattleRebuildState_None:
-				_0024Kh();
+				_0024lh();
 				break;
 			case BattleRebuildState.BattleRebuildState_Rebuilding:
-				_0024lh();
+				_0024Lh();
 				break;
 			case BattleRebuildState.BattleRebuildState_End:
 				break;
@@ -707,7 +707,7 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		}
 	}
 
-	protected void _0024Kh()
+	protected void _0024lh()
 	{
 		if (_0024fF != null)
 		{
@@ -716,9 +716,9 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		m_rebuildState = BattleRebuildState.BattleRebuildState_Rebuilding;
 	}
 
-	protected void _0024lh()
+	protected void _0024Lh()
 	{
-		if (m_compRebuild._0024vxC())
+		if (m_compRebuild._0024xBd())
 		{
 			if (_0024FF != null)
 			{
@@ -726,7 +726,7 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 			}
 			m_rebuildState = BattleRebuildState.BattleRebuildState_End;
 		}
-		else if (m_compRebuild._0024VxC())
+		else if (m_compRebuild._0024XBd())
 		{
 			if (_0024gF != null)
 			{
@@ -736,75 +736,75 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		}
 	}
 
-	public void _0024Lh()
+	public void _0024mh()
 	{
 		m_rebuildState = BattleRebuildState.BattleRebuildState_None;
 	}
 
-	private void _0024mh()
+	private void _0024Mh()
 	{
-		if (m_state != BattleState.Ended && m_compReferee._0024mVC())
+		if (m_state != BattleState.Ended && m_compReferee._0024oad())
 		{
-			_0024Ph();
+			_0024qh();
 			if (_0024EF != null)
 			{
-				_0024EF(m_compRecord._0024VwC());
+				_0024EF(m_compRecord._0024XAd());
 			}
 		}
 	}
 
-	protected int _0024Mh()
+	protected int _0024nh()
 	{
 		return m_confInfo.PreBattleSceneId;
 	}
 
-	protected int _0024nh()
+	protected int _0024Nh()
 	{
 		return m_confInfo.PostBattleSceneId;
 	}
 
-	protected bool _0024Nh()
-	{
-		if (!m_skipPreCutScene)
-		{
-			return _0024Oh();
-		}
-		return true;
-	}
-
 	protected bool _0024oh()
 	{
-		if (!m_skipPostCutScene)
+		if (!m_skipPreCutScene)
 		{
 			return _0024ph();
 		}
 		return true;
 	}
 
-	public bool _0024ozc()
+	protected bool _0024Oh()
 	{
-		return m_owner._0024vyC() != null;
+		if (!m_skipPostCutScene)
+		{
+			return _0024Ph();
+		}
+		return true;
 	}
 
-	private bool _0024Oh()
+	public bool _0024kDC()
 	{
-		if (m_compRebuild != null)
-		{
-			return m_compRebuild._0024wxC();
-		}
-		return false;
+		return m_owner._0024xCd() != null;
 	}
 
 	private bool _0024ph()
 	{
 		if (m_compRebuild != null)
 		{
-			return m_compRebuild._0024WxC();
+			return m_compRebuild._0024yBd();
 		}
 		return false;
 	}
 
-	private void _0024Ph()
+	private bool _0024Ph()
+	{
+		if (m_compRebuild != null)
+		{
+			return m_compRebuild._0024YBd();
+		}
+		return false;
+	}
+
+	private void _0024qh()
 	{
 		m_state = BattleState.Ended;
 		if (_0024hF == DateTime.MinValue)
@@ -815,37 +815,37 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		{
 			_0024HF = (int)DateTime.Now.Subtract(_0024hF).TotalMilliseconds;
 		}
-		m_compStat._0024ecd();
-		if (BattleLogSetting._0024Ceb())
+		m_compStat._0024gGd();
+		if (BattleLogSetting._0024eeb())
 		{
-			(m_owner as IBattleActorEnv)._0024jZC("--RST");
-			(m_owner as IBattleActorEnv)._0024jZC((m_owner as BattleBase)._0024eyC().ToString());
-			(m_owner as IBattleActorEnv)._0024jZC("RST--");
+			(m_owner as IBattleActorEnv)._0024led("--RST");
+			(m_owner as IBattleActorEnv)._0024led((m_owner as BattleBase)._0024gCd().ToString());
+			(m_owner as IBattleActorEnv)._0024led("RST--");
 		}
-		DebugUtility._0024Odb("BattleCompBasicCtx change state to BattleState.Ended WinTeam={0}", m_compReferee._0024JVC());
+		DebugUtility._0024qdb("BattleCompBasicCtx change state to BattleState.Ended WinTeam={0}", m_compReferee._0024Lad());
 	}
 
-	public void _0024qh()
+	public void _0024Qh()
 	{
 		m_state = BattleState.Ended;
 	}
 
-	public DateTime _0024Qh()
+	public DateTime _0024rh()
 	{
 		return _0024hF;
 	}
 
-	public void _0024Ozc(bool _1)
+	public void _0024KDC(bool _1)
 	{
 		_0024IF = _1;
 	}
 
-	public bool _0024pzc()
+	public bool _0024lDC()
 	{
 		return _0024IF;
 	}
 
-	public void _0024Pzc(int _1, bool _1)
+	public void _0024LDC(int _1, bool _1)
 	{
 		if (_1)
 		{
@@ -860,24 +860,24 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		}
 	}
 
-	public bool _0024qzc(int _1)
+	public bool _0024mDC(int _1)
 	{
 		return _0024jF.Contains(_1);
 	}
 
-	public BattleType _0024Qzc()
+	public BattleType _0024MDC()
 	{
 		return m_battleType;
 	}
 
-	public int _0024rzc(GameInitParamType _1)
+	public int _0024nDC(GameInitParamType _1)
 	{
 		int value = 0;
 		m_initParamExts.TryGetValue(_1, out value);
 		return value;
 	}
 
-	public Dictionary<GameInitParamType, int> _0024Rzc()
+	public Dictionary<GameInitParamType, int> _0024NDC()
 	{
 		Dictionary<GameInitParamType, int> dictionary = new Dictionary<GameInitParamType, int>();
 		foreach (KeyValuePair<GameInitParamType, int> initParamExt in m_initParamExts)
@@ -887,44 +887,44 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		return dictionary;
 	}
 
-	public virtual void _0024szc(int _1, int _1)
+	public virtual void _0024oDC(int _1, int _1)
 	{
 		if (m_ctxParams == null)
 		{
-			_0024rh();
+			_0024Rh();
 		}
 		if (_1 < 0)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::SetCtxParam index:{0} less than zero", _1);
+			DebugUtility._0024rdb("BattleCompBasicCtx::SetCtxParam index:{0} less than zero", _1);
 		}
 		else if (_1 >= _0024iF)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::SetCtxParam index:{0} greater than max:{1}", _1, _0024iF);
+			DebugUtility._0024rdb("BattleCompBasicCtx::SetCtxParam index:{0} greater than max:{1}", _1, _0024iF);
 		}
 		else
 		{
 			m_ctxParams.set_Item(_1, _1);
-			m_compRecord._0024VwC().m_ctxParams.Clear();
-			m_compRecord._0024VwC().m_ctxParams.AddRange(m_ctxParams);
+			m_compRecord._0024XAd().m_ctxParams.Clear();
+			m_compRecord._0024XAd().m_ctxParams.AddRange(m_ctxParams);
 		}
 	}
 
-	private void _0024rh()
+	private void _0024Rh()
 	{
 		m_ctxParams = new List<int>(_0024iF);
 		m_ctxParams.AddRange(Enumerable.Repeat(0, _0024iF));
 	}
 
-	public virtual int _0024Szc(int _1)
+	public virtual int _0024ODC(int _1)
 	{
 		if (_1 < 0)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::GetCtxParam index:{0} less than zero", _1);
+			DebugUtility._0024rdb("BattleCompBasicCtx::GetCtxParam index:{0} less than zero", _1);
 			return 0;
 		}
 		if (_1 >= _0024iF)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::GetCtxParam index:{0} greater than max:{1}", _1, _0024iF);
+			DebugUtility._0024rdb("BattleCompBasicCtx::GetCtxParam index:{0} greater than max:{1}", _1, _0024iF);
 			return 0;
 		}
 		if (m_ctxParams == null)
@@ -934,19 +934,19 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		return m_ctxParams.get_Item(_1);
 	}
 
-	public virtual void _0024tzc(int _1, int _1)
+	public virtual void _0024pDC(int _1, int _1)
 	{
 		if (m_ctxTempParams == null)
 		{
-			_0024Rh();
+			_0024sh();
 		}
 		if (_1 < 0)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::SetCtxParam index:{0} less than zero", _1);
+			DebugUtility._0024rdb("BattleCompBasicCtx::SetCtxParam index:{0} less than zero", _1);
 		}
 		else if (_1 >= _0024JF)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::SetCtxParam index:{0} greater than max:{1}", _1, _0024JF);
+			DebugUtility._0024rdb("BattleCompBasicCtx::SetCtxParam index:{0} greater than max:{1}", _1, _0024JF);
 		}
 		else
 		{
@@ -954,22 +954,22 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		}
 	}
 
-	private void _0024Rh()
+	private void _0024sh()
 	{
 		m_ctxTempParams = new List<int>(_0024JF);
 		m_ctxTempParams.AddRange(Enumerable.Repeat(0, _0024JF));
 	}
 
-	public virtual int _0024Tzc(int _1)
+	public virtual int _0024PDC(int _1)
 	{
 		if (_1 < 0)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::GetCtxTempParam index:{0} less than zero", _1);
+			DebugUtility._0024rdb("BattleCompBasicCtx::GetCtxTempParam index:{0} less than zero", _1);
 			return 0;
 		}
 		if (_1 >= _0024JF)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::GetCtxTempParam index:{0} greater than max:{1}", _1, _0024JF);
+			DebugUtility._0024rdb("BattleCompBasicCtx::GetCtxTempParam index:{0} greater than max:{1}", _1, _0024JF);
 			return 0;
 		}
 		if (m_ctxTempParams == null)
@@ -979,19 +979,19 @@ public class BattleCompBasicCtx : BattleCompBase, IBattleCompBasicCtx, IBattleBa
 		return m_ctxTempParams.get_Item(_1);
 	}
 
-	public virtual void _0024uzc(int _1, int _1)
+	public virtual void _0024qDC(int _1, int _1)
 	{
 		if (m_ctxTempParams == null)
 		{
-			_0024Rh();
+			_0024sh();
 		}
 		if (_1 < 0)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::SetCtxParam index:{0} less than zero", _1);
+			DebugUtility._0024rdb("BattleCompBasicCtx::SetCtxParam index:{0} less than zero", _1);
 		}
 		else if (_1 >= _0024JF)
 		{
-			DebugUtility._0024Pdb("BattleCompBasicCtx::SetCtxParam index:{0} greater than max:{1}", _1, _0024JF);
+			DebugUtility._0024rdb("BattleCompBasicCtx::SetCtxParam index:{0} greater than max:{1}", _1, _0024JF);
 		}
 		else
 		{

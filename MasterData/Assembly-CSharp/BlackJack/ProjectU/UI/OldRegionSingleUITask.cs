@@ -215,7 +215,7 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 	private void OnEventEnter(ConfigDataOldRegionLevelInfo _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024xUD(_1.ID, _1: false, out _2))
+		if (!m_playerContext.GamePlayer._0024Oae(_1.ID, _1: false, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 		}
@@ -282,7 +282,7 @@ public sealed class OldRegionSingleUITask(string _1) : UITask(typeof(OldRegionSi
 		int iD = m_curOldLevelInfo.ID;
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OldRegion, iD))
 		{
-			if (!m_playerContext.GamePlayer._0024YUD(iD, out var _2))
+			if (!m_playerContext.GamePlayer._0024qae(iD, out var _2))
 			{
 				WorldMapUtil.HanleEnterLevelError(_2);
 				return;

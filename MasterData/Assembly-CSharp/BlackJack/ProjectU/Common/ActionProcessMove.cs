@@ -24,8 +24,8 @@ public class ActionProcessMove : ActionProcess
 		Grid2D grid2D2 = Grid2D.Null;
 		if (m_path.Any())
 		{
-			grid2D = m_path.First()._0024dH();
-			grid2D2 = m_path.Last()._0024dH();
+			grid2D = m_path.First()._0024DH();
+			grid2D2 = m_path.Last()._0024DH();
 		}
 		return $"{base.ToString()}, start:{grid2D}, end:{grid2D2}";
 	}

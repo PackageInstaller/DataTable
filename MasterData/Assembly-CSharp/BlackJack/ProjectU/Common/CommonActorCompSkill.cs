@@ -155,41 +155,41 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		_0024Ik = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024ik = m_owner._0024IAC();
+		_0024ik = m_owner._0024EfC();
 		return true;
 	}
 
-	public int _0024NCC()
+	public int _0024jhC()
 	{
 		return _0024Ik;
 	}
 
-	public int _0024ckC()
+	public int _0024YoC()
 	{
-		return m_owner._0024Qcd()._0024YiC();
+		return m_owner._0024SGd()._0024vMC();
 	}
 
-	public IEnumerable<int> _0024OCC()
+	public IEnumerable<int> _0024khC()
 	{
-		return _0024Hk._0024TnC();
+		return _0024Hk._0024QRC();
 	}
 
-	public void _0024pCC(int _1)
+	public void _0024KhC(int _1)
 	{
-		_0024Hk._0024UnC(_1);
+		_0024Hk._0024RRC(_1);
 		if (_0024Fk != null)
 		{
 			_0024Fk(_1);
 		}
 	}
 
-	public void _0024PCC(List<int> _1)
+	public void _0024lhC(List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -197,20 +197,20 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 		foreach (int item in _1)
 		{
-			_0024pCC(item);
+			_0024KhC(item);
 		}
 	}
 
-	public void _0024qCC(int _1)
+	public void _0024LhC(int _1)
 	{
-		_0024Hk._0024vnC(_1);
+		_0024Hk._0024sRC(_1);
 		if (_0024gk != null)
 		{
 			_0024gk(_1);
 		}
 	}
 
-	public void _0024QCC(List<int> _1)
+	public void _0024mhC(List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -218,18 +218,18 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 		foreach (int item in _1)
 		{
-			_0024qCC(item);
+			_0024LhC(item);
 		}
 	}
 
-	public IEnumerable<int> _0024rCC(bool _1 = false)
+	public IEnumerable<int> _0024MhC(bool _1 = false)
 	{
-		return _0024ik._0024vJC(_1: true, _1);
+		return _0024ik._0024RoC(_1: true, _1);
 	}
 
-	public void _0024RCC(int _1, int _1)
+	public void _0024nhC(int _1, int _1)
 	{
-		if (_0024Hk._0024VnC(_1, _1))
+		if (_0024Hk._0024SRC(_1, _1))
 		{
 			if (_0024gk != null)
 			{
@@ -242,21 +242,21 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 	}
 
-	public IEnumerable<int> _0024sCC()
+	public IEnumerable<int> _0024NhC()
 	{
-		return _0024Hk._0024unC();
+		return _0024Hk._0024rRC();
 	}
 
-	public void _0024SCC(int _1)
+	public void _0024ohC(int _1)
 	{
-		_0024Hk._0024wnC(_1);
+		_0024Hk._0024tRC(_1);
 		if (_0024Gk != null)
 		{
 			_0024Gk(_1);
 		}
 	}
 
-	public void _0024tCC(List<int> _1)
+	public void _0024OhC(List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -264,20 +264,20 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 		foreach (int item in _1)
 		{
-			_0024SCC(item);
+			_0024ohC(item);
 		}
 	}
 
-	public void _0024TCC(int _1)
+	public void _0024phC(int _1)
 	{
-		_0024Hk._0024WnC(_1);
+		_0024Hk._0024TRC(_1);
 		if (_0024hk != null)
 		{
 			_0024hk(_1);
 		}
 	}
 
-	public void _0024uCC(List<int> _1)
+	public void _0024PhC(List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -285,13 +285,13 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 		foreach (int item in _1)
 		{
-			_0024TCC(item);
+			_0024phC(item);
 		}
 	}
 
-	public void _0024UCC(int _1, int _1)
+	public void _0024qhC(int _1, int _1)
 	{
-		if (_0024Hk._0024xnC(_1, _1))
+		if (_0024Hk._0024uRC(_1, _1))
 		{
 			if (_0024hk != null)
 			{
@@ -304,28 +304,28 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 	}
 
-	public IEnumerable<int> _0024vCC(bool _1 = false)
+	public IEnumerable<int> _0024QhC(bool _1 = false)
 	{
-		return _0024ik._0024vJC(_1: false, _1);
+		return _0024ik._0024RoC(_1: false, _1);
 	}
 
-	public bool _0024VCC(bool _1, int _1, out int _1)
+	public bool _0024rhC(bool _1, int _1, out int _1)
 	{
-		if (_0024CkC(_1, _1))
+		if (_0024zoC(_1, _1))
 		{
 			_1 = 3206;
 			return false;
 		}
-		if (_0024aV())
+		if (_0024Zv())
 		{
 			_1 = 3210;
 			return false;
 		}
-		if (_0024WCC(_1, _1, out _1))
+		if (_0024shC(_1, _1, out _1))
 		{
 			return false;
 		}
-		if (_0024AV(_1, _1))
+		if (_0024aV(_1, _1))
 		{
 			_1 = 3208;
 			return false;
@@ -334,81 +334,81 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		return true;
 	}
 
-	public int _0024wCC()
+	public int _0024RhC()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TotalEquipSkillPointCount);
-		if (!_0024ik._0024bFC())
+		if (!_0024ik._0024XJC())
 		{
 			return configDataConfigableConstInt;
 		}
 		return configDataConfigableConstInt + 1;
 	}
 
-	private bool _0024aV()
+	private bool _0024Zv()
 	{
-		int num = _0024OCC().Count() + _0024sCC().Count();
+		int num = _0024khC().Count() + _0024NhC().Count();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
 		return num >= configDataConfigableConstInt;
 	}
 
-	private bool _0024AV(bool _1, int _1)
+	private bool _0024aV(bool _1, int _1)
 	{
-		int num = _0024bV(_1, _1);
-		int num2 = _0024wCC();
-		return num + _0024BV() > num2;
+		int num = _0024AV(_1, _1);
+		int num2 = _0024RhC();
+		return num + _0024bV() > num2;
 	}
 
-	private int _0024bV(bool _1, int _1)
+	private int _0024AV(bool _1, int _1)
 	{
 		if (_1)
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
 			if (configDataSkillInfo == null)
 			{
-				DebugUtility._0024Pdb("GetConfigDataSkillInfo Err skillId:" + _1);
+				DebugUtility._0024rdb("GetConfigDataSkillInfo Err skillId:" + _1);
 			}
 			return configDataSkillInfo.SkillPointsCost;
 		}
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
 		if (configDataPassiveSkillInfo == null)
 		{
-			DebugUtility._0024Pdb("GetConfigDataPassiveSkillInfo Err skillId:" + _1);
+			DebugUtility._0024rdb("GetConfigDataPassiveSkillInfo Err skillId:" + _1);
 		}
 		return configDataPassiveSkillInfo.SkillPointsCost;
 	}
 
-	private int _0024BV()
+	private int _0024bV()
 	{
 		int num = 0;
-		foreach (int item in _0024OCC())
+		foreach (int item in _0024khC())
 		{
-			num += _0024bV(_1: true, item);
+			num += _0024AV(_1: true, item);
 		}
-		foreach (int item2 in _0024sCC())
+		foreach (int item2 in _0024NhC())
 		{
-			num += _0024bV(_1: false, item2);
+			num += _0024AV(_1: false, item2);
 		}
 		return num;
 	}
 
-	public bool _0024WCC(bool _1, int _1, out int _1)
+	public bool _0024shC(bool _1, int _1, out int _1)
 	{
 		List<int> list = new List<int>();
-		list.AddRange(_0024OCC());
-		list.AddRange(_0024sCC());
-		return CharacterHelper.CheckSkillConflict(m_owner._0024Qcd()._0024QeC(), _1, list, out _1);
+		list.AddRange(_0024khC());
+		list.AddRange(_0024NhC());
+		return CharacterHelper.CheckSkillConflict(m_owner._0024SGd()._0024MIC(), _1, list, out _1);
 	}
 
-	public bool _0024xCC()
+	public bool _0024ShC()
 	{
-		foreach (int item in _0024rCC(_1: true))
+		foreach (int item in _0024MhC(_1: true))
 		{
 			if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(item))
 			{
 				return true;
 			}
 		}
-		foreach (int item2 in _0024vCC(_1: true))
+		foreach (int item2 in _0024QhC(_1: true))
 		{
 			if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(item2))
 			{
@@ -418,9 +418,9 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		return false;
 	}
 
-	public bool _0024hCC()
+	public bool _0024ChC()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = m_owner._0024Qcd()._0024dIC();
+		ConfigDataCharacterInfo configDataCharacterInfo = m_owner._0024SGd()._0024ZMC();
 		if (configDataCharacterInfo != null)
 		{
 			return configDataCharacterInfo.ReInforceIds.Count > 0;
@@ -428,10 +428,10 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		return false;
 	}
 
-	public bool _0024HCC(int _1, out int _1)
+	public bool _0024dhC(int _1, out int _1)
 	{
 		_1 = 0;
-		ConfigDataCharacterInfo configDataCharacterInfo = m_owner._0024Qcd()._0024dIC();
+		ConfigDataCharacterInfo configDataCharacterInfo = m_owner._0024SGd()._0024ZMC();
 		if (configDataCharacterInfo == null)
 		{
 			_1 = -111;
@@ -448,12 +448,12 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 			_1 = -111;
 			return false;
 		}
-		if (_0024ICC().Contains(_1))
+		if (_0024ehC().Contains(_1))
 		{
 			_1 = 3242;
 			return false;
 		}
-		int num = m_owner._0024Qcd()._0024FbC();
+		int num = m_owner._0024SGd()._0024BFC();
 		if (configDataCharacterReInforceInfo.UnlockNeedStar > num)
 		{
 			_1 = 3314;
@@ -462,25 +462,25 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		return true;
 	}
 
-	public void _0024iCC(int _1)
+	public void _0024DhC(int _1)
 	{
-		_0024Hk._0024ynC(_1);
+		_0024Hk._0024vRC(_1);
 	}
 
-	public IEnumerable<int> _0024ICC()
+	public IEnumerable<int> _0024ehC()
 	{
-		return _0024Hk._0024XnC();
+		return _0024Hk._0024URC();
 	}
 
-	public Dictionary<int, int> _0024jCC()
+	public Dictionary<int, int> _0024EhC()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (int item in _0024ICC())
+		foreach (int item in _0024ehC())
 		{
 			ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(item);
 			if (configDataCharacterReInforceInfo != null)
 			{
-				int num = m_owner._0024Qcd()._0024FbC();
+				int num = m_owner._0024SGd()._0024BFC();
 				int skillId = configDataCharacterReInforceInfo.GetSkillId(num);
 				if (skillId > 0)
 				{
@@ -491,36 +491,36 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		return dictionary;
 	}
 
-	public bool _0024CkC(bool _1, int _1)
+	public bool _0024zoC(bool _1, int _1)
 	{
 		if (_1)
 		{
-			return _0024OCC().Contains(_1);
+			return _0024khC().Contains(_1);
 		}
-		return _0024sCC().Contains(_1);
+		return _0024NhC().Contains(_1);
 	}
 
-	public void _0024dkC(Action<int> _1)
+	public void _0024ZoC(Action<int> _1)
 	{
 		_0024a += _1;
 	}
 
-	public void _0024DkC(Action<int> _1)
+	public void _0024aOC(Action<int> _1)
 	{
 		_0024A += _1;
 	}
 
-	public void _0024ekC(Action<int> _1)
+	public void _0024AOC(Action<int> _1)
 	{
 		_0024b += _1;
 	}
 
-	public void _0024EkC(Action<int> _1)
+	public void _0024bOC(Action<int> _1)
 	{
 		_0024B += _1;
 	}
 
-	public void _0024fkC(int _1)
+	public void _0024BOC(int _1)
 	{
 		if (_0024gk != null)
 		{
@@ -528,7 +528,7 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 	}
 
-	public void _0024FkC(int _1)
+	public void _0024cOC(int _1)
 	{
 		if (_0024Fk != null)
 		{
@@ -536,7 +536,7 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 	}
 
-	public void _0024gkC(int _1)
+	public void _0024COC(int _1)
 	{
 		if (_0024hk != null)
 		{
@@ -544,7 +544,7 @@ public class CommonActorCompSkill : CommonActorCompBase, ICommonActorCompSkill, 
 		}
 	}
 
-	public void _0024GkC(int _1)
+	public void _0024dOC(int _1)
 	{
 		if (_0024Gk != null)
 		{

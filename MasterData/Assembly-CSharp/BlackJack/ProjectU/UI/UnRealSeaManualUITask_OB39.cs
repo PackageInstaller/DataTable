@@ -223,9 +223,9 @@ public class UnRealSeaManualUITask_OB39 : UITask
 	public bool IsFirstEnter()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_Cfg != null && !projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID))
+		if (m_Cfg != null && !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID))
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID);
 			return true;
 		}
 		return false;
@@ -242,11 +242,11 @@ public class UnRealSeaManualUITask_OB39 : UITask
 			m_mainCtrl.Show();
 		}
 		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
-		int dayOfYear = UnnaturalTimeCalculator._0024RMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 }

@@ -58,7 +58,7 @@ public class BotGameMissionRankItemUICtrl : UIControllerBase
 		m_level.SetTextSafely(_1.Level.ToString());
 		m_nameText.SetTextSafely(_1.Name);
 		m_selfNameText.SetTextSafely(_1.Name);
-		bool flag = _1.UserId == GameStaticVar.gamePlayer._0024PeD();
+		bool flag = _1.UserId == GameStaticVar.gamePlayer._0024ojD();
 		m_nameState.SetToUIStateExtra(flag ? "Self" : "Normal");
 	}
 }

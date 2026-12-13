@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public interface IPointEvent
 {
-	bool _0024SfE(out int _1, int _1 = 0);
+	bool _0024jME(out int _1, int _1 = 0);
 
-	bool _0024tfE();
+	bool _0024JME();
 
-	bool _0024TfE(byte _1 = 0);
+	bool _0024kME(byte _1 = 0);
 
-	int _0024ufE();
+	int _0024KME();
 
-	void _0024UfE(int _1);
+	void _0024lME(int _1);
 
-	WorldWayPointEventInfo _0024vfE();
+	WorldWayPointEventInfo _0024LME();
 
-	ConfigDataWayPointEventInfo _0024VfE();
+	ConfigDataWayPointEventInfo _0024mME();
 
-	void _0024wfE();
+	void _0024MME();
 
-	IEventDataContainer _0024WfE();
+	IEventDataContainer _0024nME();
 
-	IEventOwner _0024xfE();
+	IEventOwner _0024NME();
 
-	T _0024XfE<T>() where T : class, IPointEvent;
+	T _0024oME<T>() where T : class, IPointEvent;
 
-	void _0024yfE(Action<IPointEvent> _1, EventCompleteCalBackPriority _1);
+	void _0024OME(Action<IPointEvent> _1, EventCompleteCalBackPriority _1);
 
-	void _0024YfE(Action<IPointEvent> _1, EventCompleteCalBackPriority _1);
+	void _0024pME(Action<IPointEvent> _1, EventCompleteCalBackPriority _1);
 
-	void _0024zfE(Action<IPointEvent> _1);
+	void _0024PME(Action<IPointEvent> _1);
 
-	void _0024ZfE(Action<IPointEvent> _1);
+	void _0024qME(Action<IPointEvent> _1);
 }

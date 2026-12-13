@@ -16,7 +16,7 @@ public class BuildingDescUIController : UIControllerBase
 
 	public void Refresh(ConfigDataHomeBuildingDescInfo _1)
 	{
-		m_titleText.text = ConfigDataUtils._0024kGb(_1.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(_1.DescriptionStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(_1.DescriptionStrKey);
 	}
 }

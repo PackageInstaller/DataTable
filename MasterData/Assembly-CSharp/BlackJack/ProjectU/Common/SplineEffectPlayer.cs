@@ -8,15 +8,15 @@ namespace BlackJack.ProjectU.Common;
 
 public class SplineEffectPlayer : MonoBehaviour
 {
-	private int _0024bWA;
+	private int _0024syA;
 
-	private int _0024BWA;
+	private int _0024SyA;
 
 	public List<SplineEffectData> m_splineEffectDatas = new List<SplineEffectData>();
 
-	private int _0024cWA;
+	private int _0024tyA;
 
-	private Action _0024CWA;
+	private Action _0024TyA;
 
 	public List<UIEffectData> OnStartUIEffect = new List<UIEffectData>();
 
@@ -26,25 +26,25 @@ public class SplineEffectPlayer : MonoBehaviour
 	{
 	}
 
-	private void _0024KPb()
+	private void _0024oPb()
 	{
-		if (Screen.width != _0024bWA || Screen.height != _0024BWA)
+		if (Screen.width != _0024syA || Screen.height != _0024SyA)
 		{
-			_0024lPb();
-			_0024bWA = Screen.width;
-			_0024BWA = Screen.height;
+			_0024OPb();
+			_0024syA = Screen.width;
+			_0024SyA = Screen.height;
 		}
 	}
 
-	private void _0024lPb()
+	private void _0024OPb()
 	{
 		foreach (SplineEffectData splineEffectData in m_splineEffectDatas)
 		{
-			splineEffectData.m_catmullRomSpline._0024IPb();
+			splineEffectData.m_catmullRomSpline._0024mPb();
 		}
 	}
 
-	public void _0024LPb(Action _1 = null, bool _1 = false)
+	public void _0024pPb(Action _1 = null, bool _1 = false)
 	{
 		if (!Application.isPlaying)
 		{
@@ -52,20 +52,20 @@ public class SplineEffectPlayer : MonoBehaviour
 		}
 		if (_1)
 		{
-			_0024lPb();
+			_0024OPb();
 		}
 		else
 		{
-			_0024KPb();
+			_0024oPb();
 		}
-		_0024cWA = 0;
-		_0024CWA = _1;
+		_0024tyA = 0;
+		_0024TyA = _1;
 		if (!gameObject.activeInHierarchy)
 		{
-			if (_0024CWA != null)
+			if (_0024TyA != null)
 			{
-				Action action = _0024CWA;
-				_0024CWA = null;
+				Action action = _0024TyA;
+				_0024TyA = null;
 				action();
 			}
 			return;
@@ -74,21 +74,21 @@ public class SplineEffectPlayer : MonoBehaviour
 		{
 			if (splineEffectData != null)
 			{
-				StartCoroutine(_0024mPb(splineEffectData));
+				StartCoroutine(_0024PPb(splineEffectData));
 			}
 		}
 	}
 
-	private IEnumerator _0024mPb(SplineEffectData _1)
+	private IEnumerator _0024PPb(SplineEffectData _1)
 	{
 		if (_1.m_catmullRomSpline == null || _1.m_catmullRomSpline.controlPoints == null || _1.m_catmullRomSpline.controlPoints.Length == 0)
 		{
-			_0024MPb();
+			_0024qPb();
 			yield break;
 		}
 		if (_1.m_effectPrefab == null || Mathf.Approximately(_1.m_speed, 0f))
 		{
-			_0024MPb();
+			_0024qPb();
 			yield break;
 		}
 		if (_1.m_delayTime > 0f)
@@ -97,7 +97,7 @@ public class SplineEffectPlayer : MonoBehaviour
 		}
 		foreach (UIEffectData item in OnStartUIEffect)
 		{
-			item?._0024JPb();
+			item?._0024nPb();
 		}
 		if (_1.m_objectPool == null)
 		{
@@ -136,7 +136,7 @@ public class SplineEffectPlayer : MonoBehaviour
 			float num7 = _1.m_catmullRomSpline.m_catmullRomCurve.TotalDistance * num6;
 			num5 += Time.deltaTime;
 			float num8 = num7 - num4;
-			_1.m_catmullRomSpline.m_catmullRomCurve._0024ePb(num2, num3, num8, out _3, out _4);
+			_1.m_catmullRomSpline.m_catmullRomCurve._0024HPb(num2, num3, num8, out _3, out _4);
 			num2 = _3;
 			num3 = _4;
 			num4 += num8;
@@ -145,9 +145,9 @@ public class SplineEffectPlayer : MonoBehaviour
 		_1.m_objectPool.Return(gameObject2);
 		foreach (UIEffectData item2 in OnEndUIEffect)
 		{
-			item2?._0024JPb();
+			item2?._0024nPb();
 		}
-		_0024MPb();
+		_0024qPb();
 	}
 
 	private void OnDisable()
@@ -160,21 +160,21 @@ public class SplineEffectPlayer : MonoBehaviour
 				splineEffectData.m_objectPool.Deactive();
 			}
 		}
-		if (_0024CWA != null)
+		if (_0024TyA != null)
 		{
-			Action action = _0024CWA;
-			_0024CWA = null;
+			Action action = _0024TyA;
+			_0024TyA = null;
 			action();
 		}
 	}
 
-	private void _0024MPb()
+	private void _0024qPb()
 	{
-		_0024cWA++;
-		if (_0024cWA >= m_splineEffectDatas.Count && _0024CWA != null)
+		_0024tyA++;
+		if (_0024tyA >= m_splineEffectDatas.Count && _0024TyA != null)
 		{
-			Action action = _0024CWA;
-			_0024CWA = null;
+			Action action = _0024TyA;
+			_0024TyA = null;
 			action();
 		}
 	}

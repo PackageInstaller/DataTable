@@ -21,11 +21,11 @@ public class BattleResultJiuRuTower : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_towerType = (JiuruTowerType)GameStaticVar.gamePlayer._0024Gfd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(1);
-		m_subLevelId = GameStaticVar.gamePlayer._0024Gfd(2);
+		m_towerType = (JiuruTowerType)GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_subLevelId = GameStaticVar.gamePlayer._0024IJd(2);
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_levelId);
-		m_attackLastLevel = configDataJiuruTowerLevelInfo.Level > GameStaticVar.gamePlayer._0024OvD(m_towerType);
+		m_attackLastLevel = configDataJiuruTowerLevelInfo.Level > GameStaticVar.gamePlayer._0024gAe(m_towerType);
 	}
 
 	protected override bool IsLevelCompleted()

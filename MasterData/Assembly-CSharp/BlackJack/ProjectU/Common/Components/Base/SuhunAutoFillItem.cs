@@ -8,28 +8,28 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<SuhunAutoFillItem>
 {
 	[CompilerGenerated]
-	private SoulItemInfo _0024tFb;
+	private SoulItemInfo _0024SHb;
 
 	[CompilerGenerated]
-	private int _0024TFb;
+	private int _0024tHb;
 
 	[CompilerGenerated]
-	private List<PropertiesId> _0024uFb;
+	private List<PropertiesId> _0024THb;
 
 	[CompilerGenerated]
-	private int _0024UFb;
+	private int _0024uHb;
 
 	public SoulItemInfo SoulItem
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tFb;
+			return _0024SHb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024tFb = value;
+			_0024SHb = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<Suhu
 		[CompilerGenerated]
 		get
 		{
-			return _0024TFb;
+			return _0024tHb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024TFb = value;
+			_0024tHb = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<Suhu
 		[CompilerGenerated]
 		get
 		{
-			return _0024uFb;
+			return _0024THb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024uFb = value;
+			_0024THb = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<Suhu
 		[CompilerGenerated]
 		get
 		{
-			return _0024UFb;
+			return _0024uHb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UFb = value;
+			_0024uHb = value;
 		}
 	}
 
@@ -86,7 +86,7 @@ public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<Suhu
 		}
 	}
 
-	public void _0024slB(int _1)
+	public void _0024rmB(int _1)
 	{
 		Priority = _1;
 	}

@@ -194,10 +194,10 @@ public class BattleActorMRIDetailUICtrl : UIControllerBase
 		m_bloodBar.value = (float)m_battleActorInfo.Hp * 1f / (float)m_battleActorInfo.MaxHp;
 		m_bloodText.text = $"{m_battleActorInfo.Hp}/{m_battleActorInfo.MaxHp}";
 		UpdateBloodPercent();
-		m_funangNumText.text = BattleStaticVar.mainBattle._0024ZQC(m_battleActorInfo.ControllerId).ToString();
-		m_shoufuNumText.text = BattleStaticVar.mainBattle._0024XQC(m_battleActorInfo.ControllerId).Count.ToString();
+		m_funangNumText.text = BattleStaticVar.mainBattle._0024cVC(m_battleActorInfo.ControllerId).ToString();
+		m_shoufuNumText.text = BattleStaticVar.mainBattle._0024aVC(m_battleActorInfo.ControllerId).Count.ToString();
 		ActorSignCareerCtrl.SetInfo(m_battleActorInfo, m_propertyDummy);
-		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024ntb());
+		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024Rtb());
 		m_shieldBar.value = ((m_battleActorInfo.MaxShield == 0) ? 0f : ((float)m_battleActorInfo.Shield * 1f / (float)m_battleActorInfo.MaxShield));
 		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, m_battleActorInfo.Shield, m_battleActorInfo.ShieldLifeTime);
 		m_shieldTextValue.text = $"{m_battleActorInfo.Shield}/{m_battleActorInfo.MaxShield}";
@@ -223,20 +223,20 @@ public class BattleActorMRIDetailUICtrl : UIControllerBase
 
 	private void UpdatePropertyUI()
 	{
-		Fix64 fix = m_battleActorInfo.BattleActor._0024PdC();
+		Fix64 fix = m_battleActorInfo.BattleActor._0024lHC();
 		Fix64 attack = m_battleActorInfo.BattleActor.GetAttack();
 		m_physicalAttackValue.text = string.Format(GetPropertyFormatColor(fix, attack), attack);
-		Fix64 fix2 = m_battleActorInfo.BattleActor._0024RdC();
-		Fix64 fix3 = m_battleActorInfo.BattleActor._0024WAC();
+		Fix64 fix2 = m_battleActorInfo.BattleActor._0024nHC();
+		Fix64 fix3 = m_battleActorInfo.BattleActor._0024SfC();
 		m_physicalArmorValue.text = string.Format(GetPropertyFormatColor(fix2, fix3), fix3);
-		Fix64 fix4 = m_battleActorInfo.BattleActor._0024UdC();
-		Fix64 fix5 = m_battleActorInfo.BattleActor._0024ZAC();
+		Fix64 fix4 = m_battleActorInfo.BattleActor._0024qHC();
+		Fix64 fix5 = m_battleActorInfo.BattleActor._0024VfC();
 		m_craftValue.text = string.Format(GetPropertyFormatColor(fix4, fix5), (int)(long)fix5 / 10);
-		Fix64 fix6 = m_battleActorInfo.BattleActor._0024qdC();
+		Fix64 fix6 = m_battleActorInfo.BattleActor._0024LHC();
 		Fix64 spirit = m_battleActorInfo.BattleActor.GetSpirit();
 		m_magicAttackValue.text = string.Format(GetPropertyFormatColor(fix6, spirit), spirit);
-		Fix64 fix7 = m_battleActorInfo.BattleActor._0024SdC();
-		Fix64 fix8 = m_battleActorInfo.BattleActor._0024XAC();
+		Fix64 fix7 = m_battleActorInfo.BattleActor._0024oHC();
+		Fix64 fix8 = m_battleActorInfo.BattleActor._0024TfC();
 		m_magicArmorValue.text = string.Format(GetPropertyFormatColor(fix7, fix8), fix8);
 	}
 
@@ -259,14 +259,14 @@ public class BattleActorMRIDetailUICtrl : UIControllerBase
 	private void UpdateSkillUI()
 	{
 		ControllerId controllerId = m_battleActorInfo.ControllerId;
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(controllerId);
-		m_skillImage.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024bHA().SepllIcon);
-		m_skillCostText.text = battleActorSouShenMonsterRefiner._0024BHA().ToString();
-		m_skillNameText.text = battleActorSouShenMonsterRefiner._0024bHA().SpellEffectName;
-		m_skillDescText.text = battleActorSouShenMonsterRefiner._0024bHA().SpellEffectDesc;
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(controllerId);
+		m_skillImage.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024yhA().SepllIcon);
+		m_skillCostText.text = battleActorSouShenMonsterRefiner._0024YhA().ToString();
+		m_skillNameText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectName;
+		m_skillDescText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectDesc;
 		m_skillDescTextScrollRect.ScrollToTop();
-		bool flag = battleActorSouShenMonsterRefiner._0024bHA().SpellEffects.IsNullOrEmpty();
-		bool flag2 = battleActorSouShenMonsterRefiner._0024bHA().TalentId.IsNullOrEmpty();
+		bool flag = battleActorSouShenMonsterRefiner._0024yhA().SpellEffects.IsNullOrEmpty();
+		bool flag2 = battleActorSouShenMonsterRefiner._0024yhA().TalentId.IsNullOrEmpty();
 		bool flag3 = flag;
 		m_passiveTag.SetActiveSafely(flag3);
 		bool flag4 = flag & flag2;

@@ -56,12 +56,12 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 	{
 		get
 		{
-			BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024pdD(m_config.CaseId);
+			BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024NiD(m_config.CaseId);
 			if (baoQingTianCaseInfo == null)
 			{
 				return false;
 			}
-			return baoQingTianCaseInfo._0024vDb(m_config.ID) != null;
+			return baoQingTianCaseInfo._0024WDb(m_config.ID) != null;
 		}
 	}
 
@@ -82,16 +82,16 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 	{
 		get
 		{
-			BaoQingTianCaseInfo baoQingTianCaseInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024pdD(m_config.CaseId) : null);
+			BaoQingTianCaseInfo baoQingTianCaseInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024NiD(m_config.CaseId) : null);
 			if (baoQingTianCaseInfo == null)
 			{
 				return false;
 			}
-			if (baoQingTianCaseInfo._0024vDb(m_config.ID) == null)
+			if (baoQingTianCaseInfo._0024WDb(m_config.ID) == null)
 			{
 				return false;
 			}
-			return baoQingTianCaseInfo._0024vDb(m_config.ID).IsCompleted;
+			return baoQingTianCaseInfo._0024WDb(m_config.ID).IsCompleted;
 		}
 	}
 
@@ -144,8 +144,8 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 	public void InitItem(ConfigDataBaoQingTianQuestionInfo _1)
 	{
 		m_config = _1;
-		m_text.text = ConfigDataUtils._0024kGb(_1.ContentStrKey);
-		m_answerText.text = ConfigDataUtils._0024kGb(_1.SuccessedStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(_1.ContentStrKey);
+		m_answerText.text = ConfigDataUtils._0024MGb(_1.SuccessedStrKey);
 		m_randomIndex = (Random.Range(0, 10) % 2).ToString();
 		m_clue.Clear();
 		m_commonUIStateControllerList.Clear();
@@ -204,6 +204,6 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 	private bool IsQuestionUnlock(ConfigDataBaoQingTianQuestionInfo _1)
 	{
 		int _2 = 0;
-		return (byte)(1u & (GameStaticVar.gamePlayer._0024kkD(_1.UnlockCond, out _2) ? 1u : 0u)) != 0;
+		return (byte)(1u & (GameStaticVar.gamePlayer._0024aPD(_1.UnlockCond, out _2) ? 1u : 0u)) != 0;
 	}
 }

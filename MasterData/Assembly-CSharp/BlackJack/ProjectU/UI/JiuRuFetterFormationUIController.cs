@@ -102,7 +102,7 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 			m_item1UIState.SetToUIStateExtra("Active");
 			m_item1LevelUIState.SetToUIStateExtra($"Level{configDataCondBufInfo.Param3}");
 			m_item1LevelText.text = configDataCondBufInfo.Param3.ToString();
-			m_item1DescText.text = ConfigDataUtils._0024kGb(configDataCondBufInfo.DescStrKey);
+			m_item1DescText.text = ConfigDataUtils._0024MGb(configDataCondBufInfo.DescStrKey);
 		}
 		else
 		{
@@ -115,7 +115,7 @@ public class JiuRuFetterFormationUIController : UIControllerBase
 			m_item2UIState.SetToUIStateExtra("Active");
 			m_item2LevelUIState.SetToUIStateExtra($"Level{configDataCondBufInfo2.Param3}");
 			m_item2LevelText.text = configDataCondBufInfo2.Param3.ToString();
-			m_item2DescText.text = ConfigDataUtils._0024kGb(configDataCondBufInfo2.DescStrKey);
+			m_item2DescText.text = ConfigDataUtils._0024MGb(configDataCondBufInfo2.DescStrKey);
 		}
 		else
 		{

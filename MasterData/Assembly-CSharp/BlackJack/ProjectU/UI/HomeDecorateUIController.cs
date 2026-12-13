@@ -203,18 +203,18 @@ public sealed class HomeDecorateUIController : UIControllerBase
 		m_sortButton.onClick.AddListener(OnSortCb);
 		m_returnButton.onClick.AddListener(OnReturnCb);
 		m_sortToggle.actionOnSelectionChanged = ActionOnSelectionChanged;
-		m_sortToggle._0024qSb(m_level);
-		m_sortToggle._0024qSb(m_star);
-		m_sortToggle._0024qSb(m_rarity);
-		m_sortToggle._0024qSb(m_power);
-		m_sortToggle._0024qSb(m_job);
-		m_sortToggle._0024qSb(m_all);
+		m_sortToggle._0024USb(m_level);
+		m_sortToggle._0024USb(m_star);
+		m_sortToggle._0024USb(m_rarity);
+		m_sortToggle._0024USb(m_power);
+		m_sortToggle._0024USb(m_job);
+		m_sortToggle._0024USb(m_all);
 		m_selectModel.actionOnSelectionChanged = ActionOnModeChanged;
-		m_selectModel._0024qSb(m_characterButton);
-		m_selectModel._0024qSb(m_objectButton);
-		m_selectModel._0024qSb(m_animalButton);
-		m_selectModel._0024qSb(m_fishButton);
-		m_selectModel._0024qSb(m_decorationButton);
+		m_selectModel._0024USb(m_characterButton);
+		m_selectModel._0024USb(m_objectButton);
+		m_selectModel._0024USb(m_animalButton);
+		m_selectModel._0024USb(m_fishButton);
+		m_selectModel._0024USb(m_decorationButton);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_heroItem.gameObject);
 		m_objectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_objectPool.CreatePools();
@@ -291,13 +291,13 @@ public sealed class HomeDecorateUIController : UIControllerBase
 		m_swimActors.Clear();
 		m_sceneObjDic.Clear();
 		m_bagCache.Clear();
-		if (GameStaticVar.gamePlayer._0024LVD() != null)
+		if (GameStaticVar.gamePlayer._0024dbe() != null)
 		{
-			m_sceneObjDic = GameStaticVar.gamePlayer._0024LVD().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value);
+			m_sceneObjDic = GameStaticVar.gamePlayer._0024dbe().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value);
 		}
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 		{
-			if (!IsCustomObjInScene(item._0024QeC(), HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character) && !IsCharInSwim(item._0024QeC()))
+			if (!IsCustomObjInScene(item._0024MIC(), HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character) && !IsCharInSwim(item._0024MIC()))
 			{
 				m_staticActors.Add(item as StaticActor);
 			}
@@ -310,7 +310,7 @@ public sealed class HomeDecorateUIController : UIControllerBase
 				m_swimActors.Add(item2.Value);
 			}
 		}
-		List<BagItem> list = GameStaticVar.gamePlayer._0024NOd<BagItem>(ItemType.ItemType_HomeSceneCustomizeObject).ToList();
+		List<BagItem> list = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeSceneCustomizeObject).ToList();
 		m_bagCache.Clear();
 		m_fishCache.Clear();
 		m_decorateCache.Clear();
@@ -390,7 +390,7 @@ public sealed class HomeDecorateUIController : UIControllerBase
 
 	private bool IsSwim(StaticActor _1)
 	{
-		int num = _1._0024ReC();
+		int num = _1._0024NIC();
 		return ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(num)?.IsSwim ?? false;
 	}
 
@@ -490,7 +490,7 @@ public sealed class HomeDecorateUIController : UIControllerBase
 
 	private void UpdateTabGroup()
 	{
-		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> enumerable = GameStaticVar.gamePlayer._0024LVD();
+		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> enumerable = GameStaticVar.gamePlayer._0024dbe();
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
@@ -556,27 +556,27 @@ public sealed class HomeDecorateUIController : UIControllerBase
 	{
 		if (m_sortType == CharacterSortType.Lv)
 		{
-			m_sortToggle._0024OSb(m_level, true, false);
+			m_sortToggle._0024tSb(m_level, true, false);
 		}
 		else if (m_sortType == CharacterSortType.StarLv)
 		{
-			m_sortToggle._0024OSb(m_star, true, false);
+			m_sortToggle._0024tSb(m_star, true, false);
 		}
 		else if (m_sortType == CharacterSortType.Rarity)
 		{
-			m_sortToggle._0024OSb(m_rarity, true, false);
+			m_sortToggle._0024tSb(m_rarity, true, false);
 		}
 		else if (m_sortType == CharacterSortType.Power)
 		{
-			m_sortToggle._0024OSb(m_power, true, false);
+			m_sortToggle._0024tSb(m_power, true, false);
 		}
 		else if (m_sortType == CharacterSortType.Professsion)
 		{
-			m_sortToggle._0024OSb(m_job, true, false);
+			m_sortToggle._0024tSb(m_job, true, false);
 		}
 		else if (m_sortType == CharacterSortType.Property)
 		{
-			m_sortToggle._0024OSb(m_all, true, false);
+			m_sortToggle._0024tSb(m_all, true, false);
 		}
 	}
 
@@ -720,7 +720,7 @@ public sealed class HomeDecorateUIController : UIControllerBase
 				return;
 			}
 			int ownerCharId = configDataCharacterSkinInfo.OwnCharShowInfo.OwnerCharId;
-			if (GameStaticVar.gamePlayer._0024ahD(ownerCharId) is StaticActor)
+			if (GameStaticVar.gamePlayer._0024qmD(ownerCharId) is StaticActor)
 			{
 				m_dragHeroItem.ShowItem(ownerCharId, num);
 				m_dragHeroItem.SetActiveSafely(_1: true);
@@ -729,7 +729,7 @@ public sealed class HomeDecorateUIController : UIControllerBase
 		else if (m_tabGroupType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character)
 		{
 			int num2 = (int)_1;
-			if (GameStaticVar.gamePlayer._0024ahD(num2) is StaticActor staticActor)
+			if (GameStaticVar.gamePlayer._0024qmD(num2) is StaticActor staticActor)
 			{
 				m_dragHeroItem.ShowItem(staticActor);
 				m_dragHeroItem.SetActiveSafely(_1: true);
@@ -737,7 +737,7 @@ public sealed class HomeDecorateUIController : UIControllerBase
 		}
 		else
 		{
-			BagItem bagItem = GameStaticVar.gamePlayer._0024NOd<BagItem>(ItemType.ItemType_HomeSceneCustomizeObject).ToList().Find((BagItem bagItem2) => bagItem2.InstanceId == _1);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeSceneCustomizeObject).ToList().Find((BagItem bagItem2) => bagItem2.InstanceId == _1);
 			if (bagItem != null)
 			{
 				m_dragHeroItem.ShowItem(bagItem);

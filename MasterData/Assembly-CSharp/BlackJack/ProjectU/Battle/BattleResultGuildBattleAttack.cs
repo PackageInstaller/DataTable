@@ -24,10 +24,10 @@ public class BattleResultGuildBattleAttack : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_targetGuildId = GameStaticVar.gamePlayer._0024BVD()?.TargetGuildId ?? 0;
-		m_attackIndex = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_teamIndex = GameStaticVar.gamePlayer._0024Gfd(1);
-		m_battleTypeTag = GameStaticVar.gamePlayer._0024Gfd(2);
+		m_targetGuildId = GameStaticVar.gamePlayer._0024tAe()?.TargetGuildId ?? 0;
+		m_attackIndex = GameStaticVar.gamePlayer._0024IJd(0);
+		m_teamIndex = GameStaticVar.gamePlayer._0024IJd(1);
+		m_battleTypeTag = GameStaticVar.gamePlayer._0024IJd(2);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

@@ -10,9 +10,9 @@ public class ActorBufDuplicateBufBySelf : ActorBufDuplicateBuf
 		m_bufFlow = ((m_confInfo.FuncParams.Count <= 5) ? 1 : m_confInfo.FuncParams.get_Item(5));
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Yo(), _0024wGC(), _0024WGC());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Yo(), _0024SlC(), _0024tlC());
 	}
 
 	protected int _0024Yo()
@@ -20,22 +20,22 @@ public class ActorBufDuplicateBufBySelf : ActorBufDuplicateBuf
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024wGC()
+	protected override int _0024SlC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024WGC()
+	protected override int _0024tlC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024xGC()
+	protected override int _0024TlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024XGC()
+	protected override int _0024ulC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

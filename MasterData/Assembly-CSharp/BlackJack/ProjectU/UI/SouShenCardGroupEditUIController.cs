@@ -247,7 +247,7 @@ public class SouShenCardGroupEditUIController : UIControllerBase
 	public void UpdatePanelInfo(bool _1, int _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		SouShenCardGroupInfo souShenCardGroupInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024czD(_1) : null);
+		SouShenCardGroupInfo souShenCardGroupInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024aEe(_1) : null);
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && souShenCardGroupInfo != null)
 		{
 			m_groupId = _1;
@@ -648,7 +648,7 @@ public class SouShenCardGroupEditUIController : UIControllerBase
 		{
 			return;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024czD(m_groupId);
+		SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024aEe(m_groupId);
 		int num = 0;
 		if (souShenCardGroupInfo != null)
 		{
@@ -703,8 +703,8 @@ public class SouShenCardGroupEditUIController : UIControllerBase
 	{
 		SouShenCardGroupEditLeftItemUIController pctrl = _1 as SouShenCardGroupEditLeftItemUIController;
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(pctrl.CardId);
-		string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip7), (configDataSouShenCardInfo != null) ? configDataSouShenCardInfo.Name : string.Empty);
-		string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip13);
+		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip7), (configDataSouShenCardInfo != null) ? configDataSouShenCardInfo.Name : string.Empty);
+		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip13);
 		Action action = () =>
 		{
 			ModifyCard(pctrl.CardId, m_groupId, pctrl.CardType, false, true);
@@ -766,7 +766,7 @@ public class SouShenCardGroupEditUIController : UIControllerBase
 	private void OnShowPreviewBtnClick()
 	{
 		m_previewStateCtrl.SetToUIStateExtra("Show");
-		SouShenCardGroupInfo souShenCardGroupInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024czD(m_groupId) : null);
+		SouShenCardGroupInfo souShenCardGroupInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024aEe(m_groupId) : null);
 		m_previewCtrl.UpdateView(souShenCardGroupInfo);
 	}
 
@@ -807,7 +807,7 @@ public class SouShenCardGroupEditUIController : UIControllerBase
 	{
 		SouShenCardGroupEditUtil.SendRenameReq(m_groupId, _1, delegate
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024czD(m_groupId) : null);
+			SouShenCardGroupInfo souShenCardGroupInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024aEe(m_groupId) : null);
 			m_nameTxt.text = SouShenCardGroupEditUtil.GetGroupName(souShenCardGroupInfo);
 		});
 	}

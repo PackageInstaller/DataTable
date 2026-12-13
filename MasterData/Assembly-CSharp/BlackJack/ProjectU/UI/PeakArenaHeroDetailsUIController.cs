@@ -263,7 +263,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		m_sActor = null;
 		if (_1)
 		{
-			m_sActor = playerContext.GamePlayer._0024hUD(_1) as StaticActor;
+			m_sActor = playerContext.GamePlayer._0024YZD(_1) as StaticActor;
 		}
 		else
 		{
@@ -310,7 +310,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			OnEventSkillClick(m_sActor._0024ckC(), SkillTypeEnum.PassiveSkill);
+			OnEventSkillClick(m_sActor._0024YoC(), SkillTypeEnum.PassiveSkill);
 		}
 	}
 
@@ -342,7 +342,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 	{
 		if (_1.soulItemInfo != null)
 		{
-			SoulItemInfo obj = _1.soulItemInfo._0024bCd() as SoulItemInfo;
+			SoulItemInfo obj = _1.soulItemInfo._0024dhd() as SoulItemInfo;
 			obj.InstanceId = 0L;
 			SoulStoneDesTask.StartTask(obj, _1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
 		}
@@ -371,7 +371,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		{
 			return;
 		}
-		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_sActor._0024QnB();
+		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_sActor._0024LoB();
 		if (charDivineWeaponSimpleInfo == null || charDivineWeaponSimpleInfo.SkillUnitId <= 0)
 		{
 			return;
@@ -381,7 +381,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		{
 			if (m_isMercenary)
 			{
-				ArtifactSkillUITask.StartUITask(null, m_heroId, configDataDivineWeaponEnhanceUnitInfo, charDivineWeaponSimpleInfo, m_sActor._0024rnB());
+				ArtifactSkillUITask.StartUITask(null, m_heroId, configDataDivineWeaponEnhanceUnitInfo, charDivineWeaponSimpleInfo, m_sActor._0024moB());
 			}
 			else if (m_charDataType == CharacterDetailDataType.Normal)
 			{
@@ -409,7 +409,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = ((m_sActor._0024ReC() == 0) ? m_sActor._0024mGd().CharacterShowId : m_sActor._0024ReC());
+		int num = ((m_sActor._0024NIC() == 0) ? m_sActor._0024Old().CharacterShowId : m_sActor._0024NIC());
 		m_heroWrap.SetActor(num, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
 		if (m_heroNameObj != null)
@@ -427,16 +427,16 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 				m_heroNameObj = GameObjectInstanteUtil.Instantiate(asset, m_heroNameDummy);
 			}
 		}
-		m_heroNameTxt.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.GetCharacterShowInfo().NamePingYingStrKey);
-		UIUtility.SetRareImg(m_heroQualityImg, m_sActor._0024IbC(), m_sActor._0024QeC());
-		UIUtility.SetGameObjectChildrenActive(m_heroStarRoot, m_sActor._0024FbC());
+		m_heroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.GetCharacterShowInfo().NamePingYingStrKey);
+		UIUtility.SetRareImg(m_heroQualityImg, m_sActor._0024EFC(), m_sActor._0024MIC());
+		UIUtility.SetGameObjectChildrenActive(m_heroStarRoot, m_sActor._0024BFC());
 	}
 
 	private void RefreshPower(bool _1 = false)
 	{
 		if (m_sActor != null)
 		{
-			int num = m_sActor._0024GfC();
+			int num = m_sActor._0024dJC();
 			if (_1 && m_lastHeroPower != num)
 			{
 				m_heroPowerTxt.PlayNumberChgByTimes(m_lastHeroPower, num);
@@ -454,19 +454,19 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_heroId);
 		if (m_sActor != null && configDataCharacterInfo != null)
 		{
-			m_levelTxt.text = m_sActor._0024fbC().ToString();
+			m_levelTxt.text = m_sActor._0024bFC().ToString();
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 			if (configDataCareerInfo != null)
 			{
-				m_jobTxt.text = ConfigDataUtils._0024kGb(configDataCareerInfo.NameStrKey);
+				m_jobTxt.text = ConfigDataUtils._0024MGb(configDataCareerInfo.NameStrKey);
 			}
 			ActorSignCareerCtrl.SetInfo(m_sActor, m_propertyDummy);
-			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_sActor._0024qHd();
+			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_sActor._0024Smd();
 			if (configDataSkillRangeInfo != null)
 			{
-				m_attackTypeTxt.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-				m_attackDistanceTxt.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-				m_moveDistanceTxt.text = ((int)(long)m_sActor._0024AbC() / 1000).ToString();
+				m_attackTypeTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+				m_attackDistanceTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+				m_moveDistanceTxt.text = ((int)(long)m_sActor._0024WfC() / 1000).ToString();
 			}
 		}
 	}
@@ -509,7 +509,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			int num = m_sActor._0024ckC();
+			int num = m_sActor._0024YoC();
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
 			if (configDataPassiveSkillInfo != null)
 			{
@@ -526,7 +526,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		}
 		int num = 0;
 		int num2 = 0;
-		foreach (int item in m_sActor._0024OCC())
+		foreach (int item in m_sActor._0024khC())
 		{
 			if (num2 < m_skillCtrlArr.Length)
 			{
@@ -537,7 +537,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 			}
 			break;
 		}
-		foreach (int item2 in m_sActor._0024sCC())
+		foreach (int item2 in m_sActor._0024NhC())
 		{
 			if (num2 < m_skillCtrlArr.Length)
 			{
@@ -559,8 +559,8 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			m_weaponLevelTxt.text = m_sActor._0024vDC().ToString();
-			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_sActor._0024WDC();
+			m_weaponLevelTxt.text = m_sActor._0024QiC().ToString();
+			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_sActor._0024siC();
 			if (configDataWeaponGradeInfo != null)
 			{
 				m_weaponIcon.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
@@ -583,7 +583,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		{
 			return;
 		}
-		IEnumerable<CharacterEquipInfo> enumerable = m_sActor._0024Bhd();
+		IEnumerable<CharacterEquipInfo> enumerable = m_sActor._0024eLd();
 		if (enumerable == null)
 		{
 			Debug.LogError("PeakArenaHeroDetailsUIController, equiptInfos is null ! ");
@@ -618,7 +618,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		{
 			return;
 		}
-		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_sActor._0024QnB();
+		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_sActor._0024LoB();
 		bool flag = charDivineWeaponSimpleInfo == null || charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Count <= 0;
 		m_godWeaponStateCtrl.SetToUIStateExtra(flag ? "None" : "Normal", true, false);
 		if (flag)
@@ -641,7 +641,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 		}
 		m_godWeaponIcon.sprite = sprite;
 		m_godWeaponGrayIcon.sprite = sprite;
-		CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = m_sActor._0024rnB();
+		CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = m_sActor._0024moB();
 		int num2 = 0;
 		foreach (KeyValuePair<int, int> item in charInstanceStarCrystalInfo.StarCrystalSlot)
 		{
@@ -663,7 +663,7 @@ public class PeakArenaHeroDetailsUIController : UIControllerBase
 
 	private void RefreshHunLianGroup(List<int> _1 = null)
 	{
-		bool flag = m_sActor != null && GodDemonUIUtil.IsGodDemon(m_sActor._0024QeC());
+		bool flag = m_sActor != null && GodDemonUIUtil.IsGodDemon(m_sActor._0024MIC());
 		m_hunLianPanel.SetActiveSafely(flag);
 		if (!flag)
 		{

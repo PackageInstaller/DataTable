@@ -9,12 +9,12 @@ public class ActorBufTriggerOnlyByTriggerBuff : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
+		base._0024HkC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 	}
 }

@@ -9,45 +9,45 @@ public abstract class TearlessGateBufTriggerable : TearlessGateBufBase, ITearles
 	{
 	}
 
-	public bool _0024Dje()
+	public bool _0024Ppe()
 	{
-		if (!_0024ykc())
+		if (!_0024XMc())
 		{
 			return false;
 		}
-		_0024Ykc();
-		_0024qIe();
-		_0024bkc();
-		_0024zkc();
+		_0024yMc();
+		_0024cpe();
+		_0024AMc();
+		_0024YMc();
 		return true;
 	}
 
-	public bool _0024ykc()
+	public bool _0024XMc()
 	{
-		if (_0024Zkc())
+		if (_0024zMc())
 		{
 			return false;
 		}
-		if (!_0024sIe())
+		if (!_0024epe())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected abstract void _0024qIe();
+	protected abstract void _0024cpe();
 
-	protected void _0024Ykc()
+	protected void _0024yMc()
 	{
 		m_isLock = true;
 	}
 
-	protected void _0024zkc()
+	protected void _0024YMc()
 	{
 		m_isLock = false;
 	}
 
-	protected bool _0024Zkc()
+	protected bool _0024zMc()
 	{
 		return m_isLock;
 	}

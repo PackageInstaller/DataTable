@@ -83,8 +83,8 @@ public class TravelMissionItemUIController : UIControllerBase
 	public void UpdateItem(ILBGamePlayerProcessingMissionBase _1)
 	{
 		m_mission = _1;
-		m_missionConfigId = m_mission._0024GBe();
-		m_missionInfo = m_mission._0024FBe();
+		m_missionConfigId = m_mission._0024SHe();
+		m_missionInfo = m_mission._0024RHe();
 		UpdateInfo();
 	}
 
@@ -98,11 +98,11 @@ public class TravelMissionItemUIController : UIControllerBase
 
 	private void UpdateInfo()
 	{
-		m_descText.text = ConfigDataUtils._0024kGb(m_missionInfo.DescStrKey);
-		FillDropItemInfo(GameStaticVar.gamePlayer._0024bSD(m_missionConfigId));
-		float num = (float)m_missionInfo._0024Pjb(0) * 1f;
-		float num2 = ((m_mission != null) ? ((float)m_mission._0024HBe() * 1f) : num);
-		bool flag = m_mission != null && m_mission._0024hBe();
+		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
+		FillDropItemInfo(GameStaticVar.gamePlayer._0024SXD(m_missionConfigId));
+		float num = (float)m_missionInfo._0024tjb(0) * 1f;
+		float num2 = ((m_mission != null) ? ((float)m_mission._0024THe() * 1f) : num);
+		bool flag = m_mission != null && m_mission._0024tHe();
 		FillProgressInfo(num2, num, flag, m_mission == null);
 	}
 
@@ -127,7 +127,7 @@ public class TravelMissionItemUIController : UIControllerBase
 
 	protected virtual void FillProgressInfo(float _1, float _1, bool _1, bool _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024xWd();
+		bool flag = GameStaticVar.gamePlayer._0024hBD();
 		m_progessBar.fillAmount = (flag ? 1f : (_1 * 1f / _1));
 		m_valueText.text = $"<size=40><color=#F19149FF>{(flag ? _1 : _1)}</color></size>/{_1}";
 		m_valueText.verticalOverflow = VerticalWrapMode.Overflow;
@@ -181,7 +181,7 @@ public class TravelMissionItemUIController : UIControllerBase
 		{
 			transform.position = _1.position;
 		}
-		m_getEffectPlayer._0024LPb(() =>
+		m_getEffectPlayer._0024pPb(() =>
 		{
 			m_getEffectPlayer.SetActiveSafely(_1: false);
 			m_effectObj.SetActiveSafely(_1: false);

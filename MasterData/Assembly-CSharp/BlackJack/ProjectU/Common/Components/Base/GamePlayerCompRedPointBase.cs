@@ -25,24 +25,24 @@ public abstract class GamePlayerCompRedPointBase : GamePlayerCompBase, IGamePlay
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024rmd();
-		m_compBasicBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024fQB()._0024uQd();
+		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public bool _0024xxD()
+	public bool _0024vCe()
 	{
-		return m_dcBase._0024eye();
+		return m_dcBase._0024MEE();
 	}
 
-	public RedPointCharSetUpInfo _0024XxD()
+	public RedPointCharSetUpInfo _0024VCe()
 	{
-		return m_dcBase._0024Eye();
+		return m_dcBase._0024nEE();
 	}
 
-	public bool _0024yxD(int _1, out bool _1, out bool _1, out Dictionary<int, bool> _1)
+	public bool _0024wCe(int _1, out bool _1, out bool _1, out Dictionary<int, bool> _1)
 	{
-		RedPointCharSetUpInfo redPointCharSetUpInfo = m_dcBase._0024Eye();
+		RedPointCharSetUpInfo redPointCharSetUpInfo = m_dcBase._0024nEE();
 		_1 = redPointCharSetUpInfo.CloseAllCharsRedPoint;
 		_1 = new Dictionary<int, bool>();
 		_1 = false;
@@ -60,7 +60,7 @@ public abstract class GamePlayerCompRedPointBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public bool _0024YxD(RedPointCharSetUpInfo _1, out int _1)
+	public bool _0024WCe(RedPointCharSetUpInfo _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == null)
@@ -98,11 +98,11 @@ public abstract class GamePlayerCompRedPointBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public void _0024zxD(RedPointCharSetUpInfo _1)
+	public void _0024xCe(RedPointCharSetUpInfo _1)
 	{
 		if (_1 != null)
 		{
-			m_dcBase._0024fye(_1);
+			m_dcBase._0024NEE(_1);
 		}
 	}
 }

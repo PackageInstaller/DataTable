@@ -123,14 +123,14 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 		SkillUIInfo skillUIInfo = new SkillUIInfo(m_skillId, SkillTypeEnum.PositiveSkill);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, (Text)null, m_categoGroupText, m_scopeGroupText, (Text)null);
 		m_titleText.text = skillUIInfo.m_name;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
-		int num = GameStaticVar.gamePlayer._0024Ysd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_CoolDown);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
+		int num = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_CoolDown);
 		m_coolGrouptext.SetTextSafely(num + StringTableId.StringTableId_TurnTip.GetString());
-		int num2 = GameStaticVar.gamePlayer._0024Ysd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_TurnRecover);
+		int num2 = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_TurnRecover);
 		m_recoverValueText.SetTextSafely(num2);
-		int num3 = GameStaticVar.gamePlayer._0024Ysd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
+		int num3 = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
 		m_costValueText.SetTextSafely(num3);
-		int num4 = GameStaticVar.gamePlayer._0024Ysd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SkillBuf);
+		int num4 = GameStaticVar.gamePlayer._0024Cxd(gDTribulationEntryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SkillBuf);
 		if (num4 > 0)
 		{
 			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(num4);
@@ -152,7 +152,7 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 	private void ShowDesc(List<int> _1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024kGb(m_skillConf.SkillDescStrKey));
+		stringBuilder.Append(ConfigDataUtils._0024MGb(m_skillConf.SkillDescStrKey));
 		stringBuilder.Append("\n");
 		foreach (int item in _1.OrderBy((int result) => result))
 		{
@@ -199,7 +199,7 @@ public class GDTribulationFaBaoSkillUIController : UIControllerBase
 		}
 		if (configDataSkillRangeInfo != null)
 		{
-			m_scopeGroupText.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
+			m_scopeGroupText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
 		}
 	}
 

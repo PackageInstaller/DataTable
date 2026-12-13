@@ -12,7 +12,7 @@ public static class ConfigDataCharacterGroupSkinInfoReflection
 
 	static ConfigDataCharacterGroupSkinInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiZDb25maWdEYXRhQ2hhcmFjdGVyR3JvdXBTa2luSW5mby5wcm90bxIUQmxh\n            Y2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1\n            YkRhdGFEZWZpbmUucHJvdG8iPwogQ29uZmlnRGF0YUNoYXJhY3Rlckdyb3Vw\n            U2tpbkluZm8SCgoCSUQYAiABKAUSDwoHU0tpbklkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiZDb25maWdEYXRhQ2hhcmFjdGVyR3JvdXBTa2luSW5mby5wcm90bxIUQmxh\r\n            Y2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1\r\n            YkRhdGFEZWZpbmUucHJvdG8iPwogQ29uZmlnRGF0YUNoYXJhY3Rlckdyb3Vw\r\n            U2tpbkluZm8SCgoCSUQYAiABKAUSDwoHU0tpbklkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

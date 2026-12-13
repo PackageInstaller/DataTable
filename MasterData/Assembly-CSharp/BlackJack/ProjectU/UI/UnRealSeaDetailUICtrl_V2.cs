@@ -85,7 +85,7 @@ public sealed class UnRealSeaDetailUICtrl_V2 : UIControllerBase
 		if (activityInfo != null)
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			if (!activityInfo._0024JCe(currServerTime) || activityInfo._0024iCe(currServerTime))
+			if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
 			{
 				flag = true;
 			}
@@ -110,7 +110,7 @@ public sealed class UnRealSeaDetailUICtrl_V2 : UIControllerBase
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
-				flag2 = GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID);
+				flag2 = GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
 				m_storyItemPool.Deactive();
 				m_battleItemPool.Deactive();
@@ -118,7 +118,7 @@ public sealed class UnRealSeaDetailUICtrl_V2 : UIControllerBase
 				m_noneItemPool.Deactive();
 				while (configDataUnrealSeaLevelInfo2 != null)
 				{
-					if (configDataUnrealSeaLevelInfo2.PreLevel != null && !GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo2.PreLevel.ID))
+					if (configDataUnrealSeaLevelInfo2.PreLevel != null && !GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo2.PreLevel.ID))
 					{
 						GameObject gameObject = m_noneItemPool.Allocate(out var _);
 						gameObject.SetActiveSafely(_1: true);
@@ -128,19 +128,19 @@ public sealed class UnRealSeaDetailUICtrl_V2 : UIControllerBase
 						{
 							if (configDataUnrealSeaLevelInfo2.PreLevel.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario)
 							{
-								componentInChildren.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_StoryLockTip);
+								componentInChildren.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StoryLockTip);
 							}
 							else if (configDataUnrealSeaLevelInfo2.PreLevel.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Challlenge)
 							{
-								componentInChildren.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChallengeLockTip);
+								componentInChildren.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeLockTip);
 							}
 							else if (configDataUnrealSeaLevelInfo2.PreLevel.LoopStage)
 							{
-								componentInChildren.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_RepeatLockTip);
+								componentInChildren.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RepeatLockTip);
 							}
 							else
 							{
-								componentInChildren.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelUpTip);
+								componentInChildren.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelUpTip);
 							}
 						}
 					}
@@ -183,7 +183,7 @@ public sealed class UnRealSeaDetailUICtrl_V2 : UIControllerBase
 			m_goText.SetActiveSafely(flag2 & flag3);
 			m_goText.transform.SetAsLastSibling();
 			m_scrollRect.verticalNormalizedPosition = 1f;
-			m_txtDesc.text = ConfigDataUtils._0024kGb(_1.ScenarioStrKey);
+			m_txtDesc.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
 		}
 		Vector2 anchoredPosition = m_rectTransform.anchoredPosition;
 		anchoredPosition.y = 0f;
@@ -224,11 +224,11 @@ public sealed class UnRealSeaDetailUICtrl_V2 : UIControllerBase
 
 	public static bool HasNewBattle(int _1)
 	{
-		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
+		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
 	}
 
 	public static void ClearNew(int _1)
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
 	}
 }

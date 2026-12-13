@@ -236,7 +236,7 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ArriveDesc1StrKey
@@ -251,7 +251,7 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string ArriveDesc1 => ConfigDataUtils._0024kGb(ArriveDesc1StrKey);
+	public string ArriveDesc1 => ConfigDataUtils._0024MGb(ArriveDesc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string ArriveDesc2StrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string ArriveDesc2 => ConfigDataUtils._0024kGb(ArriveDesc2StrKey);
+	public string ArriveDesc2 => ConfigDataUtils._0024MGb(ArriveDesc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string ArriveDesc3StrKey
@@ -281,7 +281,7 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string ArriveDesc3 => ConfigDataUtils._0024kGb(ArriveDesc3StrKey);
+	public string ArriveDesc3 => ConfigDataUtils._0024MGb(ArriveDesc3StrKey);
 
 	public static List<ConfigDataSBSectHuanShouBaseInfo> GetSeasonAllHuanShou(int _1)
 	{

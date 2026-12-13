@@ -115,8 +115,8 @@ public class BattleFaBaoEquipUITask(string _1) : UITask(_1)
 			}
 			return;
 		}
-		IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024GnD(_1);
-		if (faBaoActor != null && !m_playerContext.SetFaBaoActorInFormation(BattleStaticVar.hostTeamControllerId, faBaoActor._0024WKd(), _1, out var _3))
+		IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024WsD(_1);
+		if (faBaoActor != null && !m_playerContext.SetFaBaoActorInFormation(BattleStaticVar.hostTeamControllerId, faBaoActor._0024Zpd(), _1, out var _3))
 		{
 			Debug.Log("SetFaBaoActorInFormation failed errorCode: " + _3);
 			TipWindowUITask.ShowTipWindow(_3, TipWindowUITask.TipType.Normal);
@@ -140,7 +140,7 @@ public class BattleFaBaoEquipUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_FaBaoInstallFull);
 			return;
 		}
-		int num = _1._0024vjC();
+		int num = _1._0024RNC();
 		int bestSlotId4FaBao = BattleFaBaoHelper.GetBestSlotId4FaBao();
 		SendFaBaoCarrySlotEquipReq(num, bestSlotId4FaBao, _1: false);
 	}
@@ -149,7 +149,7 @@ public class BattleFaBaoEquipUITask(string _1) : UITask(_1)
 	{
 		if (BattleFaBaoHelper.IsFaBaoEquipped(_1))
 		{
-			int num = _1._0024vjC();
+			int num = _1._0024RNC();
 			int faBaoEquipSlotId = BattleFaBaoHelper.GetFaBaoEquipSlotId(_1);
 			SendFaBaoCarrySlotEquipReq(num, faBaoEquipSlotId, _1: true);
 		}

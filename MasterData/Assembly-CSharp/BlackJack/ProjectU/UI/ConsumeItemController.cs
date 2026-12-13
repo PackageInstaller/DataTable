@@ -35,7 +35,7 @@ public class ConsumeItemController : UIControllerBase
 	{
 		m_itemInfo = _1;
 		m_prevIntent = _1;
-		int num = GameStaticVar.gamePlayer._0024nOd(_1.ItemType, _1.ItemId);
+		int num = GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ItemId);
 		string format = ((num >= _1.Count) ? "<color=#23ED7DFF>{0}</color>/{1}" : "<color=#FF0000FF>{0}</color>/{1}");
 		m_text.text = string.Format(format, num, _1.Count);
 		m_iconImage.sprite = AssetUtility.GetSprite(_1.ItemIcon);

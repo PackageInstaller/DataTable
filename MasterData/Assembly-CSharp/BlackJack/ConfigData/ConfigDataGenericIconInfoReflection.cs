@@ -12,7 +12,7 @@ public static class ConfigDataGenericIconInfoReflection
 
 	static ConfigDataGenericIconInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch9Db25maWdEYXRhR2VuZXJpY0ljb25JbmZvLnByb3RvEhRCbGFja0phY2su\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\n            ZmluZS5wcm90byJCChlDb25maWdEYXRhR2VuZXJpY0ljb25JbmZvEgoKAklE\n            GAIgASgFEgwKBE5hbWUYAyABKAkSCwoDUmVzGAQgASgJYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch9Db25maWdEYXRhR2VuZXJpY0ljb25JbmZvLnByb3RvEhRCbGFja0phY2su\r\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\r\n            ZmluZS5wcm90byJCChlDb25maWdEYXRhR2VuZXJpY0ljb25JbmZvEgoKAklE\r\n            GAIgASgFEgwKBE5hbWUYAyABKAkSCwoDUmVzGAQgASgJYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

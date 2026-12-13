@@ -25,6 +25,6 @@ public static class InnerFakeStaticActorHelper
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024ahD(_1);
+		return projectUPlayerContext.GamePlayer._0024qmD(_1);
 	}
 }

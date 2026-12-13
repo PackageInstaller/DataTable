@@ -12,7 +12,7 @@ public static class ConfigDataSBSectMatchPunishInfoReflection
 
 	static ConfigDataSBSectMatchPunishInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhU0JTZWN0TWF0Y2hQdW5pc2hJbmZvLnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byJECh9Db25maWdEYXRhU0JTZWN0TWF0Y2hQdW5p\n            c2hJbmZvEgoKAklEGAIgASgFEhUKDU1hdGNoQ29vbERvd24YAyABKAViBnBy\n            b3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhU0JTZWN0TWF0Y2hQdW5pc2hJbmZvLnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byJECh9Db25maWdEYXRhU0JTZWN0TWF0Y2hQdW5p\r\n            c2hJbmZvEgoKAklEGAIgASgFEhUKDU1hdGNoQ29vbERvd24YAyABKAViBnBy\r\n            b3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

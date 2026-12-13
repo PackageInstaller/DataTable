@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerEventInfo
 {
 	[CompilerGenerated]
-	private int _0024ydA;
+	private int _0024bDA;
 
 	[CompilerGenerated]
-	private bool _0024YdA;
+	private bool _0024BDA;
 
 	public List<int> TreasureCardDropCards = new List<int>();
 
@@ -22,12 +22,12 @@ public class ClimbTowerEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ydA;
+			return _0024bDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ydA = value;
+			_0024bDA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class ClimbTowerEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YdA;
+			return _0024BDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YdA = value;
+			_0024BDA = value;
 		}
 	}
 }

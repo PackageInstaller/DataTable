@@ -90,7 +90,7 @@ public sealed class ConfigDataBackgroundInfo : IMessage<ConfigDataBackgroundInfo
 		}
 	}
 
-	public string PlaceName => ConfigDataUtils._0024kGb(PlaceNameStrKey);
+	public string PlaceName => ConfigDataUtils._0024MGb(PlaceNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBackgroundInfo()

@@ -140,11 +140,11 @@ public sealed class CharacterBreakUIController : UIControllerBase
 
 	public void UpdateView(BlackJack.ProjectU.Common.CharacterInfo _1, int _1, List<PropertyShow> _1)
 	{
-		StaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1.CharId) as StaticActor;
+		StaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.CharId) as StaticActor;
 		int num = _1.CharId;
 		if (staticActor != null)
 		{
-			num = staticActor._0024ReC();
+			num = staticActor._0024NIC();
 		}
 		m_heroWrap.SetActor(num, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_showState.SetToUIStateExtra("Gift");
@@ -159,16 +159,16 @@ public sealed class CharacterBreakUIController : UIControllerBase
 		if (talentSkillId != 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(talentSkillId);
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			m_aftScrollRect.normalizedPosition = Vector2.one;
-			m_afterText.SetContentText(ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey));
+			m_afterText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
 		}
 		m_beforeText.SetContentText("");
 		if (_1 != 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			m_beforeText.SetContentText(ConfigDataUtils._0024kGb(configDataPassiveSkillInfo2.DescStrKey));
+			m_beforeText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo2.DescStrKey));
 			m_befScrollRect.normalizedPosition = Vector2.one;
 		}
 	}
@@ -191,15 +191,15 @@ public sealed class CharacterBreakUIController : UIControllerBase
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		GameObject[] array = new GameObject[6] { m_propertyHpObj, m_propertyAtObj, m_propertyDfObj, m_propertyMgObj, m_propertyMdObj, m_propertyCrObj };
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(_1.CharId);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1.CharId);
 		int[] array2 = new int[6]
 		{
-			(int)(long)staticActor._0024CJC(),
-			(int)(long)staticActor._0024dJC(),
-			(int)(long)staticActor._0024DJC(),
-			(int)(long)staticActor._0024eJC(),
-			(int)(long)staticActor._0024EJC(),
-			(int)(long)staticActor._0024fJC()
+			(int)(long)staticActor._0024zNC(),
+			(int)(long)staticActor._0024ZNC(),
+			(int)(long)staticActor._0024aoC(),
+			(int)(long)staticActor._0024AoC(),
+			(int)(long)staticActor._0024boC(),
+			(int)(long)staticActor._0024BoC()
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -217,7 +217,7 @@ public sealed class CharacterBreakUIController : UIControllerBase
 		}
 		Text component = _1.transform.Find("ValueText").GetComponent<Text>();
 		Text component2 = _1.transform.Find("AddValueText").GetComponent<Text>();
-		_1.transform.Find("TitleText").GetComponent<Text>().text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		_1.transform.Find("TitleText").GetComponent<Text>().text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		if (_1 == PropertiesId.PropertiesId_CriticalRate_F)
 		{
 			int num = _1 / 10;

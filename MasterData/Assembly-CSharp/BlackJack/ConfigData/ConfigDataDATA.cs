@@ -66,7 +66,7 @@ public sealed class ConfigDataDATA : IMessage<ConfigDataDATA>, IMessage, IEquata
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDATA()

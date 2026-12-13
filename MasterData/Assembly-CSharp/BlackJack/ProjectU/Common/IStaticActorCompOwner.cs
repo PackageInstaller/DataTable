@@ -2,33 +2,33 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorCompOwner : ICommonActorCompOwner
 {
-	ICommonActorCompBasePropertiesEntry _0024Ljd();
+	ICommonActorCompBasePropertiesEntry _0024ONd();
 
-	IStaticActorCompAchievement _0024mjd();
+	IStaticActorCompAchievement _0024pNd();
 
-	IStaticActorCompStargazing _0024Mjd();
+	IStaticActorCompStargazing _0024PNd();
 
-	IStaticActorCompStarCrystal _0024njd();
+	IStaticActorCompStarCrystal _0024qNd();
 
-	IStaticActorCompEventDispatcher _0024Njd();
+	IStaticActorCompEventDispatcher _0024QNd();
 
-	IStaticActorCompBasic _0024ojd();
+	IStaticActorCompBasic _0024rNd();
 
-	IStaticActorCompSkill _0024Ojd();
+	IStaticActorCompSkill _0024RNd();
 
-	IStaticActorCompFetterGroup _0024pjd();
+	IStaticActorCompFetterGroup _0024sNd();
 
-	IStaticActorCompWeapon _0024Pjd();
+	IStaticActorCompWeapon _0024SNd();
 
-	IStaticActorCompDivineWeapon _0024qjd();
+	IStaticActorCompDivineWeapon _0024tNd();
 
-	IStaticActorCompInnerPower _0024Qjd();
+	IStaticActorCompInnerPower _0024TNd();
 
-	IStaticActorCompEquip _0024rjd();
+	IStaticActorCompEquip _0024uNd();
 
-	IStaticActorCompCondition _0024Rjd();
+	IStaticActorCompCondition _0024UNd();
 
-	IGamePlayerActorEnv _0024sjd();
+	IGamePlayerActorEnv _0024vNd();
 
-	IStaticActorEnv _0024Sjd();
+	IStaticActorEnv _0024VNd();
 }

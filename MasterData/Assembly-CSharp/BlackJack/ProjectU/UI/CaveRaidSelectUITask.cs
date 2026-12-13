@@ -131,14 +131,14 @@ public class CaveRaidSelectUITask : UITask
 
 	private void RegisterListener()
 	{
-		GameStaticVar.gamePlayer._0024jkd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024mOd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		GameStaticVar.gamePlayer._0024Jkd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024MOd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnSeasonRefresh(DateTime _1)
@@ -215,9 +215,9 @@ public class CaveRaidSelectUITask : UITask
 				CaveRaidSweepTipUITask.StartTask(m_selectedInfo.id, m_currIntent);
 				break;
 			}
-			int num = GameStaticVar.gamePlayer._0024VdD();
+			int num = GameStaticVar.gamePlayer._0024uiD();
 			string empty = string.Empty;
-			empty = ((num > m_selectedInfo.dangerLevel) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidSelectItemConfirm) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidSelectItemConfirmDanger));
+			empty = ((num > m_selectedInfo.dangerLevel) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemConfirm) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemConfirmDanger));
 			MessageBox.Show(string.Format(empty, m_selectedInfo.level, m_selectedInfo.maxLevel), () =>
 			{
 				new MountainGetNodesNetTask(m_selectedInfo.id).Start(() =>
@@ -235,7 +235,7 @@ public class CaveRaidSelectUITask : UITask
 	{
 		if (!_1.isUnlocked)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidSelectItemLocked));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemLocked));
 		}
 		else if (m_curState == MountainSeasonState.NotStart)
 		{
@@ -245,7 +245,7 @@ public class CaveRaidSelectUITask : UITask
 		else if (m_selectedInfo != _1)
 		{
 			string empty = string.Empty;
-			empty = ((m_curState != MountainSeasonState.Working) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidSelectItemCompleted) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidSelectItemRunning));
+			empty = ((m_curState != MountainSeasonState.Working) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemCompleted) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidSelectItemRunning));
 			TipWindowUITask.ShowTipWindow(empty);
 		}
 	}
@@ -258,8 +258,8 @@ public class CaveRaidSelectUITask : UITask
 		{
 			m_selectedInfo = null;
 		}
-		m_curState = GameStaticVar.gamePlayer._0024CTd();
-		int num = GameStaticVar.gamePlayer._0024Ytd();
+		m_curState = GameStaticVar.gamePlayer._0024Myd();
+		int num = GameStaticVar.gamePlayer._0024Iyd();
 		if (m_curState != MountainSeasonState.NotStart && ConfigDataLoader.Instance.GetConfigDataMountainInfo(num) != null)
 		{
 			for (int i = 0; i < m_openedGroupInfo.itemInfoList.Count; i++)

@@ -140,11 +140,11 @@ public class BotGameAssistCharacterInfoUIController : UIControllerBase
 			}
 		}
 		m_userStateCtrl.SetToUIStateExtra((num > 0) ? "Normal" : "None");
-		if (GMManager.Instance != null && GMManager.Instance._0024ZNb())
+		if (GMManager.Instance != null && GMManager.Instance._0024dob())
 		{
 			BotGameBetListItemUIController.ShowJoinModeInfoToLog(m_userInfo.Rank - 1, userInfoRT, displayInfo);
 		}
-		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(_1)));
+		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(_1)));
 		CommonUIStateController userRankStateCtrl = m_userRankStateCtrl;
 		string text;
 		if (m_userInfo.Rank == 1)

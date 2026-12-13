@@ -94,8 +94,8 @@ public class SouShenSelectCardUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyRoot);
 		m_currencyCtrl.Init(2, new List<int>
 		{
-			ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
-			ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
+			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
+			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
 		});
 		m_closeBtn.AddClickListener(() =>
 		{
@@ -182,8 +182,8 @@ public class SouShenSelectCardUIController : UIControllerBase
 		if (flag)
 		{
 			ILBOperationalActivityBase iLBOperationalActivityBase = m_activityCardPoolMap.get_Item(_1);
-			string text = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024FCe());
-			string text2 = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024gCe());
+			string text = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024RIe());
+			string text2 = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024sIe());
 			string text3 = string.Format(StringTableId.StringTableId_SouShenCardPoolOpenTimeTip.GetString(), text + " - " + text2, configDataSouShenSelectCardPoolInfo.Name);
 			m_openTimeText.SetTextSafely(text3);
 		}
@@ -210,9 +210,9 @@ public class SouShenSelectCardUIController : UIControllerBase
 	private void UpdateActivityCardPool(List<ConfigDataSouShenSelectCardPoolInfo> _1)
 	{
 		HashSet<int> hashSet = new HashSet<int>(_1.Select((ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo) => configDataSouShenSelectCardPoolInfo.ID));
-		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_SouShenSelectCard))
+		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_SouShenSelectCard))
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = item._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = item._0024QIe();
 			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && hashSet.Contains(configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1))
 			{
 				int p = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1;

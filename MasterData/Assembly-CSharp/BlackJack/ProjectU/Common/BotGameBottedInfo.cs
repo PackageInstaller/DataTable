@@ -6,32 +6,32 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameBottedInfo
 {
 	[CompilerGenerated]
-	private ulong _0024TaA;
+	private ulong _0024WaA;
 
 	public Dictionary<string, int> BotUserInfos = new Dictionary<string, int>();
 
 	[CompilerGenerated]
-	private int _0024uaA;
+	private int _0024xaA;
 
 	public Dictionary<string, int> BeBottedUserInfos = new Dictionary<string, int>();
 
 	[CompilerGenerated]
-	private string _0024UaA;
+	private string _0024XaA;
 
 	[CompilerGenerated]
-	private int _0024vaA;
+	private int _0024yaA;
 
 	public ulong MyReportId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TaA;
+			return _0024WaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TaA = value;
+			_0024WaA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class BotGameBottedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uaA;
+			return _0024xaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uaA = value;
+			_0024xaA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class BotGameBottedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UaA;
+			return _0024XaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UaA = value;
+			_0024XaA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class BotGameBottedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vaA;
+			return _0024yaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vaA = value;
+			_0024yaA = value;
 		}
 	}
 
@@ -85,7 +85,7 @@ public class BotGameBottedInfo
 		MyReportId = 0uL;
 	}
 
-	public BotGameBottedInfo _0024Jfb()
+	public BotGameBottedInfo _0024lfb()
 	{
 		BotGameBottedInfo botGameBottedInfo = new BotGameBottedInfo();
 		foreach (KeyValuePair<string, int> botUserInfo in BotUserInfos)
@@ -103,7 +103,7 @@ public class BotGameBottedInfo
 		return botGameBottedInfo;
 	}
 
-	public IEnumerable<string> _0024kfb()
+	public IEnumerable<string> _0024Lfb()
 	{
 		foreach (KeyValuePair<string, int> botUserInfo in BotUserInfos)
 		{
@@ -111,14 +111,14 @@ public class BotGameBottedInfo
 		}
 	}
 
-	public int _0024Kfb(string _1)
+	public int _0024mfb(string _1)
 	{
 		int value = 0;
 		BotUserInfos.TryGetValue(_1, out value);
 		return value;
 	}
 
-	public IEnumerable<string> _0024lfb()
+	public IEnumerable<string> _0024Mfb()
 	{
 		foreach (KeyValuePair<string, int> beBottedUserInfo in BeBottedUserInfos)
 		{

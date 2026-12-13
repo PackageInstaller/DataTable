@@ -194,7 +194,7 @@ public static class MoziRoadSkillTree
 					skill = num,
 					mapid = ((i == _1.Length - 1) ? _1 : 0)
 				});
-				treeNode._0024tPb(treeNode2);
+				treeNode._0024WPb(treeNode2);
 				treeNode = treeNode2;
 			}
 		}

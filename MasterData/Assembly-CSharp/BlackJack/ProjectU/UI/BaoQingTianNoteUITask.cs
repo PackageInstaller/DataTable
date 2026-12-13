@@ -81,7 +81,7 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		{
 			return null;
 		}
-		if (GameStaticVar.gamePlayer._0024OdD() == 0)
+		if (GameStaticVar.gamePlayer._0024niD() == 0)
 		{
 			return null;
 		}
@@ -179,7 +179,7 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024OdD());
+		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024niD());
 		m_caseIdList = configDataBaoQingTianActivityInfo.CaseList;
 		m_curCaseId = BaoQTUtilty.GetFistUnlockCase();
 		List<int> list = new List<int>();
@@ -192,7 +192,7 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		foreach (int item in list)
 		{
 			ConfigDataBaoQingTianCharacterInfo configDataBaoQingTianCharacterInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCharacterInfo(item);
-			if (GameStaticVar.gamePlayer._0024kkD(configDataBaoQingTianCharacterInfo.UnlockCond, out var _))
+			if (GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCharacterInfo.UnlockCond, out var _))
 			{
 				m_characterIdList.Add(item);
 			}
@@ -287,10 +287,10 @@ public class BaoQingTianNoteUITask(string _1) : UITask(_1)
 		if (configDataWayPointEventInfo != null)
 		{
 			int wayPointId2 = configDataWayPointEventInfo.GetWayPointId();
-			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(wayPointId2);
+			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(wayPointId2);
 			WayPointEventInfo info = new WayPointEventInfo(wayPointId, wayPointInfo);
 			Singleton<HappeningManager>.Instance.Happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, info, wayPointInfo, null, info.m_battleSceneId);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_EventReviewTip1), ConfigDataUtils._0024kGb(configDataWayPointEventInfo.NameStrKey)), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventReviewTip1), ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey)), () =>
 			{
 				PlayVideo(caseDescConfig.VideoId, () =>
 				{

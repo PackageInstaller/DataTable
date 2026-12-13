@@ -783,7 +783,7 @@ public sealed class ConfigDataPeakArenaSeasonInfo : IMessage<ConfigDataPeakArena
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public void ParseStartDateTime()
 	{

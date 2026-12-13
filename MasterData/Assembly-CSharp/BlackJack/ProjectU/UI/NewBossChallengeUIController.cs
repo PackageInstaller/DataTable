@@ -378,7 +378,7 @@ public class NewBossChallengeUIController : UIControllerBase
 			return;
 		}
 		int storeID = m_cfg.StoreID;
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(storeID);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(storeID);
 		List<int> list = new List<int>();
 		if (exchangeStore.Conf != null)
 		{
@@ -414,8 +414,8 @@ public class NewBossChallengeUIController : UIControllerBase
 	{
 		m_descPrefab.SetToUIStateExtra("Show");
 		ConfigDataAffixInfo affixInfoConf = _1.m_affixInfoConf;
-		m_titleText.text = ConfigDataUtils._0024kGb(affixInfoConf.NameStrKey);
-		m_detailText.text = ConfigDataUtils._0024kGb(affixInfoConf.DescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(affixInfoConf.NameStrKey);
+		m_detailText.text = ConfigDataUtils._0024MGb(affixInfoConf.DescStrKey);
 	}
 
 	private void UpdateRightUI()
@@ -454,7 +454,7 @@ public class NewBossChallengeUIController : UIControllerBase
 		BossChallengeExLevelInfo bossChallengeLevelInfo = m_curBossItemCtrl.BossChallengeLevelInfo;
 		BossChallengeExLevelSate state = bossChallengeLevelInfo.State;
 		int  = 0;
-		GameStaticVar.gamePlayer._0024EfD(bossChallengeLevelInfo.Id, out );
+		GameStaticVar.gamePlayer._0024dkD(bossChallengeLevelInfo.Id, out );
 		string text;
 		if (state == BossChallengeExLevelSate.Cleared)
 		{

@@ -22,7 +22,7 @@ public class WorldMapCloudGroupController : PrefabControllerBase
 	{
 		get
 		{
-			int num = m_playerContext.GamePlayer._0024MYd();
+			int num = m_playerContext.GamePlayer._0024kDD();
 			return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
 		}
 	}

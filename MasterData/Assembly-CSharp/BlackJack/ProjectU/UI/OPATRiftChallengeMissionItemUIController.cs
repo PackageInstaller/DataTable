@@ -56,13 +56,13 @@ public class OPATRiftChallengeMissionItemUIController : UIControllerBase
 		}
 		m_itemMissionCnf = _1;
 		m_missionInfo = _1;
-		int num = _1._0024ECe().OperationalActivityParms.IndexOf(_1);
-		if (num < 0 || num >= _1._0024ECe().Reward.Count)
+		int num = _1._0024QIe().OperationalActivityParms.IndexOf(_1);
+		if (num < 0 || num >= _1._0024QIe().Reward.Count)
 		{
-			Debug.LogError("UpdateInfo: index out of range, index=" + num + ", count=" + _1._0024ECe().Reward.Count);
+			Debug.LogError("UpdateInfo: index out of range, index=" + num + ", count=" + _1._0024QIe().Reward.Count);
 			return;
 		}
-		int num2 = _1._0024ECe().Reward.get_Item(num);
+		int num2 = _1._0024QIe().Reward.get_Item(num);
 		CommonLogicUtil.ConvertDropIdToBagItemBase(num2, out var _2);
 		if (_2 == null || _2.Count < 1)
 		{

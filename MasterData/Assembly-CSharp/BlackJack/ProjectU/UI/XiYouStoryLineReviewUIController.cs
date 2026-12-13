@@ -51,7 +51,7 @@ public class XiYouStoryLineReviewUIController : UIControllerBase
 		m_itemPool.Deactive();
 		foreach (ConfigDataUnrealSeaLineExtInfo item in _1)
 		{
-			bool flag = item.LineSections.Any((LineSectionInfo lineSectionInfo) => GameStaticVar.gamePlayer._0024GuD(lineSectionInfo.SectionType, lineSectionInfo.SectionId));
+			bool flag = item.LineSections.Any((LineSectionInfo lineSectionInfo) => GameStaticVar.gamePlayer._0024yzD(lineSectionInfo.SectionType, lineSectionInfo.SectionId));
 			XiYouStoryLineReviewItemGroupController itemGroupCtrl = m_itemGroupPool.Allocate();
 			itemGroupCtrl.FillInfo(item.ID, flag);
 			itemGroupCtrl.transform.SetAsLastSibling();

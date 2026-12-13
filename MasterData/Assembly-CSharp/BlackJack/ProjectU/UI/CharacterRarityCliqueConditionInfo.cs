@@ -14,6 +14,6 @@ public class CharacterRarityCliqueConditionInfo : CliqueSingleParamBoolCondition
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024IbC() == (Rarity)GetParam(0);
+		return _1._0024EFC() == (Rarity)GetParam(0);
 	}
 }

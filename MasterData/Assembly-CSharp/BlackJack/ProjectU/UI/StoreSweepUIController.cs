@@ -63,7 +63,7 @@ public class StoreSweepUIController : UIControllerBase
 		bool flag = true;
 		if (_1.OpenCondition != null && _1.OpenCondition.Count > 0)
 		{
-			flag = GameStaticVar.gamePlayer._0024kkD(_1.OpenCondition, out var _);
+			flag = GameStaticVar.gamePlayer._0024aPD(_1.OpenCondition, out var _);
 		}
 		m_sweepState.SetToUIStateExtra(flag ? "Sweep" : "NotTurneDon");
 		m_sweepEnergyCost.SetTextSafely(_1.UseEnergy);

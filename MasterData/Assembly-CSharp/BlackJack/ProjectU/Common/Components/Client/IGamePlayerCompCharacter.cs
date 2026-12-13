@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCompCharacter : IGamePlayerCompCharacterBase, IGamePlayerCharacterBase, IGamePlayerComp, IGamePlayerCharacter
 {
-	void _0024NPd(int _1);
+	void _0024Rud(int _1);
 
-	void _0024oPd(int _1);
+	void _0024sud(int _1);
 
-	void _0024OPd(IStaticActor _1);
+	void _0024Sud(IStaticActor _1);
 }

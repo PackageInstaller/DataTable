@@ -56,7 +56,7 @@ public class FlopGameBagUseUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_nameText.text = ConfigDataUtils._0024kGb(BagItem.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(BagItem.ItemConfig.ItemNameStrKey);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(BagItem.m_itemId);
 		m_numText.text = BagItem.m_count.ToString();
 		m_itemCtrl.SetItemInfo(BagItem, _1: false, CharacterDetailDataType.Normal);

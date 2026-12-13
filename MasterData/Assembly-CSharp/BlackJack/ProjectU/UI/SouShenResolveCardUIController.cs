@@ -62,7 +62,7 @@ public class SouShenResolveCardUIController : UIControllerBase
 			souShenCardItemUIController.UpdateItem(0, key, true, _1.get_Item(key), false, false);
 			m_cardItemList.Add(souShenCardItemUIController);
 		}
-		m_tipText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardDecompoundTip), _1);
+		m_tipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardDecompoundTip), _1);
 		ConfigDataSouShenConstInfo constValue = ConfigDataSouShenConstInfo.ConstValue;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(constValue.YaoChenItemId);
 		m_itemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);

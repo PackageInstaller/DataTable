@@ -15,102 +15,102 @@ public class CommonActorCompTalent : CommonActorCompBase, ICommonActorCompTalent
 	{
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
 		_0024mk = new CharacterCompPassiveSkillPropertiesProvider(m_owner);
-		_0024Mk = _0024nkC();
-		_0024mk._0024Yy(new int[1] { _0024Mk });
-		m_owner._0024Qcd()._0024AIC(() =>
+		_0024Mk = _0024JOC();
+		_0024mk._0024xy(new int[1] { _0024Mk });
+		m_owner._0024SGd()._0024xMC(() =>
 		{
-			_0024NkC();
+			_0024kOC();
 		});
-		m_owner._0024Qcd()._0024BIC(() =>
+		m_owner._0024SGd()._0024yMC(() =>
 		{
-			_0024NkC();
+			_0024kOC();
 		});
-		m_owner._0024Ocd()._0024zJC(this);
-		m_owner._0024lAC()._0024zJC(this);
+		m_owner._0024QGd()._0024VoC(this);
+		m_owner._0024hfC()._0024VoC(this);
 		return true;
 	}
 
-	protected void _0024IV()
+	protected void _0024iV()
 	{
-		_0024NkC();
+		_0024kOC();
 	}
 
-	public void _0024NkC()
+	public void _0024kOC()
 	{
-		int num = _0024nkC();
+		int num = _0024JOC();
 		if (_0024Mk != num)
 		{
 			_0024Mk = num;
-			_0024mk._0024aY();
-			_0024mk._0024zy(_0024Mk);
+			_0024mk._0024Yy();
+			_0024mk._0024Xy(_0024Mk);
 		}
 	}
 
-	public int _0024nkC()
+	public int _0024JOC()
 	{
-		return m_owner._0024Qcd()._0024YiC();
+		return m_owner._0024SGd()._0024vMC();
 	}
 
-	public bool _0024HIC(int _1)
+	public bool _0024enC(int _1)
 	{
-		return _0024mk._0024HIC(_1);
+		return _0024mk._0024enC(_1);
 	}
 
-	public bool _0024iIC(PropertiesId _1)
+	public bool _0024EnC(PropertiesId _1)
 	{
-		return _0024mk._0024iIC(_1);
+		return _0024mk._0024EnC(_1);
 	}
 
-	public int _0024IIC()
+	public int _0024fnC()
 	{
-		return _0024mk._0024IIC();
+		return _0024mk._0024fnC();
 	}
 
-	public bool _0024jIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024FnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024mk._0024jIC(_1, out _1);
+		return _0024mk._0024FnC(_1, out _1);
 	}
 
-	public bool _0024JIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024gnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024mk._0024JIC(_1, out _1);
+		return _0024mk._0024gnC(_1, out _1);
 	}
 
-	public bool _0024kIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024GnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024mk._0024kIC(_1, out _1);
+		return _0024mk._0024GnC(_1, out _1);
 	}
 
-	public bool _0024KIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024hnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024mk._0024KIC(_1, out _1);
+		return _0024mk._0024hnC(_1, out _1);
 	}
 
-	public bool _0024lIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024HnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024mk._0024lIC(_1, out _1);
+		return _0024mk._0024HnC(_1, out _1);
 	}
 
-	public void _0024LIC(Action<int> _1)
+	public void _0024inC(Action<int> _1)
 	{
-		_0024mk._0024LIC(_1);
+		_0024mk._0024inC(_1);
 	}
 
-	public void _0024mIC(Action<int> _1)
+	public void _0024InC(Action<int> _1)
 	{
-		_0024mk._0024mIC(_1);
+		_0024mk._0024InC(_1);
 	}
 
-	public override void _0024pIC()
+	public override void _0024LnC()
 	{
-		base._0024pIC();
-		_0024mk._0024pIC();
+		base._0024LnC();
+		_0024mk._0024LnC();
 	}
 }

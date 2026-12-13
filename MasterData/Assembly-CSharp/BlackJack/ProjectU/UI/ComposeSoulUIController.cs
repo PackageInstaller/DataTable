@@ -121,7 +121,7 @@ public sealed class ComposeSoulUIController : UIControllerBase
 			}
 		}
 		m_costtxt.text = m_recipeCfg.NeedCurrencyCount.ToString();
-		if (m_recipeCfg.NeedCurrencyCount > projectUPlayerContext.GamePlayer._0024BeD(CurrencyType.CurrencyType_Gold))
+		if (m_recipeCfg.NeedCurrencyCount > projectUPlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold))
 		{
 			m_costtxt.color = Color.red;
 		}

@@ -100,13 +100,13 @@ public class CommandLineModuleObjects : CommandLineModule
 			CommandLineCore.Print($"ShowCharacterProperties args{text} is not number");
 			return;
 		}
-		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ahD(result);
+		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024qmD(result);
 		if (staticActor == null)
 		{
 			CommandLineCore.Print("ShowCharacterProperties can't find actor id:" + result);
 			return;
 		}
-		staticActor._0024qGD();
+		staticActor._0024OLD();
 		CommandLineCore.Print($"ShowCharacterProperties:{result} OK, check unity console!");
 	}
 
@@ -133,13 +133,13 @@ public class CommandLineModuleObjects : CommandLineModule
 			CommandLineCore.Print($"ShowCharacterBattlePower args{text} is not number");
 			return;
 		}
-		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ahD(result);
+		IStaticActor staticActor = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024qmD(result);
 		if (staticActor == null)
 		{
 			CommandLineCore.Print("ShowCharacterBattlePower can't find actor id:" + result);
 			return;
 		}
-		staticActor._0024hfC();
+		staticActor._0024DJC();
 		CommandLineCore.Print($"ShowCharacterBattlePower:{result} OK, check unity console!");
 	}
 }

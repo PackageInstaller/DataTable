@@ -110,7 +110,7 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 
 	protected override void UpdateDataCache()
 	{
-		m_itemCount = m_playerContext.GamePlayer._0024MOd(m_itemInfo.ID, ItemType.ItemType_Item);
+		m_itemCount = m_playerContext.GamePlayer._0024Qtd(m_itemInfo.ID, ItemType.ItemType_Item);
 	}
 
 	protected override void UpdateView()
@@ -138,7 +138,7 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 	{
 		if (m_itemCount == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuLingNotEnoughTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuLingNotEnoughTip));
 			return;
 		}
 		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(m_itemInfo.ID, m_itemInfo.ItemType, 1);
@@ -148,7 +148,7 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 			if (itemUseNetTask2.Result == 0)
 			{
 				StringTableId stringTableId = ((m_itemInfo.FunParams.Count > 0 && m_itemInfo.FunParams.get_Item(0) == 1) ? StringTableId.StringTableId_JiuRuTowerMainTowerTip : StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowreChallengeTimeAddTip), ConfigDataUtils._0024KGb(stringTableId)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowreChallengeTimeAddTip), ConfigDataUtils._0024nGb(stringTableId)));
 				OnBackButtonClick(null);
 				if (EventOnChallengeCountAdd != null)
 				{

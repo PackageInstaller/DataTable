@@ -10,40 +10,40 @@ public class ActorSkillExtraActive : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			if (skillPipeTarget is BattleActorChar battleActorChar && battleActorChar._0024PeC())
+			if (skillPipeTarget is BattleActorChar battleActorChar && battleActorChar._0024lIC())
 			{
-				if (battleActorChar._0024FcC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
+				if (battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
 				{
-					_0024TdA()._0024iab(battleActorChar, ProcessImmuneType.ExtraActive);
+					_0024rdA()._0024Jab(battleActorChar, ProcessImmuneType.ExtraActive);
 					return;
 				}
 				list.Add(skillPipeTarget);
 				battleActorChar._0024qI(_1: false, m_owner);
 			}
 		}
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
 		if (actionProcessAttackBase != null)
 		{
 			foreach (BattleActorBase item in list)
 			{
-				actionProcessAttackBase._0024KZA(item._0024EbC());
+				actionProcessAttackBase._0024mZA(item._0024AFC());
 			}
 		}
 		int num = actionProcessAttackBase?.m_id ?? 0;
 		foreach (BattleActorBase item2 in list)
 		{
-			_0024YfA(item2 as BattleActorChar, num);
+			_0024WfA(item2 as BattleActorChar, num);
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 
-	private void _0024YfA(BattleActorChar _1, int _1)
+	private void _0024WfA(BattleActorChar _1, int _1)
 	{
-		m_owner._0024XZA(m_owner, _1, _1, 0);
+		m_owner._0024zZA(m_owner, _1, _1, 0);
 	}
 }

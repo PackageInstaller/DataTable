@@ -55,7 +55,7 @@ public static class XiYouRogueUIUtil
 
 	public static int GetPlayerRelicCount(int _1)
 	{
-		List<XiyouRelicInfo> relicInfos = GameStaticVar.gamePlayer._0024TUD().RelicInfos;
+		List<XiyouRelicInfo> relicInfos = GameStaticVar.gamePlayer._0024lae().RelicInfos;
 		int num = 0;
 		foreach (XiyouRelicInfo item in relicInfos)
 		{
@@ -130,7 +130,7 @@ public static class XiYouRogueUIUtil
 									{
 										if (xiYouWayPointEventCompleteNetTask.Result == 0)
 										{
-											Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+											Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 										}
 									});
 								}
@@ -142,7 +142,7 @@ public static class XiYouRogueUIUtil
 							{
 								if (xiYouWayPointEventCompleteNetTask.Result == 0)
 								{
-									Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+									Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 								}
 							});
 						}
@@ -221,13 +221,13 @@ public static class XiYouRogueUIUtil
 	public static bool IsVeteran()
 	{
 		int  = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_Xiyou, 100, out );
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_Xiyou, 100, out );
 		if ( > 0)
 		{
 			return true;
 		}
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024kkD(ConstInfo.VeteranCondition, out _2))
+		if (GameStaticVar.gamePlayer._0024aPD(ConstInfo.VeteranCondition, out _2))
 		{
 			return true;
 		}
@@ -236,7 +236,7 @@ public static class XiYouRogueUIUtil
 
 	public static bool IsGamePass()
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo != null && xiyouGameInfo.Level > xiyouGameInfo.MapInfo.WayPointGroupConfIdList.Count - 1)
 		{
 			return true;
@@ -351,7 +351,7 @@ public static class XiYouRogueUIUtil
 		{
 			foreach (XiyouRelicInfo relicInfo in _1.RelicInfos)
 			{
-				if (relicInfo._0024onb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
+				if (relicInfo._0024Rnb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
 				{
 					list.Add(relicInfo);
 				}
@@ -367,7 +367,7 @@ public static class XiYouRogueUIUtil
 		{
 			foreach (XiyouRelicInfo relicInfo in _1.RelicInfos)
 			{
-				if (relicInfo._0024onb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
+				if (relicInfo._0024Rnb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
 				{
 					list.Add(relicInfo);
 				}

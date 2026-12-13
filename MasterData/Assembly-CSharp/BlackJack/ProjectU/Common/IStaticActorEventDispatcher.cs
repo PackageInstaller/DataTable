@@ -4,43 +4,43 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorEventDispatcher
 {
-	void _0024ihd(Action _1);
+	void _0024KLd(Action _1);
 
-	void _0024Ihd(Action _1);
+	void _0024lLd(Action _1);
 
-	void _0024jhd(Action<int, int, int> _1);
+	void _0024LLd(Action<int, int, int> _1);
 
-	void _0024Jhd(Action<int, int, int> _1);
+	void _0024mLd(Action<int, int, int> _1);
 
-	void _0024khd(Action<int, int> _1);
+	void _0024MLd(Action<int, int> _1);
 
-	void _0024Khd(Action<int, int> _1);
+	void _0024nLd(Action<int, int> _1);
 
-	void _0024lhd(Action<int, int> _1);
+	void _0024NLd(Action<int, int> _1);
 
-	void _0024Lhd(Action<int, int> _1);
+	void _0024oLd(Action<int, int> _1);
 
-	void _0024mhd(Action<int, int> _1);
+	void _0024OLd(Action<int, int> _1);
 
-	void _0024Mhd(Action<int, int> _1);
+	void _0024pLd(Action<int, int> _1);
 
-	void _0024nhd(Action<int> _1);
+	void _0024PLd(Action<int> _1);
 
-	void _0024Nhd(Action<int> _1);
+	void _0024qLd(Action<int> _1);
 
-	void _0024ohd(Action<int> _1);
+	void _0024QLd(Action<int> _1);
 
-	void _0024Ohd(Action<int> _1);
+	void _0024rLd(Action<int> _1);
 
-	void _0024phd(Action<int, int, int> _1);
+	void _0024RLd(Action<int, int, int> _1);
 
-	void _0024Phd(Action<int, int, int> _1);
+	void _0024sLd(Action<int, int, int> _1);
 
-	void _0024qhd(Action<int, int, int> _1);
+	void _0024SLd(Action<int, int, int> _1);
 
-	void _0024Qhd(Action<int, int, int> _1);
+	void _0024tLd(Action<int, int, int> _1);
 
-	void _0024rhd(Action<int, int> _1);
+	void _0024TLd(Action<int, int> _1);
 
-	void _0024Rhd(Action<int, int> _1);
+	void _0024uLd(Action<int, int> _1);
 }

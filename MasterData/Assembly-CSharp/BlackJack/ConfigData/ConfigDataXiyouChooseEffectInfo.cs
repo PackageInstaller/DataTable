@@ -117,7 +117,7 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string NormalDescStrKey
@@ -132,7 +132,7 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 	}
 
-	public string NormalDesc => ConfigDataUtils._0024kGb(NormalDescStrKey);
+	public string NormalDesc => ConfigDataUtils._0024MGb(NormalDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SelectDescStrKey
@@ -147,7 +147,7 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 	}
 
-	public string SelectDesc => ConfigDataUtils._0024kGb(SelectDescStrKey);
+	public string SelectDesc => ConfigDataUtils._0024MGb(SelectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouChooseEffectInfo()

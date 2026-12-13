@@ -21,7 +21,7 @@ public class StartCondition : Precondition
 		}
 	}
 
-	public override void _0024vuc(Agent _1, Effector.EPhase _1)
+	public override void _0024rYc(Agent _1, Effector.EPhase _1)
 	{
 		for (int i = 0; i < m_effectors.Count; i++)
 		{
@@ -29,13 +29,13 @@ public class StartCondition : Precondition
 		}
 	}
 
-	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public override bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		if (!(_1._0024rD() is StartCondition))
 		{
 			return false;
 		}
-		return base._0024Ruc(_1, _1);
+		return base._0024NYc(_1, _1);
 	}
 
 	public int _0024Te()
@@ -43,23 +43,23 @@ public class StartCondition : Precondition
 		return m_targetId;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return null;
 	}
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
 		if (m_loadAttachment)
 		{
 			Effector.EffectorConfig effectorConfig = new Effector.EffectorConfig();
-			if (effectorConfig._0024ruc(_1))
+			if (effectorConfig._0024nYc(_1))
 			{
 				m_effectors.Add(effectorConfig);
 			}
 			return;
 		}
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);

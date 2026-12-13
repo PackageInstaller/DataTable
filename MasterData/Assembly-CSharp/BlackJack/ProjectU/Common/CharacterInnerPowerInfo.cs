@@ -9,7 +9,7 @@ public class CharacterInnerPowerInfo
 	public Dictionary<InnerPowerBranch, int> Branch2Level = new Dictionary<InnerPowerBranch, int>(new InnerPowerBranchComparer());
 
 	[CompilerGenerated]
-	private int _0024QCA;
+	private int _0024TCA;
 
 	public CharacterInnerForceInfo InnerForceInfo = new CharacterInnerForceInfo();
 
@@ -18,25 +18,25 @@ public class CharacterInnerPowerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QCA;
+			return _0024TCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QCA = value;
+			_0024TCA = value;
 		}
 	}
 
-	public static CharacterInnerPowerInfo _0024Ugb(int _1)
+	public static CharacterInnerPowerInfo _0024xgb(int _1)
 	{
 		CharacterInnerPowerInfo characterInnerPowerInfo = new CharacterInnerPowerInfo();
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
 		if (configDataInnerPowerInfo != null)
 		{
 			int needCharLevel = configDataInnerPowerInfo.AwakenUnit.NeedCharLevel;
-			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Main, _0024Vgb(configDataInnerPowerInfo.Branch2Units.get_Item(InnerPowerBranch.InnerPowerBranch_Main), needCharLevel));
-			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support1, _0024Vgb(configDataInnerPowerInfo.Branch2Units.get_Item(InnerPowerBranch.InnerPowerBranch_Support1)));
-			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, _0024Vgb(configDataInnerPowerInfo.Branch2Units.get_Item(InnerPowerBranch.InnerPowerBranch_Support2)));
+			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Main, _0024ygb(configDataInnerPowerInfo.Branch2Units.get_Item(InnerPowerBranch.InnerPowerBranch_Main), needCharLevel));
+			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support1, _0024ygb(configDataInnerPowerInfo.Branch2Units.get_Item(InnerPowerBranch.InnerPowerBranch_Support1)));
+			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, _0024ygb(configDataInnerPowerInfo.Branch2Units.get_Item(InnerPowerBranch.InnerPowerBranch_Support2)));
 		}
 		else
 		{
@@ -44,22 +44,22 @@ public class CharacterInnerPowerInfo
 			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support1, 0);
 			characterInnerPowerInfo.Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, 0);
 		}
-		characterInnerPowerInfo.InnerForceInfo = CharacterInnerForceInfo._0024zIb(_1);
+		characterInnerPowerInfo.InnerForceInfo = CharacterInnerForceInfo._0024Bjb(_1);
 		return characterInnerPowerInfo;
 	}
 
-	public static CharacterInnerPowerInfo _0024vgb(CharInstanceInnerPowerInfo _1)
+	public static CharacterInnerPowerInfo _0024Xgb(CharInstanceInnerPowerInfo _1)
 	{
 		CharacterInnerPowerInfo characterInnerPowerInfo = new CharacterInnerPowerInfo();
 		foreach (KeyValuePair<InnerPowerBranch, int> item in _1.Branch2Level)
 		{
 			characterInnerPowerInfo.Branch2Level.set_Item(item.Key, item.Value);
 		}
-		characterInnerPowerInfo.InnerForceInfo = CharacterInnerForceInfo._0024ZIb(_1.InnerForceInfo);
+		characterInnerPowerInfo.InnerForceInfo = CharacterInnerForceInfo._0024cjb(_1.InnerForceInfo);
 		return characterInnerPowerInfo;
 	}
 
-	private static int _0024Vgb(List<ConfigDataInnerPowerUnitInfo> _1, int _1 = 0)
+	private static int _0024ygb(List<ConfigDataInnerPowerUnitInfo> _1, int _1 = 0)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -83,12 +83,12 @@ public class CharacterInnerPowerInfo
 		Branch2Level.set_Item(InnerPowerBranch.InnerPowerBranch_Support2, 0);
 	}
 
-	public void _0024wgb()
+	public void _0024Ygb()
 	{
-		InnerForceInfo._0024ajb();
+		InnerForceInfo._0024Cjb();
 	}
 
-	public CharacterInnerPowerInfo _0024Wgb()
+	public CharacterInnerPowerInfo _0024zgb()
 	{
 		CharacterInnerPowerInfo characterInnerPowerInfo = new CharacterInnerPowerInfo();
 		characterInnerPowerInfo.UseCommonPoint = UseCommonPoint;
@@ -96,7 +96,7 @@ public class CharacterInnerPowerInfo
 		{
 			characterInnerPowerInfo.Branch2Level.set_Item(item.Key, item.Value);
 		}
-		characterInnerPowerInfo.InnerForceInfo = InnerForceInfo._0024Ajb();
+		characterInnerPowerInfo.InnerForceInfo = InnerForceInfo._0024djb();
 		return characterInnerPowerInfo;
 	}
 

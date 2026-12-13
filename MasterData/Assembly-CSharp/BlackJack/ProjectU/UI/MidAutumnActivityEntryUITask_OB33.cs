@@ -215,7 +215,7 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 			LogError("OpenLevelPanel: activity is null!");
 			return;
 		}
-		OperationalActivityType operationalActivityType = activityInfo._0024eCe();
+		OperationalActivityType operationalActivityType = activityInfo._0024qIe();
 		if (operationalActivityType != OperationalActivityType.OperationalActivityType_UnrealSea)
 		{
 			LogError("OpenLevelPanel: activity type isn't UnrealSea! " + operationalActivityType);
@@ -268,7 +268,7 @@ public class MidAutumnActivityEntryUITask_OB33(string _1) : UITask(typeof(MidAut
 		for (int i = 0; i < unrealSeaConfigs.Count; i++)
 		{
 			int iD = unrealSeaConfigs.get_Item(i).ID;
-			if (m_playerContext.GamePlayer._0024xTD(iD))
+			if (m_playerContext.GamePlayer._0024OzD(iD))
 			{
 				num = iD;
 			}

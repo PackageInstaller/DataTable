@@ -83,7 +83,7 @@ public class ArenaBattleLoadingUIController : LoadingUIController
 
 	public override void HideLoadingUI(Action<bool> _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024ifd() % 2 == 0;
+		bool flag = GameStaticVar.gamePlayer._0024kJd() % 2 == 0;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.isReportReplay && Singleton<BattleManager>.Instance.replayContext != null && Singleton<BattleManager>.Instance.replayContext.battleRecord != null)
 		{
 			flag = Singleton<BattleManager>.Instance.replayContext.battleRecord.m_randomSeed % 2 == 0;

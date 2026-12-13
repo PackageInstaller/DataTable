@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaAchieveGradeDataInfo
 {
 	[CompilerGenerated]
-	private int _0024ZmA;
+	private int _0024knA;
 
 	[CompilerGenerated]
-	private int _0024aMA;
+	private int _0024KnA;
 
 	[CompilerGenerated]
-	private int _0024AMA;
+	private int _0024lnA;
 
 	[CompilerGenerated]
-	private int _0024bMA;
+	private int _0024LnA;
 
 	[CompilerGenerated]
-	private int _0024BMA;
+	private int _0024mnA;
 
 	public int Grade
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZmA;
+			return _0024knA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZmA = value;
+			_0024knA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class PeakArenaAchieveGradeDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aMA;
+			return _0024KnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aMA = value;
+			_0024KnA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class PeakArenaAchieveGradeDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AMA;
+			return _0024lnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AMA = value;
+			_0024lnA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class PeakArenaAchieveGradeDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bMA;
+			return _0024LnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bMA = value;
+			_0024LnA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class PeakArenaAchieveGradeDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BMA;
+			return _0024mnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BMA = value;
+			_0024mnA = value;
 		}
 	}
 }

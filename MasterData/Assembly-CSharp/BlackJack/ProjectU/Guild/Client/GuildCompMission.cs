@@ -20,7 +20,7 @@ public class GuildCompMission : GuildCompMissionBase, IGuildCompMission, IGuildC
 		{
 			return false;
 		}
-		m_compBasic = m_owner._0024lXc() as IGuildCompBasic;
+		m_compBasic = m_owner._0024hcC() as IGuildCompBasic;
 		return true;
 	}
 

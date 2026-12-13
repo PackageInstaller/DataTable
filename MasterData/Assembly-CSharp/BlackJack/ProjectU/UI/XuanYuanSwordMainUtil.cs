@@ -21,28 +21,28 @@ public static class XuanYuanSwordMainUtil
 		bool flag = false;
 		int dayOfYear = PlayerContext.GetCurrServerTime().DayOfYear;
 		int  = 0;
-		PlayerContext.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_ClimbTower, 0, out );
+		PlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_ClimbTower, 0, out );
 		if ( != dayOfYear)
 		{
 			flag = true;
 		}
 		bool flag2 = StrangeMazeUtil.HasExchangeNewGood(GetActivityId());
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ClimbTowerMain_Store), flag2 ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ClimbTowerMain_Store), flag2 ? 1 : 0);
 		bool flag3 = CommonActivityAchievementUITask.HasReadPoint(MissionType.MissionType_ClimbTower);
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ClimbTowerMain_Achievement), flag3 ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ClimbTowerMain), (flag | flag2 | flag3) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ClimbTowerMain_Achievement), flag3 ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ClimbTowerMain), (flag | flag2 | flag3) ? 1 : 0);
 		return flag | flag2 | flag3;
 	}
 
 	public static bool IsXuanYuanSwordOpen()
 	{
 		bool result = true;
-		if (!PlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ClimbTower, out var _))
+		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ClimbTower, out var _))
 		{
 			result = false;
 		}
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
-		if (activityInfo == null || !activityInfo._0024jCe(PlayerContext.GetCurrServerTime()))
+		if (activityInfo == null || !activityInfo._0024vIe(PlayerContext.GetCurrServerTime()))
 		{
 			result = false;
 		}
@@ -55,7 +55,7 @@ public static class XuanYuanSwordMainUtil
 
 	public static bool IsClimbingTower(int _1)
 	{
-		return PlayerContext.GamePlayer._0024OID(_1) != null;
+		return PlayerContext.GamePlayer._0024EoD(_1) != null;
 	}
 
 	public static ConfigDataClimbTowerGameInfo GetCurClimbTowerGameInfo()
@@ -65,7 +65,7 @@ public static class XuanYuanSwordMainUtil
 		{
 			return null;
 		}
-		ConfigDataClimbTowerActivityInfo configDataClimbTowerActivityInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1);
+		ConfigDataClimbTowerActivityInfo configDataClimbTowerActivityInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1);
 		if (configDataClimbTowerActivityInfo == null)
 		{
 			return null;
@@ -75,12 +75,12 @@ public static class XuanYuanSwordMainUtil
 
 	public static int GetActivityId()
 	{
-		return GetActivityInfo()?._0024dCe() ?? 0;
+		return GetActivityInfo()?._0024pIe() ?? 0;
 	}
 
 	public static ILBOperationalActivityBase GetActivityInfo()
 	{
-		return PlayerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_ClimbTower, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024jCe(PlayerContext.GetCurrServerTime()));
+		return PlayerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_ClimbTower, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024vIe(PlayerContext.GetCurrServerTime()));
 	}
 
 	public static List<int> GetEndingIdList(int _1)

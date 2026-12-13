@@ -127,7 +127,7 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 			}
 			EnablePipelineStateMask(PipeLineStateMaskType.InitList);
 		}
-		m_aidList = GameStaticVar.gamePlayer._0024kFd(_1: false);
+		m_aidList = GameStaticVar.gamePlayer._0024Mkd(_1: false);
 	}
 
 	protected override void UpdateView()
@@ -178,7 +178,7 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 		BotGameAssistUserInfo botGameAssistUserInfo = m_userDic.get_Item(_1.UserId);
 		if (_1 != null && botGameAssistUserInfo != null)
 		{
-			BotGameAssistCharacterInfoUITask.StartUITask(m_entryId, botGameAssistUserInfo, _1._0024yfb());
+			BotGameAssistCharacterInfoUITask.StartUITask(m_entryId, botGameAssistUserInfo, _1._0024Zfb());
 		}
 	}
 
@@ -189,11 +189,11 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 
 	private void OnFriendHelperSelect(string _1, string _1, int _1)
 	{
-		if (m_charList.Find((BotGameAssistCharInfo botGameAssistCharInfo) => botGameAssistCharInfo._0024yfb() == _1 && botGameAssistCharInfo.UserId == _1) == null)
+		if (m_charList.Find((BotGameAssistCharInfo botGameAssistCharInfo) => botGameAssistCharInfo._0024Zfb() == _1 && botGameAssistCharInfo.UserId == _1) == null)
 		{
 			return;
 		}
-		if (m_aidList.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo.UserId == _1 && botGameAidBattleInfo._0024Zfb() == _1) == null)
+		if (m_aidList.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo.UserId == _1 && botGameAidBattleInfo._0024bFb() == _1) == null)
 		{
 			if (m_aidList.Count >= 2)
 			{
@@ -264,11 +264,11 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 					m_charList.AddRange(botGameAssistGetGetCharsNetTask2.CharList);
 					foreach (BotGameAssistUserInfo user in botGameAssistGetGetCharsNetTask2.UserList)
 					{
-						m_userDic.set_Item(user._0024Wfb(), user);
+						m_userDic.set_Item(user._0024yfb(), user);
 					}
 					if (m_currPipeLineCtx.m_isRuning)
 					{
-						m_aidList = GameStaticVar.gamePlayer._0024kFd(_1: false);
+						m_aidList = GameStaticVar.gamePlayer._0024Mkd(_1: false);
 						m_mainCtrl.UpdateHelperSelectPanel(m_entryId, m_charList, m_userDic, m_aidList, _1: true);
 					}
 					else
@@ -279,7 +279,7 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(botGameAssistGetGetCharsNetTask2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(botGameAssistGetGetCharsNetTask2.Result));
 				}
 			}
 		};

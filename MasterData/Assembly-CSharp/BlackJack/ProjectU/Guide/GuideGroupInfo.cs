@@ -16,7 +16,7 @@ public class GuideGroupInfo
 
 	public int battleSceneId => m_config.BattleSceneId;
 
-	public string descStr => ConfigDataUtils._0024kGb(m_config.DescStrKey);
+	public string descStr => ConfigDataUtils._0024MGb(m_config.DescStrKey);
 
 	public bool needRegisterFirstStep
 	{

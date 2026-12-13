@@ -19,12 +19,12 @@ public class SimpleHeroItemController : UIControllerBase
 
 	public void UpdateInfo(BattleActorChar _1)
 	{
-		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)_1._0024IbC());
+		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)_1._0024EFC());
 		if (configDataRarityInfo != null)
 		{
 			m_rarityImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataRarityInfo.HeroCircleBg);
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024QeC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024MIC());
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 		m_headImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataCharacterShowInfo.CircleHead);
 	}

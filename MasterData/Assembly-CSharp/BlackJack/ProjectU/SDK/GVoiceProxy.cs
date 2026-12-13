@@ -39,8 +39,8 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 
 	protected override void Init()
 	{
-		mRecordpath = Application.persistentDataPath + "/VoiceRecordFile.data";
-		mDownloadpath = Application.persistentDataPath + "/VoiceDownloadFile.data";
+		mRecordpath = Application.dataPath + "/VoiceRecordFile.data";
+		mDownloadpath = Application.dataPath + "/VoiceDownloadFile.data";
 		base.Init();
 	}
 
@@ -212,7 +212,7 @@ public class GVoiceProxy : MonoSingleton<GVoiceProxy>
 		JsonData jsonData = new JsonData();
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int bornChannelId = LoginUITask.GetCurrentSelectServerInfo().m_bornChannelId;
-		jsonData["RoleId"] = projectUPlayerContext.GamePlayer._0024PeD();
+		jsonData["RoleId"] = projectUPlayerContext.GamePlayer._0024ojD();
 		jsonData["ServerId"] = bornChannelId.ToString();
 		jsonData["chlid"] = _1.ToString();
 		return jsonData.ToJson();

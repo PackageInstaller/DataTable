@@ -151,7 +151,7 @@ internal sealed class TaiWuXiShuaiHandbookDisplayItem
 			_1 = m_runtimeHandbookInfo;
 			return m_hasRuntimeHandbookInfo;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		if (taiWuXiShuaiEntryInfo?.HandbookInfos != null)
 		{
 			foreach (TaiWuXiShuaiHandbookInfo handbookInfo in taiWuXiShuaiEntryInfo.HandbookInfos)

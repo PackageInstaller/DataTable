@@ -101,11 +101,11 @@ public class GDTribulationRankUIController : RankingListUIController
 		if (string.IsNullOrEmpty(m_timeTxt.text))
 		{
 			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-			ILBOperationalActivityBase iLBOperationalActivityBase = ((configDataGDTribulationEntryInfo != null) ? GameStaticVar.gamePlayer._0024eTD(configDataGDTribulationEntryInfo.ActivityID) : null);
+			ILBOperationalActivityBase iLBOperationalActivityBase = ((configDataGDTribulationEntryInfo != null) ? GameStaticVar.gamePlayer._0024VYD(configDataGDTribulationEntryInfo.ActivityID) : null);
 			if (iLBOperationalActivityBase != null)
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuilBattleSeasonRankDate) + " {3}";
-				DateTime dateTime = iLBOperationalActivityBase._0024gCe();
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuilBattleSeasonRankDate) + " {3}";
+				DateTime dateTime = iLBOperationalActivityBase._0024sIe();
 				m_timeTxt.text = string.Format(format, dateTime.ToString("yyyy"), dateTime.ToString("MM"), dateTime.ToString("dd"), dateTime.ToString("HH:mm"));
 			}
 		}

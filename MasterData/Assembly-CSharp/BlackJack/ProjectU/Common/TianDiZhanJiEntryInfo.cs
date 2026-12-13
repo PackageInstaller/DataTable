@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiZhanJiEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024RTA;
+	private int _0024cUA;
 
 	[CompilerGenerated]
-	private int _0024sTA;
+	private int _0024CUA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RTA;
+			return _0024cUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RTA = value;
+			_0024cUA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class TianDiZhanJiEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sTA;
+			return _0024CUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sTA = value;
+			_0024CUA = value;
 		}
 	}
 }

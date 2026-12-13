@@ -44,7 +44,7 @@ public class TianDiJourneyItemArenaPick : TianDiJourneyUIDetailItemBase
 		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
 		if (configDataTianDiJourneyMilestoneTypeInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
 		}
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1.KeyId);
 		if (configDataPeakArenaSeasonInfo != null)
@@ -61,7 +61,7 @@ public class TianDiJourneyItemArenaPick : TianDiJourneyUIDetailItemBase
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_PeakArenaPlayOff_SeasonStart:
 			m_rankingText.SetActiveSafely(_1: false);
 			m_iconImage.SetActiveSafely(_1: false);
-			m_desText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CourseArenaTaotaiOpen);
+			m_desText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CourseArenaTaotaiOpen);
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_PeakArenaPlayOff_SeasonRecord:
 		{
@@ -70,15 +70,15 @@ public class TianDiJourneyItemArenaPick : TianDiJourneyUIDetailItemBase
 			m_iconImage.SetActiveSafely(_1: false);
 			if (tianDiJourneyMilestoneItem_PeakArenaPlayOff != null)
 			{
-				m_rankingText.text = ((tianDiJourneyMilestoneItem_PeakArenaPlayOff.Rank <= 0 || tianDiJourneyMilestoneItem_PeakArenaPlayOff.Rank >= int.MaxValue) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeNoCondition) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade), tianDiJourneyMilestoneItem_PeakArenaPlayOff.Rank));
+				m_rankingText.text = ((tianDiJourneyMilestoneItem_PeakArenaPlayOff.Rank <= 0 || tianDiJourneyMilestoneItem_PeakArenaPlayOff.Rank >= int.MaxValue) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeNoCondition) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), tianDiJourneyMilestoneItem_PeakArenaPlayOff.Rank));
 			}
-			m_desText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CourseArenaTaotai);
+			m_desText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CourseArenaTaotai);
 			break;
 		}
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_PeakArenaRank_SeasonStart:
 			m_rankingText.SetActiveSafely(_1: false);
 			m_iconImage.SetActiveSafely(_1: false);
-			m_desText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CourseArenaDuanweiOpen);
+			m_desText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CourseArenaDuanweiOpen);
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_PeakArenaRank_SeasonRecord:
 		{
@@ -94,11 +94,11 @@ public class TianDiJourneyItemArenaPick : TianDiJourneyUIDetailItemBase
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataPeakArenaDanInfo.Icon);
 				if (configDataPeakArenaDanInfo.DanGroup >= PeakArenaUITask.TopDanRank)
 				{
-					m_desText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CourseArenaDuanwei), ConfigDataUtils._0024kGb(configDataPeakArenaDanInfo.NameStrKey), tianDiJourneyMilestoneItem_PeakArenaRank.Score);
+					m_desText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CourseArenaDuanwei), ConfigDataUtils._0024MGb(configDataPeakArenaDanInfo.NameStrKey), tianDiJourneyMilestoneItem_PeakArenaRank.Score);
 				}
 				else
 				{
-					m_desText.text = ConfigDataUtils._0024kGb(configDataPeakArenaDanInfo.NameStrKey);
+					m_desText.text = ConfigDataUtils._0024MGb(configDataPeakArenaDanInfo.NameStrKey);
 				}
 			}
 			break;

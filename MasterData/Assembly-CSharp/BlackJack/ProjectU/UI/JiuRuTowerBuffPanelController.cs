@@ -97,7 +97,7 @@ public class JiuRuTowerBuffPanelController : UIControllerBase
 			item.UpdateButtonState(_1 == item.Level);
 			if (_1 == item.Level)
 			{
-				m_decText.text = ((m_curLevel >= item.Level) ? ConfigDataUtils._0024kGb(item.DescStr) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerCondBuffUnlockTip), item.UnlockLevel));
+				m_decText.text = ((m_curLevel >= item.Level) ? ConfigDataUtils._0024MGb(item.DescStr) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerCondBuffUnlockTip), item.UnlockLevel));
 			}
 		}
 	}

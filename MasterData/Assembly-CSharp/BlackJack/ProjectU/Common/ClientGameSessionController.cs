@@ -6,62 +6,62 @@ namespace BlackJack.ProjectU.Common;
 
 public class ClientGameSessionController : IClientGameSessionController
 {
-	private readonly GameSessionControllerInfo _0024GVA;
+	private readonly GameSessionControllerInfo _0024XxA;
 
-	private readonly IClientGameSession _0024hVA;
+	private readonly IClientGameSession _0024yxA;
 
-	private int _0024HVA;
+	private int _0024YxA;
 
-	private Queue<IBattleCommand> _0024iVA = new Queue<IBattleCommand>();
+	private Queue<IBattleCommand> _0024zxA = new Queue<IBattleCommand>();
 
 	public ClientGameSessionController(IClientGameSession _1, GameSessionControllerInfo _1)
 	{
-		_0024hVA = _1;
-		_0024GVA = _1;
+		_0024yxA = _1;
+		_0024XxA = _1;
 	}
 
-	public GameSessionControllerInfo _0024aEd()
+	public GameSessionControllerInfo _0024cjd()
 	{
-		return _0024GVA;
+		return _0024XxA;
 	}
 
-	public void _0024AEd()
+	public void _0024Cjd()
 	{
-		DebugUtility._0024Odb("send sync");
+		DebugUtility._0024qdb("send sync");
 	}
 
-	public void _0024bEd(IRawBattleCommand _1)
+	public void _0024djd(IRawBattleCommand _1)
 	{
-		_0024gNb(_1);
+		_0024JNb(_1);
 	}
 
-	public int _0024BEd()
+	public int _0024Djd()
 	{
-		return _0024HVA;
+		return _0024YxA;
 	}
 
-	protected void _0024gNb(IRawBattleCommand _1)
+	protected void _0024JNb(IRawBattleCommand _1)
 	{
-		PBTransformer._0024uVb(_1);
-		DebugUtility._0024Odb("{0} send command2server commandType:{1}", _0024aEd().BasicInfo.ControllerId, _1._0024ndd());
+		PBTransformer._0024YVb(_1);
+		DebugUtility._0024qdb("{0} send command2server commandType:{1}", _0024cjd().BasicInfo.ControllerId, _1._0024pHd());
 	}
 
-	public void _0024cEd(IBattleCommand _1)
+	public void _0024ejd(IBattleCommand _1)
 	{
-		if (_0024HVA < _1._0024odd())
+		if (_0024YxA < _1._0024qHd())
 		{
-			DebugUtility._0024Odb("try commit battleCommand stepNum : {0}", _1._0024odd());
-			_0024HVA = _1._0024odd();
-			_0024hVA._0024zed(_1);
+			DebugUtility._0024qdb("try commit battleCommand stepNum : {0}", _1._0024qHd());
+			_0024YxA = _1._0024qHd();
+			_0024yxA._0024bjd(_1);
 		}
 	}
 
-	public void _0024CEd(IEnumerable<IBattleCommand> _1)
+	public void _0024Ejd(IEnumerable<IBattleCommand> _1)
 	{
-		DebugUtility._0024Odb("receive battleCommand count : {0}", _1.Count());
+		DebugUtility._0024qdb("receive battleCommand count : {0}", _1.Count());
 		foreach (IBattleCommand item in _1)
 		{
-			_0024cEd(item);
+			_0024ejd(item);
 		}
 	}
 }

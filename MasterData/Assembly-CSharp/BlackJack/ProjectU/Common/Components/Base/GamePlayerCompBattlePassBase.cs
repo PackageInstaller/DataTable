@@ -8,7 +8,7 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 {
 	protected ConfigDataBattlePassInfo m_config;
 
-	private IBattlePassDataContainerBase _0024Jgb;
+	private IBattlePassDataContainerBase _0024jib;
 
 	protected IGamePlayerCompOperationalActivityBase m_compOperationalActivityBase;
 
@@ -28,26 +28,26 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		return "BattlePass";
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 		if (m_compOperationalActivityBase == null)
 		{
 			return;
 		}
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_BattlePass && ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value) && value != _0024Jgb._0024Tne())
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_BattlePass && ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value) && value != _0024jib._0024NTe())
 			{
-				_0024uED();
-				_0024UED(value);
+				_0024SJD();
+				_0024tJD(value);
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value) && value == _0024Jgb._0024Tne())
+			if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value) && value == _0024jib._0024NTe())
 			{
-				_0024uED();
+				_0024SJD();
 			}
 		};
 	}
@@ -58,72 +58,72 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		{
 			return false;
 		}
-		_0024Jgb = _0024kPB()._0024RLd();
-		m_config = ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_0024Jgb._0024Tne());
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
+		_0024jib = _0024fQB()._0024Uqd();
+		m_config = ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_0024jib._0024NTe());
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_BattlePass && ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value) && value != _0024Jgb._0024Tne())
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_BattlePass && ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value) && value != _0024jib._0024NTe())
 			{
-				_0024uED();
-				_0024UED(value);
+				_0024SJD();
+				_0024tJD(value);
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value) && value == _0024Jgb._0024Tne())
+			if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value) && value == _0024jib._0024NTe())
 			{
-				_0024uED();
+				_0024SJD();
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		int num = _0024Jgb._0024Tne();
+		int num = _0024jib._0024NTe();
 		if (num > 0 && ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(num) == null)
 		{
-			_0024MPB("GamePlayerCompBattlePassBase::PostInit config error. reset data. userId={0} battlePassId={1} level={2} exp={3} levelOfNormalRewardInvalid={4}  levelOfAdvanceRewardInvalid={5} isActivated={6}", m_compBasicCtxBase._0024PeD(), _0024Jgb._0024Tne(), _0024Jgb._0024Une(), _0024Jgb._0024Vne(), _0024Jgb._0024Xne(), _0024Jgb._0024Yne(), _0024Jgb._0024Zne());
-			_0024Jgb._0024vne(0);
-			_0024Jgb._0024wne(0);
-			_0024Jgb._0024xne(0);
-			_0024Jgb._0024zne(0);
-			_0024Jgb._0024yne(0);
-			_0024Jgb._0024aNe(_1: false);
-			_0024Jgb._0024une(0);
+			_0024HQB("GamePlayerCompBattlePassBase::PostInit config error. reset data. userId={0} battlePassId={1} level={2} exp={3} levelOfNormalRewardInvalid={4}  levelOfAdvanceRewardInvalid={5} isActivated={6}", m_compBasicCtxBase._0024ojD(), _0024jib._0024NTe(), _0024jib._0024OTe(), _0024jib._0024PTe(), _0024jib._0024RTe(), _0024jib._0024STe(), _0024jib._0024TTe());
+			_0024jib._0024pTe(0);
+			_0024jib._0024qTe(0);
+			_0024jib._0024rTe(0);
+			_0024jib._0024tTe(0);
+			_0024jib._0024sTe(0);
+			_0024jib._0024uTe(_1: false);
+			_0024jib._0024oTe(0);
 			m_config = null;
 		}
 		return true;
 	}
 
-	public void _0024NED()
+	public void _0024mJD()
 	{
-		_0024Jgb._0024xne(0);
-		_0024lPB("BattlePass SetBattlePassWeeklyExp=0 date:{0}", m_compBasicCtxBase._0024Jpd());
+		_0024jib._0024rTe(0);
+		_0024gQB("BattlePass SetBattlePassWeeklyExp=0 date:{0}", m_compBasicCtxBase._0024NTd());
 	}
 
-	public bool _0024oED(int _1, out long _1, out int _1)
+	public bool _0024MJD(int _1, out long _1, out int _1)
 	{
 		_1 = 0L;
-		if (_0024Jgb._0024Tne() <= 0)
+		if (_0024jib._0024NTe() <= 0)
 		{
 			_1 = 9406;
 			return false;
 		}
-		if (!_0024CmB())
+		if (!_0024BnB())
 		{
 			_1 = 9401;
 			return false;
 		}
-		if (_1 <= _0024Jgb._0024Une())
+		if (_1 <= _0024jib._0024OTe())
 		{
 			_1 = 9402;
 			return false;
@@ -133,12 +133,12 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 			_1 = 9403;
 			return false;
 		}
-		if (!_0024SED(_0024Jgb._0024Une(), _1, out _1))
+		if (!_0024rJD(_0024jib._0024OTe(), _1, out _1))
 		{
 			_1 = 9405;
 			return false;
 		}
-		if (!m_compBasicCtxBase._0024reD(CurrencyType.CurrencyType_Crystal, _1))
+		if (!m_compBasicCtxBase._0024PjD(CurrencyType.CurrencyType_Crystal, _1))
 		{
 			_1 = 2008;
 			return false;
@@ -147,26 +147,26 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		return true;
 	}
 
-	public bool _0024OED(out List<int> _1, out int _1)
+	public bool _0024nJD(out List<int> _1, out int _1)
 	{
 		_1 = new List<int>();
-		if (_0024Jgb._0024Tne() <= 0)
+		if (_0024jib._0024NTe() <= 0)
 		{
 			_1 = 9406;
 			return false;
 		}
-		if (!_0024CmB())
+		if (!_0024BnB())
 		{
 			_1 = 9401;
 			return false;
 		}
-		_1 = _0024tED(_0024Jgb._0024Xne(), _0024Jgb._0024Une(), _0024Jgb._0024Zne(), _0024Jgb._0024Yne());
+		_1 = _0024RJD(_0024jib._0024RTe(), _0024jib._0024OTe(), _0024jib._0024TTe(), _0024jib._0024STe());
 		if (_1 == null || _1.Count == 0)
 		{
 			_1 = 9404;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
@@ -175,37 +175,37 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		return true;
 	}
 
-	public int _0024pED()
+	public int _0024NJD()
 	{
-		return _0024Jgb._0024Tne();
+		return _0024jib._0024NTe();
 	}
 
-	public int _0024PED()
+	public int _0024oJD()
 	{
-		return _0024Jgb._0024Une();
+		return _0024jib._0024OTe();
 	}
 
-	public int _0024qED()
+	public int _0024OJD()
 	{
-		return _0024Jgb._0024Vne();
+		return _0024jib._0024PTe();
 	}
 
-	public int _0024QED()
+	public int _0024pJD()
 	{
-		return _0024Jgb._0024Xne();
+		return _0024jib._0024RTe();
 	}
 
-	public int _0024rED()
+	public int _0024PJD()
 	{
-		return _0024Jgb._0024Yne();
+		return _0024jib._0024STe();
 	}
 
-	public bool _0024RED()
+	public bool _0024qJD()
 	{
-		return _0024Jgb._0024Zne();
+		return _0024jib._0024TTe();
 	}
 
-	public void _0024sED(int _1, int _1, int _1, out int _1, out int _1)
+	public void _0024QJD(int _1, int _1, int _1, out int _1, out int _1)
 	{
 		_1 = _1;
 		_1 = _1;
@@ -213,7 +213,7 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		{
 			return;
 		}
-		int num = _0024Jgb._0024Tne();
+		int num = _0024jib._0024NTe();
 		if (num == 0)
 		{
 			return;
@@ -225,7 +225,7 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 			ConfigDataBattlePassLevelInfo battlePassLevelInfo = ConfigDataBattlePassLevelInfo.GetBattlePassLevelInfo(num, _1);
 			if (battlePassLevelInfo == null)
 			{
-				_0024MPB("GamePlayerCompBattlePassBase::CalBattlePassLevel config error. battlePassId={0} level={1} userId={2}", _0024Jgb._0024Tne(), _1, m_compBasicCtxBase._0024PeD());
+				_0024HQB("GamePlayerCompBattlePassBase::CalBattlePassLevel config error. battlePassId={0} level={1} userId={2}", _0024jib._0024NTe(), _1, m_compBasicCtxBase._0024ojD());
 				return;
 			}
 			exp = battlePassLevelInfo.Exp;
@@ -244,7 +244,7 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 				battlePassLevelInfo = ConfigDataBattlePassLevelInfo.GetBattlePassLevelInfo(num, _1);
 				if (battlePassLevelInfo == null)
 				{
-					_0024MPB("GamePlayerCompBattlePassBase::CalBattlePassLevel config error. battlePassId={0} level={1} userId={2}", _0024Jgb._0024Tne(), _1, m_compBasicCtxBase._0024PeD());
+					_0024HQB("GamePlayerCompBattlePassBase::CalBattlePassLevel config error. battlePassId={0} level={1} userId={2}", _0024jib._0024NTe(), _1, m_compBasicCtxBase._0024ojD());
 					return;
 				}
 				exp = battlePassLevelInfo.Exp;
@@ -262,14 +262,14 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		}
 	}
 
-	public bool _0024SED(int _1, int _1, out long _1)
+	public bool _0024rJD(int _1, int _1, out long _1)
 	{
 		_1 = 0L;
 		if (_1 < 0 || _1 <= _1)
 		{
 			return false;
 		}
-		int num = _0024Jgb._0024Tne();
+		int num = _0024jib._0024NTe();
 		if (num == 0)
 		{
 			return false;
@@ -280,7 +280,7 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 			ConfigDataBattlePassLevelInfo battlePassLevelInfo = ConfigDataBattlePassLevelInfo.GetBattlePassLevelInfo(num, i);
 			if (battlePassLevelInfo == null)
 			{
-				_0024lPB("GamePlayerCompBattlePassBase::CalCostForBuyBattlePassLevel config error. userId={0} level={1} battlePassId={2}", m_compBasicCtxBase._0024PeD(), i, _0024Jgb._0024Tne());
+				_0024gQB("GamePlayerCompBattlePassBase::CalCostForBuyBattlePassLevel config error. userId={0} level={1} battlePassId={2}", m_compBasicCtxBase._0024ojD(), i, _0024jib._0024NTe());
 				return false;
 			}
 			_1 += battlePassLevelInfo.Price;
@@ -288,14 +288,14 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		return true;
 	}
 
-	public List<int> _0024tED(int _1, int _1, bool _1 = false, int _1 = 0)
+	public List<int> _0024RJD(int _1, int _1, bool _1 = false, int _1 = 0)
 	{
 		List<int> list = new List<int>();
 		if (_1 < 0 || _1 < 0 || (_1 && _1 < 0))
 		{
 			return list;
 		}
-		int num = _0024Jgb._0024Tne();
+		int num = _0024jib._0024NTe();
 		if (num == 0)
 		{
 			return list;
@@ -345,35 +345,35 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		return list;
 	}
 
-	protected void _0024BmB(int _1)
+	protected void _0024AnB(int _1)
 	{
 		if (_1 > 0)
 		{
-			if (!_0024CmB())
+			if (!_0024BnB())
 			{
-				_0024MPB("GamePlayerCompBattlePassBase::CheckBattlePassLevelUp Battle Pass Not Start. battlePassId={0} addExp={1} userId={2}", _0024Jgb._0024Tne(), _1, m_compBasicCtxBase._0024PeD());
+				_0024HQB("GamePlayerCompBattlePassBase::CheckBattlePassLevelUp Battle Pass Not Start. battlePassId={0} addExp={1} userId={2}", _0024jib._0024NTe(), _1, m_compBasicCtxBase._0024ojD());
 			}
 			else
 			{
-				_0024sED(_0024Jgb._0024Une(), _0024Jgb._0024Vne(), _1, out var _2, out var _3);
-				_0024Jgb._0024vne(_2);
-				_0024Jgb._0024wne(_3);
+				_0024QJD(_0024jib._0024OTe(), _0024jib._0024PTe(), _1, out var _2, out var _3);
+				_0024jib._0024pTe(_2);
+				_0024jib._0024qTe(_3);
 			}
 		}
 	}
 
-	public void _0024TED(int _1, bool _1 = true)
+	public void _0024sJD(int _1, bool _1 = true)
 	{
 		if (_1 <= 0)
 		{
 			return;
 		}
-		if (!_0024CmB())
+		if (!_0024BnB())
 		{
-			_0024MPB("GamePlayerCompBattlePassBase::AddBattlePassExp Battle Pass Not Start. battlePassId={0} addExp={1} userId={2}", _0024Jgb._0024Tne(), _1, m_compBasicCtxBase._0024PeD());
+			_0024HQB("GamePlayerCompBattlePassBase::AddBattlePassExp Battle Pass Not Start. battlePassId={0} addExp={1} userId={2}", _0024jib._0024NTe(), _1, m_compBasicCtxBase._0024ojD());
 			return;
 		}
-		int num = _0024Jgb._0024Wne();
+		int num = _0024jib._0024QTe();
 		if (!_1 && m_config.WeekExpLimit > 0)
 		{
 			if (num >= m_config.WeekExpLimit)
@@ -388,84 +388,84 @@ public abstract class GamePlayerCompBattlePassBase : GamePlayerCompBase, IGamePl
 		if (!_1)
 		{
 			num += _1;
-			_0024Jgb._0024xne(num);
+			_0024jib._0024rTe(num);
 		}
-		_0024sED(_0024Jgb._0024Une(), _0024Jgb._0024Vne(), _1, out var _2, out var _3);
-		_0024Jgb._0024vne(_2);
-		_0024Jgb._0024wne(_3);
+		_0024QJD(_0024jib._0024OTe(), _0024jib._0024PTe(), _1, out var _2, out var _3);
+		_0024jib._0024pTe(_2);
+		_0024jib._0024qTe(_3);
 	}
 
-	protected bool _0024cmB()
+	protected bool _0024bnB()
 	{
 		if (m_config == null)
 		{
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(m_config.ActivityId);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(dateTime))
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(m_config.ActivityId);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(dateTime))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected bool _0024CmB()
+	protected bool _0024BnB()
 	{
 		if (m_config == null)
 		{
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(m_config.ActivityId);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024JCe(dateTime) || iLBOperationalActivityBase._0024ICe(dateTime))
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(m_config.ActivityId);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024VIe(dateTime) || iLBOperationalActivityBase._0024UIe(dateTime))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected virtual void _0024uED()
+	protected virtual void _0024SJD()
 	{
-		if (_0024Jgb._0024Tne() > 0)
+		if (_0024jib._0024NTe() > 0)
 		{
-			_0024lPB("GamePlayerCompBattlePassBase::OnCurrBattlePassEnd battlePassId={0} userId={1}", _0024Jgb._0024Tne(), m_compBasicCtxBase._0024PeD());
-			_0024Jgb._0024vne(0);
-			_0024Jgb._0024wne(0);
-			_0024Jgb._0024xne(0);
-			_0024Jgb._0024zne(0);
-			_0024Jgb._0024yne(0);
-			_0024Jgb._0024aNe(_1: false);
-			_0024Jgb._0024une(0);
+			_0024gQB("GamePlayerCompBattlePassBase::OnCurrBattlePassEnd battlePassId={0} userId={1}", _0024jib._0024NTe(), m_compBasicCtxBase._0024ojD());
+			_0024jib._0024pTe(0);
+			_0024jib._0024qTe(0);
+			_0024jib._0024rTe(0);
+			_0024jib._0024tTe(0);
+			_0024jib._0024sTe(0);
+			_0024jib._0024uTe(_1: false);
+			_0024jib._0024oTe(0);
 			m_config = null;
 		}
 	}
 
-	protected virtual void _0024UED(int _1)
+	protected virtual void _0024tJD(int _1)
 	{
 		if (_1 > 0)
 		{
-			_0024Jgb._0024une(_1);
+			_0024jib._0024oTe(_1);
 			m_config = ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(_1);
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.BattlePassStart, _1));
-			_0024lPB("GamePlayerCompBattlePassBase::OnBattlePassStart battlePassId={0} userId={1}", _1, m_compBasicCtxBase._0024PeD());
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.BattlePassStart, _1));
+			_0024gQB("GamePlayerCompBattlePassBase::OnBattlePassStart battlePassId={0} userId={1}", _1, m_compBasicCtxBase._0024ojD());
 		}
 	}
 
-	private void _0024dmB(ILBOperationalActivityBase _1)
+	private void _0024cnB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_BattlePass && ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(_1._0024dCe(), out var value) && value != _0024Jgb._0024Tne())
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_BattlePass && ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(_1._0024pIe(), out var value) && value != _0024jib._0024NTe())
 		{
-			_0024uED();
-			_0024UED(value);
+			_0024SJD();
+			_0024tJD(value);
 		}
 	}
 
-	private void _0024DmB(ILBOperationalActivityBase _1)
+	private void _0024CnB(ILBOperationalActivityBase _1)
 	{
-		if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(_1._0024dCe(), out var value) && value == _0024Jgb._0024Tne())
+		if (ConfigDataBattlePassInfo.OperationalActivityId2BattlePassIdDic.TryGetValue(_1._0024pIe(), out var value) && value == _0024jib._0024NTe())
 		{
-			_0024uED();
+			_0024SJD();
 		}
 	}
 }

@@ -103,8 +103,8 @@ public class BattleResultYunNiScoreUIController : BattleResultProcessUIControlle
 		m_stepCountText.text = GetStepCount().ToString();
 		m_finalScoreText.text = _1.finalScore.ToString();
 		m_extraScoreText.text = $"+{num.ToString()}";
-		m_coreTitleText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziScoreboardCoreName), ConfigDataUtils._0024kGb(configDataMoziContent.CoreTitleStrKey));
-		m_skillTitleText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziScoreboardPartName), ConfigDataUtils._0024kGb(configDataMoziContent.SkillTitleStrKey));
+		m_coreTitleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziScoreboardCoreName), ConfigDataUtils._0024MGb(configDataMoziContent.CoreTitleStrKey));
+		m_skillTitleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziScoreboardPartName), ConfigDataUtils._0024MGb(configDataMoziContent.SkillTitleStrKey));
 		m_coreItemCtrl.UpdateCoreView(configDataMoziBossInfo.Core);
 		m_unitItemPool.ReleaseAll();
 		int[] array = new int[3] { configDataMoziBossInfo.Unit1, configDataMoziBossInfo.Unit2, configDataMoziBossInfo.Unit3 };
@@ -137,7 +137,7 @@ public class BattleResultYunNiScoreUIController : BattleResultProcessUIControlle
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_battleTurnCount;
@@ -154,7 +154,7 @@ public class BattleResultYunNiScoreUIController : BattleResultProcessUIControlle
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_actionCount;
@@ -171,7 +171,7 @@ public class BattleResultYunNiScoreUIController : BattleResultProcessUIControlle
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_deadAttackerCharIds.Count;
@@ -188,10 +188,10 @@ public class BattleResultYunNiScoreUIController : BattleResultProcessUIControlle
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
-					return battleResultStatInfo._0024KEb(BattleStaticVar.hostUserId);
+					return battleResultStatInfo._0024mEb(BattleStaticVar.hostUserId);
 				}
 			}
 		}
@@ -210,10 +210,10 @@ public class BattleResultYunNiScoreUIController : BattleResultProcessUIControlle
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
-					return battleResultStatInfo._0024kEb(BattleStaticVar.hostUserId).ToList();
+					return battleResultStatInfo._0024LEb(BattleStaticVar.hostUserId).ToList();
 				}
 			}
 		}

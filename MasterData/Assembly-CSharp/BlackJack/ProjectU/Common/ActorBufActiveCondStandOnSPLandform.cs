@@ -9,7 +9,7 @@ public class ActorBufActiveCondStandOnSPLandform : ActorBufActiveCondStandOnSPLa
 	{
 	}
 
-	protected override BattleActorBase _0024KFC(ActorBufBase _1)
+	protected override BattleActorBase _0024hkC(ActorBufBase _1)
 	{
 		return _1._0024al();
 	}

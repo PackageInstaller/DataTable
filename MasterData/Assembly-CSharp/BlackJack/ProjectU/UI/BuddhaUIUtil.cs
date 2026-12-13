@@ -22,7 +22,7 @@ public static class BuddhaUIUtil
 			return false;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Buddha, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Buddha, out _2))
 		{
 			if (_1)
 			{
@@ -40,7 +40,7 @@ public static class BuddhaUIUtil
 		{
 			return false;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = activityInfo._0024ECe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = activityInfo._0024QIe().OperationalActivityParms;
 		int num = ((operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P1 : 0);
 		if (!_1 && !HaveTodayOpened())
 		{
@@ -60,10 +60,10 @@ public static class BuddhaUIUtil
 		{
 			return false;
 		}
-		foreach (ILBGamePlayerProcessingMissionBase item in ((ProjectUPlayerContext)GameManager.Instance.PlayerContext).GamePlayer._0024TRD(MissionType.MissionType_Buddha))
+		foreach (ILBGamePlayerProcessingMissionBase item in ((ProjectUPlayerContext)GameManager.Instance.PlayerContext).GamePlayer._0024lxD(MissionType.MissionType_Buddha))
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
-			if (configDataMissionInfo != null && configDataBuddhaCityInfo.BuddhaTaskList.Contains(item._0024GBe()) && (item._0024hBe() || !configDataMissionInfo.IsClientHide) && item._0024hBe())
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
+			if (configDataMissionInfo != null && configDataBuddhaCityInfo.BuddhaTaskList.Contains(item._0024SHe()) && (item._0024tHe() || !configDataMissionInfo.IsClientHide) && item._0024tHe())
 			{
 				return true;
 			}
@@ -77,8 +77,8 @@ public static class BuddhaUIUtil
 		{
 			DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
 			int num = ((currServerTime.Hour >= 5) ? currServerTime.DayOfYear : (currServerTime.DayOfYear - 1));
-			projectUPlayerContext.GamePlayer._0024pUd(GameFunctionType.GameFunctionType_Buddha, 1);
-			projectUPlayerContext.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_Buddha, 1, num);
+			projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_Buddha, 1);
+			projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_Buddha, 1, num);
 		}
 	}
 
@@ -91,7 +91,7 @@ public static class BuddhaUIUtil
 		DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
 		int  = 0;
 		int num = ((currServerTime.Hour >= 5) ? currServerTime.DayOfYear : (currServerTime.DayOfYear - 1));
-		projectUPlayerContext.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_Buddha, 1, out );
+		projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_Buddha, 1, out );
 		return  >= num;
 	}
 
@@ -129,7 +129,7 @@ public static class BuddhaUIUtil
 		{
 			return 0;
 		}
-		return projectUPlayerContext.GamePlayer._0024aPd(_1);
+		return projectUPlayerContext.GamePlayer._0024eud(_1);
 	}
 
 	public static int GetChallengeGroupId(int _1)
@@ -231,7 +231,7 @@ public static class BuddhaUIUtil
 
 	public static int GetAffixListScore(int _1, List<int> _1)
 	{
-		return BuddhaHelper._0024SmB(_1, _1);
+		return BuddhaHelper._0024RnB(_1, _1);
 	}
 
 	public static bool isEnemyAffix(int _1, int _1)
@@ -254,7 +254,7 @@ public static class BuddhaUIUtil
 		{
 			return true;
 		}
-		BuddhaUnitInfo buddhaUnitInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024PFD(configDataBuddhaAffixLevelInfo.BuddhaId) : null);
+		BuddhaUnitInfo buddhaUnitInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oKD(configDataBuddhaAffixLevelInfo.BuddhaId) : null);
 		int levelHighestDifficultyScore = GetLevelHighestDifficultyScore(_1);
 		if (configDataBuddhaAffixInfo.UnlockScore > 0)
 		{
@@ -309,7 +309,7 @@ public static class BuddhaUIUtil
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024PFD(configDataBuddhaAffixLevelInfo.BuddhaId);
+		return projectUPlayerContext.GamePlayer._0024oKD(configDataBuddhaAffixLevelInfo.BuddhaId);
 	}
 
 	public static ConfigDataBuddhaCityInfo GetBuddhaCityConfig(int _1)
@@ -336,12 +336,12 @@ public static class BuddhaUIUtil
 		{
 			return 0;
 		}
-		projectUPlayerContext.GamePlayer._0024PFD(configDataBuddhaAffixLevelInfo.BuddhaId);
+		projectUPlayerContext.GamePlayer._0024oKD(configDataBuddhaAffixLevelInfo.BuddhaId);
 		if (configDataBuddhaAffixLevelInfo.LevelType != BuddhaLevelType.BuddhaLevelType_Challenge)
 		{
-			return projectUPlayerContext.GamePlayer._0024RFD(_1);
+			return projectUPlayerContext.GamePlayer._0024qKD(_1);
 		}
-		return projectUPlayerContext.GamePlayer._0024QFD(configDataBuddhaAffixLevelInfo.Group);
+		return projectUPlayerContext.GamePlayer._0024pKD(configDataBuddhaAffixLevelInfo.Group);
 	}
 
 	public static int GetLevelRewardHighestScore(int _1)

@@ -106,7 +106,7 @@ public class OperationalNoticeUITask(string _1) : UITask(typeof(OperationalNotic
 		SendRewardMsg();
 		foreach (LBShareOperationalActivityBase show in m_showList)
 		{
-			if (show._0024DCe() != _1)
+			if (show._0024PIe() != _1)
 			{
 				continue;
 			}

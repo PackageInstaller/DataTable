@@ -86,7 +86,7 @@ public sealed class ConfigDataEquipSeparatorKongFuModuleInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public static Dictionary<int, ConfigDataEquipSeparatorKongFuSetupInfo> GetGroupInfoForInit(int _1)
 	{

@@ -74,7 +74,7 @@ public class GuildApplyListUIController : UIControllerBase
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
 		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
-		m_bAutoJoin = _1?._0024CWc() ?? false;
+		m_bAutoJoin = _1?._0024YAC() ?? false;
 		m_autoButton.gameObject.GetComponent<CommonUIStateController>().SetToUIStateExtra(m_bAutoJoin ? "Selected" : "Normal");
 		m_userList.Clear();
 		if (_1 != null && _1.Count() > 0)

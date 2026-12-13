@@ -6,43 +6,43 @@ namespace BlackJack.ProjectU.Common;
 
 public class UpdateCacheList<T> where T : class
 {
-	private LinkedList<int> _0024auA;
+	private LinkedList<int> _0024rVA;
 
 	[CompilerGenerated]
-	private List<UpdateCache<T>> _0024AuA;
+	private List<UpdateCache<T>> _0024RVA;
 
 	public int Count => Caches.Count;
 
-	public int ValidCount => Caches.Count - _0024auA.Count;
+	public int ValidCount => Caches.Count - _0024rVA.Count;
 
 	public List<UpdateCache<T>> Caches
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024AuA;
+			return _0024RVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AuA = value;
+			_0024RVA = value;
 		}
 	}
 
 	public UpdateCacheList()
 	{
 		Caches = new List<UpdateCache<T>>();
-		_0024auA = new LinkedList<int>();
+		_0024rVA = new LinkedList<int>();
 	}
 
-	public int _0024xMb(T _1)
+	public int _0024Anb(T _1)
 	{
 		_ = ValidCount;
 		UpdateCache<T> updateCache = new UpdateCache<T>(_1);
-		return _0024YMb(updateCache, _1: false);
+		return _0024cnb(updateCache, _1: false);
 	}
 
-	public void _0024XMb(List<T> _1, out List<KeyValuePair<int, T>> _1)
+	public void _0024bnb(List<T> _1, out List<KeyValuePair<int, T>> _1)
 	{
 		_1 = new List<KeyValuePair<int, T>>();
 		for (int i = 0; i < _1.Count; i++)
@@ -52,7 +52,7 @@ public class UpdateCacheList<T> where T : class
 			Caches.Add(item);
 			if (val == null)
 			{
-				_0024auA.AddFirst(i);
+				_0024rVA.AddFirst(i);
 			}
 			else
 			{
@@ -61,90 +61,90 @@ public class UpdateCacheList<T> where T : class
 		}
 	}
 
-	public int _0024yMb(T _1)
+	public int _0024Bnb(T _1)
 	{
 		UpdateCache<T> updateCache = new UpdateCache<T>(_1);
-		return _0024YMb(updateCache);
+		return _0024cnb(updateCache);
 	}
 
-	public int _0024YMb(UpdateCache<T> _1, bool _1 = true)
+	public int _0024cnb(UpdateCache<T> _1, bool _1 = true)
 	{
 		int num;
-		if (_0024auA.Count == 0)
+		if (_0024rVA.Count == 0)
 		{
 			num = ValidCount;
 			Caches.Add(_1);
 		}
 		else
 		{
-			num = Enumerable.First(_0024auA);
-			_0024auA.RemoveFirst();
+			num = Enumerable.First(_0024rVA);
+			_0024rVA.RemoveFirst();
 			Caches.set_Item(num, _1);
 		}
 		_1.Dirty = _1;
 		return num;
 	}
 
-	public bool _0024zMb(int _1)
+	public bool _0024Cnb(int _1)
 	{
-		if (!_0024Dnb(_1))
+		if (!_0024hnb(_1))
 		{
 			return false;
 		}
 		UpdateCache<T> updateCache = Caches.get_Item(_1);
-		if (!updateCache._0024wMb())
+		if (!updateCache._0024ZMb())
 		{
 			return false;
 		}
-		_0024anb(updateCache, _1);
+		_0024Dnb(updateCache, _1);
 		return true;
 	}
 
-	public bool _0024ZMb(int _1, T _1)
+	public bool _0024dnb(int _1, T _1)
 	{
-		if (!_0024Dnb(_1))
+		if (!_0024hnb(_1))
 		{
 			return false;
 		}
-		UpdateCache<T> updateCache = _0024Anb(_1);
+		UpdateCache<T> updateCache = _0024enb(_1);
 		updateCache.Data = _1;
 		updateCache.Dirty = true;
 		return true;
 	}
 
-	private void _0024anb(UpdateCache<T> _1, int _1)
+	private void _0024Dnb(UpdateCache<T> _1, int _1)
 	{
-		_1._0024WMb();
-		_0024auA.AddFirst(_1);
+		_1._0024anb();
+		_0024rVA.AddFirst(_1);
 	}
 
-	public UpdateCache<T> _0024Anb(int _1)
+	public UpdateCache<T> _0024enb(int _1)
 	{
-		if (!_0024Dnb(_1))
+		if (!_0024hnb(_1))
 		{
 			return null;
 		}
 		return Caches.get_Item(_1);
 	}
 
-	public void _0024bnb()
+	public void _0024Enb()
 	{
 		for (int i = 0; i < Caches.Count; i++)
 		{
 			UpdateCache<T> updateCache = Caches.get_Item(i);
-			if (updateCache._0024wMb())
+			if (updateCache._0024ZMb())
 			{
-				_0024anb(updateCache, i);
+				_0024Dnb(updateCache, i);
 			}
 		}
 	}
 
-	public List<T> _0024Bnb()
+	public List<T> _0024fnb()
 	{
 		List<T> list = new List<T>();
 		foreach (UpdateCache<T> cache in Caches)
 		{
-			if (cache._0024wMb())
+			if (cache._0024ZMb())
 			{
 				list.Add(cache.Data);
 			}
@@ -152,23 +152,23 @@ public class UpdateCacheList<T> where T : class
 		return list;
 	}
 
-	public IEnumerable<T> _0024cnb()
+	public IEnumerable<T> _0024Fnb()
 	{
 		foreach (UpdateCache<T> cache in Caches)
 		{
-			if (cache._0024wMb())
+			if (cache._0024ZMb())
 			{
 				yield return cache.Data;
 			}
 		}
 	}
 
-	public List<UpdateCache<T>> _0024Cnb()
+	public List<UpdateCache<T>> _0024gnb()
 	{
 		List<UpdateCache<T>> list = new List<UpdateCache<T>>();
 		foreach (UpdateCache<T> cache in Caches)
 		{
-			if (cache._0024wMb())
+			if (cache._0024ZMb())
 			{
 				list.Add(cache);
 			}
@@ -176,7 +176,7 @@ public class UpdateCacheList<T> where T : class
 		return list;
 	}
 
-	public List<UpdateCache<T>> _0024dnb()
+	public List<UpdateCache<T>> _0024Gnb()
 	{
 		List<UpdateCache<T>> list = new List<UpdateCache<T>>();
 		foreach (UpdateCache<T> cache in Caches)
@@ -189,7 +189,7 @@ public class UpdateCacheList<T> where T : class
 		return list;
 	}
 
-	private bool _0024Dnb(int _1)
+	private bool _0024hnb(int _1)
 	{
 		if (_1 >= 0)
 		{

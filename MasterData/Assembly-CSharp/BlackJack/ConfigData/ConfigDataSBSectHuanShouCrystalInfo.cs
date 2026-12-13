@@ -134,7 +134,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalInfo : IMessage<ConfigDataSBS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public int GetMaxLevel(int _1)
 	{

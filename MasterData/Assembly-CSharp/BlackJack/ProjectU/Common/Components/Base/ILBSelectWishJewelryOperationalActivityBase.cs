@@ -2,11 +2,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBSelectWishJewelryOperationalActivityBase : ILBOperationalActivityBase
 {
-	int _0024VCe();
+	int _0024Hje();
 
-	void _0024wCe(int _1);
+	void _0024ije(int _1);
 
-	bool _0024WCe();
+	bool _0024Ije();
 
-	void _0024xCe();
+	void _0024jje();
 }

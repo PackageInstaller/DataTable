@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompPerform : BattleActorCompBase, IBattleActorCompPerform, IBattleActorComp, ICommonActorComp, IBattleActorPerform
 {
-	private IBattleActorCompMoveable _0024zN;
+	private IBattleActorCompMoveable _0024UN;
 
 	public BattleActorCompPerform(IBattleActorCompOwner _1)
 		: base(_1)
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024zN = ((IBattleActorCharCompOwner)m_owner)._0024pNC();
+		_0024UN = ((IBattleActorCharCompOwner)m_owner)._0024msC();
 		return true;
 	}
 
-	public void _0024yEC(IEnumerable<GridPosition> _1, IList<ActionProcess> _1, int _1, bool _1 = false)
+	public void _0024ujC(IEnumerable<GridPosition> _1, IList<ActionProcess> _1, int _1, bool _1 = false)
 	{
-		_0024zN._0024elC(_1, _1, _1, _1);
+		_0024UN._0024APC(_1, _1, _1, _1);
 	}
 
-	public void _0024YEC(GridPosition _1, IList<ActionProcess> _1, int _1, bool _1 = false)
+	public void _0024UjC(GridPosition _1, IList<ActionProcess> _1, int _1, bool _1 = false)
 	{
-		_0024zN._0024ElC(_1, _1, _1, _1);
+		_0024UN._0024bPC(_1, _1, _1, _1);
 	}
 
-	public void _0024zEC(GridPosition _1, IList<ActionProcess> _1, int _1, bool _1 = false)
+	public void _0024vjC(GridPosition _1, IList<ActionProcess> _1, int _1, bool _1 = false)
 	{
-		_0024zN._0024flC(_1, _1, _1, _1);
+		_0024UN._0024BPC(_1, _1, _1, _1);
 	}
 }

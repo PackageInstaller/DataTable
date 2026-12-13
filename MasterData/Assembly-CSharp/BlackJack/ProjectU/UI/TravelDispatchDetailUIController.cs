@@ -383,7 +383,7 @@ public class TravelDispatchDetailUIController : UIControllerBase
 
 	public void SetCityExpViewAsMaxLevel()
 	{
-		SetCityExpText(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc11));
+		SetCityExpText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc11));
 		m_sliderExp.value = 1f;
 	}
 

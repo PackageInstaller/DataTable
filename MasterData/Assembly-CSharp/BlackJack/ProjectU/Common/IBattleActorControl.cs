@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorControl
 {
-	ControllerId _0024yfC();
+	ControllerId _0024UJC();
 
-	void _0024YfC(ControllerId _1);
+	void _0024vJC(ControllerId _1);
 }

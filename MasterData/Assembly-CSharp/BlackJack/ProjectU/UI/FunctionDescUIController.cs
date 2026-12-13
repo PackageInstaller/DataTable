@@ -40,14 +40,14 @@ public class FunctionDescUIController : UIControllerBase
 		gameObject.SetActive(value: true);
 		m_stateCtrl.SetToUIStateExtra("Show");
 		ConfigDataExplainDescription functionExplainConfig = FunctionDescUITask.GetFunctionExplainConfig(_1);
-		string text = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Name1StrKey) : string.Empty);
-		string text2 = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Desc1StrKey) : string.Empty);
-		string text3 = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Name2StrKey) : string.Empty);
-		string text4 = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Desc2StrKey) : string.Empty);
-		string text5 = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Name3StrKey) : string.Empty);
-		string text6 = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Desc3StrKey) : string.Empty);
-		string text7 = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Name4StrKey) : string.Empty);
-		string text8 = ((functionExplainConfig != null) ? ConfigDataUtils._0024kGb(functionExplainConfig.Desc4StrKey) : string.Empty);
+		string text = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Name1StrKey) : string.Empty);
+		string text2 = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Desc1StrKey) : string.Empty);
+		string text3 = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Name2StrKey) : string.Empty);
+		string text4 = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Desc2StrKey) : string.Empty);
+		string text5 = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Name3StrKey) : string.Empty);
+		string text6 = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Desc3StrKey) : string.Empty);
+		string text7 = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Name4StrKey) : string.Empty);
+		string text8 = ((functionExplainConfig != null) ? ConfigDataUtils._0024MGb(functionExplainConfig.Desc4StrKey) : string.Empty);
 		UpdateViewImp(text, text2, text3, text4, text5, text6, text7, text8, (functionExplainConfig != null) ? new List<int>(functionExplainConfig.GuideGraphicIdList) : null);
 	}
 
@@ -55,12 +55,12 @@ public class FunctionDescUIController : UIControllerBase
 	{
 		gameObject.SetActive(value: true);
 		m_stateCtrl.SetToUIStateExtra("Show");
-		string text = ((_1 != null) ? ConfigDataUtils._0024kGb(_1.Name1StrKey) : string.Empty);
-		string text2 = ((_1 != null) ? ConfigDataUtils._0024kGb(_1.Desc1StrKey) : string.Empty);
-		string text3 = ((_1 != null) ? ConfigDataUtils._0024kGb(_1.Name2StrKey) : string.Empty);
-		string text4 = ((_1 != null) ? ConfigDataUtils._0024kGb(_1.Desc2StrKey) : string.Empty);
-		string text5 = ((_1 != null) ? ConfigDataUtils._0024kGb(_1.Name3StrKey) : string.Empty);
-		string text6 = ((_1 != null) ? ConfigDataUtils._0024kGb(_1.Desc3StrKey) : string.Empty);
+		string text = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.Name1StrKey) : string.Empty);
+		string text2 = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.Desc1StrKey) : string.Empty);
+		string text3 = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.Name2StrKey) : string.Empty);
+		string text4 = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.Desc2StrKey) : string.Empty);
+		string text5 = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.Name3StrKey) : string.Empty);
+		string text6 = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.Desc3StrKey) : string.Empty);
 		UpdateViewImp(text, text2, text3, text4, text5, text6, "", "", (_1 != null) ? new List<int>(_1.GuideGraphicIdList) : null);
 	}
 

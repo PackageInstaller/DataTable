@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class JiuruCompanionDataContainer : JiuruCompanionDataContainerBase, IJiuruCompanionDataContainer, IJiuruCompanionDataContainerBase
 {
-	private JiuruCompanionDataSection _0024deb;
+	private JiuruCompanionDataSection _0024bgb;
 
-	public override void _0024tZd(JiuruCompanionDataSectionBase _1)
+	public override void _0024QED(JiuruCompanionDataSectionBase _1)
 	{
-		base._0024tZd(_1);
-		_0024deb = _1 as JiuruCompanionDataSection;
+		base._0024QED(_1);
+		_0024bgb = _1 as JiuruCompanionDataSection;
 	}
 
-	public HashSet<int> _0024RZd()
+	public HashSet<int> _0024pED()
 	{
-		return _0024deb.m_finishedGrades;
+		return _0024bgb.m_finishedGrades;
 	}
 
-	public Dictionary<int, JiuruCompanionEnterInfo> _0024sZd()
+	public Dictionary<int, JiuruCompanionEnterInfo> _0024PED()
 	{
-		return _0024deb.m_usedEnterInfos;
+		return _0024bgb.m_usedEnterInfos;
 	}
 
-	public HashSet<int> _0024SZd()
+	public HashSet<int> _0024qED()
 	{
-		return _0024deb.m_rewardedDifficulties;
+		return _0024bgb.m_rewardedDifficulties;
 	}
 }

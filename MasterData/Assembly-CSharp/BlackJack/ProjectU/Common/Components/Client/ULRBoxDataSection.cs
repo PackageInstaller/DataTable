@@ -10,10 +10,10 @@ public sealed class ULRBoxDataSection : ULRBoxDataSectionBase, IClientDataSectio
 	{
 		ClearInitedData();
 		ULRBoxDataSectionNtf uLRBoxDataSectionNtf = _1 as ULRBoxDataSectionNtf;
-		_0024jcb((ushort)uLRBoxDataSectionNtf.Version, (ushort)uLRBoxDataSectionNtf.Version);
+		_0024Kcb((ushort)uLRBoxDataSectionNtf.Version, (ushort)uLRBoxDataSectionNtf.Version);
 		foreach (ProULRBoxInfo boxInfo in uLRBoxDataSectionNtf.BoxInfos)
 		{
-			ULRBoxInfo uLRBoxInfo = PBTransformer._0024dgB(boxInfo);
+			ULRBoxInfo uLRBoxInfo = PBTransformer._0024GGB(boxInfo);
 			m_allBox.set_Item(uLRBoxInfo.BoxId, uLRBoxInfo);
 		}
 	}

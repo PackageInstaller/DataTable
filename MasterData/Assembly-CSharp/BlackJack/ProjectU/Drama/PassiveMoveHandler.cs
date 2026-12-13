@@ -59,7 +59,7 @@ public class PassiveMoveHandler
 		{
 			m_actor.transform.position = m_targetPos;
 			m_actor.BattleActorInfo.RawLocation = targetGridPos;
-			m_actor.BattleActorInfo._0024jtb(targetGridPos);
+			m_actor.BattleActorInfo._0024Ntb(targetGridPos);
 			if (m_hideInMoveProcess)
 			{
 				BattleSceneActor battleSceneActor = m_actor as BattleSceneActor;

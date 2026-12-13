@@ -141,10 +141,10 @@ public class ActivityEntrySceneControllerBase : UIControllerBase
 		foreach (ActivityCharSlotSetting charSlotSetting in m_charSlotSettings)
 		{
 			int iD = charSlotSetting.ConfCharInfo.ID;
-			if (GameStaticVar.gamePlayer._0024kkD(charSlotSetting.ConfCharInfo.Condition, out var ))
+			if (GameStaticVar.gamePlayer._0024aPD(charSlotSetting.ConfCharInfo.Condition, out var ))
 			{
 				RepeatedField<ConditionInfo> disappearCondition = charSlotSetting.ConfCharInfo.DisappearCondition;
-				if (disappearCondition.Count == 0 || !GameStaticVar.gamePlayer._0024kkD(disappearCondition, out ))
+				if (disappearCondition.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(disappearCondition, out ))
 				{
 					ActivityCharActorBase item = AddActor(iD, 0, 0, charSlotSetting.transform, charSlotSetting);
 					m_normalSceneActors.Add(item);

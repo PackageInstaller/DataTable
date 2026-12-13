@@ -65,8 +65,8 @@ public class FunctionOpenCompoment : MonoBehaviour
 		}
 		if (m_guideGroupId > 0)
 		{
-			Singleton<EventManager>.Instance._0024nNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.GuideStepGroupSendComplete, OnGuideStepGroupSendComplete);
+			Singleton<EventManager>.Instance._0024QNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideStepGroupSendComplete, OnGuideStepGroupSendComplete);
 		}
 	}
 
@@ -74,8 +74,8 @@ public class FunctionOpenCompoment : MonoBehaviour
 	{
 		if (m_guideGroupId > 0)
 		{
-			Singleton<EventManager>.Instance._0024PNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupSendComplete, OnGuideStepGroupSendComplete);
+			Singleton<EventManager>.Instance._0024tNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupSendComplete, OnGuideStepGroupSendComplete);
 		}
 	}
 
@@ -104,7 +104,7 @@ public class FunctionOpenCompoment : MonoBehaviour
 		LoadConfig();
 		int  = 0;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = !m_forceHide && projectUPlayerContext.GamePlayer._0024lpD(m_functionType, out );
+		bool flag = !m_forceHide && projectUPlayerContext.GamePlayer._0024bUD(m_functionType, out );
 		flag &= CheckOtherCondition();
 		bool flag2 = false;
 		if (m_guideGroupId > 0 && !Singleton<GuideManager>.Instance.CheckStepGroupComplete(m_guideGroupId, _1: false))

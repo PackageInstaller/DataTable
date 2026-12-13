@@ -20,7 +20,7 @@ public static class RiftReviewUtils
 			Debug.LogError("in RiftReviewUtils, get activityInfo error ~~~");
 			return null;
 		}
-		int num = activityInfo._0024dCe();
+		int num = activityInfo._0024pIe();
 		foreach (KeyValuePair<int, ConfigDataRiftReviewInfo> item in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewInfo())
 		{
 			if (item.Value.ActivityId == num)
@@ -46,7 +46,7 @@ public static class RiftReviewUtils
 			}
 			return false;
 		}
-		if (!activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -69,7 +69,7 @@ public static class RiftReviewUtils
 		{
 			return false;
 		}
-		if (!activityInfo._0024LCe())
+		if (!activityInfo._0024XIe())
 		{
 			return false;
 		}
@@ -82,10 +82,10 @@ public static class RiftReviewUtils
 		{
 			return TimeSpan.Zero;
 		}
-		DateTime dateTime = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_RiftReview)._0024FCe();
-		DateTime dateTime2 = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_RiftReview)._0024RIe();
+		DateTime dateTime2 = GameStaticVar.gamePlayer._0024NTd();
 		DateTime dateTime3 = dateTime.AddDays(_1.OpenDay);
-		DateTime dateTime4 = GameStaticVar.gamePlayer._0024fDD(dateTime3);
+		DateTime dateTime4 = GameStaticVar.gamePlayer._0024DID(dateTime3);
 		if (dateTime2 < dateTime4)
 		{
 			return dateTime4 - dateTime2;
@@ -171,14 +171,14 @@ public static class RiftReviewUtils
 		list.AddRange(realSectionIds);
 		foreach (int item in list)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024wWD(item, out );
-			bool flag2 = GameStaticVar.gamePlayer._0024WWD(item);
+			bool flag = GameStaticVar.gamePlayer._0024Nce(item, out );
+			bool flag2 = GameStaticVar.gamePlayer._0024oce(item);
 			if (flag && !flag2 && !IsRiftLevelInRecord(item))
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Level, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Level, num);
 		UpdateMission();
 	}
 
@@ -194,12 +194,12 @@ public static class RiftReviewUtils
 		int num = 0;
 		foreach (int item in list)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024wWD(item, out );
-			bool flag2 = GameStaticVar.gamePlayer._0024WWD(item);
+			bool flag = GameStaticVar.gamePlayer._0024Nce(item, out );
+			bool flag2 = GameStaticVar.gamePlayer._0024oce(item);
 			if (flag && !flag2)
 			{
 				num++;
-				PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024PeD() + "RiftReview" + item, 1);
+				PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftReview" + item, 1);
 			}
 		}
 		if (num > 0)
@@ -210,36 +210,36 @@ public static class RiftReviewUtils
 
 	public static bool IsRiftLevelInRecord(int _1)
 	{
-		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024PeD() + "RiftReview" + _1) > 0;
+		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftReview" + _1) > 0;
 	}
 
 	private static void UpdateMission()
 	{
 		int num = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_RiftReview))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_RiftReview))
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Mission, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Mission, num);
 	}
 
 	public static bool HaveAnyRedPoint()
 	{
 		ConfigDataRiftReviewInfo reviewInfo = GetReviewInfo();
-		return reviewInfo?.HardSectionIds.Concat(reviewInfo.RealSectionIds).Any((int num) => GameStaticVar.gamePlayer._0024wWD(num, out var _) && !GameStaticVar.gamePlayer._0024WWD(num) && !IsRiftLevelInRecord(num)) ?? false;
+		return reviewInfo?.HardSectionIds.Concat(reviewInfo.RealSectionIds).Any((int num) => GameStaticVar.gamePlayer._0024Nce(num, out var _) && !GameStaticVar.gamePlayer._0024oce(num) && !IsRiftLevelInRecord(num)) ?? false;
 	}
 
 	public static void SetRiftDifficult(int _1)
 	{
-		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024PeD() + "RiftDifficult", _1);
+		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftDifficult", _1);
 		PlayerPrefs.Save();
 	}
 
 	public static int GetRiftDifficult()
 	{
-		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024PeD() + "RiftDifficult");
+		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftDifficult");
 	}
 }

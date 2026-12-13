@@ -4,39 +4,39 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IDiceDataContainerBase
 {
-	void _0024xQe(DiceDataSectionBase _1);
+	void _0024rxe(DiceDataSectionBase _1);
 
-	int _0024XQe();
+	int _0024Rxe();
 
-	int _0024yQe();
+	int _0024sxe();
 
-	void _0024YQe(int _1);
+	void _0024Sxe(int _1);
 
-	int _0024zQe();
+	int _0024txe();
 
-	void _0024ZQe(int _1);
+	void _0024Txe(int _1);
 
-	int _0024are();
+	int _0024uxe();
 
-	void _0024Are(int _1);
+	void _0024Uxe(int _1);
 
-	void _0024bre(int _1);
+	void _0024vxe(int _1);
 
-	int _0024Bre();
+	int _0024Vxe();
 
-	void _0024cre(int _1);
+	void _0024wxe(int _1);
 
-	bool _0024Cre(int _1, out int _1);
+	bool _0024Wxe(int _1, out int _1);
 
-	void _0024dre(int _1);
+	void _0024xxe(int _1);
 
-	List<int> _0024Dre();
+	List<int> _0024Xxe();
 
-	void _0024ere(List<BagItem> _1, long _1, int _1);
+	void _0024yxe(List<BagItem> _1, long _1, int _1);
 
-	List<DiceHistoryInfo> _0024Ere();
+	List<DiceHistoryInfo> _0024Yxe();
 
-	int _0024fre();
+	int _0024zxe();
 
-	void _0024Fre(int _1);
+	void _0024Zxe(int _1);
 }

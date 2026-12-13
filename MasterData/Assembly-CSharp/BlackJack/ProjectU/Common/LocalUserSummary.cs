@@ -7,15 +7,15 @@ namespace BlackJack.ProjectU.Common;
 public class LocalUserSummary
 {
 	[CompilerGenerated]
-	private string _0024tdA;
+	private string _0024wdA;
 
 	[CompilerGenerated]
-	private string _0024TdA;
+	private string _0024WdA;
 
 	public int Level = 1;
 
 	[CompilerGenerated]
-	private int _0024udA;
+	private int _0024xdA;
 
 	public long HeadIcon;
 
@@ -34,19 +34,19 @@ public class LocalUserSummary
 	public string GuildName;
 
 	[CompilerGenerated]
-	private int _0024UdA;
+	private int _0024XdA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tdA;
+			return _0024wdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tdA = value;
+			_0024wdA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class LocalUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024TdA;
+			return _0024WdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TdA = value;
+			_0024WdA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class LocalUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024udA;
+			return _0024xdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024udA = value;
+			_0024xdA = value;
 		}
 	}
 
@@ -83,16 +83,16 @@ public class LocalUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024UdA;
+			return _0024XdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UdA = value;
+			_0024XdA = value;
 		}
 	}
 
-	public static LocalUserSummary _0024FGb(UserSummary _1)
+	public static LocalUserSummary _0024iGb(UserSummary _1)
 	{
 		if (_1 == null)
 		{
@@ -115,7 +115,7 @@ public class LocalUserSummary
 		};
 	}
 
-	public static UserSummary _0024gGb(LocalUserSummary _1)
+	public static UserSummary _0024IGb(LocalUserSummary _1)
 	{
 		if (_1 == null)
 		{

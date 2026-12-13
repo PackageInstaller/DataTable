@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaMatchupBet
 {
 	[CompilerGenerated]
-	private int _0024SLA;
+	private int _0024dMA;
 
 	[CompilerGenerated]
-	private string _0024tLA;
+	private string _0024DMA;
 
 	[CompilerGenerated]
-	private int _0024TLA;
+	private int _0024eMA;
 
 	[CompilerGenerated]
-	private bool _0024uLA;
+	private bool _0024EMA;
 
 	public int MatchupId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SLA;
+			return _0024dMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SLA = value;
+			_0024dMA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class PeakArenaMatchupBet
 		[CompilerGenerated]
 		get
 		{
-			return _0024tLA;
+			return _0024DMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tLA = value;
+			_0024DMA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class PeakArenaMatchupBet
 		[CompilerGenerated]
 		get
 		{
-			return _0024TLA;
+			return _0024eMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TLA = value;
+			_0024eMA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class PeakArenaMatchupBet
 		[CompilerGenerated]
 		get
 		{
-			return _0024uLA;
+			return _0024EMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uLA = value;
+			_0024EMA = value;
 		}
 	}
 }

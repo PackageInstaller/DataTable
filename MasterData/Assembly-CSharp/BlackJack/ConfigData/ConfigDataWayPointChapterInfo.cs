@@ -333,7 +333,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChapterIndexStrKey
@@ -348,7 +348,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string ChapterIndex => ConfigDataUtils._0024kGb(ChapterIndexStrKey);
+	public string ChapterIndex => ConfigDataUtils._0024MGb(ChapterIndexStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -363,7 +363,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DetailDescStrKey
@@ -378,7 +378,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string DetailDesc => ConfigDataUtils._0024kGb(DetailDescStrKey);
+	public string DetailDesc => ConfigDataUtils._0024MGb(DetailDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string EndDescStrKey
@@ -393,7 +393,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string EndDesc => ConfigDataUtils._0024kGb(EndDescStrKey);
+	public string EndDesc => ConfigDataUtils._0024MGb(EndDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string PeotryStrKey
@@ -408,7 +408,7 @@ public sealed class ConfigDataWayPointChapterInfo : IMessage<ConfigDataWayPointC
 		}
 	}
 
-	public string Peotry => ConfigDataUtils._0024kGb(PeotryStrKey);
+	public string Peotry => ConfigDataUtils._0024MGb(PeotryStrKey);
 
 	public bool IsContainWayPoint(int _1)
 	{

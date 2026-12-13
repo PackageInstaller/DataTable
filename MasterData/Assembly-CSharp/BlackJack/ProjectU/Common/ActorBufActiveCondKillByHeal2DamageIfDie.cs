@@ -10,24 +10,24 @@ public class ActorBufActiveCondKillByHeal2DamageIfDie : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		if (_1 == null)
 		{
-			DebugUtility._0024Pdb("ActorBufActiveCondKillByHeal2DamageIfDie: 1");
+			DebugUtility._0024rdb("ActorBufActiveCondKillByHeal2DamageIfDie: 1");
 			return false;
 		}
 		if (_1._0024al() == null)
 		{
-			DebugUtility._0024Pdb("ActorBufActiveCondKillByHeal2DamageIfDie: 2 " + _1._0024wK());
+			DebugUtility._0024rdb("ActorBufActiveCondKillByHeal2DamageIfDie: 2 " + _1._0024wK());
 			return false;
 		}
-		if (_1._0024al()._0024QbC())
+		if (_1._0024al()._0024MFC())
 		{
-			FightCtx fightCtx = _1._0024al()._0024OBC();
+			FightCtx fightCtx = _1._0024al()._0024kgC();
 			if (fightCtx == null)
 			{
-				DebugUtility._0024Pdb("ActorBufActiveCondKillByHeal2DamageIfDie: 3 " + _1._0024wK());
+				DebugUtility._0024rdb("ActorBufActiveCondKillByHeal2DamageIfDie: 3 " + _1._0024wK());
 				return false;
 			}
 			if (fightCtx.CurStage != BattleActionStage.AfterCastSkill && fightCtx.CurStage != BattleActionStage.PostActionExec && fightCtx.CurStage != BattleActionStage.ActionEnd)
@@ -46,22 +46,22 @@ public class ActorBufActiveCondKillByHeal2DamageIfDie : ActorBufActiveCondBase
 	private bool _0024aJ(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		FightCtx fightCtx = battleActorChar._0024OBC();
+		FightCtx fightCtx = battleActorChar._0024kgC();
 		bool flag = false;
 		bool flag2 = false;
 		AttackInfo activeSkillAttackInfo = fightCtx.ActiveSkillAttackInfo;
 		if (fightCtx.ActiveSkill == null)
 		{
-			DebugUtility._0024Pdb("ActorBufActiveCondKillByHeal2DamageIfDie: 4 " + _1._0024wK());
+			DebugUtility._0024rdb("ActorBufActiveCondKillByHeal2DamageIfDie: 4 " + _1._0024wK());
 			return false;
 		}
-		if (fightCtx.ActiveSkill._0024boC() == battleActorChar && activeSkillAttackInfo != null)
+		if (fightCtx.ActiveSkill._0024ysC() == battleActorChar && activeSkillAttackInfo != null)
 		{
-			foreach (AttackEffectInfo item in activeSkillAttackInfo._0024UyA())
+			foreach (AttackEffectInfo item in activeSkillAttackInfo._0024wyA())
 			{
 				if (item == null)
 				{
-					DebugUtility._0024Pdb("ActorBufActiveCondKillByHeal2DamageIfDie: 5 " + _1._0024wK());
+					DebugUtility._0024rdb("ActorBufActiveCondKillByHeal2DamageIfDie: 5 " + _1._0024wK());
 					continue;
 				}
 				DamageInfo damageInfo = item.m_damageInfo;
@@ -88,13 +88,13 @@ public class ActorBufActiveCondKillByHeal2DamageIfDie : ActorBufActiveCondBase
 		}
 		flag = false;
 		flag2 = false;
-		if (fightCtx.MapPassiveSkillAttackInfos.TryGetValue(battleActorChar._0024EbC(), out var value) && value != null)
+		if (fightCtx.MapPassiveSkillAttackInfos.TryGetValue(battleActorChar._0024AFC(), out var value) && value != null)
 		{
-			foreach (AttackEffectInfo item3 in value._0024UyA())
+			foreach (AttackEffectInfo item3 in value._0024wyA())
 			{
 				if (item3 == null)
 				{
-					DebugUtility._0024Pdb("ActorBufActiveCondKillByHeal2DamageIfDie: 6 " + _1._0024wK());
+					DebugUtility._0024rdb("ActorBufActiveCondKillByHeal2DamageIfDie: 6 " + _1._0024wK());
 					continue;
 				}
 				DamageInfo damageInfo2 = item3.m_damageInfo;
@@ -125,13 +125,13 @@ public class ActorBufActiveCondKillByHeal2DamageIfDie : ActorBufActiveCondBase
 	private bool _0024AJ(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		FightCtx fightCtx = battleActorChar._0024OBC();
+		FightCtx fightCtx = battleActorChar._0024kgC();
 		bool flag = false;
 		bool flag2 = false;
 		AttackInfo activeSkillAttackInfo = fightCtx.ActiveSkillAttackInfo;
 		if (activeSkillAttackInfo != null)
 		{
-			foreach (AttackEffectInfo item in activeSkillAttackInfo._0024UyA())
+			foreach (AttackEffectInfo item in activeSkillAttackInfo._0024wyA())
 			{
 				if (item == null)
 				{
@@ -163,7 +163,7 @@ public class ActorBufActiveCondKillByHeal2DamageIfDie : ActorBufActiveCondBase
 		flag2 = false;
 		foreach (KeyValuePair<int, AttackInfo> mapPassiveSkillAttackInfo in fightCtx.MapPassiveSkillAttackInfos)
 		{
-			foreach (AttackEffectInfo item3 in mapPassiveSkillAttackInfo.Value._0024UyA())
+			foreach (AttackEffectInfo item3 in mapPassiveSkillAttackInfo.Value._0024wyA())
 			{
 				if (item3 == null)
 				{

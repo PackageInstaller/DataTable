@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ClimbTowerDifficultyHelper
 {
-	public static int _0024iGb(int _1, int _1, int _1)
+	public static int _0024KGb(int _1, int _1, int _1)
 	{
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(_1);
 		if (configDataClimbTowerDifficultyInfo == null)
@@ -24,7 +24,7 @@ public static class ClimbTowerDifficultyHelper
 		return _1;
 	}
 
-	public static int _0024IGb(int _1, int _1, int _1)
+	public static int _0024lGb(int _1, int _1, int _1)
 	{
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(_1);
 		if (configDataClimbTowerDifficultyInfo == null)
@@ -43,7 +43,7 @@ public static class ClimbTowerDifficultyHelper
 		return _1;
 	}
 
-	public static int _0024jGb(int _1, int _1, int _1)
+	public static int _0024LGb(int _1, int _1, int _1)
 	{
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(_1);
 		if (configDataClimbTowerDifficultyInfo == null)

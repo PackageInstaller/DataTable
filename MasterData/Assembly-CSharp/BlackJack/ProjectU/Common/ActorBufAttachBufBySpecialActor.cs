@@ -9,7 +9,7 @@ public abstract class ActorBufAttachBufBySpecialActor : ActorBufAttachBuf2Target
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActorIncludeFacilitie(this, _0024Pk(), _0024ok(), _0024Ok(), _0024pk());
 	}
@@ -29,12 +29,12 @@ public abstract class ActorBufAttachBufBySpecialActor : ActorBufAttachBuf2Target
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

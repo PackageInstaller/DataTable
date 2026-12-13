@@ -44,7 +44,7 @@ public class BattleSouShenDragRefinerSKillItemUI : UIControllerBase
 
 	private bool CanUse()
 	{
-		if (!BattleCardGameHelper.GetPlayerRefiner()._0024zhA(out var _))
+		if (!BattleCardGameHelper.GetPlayerRefiner()._0024whA(out var _))
 		{
 			return false;
 		}

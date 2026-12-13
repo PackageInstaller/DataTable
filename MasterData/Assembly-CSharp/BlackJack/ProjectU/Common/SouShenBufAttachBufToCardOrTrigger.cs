@@ -10,25 +10,25 @@ public class SouShenBufAttachBufToCardOrTrigger : SouShenBufBase
 	{
 	}
 
-	protected override void _0024tQC(BattleEvent _1)
+	protected override void _0024VvC(BattleEvent _1)
 	{
 		if (!(_1 is BattleEventAfterPlayCard))
 		{
 			return;
 		}
 		int bufId = m_conf.P1;
-		List<BattleSouShenCard> list = m_env._0024bsC();
-		List<SouShenBufBase> list2 = m_env._0024csC().ToList();
+		List<BattleSouShenCard> list = m_env._0024DWC();
+		List<SouShenBufBase> list2 = m_env._0024EWC().ToList();
 		foreach (BattleSouShenCard card in list)
 		{
-			SouShenBufBase souShenBufBase = list2.Find((SouShenBufBase souShenBufBase2) => souShenBufBase2._0024GJA() == bufId && souShenBufBase2._0024HJA() == card);
+			SouShenBufBase souShenBufBase = list2.Find((SouShenBufBase souShenBufBase2) => souShenBufBase2._0024lJA() == bufId && souShenBufBase2._0024mJA() == card);
 			if (souShenBufBase != null)
 			{
-				souShenBufBase._0024kJA(_1);
+				souShenBufBase._0024OJA(_1);
 			}
 			else
 			{
-				m_env._0024DsC(bufId, card);
+				m_env._0024gWC(bufId, card);
 			}
 		}
 	}

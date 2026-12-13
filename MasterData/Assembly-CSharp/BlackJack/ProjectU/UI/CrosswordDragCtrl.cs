@@ -82,11 +82,7 @@ public class CrosswordDragCtrl : MonoBehaviour, IPointerDownHandler, IEventSyste
 
 	private Vector3 GetCurrentTouchPosition()
 	{
-		if (Input.touchCount == 1)
-		{
-			return Input.GetTouch(0).position;
-		}
-		return m_pointDownPos;
+		return Input.mousePosition;
 	}
 
 	private void OnDragBegin(Vector3 _1)

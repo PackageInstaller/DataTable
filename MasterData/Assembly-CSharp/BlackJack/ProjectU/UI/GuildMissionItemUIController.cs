@@ -23,13 +23,13 @@ public class GuildMissionItemUIController : MissionItemUIBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (_1 != null && projectUPlayerContext != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024kGb(_1._0024Zxc().TitleStrKey);
-			m_descText.text = ConfigDataUtils._0024kGb(_1._0024Zxc().DescStrKey);
-			FillDropItemInfo(_1._0024Zxc().DropReward);
-			float num = (float)_1._0024BXc() * 1f;
-			int num2 = _1._0024cXc();
-			bool flag = _1._0024AXc(projectUPlayerContext.GamePlayer._0024PeD());
-			bool flag2 = _1._0024aXc();
+			m_titleText.text = ConfigDataUtils._0024MGb(_1._0024VBC().TitleStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(_1._0024VBC().DescStrKey);
+			FillDropItemInfo(_1._0024VBC().DropReward);
+			float num = (float)_1._0024XBC() * 1f;
+			int num2 = _1._0024yBC();
+			bool flag = _1._0024WBC(projectUPlayerContext.GamePlayer._0024ojD());
+			bool flag2 = _1._0024wBC();
 			FillProgressInfo(num, num2, flag2, flag);
 		}
 	}
@@ -38,7 +38,7 @@ public class GuildMissionItemUIController : MissionItemUIBase
 	{
 		if (OnGetMissionReward != null && m_missionInfo != null)
 		{
-			OnGetMissionReward(m_missionInfo._0024yxc());
+			OnGetMissionReward(m_missionInfo._0024uBC());
 		}
 	}
 }

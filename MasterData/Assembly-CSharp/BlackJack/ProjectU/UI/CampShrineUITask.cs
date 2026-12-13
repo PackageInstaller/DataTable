@@ -80,13 +80,13 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 			m_shrineChangeCtrl.SetButtonClickListener("m_replaceBtn", OnChangeShrineClick);
 			m_shrineChangeCtrl.EventOnItemClick += OnShrineItemClick;
 			m_shrineChangeCtrl.SetActiveSafely(_1: false);
-			m_selectShrineItemId = GameStaticVar.gamePlayer._0024YtD();
+			m_selectShrineItemId = GameStaticVar.gamePlayer._0024qYD();
 		}
 		PlayerContext.EventOnTributeAck += OnRecvTributeAck;
 		PlayerContext.EventOnDailyReward += OnRecvReward;
 		PlayerContext.EventOnLastReward += OnRecvReward;
 		PlayerContext.EventOnAccumulateReward += OnRecvAccReward;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Common_Change_Camp, OnCampChange);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Common_Change_Camp, OnCampChange);
 	}
 
 	private void OnClose()
@@ -113,7 +113,7 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 			PlayerContext.EventOnAccumulateReward -= OnRecvAccReward;
 		}
 		m_shrineChangeCtrl.EventOnItemClick -= OnShrineItemClick;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Common_Change_Camp, OnCampChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Common_Change_Camp, OnCampChange);
 	}
 
 	protected override void UpdateView()
@@ -203,13 +203,13 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 	{
 		m_shrineChangeCtrl.SetActiveSafely(_1: false);
 		m_mainCtrl.ShowUI();
-		int num = GameStaticVar.gamePlayer._0024YtD();
-		Singleton<EventManager>.Instance._0024sNb(EventID.CampShrine_Preview, num);
+		int num = GameStaticVar.gamePlayer._0024qYD();
+		Singleton<EventManager>.Instance._0024VNb(EventID.CampShrine_Preview, num);
 	}
 
 	private void OnChangeShrineClick(UIControllerBase _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024YtD();
+		int num = GameStaticVar.gamePlayer._0024qYD();
 		if (m_selectShrineItemId != num)
 		{
 			new CampShrineChangeNetTask(m_selectShrineItemId).Send(ChangeShrineNetEnd);
@@ -229,7 +229,7 @@ public sealed class CampShrineUITask(string _1) : UITask(typeof(CampShrineUITask
 	{
 		if (m_selectShrineItemId != _1)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.CampShrine_Preview, _1);
+			Singleton<EventManager>.Instance._0024VNb(EventID.CampShrine_Preview, _1);
 		}
 		m_selectShrineItemId = _1;
 	}

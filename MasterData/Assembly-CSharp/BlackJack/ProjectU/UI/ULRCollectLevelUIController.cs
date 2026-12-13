@@ -83,7 +83,7 @@ public class ULRCollectLevelUIController : UIControllerBase
 					uLRCollectCatalogueUICtrl.EventOnCatalogueClick += OnCatalogueItemClick;
 					uLRCollectCatalogueUICtrl.EventOnLevelItemClick += OnLevelItemClick;
 				}
-				uLRCollectCatalogueUICtrl.UpdateItem(_1._0024dCe(), _1, i);
+				uLRCollectCatalogueUICtrl.UpdateItem(_1._0024pIe(), _1, i);
 				m_catalogueList.Add(uLRCollectCatalogueUICtrl);
 			}
 		}
@@ -102,9 +102,9 @@ public class ULRCollectLevelUIController : UIControllerBase
 			anchoredPosition2.x = 0f;
 			m_catalogueListRoot.anchoredPosition = anchoredPosition2;
 		}
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-		m_activityTimeText.SetTextSafely($"{_1._0024FCe().ToString(text)}-{_1._0024gCe().ToString(text)}");
-		m_rewardTimeText.SetTextSafely($"{_1._0024fCe().ToString(text)}-{_1._0024GCe().ToString(text)}");
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		m_activityTimeText.SetTextSafely($"{_1._0024RIe().ToString(text)}-{_1._0024sIe().ToString(text)}");
+		m_rewardTimeText.SetTextSafely($"{_1._0024rIe().ToString(text)}-{_1._0024SIe().ToString(text)}");
 	}
 
 	public void HideCatalogueList()

@@ -43,7 +43,7 @@ public class DesitnyUICenterStarNode : UIControllerBase
 		for (int i = 0; i < _1.Properties.Count; i++)
 		{
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.Properties.get_Item(i).Id);
-			strBld.Append(ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey));
+			strBld.Append(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
 			strBld.Append("+");
 			strBld.Append(CharacterUtil.GetPropertyValueById(configDataPropertiesInfo.ID, _1.Properties.get_Item(i).Value));
 			if (i < _1.Properties.Count - 1)
@@ -61,7 +61,7 @@ public class DesitnyUICenterStarNode : UIControllerBase
 		for (int i = 0; i < _1.Properties.Count; i++)
 		{
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.Properties.get_Item(i).Id);
-			strBld.Append(ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey));
+			strBld.Append(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
 			strBld.Append("+");
 			strBld.Append(CharacterUtil.GetPropertyValueById(configDataPropertiesInfo.ID, _1.Properties.get_Item(i).Value));
 			if (i < _1.Properties.Count - 1)

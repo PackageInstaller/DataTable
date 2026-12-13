@@ -44,7 +44,7 @@ public class TianDiJourneyUITask : UITask
 			return false;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out _2))
 		{
 			if (_1)
 			{

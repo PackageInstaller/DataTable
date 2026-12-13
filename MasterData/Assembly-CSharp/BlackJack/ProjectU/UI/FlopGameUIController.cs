@@ -361,7 +361,7 @@ public class FlopGameUIController : UIControllerBase
 	public void UpdateCurrencyCtrl(bool _1 = false)
 	{
 		List<int> list = new List<int>();
-		int item = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
+		int item = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
 		list.Add(item);
 		m_itemCtrl.RefreshItems(list);
 		if (_1)
@@ -550,13 +550,13 @@ public class FlopGameUIController : UIControllerBase
 			return;
 		}
 		ConfigDataTearlessGateLevelInfo configDataTearlessGateLevelInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateLevelInfo(m_context.m_levelInfo.LevelConfId);
-		m_textLayerNum.text = ConfigDataUtils._0024kGb(configDataTearlessGateLevelInfo.NameStrKey);
+		m_textLayerNum.text = ConfigDataUtils._0024MGb(configDataTearlessGateLevelInfo.NameStrKey);
 		m_fatigueValueNun.text = m_context.m_gateGameInfo.FatigueValue + "/" + m_context.m_gateGameInfo.MaxFatigueValue;
 		m_fatigueValueImg.fillAmount = (float)m_context.m_gateGameInfo.FatigueValue / (float)m_context.m_gateGameInfo.MaxFatigueValue;
-		m_fatigueValueImg.color = ((m_context.m_gateGameInfo.FatigueValue <= ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_TearlessGateFatigueValueChg)) ? m_redColor : Color.yellow);
+		m_fatigueValueImg.color = ((m_context.m_gateGameInfo.FatigueValue <= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateFatigueValueChg)) ? m_redColor : Color.yellow);
 		if (m_context.m_gateGameInfo != null && m_context.m_gateGameInfo.StatInfo != null)
 		{
-			int num = m_context.m_gateGameInfo.StatInfo._0024nMb(TearlessGateStatType.AddItem, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint));
+			int num = m_context.m_gateGameInfo.StatInfo._0024QMb(TearlessGateStatType.AddItem, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint));
 			m_pointNumText.text = num.ToString();
 		}
 		else
@@ -612,7 +612,7 @@ public class FlopGameUIController : UIControllerBase
 		{
 			if (item.Value.Group == fatigueRuleGroup && item.Value.FatigueValue == m_context.m_gateGameInfo.FatigueValue)
 			{
-				text = ConfigDataUtils._0024kGb(item.Value.DescStrKey);
+				text = ConfigDataUtils._0024MGb(item.Value.DescStrKey);
 				break;
 			}
 		}

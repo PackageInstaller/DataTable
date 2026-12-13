@@ -112,13 +112,13 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -154,7 +154,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -169,7 +169,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 			return;
 		}
 		WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(uIIntentCustom.GetStructParam<CharacterDetailDataType>("CharDataType"), classParam.CharacterId)._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(uIIntentCustom.GetStructParam<CharacterDetailDataType>("CharDataType"), classParam.CharacterId)._0024gMd();
 		foreach (KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair in array)
 		{
 			SoulItemInfo value = keyValuePair.Value;
@@ -250,7 +250,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 			CharacterDetailDataType structParam = uIIntentCustom.GetStructParam<CharacterDetailDataType>("CharDataType");
 			int structParam2 = uIIntentCustom.GetStructParam<int>("SlotIndex");
 			bool structParam3 = uIIntentCustom.GetStructParam<bool>("CharLst");
-			WeaponInfo weaponInfo = CustomizedCharacterUIUtility.GetStaticActor(structParam, classParam.CharacterId)._0024fid();
+			WeaponInfo weaponInfo = CustomizedCharacterUIUtility.GetStaticActor(structParam, classParam.CharacterId)._0024HMd();
 			m_mainCtrl.UpdateProp(weaponInfo, structParam2, structParam3, structParam);
 		}
 		else

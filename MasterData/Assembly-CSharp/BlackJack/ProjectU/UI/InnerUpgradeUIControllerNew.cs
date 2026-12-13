@@ -125,8 +125,8 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 			return;
 		}
 		m_charSwitchButton.SetActiveSafely(staticActor != null);
-		m_charInnerPointText.SetTextSafely((staticActor != null) ? staticActor._0024whd().ToString() : "0");
-		m_commonInnerPointText.SetTextSafely(projectUPlayerContext.GamePlayer._0024ehD().ToString());
+		m_charInnerPointText.SetTextSafely((staticActor != null) ? staticActor._0024YLd().ToString() : "0");
+		m_commonInnerPointText.SetTextSafely(projectUPlayerContext.GamePlayer._0024umD().ToString());
 		m_innersCtrl.UpdateView(m_charId, m_selectBranch);
 		m_linesCtrl.UpdateView(m_charId, _1, _1);
 		if (SpecificMaterialUtility.HaveExclusiveInnerPowerMaterial(_1, out var _2, out var _3))
@@ -338,7 +338,7 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 		{
 			m_oneClickUpgradeBtn.SetActiveSafely(_1: false);
 		}
-		else if (!GameStaticVar.gamePlayer._0024RHD(m_charId, 1, out ))
+		else if (!GameStaticVar.gamePlayer._0024HnD(m_charId, 1, out ))
 		{
 			switch ()
 			{
@@ -381,12 +381,12 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 	public void MoveToInnerItem(InnerPowerBranch _1, int _1, InnerMoveType _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IStaticActor staticActor = ((projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024ahD(_1) : null);
+		IStaticActor staticActor = ((projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024qmD(_1) : null);
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
 		if (configDataInnerPowerInfo != null && configDataInnerPowerInfo.Branch2Units.ContainsKey(_1))
 		{
 			CharacterInnerUIUtil.GetCurInnerLevel(_1, _1);
-			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((staticActor != null) ? staticActor._0024Thd(_1) : configDataInnerPowerInfo.Branch2Units.get_Item(_1).get_Item(configDataInnerPowerInfo.Branch2Units.get_Item(_1).Count - 1));
+			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((staticActor != null) ? staticActor._0024wLd(_1) : configDataInnerPowerInfo.Branch2Units.get_Item(_1).get_Item(configDataInnerPowerInfo.Branch2Units.get_Item(_1).Count - 1));
 			if (configDataInnerPowerUnitInfo != null)
 			{
 				m_linesCtrl.MoveToInnerItem(configDataInnerPowerUnitInfo, _1, _1, ScrollRect.MovementType.Clamped);

@@ -11,12 +11,12 @@ public class ActorCompDivineWeaponPropertiesProvider : ActorCompPropertiesProvid
 		: base(_1)
 	{
 		_0024dK = new CharacterDivineWeaponPropertiesProvider();
-		_0024dK._0024MAb(_1);
-		_0024PV(_0024dK);
+		_0024dK._0024oAb(_1);
+		_0024pV(_0024dK);
 	}
 
-	public void _0024aw(CharacterDivineWeaponEnhanceUnitInfo _1)
+	public void _0024ZV(CharacterDivineWeaponEnhanceUnitInfo _1)
 	{
-		_0024dK._0024NAb(_1);
+		_0024dK._0024pAb(_1);
 	}
 }

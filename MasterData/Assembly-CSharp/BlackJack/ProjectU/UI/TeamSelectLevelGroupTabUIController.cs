@@ -66,7 +66,7 @@ public class TeamSelectLevelGroupTabUIController : UIControllerBase
 		m_itemPool.ReleaseAll();
 		m_groupCtrlList.Clear();
 		TeamSelectLevelGroupTabItemUIController teamSelectLevelGroupTabItemUIController = m_itemPool.FetchComponent<TeamSelectLevelGroupTabItemUIController>();
-		teamSelectLevelGroupTabItemUIController.UpdateView(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_All));
+		teamSelectLevelGroupTabItemUIController.UpdateView(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_All));
 		m_groupCtrlList.Add(teamSelectLevelGroupTabItemUIController);
 		for (int i = 0; i < m_groupInfoList.Count; i++)
 		{

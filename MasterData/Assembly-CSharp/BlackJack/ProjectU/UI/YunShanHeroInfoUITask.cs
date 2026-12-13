@@ -161,12 +161,12 @@ public class YunShanHeroInfoUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024wkd(OnYunShanEventFinish);
+		m_playerContext.GamePlayer._0024zOd(OnYunShanEventFinish);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024Wkd(OnYunShanEventFinish);
+		m_playerContext.GamePlayer._0024ZOd(OnYunShanEventFinish);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -256,9 +256,9 @@ public class YunShanHeroInfoUITask : UITask
 	{
 		m_mainCtrl.RefreshRight();
 		StaticActor staticActor = null;
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024SZD(m_entryId))
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024PFe(m_entryId))
 		{
-			if (item != null && item._0024QeC() == _1)
+			if (item != null && item._0024MIC() == _1)
 			{
 				staticActor = item as StaticActor;
 				break;

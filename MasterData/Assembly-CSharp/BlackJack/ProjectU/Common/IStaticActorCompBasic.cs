@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorCompBasic : ICommonActorComp, IStaticActorBasic
 {
-	CharacterInfo _0024nGd();
+	CharacterInfo _0024Pld();
 
-	void _0024NGd();
+	void _0024qld();
 
-	void _0024oGd(ConfigDataShenlinjindanInfo _1);
+	void _0024Qld(ConfigDataShenlinjindanInfo _1);
 }

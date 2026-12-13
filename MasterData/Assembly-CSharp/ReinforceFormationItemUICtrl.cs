@@ -96,7 +96,7 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 		}
 		m_item.SetActiveSafely(_1: true);
 		m_emptyGo.SetActiveSafely(_1: false);
-		int num = ReinforceHelper._0024Hvb(_1.m_charId, _1.m_skillId);
+		int num = ReinforceHelper._0024mvb(_1.m_charId, _1.m_skillId);
 		num = ((_1.m_star > num) ? _1.m_star : num);
 		m_star5.SetActiveSafely(num > 4);
 		m_star6.SetActiveSafely(num > 5);
@@ -105,8 +105,8 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 		m_charIcon.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(m_reinforceItem.m_charId, m_reinforceItem.m_skinId));
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_reinforceItem.m_charId);
 		m_nameTxt.SetTextSafely(configDataCharacterInfo.Name);
-		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024jvb(configDataCharacterInfo.ActorSign, 2));
-		m_skillBg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024jvb(configDataCharacterInfo.ActorSign, 1));
+		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 2));
+		m_skillBg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 1));
 		ActorSignCareerCtrl.SetInfo(m_reinforceItem.m_charId, property);
 	}
 
@@ -191,11 +191,7 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 
 	private Vector3 GetCurrentTouchPosition()
 	{
-		if (Input.touchCount == 1)
-		{
-			return Input.GetTouch(0).position;
-		}
-		return m_pointDownPos;
+		return Input.mousePosition;
 	}
 
 	public void InitDragEvent(Action<PlayerTeamBattleFormationInfo.ReInforceItem> _1, Action<Vector2> _1, Action<Vector2> _1, Action<PlayerTeamBattleFormationInfo.ReInforceItem> _1)

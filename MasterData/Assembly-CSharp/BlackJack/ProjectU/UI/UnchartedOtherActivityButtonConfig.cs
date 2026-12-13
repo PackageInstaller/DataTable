@@ -25,7 +25,7 @@ public class UnchartedOtherActivityButtonConfig : UnchartedButtonConfig
 			{
 				return false;
 			}
-			return GameStaticVar.gamePlayer._0024ETd().HasValue;
+			return GameStaticVar.gamePlayer._0024Oyd().HasValue;
 		}
 		return false;
 	}
@@ -34,7 +34,7 @@ public class UnchartedOtherActivityButtonConfig : UnchartedButtonConfig
 	{
 		if (m_gameFuncType == GameFunctionType.GameFunctionType_OldRegionBattle)
 		{
-			int? num = GameStaticVar.gamePlayer._0024ETd();
+			int? num = GameStaticVar.gamePlayer._0024Oyd();
 			if (num.HasValue)
 			{
 				ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(num.Value);

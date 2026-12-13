@@ -12,70 +12,70 @@ public abstract class CommonPropertiesProvider : IPropertiesProvider
 
 	protected int m_propertiesGroupIdMin;
 
-	private List<CommonPropertyInfo> _0024IW = new List<CommonPropertyInfo>();
+	private List<CommonPropertyInfo> _0024LW = new List<CommonPropertyInfo>();
 
-	private BitArray _0024jW = new BitArray();
+	private BitArray _0024mW = new BitArray();
 
 	public Action<int> EventOnPropertiesGroupDirty;
 
-	protected void _0024Nbb()
+	protected void _0024pbb()
 	{
-		_0024Qbb();
-		_0024rbb();
+		_0024sbb();
+		_0024Sbb();
 	}
 
-	protected void _0024obb(CommonPropertyInfo _1)
+	protected void _0024Pbb(CommonPropertyInfo _1)
 	{
-		_0024IW.Add(_1);
-		_0024qbb();
+		_0024LW.Add(_1);
+		_0024Rbb();
 	}
 
-	protected void _0024Obb(IEnumerable<CommonPropertyInfo> _1)
+	protected void _0024qbb(IEnumerable<CommonPropertyInfo> _1)
 	{
-		_0024IW.AddRange(_1);
-		_0024qbb();
+		_0024LW.AddRange(_1);
+		_0024Rbb();
 	}
 
-	protected void _0024pbb(PropertiesId _1, int _1)
+	protected void _0024Qbb(PropertiesId _1, int _1)
 	{
-		_0024IW.Add(new CommonPropertyInfo
+		_0024LW.Add(new CommonPropertyInfo
 		{
 			Id = _1,
 			Value = _1
 		});
-		_0024qbb();
+		_0024Rbb();
 	}
 
-	protected void _0024Pbb()
+	protected void _0024rbb()
 	{
-		_0024IW.Clear();
-		_0024jW.Clear();
+		_0024LW.Clear();
+		_0024mW.Clear();
 	}
 
-	private void _0024qbb()
+	private void _0024Rbb()
 	{
-		_0024jW.Clear();
-		for (int i = 0; i < _0024IW.Count; i++)
+		_0024mW.Clear();
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			_0024jW.SetABit((int)_0024IW.get_Item(i).Id);
+			_0024mW.SetABit((int)_0024LW.get_Item(i).Id);
 		}
 	}
 
-	private void _0024Qbb()
+	private void _0024sbb()
 	{
-		for (int i = 0; i < _0024IW.Count; i++)
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			CommonPropertyInfo commonPropertyInfo = _0024IW.get_Item(i);
-			m_propertiesGroupMask |= PropertiesCalculater._0024qw(commonPropertyInfo.Id);
+			CommonPropertyInfo commonPropertyInfo = _0024LW.get_Item(i);
+			m_propertiesGroupMask |= PropertiesCalculater._0024Pw(commonPropertyInfo.Id);
 		}
 	}
 
-	private void _0024rbb()
+	private void _0024Sbb()
 	{
 		m_propertiesGroupIdMin = int.MaxValue;
-		for (int i = 0; i < _0024IW.Count; i++)
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			int num = PropertiesCalculater._0024Qw(_0024IW.get_Item(i).Id);
+			int num = PropertiesCalculater._0024qw(_0024LW.get_Item(i).Id);
 			if (num < m_propertiesGroupIdMin)
 			{
 				m_propertiesGroupIdMin = num;
@@ -83,56 +83,56 @@ public abstract class CommonPropertiesProvider : IPropertiesProvider
 		}
 	}
 
-	private bool _0024IBd(int _1)
+	private bool _0024Kgd(int _1)
 	{
-		return (_0024Rbb() & (1 << _1)) != 0;
+		return (_0024tbb() & (1 << _1)) != 0;
 	}
 
-	bool IPropertiesProvider._0024HIC(int _1)
+	bool IPropertiesProvider._0024enC(int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IBd
-		return this._0024IBd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Kgd
+		return this._0024Kgd(_1);
 	}
 
-	private bool _0024jBd(PropertiesId _1)
+	private bool _0024lgd(PropertiesId _1)
 	{
-		return _0024jW.IsBitSet((int)_1);
+		return _0024mW.IsBitSet((int)_1);
 	}
 
-	bool IPropertiesProvider._0024iIC(PropertiesId _1)
+	bool IPropertiesProvider._0024EnC(PropertiesId _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jBd
-		return this._0024jBd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $lgd
+		return this._0024lgd(_1);
 	}
 
-	private int _0024JBd()
+	private int _0024Lgd()
 	{
-		return _0024Rbb();
+		return _0024tbb();
 	}
 
-	int IPropertiesProvider._0024IIC()
+	int IPropertiesProvider._0024fnC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JBd
-		return this._0024JBd();
+		//ILSpy generated this explicit interface implementation from .override directive in $Lgd
+		return this._0024Lgd();
 	}
 
-	protected int _0024Rbb()
+	protected int _0024tbb()
 	{
 		return m_propertiesGroupMask;
 	}
 
-	public int _0024sbb()
+	public int _0024Tbb()
 	{
 		return m_propertiesGroupIdMin;
 	}
 
-	private bool _0024kBd(PropertiesId _1, out Fix64 _1)
+	private bool _0024mgd(PropertiesId _1, out Fix64 _1)
 	{
 		int num = 0;
 		bool flag = false;
-		for (int i = 0; i < _0024IW.Count; i++)
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			CommonPropertyInfo commonPropertyInfo = _0024IW.get_Item(i);
+			CommonPropertyInfo commonPropertyInfo = _0024LW.get_Item(i);
 			if (commonPropertyInfo.Id == _1)
 			{
 				num += commonPropertyInfo.Value;
@@ -143,19 +143,19 @@ public abstract class CommonPropertiesProvider : IPropertiesProvider
 		return flag;
 	}
 
-	bool IPropertiesProvider._0024jIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024FnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kBd
-		return this._0024kBd(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $mgd
+		return this._0024mgd(_1, out _1);
 	}
 
-	private bool _0024KBd(PropertiesId _1, out Fix64 _1)
+	private bool _0024Mgd(PropertiesId _1, out Fix64 _1)
 	{
 		int num = int.MaxValue;
 		bool flag = false;
-		for (int i = 0; i < _0024IW.Count; i++)
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			CommonPropertyInfo commonPropertyInfo = _0024IW.get_Item(i);
+			CommonPropertyInfo commonPropertyInfo = _0024LW.get_Item(i);
 			if (commonPropertyInfo.Id == _1)
 			{
 				num = Math.Min(commonPropertyInfo.Value, num);
@@ -166,19 +166,19 @@ public abstract class CommonPropertiesProvider : IPropertiesProvider
 		return flag;
 	}
 
-	bool IPropertiesProvider._0024JIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024gnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KBd
-		return this._0024KBd(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Mgd
+		return this._0024Mgd(_1, out _1);
 	}
 
-	private bool _0024lBd(PropertiesId _1, out Fix64 _1)
+	private bool _0024ngd(PropertiesId _1, out Fix64 _1)
 	{
 		int num = int.MinValue;
 		bool flag = false;
-		for (int i = 0; i < _0024IW.Count; i++)
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			CommonPropertyInfo commonPropertyInfo = _0024IW.get_Item(i);
+			CommonPropertyInfo commonPropertyInfo = _0024LW.get_Item(i);
 			if (commonPropertyInfo.Id == _1)
 			{
 				num = Math.Max(commonPropertyInfo.Value, num);
@@ -189,19 +189,19 @@ public abstract class CommonPropertiesProvider : IPropertiesProvider
 		return flag;
 	}
 
-	bool IPropertiesProvider._0024kIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024GnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lBd
-		return this._0024lBd(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ngd
+		return this._0024ngd(_1, out _1);
 	}
 
-	private bool _0024LBd(PropertiesId _1, out Fix64 _1)
+	private bool _0024Ngd(PropertiesId _1, out Fix64 _1)
 	{
 		_1 = Fix64.One;
 		bool result = false;
-		for (int i = 0; i < _0024IW.Count; i++)
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			CommonPropertyInfo commonPropertyInfo = _0024IW.get_Item(i);
+			CommonPropertyInfo commonPropertyInfo = _0024LW.get_Item(i);
 			if (commonPropertyInfo.Id == _1)
 			{
 				_1 *= Fix64.One + new Fix64(commonPropertyInfo.Value);
@@ -211,19 +211,19 @@ public abstract class CommonPropertiesProvider : IPropertiesProvider
 		return result;
 	}
 
-	bool IPropertiesProvider._0024KIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024hnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LBd
-		return this._0024LBd(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ngd
+		return this._0024Ngd(_1, out _1);
 	}
 
-	private bool _0024mBd(PropertiesId _1, out Fix64 _1)
+	private bool _0024ogd(PropertiesId _1, out Fix64 _1)
 	{
 		_1 = Fix64.One;
 		bool result = false;
-		for (int i = 0; i < _0024IW.Count; i++)
+		for (int i = 0; i < _0024LW.Count; i++)
 		{
-			CommonPropertyInfo commonPropertyInfo = _0024IW.get_Item(i);
+			CommonPropertyInfo commonPropertyInfo = _0024LW.get_Item(i);
 			if (commonPropertyInfo.Id == _1)
 			{
 				_1 *= Fix64.One - new Fix64(commonPropertyInfo.Value);
@@ -233,44 +233,44 @@ public abstract class CommonPropertiesProvider : IPropertiesProvider
 		return result;
 	}
 
-	bool IPropertiesProvider._0024lIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024HnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mBd
-		return this._0024mBd(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ogd
+		return this._0024ogd(_1, out _1);
 	}
 
-	private void _0024MBd(Action<int> _1)
+	private void _0024Ogd(Action<int> _1)
 	{
 		EventOnPropertiesGroupDirty = (Action<int>)Delegate.Combine(EventOnPropertiesGroupDirty, _1);
 	}
 
-	void IPropertiesProvider._0024LIC(Action<int> _1)
+	void IPropertiesProvider._0024inC(Action<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MBd
-		this._0024MBd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ogd
+		this._0024Ogd(_1);
 	}
 
-	private void _0024nBd(Action<int> _1)
+	private void _0024pgd(Action<int> _1)
 	{
 		EventOnPropertiesGroupDirty = (Action<int>)Delegate.Remove(EventOnPropertiesGroupDirty, _1);
 	}
 
-	void IPropertiesProvider._0024mIC(Action<int> _1)
+	void IPropertiesProvider._0024InC(Action<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nBd
-		this._0024nBd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $pgd
+		this._0024pgd(_1);
 	}
 
-	public void _0024Sbb()
+	public void _0024ubb()
 	{
-		DebugUtility._0024Odb("Source:" + _0024tbb());
-		foreach (CommonPropertyInfo item in _0024IW)
+		DebugUtility._0024qdb("Source:" + _0024Ubb());
+		foreach (CommonPropertyInfo item in _0024LW)
 		{
-			DebugUtility._0024Odb("Property:" + item.Id.ToString() + " Value:" + item.Value);
+			DebugUtility._0024qdb("Property:" + item.Id.ToString() + " Value:" + item.Value);
 		}
 	}
 
-	protected string _0024tbb()
+	protected string _0024Ubb()
 	{
 		string name = GetType().Name;
 		return name switch

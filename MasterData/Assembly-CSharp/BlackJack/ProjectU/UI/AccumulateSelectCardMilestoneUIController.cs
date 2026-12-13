@@ -49,7 +49,7 @@ public class AccumulateSelectCardMilestoneUIController : UIControllerBase
 	[AutoBind("./LockIcon/Text (2)", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_milestoneRewardCountText;
 
-	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024DTD(m_activityInstanceId) : null) as ILBAccumulateSelectCardOperationalActivityBase;
+	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024vYD(m_activityInstanceId) : null) as ILBAccumulateSelectCardOperationalActivityBase;
 
 	protected override void OnBindFiledsCompleted()
 	{
@@ -65,8 +65,8 @@ public class AccumulateSelectCardMilestoneUIController : UIControllerBase
 		m_param.P1 = 2;
 		m_param.P2 = _1;
 		m_param.P3 = _1;
-		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = ActivityInfo._0024Rce(_1);
-		m_titleText.text = ConfigDataUtils._0024kGb(accumulateSelectCardMilestoneInfo.ConfigData.DescStrKey);
+		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = ActivityInfo._0024DIe(_1);
+		m_titleText.text = ConfigDataUtils._0024MGb(accumulateSelectCardMilestoneInfo.ConfigData.DescStrKey);
 		m_nodeItemPool.Deactive();
 		for (int i = 0; i < accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.Count; i++)
 		{
@@ -80,7 +80,7 @@ public class AccumulateSelectCardMilestoneUIController : UIControllerBase
 				}
 			};
 		}
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024rce(_1);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024dIe(_1);
 		int num = accumulateSelectCardPhaseInfo.MilestoneInfos.FindIndex((AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo3) => accumulateSelectCardMilestoneInfo3.MilestoneId == _1);
 		int num2 = 0;
 		if (num > 0)
@@ -111,7 +111,7 @@ public class AccumulateSelectCardMilestoneUIController : UIControllerBase
 			UIUtility.SetItemIcon(m_milestoneRewardIcon, _2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
 			m_milestoneRewardCountText.SetTextSafely(_2.get_Item(0).m_count.ToString());
 		}
-		if (ActivityInfo._0024qce(m_param.P3, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _3))
+		if (ActivityInfo._0024cIe(m_param.P3, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _3))
 		{
 			m_milestoneRewardStateCtrl.SetToUIStateExtra("Receive");
 		}
@@ -127,7 +127,7 @@ public class AccumulateSelectCardMilestoneUIController : UIControllerBase
 		{
 			return;
 		}
-		if (ActivityInfo._0024qce(m_param.P3, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _))
+		if (ActivityInfo._0024cIe(m_param.P3, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _))
 		{
 			if (ActionOnReceiveReward != null)
 			{
@@ -135,7 +135,7 @@ public class AccumulateSelectCardMilestoneUIController : UIControllerBase
 			}
 			return;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(ActivityInfo._0024Rce(m_param.P3).ConfigData.MilestoneReward, out var _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(ActivityInfo._0024DIe(m_param.P3).ConfigData.MilestoneReward, out var _2);
 		if (_2.Count > 0)
 		{
 			CommonUITask.Instance.ShowItemDescView(_2.get_Item(0).m_type, _2.get_Item(0).m_itemId, m_milestoneRewardButton.gameObject);

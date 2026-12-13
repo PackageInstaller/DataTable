@@ -77,7 +77,7 @@ public class GuildExpeditPlayerItem : MonoBehaviour
 		if (m_info != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && m_info.Summary != null)
 		{
 			bool flag = GuildUIUtilExpedit.HaveFightLatestBoss(m_info.UserId);
-			bool flag2 = m_info.Summary.Online || projectUPlayerContext.GamePlayer._0024PeD() == m_info.UserId;
+			bool flag2 = m_info.Summary.Online || projectUPlayerContext.GamePlayer._0024ojD() == m_info.UserId;
 			m_power.text = GuildUIUtilExpedit.GetFightLatestBossValue(m_info.UserId).ToString();
 			m_level.text = m_info.Summary.Level.ToString();
 			m_name.text = m_info.Summary.Name;

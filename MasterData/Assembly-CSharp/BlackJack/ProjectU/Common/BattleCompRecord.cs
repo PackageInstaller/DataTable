@@ -7,40 +7,40 @@ public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattle
 {
 	protected BattleRecord m_record = new BattleRecord();
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
 		m_record.m_version = ConfigDataLoader.Instance.GetConfigDataVersionInfo(3).Value;
-		m_record.m_randomSeed = m_compBasicCtx._0024Lzc();
-		m_record.m_battleType = m_compBasicCtx._0024Qzc();
+		m_record.m_randomSeed = m_compBasicCtx._0024HDC();
+		m_record.m_battleType = m_compBasicCtx._0024MDC();
 		return true;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		m_record.m_battleSceneId = m_compBasicCtx._0024hzc().ID;
+		m_record.m_battleSceneId = m_compBasicCtx._0024dDC().ID;
 		return true;
 	}
 
-	public BattleRecord _0024VwC()
+	public BattleRecord _0024XAd()
 	{
 		return m_record;
 	}
 
-	public void _0024wwC(FightCmd _1)
+	public void _0024yAd(FightCmd _1)
 	{
-		m_record._0024xeb(_1);
-		DebugUtility._0024Odb("Record cmd:{0}, total count:{1}", _1.ToString(), m_record._0024Yeb());
+		m_record._0024Yeb(_1);
+		DebugUtility._0024qdb("Record cmd:{0}, total count:{1}", _1.ToString(), m_record._0024aEb());
 	}
 
-	public void _0024WwC(PlayerTeamBattleFormationInfo _1)
+	public void _0024YAd(PlayerTeamBattleFormationInfo _1)
 	{
 		int num = m_record.m_playerFormationList.FindIndex((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo.m_playerCtxKey == _1.m_playerCtxKey);
 		if (num != -1)
@@ -53,7 +53,7 @@ public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattle
 		}
 	}
 
-	public void _0024xwC(ControllerId _1, Dictionary<int, int> _1)
+	public void _0024zAd(ControllerId _1, Dictionary<int, int> _1)
 	{
 		foreach (PlayerTeamBattleFormationInfo playerFormation in m_record.m_playerFormationList)
 		{
@@ -71,7 +71,7 @@ public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattle
 		}
 	}
 
-	public List<int> _0024XwC(ControllerId _1)
+	public List<int> _0024ZAd(ControllerId _1)
 	{
 		List<PlayerTeamBattleFormationInfo.Item> list = new List<PlayerTeamBattleFormationInfo.Item>();
 		foreach (PlayerTeamBattleFormationInfo playerFormation in m_record.m_playerFormationList)
@@ -94,7 +94,7 @@ public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattle
 		return charIds;
 	}
 
-	public void _0024ywC(BattleCamp _1, int _1)
+	public void _0024abd(BattleCamp _1, int _1)
 	{
 		if (_1 == 0)
 		{
@@ -139,7 +139,7 @@ public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattle
 		}
 	}
 
-	public bool _0024YwC(BattleCamp _1, int _1)
+	public bool _0024Abd(BattleCamp _1, int _1)
 	{
 		return _1 switch
 		{
@@ -149,7 +149,7 @@ public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattle
 		};
 	}
 
-	public void _0024zwC(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1)
+	public void _0024bbd(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1)
 	{
 		foreach (PlayerTeamBattleFormationInfo playerFormation in m_record.m_playerFormationList)
 		{

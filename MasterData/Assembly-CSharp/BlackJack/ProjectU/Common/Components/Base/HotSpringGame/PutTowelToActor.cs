@@ -6,26 +6,26 @@ public class PutTowelToActor : Command
 {
 	public int m_charId;
 
-	public override void _0024JFE(GameInstance _1)
+	public override void _0024anE(GameInstance _1)
 	{
-		HotSpringActor hotSpringActor = _1._0024rsc(m_charId);
+		HotSpringActor hotSpringActor = _1._0024nWc(m_charId);
 		if (hotSpringActor == null)
 		{
-			DebugUtility._0024Pdb("角色不存在 charId:{0}", m_charId);
+			DebugUtility._0024rdb("角色不存在 charId:{0}", m_charId);
 		}
 		else if (!hotSpringActor.m_currentWishData.HasValue)
 		{
-			DebugUtility._0024Pdb("角色当前没有愿望");
+			DebugUtility._0024rdb("角色当前没有愿望");
 		}
 		else if (hotSpringActor.m_currentWishData.Value.m_wishType != HotSpringGameWishType.HotSpringGameWishType_Towel)
 		{
-			AngerEvent angerEvent = _1._0024Esc<AngerEvent>();
+			AngerEvent angerEvent = _1._0024AWc<AngerEvent>();
 			angerEvent.m_charId = m_charId;
-			_1._0024gsc(angerEvent);
+			_1._0024cWc(angerEvent);
 		}
 		else
 		{
-			hotSpringActor._0024xsc();
+			hotSpringActor._0024tWc();
 		}
 	}
 }

@@ -132,8 +132,8 @@ public class WeaponManualItemDetailsCtrl : UIControllerBase
 		NeedRecipeId = _1;
 		m_curGradeInfo = _1.Config.GradeInfos.get_Item(_1.Grade);
 		m_propertyScrollRect.normalizedPosition = Vector2.one;
-		m_storyText.SetTextSafely(ConfigDataUtils._0024kGb(_1.StoryStrKey));
-		m_descText.SetTextSafely(ConfigDataUtils._0024kGb(_1.DescStrKey));
+		m_storyText.SetTextSafely(ConfigDataUtils._0024MGb(_1.StoryStrKey));
+		m_descText.SetTextSafely(ConfigDataUtils._0024MGb(_1.DescStrKey));
 		int enhanceLevel = WeaponInfo.EnhanceLevel;
 		int count = ConfigDataLoader.Instance.GetAllConfigDataWeaponEnhanceInfo().Count;
 		m_goToButton.SetActiveSafely(_1 == 4 && _1.Grade == 3 && enhanceLevel == count);
@@ -149,10 +149,10 @@ public class WeaponManualItemDetailsCtrl : UIControllerBase
 		}
 		else if (_1 <= 0)
 		{
-			int num = GameStaticVar.gamePlayer._0024ahD(_1.CharacterId)._0024fbC();
+			int num = GameStaticVar.gamePlayer._0024qmD(_1.CharacterId)._0024bFC();
 			m_refineBtnState.SetToUIStateExtra((materialEnough && num >= m_curGradeInfo.NeedCharLevel) ? "Normal" : "Grey");
 		}
-		else if (m_playContext.GamePlayer._0024MOd(_1, ItemType.ItemType_WeaponRecipe) > 0)
+		else if (m_playContext.GamePlayer._0024Qtd(_1, ItemType.ItemType_WeaponRecipe) > 0)
 		{
 			if ((bool)m_stateCtrl)
 			{
@@ -199,7 +199,7 @@ public class WeaponManualItemDetailsCtrl : UIControllerBase
 	{
 		int enhanceLevel = _1.EnhanceLevel;
 		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1.Config.GradeInfos.get_Item(_1.Grade);
-		m_infoText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterWeaponTip1), enhanceLevel);
+		m_infoText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterWeaponTip1), enhanceLevel);
 		ConfigDataWeaponEnhanceInfo configDataWeaponEnhanceInfo = ConfigDataLoader.Instance.GetConfigDataWeaponEnhanceInfo(enhanceLevel);
 		int num = ((configDataWeaponEnhanceInfo.Properties.Count > 0) ? configDataWeaponEnhanceInfo.Properties.get_Item(0).Value : 0);
 		bool flag = _1 != _1.Grade;
@@ -248,19 +248,19 @@ public class WeaponManualItemDetailsCtrl : UIControllerBase
 			if (i == num)
 			{
 				num2 = _1.ActorBuffId1;
-				text3 = GetBufferStr(_1.ActorBuffId1, ConfigDataUtils._0024kGb(_1.BuffId1DesStrKey));
+				text3 = GetBufferStr(_1.ActorBuffId1, ConfigDataUtils._0024MGb(_1.BuffId1DesStrKey));
 				flag2 = configDataWeaponGradeInfo.ActorBuffId1 != num2;
 			}
 			else if (i == num + 1)
 			{
 				num2 = _1.ActorBuffId2;
-				text3 = GetBufferStr(_1.ActorBuffId2, ConfigDataUtils._0024kGb(_1.BuffId2DesStrKey));
+				text3 = GetBufferStr(_1.ActorBuffId2, ConfigDataUtils._0024MGb(_1.BuffId2DesStrKey));
 				flag2 = configDataWeaponGradeInfo.ActorBuffId2 != num2;
 			}
 			else
 			{
 				num2 = _1.ActorBuffId3;
-				text3 = GetBufferStr(_1.ActorBuffId3, ConfigDataUtils._0024kGb(_1.BuffId3DesStrKey));
+				text3 = GetBufferStr(_1.ActorBuffId3, ConfigDataUtils._0024MGb(_1.BuffId3DesStrKey));
 				flag2 = configDataWeaponGradeInfo.ActorBuffId3 != num2;
 			}
 			if (num2 != 0)
@@ -314,7 +314,7 @@ public class WeaponManualItemDetailsCtrl : UIControllerBase
 			if (i < m_needMats.Count)
 			{
 				commonItemIconUIController.SetActiveSafely(_1: true);
-				int num = m_playContext.GamePlayer._0024nOd(m_needMats.get_Item(i).ItemType, m_needMats.get_Item(i).ItemId);
+				int num = m_playContext.GamePlayer._0024rtd(m_needMats.get_Item(i).ItemType, m_needMats.get_Item(i).ItemId);
 				int needCount = m_needMats.get_Item(i).Count;
 				if (num < needCount)
 				{
@@ -340,12 +340,12 @@ public class WeaponManualItemDetailsCtrl : UIControllerBase
 
 	private void OnRefineBtnCb()
 	{
-		if (!m_playContext.GamePlayer._0024ucD(m_needMats))
+		if (!m_playContext.GamePlayer._0024ShD(m_needMats))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_WeaponTips2));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WeaponTips2));
 			return;
 		}
-		BagItem arg = m_playContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_WeaponRecipe, NeedRecipeId);
+		BagItem arg = m_playContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_WeaponRecipe, NeedRecipeId);
 		if (EventOnRefine != null)
 		{
 			EventOnRefine(m_weaponInfo, arg);

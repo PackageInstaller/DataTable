@@ -57,8 +57,8 @@ public class HuanShouJieJinUIController : UIControllerBase
 		m_turnButton.SetActiveSafely(_1: false);
 		if (_1 >= 0)
 		{
-			SBSectHuanShouPrefabInstance valueSafely = GameStaticVar.gamePlayer._0024WXD().GetValueSafely(_1);
-			if (valueSafely != null && valueSafely._0024Ege() != CurHuanShouPlanInfo.PlanIdx)
+			SBSectHuanShouPrefabInstance valueSafely = GameStaticVar.gamePlayer._0024Ude().GetValueSafely(_1);
+			if (valueSafely != null && valueSafely._0024Qme() != CurHuanShouPlanInfo.PlanIdx)
 			{
 				m_turnButton.SetActiveSafely(_1: true);
 			}

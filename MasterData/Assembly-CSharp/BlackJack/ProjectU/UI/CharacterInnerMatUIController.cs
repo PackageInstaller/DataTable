@@ -50,14 +50,14 @@ public class CharacterInnerMatUIController : MonoBehaviour
 			int num = 0;
 			if (CharacterInnerUIUtil.InnerPointItemId == _1.ItemId)
 			{
-				string arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNeedInnerPoinNumHint), _1.Count);
-				string text3 = ((staticActor != null && staticActor._0024whd() >= _1.Count) ? $"<color=#23ed7dFF>{arg}</color>" : $"<color=#F39700FF>{arg}</color>");
+				string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNeedInnerPoinNumHint), _1.Count);
+				string text3 = ((staticActor != null && staticActor._0024YLd() >= _1.Count) ? $"<color=#23ed7dFF>{arg}</color>" : $"<color=#F39700FF>{arg}</color>");
 				component.sprite = AssetUtility.GetSprite(CharacterInnerUIUtil.selfPointPath);
 				component2.text = text3;
 			}
 			else
 			{
-				num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024MOd(_1.ItemId, _1.ItemType) : 0);
+				num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Qtd(_1.ItemId, _1.ItemType) : 0);
 				num += _2;
 				component.sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
 				string text4 = ((num >= _1.Count) ? string.Format(flag ? text2 : text, num, _1.Count) : string.Format(format, num, _1.Count));

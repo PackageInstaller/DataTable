@@ -113,7 +113,7 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 
 	protected override void Init()
 	{
-		m_playerContext.GamePlayer._0024srd(OnMessageNotify);
+		m_playerContext.GamePlayer._0024wVd(OnMessageNotify);
 	}
 
 	protected override void UnInit()
@@ -241,11 +241,11 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		}
 		int num = (int)_1.MessageParams.get_Item(0);
 		int item = (int)_1.MessageParams.get_Item(1);
-		if (!(m_playerContext.GamePlayer._0024ahD(num) is StaticActor staticActor))
+		if (!(m_playerContext.GamePlayer._0024qmD(num) is StaticActor staticActor))
 		{
 			return false;
 		}
-		return staticActor._0024RGd()?.Achievements.Contains(item) ?? false;
+		return staticActor._0024uld()?.Achievements.Contains(item) ?? false;
 	}
 
 	private bool IsChildAchievement(NotificationMessage _1)
@@ -256,15 +256,15 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		}
 		int num = (int)_1.MessageParams.get_Item(0);
 		int num2 = (int)_1.MessageParams.get_Item(1);
-		if (!(m_playerContext.GamePlayer._0024ahD(num) is StaticActor staticActor))
+		if (!(m_playerContext.GamePlayer._0024qmD(num) is StaticActor staticActor))
 		{
 			return false;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024Hgd(num2);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024kKd(num2);
 		if (iLBStaticActorProcessingAchievement == null)
 		{
 			return false;
 		}
-		return iLBStaticActorProcessingAchievement._0024Bgd() != 0;
+		return iLBStaticActorProcessingAchievement._0024eKd() != 0;
 	}
 }

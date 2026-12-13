@@ -6,105 +6,105 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerTearlessGate : IGamePlayerTearlessGateBase
 {
-	void _0024ayd(List<TearlessGateResultInfo> _1);
+	void _0024kCD(List<TearlessGateResultInfo> _1);
 
-	void _0024Ayd();
+	void _0024KCD();
 
-	void _0024byd(List<TearlessGateResultInfo> _1);
+	void _0024lCD(List<TearlessGateResultInfo> _1);
 
-	void _0024Byd(List<TearlessGateResultInfo> _1);
+	void _0024LCD(List<TearlessGateResultInfo> _1);
 
-	void _0024cyd(Grid2D _1, List<int> _1, int _1);
+	void _0024mCD(Grid2D _1, List<int> _1, int _1);
 
-	void _0024Cyd(Grid2D _1, BattleRecord _1, TearlessGateBattleFinishResult _1);
+	void _0024MCD(Grid2D _1, BattleRecord _1, TearlessGateBattleFinishResult _1);
 
-	void _0024dyd(List<BagItem> _1);
+	void _0024nCD(List<BagItem> _1);
 
-	void _0024Dyd(List<TearlessGateResultInfo> _1);
+	void _0024NCD(List<TearlessGateResultInfo> _1);
 
-	void _0024eyd();
+	void _0024oCD();
 
-	void _0024Eyd(TearlessGateGameInfo _1);
+	void _0024OCD(TearlessGateGameInfo _1);
 
-	TearlessGateGameInfo _0024fyd();
+	TearlessGateGameInfo _0024pCD();
 
-	TearlessGateLevelInfo _0024Fyd();
+	TearlessGateLevelInfo _0024PCD();
 
-	TearlessGateGridInfo[,] _0024gyd();
+	TearlessGateGridInfo[,] _0024qCD();
 
-	HashSet<int> _0024Gyd();
+	HashSet<int> _0024QCD();
 
-	int _0024hyd();
+	int _0024rCD();
 
-	bool _0024Hyd(Grid2D _1, int _1, int _1, List<TearlessGateResultInfo> _1, out int _1);
+	bool _0024RCD(Grid2D _1, int _1, int _1, List<TearlessGateResultInfo> _1, out int _1);
 
-	IEnumerable<TearlessGateStoreItem> _0024iyd(Grid2D _1);
+	IEnumerable<TearlessGateStoreItem> _0024sCD(Grid2D _1);
 
-	TearlessGateStoreItem _0024Iyd(Grid2D _1, int _1);
+	TearlessGateStoreItem _0024SCD(Grid2D _1, int _1);
 
-	bool _0024jyd(int _1, int _1, List<TearlessGateResultInfo> _1, out int _1);
+	bool _0024tCD(int _1, int _1, List<TearlessGateResultInfo> _1, out int _1);
 
-	IEnumerable<TearlessGateStoreItem> _0024Jyd();
+	IEnumerable<TearlessGateStoreItem> _0024TCD();
 
-	bool _0024kyd(List<TearlessGateStoreItem> _1);
+	bool _0024uCD(List<TearlessGateStoreItem> _1);
 
-	void _0024Kyd(int _1, Grid2D _1, List<TearlessGateResultInfo> _1);
+	void _0024UCD(int _1, Grid2D _1, List<TearlessGateResultInfo> _1);
 
-	bool _0024lyd(int _1, Grid2D _1, out int _1);
+	bool _0024vCD(int _1, Grid2D _1, out int _1);
 
-	bool _0024Lyd();
+	bool _0024VCD();
 
-	bool _0024myd();
+	bool _0024wCD();
 
-	bool _0024zyd(int _1, out int _1);
+	bool _0024jdD(int _1, out int _1);
 
-	void _0024Zyd(int _1);
+	void _0024JdD(int _1);
 
-	ConfigDataTearlessGateFacultyLevelInfo _0024aYd(int _1);
+	ConfigDataTearlessGateFacultyLevelInfo _0024kdD(int _1);
 
-	ConfigDataTearlessGateFacultyLevelInfo _0024AYd(int _1, out int _1);
+	ConfigDataTearlessGateFacultyLevelInfo _0024KdD(int _1, out int _1);
 
-	int _0024bYd(int _1);
+	int _0024ldD(int _1);
 
-	int _0024BYd(ConfigDataTearlessGateFacultyInfo _1);
+	int _0024LdD(ConfigDataTearlessGateFacultyInfo _1);
 
-	bool _0024cYd(ConfigDataTearlessGateFacultyLevelInfo _1);
+	bool _0024mdD(ConfigDataTearlessGateFacultyLevelInfo _1);
 
-	void _0024pyd(int _1);
+	void _0024zCD(int _1);
 
-	void _0024Pyd(int _1);
+	void _0024ZCD(int _1);
 
-	void _0024qyd(int _1, int _1);
+	void _0024adD(int _1, int _1);
 
-	bool _0024Qyd(int _1);
+	bool _0024AdD(int _1);
 
-	bool _0024ryd(int _1);
+	bool _0024bdD(int _1);
 
-	bool _0024Ryd(int _1);
+	bool _0024BdD(int _1);
 
-	int _0024syd(int _1);
+	int _0024cdD(int _1);
 
-	bool _0024Syd(int _1, int _1);
+	bool _0024CdD(int _1, int _1);
 
-	IEnumerable<int> _0024Myd();
+	IEnumerable<int> _0024WCD();
 
-	int _0024nyd(int _1, int _1 = 0);
+	int _0024xCD(int _1, int _1 = 0);
 
-	int _0024Nyd(int _1);
+	int _0024XCD(int _1);
 
-	int _0024oyd(int _1, int _1 = 0);
+	int _0024yCD(int _1, int _1 = 0);
 
-	int _0024Oyd(int _1);
+	int _0024YCD(int _1);
 
-	ITearlessGateBuf _0024tyd(int _1);
+	ITearlessGateBuf _0024ddD(int _1);
 
-	void _0024Tyd(int _1, Grid2D _1, int _1, List<TearlessGateResultInfo> _1);
+	void _0024DdD(int _1, Grid2D _1, int _1, List<TearlessGateResultInfo> _1);
 
-	int _0024uyd(int _1);
+	int _0024edD(int _1);
 
-	int _0024Uyd();
+	int _0024EdD();
 
-	bool _0024vyd();
+	bool _0024fdD();
 
-	IEnumerable<Grid2D> _0024Vyd(SkillFormType _1, Grid2D _1);
+	IEnumerable<Grid2D> _0024FdD(SkillFormType _1, Grid2D _1);
 }

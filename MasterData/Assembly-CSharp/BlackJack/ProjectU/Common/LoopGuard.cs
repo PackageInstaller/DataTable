@@ -6,38 +6,38 @@ namespace BlackJack.ProjectU.Common;
 public class LoopGuard : IDisposable
 {
 	[CompilerGenerated]
-	private string _0024Tx;
+	private string _0024Wx;
 
 	[CompilerGenerated]
-	private string _0024ux;
+	private string _0024xx;
 
 	[CompilerGenerated]
-	private int _0024Ux;
+	private int _0024Xx;
 
 	[CompilerGenerated]
-	private int _0024vx;
+	private int _0024yx;
 
-	private readonly Action<string, object[]> _0024Vx;
+	private readonly Action<string, object[]> _0024Yx;
 
-	private object[] _0024wx;
+	private object[] _0024zx;
 
-	private int _0024Wx;
+	private int _0024Zx;
 
-	private int _0024xx;
+	private int _0024aX;
 
-	private bool _0024Xx;
+	private bool _0024AX;
 
 	public string Name
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Tx;
+			return _0024Wx;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Tx = value;
+			_0024Wx = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class LoopGuard : IDisposable
 		[CompilerGenerated]
 		get
 		{
-			return _0024ux;
+			return _0024xx;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ux = value;
+			_0024xx = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class LoopGuard : IDisposable
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ux;
+			return _0024Xx;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Ux = value;
+			_0024Xx = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class LoopGuard : IDisposable
 		[CompilerGenerated]
 		get
 		{
-			return _0024vx;
+			return _0024yx;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024vx = value;
+			_0024yx = value;
 		}
 	}
 
@@ -88,49 +88,49 @@ public class LoopGuard : IDisposable
 		Name = _1;
 		Frequency = _1;
 		Info = _1;
-		_0024Vx = _1;
-		_0024Wx = _1;
-		_0024xx = _1;
-		_0024wx = _1;
+		_0024Yx = _1;
+		_0024Zx = _1;
+		_0024aX = _1;
+		_0024zx = _1;
 	}
 
 	public void Dispose()
 	{
-		if (_0024Wx > Frequency)
+		if (_0024Zx > Frequency)
 		{
-			_0024Vx($"LoopGuard End name:{Name} loopCount: {LoopCount} isForceBreak:{_0024Xx} info:{Info}", _0024wx);
+			_0024Yx($"LoopGuard End name:{Name} loopCount: {LoopCount} isForceBreak:{_0024AX} info:{Info}", _0024zx);
 		}
 	}
 
-	public void _0024qdb()
+	public void _0024Rdb()
 	{
 		LoopCount++;
-		if (LoopCount >= _0024Wx)
+		if (LoopCount >= _0024Zx)
 		{
-			_0024rdb();
-			_0024Wx += Frequency;
+			_0024Sdb();
+			_0024Zx += Frequency;
 		}
 	}
 
-	public bool _0024Qdb()
+	public bool _0024sdb()
 	{
-		if (_0024xx == 0)
+		if (_0024aX == 0)
 		{
 			return false;
 		}
-		if (_0024Xx)
+		if (_0024AX)
 		{
-			return _0024Xx;
+			return _0024AX;
 		}
-		_0024Xx = LoopCount > _0024xx;
-		return _0024Xx;
+		_0024AX = LoopCount > _0024aX;
+		return _0024AX;
 	}
 
-	private void _0024rdb()
+	private void _0024Sdb()
 	{
-		if (_0024Vx != null)
+		if (_0024Yx != null)
 		{
-			_0024Vx($"LoopGuard name:{Name} loopCount:{LoopCount}, Info {Info}", _0024wx);
+			_0024Yx($"LoopGuard name:{Name} loopCount:{LoopCount}, Info {Info}", _0024zx);
 		}
 	}
 }

@@ -94,7 +94,7 @@ public sealed class ConfigDataArenaBattlePracticeMapInfo : IMessage<ConfigDataAr
 		}
 	}
 
-	public string MapName => ConfigDataUtils._0024kGb(MapNameStrKey);
+	public string MapName => ConfigDataUtils._0024MGb(MapNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -109,7 +109,7 @@ public sealed class ConfigDataArenaBattlePracticeMapInfo : IMessage<ConfigDataAr
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaBattlePracticeMapInfo()

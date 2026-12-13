@@ -319,7 +319,7 @@ public sealed class ConfigDataMissionInfo : IMessage<ConfigDataMissionInfo>, IMe
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -334,7 +334,7 @@ public sealed class ConfigDataMissionInfo : IMessage<ConfigDataMissionInfo>, IMe
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public bool IsGlobalMission()
 	{

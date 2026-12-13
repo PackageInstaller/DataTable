@@ -13,72 +13,72 @@ public class ActorBufShieldHeal4SelfOnOverHeal : ActorBufShieldHeal4Targets, IAc
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override int _0024RHC()
+	protected override int _0024omC()
 	{
-		return (int)(long)(new Fix64(_0024Ej) * (new Fix64(_0024yR()) / Formula.Fix64_10000));
+		return (int)(long)(new Fix64(_0024Ej) * (new Fix64(_0024XR()) / Formula.Fix64_10000));
 	}
 
-	protected override int _0024sHC()
-	{
-		return 0;
-	}
-
-	protected override int _0024SHC()
+	protected override int _0024OmC()
 	{
 		return 0;
 	}
 
-	protected override int _0024tHC()
+	protected override int _0024pmC()
 	{
 		return 0;
 	}
 
-	protected override int _0024THC()
+	protected override int _0024PmC()
 	{
 		return 0;
 	}
 
-	protected override int _0024uHC()
+	protected override int _0024qmC()
 	{
 		return 0;
 	}
 
-	protected override int _0024UHC()
+	protected override int _0024QmC()
 	{
 		return 0;
 	}
 
-	protected override int _0024vHC()
+	protected override int _0024rmC()
 	{
 		return 0;
 	}
 
-	protected int _0024yR()
+	protected override int _0024RmC()
+	{
+		return 0;
+	}
+
+	protected int _0024XR()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public void _0024VHC(int _1)
+	public void _0024smC(int _1)
 	{
 		if (_1 > 0)
 		{
 			_0024Ej = _1;
-			_0024WFC();
-			int num = _0024YR();
+			_0024tkC();
+			int num = _0024yR();
 			if (num >= 0)
 			{
-				int num2 = _0024zR();
-				ActorBufTriggerHelper._0024hU(m_owner, num, num2);
+				int num2 = _0024YR();
+				ActorBufTriggerHelper._0024GU(m_owner, num, num2);
 			}
 		}
 	}
 
-	protected int _0024YR()
+	protected int _0024yR()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -87,7 +87,7 @@ public class ActorBufShieldHeal4SelfOnOverHeal : ActorBufShieldHeal4Targets, IAc
 		return -1;
 	}
 
-	protected int _0024zR()
+	protected int _0024YR()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{

@@ -160,8 +160,8 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 			num |= 4;
 		}
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		obj.GamePlayer._0024pUd(GameFunctionType.GameFunctionType_SoulDecompose, 0);
-		obj.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_SoulDecompose, 0, num);
+		obj.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_SoulDecompose, 0);
+		obj.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SoulDecompose, 0, num);
 		if (setflag.Count == 0 && !includediscard)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DissolveSoulTip1);
@@ -176,7 +176,7 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 		List<SoulItemInfo> canDecomposeSouls = m_playerContext.GamePlayer.GetCanDecomposeSouls(setflag, includediscard);
 		List<BagItem> list = m_playerContext.GamePlayer.CalcSoulDecomposeOutput(setflag, includediscard);
 		int num2 = 0;
-		list = BagItemHelper._0024NKB(list);
+		list = BagItemHelper._0024MLB(list);
 		if (list.Count > 0)
 		{
 			num2 = list.get_Item(0).m_count;
@@ -206,16 +206,16 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 				}
 			}
 		}
-		string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DissolveSoulTip2), canDecomposeSouls.Count, num2);
+		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DissolveSoulTip2), canDecomposeSouls.Count, num2);
 		if (num3 > 0)
 		{
 			text += "\n\r";
-			text += string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DissolveSoulTip3), num3);
+			text += string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DissolveSoulTip3), num3);
 		}
 		if (soulItemInfo != null)
 		{
 			text += "\n\r";
-			text += string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DissolveSoulTip4), num4, soulItemInfo.Level, ConfigDataUtils._0024kGb(soulItemInfo.ItemConfig.ItemNameStrKey));
+			text += string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DissolveSoulTip4), num4, soulItemInfo.Level, ConfigDataUtils._0024MGb(soulItemInfo.ItemConfig.ItemNameStrKey));
 		}
 		MessageBox.Show(text, () =>
 		{
@@ -236,7 +236,7 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 				{
 					if (soulStoneDissolveNetTask2.m_rwd.Count > 0)
 					{
-						ShowRewardUITask.StartUITask(BagItemHelper._0024NKB(soulStoneDissolveNetTask2.m_rwd));
+						ShowRewardUITask.StartUITask(BagItemHelper._0024MLB(soulStoneDissolveNetTask2.m_rwd));
 					}
 					OnClose(null);
 				}
@@ -244,7 +244,7 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 				{
 					CommonUtility.ShowErrorCodeStringInfo(soulStoneDissolveNetTask2.Result);
 				}
-				Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 			}
 			else
 			{

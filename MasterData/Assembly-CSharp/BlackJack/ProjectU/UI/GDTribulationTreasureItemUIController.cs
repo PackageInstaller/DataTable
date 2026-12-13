@@ -60,13 +60,13 @@ public class GDTribulationTreasureItemUIController : UIControllerBase
 	public void UpdateView(int _1, int _1, int _1)
 	{
 		TreasureId = _1;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(_1);
 		if (configDataGDTribulationTreasureInfo != null && gDTribulationEntryInfo != null)
 		{
 			bool flag = GDTribulationSpUtil.IsTreasureUnlock(_1);
 			bool flag2 = GDTribulationSpUtil.IsTreasureCareerRight(_1, _1);
-			int num = gDTribulationEntryInfo._0024uib(_1);
+			int num = gDTribulationEntryInfo._0024Wib(_1);
 			CommonUIStateController stateCtrl = m_stateCtrl;
 			string text;
 			if (flag)

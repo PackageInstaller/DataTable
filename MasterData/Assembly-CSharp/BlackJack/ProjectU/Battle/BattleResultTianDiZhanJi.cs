@@ -25,10 +25,10 @@ public class BattleResultTianDiZhanJi : BattleResultLocal
 	protected override void OnInit()
 	{
 		base.OnInit();
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_battleSceneId = GameStaticVar.gamePlayer._0024Gfd(1);
-		m_affixIds = GameStaticVar.gamePlayer._0024FWD().ToList();
-		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = GameStaticVar.gamePlayer._0024fWD(m_levelId);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_battleSceneId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_affixIds = GameStaticVar.gamePlayer._0024xBe().ToList();
+		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = GameStaticVar.gamePlayer._0024WBe(m_levelId);
 		if (tianDiZhanJiChallengeLevelInfo != null)
 		{
 			m_preFinalScore = tianDiZhanJiChallengeLevelInfo.Score;

@@ -9,13 +9,13 @@ public class ActorBufCooperateAttackHitAndAttachBuf : ActorBufCooperateAttack
 	{
 	}
 
-	public override void _0024igC()
+	public override void _0024EKC()
 	{
-		foreach (AttackInfo activeSkillAttackInfo in m_owner._0024OBC().ActiveSkillAttackInfoList)
+		foreach (AttackInfo activeSkillAttackInfo in m_owner._0024kgC().ActiveSkillAttackInfoList)
 		{
-			if (activeSkillAttackInfo.m_srcSkill != null && activeSkillAttackInfo.m_srcSkill._0024AoC() == SkillId)
+			if (activeSkillAttackInfo.m_srcSkill != null && activeSkillAttackInfo.m_srcSkill._0024XsC() == SkillId)
 			{
-				base._0024igC();
+				base._0024EKC();
 				break;
 			}
 		}

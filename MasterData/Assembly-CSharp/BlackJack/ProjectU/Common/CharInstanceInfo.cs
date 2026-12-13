@@ -57,29 +57,29 @@ public class CharInstanceInfo : ICharacterSkillHelper
 	public CharInstanceDivineWeaponInfo m_divineWeaponUnitInfo = new CharInstanceDivineWeaponInfo();
 
 	[CompilerGenerated]
-	private CharInstanceGodDemonRefInfo _0024sBA;
+	private CharInstanceGodDemonRefInfo _0024vBA;
 
 	[CompilerGenerated]
-	private int _0024SBA;
+	private int _0024VBA;
 
 	public bool m_isBasicInfo;
 
-	private int? _0024tBA;
+	private int? _0024wBA;
 
 	[CompilerGenerated]
-	private CharInstanceSourceFrom _0024TBA;
+	private CharInstanceSourceFrom _0024WBA;
 
 	public CharInstanceGodDemonRefInfo GodDemonInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024sBA;
+			return _0024vBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sBA = value;
+			_0024vBA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		[CompilerGenerated]
 		get
 		{
-			return _0024SBA;
+			return _0024VBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SBA = value;
+			_0024VBA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		[CompilerGenerated]
 		get
 		{
-			return _0024TBA;
+			return _0024WBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TBA = value;
+			_0024WBA = value;
 		}
 	}
 
@@ -121,29 +121,29 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		{
 			return false;
 		}
-		if (!_0024lFb(charInstanceInfo))
+		if (!_0024MFb(charInstanceInfo))
 		{
 			return false;
 		}
-		if (!_0024mFb(m_selectedSkillIds, charInstanceInfo.m_selectedSkillIds))
+		if (!_0024NFb(m_selectedSkillIds, charInstanceInfo.m_selectedSkillIds))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals CheckListEqual(m_selectedSkillIds, destInfo.m_selectedSkillIds)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals CheckListEqual(m_selectedSkillIds, destInfo.m_selectedSkillIds)");
 			return false;
 		}
-		if (!_0024mFb(m_selectedPassiveSkillIds, charInstanceInfo.m_selectedPassiveSkillIds))
+		if (!_0024NFb(m_selectedPassiveSkillIds, charInstanceInfo.m_selectedPassiveSkillIds))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals CheckListEqual(m_selectedPassiveSkillIds, destInfo.m_selectedPassiveSkillIds)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals CheckListEqual(m_selectedPassiveSkillIds, destInfo.m_selectedPassiveSkillIds)");
 			return false;
 		}
-		if (!_0024mFb(m_reinforceIds, charInstanceInfo.m_reinforceIds))
+		if (!_0024NFb(m_reinforceIds, charInstanceInfo.m_reinforceIds))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals CheckListEqual(m_reinforceIds, destInfo.m_reinforceIds)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals CheckListEqual(m_reinforceIds, destInfo.m_reinforceIds)");
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024lFb(CharInstanceInfo _1)
+	public bool _0024MFb(CharInstanceInfo _1)
 	{
 		if (m_charId != _1.m_charId)
 		{
@@ -151,57 +151,57 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		}
 		if (m_level != _1.m_level)
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals m_level:{0} destInfo.m_level:{1}", m_level, _1.m_level);
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals m_level:{0} destInfo.m_level:{1}", m_level, _1.m_level);
 			return false;
 		}
 		if (!m_innerPowerInfo.Equals(_1.m_innerPowerInfo))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals m_innerPowerInfo.Equals(destInfo.m_innerPowerInfo)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals m_innerPowerInfo.Equals(destInfo.m_innerPowerInfo)");
 			return false;
 		}
 		if (m_star != _1.m_star)
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals m_star:{0} destInfo.m_star:{1}", m_star, _1.m_star);
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals m_star:{0} destInfo.m_star:{1}", m_star, _1.m_star);
 			return false;
 		}
-		if (!CollectionComparer._0024odb(m_equips, _1.m_equips))
+		if (!CollectionComparer._0024Pdb(m_equips, _1.m_equips))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals CollectionComparer.CheckEqual<CharacterEquipInstanceInfo>(m_equips, destInfo.m_equips)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals CollectionComparer.CheckEqual<CharacterEquipInstanceInfo>(m_equips, destInfo.m_equips)");
 			return false;
 		}
-		if (!CollectionComparer._0024odb(m_stargazingInfos, _1.m_stargazingInfos))
+		if (!CollectionComparer._0024Pdb(m_stargazingInfos, _1.m_stargazingInfos))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals CollectionComparer.CheckEqual<CharacterStargazingStepInfo>(m_stargazingInfos, destInfo.m_stargazingInfos)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals CollectionComparer.CheckEqual<CharacterStargazingStepInfo>(m_stargazingInfos, destInfo.m_stargazingInfos)");
 			return false;
 		}
-		if (!CollectionComparer._0024odb(m_bigStarStepInfos, _1.m_bigStarStepInfos))
+		if (!CollectionComparer._0024Pdb(m_bigStarStepInfos, _1.m_bigStarStepInfos))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals CollectionComparer.CheckEqual<CharacterStargazingStepInfo>(m_bigStarStepInfos, destInfo.m_bigStarStepInfos)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals CollectionComparer.CheckEqual<CharacterStargazingStepInfo>(m_bigStarStepInfos, destInfo.m_bigStarStepInfos)");
 			return false;
 		}
 		if (m_selectBigStarStepId != _1.m_selectBigStarStepId)
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals SelectBigStarStepId:{0} destInfo.SelectBigStarStepId:{1}", m_selectBigStarStepId, _1.m_selectBigStarStepId);
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals SelectBigStarStepId:{0} destInfo.SelectBigStarStepId:{1}", m_selectBigStarStepId, _1.m_selectBigStarStepId);
 			return false;
 		}
 		if (!m_weapon.Equals(_1.m_weapon))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals m_weapon.Equals(destInfo.m_weapon)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals m_weapon.Equals(destInfo.m_weapon)");
 			return false;
 		}
 		if (!m_starCrystalInfo.Equals(_1.m_starCrystalInfo))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals m_starCrystalInfo.Equals(destInfo.m_starCrystalInfo)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals m_starCrystalInfo.Equals(destInfo.m_starCrystalInfo)");
 			return false;
 		}
 		if (!m_divineWeaponUnitInfo.Equals(_1.m_divineWeaponUnitInfo))
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals m_divineWeaponUnitInfo.Equals(destInfo.m_divineWeaponUnitInfo)");
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals m_divineWeaponUnitInfo.Equals(destInfo.m_divineWeaponUnitInfo)");
 			return false;
 		}
 		if (GodDemonInfo == null)
 		{
-			if (_1.GodDemonInfo != null && !_1.GodDemonInfo._0024xFb())
+			if (_1.GodDemonInfo != null && !_1.GodDemonInfo._0024ZFb())
 			{
 				return false;
 			}
@@ -212,12 +212,12 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		}
 		if (SourceFrom != _1.SourceFrom)
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals SourceFrom:{0} destInfo.SourceFrom:{1}", SourceFrom, _1.SourceFrom);
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals SourceFrom:{0} destInfo.SourceFrom:{1}", SourceFrom, _1.SourceFrom);
 			return false;
 		}
 		if (PVPBloodTitleId != _1.PVPBloodTitleId)
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::Equals PVPBloodTitleId:{0} destInfo.PVPBloodTitleId:{1}", PVPBloodTitleId, _1.PVPBloodTitleId);
+			DebugUtility._0024Qdb("CharInstanceInfo::Equals PVPBloodTitleId:{0} destInfo.PVPBloodTitleId:{1}", PVPBloodTitleId, _1.PVPBloodTitleId);
 			return false;
 		}
 		return true;
@@ -228,7 +228,7 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		return base.GetHashCode();
 	}
 
-	public CharInstanceInfo _0024LFb()
+	public CharInstanceInfo _0024nFb()
 	{
 		CharInstanceInfo charInstanceInfo = new CharInstanceInfo();
 		charInstanceInfo.m_charId = m_charId;
@@ -247,20 +247,20 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		charInstanceInfo.m_reinforceIds.AddRange(m_reinforceIds);
 		m_equips.ForEach((CharacterEquipInstanceInfo characterEquipInstanceInfo) =>
 		{
-			charInstanceInfo.m_equips.Add(characterEquipInstanceInfo._0024tFb());
+			charInstanceInfo.m_equips.Add(characterEquipInstanceInfo._0024VFb());
 		});
-		charInstanceInfo.m_weapon = m_weapon._0024SFb();
+		charInstanceInfo.m_weapon = m_weapon._0024vFb();
 		m_stargazingInfos.ForEach((CharacterStargazingStepInfo characterStargazingStepInfo) =>
 		{
-			charInstanceInfo.m_stargazingInfos.Add(characterStargazingStepInfo._0024ggb());
+			charInstanceInfo.m_stargazingInfos.Add(characterStargazingStepInfo._0024Igb());
 		});
-		charInstanceInfo.m_innerPowerInfo = m_innerPowerInfo._0024TFb();
+		charInstanceInfo.m_innerPowerInfo = m_innerPowerInfo._0024wFb();
 		m_fettersInfos.ForEach((CharacterFetterInfo characterFetterInfo) =>
 		{
-			charInstanceInfo.m_fettersInfos.Add(characterFetterInfo._0024qgb());
+			charInstanceInfo.m_fettersInfos.Add(characterFetterInfo._0024Sgb());
 		});
-		charInstanceInfo.m_divineWeaponUnitInfo = m_divineWeaponUnitInfo._0024vFb();
-		charInstanceInfo.m_starCrystalInfo = m_starCrystalInfo._0024UFb();
+		charInstanceInfo.m_divineWeaponUnitInfo = m_divineWeaponUnitInfo._0024XFb();
+		charInstanceInfo.m_starCrystalInfo = m_starCrystalInfo._0024xFb();
 		charInstanceInfo.m_selectBigStarStepId = m_selectBigStarStepId;
 		charInstanceInfo.m_bigStarStepInfos.AddRange(m_bigStarStepInfos.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new CharacterStargazingStepInfo
 		{
@@ -268,32 +268,32 @@ public class CharInstanceInfo : ICharacterSkillHelper
 			Level = characterStargazingStepInfo.Level
 		}));
 		charInstanceInfo.m_isBasicInfo = m_isBasicInfo;
-		charInstanceInfo._0024tBA = _0024tBA;
+		charInstanceInfo._0024wBA = _0024wBA;
 		if (GodDemonInfo == null)
 		{
 			charInstanceInfo.GodDemonInfo = new CharInstanceGodDemonRefInfo();
 		}
 		else
 		{
-			charInstanceInfo.GodDemonInfo = GodDemonInfo._0024WFb();
+			charInstanceInfo.GodDemonInfo = GodDemonInfo._0024zFb();
 		}
 		charInstanceInfo.SourceFrom = SourceFrom;
 		charInstanceInfo.PVPBloodTitleId = PVPBloodTitleId;
 		return charInstanceInfo;
 	}
 
-	private static bool _0024mFb(List<int> _1, List<int> _1)
+	private static bool _0024NFb(List<int> _1, List<int> _1)
 	{
 		if (_1.Count != _1.Count)
 		{
-			DebugUtility._0024pdb("CharInstanceInfo::CheckListEqual srcList:{0} destList.Count:{1}", _1.ToString('|'), _1.ToString('|'));
+			DebugUtility._0024Qdb("CharInstanceInfo::CheckListEqual srcList:{0} destList.Count:{1}", _1.ToString('|'), _1.ToString('|'));
 			return false;
 		}
 		foreach (int item in _1)
 		{
 			if (!_1.Contains(item))
 			{
-				DebugUtility._0024pdb("CharInstanceInfo::CheckListEqual srcList:{0} destList.Contains:{1}", _1.ToString('|'), _1.ToString('|'));
+				DebugUtility._0024Qdb("CharInstanceInfo::CheckListEqual srcList:{0} destList.Contains:{1}", _1.ToString('|'), _1.ToString('|'));
 				return false;
 			}
 		}
@@ -336,16 +336,16 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		PVPBloodTitleId = 0;
 	}
 
-	public int _0024MFb()
+	public int _0024pFb()
 	{
-		if (_0024tBA.HasValue)
+		if (_0024wBA.HasValue)
 		{
-			return _0024tBA.Value;
+			return _0024wBA.Value;
 		}
-		return CharacterInfo._0024lgb(m_charId, m_star);
+		return CharacterInfo._0024Ngb(m_charId, m_star);
 	}
 
-	public IEnumerable<int> _0024nFb()
+	public IEnumerable<int> _0024PFb()
 	{
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(m_charId);
 		if (configDataInnerPowerInfo == null)
@@ -375,32 +375,32 @@ public class CharInstanceInfo : ICharacterSkillHelper
 		return list;
 	}
 
-	public bool _0024NFb(int _1, bool _1)
+	public bool _0024qFb(int _1, bool _1)
 	{
 		return this.GetSkillIds(_1, _1: true).Contains(_1);
 	}
 
-	public bool _0024oFb()
+	public bool _0024QFb()
 	{
 		bool flag = this.CanSelectSkills(m_selectedSkillIds, m_selectedPassiveSkillIds, _1: false, out var );
 		if (!flag)
 		{
-			DebugUtility._0024pdb("CharInstanceInfo.IsSelectedSkillsValid failed, errCode:{0}", );
+			DebugUtility._0024Qdb("CharInstanceInfo.IsSelectedSkillsValid failed, errCode:{0}", );
 		}
 		return flag;
 	}
 
-	public void _0024OFb(int? _1)
+	public void _0024rFb(int? _1)
 	{
-		_0024tBA = _1;
+		_0024wBA = _1;
 	}
 
-	public bool _0024pFb()
+	public bool _0024RFb()
 	{
 		return SourceFrom == CharInstanceSourceFrom.SourceFrom_PeakArenaPublicBox;
 	}
 
-	public int _0024PFb()
+	public int _0024sFb()
 	{
 		if (m_reinforceIds.Count > 0)
 		{

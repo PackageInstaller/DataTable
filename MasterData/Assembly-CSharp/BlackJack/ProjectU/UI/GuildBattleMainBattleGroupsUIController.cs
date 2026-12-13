@@ -447,8 +447,8 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 			m_entityLst = new List<IGuildBattleBalanceUnit>();
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityStaticInfo();
-		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
+		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
 		m_myEntity.GuildInfo = guildBattleEntityStaticInfo.BasicInfo.GuildInfo;
 		m_myEntity.GradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
 		m_myEntity.Score = guildBattleEntityDynamicInfo.ScoreInfo.Score;
@@ -458,11 +458,11 @@ public class GuildBattleMainBattleGroupsUIController : MonoBehaviour
 		m_myEntity.SeasonTotalScore = guildBattleEntityDynamicInfo.ScoreInfo.SeasonTotalScore;
 		m_entityLst.Clear();
 		m_entityLst.Add(m_myEntity);
-		for (int i = 0; i < projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count; i++)
+		for (int i = 0; i < projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count; i++)
 		{
-			m_entityLst.Add(projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.get_Item(i));
+			m_entityLst.Add(projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.get_Item(i));
 		}
-		GuildBattleHelper._0024vIb(m_entityLst);
+		GuildBattleHelper._0024XIb(m_entityLst);
 	}
 
 	private void UpdateGuildsRank()

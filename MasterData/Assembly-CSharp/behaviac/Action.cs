@@ -6,31 +6,31 @@ public class Action : BehaviorNode
 {
 	private class ActionTask : LeafTask
 	{
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
 			return true;
 		}
 
-		protected override void _0024dUc(Agent _1, EBTStatus _1)
+		protected override void _0024zYc(Agent _1, EBTStatus _1)
 		{
 		}
 
-		protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 		{
 			return ((Action)_0024rD())._0024fe(_1, _1);
 		}
@@ -42,9 +42,9 @@ public class Action : BehaviorNode
 
 	protected EBTStatus m_resultOption;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -81,13 +81,13 @@ public class Action : BehaviorNode
 		}
 	}
 
-	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public override bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		if (!(_1._0024rD() is Action))
 		{
 			return false;
 		}
-		return base._0024Ruc(_1, _1);
+		return base._0024NYc(_1, _1);
 	}
 
 	public EBTStatus _0024fe(Agent _1, EBTStatus _1)
@@ -97,19 +97,19 @@ public class Action : BehaviorNode
 		{
 			if (m_resultOption != EBTStatus.BT_INVALID)
 			{
-				m_method._0024MTc(_1);
+				m_method._0024Iyc(_1);
 				return m_resultOption;
 			}
 			if (m_resultFunctor != null)
 			{
-				return ((TValue<EBTStatus>)m_resultFunctor._0024fuc(_1, m_method)).value;
+				return ((TValue<EBTStatus>)m_resultFunctor._0024bYc(_1, m_method)).value;
 			}
-			return ((TValue<EBTStatus>)m_method._0024Euc(_1)).value;
+			return ((TValue<EBTStatus>)m_method._0024AYc(_1)).value;
 		}
-		return _0024Uuc(_1, _1);
+		return _0024QYc(_1, _1);
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new ActionTask();
 	}

@@ -229,7 +229,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 	}
 
-	public string ChapterIndex => ConfigDataUtils._0024kGb(ChapterIndexStrKey);
+	public string ChapterIndex => ConfigDataUtils._0024MGb(ChapterIndexStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -244,7 +244,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -259,7 +259,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 	}
 
-	public string ChapterDesc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string ChapterDesc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRiftChapterInfo()

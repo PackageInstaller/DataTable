@@ -148,8 +148,8 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_gradeList.Clear();
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
-			m_activityId = iLBOperationalActivityBase._0024dCe();
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
+			m_activityId = iLBOperationalActivityBase._0024pIe();
 			foreach (ConfigDataJiuruCompanionGradeInfo value in ConfigDataLoader.Instance.GetAllConfigDataJiuruCompanionGradeInfo().Values)
 			{
 				if (value.ActivityId == m_activityId)
@@ -168,12 +168,12 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 			m_levelList.Sort();
 			if (!m_levelList.Contains(m_level))
 			{
-				m_level = GameStaticVar.gamePlayer._0024Jtd();
+				m_level = GameStaticVar.gamePlayer._0024oXd();
 			}
 			if (!m_levelList.Contains(m_level))
 			{
 				m_level = 0;
-				int num = GameStaticVar.gamePlayer._0024VdD();
+				int num = GameStaticVar.gamePlayer._0024uiD();
 				foreach (int level in m_levelList)
 				{
 					if (num >= level && m_level < level)
@@ -184,7 +184,7 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 			}
 		}
 		int num2 = -1;
-		foreach (JiuruCompanionEnterInfo value3 in GameStaticVar.gamePlayer._0024Ktd().Values)
+		foreach (JiuruCompanionEnterInfo value3 in GameStaticVar.gamePlayer._0024pXd().Values)
 		{
 			if (num2 < value3.Grade)
 			{
@@ -247,8 +247,8 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 	private void OnResetButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnResetButtonClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(m_activityId);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024iCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_activityId);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
@@ -265,8 +265,8 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 	private void OnEquipSeparatorBtnClick(UIControllerBase _1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnEquipSeparatorBtnClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(m_activityId);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024iCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_activityId);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
@@ -293,7 +293,7 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 	private void OnLevelItemClick(int _1)
 	{
 		Debug.Log("JiuRuCompanionUITask.OnLevelItemClick");
-		if (GameStaticVar.gamePlayer._0024Ktd().ContainsKey(_1))
+		if (GameStaticVar.gamePlayer._0024pXd().ContainsKey(_1))
 		{
 			return;
 		}
@@ -323,8 +323,8 @@ public class JiuRuCompanionUITask(string _1) : UITask(typeof(JiuRuCompanionUITas
 				JiuRuCompanionLevelDescUITask.StartUITask(m_currIntent, targetLevelInfo.ID);
 			}
 		};
-		int num = GameStaticVar.gamePlayer._0024Jtd();
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024Ktd();
+		int num = GameStaticVar.gamePlayer._0024oXd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
 		if ((dictionary.Count == 0 && configDataJiuruCompanionDifficultyInfo.Level != m_levelList.Last()) || (dictionary.Count > 0 && configDataJiuruCompanionDifficultyInfo.Level < num))
 		{
 			MessageBox.Show(StringTableId.StringTableId_JiuRuCompanionChangeLevelTip1, () =>

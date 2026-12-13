@@ -96,11 +96,11 @@ public class HuanShouCrystalItemUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		SetSelect(_1: false);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024tFe());
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024fme());
 		m_monsterImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_levelText.text = m_huanShouCryStalInfo._0024UFe().ToString();
-		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024xFe());
-		int num = m_huanShouCryStalInfo._0024vFe() + 1;
+		m_levelText.text = m_huanShouCryStalInfo._0024Gme().ToString();
+		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024jme());
+		int num = m_huanShouCryStalInfo._0024hme() + 1;
 		m_numText.text = UIUtility.GetComplexChineseNumber(num);
 		m_lvBg.sprite = AssetUtility.GetSprite(HuanShouUtils.GetIconBgStr(num));
 	}

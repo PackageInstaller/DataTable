@@ -9,12 +9,12 @@ public class CommentDataSectionBase : DataSection
 
 	protected readonly Dictionary<int, PlayerCharCommentEntry> m_commentEntries = new Dictionary<int, PlayerCharCommentEntry>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Comment;
 	}
 
-	public bool _0024tqc(DateTime _1)
+	public bool _0024oUc(DateTime _1)
 	{
 		if (m_bannedTime != DateTime.MinValue)
 		{
@@ -23,7 +23,7 @@ public class CommentDataSectionBase : DataSection
 		return false;
 	}
 
-	public PlayerCharCommentEntry _0024Tqc(int _1)
+	public PlayerCharCommentEntry _0024OUc(int _1)
 	{
 		m_commentEntries.TryGetValue(_1, out var value);
 		return value;

@@ -80,7 +80,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartTitleWord => ConfigDataUtils._0024kGb(StartTitleWordStrKey);
+	public string StartTitleWord => ConfigDataUtils._0024MGb(StartTitleWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartOption1WordStrKey
@@ -95,7 +95,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartOption1 => ConfigDataUtils._0024kGb(StartOption1WordStrKey);
+	public string StartOption1 => ConfigDataUtils._0024MGb(StartOption1WordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartOption2WordStrKey
@@ -110,7 +110,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartOption2 => ConfigDataUtils._0024kGb(StartOption2WordStrKey);
+	public string StartOption2 => ConfigDataUtils._0024MGb(StartOption2WordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartEndTitleWordWordStrKey
@@ -125,7 +125,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartEndTitleWord => ConfigDataUtils._0024kGb(StartEndTitleWordWordStrKey);
+	public string StartEndTitleWord => ConfigDataUtils._0024MGb(StartEndTitleWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string StartEndConfirmWordWordStrKey
@@ -140,7 +140,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string StartEndConfirmWord => ConfigDataUtils._0024kGb(StartEndConfirmWordWordStrKey);
+	public string StartEndConfirmWord => ConfigDataUtils._0024MGb(StartEndConfirmWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string WorkTitleWordWordStrKey
@@ -155,7 +155,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string WorkTitleWord => ConfigDataUtils._0024kGb(WorkTitleWordWordStrKey);
+	public string WorkTitleWord => ConfigDataUtils._0024MGb(WorkTitleWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public string GetRewardTitleWordWordStrKey
@@ -170,7 +170,7 @@ public sealed class ConfigDataShrineWords : IMessage<ConfigDataShrineWords>, IMe
 		}
 	}
 
-	public string GetRewardTitleWord => ConfigDataUtils._0024kGb(GetRewardTitleWordWordStrKey);
+	public string GetRewardTitleWord => ConfigDataUtils._0024MGb(GetRewardTitleWordWordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataShrineWords()

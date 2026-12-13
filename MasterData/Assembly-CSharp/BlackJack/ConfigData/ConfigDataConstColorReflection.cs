@@ -12,7 +12,7 @@ public static class ConfigDataConstColorReflection
 
 	static ConfigDataConstColorReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChpDb25maWdEYXRhQ29uc3RDb2xvci5wcm90bxIUQmxhY2tKYWNrLkNvbmZp\n            Z0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZpbmUu\n            cHJvdG8iTgoUQ29uZmlnRGF0YUNvbnN0Q29sb3ISCgoCSUQYAiABKAUSCQoB\n            UhgDIAEoAhIJCgFHGAQgASgCEgkKAUIYBSABKAISCQoBQRgGIAEoAmIGcHJv\n            dG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChpDb25maWdEYXRhQ29uc3RDb2xvci5wcm90bxIUQmxhY2tKYWNrLkNvbmZp\r\n            Z0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZpbmUu\r\n            cHJvdG8iTgoUQ29uZmlnRGF0YUNvbnN0Q29sb3ISCgoCSUQYAiABKAUSCQoB\r\n            UhgDIAEoAhIJCgFHGAQgASgCEgkKAUIYBSABKAISCQoBQRgGIAEoAmIGcHJv\r\n            dG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

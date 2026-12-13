@@ -36,7 +36,7 @@ public class CrosswordLevelItemUIController : UIControllerBase
 	{
 		m_levelId = _1;
 		bool flag = !CrosswordUtil.IsLevelUnlock(_1);
-		bool flag2 = GameStaticVar.gamePlayer._0024FQd(m_levelId);
+		bool flag2 = GameStaticVar.gamePlayer._0024Jvd(m_levelId);
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;
 		if (flag)
@@ -48,17 +48,17 @@ public class CrosswordLevelItemUIController : UIControllerBase
 			text = (flag2 ? "Finished" : "UnLock");
 		}
 		stateCtrl.SetToUIStateExtra(text);
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_Crossword, 0, out var _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Crossword, 0, out var _2);
 		m_redMark.SetActiveSafely(!flag && (_2 == null || !_2.Contains(m_levelId)));
 		if (flag)
 		{
 			if (CrosswordUtil.GetLevelUnlockDateTime(_1) != DateTime.MaxValue)
 			{
-				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XiYouBossChallengeUnlockTip), (CrosswordUtil.GetLevelUnlockDateTime(_1) - GameStaticVar.playerContext.GetCurrServerTime()).Days + 1));
+				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiYouBossChallengeUnlockTip), (CrosswordUtil.GetLevelUnlockDateTime(_1) - GameStaticVar.playerContext.GetCurrServerTime()).Days + 1));
 			}
 			else
 			{
-				m_unlockText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityEnded));
+				m_unlockText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
 			}
 		}
 	}

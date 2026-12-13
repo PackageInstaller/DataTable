@@ -94,26 +94,26 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		{
 			return false;
 		}
-		m_compEventDispatcherBase = m_owner._0024oXc();
+		m_compEventDispatcherBase = m_owner._0024kcC();
 		return true;
 	}
 
 	public override bool Tick()
 	{
-		DateTime dateTime = m_owner._0024lXc()._0024gWc();
+		DateTime dateTime = m_owner._0024hcC()._0024cbC();
 		if (dateTime >= m_lastTickTime)
 		{
 			List<ulong> list = new List<ulong>();
-			foreach (GuildMomentInfo item in _0024dXc())
+			foreach (GuildMomentInfo item in _0024zBC())
 			{
-				if (_0024nG(item, dateTime))
+				if (_0024NG(item, dateTime))
 				{
 					list.Add(item.Seq);
 				}
 			}
 			foreach (ulong item2 in list)
 			{
-				m_dcBase._0024tYc(item2);
+				m_dcBase._0024pdC(item2);
 			}
 			m_lastTickTime = dateTime.AddSeconds(10.0);
 		}
@@ -126,10 +126,10 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		{
 			return false;
 		}
-		m_compEventDispatcherBase._0024QWc((GuildMemberInfo guildMemberInfo, GuildMemberQuitReasonType guildMemberQuitReasonType) =>
+		m_compEventDispatcherBase._0024MbC((GuildMemberInfo guildMemberInfo, GuildMemberQuitReasonType guildMemberQuitReasonType) =>
 		{
 			List<ulong> list = new List<ulong>();
-			foreach (GuildMomentInfo item in _0024dXc())
+			foreach (GuildMomentInfo item in _0024zBC())
 			{
 				if (item.UserId == guildMemberInfo.UserId)
 				{
@@ -138,28 +138,28 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 			}
 			foreach (ulong item2 in list)
 			{
-				m_dcBase._0024tYc(item2);
+				m_dcBase._0024pdC(item2);
 			}
 		});
-		m_owner._0024oXc()._0024pWc(() =>
+		m_owner._0024kcC()._0024lbC(() =>
 		{
 		});
 		return true;
 	}
 
-	public IEnumerable<GuildMomentInfo> _0024dXc()
+	public IEnumerable<GuildMomentInfo> _0024zBC()
 	{
-		return m_dcBase._0024TYc();
+		return m_dcBase._0024PdC();
 	}
 
-	public GuildMomentInfo _0024DXc(ulong _1)
+	public GuildMomentInfo _0024ZBC(ulong _1)
 	{
-		return m_dcBase._0024SYc(_1);
+		return m_dcBase._0024OdC(_1);
 	}
 
-	public MomentOfAssistDelegateMission _0024eXc(string _1, int _1)
+	public MomentOfAssistDelegateMission _0024acC(string _1, int _1)
 	{
-		foreach (GuildMomentInfo item in _0024dXc())
+		foreach (GuildMomentInfo item in _0024zBC())
 		{
 			if (item.MomentType == GuildMomentType.AssistDelegateMission)
 			{
@@ -173,9 +173,9 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		return null;
 	}
 
-	public MomentOfCooperateDelegateMission _0024EXc(string _1, int _1)
+	public MomentOfCooperateDelegateMission _0024AcC(string _1, int _1)
 	{
-		foreach (GuildMomentInfo item in _0024dXc())
+		foreach (GuildMomentInfo item in _0024zBC())
 		{
 			if (item.MomentType == GuildMomentType.CooperateDelegateMission)
 			{
@@ -189,20 +189,20 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		return null;
 	}
 
-	public int _0024fXc()
+	public int _0024bcC()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildAssistMaxCount);
 	}
 
-	public bool _0024FXc(MomentOfAssistDelegateMission _1)
+	public bool _0024BcC(MomentOfAssistDelegateMission _1)
 	{
-		return _1.AssistMembers.Count >= _0024fXc();
+		return _1.AssistMembers.Count >= _0024bcC();
 	}
 
-	public bool _0024gXc(string _1, ulong _1, out int _1)
+	public bool _0024ccC(string _1, ulong _1, out int _1)
 	{
 		_1 = 0;
-		GuildMomentInfo guildMomentInfo = m_dcBase._0024SYc(_1);
+		GuildMomentInfo guildMomentInfo = m_dcBase._0024OdC(_1);
 		if (guildMomentInfo == null)
 		{
 			_1 = 6135;
@@ -224,17 +224,17 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 			_1 = 6143;
 			return false;
 		}
-		if (_0024FXc(momentOfAssistDelegateMission))
+		if (_0024BcC(momentOfAssistDelegateMission))
 		{
 			_1 = 6144;
 			return false;
 		}
-		m_dcBase._0024UYc(momentOfAssistDelegateMission.Seq, _1);
-		if (_0024FXc(momentOfAssistDelegateMission))
+		m_dcBase._0024QdC(momentOfAssistDelegateMission.Seq, _1);
+		if (_0024BcC(momentOfAssistDelegateMission))
 		{
-			m_dcBase._0024tYc(momentOfAssistDelegateMission.Seq);
+			m_dcBase._0024pdC(momentOfAssistDelegateMission.Seq);
 		}
-		m_owner._0024NXc()._0024vWc(new GameEventDefault(GameEventIdDefine.AssistSharedDelegateMission));
+		m_owner._0024JcC()._0024rbC(new GameEventDefault(GameEventIdDefine.AssistSharedDelegateMission));
 		if (_0024Sf != null)
 		{
 			_0024Sf(_1, momentOfAssistDelegateMission);
@@ -242,10 +242,10 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		return true;
 	}
 
-	public bool _0024GXc(string _1, ulong _1, int _1, out int _1)
+	public bool _0024CcC(string _1, ulong _1, int _1, out int _1)
 	{
 		_1 = 0;
-		GuildMomentInfo guildMomentInfo = _0024DXc(_1);
+		GuildMomentInfo guildMomentInfo = _0024ZBC(_1);
 		if (guildMomentInfo == null)
 		{
 			_1 = 6108;
@@ -273,9 +273,9 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 			}
 			return false;
 		}
-		m_dcBase._0024vYc(_1, _1);
-		m_dcBase._0024tYc(_1);
-		m_owner._0024NXc()._0024vWc(new GameEventDefault(GameEventIdDefine.AssistCooperateDelegateMission, _1));
+		m_dcBase._0024rdC(_1, _1);
+		m_dcBase._0024pdC(_1);
+		m_owner._0024JcC()._0024rbC(new GameEventDefault(GameEventIdDefine.AssistCooperateDelegateMission, _1));
 		if (_0024tf != null)
 		{
 			_0024tf(_1, momentOfCooperateDelegateMission);
@@ -283,18 +283,18 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		return true;
 	}
 
-	public bool _0024hXc(GuildMomentInfo _1)
+	public bool _0024dcC(GuildMomentInfo _1)
 	{
-		_0024NG();
-		if (!m_dcBase._0024sYc(_1))
+		_0024oG();
+		if (!m_dcBase._0024odC(_1))
 		{
 			return false;
 		}
-		DebugUtility._0024Odb("Guild AddMomentInfo GuildId={0} Type={1} Seq={2} UserId={3}", m_owner._0024lXc()._0024aWc(), _1.MomentType, _1.Seq, _1.UserId);
+		DebugUtility._0024qdb("Guild AddMomentInfo GuildId={0} Type={1} Seq={2} UserId={3}", m_owner._0024hcC()._0024wAC(), _1.MomentType, _1.Seq, _1.UserId);
 		return true;
 	}
 
-	protected bool _0024nG(GuildMomentInfo _1, DateTime _1)
+	protected bool _0024NG(GuildMomentInfo _1, DateTime _1)
 	{
 		if (_1.MomentType == GuildMomentType.AssistDelegateMission)
 		{
@@ -317,10 +317,10 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		return false;
 	}
 
-	protected virtual void _0024HXc(GuildMemberInfo _1, GuildMemberQuitReasonType _1)
+	protected virtual void _0024DcC(GuildMemberInfo _1, GuildMemberQuitReasonType _1)
 	{
 		List<ulong> list = new List<ulong>();
-		foreach (GuildMomentInfo item in _0024dXc())
+		foreach (GuildMomentInfo item in _0024zBC())
 		{
 			if (item.UserId == _1.UserId)
 			{
@@ -329,20 +329,20 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		}
 		foreach (ulong item2 in list)
 		{
-			m_dcBase._0024tYc(item2);
+			m_dcBase._0024pdC(item2);
 		}
 	}
 
-	private void _0024NG()
+	private void _0024oG()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMomentMaxCount);
 		int num = 10;
-		while (m_dcBase._0024TYc().Count >= configDataConfigableConstInt)
+		while (m_dcBase._0024PdC().Count >= configDataConfigableConstInt)
 		{
-			GuildMomentInfo guildMomentInfo = m_dcBase._0024TYc().FirstOrDefault();
+			GuildMomentInfo guildMomentInfo = m_dcBase._0024PdC().FirstOrDefault();
 			if (guildMomentInfo != null)
 			{
-				m_dcBase._0024tYc(guildMomentInfo.Seq);
+				m_dcBase._0024pdC(guildMomentInfo.Seq);
 				num--;
 				if (num <= 0)
 				{
@@ -354,7 +354,7 @@ public abstract class GuildCompMomentBase : GuildCompBase, IGuildCompMomentBase,
 		}
 	}
 
-	protected void _0024oG()
+	protected void _0024OG()
 	{
 	}
 }

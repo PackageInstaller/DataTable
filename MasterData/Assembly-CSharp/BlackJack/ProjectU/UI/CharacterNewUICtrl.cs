@@ -100,7 +100,7 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 		m_sharebtn.onClick.AddListener(OnShare);
 		if (m_sharebtnState != null)
 		{
-			m_sharebtnState.SetToUIStateExtra("fenxiang");
+			m_sharebtnState.SetToUIStateExtra("baocun");
 		}
 		m_heroWrap.Init(m_staticHeroWrap);
 	}
@@ -153,7 +153,7 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 			{
 				m_heroWrap.Play(configDataCharacterPerformanceInfo.Animation, 0.2f);
 				AudioPlayUtility.PlaySpeechSound(configDataCharacterPerformanceInfo.Voice);
-				m_txtDlg.text = ConfigDataUtils._0024kGb(configDataCharacterPerformanceInfo.WordStrKey);
+				m_txtDlg.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
 				Debug.Log("Playperfromance");
 			}
 		}
@@ -182,7 +182,7 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 		}
 		m_spriteOp.SetSprite((int)(m_curShowChr.Rarity - 1));
 		m_commonUIState.SetToUIStateExtra(text);
-		m_txtName.text = ConfigDataUtils._0024kGb(m_curShowChr.NameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(m_curShowChr.NameStrKey);
 		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
 		UIUtility.SetRareImg(m_imgQuality, m_curShowChr.Rarity, _1);
 		m_imgQualityAdd.sprite = m_imgQuality.sprite;

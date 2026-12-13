@@ -93,7 +93,7 @@ public class JiuRuCompanionLevelDescUIController : UIControllerBase
 		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(_1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataJiuruCompanionLevelInfo.BattleSceneId);
 		m_titleText.text = configDataJiuruCompanionLevelInfo.Name;
-		m_victoryCondText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_victoryCondText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_miniMapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		m_npcLevelText.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 		List<int> visibleAffixIdList = JiuRuCompanionUtils.GetVisibleAffixIdList(configDataJiuruCompanionLevelInfo.AffixList);
@@ -124,16 +124,16 @@ public class JiuRuCompanionLevelDescUIController : UIControllerBase
 		}
 		m_energyRoot.SetActiveSafely(_1: false);
 		int _3 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024kxD(_1, out _3);
+		bool flag = GameStaticVar.gamePlayer._0024BCe(_1, out _3);
 		m_sweepButton.SetActiveSafely(flag);
 		m_battleButton.SetActiveSafely(!flag);
-		JiuruCompanionEnterInfo jiuruCompanionEnterInfo = GameStaticVar.gamePlayer._0024Ltd((int)configDataJiuruCompanionLevelInfo.EnterType);
+		JiuruCompanionEnterInfo jiuruCompanionEnterInfo = GameStaticVar.gamePlayer._0024qXd((int)configDataJiuruCompanionLevelInfo.EnterType);
 		m_sweepTipText.SetActiveSafely(jiuruCompanionEnterInfo != null);
 		if (jiuruCompanionEnterInfo != null)
 		{
 			ConfigDataJiuruCompanionEnterInfo configDataJiuruCompanionEnterInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionEnterInfo(jiuruCompanionEnterInfo.EnterType);
 			ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(jiuruCompanionEnterInfo.Grade);
-			m_sweepTipText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuCompanionSweepTip), configDataJiuruCompanionEnterInfo.Name, jiuruCompanionEnterInfo.DifficultyLevel, configDataJiuruCompanionGradeInfo.Name));
+			m_sweepTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuCompanionSweepTip), configDataJiuruCompanionEnterInfo.Name, jiuruCompanionEnterInfo.DifficultyLevel, configDataJiuruCompanionGradeInfo.Name));
 		}
 	}
 

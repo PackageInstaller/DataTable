@@ -12,7 +12,7 @@ public static class ConfigDataCharacterAtlasInfoReflection
 
 	static ConfigDataCharacterAtlasInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiJDb25maWdEYXRhQ2hhcmFjdGVyQXRsYXNJbmZvLnByb3RvEhRCbGFja0ph\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\n            YURlZmluZS5wcm90byJkChxDb25maWdEYXRhQ2hhcmFjdGVyQXRsYXNJbmZv\n            EgoKAklEGAIgASgFEhUKDUF0bGFzUHJpb3JpdHkYAyABKAUSEQoJTG9jYXRp\n            b25zGAQgAygFEg4KBk9yaWdpbhgFIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiJDb25maWdEYXRhQ2hhcmFjdGVyQXRsYXNJbmZvLnByb3RvEhRCbGFja0ph\r\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\r\n            YURlZmluZS5wcm90byJkChxDb25maWdEYXRhQ2hhcmFjdGVyQXRsYXNJbmZv\r\n            EgoKAklEGAIgASgFEhUKDUF0bGFzUHJpb3JpdHkYAyABKAUSEQoJTG9jYXRp\r\n            b25zGAQgAygFEg4KBk9yaWdpbhgFIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

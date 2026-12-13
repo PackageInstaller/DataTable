@@ -15,92 +15,92 @@ public abstract class ActorBufStealBufFromMultipleTarget : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024aiC(), _0024AiC());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024WmC(), _0024xmC());
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024WHC().Count >= 1;
+		return _0024tmC().Count >= 1;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (_0024yHC() > 0 || _0024zHC() > 0)
+		if (_0024UmC() > 0 || _0024VmC() > 0)
 		{
-			RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024xHC()).Categories;
-			m_owner._0024bab();
-			foreach (BattleActorBase item in _0024WHC())
+			RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024TmC()).Categories;
+			m_owner._0024Cab();
+			foreach (BattleActorBase item in _0024tmC())
 			{
-				int num = m_owner._0024VcC(item, categories, _0024XHC());
-				if (num >= _0024XHC() && _0024yHC() > 0)
+				int num = m_owner._0024rGC(item, categories, _0024umC());
+				if (num >= _0024umC() && _0024UmC() > 0)
 				{
-					m_owner._0024jcC(_0024yHC(), _0024YHC(), -1, BufSrcType.BuffApply, m_owner, null, null, null);
+					m_owner._0024EGC(_0024UmC(), _0024vmC(), -1, BufSrcType.BuffApply, m_owner, null, null, null);
 				}
-				if (num >= _0024XHC() && _0024zHC() > 0)
+				if (num >= _0024umC() && _0024VmC() > 0)
 				{
-					item._0024jcC(_0024zHC(), _0024ZHC(), -1, BufSrcType.BuffApply, m_owner, null, null, null);
+					item._0024EGC(_0024VmC(), _0024wmC(), -1, BufSrcType.BuffApply, m_owner, null, null, null);
 				}
 			}
-			m_owner._0024bab();
+			m_owner._0024Cab();
 		}
 		else
 		{
-			RepeatedField<BufCategory> categories2 = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024xHC()).Categories;
-			m_owner._0024bab();
-			ActorBufTriggerHelper._0024cU(m_owner, _0024WHC(), categories2, _0024XHC());
-			m_owner._0024bab();
+			RepeatedField<BufCategory> categories2 = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024TmC()).Categories;
+			m_owner._0024Cab();
+			ActorBufTriggerHelper._0024BU(m_owner, _0024tmC(), categories2, _0024umC());
+			m_owner._0024Cab();
 		}
 	}
 
-	public virtual List<BattleActorBase> _0024WHC()
+	public virtual List<BattleActorBase> _0024tmC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	public virtual int _0024xHC()
+	public virtual int _0024TmC()
 	{
 		return 0;
 	}
 
-	public virtual int _0024XHC()
+	public virtual int _0024umC()
 	{
 		return 1;
 	}
 
-	public virtual int _0024yHC()
+	public virtual int _0024UmC()
 	{
 		return 0;
 	}
 
-	public virtual int _0024YHC()
+	public virtual int _0024vmC()
 	{
 		return 0;
 	}
 
-	public virtual int _0024zHC()
+	public virtual int _0024VmC()
 	{
 		return 0;
 	}
 
-	public virtual int _0024ZHC()
+	public virtual int _0024wmC()
 	{
 		return 0;
 	}
 
-	public virtual int _0024aiC()
+	public virtual int _0024WmC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public virtual int _0024AiC()
+	public virtual int _0024xmC()
 	{
 		return -1;
 	}

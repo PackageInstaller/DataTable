@@ -102,7 +102,7 @@ public class DramaTeleport : DramaBase
 		if (m_curTime > m_duration)
 		{
 			m_actor.BattleActorInfo.RawLocation = targetPos;
-			m_actor.BattleActorInfo._0024jtb(m_actor.BattleActorInfo.RawLocation);
+			m_actor.BattleActorInfo._0024Ntb(m_actor.BattleActorInfo.RawLocation);
 			m_actor.SetActorPosition(targetPos);
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(m_actor.ActorId);
 			mbCheckEnd = true;

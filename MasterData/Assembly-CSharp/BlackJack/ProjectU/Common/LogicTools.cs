@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class LogicTools
 {
-	public static void _0024MGb<T>(ref List<T> _1)
+	public static void _0024pGb<T>(ref List<T> _1)
 	{
 		if (_1 == null)
 		{

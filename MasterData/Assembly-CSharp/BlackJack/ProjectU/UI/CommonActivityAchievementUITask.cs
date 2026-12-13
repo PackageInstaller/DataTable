@@ -108,9 +108,9 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 
 	public static bool HasReadPoint(MissionType _1)
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024TRD(_1))
+		foreach (ILBGamePlayerProcessingMissionBase item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lxD(_1))
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				return true;
 			}
@@ -126,8 +126,8 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 		}
 		foreach (int item in _1)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(item);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(item);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return true;
 			}
@@ -137,8 +137,8 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 
 	public static void GetMissionList(MissionType _1, ref List<ILBGamePlayerProcessingMissionBase> _1, ref List<ConfigDataMissionInfo> _1)
 	{
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = GameStaticVar.gamePlayer._0024TRD(_1);
-		IEnumerable<int> enumerable2 = GameStaticVar.gamePlayer._0024uRD();
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = GameStaticVar.gamePlayer._0024lxD(_1);
+		IEnumerable<int> enumerable2 = GameStaticVar.gamePlayer._0024LxD();
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		List<ILBGamePlayerProcessingMissionBase> list2 = new List<ILBGamePlayerProcessingMissionBase>();
 		Dictionary<int, ILBGamePlayerProcessingMissionBase> dictionary = new Dictionary<int, ILBGamePlayerProcessingMissionBase>();
@@ -147,19 +147,19 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 		_1.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase item in enumerable)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
-			if (configDataMissionInfo == null || (!item._0024hBe() && configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
+			if (configDataMissionInfo == null || (!item._0024tHe() && configDataMissionInfo.IsClientHide))
 			{
 				continue;
 			}
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (dictionary.ContainsKey(groupId))
 					{
-						if (dictionary.TryGetValue(groupId, out var value) && value._0024GBe() > configDataMissionInfo.ID)
+						if (dictionary.TryGetValue(groupId, out var value) && value._0024SHe() > configDataMissionInfo.ID)
 						{
 							dictionary.set_Item(groupId, item);
 						}
@@ -180,7 +180,7 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 			{
 				if (dictionary2.ContainsKey(groupId2))
 				{
-					if (dictionary2.TryGetValue(groupId2, out var value2) && value2._0024GBe() > configDataMissionInfo.ID)
+					if (dictionary2.TryGetValue(groupId2, out var value2) && value2._0024SHe() > configDataMissionInfo.ID)
 					{
 						dictionary2.set_Item(groupId2, item);
 					}
@@ -233,12 +233,12 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 			{
 				continue;
 			}
-			if (projectUPlayerContext.GamePlayer._0024ZRD(item))
+			if (projectUPlayerContext.GamePlayer._0024rxD(item))
 			{
 				_1.Add(configDataMissionInfo);
 				continue;
 			}
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(item);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(item);
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
 				_1.Add(iLBGamePlayerProcessingMissionBase);
@@ -246,15 +246,15 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 		}
 		_1.Sort((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2, ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase3) =>
 		{
-			int num = (iLBGamePlayerProcessingMissionBase2._0024hBe() ? 1 : 0);
-			int num2 = (iLBGamePlayerProcessingMissionBase3._0024hBe() ? 1 : 0);
-			return (num2 - num != 0) ? (num2 - num) : (iLBGamePlayerProcessingMissionBase2._0024FBe().SortId - iLBGamePlayerProcessingMissionBase3._0024FBe().SortId);
+			int num = (iLBGamePlayerProcessingMissionBase2._0024tHe() ? 1 : 0);
+			int num2 = (iLBGamePlayerProcessingMissionBase3._0024tHe() ? 1 : 0);
+			return (num2 - num != 0) ? (num2 - num) : (iLBGamePlayerProcessingMissionBase2._0024RHe().SortId - iLBGamePlayerProcessingMissionBase3._0024RHe().SortId);
 		});
 	}
 
 	private static int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		return _1._0024FBe().SortId - _1._0024FBe().SortId;
+		return _1._0024RHe().SortId - _1._0024RHe().SortId;
 	}
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
@@ -311,7 +311,7 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 		List<string> list = new List<string>();
 		foreach (ILBGamePlayerProcessingMissionBase processingMission in m_processingMissions)
 		{
-			GetMissionRewardIconPath(processingMission._0024GBe(), list);
+			GetMissionRewardIconPath(processingMission._0024SHe(), list);
 		}
 		foreach (ConfigDataMissionInfo completedMission in m_completedMissionList)
 		{
@@ -334,7 +334,7 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 		else
 		{
 			GetMissionList(m_missionIds, ref m_processingMissions, ref m_completedMissionList);
-			m_missionType = ((m_processingMissions.Count > 0) ? m_processingMissions.get_Item(0)._0024FBe().MissionType : ((m_completedMissionList.Count > 0) ? m_completedMissionList.get_Item(0).MissionType : MissionType.MissionType_None));
+			m_missionType = ((m_processingMissions.Count > 0) ? m_processingMissions.get_Item(0)._0024RHe().MissionType : ((m_completedMissionList.Count > 0) ? m_completedMissionList.get_Item(0).MissionType : MissionType.MissionType_None));
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
@@ -378,10 +378,10 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(_1);
-		if (projectUPlayerContext.GamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
+		if (projectUPlayerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
 				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(_1);
 				missionCompletedConfirmReqNetTask2.EventOnStop += (Task task) =>
@@ -431,7 +431,7 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 			{
 				list.Add(UIUtility.ConvertBagItemToRewardItem(reward, RewardItemWithTagUIController.ERewardState.None));
 			}
-			if (GameStaticVar.gamePlayer._0024KeD())
+			if (GameStaticVar.gamePlayer._0024jjD())
 			{
 				foreach (BagItem noviceSpeedReward in missionCompletedAllConfirmReqNetTask.NoviceSpeedRewards)
 				{
@@ -469,9 +469,9 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(projectUPlayerContext.GamePlayer._0024bSD(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe()), out var _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(projectUPlayerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
 				ShowRewardUITask.StartUITask(_2);
 			}
 		}
@@ -514,7 +514,7 @@ public class CommonActivityAchievementUITask(string _1) : UITask(_1)
 
 	private void GetMissionRewardIconPath(int _1, List<string> _1)
 	{
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(GameStaticVar.gamePlayer._0024bSD(_1));
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(GameStaticVar.gamePlayer._0024SXD(_1));
 		if (configDataDropGroupInfo == null)
 		{
 			return;

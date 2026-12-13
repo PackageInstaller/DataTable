@@ -154,12 +154,12 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 	public void OnLeaveBtnCb(UIControllerBase _1)
 	{
 		PauseTask();
-		Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 	}
 
 	private void MainCtrlOnEventOnEnter(IPointEvent _1)
 	{
-		WorldWayPointEventInfo eventInfo = _1._0024vfE();
+		WorldWayPointEventInfo eventInfo = _1._0024LME();
 		if (eventInfo.EventId != 0)
 		{
 			WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(eventInfo.EventId, null);
@@ -187,7 +187,7 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1.EventId);
 		int targentWayPoint = configDataWayPointEventInfo.FuncTypeParam;
 		Debug.LogWarning("StartWayPointNetTaskm:   ", _1.EventId, "   wayPointId us  ", targentWayPoint);
-		Singleton<HappeningManager>.Instance.StartWayPointEventStartNetTask(m_pointNode._0024aFE().m_id, _1.EventId, 0, delegate
+		Singleton<HappeningManager>.Instance.StartWayPointEventStartNetTask(m_pointNode._0024QME().m_id, _1.EventId, 0, delegate
 		{
 			if (WorldMapTask.Instance() != null)
 			{
@@ -202,7 +202,7 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 	private void TransferWayPoint(int _1, int _1)
 	{
 		int funcTypeParam = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1).FuncTypeParam;
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(funcTypeParam);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(funcTypeParam);
 		if (wayPointInfo != null)
 		{
 			WorldMapTask.Instance().OnWayPointClick(wayPointInfo);
@@ -215,7 +215,7 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 
 	private void MoveToPre()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 	}
 
 	private void InintFromIntent(UIIntentCustom _1)

@@ -74,8 +74,8 @@ public class AccessoryDescUIController : UIControllerBase
 			return;
 		}
 		m_itemCtrl.SetItemInfo(ItemType.ItemType_EnchantmentScroll, _1.m_itemId, "", _1: false);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.DescStrKey);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
 		if (configDataEnchantmentScrollInfo.Careers.Count > m_iconGroup.childCount)
 		{
 			m_equipGroup.SetToUIStateExtra("All");

@@ -138,7 +138,7 @@ public sealed class ConfigDataRiftUnrealSeaChapterInfo : IMessage<ConfigDataRift
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ScenarioStrKey
@@ -153,7 +153,7 @@ public sealed class ConfigDataRiftUnrealSeaChapterInfo : IMessage<ConfigDataRift
 		}
 	}
 
-	public string Scenario => ConfigDataUtils._0024kGb(ScenarioStrKey);
+	public string Scenario => ConfigDataUtils._0024MGb(ScenarioStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRiftUnrealSeaChapterInfo()

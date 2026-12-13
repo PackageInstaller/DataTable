@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class ResourceDataContainerBase : IResourceDataContainerBase
 {
-	private ResourceDataSectionBase _0024iPb;
+	private ResourceDataSectionBase _0024ESb;
 
-	public virtual void _0024yZd(ResourceDataSectionBase _1)
+	public virtual void _0024VED(ResourceDataSectionBase _1)
 	{
-		_0024iPb = _1;
+		_0024ESb = _1;
 	}
 
-	public void _0024Rye(int _1, DateTime _1)
+	public void _0024afE(int _1, DateTime _1)
 	{
-		_0024iPb._0024urc(_1, _1);
+		_0024ESb._0024pVc(_1, _1);
 	}
 
-	public void _0024sye(int _1)
+	public void _0024AfE(int _1)
 	{
-		_0024iPb._0024Urc(_1);
+		_0024ESb._0024PVc(_1);
 	}
 
-	public MonthCard _0024Sye(int _1)
+	public MonthCard _0024bfE(int _1)
 	{
-		return _0024iPb._0024vrc(_1);
+		return _0024ESb._0024qVc(_1);
 	}
 
-	public List<MonthCard> _0024tye()
+	public List<MonthCard> _0024BfE()
 	{
-		return _0024iPb._0024Vrc();
+		return _0024ESb._0024QVc();
 	}
 
-	public IEnumerable<MonthCard> _0024Tye(DateTime _1)
+	public IEnumerable<MonthCard> _0024cfE(DateTime _1)
 	{
-		return _0024iPb._0024wrc(_1);
+		return _0024ESb._0024rVc(_1);
 	}
 }

@@ -116,7 +116,7 @@ public class JiuRuTowerSubLevelUITask(string _1) : JiuRuTowerLevelDescBaseUITask
 			m_subLevelIdList = m_curLevelInfo.SubLevelList;
 		}
 		m_characterIdList.Clear();
-		Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024PvD();
+		Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024hAe();
 		JiuruTowerFormationInfo value = null;
 		dictionary.TryGetValue(m_subLevelId, out value);
 		if (value != null)

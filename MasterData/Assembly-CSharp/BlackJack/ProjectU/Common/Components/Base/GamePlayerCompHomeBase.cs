@@ -38,45 +38,45 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 	protected FlowerPoolHomeBuilding m_flowerBuilding;
 
 	[CompilerGenerated]
-	private Action<IEnumerable<int>> _0024Okb;
+	private Action<IEnumerable<int>> _0024qmb;
 
 	[CompilerGenerated]
-	private Action<IEnumerable<BagItem>> _0024pkb;
+	private Action<IEnumerable<BagItem>> _0024Qmb;
 
 	[CompilerGenerated]
-	private Action<int> _0024Pkb;
+	private Action<int> _0024rmb;
 
 	[CompilerGenerated]
-	private Action<HomeTravelEventTextProcess> _0024qkb;
+	private Action<HomeTravelEventTextProcess> _0024Rmb;
 
 	[CompilerGenerated]
-	private Action<int> _0024Qkb;
+	private Action<int> _0024smb;
 
 	public event Action<IEnumerable<int>> EventOnHomeSceneObjectGiftRefresh
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<IEnumerable<int>> action = _0024Okb;
+			Action<IEnumerable<int>> action = _0024qmb;
 			Action<IEnumerable<int>> action2;
 			do
 			{
 				action2 = action;
 				Action<IEnumerable<int>> value2 = (Action<IEnumerable<int>>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Okb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024qmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<IEnumerable<int>> action = _0024Okb;
+			Action<IEnumerable<int>> action = _0024qmb;
 			Action<IEnumerable<int>> action2;
 			do
 			{
 				action2 = action;
 				Action<IEnumerable<int>> value2 = (Action<IEnumerable<int>>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Okb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024qmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -87,26 +87,26 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		[CompilerGenerated]
 		add
 		{
-			Action<IEnumerable<BagItem>> action = _0024pkb;
+			Action<IEnumerable<BagItem>> action = _0024Qmb;
 			Action<IEnumerable<BagItem>> action2;
 			do
 			{
 				action2 = action;
 				Action<IEnumerable<BagItem>> value2 = (Action<IEnumerable<BagItem>>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024pkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Qmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<IEnumerable<BagItem>> action = _0024pkb;
+			Action<IEnumerable<BagItem>> action = _0024Qmb;
 			Action<IEnumerable<BagItem>> action2;
 			do
 			{
 				action2 = action;
 				Action<IEnumerable<BagItem>> value2 = (Action<IEnumerable<BagItem>>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024pkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Qmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -117,26 +117,26 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024Pkb;
+			Action<int> action = _0024rmb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Pkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024rmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024Pkb;
+			Action<int> action = _0024rmb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Pkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024rmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -147,26 +147,26 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		[CompilerGenerated]
 		add
 		{
-			Action<HomeTravelEventTextProcess> action = _0024qkb;
+			Action<HomeTravelEventTextProcess> action = _0024Rmb;
 			Action<HomeTravelEventTextProcess> action2;
 			do
 			{
 				action2 = action;
 				Action<HomeTravelEventTextProcess> value2 = (Action<HomeTravelEventTextProcess>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024qkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Rmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<HomeTravelEventTextProcess> action = _0024qkb;
+			Action<HomeTravelEventTextProcess> action = _0024Rmb;
 			Action<HomeTravelEventTextProcess> action2;
 			do
 			{
 				action2 = action;
 				Action<HomeTravelEventTextProcess> value2 = (Action<HomeTravelEventTextProcess>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024qkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Rmb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -177,26 +177,26 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024Qkb;
+			Action<int> action = _0024smb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Qkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024smb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024Qkb;
+			Action<int> action = _0024smb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Qkb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024smb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -213,41 +213,41 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024ULd();
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compEventPipeBase._0024ZMD(this);
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
-		m_compResourceBase = _0024kPB()._0024ikD<IGamePlayerCompResourceBase>("Resource");
-		m_random = m_compBasicCtxBase._0024yDD();
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
-		_0024kPB()._0024hkD(this);
-		_0024FxB();
-		m_flowerBuilding = _0024HVD<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
-		_0024UxB();
-		_0024kxB();
-		_0024GxB();
+		m_dcBase = _0024fQB()._0024Xqd();
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compEventPipeBase._0024PsD(this);
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
+		m_compResourceBase = _0024fQB()._0024ypD<IGamePlayerCompResourceBase>("Resource");
+		m_random = m_compBasicCtxBase._0024WID();
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		_0024fQB()._0024xpD(this);
+		_0024FyB();
+		m_flowerBuilding = _0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		_0024UyB();
+		_0024kyB();
+		_0024GyB();
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		_0024Mae();
+		_0024Jge();
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
-		_0024vxB();
+		base._0024DUd(_1);
+		_0024vyB();
 	}
 
 	public override string GetName()
@@ -257,7 +257,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -269,13 +269,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 	{
 		if (_1.m_eventId == GameEventIdDefine.CharacterAdd && _1 is GameEventDefault gameEventDefault)
 		{
-			_0024uae(gameEventDefault.m_p1);
+			_0024rge(gameEventDefault.m_p1);
 		}
 	}
 
-	public T _0024HVD<T>(HomeBuildingType _1) where T : class, IHomeBuilding
+	public T _0024zAe<T>(HomeBuildingType _1) where T : class, IHomeBuilding
 	{
-		foreach (HomeBuilding item in m_dcBase._0024Gue())
+		foreach (HomeBuilding item in m_dcBase._0024AAE())
 		{
 			if (item.GetBuildingType() == _1)
 			{
@@ -285,15 +285,15 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return null;
 	}
 
-	public T _0024iVD<T>(int _1) where T : class, IHomeBuilding
+	public T _0024ZAe<T>(int _1) where T : class, IHomeBuilding
 	{
-		return m_dcBase._0024hue(_1) as T;
+		return m_dcBase._0024bAE(_1) as T;
 	}
 
-	public bool _0024IVD(int _1, out int _1)
+	public bool _0024abe(int _1, out int _1)
 	{
 		_1 = 0;
-		HomeBuilding homeBuilding = _0024iVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = _0024ZAe<HomeBuilding>(_1);
 		if (homeBuilding == null)
 		{
 			_1 = 10700;
@@ -310,12 +310,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			return false;
 		}
 		ConfigDataHomeBuildingLevelInfo levelConfInfo = homeBuilding.GetConfig().GetLevelConfInfo(homeBuilding.Level);
-		if (!m_compConditionBase._0024kkD(levelConfInfo.Conditions, out _1))
+		if (!m_compConditionBase._0024aPD(levelConfInfo.Conditions, out _1))
 		{
 			_1 = 10704;
 			return false;
 		}
-		if (!m_compBagBase._0024ucD(levelConfInfo.Materials))
+		if (!m_compBagBase._0024ShD(levelConfInfo.Materials))
 		{
 			_1 = 10705;
 			return false;
@@ -323,27 +323,27 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024jVD(int _1)
+	public void _0024Abe(int _1)
 	{
-		HomeBuilding homeBuilding = _0024iVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = _0024ZAe<HomeBuilding>(_1);
 		if (homeBuilding != null)
 		{
 			ConfigDataHomeBuildingLevelInfo levelConfInfo = homeBuilding.GetConfig().GetLevelConfInfo(homeBuilding.Level);
 			string text = $"{_1}_{homeBuilding.GetLevel()}";
-			m_compBagBase._0024rcD(levelConfInfo.Materials, GameFunctionType.GameFunctionType_HomeBuildingUpgrade, text);
-			DateTime dateTime = m_compBasicCtxBase._0024Jpd().AddSeconds(levelConfInfo.NeedTime);
-			m_dcBase._0024Hue(_1, dateTime);
-			_0024lPB("GamePlayerCompHomeBase building up start. buildingId:{0} currLevel:{1} endTime:{2}", _1, homeBuilding.GetLevel(), dateTime);
+			m_compBagBase._0024PhD(levelConfInfo.Materials, GameFunctionType.GameFunctionType_HomeBuildingUpgrade, text);
+			DateTime dateTime = m_compBasicCtxBase._0024NTd().AddSeconds(levelConfInfo.NeedTime);
+			m_dcBase._0024BAE(_1, dateTime);
+			_0024gQB("GamePlayerCompHomeBase building up start. buildingId:{0} currLevel:{1} endTime:{2}", _1, homeBuilding.GetLevel(), dateTime);
 			int level = homeBuilding.GetLevel();
 			m_operateLog.OutputHomeBuildingUpgradeOperateLog(_1, 1, dateTime.Ticks.ToString(), level, level + 1);
 			m_operateLog.OutputWebActivityOperateLog("home", WebActivityEventId.WebActivityEventId_HomeBuildingUpgrade);
 		}
 	}
 
-	public bool _0024JVD(int _1, out int _1)
+	public bool _0024bbe(int _1, out int _1)
 	{
 		_1 = 0;
-		IHomeBuilding homeBuilding = _0024iVD<IHomeBuilding>(_1);
+		IHomeBuilding homeBuilding = _0024ZAe<IHomeBuilding>(_1);
 		if (homeBuilding == null)
 		{
 			_1 = 10700;
@@ -354,40 +354,40 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10706;
 			return false;
 		}
-		if (!homeBuilding.IsLevelUpTimeEnd(m_compBasicCtxBase._0024Jpd()))
+		if (!homeBuilding.IsLevelUpTimeEnd(m_compBasicCtxBase._0024NTd()))
 		{
 			_1 = 10707;
 			return false;
 		}
 		DateTime levelUpEndTime = homeBuilding.GetLevelUpEndTime();
 		int level = homeBuilding.GetLevel();
-		m_dcBase._0024iue(_1);
-		_0024lPB("GamePlayerCompHomeBase building up end. buildingId:{0} currLevel:{1} endTime:{2}", _1, homeBuilding.GetLevel(), levelUpEndTime);
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.HomeBuildingUpgrade));
+		m_dcBase._0024cAE(_1);
+		_0024gQB("GamePlayerCompHomeBase building up end. buildingId:{0} currLevel:{1} endTime:{2}", _1, homeBuilding.GetLevel(), levelUpEndTime);
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.HomeBuildingUpgrade));
 		if (homeBuilding.GetBuildingType() == HomeBuildingType.HomeBuildingType_Store)
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.HomeStoreLevelUpgrade));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.HomeStoreLevelUpgrade));
 		}
-		_0024CxB(_1);
+		_0024CyB(_1);
 		m_operateLog.OutputHomeBuildingUpgradeOperateLog(_1, 2, levelUpEndTime.Ticks.ToString(), level, homeBuilding.GetLevel());
 		return true;
 	}
 
-	public void _0024CxB(int _1)
+	public void _0024CyB(int _1)
 	{
-		IHomeBuilding homeBuilding = _0024iVD<IHomeBuilding>(_1);
+		IHomeBuilding homeBuilding = _0024ZAe<IHomeBuilding>(_1);
 		int level = homeBuilding.GetLevel();
 		if (homeBuilding.GetBuildingType() == HomeBuildingType.HomeBuildingType_Cook)
 		{
-			_0024SSd(level);
+			_0024xxd(level);
 		}
-		_0024jxB();
-		_0024JxB(_1);
+		_0024jyB();
+		_0024JyB(_1);
 	}
 
-	public bool _0024kVD(int _1, out int _1)
+	public bool _0024Bbe(int _1, out int _1)
 	{
-		HomeBuilding homeBuilding = _0024iVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = _0024ZAe<HomeBuilding>(_1);
 		if (homeBuilding == null)
 		{
 			_1 = 10700;
@@ -398,7 +398,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10706;
 			return false;
 		}
-		if (homeBuilding.IsLevelUpTimeEnd(m_compBasicCtxBase._0024Jpd()))
+		if (homeBuilding.IsLevelUpTimeEnd(m_compBasicCtxBase._0024NTd()))
 		{
 			_1 = 10709;
 			return false;
@@ -407,24 +407,24 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024KVD(int _1)
+	public void _0024cbe(int _1)
 	{
-		m_dcBase._0024Iue(_1);
+		m_dcBase._0024CAE(_1);
 	}
 
-	public HomeSceneCustsomizeObjectInfo _0024lVD(HomeSceneCustsomizePosType _1)
+	public HomeSceneCustsomizeObjectInfo _0024Cbe(HomeSceneCustsomizePosType _1)
 	{
-		return m_dcBase._0024lue(_1);
+		return m_dcBase._0024fAE(_1);
 	}
 
-	public IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> _0024LVD()
+	public IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> _0024dbe()
 	{
-		return m_dcBase._0024Lue();
+		return m_dcBase._0024FAE();
 	}
 
-	public HomeSceneCustsomizeObjectInfo _0024dxB(Func<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo, bool> _1)
+	public HomeSceneCustsomizeObjectInfo _0024dyB(Func<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo, bool> _1)
 	{
-		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in m_dcBase._0024Lue())
+		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in m_dcBase._0024FAE())
 		{
 			if (_1(item.Key, item.Value))
 			{
@@ -434,9 +434,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return null;
 	}
 
-	public HomeSceneCustsomizePosType? _0024DxB(HomeSceneCustsomizeObjectType _1, long _1)
+	public HomeSceneCustsomizePosType? _0024DyB(HomeSceneCustsomizeObjectType _1, long _1)
 	{
-		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in m_dcBase._0024Lue())
+		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in m_dcBase._0024FAE())
 		{
 			if (item.Value.CustomizeObjectType == _1 && item.Value.CustomizeObjectId == _1)
 			{
@@ -446,7 +446,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return null;
 	}
 
-	public bool _0024mVD(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectType _1, long _1, out int _1)
+	public bool _0024Dbe(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectType _1, long _1, out int _1)
 	{
 		_1 = 0;
 		if (!Enum.IsDefined(typeof(HomeSceneCustsomizePosType), _1))
@@ -470,8 +470,8 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10804;
 			return false;
 		}
-		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024lVD(_1);
-		HomeSceneCustsomizePosType? homeSceneCustsomizePosType = _0024DxB(_1, _1);
+		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024Cbe(_1);
+		HomeSceneCustsomizePosType? homeSceneCustsomizePosType = _0024DyB(_1, _1);
 		if (homeSceneCustsomizePosType.HasValue)
 		{
 			HomeSceneCustsomizePosType value = homeSceneCustsomizePosType.Value;
@@ -496,12 +496,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			switch (_1)
 			{
 			case HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character:
-				if (m_compCharacterBase._0024ahD((int)_1) == null)
+				if (m_compCharacterBase._0024qmD((int)_1) == null)
 				{
 					_1 = 10801;
 					return false;
 				}
-				if (_0024dxB((HomeSceneCustsomizePosType homeSceneCustsomizePosType2, HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2) =>
+				if (_0024dyB((HomeSceneCustsomizePosType homeSceneCustsomizePosType2, HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2) =>
 				{
 					if (homeSceneCustsomizeObjectInfo2.CustomizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter)
 					{
@@ -528,18 +528,18 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 					return false;
 				}
 				int ownerCharId = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(num).OwnerCharId;
-				IStaticActor staticActor = m_compCharacterBase._0024ahD(ownerCharId);
+				IStaticActor staticActor = m_compCharacterBase._0024qmD(ownerCharId);
 				if (staticActor == null)
 				{
 					_1 = 3200;
 					return false;
 				}
-				if (!staticActor._0024jGd().Contains(num))
+				if (!staticActor._0024Lld().Contains(num))
 				{
 					_1 = 3227;
 					return false;
 				}
-				if (_0024dxB((HomeSceneCustsomizePosType homeSceneCustsomizePosType2, HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2) =>
+				if (_0024dyB((HomeSceneCustsomizePosType homeSceneCustsomizePosType2, HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2) =>
 				{
 					if (homeSceneCustsomizePosType2 != _1 && homeSceneCustsomizeObjectInfo2.CustomizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter)
 					{
@@ -555,7 +555,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 					_1 = 10806;
 					return false;
 				}
-				if (_0024dxB((HomeSceneCustsomizePosType homeSceneCustsomizePosType2, HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2) => (homeSceneCustsomizeObjectInfo2.CustomizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character && (int)homeSceneCustsomizeObjectInfo2.CustomizeObjectId == ownerCharId) ? true : false) != null)
+				if (_0024dyB((HomeSceneCustsomizePosType homeSceneCustsomizePosType2, HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2) => (homeSceneCustsomizeObjectInfo2.CustomizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character && (int)homeSceneCustsomizeObjectInfo2.CustomizeObjectId == ownerCharId) ? true : false) != null)
 				{
 					_1 = 10807;
 					return false;
@@ -564,7 +564,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			}
 			default:
 			{
-				InstanceBagItem instanceBagItem = m_compBagBase._0024lcD<InstanceBagItem>(_1);
+				InstanceBagItem instanceBagItem = m_compBagBase._0024JhD<InstanceBagItem>(_1);
 				if (instanceBagItem == null)
 				{
 					_1 = 10801;
@@ -583,7 +583,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 				}
 				if (configDataHomeSceneCustsomizeObjectInfo.ObjectType != _1)
 				{
-					_0024MPB("item objectType not match,{0} {1}", configDataHomeSceneCustsomizeObjectInfo.ObjectType, _1);
+					_0024HQB("item objectType not match,{0} {1}", configDataHomeSceneCustsomizeObjectInfo.ObjectType, _1);
 					_1 = -33;
 					return false;
 				}
@@ -594,34 +594,34 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024MVD(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectType _1, long _1, out int _1)
+	public bool _0024ebe(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectType _1, long _1, out int _1)
 	{
-		if (!_0024mVD(_1, _1, _1, out _1))
+		if (!_0024Dbe(_1, _1, _1, out _1))
 		{
 			return false;
 		}
-		HomeSceneCustsomizePosType? homeSceneCustsomizePosType = _0024DxB(_1, _1);
+		HomeSceneCustsomizePosType? homeSceneCustsomizePosType = _0024DyB(_1, _1);
 		if (homeSceneCustsomizePosType.HasValue)
 		{
 			HomeSceneCustsomizePosType value = homeSceneCustsomizePosType.Value;
-			HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024lVD(value);
-			_0024ExB(value);
-			HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2 = _0024lVD(_1);
+			HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024Cbe(value);
+			_0024EyB(value);
+			HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo2 = _0024Cbe(_1);
 			if (homeSceneCustsomizeObjectInfo2 != null)
 			{
-				_0024ExB(_1);
+				_0024EyB(_1);
 			}
-			_0024exB(_1, homeSceneCustsomizeObjectInfo);
+			_0024eyB(_1, homeSceneCustsomizeObjectInfo);
 			if (homeSceneCustsomizeObjectInfo2 != null)
 			{
-				_0024exB(value, homeSceneCustsomizeObjectInfo2);
+				_0024eyB(value, homeSceneCustsomizeObjectInfo2);
 			}
 		}
 		else
 		{
-			if (_0024lVD(_1) != null)
+			if (_0024Cbe(_1) != null)
 			{
-				_0024ExB(_1);
+				_0024EyB(_1);
 			}
 			HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo3 = new HomeSceneCustsomizeObjectInfo
 			{
@@ -629,16 +629,16 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 				CustomizeObjectId = _1,
 				HasGift = false
 			};
-			_0024exB(_1, homeSceneCustsomizeObjectInfo3);
+			_0024eyB(_1, homeSceneCustsomizeObjectInfo3);
 		}
 		return true;
 	}
 
-	private void _0024exB(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectInfo _1)
+	private void _0024eyB(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectInfo _1)
 	{
 		HomeSceneCustsomizeObjectType customizeObjectType = _1.CustomizeObjectType;
 		long customizeObjectId = _1.CustomizeObjectId;
-		m_dcBase._0024kue(_1, _1);
+		m_dcBase._0024eAE(_1, _1);
 		long? num = null;
 		int num2;
 		if (customizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character || customizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter)
@@ -647,13 +647,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		else
 		{
-			num2 = m_compBagBase._0024lcD<InstanceBagItem>(customizeObjectId)?.m_itemId ?? 0;
+			num2 = m_compBagBase._0024JhD<InstanceBagItem>(customizeObjectId)?.m_itemId ?? 0;
 			num = customizeObjectId;
 		}
 		m_operateLog.OutputHomeSceneOperateLog(_1, 1, customizeObjectType, num2, num);
 	}
 
-	public bool _0024nVD(HomeSceneCustsomizePosType _1, out int _1)
+	public bool _0024Ebe(HomeSceneCustsomizePosType _1, out int _1)
 	{
 		_1 = 0;
 		if (!Enum.IsDefined(typeof(HomeSceneCustsomizePosType), _1))
@@ -661,7 +661,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = -33;
 			return false;
 		}
-		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024lVD(_1);
+		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024Cbe(_1);
 		if (homeSceneCustsomizeObjectInfo == null)
 		{
 			_1 = 10800;
@@ -672,50 +672,50 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10809;
 			return false;
 		}
-		_0024ExB(_1);
+		_0024EyB(_1);
 		return true;
 	}
 
-	public void _0024NVD(IEnumerable<int> _1)
+	public void _0024fbe(IEnumerable<int> _1)
 	{
-		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in _0024LVD())
+		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in _0024dbe())
 		{
 			if (item.Value != null)
 			{
-				m_dcBase._0024mue(item.Key, _1: false);
+				m_dcBase._0024gAE(item.Key, _1: false);
 			}
 		}
 		foreach (int item2 in _1)
 		{
-			m_dcBase._0024mue((HomeSceneCustsomizePosType)item2, _1: true);
+			m_dcBase._0024gAE((HomeSceneCustsomizePosType)item2, _1: true);
 		}
-		if (_0024Okb != null)
+		if (_0024qmb != null)
 		{
-			_0024Okb(_1);
+			_0024qmb(_1);
 		}
 	}
 
-	public void _0024oVD(HomeSceneCustsomizePosType _1)
+	public void _0024Fbe(HomeSceneCustsomizePosType _1)
 	{
-		if (_0024lVD(_1) == null)
+		if (_0024Cbe(_1) == null)
 		{
-			_0024MPB("OnGetHomeSceneObjectGift failed, posType={0}", _1);
+			_0024HQB("OnGetHomeSceneObjectGift failed, posType={0}", _1);
 		}
 		else
 		{
-			m_dcBase._0024mue(_1, _1: false);
+			m_dcBase._0024gAE(_1, _1: false);
 		}
 	}
 
-	private void _0024ExB(HomeSceneCustsomizePosType _1)
+	private void _0024EyB(HomeSceneCustsomizePosType _1)
 	{
-		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024lVD(_1);
+		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = _0024Cbe(_1);
 		if (homeSceneCustsomizeObjectInfo == null)
 		{
-			_0024MPB("PutOffHomeSceneCustomizeObjectImpl failed, posType={0}", _1);
+			_0024HQB("PutOffHomeSceneCustomizeObjectImpl failed, posType={0}", _1);
 			return;
 		}
-		m_dcBase._0024Kue(_1);
+		m_dcBase._0024EAE(_1);
 		long? num = null;
 		int num2;
 		if (homeSceneCustsomizeObjectInfo.CustomizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character || homeSceneCustsomizeObjectInfo.CustomizeObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter)
@@ -724,13 +724,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		else
 		{
-			num2 = m_compBagBase._0024lcD<InstanceBagItem>(homeSceneCustsomizeObjectInfo.CustomizeObjectId)?.m_itemId ?? 0;
+			num2 = m_compBagBase._0024JhD<InstanceBagItem>(homeSceneCustsomizeObjectInfo.CustomizeObjectId)?.m_itemId ?? 0;
 			num = homeSceneCustsomizeObjectInfo.CustomizeObjectId;
 		}
 		m_operateLog.OutputHomeSceneOperateLog(_1, 0, homeSceneCustsomizeObjectInfo.CustomizeObjectType, num2, num);
 	}
 
-	public IEnumerable<int> _0024OVD()
+	public IEnumerable<int> _0024gbe()
 	{
 		foreach (KeyValuePair<int, ConfigDataMusicalSongInfo> item in ConfigDataLoader.Instance.GetAllConfigDataMusicalSongInfo())
 		{
@@ -739,14 +739,14 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				yield return key;
 			}
-			else if (m_dcBase._0024Nue().Contains(key))
+			else if (m_dcBase._0024HAE().Contains(key))
 			{
 				yield return key;
 			}
 		}
 	}
 
-	public IEnumerable<int> _0024pVD()
+	public IEnumerable<int> _0024Gbe()
 	{
 		foreach (KeyValuePair<int, ConfigDataBgmSongInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBgmSongInfo())
 		{
@@ -755,27 +755,27 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				yield return key;
 			}
-			else if (m_dcBase._0024Pue().Contains(key))
+			else if (m_dcBase._0024JAE().Contains(key))
 			{
 				yield return key;
 			}
 		}
 	}
 
-	public MusicGameSongInfo _0024PVD(int _1)
+	public MusicGameSongInfo _0024hbe(int _1)
 	{
-		return m_dcBase._0024nue(_1);
+		return m_dcBase._0024hAE(_1);
 	}
 
-	public void _0024qVD(MusicGameSongPlayResult _1)
+	public void _0024Hbe(MusicGameSongPlayResult _1)
 	{
 		int songId = _1.SongId;
-		int highestScore = m_dcBase._0024nue(songId).HighestScore;
-		m_dcBase._0024Mue(songId, _1.Score);
+		int highestScore = m_dcBase._0024hAE(songId).HighestScore;
+		m_dcBase._0024GAE(songId, _1.Score);
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.HomeMusicGameSongComplete, 1);
-		objectGameEvent._0024ZGb(0, _1);
-		m_compEventPipeBase._0024AnD(objectGameEvent);
-		int highestScore2 = m_dcBase._0024nue(songId).HighestScore;
+		objectGameEvent._0024chb(0, _1);
+		m_compEventPipeBase._0024QsD(objectGameEvent);
+		int highestScore2 = m_dcBase._0024hAE(songId).HighestScore;
 		ConfigDataMusicalSongInfo configDataMusicalSongInfo = ConfigDataLoader.Instance.GetConfigDataMusicalSongInfo(songId);
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		dictionary.Add("bgm: ", songId.ToString());
@@ -784,21 +784,21 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		m_operateLog.OutputWebActivityOperateLog("home", WebActivityEventId.WebActivityEventId_HomeMusicGame);
 	}
 
-	public int _0024QVD()
+	public int _0024ibe()
 	{
-		int num = m_dcBase._0024pue();
+		int num = m_dcBase._0024jAE();
 		if (num == 0)
 		{
-			num = _0024fxB();
+			num = _0024fyB();
 			if (num != 0)
 			{
-				m_dcBase._0024Oue(num);
+				m_dcBase._0024IAE(num);
 			}
 		}
 		return num;
 	}
 
-	private int _0024fxB()
+	private int _0024fyB()
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, ConfigDataBgmSongInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBgmSongInfo())
@@ -816,7 +816,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list.get_Item(0);
 	}
 
-	public bool _0024rVD(int _1, out int _1)
+	public bool _0024Ibe(int _1, out int _1)
 	{
 		_1 = 0;
 		if (ConfigDataLoader.Instance.GetConfigDataMusicalSongInfo(_1) == null)
@@ -824,24 +824,24 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = -33;
 			return false;
 		}
-		if (!_0024pVD().Contains(_1))
+		if (!_0024Gbe().Contains(_1))
 		{
 			_1 = 10820;
 			return false;
 		}
-		m_dcBase._0024Oue(_1);
+		m_dcBase._0024IAE(_1);
 		return true;
 	}
 
 	public IEnumerable<RectificationParam> GetRectificationParams()
 	{
 		List<RectificationParam>  = null;
-		foreach (HomeBuilding item in m_dcBase._0024Gue())
+		foreach (HomeBuilding item in m_dcBase._0024AAE())
 		{
 			IEnumerable<RectificationParam> rectificationParams = item.GetRectificationParams();
 			if (rectificationParams.Count() > 0)
 			{
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.AddRange(rectificationParams);
 			}
 		}
@@ -852,10 +852,10 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return ComponentConstDefine.Home.EmptyRectificationParams;
 	}
 
-	public void _0024Jae(int _1, int _1, out int _1)
+	public void _0024Gge(int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		IHomeBuilding homeBuilding = _0024HVD<IHomeBuilding>((HomeBuildingType)_1);
+		IHomeBuilding homeBuilding = _0024zAe<IHomeBuilding>((HomeBuildingType)_1);
 		if (homeBuilding == null)
 		{
 			_1 = 10700;
@@ -866,37 +866,37 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	public bool _0024kae(int _1)
+	public bool _0024hge(int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataMusicalSongInfo(_1) == null)
 		{
-			_0024MPB("AddUnlockMusicGameSongId failed, songId={0}", _1);
+			_0024HQB("AddUnlockMusicGameSongId failed, songId={0}", _1);
 			return false;
 		}
-		if (!m_dcBase._0024oue(_1))
+		if (!m_dcBase._0024iAE(_1))
 		{
 			return false;
 		}
-		_0024lPB("AddUnlockMusicGameSongId success, songId={0}", _1);
+		_0024gQB("AddUnlockMusicGameSongId success, songId={0}", _1);
 		return true;
 	}
 
-	public bool _0024Kae(int _1)
+	public bool _0024Hge(int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataBgmSongInfo(_1) == null)
 		{
-			_0024MPB("AddUnlockBgmSongId failed, songId={0}", _1);
+			_0024HQB("AddUnlockBgmSongId failed, songId={0}", _1);
 			return false;
 		}
-		if (!m_dcBase._0024que(_1))
+		if (!m_dcBase._0024kAE(_1))
 		{
 			return false;
 		}
-		_0024lPB("AddUnlockBgmSongId success, songId={0}", _1);
+		_0024gQB("AddUnlockBgmSongId success, songId={0}", _1);
 		return true;
 	}
 
-	public virtual bool _0024lae(int _1)
+	public virtual bool _0024ige(int _1)
 	{
 		ConfigDataBgmSongInfo configDataBgmSongInfo = ConfigDataLoader.Instance.GetConfigDataBgmSongInfo(_1);
 		if (configDataBgmSongInfo == null)
@@ -907,171 +907,171 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return true;
 		}
-		return m_dcBase._0024Pue().Contains(_1);
+		return m_dcBase._0024JAE().Contains(_1);
 	}
 
-	public void _0024Lae(int _1)
+	public void _0024Ige(int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataItemInfo(_1) == null)
 		{
-			_0024MPB("AddUnlockCookingRecipes failed, foodId={0}, config not found", _1);
+			_0024HQB("AddUnlockCookingRecipes failed, foodId={0}, config not found", _1);
 			return;
 		}
-		ICookingHomeBuilding cookingHomeBuilding = _0024HVD<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		ICookingHomeBuilding cookingHomeBuilding = _0024zAe<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		if (cookingHomeBuilding == null)
 		{
-			_0024lPB("AddUnlockCookingRecipes failed, building not found");
+			_0024gQB("AddUnlockCookingRecipes failed, building not found");
 			return;
 		}
 		cookingHomeBuilding.AddUnlockFood(_1);
-		_0024lPB("AddUnlockCookingRecipes success, foodId={0}", _1);
+		_0024gQB("AddUnlockCookingRecipes success, foodId={0}", _1);
 	}
 
-	private void _0024FxB()
+	private void _0024FyB()
 	{
-		if (_0024HVD<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool) == null)
+		if (_0024zAe<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool) == null)
 		{
-			_0024gxB<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool, Array.Empty<object>());
+			_0024gyB<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool, Array.Empty<object>());
 		}
-		ICookingHomeBuilding cookingHomeBuilding = _0024HVD<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		ICookingHomeBuilding cookingHomeBuilding = _0024zAe<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		if (cookingHomeBuilding == null)
 		{
-			_0024gxB<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook, Array.Empty<object>());
-			cookingHomeBuilding = _0024HVD<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
-			_0024SSd(cookingHomeBuilding.GetLevel());
+			_0024gyB<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook, Array.Empty<object>());
+			cookingHomeBuilding = _0024zAe<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+			_0024xxd(cookingHomeBuilding.GetLevel());
 		}
-		if (_0024HVD<IRegretHomeBuilding>(HomeBuildingType.HomeBuildingType_Regret) == null)
+		if (_0024zAe<IRegretHomeBuilding>(HomeBuildingType.HomeBuildingType_Regret) == null)
 		{
-			_0024gxB<RegretHomeBuilding>(HomeBuildingType.HomeBuildingType_Regret, Array.Empty<object>());
+			_0024gyB<RegretHomeBuilding>(HomeBuildingType.HomeBuildingType_Regret, Array.Empty<object>());
 		}
-		if (_0024HVD<ISecretsDailySweepHomeBuilding>(HomeBuildingType.HomeBuildingType_SecretsDailySweep) == null)
+		if (_0024zAe<ISecretsDailySweepHomeBuilding>(HomeBuildingType.HomeBuildingType_SecretsDailySweep) == null)
 		{
-			_0024gxB<SecretsDailySweepHomeBuilding>(HomeBuildingType.HomeBuildingType_SecretsDailySweep, Array.Empty<object>());
+			_0024gyB<SecretsDailySweepHomeBuilding>(HomeBuildingType.HomeBuildingType_SecretsDailySweep, Array.Empty<object>());
 		}
-		if (_0024HVD<IDelegateMissionHomeBuilding>(HomeBuildingType.HomeBuildingType_DelegateMission) == null)
+		if (_0024zAe<IDelegateMissionHomeBuilding>(HomeBuildingType.HomeBuildingType_DelegateMission) == null)
 		{
-			_0024gxB<DelegateMissionHomeBuilding>(HomeBuildingType.HomeBuildingType_DelegateMission, Array.Empty<object>());
+			_0024gyB<DelegateMissionHomeBuilding>(HomeBuildingType.HomeBuildingType_DelegateMission, Array.Empty<object>());
 		}
-		if (_0024HVD<IPrestigeHomeBuilding>(HomeBuildingType.HomeBuildingType_Prestige) == null)
+		if (_0024zAe<IPrestigeHomeBuilding>(HomeBuildingType.HomeBuildingType_Prestige) == null)
 		{
-			_0024gxB<PrestigeHomeBuilding>(HomeBuildingType.HomeBuildingType_Prestige, Array.Empty<object>());
+			_0024gyB<PrestigeHomeBuilding>(HomeBuildingType.HomeBuildingType_Prestige, Array.Empty<object>());
 		}
-		if (_0024HVD<IMountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain) == null)
+		if (_0024zAe<IMountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain) == null)
 		{
-			_0024gxB<MountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain, Array.Empty<object>());
+			_0024gyB<MountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain, Array.Empty<object>());
 		}
-		if (_0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel) == null)
+		if (_0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel) == null)
 		{
 			List<int> list = new List<int>();
-			foreach (CharacterInfo item in m_compCharacterBase._0024ChD())
+			foreach (CharacterInfo item in m_compCharacterBase._0024SmD())
 			{
 				list.Add(item.CharId);
 			}
-			_0024gxB<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel, new object[1] { list });
+			_0024gyB<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel, new object[1] { list });
 		}
-		if (_0024HVD<IStoreHomeBuilding>(HomeBuildingType.HomeBuildingType_Store) == null)
+		if (_0024zAe<IStoreHomeBuilding>(HomeBuildingType.HomeBuildingType_Store) == null)
 		{
-			_0024gxB<StoreHomeBuilding>(HomeBuildingType.HomeBuildingType_Store, Array.Empty<object>());
+			_0024gyB<StoreHomeBuilding>(HomeBuildingType.HomeBuildingType_Store, Array.Empty<object>());
 		}
-		if (_0024HVD<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant) == null)
+		if (_0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant) == null)
 		{
-			_0024gxB<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant, Array.Empty<object>());
+			_0024gyB<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant, Array.Empty<object>());
 		}
-		if (_0024HVD<IWareHouseHomeBuilding>(HomeBuildingType.HomeBuildingType_WareHouse) == null)
+		if (_0024zAe<IWareHouseHomeBuilding>(HomeBuildingType.HomeBuildingType_WareHouse) == null)
 		{
-			_0024gxB<WareHouseHomeBuilding>(HomeBuildingType.HomeBuildingType_WareHouse, Array.Empty<object>());
+			_0024gyB<WareHouseHomeBuilding>(HomeBuildingType.HomeBuildingType_WareHouse, Array.Empty<object>());
 		}
 	}
 
-	private void _0024gxB<T>(HomeBuildingType _1, params object[] _1) where T : HomeBuilding, new()
+	private void _0024gyB<T>(HomeBuildingType _1, params object[] _1) where T : HomeBuilding, new()
 	{
 		T val = new T();
 		val.InitFromConfig(_1, _1);
-		m_dcBase._0024gue(val);
-		_0024lPB("GamePlayerCOmpHomeBase InitBuilding add building, type = {0}", val.GetBuildingType());
+		m_dcBase._0024aAE(val);
+		_0024gQB("GamePlayerCOmpHomeBase InitBuilding add building, type = {0}", val.GetBuildingType());
 	}
 
-	private void _0024GxB()
+	private void _0024GyB()
 	{
 		m_compFuncOpenBase.EventGameFuncOpen += (GameFunctionType gameFunctionType) =>
 		{
-			_0024Mae();
+			_0024Jge();
 			if (gameFunctionType == GameFunctionType.GameFunctionType_HomeAuto)
 			{
-				_0024jxB();
+				_0024jyB();
 			}
-			_0024HxB();
+			_0024HyB();
 		};
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			_0024sxB();
-			_0024ixB();
+			_0024syB();
+			_0024iyB();
 		};
 	}
 
-	private void _0024hxB(GameFunctionType _1)
+	private void _0024hyB(GameFunctionType _1)
 	{
-		_0024Mae();
+		_0024Jge();
 		if (_1 == GameFunctionType.GameFunctionType_HomeAuto)
 		{
-			_0024jxB();
+			_0024jyB();
 		}
-		_0024HxB();
+		_0024HyB();
 	}
 
-	private void _0024HxB()
+	private void _0024HyB()
 	{
-		if (!m_compFuncOpenBase._0024LpD(GameFunctionType.GameFunctionType_Home))
+		if (!m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_Home))
 		{
 			return;
 		}
-		foreach (HomeBuilding item in m_dcBase._0024Gue())
+		foreach (HomeBuilding item in m_dcBase._0024AAE())
 		{
 			if (item.IsAutoLevelMax() && !item.IsBuildingLevelMax())
 			{
-				m_dcBase._0024Jue(item.GetId());
+				m_dcBase._0024DAE(item.GetId());
 			}
 		}
 	}
 
-	private void _0024ixB()
+	private void _0024iyB()
 	{
-		CookingHomeBuilding cookingHomeBuilding = _0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		CookingHomeBuilding cookingHomeBuilding = _0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		if (cookingHomeBuilding != null)
 		{
-			_0024lPB("OnHomeDailyCookingDeliciousLimitRefresh cookingBuilding Last Day cook DeliciousCount = {0}, the count will be reset at {1}", cookingHomeBuilding.GetDailyCookingDeliciousCount(), m_compBasicCtxBase._0024Jpd());
+			_0024gQB("OnHomeDailyCookingDeliciousLimitRefresh cookingBuilding Last Day cook DeliciousCount = {0}, the count will be reset at {1}", cookingHomeBuilding.GetDailyCookingDeliciousCount(), m_compBasicCtxBase._0024NTd());
 			cookingHomeBuilding.OnDailyCookingDeliciousLimitRefresh();
 		}
 	}
 
-	protected virtual void _0024mae()
+	protected virtual void _0024jge()
 	{
-		_0024sxB();
-		_0024ixB();
+		_0024syB();
+		_0024iyB();
 	}
 
-	protected virtual void _0024Mae()
+	protected virtual void _0024Jge()
 	{
 	}
 
-	protected void _0024IxB(IEnumerable<BagItem> _1)
+	protected void _0024IyB(IEnumerable<BagItem> _1)
 	{
-		if (_0024pkb != null)
+		if (_0024Qmb != null)
 		{
-			_0024pkb(_1);
+			_0024Qmb(_1);
 		}
 	}
 
-	public void _0024nae(int _1, int _1)
+	public void _0024kge(int _1, int _1)
 	{
 		List<HomeBuilding> list = new List<HomeBuilding>();
 		if (_1 == -1)
 		{
-			list.AddRange(m_dcBase._0024Gue());
+			list.AddRange(m_dcBase._0024AAE());
 		}
 		else
 		{
-			HomeBuilding homeBuilding = _0024iVD<HomeBuilding>(_1);
+			HomeBuilding homeBuilding = _0024ZAe<HomeBuilding>(_1);
 			if (homeBuilding == null)
 			{
 				return;
@@ -1085,12 +1085,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			int num2 = num - homeBuilding2.GetLevel();
 			if (num == 0)
 			{
-				m_dcBase._0024iue(_1);
-				m_compEventPipeBase._0024AnD((homeBuilding2.GetBuildingType() == HomeBuildingType.HomeBuildingType_Store) ? new GameEventDefault(GameEventIdDefine.HomeStoreLevelUpgrade) : new GameEventDefault(GameEventIdDefine.HomeBuildingUpgrade));
+				m_dcBase._0024cAE(_1);
+				m_compEventPipeBase._0024QsD((homeBuilding2.GetBuildingType() == HomeBuildingType.HomeBuildingType_Store) ? new GameEventDefault(GameEventIdDefine.HomeStoreLevelUpgrade) : new GameEventDefault(GameEventIdDefine.HomeBuildingUpgrade));
 				int level = homeBuilding2.GetLevel();
 				if (homeBuilding2.GetBuildingType() == HomeBuildingType.HomeBuildingType_Cook)
 				{
-					_0024SSd(level);
+					_0024xxd(level);
 				}
 			}
 			else if (num > 0 && num2 > 0)
@@ -1098,14 +1098,14 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 				for (int j = homeBuilding2.GetLevel(); j < num; j++)
 				{
 					int id = homeBuilding2.GetId();
-					m_dcBase._0024iue(id);
+					m_dcBase._0024cAE(id);
 					int level2 = homeBuilding2.GetLevel();
 					if (homeBuilding2.GetBuildingType() == HomeBuildingType.HomeBuildingType_Cook)
 					{
-						_0024SSd(level2);
+						_0024xxd(level2);
 					}
 				}
-				m_compEventPipeBase._0024AnD((homeBuilding2.GetBuildingType() == HomeBuildingType.HomeBuildingType_Store) ? new GameEventDefault(GameEventIdDefine.HomeStoreLevelUpgrade) : new GameEventDefault(GameEventIdDefine.HomeBuildingUpgrade));
+				m_compEventPipeBase._0024QsD((homeBuilding2.GetBuildingType() == HomeBuildingType.HomeBuildingType_Store) ? new GameEventDefault(GameEventIdDefine.HomeStoreLevelUpgrade) : new GameEventDefault(GameEventIdDefine.HomeBuildingUpgrade));
 			}
 			else if (num > 0 && num2 < 0)
 			{
@@ -1114,85 +1114,85 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	public void _0024Nae(int _1)
+	public void _0024Kge(int _1)
 	{
-		IHomeBuilding homeBuilding = _0024iVD<IHomeBuilding>(_1);
+		IHomeBuilding homeBuilding = _0024ZAe<IHomeBuilding>(_1);
 		if (homeBuilding != null && !homeBuilding.IsBuildingLevelMax())
 		{
-			m_dcBase._0024Hue(_1, m_compBasicCtxBase._0024Jpd());
+			m_dcBase._0024BAE(_1, m_compBasicCtxBase._0024NTd());
 		}
 	}
 
-	private void _0024jxB()
+	private void _0024jyB()
 	{
-		if (!_0024UVD() && m_compFuncOpenBase._0024LpD(GameFunctionType.GameFunctionType_HomeAuto))
+		if (!_0024mbe() && m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_HomeAuto))
 		{
-			PlantHomeBuilding plantHomeBuilding = _0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
-			TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+			PlantHomeBuilding plantHomeBuilding = _0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+			TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 			if (plantHomeBuilding.GetLevel() > 0 && travelHomeBuilding.GetLevel() > 0)
 			{
 				HomeAutoData homeAutoData = new HomeAutoData();
 				homeAutoData.IsAuto = false;
 				homeAutoData.StartTime = DateTime.MaxValue;
-				m_dcBase._0024sue(homeAutoData);
+				m_dcBase._0024mAE(homeAutoData);
 			}
 		}
 	}
 
-	private void _0024JxB(int _1)
+	private void _0024JyB(int _1)
 	{
-		IHomeBuilding homeBuilding = _0024iVD<IHomeBuilding>(_1);
+		IHomeBuilding homeBuilding = _0024ZAe<IHomeBuilding>(_1);
 		foreach (HomeBuildingFunctionInfo item in ConfigDataLoader.Instance.GetHomeBuildingFunctionInfosByLevel(homeBuilding.GetBuildingType(), homeBuilding.GetLevel()))
 		{
 			if (item.FuncType == HomeBuildingFuncType.HomeBuildingFuncType_UnlockAutoFood)
 			{
-				m_dcBase._0024tue(item.P1);
+				m_dcBase._0024nAE(item.P1);
 			}
 		}
 	}
 
-	private void _0024kxB()
+	private void _0024kyB()
 	{
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingLevelInfo())
 		{
 			foreach (HomeBuildingFunctionInfo function in item.Value.Functions)
 			{
-				if (function.FuncType == HomeBuildingFuncType.HomeBuildingFuncType_UnlockAutoFood && !m_dcBase._0024Tue().Contains(function.P1))
+				if (function.FuncType == HomeBuildingFuncType.HomeBuildingFuncType_UnlockAutoFood && !m_dcBase._0024NAE().Contains(function.P1))
 				{
 					int buildingId = item.Value.BuildingId;
 					int level = item.Value.Level;
-					IHomeBuilding homeBuilding = _0024iVD<IHomeBuilding>(buildingId);
+					IHomeBuilding homeBuilding = _0024ZAe<IHomeBuilding>(buildingId);
 					if (homeBuilding != null && homeBuilding.GetLevel() >= level)
 					{
-						m_dcBase._0024tue(function.P1);
+						m_dcBase._0024nAE(function.P1);
 					}
 				}
 			}
 		}
 	}
 
-	public bool _0024UVD()
+	public bool _0024mbe()
 	{
-		return m_dcBase._0024Rue() != null;
+		return m_dcBase._0024LAE() != null;
 	}
 
-	public bool _0024RVD(out int _1)
+	public bool _0024jbe(out int _1)
 	{
-		if (!_0024UVD())
+		if (!_0024mbe())
 		{
 			_1 = 14600;
 			return false;
 		}
-		if (m_dcBase._0024Rue().IsAuto)
+		if (m_dcBase._0024LAE().IsAuto)
 		{
 			_1 = 14601;
 			return false;
 		}
-		if (!_0024KxB(out _1))
+		if (!_0024KyB(out _1))
 		{
 			return false;
 		}
-		if (_0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetTravelInfos().Any())
+		if (_0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetTravelInfos().Any())
 		{
 			_1 = 14604;
 			return false;
@@ -1201,14 +1201,14 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024sVD(out int _1)
+	public bool _0024Jbe(out int _1)
 	{
-		if (!_0024UVD())
+		if (!_0024mbe())
 		{
 			_1 = 14600;
 			return false;
 		}
-		if (!m_dcBase._0024Rue().IsAuto)
+		if (!m_dcBase._0024LAE().IsAuto)
 		{
 			_1 = 14602;
 			return false;
@@ -1217,9 +1217,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	private bool _0024KxB(out int _1)
+	private bool _0024KyB(out int _1)
 	{
-		foreach (PlantInfo plant in _0024HVD<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetPlants())
+		foreach (PlantInfo plant in _0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetPlants())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(plant.SeedId).IsMutexWithAuto)
 			{
@@ -1231,19 +1231,19 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024SVD(int _1, List<HomeAutoTravelData> _1, out int _1)
+	public bool _0024kbe(int _1, List<HomeAutoTravelData> _1, out int _1)
 	{
-		if (!_0024UVD())
+		if (!_0024mbe())
 		{
 			_1 = 14600;
 			return false;
 		}
-		if (!m_dcBase._0024Rue().IsAuto)
+		if (!m_dcBase._0024LAE().IsAuto)
 		{
 			_1 = 14602;
 			return false;
 		}
-		if (_1 != 0 && !m_dcBase._0024Tue().Contains(_1))
+		if (_1 != 0 && !m_dcBase._0024NAE().Contains(_1))
 		{
 			_1 = 14605;
 			return false;
@@ -1251,7 +1251,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		HashSet<int> hashSet = new HashSet<int>();
 		foreach (HomeAutoTravelData item in _1)
 		{
-			if (!_0024wxB(item.CityId, item.CharacterIds, out _1))
+			if (!_0024wyB(item.CityId, item.CharacterIds, out _1))
 			{
 				return false;
 			}
@@ -1269,14 +1269,14 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024tVD(out int _1)
+	public bool _0024Kbe(out int _1)
 	{
-		if (!_0024UVD())
+		if (!_0024mbe())
 		{
 			_1 = 14600;
 			return false;
 		}
-		if (!m_dcBase._0024Rue().IsAuto)
+		if (!m_dcBase._0024LAE().IsAuto)
 		{
 			_1 = 14602;
 			return false;
@@ -1285,59 +1285,59 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public HomeAutoData _0024TVD()
+	public HomeAutoData _0024lbe()
 	{
-		return m_dcBase._0024Rue();
+		return m_dcBase._0024LAE();
 	}
 
-	protected void _0024lxB()
+	protected void _0024lyB()
 	{
-		HomeAutoData homeAutoData = m_dcBase._0024Rue();
+		HomeAutoData homeAutoData = m_dcBase._0024LAE();
 		homeAutoData.IsAuto = false;
 		homeAutoData.StartTime = DateTime.MaxValue;
-		m_dcBase._0024sue(homeAutoData);
+		m_dcBase._0024mAE(homeAutoData);
 	}
 
-	protected void _0024LxB(DateTime _1, int _1, List<HomeAutoTravelData> _1)
+	protected void _0024LyB(DateTime _1, int _1, List<HomeAutoTravelData> _1)
 	{
-		HomeAutoData homeAutoData = m_dcBase._0024Rue();
+		HomeAutoData homeAutoData = m_dcBase._0024LAE();
 		homeAutoData.StartTime = _1;
 		homeAutoData.FoodId = _1;
 		homeAutoData.TravelDatas.Clear();
 		homeAutoData.TravelDatas.AddRange(_1);
-		m_dcBase._0024sue(homeAutoData);
+		m_dcBase._0024mAE(homeAutoData);
 	}
 
-	protected void _0024mxB(DateTime _1)
+	protected void _0024myB(DateTime _1)
 	{
-		m_dcBase._0024Sue(_1);
+		m_dcBase._0024MAE(_1);
 	}
 
-	public List<int> _0024uVD()
+	public List<int> _0024Lbe()
 	{
-		return m_dcBase._0024Tue();
+		return m_dcBase._0024NAE();
 	}
 
-	public BagItem _0024MxB()
+	public BagItem _0024MyB()
 	{
-		HomeAutoData homeAutoData = m_dcBase._0024Rue();
-		return _0024nxB(homeAutoData.TravelDatas);
+		HomeAutoData homeAutoData = m_dcBase._0024LAE();
+		return _0024nyB(homeAutoData.TravelDatas);
 	}
 
-	public BagItem _0024nxB(List<HomeAutoTravelData> _1)
+	public BagItem _0024nyB(List<HomeAutoTravelData> _1)
 	{
-		int num = _0024NxB(_1)?.m_count ?? 0;
-		BagItem bagItem = _0024oxB();
+		int num = _0024NyB(_1)?.m_count ?? 0;
+		BagItem bagItem = _0024oyB();
 		return new BagItem(bagItem.m_type, bagItem.m_itemId, bagItem.m_count - num);
 	}
 
-	protected BagItem _0024NxB(List<HomeAutoTravelData> _1)
+	protected BagItem _0024NyB(List<HomeAutoTravelData> _1)
 	{
-		int num = _0024PxB();
+		int num = _0024PyB();
 		BagItem bagItem = null;
 		foreach (HomeAutoTravelData item in _1)
 		{
-			ItemInfo itemInfo = _0024twD(item.CityId, num, item.CharacterIds).FirstOrDefault();
+			ItemInfo itemInfo = _0024KBe(item.CityId, num, item.CharacterIds).FirstOrDefault();
 			if (itemInfo != null)
 			{
 				if (bagItem == null)
@@ -1353,15 +1353,15 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return bagItem;
 	}
 
-	protected BagItem _0024oxB()
+	protected BagItem _0024oyB()
 	{
-		return _0024OxB(_0024PxB());
+		return _0024OyB(_0024PyB());
 	}
 
-	protected BagItem _0024OxB(int _1)
+	protected BagItem _0024OyB(int _1)
 	{
-		int level = _0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetLevel();
-		int level2 = _0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetLevel();
+		int level = _0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetLevel();
+		int level2 = _0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetLevel();
 		int num = 0;
 		int num2 = 0;
 		ConfigDataHomeAutoProductFoodRate configDataHomeAutoProductFoodRate = null;
@@ -1389,34 +1389,34 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return new BagItem(itemInfo.ItemType, itemInfo.ItemId, (int)Math.Floor(d));
 	}
 
-	protected int _0024pxB()
+	protected int _0024pyB()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeAutoFullHours);
 	}
 
-	protected int _0024PxB()
+	protected int _0024PyB()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeAutoProductIntervalTime);
 	}
 
-	public void _0024oae(DateTime _1)
+	public void _0024lge(DateTime _1)
 	{
-		_0024mxB(_1);
-		HomeAutoData homeAutoData = _0024TVD();
+		_0024myB(_1);
+		HomeAutoData homeAutoData = _0024lbe();
 		if (homeAutoData == null)
 		{
 			return;
 		}
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		foreach (HomeAutoTravelData travelData in homeAutoData.TravelDatas)
 		{
 			travelHomeBuilding.GmSetTravelStartTime(travelData.CityId, _1);
 		}
 	}
 
-	public virtual bool _0024dwD(int _1, int _1, IEnumerable<int> _1, out int _1)
+	public virtual bool _0024Ube(int _1, int _1, IEnumerable<int> _1, out int _1)
 	{
-		if (!_0024QxB(_1, out _1, 1, _1))
+		if (!_0024QyB(_1, out _1, 1, _1))
 		{
 			return false;
 		}
@@ -1430,7 +1430,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			}
 			list.Add((HomeCookingSeasoningType)item);
 		}
-		CookingHomeBuilding cookingHomeBuilding = _0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		CookingHomeBuilding cookingHomeBuilding = _0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		if (list.Any() && !cookingHomeBuilding.IsSeasoningsUnlocked(list.Distinct().ToList()))
 		{
 			_1 = 10738;
@@ -1439,16 +1439,16 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public virtual void _0024DwD(int _1, int _1, out List<BagItem> _1, List<HomeCookingSeasoningType> _1)
+	public virtual void _0024vbe(int _1, int _1, out List<BagItem> _1, List<HomeCookingSeasoningType> _1)
 	{
-		_0024qxB(_1, out _1, _1, 1, _1: false, _1);
-		_0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).TryUpdateCorrectSelectSeasonings(_1, _1);
+		_0024qyB(_1, out _1, _1, 1, _1: false, _1);
+		_0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).TryUpdateCorrectSelectSeasonings(_1, _1);
 	}
 
-	public bool _0024ewD(int _1, int _1, out int _1)
+	public bool _0024Vbe(int _1, int _1, out int _1)
 	{
-		CookingHomeBuilding cookingHomeBuilding = _0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
-		if (!_0024QxB(_1, out _1, _1))
+		CookingHomeBuilding cookingHomeBuilding = _0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		if (!_0024QyB(_1, out _1, _1))
 		{
 			return false;
 		}
@@ -1468,43 +1468,43 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024EwD(int _1, int _1, out List<BagItem> _1)
+	public void _0024wbe(int _1, int _1, out List<BagItem> _1)
 	{
-		_0024qxB(_1, out _1, 0, _1, true);
+		_0024qyB(_1, out _1, 0, _1, true);
 	}
 
-	public int _0024fwD(int _1)
+	public int _0024Wbe(int _1)
 	{
-		return _0024kPB()._0024HkD(RectificationFunctionType.AddFoodConversionQuantity, _1);
+		return _0024fQB()._0024XpD(RectificationFunctionType.AddFoodConversionQuantity, _1);
 	}
 
-	public void _0024Oae(int _1, int _1)
+	public void _0024Lge(int _1, int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1) != null)
 		{
-			_0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook)?.AddFoodKnack(_1, _1);
+			_0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook)?.AddFoodKnack(_1, _1);
 		}
 	}
 
-	public void _0024pae(int _1, bool _1)
+	public void _0024mge(int _1, bool _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1) != null)
 		{
-			_0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook)?.SetUnlockedDeliciousStatus(_1, _1);
+			_0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook)?.SetUnlockedDeliciousStatus(_1, _1);
 		}
 	}
 
-	private void _0024qxB(int _1, out List<BagItem> _1, int _1 = 0, int _1 = 1, bool _1 = false, List<HomeCookingSeasoningType> _1 = null)
+	private void _0024qyB(int _1, out List<BagItem> _1, int _1 = 0, int _1 = 1, bool _1 = false, List<HomeCookingSeasoningType> _1 = null)
 	{
-		CookingHomeBuilding cookingHomeBuilding = _0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		CookingHomeBuilding cookingHomeBuilding = _0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		int baseFoodId = cookingHomeBuilding.GetBaseFoodId(_1);
 		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(baseFoodId);
 		int solidFoodId = configDataFoodInfo.SolidFoodId;
 		int num = (_1 ? configDataFoodInfo.NormalEnergyVal : cookingHomeBuilding.GetEnergyByChangeKnackVal(baseFoodId, _1));
-		num += _0024kPB()._0024HkD(RectificationFunctionType.AddFoodConversionQuantity, baseFoodId);
+		num += _0024fQB()._0024XpD(RectificationFunctionType.AddFoodConversionQuantity, baseFoodId);
 		num *= _1;
 		int resultFoodIdByMaterialFoodIdAndSeasonings = cookingHomeBuilding.GetResultFoodIdByMaterialFoodIdAndSeasonings(_1, _1);
-		_0024Pae(resultFoodIdByMaterialFoodIdAndSeasonings, _1, solidFoodId, num, out _1);
+		_0024Mge(resultFoodIdByMaterialFoodIdAndSeasonings, _1, solidFoodId, num, out _1);
 		bool flag = cookingHomeBuilding.IsDeliciousFood(resultFoodIdByMaterialFoodIdAndSeasonings);
 		if (flag && cookingHomeBuilding.CanCookDeliciousFood(_1))
 		{
@@ -1513,7 +1513,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		bool flag2 = !cookingHomeBuilding.IsPreciousUnlockedDelicious(baseFoodId) & flag;
 		if (flag2)
 		{
-			_0024lPB("new Unlock Delicious foodId = {0}", baseFoodId);
+			_0024gQB("new Unlock Delicious foodId = {0}", baseFoodId);
 			cookingHomeBuilding.SetUnlockedDeliciousStatus(baseFoodId, _1: true);
 		}
 		FoodInfo foodInfo = cookingHomeBuilding.GetFoodInfo(baseFoodId);
@@ -1534,13 +1534,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			cookingHomeBuilding.AddFoodKnack(baseFoodId, _1);
 		}
-		_0024lPB("CompletedCooking add foodId={0} foodKnack addValue={1} resultFoodId={2}", _1, _1, resultFoodIdByMaterialFoodIdAndSeasonings);
+		_0024gQB("CompletedCooking add foodId={0} foodKnack addValue={1} resultFoodId={2}", _1, _1, resultFoodIdByMaterialFoodIdAndSeasonings);
 		List<ItemInfo> list = new List<ItemInfo>();
 		for (int i = 0; i < _1; i++)
 		{
 			list.AddRange(configDataFoodInfo.Materials);
 		}
-		m_compBagBase._0024rcD(list, GameFunctionType.GameFunctionType_HomeCooking);
+		m_compBagBase._0024PhD(list, GameFunctionType.GameFunctionType_HomeCooking);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.HomeCookingComplete)
 		{
 			m_p1 = baseFoodId,
@@ -1550,13 +1550,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			m_p5 = (flag2 ? 1 : 0),
 			m_p6 = (flag3 ? 1 : 0)
 		};
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 		int foodKnackCount = cookingHomeBuilding.GetFoodKnackCount(baseFoodId);
 		m_operateLog.OutputHomeCookingOperateLog(cookingHomeBuilding.GetId(), cookingHomeBuilding.GetLevel(), _1, num, foodKnackCount - _1, _1, flag2);
 		m_operateLog.OutputWebActivityOperateLog("home", WebActivityEventId.WebActivityEventId_HomeCooking);
 	}
 
-	private bool _0024QxB(int _1, out int _1, int _1 = 1, int _1 = 0)
+	private bool _0024QyB(int _1, out int _1, int _1 = 1, int _1 = 0)
 	{
 		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
 		if (configDataFoodInfo == null)
@@ -1569,13 +1569,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10734;
 			return false;
 		}
-		CookingHomeBuilding cookingHomeBuilding = _0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		CookingHomeBuilding cookingHomeBuilding = _0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		if (cookingHomeBuilding == null)
 		{
 			_1 = 10700;
 			return false;
 		}
-		if (_1 <= 0 || _1 > _0024rxB())
+		if (_1 <= 0 || _1 > _0024ryB())
 		{
 			_1 = 10735;
 			return false;
@@ -1601,7 +1601,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			list.AddRange(configDataFoodInfo2.Materials);
 		}
-		if (!m_compBagBase._0024ucD(list))
+		if (!m_compBagBase._0024ShD(list))
 		{
 			_1 = 10733;
 			return false;
@@ -1615,23 +1615,23 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	private int _0024rxB()
+	private int _0024ryB()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CookingFoodCountLimit);
 	}
 
-	protected virtual void _0024Pae(int _1, int _1, int _1, int _1, out List<BagItem> _1)
+	protected virtual void _0024Mge(int _1, int _1, int _1, int _1, out List<BagItem> _1)
 	{
 		_1 = null;
 	}
 
-	protected virtual void _0024SSd(int _1)
+	protected virtual void _0024xxd(int _1)
 	{
 	}
 
-	protected bool _0024RxB()
+	protected bool _0024RyB()
 	{
-		foreach (HomeTravelCharacterInfo characterInfo in _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfos())
+		foreach (HomeTravelCharacterInfo characterInfo in _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfos())
 		{
 			if (characterInfo.DailyMission != 0)
 			{
@@ -1641,29 +1641,29 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return false;
 	}
 
-	protected void _0024sxB()
+	protected void _0024syB()
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		foreach (HomeTravelCharacterInfo characterInfo in travelHomeBuilding.GetCharacterInfos())
 		{
 			travelHomeBuilding.UpdateCharacterDailyReceivedGiftCount(characterInfo.CharacterId, 0);
 		}
 	}
 
-	public bool _0024vVD(int _1, out int _1)
+	public bool _0024Mbe(int _1, out int _1)
 	{
-		if (_0024txB())
+		if (_0024tyB())
 		{
 			_1 = 10881;
 			return false;
 		}
-		HomeTravelCharacterInfo characterInfo = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1);
 		if (characterInfo == null)
 		{
 			_1 = 3200;
 			return false;
 		}
-		_0024lPB("HomeRecoverItem characterId={0} missionId={1}", _1, characterInfo.DailyMission);
+		_0024gQB("HomeRecoverItem characterId={0} missionId={1}", _1, characterInfo.DailyMission);
 		ConfigDataHomeCharacterDailyMissionInfo configDataHomeCharacterDailyMissionInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterDailyMissionInfo(characterInfo.DailyMission);
 		if (configDataHomeCharacterDailyMissionInfo == null)
 		{
@@ -1685,33 +1685,33 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			return false;
 		}
 		ItemType itemType = configDataItemInfo.ItemType;
-		if (!m_compBagBase._0024ycD(itemType, p, p2))
+		if (!m_compBagBase._0024WhD(itemType, p, p2))
 		{
 			_1 = 3002;
 			return false;
 		}
 		string text = $"RecoverItem:{p}_{p2}";
-		m_compBagBase._0024ocD(itemType, p, p2, GameFunctionType.GameFunctionType_HomeReputation, text);
+		m_compBagBase._0024MhD(itemType, p, p2, GameFunctionType.GameFunctionType_HomeReputation, text);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.RecoverItem, _1, p, p2);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 		_1 = 0;
 		return true;
 	}
 
-	public int _0024VVD()
+	public int _0024nbe()
 	{
 		int num = 0;
-		foreach (HomeTravelCharacterInfo characterInfo in _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfos())
+		foreach (HomeTravelCharacterInfo characterInfo in _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfos())
 		{
 			if (characterInfo.DailyMission == 0)
 			{
 				continue;
 			}
-			IStaticActor staticActor = m_compCharacterBase._0024ahD(characterInfo.CharacterId);
+			IStaticActor staticActor = m_compCharacterBase._0024qmD(characterInfo.CharacterId);
 			if (staticActor != null)
 			{
-				ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024Hgd(characterInfo.DailyMission);
-				if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024cgd() && iLBStaticActorProcessingAchievement._0024Cgd())
+				ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024kKd(characterInfo.DailyMission);
+				if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024EKd() && iLBStaticActorProcessingAchievement._0024fKd())
 				{
 					num++;
 				}
@@ -1720,15 +1720,15 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return num;
 	}
 
-	public bool _0024wVD(int _1, int _1, bool _1)
+	public bool _0024Nbe(int _1, int _1, bool _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(_1);
 		if (characterInfo == null)
 		{
 			return false;
 		}
-		IStaticActor staticActor = m_compCharacterBase._0024ahD(_1);
+		IStaticActor staticActor = m_compCharacterBase._0024qmD(_1);
 		if (staticActor == null)
 		{
 			return false;
@@ -1736,31 +1736,31 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		ConfigDataHomeCharacterDailyMissionInfo configDataHomeCharacterDailyMissionInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterDailyMissionInfo(characterInfo.DailyMission);
 		if (configDataHomeCharacterDailyMissionInfo != null)
 		{
-			staticActor._0024Lgd(configDataHomeCharacterDailyMissionInfo.ID);
+			staticActor._0024oKd(configDataHomeCharacterDailyMissionInfo.ID);
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataHomeCharacterDailyMissionInfo(_1) == null)
 		{
 			return false;
 		}
 		travelHomeBuilding.UpdateCharacterDailyMission(_1, _1);
-		staticActor._0024Lgd(_1);
-		staticActor._0024kgd(_1);
+		staticActor._0024oKd(_1);
+		staticActor._0024MKd(_1);
 		if (_1)
 		{
-			staticActor._0024Igd(_1);
+			staticActor._0024lKd(_1);
 		}
 		return true;
 	}
 
-	public int _0024WVD(int _1)
+	public int _0024obe(int _1)
 	{
-		return _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1)?.DailyReceivedGiftCount ?? 0;
+		return _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1)?.DailyReceivedGiftCount ?? 0;
 	}
 
-	public int _0024XVD()
+	public int _0024pbe()
 	{
 		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeGiveGiftCountLimit);
-		int num2 = m_compResourceBase._0024JuD(MonthCardEffectType.MonthCardEffectType_HomeDailyGiftMaxTimes);
+		int num2 = m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_HomeDailyGiftMaxTimes);
 		if (num2 > 0)
 		{
 			num += num2;
@@ -1768,9 +1768,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return num;
 	}
 
-	public bool _0024xVD(int _1, BagItem _1, out int _1)
+	public bool _0024Obe(int _1, BagItem _1, out int _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding.GetCharacterInfo(_1) == null)
 		{
 			_1 = 3200;
@@ -1791,13 +1791,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10882;
 			return false;
 		}
-		if (!m_compBagBase._0024ycD(_1.m_type, _1.m_itemId, _1.m_count))
+		if (!m_compBagBase._0024WhD(_1.m_type, _1.m_itemId, _1.m_count))
 		{
 			_1 = 3002;
 			return false;
 		}
-		int num = _0024XVD();
-		if (_0024WVD(_1) + _1.m_count > num)
+		int num = _0024pbe();
+		if (_0024obe(_1) + _1.m_count > num)
 		{
 			_1 = 10883;
 			return false;
@@ -1806,27 +1806,27 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024yVD(int _1, BagItem _1)
+	public void _0024Pbe(int _1, BagItem _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(_1);
 		if (characterInfo != null && ConfigDataLoader.Instance.GetConfigDataHomeGiftInfo(_1.m_itemId) != null)
 		{
 			int level = characterInfo.Level;
 			int exp = characterInfo.Exp;
-			m_compBagBase._0024QcD(_1, GameFunctionType.GameFunctionType_HomeReputation, _1.ToString());
+			m_compBagBase._0024phD(_1, GameFunctionType.GameFunctionType_HomeReputation, _1.ToString());
 			travelHomeBuilding.GiveGift(_1, _1.m_itemId, _1.m_count);
-			int num = _0024SxB(_1, _1);
-			_0024cXB(_1, num);
+			int num = _0024SyB(_1, _1);
+			_0024cYB(_1, num);
 			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.GiveGift, _1, _1.m_itemId, _1.m_count);
-			m_compEventPipeBase._0024AnD(gameEventDefault);
+			m_compEventPipeBase._0024QsD(gameEventDefault);
 			m_operateLog.OutputHomeReputationOperateLog(_1, 1, _1.m_itemId.ToString(), level, characterInfo.Level, exp, characterInfo.Exp);
 		}
 	}
 
-	public int _0024YVD(int _1, BagItem _1)
+	public int _0024qbe(int _1, BagItem _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(_1);
 		if (characterInfo == null)
 		{
@@ -1843,7 +1843,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		int num = characterInfo.Level;
 		int num2 = 0;
 		int exp = characterInfo.Exp;
-		int num3 = _0024SxB(_1, _1);
+		int num3 = _0024SyB(_1, _1);
 		int num4 = exp;
 		int characterLevelLimit = travelHomeBuilding.GetCharacterLevelLimit();
 		while (num < characterLevelLimit)
@@ -1864,9 +1864,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return num2;
 	}
 
-	public bool _0024zVD(int _1, out int _1)
+	public bool _0024Qbe(int _1, out int _1)
 	{
-		HomeTravelCharacterInfo characterInfo = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1);
 		if (characterInfo == null)
 		{
 			_1 = 3200;
@@ -1890,12 +1890,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return false;
 	}
 
-	public void _0024ZVD(int _1, int _1)
+	public void _0024rbe(int _1, int _1)
 	{
-		_0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).ReceiveCharacterLevelReward(_1, _1);
+		_0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).ReceiveCharacterLevelReward(_1, _1);
 	}
 
-	protected int _0024SxB(int _1, BagItem _1)
+	protected int _0024SyB(int _1, BagItem _1)
 	{
 		ConfigDataHomeGiftInfo configDataHomeGiftInfo = ConfigDataLoader.Instance.GetConfigDataHomeGiftInfo(_1.m_itemId);
 		ConfigDataHomeCharacterGiveGiftInfo configDataHomeCharacterGiveGiftInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterGiveGiftInfo(_1);
@@ -1915,19 +1915,19 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return configDataHomeGiftInfo.Exp * _1.m_count * num / 100;
 	}
 
-	protected bool _0024txB()
+	protected bool _0024tyB()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit);
-		return _0024VVD() >= configDataConfigableConstInt;
+		return _0024nbe() >= configDataConfigableConstInt;
 	}
 
-	protected void _0024TxB(int _1, int _1)
+	protected void _0024TyB(int _1, int _1)
 	{
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.HomeDailyMissionCompleted, _1, _1);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 	}
 
-	public bool _0024awD(int _1, out int _1)
+	public bool _0024Rbe(int _1, out int _1)
 	{
 		ConfigDataFlowerPoolNodeInfo configDataFlowerPoolNodeInfo = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(_1);
 		if (configDataFlowerPoolNodeInfo == null)
@@ -1935,7 +1935,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024HVD<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024zAe<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		if (flowerPoolHomeBuilding == null)
 		{
 			_1 = 10700;
@@ -1946,11 +1946,11 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10722;
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(configDataFlowerPoolNodeInfo.ConditionInfos, out _1))
+		if (!m_compConditionBase._0024aPD(configDataFlowerPoolNodeInfo.ConditionInfos, out _1))
 		{
 			return false;
 		}
-		if (!m_compBagBase._0024ucD(configDataFlowerPoolNodeInfo.Materials))
+		if (!m_compBagBase._0024ShD(configDataFlowerPoolNodeInfo.Materials))
 		{
 			_1 = 10721;
 			return false;
@@ -1964,29 +1964,29 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024AwD(int _1)
+	public void _0024sbe(int _1)
 	{
-		FlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024HVD<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		FlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		ConfigDataFlowerPoolNodeInfo configDataFlowerPoolNodeInfo = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(_1);
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd().AddSeconds(configDataFlowerPoolNodeInfo.NeedTime);
+		DateTime dateTime = m_compBasicCtxBase._0024NTd().AddSeconds(configDataFlowerPoolNodeInfo.NeedTime);
 		flowerPoolHomeBuilding.UnlockFlowerPoolNodeStart(_1, dateTime);
-		_0024lPB("FlowerPoolUnlockNode start, unlockId={0}, endTime={1}", _1, dateTime);
-		m_compBagBase._0024rcD(configDataFlowerPoolNodeInfo.Materials, GameFunctionType.GameFunctionType_HomeFlowerPool);
+		_0024gQB("FlowerPoolUnlockNode start, unlockId={0}, endTime={1}", _1, dateTime);
+		m_compBagBase._0024PhD(configDataFlowerPoolNodeInfo.Materials, GameFunctionType.GameFunctionType_HomeFlowerPool);
 		m_operateLog.OutputHomeFlowerPoolOperateLog(flowerPoolHomeBuilding.GetId(), flowerPoolHomeBuilding.GetLevel(), _1, 1, flowerPoolHomeBuilding.ProcessingUnlockNodeEndTime.Ticks);
 	}
 
-	public void _0024bwD(int _1)
+	public void _0024Sbe(int _1)
 	{
-		_0024lPB("FlowerPoolUnlockNode end, unlockId={0}", _1);
+		_0024gQB("FlowerPoolUnlockNode end, unlockId={0}", _1);
 		m_operateLog.OutputHomeFlowerPoolOperateLog(m_flowerBuilding.GetId(), m_flowerBuilding.GetLevel(), _1, 2, m_flowerBuilding.ProcessingUnlockNodeEndTime.Ticks);
 		m_flowerBuilding.UnlockFlowerPoolNodeEnd();
-		_0024uxB(_1);
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.HomeFlowerPoolNodeUnlock, _1));
+		_0024uyB(_1);
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.HomeFlowerPoolNodeUnlock, _1));
 	}
 
-	public bool _0024BwD(int _1, out int _1)
+	public bool _0024tbe(int _1, out int _1)
 	{
-		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024HVD<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024zAe<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		if (flowerPoolHomeBuilding == null)
 		{
 			_1 = 10700;
@@ -2016,21 +2016,21 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024cwD(out List<BagItem> _1)
+	public void _0024Tbe(out List<BagItem> _1)
 	{
-		FlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024HVD<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		FlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		int processingUnlockNode = flowerPoolHomeBuilding.GetProcessingUnlockNode();
 		ConfigDataFlowerPoolNodeInfo configDataFlowerPoolNodeInfo = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(processingUnlockNode);
-		_0024sae(configDataFlowerPoolNodeInfo, out _1);
-		_0024lPB("FlowerPoolCancelUnlockNode, nodeId={0} cancel unlock", processingUnlockNode);
+		_0024pge(configDataFlowerPoolNodeInfo, out _1);
+		_0024gQB("FlowerPoolCancelUnlockNode, nodeId={0} cancel unlock", processingUnlockNode);
 		m_operateLog.OutputHomeFlowerPoolOperateLog(flowerPoolHomeBuilding.GetId(), flowerPoolHomeBuilding.GetLevel(), processingUnlockNode, 3, flowerPoolHomeBuilding.ProcessingUnlockNodeEndTime.Ticks);
 		flowerPoolHomeBuilding.CancelUnlockingFlowerPoolNode();
 	}
 
-	public IEnumerable<int> _0024CwD()
+	public IEnumerable<int> _0024ube()
 	{
 		List<int> list = new List<int>();
-		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024HVD<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024zAe<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		if (flowerPoolHomeBuilding == null)
 		{
 			return list;
@@ -2041,7 +2041,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		foreach (KeyValuePair<int, ConfigDataFlowerPoolNodeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFlowerPoolNodeInfo())
 		{
-			if (!flowerPoolHomeBuilding.IsNodeUnlocked(item.Value.ID) && m_compConditionBase._0024kkD(item.Value.ConditionInfos, out var _))
+			if (!flowerPoolHomeBuilding.IsNodeUnlocked(item.Value.ID) && m_compConditionBase._0024aPD(item.Value.ConditionInfos, out var _))
 			{
 				list.Add(item.Value.ID);
 			}
@@ -2049,9 +2049,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public void _0024qae(int _1, bool _1)
+	public void _0024nge(int _1, bool _1)
 	{
-		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024HVD<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024zAe<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		if (flowerPoolHomeBuilding == null)
 		{
 			return;
@@ -2061,22 +2061,22 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			foreach (KeyValuePair<int, ConfigDataFlowerPoolNodeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFlowerPoolNodeInfo())
 			{
-				m_dcBase._0024jue(id, item.Key, _1);
+				m_dcBase._0024dAE(id, item.Key, _1);
 				if (_1)
 				{
-					m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.HomeFlowerPoolNodeUnlock, item.Key));
+					m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.HomeFlowerPoolNodeUnlock, item.Key));
 				}
 			}
 			return;
 		}
-		m_dcBase._0024jue(flowerPoolHomeBuilding.GetId(), _1, _1);
+		m_dcBase._0024dAE(flowerPoolHomeBuilding.GetId(), _1, _1);
 		if (_1)
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.HomeFlowerPoolNodeUnlock, _1));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.HomeFlowerPoolNodeUnlock, _1));
 		}
 	}
 
-	public bool _0024Qae(int _1, out int _1)
+	public bool _0024Nge(int _1, out int _1)
 	{
 		if (!m_flowerBuilding.IsNodeUnlocked(_1))
 		{
@@ -2087,30 +2087,30 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024rae(Action<int> _1)
+	public void _0024oge(Action<int> _1)
 	{
 		EventOnFlowerPoolNodeUnlockCompleted += _1;
 	}
 
-	public void _0024Rae(Action<int> _1)
+	public void _0024Oge(Action<int> _1)
 	{
 		EventOnFlowerPoolNodeUnlockCompleted -= _1;
 	}
 
-	private void _0024uxB(int _1)
+	private void _0024uyB(int _1)
 	{
-		if (_0024Pkb != null)
+		if (_0024rmb != null)
 		{
-			_0024Pkb(_1);
+			_0024rmb(_1);
 		}
 	}
 
-	protected virtual void _0024sae(ConfigDataFlowerPoolNodeInfo _1, out List<BagItem> _1)
+	protected virtual void _0024pge(ConfigDataFlowerPoolNodeInfo _1, out List<BagItem> _1)
 	{
 		_1 = null;
 	}
 
-	public void _0024FwD(List<PlantInfo> _1)
+	public void _0024xbe(List<PlantInfo> _1)
 	{
 		Dictionary<int, List<PlantInfo>> dictionary = new Dictionary<int, List<PlantInfo>>();
 		foreach (PlantInfo item in _1)
@@ -2126,10 +2126,10 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		foreach (KeyValuePair<int, List<PlantInfo>> item2 in dictionary)
 		{
-			IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(item2.Key);
+			IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(item2.Key);
 			if (plantHomeBuilding == null)
 			{
-				_0024MPB("GamePlayerCompHomeBase.UpdatePlantInfos plant building not find. buildingId={0}", item2.Key);
+				_0024HQB("GamePlayerCompHomeBase.UpdatePlantInfos plant building not find. buildingId={0}", item2.Key);
 			}
 			else
 			{
@@ -2138,9 +2138,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	public bool _0024gwD(int _1, int _1, int _1, out int _1)
+	public bool _0024Xbe(int _1, int _1, int _1, out int _1)
 	{
-		IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(_1);
+		IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(_1);
 		if (plantHomeBuilding == null)
 		{
 			_1 = int.MinValue;
@@ -2164,18 +2164,18 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		if (configDataHomeSeedInfo.SeedItemID == 0)
 		{
-			if (!_0024nwD().Contains(_1))
+			if (!_0024EBe().Contains(_1))
 			{
 				_1 = 10743;
 				return false;
 			}
 		}
-		else if (!m_compBagBase._0024ycD(ItemType.ItemType_HomeSeed, configDataHomeSeedInfo.SeedItemID, 1))
+		else if (!m_compBagBase._0024WhD(ItemType.ItemType_HomeSeed, configDataHomeSeedInfo.SeedItemID, 1))
 		{
 			_1 = 10746;
 			return false;
 		}
-		HomeAutoData homeAutoData = _0024TVD();
+		HomeAutoData homeAutoData = _0024lbe();
 		if (homeAutoData != null && homeAutoData.IsAuto && configDataHomeSeedInfo.IsMutexWithAuto)
 		{
 			_1 = 14603;
@@ -2185,15 +2185,15 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public DateTime _0024GwD(int _1, DateTime _1)
+	public DateTime _0024ybe(int _1, DateTime _1)
 	{
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1);
 		return _1.AddSeconds(configDataHomeSeedInfo.CompleteTime);
 	}
 
-	public PlantInfo _0024hwD(int _1, int _1, int _1, DateTime _1, DateTime _1)
+	public PlantInfo _0024Ybe(int _1, int _1, int _1, DateTime _1, DateTime _1)
 	{
-		IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(_1);
+		IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(_1);
 		if (plantHomeBuilding == null)
 		{
 			return null;
@@ -2201,7 +2201,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1);
 		if (configDataHomeSeedInfo.SeedItemID != 0)
 		{
-			m_compBagBase._0024ocD(ItemType.ItemType_HomeSeed, configDataHomeSeedInfo.SeedItemID, 1, GameFunctionType.GameFunctionType_HomePlant, _1.ToString());
+			m_compBagBase._0024MhD(ItemType.ItemType_HomeSeed, configDataHomeSeedInfo.SeedItemID, 1, GameFunctionType.GameFunctionType_HomePlant, _1.ToString());
 		}
 		PlantInfo plantInfo = new PlantInfo(plantHomeBuilding.GetConfig().ID, _1, _1, _1, _1);
 		plantHomeBuilding.AddPlantInfo(plantInfo);
@@ -2211,9 +2211,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return plantInfo;
 	}
 
-	public bool _0024HwD(int _1, int _1, out int _1)
+	public bool _0024zbe(int _1, int _1, out int _1)
 	{
-		IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(_1);
+		IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(_1);
 		if (plantHomeBuilding == null)
 		{
 			_1 = int.MinValue;
@@ -2230,7 +2230,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10744;
 			return false;
 		}
-		if (!plant.IsRipe(m_compBasicCtxBase._0024Jpd()))
+		if (!plant.IsRipe(m_compBasicCtxBase._0024NTd()))
 		{
 			_1 = 10745;
 			return false;
@@ -2239,9 +2239,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024iwD(int _1, int _1)
+	public void _0024Zbe(int _1, int _1)
 	{
-		PlantHomeBuilding plantHomeBuilding = _0024iVD<PlantHomeBuilding>(_1);
+		PlantHomeBuilding plantHomeBuilding = _0024ZAe<PlantHomeBuilding>(_1);
 		if (plantHomeBuilding != null)
 		{
 			PlantInfo plant = plantHomeBuilding.GetPlant(_1);
@@ -2250,16 +2250,16 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 				plantHomeBuilding.RemovePlant(_1);
 				plantHomeBuilding.RemoveSeedEvent(_1);
 				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.HomePlantComplete, plant.SeedId);
-				m_compEventPipeBase._0024AnD(gameEventDefault);
+				m_compEventPipeBase._0024QsD(gameEventDefault);
 				int level = plantHomeBuilding.GetLevel();
 				m_operateLog.OutputHomeBuildFarmOperateLog(_1, level, _1, plant.SeedId, 2, plant.GetRipenTime().Ticks.ToString());
 			}
 		}
 	}
 
-	public bool _0024IwD(int _1, int _1, out int _1)
+	public bool _0024aBe(int _1, int _1, out int _1)
 	{
-		IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(_1);
+		IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(_1);
 		if (plantHomeBuilding == null)
 		{
 			_1 = int.MinValue;
@@ -2279,9 +2279,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024jwD(int _1, int _1)
+	public void _0024ABe(int _1, int _1)
 	{
-		IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(_1);
+		IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(_1);
 		if (plantHomeBuilding != null)
 		{
 			PlantInfo plant = plantHomeBuilding.GetPlant(_1);
@@ -2295,15 +2295,15 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	public List<ItemInfo> _0024JwD(int _1, int _1)
+	public List<ItemInfo> _0024bBe(int _1, int _1)
 	{
-		PlantHomeBuilding plantHomeBuilding = _0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		PlantHomeBuilding plantHomeBuilding = _0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		if (plantHomeBuilding == null)
 		{
 			return new List<ItemInfo>();
 		}
-		List<ItemInfo> list = _0024Sae(_1);
-		int num = _0024kPB()._0024HkD(RectificationFunctionType.AddPlantProductionQuantity, _1);
+		List<ItemInfo> list = _0024Pge(_1);
+		int num = _0024fQB()._0024XpD(RectificationFunctionType.AddPlantProductionQuantity, _1);
 		int num2 = 0;
 		foreach (PlantSeedEventInfo seedEventInfo in plantHomeBuilding.GetSeedEventInfos())
 		{
@@ -2324,9 +2324,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public bool _0024kwD(int _1, int _1, out int _1)
+	public bool _0024BBe(int _1, int _1, out int _1)
 	{
-		IPlantHomeBuilding plantHomeBuilding = _0024HVD<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		IPlantHomeBuilding plantHomeBuilding = _0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		if (plantHomeBuilding == null)
 		{
 			_1 = int.MinValue;
@@ -2338,7 +2338,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10747;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		if (dateTime < seedEvent.StartTime || dateTime > seedEvent.EndTime)
 		{
 			_1 = 10748;
@@ -2353,20 +2353,20 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024KwD(int _1, int _1)
+	public void _0024cBe(int _1, int _1)
 	{
-		_0024HVD<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant)?.SetSeedEventComplete(_1, _1);
+		_0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant)?.SetSeedEventComplete(_1, _1);
 	}
 
-	public List<int> _0024lwD()
+	public List<int> _0024CBe()
 	{
-		_0024HVD<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
-		List<int> list = _0024nwD();
+		_0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		List<int> list = _0024EBe();
 		foreach (KeyValuePair<int, ConfigDataHomeSeedInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeSeedInfo())
 		{
 			if (item.Value.SeedItemID != 0)
 			{
-				BagItem bagItem = m_compBagBase._0024KcD<BagItem>(ItemType.ItemType_HomeSeed, item.Value.SeedItemID);
+				BagItem bagItem = m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_HomeSeed, item.Value.SeedItemID);
 				if (bagItem != null && bagItem.m_count > 0)
 				{
 					list.Add(item.Key);
@@ -2376,17 +2376,17 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public List<int> _0024LwD(int _1)
+	public List<int> _0024dBe(int _1)
 	{
 		List<int> list = new List<int>();
-		IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(_1);
+		IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(_1);
 		if (plantHomeBuilding == null)
 		{
 			return list;
 		}
 		for (int i = 0; i < plantHomeBuilding.GetUnlockLandCount(); i++)
 		{
-			if (_0024HwD(_1, i, out var _))
+			if (_0024zbe(_1, i, out var _))
 			{
 				list.Add(i);
 			}
@@ -2394,25 +2394,25 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public bool _0024mwD()
+	public bool _0024DBe()
 	{
-		return _0024kPB()._0024HkD(RectificationFunctionType.UnlockOneClickGainPlant) != 0;
+		return _0024fQB()._0024XpD(RectificationFunctionType.UnlockOneClickGainPlant) != 0;
 	}
 
-	public bool _0024MwD()
+	public bool _0024eBe()
 	{
-		return _0024kPB()._0024HkD(RectificationFunctionType.UnlockOneClickPlant) != 0;
+		return _0024fQB()._0024XpD(RectificationFunctionType.UnlockOneClickPlant) != 0;
 	}
 
-	public List<int> _0024nwD()
+	public List<int> _0024EBe()
 	{
 		List<int> list = new List<int>();
-		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024HVD<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		IFlowerPoolHomeBuilding flowerPoolHomeBuilding = _0024zAe<IFlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		if (flowerPoolHomeBuilding != null)
 		{
 			list.AddRange(flowerPoolHomeBuilding.GetUnlockedPlantSeedIds());
 		}
-		PlantHomeBuilding plantHomeBuilding = _0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		PlantHomeBuilding plantHomeBuilding = _0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		if (plantHomeBuilding != null)
 		{
 			list.AddRange(plantHomeBuilding.GetUnlockSeedIds());
@@ -2420,10 +2420,10 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public bool _0024NwD(int _1, int _1, out int _1, out List<int> _1)
+	public bool _0024fBe(int _1, int _1, out int _1, out List<int> _1)
 	{
 		_1 = new List<int>();
-		IPlantHomeBuilding plantHomeBuilding = _0024iVD<IPlantHomeBuilding>(_1);
+		IPlantHomeBuilding plantHomeBuilding = _0024ZAe<IPlantHomeBuilding>(_1);
 		if (plantHomeBuilding == null)
 		{
 			_1 = int.MinValue;
@@ -2435,7 +2435,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10742;
 			return false;
 		}
-		HomeAutoData homeAutoData = _0024TVD();
+		HomeAutoData homeAutoData = _0024lbe();
 		if (homeAutoData != null && homeAutoData.IsAuto && configDataHomeSeedInfo.IsMutexWithAuto)
 		{
 			_1 = 14603;
@@ -2444,7 +2444,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		int num = 0;
 		if (configDataHomeSeedInfo.SeedItemID == 0)
 		{
-			if (!_0024nwD().Contains(_1))
+			if (!_0024EBe().Contains(_1))
 			{
 				_1 = 10743;
 				return false;
@@ -2453,7 +2453,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		else
 		{
-			BagItem bagItem = m_compBagBase._0024KcD<BagItem>(ItemType.ItemType_HomeSeed, configDataHomeSeedInfo.SeedItemID);
+			BagItem bagItem = m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_HomeSeed, configDataHomeSeedInfo.SeedItemID);
 			if (bagItem == null || bagItem.m_count == 0)
 			{
 				_1 = 10746;
@@ -2482,18 +2482,18 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024owD(out int _1, out List<int> _1, out List<int> _1)
+	public bool _0024FBe(out int _1, out List<int> _1, out List<int> _1)
 	{
 		_1 = 0;
 		_1 = new List<int>();
 		_1 = new List<int>();
-		IPlantHomeBuilding plantHomeBuilding = _0024HVD<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		IPlantHomeBuilding plantHomeBuilding = _0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		if (plantHomeBuilding == null)
 		{
 			return false;
 		}
 		_1 = plantHomeBuilding.GetId();
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		foreach (PlantInfo plant in plantHomeBuilding.GetPlants())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(plant.SeedId).IsMutexWithAuto)
@@ -2511,7 +2511,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	protected virtual List<ItemInfo> _0024Sae(int _1)
+	protected virtual List<ItemInfo> _0024Pge(int _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1);
@@ -2530,25 +2530,25 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public void _0024UxB()
+	public void _0024UyB()
 	{
-		ITravelHomeBuilding travelHomeBuilding = _0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		ITravelHomeBuilding travelHomeBuilding = _0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding == null)
 		{
 			return;
 		}
 		List<int> list = new List<int>();
-		foreach (CharacterInfo item in m_compCharacterBase._0024ChD())
+		foreach (CharacterInfo item in m_compCharacterBase._0024SmD())
 		{
 			list.Add(item.CharId);
 		}
 		travelHomeBuilding.InitAdditionData(list);
 	}
 
-	private void _0024vxB()
+	private void _0024vyB()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		foreach (HomeTravelInfo travelInfo in _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetTravelInfos())
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		foreach (HomeTravelInfo travelInfo in _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetTravelInfos())
 		{
 			if (travelInfo.IsAllEventTextProcessEnd())
 			{
@@ -2563,17 +2563,17 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 					{
 						break;
 					}
-					_0024tae(travelInfo, homeTravelEventTextProcess);
+					_0024qge(travelInfo, homeTravelEventTextProcess);
 					if (travelInfo.IsAllEventTextProcessEnd())
 					{
-						_0024Tae(travelInfo.CityId);
+						_0024Qge(travelInfo.CityId);
 					}
 				}
 			}
 		}
 	}
 
-	protected bool _0024VxB(int _1, List<int> _1, out int _1)
+	protected bool _0024VyB(int _1, List<int> _1, out int _1)
 	{
 		_1 = 0;
 		if (_1.Count == 0)
@@ -2581,13 +2581,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = int.MinValue;
 			return false;
 		}
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding == null)
 		{
 			_1 = int.MinValue;
 			return false;
 		}
-		if (!_0024WxB(_1))
+		if (!_0024WyB(_1))
 		{
 			_1 = 10840;
 			return false;
@@ -2602,17 +2602,17 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 1088;
 			return false;
 		}
-		if (!_0024xxB(_1))
+		if (!_0024xyB(_1))
 		{
 			_1 = 10842;
 			return false;
 		}
-		if (_1.Count > _0024vwD(_1))
+		if (_1.Count > _0024MBe(_1))
 		{
 			_1 = 10855;
 			return false;
 		}
-		if (travelHomeBuilding.GetCurrTravelCharacterCount() + _1.Count > _0024TwD())
+		if (travelHomeBuilding.GetCurrTravelCharacterCount() + _1.Count > _0024lBe())
 		{
 			_1 = 10851;
 			return false;
@@ -2628,29 +2628,29 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024OwD(int _1, List<int> _1, List<int> _1, out int _1)
+	public bool _0024gBe(int _1, List<int> _1, List<int> _1, out int _1)
 	{
-		if (!_0024VxB(_1, _1, out _1))
+		if (!_0024VyB(_1, _1, out _1))
 		{
 			return false;
 		}
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		List<ItemInfo> list;
-		if (_0024VwD())
+		if (_0024nBe())
 		{
 			int num = travelHomeBuilding.GetTravelCount() + 1;
-			list = _0024YxB(num);
+			list = _0024YyB(num);
 		}
 		else
 		{
-			list = _0024twD(_1, _0024SwD(_1, _1), _1);
+			list = _0024KBe(_1, _0024kBe(_1, _1), _1);
 		}
-		if (!m_compBagBase._0024ucD(list))
+		if (!m_compBagBase._0024ShD(list))
 		{
 			_1 = 10844;
 			return false;
 		}
-		int num2 = _0024WwD(_1);
+		int num2 = _0024oBe(_1);
 		if (_1.Count > num2)
 		{
 			_1 = 10856;
@@ -2671,12 +2671,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 				Count = 1
 			});
 		}
-		if (!m_compBagBase._0024ucD(BagItemHelper._0024qKB(list2)))
+		if (!m_compBagBase._0024ShD(BagItemHelper._0024pLB(list2)))
 		{
 			_1 = 10858;
 			return false;
 		}
-		HomeAutoData homeAutoData = _0024TVD();
+		HomeAutoData homeAutoData = _0024lbe();
 		if (homeAutoData != null && homeAutoData.IsAuto)
 		{
 			_1 = 14604;
@@ -2685,7 +2685,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024wxB(int _1, List<int> _1, out int _1)
+	public bool _0024wyB(int _1, List<int> _1, out int _1)
 	{
 		_1 = 0;
 		if (_1.Count == 0)
@@ -2693,12 +2693,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = int.MinValue;
 			return false;
 		}
-		if (_0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel) == null)
+		if (_0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel) == null)
 		{
 			_1 = int.MinValue;
 			return false;
 		}
-		if (!_0024WxB(_1))
+		if (!_0024WyB(_1))
 		{
 			_1 = 10840;
 			return false;
@@ -2708,12 +2708,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 1088;
 			return false;
 		}
-		if (!_0024xxB(_1))
+		if (!_0024xyB(_1))
 		{
 			_1 = 10842;
 			return false;
 		}
-		if (_1.Count > _0024vwD(_1))
+		if (_1.Count > _0024MBe(_1))
 		{
 			_1 = 10855;
 			return false;
@@ -2721,10 +2721,10 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024pwD(int _1, out int _1)
+	public bool _0024GBe(int _1, out int _1)
 	{
 		_1 = 0;
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding == null)
 		{
 			_1 = int.MinValue;
@@ -2736,7 +2736,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 10845;
 			return false;
 		}
-		if (!travelInfo.IsTravelComplete(m_compBasicCtxBase._0024Jpd()))
+		if (!travelInfo.IsTravelComplete(m_compBasicCtxBase._0024NTd()))
 		{
 			_1 = 10846;
 			return false;
@@ -2744,10 +2744,10 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024PwD(int _1, out int _1)
+	public bool _0024hBe(int _1, out int _1)
 	{
 		_1 = 0;
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding == null)
 		{
 			_1 = int.MinValue;
@@ -2761,39 +2761,39 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024qwD(HomeTravelInfo _1, bool _1)
+	public void _0024HBe(HomeTravelInfo _1, bool _1)
 	{
 		if (_1)
 		{
 			List<ItemInfo> list = null;
 			if (_1.CustomId != 0)
 			{
-				list = _0024YxB(_1.CustomId);
+				list = _0024YyB(_1.CustomId);
 			}
 			else
 			{
 				int num = (int)(_1.EndTime - _1.StartTime).TotalSeconds;
-				list = _0024twD(_1.CityId, num, _1.CharacterIds);
+				list = _0024KBe(_1.CityId, num, _1.CharacterIds);
 			}
-			m_compBagBase._0024rcD(list, GameFunctionType.GameFunctionType_HomeTravel, _1.CityId.ToString());
+			m_compBagBase._0024PhD(list, GameFunctionType.GameFunctionType_HomeTravel, _1.CityId.ToString());
 			if (_1.FoodIds.Count > 0)
 			{
 				foreach (int foodId in _1.FoodIds)
 				{
-					m_compBagBase._0024ocD(ItemType.ItemType_HomeFood, foodId, 1, GameFunctionType.GameFunctionType_HomeTravel, _1.CityId.ToString());
+					m_compBagBase._0024MhD(ItemType.ItemType_HomeFood, foodId, 1, GameFunctionType.GameFunctionType_HomeTravel, _1.CityId.ToString());
 				}
 			}
 		}
-		_0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).AddTravelInfo(_1);
+		_0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).AddTravelInfo(_1);
 		EnumableGameEvent enumableGameEvent = new EnumableGameEvent(GameEventIdDefine.HomeTravelStart, _1.CityId, 0, 0, 0, 0, 0, _1.CharacterIds);
-		m_compEventPipeBase._0024AnD(enumableGameEvent);
-		_0024DXB(_1, 1);
+		m_compEventPipeBase._0024QsD(enumableGameEvent);
+		_0024DYB(_1, 1);
 		m_operateLog.OutputWebActivityOperateLog("home", WebActivityEventId.WebActivityEventId_HomeTour);
 	}
 
-	public bool _0024QwD(int _1, out int _1)
+	public bool _0024iBe(int _1, out int _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeTravelNoteInfo note = travelHomeBuilding.GetNote(_1);
 		if (note == null)
 		{
@@ -2818,14 +2818,14 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024rwD(int _1)
+	public void _0024IBe(int _1)
 	{
-		_0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).ReceiveNoteReward(_1);
+		_0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).ReceiveNoteReward(_1);
 	}
 
-	public bool _0024RwD(int _1, out int _1)
+	public bool _0024jBe(int _1, out int _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (ConfigDataLoader.Instance.GetConfigDataHomeTravelAchievementInfo(_1) == null)
 		{
 			_1 = 10852;
@@ -2846,28 +2846,28 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024swD(int _1)
+	public void _0024JBe(int _1)
 	{
-		_0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).ReceiveAchievementReward(_1);
+		_0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).ReceiveAchievementReward(_1);
 	}
 
-	public int _0024TwD()
+	public int _0024lBe()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeTravelMaxCount) + _0024kPB()._0024HkD(RectificationFunctionType.AddTravelCharacterQuantity);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeTravelMaxCount) + _0024fQB()._0024XpD(RectificationFunctionType.AddTravelCharacterQuantity);
 	}
 
-	public List<ItemInfo> _0024uwD(bool _1, HomeTravelInfo _1, DateTime _1)
+	public List<ItemInfo> _0024LBe(bool _1, HomeTravelInfo _1, DateTime _1)
 	{
 		if (_1.CustomId != 0)
 		{
-			return _0024bXB(_1);
+			return _0024bYB(_1);
 		}
-		return _0024AXB(_1, _1, _1);
+		return _0024AYB(_1, _1, _1);
 	}
 
-	public double _0024UwD(int _1, List<int> _1, List<int> _1)
+	public double _0024mBe(int _1, List<int> _1, List<int> _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding.GetCityInfo(_1) == null)
 		{
 			return 1.0;
@@ -2891,21 +2891,21 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			}
 		}
 		double num3 = ((double)num * 0.3 + (double)num2 * 0.2) / (double)travelHomeBuilding.GetCharacterLevelLimit();
-		double num4 = (double)_0024kPB()._0024HkD(RectificationFunctionType.AddTravelResourcesQuantity, _1) / 10000.0;
+		double num4 = (double)_0024fQB()._0024XpD(RectificationFunctionType.AddTravelResourcesQuantity, _1) / 10000.0;
 		int _2 = 0;
 		int _3 = 0;
 		int _4 = 0;
 		if (_1 != null && _1.Count > 0)
 		{
-			_0024wwD(_1, out _2, out _3, out _4);
+			_0024NBe(_1, out _2, out _3, out _4);
 		}
 		double num5 = (double)_4 / 100.0;
 		return 1.0 + num3 + num4 + num5;
 	}
 
-	public bool _0024VwD()
+	public bool _0024nBe()
 	{
-		int num = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetTravelCount() + 1;
+		int num = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetTravelCount() + 1;
 		foreach (KeyValuePair<int, ConfigDataHomeTravelFirstCustomInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeTravelFirstCustomInfo())
 		{
 			if (item.Key == num)
@@ -2916,7 +2916,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return false;
 	}
 
-	public bool _0024wwD(List<int> _1, out int _1, out int _1, out int _1)
+	public bool _0024NBe(List<int> _1, out int _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
@@ -2947,13 +2947,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public int _0024WwD(List<int> _1)
+	public int _0024oBe(List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
 			return 0;
 		}
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		int num = 0;
 		foreach (int item in _1)
 		{
@@ -2974,12 +2974,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return num2;
 	}
 
-	public IEnumerable<HomeTravelCharacterInfo> _0024xwD()
+	public IEnumerable<HomeTravelCharacterInfo> _0024OBe()
 	{
-		return _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfos();
+		return _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfos();
 	}
 
-	public bool _0024WxB(int _1)
+	public bool _0024WyB(int _1)
 	{
 		ConfigDataHomeTravelCityInfo configDataHomeTravelCityInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCityInfo(_1);
 		if (configDataHomeTravelCityInfo == null)
@@ -2987,12 +2987,12 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			return false;
 		}
 		int _2;
-		return m_compConditionBase._0024kkD(configDataHomeTravelCityInfo.Conditions, out _2);
+		return m_compConditionBase._0024aPD(configDataHomeTravelCityInfo.Conditions, out _2);
 	}
 
-	public int _0024vwD(int _1)
+	public int _0024MBe(int _1)
 	{
-		HomeTravelCityInfo cityInfo = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1);
+		HomeTravelCityInfo cityInfo = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1);
 		if (cityInfo == null)
 		{
 			return 0;
@@ -3000,7 +3000,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(_1, cityInfo.Level)?.DalegateCountLimit ?? 0;
 	}
 
-	public bool _0024xxB(List<int> _1)
+	public bool _0024xyB(List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -3008,7 +3008,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		foreach (int item in _1)
 		{
-			if (m_compCharacterBase._0024yGD(item) == null)
+			if (m_compCharacterBase._0024omD(item) == null)
 			{
 				return false;
 			}
@@ -3016,9 +3016,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	protected void _0024XxB(bool _1, int _1, int _1, int _1, HomeTravelHistoryInfo _1)
+	protected void _0024XyB(bool _1, int _1, int _1, int _1, HomeTravelHistoryInfo _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding == null)
 		{
 			return;
@@ -3028,46 +3028,46 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			travelHomeBuilding.RemoveTravelInfo(travelInfo);
 			travelHomeBuilding.AddCityExp(_1, _1);
-			_0024BXB(travelInfo.CharacterIds, _1);
+			_0024BYB(travelInfo.CharacterIds, _1);
 			if (_1 != null)
 			{
 				travelHomeBuilding.AddTravelHistoryInfo(_1);
 			}
 			if (_1)
 			{
-				m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.HomeTravelEnd, travelInfo.CityId));
+				m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.HomeTravelEnd, travelInfo.CityId));
 			}
 		}
 	}
 
-	public int _0024SwD(List<int> _1, List<int> _1)
+	public int _0024kBe(List<int> _1, List<int> _1)
 	{
 		if (_1.Count == 0)
 		{
 			return 0;
 		}
-		if (_0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1.get_Item(0)) == null)
+		if (_0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1.get_Item(0)) == null)
 		{
 			return 0;
 		}
-		double num = _0024yxB(_1.get_Item(0), 0);
+		double num = _0024yyB(_1.get_Item(0), 0);
 		int _2 = 0;
 		int _3 = 0;
 		int _4 = 0;
 		if (_1 != null && _1.Count > 0)
 		{
-			_0024wwD(_1, out _2, out _3, out _4);
+			_0024NBe(_1, out _2, out _3, out _4);
 		}
 		return (int)Math.Floor(num + (double)_2);
 	}
 
-	private double _0024yxB(int _1, int _1)
+	private double _0024yyB(int _1, int _1)
 	{
 		if (_1 == 0 || _1 < 0 || _1 > 2)
 		{
 			return 0.0;
 		}
-		HomeTravelCharacterInfo characterInfo = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1);
+		HomeTravelCharacterInfo characterInfo = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCharacterInfo(_1);
 		if (characterInfo == null)
 		{
 			return 0.0;
@@ -3091,10 +3091,10 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return (double)(characterInfo.GetTravelTime() * configDataConfigableConstInt) / 10000.0;
 	}
 
-	public List<ItemInfo> _0024twD(int _1, int _1, List<int> _1)
+	public List<ItemInfo> _0024KBe(int _1, int _1, List<int> _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (_1 == null || _1.Count == 0)
 		{
 			return list;
@@ -3126,7 +3126,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public List<ItemInfo> _0024YxB(int _1)
+	public List<ItemInfo> _0024YyB(int _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
 		ConfigDataHomeTravelFirstCustomInfo configDataHomeTravelFirstCustomInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelFirstCustomInfo(_1);
@@ -3138,14 +3138,14 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	protected int _0024zxB(bool _1, HomeTravelInfo _1, DateTime _1)
+	protected int _0024zyB(bool _1, HomeTravelInfo _1, DateTime _1)
 	{
 		if (_1.CustomId != 0)
 		{
 			return ConfigDataLoader.Instance.GetConfigDataHomeTravelFirstCustomInfo(_1.CustomId)?.CityExp ?? 0;
 		}
 		DateTime dateTime = (_1 ? _1.EndTime : _1);
-		HomeTravelCityInfo cityInfo = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1.CityId);
+		HomeTravelCityInfo cityInfo = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1.CityId);
 		if (cityInfo == null)
 		{
 			return 0;
@@ -3158,14 +3158,14 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return (int)Math.Floor((dateTime - _1.StartTime).TotalSeconds / (double)homeTravelCityLevelConf.CityDalegateExpIntervalTime) * homeTravelCityLevelConf.CityExp;
 	}
 
-	protected int _0024ZxB(bool _1, HomeTravelInfo _1, DateTime _1)
+	protected int _0024ZyB(bool _1, HomeTravelInfo _1, DateTime _1)
 	{
 		if (_1.CustomId != 0)
 		{
 			return ConfigDataLoader.Instance.GetConfigDataHomeTravelFirstCustomInfo(_1.CustomId)?.CharacterExp ?? 0;
 		}
 		DateTime dateTime = (_1 ? _1.EndTime : _1);
-		HomeTravelCityInfo cityInfo = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1.CityId);
+		HomeTravelCityInfo cityInfo = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1.CityId);
 		if (cityInfo == null)
 		{
 			return 0;
@@ -3176,24 +3176,24 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			return 0;
 		}
 		double num = (dateTime - _1.StartTime).TotalSeconds / (double)homeTravelCityLevelConf.CharacterExpIntervalTime * (double)homeTravelCityLevelConf.CharacterExp;
-		double num2 = (double)_0024kPB()._0024HkD(RectificationFunctionType.AddTravelCharacterExpQuantity) / 10000.0;
+		double num2 = (double)_0024fQB()._0024XpD(RectificationFunctionType.AddTravelCharacterExpQuantity) / 10000.0;
 		int _2 = 0;
 		int _3 = 0;
 		int _4 = 0;
 		if (_1.FoodIds.Count > 0)
 		{
-			_0024wwD(_1.FoodIds, out _2, out _3, out _4);
+			_0024NBe(_1.FoodIds, out _2, out _3, out _4);
 		}
 		double num3 = (double)_3 / 100.0;
 		return (int)Math.Floor(num * (1.0 + num2 + num3));
 	}
 
-	protected void _0024aXB(int _1, int _1, int _1, DateTime _1)
+	protected void _0024aYB(int _1, int _1, int _1, DateTime _1)
 	{
-		_0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).CompleteAchievement(_1, _1, _1, _1);
+		_0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).CompleteAchievement(_1, _1, _1, _1);
 	}
 
-	public List<ItemInfo> _0024AXB(bool _1, HomeTravelInfo _1, DateTime _1)
+	public List<ItemInfo> _0024AYB(bool _1, HomeTravelInfo _1, DateTime _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
 		if (_1 == null)
@@ -3201,8 +3201,8 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			return list;
 		}
 		DateTime dateTime = (_1 ? _1.EndTime : _1);
-		double num = _0024UwD(_1.CityId, _1.CharacterIds, _1.FoodIds);
-		HomeTravelCityInfo cityInfo = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1.CityId);
+		double num = _0024mBe(_1.CityId, _1.CharacterIds, _1.FoodIds);
+		HomeTravelCityInfo cityInfo = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).GetCityInfo(_1.CityId);
 		if (cityInfo == null)
 		{
 			return list;
@@ -3218,7 +3218,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	public List<ItemInfo> _0024bXB(HomeTravelInfo _1)
+	public List<ItemInfo> _0024bYB(HomeTravelInfo _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
 		if (_1.CustomId == 0)
@@ -3234,28 +3234,28 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	protected void _0024BXB(IEnumerable<int> _1, int _1)
+	protected void _0024BYB(IEnumerable<int> _1, int _1)
 	{
 		foreach (int item in _1)
 		{
-			_0024cXB(item, _1);
+			_0024cYB(item, _1);
 		}
 	}
 
-	protected void _0024cXB(int _1, int _1)
+	protected void _0024cYB(int _1, int _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(_1);
 		int level = characterInfo.Level;
 		travelHomeBuilding.AddCharactersExp(_1, _1);
 		int level2 = characterInfo.Level;
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.HomeCharacterAddExp, _1, _1, level, level2);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 	}
 
-	protected virtual void _0024tae(HomeTravelInfo _1, HomeTravelEventTextProcess _1)
+	protected virtual void _0024qge(HomeTravelInfo _1, HomeTravelEventTextProcess _1)
 	{
-		_0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).SetEventTextComplete(_1.CityId, _1.TextId);
+		_0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel).SetEventTextComplete(_1.CityId, _1.TextId);
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataHomeTravelAchievementInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeTravelAchievementInfo())
 		{
@@ -3267,41 +3267,41 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		if (num != 0)
 		{
-			_0024aXB(_1.CityId, num, _1.CharacterIds.get_Item(0), _1.EndTime);
+			_0024aYB(_1.CityId, num, _1.CharacterIds.get_Item(0), _1.EndTime);
 		}
-		_0024CXB(_1);
+		_0024CYB(_1);
 	}
 
-	protected virtual void _0024Tae(int _1)
+	protected virtual void _0024Qge(int _1)
 	{
 	}
 
-	protected virtual void _0024uae(int _1)
+	protected virtual void _0024rge(int _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeTravelCharacterInfo homeTravelCharacterInfo = HomeTravelCharacterInfo.CreateDefault(_1);
 		travelHomeBuilding.AddCharacter(homeTravelCharacterInfo);
 	}
 
-	protected void _0024CXB(HomeTravelEventTextProcess _1)
+	protected void _0024CYB(HomeTravelEventTextProcess _1)
 	{
-		if (_0024qkb != null)
+		if (_0024Rmb != null)
 		{
-			_0024qkb(_1);
+			_0024Rmb(_1);
 		}
 	}
 
-	protected void _0024dXB(int _1)
+	protected void _0024dYB(int _1)
 	{
-		if (_0024Qkb != null)
+		if (_0024smb != null)
 		{
-			_0024Qkb(_1);
+			_0024smb(_1);
 		}
 	}
 
-	protected void _0024DXB(HomeTravelInfo _1, int _1)
+	protected void _0024DYB(HomeTravelInfo _1, int _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding == null)
 		{
 			return;
@@ -3355,9 +3355,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		int num2 = (int)Math.Floor((_1.EndTime - _1.StartTime).TotalSeconds);
 		JArray jArray = new JArray();
-		int num3 = _0024kPB()._0024HkD(RectificationFunctionType.AddTravelResourcesQuantity, _1.CityId);
-		int num4 = _0024kPB()._0024HkD(RectificationFunctionType.AddTravelCharacterSpecialResourcesQuantity);
-		int num5 = _0024kPB()._0024HkD(RectificationFunctionType.AddTravelCharacterExpQuantity);
+		int num3 = _0024fQB()._0024XpD(RectificationFunctionType.AddTravelResourcesQuantity, _1.CityId);
+		int num4 = _0024fQB()._0024XpD(RectificationFunctionType.AddTravelCharacterSpecialResourcesQuantity);
+		int num5 = _0024fQB()._0024XpD(RectificationFunctionType.AddTravelCharacterExpQuantity);
 		JObject jObject = new JObject();
 		jObject.Add("effectid", 10);
 		jObject.Add("value", num3);
@@ -3373,9 +3373,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		m_operateLog.OutputHomeBuildTourOperateLog(_1.CityId, cityInfo.Exp, cityInfo.Level, list, _1, _1.StartTime.Ticks.ToString(), num, _1.EventIds, list2, JsonConvert.SerializeObject(jArray), num2);
 	}
 
-	public void _0024Uae(int _1, int _1)
+	public void _0024Rge(int _1, int _1)
 	{
-		ITravelHomeBuilding travelHomeBuilding = _0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		ITravelHomeBuilding travelHomeBuilding = _0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		List<HomeTravelCharacterInfo> list = new List<HomeTravelCharacterInfo>();
 		if (_1 == 0)
 		{
@@ -3396,9 +3396,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	public void _0024vae(int _1, int _1)
+	public void _0024sge(int _1, int _1)
 	{
-		ITravelHomeBuilding travelHomeBuilding = _0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		ITravelHomeBuilding travelHomeBuilding = _0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		List<HomeTravelCityInfo> list = new List<HomeTravelCityInfo>();
 		if (_1 == 0)
 		{
@@ -3419,9 +3419,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	public void _0024Vae(int _1, int _1)
+	public void _0024Sge(int _1, int _1)
 	{
-		ITravelHomeBuilding travelHomeBuilding = _0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		ITravelHomeBuilding travelHomeBuilding = _0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		List<HomeTravelCharacterInfo> list = new List<HomeTravelCharacterInfo>();
 		if (_1 == 0)
 		{
@@ -3438,13 +3438,13 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		foreach (HomeTravelCharacterInfo item in list)
 		{
-			_0024cXB(item.CharacterId, _1);
+			_0024cYB(item.CharacterId, _1);
 		}
 	}
 
-	public void _0024wae(int _1, int _1)
+	public void _0024tge(int _1, int _1)
 	{
-		ITravelHomeBuilding travelHomeBuilding = _0024HVD<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		ITravelHomeBuilding travelHomeBuilding = _0024zAe<ITravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		List<HomeTravelCityInfo> list = new List<HomeTravelCityInfo>();
 		if (_1 == 0)
 		{
@@ -3466,9 +3466,9 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	public void _0024Wae(int _1, int _1)
+	public void _0024Tge(int _1, int _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = _0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = _0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		new List<int>();
 		List<int> list = new List<int>();
 		if (_1 == 0)
@@ -3492,7 +3492,7 @@ public abstract class GamePlayerCompHomeBase : GamePlayerCompBase, IGamePlayerCo
 			list.Add(_1);
 		}
 		List<HomeTravelCharacterInfo> list2 = new List<HomeTravelCharacterInfo>(travelHomeBuilding.GetCharacterInfos());
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		foreach (int item2 in list)
 		{
 			if (item2 != 0)

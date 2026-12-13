@@ -12,7 +12,7 @@ public class ActionProcessFacilitieChangeVisibleClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessFacilitieChangeVisible.m_owner._0024EbC();
+		int num = actionProcessFacilitieChangeVisible.m_owner._0024AFC();
 		if (!(actionProcessFacilitieChangeVisible.m_owner is BattleActorFacilitie battleActorFacilitie))
 		{
 			End();

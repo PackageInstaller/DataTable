@@ -10,10 +10,10 @@ public class ActorSkillStealBuf : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		m_owner._0024bab();
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
+		m_owner._0024Cab();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
 		int num = m_conf.FuncParams.get_Item(0);
 		BufCategory[] array = new BufCategory[m_conf.FuncParams.Count - 1];
 		for (int i = 1; i < m_conf.FuncParams.Count; i++)
@@ -22,12 +22,12 @@ public class ActorSkillStealBuf : ActorSkillNonNormalAttackBase
 		}
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			m_owner._0024VcC(skillPipeTarget, array, num);
+			m_owner._0024rGC(skillPipeTarget, array, num);
 		}
 		foreach (BattleActorBase skillPipeTarget2 in m_skillPipeTargetList)
 		{
-			actionProcessAttackBase._0024KZA(skillPipeTarget2._0024EbC());
+			actionProcessAttackBase._0024mZA(skillPipeTarget2._0024AFC());
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 }

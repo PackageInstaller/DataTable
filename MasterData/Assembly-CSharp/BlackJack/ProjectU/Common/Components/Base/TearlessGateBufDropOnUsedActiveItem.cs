@@ -7,13 +7,13 @@ public class TearlessGateBufDropOnUsedActiveItem : TearlessGateBufTriggerable
 	{
 	}
 
-	public override bool _0024sIe()
+	public override bool _0024epe()
 	{
-		if (!base._0024sIe())
+		if (!base._0024epe())
 		{
 			return false;
 		}
-		int num = m_env._0024UHe(TearlessGateStatType.UseAciveItem);
+		int num = m_env._0024Goe(TearlessGateStatType.UseAciveItem);
 		if (num == 0)
 		{
 			return false;
@@ -21,8 +21,8 @@ public class TearlessGateBufDropOnUsedActiveItem : TearlessGateBufTriggerable
 		return num % Config.P2 == 0;
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024RHe(Config.ID, Config.P1);
+		m_env._0024Doe(Config.ID, Config.P1);
 	}
 }

@@ -38,9 +38,9 @@ public class LTBFMissionDayToggleCtrl : UIControllerBase
 	{
 		Day = _1;
 		m_dayText.SetTextSafely(string.Format(StringTableId.StringTableId_TheDayth.GetString(), UIUtility.GetChineseNumbers(_1)));
-		m_dayRedComp._0024dpb(0, _1.ID.ToString(), _1: false);
-		m_dayRedComp._0024dpb(1, _1.ToString());
-		m_dayRedComp._0024cpb();
+		m_dayRedComp._0024Gpb(0, _1.ID.ToString(), _1: false);
+		m_dayRedComp._0024Gpb(1, _1.ToString());
+		m_dayRedComp._0024Fpb();
 	}
 
 	public void UpdateInfo(bool _1)

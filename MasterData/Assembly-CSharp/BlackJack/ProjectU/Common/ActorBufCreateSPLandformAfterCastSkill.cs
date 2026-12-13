@@ -10,28 +10,28 @@ public class ActorBufCreateSPLandformAfterCastSkill : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorSkillBase actionInitiatorActiveSkill = m_owner._0024OBC().ActionInitiatorActiveSkill;
-		if (actionInitiatorActiveSkill == null || _0024al() != actionInitiatorActiveSkill._0024boC())
+		ActorSkillBase actionInitiatorActiveSkill = m_owner._0024kgC().ActionInitiatorActiveSkill;
+		if (actionInitiatorActiveSkill == null || _0024al() != actionInitiatorActiveSkill._0024ysC())
 		{
 			return;
 		}
-		IEnumerable<BattleGrid> enumerable = actionInitiatorActiveSkill._0024cEA();
+		IEnumerable<BattleGrid> enumerable = actionInitiatorActiveSkill._0024aEA();
 		if (_0024jM(out var ))
 		{
-			BattleGrid battleGrid = actionInitiatorActiveSkill._0024aEA();
+			BattleGrid battleGrid = actionInitiatorActiveSkill._0024yeA();
 			if (battleGrid == null)
 			{
 				return;
 			}
-			BattleDir value = actionInitiatorActiveSkill._0024boC()._0024PbC();
-			Grid2D? grid2D = actionInitiatorActiveSkill._0024PeA();
+			BattleDir value = actionInitiatorActiveSkill._0024ysC()._0024LFC();
+			Grid2D? grid2D = actionInitiatorActiveSkill._0024NeA();
 			if (grid2D.HasValue && (grid2D.Value.X != 0 || grid2D.Value.Y != 0))
 			{
-				value = Grid2D.Zero._0024Gfb(grid2D.Value);
+				value = Grid2D.Zero._0024ifb(grid2D.Value);
 			}
-			enumerable = SkillFormHelper._0024Ay(_0024El(), battleGrid, value, );
+			enumerable = SkillFormHelper._0024ay(_0024El(), battleGrid, value, );
 		}
 		this._0024qp(_0024IM(), enumerable, _1: false);
 	}

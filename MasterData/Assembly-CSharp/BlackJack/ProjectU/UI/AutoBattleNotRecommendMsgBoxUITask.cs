@@ -93,7 +93,7 @@ public class AutoBattleNotRecommendMsgBoxUITask(string _1) : UITask(_1)
 	{
 		CloseInternal(() =>
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SetAutoState, true, true);
+			Singleton<EventManager>.Instance._0024wNb(EventID.Battle_SetAutoState, true, true);
 		});
 	}
 

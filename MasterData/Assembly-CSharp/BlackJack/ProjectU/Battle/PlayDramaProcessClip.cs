@@ -45,7 +45,7 @@ public class PlayDramaProcessClip : ActionProcessClip
 		{
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
 			DramaTimeline dramaTimeline = null;
-			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub(_1.Animation);
+			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(_1.Animation);
 			if (dramaSequenceAnimationWrap != null)
 			{
 				dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -111,7 +111,7 @@ public class PlayDramaProcessClip : ActionProcessClip
 				Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(m_grid2D.Value);
 				sceneActor.transform.position = posFollowGrid2D;
 				sceneActor.BattleActorInfo.RawLocation = m_grid2D.Value;
-				sceneActor.BattleActorInfo._0024jtb(m_grid2D.Value);
+				sceneActor.BattleActorInfo._0024Ntb(m_grid2D.Value);
 				Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(m_actorId);
 			}
 		}

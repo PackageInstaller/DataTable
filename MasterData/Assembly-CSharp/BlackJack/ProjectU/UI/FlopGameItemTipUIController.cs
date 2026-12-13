@@ -60,7 +60,7 @@ public class FlopGameItemTipUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_itemNameText.text = ConfigDataUtils._0024kGb(m_item.ItemConfig.ItemNameStrKey);
+		m_itemNameText.text = ConfigDataUtils._0024MGb(m_item.ItemConfig.ItemNameStrKey);
 		m_iconImage.sprite = AssetUtility.GetSprite(m_item.ItemConfig.ItemIcon);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_item.m_itemId);
 		m_rangeText.text = ConfGateItemInfo.Field;

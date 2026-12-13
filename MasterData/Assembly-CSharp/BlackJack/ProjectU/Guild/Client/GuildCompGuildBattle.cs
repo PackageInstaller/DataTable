@@ -28,8 +28,8 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 		{
 			return false;
 		}
-		m_compExpeditionTeam = m_owner._0024QXc() as IGuildCompExpeditionTeam;
-		m_compBattlePve = m_owner._0024rXc() as IGuildCompBattlePve;
+		m_compExpeditionTeam = m_owner._0024McC() as IGuildCompExpeditionTeam;
+		m_compBattlePve = m_owner._0024ncC() as IGuildCompBattlePve;
 		return true;
 	}
 
@@ -91,7 +91,7 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 			_1.Score = _1;
 			m_dc.AddScore(_1);
 			m_compExpeditionTeam.UseExpeditionTeam(_1.TeamIdx, _1, _1);
-			m_compMembersBase._0024Qxc(_1, _1);
+			m_compMembersBase._0024MBC(_1, _1);
 		}
 	}
 
@@ -103,18 +103,18 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 			m_dc.AddScore(_1);
 			m_compExpeditionTeam.UseExpeditionTeam(_1.TeamIdx, _1, _1);
 			m_compBattlePve.UpdatePveLevelGroupId(_1.LibraryId, _1.NextLevelGroupId);
-			m_compMembersBase._0024Qxc(_1, _1);
+			m_compMembersBase._0024MBC(_1, _1);
 		}
 	}
 
 	public void OnGuildBattleUrgeAttackAck(string _1)
 	{
-		m_compMembersBase._0024Rxc(_1);
+		m_compMembersBase._0024NBC(_1);
 	}
 
 	public void OnGuildBattleAutoUrgeAttackAck()
 	{
-		m_compMembersBase._0024sxc();
+		m_compMembersBase._0024oBC();
 	}
 
 	public void OnGuildBattleSetAttackInstructionAck(ulong _1, int _1)
@@ -243,6 +243,6 @@ public class GuildCompGuildBattle : GuildCompGuildBattleBase, IGuildCompGuildBat
 		}
 		m_compExpeditionTeam.UseExpeditionTeamBySweep(_1, _1);
 		m_compBattlePve.UpdatePveLevelGroupId(_1, _1);
-		m_compMembersBase._0024Qxc(_1, _1);
+		m_compMembersBase._0024MBC(_1, _1);
 	}
 }

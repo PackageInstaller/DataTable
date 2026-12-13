@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ITianDiZhanJiDataContainerBase
 {
-	TianDiZhanJiEntryInfo _0024idE(int _1);
+	TianDiZhanJiEntryInfo _0024QJE(int _1);
 
-	TianDiZhanJiChallengeLevelInfo _0024IdE(int _1);
+	TianDiZhanJiChallengeLevelInfo _0024rJE(int _1);
 
-	void _0024jdE(TianDiZhanJiChallengeLevelInfo _1);
+	void _0024RJE(TianDiZhanJiChallengeLevelInfo _1);
 
-	void _0024JdE(IEnumerable<int> _1);
+	void _0024sJE(IEnumerable<int> _1);
 
-	IEnumerable<int> _0024kdE();
+	IEnumerable<int> _0024SJE();
 
-	void _0024KdE(TianDiZhanJiEntryInfo _1);
+	void _0024tJE(TianDiZhanJiEntryInfo _1);
 
-	HashSet<int> _0024ldE();
+	HashSet<int> _0024TJE();
 
-	void _0024LdE(int _1);
+	void _0024uJE(int _1);
 }

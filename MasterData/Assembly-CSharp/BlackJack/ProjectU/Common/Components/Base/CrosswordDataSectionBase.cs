@@ -10,7 +10,7 @@ public abstract class CrosswordDataSectionBase : DataSection
 
 	public List<int> m_completedLevelIds = new List<int>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Crossword;
 	}

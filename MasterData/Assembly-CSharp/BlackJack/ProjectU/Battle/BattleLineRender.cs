@@ -57,7 +57,7 @@ public class BattleLineRender : MonoBehaviour
 			Vector3[] array = new Vector3[_1];
 			for (int i = 0; i < _1; i++)
 			{
-				array[i] = CatmullRom._0024jqb(m_Vectors, (float)i / (float)_1);
+				array[i] = CatmullRom._0024Mqb(m_Vectors, (float)i / (float)_1);
 			}
 			m_lineRenderer.positionCount = _1;
 			m_lineRenderer.SetPositions(array);

@@ -12,7 +12,7 @@ public static class ConfigDataRandomEventCategoryInfoReflection
 
 	static ConfigDataRandomEventCategoryInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CidDb25maWdEYXRhUmFuZG9tRXZlbnRDYXRlZ29yeUluZm8ucHJvdG8SFEJs\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\n            dWJEYXRhRGVmaW5lLnByb3RvIkEKIUNvbmZpZ0RhdGFSYW5kb21FdmVudENh\n            dGVnb3J5SW5mbxIKCgJJRBgCIAEoBRIQCghFdmVudElkcxgDIAMoBWIGcHJv\n            dG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CidDb25maWdEYXRhUmFuZG9tRXZlbnRDYXRlZ29yeUluZm8ucHJvdG8SFEJs\r\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\r\n            dWJEYXRhRGVmaW5lLnByb3RvIkEKIUNvbmZpZ0RhdGFSYW5kb21FdmVudENh\r\n            dGVnb3J5SW5mbxIKCgJJRBgCIAEoBRIQCghFdmVudElkcxgDIAMoBWIGcHJv\r\n            dG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

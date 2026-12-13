@@ -136,7 +136,7 @@ public class FaBaoChallengeUITask(string _1) : UITask(_1)
 		}
 		if (m_levelDifficulty <= 0 && m_difficultyLevels.Count > 0)
 		{
-			int num = GameStaticVar.gamePlayer._0024VdD();
+			int num = GameStaticVar.gamePlayer._0024uiD();
 			m_levelDifficulty = ((num <= m_difficultyLevels.get_Item(0)) ? m_difficultyLevels.get_Item(0) : m_difficultyLevels.get_Item(m_difficultyLevels.Count - 1));
 			for (int i = 0; i < m_difficultyLevels.Count - 1; i++)
 			{

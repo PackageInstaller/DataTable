@@ -84,13 +84,13 @@ public class ComposeLianHuaWeaponSuccessUIController : UIControllerBase
 	public void ShowWeaponSuccess(StaticActor _1)
 	{
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Show");
-		WeaponInfo weaponInfo = _1._0024fid();
+		WeaponInfo weaponInfo = _1._0024HMd();
 		int grade = weaponInfo.Grade;
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024WDC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
 		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo2 = (m_preGradeInfo = weaponInfo.Config.GradeInfos.get_Item(grade - 1));
 		m_curGradeInfo = configDataWeaponGradeInfo;
 		m_hasNewProp = false;
-		m_weaponNameText.text = ConfigDataUtils._0024kGb(configDataWeaponGradeInfo.NameStrKey);
+		m_weaponNameText.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
 		if (!string.IsNullOrEmpty(configDataWeaponGradeInfo.Image))
 		{
 			m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
@@ -160,17 +160,17 @@ public class ComposeLianHuaWeaponSuccessUIController : UIControllerBase
 			{
 			case 0:
 				_ = m_curGradeInfo.ActorBuffId1;
-				text2 = ConfigDataUtils._0024kGb(m_curGradeInfo.BuffId1DesStrKey);
+				text2 = ConfigDataUtils._0024MGb(m_curGradeInfo.BuffId1DesStrKey);
 				flag = m_curGradeInfo.ActorBuffId1 != m_preGradeInfo.ActorBuffId1;
 				break;
 			case 1:
 				_ = m_curGradeInfo.ActorBuffId2;
-				text2 = ConfigDataUtils._0024kGb(m_curGradeInfo.BuffId2DesStrKey);
+				text2 = ConfigDataUtils._0024MGb(m_curGradeInfo.BuffId2DesStrKey);
 				flag = m_curGradeInfo.ActorBuffId2 != m_preGradeInfo.ActorBuffId2;
 				break;
 			default:
 				_ = m_curGradeInfo.ActorBuffId3;
-				text2 = ConfigDataUtils._0024kGb(m_curGradeInfo.BuffId3DesStrKey);
+				text2 = ConfigDataUtils._0024MGb(m_curGradeInfo.BuffId3DesStrKey);
 				flag = m_curGradeInfo.ActorBuffId3 != m_preGradeInfo.ActorBuffId3;
 				break;
 			}

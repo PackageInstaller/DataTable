@@ -25,7 +25,7 @@ public class ProtectProcessClip : ProcessClip
 		SceneActorBase protecter = BattleSceneActorManager.Instance.GetSceneActor(protecterId);
 		Vector3 position = BattleSceneActorManager.Instance.GetSceneActor(attackerId).transform.position;
 		Vector3 targetPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(targetGridPos);
-		Singleton<EventManager>.Instance._0024SNb(EventID.CombatUIProtect, attackerId, protecterId);
+		Singleton<EventManager>.Instance._0024wNb(EventID.CombatUIProtect, attackerId, protecterId);
 		Grid2D rawLocation = protecter.BattleActorInfo.RawLocation;
 		Vector3 vector = position - targetPos;
 		vector.y = 0f;
@@ -36,7 +36,7 @@ public class ProtectProcessClip : ProcessClip
 			OnNewProtectClip(protecter, targetPos);
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = protecter.DramaContainer._0024Jub("Guard");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = protecter.DramaContainer._0024oub("Guard");
 		if (dramaSequenceAnimationWrap == null)
 		{
 			OnNewProtectClip(protecter, targetPos);

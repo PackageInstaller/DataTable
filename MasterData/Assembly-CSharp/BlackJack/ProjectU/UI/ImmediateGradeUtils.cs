@@ -20,7 +20,7 @@ public static class ImmediateGradeUtils
 		}
 		if (configDataShenlinjindanInfo.IsCommon())
 		{
-			foreach (BagItem item in GameStaticVar.gamePlayer._0024LcD<BagItem>(ItemType.ItemType_Shenlinjindan))
+			foreach (BagItem item in GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_Shenlinjindan))
 			{
 				ConfigDataShenlinjindanInfo configDataShenlinjindanInfo2 = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(item.m_itemId);
 				if (configDataShenlinjindanInfo2 != null && configDataShenlinjindanInfo2.IsSpecificForCharacter(_1))
@@ -44,9 +44,9 @@ public static class ImmediateGradeUtils
 	public static void CreateLvItemInfo(StaticActor _1, int _1, List<FuncItemInfo> _1)
 	{
 		FuncItemInfo funcItemInfo = new FuncItemInfo(GameFunctionType.GameFunctionType_CharacterAddExpLevelUP);
-		funcItemInfo.m_showNameStr = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip11);
-		funcItemInfo.m_curValue = _1._0024fbC();
-		funcItemInfo.m_aimValue = ((_1 > _1._0024fbC()) ? _1 : _1._0024fbC());
+		funcItemInfo.m_showNameStr = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip11);
+		funcItemInfo.m_curValue = _1._0024bFC();
+		funcItemInfo.m_aimValue = ((_1 > _1._0024bFC()) ? _1 : _1._0024bFC());
 		funcItemInfo.m_showEvaluateLv = false;
 		_1.Add(funcItemInfo);
 	}
@@ -54,22 +54,22 @@ public static class ImmediateGradeUtils
 	public static void CreateWeaponInfo(StaticActor _1, ConfigDataShenlinjindanInfo _1, List<FuncItemInfo> _1)
 	{
 		FuncItemInfo funcItemInfo = new FuncItemInfo(GameFunctionType.GameFunctionType_WeaponEnhance);
-		funcItemInfo.m_showNameStr = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip1);
-		funcItemInfo.m_curValue = _1._0024vDC();
+		funcItemInfo.m_showNameStr = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip1);
+		funcItemInfo.m_curValue = _1._0024QiC();
 		int weaponEnhanceLevel = _1.WeaponEnhanceLevel;
 		funcItemInfo.m_aimValue = ((weaponEnhanceLevel > funcItemInfo.m_curValue) ? weaponEnhanceLevel : funcItemInfo.m_curValue);
-		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024QeC());
+		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024MIC());
 		ConfigDataCharacterEvaluateInfo characterEvaluateInfoByJindan = GetCharacterEvaluateInfoByJindan(_1, _1);
 		int _2 = 0;
-		funcItemInfo.m_evaluateLv = CharacterUtil.GetCharacterEvaluateWeaponEnhance(_1._0024QeC(), characterEvaluateInfoById, ref _2);
-		funcItemInfo.m_nextEvaluateLv = GetCharacterEvaluateWeaponEnhance(_1._0024QeC(), characterEvaluateInfoByJindan, funcItemInfo.m_aimValue);
+		funcItemInfo.m_evaluateLv = CharacterUtil.GetCharacterEvaluateWeaponEnhance(_1._0024MIC(), characterEvaluateInfoById, ref _2);
+		funcItemInfo.m_nextEvaluateLv = GetCharacterEvaluateWeaponEnhance(_1._0024MIC(), characterEvaluateInfoByJindan, funcItemInfo.m_aimValue);
 		_1.Add(funcItemInfo);
 	}
 
 	public static ConfigDataCharacterEvaluateInfo GetCharacterEvaluateInfoByJindan(StaticActor _1, ConfigDataShenlinjindanInfo _1)
 	{
-		int num = ((_1.CharLevel > GameStaticVar.gamePlayer._0024VdD()) ? _1.CharLevel : GameStaticVar.gamePlayer._0024VdD());
-		return GetCharacterEvaluateInfoById(_1._0024QeC(), num);
+		int num = ((_1.CharLevel > GameStaticVar.gamePlayer._0024uiD()) ? _1.CharLevel : GameStaticVar.gamePlayer._0024uiD());
+		return GetCharacterEvaluateInfoById(_1._0024MIC(), num);
 	}
 
 	public static void CreateEquipInfo(StaticActor _1, ConfigDataShenlinjindanInfo _1, List<FuncItemInfo> _1)
@@ -87,7 +87,7 @@ public static class ImmediateGradeUtils
 	public static FuncItemInfo GetEquipByType(StaticActor _1, ConfigDataShenlinjindanInfo _1, CharacterEquipType _1)
 	{
 		FuncItemInfo funcItemInfo = new FuncItemInfo(GameFunctionType.GameFunctionType_EquipEnhance);
-		CharacterEquipInfo characterEquipInfo = _1._0024bhd(_1);
+		CharacterEquipInfo characterEquipInfo = _1._0024DLd(_1);
 		CharacterUtil.GetConfEquipRarityInfo(characterEquipInfo);
 		funcItemInfo.m_curValue = characterEquipInfo.Section;
 		int equipEnhanceLevel = _1.EquipEnhanceLevel;
@@ -95,45 +95,45 @@ public static class ImmediateGradeUtils
 		switch (_1)
 		{
 		case CharacterEquipType.CharacterEquipType_Cuirass:
-			funcItemInfo.m_showNameStr = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTipHead);
+			funcItemInfo.m_showNameStr = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTipHead);
 			break;
 		case CharacterEquipType.CharacterEquipType_Hangings:
-			funcItemInfo.m_showNameStr = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip4);
+			funcItemInfo.m_showNameStr = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip4);
 			break;
 		case CharacterEquipType.CharacterEquipType_Helmet:
-			funcItemInfo.m_showNameStr = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip5);
+			funcItemInfo.m_showNameStr = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip5);
 			break;
 		default:
-			funcItemInfo.m_showNameStr = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip6);
+			funcItemInfo.m_showNameStr = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip6);
 			break;
 		}
-		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024QeC());
+		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024MIC());
 		int _2 = 0;
-		funcItemInfo.m_evaluateLv = CharacterUtil.GetCharacterEvaluateEquipLv(_1._0024QeC(), characterEvaluateInfoById, ref _2);
+		funcItemInfo.m_evaluateLv = CharacterUtil.GetCharacterEvaluateEquipLv(_1._0024MIC(), characterEvaluateInfoById, ref _2);
 		ConfigDataCharacterEvaluateInfo characterEvaluateInfoByJindan = GetCharacterEvaluateInfoByJindan(_1, _1);
-		funcItemInfo.m_nextEvaluateLv = GetCharacterEvaluateEquipLv(_1._0024QeC(), characterEvaluateInfoByJindan, funcItemInfo.m_aimValue * 4);
+		funcItemInfo.m_nextEvaluateLv = GetCharacterEvaluateEquipLv(_1._0024MIC(), characterEvaluateInfoByJindan, funcItemInfo.m_aimValue * 4);
 		return funcItemInfo;
 	}
 
 	public static void CreateInnerInfo(StaticActor _1, ConfigDataShenlinjindanInfo _1, List<FuncItemInfo> _1)
 	{
 		FuncItemInfo funcItemInfo = new FuncItemInfo(GameFunctionType.GameFunctionType_InnerPower);
-		funcItemInfo.m_showNameStr = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip2);
-		funcItemInfo.m_curValue = _1._0024thd(InnerPowerBranch.InnerPowerBranch_Main);
+		funcItemInfo.m_showNameStr = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip2);
+		funcItemInfo.m_curValue = _1._0024VLd(InnerPowerBranch.InnerPowerBranch_Main);
 		int innerPowerMainLevel = _1.InnerPowerMainLevel;
 		funcItemInfo.m_aimValue = ((innerPowerMainLevel > funcItemInfo.m_curValue) ? innerPowerMainLevel : funcItemInfo.m_curValue);
-		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024QeC());
+		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024MIC());
 		ConfigDataCharacterEvaluateInfo characterEvaluateInfoByJindan = GetCharacterEvaluateInfoByJindan(_1, _1);
 		int _2 = 0;
-		funcItemInfo.m_evaluateLv = CharacterUtil.GetCharacterInnerMain(_1._0024QeC(), characterEvaluateInfoById, ref _2);
-		funcItemInfo.m_nextEvaluateLv = GetCharacterInnerMain(_1._0024QeC(), characterEvaluateInfoByJindan, funcItemInfo.m_aimValue);
+		funcItemInfo.m_evaluateLv = CharacterUtil.GetCharacterInnerMain(_1._0024MIC(), characterEvaluateInfoById, ref _2);
+		funcItemInfo.m_nextEvaluateLv = GetCharacterInnerMain(_1._0024MIC(), characterEvaluateInfoByJindan, funcItemInfo.m_aimValue);
 		_1.Add(funcItemInfo);
 	}
 
 	public static void CreateStarInfo(StaticActor _1, ConfigDataShenlinjindanInfo _1, List<FuncItemInfo> _1)
 	{
 		FuncItemInfo info = new FuncItemInfo(GameFunctionType.GameFunctionType_CharacterStargazingUI);
-		int charId = _1._0024QeC();
+		int charId = _1._0024MIC();
 		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(charId);
 		if (configDataCharacterStargazingInfo == null)
 		{
@@ -144,9 +144,9 @@ public static class ImmediateGradeUtils
 		List<int> stargazingStarLevel = _1.StargazingStarLevel;
 		RepeatedField<int> starStepKey = configDataCharacterStargazingInfo.StarStepKey;
 		List<int> stargazingBigStarLevel = _1.StargazingBigStarLevel;
-		List<CharacterStargazingStepInfo> arg = _1._0024hjC().ToList();
-		List<CharacterStargazingStepInfo> arg2 = _1._0024ijC().ToList();
-		ConfigDataCharacterEvaluateInfo cfg = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024QeC());
+		List<CharacterStargazingStepInfo> arg = _1._0024DNC().ToList();
+		List<CharacterStargazingStepInfo> arg2 = _1._0024ENC().ToList();
+		ConfigDataCharacterEvaluateInfo cfg = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024MIC());
 		int curlv = 0;
 		Action<List<int>, List<int>, List<CharacterStargazingStepInfo>, bool> action = (List<int> list, List<int> list2, List<CharacterStargazingStepInfo> list3, bool flag) =>
 		{
@@ -162,7 +162,7 @@ public static class ImmediateGradeUtils
 						FuncItemInfo funcItemInfo = CreateItemInfo(_1, characterStargazingStepInfo, num, flag);
 						funcItemInfo.m_evaluateLv = CharacterUtil.GetCharacterEvaluateDestinyLevel(charId, cfg, ref curlv);
 						ConfigDataCharacterEvaluateInfo characterEvaluateInfoByJindan = GetCharacterEvaluateInfoByJindan(_1, _1);
-						info.m_nextEvaluateLv = GetCharacterEvaluateDestinyLevel(_1._0024QeC(), characterEvaluateInfoByJindan, _1);
+						info.m_nextEvaluateLv = GetCharacterEvaluateDestinyLevel(_1._0024MIC(), characterEvaluateInfoByJindan, _1);
 						_1.Add(funcItemInfo);
 					}
 				}
@@ -175,7 +175,7 @@ public static class ImmediateGradeUtils
 	public static FuncItemInfo CreateItemInfo(StaticActor _1, CharacterStargazingStepInfo _1, int _1, bool _1 = false)
 	{
 		FuncItemInfo funcItemInfo = new FuncItemInfo(GameFunctionType.GameFunctionType_CharacterStargazingUI);
-		string text = ((!_1) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip13) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip7));
+		string text = ((!_1) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip13) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip7));
 		funcItemInfo.m_showNameStr = text + ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1.StepId).Name;
 		funcItemInfo.m_curValue = ((_1.Level >= 0) ? _1.Level : 0);
 		funcItemInfo.m_aimValue = ((_1 > funcItemInfo.m_curValue) ? _1 : funcItemInfo.m_curValue);
@@ -184,8 +184,8 @@ public static class ImmediateGradeUtils
 
 	public static void CalculateExpMat(StaticActor _1, int _1, List<ItemInfo> _1)
 	{
-		int num = _1._0024fbC();
-		int num2 = ((num < _1) ? GameStaticVar.gamePlayer._0024gPd(_1._0024QeC()) : 0);
+		int num = _1._0024bFC();
+		int num2 = ((num < _1) ? GameStaticVar.gamePlayer._0024kud(_1._0024MIC()) : 0);
 		foreach (KeyValuePair<int, ConfigDataCharacterLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterLevelInfo())
 		{
 			if (item.Value.ID > num && item.Value.ID < _1)
@@ -221,9 +221,9 @@ public static class ImmediateGradeUtils
 
 	public static void CalculateWeaponMat(StaticActor _1, int _1, List<ItemInfo> _1)
 	{
-		for (int i = _1._0024vDC(); i < _1; i++)
+		for (int i = _1._0024QiC(); i < _1; i++)
 		{
-			foreach (ItemInfo item in _1._0024gid(i))
+			foreach (ItemInfo item in _1._0024IMd(i))
 			{
 				_1.Add(item);
 			}
@@ -232,11 +232,11 @@ public static class ImmediateGradeUtils
 
 	public static void CalculateEquipMat(StaticActor _1, int _1, CharacterEquipType _1, List<ItemInfo> _1)
 	{
-		int section = _1._0024bhd(_1).Section;
+		int section = _1._0024DLd(_1).Section;
 		int num = 0;
 		for (int i = section; i < _1; i++)
 		{
-			ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfoByIdAndType = CharacterUtil.GetConfEquipEnhanceInfoByIdAndType(_1._0024QeC(), _1, i);
+			ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfoByIdAndType = CharacterUtil.GetConfEquipEnhanceInfoByIdAndType(_1._0024MIC(), _1, i);
 			foreach (ItemInfo needItem in confEquipEnhanceInfoByIdAndType.NeedItems)
 			{
 				_1.Add(needItem);
@@ -255,12 +255,12 @@ public static class ImmediateGradeUtils
 
 	public static void CalculateInnerMat(StaticActor _1, int _1, List<ItemInfo> _1)
 	{
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(num);
 		configDataInnerPowerInfo.GetMaxInnerPowerUnitLevel(InnerPowerBranch.InnerPowerBranch_Main);
 		Dictionary<int, Dictionary<int, ConfigDataInnerPowerLearnNeedItemInfo>> charId2Infos = ConfigDataInnerPowerLearnNeedItemInfo.CharId2Infos;
 		RepeatedField<int> mainUnits = configDataInnerPowerInfo.MainUnits;
-		int num2 = _1._0024thd(InnerPowerBranch.InnerPowerBranch_Main);
+		int num2 = _1._0024VLd(InnerPowerBranch.InnerPowerBranch_Main);
 		for (int i = 0; i < mainUnits.Count; i++)
 		{
 			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerUnitInfo(mainUnits.get_Item(i));
@@ -274,9 +274,9 @@ public static class ImmediateGradeUtils
 
 	public static void CalculateDestinyMat(StaticActor _1, ConfigDataShenlinjindanInfo _1, List<ItemInfo> _1)
 	{
-		int num = _1._0024QeC();
-		List<CharacterStargazingStepInfo> arg = _1._0024hjC().ToList();
-		List<CharacterStargazingStepInfo> arg2 = _1._0024ijC().ToList();
+		int num = _1._0024MIC();
+		List<CharacterStargazingStepInfo> arg = _1._0024DNC().ToList();
+		List<CharacterStargazingStepInfo> arg2 = _1._0024ENC().ToList();
 		Action<List<int>, List<int>, List<CharacterStargazingStepInfo>> action = (List<int> list, List<int> list2, List<CharacterStargazingStepInfo> list3) =>
 		{
 			for (int i = 0; i < list.Count; i++)
@@ -304,7 +304,7 @@ public static class ImmediateGradeUtils
 
 	public static void CalculateDestinyMat(StaticActor _1, CharacterStargazingStepInfo _1, int _1, List<ItemInfo> _1)
 	{
-		_1._0024QeC();
+		_1._0024MIC();
 		ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1.StepId);
 		int level = _1.Level;
 		foreach (KeyValuePair<int, ConfigDataCharacterStargazingLevelInfo> item2 in ConfigDataLoader.Instance.GetCharacterStargazingAllLevelInfo(_1.StepId))
@@ -332,16 +332,16 @@ public static class ImmediateGradeUtils
 		switch (_1)
 		{
 		case CharacterUtil.EvaluateLv.A:
-			_1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTipA);
+			_1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTipA);
 			break;
 		case CharacterUtil.EvaluateLv.B:
-			_1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTipB);
+			_1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTipB);
 			break;
 		case CharacterUtil.EvaluateLv.C:
-			_1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTipC);
+			_1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTipC);
 			break;
 		default:
-			_1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTipD);
+			_1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTipD);
 			break;
 		}
 	}

@@ -137,7 +137,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 	{
 		m_uiType = _1;
 		m_group = _1;
-		m_forCrystal = GameStaticVar.gamePlayer._0024RXD(_1);
+		m_forCrystal = GameStaticVar.gamePlayer._0024Pde(_1);
 		m_evolveCfg = HuanShouUtils.GetEvolveInfoCfg(m_forCrystal);
 		m_removeList.Clear();
 		UpdateShowCitiaos();
@@ -262,11 +262,11 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 			bool flag2 = HasGot(valueSafely.ID);
 			bool flag3 = HasDelete(valueSafely.ID);
 			bool flag4 = GetNeedRemoveCount(m_group) > 0;
-			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024vFe() + 1);
+			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
 			bool flag5 = false;
 			if (commonConfByEvolveTimes != null)
 			{
-				flag5 = m_forCrystal._0024XFe().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+				flag5 = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 			}
 			_1.RefreshView(m_uiType, valueSafely, flag, flag2, flag3, flag4, flag5);
 		}
@@ -283,15 +283,15 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024vFe() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
 		bool flag = false;
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024XFe().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg12));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
 			return;
 		}
 		if (m_removeList.Contains(valueSafely))
@@ -304,7 +304,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 			{
 				if (GetNeedRemoveTotalCount() > m_removeList.Count)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg12));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
 				}
 				return;
 			}
@@ -329,11 +329,11 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 			bool flag2 = HasGot(valueSafely.ID);
 			bool flag3 = HasDelete(valueSafely.ID);
 			bool flag4 = GetNeedRemoveCount(m_group) > 0;
-			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024vFe() + 1);
+			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
 			bool flag5 = false;
 			if (commonConfByEvolveTimes != null)
 			{
-				flag5 = m_forCrystal._0024XFe().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+				flag5 = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 			}
 			_1.RefreshView(m_uiType, valueSafely, flag, flag2, flag3, flag4, flag5);
 		}
@@ -350,15 +350,15 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024vFe() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
 		bool flag = false;
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024XFe().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg12));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
 			return;
 		}
 		if (m_removeList.Contains(valueSafely))
@@ -371,7 +371,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 			{
 				if (GetNeedRemoveTotalCount() > m_removeList.Count)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg12));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
 				}
 				return;
 			}
@@ -383,9 +383,9 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 	private void UpdateShowCitiaos()
 	{
 		SBSectHuanShouCrystalType sBSectHuanShouCrystalType = SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None;
-		if (m_forCrystal != null && m_forCrystal._0024TFe() != null)
+		if (m_forCrystal != null && m_forCrystal._0024Fme() != null)
 		{
-			sBSectHuanShouCrystalType = m_forCrystal._0024TFe().Type;
+			sBSectHuanShouCrystalType = m_forCrystal._0024Fme().Type;
 		}
 		m_showCiTiaos.Clear();
 		foreach (KeyValuePair<int, ConfigDataSBSectHuanShouCrystalTermInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalTermInfo())
@@ -403,11 +403,11 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		{
 			return 0;
 		}
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024vFe() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
 		bool flag = false;
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024XFe().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
@@ -428,10 +428,10 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 			return 0;
 		}
 		bool flag = false;
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024vFe() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024XFe().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
@@ -466,7 +466,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		{
 			return false;
 		}
-		List<SBSectHuanShouCrystalTermInfo> list = m_forCrystal._0024XFe();
+		List<SBSectHuanShouCrystalTermInfo> list = m_forCrystal._0024Jme();
 		if (list == null || list.Count < 1)
 		{
 			return false;
@@ -487,7 +487,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		{
 			return false;
 		}
-		List<int> list = m_forCrystal._0024WFe();
+		List<int> list = m_forCrystal._0024Ime();
 		if (list == null || list.Count < 1)
 		{
 			return false;

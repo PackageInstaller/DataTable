@@ -10,11 +10,11 @@ public class RandomStoresDataSection : RandomStoresDataSectionBase, IClientDataS
 	{
 		ClearInitedData();
 		RandomStoreDataSectionNtf randomStoreDataSectionNtf = _1 as RandomStoreDataSectionNtf;
-		_0024jcb((ushort)randomStoreDataSectionNtf.Version, (ushort)randomStoreDataSectionNtf.Version);
+		_0024Kcb((ushort)randomStoreDataSectionNtf.Version, (ushort)randomStoreDataSectionNtf.Version);
 		foreach (ProRandomStore store in randomStoreDataSectionNtf.Stores)
 		{
-			RandomStore randomStore = PBTransformer._0024GdB(store);
-			_0024Nrc(randomStore);
+			RandomStore randomStore = PBTransformer._0024udB(store);
+			_0024IVc(randomStore);
 		}
 	}
 }

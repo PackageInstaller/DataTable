@@ -126,7 +126,7 @@ public class BattlePassLevelPurchaseUIController : UIControllerBase
 		}
 		int num = Math.Max(0, _1 - _1);
 		int num2 = Math.Max(_1 + 1, _1);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattlePassPurchaseLevelTip);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassPurchaseLevelTip);
 		m_levelPreviewText.text = string.Format(format, num, num2);
 		m_currencyCountButton.text = _3.ToString();
 	}

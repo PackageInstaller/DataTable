@@ -185,10 +185,10 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 	private void CheckServerMaitainState()
 	{
 		string serverListUrlKey = Singleton<ServerSettingManager>.Instance.ServerListUrlKey;
-		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024Mob(Singleton<ServerSettingManager>.Instance.GetServerSettingInfoValue(serverListUrlKey), 5, _1: true);
+		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024qob(Singleton<ServerSettingManager>.Instance.GetServerSettingInfoValue(serverListUrlKey), 5, _1: true);
 		if (httpRequest != null)
 		{
-			MonoSingleton<HttpManager>.Instance._0024Nob(httpRequest, OnDownloadServerListSuccess);
+			MonoSingleton<HttpManager>.Instance._0024rob(httpRequest, OnDownloadServerListSuccess);
 		}
 	}
 
@@ -238,7 +238,7 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 	protected override void OnPlayerInfoInitEnd()
 	{
 		base.OnPlayerInfoInitEnd();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Reconnect_OnPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Reconnect_OnPlayerInfoInitEnd);
 	}
 
 	protected override bool OnLoginBySessionTokenAck(int _1)
@@ -251,7 +251,7 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 				heartBeatTask = new HeartBeatTask();
 				heartBeatTask.Start();
 			}
-			heartBeatTask._0024Fob();
+			heartBeatTask._0024job();
 		}
 		return base.OnLoginBySessionTokenAck(_1);
 	}
@@ -259,7 +259,7 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 	private bool IsPVEBattle()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (Singleton<ProjectUGameStateMachine>.Instance._0024dOb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
+		if (Singleton<ProjectUGameStateMachine>.Instance._0024GOb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
 		{
 			return !projectUPlayerContext.CurBattleIsOnline();
 		}

@@ -108,7 +108,7 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 	{
 		if (m_praticleTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024zob(m_praticleTransform);
+			Singleton<ParticleManager>.Instance._0024COb(m_praticleTransform);
 			m_praticleTransform = null;
 		}
 	}
@@ -118,7 +118,7 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 		DeSpawnEffect();
 		if (m_homeBuilding != null && m_homeBuilding.IsInLevelUp())
 		{
-			m_praticleTransform = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+			m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 			{
 				EfxId = 880000006,
 				Offset = new Vector3(0f, 2f, 0f),
@@ -131,7 +131,7 @@ public abstract class HomeBuildingActorBase : HomeActorBase, IPointerClickHandle
 	{
 		if (m_canClick)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_Click, BuildingType);
+			Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Click, BuildingType);
 			m_canClick = false;
 		}
 	}

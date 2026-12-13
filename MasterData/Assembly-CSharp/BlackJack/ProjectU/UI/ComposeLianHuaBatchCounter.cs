@@ -99,7 +99,7 @@ public class ComposeLianHuaBatchCounter : UIControllerBase
 		m_itemChooseMaxCount = 10;
 		foreach (ItemInfo item in m_needItemsPerCompose)
 		{
-			int num = GameStaticVar.gamePlayer._0024MOd(item.ItemId, item.ItemType);
+			int num = GameStaticVar.gamePlayer._0024Qtd(item.ItemId, item.ItemType);
 			m_itemChooseMaxCount = Math.Min(m_itemChooseMaxCount, Math.Max(1, num / item.Count));
 		}
 	}

@@ -126,8 +126,8 @@ public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).N
 	protected override void UpdateDataCache()
 	{
 		_ = GameManager.Instance.PlayerContext;
-		string text = RankingListHelper._0024vkb(m_rankingListType, m_rankingParam);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(m_rankingListType, m_rankingParam);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 	}
 
 	protected override void UpdateView()
@@ -179,7 +179,7 @@ public class JiuRuProRankUITask(string _1) : UITask(typeof(JiuRuProRankUITask).N
 	private void OnRankingListItemClick(UserSummary _1, GameObject _1)
 	{
 		Debug.Log("JiuRuProRankUITask.OnRankingListItemClick");
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, _1.transform.position, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)

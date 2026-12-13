@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class ActivityCampUnitInfo
 {
 	[CompilerGenerated]
-	private int _0024By;
+	private int _0024Ey;
 
 	[CompilerGenerated]
-	private int _0024cy;
+	private int _0024fy;
 
 	[CompilerGenerated]
-	private int _0024Cy;
+	private int _0024Fy;
 
 	[CompilerGenerated]
-	private int _0024dy;
+	private int _0024gy;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024By;
+			return _0024Ey;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024By = value;
+			_0024Ey = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class ActivityCampUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cy;
+			return _0024fy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cy = value;
+			_0024fy = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class ActivityCampUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Cy;
+			return _0024Fy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Cy = value;
+			_0024Fy = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class ActivityCampUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dy;
+			return _0024gy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dy = value;
+			_0024gy = value;
 		}
 	}
 
@@ -77,7 +77,7 @@ public class ActivityCampUnitInfo
 		Id = _1;
 	}
 
-	public void _0024aDb()
+	public void _0024BDb()
 	{
 		Level = 1;
 		LastLevelRank = 0;

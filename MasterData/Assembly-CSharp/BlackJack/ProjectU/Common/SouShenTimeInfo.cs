@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenTimeInfo
 {
 	[CompilerGenerated]
-	private int _0024TQA;
+	private int _0024eRA;
 
 	[CompilerGenerated]
-	private SouShenDayPeriod _0024uQA;
+	private SouShenDayPeriod _0024ERA;
 
 	public int Day
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TQA;
+			return _0024eRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TQA = value;
+			_0024eRA = value;
 		}
 	}
 
@@ -30,16 +30,16 @@ public class SouShenTimeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uQA;
+			return _0024ERA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uQA = value;
+			_0024ERA = value;
 		}
 	}
 
-	public static SouShenTimeInfo _0024Xlb()
+	public static SouShenTimeInfo _0024bLb()
 	{
 		return new SouShenTimeInfo
 		{
@@ -59,13 +59,13 @@ public class SouShenTimeInfo
 		DayPeriod = (SouShenDayPeriod)dayPeriod;
 	}
 
-	public int _0024ylb()
+	public int _0024BLb()
 	{
 		int dayPeriod = (int)DayPeriod;
 		return ((Day << 15) & 0xFFF0) + (dayPeriod & 0xF);
 	}
 
-	public bool _0024Ylb()
+	public bool _0024cLb()
 	{
 		if (DayPeriod != SouShenDayPeriod.SouShenDayPeriod_Evening)
 		{

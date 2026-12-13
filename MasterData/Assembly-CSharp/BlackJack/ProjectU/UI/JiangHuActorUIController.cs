@@ -83,21 +83,21 @@ public class JiangHuActorUIController : ScrollItemBaseUIController
 	public void UpdateView(int _1)
 	{
 		m_actorId = _1;
-		CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor);
+		CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor);
 		m_actorCtrl.Initialize(characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 	}
 
 	public void SetConditionText(int _1, int _1)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(actorId) as StaticActor;
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Condition);
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(actorId) as StaticActor;
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Condition);
 		m_condText.SetTextSafely(string.Format(text + "：{0}", _1));
-		string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExtraScore);
+		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExtraScore);
 		m_bonusText.SetTextSafely(string.Format(text2 + "：{0}", _1 - _1));
 		if (staticActor != null)
 		{
-			string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatCapability);
-			m_powerText.SetTextSafely(string.Format(text3 + "：{0}", staticActor._0024GfC()));
+			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatCapability);
+			m_powerText.SetTextSafely(string.Format(text3 + "：{0}", staticActor._0024dJC()));
 		}
 		m_idText.SetTextSafely($"Id：{m_actorId}");
 	}

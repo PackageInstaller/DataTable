@@ -9,29 +9,29 @@ public class ActorBufAttachBuf4SelfOnOtherDeadAndKillByMe : ActorBufAttachBuf4Se
 	{
 	}
 
-	protected override bool _0024TFC(params object[] _1)
+	protected override bool _0024qkC(params object[] _1)
 	{
 		if (!(_1[0] is BattleActorChar battleActorChar) || battleActorChar == m_owner)
 		{
 			return false;
 		}
-		if (((IBattleActorCompOwner)battleActorChar)._0024uNC()._0024vkC() == m_owner)
+		if (((IBattleActorCompOwner)battleActorChar)._0024rsC()._0024ROC() == m_owner)
 		{
 			return true;
 		}
-		if (((IBattleActorCompOwner)battleActorChar)._0024uNC()._0024wkC() == m_owner)
+		if (((IBattleActorCompOwner)battleActorChar)._0024rsC()._0024SOC() == m_owner)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

@@ -189,7 +189,7 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 	{
 		if (m_wayPointInfo != null && m_wayPointInfo.m_state >= WayPointState.Display && m_isShow)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.WolrdMap_OnRoadPointClick, m_wayPointInfo);
+			Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, m_wayPointInfo);
 		}
 	}
 
@@ -232,7 +232,7 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 			if (cityEffectId != 0 && m_regionCtrl.GetRelateDescById(m_wayPointInfo.m_id) == null)
 			{
 				float y = (float)configDataWayPointSpecialShow.CityEffectSmallHeight / 100f;
-				m_praticleTransform = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+				m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 				{
 					EfxId = cityEffectId,
 					Offset = new Vector3(0f, y, 0f),
@@ -246,7 +246,7 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 	{
 		if (m_praticleTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024zob(m_praticleTransform);
+			Singleton<ParticleManager>.Instance._0024COb(m_praticleTransform);
 			m_praticleTransform = null;
 		}
 	}
@@ -265,15 +265,15 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 		}
 		else if (m_state == WayPointState.Completed)
 		{
-			IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(m_wayPointInfo.m_id);
+			IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(m_wayPointInfo.m_id);
 			if (pointNode != null)
 			{
 				int num = 0;
-				foreach (IPointEvent item in pointNode._0024FFE())
+				foreach (IPointEvent item in pointNode._0024wME())
 				{
-					if (item._0024TfE(0))
+					if (item._0024kME(0))
 					{
-						num = Math.Max(item._0024vfE().EventId, num);
+						num = Math.Max(item._0024LME().EventId, num);
 					}
 				}
 				ConfigDataWayPointEventInfo configDataWayPointEventInfo2 = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num);

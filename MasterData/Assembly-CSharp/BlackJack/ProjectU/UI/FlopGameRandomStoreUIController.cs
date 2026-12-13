@@ -199,7 +199,7 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 	public void UpdateRefreshButton()
 	{
 		int  = 0;
-		if (GameStaticVar.gamePlayer._0024OWD(out ))
+		if (GameStaticVar.gamePlayer._0024gce(out ))
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt);

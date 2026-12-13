@@ -171,7 +171,7 @@ public class CookingMiniGameUIController : UIControllerBase
 		}
 		m_iconCtrls = list;
 		m_loopSeasonIcons = new SeasonIconManager(list);
-		long num = long.Parse(GameStaticVar.gamePlayer._0024PeD());
+		long num = long.Parse(GameStaticVar.gamePlayer._0024ojD());
 		m_seasonKeyGenerator = new SeasonPlayerCacheKeyGenerator(num, _1);
 	}
 

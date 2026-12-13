@@ -47,7 +47,7 @@ public class ImmediateChooseUIController : UIControllerBase
 
 	public void UpdateView(int _1)
 	{
-		m_actor = m_playerContext.GamePlayer._0024ahD(_1) as StaticActor;
+		m_actor = m_playerContext.GamePlayer._0024qmD(_1) as StaticActor;
 		ShowList();
 	}
 
@@ -60,7 +60,7 @@ public class ImmediateChooseUIController : UIControllerBase
 
 	private void ShowList()
 	{
-		List<BagItem> list = m_playerContext.GamePlayer._0024LcD<BagItem>(ItemType.ItemType_Shenlinjindan).ToList();
+		List<BagItem> list = m_playerContext.GamePlayer._0024khD<BagItem>(ItemType.ItemType_Shenlinjindan).ToList();
 		ConfigDataShenlinjindanInfo confSeven = ImmediateGradeUtils.GetLevelShenlinInfo(70);
 		if (list.Find((BagItem bagItem) => bagItem.m_itemId == confSeven.ID) == null)
 		{
@@ -73,11 +73,11 @@ public class ImmediateChooseUIController : UIControllerBase
 			ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(item2.m_itemId);
 			if (configDataShenlinjindanInfo.UseConditions.Count > 0)
 			{
-				if (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024QeC()))
+				if (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024MIC()))
 				{
 					list2.Add(item2);
 				}
-				else if (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024gbC()))
+				else if (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024cFC()))
 				{
 					list2.Add(item2);
 				}
@@ -104,10 +104,10 @@ public class ImmediateChooseUIController : UIControllerBase
 	{
 		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId);
 		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo2 = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId);
-		int num = (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024QeC()) ? 1 : 0);
-		int num2 = (configDataShenlinjindanInfo2.IsSpecificForCharacter(m_actor._0024QeC()) ? 1 : 0);
-		int num3 = (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024gbC()) ? 1 : 0);
-		int num4 = (configDataShenlinjindanInfo2.IsSpecificForActorSign(m_actor._0024gbC()) ? 1 : 0);
+		int num = (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024MIC()) ? 1 : 0);
+		int num2 = (configDataShenlinjindanInfo2.IsSpecificForCharacter(m_actor._0024MIC()) ? 1 : 0);
+		int num3 = (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024cFC()) ? 1 : 0);
+		int num4 = (configDataShenlinjindanInfo2.IsSpecificForActorSign(m_actor._0024cFC()) ? 1 : 0);
 		int num5 = num2 - num;
 		if (num5 != 0)
 		{

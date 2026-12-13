@@ -49,17 +49,17 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 
 	public static bool HasRootRedPoint()
 	{
-		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024weD();
-		if (playerBasicRedPointInfo != null && playerBasicRedPointInfo.Inited && !playerBasicRedPointInfo._0024Okb(RedPointType.RedPointType_Card))
+		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024UjD();
+		if (playerBasicRedPointInfo != null && playerBasicRedPointInfo.Inited && !playerBasicRedPointInfo._0024skb(RedPointType.RedPointType_Card))
 		{
 			return false;
 		}
 		MentorVolumeUITask.UpdateRedPoint();
 		HallUtils.UpdateRedPoint();
 		bool flag = XiYouRogueEnterUIUtil.IsMissionComplete();
-		bool flag2 = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
-		bool flag3 = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
-		return !GameStaticVar.gamePlayer._0024LUd(GameFunctionType.GameFunctionType_SouShenEntry) | flag | flag2 | flag3;
+		bool flag2 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
+		bool flag3 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
+		return !GameStaticVar.gamePlayer._0024Vzd(GameFunctionType.GameFunctionType_SouShenEntry) | flag | flag2 | flag3;
 	}
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
@@ -148,7 +148,7 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 	{
 		base.PostUpdateView();
 		SouShenUIUtility.UpdateRedPoint();
-		GameStaticVar.gamePlayer._0024NUd(GameFunctionType.GameFunctionType_SouShenEntry, 1);
+		GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_SouShenEntry, 1);
 	}
 
 	private void OnTravelButtonClick(UIControllerBase _1)
@@ -228,7 +228,7 @@ public sealed class SouShenEntryUITask(string _1) : UITask(typeof(SouShenEntryUI
 	private void OnWeekFirstRewardButtonClick()
 	{
 		int  = 0;
-		if (GameStaticVar.gamePlayer._0024MzD(out ))
+		if (GameStaticVar.gamePlayer._0024KEe(out ))
 		{
 			SouShenPvpGetWeekRewardNetTask souShenPvpGetWeekRewardNetTask = new SouShenPvpGetWeekRewardNetTask();
 			souShenPvpGetWeekRewardNetTask.EventOnStop += (Task task) =>

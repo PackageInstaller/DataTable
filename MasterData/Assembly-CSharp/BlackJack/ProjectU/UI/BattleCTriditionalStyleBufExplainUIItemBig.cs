@@ -120,7 +120,7 @@ public class BattleCTriditionalStyleBufExplainUIItemBig : UIControllerBase
 		{
 			return true;
 		}
-		List<ConfigDataCTriditionalStyleBufInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024Fad();
+		List<ConfigDataCTriditionalStyleBufInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024HEd();
 		if (list == null)
 		{
 			return false;

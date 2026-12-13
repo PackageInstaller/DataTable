@@ -90,21 +90,9 @@ public class PDSDK : MonoBehaviour
 
 	private string fileID = "";
 
-	public static AndroidJavaClass unityPlayer;
-
 	private static bool isLogin;
 
 	private static PDSDK _instance;
-
-	public bool RenderBehindNotch = true;
-
-	private const int LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES = 1;
-
-	private const int LAYOUT_IN_DISPLAY_CUTOUT_MODE_NEVER = 2;
-
-	private AndroidJavaObject m_Window;
-
-	private AndroidJavaObject m_Windowattributes;
 
 	public Action m_onLogoutMsgBoxCanceled;
 
@@ -179,7 +167,6 @@ public class PDSDK : MonoBehaviour
 	private void Awake()
 	{
 		_instance = this;
-		unityPlayer = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
 		if (IsShowCommandUI && !(null == CommondUIPrefab))
 		{
 			GameObject gameObject = UnityEngine.Object.Instantiate(CommondUIPrefab);
@@ -191,47 +178,14 @@ public class PDSDK : MonoBehaviour
 
 	public void Init()
 	{
-		Debug.Log("Start ANDROID PDSDK init");
-		if (GameObject.Find("PDSDKMain").gameObject != null)
-		{
-			Debug.Log("call android init");
-			using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			string text = androidJavaObject.Call<string>("Checkinited", Array.Empty<object>());
-			Debug.Log("android init message");
-			Instance.onInitSuccess(text);
-		}
+		Debug.Log("Start PC PDSDK init");
+		PDSDK_PC.Init();
 		BuglyAgent.EnableExceptionHandler();
 	}
 
-	public void SetRenderBehindNotch(bool _1)
+	private void Update()
 	{
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("android.os.Build$VERSION"))
-		{
-			if (androidJavaClass.GetStatic<int>("SDK_INT") < 28)
-			{
-				return;
-			}
-		}
-		using AndroidJavaClass androidJavaClass2 = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass2.GetStatic<AndroidJavaObject>("currentActivity");
-		m_Window = androidJavaObject.Call<AndroidJavaObject>("getWindow", Array.Empty<object>());
-		m_Windowattributes = m_Window.Call<AndroidJavaObject>("getAttributes", Array.Empty<object>());
-		m_Windowattributes.Set("layoutInDisplayCutoutMode", _1 ? 1 : 2);
-		androidJavaObject.Call("runOnUiThread", new AndroidJavaRunnable(ApplyAttributes));
-	}
-
-	private void Start()
-	{
-		SetRenderBehindNotch(RenderBehindNotch);
-	}
-
-	private void ApplyAttributes()
-	{
-		if (m_Window != null && m_Windowattributes != null)
-		{
-			m_Window.Call("setAttributes", m_Windowattributes);
-		}
+		PDSDK_PC.Update();
 	}
 
 	public void Login(string _1)
@@ -239,9 +193,8 @@ public class PDSDK : MonoBehaviour
 		if (_isLogining)
 		{
 			Debug.Log("already try logining ANDROID");
-			return;
 		}
-		if (Application.internetReachability == NetworkReachability.NotReachable)
+		else if (Application.internetReachability == NetworkReachability.NotReachable)
 		{
 			Debug.LogError("Network Not Reachable");
 			_isLogining = false;
@@ -249,72 +202,36 @@ public class PDSDK : MonoBehaviour
 			{
 				m_eventLoginCallback(obj: false);
 			}
-			return;
 		}
-		_isLogining = true;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		Debug.Log("AndroidJavaObject Doing Login ", androidJavaObject != null);
-		androidJavaObject.Call("Login", _1);
-		Debug.Log("Called Login :Params:", _1);
+		else
+		{
+			_isLogining = true;
+			PDSDK_PC.Login(_1);
+		}
 	}
 
 	public void ResetGuest(string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("reSetGuest");
 	}
 
 	public void LoginWithType(string _1, string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("LoginWithType", _1, _1);
+		PDSDK_PC.Login(_1);
 	}
 
 	public void Logout(string _1)
 	{
-		Debug.Log("PDSDD.Logout PDSDK.isLogin = " + isLogin);
-		if (isLogin)
-		{
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-			{
-				using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-				Debug.Log("PDSDD.Logout call sdk Logout");
-				androidJavaObject.Call("Logout", _1);
-				return;
-			}
-		}
-		showAndroidToast("please login first");
+		PDSDK_PC.Logout(_1);
 	}
 
 	public void StartGame(string _1)
 	{
-		if (isLogin)
-		{
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-			{
-				using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-				androidJavaObject.Call("GameStart", _1);
-				return;
-			}
-		}
-		showAndroidToast("please login first");
+		PDSDK_PC.StartGame(_1);
 	}
 
 	public void GetProductsList()
 	{
-		if (isLogin)
-		{
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-			{
-				using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-				androidJavaObject.Call("GetProductsList");
-				return;
-			}
-		}
-		showAndroidToast("please login first");
+		PDSDK_PC.GetProductsList();
 	}
 
 	public void restorePayment()
@@ -323,30 +240,12 @@ public class PDSDK : MonoBehaviour
 
 	public void DoPay(string _1, int _1, string _1, string _1, double _1, string _1, string _1)
 	{
-		if (isLogin)
-		{
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-			{
-				using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-				androidJavaObject.Call("DoPay", _1, _1, _1, _1, _1, _1, _1);
-				return;
-			}
-		}
-		showAndroidToast("please login first");
+		PDSDK_PC.DoPay(_1, _1, _1, _1, _1, _1, _1);
 	}
 
 	public void DoPayWithLimit(int _1, string _1, int _1, string _1, string _1, double _1, string _1, string _1)
 	{
-		if (isLogin)
-		{
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-			{
-				using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-				androidJavaObject.Call("DoPayWithLimit", _1, _1, _1, _1, _1, _1, _1, _1);
-				return;
-			}
-		}
-		showAndroidToast("please login first");
+		PDSDK_PC.DoPay(_1, _1, _1, _1, _1, _1, _1);
 	}
 
 	public void DoPromotingPay(string _1, int _1, string _1, string _1, double _1, string _1, string _1)
@@ -359,86 +258,49 @@ public class PDSDK : MonoBehaviour
 
 	public void doAddLocalPush(string _1, string _1, string _1, string _1, string _1)
 	{
-		if (isLogin)
-		{
-			using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-			{
-				using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-				androidJavaObject.Call("doAddLocalPush", _1, _1, _1, _1, _1);
-				return;
-			}
-		}
-		showAndroidToast("please login first");
 	}
 
 	public void doFirstScreen()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doFirstScreen");
 	}
 
 	public void SwitchUser()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("switchUser");
 	}
 
 	public void userCenter()
 	{
 		Debug.Log("Call userCenter");
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("userCenter");
+		PDSDK_PC.UserCenter();
 	}
 
 	public void exit()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("exit");
+		PDSDK_PC.Exit();
 	}
 
 	public string GetPustToken()
 	{
-		string text = "";
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		text = androidJavaObject.Call<string>("getPushToken", Array.Empty<object>());
-		showAndroidToast("DeviceID is " + text);
-		return text;
+		return "";
 	}
 
 	public void bindPushAccount(string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("bindPushAccount", _1);
 	}
 
 	public string GetDeviceID()
 	{
-		string text = "";
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		text = androidJavaObject.Call<string>("GetDeviceID", Array.Empty<object>());
-		showAndroidToast("DeviceID is " + text);
-		return text;
+		return PDSDK_PC.GetDeviceID();
 	}
 
 	public int GetBattery()
 	{
-		int num = 0;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<int>("GetBattery", Array.Empty<object>());
+		return 0;
 	}
 
 	public void WebInvestigation()
 	{
-		using AndroidJavaObject androidJavaObject = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("WebInvestigation");
+		PDSDK_PC.WebInvestigation();
 	}
 
 	public void OpenInvestigation(int _1 = 1)
@@ -449,8 +311,6 @@ public class PDSDK : MonoBehaviour
 
 	public void PathOrder()
 	{
-		using AndroidJavaObject androidJavaObject = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("PathOrder");
 	}
 
 	public void ShowPayHelp()
@@ -459,153 +319,81 @@ public class PDSDK : MonoBehaviour
 
 	public void printGameEventLog(string _1, string _1)
 	{
-		using AndroidJavaObject androidJavaObject = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
-		if (androidJavaObject == null)
-		{
-			Debug.LogError("AndroidJavaObject currentActivity is null!!!!!!!!!!!!!!!!");
-			return;
-		}
-		androidJavaObject.Call("printGameEventLog", _1, _1);
+		PDSDK_PC.PrintGameEventLog(_1, _1);
 	}
 
 	public string doSetExtData(string _1, string _1)
 	{
-		string text = "";
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		text = androidJavaObject.Call<string>("doSetExtData", new object[2] { _1, _1 });
-		showAndroidToast("doSetExtData Result is " + text);
-		return text;
+		PDSDK_PC.DoSetExtData(_1, _1);
+		return "";
 	}
 
 	public string getChannelID()
 	{
-		string text = "";
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		text = androidJavaObject.Call<string>("getChannelID", Array.Empty<object>());
-		showAndroidToast("getChannelID Result is " + text);
-		return text;
+		return PDSDK_PC.getCommonProperty("channel_id");
 	}
 
 	public void doSaveImageToPhotoLibrary(string _1)
 	{
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			androidJavaObject.Call("doSaveImageToPhotoLibrary", _1);
-		}
-		showAndroidToast("doSaveImageToPhotoLibrary success");
+		PDSDK_PC.SaveImageToPhotoLibrary(_1);
 	}
 
 	public void doQQVIP()
 	{
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			androidJavaObject.Call("doQQVIP");
-		}
-		showAndroidToast("doQQVIP success");
 	}
 
 	public void callWebView(string _1, int _1, int _1, string _1, string _1)
 	{
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			androidJavaObject.Call("callWebView", _1, _1, _1, _1, _1);
-		}
-		showAndroidToast("callWebView success");
+		PDSDK_PC.CallWebView(_1, _1, _1, _1, _1);
 	}
 
 	public void clearLocalNotifications()
 	{
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			androidJavaObject.Call("clearLocalNotifications");
-		}
-		showAndroidToast("clearLocalNotifications success");
 	}
 
 	public void callCustomerServiceWeb()
 	{
 		Debug.Log("callCustomerServiceWeb");
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			androidJavaObject.Call("callCustomerServiceWeb");
-		}
-		showAndroidToast("callCustomerServiceWeb success");
+		PDSDK_PC.callCustomerServiceWeb();
 	}
 
 	public void callCustomerService()
 	{
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			androidJavaObject.Call("callCustomerService");
-		}
-		showAndroidToast("callCustomerService success");
 	}
 
 	public void doshare(string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doShare", _1);
 	}
 
 	public void doGetImagePath(int _1, int _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doGetImagePath", _1, _1);
 	}
 
 	public string UserLoginType()
 	{
 		string text = "";
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			text = androidJavaObject.Call<string>("UserLoginType", Array.Empty<object>());
-			showAndroidToast("UserLoginType Result is " + text);
-		}
 		Debug.Log("pdsdk UserLoginType: " + text);
 		return text;
 	}
 
 	public void doUnBind()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doUnBind");
 	}
 
 	public void doBindGuest(string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doBindGuest", _1);
 	}
 
 	public void setSDKLangue(string _1)
 	{
 		Debug.Log("setSDKLangue " + _1);
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("setSDKLangue", _1);
+		PDSDK_PC.SetSDKLanguage(_1, onLangueChangeSuccess);
 	}
 
 	public string getSysCountry()
 	{
 		string text = "";
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			text = androidJavaObject.Call<string>("getSysCountry", Array.Empty<object>());
-		}
+		text = PDSDK_PC.GetSysCountry();
 		Debug.Log("getSysCountry " + text);
 		return text;
 	}
@@ -613,76 +401,50 @@ public class PDSDK : MonoBehaviour
 	public string getSysLangue()
 	{
 		string text = "";
-		using (AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-		{
-			using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-			text = androidJavaObject.Call<string>("getSysLangue", Array.Empty<object>());
-		}
+		text = PDSDK_PC.GetSysLangue();
 		Debug.Log("getSysLangue " + text);
 		return text;
 	}
 
 	public void doOpenFBFanPage()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doOpenFBFanPage");
+		PDSDK_PC.DoOpenFBFanPage();
 	}
 
 	public string getECID()
 	{
-		string text = "";
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<string>("getECID", Array.Empty<object>());
+		return PDSDK_PC.GetECID();
 	}
 
 	public bool isEuCountry()
 	{
 		bool flag = false;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<bool>("isEuCountry", Array.Empty<object>());
+		return PDSDK_PC.IsEuCountry();
 	}
 
 	public void payGiftCard(string _1, string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("payGiftCard", _1, _1);
 	}
 
 	public bool requestPermission(string _1, string _1)
 	{
-		bool flag = false;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<bool>("requestPermission", new object[2] { _1, _1 });
+		return false;
 	}
 
 	public bool checkPermission(string _1, string _1)
 	{
-		bool flag = false;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<bool>("checkPermission", new object[2] { _1, _1 });
+		return false;
 	}
 
 	public void singleFileDownload(string _1, ref int _1)
 	{
 		_1 = -1;
 		Debug.Log("singleFileDownload:" + _1);
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call<int>("singleFileDownload", new object[1] { _1 });
 	}
 
 	public void noticeCenterState(int _1, string _1)
 	{
-		Debug.Log(" ------------ noticeCenterState noticeCenterState--------------  ");
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("noticeCenterState", _1, _1);
+		PDSDK_PC.NoticeCenterState(_1, _1);
 	}
 
 	public void doStartRecord()
@@ -699,62 +461,38 @@ public class PDSDK : MonoBehaviour
 
 	public void doOpenRequestReview()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doOpenRequestReview");
 	}
 
 	public void doStartQRLogin(string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doStartQRLogin", _1);
 	}
 
 	public void doOpenCertification()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("doOpenCertification");
 	}
 
 	public int checkSystemPushFlag()
 	{
-		int num = 1;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<int>("checkSystemPushFlag", Array.Empty<object>());
+		return 1;
 	}
 
 	public void openAppSetting()
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("openAppSetting");
 	}
 
 	public int getHorizontalOffset()
 	{
-		int num = 0;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<int>("getHorizontalOffset", Array.Empty<object>());
+		return 0;
 	}
 
 	public int getVerticalOffset()
 	{
-		int num = 0;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<int>("getVerticalOffset", Array.Empty<object>());
+		return 0;
 	}
 
 	public int getSignalStrength()
 	{
-		int num = 4;
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		return androidJavaObject.Call<int>("getSignalStrength", Array.Empty<object>());
+		return 4;
 	}
 
 	public void doOpenURI(string _1)
@@ -1341,13 +1079,13 @@ public class PDSDK : MonoBehaviour
 
 	public void onWebViewOpen()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.SDK_WEBVIEW, _1: true);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_WEBVIEW, _1: true);
 		Debug.Log("onWebViewOpen ");
 	}
 
 	public void onWebViewClose()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.SDK_WEBVIEW, _1: false);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SDK_WEBVIEW, _1: false);
 		Debug.Log("onWebViewClose ");
 	}
 
@@ -1557,7 +1295,7 @@ public class PDSDK : MonoBehaviour
 		int num = (int)jsonData["width"];
 		int num2 = (int)jsonData["heigh"];
 		showAndroidToast("onConfigurationChangedWindows success:" + num + "*" + num2);
-		Singleton<QualityManager>.Instance._0024WOb(num, num2, _1: true);
+		Singleton<QualityManager>.Instance._0024apb(num, num2, _1: true);
 	}
 
 	public static string GetLastErrorMsg()
@@ -1572,9 +1310,6 @@ public class PDSDK : MonoBehaviour
 
 	public void verifyToken(string _1)
 	{
-		using AndroidJavaClass androidJavaClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
-		using AndroidJavaObject androidJavaObject = androidJavaClass.GetStatic<AndroidJavaObject>("currentActivity");
-		androidJavaObject.Call("verifyToken", _1);
 	}
 
 	private IEnumerator Perform(IEnumerator _1, Action _1 = null)

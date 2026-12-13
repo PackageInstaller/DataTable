@@ -255,7 +255,7 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 
 	private void OnChampionClick(PeakArenaChampionInfo _1)
 	{
-		if (_1 == null || GameStaticVar.gamePlayer == null || string.IsNullOrEmpty(_1.UserId) || _1.UserId == "0" || _1.UserId == GameStaticVar.gamePlayer._0024PeD())
+		if (_1 == null || GameStaticVar.gamePlayer == null || string.IsNullOrEmpty(_1.UserId) || _1.UserId == "0" || _1.UserId == GameStaticVar.gamePlayer._0024ojD())
 		{
 			return;
 		}

@@ -49,14 +49,14 @@ public class MoziRoadLevelItemController : RollScrollItem
 		m_data = _1;
 		m_rootStateCtrl.SetToUIStateExtra(GetRootStateName(_1));
 		m_bigSmallStateCtrl.SetToUIStateExtra(GetBigSmallStateName(_1));
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.levelConfig.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.levelConfig.NameStrKey);
 		if (MoziRoadUtils.IsTimeReach(_1.unlockTime))
 		{
 			m_unlockTimeObj.SetActiveSafely(_1: false);
 			return;
 		}
 		m_unlockTimeObj.SetActiveSafely(_1: true);
-		m_unlockTimeText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTimeInfo4), _1.unlockTime.Month, _1.unlockTime.Day);
+		m_unlockTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo4), _1.unlockTime.Month, _1.unlockTime.Day);
 	}
 
 	public override void SetSelectState(bool _1)

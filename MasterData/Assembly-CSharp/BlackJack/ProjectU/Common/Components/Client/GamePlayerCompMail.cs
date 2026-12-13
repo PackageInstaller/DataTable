@@ -10,32 +10,32 @@ public class GamePlayerCompMail : GamePlayerCompMailBase, IGamePlayerCompMail, I
 	{
 	}
 
-	public void _0024Otd(List<Mail> _1)
+	public void _0024tXd(List<Mail> _1)
 	{
 		m_dcBase.ClearInitedData();
 		foreach (Mail item in _1)
 		{
 			m_dcBase.AddMail(item);
 		}
-		_0024AyB();
+		_0024AzB();
 	}
 
-	public void _0024ptd()
+	public void _0024TXd()
 	{
 		foreach (Mail mail in m_dcBase.GetMails())
 		{
-			if (_0024pRD(mail.InstanceId, out var _))
+			if (_0024GxD(mail.InstanceId, out var _))
 			{
-				_0024PRD(mail.InstanceId);
+				_0024hxD(mail.InstanceId);
 			}
 		}
 	}
 
-	public bool _0024Ptd(out int _1)
+	public bool _0024uXd(out int _1)
 	{
 		foreach (Mail mail in m_dcBase.GetMails())
 		{
-			if (_0024pRD(mail.InstanceId, out var _))
+			if (_0024GxD(mail.InstanceId, out var _))
 			{
 				_1 = 0;
 				return true;
@@ -45,7 +45,7 @@ public class GamePlayerCompMail : GamePlayerCompMailBase, IGamePlayerCompMail, I
 		return false;
 	}
 
-	public void _0024qtd(List<ulong> _1)
+	public void _0024UXd(List<ulong> _1)
 	{
 		foreach (ulong item in _1)
 		{

@@ -9,7 +9,7 @@ public class CommonActorCompBasic4SouShenMonsterRefiner : CommonActorCompBasic
 	{
 	}
 
-	public override IEnumerable<int> _0024OIC()
+	public override IEnumerable<int> _0024lnC()
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}

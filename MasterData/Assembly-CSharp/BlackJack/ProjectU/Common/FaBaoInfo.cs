@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoInfo
 {
 	[CompilerGenerated]
-	private int _0024lEA;
+	private int _0024oEA;
 
 	[CompilerGenerated]
-	private bool _0024LEA;
+	private bool _0024OEA;
 
 	[CompilerGenerated]
-	private FaBaoLevelInfo _0024mEA;
+	private FaBaoLevelInfo _0024pEA;
 
 	[CompilerGenerated]
-	private Dictionary<int, FaBaoSoulSlotInfo> _0024MEA = new Dictionary<int, FaBaoSoulSlotInfo>();
+	private Dictionary<int, FaBaoSoulSlotInfo> _0024PEA = new Dictionary<int, FaBaoSoulSlotInfo>();
 
 	[CompilerGenerated]
-	private int _0024nEA;
+	private int _0024qEA;
 
 	[CompilerGenerated]
-	private Dictionary<int, FaBaoEnchantSlotInfo> _0024NEA;
+	private Dictionary<int, FaBaoEnchantSlotInfo> _0024QEA;
 
 	public int FaBaoId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lEA;
+			return _0024oEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lEA = value;
+			_0024oEA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class FaBaoInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LEA;
+			return _0024OEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LEA = value;
+			_0024OEA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class FaBaoInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mEA;
+			return _0024pEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mEA = value;
+			_0024pEA = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class FaBaoInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MEA;
+			return _0024PEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MEA = value;
+			_0024PEA = value;
 		}
 	}
 
@@ -96,12 +96,12 @@ public class FaBaoInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nEA;
+			return _0024qEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nEA = value;
+			_0024qEA = value;
 		}
 	}
 
@@ -110,16 +110,16 @@ public class FaBaoInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NEA;
+			return _0024QEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NEA = value;
+			_0024QEA = value;
 		}
 	}
 
-	public static FaBaoInfo _0024Vhb(int _1)
+	public static FaBaoInfo _0024yhb(int _1)
 	{
 		return new FaBaoInfo
 		{
@@ -129,7 +129,7 @@ public class FaBaoInfo
 		};
 	}
 
-	public FaBaoInfo _0024whb()
+	public FaBaoInfo _0024Yhb()
 	{
 		FaBaoInfo faBaoInfo = new FaBaoInfo
 		{
@@ -139,14 +139,14 @@ public class FaBaoInfo
 		};
 		if (CurLevel != null)
 		{
-			faBaoInfo.CurLevel = CurLevel._0024Whb();
+			faBaoInfo.CurLevel = CurLevel._0024zhb();
 		}
 		if (SoulSlotInfos != null)
 		{
 			faBaoInfo.SoulSlotInfos = new Dictionary<int, FaBaoSoulSlotInfo>();
 			foreach (KeyValuePair<int, FaBaoSoulSlotInfo> soulSlotInfo in SoulSlotInfos)
 			{
-				faBaoInfo.SoulSlotInfos.Add(soulSlotInfo.Key, soulSlotInfo.Value._0024yhb());
+				faBaoInfo.SoulSlotInfos.Add(soulSlotInfo.Key, soulSlotInfo.Value._0024AHb());
 			}
 		}
 		if (EnchantSlotInfos != null)
@@ -154,7 +154,7 @@ public class FaBaoInfo
 			faBaoInfo.EnchantSlotInfos = new Dictionary<int, FaBaoEnchantSlotInfo>();
 			foreach (KeyValuePair<int, FaBaoEnchantSlotInfo> enchantSlotInfo in EnchantSlotInfos)
 			{
-				faBaoInfo.EnchantSlotInfos.Add(enchantSlotInfo.Key, enchantSlotInfo.Value._0024zhb());
+				faBaoInfo.EnchantSlotInfos.Add(enchantSlotInfo.Key, enchantSlotInfo.Value._0024BHb());
 			}
 		}
 		return faBaoInfo;

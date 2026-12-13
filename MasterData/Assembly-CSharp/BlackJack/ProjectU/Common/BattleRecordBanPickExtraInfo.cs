@@ -8,7 +8,7 @@ public class BattleRecordBanPickExtraInfo : BattleRecordPVPGradeExtraInfo
 
 	public List<BanPickCmd> m_banPickCmdList = new List<BanPickCmd>();
 
-	public override int _0024CCd()
+	public override int _0024Ehd()
 	{
 		return 1;
 	}

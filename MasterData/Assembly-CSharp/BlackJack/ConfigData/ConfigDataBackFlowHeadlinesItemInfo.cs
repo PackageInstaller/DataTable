@@ -199,7 +199,7 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string PlayTitle => ConfigDataUtils._0024kGb(PlayTitleKey);
+	public string PlayTitle => ConfigDataUtils._0024MGb(PlayTitleKey);
 
 	[DebuggerNonUserCode]
 	public string PlayDescKey
@@ -214,7 +214,7 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string PlayDesc => ConfigDataUtils._0024kGb(PlayDescKey);
+	public string PlayDesc => ConfigDataUtils._0024MGb(PlayDescKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBackFlowHeadlinesItemInfo()

@@ -12,7 +12,7 @@ public static class ConfigDataTianDiZhanJiActorKillScoreInfoReflection
 
 	static ConfigDataTianDiZhanJiActorKillScoreInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ci5Db25maWdEYXRhVGlhbkRpWmhhbkppQWN0b3JLaWxsU2NvcmVJbmZvLnBy\n            b3RvEhRCbGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5w\n            cm90bxoTU3ViRGF0YURlZmluZS5wcm90byJFCihDb25maWdEYXRhVGlhbkRp\n            WmhhbkppQWN0b3JLaWxsU2NvcmVJbmZvEgoKAklEGAIgASgFEg0KBVNjb3Jl\n            GAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ci5Db25maWdEYXRhVGlhbkRpWmhhbkppQWN0b3JLaWxsU2NvcmVJbmZvLnBy\r\n            b3RvEhRCbGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5w\r\n            cm90bxoTU3ViRGF0YURlZmluZS5wcm90byJFCihDb25maWdEYXRhVGlhbkRp\r\n            WmhhbkppQWN0b3JLaWxsU2NvcmVJbmZvEgoKAklEGAIgASgFEg0KBVNjb3Jl\r\n            GAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

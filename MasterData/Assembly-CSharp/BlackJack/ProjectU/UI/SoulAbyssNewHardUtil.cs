@@ -14,7 +14,7 @@ public static class SoulAbyssNewHardUtil
 	public static bool IsFuncOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_AbysslChallengeNewHard, out var _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_AbysslChallengeNewHard, out var _2))
 		{
 			if (_1)
 			{
@@ -39,7 +39,7 @@ public static class SoulAbyssNewHardUtil
 			}
 			result = false;
 		}
-		if (!GameStaticVar.gamePlayer._0024kkD(ConfigDataAbysslChallengeExtInfo.Default.NewHardOpenConds, out _2))
+		if (!GameStaticVar.gamePlayer._0024aPD(ConfigDataAbysslChallengeExtInfo.Default.NewHardOpenConds, out _2))
 		{
 			if (_1)
 			{
@@ -58,7 +58,7 @@ public static class SoulAbyssNewHardUtil
 		{
 			if (_1.FirstHalfPass)
 			{
-				text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssNewHardFirstHalfRepeatBattleTip);
+				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssNewHardFirstHalfRepeatBattleTip);
 			}
 		}
 		else
@@ -74,7 +74,7 @@ public static class SoulAbyssNewHardUtil
 			}
 			if (!flag)
 			{
-				text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssNewHardSecondHalfNotSetFormationTip);
+				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssNewHardSecondHalfNotSetFormationTip);
 			}
 		}
 		if (text != null)
@@ -95,7 +95,7 @@ public static class SoulAbyssNewHardUtil
 	public static void DoStartBattle(int _1)
 	{
 		ConfigDataAbysslChallengeHalfPartInfo halfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(_1);
-		AbyssChallengeRoundInfo roundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo roundInfo = GameStaticVar.gamePlayer._0024CgD();
 		SoulAbyssNewHardBattleStartNetTask soulAbyssNewHardBattleStartNetTask = new SoulAbyssNewHardBattleStartNetTask(roundInfo.Round, halfPartInfo.IsFirstHalf);
 		soulAbyssNewHardBattleStartNetTask.EventOnStop += (Task task) =>
 		{
@@ -131,7 +131,7 @@ public static class SoulAbyssNewHardUtil
 
 	public static bool IsAchievementComp(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024ebD()?.FirstHalfAchievementIds.Contains(_1) ?? false;
+		return GameStaticVar.gamePlayer._0024CgD()?.FirstHalfAchievementIds.Contains(_1) ?? false;
 	}
 
 	public static string GetDropSoulPreviewStr()
@@ -140,7 +140,7 @@ public static class SoulAbyssNewHardUtil
 		{
 			return null;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return null;
@@ -152,7 +152,7 @@ public static class SoulAbyssNewHardUtil
 			if (currServerTime < dateTime)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(dropSoalPreview.SoalItemId);
-				return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanHaiYuanJiDropTip), configDataItemInfo.ItemName);
+				return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanHaiYuanJiDropTip), configDataItemInfo.ItemName);
 			}
 		}
 		return null;
@@ -165,7 +165,7 @@ public static class SoulAbyssNewHardUtil
 		{
 			return result;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return result;
@@ -180,9 +180,9 @@ public static class SoulAbyssNewHardUtil
 
 	private static string TimeSpanToString(TimeSpan _1)
 	{
-		string value = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute);
+		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
 		StringBuilder stringBuilder = new StringBuilder();
 		if (_1.Days > 0)
 		{

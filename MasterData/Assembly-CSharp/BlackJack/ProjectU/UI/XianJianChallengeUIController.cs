@@ -201,7 +201,7 @@ public class XianJianChallengeUIController : UIControllerBase
 		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(ChallengeEntryInfo.EntryId);
 		DateTime dateTime = DateTime.Parse(configDataBossChallengeEntryInfo.StartTimeStr);
 		DateTime dateTime2 = DateTime.Parse(configDataBossChallengeEntryInfo.EndTimeStr);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BOSSChallengePeriod);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BOSSChallengePeriod);
 		string text = $"{dateTime.Minute:D2}";
 		string text2 = $"{dateTime2.Minute:D2}";
 		m_timeText.text = string.Format(format, dateTime.Month, dateTime.Day, dateTime.Hour + ":" + text, dateTime2.Month, dateTime2.Day, dateTime2.Hour + ":" + text2);
@@ -254,7 +254,7 @@ public class XianJianChallengeUIController : UIControllerBase
 		m_detailImage.sprite = AssetUtility.GetSprite(m_curBossItemCtrl.ChallengeInfoConf.BgImageStr);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_curBossItemCtrl.ChallengeInfoConf.ActorSignId);
 		m_detailNature.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
-		m_detailBossName.text = ConfigDataUtils._0024kGb(m_curBossItemCtrl.ChallengeInfoConf.NameStrKey);
+		m_detailBossName.text = ConfigDataUtils._0024MGb(m_curBossItemCtrl.ChallengeInfoConf.NameStrKey);
 		m_detailSoreNum.text = m_curBossItemCtrl.ChallengeNodeInfo.NodeScore.ToString();
 		m_levelHeroPool.Deactive();
 		List<int> list = m_curBossItemCtrl.ChallengeNodeInfo.UsedCharIds.ToList();

@@ -14,38 +14,38 @@ public abstract class ActorBufDamageBySelfByStoreValueBuffPercent : ActorBufTrig
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024gn(), _0024Gn(), _0024hn());
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = _0024Fn();
-		List<BattleActorBase> list = _0024nFC();
+		List<BattleActorBase> list = _0024JkC();
 		if (list.Count != 0 && num != 0)
 		{
 			if (_0024jn())
 			{
 				num /= list.Count;
 			}
-			if (_0024Jn() && m_owner._0024QBC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue)
+			if (_0024Jn() && m_owner._0024mgC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue)
 			{
-				actorBufStoreValue._0024rHC()._0024Zs();
+				actorBufStoreValue._0024NmC()._0024zs();
 			}
-			ActorBufTriggerHelper._0024CU(m_owner, list, m_srcSkill, num);
+			ActorBufTriggerHelper._0024cU(m_owner, list, m_srcSkill, num);
 		}
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024nFC().Count > 0)
+		if (_0024JkC().Count > 0)
 		{
 			return _0024Fn() > 0;
 		}
@@ -54,11 +54,11 @@ public abstract class ActorBufDamageBySelfByStoreValueBuffPercent : ActorBufTrig
 
 	private int _0024Fn()
 	{
-		if (!(m_owner._0024QBC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue))
+		if (!(m_owner._0024mgC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue))
 		{
 			return 0;
 		}
-		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024rHC();
+		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024NmC();
 		int num = 0;
 		switch (_0024In())
 		{
@@ -81,14 +81,14 @@ public abstract class ActorBufDamageBySelfByStoreValueBuffPercent : ActorBufTrig
 		return (int)(long)(new Fix64(num) * (new Fix64(_0024in()) / Formula.Fix64_10000));
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
 	private int _0024gn()

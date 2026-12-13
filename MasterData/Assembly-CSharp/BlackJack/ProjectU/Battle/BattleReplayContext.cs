@@ -52,7 +52,7 @@ public class BattleReplayContext
 	public void CopyFrom(BattleReplayContext _1)
 	{
 		battleType = _1.battleType;
-		battleRecord = _1.battleRecord._0024cCd();
+		battleRecord = _1.battleRecord._0024ehd();
 		battleSceneId = _1.battleSceneId;
 		isAutoBattle = _1.isAutoBattle;
 		needRestart = _1.needRestart;

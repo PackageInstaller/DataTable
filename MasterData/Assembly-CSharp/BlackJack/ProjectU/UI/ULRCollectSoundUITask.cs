@@ -84,7 +84,7 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 	public static bool IsOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_ULRCollectSound, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ULRCollectSound, out var _))
 		{
 			if (_1)
 			{
@@ -287,7 +287,7 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 			return;
 		}
 		m_selectedBoxId = _1;
-		if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024gYd()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) == null)
+		if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024DDD()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) == null)
 		{
 			PlayVoice(0);
 			return;
@@ -310,7 +310,7 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 				m_discListCtrl.SetBoxItemCenter(_1);
 				return;
 			}
-			if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024gYd()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) == null)
+			if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024DDD()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) == null)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ULRSoundDiscLockTip);
 				return;

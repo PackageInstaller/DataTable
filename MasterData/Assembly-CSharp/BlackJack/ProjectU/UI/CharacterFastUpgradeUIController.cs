@@ -135,14 +135,14 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 
 	public void UpdateView(int _1, int _1)
 	{
-		m_actor = GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor;
+		m_actor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
 		if (m_actor == null)
 		{
 			Debug.LogErrorFormat("CharacterFastUpgradeUIController UpdateView error, can not find actor with charId {0}", _1);
 			return;
 		}
 		m_charId = _1;
-		List<CharacterFastUpgradeInfo> list = GameStaticVar.gamePlayer._0024mHD(m_charId);
+		List<CharacterFastUpgradeInfo> list = GameStaticVar.gamePlayer._0024cnD(m_charId);
 		if (list == null || list.Count == 0)
 		{
 			Debug.LogErrorFormat("CharacterFastUpgradeUIController UpdateView error, can not get upgrade region with charId {0}", _1);
@@ -152,7 +152,7 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 		m_maxLevelGroup = list.get_Item(list.Count - 1).LevelGroup;
 		m_minProgressLevelGroup = m_minLevelGroup;
 		CharacterFastUpgradeInfo characterFastUpgradeInfo = list.get_Item(0);
-		if (characterFastUpgradeInfo != null && characterFastUpgradeInfo._0024fgb())
+		if (characterFastUpgradeInfo != null && characterFastUpgradeInfo._0024Hgb())
 		{
 			m_minProgressLevelGroup--;
 		}
@@ -214,9 +214,9 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 	{
 		for (int num = m_maxLevelGroup; num >= m_minLevelGroup; num--)
 		{
-			if (GameStaticVar.gamePlayer._0024MHD(m_charId, num, out var ) &&  != null && ._0024fgb())
+			if (GameStaticVar.gamePlayer._0024CnD(m_charId, num, out var ) &&  != null && ._0024Hgb())
 			{
-				Dictionary<int, int> dictionary = ._0024Fgb();
+				Dictionary<int, int> dictionary = ._0024igb();
 				bool flag = true;
 				foreach (KeyValuePair<int, int> item in dictionary)
 				{
@@ -232,7 +232,7 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 						ItemType = configDataItemInfo.ItemType,
 						Count = item.Value
 					};
-					flag &= GameStaticVar.gamePlayer._0024UcD(itemInfo);
+					flag &= GameStaticVar.gamePlayer._0024thD(itemInfo);
 					if (flag)
 					{
 						continue;
@@ -263,7 +263,7 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 	private void UpdateTargetUpdateInfo()
 	{
 		CharacterFastUpgradeInfo  = null;
-		if (TargetLevelGroup >= m_minLevelGroup && GameStaticVar.gamePlayer._0024MHD(m_charId, TargetLevelGroup, out ) &&  != null && ._0024fgb())
+		if (TargetLevelGroup >= m_minLevelGroup && GameStaticVar.gamePlayer._0024CnD(m_charId, TargetLevelGroup, out ) &&  != null && ._0024Hgb())
 		{
 			m_fastUpgradeInfo = ;
 		}
@@ -309,8 +309,8 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 		{
 			return;
 		}
-		Dictionary<int, int> dictionary = m_fastUpgradeInfo._0024Fgb();
-		GameStaticVar.gamePlayer._0024oHD(m_fastUpgradeInfo, m_actor, out m_existMats, out var );
+		Dictionary<int, int> dictionary = m_fastUpgradeInfo._0024igb();
+		GameStaticVar.gamePlayer._0024enD(m_fastUpgradeInfo, m_actor, out m_existMats, out var );
 		foreach (KeyValuePair<int, int> item in dictionary)
 		{
 			ItemInfo itemInfo = new ItemInfo();
@@ -339,7 +339,7 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 		if ( == null)
 		{
 			flag = true;
-			GameStaticVar.gamePlayer._0024MHD(m_charId, m_minLevelGroup, out );
+			GameStaticVar.gamePlayer._0024CnD(m_charId, m_minLevelGroup, out );
 		}
 		if ( == null)
 		{
@@ -358,33 +358,33 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 
 	private void SetPropTxt(Text _1, CharFastUpgradeUnitBaseInfo _1, bool _1)
 	{
-		bool flag = _1 || !_1._0024OCd();
+		bool flag = _1 || !_1._0024Qhd();
 		string empty = string.Empty;
 		if (_1 is CharFastUpgradeMainInnerUnitInfo)
 		{
-			empty = string.Format(StringTableId.StringTableId_CharFastUpgradeTipInner.GetString(), flag ? UIUtility.GetComplexChineseNumber(_1._0024oCd()) : UIUtility.GetComplexChineseNumber(_1._0024NCd()));
+			empty = string.Format(StringTableId.StringTableId_CharFastUpgradeTipInner.GetString(), flag ? UIUtility.GetComplexChineseNumber(_1._0024qhd()) : UIUtility.GetComplexChineseNumber(_1._0024Phd()));
 		}
 		else if (_1 is CharFastUpgradeEquipSectionUnitInfo)
 		{
-			empty = $"+{(flag ? (_1._0024oCd() - 1) : (_1._0024NCd() - 1))}";
+			empty = $"+{(flag ? (_1._0024qhd() - 1) : (_1._0024Phd() - 1))}";
 		}
 		else if (_1 is CharFastUpgradeWeaponGradeUnitInfo)
 		{
-			empty = string.Format(StringTableId.StringTableId_LevelTip.GetString(), flag ? _1._0024oCd() : _1._0024NCd());
+			empty = string.Format(StringTableId.StringTableId_LevelTip.GetString(), flag ? _1._0024qhd() : _1._0024Phd());
 		}
 		else if (_1 is CharFastUpgradeDivineWeaponUnitInfo)
 		{
-			empty = $"{(flag ? _1._0024oCd() : _1._0024NCd())}%";
+			empty = $"{(flag ? _1._0024qhd() : _1._0024Phd())}%";
 		}
 		else if (_1 is CharFastUpgradeInnerForceRefineUnitInfo)
 		{
-			int num = ((!flag) ? (_1 as CharFastUpgradeInnerForceRefineUnitInfo)._0024egb() : 0);
-			m_actor._0024dHd(num, out var _2, out var _3);
+			int num = ((!flag) ? (_1 as CharFastUpgradeInnerForceRefineUnitInfo)._0024Ggb() : 0);
+			m_actor._0024Fmd(num, out var _2, out var _3);
 			empty = $"{(int)((float)_2 / (float)_3 * 100f)}%";
 		}
 		else
 		{
-			empty = (flag ? _1._0024oCd().ToString() : _1._0024NCd().ToString());
+			empty = (flag ? _1._0024qhd().ToString() : _1._0024Phd().ToString());
 		}
 		_1.SetTextSafely(UIUtility.AddColorTag(empty, flag ? "#FFFFFF" : "#15FF00"));
 	}

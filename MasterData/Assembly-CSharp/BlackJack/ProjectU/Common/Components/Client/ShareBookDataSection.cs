@@ -9,7 +9,7 @@ public class ShareBookDataSection : ShareBookDataSectionBase, IClientDataSection
 	public void InitFromPB(object _1)
 	{
 		ShareBookDataSectionNtf shareBookDataSectionNtf = _1 as ShareBookDataSectionNtf;
-		_0024jcb((ushort)shareBookDataSectionNtf.Version, (ushort)shareBookDataSectionNtf.Version);
+		_0024Kcb((ushort)shareBookDataSectionNtf.Version, (ushort)shareBookDataSectionNtf.Version);
 		ClearInitedData();
 		m_unLockPictureAlbumFlag.Bits.AddRange(shareBookDataSectionNtf.UnLockPictureAlbum);
 		m_sharedPictureAlbumFlag.Bits.AddRange(shareBookDataSectionNtf.SharedPictureAlbum);

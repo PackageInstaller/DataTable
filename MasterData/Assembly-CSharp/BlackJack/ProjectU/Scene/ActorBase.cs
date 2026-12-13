@@ -206,7 +206,7 @@ public class ActorBase : MonoBehaviour
 		{
 			for (int i = 0; i < m_trailEffectHelperList.Count; i++)
 			{
-				m_trailEffectHelperList.get_Item(i)._0024TSb();
+				m_trailEffectHelperList.get_Item(i)._0024ySb();
 			}
 		}
 	}
@@ -252,7 +252,7 @@ public class ActorBase : MonoBehaviour
 	{
 		if (BoneBinder != null)
 		{
-			BoneBinder._0024eub();
+			BoneBinder._0024Iub();
 			BoneBinder = null;
 		}
 	}
@@ -262,7 +262,7 @@ public class ActorBase : MonoBehaviour
 		CharacterBoneBinder component = _1.GetComponent<CharacterBoneBinder>();
 		if (component != null)
 		{
-			component._0024Dub(this);
+			component._0024iub(this);
 		}
 		return component;
 	}
@@ -271,7 +271,7 @@ public class ActorBase : MonoBehaviour
 	{
 		if (_1 != null)
 		{
-			_1._0024eub();
+			_1._0024Iub();
 			_1 = null;
 		}
 	}
@@ -316,7 +316,7 @@ public class ActorBase : MonoBehaviour
 		foreach (ParticleActor particleActor in componentsInChildren)
 		{
 			particleActor.SetActiveSafely(_1: true);
-			particleActor._0024Qob(this);
+			particleActor._0024uob(this);
 			ActorParticleContainer.AddParticle(particleActor);
 		}
 	}
@@ -412,7 +412,7 @@ public class ActorBase : MonoBehaviour
 			AddTrailEffectHelper(_1.GetComponent<TrailEffectHelper>());
 			if (_1 != null)
 			{
-				_1._0024Eub(_1, _1);
+				_1._0024jub(_1, _1);
 			}
 			WeaponDynamicSpineSupport component = _1.GetComponent<WeaponDynamicSpineSupport>();
 			if (component != null)
@@ -431,7 +431,7 @@ public class ActorBase : MonoBehaviour
 		{
 			if (CharacterInfo != null)
 			{
-				Debug.LogError($"[Weapon] 角色{ConfigDataUtils._0024kGb(CharacterInfo.NameStrKey)}没有绑定静态武器库StaticWeaponContainer, 角色id: {CharacterId}");
+				Debug.LogError($"[Weapon] 角色{ConfigDataUtils._0024MGb(CharacterInfo.NameStrKey)}没有绑定静态武器库StaticWeaponContainer, 角色id: {CharacterId}");
 			}
 			else
 			{

@@ -78,7 +78,7 @@ public class XuanYuanSwordMainBgUIController : UIControllerBase
 		bool wangZuoAngleImmediately = false;
 		foreach (XuanYuanSwordBGChainController chainCtrl in m_chainCtrlList)
 		{
-			if (_1.ContainsKey(chainCtrl.EndingId) && _1.get_Item(chainCtrl.EndingId) && PlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId))
+			if (_1.ContainsKey(chainCtrl.EndingId) && _1.get_Item(chainCtrl.EndingId) && PlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId))
 			{
 				chainCtrl.SetActive(_1: false);
 				continue;
@@ -116,7 +116,7 @@ public class XuanYuanSwordMainBgUIController : UIControllerBase
 			{
 				m_needBreakChainList.Add(chainCtrl.EndingId);
 				chainCtrl.PlayDisappearEffect(m_wangZuoParam, OnSingleChainBreakEnd);
-				PlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId);
+				PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId);
 			}
 		}
 	}

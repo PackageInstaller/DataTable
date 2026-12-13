@@ -31,8 +31,8 @@ public class SBBeasPlateSlotUI : UIControllerBase
 		}
 		m_mainUIState.SetToUIStateExtra("Show", true);
 		m_iconImage.SetActiveSafely(_1: true);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_crystalInstance._0024TFe().ID);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_crystalInstance._0024Fme().ID);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_levelText.text = _1._0024UFe().ToString();
+		m_levelText.text = _1._0024Gme().ToString();
 	}
 }

@@ -33,7 +33,7 @@ public class WaitPostBattleProcessClip : ProcessClip
 			SetActorExitCombatTrigger(hitterId);
 			if (!CheckActorOverrideSceneObj(attackerId) && !CheckActorOverrideSceneObj(hitterId))
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.Battle_SetAllSceneObjActive, _1: true);
+				Singleton<EventManager>.Instance._0024VNb(EventID.Battle_SetAllSceneObjActive, _1: true);
 			}
 		});
 		DelayEnd(num);
@@ -52,7 +52,7 @@ public class WaitPostBattleProcessClip : ProcessClip
 			sceneActor.SetRootMotionDisable();
 			sceneActor.SetAnimatorParam("IsInCombat", _1: false);
 			BattleSceneActorManager.Instance.UpdateSceneActorInFogState(_1);
-			if (sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo._0024ETb())
+			if (sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo._0024jTb())
 			{
 				sceneActor.SetAnimatorSpeed(EActorAnimSpeedPriority.Stone, 0f);
 				sceneActor.SceneActorMaterialHandle.IsStone = true;

@@ -135,7 +135,7 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Descript2 => ConfigDataUtils._0024kGb(Descript2StrKey);
+	public string Descript2 => ConfigDataUtils._0024MGb(Descript2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterStargazingLevelInfo()

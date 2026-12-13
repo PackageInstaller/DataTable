@@ -11,17 +11,17 @@ public abstract class BattleActorCompAttackableTarget : BattleActorCompBase, IBa
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		m_compPropertiesCalc = m_owner._0024UNC();
+		m_compPropertiesCalc = m_owner._0024RsC();
 		return true;
 	}
 
-	public void _0024ueC(DamageInfo _1)
+	public void _0024qIC(DamageInfo _1)
 	{
 		throw new NotImplementedException();
 	}

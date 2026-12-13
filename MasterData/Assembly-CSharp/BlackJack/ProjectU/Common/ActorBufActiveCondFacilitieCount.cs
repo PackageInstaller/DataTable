@@ -27,31 +27,31 @@ public class ActorBufActiveCondFacilitieCount : ActorBufActiveCondBase
 		m_facilitieState = _1.CondParam5;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		int num = _0024JFC(_1);
-		return PropertyCompare._0024Lf(m_operator, num, m_condCount);
+		int num = _0024gkC(_1);
+		return PropertyCompare._0024mf(m_operator, num, m_condCount);
 	}
 
-	public virtual int _0024JFC(ActorBufBase _1)
+	public virtual int _0024gkC(ActorBufBase _1)
 	{
 		int num = 0;
-		foreach (BattleActorChar item in _1._0024El()._0024oqC())
+		foreach (BattleActorChar item in _1._0024El()._0024QUC())
 		{
-			if (item == null || !item._0024oeC() || item._0024QeC() != m_cfgCharId)
+			if (item == null || !item._0024JIC() || item._0024MIC() != m_cfgCharId)
 			{
 				continue;
 			}
 			if (m_cfgRelationship == 0)
 			{
-				if (!BattleTeamTypeRelationship._0024FyA(_1._0024al(), item))
+				if (!BattleTeamTypeRelationship._0024hyA(_1._0024al(), item))
 				{
 					continue;
 				}
 			}
 			else if (m_cfgRelationship == 1)
 			{
-				if (BattleTeamTypeRelationship._0024FyA(_1._0024al(), item))
+				if (BattleTeamTypeRelationship._0024hyA(_1._0024al(), item))
 				{
 					continue;
 				}

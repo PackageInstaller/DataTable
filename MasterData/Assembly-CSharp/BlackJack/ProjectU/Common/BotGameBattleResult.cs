@@ -6,117 +6,33 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameBattleResult
 {
 	[CompilerGenerated]
-	private int _0024LAA;
+	private int _0024OAA;
 
 	[CompilerGenerated]
-	private bool _0024mAA;
+	private bool _0024pAA;
 
 	[CompilerGenerated]
-	private int _0024MAA;
+	private int _0024PAA;
 
 	[CompilerGenerated]
-	private int _0024nAA;
+	private int _0024qAA;
 
 	[CompilerGenerated]
-	private List<int> _0024NAA;
+	private List<int> _0024QAA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024oAA;
+	private BattleResultStatInfo _0024rAA;
 
 	[CompilerGenerated]
-	private BattleRecord _0024OAA;
+	private BattleRecord _0024RAA;
 
 	[CompilerGenerated]
-	private ulong _0024pAA;
+	private ulong _0024sAA;
 
 	[CompilerGenerated]
-	private BotGameBattleDisplayInfo _0024PAA;
+	private BotGameBattleDisplayInfo _0024SAA;
 
 	public int ErrCode
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024LAA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024LAA = value;
-		}
-	}
-
-	public bool IsWin
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024mAA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024mAA = value;
-		}
-	}
-
-	public int HisBattleScore
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024MAA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024MAA = value;
-		}
-	}
-
-	public int CurScore
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024nAA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024nAA = value;
-		}
-	}
-
-	public List<int> BattleMissionIds
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024NAA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024NAA = value;
-		}
-	}
-
-	public BattleResultStatInfo StatInfo
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024oAA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024oAA = value;
-		}
-	}
-
-	public BattleRecord Record
 	{
 		[CompilerGenerated]
 		get
@@ -130,7 +46,7 @@ public class BotGameBattleResult
 		}
 	}
 
-	public ulong ReportId
+	public bool IsWin
 	{
 		[CompilerGenerated]
 		get
@@ -144,7 +60,7 @@ public class BotGameBattleResult
 		}
 	}
 
-	public BotGameBattleDisplayInfo BattleDisplayInfo
+	public int HisBattleScore
 	{
 		[CompilerGenerated]
 		get
@@ -158,22 +74,106 @@ public class BotGameBattleResult
 		}
 	}
 
+	public int CurScore
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024qAA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024qAA = value;
+		}
+	}
+
+	public List<int> BattleMissionIds
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024QAA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024QAA = value;
+		}
+	}
+
+	public BattleResultStatInfo StatInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024rAA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024rAA = value;
+		}
+	}
+
+	public BattleRecord Record
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024RAA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024RAA = value;
+		}
+	}
+
+	public ulong ReportId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024sAA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024sAA = value;
+		}
+	}
+
+	public BotGameBattleDisplayInfo BattleDisplayInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024SAA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024SAA = value;
+		}
+	}
+
 	public BotGameBattleResult()
 	{
 		ReportId = 0uL;
 		BattleMissionIds = new List<int>();
 	}
 
-	public bool _0024Qfb()
+	public bool _0024sfb()
 	{
-		if (!_0024rfb())
+		if (!_0024Sfb())
 		{
 			return BattleMissionIds.Count > 0;
 		}
 		return true;
 	}
 
-	public bool _0024rfb()
+	public bool _0024Sfb()
 	{
 		if (CurScore > HisBattleScore)
 		{

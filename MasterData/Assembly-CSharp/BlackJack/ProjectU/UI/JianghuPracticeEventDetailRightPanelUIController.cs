@@ -55,9 +55,9 @@ public class JianghuPracticeEventDetailRightPanelUIController : UIControllerBase
 	{
 		m_eventCfg = _1;
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(m_eventCfg.BattleAssistId);
-		m_eventDescText.text = ConfigDataUtils._0024kGb(m_eventCfg.DescStrKey);
-		m_effectDescText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
-		m_titleText.text = ConfigDataUtils._0024kGb(m_eventCfg.NameStrKey);
+		m_eventDescText.text = ConfigDataUtils._0024MGb(m_eventCfg.DescStrKey);
+		m_effectDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(m_eventCfg.NameStrKey);
 		SwitchEventState(m_eventCfg.CliqueEventType);
 		m_detailCondCtrl.UpdateView(_1);
 		m_additionalBuff.UpdateView(_1, null);

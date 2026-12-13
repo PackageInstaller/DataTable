@@ -56,17 +56,17 @@ public class KillEffectItemUIController : UIControllerBase
 			Debug.LogError($"killEffectConfig==null killEffectConfigId:{_1}");
 			return;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024qPd(_1);
+		bool flag = GameStaticVar.gamePlayer._0024uud(_1);
 		m_lockState.SetToUIStateExtra(flag ? "Normal" : "Darken", true);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCharacterKillEffectInfo.UnlockItemId);
 		m_mainUIState.SetToUIStateExtra((configDataItemInfo.Rarity == Rarity.Rarity_SSR) ? "DianCang" : "Normal", true);
 		m_nameText.text = configDataCharacterKillEffectInfo.Name;
 		m_cardImage.sprite = AssetUtility.GetSprite(configDataCharacterKillEffectInfo.Icon);
 		m_zhuanshuObj.SetActiveSafely(configDataCharacterKillEffectInfo.OwnerCharIdList.Count > 0);
-		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024rPd(_1);
+		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024vud(_1);
 		if (flag)
 		{
-			int slotCount = GameStaticVar.gamePlayer._0024yHD(_1).SlotCount;
+			int slotCount = GameStaticVar.gamePlayer._0024onD(_1).SlotCount;
 			int num = hashSet?.Count ?? 0;
 			m_equipObj.SetActiveSafely(_1: true);
 			m_equipText.text = $"{num}/{slotCount}";
@@ -77,7 +77,7 @@ public class KillEffectItemUIController : UIControllerBase
 		}
 		if (hashSet != null && _1 != 0 && hashSet.Contains(_1))
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 			if (staticActor == null)
 			{
@@ -86,7 +86,7 @@ public class KillEffectItemUIController : UIControllerBase
 				return;
 			}
 			m_heroHeadImage.SetActiveSafely(_1: true);
-			m_heroHeadImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(staticActor._0024ReC()));
+			m_heroHeadImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(staticActor._0024NIC()));
 		}
 		else
 		{

@@ -193,7 +193,7 @@ public sealed class BagUseDescUITask(string _1) : UITask(typeof(BagUseDescUITask
 							BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 						}
 					});
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				}
 				else
 				{

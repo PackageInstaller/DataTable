@@ -7,25 +7,25 @@ public class GuildBattleEntityBalanceInfo : GuildBattleEntityInfoBase
 	public int LastSeasonRank = -1;
 
 	[CompilerGenerated]
-	private int _0024PiA;
+	private int _0024SiA;
 
 	[CompilerGenerated]
-	private GuildBattleGetRewardState _0024qiA;
+	private GuildBattleGetRewardState _0024tiA;
 
 	[CompilerGenerated]
-	private int _0024QiA;
+	private int _0024TiA;
 
 	public int LastSeasonGradeScore
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PiA;
+			return _0024SiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PiA = value;
+			_0024SiA = value;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class GuildBattleEntityBalanceInfo : GuildBattleEntityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024qiA;
+			return _0024tiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qiA = value;
+			_0024tiA = value;
 		}
 	}
 
@@ -48,12 +48,12 @@ public class GuildBattleEntityBalanceInfo : GuildBattleEntityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024QiA;
+			return _0024TiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QiA = value;
+			_0024TiA = value;
 		}
 	}
 }

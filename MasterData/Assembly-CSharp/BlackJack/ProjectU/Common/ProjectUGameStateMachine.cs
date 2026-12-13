@@ -13,9 +13,9 @@ public class ProjectUGameStateMachine : Singleton<ProjectUGameStateMachine>
 		E_LOADING
 	}
 
-	private E_GAMESTATE _0024XVA;
+	private E_GAMESTATE _0024OXA;
 
-	private E_GAMESTATE _0024yVA;
+	private E_GAMESTATE _0024pXA;
 
 	protected override void Init()
 	{
@@ -23,24 +23,24 @@ public class ProjectUGameStateMachine : Singleton<ProjectUGameStateMachine>
 		base.Init();
 	}
 
-	public void _0024COb(E_GAMESTATE _1)
+	public void _0024gOb(E_GAMESTATE _1)
 	{
-		if (_0024XVA != _1)
+		if (_0024OXA != _1)
 		{
-			_0024yVA = _0024XVA;
-			_0024XVA = _1;
-			Singleton<EventManager>.Instance._0024SNb(EventID.GameState_Change, _0024XVA, _0024yVA);
-			Debug.Log($"[ProjectUGameStateMachine] Change State From {_0024yVA} To {_0024XVA}");
+			_0024pXA = _0024OXA;
+			_0024OXA = _1;
+			Singleton<EventManager>.Instance._0024wNb(EventID.GameState_Change, _0024OXA, _0024pXA);
+			Debug.Log($"[ProjectUGameStateMachine] Change State From {_0024pXA} To {_0024OXA}");
 		}
 	}
 
-	public E_GAMESTATE _0024dOb()
+	public E_GAMESTATE _0024GOb()
 	{
-		return _0024XVA;
+		return _0024OXA;
 	}
 
-	public E_GAMESTATE _0024DOb()
+	public E_GAMESTATE _0024hOb()
 	{
-		return _0024yVA;
+		return _0024pXA;
 	}
 }

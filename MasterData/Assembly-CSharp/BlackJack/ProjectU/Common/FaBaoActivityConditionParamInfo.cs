@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoActivityConditionParamInfo
 {
 	[CompilerGenerated]
-	private FaBaoActivityModeType _0024zEA;
+	private FaBaoActivityModeType _0024cfA;
 
 	[CompilerGenerated]
-	private List<int> _0024ZEA;
+	private List<int> _0024CfA;
 
 	public FaBaoActivityModeType ActivityMode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zEA;
+			return _0024cfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zEA = value;
+			_0024cfA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class FaBaoActivityConditionParamInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZEA;
+			return _0024CfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZEA = value;
+			_0024CfA = value;
 		}
 	}
 

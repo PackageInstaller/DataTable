@@ -45,7 +45,7 @@ public class JiuRuCompanionLevelItemUIController : UIControllerBase
 
 	public void UpdateItem(int _1, int _1)
 	{
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024Ktd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
 		JiuruCompanionEnterInfo jiuruCompanionEnterInfo = (dictionary.ContainsKey(m_type) ? dictionary.get_Item(m_type) : null);
 		bool flag = jiuruCompanionEnterInfo != null;
 		if (jiuruCompanionEnterInfo != null)

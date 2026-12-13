@@ -168,10 +168,10 @@ public class BotGameFormationSceneController : UIControllerBase
 		{
 			int num = (_1.ContainsKey(i) ? _1.get_Item(i) : 0);
 			list.Remove(num);
-			StaticActor staticActor = GameStaticVar.gamePlayer._0024QMD(BotGameUtility.GetCurEquipSeparatorType(), num) as StaticActor;
+			StaticActor staticActor = GameStaticVar.gamePlayer._0024GsD(BotGameUtility.GetCurEquipSeparatorType(), num) as StaticActor;
 			if (staticActor != null)
 			{
-				CreateOrUpdateActor(num, staticActor._0024ReC(), staticActor._0024wDC(), m_dummyParents.get_Item(i));
+				CreateOrUpdateActor(num, staticActor._0024NIC(), staticActor._0024RiC(), m_dummyParents.get_Item(i));
 			}
 			m_setupEffects.get_Item(i).SetActiveSafely(staticActor == null);
 		}

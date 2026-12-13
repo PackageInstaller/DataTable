@@ -12,36 +12,36 @@ public class GamePlayerCompDelegateMission : GamePlayerCompDelegateMissionBase, 
 	{
 	}
 
-	public void _0024PQd(int _1, DateTime _1)
+	public void _0024Tvd(int _1, DateTime _1)
 	{
-		m_dcBase._0024dQe(_1, _1);
+		m_dcBase._0024xWe(_1, _1);
 	}
 
-	public void _0024qQd(ProcessingDelegateMissionInfo _1)
+	public void _0024uvd(ProcessingDelegateMissionInfo _1)
 	{
-		_0024sQd(_1);
+		_0024wvd(_1);
 	}
 
-	public void _0024QQd(int _1, bool _1)
+	public void _0024Uvd(int _1, bool _1)
 	{
 		if (_1)
 		{
-			m_dcBase._0024EQe(_1);
+			m_dcBase._0024YWe(_1);
 		}
 		else
 		{
-			m_dcBase._0024fQe(_1);
+			m_dcBase._0024zWe(_1);
 		}
 	}
 
-	public IEnumerable<int> _0024rQd(DistrictType _1)
+	public IEnumerable<int> _0024vvd(DistrictType _1)
 	{
-		if (!m_compPrestigeBase._0024RRD(_1))
+		if (!m_compPrestigeBase._0024jxD(_1))
 		{
 			return null;
 		}
 		List<int> list = new List<int>();
-		foreach (int item in _0024HKD())
+		foreach (int item in _0024XPD())
 		{
 			ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item);
 			if (configDataDelegateMissionInfo != null && configDataDelegateMissionInfo.District == _1)
@@ -52,35 +52,35 @@ public class GamePlayerCompDelegateMission : GamePlayerCompDelegateMissionBase, 
 		return list;
 	}
 
-	public void _0024RQd(PendingDelegateMissionInfo _1)
+	public void _0024Vvd(PendingDelegateMissionInfo _1)
 	{
-		_0024WqB(_1);
+		_0024RrB(_1);
 	}
 
-	public void _0024sQd(ProcessingDelegateMissionInfo _1)
+	public void _0024wvd(ProcessingDelegateMissionInfo _1)
 	{
-		_0024xqB(_1, out var _);
+		_0024srB(_1, out var _);
 	}
 
-	public void _0024SQd(WaitCooperateDelegateMissionInfo _1)
+	public void _0024Wvd(WaitCooperateDelegateMissionInfo _1)
 	{
-		_0024XqB(_1);
+		_0024SrB(_1);
 	}
 
-	public void _0024tQd(int _1)
+	public void _0024xvd(int _1)
 	{
-		if (_0024GKD(_1) != null)
+		if (_0024WPD(_1) != null)
 		{
-			_0024iKD(_1);
+			_0024yPD(_1);
 		}
-		else if (_0024hKD(_1) != null)
+		else if (_0024xPD(_1) != null)
 		{
-			_0024ZqB(_1);
+			_0024UrB(_1);
 		}
 	}
 
-	public void _0024TQd(int _1)
+	public void _0024Xvd(int _1)
 	{
-		_0024UqB(_1);
+		_0024PrB(_1);
 	}
 }

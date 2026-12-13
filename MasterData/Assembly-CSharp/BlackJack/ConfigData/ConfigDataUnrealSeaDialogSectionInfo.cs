@@ -160,7 +160,7 @@ public sealed class ConfigDataUnrealSeaDialogSectionInfo : IMessage<ConfigDataUn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaDialogSectionInfo()

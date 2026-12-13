@@ -58,7 +58,7 @@ public class RotaryTableTicketExchangeItemController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024fhb();
+		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024Hhb();
 		if (configDataExchangeStoreItemInfo == null)
 		{
 			return;
@@ -68,16 +68,16 @@ public class RotaryTableTicketExchangeItemController : UIControllerBase
 		if (configDataExchangeStoreItemInfo.NeedItems.Count > 0)
 		{
 			m_costTxt.text = configDataExchangeStoreItemInfo.NeedItems.get_Item(0).Count.ToString();
-			m_moneyIcon.sprite = AssetUtility.GetSprite(BagItemHelper._0024lKB(configDataExchangeStoreItemInfo.NeedItems.get_Item(0).ItemType, configDataExchangeStoreItemInfo.NeedItems.get_Item(0).ItemId));
+			m_moneyIcon.sprite = AssetUtility.GetSprite(BagItemHelper._0024kLB(configDataExchangeStoreItemInfo.NeedItems.get_Item(0).ItemType, configDataExchangeStoreItemInfo.NeedItems.get_Item(0).ItemId));
 		}
 		else
 		{
 			m_costTxt.text = string.Empty;
 			m_moneyIcon.sprite = null;
 		}
-		if (_1._0024hhb() > 0)
+		if (_1._0024Jhb() > 0)
 		{
-			if (_1._0024Ghb() >= _1._0024hhb())
+			if (_1._0024jhb() >= _1._0024Jhb())
 			{
 				m_remainObj.SetActiveSafely(_1: false);
 				m_soldOutObj.SetActiveSafely(_1: true);
@@ -85,7 +85,7 @@ public class RotaryTableTicketExchangeItemController : UIControllerBase
 			}
 			m_remainObj.SetActiveSafely(_1: true);
 			m_soldOutObj.SetActiveSafely(_1: false);
-			int num = _1._0024hhb() - _1._0024Ghb();
+			int num = _1._0024Jhb() - _1._0024jhb();
 			m_remainTxt.text = num.ToString();
 		}
 		else

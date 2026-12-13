@@ -114,7 +114,7 @@ public sealed class RiftUIController : UIControllerBase
 	public void UpdateChallengeActivity(ILBOperationalActivityBase _1)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo((_1 != null && _1._0024jCe(currServerTime)) ? _1._0024dCe() : 0);
+		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo((_1 != null && _1._0024vIe(currServerTime)) ? _1._0024pIe() : 0);
 		int num = 0;
 		if (configDataAchievementActivityExtInfo != null)
 		{
@@ -125,9 +125,9 @@ public sealed class RiftUIController : UIControllerBase
 			}
 		}
 		m_challengeActivityButton.SetActiveSafely(num == m_cuRiftBookInfo.ID);
-		if (_1 != null && _1._0024jCe(currServerTime))
+		if (_1 != null && _1._0024vIe(currServerTime))
 		{
-			m_challengeActivityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NoviceSpeedTime), UIUtility.TimeSpanToString(_1._0024gCe() - currServerTime)));
+			m_challengeActivityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedTime), UIUtility.TimeSpanToString(_1._0024sIe() - currServerTime)));
 		}
 	}
 
@@ -200,8 +200,8 @@ public sealed class RiftUIController : UIControllerBase
 			{
 				int iD = item.Value.ID;
 				int _2 = 0;
-				bool flag = m_playerContext.GamePlayer._0024yrD(iD, out _2);
-				RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024Hvd(iD);
+				bool flag = m_playerContext.GamePlayer._0024PWD(iD, out _2);
+				RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024RZd(iD);
 				riftUIChapterItemController.Initialize(item.Value, num, riftChapterBehavieInfo, flag);
 				if ()
 				{
@@ -289,13 +289,13 @@ public sealed class RiftUIController : UIControllerBase
 		if (m_curChapterItemCtrl.IsUnLock)
 		{
 			ConfigDataRiftChapterInfo chapterConfInfo = m_curChapterItemCtrl.ChapterConfInfo;
-			m_curChapterDescText.text = ConfigDataUtils._0024kGb(chapterConfInfo.DescStrKey);
+			m_curChapterDescText.text = ConfigDataUtils._0024MGb(chapterConfInfo.DescStrKey);
 			ConfigDataRiftChapterInfo riftChapterInfo = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Normal, chapterConfInfo);
-			RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024Hvd(riftChapterInfo?.ID ?? 0);
+			RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024RZd(riftChapterInfo?.ID ?? 0);
 			ConfigDataRiftChapterInfo riftChapterInfo2 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Hard, chapterConfInfo);
-			RiftChapterBehavieInfo riftChapterBehavieInfo2 = m_playerContext.GamePlayer._0024Hvd(riftChapterInfo2?.ID ?? 0);
+			RiftChapterBehavieInfo riftChapterBehavieInfo2 = m_playerContext.GamePlayer._0024RZd(riftChapterInfo2?.ID ?? 0);
 			ConfigDataRiftChapterInfo riftChapterInfo3 = RiftUtils.GetRiftChapterInfo(RiftChapterDifficult.RiftChapterDifficult_Difficult, chapterConfInfo);
-			RiftChapterBehavieInfo riftChapterBehavieInfo3 = m_playerContext.GamePlayer._0024Hvd(riftChapterInfo3?.ID ?? 0);
+			RiftChapterBehavieInfo riftChapterBehavieInfo3 = m_playerContext.GamePlayer._0024RZd(riftChapterInfo3?.ID ?? 0);
 			SetGroupInfo(m_normalGroup, riftChapterBehavieInfo, riftChapterInfo);
 			SetGroupInfo(m_hardGroup, riftChapterBehavieInfo2, riftChapterInfo2);
 			SetGroupInfo(m_difficultGroup, riftChapterBehavieInfo3, riftChapterInfo3);

@@ -371,8 +371,8 @@ public static class UIUtility
 			{
 				_1 = ColorYellow;
 			}
-			projectUPlayerContext.GamePlayer._0024BeD(_1);
-			if (!GameStaticVar.gamePlayer._0024reD(_1, _1))
+			projectUPlayerContext.GamePlayer._0024ajD(_1);
+			if (!GameStaticVar.gamePlayer._0024PjD(_1, _1))
 			{
 				_1.text = AddColorTag(_1.ToString(), _1);
 			}
@@ -389,7 +389,7 @@ public static class UIUtility
 		{
 			return true;
 		}
-		return projectUPlayerContext.GamePlayer._0024reD(_1, _1);
+		return projectUPlayerContext.GamePlayer._0024PjD(_1, _1);
 	}
 
 	public static long GetCurrencyLeft(CurrencyType _1, long _1)
@@ -398,7 +398,7 @@ public static class UIUtility
 		{
 			return 0L;
 		}
-		return projectUPlayerContext.GamePlayer._0024BeD(_1) - _1;
+		return projectUPlayerContext.GamePlayer._0024ajD(_1) - _1;
 	}
 
 	public static string GetUIStateCurrentStateName(CommonUIStateController _1)
@@ -743,7 +743,7 @@ public static class UIUtility
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int _2 = 0;
-			bool flag = projectUPlayerContext.GamePlayer._0024lpD(_1, out _2);
+			bool flag = projectUPlayerContext.GamePlayer._0024bUD(_1, out _2);
 			if (!flag & _1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(_1);
@@ -759,10 +759,10 @@ public static class UIUtility
 		{
 			return true;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024jqd(_1);
+		bool flag = projectUPlayerContext.GamePlayer._0024nUd(_1);
 		if (_1 & flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TempBlockFunctionTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TempBlockFunctionTip));
 		}
 		return flag;
 	}
@@ -773,10 +773,10 @@ public static class UIUtility
 		{
 			return true;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024lsd(_1, _1, _1);
+		bool flag = projectUPlayerContext.GamePlayer._0024pWd(_1, _1, _1);
 		if (_1 & flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TempBlockFunctionTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TempBlockFunctionTip));
 		}
 		return flag;
 	}
@@ -794,7 +794,7 @@ public static class UIUtility
 			{
 				return false;
 			}
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo2 = backFlowActivityBase2._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo2 = backFlowActivityBase2._0024QIe();
 			if (configDataOperationalActivityInfo2 == null || configDataOperationalActivityInfo2.OperationalActivityParms.Count == 0)
 			{
 				return false;
@@ -808,7 +808,7 @@ public static class UIUtility
 			{
 				return false;
 			}
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = backFlowActivityBase._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = backFlowActivityBase._0024QIe();
 			if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.OperationalActivityParms.Count == 0)
 			{
 				return false;
@@ -816,7 +816,7 @@ public static class UIUtility
 			return configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P3 == 1;
 		}
 		case GameFunctionType.GameFunctionType_SevenActivity:
-			return !GameStaticVar.gamePlayer._0024YsD();
+			return !GameStaticVar.gamePlayer._0024qXD();
 		case GameFunctionType.GameFunctionType_NoviceLevelMission:
 			return FreshLevelActivityUITask.IsFreshLevelActivityOpen4Worldmap();
 		case GameFunctionType.GameFunctionType_Chasm:
@@ -961,7 +961,7 @@ public static class UIUtility
 
 	public static string RarityName(Rarity _1)
 	{
-		return ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)_1).NameStrKey);
+		return ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)_1).NameStrKey);
 	}
 
 	public static string GetRarityStateName(Rarity _1, int _1 = 0)
@@ -1088,7 +1088,7 @@ public static class UIUtility
 		{
 			return configDataNameplateInfo.ResourcePath;
 		}
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DefaultNameplate);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DefaultNameplate);
 		configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(num);
 		if (configDataNameplateInfo == null)
 		{
@@ -1141,10 +1141,10 @@ public static class UIUtility
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			if (_1 == null || _1.UserId == projectUPlayerContext.GamePlayer._0024PeD())
+			if (_1 == null || _1.UserId == projectUPlayerContext.GamePlayer._0024ojD())
 			{
-				bool flag = projectUPlayerContext.GamePlayer._0024meD(PeakArenaFlag.HeadIcon);
-				SetPlayerHeadIcon(projectUPlayerContext.GamePlayer._0024XdD(), _1, _1, _1, _1: false, !flag);
+				bool flag = projectUPlayerContext.GamePlayer._0024KjD(PeakArenaFlag.HeadIcon);
+				SetPlayerHeadIcon(projectUPlayerContext.GamePlayer._0024wiD(), _1, _1, _1, _1: false, !flag);
 			}
 			else
 			{
@@ -1156,12 +1156,12 @@ public static class UIUtility
 
 	public static void SetPlayerHeadIcon(UserSummary _1, Image _1, Image _1, Transform _1, bool _1 = false)
 	{
-		SetPlayerHeadIcon(_1.HeadIcon, _1, _1, _1, _1, !_1._0024rib(PeakArenaFlag.HeadIcon));
+		SetPlayerHeadIcon(_1.HeadIcon, _1, _1, _1, _1, !_1._0024Tib(PeakArenaFlag.HeadIcon));
 	}
 
 	public static void SetSelfPlayerHeadIcon(long _1, Image _1, Image _1, Transform _1, bool _1 = false)
 	{
-		bool flag = !GameStaticVar.gamePlayer._0024meD(PeakArenaFlag.HeadIcon);
+		bool flag = !GameStaticVar.gamePlayer._0024KjD(PeakArenaFlag.HeadIcon);
 		SetPlayerHeadIcon(_1, _1, _1, _1, _1, flag);
 	}
 
@@ -1211,7 +1211,7 @@ public static class UIUtility
 		{
 			return null;
 		}
-		bool flag = !GameStaticVar.gamePlayer._0024meD(PeakArenaFlag.HeadIcon);
+		bool flag = !GameStaticVar.gamePlayer._0024KjD(PeakArenaFlag.HeadIcon);
 		return SetPlayerHeadFrame(_1, _1, _1, flag);
 	}
 
@@ -1343,13 +1343,13 @@ public static class UIUtility
 				break;
 			}
 			_1.sprite = AssetUtility.GetSprite(text);
-			_1.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade), _1);
+			_1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), _1);
 		}
 		else
 		{
 			_1.SetActiveSafely(_1: false);
 			_1.SetActiveSafely(_1: true);
-			_1.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade), _1);
+			_1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), _1);
 		}
 	}
 
@@ -1387,8 +1387,8 @@ public static class UIUtility
 			result.m_rare = (int)configDataCharacterInfo.Rarity;
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 			result.m_icon = configDataCharacterShowInfo.CircleHead;
-			result.m_desc = ConfigDataUtils._0024kGb(configDataCharacterInfo.CharacterDescStrKey);
-			result.m_name = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			result.m_desc = ConfigDataUtils._0024MGb(configDataCharacterInfo.CharacterDescStrKey);
+			result.m_name = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 			result.m_rareImgStr = GetItemFrame(configDataCharacterInfo.Rarity);
 			result.m_funType = ItemFunType.ItemFunType_None;
 			result.m_sort = (int)(10000 + _1);
@@ -1405,8 +1405,8 @@ public static class UIUtility
 				result.m_rare = (int)configDataItemInfo.Rarity;
 				result.m_icon = configDataItemInfo.ItemIcon;
 				result.m_specialTagIcon = configDataItemInfo.SpecialTagIcon;
-				result.m_desc = ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
-				result.m_name = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+				result.m_desc = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+				result.m_name = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 				result.m_rareImgStr = GetItemFrame(configDataItemInfo.Rarity);
 				result.m_funType = configDataItemInfo.FunType;
 				result.m_sort = configDataItemInfo.RewardSortIndex;
@@ -1682,10 +1682,10 @@ public static class UIUtility
 
 	public static string TimeSpanToString(TimeSpan _1, bool _1 = false, StringBuilder _1 = null)
 	{
-		string value = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute);
-		string value4 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Second);
+		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
+		string value4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
 		if (_1 == null)
 		{
 			_1 = new StringBuilder();
@@ -1736,7 +1736,7 @@ public static class UIUtility
 
 	public static string RefreshDayToString(DateTime _1, DateTime _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 		DateTime dateTime = new DateTime(_1.Year, _1.Month, _1.Day);
 		DateTime dateTime2 = new DateTime(_1.Year, _1.Month, _1.Day);
 		return (dateTime - dateTime2).Days + text;
@@ -1744,9 +1744,9 @@ public static class UIUtility
 
 	public static string TimeSpanToString2(TimeSpan _1)
 	{
-		string value = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Common_LessThan);
+		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_LessThan);
 		StringBuilder stringBuilder = new StringBuilder();
 		if (_1.Days > 0)
 		{
@@ -1769,10 +1769,10 @@ public static class UIUtility
 
 	public static string TimeSpanToString3(TimeSpan _1, string _1 = "")
 	{
-		string value = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute);
-		string value4 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Second);
+		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
+		string value4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
 		StringBuilder stringBuilder = new StringBuilder();
 		if (_1.Days > 0)
 		{
@@ -1844,9 +1844,9 @@ public static class UIUtility
 		int num = Mathf.CeilToInt((float)_1.TotalSeconds / 60f / 60f);
 		if (num > 24)
 		{
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DaysAgo), num / 24);
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DaysAgo), num / 24);
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HoursAgo), num);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HoursAgo), num);
 	}
 
 	public static string TimeSpanToString6(TimeSpan _1, string _1 = "", StringBuilder _1 = null)
@@ -1885,7 +1885,7 @@ public static class UIUtility
 		{
 			_1.Append("\n");
 		}
-		string text = ConfigDataUtils._0024KGb(_1);
+		string text = ConfigDataUtils._0024nGb(_1);
 		if (_1)
 		{
 			for (int i = 0; i < text.Length; i++)
@@ -1930,7 +1930,7 @@ public static class UIUtility
 
 	public static string TimeSpanToStringDay(TimeSpan _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 		string format = "{0}:{1}:{2}";
 		if (_1.Days > 0)
 		{
@@ -1941,7 +1941,7 @@ public static class UIUtility
 
 	public static string TimeSpanToStringDay2(TimeSpan _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 		string format = "{0:d2}:{1:d2}:{2:d2}";
 		if (_1.Days > 0)
 		{
@@ -1952,27 +1952,27 @@ public static class UIUtility
 
 	public static string TimeSpanToStringJustDay(TimeSpan _1, bool _1 = true)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 		return (_1 ? Math.Ceiling(_1.TotalDays) : Math.Floor(_1.TotalDays)) + text;
 	}
 
 	public static string TimeSpanToStringJustHour(TimeSpan _1, bool _1 = true)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
 		return (_1 ? Math.Ceiling(_1.TotalHours) : Math.Floor(_1.TotalHours)) + text;
 	}
 
 	public static string TimeSpanToStringJustMinu(TimeSpan _1, bool _1 = true)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
 		return (_1 ? Math.Ceiling(_1.TotalMinutes) : Math.Floor(_1.TotalMinutes)) + text;
 	}
 
 	public static string TimeSpanToStringByMinu(TimeSpan _1)
 	{
-		string value = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute);
+		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
 		StringBuilder stringBuilder = new StringBuilder();
 		bool flag = false;
 		if (_1.Days > 0)
@@ -2015,12 +2015,12 @@ public static class UIUtility
 		{
 			return;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			return;
 		}
-		int num = staticActor._0024ReC();
+		int num = staticActor._0024NIC();
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		if (configDataCharacterInfo != null)
 		{
@@ -2040,12 +2040,12 @@ public static class UIUtility
 		Rarity rarity = Rarity.Rarity_None;
 		if (_1)
 		{
-			staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+			staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		}
 		if (staticActor != null)
 		{
-			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1, (_1 == 0) ? staticActor._0024ReC() : _1));
-			rarity = ((_1 == 0) ? staticActor._0024IbC() : CharacterHelper.GetRarity(_1, _1));
+			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1, (_1 == 0) ? staticActor._0024NIC() : _1));
+			rarity = ((_1 == 0) ? staticActor._0024EFC() : CharacterHelper.GetRarity(_1, _1));
 		}
 		else
 		{
@@ -2151,7 +2151,7 @@ public static class UIUtility
 		Sprite sprite2 = null;
 		Rarity rarity = Rarity.Rarity_None;
 		sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1.CharId, _1.SkinId));
-		rarity = _1._0024zFb();
+		rarity = _1._0024Bgb();
 		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)rarity);
 		if (configDataRarityInfo != null)
 		{
@@ -2186,10 +2186,10 @@ public static class UIUtility
 	public static void SetHeadIcon(Image _1, int _1)
 	{
 		Sprite sprite = null;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor != null)
 		{
-			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1, staticActor._0024ReC()));
+			sprite = AssetUtility.GetSprite(GetPlayerSmallHeadIconImageName(_1, staticActor._0024NIC()));
 		}
 		else
 		{
@@ -2220,10 +2220,10 @@ public static class UIUtility
 	public static Sprite GetHeadIconWithSkin(int _1, bool _1 = true)
 	{
 		Sprite result = null;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor != null)
 		{
-			result = AssetUtility.GetSprite(_1 ? GetPlayerSmallHeadIconImageName(_1, staticActor._0024ReC()) : GetPlayerHeadIconImageName(_1, staticActor._0024ReC()));
+			result = AssetUtility.GetSprite(_1 ? GetPlayerSmallHeadIconImageName(_1, staticActor._0024NIC()) : GetPlayerHeadIconImageName(_1, staticActor._0024NIC()));
 		}
 		else
 		{
@@ -2692,7 +2692,7 @@ public static class UIUtility
 			ConfigDataStringTable configDataStringTable = ConfigDataHelper.ConfigDataLoader.GetConfigDataStringTable((int)_1);
 			if (configDataStringTable != null)
 			{
-				return ConfigDataUtils._0024kGb(configDataStringTable.ValueStrKey);
+				return ConfigDataUtils._0024MGb(configDataStringTable.ValueStrKey);
 			}
 		}
 		return "";
@@ -2700,12 +2700,12 @@ public static class UIUtility
 
 	public static string GetString(this ConfigableConstId _1)
 	{
-		return ConfigDataUtils._0024LGb(_1);
+		return ConfigDataUtils._0024oGb(_1);
 	}
 
 	public static int GetInt(this ConfigableConstId _1)
 	{
-		return ConfigDataUtils._0024mGb(_1);
+		return ConfigDataUtils._0024OGb(_1);
 	}
 
 	public static string GetCurrencyType()
@@ -2889,17 +2889,13 @@ public static class UIUtility
 	{
 		foreach (RedPointComponent item in _1.GetComponentsInChildren<RedPointComponent>(includeInactive: true).ToList())
 		{
-			item._0024cpb();
+			item._0024Fpb();
 		}
 	}
 
 	public static Vector3 GetCurrentTouchPosition()
 	{
-		if (Input.touchCount >= 1)
-		{
-			return Input.GetTouch(0).position;
-		}
-		return Vector3.zero;
+		return Input.mousePosition;
 	}
 
 	public static string GetOneToTenNumText(int _1)
@@ -3007,6 +3003,6 @@ public static class UIUtility
 		{
 			return null;
 		}
-		return StaticActor.Builder._0024UnB(_1)?._0024OGD();
+		return StaticActor.Builder._0024PoB(_1)?._0024nLD();
 	}
 }

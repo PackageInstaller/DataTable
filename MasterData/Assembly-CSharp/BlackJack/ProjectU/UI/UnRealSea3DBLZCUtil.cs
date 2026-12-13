@@ -41,7 +41,7 @@ public class UnRealSea3DBLZCUtil
 			return false;
 		}
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, out _2);
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, out _2);
 		return GetServerUnlockNum(_1) > _2;
 	}
 
@@ -49,12 +49,12 @@ public class UnRealSea3DBLZCUtil
 	{
 		int _2 = 0;
 		int num = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, out _2);
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, out _2);
 		num = GetServerUnlockNum(_1);
 		if (_2 != num)
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, num);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, _1, num);
 		}
 	}
 
@@ -67,7 +67,7 @@ public class UnRealSea3DBLZCUtil
 		{
 			foreach (int voiceId in configDataUnrealSeaAnniversaryExtInfo.VoiceIds)
 			{
-				bool flag = GameStaticVar.gamePlayer._0024iuD(voiceId);
+				bool flag = GameStaticVar.gamePlayer._0024ZzD(voiceId);
 				num += (flag ? 1 : 0);
 			}
 		}
@@ -86,7 +86,7 @@ public class UnRealSea3DBLZCUtil
 		{
 			foreach (int newsId in configDataUnrealSeaAnniversaryExtInfo.NewsIds)
 			{
-				if (GameStaticVar.gamePlayer._0024fuD(_1, newsId, out var _))
+				if (GameStaticVar.gamePlayer._0024WzD(_1, newsId, out var _))
 				{
 					return true;
 				}

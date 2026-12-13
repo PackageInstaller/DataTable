@@ -125,7 +125,7 @@ public class SpringMusicResultUITask(string _1) : UITask(typeof(SpringMusicResul
 		{
 			PlayUIProcess(m_uiCtrl.CreateShowUIProcess());
 		}
-		m_uiCtrl.m_txtName.SetTextSafely(ConfigDataUtils._0024kGb(m_data.SongInfo.NameLocKey));
+		m_uiCtrl.m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(m_data.SongInfo.NameLocKey));
 		m_uiCtrl.m_difficultyStateGroup.SetToUIStateExtra((m_data.SongInfo.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? "Easy" : "Hard");
 		m_uiCtrl.m_txtExcellent.SetTextSafely(m_data.ExcellentCount.ToString());
 		m_uiCtrl.m_txtPerfect.SetTextSafely(m_data.PerfectCount.ToString());

@@ -90,21 +90,21 @@ public class CharacterEvaluateTipUIController : UIControllerBase
 
 	public void UpdateView(int _1)
 	{
-		StaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1) as StaticActor;
+		StaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1) as StaticActor;
 		GameObject gameObject = m_goName.FindChild("NamePrefab");
 		if (gameObject != null)
 		{
 			UnityEngine.Object.DestroyImmediate(gameObject);
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(staticActor._0024mGd().GetCharacterNameImgPath());
+		GameObject asset = AssetUtility.GetAsset<GameObject>(staticActor._0024Old().GetCharacterNameImgPath());
 		if ((bool)asset)
 		{
 			GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(asset);
 			gameObject2.transform.SetParent(m_goName.transform, worldPositionStays: false);
 			gameObject2.name = "NamePrefab";
 		}
-		m_txtLevel.text = staticActor._0024fbC().ToString();
-		ConfigDataCharacterShowInfo characterShowInfo = staticActor._0024mGd().GetCharacterShowInfo(staticActor._0024ReC());
+		m_txtLevel.text = staticActor._0024bFC().ToString();
+		ConfigDataCharacterShowInfo characterShowInfo = staticActor._0024Old().GetCharacterShowInfo(staticActor._0024NIC());
 		m_imgChar.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(characterShowInfo.Head));
 		ActorSignCareerCtrl.SetInfo(staticActor, m_propertyDummy);
 		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1);
@@ -115,7 +115,7 @@ public class CharacterEvaluateTipUIController : UIControllerBase
 		m_WeaponLvItemCtrl.Show(CharacterUtil.GetCharacterEvaluateWeaponEnhance(_1, characterEvaluateInfoById, ref _2), _2, (characterEvaluateInfoById != null && characterEvaluateInfoById.WeaponEnhanceList.Count > 0) ? characterEvaluateInfoById.WeaponEnhanceList.get_Item(0) : 0);
 		m_EquipLvItemCtrl.Show(CharacterUtil.GetCharacterEvaluateEquipLv(_1, characterEvaluateInfoById, ref _2), _2, (characterEvaluateInfoById != null && characterEvaluateInfoById.EquipLevel.Count > 0) ? characterEvaluateInfoById.EquipLevel.get_Item(0) : 0);
 		m_SoulLvItemCtrl.Show(CharacterUtil.GetCharacterEvaluateSoulLevel(_1, characterEvaluateInfoById, ref _2), _2, (characterEvaluateInfoById != null && characterEvaluateInfoById.SoulLevel.Count > 0) ? characterEvaluateInfoById.SoulLevel.get_Item(0) : 0);
-		if (m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out var _))
+		if (m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out var _))
 		{
 			m_DestinyLvItemCtrl.Show(CharacterUtil.GetCharacterEvaluateDestinyLevel(_1, characterEvaluateInfoById, ref _2), _2, (characterEvaluateInfoById != null && characterEvaluateInfoById.DestinyLevel.Count > 0) ? characterEvaluateInfoById.DestinyLevel.get_Item(0) : 0);
 			m_destinyState.SetToUIStateExtra("Normal");

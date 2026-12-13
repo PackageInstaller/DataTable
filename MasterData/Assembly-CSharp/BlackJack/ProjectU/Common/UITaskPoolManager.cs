@@ -11,132 +11,132 @@ namespace BlackJack.ProjectU.Common;
 
 public class UITaskPoolManager : MonoSingleton<UITaskPoolManager>
 {
-	private const int _0024SWA = 10;
+	private const int _0024JYA = 10;
 
-	private const int _0024tWA = 6;
+	private const int _0024kYA = 6;
 
-	private const int _0024TWA = 2;
+	private const int _0024KYA = 2;
 
-	private const int _0024uWA = 10;
+	private const int _0024lYA = 10;
 
-	private List<string> _0024UWA = new List<string>();
+	private List<string> _0024LYA = new List<string>();
 
-	private HashSet<string> _0024vWA = new HashSet<string>();
+	private HashSet<string> _0024mYA = new HashSet<string>();
 
-	private HashSet<string> _0024VWA = new HashSet<string>();
+	private HashSet<string> _0024MYA = new HashSet<string>();
 
-	private int _0024wWA = 10;
+	private int _0024nYA = 10;
 
-	private List<string> _0024WWA;
+	private List<string> _0024NYA;
 
-	private List<string> _0024xWA;
+	private List<string> _0024oYA;
 
-	public List<string> RunningAndPausedTaskLst => _0024UWA;
+	public List<string> RunningAndPausedTaskLst => _0024LYA;
 
 	protected override void Init()
 	{
-		_0024wWA = 10;
-		if (DeviceInfoRatingHelper._0024INb())
+		_0024nYA = 10;
+		if (DeviceInfoRatingHelper._0024mNb())
 		{
-			_0024wWA = 6;
+			_0024nYA = 6;
 		}
-		_0024UWA.Clear();
-		_0024vWA.Clear();
-		_0024VWA.Clear();
+		_0024LYA.Clear();
+		_0024mYA.Clear();
+		_0024MYA.Clear();
 	}
 
 	protected override void UnInit()
 	{
-		_0024UWA.Clear();
-		_0024vWA.Clear();
-		_0024VWA.Clear();
+		_0024LYA.Clear();
+		_0024mYA.Clear();
+		_0024MYA.Clear();
 	}
 
-	public void _0024zPb()
+	public void _0024Cqb()
 	{
-		_0024cqb();
-		_0024UWA.Clear();
-		_0024VWA.Clear();
-		_0024Dqb("EnterBattle");
+		_0024Fqb();
+		_0024LYA.Clear();
+		_0024MYA.Clear();
+		_0024hqb("EnterBattle");
 	}
 
-	public void _0024ZPb(UITaskBase _1)
+	public void _0024dqb(UITaskBase _1)
 	{
 		if (_1 == null)
 		{
-			_0024Dqb("error task is null! ");
+			_0024hqb("error task is null! ");
 			return;
 		}
 		if (string.IsNullOrEmpty(_1.Name))
 		{
-			_0024Dqb("error task name is empty! ");
+			_0024hqb("error task name is empty! ");
 			return;
 		}
-		if (_0024UWA.Contains(_1.Name))
+		if (_0024LYA.Contains(_1.Name))
 		{
-			_0024UWA.Remove(_1.Name);
+			_0024LYA.Remove(_1.Name);
 		}
-		_0024UWA.Add(_1.Name);
-		_0024vWA.Add(_1.Name);
-		_0024bqb(_1.Name);
-		_0024Bqb(_1.Name);
+		_0024LYA.Add(_1.Name);
+		_0024mYA.Add(_1.Name);
+		_0024Eqb(_1.Name);
+		_0024fqb(_1.Name);
 	}
 
-	public void _0024aqb(UITaskBase _1)
+	public void _0024Dqb(UITaskBase _1)
 	{
 		if (_1 != null && !string.IsNullOrEmpty(_1.Name))
 		{
-			_0024UWA.Remove(_1.Name);
+			_0024LYA.Remove(_1.Name);
 			if (!_1.Name.Equals("MessageBoxUITask") && !_1.Name.Equals("LoadingUITask") && !_1.Name.Equals("QuickEnterUITask") && !_1.Name.Equals("DialogSkipBoxUITask") && !_1.Name.Equals("FunctionDescUITask"))
 			{
-				_0024VWA.Add(_1.Name);
+				_0024MYA.Add(_1.Name);
 			}
 		}
 	}
 
-	public void _0024Aqb(bool _1 = false)
+	public void _0024eqb(bool _1 = false)
 	{
-		if (_0024xWA == null)
+		if (_0024oYA == null)
 		{
-			_0024xWA = new List<string>();
+			_0024oYA = new List<string>();
 		}
-		_0024xWA.Clear();
-		for (int i = 0; i < _0024UWA.Count; i++)
+		_0024oYA.Clear();
+		for (int i = 0; i < _0024LYA.Count; i++)
 		{
-			string text = _0024UWA.get_Item(i);
+			string text = _0024LYA.get_Item(i);
 			if (!string.IsNullOrEmpty(text))
 			{
 				UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(text);
 				if (uITaskBase != null && !uITaskBase.IsLayerInStack() && uITaskBase.State != Task.TaskState.Running && uITaskBase.State != Task.TaskState.Init)
 				{
-					_0024xWA.Add(text);
+					_0024oYA.Add(text);
 				}
 			}
 		}
-		for (int j = 0; j < _0024xWA.Count; j++)
+		for (int j = 0; j < _0024oYA.Count; j++)
 		{
-			string text2 = _0024xWA.get_Item(j);
+			string text2 = _0024oYA.get_Item(j);
 			UIManager.Instance.FindUITaskWithName(text2).Stop();
-			_0024UWA.Remove(text2);
+			_0024LYA.Remove(text2);
 		}
-		_0024VWA.Clear();
+		_0024MYA.Clear();
 		if (_1)
 		{
-			_0024dqb();
+			_0024Gqb();
 		}
-		_0024Dqb("TryStopPausedUITask " + _1);
+		_0024hqb("TryStopPausedUITask " + _1);
 	}
 
-	private void _0024bqb(string _1)
+	private void _0024Eqb(string _1)
 	{
-		if (_0024UWA.Count <= _0024wWA)
+		if (_0024LYA.Count <= _0024nYA)
 		{
 			return;
 		}
 		string text = null;
-		for (int i = 0; i < _0024UWA.Count - 1; i++)
+		for (int i = 0; i < _0024LYA.Count - 1; i++)
 		{
-			string text2 = _0024UWA.get_Item(i);
+			string text2 = _0024LYA.get_Item(i);
 			if (!string.IsNullOrEmpty(text2))
 			{
 				UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(text2);
@@ -149,38 +149,38 @@ public class UITaskPoolManager : MonoSingleton<UITaskPoolManager>
 		}
 		if (!string.IsNullOrEmpty(text) && !_1.Equals(text))
 		{
-			_0024UWA.Remove(text);
+			_0024LYA.Remove(text);
 			UITaskBase uITaskBase2 = UIManager.Instance.FindUITaskWithName(text);
 			if (uITaskBase2 != null)
 			{
-				_0024Dqb("TryStopEarliestTask stop " + text);
+				_0024hqb("TryStopEarliestTask stop " + text);
 				uITaskBase2.Stop();
 			}
 		}
 	}
 
-	private void _0024Bqb(string _1)
+	private void _0024fqb(string _1)
 	{
-		if ((_0024VWA.Count > 2 || !_0024VWA.Contains(_1)) && _0024VWA.Count >= 2)
+		if ((_0024MYA.Count > 2 || !_0024MYA.Contains(_1)) && _0024MYA.Count >= 2)
 		{
-			_0024VWA.Clear();
-			_0024dqb();
+			_0024MYA.Clear();
+			_0024Gqb();
 		}
 	}
 
-	private void _0024cqb()
+	private void _0024Fqb()
 	{
-		if (_0024vWA.Count < 10)
+		if (_0024mYA.Count < 10)
 		{
 			return;
 		}
 		string currLocalization = GameManager.Instance.StringTableManager.CurrLocalization;
 		string text = currLocalization;
-		if (_0024WWA == null)
+		if (_0024NYA == null)
 		{
-			_0024WWA = GameManager.Instance.StringTableManager.LocalizationList;
+			_0024NYA = GameManager.Instance.StringTableManager.LocalizationList;
 		}
-		foreach (string item in _0024WWA)
+		foreach (string item in _0024NYA)
 		{
 			if (item != currLocalization)
 			{
@@ -190,23 +190,23 @@ public class UITaskPoolManager : MonoSingleton<UITaskPoolManager>
 		}
 		GameManager.Instance.StringTableManager.SetLocalization(text);
 		GameManager.Instance.StringTableManager.SetLocalization(currLocalization);
-		_0024Dqb($"TryUnloadLocalization,monobefore{0},monoafter{0},curloc{currLocalization},switchloc{text}");
-		_0024vWA.Clear();
+		_0024hqb($"TryUnloadLocalization,monobefore{0},monoafter{0},curloc{currLocalization},switchloc{text}");
+		_0024mYA.Clear();
 	}
 
-	private IEnumerator _0024Cqb()
+	private IEnumerator _0024gqb()
 	{
 		yield return new WaitForSeconds(0.5f);
 		ResourceManager.Instance.UnloadUnusedAssets();
 	}
 
-	private void _0024dqb()
+	private void _0024Gqb()
 	{
 		ResourceManager.Instance.UnloadUnusedAssets();
 	}
 
-	private void _0024Dqb(string _1)
+	private void _0024hqb(string _1)
 	{
-		Debug.Log($"UITaskPoolManager[{_1}]RemainingNum:{_0024UWA.Count}OpenedNum:{_0024vWA.Count}StopedNum:{_0024VWA.Count}isInBattle:{Singleton<BattleManager>.HasInstance}");
+		Debug.Log($"UITaskPoolManager[{_1}]RemainingNum:{_0024LYA.Count}OpenedNum:{_0024mYA.Count}StopedNum:{_0024MYA.Count}isInBattle:{Singleton<BattleManager>.HasInstance}");
 	}
 }

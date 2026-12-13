@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompOldWorldClassicBase : GamePlayerCompBase, IGamePlayerCompOldWorldClassicBase, IGamePlayerComp, IGamePlayerOldWorldClassicBase
 {
-	private IOldWorldClassicDataContainerBase _0024zKb;
+	private IOldWorldClassicDataContainerBase _0024Znb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicBase;
 
@@ -17,33 +17,33 @@ public abstract class GamePlayerCompOldWorldClassicBase : GamePlayerCompBase, IG
 	protected IGamePlayerCompEventPipeBase m_compEventPipeBase;
 
 	[CompilerGenerated]
-	private Action<GameFunctionType> _0024ZKb;
+	private Action<GameFunctionType> _0024aNb;
 
 	public event Action<GameFunctionType> EventOnWeeklyTreasureBoxGet
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<GameFunctionType> action = _0024ZKb;
+			Action<GameFunctionType> action = _0024aNb;
 			Action<GameFunctionType> action2;
 			do
 			{
 				action2 = action;
 				Action<GameFunctionType> value2 = (Action<GameFunctionType>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024ZKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024aNb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<GameFunctionType> action = _0024ZKb;
+			Action<GameFunctionType> action = _0024aNb;
 			Action<GameFunctionType> action2;
 			do
 			{
 				action2 = action;
 				Action<GameFunctionType> value2 = (Action<GameFunctionType>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024ZKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024aNb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -65,72 +65,72 @@ public abstract class GamePlayerCompOldWorldClassicBase : GamePlayerCompBase, IG
 		{
 			return false;
 		}
-		_0024zKb = _0024kPB()._0024Qmd();
-		m_compBasicBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024Znb = _0024fQB()._0024TQd();
+		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
 		m_compBasicBase.EventOnWeekRefresh += () =>
 		{
-			if (_0024lxD())
+			if (_0024jCe())
 			{
-				_0024zKb._0024Wwe();
+				_0024Znb._0024fdE();
 			}
 		};
 		m_compBasicBase.EventOnDailyRefresh += () =>
 		{
-			if (_0024lxD())
+			if (_0024jCe())
 			{
-				DateTime dateTime = _0024zKb._0024zwe();
+				DateTime dateTime = _0024Znb._0024HdE();
 				if (dateTime == DateTime.MinValue)
 				{
-					dateTime = _0024LAc();
+					dateTime = _0024ldc();
 				}
-				DateTime dateTime2 = m_compBasicBase._0024AeD(dateTime);
-				DateTime dateTime3 = m_compBasicBase._0024Jpd();
+				DateTime dateTime2 = m_compBasicBase._0024zID(dateTime);
+				DateTime dateTime3 = m_compBasicBase._0024NTd();
 				int num = 0;
 				while (dateTime3.CompareTo(dateTime2) >= 0 && num++ < 7)
 				{
-					_0024lAc(_1: false);
-					dateTime2 = m_compBasicBase._0024AeD(dateTime2);
+					_0024Kdc(_1: false);
+					dateTime2 = m_compBasicBase._0024zID(dateTime2);
 				}
 			}
-			_0024zKb._0024vwe(_1: false);
-			_0024zKb._0024Ywe(m_compBasicBase._0024Jpd());
+			_0024Znb._0024DdE(_1: false);
+			_0024Znb._0024hdE(m_compBasicBase._0024NTd());
 		};
 		m_compFuncOpenBase.EventGameFuncOpen += (GameFunctionType gameFunctionType) =>
 		{
 			if (gameFunctionType == GameFunctionType.GameFunctionType_OldWorldClassicTruly)
 			{
-				_0024lAc(_1: true);
+				_0024Kdc(_1: true);
 			}
 		};
 		return true;
 	}
 
-	private void _0024IAc(GameFunctionType _1)
+	private void _0024idc(GameFunctionType _1)
 	{
 		if (_1 == GameFunctionType.GameFunctionType_OldWorldClassicTruly)
 		{
-			_0024lAc(_1: true);
+			_0024Kdc(_1: true);
 		}
 	}
 
-	public bool _0024lxD()
+	public bool _0024jCe()
 	{
-		return m_compFuncOpenBase._0024LpD(GameFunctionType.GameFunctionType_OldWorldClassicTruly);
+		return m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_OldWorldClassicTruly);
 	}
 
-	public bool _0024LxD()
+	public bool _0024JCe()
 	{
-		return _0024zKb._0024Uwe();
+		return _0024Znb._0024ddE();
 	}
 
-	public void _0024mxD(out List<ItemInfo> _1, out int _1, out int _1)
+	public void _0024kCe(out List<ItemInfo> _1, out int _1, out int _1)
 	{
 		_1 = new List<ItemInfo>();
 		_1 = 0;
 		_1 = 0;
-		foreach (List<GameFunctionType> item in _0024zKb._0024xwe())
+		foreach (List<GameFunctionType> item in _0024Znb._0024FdE())
 		{
 			foreach (GameFunctionType item2 in item)
 			{
@@ -143,17 +143,17 @@ public abstract class GamePlayerCompOldWorldClassicBase : GamePlayerCompBase, IG
 				}
 			}
 		}
-		_1 = BagItemHelper._0024qKB(_1);
+		_1 = BagItemHelper._0024pLB(_1);
 	}
 
-	public bool _0024MxD(GameFunctionType _1, out int _1)
+	public bool _0024KCe(GameFunctionType _1, out int _1)
 	{
-		if (!_0024lxD())
+		if (!_0024jCe())
 		{
 			_1 = 3101;
 			return false;
 		}
-		if (!m_compFuncOpenBase._0024LpD(_1))
+		if (!m_compFuncOpenBase._0024BUD(_1))
 		{
 			_1 = 2019;
 			return false;
@@ -169,12 +169,12 @@ public abstract class GamePlayerCompOldWorldClassicBase : GamePlayerCompBase, IG
 			_1 = 3101;
 			return false;
 		}
-		if (_0024Oce(_1))
+		if (_0024AIe(_1))
 		{
 			_1 = 3101;
 			return false;
 		}
-		if (configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost > 0 && !m_compBasicBase._0024bDD(configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost))
+		if (configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost > 0 && !m_compBasicBase._0024ZiD(configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost))
 		{
 			_1 = 2005;
 			return false;
@@ -183,27 +183,27 @@ public abstract class GamePlayerCompOldWorldClassicBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	public bool _0024nxD(out int _1)
+	public bool _0024lCe(out int _1)
 	{
-		if (!_0024lxD())
+		if (!_0024jCe())
 		{
 			_1 = 3101;
 			return false;
 		}
 		int _2 = 0;
 		int _3 = 0;
-		_0024mxD(out var _4, out _2, out _3);
+		_0024kCe(out var _4, out _2, out _3);
 		if (_4 == null || _4.Count == 0)
 		{
 			_1 = 3101;
 			return false;
 		}
-		if (_0024zKb._0024Uwe())
+		if (_0024Znb._0024ddE())
 		{
 			_1 = 3101;
 			return false;
 		}
-		if (!m_compBasicBase._0024bDD(_2))
+		if (!m_compBasicBase._0024ZiD(_2))
 		{
 			_1 = 2005;
 			return false;
@@ -212,106 +212,106 @@ public abstract class GamePlayerCompOldWorldClassicBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	public bool _0024Oce(GameFunctionType _1)
+	public bool _0024AIe(GameFunctionType _1)
 	{
-		if (!_0024lxD())
+		if (!_0024jCe())
 		{
 			return false;
 		}
-		return _0024zKb._0024Vwe().Contains(_1);
+		return _0024Znb._0024edE().Contains(_1);
 	}
 
-	public void _0024pce(GameFunctionType _1)
+	public void _0024bIe(GameFunctionType _1)
 	{
-		if (_0024lxD())
+		if (_0024jCe())
 		{
-			_0024zKb._0024wwe(_1);
+			_0024Znb._0024EdE(_1);
 		}
 	}
 
-	protected void _0024jAc(GameFunctionType _1)
+	protected void _0024Idc(GameFunctionType _1)
 	{
-		_0024zKb._0024wwe(_1);
+		_0024Znb._0024EdE(_1);
 		ConfigDataOldWorldClassicWeeklyRewardInfo configDataOldWorldClassicWeeklyRewardInfo = ConfigDataLoader.Instance.GetConfigDataOldWorldClassicWeeklyRewardInfo((int)_1);
 		if (configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost > 0)
 		{
-			m_compBasicBase._0024deD(-configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
+			m_compBasicBase._0024BjD(-configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
 		}
 		if (configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxPlayerExp > 0)
 		{
-			m_compBasicBase._0024CeD(configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxPlayerExp, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
+			m_compBasicBase._0024bjD(configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxPlayerExp, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
 		}
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.OldWorldClassisTreasureBoxGet, (int)_1);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
-		if (_0024ZKb != null)
+		m_compEventPipeBase._0024QsD(gameEventDefault);
+		if (_0024aNb != null)
 		{
-			_0024ZKb(_1);
+			_0024aNb(_1);
 		}
 	}
 
-	protected void _0024JAc(int _1, int _1)
+	protected void _0024jdc(int _1, int _1)
 	{
-		_0024zKb._0024vwe(_1: true);
-		_0024zKb._0024ywe();
+		_0024Znb._0024DdE(_1: true);
+		_0024Znb._0024GdE();
 		if (_1 > 0)
 		{
-			m_compBasicBase._0024deD(-_1, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
+			m_compBasicBase._0024BjD(-_1, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
 		}
 		if (_1 > 0)
 		{
-			m_compBasicBase._0024CeD(_1, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
+			m_compBasicBase._0024bjD(_1, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
 		}
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.OldWorldClassisWeeklyCurrencyGet, _1);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 	}
 
-	private void _0024kAc()
+	private void _0024Jdc()
 	{
-		if (_0024lxD())
+		if (_0024jCe())
 		{
-			DateTime dateTime = _0024zKb._0024zwe();
+			DateTime dateTime = _0024Znb._0024HdE();
 			if (dateTime == DateTime.MinValue)
 			{
-				dateTime = _0024LAc();
+				dateTime = _0024ldc();
 			}
-			DateTime dateTime2 = m_compBasicBase._0024AeD(dateTime);
-			DateTime dateTime3 = m_compBasicBase._0024Jpd();
+			DateTime dateTime2 = m_compBasicBase._0024zID(dateTime);
+			DateTime dateTime3 = m_compBasicBase._0024NTd();
 			int num = 0;
 			while (dateTime3.CompareTo(dateTime2) >= 0 && num++ < 7)
 			{
-				_0024lAc(_1: false);
-				dateTime2 = m_compBasicBase._0024AeD(dateTime2);
+				_0024Kdc(_1: false);
+				dateTime2 = m_compBasicBase._0024zID(dateTime2);
 			}
 		}
-		_0024zKb._0024vwe(_1: false);
-		_0024zKb._0024Ywe(m_compBasicBase._0024Jpd());
+		_0024Znb._0024DdE(_1: false);
+		_0024Znb._0024hdE(m_compBasicBase._0024NTd());
 	}
 
-	private void _0024KAc()
+	private void _0024kdc()
 	{
-		if (_0024lxD())
+		if (_0024jCe())
 		{
-			_0024zKb._0024Wwe();
+			_0024Znb._0024fdE();
 		}
 	}
 
-	private void _0024lAc(bool _1)
+	private void _0024Kdc(bool _1)
 	{
-		_0024lPB("RefreshOpenFunctionType start. isFuncOpen={0}", _1);
+		_0024gQB("RefreshOpenFunctionType start. isFuncOpen={0}", _1);
 		List<GameFunctionType> list = new List<GameFunctionType>();
 		foreach (KeyValuePair<int, ConfigDataOldWorldClassicWeeklyRewardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataOldWorldClassicWeeklyRewardInfo())
 		{
 			GameFunctionType iD = (GameFunctionType)item.Value.ID;
-			if (m_compFuncOpenBase._0024LpD(iD))
+			if (m_compFuncOpenBase._0024BUD(iD))
 			{
 				list.Add(iD);
 			}
 		}
-		_0024zKb._0024Xwe(list);
-		_0024lPB("RefreshOpenFunctionType end. count={0}", list.Count);
+		_0024Znb._0024gdE(list);
+		_0024gQB("RefreshOpenFunctionType end. count={0}", list.Count);
 	}
 
-	private DateTime _0024LAc()
+	private DateTime _0024ldc()
 	{
 		ConfigDataConfigableConst configDataConfigableConst = ConfigDataLoader.Instance.GetConfigDataConfigableConst(737);
 		if (configDataConfigableConst == null || string.IsNullOrEmpty(configDataConfigableConst.StringValue))

@@ -44,7 +44,7 @@ public class FlopGameFaBaoItemTipUIController : UIControllerBase
 	public void ShowView(ConfigDataTearlessGateFaBaoFacultyInfo _1)
 	{
 		m_faBaoConf = _1;
-		int num = GameStaticVar.gamePlayer._0024SWD(m_faBaoConf.ID);
+		int num = GameStaticVar.gamePlayer._0024kce(m_faBaoConf.ID);
 		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
 		FlopGameUtils.GetItemBuff(num, m_bufConfLst);
 		m_itemConf = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
@@ -64,11 +64,11 @@ public class FlopGameFaBaoItemTipUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_itemNameText.text = ConfigDataUtils._0024kGb(m_itemConf.ItemNameStrKey);
+		m_itemNameText.text = ConfigDataUtils._0024MGb(m_itemConf.ItemNameStrKey);
 		m_iconImage.sprite = AssetUtility.GetSprite(m_itemConf.ItemIcon);
 		m_descText.text = FlopGameUtils.GetFaBaoDesc(m_faBaoConf.ID);
 		m_rangeText.text = ConfGateItemInfo.Field;
-		int num = GameStaticVar.gamePlayer._0024uyd(m_faBaoConf.ID);
+		int num = GameStaticVar.gamePlayer._0024edD(m_faBaoConf.ID);
 		m_fireTextNum.text = num.ToString();
 		CharacterUIUtility.ShowSign(ConfGateItemInfo.Sign, m_propertyGroup);
 		UIUtility.SetWeakComp(m_propertyGroup.gameObject);

@@ -144,7 +144,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 			ShowScene(_1: true, m_unitySceneLayer);
 			m_sceneCtrl.mCameraCtrl.m_MainCamera = m_sceneCtrl.CampCamera;
 		}
-		Singleton<EventManager>.Instance._0024NNb<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
+		Singleton<EventManager>.Instance._0024rNb<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
 		m_sceneCtrl.mCameraCtrl.EventOnTouchBegan += EventOnFingerDragBegin;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchMoved += EventOnFingerDrag;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchEnded += EventOnFingerDragEnd;
@@ -157,7 +157,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 		m_sceneCtrl.mCameraCtrl.EventOnTouchBegan -= EventOnFingerDragBegin;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchMoved -= EventOnFingerDrag;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchEnded -= EventOnFingerDragEnd;
-		Singleton<EventManager>.Instance._0024qNb<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
+		Singleton<EventManager>.Instance._0024TNb<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
 	}
 
 	protected void EventOnFingerDragBegin(Vector2 _1)
@@ -210,7 +210,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 
 	private void PlayFirstShowTimeLine()
 	{
-		if (LocalUserConfig.Instance.Data.m_ulrDefaultId != m_boxInfo.BoxId && !string.IsNullOrEmpty(m_boxInfo._0024QMb().StartTimeLineAsset))
+		if (LocalUserConfig.Instance.Data.m_ulrDefaultId != m_boxInfo.BoxId && !string.IsNullOrEmpty(m_boxInfo._0024uMb().StartTimeLineAsset))
 		{
 			m_sceneCtrl.SetAllActorVis(_1: false);
 			m_mainCtrl.SetActiveSafely(_1: false);
@@ -220,7 +220,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 				actor.SetActiveSafely(_1: true);
 				actor.PlayOpenAni();
 			}
-			PlayTimeLine(m_boxInfo._0024QMb().StartTimeLineAsset, () =>
+			PlayTimeLine(m_boxInfo._0024uMb().StartTimeLineAsset, () =>
 			{
 			});
 			Singleton<TimerManager>.Instance.Start(1.5f, () =>
@@ -313,7 +313,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 		{
 			int _2 = 0;
 			ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(_1);
-			if (configDataULRBoxCardInfo != null && !GameStaticVar.gamePlayer._0024kkD(configDataULRBoxCardInfo.UnlockConds, out _2))
+			if (configDataULRBoxCardInfo != null && !GameStaticVar.gamePlayer._0024aPD(configDataULRBoxCardInfo.UnlockConds, out _2))
 			{
 				TipWindowUITask.ShowTipWindow(configDataULRBoxCardInfo.NormalUnlockStr);
 			}
@@ -351,13 +351,13 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 
 	private void ShowEntryBox()
 	{
-		if (string.IsNullOrEmpty(m_boxInfo._0024QMb().TimeLineAsset))
+		if (string.IsNullOrEmpty(m_boxInfo._0024uMb().TimeLineAsset))
 		{
 			StartBoxDisplayTask();
 		}
 		else
 		{
-			PlayTimeLine(m_boxInfo._0024QMb().TimeLineAsset, StartBoxDisplayTask);
+			PlayTimeLine(m_boxInfo._0024uMb().TimeLineAsset, StartBoxDisplayTask);
 		}
 	}
 
@@ -406,7 +406,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 
 	private void OnShowHeroFrame()
 	{
-		int unlockHeadFrame = m_boxInfo._0024QMb().UnlockHeadFrame;
+		int unlockHeadFrame = m_boxInfo._0024uMb().UnlockHeadFrame;
 		if (unlockHeadFrame == 0)
 		{
 			int num = m_boxInfo.BoxConf.OtherIds.get_Item((!m_boxInfo.ULRVersion) ? 1 : 0);
@@ -417,7 +417,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 				return;
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024DED().ToList().Contains(unlockHeadFrame))
+		if (!GameStaticVar.gamePlayer._0024cJD().ToList().Contains(unlockHeadFrame))
 		{
 			ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(unlockHeadFrame);
 			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_ULRTip1.GetString(), configDataHeadFrameInfo.Name));

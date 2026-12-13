@@ -5,67 +5,67 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IShrineDataContainerBase
 {
-	void _0024NaE(ShrineDataSectionBase _1);
+	void _0024wGE(ShrineDataSectionBase _1);
 
-	int _0024oaE();
+	int _0024WGE();
 
-	void _0024OaE(int _1);
+	void _0024xGE(int _1);
 
-	void _0024paE();
+	void _0024XGE();
 
-	int _0024PaE();
+	int _0024yGE();
 
-	void _0024qaE(int _1);
+	void _0024YGE(int _1);
 
-	void _0024QaE();
+	void _0024zGE();
 
-	DateTime _0024raE();
+	DateTime _0024ZGE();
 
-	void _0024RaE(DateTime _1);
+	void _0024ahE(DateTime _1);
 
-	int _0024saE();
+	int _0024AhE();
 
-	void _0024SaE();
+	void _0024bhE();
 
-	void _0024taE(int _1);
+	void _0024BhE(int _1);
 
-	void _0024TaE();
+	void _0024chE();
 
-	int _0024uaE();
+	int _0024ChE();
 
-	void _0024UaE();
+	void _0024dhE();
 
-	void _0024vaE(int _1);
+	void _0024DhE(int _1);
 
-	int _0024VaE();
+	int _0024ehE();
 
-	void _0024waE(int _1);
+	void _0024EhE(int _1);
 
-	void _0024WaE(ShrineState _1);
+	void _0024fhE(ShrineState _1);
 
-	ShrineState _0024xaE();
+	ShrineState _0024FhE();
 
-	void _0024XaE(ShrineState _1);
+	void _0024ghE(ShrineState _1);
 
-	ShrineState _0024yaE();
+	ShrineState _0024GhE();
 
-	void _0024YaE(int _1);
+	void _0024hhE(int _1);
 
-	HashSet<int> _0024zaE();
+	HashSet<int> _0024HhE();
 
-	void _0024ZaE();
+	void _0024ihE();
 
-	void _0024aAE(int _1);
+	void _0024IhE(int _1);
 
-	HashSet<int> _0024AAE();
+	HashSet<int> _0024jhE();
 
-	void _0024bAE(int _1, int _1);
+	void _0024JhE(int _1, int _1);
 
-	int _0024BAE(int _1);
+	int _0024khE(int _1);
 
-	void _0024cAE();
+	void _0024KhE();
 
-	int _0024CAE();
+	int _0024lhE();
 
-	void _0024dAE(int _1);
+	void _0024LhE(int _1);
 }

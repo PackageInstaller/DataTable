@@ -90,7 +90,7 @@ public sealed class ConfigDataFaBaoSkillInfo : IMessage<ConfigDataFaBaoSkillInfo
 		}
 	}
 
-	public string UnLockTips => ConfigDataUtils._0024kGb(UnLockTipKey);
+	public string UnLockTips => ConfigDataUtils._0024MGb(UnLockTipKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoSkillInfo()

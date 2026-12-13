@@ -70,6 +70,6 @@ public class BattleResultTianDiZhanJiScoreUIController : BattleResultProcessUICo
 		m_finalScoreText.text = score.ToString();
 		m_killScoreText.text = detailScoreInfo.KillMonsterScore.ToString();
 		m_pickScoreText.text = detailScoreInfo.PickUpItemScore.ToString();
-		m_addScoreText.text = $"+{GameStaticVar.gamePlayer._0024FYd(_1.tianDiZhanJiLevelInfo) / 100}%";
+		m_addScoreText.text = $"+{GameStaticVar.gamePlayer._0024PdD(_1.tianDiZhanJiLevelInfo) / 100}%";
 	}
 }

@@ -41,7 +41,7 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024aYD(out var _))
+		if (!GameStaticVar.gamePlayer._0024yDe(out var _))
 		{
 			m_iconCtrl.OnDefaultItemIconClickEvent(m_iconCtrl);
 			return;
@@ -63,7 +63,7 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 
 	private void OnExplainBtnClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024IVd() && !GameStaticVar.gamePlayer._0024aYD(out var _))
+		if (!GameStaticVar.gamePlayer._0024SaD() && !GameStaticVar.gamePlayer._0024yDe(out var _))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectDeployReward);
 		}
@@ -71,7 +71,7 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 
 	protected override void RefreshUI()
 	{
-		int num = Singleton<RedPointSystem>.Instance._0024mpb(msTreeNodeName);
+		int num = Singleton<RedPointSystem>.Instance._0024Ppb(msTreeNodeName);
 		UpdateRedPointState(num);
 	}
 
@@ -87,7 +87,7 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 		{
 			Debug.LogWarning("m_redPointState == nul");
 		}
-		else if (GameStaticVar.gamePlayer._0024aYD(out _2))
+		else if (GameStaticVar.gamePlayer._0024yDe(out _2))
 		{
 			m_redPointState.SetActiveSafely(_1: true);
 			m_redPointState.SetToUIStateExtra("CanGet");
@@ -98,7 +98,7 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 		}
 		else
 		{
-			bool flag = GameStaticVar.gamePlayer._0024IVd();
+			bool flag = GameStaticVar.gamePlayer._0024SaD();
 			m_redPointState.SetActiveSafely(_1: true);
 			m_redPointState.SetToUIStateExtra(flag ? "StillEmpty" : "Common");
 		}

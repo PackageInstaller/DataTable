@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common;
 
 public class AdsKeyWordsInfo
 {
-	private List<string> _0024lx;
+	private List<string> _0024ox;
 
 	public AdsKeyWordsInfo()
 	{
-		_0024lx = new List<string>();
+		_0024ox = new List<string>();
 	}
 
 	public AdsKeyWordsInfo(List<string> _1)
 	{
-		_0024lx = new List<string>(_1.Capacity);
-		_0024lx.AddRange(_1);
+		_0024ox = new List<string>(_1.Capacity);
+		_0024ox.AddRange(_1);
 	}
 
-	public IEnumerable<string> _0024Rcb()
+	public IEnumerable<string> _0024tcb()
 	{
-		return _0024lx;
+		return _0024ox;
 	}
 }

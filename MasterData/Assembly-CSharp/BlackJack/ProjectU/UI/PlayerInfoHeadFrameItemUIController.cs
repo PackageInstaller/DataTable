@@ -52,8 +52,8 @@ public sealed class PlayerInfoHeadFrameItemUIController : UIControllerBase
 		m_isSelect = _1;
 		m_selectImage.SetActiveSafely(_1);
 		UIUtility.SetPlayerHeadFrame(m_headDummy.transform, _1, _1 ? "Normal" : "Lock");
-		m_wearObj.SetActiveSafely(HeadFrameId == m_playerContext.GamePlayer._0024YdD());
-		m_borderImage.SetActiveSafely(_1 == ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DefaultHeadFrameId));
+		m_wearObj.SetActiveSafely(HeadFrameId == m_playerContext.GamePlayer._0024xiD());
+		m_borderImage.SetActiveSafely(_1 == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DefaultHeadFrameId));
 	}
 
 	public void SetSelect(bool _1)

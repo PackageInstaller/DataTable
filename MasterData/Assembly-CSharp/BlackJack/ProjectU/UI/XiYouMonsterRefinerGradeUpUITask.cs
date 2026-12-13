@@ -113,7 +113,7 @@ public class XiYouMonsterRefinerGradeUpUITask(string _1) : UITask(typeof(XiYouMo
 			if (xiYouWayPointEventCompleteNetTask.Result == 0)
 			{
 				OnClickClose(null);
-				Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+				Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 			}
 		});
 	}

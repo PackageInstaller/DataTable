@@ -178,7 +178,7 @@ public class ArenaEntryUITask : UITask
 
 	private void OnNormalArenaBtnClick(UIControllerBase _1)
 	{
-		if (m_isClicked || !ArenaHelper._0024GDb())
+		if (m_isClicked || !ArenaHelper._0024iDb())
 		{
 			return;
 		}

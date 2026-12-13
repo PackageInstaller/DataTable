@@ -8,37 +8,37 @@ public interface IGamePlayerCompFaBaoBase : IGamePlayerComp, IGamePlayerFaBaoBas
 {
 	event Action EventOnFaBaoCompInitEnd;
 
-	FaBaoLinbaoHandBookInfo _0024RnD(int _1);
+	FaBaoLinbaoHandBookInfo _0024HSD(int _1);
 
-	void _0024WnD(List<int> _1, ref List<int> _1);
+	void _0024MSD(List<int> _1, ref List<int> _1);
 
-	bool _0024xnD(int _1, out int _1);
+	bool _0024nSD(int _1, out int _1);
 
-	bool _0024XnD(int _1, int _1);
+	bool _0024NSD(int _1, int _1);
 
-	ConfigDataFaBaoCarry _0024ynD();
+	ConfigDataFaBaoCarry _0024oSD();
 
-	void _0024snD(int _1);
+	void _0024iSD(int _1);
 
-	void _0024YnD(int _1, int _1);
+	void _0024OSD(int _1, int _1);
 
-	void _0024znD(int _1, int _1);
+	void _0024pSD(int _1, int _1);
 
-	void _0024SnD(int _1, int _1);
+	void _0024ISD(int _1, int _1);
 
-	void _0024tnD(int _1);
+	void _0024jSD(int _1);
 
-	void _0024TnD();
+	void _0024JSD();
 
-	void _0024unD(int _1, int _1);
+	void _0024kSD(int _1, int _1);
 
-	void _0024UnD(int _1, int _1);
+	void _0024KSD(int _1, int _1);
 
-	void _0024vnD(int _1, int _1, int _1);
+	void _0024lSD(int _1, int _1, int _1);
 
-	void _0024VnD(int _1, int _1, int _1);
+	void _0024LSD(int _1, int _1, int _1);
 
-	void _0024eRd(int _1, int _1);
+	void _0024iwd(int _1, int _1);
 
-	void _0024wnD();
+	void _0024mSD();
 }

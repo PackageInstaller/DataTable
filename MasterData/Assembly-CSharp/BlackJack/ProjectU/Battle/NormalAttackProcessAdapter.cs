@@ -29,7 +29,7 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 	protected override void OnInit()
 	{
 		base.OnInit();
-		m_isAttackerOwnerTeam = m_attackProcess.m_owner._0024KbC()._0024qub();
+		m_isAttackerOwnerTeam = m_attackProcess.m_owner._0024GFC()._0024Uub();
 		m_hitProcess = FindActionProcessByProcessType(ProcessType.ProcessType_OnHit) as ActionProcessOnHit;
 		InitHitter();
 		m_canIgnoreDistance = false;
@@ -70,7 +70,7 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 		}
 		if (!string.IsNullOrEmpty(text))
 		{
-			DramaTimeline dramaTimeline = BattleHelper._0024tub(m_attacker, text, m_skillAnnounceEfxIds, _1: false, attackProcess.Type);
+			DramaTimeline dramaTimeline = BattleHelper._0024Xub(m_attacker, text, m_skillAnnounceEfxIds, _1: false, attackProcess.Type);
 			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(dramaTimeline, _1: true, OnAnnounceEnd));
 		}
 		if (!m_canIgnoreDistance)
@@ -148,7 +148,7 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 	{
 		if (m_hitProcess != null && !(m_hitter != null))
 		{
-			int num = m_hitProcess.m_owner._0024EbC();
+			int num = m_hitProcess.m_owner._0024AFC();
 			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(num);
 			m_isDodge = m_hitProcess.m_damageInfo.m_damageFlag == 2;
 		}
@@ -226,7 +226,7 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 					num += m_characterMotion.m_units.get_Item(i).m_motionDistance;
 				}
 			}
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024EbC());
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024AFC());
 			if (sceneActor != null)
 			{
 				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(nextAttackProcess.m_skillId);
@@ -235,8 +235,8 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 				{
 					configDataCharacterShowInfo = m_attacker.BattleActorInfo.CharacterShowInfo;
 				}
-				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024Uub(configDataCharacterShowInfo, configDataSkillInfo, nextAttackProcess.Type));
-				return sceneActor.GetCharacterMotion(configDataDramaBehavior.Animation)._0024xSb(distancePreBattle + num - m_characterMotion.m_moveLength);
+				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024zub(configDataCharacterShowInfo, configDataSkillInfo, nextAttackProcess.Type));
+				return sceneActor.GetCharacterMotion(configDataDramaBehavior.Animation)._0024Btb(distancePreBattle + num - m_characterMotion.m_moveLength);
 			}
 		}
 		return false;
@@ -260,7 +260,7 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 			{
 				num += m_characterMotion.m_units.get_Item(i).m_motionDistance;
 			}
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024EbC());
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024AFC());
 			if (sceneActor != null)
 			{
 				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(nextAttackProcess.m_skillId);
@@ -269,7 +269,7 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 				{
 					configDataCharacterShowInfo = m_attacker.BattleActorInfo.CharacterShowInfo;
 				}
-				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024Uub(configDataCharacterShowInfo, configDataSkillInfo, nextAttackProcess.Type));
+				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024zub(configDataCharacterShowInfo, configDataSkillInfo, nextAttackProcess.Type));
 				CharacterMotion characterMotion = sceneActor.GetCharacterMotion(configDataDramaBehavior.Animation);
 				return m_distancePreBattle + num + characterMotion.SuitDistance - m_characterMotion.m_moveLength;
 			}

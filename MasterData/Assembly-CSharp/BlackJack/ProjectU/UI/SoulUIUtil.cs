@@ -55,7 +55,7 @@ public static class SoulUIUtil
 
 	public static int GetSoulSuitProp(List<SoulItemInfo> _1, SoulItemInfo _1, ref int _1)
 	{
-		int num = CommonActorCompWeapon._0024hv(_1, ref _1);
+		int num = CommonActorCompWeapon._0024Gv(_1, ref _1);
 		if (num <= 0)
 		{
 			_1 = 0;
@@ -143,7 +143,7 @@ public static class SoulUIUtil
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		for (int i = 0; i < _1.m_soulInstanceIds.Length; i++)
 		{
-			s_soulItems.Add(projectUPlayerContext.GamePlayer._0024lcD<SoulItemInfo>(_1.m_soulInstanceIds[i]));
+			s_soulItems.Add(projectUPlayerContext.GamePlayer._0024JhD<SoulItemInfo>(_1.m_soulInstanceIds[i]));
 		}
 		return s_soulItems;
 	}
@@ -154,7 +154,7 @@ public static class SoulUIUtil
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		for (int i = 0; i < _1.Length; i++)
 		{
-			s_soulItems.Add(projectUPlayerContext.GamePlayer._0024lcD<SoulItemInfo>(_1[i]));
+			s_soulItems.Add(projectUPlayerContext.GamePlayer._0024JhD<SoulItemInfo>(_1[i]));
 		}
 		return s_soulItems;
 	}
@@ -191,7 +191,7 @@ public static class SoulUIUtil
 
 	public static bool IsPropFull(SoulItemInfo _1, PropertiesId _1, int _1)
 	{
-		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024SOd(_1, (int)_1);
+		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Wtd(_1, (int)_1);
 		return _1 >= num;
 	}
 
@@ -202,7 +202,7 @@ public static class SoulUIUtil
 		{
 			return result;
 		}
-		if (IsActiveSoulSuit((from keyValuePair in GameStaticVar.gamePlayer._0024ahD(_1.CharacterId)._0024Did()
+		if (IsActiveSoulSuit((from keyValuePair in GameStaticVar.gamePlayer._0024qmD(_1.CharacterId)._0024gMd()
 			select keyValuePair.Value).ToList(), _1.Group))
 		{
 			result = SoulsItemState.Tong;

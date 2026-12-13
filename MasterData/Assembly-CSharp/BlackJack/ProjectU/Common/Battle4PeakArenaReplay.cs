@@ -19,13 +19,13 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		}
 	}
 
-	protected override bool _0024ayC()
+	protected override bool _0024cCd()
 	{
-		bool result = base._0024ayC();
+		bool result = base._0024cCd();
 		if (m_battleRecord != null)
 		{
 			BattleRecordExtraInfo extraInfo = m_battleRecord.m_extraInfo;
-			if (extraInfo != null && extraInfo._0024CCd() == 1 && extraInfo is BattleRecordBanPickExtraInfo battleRecordBanPickExtraInfo)
+			if (extraInfo != null && extraInfo._0024Ehd() == 1 && extraInfo is BattleRecordBanPickExtraInfo battleRecordBanPickExtraInfo)
 			{
 				foreach (BanPickCmd banPickCmd in battleRecordBanPickExtraInfo.m_banPickCmdList)
 				{
@@ -34,9 +34,9 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 						if (banPickCmd.m_paramList.Count != 0)
 						{
 							bool flag = banPickCmd.m_paramList.get_Item(0) > 0;
-							IBattleCompRule battleCompRule = _0024syC();
+							IBattleCompRule battleCompRule = _0024uCd();
 							BattleCamp battleCamp = ((!flag) ? BattleCamp.Defend : BattleCamp.Attack);
-							battleCompRule._0024sVC(battleCamp);
+							battleCompRule._0024uad(battleCamp);
 						}
 						break;
 					}
@@ -46,16 +46,16 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return result;
 	}
 
-	protected override IBattleCompBanPick _0024MyC(BattleInitInfo _1)
+	protected override IBattleCompBanPick _0024OCd(BattleInitInfo _1)
 	{
-		if (_0024Cbd(_1))
+		if (_0024EFd(_1))
 		{
 			return new BattleCompBanPick4Replay(this, m_battleRecord);
 		}
 		return null;
 	}
 
-	public override int _0024QZC()
+	public override int _0024Sed()
 	{
 		if (m_reportInfo == null)
 		{
@@ -64,7 +64,7 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return m_reportInfo.BattleMode;
 	}
 
-	public int _0024azA()
+	public int _0024BzA()
 	{
 		if (m_reportInfo == null)
 		{
@@ -73,21 +73,21 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return m_reportInfo.BattleIndex;
 	}
 
-	public override long _0024rZC()
+	public override long _0024ted()
 	{
 		if (m_compBanPick != null)
 		{
-			return m_compBanPick._0024hSC();
+			return m_compBanPick._0024JxC();
 		}
-		return base._0024rZC();
+		return base._0024ted();
 	}
 
-	public PeakArenaBattleReportInfo _0024AzA()
+	public PeakArenaBattleReportInfo _0024czA()
 	{
 		return m_reportInfo;
 	}
 
-	public int _0024bzA(string _1)
+	public int _0024CzA(string _1)
 	{
 		if (m_reportInfo == null)
 		{
@@ -95,26 +95,26 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		}
 		if (m_reportInfo.AttackerInfo != null && _1 == m_reportInfo.AttackerInfo.UserId)
 		{
-			return _0024BzA(ControllerId.ControllerId_AttackPlayer0);
+			return _0024dzA(ControllerId.ControllerId_AttackPlayer0);
 		}
 		if (m_reportInfo.DefenderInfo != null && _1 == m_reportInfo.DefenderInfo.UserId)
 		{
-			return _0024BzA(ControllerId.ControllerId_DefendPlayer0);
+			return _0024dzA(ControllerId.ControllerId_DefendPlayer0);
 		}
 		return 0;
 	}
 
-	public int _0024BzA(ControllerId _1)
+	public int _0024dzA(ControllerId _1)
 	{
-		int num = _0024czA(_1);
+		int num = _0024DzA(_1);
 		if (num > 0)
 		{
-			num -= (_0024CzA(_1) ? 1 : 0);
+			num -= (_0024ezA(_1) ? 1 : 0);
 		}
 		return num;
 	}
 
-	public int _0024czA(ControllerId _1)
+	public int _0024DzA(ControllerId _1)
 	{
 		int result = 0;
 		if (m_reportInfo != null)
@@ -138,17 +138,17 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return result;
 	}
 
-	public bool _0024CzA(ControllerId _1)
+	public bool _0024ezA(ControllerId _1)
 	{
 		if (m_battleRecord == null)
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = ControllerIdHelper._0024Aeb(_1);
-		return m_battleRecord._0024zeb(battleTeamType);
+		BattleTeamType battleTeamType = ControllerIdHelper._0024ceb(_1);
+		return m_battleRecord._0024AEb(battleTeamType);
 	}
 
-	protected virtual bool _0024Cbd(BattleInitInfo _1)
+	protected virtual bool _0024EFd(BattleInitInfo _1)
 	{
 		if (BattleLocalManager.Instance.needSkipPerform)
 		{
@@ -158,7 +158,7 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		{
 			return false;
 		}
-		if (m_battleRecord.m_extraInfo == null || m_battleRecord.m_extraInfo._0024CCd() != 1)
+		if (m_battleRecord.m_extraInfo == null || m_battleRecord.m_extraInfo._0024Ehd() != 1)
 		{
 			return false;
 		}

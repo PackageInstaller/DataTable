@@ -27,7 +27,7 @@ public class ControllerUtility
 		}
 		if (!CheckPermission(controllerId))
 		{
-			return CheckPlayerCanControlNPCByGM(_1.BattleActorInfo.BattleActor._0024KbC());
+			return CheckPlayerCanControlNPCByGM(_1.BattleActorInfo.BattleActor._0024GFC());
 		}
 		return true;
 	}
@@ -41,7 +41,7 @@ public class ControllerUtility
 		}
 		if (!CheckPermission(controllerId))
 		{
-			return CheckPlayerCanControlNPCByGM(_1.BattleActor._0024KbC());
+			return CheckPlayerCanControlNPCByGM(_1.BattleActor._0024GFC());
 		}
 		return true;
 	}
@@ -52,7 +52,7 @@ public class ControllerUtility
 		{
 			return false;
 		}
-		ControllerId controllerId = _1._0024rHA();
+		ControllerId controllerId = _1._0024oHA();
 		if (!CheckIsActiveTeam(controllerId))
 		{
 			return false;
@@ -71,7 +71,7 @@ public class ControllerUtility
 
 	private static bool CheckPlayerCanControlNPCByGM(BattleTeamBase _1)
 	{
-		return _1._0024PHA();
+		return _1._0024MHA();
 	}
 
 	private static bool CheckPermission(ControllerId _1)
@@ -80,6 +80,6 @@ public class ControllerUtility
 		{
 			return true;
 		}
-		return PlayerContext.GamePlayer._0024Jfd(_1);
+		return PlayerContext.GamePlayer._0024LJd(_1);
 	}
 }

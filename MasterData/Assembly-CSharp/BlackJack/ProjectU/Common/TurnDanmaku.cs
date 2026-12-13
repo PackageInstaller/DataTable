@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class TurnDanmaku
 {
 	[CompilerGenerated]
-	private int _0024heA;
+	private int _0024keA;
 
 	[CompilerGenerated]
-	private LinkedList<DanmakuEntry> _0024HeA;
+	private LinkedList<DanmakuEntry> _0024KeA;
 
 	public int Turn
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024heA;
+			return _0024keA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024heA = value;
+			_0024keA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class TurnDanmaku
 		[CompilerGenerated]
 		get
 		{
-			return _0024HeA;
+			return _0024KeA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024HeA = value;
+			_0024KeA = value;
 		}
 	}
 

@@ -8,28 +8,28 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenCardGroupCharacterInfo
 {
 	[CompilerGenerated]
-	private int _0024UQA;
+	private int _0024fRA;
 
 	[CompilerGenerated]
-	private List<int> _0024vQA;
+	private List<int> _0024FRA;
 
 	[CompilerGenerated]
-	private List<int> _0024VQA;
+	private List<int> _0024gRA;
 
 	[CompilerGenerated]
-	private int _0024wQA;
+	private int _0024GRA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UQA;
+			return _0024fRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UQA = value;
+			_0024fRA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SouShenCardGroupCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vQA;
+			return _0024FRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vQA = value;
+			_0024FRA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class SouShenCardGroupCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VQA;
+			return _0024gRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VQA = value;
+			_0024gRA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class SouShenCardGroupCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wQA;
+			return _0024GRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wQA = value;
+			_0024GRA = value;
 		}
 	}
 
@@ -82,7 +82,7 @@ public class SouShenCardGroupCharacterInfo
 		SkinId = 0;
 	}
 
-	public SouShenCardGroupCharacterInfo _0024zlb()
+	public SouShenCardGroupCharacterInfo _0024CLb()
 	{
 		SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = new SouShenCardGroupCharacterInfo();
 		souShenCardGroupCharacterInfo.Id = Id;
@@ -92,7 +92,7 @@ public class SouShenCardGroupCharacterInfo
 		return souShenCardGroupCharacterInfo;
 	}
 
-	public bool _0024Zlb(SouShenCardGroupCharacterInfo _1)
+	public bool _0024dLb(SouShenCardGroupCharacterInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -127,21 +127,21 @@ public class SouShenCardGroupCharacterInfo
 		return true;
 	}
 
-	public int _0024aLb()
+	public int _0024DLb()
 	{
 		int num = 0;
 		foreach (int activeSkillId in ActiveSkillIds)
 		{
-			num += _0024ALb(activeSkillId, _1: true);
+			num += _0024eLb(activeSkillId, _1: true);
 		}
 		foreach (int passiveSkillId in PassiveSkillIds)
 		{
-			num += _0024ALb(passiveSkillId, _1: false);
+			num += _0024eLb(passiveSkillId, _1: false);
 		}
 		return num;
 	}
 
-	public int _0024ALb(int _1, bool _1)
+	public int _0024eLb(int _1, bool _1)
 	{
 		int result = 0;
 		if (_1)
@@ -163,7 +163,7 @@ public class SouShenCardGroupCharacterInfo
 		return result;
 	}
 
-	public bool _0024bLb(int _1)
+	public bool _0024ELb(int _1)
 	{
 		if (ActiveSkillIds.Contains(_1))
 		{
@@ -176,7 +176,7 @@ public class SouShenCardGroupCharacterInfo
 		return false;
 	}
 
-	public bool _0024BLb(int _1, int _1)
+	public bool _0024fLb(int _1, int _1)
 	{
 		if (ActiveSkillIds.Remove(_1))
 		{

@@ -62,11 +62,11 @@ public sealed class UnRealSeaItemUICtrl_V2 : UIControllerBase
 			m_uiShowState.SetToUIStateExtra("Locked", true);
 			if (_1 > 0)
 			{
-				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day)));
+				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day)));
 			}
 			else if (_1 > 0)
 			{
-				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour)));
+				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour)));
 			}
 			else
 			{

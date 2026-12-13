@@ -82,7 +82,7 @@ public static class ItemApproachExtension
 		switch (_1.PathType)
 		{
 		case GetPathType.GetPathType_Rift:
-			flag = projectUPlayerContext.GamePlayer._0024xrD(_1.P1, 1, out _2);
+			flag = projectUPlayerContext.GamePlayer._0024OWD(_1.P1, 1, out _2);
 			break;
 		case GetPathType.GetPathType_Mountain:
 			flag = _1.P1 > 0 && UnchartedUIUtility.CanSweepSecretsDailyCopy(SecretsCopyType.SecretsCopyType_CaveRaid, _1.P1, out _3, out _2);
@@ -93,7 +93,7 @@ public static class ItemApproachExtension
 			int jiuRuTowerSweepMaterialIndex = JiuRuTowerUtil.GetJiuRuTowerSweepMaterialIndex(iD, _1.NeedItemId);
 			if (jiuRuTowerSweepMaterialIndex >= 0)
 			{
-				flag = projectUPlayerContext.GamePlayer._0024NvD(iD, jiuRuTowerSweepMaterialIndex, out _2);
+				flag = projectUPlayerContext.GamePlayer._0024fAe(iD, jiuRuTowerSweepMaterialIndex, out _2);
 			}
 			break;
 		}
@@ -116,7 +116,7 @@ public static class ItemApproachExtension
 				ConfigDataStoreSweepInfo configDataStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataStoreSweepInfo(_1.P1);
 				if (configDataStoreSweepInfo != null && !configDataStoreSweepInfo.OpenCondition.IsNullOrEmpty())
 				{
-					flag = GameStaticVar.gamePlayer._0024kkD(configDataStoreSweepInfo.OpenCondition, out var _);
+					flag = GameStaticVar.gamePlayer._0024aPD(configDataStoreSweepInfo.OpenCondition, out var _);
 				}
 			}
 			break;
@@ -273,15 +273,15 @@ public static class ItemApproachExtension
 	{
 		int num = 9901;
 		int iD = _1.ID;
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(num);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(num);
 		if (exchangeStore == null)
 		{
 			Debug.LogError("ActivityCampUICtrl storeInfo is null !!!" + num);
 			return false;
 		}
-		foreach (ExchangeStoreItem item in exchangeStore._0024Shb())
+		foreach (ExchangeStoreItem item in exchangeStore._0024vhb())
 		{
-			if (item._0024Ehb() == iD && item._0024Lhb() == StoreItemUnlockType.StoreItemUnlockType_None)
+			if (item._0024hhb() == iD && item._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_None)
 			{
 				return true;
 			}
@@ -372,7 +372,7 @@ public static class ItemApproachExtension
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1.ID);
 			if (activityInfo != null)
 			{
-				return string.Format(text, activityInfo._0024ECe().Title);
+				return string.Format(text, activityInfo._0024QIe().Title);
 			}
 		}
 		else if (_1.PathType == GetPathType.GetPathType_Appoint)
@@ -393,14 +393,14 @@ public static class ItemApproachExtension
 		{
 			return false;
 		}
-		if (activityInfo._0024eCe() == OperationalActivityType.OperationalActivityType_BotGame)
+		if (activityInfo._0024qIe() == OperationalActivityType.OperationalActivityType_BotGame)
 		{
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 			if (botGameGSEntryInfo == null)
 			{
 				return false;
 			}
-			if (botGameGSEntryInfo._0024Rfb(GameStaticVar.gamePlayer._0024Jpd()) < BotGameSeasonStage.BattleStage)
+			if (botGameGSEntryInfo._0024tfb(GameStaticVar.gamePlayer._0024NTd()) < BotGameSeasonStage.BattleStage)
 			{
 				return false;
 			}
@@ -410,16 +410,16 @@ public static class ItemApproachExtension
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024VdD();
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		int num = GameStaticVar.gamePlayer._0024uiD();
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null || exchangeStore.Conf.StoreID == StoreId.StoreId_BackFlowExchange)
 		{
 			return false;
 		}
-		foreach (ExchangeStoreItem item in exchangeStore._0024Shb())
+		foreach (ExchangeStoreItem item in exchangeStore._0024vhb())
 		{
 			int _2 = 0;
-			if (item._0024fhb().ItemId == _1 && item._0024rhb(num, 1, out _2))
+			if (item._0024Hhb().ItemId == _1 && item._0024Thb(num, 1, out _2))
 			{
 				return true;
 			}
@@ -456,7 +456,7 @@ public static class ItemApproachExtension
 					{
 						continue;
 					}
-					DateTime dateTime2 = OperateActivityUIUtil.GetActivityInfo(allRecycleStoreActivityId)._0024GCe();
+					DateTime dateTime2 = OperateActivityUIUtil.GetActivityInfo(allRecycleStoreActivityId)._0024SIe();
 					if (!(dateTime2 > dateTime))
 					{
 						dateTime = dateTime2;

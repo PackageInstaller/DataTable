@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectCityInfo
 {
 	[CompilerGenerated]
-	private int _0024GpA;
+	private int _0024rPA;
 
 	[CompilerGenerated]
-	private int _0024hpA;
+	private int _0024RPA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GpA;
+			return _0024rPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GpA = value;
+			_0024rPA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class SBSectCityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hpA;
+			return _0024RPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hpA = value;
+			_0024RPA = value;
 		}
 	}
 }

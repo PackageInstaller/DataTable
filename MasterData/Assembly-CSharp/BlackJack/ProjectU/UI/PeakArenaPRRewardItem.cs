@@ -70,7 +70,7 @@ public class PeakArenaPRRewardItem : UIControllerBase
 			}
 		}
 		PeakArenaUtils.AttachGradeIcon(_1.ID, m_goIconRoot.transform, _1: true);
-		string text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		switch (_1.DanGroup)
 		{
 		case 1:

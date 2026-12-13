@@ -11,7 +11,7 @@ public class ActorBufIgnoreFacility : ActorBufBase
 
 	public bool _0024Wp(BattleActorFacilitie _1)
 	{
-		if (!_0024CgC())
+		if (!_0024zkC())
 		{
 			return false;
 		}
@@ -23,9 +23,9 @@ public class ActorBufIgnoreFacility : ActorBufBase
 		int num2 = _0024xp();
 		if (num2 != 0)
 		{
-			BattleTeamType battleTeamType = m_owner._0024kbC();
-			BattleTeamType battleTeamType2 = _1._0024kbC();
-			bool flag = BattleTeamTypeRelationship._0024gyA(battleTeamType, battleTeamType2);
+			BattleTeamType battleTeamType = m_owner._0024gFC();
+			BattleTeamType battleTeamType2 = _1._0024gFC();
+			bool flag = BattleTeamTypeRelationship._0024HyA(battleTeamType, battleTeamType2);
 			if (num2 == 1 && !flag)
 			{
 				return false;

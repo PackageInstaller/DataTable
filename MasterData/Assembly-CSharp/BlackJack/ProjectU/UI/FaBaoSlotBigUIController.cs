@@ -36,7 +36,7 @@ public class FaBaoSlotBigUIController : FaBaoSlotBaseUIController
 		else
 		{
 			bool flag = false;
-			flag = GameStaticVar.gamePlayer._0024rnD(m_faBaoActor, m_slotConf.GetLinbaoSlotExtInfo().PreCondInfoList, out var _);
+			flag = GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, m_slotConf.GetLinbaoSlotExtInfo().PreCondInfoList, out var _);
 			m_panelState.SetToUIStateExtra(flag ? "Gray" : "Lock");
 		}
 		if (m_slotConf.GetLinbaoSlotExtInfo().LinbaoType.Count == 1)

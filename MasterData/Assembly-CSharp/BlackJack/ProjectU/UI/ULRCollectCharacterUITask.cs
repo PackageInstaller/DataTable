@@ -68,7 +68,7 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 	public static bool IsOpen(int _1, bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_ULRCollectCharacter, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ULRCollectCharacter, out var _))
 		{
 			if (_1)
 			{
@@ -209,7 +209,7 @@ public class ULRCollectCharacterUITask(string _1) : UITask(typeof(ULRCollectChar
 	{
 		Debug.Log("ULRCollectCharacterUITask.OnFightButtonClick");
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024YTD(m_activityId, _1, out _2))
+		if (!GameStaticVar.gamePlayer._0024qzD(m_activityId, _1, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 		}

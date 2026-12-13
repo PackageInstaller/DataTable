@@ -29,7 +29,7 @@ public class GuideActionShowHintByGrid : GuideAction
 		{
 			m_vertexList.get_Item(i) += gridItem.BattleGridDecal.Position;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.GuideHintShowByGrid, param, m_vertexList);
+		Singleton<EventManager>.Instance._0024wNb(EventID.GuideHintShowByGrid, param, m_vertexList);
 		End();
 	}
 }

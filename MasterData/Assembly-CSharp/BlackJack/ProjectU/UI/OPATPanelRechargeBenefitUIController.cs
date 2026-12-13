@@ -29,7 +29,7 @@ public class OPATPanelRechargeBenefitUIController : OPATPanelBaseUIController
 	public override void UpdateInfo(ILBOperationalActivityBase _1)
 	{
 		base.UpdateInfo(_1);
-		if (_1 != null && _1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase && lBRechargeBenefitOperationalActivityBase._0024YAc() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
+		if (_1 != null && _1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase && lBRechargeBenefitOperationalActivityBase._0024ydc() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
 		{
 			m_moneyTxt.text = rechargeBenefitOperationActivityInfo.LinkInfo.RechargeMoneyCount.ToString();
 			m_voucherTxt.text = GetVoucherCount(rechargeBenefitOperationActivityInfo.LinkInfo.Rewards).ToString();
@@ -59,14 +59,14 @@ public class OPATPanelRechargeBenefitUIController : OPATPanelBaseUIController
 	private void UpdateBtn(bool _1)
 	{
 		LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase = ((ActivityInfo != null) ? (ActivityInfo as LBRechargeBenefitOperationalActivityBase) : null);
-		RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo = ((lBRechargeBenefitOperationalActivityBase != null && lBRechargeBenefitOperationalActivityBase._0024YAc() != null) ? (lBRechargeBenefitOperationalActivityBase._0024YAc() as RechargeBenefitOperationActivityInfo) : null);
+		RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo = ((lBRechargeBenefitOperationalActivityBase != null && lBRechargeBenefitOperationalActivityBase._0024ydc() != null) ? (lBRechargeBenefitOperationalActivityBase._0024ydc() as RechargeBenefitOperationActivityInfo) : null);
 		bool flag = rechargeBenefitOperationActivityInfo != null && rechargeBenefitOperationActivityInfo.LinkInfo != null && rechargeBenefitOperationActivityInfo.LinkInfo.IsCanGet;
 		m_getBtn.interactable = m_toggle.isOn & flag;
 		m_getGrey.SetGrayState(!m_getBtn.interactable);
 		Transform transform = m_getBtn.transform.Find("Text");
 		if (null != transform)
 		{
-			transform.GetComponent<Text>().text = (flag ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GetBtnText) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_GotBtnText));
+			transform.GetComponent<Text>().text = (flag ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GetBtnText) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GotBtnText));
 		}
 	}
 

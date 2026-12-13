@@ -110,7 +110,7 @@ public class RelicBattleRankUIController : CommonActivityRankUIController
 		m_seasonCtrl.UpdatePanel(_1);
 		m_seasonCtrl.ShowOrHidePanel(false, true);
 		UpdateRankingList(_1, _1);
-		(m_selfItemCtrl as RelicBattleRankListItemController).UpdateRelicBattleRecordInfo(GameStaticVar.gamePlayer._0024PeD(), _1, _1, m_records);
+		(m_selfItemCtrl as RelicBattleRankListItemController).UpdateRelicBattleRecordInfo(GameStaticVar.gamePlayer._0024ojD(), _1, _1, m_records);
 	}
 
 	public void ShowDetailTip(RankingListType _1, int _1, RelicBattleCompletedInfo _1)
@@ -160,7 +160,7 @@ public class RelicBattleRankUIController : CommonActivityRankUIController
 		m_clickCtrlWorldPos = _1.transform.position;
 		if (EventOnDetailBtnClick != null)
 		{
-			EventOnDetailBtnClick(GameStaticVar.gamePlayer._0024PeD());
+			EventOnDetailBtnClick(GameStaticVar.gamePlayer._0024ojD());
 		}
 	}
 

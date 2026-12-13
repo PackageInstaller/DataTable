@@ -21,28 +21,28 @@ public class SBSectAttackDefenseUtility
 
 	public static void UpdateCityDefenseRedPoint()
 	{
-		IEnumerable<SBSectCityInfo> enumerable = GameStaticVar.gamePlayer._0024iVd();
-		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024JVd();
+		IEnumerable<SBSectCityInfo> enumerable = GameStaticVar.gamePlayer._0024saD();
+		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024TaD();
 		foreach (SBSectCityInfo item in enumerable)
 		{
 			if (!SBSectHomeUIUtil.IsOnSeason() || SBSectHomeUIUtil.IsInReward())
 			{
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
 			}
 			else if (sBSectDefenceInfo == null || sBSectDefenceInfo.CityDefenceInfos == null || !sBSectDefenceInfo.CityDefenceInfos.ContainsKey(item.Id) || sBSectDefenceInfo.CityDefenceInfos.get_Item(item.Id).CharInfos.Count == 0)
 			{
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 1, item.Id);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 1, item.Id);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
 			}
 		}
 	}
 
 	public static DateTime GetSBSectSeasonEndTime()
 	{
-		int num = GameStaticVar.gamePlayer._0024SyD();
+		int num = GameStaticVar.gamePlayer._0024QDe();
 		if (!DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(num).SeasonFinishTime, out var result))
 		{
 			return DateTime.MinValue;
@@ -75,7 +75,7 @@ public class SBSectAttackDefenseUtility
 	public static BagItem GetSBSectDefenseRewardItem()
 	{
 		List<BagItem>  = null;
-		int num = GameStaticVar.gamePlayer._0024SyD();
+		int num = GameStaticVar.gamePlayer._0024QDe();
 		ConfigDataSelfBuildSectSeasonInfo configDataSelfBuildSectSeasonInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(num);
 		if (configDataSelfBuildSectSeasonInfo != null)
 		{
@@ -90,7 +90,7 @@ public class SBSectAttackDefenseUtility
 
 	public static SBSectChallengeInfo GetMatchedValidChallenge()
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 		if (sBSectChallengeInfo != null)
 		{
 			AttackResultData result = Singleton<SBSectAttackResultLocalDataManager>.Instance.GetResult();
@@ -158,7 +158,7 @@ public class SBSectAttackDefenseUtility
 
 	public static void StartSBSectAttackRevenge(ulong _1, UIIntent _1, Action<int> _1 = null)
 	{
-		if (!GameStaticVar.gamePlayer._0024tyD(out var _2, out var _))
+		if (!GameStaticVar.gamePlayer._0024rDe(out var _2, out var _))
 		{
 			if (_1 != null)
 			{
@@ -196,7 +196,7 @@ public class SBSectAttackDefenseUtility
 	public static Dictionary<int, int> GetDefenseCityCharMapping()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024JVd();
+		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024TaD();
 		if (sBSectDefenceInfo != null && sBSectDefenceInfo.CityDefenceInfos != null)
 		{
 			foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in sBSectDefenceInfo.CityDefenceInfos)
@@ -219,8 +219,8 @@ public class SBSectAttackDefenseUtility
 
 	public static SBSectOwnerCharOrganState GetMyCharState(int _1, SBSectDenfenseCharInfo4Export _1, Dictionary<int, int> _1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ayD(_1.CharId);
-		if (staticActor == null || staticActor._0024OGD() == null)
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024yde(_1.CharId);
+		if (staticActor == null || staticActor._0024nLD() == null)
 		{
 			return SBSectOwnerCharOrganState.NotGet;
 		}
@@ -285,7 +285,7 @@ public class SBSectAttackDefenseUtility
 
 	public static ConfigDataSBSectReputationInfo GetUnlockGateConfig(int _1)
 	{
-		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(GameStaticVar.gamePlayer._0024SyD());
+		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(GameStaticVar.gamePlayer._0024QDe());
 		if (sBSectReputationSeasonInfo == null)
 		{
 			return null;

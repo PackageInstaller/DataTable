@@ -9,8 +9,8 @@ public class ActorBufRemoveCD4ActiveSkillByMoveGridsOnStage : ActorBufRemoveCD4A
 	{
 	}
 
-	public override int _0024OFC()
+	public override int _0024lkC()
 	{
-		return m_owner._0024IEC();
+		return m_owner._0024EjC();
 	}
 }

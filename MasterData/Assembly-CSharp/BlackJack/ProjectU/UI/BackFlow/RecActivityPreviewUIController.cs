@@ -82,8 +82,8 @@ public class RecActivityPreviewUIController : UIControllerBase
 			commonItemIconUIController.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID);
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
-		m_playTitle.SetTextSafely(ConfigDataUtils._0024kGb(configDataBackFlowHeadlinesItemInfo.PlayTitleKey));
-		m_playDesc.SetTextSafely(ConfigDataUtils._0024kGb(configDataBackFlowHeadlinesItemInfo.PlayDescKey));
+		m_playTitle.SetTextSafely(ConfigDataUtils._0024MGb(configDataBackFlowHeadlinesItemInfo.PlayTitleKey));
+		m_playDesc.SetTextSafely(ConfigDataUtils._0024MGb(configDataBackFlowHeadlinesItemInfo.PlayDescKey));
 		m_gotoBtn.SetActiveSafely(configDataBackFlowHeadlinesItemInfo.GameFunctionType != GameFunctionType.GameFunctionType_None);
 		m_mainState.SetToUIStateExtra("Show");
 	}

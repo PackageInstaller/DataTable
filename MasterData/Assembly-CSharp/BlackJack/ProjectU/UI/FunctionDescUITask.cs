@@ -93,25 +93,25 @@ public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).N
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
 		return base.OnStart(_1, _1);
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
 		base.OnPause();
 	}
 
 	protected override bool OnResume(UIIntent _1, Action<bool> _1)
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
 		return base.OnResume(_1, _1);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
 		base.OnStop();
 		if (m_controller != null)
 		{
@@ -183,7 +183,7 @@ public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).N
 		}
 		if (list.Count != 0)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.GuideGraphicShow, list);
+			Singleton<EventManager>.Instance._0024VNb(EventID.GuideGraphicShow, list);
 			PlayUIProcess(m_controller.CreateUIProcess());
 		}
 	}

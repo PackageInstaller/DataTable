@@ -154,7 +154,7 @@ public class WuDaoCupLevelDetailUITask : UITask
 			{
 				return;
 			}
-			if (!gamePlayer._0024iWB(m_entryId, m_itemData.LevelConfig.ID, out var _2))
+			if (!gamePlayer._0024iXB(m_entryId, m_itemData.LevelConfig.ID, out var _2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 				return;
@@ -184,7 +184,7 @@ public class WuDaoCupLevelDetailUITask : UITask
 		{
 			return;
 		}
-		if (!gamePlayer._0024IWB(m_entryId, m_itemData.LevelConfig.ID, out var _2))
+		if (!gamePlayer._0024IXB(m_entryId, m_itemData.LevelConfig.ID, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

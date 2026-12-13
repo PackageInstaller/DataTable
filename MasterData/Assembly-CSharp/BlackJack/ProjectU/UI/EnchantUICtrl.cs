@@ -90,7 +90,7 @@ public class EnchantUICtrl : UIControllerBase
 	public void Show(IStaticActor _1, CharacterEquipInfo _1 = null)
 	{
 		int num = 0;
-		foreach (CharacterEquipInfo item in _1._0024Bhd())
+		foreach (CharacterEquipInfo item in _1._0024eLd())
 		{
 			if (num >= 4)
 			{
@@ -104,7 +104,7 @@ public class EnchantUICtrl : UIControllerBase
 				m_curequipType = item.EquipType;
 			}
 		}
-		m_curequipInfo = _1._0024bhd(m_curequipType);
+		m_curequipInfo = _1._0024DLd(m_curequipType);
 		m_staticActor = _1;
 		UpdateInfo();
 		gameObject.SetActiveSafely(_1: true);
@@ -112,7 +112,7 @@ public class EnchantUICtrl : UIControllerBase
 
 	public void OnRec()
 	{
-		string namePingYing = m_staticActor._0024mGd().GetCharacterShowInfo().NamePingYing;
+		string namePingYing = m_staticActor._0024Old().GetCharacterShowInfo().NamePingYing;
 		WindowJumpIntent windowJumpIntent = new WindowJumpIntent();
 		windowJumpIntent.PushParam("userInfo");
 		windowJumpIntent.PushParam(new List<string> { "hero", "subpage" });
@@ -132,7 +132,7 @@ public class EnchantUICtrl : UIControllerBase
 	public void ShowNext(BagItem _1)
 	{
 		rightPropCtrl.ShowNext(m_curequipInfo, _1, m_staticActor);
-		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<InstanceBagItem>(m_curequipInfo.ScrollInstanceId)?.m_itemId ?? 0;
+		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(m_curequipInfo.ScrollInstanceId)?.m_itemId ?? 0;
 		consumeCtrl.Show(_1, rightPropCtrl.mbCareerMatch, num);
 		m_scrollItem = _1;
 	}
@@ -192,10 +192,10 @@ public class EnchantUICtrl : UIControllerBase
 	public static bool IsEnchantNew(long _1, bool _1 = true)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool result = projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_EquipEnhantment, _1.GetHashCode());
+		bool result = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_EquipEnhantment, _1.GetHashCode());
 		if (_1)
 		{
-			projectUPlayerContext.GamePlayer._0024KUd(GameFunctionType.GameFunctionType_EquipEnhantment, _1.GetHashCode());
+			projectUPlayerContext.GamePlayer._0024Uzd(GameFunctionType.GameFunctionType_EquipEnhantment, _1.GetHashCode());
 		}
 		return result;
 	}

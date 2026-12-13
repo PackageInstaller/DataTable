@@ -32,7 +32,7 @@ public class HomeUpgradeLevelCtrl : UIControllerBase
 
 	public void UpdateStatus(HomeBuildingType _1)
 	{
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
 		m_uiStateCtrl.SetToUIStateExtra("Normal");
 		int num = (m_isOriginalLevel ? homeBuilding.Level : (homeBuilding.Level + 1));
 		m_levelText.text = UIUtility.GetComplexChineseNumber(num);

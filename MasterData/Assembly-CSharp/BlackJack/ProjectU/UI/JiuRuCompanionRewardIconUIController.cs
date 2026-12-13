@@ -48,12 +48,12 @@ public class JiuRuCompanionRewardIconUIController : UIControllerBase
 		{
 			m_itemInfo = null;
 		}
-		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OldRegionTip2), m_difficultyInfo.Level));
+		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip2), m_difficultyInfo.Level));
 	}
 
 	public void UpdateItem(int _1)
 	{
-		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024ltd();
+		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024PXd();
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;
 		if (hashSet.Contains(m_difficultyInfo.ID))

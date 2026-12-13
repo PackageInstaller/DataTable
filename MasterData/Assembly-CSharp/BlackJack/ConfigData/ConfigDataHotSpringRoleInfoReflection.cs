@@ -12,7 +12,7 @@ public static class ConfigDataHotSpringRoleInfoReflection
 
 	static ConfigDataHotSpringRoleInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiFDb25maWdEYXRhSG90U3ByaW5nUm9sZUluZm8ucHJvdG8SFEJsYWNrSmFj\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\n            RGVmaW5lLnByb3RvIqABChtDb25maWdEYXRhSG90U3ByaW5nUm9sZUluZm8S\n            CgoCSUQYAiABKAUSEgoKQ29uZmxpY3RJZBgDIAEoBRI1Cg5GZWVsaW5nUmV3\n            YXJkcxgEIAMoCzIdLkJsYWNrSmFjay5Db25maWdEYXRhLkludFBhaXISFgoO\n            Um9sZVNob3dJbmZvSUQYBSABKAUSEgoKV29yZFN0cktleRgGIAEoCWIGcHJv\n            dG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiFDb25maWdEYXRhSG90U3ByaW5nUm9sZUluZm8ucHJvdG8SFEJsYWNrSmFj\r\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\r\n            RGVmaW5lLnByb3RvIqABChtDb25maWdEYXRhSG90U3ByaW5nUm9sZUluZm8S\r\n            CgoCSUQYAiABKAUSEgoKQ29uZmxpY3RJZBgDIAEoBRI1Cg5GZWVsaW5nUmV3\r\n            YXJkcxgEIAMoCzIdLkJsYWNrSmFjay5Db25maWdEYXRhLkludFBhaXISFgoO\r\n            Um9sZVNob3dJbmZvSUQYBSABKAUSEgoKV29yZFN0cktleRgGIAEoCWIGcHJv\r\n            dG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

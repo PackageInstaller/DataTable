@@ -19,11 +19,11 @@ public class ActorBufActiveCondBufCategoryCountCompare : ActorBufActiveCondBase
 		_0024xg = _1.CondParam3;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		int num = battleActorChar._0024icC(_0024wg);
-		int num2 = battleActorChar._0024icC(_0024Wg);
-		return PropertyCompare._0024Lf(_0024xg, num, num2);
+		int num = battleActorChar._0024DGC(_0024wg);
+		int num2 = battleActorChar._0024DGC(_0024Wg);
+		return PropertyCompare._0024mf(_0024xg, num, num2);
 	}
 }

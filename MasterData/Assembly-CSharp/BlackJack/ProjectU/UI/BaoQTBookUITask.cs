@@ -106,15 +106,15 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 	private void UpdateCaseOpenDialogueDataCache()
 	{
 		m_curBookDialogueId = 0;
-		int num = m_playerContext.GamePlayer._0024OdD();
+		int num = m_playerContext.GamePlayer._0024niD();
 		if (!(m_playerContext.GamePlayer is GamePlayerBase gamePlayerBase))
 		{
 			return;
 		}
-		List<int> list = gamePlayerBase._0024vLd()._0024sne();
+		List<int> list = gamePlayerBase._0024yqd()._0024mTe();
 		foreach (ConfigDataBaoQingTianBookDialogueInfo value in ConfigDataLoader.Instance.GetAllConfigDataBaoQingTianBookDialogueInfo().Values)
 		{
-			if (value.ActivityId == num && m_playerContext.GamePlayer._0024kkD(value.UnlockCond, out var _) && !list.Contains(value.ID))
+			if (value.ActivityId == num && m_playerContext.GamePlayer._0024aPD(value.UnlockCond, out var _) && !list.Contains(value.ID))
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.PlayBookDialogue);
 				m_curBookDialogueId = value.ID;
@@ -202,13 +202,13 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 	private void OnShopCb(UIControllerBase _1)
 	{
 		Debug.Log("BaoQTBookUITask.OnShopCb");
-		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_BaoQingTian).ToList();
+		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_BaoQingTian).ToList();
 		if (list.Count == 0)
 		{
 			Debug.LogError("in OnShopCb,, OperationalActivityType_BaoQingTian isnull ");
 			return;
 		}
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024dCe());
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024pIe());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");

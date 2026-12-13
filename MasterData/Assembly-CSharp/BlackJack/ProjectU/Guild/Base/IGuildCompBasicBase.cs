@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildCompBasicBase : IGuildCompBase, IGuildBasicBase
 {
-	DateTime _0024gWc();
+	DateTime _0024cbC();
 
-	Random _0024GWc();
+	Random _0024CbC();
 
-	void _0024hWc();
+	void _0024dbC();
 
-	void _0024HWc();
+	void _0024DbC();
 
-	bool _0024iWc();
+	bool _0024ebC();
 }

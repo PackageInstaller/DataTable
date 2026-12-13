@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class SecretsCopyTypeExtensions
 {
-	public static GameFunctionType _0024jKb(this SecretsCopyType _1)
+	public static GameFunctionType _0024MKb(this SecretsCopyType _1)
 	{
 		return _1 switch
 		{
@@ -16,7 +16,7 @@ public static class SecretsCopyTypeExtensions
 		};
 	}
 
-	public static BattleType _0024JKb(this SecretsCopyType _1)
+	public static BattleType _0024nKb(this SecretsCopyType _1)
 	{
 		return _1 switch
 		{
@@ -28,7 +28,7 @@ public static class SecretsCopyTypeExtensions
 		};
 	}
 
-	public static SecretsCopyType _0024kKb(BattleType _1)
+	public static SecretsCopyType _0024NKb(BattleType _1)
 	{
 		return _1 switch
 		{
@@ -40,7 +40,7 @@ public static class SecretsCopyTypeExtensions
 		};
 	}
 
-	public static SecretsCopyType _0024KKb(GameFunctionType _1)
+	public static SecretsCopyType _0024oKb(GameFunctionType _1)
 	{
 		return _1 switch
 		{

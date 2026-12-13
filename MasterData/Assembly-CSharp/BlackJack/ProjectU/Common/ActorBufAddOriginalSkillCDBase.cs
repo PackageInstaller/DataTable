@@ -13,55 +13,55 @@ public abstract class ActorBufAddOriginalSkillCDBase : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024lJ(), _0024LJ(), _0024mJ());
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		SkillGroup skillGroup = _0024MJ();
 		int num = _0024nJ();
 		int num2 = _0024NJ();
-		foreach (BattleActorBase item in _0024nFC())
+		foreach (BattleActorBase item in _0024JkC())
 		{
 			List<ActorSkillBase> list = new List<ActorSkillBase>();
-			foreach (ActorSkillBase item2 in item._0024JCC())
+			foreach (ActorSkillBase item2 in item._0024fhC())
 			{
-				if (item2._0024SCA(skillGroup))
+				if (item2._0024qCA(skillGroup))
 				{
 					list.Add(item2);
 				}
 			}
 			if (num > 1 && list.Count > num)
 			{
-				list.Sort((ActorSkillBase actorSkillBase, ActorSkillBase actorSkillBase2) => actorSkillBase._0024AoC() - actorSkillBase2._0024AoC());
+				list.Sort((ActorSkillBase actorSkillBase, ActorSkillBase actorSkillBase2) => actorSkillBase._0024XsC() - actorSkillBase2._0024XsC());
 				list = list.GetRange(0, num);
 			}
 			foreach (ActorSkillBase item3 in list)
 			{
-				item3._0024ACA(num2);
+				item3._0024ycA(num2);
 			}
 		}
 		throw new NotImplementedException();

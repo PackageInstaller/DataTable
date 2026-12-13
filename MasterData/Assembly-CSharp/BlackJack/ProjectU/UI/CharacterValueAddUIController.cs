@@ -33,8 +33,8 @@ public class CharacterValueAddUIController : UIControllerBase
 			m_panelState.SetActiveSafely(_1: false);
 		});
 		m_tipsWindow1.SetToUIStateExtra("Icon");
-		string arg = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuyEnergyTip2);
+		string arg = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip2);
 		m_titleText.text = string.Format(format, arg);
 		m_tipsWindowNum.SetActiveSafely(_1: true);
 		m_tipsWindowNum.text = _1.ToString() ?? "";

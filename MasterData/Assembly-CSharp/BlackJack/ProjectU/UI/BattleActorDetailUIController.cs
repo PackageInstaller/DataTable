@@ -56,7 +56,7 @@ public class BattleActorDetailUIController : UIControllerBase
 				m_skillStateUIState.SetToUIStateExtra("CD1");
 				m_positiveCdText.text = _1.SkillCd.ToString();
 			}
-			else if (!_1._0024Bub(out _2) && _2 == 1023)
+			else if (!_1._0024gub(out _2) && _2 == 1023)
 			{
 				m_skillStateUIState.SetToUIStateExtra("Feng");
 			}
@@ -78,7 +78,7 @@ public class BattleActorDetailUIController : UIControllerBase
 				m_skillStateUIState.SetToUIStateExtra("CD2");
 				m_passiveCdTest.text = _1.SkillCd.ToString();
 			}
-			else if (!_1._0024Bub(out _2) && (_2 == 1023 || _2 == 3215))
+			else if (!_1._0024gub(out _2) && (_2 == 1023 || _2 == 3215))
 			{
 				m_skillStateUIState.SetToUIStateExtra("Feng");
 			}
@@ -97,10 +97,10 @@ public class BattleActorDetailUIController : UIControllerBase
 
 		private void UpdateSkillEnergyState(SkillWrap _1)
 		{
-			if (_1 != null && _1._0024dub())
+			if (_1 != null && _1._0024Hub())
 			{
-				int num = _1.Skill._0024YGA();
-				switch (_1.Skill._0024zGA())
+				int num = _1.Skill._0024VGA();
+				switch (_1.Skill._0024wGA())
 				{
 				case 2:
 					m_skillEnergyGroup3.SetToUIStateExtra("None", true, false);
@@ -380,7 +380,7 @@ public class BattleActorDetailUIController : UIControllerBase
 		m_bloodBar.value = (float)m_battleActorInfo.Hp * 1f / (float)m_battleActorInfo.MaxHp;
 		m_bloodText.text = $"{m_battleActorInfo.Hp}/{m_battleActorInfo.MaxHp}";
 		UpdateBloodPercent();
-		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024ntb());
+		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024Rtb());
 		m_shieldBar.value = ((m_battleActorInfo.MaxShield == 0) ? 0f : ((float)m_battleActorInfo.Shield * 1f / (float)m_battleActorInfo.MaxShield));
 		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, m_battleActorInfo.Shield, m_battleActorInfo.ShieldLifeTime);
 		m_shieldTextValue.text = $"{m_battleActorInfo.Shield}/{m_battleActorInfo.MaxShield}";
@@ -399,44 +399,44 @@ public class BattleActorDetailUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(normalSkill._0024FEA(out var ));
+		ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(normalSkill._0024DEA(out var ));
 		if (skillRangeInfoBySkillFormType != null)
 		{
 			string text2 = (m_battleActorInfo.CharacterInfo.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
 			if ( > 0)
 			{
-				m_attackRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FiringRange) + ConfigDataUtils._0024kGb(text2), Color.green);
+				m_attackRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FiringRange) + ConfigDataUtils._0024MGb(text2), Color.green);
 			}
 			else if ( < 0)
 			{
-				m_attackRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FiringRange) + ConfigDataUtils._0024kGb(text2), Color.red);
+				m_attackRangeText.text = UIUtility.AddColorTag(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FiringRange) + ConfigDataUtils._0024MGb(text2), Color.red);
 			}
 			else
 			{
-				m_attackRangeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FiringRange) + ConfigDataUtils._0024kGb(text2);
+				m_attackRangeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FiringRange) + ConfigDataUtils._0024MGb(text2);
 			}
 		}
 	}
 
 	private void UpdatePropInfo()
 	{
-		Fix64 fix = m_battleActorInfo.BattleActor._0024PdC();
+		Fix64 fix = m_battleActorInfo.BattleActor._0024lHC();
 		Fix64 attack = m_battleActorInfo.BattleActor.GetAttack();
 		m_physicalAttackValue.text = string.Format(GetPropertyFormatColor(fix, attack), attack);
-		Fix64 fix2 = m_battleActorInfo.BattleActor._0024RdC();
-		Fix64 fix3 = m_battleActorInfo.BattleActor._0024WAC();
+		Fix64 fix2 = m_battleActorInfo.BattleActor._0024nHC();
+		Fix64 fix3 = m_battleActorInfo.BattleActor._0024SfC();
 		m_physicalArmorValue.text = string.Format(GetPropertyFormatColor(fix2, fix3), fix3);
-		Fix64 fix4 = m_battleActorInfo.BattleActor._0024UdC();
-		Fix64 fix5 = m_battleActorInfo.BattleActor._0024ZAC();
+		Fix64 fix4 = m_battleActorInfo.BattleActor._0024qHC();
+		Fix64 fix5 = m_battleActorInfo.BattleActor._0024VfC();
 		m_craftValue.text = string.Format(GetPropertyFormatColor(fix4, fix5), (int)(long)fix5 / 10);
-		Fix64 fix6 = m_battleActorInfo.BattleActor._0024vdC();
-		Fix64 fix7 = m_battleActorInfo.BattleActor._0024AbC();
-		m_movementText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoveXSteps), UIUtility.GetMoveTypeStr(m_battleActorInfo.BattleActor._0024jI()) + string.Format(GetPropertyFormatColor(fix6, fix7), (int)(long)fix7 / 1000));
-		Fix64 fix8 = m_battleActorInfo.BattleActor._0024qdC();
+		Fix64 fix6 = m_battleActorInfo.BattleActor._0024QHC();
+		Fix64 fix7 = m_battleActorInfo.BattleActor._0024WfC();
+		m_movementText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoveXSteps), UIUtility.GetMoveTypeStr(m_battleActorInfo.BattleActor._0024jI()) + string.Format(GetPropertyFormatColor(fix6, fix7), (int)(long)fix7 / 1000));
+		Fix64 fix8 = m_battleActorInfo.BattleActor._0024LHC();
 		Fix64 spirit = m_battleActorInfo.BattleActor.GetSpirit();
 		m_magicAttackValue.text = string.Format(GetPropertyFormatColor(fix8, spirit), spirit);
-		Fix64 fix9 = m_battleActorInfo.BattleActor._0024SdC();
-		Fix64 fix10 = m_battleActorInfo.BattleActor._0024XAC();
+		Fix64 fix9 = m_battleActorInfo.BattleActor._0024oHC();
+		Fix64 fix10 = m_battleActorInfo.BattleActor._0024TfC();
 		m_magicArmorValue.text = string.Format(GetPropertyFormatColor(fix9, fix10), fix10);
 	}
 
@@ -496,10 +496,10 @@ public class BattleActorDetailUIController : UIControllerBase
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(m_battleActorInfo.TalentPassiveSkillId);
 			m_talentSkillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataPassiveSkillInfo.Icon);
 			m_talentSkillIcon.SetActiveSafely(_1: true);
-			ActorPassiveSkill actorPassiveSkill = m_battleActorInfo.BattleActor._0024JeC();
-			if (actorPassiveSkill != null && actorPassiveSkill._0024BoC() > 0)
+			ActorPassiveSkill actorPassiveSkill = m_battleActorInfo.BattleActor._0024fIC();
+			if (actorPassiveSkill != null && actorPassiveSkill._0024YsC() > 0)
 			{
-				m_talentSkillCdText.text = actorPassiveSkill._0024BoC().ToString();
+				m_talentSkillCdText.text = actorPassiveSkill._0024YsC().ToString();
 				m_talentSkillCdRoot.SetActiveSafely(_1: true);
 			}
 			else
@@ -639,7 +639,7 @@ public class BattleActorDetailUIController : UIControllerBase
 
 	private void UpdateExtraBloodInfo()
 	{
-		if (m_battleActorInfo.BattleActor._0024fFC() <= 0)
+		if (m_battleActorInfo.BattleActor._0024BkC() <= 0)
 		{
 			uint num = Convert.ToUInt32("65E2A2", 16);
 			m_bloodFill.color = UIUtility.HexToColor(num);
@@ -650,7 +650,7 @@ public class BattleActorDetailUIController : UIControllerBase
 		m_extraBloodCostGroup.SetActiveSafely(_1: true);
 		if (m_extraBloodCostGroup != null)
 		{
-			m_extraBloodCostGroup.SetToUIStateExtra((m_battleActorInfo._0024ntb() || m_battleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Down" : "Up");
+			m_extraBloodCostGroup.SetToUIStateExtra((m_battleActorInfo._0024Rtb() || m_battleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Down" : "Up");
 		}
 		m_nextBloodFill.SetActiveSafely(_1: true);
 		if (m_hpBarMgr == null)
@@ -662,8 +662,8 @@ public class BattleActorDetailUIController : UIControllerBase
 			m_hpBarMgr.UpdateConfigInfo(m_battleActorInfo.CharacterId);
 		}
 		m_hpBarMgr.UpdateBloodInfo(m_battleActorInfo);
-		int num2 = m_battleActorInfo.BattleActor._0024fFC();
-		int num3 = m_battleActorInfo.BattleActor._0024FFC();
+		int num2 = m_battleActorInfo.BattleActor._0024BkC();
+		int num3 = m_battleActorInfo.BattleActor._0024ckC();
 		m_extraBloodNumText.SetTextSafely(num2 - num3);
 	}
 

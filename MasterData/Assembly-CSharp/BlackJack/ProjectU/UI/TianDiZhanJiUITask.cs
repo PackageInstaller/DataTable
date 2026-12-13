@@ -241,16 +241,16 @@ public class TianDiZhanJiUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnBagItemChange);
-		m_playerContext.GamePlayer._0024sJd(OnEventAcceptMission);
-		m_playerContext.GamePlayer._0024uJd(OnEventMissionCompleteWait);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnBagItemChange);
+		m_playerContext.GamePlayer._0024vod(OnEventAcceptMission);
+		m_playerContext.GamePlayer._0024xod(OnEventMissionCompleteWait);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnBagItemChange);
-		m_playerContext.GamePlayer._0024SJd(OnEventAcceptMission);
-		m_playerContext.GamePlayer._0024UJd(OnEventMissionCompleteWait);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnBagItemChange);
+		m_playerContext.GamePlayer._0024Vod(OnEventAcceptMission);
+		m_playerContext.GamePlayer._0024Xod(OnEventMissionCompleteWait);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -424,12 +424,12 @@ public class TianDiZhanJiUITask : UITask
 		{
 			Pause();
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_TianDiZhanJi);
-			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024ECe() != null && activityInfo._0024ECe().OperationalActivityParms.Count > 0)
+			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024QIe() != null && activityInfo._0024QIe().OperationalActivityParms.Count > 0)
 			{
 				SelectCardUITask.StartTask(CurrentIntent, () =>
 				{
 					UITask_OnLoadAllResCompleted(typeof(SelectCardUITask));
-				}, activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P2);
+				}, activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2);
 			}
 			else
 			{
@@ -472,7 +472,7 @@ public class TianDiZhanJiUITask : UITask
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_TianDiZhanJiOpenRankAfterUnlockChallengeMode);
 			return;
 		}
-		CommonActivityRankUITask.StartUITask(m_currIntent, RankingListType.RankingListType_TianDiZhanJiTotalScore, GameStaticVar.gamePlayer._0024DYd(), null, (bool flag) =>
+		CommonActivityRankUITask.StartUITask(m_currIntent, RankingListType.RankingListType_TianDiZhanJiTotalScore, GameStaticVar.gamePlayer._0024NdD(), null, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -577,16 +577,16 @@ public class TianDiZhanJiUITask : UITask
 		{
 			return;
 		}
-		int num = _1._0024GBe();
+		int num = _1._0024SHe();
 		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, num, false))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(num);
-		if (GameStaticVar.gamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(num);
+		if (GameStaticVar.gamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattlePassBagFullTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassBagFullTip));
 			return;
 		}
 		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(num);
@@ -627,7 +627,7 @@ public class TianDiZhanJiUITask : UITask
 		int levelId = m_challengeLevelCtx.m_levelId;
 		int level = m_challengeLevelCtx.m_level;
 		List<int> affixIds = m_challengeLevelCtx.m_affixIds;
-		if (GameStaticVar.gamePlayer._0024gWD(levelId, level, affixIds, out var ))
+		if (GameStaticVar.gamePlayer._0024XBe(levelId, level, affixIds, out var ))
 		{
 			TianDiZhanJiChallengeBattleStartNetTask netTask = new TianDiZhanJiChallengeBattleStartNetTask(levelId, level, affixIds);
 			netTask.Send(delegate
@@ -656,7 +656,7 @@ public class TianDiZhanJiUITask : UITask
 	private void OnChallengeSweepBtnClick()
 	{
 		int levelId = m_challengeLevelCtx.m_levelId;
-		if (GameStaticVar.gamePlayer._0024GWD(levelId, out var ))
+		if (GameStaticVar.gamePlayer._0024yBe(levelId, out var ))
 		{
 			TianDiZhanJiChallengeSweepNetTask netTask = new TianDiZhanJiChallengeSweepNetTask(levelId);
 			netTask.Send(delegate
@@ -795,7 +795,7 @@ public class TianDiZhanJiUITask : UITask
 			Debug.LogError("TianDiZhanJiActivity storeId is null ! ActivityId=" + _1);
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			Debug.LogError("TianDiZhanJiActivity storeInfo is null !!!" + recycleStoreInstanceId);
@@ -821,7 +821,7 @@ public class TianDiZhanJiUITask : UITask
 	private int GetDefaultLevelOption(int _1)
 	{
 		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(_1);
-		int num = GameStaticVar.gamePlayer._0024VdD();
+		int num = GameStaticVar.gamePlayer._0024uiD();
 		for (int num2 = configDataTianDiZhanJiChallengeLevelInfo.Battle.Count - 1; num2 >= 0; num2--)
 		{
 			int key = configDataTianDiZhanJiChallengeLevelInfo.Battle.get_Item(num2).Key;
@@ -932,8 +932,8 @@ public class TianDiZhanJiUITask : UITask
 		}
 		else if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, configDataUnrealSeaLevelInfo.BattleSceneId))
 		{
-			int num = (m_playerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID) ? configDataUnrealSeaLevelInfo.EnergySuccess : configDataUnrealSeaLevelInfo.FirstEnergySuccess);
-			if (m_playerContext.GamePlayer._0024aDD() < num)
+			int num = (m_playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID) ? configDataUnrealSeaLevelInfo.EnergySuccess : configDataUnrealSeaLevelInfo.FirstEnergySuccess);
+			if (m_playerContext.GamePlayer._0024YiD() < num)
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();

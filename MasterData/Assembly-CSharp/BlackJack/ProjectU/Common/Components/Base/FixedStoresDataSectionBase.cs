@@ -4,42 +4,42 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class FixedStoresDataSectionBase : DataSection
 {
-	private readonly List<FixedStore> _0024rqb = new List<FixedStore>();
+	private readonly List<FixedStore> _0024Ntb = new List<FixedStore>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_FixedStore;
 	}
 
 	public override void ClearInitedData()
 	{
-		_0024rqb.Clear();
+		_0024Ntb.Clear();
 	}
 
-	public IEnumerable<FixedStore> _0024pQc()
+	public IEnumerable<FixedStore> _0024kvc()
 	{
-		return _0024rqb;
+		return _0024Ntb;
 	}
 
-	public void _0024PQc(FixedStore _1)
+	public void _0024Kvc(FixedStore _1)
 	{
-		if (!_0024rqb.Contains(_1))
+		if (!_0024Ntb.Contains(_1))
 		{
-			_1._0024Lib(() =>
+			_1._0024oib(() =>
 			{
-				_0024scd();
+				_0024uGd();
 			});
-			_0024rqb.Add(_1);
+			_0024Ntb.Add(_1);
 		}
 	}
 
-	public FixedStore _0024qQc(int _1)
+	public FixedStore _0024lvc(int _1)
 	{
-		return _0024rqb.Find((FixedStore fixedStore) => fixedStore._0024hib() == _1);
+		return _0024Ntb.Find((FixedStore fixedStore) => fixedStore._0024Jib() == _1);
 	}
 
-	private void _0024QQc()
+	private void _0024Lvc()
 	{
-		_0024scd();
+		_0024uGd();
 	}
 }

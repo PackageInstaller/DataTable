@@ -73,25 +73,25 @@ public class GuideGMItemUIController : UIControllerBase
 		{
 		case EState.Normal:
 		{
-			string text4 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Unfinished);
+			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Unfinished);
 			m_stateText.text = text4;
 			break;
 		}
 		case EState.Lock:
 		{
-			string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotUnlocked);
+			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked);
 			m_stateText.text = text3;
 			break;
 		}
 		case EState.Complete:
 		{
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AlreadyFinished);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AlreadyFinished);
 			m_stateText.text = text2;
 			break;
 		}
 		case EState.Running:
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Executing);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Executing);
 			m_stateText.text = text;
 			break;
 		}
@@ -103,31 +103,31 @@ public class GuideGMItemUIController : UIControllerBase
 		m_groupInfo = null;
 		m_stepInfo = _1;
 		m_idText.text = _1.id.ToString();
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.config.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.config.DescStrKey);
 		m_state = GetState(_1);
 		switch (state)
 		{
 		case EState.Normal:
 		{
-			string text4 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Unfinished);
+			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Unfinished);
 			m_stateText.text = text4;
 			break;
 		}
 		case EState.Lock:
 		{
-			string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotUnlocked);
+			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked);
 			m_stateText.text = text3;
 			break;
 		}
 		case EState.Complete:
 		{
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AlreadyFinished);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AlreadyFinished);
 			m_stateText.text = text2;
 			break;
 		}
 		case EState.Running:
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Executing);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Executing);
 			m_stateText.text = text;
 			break;
 		}

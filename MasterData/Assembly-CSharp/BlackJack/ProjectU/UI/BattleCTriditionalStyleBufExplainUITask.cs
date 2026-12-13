@@ -68,16 +68,16 @@ public class BattleCTriditionalStyleBufExplainUITask(string _1) : UITask("Battle
 	protected override void UpdateDataCache()
 	{
 		m_bufIds.Clear();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			Debug.LogError("BattleCTriditionalStyleBufExplainUITask: UpdateDataCache: activityInfo is null or not in operation");
 			return;
 		}
-		ConfigDataCTriditionalStyleEntryInfo entryConfigByActivityId = ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024dCe());
+		ConfigDataCTriditionalStyleEntryInfo entryConfigByActivityId = ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024pIe());
 		if (entryConfigByActivityId == null)
 		{
-			Debug.LogError("BattleCTriditionalStyleBufExplainUITask: UpdateDataCache: entryCnf is null for activityId=" + iLBOperationalActivityBase._0024dCe());
+			Debug.LogError("BattleCTriditionalStyleBufExplainUITask: UpdateDataCache: entryCnf is null for activityId=" + iLBOperationalActivityBase._0024pIe());
 			return;
 		}
 		foreach (int levelId in entryConfigByActivityId.LevelIds)

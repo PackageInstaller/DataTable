@@ -141,7 +141,7 @@ public class SBSectAttackDefenseCommonInfoUICtrl : UIControllerBase
 			m_attackAchieveText1.SetTextSafely(keyValuePair.Value);
 			if (m_attackAchieveState != null)
 			{
-				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 				bool flag = false;
 				if (sBSectChallengeInfo != null && sBSectChallengeInfo.CityChallengeInfos.TryGetValue(_1.Id, out var value))
 				{

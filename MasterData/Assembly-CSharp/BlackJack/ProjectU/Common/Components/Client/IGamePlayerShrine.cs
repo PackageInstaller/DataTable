@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerShrine
 {
-	ShrineState _0024Hwd();
+	ShrineState _0024RAD();
 
-	void _0024iwd(int _1 = 0);
+	void _0024sAD(int _1 = 0);
 
-	void _0024Iwd(int _1 = 0);
+	void _0024SAD(int _1 = 0);
 
-	void _0024jwd();
+	void _0024tAD();
 
-	int _0024Jwd();
+	int _0024TAD();
 
-	int _0024kwd();
+	int _0024uAD();
 
-	int _0024Kwd();
+	int _0024UAD();
 
-	int _0024lwd();
+	int _0024vAD();
 
-	void _0024Lwd(int _1);
+	void _0024VAD(int _1);
 }

@@ -50,19 +50,19 @@ public class BattlePlayerReinforceInfoCtrl : UIControllerBase
 		{
 			return;
 		}
-		bool flag = BattleStaticVar.mainBattle._0024VXA();
+		bool flag = BattleStaticVar.mainBattle._0024xXA();
 		if (BattleStaticVar.isInPrepareState && _1 != BattleStaticVar.hostTeamControllerId && !flag)
 		{
 			m_stateCtrl.SetToUIStateExtra("None");
 			return;
 		}
-		BattleTeamBase battleTeamBase = BattleStaticVar.mainBattle._0024IqC(_1);
-		if (battleTeamBase._0024ZiA(m_reinforceItem.m_skillId))
+		BattleTeamBase battleTeamBase = BattleStaticVar.mainBattle._0024lUC(_1);
+		if (battleTeamBase._0024wiA(m_reinforceItem.m_skillId))
 		{
 			m_stateCtrl.SetToUIStateExtra("Cool");
 			return;
 		}
-		int num = battleTeamBase._0024aIA();
+		int num = battleTeamBase._0024WiA();
 		if (num > 0)
 		{
 			if (m_needShowTime)

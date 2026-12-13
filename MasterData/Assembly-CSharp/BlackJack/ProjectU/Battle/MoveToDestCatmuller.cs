@@ -75,7 +75,7 @@ public class MoveToDestCatmuller
 		{
 			mfTick = mfDuration;
 		}
-		Vector3 vector = CatmullRom._0024iqb(m_catmuller, mfTick / mfDuration);
+		Vector3 vector = CatmullRom._0024Lqb(m_catmuller, mfTick / mfDuration);
 		Vector3 vector2 = vector - m_sceneActor.transform.position;
 		vector2.y = 0f;
 		m_sceneActor.UpdateActorPhysicalDir(vector2, 0, _1: true);

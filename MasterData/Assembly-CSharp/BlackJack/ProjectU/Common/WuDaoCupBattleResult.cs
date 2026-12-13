@@ -6,40 +6,40 @@ namespace BlackJack.ProjectU.Common;
 public class WuDaoCupBattleResult
 {
 	[CompilerGenerated]
-	private int _0024UuA;
+	private int _0024LwA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024vuA;
+	private List<BagItem> _0024mwA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024VuA;
+	private List<BagItem> _0024MwA;
 
 	[CompilerGenerated]
-	private List<RewardSlotKey> _0024wuA;
+	private List<RewardSlotKey> _0024nwA;
 
 	[CompilerGenerated]
-	private int _0024WuA;
+	private int _0024NwA;
 
 	[CompilerGenerated]
-	private bool _0024xuA;
+	private bool _0024owA;
 
 	[CompilerGenerated]
-	private List<int> _0024XuA;
+	private List<int> _0024OwA;
 
 	[CompilerGenerated]
-	private List<int> _0024yuA;
+	private List<int> _0024pwA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UuA;
+			return _0024LwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UuA = value;
+			_0024LwA = value;
 		}
 	}
 
@@ -48,12 +48,12 @@ public class WuDaoCupBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024vuA;
+			return _0024mwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vuA = value;
+			_0024mwA = value;
 		}
 	}
 
@@ -62,12 +62,12 @@ public class WuDaoCupBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024VuA;
+			return _0024MwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VuA = value;
+			_0024MwA = value;
 		}
 	}
 
@@ -76,12 +76,12 @@ public class WuDaoCupBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024wuA;
+			return _0024nwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wuA = value;
+			_0024nwA = value;
 		}
 	}
 
@@ -90,12 +90,12 @@ public class WuDaoCupBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024WuA;
+			return _0024NwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WuA = value;
+			_0024NwA = value;
 		}
 	}
 
@@ -104,12 +104,12 @@ public class WuDaoCupBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024xuA;
+			return _0024owA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xuA = value;
+			_0024owA = value;
 		}
 	}
 
@@ -118,12 +118,12 @@ public class WuDaoCupBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024XuA;
+			return _0024OwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XuA = value;
+			_0024OwA = value;
 		}
 	}
 
@@ -132,12 +132,12 @@ public class WuDaoCupBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024yuA;
+			return _0024pwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yuA = value;
+			_0024pwA = value;
 		}
 	}
 }

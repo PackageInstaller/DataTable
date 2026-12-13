@@ -5,23 +5,23 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildEventDispatcherBase
 {
-	void _0024pWc(Action _1);
+	void _0024lbC(Action _1);
 
-	void _0024PWc(Action _1);
+	void _0024LbC(Action _1);
 
-	void _0024qWc(Action<GuildMemberInfo> _1);
+	void _0024mbC(Action<GuildMemberInfo> _1);
 
-	void _0024QWc(Action<GuildMemberInfo, GuildMemberQuitReasonType> _1);
+	void _0024MbC(Action<GuildMemberInfo, GuildMemberQuitReasonType> _1);
 
-	void _0024rWc(Action _1);
+	void _0024nbC(Action _1);
 
-	void _0024RWc(Action _1);
+	void _0024NbC(Action _1);
 
-	void _0024sWc(Action<string, MomentOfAssistDelegateMission> _1);
+	void _0024obC(Action<string, MomentOfAssistDelegateMission> _1);
 
-	void _0024SWc(Action<string, MomentOfCooperateDelegateMission> _1);
+	void _0024ObC(Action<string, MomentOfCooperateDelegateMission> _1);
 
-	void _0024tWc(Action<GuildMemberInfo> _1);
+	void _0024pbC(Action<GuildMemberInfo> _1);
 
-	void _0024TWc(Action<string> _1);
+	void _0024PbC(Action<string> _1);
 }

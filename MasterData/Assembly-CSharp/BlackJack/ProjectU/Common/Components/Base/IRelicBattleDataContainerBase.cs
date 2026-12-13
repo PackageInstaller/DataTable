@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IRelicBattleDataContainerBase
 {
-	IEnumerable<RelicBattleEntryInfo> _0024hye();
+	IEnumerable<RelicBattleEntryInfo> _0024PEE();
 
-	RelicBattleEntryInfo _0024Hye(int _1);
+	RelicBattleEntryInfo _0024qEE(int _1);
 
-	void _0024iye(int _1);
+	void _0024QEE(int _1);
 
-	RelicBattleEntryInfo _0024Iye(int _1, DateTime _1, DateTime _1);
+	RelicBattleEntryInfo _0024rEE(int _1, DateTime _1, DateTime _1);
 
-	RelicBattleEntryInfo _0024jye(int _1, DateTime _1, DateTime _1);
+	RelicBattleEntryInfo _0024REE(int _1, DateTime _1, DateTime _1);
 
-	RelicBattleLevelInfo _0024Jye(int _1, int _1, bool _1 = true);
+	RelicBattleLevelInfo _0024sEE(int _1, int _1, bool _1 = true);
 
-	void _0024kye(int _1, RelicBattleLevelRecordInfo _1);
+	void _0024SEE(int _1, RelicBattleLevelRecordInfo _1);
 
-	void _0024Kye(int _1, int _1);
+	void _0024tEE(int _1, int _1);
 
-	void _0024lye(int _1, int _1);
+	void _0024TEE(int _1, int _1);
 
-	void _0024Lye(int _1, int _1, int _1);
+	void _0024uEE(int _1, int _1, int _1);
 
-	void _0024mye(int _1, int _1, int _1);
+	void _0024UEE(int _1, int _1, int _1);
 
-	void _0024Mye(int _1, int _1);
+	void _0024vEE(int _1, int _1);
 
-	void _0024nye(int _1, int _1, int _1);
+	void _0024VEE(int _1, int _1, int _1);
 
-	void _0024Nye(int _1, int _1);
+	void _0024wEE(int _1, int _1);
 
-	void _0024oye(List<RelicBattleEntryRankInfo> _1);
+	void _0024WEE(List<RelicBattleEntryRankInfo> _1);
 }

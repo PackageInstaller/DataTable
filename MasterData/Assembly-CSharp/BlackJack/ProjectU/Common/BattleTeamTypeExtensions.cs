@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleTeamTypeExtensions
 {
-	public static bool _0024GyA(this BattleTeamType _1)
+	public static bool _0024iyA(this BattleTeamType _1)
 	{
 		if (_1 != BattleTeamType.TeamA)
 		{
@@ -11,7 +11,7 @@ public static class BattleTeamTypeExtensions
 		return true;
 	}
 
-	public static bool _0024hyA(this BattleTeamType _1)
+	public static bool _0024IyA(this BattleTeamType _1)
 	{
 		if (_1 != BattleTeamType.TeamB)
 		{
@@ -20,7 +20,7 @@ public static class BattleTeamTypeExtensions
 		return true;
 	}
 
-	public static bool _0024HyA(this BattleTeamType _1)
+	public static bool _0024jyA(this BattleTeamType _1)
 	{
 		if (_1 != BattleTeamType.TeamC)
 		{

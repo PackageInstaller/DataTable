@@ -226,13 +226,13 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 	private bool NeedConfirmExitBattleSaveMode()
 	{
 		List<long> commonCricketUidsForSave = GetCommonCricketUidsForSave();
-		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024CZD(m_entryId);
+		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024Afe(m_entryId);
 		if (IsSameCommonCricketUids(commonCricketUidsForSave, readOnlyList))
 		{
 			return false;
 		}
 		int ;
-		return GameStaticVar.gamePlayer._0024YzD(m_entryId, commonCricketUidsForSave, out );
+		return GameStaticVar.gamePlayer._0024WEe(m_entryId, commonCricketUidsForSave, out );
 	}
 
 	private void ExitBattleSaveMode()
@@ -269,12 +269,12 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 	private void OnSaveCommonClick(UIControllerBase _1)
 	{
 		List<long> commonCricketUidsForSave = GetCommonCricketUidsForSave();
-		if (IsSameCommonCricketUids(commonCricketUidsForSave, GameStaticVar.gamePlayer._0024CZD(m_entryId)))
+		if (IsSameCommonCricketUids(commonCricketUidsForSave, GameStaticVar.gamePlayer._0024Afe(m_entryId)))
 		{
 			SetPanelState(TaiWuXiShuaiJarPanelState.Normal);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024YzD(m_entryId, commonCricketUidsForSave, out var _2))
+		if (!GameStaticVar.gamePlayer._0024WEe(m_entryId, commonCricketUidsForSave, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -475,7 +475,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_TaiWuXiShuaiIdentifyMaxGradeTip);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024zzD(m_entryId, detailCricket.CricketUid, out var _2))
+		if (!GameStaticVar.gamePlayer._0024xEe(m_entryId, detailCricket.CricketUid, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			RefreshController();
@@ -504,7 +504,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 
 	private void RefreshRuntimeData()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024cZD(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
 		m_allCrickets.Clear();
 		if (m_entryInfo?.CricketInfos != null)
 		{
@@ -519,7 +519,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 	private void RefreshCommonCricketUids()
 	{
 		m_commonCricketUids.Clear();
-		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024CZD(m_entryId);
+		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024Afe(m_entryId);
 		for (int i = 0; i < 3; i++)
 		{
 			long slotUid = GetSlotUid(readOnlyList, i);
@@ -662,7 +662,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 			return;
 		}
 		bool isDetailCricketSold = m_detailCricketUid > 0 && _1.Contains(m_detailCricketUid);
-		if (!GameStaticVar.gamePlayer._0024XzD(m_entryId, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024VEe(m_entryId, _1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			RefreshController();

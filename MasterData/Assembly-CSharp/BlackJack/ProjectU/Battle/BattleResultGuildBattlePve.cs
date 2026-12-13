@@ -20,8 +20,8 @@ public class BattleResultGuildBattlePve : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_libraryId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_teamIndex = GameStaticVar.gamePlayer._0024Gfd(1);
+		m_libraryId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_teamIndex = GameStaticVar.gamePlayer._0024IJd(1);
 	}
 
 	protected override bool IsLevelCompleted()

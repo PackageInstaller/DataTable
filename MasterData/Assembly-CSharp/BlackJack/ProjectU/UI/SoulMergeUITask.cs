@@ -106,14 +106,14 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void UnRegisterEvent()
 	{
 		m_mainCtrl.SaveSuhunLocalData(m_mergeUIType == SoulMergeUIType.Su, _1: true);
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -158,7 +158,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -288,7 +288,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		if (configDataItemInfo != null)
 		{
-			int num = GameStaticVar.gamePlayer._0024KcD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
+			int num = GameStaticVar.gamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
 			int num2 = ((num < _1) ? (_1 - num) : (-1));
 			ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, CurrentIntent, num2);
 		}
@@ -312,7 +312,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 
 	private void OnSuHunClick(List<long> _1, List<int> _1, List<int> _1, string _1, bool _1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024edD(_1, _1, _1, out var _2, out var _3, out var _))
+		if (!GameStaticVar.gamePlayer._0024CiD(_1, _1, _1, out var _2, out var _3, out var _))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			if (_2 == 5235)
@@ -345,7 +345,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		bool flag = false;
 		foreach (long item in _1)
 		{
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(item);
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(item);
 			if (soulItemInfo != null && soulItemInfo.IsLocked)
 			{
 				flag = true;
@@ -387,7 +387,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		KeyValuePair<int, ConfigDataSoulRemakeMaterialInfo> keyValuePair = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataSoulRemakeMaterialInfo().FirstOrDefault();
 		if (keyValuePair.Value != null || keyValuePair.Value.MaterialList.Count > 0)
 		{
-			int num = m_playerContext.GamePlayer._0024MOd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Qtd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
 			int count = keyValuePair.Value.MaterialList.get_Item(0).Count;
 			if (count > num)
 			{
@@ -396,7 +396,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 			}
 		}
 		Debug.Log("SoulMerge:" + _1 + " " + _1 + " " + _1);
-		List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024bvD(_1);
+		List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024Sae(_1);
 		bool flag = false;
 		if (list != null && list.Count > 0)
 		{
@@ -404,21 +404,21 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		}
 		if (!flag)
 		{
-			list = m_playerContext.GamePlayer._0024bvD(_1);
+			list = m_playerContext.GamePlayer._0024Sae(_1);
 			if (list != null && list.Count > 0)
 			{
 				flag = true;
 			}
 		}
-		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(_1);
-		SoulItemInfo soulItemInfo2 = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo2 = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1);
 		bool flag2 = soulItemInfo.IsLocked || soulItemInfo2.IsLocked;
 		if (flag | flag2)
 		{
 			StringBuilder stringBuilder = new StringBuilder();
 			if (flag)
 			{
-				stringBuilder.AppendLine(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+				stringBuilder.AppendLine(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 			}
 			if (flag2)
 			{
@@ -462,7 +462,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 
 	public bool RefreshResUI()
 	{
-		IEnumerable<SoulRemakeWaitSelectItemInfo> enumerable = m_playerContext.GamePlayer._0024rCD();
+		IEnumerable<SoulRemakeWaitSelectItemInfo> enumerable = m_playerContext.GamePlayer._0024PHD();
 		if (enumerable != null && enumerable.Count() > 0)
 		{
 			List<SoulItemInfo> list = new List<SoulItemInfo>(3);

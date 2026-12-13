@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class ChatContentSharedBattleReportCommon : ChatInfo
 {
 	[CompilerGenerated]
-	private BattleReportSharedCommonInfo _0024RdA;
+	private BattleReportSharedCommonInfo _0024UdA;
 
 	public BattleReportSharedCommonInfo Report
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RdA;
+			return _0024UdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RdA = value;
+			_0024UdA = value;
 		}
 	}
 }

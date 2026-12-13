@@ -78,8 +78,8 @@ public class MentorVolumeItemUIController : ScrollItemBaseUIController
 
 	public void SetItemInfo(SouShenFengYaoLuInfo _1)
 	{
-		m_rdComp._0024dpb(0, _1.ID.ToString());
-		m_rdComp._0024cpb();
+		m_rdComp._0024Gpb(0, _1.ID.ToString());
+		m_rdComp._0024Fpb();
 		MentorInfo = _1;
 		m_cardIcon.SetActiveSafely(_1: false);
 		ConfigDataCharacterInfo configDataCharacterInfo;
@@ -104,10 +104,10 @@ public class MentorVolumeItemUIController : ScrollItemBaseUIController
 				Debug.LogError("characterCfg == null || hallMonsterRefinerCfg == null, monsterRefinerCfg.CharacterId:" + configDataSouShenMonsterRefinerInfo.CharacterId);
 				return;
 			}
-			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024xYD();
+			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
 			if (_1.UnlockAll && souShenGuildHallInfo != null)
 			{
-				SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024rLb(_1.FengYaoLuConf.GuildHallMonsterRefinerId);
+				SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024ULb(_1.FengYaoLuConf.GuildHallMonsterRefinerId);
 				if (souShenGuildHallMonsterRefinerInfo != null)
 				{
 					int num2 = Math.Max(0, configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo.Count - souShenGuildHallMonsterRefinerInfo.RolledCardIds.Count);

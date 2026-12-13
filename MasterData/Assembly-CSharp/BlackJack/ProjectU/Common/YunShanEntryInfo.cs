@@ -6,16 +6,16 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024gvA;
+	private int _0024xWA;
 
 	[CompilerGenerated]
-	private int _0024GvA;
+	private int _0024XWA;
 
 	[CompilerGenerated]
-	private int _0024hvA;
+	private int _0024yWA;
 
 	[CompilerGenerated]
-	private int _0024HvA;
+	private int _0024YWA;
 
 	public HashSet<int> ReceivedRewardAreas = new HashSet<int>();
 
@@ -36,12 +36,12 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gvA;
+			return _0024xWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gvA = value;
+			_0024xWA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GvA;
+			return _0024XWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GvA = value;
+			_0024XWA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hvA;
+			return _0024yWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hvA = value;
+			_0024yWA = value;
 		}
 	}
 
@@ -78,20 +78,20 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HvA;
+			return _0024YWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HvA = value;
+			_0024YWA = value;
 		}
 	}
 
-	public void _0024Qnb()
+	public void _0024unb()
 	{
 		foreach (YunShanActorInfo value2 in Actors.Values)
 		{
-			foreach (int item in value2._0024snb())
+			foreach (int item in value2._0024Vnb())
 			{
 				if (Guards.TryGetValue(item, out var value))
 				{
@@ -101,7 +101,7 @@ public class YunShanEntryInfo
 		}
 	}
 
-	public bool _0024rnb(int _1)
+	public bool _0024Unb(int _1)
 	{
 		if (Guards.Count >= 2000)
 		{

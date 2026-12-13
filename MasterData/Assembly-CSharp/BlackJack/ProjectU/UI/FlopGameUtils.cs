@@ -120,7 +120,7 @@ public static class FlopGameUtils
 
 	public static string GetRandomIconBg(Grid2D _1)
 	{
-		switch (_1._0024WEb() % 4)
+		switch (_1._0024yEb() % 4)
 		{
 		case 0:
 			return "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Wulei_06.png@Wulei_06";
@@ -134,7 +134,7 @@ public static class FlopGameUtils
 
 	public static string GetRandomIconBg2(Grid2D _1)
 	{
-		if (_1._0024WEb() % 2 == 1)
+		if (_1._0024yEb() % 2 == 1)
 		{
 			return "Assets/GameProject/RuntimeAssets/UI/UIImage/DoorWithoutTears_ABS/Luanshi_01.png@Luanshi_01";
 		}
@@ -152,10 +152,10 @@ public static class FlopGameUtils
 
 	public static bool CanStart(int _1, List<int> _1)
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024fyd();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
 		if (tearlessGateGameInfo == null)
 		{
-			GameStaticVar.gamePlayer._0024IWD(_1, new List<int>(), out var _);
+			GameStaticVar.gamePlayer._0024ace(_1, new List<int>(), out var _);
 			return false;
 		}
 		return tearlessGateGameInfo.GameConfId == _1;
@@ -166,7 +166,7 @@ public static class FlopGameUtils
 		_1.Clear();
 		foreach (int showEffectBuf in ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1).ShowEffectBufs)
 		{
-			if (GameStaticVar.gamePlayer._0024tyd(showEffectBuf) != null)
+			if (GameStaticVar.gamePlayer._0024ddD(showEffectBuf) != null)
 			{
 				ConfigDataTearlessGateBufInfo configDataTearlessGateBufInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBufInfo(showEffectBuf);
 				_1.Add(configDataTearlessGateBufInfo);
@@ -185,20 +185,20 @@ public static class FlopGameUtils
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
+			return ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
 		}
-		empty = ConfigDataUtils._0024kGb(configDataTearlessGateItemInfo.DescStrKey);
+		empty = ConfigDataUtils._0024MGb(configDataTearlessGateItemInfo.DescStrKey);
 		if (empty.Contains("#damage1#"))
 		{
-			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024nyd(_1).ToString());
+			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024xCD(_1).ToString());
 		}
 		if (empty.Contains("#damage2#"))
 		{
-			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024nyd(_1, 1).ToString());
+			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024xCD(_1, 1).ToString());
 		}
 		if (empty.Contains("#count#"))
 		{
-			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024Nyd(_1).ToString());
+			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024XCD(_1).ToString());
 		}
 		return empty;
 	}
@@ -206,7 +206,7 @@ public static class FlopGameUtils
 	public static string GetFaBaoDesc(int _1)
 	{
 		string empty = string.Empty;
-		int num = GameStaticVar.gamePlayer._0024SWD(_1);
+		int num = GameStaticVar.gamePlayer._0024kce(_1);
 		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
 		if (configDataTearlessGateItemInfo == null)
 		{
@@ -215,20 +215,20 @@ public static class FlopGameUtils
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
+			return ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
 		}
-		empty = ConfigDataUtils._0024kGb(configDataTearlessGateItemInfo.DescStrKey);
+		empty = ConfigDataUtils._0024MGb(configDataTearlessGateItemInfo.DescStrKey);
 		if (empty.Contains("#damage1#"))
 		{
-			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024oyd(_1).ToString());
+			empty = empty.Replace("#damage1#", GameStaticVar.gamePlayer._0024yCD(_1).ToString());
 		}
 		if (empty.Contains("#damage2#"))
 		{
-			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024oyd(_1, 1).ToString());
+			empty = empty.Replace("#damage2#", GameStaticVar.gamePlayer._0024yCD(_1, 1).ToString());
 		}
 		if (empty.Contains("#count#"))
 		{
-			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024Oyd(_1).ToString());
+			empty = empty.Replace("#count#", GameStaticVar.gamePlayer._0024YCD(_1).ToString());
 		}
 		return empty;
 	}
@@ -253,7 +253,7 @@ public static class FlopGameUtils
 
 	public static bool CanStartEvent(TearlessGateGridInfo _1, int _1, bool _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024kWD(_1.Pos, _1.EventId, _1, out var _2);
+		bool flag = GameStaticVar.gamePlayer._0024Bce(_1.Pos, _1.EventId, _1, out var _2);
 		if (_1 && !flag)
 		{
 			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
@@ -276,7 +276,7 @@ public static class FlopGameUtils
 
 	public static int GetFatigueCost()
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024fyd();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
 		int fatigueCostRuleGroup = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(tearlessGateGameInfo.GameConfId).FatigueCostRuleGroup;
 		int num = int.MaxValue;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFatigueCostRuleInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFatigueCostRuleInfo())
@@ -314,7 +314,7 @@ public static class FlopGameUtils
 	{
 		foreach (BagItem item in _1)
 		{
-			if (item.m_itemId == ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin))
+			if (item.m_itemId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin))
 			{
 				return true;
 			}
@@ -363,9 +363,9 @@ public static class FlopGameUtils
 	public static bool HasMonster(TearlessGateGridInfo _1, ConfigDataTearlessGateItemInfo _1)
 	{
 		ConfigDataTearlessGateDamageInfo gateDamageInfo = GetGateDamageInfo(_1.ID);
-		foreach (Grid2D item in GameStaticVar.gamePlayer._0024Vyd(gateDamageInfo.DamageFormType, _1.Pos))
+		foreach (Grid2D item in GameStaticVar.gamePlayer._0024FdD(gateDamageInfo.DamageFormType, _1.Pos))
 		{
-			if (!CanCreateActor(GameStaticVar.gamePlayer._0024iWD(item)))
+			if (!CanCreateActor(GameStaticVar.gamePlayer._0024ZBe(item)))
 			{
 				return true;
 			}
@@ -381,7 +381,7 @@ public static class FlopGameUtils
 			UpdateCollectionRedPoint();
 			UpdateHandbookRedPoint();
 			UpdateMissionEntryRedPoint();
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_FLOPGAME, Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_FlopGame));
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_FLOPGAME, Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_FlopGame));
 		}
 	}
 
@@ -391,12 +391,12 @@ public static class FlopGameUtils
 
 	public static void UpdateCollectionRedPoint()
 	{
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_FlopGame_Collection, IsCollectionShowRedPoint() ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FlopGame_Collection, IsCollectionShowRedPoint() ? 1 : 0);
 	}
 
 	public static void UpdateHandbookRedPoint()
 	{
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_FlopGame_TreasureHandbook, IsHandbookShowRedPoint() ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FlopGame_TreasureHandbook, IsHandbookShowRedPoint() ? 1 : 0);
 	}
 
 	public static void UpdateMissionEntryRedPoint()
@@ -506,16 +506,16 @@ public static class FlopGameUtils
 		{
 			return FlopGameRewardState.CanNotGet;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(_1);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			if (iLBGamePlayerProcessingMissionBase._0024hBe())
+			if (iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return FlopGameRewardState.CanGet;
 			}
 			return FlopGameRewardState.CanNotGet;
 		}
-		if (GameStaticVar.gamePlayer._0024ZRD(_1))
+		if (GameStaticVar.gamePlayer._0024rxD(_1))
 		{
 			return FlopGameRewardState.HasGot;
 		}
@@ -657,12 +657,12 @@ public static class FlopGameUtils
 				for (int l = 0; l < items.Count; l++)
 				{
 					FlopGameTreasureHandbookItemData flopGameTreasureHandbookItemData = items.get_Item(l);
-					if (GameStaticVar.gamePlayer._0024ryd(flopGameTreasureHandbookItemData.id))
+					if (GameStaticVar.gamePlayer._0024bdD(flopGameTreasureHandbookItemData.id))
 					{
 						flopGameTreasureHandbookItemData.rewardState = FlopGameRewardState.HasGot;
 						num++;
 					}
-					else if (GameStaticVar.gamePlayer._0024Qyd(flopGameTreasureHandbookItemData.id))
+					else if (GameStaticVar.gamePlayer._0024AdD(flopGameTreasureHandbookItemData.id))
 					{
 						flopGameTreasureHandbookItemData.rewardState = FlopGameRewardState.CanGet;
 						num++;
@@ -672,7 +672,7 @@ public static class FlopGameUtils
 						flopGameTreasureHandbookItemData.rewardState = FlopGameRewardState.CanNotGet;
 					}
 				}
-				if (GameStaticVar.gamePlayer._0024Ryd(series.get_Item(k).id))
+				if (GameStaticVar.gamePlayer._0024BdD(series.get_Item(k).id))
 				{
 					series.get_Item(k).rewardState = FlopGameRewardState.HasGot;
 				}
@@ -690,12 +690,12 @@ public static class FlopGameUtils
 
 	public static int GetHandbookChapterProgress(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024syd(_1);
+		return GameStaticVar.gamePlayer._0024cdD(_1);
 	}
 
 	public static FlopGameRewardState GetHandbookChapterProgressBoxRewardState(int _1, int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024Syd(_1, _1))
+		if (GameStaticVar.gamePlayer._0024CdD(_1, _1))
 		{
 			return FlopGameRewardState.HasGot;
 		}
@@ -736,17 +736,17 @@ public static class FlopGameUtils
 				for (int j = 0; j < item2.Value.ItemIds.Count; j++)
 				{
 					int num2 = item2.Value.ItemIds.get_Item(j);
-					if (GameStaticVar.gamePlayer._0024ryd(num2))
+					if (GameStaticVar.gamePlayer._0024bdD(num2))
 					{
 						num++;
 					}
-					else if (GameStaticVar.gamePlayer._0024Qyd(num2))
+					else if (GameStaticVar.gamePlayer._0024AdD(num2))
 					{
 						num++;
 						return true;
 					}
 				}
-				if (num >= item2.Value.ItemIds.Count && !GameStaticVar.gamePlayer._0024Ryd(item2.Key))
+				if (num >= item2.Value.ItemIds.Count && !GameStaticVar.gamePlayer._0024BdD(item2.Key))
 				{
 					return true;
 				}

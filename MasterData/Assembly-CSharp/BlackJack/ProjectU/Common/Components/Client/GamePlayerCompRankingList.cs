@@ -13,11 +13,11 @@ public class GamePlayerCompRankingList(IGamePlayerCompOwner _1) : GamePlayerComp
 		public RankingListInfo m_rankingListInfo;
 	}
 
-	private IGamePlayerCompBasicCtx _0024Pcb;
+	private IGamePlayerCompBasicCtx _0024meb;
 
-	private readonly Dictionary<string, CachedRankingListInfo> _0024qcb = new Dictionary<string, CachedRankingListInfo>();
+	private readonly Dictionary<string, CachedRankingListInfo> _0024Meb = new Dictionary<string, CachedRankingListInfo>();
 
-	private const float _0024Qcb = 300f;
+	private const float _0024neb = 300f;
 
 	public override bool Init()
 	{
@@ -25,42 +25,42 @@ public class GamePlayerCompRankingList(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			return false;
 		}
-		_0024Pcb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
+		_0024meb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
 		return true;
 	}
 
-	public bool _0024AUd(string _1)
+	public bool _0024Kzd(string _1)
 	{
-		if (_0024qcb.ContainsKey(_1))
+		if (_0024Meb.ContainsKey(_1))
 		{
-			_0024qcb.Remove(_1);
+			_0024Meb.Remove(_1);
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024bUd(RankingListInfo _1)
+	public void _0024lzd(RankingListInfo _1)
 	{
-		string key = RankingListHelper._0024vkb(_1.RankingListType, _1.P1);
-		DateTime dateTime = _0024Pcb._0024Jpd();
+		string key = RankingListHelper._0024Ykb(_1.RankingListType, _1.P1);
+		DateTime dateTime = _0024meb._0024NTd();
 		CachedRankingListInfo value = new CachedRankingListInfo
 		{
 			m_expiredTime = dateTime.AddSeconds(300.0),
 			m_rankingListInfo = _1
 		};
-		_0024qcb.set_Item(key, value);
+		_0024Meb.set_Item(key, value);
 	}
 
-	public RankingListInfo _0024BUd(string _1)
+	public RankingListInfo _0024Lzd(string _1)
 	{
-		DateTime dateTime = _0024Pcb._0024Jpd();
-		if (!_0024qcb.TryGetValue(_1, out var value))
+		DateTime dateTime = _0024meb._0024NTd();
+		if (!_0024Meb.TryGetValue(_1, out var value))
 		{
 			return null;
 		}
 		if (value.m_expiredTime <= dateTime)
 		{
-			_0024qcb.Remove(_1);
+			_0024Meb.Remove(_1);
 			return null;
 		}
 		return value.m_rankingListInfo;

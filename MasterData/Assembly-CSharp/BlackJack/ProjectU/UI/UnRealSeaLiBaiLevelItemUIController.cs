@@ -61,8 +61,8 @@ public class UnRealSeaLiBaiLevelItemUIController : UIControllerBase
 		SeaInfoCnf = _1;
 		m_title.text = _1.Name;
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		bool flag = GameStaticVar.gamePlayer._0024xTD(_1.ID);
-		bool flag2 = GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024OzD(_1.ID);
+		bool flag2 = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _);
 		bool flag3 = transform.GetSiblingIndex() % 2 == 0;
 		CommonUIStateController mainStateController = m_mainStateController;
 		string text;

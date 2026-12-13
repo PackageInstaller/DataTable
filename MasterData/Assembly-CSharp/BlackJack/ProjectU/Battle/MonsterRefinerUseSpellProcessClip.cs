@@ -59,16 +59,16 @@ public class MonsterRefinerUseSpellProcessClip : ActionProcessClip
 
 	private void PlayRefinerSkillAnnounceDrama(ControllerId _1)
 	{
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(_1);
-		if (battleActorSouShenMonsterRefiner._0024gHA() != null)
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
+		if (battleActorSouShenMonsterRefiner._0024dHA() != null)
 		{
 			End();
 			return;
 		}
-		int num = battleActorSouShenMonsterRefiner._0024EbC();
+		int num = battleActorSouShenMonsterRefiner._0024AFC();
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 		DramaTimeline dramaTimeline = null;
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub("SkillAnnounce");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub("SkillAnnounce");
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);

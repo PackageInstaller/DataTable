@@ -7,25 +7,25 @@ namespace BlackJack.ProjectU.Common;
 public class SixXuanXuChallengeRecordInfo
 {
 	[CompilerGenerated]
-	private int _0024lQA;
+	private int _0024VrA;
 
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024LQA;
+	private List<CharSimpleInfo> _0024wrA;
 
 	[CompilerGenerated]
-	private List<int> _0024mQA;
+	private List<int> _0024WrA;
 
 	public int Damage
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lQA;
+			return _0024VrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lQA = value;
+			_0024VrA = value;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class SixXuanXuChallengeRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LQA;
+			return _0024wrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LQA = value;
+			_0024wrA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class SixXuanXuChallengeRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mQA;
+			return _0024WrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024mQA = value;
+			_0024WrA = value;
 		}
 	}
 

@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class ChasmSubmitInfo
 {
 	[CompilerGenerated]
-	private string _0024FdA;
+	private string _0024IdA;
 
 	[CompilerGenerated]
-	private string _0024gdA;
+	private string _0024jdA;
 
 	[CompilerGenerated]
-	private int _0024GdA;
+	private int _0024JdA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024FdA;
+			return _0024IdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FdA = value;
+			_0024IdA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class ChasmSubmitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gdA;
+			return _0024jdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gdA = value;
+			_0024jdA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class ChasmSubmitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GdA;
+			return _0024JdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GdA = value;
+			_0024JdA = value;
 		}
 	}
 }

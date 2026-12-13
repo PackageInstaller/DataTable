@@ -290,7 +290,7 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		if (m_collection.GetIntParam("extraScore", out var _2) && _2 > 0)
 		{
 			m_extraScoreText.SetActiveSafely(_1: true);
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TopArenaExtraScoreContent);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TopArenaExtraScoreContent);
 			format = string.Format(format, _2);
 			m_extraScoreText.SetTextSafely(format);
 		}
@@ -332,7 +332,7 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		{
 			return null;
 		}
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		foreach (BattleResultPlayerInfo playerInfo in _1.playerInfoList)
 		{
 			if (playerInfo != null && playerInfo.userId == text)
@@ -388,7 +388,7 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 
 	private void RefreshRankProtectUI(BattleResultDataCollection _1)
 	{
-		if (_1.isWin || GameStaticVar.gamePlayer._0024JsD() == 0)
+		if (_1.isWin || GameStaticVar.gamePlayer._0024bXD() == 0)
 		{
 			m_portectText.SetActiveSafely(_1: false);
 			return;

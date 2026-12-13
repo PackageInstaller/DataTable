@@ -83,7 +83,7 @@ public class LogManager : IDisposable
 	{
 	}
 
-	protected virtual StreamWriter _0024PTc(Agent _1)
+	protected virtual StreamWriter _0024Lyc(Agent _1)
 	{
 		return null;
 	}

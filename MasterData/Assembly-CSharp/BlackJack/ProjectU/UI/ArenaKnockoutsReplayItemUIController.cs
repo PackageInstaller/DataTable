@@ -36,7 +36,7 @@ public class ArenaKnockoutsReplayItemUIController : UIControllerBase
 		m_replayButton.OnClick.RemoveAllListeners();
 		m_replayButton.OnClick.AddListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ArenaKnockouts_WatchBattleReplay, m_reportId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ArenaKnockouts_WatchBattleReplay, m_reportId);
 		});
 	}
 

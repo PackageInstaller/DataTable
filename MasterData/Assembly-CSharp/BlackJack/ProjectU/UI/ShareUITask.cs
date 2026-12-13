@@ -220,7 +220,7 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 		{
 			sharetype = (int);
 		}
-		m_mainCtrl.m_bAutoSaveMode = false;
+		m_mainCtrl.m_bAutoSaveMode = true;
 		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(), delegate
 		{
 			if (sharetype == 0)
@@ -289,11 +289,7 @@ public sealed class ShareUITask(string _1) : UITask(_1)
 
 	private void OnSaveImageRet(bool _1)
 	{
-		if (_1)
-		{
-			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SaveSucceed);
-		}
-		else
+		if (!_1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SaveFailed);
 		}

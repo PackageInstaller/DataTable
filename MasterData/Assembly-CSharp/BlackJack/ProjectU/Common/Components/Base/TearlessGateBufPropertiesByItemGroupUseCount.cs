@@ -9,24 +9,24 @@ public class TearlessGateBufPropertiesByItemGroupUseCount : TearlessGateBufPrope
 	{
 	}
 
-	protected override bool _0024TIe(PropertiesId _1, out int _1)
+	protected override bool _0024Fpe(PropertiesId _1, out int _1)
 	{
 		_1 = 0;
-		if (_0024dje() != _1)
+		if (_0024ppe() != _1)
 		{
 			return false;
 		}
-		int num = _0024Skc() / Config.P1;
+		int num = _0024sMc() / Config.P1;
 		_1 = num * Config.P4;
 		return true;
 	}
 
-	protected override PropertiesId _0024dje()
+	protected override PropertiesId _0024ppe()
 	{
 		return (PropertiesId)Config.P3;
 	}
 
-	private int _0024Skc()
+	private int _0024sMc()
 	{
 		int p = Config.P2;
 		ConfigDataTearlessGateItemGroupInfo configDataTearlessGateItemGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemGroupInfo(p);
@@ -37,7 +37,7 @@ public class TearlessGateBufPropertiesByItemGroupUseCount : TearlessGateBufPrope
 		int num = 0;
 		foreach (int item in configDataTearlessGateItemGroupInfo.Items)
 		{
-			num += m_env._0024VHe(TearlessGateStatType.UseItem, item);
+			num += m_env._0024Hoe(TearlessGateStatType.UseItem, item);
 		}
 		return num;
 	}

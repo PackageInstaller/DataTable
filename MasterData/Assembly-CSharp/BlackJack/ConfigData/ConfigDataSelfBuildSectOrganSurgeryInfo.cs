@@ -181,7 +181,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SecretNameStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string SecretName => ConfigDataUtils._0024kGb(SecretNameStrKey);
+	public string SecretName => ConfigDataUtils._0024MGb(SecretNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string GetPathDescStrKey
@@ -226,7 +226,7 @@ public sealed class ConfigDataSelfBuildSectOrganSurgeryInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string GetPathDesc => ConfigDataUtils._0024kGb(GetPathDescStrKey);
+	public string GetPathDesc => ConfigDataUtils._0024MGb(GetPathDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectOrganSurgeryInfo()

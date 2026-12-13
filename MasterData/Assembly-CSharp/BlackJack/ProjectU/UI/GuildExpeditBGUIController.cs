@@ -64,11 +64,11 @@ public class GuildExpeditBGUIController : UIControllerBase
 		{
 			return;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = _1._0024vwc();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = _1._0024rAC();
 		if (iLBGuildExpeditionActivityBase != null)
 		{
-			ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024Fwc());
-			iLBGuildExpeditionActivityBase._0024Hwc();
+			ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024BAC());
+			iLBGuildExpeditionActivityBase._0024DAC();
 			RepeatedField<int> bossList = configDataGuildBossGroupInfo.BossList;
 			for (int i = 0; i < m_monsterItems.Length; i++)
 			{

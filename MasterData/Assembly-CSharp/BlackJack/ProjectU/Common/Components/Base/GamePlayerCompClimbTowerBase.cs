@@ -14,22 +14,22 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 	private class ClimbTowerFightOperateLogCustom
 	{
 		[CompilerGenerated]
-		private List<int> _0024hhb;
+		private List<int> _0024hjb;
 
 		[CompilerGenerated]
-		private List<int> _0024Hhb;
+		private List<int> _0024Hjb;
 
 		public List<int> limiter
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024hhb;
+				return _0024hjb;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024hhb = value;
+				_0024hjb = value;
 			}
 		}
 
@@ -38,12 +38,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			[CompilerGenerated]
 			get
 			{
-				return _0024Hhb;
+				return _0024Hjb;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024Hhb = value;
+				_0024Hjb = value;
 			}
 		}
 
@@ -83,69 +83,69 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024SLd();
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
+		m_dcBase = _0024fQB()._0024Vqd();
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_ClimbTower)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_ClimbTower)
 			{
-				_0024wOB();
+				_0024rPB();
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_ClimbTower)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_ClimbTower)
 			{
-				_0024wOB();
+				_0024rPB();
 			}
 		};
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			int num = m_dcBase._0024bpe();
+			int num = m_dcBase._0024vve();
 			if (num > 0)
 			{
 				foreach (int item in ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(num).TowerID)
 				{
-					_0024rOB(item);
+					_0024mPB(item);
 				}
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		if (_0024QOB() != 0)
+		if (_0024LPB() != 0)
 		{
-			_0024OOB();
+			_0024JPB();
 		}
-		m_compBattleBase._0024gFd(this);
+		m_compBattleBase._0024Ikd(this);
 		return true;
 	}
 
-	private void _0024OOB()
+	private void _0024JPB()
 	{
 		m_climbTowers.Clear();
 		List<int> list = new List<int>();
-		foreach (ClimbTowerSingleGameInfo item in m_dcBase._0024Cpe())
+		foreach (ClimbTowerSingleGameInfo item in m_dcBase._0024Wve())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(item.TowerId) == null)
 			{
-				_0024MPB("invalid towerid={0}", item.TowerId);
+				_0024HQB("invalid towerid={0}", item.TowerId);
 				list.Add(item.TowerId);
 				continue;
 			}
-			IClimbTowerGame climbTowerGame = _0024pOB(item);
+			IClimbTowerGame climbTowerGame = _0024kPB(item);
 			if (climbTowerGame != null)
 			{
 				m_climbTowers.Add(climbTowerGame);
@@ -153,21 +153,21 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		}
 		foreach (int item2 in list)
 		{
-			m_dcBase._0024Dpe(item2);
+			m_dcBase._0024Xve(item2);
 		}
 	}
 
-	protected IClimbTowerGame _0024pOB(ClimbTowerSingleGameInfo _1)
+	protected IClimbTowerGame _0024kPB(ClimbTowerSingleGameInfo _1)
 	{
 		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1.TowerId);
 		IClimbTowerGame climbTowerGame = new ClimbTowerGame(_1.TowerId, m_dcBase);
-		_0024lPB("BuildClimbTowerGame, TowerId={0} PlayType={1}", _1.TowerId, configDataClimbTowerGameInfo.PlayType);
+		_0024gQB("BuildClimbTowerGame, TowerId={0} PlayType={1}", _1.TowerId, configDataClimbTowerGameInfo.PlayType);
 		ConfigDataStaticActorPoolInfo configDataStaticActorPoolInfo = ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(configDataClimbTowerGameInfo.ActorPool);
 		if (configDataStaticActorPoolInfo != null)
 		{
 			foreach (int formationCharId in _1.FormationCharIds)
 			{
-				IStaticActor staticActor = _0024tOB(formationCharId, configDataStaticActorPoolInfo.Param1);
+				IStaticActor staticActor = _0024oPB(formationCharId, configDataStaticActorPoolInfo.Param1);
 				if (staticActor != null)
 				{
 					climbTowerGame.AddStaticActor(staticActor);
@@ -181,23 +181,23 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return climbTowerGame;
 	}
 
-	public IEnumerable<int> _0024NID()
+	public IEnumerable<int> _0024DoD()
 	{
-		int num = _0024QOB();
+		int num = _0024LPB();
 		if (num == 0)
 		{
 			yield break;
 		}
 		foreach (KeyValuePair<int, ConfigDataClimbTowerTreasureCardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataClimbTowerTreasureCardInfo())
 		{
-			if (item.Value.ActivityId == num && _0024POB(item.Value))
+			if (item.Value.ActivityId == num && _0024KPB(item.Value))
 			{
 				yield return item.Key;
 			}
 		}
 	}
 
-	private bool _0024POB(ConfigDataClimbTowerTreasureCardInfo _1)
+	private bool _0024KPB(ConfigDataClimbTowerTreasureCardInfo _1)
 	{
 		if (_1.UnlockConds.Count == 0)
 		{
@@ -213,13 +213,13 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			switch (configDataClimbTowerTreasureCardUnlockCondInfo.UnlockCondType)
 			{
 			case ClimbTowerTreasureCardUnlockCondType.ClimbTowerTreasureCardUnlockCondType_ClimbTowerCompleted:
-				if (!_0024wID(configDataClimbTowerTreasureCardUnlockCondInfo.P1, configDataClimbTowerTreasureCardUnlockCondInfo.P2))
+				if (!_0024moD(configDataClimbTowerTreasureCardUnlockCondInfo.P1, configDataClimbTowerTreasureCardUnlockCondInfo.P2))
 				{
 					return false;
 				}
 				break;
 			case ClimbTowerTreasureCardUnlockCondType.ClimbTowerTreasureCardUnlockCondType_TalentUnlocked:
-				if (!m_dcBase._0024ype(configDataClimbTowerTreasureCardUnlockCondInfo.P1))
+				if (!m_dcBase._0024sVe(configDataClimbTowerTreasureCardUnlockCondInfo.P1))
 				{
 					return false;
 				}
@@ -229,9 +229,9 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public bool _0024oID(int _1)
+	public bool _0024eoD(int _1)
 	{
-		foreach (int item in _0024NID())
+		foreach (int item in _0024DoD())
 		{
 			if (item == _1)
 			{
@@ -241,7 +241,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return false;
 	}
 
-	private List<ParticularBufInfo> _0024qOB()
+	private List<ParticularBufInfo> _0024lPB()
 	{
 		List<ParticularBufInfo> list = new List<ParticularBufInfo>();
 		foreach (IClimbTowerGame climbTower in m_climbTowers)
@@ -274,24 +274,24 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return list;
 	}
 
-	public IClimbTowerGame _0024OID(int _1)
+	public IClimbTowerGame _0024EoD(int _1)
 	{
 		return m_climbTowers.Find((IClimbTowerGame climbTowerGame) => climbTowerGame.GetTowerId() == _1);
 	}
 
-	public IEnumerable<IClimbTowerGame> _0024pID()
+	public IEnumerable<IClimbTowerGame> _0024foD()
 	{
 		return m_climbTowers;
 	}
 
-	public bool _0024PID(int _1)
+	public bool _0024FoD(int _1)
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024BTD())
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024tYD())
 		{
-			if (item._0024eCe() == OperationalActivityType.OperationalActivityType_ClimbTower && item._0024hCe(dateTime))
+			if (item._0024qIe() == OperationalActivityType.OperationalActivityType_ClimbTower && item._0024tIe(dateTime))
 			{
-				int p = item._0024ECe().OperationalActivityParms.get_Item(0).P1;
+				int p = item._0024QIe().OperationalActivityParms.get_Item(0).P1;
 				ConfigDataClimbTowerActivityInfo configDataClimbTowerActivityInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(p);
 				if (configDataClimbTowerActivityInfo != null && configDataClimbTowerActivityInfo.TowerID.Contains(_1))
 				{
@@ -302,19 +302,19 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return false;
 	}
 
-	public int _0024QOB()
+	public int _0024LPB()
 	{
-		foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024BTD())
+		foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024tYD())
 		{
-			if (item._0024eCe() == OperationalActivityType.OperationalActivityType_ClimbTower)
+			if (item._0024qIe() == OperationalActivityType.OperationalActivityType_ClimbTower)
 			{
-				return item._0024ECe().OperationalActivityParms.get_Item(0).P1;
+				return item._0024QIe().OperationalActivityParms.get_Item(0).P1;
 			}
 		}
 		return 0;
 	}
 
-	public bool _0024qID(int _1, List<int> _1, int _1, List<int> _1, out int _1)
+	public bool _0024goD(int _1, List<int> _1, int _1, List<int> _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1);
@@ -323,12 +323,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		if (!_0024PID(_1))
+		if (!_0024FoD(_1))
 		{
 			_1 = 10020;
 			return false;
 		}
-		if (_0024OID(_1) != null)
+		if (_0024EoD(_1) != null)
 		{
 			_1 = 10003;
 			return false;
@@ -350,7 +350,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = 1088;
 			return false;
 		}
-		int num = m_dcBase._0024tpe(_1);
+		int num = m_dcBase._0024nVe(_1);
 		foreach (int charId in _1)
 		{
 			if (!configDataStaticActorPoolInfo.FilterParams.Contains(charId))
@@ -365,7 +365,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 				return false;
 			}
 		}
-		if (_0024XID(_1) <= 0)
+		if (_0024NoD(_1) <= 0)
 		{
 			_1 = 10030;
 			return false;
@@ -376,7 +376,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		if (_0024yID(_1) < _1)
+		if (_0024ooD(_1) < _1)
 		{
 			_1 = 10050;
 			return false;
@@ -413,22 +413,22 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public void _0024QID(ClimbTowerSingleGameInfo _1)
+	public void _0024GoD(ClimbTowerSingleGameInfo _1)
 	{
-		m_dcBase._0024dpe(_1);
-		IClimbTowerGame climbTowerGame = _0024pOB(_1);
+		m_dcBase._0024xve(_1);
+		IClimbTowerGame climbTowerGame = _0024kPB(_1);
 		m_climbTowers.Add(climbTowerGame);
-		_0024CjD(climbTowerGame);
-		_0024djD(climbTowerGame);
-		_0024DjD(climbTowerGame.GetTowerId());
-		_0024SOB(climbTowerGame.GetTowerId(), 1);
-		_0024lPB("OnStartTowerGame, TowerId={0}", climbTowerGame.GetTowerId());
+		_0024SoD(climbTowerGame);
+		_0024toD(climbTowerGame);
+		_0024ToD(climbTowerGame.GetTowerId());
+		_0024NPB(climbTowerGame.GetTowerId(), 1);
+		_0024gQB("OnStartTowerGame, TowerId={0}", climbTowerGame.GetTowerId());
 	}
 
-	public bool _0024rID(int _1, out int _1)
+	public bool _0024hoD(int _1, out int _1)
 	{
 		_1 = 0;
-		if (_0024OID(_1) == null)
+		if (_0024EoD(_1) == null)
 		{
 			_1 = 10005;
 			return false;
@@ -436,20 +436,20 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public void _0024RID(int _1)
+	public void _0024HoD(int _1)
 	{
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
-			_0024MPB("OnQuitClimbTowerGame, tower not found, id={0}", _1);
+			_0024HQB("OnQuitClimbTowerGame, tower not found, id={0}", _1);
 			return;
 		}
-		_0024apB(climbTowerGame);
-		_0024zOB(climbTowerGame);
-		_0024lPB("QuitClimbTowerGame, towerId={0}", _1);
+		_0024vPB(climbTowerGame);
+		_0024uPB(climbTowerGame);
+		_0024gQB("QuitClimbTowerGame, towerId={0}", _1);
 	}
 
-	public bool _0024sID(int _1, int _1, out int _1)
+	public bool _0024ioD(int _1, int _1, out int _1)
 	{
 		_1 = 0;
 		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1) == null)
@@ -457,7 +457,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			_1 = 10005;
@@ -469,12 +469,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		if (!_0024PID(_1))
+		if (!_0024FoD(_1))
 		{
 			_1 = 10020;
 			return false;
 		}
-		if (!m_compBasicCtxBase._0024bDD(configDataClimbTowerWayPointInfo.Energy))
+		if (!m_compBasicCtxBase._0024ZiD(configDataClimbTowerWayPointInfo.Energy))
 		{
 			_1 = 2005;
 			return false;
@@ -486,15 +486,15 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public void _0024SID(int _1, int _1, ClimbTowerEventInfo _1)
+	public void _0024IoD(int _1, int _1, ClimbTowerEventInfo _1)
 	{
 		ConfigDataClimbTowerWayPointInfo configDataClimbTowerWayPointInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerWayPointInfo(_1);
-		_0024OID(_1).OnEnterWayPoint(_1, _1);
-		m_compBasicCtxBase._0024deD(-configDataClimbTowerWayPointInfo.Energy, GameFunctionType.GameFunctionType_ClimbTower, _1: true, _1.ToString());
-		_0024lPB("OnEnterTowerWayPoint, towerId={0} moveWayPointId={1} eventId={2}", _1, _1, _1.EventId);
+		_0024EoD(_1).OnEnterWayPoint(_1, _1);
+		m_compBasicCtxBase._0024BjD(-configDataClimbTowerWayPointInfo.Energy, GameFunctionType.GameFunctionType_ClimbTower, _1: true, _1.ToString());
+		_0024gQB("OnEnterTowerWayPoint, towerId={0} moveWayPointId={1} eventId={2}", _1, _1, _1.EventId);
 	}
 
-	public bool _0024tID(int _1, int _1, out int _1)
+	public bool _0024joD(int _1, int _1, out int _1)
 	{
 		_1 = 0;
 		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1) == null)
@@ -502,7 +502,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			_1 = 10005;
@@ -526,18 +526,18 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			return false;
 		}
 		ConfigDataClimbTowerBattleEventInfo battleConfig = configDataClimbTowerEventInfo.BattleConfig;
-		if (battleConfig.EnergySuccess > 0 && !m_compBasicCtxBase._0024bDD(battleConfig.EnergySuccess))
+		if (battleConfig.EnergySuccess > 0 && !m_compBasicCtxBase._0024ZiD(battleConfig.EnergySuccess))
 		{
 			_1 = 10011;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024IUD())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
 		{
 			_1 = 8946;
 			return false;
@@ -545,17 +545,17 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public void _0024TID(int _1, int _1)
+	public void _0024JoD(int _1, int _1)
 	{
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
 		int battleSceneId = configDataClimbTowerEventInfo.BattleConfig.BattleSceneId;
 		int iD = configDataClimbTowerEventInfo.BattleConfig.ID;
-		m_compBattleBase._0024Hfd(BattleType.BattleType_ClimbTower, iD, battleSceneId, _1, _1);
+		m_compBattleBase._0024JJd(BattleType.BattleType_ClimbTower, iD, battleSceneId, _1, _1);
 		m_operateLog.OutputFightOperateLog(iD, BattleType.BattleType_ClimbTower, BattleControlType.BattleControlType_Mone, BattleResult.Start);
-		_0024lPB("OnClimbTowerBattleStart, towerId={0} eventId={1} battleLevelId={2} battleSceneId={3}", _1, _1, iD, battleSceneId);
+		_0024gQB("OnClimbTowerBattleStart, towerId={0} eventId={1} battleLevelId={2} battleSceneId={3}", _1, _1, iD, battleSceneId);
 	}
 
-	public bool _0024uID(int _1, int _1, int _1, out int _1)
+	public bool _0024koD(int _1, int _1, int _1, out int _1)
 	{
 		_1 = 0;
 		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1) == null)
@@ -563,7 +563,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			_1 = 10005;
@@ -609,11 +609,11 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		}
 		_ = configDataClimbTowerTreasureCardItemInfo.TreasureCardId;
 		ConfigDataClimbTowerTreasureCardInfo treasureCardConfig = configDataClimbTowerTreasureCardItemInfo.TreasureCardConfig;
-		if (!_0024WOB(climbTowerGame, treasureCardConfig, out _1))
+		if (!_0024RPB(climbTowerGame, treasureCardConfig, out _1))
 		{
 			return false;
 		}
-		int num = ClimbTowerDifficultyHelper._0024jGb(climbTowerGame.GetDifficulty(), _1, configDataClimbTowerTreasureCardItemInfo.NormalPrice);
+		int num = ClimbTowerDifficultyHelper._0024LGb(climbTowerGame.GetDifficulty(), _1, configDataClimbTowerTreasureCardItemInfo.NormalPrice);
 		if (climbTowerGame.GetGameCurrencyCount(configDataClimbTowerTreasureCardItemInfo.CurrencyType) < num)
 		{
 			_1 = 10016;
@@ -622,7 +622,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public void _0024UID(int _1, int _1, int _1)
+	public void _0024KoD(int _1, int _1, int _1)
 	{
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
 		if (configDataClimbTowerEventInfo != null && configDataClimbTowerEventInfo.TreasureCardStoreConfig != null)
@@ -630,12 +630,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			ConfigDataClimbTowerTreasureCardItemInfo configDataClimbTowerTreasureCardItemInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardItemInfo(_1);
 			if (configDataClimbTowerTreasureCardItemInfo != null && configDataClimbTowerTreasureCardItemInfo.TreasureCardConfig != null)
 			{
-				_0024OID(_1)?.OnBuyTreasureCardStoreItem(_1);
+				_0024EoD(_1)?.OnBuyTreasureCardStoreItem(_1);
 			}
 		}
 	}
 
-	public bool _0024vID(int _1, int _1, out int _1)
+	public bool _0024loD(int _1, int _1, out int _1)
 	{
 		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1);
 		if (configDataClimbTowerGameInfo == null)
@@ -643,7 +643,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			_1 = 10005;
@@ -688,7 +688,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public bool _0024VID(int _1, int _1, ClimbTowerCompletedWayPointEventParam _1, out int _1)
+	public bool _0024LoD(int _1, int _1, ClimbTowerCompletedWayPointEventParam _1, out int _1)
 	{
 		_1 = 0;
 		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1) == null)
@@ -696,7 +696,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			_1 = 10005;
@@ -722,7 +722,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		switch (configDataClimbTowerEventInfo.EventType)
 		{
 		case ClimbTowerEventType.ClimbTowerEventType_Battle:
-			if (!_0024YOB(climbTowerGame, configDataClimbTowerEventInfo, _1, out _1))
+			if (!_0024TPB(climbTowerGame, configDataClimbTowerEventInfo, _1, out _1))
 			{
 				return false;
 			}
@@ -740,7 +740,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			}
 			break;
 		case ClimbTowerEventType.ClimbTowerEventType_Choose:
-			if (!_0024yOB(climbTowerGame, configDataClimbTowerEventInfo, _1, out _1))
+			if (!_0024tPB(climbTowerGame, configDataClimbTowerEventInfo, _1, out _1))
 			{
 				return false;
 			}
@@ -756,12 +756,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public virtual void _0024Kqd(int _1, int _1, ClimbTowerCompletedWayPointEventResult _1)
+	public virtual void _0024OUd(int _1, int _1, ClimbTowerCompletedWayPointEventResult _1)
 	{
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
-			_0024MPB("GetClimbTowerGame failed, towerId={0} eventId={1}", _1, _1);
+			_0024HQB("GetClimbTowerGame failed, towerId={0} eventId={1}", _1, _1);
 			return;
 		}
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
@@ -774,7 +774,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		{
 		case ClimbTowerEventType.ClimbTowerEventType_Battle:
 			flag = _1.BattleEventResult.IsWin;
-			_0024TOB(climbTowerGame, _1, _1.BattleEventResult);
+			_0024OPB(climbTowerGame, _1, _1.BattleEventResult);
 			break;
 		case ClimbTowerEventType.ClimbTowerEventType_TreasureCardDrop:
 			if (_1.TreasureCardDropEventResult.TreasureCardId > 0)
@@ -783,14 +783,14 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			}
 			break;
 		case ClimbTowerEventType.ClimbTowerEventType_Choose:
-			_0024uOB(climbTowerGame, configDataClimbTowerEventInfo, _1.ChooseEventResult);
+			_0024pPB(climbTowerGame, configDataClimbTowerEventInfo, _1.ChooseEventResult);
 			break;
 		}
 		if (flag)
 		{
 			climbTowerGame.OnCompletedWayPointEvent();
-			m_dcBase._0024Lpe(_1, _1, 1);
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ClimbTowerEventCompleted, _1, _1));
+			m_dcBase._0024FVe(_1, _1, 1);
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ClimbTowerEventCompleted, _1, _1));
 			int currWayPointId = climbTowerGame.GetCurrWayPointId();
 			bool flag2 = climbTowerGame.GetTowerConfig().EndPoint.Contains(currWayPointId);
 			if (_1.NextFloorWayPointInitInfos != null)
@@ -799,7 +799,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			}
 			if (_1.NewEventInfo != null)
 			{
-				_0024lPB("Post new Event, wayPointId={0} newEventId={1}", climbTowerGame.GetCurrWayPointId(), _1.NewEventInfo.EventId);
+				_0024gQB("Post new Event, wayPointId={0} newEventId={1}", climbTowerGame.GetCurrWayPointId(), _1.NewEventInfo.EventId);
 				climbTowerGame.SetCurrEventInfo(_1.NewEventInfo);
 			}
 			try
@@ -808,24 +808,24 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			}
 			catch (Exception ex)
 			{
-				_0024MPB("OutputClimbTowerCompleteEventOperateLog failed:" + ex);
+				_0024HQB("OutputClimbTowerCompleteEventOperateLog failed:" + ex);
 			}
 			if (flag2 && _1.NewEventInfo == null)
 			{
-				_0024ZOB(climbTowerGame);
+				_0024UPB(climbTowerGame);
 			}
 		}
 	}
 
-	public bool _0024wID(int _1, int _1)
+	public bool _0024moD(int _1, int _1)
 	{
-		return m_dcBase._0024mpe(_1, _1) > 0;
+		return m_dcBase._0024gVe(_1, _1) > 0;
 	}
 
-	public bool _0024WID(int _1, out int _1)
+	public bool _0024MoD(int _1, out int _1)
 	{
 		_1 = 0;
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			_1 = 10005;
@@ -839,12 +839,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public void _0024xID(int _1, int _1)
+	public void _0024noD(int _1, int _1)
 	{
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
-			_0024MPB("OnClimbTowerReviveCharacter tower null");
+			_0024HQB("OnClimbTowerReviveCharacter tower null");
 		}
 		else
 		{
@@ -852,24 +852,24 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		}
 	}
 
-	public int _0024XID(int _1)
+	public int _0024NoD(int _1)
 	{
 		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1);
 		if (configDataClimbTowerGameInfo != null)
 		{
-			return configDataClimbTowerGameInfo.DailyChallengeCout - m_dcBase._0024npe(_1);
+			return configDataClimbTowerGameInfo.DailyChallengeCout - m_dcBase._0024hVe(_1);
 		}
 		return 0;
 	}
 
-	public int _0024yID(int _1)
+	public int _0024ooD(int _1)
 	{
-		return m_dcBase._0024lpe(_1);
+		return m_dcBase._0024fVe(_1);
 	}
 
-	public bool _0024YID(int _1, out int _1)
+	public bool _0024OoD(int _1, out int _1)
 	{
-		if (m_dcBase._0024ype(_1))
+		if (m_dcBase._0024sVe(_1))
 		{
 			_1 = 10054;
 			return false;
@@ -880,17 +880,17 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = -33;
 			return false;
 		}
-		if (configDataClimbTowerTalentInfo.PreID != 0 && !m_dcBase._0024ype(configDataClimbTowerTalentInfo.PreID))
+		if (configDataClimbTowerTalentInfo.PreID != 0 && !m_dcBase._0024sVe(configDataClimbTowerTalentInfo.PreID))
 		{
 			_1 = 10052;
 			return false;
 		}
-		if (m_dcBase._0024wpe() < configDataClimbTowerTalentInfo.UsedTalentPoints)
+		if (m_dcBase._0024qVe() < configDataClimbTowerTalentInfo.UsedTalentPoints)
 		{
 			_1 = 10051;
 			return false;
 		}
-		if (m_dcBase._0024Upe() < configDataClimbTowerTalentInfo.NeedTalentPoints)
+		if (m_dcBase._0024OVe() < configDataClimbTowerTalentInfo.NeedTalentPoints)
 		{
 			_1 = 10053;
 			return false;
@@ -899,43 +899,43 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public void _0024zID(int _1)
+	public void _0024poD(int _1)
 	{
 		ConfigDataClimbTowerTalentInfo configDataClimbTowerTalentInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentInfo(_1);
 		if (configDataClimbTowerTalentInfo != null)
 		{
-			m_dcBase._0024Ype(configDataClimbTowerTalentInfo.PreID, _1);
+			m_dcBase._0024SVe(configDataClimbTowerTalentInfo.PreID, _1);
 			int needTalentPoints = configDataClimbTowerTalentInfo.NeedTalentPoints;
-			m_dcBase._0024Vpe(-needTalentPoints);
-			m_dcBase._0024Wpe(needTalentPoints);
-			m_operateLog.OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_ClimbTowerTalentPoints, -needTalentPoints, m_dcBase._0024Upe(), GameFunctionType.GameFunctionType_ClimbTower, _1.ToString());
+			m_dcBase._0024PVe(-needTalentPoints);
+			m_dcBase._0024QVe(needTalentPoints);
+			m_operateLog.OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_ClimbTowerTalentPoints, -needTalentPoints, m_dcBase._0024OVe(), GameFunctionType.GameFunctionType_ClimbTower, _1.ToString());
 		}
 	}
 
-	protected void _0024rOB(int _1)
+	protected void _0024mPB(int _1)
 	{
-		int num = m_dcBase._0024npe(_1);
+		int num = m_dcBase._0024hVe(_1);
 		if (num > 0)
 		{
-			_0024SOB(_1, -num);
+			_0024NPB(_1, -num);
 		}
-		_0024lPB("ClearClimbTowerDailyChallengeCount, towerId={0} dailyChallengeCount={1}", _1, num);
+		_0024gQB("ClearClimbTowerDailyChallengeCount, towerId={0} dailyChallengeCount={1}", _1, num);
 	}
 
-	public void _0024ZID(int _1, int _1)
+	public void _0024PoD(int _1, int _1)
 	{
 		if (_1 >= 0)
 		{
-			int num = m_dcBase._0024npe(_1);
+			int num = m_dcBase._0024hVe(_1);
 			int num2 = _1 - num;
-			m_dcBase._0024Mpe(_1, num2);
+			m_dcBase._0024GVe(_1, num2);
 		}
 	}
 
-	public bool _0024ajD(int _1, int _1, int _1, out int _1)
+	public bool _0024qoD(int _1, int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			_1 = 10005;
@@ -959,12 +959,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		};
 		if (configDataClimbTowerEventInfo.EventType == ClimbTowerEventType.ClimbTowerEventType_TreasureCardDrop)
 		{
-			int num = ClimbTowerDifficultyHelper._0024iGb(climbTowerGame.GetDifficulty(), climbTowerEventInfo.EventId, configDataClimbTowerEventInfo.TreasureCardDropConfig.ProduceCount);
+			int num = ClimbTowerDifficultyHelper._0024KGb(climbTowerGame.GetDifficulty(), climbTowerEventInfo.EventId, configDataClimbTowerEventInfo.TreasureCardDropConfig.ProduceCount);
 			for (int i = 0; i < num && i < configDataClimbTowerEventInfo.TreasureCardDropConfig.TreasureCardPool.Count; i++)
 			{
 				int num2 = configDataClimbTowerEventInfo.TreasureCardDropConfig.TreasureCardPool.get_Item(i);
 				ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(num2);
-				if (_0024WOB(climbTowerGame, configDataClimbTowerTreasureCardInfo, out var _))
+				if (_0024RPB(climbTowerGame, configDataClimbTowerTreasureCardInfo, out var _))
 				{
 					climbTowerEventInfo.TreasureCardDropCards.Add(num2);
 				}
@@ -972,12 +972,12 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		}
 		else if (configDataClimbTowerEventInfo.EventType == ClimbTowerEventType.ClimbTowerEventType_TreasureCardStore)
 		{
-			int num3 = ClimbTowerDifficultyHelper._0024IGb(climbTowerGame.GetDifficulty(), climbTowerEventInfo.EventId, configDataClimbTowerEventInfo.TreasureCardStoreConfig.Count);
+			int num3 = ClimbTowerDifficultyHelper._0024lGb(climbTowerGame.GetDifficulty(), climbTowerEventInfo.EventId, configDataClimbTowerEventInfo.TreasureCardStoreConfig.Count);
 			for (int j = 0; j < num3 && j < configDataClimbTowerEventInfo.TreasureCardStoreConfig.StoreItems.Count; j++)
 			{
 				int num4 = configDataClimbTowerEventInfo.TreasureCardStoreConfig.StoreItems.get_Item(j);
 				ConfigDataClimbTowerTreasureCardItemInfo configDataClimbTowerTreasureCardItemInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardItemInfo(num4);
-				if (_0024WOB(climbTowerGame, configDataClimbTowerTreasureCardItemInfo.TreasureCardConfig, out var _))
+				if (_0024RPB(climbTowerGame, configDataClimbTowerTreasureCardItemInfo.TreasureCardConfig, out var _))
 				{
 					climbTowerEventInfo.TreasureCardDropCards.Add(num4);
 				}
@@ -987,7 +987,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	public bool _0024AjD(int _1, int _1, out int _1)
+	public bool _0024QoD(int _1, int _1, out int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1) == null)
 		{
@@ -999,51 +999,51 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			_1 = 4002;
 			return false;
 		}
-		m_dcBase._0024Kpe(_1, _1);
+		m_dcBase._0024EVe(_1, _1);
 		_1 = 0;
 		return true;
 	}
 
-	public void _0024bjD(int _1)
+	public void _0024roD(int _1)
 	{
-		m_dcBase._0024vpe(_1);
+		m_dcBase._0024pVe(_1);
 	}
 
-	public void _0024BjD()
+	public void _0024RoD()
 	{
-		m_dcBase._0024zpe();
+		m_dcBase._0024tVe();
 	}
 
-	public bool _0024cjD(int _1, int _1, out int _1)
+	public bool _0024soD(int _1, int _1, out int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1) == null)
 		{
 			_1 = 4002;
 			return false;
 		}
-		m_dcBase._0024upe(_1, _1);
+		m_dcBase._0024oVe(_1, _1);
 		_1 = 0;
 		return true;
 	}
 
-	private IEnumerable<int> _0024ROB(int _1, int _1)
+	private IEnumerable<int> _0024MPB(int _1, int _1)
 	{
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
 		List<int> list = new List<int>();
-		IEnumerable<int> collection = _0024xOB(climbTowerGame, _1);
+		IEnumerable<int> collection = _0024sPB(climbTowerGame, _1);
 		list.AddRange(collection);
-		collection = _0024XOB(_1);
+		collection = _0024SPB(_1);
 		list.AddRange(collection);
 		return list;
 	}
 
-	private void _0024sOB(int _1, ref List<int> _1, ref List<int> _1)
+	private void _0024nPB(int _1, ref List<int> _1, ref List<int> _1)
 	{
-		IClimbTowerGame climbTowerGame = _0024OID(_1);
+		IClimbTowerGame climbTowerGame = _0024EoD(_1);
 		if (climbTowerGame == null)
 		{
 			return;
@@ -1070,49 +1070,49 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		}
 	}
 
-	public void _0024SOB(int _1, int _1)
+	public void _0024NPB(int _1, int _1)
 	{
-		_0024lPB("AddClimbTowerDailyChallengeCount, towerId={0} count={1}", _1, _1);
-		m_dcBase._0024Mpe(_1, _1);
+		_0024gQB("AddClimbTowerDailyChallengeCount, towerId={0} count={1}", _1, _1);
+		m_dcBase._0024GVe(_1, _1);
 	}
 
-	protected IStaticActor _0024tOB(int _1, int _1)
+	protected IStaticActor _0024oPB(int _1, int _1)
 	{
-		return StaticActor.Builder._0024TnB(_1, _1, StaticActorSourceFromType.ClimbTower);
+		return StaticActor.Builder._0024OoB(_1, _1, StaticActorSourceFromType.ClimbTower);
 	}
 
-	protected void _0024TOB(IClimbTowerGame _1, int _1, ClimbTowerBattleEventResult _1)
+	protected void _0024OPB(IClimbTowerGame _1, int _1, ClimbTowerBattleEventResult _1)
 	{
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
 		BattleRecord record = _1.Record;
 		BattleResultStatInfo statInfo = _1.StatInfo;
 		bool isWin = _1.IsWin;
-		BattleStatisticsInfo battleStatisticsInfo = statInfo._0024lEb();
+		BattleStatisticsInfo battleStatisticsInfo = statInfo._0024MEb();
 		ConfigDataClimbTowerBattleEventInfo battleConfig = configDataClimbTowerEventInfo.BattleConfig;
 		int iD = battleConfig.ID;
 		if (isWin)
 		{
-			m_compBasicCtxBase._0024CeD(battleConfig.PlayerExpReward, GameFunctionType.GameFunctionType_ClimbTower, iD.ToString());
+			m_compBasicCtxBase._0024bjD(battleConfig.PlayerExpReward, GameFunctionType.GameFunctionType_ClimbTower, iD.ToString());
 			if (statInfo.m_deadAttackerCharIds.Count > 0)
 			{
 				_1.AddDeadCharIds(statInfo.m_deadAttackerCharIds);
 			}
 			_1.AddBattleCount();
-			m_compBattleBase._0024aFd(BattleType.BattleType_ClimbTower, record, battleStatisticsInfo);
+			m_compBattleBase._0024Ckd(BattleType.BattleType_ClimbTower, record, battleStatisticsInfo);
 		}
 		if (_1.IsWin)
 		{
-			m_compBasicCtxBase._0024deD(-battleConfig.EnergySuccess, GameFunctionType.GameFunctionType_ClimbTower, _1: true, iD.ToString());
+			m_compBasicCtxBase._0024BjD(-battleConfig.EnergySuccess, GameFunctionType.GameFunctionType_ClimbTower, _1: true, iD.ToString());
 		}
-		m_compBattleBase._0024nfd();
+		m_compBattleBase._0024pJd();
 		ClimbTowerFightOperateLogCustom climbTowerFightOperateLogCustom = new ClimbTowerFightOperateLogCustom();
 		climbTowerFightOperateLogCustom.limiter.AddRange(_1.GetUsedLimitators());
-		climbTowerFightOperateLogCustom.talent.AddRange(m_dcBase._0024Xpe());
+		climbTowerFightOperateLogCustom.talent.AddRange(m_dcBase._0024RVe());
 		string text = JsonConvert.SerializeObject(climbTowerFightOperateLogCustom);
 		m_operateLog.OutputFightOperateLog(iD, BattleType.BattleType_ClimbTower, record.m_controlTypes.get_Item(0), isWin ? BattleResult.Win : BattleResult.Fail, record, battleStatisticsInfo, null, null, text);
 	}
 
-	protected void _0024uOB(IClimbTowerGame _1, ConfigDataClimbTowerEventInfo _1, ClimbTowerChooseEventResult _1)
+	protected void _0024pPB(IClimbTowerGame _1, ConfigDataClimbTowerEventInfo _1, ClimbTowerChooseEventResult _1)
 	{
 		int optionIndex = _1.OptionIndex;
 		ConfigDataClimbTowerChooseEffectInfo configDataClimbTowerChooseEffectInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerChooseEffectInfo(_1.ChooseConfig.ChooseEffectList.get_Item(optionIndex));
@@ -1126,42 +1126,42 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		}
 	}
 
-	protected void _0024UOB()
+	protected void _0024PPB()
 	{
-		int num = m_dcBase._0024bpe();
+		int num = m_dcBase._0024vve();
 		if (num <= 0)
 		{
 			return;
 		}
 		foreach (int item in ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(num).TowerID)
 		{
-			_0024rOB(item);
+			_0024mPB(item);
 		}
 	}
 
-	protected void _0024vOB(ILBOperationalActivityBase _1)
+	protected void _0024qPB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_ClimbTower)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_ClimbTower)
 		{
-			_0024wOB();
+			_0024rPB();
 		}
 	}
 
-	protected void _0024VOB(ILBOperationalActivityBase _1)
+	protected void _0024QPB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_ClimbTower)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_ClimbTower)
 		{
-			_0024wOB();
+			_0024rPB();
 		}
 	}
 
-	protected void _0024wOB()
+	protected void _0024rPB()
 	{
-		int num = m_dcBase._0024bpe();
-		int num2 = _0024QOB();
+		int num = m_dcBase._0024vve();
+		int num2 = _0024LPB();
 		if (num == num2)
 		{
-			_0024mPB("activity match, can't reset climbtower data, activityId={0} currActivity={1}", num, num2);
+			_0024hQB("activity match, can't reset climbtower data, activityId={0} currActivity={1}", num, num2);
 			return;
 		}
 		if (num > 0)
@@ -1171,30 +1171,30 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			{
 				foreach (int mission in configDataClimbTowerActivityInfo.MissionList)
 				{
-					m_compMissionBase._0024ibe(mission);
+					m_compMissionBase._0024uhe(mission);
 				}
 			}
 			m_climbTowers.Clear();
-			m_dcBase._0024cpe();
+			m_dcBase._0024wve();
 		}
-		m_dcBase._0024Bpe(num2);
+		m_dcBase._0024Vve(num2);
 		if (num2 > 0)
 		{
 			foreach (int mission2 in ConfigDataLoader.Instance.GetConfigDataClimbTowerActivityInfo(num2).MissionList)
 			{
-				if (!m_compMissionBase._0024cSD(mission2, out var _, out var _2))
+				if (!m_compMissionBase._0024TXD(mission2, out var _, out var _2))
 				{
-					_0024mPB("AcceptMission failed, missionId={0} errCode={1}", mission2, _2);
+					_0024hQB("AcceptMission failed, missionId={0} errCode={1}", mission2, _2);
 				}
 			}
 		}
-		_0024lPB("ResetClimbTowerActivityData, oldActivityId={0} currActivityId={1}", num, num2);
+		_0024gQB("ResetClimbTowerActivityData, oldActivityId={0} currActivityId={1}", num, num2);
 	}
 
-	protected bool _0024WOB(IClimbTowerGame _1, ConfigDataClimbTowerTreasureCardInfo _1, out int _1)
+	protected bool _0024RPB(IClimbTowerGame _1, ConfigDataClimbTowerTreasureCardInfo _1, out int _1)
 	{
 		int iD = _1.ID;
-		if (!_0024oID(iD))
+		if (!_0024eoD(iD))
 		{
 			_1 = 10014;
 			return false;
@@ -1206,19 +1206,19 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	protected virtual void _0024CjD(IClimbTowerGame _1)
+	protected virtual void _0024SoD(IClimbTowerGame _1)
 	{
 	}
 
-	protected virtual void _0024djD(IClimbTowerGame _1)
+	protected virtual void _0024toD(IClimbTowerGame _1)
 	{
 	}
 
-	protected virtual void _0024DjD(int _1)
+	protected virtual void _0024ToD(int _1)
 	{
 	}
 
-	protected IEnumerable<int> _0024xOB(IClimbTowerGame _1, int _1)
+	protected IEnumerable<int> _0024sPB(IClimbTowerGame _1, int _1)
 	{
 		int difficulty = _1.GetDifficulty();
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(difficulty);
@@ -1233,7 +1233,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return value;
 	}
 
-	protected IEnumerable<int> _0024XOB(int _1)
+	protected IEnumerable<int> _0024SPB(int _1)
 	{
 		List<ConfigDataClimbTowerTalentInfo> talentByType = ConfigDataClimbTowerTalentInfo.GetTalentByType(ClimbTowerTalentType.ClimbTowerTalentType_Trigger);
 		if (talentByType == null)
@@ -1243,7 +1243,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		List<int> list = new List<int>();
 		foreach (ConfigDataClimbTowerTalentInfo item in talentByType)
 		{
-			if (m_dcBase._0024ype(item.ID) && item.m_battleLevel2Triggers.TryGetValue(_1, out var value))
+			if (m_dcBase._0024sVe(item.ID) && item.m_battleLevel2Triggers.TryGetValue(_1, out var value))
 			{
 				list.AddRange(value);
 			}
@@ -1251,7 +1251,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return list;
 	}
 
-	protected bool _0024yOB(IClimbTowerGame _1, ConfigDataClimbTowerEventInfo _1, ClimbTowerCompletedWayPointEventParam _1, out int _1)
+	protected bool _0024tPB(IClimbTowerGame _1, ConfigDataClimbTowerEventInfo _1, ClimbTowerCompletedWayPointEventParam _1, out int _1)
 	{
 		_1 = 0;
 		if (_1.ChooseEventParam == null)
@@ -1302,7 +1302,7 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	protected bool _0024YOB(IClimbTowerGame _1, ConfigDataClimbTowerEventInfo _1, ClimbTowerCompletedWayPointEventParam _1, out int _1)
+	protected bool _0024TPB(IClimbTowerGame _1, ConfigDataClimbTowerEventInfo _1, ClimbTowerCompletedWayPointEventParam _1, out int _1)
 	{
 		_1 = 0;
 		if (_1.BattleEventParam == null)
@@ -1329,31 +1329,31 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	protected void _0024zOB(IClimbTowerGame _1)
+	protected void _0024uPB(IClimbTowerGame _1)
 	{
-		m_dcBase._0024Dpe(_1.GetTowerId());
+		m_dcBase._0024Xve(_1.GetTowerId());
 		m_climbTowers.Remove(_1);
 	}
 
-	protected void _0024ZOB(IClimbTowerGame _1)
+	protected void _0024UPB(IClimbTowerGame _1)
 	{
-		_0024lPB("OnClimbTowerGameFinish, towerId={0}", _1.GetTowerId());
-		_0024apB(_1);
+		_0024gQB("OnClimbTowerGameFinish, towerId={0}", _1.GetTowerId());
+		_0024vPB(_1);
 		_1.UpdateUnlockedDifficulty();
-		m_dcBase._0024Tpe(_1.GetTowerId());
+		m_dcBase._0024NVe(_1.GetTowerId());
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.ClimbTowerFinish, 3);
-		objectGameEvent._0024ZGb(0, _1.GetTowerId());
-		objectGameEvent._0024ZGb(1, new List<int>(_1.GetFormationCharIds()));
-		objectGameEvent._0024ZGb(2, _1.GetDifficulty());
-		m_compEventPipeBase._0024AnD(objectGameEvent);
-		_0024zOB(_1);
+		objectGameEvent._0024chb(0, _1.GetTowerId());
+		objectGameEvent._0024chb(1, new List<int>(_1.GetFormationCharIds()));
+		objectGameEvent._0024chb(2, _1.GetDifficulty());
+		m_compEventPipeBase._0024QsD(objectGameEvent);
+		_0024uPB(_1);
 	}
 
-	private void _0024apB(IClimbTowerGame _1)
+	private void _0024vPB(IClimbTowerGame _1)
 	{
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_ClimbTowerTotalTalentPoints;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		int num = m_dcBase._0024xpe();
+		int num = m_dcBase._0024rVe();
 		if (num >= configDataConfigableConstInt)
 		{
 			return;
@@ -1379,108 +1379,108 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 			{
 				num3 = configDataConfigableConstInt - num;
 			}
-			m_dcBase._0024Vpe(num3);
-			m_operateLog.OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_ClimbTowerTalentPoints, num3, m_dcBase._0024Upe(), GameFunctionType.GameFunctionType_ClimbTower, null);
+			m_dcBase._0024PVe(num3);
+			m_operateLog.OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_ClimbTowerTalentPoints, num3, m_dcBase._0024OVe(), GameFunctionType.GameFunctionType_ClimbTower, null);
 		}
 	}
 
-	private IEnumerable<BattleType> _0024ejD()
+	private IEnumerable<BattleType> _0024uoD()
 	{
 		return new List<BattleType> { BattleType.BattleType_ClimbTower };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024nFd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ejD
-		return this._0024ejD();
+		//ILSpy generated this explicit interface implementation from .override directive in $uoD
+		return this._0024uoD();
 	}
 
-	private bool _0024EjD(BattleType _1, out int _1)
+	private bool _0024UoD(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $EjD
-		return this._0024EjD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $UoD
+		return this._0024UoD(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024fjD(BattleType _1)
+	private IEnumerable<int> _0024voD(BattleType _1)
 	{
-		m_compBattleBase._0024Gfd(0);
-		m_compBattleBase._0024Gfd(1);
-		int num = m_compBattleBase._0024Gfd(2);
-		return _0024OID(num)?.GetDeadCharIds();
+		m_compBattleBase._0024IJd(0);
+		m_compBattleBase._0024IJd(1);
+		int num = m_compBattleBase._0024IJd(2);
+		return _0024EoD(num)?.GetDeadCharIds();
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fjD
-		return this._0024fjD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $voD
+		return this._0024voD(_1);
 	}
 
-	private BattleBase _0024FjD(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024VoD(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $FjD
-		return this._0024FjD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $VoD
+		return this._0024VoD(_1, _1);
 	}
 
-	private void _0024gjD(BattleType _1)
+	private void _0024woD(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $gjD
-		this._0024gjD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $woD
+		this._0024woD(_1);
 	}
 
-	private void _0024GjD(BattleType _1, out int _1)
+	private void _0024WoD(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GjD
-		this._0024GjD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $WoD
+		this._0024WoD(_1, out _1);
 	}
 
-	private BattleCamp _0024hjD(BattleType _1)
+	private BattleCamp _0024xoD(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hjD
-		return this._0024hjD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xoD
+		return this._0024xoD(_1);
 	}
 
-	private bool _0024HjD(BattleType _1)
+	private bool _0024XoD(BattleType _1)
 	{
 		return true;
 	}
 
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HjD
-		return this._0024HjD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $XoD
+		return this._0024XoD(_1);
 	}
 
-	private bool _0024ijD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024yoD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		_1 = 0;
-		m_compBattleBase._0024Gfd(0);
-		int num = m_compBattleBase._0024Gfd(2);
-		IClimbTowerGame climbTowerGame = _0024OID(num);
+		m_compBattleBase._0024IJd(0);
+		int num = m_compBattleBase._0024IJd(2);
+		IClimbTowerGame climbTowerGame = _0024EoD(num);
 		foreach (PlayerTeamBattleFormationInfo.Item item in _1)
 		{
 			IStaticActor staticActor = climbTowerGame.GetStaticActor(item.m_charIntanceInfo.m_charId);
@@ -1494,10 +1494,10 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 				_1 = 10024;
 				return false;
 			}
-			CharInstanceInfo charInstanceInfo = staticActor._0024oGD();
+			CharInstanceInfo charInstanceInfo = staticActor._0024MLD();
 			if (!charInstanceInfo.Equals(item.m_charIntanceInfo))
 			{
-				_0024mPB("charInstanceInfo not match userId:{0} charId:{1}", m_compBasicCtxBase._0024PeD(), charInstanceInfo.m_charId);
+				_0024hQB("charInstanceInfo not match userId:{0} charId:{1}", m_compBasicCtxBase._0024ojD(), charInstanceInfo.m_charId);
 				_1 = 1048;
 				return false;
 			}
@@ -1505,47 +1505,47 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		return true;
 	}
 
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ijD
-		return this._0024ijD(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yoD
+		return this._0024yoD(_1, _1, out _1);
 	}
 
-	public bool _0024uEd(BattleType _1)
+	public bool _0024wjd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024IjD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024YoD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IjD
-		this._0024IjD(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $YoD
+		this._0024YoD(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024jjD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024zoD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jjD
-		this._0024jjD(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zoD
+		this._0024zoD(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024JjD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024ZoD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 		if (_1 != null)
 		{
-			List<ParticularBufInfo> list = _0024qOB();
+			List<ParticularBufInfo> list = _0024lPB();
 			if (list != null && list.Count > 0)
 			{
 				_1.AddRange(list);
@@ -1553,39 +1553,39 @@ public abstract class GamePlayerCompClimbTowerBase(IGamePlayerCompOwner _1) : Ga
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JjD
-		this._0024JjD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ZoD
+		this._0024ZoD(_1, _1, ref _1, ref _1);
 	}
 
-	private void _0024kjD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024aOD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		int num = m_compBattleBase._0024Gfd(2);
-		_0024sOB(num, ref _1, ref _1);
+		int num = m_compBattleBase._0024IJd(2);
+		_0024nPB(num, ref _1, ref _1);
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kjD
-		this._0024kjD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aOD
+		this._0024aOD(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024KjD(BattleType _1)
+	private IEnumerable<int> _0024AOD(BattleType _1)
 	{
-		int[] array = m_compBattleBase._0024hfd();
+		int[] array = m_compBattleBase._0024jJd();
 		if (array == null || array.Length < 3)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
 		}
 		int num = array[2];
 		int num2 = array[0];
-		return _0024ROB(num, num2);
+		return _0024MPB(num, num2);
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KjD
-		return this._0024KjD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $AOD
+		return this._0024AOD(_1);
 	}
 }

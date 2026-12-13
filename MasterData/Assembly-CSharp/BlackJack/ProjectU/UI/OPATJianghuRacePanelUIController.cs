@@ -146,7 +146,7 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 			m_rankTabList.AddRange(levelListByStoryId);
 		}
 		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)_1.RacingCliqueType);
-		m_missionRewardTipText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip2), configDataCliqueChallengeCliqueInfo.Name));
+		m_missionRewardTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip2), configDataCliqueChallengeCliqueInfo.Name));
 	}
 
 	public void UpdatePanel()
@@ -192,8 +192,8 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 	private void UpdateClearReward()
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
-		rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
+		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		m_rankRaceRewardList.Clear();
 		m_rankRaceRewardPool.Deactive();
 		int num = 0;
@@ -231,14 +231,14 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 			return;
 		}
 		m_timeRoot.SetActiveSafely(_1: true);
-		m_timeText.SetTextSafely(UIUtility.TimeSpanToString(m_activityInfo._0024gCe() - GameStaticVar.playerContext.GetCurrServerTime()));
+		m_timeText.SetTextSafely(UIUtility.TimeSpanToString(m_activityInfo._0024sIe() - GameStaticVar.playerContext.GetCurrServerTime()));
 	}
 
 	private void RefreshClearReward(bool _1 = true)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
-		rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
+		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		int num = -1;
 		OPATJianghuRankRaceRewardItemUIController oPATJianghuRankRaceRewardItemUIController = null;
 		foreach (OPATJianghuRankRaceRewardItemUIController rankRaceReward in m_rankRaceRewardList)

@@ -115,7 +115,7 @@ public class FaBaoChallengeUIController : UIControllerBase
 	{
 		m_levelDifficultys = _1;
 		m_difficultyId2LevelIds = _1;
-		m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_FaBaoChallenge));
+		m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_FaBaoChallenge));
 		UpdateRedMark();
 		m_kongfu.SetActiveSafely(EquipSeparatorWrapper.IsKongfu(OperationalActivityType.OperationalActivityType_FaBaoChallenge, FaBaoChallengeUtil.GetCurrActivityId()));
 		if (m_levelDifficultys.Count >= 1 && m_difficultyId2LevelIds.Count == m_levelDifficultys.Count)
@@ -153,12 +153,12 @@ public class FaBaoChallengeUIController : UIControllerBase
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo();
 		if (configDataFaBaoInfo != null)
 		{
-			m_fabaoTitleTxt.text = ConfigDataUtils._0024kGb(configDataFaBaoInfo.NameStrKey);
+			m_fabaoTitleTxt.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
 			for (int i = 0; i < _2 && i < m_fabaoLevelLst.Count; i++)
 			{
 				m_fabaoLevelLst.get_Item(i).UpdateItem(m_levelDifficulty, configDataFaBaoInfo.GetLevelInfo(i + 1));
 			}
-			int num = GameStaticVar.gamePlayer._0024dND(m_levelDifficulty)?.FaBaoLevel ?? 1;
+			int num = GameStaticVar.gamePlayer._0024tSD(m_levelDifficulty)?.FaBaoLevel ?? 1;
 			OnFabaoLevelItemClick(num);
 		}
 	}
@@ -214,8 +214,8 @@ public class FaBaoChallengeUIController : UIControllerBase
 		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
 		if (gamePlayer != null && configDataFaBaoChallengeLevelInfo != null)
 		{
-			_ = gamePlayer._0024dND(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber;
-			if (!gamePlayer._0024ERd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, configDataFaBaoChallengeLevelInfo.LevelNumber))
+			_ = gamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber;
+			if (!gamePlayer._0024Iwd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, configDataFaBaoChallengeLevelInfo.LevelNumber))
 			{
 				Debug.Log("fabaochallenge level click unlock " + _1);
 			}

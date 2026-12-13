@@ -161,7 +161,7 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 
 	private static void TryEnterEquipSeparator(EquipSeparatorType _1, Action _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024Brd(_1))
+		if (!GameStaticVar.gamePlayer._0024FVd(_1))
 		{
 			if (_1 != null)
 			{
@@ -406,7 +406,7 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 
 	public void OnOpenFirstGetRwdPanel(UIControllerBase _1)
 	{
-		int num = m_playerContext.GamePlayer._0024xuD();
+		int num = m_playerContext.GamePlayer._0024OZD();
 		if (ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num) == null)
 		{
 			TipWindowUITask.ShowTipWindow(8900, TipWindowUITask.TipType.Normal);
@@ -549,8 +549,8 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[5]);
 			}
-			List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024TRD(missionType).ToList();
-			List<int> list2 = m_playerContext.GamePlayer._0024uRD().ToList();
+			List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(missionType).ToList();
+			List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
 			m_arenaAchievementUIController.UpdateView(list, list2, missionType);
 		}
 	}
@@ -588,8 +588,8 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 				{
 					missionType = MissionType.MissionType_PeakArenaOldWorld;
 				}
-				List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024TRD(missionType).ToList();
-				List<int> list2 = m_playerContext.GamePlayer._0024uRD().ToList();
+				List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(missionType).ToList();
+				List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
 				m_arenaAchievementUIController.UpdateView(list, list2, missionType);
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 			}
@@ -643,11 +643,11 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 		if (PeakArenaUIController.mKOState.MatchInfo != null)
 		{
 			PeakArenaPlayOffMatchupInfo matchInfo = PeakArenaUIController.mKOState.MatchInfo;
-			if (matchInfo.PlayerOnLeft != null && matchInfo.PlayerOnLeft.UserId == m_playerContext.GamePlayer._0024PeD())
+			if (matchInfo.PlayerOnLeft != null && matchInfo.PlayerOnLeft.UserId == m_playerContext.GamePlayer._0024ojD())
 			{
 				PeakArenaUIController.mKOState.SelfReady = matchInfo.BattleInfos.Count >= 0 && matchInfo.BattleInfos.get_Item(0).PlayerOnLeftReady;
 			}
-			else if (matchInfo.PlayerOnRight != null && matchInfo.PlayerOnRight.UserId == m_playerContext.GamePlayer._0024PeD())
+			else if (matchInfo.PlayerOnRight != null && matchInfo.PlayerOnRight.UserId == m_playerContext.GamePlayer._0024ojD())
 			{
 				PeakArenaUIController.mKOState.SelfReady = matchInfo.BattleInfos.Count >= 0 && matchInfo.BattleInfos.get_Item(0).PlayerOnRightReady;
 			}
@@ -675,9 +675,9 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 		if (PeakArenaUtils.IsPlusFuncOpen(_1: false))
 		{
 			int currentOrBreakSeasonId = ArenaKnockoutsHelper.GetCurrentOrBreakSeasonId();
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_PeakArenaPlus, currentOrBreakSeasonId, 1);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_PeakArenaPlus, currentOrBreakSeasonId, 1);
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA, PeakArenaSeasonDataUtils.UpdateAnySeasonHeroDataRedPoint() ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA, PeakArenaSeasonDataUtils.UpdateAnySeasonHeroDataRedPoint() ? 1 : 0);
 	}
 
 	protected override void PostUpdateViewBeforeClearContext()
@@ -756,7 +756,7 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 				if (peakPVPWaitingForOpponentNetTask2.Result == 8913)
 				{
 					string arg = UIUtility.TimeSpanToStringByMinu(new TimeSpan(0, peakPVPWaitingForOpponentNetTask2.BanMinu, 0));
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaBanMatchWarning1), arg));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaBanMatchWarning1), arg));
 				}
 				else
 				{
@@ -948,7 +948,7 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 			if (peakArenaBattleReportListReqNetTask.Result == 0)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[3]);
-				m_reportCtrl.UpdateListView(m_playerContext.GamePlayer._0024zuD());
+				m_reportCtrl.UpdateListView(m_playerContext.GamePlayer._0024QZD());
 				m_reportCtrl.m_scrollView.enabled = false;
 				PlayUIProcess(m_reportCtrl.GetUIProcess(_1: true), _1: true, (UIProcess uIProcess, bool flag) =>
 				{
@@ -1037,7 +1037,7 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 		{
 			OnOpenKOScehduleClick(null);
 		}
-		else if (PeakArenaUIController.mKOState.MatchInfo.WinnerId._0024cJb())
+		else if (PeakArenaUIController.mKOState.MatchInfo.WinnerId._0024FJb())
 		{
 			OnOpenKOScehduleClick(null);
 		}
@@ -1117,7 +1117,7 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 	private void OnRankProtectionToggleClick(bool _1)
 	{
 		Debug.Log($"OnRankProtectionToggleClick isOn:{_1}");
-		if (_1 && !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024IsD())
+		if (_1 && !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024aXD())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CourseArenaNoneedCard);
 		}
@@ -1130,18 +1130,18 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 			return false;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (projectUPlayerContext.GamePlayer._0024msD() <= 0)
+		if (projectUPlayerContext.GamePlayer._0024DXD() <= 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CourseArenaCardAlreadyEmpty);
 			return false;
 		}
-		if (projectUPlayerContext.GamePlayer._0024GsD() <= 0)
+		if (projectUPlayerContext.GamePlayer._0024yxD() <= 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CourseArenaInsufficientCard);
 			ItemGetApproachUITask.StartUITask(ItemType.ItemType_Item, ConfigDataLoader.Instance.GetConfigDataConfigableConst(595).Value, CurrentIntent);
 			return false;
 		}
-		projectUPlayerContext.GamePlayer._0024hsD(22, out var );
+		projectUPlayerContext.GamePlayer._0024YxD(22, out var );
 		if ( == 8968)
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
@@ -1154,7 +1154,7 @@ public class PeakArenaUITask(string _1) : UITask(_1)
 	{
 		if (PeakArenaUtils.IsProtectStarActivityValid(out var , out var _, out var _))
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ._0024QIe();
 			ConfigDataPeakArenaProtectStarActivityInfo configDataPeakArenaProtectStarActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaProtectStarActivityInfo(configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataPeakArenaProtectStarActivityInfo.ProtectItemID);
 			ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, CurrentIntent);

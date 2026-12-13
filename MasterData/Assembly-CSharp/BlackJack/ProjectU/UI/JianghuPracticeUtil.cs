@@ -16,23 +16,23 @@ namespace BlackJack.ProjectU.UI;
 
 public static class JianghuPracticeUtil
 {
-	private static ICliqueChallenge CliqueChallengeInfo => GameStaticVar.gamePlayer._0024wjD();
+	private static ICliqueChallenge CliqueChallengeInfo => GameStaticVar.gamePlayer._0024mOD();
 
 	public static bool UpdateRedMask()
 	{
-		bool flag = GetMaxCollectTime() < GetCollectTime() + GameStaticVar.gamePlayer._0024tqd() && (IsSweepTypeShow(2) || IsSweepTypeShow(3));
-		bool flag2 = GetMaxSweepTime() < GetSweepTime() + GameStaticVar.gamePlayer._0024Sqd() && IsSweepTypeShow(1);
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_SWEEP));
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
-		text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_COLLECT));
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+		bool flag = GetMaxCollectTime() < GetCollectTime() + GameStaticVar.gamePlayer._0024xUd() && (IsSweepTypeShow(2) || IsSweepTypeShow(3));
+		bool flag2 = GetMaxSweepTime() < GetSweepTime() + GameStaticVar.gamePlayer._0024WUd() && IsSweepTypeShow(1);
+		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_SWEEP));
+		Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
+		text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_COLLECT));
+		Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 		return flag | flag2;
 	}
 
 	public static bool IsFuncOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CliqueChallenge, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CliqueChallenge, out var _))
 		{
 			if (_1)
 			{
@@ -50,7 +50,7 @@ public static class JianghuPracticeUtil
 	public static bool IsNewJianghu()
 	{
 		int  = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_CliqueChallenge, 0, out );
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_CliqueChallenge, 0, out );
 		return  <= 0;
 	}
 
@@ -62,14 +62,14 @@ public static class JianghuPracticeUtil
 		}
 		Action action = () =>
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_CliqueChallenge, 0);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_CliqueChallenge, 0, 1);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_CliqueChallenge, 0);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_CliqueChallenge, 0, 1);
 			if (_1 != null)
 			{
 				_1();
 			}
 		};
-		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CliqueChallengePVID));
+		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueChallengePVID));
 		if (configDataCutInVideo != null)
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, action);
@@ -119,7 +119,7 @@ public static class JianghuPracticeUtil
 		foreach (int curCliqueChallengeId in GetCurCliqueChallengeIdList())
 		{
 			ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(curCliqueChallengeId);
-			if (GameStaticVar.gamePlayer._0024LpD(configDataCliqueChallengeCliqueInfo.UnlockFuncType) && (configDataCliqueChallengeCliqueInfo.HideCond == null || configDataCliqueChallengeCliqueInfo.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024kkD(configDataCliqueChallengeCliqueInfo.HideCond, out var _)) && configDataCliqueChallengeCliqueInfo.SweepType == _1)
+			if (GameStaticVar.gamePlayer._0024BUD(configDataCliqueChallengeCliqueInfo.UnlockFuncType) && (configDataCliqueChallengeCliqueInfo.HideCond == null || configDataCliqueChallengeCliqueInfo.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(configDataCliqueChallengeCliqueInfo.HideCond, out var _)) && configDataCliqueChallengeCliqueInfo.SweepType == _1)
 			{
 				if (GetCurStoryLevelId(curCliqueChallengeId, CliqueChallengeMode.CliqueChallengeMode_Normal) > 0)
 				{
@@ -160,12 +160,12 @@ public static class JianghuPracticeUtil
 
 	public static string GetSweepItemUnlockTip(int _1, int _1)
 	{
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JianghuSweepUnlockTip), GetStoryName(_1), _1);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuSweepUnlockTip), GetStoryName(_1), _1);
 	}
 
 	public static string GetStoryName(int _1)
 	{
-		return ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1).NameStrKey);
+		return ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1).NameStrKey);
 	}
 
 	public static ConfigDataCliqueChallengeLevelInfo GetLevelInfoByLevel(int _1, int _1, CliqueChallengeMode _1)
@@ -200,7 +200,7 @@ public static class JianghuPracticeUtil
 		foreach (ConfigDataCliqueChallengeCliqueInfo value in ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeCliqueInfo().Values)
 		{
 			int _2 = 0;
-			bool flag = GameStaticVar.gamePlayer._0024lpD(value.UnlockFuncType, out _2) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024kkD(value.HideCond, out _2));
+			bool flag = GameStaticVar.gamePlayer._0024bUD(value.UnlockFuncType, out _2) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(value.HideCond, out _2));
 			if (_1 == value.UIIndex && (flag | _1))
 			{
 				list2.Add(value);
@@ -226,10 +226,10 @@ public static class JianghuPracticeUtil
 		foreach (int item in cliqueChallengeIdsByUIIndex)
 		{
 			ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(item);
-			if (configDataCliqueChallengeCliqueInfo.HideCond == null || configDataCliqueChallengeCliqueInfo.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024kkD(configDataCliqueChallengeCliqueInfo.HideCond, out var _2))
+			if (configDataCliqueChallengeCliqueInfo.HideCond == null || configDataCliqueChallengeCliqueInfo.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(configDataCliqueChallengeCliqueInfo.HideCond, out var _2))
 			{
 				gameFunctionType = configDataCliqueChallengeCliqueInfo.UnlockFuncType;
-				if (GameStaticVar.gamePlayer._0024lpD(gameFunctionType, out _2))
+				if (GameStaticVar.gamePlayer._0024bUD(gameFunctionType, out _2))
 				{
 					flag = true;
 				}
@@ -312,8 +312,8 @@ public static class JianghuPracticeUtil
 		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
 		if (configDataCliqueChallengeLevelInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024CJD(configDataCliqueChallengeLevelInfo.CliqueType);
-			bool flag2 = GameStaticVar.gamePlayer._0024cJD(configDataCliqueChallengeLevelInfo.CliqueType);
+			bool flag = GameStaticVar.gamePlayer._0024SOD(configDataCliqueChallengeLevelInfo.CliqueType);
+			bool flag2 = GameStaticVar.gamePlayer._0024sOD(configDataCliqueChallengeLevelInfo.CliqueType);
 			foreach (int collectDrop in configDataCliqueChallengeLevelInfo.CollectDropList)
 			{
 				ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(collectDrop);
@@ -418,27 +418,27 @@ public static class JianghuPracticeUtil
 
 	public static int GetSweepTime()
 	{
-		return GameStaticVar.gamePlayer._0024WjD();
+		return GameStaticVar.gamePlayer._0024MOD();
 	}
 
 	public static int GetMaxSweepTime()
 	{
-		return GameStaticVar.gamePlayer._0024xjD();
+		return GameStaticVar.gamePlayer._0024nOD();
 	}
 
 	public static int GetCollectTime()
 	{
-		return GameStaticVar.gamePlayer._0024XjD();
+		return GameStaticVar.gamePlayer._0024NOD();
 	}
 
 	public static int GetMaxCollectTime()
 	{
-		return GameStaticVar.gamePlayer._0024yjD();
+		return GameStaticVar.gamePlayer._0024oOD();
 	}
 
 	public static bool IsChallengeModeUnlock(int _1, bool _1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CliqueChallengeHard, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CliqueChallengeHard, out var _))
 		{
 			if (_1)
 			{
@@ -472,7 +472,7 @@ public static class JianghuPracticeUtil
 
 	public static bool IsRankShow(int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CliqueChallengeHard, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CliqueChallengeHard, out var _))
 		{
 			return false;
 		}
@@ -569,11 +569,11 @@ public static class JianghuPracticeUtil
 		}
 		List<ConfigDataFaBaoAttachEnergyActivityInfo> _2 = new List<ConfigDataFaBaoAttachEnergyActivityInfo>();
 		int _3 = 0;
-		if ((_1 == CliqueChallengeMode.CliqueChallengeMode_Unknow || _1 == CliqueChallengeMode.CliqueChallengeMode_Normal) && GameStaticVar.gamePlayer._0024bRd(BattleType.BattleType_CliqueChallengeNormal, _1, out _2, out _3))
+		if ((_1 == CliqueChallengeMode.CliqueChallengeMode_Unknow || _1 == CliqueChallengeMode.CliqueChallengeMode_Normal) && GameStaticVar.gamePlayer._0024fwd(BattleType.BattleType_CliqueChallengeNormal, _1, out _2, out _3))
 		{
 			return _3;
 		}
-		if ((_1 == CliqueChallengeMode.CliqueChallengeMode_Unknow || _1 == CliqueChallengeMode.CliqueChallengeMode_Challenge) && GameStaticVar.gamePlayer._0024bRd(BattleType.BattleType_CliqueChallengeChallenge, _1, out _2, out _3))
+		if ((_1 == CliqueChallengeMode.CliqueChallengeMode_Unknow || _1 == CliqueChallengeMode.CliqueChallengeMode_Challenge) && GameStaticVar.gamePlayer._0024fwd(BattleType.BattleType_CliqueChallengeChallenge, _1, out _2, out _3))
 		{
 			return _3;
 		}
@@ -589,11 +589,11 @@ public static class JianghuPracticeUtil
 		List<int> list = new List<int> { _1 };
 		List<ConfigDataFaBaoAttachEnergyActivityInfo> _2 = new List<ConfigDataFaBaoAttachEnergyActivityInfo>();
 		int _3 = 0;
-		if (_1 == CliqueChallengeMode.CliqueChallengeMode_Normal && GameStaticVar.gamePlayer._0024bRd(BattleType.BattleType_CliqueChallengeNormal, list, out _2, out _3))
+		if (_1 == CliqueChallengeMode.CliqueChallengeMode_Normal && GameStaticVar.gamePlayer._0024fwd(BattleType.BattleType_CliqueChallengeNormal, list, out _2, out _3))
 		{
 			return _2.get_Item(0).AttachEnergyId;
 		}
-		if (_1 == CliqueChallengeMode.CliqueChallengeMode_Challenge && GameStaticVar.gamePlayer._0024bRd(BattleType.BattleType_CliqueChallengeChallenge, list, out _2, out _3))
+		if (_1 == CliqueChallengeMode.CliqueChallengeMode_Challenge && GameStaticVar.gamePlayer._0024fwd(BattleType.BattleType_CliqueChallengeChallenge, list, out _2, out _3))
 		{
 			return _2.get_Item(0).AttachEnergyId;
 		}
@@ -602,12 +602,12 @@ public static class JianghuPracticeUtil
 
 	public static int GetSMatchActivityId(int _1 = 0)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return 0;
 		}
-		int num = iLBOperationalActivityBase._0024dCe();
+		int num = iLBOperationalActivityBase._0024pIe();
 		if (_1 == 0)
 		{
 			return num;
@@ -624,12 +624,12 @@ public static class JianghuPracticeUtil
 
 	public static int GetSMatchChallengeActivityId(int _1 = 0)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return 0;
 		}
-		int num = iLBOperationalActivityBase._0024dCe();
+		int num = iLBOperationalActivityBase._0024pIe();
 		if (_1 == 0)
 		{
 			return num;
@@ -638,8 +638,8 @@ public static class JianghuPracticeUtil
 		{
 			if (value.ActivityId == num)
 			{
-				DateTime dateTime = iLBOperationalActivityBase._0024FCe().AddHours(value.StartHours);
-				DateTime dateTime2 = iLBOperationalActivityBase._0024FCe().AddHours(value.EndHours);
+				DateTime dateTime = iLBOperationalActivityBase._0024RIe().AddHours(value.StartHours);
+				DateTime dateTime2 = iLBOperationalActivityBase._0024RIe().AddHours(value.EndHours);
 				DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 				if (dateTime <= currServerTime && currServerTime < dateTime2 && _1 == (int)value.ChallengeCliqueType)
 				{
@@ -654,10 +654,10 @@ public static class JianghuPracticeUtil
 	{
 		int _2 = 0;
 		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
-		if (configDataCliqueChallengeCliqueInfo.HideCond == null || configDataCliqueChallengeCliqueInfo.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024kkD(configDataCliqueChallengeCliqueInfo.HideCond, out _2))
+		if (configDataCliqueChallengeCliqueInfo.HideCond == null || configDataCliqueChallengeCliqueInfo.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(configDataCliqueChallengeCliqueInfo.HideCond, out _2))
 		{
 			GameFunctionType unlockFuncType = configDataCliqueChallengeCliqueInfo.UnlockFuncType;
-			if (GameStaticVar.gamePlayer._0024lpD(unlockFuncType, out _2))
+			if (GameStaticVar.gamePlayer._0024bUD(unlockFuncType, out _2))
 			{
 				return true;
 			}
@@ -676,15 +676,15 @@ public static class JianghuPracticeUtil
 
 	public static bool UpdateSMatchRedPoint(Action _1, bool _1 = false, bool _1 = true)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return false;
 		}
 		ConfigDataCliqueChallengeSMatchInfo matchInfo = null;
 		foreach (ConfigDataCliqueChallengeSMatchInfo value in ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeSMatchInfo().Values)
 		{
-			if (iLBOperationalActivityBase._0024dCe() == value.ActivityId)
+			if (iLBOperationalActivityBase._0024pIe() == value.ActivityId)
 			{
 				matchInfo = value;
 				break;
@@ -694,8 +694,8 @@ public static class JianghuPracticeUtil
 		{
 			return false;
 		}
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)matchInfo.RacingCliqueType);
-		if (GameStaticVar.gamePlayer._0024BUd(text) != null)
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)matchInfo.RacingCliqueType);
+		if (GameStaticVar.gamePlayer._0024Lzd(text) != null)
 		{
 			if (UpdateSMatchDaXiaRedPoint(matchInfo, _1 ? null : _1))
 			{
@@ -715,8 +715,8 @@ public static class JianghuPracticeUtil
 		RepeatedField<int> racingTaskIds = matchInfo.RacingTaskIds;
 		for (int num = 0; num < racingTaskIds.Count; num++)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(racingTaskIds.get_Item(num));
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(racingTaskIds.get_Item(num));
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				if (_1 != null && !_1)
 				{
@@ -735,8 +735,8 @@ public static class JianghuPracticeUtil
 			return false;
 		}
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)_1.RacingCliqueType);
-		rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)_1.RacingCliqueType);
+		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null)
 		{
 			return false;
@@ -744,7 +744,7 @@ public static class JianghuPracticeUtil
 		for (int i = 0; i < _1.RacingRewards.Count; i++)
 		{
 			int _2 = 0;
-			if (GameStaticVar.gamePlayer._0024aJD(_1.ID, i + 1, rankingListInfo.RankCount, out _2))
+			if (GameStaticVar.gamePlayer._0024qOD(_1.ID, i + 1, rankingListInfo.RankCount, out _2))
 			{
 				_1?.Invoke();
 				return true;
@@ -755,17 +755,17 @@ public static class JianghuPracticeUtil
 
 	public static bool UpdateSMatchChallengeRedPoint(Action _1, bool _1 = false)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return false;
 		}
-		foreach (ConfigDataCliqueChallengeSMatchChallengeInfo item in GameStaticVar.gamePlayer._0024AJD())
+		foreach (ConfigDataCliqueChallengeSMatchChallengeInfo item in GameStaticVar.gamePlayer._0024QOD())
 		{
 			for (int i = 0; i < item.ChallengeRewards.Count; i++)
 			{
 				int _2 = 0;
-				if (GameStaticVar.gamePlayer._0024bJD(item.ID, i + 1, out _2))
+				if (GameStaticVar.gamePlayer._0024rOD(item.ID, i + 1, out _2))
 				{
 					if (_1 != null && !_1)
 					{
@@ -793,7 +793,7 @@ public static class JianghuPracticeUtil
 	{
 		foreach (int curCliqueChallengeId in GetCurCliqueChallengeIdList())
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(curCliqueChallengeId).SweepType == _1 && (GameStaticVar.gamePlayer._0024CJD((CliqueChallengeCliqueType)curCliqueChallengeId) || GameStaticVar.gamePlayer._0024cJD((CliqueChallengeCliqueType)curCliqueChallengeId)))
+			if (ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(curCliqueChallengeId).SweepType == _1 && (GameStaticVar.gamePlayer._0024SOD((CliqueChallengeCliqueType)curCliqueChallengeId) || GameStaticVar.gamePlayer._0024sOD((CliqueChallengeCliqueType)curCliqueChallengeId)))
 			{
 				return true;
 			}
@@ -805,9 +805,9 @@ public static class JianghuPracticeUtil
 	{
 		foreach (int curCliqueChallengeId in GetCurCliqueChallengeIdList())
 		{
-			if (GameStaticVar.gamePlayer._0024CJD((CliqueChallengeCliqueType)curCliqueChallengeId))
+			if (GameStaticVar.gamePlayer._0024SOD((CliqueChallengeCliqueType)curCliqueChallengeId))
 			{
-				return GameStaticVar.gamePlayer._0024Tqd((CliqueChallengeCliqueType)curCliqueChallengeId);
+				return GameStaticVar.gamePlayer._0024XUd((CliqueChallengeCliqueType)curCliqueChallengeId);
 			}
 		}
 		return null;
@@ -816,7 +816,7 @@ public static class JianghuPracticeUtil
 	public static int GetCollectExtraCount()
 	{
 		int num = 0;
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_JiangHuShouJi);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiangHuShouJi);
 		foreach (int curCliqueChallengeId in GetCurCliqueChallengeIdList())
 		{
 			int num2 = 0;
@@ -824,17 +824,17 @@ public static class JianghuPracticeUtil
 			{
 				continue;
 			}
-			bool flag = GameStaticVar.gamePlayer._0024CJD((CliqueChallengeCliqueType)curCliqueChallengeId);
-			bool flag2 = GameStaticVar.gamePlayer._0024cJD((CliqueChallengeCliqueType)curCliqueChallengeId);
+			bool flag = GameStaticVar.gamePlayer._0024SOD((CliqueChallengeCliqueType)curCliqueChallengeId);
+			bool flag2 = GameStaticVar.gamePlayer._0024sOD((CliqueChallengeCliqueType)curCliqueChallengeId);
 			if (flag)
 			{
-				CliqueChallengeCollectLimitOpenInfo cliqueChallengeCollectLimitOpenInfo = GameStaticVar.gamePlayer._0024Tqd((CliqueChallengeCliqueType)curCliqueChallengeId);
+				CliqueChallengeCollectLimitOpenInfo cliqueChallengeCollectLimitOpenInfo = GameStaticVar.gamePlayer._0024XUd((CliqueChallengeCliqueType)curCliqueChallengeId);
 				ConfigDataCliqueChallengeCollectLimitOpenInfo configDataCliqueChallengeCollectLimitOpenInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCollectLimitOpenInfo(cliqueChallengeCollectLimitOpenInfo.Source);
 				num2 += configDataCliqueChallengeCollectLimitOpenInfo.ShowCollectNum;
 			}
 			if (flag2 && iLBOperationalActivityBase != null)
 			{
-				ConfigDataCliqueChallengeCollectActivityExtInfo configDataCliqueChallengeCollectActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCollectActivityExtInfo(iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P1);
+				ConfigDataCliqueChallengeCollectActivityExtInfo configDataCliqueChallengeCollectActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCollectActivityExtInfo(iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P1);
 				if (configDataCliqueChallengeCollectActivityExtInfo != null)
 				{
 					num2 += configDataCliqueChallengeCollectActivityExtInfo.ShowCollectNum;

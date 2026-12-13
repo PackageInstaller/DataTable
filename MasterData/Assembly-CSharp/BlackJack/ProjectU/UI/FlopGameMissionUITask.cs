@@ -127,7 +127,7 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 			m_uiCtrl.EventOnDarkTabBarClicked += OnDarkTabBarClicked;
 			m_uiCtrl.EventOnMissionCompletedConfirmResp += OnMissionCompletedConfirmResp;
 		}
-		m_playerContext.GamePlayer._0024uJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		m_playerContext.EventOnWeekRefreshNtf += OnWeekRefreshNtf;
 	}
@@ -139,7 +139,7 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 			m_uiCtrl.EventOnDarkTabBarClicked -= OnDarkTabBarClicked;
 			m_uiCtrl.EventOnMissionCompletedConfirmResp -= OnMissionCompletedConfirmResp;
 		}
-		m_playerContext.GamePlayer._0024UJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 		m_playerContext.EventOnWeekRefreshNtf -= OnWeekRefreshNtf;
 		base.ClearAllContextAndRes();
@@ -175,7 +175,7 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 
 	public void OnMissionCompleteWaitEvent(ILBGamePlayerProcessingMissionBase _1)
 	{
-		Log("OnMissionCompleteWaitEvent " + _1._0024GBe());
+		Log("OnMissionCompleteWaitEvent " + _1._0024SHe());
 		if (State == TaskState.Running)
 		{
 			RefreshViews();
@@ -200,8 +200,8 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 	{
 		Log("OnReconnect");
 		base.OnReconnectInitEnd();
-		m_playerContext.GamePlayer._0024UJd(OnMissionCompleteWaitEvent);
-		m_playerContext.GamePlayer._0024uJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
 	}
 
 	public void InitData(UIIntent _1, bool _1)

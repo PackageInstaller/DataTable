@@ -17,7 +17,7 @@ public static class HomeBuildingFactory
 			return CreateBuildingActorForBGM(_1);
 		default:
 		{
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
 			if (homeBuilding == null)
 			{
 				Debug.LogError("CreateBuildByType  info is null, type is : " + _1);

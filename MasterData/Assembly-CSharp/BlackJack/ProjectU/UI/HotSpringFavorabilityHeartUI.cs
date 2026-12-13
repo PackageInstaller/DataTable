@@ -22,7 +22,7 @@ public class HotSpringFavorabilityHeartUI : UIControllerBase
 	public void RefreshUI(int _1, int _1)
 	{
 		m_charId = _1;
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024BxD();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
 		if (configDataHotSpringGameInfo == null)
 		{
 			Debug.LogError("没有找到当前活动对应的游戏配置数据");

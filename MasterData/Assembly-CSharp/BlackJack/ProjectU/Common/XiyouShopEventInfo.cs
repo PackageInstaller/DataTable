@@ -9,31 +9,31 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 	public class ShopItem
 	{
 		[CompilerGenerated]
-		private int _0024YUA;
+		private int _0024PWA;
 
 		[CompilerGenerated]
-		private int _0024zUA;
+		private int _0024qWA;
 
 		[CompilerGenerated]
-		private int _0024ZUA;
+		private int _0024QWA;
 
 		[CompilerGenerated]
-		private int _0024avA;
+		private int _0024rWA;
 
 		[CompilerGenerated]
-		private XiyouRelicInfo _0024AvA;
+		private XiyouRelicInfo _0024RWA;
 
 		public int Id
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024YUA;
+				return _0024PWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024YUA = value;
+				_0024PWA = value;
 			}
 		}
 
@@ -42,12 +42,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024zUA;
+				return _0024qWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024zUA = value;
+				_0024qWA = value;
 			}
 		}
 
@@ -56,12 +56,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024ZUA;
+				return _0024QWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024ZUA = value;
+				_0024QWA = value;
 			}
 		}
 
@@ -70,12 +70,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024avA;
+				return _0024rWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024avA = value;
+				_0024rWA = value;
 			}
 		}
 
@@ -84,12 +84,12 @@ public class XiyouShopEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xiyo
 			[CompilerGenerated]
 			get
 			{
-				return _0024AvA;
+				return _0024RWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024AvA = value;
+				_0024RWA = value;
 			}
 		}
 	}

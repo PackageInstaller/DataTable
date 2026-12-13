@@ -52,7 +52,7 @@ public class HomeXianLinYouLiOutputItemController : UIControllerBase
 		m_cityImage.sprite = _1.m_cityIcon;
 		m_cityLevelText.text = _1.m_cityLevelStr;
 		m_productIcon.sprite = _1.m_productIcon;
-		m_outputText.text = "+" + _1.m_outputEfficiency + "/" + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
+		m_outputText.text = "+" + _1.m_outputEfficiency + "/" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
 	}
 
 	public void SetUIState(string _1)

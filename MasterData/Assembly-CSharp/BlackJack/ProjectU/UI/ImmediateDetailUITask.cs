@@ -164,9 +164,9 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 	{
 		if (m_item.m_count > 0)
 		{
-			if (ImmediateGradeUtils.IsSpeicalChar(m_item.m_itemId, m_actor._0024QeC()))
+			if (ImmediateGradeUtils.IsSpeicalChar(m_item.m_itemId, m_actor._0024MIC()))
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OneImmediateTip2), MessageSureCb, null);
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OneImmediateTip2), MessageSureCb, null);
 			}
 			else
 			{
@@ -181,17 +181,17 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 
 	private void MessageSureCb()
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip10), OnSure, null);
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip10), OnSure, null);
 	}
 
 	private void OnSure()
 	{
-		if (!GameStaticVar.gamePlayer._0024khD(m_actor._0024QeC(), m_item.m_itemId, out var ))
+		if (!GameStaticVar.gamePlayer._0024aMD(m_actor._0024MIC(), m_item.m_itemId, out var ))
 		{
 			CommonUtility.ShowErrorCodeStringInfo();
 			return;
 		}
-		List<int> list = new List<int> { m_actor._0024QeC() };
+		List<int> list = new List<int> { m_actor._0024MIC() };
 		List<FuncItemInfo> list2 = m_mainCtrl.m_funList;
 		BagUtilty.UseItemNetTask(m_item, 1, 0, list, delegate
 		{
@@ -208,15 +208,15 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 			return;
 		}
 		int num = m_configDataSJInfo.StoreItemId.get_Item(0);
-		FixedStore fixedStore = m_playerContext.GamePlayer._0024nOD(7);
+		FixedStore fixedStore = m_playerContext.GamePlayer._0024duD(7);
 		if (fixedStore == null)
 		{
 			return;
 		}
 		foreach (int item in m_configDataSJInfo.StoreItemId)
 		{
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(item);
-			if (fixedStoreItem != null && !fixedStoreItem._0024THb())
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(item);
+			if (fixedStoreItem != null && !fixedStoreItem._0024wHb())
 			{
 				num = item;
 				break;
@@ -225,7 +225,7 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 		StoreItemBuyUITask.StartTask(m_curGiftData = new GiftWareItemData
 		{
 			ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(num),
-			StoreItem = GameStaticVar.gamePlayer._0024TTD(num)
+			StoreItem = GameStaticVar.gamePlayer._0024lzD(num)
 		}, null, OnBuyCallBack);
 	}
 
@@ -253,7 +253,7 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 
 	private void OnBuyStoreItemSuccess()
 	{
-		BagItem bagItem = m_playerContext.GamePlayer._0024KcD<BagItem>(m_item.m_type, m_item.m_itemId);
+		BagItem bagItem = m_playerContext.GamePlayer._0024jhD<BagItem>(m_item.m_type, m_item.m_itemId);
 		if (bagItem != null)
 		{
 			m_item = bagItem;

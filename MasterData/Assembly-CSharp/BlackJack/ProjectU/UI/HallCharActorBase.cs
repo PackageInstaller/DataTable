@@ -33,7 +33,7 @@ public abstract class HallCharActorBase : HomeActorBase, IPointerClickHandler, I
 
 	public virtual void PointClick()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.Hall_MonsterCharClick, HallCharSlotSetting);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Hall_MonsterCharClick, HallCharSlotSetting);
 	}
 
 	public override void Stop()

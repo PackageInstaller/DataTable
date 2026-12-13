@@ -205,7 +205,7 @@ public sealed class FaBaoBagUIController : UIControllerBase
 		AddLinBao(m_anicilleryToggle, FaBaoLinbaoType.FaBaoLinbaoType_Auxiliary);
 		foreach (ToggleStateBtnUIController toggle in m_toggleList)
 		{
-			m_toggleGroup._0024qSb(toggle);
+			m_toggleGroup._0024USb(toggle);
 		}
 		m_iconCtrl = FaBaoSlotIconUIController.CreateItemIcon(m_dummy.transform);
 		m_leftArrowImage.onClick.AddListener(OnLeftCb);
@@ -215,15 +215,15 @@ public sealed class FaBaoBagUIController : UIControllerBase
 	private void AddLinBao(ToggleStateBtnUIController _1, FaBaoLinbaoType _1)
 	{
 		m_toggleList.Add(_1);
-		_1._0024SSb(_1);
+		_1._0024xSb(_1);
 	}
 
 	private void UpdateToggle()
 	{
-		m_allToggle._0024RSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_None);
-		m_attackToggle._0024RSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_Attack);
-		m_defenseToggle._0024RSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_Defence);
-		m_anicilleryToggle._0024RSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_Auxiliary);
+		m_allToggle._0024wSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_None);
+		m_attackToggle._0024wSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_Attack);
+		m_defenseToggle._0024wSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_Defence);
+		m_anicilleryToggle._0024wSb(m_linbaoType == FaBaoLinbaoType.FaBaoLinbaoType_Auxiliary);
 	}
 
 	private void InitLoopScrollViewRect()
@@ -314,8 +314,8 @@ public sealed class FaBaoBagUIController : UIControllerBase
 				Debug.LogError("in UpdateLeftInfo, get info error !!!");
 				return;
 			}
-			m_nameText.text = ConfigDataUtils._0024kGb(CurConfItem.ItemNameStrKey);
-			m_descText.text = ConfigDataUtils._0024kGb(CurConfItem.ItemDescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(CurConfItem.ItemNameStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(CurConfItem.ItemDescStrKey);
 			UIUtility.SetRareImg(m_quality, CurConfItem.Rarity);
 			m_iconCtrl.ShowItem(CurBookInfo, CurLinBaoConf);
 			m_activateGroup.SetToUIStateExtra((CurBookInfo != null && CurBookInfo.LinbaoId == CurLinBaoConf.ID) ? "Activate" : "Inactivate");
@@ -325,7 +325,7 @@ public sealed class FaBaoBagUIController : UIControllerBase
 
 	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
 	{
-		FaBaoLinbaoType faBaoLinbaoType = (FaBaoLinbaoType)_1._0024tSb();
+		FaBaoLinbaoType faBaoLinbaoType = (FaBaoLinbaoType)_1._0024XSb();
 		if (faBaoLinbaoType != m_linbaoType)
 		{
 			m_linbaoLevel = 0;

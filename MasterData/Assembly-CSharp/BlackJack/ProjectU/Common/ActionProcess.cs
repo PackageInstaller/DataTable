@@ -24,12 +24,12 @@ public abstract class ActionProcess
 		m_id = _1;
 	}
 
-	protected virtual BattleActorBase _0024HBd()
+	protected virtual BattleActorBase _0024Jgd()
 	{
 		return m_owner;
 	}
 
-	public virtual bool _0024iBd()
+	public virtual bool _0024kgd()
 	{
 		_ = BattleStaticVar.isSkippingBattlePerformance;
 		return false;
@@ -39,13 +39,13 @@ public abstract class ActionProcess
 	{
 		int num = 0;
 		int num2 = 0;
-		BattleActorBase battleActorBase = _0024HBd();
+		BattleActorBase battleActorBase = _0024Jgd();
 		if (battleActorBase != null)
 		{
-			num = battleActorBase._0024EbC();
+			num = battleActorBase._0024AFC();
 			if (battleActorBase is BattleActorChar battleActorChar)
 			{
-				num2 = battleActorChar._0024QeC();
+				num2 = battleActorChar._0024MIC();
 			}
 		}
 		StringBuilder stringBuilder = StrExt.GetStringBuilder();

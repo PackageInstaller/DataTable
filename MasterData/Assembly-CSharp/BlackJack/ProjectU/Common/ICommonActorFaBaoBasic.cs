@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorFaBaoBasic
 {
-	int _0024vjC();
+	int _0024RNC();
 
-	int _0024VjC();
+	int _0024sNC();
 
-	bool _0024wjC();
+	bool _0024SNC();
 }

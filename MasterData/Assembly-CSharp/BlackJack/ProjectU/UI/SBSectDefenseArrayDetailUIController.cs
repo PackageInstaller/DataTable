@@ -186,13 +186,13 @@ public class SBSectDefenseArrayDetailUIController : UIControllerBase
 			foreach (KeyValuePair<int, int> item3 in dictionary)
 			{
 				DefenseOrganItemUICtrl defenseOrganItemUICtrl = m_defenseFacilitiesItemPool.Allocate();
-				SBSectOrganInfo sBSectOrganInfo = GameStaticVar.gamePlayer._0024lXD(item3.Key);
+				SBSectOrganInfo sBSectOrganInfo = GameStaticVar.gamePlayer._0024jde(item3.Key);
 				int num3 = 1;
 				string text = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.Ok);
 				if (sBSectOrganInfo != null)
 				{
 					num3 = sBSectOrganInfo.Level;
-					if (GameStaticVar.gamePlayer._0024kXD(item3.Key) < item3.Value)
+					if (GameStaticVar.gamePlayer._0024ide(item3.Key) < item3.Value)
 					{
 						text = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.NotSatisfy);
 						flag3 = false;

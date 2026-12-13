@@ -112,7 +112,7 @@ public class InnerUpgradeUnitInfoOneKeyUIController : MonoBehaviour, IInnerUpgra
 				_1.AddRange(collection);
 			}
 		}
-		List<ItemInfo> collection2 = BagItemHelper._0024qKB(_1);
+		List<ItemInfo> collection2 = BagItemHelper._0024pLB(_1);
 		_1.Clear();
 		_1.AddRange(collection2);
 	}

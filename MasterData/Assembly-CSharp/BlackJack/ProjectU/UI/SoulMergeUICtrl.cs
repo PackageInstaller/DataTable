@@ -284,7 +284,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		if (_1 > 0)
 		{
 			m_btnMergeState.SetToUIStateExtra("Grey", true);
-			SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(_1);
+			SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(_1);
 			if (soulItemInfo != null)
 			{
 				m_soulRes.ShowInfo(soulItemInfo, 0, Rarity.Rarity_None);
@@ -330,7 +330,7 @@ public class SoulMergeUICtrl : UIControllerBase
 			m_txtMergeMatCost.text = "0";
 			return true;
 		}
-		int num = m_playerContext.GamePlayer._0024MOd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
+		int num = m_playerContext.GamePlayer._0024Qtd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
 		int count = keyValuePair.Value.MaterialList.get_Item(0).Count;
 		if (count > num)
 		{
@@ -483,7 +483,7 @@ public class SoulMergeUICtrl : UIControllerBase
 
 	private void ShowSoullist(bool _1 = false)
 	{
-		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024NOd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_iTotalSoulCount = enumerable.Count();
 		m_bagItems.Clear();
 		ClearSoulTip();
@@ -491,7 +491,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{
-			m_playerContext.GamePlayer._0024zCD(item.InstanceId);
+			m_playerContext.GamePlayer._0024XHD(item.InstanceId);
 			if (item.ItemConfig == null || item.Config == null)
 			{
 				continue;
@@ -819,7 +819,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		KeyValuePair<int, ConfigDataSoulRemakeMaterialInfo> keyValuePair = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataSoulRemakeMaterialInfo().FirstOrDefault();
 		if (keyValuePair.Value != null || keyValuePair.Value.MaterialList.Count > 0)
 		{
-			int num = m_playerContext.GamePlayer._0024MOd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Qtd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
 			int count = keyValuePair.Value.MaterialList.get_Item(0).Count;
 			ItemGetApproachUITask.StartUITask(keyValuePair.Value.MaterialList.get_Item(0).ItemType, keyValuePair.Value.MaterialList.get_Item(0).ItemId, BelongTask.CurrentIntent, count - num);
 		}
@@ -925,9 +925,9 @@ public class SoulMergeUICtrl : UIControllerBase
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_Soul_insert_tip2);
 		}
-		else if (m_playerContext.GamePlayer._0024zCD(m_curListSoulItem.InstanceId))
+		else if (m_playerContext.GamePlayer._0024XHD(m_curListSoulItem.InstanceId))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulMergeTip1), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulMergeTip1), () =>
 			{
 				EquipSoulItem();
 			}, null);
@@ -1195,12 +1195,12 @@ public class SoulMergeUICtrl : UIControllerBase
 				return;
 			}
 			bool flag = !m_suhunData.HaveMaterial(m_curListSoulItem.InstanceId);
-			bool flag2 = m_playerContext.GamePlayer._0024zCD(m_curListSoulItem.InstanceId);
+			bool flag2 = m_playerContext.GamePlayer._0024XHD(m_curListSoulItem.InstanceId);
 			bool flag3 = false;
 			List<SoulPlanInfo> list = null;
 			if (!flag2 & flag)
 			{
-				list = m_playerContext.GamePlayer._0024bvD(m_curListSoulItem.InstanceId);
+				list = m_playerContext.GamePlayer._0024Sae(m_curListSoulItem.InstanceId);
 				if (list != null && list.Count > 0)
 				{
 					flag3 = true;
@@ -1210,14 +1210,14 @@ public class SoulMergeUICtrl : UIControllerBase
 			{
 				if (flag2)
 				{
-					MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulDuanHunTip1), () =>
+					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulDuanHunTip1), () =>
 					{
 						ChangeSuHunItem(m_curListSoulItem);
 					}, null);
 				}
 				else if (flag3)
 				{
-					MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name), () =>
+					MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name), () =>
 					{
 						ChangeSuHunItem(m_curListSoulItem);
 					}, null);
@@ -1455,7 +1455,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		{
 			if (IsCurrenOperateType(_1))
 			{
-				return GameStaticVar.gamePlayer._0024zCD(_1.InstanceId);
+				return GameStaticVar.gamePlayer._0024XHD(_1.InstanceId);
 			}
 			return true;
 		}
@@ -1488,7 +1488,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		else if (m_suhunData.MaterialCount() > 0)
 		{
 			long num = m_suhunData.MaterialList.get_Item(0);
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(num);
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(num);
 			if (soulItemInfo == null)
 			{
 				Debug.LogError("ERROR: suhun material insid= not in itembag " + num);

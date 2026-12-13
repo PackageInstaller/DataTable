@@ -198,7 +198,7 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 	private void OnCloseCb(UIControllerBase _1)
 	{
 		m_curType = SendWordUIType.MyWord;
-		Singleton<EventManager>.Instance._0024RNb(EventID.SpringFestival_RedPointUpdate);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_RedPointUpdate);
 		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
 		{
 			Pause();
@@ -216,7 +216,7 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 
 	private void StartAskWordNetTask(int _1)
 	{
-		if (!m_playerContext.GamePlayer._0024yOD(_1, out var _2))
+		if (!m_playerContext.GamePlayer._0024ouD(_1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -261,12 +261,12 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 	{
 		List<ShowRewardListInfo> list = new List<ShowRewardListInfo>();
 		Dictionary<int, ConfigDataWordsAuspiciousCoupletsInfo> allConfigDataWordsAuspiciousCoupletsInfo = ConfigDataLoader.Instance.GetAllConfigDataWordsAuspiciousCoupletsInfo();
-		List<int> list2 = m_playerContext.GamePlayer._0024apD().ToList();
+		List<int> list2 = m_playerContext.GamePlayer._0024quD().ToList();
 		foreach (KeyValuePair<int, ConfigDataWordsAuspiciousCoupletsInfo> item2 in allConfigDataWordsAuspiciousCoupletsInfo)
 		{
 			List<BagItem>  = new List<BagItem>();
 			int reward = item2.Value.Reward;
-			string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip7), item2.Key);
+			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip7), item2.Key);
 			CommonLogicUtil.ConvertDropIdToBagItemBase(reward, out );
 			bool flag = list2.Contains(item2.Key);
 			ShowRewardListInfo item = new ShowRewardListInfo(, text, flag, 0);
@@ -277,7 +277,7 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 
 	private void StartReceiveWordsRewardNetTask()
 	{
-		if (!GameStaticVar.gamePlayer._0024XOD(out var _))
+		if (!GameStaticVar.gamePlayer._0024NuD(out var _))
 		{
 			ShowRewardList();
 			return;
@@ -310,7 +310,7 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		CoupletsScrollType scrollType = _1.ScrollType;
 		int wordId = _1.m_wordId;
 		int wordIndex = _1.FillInfo.WordIndex;
-		if (!GameStaticVar.gamePlayer._0024xOD(scrollType, wordId, wordIndex, out var _2))
+		if (!GameStaticVar.gamePlayer._0024nuD(scrollType, wordId, wordIndex, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -342,7 +342,7 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 
 	private void StartAuspiciousGiveWordNetTask(string _1, int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024zOD(_1, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024puD(_1, _1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

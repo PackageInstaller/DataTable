@@ -38,7 +38,7 @@ public class WeaponManualPropUIController : UIControllerBase
 			m_addValueText1.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
 			m_addValueText2.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
 			m_addValueText2.color = ((_1 > _1) ? colRed : colGreen);
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 			UIUtility.SetCharacterPropImg(m_iconImage, _1);
 			m_arrowImage.SetActiveSafely(_1);
 			m_addValueText2.SetActiveSafely(_1);

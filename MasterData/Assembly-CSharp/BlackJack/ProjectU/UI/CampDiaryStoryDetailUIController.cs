@@ -183,8 +183,8 @@ public class CampDiaryStoryDetailUIController : UIControllerBase
 	private void ShowScenarioGroupReward()
 	{
 		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024fGD(m_scenarioGroupConf.ID, out );
-		if (m_playerContext.GamePlayer._0024EGD(m_scenarioGroupConf.ID))
+		bool flag = m_playerContext.GamePlayer._0024DLD(m_scenarioGroupConf.ID, out );
+		if (m_playerContext.GamePlayer._0024dLD(m_scenarioGroupConf.ID))
 		{
 			m_rewardGroup.SetToUIStateExtra("PlotHaveGeted", true);
 		}

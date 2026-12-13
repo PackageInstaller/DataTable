@@ -74,9 +74,9 @@ public class XuanYuanWayPointSelectUIController : UIControllerBase
 			m_energyObj.SetActiveSafely(configDataClimbTowerWayPointInfo.Energy > 0);
 			m_energyTxt.text = configDataClimbTowerWayPointInfo.Energy.ToString();
 			m_eventIcon.sprite = AssetUtility.GetSprite(configDataClimbTowerEventInfo3.PopIcon);
-			m_eventName.text = ConfigDataUtils._0024kGb(configDataClimbTowerEventInfo3.WayPointTitleStrKey);
+			m_eventName.text = ConfigDataUtils._0024MGb(configDataClimbTowerEventInfo3.WayPointTitleStrKey);
 			m_eventGoBtnClick = _1;
-			string text = ConfigDataUtils._0024kGb(configDataClimbTowerEventInfo3.WayPointTextStrKey);
+			string text = ConfigDataUtils._0024MGb(configDataClimbTowerEventInfo3.WayPointTextStrKey);
 			SetDescText(text, _1, configDataClimbTowerEventInfo);
 		}
 	}

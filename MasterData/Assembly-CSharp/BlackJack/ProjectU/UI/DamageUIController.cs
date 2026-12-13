@@ -79,7 +79,7 @@ public class DamageUIController : UIControllerBase
 		m_canvasCamera = gameObject.GetComponentInParent<Camera>();
 		m_battleSceneActor = _1;
 		m_grid = _1.m_grid;
-		if (_1.m_damageType == ActorDamageParam.DamageType.Default && Grid2D._0024afb(m_grid, Grid2D.Null))
+		if (_1.m_damageType == ActorDamageParam.DamageType.Default && Grid2D._0024Bfb(m_grid, Grid2D.Null))
 		{
 			m_battleSceneActor = null;
 		}
@@ -158,7 +158,7 @@ public class DamageUIController : UIControllerBase
 		}
 		if (m_damageSteps == null)
 		{
-			string[] array = ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
+			string[] array = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
 			m_damageSteps = new List<int>();
 			string[] array2 = array;
 			foreach (string s in array2)
@@ -198,7 +198,7 @@ public class DamageUIController : UIControllerBase
 
 	private bool UpdateDamageTextPos()
 	{
-		if (m_canvasCamera == null || (m_battleSceneActor == null && Grid2D._0024ZEb(m_grid, Grid2D.Null)))
+		if (m_canvasCamera == null || (m_battleSceneActor == null && Grid2D._0024bfb(m_grid, Grid2D.Null)))
 		{
 			return false;
 		}
@@ -211,7 +211,7 @@ public class DamageUIController : UIControllerBase
 				vector = new Vector3(vector.x, 0f, vector.z + (m_battleSceneActor.CharacterInfo.IsGiantism ? (-1f) : (-0.3f)));
 			}
 		}
-		else if (Grid2D._0024afb(m_grid, Grid2D.Null))
+		else if (Grid2D._0024Bfb(m_grid, Grid2D.Null))
 		{
 			vector = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(m_grid);
 		}

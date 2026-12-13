@@ -21,32 +21,32 @@ public class NumericalCalcUnit : INumericalCalcUnit
 		m_lifetime = _1;
 	}
 
-	public NumericalId _0024UQC()
+	public NumericalId _0024xvC()
 	{
 		return m_id;
 	}
 
-	public bool _0024vQC(NumericalCalcParam _1 = null)
+	public bool _0024XvC(NumericalCalcParam _1 = null)
 	{
 		return true;
 	}
 
-	public NumericalALG _0024VQC()
+	public NumericalALG _0024yvC()
 	{
 		return m_alg;
 	}
 
-	public Fix64 _0024wQC()
+	public Fix64 _0024YvC()
 	{
 		return m_value;
 	}
 
-	public NumericalCalcUnitLifetime _0024WQC()
+	public NumericalCalcUnitLifetime _0024zvC()
 	{
 		return m_lifetime;
 	}
 
-	public void _0024xQC(NumericalCalcUnitLifetime _1)
+	public void _0024ZvC(NumericalCalcUnitLifetime _1)
 	{
 		m_lifetime = _1;
 	}

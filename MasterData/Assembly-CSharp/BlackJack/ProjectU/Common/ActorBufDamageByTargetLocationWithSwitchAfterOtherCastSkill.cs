@@ -33,7 +33,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		return m_confInfo.FuncParams.get_Item(22);
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		_0024di.Clear();
 		if (_0024Bi != null)
@@ -54,7 +54,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 			break;
 		default:
 			_0024bi = null;
-			base._0024LFC();
+			base._0024ikC();
 			break;
 		}
 		_0024bi = null;
@@ -70,35 +70,35 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		else
 		{
 			_0024bi = _1;
-			base._0024LFC();
-			_0024di.Add(_0024nFC().Count);
+			base._0024ikC();
+			_0024di.Add(_0024JkC().Count);
 		}
 	}
 
-	public void _0024AgC(BattleDir _1)
+	public void _0024xkC(BattleDir _1)
 	{
 		_0024bi = _1;
 	}
 
-	public BattleDir? _0024mGC()
+	public BattleDir? _0024IlC()
 	{
 		return _0024bi;
 	}
 
-	public bool _0024lGC(ActorSkillBase _1)
+	public bool _0024HlC(ActorSkillBase _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		List<BattleGrid> list = _1._0024cEA();
+		List<BattleGrid> list = _1._0024aEA();
 		if (list == null || list.Count == 0)
 		{
 			return false;
 		}
 		return _0024DN() switch
 		{
-			1 => _0024fN(list, _1._0024boC(), _1), 
+			1 => _0024fN(list, _1._0024ysC(), _1), 
 			2 => _0024EN(_1, list), 
 			_ => false, 
 		};
@@ -111,12 +111,12 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		{
 			return false;
 		}
-		return _0024CN(battleActorChar, battleActorChar, _1._0024boC());
+		return _0024CN(battleActorChar, battleActorChar, _1._0024ysC());
 	}
 
 	private bool _0024fN(List<BattleGrid> _1, BattleActorBase _1, ActorSkillBase _1)
 	{
-		if (SkillFuncTypeHelper._0024keb(_1._0024ICA()))
+		if (SkillFuncTypeHelper._0024Leb(_1._0024gCA()))
 		{
 			List<BattleActorBase> list = _0024FN(_1);
 			List<SpecialTriggerInfo> list2 = _0024gN(_1, list, _1);
@@ -126,8 +126,8 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		List<List<BattleGrid>> list3 = ActorBufHelper._0024Rp(_1);
 		if (list3.Count != 2)
 		{
-			BattleGrid battleGrid = _1._0024aEA();
-			BattleGrid battleGrid2 = _1._0024AEA();
+			BattleGrid battleGrid = _1._0024yeA();
+			BattleGrid battleGrid2 = _1._0024YeA();
 			if (battleGrid == null || battleGrid2 == null)
 			{
 				return _0024EN(_1, _1, _1: true);
@@ -144,14 +144,14 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 
 	private List<BattleActorBase> _0024FN(ActorSkillBase _1)
 	{
-		List<BattleActorBase> list = _1._0024ZeA();
+		List<BattleActorBase> list = _1._0024XeA();
 		List<BattleActorBase> list2 = new List<BattleActorBase>();
-		BattleActorChar battleActorChar = _1._0024bEA();
+		BattleActorChar battleActorChar = _1._0024zeA();
 		if (battleActorChar != null && list.Contains(battleActorChar))
 		{
 			list2.Add(battleActorChar);
 		}
-		BattleActorChar battleActorChar2 = _1._0024BEA();
+		BattleActorChar battleActorChar2 = _1._0024ZeA();
 		if (battleActorChar2 != null && list.Contains(battleActorChar2) && !list2.Contains(battleActorChar2))
 		{
 			list2.Add(battleActorChar2);
@@ -181,7 +181,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		{
 			return list;
 		}
-		bool flag = _1._0024SCA(SkillGroup.SkillGroup_Show);
+		bool flag = _1._0024qCA(SkillGroup.SkillGroup_Show);
 		if (_1.Count == 1)
 		{
 			if (_0024cN(battleActorBase, flag))
@@ -256,7 +256,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		{
 			return list;
 		}
-		BattleDir battleDir = _0024lN(grid2D, battleGrid._0024dH(), battleGrid2._0024dH());
+		BattleDir battleDir = _0024lN(grid2D, battleGrid._0024DH(), battleGrid2._0024DH());
 		BattleActorChar battleActorChar2 = _0024kN(_1.get_Item(0), _1);
 		if (battleActorChar2 != null)
 		{
@@ -285,10 +285,10 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		_0024Bi = _1;
 		_0024ci = _1;
 		_0024Ci.Clear();
-		_0024kGC(_1.get_Item(0).Target, _1.get_Item(0).Target);
+		_0024GlC(_1.get_Item(0).Target, _1.get_Item(0).Target);
 		try
 		{
-			if (!_0024WFC())
+			if (!_0024tkC())
 			{
 				return false;
 			}
@@ -310,7 +310,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		for (int i = 0; i < _0024Bi.Count; i++)
 		{
 			SpecialTriggerInfo specialTriggerInfo = _0024Bi.get_Item(i);
-			_0024kGC(specialTriggerInfo.Target, specialTriggerInfo.Target);
+			_0024GlC(specialTriggerInfo.Target, specialTriggerInfo.Target);
 			if (_0024iN(i) && !_0024IN())
 			{
 				_0024bi = null;
@@ -318,16 +318,16 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 				continue;
 			}
 			m_lookAtTargetGrid = _0024yn();
-			m_bufEffectTargetsCollector._0024vFC();
-			m_bufEffectTargetsCollector._0024yGC();
-			if (_0024nFC().Count <= 0)
+			m_bufEffectTargetsCollector._0024RkC();
+			m_bufEffectTargetsCollector._0024UlC();
+			if (_0024JkC().Count <= 0)
 			{
 				_0024Ci.Add(0);
 				continue;
 			}
 			_0024bi = specialTriggerInfo.Dir;
-			base._0024LFC();
-			_0024Ci.Add(_0024nFC().Count);
+			base._0024ikC();
+			_0024Ci.Add(_0024JkC().Count);
 		}
 		_0024bi = null;
 	}
@@ -343,9 +343,9 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 
 	private bool _0024IN()
 	{
-		if (m_triggerTarget != null && !m_triggerTarget._0024QbC())
+		if (m_triggerTarget != null && !m_triggerTarget._0024MFC())
 		{
-			return !m_triggerTarget._0024sEC();
+			return !m_triggerTarget._0024ojC();
 		}
 		return false;
 	}
@@ -357,23 +357,23 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 			int num = ((i < _0024Ci.Count) ? _0024Ci.get_Item(i) : 0);
 			if (num > 0)
 			{
-				_0024LGC(_0024Bi.get_Item(i).Target, _1, num);
+				_0024ilC(_0024Bi.get_Item(i).Target, _1, num);
 			}
 		}
 	}
 
-	protected override void _0024LGC(BattleActorBase _1, BattleActorBase _1, int _1)
+	protected override void _0024ilC(BattleActorBase _1, BattleActorBase _1, int _1)
 	{
 		if (_0024di.Count <= 0)
 		{
-			base._0024LGC(_1, _1, _1);
+			base._0024ilC(_1, _1, _1);
 			return;
 		}
 		foreach (int item in _0024di)
 		{
 			if (item > 0)
 			{
-				base._0024LGC(_1, _1, item);
+				base._0024ilC(_1, _1, item);
 			}
 		}
 	}
@@ -382,8 +382,8 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 	{
 		if (_1)
 		{
-			BattleActorChar battleActorChar = _1._0024NeA();
-			if (battleActorChar != null && !battleActorChar._0024QbC() && !battleActorChar._0024sEC())
+			BattleActorChar battleActorChar = _1._0024LeA();
+			if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC())
 			{
 				return battleActorChar;
 			}
@@ -393,23 +393,23 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		int num2 = int.MaxValue;
 		HashSet<BattleActorChar> hashSet = new HashSet<BattleActorChar>();
 		Grid2D grid2D = _0024mN(m_owner);
-		List<BattleActorBase> list = _1._0024ZeA();
+		List<BattleActorBase> list = _1._0024XeA();
 		foreach (BattleGrid item in _1)
 		{
 			if (item == null)
 			{
 				continue;
 			}
-			BattleActorChar battleActorChar3 = item._0024jH();
+			BattleActorChar battleActorChar3 = item._0024JH();
 			if (battleActorChar3 == null || hashSet.Contains(battleActorChar3) || !list.Contains(battleActorChar3))
 			{
 				continue;
 			}
 			hashSet.Add(battleActorChar3);
-			if (_0024cN(battleActorChar3, _1._0024SCA(SkillGroup.SkillGroup_Show)))
+			if (_0024cN(battleActorChar3, _1._0024qCA(SkillGroup.SkillGroup_Show)))
 			{
-				int num3 = Grid2D._0024YEb(battleActorChar3._0024pbC(), grid2D);
-				int num4 = battleActorChar3._0024EbC();
+				int num3 = Grid2D._0024afb(battleActorChar3._0024lFC(), grid2D);
+				int num4 = battleActorChar3._0024AFC();
 				if (battleActorChar2 == null || num3 < num || (num3 == num && num4 < num2))
 				{
 					battleActorChar2 = battleActorChar3;
@@ -427,8 +427,8 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		int num = int.MaxValue;
 		int num2 = int.MaxValue;
 		Grid2D grid2D = _0024mN(m_owner);
-		List<BattleActorBase> list = _1._0024ZeA();
-		bool flag = _1._0024SCA(SkillGroup.SkillGroup_Show);
+		List<BattleActorBase> list = _1._0024XeA();
+		bool flag = _1._0024qCA(SkillGroup.SkillGroup_Show);
 		foreach (BattleActorBase item in list)
 		{
 			if (!(item is BattleActorChar battleActorChar2) || !_0024cN(battleActorChar2, flag))
@@ -438,8 +438,8 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 			Grid2D grid2D2 = _0024mN(battleActorChar2);
 			if (_0024KN(_1, grid2D2))
 			{
-				int num3 = Grid2D._0024YEb(grid2D2, grid2D);
-				int num4 = battleActorChar2._0024EbC();
+				int num3 = Grid2D._0024afb(grid2D2, grid2D);
+				int num4 = battleActorChar2._0024AFC();
 				if (battleActorChar == null || num3 < num || (num3 == num && num4 < num2))
 				{
 					battleActorChar = battleActorChar2;
@@ -459,7 +459,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		}
 		foreach (BattleGrid item in _1)
 		{
-			if (item != null && Grid2D._0024ZEb(item._0024dH(), _1))
+			if (item != null && Grid2D._0024bfb(item._0024DH(), _1))
 			{
 				return true;
 			}
@@ -482,7 +482,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		{
 			return BattleDir.BattleDir_Right;
 		}
-		if (_1._0024WEb() > _1._0024WEb())
+		if (_1._0024yEb() > _1._0024yEb())
 		{
 			return BattleDir.BattleDir_Right;
 		}
@@ -497,7 +497,7 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 		{
 			if (item != null)
 			{
-				int num2 = Grid2D._0024YEb(item._0024dH(), _1);
+				int num2 = Grid2D._0024afb(item._0024DH(), _1);
 				if (battleGrid == null || num2 < num)
 				{
 					battleGrid = item;
@@ -512,12 +512,12 @@ public class ActorBufDamageByTargetLocationWithSwitchAfterOtherCastSkill(int _1,
 	{
 		if (_1 == null)
 		{
-			return m_owner._0024pbC();
+			return m_owner._0024lFC();
 		}
-		return _0024El()._0024Xad(_1)?._0024dH() ?? _1._0024pbC();
+		return _0024El()._0024ZEd(_1)?._0024DH() ?? _1._0024lFC();
 	}
 
-	public BattleActorChar _0024MGC()
+	public BattleActorChar _0024jlC()
 	{
 		return m_triggerTarget;
 	}

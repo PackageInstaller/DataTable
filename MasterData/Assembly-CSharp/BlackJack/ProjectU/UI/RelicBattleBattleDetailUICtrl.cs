@@ -86,13 +86,13 @@ public class RelicBattleBattleDetailUICtrl : UIControllerBase
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
 		m_titleText.SetTextSafely(configDataBattleSceneInfo.SceneName);
 		m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelFormat);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat);
 		format = string.Format(format, _1.Difficulty);
 		m_difficultyText.SetTextSafely(format);
 		m_typeTag.SetToUIStateExtra((_1.LevelType == RelicBattleLevelType.RelicBattleLevelType_FreeBattle) ? "LuanDou" : "GongZhan", true);
 		m_resetButton.SetActiveSafely(_1.BattleRecordInfo != null);
-		m_relicHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024hKb()));
-		m_oneHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024HKb()));
+		m_relicHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024KKb()));
+		m_oneHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024lKb()));
 		int num = ((_1.BattleRecordInfo != null) ? _1.BattleRecordInfo.CompleteAchIds.Count : 0);
 		int count = _1.BattleAchievement.Count;
 		m_achievementText.SetTextSafely($"{num}/{count}");

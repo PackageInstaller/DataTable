@@ -249,7 +249,7 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		StoreUITask.UpdateRedPoint();
 		gameObject.SetActiveSafely(_1: true);
 		ItemCount = 0;
-		long totalrechargescore = GameStaticVar.gamePlayer._0024iDD() / 100;
+		long totalrechargescore = GameStaticVar.gamePlayer._0024GID() / 100;
 		m_validItems.Clear();
 		if (CurrentStoreId == StoreId.StoreId_Recharge)
 		{
@@ -269,7 +269,7 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 			{
 				if (item.Value.StoreId == CurrentStoreId && GameDoPay.CheckGoods(item.Value.CommodityID))
 				{
-					GiftStoreItem storeitem = PlayerContext.GamePlayer._0024TTD(item.Value.ID);
+					GiftStoreItem storeitem = PlayerContext.GamePlayer._0024lzD(item.Value.ID);
 					m_validItems.Add(new RechargeGiftDataItem
 					{
 						Cfg = item.Value,
@@ -317,9 +317,9 @@ public class StoreRechargePanel : StoreNormalPanel<StoreRechargeWareItem, IRecha
 		if (configDataStoreInfo.ActivityID > 0)
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(configDataStoreInfo.ActivityID);
-			if (activityInfo != null && activityInfo._0024jCe(PlayerContext.GetCurrServerTime()))
+			if (activityInfo != null && activityInfo._0024vIe(PlayerContext.GetCurrServerTime()))
 			{
-				mtxtActivityStoreTime.text = BattlePassUtil.TimeSpanToString(activityInfo._0024gCe() - PlayerContext.GetCurrServerTime());
+				mtxtActivityStoreTime.text = BattlePassUtil.TimeSpanToString(activityInfo._0024sIe() - PlayerContext.GetCurrServerTime());
 				mgoActivityStoreTime.SetActiveSafely(_1: true);
 			}
 			else

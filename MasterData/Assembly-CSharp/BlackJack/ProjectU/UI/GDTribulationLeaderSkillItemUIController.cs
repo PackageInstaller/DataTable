@@ -45,7 +45,7 @@ public class GDTribulationLeaderSkillItemUIController : UIControllerBase
 			m_stateCtrl.SetToUIStateExtra("None");
 			return;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024PpD(_1);
+		bool flag = GameStaticVar.gamePlayer._0024FUD(_1);
 		if (m_stateCtrl != null)
 		{
 			m_stateCtrl.SetToUIStateExtra(flag ? "Normal" : "Lock");

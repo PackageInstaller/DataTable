@@ -158,8 +158,8 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 				int chiefNextRoundId2 = FengShenGameUtil.GetChiefNextRoundId(m_rightChiefId);
 				ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(chiefNextRoundId);
 				ConfigDataFengShenRoundInfo configDataFengShenRoundInfo2 = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(chiefNextRoundId2);
-				m_isLeftLocked = !GameStaticVar.gamePlayer._0024kkD(configDataFengShenRoundInfo.UnlockConditions, out var );
-				m_isRightLocked = !GameStaticVar.gamePlayer._0024kkD(configDataFengShenRoundInfo2.UnlockConditions, out );
+				m_isLeftLocked = !GameStaticVar.gamePlayer._0024aPD(configDataFengShenRoundInfo.UnlockConditions, out var );
+				m_isRightLocked = !GameStaticVar.gamePlayer._0024aPD(configDataFengShenRoundInfo2.UnlockConditions, out );
 			}
 		}
 	}
@@ -274,7 +274,7 @@ public class FengShenSelectInitHeroUITask(string _1) : UITask(_1)
 	{
 		int characterId = m_confirmCtrl.CharacterId;
 		int chiefNextRoundId = FengShenGameUtil.GetChiefNextRoundId(characterId);
-		if (GameStaticVar.gamePlayer._0024tND(chiefNextRoundId, characterId, out var _2))
+		if (GameStaticVar.gamePlayer._0024jtD(chiefNextRoundId, characterId, out var _2))
 		{
 			FengShenSelectInitHeroNetTask fengShenSelectInitHeroNetTask = new FengShenSelectInitHeroNetTask(chiefNextRoundId, characterId);
 			fengShenSelectInitHeroNetTask.EventOnStop += (Task task) =>

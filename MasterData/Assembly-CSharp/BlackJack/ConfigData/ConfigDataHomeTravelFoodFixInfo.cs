@@ -124,7 +124,7 @@ public sealed class ConfigDataHomeTravelFoodFixInfo : IMessage<ConfigDataHomeTra
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescLoc);
+	public string Desc => ConfigDataUtils._0024MGb(DescLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelFoodFixInfo()

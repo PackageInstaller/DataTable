@@ -1,17 +1,17 @@
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
 
-namespace _0024b;
+namespace _0024B;
 
-internal static class _0024f
+internal static class _0024i
 {
-	public static string _0024DSc(string _1, string _1)
+	public static string _0024ZWc(string _1, string _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
 			return string.Empty;
 		}
-		_0024eSc(_1, out var _, out var _3);
+		_0024axc(_1, out var _, out var _3);
 		switch (_1)
 		{
 		case "CN":
@@ -45,7 +45,7 @@ internal static class _0024f
 		return string.Empty;
 	}
 
-	private static void _0024eSc(string _1, out string _1, out int _1)
+	private static void _0024axc(string _1, out string _1, out int _1)
 	{
 		string[] array = _1.Split(':');
 		if (array.Length != 2)

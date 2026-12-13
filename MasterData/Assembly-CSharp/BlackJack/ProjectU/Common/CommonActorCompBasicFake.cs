@@ -14,176 +14,176 @@ public class CommonActorCompBasicFake : CommonActorCompBase, ICommonActorCompBas
 		_0024Xj = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 	}
 
-	public int _0024QeC()
+	public int _0024MIC()
 	{
 		return _0024Xj.ID;
 	}
 
-	public int _0024fbC()
+	public int _0024bFC()
 	{
 		return 1;
 	}
 
-	public int _0024FbC()
+	public int _0024BFC()
 	{
 		return 0;
 	}
 
-	public ActorSign _0024gbC()
+	public ActorSign _0024cFC()
 	{
 		return _0024Xj.ActorSign;
 	}
 
-	public EthnicType _0024GbC()
+	public EthnicType _0024CFC()
 	{
 		return _0024Xj.Ethnic;
 	}
 
-	public List<CliqueType> _0024hbC()
+	public List<CliqueType> _0024dFC()
 	{
 		return _0024Xj.Clique;
 	}
 
-	public ActorGender _0024HbC()
+	public ActorGender _0024DFC()
 	{
 		return _0024Xj.Gender;
 	}
 
-	public CareerType _0024ibC()
+	public CareerType _0024eFC()
 	{
 		return _0024Xj.Career;
 	}
 
-	public Rarity _0024IbC()
+	public Rarity _0024EFC()
 	{
-		return _0024Xj.GetRarity(_0024FbC());
+		return _0024Xj.GetRarity(_0024BFC());
 	}
 
-	public Rarity _0024reC()
+	public Rarity _0024nIC()
 	{
 		return _0024Xj.Rarity;
 	}
 
-	public int _0024ReC()
+	public int _0024NIC()
 	{
 		return _0024Xj.CharacterShowId;
 	}
 
-	public int _0024seC()
+	public int _0024oIC()
 	{
 		return 0;
 	}
 
-	public int _0024SeC()
+	public int _0024OIC()
 	{
 		return 0;
 	}
 
-	public int _0024teC()
+	public int _0024pIC()
 	{
 		return 0;
 	}
 
-	public int _0024YiC()
+	public int _0024vMC()
 	{
 		return 0;
 	}
 
-	public void _0024ziC()
+	public void _0024VMC()
 	{
 	}
 
-	public void _0024ZiC(int _1)
+	public void _0024wMC(int _1)
 	{
 	}
 
-	public void _0024aIC()
+	public void _0024WMC()
 	{
 	}
 
-	public void _0024bIC(Action _1)
+	public void _0024XMC(Action _1)
 	{
 	}
 
-	public void _0024BIC(Action _1)
+	public void _0024yMC(Action _1)
 	{
 	}
 
-	public void _0024cIC(Action _1)
+	public void _0024YMC(Action _1)
 	{
 	}
 
-	public ConfigDataCharacterBaseInfo _0024CIC()
+	public ConfigDataCharacterBaseInfo _0024zMC()
 	{
 		return null;
 	}
 
-	public ConfigDataCharacterInfo _0024dIC()
+	public ConfigDataCharacterInfo _0024ZMC()
 	{
 		return _0024Xj;
 	}
 
-	private void _0024PIC(ActorSign? _1)
+	private void _0024mnC(ActorSign? _1)
 	{
 	}
 
-	void ICommonActorCompBasic._0024DIC(ActorSign? _1)
+	void ICommonActorCompBasic._0024anC(ActorSign? _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $PIC
-		this._0024PIC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $mnC
+		this._0024mnC(_1);
 	}
 
-	private void _0024qIC(CareerType? _1)
-	{
-	}
-
-	void ICommonActorCompBasic._0024eIC(CareerType? _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qIC
-		this._0024qIC(_1);
-	}
-
-	private void _0024QIC(List<int> _1)
+	private void _0024MnC(CareerType? _1)
 	{
 	}
 
-	void ICommonActorCompBasic._0024EIC(List<int> _1)
+	void ICommonActorCompBasic._0024AnC(CareerType? _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $QIC
-		this._0024QIC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $MnC
+		this._0024MnC(_1);
 	}
 
-	private void _0024rIC(int? _1)
-	{
-	}
-
-	void ICommonActorCompBasic._0024fIC(int? _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rIC
-		this._0024rIC(_1);
-	}
-
-	private void _0024RIC(int _1)
+	private void _0024nnC(List<int> _1)
 	{
 	}
 
-	void ICommonActorCompBasic._0024FIC(int _1)
+	void ICommonActorCompBasic._0024bnC(List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $RIC
-		this._0024RIC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $nnC
+		this._0024nnC(_1);
 	}
 
-	private void _0024sIC(int _1)
+	private void _0024NnC(int? _1)
 	{
 	}
 
-	void ICommonActorCompBasic._0024gIC(int _1)
+	void ICommonActorCompBasic._0024BnC(int? _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sIC
-		this._0024sIC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $NnC
+		this._0024NnC(_1);
 	}
 
-	public void _0024AIC(Action _1)
+	private void _0024onC(int _1)
+	{
+	}
+
+	void ICommonActorCompBasic._0024cnC(int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $onC
+		this._0024onC(_1);
+	}
+
+	private void _0024OnC(int _1)
+	{
+	}
+
+	void ICommonActorCompBasic._0024CnC(int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $OnC
+		this._0024OnC(_1);
+	}
+
+	public void _0024xMC(Action _1)
 	{
 	}
 }

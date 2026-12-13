@@ -86,12 +86,12 @@ public class SpiritLightTrainItemUIController : UnchartedDailyTrainItemUIControl
 		base.UpdateView(_1);
 		ActorSign sign = (_1.groupInfo as SpiritLightGroupInfo).config.Sign;
 		SetPropertyImage(m_propertyImage, sign);
-		m_unlockText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SeaArrestLevelUnlock), _1.openedLevel);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SeaArrestLevelUnlock), _1.openedLevel);
 	}
 
 	protected override string GetLockStateName()
 	{
-		if (GameStaticVar.gamePlayer._0024VdD() < m_info.openedLevel)
+		if (GameStaticVar.gamePlayer._0024uiD() < m_info.openedLevel)
 		{
 			return "LevelLock";
 		}

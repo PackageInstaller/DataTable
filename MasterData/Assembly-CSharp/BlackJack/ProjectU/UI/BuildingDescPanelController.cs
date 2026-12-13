@@ -42,9 +42,9 @@ public class BuildingDescPanelController : UIControllerBase
 		{
 			return;
 		}
-		GameStaticVar.gamePlayer._0024iVD<HomeBuilding>(_1.ID);
+		GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(_1.ID);
 		m_state.SetToUIStateExtra("UnlockCondition");
-		m_tipsText.text = ConfigDataUtils._0024kGb(_1.BuildingLevelFuncDescStrKey);
+		m_tipsText.text = ConfigDataUtils._0024MGb(_1.BuildingLevelFuncDescStrKey);
 		m_descPool.Deactive();
 		foreach (int item in _1.BuildingDescGroupPerLevel)
 		{

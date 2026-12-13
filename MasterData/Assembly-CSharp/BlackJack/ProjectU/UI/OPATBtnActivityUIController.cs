@@ -37,7 +37,7 @@ public class OPATBtnActivityUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024DTD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
 		}
 	}
 
@@ -65,40 +65,40 @@ public class OPATBtnActivityUIController : MonoBehaviour
 
 	public void UpdateInfo(ILBOperationalActivityBase _1)
 	{
-		ActivityInstanceId = _1?._0024DCe() ?? 0;
+		ActivityInstanceId = _1?._0024PIe() ?? 0;
 		RefreshRedPoint();
-		m_title.text = ((_1 != null) ? ConfigDataUtils._0024kGb(_1._0024ECe().TitleStrKey) : m_title.text);
+		m_title.text = ((_1 != null) ? ConfigDataUtils._0024MGb(_1._0024QIe().TitleStrKey) : m_title.text);
 		DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now);
-		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ((_1 != null && _1._0024ECe() != null) ? ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024ECe().PanelParam) : null);
+		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ((_1 != null && _1._0024QIe() != null) ? ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024QIe().PanelParam) : null);
 		bool flag = configDataOperationalPanelParam != null && configDataOperationalPanelParam.TimeShow == OperationalTimeShowType.OperationalTimeShowType_Show;
 		if (flag)
 		{
-			TimeSpan timeSpan = _1._0024GCe() - dateTime;
+			TimeSpan timeSpan = _1._0024SIe() - dateTime;
 			if (timeSpan.Days > 0)
 			{
-				m_time.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToStringJustDay(timeSpan));
+				m_time.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToStringJustDay(timeSpan));
 			}
 			else
 			{
-				m_time.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToString2(timeSpan));
+				m_time.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToString2(timeSpan));
 			}
 		}
 		m_time.SetActiveSafely(flag);
-		if (GMManager.Instance.IsOpen && m_activityIdText != null && _1 != null && _1._0024ECe() != null)
+		if (GMManager.Instance.IsOpen && m_activityIdText != null && _1 != null && _1._0024QIe() != null)
 		{
-			m_activityIdText.text = _1._0024ECe().ID.ToString();
+			m_activityIdText.text = _1._0024QIe().ID.ToString();
 		}
 	}
 
 	public void RefreshRedPoint()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024DTD(ActivityInstanceId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId);
 		m_redMark.SetActiveSafely(OperateActivityUIUtil.HaveRedPoint(iLBOperationalActivityBase));
 	}
 
 	public void UpdateSelect(ILBOperationalActivityBase _1)
 	{
-		bool flag = _1 != null && _1._0024DCe() == ActivityInstanceId;
+		bool flag = _1 != null && _1._0024PIe() == ActivityInstanceId;
 		int num = transform.GetSiblingIndex() % 2;
 		string text = ((num == 0) ? "Select1" : "Select2");
 		string text2 = ((num == 0) ? "Unselect1" : "Unselect2");

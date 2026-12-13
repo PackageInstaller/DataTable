@@ -46,7 +46,7 @@ public class SoulAbyssNewHardFirstHalfAchievementItemUIController : UIController
 		bool flag = _1.FirstHalfAchievementIds.Contains(_1);
 		m_stateCtrl.SetToUIStateExtra(flag ? "Completed" : "Normal");
 		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataBattleAchievementInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataBattleAchievementInfo.NameStrKey);
 		m_descText.SetTextSafely(configDataBattleAchievementInfo.Desc);
 	}
 

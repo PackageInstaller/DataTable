@@ -69,7 +69,7 @@ public class SoulFilterItemSimpleCtrl : UIControllerBase, IPointerClickHandler, 
 	public void Show(WeaponInfo _1, ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
 	{
 		Cfg = _1;
-		m_nameTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_nameTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_imgItem.sprite = AssetUtility.GetAsset<Sprite>(_1.Icon);
 		m_iCount = GetItemCount(_1);
 		m_countTxt.text = m_iCount.ToString();

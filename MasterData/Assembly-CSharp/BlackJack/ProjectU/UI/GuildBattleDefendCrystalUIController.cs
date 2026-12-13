@@ -30,7 +30,7 @@ public class GuildBattleDefendCrystalUIController : UIControllerBase
 			m_yellowHpImage.SetActiveSafely(_1: false);
 			return;
 		}
-		float num2 = (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCrystalHpRecoverPercent) * 1f / 10000f;
+		float num2 = (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCrystalHpRecoverPercent) * 1f / 10000f;
 		m_blueHpImage.fillAmount = num2;
 		float num3 = (float)num * 1f / 10000f;
 		m_yellowHpImage.fillAmount = num3;
@@ -41,7 +41,7 @@ public class GuildBattleDefendCrystalUIController : UIControllerBase
 
 	public void SetUnknown()
 	{
-		float fillAmount = (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCrystalHpRecoverPercent) * 1f / 10000f;
+		float fillAmount = (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCrystalHpRecoverPercent) * 1f / 10000f;
 		m_hpText.text = "? ? ?";
 		m_blueHpImage.fillAmount = fillAmount;
 		m_blueHpImage.SetActiveSafely(_1: true);

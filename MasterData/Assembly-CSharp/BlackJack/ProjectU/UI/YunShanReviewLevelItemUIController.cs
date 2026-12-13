@@ -35,7 +35,7 @@ public class YunShanReviewLevelItemUIController : UIControllerBase
 		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(_1);
 		int num = _1.IndexOf(_1);
 		m_titleNameText.text = $"{_1 + 1}-{num + 1}";
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataYunShanEventInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataYunShanEventInfo.NameStrKey);
 	}
 
 	private void OnReviewButtonClick()

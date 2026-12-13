@@ -293,7 +293,7 @@ public sealed class ConfigDataCharacterBaseInfo : IMessage<ConfigDataCharacterBa
 		}
 	}
 
-	public string SearchKey => ConfigDataUtils._0024kGb(SearchKeyStrKey);
+	public string SearchKey => ConfigDataUtils._0024MGb(SearchKeyStrKey);
 
 	public ConfigDataCharacterEquipEnhanceInfo GetEquipEnhanceInfo(CharacterEquipType _1, int _1)
 	{

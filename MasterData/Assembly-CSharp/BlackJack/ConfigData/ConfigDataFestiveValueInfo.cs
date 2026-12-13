@@ -171,7 +171,7 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitletrKey
@@ -186,7 +186,7 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 		}
 	}
 
-	public string PageTitle => ConfigDataUtils._0024kGb(TitletrKey);
+	public string PageTitle => ConfigDataUtils._0024MGb(TitletrKey);
 
 	public static void Init(ConfigDataFestiveValueInfo _1)
 	{

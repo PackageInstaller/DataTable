@@ -128,11 +128,11 @@ public class DelegateActorSelectUIController : UIControllerBase
 			return;
 		}
 		List<int> list = new List<int>(m_memberIdList) { leaderId };
-		int num = GameStaticVar.gamePlayer._0024AlD(m_missionConfig, list);
+		int num = GameStaticVar.gamePlayer._0024QqD(m_missionConfig, list);
 		foreach (int item in list)
 		{
 			ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(item);
-			int num2 = GameStaticVar.gamePlayer._0024MOd(configDataCharacterBaseInfo.FragmentItem_ID, ItemType.ItemType_CharacterFragment);
+			int num2 = GameStaticVar.gamePlayer._0024Qtd(configDataCharacterBaseInfo.FragmentItem_ID, ItemType.ItemType_CharacterFragment);
 			if (num > 0 && num2 + num > 180)
 			{
 				MessageBox.Show(StringTableId.StringTableId_DelegateFragmentOverstepTip, DoDispatch, null);
@@ -218,7 +218,7 @@ public class DelegateActorSelectUIController : UIControllerBase
 		{
 			actionOnOnSelectChange(m_leaderId, m_memberIdList);
 		}
-		m_canShare = GameStaticVar.gamePlayer._0024OKD(_1, out var _);
+		m_canShare = GameStaticVar.gamePlayer._0024EqD(_1, out var _);
 		m_shareToggle.SetActiveSafely(m_canShare && m_missionConfig.Type != DelegateType.DelegateType_Assist);
 		m_progressBarCtrl.UpdateView();
 	}
@@ -258,7 +258,7 @@ public class DelegateActorSelectUIController : UIControllerBase
 		{
 			m_dispatchBtnStateCtrl.SetToUIStateExtra("Grey");
 		}
-		if (DelegateUIUtility.GetStashMissionSlotCount() > 0 && DelegateUIUtility.GetProcessingMissionCount(_1: true) >= GameStaticVar.gamePlayer._0024EKD() && m_missionConfig != null && !DelegateUIUtility.IsMissionAssist(m_missionConfig))
+		if (DelegateUIUtility.GetStashMissionSlotCount() > 0 && DelegateUIUtility.GetProcessingMissionCount(_1: true) >= GameStaticVar.gamePlayer._0024UPD() && m_missionConfig != null && !DelegateUIUtility.IsMissionAssist(m_missionConfig))
 		{
 			m_dispatchBtnStateCtrl2.SetToUIStateExtra("Join");
 		}

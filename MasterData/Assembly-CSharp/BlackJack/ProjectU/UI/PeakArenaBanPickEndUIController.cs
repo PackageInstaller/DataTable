@@ -118,7 +118,7 @@ public class PeakArenaBanPickEndUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		bool flag = currentProcess.m_redPlayer.playerId != text;
 		bool flag2 = currentProcess.firstHandPlayer == PeakArenaPlayerType.Blue;

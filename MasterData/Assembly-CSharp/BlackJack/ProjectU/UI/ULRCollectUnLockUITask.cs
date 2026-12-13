@@ -164,7 +164,7 @@ public class ULRCollectUnLockUITask(string _1) : UITask(typeof(ULRCollectUnLockU
 		{
 			m_boxInfo = uIIntentCustom.GetClassParam<ULRBoxInfo>("ULRBoxInfo");
 			EventOnClose = uIIntentCustom.GetClassParam<Action>("ActionOnClose");
-			m_confBoxOther = m_boxInfo._0024QMb();
+			m_confBoxOther = m_boxInfo._0024uMb();
 			uIIntentCustom.SetParam("ActionOnClose", null);
 		}
 	}

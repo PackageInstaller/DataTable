@@ -14,16 +14,16 @@ public class ActorBufSignChange : ActorBufBase
 		_0024fj = (ActorSign)_1.FuncParams.get_Item(0);
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		m_owner._0024rab(m_owner._0024EbC(), _0024fj);
+		base._0024IkC(_1);
+		m_owner._0024Sab(m_owner._0024AFC(), _0024fj);
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
-		ActorSign value = m_owner._0024gbC();
-		m_owner._0024rab(m_owner._0024EbC(), value);
-		base._0024pFC();
+		ActorSign value = m_owner._0024cFC();
+		m_owner._0024Sab(m_owner._0024AFC(), value);
+		base._0024LkC();
 	}
 }

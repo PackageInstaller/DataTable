@@ -68,13 +68,13 @@ internal class GuildResearchNodeInfo
 			return;
 		}
 		m_nodeId = m_configDataInfo.ID;
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024HSd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
 		{
 			return;
 		}
-		IGuild guild = projectUPlayerContext.GamePlayer._0024HSd();
-		m_guildTalentStatusInfo = guild._0024Axc(m_nodeId);
-		m_isRecommend = guild._0024Bxc() == m_nodeId;
+		IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
+		m_guildTalentStatusInfo = guild._0024WbC(m_nodeId);
+		m_isRecommend = guild._0024XbC() == m_nodeId;
 		if (guild.CheckTalentLevelFull(m_nodeId))
 		{
 			m_statusType = GuildResearchSkillTreeItemStateType.FullLevel;

@@ -9,12 +9,12 @@ public abstract class ActorBufAttachBuf : ActorBufAttachBuf2Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		switch (_0024PFC())
+		switch (_0024mkC())
 		{
 		case 0:
-			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner, _0024qFC());
+			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner, _0024MkC());
 			return;
 		case 2:
 			if (m_srcActorChar != null)
@@ -24,30 +24,30 @@ public abstract class ActorBufAttachBuf : ActorBufAttachBuf2Targets
 			}
 			break;
 		}
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024qFC(), _0024QFC());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024MkC(), _0024nkC());
 	}
 
-	protected virtual int _0024PFC()
+	protected virtual int _0024mkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected virtual int _0024qFC()
+	protected virtual int _0024MkC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected virtual int _0024QFC()
+	protected virtual int _0024nkC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

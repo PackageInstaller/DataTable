@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class RectificationFuncParamContainer : IRectificationFuncParamContainer
 {
-	private List<IRectificationFuncParamProvider> _0024bLb = new List<IRectificationFuncParamProvider>();
+	private List<IRectificationFuncParamProvider> _0024Bob = new List<IRectificationFuncParamProvider>();
 
-	public void _0024hkD(IRectificationFuncParamProvider _1)
+	public void _0024xpD(IRectificationFuncParamProvider _1)
 	{
-		if (!_0024bLb.Contains(_1))
+		if (!_0024Bob.Contains(_1))
 		{
-			_0024bLb.Add(_1);
+			_0024Bob.Add(_1);
 		}
 	}
 
-	public int _0024HkD(RectificationFunctionType _1, int _1 = 0, int _1 = 0)
+	public int _0024XpD(RectificationFunctionType _1, int _1 = 0, int _1 = 0)
 	{
 		switch (_1)
 		{
@@ -27,7 +27,7 @@ public class RectificationFuncParamContainer : IRectificationFuncParamContainer
 		case RectificationFunctionType.UnlockOneClickPlant:
 		case RectificationFunctionType.UnlockOneClickGainPlant:
 		case RectificationFunctionType.AddEnergyBoxLimit:
-			return _0024zBc(_1);
+			return _0024Yec(_1);
 		case RectificationFunctionType.AddCurrencyDailyLimit:
 		case RectificationFunctionType.AddItemDailyLimit:
 		case RectificationFunctionType.AddBagItemCountLimit:
@@ -35,23 +35,23 @@ public class RectificationFuncParamContainer : IRectificationFuncParamContainer
 		case RectificationFunctionType.AddFoodConversionQuantity:
 		case RectificationFunctionType.AddTravelResourcesQuantity:
 		case RectificationFunctionType.AddTravelCharacterSpecialResourcesQuantity:
-			return _0024ZBc(_1, _1);
+			return _0024zec(_1, _1);
 		case RectificationFunctionType.AddLimitedResourcesQuantity:
-			return _0024acc(_1, _1, _1);
+			return _0024Zec(_1, _1, _1);
 		default:
 			return 0;
 		}
 	}
 
-	public void _0024YBc()
+	public void _0024yec()
 	{
-		_0024bLb.Clear();
+		_0024Bob.Clear();
 	}
 
-	private int _0024zBc(RectificationFunctionType _1)
+	private int _0024Yec(RectificationFunctionType _1)
 	{
 		int num = 0;
-		foreach (IRectificationFuncParamProvider item in _0024bLb)
+		foreach (IRectificationFuncParamProvider item in _0024Bob)
 		{
 			foreach (RectificationParam rectificationParam in item.GetRectificationParams())
 			{
@@ -64,10 +64,10 @@ public class RectificationFuncParamContainer : IRectificationFuncParamContainer
 		return num;
 	}
 
-	private int _0024ZBc(RectificationFunctionType _1, int _1)
+	private int _0024zec(RectificationFunctionType _1, int _1)
 	{
 		int num = 0;
-		foreach (IRectificationFuncParamProvider item in _0024bLb)
+		foreach (IRectificationFuncParamProvider item in _0024Bob)
 		{
 			foreach (RectificationParam rectificationParam in item.GetRectificationParams())
 			{
@@ -80,10 +80,10 @@ public class RectificationFuncParamContainer : IRectificationFuncParamContainer
 		return num;
 	}
 
-	private int _0024acc(RectificationFunctionType _1, int _1, int _1)
+	private int _0024Zec(RectificationFunctionType _1, int _1, int _1)
 	{
 		int num = 0;
-		foreach (IRectificationFuncParamProvider item in _0024bLb)
+		foreach (IRectificationFuncParamProvider item in _0024Bob)
 		{
 			foreach (RectificationParam rectificationParam in item.GetRectificationParams())
 			{

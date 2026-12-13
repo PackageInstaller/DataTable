@@ -91,7 +91,7 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public void MilestoneMaxSelectCardCountSet(int _1)
 	{

@@ -8,33 +8,33 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterInfo
 {
 	[CompilerGenerated]
-	private int _0024aCA;
-
-	[CompilerGenerated]
-	private int _0024ACA;
-
-	[CompilerGenerated]
-	private int _0024bCA;
-
-	[CompilerGenerated]
-	private int _0024BCA;
-
-	[CompilerGenerated]
-	private int _0024cCA;
-
-	[CompilerGenerated]
-	private int _0024CCA;
-
-	[CompilerGenerated]
 	private int _0024dCA;
 
 	[CompilerGenerated]
 	private int _0024DCA;
 
+	[CompilerGenerated]
+	private int _0024eCA;
+
+	[CompilerGenerated]
+	private int _0024ECA;
+
+	[CompilerGenerated]
+	private int _0024fCA;
+
+	[CompilerGenerated]
+	private int _0024FCA;
+
+	[CompilerGenerated]
+	private int _0024gCA;
+
+	[CompilerGenerated]
+	private int _0024GCA;
+
 	public HashSet<int> OwnedSkin = new HashSet<int>();
 
 	[CompilerGenerated]
-	private int _0024eCA;
+	private int _0024hCA;
 
 	public HashSet<int> OwnedSkillEffect = new HashSet<int>();
 
@@ -47,7 +47,7 @@ public class CharacterInfo
 	public Dictionary<CharacterEquipType, CharacterEquipInfo> EquipInfos = new Dictionary<CharacterEquipType, CharacterEquipInfo>();
 
 	[CompilerGenerated]
-	private WeaponInfo _0024ECA;
+	private WeaponInfo _0024HCA;
 
 	public CharacterInnerPowerInfo InnerPowerInfo = new CharacterInnerPowerInfo();
 
@@ -56,114 +56,30 @@ public class CharacterInfo
 	public CharacterDivineWeaponInfo m_divineWeaponInfo = new CharacterDivineWeaponInfo();
 
 	[CompilerGenerated]
-	private CharacterGodDemonRefInfo _0024fCA;
+	private CharacterGodDemonRefInfo _0024iCA;
 
 	[CompilerGenerated]
-	private int _0024FCA;
+	private int _0024ICA;
 
 	public List<CharacterFetterInfo> m_fetterInfos = new List<CharacterFetterInfo>();
 
 	public CharacterStarCrystalInfo m_starCrystalInfo = new CharacterStarCrystalInfo();
 
 	[CompilerGenerated]
-	private int _0024gCA;
+	private int _0024jCA;
 
 	[CompilerGenerated]
-	private int _0024GCA;
+	private int _0024JCA;
 
 	[CompilerGenerated]
-	private ConfigDataCharacterInfo _0024hCA;
+	private ConfigDataCharacterInfo _0024kCA;
 
 	[CompilerGenerated]
-	private ConfigDataCharacterBaseInfo _0024HCA;
+	private ConfigDataCharacterBaseInfo _0024KCA;
 
-	public int TalentSkillId => _0024lgb(CharId, Star);
+	public int TalentSkillId => _0024Ngb(CharId, Star);
 
 	public int CharId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024aCA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024aCA = value;
-		}
-	}
-
-	public int Star
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024ACA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024ACA = value;
-		}
-	}
-
-	public int Level
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024bCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024bCA = value;
-		}
-	}
-
-	public int Exp
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024BCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024BCA = value;
-		}
-	}
-
-	public int OugiSkillId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024cCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024cCA = value;
-		}
-	}
-
-	public int BattlePower
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024CCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024CCA = value;
-		}
-	}
-
-	public int CurrentKillEffectId
 	{
 		[CompilerGenerated]
 		get
@@ -171,13 +87,13 @@ public class CharacterInfo
 			return _0024dCA;
 		}
 		[CompilerGenerated]
-		set
+		private set
 		{
 			_0024dCA = value;
 		}
 	}
 
-	public int CurrentSkin
+	public int Star
 	{
 		[CompilerGenerated]
 		get
@@ -191,7 +107,7 @@ public class CharacterInfo
 		}
 	}
 
-	public int CurrentSkillEffectId
+	public int Level
 	{
 		[CompilerGenerated]
 		get
@@ -205,7 +121,7 @@ public class CharacterInfo
 		}
 	}
 
-	public WeaponInfo Weapon
+	public int Exp
 	{
 		[CompilerGenerated]
 		get
@@ -219,7 +135,7 @@ public class CharacterInfo
 		}
 	}
 
-	public CharacterGodDemonRefInfo GodDemonInfo
+	public int OugiSkillId
 	{
 		[CompilerGenerated]
 		get
@@ -233,7 +149,7 @@ public class CharacterInfo
 		}
 	}
 
-	public int PVPBloodTitleId
+	public int BattlePower
 	{
 		[CompilerGenerated]
 		get
@@ -247,7 +163,7 @@ public class CharacterInfo
 		}
 	}
 
-	public int TopLevelFixPropGroupIdRT
+	public int CurrentKillEffectId
 	{
 		[CompilerGenerated]
 		get
@@ -261,7 +177,7 @@ public class CharacterInfo
 		}
 	}
 
-	public int SouShenCostPropsFixRT
+	public int CurrentSkin
 	{
 		[CompilerGenerated]
 		get
@@ -275,7 +191,7 @@ public class CharacterInfo
 		}
 	}
 
-	public ConfigDataCharacterInfo CharacterData
+	public int CurrentSkillEffectId
 	{
 		[CompilerGenerated]
 		get
@@ -289,7 +205,7 @@ public class CharacterInfo
 		}
 	}
 
-	public ConfigDataCharacterBaseInfo CharBaseConfig
+	public WeaponInfo Weapon
 	{
 		[CompilerGenerated]
 		get
@@ -300,6 +216,90 @@ public class CharacterInfo
 		set
 		{
 			_0024HCA = value;
+		}
+	}
+
+	public CharacterGodDemonRefInfo GodDemonInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024iCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024iCA = value;
+		}
+	}
+
+	public int PVPBloodTitleId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ICA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ICA = value;
+		}
+	}
+
+	public int TopLevelFixPropGroupIdRT
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024jCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024jCA = value;
+		}
+	}
+
+	public int SouShenCostPropsFixRT
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024JCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024JCA = value;
+		}
+	}
+
+	public ConfigDataCharacterInfo CharacterData
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024kCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024kCA = value;
+		}
+	}
+
+	public ConfigDataCharacterBaseInfo CharBaseConfig
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024KCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024KCA = value;
 		}
 	}
 
@@ -319,9 +319,9 @@ public class CharacterInfo
 		PVPBloodTitleId = 0;
 	}
 
-	public void _0024hgb()
+	public void _0024Jgb()
 	{
-		CharacterInfo characterInfo = _0024Igb(CharId);
+		CharacterInfo characterInfo = _0024lgb(CharId);
 		Level = characterInfo.Level;
 		Exp = characterInfo.Exp;
 		Star = characterInfo.Star;
@@ -340,7 +340,7 @@ public class CharacterInfo
 		PVPBloodTitleId = characterInfo.PVPBloodTitleId;
 	}
 
-	public bool _0024Hgb()
+	public bool _0024kgb()
 	{
 		if (CharacterData == null)
 		{
@@ -353,7 +353,7 @@ public class CharacterInfo
 		return true;
 	}
 
-	public CharacterInfo _0024igb()
+	public CharacterInfo _0024Kgb()
 	{
 		CharacterInfo characterInfo = new CharacterInfo(CharBaseConfig.ID);
 		characterInfo.CharId = CharId;
@@ -366,7 +366,7 @@ public class CharacterInfo
 		characterInfo.Exp = Exp;
 		foreach (CharacterFetterInfo fetterInfo in m_fetterInfos)
 		{
-			characterInfo.m_fetterInfos.Add(fetterInfo._0024qgb());
+			characterInfo.m_fetterInfos.Add(fetterInfo._0024Sgb());
 		}
 		characterInfo.Weapon = Weapon.Copy();
 		characterInfo.BattlePower = BattlePower;
@@ -374,9 +374,9 @@ public class CharacterInfo
 		characterInfo.CurrentSkin = CurrentSkin;
 		foreach (KeyValuePair<CharacterEquipType, CharacterEquipInfo> equipInfo in EquipInfos)
 		{
-			characterInfo.EquipInfos.set_Item(equipInfo.Key, equipInfo.Value._0024Ngb());
+			characterInfo.EquipInfos.set_Item(equipInfo.Key, equipInfo.Value._0024qgb());
 		}
-		characterInfo.m_listStarInfo = m_listStarInfo._0024Qgb();
+		characterInfo.m_listStarInfo = m_listStarInfo._0024tgb();
 		foreach (int item in OwnedSkin)
 		{
 			characterInfo.OwnedSkin.Add(item);
@@ -386,16 +386,16 @@ public class CharacterInfo
 		{
 			characterInfo.OwnedSkillEffect.Add(item2);
 		}
-		characterInfo.InnerPowerInfo = InnerPowerInfo._0024Wgb();
+		characterInfo.InnerPowerInfo = InnerPowerInfo._0024zgb();
 		characterInfo.m_divineWeaponInfo = m_divineWeaponInfo.Copy();
-		characterInfo.m_starCrystalInfo = m_starCrystalInfo._0024Xgb();
+		characterInfo.m_starCrystalInfo = m_starCrystalInfo._0024aGb();
 		if (GodDemonInfo == null)
 		{
 			characterInfo.GodDemonInfo = new CharacterGodDemonRefInfo();
 		}
 		else
 		{
-			characterInfo.GodDemonInfo = GodDemonInfo._0024Zgb();
+			characterInfo.GodDemonInfo = GodDemonInfo._0024cGb();
 		}
 		characterInfo.TopLevelFixPropGroupIdRT = TopLevelFixPropGroupIdRT;
 		characterInfo.SouShenCostPropsFixRT = SouShenCostPropsFixRT;
@@ -403,7 +403,7 @@ public class CharacterInfo
 		return characterInfo;
 	}
 
-	public static CharacterInfo _0024Igb(int _1)
+	public static CharacterInfo _0024lgb(int _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
@@ -464,7 +464,7 @@ public class CharacterInfo
 		return characterInfo;
 	}
 
-	public static CharacterInfo _0024jgb(int _1)
+	public static CharacterInfo _0024Lgb(int _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
@@ -479,18 +479,18 @@ public class CharacterInfo
 		characterInfo.CurrentSkin = configDataCharacterInfo.CharacterShowId;
 		characterInfo.SelectedActiveSkillIds.AddRange(configDataCharacterInfo.InitSkillIdList);
 		characterInfo.SelectedPassiveSkillIds.AddRange(configDataCharacterInfo.InitPassiveSkillIdList);
-		characterInfo.InnerPowerInfo = CharacterInnerPowerInfo._0024Ugb(_1);
+		characterInfo.InnerPowerInfo = CharacterInnerPowerInfo._0024xgb(_1);
 		characterInfo.Weapon = WeaponInfo.BuildMaxed(_1);
 		foreach (KeyValuePair<CharacterEquipType, ConfigDataCharacterEquipInfo> equipType2Info in configDataCharacterBaseInfo.EquipType2Infos)
 		{
-			characterInfo.EquipInfos.set_Item(equipType2Info.Key, CharacterEquipInfo._0024Mgb(_1, equipType2Info.Key));
+			characterInfo.EquipInfos.set_Item(equipType2Info.Key, CharacterEquipInfo._0024pgb(_1, equipType2Info.Key));
 		}
 		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(_1);
 		if (configDataCharacterStargazingInfo != null)
 		{
 			foreach (int item in configDataCharacterStargazingInfo.StepKey)
 			{
-				characterInfo.m_listStarInfo.StargazingInfos.Add(CharacterStargazingStepInfo._0024Ogb(item));
+				characterInfo.m_listStarInfo.StargazingInfos.Add(CharacterStargazingStepInfo._0024rgb(item));
 			}
 		}
 		characterInfo.m_divineWeaponInfo = CharacterDivineWeaponInfo.BuildMaxed(configDataCharacterBaseInfo.Weapon.DivineWeaponInfo);
@@ -513,7 +513,7 @@ public class CharacterInfo
 		return characterInfo;
 	}
 
-	public static CharacterInfo _0024Jgb(int _1, int _1)
+	public static CharacterInfo _0024mgb(int _1, int _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
@@ -537,7 +537,7 @@ public class CharacterInfo
 		return characterInfo;
 	}
 
-	public static CharacterInfo _0024kgb(int _1, int _1, bool _1 = false)
+	public static CharacterInfo _0024Mgb(int _1, int _1, bool _1 = false)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		if (configDataCharacterInfo == null)
@@ -554,13 +554,13 @@ public class CharacterInfo
 		characterInfo.InnerPowerInfo = new CharacterInnerPowerInfo();
 		if (_1)
 		{
-			characterInfo.InnerPowerInfo._0024wgb();
+			characterInfo.InnerPowerInfo._0024Ygb();
 		}
 		characterInfo.Weapon = new WeaponInfo(_1, _1: true);
 		return characterInfo;
 	}
 
-	public static CharacterInfo _0024Kgb(CharInstanceInfo _1)
+	public static CharacterInfo _0024ngb(CharInstanceInfo _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_charId);
 		if (configDataCharacterInfo == null)
@@ -580,38 +580,38 @@ public class CharacterInfo
 		charInfo.ReInforceIds.AddRange(_1.m_reinforceIds);
 		foreach (CharacterEquipInstanceInfo equip in _1.m_equips)
 		{
-			charInfo.EquipInfos.Add(equip.m_equipType, CharacterEquipInfo._0024ngb(equip));
+			charInfo.EquipInfos.Add(equip.m_equipType, CharacterEquipInfo._0024Pgb(equip));
 		}
 		charInfo.Weapon = WeaponInfo.BuildFromInstance(_1.m_weapon);
-		charInfo.InnerPowerInfo = CharacterInnerPowerInfo._0024vgb(_1.m_innerPowerInfo);
-		charInfo.m_listStarInfo = CharacterListStarInfo._0024rgb(_1.m_stargazingInfos, _1.m_bigStarStepInfos, _1.m_selectBigStarStepId);
+		charInfo.InnerPowerInfo = CharacterInnerPowerInfo._0024Xgb(_1.m_innerPowerInfo);
+		charInfo.m_listStarInfo = CharacterListStarInfo._0024Tgb(_1.m_stargazingInfos, _1.m_bigStarStepInfos, _1.m_selectBigStarStepId);
 		_1.m_fettersInfos.ForEach((CharacterFetterInfo characterFetterInfo) =>
 		{
-			charInfo.m_fetterInfos.Add(characterFetterInfo._0024qgb());
+			charInfo.m_fetterInfos.Add(characterFetterInfo._0024Sgb());
 		});
-		charInfo.m_starCrystalInfo = CharacterStarCrystalInfo._0024ygb(_1.m_starCrystalInfo);
+		charInfo.m_starCrystalInfo = CharacterStarCrystalInfo._0024AGb(_1.m_starCrystalInfo);
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInfo.ID);
 		if (configDataCharacterBaseInfo != null)
 		{
 			ConfigDataDivineWeaponInfo divineWeaponInfo = configDataCharacterBaseInfo.Weapon.DivineWeaponInfo;
 			charInfo.m_divineWeaponInfo = CharacterDivineWeaponInfo.BuildFromInstance(divineWeaponInfo, _1.m_divineWeaponUnitInfo);
 		}
-		charInfo.GodDemonInfo = CharacterGodDemonRefInfo._0024zgb(_1.GodDemonInfo);
+		charInfo.GodDemonInfo = CharacterGodDemonRefInfo._0024BGb(_1.GodDemonInfo);
 		charInfo.PVPBloodTitleId = _1.PVPBloodTitleId;
 		return charInfo;
 	}
 
-	public static int _0024lgb(int _1, int _1)
+	public static int _0024Ngb(int _1, int _1)
 	{
 		if (_1 < 1)
 		{
-			DebugUtility._0024Pdb("star count less than one");
+			DebugUtility._0024rdb("star count less than one");
 			return 0;
 		}
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		if (configDataCharacterInfo == null)
 		{
-			DebugUtility._0024Pdb("cant find character info by id:{0}", _1);
+			DebugUtility._0024rdb("cant find character info by id:{0}", _1);
 			return 0;
 		}
 		if (configDataCharacterInfo.StarSkillIdList.Count <= 0)
@@ -625,7 +625,7 @@ public class CharacterInfo
 		return configDataCharacterInfo.StarSkillIdList.get_Item(_1 - 1);
 	}
 
-	public CharacterEquipInfo _0024Lgb(CharacterEquipType _1)
+	public CharacterEquipInfo _0024ogb(CharacterEquipType _1)
 	{
 		if (EquipInfos.ContainsKey(_1))
 		{

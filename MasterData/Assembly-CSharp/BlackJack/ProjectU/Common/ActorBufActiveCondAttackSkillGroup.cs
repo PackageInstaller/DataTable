@@ -12,12 +12,12 @@ public class ActorBufActiveCondAttackSkillGroup : ActorBufActiveCondWithActionCt
 		_0024Qg = (SkillGroup)_1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
-		return _0024tj().CurrentContextSkill?._0024SCA(_0024Qg) ?? false;
+		return _0024tj().CurrentContextSkill?._0024qCA(_0024Qg) ?? false;
 	}
 }

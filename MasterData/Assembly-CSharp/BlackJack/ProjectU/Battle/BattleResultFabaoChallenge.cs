@@ -16,8 +16,8 @@ public class BattleResultFabaoChallenge : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelDifficulty = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_levelNumber = GameStaticVar.gamePlayer._0024Gfd(1);
+		m_levelDifficulty = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelNumber = GameStaticVar.gamePlayer._0024IJd(1);
 	}
 
 	protected override void OnStartResult()

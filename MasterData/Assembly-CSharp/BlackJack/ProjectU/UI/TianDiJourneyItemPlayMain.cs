@@ -23,14 +23,14 @@ public class TianDiJourneyItemPlayMain : TianDiJourneyUIDetailItemBase
 		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_GamePlay_Main)
 		{
 			ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_1.KeyId);
-			m_titleTxt.text = string.Format(ConfigDataUtils._0024kGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024kGb(configDataWayPointChapterInfo.NameStrKey));
-			m_nameTxt.text = ConfigDataUtils._0024kGb(configDataWayPointChapterInfo.DescStrKey);
+			m_titleTxt.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataWayPointChapterInfo.NameStrKey));
+			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataWayPointChapterInfo.DescStrKey);
 		}
 		else if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_SouShen_MainEvent)
 		{
 			ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1.KeyId);
-			m_titleTxt.text = ConfigDataUtils._0024kGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
-			m_nameTxt.text = ConfigDataUtils._0024kGb(configDataSouShenExploreEventInfo.NameStrKey);
+			m_titleTxt.text = ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataSouShenExploreEventInfo.NameStrKey);
 		}
 	}
 }

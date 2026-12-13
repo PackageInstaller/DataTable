@@ -9,13 +9,13 @@ public class ActorBufActiveCondStandOnAir : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
 		if (battleActorChar != null)
 		{
-			BattleGrid battleGrid = battleActorChar._0024WbC();
-			if (battleGrid._0024FH(MoveType.MoveType_Fly) && !battleGrid._0024FH(MoveType.MoveType_Walk))
+			BattleGrid battleGrid = battleActorChar._0024SFC();
+			if (battleGrid._0024gH(MoveType.MoveType_Fly) && !battleGrid._0024gH(MoveType.MoveType_Walk))
 			{
 				return true;
 			}

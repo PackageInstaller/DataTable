@@ -12,7 +12,7 @@ public static class ConfigDataGuildBattleMatchGroupInfoReflection
 
 	static ConfigDataGuildBattleMatchGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CilDb25maWdEYXRhR3VpbGRCYXR0bGVNYXRjaEdyb3VwSW5mby5wcm90bxIU\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iMQojQ29uZmlnRGF0YUd1aWxkQmF0dGxl\n            TWF0Y2hHcm91cEluZm8SCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CilDb25maWdEYXRhR3VpbGRCYXR0bGVNYXRjaEdyb3VwSW5mby5wcm90bxIU\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\r\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iMQojQ29uZmlnRGF0YUd1aWxkQmF0dGxl\r\n            TWF0Y2hHcm91cEluZm8SCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

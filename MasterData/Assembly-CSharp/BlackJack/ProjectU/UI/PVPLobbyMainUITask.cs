@@ -292,7 +292,7 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PVPLobbyJoinPrivateRoomTip);
 			return;
 		}
-		new PVPLobbyRoomJoinReqNetTask(_1, pVPLobbyRoomBaseInfo._0024lkb()).Send((PVPLobbyRoomJoinReqNetTask pVPLobbyRoomJoinReqNetTask) =>
+		new PVPLobbyRoomJoinReqNetTask(_1, pVPLobbyRoomBaseInfo._0024Okb()).Send((PVPLobbyRoomJoinReqNetTask pVPLobbyRoomJoinReqNetTask) =>
 		{
 			if (pVPLobbyRoomJoinReqNetTask.Result != 0)
 			{
@@ -332,13 +332,13 @@ public class PVPLobbyMainUITask(string _1) : UITask(typeof(PVPLobbyMainUITask).N
 		m_curShowRoomList.Clear();
 		foreach (PVPLobbyRoomBaseInfo roomInfo in m_roomInfoList)
 		{
-			if (!roomInfo._0024Jkb())
+			if (!roomInfo._0024nkb())
 			{
-				if (m_roomFilteSet.Contains(RoomFilteType.ZhuLu) && (roomInfo._0024lkb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal || roomInfo._0024lkb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic))
+				if (m_roomFilteSet.Contains(RoomFilteType.ZhuLu) && (roomInfo._0024Okb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal || roomInfo._0024Okb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic))
 				{
 					m_curShowRoomList.Add(roomInfo);
 				}
-				else if (m_roomFilteSet.Contains(RoomFilteType.QunXiong) && roomInfo._0024lkb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
+				else if (m_roomFilteSet.Contains(RoomFilteType.QunXiong) && roomInfo._0024Okb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
 				{
 					m_curShowRoomList.Add(roomInfo);
 				}

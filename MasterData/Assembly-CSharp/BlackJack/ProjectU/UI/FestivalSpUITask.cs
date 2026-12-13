@@ -183,7 +183,7 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<FestivalSpSceneController>(m_unitySceneLayer.gameObject);
 				m_sceneCtrl.Init(m_unitySceneLayer);
 			}
-			Singleton<EventManager>.Instance._0024MNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
 			UpdateTitlePos(0f);
 		}
 	}
@@ -195,7 +195,7 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 		{
 			m_mainCtrl.EventFunType -= MainCtrlOnEventFunType;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
 	}
 
 	private void MainCtrlOnEventFunType(FestivalUIItemBaseController _1)
@@ -238,8 +238,8 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 		{
 			return false;
 		}
-		int num = festivalInfo._0024gde();
-		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024fde());
+		int num = festivalInfo._0024sje();
+		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024rje());
 		if (num < maxLevel)
 		{
 			StartSpringFestivalFestiveLevelRewardNetTask();
@@ -268,13 +268,13 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 		{
 			return;
 		}
-		int num = festivalInfo._0024gde();
+		int num = festivalInfo._0024sje();
 		string text = "";
-		Dictionary<int, ConfigDataFestiveValueInfo> allConfig = ConfigDataFestiveValueInfo.GetAllConfig(festivalInfo._0024fde());
+		Dictionary<int, ConfigDataFestiveValueInfo> allConfig = ConfigDataFestiveValueInfo.GetAllConfig(festivalInfo._0024rje());
 		List<ShowRewardListInfo> list = new List<ShowRewardListInfo>();
 		foreach (KeyValuePair<int, ConfigDataFestiveValueInfo> item2 in allConfig)
 		{
-			if (item2.Value.SpringFestivalId != festivalInfo._0024fde())
+			if (item2.Value.SpringFestivalId != festivalInfo._0024rje())
 			{
 				continue;
 			}
@@ -293,7 +293,7 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 			}
 			else
 			{
-				num2 = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(festivalInfo._0024fde()).DecorateBox;
+				num2 = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(festivalInfo._0024rje()).DecorateBox;
 				flag = false;
 			}
 			CommonLogicUtil.ConvertDropIdToBagItemBase(num2, out );
@@ -340,7 +340,7 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 			ILBSpringFestivalOperationalBase festivalInfo = FestivalSpUtils.GetFestivalInfo();
 			if (festivalInfo != null)
 			{
-				m_festiveValueConf = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024fde(), festivalInfo._0024gde());
+				m_festiveValueConf = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024rje(), festivalInfo._0024sje());
 				m_preSceneName = m_festiveValueConf.ScenePath;
 			}
 		}
@@ -441,7 +441,7 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 					ShowRewardUITask.StartUITask(getSpringFestivalFestiveLevelRewardNetTask2.m_rewardItems, _1: false, () =>
 					{
 					});
-					Singleton<EventManager>.Instance._0024RNb(EventID.SpringFestival_SpringValueUpdate);
+					Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_SpringValueUpdate);
 				}
 				else
 				{
@@ -463,7 +463,7 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 		{
 			return;
 		}
-		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024fde(), festivalInfo._0024gde());
+		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024rje(), festivalInfo._0024sje());
 		if (m_preSceneName != config.ScenePath)
 		{
 			Stop();
@@ -494,7 +494,7 @@ public class FestivalSpUITask(string _1) : UITask(typeof(FestivalSpUITask).Name)
 				{
 					ShowRewardUITask.StartUITask(getSpringFestivalDecorateBoxNetTask2.m_rewardItems);
 					StartUpdatePipeLine();
-					Singleton<EventManager>.Instance._0024RNb(EventID.SpringFestival_SpringValueUpdate);
+					Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_SpringValueUpdate);
 				}
 				else
 				{

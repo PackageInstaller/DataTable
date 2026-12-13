@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandActorWait : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024fGA;
+	private int _0024iGA;
 
 	[CompilerGenerated]
-	private int _0024FGA;
+	private int _0024IGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024gGA;
+	private Grid2D _0024jGA;
 
 	[CompilerGenerated]
-	private uint _0024GGA;
+	private uint _0024JGA;
 
 	[CompilerGenerated]
-	private long _0024hGA;
+	private long _0024kGA;
 
 	public int FightStep
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fGA;
+			return _0024iGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024fGA = value;
+			_0024iGA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class RawBattleCommandActorWait : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024FGA;
+			return _0024IGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024FGA = value;
+			_0024IGA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class RawBattleCommandActorWait : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024gGA;
+			return _0024jGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024gGA = value;
+			_0024jGA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class RawBattleCommandActorWait : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024GGA;
+			return _0024JGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024GGA = value;
+			_0024JGA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class RawBattleCommandActorWait : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024hGA;
+			return _0024kGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hGA = value;
+			_0024kGA = value;
 		}
 	}
 
@@ -100,10 +100,10 @@ public class RawBattleCommandActorWait : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} ActorId:{ActorId} MoveLocation:{MoveLocation} FightStep:{FightStep}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} ActorId:{ActorId} MoveLocation:{MoveLocation} FightStep:{FightStep}";
 	}
 
-	public void _0024Zib(uint _1)
+	public void _0024cIb(uint _1)
 	{
 		UsedPublicInputTimeOut = _1;
 	}

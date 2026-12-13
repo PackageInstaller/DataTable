@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class AbyssReappearDataContainer : AbyssReappearDataContainerBase, IAbyssReappearDataContainer, IAbyssReappearDataContainerBase
 {
-	private AbyssReappearDataSection _0024oDb;
+	private AbyssReappearDataSection _0024mFb;
 
-	public override void _0024Uzd(AbyssReappearDataSectionBase _1)
+	public override void _0024seD(AbyssReappearDataSectionBase _1)
 	{
-		base._0024Uzd(_1);
-		_0024oDb = _1 as AbyssReappearDataSection;
+		base._0024seD(_1);
+		_0024mFb = _1 as AbyssReappearDataSection;
 	}
 }

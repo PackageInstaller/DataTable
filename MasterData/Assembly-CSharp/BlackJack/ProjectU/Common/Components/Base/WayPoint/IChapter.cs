@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public interface IChapter
 {
-	void _0024ofE();
+	void _0024EME();
 
-	WorldChapterState _0024OfE();
+	WorldChapterState _0024fME();
 
-	void _0024pfE();
+	void _0024FME();
 
-	void _0024PfE();
+	void _0024gME();
 
-	void _0024qfE(Action<int, WorldChapterState, WorldChapterState> _1);
+	void _0024GME(Action<int, WorldChapterState, WorldChapterState> _1);
 
-	void _0024QfE(Action<int, WorldChapterState, WorldChapterState> _1);
+	void _0024hME(Action<int, WorldChapterState, WorldChapterState> _1);
 }

@@ -80,7 +80,7 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 		InitPipeLineCtx(_1);
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		return base.OnStart(_1, _1);
 	}
 
@@ -106,21 +106,21 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 		InitPipeLineCtx(_1);
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		return base.OnResume(_1, _1);
 	}
 
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024gJd(PlayerContext_OnCurrencyChange);
-		m_playerContext.GamePlayer._0024hkd(PlayerContext_OnGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024jod(PlayerContext_OnCurrencyChange);
+		m_playerContext.GamePlayer._0024kOd(PlayerContext_OnGetBagItem, ItemType.ItemType_Item, 0);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024Hkd(PlayerContext_OnGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024GJd(PlayerContext_OnCurrencyChange);
+		m_playerContext.GamePlayer._0024KOd(PlayerContext_OnGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024Jod(PlayerContext_OnCurrencyChange);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -166,33 +166,33 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 
 	protected override void UpdateDataCache()
 	{
-		DateTime datetime = PlayerContext.GamePlayer._0024Jpd();
-		FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD((int)m_curStoreId);
+		DateTime datetime = PlayerContext.GamePlayer._0024NTd();
+		FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)m_curStoreId);
 		if (fixedStore == null)
 		{
 			return;
 		}
 		int idx = 0;
-		m_itemList = (from fixedStoreItem in fixedStore._0024Hib()
+		m_itemList = (from fixedStoreItem in fixedStore._0024kib()
 			where StoreGoldPanel.IsShouldShow(fixedStoreItem)
 			select new GoldWareItemData
 			{
-				currencyType = fixedStoreItem._0024KHb(),
-				info = fixedStoreItem._0024kHb(),
-				price = fixedStoreItem._0024lHb(datetime),
-				storeitemId = fixedStoreItem._0024JHb(),
+				currencyType = fixedStoreItem._0024nHb(),
+				info = fixedStoreItem._0024MHb(),
+				price = fixedStoreItem._0024NHb(datetime),
+				storeitemId = fixedStoreItem._0024mHb(),
 				storeitemIdx = idx++,
-				showrefresh = fixedStoreItem._0024vHb(),
-				refreshTime = fixedStoreItem._0024VHb(),
-				limittimes = fixedStoreItem._0024rHb(),
-				maxtimes = fixedStoreItem._0024RHb(),
+				showrefresh = fixedStoreItem._0024XHb(),
+				refreshTime = fixedStoreItem._0024yHb(),
+				limittimes = fixedStoreItem._0024THb(),
+				maxtimes = fixedStoreItem._0024uHb(),
 				refreshType = fixedStoreItem.RefreshType,
 				resetParam = fixedStoreItem.ResetParam,
 				lockedType = fixedStoreItem.LockType,
-				lockParam1 = fixedStoreItem._0024Aib(),
-				lockLevel = fixedStoreItem._0024bib(),
-				normalprice = fixedStoreItem._0024QHb(),
-				hasdiscount = fixedStoreItem._0024nHb(datetime),
+				lockParam1 = fixedStoreItem._0024dib(),
+				lockLevel = fixedStoreItem._0024Dib(),
+				normalprice = fixedStoreItem._0024tHb(),
+				hasdiscount = fixedStoreItem._0024PHb(datetime),
 				itemrandom = null,
 				itemfix = fixedStoreItem
 			}).ToList();
@@ -259,19 +259,19 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 			{
 				return;
 			}
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD((int)m_curStoreId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)m_curStoreId);
 			if (fixedStore == null)
 			{
 				Debug.Log("Miss FixedStore:" + m_curStoreId);
 				return;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1.m_data.storeitemId);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1.m_data.storeitemId);
 			if (fixedStoreItem == null)
 			{
 				Debug.Log("Miss StoreItem:" + _1.m_data.storeitemId);
 				return;
 			}
-			if (fixedStoreItem._0024THb())
+			if (fixedStoreItem._0024wHb())
 			{
 				if (_1.m_iClickCount >= 5)
 				{
@@ -289,7 +289,7 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_WayPointLock);
 			}
-			ItemInfo itemInfo = fixedStoreItem._0024kHb();
+			ItemInfo itemInfo = fixedStoreItem._0024MHb();
 			if (UIUtility.GetItemFunType(itemInfo.ItemId, itemInfo.ItemType) == ItemFunType.ItemFunType_SelfSelectedBox)
 			{
 				BagItem bagItem = new BagItem(itemInfo.ItemType, itemInfo.ItemId, 1);
@@ -301,15 +301,15 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 			else if (m_curStoreId == StoreId.StoreId_DustOfTime)
 			{
 				int num = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(_1.m_data.itemfix.Cfg.ItemId);
-				IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num);
-				if (staticActor != null && staticActor._0024dGd())
+				IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
+				if (staticActor != null && staticActor._0024Fld())
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DustOfTimeShopFullStarTip);
 					return;
 				}
-				if (GameStaticVar.gamePlayer._0024MOd(_1.m_data.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment) >= staticActor?._0024fGd().Count)
+				if (GameStaticVar.gamePlayer._0024Qtd(_1.m_data.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment) >= staticActor?._0024Hld().Count)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_DustOfTimeShopFullStarOverflowTip2.GetString(), staticActor._0024mGd().Name));
+					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_DustOfTimeShopFullStarOverflowTip2.GetString(), staticActor._0024Old().Name));
 					return;
 				}
 				int maxExchangeCount = GetMaxExchangeCount(fixedStoreItem);
@@ -324,9 +324,9 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 
 	private int GetMaxExchangeCount(FixedStoreItem _1)
 	{
-		int num = _1._0024sHb();
-		int val = ((_1._0024RHb() > 0) ? (_1._0024RHb() - _1._0024rHb()) : int.MaxValue);
-		foreach (ItemInfo item in _1._0024PHb())
+		int num = _1._0024UHb();
+		int val = ((_1._0024uHb() > 0) ? (_1._0024uHb() - _1._0024THb()) : int.MaxValue);
+		foreach (ItemInfo item in _1._0024sHb())
 		{
 			num = (int)Math.Min(BagUtilty.GetItemNum(item.ItemId, item.ItemType) / item.Count, num);
 		}
@@ -353,11 +353,11 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 		{
 			return;
 		}
-		FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD(_1);
+		FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
 		if (fixedStore != null)
 		{
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1.storeitemId);
-			if (fixedStoreItem != null && !fixedStoreItem._0024THb())
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1.storeitemId);
+			if (fixedStoreItem != null && !fixedStoreItem._0024wHb())
 			{
 				BuyFuncParam.Clear();
 				BuyFuncParam.Add(_1);
@@ -403,7 +403,7 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 			{
 				if (_1 > 1)
 				{
-					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024uTD(giftWareItemData.ItemCfg.ID, out var _2);
+					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(giftWareItemData.ItemCfg.ID, out var _2);
 					if (_2 != 0)
 					{
 						CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -450,18 +450,18 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD(_1);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
 			int _2 = int.MinValue;
-			if (PlayerContext.GamePlayer._0024uRd(fixedStore, fixedStoreItem, _1, out _2))
+			if (PlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, _1, out _2))
 			{
 				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(_1, _1, _1, _1);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;
@@ -471,7 +471,7 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 			OnStoreError(_2, fixedStoreItem);
 			if (_2 == 5002)
 			{
-				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024KHb(), m_currIntent, CloseWndBuy);
+				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024nHb(), m_currIntent, CloseWndBuy);
 			}
 		}
 		return false;
@@ -508,24 +508,24 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 			int num = _1 * ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DustOfTimeCurrencyExchangeBatchCount);
 			if (ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).ItemType == ItemType.ItemType_CharacterFragment)
 			{
-				int num2 = GameStaticVar.gamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, _1)?.m_count ?? 0;
+				int num2 = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, _1)?.m_count ?? 0;
 				int num3 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(_1);
-				IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num3);
+				IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num3);
 				if (staticActor != null)
 				{
-					if (staticActor._0024dGd())
+					if (staticActor._0024Fld())
 					{
 						TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DustOfTimeShopFullStarTip);
 						return false;
 					}
-					if (num2 >= staticActor._0024fGd().Count)
+					if (num2 >= staticActor._0024Hld().Count)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_DustOfTimeShopFullStarOverflowTip2.GetString(), staticActor._0024mGd().Name));
+						TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_DustOfTimeShopFullStarOverflowTip2.GetString(), staticActor._0024Old().Name));
 						return false;
 					}
-					if (num2 + num > staticActor._0024fGd().Count)
+					if (num2 + num > staticActor._0024Hld().Count)
 					{
-						MessageBox.Show(string.Format(StringTableId.StringTableId_DustOfTimeShopFullStarOverflowTip.GetString(), staticActor._0024mGd().Name, num2 + num - staticActor._0024fGd().Count), () =>
+						MessageBox.Show(string.Format(StringTableId.StringTableId_DustOfTimeShopFullStarOverflowTip.GetString(), staticActor._0024Old().Name, num2 + num - staticActor._0024Hld().Count), () =>
 						{
 							OnGoldBuyConfirm(_1, _1, _1, _1, _1);
 						}, null);
@@ -547,10 +547,10 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 			break;
 		case 5002:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024KHb());
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024nHb());
 			if (configDataItemInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
 			}
 			else
 			{
@@ -600,12 +600,12 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 		if (m_curStoreId == StoreId.StoreId_DustOfTime)
 		{
 			int num2 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(_1.itemfix.Cfg.ItemId);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num2);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num2);
 			int num3 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(_1.itemfix.Cfg.ItemId);
-			IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024ahD(num3);
-			int num4 = GameStaticVar.gamePlayer._0024MOd(_1.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment);
-			int num5 = GameStaticVar.gamePlayer._0024MOd(_1.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment);
-			if ((num4 >= staticActor?._0024fGd().Count || num5 >= staticActor2?._0024fGd().Count) && num4 != num5)
+			IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024qmD(num3);
+			int num4 = GameStaticVar.gamePlayer._0024Qtd(_1.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment);
+			int num5 = GameStaticVar.gamePlayer._0024Qtd(_1.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment);
+			if ((num4 >= staticActor?._0024Hld().Count || num5 >= staticActor2?._0024Hld().Count) && num4 != num5)
 			{
 				if (num4 >= num5)
 				{
@@ -613,9 +613,9 @@ public class CommonActivityStoreUITask(string _1) : UITask(TaskName)
 				}
 				return -1;
 			}
-			if ((staticActor != null || staticActor2 != null) && staticActor?._0024dGd() != staticActor2?._0024dGd())
+			if ((staticActor != null || staticActor2 != null) && staticActor?._0024Fld() != staticActor2?._0024Fld())
 			{
-				if (staticActor2 == null || !staticActor2._0024dGd())
+				if (staticActor2 == null || !staticActor2._0024Fld())
 				{
 					return 1;
 				}

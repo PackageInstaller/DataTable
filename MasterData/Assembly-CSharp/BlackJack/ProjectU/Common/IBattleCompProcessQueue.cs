@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompProcessQueue : IBattleCompBase, IProcessQueue
 {
-	void _0024aZc(List<ActionProcess> _1);
+	void _0024wDC(List<ActionProcess> _1);
 
-	void _0024AZc();
+	void _0024WDC();
 
-	void _0024bZc();
+	void _0024xDC();
 
-	bool _0024BZc();
+	bool _0024XDC();
 
-	IReadOnlyList<ActionProcess> _0024cZc();
+	IReadOnlyList<ActionProcess> _0024LhB();
 
-	void _0024CZc(ActionProcess _1);
+	void _0024yDC(ActionProcess _1);
 }

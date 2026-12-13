@@ -22,12 +22,12 @@ public static class LianYaoHelper
 
 	public static int GetOverFireSeconds()
 	{
-		return ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_LianYaoFireOverdoseTime) / 1000;
+		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_LianYaoFireOverdoseTime) / 1000;
 	}
 
 	public static void FinishGameReq(RefineDemonGameInstance _1, Action<bool> _1 = null)
 	{
-		YunShanRefineDemonSingleGameStatistic yunShanRefineDemonSingleGameStatistic = _1._0024uoc();
+		YunShanRefineDemonSingleGameStatistic yunShanRefineDemonSingleGameStatistic = _1._0024msc();
 		YunShanLianYaoFinishGameNetTask yunShanLianYaoFinishGameNetTask = new YunShanLianYaoFinishGameNetTask(_1.m_context.m_entryId, yunShanRefineDemonSingleGameStatistic);
 		yunShanLianYaoFinishGameNetTask.EventOnStop += (Task task) =>
 		{
@@ -61,7 +61,7 @@ public static class LianYaoHelper
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024fAD(entryIdByActivity, configDataYunShanEntryInfo.UnlockRefineDemonEventId);
+		return GameStaticVar.gamePlayer._0024DFD(entryIdByActivity, configDataYunShanEntryInfo.UnlockRefineDemonEventId);
 	}
 
 	private static bool HasMissionCompletedWaitConfirm()
@@ -70,16 +70,16 @@ public static class LianYaoHelper
 		ConfigDataRefineDemonEntryInfo configDataRefineDemonEntryInfo = ConfigDataLoader.Instance.GetConfigDataRefineDemonEntryInfo(entryId);
 		foreach (int infoMission in configDataRefineDemonEntryInfo.InfoMissions)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(infoMission);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(infoMission);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return true;
 			}
 		}
 		foreach (int challengeMission in configDataRefineDemonEntryInfo.ChallengeMissions)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = GameStaticVar.gamePlayer._0024URD(challengeMission);
-			if (iLBGamePlayerProcessingMissionBase2 != null && iLBGamePlayerProcessingMissionBase2._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = GameStaticVar.gamePlayer._0024mxD(challengeMission);
+			if (iLBGamePlayerProcessingMissionBase2 != null && iLBGamePlayerProcessingMissionBase2._0024tHe())
 			{
 				return true;
 			}
@@ -91,16 +91,16 @@ public static class LianYaoHelper
 	{
 		if (!IsLianYaoOpen())
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, 0);
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, 0);
 			return false;
 		}
 		bool flag = HasMissionCompletedWaitConfirm();
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Mission, flag ? 1 : 0);
 		bool flag2 = true;
 		int dayOfYear = GameStaticVar.playerContext.GetCurrServerTime().DayOfYear;
 		int  = 0;
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, out ))
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, out ))
 		{
 			if ( == 0)
 			{
@@ -112,7 +112,7 @@ public static class LianYaoHelper
 		{
 			flag2 = false;
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, (!flag2) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YunShan_LianYao_Book_Daily, (!flag2) ? 1 : 0);
 		if (!flag)
 		{
 			return !flag2;

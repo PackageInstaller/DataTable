@@ -47,7 +47,7 @@ public sealed class MailItemUIController : UIControllerBase
 		IsSelect = _1;
 		if (_1 != null)
 		{
-			m_mailTitleText.text = _1._0024pdd();
+			m_mailTitleText.text = _1._0024rHd();
 			m_sendTimeText.text = UIUtility.DateTimeToString(_1.SendTime);
 			SetStateIconSpriteByMailState(_1);
 			m_selectedImage.SetActiveSafely(_1);
@@ -61,18 +61,18 @@ public sealed class MailItemUIController : UIControllerBase
 
 	private void SetStateIconSpriteByMailState(Mail _1)
 	{
-		if (_1._0024Odd())
+		if (_1._0024QHd())
 		{
-			if (_1._0024Jjb())
+			if (_1._0024mjb())
 			{
-				m_uiStateCtrl.SetToUIStateExtra(_1._0024Ijb() ? "Open" : "HaveItemOpen");
+				m_uiStateCtrl.SetToUIStateExtra(_1._0024ljb() ? "Open" : "HaveItemOpen");
 			}
 			else
 			{
-				m_uiStateCtrl.SetToUIStateExtra(_1._0024Ijb() ? "UnRead" : "HaveItem");
+				m_uiStateCtrl.SetToUIStateExtra(_1._0024ljb() ? "UnRead" : "HaveItem");
 			}
 		}
-		else if (_1._0024Jjb())
+		else if (_1._0024mjb())
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Open");
 		}

@@ -73,7 +73,7 @@ public class UnRealSeaSanGuoXHCMUIController : UIControllerBase
 		m_currencyCtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024iJd(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024lod(PlayerContext_OnEnergyChange);
 		}
 		m_bonusCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaStarBonusUICtrl>(m_bonusObj);
 		for (int num = m_sectionParent.transform.childCount - 1; num >= 0; num--)
@@ -102,7 +102,7 @@ public class UnRealSeaSanGuoXHCMUIController : UIControllerBase
 	{
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024IJd(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024Lod(PlayerContext_OnEnergyChange);
 		}
 		base.Clear();
 	}

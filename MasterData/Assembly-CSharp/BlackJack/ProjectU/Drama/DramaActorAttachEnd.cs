@@ -16,7 +16,7 @@ public class DramaActorAttachEnd : DramaActorAttachBase
 			Grid2D value = keyValuePair.Value;
 			BattleSceneActorManager.Instance.AttachToSceneActorRoot(sceneActor);
 			sceneActor.BattleActorInfo.RawLocation = value;
-			sceneActor.BattleActorInfo._0024jtb(value);
+			sceneActor.BattleActorInfo._0024Ntb(value);
 			sceneActor.ResumeActorNormalPosition();
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(sceneActor.ActorId);
 		}

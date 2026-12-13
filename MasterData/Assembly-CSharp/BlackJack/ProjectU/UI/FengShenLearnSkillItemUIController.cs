@@ -58,7 +58,7 @@ public class FengShenLearnSkillItemUIController : UIControllerBase
 		m_nodeId = _1;
 		m_treeId = _1;
 		int addTeamExp = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(m_nodeId).AddTeamExp;
-		m_numText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTip4), "+" + addTeamExp);
+		m_numText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip4), "+" + addTeamExp);
 		m_typeCtrl.SetToUIStateExtra("LeftPanel");
 		UpdateIconInfo();
 		if (FengShenGameUtil.CanPracticeTargetNode(_1))
@@ -80,7 +80,7 @@ public class FengShenLearnSkillItemUIController : UIControllerBase
 		m_nodeId = _1;
 		m_treeId = _1;
 		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(m_nodeId);
-		m_numText.text = ConfigDataUtils._0024kGb(configDataFengShenPracticeNodeInfo.NameStrKey);
+		m_numText.text = ConfigDataUtils._0024MGb(configDataFengShenPracticeNodeInfo.NameStrKey);
 		m_typeCtrl.SetToUIStateExtra("RightPanel");
 		UpdateIconInfo();
 		if (FengShenGameUtil.IsLearnedPracticeNode(_1))

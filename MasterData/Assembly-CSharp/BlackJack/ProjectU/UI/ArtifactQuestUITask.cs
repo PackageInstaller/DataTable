@@ -157,13 +157,13 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 	private void OnEventOnItemClick(LBStaticActorProcessingAchievement _1)
 	{
 		UIIntent uIIntent = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
-		switch (_1._0024agd().CompleteType)
+		switch (_1._0024CKd().CompleteType)
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponBattlerComplete:
 			ShowBattlePanel(_1);
 			return;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponDialogComplete:
-			DialogUITask.StartDialogUITask(_1._0024agd().P1, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(_1._0024CKd().P1, DialogCallType.Normal, delegate
 			{
 				DialogEnd(_1);
 			});
@@ -173,9 +173,9 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 		{
 			m_prevIntent = uIIntent
 		};
-		windowJumpIntent.PushParam(_1._0024agd().GoToFunctionP1);
-		windowJumpIntent.PushParam(_1._0024agd().GoToFunctionP2);
-		if (WindowJump.JumpTo(_1._0024agd().GoToFunction, windowJumpIntent, true))
+		windowJumpIntent.PushParam(_1._0024CKd().GoToFunctionP1);
+		windowJumpIntent.PushParam(_1._0024CKd().GoToFunctionP2);
+		if (WindowJump.JumpTo(_1._0024CKd().GoToFunction, windowJumpIntent, true))
 		{
 			if (uIIntent != null)
 			{
@@ -187,7 +187,7 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 
 	private void OnReceiveQuestReward(LBStaticActorProcessingAchievement _1)
 	{
-		DestinyCharacterGetAchieveRwdNetTask destinyCharacterGetAchieveRwdNetTask = new DestinyCharacterGetAchieveRwdNetTask(m_charId, _1._0024agd().ID);
+		DestinyCharacterGetAchieveRwdNetTask destinyCharacterGetAchieveRwdNetTask = new DestinyCharacterGetAchieveRwdNetTask(m_charId, _1._0024CKd().ID);
 		destinyCharacterGetAchieveRwdNetTask.EventOnStop += delegate
 		{
 		};
@@ -200,7 +200,7 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 		if (_1 == 0)
 		{
 			StartUpdatePipeLine();
-			Singleton<EventManager>.Instance._0024RNb(EventID.DivineWeapon_Quest_Complete);
+			Singleton<EventManager>.Instance._0024vNb(EventID.DivineWeapon_Quest_Complete);
 			if (_1 != null && _1.Count != 0)
 			{
 				m_showItems.Clear();
@@ -224,8 +224,8 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 
 	private void StartDivineWeaponAchievementNetTask(LBStaticActorProcessingAchievement _1)
 	{
-		ConfigDataCharacterAchievementInfo conf = _1._0024agd();
-		DivineWeaponAchievementNetTask divineWeaponAchievementNetTask = new DivineWeaponAchievementNetTask(m_charId, _1._0024agd().ID);
+		ConfigDataCharacterAchievementInfo conf = _1._0024CKd();
+		DivineWeaponAchievementNetTask divineWeaponAchievementNetTask = new DivineWeaponAchievementNetTask(m_charId, _1._0024CKd().ID);
 		divineWeaponAchievementNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is DivineWeaponAchievementNetTask { IsNetworkError: false } divineWeaponAchievementNetTask2)
@@ -261,12 +261,12 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 
 	private void ShowBattlePanel(LBStaticActorProcessingAchievement _1)
 	{
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = _1._0024agd();
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = _1._0024CKd();
 		ConfigDataDivineWeaponBattleInfo configDataDivineWeaponBattleInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponBattleInfo(configDataCharacterAchievementInfo.P1);
 		LevelEnterUITask.StartTask(new EnterLevelInfo
 		{
-			m_levelName = ConfigDataUtils._0024kGb(configDataDivineWeaponBattleInfo.NameStrKey),
-			m_levelDesc = ConfigDataUtils._0024kGb(configDataDivineWeaponBattleInfo.DescStrKey),
+			m_levelName = ConfigDataUtils._0024MGb(configDataDivineWeaponBattleInfo.NameStrKey),
+			m_levelDesc = ConfigDataUtils._0024MGb(configDataDivineWeaponBattleInfo.DescStrKey),
 			m_minMap = configDataDivineWeaponBattleInfo.MinMap,
 			m_energyCost = configDataDivineWeaponBattleInfo.EnergySuccess,
 			m_dropId = 0,

@@ -29,11 +29,11 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024lXc();
-		m_compMembersBase = m_owner._0024LXc();
-		m_compMissionBase = m_owner._0024nXc();
-		m_compActivityBase = m_owner._0024OXc();
-		m_compExpeditionTeamBase = m_owner._0024QXc();
+		m_compBasicBase = m_owner._0024hcC();
+		m_compMembersBase = m_owner._0024HcC();
+		m_compMissionBase = m_owner._0024jcC();
+		m_compActivityBase = m_owner._0024KcC();
+		m_compExpeditionTeamBase = m_owner._0024McC();
 		return true;
 	}
 
@@ -46,7 +46,7 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 		return true;
 	}
 
-	public bool _0024WWc(string _1, string _1, List<string> _1, Dictionary<string, string> _1, out int _1)
+	public bool _0024SbC(string _1, string _1, List<string> _1, Dictionary<string, string> _1, out int _1)
 	{
 		_1 = 0;
 		m_userId = _1;
@@ -60,25 +60,25 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 		}
 		return m_command switch
 		{
-			"guildaddmission" => _0024wg(out _1), 
-			"guildremovemission" => _0024Wg(out _1), 
-			"guildchangemissionprocess" => _0024Vg(out _1), 
-			"clearguilddemisecd" => _0024xg(out _1), 
-			"clearguildimpeachcd" => _0024Xg(out _1), 
-			"guildexpeditionsetfight" => _0024yg(out _1), 
-			"guildexpeditionuserresetfight" => _0024Yg(out _1), 
-			"guildexpeditionuserresetreward" => _0024zg(out _1), 
-			"guildexpeditionresetboss" => _0024Zg(out _1), 
-			"openguildchangename" => _0024aG(out _1), 
-			"closeguildchangename" => _0024AG(out _1), 
-			"resetguildexpeditionteamcd" => _0024bG(out _1), 
-			"guildfakepower" => _0024xWc(out _1), 
-			"guildsetsuggestparams" => _0024XWc(out _1), 
+			"guildaddmission" => _0024Wg(out _1), 
+			"guildremovemission" => _0024xg(out _1), 
+			"guildchangemissionprocess" => _0024wg(out _1), 
+			"clearguilddemisecd" => _0024Xg(out _1), 
+			"clearguildimpeachcd" => _0024yg(out _1), 
+			"guildexpeditionsetfight" => _0024Yg(out _1), 
+			"guildexpeditionuserresetfight" => _0024zg(out _1), 
+			"guildexpeditionuserresetreward" => _0024Zg(out _1), 
+			"guildexpeditionresetboss" => _0024aG(out _1), 
+			"openguildchangename" => _0024AG(out _1), 
+			"closeguildchangename" => _0024bG(out _1), 
+			"resetguildexpeditionteamcd" => _0024BG(out _1), 
+			"guildfakepower" => _0024tbC(out _1), 
+			"guildsetsuggestparams" => _0024TbC(out _1), 
 			_ => true, 
 		};
 	}
 
-	private bool _0024Vg(out int _1)
+	private bool _0024wg(out int _1)
 	{
 		_1 = 0;
 		if (m_paramList.Count < 2)
@@ -98,17 +98,17 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 			_1 = 4002;
 			return false;
 		}
-		ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase = m_compMissionBase._0024Txc().Find((ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase2) => iLBGuildProcessingMissionBase2._0024yxc() == missionId);
+		ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase = m_compMissionBase._0024PBC().Find((ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase2) => iLBGuildProcessingMissionBase2._0024uBC() == missionId);
 		if (iLBGuildProcessingMissionBase == null)
 		{
 			_1 = 6158;
 			return false;
 		}
-		iLBGuildProcessingMissionBase._0024CXc(result);
+		iLBGuildProcessingMissionBase._0024YBC(result);
 		return true;
 	}
 
-	private bool _0024wg(out int _1)
+	private bool _0024Wg(out int _1)
 	{
 		_1 = 0;
 		if (m_paramList.Count < 2)
@@ -128,24 +128,24 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 			_1 = 4002;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024gWc();
+		DateTime dateTime = m_compBasicBase._0024cbC();
 		ILBGuildProcessingMissionBase _2;
-		return m_compMissionBase._0024vxc(result, dateTime, result2, 0, out _1, out _2);
+		return m_compMissionBase._0024rBC(result, dateTime, result2, 0, out _1, out _2);
 	}
 
-	private bool _0024Wg(out int _1)
+	private bool _0024xg(out int _1)
 	{
 		_1 = 0;
 		if (m_paramList.Count == 0)
 		{
 			List<int> list = new List<int>();
-			foreach (ILBGuildProcessingMissionBase item in m_compMissionBase._0024Txc())
+			foreach (ILBGuildProcessingMissionBase item in m_compMissionBase._0024PBC())
 			{
-				list.Add(item._0024yxc());
+				list.Add(item._0024uBC());
 			}
 			foreach (int item2 in list)
 			{
-				m_compMissionBase._0024Vxc(item2, out var _);
+				m_compMissionBase._0024RBC(item2, out var _);
 			}
 		}
 		else if (m_paramList.Count == 1)
@@ -156,20 +156,8 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 				_1 = 4002;
 				return false;
 			}
-			return m_compMissionBase._0024Vxc(result, out _1);
+			return m_compMissionBase._0024RBC(result, out _1);
 		}
-		return true;
-	}
-
-	private bool _0024xg(out int _1)
-	{
-		_1 = 0;
-		if (m_paramList.Count != 0)
-		{
-			_1 = 4002;
-			return false;
-		}
-		m_compBasicBase._0024kWc();
 		return true;
 	}
 
@@ -181,11 +169,23 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 			_1 = 4002;
 			return false;
 		}
-		m_compBasicBase._0024KWc();
+		m_compBasicBase._0024gbC();
 		return true;
 	}
 
 	private bool _0024yg(out int _1)
+	{
+		_1 = 0;
+		if (m_paramList.Count != 0)
+		{
+			_1 = 4002;
+			return false;
+		}
+		m_compBasicBase._0024GbC();
+		return true;
+	}
+
+	private bool _0024Yg(out int _1)
 	{
 		_1 = 0;
 		if (m_paramList.Count < 1)
@@ -204,97 +204,97 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 			_1 = 4002;
 			return false;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024vwc();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024rAC();
 		if (iLBGuildExpeditionActivityBase == null)
 		{
 			_1 = 6150;
 			return false;
 		}
-		if (iLBGuildExpeditionActivityBase._0024ewc().Count == 0)
+		if (iLBGuildExpeditionActivityBase._0024aAC().Count == 0)
 		{
 			_1 = 6151;
 			return false;
 		}
-		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024ewc().get_Item(iLBGuildExpeditionActivityBase._0024ewc().Count - 1);
-		if (m_compBasicBase._0024gWc() <= iLBExpeditionBossBase._0024zVc())
+		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024aAC().get_Item(iLBGuildExpeditionActivityBase._0024aAC().Count - 1);
+		if (m_compBasicBase._0024cbC() <= iLBExpeditionBossBase._0024vaC())
 		{
 			_1 = 6151;
 			return false;
 		}
-		int num = iLBExpeditionBossBase._0024xVc();
+		int num = iLBExpeditionBossBase._0024taC();
 		int num2 = result - num;
-		iLBExpeditionBossBase._0024dwc(num2);
-		return true;
-	}
-
-	private bool _0024Yg(out int _1)
-	{
-		_1 = 0;
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024vwc();
-		if (iLBGuildExpeditionActivityBase == null)
-		{
-			_1 = 6150;
-			return false;
-		}
-		if (iLBGuildExpeditionActivityBase._0024ewc().Count == 0)
-		{
-			_1 = 6151;
-			return false;
-		}
-		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024ewc().get_Item(iLBGuildExpeditionActivityBase._0024ewc().Count - 1);
-		if (!iLBExpeditionBossBase._0024Bwc(m_userId))
-		{
-			_1 = -33;
-			return false;
-		}
-		iLBGuildExpeditionActivityBase._0024kwc(iLBExpeditionBossBase._0024WVc(), m_userId);
+		iLBExpeditionBossBase._0024zaC(num2);
 		return true;
 	}
 
 	private bool _0024zg(out int _1)
 	{
 		_1 = 0;
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024vwc();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024rAC();
 		if (iLBGuildExpeditionActivityBase == null)
 		{
 			_1 = 6150;
 			return false;
 		}
-		if (iLBGuildExpeditionActivityBase._0024ewc().Count == 0)
+		if (iLBGuildExpeditionActivityBase._0024aAC().Count == 0)
 		{
 			_1 = 6151;
 			return false;
 		}
-		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024ewc().get_Item(iLBGuildExpeditionActivityBase._0024ewc().Count - 1);
-		if (!iLBExpeditionBossBase._0024bwc(m_userId))
+		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024aAC().get_Item(iLBGuildExpeditionActivityBase._0024aAC().Count - 1);
+		if (!iLBExpeditionBossBase._0024XaC(m_userId))
 		{
 			_1 = -33;
 			return false;
 		}
-		iLBGuildExpeditionActivityBase._0024Kwc(iLBExpeditionBossBase._0024WVc(), m_userId);
+		iLBGuildExpeditionActivityBase._0024gAC(iLBExpeditionBossBase._0024SaC(), m_userId);
 		return true;
 	}
 
 	private bool _0024Zg(out int _1)
 	{
 		_1 = 0;
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024vwc();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024rAC();
 		if (iLBGuildExpeditionActivityBase == null)
 		{
 			_1 = 6150;
 			return false;
 		}
-		if (iLBGuildExpeditionActivityBase._0024ewc().Count == 0)
+		if (iLBGuildExpeditionActivityBase._0024aAC().Count == 0)
 		{
 			_1 = 6151;
 			return false;
 		}
-		iLBGuildExpeditionActivityBase._0024lwc();
-		m_compBasicBase._0024hWc();
+		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024aAC().get_Item(iLBGuildExpeditionActivityBase._0024aAC().Count - 1);
+		if (!iLBExpeditionBossBase._0024xaC(m_userId))
+		{
+			_1 = -33;
+			return false;
+		}
+		iLBGuildExpeditionActivityBase._0024GAC(iLBExpeditionBossBase._0024SaC(), m_userId);
 		return true;
 	}
 
 	private bool _0024aG(out int _1)
+	{
+		_1 = 0;
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = m_compActivityBase._0024rAC();
+		if (iLBGuildExpeditionActivityBase == null)
+		{
+			_1 = 6150;
+			return false;
+		}
+		if (iLBGuildExpeditionActivityBase._0024aAC().Count == 0)
+		{
+			_1 = 6151;
+			return false;
+		}
+		iLBGuildExpeditionActivityBase._0024hAC();
+		m_compBasicBase._0024dbC();
+		return true;
+	}
+
+	private bool _0024AG(out int _1)
 	{
 		if (m_paramList.Count != 1)
 		{
@@ -306,26 +306,26 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 			_1 = 4002;
 			return false;
 		}
-		m_compBasicBase._0024NWc(result);
-		_1 = 0;
-		return true;
-	}
-
-	private bool _0024AG(out int _1)
-	{
-		m_compBasicBase._0024NWc(DateTime.MinValue);
+		m_compBasicBase._0024JbC(result);
 		_1 = 0;
 		return true;
 	}
 
 	private bool _0024bG(out int _1)
 	{
+		m_compBasicBase._0024JbC(DateTime.MinValue);
+		_1 = 0;
+		return true;
+	}
+
+	private bool _0024BG(out int _1)
+	{
 		m_compExpeditionTeamBase.GmResetExpeditionTeamCD(m_userId);
 		_1 = 0;
 		return true;
 	}
 
-	protected virtual bool _0024xWc(out int _1)
+	protected virtual bool _0024tbC(out int _1)
 	{
 		_1 = 0;
 		if (m_paramList.Count != 1)
@@ -335,11 +335,11 @@ public class GuildCompGMCmdBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildC
 		}
 		int result = 0;
 		int.TryParse(m_paramList.get_Item(0), out result);
-		m_compMembersBase._0024txc(result);
+		m_compMembersBase._0024pBC(result);
 		return true;
 	}
 
-	protected virtual bool _0024XWc(out int _1)
+	protected virtual bool _0024TbC(out int _1)
 	{
 		_1 = 0;
 		return true;

@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class SimulationGameHallTechInfo
 {
 	[CompilerGenerated]
-	private int _0024zqA;
+	private int _0024JrA;
 
 	[CompilerGenerated]
-	private ConfigDataSimulationGameHallTechInfo _0024ZqA;
+	private ConfigDataSimulationGameHallTechInfo _0024krA;
 
 	public int TechId => Conf.TechId;
 
@@ -18,12 +18,12 @@ public class SimulationGameHallTechInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zqA;
+			return _0024JrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zqA = value;
+			_0024JrA = value;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class SimulationGameHallTechInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZqA;
+			return _0024krA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZqA = value;
+			_0024krA = value;
 		}
 	}
 

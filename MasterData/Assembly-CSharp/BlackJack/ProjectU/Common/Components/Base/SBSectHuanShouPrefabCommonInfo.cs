@@ -23,44 +23,44 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 		m_env = _1;
 		m_basicProvider = new SBSectHuanShouPrefabBasicPropertyProvider();
 		m_crystalProvider = new SBSectHuanShouPrefabCrystalPropertyProvider();
-		m_propertiesCalculater = m_env._0024vfe();
-		m_propertiesCalculater._0024mw(m_basicProvider);
-		m_propertiesCalculater._0024mw(m_crystalProvider);
+		m_propertiesCalculater = m_env._0024hLe();
+		m_propertiesCalculater._0024Lw(m_basicProvider);
+		m_propertiesCalculater._0024Lw(m_crystalProvider);
 	}
 
-	public SBSectHuanShouBattleInstanceInfo _0024efc()
+	public SBSectHuanShouBattleInstanceInfo _0024DHc()
 	{
 		SBSectHuanShouBattleInstanceInfo sBSectHuanShouBattleInstanceInfo = new SBSectHuanShouBattleInstanceInfo();
-		sBSectHuanShouBattleInstanceInfo.HuanShouId = _0024rge();
-		sBSectHuanShouBattleInstanceInfo.Level = _0024sge();
+		sBSectHuanShouBattleInstanceInfo.HuanShouId = _0024dMe();
+		sBSectHuanShouBattleInstanceInfo.Level = _0024eMe();
 		foreach (PropertiesId item in SelfBuildHelper4HuanShou.s_HuanShouStatus2PropertyIdBase)
 		{
-			sBSectHuanShouBattleInstanceInfo.PropertyInfo.set_Item(item, _0024ffc(item));
+			sBSectHuanShouBattleInstanceInfo.PropertyInfo.set_Item(item, _0024EHc(item));
 		}
 		foreach (PropertiesId item2 in SelfBuildHelper4HuanShou.s_HuanShouStatus2PropertyIdAdd)
 		{
-			sBSectHuanShouBattleInstanceInfo.PropertyInfo.set_Item(item2, _0024ffc(item2));
+			sBSectHuanShouBattleInstanceInfo.PropertyInfo.set_Item(item2, _0024EHc(item2));
 		}
 		foreach (PropertiesId item3 in SelfBuildHelper4HuanShou.s_HuanShouStatus2PropertyIdMult)
 		{
-			sBSectHuanShouBattleInstanceInfo.PropertyInfo.set_Item(item3, _0024ffc(item3));
+			sBSectHuanShouBattleInstanceInfo.PropertyInfo.set_Item(item3, _0024EHc(item3));
 		}
-		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Fire, _0024Zge(ActorSign.ActorSign_Fire));
-		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Ice, _0024Zge(ActorSign.ActorSign_Ice));
-		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Electricity, _0024Zge(ActorSign.ActorSign_Electricity));
-		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Light, _0024Zge(ActorSign.ActorSign_Light));
-		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Shadow, _0024Zge(ActorSign.ActorSign_Shadow));
-		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Dusk, _0024Zge(ActorSign.ActorSign_Dusk));
+		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Fire, _0024LMe(ActorSign.ActorSign_Fire));
+		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Ice, _0024LMe(ActorSign.ActorSign_Ice));
+		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Electricity, _0024LMe(ActorSign.ActorSign_Electricity));
+		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Light, _0024LMe(ActorSign.ActorSign_Light));
+		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Shadow, _0024LMe(ActorSign.ActorSign_Shadow));
+		sBSectHuanShouBattleInstanceInfo.ElementInfo.set_Item(ActorSign.ActorSign_Dusk, _0024LMe(ActorSign.ActorSign_Dusk));
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (SBSectHuanShouCrystalInstance item4 in m_env._0024Qge())
+		foreach (SBSectHuanShouCrystalInstance item4 in m_env._0024CMe())
 		{
 			if (item4 == null)
 			{
 				continue;
 			}
-			foreach (SBSectHuanShouCrystalTermInfo item5 in item4._0024XFe())
+			foreach (SBSectHuanShouCrystalTermInfo item5 in item4._0024Jme())
 			{
-				if (item5 == null || !item4._0024YFe(item5.SlotIdx))
+				if (item5 == null || !item4._0024Kme(item5.SlotIdx))
 				{
 					continue;
 				}
@@ -95,9 +95,9 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 				sBSectHuanShouBattleInstanceInfo.CrystalTermBuffList.Add(buff);
 			}
 		}
-		if (_0024Rge())
+		if (_0024DMe())
 		{
-			ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(_0024qge());
+			ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(_0024cMe());
 			if (configDataSBSectHuanShouCrystalPlateInfo != null)
 			{
 				sBSectHuanShouBattleInstanceInfo.CrystalPlateBuffList.Add(configDataSBSectHuanShouCrystalPlateInfo.FeatureBuff);
@@ -106,45 +106,45 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 		return sBSectHuanShouBattleInstanceInfo;
 	}
 
-	public void _0024Efc()
+	public void _0024eHc()
 	{
 		m_level = 1;
-		List<SBSectHuanShouCrystalInstance> list = m_env._0024Qge();
+		List<SBSectHuanShouCrystalInstance> list = m_env._0024CMe();
 		if (list.Count == 0 || list.get_Item(0) == null)
 		{
 			m_level = 1;
 		}
 		else
 		{
-			m_level = list.get_Item(0)._0024UFe();
+			m_level = list.get_Item(0)._0024Gme();
 		}
-		m_basicProvider._0024Afc(_0024rge(), m_level);
-		m_crystalProvider._0024Cfc(_0024rge(), list);
+		m_basicProvider._0024aHc(_0024dMe(), m_level);
+		m_crystalProvider._0024cHc(_0024dMe(), list);
 	}
 
-	public int _0024rge()
+	public int _0024dMe()
 	{
-		return m_env._0024Pge();
+		return m_env._0024BMe();
 	}
 
-	public int _0024qge()
+	public int _0024cMe()
 	{
-		return m_env._0024qge();
+		return m_env._0024cMe();
 	}
 
-	public List<SBSectHuanShouCrystalInstance> _0024Qge()
+	public List<SBSectHuanShouCrystalInstance> _0024CMe()
 	{
-		return m_env._0024Qge();
+		return m_env._0024CMe();
 	}
 
-	public bool _0024Rge()
+	public bool _0024DMe()
 	{
-		ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(_0024qge());
+		ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(_0024cMe());
 		if (configDataSBSectHuanShouCrystalPlateInfo == null)
 		{
 			return false;
 		}
-		List<SBSectHuanShouCrystalInstance> list = _0024Qge();
+		List<SBSectHuanShouCrystalInstance> list = _0024CMe();
 		for (int i = 0; i < configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.Count; i++)
 		{
 			switch (configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(i).Type)
@@ -155,9 +155,9 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 				int p5 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(i).P2;
 				int p6 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(i).P3;
 				int num2 = 0;
-				for (int k = 0; k < _0024Qge().Count; k++)
+				for (int k = 0; k < _0024CMe().Count; k++)
 				{
-					if (list.get_Item(k) != null && list.get_Item(k)._0024TFe().Type == (SBSectHuanShouCrystalType)p4 && (p6 != 1 || k == 0) && (p6 != 2 || k != 0))
+					if (list.get_Item(k) != null && list.get_Item(k)._0024Fme().Type == (SBSectHuanShouCrystalType)p4 && (p6 != 1 || k == 0) && (p6 != 2 || k != 0))
 					{
 						num2++;
 					}
@@ -178,7 +178,7 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 				{
 					if (list.get_Item(j) != null && (p3 != 1 || j == 0) && (p3 != 2 || j != 0))
 					{
-						num += list.get_Item(j)._0024Cge((ActorSign)p);
+						num += list.get_Item(j)._0024Ome((ActorSign)p);
 					}
 				}
 				if (num < p2)
@@ -192,19 +192,19 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 		return true;
 	}
 
-	public int _0024sge()
+	public int _0024eMe()
 	{
 		return m_level;
 	}
 
-	public Fix64 _0024Sge()
+	public Fix64 _0024EMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_MovePointBaseMax);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_MovePointBaseMax);
 	}
 
-	public SkillFormType _0024tge()
+	public SkillFormType _0024fMe()
 	{
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_0024rge());
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_0024dMe());
 		if (configDataSBSectHuanShouBaseInfo == null)
 		{
 			return SkillFormType.SkillFormType_None;
@@ -217,91 +217,91 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 		return ConfigDataLoader.Instance.GetConfigDataSkillInfo(configDataCharacterInfo.InitNormalSkillId)?.GridSelectFormType ?? SkillFormType.SkillFormType_None;
 	}
 
-	public Fix64 _0024Tge()
+	public Fix64 _0024FMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_HpMaxWhite_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_HpMaxWhite_F);
 	}
 
-	public Fix64 _0024uge()
+	public Fix64 _0024gMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_HpMax_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_HpMax_F);
 	}
 
-	public Fix64 _0024Uge()
+	public Fix64 _0024GMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_AttackWhite_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_AttackWhite_F);
 	}
 
-	public Fix64 _0024vge()
+	public Fix64 _0024hMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_Attack_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_Attack_F);
 	}
 
-	public Fix64 _0024Vge()
+	public Fix64 _0024HMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_PhysicDefendWhite_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_PhysicDefendWhite_F);
 	}
 
-	public Fix64 _0024wge()
+	public Fix64 _0024iMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_PhysicDefend_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_PhysicDefend_F);
 	}
 
-	public Fix64 _0024Wge()
+	public Fix64 _0024IMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_SpiritWhite_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_SpiritWhite_F);
 	}
 
-	public Fix64 _0024xge()
+	public Fix64 _0024jMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_Spirit_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_Spirit_F);
 	}
 
-	public Fix64 _0024Xge()
+	public Fix64 _0024JMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_MagicDefendWhite_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_MagicDefendWhite_F);
 	}
 
-	public Fix64 _0024yge()
+	public Fix64 _0024kMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_MagicDefend_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_MagicDefend_F);
 	}
 
-	public Fix64 _0024Yge()
+	public Fix64 _0024KMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_CriticalRateWhite_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_CriticalRateWhite_F);
 	}
 
-	public Fix64 _0024zge()
+	public Fix64 _0024lMe()
 	{
-		return m_propertiesCalculater._0024ubC(PropertiesId.PropertiesId_CriticalRate_F);
+		return m_propertiesCalculater._0024qFC(PropertiesId.PropertiesId_CriticalRate_F);
 	}
 
-	public int _0024Zge(ActorSign _1)
+	public int _0024LMe(ActorSign _1)
 	{
 		int num = 0;
-		foreach (SBSectHuanShouCrystalInstance item in m_env._0024Qge())
+		foreach (SBSectHuanShouCrystalInstance item in m_env._0024CMe())
 		{
 			if (item != null)
 			{
-				num += item._0024Cge(_1);
+				num += item._0024Ome(_1);
 			}
 		}
 		return num;
 	}
 
-	public List<KeyValuePair<int, int>> _0024aGe()
+	public List<KeyValuePair<int, int>> _0024mMe()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (SBSectHuanShouCrystalInstance item in m_env._0024Qge())
+		foreach (SBSectHuanShouCrystalInstance item in m_env._0024CMe())
 		{
 			if (item == null)
 			{
 				continue;
 			}
-			foreach (SBSectHuanShouCrystalTermInfo item2 in item._0024XFe())
+			foreach (SBSectHuanShouCrystalTermInfo item2 in item._0024Jme())
 			{
-				if (item2 == null || !item._0024YFe(item2.SlotIdx))
+				if (item2 == null || !item._0024Kme(item2.SlotIdx))
 				{
 					continue;
 				}
@@ -362,8 +362,8 @@ public class SBSectHuanShouPrefabCommonInfo : ISBSectHuanShouPrefabCommonInfo
 		return dictionary.ToList();
 	}
 
-	public Fix64 _0024ffc(PropertiesId _1)
+	public Fix64 _0024EHc(PropertiesId _1)
 	{
-		return m_propertiesCalculater._0024ubC(_1);
+		return m_propertiesCalculater._0024qFC(_1);
 	}
 }

@@ -9,7 +9,7 @@ public class ActorBufExchangePosition : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 	}
 }

@@ -14,6 +14,6 @@ public class CharacterActorSignCliqueConditionInfo : CliqueSingleParamBoolCondit
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024gbC() == (ActorSign)GetParam(0);
+		return _1._0024cFC() == (ActorSign)GetParam(0);
 	}
 }

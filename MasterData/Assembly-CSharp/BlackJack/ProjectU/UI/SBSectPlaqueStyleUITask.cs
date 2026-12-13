@@ -132,8 +132,8 @@ public class SBSectPlaqueStyleUITask(string _1) : UITask(typeof(SBSectPlaqueStyl
 		{
 			return;
 		}
-		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024JyD();
-		if (_1 == projectUPlayerContext.GamePlayer._0024jyD())
+		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024HDe();
+		if (_1 == projectUPlayerContext.GamePlayer._0024hDe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectMsg1);
 			return;
@@ -165,8 +165,8 @@ public class SBSectPlaqueStyleUITask(string _1) : UITask(typeof(SBSectPlaqueStyl
 		{
 			return;
 		}
-		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024KyD();
-		if (_1 == projectUPlayerContext.GamePlayer._0024kyD())
+		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024IDe();
+		if (_1 == projectUPlayerContext.GamePlayer._0024iDe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectMsg1);
 			return;

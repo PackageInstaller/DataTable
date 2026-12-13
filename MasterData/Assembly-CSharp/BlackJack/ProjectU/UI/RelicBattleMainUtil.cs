@@ -15,7 +15,7 @@ public static class RelicBattleMainUtil
 	public static bool IsFuncOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_RelicBattle, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_RelicBattle, out var _))
 		{
 			if (_1)
 			{
@@ -27,8 +27,8 @@ public static class RelicBattleMainUtil
 		{
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_RelicBattle);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_RelicBattle);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -45,7 +45,7 @@ public static class RelicBattleMainUtil
 
 	public static void InitHistoryInfo()
 	{
-		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024vUd();
+		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024fZd();
 		if (enumerable != null && enumerable.Any())
 		{
 			new RelicBattleHisEntryGetRankNetTask(enumerable.ToList()).Send(null);
@@ -57,20 +57,20 @@ public static class RelicBattleMainUtil
 		int curEntryId = GetCurEntryId();
 		if (curEntryId == 0)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_RelicBattle, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RelicBattle, 0);
 			return;
 		}
 		int num = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_RelicBattle))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_RelicBattle))
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Mission, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Mission, num);
 		List<int>  = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, out );
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, out );
 		if ( == null)
 		{
 			 = new List<int>();
@@ -78,8 +78,8 @@ public static class RelicBattleMainUtil
 		foreach (int levelId in GetEntryIInfo(curEntryId).Config.LevelIds)
 		{
 			bool flag = IsLevelUnlock(curEntryId, levelId) && !.Contains(levelId);
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Level_ID), levelId);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Level_ID), levelId);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 		}
 	}
 
@@ -98,13 +98,13 @@ public static class RelicBattleMainUtil
 				list.Add(levelId);
 			}
 		}
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, list);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, list);
 	}
 
 	public static int GetCurEntryId()
 	{
-		return GameStaticVar.gamePlayer._0024aXD()?.ID ?? 0;
+		return GameStaticVar.gamePlayer._0024yCe()?.ID ?? 0;
 	}
 
 	public static int GetDifficulty()
@@ -119,7 +119,7 @@ public static class RelicBattleMainUtil
 		if (relicBattleDifficulty.Key != curEntryId || !configDataRelicBattleEntryInfo.Difficuties.Contains(relicBattleDifficulty.Value))
 		{
 			int num = 0;
-			int num2 = GameStaticVar.gamePlayer._0024VdD();
+			int num2 = GameStaticVar.gamePlayer._0024uiD();
 			num = configDataRelicBattleEntryInfo.Difficuties.get_Item(0);
 			foreach (int difficuty in configDataRelicBattleEntryInfo.Difficuties)
 			{
@@ -148,7 +148,7 @@ public static class RelicBattleMainUtil
 
 	public static RelicBattleEntryInfo GetEntryIInfo(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024ZxD(_1);
+		return GameStaticVar.gamePlayer._0024XCe(_1);
 	}
 
 	public static RelicBattleLevelInfo GetLevelInfo(int _1, int _1)
@@ -212,12 +212,12 @@ public static class RelicBattleMainUtil
 			if (_1)
 			{
 				stringBuilder.Append("<size=36>");
-				stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
 				stringBuilder.Append("</size>");
 			}
 			else
 			{
-				stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
 			}
 		}
 		else
@@ -237,12 +237,12 @@ public static class RelicBattleMainUtil
 			if (_1)
 			{
 				stringBuilder.Append("<size=36>");
-				stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
 				stringBuilder.Append("</size>");
 			}
 			else
 			{
-				stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
 			}
 		}
 		return stringBuilder.ToString();

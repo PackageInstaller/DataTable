@@ -7,32 +7,32 @@ public class ActorBufPack(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : A
 {
 	private readonly List<ActorBufBase> _0024pI = new List<ActorBufBase>();
 
-	protected override void _0024DgC(int _1)
+	protected override void _0024aKC(int _1)
 	{
 		foreach (ActorBufBase item in _0024pI)
 		{
-			item._0024egC(_1);
+			item._0024AKC(_1);
 		}
 	}
 
-	public override void _0024egC(int _1)
+	public override void _0024AKC(int _1)
 	{
-		base._0024egC(_1);
+		base._0024AKC(_1);
 		foreach (ActorBufBase item in _0024pI)
 		{
-			item._0024egC(_1);
+			item._0024AKC(_1);
 		}
 	}
 
-	public override bool _0024GgC()
+	public override bool _0024dKC()
 	{
-		if (!base._0024GgC())
+		if (!base._0024dKC())
 		{
 			return false;
 		}
 		foreach (ActorBufBase item in _0024pI)
 		{
-			if (!item._0024GgC())
+			if (!item._0024dKC())
 			{
 				return false;
 			}

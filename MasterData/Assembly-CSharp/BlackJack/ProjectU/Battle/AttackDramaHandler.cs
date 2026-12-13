@@ -228,7 +228,7 @@ public class AttackDramaHandler
 			{
 				m_moveProcessList.Add((ActionProcessPassiveMove)item);
 			}
-			else if (BattleHelper._0024mUb(item.Type))
+			else if (BattleHelper._0024QUb(item.Type))
 			{
 				m_otherProcessList.Add(item);
 			}
@@ -434,7 +434,7 @@ public class AttackDramaHandler
 				if (dramaBase is DramaOnHit)
 				{
 					DramaOnHit dramaOnHit = dramaBase as DramaOnHit;
-					int num = hitProcess.m_owner._0024EbC();
+					int num = hitProcess.m_owner._0024AFC();
 					HandleDramaOnHitDamage(dramaOnHit, hitProcess, i, list.Count, flag2, flag);
 					parallelProcessClip.Add(SetDramaStartCallBack(dramaOnHit, num));
 					AddHanledProcess(hitProcess);
@@ -447,7 +447,7 @@ public class AttackDramaHandler
 				{
 					DramaSpawnProjectile dramaSpawnProjectile = dramaBase as DramaSpawnProjectile;
 					DramaOnHit dramaOnHit2 = (DramaOnHit)DramaBase.CreateDrama(DramaBase.E_DramaType.E_OnHit);
-					int num2 = hitProcess.m_owner._0024EbC();
+					int num2 = hitProcess.m_owner._0024AFC();
 					dramaOnHit2.m_disableAnim = dramaSpawnProjectile.m_disableAnim;
 					dramaOnHit2.m_disableDamage = dramaSpawnProjectile.m_disableDamage;
 					dramaOnHit2.m_disableDamageZero = dramaSpawnProjectile.m_disableDamageZero;
@@ -457,11 +457,11 @@ public class AttackDramaHandler
 					parallelProcessClip.Add(SetDramaStartCallBack(dramaOnHit2, num2));
 					AddHanledProcess(hitProcess);
 					dramaSpawnProjectile.SetData(m_attacker.transform, num2, m_dramaBehavior.FlyObjetId.GetValueSafelyByLast(i, 0), dramaOnHit2, hitProcess.m_bufDir);
-					if (m_attackAdapter.attackProcess != null && Grid2D._0024afb(m_attackAdapter.attackProcess.m_centerGridForSeveralAoeSkill, Grid2D.Null))
+					if (m_attackAdapter.attackProcess != null && Grid2D._0024Bfb(m_attackAdapter.attackProcess.m_centerGridForSeveralAoeSkill, Grid2D.Null))
 					{
 						dramaSpawnProjectile.m_centerGridForSeveralAoeSkill = m_attackAdapter.attackProcess.m_centerGridForSeveralAoeSkill;
 					}
-					list2.Add(hitProcess.m_owner._0024EbC());
+					list2.Add(hitProcess.m_owner._0024AFC());
 				}
 			}
 		}
@@ -498,7 +498,7 @@ public class AttackDramaHandler
 				else if (dramaBase is DramaSpawnProjectile)
 				{
 					DramaSpawnProjectile obj = dramaBase as DramaSpawnProjectile;
-					int num = healProcess.m_owner._0024EbC();
+					int num = healProcess.m_owner._0024AFC();
 					DramaOnHit dramaOnHit2 = (DramaOnHit)DramaBase.CreateDrama(DramaBase.E_DramaType.E_OnHit);
 					HandleDramaOnHitHeal(dramaOnHit2, healProcess, i, list.Count);
 					parallelProcessClip.Add(SetDramaStartCallBack(dramaOnHit2));
@@ -552,7 +552,7 @@ public class AttackDramaHandler
 					HandleDramaOnHitOther(dramaOnHit2, otherProcess, j);
 					parallelProcessClip.Add(SetDramaStartCallBack(dramaOnHit2));
 					AddHanledProcess(otherProcess);
-					int num = otherProcess.m_owner._0024EbC();
+					int num = otherProcess.m_owner._0024AFC();
 					obj.SetData(m_attacker.transform, num, m_dramaBehavior.FlyObjetId.GetValueSafelyByLast(j, 0), dramaOnHit2);
 				}
 			}
@@ -569,7 +569,7 @@ public class AttackDramaHandler
 		ParallelProcessClip parallelProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ParallelProcessClip>();
 		foreach (ActionProcessPassiveMove moveProcess in m_moveProcessList)
 		{
-			if (m_needHandlePositiveMove && m_attackAdapter.skillAdapter != null && m_attackAdapter.skillAdapter.skillHead.m_targetActorIdsPositiveMove.Contains(moveProcess.m_owner._0024EbC()))
+			if (m_needHandlePositiveMove && m_attackAdapter.skillAdapter != null && m_attackAdapter.skillAdapter.skillHead.m_targetActorIdsPositiveMove.Contains(moveProcess.m_owner._0024AFC()))
 			{
 				AddHanledProcess(moveProcess);
 				continue;
@@ -587,7 +587,7 @@ public class AttackDramaHandler
 
 	private void HandleDramaOnHitDamage(DramaOnHit _1, ActionProcessOnHit _1, int _1, int _1, bool _1, bool _1)
 	{
-		int num = _1.m_owner._0024EbC();
+		int num = _1.m_owner._0024AFC();
 		HitBehaviourInfo valueSafely = m_hitBehaviourInfoList.GetValueSafely(_1, HitBehaviourInfo.defaultValue);
 		HitBehaviourInfo valueSafely2 = m_hitBehaviourInfoList.GetValueSafely(_1 - 1, HitBehaviourInfo.defaultValue);
 		OnHitCombatHandler onHitCombatHandler = null;
@@ -618,7 +618,7 @@ public class AttackDramaHandler
 		else
 		{
 			BloodChangeWrap bloodChangeWrap2 = GetBloodChangeWrap(num, -valueSafely.realDamageHp, -valueSafely.realDamageShield, -valueSafely.showDamageHp, -valueSafely.showDamageShield, _1, _1, num2, _1, _1: false, _1: true, _1: false, valueSafely.extraHpBarCurIndex);
-			if (m_attackAdapter.attackProcess != null && Grid2D._0024afb(m_attackAdapter.attackProcess.m_centerGridForSeveralAoeSkill, Grid2D.Null))
+			if (m_attackAdapter.attackProcess != null && Grid2D._0024Bfb(m_attackAdapter.attackProcess.m_centerGridForSeveralAoeSkill, Grid2D.Null))
 			{
 				bloodChangeWrap2.TargetGrid = m_attackAdapter.attackProcess.m_centerGridForSeveralAoeSkill;
 			}
@@ -628,7 +628,7 @@ public class AttackDramaHandler
 			}
 			else if (num2 != 0)
 			{
-				int num3 = ((_1.m_owner is BattleActorChar battleActorChar) ? battleActorChar._0024QeC() : 0);
+				int num3 = ((_1.m_owner is BattleActorChar battleActorChar) ? battleActorChar._0024MIC() : 0);
 				int hitEffect = GetHitEffect(num2, num3);
 				if (hitEffect != 0)
 				{
@@ -668,7 +668,7 @@ public class AttackDramaHandler
 
 	private int GetHitEffect(int _1, int _1)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = BattleHelper._0024vub(m_skillInfo, _1);
+		ConfigDataSkillInfo configDataSkillInfo = BattleHelper._0024Zub(m_skillInfo, _1);
 		if (_1 <= 0)
 		{
 			return configDataSkillInfo.OnHitDefenseEffect;
@@ -679,7 +679,7 @@ public class AttackDramaHandler
 	private void HandleDramaOnHitOther(DramaOnHit _1, ActionProcess _1, int _1)
 	{
 		OnHitOtherHandler obj = _1.CreateInstance(DramaOnHitType.Other) as OnHitOtherHandler;
-		int targetId = _1.m_owner._0024EbC();
+		int targetId = _1.m_owner._0024AFC();
 		HitBehaviourInfo valueSafely = m_hitBehaviourInfoList.GetValueSafely(_1, HitBehaviourInfo.defaultValue);
 		obj.targetId = targetId;
 		obj.process = _1;
@@ -691,10 +691,10 @@ public class AttackDramaHandler
 	private void HandleDramaOnHitHeal(DramaOnHit _1, ActionProcessHeal _1, int _1, int _1)
 	{
 		OnHitHealHandler obj = _1.CreateInstance(DramaOnHitType.Heal) as OnHitHealHandler;
-		int targetId = _1.m_owner._0024EbC();
+		int targetId = _1.m_owner._0024AFC();
 		HitBehaviourInfo valueSafely = m_hitBehaviourInfoList.GetValueSafely(_1, HitBehaviourInfo.defaultValue);
 		int num = ((_1.m_showShieldHeal >= 0) ? _1.m_showShieldHeal : 0);
-		BloodChangeWrap bloodChangeWrap = GetBloodChangeWrap(_1.m_owner._0024EbC(), _1.m_heal, _1.m_shieldHeal, _1.m_showHeal, num, _1, _1, 0, _1: false, _1: false, _1: false, _1.m_showShieldHeal != -1, valueSafely.extraHpBarCurIndex);
+		BloodChangeWrap bloodChangeWrap = GetBloodChangeWrap(_1.m_owner._0024AFC(), _1.m_heal, _1.m_shieldHeal, _1.m_showHeal, num, _1, _1, 0, _1: false, _1: false, _1: false, _1.m_showShieldHeal != -1, valueSafely.extraHpBarCurIndex);
 		obj.targetId = targetId;
 		obj.bloodChangeWrap = bloodChangeWrap;
 		obj.hitBehaviourInfo = valueSafely;
@@ -710,7 +710,7 @@ public class AttackDramaHandler
 	private void HandleDramaPassiveMove(DramaPassiveMove _1, ActionProcessPassiveMove _1)
 	{
 		PassiveMoveHandler passiveMoveHandler = _1.CreateInstance();
-		int actorId = _1.m_owner._0024EbC();
+		int actorId = _1.m_owner._0024AFC();
 		passiveMoveHandler.actorId = actorId;
 		passiveMoveHandler.targetGridPos = _1.m_location;
 		passiveMoveHandler.m_hideInMoveProcess = _1.m_hideInMoveProcess;
@@ -780,7 +780,7 @@ public class AttackDramaHandler
 				if (m_skillInfo != null && m_skillAdapter != null && m_skillInfo.SkillFuncType == SkillFuncType.SkillFuncType_SelectTargetAndDir)
 				{
 					Grid2D destLocation = m_skillAdapter.destLocation;
-					Grid2D grid2D = Grid2D._0024dfb(m_skillAdapter.destLocation2, destLocation);
+					Grid2D grid2D = Grid2D._0024Efb(m_skillAdapter.destLocation2, destLocation);
 					Vector3 vector = new Vector3(grid2D.X, 0f, grid2D.Y);
 					dramaPlayEfx.Set("dir", vector);
 				}
@@ -793,7 +793,7 @@ public class AttackDramaHandler
 				switch ()
 				{
 				case DramaAttachType.Self:
-					dramaPlayEfx.AddActorId(m_attackProcess.m_owner._0024EbC());
+					dramaPlayEfx.AddActorId(m_attackProcess.m_owner._0024AFC());
 					break;
 				case DramaAttachType.Enemy:
 					dramaPlayEfx.AddActorIdList(m_targetActorIdList);
@@ -852,15 +852,15 @@ public class AttackDramaHandler
 				{
 					for (int k = 0; k < m_hitProcessList.Count; k++)
 					{
-						dramaPlayEfx.AddActorId(m_hitProcessList.get_Item(k).m_owner._0024EbC());
+						dramaPlayEfx.AddActorId(m_hitProcessList.get_Item(k).m_owner._0024AFC());
 					}
 					for (int l = 0; l < m_healProcessList.Count; l++)
 					{
-						dramaPlayEfx.AddActorId(m_healProcessList.get_Item(l).m_owner._0024EbC());
+						dramaPlayEfx.AddActorId(m_healProcessList.get_Item(l).m_owner._0024AFC());
 					}
 					for (int m = 0; m < m_otherProcessList.Count; m++)
 					{
-						dramaPlayEfx.AddActorId(m_otherProcessList.get_Item(m).m_owner._0024EbC());
+						dramaPlayEfx.AddActorId(m_otherProcessList.get_Item(m).m_owner._0024AFC());
 					}
 					break;
 				}
@@ -870,7 +870,7 @@ public class AttackDramaHandler
 						BattleActorChar targetActor = m_attackAdapter.FindActionProcess<ActionProcessExchangePosition>().TargetActor;
 						if (targetActor != null)
 						{
-							int num4 = targetActor._0024EbC();
+							int num4 = targetActor._0024AFC();
 							dramaPlayEfx.AddActorId(num4);
 						}
 					}
@@ -879,7 +879,7 @@ public class AttackDramaHandler
 					HandleTargetActorOrProtector(dramaPlayEfx, _1: true);
 					break;
 				case DramaAttachType.SelfPos:
-					dramaPlayEfx.AddTargetPos(m_attackProcess.m_owner._0024pbC());
+					dramaPlayEfx.AddTargetPos(m_attackProcess.m_owner._0024lFC());
 					break;
 				}
 			}
@@ -906,7 +906,7 @@ public class AttackDramaHandler
 			grid2D = m_attackAdapter.attackProcess.m_centerGridForSeveralAoeSkill;
 			grid2D2 = grid2D;
 			grid2D3 = Grid2D.Null;
-			if (grid2D2.HasValue && (!grid2D2.HasValue || Grid2D._0024ZEb(grid2D2.GetValueOrDefault(), grid2D3)))
+			if (grid2D2.HasValue && (!grid2D2.HasValue || Grid2D._0024bfb(grid2D2.GetValueOrDefault(), grid2D3)))
 			{
 				grid2D = m_attackAdapter.attackProcess.m_centerEfxGridForSeveralAoeSkill;
 			}
@@ -915,7 +915,7 @@ public class AttackDramaHandler
 		{
 			grid2D2 = grid2D;
 			grid2D3 = Grid2D.Null;
-			if (!grid2D2.HasValue || (grid2D2.HasValue && !Grid2D._0024ZEb(grid2D2.GetValueOrDefault(), grid2D3)))
+			if (!grid2D2.HasValue || (grid2D2.HasValue && !Grid2D._0024bfb(grid2D2.GetValueOrDefault(), grid2D3)))
 			{
 				goto IL_0115;
 			}
@@ -937,7 +937,7 @@ public class AttackDramaHandler
 		}
 		grid2D2 = grid2D;
 		grid2D3 = Grid2D.Null;
-		if (!grid2D2.HasValue || (grid2D2.HasValue && Grid2D._0024afb(grid2D2.GetValueOrDefault(), grid2D3)))
+		if (!grid2D2.HasValue || (grid2D2.HasValue && Grid2D._0024Bfb(grid2D2.GetValueOrDefault(), grid2D3)))
 		{
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(grid2D.Value, ActorType.Actor);
 			if (sceneActor != null)
@@ -974,7 +974,7 @@ public class AttackDramaHandler
 		{
 			foreach (ActionProcessOnHit hitProcess in m_hitProcessList)
 			{
-				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(hitProcess.m_owner._0024EbC());
+				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(hitProcess.m_owner._0024AFC());
 				bool flag = (hitProcess.m_damageInfo.m_damageFlag & 2) > 0;
 				_1.actor = sceneActor;
 				_1.path = ConstDefine.m_dummyStateName;
@@ -1207,7 +1207,7 @@ public class AttackDramaHandler
 			int num = m_attackAdapter.skillHeadProcess.m_targetActorIdsPositiveMove.get_Item(i);
 			foreach (ActionProcessPassiveMove moveProcess in m_moveProcessList)
 			{
-				if (moveProcess.m_owner._0024EbC() == num)
+				if (moveProcess.m_owner._0024AFC() == num)
 				{
 					_1.AddPos(num, moveProcess.m_location);
 					break;
@@ -1245,10 +1245,10 @@ public class AttackDramaHandler
 		{
 			if (otherProcess is ActionProcessSummon actionProcessSummon && actionProcessSummon.m_actor is BattleActorGroundBuf)
 			{
-				list.Add(actionProcessSummon.m_actor._0024pbC());
-				if (Grid2D._0024ZEb(grid2D, Grid2D.Null))
+				list.Add(actionProcessSummon.m_actor._0024lFC());
+				if (Grid2D._0024bfb(grid2D, Grid2D.Null))
 				{
-					grid2D = actionProcessSummon.m_faced ?? actionProcessSummon.m_actor._0024pbC();
+					grid2D = actionProcessSummon.m_faced ?? actionProcessSummon.m_actor._0024lFC();
 				}
 			}
 		}
@@ -1396,7 +1396,7 @@ public class AttackDramaHandler
 	{
 		for (int i = 0; i < _1.Count; i++)
 		{
-			int num = (_1.get_Item(i) as ActionProcess).m_owner._0024EbC();
+			int num = (_1.get_Item(i) as ActionProcess).m_owner._0024AFC();
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 			if (!(sceneActor == null) && sceneActor.BattleActorInfo != null)
 			{
@@ -1406,7 +1406,7 @@ public class AttackDramaHandler
 					_1 = true;
 					_1 = rawLocation;
 				}
-				else if (Grid2D._0024YEb(_1, rawLocation) < Grid2D._0024YEb(_1, _1))
+				else if (Grid2D._0024afb(_1, rawLocation) < Grid2D._0024afb(_1, _1))
 				{
 					_1 = rawLocation;
 				}
@@ -1443,7 +1443,7 @@ public class AttackDramaHandler
 
 	private bool TryGetTarPos(out Grid2D _1, bool _1 = false)
 	{
-		if (!_1 && m_skillInfo != null && m_skillInfo.SkillFuncType == SkillFuncType.SkillFuncType_RushAndReverseAttack && m_attackProcess != null && Grid2D._0024afb(m_attackProcess.m_lookAtTargetGrid, Grid2D.Null))
+		if (!_1 && m_skillInfo != null && m_skillInfo.SkillFuncType == SkillFuncType.SkillFuncType_RushAndReverseAttack && m_attackProcess != null && Grid2D._0024Bfb(m_attackProcess.m_lookAtTargetGrid, Grid2D.Null))
 		{
 			_1 = m_attackProcess.m_lookAtTargetGrid;
 			return true;
@@ -1453,7 +1453,7 @@ public class AttackDramaHandler
 			if (_1)
 			{
 				_1 = m_skillAdapter.destLocation2;
-				return Grid2D._0024afb(_1, Grid2D.Null);
+				return Grid2D._0024Bfb(_1, Grid2D.Null);
 			}
 			_1 = m_skillAdapter.destLocation;
 			return true;
@@ -1467,7 +1467,7 @@ public class AttackDramaHandler
 		{
 			return true;
 		}
-		if (m_attackProcess != null && Grid2D._0024afb(m_attackProcess.m_lookAtTargetGrid, Grid2D.Null))
+		if (m_attackProcess != null && Grid2D._0024Bfb(m_attackProcess.m_lookAtTargetGrid, Grid2D.Null))
 		{
 			_1 = m_attackProcess.m_lookAtTargetGrid;
 			return true;
@@ -1477,7 +1477,7 @@ public class AttackDramaHandler
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_targetActorIdList.get_Item(0));
 			if (sceneActor != null && sceneActor.BattleActorInfo != null)
 			{
-				_1 = sceneActor.BattleActorInfo.BattleActor._0024pbC();
+				_1 = sceneActor.BattleActorInfo.BattleActor._0024lFC();
 				return true;
 			}
 		}
@@ -1597,7 +1597,7 @@ public class AttackDramaHandler
 
 	private void CollectTargetActorIds()
 	{
-		m_targetActorIdList.AddRange(m_attackProcess._0024kZA());
+		m_targetActorIdList.AddRange(m_attackProcess._0024LZA());
 		CollectTargetActorIds(m_hitProcessList);
 		CollectTargetActorIds(m_healProcessList);
 		CollectTargetActorIds(m_otherProcessList);
@@ -1609,7 +1609,7 @@ public class AttackDramaHandler
 		{
 			if (_1.get_Item(i) is ActionProcess { m_owner: not null } actionProcess)
 			{
-				int item = actionProcess.m_owner._0024EbC();
+				int item = actionProcess.m_owner._0024AFC();
 				if (!m_targetActorIdList.Contains(item))
 				{
 					m_targetActorIdList.Add(item);

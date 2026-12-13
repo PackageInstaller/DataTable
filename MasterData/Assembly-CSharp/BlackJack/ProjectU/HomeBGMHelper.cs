@@ -10,7 +10,7 @@ public static class HomeBGMHelper
 {
 	public static bool PlayHomeBGM()
 	{
-		int num = GameStaticVar.gamePlayer._0024QVD();
+		int num = GameStaticVar.gamePlayer._0024ibe();
 		Debug.Log("PlayHomeBGM: id " + num);
 		return PlayBGM(num);
 	}
@@ -34,7 +34,7 @@ public static class HomeBGMHelper
 	{
 		if (_1 != null)
 		{
-			return GameStaticVar.gamePlayer._0024pVD().Contains(_1.ID);
+			return GameStaticVar.gamePlayer._0024Gbe().Contains(_1.ID);
 		}
 		return false;
 	}
@@ -48,7 +48,7 @@ public static class HomeBGMHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameLocKey);
+			return ConfigDataUtils._0024MGb(_1.NameLocKey);
 		}
 		return string.Empty;
 	}
@@ -57,7 +57,7 @@ public static class HomeBGMHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DetailSingerLoc);
+			return ConfigDataUtils._0024MGb(_1.DetailSingerLoc);
 		}
 		return string.Empty;
 	}
@@ -66,7 +66,7 @@ public static class HomeBGMHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DetailComposeLoc);
+			return ConfigDataUtils._0024MGb(_1.DetailComposeLoc);
 		}
 		return string.Empty;
 	}
@@ -75,7 +75,7 @@ public static class HomeBGMHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DetailHeroLoc);
+			return ConfigDataUtils._0024MGb(_1.DetailHeroLoc);
 		}
 		return string.Empty;
 	}

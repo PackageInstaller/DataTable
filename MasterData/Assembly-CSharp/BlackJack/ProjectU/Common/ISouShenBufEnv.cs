@@ -6,39 +6,39 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ISouShenBufEnv
 {
-	ControllerId _0024FsC();
+	ControllerId _0024iWC();
 
-	SouShenBufBase _0024DsC(int _1, ISouShenBufOwner _1 = null);
+	SouShenBufBase _0024gWC(int _1, ISouShenBufOwner _1 = null);
 
-	void _0024gsC(Func<ControllerId, BattleSouShenCard, bool> _1);
+	void _0024IWC(Func<ControllerId, BattleSouShenCard, bool> _1);
 
-	void _0024GsC(Func<ControllerId, BattleSouShenCard, bool> _1);
+	void _0024jWC(Func<ControllerId, BattleSouShenCard, bool> _1);
 
-	void _0024BsC(int _1);
+	void _0024eWC(int _1);
 
-	void _0024hsC(int _1, BattleSouShenCard _1);
+	void _0024JWC(int _1, BattleSouShenCard _1);
 
-	void _0024HsC(IEnumerable<int> _1, BattleSouShenCard _1);
+	void _0024kWC(IEnumerable<int> _1, BattleSouShenCard _1);
 
-	PlayCardLock _0024isC();
+	PlayCardLock _0024KWC();
 
-	IEnumerable<BattleSouShenCard> _0024IsC(DrawCardLocation _1, int _1, bool _1 = true, Predicate<BattleSouShenCard> _1 = null, bool _1 = true);
+	IEnumerable<BattleSouShenCard> _0024lWC(DrawCardLocation _1, int _1, bool _1 = true, Predicate<BattleSouShenCard> _1 = null, bool _1 = true);
 
-	List<BattleSouShenCard> _0024jsC(int _1, Predicate<ConfigDataSouShenCardInfo> _1);
+	List<BattleSouShenCard> _0024LWC(int _1, Predicate<ConfigDataSouShenCardInfo> _1);
 
-	void _0024JsC(BattleSouShenCard _1, SouShenCardSrcType _1, bool _1 = true);
+	void _0024mWC(BattleSouShenCard _1, SouShenCardSrcType _1, bool _1 = true);
 
-	bool _0024esC(int _1);
+	bool _0024GWC(int _1);
 
-	int _0024EsC(int _1);
+	int _0024hWC(int _1);
 
-	BattleType _0024fsC();
+	BattleType _0024HWC();
 
-	List<BattleSouShenCard> _0024bsC();
+	List<BattleSouShenCard> _0024DWC();
 
-	List<SouShenBufBase> _0024csC();
+	List<SouShenBufBase> _0024EWC();
 
-	IBattleCompProcessQueue _0024CsC();
+	IBattleCompProcessQueue _0024fWC();
 
-	bool _0024ysC();
+	bool _0024AxC();
 }

@@ -57,7 +57,7 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1.OperationalActivityParms.get_Item(i).P1);
 			if (GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024TTD(configDataGiftStoreItemInfo.ID);
+				GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024lzD(configDataGiftStoreItemInfo.ID);
 				if (StoreGiftPanel.IsValidGiftGood(configDataGiftStoreItemInfo, giftStoreItem, datetime))
 				{
 					m_itemdts.Add(new GiftWareItemData
@@ -159,7 +159,7 @@ public class BFPanelGiftUIController : BFPanelBaseUIController
 			{
 				if (_1 > 1)
 				{
-					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024uTD(giftWareItemData.ItemCfg.ID, out var _2);
+					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(giftWareItemData.ItemCfg.ID, out var _2);
 					if (_2 != 0)
 					{
 						CommonUtility.ShowErrorCodeStringInfo(_2);

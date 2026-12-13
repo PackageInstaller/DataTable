@@ -7,13 +7,13 @@ public class BattleCompEventPipe4SouShenCard : BattleCompEventPipe
 	{
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		if (m_owner._0024BYC() is BattleCompPlayerEnv4SouShenCard item)
+		if (m_owner._0024Ddd() is BattleCompPlayerEnv4SouShenCard item)
 		{
 			m_processorList.Add(item);
 		}

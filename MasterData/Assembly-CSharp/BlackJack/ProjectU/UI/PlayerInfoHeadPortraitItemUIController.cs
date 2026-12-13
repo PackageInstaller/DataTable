@@ -64,8 +64,8 @@ public class PlayerInfoHeadPortraitItemUIController : UIControllerBase
 		m_redMark.SetActiveSafely(PlayerInfoUtility.IsHeadPortratNew(_1));
 		m_isSelect = _1;
 		m_headUIState.SetToUIStateExtra(m_isSelect ? "Select" : "Normal");
-		m_headObj.SetActiveSafely(m_headPortraitId == m_playerContext.GamePlayer._0024ydD());
-		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(m_playerContext.GamePlayer._0024XdD(), m_playerContext.GamePlayer._0024zdD());
+		m_headObj.SetActiveSafely(m_headPortraitId == m_playerContext.GamePlayer._0024WiD());
+		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(m_playerContext.GamePlayer._0024wiD(), m_playerContext.GamePlayer._0024XiD());
 		bool flag = characterShowInfoByHeadIcon != null && characterShowInfoByHeadIcon.OwnerCharId == _1;
 		m_showObj.SetActiveSafely(flag);
 	}

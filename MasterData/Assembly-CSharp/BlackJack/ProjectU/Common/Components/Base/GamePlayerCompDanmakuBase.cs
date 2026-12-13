@@ -9,7 +9,7 @@ public abstract class GamePlayerCompDanmakuBase : GamePlayerCompBase, IGamePlaye
 {
 	protected IDanmakuDataContainerBase m_dcBase;
 
-	private IGamePlayerCompBasicCtxBase _0024zhb;
+	private IGamePlayerCompBasicCtxBase _0024zjb;
 
 	protected GamePlayerCompDanmakuBase(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -27,17 +27,17 @@ public abstract class GamePlayerCompDanmakuBase : GamePlayerCompBase, IGamePlaye
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024FLd();
-		_0024zhb = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024fQB()._0024Iqd();
+		_0024zjb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public bool _0024UkD()
+	public bool _0024KPD()
 	{
-		return m_dcBase._0024lqe(_0024zhb._0024Jpd());
+		return m_dcBase._0024fWe(_0024zjb._0024NTd());
 	}
 
-	public bool _0024vkD(BattleType _1, int _1, out int _1)
+	public bool _0024lPD(BattleType _1, int _1, out int _1)
 	{
 		if (!Enum.IsDefined(typeof(BattleType), _1))
 		{
@@ -59,7 +59,7 @@ public abstract class GamePlayerCompDanmakuBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024VkD(BattleType _1, int _1, PostDanmakuEntry _1, out int _1)
+	public bool _0024LPD(BattleType _1, int _1, PostDanmakuEntry _1, out int _1)
 	{
 		if (!Enum.IsDefined(typeof(BattleType), _1))
 		{

@@ -17,8 +17,8 @@ public class ComposeRecipeItemPropUIController : UIControllerBase
 	public void ShowView(int _1, int _1)
 	{
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(_1);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExtraAddition);
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey) + text + ":";
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExtraAddition);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey) + text + ":";
 		m_valueText.text = CharacterUtil.GetPropertyValueById(_1, _1);
 	}
 }

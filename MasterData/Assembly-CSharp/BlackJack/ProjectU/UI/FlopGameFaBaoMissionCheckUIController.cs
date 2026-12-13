@@ -57,7 +57,7 @@ public class FlopGameFaBaoMissionCheckUIController : UIControllerBase
 	{
 		int num = 0;
 		int num2 = 0;
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024fyd();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
 		if (tearlessGateGameInfo != null)
 		{
 			if (tearlessGateGameInfo.UsedFaBaoList.Count > 0)

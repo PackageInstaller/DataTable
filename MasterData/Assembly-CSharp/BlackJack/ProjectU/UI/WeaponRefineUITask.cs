@@ -106,12 +106,12 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -161,19 +161,19 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 
 	private void OnWeaponRefine(WeaponInfo _1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SmeltCompose) || !GameStaticVar.gamePlayer._0024tDD(GameFunctionType.GameFunctionType_DivineWeaponRefine))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SmeltCompose) || !GameStaticVar.gamePlayer._0024RID(GameFunctionType.GameFunctionType_DivineWeaponRefine))
 		{
 			Debug.LogError("GMT or GameFunction not open!");
 			return;
 		}
 		int charId = _1.CharacterId;
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(charId);
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(charId);
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId) == null)
 		{
 			Debug.LogError("In WeaponManualUITask.DoWeaponGradeUp, ConfigDataCharacterInfo is null!");
 			return;
 		}
-		m_playerContext.GamePlayer._0024siD(charId, out var _2);
+		m_playerContext.GamePlayer._0024iND(charId, out var _2);
 		if (_2 != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -189,7 +189,7 @@ public sealed class WeaponRefineUITask(string _1) : UITask(typeof(WeaponRefineUI
 					if (characterWeaponGradeUpNetTask2.Result == 0)
 					{
 						m_weaponDetailsCtrl.ShowWeaponSuccess(charId);
-						m_weaponDetailsCtrl.ShowUI(staticActor._0024fid(), _1: false);
+						m_weaponDetailsCtrl.ShowUI(staticActor._0024HMd(), _1: false);
 					}
 					else
 					{

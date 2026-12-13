@@ -48,7 +48,7 @@ public class UnRealSea3DBLZCVoiceUIItemController : UIControllerBase
 		ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(_1.PerformanceId));
 		if (configDataCharacterPerformanceInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024iuD(_1.ID);
+			bool flag = GameStaticVar.gamePlayer._0024ZzD(_1.ID);
 			m_numberText.text = UIUtility.GetChineseNumbers(_1 + 1);
 			m_descStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Lock");
 			m_nameText.text = configDataCharacterPerformanceInfo.Name;

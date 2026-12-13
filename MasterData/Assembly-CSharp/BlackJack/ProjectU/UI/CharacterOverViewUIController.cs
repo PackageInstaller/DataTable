@@ -126,14 +126,14 @@ public class CharacterOverViewUIController : UIControllerBase
 		m_heroWrap.actionOnClick = OnActorClick;
 		m_dialogUICtrl = GameObjectUtility.AddControllerToGameObject<CharacterDialogUIController>(m_dialogObj);
 		gameObject.SetActive(value: true);
-		m_vertical_yup = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYUp);
-		m_vertical_ydown = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYDown);
-		m_vertical_xright = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXRight);
-		m_vertical_xleft = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXLeft);
-		m_horizon_yup = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYup);
-		m_horizon_yDown = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYDown);
-		m_horizon_xright = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXRight);
-		m_horizon_xleft = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXLeft);
+		m_vertical_yup = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYUp);
+		m_vertical_ydown = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYDown);
+		m_vertical_xright = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXRight);
+		m_vertical_xleft = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXLeft);
+		m_horizon_yup = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYup);
+		m_horizon_yDown = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYDown);
+		m_horizon_xright = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXRight);
+		m_horizon_xleft = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXLeft);
 	}
 
 	private void OnActorClick(FlatActorWrap _1)
@@ -151,10 +151,10 @@ public class CharacterOverViewUIController : UIControllerBase
 
 	public void UpdateViewInHeroOverView(CharacterShowInfo _1)
 	{
-		m_heroWrap.SetActor(_1.m_info._0024ReC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_heroWrap.SetActor(_1.m_info._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_heroWrap.SetNormalColor();
 		m_heroWrap.Stop(0f);
-		m_dialogUICtrl.InitDialog(_1.m_info._0024ReC(), CharacterDialogUIController.DialogShowState.OverView, m_heroWrap);
+		m_dialogUICtrl.InitDialog(_1.m_info._0024NIC(), CharacterDialogUIController.DialogShowState.OverView, m_heroWrap);
 	}
 
 	public void SetUIParams(Vector2 _1, Vector2 _1, float _1)

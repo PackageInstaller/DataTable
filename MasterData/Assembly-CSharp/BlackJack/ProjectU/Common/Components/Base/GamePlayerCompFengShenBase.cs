@@ -35,24 +35,24 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return "FengShen";
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 		if (m_compActivityBase != null)
 		{
 			m_compActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 			{
-				if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_FengShen)
+				if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_FengShen)
 				{
-					_0024OsB(iLBOperationalActivityBase);
-					m_dcBase._0024mRe();
+					_0024JtB(iLBOperationalActivityBase);
+					m_dcBase._0024gye();
 				}
 			};
 			m_compActivityBase.EventOnOperationalActivityStarted -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 			{
-				if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_FengShen)
+				if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_FengShen)
 				{
-					_0024osB(iLBOperationalActivityBase);
+					_0024jtB(iLBOperationalActivityBase);
 				}
 			};
 		}
@@ -65,51 +65,51 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024Kmd();
-		m_compActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
+		m_dcBase = _0024fQB()._0024NQd();
+		m_compActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
 		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_FengShen)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_FengShen)
 			{
-				_0024OsB(iLBOperationalActivityBase);
-				m_dcBase._0024mRe();
+				_0024JtB(iLBOperationalActivityBase);
+				m_dcBase._0024gye();
 			}
 		};
 		m_compActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_FengShen)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_FengShen)
 			{
-				_0024osB(iLBOperationalActivityBase);
+				_0024jtB(iLBOperationalActivityBase);
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024gFd(this);
-		m_compBattleBase._0024iFd(this);
+		m_compBattleBase._0024Ikd(this);
+		m_compBattleBase._0024Kkd(this);
 		return true;
 	}
 
-	public ConfigDataFengShenEntryInfo _0024SND()
+	public ConfigDataFengShenEntryInfo _0024ItD()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compActivityBase._0024dTD(OperationalActivityType.OperationalActivityType_FengShen, ActivtyOpenLimitFlag.InOperation);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compActivityBase._0024UYD(OperationalActivityType.OperationalActivityType_FengShen, ActivtyOpenLimitFlag.InOperation);
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024ECe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
 		if (configDataOperationalActivityInfo == null)
 		{
 			return null;
@@ -122,13 +122,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return ConfigDataLoader.Instance.GetConfigDataFengShenEntryInfo(p);
 	}
 
-	public bool _0024tND(int _1, int _1, out int _1)
+	public bool _0024jtD(int _1, int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024SND();
+		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024ItD();
 		if (configDataFengShenEntryInfo == null)
 		{
 			_1 = 14857;
@@ -150,12 +150,12 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = -111;
 			return false;
 		}
-		if (m_dcBase._0024NRe() != null)
+		if (m_dcBase._0024Hye() != null)
 		{
 			_1 = 14859;
 			return false;
 		}
-		int num = m_dcBase._0024dse(_1);
+		int num = m_dcBase._0024xye(_1);
 		if (num == 0)
 		{
 			if (configDataFengShenEntryInfo.StartRoundId != _1)
@@ -178,20 +178,20 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				return false;
 			}
 		}
-		if (!m_compConditionBase._0024kkD(configDataFengShenRoundInfo.UnlockConditions, out _1))
+		if (!m_compConditionBase._0024aPD(configDataFengShenRoundInfo.UnlockConditions, out _1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024TND(out int _1)
+	public bool _0024JtD(out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		if (m_dcBase._0024NRe() == null)
+		if (m_dcBase._0024Hye() == null)
 		{
 			_1 = 14850;
 			return false;
@@ -200,13 +200,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public bool _0024uND(int _1, out int _1)
+	public bool _0024ktD(int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			_1 = 14850;
@@ -264,13 +264,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public bool _0024UND(int _1, int _1, bool _1, out int _1)
+	public bool _0024KtD(int _1, int _1, bool _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			_1 = 14850;
@@ -287,42 +287,42 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = 1025;
 			return false;
 		}
-		IStaticActor staticActor = _0024IsB(_1);
+		IStaticActor staticActor = _0024DtB(_1);
 		if (staticActor == null)
 		{
 			_1 = 3200;
 			return false;
 		}
-		return staticActor._0024VCC(_1, _1, out _1);
+		return staticActor._0024rhC(_1, _1, out _1);
 	}
 
-	public bool _0024vND(int _1, int _1, bool _1, out int _1)
+	public bool _0024ltD(int _1, int _1, bool _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		if (m_dcBase._0024NRe() == null)
+		if (m_dcBase._0024Hye() == null)
 		{
 			_1 = 14850;
 			return false;
 		}
-		IStaticActor staticActor = _0024IsB(_1);
+		IStaticActor staticActor = _0024DtB(_1);
 		if (staticActor == null)
 		{
 			_1 = 3200;
 			return false;
 		}
-		return staticActor._0024LHd(_1, _1, out _1);
+		return staticActor._0024omd(_1, _1, out _1);
 	}
 
-	public bool _0024VND(int _1, out int _1)
+	public bool _0024LtD(int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			_1 = 14850;
@@ -344,14 +344,14 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = 14883;
 			return false;
 		}
-		if (m_dcBase._0024yRe(_1))
+		if (m_dcBase._0024sye(_1))
 		{
 			_1 = 14866;
 			return false;
 		}
 		foreach (int preNode in configDataFengShenPracticeNodeInfo.PreNodes)
 		{
-			if (!m_dcBase._0024yRe(preNode))
+			if (!m_dcBase._0024sye(preNode))
 			{
 				_1 = 14867;
 				return false;
@@ -359,7 +359,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 		foreach (FengShenTrainingProperty item in configDataFengShenPracticeNodeInfo.NeedTrainingProperty)
 		{
-			if (_0024KsB(item.Type) < item.Value)
+			if (_0024FtB(item.Type) < item.Value)
 			{
 				_1 = 14868;
 				return false;
@@ -368,13 +368,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public bool _0024wND(out int _1)
+	public bool _0024mtD(out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			_1 = 14850;
@@ -421,19 +421,19 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public bool _0024WND(List<int> _1, out int _1)
+	public bool _0024MtD(List<int> _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024SND();
+		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024ItD();
 		if (configDataFengShenEntryInfo == null)
 		{
 			_1 = 14857;
 			return false;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			_1 = 14850;
@@ -464,13 +464,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public bool _0024xND(out int _1)
+	public bool _0024ntD(out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			_1 = 14850;
@@ -508,8 +508,8 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = -111;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024IUD())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
 		{
 			_1 = 8946;
 			return false;
@@ -517,9 +517,9 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public IEnumerable<FengShenTrainingPropertyType> _0024XND(int _1)
+	public IEnumerable<FengShenTrainingPropertyType> _0024NtD(int _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			yield break;
@@ -533,9 +533,9 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	public IEnumerable<int> _0024yND(int _1)
+	public IEnumerable<int> _0024otD(int _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			yield break;
@@ -549,19 +549,19 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	public IStaticActor _0024YND(int _1)
+	public IStaticActor _0024OtD(int _1)
 	{
-		return _0024IsB(_1);
+		return _0024DtB(_1);
 	}
 
-	public IEnumerable<IStaticActor> _0024zND()
+	public IEnumerable<IStaticActor> _0024ptD()
 	{
-		return _0024jsB();
+		return _0024etB();
 	}
 
-	public int _0024ZND()
+	public int _0024PtD()
 	{
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			return 0;
@@ -579,42 +579,42 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return num;
 	}
 
-	public void _0024aoD()
+	public void _0024qtD()
 	{
-		m_dcBase._0024mRe();
+		m_dcBase._0024gye();
 	}
 
-	public bool _0024AoD(int _1, out int _1)
+	public bool _0024QtD(int _1, out int _1)
 	{
-		if (m_dcBase._0024NRe() == null)
+		if (m_dcBase._0024Hye() == null)
 		{
 			_1 = 14850;
 			return false;
 		}
-		_0024hsB(_1);
+		_0024ctB(_1);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024boD(int _1, out int _1)
+	public bool _0024rtD(int _1, out int _1)
 	{
-		if (m_dcBase._0024NRe() == null)
+		if (m_dcBase._0024Hye() == null)
 		{
 			_1 = 14850;
 			return false;
 		}
-		m_dcBase._0024zRe(_1);
+		m_dcBase._0024tye(_1);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024BoD(int _1, int _1, out int _1)
+	public bool _0024RtD(int _1, int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FengShen, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FengShen, out _1))
 		{
 			return false;
 		}
-		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024SND();
+		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024ItD();
 		if (configDataFengShenEntryInfo == null)
 		{
 			_1 = 14857;
@@ -647,36 +647,36 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = 14858;
 			return false;
 		}
-		m_dcBase._0024Dse(_1, _1);
+		m_dcBase._0024Xye(_1, _1);
 		return true;
 	}
 
-	public bool _0024coD(FengShenTrainingPropertyType _1, int _1, out int _1)
+	public bool _0024stD(FengShenTrainingPropertyType _1, int _1, out int _1)
 	{
-		if (m_dcBase._0024NRe() == null)
+		if (m_dcBase._0024Hye() == null)
 		{
 			_1 = 14850;
 			return false;
 		}
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo != null)
 		{
-			_0024LsB(_1, _1);
+			_0024GtB(_1, _1);
 			fengShenTrainingInfo.PropertiesDailyBase.set_Item(_1, _1);
-			m_dcBase._0024bse(fengShenTrainingInfo);
+			m_dcBase._0024vye(fengShenTrainingInfo);
 		}
 		_1 = 0;
 		return true;
 	}
 
-	public void _0024CoD(int _1)
+	public void _0024StD(int _1)
 	{
-		m_dcBase._0024pRe(_1);
+		m_dcBase._0024jye(_1);
 	}
 
-	public void _0024doD(bool _1, int _1, int _1)
+	public void _0024ttD(bool _1, int _1, int _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			return;
@@ -693,12 +693,12 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		{
 			fengShenTrainingInfo.EventEffectGroups.Remove((FengShenEffectGroupInfo fengShenEffectGroupInfo) => fengShenEffectGroupInfo.GroupId == _1);
 		}
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	public void _0024DoD(bool _1, int _1, int _1)
+	public void _0024TtD(bool _1, int _1, int _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			return;
@@ -715,12 +715,12 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		{
 			fengShenTrainingInfo.InstructionInfos.Remove((FengShenTrainingInstructionInfo fengShenTrainingInstructionInfo) => fengShenTrainingInstructionInfo.Id == _1);
 		}
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	public void _0024eoD(bool _1, int _1)
+	public void _0024utD(bool _1, int _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo != null)
 		{
 			if (_1)
@@ -731,106 +731,106 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			{
 				fengShenTrainingInfo.TrainingSkillIds.Remove(_1);
 			}
-			m_dcBase._0024bse(fengShenTrainingInfo);
+			m_dcBase._0024vye(fengShenTrainingInfo);
 		}
 	}
 
-	public void _0024EoD(int _1, int _1)
+	public void _0024UtD(int _1, int _1)
 	{
-		m_dcBase._0024Ese(_1, _1, _1: false);
+		m_dcBase._0024Yye(_1, _1, _1: false);
 	}
 
-	private void _0024bsB(ILBOperationalActivityBase _1)
+	private void _0024wSB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_FengShen)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_FengShen)
 		{
-			_0024osB(_1);
+			_0024jtB(_1);
 		}
 	}
 
-	private void _0024BsB(ILBOperationalActivityBase _1)
+	private void _0024WSB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_FengShen)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_FengShen)
 		{
-			_0024OsB(_1);
-			m_dcBase._0024mRe();
+			_0024JtB(_1);
+			m_dcBase._0024gye();
 		}
 	}
 
-	protected void _0024csB(int _1, int _1)
+	protected void _0024xSB(int _1, int _1)
 	{
 		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1);
 		int initTeamLevel = configDataFengShenRoundInfo.InitTeamLevel;
 		bool isSixSkillPoint = configDataFengShenRoundInfo.IsSixSkillPoint;
-		m_dcBase._0024MRe(_1, _1, initTeamLevel);
-		FengShenActorInfo fengShenActorInfo = _0024isB(_1, _1, initTeamLevel, isSixSkillPoint);
-		m_dcBase._0024uRe(fengShenActorInfo);
+		m_dcBase._0024Gye(_1, _1, initTeamLevel);
+		FengShenActorInfo fengShenActorInfo = _0024dtB(_1, _1, initTeamLevel, isSixSkillPoint);
+		m_dcBase._0024oye(fengShenActorInfo);
 		ConfigDataFengShenRoundChiefRelationInfo relationInfo = ConfigDataFengShenRoundChiefRelationInfo.GetRelationInfo(_1, _1);
 		foreach (int soldier in relationInfo.Soldiers)
 		{
-			fengShenActorInfo = _0024isB(_1, soldier, initTeamLevel, isSixSkillPoint);
-			m_dcBase._0024uRe(fengShenActorInfo);
+			fengShenActorInfo = _0024dtB(_1, soldier, initTeamLevel, isSixSkillPoint);
+			m_dcBase._0024oye(fengShenActorInfo);
 		}
-		_0024lsB(relationInfo.InitTrainingProperty);
-		_0024MsB(configDataFengShenRoundInfo.InitTrainingInstructions);
-		foreach (int missionId in _0024SND().MissionIds)
+		_0024gtB(relationInfo.InitTrainingProperty);
+		_0024HtB(configDataFengShenRoundInfo.InitTrainingInstructions);
+		foreach (int missionId in _0024ItD().MissionIds)
 		{
-			m_compMissionBase._0024YRD(missionId);
+			m_compMissionBase._0024qxD(missionId);
 		}
 	}
 
-	protected void _0024CsB()
+	protected void _0024XSB()
 	{
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		m_staticActors.Clear();
-		m_dcBase._0024nRe();
+		m_dcBase._0024hye();
 		m_operateLog.OutputFengShenOperateLog(fengShenRoundInfo, null, null, false);
 	}
 
-	protected void _0024dsB(int _1)
+	protected void _0024ySB(int _1)
 	{
-		m_dcBase._0024PRe(_1);
-		int num = m_dcBase._0024oRe();
-		int num2 = m_dcBase._0024QRe();
+		m_dcBase._0024Jye(_1);
+		int num = m_dcBase._0024iye();
+		int num2 = m_dcBase._0024Kye();
 		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(num);
-		FengShenActorInfo fengShenActorInfo = _0024isB(num, _1, num2, configDataFengShenRoundInfo.IsSixSkillPoint);
-		m_dcBase._0024uRe(fengShenActorInfo);
+		FengShenActorInfo fengShenActorInfo = _0024dtB(num, _1, num2, configDataFengShenRoundInfo.IsSixSkillPoint);
+		m_dcBase._0024oye(fengShenActorInfo);
 		ConfigDataFengShenAssistInfo configDataFengShenAssistInfo = ConfigDataLoader.Instance.GetConfigDataFengShenAssistInfo(_1);
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		fengShenTrainingInfo.TrainingSkillIds.Insert(0, configDataFengShenAssistInfo.TrainingSkill);
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	protected void _0024DsB(int _1, int _1, bool _1)
+	protected void _0024YSB(int _1, int _1, bool _1)
 	{
-		_0024IsB(_1)._0024lHd(_1, _1, out var _);
-		m_dcBase._0024vRe(_1, _1, _1);
+		_0024DtB(_1)._0024Nmd(_1, _1, out var _);
+		m_dcBase._0024pye(_1, _1, _1);
 	}
 
-	protected void _0024esB(int _1, int _1, bool _1)
+	protected void _0024zSB(int _1, int _1, bool _1)
 	{
-		_0024IsB(_1)._0024MHd(_1, _1, out var _);
-		m_dcBase._0024VRe(_1, _1, _1);
+		_0024DtB(_1)._0024pmd(_1, _1, out var _);
+		m_dcBase._0024Pye(_1, _1, _1);
 	}
 
-	protected void _0024EsB(int _1)
+	protected void _0024ZSB(int _1)
 	{
 		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(_1);
-		m_dcBase._0024YRe(_1);
+		m_dcBase._0024Sye(_1);
 		if (configDataFengShenPracticeNodeInfo.UnlockFaBaoId > 0)
 		{
-			int num = _0024SND()?.MaxSelectFaBaoCount ?? 0;
-			m_dcBase._0024xRe(configDataFengShenPracticeNodeInfo.UnlockFaBaoId, num);
+			int num = _0024ItD()?.MaxSelectFaBaoCount ?? 0;
+			m_dcBase._0024rye(configDataFengShenPracticeNodeInfo.UnlockFaBaoId, num);
 		}
-		_0024hsB(configDataFengShenPracticeNodeInfo.AddTeamExp);
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.FengShenPractice, _1));
+		_0024ctB(configDataFengShenPracticeNodeInfo.AddTeamExp);
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FengShenPractice, _1));
 		string text = JsonConvert.SerializeObject(new Dictionary<string, int> { { "experience", configDataFengShenPracticeNodeInfo.AddTeamExp } });
-		m_operateLog.OutputFengShenOperateLog(m_dcBase._0024NRe(), FengShenLogAction.Practice, text);
+		m_operateLog.OutputFengShenOperateLog(m_dcBase._0024Hye(), FengShenLogAction.Practice, text);
 	}
 
-	protected void _0024fsB()
+	protected void _0024atB()
 	{
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		int schedule = fengShenRoundInfo.Schedule;
 		int num;
 		if (schedule == -1)
@@ -844,51 +844,51 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			if (configDataFengShenScheduleInfo.IsLoopEnd)
 			{
 				int assistId = fengShenRoundInfo.AssistId;
-				m_dcBase._0024qRe();
-				m_dcBase._0024URe(assistId);
+				m_dcBase._0024kye();
+				m_dcBase._0024Oye(assistId);
 				m_staticActors.Remove(assistId);
 				int num2 = fengShenRoundInfo.Loop + 1;
-				m_dcBase._0024ORe(num2);
+				m_dcBase._0024Iye(num2);
 			}
 		}
-		_0024foD(num);
+		_0024vtD(num);
 	}
 
-	protected void _0024FsB(List<int> _1)
+	protected void _0024AtB(List<int> _1)
 	{
-		m_dcBase._0024WRe(_1);
+		m_dcBase._0024Qye(_1);
 	}
 
-	protected void _0024gsB()
+	protected void _0024btB()
 	{
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		int num = ConfigDataFengShenRoundChiefRelationInfo.GetRelationInfo(fengShenRoundInfo.Round, fengShenRoundInfo.ChiefId).LoopBattleScenes.get_Item(fengShenRoundInfo.Loop);
-		m_compBattleBase._0024Hfd(BattleType.BattleType_FengShen, fengShenRoundInfo.Round, fengShenRoundInfo.ChiefId, fengShenRoundInfo.Loop, num);
+		m_compBattleBase._0024JJd(BattleType.BattleType_FengShen, fengShenRoundInfo.Round, fengShenRoundInfo.ChiefId, fengShenRoundInfo.Loop, num);
 	}
 
-	protected void _0024GsB(int _1, bool _1, List<int> _1)
+	protected void _0024BtB(int _1, bool _1, List<int> _1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		bool? flag = null;
 		if (_1)
 		{
-			m_dcBase._0024sRe(_1: true);
-			m_dcBase._0024Gse();
+			m_dcBase._0024mye(_1: true);
+			m_dcBase._0024AYe();
 			if (ConfigDataLoader.Instance.GetConfigDataFengShenScheduleInfo(fengShenRoundInfo.Schedule).IsLoopEnd)
 			{
 				int num = fengShenRoundInfo.Loop + 1;
 				ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(fengShenRoundInfo.Round);
 				if (num >= configDataFengShenRoundInfo.MaxLoopCount)
 				{
-					m_dcBase._0024Dse(fengShenRoundInfo.ChiefId, fengShenRoundInfo.Round);
-					m_dcBase._0024nRe();
+					m_dcBase._0024Xye(fengShenRoundInfo.ChiefId, fengShenRoundInfo.Round);
+					m_dcBase._0024hye();
 					m_staticActors.Clear();
 					flag = true;
 				}
 			}
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.FengShenBattleFinish, _1, _1 ? 1 : 0));
-		m_compBattleBase._0024nfd();
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FengShenBattleFinish, _1, _1 ? 1 : 0));
+		m_compBattleBase._0024pJd();
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.Add("result", (!_1) ? 1 : 0);
 		if (_1 != null)
@@ -899,22 +899,22 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		m_operateLog.OutputFengShenOperateLog(fengShenRoundInfo, FengShenLogAction.Battle, text, flag);
 	}
 
-	private void _0024hsB(int _1)
+	private void _0024ctB(int _1)
 	{
 		if (_1 > 0)
 		{
-			int num = m_dcBase._0024QRe();
-			int num2 = _0024HsB(_1);
+			int num = m_dcBase._0024Kye();
+			int num2 = _0024CtB(_1);
 			if (num < num2)
 			{
-				_0024ksB(num2);
+				_0024ftB(num2);
 			}
 		}
 	}
 
-	private int _0024HsB(int _1)
+	private int _0024CtB(int _1)
 	{
-		m_dcBase._0024rRe(out var _2, out var _3);
+		m_dcBase._0024lye(out var _2, out var _3);
 		int maxLevel = ConfigDataFengShenLevelInfo.GetMaxLevel();
 		if (_2 >= maxLevel)
 		{
@@ -932,11 +932,11 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		{
 			_3 = 0;
 		}
-		m_dcBase._0024RRe(_2, _3);
+		m_dcBase._0024Lye(_2, _3);
 		return _2;
 	}
 
-	private FengShenActorInfo _0024isB(int _1, int _1, int _1, bool _1)
+	private FengShenActorInfo _0024dtB(int _1, int _1, int _1, bool _1)
 	{
 		FengShenActorInfo fengShenActorInfo = new FengShenActorInfo
 		{
@@ -947,39 +947,39 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		{
 			return fengShenActorInfo;
 		}
-		IStaticActor staticActor = StaticActor.Builder._0024unB(_1, _1, _1, StaticActorSourceFromType.FengShen);
+		IStaticActor staticActor = StaticActor.Builder._0024poB(_1, _1, _1, StaticActorSourceFromType.FengShen);
 		if (staticActor == null)
 		{
 			return fengShenActorInfo;
 		}
-		staticActor._0024nHd();
+		staticActor._0024Pmd();
 		int _2;
 		foreach (int skill in skillInfo.Skills)
 		{
-			if (staticActor._0024VCC(_1: true, skill, out _2))
+			if (staticActor._0024rhC(_1: true, skill, out _2))
 			{
-				staticActor._0024lHd(_1: true, skill, out _2);
+				staticActor._0024Nmd(_1: true, skill, out _2);
 				fengShenActorInfo.Skills.Add(skill);
 			}
 		}
 		foreach (int passiveSkill in skillInfo.PassiveSkills)
 		{
-			if (staticActor._0024VCC(_1: false, passiveSkill, out _2))
+			if (staticActor._0024rhC(_1: false, passiveSkill, out _2))
 			{
-				staticActor._0024lHd(_1: false, passiveSkill, out _2);
+				staticActor._0024Nmd(_1: false, passiveSkill, out _2);
 				fengShenActorInfo.PassiveSkills.Add(passiveSkill);
 			}
 		}
 		return fengShenActorInfo;
 	}
 
-	protected IStaticActor _0024IsB(int _1)
+	protected IStaticActor _0024DtB(int _1)
 	{
 		if (m_staticActors.TryGetValue(_1, out var value))
 		{
 			return value;
 		}
-		value = _0024JsB(_1);
+		value = _0024EtB(_1);
 		if (value != null)
 		{
 			m_staticActors.Add(_1, value);
@@ -987,49 +987,49 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return value;
 	}
 
-	protected IEnumerable<IStaticActor> _0024jsB()
+	protected IEnumerable<IStaticActor> _0024etB()
 	{
-		foreach (int item in m_dcBase._0024TRe())
+		foreach (int item in m_dcBase._0024Nye())
 		{
-			yield return _0024IsB(item);
+			yield return _0024DtB(item);
 		}
 	}
 
-	private IStaticActor _0024JsB(int _1)
+	private IStaticActor _0024EtB(int _1)
 	{
-		FengShenActorInfo fengShenActorInfo = m_dcBase._0024tRe(_1);
+		FengShenActorInfo fengShenActorInfo = m_dcBase._0024nye(_1);
 		if (fengShenActorInfo == null)
 		{
 			return null;
 		}
-		int num = m_dcBase._0024oRe();
+		int num = m_dcBase._0024iye();
 		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(num);
 		if (configDataFengShenRoundInfo == null)
 		{
 			return null;
 		}
-		IStaticActor staticActor = StaticActor.Builder._0024unB(_1, m_dcBase._0024QRe(), configDataFengShenRoundInfo.IsSixSkillPoint, StaticActorSourceFromType.FengShen);
+		IStaticActor staticActor = StaticActor.Builder._0024poB(_1, m_dcBase._0024Kye(), configDataFengShenRoundInfo.IsSixSkillPoint, StaticActorSourceFromType.FengShen);
 		if (staticActor == null)
 		{
 			return null;
 		}
-		staticActor._0024nHd();
-		staticActor._0024PCC(fengShenActorInfo.Skills);
-		staticActor._0024tCC(fengShenActorInfo.PassiveSkills);
+		staticActor._0024Pmd();
+		staticActor._0024lhC(fengShenActorInfo.Skills);
+		staticActor._0024OhC(fengShenActorInfo.PassiveSkills);
 		return staticActor;
 	}
 
-	private void _0024ksB(int _1)
+	private void _0024ftB(int _1)
 	{
-		int num = m_dcBase._0024oRe();
-		foreach (int item in m_dcBase._0024TRe())
+		int num = m_dcBase._0024iye();
+		foreach (int item in m_dcBase._0024Nye())
 		{
-			IStaticActor staticActor = _0024IsB(item);
+			IStaticActor staticActor = _0024DtB(item);
 			if (staticActor == null)
 			{
 				continue;
 			}
-			staticActor._0024BGd(_1);
+			staticActor._0024eld(_1);
 			ConfigDataFengShenSkillInfo skillInfo = ConfigDataFengShenSkillInfo.GetSkillInfo(num, item, _1);
 			if (skillInfo == null)
 			{
@@ -1038,50 +1038,50 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			int _2;
 			foreach (int skill in skillInfo.Skills)
 			{
-				if (staticActor._0024VCC(_1: true, skill, out _2))
+				if (staticActor._0024rhC(_1: true, skill, out _2))
 				{
-					staticActor._0024lHd(_1: true, skill, out _2);
-					m_dcBase._0024vRe(item, skill, _1: true);
+					staticActor._0024Nmd(_1: true, skill, out _2);
+					m_dcBase._0024pye(item, skill, _1: true);
 				}
 			}
 			foreach (int passiveSkill in skillInfo.PassiveSkills)
 			{
-				if (staticActor._0024VCC(_1: false, passiveSkill, out _2))
+				if (staticActor._0024rhC(_1: false, passiveSkill, out _2))
 				{
-					staticActor._0024lHd(_1: false, passiveSkill, out _2);
-					m_dcBase._0024vRe(item, passiveSkill, _1: false);
+					staticActor._0024Nmd(_1: false, passiveSkill, out _2);
+					m_dcBase._0024pye(item, passiveSkill, _1: false);
 				}
 			}
 		}
 	}
 
-	protected virtual void _0024foD(int _1)
+	protected virtual void _0024vtD(int _1)
 	{
 		ConfigDataFengShenScheduleInfo configDataFengShenScheduleInfo = ConfigDataLoader.Instance.GetConfigDataFengShenScheduleInfo(_1);
 		if (configDataFengShenScheduleInfo == null)
 		{
 			return;
 		}
-		m_dcBase._0024pRe(_1);
-		m_dcBase._0024sRe(_1: false);
-		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(m_dcBase._0024oRe());
+		m_dcBase._0024jye(_1);
+		m_dcBase._0024mye(_1: false);
+		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(m_dcBase._0024iye());
 		if (configDataFengShenRoundInfo != null)
 		{
 			if (configDataFengShenScheduleInfo.IsLoopStart)
 			{
-				_0024LsB(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale, configDataFengShenRoundInfo.LoopInitMorale);
+				_0024GtB(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale, configDataFengShenRoundInfo.LoopInitMorale);
 			}
 			if (!configDataFengShenScheduleInfo.IsBattleSchedule)
 			{
-				m_dcBase._0024zRe(_0024ZND());
-				m_dcBase._0024ase();
+				m_dcBase._0024tye(_0024PtD());
+				m_dcBase._0024uye();
 			}
 		}
 	}
 
-	private int _0024KsB(FengShenTrainingPropertyType _1)
+	private int _0024FtB(FengShenTrainingPropertyType _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			return 0;
@@ -1090,13 +1090,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return value;
 	}
 
-	private void _0024lsB(List<FengShenTrainingProperty> _1)
+	private void _0024gtB(List<FengShenTrainingProperty> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
 			return;
 		}
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			fengShenTrainingInfo = new FengShenTrainingInfo();
@@ -1105,27 +1105,27 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		{
 			fengShenTrainingInfo.Properties.set_Item(item.Type, item.Value);
 		}
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	protected void _0024LsB(FengShenTrainingPropertyType _1, int _1)
+	protected void _0024GtB(FengShenTrainingPropertyType _1, int _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			fengShenTrainingInfo = new FengShenTrainingInfo();
 		}
 		fengShenTrainingInfo.Properties.set_Item(_1, _1);
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	protected void _0024msB(FengShenTrainingPropertyType _1, int _1)
+	protected void _0024htB(FengShenTrainingPropertyType _1, int _1)
 	{
 		if (_1 == 0)
 		{
 			return;
 		}
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			if (_1 < 0)
@@ -1141,17 +1141,17 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = 0;
 		}
 		fengShenTrainingInfo.Properties.set_Item(_1, _1);
-		_0024hSB(fengShenTrainingInfo);
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		_0024cTB(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	private void _0024MsB(List<int> _1)
+	private void _0024HtB(List<int> _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			fengShenTrainingInfo = new FengShenTrainingInfo();
-			m_dcBase._0024bse(fengShenTrainingInfo);
+			m_dcBase._0024vye(fengShenTrainingInfo);
 		}
 		foreach (int item in _1)
 		{
@@ -1159,82 +1159,82 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			{
 				Id = item
 			};
-			m_dcBase._0024cse(fengShenTrainingInstructionInfo);
+			m_dcBase._0024wye(fengShenTrainingInstructionInfo);
 		}
 	}
 
-	public IEnumerable<BattleType> _0024nFd()
+	public IEnumerable<BattleType> _0024Pkd()
 	{
 		yield return BattleType.BattleType_FengShen;
 	}
 
-	private bool _0024FoD(BattleType _1, out int _1)
+	private bool _0024VtD(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $FoD
-		return this._0024FoD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $VtD
+		return this._0024VtD(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024goD(BattleType _1)
+	private IEnumerable<int> _0024wtD(BattleType _1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $goD
-		return this._0024goD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wtD
+		return this._0024wtD(_1);
 	}
 
-	private BattleBase _0024GoD(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024WtD(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GoD
-		return this._0024GoD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $WtD
+		return this._0024WtD(_1, _1);
 	}
 
-	private void _0024hoD(BattleType _1)
+	private void _0024xtD(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hoD
-		this._0024hoD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xtD
+		this._0024xtD(_1);
 	}
 
-	private void _0024HoD(BattleType _1, out int _1)
+	private void _0024XtD(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HoD
-		this._0024HoD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $XtD
+		this._0024XtD(_1, out _1);
 	}
 
-	private BattleCamp _0024ioD(BattleType _1)
+	private BattleCamp _0024ytD(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ioD
-		return this._0024ioD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ytD
+		return this._0024ytD(_1);
 	}
 
-	private bool _0024IoD(BattleType _1)
+	private bool _0024YtD(BattleType _1)
 	{
 		if (_1 == BattleType.BattleType_FengShen)
 		{
@@ -1243,18 +1243,18 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IoD
-		return this._0024IoD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $YtD
+		return this._0024YtD(_1);
 	}
 
-	private bool _0024joD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024ztD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		if (_1 == BattleType.BattleType_FengShen)
 		{
 			_1 = 0;
-			FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+			FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 			if (fengShenRoundInfo == null)
 			{
 				_1 = 14850;
@@ -1268,13 +1268,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 					_1 = 14875;
 					return false;
 				}
-				IStaticActor staticActor = _0024IsB(item.m_charIntanceInfo.m_charId);
+				IStaticActor staticActor = _0024DtB(item.m_charIntanceInfo.m_charId);
 				if (staticActor == null)
 				{
 					_1 = 14875;
 					return false;
 				}
-				if (!staticActor._0024oGD().Equals(item.m_charIntanceInfo))
+				if (!staticActor._0024MLD().Equals(item.m_charIntanceInfo))
 				{
 					_1 = 14875;
 					return false;
@@ -1294,49 +1294,49 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $joD
-		return this._0024joD(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ztD
+		return this._0024ztD(_1, _1, out _1);
 	}
 
-	public bool _0024uEd(BattleType _1)
+	public bool _0024wjd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024JoD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024ZtD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JoD
-		this._0024JoD(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ZtD
+		this._0024ZtD(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024koD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024aTD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $koD
-		this._0024koD(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aTD
+		this._0024aTD(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024KoD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024ATD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 		if (_1 != BattleType.BattleType_FengShen)
 		{
 			return;
 		}
-		foreach (ConfigDataFengShenPracticeNodeInfo item2 in _0024nsB())
+		foreach (ConfigDataFengShenPracticeNodeInfo item2 in _0024itB())
 		{
 			if (item2.SpecifyBuff > 0)
 			{
@@ -1351,19 +1351,19 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KoD
-		this._0024KoD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ATD
+		this._0024ATD(_1, _1, ref _1, ref _1);
 	}
 
-	private void _0024loD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024bTD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
 		if (_1 != BattleType.BattleType_FengShen)
 		{
 			return;
 		}
-		foreach (ConfigDataFengShenPracticeNodeInfo item in _0024nsB())
+		foreach (ConfigDataFengShenPracticeNodeInfo item in _0024itB())
 		{
 			if (item.UnlockAffixType == AffixType.AffixType_Buff)
 			{
@@ -1382,25 +1382,25 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				}
 			}
 		}
-		foreach (FengShenBattleScheduleInfo item2 in m_dcBase._0024hse())
+		foreach (FengShenBattleScheduleInfo item2 in m_dcBase._0024bYe())
 		{
 			_1.Add(item2.AssistId);
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $loD
-		this._0024loD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $bTD
+		this._0024bTD(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024LoD(BattleType _1)
+	private IEnumerable<int> _0024BTD(BattleType _1)
 	{
 		if (_1 != BattleType.BattleType_FengShen)
 		{
 			yield break;
 		}
-		foreach (ConfigDataFengShenPracticeNodeInfo item in _0024nsB())
+		foreach (ConfigDataFengShenPracticeNodeInfo item in _0024itB())
 		{
 			if (item.UnlockAffixType == AffixType.AffixType_EventTrigger)
 			{
@@ -1409,16 +1409,16 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LoD
-		return this._0024LoD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $BTD
+		return this._0024BTD(_1);
 	}
 
-	private List<ConfigDataFengShenPracticeNodeInfo> _0024nsB()
+	private List<ConfigDataFengShenPracticeNodeInfo> _0024itB()
 	{
 		List<ConfigDataFengShenPracticeNodeInfo> list = new List<ConfigDataFengShenPracticeNodeInfo>();
-		foreach (int item in m_dcBase._0024XRe())
+		foreach (int item in m_dcBase._0024Rye())
 		{
 			ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(item);
 			if (configDataFengShenPracticeNodeInfo != null && (configDataFengShenPracticeNodeInfo.SpecifyBuff != 0 || configDataFengShenPracticeNodeInfo.UnlockAffixType != AffixType.AffixType_None))
@@ -1429,18 +1429,18 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return list;
 	}
 
-	private IEnumerable<BattleType> _0024moD()
+	private IEnumerable<BattleType> _0024cTD()
 	{
 		yield return BattleType.BattleType_FengShen;
 	}
 
-	IEnumerable<BattleType> ICustomizedFaBaoProviderForBattle._0024XFd()
+	IEnumerable<BattleType> ICustomizedFaBaoProviderForBattle._0024aKd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $moD
-		return this._0024moD();
+		//ILSpy generated this explicit interface implementation from .override directive in $cTD
+		return this._0024cTD();
 	}
 
-	private bool _0024MoD(BattleType _1)
+	private bool _0024CTD(BattleType _1)
 	{
 		if (_1 == BattleType.BattleType_FengShen)
 		{
@@ -1449,26 +1449,26 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return false;
 	}
 
-	bool ICustomizedFaBaoProviderForBattle._0024yFd(BattleType _1)
+	bool ICustomizedFaBaoProviderForBattle._0024AKd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MoD
-		return this._0024MoD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $CTD
+		return this._0024CTD(_1);
 	}
 
-	private void _0024noD(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024dTD(BattleType _1, PlayerTeamBattleFormationInfo _1)
 	{
 		if (_1 != BattleType.BattleType_FengShen)
 		{
 			return;
 		}
-		List<PlayerTeamBattleFormationInfo.FaBaoItem> list = _0024NsB();
+		List<PlayerTeamBattleFormationInfo.FaBaoItem> list = _0024ItB();
 		if (list != null)
 		{
 			if (list.Count > 0)
 			{
 				_1.m_fabaoItems.AddRange(list);
 			}
-			ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024SND();
+			ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024ItD();
 			if (configDataFengShenEntryInfo != null && configDataFengShenEntryInfo.FaBaoRuleId > 0)
 			{
 				_1.m_fabaoRuleId = configDataFengShenEntryInfo.FaBaoRuleId;
@@ -1476,18 +1476,18 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	void ICustomizedFaBaoProviderForBattle._0024YFd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ICustomizedFaBaoProviderForBattle._0024bKd(BattleType _1, PlayerTeamBattleFormationInfo _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $noD
-		this._0024noD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $dTD
+		this._0024dTD(_1, _1);
 	}
 
-	private bool _0024NoD(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024DTD(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == BattleType.BattleType_FengShen)
 		{
-			List<PlayerTeamBattleFormationInfo.FaBaoItem> list = _0024NsB();
+			List<PlayerTeamBattleFormationInfo.FaBaoItem> list = _0024ItB();
 			if (list.Count != _1.m_fabaoItems.Count)
 			{
 				_1 = 14874;
@@ -1503,7 +1503,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				}
 			}
 			int num = 0;
-			ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024SND();
+			ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = _0024ItD();
 			if (configDataFengShenEntryInfo != null)
 			{
 				num = configDataFengShenEntryInfo.FaBaoRuleId;
@@ -1522,16 +1522,16 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	bool ICustomizedFaBaoProviderForBattle._0024zFd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ICustomizedFaBaoProviderForBattle._0024BKd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NoD
-		return this._0024NoD(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $DTD
+		return this._0024DTD(_1, _1, out _1);
 	}
 
-	private List<PlayerTeamBattleFormationInfo.FaBaoItem> _0024NsB()
+	private List<PlayerTeamBattleFormationInfo.FaBaoItem> _0024ItB()
 	{
 		List<PlayerTeamBattleFormationInfo.FaBaoItem> list = new List<PlayerTeamBattleFormationInfo.FaBaoItem>();
-		IEnumerable<int> enumerable = m_dcBase._0024wRe();
+		IEnumerable<int> enumerable = m_dcBase._0024qye();
 		int num = 1;
 		foreach (int item in enumerable)
 		{
@@ -1549,9 +1549,9 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return list;
 	}
 
-	private void _0024osB(ILBOperationalActivityBase _1)
+	private void _0024jtB(ILBOperationalActivityBase _1)
 	{
-		int p = _1._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEntryInfo(p);
 		if (configDataFengShenEntryInfo == null)
 		{
@@ -1559,30 +1559,30 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 		foreach (int missionId in configDataFengShenEntryInfo.MissionIds)
 		{
-			if (!m_compMissionBase._0024cSD(missionId, out var _, out var _3, _1: false) && _3 != 4601)
+			if (!m_compMissionBase._0024TXD(missionId, out var _, out var _3, _1: false) && _3 != 4601)
 			{
-				_0024MPB("StartActivityTasks mission:{0} Accept failed, err:{1}", missionId, _3);
+				_0024HQB("StartActivityTasks mission:{0} Accept failed, err:{1}", missionId, _3);
 			}
 		}
-		_0024lPB("StartActivityTasks");
+		_0024gQB("StartActivityTasks");
 	}
 
-	private void _0024OsB(ILBOperationalActivityBase _1)
+	private void _0024JtB(ILBOperationalActivityBase _1)
 	{
-		int p = _1._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEntryInfo(p);
 		if (configDataFengShenEntryInfo != null)
 		{
-			_0024ooD(configDataFengShenEntryInfo);
-			m_compMissionBase._0024Kbe(MissionType.MissionType_Fengshen);
+			_0024eTD(configDataFengShenEntryInfo);
+			m_compMissionBase._0024Whe(MissionType.MissionType_Fengshen);
 		}
 	}
 
-	protected virtual void _0024ooD(ConfigDataFengShenEntryInfo _1)
+	protected virtual void _0024eTD(ConfigDataFengShenEntryInfo _1)
 	{
 	}
 
-	public bool _0024OoD(int _1, int _1, int _1, out int _1)
+	public bool _0024ETD(int _1, int _1, int _1, out int _1)
 	{
 		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(_1);
 		if (configDataFengShenMapEventInfo == null)
@@ -1590,7 +1590,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = 14878;
 			return false;
 		}
-		FengShenMapEventInfo fengShenMapEventInfo = _0024psB(_1, _1);
+		FengShenMapEventInfo fengShenMapEventInfo = _0024ktB(_1, _1);
 		if (fengShenMapEventInfo == null)
 		{
 			_1 = 14876;
@@ -1610,11 +1610,11 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public void _0024poD(int _1, int _1, int _1)
+	public void _0024fTD(int _1, int _1, int _1)
 	{
-		FengShenMapEventInfo fengShenMapEventInfo = _0024psB(_1, _1);
+		FengShenMapEventInfo fengShenMapEventInfo = _0024ktB(_1, _1);
 		fengShenMapEventInfo.IsFinished = true;
-		m_dcBase._0024ese(fengShenMapEventInfo);
+		m_dcBase._0024yye(fengShenMapEventInfo);
 		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(_1);
 		int num = configDataFengShenMapEventInfo.DialogSelectedEffects.get_Item(_1);
 		int num2 = 0;
@@ -1625,27 +1625,27 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(num);
 		foreach (int effectId in configDataFengShenEffectGroupInfo.EffectIds)
 		{
-			_0024PsB(effectId, num2, configDataFengShenEffectGroupInfo.ID);
+			_0024KtB(effectId, num2, configDataFengShenEffectGroupInfo.ID);
 		}
 		if (configDataFengShenEffectGroupInfo.IsTrainingEffectGroup)
 		{
-			_0024FSB(num, num2);
+			_0024ATB(num, num2);
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.FengShenMapEventComplete, _1));
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FengShenMapEventComplete, _1));
 		string text = JsonConvert.SerializeObject(new Dictionary<string, int>
 		{
 			{ "profitid", _1 },
 			{ "selectindex", _1 }
 		});
-		m_operateLog.OutputFengShenOperateLog(m_dcBase._0024NRe(), FengShenLogAction.Event, text);
+		m_operateLog.OutputFengShenOperateLog(m_dcBase._0024Hye(), FengShenLogAction.Event, text);
 	}
 
-	protected FengShenMapEventInfo _0024psB(int _1, int _1)
+	protected FengShenMapEventInfo _0024ktB(int _1, int _1)
 	{
-		return m_dcBase._0024NRe()?.MapEvents.Find((FengShenMapEventInfo fengShenMapEventInfo) => fengShenMapEventInfo.Id == _1 && fengShenMapEventInfo.Location == _1);
+		return m_dcBase._0024Hye()?.MapEvents.Find((FengShenMapEventInfo fengShenMapEventInfo) => fengShenMapEventInfo.Id == _1 && fengShenMapEventInfo.Location == _1);
 	}
 
-	protected void _0024PsB(int _1, int _1, int _1)
+	protected void _0024KtB(int _1, int _1, int _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
 		if (configDataFengShenEffectInfo != null)
@@ -1653,72 +1653,72 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			switch (configDataFengShenEffectInfo.FuncType)
 			{
 			case FengShenEffectType.FengShenEffectType_BattleScheduleEffect:
-				_0024qsB(configDataFengShenEffectInfo, _1);
+				_0024ltB(configDataFengShenEffectInfo, _1);
 				break;
 			case FengShenEffectType.FengShenEffectType_AddTrainingProperty:
-				_0024msB((FengShenTrainingPropertyType)configDataFengShenEffectInfo.P1, configDataFengShenEffectInfo.P2);
+				_0024htB((FengShenTrainingPropertyType)configDataFengShenEffectInfo.P1, configDataFengShenEffectInfo.P2);
 				break;
 			case FengShenEffectType.FengShenEffectType_AddGoldImmediately:
-				m_dcBase._0024zRe(configDataFengShenEffectInfo.P1);
+				m_dcBase._0024tye(configDataFengShenEffectInfo.P1);
 				break;
 			case FengShenEffectType.FengShenEffectType_AddSoldier:
-				_0024QsB(configDataFengShenEffectInfo.P1);
+				_0024LtB(configDataFengShenEffectInfo.P1);
 				break;
 			case FengShenEffectType.FengShenEffectType_AddTrainingInstruction:
-				_0024rsB(configDataFengShenEffectInfo);
+				_0024mtB(configDataFengShenEffectInfo);
 				break;
 			case FengShenEffectType.FengShenEffectType_AddGold:
-				_0024RsB(configDataFengShenEffectInfo.P1, configDataFengShenEffectInfo.P2);
+				_0024MtB(configDataFengShenEffectInfo.P1, configDataFengShenEffectInfo.P2);
 				break;
 			case FengShenEffectType.FengShenEffectType_ReplaceSoldier:
-				_0024ssB(configDataFengShenEffectInfo.P1, configDataFengShenEffectInfo.P2);
+				_0024ntB(configDataFengShenEffectInfo.P1, configDataFengShenEffectInfo.P2);
 				break;
 			}
 		}
 	}
 
-	private void _0024qsB(ConfigDataFengShenEffectInfo _1, int _1)
+	private void _0024ltB(ConfigDataFengShenEffectInfo _1, int _1)
 	{
-		m_dcBase._0024gse(_1.ID, _1);
+		m_dcBase._0024aYe(_1.ID, _1);
 	}
 
-	private void _0024QsB(int _1)
+	private void _0024LtB(int _1)
 	{
-		if (m_dcBase._0024SRe(_1))
+		if (m_dcBase._0024Mye(_1))
 		{
 			return;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo != null)
 		{
 			int round = fengShenRoundInfo.Round;
 			ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(round);
 			if (configDataFengShenRoundInfo != null)
 			{
-				FengShenActorInfo fengShenActorInfo = _0024isB(round, _1, fengShenRoundInfo.TeamLevel, configDataFengShenRoundInfo.IsSixSkillPoint);
-				m_dcBase._0024uRe(fengShenActorInfo);
+				FengShenActorInfo fengShenActorInfo = _0024dtB(round, _1, fengShenRoundInfo.TeamLevel, configDataFengShenRoundInfo.IsSixSkillPoint);
+				m_dcBase._0024oye(fengShenActorInfo);
 			}
 		}
 	}
 
-	private void _0024rsB(ConfigDataFengShenEffectInfo _1)
+	private void _0024mtB(ConfigDataFengShenEffectInfo _1)
 	{
 		int p = _1.P1;
 		if (ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p) != null)
 		{
-			FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+			FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 			if (fengShenTrainingInfo != null)
 			{
 				FengShenTrainingInstructionInfo fengShenTrainingInstructionInfo = new FengShenTrainingInstructionInfo();
 				fengShenTrainingInstructionInfo.Id = p;
 				fengShenTrainingInstructionInfo.LifeTime = _1.P2;
 				fengShenTrainingInfo.InstructionInfos.Add(fengShenTrainingInstructionInfo);
-				m_dcBase._0024bse(fengShenTrainingInfo);
+				m_dcBase._0024vye(fengShenTrainingInfo);
 			}
 		}
 	}
 
-	private void _0024RsB(int _1, int _1)
+	private void _0024MtB(int _1, int _1)
 	{
 		if (_1 != 0 && _1 >= 0)
 		{
@@ -1727,17 +1727,17 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				Value = _1,
 				LeftTime = _1
 			};
-			m_dcBase._0024ZRe(fengShenDailyExtraAddGoldEffectInfo);
+			m_dcBase._0024Tye(fengShenDailyExtraAddGoldEffectInfo);
 		}
 	}
 
-	private void _0024ssB(int _1, int _1)
+	private void _0024ntB(int _1, int _1)
 	{
-		if (!m_dcBase._0024SRe(_1) || m_dcBase._0024SRe(_1))
+		if (!m_dcBase._0024Mye(_1) || m_dcBase._0024Mye(_1))
 		{
 			return;
 		}
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null || _1 == fengShenRoundInfo.ChiefId || _1 == fengShenRoundInfo.AssistId)
 		{
 			return;
@@ -1746,19 +1746,19 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(round);
 		if (configDataFengShenRoundInfo != null)
 		{
-			FengShenActorInfo fengShenActorInfo = _0024isB(round, _1, fengShenRoundInfo.TeamLevel, configDataFengShenRoundInfo.IsSixSkillPoint);
+			FengShenActorInfo fengShenActorInfo = _0024dtB(round, _1, fengShenRoundInfo.TeamLevel, configDataFengShenRoundInfo.IsSixSkillPoint);
 			if (fengShenActorInfo != null)
 			{
-				m_dcBase._0024URe(_1);
+				m_dcBase._0024Oye(_1);
 				m_staticActors.Remove(_1);
-				m_dcBase._0024uRe(fengShenActorInfo);
+				m_dcBase._0024oye(fengShenActorInfo);
 			}
 		}
 	}
 
-	public bool _0024PoD(int _1, out int _1)
+	public bool _0024FTD(int _1, out int _1)
 	{
-		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024NRe();
+		FengShenRoundInfo fengShenRoundInfo = m_dcBase._0024Hye();
 		if (fengShenRoundInfo == null)
 		{
 			_1 = 14850;
@@ -1794,24 +1794,24 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	public void _0024qoD(int _1)
+	public void _0024gTD(int _1)
 	{
 		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
-		m_dcBase._0024Bse(_1, configDataFengShenTrainingInstructionInfo.NextLevel);
-		m_dcBase._0024zRe(-configDataFengShenTrainingInstructionInfo.UpgradeCostGold);
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.FengShenTrainingInstructionUpgrade, _1, configDataFengShenTrainingInstructionInfo.NextLevel));
+		m_dcBase._0024Vye(_1, configDataFengShenTrainingInstructionInfo.NextLevel);
+		m_dcBase._0024tye(-configDataFengShenTrainingInstructionInfo.UpgradeCostGold);
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FengShenTrainingInstructionUpgrade, _1, configDataFengShenTrainingInstructionInfo.NextLevel));
 		Dictionary<string, int> dictionary = new Dictionary<string, int>();
 		foreach (FengShenTrainingPropertyInfo propertyValue in configDataFengShenTrainingInstructionInfo.PropertyValueList)
 		{
 			dictionary.Add(((int)propertyValue.Key).ToString(), propertyValue.Value);
 		}
 		string text = JsonConvert.SerializeObject(dictionary);
-		m_operateLog.OutputFengShenOperateLog(m_dcBase._0024NRe(), FengShenLogAction.TrainingInstructionUpgrade, text);
+		m_operateLog.OutputFengShenOperateLog(m_dcBase._0024Hye(), FengShenLogAction.TrainingInstructionUpgrade, text);
 	}
 
-	public bool _0024QoD(List<int> _1, int _1, out int _1)
+	public bool _0024GTD(List<int> _1, int _1, out int _1)
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		if (fengShenTrainingInfo == null)
 		{
 			_1 = 14850;
@@ -1822,7 +1822,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			_1 = 14854;
 			return false;
 		}
-		int trainingInstructionCount = _0024SND().TrainingInstructionCount;
+		int trainingInstructionCount = _0024ItD().TrainingInstructionCount;
 		if (_1.Count != trainingInstructionCount)
 		{
 			_1 = 14855;
@@ -1845,41 +1845,41 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return true;
 	}
 
-	protected void _0024SsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
+	protected void _0024NtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
 	{
 		if (_1.IsTrainingEvent)
 		{
-			_0024TsB(_1, _1.Id);
+			_0024OtB(_1, _1.Id);
 		}
 		else
 		{
-			_0024usB(_1, _1);
+			_0024ptB(_1, _1);
 		}
-		if (_0024ESB(_1, _1))
+		if (_0024ZtB(_1, _1))
 		{
-			_0024bSB(_1);
+			_0024wtB(_1);
 		}
 	}
 
-	protected FengShenTrainingEffectMultipleResultInfo _0024tsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
+	protected FengShenTrainingEffectMultipleResultInfo _0024otB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
 	{
 		FengShenTrainingEffectMultipleResultInfo fengShenTrainingEffectMultipleResultInfo = null;
 		if (_1.IsTrainingEvent)
 		{
-			_0024TsB(_1, _1.Id);
+			_0024OtB(_1, _1.Id);
 		}
 		else
 		{
-			fengShenTrainingEffectMultipleResultInfo = _0024usB(_1, _1);
+			fengShenTrainingEffectMultipleResultInfo = _0024ptB(_1, _1);
 		}
-		if (_0024ESB(_1, _1) && _0024iSB(_1))
+		if (_0024ZtB(_1, _1) && _0024dTB(_1))
 		{
 			Dictionary<FengShenTrainingPropertyType, int> dictionary = new Dictionary<FengShenTrainingPropertyType, int>();
 			foreach (KeyValuePair<FengShenTrainingPropertyType, int> property in _1.Properties)
 			{
 				dictionary.set_Item(property.Key, property.Value);
 			}
-			_0024bSB(_1);
+			_0024wtB(_1);
 			if (fengShenTrainingEffectMultipleResultInfo == null)
 			{
 				fengShenTrainingEffectMultipleResultInfo = new FengShenTrainingEffectMultipleResultInfo();
@@ -1899,20 +1899,20 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return fengShenTrainingEffectMultipleResultInfo;
 	}
 
-	private void _0024TsB(FengShenTrainingInfo _1, int _1)
+	private void _0024OtB(FengShenTrainingInfo _1, int _1)
 	{
 		foreach (FengShenTrainingPropertyInfo propertyValue in ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1).PropertyValueList)
 		{
 			int value = propertyValue.Value;
 			_1.Properties.get_Item(propertyValue.Key) += value;
 		}
-		_0024hSB(_1);
+		_0024cTB(_1);
 	}
 
-	private FengShenTrainingEffectMultipleResultInfo _0024usB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
+	private FengShenTrainingEffectMultipleResultInfo _0024ptB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
 	{
 		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1.Id);
-		_0024vsB(_1, _1, out var _2);
+		_0024qtB(_1, _1, out var _2);
 		foreach (FengShenTrainingPropertyInfo propertyValue in configDataFengShenTrainingInstructionInfo.PropertyValueList)
 		{
 			FengShenTrainingPropertyType key = propertyValue.Key;
@@ -1926,7 +1926,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			}
 			else
 			{
-				float num3 = _0024UsB(_1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale));
+				float num3 = _0024PtB(_1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale));
 				num2 = (float)value * num * num3;
 				_1.Properties.get_Item(key) += (int)Math.Round(num2);
 			}
@@ -1935,7 +1935,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		{
 			_1.Properties.get_Item(item.Key) += item.Value;
 		}
-		_0024hSB(_1);
+		_0024cTB(_1);
 		if (configDataFengShenTrainingInstructionInfo.TrainingCostMorale > 0)
 		{
 			float num4 = Math.Max((_2.CostMoraleMultiple + 10000f) / 10000f, 0f);
@@ -1946,7 +1946,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return _2;
 	}
 
-	private float _0024UsB(int _1)
+	private float _0024PtB(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataFengShenTrainingMoraleMultipleInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFengShenTrainingMoraleMultipleInfo())
 		{
@@ -1958,9 +1958,9 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return 1f;
 	}
 
-	protected virtual void _0024roD()
+	protected virtual void _0024hTD()
 	{
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		for (int num = fengShenTrainingInfo.InstructionInfos.Count - 1; num >= 0; num--)
 		{
 			FengShenTrainingInstructionInfo fengShenTrainingInstructionInfo = fengShenTrainingInfo.InstructionInfos.get_Item(num);
@@ -1988,52 +1988,52 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				}
 			}
 		}
-		_0024HSB(fengShenTrainingInfo);
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		_0024CTB(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	protected void _0024vsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, out FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024qtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, out FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		_1 = new FengShenTrainingEffectMultipleResultInfo();
-		foreach (int item in _0024gSB(_1))
+		foreach (int item in _0024bTB(_1))
 		{
-			_0024VsB(_1, _1, item, ref _1);
+			_0024QtB(_1, _1, item, ref _1);
 		}
 	}
 
-	protected void _0024VsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024QtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		switch (ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1).FuncType)
 		{
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFix:
-			_0024wsB(_1, _1, _1, ref _1);
+			_0024rtB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyValueFix:
-			_0024WsB(_1, _1, _1, ref _1);
+			_0024RtB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFixAfterMorale:
-			_0024xsB(_1, _1, _1, ref _1);
+			_0024stB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFixOnIdentical:
-			_0024XsB(_1, _1, _1, ref _1);
+			_0024StB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFixOnDifferent:
-			_0024ysB(_1, _1, _1, ref _1);
+			_0024ttB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFixByIndex:
-			_0024YsB(_1, _1, _1, ref _1);
+			_0024TtB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyValueFixByIndex:
-			_0024zsB(_1, _1, _1, ref _1);
+			_0024utB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFixByCount:
-			_0024ZsB(_1, _1, _1, ref _1);
+			_0024UtB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyValueFixByCountOnEnd:
-			_0024aSB(_1, _1, _1, ref _1);
+			_0024vtB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFixByMorale:
-			_0024ASB(_1, _1, _1, ref _1);
+			_0024VtB(_1, _1, _1, ref _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionMoraleToPropertyOnScheduleEnd:
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionCostMoraleToPropertyOnScheduleEnd:
@@ -2041,48 +2041,48 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	protected void _0024wsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024rtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (_0024DSB(_1, configDataFengShenEffectInfo.P5))
+		if (_0024YtB(_1, configDataFengShenEffectInfo.P5))
 		{
-			_1._0024dHb(configDataFengShenEffectInfo.P2);
-			_1._0024DHb(configDataFengShenEffectInfo.P3);
+			_1._0024FHb(configDataFengShenEffectInfo.P2);
+			_1._0024gHb(configDataFengShenEffectInfo.P3);
 		}
 	}
 
-	protected void _0024WsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024RtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (_0024DSB(_1, configDataFengShenEffectInfo.P5))
+		if (_0024YtB(_1, configDataFengShenEffectInfo.P5))
 		{
-			_1._0024DHb(configDataFengShenEffectInfo.P3);
-			_1._0024EHb(configDataFengShenEffectInfo.PropertyValueList);
+			_1._0024gHb(configDataFengShenEffectInfo.P3);
+			_1._0024hHb(configDataFengShenEffectInfo.PropertyValueList);
 		}
 	}
 
-	protected void _0024xsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024stB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (_0024DSB(_1, configDataFengShenEffectInfo.P5))
+		if (_0024YtB(_1, configDataFengShenEffectInfo.P5))
 		{
-			FengShenTrainingExecInstructionInfo fengShenTrainingExecInstructionInfo = _0024eSB(_1, _1);
-			if (fengShenTrainingExecInstructionInfo != null && fengShenTrainingExecInstructionInfo._0024cHb().Type == FengShenTrainingInstructionType.FengShenTrainingInstructionType_Morale)
+			FengShenTrainingExecInstructionInfo fengShenTrainingExecInstructionInfo = _0024ztB(_1, _1);
+			if (fengShenTrainingExecInstructionInfo != null && fengShenTrainingExecInstructionInfo._0024EHb().Type == FengShenTrainingInstructionType.FengShenTrainingInstructionType_Morale)
 			{
-				_1._0024dHb(configDataFengShenEffectInfo.P2);
-				_1._0024DHb(configDataFengShenEffectInfo.P3);
+				_1._0024FHb(configDataFengShenEffectInfo.P2);
+				_1._0024gHb(configDataFengShenEffectInfo.P3);
 			}
 		}
 	}
 
-	protected void _0024XsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024StB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
-		if (!_0024iSB(_1))
+		if (!_0024dTB(_1))
 		{
 			return;
 		}
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (!_0024DSB(_1, configDataFengShenEffectInfo.P5))
+		if (!_0024YtB(_1, configDataFengShenEffectInfo.P5))
 		{
 			return;
 		}
@@ -2101,18 +2101,18 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				}
 			}
 		}
-		_1._0024dHb(configDataFengShenEffectInfo.P2);
-		_1._0024DHb(configDataFengShenEffectInfo.P3);
+		_1._0024FHb(configDataFengShenEffectInfo.P2);
+		_1._0024gHb(configDataFengShenEffectInfo.P3);
 	}
 
-	protected void _0024ysB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024ttB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
-		if (!_0024iSB(_1))
+		if (!_0024dTB(_1))
 		{
 			return;
 		}
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (!_0024DSB(_1, configDataFengShenEffectInfo.P5))
+		if (!_0024YtB(_1, configDataFengShenEffectInfo.P5))
 		{
 			return;
 		}
@@ -2124,51 +2124,51 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				return;
 			}
 		}
-		_1._0024dHb(configDataFengShenEffectInfo.P2);
-		_1._0024DHb(configDataFengShenEffectInfo.P3);
+		_1._0024FHb(configDataFengShenEffectInfo.P2);
+		_1._0024gHb(configDataFengShenEffectInfo.P3);
 	}
 
-	protected void _0024YsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024TtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (_0024DSB(_1, configDataFengShenEffectInfo.P5) && configDataFengShenEffectInfo.P4.Contains(_1.Index + 1))
+		if (_0024YtB(_1, configDataFengShenEffectInfo.P5) && configDataFengShenEffectInfo.P4.Contains(_1.Index + 1))
 		{
-			_1._0024dHb(configDataFengShenEffectInfo.P2);
-			_1._0024DHb(configDataFengShenEffectInfo.P3);
+			_1._0024FHb(configDataFengShenEffectInfo.P2);
+			_1._0024gHb(configDataFengShenEffectInfo.P3);
 		}
 	}
 
-	protected void _0024zsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024utB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (_0024DSB(_1, configDataFengShenEffectInfo.P5) && configDataFengShenEffectInfo.P4.Contains(_1.Index + 1))
+		if (_0024YtB(_1, configDataFengShenEffectInfo.P5) && configDataFengShenEffectInfo.P4.Contains(_1.Index + 1))
 		{
-			_1._0024EHb(configDataFengShenEffectInfo.PropertyValueList);
+			_1._0024hHb(configDataFengShenEffectInfo.PropertyValueList);
 		}
 	}
 
-	protected void _0024ZsB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024UtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (!_0024DSB(_1, configDataFengShenEffectInfo.P5))
+		if (!_0024YtB(_1, configDataFengShenEffectInfo.P5))
 		{
 			return;
 		}
 		int num = 0;
 		foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in _1.ExecInstructionInfos)
 		{
-			if (!execInstructionInfo.IsTrainingEvent && _0024DSB(execInstructionInfo, configDataFengShenEffectInfo.P4))
+			if (!execInstructionInfo.IsTrainingEvent && _0024YtB(execInstructionInfo, configDataFengShenEffectInfo.P4))
 			{
 				num++;
 			}
 		}
 		if (num >= configDataFengShenEffectInfo.P1)
 		{
-			_1._0024dHb(configDataFengShenEffectInfo.P2);
+			_1._0024FHb(configDataFengShenEffectInfo.P2);
 		}
 	}
 
-	protected void _0024aSB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024vtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
 		int num = 0;
@@ -2178,7 +2178,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			FengShenTrainingExecInstructionInfo fengShenTrainingExecInstructionInfo2 = _1.ExecInstructionInfos.get_Item(i);
 			if (!fengShenTrainingExecInstructionInfo2.IsTrainingEvent)
 			{
-				if (_0024DSB(fengShenTrainingExecInstructionInfo2, configDataFengShenEffectInfo.P4))
+				if (_0024YtB(fengShenTrainingExecInstructionInfo2, configDataFengShenEffectInfo.P4))
 				{
 					num++;
 				}
@@ -2191,51 +2191,51 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 		if (fengShenTrainingExecInstructionInfo == _1)
 		{
-			_1._0024EHb(configDataFengShenEffectInfo.PropertyValueList);
+			_1._0024hHb(configDataFengShenEffectInfo.PropertyValueList);
 		}
 	}
 
-	protected void _0024ASB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
+	protected void _0024VtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1, int _1, ref FengShenTrainingEffectMultipleResultInfo _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
-		if (_0024DSB(_1, configDataFengShenEffectInfo.P5))
+		if (_0024YtB(_1, configDataFengShenEffectInfo.P5))
 		{
 			int p = configDataFengShenEffectInfo.P1;
 			if (_1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale) >= p)
 			{
-				_1._0024dHb(configDataFengShenEffectInfo.P2);
-				_1._0024DHb(configDataFengShenEffectInfo.P3);
+				_1._0024FHb(configDataFengShenEffectInfo.P2);
+				_1._0024gHb(configDataFengShenEffectInfo.P3);
 			}
 		}
 	}
 
-	protected void _0024bSB(FengShenTrainingInfo _1)
+	protected void _0024wtB(FengShenTrainingInfo _1)
 	{
-		foreach (int item in _0024gSB(_1))
+		foreach (int item in _0024bTB(_1))
 		{
-			_0024BSB(_1, item);
+			_0024WtB(_1, item);
 		}
 	}
 
-	protected void _0024BSB(FengShenTrainingInfo _1, int _1)
+	protected void _0024WtB(FengShenTrainingInfo _1, int _1)
 	{
 		switch (ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1).FuncType)
 		{
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionMoraleFixAndConvertToPropertyWhenFull:
-			_0024cSB(_1, _1);
+			_0024xtB(_1, _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionMoraleToPropertyOnScheduleEnd:
-			_0024CSB(_1, _1);
+			_0024XtB(_1, _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionCostMoraleToPropertyOnScheduleEnd:
-			_0024dSB(_1, _1);
+			_0024ytB(_1, _1);
 			break;
 		case FengShenEffectType.FengShenEffectType_TrainingInstructionPropertyPercentFixByMorale:
 			break;
 		}
 	}
 
-	protected void _0024cSB(FengShenTrainingInfo _1, int _1)
+	protected void _0024xtB(FengShenTrainingInfo _1, int _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
 		if (configDataFengShenEffectInfo.P4.Count == 0)
@@ -2243,13 +2243,13 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 			return;
 		}
 		int num = configDataFengShenEffectInfo.P4.First() - 1;
-		FengShenTrainingExecInstructionInfo fengShenTrainingExecInstructionInfo = _0024fSB(_1, num);
-		if (fengShenTrainingExecInstructionInfo == null || !_0024DSB(fengShenTrainingExecInstructionInfo, configDataFengShenEffectInfo.P5))
+		FengShenTrainingExecInstructionInfo fengShenTrainingExecInstructionInfo = _0024aTB(_1, num);
+		if (fengShenTrainingExecInstructionInfo == null || !_0024YtB(fengShenTrainingExecInstructionInfo, configDataFengShenEffectInfo.P5))
 		{
 			return;
 		}
 		int num2 = _1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale);
-		int num3 = _0024GSB();
+		int num3 = _0024BTB();
 		int num4 = configDataFengShenEffectInfo.P1;
 		int num5 = 0;
 		if (num2 + num4 > num3)
@@ -2267,10 +2267,10 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 				_1.Properties.get_Item(propertyValue.Key) += propertyValue.Value * num7;
 			}
 		}
-		_0024hSB(_1);
+		_0024cTB(_1);
 	}
 
-	protected void _0024CSB(FengShenTrainingInfo _1, int _1)
+	protected void _0024XtB(FengShenTrainingInfo _1, int _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
 		int num = _1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale);
@@ -2285,7 +2285,7 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	protected void _0024dSB(FengShenTrainingInfo _1, int _1)
+	protected void _0024ytB(FengShenTrainingInfo _1, int _1)
 	{
 		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
 		int num = _1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale);
@@ -2301,16 +2301,16 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		_1.Properties.set_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale, 0);
 	}
 
-	protected bool _0024DSB(FengShenTrainingExecInstructionInfo _1, List<int> _1)
+	protected bool _0024YtB(FengShenTrainingExecInstructionInfo _1, List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
 			return true;
 		}
-		return _1._0024cHb().Tags.Any((FengShenTrainingInstructionTag item) => _1.Contains((int)item));
+		return _1._0024EHb().Tags.Any((FengShenTrainingInstructionTag item) => _1.Contains((int)item));
 	}
 
-	protected FengShenTrainingExecInstructionInfo _0024eSB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
+	protected FengShenTrainingExecInstructionInfo _0024ztB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
 	{
 		FengShenTrainingExecInstructionInfo result = null;
 		foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in _1.ExecInstructionInfos)
@@ -2327,12 +2327,12 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return null;
 	}
 
-	protected bool _0024ESB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
+	protected bool _0024ZtB(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1)
 	{
 		return _1.ExecInstructionInfos.LastOrDefault() == _1;
 	}
 
-	protected FengShenTrainingExecInstructionInfo _0024fSB(FengShenTrainingInfo _1, int _1)
+	protected FengShenTrainingExecInstructionInfo _0024aTB(FengShenTrainingInfo _1, int _1)
 	{
 		foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in _1.ExecInstructionInfos)
 		{
@@ -2344,19 +2344,19 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return null;
 	}
 
-	protected void _0024FSB(int _1, int _1)
+	protected void _0024ATB(int _1, int _1)
 	{
 		FengShenEffectGroupInfo item = new FengShenEffectGroupInfo
 		{
 			GroupId = _1,
 			LifeTime = _1
 		};
-		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Ase();
+		FengShenTrainingInfo fengShenTrainingInfo = m_dcBase._0024Uye();
 		fengShenTrainingInfo.EventEffectGroups.Add(item);
-		m_dcBase._0024bse(fengShenTrainingInfo);
+		m_dcBase._0024vye(fengShenTrainingInfo);
 	}
 
-	protected List<int> _0024gSB(FengShenTrainingInfo _1)
+	protected List<int> _0024bTB(FengShenTrainingInfo _1)
 	{
 		List<int> list = new List<int>();
 		if (_1.UsedTrainingSkillId != 0)
@@ -2378,19 +2378,19 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		return list;
 	}
 
-	protected int _0024GSB()
+	protected int _0024BTB()
 	{
-		return _0024SND()?.TrainingMoraleMax ?? 0;
+		return _0024ItD()?.TrainingMoraleMax ?? 0;
 	}
 
-	protected void _0024hSB(FengShenTrainingInfo _1)
+	protected void _0024cTB(FengShenTrainingInfo _1)
 	{
-		int val = _0024GSB();
+		int val = _0024BTB();
 		int value = Math.Max(Math.Min(_1.Properties.get_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale), val), 0);
 		_1.Properties.set_Item(FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale, value);
 	}
 
-	protected void _0024HSB(FengShenTrainingInfo _1)
+	protected void _0024CTB(FengShenTrainingInfo _1)
 	{
 		_1.PropertiesDailyBase.Clear();
 		foreach (KeyValuePair<FengShenTrainingPropertyType, int> property in _1.Properties)
@@ -2399,9 +2399,9 @@ public abstract class GamePlayerCompFengShenBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	protected bool _0024iSB(FengShenTrainingInfo _1)
+	protected bool _0024dTB(FengShenTrainingInfo _1)
 	{
-		int num = _0024SND().TrainingInstructionCount;
+		int num = _0024ItD().TrainingInstructionCount;
 		foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in _1.ExecInstructionInfos)
 		{
 			if (!execInstructionInfo.IsTrainingEvent)

@@ -118,17 +118,17 @@ public class BattleRecord
 		}
 	}
 
-	public string _0024Veb()
+	public string _0024xeb()
 	{
-		return _0024Web(null);
+		return _0024yeb(null);
 	}
 
-	public string _0024web(int _1)
+	public string _0024Xeb(int _1)
 	{
-		return _0024Web(_1);
+		return _0024yeb(_1);
 	}
 
-	private string _0024Web(int? _1)
+	private string _0024yeb(int? _1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		stringBuilder.AppendLine("\nBattleInitInfo Begin-----------------------------------------");
@@ -154,37 +154,37 @@ public class BattleRecord
 		stringBuilder.Append("m_actorId2HpRemainValue.Values:").AppendLine(m_actorId2HpRemainValue.Values.ToList().ToString('|'));
 		stringBuilder.Append("m_charId2HpRemainValue.Keys:").AppendLine(m_charId2HpRemainValue.Keys.ToList().ToString('|'));
 		stringBuilder.Append("m_charId2HpRemainValue.Values:").AppendLine(m_charId2HpRemainValue.Values.ToList().ToString('|'));
-		stringBuilder.Append("m_fightCmdList count:").Append(_0024Yeb()).AppendLine();
+		stringBuilder.Append("m_fightCmdList count:").Append(_0024aEb()).AppendLine();
 		stringBuilder.AppendLine("BattleInitInfo End-----------------------------------------");
 		return stringBuilder.ToString();
 	}
 
-	public virtual BattleRecord _0024cCd()
+	public virtual BattleRecord _0024ehd()
 	{
 		return new BattleRecord(this);
 	}
 
-	public void _0024xeb(FightCmd _1)
+	public void _0024Yeb(FightCmd _1)
 	{
 		m_fightCmdList.Add(_1);
 	}
 
-	public IEnumerable<FightCmd> _0024Xeb()
+	public IEnumerable<FightCmd> _0024zeb()
 	{
 		return m_fightCmdList;
 	}
 
-	public FightCmd _0024yeb(int _1)
+	public FightCmd _0024Zeb(int _1)
 	{
 		return m_fightCmdList.get_Item(_1);
 	}
 
-	public int _0024Yeb()
+	public int _0024aEb()
 	{
 		return m_fightCmdList.Count;
 	}
 
-	public bool _0024zeb(BattleTeamType _1)
+	public bool _0024AEb(BattleTeamType _1)
 	{
 		if (m_winTeam.HasValue)
 		{
@@ -193,23 +193,23 @@ public class BattleRecord
 		return false;
 	}
 
-	public bool _0024Zeb(string _1)
+	public bool _0024bEb(string _1)
 	{
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == _1);
 		if (playerTeamBattleFormationInfo == null)
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = ControllerIdHelper._0024Aeb(playerTeamBattleFormationInfo.m_controllerId);
-		return _0024zeb(battleTeamType);
+		BattleTeamType battleTeamType = ControllerIdHelper._0024ceb(playerTeamBattleFormationInfo.m_controllerId);
+		return _0024AEb(battleTeamType);
 	}
 
-	public bool _0024aEb()
+	public bool _0024BEb()
 	{
-		return _0024zeb(BattleTeamType.TeamC);
+		return _0024AEb(BattleTeamType.TeamC);
 	}
 
-	public bool _0024AEb(string _1)
+	public bool _0024cEb(string _1)
 	{
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == _1);
 		if (playerTeamBattleFormationInfo == null)
@@ -219,7 +219,7 @@ public class BattleRecord
 		return playerTeamBattleFormationInfo.m_battleCamp == BattleCamp.Attack;
 	}
 
-	public bool _0024bEb(List<PlayerTeamBattleFormationInfo.Item> _1, BattleCamp _1)
+	public bool _0024CEb(List<PlayerTeamBattleFormationInfo.Item> _1, BattleCamp _1)
 	{
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_battleCamp == _1);
 		if (playerTeamBattleFormationInfo == null)
@@ -249,14 +249,14 @@ public class BattleRecord
 				{
 					return false;
 				}
-				return !location.HasValue || Grid2D._0024ZEb(location.GetValueOrDefault(), location2.GetValueOrDefault());
+				return !location.HasValue || Grid2D._0024bfb(location.GetValueOrDefault(), location2.GetValueOrDefault());
 			});
 			if (num == -1)
 			{
 				return false;
 			}
 			PlayerTeamBattleFormationInfo.Item item = members.get_Item(num);
-			if (!aItem._0024meb(item))
+			if (!aItem._0024Neb(item))
 			{
 				return false;
 			}
@@ -264,7 +264,7 @@ public class BattleRecord
 		return true;
 	}
 
-	public Dictionary<string, object> _0024BEb()
+	public Dictionary<string, object> _0024dEb()
 	{
 		Dictionary<string, object> dictionary = null;
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.FirstOrDefault((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_controllerId == ControllerId.ControllerId_AttackPlayer0);
@@ -292,9 +292,9 @@ public class BattleRecord
 		return dictionary;
 	}
 
-	public string _0024cEb()
+	public string _0024DEb()
 	{
-		Dictionary<string, object> dictionary = _0024BEb();
+		Dictionary<string, object> dictionary = _0024dEb();
 		if (dictionary == null)
 		{
 			return null;

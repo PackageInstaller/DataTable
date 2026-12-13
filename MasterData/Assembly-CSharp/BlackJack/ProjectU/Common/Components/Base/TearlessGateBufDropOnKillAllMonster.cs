@@ -7,17 +7,17 @@ public class TearlessGateBufDropOnKillAllMonster : TearlessGateBufTriggerable
 	{
 	}
 
-	public override bool _0024sIe()
+	public override bool _0024epe()
 	{
-		if (!base._0024sIe())
+		if (!base._0024epe())
 		{
 			return false;
 		}
-		return m_env._0024sHe();
+		return m_env._0024eoe();
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024RHe(Config.ID, Config.P1);
+		m_env._0024Doe(Config.ID, Config.P1);
 	}
 }

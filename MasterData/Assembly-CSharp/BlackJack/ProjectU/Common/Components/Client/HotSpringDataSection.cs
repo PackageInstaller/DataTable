@@ -11,14 +11,14 @@ public sealed class HotSpringDataSection : HotSpringDataSectionBase, IClientData
 	{
 		ClearInitedData();
 		HotSpringDataSectionNtf hotSpringDataSectionNtf = _1 as HotSpringDataSectionNtf;
-		_0024jcb((ushort)hotSpringDataSectionNtf.Version, (ushort)hotSpringDataSectionNtf.Version);
+		_0024Kcb((ushort)hotSpringDataSectionNtf.Version, (ushort)hotSpringDataSectionNtf.Version);
 		foreach (KeyValuePair<int, int> levelScore in hotSpringDataSectionNtf.LevelScores)
 		{
 			m_levelScores.Add(levelScore.Key, levelScore.Value);
 		}
 		foreach (ProHotSpringRoleInfo roleInfo in hotSpringDataSectionNtf.RoleInfos)
 		{
-			HotSpringRoleInfo hotSpringRoleInfo = PBTransformer._0024RbB(roleInfo);
+			HotSpringRoleInfo hotSpringRoleInfo = PBTransformer._0024xbB(roleInfo);
 			m_roleInfos.Add(hotSpringRoleInfo.RoleId, hotSpringRoleInfo);
 		}
 		StartLevelId = hotSpringDataSectionNtf.StartLevelId;

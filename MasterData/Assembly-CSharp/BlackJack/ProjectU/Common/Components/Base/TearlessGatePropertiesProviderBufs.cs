@@ -8,20 +8,20 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGatePropertiesProviderBufs : IPropertiesProvider
 {
-	private IEnumerable<ITearlessGateBuf> _0024fNb;
+	private IEnumerable<ITearlessGateBuf> _0024Fqb;
 
 	public Action<int> EventOnPropertiesGroupDirty;
 
-	public void _0024kKc(IEnumerable<ITearlessGateBuf> _1)
+	public void _0024Jnc(IEnumerable<ITearlessGateBuf> _1)
 	{
-		_0024fNb = _1;
+		_0024Fqb = _1;
 	}
 
-	private bool _0024eje(int _1)
+	private bool _0024qpe(int _1)
 	{
-		foreach (ITearlessGateBuf item in _0024fNb)
+		foreach (ITearlessGateBuf item in _0024Fqb)
 		{
-			if (item._0024HIC(_1))
+			if (item._0024enC(_1))
 			{
 				return true;
 			}
@@ -29,17 +29,17 @@ public class TearlessGatePropertiesProviderBufs : IPropertiesProvider
 		return false;
 	}
 
-	bool IPropertiesProvider._0024HIC(int _1)
+	bool IPropertiesProvider._0024enC(int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $eje
-		return this._0024eje(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $qpe
+		return this._0024qpe(_1);
 	}
 
-	private bool _0024Eje(PropertiesId _1)
+	private bool _0024Qpe(PropertiesId _1)
 	{
-		foreach (ITearlessGateBuf item in _0024fNb)
+		foreach (ITearlessGateBuf item in _0024Fqb)
 		{
-			if (item._0024iIC(_1))
+			if (item._0024EnC(_1))
 			{
 				return true;
 			}
@@ -47,35 +47,35 @@ public class TearlessGatePropertiesProviderBufs : IPropertiesProvider
 		return false;
 	}
 
-	bool IPropertiesProvider._0024iIC(PropertiesId _1)
+	bool IPropertiesProvider._0024EnC(PropertiesId _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Eje
-		return this._0024Eje(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Qpe
+		return this._0024Qpe(_1);
 	}
 
-	private int _0024fje()
+	private int _0024rpe()
 	{
 		int num = 0;
-		foreach (ITearlessGateBuf item in _0024fNb)
+		foreach (ITearlessGateBuf item in _0024Fqb)
 		{
-			num |= item._0024IIC();
+			num |= item._0024fnC();
 		}
 		return num;
 	}
 
-	int IPropertiesProvider._0024IIC()
+	int IPropertiesProvider._0024fnC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fje
-		return this._0024fje();
+		//ILSpy generated this explicit interface implementation from .override directive in $rpe
+		return this._0024rpe();
 	}
 
-	private bool _0024Fje(PropertiesId _1, out Fix64 _1)
+	private bool _0024Rpe(PropertiesId _1, out Fix64 _1)
 	{
 		bool result = false;
 		_1 = Fix64.Zero;
-		foreach (ITearlessGateBuf item in _0024fNb)
+		foreach (ITearlessGateBuf item in _0024Fqb)
 		{
-			if (item._0024jIC(_1, out var _2))
+			if (item._0024FnC(_1, out var _2))
 			{
 				_1 += _2;
 				result = true;
@@ -84,19 +84,41 @@ public class TearlessGatePropertiesProviderBufs : IPropertiesProvider
 		return result;
 	}
 
-	bool IPropertiesProvider._0024jIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024FnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Fje
-		return this._0024Fje(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Rpe
+		return this._0024Rpe(_1, out _1);
 	}
 
-	private bool _0024gje(PropertiesId _1, out Fix64 _1)
+	private bool _0024spe(PropertiesId _1, out Fix64 _1)
 	{
 		_1 = Fix64.MaxValue;
 		bool flag = false;
-		foreach (ITearlessGateBuf item in _0024fNb)
+		foreach (ITearlessGateBuf item in _0024Fqb)
 		{
-			if (item._0024JIC(_1, out var _2))
+			if (item._0024gnC(_1, out var _2))
+			{
+				_1 = Formula._0024QF(_1, _2);
+				flag = true;
+			}
+		}
+		_1 = (flag ? _1 : Fix64.Zero);
+		return flag;
+	}
+
+	bool IPropertiesProvider._0024gnC(PropertiesId _1, out Fix64 _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $spe
+		return this._0024spe(_1, out _1);
+	}
+
+	private bool _0024Spe(PropertiesId _1, out Fix64 _1)
+	{
+		_1 = Fix64.MinValue;
+		bool flag = false;
+		foreach (ITearlessGateBuf item in _0024Fqb)
+		{
+			if (item._0024GnC(_1, out var _2))
 			{
 				_1 = Formula._0024qF(_1, _2);
 				flag = true;
@@ -106,41 +128,19 @@ public class TearlessGatePropertiesProviderBufs : IPropertiesProvider
 		return flag;
 	}
 
-	bool IPropertiesProvider._0024JIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024GnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $gje
-		return this._0024gje(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Spe
+		return this._0024Spe(_1, out _1);
 	}
 
-	private bool _0024Gje(PropertiesId _1, out Fix64 _1)
-	{
-		_1 = Fix64.MinValue;
-		bool flag = false;
-		foreach (ITearlessGateBuf item in _0024fNb)
-		{
-			if (item._0024kIC(_1, out var _2))
-			{
-				_1 = Formula._0024PF(_1, _2);
-				flag = true;
-			}
-		}
-		_1 = (flag ? _1 : Fix64.Zero);
-		return flag;
-	}
-
-	bool IPropertiesProvider._0024kIC(PropertiesId _1, out Fix64 _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Gje
-		return this._0024Gje(_1, out _1);
-	}
-
-	private bool _0024hje(PropertiesId _1, out Fix64 _1)
+	private bool _0024tpe(PropertiesId _1, out Fix64 _1)
 	{
 		_1 = Fix64.One;
 		bool result = false;
-		foreach (ITearlessGateBuf item in _0024fNb)
+		foreach (ITearlessGateBuf item in _0024Fqb)
 		{
-			if (item._0024KIC(_1, out var _2))
+			if (item._0024hnC(_1, out var _2))
 			{
 				_1 *= _2;
 				result = true;
@@ -149,19 +149,19 @@ public class TearlessGatePropertiesProviderBufs : IPropertiesProvider
 		return result;
 	}
 
-	bool IPropertiesProvider._0024KIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024hnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hje
-		return this._0024hje(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $tpe
+		return this._0024tpe(_1, out _1);
 	}
 
-	private bool _0024Hje(PropertiesId _1, out Fix64 _1)
+	private bool _0024Tpe(PropertiesId _1, out Fix64 _1)
 	{
 		_1 = Fix64.One;
 		bool result = false;
-		foreach (ITearlessGateBuf item in _0024fNb)
+		foreach (ITearlessGateBuf item in _0024Fqb)
 		{
-			if (item._0024lIC(_1, out var _2))
+			if (item._0024HnC(_1, out var _2))
 			{
 				_1 *= _2;
 				result = true;
@@ -170,31 +170,31 @@ public class TearlessGatePropertiesProviderBufs : IPropertiesProvider
 		return result;
 	}
 
-	bool IPropertiesProvider._0024lIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024HnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Hje
-		return this._0024Hje(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Tpe
+		return this._0024Tpe(_1, out _1);
 	}
 
-	private void _0024ije(Action<int> _1)
+	private void _0024upe(Action<int> _1)
 	{
 		EventOnPropertiesGroupDirty = (Action<int>)Delegate.Combine(EventOnPropertiesGroupDirty, _1);
 	}
 
-	void IPropertiesProvider._0024LIC(Action<int> _1)
+	void IPropertiesProvider._0024inC(Action<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ije
-		this._0024ije(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $upe
+		this._0024upe(_1);
 	}
 
-	private void _0024Ije(Action<int> _1)
+	private void _0024Upe(Action<int> _1)
 	{
 		EventOnPropertiesGroupDirty = (Action<int>)Delegate.Remove(EventOnPropertiesGroupDirty, _1);
 	}
 
-	void IPropertiesProvider._0024mIC(Action<int> _1)
+	void IPropertiesProvider._0024InC(Action<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ije
-		this._0024Ije(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Upe
+		this._0024Upe(_1);
 	}
 }

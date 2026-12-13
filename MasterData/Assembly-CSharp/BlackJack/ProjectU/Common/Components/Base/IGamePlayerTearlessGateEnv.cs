@@ -7,63 +7,63 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerTearlessGateEnv
 {
-	bool _0024lie(List<int> _1, Grid2D _1);
+	bool _0024xoe(List<int> _1, Grid2D _1);
 
-	int _0024nHe();
+	int _0024zNe();
 
-	Grid2D _0024qHe();
+	Grid2D _0024coe();
 
-	int _0024QHe();
+	int _0024Coe();
 
-	IPropertiesCalculaterPool _0024Wie();
+	IPropertiesCalculaterPool _0024IOe();
 
-	void _0024NHe(TearlessGateResultInfo _1);
+	void _0024ZNe(TearlessGateResultInfo _1);
 
-	void _0024RHe(int _1, int _1, int _1 = 1);
+	void _0024Doe(int _1, int _1, int _1 = 1);
 
-	bool _0024sHe();
+	bool _0024eoe();
 
-	TearlessGateOptContext _0024rHe();
+	TearlessGateOptContext _0024doe();
 
-	Random _0024SHe();
+	Random _0024Eoe();
 
-	bool _0024Lie(int _1, Grid2D _1);
+	bool _0024Xoe(int _1, Grid2D _1);
 
-	int _0024tHe();
+	int _0024foe();
 
-	TearlessGateGridInfo[,] _0024oie();
+	TearlessGateGridInfo[,] _0024aOe();
 
-	void _0024Mie(int _1, int _1, List<Grid2D> _1, Grid2D _1);
+	void _0024Yoe(int _1, int _1, List<Grid2D> _1, Grid2D _1);
 
-	void _0024nie(int _1, int _1, Grid2D _1, Grid2D _1);
+	void _0024zoe(int _1, int _1, Grid2D _1, Grid2D _1);
 
-	void _0024mie(int _1, int _1, List<Grid2D> _1);
+	void _0024yoe(int _1, int _1, List<Grid2D> _1);
 
-	void _0024THe(Grid2D _1, int _1);
+	void _0024Foe(Grid2D _1, int _1);
 
-	TearlessGateMonster _0024rie(Grid2D _1);
+	TearlessGateMonster _0024dOe(Grid2D _1);
 
-	void _0024vie(Grid2D _1, int _1);
+	void _0024hOe(Grid2D _1, int _1);
 
-	void _0024Vie(Grid2D _1, int _1);
+	void _0024HOe(Grid2D _1, int _1);
 
-	TearlessGateGridInfo _0024uHe(int _1, List<Grid2D> _1);
+	TearlessGateGridInfo _0024goe(int _1, List<Grid2D> _1);
 
-	int _0024UHe(TearlessGateStatType _1);
+	int _0024Goe(TearlessGateStatType _1);
 
-	int _0024vHe(TearlessGateStatType _1, int _1);
+	int _0024hoe(TearlessGateStatType _1, int _1);
 
-	int _0024VHe(TearlessGateStatType _1, int _1);
+	int _0024Hoe(TearlessGateStatType _1, int _1);
 
-	void _0024pIe(string _1, params object[] _1);
+	void _0024bpe(string _1, params object[] _1);
 
-	void _0024PIe(string _1, params object[] _1);
+	void _0024Bpe(string _1, params object[] _1);
 
-	void _0024jie(int _1);
+	void _0024voe(int _1);
 
-	Fix64 _0024wie(PropertiesId _1);
+	Fix64 _0024iOe(PropertiesId _1);
 
-	int _0024qie(int _1);
+	int _0024cOe(int _1);
 
-	int _0024Qie();
+	int _0024COe();
 }

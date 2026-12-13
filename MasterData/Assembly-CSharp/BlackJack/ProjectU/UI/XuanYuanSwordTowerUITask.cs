@@ -147,14 +147,14 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 		{
 			UIIntentReturnable retIntent = _1 as UIIntentReturnable;
 			int structParam = retIntent.GetStructParam<int>(m_towerIdkey);
-			IClimbTowerGame climbTowerGame = projectUPlayerContext.GamePlayer._0024OID(structParam);
+			IClimbTowerGame climbTowerGame = projectUPlayerContext.GamePlayer._0024EoD(structParam);
 			if (climbTowerGame == null)
 			{
 				List<int> selectHeroIds = XuanYuanSwordTowerClimbData.Instance.SelectHeroIds;
 				int selectDifficulty = XuanYuanSwordTowerClimbData.Instance.SelectDifficulty;
 				List<int> selectRestrictIds = XuanYuanSwordTowerClimbData.Instance.SelectRestrictIds;
 				int _2 = 0;
-				bool flag = projectUPlayerContext.GamePlayer._0024qID(structParam, selectHeroIds, selectDifficulty, selectRestrictIds, out _2);
+				bool flag = projectUPlayerContext.GamePlayer._0024goD(structParam, selectHeroIds, selectDifficulty, selectRestrictIds, out _2);
 				if (!flag)
 				{
 					CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
@@ -273,7 +273,7 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 
 	public void CheckAndExecuteEvent(int _1 = 0, int _1 = 0, string _1 = "")
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(m_contextCmp.m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_contextCmp.m_towerId) : null);
 		ClimbTowerEventInfo climbTowerEventInfo = climbTowerGame?.GetCurrEventInfo();
 		int num = climbTowerEventInfo?.EventId ?? 0;
 		int num2 = climbTowerGame?.GetTowerId() ?? m_contextCmp.m_towerId;
@@ -320,7 +320,7 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 
 	private void OnCancelBtnClick(UIControllerBase _1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanTowerResetTower), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerResetTower), () =>
 		{
 			ClimbTowerQuitTowerGameReqNetTask climbTowerQuitTowerGameReqNetTask = new ClimbTowerQuitTowerGameReqNetTask(m_contextCmp.m_towerId);
 			climbTowerQuitTowerGameReqNetTask.EventOnStop += (Task task) =>
@@ -368,7 +368,7 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(climbTowerReviveCharacterReqNetTask2.m_charId);
 				if (configDataCharacterInfo != null)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanTowerReviveSuccess), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerReviveSuccess), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 				}
 				m_mainCtrl.UpdateCurrency(_1: true);
 			}
@@ -378,7 +378,7 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 
 	private void OnEventWaypointClick(ClimbTowerWayPointInitInfo _1, Vector3 _1, Vector2 _1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(m_contextCmp.m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_contextCmp.m_towerId) : null);
 		bool flag = XuanYuanSwordTowerEvents.IsLastWaypointComplete(m_contextCmp.m_towerId);
 		ClimbTowerEventInfo climbTowerEventInfo = climbTowerGame?.GetCurrEventInfo();
 		if (flag)
@@ -420,7 +420,7 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int _2 = 0;
-			if (!projectUPlayerContext.GamePlayer._0024sID(m_contextCmp.m_towerId, m_waypointSelectCtrl.WaypointInfo.WayPointId, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024ioD(m_contextCmp.m_towerId, m_waypointSelectCtrl.WaypointInfo.WayPointId, out _2))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 				m_waypointSelectCtrl.OnCloseBtnClick();
@@ -509,7 +509,7 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 
 	private void UpdateTowerContext(int _1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame != null)
 		{
 			ConfigDataClimbTowerWayPointInfo configDataClimbTowerWayPointInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerWayPointInfo(climbTowerGame.GetCurrWayPointId());
@@ -528,7 +528,7 @@ public class XuanYuanSwordTowerUITask(string _1) : UITask(m_sXuanYuanSwordTowerT
 
 	private void UpdateWayPointView(bool _1 = false)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(m_contextCmp.m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_contextCmp.m_towerId) : null);
 		if (climbTowerGame != null)
 		{
 			ConfigDataLoader.Instance.GetConfigDataClimbTowerWayPointInfo(climbTowerGame.GetCurrWayPointId());

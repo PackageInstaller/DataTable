@@ -42,7 +42,7 @@ public abstract class UnchartedGroupInfo
 
 	public void UpdateState()
 	{
-		List<int> list = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ESD(secretsType);
+		List<int> list = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024wXD(secretsType);
 		UpdateState(list);
 	}
 }

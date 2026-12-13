@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IJiuruCompanionDataContainer : IJiuruCompanionDataContainerBase
 {
-	HashSet<int> _0024RZd();
+	HashSet<int> _0024pED();
 
-	Dictionary<int, JiuruCompanionEnterInfo> _0024sZd();
+	Dictionary<int, JiuruCompanionEnterInfo> _0024PED();
 
-	HashSet<int> _0024SZd();
+	HashSet<int> _0024qED();
 }

@@ -31,7 +31,7 @@ public class FlopGameCostAction : FlopGameCommonAction
 			FlopGameGridItemUIController flopGameGridItemUIController = GameTask.GetCurGridCtrl().GetItemCtrlByGrid(classParam.Pos) as FlopGameGridItemUIController;
 			if (flopGameGridItemUIController != null)
 			{
-				Singleton<EventManager>.Instance._0024tNb(EventID.FlopGame_ShowRewardTips, classParam.Pos._0024WEb().ToString(), flopGameGridItemUIController.transform.position, list);
+				Singleton<EventManager>.Instance._0024WNb(EventID.FlopGame_ShowRewardTips, classParam.Pos._0024yEb().ToString(), flopGameGridItemUIController.transform.position, list);
 				End();
 			}
 			else
@@ -42,7 +42,7 @@ public class FlopGameCostAction : FlopGameCommonAction
 		else
 		{
 			End();
-			Singleton<EventManager>.Instance._0024tNb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, list);
+			Singleton<EventManager>.Instance._0024WNb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, list);
 		}
 	}
 }

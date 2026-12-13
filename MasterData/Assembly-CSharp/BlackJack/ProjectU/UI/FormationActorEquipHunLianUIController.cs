@@ -73,7 +73,7 @@ public class FormationActorEquipHunLianUIController : UIControllerBase
 			m_previewCtrl.SetActiveSafely(_1: false);
 		}
 		EditCtrl.SetActiveSafely(_1: true);
-		EditCtrl.ShowInfo(_1, BattleHelper._0024SUb(), BattleHelper._0024QUb(), _1, _1);
+		EditCtrl.ShowInfo(_1, BattleHelper._0024xUb(), BattleHelper._0024vUb(), _1, _1);
 		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
 	}
 

@@ -29,8 +29,8 @@ public abstract class GuideActionClickBase : GuideAction
 			m_isTouchProtecting = true;
 			m_leftProtectTime = 0.1f;
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.GuideHintShowNextClick, param);
-		Singleton<EventManager>.Instance._0024tNb(EventID.GuideTipShowNextClick, param2, param3, 0);
+		Singleton<EventManager>.Instance._0024VNb(EventID.GuideHintShowNextClick, param);
+		Singleton<EventManager>.Instance._0024WNb(EventID.GuideTipShowNextClick, param2, param3, 0);
 	}
 
 	protected void CheckAndHandleButtonEx(Transform _1)

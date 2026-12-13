@@ -11,20 +11,20 @@ public sealed class BotGameDataSection : BotGameDataSectionBase, IClientDataSect
 	{
 		ClearInitedData();
 		BotGameDataSectionNtf botGameDataSectionNtf = _1 as BotGameDataSectionNtf;
-		_0024jcb((ushort)botGameDataSectionNtf.Version, (ushort)botGameDataSectionNtf.Version);
+		_0024Kcb((ushort)botGameDataSectionNtf.Version, (ushort)botGameDataSectionNtf.Version);
 		foreach (KeyValuePair<int, ProBotGameGSEntryInfo> entryInfo in botGameDataSectionNtf.EntryInfos)
 		{
-			BotGameGSEntryInfo botGameGSEntryInfo = PBTransformer._0024Hxb(entryInfo.Value);
+			BotGameGSEntryInfo botGameGSEntryInfo = PBTransformer._0024nxb(entryInfo.Value);
 			if (botGameGSEntryInfo != null)
 			{
 				m_entryInfos.set_Item(botGameGSEntryInfo.EntryId, botGameGSEntryInfo);
 			}
 		}
-		CurBottedInfoRT = PBTransformer._0024Dxb(botGameDataSectionNtf.BottedInfoRT);
-		CurSeasonInfoRT = PBTransformer._0024Ixb(botGameDataSectionNtf.SeasonInfoRT);
+		CurBottedInfoRT = PBTransformer._0024jxb(botGameDataSectionNtf.BottedInfoRT);
+		CurSeasonInfoRT = PBTransformer._0024oxb(botGameDataSectionNtf.SeasonInfoRT);
 		foreach (ProBotGameAidLogInfo aidLogInfo in botGameDataSectionNtf.AidLogInfos)
 		{
-			int value = m_aidLogInfos._0024yMb(PBTransformer._0024Txb(aidLogInfo));
+			int value = m_aidLogInfos._0024Bnb(PBTransformer._0024zxb(aidLogInfo));
 			m_instanceId2CacheIndex.Add(aidLogInfo.Id, value);
 		}
 		m_nextAidLogIndex = botGameDataSectionNtf.AidLogIndex;

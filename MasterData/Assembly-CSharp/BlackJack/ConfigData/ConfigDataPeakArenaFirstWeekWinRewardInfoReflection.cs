@@ -12,7 +12,7 @@ public static class ConfigDataPeakArenaFirstWeekWinRewardInfoReflection
 
 	static ConfigDataPeakArenaFirstWeekWinRewardInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ci9Db25maWdEYXRhUGVha0FyZW5hRmlyc3RXZWVrV2luUmV3YXJkSW5mby5w\n            cm90bxIUQmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUu\n            cHJvdG8aE1N1YkRhdGFEZWZpbmUucHJvdG8iSgopQ29uZmlnRGF0YVBlYWtB\n            cmVuYUZpcnN0V2Vla1dpblJld2FyZEluZm8SCgoCSUQYAiABKAUSEQoJRmly\n            c3REcm9wGAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ci9Db25maWdEYXRhUGVha0FyZW5hRmlyc3RXZWVrV2luUmV3YXJkSW5mby5w\r\n            cm90bxIUQmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUu\r\n            cHJvdG8aE1N1YkRhdGFEZWZpbmUucHJvdG8iSgopQ29uZmlnRGF0YVBlYWtB\r\n            cmVuYUZpcnN0V2Vla1dpblJld2FyZEluZm8SCgoCSUQYAiABKAUSEQoJRmly\r\n            c3REcm9wGAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

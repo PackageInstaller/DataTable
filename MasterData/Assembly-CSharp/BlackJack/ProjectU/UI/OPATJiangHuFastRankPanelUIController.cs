@@ -80,10 +80,10 @@ public class OPATJiangHuFastRankPanelUIController : UIControllerBase
 		m_param = _1;
 		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)_1.RacingCliqueType);
 		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
-		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OPATJianghuFastRankTip), configDataCliqueChallengeLevelInfo.Name));
-		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
-		string text = RankingListHelper._0024vkb(_1, _1);
-		if (GameStaticVar.gamePlayer._0024BUd(text) != null)
+		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuFastRankTip), configDataCliqueChallengeLevelInfo.Name));
+		m_titleText2.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip), configDataCliqueChallengeCliqueInfo.Name));
+		string text = RankingListHelper._0024Ykb(_1, _1);
+		if (GameStaticVar.gamePlayer._0024Lzd(text) != null)
 		{
 			UpdateInfo();
 			return;
@@ -102,8 +102,8 @@ public class OPATJiangHuFastRankPanelUIController : UIControllerBase
 	private void UpdateInfo()
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(m_rankType, m_param);
-		rankingListInfo = (m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text));
+		string text = RankingListHelper._0024Ykb(m_rankType, m_param);
+		rankingListInfo = (m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text));
 		if (rankingListInfo != null)
 		{
 			m_scrollView.totalCount = Mathf.Min(rankingListInfo.PlayerList.Count, m_matchInfo.RankListNum);

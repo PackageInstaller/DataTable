@@ -6,33 +6,33 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompEquip : ICommonActorComp, ICommonActorEquip
 {
-	IEnumerable<CharacterEquipInstanceInfo> _0024tIC();
+	IEnumerable<CharacterEquipInstanceInfo> _0024PnC();
 
-	void _0024TIC(CharacterEquipType _1);
+	void _0024qnC(CharacterEquipType _1);
 
-	void _0024uIC(CharacterEquipType _1, InstanceBagItem _1);
+	void _0024QnC(CharacterEquipType _1, InstanceBagItem _1);
 
-	void _0024UIC(CharacterEquipType _1);
+	void _0024rnC(CharacterEquipType _1);
 
-	bool _0024vIC(InstanceBagItem _1, out int _1);
+	bool _0024RnC(InstanceBagItem _1, out int _1);
 
-	void _0024VIC(CharacterEquipType _1, int _1);
+	void _0024snC(CharacterEquipType _1, int _1);
 
-	bool _0024wIC(CharacterEquipType _1, InstanceBagItem _1);
+	bool _0024SnC(CharacterEquipType _1, InstanceBagItem _1);
 
-	void _0024WIC(CharacterEquipType _1);
+	void _0024tnC(CharacterEquipType _1);
 
-	int _0024xIC();
+	int _0024TnC();
 
-	Dictionary<CharacterEquipType, InstanceBagItem> _0024XIC();
+	Dictionary<CharacterEquipType, InstanceBagItem> _0024unC();
 
-	InstanceBagItem _0024yIC(CharacterEquipType _1);
+	InstanceBagItem _0024UnC(CharacterEquipType _1);
 
-	void _0024YIC(CharacterEquipType _1, InstanceBagItem _1);
+	void _0024vnC(CharacterEquipType _1, InstanceBagItem _1);
 
-	void _0024zIC(Action _1);
+	void _0024VnC(Action _1);
 
-	void _0024ZIC(Action<CharacterEquipType, int> _1);
+	void _0024wnC(Action<CharacterEquipType, int> _1);
 
-	void _0024ajC(Action<CharacterEquipType> _1);
+	void _0024WnC(Action<CharacterEquipType> _1);
 }

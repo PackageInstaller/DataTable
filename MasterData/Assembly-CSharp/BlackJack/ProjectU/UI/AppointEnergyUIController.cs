@@ -85,7 +85,7 @@ public class AppointEnergyUIController : UIControllerBase
 		}
 		m_sliderGroup.onValueChanged.AddListener(OnProgressCb);
 		m_minLevel = 0;
-		m_maxLevel = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_AppointEnergyFishMaxAddCount);
+		m_maxLevel = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_AppointEnergyFishMaxAddCount);
 		m_minus.onClick.AddListener(OnMinusCb);
 		m_add.onClick.AddListener(OnAddCb);
 	}
@@ -139,9 +139,9 @@ public class AppointEnergyUIController : UIControllerBase
 	private void InitData()
 	{
 		m_minLevel = 0;
-		m_originLevel = GameStaticVar.gamePlayer._0024xod();
+		m_originLevel = GameStaticVar.gamePlayer._0024btd();
 		m_curLevel = m_originLevel;
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
-		m_hasFishMaxCount = GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Item);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
+		m_hasFishMaxCount = GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Item);
 	}
 }

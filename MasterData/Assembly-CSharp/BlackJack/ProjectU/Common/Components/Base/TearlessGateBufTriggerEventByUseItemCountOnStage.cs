@@ -9,40 +9,40 @@ public class TearlessGateBufTriggerEventByUseItemCountOnStage : TearlessGateBufT
 	{
 	}
 
-	public override bool _0024sIe()
+	public override bool _0024epe()
 	{
-		if (!base._0024sIe())
+		if (!base._0024epe())
 		{
 			return false;
 		}
-		if (!_0024Xkc())
+		if (!_0024xMc())
 		{
 			return false;
 		}
-		int num = _0024xkc();
+		int num = _0024WMc();
 		if (num == 0)
 		{
 			return false;
 		}
-		return num % _0024wkc() == 0;
+		return num % _0024VMc() == 0;
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024THe(_0024akc(), _0024Wkc());
+		m_env._0024Foe(_0024Zmc(), _0024wMc());
 	}
 
-	private int _0024wkc()
+	private int _0024VMc()
 	{
 		return Config.P2;
 	}
 
-	private int _0024Wkc()
+	private int _0024wMc()
 	{
 		return Config.P3;
 	}
 
-	private int _0024xkc()
+	private int _0024WMc()
 	{
 		ConfigDataTearlessGateItemGroupInfo configDataTearlessGateItemGroupInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataTearlessGateItemGroupInfo(Config.P1);
 		if (configDataTearlessGateItemGroupInfo == null)
@@ -52,14 +52,14 @@ public class TearlessGateBufTriggerEventByUseItemCountOnStage : TearlessGateBufT
 		int num = 0;
 		foreach (int item in configDataTearlessGateItemGroupInfo.Items)
 		{
-			num += m_env._0024vHe(TearlessGateStatType.UseItem, item);
+			num += m_env._0024hoe(TearlessGateStatType.UseItem, item);
 		}
 		return num;
 	}
 
-	private bool _0024Xkc()
+	private bool _0024xMc()
 	{
-		int item = m_env._0024QHe();
+		int item = m_env._0024Coe();
 		return ConfigDataHelper.ConfigDataLoader.GetConfigDataTearlessGateItemGroupInfo(Config.P1)?.Items.Contains(item) ?? false;
 	}
 }

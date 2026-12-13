@@ -335,7 +335,7 @@ public sealed class ConfigDataItemInfo : IMessage<ConfigDataItemInfo>, IMessage,
 		}
 	}
 
-	public string ItemName => ConfigDataUtils._0024kGb(ItemNameStrKey);
+	public string ItemName => ConfigDataUtils._0024MGb(ItemNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ItemDescStrKey
@@ -350,7 +350,7 @@ public sealed class ConfigDataItemInfo : IMessage<ConfigDataItemInfo>, IMessage,
 		}
 	}
 
-	public string ItemDesc => ConfigDataUtils._0024kGb(ItemDescStrKey);
+	public string ItemDesc => ConfigDataUtils._0024MGb(ItemDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataItemInfo()

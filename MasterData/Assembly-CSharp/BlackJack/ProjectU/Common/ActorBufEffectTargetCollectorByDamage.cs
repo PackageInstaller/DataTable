@@ -7,24 +7,24 @@ public class ActorBufEffectTargetCollectorByDamage : ActorBufEffectTargetsCollec
 	{
 	}
 
-	protected override bool _0024zGC(BattleActorBase _1)
+	protected override bool _0024VlC(BattleActorBase _1)
 	{
 		BattleActorChar battleActorChar = m_buf._0024al();
-		bool flag = ((IBattleActorCompOwner)battleActorChar)._0024tNC()._0024gzC() == battleActorChar;
+		bool flag = ((IBattleActorCompOwner)battleActorChar)._0024qsC()._0024iDd() == battleActorChar;
 		AttackInfo value = null;
 		if (flag)
 		{
-			value = battleActorChar._0024OBC().ActiveSkillAttackInfo;
+			value = battleActorChar._0024kgC().ActiveSkillAttackInfo;
 		}
 		else
 		{
-			battleActorChar._0024OBC().MapPassiveSkillAttackInfos.TryGetValue(battleActorChar._0024EbC(), out value);
+			battleActorChar._0024kgC().MapPassiveSkillAttackInfos.TryGetValue(battleActorChar._0024AFC(), out value);
 		}
 		if (value == null)
 		{
 			return false;
 		}
-		foreach (AttackEffectInfo item in value._0024UyA())
+		foreach (AttackEffectInfo item in value._0024wyA())
 		{
 			if (item.m_damageInfo != null && item.m_damageInfo.AllDamage > 0 && item.m_destActor != null && item.m_destActor != battleActorChar && item.m_destActor == _1)
 			{

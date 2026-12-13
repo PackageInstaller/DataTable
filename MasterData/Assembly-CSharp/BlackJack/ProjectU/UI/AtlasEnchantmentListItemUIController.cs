@@ -37,7 +37,7 @@ public class AtlasEnchantmentListItemUIController : ScrollItemBaseUIController
 		m_enchantmentInfo = _1;
 		m_stateCtrl.SetToUIStateExtra(AtlasUtils.IsAtlasItemOpen(_1.ID) ? "Normal" : "Unavailable");
 		m_iconImage.sprite = AssetUtility.GetSprite(_1.Icon);
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		AtlasUtils.SetAtlasEnchantmentRareBg(m_qualityBgImage, _1.Rarity);
 	}
 

@@ -128,11 +128,11 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 	{
 		mListPiecesType.Clear();
 		mListExchange.Clear();
-		IEnumerable<int> enumerable = PlayerContext.GamePlayer._0024pOd();
-		HashSet<int> hashSet = new HashSet<int>(PlayerContext.GamePlayer._0024wOd());
+		IEnumerable<int> enumerable = PlayerContext.GamePlayer._0024ttd();
+		HashSet<int> hashSet = new HashSet<int>(PlayerContext.GamePlayer._0024aTd());
 		foreach (int item in enumerable)
 		{
-			BagItem bagItem = PlayerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, item);
+			BagItem bagItem = PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, item);
 			if (bagItem != null)
 			{
 				mListPiecesType.Add(new HeroPieceExchangeInfo
@@ -217,7 +217,7 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 
 	private void UpdateExhcangeCount()
 	{
-		if (PlayerContext.GamePlayer._0024ZcD(mListExchange, out mBagItemToExchange, out var , out var _))
+		if (PlayerContext.GamePlayer._0024yhD(mListExchange, out mBagItemToExchange, out var , out var _))
 		{
 			m_txtCount.text = .ToString();
 			m_stateBtnDescompose.SetToUIStateExtra("Normal");
@@ -273,8 +273,8 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 	private void OnExchange()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DustOfTimeItemID);
-		bool flag = GameStaticVar.gamePlayer._0024MOd(configDataConfigableConstInt, ItemType.ItemType_Item) > 0;
-		bool flag2 = GameStaticVar.gamePlayer._0024juD(4);
+		bool flag = GameStaticVar.gamePlayer._0024Qtd(configDataConfigableConstInt, ItemType.ItemType_Item) > 0;
+		bool flag2 = GameStaticVar.gamePlayer._0024AZD(4);
 		if (mListExchange.Any((int num) => UIUtility.GetItemRarity(num, ItemType.ItemType_CharacterFragment) == Rarity.Rarity_SSR) && (flag | flag2) && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.HeroPieceExchange))
 		{
 			MessageBox.Show(StringTableId.StringTableId_HeroPieceExchangeTip.GetString(), SendExchangeReq, () =>
@@ -292,7 +292,7 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 
 	private void SendExchangeReq()
 	{
-		if (PlayerContext.GamePlayer._0024ZcD(mListExchange, out mBagItemToExchange, out var _, out var _2))
+		if (PlayerContext.GamePlayer._0024yhD(mListExchange, out mBagItemToExchange, out var _, out var _2))
 		{
 			HeroPieceExchangeReqNetTask heroPieceExchangeReqNetTask = new HeroPieceExchangeReqNetTask(mListExchange);
 			heroPieceExchangeReqNetTask.EventOnExchangeAck = OnExchangeAck;

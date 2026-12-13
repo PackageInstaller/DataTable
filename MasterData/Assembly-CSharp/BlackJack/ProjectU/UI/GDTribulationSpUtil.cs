@@ -21,7 +21,7 @@ public static class GDTribulationSpUtil
 			return m_newCharacterIds;
 		}
 		int spCharRedPointIndex = GetSpCharRedPointIndex(_1);
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex, out var _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex, out var _2);
 		for (int i = 0; i < configDataGDTribulationEntryInfo.SPCharSetupCfg.SPNewCharIds.Count; i++)
 		{
 			int item = configDataGDTribulationEntryInfo.SPCharSetupCfg.SPNewCharIds.get_Item(i);
@@ -36,7 +36,7 @@ public static class GDTribulationSpUtil
 	public static void SetCharRedMap(int _1, int _1)
 	{
 		int spCharRedPointIndex = GetSpCharRedPointIndex(_1);
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex, out var _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex, out var _2);
 		if (_2 == null)
 		{
 			_2 = new List<int>();
@@ -45,8 +45,8 @@ public static class GDTribulationSpUtil
 		{
 			_2.Add(_1);
 		}
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex, _2);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, spCharRedPointIndex, _2);
 	}
 
 	public static int GetShowEmptyCount(int _1)
@@ -82,7 +82,7 @@ public static class GDTribulationSpUtil
 	public static GDTribulationSPCharInfo GetSpCharacterInfo(int _1, int _1)
 	{
 		GDTribulationSPCharInfo value = null;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		if (gDTribulationEntryInfo == null)
 		{
 			return value;
@@ -93,7 +93,7 @@ public static class GDTribulationSpUtil
 
 	public static int GetSPCharacterCostPoint(int _1, int _1, bool _1 = true)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		GDTribulationSPCharInfo spCharacterInfo = GetSpCharacterInfo(_1, _1);
 		if (gDTribulationEntryInfo == null || spCharacterInfo == null)
 		{
@@ -129,13 +129,13 @@ public static class GDTribulationSpUtil
 
 	public static int GetActivityPassDay()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulation);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(GameStaticVar.gamePlayer._0024Jpd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulation);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(GameStaticVar.gamePlayer._0024NTd()))
 		{
 			return int.MaxValue;
 		}
-		DateTime dateTime = UnnaturalTimeCalculator._0024RMb(GameStaticVar.gamePlayer._0024Jpd());
-		DateTime dateTime2 = UnnaturalTimeCalculator._0024RMb(iLBOperationalActivityBase._0024FCe());
+		DateTime dateTime = UnnaturalTimeCalculator._0024vMb(GameStaticVar.gamePlayer._0024NTd());
+		DateTime dateTime2 = UnnaturalTimeCalculator._0024vMb(iLBOperationalActivityBase._0024RIe());
 		return (dateTime - dateTime2).Days;
 	}
 
@@ -147,7 +147,7 @@ public static class GDTribulationSpUtil
 		}
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataGDTribulationEntryInfo.SPItemID);
-		return GameStaticVar.gamePlayer._0024MOd(configDataGDTribulationEntryInfo.SPItemID, configDataItemInfo.ItemType);
+		return GameStaticVar.gamePlayer._0024Qtd(configDataGDTribulationEntryInfo.SPItemID, configDataItemInfo.ItemType);
 	}
 
 	public static bool IsTreasureUnlock(int _1)
@@ -174,13 +174,13 @@ public static class GDTribulationSpUtil
 		{
 			return false;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		bool result = configDataGDTribulationTreasureInfo.LimitCareers.Count == 0;
 		if (configDataGDTribulationTreasureInfo.LimitCareers.Count > 0 && staticActor != null)
 		{
 			foreach (CareerType limitCareer in configDataGDTribulationTreasureInfo.LimitCareers)
 			{
-				if (limitCareer == staticActor._0024ibC())
+				if (limitCareer == staticActor._0024eFC())
 				{
 					result = true;
 					break;
@@ -194,7 +194,7 @@ public static class GDTribulationSpUtil
 	{
 		List<int> _2 = null;
 		int treasureRedPointIndex = GetTreasureRedPointIndex(_1);
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex, out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex, out _2);
 		if (_2 != null)
 		{
 			return !_2.Contains(_1);
@@ -206,7 +206,7 @@ public static class GDTribulationSpUtil
 	{
 		List<int> _2 = null;
 		int treasureRedPointIndex = GetTreasureRedPointIndex(_1);
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex, out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex, out _2);
 		if (_2 == null)
 		{
 			_2 = new List<int>();
@@ -215,8 +215,8 @@ public static class GDTribulationSpUtil
 		{
 			_2.Add(_1);
 		}
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex, _2);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulationSPChar, treasureRedPointIndex, _2);
 	}
 
 	public static void UpdateSpCharacterSpPoint(int _1)

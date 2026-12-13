@@ -85,7 +85,7 @@ public sealed class BaoQTBookUIController : UIControllerBase
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_BaoQingTian);
 		if (activityInfo != null)
 		{
-			m_exchangeStoreRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(activityInfo._0024dCe()));
+			m_exchangeStoreRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(activityInfo._0024pIe()));
 		}
 		else
 		{

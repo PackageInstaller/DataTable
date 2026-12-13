@@ -12,7 +12,7 @@ public static class ConfigDataCharacterSkillFixupReflection
 
 	static ConfigDataCharacterSkillFixupReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhQ2hhcmFjdGVyU2tpbGxGaXh1cC5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iKwodQ29uZmlnRGF0YUNoYXJhY3RlclNraWxsRml4\n            dXASCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhQ2hhcmFjdGVyU2tpbGxGaXh1cC5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iKwodQ29uZmlnRGF0YUNoYXJhY3RlclNraWxsRml4\r\n            dXASCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

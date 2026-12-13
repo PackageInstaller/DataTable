@@ -344,7 +344,7 @@ public sealed class ConfigDataFaBaoInfo : IMessage<ConfigDataFaBaoInfo>, IMessag
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string RichNameStrKey
@@ -359,7 +359,7 @@ public sealed class ConfigDataFaBaoInfo : IMessage<ConfigDataFaBaoInfo>, IMessag
 		}
 	}
 
-	public string NameRichName => ConfigDataUtils._0024kGb(RichNameStrKey);
+	public string NameRichName => ConfigDataUtils._0024MGb(RichNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string FaBaoDescStrKey
@@ -374,7 +374,7 @@ public sealed class ConfigDataFaBaoInfo : IMessage<ConfigDataFaBaoInfo>, IMessag
 		}
 	}
 
-	public string FaBaoDesc => ConfigDataUtils._0024kGb(FaBaoDescStrKey);
+	public string FaBaoDesc => ConfigDataUtils._0024MGb(FaBaoDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnLockTipStrKey
@@ -389,7 +389,7 @@ public sealed class ConfigDataFaBaoInfo : IMessage<ConfigDataFaBaoInfo>, IMessag
 		}
 	}
 
-	public string UnLockTipStr => ConfigDataUtils._0024kGb(UnLockTipStrKey);
+	public string UnLockTipStr => ConfigDataUtils._0024MGb(UnLockTipStrKey);
 
 	public bool IsDevType()
 	{

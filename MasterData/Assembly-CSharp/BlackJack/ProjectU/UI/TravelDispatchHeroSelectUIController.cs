@@ -177,7 +177,7 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 
 	public void RefreshCards()
 	{
-		m_actors = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024AhD().ToList() : new List<IStaticActor>());
+		m_actors = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024QmD().ToList() : new List<IStaticActor>());
 		m_actors = FilterHeros(m_actors, m_curFilterTag);
 		m_actors.Sort(SortHeros);
 		m_scrollRect.totalCount = m_actors.Count;
@@ -196,7 +196,7 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 	{
 		TravelDispatchHeroCard obj = _1 as TravelDispatchHeroCard;
 		int itemIndex = _1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
-		int num = m_actors.get_Item(itemIndex)._0024QeC();
+		int num = m_actors.get_Item(itemIndex)._0024MIC();
 		obj.Inflate(m_travelBuilding, num, m_cityId);
 		TravelDispatchHeroCard.CardState cardState = TravelDispatchHeroCard.CardState.Unselect;
 		if (m_getAllSelectedHeroIds != null && m_getAllSelectedHeroIds().Contains(num))
@@ -227,15 +227,15 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		}
 		return _1.FindAll((IStaticActor staticActor) =>
 		{
-			ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterInfo(staticActor._0024QeC());
+			ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterInfo(staticActor._0024MIC());
 			return configDataHomeTravelCharacterInfo != null && !configDataHomeTravelCharacterInfo.Tags.IsNullOrEmpty() && configDataHomeTravelCharacterInfo.Tags.Contains(_1);
 		});
 	}
 
 	public int SortHeros(IStaticActor _1, IStaticActor _1)
 	{
-		int num = _1._0024QeC();
-		int num2 = _1._0024QeC();
+		int num = _1._0024MIC();
+		int num2 = _1._0024MIC();
 		HomeTravelCharacterInfo characterInfo = m_travelBuilding.GetCharacterInfo(num);
 		if (characterInfo == null)
 		{
@@ -266,8 +266,8 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		{
 			return -exp.CompareTo(exp2);
 		}
-		Rarity rarity = _1._0024IbC();
-		Rarity rarity2 = _1._0024IbC();
+		Rarity rarity = _1._0024EFC();
+		Rarity rarity2 = _1._0024EFC();
 		if (rarity != rarity2)
 		{
 			return -rarity.CompareTo(rarity2);

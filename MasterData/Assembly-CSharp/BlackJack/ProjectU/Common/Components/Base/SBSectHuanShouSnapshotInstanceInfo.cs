@@ -17,12 +17,12 @@ public class SBSectHuanShouSnapshotInstanceInfo : ISBSectHuanShouCommonInfoProvi
 	public SBSectHuanShouSnapshotInstanceInfo(SBSectHuanShouSnapshotInfo _1)
 	{
 		m_info = _1;
-		m_pool = PropertiesCalculaterPoolManager.Instance._0024sw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, _1: true);
+		m_pool = PropertiesCalculaterPoolManager.Instance._0024Rw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, _1: true);
 		m_innerInfo = new SBSectHuanShouPrefabCommonInfo(this);
-		_0024Ffc();
+		_0024fHc();
 	}
 
-	public void _0024Ffc()
+	public void _0024fHc()
 	{
 		m_equipCrystals.Clear();
 		for (int i = 0; i < SelfBuildHelper4HuanShou.s_HuanShouCrystalSlotCount; i++)
@@ -39,121 +39,121 @@ public class SBSectHuanShouSnapshotInstanceInfo : ISBSectHuanShouCommonInfoProvi
 				m_equipCrystals.set_Item(j, new SBSectHuanShouCrystalInstance(sBSectHuanShouCrystalItemInfo, this));
 			}
 		}
-		m_innerInfo._0024Efc();
+		m_innerInfo._0024eHc();
 	}
 
-	public int _0024Pge()
+	public int _0024BMe()
 	{
 		return m_info.HuanShouId;
 	}
 
-	public int _0024rge()
+	public int _0024dMe()
 	{
-		return m_innerInfo._0024rge();
+		return m_innerInfo._0024dMe();
 	}
 
-	public int _0024qge()
+	public int _0024cMe()
 	{
 		return m_info.CrystalPlateId;
 	}
 
-	public List<SBSectHuanShouCrystalInstance> _0024Qge()
+	public List<SBSectHuanShouCrystalInstance> _0024CMe()
 	{
 		return m_equipCrystals;
 	}
 
-	public bool _0024Rge()
+	public bool _0024DMe()
 	{
-		return m_innerInfo._0024Rge();
+		return m_innerInfo._0024DMe();
 	}
 
-	public int _0024sge()
+	public int _0024eMe()
 	{
-		return m_innerInfo._0024sge();
+		return m_innerInfo._0024eMe();
 	}
 
-	public Fix64 _0024Sge()
+	public Fix64 _0024EMe()
 	{
-		return m_innerInfo._0024Sge();
+		return m_innerInfo._0024EMe();
 	}
 
-	public SkillFormType _0024tge()
+	public SkillFormType _0024fMe()
 	{
-		return m_innerInfo._0024tge();
+		return m_innerInfo._0024fMe();
 	}
 
-	public Fix64 _0024Tge()
+	public Fix64 _0024FMe()
 	{
-		return m_innerInfo._0024Tge();
+		return m_innerInfo._0024FMe();
 	}
 
-	public Fix64 _0024uge()
+	public Fix64 _0024gMe()
 	{
-		return m_innerInfo._0024uge();
+		return m_innerInfo._0024gMe();
 	}
 
-	public Fix64 _0024Uge()
+	public Fix64 _0024GMe()
 	{
-		return m_innerInfo._0024Uge();
+		return m_innerInfo._0024GMe();
 	}
 
-	public Fix64 _0024vge()
+	public Fix64 _0024hMe()
 	{
-		return m_innerInfo._0024vge();
+		return m_innerInfo._0024hMe();
 	}
 
-	public Fix64 _0024Vge()
+	public Fix64 _0024HMe()
 	{
-		return m_innerInfo._0024Vge();
+		return m_innerInfo._0024HMe();
 	}
 
-	public Fix64 _0024wge()
+	public Fix64 _0024iMe()
 	{
-		return m_innerInfo._0024wge();
+		return m_innerInfo._0024iMe();
 	}
 
-	public Fix64 _0024Wge()
+	public Fix64 _0024IMe()
 	{
-		return m_innerInfo._0024Wge();
+		return m_innerInfo._0024IMe();
 	}
 
-	public Fix64 _0024xge()
+	public Fix64 _0024jMe()
 	{
-		return m_innerInfo._0024xge();
+		return m_innerInfo._0024jMe();
 	}
 
-	public Fix64 _0024Xge()
+	public Fix64 _0024JMe()
 	{
-		return m_innerInfo._0024Xge();
+		return m_innerInfo._0024JMe();
 	}
 
-	public Fix64 _0024yge()
+	public Fix64 _0024kMe()
 	{
-		return m_innerInfo._0024yge();
+		return m_innerInfo._0024kMe();
 	}
 
-	public Fix64 _0024Yge()
+	public Fix64 _0024KMe()
 	{
-		return m_innerInfo._0024Yge();
+		return m_innerInfo._0024KMe();
 	}
 
-	public Fix64 _0024zge()
+	public Fix64 _0024lMe()
 	{
-		return m_innerInfo._0024zge();
+		return m_innerInfo._0024lMe();
 	}
 
-	public int _0024Zge(ActorSign _1)
+	public int _0024LMe(ActorSign _1)
 	{
-		return m_innerInfo._0024Zge(_1);
+		return m_innerInfo._0024LMe(_1);
 	}
 
-	public List<KeyValuePair<int, int>> _0024aGe()
+	public List<KeyValuePair<int, int>> _0024mMe()
 	{
-		return m_innerInfo._0024aGe();
+		return m_innerInfo._0024mMe();
 	}
 
-	public PropertiesCalculater _0024vfe()
+	public PropertiesCalculater _0024hLe()
 	{
-		return m_pool._0024SKC() as PropertiesCalculater;
+		return m_pool._0024ppC() as PropertiesCalculater;
 	}
 }

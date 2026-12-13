@@ -95,13 +95,13 @@ public class FormationActorEditorHunLianUIController : UIControllerBase
 	private void UpdateSlotInfo()
 	{
 		StaticActor actor = m_actor;
-		List<int> list = actor._0024deC(_1: true);
-		List<int> list2 = actor._0024deC(_1: false);
+		List<int> list = actor._0024YiC(_1: true);
+		List<int> list2 = actor._0024YiC(_1: false);
 		for (int i = 0; i < m_attackCharList.Count && i < list.Count; i++)
 		{
 			GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController = m_attackCharList.get_Item(i);
 			int num = list.get_Item(i);
-			int num2 = actor?._0024AeC(_1: true, num) ?? 0;
+			int num2 = actor?._0024wiC(_1: true, num) ?? 0;
 			godDemonChangeJoinSlotCharUIController.UpdateView(actor, num, CustomizedCharacterUIUtility.GetStaticActorPreview(m_detailType, num2) as StaticActor);
 			godDemonChangeJoinSlotCharUIController.SetCanEdit(m_isEdit);
 		}
@@ -109,7 +109,7 @@ public class FormationActorEditorHunLianUIController : UIControllerBase
 		{
 			GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController2 = m_defendCharList.get_Item(j);
 			int num3 = list2.get_Item(j);
-			int num4 = actor?._0024AeC(_1: false, num3) ?? 0;
+			int num4 = actor?._0024wiC(_1: false, num3) ?? 0;
 			godDemonChangeJoinSlotCharUIController2.UpdateView(actor, num3, CustomizedCharacterUIUtility.GetStaticActorPreview(m_detailType, num4) as StaticActor);
 			godDemonChangeJoinSlotCharUIController2.SetCanEdit(m_isEdit);
 		}
@@ -117,9 +117,9 @@ public class FormationActorEditorHunLianUIController : UIControllerBase
 
 	private void OpenEditTask(bool _1)
 	{
-		if (m_isEdit && m_actor != null && GodDemonUIUtil.IsGodDemon(m_actor._0024QeC()))
+		if (m_isEdit && m_actor != null && GodDemonUIUtil.IsGodDemon(m_actor._0024MIC()))
 		{
-			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)m_actor._0024gbC());
+			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)m_actor._0024cFC());
 			int num = (_1 ? configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds.get_Item(0) : configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds.get_Item(0));
 			GodDemonChangeJoinUITask.StartTask(m_actor, null, new GodDemonChangeJoinIntentData(num, m_equipType, m_detailType, OnSlotCharChange, OnSlotCharChangeClose, m_formulationList, 100));
 		}

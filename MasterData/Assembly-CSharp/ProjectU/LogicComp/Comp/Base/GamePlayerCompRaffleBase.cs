@@ -45,15 +45,15 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 		{
 			return false;
 		}
-		IRaffleDataContainerBase raffleDataContainerBase = _0024kPB()._0024XLd();
+		IRaffleDataContainerBase raffleDataContainerBase = _0024fQB()._0024AQd();
 		ReadOnlyRaffle = raffleDataContainerBase.GetReadOnlyRaffle();
 		RaffleObj = raffleDataContainerBase.GetRaffle();
-		m_random = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx")._0024yDD();
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compMailBase = _0024kPB()._0024ikD<IGamePlayerCompMailBase>("Mail");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_random = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx")._0024WID();
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compMailBase = _0024fQB()._0024ypD<IGamePlayerCompMailBase>("Mail");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += OnAddNewPinBallMachineActivity;
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += OnRemovePinBallMachineActivity;
 		return true;
@@ -61,25 +61,25 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 
 	private void OnAddNewPinBallMachineActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() != OperationalActivityType.OperationalActivityType_PinBallMachine)
+		if (_1._0024qIe() != OperationalActivityType.OperationalActivityType_PinBallMachine)
 		{
 			return;
 		}
 		List<int> machineIds = new List<int>();
-		_1._0024ECe().OperationalActivityParms.ForEach((ActivityParam activityParam) =>
+		_1._0024QIe().OperationalActivityParms.ForEach((ActivityParam activityParam) =>
 		{
 			machineIds.Add(activityParam.P1);
 		});
 		foreach (int item in machineIds)
 		{
-			RaffleObj.AddPinBallSlotMachine(item, _1._0024dCe());
+			RaffleObj.AddPinBallSlotMachine(item, _1._0024pIe());
 		}
 	}
 
 	private void OnRemovePinBallMachineActivity(ILBOperationalActivityBase _1)
 	{
 		List<int> list = new List<int>();
-		IEnumerable<IReadOnlyPinBallSlotMachine> readOnlyPinBallSlotMachineByActivityId = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineByActivityId(_1._0024dCe());
+		IEnumerable<IReadOnlyPinBallSlotMachine> readOnlyPinBallSlotMachineByActivityId = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineByActivityId(_1._0024pIe());
 		if (readOnlyPinBallSlotMachineByActivityId == null)
 		{
 			return;
@@ -99,7 +99,7 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 			EventOnDrawPinBallMachineCompleted(_1, _1);
 		}
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.DrawPinBallMachine, _1);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 	}
 
 	protected virtual void AutomaticItemRecovery(IEnumerable<int> _1)
@@ -134,19 +134,19 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 			return false;
 		}
 		IReadOnlyPinBallSlotMachine readOnlyPinBallSlotMachineById = ReadOnlyRaffle.GetReadOnlyPinBallSlotMachineById(_1);
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(readOnlyPinBallSlotMachineById.GetAffiliatedActivityId());
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(readOnlyPinBallSlotMachineById.GetAffiliatedActivityId());
 		if (iLBOperationalActivityBase == null)
 		{
 			_1 = 6906;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		if (!iLBOperationalActivityBase._0024JCe(dateTime))
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		if (!iLBOperationalActivityBase._0024VIe(dateTime))
 		{
 			_1 = 6915;
 			return false;
 		}
-		if (iLBOperationalActivityBase._0024lCe())
+		if (iLBOperationalActivityBase._0024xIe())
 		{
 			_1 = 6928;
 			return false;
@@ -156,7 +156,7 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 			_1 = 11306;
 			return false;
 		}
-		if (!readOnlyPinBallSlotMachineById.IsPrizePoolOpen(dateTime, iLBOperationalActivityBase._0024FCe(), _1))
+		if (!readOnlyPinBallSlotMachineById.IsPrizePoolOpen(dateTime, iLBOperationalActivityBase._0024RIe(), _1))
 		{
 			_1 = 11302;
 			return false;
@@ -172,12 +172,12 @@ public abstract class GamePlayerCompRaffleBase : GamePlayerCompBase, IGamePlayer
 			_1 = 11305;
 			return false;
 		}
-		if (!m_compBagBase._0024ucD(readOnlyPinBallSlotMachineById.GetDrawWithCountNeedMaterials(_1)))
+		if (!m_compBagBase._0024ShD(readOnlyPinBallSlotMachineById.GetDrawWithCountNeedMaterials(_1)))
 		{
 			_1 = 3002;
 			return false;
 		}
-		if (m_compBagBase._0024TcD(out _1))
+		if (m_compBagBase._0024shD(out _1))
 		{
 			return false;
 		}

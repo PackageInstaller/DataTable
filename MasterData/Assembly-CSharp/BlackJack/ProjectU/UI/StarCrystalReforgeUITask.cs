@@ -112,9 +112,9 @@ public sealed class StarCrystalReforgeUITask(string _1) : UITask("StarCrystalRef
 	protected override void UpdateDataCache()
 	{
 		m_config = ConfigDataLoader.Instance.GetAllConfigDataStarCrystalReforgeInfo().FirstOrDefault().Value;
-		m_originalId = m_playerContext.GamePlayer._0024ahD(m_charId)?._0024HkC(m_slotId) ?? 0;
+		m_originalId = m_playerContext.GamePlayer._0024qmD(m_charId)?._0024eOC(m_slotId) ?? 0;
 		m_slotIcon = ArtifactUtils.GetUnitLevelConf(m_charId, m_slotId)?.OutIcon;
-		m_candidates = m_playerContext.GamePlayer._0024GiD(m_charId, m_slotId);
+		m_candidates = m_playerContext.GamePlayer._0024WnD(m_charId, m_slotId);
 		if (!m_candidates.Contains(m_selectedId))
 		{
 			m_selectedId = 0;
@@ -185,8 +185,8 @@ public sealed class StarCrystalReforgeUITask(string _1) : UITask("StarCrystalRef
 	private void RefreshCost()
 	{
 		ConfigDataItemInfo configDataItemInfo = ((m_config != null) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(m_config.ConsumeItemID) : null);
-		int num = ((configDataItemInfo != null) ? m_playerContext.GamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
-		bool flag = m_selectedId != 0 && m_playerContext.GamePlayer._0024hiD(m_charId, m_slotId, m_selectedId, out var _);
+		int num = ((configDataItemInfo != null) ? m_playerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
+		bool flag = m_selectedId != 0 && m_playerContext.GamePlayer._0024xnD(m_charId, m_slotId, m_selectedId, out var _);
 		m_mainCtrl.UpdateCost(num, (m_config != null) ? m_config.ConsumeItemNum : 0, flag, (configDataItemInfo != null) ? UIUtility.GetItemIcon(configDataItemInfo.ID, configDataItemInfo.ItemType) : null);
 	}
 
@@ -213,7 +213,7 @@ public sealed class StarCrystalReforgeUITask(string _1) : UITask("StarCrystalRef
 			return;
 		}
 		ConfigDataItemInfo configDataItemInfo = ((m_config != null) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(m_config.ConsumeItemID) : null);
-		if (configDataItemInfo != null && m_playerContext.GamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType) < m_config.ConsumeItemNum)
+		if (configDataItemInfo != null && m_playerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) < m_config.ConsumeItemNum)
 		{
 			TipWindowUITask.ShowTipWindow(3002, TipWindowUITask.TipType.Normal);
 			RefreshCost();
@@ -224,14 +224,14 @@ public sealed class StarCrystalReforgeUITask(string _1) : UITask("StarCrystalRef
 			{
 				return;
 			}
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(m_charId);
-			if (staticActor == null || staticActor._0024HkC(m_slotId) != m_originalId)
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_charId);
+			if (staticActor == null || staticActor._0024eOC(m_slotId) != m_originalId)
 			{
 				m_selectedId = 0;
 				StartUpdatePipeLine();
 				return;
 			}
-			if (!m_playerContext.GamePlayer._0024hiD(m_charId, m_slotId, m_selectedId, out var _2))
+			if (!m_playerContext.GamePlayer._0024xnD(m_charId, m_slotId, m_selectedId, out var _2))
 			{
 				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 				RefreshCost();

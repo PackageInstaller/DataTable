@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class OrderReward
 {
 	[CompilerGenerated]
-	private string _0024VhA;
+	private string _0024YhA;
 
 	[CompilerGenerated]
-	private List<ItemInfo> _0024whA;
+	private List<ItemInfo> _0024zhA;
 
 	public string Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024VhA;
+			return _0024YhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VhA = value;
+			_0024YhA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class OrderReward
 		[CompilerGenerated]
 		get
 		{
-			return _0024whA;
+			return _0024zhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024whA = value;
+			_0024zhA = value;
 		}
 	}
 

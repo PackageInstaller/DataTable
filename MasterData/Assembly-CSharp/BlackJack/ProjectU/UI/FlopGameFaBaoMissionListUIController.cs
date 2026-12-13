@@ -178,19 +178,19 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			return;
 		}
 		HashSet<int> hashSet = new HashSet<int>(configDataTearlessGateFaBaoFacultyInfo.MissionIds);
-		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024TRD(MissionType.MissionType_TearlessGateFaBao))
+		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024lxD(MissionType.MissionType_TearlessGateFaBao))
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
-			if (configDataMissionInfo != null && (item._0024hBe() || !configDataMissionInfo.IsClientHide) && hashSet.Contains(item._0024GBe()))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
+			if (configDataMissionInfo != null && (item._0024tHe() || !configDataMissionInfo.IsClientHide) && hashSet.Contains(item._0024SHe()))
 			{
 				MissionUIData missionUIData = new MissionUIData();
 				m_missionDatas.Add(missionUIData);
 				missionUIData.mission = item;
-				missionUIData.missionCfg = item._0024FBe();
-				missionUIData.sortLayer = ((!item._0024hBe()) ? 1 : 2);
+				missionUIData.missionCfg = item._0024RHe();
+				missionUIData.sortLayer = ((!item._0024tHe()) ? 1 : 2);
 			}
 		}
-		foreach (int item2 in playerContext.GamePlayer._0024uRD())
+		foreach (int item2 in playerContext.GamePlayer._0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
 			if (configDataMissionInfo2 != null && hashSet.Contains(item2))
@@ -216,21 +216,21 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		List<ConfigDataMissionInfo> list3 = new List<ConfigDataMissionInfo>();
 		Dictionary<int, ILBGamePlayerProcessingMissionBase> dictionary = new Dictionary<int, ILBGamePlayerProcessingMissionBase>();
 		Dictionary<int, ILBGamePlayerProcessingMissionBase> dictionary2 = new Dictionary<int, ILBGamePlayerProcessingMissionBase>();
-		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024tRD())
+		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024KxD())
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
-			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != _1 || (!item._0024hBe() && configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
+			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != _1 || (!item._0024tHe() && configDataMissionInfo.IsClientHide))
 			{
 				continue;
 			}
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (dictionary.TryGetValue(groupId, out var value))
 					{
-						if (value._0024GBe() > configDataMissionInfo.ID)
+						if (value._0024SHe() > configDataMissionInfo.ID)
 						{
 							dictionary.set_Item(groupId, item);
 						}
@@ -251,7 +251,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			{
 				if (dictionary2.TryGetValue(groupId2, out var value2))
 				{
-					if (value2._0024GBe() > configDataMissionInfo.ID)
+					if (value2._0024SHe() > configDataMissionInfo.ID)
 					{
 						dictionary2.Add(groupId2, item);
 					}
@@ -270,7 +270,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 		list2.Sort(Compare);
 		list.AddRange(dictionary2.Values);
 		list.Sort(Compare);
-		foreach (int item2 in playerContext.GamePlayer._0024uRD())
+		foreach (int item2 in playerContext.GamePlayer._0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
 			if (configDataMissionInfo2 != null && configDataMissionInfo2.MissionType == _1)
@@ -284,7 +284,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			MissionUIData missionUIData = new MissionUIData();
 			m_missionDatas.Add(missionUIData);
 			missionUIData.mission = list.get_Item(i);
-			missionUIData.missionCfg = missionUIData.mission._0024FBe();
+			missionUIData.missionCfg = missionUIData.mission._0024RHe();
 			missionUIData.sortLayer = 1;
 		}
 		for (int j = 0; j < list2.Count; j++)
@@ -292,7 +292,7 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 			MissionUIData missionUIData2 = new MissionUIData();
 			m_missionDatas.Add(missionUIData2);
 			missionUIData2.mission = list2.get_Item(j);
-			missionUIData2.missionCfg = missionUIData2.mission._0024FBe();
+			missionUIData2.missionCfg = missionUIData2.mission._0024RHe();
 			missionUIData2.sortLayer = 2;
 		}
 		for (int k = 0; k < list3.Count; k++)
@@ -306,17 +306,17 @@ public class FlopGameFaBaoMissionListUIController : UIControllerBase
 
 	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		int num = _1._0024FBe().MissionType - _1._0024FBe().MissionType;
+		int num = _1._0024RHe().MissionType - _1._0024RHe().MissionType;
 		if (num != 0)
 		{
 			return num;
 		}
-		int num2 = _1._0024FBe().SortId - _1._0024FBe().SortId;
+		int num2 = _1._0024RHe().SortId - _1._0024RHe().SortId;
 		if (num2 != 0)
 		{
 			return num2;
 		}
-		return _1._0024GBe() - _1._0024GBe();
+		return _1._0024SHe() - _1._0024SHe();
 	}
 
 	private int MissionSorter(MissionUIData _1, MissionUIData _1)

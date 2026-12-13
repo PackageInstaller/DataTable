@@ -63,17 +63,17 @@ public class LTBFPanelGiftUIController : LTBFPanelBaseUIController
 		int _2;
 		if (_1)
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, _1.BackFlowID);
-			Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, _1.BackFlowID);
+			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
 		}
-		else if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, out _2) || _2 != _1.BackFlowID)
+		else if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, out _2) || _2 != _1.BackFlowID)
 		{
-			Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, _1.ID);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
 		}
 	}
 
@@ -86,9 +86,9 @@ public class LTBFPanelGiftUIController : LTBFPanelBaseUIController
 		foreach (ActivityParam operationalActivityParm in _1.OperationalActivityParms)
 		{
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(operationalActivityParm.P1);
-			if (GameStaticVar.gamePlayer._0024GSd(configDataGiftStoreItemInfo) && GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
+			if (GameStaticVar.gamePlayer._0024lxd(configDataGiftStoreItemInfo) && GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024TTD(configDataGiftStoreItemInfo.ID);
+				GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024lzD(configDataGiftStoreItemInfo.ID);
 				if (StoreGiftPanel.IsValidGiftGood(configDataGiftStoreItemInfo, giftStoreItem, currServerTime))
 				{
 					m_itemdts.Add(new GiftWareItemData

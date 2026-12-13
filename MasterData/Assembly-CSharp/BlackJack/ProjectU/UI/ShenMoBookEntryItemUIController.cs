@@ -45,11 +45,11 @@ public class ShenMoBookEntryItemUIController : RollScrollItem
 			m_chapterName.SetTextSafely(_1.ChapterName);
 			m_chapterName2.SetTextSafely(_1.ChapterName);
 			m_unrealSettingInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1.ID);
-			bool flag = GameStaticVar.gamePlayer._0024lUd(GameFunctionType.GameFunctionType_TianDiCollect, m_unrealSettingInfo.ID);
-			m_rdComp._0024Dpb(0, m_unrealSettingInfo.ID);
-			m_rdComp._0024cpb();
-			string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_TianDiJi_ShenMoBook_Chapter, m_unrealSettingInfo.ID);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, (!flag) ? 1 : 0);
+			bool flag = GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_TianDiCollect, m_unrealSettingInfo.ID);
+			m_rdComp._0024hpb(0, m_unrealSettingInfo.ID);
+			m_rdComp._0024Fpb();
+			string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_TianDiJi_ShenMoBook_Chapter, m_unrealSettingInfo.ID);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, (!flag) ? 1 : 0);
 		}
 	}
 

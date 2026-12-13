@@ -185,8 +185,8 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 			{
 				m_fabaoStrengthPointIcon.SetSpriteSafely(configDataItemInfo2.ItemIcon);
 			}
-			m_entryInfo = GameStaticVar.gamePlayer._0024tsd(_1.ID);
-			ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024AKd();
+			m_entryInfo = GameStaticVar.gamePlayer._0024xWd(_1.ID);
+			ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
 			m_fabaoSlotPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainSlotPointCount(_1.ID));
 			m_fabaoStrengthPointRemainCount.SetTextSafely(GDTribulationMainUtil.GetRemainStrengthPointCount(_1.ID));
 			if (!string.IsNullOrEmpty(configDataFaBaoInfo.SmallIcon))
@@ -196,13 +196,13 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 				m_fabaoPropertyIcon.SetSpriteSafely(configDataActorSignInfo.SmallRectIconPath);
 				m_fabaoPropertyIconBig.SetSpriteSafely(configDataActorSignInfo.SmallRectIconPath);
 			}
-			int num = GameStaticVar.gamePlayer._0024Ysd(m_entryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
+			int num = GameStaticVar.gamePlayer._0024Cxd(m_entryInfo, GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SKillFaBaoPoint);
 			m_fabaoSkillEnergyCost.SetTextSafely(num);
 			string arg = configDataFaBaoInfo.Name.Substring(0, 1);
 			string arg2 = configDataFaBaoInfo.Name.Substring(1);
 			m_fabaoName.SetTextSafely($"{arg}<size=74>{arg2}</size>");
 			m_fabaoNameBig.SetTextSafely($"{arg}<size=74>{arg2}</size>");
-			int num2 = m_entryInfo._0024Tib();
+			int num2 = m_entryInfo._0024wib();
 			m_fabaoLevel.SetTextSafely(UIUtility.GetComplexChineseNumber(num2));
 			m_fabaoUnlockCountState.SetToUIStateExtra((num2 == 0) ? "None" : "Common");
 			if (m_updateTextCoroutine != null)
@@ -302,12 +302,12 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 			PropertiesId.PropertiesId_PhysicDefend_F,
 			PropertiesId.PropertiesId_MagicDefend_F
 		};
-		int num = _1._0024vjC();
+		int num = _1._0024RNC();
 		for (int i = 0; i < array.Length; i++)
 		{
 			PropertiesId propertiesId = array[i];
 			FaBaoMainPropUIController faBaoMainPropUIController = m_propList.get_Item(i);
-			Fix64 fix = _1._0024ubC(propertiesId);
+			Fix64 fix = _1._0024qFC(propertiesId);
 			faBaoMainPropUIController.ShowProp(num, propertiesId, fix);
 		}
 	}
@@ -378,17 +378,17 @@ public class GDTribulationFaBaoDevelopUIController : UIControllerBase
 	private IEnumerator UpdateTextCoroutine()
 	{
 		m_fabaoUpgradeAfterTime.gameObject.SetActive(value: true);
-		int faBaoLevel = m_entryInfo._0024Tib();
+		int faBaoLevel = m_entryInfo._0024wib();
 		string fabaoNextFreshTime = GDTribulationMainUtil.GetFabaoNextFreshTime(m_entryInfo.Id);
 		while (!string.IsNullOrEmpty(fabaoNextFreshTime))
 		{
 			string text = StringTableId.StringTableId_GDFabaoNextUpgradeTime.GetString() + " " + fabaoNextFreshTime;
 			m_fabaoUpgradeAfterTime.SetTextSafely(text);
 			yield return new WaitForSeconds(1f);
-			if (m_entryInfo._0024Tib() > faBaoLevel)
+			if (m_entryInfo._0024wib() > faBaoLevel)
 			{
 				ActionOnFaBaoLevelUp?.Invoke();
-				faBaoLevel = m_entryInfo._0024Tib();
+				faBaoLevel = m_entryInfo._0024wib();
 			}
 			fabaoNextFreshTime = GDTribulationMainUtil.GetFabaoNextFreshTime(m_entryInfo.Id);
 		}

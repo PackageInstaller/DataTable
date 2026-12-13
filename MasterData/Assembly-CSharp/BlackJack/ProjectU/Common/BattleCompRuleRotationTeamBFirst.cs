@@ -7,13 +7,13 @@ public class BattleCompRuleRotationTeamBFirst : BattleCompRuleRotationBase
 	{
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		_0024sVC(BattleCamp.Defend);
+		_0024uad(BattleCamp.Defend);
 		return true;
 	}
 }

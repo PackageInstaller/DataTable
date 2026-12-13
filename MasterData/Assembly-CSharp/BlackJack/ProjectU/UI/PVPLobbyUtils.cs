@@ -58,7 +58,7 @@ public static class PVPLobbyUtils
 
 	public static bool IsFuncOpen(bool _1 = true)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PVPLobby, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PVPLobby, out var _))
 		{
 			if (_1)
 			{
@@ -66,7 +66,7 @@ public static class PVPLobbyUtils
 			}
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024NxD())
+		if (!GameStaticVar.gamePlayer._0024LCe())
 		{
 			if (_1)
 			{
@@ -85,11 +85,11 @@ public static class PVPLobbyUtils
 		}
 		PVPLobbyPlayerSimpleInfo attackerInfo = _1.ReportInfo.AttackerInfo;
 		PVPLobbyPlayerSimpleInfo defenderInfo = _1.ReportInfo.DefenderInfo;
-		long headIcon = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
-		bool flag = _1.BattleRecord._0024Zeb(attackerInfo.UserId);
+		long headIcon = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
+		bool flag = _1.BattleRecord._0024bEb(attackerInfo.UserId);
 		Dictionary<int, ConfigDataBattleReportWallPlayerName> allConfigDataBattleReportWallPlayerName = ConfigDataLoader.Instance.GetAllConfigDataBattleReportWallPlayerName();
-		string text = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 0) ? ConfigDataUtils._0024kGb(allConfigDataBattleReportWallPlayerName.get_Item(0).NameStrKey) : string.Empty);
-		string text2 = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 4) ? ConfigDataUtils._0024kGb(allConfigDataBattleReportWallPlayerName.get_Item(4).NameStrKey) : text);
+		string text = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 0) ? ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(0).NameStrKey) : string.Empty);
+		string text2 = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 4) ? ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(4).NameStrKey) : text);
 		attackerInfo.Name = (flag ? text : text2);
 		attackerInfo.HeadIcon = headIcon;
 		defenderInfo.Name = (flag ? text2 : text);

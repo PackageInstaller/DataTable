@@ -175,7 +175,7 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string StrategyStrKey
@@ -190,7 +190,7 @@ public sealed class ConfigDataBuddhaLevelGroupInfo : IMessage<ConfigDataBuddhaLe
 		}
 	}
 
-	public string Strategy => ConfigDataUtils._0024kGb(StrategyStrKey);
+	public string Strategy => ConfigDataUtils._0024MGb(StrategyStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBuddhaLevelGroupInfo()

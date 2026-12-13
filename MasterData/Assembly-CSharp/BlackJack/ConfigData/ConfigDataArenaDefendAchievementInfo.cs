@@ -128,7 +128,7 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaDefendAchievementInfo()

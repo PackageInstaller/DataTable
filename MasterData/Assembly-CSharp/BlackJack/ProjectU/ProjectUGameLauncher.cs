@@ -40,8 +40,6 @@ public class ProjectUGameLauncher : MonoBehaviour
 		{
 			Singleton<SDKProxy>.Instance.Init();
 		}
-		BuglyAgent.EnableExceptionHandler();
-		BuglyAgent.ConfigAutoReportLogLevel(LogSeverity.LogError);
 	}
 
 	private void Update()

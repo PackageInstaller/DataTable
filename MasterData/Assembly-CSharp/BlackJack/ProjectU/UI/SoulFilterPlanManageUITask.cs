@@ -251,7 +251,7 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		{
 			projectUPlayerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void UnRegisterNetEvent()
@@ -260,7 +260,7 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		{
 			projectUPlayerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void OnPlayerInfoInitEnd()

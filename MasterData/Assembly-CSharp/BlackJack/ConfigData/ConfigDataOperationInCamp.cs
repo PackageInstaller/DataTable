@@ -300,7 +300,7 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Title => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public string Title2StrKey
@@ -315,7 +315,7 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 		}
 	}
 
-	public string Title2 => ConfigDataUtils._0024kGb(Title2StrKey);
+	public string Title2 => ConfigDataUtils._0024MGb(Title2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataOperationInCamp()

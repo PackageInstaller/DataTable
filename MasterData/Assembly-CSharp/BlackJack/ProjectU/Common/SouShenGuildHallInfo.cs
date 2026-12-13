@@ -7,52 +7,52 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenGuildHallInfo
 {
 	[CompilerGenerated]
-	private SouShenTimeInfo _0024KrA;
+	private SouShenTimeInfo _0024vRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024lrA;
+	private Dictionary<int, int> _0024VRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024LrA;
+	private Dictionary<int, int> _0024wRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SouShenCardGroupInfo> _0024mrA;
+	private Dictionary<int, SouShenCardGroupInfo> _0024WRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SouShenGuildHallMonsterRefinerInfo> _0024MrA;
+	private Dictionary<int, SouShenGuildHallMonsterRefinerInfo> _0024xRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SouShenGuildHallMonsterRefinerInfo> _0024nrA;
+	private Dictionary<int, SouShenGuildHallMonsterRefinerInfo> _0024XRA;
 
 	[CompilerGenerated]
-	private DateTime _0024NrA;
+	private DateTime _0024yRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SouShenBossChallengeInfo> _0024orA;
+	private Dictionary<int, SouShenBossChallengeInfo> _0024YRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SouShenMissionNPCInfo> _0024OrA;
+	private Dictionary<int, SouShenMissionNPCInfo> _0024zRA;
 
 	[CompilerGenerated]
-	private int _0024prA;
+	private int _0024ZRA;
 
 	[CompilerGenerated]
-	private bool _0024PrA;
+	private bool _0024asA;
 
 	[CompilerGenerated]
-	private SouShenPVPInfo _0024qrA;
+	private SouShenPVPInfo _0024AsA;
 
 	public SouShenTimeInfo DLCTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KrA;
+			return _0024vRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KrA = value;
+			_0024vRA = value;
 		}
 	}
 
@@ -61,12 +61,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lrA;
+			return _0024VRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lrA = value;
+			_0024VRA = value;
 		}
 	}
 
@@ -75,12 +75,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LrA;
+			return _0024wRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LrA = value;
+			_0024wRA = value;
 		}
 	}
 
@@ -89,12 +89,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mrA;
+			return _0024WRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mrA = value;
+			_0024WRA = value;
 		}
 	}
 
@@ -103,12 +103,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MrA;
+			return _0024xRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MrA = value;
+			_0024xRA = value;
 		}
 	}
 
@@ -117,12 +117,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nrA;
+			return _0024XRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nrA = value;
+			_0024XRA = value;
 		}
 	}
 
@@ -131,12 +131,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NrA;
+			return _0024yRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NrA = value;
+			_0024yRA = value;
 		}
 	}
 
@@ -145,12 +145,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024orA;
+			return _0024YRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024orA = value;
+			_0024YRA = value;
 		}
 	}
 
@@ -159,12 +159,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OrA;
+			return _0024zRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OrA = value;
+			_0024zRA = value;
 		}
 	}
 
@@ -173,12 +173,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024prA;
+			return _0024ZRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024prA = value;
+			_0024ZRA = value;
 		}
 	}
 
@@ -187,12 +187,12 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PrA;
+			return _0024asA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PrA = value;
+			_0024asA = value;
 		}
 	}
 
@@ -201,19 +201,19 @@ public class SouShenGuildHallInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qrA;
+			return _0024AsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qrA = value;
+			_0024AsA = value;
 		}
 	}
 
 	public SouShenGuildHallInfo()
 	{
 		ResourceInited = false;
-		DLCTime = SouShenTimeInfo._0024Xlb();
+		DLCTime = SouShenTimeInfo._0024bLb();
 		MonsterCardIds = new Dictionary<int, int>();
 		SpellCardIds = new Dictionary<int, int>();
 		CardGroups = new Dictionary<int, SouShenCardGroupInfo>();
@@ -226,7 +226,7 @@ public class SouShenGuildHallInfo
 		PVPInfo = new SouShenPVPInfo();
 	}
 
-	public SouShenGuildHallMonsterRefinerInfo _0024rLb(int _1)
+	public SouShenGuildHallMonsterRefinerInfo _0024ULb(int _1)
 	{
 		SouShenGuildHallMonsterRefinerInfo value = null;
 		if (!OnlinedMonsterRefiners.TryGetValue(_1, out value) && !WaitOnlinedMonsterRefiners.TryGetValue(_1, out value))
@@ -236,7 +236,7 @@ public class SouShenGuildHallInfo
 		return value;
 	}
 
-	public IEnumerable<SouShenGuildHallMonsterRefinerInfo> _0024RLb()
+	public IEnumerable<SouShenGuildHallMonsterRefinerInfo> _0024vLb()
 	{
 		foreach (KeyValuePair<int, SouShenGuildHallMonsterRefinerInfo> onlinedMonsterRefiner in OnlinedMonsterRefiners)
 		{
@@ -248,7 +248,7 @@ public class SouShenGuildHallInfo
 		}
 	}
 
-	public SouShenMissionNPCInfo _0024sLb(int _1)
+	public SouShenMissionNPCInfo _0024VLb(int _1)
 	{
 		SouShenMissionNPCInfo value = null;
 		if (!MissionNPCs.TryGetValue(_1, out value))
@@ -258,7 +258,7 @@ public class SouShenGuildHallInfo
 		return value;
 	}
 
-	public SouShenBossChallengeInfo _0024SLb(int _1)
+	public SouShenBossChallengeInfo _0024wLb(int _1)
 	{
 		if (!BossChallenges.TryGetValue(_1, out var value))
 		{

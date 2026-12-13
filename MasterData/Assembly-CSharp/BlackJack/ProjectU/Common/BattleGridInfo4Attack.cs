@@ -35,12 +35,12 @@ public struct BattleGridInfo4Attack : IEquatable<BattleGridInfo4Attack>, IBattle
 		return m_dir == _1.m_dir;
 	}
 
-	public void _0024oad(BattleGrid _1)
+	public void _0024qEd(BattleGrid _1)
 	{
 		m_battleGrid = _1;
 	}
 
-	public BattleGrid _0024Oad()
+	public BattleGrid _0024QEd()
 	{
 		return m_battleGrid;
 	}

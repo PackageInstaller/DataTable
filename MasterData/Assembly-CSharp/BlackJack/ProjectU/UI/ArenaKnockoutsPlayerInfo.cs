@@ -38,7 +38,7 @@ public class ArenaKnockoutsPlayerInfo
 		get
 		{
 			LatestPlayerBattleState(out var _, out var _, out var _3);
-			return m_playerContext.GamePlayer._0024gud(_3.MatchupId, m_userSummary.UserId);
+			return m_playerContext.GamePlayer._0024qYd(_3.MatchupId, m_userSummary.UserId);
 		}
 	}
 
@@ -65,13 +65,13 @@ public class ArenaKnockoutsPlayerInfo
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (m_playerContext != null)
 		{
-			m_userSummary = m_playerContext.GamePlayer._0024Bud(_1, _1, _1);
+			m_userSummary = m_playerContext.GamePlayer._0024LYd(_1, _1, _1);
 			if (m_userSummary == null)
 			{
 				Debug.Log("UsrSummary 为空");
 				return;
 			}
-			foreach (PeakArenaPlayOffMatchupInfo item in m_playerContext.GamePlayer._0024zTd(_1))
+			foreach (PeakArenaPlayOffMatchupInfo item in m_playerContext.GamePlayer._0024jYd(_1))
 			{
 				if ((_1 != ArenaKnockoutsGroupType.Finals || item.Round == 5) && (_1 == ArenaKnockoutsGroupType.Finals || item.Round == 1))
 				{
@@ -110,7 +110,7 @@ public class ArenaKnockoutsPlayerInfo
 		_1 = ArenaKnockoutsPlayerState.Empty;
 		while (true)
 		{
-			_1 = m_playerContext.GamePlayer._0024aud(_1.MatchupId);
+			_1 = m_playerContext.GamePlayer._0024kYd(_1.MatchupId);
 			switch (_1)
 			{
 			case ArenaKnockoutsMatchState.NoMatch:
@@ -132,7 +132,7 @@ public class ArenaKnockoutsPlayerInfo
 				}
 				break;
 			}
-			if (!m_playerContext.GamePlayer._0024Cud(KnockoutsGroupType, _1.MatchupId))
+			if (!m_playerContext.GamePlayer._0024MYd(KnockoutsGroupType, _1.MatchupId))
 			{
 				_1 = GetMatchUpInfo(_1.NextMatchupId);
 				continue;
@@ -171,7 +171,7 @@ public class ArenaKnockoutsPlayerInfo
 					{
 						_1 = true;
 						string userId = UserSummary.UserId;
-						m_playerContext.GamePlayer._0024lud(_4.MatchupId, userId, 1, out var _5);
+						m_playerContext.GamePlayer._0024vYd(_4.MatchupId, userId, 1, out var _5);
 						if (_5 != 0)
 						{
 							return "Grey";
@@ -204,12 +204,12 @@ public class ArenaKnockoutsPlayerInfo
 
 	public ArenaKnockoutsPlayerState GetPlayerStateByMatch(int _1)
 	{
-		return m_playerContext.GamePlayer._0024Aud(_1, m_userSummary.UserId);
+		return m_playerContext.GamePlayer._0024KYd(_1, m_userSummary.UserId);
 	}
 
 	public PeakArenaPlayOffMatchupInfo GetMatchUpInfo(int _1)
 	{
-		List<PeakArenaPlayOffMatchupInfo> list = m_playerContext.GamePlayer._0024zTd(KnockoutsGroupType);
+		List<PeakArenaPlayOffMatchupInfo> list = m_playerContext.GamePlayer._0024jYd(KnockoutsGroupType);
 		if (list == null)
 		{
 			return null;
@@ -226,6 +226,6 @@ public class ArenaKnockoutsPlayerInfo
 
 	public ArenaKnockoutsMatchState getMatchState(int _1)
 	{
-		return m_playerContext.GamePlayer._0024aud(_1);
+		return m_playerContext.GamePlayer._0024kYd(_1);
 	}
 }

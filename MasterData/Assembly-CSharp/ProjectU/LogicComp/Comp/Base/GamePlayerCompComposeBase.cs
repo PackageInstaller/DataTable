@@ -47,18 +47,18 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		m_kSelectCostWakanCount = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId2);
 		ConfigableConstId configableConstId3 = ConfigableConstId.ConfigableConstId_AcquireWakanPerEnergy;
 		m_kEnergyCountPerWakan = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId3);
-		m_dcBase = _0024kPB()._0024eLd();
-		m_compBagBase = _0024kPB()._0024ikD<GamePlayerCompBagBase>("Bag");
-		m_compBasicBase = _0024kPB()._0024ikD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = _0024kPB()._0024ikD<GamePlayerCompEventPipeBase>("EventPipe");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
-		m_compEventPipeBase._0024ZMD(this);
+		m_dcBase = _0024fQB()._0024hqd();
+		m_compBagBase = _0024fQB()._0024ypD<GamePlayerCompBagBase>("Bag");
+		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = _0024fQB()._0024ypD<GamePlayerCompEventPipeBase>("EventPipe");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_compEventPipeBase._0024PsD(this);
 		return true;
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -75,12 +75,12 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		int num = -gameEventDefault.m_p1;
 		if (num > 0)
 		{
-			int num2 = m_dcBase._0024YPe();
+			int num2 = m_dcBase._0024Swe();
 			num = Math.Min(m_kMaxWakanNum * m_kEnergyCountPerWakan - num2, num);
 			if (num > 0)
 			{
-				m_dcBase._0024zPe(num);
-				int num3 = m_dcBase._0024YPe();
+				m_dcBase._0024twe(num);
+				int num3 = m_dcBase._0024Swe();
 				m_operateLog.OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_Wakan, num, num3, (GameFunctionType)gameEventDefault.m_p2, "");
 			}
 		}
@@ -93,10 +93,10 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 			_1 = 5204;
 			return false;
 		}
-		List<BagItem> list = BagItemHelper._0024NKB(_1);
+		List<BagItem> list = BagItemHelper._0024MLB(_1);
 		foreach (BagItem item in list)
 		{
-			if (!m_compBagBase._0024ycD(item.m_type, item.m_itemId, item.m_count))
+			if (!m_compBagBase._0024WhD(item.m_type, item.m_itemId, item.m_count))
 			{
 				_1 = 3002;
 				return false;
@@ -106,7 +106,7 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		{
 			if (item2 != null && item2.m_count > 0)
 			{
-				if (BagItemHelper._0024kKB(item2) == 0)
+				if (BagItemHelper._0024jLB(item2) == 0)
 				{
 					_1 = 5205;
 					return false;
@@ -116,7 +116,7 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 					_1 = 3010;
 					return false;
 				}
-				m_compBagBase._0024QcD(item2, GameFunctionType.GameFunctionType_ItemDecompose);
+				m_compBagBase._0024phD(item2, GameFunctionType.GameFunctionType_ItemDecompose);
 			}
 		}
 		_1 = 0;
@@ -125,7 +125,7 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 
 	public bool CanComposeItem(int _1, int _1, out int _1)
 	{
-		if (!m_compBagBase._0024ycD(ItemType.ItemType_Recipe, _1, 1))
+		if (!m_compBagBase._0024WhD(ItemType.ItemType_Recipe, _1, 1))
 		{
 			_1 = 5201;
 			return false;
@@ -133,18 +133,18 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		ConfigDataRecipeInfo configDataRecipeInfo = ConfigDataLoader.Instance.GetConfigDataRecipeInfo(_1);
 		foreach (ItemInfo needItem in configDataRecipeInfo.NeedItems)
 		{
-			if (!m_compBagBase._0024ycD(needItem.ItemType, needItem.ItemId, needItem.Count * _1))
+			if (!m_compBagBase._0024WhD(needItem.ItemType, needItem.ItemId, needItem.Count * _1))
 			{
 				_1 = 3204;
 				return false;
 			}
 		}
-		if (!m_compBasicBase._0024reD(configDataRecipeInfo.NeedCurrencyType, configDataRecipeInfo.NeedCurrencyCount * _1))
+		if (!m_compBasicBase._0024PjD(configDataRecipeInfo.NeedCurrencyType, configDataRecipeInfo.NeedCurrencyCount * _1))
 		{
 			_1 = 2007;
 			return false;
 		}
-		if (!configDataRecipeInfo.IsComsumed && m_compBagBase._0024scD(BagType.BagType_EnchantmentScroll))
+		if (!configDataRecipeInfo.IsComsumed && m_compBagBase._0024QhD(BagType.BagType_EnchantmentScroll))
 		{
 			_1 = 3018;
 			return false;
@@ -154,9 +154,9 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 			_1 = -33;
 			return false;
 		}
-		foreach (ItemInfo item in DropHelper._0024SGb(configDataRecipeInfo.ComposeDrop))
+		foreach (ItemInfo item in DropHelper._0024vGb(configDataRecipeInfo.ComposeDrop))
 		{
-			if (item.ItemType == ItemType.ItemType_EnchantmentScroll && m_compBagBase._0024scD(BagType.BagType_EnchantmentScroll))
+			if (item.ItemType == ItemType.ItemType_EnchantmentScroll && m_compBagBase._0024QhD(BagType.BagType_EnchantmentScroll))
 			{
 				_1 = 3018;
 				return false;
@@ -176,17 +176,17 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		string text = _1.ToString();
 		for (int i = 0; i < _1; i++)
 		{
-			m_compBasicBase._0024FDD(configDataRecipeInfo.NeedCurrencyType, -configDataRecipeInfo.NeedCurrencyCount, GameFunctionType.GameFunctionType_ItemCompose, text);
-			m_compBagBase._0024rcD(configDataRecipeInfo.NeedItems, GameFunctionType.GameFunctionType_ItemCompose, text);
+			m_compBasicBase._0024eID(configDataRecipeInfo.NeedCurrencyType, -configDataRecipeInfo.NeedCurrencyCount, GameFunctionType.GameFunctionType_ItemCompose, text);
+			m_compBagBase._0024PhD(configDataRecipeInfo.NeedItems, GameFunctionType.GameFunctionType_ItemCompose, text);
 		}
 		if (configDataRecipeInfo.IsComsumed)
 		{
-			m_compBagBase._0024ocD(ItemType.ItemType_Recipe, _1, 1, GameFunctionType.GameFunctionType_ItemCompose, text);
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ComposeSpecial, 1));
+			m_compBagBase._0024MhD(ItemType.ItemType_Recipe, _1, 1, GameFunctionType.GameFunctionType_ItemCompose, text);
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ComposeSpecial, 1));
 		}
 		else
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ComposeSeal, 1));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ComposeSeal, 1));
 		}
 		return true;
 	}
@@ -206,7 +206,7 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 			_1 = 5202;
 			return false;
 		}
-		if (m_compBagBase._0024scD(BagType.BagType_Soul))
+		if (m_compBagBase._0024QhD(BagType.BagType_Soul))
 		{
 			_1 = 3015;
 			return false;
@@ -220,31 +220,31 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		AddWakan(-1, _1.ToString());
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_SelectRecipeBestSelectTimes;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		int num = m_dcBase._0024ZPe() + 1;
+		int num = m_dcBase._0024Twe() + 1;
 		if (num > configDataConfigableConstInt)
 		{
 			num -= configDataConfigableConstInt;
 		}
-		m_dcBase._0024aqe(num);
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.TripodSelect, 1));
+		m_dcBase._0024uwe(num);
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.TripodSelect, 1));
 	}
 
 	public int GetWakanCount()
 	{
-		return m_dcBase._0024YPe() / m_kEnergyCountPerWakan;
+		return m_dcBase._0024Swe() / m_kEnergyCountPerWakan;
 	}
 
 	public int GetSelectedTimes()
 	{
-		return m_dcBase._0024ZPe();
+		return m_dcBase._0024Twe();
 	}
 
 	public void AddWakan(int _1, string _1 = "")
 	{
 		int num = m_kSelectCostWakanCount * _1 * m_kEnergyCountPerWakan;
-		m_dcBase._0024zPe(num);
+		m_dcBase._0024twe(num);
 		GameFunctionType gameFunctionType = ((_1 > 0) ? GameFunctionType.GameFunctionType_GM : GameFunctionType.GameFunctionType_SoulStoneSelect);
-		int num2 = m_dcBase._0024YPe();
+		int num2 = m_dcBase._0024Swe();
 		m_operateLog.OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_Wakan, num, num2, gameFunctionType, _1);
 		if (num < 0)
 		{
@@ -278,15 +278,15 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		List<BagItem> list = CalcSoulDecomposeOutput(canDecomposeSouls);
 		foreach (SoulItemInfo item in canDecomposeSouls)
 		{
-			m_compBagBase._0024QcD(item, GameFunctionType.GameFunctionType_SoulDecompose);
+			m_compBagBase._0024phD(item, GameFunctionType.GameFunctionType_SoulDecompose);
 			if (item != null && item.ItemConfig.Rarity == Rarity.Rarity_SSR)
 			{
-				_0024lPB("SoulDecomposeSSR:" + item);
+				_0024gQB("SoulDecomposeSSR:" + item);
 			}
 		}
 		foreach (BagItem item2 in list)
 		{
-			m_compBagBase._0024pcD(item2, GameFunctionType.GameFunctionType_SoulDecompose);
+			m_compBagBase._0024NhD(item2, GameFunctionType.GameFunctionType_SoulDecompose);
 		}
 		return list;
 	}
@@ -309,7 +309,7 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 		{
 			if (item2 != null && item2.ItemConfig != null)
 			{
-				int num = m_compBagBase._0024VCD(item2.m_itemId, item2.Level, item2.Exp);
+				int num = m_compBagBase._0024uHD(item2.m_itemId, item2.Level, item2.Exp);
 				if (dictionary.ContainsKey(item2.ItemConfig.Rarity))
 				{
 					dictionary.get_Item(item2.ItemConfig.Rarity) += num;
@@ -328,7 +328,7 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSoulRarityInfo.MeltedItem);
 				if (configDataItemInfo.FunParams.Count < 1)
 				{
-					_0024MPB("soul rarity:{0} MeltedItem.FunParam.Count=0", item3.Key);
+					_0024HQB("soul rarity:{0} MeltedItem.FunParam.Count=0", item3.Key);
 				}
 				else
 				{
@@ -344,9 +344,9 @@ public abstract class GamePlayerCompComposeBase : GamePlayerCompBase, IGamePlaye
 	public List<SoulItemInfo> GetCanDecomposeSouls(List<Rarity> _1, bool _1)
 	{
 		List<SoulItemInfo> list = new List<SoulItemInfo>();
-		foreach (SoulItemInfo item in m_compBagBase._0024McD<SoulItemInfo>())
+		foreach (SoulItemInfo item in m_compBagBase._0024lhD<SoulItemInfo>())
 		{
-			if (item != null && item.ItemConfig != null && !m_compBagBase._0024zCD(item.InstanceId) && item.Level <= 1 && !item.IsLocked && (_1.Contains(item.ItemConfig.Rarity) || (item.PreDiscard & _1)))
+			if (item != null && item.ItemConfig != null && !m_compBagBase._0024XHD(item.InstanceId) && item.Level <= 1 && !item.IsLocked && (_1.Contains(item.ItemConfig.Rarity) || (item.PreDiscard & _1)))
 			{
 				list.Add(item);
 			}

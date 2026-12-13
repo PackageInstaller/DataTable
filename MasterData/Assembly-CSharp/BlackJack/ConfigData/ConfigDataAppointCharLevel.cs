@@ -66,7 +66,7 @@ public sealed class ConfigDataAppointCharLevel : IMessage<ConfigDataAppointCharL
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAppointCharLevel()

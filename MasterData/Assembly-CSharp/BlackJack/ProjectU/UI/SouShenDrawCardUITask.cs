@@ -56,7 +56,7 @@ public class SouShenDrawCardUITask : UITask
 			{
 				UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SouShenDrawCardUITask).Name);
 				uIIntentCustom.SetParam("p0", list);
-				Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1);
 			}
 			else if (_1 != null)
@@ -68,7 +68,7 @@ public class SouShenDrawCardUITask : UITask
 
 	private static void DrawCard(Action<bool, List<int>> _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024ezD();
+		int num = GameStaticVar.gamePlayer._0024cEe();
 		SouShenDrawCardNetTask netTask = new SouShenDrawCardNetTask(num);
 		netTask.EventOnStop += (Task task) =>
 		{
@@ -185,7 +185,7 @@ public class SouShenDrawCardUITask : UITask
 
 	private void OnContinueClick(UIControllerBase _1)
 	{
-		if (GameStaticVar.gamePlayer._0024ezD() > 0)
+		if (GameStaticVar.gamePlayer._0024cEe() > 0)
 		{
 			DrawCard(DrawCardEnd);
 		}
@@ -198,7 +198,7 @@ public class SouShenDrawCardUITask : UITask
 			UpdateCardData(_1);
 			m_showAni = true;
 			StartUpdatePipeLine(null, true);
-			Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 		}
 	}
 

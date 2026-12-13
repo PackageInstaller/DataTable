@@ -41,8 +41,8 @@ public class BattleGridGuidePath : BattleGridPrefab
 		if (_1 == null)
 		{
 			result = GuideGridType.Begin;
-			int num = _1._0024dH().m_x - _1._0024dH().m_x;
-			int num2 = _1._0024dH().m_y - _1._0024dH().m_y;
+			int num = _1._0024DH().m_x - _1._0024DH().m_x;
+			int num2 = _1._0024DH().m_y - _1._0024DH().m_y;
 			if (num != 0 && num2 != 0)
 			{
 				throw new Exception("error data!");
@@ -71,8 +71,8 @@ public class BattleGridGuidePath : BattleGridPrefab
 		else if (_1 == null)
 		{
 			result = GuideGridType.End;
-			int num3 = _1._0024dH().m_x - _1._0024dH().m_x;
-			int num4 = _1._0024dH().m_y - _1._0024dH().m_y;
+			int num3 = _1._0024DH().m_x - _1._0024DH().m_x;
+			int num4 = _1._0024DH().m_y - _1._0024DH().m_y;
 			if (num3 != 0 && num4 != 0)
 			{
 				throw new Exception("error data!");
@@ -100,14 +100,14 @@ public class BattleGridGuidePath : BattleGridPrefab
 		}
 		else
 		{
-			int num5 = _1._0024dH().m_x - _1._0024dH().m_x;
-			int num6 = _1._0024dH().m_y - _1._0024dH().m_y;
+			int num5 = _1._0024DH().m_x - _1._0024DH().m_x;
+			int num6 = _1._0024DH().m_y - _1._0024DH().m_y;
 			if (num5 != 0 && num6 != 0)
 			{
 				throw new Exception("error data!");
 			}
-			int num7 = _1._0024dH().m_x - _1._0024dH().m_x;
-			int num8 = _1._0024dH().m_y - _1._0024dH().m_y;
+			int num7 = _1._0024DH().m_x - _1._0024DH().m_x;
+			int num8 = _1._0024DH().m_y - _1._0024DH().m_y;
 			if (num7 != 0 && num8 != 0)
 			{
 				throw new Exception("error data!");

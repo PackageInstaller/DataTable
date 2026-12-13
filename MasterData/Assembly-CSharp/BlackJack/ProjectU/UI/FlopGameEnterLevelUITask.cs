@@ -102,7 +102,7 @@ public class FlopGameEnterLevelUITask(string _1) : UITask(typeof(FlopGameEnterLe
 	private void OnEnterCb(UIControllerBase _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024KWD(m_gridInfo.Pos, m_mainCtrl.GetSelectIds(), 0, out _2))
+		if (!GameStaticVar.gamePlayer._0024cce(m_gridInfo.Pos, m_mainCtrl.GetSelectIds(), 0, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 		}

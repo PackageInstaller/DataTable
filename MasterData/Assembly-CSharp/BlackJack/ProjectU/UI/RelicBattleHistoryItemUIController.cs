@@ -88,7 +88,7 @@ public class RelicBattleHistoryItemUIController : UIControllerBase
 
 	public void UpdateItem(RelicBattleEntryInfo _1)
 	{
-		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RelicBattleSeasonTip), UIUtility.GetChineseNumbers(Index + 1)));
+		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleSeasonTip), UIUtility.GetChineseNumbers(Index + 1)));
 		int relicIdByDifficulty = RelicBattleMainUtil.GetRelicIdByDifficulty(_1.Id, _1.Config.Difficuties.LastOrDefault());
 		ConfigDataRelicBattleRelicInfo configDataRelicBattleRelicInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleRelicInfo(relicIdByDifficulty);
 		m_relicNameText.SetTextSafely(configDataRelicBattleRelicInfo.Name);
@@ -101,9 +101,9 @@ public class RelicBattleHistoryItemUIController : UIControllerBase
 		m_rank1NumText.SetTextSafely(_1.HisTotalDamageRank);
 		m_rank2NumText.SetTextSafely(_1.HisDamageRank);
 		m_rank3NumText.SetTextSafely(_1.HisSkillRank);
-		m_rank1ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024FKb(_1.Config.RankDifficulty)));
-		m_rank2ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024gKb(_1.Config.RankDifficulty)));
-		m_rank3ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024GKb(_1.Config.RankDifficulty)));
+		m_rank1ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024jKb(_1.Config.RankDifficulty)));
+		m_rank2ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024JKb(_1.Config.RankDifficulty)));
+		m_rank3ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024kKb(_1.Config.RankDifficulty)));
 		m_rank1StateCtrl.SetToUIStateExtra((_1.HisTotalDamageRank > 0) ? "Normal" : "Empty");
 		m_rank2StateCtrl.SetToUIStateExtra((_1.HisDamageRank > 0) ? "Normal" : "Empty");
 		m_rank3StateCtrl.SetToUIStateExtra((_1.HisSkillRank > 0) ? "Normal" : "Empty");
@@ -136,7 +136,7 @@ public class RelicBattleHistoryItemUIController : UIControllerBase
 			string timeStr = GetTimeStr(_1.StartTime);
 			string timeStr2 = GetTimeStr(_1.EndTime);
 			m_timeText.SetActiveSafely(_1: true);
-			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTime), timeStr, timeStr2));
+			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), timeStr, timeStr2));
 		}
 		else
 		{
@@ -147,8 +147,8 @@ public class RelicBattleHistoryItemUIController : UIControllerBase
 	private string GetTimeStr(DateTime _1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Year), _1.Year);
-		stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), _1.Month, _1.Day);
+		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Year), _1.Year);
+		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), _1.Month, _1.Day);
 		return stringBuilder.ToString();
 	}
 }

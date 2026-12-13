@@ -32,9 +32,9 @@ public class BaoQTMapState : MapBaseState
 	{
 		int num = 17;
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_BaoQingTian);
-		if (activityInfo != null && activityInfo._0024ECe().ActivitionParam1 != 0)
+		if (activityInfo != null && activityInfo._0024QIe().ActivitionParam1 != 0)
 		{
-			num = activityInfo._0024ECe().ActivitionParam1;
+			num = activityInfo._0024QIe().ActivitionParam1;
 		}
 		if (WorldMapUtil.GetCurMapId() == num)
 		{
@@ -78,10 +78,10 @@ public class BaoQTMapState : MapBaseState
 	private IEnumerator LoadPreUI()
 	{
 		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024atb(loadingUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
 		yield return new WaitSeconds(1.1f);
 		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024atb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator LoadXianJianScene()
@@ -90,7 +90,7 @@ public class BaoQTMapState : MapBaseState
 		if (BaoQingTianMapTask.Instance() == null)
 		{
 			sceMapTask = BaoQingTianMapTask.StartTask();
-			yield return WaitSceneTask._0024Dtb(sceMapTask, WaitUITaskNtfType.LoadComplete);
+			yield return WaitSceneTask._0024itb(sceMapTask, WaitUITaskNtfType.LoadComplete);
 		}
 		else
 		{
@@ -98,7 +98,7 @@ public class BaoQTMapState : MapBaseState
 		}
 		yield return 1;
 		BaoQTMapUITask baoQTMapUITask = sceMapTask.StartBaoQTMapUITask();
-		yield return WaitUITask._0024atb(baoQTMapUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(baoQTMapUITask, WaitUITaskNtfType.LoadComplete);
 		sceMapTask.EnterWorldMapNextStep();
 		yield return 1;
 		if (m_stopLoading)

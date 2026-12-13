@@ -20,7 +20,7 @@ public class WorldMapStepActionDialogAfter : WorldMapStepActionBase
 		{
 			WorldMapUITask.Instance.ShowOrHideMazeUI(_1: false);
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.WorldMapStepDialogAfterStart);
+		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogAfterStart);
 	}
 
 	protected void DialogEnd(int _1)
@@ -40,7 +40,7 @@ public class WorldMapStepActionDialogAfter : WorldMapStepActionBase
 				CommonUtility.FireWorldMapEnterEnd();
 			}
 			m_happeningManager.NextHappeningStep();
-			Singleton<EventManager>.Instance._0024RNb(EventID.WorldMapStepDialogAfterEnd);
+			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogAfterEnd);
 			End();
 		}
 	}

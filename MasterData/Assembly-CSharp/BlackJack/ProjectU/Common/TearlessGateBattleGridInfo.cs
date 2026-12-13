@@ -8,13 +8,13 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateBattleGridInfo : TearlessGateGridInfo
 {
 	[CompilerGenerated]
-	private int _0024DtA;
+	private int _0024oTA;
 
 	[CompilerGenerated]
-	private int _0024etA;
+	private int _0024OTA;
 
 	[CompilerGenerated]
-	private int _0024EtA;
+	private int _0024pTA;
 
 	public List<int> BufIds = new List<int>();
 
@@ -23,12 +23,12 @@ public class TearlessGateBattleGridInfo : TearlessGateGridInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DtA;
+			return _0024oTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DtA = value;
+			_0024oTA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class TearlessGateBattleGridInfo : TearlessGateGridInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024etA;
+			return _0024OTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024etA = value;
+			_0024OTA = value;
 		}
 	}
 
@@ -51,30 +51,30 @@ public class TearlessGateBattleGridInfo : TearlessGateGridInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EtA;
+			return _0024pTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EtA = value;
+			_0024pTA = value;
 		}
 	}
 
-	public override bool _0024ODd()
+	public override bool _0024Qid()
 	{
 		if (GridState == TearlessGateGridState.Reveal)
 		{
-			return !_0024ymb();
+			return !_0024BMb();
 		}
 		return false;
 	}
 
-	public bool _0024ymb()
+	public bool _0024BMb()
 	{
 		return Hp <= 0;
 	}
 
-	public int _0024Ymb()
+	public int _0024cMb()
 	{
 		if (MaxHp == 0)
 		{
@@ -83,21 +83,21 @@ public class TearlessGateBattleGridInfo : TearlessGateGridInfo
 		return (int)Math.Round((double)Hp * 10000.0 / (double)MaxHp);
 	}
 
-	public void _0024zmb(TearlessGateDamageInfo _1)
+	public void _0024CMb(TearlessGateDamageInfo _1)
 	{
 		MaxHp = Math.Max(0, MaxHp - _1.ReduceMaxHp);
 		Hp = Math.Max(0, Hp - _1.Damage);
 		Hp = Math.Min(Hp, MaxHp);
 	}
 
-	public void _0024Zmb(TearlessGateHealInfo _1)
+	public void _0024dMb(TearlessGateHealInfo _1)
 	{
 		MaxHp = Math.Max(0, MaxHp + _1.HealMaxHp);
 		Hp = Math.Max(0, Hp + _1.HealHp);
 		Hp = Math.Min(Hp, MaxHp);
 	}
 
-	public ConfigDataTearlessGateBattleEventInfo _0024aMb()
+	public ConfigDataTearlessGateBattleEventInfo _0024DMb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataTearlessGateBattleEventInfo(MonsterId);
 	}

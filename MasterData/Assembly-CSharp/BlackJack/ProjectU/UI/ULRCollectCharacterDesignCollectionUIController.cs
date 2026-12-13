@@ -26,7 +26,7 @@ public class ULRCollectCharacterDesignCollectionUIController : UIControllerBase
 
 	public void UpdateView(int _1)
 	{
-		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = ULRCollectUtils.GetBoxInfoById(_1)._0024QMb();
+		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = ULRCollectUtils.GetBoxInfoById(_1)._0024uMb();
 		if (configDataULRBoxOtherInfo != null && !string.IsNullOrEmpty(configDataULRBoxOtherInfo.SetOfSetupImage))
 		{
 			Sprite sprite = AssetUtility.GetSprite(configDataULRBoxOtherInfo.SetOfSetupImage);

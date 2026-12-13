@@ -9,7 +9,7 @@ public class Battle4PVPSouShenReplay : Battle4PVPSouShen
 	{
 	}
 
-	protected override BattleCompFormationSetupBase _0024VXC()
+	protected override BattleCompFormationSetupBase _0024Xcd()
 	{
 		return new BattleCompFormationSetupPVPSouShenCard4Replay(this, m_playerTeamInitFormations, m_formationConfirmTimeout);
 	}

@@ -111,7 +111,7 @@ public class BattleSceneFacilitie : SceneActorBase
 		{
 			return;
 		}
-		Buf buf = BattleActorInfo._0024Wtb(_1);
+		Buf buf = BattleActorInfo._0024bTb(_1);
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId);
 		if (configDataActorBufInfo == null)
 		{

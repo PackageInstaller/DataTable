@@ -44,11 +44,11 @@ public class BattleDanmakuUIController : UIControllerBase
 
 	public void ShowCurTurnDanmaku(int _1)
 	{
-		if (BattleHelper._0024gUb())
+		if (BattleHelper._0024KUb())
 		{
 			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				List<DanmakuEntry> list = BattleHelper._0024GUb(Singleton<BattleManager>.Instance.mainBattle._0024eYC(), _1);
+				List<DanmakuEntry> list = BattleHelper._0024lUb(Singleton<BattleManager>.Instance.mainBattle._0024gdd(), _1);
 				if (list != null && list.Count > 0)
 				{
 					ShowDanmakus(list);
@@ -56,7 +56,7 @@ public class BattleDanmakuUIController : UIControllerBase
 			}
 			return;
 		}
-		LevelDanmaku levelDanmaku = PlayerContext.GamePlayer._0024NQd();
+		LevelDanmaku levelDanmaku = PlayerContext.GamePlayer._0024Rvd();
 		if (levelDanmaku == null)
 		{
 			return;
@@ -101,12 +101,12 @@ public class BattleDanmakuUIController : UIControllerBase
 
 	public void ShowOneDanmaku(DanmakuEntry _1)
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxLevelDanmakuEntryNumsPerTurn);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxLevelDanmakuEntryNumsPerTurn);
 		if (m_parentContent.transform.childCount > num)
 		{
 			return;
 		}
-		Text newTxt = GameObjectInstanteUtil.Instantiate((PlayerContext.GamePlayer._0024PeD() == _1.UserId) ? m_selfText : m_otherText);
+		Text newTxt = GameObjectInstanteUtil.Instantiate((PlayerContext.GamePlayer._0024ojD() == _1.UserId) ? m_selfText : m_otherText);
 		newTxt.text = _1.Content;
 		newTxt.SetActiveSafely(_1: true);
 		newTxt.transform.SetParent(m_parentContent.transform, worldPositionStays: false);

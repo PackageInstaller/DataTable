@@ -12,9 +12,9 @@ public class ActorBufActiveCondIsSkillTarget : ActorBufActiveCondWithActionCtx
 		_0024PG = _1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -24,7 +24,7 @@ public class ActorBufActiveCondIsSkillTarget : ActorBufActiveCondWithActionCtx
 			return false;
 		}
 		BattleActorBase item = _0024Zj(_1);
-		return activeSkill._0024ZeA().Contains(item);
+		return activeSkill._0024XeA().Contains(item);
 	}
 
 	private BattleActorBase _0024Zj(ActorBufBase _1)

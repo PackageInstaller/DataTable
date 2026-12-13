@@ -12,13 +12,13 @@ public class BattleInfoDataSection : BattleInfoDataSectionBase, IClientDataSecti
 	{
 		ClearInitedData();
 		BattleInfoDataSectionNtf battleInfoDataSectionNtf = _1 as BattleInfoDataSectionNtf;
-		_0024kcb((ushort)battleInfoDataSectionNtf.Version);
-		m_battleInfo.m_battleProcessInfo = PBTransformer._0024Swb(battleInfoDataSectionNtf.BattleProcessInfo);
+		_0024Lcb((ushort)battleInfoDataSectionNtf.Version);
+		m_battleInfo.m_battleProcessInfo = PBTransformer._0024ywb(battleInfoDataSectionNtf.BattleProcessInfo);
 		m_battleInfo.m_completedAchievementIds.AddRange(battleInfoDataSectionNtf.CompletedAchievementIds);
 		m_battleInfo.m_gainedTreasureBoxIds.AddRange(battleInfoDataSectionNtf.GainedTreasureBoxIds);
 		foreach (ProBattleFormationArchiveInfo item in battleInfoDataSectionNtf.FormationArchiveInfo)
 		{
-			BattleFormationArchiveInfo battleFormationArchiveInfo = PBTransformer._0024Uwb(item);
+			BattleFormationArchiveInfo battleFormationArchiveInfo = PBTransformer._0024aWb(item);
 			m_battleInfo.m_archType2Info.Add(battleFormationArchiveInfo.m_archiveType, battleFormationArchiveInfo);
 		}
 		m_battleInfo.GameSessionId = battleInfoDataSectionNtf.GameSessionId;

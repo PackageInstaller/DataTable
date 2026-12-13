@@ -38,7 +38,7 @@ public struct StoreExchangeItemData2
 		{
 			if (itemfix != null)
 			{
-				return itemfix._0024THb();
+				return itemfix._0024wHb();
 			}
 			return false;
 		}

@@ -9,85 +9,85 @@ public class GuildActivityDataContainerBase : IGuildActivityDataContainerBase, I
 {
 	protected GuildActivityDataSectionBase m_dsBase;
 
-	public virtual void _0024YXc(GuildActivityDataSectionBase _1)
+	public virtual void _0024UcC(GuildActivityDataSectionBase _1)
 	{
 		m_dsBase = _1;
 	}
 
-	public List<GuildActivityInfo> _0024WXc()
+	public List<GuildActivityInfo> _0024ScC()
 	{
 		return m_dsBase.m_activityInfos;
 	}
 
-	public bool _0024xXc(GuildActivityInfo _1)
+	public bool _0024tcC(GuildActivityInfo _1)
 	{
 		m_dsBase.m_activityInfos.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 		return true;
 	}
 
-	public bool _0024XXc(ulong _1)
+	public bool _0024TcC(ulong _1)
 	{
-		GuildActivityInfo guildActivityInfo = _0024yXc(_1);
+		GuildActivityInfo guildActivityInfo = _0024ucC(_1);
 		if (guildActivityInfo == null)
 		{
 			return false;
 		}
 		m_dsBase.m_activityInfos.Remove(guildActivityInfo);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 		return true;
 	}
 
-	public GuildActivityInfo _0024yXc(ulong _1)
+	public GuildActivityInfo _0024ucC(ulong _1)
 	{
 		return m_dsBase.m_activityInfos.Find((GuildActivityInfo guildActivityInfo) => guildActivityInfo.InstanceId == _1);
 	}
 
-	public int _0024sXc()
+	public int _0024ocC()
 	{
 		return m_dsBase.m_lastSuccessExpeditionLevelId;
 	}
 
-	public void _0024SXc(int _1)
+	public void _0024OcC(int _1)
 	{
 		m_dsBase.m_lastSuccessExpeditionLevelId = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024tXc(ulong _1, ExpeditionBossInfo _1)
+	public void _0024pcC(ulong _1, ExpeditionBossInfo _1)
 	{
-		if (_0024yXc(_1) is GuildExpeditionActivityInfo guildExpeditionActivityInfo)
+		if (_0024ucC(_1) is GuildExpeditionActivityInfo guildExpeditionActivityInfo)
 		{
 			guildExpeditionActivityInfo.ExpedtionInfos.Add(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024TXc(ulong _1, int _1)
+	public void _0024PcC(ulong _1, int _1)
 	{
-		if (_0024yXc(_1) is GuildExpeditionActivityInfo guildExpeditionActivityInfo)
+		if (_0024ucC(_1) is GuildExpeditionActivityInfo guildExpeditionActivityInfo)
 		{
-			ExpeditionBossInfo expeditionBossInfo = _0024PG(_1, _1);
+			ExpeditionBossInfo expeditionBossInfo = _0024qG(_1, _1);
 			if (expeditionBossInfo != null)
 			{
 				guildExpeditionActivityInfo.ExpedtionInfos.Remove(expeditionBossInfo);
-				m_dsBase._0024scd();
+				m_dsBase._0024uGd();
 			}
 		}
 	}
 
-	public ExpeditionBossInfo _0024PG(ulong _1, int _1)
+	public ExpeditionBossInfo _0024qG(ulong _1, int _1)
 	{
-		if (!(_0024yXc(_1) is GuildExpeditionActivityInfo guildExpeditionActivityInfo))
+		if (!(_0024ucC(_1) is GuildExpeditionActivityInfo guildExpeditionActivityInfo))
 		{
 			return null;
 		}
 		return guildExpeditionActivityInfo.ExpedtionInfos.Find((ExpeditionBossInfo expeditionBossInfo) => expeditionBossInfo.BossId == _1);
 	}
 
-	public void _0024uXc(ulong _1, int _1, int _1, GuildExpeditionFightInfo _1 = null)
+	public void _0024qcC(ulong _1, int _1, int _1, GuildExpeditionFightInfo _1 = null)
 	{
-		ExpeditionBossInfo expeditionBossInfo = _0024PG(_1, _1);
+		ExpeditionBossInfo expeditionBossInfo = _0024qG(_1, _1);
 		if (expeditionBossInfo == null)
 		{
 			return;
@@ -105,22 +105,22 @@ public class GuildActivityDataContainerBase : IGuildActivityDataContainerBase, I
 			}
 			expeditionBossInfo.ExpeditionFightRecords.Add(_1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024UXc(ulong _1, int _1, string _1)
+	public void _0024QcC(ulong _1, int _1, string _1)
 	{
-		ExpeditionBossInfo expeditionBossInfo = _0024PG(_1, _1);
+		ExpeditionBossInfo expeditionBossInfo = _0024qG(_1, _1);
 		if (expeditionBossInfo != null && !expeditionBossInfo.GetRewardMembers.Contains(_1))
 		{
 			expeditionBossInfo.GetRewardMembers.Add(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024vXc(ulong _1, int _1, string _1)
+	public void _0024rcC(ulong _1, int _1, string _1)
 	{
-		ExpeditionBossInfo expeditionBossInfo = _0024PG(_1, _1);
+		ExpeditionBossInfo expeditionBossInfo = _0024qG(_1, _1);
 		if (expeditionBossInfo == null || !expeditionBossInfo.FightMemebers.Contains(_1))
 		{
 			return;
@@ -137,29 +137,29 @@ public class GuildActivityDataContainerBase : IGuildActivityDataContainerBase, I
 				break;
 			}
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024VXc(ulong _1, int _1, string _1)
+	public void _0024RcC(ulong _1, int _1, string _1)
 	{
-		ExpeditionBossInfo expeditionBossInfo = _0024PG(_1, _1);
+		ExpeditionBossInfo expeditionBossInfo = _0024qG(_1, _1);
 		if (expeditionBossInfo != null && expeditionBossInfo.GetRewardMembers.Contains(_1))
 		{
 			expeditionBossInfo.GetRewardMembers.Remove(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024wXc(ulong _1, int _1, DateTime _1)
+	public void _0024scC(ulong _1, int _1, DateTime _1)
 	{
-		ExpeditionBossInfo expeditionBossInfo = _0024PG(_1, _1);
+		ExpeditionBossInfo expeditionBossInfo = _0024qG(_1, _1);
 		if (expeditionBossInfo != null)
 		{
 			expeditionBossInfo.FightMemebers.Clear();
 			expeditionBossInfo.GetRewardMembers.Clear();
 			expeditionBossInfo.FightStartTime = _1;
 			expeditionBossInfo.ExpeditionFightRecords.Clear();
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 }

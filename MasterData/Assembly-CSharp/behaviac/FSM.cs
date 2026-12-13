@@ -9,22 +9,22 @@ public class FSM : BehaviorNode
 	{
 		private int _0024NE = -1;
 
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
 			FSM fSM = (FSM)m_node;
 			m_activeChildIndex = 0;
@@ -32,10 +32,10 @@ public class FSM : BehaviorNode
 			return true;
 		}
 
-		protected override void _0024dUc(Agent _1, EBTStatus _1)
+		protected override void _0024zYc(Agent _1, EBTStatus _1)
 		{
 			_0024NE = -1;
-			base._0024dUc(_1, _1);
+			base._0024zYc(_1, _1);
 		}
 
 		private EBTStatus _0024te(Agent _1, EBTStatus _1)
@@ -56,7 +56,7 @@ public class FSM : BehaviorNode
 							return EBTStatus.BT_SUCCESS;
 						}
 					}
-					num = behaviorTask._0024zuc();
+					num = behaviorTask._0024vYc();
 				}
 				if (num < 0)
 				{
@@ -70,12 +70,12 @@ public class FSM : BehaviorNode
 			return _1;
 		}
 
-		protected override EBTStatus _0024BUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024XYc(Agent _1, EBTStatus _1)
 		{
-			return _0024cUc(_1, _1);
+			return _0024yYc(_1, _1);
 		}
 
-		protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 		{
 			return _0024te(_1, _1);
 		}
@@ -95,9 +95,9 @@ public class FSM : BehaviorNode
 		}
 	}
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -108,16 +108,16 @@ public class FSM : BehaviorNode
 		}
 	}
 
-	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public override bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		if (!(_1._0024rD() is FSM))
 		{
 			return false;
 		}
-		return base._0024Ruc(_1, _1);
+		return base._0024NYc(_1, _1);
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new FSMTask();
 	}

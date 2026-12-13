@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenCardGroupExportInfo
 {
 	[CompilerGenerated]
-	private int _0024SrA;
+	private int _0024dsA;
 
 	[CompilerGenerated]
-	private List<int> _0024trA;
+	private List<int> _0024DsA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SouShenCardGroupCharacterInfo> _0024TrA;
+	private Dictionary<int, SouShenCardGroupCharacterInfo> _0024esA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024urA;
+	private Dictionary<int, int> _0024EsA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024UrA;
+	private Dictionary<int, int> _0024fsA;
 
 	public int MonsterRefinerId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SrA;
+			return _0024dsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SrA = value;
+			_0024dsA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class SouShenCardGroupExportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024trA;
+			return _0024DsA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024trA = value;
+			_0024DsA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class SouShenCardGroupExportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TrA;
+			return _0024esA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TrA = value;
+			_0024esA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class SouShenCardGroupExportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024urA;
+			return _0024EsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024urA = value;
+			_0024EsA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class SouShenCardGroupExportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UrA;
+			return _0024fsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UrA = value;
+			_0024fsA = value;
 		}
 	}
 
@@ -99,7 +99,7 @@ public class SouShenCardGroupExportInfo
 		SpellCardIds = new Dictionary<int, int>();
 	}
 
-	public bool _0024uLb()
+	public bool _0024XLb()
 	{
 		if (MonsterRefinerId > 0)
 		{
@@ -120,7 +120,7 @@ public class SouShenCardGroupExportInfo
 		return false;
 	}
 
-	public bool _0024ULb(SouShenCardGroupExportInfo _1)
+	public bool _0024yLb(SouShenCardGroupExportInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -151,7 +151,7 @@ public class SouShenCardGroupExportInfo
 			{
 				return false;
 			}
-			if (!value4._0024Zlb(value))
+			if (!value4._0024dLb(value))
 			{
 				return false;
 			}

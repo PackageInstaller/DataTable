@@ -4,97 +4,97 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildBasicDataContainerBase
 {
-	ulong _0024zXc();
+	ulong _0024vcC();
 
-	void _0024ZXc(ulong _1);
+	void _0024VcC(ulong _1);
 
-	string _0024ayc();
+	string _0024wcC();
 
-	void _0024Ayc(string _1);
+	void _0024WcC(string _1);
 
-	string _0024byc();
+	string _0024xcC();
 
-	void _0024Byc(string _1);
+	void _0024XcC(string _1);
 
-	void _0024cyc(DateTime _1);
+	void _0024ycC(DateTime _1);
 
-	bool _0024Cyc();
+	bool _0024YcC();
 
-	void _0024dyc(bool _1);
+	void _0024zcC(bool _1);
 
-	bool _0024Dyc();
+	bool _0024ZcC();
 
-	void _0024eyc(bool _1, string _1 = null);
+	void _0024aCC(bool _1, string _1 = null);
 
-	string _0024Eyc();
+	string _0024ACC();
 
-	DateTime _0024fyc();
+	DateTime _0024bCC();
 
-	void _0024Fyc(DateTime _1);
+	void _0024BCC(DateTime _1);
 
-	DateTime _0024gyc();
+	DateTime _0024cCC();
 
-	void _0024Gyc(DateTime _1);
+	void _0024CCC(DateTime _1);
 
-	bool _0024hyc();
+	bool _0024dCC();
 
-	void _0024Hyc(bool _1);
+	void _0024DCC(bool _1);
 
-	DateTime _0024iyc();
+	DateTime _0024eCC();
 
-	void _0024Iyc(DateTime _1);
+	void _0024ECC(DateTime _1);
 
-	DateTime _0024jyc();
+	DateTime _0024fCC();
 
-	void _0024Jyc(DateTime _1);
+	void _0024FCC(DateTime _1);
 
-	DateTime _0024kyc();
+	DateTime _0024gCC();
 
-	void _0024Kyc(DateTime _1);
+	void _0024GCC(DateTime _1);
 
-	DateTime _0024lyc();
+	DateTime _0024hCC();
 
-	void _0024Lyc(DateTime _1);
+	void _0024HCC(DateTime _1);
 
-	void _0024myc(int _1);
+	void _0024iCC(int _1);
 
-	void _0024Myc(int _1);
+	void _0024ICC(int _1);
 
-	int _0024nyc();
+	int _0024jCC();
 
-	void _0024Nyc();
+	void _0024JCC();
 
-	void _0024oyc();
+	void _0024kCC();
 
-	int _0024Oyc();
+	int _0024KCC();
 
-	void _0024pyc(bool _1);
+	void _0024lCC(bool _1);
 
-	void _0024Pyc();
+	void _0024LCC();
 
-	int _0024qyc();
+	int _0024mCC();
 
-	void _0024Qyc();
+	void _0024MCC();
 
-	void _0024ryc();
+	void _0024nCC();
 
-	int _0024Ryc();
+	int _0024NCC();
 
-	void _0024syc(int _1);
+	void _0024oCC(int _1);
 
-	DateTime _0024Syc();
+	DateTime _0024OCC();
 
-	void _0024tyc(DateTime _1);
+	void _0024pCC(DateTime _1);
 
-	DateTime _0024Tyc();
+	DateTime _0024PCC();
 
-	void _0024uyc(DateTime _1);
+	void _0024qCC(DateTime _1);
 
-	void _0024Uyc(long _1);
+	void _0024QCC(long _1);
 
-	long _0024vyc();
+	long _0024rCC();
 
-	void _0024Vyc(DateTime _1);
+	void _0024RCC(DateTime _1);
 
-	DateTime _0024wyc();
+	DateTime _0024sCC();
 }

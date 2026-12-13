@@ -10,7 +10,7 @@ public sealed class DunHuangMuralDataSection : DunHuangMuralDataSectionBase, ICl
 	{
 		ClearInitedData();
 		DunHuangMuralDataSectionNtf dunHuangMuralDataSectionNtf = _1 as DunHuangMuralDataSectionNtf;
-		_0024jcb((ushort)dunHuangMuralDataSectionNtf.Version, (ushort)dunHuangMuralDataSectionNtf.Version);
-		m_muralInfo = PBTransformer._0024Azb(dunHuangMuralDataSectionNtf.DunHuangMuralInfo);
+		_0024Kcb((ushort)dunHuangMuralDataSectionNtf.Version, (ushort)dunHuangMuralDataSectionNtf.Version);
+		m_muralInfo = PBTransformer._0024gzb(dunHuangMuralDataSectionNtf.DunHuangMuralInfo);
 	}
 }

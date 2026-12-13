@@ -43,25 +43,25 @@ public class TestSensitiveWord : MonoBehaviour
 		}
 		if (GUI.Button(new Rect(20f, 200f, 100f, 40f), "Filter"))
 		{
-			HashSet<string> hashSet = Singleton<SensitiveWordManager>.Instance._0024mdb(null, msWord, SensitiveWordManager.E_Match_Type.E_MATCH_MAX);
+			HashSet<string> hashSet = Singleton<SensitiveWordManager>.Instance._0024Ndb(null, msWord, SensitiveWordManager.E_Match_Type.E_MATCH_MAX);
 			Debug.LogWarning("Type 1:");
 			foreach (string item in hashSet)
 			{
 				Debug.LogWarning(item);
 			}
-			Debug.LogWarning(Singleton<SensitiveWordManager>.Instance._0024kdb("", msWord));
-			HashSet<string> hashSet2 = Singleton<SensitiveWordManager>.Instance._0024mdb(null, msWord2, SensitiveWordManager.E_Match_Type.E_MATCH_MAX);
+			Debug.LogWarning(Singleton<SensitiveWordManager>.Instance._0024Ldb("", msWord));
+			HashSet<string> hashSet2 = Singleton<SensitiveWordManager>.Instance._0024Ndb(null, msWord2, SensitiveWordManager.E_Match_Type.E_MATCH_MAX);
 			Debug.LogWarning("Type 2:");
 			foreach (string item2 in hashSet2)
 			{
 				Debug.LogWarning(item2);
 			}
-			Debug.LogWarning(Singleton<SensitiveWordManager>.Instance._0024kdb("", msWord2));
+			Debug.LogWarning(Singleton<SensitiveWordManager>.Instance._0024Ldb("", msWord2));
 			Stopwatch stopwatch2 = new Stopwatch();
 			stopwatch2.Start();
 			for (int i = 0; i < 1000; i++)
 			{
-				Singleton<SensitiveWordManager>.Instance._0024kdb("", msWord2);
+				Singleton<SensitiveWordManager>.Instance._0024Ldb("", msWord2);
 			}
 			stopwatch2.Stop();
 			Debug.Log("Elapsed Time: " + stopwatch2.ElapsedMilliseconds);
@@ -76,7 +76,7 @@ public class TestSensitiveWord : MonoBehaviour
 		}
 		Singleton<SensitiveWordManager>.CreateInstance();
 		string[] array = keyWord.text.Split('|');
-		Singleton<SensitiveWordManager>.Instance._0024idb(array, 0);
+		Singleton<SensitiveWordManager>.Instance._0024Jdb(array, 0);
 		if (ConfigDataLoader.Instance == null)
 		{
 			Debug.LogError("ConfigDataLoader 没有初始化");
@@ -131,7 +131,7 @@ public class TestSensitiveWord : MonoBehaviour
 		}
 		foreach (KeyValuePair<long, string> item13 in dictionary)
 		{
-			if (!Singleton<SensitiveWordManager>.Instance._0024Kdb(null, item13.Value))
+			if (!Singleton<SensitiveWordManager>.Instance._0024mdb(null, item13.Value))
 			{
 				continue;
 			}
@@ -151,7 +151,7 @@ public class TestSensitiveWord : MonoBehaviour
 				list3.Add((int)num7);
 			}
 			string text = "";
-			foreach (string item14 in Singleton<SensitiveWordManager>.Instance._0024mdb(null, item13.Value))
+			foreach (string item14 in Singleton<SensitiveWordManager>.Instance._0024Ndb(null, item13.Value))
 			{
 				text = text + item14 + " ";
 			}
@@ -170,7 +170,7 @@ public class TestSensitiveWord : MonoBehaviour
 		}
 		foreach (KeyValuePair<long, string> item18 in dictionary)
 		{
-			if (!Singleton<SensitiveWordManager>.Instance._0024Kdb(null, item18.Value))
+			if (!Singleton<SensitiveWordManager>.Instance._0024mdb(null, item18.Value))
 			{
 				continue;
 			}
@@ -190,7 +190,7 @@ public class TestSensitiveWord : MonoBehaviour
 				list3.Add((int)num10);
 			}
 			string text2 = "";
-			foreach (string item19 in Singleton<SensitiveWordManager>.Instance._0024mdb(null, item18.Value))
+			foreach (string item19 in Singleton<SensitiveWordManager>.Instance._0024Ndb(null, item18.Value))
 			{
 				text2 = text2 + item19 + " ";
 			}

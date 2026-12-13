@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaChampionInfo
 {
 	[CompilerGenerated]
-	private int _0024ULA;
+	private int _0024fMA;
 
 	[CompilerGenerated]
-	private string _0024vLA;
+	private string _0024FMA;
 
 	[CompilerGenerated]
-	private string _0024VLA;
+	private string _0024gMA;
 
 	[CompilerGenerated]
-	private int _0024wLA;
+	private int _0024GMA;
 
 	[CompilerGenerated]
-	private int _0024WLA = 1;
+	private int _0024hMA = 1;
 
 	[CompilerGenerated]
-	private long _0024xLA;
+	private long _0024HMA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ULA;
+			return _0024fMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ULA = value;
+			_0024fMA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class PeakArenaChampionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vLA;
+			return _0024FMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vLA = value;
+			_0024FMA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class PeakArenaChampionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VLA;
+			return _0024gMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VLA = value;
+			_0024gMA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class PeakArenaChampionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wLA;
+			return _0024GMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wLA = value;
+			_0024GMA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class PeakArenaChampionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WLA;
+			return _0024hMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WLA = value;
+			_0024hMA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class PeakArenaChampionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xLA;
+			return _0024HMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xLA = value;
+			_0024HMA = value;
 		}
 	}
 }

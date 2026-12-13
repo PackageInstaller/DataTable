@@ -270,7 +270,7 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo = GetConfig().BuildingLevelInfos.Find((ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo2) => configDataHomeBuildingLevelInfo2.Level == Level);
 		if (configDataHomeBuildingLevelInfo == null)
 		{
-			DebugUtility._0024Pdb("Cooking building init from config failed, config not found");
+			DebugUtility._0024rdb("Cooking building init from config failed, config not found");
 			Debug.Assert(configDataHomeBuildingLevelInfo != null);
 			return;
 		}
@@ -280,7 +280,7 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 			{
 				if (!Enum.IsDefined(typeof(HomeCookingSeasoningType), function.P1))
 				{
-					DebugUtility._0024Pdb("Cooking building init from config failed, config error, HomeCookingSeasoningType not defined, HomeCookingSeasoningType = " + function.P1);
+					DebugUtility._0024rdb("Cooking building init from config failed, config error, HomeCookingSeasoningType not defined, HomeCookingSeasoningType = " + function.P1);
 				}
 				else
 				{

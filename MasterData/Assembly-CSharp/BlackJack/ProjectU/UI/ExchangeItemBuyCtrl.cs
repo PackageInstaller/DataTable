@@ -45,7 +45,7 @@ public class ExchangeItemBuyCtrl : UIControllerBase
 				m_txtItemDes.text = UnderscoreLinkText.ReplaceLink(desc);
 			}
 		}
-		if (_1._0024Lhb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || _1._0024Lhb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
+		if (_1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 		{
 			m_btnBuy.SetActiveSafely(_1: false);
 		}

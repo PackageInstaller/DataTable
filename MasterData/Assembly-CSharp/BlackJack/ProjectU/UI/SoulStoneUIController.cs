@@ -30,6 +30,6 @@ public class SoulStoneUIController : CommonItemIconUIController
 			return;
 		}
 		m_slotStateCtrl.SetToUIStateExtra("Slot");
-		SetItemInfo(_1, BattleHelper._0024SUb(), _1: false);
+		SetItemInfo(_1, BattleHelper._0024xUb(), _1: false);
 	}
 }

@@ -23,7 +23,7 @@ public class XuanYuanSwordTowerResultItemGroupUIController : UIControllerBase
 
 	public void SetTitle(StringTableId _1)
 	{
-		m_titleText.text = ConfigDataUtils._0024KGb(_1);
+		m_titleText.text = ConfigDataUtils._0024nGb(_1);
 	}
 
 	public void UpdateViewByLimiterList(List<int> _1, GameObjectPool _1)

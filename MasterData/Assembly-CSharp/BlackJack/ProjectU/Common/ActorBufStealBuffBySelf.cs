@@ -9,32 +9,32 @@ public class ActorBufStealBuffBySelf : ActorBufStealBufFromMultipleTarget
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024us(), _0024aiC(), _0024AiC());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Ts(), _0024WmC(), _0024xmC());
 	}
 
-	public override int _0024xHC()
+	public override int _0024TmC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	public override int _0024XHC()
+	public override int _0024umC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	public override int _0024yHC()
+	public override int _0024UmC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	public override int _0024YHC()
+	public override int _0024vmC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	public override int _0024zHC()
+	public override int _0024VmC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -43,7 +43,7 @@ public class ActorBufStealBuffBySelf : ActorBufStealBufFromMultipleTarget
 		return 0;
 	}
 
-	public override int _0024ZHC()
+	public override int _0024wmC()
 	{
 		if (m_confInfo.FuncParams.Count > 8)
 		{
@@ -52,17 +52,17 @@ public class ActorBufStealBuffBySelf : ActorBufStealBufFromMultipleTarget
 		return 0;
 	}
 
-	protected int _0024us()
+	protected int _0024Ts()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public override int _0024aiC()
+	public override int _0024WmC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	public override int _0024AiC()
+	public override int _0024xmC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

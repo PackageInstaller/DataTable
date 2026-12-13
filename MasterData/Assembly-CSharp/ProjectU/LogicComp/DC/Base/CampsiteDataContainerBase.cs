@@ -24,7 +24,7 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		if (_1 != m_dsBase.m_playerLevel)
 		{
 			m_dsBase.m_playerLevel = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -36,7 +36,7 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 	public void SetLastPlayerLevelRank(int _1)
 	{
 		m_dsBase.m_lastPlayerLevelRank = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public int GetPlayerExp()
@@ -49,14 +49,14 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		if (m_dsBase.m_playerExp != _1)
 		{
 			m_dsBase.m_playerExp = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
 	public void CompleteCampsiteOperation(int _1, int _1, sbyte _1)
 	{
 		bool flag = false;
-		m_dsBase._0024Iqc(_1, _1);
+		m_dsBase._0024DUc(_1, _1);
 		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
 		if (!m_dsBase.m_charInCampId2ShowGroupIds.ContainsKey(_1))
 		{
@@ -73,7 +73,7 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		}
 		if (flag)
 		{
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -96,14 +96,14 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		if (!m_dsBase.m_rewardReceivedCampGroup.Contains(_1))
 		{
 			m_dsBase.m_rewardReceivedCampGroup.Add(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
 	public void ClearRewardReceivedCampGroup()
 	{
 		m_dsBase.m_rewardReceivedCampGroup.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public int GetSelectedCampId()
@@ -116,7 +116,7 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		if (m_dsBase.m_selectedCampId != _1)
 		{
 			m_dsBase.m_selectedCampId = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -132,7 +132,7 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 			int value = stageId2PlayedTimes.get_Item(_1) + 1;
 			stageId2PlayedTimes.set_Item(_1, value);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public int GetStagePlayedTimes(int _1)
@@ -155,21 +155,21 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		{
 			m_dsBase.m_charInCampId2ShowGroupIds.Remove(_1);
 		}
-		m_dsBase._0024jqc(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024eUc(_1);
+		m_dsBase._0024uGd();
 	}
 
 	public void ClearCampsiteDialogIds()
 	{
 		m_dsBase.m_operateInCampId2Index.Clear();
 		m_dsBase.m_operateInCamp.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void AddUnlockCampId(int _1)
 	{
 		m_dsBase.m_unlockCampIds.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public List<int> GetUnlockCampIds()
@@ -185,6 +185,6 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 	public void SetCurrentMusicId(int _1)
 	{
 		m_dsBase.m_currentMusicId = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 }

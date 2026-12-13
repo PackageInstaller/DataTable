@@ -88,7 +88,7 @@ public class WeaponManualItemUIController : UIControllerBase
 
 	protected virtual void ShowItemInternal()
 	{
-		m_nameText.text = ConfigDataUtils._0024kGb(m_gradeInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_gradeInfo.NameStrKey);
 		if (!string.IsNullOrEmpty(m_gradeInfo.Image))
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(m_gradeInfo.Image);
@@ -101,19 +101,19 @@ public class WeaponManualItemUIController : UIControllerBase
 		}
 		else
 		{
-			int num = m_playerContext.GamePlayer._0024MOd(NeedRecipeId, ItemType.ItemType_WeaponRecipe);
+			int num = m_playerContext.GamePlayer._0024Qtd(NeedRecipeId, ItemType.ItemType_WeaponRecipe);
 			m_stateCtrl.SetToUIStateExtra((num > 0) ? "Info" : "NoRecord");
 		}
-		m_redPoint._0024Dpb(0, WeaponInfo.CharacterId, _1: false);
-		m_redPoint._0024Dpb(1, NeedRecipeId);
-		m_redPoint._0024cpb();
+		m_redPoint._0024hpb(0, WeaponInfo.CharacterId, _1: false);
+		m_redPoint._0024hpb(1, NeedRecipeId);
+		m_redPoint._0024Fpb();
 	}
 
 	public void DetailCb()
 	{
 		Singleton<FunctionAchTipManager>.Instance.RemoveWeaponReciptGainById(NeedRecipeId);
-		CharacterUtil.UpdateWeaponUpgrade(m_playerContext.GamePlayer._0024ahD(m_gradeInfo.CharId) as StaticActor);
-		m_redPoint._0024cpb();
+		CharacterUtil.UpdateWeaponUpgrade(m_playerContext.GamePlayer._0024qmD(m_gradeInfo.CharId) as StaticActor);
+		m_redPoint._0024Fpb();
 		if (EventOnDetail != null)
 		{
 			EventOnDetail(m_gradeInfo, m_showGrade, NeedRecipeId);

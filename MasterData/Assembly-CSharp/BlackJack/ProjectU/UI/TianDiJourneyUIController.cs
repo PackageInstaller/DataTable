@@ -147,7 +147,7 @@ public class TianDiJourneyUIController : UIControllerBase
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-			m_firstYear = projectUPlayerContext.GamePlayer._0024DDD().Year;
+			m_firstYear = projectUPlayerContext.GamePlayer._0024cID().Year;
 			m_typeMask = uint.MaxValue;
 			m_selectMonth = EndOfMonthGap(currServerTime.Month);
 			m_selectYear = currServerTime.Year;
@@ -172,7 +172,7 @@ public class TianDiJourneyUIController : UIControllerBase
 		{
 			return;
 		}
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024DDD();
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024cID();
 		DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
 		DateTime dateTime2 = new DateTime(m_selectYear, StartOfMonthGap(m_selectMonth), 1);
 		DateTime dateTime3 = new DateTime(m_selectYear, m_selectMonth, DateTime.DaysInMonth(m_selectYear, m_selectMonth), 23, 59, 59);
@@ -184,7 +184,7 @@ public class TianDiJourneyUIController : UIControllerBase
 		{
 			dateTime2 = dateTime;
 		}
-		List<TianDiJourneyMilestoneItem> list = projectUPlayerContext.GamePlayer._0024hWD(dateTime2, dateTime3);
+		List<TianDiJourneyMilestoneItem> list = projectUPlayerContext.GamePlayer._0024YBe(dateTime2, dateTime3);
 		m_showLst.Clear();
 		for (int i = 0; i < list.Count; i++)
 		{
@@ -313,7 +313,7 @@ public class TianDiJourneyUIController : UIControllerBase
 			return;
 		}
 		DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024DDD();
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024cID();
 		if (flag)
 		{
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_yearItemParent, 0);
@@ -374,7 +374,7 @@ public class TianDiJourneyUIController : UIControllerBase
 		{
 			return;
 		}
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024DDD();
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024cID();
 		if (m_selectYear > dateTime.Year)
 		{
 			m_selectMonth = EndOfMonthGap(1);

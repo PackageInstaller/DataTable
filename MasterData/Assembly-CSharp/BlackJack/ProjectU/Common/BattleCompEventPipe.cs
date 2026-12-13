@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompEventPipe(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCompEventPipe, IBattleCompBase
 {
-	private readonly Queue<BattleEvent> _0024MS = new Queue<BattleEvent>();
+	private readonly Queue<BattleEvent> _0024QS = new Queue<BattleEvent>();
 
 	protected readonly List<IBattleEventProcessor> m_processorList = new List<IBattleEventProcessor>();
 
-	private bool _0024nS;
+	private bool _0024rS;
 
-	private Action _0024NS;
+	private Action _0024RS;
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		m_processorList.Add(m_owner._0024syC());
-		m_processorList.Add(m_owner._0024XyC());
-		m_processorList.Add(m_owner._0024QyC());
-		m_processorList.Add(m_owner._0024SyC());
-		m_processorList.Add(m_owner._0024WyC());
-		m_processorList.Add(m_owner._0024xyC());
-		m_processorList.Add(m_owner._0024pyC());
-		m_processorList.Add(m_owner._0024RyC());
-		m_processorList.Add(m_owner._0024bYC());
-		_0024oNA();
-		IBattleCompExploreLevel battleCompExploreLevel = m_owner._0024dYC();
+		m_processorList.Add(m_owner._0024uCd());
+		m_processorList.Add(m_owner._0024ZCd());
+		m_processorList.Add(m_owner._0024SCd());
+		m_processorList.Add(m_owner._0024UCd());
+		m_processorList.Add(m_owner._0024YCd());
+		m_processorList.Add(m_owner._0024zCd());
+		m_processorList.Add(m_owner._0024rCd());
+		m_processorList.Add(m_owner._0024TCd());
+		m_processorList.Add(m_owner._0024ddd());
+		_0024SNA();
+		IBattleCompExploreLevel battleCompExploreLevel = m_owner._0024fdd();
 		if (battleCompExploreLevel != null)
 		{
 			m_processorList.Add(battleCompExploreLevel);
@@ -37,50 +37,50 @@ public class BattleCompEventPipe(IBattleCompOwner _1) : BattleCompBase(_1), IBat
 		return true;
 	}
 
-	private void _0024oNA()
+	private void _0024SNA()
 	{
-		IBattleCompMoralePoint battleCompMoralePoint = m_owner._0024CYC();
-		if (battleCompMoralePoint._0024nbd())
+		IBattleCompMoralePoint battleCompMoralePoint = m_owner._0024Edd();
+		if (battleCompMoralePoint._0024pFd())
 		{
 			m_processorList.Add(battleCompMoralePoint);
 		}
 	}
 
-	public bool _0024KTC()
+	public bool _0024nyC()
 	{
-		if (_0024MS.Count == 0)
+		if (_0024QS.Count == 0)
 		{
-			if (_0024nS)
+			if (_0024rS)
 			{
-				if (_0024NS != null)
+				if (_0024RS != null)
 				{
-					_0024NS();
+					_0024RS();
 				}
-				_0024nS = false;
+				_0024rS = false;
 			}
 			return false;
 		}
-		BattleEvent battleEvent = _0024MS.Dequeue();
+		BattleEvent battleEvent = _0024QS.Dequeue();
 		foreach (IBattleEventProcessor processor in m_processorList)
 		{
-			processor._0024iqC(battleEvent);
+			processor._0024KUC(battleEvent);
 		}
 		return true;
 	}
 
-	public bool _0024lTC()
+	public bool _0024NyC()
 	{
-		return _0024MS.Count > 0;
+		return _0024QS.Count > 0;
 	}
 
-	public void _0024LTC(Action _1)
+	public void _0024oyC(Action _1)
 	{
-		_0024NS = (Action)Delegate.Combine(_0024NS, _1);
+		_0024RS = (Action)Delegate.Combine(_0024RS, _1);
 	}
 
-	public void _0024mTC(BattleEvent _1)
+	public void _0024OyC(BattleEvent _1)
 	{
-		_0024MS.Enqueue(_1);
-		_0024nS = true;
+		_0024QS.Enqueue(_1);
+		_0024rS = true;
 	}
 }

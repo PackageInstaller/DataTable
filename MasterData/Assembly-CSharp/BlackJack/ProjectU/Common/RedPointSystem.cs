@@ -353,7 +353,7 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		E_MAIN_ActivityIntegrationEntry_ShiLun
 	}
 
-	private static List<string> _0024QwA = new List<string>
+	private static List<string> _0024HyA = new List<string>
 	{
 		"Main", "Main.Mail", "Main.Mail.System", "Main.Mail.Friend", "Main.Mail.Guild", "Main.Task", "Main.Guild", "Main.Frined", "Main.Frined.Apply", "Main.Frined.GiveAll",
 		"Main.Frined.ReceiveAll", "Main.CharacterPool", "Main.CharacterPool.{0}", "Main.CharacterPool.{0}.StarUpgrade", "Main.CharacterPool.{0}.Detail", "Main.CharacterPool.{0}.Detail.State", "Main.CharacterPool.{0}.Detail.Weapon", "Main.CharacterPool.{0}.Detail.Weapon.Soul", "Main.CharacterPool.{0}.Detail.Weapon.Soul.{1}", "Main.CharacterPool.{0}.Detail.Weapon.Upgrade",
@@ -392,26 +392,26 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		"Main.Arena.Reward.Level", "Main.Arena.Reward.ShiLun", "Main.ActivityIntegrationEntry.ShiLun"
 	};
 
-	private RedPointNode _0024rwA;
+	private RedPointNode _0024iyA;
 
-	private Dictionary<string, RedPointNode> _0024RwA;
+	private Dictionary<string, RedPointNode> _0024IyA;
 
-	private Dictionary<int, RedPointCacheName> _0024swA;
+	private Dictionary<int, RedPointCacheName> _0024jyA;
 
 	[CompilerGenerated]
-	private bool _0024SwA;
+	private bool _0024JyA;
 
 	public bool Inited
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SwA;
+			return _0024JyA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SwA = value;
+			_0024JyA = value;
 		}
 	}
 
@@ -421,91 +421,91 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		{
 			return;
 		}
-		_0024rwA = new RedPointNode(_0024QwA.get_Item(0));
-		_0024RwA = new Dictionary<string, RedPointNode>();
-		_0024swA = new Dictionary<int, RedPointCacheName>();
-		foreach (string item in _0024QwA)
+		_0024iyA = new RedPointNode(_0024HyA.get_Item(0));
+		_0024IyA = new Dictionary<string, RedPointNode>();
+		_0024jyA = new Dictionary<int, RedPointCacheName>();
+		foreach (string item in _0024HyA)
 		{
-			RedPointNode redPointNode = _0024rwA;
+			RedPointNode redPointNode = _0024iyA;
 			string[] array = item.Split('.');
-			if (array[0] != _0024rwA.Name)
+			if (array[0] != _0024iyA.Name)
 			{
 				Debug.LogError("[RedPoint] Tree Root Node Error: " + item);
 				continue;
 			}
 			if (array.Length > 1)
 			{
-				for (int i = 1; i < array.Length && !_0024Ppb(array[i]); i++)
+				for (int i = 1; i < array.Length && !_0024tpb(array[i]); i++)
 				{
-					RedPointNode redPointNode2 = redPointNode._0024Fpb(array[i]);
-					redPointNode = ((redPointNode2 != null) ? redPointNode2 : redPointNode._0024gpb(new RedPointNode(array[i])));
+					RedPointNode redPointNode2 = redPointNode._0024jpb(array[i]);
+					redPointNode = ((redPointNode2 != null) ? redPointNode2 : redPointNode._0024Jpb(new RedPointNode(array[i])));
 				}
 			}
-			if (redPointNode != null && !_0024qpb(item))
+			if (redPointNode != null && !_0024Tpb(item))
 			{
-				_0024RwA.Add(item, redPointNode);
+				_0024IyA.Add(item, redPointNode);
 			}
 		}
 		base.Init();
 		Inited = true;
 	}
 
-	public void _0024Jpb(string _1, RedPointNode.OnPointNumChangeCB _1)
+	public void _0024npb(string _1, RedPointNode.OnPointNumChangeCB _1)
 	{
 		RedPointNode value = null;
-		if (_0024RwA.TryGetValue(_1, out value))
+		if (_0024IyA.TryGetValue(_1, out value))
 		{
 			value.ChangeFunc -= _1;
 			value.ChangeFunc += _1;
 		}
 	}
 
-	public void _0024kpb(string _1, RedPointNode.OnPointNumChangeCB _1)
+	public void _0024Npb(string _1, RedPointNode.OnPointNumChangeCB _1)
 	{
 		RedPointNode value = null;
-		if (_0024RwA.TryGetValue(_1, out value))
+		if (_0024IyA.TryGetValue(_1, out value))
 		{
 			value.ChangeFunc -= _1;
 		}
 	}
 
-	public void _0024Kpb(E_UIList _1, RedPointNode.OnPointNumChangeCB _1)
+	public void _0024opb(E_UIList _1, RedPointNode.OnPointNumChangeCB _1)
 	{
 		RedPointNode value = null;
-		if (_0024RwA.TryGetValue(_0024opb(_1), out value))
+		if (_0024IyA.TryGetValue(_0024Rpb(_1), out value))
 		{
 			value.ChangeFunc -= _1;
 		}
 	}
 
-	public void _0024lpb(E_UIList _1, RedPointNode.OnPointNumChangeCB _1)
+	public void _0024Opb(E_UIList _1, RedPointNode.OnPointNumChangeCB _1)
 	{
-		_0024Jpb(_0024opb(_1), _1);
+		_0024npb(_0024Rpb(_1), _1);
 	}
 
-	public void _0024Lpb(string _1, int _1, int _1 = int.MaxValue)
+	public void _0024ppb(string _1, int _1, int _1 = int.MaxValue)
 	{
 		RedPointNode value = null;
-		if (_0024RwA.TryGetValue(_1, out value))
+		if (_0024IyA.TryGetValue(_1, out value))
 		{
-			value._0024hpb(_1, --_1);
+			value._0024Kpb(_1, --_1);
 		}
 		else
 		{
-			_0024Rpb(_1)?._0024hpb(_1, --_1);
+			_0024vpb(_1)?._0024Kpb(_1, --_1);
 		}
 	}
 
-	public int _0024mpb(string _1)
+	public int _0024Ppb(string _1)
 	{
 		RedPointNode value = null;
-		if (_0024RwA.TryGetValue(_1, out value))
+		if (_0024IyA.TryGetValue(_1, out value))
 		{
 			return value.PointNum;
 		}
 		if (!string.IsNullOrEmpty(_1))
 		{
-			value = _0024Rpb(_1);
+			value = _0024vpb(_1);
 			if (value != null)
 			{
 				return value.PointNum;
@@ -515,15 +515,15 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		return 0;
 	}
 
-	public int _0024Mpb(E_UIList _1)
+	public int _0024qpb(E_UIList _1)
 	{
-		string text = _0024opb(_1);
+		string text = _0024Rpb(_1);
 		RedPointNode value = null;
-		if (_0024RwA.TryGetValue(text, out value))
+		if (_0024IyA.TryGetValue(text, out value))
 		{
 			return value.PointNum;
 		}
-		value = _0024Rpb(text);
+		value = _0024vpb(text);
 		if (value != null)
 		{
 			return value.PointNum;
@@ -532,48 +532,48 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		return 0;
 	}
 
-	public void _0024npb(E_UIList _1, int _1)
+	public void _0024Qpb(E_UIList _1, int _1)
 	{
-		_0024Lpb(_0024opb(_1), _1);
+		_0024ppb(_0024Rpb(_1), _1);
 	}
 
 	[Obsolete("use GetUIName(E_UIList eUI, int param) first then SetRedPointNum(string redPointName, int num")]
-	public void _0024Npb(E_UIList _1, int _1, params object[] _1)
+	public void _0024rpb(E_UIList _1, int _1, params object[] _1)
 	{
-		string text = string.Format(_0024opb(_1), _1);
-		_0024Lpb(text, _1);
+		string text = string.Format(_0024Rpb(_1), _1);
+		_0024ppb(text, _1);
 	}
 
-	public string _0024opb(E_UIList _1)
+	public string _0024Rpb(E_UIList _1)
 	{
-		return _0024QwA.get_Item((int)_1);
+		return _0024HyA.get_Item((int)_1);
 	}
 
-	public string _0024Opb(E_UIList _1, int _1)
-	{
-		RedPointCacheName value = null;
-		if (_0024swA.TryGetValue((int)_1, out value))
-		{
-			return value._0024Ipb(_1);
-		}
-		RedPointCacheName redPointCacheName = new RedPointCacheName(_1);
-		_0024swA.set_Item((int)_1, redPointCacheName);
-		return redPointCacheName._0024Ipb(_1);
-	}
-
-	public string _0024ppb(E_UIList _1, int _1, int _1)
+	public string _0024spb(E_UIList _1, int _1)
 	{
 		RedPointCacheName value = null;
-		if (_0024swA.TryGetValue((int)_1, out value))
+		if (_0024jyA.TryGetValue((int)_1, out value))
 		{
-			return value._0024jpb(_1, _1);
+			return value._0024mpb(_1);
 		}
 		RedPointCacheName redPointCacheName = new RedPointCacheName(_1);
-		_0024swA.set_Item((int)_1, redPointCacheName);
-		return redPointCacheName._0024jpb(_1, _1);
+		_0024jyA.set_Item((int)_1, redPointCacheName);
+		return redPointCacheName._0024mpb(_1);
 	}
 
-	private bool _0024Ppb(string _1)
+	public string _0024Spb(E_UIList _1, int _1, int _1)
+	{
+		RedPointCacheName value = null;
+		if (_0024jyA.TryGetValue((int)_1, out value))
+		{
+			return value._0024Mpb(_1, _1);
+		}
+		RedPointCacheName redPointCacheName = new RedPointCacheName(_1);
+		_0024jyA.set_Item((int)_1, redPointCacheName);
+		return redPointCacheName._0024Mpb(_1, _1);
+	}
+
+	private bool _0024tpb(string _1)
 	{
 		if (_1.StartsWith("{") && _1.EndsWith("}"))
 		{
@@ -582,7 +582,7 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		return false;
 	}
 
-	public bool _0024qpb(string _1)
+	public bool _0024Tpb(string _1)
 	{
 		if (_1.Contains("{0}"))
 		{
@@ -591,36 +591,36 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		return false;
 	}
 
-	public bool _0024Qpb(E_UIList _1)
+	public bool _0024upb(E_UIList _1)
 	{
-		return _0024qpb(_0024opb(_1));
+		return _0024Tpb(_0024Rpb(_1));
 	}
 
-	public void _0024rpb(string _1)
+	public void _0024Upb(string _1)
 	{
 		RedPointNode value = null;
-		_0024RwA.TryGetValue(_1, out value);
+		_0024IyA.TryGetValue(_1, out value);
 		Debug.LogError(value.Name + " point num is " + value.PointNum);
 		foreach (TreeNode<RedPointNode> child in value.Tree.Children)
 		{
-			_0024rpb(child.Data.Name);
+			_0024Upb(child.Data.Name);
 		}
 	}
 
-	public RedPointNode _0024Rpb(string _1)
+	public RedPointNode _0024vpb(string _1)
 	{
-		if (_0024RwA.ContainsKey(_1))
+		if (_0024IyA.ContainsKey(_1))
 		{
-			return _0024RwA.get_Item(_1);
+			return _0024IyA.get_Item(_1);
 		}
-		RedPointNode redPointNode = _0024rwA;
+		RedPointNode redPointNode = _0024iyA;
 		string[] array = _1.Split('.');
-		if (array[0] != _0024rwA.Name)
+		if (array[0] != _0024iyA.Name)
 		{
 			Debug.LogError("[RedPoint] Tree Root Node Error: " + _1);
 			return null;
 		}
-		if (_0024qpb(_1))
+		if (_0024Tpb(_1))
 		{
 			Debug.LogError("[RedPoint] Tree Root Node can't has dynamic node, you should handle dynamic node first.: " + _1);
 			return null;
@@ -629,28 +629,28 @@ public class RedPointSystem : Singleton<RedPointSystem>
 		{
 			for (int i = 1; i < array.Length; i++)
 			{
-				RedPointNode redPointNode2 = redPointNode._0024Fpb(array[i]);
-				redPointNode = ((redPointNode2 != null) ? redPointNode2 : redPointNode._0024gpb(new RedPointNode(array[i])));
+				RedPointNode redPointNode2 = redPointNode._0024jpb(array[i]);
+				redPointNode = ((redPointNode2 != null) ? redPointNode2 : redPointNode._0024Jpb(new RedPointNode(array[i])));
 			}
 		}
 		if (redPointNode != null)
 		{
-			_0024RwA.Add(_1, redPointNode);
+			_0024IyA.Add(_1, redPointNode);
 		}
 		return redPointNode;
 	}
 
-	public void _0024spb(E_UIList _1)
+	public void _0024Vpb(E_UIList _1)
 	{
-		string text = _0024opb(_1);
-		_0024Spb(text);
+		string text = _0024Rpb(_1);
+		_0024wpb(text);
 	}
 
-	public void _0024Spb(string _1)
+	public void _0024wpb(string _1)
 	{
-		if (_0024RwA.TryGetValue(_1, out var value))
+		if (_0024IyA.TryGetValue(_1, out var value))
 		{
-			value._0024Hpb();
+			value._0024lpb();
 		}
 	}
 }

@@ -12,18 +12,18 @@ public class ActorBufActiveCondTargetRevive : ActorBufActiveCondWithActionCtx
 		_0024Xh = _1.CondParam1 == 1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		FightCtx fightCtx = battleActorChar._0024OBC();
+		FightCtx fightCtx = battleActorChar._0024kgC();
 		if (fightCtx != null)
 		{
 			ActorSkillBase actionInitiatorActiveSkill = fightCtx.ActionInitiatorActiveSkill;
 			if (actionInitiatorActiveSkill != null)
 			{
-				foreach (BattleActorBase item in actionInitiatorActiveSkill._0024LeA(_1: true))
+				foreach (BattleActorBase item in actionInitiatorActiveSkill._0024JeA(_1: true))
 				{
-					if (!BattleTeamTypeRelationship._0024FyA(battleActorChar, item))
+					if (!BattleTeamTypeRelationship._0024hyA(battleActorChar, item))
 					{
 						return true;
 					}
@@ -32,14 +32,14 @@ public class ActorBufActiveCondTargetRevive : ActorBufActiveCondWithActionCtx
 				{
 					return false;
 				}
-				BattleActorBase battleActorBase = actionInitiatorActiveSkill._0024boC();
-				if (!BattleTeamTypeRelationship._0024FyA(battleActorChar, battleActorBase))
+				BattleActorBase battleActorBase = actionInitiatorActiveSkill._0024ysC();
+				if (!BattleTeamTypeRelationship._0024hyA(battleActorChar, battleActorBase))
 				{
 					if (battleActorBase._0024Ki())
 					{
 						return true;
 					}
-					foreach (BattleActorBase item2 in actionInitiatorActiveSkill._0024LeA(_1: false))
+					foreach (BattleActorBase item2 in actionInitiatorActiveSkill._0024JeA(_1: false))
 					{
 						if (item2 == battleActorBase)
 						{

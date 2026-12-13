@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGamePlayerCompAbyssReappearBase, IGamePlayerComp, IGamePlayerAbyssReappearBase, ICustomizedProviderForBattle
 {
-	private IAbyssReappearDataContainerBase _0024CFb;
+	private IAbyssReappearDataContainerBase _0024cHb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
@@ -42,52 +42,52 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		{
 			return false;
 		}
-		_0024CFb = _0024kPB()._0024Jmd();
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024cHb = _0024fQB()._0024MQd();
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024gFd(this);
+		m_compBattleBase._0024Ikd(this);
 		return true;
 	}
 
-	public bool _0024gAD(int _1, out int _1)
+	public bool _0024EFD(int _1, out int _1)
 	{
 		if (!ConfigDataAbyssReappearContent.ActivityId2ContentDict.TryGetValue(_1, out var _))
 		{
 			_1 = 14810;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			_1 = 6907;
 			return false;
 		}
-		if (!iLBOperationalActivityBase._0024LCe())
+		if (!iLBOperationalActivityBase._0024XIe())
 		{
 			_1 = 6955;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		if (dateTime < iLBOperationalActivityBase._0024FCe())
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		if (dateTime < iLBOperationalActivityBase._0024RIe())
 		{
 			_1 = 6915;
 			return false;
 		}
-		if (dateTime > iLBOperationalActivityBase._0024gCe())
+		if (dateTime > iLBOperationalActivityBase._0024sIe())
 		{
 			_1 = 6916;
 			return false;
@@ -96,14 +96,14 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		return true;
 	}
 
-	public bool _0024GAD(int _1, int _1, out int _1)
+	public bool _0024fFD(int _1, int _1, out int _1)
 	{
-		int num = _0024iJB();
-		if (!_0024gAD(num, out _1))
+		int num = _0024hKB();
+		if (!_0024EFD(num, out _1))
 		{
 			return false;
 		}
-		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024IJB(num);
+		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024HKB(num);
 		ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(_1);
 		if (configDataAbyssReappearContent == null || configDataAbyssReappearLevelInfo == null)
 		{
@@ -120,12 +120,12 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 			_1 = 14812;
 			return false;
 		}
-		if (_0024CFb._0024rle(_1) < configDataAbyssReappearLevelInfo.DamageRewards.get_Item(_1).EvaluateValue)
+		if (_0024cHb._0024lRe(_1) < configDataAbyssReappearLevelInfo.DamageRewards.get_Item(_1).EvaluateValue)
 		{
 			_1 = 14814;
 			return false;
 		}
-		if (_0024CFb._0024sle(_1) >= _1)
+		if (_0024cHb._0024mRe(_1) >= _1)
 		{
 			_1 = 14813;
 			return false;
@@ -134,14 +134,14 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		return true;
 	}
 
-	public bool _0024hAD(int _1, out int _1)
+	public bool _0024FFD(int _1, out int _1)
 	{
-		int num = _0024iJB();
-		if (!_0024gAD(num, out _1))
+		int num = _0024hKB();
+		if (!_0024EFD(num, out _1))
 		{
 			return false;
 		}
-		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024IJB(num);
+		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024HKB(num);
 		ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(_1);
 		if (configDataAbyssReappearContent == null || configDataAbyssReappearLevelInfo == null)
 		{
@@ -153,13 +153,13 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 			_1 = 14812;
 			return false;
 		}
-		if (!_0024hJB(configDataAbyssReappearLevelInfo.Conditions))
+		if (!_0024gKB(configDataAbyssReappearLevelInfo.Conditions))
 		{
 			_1 = 14811;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024IUD())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
 		{
 			_1 = 8946;
 			return false;
@@ -167,7 +167,7 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		return true;
 	}
 
-	public void _0024HAD(int _1)
+	public void _0024gFD(int _1)
 	{
 		ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(_1);
 		switch (configDataAbyssReappearLevelInfo.LevelType)
@@ -175,94 +175,94 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		case AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower:
 		{
 			int num = 10000;
-			_0024CFb._0024Rle(_1, num);
+			_0024cHb._0024LRe(_1, num);
 			break;
 		}
 		case AbyssReappearLevelType.AbyssReappearLevelType_Endless:
 		{
 			int evaluateValue = configDataAbyssReappearLevelInfo.DamageRewards.LastOrDefault().EvaluateValue;
-			_0024CFb._0024Rle(_1, evaluateValue);
+			_0024cHb._0024LRe(_1, evaluateValue);
 			break;
 		}
 		}
 	}
 
-	public void _0024iAD(int _1)
+	public void _0024GFD(int _1)
 	{
-		foreach (int levelId in _0024IJB(_1).LevelIdList)
+		foreach (int levelId in _0024HKB(_1).LevelIdList)
 		{
-			_0024CFb._0024Ple(levelId);
+			_0024cHb._0024JRe(levelId);
 		}
 	}
 
-	protected void _0024FJB(int _1)
+	protected void _0024EKB(int _1)
 	{
 		ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(_1);
-		m_compBattleBase._0024Hfd(BattleType.BattleType_AbyssReappear, _1, configDataAbyssReappearLevelInfo.BattleSceneId);
+		m_compBattleBase._0024JJd(BattleType.BattleType_AbyssReappear, _1, configDataAbyssReappearLevelInfo.BattleSceneId);
 		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_AbyssReappear, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	protected void _0024gJB(int _1, BattleRecord _1, BattleResultStatInfo _1, out List<CharSimpleInfo> _1)
+	protected void _0024fKB(int _1, BattleRecord _1, BattleResultStatInfo _1, out List<CharSimpleInfo> _1)
 	{
 		_1 = null;
-		bool flag = _1._0024Zeb(m_compBasicCtxBase._0024PeD());
-		BattleStatisticsInfo battleStatisticsInfo = _1._0024lEb();
+		bool flag = _1._0024bEb(m_compBasicCtxBase._0024ojD());
+		BattleStatisticsInfo battleStatisticsInfo = _1._0024MEb();
 		if (flag)
 		{
 			ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(_1);
-			int num = _1._0024mEb(m_compBasicCtxBase._0024PeD());
-			if (num > 0 && num >= _0024CFb._0024qle(_1))
+			int num = _1._0024NEb(m_compBasicCtxBase._0024ojD());
+			if (num > 0 && num >= _0024cHb._0024kRe(_1))
 			{
-				_0024CFb._0024Qle(_1, num);
+				_0024cHb._0024KRe(_1, num);
 				if (configDataAbyssReappearLevelInfo.LevelType == AbyssReappearLevelType.AbyssReappearLevelType_Endless)
 				{
-					_1 = _1._0024kEb(m_compBasicCtxBase._0024PeD()).Select((int num3, int num4) => m_compCharacterBase._0024ahD(num3)._0024OGD()).ToList();
+					_1 = _1._0024LEb(m_compBasicCtxBase._0024ojD()).Select((int num3, int num4) => m_compCharacterBase._0024qmD(num3)._0024nLD()).ToList();
 					if (_1.Count == 0)
 					{
-						DebugUtility._0024Pdb("GamePlayerCompAbyssReappearBase::OnAbyssReappearBattleFinish charSimpleInfos is empty");
+						DebugUtility._0024rdb("GamePlayerCompAbyssReappearBase::OnAbyssReappearBattleFinish charSimpleInfos is empty");
 					}
 					GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.AbyssReappearTopDamage, _1, num);
-					m_compEventPipeBase._0024AnD(gameEventDefault);
+					m_compEventPipeBase._0024QsD(gameEventDefault);
 				}
 			}
 			switch (configDataAbyssReappearLevelInfo.LevelType)
 			{
 			case AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower:
 			{
-				if (_1._0024MEb(out var _2))
+				if (_1._0024oEb(out var _2))
 				{
 					int num2 = 10000 - _2;
-					if (num2 > _0024CFb._0024rle(_1))
+					if (num2 > _0024cHb._0024lRe(_1))
 					{
-						_0024CFb._0024Rle(_1, num2);
+						_0024cHb._0024LRe(_1, num2);
 					}
 				}
 				else
 				{
-					_0024MPB("AbyssReappear LevelId:{0} BattleResultStateInfo doesn't exist boss info", _1);
+					_0024HQB("AbyssReappear LevelId:{0} BattleResultStateInfo doesn't exist boss info", _1);
 				}
 				break;
 			}
 			case AbyssReappearLevelType.AbyssReappearLevelType_Endless:
-				if (num > _0024CFb._0024rle(_1))
+				if (num > _0024cHb._0024lRe(_1))
 				{
-					_0024CFb._0024Rle(_1, num);
+					_0024cHb._0024LRe(_1, num);
 				}
 				break;
 			}
-			m_compBattleBase._0024aFd(BattleType.BattleType_AbyssReappear, _1, battleStatisticsInfo);
+			m_compBattleBase._0024Ckd(BattleType.BattleType_AbyssReappear, _1, battleStatisticsInfo);
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.AbyssReappearBattleFinish, _1));
-		m_compBattleBase._0024nfd();
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AbyssReappearBattleFinish, _1));
+		m_compBattleBase._0024pJd();
 		m_operateLog.OutputFightOperateLog(_1.m_battleSceneId, BattleType.BattleType_AbyssReappear, _1.m_controlTypes.get_Item(0), flag ? BattleResult.Win : BattleResult.Fail, _1, battleStatisticsInfo);
 	}
 
-	protected void _0024GJB(int _1, int _1)
+	protected void _0024FKB(int _1, int _1)
 	{
-		_0024CFb._0024Sle(_1, _1);
+		_0024cHb._0024MRe(_1, _1);
 	}
 
-	protected bool _0024hJB(List<AbyssReappearCondInfo> _1)
+	protected bool _0024gKB(List<AbyssReappearCondInfo> _1)
 	{
 		if (_1 == null)
 		{
@@ -270,7 +270,7 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		}
 		foreach (AbyssReappearCondInfo item in _1)
 		{
-			if (!_0024HJB(item))
+			if (!_0024GKB(item))
 			{
 				return false;
 			}
@@ -278,11 +278,11 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		return true;
 	}
 
-	protected bool _0024HJB(AbyssReappearCondInfo _1)
+	protected bool _0024GKB(AbyssReappearCondInfo _1)
 	{
 		if (_1.CondType == AbyssReappearConditionType.AbyssReappearConditionType_ClaimedAllLevelReward)
 		{
-			AbyssReappearLevelInfo abyssReappearLevelInfo = _0024CFb._0024ple(_1.P1);
+			AbyssReappearLevelInfo abyssReappearLevelInfo = _0024cHb._0024jRe(_1.P1);
 			if (abyssReappearLevelInfo == null)
 			{
 				return false;
@@ -297,106 +297,106 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		return true;
 	}
 
-	protected int _0024iJB()
+	protected int _0024hKB()
 	{
-		return m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_AbyssReappear)?._0024dCe() ?? 0;
+		return m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_AbyssReappear)?._0024pIe() ?? 0;
 	}
 
-	protected ConfigDataAbyssReappearContent _0024IJB(int _1)
+	protected ConfigDataAbyssReappearContent _0024HKB(int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		if (!ConfigDataAbyssReappearContent.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value))
+		if (!ConfigDataAbyssReappearContent.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	protected int _0024jJB()
+	protected int _0024iKB()
 	{
-		return m_compBattleBase._0024Gfd(0);
+		return m_compBattleBase._0024IJd(0);
 	}
 
-	public IEnumerable<BattleType> _0024nFd()
+	public IEnumerable<BattleType> _0024Pkd()
 	{
 		yield return BattleType.BattleType_AbyssReappear;
 	}
 
-	public bool _0024NFd(BattleType _1, out int _1)
+	public bool _0024qkd(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	public IEnumerable<int> _0024oFd(BattleType _1)
+	public IEnumerable<int> _0024Qkd(BattleType _1)
 	{
 		return null;
 	}
 
-	public BattleBase _0024OFd(BattleType _1, IPropertiesCalculaterPool _1 = null)
+	public BattleBase _0024rkd(BattleType _1, IPropertiesCalculaterPool _1 = null)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	public void _0024pFd(BattleType _1)
+	public void _0024Rkd(BattleType _1)
 	{
 	}
 
-	public void _0024PFd(BattleType _1, out int _1)
+	public void _0024skd(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	public BattleCamp _0024qFd(BattleType _1)
+	public BattleCamp _0024Skd(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	public bool _0024QFd(BattleType _1)
+	public bool _0024tkd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	public bool _0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024uEd(BattleType _1)
+	public bool _0024wjd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	public void _0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	public void _0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	public void _0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 	}
 
-	public void _0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	public void _0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 		if (_1 == null || _1 != BattleType.BattleType_AbyssReappear)
 		{
 			return;
 		}
-		int num = _0024jJB();
+		int num = _0024iKB();
 		if (ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(num) == null)
 		{
 			return;
 		}
-		int num2 = _0024iJB();
-		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024IJB(num2);
+		int num2 = _0024hKB();
+		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024HKB(num2);
 		if (configDataAbyssReappearContent == null)
 		{
 			return;
@@ -417,11 +417,11 @@ public abstract class GamePlayerCompAbyssReappearBase : GamePlayerCompBase, IGam
 		}
 	}
 
-	public void _0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	public void _0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
 	}
 
-	public IEnumerable<int> _0024TFd(BattleType _1)
+	public IEnumerable<int> _0024wkd(BattleType _1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}

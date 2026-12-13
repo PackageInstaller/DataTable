@@ -42,8 +42,8 @@ public class CaveRaidBuffTipUIController : UIControllerBase
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
 		if (configDataActorBufInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
-			m_descText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
 		}
 		PlayShow();
 		RefreshPos(_1);

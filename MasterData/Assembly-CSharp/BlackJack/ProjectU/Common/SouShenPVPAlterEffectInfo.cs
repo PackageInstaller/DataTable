@@ -8,10 +8,10 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenPVPAlterEffectInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024mRA;
+	private DateTime _0024WsA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenPVPAlterEffectInfo _0024MRA;
+	private ConfigDataSouShenPVPAlterEffectInfo _0024xsA;
 
 	public int EffectId => EffectConf.ID;
 
@@ -24,12 +24,12 @@ public class SouShenPVPAlterEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mRA;
+			return _0024WsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mRA = value;
+			_0024WsA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SouShenPVPAlterEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MRA;
+			return _0024xsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MRA = value;
+			_0024xsA = value;
 		}
 	}
 
@@ -57,7 +57,7 @@ public class SouShenPVPAlterEffectInfo
 		}
 	}
 
-	public bool _0024YLb(DateTime _1)
+	public bool _0024cmb(DateTime _1)
 	{
 		if (EndDate == DateTime.MinValue)
 		{
@@ -66,17 +66,17 @@ public class SouShenPVPAlterEffectInfo
 		return _1 < EndDate;
 	}
 
-	public List<int> _0024zLb()
+	public List<int> _0024Cmb()
 	{
 		return EffectConf.attackBattleAssertIds;
 	}
 
-	public List<int> _0024ZLb()
+	public List<int> _0024dmb()
 	{
 		return EffectConf.defendBattleAssertIds;
 	}
 
-	public List<int> _0024amb()
+	public List<int> _0024Dmb()
 	{
 		return EffectConf.CardCustomBufIds;
 	}

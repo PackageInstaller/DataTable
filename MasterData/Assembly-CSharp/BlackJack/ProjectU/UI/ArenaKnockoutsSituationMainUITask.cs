@@ -193,10 +193,10 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 		m_mainController.EventOnReplayBattle += OnOpenReplayPanelBtnClick;
 		m_mainController.EventOnWatchBattle += OnOpenWatchBattlePanelBtnClick;
 		m_playerContext.EventOnPeakArenaPlayOffInfoUpdate += RefreshUI;
-		Singleton<EventManager>.Instance._0024nNb<ulong>(EventID.ArenaKnockouts_WatchBattleReplay, OnReplayItemBtnClick);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.ArenaKnockouts_WatchBattleLive, OnWatchBattleLiveBtnClick);
+		Singleton<EventManager>.Instance._0024QNb<ulong>(EventID.ArenaKnockouts_WatchBattleReplay, OnReplayItemBtnClick);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.ArenaKnockouts_WatchBattleLive, OnWatchBattleLiveBtnClick);
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += OnDisConnect;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 		m_mainController.m_buyTicketsUIController.m_blackBG.AddClickListener(OnBuyTicketPanelBgBtnClick);
 	}
 
@@ -215,10 +215,10 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 		m_mainController.EventOnReplayBattle -= OnOpenReplayPanelBtnClick;
 		m_mainController.EventOnWatchBattle -= OnOpenWatchBattlePanelBtnClick;
 		m_playerContext.EventOnPeakArenaPlayOffInfoUpdate -= RefreshUI;
-		Singleton<EventManager>.Instance._0024PNb<ulong>(EventID.ArenaKnockouts_WatchBattleReplay, OnReplayItemBtnClick);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.ArenaKnockouts_WatchBattleLive, OnWatchBattleLiveBtnClick);
+		Singleton<EventManager>.Instance._0024tNb<ulong>(EventID.ArenaKnockouts_WatchBattleReplay, OnReplayItemBtnClick);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.ArenaKnockouts_WatchBattleLive, OnWatchBattleLiveBtnClick);
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= OnDisConnect;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnDisConnect()
@@ -264,7 +264,7 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 	private void OnFilterBtnClick(UIControllerBase _1)
 	{
 		Debug.Log("OnFilterBtnClick");
-		m_mainController.m_filterUIController.SetPlayerTag(m_playerContext.GamePlayer._0024eud());
+		m_mainController.m_filterUIController.SetPlayerTag(m_playerContext.GamePlayer._0024oYd());
 		PlayUIProcess(m_mainController.CreateUIProcess(m_mainController.m_filterPanel, "Show"));
 	}
 
@@ -289,7 +289,7 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 	private void OnOpenBuyTicketPanelBtnClick(UIControllerBase _1)
 	{
 		Debug.Log("OnOpenBuyTicketPanelBtnClick");
-		if (!m_playerContext.GamePlayer._0024lUD(1, out var _2))
+		if (!m_playerContext.GamePlayer._0024Cae(1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -358,7 +358,7 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 				return;
 			}
 			string userId = _1.m_knockoutsPlayerInfo.UserSummary.UserId;
-			m_playerContext.GamePlayer._0024lud(_4.MatchupId, userId, 1, out var _5);
+			m_playerContext.GamePlayer._0024vYd(_4.MatchupId, userId, 1, out var _5);
 			if (_5 != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_5);
@@ -380,7 +380,7 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 	{
 		Debug.Log("OnBetBtnClick");
 		Debug.Log(_1.m_inputField.text);
-		if (m_playerContext.GamePlayer._0024aud(_1.m_matchUpId) != ArenaKnockoutsMatchState.NotStarted)
+		if (m_playerContext.GamePlayer._0024kYd(_1.m_matchUpId) != ArenaKnockoutsMatchState.NotStarted)
 		{
 			PlayUIProcess(m_mainController.CreateUIProcess(m_mainController.m_betPanel, "Close"));
 			return;
@@ -399,7 +399,7 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 					string userId = _1.m_userId;
 					int matchUpId = _1.m_matchUpId;
 					string name = ArenaKnockoutsHelper.GetUserSummaryFromId(userId).Name;
-					long num = m_playerContext.GamePlayer._0024LUD(matchUpId, userId);
+					long num = m_playerContext.GamePlayer._0024dae(matchUpId, userId);
 					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_PeakArenaStakeSuccessTip.GetString(), name, num.ToString()));
 					RefreshUI();
 				}
@@ -519,9 +519,9 @@ public class ArenaKnockoutsSituationMainUITask(string _1) : UITask(typeof(ArenaK
 		}
 		else
 		{
-			string text = m_playerContext.GamePlayer._0024PeD();
-			ArenaKnockoutsGroupType arenaKnockoutsGroupType = m_playerContext.GamePlayer._0024eud();
-			if (arenaKnockoutsGroupType != ArenaKnockoutsGroupType.GroupNone && !m_playerContext.GamePlayer._0024fud(text))
+			string text = m_playerContext.GamePlayer._0024ojD();
+			ArenaKnockoutsGroupType arenaKnockoutsGroupType = m_playerContext.GamePlayer._0024oYd();
+			if (arenaKnockoutsGroupType != ArenaKnockoutsGroupType.GroupNone && !m_playerContext.GamePlayer._0024pYd(text))
 			{
 				m_mainController.SetGroupType(arenaKnockoutsGroupType, _1: false);
 				Debug.Log("当前第四轮比赛未结束 玩家参与了淘汰赛  默认打开玩家组界面");

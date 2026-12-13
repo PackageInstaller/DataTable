@@ -87,13 +87,13 @@ internal class GamePlotSubEntryYiWenItemUIController : UIControllerBase
 		m_bottomTagText.SetTextSafely(_1.SubBottomTag);
 		int p = _1.JumpGameFunType.get_Item(0).P1;
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p);
-		if (configDataCardPoolInfo != null && configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024LRD(p, out var _))
+		if (configDataCardPoolInfo != null && configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out var _))
 		{
 			m_borderGroup.SetActiveSafely(_1: true);
 		}
 		else
 		{
-			m_borderGroup.SetActiveSafely(!string.IsNullOrEmpty(_1.SubBorderTag) && GameStaticVar.gamePlayer._0024HRD(p) > GameStaticVar.playerContext.GetCurrServerTime());
+			m_borderGroup.SetActiveSafely(!string.IsNullOrEmpty(_1.SubBorderTag) && GameStaticVar.gamePlayer._0024zWD(p) > GameStaticVar.playerContext.GetCurrServerTime());
 		}
 		if (m_bannerImage != null && !string.IsNullOrEmpty(_1.SubSmallBGImage))
 		{
@@ -109,7 +109,7 @@ internal class GamePlotSubEntryYiWenItemUIController : UIControllerBase
 	{
 		int _2 = 0;
 		int _3 = 0;
-		GameStaticVar.gamePlayer._0024MXd(_1, out _2, out _3);
+		GameStaticVar.gamePlayer._0024WcD(_1, out _2, out _3);
 		float num = ((_2 == 0) ? 0f : ((float)_3 / (float)_2));
 		m_progress.value = num;
 		m_progressText.SetTextSafely($"{Mathf.FloorToInt(num * 100f)}%");
@@ -119,9 +119,9 @@ internal class GamePlotSubEntryYiWenItemUIController : UIControllerBase
 	{
 		if (m_redPoint != null)
 		{
-			m_redPoint._0024Dpb(0, _1, _1: false);
-			m_redPoint._0024Dpb(1, ItemInfoId, _1: false);
-			m_redPoint._0024cpb();
+			m_redPoint._0024hpb(0, _1, _1: false);
+			m_redPoint._0024hpb(1, ItemInfoId, _1: false);
+			m_redPoint._0024Fpb();
 		}
 	}
 

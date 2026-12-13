@@ -89,7 +89,7 @@ public class BuyButtonCtrl : UIControllerBase
 		}
 		else
 		{
-			string text4 = BagItemHelper._0024lKB(ItemType.ItemType_Currency, (int)_1);
+			string text4 = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1);
 			if (!string.IsNullOrEmpty(text4))
 			{
 				m_imgCurrency.sprite = AssetUtility.GetSprite(text4);

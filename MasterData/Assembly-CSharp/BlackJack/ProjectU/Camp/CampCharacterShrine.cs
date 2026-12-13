@@ -139,12 +139,12 @@ public class CampCharacterShrine : CampCharacter
 				transform2.SetLayerRecursively(configDataShrineShowInfo.Layer);
 			}
 		}
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.CampShrine_Preview, OnShrineShowChange);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CampShrine_Preview, OnShrineShowChange);
 	}
 
 	protected override int GetReplaceCharID(ConfigDataCharacterInCamp _1)
 	{
-		int num = ((m_curShrineShowId >= 0) ? m_curShrineShowId : GameStaticVar.gamePlayer._0024YtD());
+		int num = ((m_curShrineShowId >= 0) ? m_curShrineShowId : GameStaticVar.gamePlayer._0024qYD());
 		if (num > 0)
 		{
 			ConfigDataShrineShowInfo configDataShrineShowInfo = ConfigDataLoader.Instance.GetConfigDataShrineShowInfo(num);
@@ -214,7 +214,7 @@ public class CampCharacterShrine : CampCharacter
 			projectUPlayerContext.EventOnDailyReward -= OnRecvDailyReward;
 			projectUPlayerContext.EventOnLastReward -= OnRecvLastReward;
 		}
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.CampShrine_Preview, OnShrineShowChange);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CampShrine_Preview, OnShrineShowChange);
 	}
 
 	public override void RefreshDialogue()
@@ -399,7 +399,7 @@ public class CampCharacterShrine : CampCharacter
 		{
 			return ShrineState.None;
 		}
-		return GameStaticVar.gamePlayer._0024Hwd();
+		return GameStaticVar.gamePlayer._0024RAD();
 	}
 
 	public override void Update(float _1)
@@ -429,7 +429,7 @@ public class CampCharacterShrine : CampCharacter
 	{
 		if (m_ShrineHud != null)
 		{
-			float pg = (float)PlayerContext.GamePlayer._0024utD() / (float)PlayerContext.GamePlayer._0024kwd();
+			float pg = (float)PlayerContext.GamePlayer._0024LYD() / (float)PlayerContext.GamePlayer._0024uAD();
 			m_ShrineHud.SetPg(pg);
 		}
 	}

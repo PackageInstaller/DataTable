@@ -57,7 +57,7 @@ public class BotGameBossDetailUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024tfD();
+		int num = GameStaticVar.gamePlayer._0024RkD();
 		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataBotGameEntryInfo.BattleSceneId);
 		RepeatedField<int> strategies = ConfigDataLoader.Instance.GetConfigDataStrategyInfo(configDataBattleSceneInfo.Strategy).Strategies;
@@ -81,7 +81,7 @@ public class BotGameBossDetailUICtrl : UIControllerBase
 		}
 		if (m_bossActor == null)
 		{
-			m_bossActor = StaticActor.Builder._0024TnB(configDataBotGameEntryInfo.OutBattleBossId, ConfigDataCharacterLevelInfo.CharLevelMax) as StaticActor;
+			m_bossActor = StaticActor.Builder._0024OoB(configDataBotGameEntryInfo.OutBattleBossId, ConfigDataCharacterLevelInfo.CharLevelMax) as StaticActor;
 		}
 		m_skillDescUICtrl.SkillDescUpdateAndShow(m_bossActor, false, false);
 	}

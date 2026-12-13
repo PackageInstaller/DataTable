@@ -98,9 +98,9 @@ public class MidAutumnMapState : MapBaseState
 	private IEnumerator LoadPreUI()
 	{
 		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024atb(loadingUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
 		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024atb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator ReleaseAsset()
@@ -121,7 +121,7 @@ public class MidAutumnMapState : MapBaseState
 	private IEnumerator LoadMidAutumnScene()
 	{
 		MidAutumnActivityEntryUITask sceneTask = MidAutumnActivityEntryUITask.StartUITask(m_activitySceneEntryID, null);
-		yield return WaitUITask._0024atb(sceneTask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(sceneTask, WaitUITaskNtfType.LoadComplete);
 		Singleton<HappeningManager>.Instance.NextHappeningStep();
 		if (CommonUITask.Instance != null)
 		{
@@ -131,7 +131,7 @@ public class MidAutumnMapState : MapBaseState
 			{
 				UITaskBase initShowSubTask = CommonUITask.Instance.InitShowSubTask;
 				CommonUITask.Instance.InitShowSubTask = null;
-				yield return WaitUITask._0024atb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
+				yield return WaitUITask._0024Etb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
 			}
 			yield return null;
 		}
@@ -146,9 +146,9 @@ public class MidAutumnMapState : MapBaseState
 			return false;
 		}
 		ProjectUPlayerContext playerContext = GameStaticVar.playerContext;
-		if (!playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSea, m_activityID))
+		if (!playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, m_activityID))
 		{
-			playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSea, m_activityID);
+			playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, m_activityID);
 			return true;
 		}
 		return false;

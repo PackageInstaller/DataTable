@@ -7,24 +7,24 @@ namespace BlackJack.ProjectU.Common;
 public class DelegateMissionGuildSharedInfo
 {
 	[CompilerGenerated]
-	private ulong _0024keA;
+	private ulong _0024neA;
 
 	public List<string> SharedAssistUsers = new List<string>();
 
 	[CompilerGenerated]
-	private DateTime _0024KeA;
+	private DateTime _0024NeA;
 
 	public ulong Seq
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024keA;
+			return _0024neA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024keA = value;
+			_0024neA = value;
 		}
 	}
 
@@ -33,16 +33,16 @@ public class DelegateMissionGuildSharedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KeA;
+			return _0024NeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KeA = value;
+			_0024NeA = value;
 		}
 	}
 
-	public int _0024RGb()
+	public int _0024uGb()
 	{
 		return SharedAssistUsers.Count;
 	}

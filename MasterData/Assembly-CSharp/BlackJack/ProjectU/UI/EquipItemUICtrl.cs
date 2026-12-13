@@ -50,7 +50,7 @@ public class EquipItemUICtrl
 	{
 		if (CharacterUtil.GetConfEquipRarityInfo(_1) != null)
 		{
-			_1._0024ogb(out var _);
+			_1._0024Qgb(out var _);
 			CharacterUtil.GetCurSectionByRaraty(_1);
 			EquipItemCtrl.ShowScrollInfo(_1);
 		}

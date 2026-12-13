@@ -4,31 +4,31 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IActivityCampDataContainerBase
 {
-	void _0024Vzd(ActivityCampDataSectionBase _1);
+	void _0024teD(ActivityCampDataSectionBase _1);
 
-	int _0024HLe(int _1);
+	int _0024Bse(int _1);
 
-	void _0024iLe(int _1, int _1);
+	void _0024cse(int _1, int _1);
 
-	int _0024ILe(int _1);
+	int _0024Cse(int _1);
 
-	void _0024jLe(int _1, int _1);
+	void _0024dse(int _1, int _1);
 
-	int _0024JLe(int _1);
+	int _0024Dse(int _1);
 
-	void _0024kLe(int _1, int _1);
+	void _0024ese(int _1, int _1);
 
-	void _0024KLe(int _1, int _1, sbyte _1);
+	void _0024Ese(int _1, int _1, sbyte _1);
 
-	bool _0024lLe(int _1, ActivityDialogueShowTypeEnum _1);
+	bool _0024fse(int _1, ActivityDialogueShowTypeEnum _1);
 
-	void _0024LLe(int _1);
+	void _0024Fse(int _1);
 
-	int _0024mLe(int _1);
+	int _0024gse(int _1);
 
-	bool _0024MLe(int _1);
+	bool _0024Gse(int _1);
 
-	bool _0024nLe(int _1);
+	bool _0024hse(int _1);
 
-	void _0024NLe(int _1);
+	void _0024Hse(int _1);
 }

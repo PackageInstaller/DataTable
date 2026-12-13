@@ -75,7 +75,7 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 		{
 			m_mainCtrl.SetButtonClickListener("m_coveredButton", null);
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
 		base.OnStop();
 	}
 
@@ -91,7 +91,7 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 			m_mainCtrl.SetButtonClickListener("m_closeButton", OnCoveredButtonClick);
 			m_mainCtrl.EventOnItemClick = OnItemClick;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SpringFestival_SpringValueUpdate, OnRefresh);
 	}
 
 	protected void OnRefresh()
@@ -107,7 +107,7 @@ public class HotSpringSpectrumUITask(string _1) : UITask(typeof(HotSpringSpectru
 		ShowRewardListInfo info = _1.m_info;
 		bool flag = FestivalSpUtils.CanReceiveReward(out var _);
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
-		if (!flag || festivalInfo._0024gde() != info.m_level)
+		if (!flag || festivalInfo._0024sje() != info.m_level)
 		{
 			CommonUITask.Instance.ShowItemDescView(info.m_showItems.get_Item(0).m_type, info.m_showItems.get_Item(0).m_itemId, _1.gameObject);
 		}

@@ -12,7 +12,7 @@ public static class ConfigDataFacilitieSuppressRuleReflection
 
 	static ConfigDataFacilitieSuppressRuleReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhRmFjaWxpdGllU3VwcHJlc3NSdWxlLnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byJICh9Db25maWdEYXRhRmFjaWxpdGllU3VwcHJl\n            c3NSdWxlEgoKAklEGAIgASgFEhkKEVN1cHByZXNzQ2F0ZWdvcnlzGAMgAygF\n            YgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhRmFjaWxpdGllU3VwcHJlc3NSdWxlLnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byJICh9Db25maWdEYXRhRmFjaWxpdGllU3VwcHJl\r\n            c3NSdWxlEgoKAklEGAIgASgFEhkKEVN1cHByZXNzQ2F0ZWdvcnlzGAMgAygF\r\n            YgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

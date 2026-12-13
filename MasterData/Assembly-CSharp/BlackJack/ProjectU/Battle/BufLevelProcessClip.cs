@@ -11,10 +11,10 @@ public class BufLevelProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessBufLevel.m_owner._0024EbC();
+		int num = actionProcessBufLevel.m_owner._0024AFC();
 		BattleActorInfoManager.Instance.AttachActorBuf(num, actionProcessBufLevel.m_bufInstanceId, actionProcessBufLevel.m_bufId, actionProcessBufLevel.m_bufLevel, actionProcessBufLevel.m_lifeTime);
-		Singleton<EventManager>.Instance._0024sNb(EventID.UIAttachActorBuf, num);
-		Singleton<EventManager>.Instance._0024SNb(EventID.SceneUpdateActorBufLevel, num, actionProcessBufLevel.m_bufInstanceId);
+		Singleton<EventManager>.Instance._0024VNb(EventID.UIAttachActorBuf, num);
+		Singleton<EventManager>.Instance._0024wNb(EventID.SceneUpdateActorBufLevel, num, actionProcessBufLevel.m_bufInstanceId);
 		End();
 	}
 }

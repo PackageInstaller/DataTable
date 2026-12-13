@@ -79,8 +79,8 @@ public sealed class XianJianReviewUIController : UIControllerBase
 		foreach (ConfigDataWayPointEventInfo item in events)
 		{
 			bool  = false;
-			GameStaticVar.gamePlayer._0024LrD(item.ID);
-			if (CampDiaryUtils.CanShowChapterList(item) && item.FuncType != WayPointEventFuncType.WayPointEventFuncType_Dialog && GameStaticVar.gamePlayer._0024LrD(item.ID))
+			GameStaticVar.gamePlayer._0024dWD(item.ID);
+			if (CampDiaryUtils.CanShowChapterList(item) && item.FuncType != WayPointEventFuncType.WayPointEventFuncType_Dialog && GameStaticVar.gamePlayer._0024dWD(item.ID))
 			{
 				m_eventItemPool.Allocate(out ).ShowView(item, m_curChapterBtnCtrl.ChapterConf, ++num);
 			}
@@ -98,13 +98,13 @@ public sealed class XianJianReviewUIController : UIControllerBase
 		foreach (ConfigDataWayPointChapterInfo item in list)
 		{
 			bool  = false;
-			bool flag = GameStaticVar.gamePlayer._0024DGD(item.ID);
+			bool flag = GameStaticVar.gamePlayer._0024cLD(item.ID);
 			if (ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(item.WorldMapID) == null || item.WorldMapID != 16 || !flag)
 			{
 				continue;
 			}
 			List<ConfigDataWayPointEventInfo> list2 = item.Events.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => configDataWayPointEventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_Battle || configDataWayPointEventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_DirectBattle || configDataWayPointEventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_Monster);
-			if (list2.Count != 0 && list2.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => GameStaticVar.gamePlayer._0024LrD(configDataWayPointEventInfo.ID)).Count != 0)
+			if (list2.Count != 0 && list2.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => GameStaticVar.gamePlayer._0024dWD(configDataWayPointEventInfo.ID)).Count != 0)
 			{
 				XianJianReviewChapterBtnUIController xianJianReviewChapterBtnUIController = m_chapterBtnPool.Allocate(out );
 				if ()
@@ -138,8 +138,8 @@ public sealed class XianJianReviewUIController : UIControllerBase
 	public static int SortOperationInCamp(ConfigDataWayPointChapterInfo _1, ConfigDataWayPointChapterInfo _1)
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = obj.GamePlayer._0024DGD(_1.ID);
-		bool flag2 = obj.GamePlayer._0024DGD(_1.ID);
+		bool flag = obj.GamePlayer._0024cLD(_1.ID);
+		bool flag2 = obj.GamePlayer._0024cLD(_1.ID);
 		if (flag != flag2)
 		{
 			return flag2.CompareTo(flag);

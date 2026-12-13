@@ -131,7 +131,7 @@ public abstract class ProcessAdapter : ClassPoolObj
 		{
 			_1 = actionProcessPretend.real;
 		}
-		battleInstance._0024dWA(_1);
+		battleInstance._0024EWA(_1);
 	}
 
 	protected ProcessClip GetCallbackClip(Action _1)
@@ -145,7 +145,7 @@ public abstract class ProcessAdapter : ClassPoolObj
 	{
 		if (_1 != null && _1.m_owner != null)
 		{
-			return _1.m_owner._0024EbC() == _1;
+			return _1.m_owner._0024AFC() == _1;
 		}
 		return false;
 	}

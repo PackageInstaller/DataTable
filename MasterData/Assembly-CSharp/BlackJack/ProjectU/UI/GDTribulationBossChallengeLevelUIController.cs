@@ -157,7 +157,7 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 		m_bossNameText.SetTextSafely(configDataGDTribulationBossBattleInfo.BossName);
 		m_bossImage.sprite = AssetUtility.GetSprite(configDataGDTribulationBossBattleInfo.BossResPath);
 		m_actorSignImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
-		m_scoreText.SetTextSafely(gDTribulationLevelInfo._0024Wib());
+		m_scoreText.SetTextSafely(gDTribulationLevelInfo._0024zib());
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataGDTribulationBossBattleInfo.HardBattleID);
 		if (configDataBattleSceneInfo != null && configDataBattleSceneInfo.BattleAchievementIds != null && configDataBattleSceneInfo.BattleAchievementIds.Count > 0)
 		{
@@ -165,7 +165,7 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 			int num = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (GameStaticVar.gamePlayer._0024ufd(battleAchievementId))
+				if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
 				{
 					num++;
 				}

@@ -14,59 +14,59 @@ public abstract class ActorBufShieldHeal4Targets : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorSkillBase actorSkillBase = m_owner._0024ZeC(8056, this);
+		ActorSkillBase actorSkillBase = m_owner._0024VIC(8056, this);
 		Fix64 fix = (Formula.Fix64_10000 + new Fix64(m_confInfo.LevelPropertiesMulti * (m_level - 1))) / Formula.Fix64_10000;
-		actorSkillBase._0024jdA((int)(long)(new Fix64(_0024RHC()) * fix * _0024wHC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Attack, (int)(long)(new Fix64(_0024sHC()) * fix * _0024wHC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)(new Fix64(_0024SHC()) * fix * _0024wHC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, (int)(long)(new Fix64(_0024tHC()) * fix * _0024wHC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, (int)(long)(new Fix64(_0024THC()) * fix * _0024wHC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, (int)(long)(new Fix64(_0024uHC()) * fix * _0024wHC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, (int)(long)(new Fix64(_0024UHC()) * fix * _0024wHC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, (int)(long)(new Fix64(_0024vHC()) * fix * _0024wHC()));
-		actorSkillBase._0024VoC(null, _0024nFC());
+		actorSkillBase._0024GdA((int)(long)(new Fix64(_0024omC()) * fix * _0024SmC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Attack, (int)(long)(new Fix64(_0024OmC()) * fix * _0024SmC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)(new Fix64(_0024pmC()) * fix * _0024SmC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, (int)(long)(new Fix64(_0024PmC()) * fix * _0024SmC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, (int)(long)(new Fix64(_0024qmC()) * fix * _0024SmC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, (int)(long)(new Fix64(_0024QmC()) * fix * _0024SmC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, (int)(long)(new Fix64(_0024rmC()) * fix * _0024SmC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, (int)(long)(new Fix64(_0024RmC()) * fix * _0024SmC()));
+		actorSkillBase._0024SSC(null, _0024JkC());
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
-	protected abstract int _0024RHC();
+	protected abstract int _0024omC();
 
-	protected abstract int _0024sHC();
+	protected abstract int _0024OmC();
 
-	protected abstract int _0024SHC();
+	protected abstract int _0024pmC();
 
-	protected abstract int _0024tHC();
+	protected abstract int _0024PmC();
 
-	protected abstract int _0024THC();
+	protected abstract int _0024qmC();
 
-	protected abstract int _0024uHC();
+	protected abstract int _0024QmC();
 
-	protected abstract int _0024UHC();
+	protected abstract int _0024rmC();
 
-	protected abstract int _0024vHC();
+	protected abstract int _0024RmC();
 
-	protected virtual Fix64 _0024wHC()
+	protected virtual Fix64 _0024SmC()
 	{
 		return Fix64.One;
 	}

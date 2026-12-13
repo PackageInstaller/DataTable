@@ -34,8 +34,8 @@ public class ReinforceGetUICtrl : UIControllerBase
 		if (configDataCharacterReInforceInfo != null)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-			int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024FbC(), _1: true);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024BFC(), _1: true);
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillId);
 			m_skillIcon.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			m_skillName.SetTextSafely(configDataSkillInfo.Name);

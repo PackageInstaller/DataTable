@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024oEA;
+	private int _0024rEA;
 
 	[CompilerGenerated]
-	private Dictionary<int, FaBaoForgeSlotInfo> _0024OEA;
+	private Dictionary<int, FaBaoForgeSlotInfo> _0024REA;
 
 	public int Level
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oEA;
+			return _0024rEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oEA = value;
+			_0024rEA = value;
 		}
 	}
 
@@ -31,16 +31,16 @@ public class FaBaoLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OEA;
+			return _0024REA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OEA = value;
+			_0024REA = value;
 		}
 	}
 
-	public FaBaoLevelInfo _0024Whb()
+	public FaBaoLevelInfo _0024zhb()
 	{
 		FaBaoLevelInfo faBaoLevelInfo = new FaBaoLevelInfo
 		{
@@ -51,7 +51,7 @@ public class FaBaoLevelInfo
 			faBaoLevelInfo.ForgeSlotInfos = new Dictionary<int, FaBaoForgeSlotInfo>();
 			foreach (KeyValuePair<int, FaBaoForgeSlotInfo> forgeSlotInfo in ForgeSlotInfos)
 			{
-				faBaoLevelInfo.ForgeSlotInfos.Add(forgeSlotInfo.Key, forgeSlotInfo.Value._0024xhb());
+				faBaoLevelInfo.ForgeSlotInfos.Add(forgeSlotInfo.Key, forgeSlotInfo.Value._0024Zhb());
 			}
 		}
 		return faBaoLevelInfo;

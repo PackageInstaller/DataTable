@@ -33,6 +33,6 @@ public class YunShanMapLevelUpUIController : UIControllerBase
 
 	public void UpdateView(int _1)
 	{
-		m_levelUpText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_YunShanTeamLevelUp), _1);
+		m_levelUpText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_YunShanTeamLevelUp), _1);
 	}
 }

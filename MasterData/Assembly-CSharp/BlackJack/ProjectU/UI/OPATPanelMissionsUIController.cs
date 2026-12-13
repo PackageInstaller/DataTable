@@ -33,7 +33,7 @@ public class OPATPanelMissionsUIController : MonoBehaviour
 		}
 		m_tempInfo = _1;
 		m_tempList.Clear();
-		m_tempList.AddRange(_1._0024ECe().OperationalActivityParms);
+		m_tempList.AddRange(_1._0024QIe().OperationalActivityParms);
 		m_tempList.Sort(SortMissionItem);
 		for (int i = 0; i < m_tempList.Count; i++)
 		{
@@ -55,7 +55,7 @@ public class OPATPanelMissionsUIController : MonoBehaviour
 		{
 			return num - num2;
 		}
-		return m_tempInfo._0024ECe().OperationalActivityParms.IndexOf(_1) - m_tempInfo._0024ECe().OperationalActivityParms.IndexOf(_1);
+		return m_tempInfo._0024QIe().OperationalActivityParms.IndexOf(_1) - m_tempInfo._0024QIe().OperationalActivityParms.IndexOf(_1);
 	}
 
 	private OPATItemMissionUIController GetItemCtrl(int _1)

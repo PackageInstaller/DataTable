@@ -7,12 +7,12 @@ public class TearlessGateBufTriggerEventOnStage : TearlessGateBufTriggerable
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024THe(_0024akc(), _0024Vkc());
+		m_env._0024Foe(_0024Zmc(), _0024vMc());
 	}
 
-	private int _0024Vkc()
+	private int _0024vMc()
 	{
 		return Config.P1;
 	}

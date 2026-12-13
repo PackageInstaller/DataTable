@@ -176,7 +176,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 		m_GrpInfos[3] = GameObjectUtility.AddControllerToGameObject<FootPrintGrpInfo>(m_toggle4.gameObject);
 		for (int i = 0; i < m_GrpInfos.Length; i++)
 		{
-			m_GrpInfos[i].rd._0024Dpb(0, i);
+			m_GrpInfos[i].rd._0024hpb(0, i);
 		}
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath);
 		for (int j = 0; j < m_RwdItemDummyLst.Count; j++)
@@ -254,10 +254,10 @@ public class DesitnyUIAchievementController : UIControllerBase
 	{
 		ChrID = _1;
 		Configdt = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(ChrID);
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(ChrID);
-		if (staticActor != null && staticActor._0024ReC() > 0)
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(ChrID);
+		if (staticActor != null && staticActor._0024NIC() > 0)
 		{
-			m_heroWrap.SetActor(staticActor._0024ReC(), EFlatActorRootType.Desitiny, EFlatActorResourceType.CharacterShow);
+			m_heroWrap.SetActor(staticActor._0024NIC(), EFlatActorRootType.Desitiny, EFlatActorResourceType.CharacterShow);
 		}
 		else
 		{
@@ -267,7 +267,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 		DestinyUIUtility.UpdateStarUpRedPointState(ChrID);
 		for (int i = 0; i < 4; i++)
 		{
-			m_GrpInfos[i].rd._0024cpb();
+			m_GrpInfos[i].rd._0024Fpb();
 		}
 		SetShowGroup();
 		UpdateView();
@@ -289,7 +289,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 				}
 				continue;
 			}
-			m_GrpInfos[i].bLock = PlayerContext.GamePlayer._0024yGD(ChrID).Level < configDataFootprintAchievementGroupInfo.CharacterLevel;
+			m_GrpInfos[i].bLock = PlayerContext.GamePlayer._0024omD(ChrID).Level < configDataFootprintAchievementGroupInfo.CharacterLevel;
 			m_GrpInfos[i].SetActiveSafely(_1: true);
 			if (num < 0)
 			{
@@ -327,12 +327,12 @@ public class DesitnyUIAchievementController : UIControllerBase
 	private void UpdateView()
 	{
 		ClearItem();
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(ChrID);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(ChrID);
 		if (staticActor == null)
 		{
 			return;
 		}
-		m_valuetxt.text = staticActor._0024jgd().ToString();
+		m_valuetxt.text = staticActor._0024LKd().ToString();
 		ConfigDataCharacterFootprintAchievementInfo configDataCharacterFootprintAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(ChrID);
 		if (configDataCharacterFootprintAchievementInfo == null || configDataCharacterFootprintAchievementInfo.AchievementGroups.Count < m_ShowGroupIdx)
 		{
@@ -350,16 +350,16 @@ public class DesitnyUIAchievementController : UIControllerBase
 		ConfigDataFootprintAchievementGroupInfo configDataFootprintAchievementGroupInfo = ConfigDataLoader.Instance.GetConfigDataFootprintAchievementGroupInfo(num);
 		foreach (int acv in configDataFootprintAchievementGroupInfo.Achievements)
 		{
-			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024Hgd(acv);
+			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024kKd(acv);
 			if (iLBStaticActorProcessingAchievement != null)
 			{
 				DesitnyUIAchievementItemCtrl desitnyUIAchievementItemCtrl = GameObjectUtility.AddControllerToGameObject<DesitnyUIAchievementItemCtrl>(m_itemPool.GetObjectFromPool("item"));
 				desitnyUIAchievementItemCtrl.ShowData(ChrID, iLBStaticActorProcessingAchievement);
-				if (iLBStaticActorProcessingAchievement._0024Cgd())
+				if (iLBStaticActorProcessingAchievement._0024fKd())
 				{
 					num2++;
 				}
-				else if (iLBStaticActorProcessingAchievement._0024cgd())
+				else if (iLBStaticActorProcessingAchievement._0024EKd())
 				{
 					num3++;
 				}
@@ -382,27 +382,27 @@ public class DesitnyUIAchievementController : UIControllerBase
 		m_ShowItems.Sort((DesitnyUIAchievementItemCtrl desitnyUIAchievementItemCtrl2, DesitnyUIAchievementItemCtrl desitnyUIAchievementItemCtrl3) =>
 		{
 			int num5 = desitnyUIAchievementItemCtrl2.m_iIdx - desitnyUIAchievementItemCtrl3.m_iIdx;
-			if (desitnyUIAchievementItemCtrl2.m_data._0024Cgd() && desitnyUIAchievementItemCtrl3.m_data._0024Cgd())
+			if (desitnyUIAchievementItemCtrl2.m_data._0024fKd() && desitnyUIAchievementItemCtrl3.m_data._0024fKd())
 			{
 				return num5;
 			}
-			if (desitnyUIAchievementItemCtrl2.m_data._0024Cgd())
+			if (desitnyUIAchievementItemCtrl2.m_data._0024fKd())
 			{
 				return 1;
 			}
-			if (desitnyUIAchievementItemCtrl3.m_data._0024Cgd())
+			if (desitnyUIAchievementItemCtrl3.m_data._0024fKd())
 			{
 				return -1;
 			}
-			if (desitnyUIAchievementItemCtrl2.m_data._0024cgd() && desitnyUIAchievementItemCtrl3.m_data._0024cgd())
+			if (desitnyUIAchievementItemCtrl2.m_data._0024EKd() && desitnyUIAchievementItemCtrl3.m_data._0024EKd())
 			{
 				return num5;
 			}
-			if (desitnyUIAchievementItemCtrl2.m_data._0024cgd())
+			if (desitnyUIAchievementItemCtrl2.m_data._0024EKd())
 			{
 				return -1;
 			}
-			return desitnyUIAchievementItemCtrl3.m_data._0024cgd() ? 1 : num5;
+			return desitnyUIAchievementItemCtrl3.m_data._0024EKd() ? 1 : num5;
 		});
 		for (int num4 = 0; num4 < m_ShowItems.Count; num4++)
 		{
@@ -412,7 +412,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 		m_btnGetAll.SetActiveSafely(num3 > 0);
 		m_titletxt.text = "";
 		m_listAchiveColumn1.verticalNormalizedPosition = 1f;
-		btntoastrobtnrdpt._0024cpb();
+		btntoastrobtnrdpt._0024Fpb();
 		UpdateTransferBtn();
 	}
 
@@ -426,7 +426,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 
 	private void UpdateTransferBtn()
 	{
-		bool flag = PlayerContext.GamePlayer._0024ahD(ChrID)._0024Vgd(out var _);
+		bool flag = PlayerContext.GamePlayer._0024qmD(ChrID)._0024yKd(out var _);
 		m_transformObj.SetActiveSafely(flag);
 	}
 
@@ -515,7 +515,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 			return;
 		}
 		DestinyUIUtility.UpdateAchieveRedPointState(_1);
-		PlayerContext.GamePlayer._0024KUd(GameFunctionType.GameFunctionType_CharacterStarUp, ChrID);
+		PlayerContext.GamePlayer._0024Uzd(GameFunctionType.GameFunctionType_CharacterStarUp, ChrID);
 		DestinyUIUtility.UpdateStarUpRedPointState(_1);
 		Debug.Log("OnGetRewardAck:" + _1);
 		if (_1 != ChrID)
@@ -523,21 +523,21 @@ public class DesitnyUIAchievementController : UIControllerBase
 			return;
 		}
 		UpdateView();
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(ChrID);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(ChrID);
 		if (staticActor == null)
 		{
 			return;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024Hgd(_1);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024kKd(_1);
 		if (iLBStaticActorProcessingAchievement != null && _1 != null)
 		{
 			showitems.Clear();
 			showitems.AddRange(_1);
 			int num = 405000033;
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
-			if (iLBStaticActorProcessingAchievement._0024agd().Footprint > 0)
+			if (iLBStaticActorProcessingAchievement._0024CKd().Footprint > 0)
 			{
-				showitems.Add(new BagItem(configDataItemInfo.ItemType, num, iLBStaticActorProcessingAchievement._0024agd().Footprint));
+				showitems.Add(new BagItem(configDataItemInfo.ItemType, num, iLBStaticActorProcessingAchievement._0024CKd().Footprint));
 			}
 			ShowRewardUITask.StartUITask(showitems, _1: false, OnShowRewardEnd);
 		}
@@ -557,7 +557,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 			return;
 		}
 		DestinyUIUtility.UpdateAchieveRedPointState(_1);
-		PlayerContext.GamePlayer._0024KUd(GameFunctionType.GameFunctionType_CharacterStarUp, ChrID);
+		PlayerContext.GamePlayer._0024Uzd(GameFunctionType.GameFunctionType_CharacterStarUp, ChrID);
 		DestinyUIUtility.UpdateStarUpRedPointState(_1);
 		Debug.Log("OnGetRewardAllAck:" + _1);
 		if (_1 != ChrID)
@@ -565,7 +565,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 			return;
 		}
 		UpdateView();
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(ChrID);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(ChrID);
 		if (staticActor == null)
 		{
 			return;
@@ -573,10 +573,10 @@ public class DesitnyUIAchievementController : UIControllerBase
 		int num = 0;
 		for (int i = 0; i < _1.Count; i++)
 		{
-			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024Hgd(_1.get_Item(i));
+			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024kKd(_1.get_Item(i));
 			if (iLBStaticActorProcessingAchievement != null)
 			{
-				num += iLBStaticActorProcessingAchievement._0024agd().Footprint;
+				num += iLBStaticActorProcessingAchievement._0024CKd().Footprint;
 			}
 		}
 		if (_1 != null)
@@ -595,7 +595,7 @@ public class DesitnyUIAchievementController : UIControllerBase
 
 	private void OnShowRewardEnd()
 	{
-		if (!PlayerContext.GamePlayer._0024ahD(ChrID)._0024Vgd(out var _))
+		if (!PlayerContext.GamePlayer._0024qmD(ChrID)._0024yKd(out var _))
 		{
 			Debug.LogWarning("can not recycleReward~~ ");
 		}

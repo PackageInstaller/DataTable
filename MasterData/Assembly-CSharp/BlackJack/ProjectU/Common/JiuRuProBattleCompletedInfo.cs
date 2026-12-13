@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class JiuRuProBattleCompletedInfo
 {
 	[CompilerGenerated]
-	private int _0024UjA;
+	private int _0024XjA;
 
 	public List<CharSimpleInfo> CharInfos = new List<CharSimpleInfo>();
 
@@ -15,12 +15,12 @@ public class JiuRuProBattleCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UjA;
+			return _0024XjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UjA = value;
+			_0024XjA = value;
 		}
 	}
 }

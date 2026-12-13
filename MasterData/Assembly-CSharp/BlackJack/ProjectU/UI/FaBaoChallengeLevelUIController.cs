@@ -78,9 +78,9 @@ public class FaBaoChallengeLevelUIController : UIControllerBase
 			return;
 		}
 		m_sceneId = configDataBattleSceneInfo.ID;
-		m_nameText.text = UIUtility.GetComplexChineseNumber(configDataFaBaoChallengeLevelInfo.LevelNumber) + "·" + ConfigDataUtils._0024kGb(configDataBattleSceneInfo.SceneNameStrKey);
-		m_difficultValueText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
-		int num = gamePlayer._0024dND(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
+		m_nameText.text = UIUtility.GetComplexChineseNumber(configDataFaBaoChallengeLevelInfo.LevelNumber) + "·" + ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
+		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
+		int num = gamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
 		bool flag = FaBaoChallengeUtil.IsPerfect(configDataFaBaoChallengeLevelInfo.BattleSceneId);
 		int achieveNum = FaBaoChallengeUtil.GetAchieveNum(configDataFaBaoChallengeLevelInfo.BattleSceneId);
 		int num2 = ((num >= configDataFaBaoChallengeLevelInfo.LevelNumber) ? configDataFaBaoChallengeLevelInfo.EnergySuccess : configDataFaBaoChallengeLevelInfo.FirstEnergySuccess);
@@ -105,9 +105,9 @@ public class FaBaoChallengeLevelUIController : UIControllerBase
 			}
 			Text component = child.transform.Find("TextGroup/Text").GetComponent<Text>();
 			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(configDataBattleSceneInfo.BattleAchievementIds.get_Item(i));
-			component.text = ((configDataBattleAchievementInfo != null) ? ConfigDataUtils._0024kGb(configDataBattleAchievementInfo.DescStrKey) : string.Empty);
+			component.text = ((configDataBattleAchievementInfo != null) ? ConfigDataUtils._0024MGb(configDataBattleAchievementInfo.DescStrKey) : string.Empty);
 		}
-		m_winConditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		for (int j = 0; j < configDataFaBaoChallengeLevelInfo.Monsters.Count; j++)
 		{

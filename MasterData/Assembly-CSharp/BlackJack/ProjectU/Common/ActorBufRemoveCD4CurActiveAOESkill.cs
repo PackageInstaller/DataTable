@@ -10,37 +10,37 @@ public sealed class ActorBufRemoveCD4CurActiveAOESkill : ActorBufDamageStatAfter
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (!base._0024MFC())
+		if (!base._0024jkC())
 		{
 			return false;
 		}
-		if (!this._0024fU())
+		if (!this._0024EU())
 		{
 			return false;
 		}
-		return m_activeSkill._0024cCA();
+		return m_activeSkill._0024ZcA();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		int num = _0024OFC();
-		m_activeSkill._0024CoC(num);
+		int num = _0024lkC();
+		m_activeSkill._0024ZsC(num);
 	}
 
-	private int _0024mr()
+	private int _0024Lr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024Mr()
+	private int _0024mr()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	public int _0024OFC()
+	public int _0024lkC()
 	{
-		return Math.Min(m_count * _0024mr(), _0024Mr());
+		return Math.Min(m_count * _0024Lr(), _0024mr());
 	}
 }

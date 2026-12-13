@@ -171,15 +171,15 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 			Debug.LogError("PVPLobbyMainUICtrl roomInfoList is Null");
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024CTD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024uYD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.LogError("PVPLobby Conf Error");
 			return;
 		}
 		UpdateRoomFilteToggle(_1);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-		m_openTimeText.SetTextSafely(string.Format(StringTableId.StringTableId_ActivityTime.GetString(), iLBOperationalActivityBase._0024FCe().ToString(text), iLBOperationalActivityBase._0024gCe().ToString(text)));
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		m_openTimeText.SetTextSafely(string.Format(StringTableId.StringTableId_ActivityTime.GetString(), iLBOperationalActivityBase._0024RIe().ToString(text), iLBOperationalActivityBase._0024sIe().ToString(text)));
 		m_roomInfoList = _1;
 		m_scrollView.totalCount = m_roomInfoList.Count;
 		m_scrollView.RefillCells();

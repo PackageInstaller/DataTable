@@ -77,7 +77,7 @@ public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEvent
 		int structParam2 = obj.GetStructParam<int>("towerid");
 		int structParam3 = obj.GetStructParam<int>("eventid");
 		ConfigDataClimbTowerTreasureCardStoreEventInfo configDataClimbTowerTreasureCardStoreEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardStoreEventInfo(structParam);
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(structParam2) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(structParam2) : null);
 		ClimbTowerEventInfo currEventInfo = climbTowerGame.GetCurrEventInfo();
 		m_treasureItemIds.Clear();
 		if (climbTowerGame == null || configDataClimbTowerTreasureCardStoreEventInfo == null || currEventInfo == null)
@@ -106,7 +106,7 @@ public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEvent
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int _2 = 0;
-			if (!projectUPlayerContext.GamePlayer._0024uID(structParam, structParam2, _1, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024koD(structParam, structParam2, _1, out _2))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 				Debug.Log($"buyTreasureFail {structParam},{structParam2},{_1},{_2}");

@@ -14,7 +14,7 @@ public static class BattlePoZhanHelper
 		{
 			return;
 		}
-		List<ActorBufBase> list = _1.BattleActorInfo.BattleActor._0024uBC();
+		List<ActorBufBase> list = _1.BattleActorInfo.BattleActor._0024PgC();
 		if (list == null)
 		{
 			Debug.LogError("bufList==null");
@@ -34,7 +34,7 @@ public static class BattlePoZhanHelper
 		if (_1 != null)
 		{
 			bool flag = false;
-			flag = _1._0024Ul(FightLogicFlag.FightLogicFlag_AlwaysShowPoZhan) || (_1 != null && _1._0024bl()._0024EbC() == _1.ActorId);
+			flag = _1._0024Ul(FightLogicFlag.FightLogicFlag_AlwaysShowPoZhan) || (_1 != null && _1._0024bl()._0024AFC() == _1.ActorId);
 			_1.ShowOrHideBuffEffect(_1._0024WK(), flag);
 		}
 	}

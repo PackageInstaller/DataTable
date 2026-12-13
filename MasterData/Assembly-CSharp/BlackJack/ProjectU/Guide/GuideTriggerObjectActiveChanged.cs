@@ -13,13 +13,13 @@ public class GuideTriggerObjectActiveChanged : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024NNb<string, bool>(EventID.GuideObjectActiveChanged, OnGuideObjectActiveChanged);
+		Singleton<EventManager>.Instance._0024rNb<string, bool>(EventID.GuideObjectActiveChanged, OnGuideObjectActiveChanged);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024qNb<string, bool>(EventID.GuideObjectActiveChanged, OnGuideObjectActiveChanged);
+		Singleton<EventManager>.Instance._0024TNb<string, bool>(EventID.GuideObjectActiveChanged, OnGuideObjectActiveChanged);
 	}
 
 	private void OnGuideObjectActiveChanged(string _1, bool _1)

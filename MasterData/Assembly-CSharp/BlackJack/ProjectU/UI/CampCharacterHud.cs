@@ -381,7 +381,7 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 				return;
 			}
 			m_CurShowHudObj = m_imgFood;
-			if (GameStaticVar.gamePlayer._0024Wod() == null || GameStaticVar.gamePlayer._0024Wod().AppointInfoId == 0)
+			if (GameStaticVar.gamePlayer._0024Atd() == null || GameStaticVar.gamePlayer._0024Atd().AppointInfoId == 0)
 			{
 				component.SetToUIStateExtra("HintGroup");
 				return;
@@ -394,7 +394,7 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 			{
 				m_foodItemImage.sprite = AssetUtility.GetSprite();
 			}
-			bool flag = GameStaticVar.gamePlayer._0024Wod().State == AppointState.Complete && _2 < 1f;
+			bool flag = GameStaticVar.gamePlayer._0024Atd().State == AppointState.Complete && _2 < 1f;
 			component.SetToUIStateExtra(flag ? "Full" : "WaitGroup");
 		}
 	}
@@ -505,11 +505,11 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		}
 		if (_1 == null)
 		{
-			m_txtChatPopMsg.text = ConfigDataUtils._0024kGb(configDataDialogueInfo.WordsStrKey);
+			m_txtChatPopMsg.text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024kGb(configDataDialogueInfo.WordsStrKey);
+			string text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
 			foreach (KeyValuePair<string, string> item in _1)
 			{
 				text = text.Replace(item.Key, item.Value);

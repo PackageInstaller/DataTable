@@ -115,7 +115,7 @@ public class NewFuncTipUITask : UITask
 			actionOnEnd();
 		}
 		Pause();
-		Singleton<EventManager>.Instance._0024sNb(EventID.FuncOpenShowEnd, m_gameFuncType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.FuncOpenShowEnd, m_gameFuncType);
 	}
 
 	protected override void UpdateView()

@@ -13,7 +13,7 @@ public class FlopGameChgItemRarityAction : FlopGameCommonAction
 			End();
 			return;
 		}
-		Singleton<EventManager>.Instance._0024tNb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, classParam.ToItemList);
+		Singleton<EventManager>.Instance._0024WNb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, classParam.ToItemList);
 		End();
 	}
 }

@@ -182,7 +182,7 @@ public class SBSectMechanismOrganLevelUpResultUIController : UIControllerBase
 			m_propRoot.SetActiveSafely(_1: true);
 			ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = ((characterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(characterInfo.PropertiesTemplateGroupIds.get_Item(0)) : null);
 			ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate2 = ((characterInfo2 != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(characterInfo2.PropertiesTemplateGroupIds.get_Item(0)) : null);
-			int num = GameStaticVar.gamePlayer._0024kXD(configDataSelfBuildSectOrganLevelInfo.OrganId);
+			int num = GameStaticVar.gamePlayer._0024ide(configDataSelfBuildSectOrganLevelInfo.OrganId);
 			m_hpPropCtrl.UpdateItem(configDataCharPropertiesTemplate, configDataCharPropertiesTemplate2, PropertiesId.PropertiesId_HpBaseMax);
 			m_countPropCtrl.UpdateItem(num, num);
 			m_dfPropCtrl.UpdateItem(configDataCharPropertiesTemplate, configDataCharPropertiesTemplate2, PropertiesId.PropertiesId_PhysicDefendBase);
@@ -202,10 +202,10 @@ public class SBSectMechanismOrganLevelUpResultUIController : UIControllerBase
 			m_featureRoot.SetActiveSafely(_1: true);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo2.Feature);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo.Feature);
-			m_preFeatureNameText.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey);
-			m_curFeatureNameText.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo2.NameStrKey);
+			m_preFeatureNameText.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
+			m_curFeatureNameText.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo2.NameStrKey);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo3 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo.Feature);
-			m_featureDescText.SetContentText(ConfigDataUtils._0024kGb(configDataPassiveSkillInfo3.DescStrKey));
+			m_featureDescText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo3.DescStrKey));
 		}
 	}
 

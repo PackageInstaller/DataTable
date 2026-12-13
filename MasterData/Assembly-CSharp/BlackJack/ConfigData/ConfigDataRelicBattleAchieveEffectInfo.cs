@@ -77,7 +77,7 @@ public sealed class ConfigDataRelicBattleAchieveEffectInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataRelicBattleAchieveEffectInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRelicBattleAchieveEffectInfo()

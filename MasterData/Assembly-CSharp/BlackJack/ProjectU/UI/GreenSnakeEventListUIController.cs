@@ -92,7 +92,7 @@ public sealed class GreenSnakeEventListUIController : UIControllerBase
 			m_borderImage.SetActiveSafely(_1: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_sweepItemId);
 			m_sweepIconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_sweepTextNum.text = m_playerContext.GamePlayer._0024MOd(m_sweepItemId, configDataItemInfo.ItemType).ToString();
+			m_sweepTextNum.text = m_playerContext.GamePlayer._0024Qtd(m_sweepItemId, configDataItemInfo.ItemType).ToString();
 		}
 		else
 		{

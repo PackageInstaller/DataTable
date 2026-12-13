@@ -23,7 +23,7 @@ public class ColorWeaknessComp : MonoBehaviour
 	{
 		GetSprite();
 		m_eventManager = Singleton<EventManager>.Instance;
-		m_eventManager._0024MNb(EventID.ColorWeakness_Change, OnWeakModeChange);
+		m_eventManager._0024qNb(EventID.ColorWeakness_Change, OnWeakModeChange);
 	}
 
 	private void OnEnable()
@@ -38,7 +38,7 @@ public class ColorWeaknessComp : MonoBehaviour
 	{
 		if (m_eventManager != null)
 		{
-			m_eventManager._0024pNb(EventID.ColorWeakness_Change, OnWeakModeChange);
+			m_eventManager._0024SNb(EventID.ColorWeakness_Change, OnWeakModeChange);
 		}
 	}
 

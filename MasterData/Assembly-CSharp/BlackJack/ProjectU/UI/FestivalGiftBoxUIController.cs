@@ -71,19 +71,19 @@ public class FestivalGiftBoxUIController : UIControllerBase
 	{
 		m_giftCfg = _1;
 		m_discountText.text = _1.Discount.ToString();
-		m_titleText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_giftImage.sprite = AssetUtility.GetSprite(_1.BigAdvertisingImage);
-		int num = GameStaticVar.gamePlayer._0024TTD(_1.ID)?.BoughtNum ?? 0;
+		int num = GameStaticVar.gamePlayer._0024lzD(_1.ID)?.BoughtNum ?? 0;
 		int count = _1.Count;
 		m_remainBuyTimeText.text = $"（{num}/{count}）";
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_BuyLimit);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
 		m_buyLimitText.text = string.Format(format, count);
 		string text = ((num >= count) ? "SoldOut" : "Normal");
 		m_state.SetToUIStateExtra(text);
 		UpdatePrice(_1);
-		DateTime dateTime = ((_1.ShowEndDateTime == DateTime.MaxValue) ? _1._0024gCe() : _1.ShowEndDateTime);
-		string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024Jpd()).TotalDays);
+		DateTime dateTime = ((_1.ShowEndDateTime == DateTime.MaxValue) ? _1._0024sIe() : _1.ShowEndDateTime);
+		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024NTd()).TotalDays);
 		m_remainDayText.text = num2 + text2;
 	}
 

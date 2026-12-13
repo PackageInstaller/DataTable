@@ -371,7 +371,7 @@ public class ResourceManager : ITickable
 	{
 		Debug.Log("ResourceManager.Initlize start");
 		State = RMState.Inited;
-		m_disableAssetBundle = false;
+		m_disableAssetBundle = _1.DisableAssetBundle;
 		m_skipStreamingAssetsFileProcessing = m_disableAssetBundle && _1.SkipStreamingAssetsFileProcessing;
 		m_disableAssetBundleDownload = m_disableAssetBundle || _1.DisableAssetBundleDownload;
 		m_skipAssetBundlePreUpdateing = m_disableAssetBundle || m_disableAssetBundleDownload || _1.SkipAssetBundlePreUpdateing;
@@ -795,7 +795,7 @@ public class ResourceManager : ITickable
 
 	protected void TickVersionUpdate()
 	{
-		if (!m_enableCheckVersionUpdateInRuning || Singleton<ProjectUGameStateMachine>.Instance._0024dOb() == ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY)
+		if (!m_enableCheckVersionUpdateInRuning || Singleton<ProjectUGameStateMachine>.Instance._0024GOb() == ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY)
 		{
 			return;
 		}

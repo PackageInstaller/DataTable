@@ -100,14 +100,14 @@ public class BattleCardSpellInfoUI : BattleCardDetailInfoUIBase
 	{
 		m_selfIsRight = true;
 		m_leftRightUiState.SetToUIStateExtra(m_selfIsRight ? "Right" : "Left", true);
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(_1);
-		m_nameText.text = battleActorSouShenMonsterRefiner._0024bHA().SpellEffectName;
-		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024bHA().SpellEffectDesc;
-		m_manaCostText.text = battleActorSouShenMonsterRefiner._0024BHA().ToString();
-		bool flag = BattleCardGameHelper.GetPlayerRefiner()._0024bHA().SpellEffects.IsNullOrEmpty();
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
+		m_nameText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectName;
+		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectDesc;
+		m_manaCostText.text = battleActorSouShenMonsterRefiner._0024YhA().ToString();
+		bool flag = BattleCardGameHelper.GetPlayerRefiner()._0024yhA().SpellEffects.IsNullOrEmpty();
 		m_manaCostText.SetActiveSafely(!flag);
 		m_skillNameText.text = StringTableId.StringTableId_SouShenSkillTitle.GetString();
-		m_cardIcon.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024bHA().SepllIcon);
+		m_cardIcon.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024yhA().SepllIcon);
 		SouShenUIUtility.ShowRefinerSkillDescByInfoTool(_1, m_durationValue, m_CategoryValue, m_skillRangeValue, m_AttackRangeValue, m_durationRoot, m_CategoryRoot, m_skillRangeRoot, m_AttackRangeRoot);
 		m_skillDesScrollView.ScrollToTop();
 		m_passiveTag.SetActiveSafely(flag);

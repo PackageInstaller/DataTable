@@ -38,26 +38,26 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		{
 			return false;
 		}
-		IGamePlayerCompOwner gamePlayerCompOwner = _0024kPB();
-		m_dcBase = gamePlayerCompOwner._0024uLd();
-		m_compBasicCtxBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compDataStatisticsBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
-		m_compBagBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compGuildBase = _0024kPB()._0024ikD<IGamePlayerCompGuildBase>("Guild");
-		m_operateLog = gamePlayerCompOwner._0024jkD().GetOperateLog();
+		IGamePlayerCompOwner gamePlayerCompOwner = _0024fQB();
+		m_dcBase = gamePlayerCompOwner._0024xqd();
+		m_compBasicCtxBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compDataStatisticsBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
+		m_compBagBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compGuildBase = _0024fQB()._0024ypD<IGamePlayerCompGuildBase>("Guild");
+		m_operateLog = gamePlayerCompOwner._0024zpD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024gFd(this);
+		m_compBattleBase._0024Ikd(this);
 		return true;
 	}
 
@@ -66,19 +66,19 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return "GuildBattle";
 	}
 
-	public int _0024yvD()
+	public int _0024PAe()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleDeployBattleSceneId);
 	}
 
-	public bool _0024YvD(GuildBattleSetDefFormationInfo _1, out int _1)
+	public bool _0024qAe(GuildBattleSetDefFormationInfo _1, out int _1)
 	{
 		if (_1 == null)
 		{
 			_1 = 8127;
 			return false;
 		}
-		if (!_0024cxB(_1.Actors, out _1))
+		if (!_0024cyB(_1.Actors, out _1))
 		{
 			return false;
 		}
@@ -86,24 +86,7 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return true;
 	}
 
-	public bool _0024zvD(GuildBattleAttackBattleInfo _1, out int _1)
-	{
-		_1 = 0;
-		if (_1 == null)
-		{
-			_1 = 8134;
-			return false;
-		}
-		return true;
-	}
-
-	public void _0024ZvD(int _1, GuildBattleAttackBattleInfo _1)
-	{
-		m_dcBase._0024nTe(_1);
-		m_compBattleBase._0024Hfd(BattleType.BattleType_GuildBattleAttack, _1, -1, 1);
-	}
-
-	public bool _0024aVD(GuildBattleAttackBattleInfo _1, out int _1)
+	public bool _0024QAe(GuildBattleAttackBattleInfo _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == null)
@@ -114,17 +97,34 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return true;
 	}
 
-	public void _0024AVD(int _1, GuildBattleAttackBattleInfo _1)
+	public void _0024rAe(int _1, GuildBattleAttackBattleInfo _1)
 	{
-		m_dcBase._0024nTe(_1);
+		m_dcBase._0024haE(_1);
+		m_compBattleBase._0024JJd(BattleType.BattleType_GuildBattleAttack, _1, -1, 1);
+	}
+
+	public bool _0024RAe(GuildBattleAttackBattleInfo _1, out int _1)
+	{
+		_1 = 0;
+		if (_1 == null)
+		{
+			_1 = 8134;
+			return false;
+		}
+		return true;
+	}
+
+	public void _0024sAe(int _1, GuildBattleAttackBattleInfo _1)
+	{
+		m_dcBase._0024haE(_1);
 		BattleType battleType = BattleType.BattleType_GuildBattleAttack;
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_GuildBattleDeployBattleSceneId;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
 		m_operateLog.OutputFightOperateLog(configDataConfigableConstInt, battleType, BattleControlType.BattleControlType_Manual, BattleResult.Start);
-		m_compBattleBase._0024Hfd(battleType, _1.AttackIndexInfo.AttackIdx, _1, 0, configDataConfigableConstInt);
+		m_compBattleBase._0024JJd(battleType, _1.AttackIndexInfo.AttackIdx, _1, 0, configDataConfigableConstInt);
 	}
 
-	public void _0024bVD(ulong _1, bool _1, List<int> _1, int _1)
+	public void _0024SAe(ulong _1, bool _1, List<int> _1, int _1)
 	{
 		if (!_1)
 		{
@@ -134,19 +134,19 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		{
 			foreach (int item in _1)
 			{
-				m_compBattleBase._0024Ufd(item);
+				m_compBattleBase._0024WJd(item);
 			}
 		}
-		m_dcBase._0024RTe(_1);
-		_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new EnumableGameEvent(GameEventIdDefine.GuildBattleAttackVictory));
+		m_dcBase._0024LaE(_1);
+		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new EnumableGameEvent(GameEventIdDefine.GuildBattleAttackVictory));
 	}
 
-	public GuildBattleAttackBattleInfo _0024BVD()
+	public GuildBattleAttackBattleInfo _0024tAe()
 	{
-		return m_dcBase._0024NTe();
+		return m_dcBase._0024HaE();
 	}
 
-	public bool _0024cVD(GuildBattlePVEBattleInfo _1, out int _1)
+	public bool _0024TAe(GuildBattlePVEBattleInfo _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == null || _1.ActorDetailInfos == null)
@@ -154,7 +154,7 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 			_1 = 8153;
 			return false;
 		}
-		int num = _0024gVD(_1.LevelGroupId);
+		int num = _0024XAe(_1.LevelGroupId);
 		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(num);
 		if (configDataGuildBattlePveLevelInfo == null)
 		{
@@ -174,11 +174,11 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return true;
 	}
 
-	public void _0024CVD(int _1, GuildBattlePVEBattleInfo _1)
+	public void _0024uAe(int _1, GuildBattlePVEBattleInfo _1)
 	{
 		BattleType battleType = ((_1.LibraryId == 2) ? BattleType.BattleType_GuildBattlePveHero : BattleType.BattleType_GuildBattlePveMonster);
 		int battleSceneID = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(_1.LevelId).BattleSceneID;
-		m_compBattleBase._0024Hfd(battleType, _1.LibraryId, _1, _1.LevelGroupId, _1.LevelId, battleSceneID);
+		m_compBattleBase._0024JJd(battleType, _1.LibraryId, _1, _1.LevelGroupId, _1.LevelId, battleSceneID);
 		if (battleType == BattleType.BattleType_GuildBattlePveHero)
 		{
 			ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(_1.LevelId);
@@ -199,41 +199,41 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 				}
 			}
 		}
-		m_dcBase._0024OTe(_1);
+		m_dcBase._0024IaE(_1);
 		m_operateLog.OutputFightOperateLog(_1.LevelId, battleType, BattleControlType.BattleControlType_Manual, BattleResult.Start);
 	}
 
-	public void _0024dVD(bool _1, int _1, int _1, List<int> _1)
+	public void _0024UAe(bool _1, int _1, int _1, List<int> _1)
 	{
 		if (_1)
 		{
-			m_dcBase._0024RTe(_1);
+			m_dcBase._0024LaE(_1);
 			if (_1 > 0)
 			{
-				m_dcBase._0024tTe(_1, _1);
+				m_dcBase._0024naE(_1, _1);
 			}
-			_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new EnumableGameEvent(GameEventIdDefine.GuildBattlePVEVictory, (int)m_compBattleBase._0024gfd()));
+			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new EnumableGameEvent(GameEventIdDefine.GuildBattlePVEVictory, (int)m_compBattleBase._0024iJd()));
 		}
 	}
 
-	public GuildBattlePVEBattleInfo _0024DVD()
+	public GuildBattlePVEBattleInfo _0024vAe()
 	{
-		return m_dcBase._0024pTe();
+		return m_dcBase._0024jaE();
 	}
 
-	public void _0024eVD(GuildBattleSetDefFormationInfo _1)
+	public void _0024VAe(GuildBattleSetDefFormationInfo _1)
 	{
-		m_dcBase._0024qTe(_1);
+		m_dcBase._0024kaE(_1);
 	}
 
-	public GuildBattleSetDefFormationInfo _0024EVD()
+	public GuildBattleSetDefFormationInfo _0024wAe()
 	{
-		return m_dcBase._0024QTe();
+		return m_dcBase._0024KaE();
 	}
 
-	public int _0024fVD()
+	public int _0024WAe()
 	{
-		int[] array = m_compBattleBase._0024hfd();
+		int[] array = m_compBattleBase._0024jJd();
 		if (array == null || array.Length < 3)
 		{
 			return -1;
@@ -241,9 +241,9 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return array[2];
 	}
 
-	public int _0024FVD()
+	public int _0024xAe()
 	{
-		int[] array = m_compBattleBase._0024hfd();
+		int[] array = m_compBattleBase._0024jJd();
 		if (array == null || array.Length < 2)
 		{
 			return -1;
@@ -251,33 +251,33 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return array[1];
 	}
 
-	public void _0024GVD()
+	public void _0024yAe()
 	{
-		m_compEventPipeBase._0024AnD(new EnumableGameEvent(GameEventIdDefine.GuildBattleUseTeam));
+		m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.GuildBattleUseTeam));
 	}
 
-	public bool _0024hVD(int _1, out int _1, out int _1, out int _1)
+	public bool _0024YAe(int _1, out int _1, out int _1, out int _1)
 	{
 		_1 = 0;
-		_1 = _0024gVD(_1);
+		_1 = _0024XAe(_1);
 		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(_1);
 		if (configDataGuildBattlePveLevelInfo == null)
 		{
 			_1 = -111;
 			return false;
 		}
-		if (!m_dcBase._0024sTe(_1))
+		if (!m_dcBase._0024maE(_1))
 		{
 			_1 = 8166;
 			return false;
 		}
-		if (configDataGuildBattlePveLevelInfo.SweepCoin > m_dcBase._0024rTe())
+		if (configDataGuildBattlePveLevelInfo.SweepCoin > m_dcBase._0024laE())
 		{
 			_1 = 8167;
 			return false;
 		}
 		_1 = configDataGuildBattlePveLevelInfo.SuccessScore;
-		foreach (int item in m_dcBase._0024STe(_1))
+		foreach (int item in m_dcBase._0024MaE(_1))
 		{
 			ConfigDataGuildBattlePveAchieveInfo configDataGuildBattlePveAchieveInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveAchieveInfo(item);
 			if (configDataGuildBattlePveAchieveInfo != null)
@@ -289,41 +289,41 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return true;
 	}
 
-	public virtual void _0024OSd()
+	public virtual void _0024txd()
 	{
-		_0024KPB("GuildBattle cancel battle!");
-		switch (m_compBattleBase._0024gfd())
+		_0024FQB("GuildBattle cancel battle!");
+		switch (m_compBattleBase._0024iJd())
 		{
 		case BattleType.BattleType_GuildBattleAttack:
 		{
-			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = _0024BVD();
-			if (guildBattleAttackBattleInfo != null && _0024fVD() == 0)
+			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = _0024tAe();
+			if (guildBattleAttackBattleInfo != null && _0024WAe() == 0)
 			{
-				_0024bVD(guildBattleAttackBattleInfo.TargetGuildId, _1: false, null, 0);
+				_0024SAe(guildBattleAttackBattleInfo.TargetGuildId, _1: false, null, 0);
 			}
 			break;
 		}
 		case BattleType.BattleType_GuildBattlePveMonster:
 		case BattleType.BattleType_GuildBattlePveHero:
 		{
-			GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024DVD();
+			GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024vAe();
 			if (guildBattlePVEBattleInfo != null)
 			{
-				_0024dVD(_1: false, 0, guildBattlePVEBattleInfo.LevelId, null);
+				_0024UAe(_1: false, 0, guildBattlePVEBattleInfo.LevelId, null);
 			}
 			break;
 		}
 		}
 	}
 
-	public int _0024gVD(int _1)
+	public int _0024XAe(int _1)
 	{
 		ConfigDataGuildBattlePveLevelGroupInfo configDataGuildBattlePveLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelGroupInfo(_1);
 		if (configDataGuildBattlePveLevelGroupInfo == null)
 		{
 			return -1;
 		}
-		int num = m_compBasicCtxBase._0024VdD();
+		int num = m_compBasicCtxBase._0024uiD();
 		int result = 0;
 		foreach (Level2ID level in configDataGuildBattlePveLevelGroupInfo.LevelList)
 		{
@@ -336,24 +336,24 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return result;
 	}
 
-	protected void _0024bxB()
+	protected void _0024byB()
 	{
-		m_dcBase._0024oTe();
+		m_dcBase._0024iaE();
 	}
 
-	protected void _0024BxB()
+	protected void _0024ByB()
 	{
-		m_dcBase._0024PTe();
+		m_dcBase._0024JaE();
 	}
 
-	private bool _0024cxB(List<GuildBattleSetDefFormationActorInfo> _1, out int _1)
+	private bool _0024cyB(List<GuildBattleSetDefFormationActorInfo> _1, out int _1)
 	{
 		if (_1.Count != ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationTotalCharCountPerFormation))
 		{
 			_1 = 8129;
 			return false;
 		}
-		int num = _0024yvD();
+		int num = _0024PAe();
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(num);
 		if (configDataBattleSceneInfo == null)
 		{
@@ -363,7 +363,7 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		HashSet<int> hashSet = new HashSet<int>();
 		foreach (GuildBattleSetDefFormationActorInfo item in _1)
 		{
-			IStaticActor staticActor = m_compCharacterBase._0024ahD(item.CharacterId);
+			IStaticActor staticActor = m_compCharacterBase._0024qmD(item.CharacterId);
 			if (staticActor == null)
 			{
 				_1 = 3200;
@@ -389,7 +389,7 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return true;
 	}
 
-	private IEnumerable<BattleType> _0024Cae()
+	private IEnumerable<BattleType> _0024ZFe()
 	{
 		return new List<BattleType>
 		{
@@ -399,40 +399,40 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		};
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024nFd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Cae
-		return this._0024Cae();
+		//ILSpy generated this explicit interface implementation from .override directive in $ZFe
+		return this._0024ZFe();
 	}
 
-	private bool _0024dae(BattleType _1, out int _1)
+	private bool _0024age(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $dae
-		return this._0024dae(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $age
+		return this._0024age(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024Dae(BattleType _1)
+	private IEnumerable<int> _0024Age(BattleType _1)
 	{
 		if (_1 == BattleType.BattleType_GuildBattleAttack || _1 == BattleType.BattleType_GuildBattlePveHero || _1 == BattleType.BattleType_GuildBattlePveMonster)
 		{
-			return m_compGuildBase._0024ISd();
+			return m_compGuildBase._0024nxd();
 		}
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Dae
-		return this._0024Dae(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Age
+		return this._0024Age(_1);
 	}
 
-	private BattleBase _0024eae(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024bge(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		if (_1 == BattleType.BattleType_GuildBattleAttack || _1 == BattleType.BattleType_GuildBattlePveHero)
 		{
@@ -441,87 +441,87 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		return new Battle4SinglePlayer(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $eae
-		return this._0024eae(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $bge
+		return this._0024bge(_1, _1);
 	}
 
-	private void _0024Eae(BattleType _1)
+	private void _0024Bge(BattleType _1)
 	{
 		if (_1 == BattleType.BattleType_GuildBattleAttack || _1 == BattleType.BattleType_GuildBattlePveHero || _1 == BattleType.BattleType_GuildBattlePveMonster)
 		{
-			_0024OSd();
+			_0024txd();
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Eae
-		this._0024Eae(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Bge
+		this._0024Bge(_1);
 	}
 
-	private void _0024fae(BattleType _1, out int _1)
+	private void _0024cge(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fae
-		this._0024fae(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $cge
+		this._0024cge(_1, out _1);
 	}
 
-	private BattleCamp _0024Fae(BattleType _1)
+	private BattleCamp _0024Cge(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Fae
-		return this._0024Fae(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Cge
+		return this._0024Cge(_1);
 	}
 
-	private bool _0024gae(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $gae
-		return this._0024gae(_1);
-	}
-
-	private bool _0024Gae(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Gae
-		return this._0024Gae(_1, _1, out _1);
-	}
-
-	public bool _0024uEd(BattleType _1)
+	private bool _0024dge(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $dge
+		return this._0024dge(_1);
+	}
+
+	private bool _0024Dge(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024hae(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Dge
+		return this._0024Dge(_1, _1, out _1);
+	}
+
+	public bool _0024wjd(BattleType _1)
+	{
+		return false;
+	}
+
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024ege(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 		if (_1 != BattleType.BattleType_GuildBattleAttack)
 		{
 			return;
 		}
-		GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = _0024BVD();
+		GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = _0024tAe();
 		if (guildBattleAttackBattleInfo == null || guildBattleAttackBattleInfo.AttackIndexInfo == null)
 		{
 			return;
@@ -536,22 +536,22 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 			}
 		}
 		string text = guildBattleAttackBattleInfo.AttackIndexInfo.AttackCrystalLostHpPercentList.ToString(',');
-		_0024lPB("GetHpInheritInfoActorIdDic AttackCrystalLostHpPercentList:{0}", text);
+		_0024gQB("GetHpInheritInfoActorIdDic AttackCrystalLostHpPercentList:{0}", text);
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hae
-		this._0024hae(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ege
+		this._0024ege(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024Hae(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024Ege(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 		if (_1 != BattleType.BattleType_GuildBattlePveHero)
 		{
 			return;
 		}
-		GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024DVD();
+		GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024vAe();
 		if (guildBattlePVEBattleInfo == null)
 		{
 			return;
@@ -566,29 +566,29 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Hae
-		this._0024Hae(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ege
+		this._0024Ege(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024iae(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024fge(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $iae
-		this._0024iae(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $fge
+		this._0024fge(_1, _1, ref _1, ref _1);
 	}
 
-	private void _0024Iae(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024Fge(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
 		if (_1 != BattleType.BattleType_GuildBattlePveHero)
 		{
 			return;
 		}
-		GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024DVD();
+		GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024vAe();
 		if (guildBattlePVEBattleInfo != null)
 		{
 			ConfigDataGuildBattlePveHeroInfo configDataGuildBattlePveHeroInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveHeroInfo(guildBattlePVEBattleInfo.HeroInfoId);
@@ -599,25 +599,25 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Iae
-		this._0024Iae(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Fge
+		this._0024Fge(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024jae(BattleType _1)
+	private IEnumerable<int> _0024gge(BattleType _1)
 	{
 		switch (_1)
 		{
 		case BattleType.BattleType_GuildBattleAttack:
 		{
 			List<int> list2 = new List<int>();
-			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = _0024BVD();
+			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = _0024tAe();
 			if (guildBattleAttackBattleInfo != null)
 			{
 				if (guildBattleAttackBattleInfo.FormationInfo != null && guildBattleAttackBattleInfo.FormationInfo.SimpleInfo != null)
 				{
-					list2.AddRange(GuildBattleHelper._0024sIb(guildBattleAttackBattleInfo.FormationInfo.SimpleInfo.CharacterIds));
+					list2.AddRange(GuildBattleHelper._0024UIb(guildBattleAttackBattleInfo.FormationInfo.SimpleInfo.CharacterIds));
 				}
 				list2.AddRange(guildBattleAttackBattleInfo.TalentTriggers);
 			}
@@ -627,7 +627,7 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		case BattleType.BattleType_GuildBattlePveHero:
 		{
 			List<int> list = new List<int>();
-			GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024DVD();
+			GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = _0024vAe();
 			if (guildBattlePVEBattleInfo != null)
 			{
 				list.AddRange(guildBattlePVEBattleInfo.TalentTriggers);
@@ -639,9 +639,9 @@ public class GamePlayerCompGuildBattleBase : GamePlayerCompBase, IGamePlayerComp
 		}
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jae
-		return this._0024jae(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gge
+		return this._0024gge(_1);
 	}
 }

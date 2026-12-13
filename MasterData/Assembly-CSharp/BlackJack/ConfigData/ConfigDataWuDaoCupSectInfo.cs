@@ -146,7 +146,7 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -161,7 +161,7 @@ public sealed class ConfigDataWuDaoCupSectInfo : IMessage<ConfigDataWuDaoCupSect
 		}
 	}
 
-	public string BannedDesc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string BannedDesc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public void AddLevelInfo(ConfigDataWuDaoCupLevelInfo _1)
 	{

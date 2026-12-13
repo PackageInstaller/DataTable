@@ -72,8 +72,8 @@ public sealed class LevelEnterUIController : UIControllerBase
 			text = text.Replace("\\n", "\n");
 		}
 		m_descText.text = text;
-		m_difficultValueText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
-		m_winConditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
+		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_energyValueText.text = _1.m_energyCost.ToString();
 	}
 

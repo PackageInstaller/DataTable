@@ -39,7 +39,7 @@ public class PeakArenaGradeUpUIController : UIControllerBase
 		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1);
 		if (configDataPeakArenaDanInfo != null)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CongratulationPeakArenaGradeUp);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CongratulationPeakArenaGradeUp);
 			m_remindText.text = string.Format(format, configDataPeakArenaDanInfo.Name);
 			m_remindText.enabled = true;
 			m_starStateCtrl.SetActiveSafely(_1: true);

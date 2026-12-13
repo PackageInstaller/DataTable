@@ -704,7 +704,7 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 		if (ArenaKnockoutsHelper.CheckArenaRoundFinish(8))
 		{
 			Debug.Log($"当前赛季淘汰赛已结束");
-			m_sessionInfoTipsTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
+			m_sessionInfoTipsTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
 			return;
 		}
 		int currentPlayOffRound = ArenaKnockoutsHelper.GetCurrentPlayOffRound();
@@ -716,17 +716,17 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 			if (!ArenaKnockoutsHelper.GetRoundStartTime(m_seasonId, nextNotFinishRound, out var ))
 			{
 				Debug.LogError($"无法获取轮次开始时间 赛季id： {m_seasonId.ToString()}  轮次： {nextNotFinishRound.ToString()}");
-				m_sessionInfoTipsTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
+				m_sessionInfoTipsTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffMatchEnd);
 				return;
 			}
 			Debug.Log($"当前赛季淘汰赛未结束  下轮未开始 赛季id： {m_seasonId.ToString()}  下个轮次： {nextNotFinishRound.ToString()}");
-			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOffSchedule), roundTextByIndex, .Month.ToString(), .Day.ToString(), .ToString("HH:mm"));
+			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffSchedule), roundTextByIndex, .Month.ToString(), .Day.ToString(), .ToString("HH:mm"));
 		}
 		else
 		{
 			Debug.Log($"当前赛季淘汰赛未结束  某轮进行中 赛季id： {m_seasonId.ToString()}  轮次： {currentPlayOffRound.ToString()}");
 			string roundTextByIndex2 = ArenaKnockoutsHelper.GetRoundTextByIndex(currentPlayOffRound);
-			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOffOnSchedule), roundTextByIndex2);
+			m_sessionInfoTipsTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffOnSchedule), roundTextByIndex2);
 		}
 	}
 
@@ -737,8 +737,8 @@ public class ArenaKnockoutsSituationMainUIController : UIControllerBase
 			m_filterBtnGroupTxt.text = m_filterfinalText;
 			return;
 		}
-		ConfigDataUtils._0024KGb(StringTableId.StringTableId_StringTable_DivideGroup);
-		string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StringTable_DivideGroup), ArenaKnockoutsHelper.GetGroupTxt(m_currentGroupType));
+		ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_DivideGroup);
+		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_DivideGroup), ArenaKnockoutsHelper.GetGroupTxt(m_currentGroupType));
 		m_filterBtnGroupTxt.text = text;
 	}
 

@@ -79,10 +79,10 @@ public class PVPBattleReportItemUIController : UIControllerBase
 	public void RefreshUI(ulong _1, PlayerSimpleInfo _1, PlayerSimpleInfo _1, long _1, string _1)
 	{
 		DateTime dateTime = new DateTime(_1);
-		m_dateTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		m_dateTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeTxt.text = $"{dateTime.Hour:D2}:{dateTime.Minute:D2}";
 		m_IDTxt.SetTextSafely(_1.ToString());
-		if (_1.UserId == GameStaticVar.gamePlayer._0024PeD())
+		if (_1.UserId == GameStaticVar.gamePlayer._0024ojD())
 		{
 			PlayerSimpleInfo playerSimpleInfo = _1;
 			_1 = _1;

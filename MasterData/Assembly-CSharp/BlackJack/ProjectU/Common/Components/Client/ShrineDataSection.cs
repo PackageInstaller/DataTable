@@ -9,7 +9,7 @@ public class ShrineDataSection : ShrineDataSectionBase, IClientDataSection, IDat
 	public void InitFromPB(object _1)
 	{
 		ShrineDataSectionNtf shrineDataSectionNtf = _1 as ShrineDataSectionNtf;
-		_0024jcb((ushort)shrineDataSectionNtf.Version, (ushort)shrineDataSectionNtf.Version);
+		_0024Kcb((ushort)shrineDataSectionNtf.Version, (ushort)shrineDataSectionNtf.Version);
 		ClearInitedData();
 		m_lastTributePeriod = shrineDataSectionNtf.LastTributePeriod;
 		m_startTime = new DateTime(shrineDataSectionNtf.StartDateTime);

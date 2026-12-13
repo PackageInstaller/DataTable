@@ -12,16 +12,16 @@ public class ActorBufHealSpecialActorByHurtBase : ActorBufHealBySpecialActor
 	{
 	}
 
-	protected override int _0024ihC()
+	protected override int _0024ELC()
 	{
 		int num = 0;
 		List<AttackInfo> list = new List<AttackInfo>();
-		FightCtx fightCtx = m_owner._0024OBC();
+		FightCtx fightCtx = m_owner._0024kgC();
 		list.AddRange(fightCtx.ActiveSkillAttackInfoList);
 		list.AddRange(fightCtx.PassiveSkillAttackInfoList);
 		foreach (AttackInfo item in list)
 		{
-			foreach (AttackEffectInfo item2 in item._0024UyA())
+			foreach (AttackEffectInfo item2 in item._0024wyA())
 			{
 				DamageInfo damageInfo = item2.m_damageInfo;
 				if (damageInfo != null && damageInfo.m_destActor != null && damageInfo.m_destActor == m_owner)
@@ -30,11 +30,11 @@ public class ActorBufHealSpecialActorByHurtBase : ActorBufHealBySpecialActor
 				}
 			}
 		}
-		DebugUtility._0024Odb("ActorBufHealSpecialActorByHurtBase id:{0}, GetBaseDamage:{1}", _0024wK(), num);
+		DebugUtility._0024qdb("ActorBufHealSpecialActorByHurtBase id:{0}, GetBaseDamage:{1}", _0024wK(), num);
 		return num;
 	}
 
-	protected override Fix64 _0024mhC()
+	protected override Fix64 _0024ILC()
 	{
 		return new Fix64(m_confInfo.FuncParams.get_Item(12)) / Formula.Fix64_10000;
 	}

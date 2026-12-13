@@ -85,7 +85,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string RankCharImageStrKey
@@ -100,7 +100,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string RankCharImageTxt => ConfigDataUtils._0024kGb(RankCharImageStrKey);
+	public string RankCharImageTxt => ConfigDataUtils._0024MGb(RankCharImageStrKey);
 
 	[DebuggerNonUserCode]
 	public string RankCharNameStrKey
@@ -115,7 +115,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string RankCharNameTxt => ConfigDataUtils._0024kGb(RankCharNameStrKey);
+	public string RankCharNameTxt => ConfigDataUtils._0024MGb(RankCharNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string LeadboardStrKey
@@ -130,7 +130,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string LeadboardName => ConfigDataUtils._0024kGb(LeadboardStrKey);
+	public string LeadboardName => ConfigDataUtils._0024MGb(LeadboardStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRankingListInfo()

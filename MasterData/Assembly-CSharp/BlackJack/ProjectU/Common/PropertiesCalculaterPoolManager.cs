@@ -16,7 +16,7 @@ public class PropertiesCalculaterPoolManager
 		}
 	}
 
-	public IPropertiesCalculaterPool _0024sw(PropertiesCalculaterType _1, bool _1)
+	public IPropertiesCalculaterPool _0024Rw(PropertiesCalculaterType _1, bool _1)
 	{
 		int num = (int)_1;
 		if (!_1)
@@ -42,11 +42,11 @@ public class PropertiesCalculaterPoolManager
 		};
 	}
 
-	public void _0024Sw(IPropertiesCalculaterPool _1)
+	public void _0024sw(IPropertiesCalculaterPool _1)
 	{
-		if (!_1._0024sKC())
+		if (!_1._0024OpC())
 		{
-			_0024bl[(int)_1._0024RKC()].Enqueue(_1);
+			_0024bl[(int)_1._0024opC()].Enqueue(_1);
 		}
 	}
 }

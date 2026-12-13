@@ -81,8 +81,8 @@ public class OPATJiangHuRaceTopItemUIController : UIControllerBase
 			if (flag)
 			{
 				RankingListInfo rankingListInfo = null;
-				string text = RankingListHelper._0024vkb(m_rankType, m_param);
-				rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+				string text = RankingListHelper._0024Ykb(m_rankType, m_param);
+				rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 				if (rankingListInfo != null)
 				{
 					UpdateInfo(rankingListInfo.PlayerList.FirstOrDefault());
@@ -116,7 +116,7 @@ public class OPATJiangHuRaceTopItemUIController : UIControllerBase
 		}
 		StringBuilder stringBuilder = new StringBuilder();
 		stringBuilder.Append(99999 - _1.Score);
-		stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip));
+		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip));
 		m_scoreText.SetTextSafely(stringBuilder.ToString());
 		if (EventOnUpdateInfo != null)
 		{

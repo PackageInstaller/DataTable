@@ -27,7 +27,7 @@ public class FaBaoChallengeFaBaoLevelUIController
 		ConfigDataFaBaoChallengeFabaoLevelInfo configDataFaBaoChallengeFabaoLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeFabaoLevelInfo(configDataFaBaoInfo.GetLevelInfo(_1.Level).ID);
 		if (_1 != null && GameStaticVar.gamePlayer != null)
 		{
-			int num = GameStaticVar.gamePlayer._0024dND(_1)?.FaBaoLevel ?? 1;
+			int num = GameStaticVar.gamePlayer._0024tSD(_1)?.FaBaoLevel ?? 1;
 			CommonUIStateController component = m_titleTrans.GetComponent<CommonUIStateController>();
 			string text;
 			if (num == _1.Level)
@@ -42,9 +42,9 @@ public class FaBaoChallengeFaBaoLevelUIController
 			Text component2 = m_contentTrans.Find("ViewPort/Content/DescGroup/DescText").GetComponent<Text>();
 			Text component3 = m_contentTrans.Find("ViewPort/Content/DescGroup/DescText2").GetComponent<Text>();
 			Text component4 = m_titleTrans.Find("DescText_lock").GetComponent<Text>();
-			component2.text = ConfigDataUtils._0024kGb(configDataFaBaoChallengeFabaoLevelInfo.EffectDescStrKey);
-			component3.text = ConfigDataUtils._0024kGb(configDataFaBaoChallengeFabaoLevelInfo.RecoveDescStrKey);
-			component4.text = ConfigDataUtils._0024kGb(configDataFaBaoChallengeFabaoLevelInfo.UnlockDescStrKey);
+			component2.text = ConfigDataUtils._0024MGb(configDataFaBaoChallengeFabaoLevelInfo.EffectDescStrKey);
+			component3.text = ConfigDataUtils._0024MGb(configDataFaBaoChallengeFabaoLevelInfo.RecoveDescStrKey);
+			component4.text = ConfigDataUtils._0024MGb(configDataFaBaoChallengeFabaoLevelInfo.UnlockDescStrKey);
 		}
 	}
 

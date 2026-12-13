@@ -59,11 +59,11 @@ public class HotSpringSpectrumItemUICtrl : UIControllerBase
 		m_levelValueText.text = m_info.m_level.ToString();
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
 		bool flag = FestivalSpUtils.CanReceiveReward(out var _);
-		if ((m_info.m_level == festivalInfo._0024gde()) & flag)
+		if ((m_info.m_level == festivalInfo._0024sje()) & flag)
 		{
 			m_state.SetToUIStateExtra("CanGet");
 		}
-		else if (festivalInfo._0024gde() > m_info.m_level)
+		else if (festivalInfo._0024sje() > m_info.m_level)
 		{
 			m_state.SetToUIStateExtra("Gotten");
 		}

@@ -12,7 +12,7 @@ public static class ConfigDataTreasureBoxMaterialInfoReflection
 
 	static ConfigDataTreasureBoxMaterialInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CidDb25maWdEYXRhVHJlYXN1cmVCb3hNYXRlcmlhbEluZm8ucHJvdG8SFEJs\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\n            dWJEYXRhRGVmaW5lLnByb3RvIi8KIUNvbmZpZ0RhdGFUcmVhc3VyZUJveE1h\n            dGVyaWFsSW5mbxIKCgJJRBgCIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CidDb25maWdEYXRhVHJlYXN1cmVCb3hNYXRlcmlhbEluZm8ucHJvdG8SFEJs\r\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\r\n            dWJEYXRhRGVmaW5lLnByb3RvIi8KIUNvbmZpZ0RhdGFUcmVhc3VyZUJveE1h\r\n            dGVyaWFsSW5mbxIKCgJJRBgCIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

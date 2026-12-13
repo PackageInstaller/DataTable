@@ -36,9 +36,9 @@ public class DelegateDistrictInfo
 
 	public void RefreshState()
 	{
-		isLocked = !GameStaticVar.gamePlayer._0024RRD(type);
+		isLocked = !GameStaticVar.gamePlayer._0024jxD(type);
 		missionList.Clear();
-		SetPrestige(GameStaticVar.gamePlayer._0024rRD(type), GameStaticVar.gamePlayer._0024QRD(type));
+		SetPrestige(GameStaticVar.gamePlayer._0024IxD(type), GameStaticVar.gamePlayer._0024ixD(type));
 		foreach (KeyValuePair<int, ConfigDataDelegateMissionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDelegateMissionInfo())
 		{
 			if (item.Value.District == type)

@@ -163,7 +163,7 @@ public static class MusicGameHelper
 
 	public static float CalculateHitScore(int _1, int _1)
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MusicalHitBaseValue);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MusicalHitBaseValue);
 		if (num <= 0)
 		{
 			Debug.LogError("请策划检查 '常量.xlsx - 常量枚举' 的字段 'MusicalHitBaseValue' 值！");
@@ -173,7 +173,7 @@ public static class MusicGameHelper
 
 	public static float CalculateHitTheoreticalMaxScore(int _1)
 	{
-		return CalculateHitScore(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount), _1);
+		return CalculateHitScore(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount), _1);
 	}
 
 	public static MusicalEvaluateType EvaluateSong(int _1, int _1)
@@ -254,7 +254,7 @@ public static class MusicGameHelper
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024PVD(_1.ID)?.HighestScore ?? 0;
+		return GameStaticVar.gamePlayer._0024hbe(_1.ID)?.HighestScore ?? 0;
 	}
 
 	public static int GetHardSongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
@@ -264,12 +264,12 @@ public static class MusicGameHelper
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024PVD(_1.ID)?.HighestScore ?? 0;
+		return GameStaticVar.gamePlayer._0024hbe(_1.ID)?.HighestScore ?? 0;
 	}
 
 	public static bool IsSongUnlock(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024OVD().Contains(_1);
+		return GameStaticVar.gamePlayer._0024gbe().Contains(_1);
 	}
 
 	public static bool HasHomeMusicGameRedPoint()
@@ -308,7 +308,7 @@ public static class MusicGameHelper
 		}
 		foreach (int item in list)
 		{
-			if (IsSongUnlock(item) && !gamePlayer._0024lUd(GameFunctionType.GameFunctionType_HomeMusicGame, item))
+			if (IsSongUnlock(item) && !gamePlayer._0024vzd(GameFunctionType.GameFunctionType_HomeMusicGame, item))
 			{
 				return true;
 			}
@@ -330,7 +330,7 @@ public static class MusicGameHelper
 
 	public static void MarkHomeMusicGameUnlockAsRead(int _1)
 	{
-		GameStaticVar.gamePlayer?._0024NUd(GameFunctionType.GameFunctionType_HomeMusicGame, _1);
+		GameStaticVar.gamePlayer?._0024Xzd(GameFunctionType.GameFunctionType_HomeMusicGame, _1);
 	}
 
 	public static bool IsLongPressMusicalNote(MusicalNoteType _1)

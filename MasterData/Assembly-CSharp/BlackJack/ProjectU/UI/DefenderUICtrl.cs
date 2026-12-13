@@ -141,7 +141,7 @@ public class DefenderUICtrl : UIControllerBase
 				m_plaqueObj = GameObjectInstanteUtil.Instantiate(asset5, m_plaqueDummy.transform);
 			}
 		}
-		int num = ((_1.DefencePlayerSummaryInfo == null) ? GameStaticVar.gamePlayer._0024VdD() : _1.DefencePlayerSummaryInfo.Level);
+		int num = ((_1.DefencePlayerSummaryInfo == null) ? GameStaticVar.gamePlayer._0024uiD() : _1.DefencePlayerSummaryInfo.Level);
 		m_playerLevelText.SetTextSafely(num);
 		m_playerForce.SetTextSafely(_1.DefencePlayerInfo.Force);
 		if (_1)
@@ -150,12 +150,12 @@ public class DefenderUICtrl : UIControllerBase
 			return;
 		}
 		int num2 = 0;
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 		if (sBSectChallengeInfo != null)
 		{
 			foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in sBSectChallengeInfo.DefenderInfo.CityDefenceInfos)
 			{
-				num2 += sBSectChallengeInfo.DefenderInfo._0024qlb(cityDefenceInfo.Key, num);
+				num2 += sBSectChallengeInfo.DefenderInfo._0024Tlb(cityDefenceInfo.Key, num);
 			}
 		}
 		m_playerTotalPower.SetTextSafely(num2);

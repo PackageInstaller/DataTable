@@ -19,7 +19,7 @@ public class JianghuPracticeConfirmMultipleEventsNetTask : NetWorkTaskBase
 			cliqueChallengeEventInfo.CliqueType = configDataCliqueChallengeEventInfo.CliqueType;
 			cliqueChallengeEventInfo.CharIds = item.charIds;
 			cliqueChallengeEventInfo.LevelId = item.eventId;
-			cliqueChallengeEventInfo.IsComplete = GameStaticVar.gamePlayer._0024rjD(item.eventId, item.charIds, out var _);
+			cliqueChallengeEventInfo.IsComplete = GameStaticVar.gamePlayer._0024hOD(item.eventId, item.charIds, out var _);
 			m_eventInfos.Add(cliqueChallengeEventInfo);
 		}
 	}

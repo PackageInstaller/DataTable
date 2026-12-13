@@ -14,6 +14,6 @@ public class CharacterWeaponLevelConditionInfo : DelegateSingleParamBoolConditio
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024vDC() >= GetParam(0);
+		return _1._0024QiC() >= GetParam(0);
 	}
 }

@@ -67,7 +67,7 @@ public class BattleSouShenHandItemInternalUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_btn.AddClickListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattleHandCardOnClick, m_cardInstanceInfo);
+			Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleHandCardOnClick, m_cardInstanceInfo);
 		});
 	}
 
@@ -155,7 +155,7 @@ public class BattleSouShenHandItemInternalUI : UIControllerBase
 			m_charRarityUIState.SetToUIStateExtra("SSR", true);
 			break;
 		}
-		if (m_cardInstanceInfo.CardLogicObj._0024qLA() is SouShenCharacterSimpleCardInfo souShenCharacterSimpleCardInfo)
+		if (m_cardInstanceInfo.CardLogicObj._0024ULA() is SouShenCharacterSimpleCardInfo souShenCharacterSimpleCardInfo)
 		{
 			m_heroImage.sprite = Singleton<LoaderManager>.Instance.GetResource(UIUtility.GetPlayerSmallHeadIconImageName(charCardConfig.CharacterId, souShenCharacterSimpleCardInfo.SkinId)) as Sprite;
 		}

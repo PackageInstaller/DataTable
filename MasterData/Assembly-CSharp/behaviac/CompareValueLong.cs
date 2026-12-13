@@ -2,32 +2,32 @@ namespace behaviac;
 
 public class CompareValueLong : ICompareValue<long>
 {
-	public override bool _0024HTc(long _1, long _1)
+	public override bool _0024Dyc(long _1, long _1)
 	{
 		return _1 == _1;
 	}
 
-	public override bool _0024iTc(long _1, long _1)
+	public override bool _0024eyc(long _1, long _1)
 	{
 		return _1 != _1;
 	}
 
-	public override bool _0024ITc(long _1, long _1)
+	public override bool _0024Eyc(long _1, long _1)
 	{
 		return _1 > _1;
 	}
 
-	public override bool _0024jTc(long _1, long _1)
+	public override bool _0024fyc(long _1, long _1)
 	{
 		return _1 >= _1;
 	}
 
-	public override bool _0024JTc(long _1, long _1)
+	public override bool _0024Fyc(long _1, long _1)
 	{
 		return _1 < _1;
 	}
 
-	public override bool _0024kTc(long _1, long _1)
+	public override bool _0024gyc(long _1, long _1)
 	{
 		return _1 <= _1;
 	}

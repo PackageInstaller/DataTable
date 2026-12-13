@@ -28,7 +28,7 @@ public class RelicBattleRankListItemController : RankingListItemController
 
 	public void UpdateRelicBattleRecordInfo(string _1, RankingListType _1, RankingListInfo _1, List<RelicBattleCompletedInfo> _1)
 	{
-		bool flag = _1 == GameStaticVar.gamePlayer._0024PeD();
+		bool flag = _1 == GameStaticVar.gamePlayer._0024ojD();
 		bool flag2 = RankingListUIUtil.IsMeInRank(_1);
 		RelicBattleCompletedInfo completeInfo = RelicBattleRankUITask.GetCompleteInfo(_1, _1);
 		if (flag)
@@ -40,7 +40,7 @@ public class RelicBattleRankListItemController : RankingListItemController
 			}
 			else if (completeInfo != null)
 			{
-				num = ((_1.RankingListType == RankingListType.RankingListType_RelicBattleSkillDamage) ? completeInfo._0024IKb() : completeInfo._0024iKb());
+				num = ((_1.RankingListType == RankingListType.RankingListType_RelicBattleSkillDamage) ? completeInfo._0024mKb() : completeInfo._0024LKb());
 			}
 			Text relicText = RelicText;
 			Text resultTextSelf = ResultTextSelf;

@@ -94,7 +94,7 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 		}
 	}
 
-	public string FetterName => ConfigDataUtils._0024kGb(FetterNameStrKey);
+	public string FetterName => ConfigDataUtils._0024MGb(FetterNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string FetterPropertyNameStrKey
@@ -109,7 +109,7 @@ public sealed class ConfigDataGuildFetterInfo : IMessage<ConfigDataGuildFetterIn
 		}
 	}
 
-	public string FetterPropertyName => ConfigDataUtils._0024kGb(FetterPropertyNameStrKey);
+	public string FetterPropertyName => ConfigDataUtils._0024MGb(FetterPropertyNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildFetterInfo()

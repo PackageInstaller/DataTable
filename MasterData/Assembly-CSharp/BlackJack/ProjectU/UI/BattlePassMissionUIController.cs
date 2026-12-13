@@ -124,7 +124,7 @@ public class BattlePassMissionUIController : UIControllerBase
 	public void UpdatePanel(MissionType _1, List<MissionType> _1, List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1)
 	{
 		m_missionType = _1;
-		m_titleText.text = ConfigDataUtils._0024KGb(GetMissionTypeStringTableId(_1));
+		m_titleText.text = ConfigDataUtils._0024nGb(GetMissionTypeStringTableId(_1));
 		UpdateTab(_1, _1);
 		UpdateMissionList(_1, _1);
 	}
@@ -167,7 +167,7 @@ public class BattlePassMissionUIController : UIControllerBase
 				bool _2 = false;
 				BattlePassMissionTabUIController battlePassMissionTabUIController = m_tabObjectPool.Allocate(out _2);
 				BattlePassTabGreyItemUIController battlePassTabGreyItemUIController = m_tabGreyObjectPool.Allocate(out _2);
-				string text = ConfigDataUtils._0024KGb(GetMissionTypeStringTableId(item));
+				string text = ConfigDataUtils._0024nGb(GetMissionTypeStringTableId(item));
 				battlePassTabGreyItemUIController.UpdatePanel(text);
 				battlePassMissionTabUIController.Init();
 				battlePassMissionTabUIController.EventOnSwitchMissionType += OnMissionTabClick;
@@ -176,7 +176,7 @@ public class BattlePassMissionUIController : UIControllerBase
 				m_tabList.Add(battlePassMissionTabUIController);
 				RedPointComponent component = battlePassMissionTabUIController.GetComponent<RedPointComponent>();
 				component.mDynamicParams = new List<string> { item.ToString() };
-				component._0024cpb();
+				component._0024Fpb();
 			}
 		}
 		else
@@ -198,10 +198,10 @@ public class BattlePassMissionUIController : UIControllerBase
 			return;
 		}
 		m_limitedTimeTip.SetActiveSafely(_1: true);
-		string arg = ((_1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattlePassMissionTipStr) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattlePassWeeklyMissionTipStr));
+		string arg = ((_1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassMissionTipStr) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassWeeklyMissionTipStr));
 		DateTime nextMissionRefreshTime = BattlePassUtil.GetNextMissionRefreshTime(_1);
-		string arg2 = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), nextMissionRefreshTime.Month, nextMissionRefreshTime.Day);
-		string format = ((_1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeEndTip) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeRefreshTip));
+		string arg2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), nextMissionRefreshTime.Month, nextMissionRefreshTime.Day);
+		string format = ((_1 == MissionType.MissionType_BattlePass) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeEndTip) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeRefreshTip));
 		m_limitedTimeText.text = string.Format(format, arg, arg2);
 		m_remainTimeText.text = UIUtility.TimeSpanToString(nextMissionRefreshTime - PlayerContext.GetCurrServerTime());
 	}

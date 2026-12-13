@@ -84,11 +84,11 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				IBattleCompRule battleCompRule = mainBattle._0024syC();
+				IBattleCompRule battleCompRule = mainBattle._0024uCd();
 				if (battleCompRule != null)
 				{
 					BattleCamp battleCamp = ((resultFirstHandPlayer != PeakArenaPlayerType.Blue) ? BattleCamp.Defend : BattleCamp.Attack);
-					battleCompRule._0024sVC(battleCamp);
+					battleCompRule._0024uad(battleCamp);
 				}
 			}
 			return true;
@@ -680,9 +680,9 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 
 	private void InitConfigParam()
 	{
-		Time_DecideFirstHand = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_Time_DecideFirstHand);
-		Time_AdjustHero = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_Time_AdjustHero);
-		Time_BanPick = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_Time_BanPick);
+		Time_DecideFirstHand = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Time_DecideFirstHand);
+		Time_AdjustHero = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Time_AdjustHero);
+		Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Time_BanPick);
 	}
 
 	public override void Clear()
@@ -903,10 +903,10 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		Battle4PeakArenaReplay battle4PeakArenaReplay = mainBattle as Battle4PeakArenaReplay;
-		FormationPlayerInfo formationPlayerInfo = mainBattle?._0024sSC(ControllerId.ControllerId_AttackPlayer0);
-		FormationPlayerInfo formationPlayerInfo2 = mainBattle?._0024sSC(ControllerId.ControllerId_DefendPlayer0);
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024Mpd();
-		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Yed(formationPlayerInfo?.UserId)._0024aEd();
+		FormationPlayerInfo formationPlayerInfo = mainBattle?._0024UxC(ControllerId.ControllerId_AttackPlayer0);
+		FormationPlayerInfo formationPlayerInfo2 = mainBattle?._0024UxC(ControllerId.ControllerId_DefendPlayer0);
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
+		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Ajd(formationPlayerInfo?.UserId)._0024cjd();
 		if (formationPlayerInfo != null)
 		{
 			if (gameSessionControllerInfo?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo)
@@ -918,7 +918,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 				formationPlayerInfo.AchieveTagIds = rawPeakArenaLobbyExtraInfo.AchieveTagIds;
 			}
 		}
-		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Yed(formationPlayerInfo2?.UserId)._0024aEd();
+		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Ajd(formationPlayerInfo2?.UserId)._0024cjd();
 		if (formationPlayerInfo2 != null)
 		{
 			if (gameSessionControllerInfo2?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo2)
@@ -937,7 +937,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		m_bluePlayer.Clear();
 		m_bluePlayer.playerId = ((formationPlayerInfo != null) ? formationPlayerInfo.UserId : "blue");
 		m_bluePlayer.playerInfo = formationPlayerInfo;
-		m_bluePlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024QXA()) ? battle4PeakArenaReplay._0024BzA(ControllerId.ControllerId_AttackPlayer0) : 0);
+		m_bluePlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024sXA()) ? battle4PeakArenaReplay._0024dzA(ControllerId.ControllerId_AttackPlayer0) : 0);
 		if (battleRecordBanPickExtraInfo.m_playerCharInfos.TryGetValue(ControllerId.ControllerId_AttackPlayer0, out var value))
 		{
 			for (int i = 0; i < value.Count; i++)
@@ -961,7 +961,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		m_redPlayer.Clear();
 		m_redPlayer.playerId = ((formationPlayerInfo2 != null) ? formationPlayerInfo2.UserId : "red");
 		m_redPlayer.playerInfo = formationPlayerInfo2;
-		m_redPlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024QXA()) ? battle4PeakArenaReplay._0024BzA(ControllerId.ControllerId_DefendPlayer0) : 0);
+		m_redPlayer.winNum = ((battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024sXA()) ? battle4PeakArenaReplay._0024dzA(ControllerId.ControllerId_DefendPlayer0) : 0);
 		if (battleRecordBanPickExtraInfo.m_playerCharInfos.TryGetValue(ControllerId.ControllerId_DefendPlayer0, out var value2))
 		{
 			for (int j = 0; j < value2.Count; j++)
@@ -982,7 +982,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 				}
 			}
 		}
-		string text = ((mainBattle != null) ? mainBattle._0024uXA() : string.Empty);
+		string text = ((mainBattle != null) ? mainBattle._0024VXA() : string.Empty);
 		Debug.Log("[PlaybackCtrl]FirstHandInBattle=" + text);
 		firstHandPlayer = ((!(text == m_bluePlayer.playerId)) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
 		Debug.Log($"[PlaybackCtrl]blue={m_bluePlayer.playerId},red={m_redPlayer.playerId},firstHand={firstHandPlayer},blueWin={m_bluePlayer.winNum},redWin={m_redPlayer.winNum},blueHeroCount={m_bluePlayer.allHeroDic.Count},redHeroCount={m_redPlayer.allHeroDic.Count}");
@@ -1000,7 +1000,7 @@ public class PeakArenaPlaybackProcess : PeakArenaProcessBase
 		}
 		if (winRule == PeakArenaWinRule.ThreeRound && currentRound > 1)
 		{
-			string text2 = ((mainBattle != null) ? mainBattle._0024DSC() : string.Empty);
+			string text2 = ((mainBattle != null) ? mainBattle._0024gxC() : string.Empty);
 			if (m_bluePlayer.playerId == text2)
 			{
 				whoDecideFirstHand = PeakArenaPlayerType.Blue;

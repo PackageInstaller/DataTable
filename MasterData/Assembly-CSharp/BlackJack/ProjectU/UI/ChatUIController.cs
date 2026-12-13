@@ -290,7 +290,7 @@ public class ChatUIController : UIControllerBase
 		ShowOrHideWisperHelpBox(flag, _1);
 		m_inputFieldGameObject.SetActiveSafely(m_channelType != ChatChannelType.System && m_channelType != ChatChannelType.Recruit);
 		m_cannotChatTip.SetActiveSafely(m_channelType == ChatChannelType.System || m_channelType == ChatChannelType.Recruit);
-		bool flag2 = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && projectUPlayerContext.GamePlayer._0024Asd(_1.UserId);
+		bool flag2 = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && projectUPlayerContext.GamePlayer._0024EWd(_1.UserId);
 		m_offlineChatGroup.SetActiveSafely((m_channelType == ChatChannelType.Wisper && _1 != null && !_1.Online) & flag2);
 	}
 
@@ -354,12 +354,12 @@ public class ChatUIController : UIControllerBase
 		case ChatTalkGroupTipType.TimeOut:
 			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
 			m_talkButton.SetToUIStateExtra("Off");
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VoiceMessageTimeOutTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoiceMessageTimeOutTip));
 			break;
 		case ChatTalkGroupTipType.TimeShort:
 			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
 			m_talkButton.SetToUIStateExtra("Off");
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VoiceMessageTimeShortTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoiceMessageTimeShortTip));
 			break;
 		default:
 			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
@@ -371,7 +371,7 @@ public class ChatUIController : UIControllerBase
 	public void TickMic(float _1, float _1)
 	{
 		m_talkTimeProgressImage.fillAmount = (_1 - _1) / _1;
-		m_talkTimeText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VoiceMessageTimeFormatStr), Mathf.CeilToInt(_1 - _1));
+		m_talkTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoiceMessageTimeFormatStr), Mathf.CeilToInt(_1 - _1));
 	}
 
 	public void UpdateRedPointState(int _1)
@@ -385,7 +385,7 @@ public class ChatUIController : UIControllerBase
 	private void ShowOrHideWisperHelpBox(bool _1, UserSummary _1 = null)
 	{
 		List<UserSummary> list = new List<UserSummary>();
-		foreach (UserSummary item in m_playerContext.GamePlayer._0024dqd())
+		foreach (UserSummary item in m_playerContext.GamePlayer._0024hUd())
 		{
 			list.Add(item);
 		}
@@ -451,7 +451,7 @@ public class ChatUIController : UIControllerBase
 			chatItemUIController.EventOnShowPlayerDetailInfo = OnShowPlayerDetailInfo;
 			chatItemUIController.EventOnLinkTextClick = OnLinkTextClick;
 			chatItemUIController.UpdateView(chatInfo, flag, m_channelType);
-			UserSummary userSummary = m_playerContext.GamePlayer._0024eqd();
+			UserSummary userSummary = m_playerContext.GamePlayer._0024iUd();
 			if (m_channelType == ChatChannelType.Wisper && chatInfo.m_playerInfo.UserId == userSummary.UserId && chatInfo.m_playerInfo.HeadIcon != userSummary.HeadIcon)
 			{
 				chatItemUIController.UpdateHeadIcon(userSummary);
@@ -472,7 +472,7 @@ public class ChatUIController : UIControllerBase
 		case ChatChannelType.Recruit:
 			if (_1.m_srcType != ChatSrcType.ChannelLocalSys)
 			{
-				if (!(_1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024PeD()))
+				if (!(_1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD()))
 				{
 					return "LeftChatItem";
 				}
@@ -511,7 +511,7 @@ public class ChatUIController : UIControllerBase
 			return;
 		}
 		m_newMessageCount += _1;
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnreadXCountMsg);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnreadXCountMsg);
 		m_newMessageText.text = string.Format(format, m_newMessageCount);
 		m_newMessageButton.SetActiveSafely(_1: true);
 	}
@@ -529,7 +529,7 @@ public class ChatUIController : UIControllerBase
 				break;
 			case ChatChannelType.Wisper:
 			{
-				IEnumerable<UserSummary> source = m_playerContext.GamePlayer._0024dqd();
+				IEnumerable<UserSummary> source = m_playerContext.GamePlayer._0024hUd();
 				m_safetyWarningTip.SetToUIStateExtra((source.Count() != 0) ? "WisperChat" : "Normal");
 				break;
 			}

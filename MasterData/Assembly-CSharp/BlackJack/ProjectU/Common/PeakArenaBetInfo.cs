@@ -6,29 +6,29 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaBetInfo
 {
 	[CompilerGenerated]
-	private int _0024rLA;
+	private int _0024BMA;
 
 	public List<PeakArenaMatchupBet> Bets = new List<PeakArenaMatchupBet>();
 
 	public List<int> JettonRoundMaiList = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024RLA;
+	private int _0024cMA;
 
 	[CompilerGenerated]
-	private int _0024sLA;
+	private int _0024CMA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024rLA;
+			return _0024BMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rLA = value;
+			_0024BMA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class PeakArenaBetInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RLA;
+			return _0024cMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RLA = value;
+			_0024cMA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class PeakArenaBetInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sLA;
+			return _0024CMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sLA = value;
+			_0024CMA = value;
 		}
 	}
 
@@ -67,7 +67,7 @@ public class PeakArenaBetInfo
 		TodayBuyJettonNums = 0;
 	}
 
-	public bool _0024PJb()
+	public bool _0024tJb()
 	{
 		foreach (PeakArenaMatchupBet bet in Bets)
 		{
@@ -79,13 +79,13 @@ public class PeakArenaBetInfo
 		return false;
 	}
 
-	public void _0024qJb()
+	public void _0024TJb()
 	{
 		TodayBetJettonNums = 0;
 		TodayBuyJettonNums = 0;
 	}
 
-	public void _0024QJb()
+	public void _0024uJb()
 	{
 		SeasonId = 0;
 		Bets.Clear();
@@ -94,7 +94,7 @@ public class PeakArenaBetInfo
 		TodayBuyJettonNums = 0;
 	}
 
-	public void _0024rJb(int _1, string _1, int _1)
+	public void _0024UJb(int _1, string _1, int _1)
 	{
 		PeakArenaMatchupBet peakArenaMatchupBet = Bets.Find((PeakArenaMatchupBet peakArenaMatchupBet2) => peakArenaMatchupBet2.MatchupId == _1 && peakArenaMatchupBet2.UserId == _1);
 		if (peakArenaMatchupBet == null)
@@ -110,12 +110,12 @@ public class PeakArenaBetInfo
 		TodayBetJettonNums += _1;
 	}
 
-	public int _0024RJb(int _1, string _1)
+	public int _0024vJb(int _1, string _1)
 	{
 		return Bets.Find((PeakArenaMatchupBet peakArenaMatchupBet) => peakArenaMatchupBet.MatchupId == _1 && peakArenaMatchupBet.UserId == _1)?.Jetton ?? 0;
 	}
 
-	public bool _0024sJb(int _1)
+	public bool _0024VJb(int _1)
 	{
 		PeakArenaMatchupBet peakArenaMatchupBet = Bets.Find((PeakArenaMatchupBet peakArenaMatchupBet2) => peakArenaMatchupBet2.MatchupId == _1);
 		if (peakArenaMatchupBet != null && !peakArenaMatchupBet.Settled)

@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorEquipDataContainer
 {
-	void _0024HnC(CharacterEquipType _1);
+	void _0024ERC(CharacterEquipType _1);
 
-	int _0024inC(CharacterEquipType _1);
+	int _0024fRC(CharacterEquipType _1);
 
-	int _0024InC();
+	int _0024FRC();
 
-	InstanceBagItem _0024jnC(CharacterEquipType _1);
+	InstanceBagItem _0024gRC(CharacterEquipType _1);
 
-	void _0024JnC(CharacterEquipType _1, InstanceBagItem _1);
+	void _0024GRC(CharacterEquipType _1, InstanceBagItem _1);
 
-	CharacterEquipInstanceInfo _0024knC(CharacterEquipType _1);
+	CharacterEquipInstanceInfo _0024hRC(CharacterEquipType _1);
 
-	List<CharacterEquipInstanceInfo> _0024KnC();
+	List<CharacterEquipInstanceInfo> _0024HRC();
 
-	Dictionary<CharacterEquipType, InstanceBagItem> _0024lnC();
+	Dictionary<CharacterEquipType, InstanceBagItem> _0024iRC();
 
-	void _0024LnC(CharacterEquipType _1, InstanceBagItem _1);
+	void _0024IRC(CharacterEquipType _1, InstanceBagItem _1);
 
-	void _0024mnC(CharacterEquipType _1);
+	void _0024jRC(CharacterEquipType _1);
 
-	bool _0024MnC(CharacterEquipType _1, InstanceBagItem _1);
+	bool _0024JRC(CharacterEquipType _1, InstanceBagItem _1);
 }

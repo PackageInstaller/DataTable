@@ -59,7 +59,7 @@ public class GuildExpeditCrusadeGroup : MonoBehaviour
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && m_lbInfo != null)
 		{
-			double num = (projectUPlayerContext.GetCurrServerTime() - m_lbInfo._0024ZVc()).TotalSeconds / (m_lbInfo._0024awc() - m_lbInfo._0024ZVc()).TotalSeconds;
+			double num = (projectUPlayerContext.GetCurrServerTime() - m_lbInfo._0024VaC()).TotalSeconds / (m_lbInfo._0024waC() - m_lbInfo._0024VaC()).TotalSeconds;
 			m_progress.fillAmount = ((m_bsState == GuildExpeditBossState.fighting) ? ((float)num) : 1f);
 		}
 	}

@@ -14,18 +14,18 @@ public class CommonActorTopLevelPropsFix : ActorCompPropertiesProvider, ICommonA
 		_0024kk = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
@@ -34,8 +34,8 @@ public class CommonActorTopLevelPropsFix : ActorCompPropertiesProvider, ICommonA
 		{
 			return false;
 		}
-		_0024Kk = m_owner._0024TAC();
-		_0024Kk._0024IJC(configDataCharPropertiesTemplate.PropertiesList);
+		_0024Kk = m_owner._0024PfC();
+		_0024Kk._0024foC(configDataCharPropertiesTemplate.PropertiesList);
 		return true;
 	}
 }

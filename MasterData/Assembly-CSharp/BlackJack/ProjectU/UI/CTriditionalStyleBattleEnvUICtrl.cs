@@ -31,7 +31,7 @@ public class CTriditionalStyleBattleEnvUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024DgD();
+		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024clD();
 		if (!configDataCTriditionalStyleEntryInfo.IsExtMode())
 		{
 			return;

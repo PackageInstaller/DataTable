@@ -9,16 +9,16 @@ public class ActorBufBattleExpAddImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = _0024BL();
-		_0024El()._0024yYC(num);
+		_0024El()._0024aDd(num);
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
 	private int _0024BL()

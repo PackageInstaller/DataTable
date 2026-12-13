@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class BattleTeamTypeRelationship
 {
-	public static bool _0024fyA(BattleActorBase _1)
+	public static bool _0024GyA(BattleActorBase _1)
 	{
 		if (!(_1 is BattleActorFacilitie) && !(_1 is BattleActorGroundBuf) && !(_1 is BattleActorWeatherBuf))
 		{
@@ -11,12 +11,12 @@ public sealed class BattleTeamTypeRelationship
 		return true;
 	}
 
-	public static bool _0024FyA(BattleActorBase _1, BattleActorBase _1)
+	public static bool _0024hyA(BattleActorBase _1, BattleActorBase _1)
 	{
-		return _0024gyA(_1._0024kbC(), _1._0024kbC());
+		return _0024HyA(_1._0024gFC(), _1._0024gFC());
 	}
 
-	public static bool _0024gyA(BattleTeamType _1, BattleTeamType _1)
+	public static bool _0024HyA(BattleTeamType _1, BattleTeamType _1)
 	{
 		if (_1 == _1)
 		{

@@ -133,7 +133,7 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 				int localTargetPracticeNodeId = FengShenGameUtil.GetLocalTargetPracticeNodeId();
 				m_taskBtnCtrl.SetToUIStateExtra((localTargetPracticeNodeId == _1) ? "UnLock" : "Lock");
 			}
-			string contentText = ConfigDataUtils._0024kGb(configDataFengShenPracticeNodeInfo.DescStrKey);
+			string contentText = ConfigDataUtils._0024MGb(configDataFengShenPracticeNodeInfo.DescStrKey);
 			m_descText.SetContentText(contentText);
 			if (configDataFengShenPracticeNodeInfo.UnlockFaBaoId != 0)
 			{
@@ -147,7 +147,7 @@ public class FengShenLearnSkillDetailUIController : UIControllerBase
 			}
 			else
 			{
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenPassiveSkillTip);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenPassiveSkillTip);
 				m_typeText.text = text;
 				string text2 = "-";
 				m_cdText.text = text2;

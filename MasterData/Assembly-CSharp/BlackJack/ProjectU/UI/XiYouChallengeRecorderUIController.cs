@@ -123,7 +123,7 @@ public class XiYouChallengeRecorderUIController : UIControllerBase
 	{
 		if (ActionOnRecordReview == null)
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = GameStaticVar.gamePlayer._0024mZD(_1);
+			XiyouGameRecordInfo xiyouGameRecordInfo = GameStaticVar.gamePlayer._0024jFe(_1);
 			if (xiyouGameRecordInfo != null)
 			{
 				XiYouRogueGroupInfoUITask.StartUITask(null, xiyouGameRecordInfo);

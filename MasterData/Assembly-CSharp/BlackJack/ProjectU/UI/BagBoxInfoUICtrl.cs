@@ -63,7 +63,7 @@ public class BagBoxInfoUICtrl : UIControllerBase
 		}
 		m_titleText.text = _1.ItemName;
 		m_infoText.text = _1.ItemDesc;
-		m_numText.text = GameStaticVar.gamePlayer._0024MOd(_1.ID, _1.ItemType).ToString();
+		m_numText.text = GameStaticVar.gamePlayer._0024Qtd(_1.ID, _1.ItemType).ToString();
 		m_itemCtrl.SetItemInfo(_1);
 		m_itemPool.ReleaseAll(_1: true);
 		if (_1.BoxInfo > 0)

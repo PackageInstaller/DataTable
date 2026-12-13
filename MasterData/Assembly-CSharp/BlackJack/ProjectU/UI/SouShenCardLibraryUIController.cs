@@ -221,7 +221,7 @@ public class SouShenCardLibraryUIController : UIControllerBase
 			return;
 		}
 		m_cardDetailRoot.SetActiveSafely(_1: true);
-		m_cardDetailPanelCtrl.UpdatePanel(0, _1, GameStaticVar.gamePlayer._0024dWd(m_selectedCardId) as StaticActor, null, _1: false);
+		m_cardDetailPanelCtrl.UpdatePanel(0, _1, GameStaticVar.gamePlayer._0024nbD(m_selectedCardId) as StaticActor, null, _1: false);
 		m_cardPoolRoot.SetActiveSafely(!configDataSouShenCardInfo.CardPoolNameStrKey.IsNullOrWhitespace());
 		m_cardPoolRoot2.SetActiveSafely(!configDataSouShenCardInfo.CardPoolNameStrKey.IsNullOrWhitespace());
 		m_cardPoolNameText.text = configDataSouShenCardInfo.CardPoolName;
@@ -229,7 +229,7 @@ public class SouShenCardLibraryUIController : UIControllerBase
 		if (configDataSouShenCardInfo.CanComposed)
 		{
 			int _2 = 0;
-			bool flag = GameStaticVar.gamePlayer._0024QzD(m_selectedCardId, out _2);
+			bool flag = GameStaticVar.gamePlayer._0024OEe(m_selectedCardId, out _2);
 			m_composeStateCtrl.SetToUIStateExtra(flag ? "Celected" : "None");
 			if (flag)
 			{
@@ -238,7 +238,7 @@ public class SouShenCardLibraryUIController : UIControllerBase
 				{
 					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(composeItemInfo.ItemId);
 					m_composeItemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-					int num = GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType);
+					int num = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType);
 					m_composeItemCountText.SetTextSafely($"{num}/{composeItemInfo.Num}");
 				}
 			}

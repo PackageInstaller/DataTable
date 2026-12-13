@@ -83,7 +83,7 @@ public class BattleFailedUIController : BattleResultProcessUIController
 		bool flag = m_collection.battleType == BattleType.BattleType_SouShenNormal || m_collection.battleType == BattleType.BattleType_SouShenBoss || m_collection.battleType == BattleType.BattleType_SouShenMonsterRefiner || m_collection.battleType == BattleType.BattleType_SouShenPVPFast || m_collection.battleType == BattleType.BattleType_XiyouBoss || m_collection.battleType == BattleType.BattleType_XiyouStory || m_collection.battleType == BattleType.BattleType_XiyouStoryBoss;
 		m_againBtn.SetActiveSafely(m_collection.needShowRetry);
 		m_returnBtn.SetActiveSafely(!m_isHideReturn);
-		bool flag2 = GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterEvaluate, out var _) && m_collection.actorInfoList.Count > 0;
+		bool flag2 = GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterEvaluate, out var _) && m_collection.actorInfoList.Count > 0;
 		m_tipBtn.SetActiveSafely(flag2 && !flag);
 		m_tipsGroupOld.SetActiveSafely(!flag2 && !flag);
 		m_historyBtn.SetActiveSafely(IsShowHistoryBtn(m_collection));

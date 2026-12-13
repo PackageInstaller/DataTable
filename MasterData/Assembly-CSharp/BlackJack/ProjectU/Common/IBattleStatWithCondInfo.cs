@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleStatWithCondInfo
 {
-	int _0024GCd();
+	int _0024Ihd();
 
-	BattleStatCondType _0024hCd();
+	BattleStatCondType _0024jhd();
 }

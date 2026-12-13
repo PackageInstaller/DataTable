@@ -107,7 +107,7 @@ public sealed class ConfigDataSelfBuildSectWeekRankRewardInfo : IMessage<ConfigD
 		}
 	}
 
-	public string ForceShow => ConfigDataUtils._0024kGb(ForceShowStrKey);
+	public string ForceShow => ConfigDataUtils._0024MGb(ForceShowStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectWeekRankRewardInfo()

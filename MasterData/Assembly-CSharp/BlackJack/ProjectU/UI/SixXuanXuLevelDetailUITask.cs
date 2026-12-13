@@ -162,7 +162,7 @@ public class SixXuanXuLevelDetailUITask : UITask
 			return;
 		}
 		int _2 = int.MinValue;
-		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024pYD(m_entryId, m_levelInfo.ID, out _2))
+		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024nee(m_entryId, m_levelInfo.ID, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 		}
@@ -197,7 +197,7 @@ public class SixXuanXuLevelDetailUITask : UITask
 			return;
 		}
 		int _2 = int.MinValue;
-		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024qYD(m_entryId, m_levelInfo.ID, out _2))
+		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024oee(m_entryId, m_levelInfo.ID, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;

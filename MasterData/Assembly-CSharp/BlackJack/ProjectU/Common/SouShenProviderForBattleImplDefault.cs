@@ -6,80 +6,80 @@ namespace BlackJack.ProjectU.Common;
 
 public class SouShenProviderForBattleImplDefault : ISouShenProviderForBattle
 {
-	private IEnumerable<BattleType> _0024XEd()
+	private IEnumerable<BattleType> _0024Zjd()
 	{
 		return new List<BattleType>();
 	}
 
-	IEnumerable<BattleType> ISouShenProviderForBattle._0024uFd()
+	IEnumerable<BattleType> ISouShenProviderForBattle._0024Wkd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XEd
-		return this._0024XEd();
+		//ILSpy generated this explicit interface implementation from .override directive in $Zjd
+		return this._0024Zjd();
 	}
 
-	private bool _0024yEd(BattleType _1)
+	private bool _0024aJd(BattleType _1)
 	{
 		return false;
 	}
 
-	bool ISouShenProviderForBattle._0024UFd(BattleType _1)
+	bool ISouShenProviderForBattle._0024xkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yEd
-		return this._0024yEd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aJd
+		return this._0024aJd(_1);
 	}
 
-	private void _0024YEd(BattleType _1, PlayerTeamBattleFormationInfo _1)
-	{
-		throw new NotSupportedException();
-	}
-
-	void ISouShenProviderForBattle._0024vFd(BattleType _1, PlayerTeamBattleFormationInfo _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $YEd
-		this._0024YEd(_1, _1);
-	}
-
-	private bool _0024zEd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private void _0024AJd(BattleType _1, PlayerTeamBattleFormationInfo _1)
 	{
 		throw new NotSupportedException();
 	}
 
-	bool ISouShenProviderForBattle._0024VFd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	void ISouShenProviderForBattle._0024Xkd(BattleType _1, PlayerTeamBattleFormationInfo _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $zEd
-		return this._0024zEd(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $AJd
+		this._0024AJd(_1, _1);
 	}
 
-	private bool _0024ZEd(BattleType _1)
+	private bool _0024bJd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	{
+		throw new NotSupportedException();
+	}
+
+	bool ISouShenProviderForBattle._0024ykd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $bJd
+		return this._0024bJd(_1, _1, out _1);
+	}
+
+	private bool _0024BJd(BattleType _1)
 	{
 		return false;
 	}
 
-	bool ISouShenProviderForBattle._0024wFd(BattleType _1)
+	bool ISouShenProviderForBattle._0024Ykd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ZEd
-		return this._0024ZEd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $BJd
+		return this._0024BJd(_1);
 	}
 
-	private void _0024afd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024cJd(BattleType _1, PlayerTeamBattleFormationInfo _1)
 	{
 		throw new NotSupportedException();
 	}
 
-	void ISouShenProviderForBattle._0024WFd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ISouShenProviderForBattle._0024zkd(BattleType _1, PlayerTeamBattleFormationInfo _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $afd
-		this._0024afd(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $cJd
+		this._0024cJd(_1, _1);
 	}
 
-	private bool _0024Afd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024CJd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
 	{
 		throw new NotSupportedException();
 	}
 
-	bool ISouShenProviderForBattle._0024xFd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ISouShenProviderForBattle._0024Zkd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Afd
-		return this._0024Afd(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $CJd
+		return this._0024CJd(_1, _1, out _1);
 	}
 }

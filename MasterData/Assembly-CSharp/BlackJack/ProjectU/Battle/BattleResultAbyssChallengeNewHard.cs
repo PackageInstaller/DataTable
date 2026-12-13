@@ -19,9 +19,9 @@ public class BattleResultAbyssChallengeNewHard : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024Jod();
-		m_roundId = GameStaticVar.gamePlayer._0024kod();
-		m_isFirstHalf = GameStaticVar.gamePlayer._0024Kod();
+		m_levelId = GameStaticVar.gamePlayer._0024NSd();
+		m_roundId = GameStaticVar.gamePlayer._0024oSd();
+		m_isFirstHalf = GameStaticVar.gamePlayer._0024OSd();
 	}
 
 	protected override void OnStartResult()

@@ -465,7 +465,7 @@ public class FengShenEventDialogueUITask(string _1) : UITask(typeof(FengShenEven
 			{
 				if (IsNeedShowChoiceFrame && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattle != null && !BattleLocalManager.Instance.IsReplaying)
 				{
-					Singleton<BattleManager>.Instance.curBattle._0024DXA(0, _1);
+					Singleton<BattleManager>.Instance.curBattle._0024fXA(0, _1);
 				}
 				EventOnContinueDialogue();
 				if (!BattleLocalManager.Instance.IsReplaying)

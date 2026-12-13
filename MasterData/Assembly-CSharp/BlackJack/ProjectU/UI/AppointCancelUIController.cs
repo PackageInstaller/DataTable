@@ -171,9 +171,9 @@ public class AppointCancelUIController : UIControllerBase
 				m_norReward.AddRange(reward.Rewards);
 			}
 		}
-		m_highReward = BagItemHelper._0024NKB(m_highReward);
+		m_highReward = BagItemHelper._0024MLB(m_highReward);
 		m_highReward.Sort(BagUtilty.BagItemRareCompare2);
-		m_norReward = BagItemHelper._0024NKB(m_norReward);
+		m_norReward = BagItemHelper._0024MLB(m_norReward);
 		m_norReward.Sort(BagUtilty.BagItemRareCompare2);
 	}
 
@@ -241,16 +241,16 @@ public class AppointCancelUIController : UIControllerBase
 		m_text1.text = ConfAppoint.Name;
 		m_curProgeress.text = completeRound.ToString();
 		m_totalProgress.text = "/" + m_appointInfo.TotalRound;
-		m_lvText.text = GameStaticVar.gamePlayer._0024VdD().ToString();
+		m_lvText.text = GameStaticVar.gamePlayer._0024uiD().ToString();
 		int num2 = m_appointConf.PlayerExp * completeRound;
-		int differenceTotalExp = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024wdD(), 0, m_appointInfo.OriginPlayerLevel, m_appointInfo.OriginPlayerExp);
+		int differenceTotalExp = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024UiD(), 0, m_appointInfo.OriginPlayerLevel, m_appointInfo.OriginPlayerExp);
 		if (num2 > differenceTotalExp)
 		{
 			num2 = differenceTotalExp;
 		}
 		m_addExp = num2;
 		m_addExpTxt.text = ((m_appointInfo.OriginPlayerLevel == 1) ? "0" : num2.ToString());
-		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024WdD() / (float)GameStaticVar.gamePlayer._0024xdD();
+		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024viD() / (float)GameStaticVar.gamePlayer._0024ViD();
 		int num3 = m_appointInfo.LeftCompleteTimeSec + m_appointInfo.LeftRound * m_appointInfo.CompleteTimeSecPerRound;
 		m_endTime = m_appointInfo.StartTime.AddSeconds(num3);
 		m_emptyGroup.SetActiveSafely(_1: false);
@@ -258,19 +258,19 @@ public class AppointCancelUIController : UIControllerBase
 		{
 			m_emptyGroup.SetActiveSafely(_1: true);
 		}
-		bool flag = GameStaticVar.gamePlayer._0024Wod().State == AppointState.Complete && num < 1f;
+		bool flag = GameStaticVar.gamePlayer._0024Atd().State == AppointState.Complete && num < 1f;
 		m_winPointGroup.SetToUIStateExtra(flag ? "Stop" : "Common");
 		ShowTimes();
 	}
 
 	public int ShowAddProgress(int _1, int _1)
 	{
-		m_lvText.text = GameStaticVar.gamePlayer._0024VdD().ToString();
-		float num = (float)GameStaticVar.gamePlayer._0024WdD() / (float)GameStaticVar.gamePlayer._0024xdD();
+		m_lvText.text = GameStaticVar.gamePlayer._0024uiD().ToString();
+		float num = (float)GameStaticVar.gamePlayer._0024viD() / (float)GameStaticVar.gamePlayer._0024ViD();
 		m_addExpTxt.text = m_addExp.ToString();
 		if (m_addExp > 0)
 		{
-			int num2 = GameStaticVar.gamePlayer._0024VdD() - _1;
+			int num2 = GameStaticVar.gamePlayer._0024uiD() - _1;
 			StartCoroutine(UIUtility.AddProgressBar(m_levelProgress, m_levelProgress.fillAmount, num, num2, 0.2f));
 			return num2;
 		}
@@ -280,9 +280,9 @@ public class AppointCancelUIController : UIControllerBase
 	private void ShowFullTitle()
 	{
 		m_expProgressBar.fillAmount = 1f;
-		m_lvText.text = GameStaticVar.gamePlayer._0024VdD().ToString();
-		m_addExpTxt.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024VdD(), GameStaticVar.gamePlayer._0024WdD(), m_originLv, m_originExp).ToString();
-		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024WdD() / (float)GameStaticVar.gamePlayer._0024xdD();
+		m_lvText.text = GameStaticVar.gamePlayer._0024uiD().ToString();
+		m_addExpTxt.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, GameStaticVar.gamePlayer._0024uiD(), GameStaticVar.gamePlayer._0024viD(), m_originLv, m_originExp).ToString();
+		m_levelProgress.fillAmount = (float)GameStaticVar.gamePlayer._0024viD() / (float)GameStaticVar.gamePlayer._0024ViD();
 		ShowTimes();
 	}
 

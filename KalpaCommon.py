@@ -25,16 +25,20 @@ DLL_DIR = os.path.join(ROOT_DIR, "dll")
 SCHEMA_CACHE_DIR = os.path.join(MASTER_DIR, "schema")
 CS_SCHEMA_NAMESPACE = "BlackJack.ConfigData"
 
+# PC 端平台标识与 ServerSetting（来自 PC 客户端 StreamingAssets/Config/GameConfig.txt）
+PLATFORM_NAME = "StandaloneWindows64"
 SETTING_URL = (
-    "http://tdjclient.zlongame.com/TDJ/android_ob71/android_bilibili_serversetting.txt"
+    "http://tdjclient.zlongame.com/TDJ/android/android_gf_serversetting.txt"
 )
 UNITYCN_KEY_HEX = "426C61636B4A61636B54444A50726F6A"
 TARGET_BUNDLE_NAME = "configdata_abs.b"
-MANIFEST_BUNDLE_NAME = "assets_gameproject_runtimeassets_bundledataandroid_asset.b"
+MANIFEST_BUNDLE_NAME = (
+    "assets_gameproject_runtimeassets_bundledatastandalonewindows64_asset.b"
+)
 
 ASSETS_DIR = os.path.join(ROOT_DIR, "Assets")
 HOT_UPDATE_DIR = os.path.join(ROOT_DIR, "HotUpdate")
-HOT_UPDATE_REMOTE_DIR = "HotUpdateDatas/Default/Android"
+HOT_UPDATE_REMOTE_DIR = f"HotUpdateDatas/Default/{PLATFORM_NAME}"
 # hotupdate 模式下需要自动原地解密的 UnityCN AssetBundle
 HOTUPDATE_AUTO_DECRYPT_BUNDLES = ("gameentryres.b", "gameentryscene.b")
 HOTUPDATE_MAIN_DLL_NAME = "Assembly-CSharp.dll.bytes"
@@ -90,5 +94,13 @@ def save_json_file(path: Path, data: Any) -> None:
 
 def mode_root(out_root: Optional[str]) -> Path:
     return Path(out_root) if out_root else Path(ROOT_DIR)
+
+
+def assets_platform_dir(out_root: Optional[str]) -> Path:
+    return mode_root(out_root) / "Assets" / PLATFORM_NAME
+
+
+def hotupdate_platform_dir(out_root: Optional[str]) -> Path:
+    return mode_root(out_root) / "HotUpdate" / "Default" / PLATFORM_NAME
 
 

@@ -10,7 +10,7 @@ public sealed class SelfBuildSectDataSection : SelfBuildSectDataSectionBase, ICl
 	{
 		ClearInitedData();
 		SelfBuildSectDataSectionNtf selfBuildSectDataSectionNtf = _1 as SelfBuildSectDataSectionNtf;
-		_0024jcb((ushort)selfBuildSectDataSectionNtf.Version, (ushort)selfBuildSectDataSectionNtf.Version);
+		_0024Kcb((ushort)selfBuildSectDataSectionNtf.Version, (ushort)selfBuildSectDataSectionNtf.Version);
 		ServerSeasonId = selfBuildSectDataSectionNtf.ServerSeasonId;
 		ServerSeasonStage = (SBSectSeasonStage)selfBuildSectDataSectionNtf.ServerSeasonStage;
 		Force = selfBuildSectDataSectionNtf.Force;
@@ -18,8 +18,8 @@ public sealed class SelfBuildSectDataSection : SelfBuildSectDataSectionBase, ICl
 		SBSectInited = selfBuildSectDataSectionNtf.SBSectInited;
 		foreach (ProSBSectCharacterInfo sectChar in selfBuildSectDataSectionNtf.SectCharList)
 		{
-			SBSectCharacterInfo sBSectCharacterInfo = PBTransformer._0024LDB(sectChar);
-			_0024bRc(sBSectCharacterInfo);
+			SBSectCharacterInfo sBSectCharacterInfo = PBTransformer._0024zDB(sectChar);
+			_0024wVc(sBSectCharacterInfo);
 		}
 		HomeStyleId = selfBuildSectDataSectionNtf.HomeStyleId;
 		if (selfBuildSectDataSectionNtf.HomeStyleIds.Count > 0)
@@ -48,24 +48,24 @@ public sealed class SelfBuildSectDataSection : SelfBuildSectDataSectionBase, ICl
 		ShiTuRelationIsReady = selfBuildSectDataSectionNtf.ShiTuRelationIsReady;
 		if (selfBuildSectDataSectionNtf.CustomizedActorInfo != null)
 		{
-			CustomizedActorInfo = PBTransformer._0024KDB(selfBuildSectDataSectionNtf.CustomizedActorInfo);
+			CustomizedActorInfo = PBTransformer._0024yDB(selfBuildSectDataSectionNtf.CustomizedActorInfo);
 		}
 		if (selfBuildSectDataSectionNtf.CurSeasonInfo != null)
 		{
-			SeasonInfo = PBTransformer._0024nDB(selfBuildSectDataSectionNtf.CurSeasonInfo);
+			SeasonInfo = PBTransformer._0024AeB(selfBuildSectDataSectionNtf.CurSeasonInfo);
 		}
 		ReputationClaimedLevel = selfBuildSectDataSectionNtf.ReputationClaimedLevel;
 		foreach (ProSBSectOrganSurgeryInfo organSurgeryInfo in selfBuildSectDataSectionNtf.OrganSurgeryInfos)
 		{
-			m_organSurgeryInfos.Add(PBTransformer._0024AeB(organSurgeryInfo));
+			m_organSurgeryInfos.Add(PBTransformer._0024oeB(organSurgeryInfo));
 		}
 		foreach (ProSBSectOrganInfo organInfo in selfBuildSectDataSectionNtf.OrganInfos)
 		{
-			m_organInfos.Add(PBTransformer._0024BeB(organInfo));
+			m_organInfos.Add(PBTransformer._0024peB(organInfo));
 		}
 		if (selfBuildSectDataSectionNtf.HuanShouCommonInfo != null)
 		{
-			HuanShouCommonInfo = PBTransformer._0024neB(selfBuildSectDataSectionNtf.HuanShouCommonInfo);
+			HuanShouCommonInfo = PBTransformer._0024AEB(selfBuildSectDataSectionNtf.HuanShouCommonInfo);
 		}
 	}
 }

@@ -9,48 +9,48 @@ public class ActorBufReplaceByAttr : ActorBufTriggerable
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		return true;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024SEC();
-		m_owner._0024oab(m_owner, true);
-		Grid2D grid2D = m_owner._0024pbC();
-		int num = ((_0024yr() != 0) ? _0024yr() : m_owner.GetHpPercent());
-		bool flag = _0024El()._0024bAd(_0024xr(), m_owner._0024fbC(), num, (int)m_owner._0024kbC(), m_owner._0024JbC(), grid2D.m_x, grid2D.m_y, null, out var , out var _2);
+		m_owner._0024OjC();
+		m_owner._0024Pab(m_owner, true);
+		Grid2D grid2D = m_owner._0024lFC();
+		int num = ((_0024Xr() != 0) ? _0024Xr() : m_owner.GetHpPercent());
+		bool flag = _0024El()._0024dfd(_0024Wr(), m_owner._0024bFC(), num, (int)m_owner._0024gFC(), m_owner._0024FFC(), grid2D.m_x, grid2D.m_y, null, out var , out var _2);
 		if (!flag)
 		{
-			DebugUtility._0024Pdb("ActorBufReplaceByAttr::OnTriggerAction SummonActor fail errCode:{0}", _2);
+			DebugUtility._0024rdb("ActorBufReplaceByAttr::OnTriggerAction SummonActor fail errCode:{0}", _2);
 		}
 		else
 		{
-			._0024IaC();
+			._0024eEC();
 		}
 		if (flag)
 		{
-			_0024El()._0024bab();
-			_0024El()._0024Nab(m_owner, , _0024Xr());
+			_0024El()._0024Cab();
+			_0024El()._0024pab(m_owner, , _0024xr());
 			BattleEventOnActorMove battleEventOnActorMove = new BattleEventOnActorMove( as BattleActorChar);
-			_0024El()._0024pAd(battleEventOnActorMove);
+			_0024El()._0024rfd(battleEventOnActorMove);
 		}
-		_0024El()._0024JAd();
-		_0024El()._0024bab();
+		_0024El()._0024Lfd();
+		_0024El()._0024Cab();
 	}
 
-	protected int _0024xr()
+	protected int _0024Wr()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024Xr()
+	protected int _0024xr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024yr()
+	protected int _0024Xr()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

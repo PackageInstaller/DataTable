@@ -8,11 +8,11 @@ public class AttackInfo
 
 	public ActorSkillBase m_srcSkill;
 
-	private readonly List<AttackEffectInfo> _0024Vv = new List<AttackEffectInfo>();
+	private readonly List<AttackEffectInfo> _0024zv = new List<AttackEffectInfo>();
 
-	public void _0024uyA(BattleActorBase _1, DamageInfo _1, HealInfo _1)
+	public void _0024VyA(BattleActorBase _1, DamageInfo _1, HealInfo _1)
 	{
-		_0024Vv.Add(new AttackEffectInfo
+		_0024zv.Add(new AttackEffectInfo
 		{
 			m_destActor = _1,
 			m_damageInfo = _1,
@@ -22,7 +22,7 @@ public class AttackInfo
 		{
 			for (int i = 0; i < _1.m_reverseHealInfo.Count; i++)
 			{
-				_0024Vv.Add(new AttackEffectInfo
+				_0024zv.Add(new AttackEffectInfo
 				{
 					m_destActor = _1,
 					m_damageInfo = _1.m_reverseHealInfo.get_Item(i),
@@ -36,7 +36,7 @@ public class AttackInfo
 		}
 		foreach (HealInfo item in _1.m_reverseDamageInfo)
 		{
-			_0024Vv.Add(new AttackEffectInfo
+			_0024zv.Add(new AttackEffectInfo
 			{
 				m_destActor = _1,
 				m_damageInfo = null,
@@ -45,29 +45,29 @@ public class AttackInfo
 		}
 	}
 
-	public IEnumerable<AttackEffectInfo> _0024UyA()
+	public IEnumerable<AttackEffectInfo> _0024wyA()
 	{
-		return _0024Vv;
+		return _0024zv;
 	}
 
-	public AttackEffectInfo _0024vyA(BattleActorBase _1)
+	public AttackEffectInfo _0024WyA(BattleActorBase _1)
 	{
-		return _0024Vv.Find((AttackEffectInfo attackEffectInfo) => attackEffectInfo.m_destActor == _1);
+		return _0024zv.Find((AttackEffectInfo attackEffectInfo) => attackEffectInfo.m_destActor == _1);
 	}
 
-	public void _0024VyA(AttackInfo _1)
+	public void _0024xyA(AttackInfo _1)
 	{
-		foreach (AttackEffectInfo item in _1._0024Vv)
+		foreach (AttackEffectInfo item in _1._0024zv)
 		{
-			AttackEffectInfo attackEffectInfo = _0024vyA(item.m_destActor);
+			AttackEffectInfo attackEffectInfo = _0024WyA(item.m_destActor);
 			if (attackEffectInfo == null)
 			{
-				AttackEffectInfo attackEffectInfo2 = item._0024WyA();
+				AttackEffectInfo attackEffectInfo2 = item._0024yyA();
 				if (attackEffectInfo2.m_damageInfo != null && attackEffectInfo2.m_damageInfo.AllDamage > 0)
 				{
 					attackEffectInfo2.m_dmgCount = 1;
 				}
-				_0024Vv.Add(attackEffectInfo2);
+				_0024zv.Add(attackEffectInfo2);
 				continue;
 			}
 			AttackEffectInfo attackEffectInfo3 = item;

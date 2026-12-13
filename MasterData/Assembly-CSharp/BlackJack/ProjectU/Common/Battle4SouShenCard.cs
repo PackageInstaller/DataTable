@@ -16,16 +16,16 @@ public class Battle4SouShenCard : Battle4MultiPlayer
 	{
 	}
 
-	protected override bool _0024zXC(BattleInitInfo _1)
+	protected override bool _0024bCd(BattleInitInfo _1)
 	{
 		if (_1.m_battleParams.Count > 0)
 		{
 			m_battleMode = _1.m_battleParams.get_Item(0);
 		}
-		return base._0024zXC(_1);
+		return base._0024bCd(_1);
 	}
 
-	protected override void _0024ZXC()
+	protected override void _0024BCd()
 	{
 		m_compCardGroup = new BattleCompSouShenCardGroup(this);
 		m_compBattleEventPipe = new BattleCompSouShenBattleEventPipe(this);
@@ -33,188 +33,188 @@ public class Battle4SouShenCard : Battle4MultiPlayer
 		m_compList.Add(m_compBattleEventPipe);
 	}
 
-	protected override BattleCompRebuild _0024hyC(BattleRecord _1, bool _1, bool _1, bool _1, bool _1 = false)
+	protected override BattleCompRebuild _0024jCd(BattleRecord _1, bool _1, bool _1, bool _1, bool _1 = false)
 	{
 		return new BattleCompRebuild4SouShenCard(this, _1, _1, _1, _1, _1);
 	}
 
-	protected override BattleCompFormationSetupBase _0024VXC()
+	protected override BattleCompFormationSetupBase _0024Xcd()
 	{
 		return new BattleCompFormationSetupSouShenCard(this, m_playerTeamInitFormations, m_formationConfirmTimeout);
 	}
 
-	protected override BattleCompEventPipe _0024IyC()
+	protected override BattleCompEventPipe _0024KCd()
 	{
 		return new BattleCompEventPipe4SouShenCard(this);
 	}
 
-	protected override BattleCompFightBase _0024wXC()
+	protected override BattleCompFightBase _0024ycd()
 	{
 		return new BattleCompFight4SouShenCard(this, m_playerTeamInputTimeout);
 	}
 
-	protected override BattleCompRuleBase _0024xXC()
+	protected override BattleCompRuleBase _0024zcd()
 	{
 		return new BattleCompRuleTeamRotation(this);
 	}
 
-	protected override BattleCompReferee _0024jyC()
+	protected override BattleCompReferee _0024lCd()
 	{
 		return new BattleCompReferee4SouShenCard(this);
 	}
 
-	protected override BattleCompPlayerEnv _0024myC()
+	protected override BattleCompPlayerEnv _0024oCd()
 	{
 		return new BattleCompPlayerEnv4SouShenCard(this, m_playerEnvironmentInfos);
 	}
 
-	public override IBattleCompSouShenCardGroup _0024ZyC()
+	public override IBattleCompSouShenCardGroup _0024Bdd()
 	{
 		return m_compCardGroup;
 	}
 
-	public override IBattleCompSouShenBattleEventPipe _0024aYC()
+	public override IBattleCompSouShenBattleEventPipe _0024cdd()
 	{
 		return m_compBattleEventPipe;
 	}
 
-	public override void _0024ZYC(ControllerId _1, IEnumerable<int> _1)
+	public override void _0024BDd(ControllerId _1, IEnumerable<int> _1)
 	{
-		m_compCardGroup._0024orC(_1, _1);
+		m_compCardGroup._0024QVC(_1, _1);
 	}
 
-	public override void _0024AzC(ControllerId _1)
+	public override void _0024CDd(ControllerId _1)
 	{
-		m_compCardGroup._0024vrC(_1);
+		m_compCardGroup._0024XVC(_1);
 	}
 
-	public override int _0024frC(ControllerId _1, BattleSouShenCard _1)
+	public override int _0024HVC(ControllerId _1, BattleSouShenCard _1)
 	{
-		return m_compCardGroup._0024frC(_1, _1);
+		return m_compCardGroup._0024HVC(_1, _1);
 	}
 
-	public override IEnumerable<SouShenCardDebugInfo> _0024FrC(ControllerId _1)
+	public override IEnumerable<SouShenCardDebugInfo> _0024iVC(ControllerId _1)
 	{
-		return m_compCardGroup._0024FrC(_1);
+		return m_compCardGroup._0024iVC(_1);
 	}
 
-	public override IEnumerable<SouShenCardDebugInfo> _0024grC(ControllerId _1)
+	public override IEnumerable<SouShenCardDebugInfo> _0024IVC(ControllerId _1)
 	{
-		return m_compCardGroup._0024grC(_1);
+		return m_compCardGroup._0024IVC(_1);
 	}
 
-	public override IEnumerable<int> _0024GrC(ControllerId _1)
+	public override IEnumerable<int> _0024jVC(ControllerId _1)
 	{
-		return m_compCardGroup._0024GrC(_1);
+		return m_compCardGroup._0024jVC(_1);
 	}
 
-	public override List<int> _0024hrC(ControllerId _1, BattleSouShenCard _1)
+	public override List<int> _0024JVC(ControllerId _1, BattleSouShenCard _1)
 	{
-		return m_compCardGroup._0024hrC(_1, _1);
+		return m_compCardGroup._0024JVC(_1, _1);
 	}
 
-	public override IEnumerable<XiyouRelicInfo> _0024HrC()
+	public override IEnumerable<XiyouRelicInfo> _0024kVC()
 	{
-		return m_compCardGroup._0024HrC();
+		return m_compCardGroup._0024kVC();
 	}
 
-	public override void _0024uzC(bool _1)
+	public override void _0024wDd(bool _1)
 	{
-		m_compReferee._0024KVC(_1);
+		m_compReferee._0024Mad(_1);
 	}
 
-	public override int _0024QZC()
+	public override int _0024Sed()
 	{
 		return m_battleMode;
 	}
 
-	public override bool _0024XXC()
+	public override bool _0024Zcd()
 	{
 		return true;
 	}
 
-	public override IEnumerable<CardRecord> _0024BrC()
+	public override IEnumerable<CardRecord> _0024eVC()
 	{
-		return m_compCardGroup._0024BrC();
+		return m_compCardGroup._0024eVC();
 	}
 
-	public override IEnumerable<CardRecord> _0024crC(int _1)
+	public override IEnumerable<CardRecord> _0024EVC(int _1)
 	{
-		return m_compCardGroup._0024crC(_1);
+		return m_compCardGroup._0024EVC(_1);
 	}
 
-	public override IEnumerable<SouShenCardStat> _0024CrC()
+	public override IEnumerable<SouShenCardStat> _0024fVC()
 	{
-		return m_compCardGroup._0024CrC();
+		return m_compCardGroup._0024fVC();
 	}
 
-	public override bool _0024drC(ControllerId _1, int _1, out int _1)
+	public override bool _0024FVC(ControllerId _1, int _1, out int _1)
 	{
-		return m_compCardGroup._0024drC(_1, _1, out _1);
+		return m_compCardGroup._0024FVC(_1, _1, out _1);
 	}
 
-	public override void _0024DrC(ControllerId _1, int _1)
+	public override void _0024gVC(ControllerId _1, int _1)
 	{
-		m_compCardGroup._0024DrC(_1, _1);
+		m_compCardGroup._0024gVC(_1, _1);
 	}
 
-	public override void _0024erC(ControllerId _1, int _1)
+	public override void _0024GVC(ControllerId _1, int _1)
 	{
-		m_compCardGroup._0024erC(_1, _1);
+		m_compCardGroup._0024GVC(_1, _1);
 	}
 
-	public override void _0024ErC(ControllerId _1, int _1)
+	public override void _0024hVC(ControllerId _1, int _1)
 	{
-		m_compCardGroup._0024ErC(_1, _1);
+		m_compCardGroup._0024hVC(_1, _1);
 	}
 
-	public override void _0024VZC(ControllerId _1, int _1)
+	public override void _0024Xed(ControllerId _1, int _1)
 	{
-		(m_compPlayerEnv as BattleCompPlayerEnv4SouShenCard)._0024xzA(_1, _1);
+		(m_compPlayerEnv as BattleCompPlayerEnv4SouShenCard)._0024YzA(_1, _1);
 	}
 
-	public override List<BattleSouShenCard> _0024XQC(ControllerId _1)
+	public override List<BattleSouShenCard> _0024aVC(ControllerId _1)
 	{
-		return m_compCardGroup._0024XQC(_1);
+		return m_compCardGroup._0024aVC(_1);
 	}
 
-	public override BattleSouShenCard _0024yQC(ControllerId _1, int _1)
+	public override BattleSouShenCard _0024AVC(ControllerId _1, int _1)
 	{
-		return m_compCardGroup._0024yQC(_1, _1);
+		return m_compCardGroup._0024AVC(_1, _1);
 	}
 
-	public override BattleSouShenCard _0024YQC(ControllerId _1, int _1)
+	public override BattleSouShenCard _0024bVC(ControllerId _1, int _1)
 	{
-		return m_compCardGroup._0024YQC(_1, _1);
+		return m_compCardGroup._0024bVC(_1, _1);
 	}
 
-	public override BattleActorBase _0024zQC(ControllerId _1, int _1)
+	public override BattleActorBase _0024BVC(ControllerId _1, int _1)
 	{
-		return m_compCardGroup._0024zQC(_1, _1);
+		return m_compCardGroup._0024BVC(_1, _1);
 	}
 
-	public override int _0024ZQC(ControllerId _1)
+	public override int _0024cVC(ControllerId _1)
 	{
-		return m_compCardGroup._0024ZQC(_1);
+		return m_compCardGroup._0024cVC(_1);
 	}
 
-	public override int _0024arC(ControllerId _1)
+	public override int _0024CVC(ControllerId _1)
 	{
-		return m_compCardGroup._0024arC(_1);
+		return m_compCardGroup._0024CVC(_1);
 	}
 
-	public override int _0024ArC(ControllerId _1)
+	public override int _0024dVC(ControllerId _1)
 	{
-		return m_compCardGroup._0024ArC(_1);
+		return m_compCardGroup._0024dVC(_1);
 	}
 
-	public override void _0024brC(ControllerId _1, int _1)
+	public override void _0024DVC(ControllerId _1, int _1)
 	{
-		m_compCardGroup._0024brC(_1, _1);
+		m_compCardGroup._0024DVC(_1, _1);
 	}
 
-	public override List<int> _0024BzC(ControllerId _1, int _1, ConfigDataSouShenEffectInfo _1)
+	public override List<int> _0024DDd(ControllerId _1, int _1, ConfigDataSouShenEffectInfo _1)
 	{
-		return m_compCardGroup._0024OrC(_1, _1, _1);
+		return m_compCardGroup._0024rVC(_1, _1, _1);
 	}
 }

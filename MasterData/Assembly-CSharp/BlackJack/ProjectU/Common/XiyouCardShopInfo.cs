@@ -6,27 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouCardShopInfo
 {
 	[CompilerGenerated]
-	private XiyouOpenedCardPackInfo _0024jUA;
+	private XiyouOpenedCardPackInfo _0024aWA;
 
 	[CompilerGenerated]
-	private int _0024JUA;
+	private int _0024AWA;
 
 	public Dictionary<int, int> PackId2Count = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private int _0024kUA;
+	private int _0024bWA;
 
 	public XiyouOpenedCardPackInfo OpenedPackInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jUA;
+			return _0024aWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jUA = value;
+			_0024aWA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class XiyouCardShopInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JUA;
+			return _0024AWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JUA = value;
+			_0024AWA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class XiyouCardShopInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kUA;
+			return _0024bWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kUA = value;
+			_0024bWA = value;
 		}
 	}
 }

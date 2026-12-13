@@ -81,14 +81,14 @@ public class BattleBuffGroupUIController : UIControllerBase
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UIAttachActorBuf, OnAttachBuf);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UIDetachActorBuf, OnDetachBuf);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIAttachActorBuf, OnAttachBuf);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIDetachActorBuf, OnDetachBuf);
 	}
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UIAttachActorBuf, OnAttachBuf);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UIDetachActorBuf, OnDetachBuf);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIAttachActorBuf, OnAttachBuf);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIDetachActorBuf, OnDetachBuf);
 	}
 
 	private void OnAttachBuf(int _1)

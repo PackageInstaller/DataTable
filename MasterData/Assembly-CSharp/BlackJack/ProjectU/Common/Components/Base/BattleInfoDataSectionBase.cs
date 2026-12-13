@@ -7,7 +7,7 @@ public class BattleInfoDataSectionBase : DataSection
 {
 	public BattleInfo m_battleInfo = new BattleInfo();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Battle;
 	}

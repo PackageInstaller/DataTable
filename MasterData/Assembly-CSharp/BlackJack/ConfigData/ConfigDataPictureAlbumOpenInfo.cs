@@ -147,7 +147,7 @@ public sealed class ConfigDataPictureAlbumOpenInfo : IMessage<ConfigDataPictureA
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DesStrKey
@@ -162,7 +162,7 @@ public sealed class ConfigDataPictureAlbumOpenInfo : IMessage<ConfigDataPictureA
 		}
 	}
 
-	public string Des => ConfigDataUtils._0024kGb(DesStrKey);
+	public string Des => ConfigDataUtils._0024MGb(DesStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPictureAlbumOpenInfo()

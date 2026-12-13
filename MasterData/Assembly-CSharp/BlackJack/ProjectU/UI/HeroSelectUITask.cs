@@ -102,9 +102,9 @@ public sealed class HeroSelectUITask(string _1) : UITask(typeof(HeroSelectUITask
 
 	private void CollectNameImage()
 	{
-		foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AhD())
+		foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024QeC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024MIC());
 			if (configDataCharacterInfo != null)
 			{
 				m_assets.Add(configDataCharacterInfo.GetCharacterHeadIconPath(configDataCharacterInfo.CharacterShowId));

@@ -14,8 +14,8 @@ public static class AccumulateSelectCardHelper
 		{
 			return 0;
 		}
-		int phaseId = _1._0024sce();
-		List<AccumulateSelectCardPhaseInfo> list = _1._0024Qce();
+		int phaseId = _1._0024eIe();
+		List<AccumulateSelectCardPhaseInfo> list = _1._0024CIe();
 		if (phaseId == 0)
 		{
 			phaseId = list.get_Item(list.Count - 1).PhaseId;
@@ -23,18 +23,18 @@ public static class AccumulateSelectCardHelper
 		for (int num = list.FindIndex((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo2) => accumulateSelectCardPhaseInfo2.PhaseId == phaseId); num >= 0; num--)
 		{
 			AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = list.get_Item(num);
-			if (_1._0024qce(accumulateSelectCardPhaseInfo.PhaseId, AccumulateSelectCardReceiveRewardType.PhaseReward, out var _2))
+			if (_1._0024cIe(accumulateSelectCardPhaseInfo.PhaseId, AccumulateSelectCardReceiveRewardType.PhaseReward, out var _2))
 			{
 				return accumulateSelectCardPhaseInfo.ConfigData.PhaseReward;
 			}
 			for (int num2 = accumulateSelectCardPhaseInfo.MilestoneInfos.Count - 1; num2 >= 0; num2--)
 			{
 				AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = accumulateSelectCardPhaseInfo.MilestoneInfos.get_Item(num2);
-				if (_1._0024qce(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneReward, out _2))
+				if (_1._0024cIe(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneReward, out _2))
 				{
 					return accumulateSelectCardMilestoneInfo.ConfigData.MilestoneReward;
 				}
-				if (_1._0024qce(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out _2))
+				if (_1._0024cIe(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out _2))
 				{
 					RepeatedField<AccumulateSelectCardReward> selectCardRewards = accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards;
 					for (int num3 = selectCardRewards.Count - 1; num3 >= 0; num3--)
@@ -56,8 +56,8 @@ public static class AccumulateSelectCardHelper
 		{
 			return 0;
 		}
-		int phaseId = _1._0024sce();
-		List<AccumulateSelectCardPhaseInfo> list = _1._0024Qce();
+		int phaseId = _1._0024eIe();
+		List<AccumulateSelectCardPhaseInfo> list = _1._0024CIe();
 		if (phaseId == 0)
 		{
 			phaseId = list.get_Item(list.Count - 1).PhaseId;
@@ -65,18 +65,18 @@ public static class AccumulateSelectCardHelper
 		for (int num = list.FindIndex((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo2) => accumulateSelectCardPhaseInfo2.PhaseId == phaseId); num >= 0; num--)
 		{
 			AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = list.get_Item(num);
-			if (_1._0024qce(accumulateSelectCardPhaseInfo.PhaseId, AccumulateSelectCardReceiveRewardType.PhaseReward, out var _2))
+			if (_1._0024cIe(accumulateSelectCardPhaseInfo.PhaseId, AccumulateSelectCardReceiveRewardType.PhaseReward, out var _2))
 			{
 				return accumulateSelectCardPhaseInfo.PhaseId;
 			}
 			for (int num2 = accumulateSelectCardPhaseInfo.MilestoneInfos.Count - 1; num2 >= 0; num2--)
 			{
 				AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = accumulateSelectCardPhaseInfo.MilestoneInfos.get_Item(num2);
-				if (_1._0024qce(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneReward, out _2))
+				if (_1._0024cIe(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneReward, out _2))
 				{
 					return accumulateSelectCardPhaseInfo.PhaseId;
 				}
-				if (_1._0024qce(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out _2))
+				if (_1._0024cIe(accumulateSelectCardMilestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out _2))
 				{
 					RepeatedField<AccumulateSelectCardReward> selectCardRewards = accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards;
 					for (int num3 = selectCardRewards.Count - 1; num3 >= 0; num3--)

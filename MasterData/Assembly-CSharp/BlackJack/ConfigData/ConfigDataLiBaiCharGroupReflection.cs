@@ -12,7 +12,7 @@ public static class ConfigDataLiBaiCharGroupReflection
 
 	static ConfigDataLiBaiCharGroupReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch5Db25maWdEYXRhTGlCYWlDaGFyR3JvdXAucHJvdG8SFEJsYWNrSmFjay5D\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\n            aW5lLnByb3RvIlMKGENvbmZpZ0RhdGFMaUJhaUNoYXJHcm91cBIKCgJJRBgC\n            IAEoBRIOCgZDaGFySWQYAyADKAUSDQoFUmFkaW8YBCABKAkSDAoEVGltZRgF\n            IAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch5Db25maWdEYXRhTGlCYWlDaGFyR3JvdXAucHJvdG8SFEJsYWNrSmFjay5D\r\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\r\n            aW5lLnByb3RvIlMKGENvbmZpZ0RhdGFMaUJhaUNoYXJHcm91cBIKCgJJRBgC\r\n            IAEoBRIOCgZDaGFySWQYAyADKAUSDQoFUmFkaW8YBCABKAkSDAoEVGltZRgF\r\n            IAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

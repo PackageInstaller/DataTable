@@ -9,12 +9,12 @@ public class ActorBufActiveCondLeaveState : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		if (!battleActorChar._0024QbC())
+		if (!battleActorChar._0024MFC())
 		{
-			return battleActorChar._0024sEC();
+			return battleActorChar._0024ojC();
 		}
 		return true;
 	}

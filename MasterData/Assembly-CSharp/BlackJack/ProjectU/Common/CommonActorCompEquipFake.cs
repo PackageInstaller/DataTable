@@ -6,75 +6,75 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompEquipFake : CommonActorCompBase, ICommonActorCompEquip, ICommonActorComp, ICommonActorEquip
 {
-	public int _0024SIC(CharacterEquipType _1)
+	public int _0024pnC(CharacterEquipType _1)
 	{
 		return 1;
 	}
 
-	public IEnumerable<CharacterEquipInstanceInfo> _0024tIC()
+	public IEnumerable<CharacterEquipInstanceInfo> _0024PnC()
 	{
 		return EnumerableEmptyRefs.EmptyEquips;
 	}
 
-	public void _0024TIC(CharacterEquipType _1)
+	public void _0024qnC(CharacterEquipType _1)
 	{
 	}
 
-	public void _0024uIC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024QnC(CharacterEquipType _1, InstanceBagItem _1)
 	{
 	}
 
-	public void _0024UIC(CharacterEquipType _1)
+	public void _0024rnC(CharacterEquipType _1)
 	{
 	}
 
-	public bool _0024vIC(InstanceBagItem _1, out int _1)
+	public bool _0024RnC(InstanceBagItem _1, out int _1)
 	{
 		_1 = int.MinValue;
 		return false;
 	}
 
-	public void _0024VIC(CharacterEquipType _1, int _1)
+	public void _0024snC(CharacterEquipType _1, int _1)
 	{
 	}
 
-	public void _0024WIC(CharacterEquipType _1)
+	public void _0024tnC(CharacterEquipType _1)
 	{
 	}
 
-	public bool _0024wIC(CharacterEquipType _1, InstanceBagItem _1)
+	public bool _0024SnC(CharacterEquipType _1, InstanceBagItem _1)
 	{
 		return false;
 	}
 
-	public int _0024xIC()
+	public int _0024TnC()
 	{
 		return 0;
 	}
 
-	public Dictionary<CharacterEquipType, InstanceBagItem> _0024XIC()
+	public Dictionary<CharacterEquipType, InstanceBagItem> _0024unC()
 	{
 		return new Dictionary<CharacterEquipType, InstanceBagItem>(EqualityComparer.m_characterEquipTypeComparer);
 	}
 
-	public InstanceBagItem _0024yIC(CharacterEquipType _1)
+	public InstanceBagItem _0024UnC(CharacterEquipType _1)
 	{
 		return null;
 	}
 
-	public void _0024YIC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024vnC(CharacterEquipType _1, InstanceBagItem _1)
 	{
 	}
 
-	public void _0024zIC(Action _1)
+	public void _0024VnC(Action _1)
 	{
 	}
 
-	public void _0024ZIC(Action<CharacterEquipType, int> _1)
+	public void _0024wnC(Action<CharacterEquipType, int> _1)
 	{
 	}
 
-	public void _0024ajC(Action<CharacterEquipType> _1)
+	public void _0024WnC(Action<CharacterEquipType> _1)
 	{
 	}
 

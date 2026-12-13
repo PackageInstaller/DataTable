@@ -34,9 +34,9 @@ public class GuildExpeditMonsterTipUIController : MonoBehaviour
 
 	public void UpdateInfo(IGuild _1)
 	{
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = _1?._0024vwc();
-		ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ((iLBGuildExpeditionActivityBase == null) ? null : ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024Fwc()));
-		ConfigDataGuildExpeditionInfo configDataGuildExpeditionInfo = iLBGuildExpeditionActivityBase?._0024Hwc();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = _1?._0024rAC();
+		ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ((iLBGuildExpeditionActivityBase == null) ? null : ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024BAC()));
+		ConfigDataGuildExpeditionInfo configDataGuildExpeditionInfo = iLBGuildExpeditionActivityBase?._0024DAC();
 		if (configDataGuildBossGroupInfo == null || configDataGuildExpeditionInfo == null)
 		{
 			gameObject.SetActive(value: false);
@@ -57,7 +57,7 @@ public class GuildExpeditMonsterTipUIController : MonoBehaviour
 		gameObject.SetActive(num > 0);
 		if (num > 0)
 		{
-			List<GuildExpeditionFightInfo> list = ((_1?._0024vwc())?._0024fwc())?._0024cwc();
+			List<GuildExpeditionFightInfo> list = ((_1?._0024rAC())?._0024bAC())?._0024yaC();
 			m_battleNum.text = ((list != null) ? list.Count.ToString() : "0");
 			ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(num);
 			m_battleStateCtrl.SetToUIStateExtra(num2 switch

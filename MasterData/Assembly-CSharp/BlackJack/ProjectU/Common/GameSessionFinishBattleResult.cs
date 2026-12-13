@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class GameSessionFinishBattleResult
 {
 	[CompilerGenerated]
-	private int _0024ghA;
+	private int _0024jhA;
 
 	public List<BagItem> CompletedRewards = new List<BagItem>();
 
@@ -21,12 +21,12 @@ public class GameSessionFinishBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024ghA;
+			return _0024jhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ghA = value;
+			_0024jhA = value;
 		}
 	}
 }

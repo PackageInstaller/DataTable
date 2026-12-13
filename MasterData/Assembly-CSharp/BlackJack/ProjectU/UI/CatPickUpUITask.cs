@@ -21,7 +21,7 @@ public class CatPickUpUITask(string _1) : RotaryTableBaseUITask(_1)
 		new LayerDesc
 		{
 			m_layerName = "CatPickUpUILayer",
-			m_layerResPath = ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_CatPickUpMainLayerResPath),
+			m_layerResPath = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_CatPickUpMainLayerResPath),
 			m_isUILayer = true
 		},
 		new LayerDesc
@@ -238,18 +238,18 @@ public class CatPickUpUITask(string _1) : RotaryTableBaseUITask(_1)
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD((int)_1);
+			FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
 			int _2 = int.MinValue;
-			if (GameStaticVar.gamePlayer._0024uRd(fixedStore, fixedStoreItem, _1, out _2))
+			if (GameStaticVar.gamePlayer._0024ywd(fixedStore, fixedStoreItem, _1, out _2))
 			{
 				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask((int)_1, _1, -1, _1);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;
@@ -259,7 +259,7 @@ public class CatPickUpUITask(string _1) : RotaryTableBaseUITask(_1)
 			StoreUICtrl.OnStoreError(_2, fixedStoreItem);
 			if (_2 == 5002)
 			{
-				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024KHb(), m_currIntent, StoreUICtrl.CloseWndBuy);
+				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024nHb(), m_currIntent, StoreUICtrl.CloseWndBuy);
 			}
 		}
 		return false;
@@ -286,7 +286,7 @@ public class CatPickUpUITask(string _1) : RotaryTableBaseUITask(_1)
 		}
 		m_isTen = _1;
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024SlD(RotaryTableUtils.GetActivityId(), m_isTen, out _2))
+		if (GameStaticVar.gamePlayer._0024IQD(RotaryTableUtils.GetActivityId(), m_isTen, out _2))
 		{
 			DoRoll();
 		}
@@ -301,26 +301,26 @@ public class CatPickUpUITask(string _1) : RotaryTableBaseUITask(_1)
 				{
 					continue;
 				}
-				FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD((int)value.StoreID);
+				FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)value.StoreID);
 				if (fixedStore != null)
 				{
-					FixedStoreItem fixedStoreItem = fixedStore._0024Iib(value.ID);
-					if (fixedStoreItem != null && fixedStoreItem._0024uHb(1))
+					FixedStoreItem fixedStoreItem = fixedStore._0024lib(value.ID);
+					if (fixedStoreItem != null && fixedStoreItem._0024WHb(1))
 					{
 						storeId = value.StoreID;
 						storeItemId = value.ID;
 					}
 				}
 			}
-			FixedStore fixedStore2 = GameStaticVar.gamePlayer._0024nOD((int)storeId);
-			FixedStoreItem fixedStoreItem2 = fixedStore2?._0024Iib(storeItemId);
+			FixedStore fixedStore2 = GameStaticVar.gamePlayer._0024duD((int)storeId);
+			FixedStoreItem fixedStoreItem2 = fixedStore2?._0024lib(storeItemId);
 			if (fixedStore2 == null || fixedStoreItem2 == null)
 			{
 				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 				Debug.LogError("CatPickUpUITask storeInfo == null || storeItem == null");
 				return;
 			}
-			int num = GameStaticVar.gamePlayer._0024MOd(itemInfo.ItemId, itemInfo.ItemType);
+			int num = GameStaticVar.gamePlayer._0024Qtd(itemInfo.ItemId, itemInfo.ItemType);
 			int num2 = ((!m_isTen) ? 1 : 10);
 			int lackCount = num2 * itemInfo.Count;
 			if (lackCount <= 0)
@@ -329,20 +329,20 @@ public class CatPickUpUITask(string _1) : RotaryTableBaseUITask(_1)
 				Debug.LogError("WishJewelryUITask lackCount <= 0");
 				return;
 			}
-			int num3 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceDrawDailyCount) - GameStaticVar.gamePlayer._0024tlD();
+			int num3 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceDrawDailyCount) - GameStaticVar.gamePlayer._0024jQD();
 			if (num2 <= num3 - num / itemInfo.Count)
 			{
-				int num4 = fixedStoreItem2._0024LHb(lackCount, GameStaticVar.playerContext.GetCurrServerTime());
-				if (GameStaticVar.gamePlayer._0024reD(CurrencyType.CurrencyType_Crystal, num4))
+				int num4 = fixedStoreItem2._0024oHb(lackCount, GameStaticVar.playerContext.GetCurrServerTime());
+				if (GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Crystal, num4))
 				{
-					MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CatPickUpBuyDrawItemTip), fixedStoreItem2.Cfg.Name, num4, lackCount, num3), () =>
+					MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CatPickUpBuyDrawItemTip), fixedStoreItem2.Cfg.Name, num4, lackCount, num3), () =>
 					{
 						OnBuyFixStoreItemRet(storeId, storeItemId, lackCount);
 					}, null);
 				}
 				else
 				{
-					MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_WishJewelryBuyDrawItemLackCrystalTip), num4, lackCount, fixedStoreItem2.Cfg.Name), () =>
+					MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelryBuyDrawItemLackCrystalTip), num4, lackCount, fixedStoreItem2.Cfg.Name), () =>
 					{
 						ItemGetApproachUITask.StartUITask(ItemType.ItemType_Currency, 2, m_currIntent);
 					}, null);

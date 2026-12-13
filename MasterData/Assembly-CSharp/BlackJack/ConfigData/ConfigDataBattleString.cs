@@ -56,7 +56,7 @@ public sealed class ConfigDataBattleString : IMessage<ConfigDataBattleString>, I
 		}
 	}
 
-	public string String => ConfigDataUtils._0024kGb(StringStrKey);
+	public string String => ConfigDataUtils._0024MGb(StringStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleString()

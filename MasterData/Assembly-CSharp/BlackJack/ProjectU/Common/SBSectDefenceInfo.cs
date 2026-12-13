@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefenceInfo
 {
 	[CompilerGenerated]
-	private SBSectDefencePlayerInfo _0024aPA;
+	private SBSectDefencePlayerInfo _0024KqA;
 
 	public Dictionary<int, SBSectCityDefenceInfo> CityDefenceInfos = new Dictionary<int, SBSectCityDefenceInfo>();
 
@@ -16,39 +16,39 @@ public class SBSectDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aPA;
+			return _0024KqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aPA = value;
+			_0024KqA = value;
 		}
 	}
 
-	public SBSectDefenceInfo _0024plb()
+	public SBSectDefenceInfo _0024Slb()
 	{
 		SBSectDefenceInfo sBSectDefenceInfo = new SBSectDefenceInfo();
 		if (PlayerInfo != null)
 		{
-			sBSectDefenceInfo.PlayerInfo = PlayerInfo._0024llb();
+			sBSectDefenceInfo.PlayerInfo = PlayerInfo._0024Olb();
 		}
 		foreach (SBSectCityDefenceInfo value in CityDefenceInfos.Values)
 		{
-			SBSectCityDefenceInfo sBSectCityDefenceInfo = value._0024Nlb();
+			SBSectCityDefenceInfo sBSectCityDefenceInfo = value._0024rlb();
 			sBSectDefenceInfo.CityDefenceInfos.Add(sBSectCityDefenceInfo.Id, sBSectCityDefenceInfo);
 		}
 		return sBSectDefenceInfo;
 	}
 
-	public void _0024Plb(int _1)
+	public void _0024tlb(int _1)
 	{
 		foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in CityDefenceInfos)
 		{
-			cityDefenceInfo.Value._0024olb(_1);
+			cityDefenceInfo.Value._0024Rlb(_1);
 		}
 	}
 
-	public int _0024qlb(int _1, int _1)
+	public int _0024Tlb(int _1, int _1)
 	{
 		if (!CityDefenceInfos.TryGetValue(_1, out var value))
 		{

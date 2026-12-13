@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouWayPointBattleResultInfo
 {
 	[CompilerGenerated]
-	private int _0024KUA;
+	private int _0024BWA;
 
 	[CompilerGenerated]
-	private int _0024lUA;
+	private int _0024cWA;
 
 	[CompilerGenerated]
-	private bool _0024LUA;
+	private bool _0024CWA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024mUA;
+	private List<BagItem> _0024dWA;
 
 	[CompilerGenerated]
-	private List<int> _0024MUA;
+	private List<int> _0024DWA;
 
 	[CompilerGenerated]
-	private int _0024nUA;
+	private int _0024eWA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KUA;
+			return _0024BWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KUA = value;
+			_0024BWA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class XiyouWayPointBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lUA;
+			return _0024cWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lUA = value;
+			_0024cWA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class XiyouWayPointBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LUA;
+			return _0024CWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LUA = value;
+			_0024CWA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class XiyouWayPointBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mUA;
+			return _0024dWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mUA = value;
+			_0024dWA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class XiyouWayPointBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MUA;
+			return _0024DWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MUA = value;
+			_0024DWA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public class XiyouWayPointBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nUA;
+			return _0024eWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nUA = value;
+			_0024eWA = value;
 		}
 	}
 

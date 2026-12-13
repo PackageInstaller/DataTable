@@ -20,7 +20,7 @@ public static class SoulFilterPlanFilterUIUtil
 		{
 			_1 = new List<SoulItemInfo>();
 		}
-		foreach (SoulItemInfo item in (_1 != null) ? _1 : projectUPlayerContext.GamePlayer._0024McD<SoulItemInfo>())
+		foreach (SoulItemInfo item in (_1 != null) ? _1 : projectUPlayerContext.GamePlayer._0024lhD<SoulItemInfo>())
 		{
 			if (MatchSoulFilterPlan(item, _1, _1) && !_1.Contains(item))
 			{
@@ -67,7 +67,7 @@ public static class SoulFilterPlanFilterUIUtil
 		if (_1.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_Equip) && !_1.EqualFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_Equip, 3))
 		{
 			bool flag2 = _1.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_Equip, 2);
-			bool flag3 = projectUPlayerContext.GamePlayer._0024zCD(_1.InstanceId);
+			bool flag3 = projectUPlayerContext.GamePlayer._0024XHD(_1.InstanceId);
 			if (flag2 ^ flag3)
 			{
 				return false;
@@ -547,7 +547,7 @@ public static class SoulFilterPlanFilterUIUtil
 	{
 		if (_1 == null || string.IsNullOrEmpty(_1.Name))
 		{
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulFilterPlanTip3);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip3);
 		}
 		return _1.Name;
 	}
@@ -558,13 +558,13 @@ public static class SoulFilterPlanFilterUIUtil
 		{
 			return true;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024jXd().Count();
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount);
+		int num = projectUPlayerContext.GamePlayer._0024tcD().Count();
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount);
 		if (num + _1 > num2)
 		{
 			if (_1)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulFilterPlanTip2), num, num2));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip2), num, num2));
 			}
 			return true;
 		}

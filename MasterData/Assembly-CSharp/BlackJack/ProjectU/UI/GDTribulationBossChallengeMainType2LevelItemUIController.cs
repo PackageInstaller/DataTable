@@ -45,7 +45,7 @@ public class GDTribulationBossChallengeMainType2LevelItemUIController : UIContro
 		{
 			int num = Mathf.Clamp((gDTribulationLevelInfo.BattleRecordInfos != null) ? gDTribulationLevelInfo.BattleRecordInfos.Count : 0, 0, 3);
 			m_tipStateCtrl.SetToUIStateExtra(num.ToString());
-			m_scoreText.SetTextSafely(gDTribulationLevelInfo._0024Wib());
+			m_scoreText.SetTextSafely(gDTribulationLevelInfo._0024zib());
 			m_nameText.SetTextSafely(configDataGDTribulationBossBattleInfo.Name);
 		}
 	}

@@ -24,21 +24,21 @@ public class UnchartedActivityButtonConfig : UnchartedButtonConfig
 
 	protected override void OnRefresh()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(activityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(activityId);
 		if (iLBOperationalActivityBase != null && !OperateActivityUIUtil.IsPastActivity(activityId))
 		{
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			if (currServerTime < iLBOperationalActivityBase._0024fCe())
+			if (currServerTime < iLBOperationalActivityBase._0024rIe())
 			{
 				RefreshByState(EState.Prepare);
 			}
-			else if (currServerTime < iLBOperationalActivityBase._0024gCe())
+			else if (currServerTime < iLBOperationalActivityBase._0024sIe())
 			{
-				RefreshByState(EState.During, iLBOperationalActivityBase._0024FCe(), iLBOperationalActivityBase._0024gCe());
+				RefreshByState(EState.During, iLBOperationalActivityBase._0024RIe(), iLBOperationalActivityBase._0024sIe());
 			}
-			else if (currServerTime < iLBOperationalActivityBase._0024GCe())
+			else if (currServerTime < iLBOperationalActivityBase._0024SIe())
 			{
-				RefreshByState(EState.Reward, iLBOperationalActivityBase._0024GCe());
+				RefreshByState(EState.Reward, iLBOperationalActivityBase._0024SIe());
 			}
 			else
 			{

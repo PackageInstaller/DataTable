@@ -39,7 +39,7 @@ public class BotGameBetRuleUIController : UIControllerBase
 	public void ShowUI()
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		m_itemPool.Deactive();
 		foreach (ConfigDataBotGameBotDistributeInfo value in ConfigDataLoader.Instance.GetAllConfigDataBotGameBotDistributeInfo().Values)
 		{

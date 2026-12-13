@@ -7,10 +7,10 @@ public abstract class ActorBufFixedAttackDirBase(int _1, ConfigDataActorBufInfo 
 {
 	protected BattleDir? m_fixedDir = BattleDir.BattleDir_Up;
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		m_fixedDir = null;
-		ActorSkillNormalAttackBase actorSkillNormalAttackBase = m_owner._0024UeC();
+		ActorSkillNormalAttackBase actorSkillNormalAttackBase = m_owner._0024QIC();
 		if (actorSkillNormalAttackBase == null)
 		{
 			return;
@@ -18,7 +18,7 @@ public abstract class ActorBufFixedAttackDirBase(int _1, ConfigDataActorBufInfo 
 		int num = 0;
 		for (BattleDir battleDir = BattleDir.BattleDir_Up; battleDir <= BattleDir.BattleDir_Left; battleDir++)
 		{
-			int num2 = actorSkillNormalAttackBase._0024rEA(battleDir);
+			int num2 = actorSkillNormalAttackBase._0024pEA(battleDir);
 			if (num2 > num)
 			{
 				num = num2;
@@ -29,14 +29,14 @@ public abstract class ActorBufFixedAttackDirBase(int _1, ConfigDataActorBufInfo 
 		{
 			m_fixedDir = _0024cp();
 		}
-		m_owner._0024ObC(m_fixedDir.Value);
-		Grid2D grid2D = Grid2D._0024Cfb(m_owner._0024pbC(), m_fixedDir.Value._0024Ff().Value);
-		m_owner._0024Hab(m_owner, grid2D);
+		m_owner._0024KFC(m_fixedDir.Value);
+		Grid2D grid2D = Grid2D._0024efb(m_owner._0024lFC(), m_fixedDir.Value._0024gf().Value);
+		m_owner._0024jab(m_owner, grid2D);
 	}
 
 	protected BattleDir _0024cp()
 	{
-		return (BattleDir)_0024El()._0024NAd(4);
+		return (BattleDir)_0024El()._0024Pfd(4);
 	}
 
 	public BattleDir? _0024Cp()

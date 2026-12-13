@@ -120,7 +120,7 @@ public class MLCharacter
 
 	public void Update(float _1)
 	{
-		AniPlayer._0024hNb(_1);
+		AniPlayer._0024KNb(_1);
 	}
 
 	protected virtual bool OnOperationSelectedEnd(int _1)

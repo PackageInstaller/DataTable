@@ -12,7 +12,7 @@ public static class ConfigDataVersionInfoReflection
 
 	static ConfigDataVersionInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChtDb25maWdEYXRhVmVyc2lvbkluZm8ucHJvdG8SFEJsYWNrSmFjay5Db25m\n            aWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5l\n            LnByb3RvIkcKFUNvbmZpZ0RhdGFWZXJzaW9uSW5mbxIKCgJJRBgCIAEoBRIN\n            CgVWYWx1ZRgDIAEoBRITCgtTdHJpbmdWYWx1ZRgEIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChtDb25maWdEYXRhVmVyc2lvbkluZm8ucHJvdG8SFEJsYWNrSmFjay5Db25m\r\n            aWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5l\r\n            LnByb3RvIkcKFUNvbmZpZ0RhdGFWZXJzaW9uSW5mbxIKCgJJRBgCIAEoBRIN\r\n            CgVWYWx1ZRgDIAEoBRITCgtTdHJpbmdWYWx1ZRgEIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

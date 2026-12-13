@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class CondCardPoolUnlockInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024SoA;
+	private DateTime _0024dpA;
 
 	[CompilerGenerated]
-	private DateTime _0024toA;
+	private DateTime _0024DpA;
 
 	public DateTime StartTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SoA;
+			return _0024dpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SoA = value;
+			_0024dpA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class CondCardPoolUnlockInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024toA;
+			return _0024DpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024toA = value;
+			_0024DpA = value;
 		}
 	}
 }

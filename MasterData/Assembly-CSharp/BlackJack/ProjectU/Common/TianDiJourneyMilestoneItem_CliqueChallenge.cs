@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_CliqueChallenge : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024dTA;
+	private int _0024NuA;
 
 	[CompilerGenerated]
-	private int _0024DTA;
+	private int _0024ouA;
 
 	public int CliqueType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dTA;
+			return _0024NuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dTA = value;
+			_0024NuA = value;
 		}
 	}
 
@@ -29,18 +29,18 @@ public class TianDiJourneyMilestoneItem_CliqueChallenge : TianDiJourneyMilestone
 		[CompilerGenerated]
 		get
 		{
-			return _0024DTA;
+			return _0024ouA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DTA = value;
+			_0024ouA = value;
 		}
 	}
 
-	public override void _0024pDd(TianDiJourneyMilestoneItem _1)
+	public override void _0024rid(TianDiJourneyMilestoneItem _1)
 	{
-		base._0024pDd(_1);
+		base._0024rid(_1);
 		if (_1 is TianDiJourneyMilestoneItem_CliqueChallenge tianDiJourneyMilestoneItem_CliqueChallenge)
 		{
 			CliqueType = tianDiJourneyMilestoneItem_CliqueChallenge.CliqueType;
@@ -48,9 +48,9 @@ public class TianDiJourneyMilestoneItem_CliqueChallenge : TianDiJourneyMilestone
 		}
 	}
 
-	public override bool _0024PDd(TianDiJourneyMilestoneItem _1)
+	public override bool _0024Rid(TianDiJourneyMilestoneItem _1)
 	{
-		if (!base._0024PDd(_1))
+		if (!base._0024Rid(_1))
 		{
 			return false;
 		}
@@ -66,9 +66,9 @@ public class TianDiJourneyMilestoneItem_CliqueChallenge : TianDiJourneyMilestone
 		return true;
 	}
 
-	public override int _0024qDd(TianDiJourneyMilestoneItem _1)
+	public override int _0024sid(TianDiJourneyMilestoneItem _1)
 	{
-		int num = base._0024qDd(_1);
+		int num = base._0024sid(_1);
 		if (num != 0)
 		{
 			return num;

@@ -9,13 +9,13 @@ public class ActorBufExtraSkill : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (m_owner._0024KbC() is BattleTeamPlayer battleTeamPlayer)
+		if (m_owner._0024GFC() is BattleTeamPlayer battleTeamPlayer)
 		{
-			string text = battleTeamPlayer._0024IIA();
+			string text = battleTeamPlayer._0024EIA();
 			IBattleActorEnv battleActorEnv = _0024El();
-			DebugUtility._0024Odb("ActorBufExtraSkill trigger, actorId:{0}, pos:{1}, playerCtx:{2}, sessionId:{3}, randomSeed:{4}, lastResult:{5}", m_owner._0024EbC(), m_owner._0024WbC(), text, battleActorEnv._0024FZC(), battleActorEnv._0024fZC(), battleActorEnv._0024EZC());
+			DebugUtility._0024qdb("ActorBufExtraSkill trigger, actorId:{0}, pos:{1}, playerCtx:{2}, sessionId:{3}, randomSeed:{4}, lastResult:{5}", m_owner._0024AFC(), m_owner._0024SFC(), text, battleActorEnv._0024Hed(), battleActorEnv._0024hed(), battleActorEnv._0024Ged());
 		}
 		m_owner._0024RI(m_confInfo.FuncParams.get_Item(0), new int[1] { m_confInfo.FuncParams.get_Item(1) });
 	}

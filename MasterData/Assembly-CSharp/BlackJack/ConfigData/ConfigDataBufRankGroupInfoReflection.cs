@@ -12,7 +12,7 @@ public static class ConfigDataBufRankGroupInfoReflection
 
 	static ConfigDataBufRankGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiBDb25maWdEYXRhQnVmUmFua0dyb3VwSW5mby5wcm90bxIUQmxhY2tKYWNr\n            LkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFE\n            ZWZpbmUucHJvdG8iQQoaQ29uZmlnRGF0YUJ1ZlJhbmtHcm91cEluZm8SCgoC\n            SUQYAiABKAUSFwoPQnVmUmFua0l0ZW1MaXN0GAMgAygFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiBDb25maWdEYXRhQnVmUmFua0dyb3VwSW5mby5wcm90bxIUQmxhY2tKYWNr\r\n            LkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFE\r\n            ZWZpbmUucHJvdG8iQQoaQ29uZmlnRGF0YUJ1ZlJhbmtHcm91cEluZm8SCgoC\r\n            SUQYAiABKAUSFwoPQnVmUmFua0l0ZW1MaXN0GAMgAygFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

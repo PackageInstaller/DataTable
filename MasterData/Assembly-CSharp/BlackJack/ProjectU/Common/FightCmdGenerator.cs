@@ -2,20 +2,20 @@ namespace BlackJack.ProjectU.Common;
 
 public static class FightCmdGenerator
 {
-	public static FightCmd _0024fHb(int _1, Grid2D _1, int _1, Grid2D _1, Grid2D _1)
+	public static FightCmd _0024HHb(int _1, Grid2D _1, int _1, Grid2D _1, Grid2D _1)
 	{
 		return new FightCmd
 		{
 			m_cmdType = FightCmdType.CastSkill,
 			m_actorId = _1,
 			m_moveTo = _1,
-			m_param1 = _1._0024WEb(),
-			m_param2 = _1._0024WEb(),
+			m_param1 = _1._0024yEb(),
+			m_param2 = _1._0024yEb(),
 			m_param3 = _1
 		};
 	}
 
-	public static FightCmd _0024FHb(int _1, Grid2D _1)
+	public static FightCmd _0024iHb(int _1, Grid2D _1)
 	{
 		return new FightCmd
 		{
@@ -25,7 +25,7 @@ public static class FightCmdGenerator
 		};
 	}
 
-	public static FightCmd _0024gHb(int _1)
+	public static FightCmd _0024IHb(int _1)
 	{
 		return new FightCmd
 		{
@@ -34,37 +34,37 @@ public static class FightCmdGenerator
 		};
 	}
 
-	public static FightCmd _0024GHb(int _1, int _1, Grid2D _1, Grid2D _1)
+	public static FightCmd _0024jHb(int _1, int _1, Grid2D _1, Grid2D _1)
 	{
 		return new FightCmd
 		{
 			m_cmdType = FightCmdType.CastFaBaoSkill,
 			m_actorId = _1,
-			m_param1 = _1._0024WEb(),
-			m_param2 = _1._0024WEb(),
+			m_param1 = _1._0024yEb(),
+			m_param2 = _1._0024yEb(),
 			m_param3 = _1
 		};
 	}
 
-	public static FightCmd _0024hHb(int _1, int _1, Grid2D _1)
+	public static FightCmd _0024JHb(int _1, int _1, Grid2D _1)
 	{
 		return new FightCmd
 		{
 			m_cmdType = FightCmdType.SummonHuanShou,
 			m_param1 = _1,
 			m_param2 = _1,
-			m_param3 = _1._0024WEb()
+			m_param3 = _1._0024yEb()
 		};
 	}
 
-	public static FightCmd _0024HHb(BattleTeamType _1, int _1, int _1, int _1, int _1, Grid2D _1, Grid2D _1)
+	public static FightCmd _0024kHb(BattleTeamType _1, int _1, int _1, int _1, int _1, Grid2D _1, Grid2D _1)
 	{
 		return new FightCmd
 		{
 			m_cmdType = FightCmdType.PlayCard,
 			m_actorId = _1,
-			m_param1 = _1._0024WEb(),
-			m_param2 = _1._0024WEb(),
+			m_param1 = _1._0024yEb(),
+			m_param2 = _1._0024yEb(),
 			m_param3 = _1,
 			m_param4 = _1,
 			m_extraInfo = 
@@ -75,7 +75,7 @@ public static class FightCmdGenerator
 		};
 	}
 
-	public static FightCmd _0024iHb(int _1, BattleTeamType _1, int _1)
+	public static FightCmd _0024KHb(int _1, BattleTeamType _1, int _1)
 	{
 		return new FightCmd
 		{
@@ -89,14 +89,14 @@ public static class FightCmdGenerator
 		};
 	}
 
-	public static FightCmd _0024IHb(BattleTeamType _1, int _1, int _1, int _1, Grid2D _1, Grid2D _1)
+	public static FightCmd _0024lHb(BattleTeamType _1, int _1, int _1, int _1, Grid2D _1, Grid2D _1)
 	{
 		return new FightCmd
 		{
 			m_cmdType = FightCmdType.CastMonsterRefinerSpell,
 			m_actorId = _1,
-			m_param1 = _1._0024WEb(),
-			m_param2 = _1._0024WEb(),
+			m_param1 = _1._0024yEb(),
+			m_param2 = _1._0024yEb(),
 			m_param4 = _1,
 			m_extraInfo = 
 			{
@@ -106,7 +106,7 @@ public static class FightCmdGenerator
 		};
 	}
 
-	public static FightCmd _0024jHb(string _1, BattleTeamType _1, int _1)
+	public static FightCmd _0024LHb(string _1, BattleTeamType _1, int _1)
 	{
 		return new FightCmd
 		{

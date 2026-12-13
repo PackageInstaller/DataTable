@@ -216,21 +216,21 @@ public sealed class CampCliqueManualUITask(string _1) : UITask(typeof(CampClique
 	public static void UpdateRedPoint()
 	{
 		Dictionary<int, ConfigDataCliqueManual> allConfigDataCliqueManual = ConfigDataLoader.Instance.GetAllConfigDataCliqueManual();
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE, 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE, 0);
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		foreach (KeyValuePair<int, ConfigDataCliqueManual> item in allConfigDataCliqueManual)
 		{
-			Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 0, item.Key);
-			if (!playerContext.GamePlayer._0024tJD(item.Key))
+			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 0, item.Key);
+			if (!playerContext.GamePlayer._0024jpD(item.Key))
 			{
 				continue;
 			}
 			for (int i = 0; i < item.Value.EventIDs.Count; i++)
 			{
-				CliqueMissionInfo cliqueMissionInfo = playerContext.GamePlayer._0024wqd(item.Value.EventIDs.get_Item(i));
+				CliqueMissionInfo cliqueMissionInfo = playerContext.GamePlayer._0024avd(item.Value.EventIDs.get_Item(i));
 				if (cliqueMissionInfo != null && cliqueMissionInfo.State == CliqueMissionState.Completed)
 				{
-					Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 1, item.Key);
+					Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_CLIQUE_ID, 1, item.Key);
 					break;
 				}
 			}

@@ -152,7 +152,7 @@ public class XiYouSingleResultUITask : UITask
 			PlayUIProcess(CreateUIProcess(_1: true));
 			m_playerInfoCtrl.Show(true, true);
 		}
-		m_playerInfoCtrl.UpdatePlayerInfo(GameStaticVar.gamePlayer._0024TUD(), m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
+		m_playerInfoCtrl.UpdatePlayerInfo(GameStaticVar.gamePlayer._0024lae(), m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		m_mainCtrl.UpdateView(m_rewardEventInfo.RewardItems);
 	}
 
@@ -182,7 +182,7 @@ public class XiYouSingleResultUITask : UITask
 						if (flag)
 						{
 							Pause();
-							Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+							Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 						}
 					});
 				}

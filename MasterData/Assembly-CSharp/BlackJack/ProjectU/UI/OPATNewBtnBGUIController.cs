@@ -33,7 +33,7 @@ public class OPATNewBtnBGUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024DTD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
 		}
 	}
 
@@ -85,12 +85,12 @@ public class OPATNewBtnBGUIController : MonoBehaviour
 
 	public static void UpdateTitle(Text _1, ILBOperationalActivityBase _1)
 	{
-		_1.text = ((_1 != null) ? ConfigDataUtils._0024kGb(_1._0024ECe().TitleStrKey) : _1.text);
+		_1.text = ((_1 != null) ? ConfigDataUtils._0024MGb(_1._0024QIe().TitleStrKey) : _1.text);
 	}
 
 	public void UpdateInfo(ILBOperationalActivityBase _1)
 	{
-		ActivityInstanceId = _1?._0024DCe() ?? 0;
+		ActivityInstanceId = _1?._0024PIe() ?? 0;
 		m_redMark.SetActiveSafely(OperateActivityUIUtil.HaveRedPoint(_1));
 		UpdateStateCtrls(m_statePosCtrl, m_stateSizeCtrl, transform.GetSiblingIndex());
 		UpdateTitle(m_titleTxt, _1);

@@ -68,8 +68,8 @@ public class SoulFilterPlanRenameUIController : UIControllerBase
 		m_inputField.text = _1;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulFilterPlanTip5);
-			m_countTxt.text = string.Format(format, projectUPlayerContext.GamePlayer._0024jXd().Count(), ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount));
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip5);
+			m_countTxt.text = string.Format(format, projectUPlayerContext.GamePlayer._0024tcD().Count(), ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount));
 		}
 	}
 }

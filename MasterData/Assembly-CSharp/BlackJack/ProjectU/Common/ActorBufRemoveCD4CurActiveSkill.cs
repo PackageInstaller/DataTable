@@ -9,21 +9,21 @@ public class ActorBufRemoveCD4CurActiveSkill : ActorBufTriggerable, IActorBufRem
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (!this._0024fU())
+		if (!this._0024EU())
 		{
 			return false;
 		}
-		return m_owner._0024OBC().ActiveSkill?._0024cCA() ?? false;
+		return m_owner._0024kgC().ActiveSkill?._0024ZcA() ?? false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024OBC().ActiveSkill?._0024CoC(_0024OFC());
+		m_owner._0024kgC().ActiveSkill?._0024ZsC(_0024lkC());
 	}
 
-	public int _0024OFC()
+	public int _0024lkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

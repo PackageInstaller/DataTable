@@ -12,7 +12,7 @@ public static class ConfigDataTreasureEventInfoReflection
 
 	static ConfigDataTreasureEventInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiFDb25maWdEYXRhVHJlYXN1cmVFdmVudEluZm8ucHJvdG8SFEJsYWNrSmFj\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\n            RGVmaW5lLnByb3RvIjsKG0NvbmZpZ0RhdGFUcmVhc3VyZUV2ZW50SW5mbxIK\n            CgJJRBgCIAEoBRIQCghFdmVudElkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiFDb25maWdEYXRhVHJlYXN1cmVFdmVudEluZm8ucHJvdG8SFEJsYWNrSmFj\r\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\r\n            RGVmaW5lLnByb3RvIjsKG0NvbmZpZ0RhdGFUcmVhc3VyZUV2ZW50SW5mbxIK\r\n            CgJJRBgCIAEoBRIQCghFdmVudElkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

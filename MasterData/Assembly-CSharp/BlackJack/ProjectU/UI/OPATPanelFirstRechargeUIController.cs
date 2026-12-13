@@ -30,7 +30,7 @@ public class OPATPanelFirstRechargeUIController : OPATPanelBaseUIController
 		base.UpdateInfo(_1);
 		if (_1 != null)
 		{
-			ActivityParam activityParam = _1._0024ECe().OperationalActivityParms.get_Item(0);
+			ActivityParam activityParam = _1._0024QIe().OperationalActivityParms.get_Item(0);
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(activityParam.P1);
 			if (configDataGiftStoreItemInfo != null)
 			{
@@ -73,7 +73,7 @@ public class OPATPanelFirstRechargeUIController : OPATPanelBaseUIController
 	{
 		if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
 		}
 	}
 }

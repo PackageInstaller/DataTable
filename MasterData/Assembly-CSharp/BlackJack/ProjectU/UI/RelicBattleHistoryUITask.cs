@@ -108,7 +108,7 @@ public class RelicBattleHistoryUITask(string _1) : UITask(typeof(RelicBattleHist
 	{
 		m_historyEntryInfoList.Clear();
 		List<RelicBattleEntryInfo> list = new List<RelicBattleEntryInfo>();
-		list.AddRange(GameStaticVar.gamePlayer._0024UUd());
+		list.AddRange(GameStaticVar.gamePlayer._0024EZd());
 		foreach (ConfigDataRelicBattleEntryInfo entryConfig in ConfigDataLoader.Instance.GetAllConfigDataRelicBattleEntryInfo().Values)
 		{
 			RelicBattleEntryInfo relicBattleEntryInfo = list.Find((RelicBattleEntryInfo relicBattleEntryInfo2) => relicBattleEntryInfo2.Id == entryConfig.ID);

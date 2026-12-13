@@ -17,16 +17,16 @@ public class CommonActorCompBasicPreset : CommonActorCompBasic
 		}
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
 		CharacterPresetPropertiesProvider characterPresetPropertiesProvider = new CharacterPresetPropertiesProvider();
 		if (!_0024Yj.ContainsKey(PropertiesId.PropertiesId_MovePointBaseMax))
 		{
-			m_basePropertiesProvider._0024jIC(PropertiesId.PropertiesId_MovePointBaseMax, out var );
+			m_basePropertiesProvider._0024FnC(PropertiesId.PropertiesId_MovePointBaseMax, out var );
 			_0024Yj.Add(PropertiesId.PropertiesId_MovePointBaseMax, (int)(long));
 		}
 		ConfigDataLoader.Instance.GetConfigDataCommonCharPropertiesTemplate(1)?.PropertiesList.ForEach((CommonPropertyInfo commonPropertyInfo) =>
@@ -36,18 +36,18 @@ public class CommonActorCompBasicPreset : CommonActorCompBasic
 				_0024Yj.Add(commonPropertyInfo.Id, commonPropertyInfo.Value);
 			}
 		});
-		characterPresetPropertiesProvider._0024abb(_0024Yj);
+		characterPresetPropertiesProvider._0024Bbb(_0024Yj);
 		m_propertiesProvider = characterPresetPropertiesProvider;
 		return true;
 	}
 
-	public override void _0024pIC()
+	public override void _0024LnC()
 	{
-		base._0024pIC();
-		DebugUtility._0024Odb("预置基础:");
+		base._0024LnC();
+		DebugUtility._0024qdb("预置基础:");
 		foreach (KeyValuePair<PropertiesId, int> item in _0024Yj)
 		{
-			DebugUtility._0024Odb("Property:" + item.Key.ToString() + " Value:" + item.Value);
+			DebugUtility._0024qdb("Property:" + item.Key.ToString() + " Value:" + item.Value);
 		}
 	}
 }

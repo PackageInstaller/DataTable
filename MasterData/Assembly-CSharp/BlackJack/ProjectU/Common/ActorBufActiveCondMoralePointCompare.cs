@@ -16,9 +16,9 @@ public class ActorBufActiveCondMoralePointCompare : ActorBufActiveCondBase
 		_0024RG = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		int num = _1._0024El()._0024yZC();
-		return PropertyCompare._0024Lf(_0024rG, num, _0024RG);
+		int num = _1._0024El()._0024aEd();
+		return PropertyCompare._0024mf(_0024rG, num, _0024RG);
 	}
 }

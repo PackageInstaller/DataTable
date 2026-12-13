@@ -29,7 +29,7 @@ public class CloseSelfUIWhenClickOut : MonoBehaviour
 		if (!m_isOpen)
 		{
 			gameObject.SetActiveSafely(_1: true);
-			Singleton<EventManager>.Instance._0024MNb(EventID.GlobalFingerClick, OnFingerClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.GlobalFingerClick, OnFingerClick);
 			m_isOpen = true;
 		}
 	}
@@ -37,7 +37,7 @@ public class CloseSelfUIWhenClickOut : MonoBehaviour
 	public void Close()
 	{
 		m_isOpen = false;
-		Singleton<EventManager>.Instance._0024pNb(EventID.GlobalFingerClick, OnFingerClick);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GlobalFingerClick, OnFingerClick);
 		m_checkClickCoroutine = null;
 		m_eventSystem = null;
 		if (EventOnCloseUI != null)

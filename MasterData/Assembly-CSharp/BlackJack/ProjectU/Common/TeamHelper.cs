@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class TeamHelper
 {
-	private static readonly List<GameFunctionType> _0024SsA = new List<GameFunctionType>
+	private static readonly List<GameFunctionType> _0024dtA = new List<GameFunctionType>
 	{
 		GameFunctionType.GameFunctionType_CreateLife,
 		GameFunctionType.GameFunctionType_SpiritLight,
@@ -13,7 +13,7 @@ public static class TeamHelper
 		GameFunctionType.GameFunctionType_OldRegionTeamBattle
 	};
 
-	public static int _0024omb(GameFunctionType _1, int _1)
+	public static int _0024Rmb(GameFunctionType _1, int _1)
 	{
 		return _1 switch
 		{
@@ -25,7 +25,7 @@ public static class TeamHelper
 		};
 	}
 
-	public static BattleType _0024Omb(GameFunctionType _1)
+	public static BattleType _0024smb(GameFunctionType _1)
 	{
 		return _1 switch
 		{
@@ -38,7 +38,7 @@ public static class TeamHelper
 		};
 	}
 
-	public static GameFunctionType _0024pmb(BattleType _1)
+	public static GameFunctionType _0024Smb(BattleType _1)
 	{
 		return _1 switch
 		{
@@ -51,8 +51,8 @@ public static class TeamHelper
 		};
 	}
 
-	public static List<GameFunctionType> _0024Pmb()
+	public static List<GameFunctionType> _0024tmb()
 	{
-		return _0024SsA;
+		return _0024dtA;
 	}
 }

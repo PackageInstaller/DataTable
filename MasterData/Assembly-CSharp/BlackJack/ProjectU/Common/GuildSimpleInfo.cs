@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class GuildSimpleInfo
 {
 	[CompilerGenerated]
-	private ulong _0024cNA;
+	private ulong _0024MoA;
 
 	[CompilerGenerated]
-	private string _0024CNA;
+	private string _0024noA;
 
 	[CompilerGenerated]
-	private int _0024dNA;
+	private int _0024NoA;
 
 	[CompilerGenerated]
-	private UserSummary _0024DNA;
+	private UserSummary _0024ooA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024cNA;
+			return _0024MoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cNA = value;
+			_0024MoA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class GuildSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CNA;
+			return _0024noA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CNA = value;
+			_0024noA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class GuildSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dNA;
+			return _0024NoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dNA = value;
+			_0024NoA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class GuildSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DNA;
+			return _0024ooA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DNA = value;
+			_0024ooA = value;
 		}
 	}
 }

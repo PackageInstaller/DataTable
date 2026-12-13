@@ -159,7 +159,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 
 	protected override void UpdateDataCache(MapSceneUpdatePipeLineCtxBase _1)
 	{
-		int num = m_playerContext.GamePlayer._0024MYd();
+		int num = m_playerContext.GamePlayer._0024kDD();
 		m_curMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
 		base.UpdateDataCache(_1);
 	}
@@ -202,10 +202,10 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			Debug.LogError("找不到当前世界地图ID: " + m_curMapInfo.ID);
 			return;
 		}
-		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(m_playerContext.GamePlayer._0024JrD());
+		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(m_playerContext.GamePlayer._0024bWD());
 		if (configDataWayPointInfo == null)
 		{
-			Debug.LogError("找不到角色所在路点ID: " + m_playerContext.GamePlayer._0024JrD());
+			Debug.LogError("找不到角色所在路点ID: " + m_playerContext.GamePlayer._0024bWD());
 			return;
 		}
 		CollectPlayerRes();
@@ -243,7 +243,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 
 	protected void CollectPlayerRes()
 	{
-		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(m_playerContext.GamePlayer._0024ydD());
+		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(m_playerContext.GamePlayer._0024WiD());
 		m_pCommonLoader.AddResourcePath(playerSmallHeadIconImageName);
 	}
 
@@ -266,16 +266,16 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			foreach (ConfigDataWayPointInfo wayPoint in item.Value.WayPoints)
 			{
 				int iD = wayPoint.ID;
-				IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(iD);
-				if (pointNode == null || pointNode._0024AFE() < WayPointState.Display)
+				IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(iD);
+				if (pointNode == null || pointNode._0024rME() < WayPointState.Display)
 				{
 					continue;
 				}
-				foreach (IPointEvent item2 in pointNode._0024FFE())
+				foreach (IPointEvent item2 in pointNode._0024wME())
 				{
-					if (item2._0024SfE(out var _))
+					if (item2._0024jME(out var _))
 					{
-						ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(item2._0024VfE().ID);
+						ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(item2._0024mME().ID);
 						CollectEvent(configDataWayPointEventInfo);
 					}
 				}
@@ -349,11 +349,11 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			}
 			int num = 0;
 			int num2 = 0;
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(item);
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(item);
 			if (staticActor != null)
 			{
-				num = staticActor._0024wDC();
-				num2 = staticActor._0024ReC();
+				num = staticActor._0024RiC();
+				num2 = staticActor._0024NIC();
 			}
 			else
 			{
@@ -464,7 +464,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 	{
 		if (!MonoSingleton<WorldMapCameraManager>.Instance.IsInit && m_cinemachineObj != null)
 		{
-			int num = m_playerContext.GamePlayer._0024MYd();
+			int num = m_playerContext.GamePlayer._0024kDD();
 			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
 			if (!MonoSingleton<WorldMapCameraManager>.Instance.Initialize(m_cinemachineObj, configDataWorldMapInfo, m_mapSceneRoot))
 			{
@@ -608,7 +608,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 	protected void UpdateEventActor(WorldMapWayPointBaseController _1)
 	{
 		int iD = _1.WayPointConfig.ID;
-		if (m_playerContext.GamePlayer._0024RrD(iD) != null)
+		if (m_playerContext.GamePlayer._0024jWD(iD) != null)
 		{
 			if (GetEventActorCtrlById(_1.WayPointConfig.ID) != null)
 			{
@@ -618,7 +618,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(happeningEventIdOnWayPoint);
 			if (happeningEventIdOnWayPoint != 0 && configDataWayPointEventInfo != null)
 			{
-				RandomEvent randomEvent = m_playerContext.GamePlayer._0024RYd(iD, happeningEventIdOnWayPoint);
+				RandomEvent randomEvent = m_playerContext.GamePlayer._0024pDD(iD, happeningEventIdOnWayPoint);
 				CreateAdventureEvent(iD, configDataWayPointEventInfo, randomEvent);
 			}
 		}
@@ -632,7 +632,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 		{
 			return false;
 		}
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(_1);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(_1);
 		if (wayPointInfo == null)
 		{
 			return false;
@@ -647,7 +647,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			Debug.LogWarning("wayPoint id is ", _1, "   event id is ", _1.ID, "   chapterState is ", chapterState);
 			return false;
 		}
-		if (!m_playerContext.GamePlayer._0024urD(_1, out var _))
+		if (!m_playerContext.GamePlayer._0024LWD(_1, out var _))
 		{
 			return false;
 		}
@@ -703,13 +703,13 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			{
 				continue;
 			}
-			IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(_1);
+			IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1);
 			bool flag = false;
 			if (pointNode != null)
 			{
-				foreach (IPointEvent item2 in pointNode._0024FFE())
+				foreach (IPointEvent item2 in pointNode._0024wME())
 				{
-					if (item2._0024SfE(out var _))
+					if (item2._0024jME(out var _))
 					{
 						flag = true;
 						break;
@@ -766,13 +766,13 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 
 	protected virtual void CreatePlayerActor()
 	{
-		int num = m_playerContext.GamePlayer._0024ydD();
+		int num = m_playerContext.GamePlayer._0024WiD();
 		m_playerController = WorldMapPlayerController.CreateMapPlayerController(num, m_mapSceneRoot.transform, this);
 	}
 
 	protected void UpdatePlayerInfo()
 	{
-		int num = m_playerContext.GamePlayer._0024JrD();
+		int num = m_playerContext.GamePlayer._0024bWD();
 		WorldMapWayPointBaseController wayPoint = GetWayPoint(num);
 		m_playerController.UpdatePlayController(wayPoint);
 	}
@@ -838,28 +838,28 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 
 	protected virtual void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024nNb<WayPointInfo>(EventID.WolrdMap_OnRoadPointClick, OnWayPointClick);
-		Singleton<EventManager>.Instance._0024nNb<bool>(EventID.WorldMap_OnMoveToPreWayPoint, MoveToPreWayPoint);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnHeroChg, WorldPlayerChg);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnPetChg, WorldPetChg);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnMoveToWayPointEnd, OnMoveToWayPointEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnWayPointAndEventUpdate, OnWayPointAndEventUpdate);
+		Singleton<EventManager>.Instance._0024QNb<WayPointInfo>(EventID.WolrdMap_OnRoadPointClick, OnWayPointClick);
+		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.WorldMap_OnMoveToPreWayPoint, MoveToPreWayPoint);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnHeroChg, WorldPlayerChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnPetChg, WorldPetChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnMoveToWayPointEnd, OnMoveToWayPointEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnWayPointAndEventUpdate, OnWayPointAndEventUpdate);
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().EventOnRandomEvent += AddRandomEvent;
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().EventOnWayPointEventBattleFinishedAck += UpdateRandomEvent;
-		m_playerContext.GamePlayer._0024yJd(OnRandomEventDelete);
+		m_playerContext.GamePlayer._0024bOd(OnRandomEventDelete);
 	}
 
 	protected virtual void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024PNb<WayPointInfo>(EventID.WolrdMap_OnRoadPointClick, OnWayPointClick);
-		Singleton<EventManager>.Instance._0024PNb<bool>(EventID.WorldMap_OnMoveToPreWayPoint, MoveToPreWayPoint);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnHeroChg, WorldPlayerChg);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnPetChg, WorldPetChg);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnMoveToWayPointEnd, OnMoveToWayPointEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnWayPointAndEventUpdate, OnWayPointAndEventUpdate);
+		Singleton<EventManager>.Instance._0024tNb<WayPointInfo>(EventID.WolrdMap_OnRoadPointClick, OnWayPointClick);
+		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.WorldMap_OnMoveToPreWayPoint, MoveToPreWayPoint);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnHeroChg, WorldPlayerChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnPetChg, WorldPetChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnMoveToWayPointEnd, OnMoveToWayPointEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnWayPointAndEventUpdate, OnWayPointAndEventUpdate);
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().EventOnRandomEvent -= AddRandomEvent;
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().EventOnWayPointEventBattleFinishedAck -= UpdateRandomEvent;
-		m_playerContext.GamePlayer._0024YJd(OnRandomEventDelete);
+		m_playerContext.GamePlayer._0024BOd(OnRandomEventDelete);
 		if (m_worldStatemachine != null)
 		{
 			m_worldStatemachine.UnRegiseterEvent();
@@ -915,12 +915,12 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			if (m_worldMapStageCtrl == null)
 			{
 				LayerLayoutDesc desc = m_worldStageLayer.GetDesc();
-				m_worldMapStageCtrl = WorldMapStageController.CreateStageCtrl(this, desc.gameObject, m_playerContext.GamePlayer._0024JrD());
+				m_worldMapStageCtrl = WorldMapStageController.CreateStageCtrl(this, desc.gameObject, m_playerContext.GamePlayer._0024bWD());
 				m_worldMapStageCtrl.SetCameraEnable(_1: false);
 			}
 			else
 			{
-				m_worldMapStageCtrl.UpdateStage(m_playerContext.GamePlayer._0024JrD());
+				m_worldMapStageCtrl.UpdateStage(m_playerContext.GamePlayer._0024bWD());
 			}
 		}
 	}
@@ -968,7 +968,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			return;
 		}
 		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(_1.m_id);
-		int num = m_playerContext.GamePlayer._0024JrD();
+		int num = m_playerContext.GamePlayer._0024bWD();
 		if (configDataWayPointInfo.WayPointType == WayPointType.WayPointType_Empty)
 		{
 			Debug.Log("Empty wayPoint or curwayPoint  can not click!");
@@ -984,7 +984,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_WayPointCanNotReach);
 			return;
 		}
-		if (_1.m_id == m_playerContext.GamePlayer._0024JrD())
+		if (_1.m_id == m_playerContext.GamePlayer._0024bWD())
 		{
 			PlayerMovePath(_1, _1, _1.m_id);
 			return;
@@ -1022,8 +1022,8 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 			for (int i = 0; i < m_movePath.Count - 1; i++)
 			{
 				int num = m_movePath.get_Item(i);
-				WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(num);
-				if (m_playerContext.GamePlayer._0024RrD(num)._0024bFE())
+				WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(num);
+				if (m_playerContext.GamePlayer._0024jWD(num)._0024RME())
 				{
 					result = wayPointInfo;
 				}
@@ -1054,7 +1054,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 		{
 			foreach (ConfigDataWayPointEventInfo @event in _1.Config.Events)
 			{
-				if (!((@event.EventType == WayPointEventType.WayPointEventType_Fortuitous || @event.EventType == WayPointEventType.WayPointEventType_Branch) & _1) && !m_playerContext.GamePlayer._0024kkD(@event.UnlockCondition, out _2))
+				if (!((@event.EventType == WayPointEventType.WayPointEventType_Fortuitous || @event.EventType == WayPointEventType.WayPointEventType_Branch) & _1) && !m_playerContext.GamePlayer._0024aPD(@event.UnlockCondition, out _2))
 				{
 					WorldMapUtil.HandlePlayerMoveError(_2, @event.ID);
 					return true;
@@ -1068,14 +1068,14 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 	{
 		for (int i = 0; i < m_movePath.Count; i++)
 		{
-			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(m_movePath.get_Item(i));
+			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(m_movePath.get_Item(i));
 			if (wayPointInfo != null && wayPointInfo.m_state >= WayPointState.Unlock)
 			{
 				continue;
 			}
 			if (i > 0)
 			{
-				WayPointInfo wayPointInfo2 = m_playerContext.GamePlayer._0024KrD(m_movePath.get_Item(i - 1));
+				WayPointInfo wayPointInfo2 = m_playerContext.GamePlayer._0024cWD(m_movePath.get_Item(i - 1));
 				if (wayPointInfo2 != null)
 				{
 					_1 = wayPointInfo2;
@@ -1087,7 +1087,7 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 		for (int j = 0; j < m_movePath.Count; j++)
 		{
 			int num = m_movePath.get_Item(j);
-			WayPointInfo wayPointInfo3 = m_playerContext.GamePlayer._0024KrD(num);
+			WayPointInfo wayPointInfo3 = m_playerContext.GamePlayer._0024cWD(num);
 			int happeningEventIdOnWayPoint = WorldMapUtil.GetHappeningEventIdOnWayPoint(num);
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(happeningEventIdOnWayPoint);
 			if (j > 0 && wayPointInfo3 != null && configDataWayPointEventInfo != null && !configDataWayPointEventInfo.FindPathSkip)
@@ -1156,8 +1156,8 @@ public class WorldMapTaskBase(string _1) : MapSceneTaskBase(_1)
 		{
 			StartWayPointMoveNetTask(preWayPointInfo.m_id, delegate
 			{
-				int num = m_playerContext.GamePlayer._0024JrD();
-				WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(num);
+				int num = m_playerContext.GamePlayer._0024bWD();
+				WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(num);
 				if (m_playerController != null)
 				{
 					m_playerController.SetPositionAndDirection(wayPointInfo, m_playerController.Direction);

@@ -52,9 +52,9 @@ public sealed class CharacterSinlgeDetailUITask(string _1) : UITask(typeof(Chara
 	public static void ShowCharacterSingleDetailInfo(string _1, int _1, bool _1 = false, Action _1 = null)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == projectUPlayerContext.GamePlayer._0024PeD() && projectUPlayerContext.GamePlayer._0024ahD(_1) != null)
+		if (_1 == projectUPlayerContext.GamePlayer._0024ojD() && projectUPlayerContext.GamePlayer._0024qmD(_1) != null)
 		{
-			StartUITask(projectUPlayerContext.GamePlayer._0024ahD(_1)._0024OGD(), null, _1, _1);
+			StartUITask(projectUPlayerContext.GamePlayer._0024qmD(_1)._0024nLD(), null, _1, _1);
 			return;
 		}
 		GetCharSimpleInfoNetTask netTask = new GetCharSimpleInfoNetTask(_1, _1);

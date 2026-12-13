@@ -54,7 +54,7 @@ public sealed class HomeBuildingLevelUpUIController : UIControllerBase
 
 	public void UpdateView(HomeBuildingType _1)
 	{
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
 		if (homeBuilding == null)
 		{
 			Debug.LogError("===================HomeBuildingLevelUpUIController , get HomeBuilding error !!!");
@@ -62,7 +62,7 @@ public sealed class HomeBuildingLevelUpUIController : UIControllerBase
 		}
 		m_beforeCtrl.ShowItem((homeBuilding.GetLevel() - 1 >= 0) ? (homeBuilding.GetLevel() - 1) : 0, homeBuilding.GetConfig());
 		m_afterCtrl.ShowItem((homeBuilding.GetLevel() >= 0) ? homeBuilding.GetLevel() : 0, homeBuilding.GetConfig());
-		m_titleText.text = homeBuilding.GetConfig().BuildingName + ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip4);
+		m_titleText.text = homeBuilding.GetConfig().BuildingName + ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip4);
 		RepeatedField<int> buildingDescGroupPerLevel = homeBuilding.GetConfig().GetLevelConfInfo(homeBuilding.GetLevel()).BuildingDescGroupPerLevel;
 		SetSingleFunDes(m_unlockFunctionGroup1, (buildingDescGroupPerLevel.Count > 0) ? buildingDescGroupPerLevel.get_Item(0) : 0);
 		SetSingleFunDes(m_unlockFunctionGroup2, (buildingDescGroupPerLevel.Count > 1) ? buildingDescGroupPerLevel.get_Item(1) : 0);
@@ -90,11 +90,11 @@ public sealed class HomeBuildingLevelUpUIController : UIControllerBase
 		Text text2 = GameObjectUtility.FindChildComponent<Text>(_1, "TextGroup/Text", _1: false);
 		if (text != null)
 		{
-			text.text = ConfigDataUtils._0024kGb(configDataHomeBuildingDescInfo.TitleStrKey);
+			text.text = ConfigDataUtils._0024MGb(configDataHomeBuildingDescInfo.TitleStrKey);
 		}
 		if (text2 != null)
 		{
-			text2.text = ConfigDataUtils._0024kGb(configDataHomeBuildingDescInfo.DescriptionStrKey);
+			text2.text = ConfigDataUtils._0024MGb(configDataHomeBuildingDescInfo.DescriptionStrKey);
 		}
 	}
 }

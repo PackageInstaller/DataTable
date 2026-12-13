@@ -9,29 +9,29 @@ public class ActorBufShieldHeal4SelfImmVersion2 : ActorBufShieldHeal4Self
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		int num = _0024xR();
+		int num = _0024WR();
 		if (num != 3)
 		{
-			base._0024LFC();
+			base._0024ikC();
 		}
-		int num2 = _0024XR();
-		ActorBufTriggerHelper._0024hU(m_owner, num, num2);
+		int num2 = _0024xR();
+		ActorBufTriggerHelper._0024GU(m_owner, num, num2);
 	}
 
-	public int _0024xR()
+	public int _0024WR()
 	{
 		return m_confInfo.FuncParams.get_Item(10);
 	}
 
-	public int _0024XR()
+	public int _0024xR()
 	{
 		return m_confInfo.FuncParams.get_Item(11);
 	}

@@ -24,7 +24,7 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 
 	protected IGamePlayerCompFuncOpenBase m_compFuncOpenBase;
 
-	private IGamePlayerCompSummaryBase _0024FIb;
+	private IGamePlayerCompSummaryBase _0024FKb;
 
 	protected IGamePlayerCompBattleBase m_compBattleBase;
 
@@ -47,96 +47,96 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024wld();
-		m_compBasicCtx = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		_0024FIb = _0024kPB()._0024ikD<IGamePlayerCompSummaryBase>("Summary");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
+		m_dcBase = _0024fQB()._0024zPd();
+		m_compBasicCtx = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024FKb = _0024fQB()._0024ypD<IGamePlayerCompSummaryBase>("Summary");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
 		m_compBasicCtx.EventOnDailyRefresh += () =>
 		{
-			m_dcBase._0024aSe();
-			m_dcBase._0024dSe();
-			m_dcBase._0024iSe();
+			m_dcBase._0024uYe();
+			m_dcBase._0024xYe();
+			m_dcBase._0024cze();
 			m_askWordId = 0;
 			m_receiveWordFromFriendList.Clear();
-			m_dcBase._0024pSe();
-			m_dcBase._0024rSe(0);
-			m_dcBase._0024vSe();
+			m_dcBase._0024jze();
+			m_dcBase._0024lze(0);
+			m_dcBase._0024pze();
 		};
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious)
 			{
-				_0024lPB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity activityId={0}", iLBOperationalActivityBase._0024dCe());
-				_0024KpD();
-				m_dcBase._0024QSe(iLBOperationalActivityBase._0024dCe());
+				_0024gQB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity activityId={0}", iLBOperationalActivityBase._0024pIe());
+				_0024AUD();
+				m_dcBase._0024Kze(iLBOperationalActivityBase._0024pIe());
 				int  = 0;
-				if (_0024YSB(out ))
+				if (_0024TTB(out ))
 				{
 					CoupletsInfo coupletsInfo = new CoupletsInfo();
 					coupletsInfo.m_coupletsId = ;
-					m_dcBase._0024mSe(coupletsInfo);
+					m_dcBase._0024gze(coupletsInfo);
 				}
 				else
 				{
-					_0024MPB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity GetNextWordsAuspiciousCouplets Fail.");
+					_0024HQB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity GetNextWordsAuspiciousCouplets Fail.");
 				}
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious && m_dcBase._0024qSe() == iLBOperationalActivityBase._0024dCe())
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious && m_dcBase._0024kze() == iLBOperationalActivityBase._0024pIe())
 			{
-				_0024KpD();
+				_0024AUD();
 			}
 		};
 		m_compBasicCtx.EventOnDailyRefresh += () =>
 		{
-			m_dcBase._0024aSe();
-			m_dcBase._0024dSe();
-			m_dcBase._0024iSe();
+			m_dcBase._0024uYe();
+			m_dcBase._0024xYe();
+			m_dcBase._0024cze();
 			m_askWordId = 0;
 			m_receiveWordFromFriendList.Clear();
-			m_dcBase._0024pSe();
-			m_dcBase._0024rSe(0);
-			m_dcBase._0024vSe();
+			m_dcBase._0024jze();
+			m_dcBase._0024lze(0);
+			m_dcBase._0024pze();
 		};
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
 		m_compBasicCtx.EventOnPlayerLevelUp += delegate
 		{
-			_0024AtB();
+			_0024VTB();
 		};
 		return true;
 	}
 
-	public void _0024OOD(string _1)
+	public void _0024EuD(string _1)
 	{
-		_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new GameEventDefault(GameEventIdDefine.FriendInvite, 1));
+		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.FriendInvite, 1));
 		m_operateLog.OutputWebActivityOperateLog("finishtask", WebActivityEventId.WebActivityEventId_SendFriendInvite);
 	}
 
-	public bool _0024pOD(string _1, out int _1)
+	public bool _0024fuD(string _1, out int _1)
 	{
 		_1 = 0;
-		if (_0024POD(_1))
+		if (_0024FuD(_1))
 		{
 			_1 = 4136;
 			return false;
 		}
-		if (m_dcBase._0024Zse().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DailyFriendLikeMaxCount))
+		if (m_dcBase._0024TYe().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DailyFriendLikeMaxCount))
 		{
 			_1 = 4137;
 			return false;
@@ -144,22 +144,22 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024POD(string _1)
+	public bool _0024FuD(string _1)
 	{
-		return m_dcBase._0024Zse().Contains(_1);
+		return m_dcBase._0024TYe().Contains(_1);
 	}
 
-	public bool _0024qOD(string _1)
+	public bool _0024guD(string _1)
 	{
-		if (_0024POD(_1))
+		if (_0024FuD(_1))
 		{
 			return false;
 		}
-		m_dcBase._0024ASe(_1);
+		m_dcBase._0024UYe(_1);
 		return true;
 	}
 
-	public bool _0024QOD(string _1, out int _1)
+	public bool _0024GuD(string _1, out int _1)
 	{
 		_1 = 0;
 		if (_1.Length > ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BusinessCardDescMaxLength))
@@ -170,33 +170,33 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public virtual bool _0024Asd(string _1)
+	public virtual bool _0024EWd(string _1)
 	{
 		return false;
 	}
 
-	public uint _0024rOD()
+	public uint _0024huD()
 	{
-		return m_dcBase._0024Yse();
+		return m_dcBase._0024SYe();
 	}
 
-	public uint _0024ROD(uint _1)
+	public uint _0024HuD(uint _1)
 	{
-		return m_dcBase._0024zse(_1);
+		return m_dcBase._0024tYe(_1);
 	}
 
-	public void _0024sOD(string _1)
+	public void _0024iuD(string _1)
 	{
-		m_dcBase._0024bSe(_1);
-		_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new GameEventDefault(GameEventIdDefine.BusinessCardSet));
+		m_dcBase._0024vYe(_1);
+		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.BusinessCardSet));
 	}
 
-	public BusinessCardInfoSet _0024SOD()
+	public BusinessCardInfoSet _0024IuD()
 	{
-		return m_dcBase._0024BSe();
+		return m_dcBase._0024VYe();
 	}
 
-	public bool _0024tOD(Dictionary<BusinessCardDisPlayCharacterSite, int> _1, out int _1)
+	public bool _0024juD(Dictionary<BusinessCardDisPlayCharacterSite, int> _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == null || _1.Count != 5)
@@ -219,7 +219,7 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		}
 		foreach (int item in list2)
 		{
-			if (m_compCharacterBase._0024ahD(item) == null)
+			if (m_compCharacterBase._0024qmD(item) == null)
 			{
 				_1 = 4145;
 				return false;
@@ -228,7 +228,7 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024TOD(string _1, out int _1)
+	public bool _0024JuD(string _1, out int _1)
 	{
 		_1 = 0;
 		if (string.IsNullOrEmpty(_1))
@@ -236,17 +236,17 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 			_1 = -33;
 			return false;
 		}
-		if (!_0024Asd(_1))
+		if (!_0024EWd(_1))
 		{
 			_1 = 4131;
 			return false;
 		}
-		if (!_0024TSB(_1))
+		if (!_0024OTB(_1))
 		{
 			_1 = 4150;
 			return false;
 		}
-		if (m_dcBase._0024CSe().Contains(_1))
+		if (m_dcBase._0024WYe().Contains(_1))
 		{
 			_1 = 4151;
 			return false;
@@ -254,18 +254,18 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public void _0024uOD(string _1)
+	public void _0024kuD(string _1)
 	{
-		_0024uSB(1);
-		m_dcBase._0024DSe(_1);
+		_0024pTB(1);
+		m_dcBase._0024XYe(_1);
 	}
 
-	public virtual void _0024Jsd(int _1)
+	public virtual void _0024NWd(int _1)
 	{
-		_0024uSB(_1);
+		_0024pTB(_1);
 	}
 
-	public bool _0024UOD(string _1, out int _1)
+	public bool _0024KuD(string _1, out int _1)
 	{
 		_1 = 0;
 		if (string.IsNullOrEmpty(_1))
@@ -273,17 +273,17 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 			_1 = -33;
 			return false;
 		}
-		if (!_0024Asd(_1))
+		if (!_0024EWd(_1))
 		{
 			_1 = 4131;
 			return false;
 		}
-		if (!m_dcBase._0024FSe().Contains(_1))
+		if (!m_dcBase._0024ZYe().Contains(_1))
 		{
 			_1 = 4152;
 			return false;
 		}
-		if (_0024USB() <= 0)
+		if (_0024PTB() <= 0)
 		{
 			_1 = 4156;
 			return false;
@@ -291,28 +291,28 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024vOD(string _1)
+	public bool _0024luD(string _1)
 	{
-		m_dcBase._0024gSe(_1);
+		m_dcBase._0024aze(_1);
 		return true;
 	}
 
-	public void _0024VOD(string _1)
+	public void _0024LuD(string _1)
 	{
-		_0024VSB(1);
-		m_dcBase._0024ISe(1);
-		m_dcBase._0024GSe(_1);
+		_0024QTB(1);
+		m_dcBase._0024Cze(1);
+		m_dcBase._0024Aze(_1);
 	}
 
-	public bool _0024wOD(out int _1)
+	public bool _0024muD(out int _1)
 	{
 		_1 = 0;
-		if (m_dcBase._0024FSe().Count == 0)
+		if (m_dcBase._0024ZYe().Count == 0)
 		{
 			_1 = 4160;
 			return false;
 		}
-		if (_0024USB() <= 0)
+		if (_0024PTB() <= 0)
 		{
 			_1 = 4156;
 			return false;
@@ -320,33 +320,33 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public void _0024WOD()
+	public void _0024MuD()
 	{
-		m_dcBase._0024dSe();
+		m_dcBase._0024xYe();
 	}
 
-	public bool _0024xOD(CoupletsScrollType _1, int _1, int _1, out int _1)
+	public bool _0024nuD(CoupletsScrollType _1, int _1, int _1, out int _1)
 	{
-		if (!m_compOperationalActivityBase._0024SvD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.RewardEnd))
+		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.RewardEnd))
 		{
 			return false;
 		}
-		if (m_dcBase._0024nSe() == null)
+		if (m_dcBase._0024hze() == null)
 		{
 			_1 = -33;
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataWordsAuspiciousCoupletsInfo(m_dcBase._0024nSe().m_coupletsId).GetWordFillInfos(_1).Find((WordFillInfo wordFillInfo) => wordFillInfo.WordId == _1 && wordFillInfo.WordIndex == _1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataWordsAuspiciousCoupletsInfo(m_dcBase._0024hze().m_coupletsId).GetWordFillInfos(_1).Find((WordFillInfo wordFillInfo) => wordFillInfo.WordId == _1 && wordFillInfo.WordIndex == _1) == null)
 		{
 			_1 = 4162;
 			return false;
 		}
-		if (m_dcBase._0024KSe(_1) <= 0)
+		if (m_dcBase._0024Eze(_1) <= 0)
 		{
 			_1 = 4163;
 			return false;
 		}
-		if (m_dcBase._0024LSe(_1).Contains(_1))
+		if (m_dcBase._0024Fze(_1).Contains(_1))
 		{
 			_1 = 4164;
 			return false;
@@ -355,13 +355,13 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024XOD(out int _1)
+	public bool _0024NuD(out int _1)
 	{
-		if (!m_compOperationalActivityBase._0024SvD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.RewardEnd))
+		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.RewardEnd))
 		{
 			return false;
 		}
-		CoupletsInfo coupletsInfo = m_dcBase._0024nSe();
+		CoupletsInfo coupletsInfo = m_dcBase._0024hze();
 		if (coupletsInfo == null)
 		{
 			_1 = -33;
@@ -372,12 +372,12 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 			_1 = 4173;
 			return false;
 		}
-		if (!_0024wSB())
+		if (!_0024rTB())
 		{
 			_1 = 4165;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
@@ -386,9 +386,9 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024yOD(int _1, out int _1)
+	public bool _0024ouD(int _1, out int _1)
 	{
-		if (!m_compOperationalActivityBase._0024SvD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
@@ -407,24 +407,24 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024YOD(out int _1)
+	public bool _0024OuD(out int _1)
 	{
-		if (!m_compOperationalActivityBase._0024SvD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.RewardEnd))
+		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.RewardEnd))
 		{
 			return false;
 		}
-		int num = _0024FpD();
+		int num = _0024VuD();
 		if (ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num) == null)
 		{
 			_1 = -111;
 			return false;
 		}
-		if (m_receiveWordFromFriendList.Count <= 0 && m_dcBase._0024sSe().Count <= 0)
+		if (m_receiveWordFromFriendList.Count <= 0 && m_dcBase._0024mze().Count <= 0)
 		{
 			_1 = 4167;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
@@ -433,9 +433,9 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024zOD(string _1, int _1, out int _1)
+	public bool _0024puD(string _1, int _1, out int _1)
 	{
-		if (!m_compOperationalActivityBase._0024SvD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _1, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
@@ -445,7 +445,7 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 			_1 = -33;
 			return false;
 		}
-		int num = _0024FpD();
+		int num = _0024VuD();
 		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num);
 		if (configDataSpringFestivalInfo == null)
 		{
@@ -453,23 +453,23 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 			return false;
 		}
 		int wordsAuspiciousHasWord4GiveLimit = configDataSpringFestivalInfo.WordsAuspiciousHasWord4GiveLimit;
-		if (m_dcBase._0024KSe(_1) < wordsAuspiciousHasWord4GiveLimit)
+		if (m_dcBase._0024Eze(_1) < wordsAuspiciousHasWord4GiveLimit)
 		{
 			_1 = 4163;
 			return false;
 		}
-		if (_0024dpD(_1))
+		if (_0024tuD(_1))
 		{
 			_1 = 4168;
 			return false;
 		}
 		int wordsAuspiciousGiveWordLimit = configDataSpringFestivalInfo.WordsAuspiciousGiveWordLimit;
-		if (m_dcBase._0024PSe().Count >= wordsAuspiciousGiveWordLimit)
+		if (m_dcBase._0024Jze().Count >= wordsAuspiciousGiveWordLimit)
 		{
 			_1 = 4172;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
@@ -478,31 +478,31 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public CoupletsInfo _0024ZOD()
+	public CoupletsInfo _0024PuD()
 	{
-		return m_dcBase._0024nSe();
+		return m_dcBase._0024hze();
 	}
 
-	public IEnumerable<int> _0024apD()
+	public IEnumerable<int> _0024quD()
 	{
-		return m_dcBase._0024oSe();
+		return m_dcBase._0024ize();
 	}
 
-	public IEnumerable<KeyValuePair<int, int>> _0024ApD()
+	public IEnumerable<KeyValuePair<int, int>> _0024QuD()
 	{
-		return m_dcBase._0024kSe();
+		return m_dcBase._0024eze();
 	}
 
-	public int _0024bpD()
+	public int _0024ruD()
 	{
 		return m_askWordId;
 	}
 
-	public IEnumerable<ReceiveWordInfo> _0024BpD()
+	public IEnumerable<ReceiveWordInfo> _0024RuD()
 	{
 		List<ReceiveWordInfo> list = new List<ReceiveWordInfo>();
 		list.AddRange(m_receiveWordFromFriendList);
-		foreach (int item in m_dcBase._0024sSe())
+		foreach (int item in m_dcBase._0024mze())
 		{
 			ReceiveWordInfo receiveWordInfo = new ReceiveWordInfo();
 			receiveWordInfo.m_source = ReceiveWordSource.System;
@@ -512,32 +512,32 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return list;
 	}
 
-	public IEnumerable<int> _0024cpD()
+	public IEnumerable<int> _0024suD()
 	{
-		return m_dcBase._0024sSe();
+		return m_dcBase._0024mze();
 	}
 
-	public IEnumerable<string> _0024CpD()
+	public IEnumerable<string> _0024SuD()
 	{
-		return m_dcBase._0024PSe();
+		return m_dcBase._0024Jze();
 	}
 
-	public bool _0024dpD(string _1)
+	public bool _0024tuD(string _1)
 	{
-		return m_dcBase._0024PSe().Contains(_1);
+		return m_dcBase._0024Jze().Contains(_1);
 	}
 
-	public int _0024DpD()
+	public int _0024TuD()
 	{
-		return m_dcBase._0024RSe();
+		return m_dcBase._0024Lze();
 	}
 
-	public void _0024epD(int _1)
+	public void _0024uuD(int _1)
 	{
 		m_askWordId = _1;
 	}
 
-	public void _0024EpD(List<ReceiveWordInfo> _1)
+	public void _0024UuD(List<ReceiveWordInfo> _1)
 	{
 		List<int> list = new List<int>();
 		foreach (ReceiveWordInfo item in _1)
@@ -551,10 +551,10 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 				m_receiveWordFromFriendList.Add(item);
 			}
 		}
-		m_dcBase._0024SSe(list);
+		m_dcBase._0024Mze(list);
 	}
 
-	public void _0024fpD(int _1, List<ReceiveWordInfo> _1)
+	public void _0024vuD(int _1, List<ReceiveWordInfo> _1)
 	{
 		m_askWordId = _1;
 		m_receiveWordFromFriendList.Clear();
@@ -564,14 +564,14 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		}
 	}
 
-	public int _0024FpD()
+	public int _0024VuD()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024dTD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, ActivtyOpenLimitFlag.InOperation);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024UYD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, ActivtyOpenLimitFlag.InOperation);
 		if (iLBOperationalActivityBase == null)
 		{
 			return 0;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(iLBOperationalActivityBase._0024dCe());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(iLBOperationalActivityBase._0024pIe());
 		if (configDataOperationalActivityInfo == null)
 		{
 			return 0;
@@ -583,14 +583,14 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return 0;
 	}
 
-	public List<int> _0024gpD()
+	public List<int> _0024wuD()
 	{
-		return m_dcBase._0024uSe();
+		return m_dcBase._0024oze();
 	}
 
-	public bool _0024GpD(List<int> _1, out int _1)
+	public bool _0024WuD(List<int> _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FriendAssistance, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FriendAssistance, out _1))
 		{
 			return false;
 		}
@@ -605,14 +605,14 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 			_1 = 4175;
 			return false;
 		}
-		if (m_dcBase._0024uSe().Equal(_1, _1: true))
+		if (m_dcBase._0024oze().Equal(_1, _1: true))
 		{
 			_1 = 0;
 			return true;
 		}
 		foreach (int item in _1)
 		{
-			if (m_compCharacterBase._0024yGD(item) == null)
+			if (m_compCharacterBase._0024omD(item) == null)
 			{
 				_1 = 4176;
 				return false;
@@ -622,22 +622,22 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024hpD(string _1, int _1, out int _1)
+	public bool _0024xuD(string _1, int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FriendAssistance, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FriendAssistance, out _1))
 		{
 			return false;
 		}
-		if (!m_compBattleBase._0024Mfd(out _1))
+		if (!m_compBattleBase._0024OJd(out _1))
 		{
 			return false;
 		}
-		if (_1 == m_compBasicCtx._0024PeD())
+		if (_1 == m_compBasicCtx._0024ojD())
 		{
 			_1 = 4177;
 			return false;
 		}
-		FriendAidBattleInfo friendAidBattleInfo = m_compBattleBase._0024lfd();
+		FriendAidBattleInfo friendAidBattleInfo = m_compBattleBase._0024nJd();
 		if (friendAidBattleInfo != null && friendAidBattleInfo.m_isConfirm)
 		{
 			_1 = 4178;
@@ -647,17 +647,17 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public bool _0024HpD(string _1, int _1, out int _1)
+	public bool _0024XuD(string _1, int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FriendAssistance, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FriendAssistance, out _1))
 		{
 			return false;
 		}
-		if (!m_compBattleBase._0024Mfd(out _1))
+		if (!m_compBattleBase._0024OJd(out _1))
 		{
 			return false;
 		}
-		FriendAidBattleInfo friendAidBattleInfo = m_compBattleBase._0024lfd();
+		FriendAidBattleInfo friendAidBattleInfo = m_compBattleBase._0024nJd();
 		if (friendAidBattleInfo == null || friendAidBattleInfo.m_charInfo == null)
 		{
 			_1 = 4179;
@@ -677,16 +677,16 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	public long _0024ipD(long _1)
+	public long _0024yuD(long _1)
 	{
-		_1 = m_compBasicCtx._0024ODD(CurrencyType.CurrencyType_OldWorldCoin2, _1);
+		_1 = m_compBasicCtx._0024nID(CurrencyType.CurrencyType_OldWorldCoin2, _1);
 		if (_1 <= 0)
 		{
-			_0024lPB("OnFriendAidReputationReward, reputation:{0}", _1);
+			_0024gQB("OnFriendAidReputationReward, reputation:{0}", _1);
 			return _1;
 		}
-		m_compBasicCtx._0024FDD(CurrencyType.CurrencyType_OldWorldCoin2, _1, GameFunctionType.GameFunctionType_FriendAssistance);
-		m_dcBase._0024VSe((int)_1);
+		m_compBasicCtx._0024eID(CurrencyType.CurrencyType_OldWorldCoin2, _1, GameFunctionType.GameFunctionType_FriendAssistance);
+		m_dcBase._0024Pze((int)_1);
 		Dictionary<string, string> dictionary = new Dictionary<string, string> { 
 		{
 			"quantity",
@@ -696,42 +696,42 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return _1;
 	}
 
-	public int _0024IpD()
+	public int _0024YuD()
 	{
-		return m_dcBase._0024wSe();
+		return m_dcBase._0024qze();
 	}
 
-	public void _0024jpD(int _1, int _1)
+	public void _0024zuD(int _1, int _1)
 	{
 		int _2 = 0;
-		if (!m_compOperationalActivityBase._0024SvD(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _2, ActivtyOpenLimitFlag.RewardEnd))
+		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious, out _2, ActivtyOpenLimitFlag.RewardEnd))
 		{
-			_0024lPB("AddWordsAuspiciousWord failed, errCode={0} wordId={1} addCount={2}", _2, _1, _1);
+			_0024gQB("AddWordsAuspiciousWord failed, errCode={0} wordId={1} addCount={2}", _2, _1, _1);
 			return;
 		}
 		ConfigDataWordsAuspiciousInfo configDataWordsAuspiciousInfo = ConfigDataLoader.Instance.GetConfigDataWordsAuspiciousInfo(_1);
 		if (configDataWordsAuspiciousInfo != null && configDataWordsAuspiciousInfo.IsFillable)
 		{
-			m_dcBase._0024JSe(_1, _1);
-			_0024lPB("GamePlayerCompFriendBase::AddWordsAuspiciousWord wordId={0} addCount={1} count={2}", _1, _1, m_dcBase._0024KSe(_1));
+			m_dcBase._0024Dze(_1, _1);
+			_0024gQB("GamePlayerCompFriendBase::AddWordsAuspiciousWord wordId={0} addCount={1} count={2}", _1, _1, m_dcBase._0024Eze(_1));
 		}
 	}
 
-	public virtual void _0024JpD(List<int> _1)
+	public virtual void _0024ZuD(List<int> _1)
 	{
-		m_dcBase._0024USe(_1);
-		_0024FIb._0024qSD(_1);
+		m_dcBase._0024Oze(_1);
+		_0024FKb._0024HyD(_1);
 	}
 
-	public bool _0024tSB(UserSummary _1)
+	public bool _0024oTB(UserSummary _1)
 	{
-		return _0024TSB(_1.UserId);
+		return _0024OTB(_1.UserId);
 	}
 
-	public bool _0024TSB(string _1)
+	public bool _0024OTB(string _1)
 	{
-		int currChannelIdFromUserId = _0024kPB()._0024jkD().GetCurrChannelIdFromUserId(m_compBasicCtx._0024PeD());
-		int currChannelIdFromUserId2 = _0024kPB()._0024jkD().GetCurrChannelIdFromUserId(_1);
+		int currChannelIdFromUserId = _0024fQB()._0024zpD().GetCurrChannelIdFromUserId(m_compBasicCtx._0024ojD());
+		int currChannelIdFromUserId2 = _0024fQB()._0024zpD().GetCurrChannelIdFromUserId(_1);
 		if (currChannelIdFromUserId != -1 && currChannelIdFromUserId2 != -1)
 		{
 			return currChannelIdFromUserId == currChannelIdFromUserId2;
@@ -739,25 +739,25 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return false;
 	}
 
-	protected virtual void _0024kpD()
+	protected virtual void _0024aUD()
 	{
-		m_dcBase._0024aSe();
-		m_dcBase._0024dSe();
-		m_dcBase._0024iSe();
+		m_dcBase._0024uYe();
+		m_dcBase._0024xYe();
+		m_dcBase._0024cze();
 		m_askWordId = 0;
 		m_receiveWordFromFriendList.Clear();
-		m_dcBase._0024pSe();
-		m_dcBase._0024rSe(0);
-		m_dcBase._0024vSe();
+		m_dcBase._0024jze();
+		m_dcBase._0024lze(0);
+		m_dcBase._0024pze();
 	}
 
-	protected void _0024uSB(int _1)
+	protected void _0024pTB(int _1)
 	{
 		int num = _1;
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_FriendGainReputationCount;
-		int num2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId) - m_dcBase._0024fSe();
+		int num2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId) - m_dcBase._0024zYe();
 		_1 = Math.Min(_1, num2);
-		_0024lPB("Try2GainReputation count={0} leftCount={1}", _1, num2);
+		_0024gQB("Try2GainReputation count={0} leftCount={1}", _1, num2);
 		if (_1 <= 0)
 		{
 			return;
@@ -765,10 +765,10 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		configableConstId = ConfigableConstId.ConfigableConstId_FriendGainReputationValue;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
 		long num3 = configDataConfigableConstInt * _1;
-		long num4 = m_compBasicCtx._0024GDD(CurrencyType.CurrencyType_OldWorldCoin2);
+		long num4 = m_compBasicCtx._0024fID(CurrencyType.CurrencyType_OldWorldCoin2);
 		if (num4 <= 0)
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.FriendGiveReputation, 0, num));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FriendGiveReputation, 0, num));
 			return;
 		}
 		if (num4 < num3)
@@ -776,39 +776,39 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 			num3 = num4;
 			_1 = (int)Math.Ceiling((double)num4 * 1.0 / (double)configDataConfigableConstInt);
 		}
-		m_compBasicCtx._0024FDD(CurrencyType.CurrencyType_OldWorldCoin2, num3, GameFunctionType.GameFunctionType_FriendshipGiving);
-		m_dcBase._0024ESe(_1);
+		m_compBasicCtx._0024eID(CurrencyType.CurrencyType_OldWorldCoin2, num3, GameFunctionType.GameFunctionType_FriendshipGiving);
+		m_dcBase._0024YYe(_1);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.FriendGiveReputation, (int)num3, num);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
 	}
 
-	protected int _0024USB()
+	protected int _0024PTB()
 	{
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_FriendReceiveEnergyCount;
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId) - m_dcBase._0024jSe();
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId) - m_dcBase._0024dze();
 	}
 
-	protected void _0024vSB(List<string> _1)
+	protected void _0024qTB(List<string> _1)
 	{
-		_0024VSB(_1.Count);
-		m_dcBase._0024ISe(_1.Count);
-		m_dcBase._0024hSe(_1);
+		_0024QTB(_1.Count);
+		m_dcBase._0024Cze(_1.Count);
+		m_dcBase._0024bze(_1);
 	}
 
-	protected void _0024VSB(int _1)
+	protected void _0024QTB(int _1)
 	{
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_FriendReceiveEnergyValue;
 		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId) * _1;
-		m_compBasicCtx._0024deD(num, GameFunctionType.GameFunctionType_FriendshipGiving, true);
+		m_compBasicCtx._0024BjD(num, GameFunctionType.GameFunctionType_FriendshipGiving, true);
 	}
 
-	protected bool _0024wSB()
+	protected bool _0024rTB()
 	{
-		ConfigDataWordsAuspiciousCoupletsInfo configDataWordsAuspiciousCoupletsInfo = ConfigDataLoader.Instance.GetConfigDataWordsAuspiciousCoupletsInfo(m_dcBase._0024nSe().m_coupletsId);
+		ConfigDataWordsAuspiciousCoupletsInfo configDataWordsAuspiciousCoupletsInfo = ConfigDataLoader.Instance.GetConfigDataWordsAuspiciousCoupletsInfo(m_dcBase._0024hze().m_coupletsId);
 		foreach (CoupletsScrollType value in Enum.GetValues(typeof(CoupletsScrollType)))
 		{
 			List<WordFillInfo> wordFillInfos = configDataWordsAuspiciousCoupletsInfo.GetWordFillInfos(value);
-			if (m_dcBase._0024LSe(value).Count() != wordFillInfos.Count)
+			if (m_dcBase._0024Fze(value).Count() != wordFillInfos.Count)
 			{
 				return false;
 			}
@@ -816,63 +816,63 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return true;
 	}
 
-	protected void _0024WSB(CoupletsScrollType _1, int _1, int _1)
+	protected void _0024RTB(CoupletsScrollType _1, int _1, int _1)
 	{
-		int num = m_dcBase._0024KSe(_1);
-		_0024jpD(_1, -1);
-		m_dcBase._0024lSe(_1, _1);
+		int num = m_dcBase._0024Eze(_1);
+		_0024zuD(_1, -1);
+		m_dcBase._0024fze(_1, _1);
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("wordid", (object)_1.ToString());
-		m_operateLog.OutputScoreChangeOperateLog(null, ScoreType.ScoreType_WordsAuspicious, null, ScoreChangeType.ScoreChangeType_WordsAuspiciousFillCouplets, num, m_dcBase._0024KSe(_1), 0, 0, JsonConvert.SerializeObject(dictionary));
+		m_operateLog.OutputScoreChangeOperateLog(null, ScoreType.ScoreType_WordsAuspicious, null, ScoreChangeType.ScoreChangeType_WordsAuspiciousFillCouplets, num, m_dcBase._0024Eze(_1), 0, 0, JsonConvert.SerializeObject(dictionary));
 	}
 
-	protected void _0024xSB()
+	protected void _0024sTB()
 	{
-		m_dcBase._0024MSe();
-		int coupletsId = m_dcBase._0024nSe().m_coupletsId;
-		m_dcBase._0024NSe(coupletsId);
+		m_dcBase._0024Gze();
+		int coupletsId = m_dcBase._0024hze().m_coupletsId;
+		m_dcBase._0024Hze(coupletsId);
 		int  = 0;
-		if (_0024YSB(out ))
+		if (_0024TTB(out ))
 		{
 			CoupletsInfo coupletsInfo = new CoupletsInfo();
 			coupletsInfo.m_coupletsId = ;
-			m_dcBase._0024mSe(coupletsInfo);
+			m_dcBase._0024gze(coupletsInfo);
 		}
 	}
 
-	protected void _0024XSB(string _1, int _1)
+	protected void _0024STB(string _1, int _1)
 	{
-		m_dcBase._0024OSe(_1);
-		int num = m_dcBase._0024KSe(_1);
-		_0024jpD(_1, -1);
+		m_dcBase._0024Ize(_1);
+		int num = m_dcBase._0024Eze(_1);
+		_0024zuD(_1, -1);
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("wordid", (object)_1.ToString());
 		dictionary.set_Item("frienduserid", (object)_1);
-		m_operateLog.OutputScoreChangeOperateLog(null, ScoreType.ScoreType_WordsAuspicious, null, ScoreChangeType.ScoreChangeType_WordsAuspiciousGiveWord, num, m_dcBase._0024KSe(_1), 0, 0, JsonConvert.SerializeObject(dictionary));
+		m_operateLog.OutputScoreChangeOperateLog(null, ScoreType.ScoreType_WordsAuspicious, null, ScoreChangeType.ScoreChangeType_WordsAuspiciousGiveWord, num, m_dcBase._0024Eze(_1), 0, 0, JsonConvert.SerializeObject(dictionary));
 	}
 
-	protected void _0024ySB(List<int> _1)
+	protected void _0024tTB(List<int> _1)
 	{
 		m_receiveWordFromFriendList.Clear();
-		m_dcBase._0024tSe();
+		m_dcBase._0024nze();
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		foreach (int item in _1)
 		{
-			int num = m_dcBase._0024KSe(item);
-			_0024jpD(item, 1);
+			int num = m_dcBase._0024Eze(item);
+			_0024zuD(item, 1);
 			dictionary.Clear();
 			dictionary.set_Item("wordid", (object)item.ToString());
-			m_operateLog.OutputScoreChangeOperateLog(null, ScoreType.ScoreType_WordsAuspicious, null, ScoreChangeType.ScoreChangeType_WordsAuspiciousConfirmWord, num, m_dcBase._0024KSe(item), 0, 0, JsonConvert.SerializeObject(dictionary));
+			m_operateLog.OutputScoreChangeOperateLog(null, ScoreType.ScoreType_WordsAuspicious, null, ScoreChangeType.ScoreChangeType_WordsAuspiciousConfirmWord, num, m_dcBase._0024Eze(item), 0, 0, JsonConvert.SerializeObject(dictionary));
 		}
-		int num2 = m_dcBase._0024RSe();
+		int num2 = m_dcBase._0024Lze();
 		num2 += _1.Count;
-		m_dcBase._0024rSe(num2);
+		m_dcBase._0024lze(num2);
 	}
 
-	protected bool _0024YSB(out int _1)
+	protected bool _0024TTB(out int _1)
 	{
 		_1 = 0;
-		List<int> list = m_dcBase._0024oSe();
+		List<int> list = m_dcBase._0024ize();
 		foreach (KeyValuePair<int, ConfigDataWordsAuspiciousCoupletsInfo> item in ConfigDataLoader.Instance.GetAllConfigDataWordsAuspiciousCoupletsInfo())
 		{
 			ConfigDataWordsAuspiciousCoupletsInfo value = item.Value;
@@ -885,56 +885,56 @@ public class GamePlayerCompFriendBase(IGamePlayerCompOwner _1) : GamePlayerCompB
 		return false;
 	}
 
-	protected virtual void _0024KpD()
+	protected virtual void _0024AUD()
 	{
-		if (m_dcBase._0024qSe() > 0)
+		if (m_dcBase._0024kze() > 0)
 		{
-			_0024lPB("GamePlayerCompFriendBase::TryClearWordsAuspicious WordsAuspiciousInfo Clear. activityId={0}", m_dcBase._0024qSe());
-			m_dcBase._0024TSe();
+			_0024gQB("GamePlayerCompFriendBase::TryClearWordsAuspicious WordsAuspiciousInfo Clear. activityId={0}", m_dcBase._0024kze());
+			m_dcBase._0024Nze();
 		}
 	}
 
-	protected void _0024zSB(ILBOperationalActivityBase _1)
+	protected void _0024uTB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious)
 		{
-			_0024lPB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity activityId={0}", _1._0024dCe());
-			_0024KpD();
-			m_dcBase._0024QSe(_1._0024dCe());
+			_0024gQB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity activityId={0}", _1._0024pIe());
+			_0024AUD();
+			m_dcBase._0024Kze(_1._0024pIe());
 			int _2 = 0;
-			if (_0024YSB(out _2))
+			if (_0024TTB(out _2))
 			{
 				CoupletsInfo coupletsInfo = new CoupletsInfo();
 				coupletsInfo.m_coupletsId = _2;
-				m_dcBase._0024mSe(coupletsInfo);
+				m_dcBase._0024gze(coupletsInfo);
 			}
 			else
 			{
-				_0024MPB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity GetNextWordsAuspiciousCouplets Fail.");
+				_0024HQB("GamePlayerCompFriendBase::OnAddWordsAuspiciousActivity GetNextWordsAuspiciousCouplets Fail.");
 			}
 		}
 	}
 
-	private void _0024ZSB(ILBOperationalActivityBase _1)
+	private void _0024UTB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious && m_dcBase._0024qSe() == _1._0024dCe())
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_SpringFestivalWordsAuspicious && m_dcBase._0024kze() == _1._0024pIe())
 		{
-			_0024KpD();
+			_0024AUD();
 		}
 	}
 
-	private void _0024atB(int _1)
+	private void _0024vTB(int _1)
 	{
-		_0024AtB();
+		_0024VTB();
 	}
 
-	protected void _0024AtB()
+	protected void _0024VTB()
 	{
-		if (m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_FriendAssistance, out var _) && !m_dcBase._0024uSe().Any())
+		if (m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_FriendAssistance, out var _) && !m_dcBase._0024oze().Any())
 		{
-			int item = m_compCharacterBase._0024RhD();
+			int item = m_compCharacterBase._0024HMD();
 			List<int> list = new List<int> { item };
-			_0024JpD(list);
+			_0024ZuD(list);
 		}
 	}
 }

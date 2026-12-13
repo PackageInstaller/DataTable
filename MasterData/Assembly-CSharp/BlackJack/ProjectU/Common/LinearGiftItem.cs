@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class LinearGiftItem
 {
 	[CompilerGenerated]
-	private int _0024jKA;
+	private int _0024TlA;
 
 	[CompilerGenerated]
-	private bool _0024JKA;
+	private bool _0024ulA;
 
 	[CompilerGenerated]
-	private bool _0024kKA;
+	private bool _0024UlA;
 
 	[CompilerGenerated]
-	private bool _0024KKA;
+	private bool _0024vlA;
 
 	public int GiftId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jKA;
+			return _0024TlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jKA = value;
+			_0024TlA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class LinearGiftItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024JKA;
+			return _0024ulA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JKA = value;
+			_0024ulA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class LinearGiftItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024kKA;
+			return _0024UlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kKA = value;
+			_0024UlA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class LinearGiftItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024KKA;
+			return _0024vlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KKA = value;
+			_0024vlA = value;
 		}
 	}
 }

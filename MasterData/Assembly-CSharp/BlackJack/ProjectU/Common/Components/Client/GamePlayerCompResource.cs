@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompResource : GamePlayerCompResourceBase, IGamePlayerCompResource, IGamePlayerResource, IGamePlayerResourceBase, IGamePlayerCompResourceBase, IGamePlayerComp
 {
-	private IGamePlayerCompBasicCtx _0024ECb;
+	private IGamePlayerCompBasicCtx _0024bEb;
 
-	private IResourceDataContainer _0024fCb;
+	private IResourceDataContainer _0024BEb;
 
 	public GamePlayerCompResource(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -21,26 +21,26 @@ public sealed class GamePlayerCompResource : GamePlayerCompResourceBase, IGamePl
 		{
 			return false;
 		}
-		_0024ECb = _0024kPB()._0024ikD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024fCb = _0024kPB()._0024KLd() as IResourceDataContainer;
+		_0024bEb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024BEb = _0024fQB()._0024Nqd() as IResourceDataContainer;
 		return true;
 	}
 
-	public void _0024dvd(int _1, DateTime _1)
+	public void _0024nZd(int _1, DateTime _1)
 	{
-		DateTime dateTime = _0024ECb._0024Jpd();
+		DateTime dateTime = _0024bEb._0024NTd();
 		if (_1 <= dateTime)
 		{
-			_0024aEe(_1);
+			_0024mKe(_1);
 		}
 		else
 		{
-			_0024Zee(_1, _1);
+			_0024LKe(_1, _1);
 		}
 	}
 
-	public int _0024Dvd()
+	public int _0024NZd()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_RegretTimesPreFight) + _0024JuD(MonthCardEffectType.MonthCardEffectType_RegretTimes) + _0024kPB()._0024HkD(RectificationFunctionType.AddRegretChess);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_RegretTimesPreFight) + _0024bZD(MonthCardEffectType.MonthCardEffectType_RegretTimes) + _0024fQB()._0024XpD(RectificationFunctionType.AddRegretChess);
 	}
 }

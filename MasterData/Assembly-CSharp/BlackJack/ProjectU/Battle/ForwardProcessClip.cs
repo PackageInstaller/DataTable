@@ -19,7 +19,7 @@ public class ForwardProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Grid2D grid2D = Grid2D._0024dfb(location, actor.BattleActorInfo.RawLocation);
+		Grid2D grid2D = Grid2D._0024Efb(location, actor.BattleActorInfo.RawLocation);
 		actor.BattleActorInfo.RawLocation = location;
 		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(location);
 		if (isInstant)

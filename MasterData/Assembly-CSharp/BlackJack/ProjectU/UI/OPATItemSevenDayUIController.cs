@@ -33,7 +33,7 @@ public class OPATItemSevenDayUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024DTD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
 		}
 	}
 
@@ -58,7 +58,7 @@ public class OPATItemSevenDayUIController : MonoBehaviour
 		ItemMissionInfo = _1;
 		if (_1 != null && _1 != null)
 		{
-			ActivityInstanceId = _1._0024DCe();
+			ActivityInstanceId = _1._0024PIe();
 			UpdateUIState();
 		}
 	}

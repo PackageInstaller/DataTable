@@ -71,7 +71,7 @@ public class FlopGameItemEffectTipUIController : UIControllerBase
 		m_panelState.SetToUIStateExtra("Show");
 		UITipType = TipType.FaBao;
 		m_faBaoConf = _1;
-		int num = GameStaticVar.gamePlayer._0024SWD(_1.ID);
+		int num = GameStaticVar.gamePlayer._0024kce(_1.ID);
 		m_item = new BagItem(ItemType.ItemType_TearlessGateSecret, num);
 		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(m_item.m_itemId);
 		FlopGameUtils.GetItemBuff(num, m_bufConfLst);
@@ -93,7 +93,7 @@ public class FlopGameItemEffectTipUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_itemNameText.text = ConfigDataUtils._0024kGb(m_item.ItemConfig.ItemNameStrKey);
+		m_itemNameText.text = ConfigDataUtils._0024MGb(m_item.ItemConfig.ItemNameStrKey);
 		m_skillImage.sprite = AssetUtility.GetSprite(m_item.ItemConfig.ItemIcon);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_item.m_itemId);
 		if (UITipType == TipType.FaBao)

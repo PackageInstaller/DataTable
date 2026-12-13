@@ -31,13 +31,13 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024fLd();
-		m_compWorldMapBase = _0024kPB()._0024ikD<GamePlayerCompWorldMapBase>("WorldMap");
-		m_compConditionBase = _0024kPB()._0024ikD<GamePlayerCompConditionBase>("Condition");
-		m_compBasicBase = _0024kPB()._0024ikD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compPipeBase = _0024kPB()._0024ikD<GamePlayerCompEventPipeBase>("EventPipe");
-		_0024kPB()._0024ikD<GamePlayerCompEventPipeBase>("EventPipe")._0024ZMD(this);
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
+		m_dcBase = _0024fQB()._0024iqd();
+		m_compWorldMapBase = _0024fQB()._0024ypD<GamePlayerCompWorldMapBase>("WorldMap");
+		m_compConditionBase = _0024fQB()._0024ypD<GamePlayerCompConditionBase>("Condition");
+		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compPipeBase = _0024fQB()._0024ypD<GamePlayerCompEventPipeBase>("EventPipe");
+		_0024fQB()._0024ypD<GamePlayerCompEventPipeBase>("EventPipe")._0024PsD(this);
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
 		return true;
 	}
 
@@ -46,7 +46,7 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return "Campsite";
 	}
 
-	public bool _0024ugD(out int _1)
+	public bool _0024SlD(out int _1)
 	{
 		int playerLevel = m_dcBase.GetPlayerLevel();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(playerLevel);
@@ -65,13 +65,13 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return true;
 	}
 
-	public virtual bool _0024UgD(List<BagItem> _1, out int _1)
+	public virtual bool _0024tlD(List<BagItem> _1, out int _1)
 	{
-		if (!_0024ugD(out _1))
+		if (!_0024SlD(out _1))
 		{
 			return false;
 		}
-		if (!_0024vgD(_1, out _1))
+		if (!_0024TlD(_1, out _1))
 		{
 			return false;
 		}
@@ -81,37 +81,37 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		m_dcBase.SetPlayerLevel(playerLevel + 1);
 		m_dcBase.SetPlayerExp(playerExp);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CampPlayerLevelUp);
-		m_compPipeBase._0024AnD(gameEventDefault);
+		m_compPipeBase._0024QsD(gameEventDefault);
 		m_operateLog.OutputExperienceLog(playerLevel, m_dcBase.GetPlayerLevel());
 		return true;
 	}
 
-	protected virtual bool _0024vgD(List<BagItem> _1, out int _1)
+	protected virtual bool _0024TlD(List<BagItem> _1, out int _1)
 	{
 		_1 = 0;
 		return true;
 	}
 
-	public int _0024VgD()
+	public int _0024ulD()
 	{
 		return m_dcBase.GetPlayerLevel();
 	}
 
-	public int _0024wgD()
+	public int _0024UlD()
 	{
 		return m_dcBase.GetLastPlayerLevelRank();
 	}
 
-	public int _0024WgD()
+	public int _0024vlD()
 	{
 		return m_dcBase.GetPlayerExp();
 	}
 
-	public int _0024xgD(CampType _1)
+	public int _0024VlD(CampType _1)
 	{
 		int num = 0;
 		int num2 = 0;
-		foreach (int item in m_compWorldMapBase._0024dJe())
+		foreach (int item in m_compWorldMapBase._0024xPe())
 		{
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(item);
 			if (configDataWayPointEventInfo == null || configDataWayPointEventInfo.EventType != WayPointEventType.WayPointEventType_Master)
@@ -135,7 +135,7 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 				continue;
 			}
 			WorldMapType type = configDataWorldMapInfo.Type;
-			if (type._0024gnb() || type == WorldMapType.WorldMapType_XianJian || type == WorldMapType.WorldMapType_BaoQingTian)
+			if (type._0024Jnb() || type == WorldMapType.WorldMapType_XianJian || type == WorldMapType.WorldMapType_BaoQingTian)
 			{
 				ConfigDataCampInfo configDataCampInfo = ConfigDataLoader.Instance.GetConfigDataCampInfo(configDataWayPointInfo.CampId);
 				if (configDataCampInfo != null && configDataCampInfo.Type == _1 && item > num2)
@@ -168,7 +168,7 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return num;
 	}
 
-	public bool _0024XgD(int _1, int _1, out int _1, int _1 = -1)
+	public bool _0024wlD(int _1, int _1, out int _1, int _1 = -1)
 	{
 		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
 		if (configDataOperationInCamp == null)
@@ -186,7 +186,7 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 			_1 = 5407;
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(configDataOperationInCamp.AppearCondition, out _1))
+		if (!m_compConditionBase._0024aPD(configDataOperationInCamp.AppearCondition, out _1))
 		{
 			return false;
 		}
@@ -194,13 +194,13 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return true;
 	}
 
-	public bool _0024ygD(int _1, int _1, out int _1)
+	public bool _0024WlD(int _1, int _1, out int _1)
 	{
-		if (!_0024XgD(_1, _1, out _1))
+		if (!_0024wlD(_1, _1, out _1))
 		{
 			return false;
 		}
-		if (_0024cGD(_1))
+		if (_0024ALD(_1))
 		{
 			_1 = 5404;
 			return false;
@@ -210,26 +210,26 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		{
 			return true;
 		}
-		return !m_compConditionBase._0024kkD(configDataOperationInCamp.DisappearCondition, out _1);
+		return !m_compConditionBase._0024aPD(configDataOperationInCamp.DisappearCondition, out _1);
 	}
 
-	public bool _0024YgD(int _1, out int _1)
+	public bool _0024xlD(int _1, out int _1)
 	{
-		if (!_0024yMB(_1, out _1))
+		if (!_0024xNB(_1, out _1))
 		{
 			return false;
 		}
 		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(_1);
-		if (!m_compConditionBase._0024kkD(configDataCharacterRefreshInCamp.AppearCondition, out _1))
+		if (!m_compConditionBase._0024aPD(configDataCharacterRefreshInCamp.AppearCondition, out _1))
 		{
 			return false;
 		}
-		bool flag = configDataCharacterRefreshInCamp.DisappearCondition.Count != 0 && m_compConditionBase._0024kkD(configDataCharacterRefreshInCamp.DisappearCondition, out _1);
+		bool flag = configDataCharacterRefreshInCamp.DisappearCondition.Count != 0 && m_compConditionBase._0024aPD(configDataCharacterRefreshInCamp.DisappearCondition, out _1);
 		_1 = (flag ? 5403 : 0);
 		return !flag;
 	}
 
-	public bool _0024yMB(int _1, out int _1)
+	public bool _0024xNB(int _1, out int _1)
 	{
 		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(_1);
 		if (configDataCharacterRefreshInCamp == null)
@@ -237,10 +237,10 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 			_1 = 3101;
 			return false;
 		}
-		return m_compConditionBase._0024kkD(configDataCharacterRefreshInCamp.AppearCondition, out _1);
+		return m_compConditionBase._0024aPD(configDataCharacterRefreshInCamp.AppearCondition, out _1);
 	}
 
-	protected bool _0024YMB(int _1, int _1, int _1, sbyte _1, out int _1)
+	protected bool _0024XNB(int _1, int _1, int _1, sbyte _1, out int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1) == null)
 		{
@@ -256,7 +256,7 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return true;
 	}
 
-	public bool _0024zgD(int _1)
+	public bool _0024XlD(int _1)
 	{
 		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
 		if (configDataOperationInCamp == null)
@@ -267,14 +267,14 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		{
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(configDataOperationInCamp.DisappearCondition, out var _))
+		if (!m_compConditionBase._0024aPD(configDataOperationInCamp.DisappearCondition, out var _))
 		{
 			return false;
 		}
-		return !_0024cGD(_1);
+		return !_0024ALD(_1);
 	}
 
-	public bool _0024ZgD(int _1, out int _1)
+	public bool _0024ylD(int _1, out int _1)
 	{
 		if (_1 == 0)
 		{
@@ -290,12 +290,12 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return true;
 	}
 
-	public int _0024aGD()
+	public int _0024YlD()
 	{
 		return m_dcBase.GetSelectedCampId();
 	}
 
-	public void _0024AGD(int _1)
+	public void _0024zlD(int _1)
 	{
 		if (!m_dcBase.GetUnlockCampIds().Contains(_1))
 		{
@@ -303,7 +303,7 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		}
 	}
 
-	public bool _0024bGD(int _1)
+	public bool _0024ZlD(int _1)
 	{
 		ConfigDataCampMusicInfo configDataCampMusicInfo = ConfigDataLoader.Instance.GetConfigDataCampMusicInfo(_1);
 		if (configDataCampMusicInfo == null)
@@ -315,15 +315,15 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 			return true;
 		}
 		int _2;
-		return m_compConditionBase._0024kkD(configDataCampMusicInfo.UnlockCondition, out _2);
+		return m_compConditionBase._0024aPD(configDataCampMusicInfo.UnlockCondition, out _2);
 	}
 
-	public int _0024BGD()
+	public int _0024aLD()
 	{
 		return m_dcBase.GetCurrentMusicId();
 	}
 
-	protected bool _0024zMB(int _1, int _1)
+	protected bool _0024yNB(int _1, int _1)
 	{
 		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
 		if (configDataOperationInCamp.FuncInfos.Count == 0 || _1 < 0)
@@ -333,25 +333,25 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return !configDataOperationInCamp.IsWaitFunc;
 	}
 
-	public bool _0024cGD(int _1)
+	public bool _0024ALD(int _1)
 	{
 		return m_dcBase.IsOperateInCampCompleted(_1);
 	}
 
-	public bool _0024CGD(int _1)
+	public bool _0024bLD(int _1)
 	{
 		ConfigDataCampTimeLine configDataCampTimeLine = ConfigDataLoader.Instance.GetConfigDataCampTimeLine(_1);
 		if (configDataCampTimeLine == null)
 		{
-			_0024MPB("找不到营地Timeline， ID:" + _1);
+			_0024HQB("找不到营地Timeline， ID:" + _1);
 			return true;
 		}
 		return m_dcBase.GetStagePlayedTimes(_1) >= configDataCampTimeLine.TriggerTimes;
 	}
 
-	public bool _0024dGD(int _1, out int _1)
+	public bool _0024BLD(int _1, out int _1)
 	{
-		if (_0024CGD(_1))
+		if (_0024bLD(_1))
 		{
 			_1 = 5401;
 			return false;
@@ -361,36 +361,36 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return true;
 	}
 
-	public bool _0024DGD(int _1)
+	public bool _0024cLD(int _1)
 	{
 		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_1);
 		if (configDataWayPointChapterInfo == null)
 		{
-			_0024MPB("找不到陆点章节：" + _1);
+			_0024HQB("找不到陆点章节：" + _1);
 			return false;
 		}
 		int _2;
-		return m_compConditionBase._0024kkD(configDataWayPointChapterInfo.OpenCondition, out _2);
+		return m_compConditionBase._0024aPD(configDataWayPointChapterInfo.OpenCondition, out _2);
 	}
 
-	public bool _0024eGD(int _1)
+	public bool _0024CLD(int _1)
 	{
 		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_1);
 		if (configDataWayPointChapterInfo == null)
 		{
-			_0024MPB("找不到陆点章节：" + _1);
+			_0024HQB("找不到陆点章节：" + _1);
 			return false;
 		}
 		int _2;
-		return m_compConditionBase._0024kkD(configDataWayPointChapterInfo.CompleteCondition, out _2);
+		return m_compConditionBase._0024aPD(configDataWayPointChapterInfo.CompleteCondition, out _2);
 	}
 
-	public bool _0024EGD(int _1)
+	public bool _0024dLD(int _1)
 	{
 		return m_dcBase.GetRewardReceivedCampGroup().Contains(_1);
 	}
 
-	public bool _0024fGD(int _1, out int _1)
+	public bool _0024DLD(int _1, out int _1)
 	{
 		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(_1);
 		if (configDataCampDiaryScenarioGroup == null)
@@ -408,14 +408,14 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 			switch (item.CondType)
 			{
 			case CampDiaryScenarioType.CampDiaryScenarioType_CampOperation:
-				if (!_0024cGD(item.P1))
+				if (!_0024ALD(item.P1))
 				{
 					_1 = 5410;
 					return false;
 				}
 				break;
 			case CampDiaryScenarioType.CampDiaryScenarioType_Event:
-				if (!m_compWorldMapBase._0024LrD(item.P1))
+				if (!m_compWorldMapBase._0024dWD(item.P1))
 				{
 					_1 = 5410;
 					return false;
@@ -427,56 +427,56 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		return true;
 	}
 
-	public void _0024FGD(int _1)
+	public void _0024eLD(int _1)
 	{
 		m_dcBase.AddRewardReceivedCampGroup(_1);
 	}
 
-	public void _0024gGD(int _1, GameFunctionType _1, string _1)
+	public void _0024ELD(int _1, GameFunctionType _1, string _1)
 	{
 		int playerExp = m_dcBase.GetPlayerExp() + _1;
 		m_dcBase.SetPlayerExp(playerExp);
 		m_operateLog.OutputMockMoneyOperateLog(MockCurrencyType.MockCurrencyType_ExperiencePoint, _1, m_dcBase.GetPlayerExp(), _1, _1);
 	}
 
-	public void _0024GGD()
+	public void _0024fLD()
 	{
 		m_dcBase.ClearCampsiteDialogIds();
 	}
 
-	public void _0024hGD()
+	public void _0024FLD()
 	{
 		m_dcBase.SetPlayerLevel(1);
 		m_dcBase.SetPlayerExp(0);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CampPlayerLevelUp);
-		m_compPipeBase._0024AnD(gameEventDefault);
+		m_compPipeBase._0024QsD(gameEventDefault);
 	}
 
-	public void _0024HGD(int _1)
+	public void _0024gLD(int _1)
 	{
 		if (_1 > 0 && _1 <= ConfigDataLoader.Instance.GetAllConfigDataPlayerCampLevelInfo().Max((KeyValuePair<int, ConfigDataPlayerCampLevelInfo> keyValuePair) => keyValuePair.Key))
 		{
 			m_dcBase.SetPlayerLevel(_1);
 			m_dcBase.SetPlayerExp(0);
 			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CampPlayerLevelUp);
-			m_compPipeBase._0024AnD(gameEventDefault);
+			m_compPipeBase._0024QsD(gameEventDefault);
 		}
 	}
 
-	public void _0024iGD(int _1, int _1)
+	public void _0024GLD(int _1, int _1)
 	{
 		m_dcBase.RemoveCompletedOperation(_1, _1);
 	}
 
-	public void _0024IGD(int _1, int _1, sbyte _1)
+	public void _0024hLD(int _1, int _1, sbyte _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1) == null)
 		{
-			_0024MPB("找不到OperationInCampId：" + _1);
+			_0024HQB("找不到OperationInCampId：" + _1);
 		}
 		else if (_1 > 0 && ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1) == null)
 		{
-			_0024MPB("找不到CharInCampId：" + _1);
+			_0024HQB("找不到CharInCampId：" + _1);
 		}
 		else
 		{
@@ -484,21 +484,21 @@ public class GamePlayerCompCampsiteBase : GamePlayerCompBase, IGamePlayerCompCam
 		}
 	}
 
-	public void _0024jGD(int _1, int _1, sbyte _1, bool _1 = true)
+	public void _0024HLD(int _1, int _1, sbyte _1, bool _1 = true)
 	{
-		if (_1 && _0024zgD(_1))
+		if (_1 && _0024XlD(_1))
 		{
 			ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
-			m_compBasicBase._0024FDD(configDataOperationInCamp.ReCallCurrencyType, -configDataOperationInCamp.ReCallCost, GameFunctionType.GameFunctionType_CampDialog, _1.ToString());
+			m_compBasicBase._0024eID(configDataOperationInCamp.ReCallCurrencyType, -configDataOperationInCamp.ReCallCost, GameFunctionType.GameFunctionType_CampDialog, _1.ToString());
 		}
 		m_dcBase.CompleteCampsiteOperation(_1, _1, _1);
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CampDialogComplete, _1, _1);
-		m_compPipeBase._0024AnD(gameEventDefault);
+		m_compPipeBase._0024QsD(gameEventDefault);
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public virtual List<GameEventIdDefine> GetSupportEventIds()

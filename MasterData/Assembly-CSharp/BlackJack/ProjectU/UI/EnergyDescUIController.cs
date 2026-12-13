@@ -61,17 +61,17 @@ public class EnergyDescUIController : UIControllerBase
 		while (true)
 		{
 			GamePlayer gamePlayer = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
-			DateTime dateTime = gamePlayer._0024Jpd();
-			DateTime dateTime2 = gamePlayer._0024ZDD();
-			int num = gamePlayer._0024aDD();
-			int num2 = gamePlayer._0024BDD();
+			DateTime dateTime = gamePlayer._0024NTd();
+			DateTime dateTime2 = gamePlayer._0024yID();
+			int num = gamePlayer._0024YiD();
+			int num2 = gamePlayer._0024aID();
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyRegainTimeInterval);
 			int num3 = Math.Max(num2 - num - 1, 0);
 			DateTime dateTime3 = dateTime2.AddSeconds(configDataConfigableConstInt * num3);
 			NowTime.text = UIUtility.DateTimeHoursString(dateTime);
 			RecoverTime.text = ((dateTime2 > dateTime && num < num2) ? UIUtility.TimeSpanToStringDay2(dateTime2 - dateTime) : "00:00:00");
 			AllRecoverTime.text = ((dateTime3 > dateTime && num < num2) ? UIUtility.TimeSpanToStringDay2(dateTime3 - dateTime) : "00:00:00");
-			string text = $"{gamePlayer._0024ADD()}/{gamePlayer._0024cDD()}";
+			string text = $"{gamePlayer._0024ziD()}/{gamePlayer._0024AID()}";
 			m_foodBoxEnergyText.SetTextSafely(text);
 			yield return new WaitForSeconds(1f);
 		}

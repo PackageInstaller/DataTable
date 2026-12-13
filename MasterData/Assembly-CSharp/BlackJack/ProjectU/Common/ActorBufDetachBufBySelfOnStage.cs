@@ -10,8 +10,8 @@ public class ActorBufDetachBufBySelfOnStage : ActorBufDisperseBufBySelf
 	{
 	}
 
-	protected override void _0024NGC(IEnumerable<BattleActorBase> _1, IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1)
+	protected override void _0024klC(IEnumerable<BattleActorBase> _1, IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1)
 	{
-		ActorBufTriggerHelper._0024aU(_1, _1, _1, _1, _1);
+		ActorBufTriggerHelper._0024Zu(_1, _1, _1, _1, _1);
 	}
 }

@@ -100,11 +100,11 @@ public sealed class StoreItemBuyUITask(string _1) : UITask(typeof(StoreItemBuyUI
 		{
 			if (giftWareItemData.ItemCfg != null && giftWareItemData.ItemCfg.SpecialRedPoint == SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
 			{
-				int dayOfYear = UnnaturalTimeCalculator._0024vMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
-				GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID);
-				GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID, dayOfYear);
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NEWPLAYERLIMITGIFT_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
+				int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+				GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID);
+				GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftWareItemData.ItemCfg.ID, dayOfYear);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NEWPLAYERLIMITGIFT_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, 0, giftWareItemData.ItemCfg.ID, "pay");
 			}
 			if (giftWareItemData.ActionOnRefreshGiftNewState != null)
 			{

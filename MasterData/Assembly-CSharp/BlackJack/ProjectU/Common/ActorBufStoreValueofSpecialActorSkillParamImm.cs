@@ -15,99 +15,99 @@ public class ActorBufStoreValueofSpecialActorSkillParamImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024NS(), 0);
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024nS(), 0);
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		_0024oS();
+		m_bufEffectTargetsCollector._0024RkC();
+		_0024NS();
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		_0024QS();
+		_0024qS();
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	protected int _0024NS()
+	protected int _0024nS()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected void _0024oS()
+	protected void _0024NS()
 	{
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected int _0024OS()
+	protected int _0024oS()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024pS()
+	protected int _0024OS()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected int _0024PS()
+	protected int _0024pS()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	public int _0024qS()
+	public int _0024PS()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	private void _0024QS()
+	private void _0024qS()
 	{
 		List<int> list = new List<int>();
-		foreach (BattleActorBase item in _0024nFC())
+		foreach (BattleActorBase item in _0024JkC())
 		{
-			foreach (ActorSkillBase item2 in item._0024JCC())
+			foreach (ActorSkillBase item2 in item._0024fhC())
 			{
-				if (!item2._0024sCA().ContainsForSkillGroup((SkillGroup)_0024OS()))
+				if (!item2._0024PCA().ContainsForSkillGroup((SkillGroup)_0024oS()))
 				{
 					continue;
 				}
-				int num = _0024pS();
+				int num = _0024OS();
 				if (num == 0)
 				{
-					if (item2._0024BoC() <= 0)
+					if (item2._0024YsC() <= 0)
 					{
 						continue;
 					}
 				}
 				else if (num == 1)
 				{
-					if (!item2._0024ZNC())
+					if (!item2._0024WsC())
 					{
 						continue;
 					}
 				}
-				else if (num != 2 || item2._0024BoC() > 0)
+				else if (num != 2 || item2._0024YsC() > 0)
 				{
 					continue;
 				}
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item2._0024AoC());
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item2._0024XsC());
 				if (configDataSkillInfo == null)
 				{
 					continue;
@@ -119,11 +119,11 @@ public class ActorBufStoreValueofSpecialActorSkillParamImm : ActorBufTriggerable
 						list.Add(properties.Value);
 					}
 				}
-				if (item2._0024veA(PropertiesId.PropertiesId_SkillDamagePropAddParam1, out var ))
+				if (item2._0024teA(PropertiesId.PropertiesId_SkillDamagePropAddParam1, out var ))
 				{
 					list.Add((int)(long));
 				}
-				if (item2._0024veA(PropertiesId.PropertiesId_SkillDamagePropAddParam2, out ))
+				if (item2._0024teA(PropertiesId.PropertiesId_SkillDamagePropAddParam2, out ))
 				{
 					list.Add((int)(long));
 				}
@@ -136,11 +136,11 @@ public class ActorBufStoreValueofSpecialActorSkillParamImm : ActorBufTriggerable
 		}
 		else
 		{
-			switch (_0024PS())
+			switch (_0024pS())
 			{
 			case 0:
 			{
-				int index = ((IBattleActorCompOwner)m_owner)._0024tNC()._0024NAd(count);
+				int index = ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(count);
 				m_storedValue = list.get_Item(index);
 				break;
 			}
@@ -152,18 +152,18 @@ public class ActorBufStoreValueofSpecialActorSkillParamImm : ActorBufTriggerable
 				break;
 			}
 		}
-		m_owner._0024jcC(_0024qS(), 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
-		DebugUtility._0024Odb("StoreSkillParam:{0}", m_storedValue);
+		m_owner._0024EGC(_0024PS(), 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+		DebugUtility._0024qdb("StoreSkillParam:{0}", m_storedValue);
 	}
 
-	public int _0024rS()
+	public int _0024QS()
 	{
 		return m_storedValue;
 	}
 
-	public override void _0024wFC(ActorBufBase _1)
+	public override void _0024SkC(ActorBufBase _1)
 	{
-		base._0024wFC(_1);
+		base._0024SkC(_1);
 		if (_1 is ActorBufStoreValueofSpecialActorSkillParamImm actorBufStoreValueofSpecialActorSkillParamImm)
 		{
 			m_storedValue = actorBufStoreValueofSpecialActorSkillParamImm.m_storedValue;

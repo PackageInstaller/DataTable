@@ -9,20 +9,20 @@ public class ActorBufRemoveCD4TargetSwapSkill : ActorBufTriggerable, IActorBufRe
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (this._0024fU())
+		if (this._0024EU())
 		{
-			m_owner._0024OdC(_0024fr(), _0024OFC());
+			m_owner._0024kHC(_0024Er(), _0024lkC());
 		}
 	}
 
-	public int _0024OFC()
+	public int _0024lkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024fr()
+	protected int _0024Er()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

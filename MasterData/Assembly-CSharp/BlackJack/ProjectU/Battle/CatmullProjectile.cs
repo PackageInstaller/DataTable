@@ -23,7 +23,7 @@ public class CatmullProjectile : ProjectileBase
 		m_vVecs[1] = GetLerpVector3(position, position2, m_vRatio);
 		m_vVecs[msiCount - 1] = position2;
 		m_prevPosition = position;
-		Vector3 vector = CatmullRom._0024iqb(m_vVecs, Time.deltaTime / LifeTime) - m_prevPosition;
+		Vector3 vector = CatmullRom._0024Lqb(m_vVecs, Time.deltaTime / LifeTime) - m_prevPosition;
 		m_projectileTrans.forward = ((vector == Vector3.zero) ? Vector3.forward : vector.normalized);
 		base.Start(_1);
 	}
@@ -34,7 +34,7 @@ public class CatmullProjectile : ProjectileBase
 		float b = m_duration / LifeTime;
 		b = Mathf.Min(1f, b);
 		m_prevPosition = m_projectileTrans.position;
-		Vector3 vector = CatmullRom._0024iqb(m_vVecs, b);
+		Vector3 vector = CatmullRom._0024Lqb(m_vVecs, b);
 		m_projectileTrans.position = vector;
 		m_projectileTrans.forward = (vector - m_prevPosition).normalized;
 		return m_duration >= LifeTime;

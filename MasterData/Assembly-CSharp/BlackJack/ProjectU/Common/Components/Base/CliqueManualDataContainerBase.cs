@@ -4,66 +4,66 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class CliqueManualDataContainerBase : ICliqueManualDataContainerBase
 {
-	private CliqueManualDataSectionBase _0024TOb;
+	private CliqueManualDataSectionBase _0024qRb;
 
-	public bool _0024EPe(int _1)
+	public bool _0024YVe(int _1)
 	{
-		return _0024TOb._0024oqc(_1);
+		return _0024qRb._0024jUc(_1);
 	}
 
-	public void _0024fPe(int _1)
+	public void _0024zVe(int _1)
 	{
-		_0024TOb._0024Oqc(_1);
+		_0024qRb._0024JUc(_1);
 	}
 
-	public bool _0024FPe(int _1)
+	public bool _0024ZVe(int _1)
 	{
-		return _0024TOb._0024Pqc(_1);
+		return _0024qRb._0024KUc(_1);
 	}
 
-	public void _0024gPe(int _1)
+	public void _0024awe(int _1)
 	{
-		_0024TOb._0024qqc(_1);
+		_0024qRb._0024lUc(_1);
 	}
 
-	public bool _0024GPe(int _1)
+	public bool _0024Awe(int _1)
 	{
-		return _0024TOb._0024rqc(_1);
+		return _0024qRb._0024mUc(_1);
 	}
 
-	public void _0024hPe(int _1, bool _1)
+	public void _0024bwe(int _1, bool _1)
 	{
 		CliqueMissionState cliqueMissionState = CliqueMissionState.Accept;
 		if (_1)
 		{
 			cliqueMissionState = CliqueMissionState.Completed;
 		}
-		_0024TOb._0024Rqc(_1, cliqueMissionState);
+		_0024qRb._0024MUc(_1, cliqueMissionState);
 	}
 
-	public void _0024HPe(int _1)
+	public void _0024Bwe(int _1)
 	{
-		CliqueMissionInfo cliqueMissionInfo = _0024TOb._0024sqc(_1);
+		CliqueMissionInfo cliqueMissionInfo = _0024qRb._0024nUc(_1);
 		if (cliqueMissionInfo != null && cliqueMissionInfo.State == CliqueMissionState.Accept)
 		{
 			cliqueMissionInfo.State = CliqueMissionState.Completed;
-			_0024TOb._0024scd();
+			_0024qRb._0024uGd();
 		}
 	}
 
-	public void _0024iPe(int _1)
+	public void _0024cwe(int _1)
 	{
-		CliqueMissionInfo cliqueMissionInfo = _0024TOb._0024sqc(_1);
+		CliqueMissionInfo cliqueMissionInfo = _0024qRb._0024nUc(_1);
 		if (cliqueMissionInfo != null && cliqueMissionInfo.State == CliqueMissionState.Completed)
 		{
 			cliqueMissionInfo.State = CliqueMissionState.GainReward;
-			_0024TOb._0024scd();
+			_0024qRb._0024uGd();
 		}
 	}
 
-	public bool _0024IPe(int _1)
+	public bool _0024Cwe(int _1)
 	{
-		CliqueMissionInfo cliqueMissionInfo = _0024TOb._0024sqc(_1);
+		CliqueMissionInfo cliqueMissionInfo = _0024qRb._0024nUc(_1);
 		if (cliqueMissionInfo == null)
 		{
 			return false;
@@ -71,15 +71,15 @@ public class CliqueManualDataContainerBase : ICliqueManualDataContainerBase
 		return cliqueMissionInfo.State == CliqueMissionState.Completed;
 	}
 
-	public CliqueMissionInfo _0024jPe(int _1)
+	public CliqueMissionInfo _0024dwe(int _1)
 	{
-		return _0024TOb._0024sqc(_1);
+		return _0024qRb._0024nUc(_1);
 	}
 
-	public IEnumerable<int> _0024JPe()
+	public IEnumerable<int> _0024Dwe()
 	{
 		List<int> list = new List<int>();
-		foreach (CliqueMissionInfo item in _0024TOb._0024Sqc())
+		foreach (CliqueMissionInfo item in _0024qRb._0024NUc())
 		{
 			if (item.State == CliqueMissionState.Accept)
 			{
@@ -89,8 +89,8 @@ public class CliqueManualDataContainerBase : ICliqueManualDataContainerBase
 		return list;
 	}
 
-	public virtual void _0024fZd(CliqueManualDataSectionBase _1)
+	public virtual void _0024CED(CliqueManualDataSectionBase _1)
 	{
-		_0024TOb = _1;
+		_0024qRb = _1;
 	}
 }

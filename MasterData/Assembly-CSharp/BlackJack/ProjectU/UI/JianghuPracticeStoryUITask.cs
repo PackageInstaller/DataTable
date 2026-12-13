@@ -299,7 +299,7 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
 		if (GameStaticVar.playerContext.GetCurrServerTime() < configDataCliqueChallengeLevelInfo.StartTime)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataCliqueChallengeLevelInfo.StartTime - GameStaticVar.playerContext.GetCurrServerTime())));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataCliqueChallengeLevelInfo.StartTime - GameStaticVar.playerContext.GetCurrServerTime())));
 			return;
 		}
 		m_curSelectLevelId = _1;
@@ -419,7 +419,7 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 					}
 					if (num != 0)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JianghuLevelNotEnough), num));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuLevelNotEnough), num));
 						return;
 					}
 				}

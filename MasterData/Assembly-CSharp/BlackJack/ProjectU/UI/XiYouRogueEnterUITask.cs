@@ -84,7 +84,7 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 			}
 			return;
 		}
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo == null)
 		{
 			StartUITask(_1, _1);
@@ -272,12 +272,12 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 
 	private void OnBossButtonClick(UIControllerBase _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024MZD())
+		if (!GameStaticVar.gamePlayer._0024JFe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_XiYouGuardChallengeUnlockTip);
 			return;

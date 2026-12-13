@@ -366,10 +366,10 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		ConfigDataCharacterEquipRarityInfo confEquipRarityInfo = CharacterUtil.GetConfEquipRarityInfo(m_equipInfo);
 		if (confEquipRarityInfo != null)
 		{
-			m_equipInfo._0024ogb(out var );
+			m_equipInfo._0024Qgb(out var );
 			int curSectionByRaraty = CharacterUtil.GetCurSectionByRaraty(m_equipInfo);
 			characterEquipmentItemUIController.ShowInfo(confEquipRarityInfo, , curSectionByRaraty);
-			m_itemRefineResTxt.text = ConfigDataUtils._0024kGb(confEquipRarityInfo.NameStrKey);
+			m_itemRefineResTxt.text = ConfigDataUtils._0024MGb(confEquipRarityInfo.NameStrKey);
 		}
 		m_upgradeStateController.SetToUIStateExtra("Show");
 	}
@@ -442,10 +442,10 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 
 	public void UpdateCharacterShow()
 	{
-		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_staticActor._0024QeC());
-		m_txtChrName.text = ConfigDataUtils._0024kGb(staticActor._0024mGd().NameStrKey);
-		UIUtility.SetRareImg(m_qualityImgChr, staticActor._0024IbC(), staticActor._0024QeC());
-		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024mGd().GetCharacterHeadIconPath(staticActor._0024ReC()));
+		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_staticActor._0024MIC());
+		m_txtChrName.text = ConfigDataUtils._0024MGb(staticActor._0024Old().NameStrKey);
+		UIUtility.SetRareImg(m_qualityImgChr, staticActor._0024EFC(), staticActor._0024MIC());
+		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
 	}
 
 	public void UpdateEquiptList()
@@ -453,7 +453,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		_ = m_equiptGroup.transform.childCount;
 		int num = 0;
 		GameObject[] array = new GameObject[4] { m_helmetObj, m_armourObj, m_beltGameObject, m_jewelryObj };
-		foreach (CharacterEquipInfo item in m_staticActor._0024Bhd())
+		foreach (CharacterEquipInfo item in m_staticActor._0024eLd())
 		{
 			GameObject gameObject = array[num];
 			CharacterEquipmentForgeItemUIController characterEquipmentForgeItemUIController = null;
@@ -470,7 +470,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 				characterEquipmentForgeItemUIController.EventeEchantingCb += EquiptEchantingCb;
 			}
 			num++;
-			characterEquipmentForgeItemUIController.Initialize(characterEquipInfo, m_staticActor._0024QeC());
+			characterEquipmentForgeItemUIController.Initialize(characterEquipInfo, m_staticActor._0024MIC());
 			characterEquipmentForgeItemUIController.ShowFrame(characterEquipmentForgeItemUIController.EquipInfo == m_equipInfo);
 			if (characterEquipmentForgeItemUIController.EquipInfo == m_equipInfo)
 			{
@@ -492,7 +492,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		{
 			if (characterSuitInfo.Section >= 9)
 			{
-				UIUtility.SetRareImg(m_qualityImg, Rarity.Rarity_SSR, staticActor?._0024QeC() ?? 0);
+				UIUtility.SetRareImg(m_qualityImg, Rarity.Rarity_SSR, staticActor?._0024MIC() ?? 0);
 			}
 			else if (characterSuitInfo.Section >= 6)
 			{
@@ -520,7 +520,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		ConfigDataCharacterEquipRarityInfo confEquipRarityInfo = CharacterUtil.GetConfEquipRarityInfo(m_equipInfo);
 		if (confEquipRarityInfo != null)
 		{
-			m_equipInfo._0024ogb(out var );
+			m_equipInfo._0024Qgb(out var );
 			int curSectionByRaraty = CharacterUtil.GetCurSectionByRaraty(m_equipInfo);
 			m_equiptIemCtrlCur.ShowInfo(confEquipRarityInfo, , curSectionByRaraty);
 			m_itemQuality1.SetActiveSafely(_1: false);
@@ -572,7 +572,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			int curMaxSection = CharacterUtil.GetCurMaxSection(m_equipInfo.CharId, m_equipInfo.EquipType, m_equipInfo.Section + 1);
 			int curSection = CharacterUtil.GetCurSection(m_equipInfo.CharId, m_equipInfo.EquipType, m_equipInfo.Section + 1);
 			m_equiptIemCtrlNext.ShowInfo(confEquipRarityInfoByIdAndType, curSection, curMaxSection);
-			m_nextEquiptNameText.text = ConfigDataUtils._0024kGb(confEquipRarityInfoByIdAndType.NameStrKey);
+			m_nextEquiptNameText.text = ConfigDataUtils._0024MGb(confEquipRarityInfoByIdAndType.NameStrKey);
 			if (m_curSelectItemCtrl != null)
 			{
 				m_imgNextTypeIcon.sprite = m_curSelectItemCtrl.m_imgType.sprite;
@@ -586,7 +586,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			m_refineStateCtrl.SetToUIStateExtra("Full");
 			m_nextEquiptNameText.text = "";
 			m_itemDummy2Obj.SetActiveSafely(_1: false);
-			m_nextEquiptNameText.text = ConfigDataUtils._0024kGb(confEquipRarityInfo.NameStrKey);
+			m_nextEquiptNameText.text = ConfigDataUtils._0024MGb(confEquipRarityInfo.NameStrKey);
 			if (m_curSelectItemCtrl != null)
 			{
 				m_imgNextTypeIcon.sprite = m_curSelectItemCtrl.m_imgType.sprite;
@@ -609,7 +609,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		{
 			m_upgradeUIState.SetToUIStateExtra("Grey");
 		}
-		else if (!m_playerContext.GamePlayer._0024GHD(m_equipInfo.CharId, m_equipInfo.EquipType, out _2))
+		else if (!m_playerContext.GamePlayer._0024WMD(m_equipInfo.CharId, m_equipInfo.EquipType, out _2))
 		{
 			m_upgradeUIState.SetToUIStateExtra("Grey");
 		}
@@ -625,7 +625,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 					array[i].SetActiveSafely(_1: true);
 					m_itemlst.get_Item(i).SetActiveSafely(_1: true);
 					int count = itemInfo.Count;
-					int num = m_playerContext.GamePlayer._0024MOd(itemInfo.ItemId, itemInfo.ItemType);
+					int num = m_playerContext.GamePlayer._0024Qtd(itemInfo.ItemId, itemInfo.ItemType);
 					string itemCountStringWithColor = StringFormatUtil.GetItemCountStringWithColor(count, num);
 					m_itemlst.get_Item(i).SetItemInfo(itemInfo.ItemType, itemInfo.ItemId, count.ToString(), _1: false);
 					array[i].text = itemCountStringWithColor;
@@ -637,12 +637,12 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 				}
 			}
 			string text = UIUtility.AddColorTag(confEquipEnhanceInfo.MoneyCost.ToString(), Color.white);
-			if (!GameStaticVar.gamePlayer._0024reD(CurrencyType.CurrencyType_Gold, confEquipEnhanceInfo.MoneyCost))
+			if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, confEquipEnhanceInfo.MoneyCost))
 			{
 				text = UIUtility.AddColorTag(confEquipEnhanceInfo.MoneyCost.ToString(), UIUtility.ColorYellow);
 			}
 			m_costValueText.text = text;
-			BlackJack.ProjectU.Common.CharacterInfo characterInfo = m_playerContext.GamePlayer._0024yGD(m_equipInfo.CharId);
+			BlackJack.ProjectU.Common.CharacterInfo characterInfo = m_playerContext.GamePlayer._0024omD(m_equipInfo.CharId);
 			if (characterInfo != null && characterInfo.Level >= confEquipEnhanceInfo.CharacterLevelLimit)
 			{
 				m_conditionValueText.SetActiveSafely(_1: false);
@@ -650,7 +650,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			else
 			{
 				m_conditionValueText.SetActiveSafely(_1: true);
-				m_conditionValueText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLevelNotEnough), confEquipEnhanceInfo.CharacterLevelLimit.ToString());
+				m_conditionValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevelNotEnough), confEquipEnhanceInfo.CharacterLevelLimit.ToString());
 			}
 			m_costValueText.SetActiveSafely(_1: true);
 		}
@@ -673,7 +673,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 	private void UpdateOneClick()
 	{
 		int  = 0;
-		m_playerContext.GamePlayer._0024GHD(m_equipInfo.CharId, m_equipInfo.EquipType, out );
+		m_playerContext.GamePlayer._0024WMD(m_equipInfo.CharId, m_equipInfo.EquipType, out );
 		bool flag =  != 3500 &&  != 3212;
 		m_oneClickUpGradeButton.SetActiveSafely(flag && m_curMode == CharacterEquipForgeUITask.ForgePanelMode.Upgrade && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterEquipEnhanceOneClick, _1: false));
 	}
@@ -825,7 +825,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			commonItemIconUIController.ShowFrame(flag);
 			commonItemIconUIController.ShowCheckFrame(flag);
 			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(m_enchantItemsafterfilter.get_Item(itemIndex).m_itemId);
-			if (configDataEnchantmentScrollInfo != null && !configDataEnchantmentScrollInfo.Careers.ContainsForCareerType(m_staticActor._0024ibC()))
+			if (configDataEnchantmentScrollInfo != null && !configDataEnchantmentScrollInfo.Careers.ContainsForCareerType(m_staticActor._0024eFC()))
 			{
 				commonItemIconUIController.SetDark(_1: true);
 			}
@@ -942,7 +942,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			m_enchantingDescDummy.SetActiveSafely(_1: true);
 		}
 		long scrollInstanceId = _1.EquipInfo.ScrollInstanceId;
-		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024lcD<InstanceBagItem>(scrollInstanceId);
+		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(scrollInstanceId);
 		if (instanceBagItem != null)
 		{
 			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(instanceBagItem.m_itemId);
@@ -1020,7 +1020,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 	private bool OnEnchantBefore()
 	{
 		int  = 0;
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhantment, out ))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out ))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_EquipEnhantment);
 			return false;
@@ -1072,7 +1072,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 		{
 			return;
 		}
-		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024lcD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
 		if (instanceBagItem == null)
 		{
 			Debug.LogError("Missing scroll instanceId:" + m_equipInfo.ScrollInstanceId);
@@ -1084,7 +1084,7 @@ public sealed class CharacterEquipForgeUIController : UIControllerBase
 			Debug.LogError("Missing scroll cfg " + instanceBagItem.m_itemId);
 			return;
 		}
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ScrollUnLoad), ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.NameStrKey)), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ScrollUnLoad), ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey)), () =>
 		{
 			if (m_charDataType == CharacterDetailDataType.Pvp)
 			{

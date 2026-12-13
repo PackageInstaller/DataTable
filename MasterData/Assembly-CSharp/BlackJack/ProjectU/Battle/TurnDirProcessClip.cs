@@ -33,7 +33,7 @@ public class TurnDirProcessClip : ProcessClip
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(targetActorId);
 		if (sceneActor != null && sceneActor.BattleActorInfo != null)
 		{
-			if (sceneActor.BattleActorInfo._0024utb(SceneActorType.FaBaoActor))
+			if (sceneActor.BattleActorInfo._0024Ytb(SceneActorType.FaBaoActor))
 			{
 				End();
 				return;
@@ -43,7 +43,7 @@ public class TurnDirProcessClip : ProcessClip
 		SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor(actorId);
 		if (sceneActor2 != null)
 		{
-			if (Grid2D._0024ZEb(sceneActor2.BattleActorInfo.RawLocation, rawLocation))
+			if (Grid2D._0024bfb(sceneActor2.BattleActorInfo.RawLocation, rawLocation))
 			{
 				sceneActor2.SaveActorCurrentDir();
 				sceneActor2.UpdateActorPhysicalDir(sceneActor2.BattleActorInfo.Dir, 0, _1: false, _1: false, End);

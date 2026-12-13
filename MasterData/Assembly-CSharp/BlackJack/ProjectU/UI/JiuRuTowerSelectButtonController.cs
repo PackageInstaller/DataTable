@@ -69,10 +69,10 @@ public class JiuRuTowerSelectButtonController : UIControllerBase
 			Debug.LogError($"JiuRuTowerUIController.Update TowerType without TowerInfo Type:{Type.ToString()}");
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(towerInfoByTowerType.NameStrKey);
-		int num = PlayerContext.GamePlayer._0024OvD(Type);
+		m_nameText.text = ConfigDataUtils._0024MGb(towerInfoByTowerType.NameStrKey);
+		int num = PlayerContext.GamePlayer._0024gAe(Type);
 		m_levelValueText.SetActiveSafely(num > 0);
-		m_levelValueText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LayerUnit), num);
+		m_levelValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LayerUnit), num);
 	}
 
 	private void OnButtonClick(UIControllerBase _1)

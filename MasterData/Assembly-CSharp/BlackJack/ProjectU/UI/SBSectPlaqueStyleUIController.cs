@@ -165,7 +165,7 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 			}
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 			{
-				ChangeSelectView(0, projectUPlayerContext.GamePlayer._0024jyD());
+				ChangeSelectView(0, projectUPlayerContext.GamePlayer._0024hDe());
 			}
 		}
 		else
@@ -178,7 +178,7 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 			}
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext2)
 			{
-				ChangeSelectView(1, projectUPlayerContext2.GamePlayer._0024kyD());
+				ChangeSelectView(1, projectUPlayerContext2.GamePlayer._0024iDe());
 			}
 		}
 	}
@@ -207,13 +207,13 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 			m_timeTrans.SetActiveSafely(_1: false);
 			SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy, _1);
 			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(_1);
-			m_unlockTxt.text = ((configDataSelfBuildSectHomeStyleInfo != null) ? ConfigDataUtils._0024kGb(configDataSelfBuildSectHomeStyleInfo.UnlockDescStrKey) : null);
+			m_unlockTxt.text = ((configDataSelfBuildSectHomeStyleInfo != null) ? ConfigDataUtils._0024MGb(configDataSelfBuildSectHomeStyleInfo.UnlockDescStrKey) : null);
 			if (configDataSelfBuildSectHomeStyleInfo != null && configDataSelfBuildSectHomeStyleInfo.IsTimeLimited())
 			{
 				m_timeTrans.SetActiveSafely(_1: true);
 				DateTime limitStartTime = configDataSelfBuildSectHomeStyleInfo.LimitStartTime;
 				DateTime limitEndTime = configDataSelfBuildSectHomeStyleInfo.LimitEndTime;
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 				string text2 = string.Format(text + " {2:D2}:{3:D2}", limitStartTime.Month, limitStartTime.Day, limitStartTime.TimeOfDay.Hours, limitStartTime.TimeOfDay.Minutes);
 				string text3 = string.Format(text + " {2:D2}:{3:D2}", limitEndTime.Month, limitEndTime.Day, limitEndTime.TimeOfDay.Hours, limitEndTime.TimeOfDay.Minutes);
 				m_limitTimeTxt.text = text2 + "-" + text3;
@@ -242,7 +242,7 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 		m_plaqueDummy.DetachChildren();
 		SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy, _1);
 		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(_1);
-		m_unlockTxt.text = ((configDataSelfBuildSectPlaqueStyleInfo != null) ? ConfigDataUtils._0024kGb(configDataSelfBuildSectPlaqueStyleInfo.UnlockDescStrKey) : null);
+		m_unlockTxt.text = ((configDataSelfBuildSectPlaqueStyleInfo != null) ? ConfigDataUtils._0024MGb(configDataSelfBuildSectPlaqueStyleInfo.UnlockDescStrKey) : null);
 	}
 
 	private void OnHallClick()
@@ -284,7 +284,7 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 		{
 			return;
 		}
-		m_hallIds.AddRange(projectUPlayerContext.GamePlayer._0024JyD());
+		m_hallIds.AddRange(projectUPlayerContext.GamePlayer._0024HDe());
 		for (int num = m_hallIds.Count - 1; num >= 0; num--)
 		{
 			int num2 = m_hallIds.get_Item(num);
@@ -305,7 +305,7 @@ public class SBSectPlaqueStyleUIController : UIControllerBase
 				m_hallIds.Add(item.Key);
 			}
 		}
-		m_plaqueIds.AddRange(projectUPlayerContext.GamePlayer._0024KyD());
+		m_plaqueIds.AddRange(projectUPlayerContext.GamePlayer._0024IDe());
 		foreach (KeyValuePair<int, ConfigDataSelfBuildSectPlaqueStyleInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectPlaqueStyleInfo())
 		{
 			if (!m_plaqueIds.Contains(item2.Key))

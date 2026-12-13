@@ -327,7 +327,7 @@ public class GreenSnakeUIController : UIControllerBase
 	{
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_xiaConfList.get_Item(0);
 		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024yTD(m_activityBase._0024dCe(), configDataUnrealSeaInfo.ID, out );
+		bool flag = GameStaticVar.gamePlayer._0024PzD(m_activityBase._0024pIe(), configDataUnrealSeaInfo.ID, out );
 		m_onceAgainButton.SetActiveSafely(flag);
 		CanvasGroup component = m_onceAgainButton.GetComponent<CanvasGroup>();
 		if ((bool)component)
@@ -348,7 +348,7 @@ public class GreenSnakeUIController : UIControllerBase
 			if (_1.m_error == 7310 && !GreenSnakeUtils.GetLeftOpenTime(_1.ConfSeaInfo).Equals(TimeSpan.Zero))
 			{
 				string arg = UIUtility.TimeSpanToString(GreenSnakeUtils.GetLeftOpenTime(_1.ConfSeaInfo));
-				arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
+				arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
 				TipWindowUITask.ShowTipWindow(arg);
 			}
 			else if (_1.m_error == 7303)
@@ -388,7 +388,7 @@ public class GreenSnakeUIController : UIControllerBase
 		if (configDataUnrealSeaBattleSectionInfo != null)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID))
+			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
 			{
 				m_energy.SetActiveSafely(_1: true);
 				m_energyValueTxt.text = configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString();

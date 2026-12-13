@@ -114,7 +114,7 @@ public class FarmLandUIController : UIControllerBase
 	public void UpdateBubbleStatus(PlantHomeBuilding _1, int _1)
 	{
 		m_landIndex = _1;
-		LandStateType landState = _1.GetLandState(_1, GameStaticVar.gamePlayer._0024Jpd());
+		LandStateType landState = _1.GetLandState(_1, GameStaticVar.gamePlayer._0024NTd());
 		string text = string.Empty;
 		switch (landState)
 		{
@@ -129,11 +129,11 @@ public class FarmLandUIController : UIControllerBase
 		case LandStateType.Planting:
 		{
 			text = "Seedling";
-			PlantSeedEventInfo currTimeSeedEvent = _1.GetCurrTimeSeedEvent(_1, GameStaticVar.gamePlayer._0024Jpd());
+			PlantSeedEventInfo currTimeSeedEvent = _1.GetCurrTimeSeedEvent(_1, GameStaticVar.gamePlayer._0024NTd());
 			if (currTimeSeedEvent != null && !currTimeSeedEvent.IsComplete)
 			{
 				Debug.LogWarningFormat("seedEventId : {0}, seedEventStartTime: {1}, seedEventEndTime: {2}, landIndex : {3}", currTimeSeedEvent.EventId, currTimeSeedEvent.StartTime, currTimeSeedEvent.EndTime, m_landIndex);
-				Debug.LogWarning(GameStaticVar.gamePlayer._0024Jpd());
+				Debug.LogWarning(GameStaticVar.gamePlayer._0024NTd());
 				m_curSeedEventId = currTimeSeedEvent.EventId;
 				SetSeedEventSpine(m_curSeedEventId);
 				text = "Fertilize";
@@ -161,7 +161,7 @@ public class FarmLandUIController : UIControllerBase
 			if (configDataHomeSeedInfo.SeedItemID == 0)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataHomeSeedInfo.Produce.get_Item(0).ItemId);
-				List<ItemInfo> list = GameStaticVar.gamePlayer._0024JwD(_1.Index, _1.SeedId);
+				List<ItemInfo> list = GameStaticVar.gamePlayer._0024bBe(_1.Index, _1.SeedId);
 				sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 				num = list.get_Item(0).Count;
 			}
@@ -170,7 +170,7 @@ public class FarmLandUIController : UIControllerBase
 				RepeatedField<int> constantDropIds = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(configDataHomeSeedInfo.Produce2).ConstantDropIds;
 				ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(constantDropIds.get_Item(0)).DropRewards.get_Item(0);
 				ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-				List<ItemInfo> list2 = GameStaticVar.gamePlayer._0024JwD(_1.Index, _1.SeedId);
+				List<ItemInfo> list2 = GameStaticVar.gamePlayer._0024bBe(_1.Index, _1.SeedId);
 				sprite = AssetUtility.GetSprite(configDataItemInfo2.ItemIcon);
 				num = ((list2.Count == 0) ? itemInfo.Count : list2.get_Item(0).Count);
 			}
@@ -184,17 +184,17 @@ public class FarmLandUIController : UIControllerBase
 
 	public void UpdateProgress(PlantInfo _1)
 	{
-		TimeSpan timeSpan = _1.GetRipenTime() - GameStaticVar.gamePlayer._0024Jpd();
+		TimeSpan timeSpan = _1.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd();
 		int completeTime = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1.SeedId).CompleteTime;
 		m_progress.fillAmount = (float)(1.0 - timeSpan.TotalSeconds / (double)completeTime);
 	}
 
 	public void UpdateLandGrowingStatus(PlantInfo _1)
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1.SeedId);
 		float num = (float)configDataHomeSeedInfo.Percentage / 100f * (float)configDataHomeSeedInfo.CompleteTime;
-		double totalSeconds = (_1.GetRipenTime() - GameStaticVar.gamePlayer._0024Jpd()).TotalSeconds;
+		double totalSeconds = (_1.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
 		if (totalSeconds >= (double)((float)configDataHomeSeedInfo.CompleteTime - num) && totalSeconds > 0.0)
 		{
 			UpdateSoilStatusByType(configDataHomeSeedInfo);

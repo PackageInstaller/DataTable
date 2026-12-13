@@ -120,8 +120,8 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		m_battlePanelType = _1;
 		m_matchupInfo = _1;
 		m_selectedMatchId = _1.MatchupId;
-		m_leftUserSummary = m_playerContext.GamePlayer._0024cud(_1.PlayerOnLeft.UserId);
-		m_rightUserSummary = m_playerContext.GamePlayer._0024cud(_1.PlayerOnRight.UserId);
+		m_leftUserSummary = m_playerContext.GamePlayer._0024mYd(_1.PlayerOnLeft.UserId);
+		m_rightUserSummary = m_playerContext.GamePlayer._0024mYd(_1.PlayerOnRight.UserId);
 		SetBetInfo();
 		SetRoundWinUI();
 		m_leftLevelValueText.text = m_leftUserSummary.Level.ToString();
@@ -231,7 +231,7 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 			if (m_battlePanelType == WatchBattlePanelType.Live)
 			{
 				Debug.Log("m_EnterButton Live");
-				Singleton<EventManager>.Instance._0024sNb(EventID.ArenaKnockouts_WatchBattleLive, m_selectedMatchId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.ArenaKnockouts_WatchBattleLive, m_selectedMatchId);
 			}
 			else
 			{
@@ -266,7 +266,7 @@ public class ArenaKnockoutWatchBattleUIController : UIControllerBase
 		{
 			if (!string.IsNullOrEmpty(battleInfo.WinnerId))
 			{
-				UserSummary userSummary = m_playerContext.GamePlayer._0024cud(battleInfo.WinnerId);
+				UserSummary userSummary = m_playerContext.GamePlayer._0024mYd(battleInfo.WinnerId);
 				m_replayItemUIControllers[num].SetActiveSafely(_1: true);
 				m_replayItemUIControllers[num].SetInfo(num + 1, userSummary.Level, userSummary.Name, battleInfo.BattleReportId, userSummary.HeadIcon);
 				Debug.Log("Show replayItem: " + num);

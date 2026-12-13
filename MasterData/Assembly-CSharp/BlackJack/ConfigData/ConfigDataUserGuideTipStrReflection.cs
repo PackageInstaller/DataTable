@@ -12,7 +12,7 @@ public static class ConfigDataUserGuideTipStrReflection
 
 	static ConfigDataUserGuideTipStrReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch9Db25maWdEYXRhVXNlckd1aWRlVGlwU3RyLnByb3RvEhRCbGFja0phY2su\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\n            ZmluZS5wcm90byI7ChlDb25maWdEYXRhVXNlckd1aWRlVGlwU3RyEgoKAklE\n            GAIgASgFEhIKCkRlc2NTdHJLZXkYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch9Db25maWdEYXRhVXNlckd1aWRlVGlwU3RyLnByb3RvEhRCbGFja0phY2su\r\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\r\n            ZmluZS5wcm90byI7ChlDb25maWdEYXRhVXNlckd1aWRlVGlwU3RyEgoKAklE\r\n            GAIgASgFEhIKCkRlc2NTdHJLZXkYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class HomeDataContainer : HomeDataContainerBase, IHomeDataContainer, IHomeDataContainerBase
 {
-	public void _0024LjB(HomeDataSection _1)
+	public void _0024KkB(HomeDataSection _1)
 	{
-		_0024epc(_1);
+		_0024wSc(_1);
 	}
 }

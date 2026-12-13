@@ -107,8 +107,8 @@ public class AtlasEnchantmentDetailUIController : UIControllerBase
 	{
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
 		m_iconImage1.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
-		m_nameText1.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.DescStrKey);
+		m_nameText1.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
 		UIUtility.SetRareImg(m_qualityImage1, configDataEnchantmentScrollInfo.Rarity);
 		AtlasUtils.SetAtlasEnchantmentRareBg(m_qualityBg1, configDataEnchantmentScrollInfo.Rarity);
 		foreach (Image equipJobImage in m_equipJobImageList)
@@ -139,7 +139,7 @@ public class AtlasEnchantmentDetailUIController : UIControllerBase
 		m_suitNameText.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_suitNameText.SetContentText($"「<link type=JewelrySuitInfo value={configDataJewelrySuitInfo.ID} bgcolor=#3a85ffff>{ConfigDataUtils._0024kGb(configDataJewelrySuitInfo.NameStrKey)}</link>」");
+			m_suitNameText.SetContentText($"「<link type=JewelrySuitInfo value={configDataJewelrySuitInfo.ID} bgcolor=#3a85ffff>{ConfigDataUtils._0024MGb(configDataJewelrySuitInfo.NameStrKey)}</link>」");
 		}
 	}
 
@@ -147,8 +147,8 @@ public class AtlasEnchantmentDetailUIController : UIControllerBase
 	{
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
 		m_iconImage2.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
-		m_nameText2.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.DescStrKey);
+		m_nameText2.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
 		UIUtility.SetRareImg(m_qualityImage2, configDataEnchantmentScrollInfo.Rarity);
 		AtlasUtils.SetAtlasEnchantmentRareBg(m_qualityBg2, configDataEnchantmentScrollInfo.Rarity);
 		m_suitableHeroItemPool.Deactive();

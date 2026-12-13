@@ -162,7 +162,7 @@ public class UnRealSeaSanGuoXHCMUITask(string _1) : UITask(_1)
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(i) != null)
 			{
-				bool flag2 = GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, i, out );
+				bool flag2 = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, i, out );
 				flag = UnRealSeaUtil.IsUnrealSeaSectionCompleteEx(i);
 				UnRealSeaSanGuoXHCMChapterInfo item = new UnRealSeaSanGuoXHCMChapterInfo
 				{
@@ -178,7 +178,7 @@ public class UnRealSeaSanGuoXHCMUITask(string _1) : UITask(_1)
 			}
 		}
 		m_currentSeaInfoId = currentSeaInfoId;
-		bool flag3 = GameStaticVar.gamePlayer._0024xTD(m_currentSeaInfoId);
+		bool flag3 = GameStaticVar.gamePlayer._0024OzD(m_currentSeaInfoId);
 		m_isBattleSuccAndUnlockNext = structParam > 0 && !flag3 && m_currentSeaInfoId != structParam;
 	}
 

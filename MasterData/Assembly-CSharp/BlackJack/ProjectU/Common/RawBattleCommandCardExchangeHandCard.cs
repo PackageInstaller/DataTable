@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandCardExchangeHandCard : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private List<int> _0024NGA;
+	private List<int> _0024QGA;
 
 	[CompilerGenerated]
-	private long _0024oGA;
+	private long _0024rGA;
 
 	public List<int> InstanceCardIds
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NGA;
+			return _0024QGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NGA = value;
+			_0024QGA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class RawBattleCommandCardExchangeHandCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024oGA;
+			return _0024rGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oGA = value;
+			_0024rGA = value;
 		}
 	}
 
@@ -53,7 +53,7 @@ public class RawBattleCommandCardExchangeHandCard : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		string text = $"CommandType:{_0024ndd()}, ControllerId:{_0024Mdd()}, TargetCharIds:";
+		string text = $"CommandType:{_0024pHd()}, ControllerId:{_0024OHd()}, TargetCharIds:";
 		return CommonReportLog.CollectionReportLog(InstanceCardIds, text, ",");
 	}
 }

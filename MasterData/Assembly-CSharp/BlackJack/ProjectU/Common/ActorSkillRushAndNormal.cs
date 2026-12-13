@@ -10,13 +10,13 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override bool _0024JoC(BattleGrid _1)
+	protected override bool _0024GSC(BattleGrid _1)
 	{
-		if (!base._0024JoC(_1))
+		if (!base._0024GSC(_1))
 		{
 			return false;
 		}
-		if (!(_1._0024SH() is BattleActorChar battleActorChar))
+		if (!(_1._0024tH() is BattleActorChar battleActorChar))
 		{
 			return false;
 		}
@@ -24,18 +24,18 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		{
 			return false;
 		}
-		if (_0024BgA())
+		if (_0024zFA())
 		{
-			return _0024egA(_1, battleActorChar, _2, _3);
+			return _0024bgA(_1, battleActorChar, _2, _3);
 		}
-		foreach (Grid2D item in Grid2D._0024bfb(_2, _3))
+		foreach (Grid2D item in Grid2D._0024Cfb(_2, _3))
 		{
-			BattleGrid battleGrid = m_env._0024dPC(item.X, item.Y);
+			BattleGrid battleGrid = m_env._0024ZTC(item.X, item.Y);
 			if (battleGrid == null)
 			{
 				return false;
 			}
-			BattleActorChar battleActorChar2 = battleGrid._0024jH();
+			BattleActorChar battleActorChar2 = battleGrid._0024JH();
 			if (battleActorChar2 != null)
 			{
 				if (battleActorChar2 != battleActorChar)
@@ -43,7 +43,7 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 					return false;
 				}
 			}
-			else if (!battleGrid._0024fH(m_charOwner))
+			else if (!battleGrid._0024FH(m_charOwner))
 			{
 				return false;
 			}
@@ -51,34 +51,34 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return true;
 	}
 
-	protected override void _0024WoC()
+	protected override void _0024tSC()
 	{
-		base._0024WoC();
-		BattleGrid battleGrid = m_owner._0024WbC();
-		BattleGrid battleGrid2 = _0024EgA();
+		base._0024tSC();
+		BattleGrid battleGrid = m_owner._0024SFC();
+		BattleGrid battleGrid2 = _0024BgA();
 		if (battleGrid == null || battleGrid2 == null)
 		{
 			return;
 		}
-		Grid2D grid2D = battleGrid._0024dH();
-		Grid2D grid2D2 = battleGrid2._0024dH();
-		if (!Grid2D._0024Afb(grid2D, grid2D2))
+		Grid2D grid2D = battleGrid._0024DH();
+		Grid2D grid2D2 = battleGrid2._0024DH();
+		if (!Grid2D._0024cfb(grid2D, grid2D2))
 		{
 			return;
 		}
-		_0024AgA(battleGrid);
-		_0024AgA(battleGrid2);
-		foreach (Grid2D item in Grid2D._0024bfb(grid2D, grid2D2))
+		_0024yFA(battleGrid);
+		_0024yFA(battleGrid2);
+		foreach (Grid2D item in Grid2D._0024Cfb(grid2D, grid2D2))
 		{
-			BattleGrid battleGrid3 = m_env._0024dPC(item.X, item.Y);
+			BattleGrid battleGrid3 = m_env._0024ZTC(item.X, item.Y);
 			if (battleGrid3 != null)
 			{
-				_0024AgA(battleGrid3);
+				_0024yFA(battleGrid3);
 			}
 		}
 	}
 
-	private void _0024AgA(BattleGrid _1)
+	private void _0024yFA(BattleGrid _1)
 	{
 		if (!m_skillPipeGridList.Contains(_1))
 		{
@@ -86,47 +86,47 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		}
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		BattleGrid battleGrid = _0024EgA();
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
-		int num = _0024CgA();
+		BattleGrid battleGrid = _0024BgA();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		int num = _0024agA();
 		if (num > 0)
 		{
-			_0024DgA(num);
+			_0024AgA(num);
 		}
-		if (battleGrid != null && battleGrid != m_owner._0024WbC())
+		if (battleGrid != null && battleGrid != m_owner._0024SFC())
 		{
-			int num2 = _0024bgA();
+			int num2 = _0024YFA();
 			bool flag = false;
 			if (num2 > 0)
 			{
 				flag = true;
-				m_owner._0024bab();
-				int num3 = m_owner._0024EbC();
-				m_owner._0024BAb(num3);
-				m_owner._0024bAb(num3, num2, _1: true);
+				m_owner._0024Cab();
+				int num3 = m_owner._0024AFC();
+				m_owner._0024dAb(num3);
+				m_owner._0024CAb(num3, num2, _1: true);
 			}
-			if (_0024cgA())
+			if (_0024ZFA())
 			{
-				_0024ggA(battleGrid);
+				_0024dgA(battleGrid);
 			}
-			BattlePassiveMoveHelper._0024Zcb(m_env._0024JmC(), m_charOwner, battleGrid, _1: true, _1: false, actionProcessAttackBase?.m_id ?? 0);
+			BattlePassiveMoveHelper._0024bCb(m_env._0024gQC(), m_charOwner, battleGrid, _1: true, _1: false, actionProcessAttackBase?.m_id ?? 0);
 			if (flag)
 			{
-				m_owner._0024bab();
+				m_owner._0024Cab();
 			}
-			m_charOwner._0024NDC(m_owner._0024EbC());
+			m_charOwner._0024jiC(m_owner._0024AFC());
 		}
-		_0024bhA(_1);
+		_0024yGA(_1);
 	}
 
-	public override BattleGrid _0024poC()
+	public override BattleGrid _0024mSC()
 	{
-		return _0024EgA() ?? base._0024poC();
+		return _0024BgA() ?? base._0024mSC();
 	}
 
-	private int _0024bgA()
+	private int _0024YFA()
 	{
 		if (m_conf.FuncParams.Count > 0)
 		{
@@ -135,7 +135,7 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return 0;
 	}
 
-	private bool _0024BgA()
+	private bool _0024zFA()
 	{
 		if (m_conf.FuncParams.Count > 1)
 		{
@@ -144,7 +144,7 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return false;
 	}
 
-	private bool _0024cgA()
+	private bool _0024ZFA()
 	{
 		if (m_conf.FuncParams.Count > 2)
 		{
@@ -153,7 +153,7 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return false;
 	}
 
-	private int _0024CgA()
+	private int _0024agA()
 	{
 		if (m_conf.FuncParams.Count > 3)
 		{
@@ -162,7 +162,7 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return 0;
 	}
 
-	private int _0024dgA()
+	private int _0024OIA()
 	{
 		if (m_conf.FuncParams.Count <= 4)
 		{
@@ -171,69 +171,69 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return m_conf.FuncParams.get_Item(4);
 	}
 
-	private void _0024DgA(int _1)
+	private void _0024AgA(int _1)
 	{
 		BattleActorBase _2 = null;
-		m_owner._0024bab();
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupStart);
+		m_owner._0024Cab();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
 		foreach (BattleGrid skillPipeGrid in m_skillPipeGridList)
 		{
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-			if (m_env._0024JmC()._0024CAd(_1, (int)m_owner._0024kbC(), m_owner._0024JbC(), skillPipeGrid._0024dH().m_x, skillPipeGrid._0024dH().m_y, 0, out _2, out var _, m_owner))
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+			if (m_env._0024gQC()._0024Efd(_1, (int)m_owner._0024gFC(), m_owner._0024FFC(), skillPipeGrid._0024DH().m_x, skillPipeGrid._0024DH().m_y, 0, out _2, out var _, m_owner))
 			{
 				if (_2 is BattleActorGroundBuf battleActorGroundBuf)
 				{
-					battleActorGroundBuf._0024FcA(m_owner._0024EbC());
+					battleActorGroundBuf._0024dcA(m_owner._0024AFC());
 				}
-				m_owner._0024Kab(m_owner, _2);
+				m_owner._0024mab(m_owner, _2);
 			}
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
 		}
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-		m_owner._0024bab();
-		m_env._0024JmC()._0024JAd();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+		m_owner._0024Cab();
+		m_env._0024gQC()._0024Lfd();
 	}
 
-	private bool _0024egA(BattleGrid _1, BattleActorChar _1, Grid2D _1, Grid2D _1)
+	private bool _0024bgA(BattleGrid _1, BattleActorChar _1, Grid2D _1, Grid2D _1)
 	{
-		BattleGrid battleGrid = _0024fgA(_1);
+		BattleGrid battleGrid = _0024cgA(_1);
 		if (battleGrid == null)
 		{
 			return false;
 		}
-		if (Grid2D._0024YEb(_1, battleGrid._0024dH()) != 1)
+		if (Grid2D._0024afb(_1, battleGrid._0024DH()) != 1)
 		{
 			if (!_1._0024LI())
 			{
 				return false;
 			}
-			foreach (Grid2D item in Grid2D._0024bfb(_1, battleGrid._0024dH()))
+			foreach (Grid2D item in Grid2D._0024Cfb(_1, battleGrid._0024DH()))
 			{
-				BattleGrid battleGrid2 = m_env._0024dPC(item.X, item.Y);
+				BattleGrid battleGrid2 = m_env._0024ZTC(item.X, item.Y);
 				if (battleGrid2 == null)
 				{
 					return false;
 				}
-				if (battleGrid2._0024jH() != _1)
+				if (battleGrid2._0024JH() != _1)
 				{
 					return false;
 				}
 			}
 		}
-		List<Grid2D> list = Grid2D._0024bfb(_1, _1);
+		List<Grid2D> list = Grid2D._0024Cfb(_1, _1);
 		BattleActorChar battleActorChar = _1;
-		int num = Grid2D._0024YEb(_1, _1);
+		int num = Grid2D._0024afb(_1, _1);
 		foreach (Grid2D item2 in list)
 		{
-			BattleGrid battleGrid3 = m_env._0024dPC(item2.X, item2.Y);
+			BattleGrid battleGrid3 = m_env._0024ZTC(item2.X, item2.Y);
 			if (battleGrid3 == null)
 			{
 				return false;
 			}
-			BattleActorChar battleActorChar2 = battleGrid3._0024jH();
-			if (battleActorChar2 != null && battleActorChar2 != m_charOwner && battleActorChar2 != _1 && !BattleTeamTypeRelationship._0024FyA(m_owner, battleActorChar2))
+			BattleActorChar battleActorChar2 = battleGrid3._0024JH();
+			if (battleActorChar2 != null && battleActorChar2 != m_charOwner && battleActorChar2 != _1 && !BattleTeamTypeRelationship._0024hyA(m_owner, battleActorChar2))
 			{
-				int num2 = Grid2D._0024YEb(item2, _1);
+				int num2 = Grid2D._0024afb(item2, _1);
 				if (num2 < num)
 				{
 					battleActorChar = battleActorChar2;
@@ -244,18 +244,18 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return battleActorChar == _1;
 	}
 
-	private BattleGrid _0024EgA()
+	private BattleGrid _0024BgA()
 	{
-		return _0024fgA(m_skillPipeSelectGrid);
+		return _0024cgA(m_skillPipeSelectGrid);
 	}
 
-	private BattleGrid _0024fgA(BattleGrid _1)
+	private BattleGrid _0024cgA(BattleGrid _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
-		if (!(_1._0024SH() is BattleActorChar battleActorChar))
+		if (!(_1._0024tH() is BattleActorChar battleActorChar))
 		{
 			return null;
 		}
@@ -263,16 +263,16 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		{
 			return null;
 		}
-		List<Grid2D> list = Grid2D._0024bfb(_2, _3);
+		List<Grid2D> list = Grid2D._0024Cfb(_2, _3);
 		list.Add(_2);
 		int num = int.MaxValue;
 		BattleGrid battleGrid = null;
 		for (int i = 0; i < list.Count; i++)
 		{
-			BattleGrid battleGrid2 = m_env._0024dPC(list.get_Item(i).X, list.get_Item(i).Y);
-			if (battleGrid2 != null && battleGrid2._0024jH() != battleActorChar && (!_0024BgA() || _0024FgA(battleGrid2)))
+			BattleGrid battleGrid2 = m_env._0024ZTC(list.get_Item(i).X, list.get_Item(i).Y);
+			if (battleGrid2 != null && battleGrid2._0024JH() != battleActorChar && (!_0024zFA() || _0024CgA(battleGrid2)))
 			{
-				int num2 = Grid2D._0024YEb(list.get_Item(i), _3);
+				int num2 = Grid2D._0024afb(list.get_Item(i), _3);
 				if (num2 < num)
 				{
 					num = num2;
@@ -282,10 +282,10 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		}
 		if (battleGrid == null)
 		{
-			BattleGrid battleGrid3 = m_env._0024CPC(_2);
-			if (_0024BgA())
+			BattleGrid battleGrid3 = m_env._0024zTC(_2);
+			if (_0024zFA())
 			{
-				if (list.Count == 0 && _0024FgA(battleGrid3))
+				if (list.Count == 0 && _0024CgA(battleGrid3))
 				{
 					battleGrid = battleGrid3;
 				}
@@ -298,91 +298,91 @@ public class ActorSkillRushAndNormal : ActorSkillNonNormalAttackBase
 		return battleGrid;
 	}
 
-	private bool _0024FgA(BattleGrid _1)
+	private bool _0024CgA(BattleGrid _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		if (_1._0024fH(m_charOwner))
+		if (_1._0024FH(m_charOwner))
 		{
 			return true;
 		}
-		BattleActorChar battleActorChar = _1._0024jH();
+		BattleActorChar battleActorChar = _1._0024JH();
 		if (battleActorChar != null && battleActorChar != m_charOwner)
 		{
 			return false;
 		}
-		if (!_0024cgA())
+		if (!_0024ZFA())
 		{
 			return false;
 		}
-		BattleActorFacilitie battleActorFacilitie = _1._0024NH();
-		if (!_0024hgA(battleActorFacilitie))
+		BattleActorFacilitie battleActorFacilitie = _1._0024oH();
+		if (!_0024pIA(battleActorFacilitie))
 		{
 			return false;
 		}
-		return _1._0024FH(m_charOwner._0024jI(), _1: true);
+		return _1._0024gH(m_charOwner._0024jI(), _1: true);
 	}
 
-	private void _0024ggA(BattleGrid _1)
+	private void _0024dgA(BattleGrid _1)
 	{
-		BattleGrid battleGrid = m_owner._0024WbC();
+		BattleGrid battleGrid = m_owner._0024SFC();
 		if (battleGrid == null || _1 == null)
 		{
 			return;
 		}
-		_0024GgA(_1);
-		Grid2D grid2D = battleGrid._0024dH();
-		Grid2D grid2D2 = _1._0024dH();
-		if (!Grid2D._0024Afb(grid2D, grid2D2))
+		_0024DgA(_1);
+		Grid2D grid2D = battleGrid._0024DH();
+		Grid2D grid2D2 = _1._0024DH();
+		if (!Grid2D._0024cfb(grid2D, grid2D2))
 		{
 			return;
 		}
-		foreach (Grid2D item in Grid2D._0024bfb(grid2D, grid2D2))
+		foreach (Grid2D item in Grid2D._0024Cfb(grid2D, grid2D2))
 		{
-			BattleGrid battleGrid2 = m_env._0024dPC(item.X, item.Y);
+			BattleGrid battleGrid2 = m_env._0024ZTC(item.X, item.Y);
 			if (battleGrid2 != null && battleGrid2 != battleGrid && battleGrid2 != _1)
 			{
-				_0024GgA(battleGrid2);
+				_0024DgA(battleGrid2);
 			}
 		}
 	}
 
-	private void _0024GgA(BattleGrid _1)
+	private void _0024DgA(BattleGrid _1)
 	{
-		BattleActorFacilitie battleActorFacilitie = _1._0024NH();
-		if (_0024hgA(battleActorFacilitie))
+		BattleActorFacilitie battleActorFacilitie = _1._0024oH();
+		if (_0024pIA(battleActorFacilitie))
 		{
-			battleActorFacilitie._0024SEC();
-			battleActorFacilitie._0024oab(battleActorFacilitie, false);
+			battleActorFacilitie._0024OjC();
+			battleActorFacilitie._0024Pab(battleActorFacilitie, false);
 		}
 	}
 
-	private bool _0024hgA(BattleActorFacilitie _1)
+	private bool _0024pIA(BattleActorFacilitie _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		int num = _0024dgA();
-		if (num != 0 && _1._0024QBC(num) != null)
+		int num = _0024OIA();
+		if (num != 0 && _1._0024mgC(num) != null)
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = m_owner._0024kbC();
-		BattleTeamType battleTeamType2 = _1._0024kbC();
-		if (battleTeamType2 == BattleTeamType.Env || battleTeamType2._0024HyA())
+		BattleTeamType battleTeamType = m_owner._0024gFC();
+		BattleTeamType battleTeamType2 = _1._0024gFC();
+		if (battleTeamType2 == BattleTeamType.Env || battleTeamType2._0024jyA())
 		{
 			return false;
 		}
-		if (battleTeamType._0024GyA())
+		if (battleTeamType._0024iyA())
 		{
-			return battleTeamType2._0024hyA();
+			return battleTeamType2._0024IyA();
 		}
-		if (battleTeamType._0024hyA())
+		if (battleTeamType._0024IyA())
 		{
-			return battleTeamType2._0024GyA();
+			return battleTeamType2._0024iyA();
 		}
 		return false;
 	}

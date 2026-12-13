@@ -7,15 +7,15 @@ public class TearlessGateBufFaBaoEnergyCostFix : TearlessGateBufBase
 	{
 	}
 
-	public void _0024Dkc(ref int _1)
+	public void _0024dMc(ref int _1)
 	{
-		if (_0024sIe())
+		if (_0024epe())
 		{
-			_1 += _0024ekc();
+			_1 += _0024DMc();
 		}
 	}
 
-	public int _0024ekc()
+	public int _0024DMc()
 	{
 		return Config.P1;
 	}

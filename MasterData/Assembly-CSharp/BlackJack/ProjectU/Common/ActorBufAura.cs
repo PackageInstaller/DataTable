@@ -11,18 +11,18 @@ public class ActorBufAura : ActorBufBase, IBattleMapChangeObserver
 
 		private readonly List<Grid2D> _0024IH = new List<Grid2D>();
 
-		public override void _0024vFC()
+		public override void _0024RkC()
 		{
 			_0024iH.Clear();
 			_0024IH.Clear();
 			BattleActorChar battleActorChar = m_buf._0024al();
-			foreach (ActorBufCooperateDefend item in battleActorChar._0024WBC<ActorBufCooperateDefend>(BufFuncType.BufFuncType_CooperateDefend))
+			foreach (ActorBufCooperateDefend item in battleActorChar._0024sgC<ActorBufCooperateDefend>(BufFuncType.BufFuncType_CooperateDefend))
 			{
-				if (!item._0024CgC() || item._0024zm() <= 0)
+				if (!item._0024zkC() || item._0024zm() <= 0)
 				{
 					continue;
 				}
-				_0024OK(battleActorChar._0024WbC());
+				_0024OK(battleActorChar._0024SFC());
 				foreach (BattleGrid item2 in item._0024ym())
 				{
 					_0024OK(item2);
@@ -33,10 +33,10 @@ public class ActorBufAura : ActorBufBase, IBattleMapChangeObserver
 
 		private void _0024OK(BattleGrid _1)
 		{
-			if (_1 != null && !_0024IH.Contains(_1._0024dH()))
+			if (_1 != null && !_0024IH.Contains(_1._0024DH()))
 			{
-				_0024IH.Add(_1._0024dH());
-				BattleActorChar battleActorChar = _0024bhC(_1);
+				_0024IH.Add(_1._0024DH());
+				BattleActorChar battleActorChar = _0024XlC(_1);
 				if (battleActorChar != null && !_0024iH.Contains(battleActorChar))
 				{
 					_0024iH.Add(battleActorChar);
@@ -44,7 +44,7 @@ public class ActorBufAura : ActorBufBase, IBattleMapChangeObserver
 			}
 		}
 
-		public override List<Grid2D> _0024dgC()
+		public override List<Grid2D> _0024ZkC()
 		{
 			return _0024IH;
 		}
@@ -67,45 +67,45 @@ public class ActorBufAura : ActorBufBase, IBattleMapChangeObserver
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 		if (!_0024LK() && !_0024JK())
 		{
 			_0024hH._0024CO();
 		}
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
-		_0024El()._0024sad(this);
+		base._0024HkC();
+		_0024El()._0024uEd(this);
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
-		base._0024pFC();
-		_0024El()._0024Sad(this);
+		base._0024LkC();
+		_0024El()._0024UEd(this);
 	}
 
-	public override bool _0024CgC()
+	public override bool _0024zkC()
 	{
-		if (!base._0024CgC())
+		if (!base._0024zkC())
 		{
 			return false;
 		}
-		if (!_0024MK() && (m_owner._0024QbC() || m_owner._0024sEC()))
+		if (!_0024MK() && (m_owner._0024MFC() || m_owner._0024ojC()))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024HaC(int _1)
+	public void _0024dEC(int _1)
 	{
-		if (m_owner._0024QbC())
+		if (m_owner._0024MFC())
 		{
-			_0024El()._0024Sad(this);
+			_0024El()._0024UEd(this);
 		}
 		else if (!_0024LK() && !_0024JK())
 		{
@@ -115,13 +115,13 @@ public class ActorBufAura : ActorBufBase, IBattleMapChangeObserver
 
 	public void _0024iK()
 	{
-		_0024hH._0024vFC();
+		_0024hH._0024RkC();
 	}
 
 	public List<BattleActorBase> _0024IK()
 	{
-		_0024hH._0024yGC();
-		return _0024hH._0024YGC();
+		_0024hH._0024UlC();
+		return _0024hH._0024vlC();
 	}
 
 	private int _0024jK()

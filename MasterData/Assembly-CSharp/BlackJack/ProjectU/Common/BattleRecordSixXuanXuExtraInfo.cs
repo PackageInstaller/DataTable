@@ -10,7 +10,7 @@ public class BattleRecordSixXuanXuExtraInfo : BattleRecordExtraInfo
 
 	public List<int> m_talismanIds = new List<int>();
 
-	public override int _0024CCd()
+	public override int _0024Ehd()
 	{
 		return 8;
 	}

@@ -61,14 +61,14 @@ public class XiYouRogueTalentTipUIController : UIControllerBase
 		ItemInfo itemInfo = ((configDataXiyouFacultyInfo.NeedItems.Count > 0) ? configDataXiyouFacultyInfo.NeedItems.get_Item(0) : null);
 		m_titleText.SetTextSafely(configDataXiyouFacultyGroupInfo.Name);
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024PZD(_1, out _2);
+		GameStaticVar.gamePlayer._0024MFe(_1, out _2);
 		bool flag = _2 == 14580;
 		if (itemInfo != null && !flag)
 		{
 			m_valueRoot.SetActiveSafely(_1: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
 			m_currencyImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType));
+			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType));
 			m_currencyText.text = $"{num}/{itemInfo.Count.ToString()}";
 			m_activeButtonStateCtrl.SetToUIStateExtra((num >= itemInfo.Count) ? "Normal" : "Gray");
 		}

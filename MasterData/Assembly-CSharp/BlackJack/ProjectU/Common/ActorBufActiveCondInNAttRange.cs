@@ -13,9 +13,9 @@ public class ActorBufActiveCondInNAttRange : ActorBufActiveCondWithActionCtx
 		_0024NG = _1.CondParam1 != 0;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -25,24 +25,24 @@ public class ActorBufActiveCondInNAttRange : ActorBufActiveCondWithActionCtx
 			return false;
 		}
 		BattleActorBase battleActorBase = null;
-		if (activeSkill._0024boC() != _1._0024al())
+		if (activeSkill._0024ysC() != _1._0024al())
 		{
-			battleActorBase = activeSkill._0024boC();
-			ActorSkillBase actorSkillBase = _1._0024al()._0024UeC();
+			battleActorBase = activeSkill._0024ysC();
+			ActorSkillBase actorSkillBase = _1._0024al()._0024QIC();
 			if (actorSkillBase == null)
 			{
 				return false;
 			}
 			bool flag = false;
 			BattleActorBase battleActorBase2 = _1._0024al();
-			BattleActorChar battleActorChar = _1._0024El()._0024HAd();
-			BattleActorChar battleActorChar2 = activeSkill._0024NDA();
+			BattleActorChar battleActorChar = _1._0024El()._0024Jfd();
+			BattleActorChar battleActorChar2 = activeSkill._0024LDA();
 			if (battleActorChar == _1._0024al() && battleActorChar2 != null)
 			{
 				battleActorBase2 = battleActorChar2;
 				flag = true;
 			}
-			List<BattleGridInfo4Select> list = actorSkillBase._0024MOC(battleActorBase2._0024WbC());
+			List<BattleGridInfo4Select> list = actorSkillBase._0024jtC(battleActorBase2._0024SFC());
 			bool flag2 = false;
 			foreach (BattleGridInfo4Select item in list)
 			{
@@ -54,17 +54,17 @@ public class ActorBufActiveCondInNAttRange : ActorBufActiveCondWithActionCtx
 						break;
 					}
 				}
-				else if (item.m_battleGrid != null && item.m_battleGrid._0024jH() != null && item.m_battleGrid._0024jH() != _1._0024al())
+				else if (item.m_battleGrid != null && item.m_battleGrid._0024JH() != null && item.m_battleGrid._0024JH() != _1._0024al())
 				{
 					int _2 = 0;
-					actorSkillBase._0024zcA(item.m_battleGrid, null, out _2, _1: true);
-					_1._0024El()._0024JZC($"ActorBufActiveCondInNAttRange errCode={_2} grid={item.m_battleGrid}");
+					actorSkillBase._0024WcA(item.m_battleGrid, null, out _2, _1: true);
+					_1._0024El()._0024Led($"ActorBufActiveCondInNAttRange errCode={_2} grid={item.m_battleGrid}");
 				}
 			}
 			if (flag)
 			{
-				string text = $"ActorBufActiveCondInNAttRange checktgt={battleActorBase._0024EbC()} checkposchr={battleActorBase2._0024EbC()} cooperateTarget={battleActorChar2._0024EbC()} owner={_1._0024al()._0024EbC()} checktgtLocation={battleActorBase._0024pbC()} checkposchrLocation={battleActorBase2._0024pbC()} OwnerLocation={_1._0024al()._0024pbC()} skillId={actorSkillBase._0024AoC()} skillForm={actorSkillBase._0024fEA()} inAttackRange={flag2} \r\n";
-				_1._0024El()._0024JZC(text);
+				string text = $"ActorBufActiveCondInNAttRange checktgt={battleActorBase._0024AFC()} checkposchr={battleActorBase2._0024AFC()} cooperateTarget={battleActorChar2._0024AFC()} owner={_1._0024al()._0024AFC()} checktgtLocation={battleActorBase._0024lFC()} checkposchrLocation={battleActorBase2._0024lFC()} OwnerLocation={_1._0024al()._0024lFC()} skillId={actorSkillBase._0024XsC()} skillForm={actorSkillBase._0024dEA()} inAttackRange={flag2} \r\n";
+				_1._0024El()._0024Led(text);
 			}
 			if (!_0024NG)
 			{
@@ -75,51 +75,51 @@ public class ActorBufActiveCondInNAttRange : ActorBufActiveCondWithActionCtx
 		return true;
 	}
 
-	public override void _0024jFC(ActorBufBase _1)
+	public override void _0024FkC(ActorBufBase _1)
 	{
 		ActorSkillBase activeSkill = _0024tj().ActiveSkill;
 		if (activeSkill == null)
 		{
-			_1._0024El()._0024JZC("ActorBufActiveCondInNAttRange activeSkill is null");
+			_1._0024El()._0024Led("ActorBufActiveCondInNAttRange activeSkill is null");
 		}
-		else if (activeSkill._0024boC() != _1._0024al())
+		else if (activeSkill._0024ysC() != _1._0024al())
 		{
-			BattleActorBase battleActorBase = activeSkill._0024boC();
-			ActorSkillBase actorSkillBase = _1._0024al()._0024UeC();
+			BattleActorBase battleActorBase = activeSkill._0024ysC();
+			ActorSkillBase actorSkillBase = _1._0024al()._0024QIC();
 			if (actorSkillBase != null)
 			{
 				BattleActorBase battleActorBase2 = _1._0024al();
-				BattleActorChar battleActorChar = _1._0024El()._0024HAd();
-				BattleActorChar battleActorChar2 = activeSkill._0024NDA();
+				BattleActorChar battleActorChar = _1._0024El()._0024Jfd();
+				BattleActorChar battleActorChar2 = activeSkill._0024LDA();
 				if (battleActorChar == _1._0024al() && battleActorChar2 != null)
 				{
 					battleActorBase2 = battleActorChar2;
 				}
-				List<BattleGridInfo4Select> list = actorSkillBase._0024MOC(battleActorBase2._0024WbC());
-				_1._0024El()._0024JZC($"ActorBufActiveCondInNAttRange targetSkill={actorSkillBase._0024AoC()} currGrid={battleActorBase2._0024WbC()} info4SelectsCount={list.Count} checktgt={battleActorBase._0024EbC()} checktgtGrid={battleActorBase._0024WbC()}");
+				List<BattleGridInfo4Select> list = actorSkillBase._0024jtC(battleActorBase2._0024SFC());
+				_1._0024El()._0024Led($"ActorBufActiveCondInNAttRange targetSkill={actorSkillBase._0024XsC()} currGrid={battleActorBase2._0024SFC()} info4SelectsCount={list.Count} checktgt={battleActorBase._0024AFC()} checktgtGrid={battleActorBase._0024SFC()}");
 				{
 					foreach (BattleGridInfo4Select item in list)
 					{
 						BattleGrid battleGrid = item.m_battleGrid;
 						if (battleGrid != null)
 						{
-							_1._0024El()._0024JZC($"ActorBufActiveCondInNAttRange info4Select selectable={item.m_selectable} battleGrid={battleGrid} isEdgeGrid={battleGrid._0024JH()} ");
-							if (!item.m_selectable && item.m_battleGrid._0024jH() != null && item.m_battleGrid._0024jH() != _1._0024al())
+							_1._0024El()._0024Led($"ActorBufActiveCondInNAttRange info4Select selectable={item.m_selectable} battleGrid={battleGrid} isEdgeGrid={battleGrid._0024kH()} ");
+							if (!item.m_selectable && item.m_battleGrid._0024JH() != null && item.m_battleGrid._0024JH() != _1._0024al())
 							{
 								int _2 = 0;
-								actorSkillBase._0024zcA(item.m_battleGrid, null, out _2, _1: true);
-								_1._0024El()._0024JZC($"ActorBufActiveCondInNAttRange errCode={_2}");
+								actorSkillBase._0024WcA(item.m_battleGrid, null, out _2, _1: true);
+								_1._0024El()._0024Led($"ActorBufActiveCondInNAttRange errCode={_2}");
 							}
 						}
 					}
 					return;
 				}
 			}
-			_1._0024El()._0024JZC("ActorBufActiveCondInNAttRange targetSkill is null");
+			_1._0024El()._0024Led("ActorBufActiveCondInNAttRange targetSkill is null");
 		}
 		else
 		{
-			_1._0024El()._0024JZC("ActorBufActiveCondInNAttRange activeSkill.GetOwner() == buf.GetOwner()");
+			_1._0024El()._0024Led("ActorBufActiveCondInNAttRange activeSkill.GetOwner() == buf.GetOwner()");
 		}
 	}
 }

@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class SouShenBufActiveCondFactory
 {
-	public static SouShenBufActiveCondBase _0024FJA(ConfigDataSouShenActiveCondInfo _1)
+	public static SouShenBufActiveCondBase _0024kJA(ConfigDataSouShenActiveCondInfo _1)
 	{
 		return _1.ActiveCondType switch
 		{

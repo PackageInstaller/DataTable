@@ -13,38 +13,38 @@ public abstract class ActorBufRandomShiftSingleBase : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		List<BattleActorBase> list = _0024nFC();
+		List<BattleActorBase> list = _0024JkC();
 		if (list != null && list.Count != 0)
 		{
 			BattleActorBase battleActorBase = list.First();
-			BattlePassiveMoveHelper._0024Ycb(_0024El(), battleActorBase._0024WbC(), battleActorBase._0024PbC(), new List<BattleActorBase> { battleActorBase }, _0024uQ(), 0, 0, m_owner);
+			BattlePassiveMoveHelper._0024aCb(_0024El(), battleActorBase._0024SFC(), battleActorBase._0024LFC(), new List<BattleActorBase> { battleActorBase }, _0024TQ(), 0, 0, m_owner);
 		}
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected int _0024TQ()
+	protected int _0024tQ()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024uQ()
+	private int _0024TQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

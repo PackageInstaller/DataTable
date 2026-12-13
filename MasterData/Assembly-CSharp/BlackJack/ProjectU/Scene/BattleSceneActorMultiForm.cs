@@ -224,7 +224,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 	protected override void PostInitBattleSceneActor()
 	{
 		base.PostInitBattleSceneActor();
-		ChangeForm(BattleActorInfo.BattleActor._0024RbC());
+		ChangeForm(BattleActorInfo.BattleActor._0024NFC());
 	}
 
 	private void OnRootAnimatorMove(GameObject _1)
@@ -303,7 +303,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 			FormInfo value = item.Value;
 			if (value.dramaContainer != null)
 			{
-				value.dramaContainer._0024jub();
+				value.dramaContainer._0024Nub();
 				value.dramaContainer = null;
 			}
 		}
@@ -325,7 +325,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 			FormInfo value = item.Value;
 			if (value.boneBinder != null)
 			{
-				value.boneBinder._0024eub();
+				value.boneBinder._0024Iub();
 				value.boneBinder = null;
 			}
 		}
@@ -484,7 +484,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 		}
 		if (BattleActorInfo != null)
 		{
-			BattleActorInfo._0024Ltb(_1.showId);
+			BattleActorInfo._0024qtb(_1.showId);
 		}
 		if (m_curForm == null)
 		{
@@ -493,7 +493,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 		foreach (KeyValuePair<int, List<Transform>> item2 in m_socketParticleMap)
 		{
 			CharacterSocketType key = (CharacterSocketType)item2.Key;
-			Transform transform = m_curForm.boneBinder._0024fub(key);
+			Transform transform = m_curForm.boneBinder._0024Jub(key);
 			if (!(transform != null))
 			{
 				continue;

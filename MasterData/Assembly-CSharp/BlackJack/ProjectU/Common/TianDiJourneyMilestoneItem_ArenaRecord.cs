@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024XtA;
+	private int _0024iuA;
 
 	[CompilerGenerated]
-	private int _0024ytA;
+	private int _0024IuA;
 
 	[CompilerGenerated]
-	private int _0024YtA;
+	private int _0024juA;
 
 	[CompilerGenerated]
-	private int _0024ztA;
+	private int _0024JuA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024XtA;
+			return _0024iuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XtA = value;
+			_0024iuA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024ytA;
+			return _0024IuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ytA = value;
+			_0024IuA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024YtA;
+			return _0024juA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YtA = value;
+			_0024juA = value;
 		}
 	}
 
@@ -63,18 +63,18 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024ztA;
+			return _0024JuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ztA = value;
+			_0024JuA = value;
 		}
 	}
 
-	public override bool _0024PDd(TianDiJourneyMilestoneItem _1)
+	public override bool _0024Rid(TianDiJourneyMilestoneItem _1)
 	{
-		if (!base._0024PDd(_1))
+		if (!base._0024Rid(_1))
 		{
 			return false;
 		}
@@ -93,9 +93,9 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		return true;
 	}
 
-	public override void _0024pDd(TianDiJourneyMilestoneItem _1)
+	public override void _0024rid(TianDiJourneyMilestoneItem _1)
 	{
-		base._0024pDd(_1);
+		base._0024rid(_1);
 		if (_1 is TianDiJourneyMilestoneItem_ArenaRecord tianDiJourneyMilestoneItem_ArenaRecord)
 		{
 			SeasonId = tianDiJourneyMilestoneItem_ArenaRecord.SeasonId;

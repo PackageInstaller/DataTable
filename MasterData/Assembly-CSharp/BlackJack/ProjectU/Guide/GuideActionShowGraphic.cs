@@ -27,8 +27,8 @@ public class GuideActionShowGraphic : GuideAction
 		{
 			m_idList.Add(GetParam<int>(i));
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
-		Singleton<EventManager>.Instance._0024sNb(EventID.GuideGraphicShow, m_idList);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024VNb(EventID.GuideGraphicShow, m_idList);
 	}
 
 	private void OnGraphicShowEnd()
@@ -39,6 +39,6 @@ public class GuideActionShowGraphic : GuideAction
 	protected override void OnEnd()
 	{
 		base.OnEnd();
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
 	}
 }

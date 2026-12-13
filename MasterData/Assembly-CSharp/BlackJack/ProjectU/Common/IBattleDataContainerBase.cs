@@ -5,57 +5,57 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleDataContainerBase
 {
-	BattleProcessInfo _0024Tmd();
+	BattleProcessInfo _0024XQd();
 
-	void _0024umd(BattleType _1, params int[] _1);
+	void _0024yQd(BattleType _1, params int[] _1);
 
-	int _0024Umd();
+	int _0024YQd();
 
-	void _0024vmd(int _1);
+	void _0024zQd(int _1);
 
-	ControllerId _0024Vmd();
+	ControllerId _0024ZQd();
 
-	void _0024wmd(ControllerId _1);
+	void _0024ard(ControllerId _1);
 
-	void _0024Wmd(string _1, string _1, bool _1, CharInstanceInfo _1, long _1);
+	void _0024Ard(string _1, string _1, bool _1, CharInstanceInfo _1, long _1);
 
-	FriendAidBattleInfo _0024xmd();
+	FriendAidBattleInfo _0024brd();
 
-	void _0024Xmd();
+	void _0024Brd();
 
-	void _0024ymd();
+	void _0024crd();
 
-	void _0024Ymd(string _1, int _1, CharInstanceInfo _1);
+	void _0024Crd(string _1, int _1, CharInstanceInfo _1);
 
-	List<BotGameAidBattleInfo> _0024zmd();
+	List<BotGameAidBattleInfo> _0024drd();
 
-	void _0024Zmd(string _1, int _1, bool _1);
+	void _0024Drd(string _1, int _1, bool _1);
 
-	void _0024aMd();
+	void _0024erd();
 
-	void _0024AMd();
+	void _0024Erd();
 
-	List<int> _0024bMd();
+	List<int> _0024frd();
 
-	void _0024BMd(int _1);
+	void _0024Frd(int _1);
 
-	bool _0024cMd(int _1);
+	bool _0024grd(int _1);
 
-	void _0024CMd(int _1);
+	void _0024Grd(int _1);
 
-	List<int> _0024dMd();
+	List<int> _0024hrd();
 
-	void _0024DMd(int _1);
+	void _0024Hrd(int _1);
 
-	bool _0024eMd(int _1);
+	bool _0024ird(int _1);
 
-	void _0024EMd(int _1);
+	void _0024Ird(int _1);
 
-	BattleFormationArchiveInfo _0024fMd(BattleFormationArchiveType _1);
+	BattleFormationArchiveInfo _0024jrd(BattleFormationArchiveType _1);
 
-	void _0024FMd(BattleFormationArchiveType _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _1);
+	void _0024Jrd(BattleFormationArchiveType _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _1);
 
-	ulong _0024gMd();
+	ulong _0024krd();
 
-	void _0024GMd(ulong _1);
+	void _0024Krd(ulong _1);
 }

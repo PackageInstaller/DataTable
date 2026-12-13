@@ -171,11 +171,11 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 		int lifeTime = m_trainInfo.EventEffectGroups.get_Item(m_index).LifeTime;
 		if (lifeTime == 0)
 		{
-			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Common_Remain) + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Forever));
+			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever));
 		}
 		else
 		{
-			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Day), lifeTime));
+			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Day), lifeTime));
 		}
 		for (int j = 0; j < m_eventToggleList.Count; j++)
 		{

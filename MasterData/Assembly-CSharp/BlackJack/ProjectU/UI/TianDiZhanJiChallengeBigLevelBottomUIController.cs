@@ -218,7 +218,7 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		}
 		else if (m_mode == Mode.Record)
 		{
-			num = GameStaticVar.gamePlayer._0024fWD(m_levelId).BattleSceneLevel;
+			num = GameStaticVar.gamePlayer._0024WBe(m_levelId).BattleSceneLevel;
 		}
 		foreach (TianDiZhanJiChallengeLevelItemUIController levelItem in m_levelItemList)
 		{
@@ -257,7 +257,7 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		}
 		else if (m_mode == Mode.Record)
 		{
-			list = GameStaticVar.gamePlayer._0024fWD(m_levelId).AffixIds;
+			list = GameStaticVar.gamePlayer._0024WBe(m_levelId).AffixIds;
 		}
 		if (list == null)
 		{
@@ -281,7 +281,7 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 
 	private void UpdateRecordPanel()
 	{
-		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = GameStaticVar.gamePlayer._0024fWD(m_levelId);
+		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = GameStaticVar.gamePlayer._0024WBe(m_levelId);
 		m_recordScoreUICtrl.RefreshView(tianDiZhanJiChallengeLevelInfo);
 	}
 
@@ -313,11 +313,11 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 				return;
 			}
 			int num2 = 0;
-			foreach (int affixId2 in GameStaticVar.gamePlayer._0024fWD(m_levelId).AffixIds)
+			foreach (int affixId2 in GameStaticVar.gamePlayer._0024WBe(m_levelId).AffixIds)
 			{
 				num2 += ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiAffixScoreInfo(affixId2).ScoreMulti / 100;
 			}
-			int battleSceneLevel = GameStaticVar.gamePlayer._0024fWD(m_levelId).BattleSceneLevel;
+			int battleSceneLevel = GameStaticVar.gamePlayer._0024WBe(m_levelId).BattleSceneLevel;
 			num2 += ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiLevelScoreInfo(battleSceneLevel).ScoreMulti / 100;
 			m_totalScoreText.text = $"+{num2}%";
 		}

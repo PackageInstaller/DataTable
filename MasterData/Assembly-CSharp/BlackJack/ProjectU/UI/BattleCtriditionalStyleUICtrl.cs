@@ -66,7 +66,7 @@ public class BattleCtriditionalStyleUICtrl : UIControllerBase
 	public void UpdateView(bool _1 = false)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		int num = mainBattle._0024cad();
+		int num = mainBattle._0024eEd();
 		ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(num);
 		ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(num + 1);
 		if (num != m_lastLv)
@@ -74,13 +74,13 @@ public class BattleCtriditionalStyleUICtrl : UIControllerBase
 			m_lastLv = num;
 			m_lvTxt.text = num.ToString();
 		}
-		int num2 = mainBattle._0024Cad();
+		int num2 = mainBattle._0024EEd();
 		int num3 = configDataCTriditionalStyleExploerLevelUpInfo?.Exp ?? 0;
 		lvProgress.fillAmount = ((num3 == 0) ? 1f : ((float)num2 / (float)num3));
-		m_waveTxt.SetTextSafely(mainBattle._0024Dad());
+		m_waveTxt.SetTextSafely(mainBattle._0024FEd());
 		if (_1)
 		{
-			m_scoreTxt.SetTextSafely(mainBattle._0024dad());
+			m_scoreTxt.SetTextSafely(mainBattle._0024fEd());
 			m_textStateCtrl.SetToUIStateExtra("Close");
 			m_deltaText.SetActiveSafely(_1: false);
 			m_curActionTotalScore = 0;
@@ -102,7 +102,7 @@ public class BattleCtriditionalStyleUICtrl : UIControllerBase
 			SplineEffectPlayer component = GameObjectUtility.CloneGameObject(m_effectPrefab, m_effectPrefab.transform.parent).GetComponent<SplineEffectPlayer>();
 			if (!(component == null))
 			{
-				component._0024LPb(PlayEffectEnd, _1: true);
+				component._0024pPb(PlayEffectEnd, _1: true);
 				m_effectPlayers.Enqueue(component);
 			}
 		}

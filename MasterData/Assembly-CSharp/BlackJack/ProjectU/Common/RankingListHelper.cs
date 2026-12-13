@@ -4,18 +4,18 @@ namespace BlackJack.ProjectU.Common;
 
 public static class RankingListHelper
 {
-	public static string _0024vkb(RankingListType _1, int _1 = 0)
+	public static string _0024Ykb(RankingListType _1, int _1 = 0)
 	{
 		int num = (int)_1;
 		return $"{num.ToString()}:{_1}";
 	}
 
-	public static bool _0024Vkb(this RankingListType _1)
+	public static bool _0024zkb(this RankingListType _1)
 	{
 		return _1 != RankingListType.RankingListType_None;
 	}
 
-	public static bool _0024wkb(this RankingListType _1)
+	public static bool _0024Zkb(this RankingListType _1)
 	{
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
 		if (configDataRankingListInfo != null && configDataRankingListInfo.GlobalRankingList)
@@ -45,7 +45,7 @@ public static class RankingListHelper
 		}
 	}
 
-	public static bool _0024Wkb(this RankingListType _1)
+	public static bool _0024aKb(this RankingListType _1)
 	{
 		if (_1 == RankingListType.RankingListType_GuildBattlePower || _1 == RankingListType.RankingListType_AbysslChallengeDamage || _1 == RankingListType.RankingListType_AbyssReappearDamage)
 		{

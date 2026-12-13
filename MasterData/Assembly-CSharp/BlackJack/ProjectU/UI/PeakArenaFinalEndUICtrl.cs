@@ -45,13 +45,13 @@ public class PeakArenaFinalEndUICtrl : UIControllerBase
 		int curPeakArenaRank = _1.peakArenaResultFeatureData.curPeakArenaRank;
 		if (curPeakArenaRank == 2)
 		{
-			m_rankText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOSecond);
-			m_descText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaRankLoseCongrate_2);
+			m_rankText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOSecond);
+			m_descText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankLoseCongrate_2);
 		}
 		else
 		{
-			m_rankText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade), curPeakArenaRank);
-			m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaRankLoseCongrateFormat), curPeakArenaRank);
+			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), curPeakArenaRank);
+			m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankLoseCongrateFormat), curPeakArenaRank);
 		}
 	}
 

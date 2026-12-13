@@ -35,7 +35,7 @@ public class OPATPanelXiYouCollectionUIController : OPATPanelBaseUIController
 	public override void UpdateInfo(ILBOperationalActivityBase _1)
 	{
 		base.UpdateInfo(_1);
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
 		m_itemPools.Deactive();
 		foreach (ActivityParam item in operationalActivityParms)
 		{

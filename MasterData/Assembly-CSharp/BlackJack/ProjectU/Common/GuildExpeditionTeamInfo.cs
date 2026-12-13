@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildExpeditionTeamInfo
 {
 	[CompilerGenerated]
-	private bool _0024dIA;
+	private bool _0024gIA;
 
 	[CompilerGenerated]
-	private List<int> _0024DIA;
+	private List<int> _0024GIA;
 
 	public bool ColdState
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dIA;
+			return _0024gIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dIA = value;
+			_0024gIA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class GuildExpeditionTeamInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DIA;
+			return _0024GIA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024DIA = value;
+			_0024GIA = value;
 		}
 	}
 

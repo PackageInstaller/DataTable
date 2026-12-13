@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerBattleEventParam
 {
 	[CompilerGenerated]
-	private BattleRecord _0024hDA;
+	private BattleRecord _0024kDA;
 
 	[CompilerGenerated]
-	private BattleStatisticsInfo _0024HDA;
+	private BattleStatisticsInfo _0024KDA;
 
 	public BattleRecord BattleReport
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024hDA;
+			return _0024kDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hDA = value;
+			_0024kDA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class ClimbTowerBattleEventParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024HDA;
+			return _0024KDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HDA = value;
+			_0024KDA = value;
 		}
 	}
 }

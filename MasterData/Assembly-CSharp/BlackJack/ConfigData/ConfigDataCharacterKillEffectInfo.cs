@@ -290,7 +290,7 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnLockDesTextStrKey
@@ -305,7 +305,7 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 	}
 
-	public string UnLockDesText => ConfigDataUtils._0024kGb(UnLockDesTextStrKey);
+	public string UnLockDesText => ConfigDataUtils._0024MGb(UnLockDesTextStrKey);
 
 	[DebuggerNonUserCode]
 	public string VerticalLabelStrKey
@@ -320,7 +320,7 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 	}
 
-	public string VerticalLabel => ConfigDataUtils._0024kGb(VerticalLabelStrKey);
+	public string VerticalLabel => ConfigDataUtils._0024MGb(VerticalLabelStrKey);
 
 	public static bool KillEffectIdGetByUnlockItemId(int _1, out int _1)
 	{

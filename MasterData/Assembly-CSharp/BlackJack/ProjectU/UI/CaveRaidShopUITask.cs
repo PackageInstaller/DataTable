@@ -117,7 +117,7 @@ public class CaveRaidShopUITask : UITask
 		{
 			m_mainCtrl.PlayShow();
 		}
-		MountainCurrentNodeState mountainCurrentNodeState = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ATd();
+		MountainCurrentNodeState mountainCurrentNodeState = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Kyd();
 		m_mainCtrl.UpdateView(m_info, mountainCurrentNodeState.ShopBoughtIndexes);
 	}
 
@@ -150,7 +150,7 @@ public class CaveRaidShopUITask : UITask
 
 	private void OnItemClicked(ItemInfoWithWeight _1, int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024ATd().ShopBoughtIndexes.Contains(_1))
+		if (!GameStaticVar.gamePlayer._0024Kyd().ShopBoughtIndexes.Contains(_1))
 		{
 			CaveRaidBuyUITask.StartTask(_1, _1, OnBuySuccess);
 		}
@@ -158,7 +158,7 @@ public class CaveRaidShopUITask : UITask
 
 	private void OnBuySuccess()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.CaveRaid_RefreshItemList);
+		Singleton<EventManager>.Instance._0024vNb(EventID.CaveRaid_RefreshItemList);
 		StartUpdatePipeLine();
 	}
 }

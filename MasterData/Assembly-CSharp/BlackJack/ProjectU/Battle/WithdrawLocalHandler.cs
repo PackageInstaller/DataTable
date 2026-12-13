@@ -17,7 +17,7 @@ public class WithdrawLocalHandler : Singleton<WithdrawLocalHandler>
 			{
 				return 99;
 			}
-			return GameStaticVar.gamePlayer._0024Dvd();
+			return GameStaticVar.gamePlayer._0024NZd();
 		}
 	}
 
@@ -27,7 +27,7 @@ public class WithdrawLocalHandler : Singleton<WithdrawLocalHandler>
 		{
 			if (GameStaticVar.gamePlayer != null)
 			{
-				return "BlackJack_" + GameStaticVar.gamePlayer._0024PeD();
+				return "BlackJack_" + GameStaticVar.gamePlayer._0024ojD();
 			}
 			return "BlackJack_P1";
 		}
@@ -58,7 +58,7 @@ public class WithdrawLocalHandler : Singleton<WithdrawLocalHandler>
 
 	public bool CanWithdraw()
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_Regret, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_Regret, out var _))
 		{
 			return false;
 		}

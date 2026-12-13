@@ -13,7 +13,7 @@ public class NameDelegateParamInfo : DelegateConditionParamInfo
 		{
 			value = string.Empty;
 		}
-		return ConfigDataUtils._0024kGb(value);
+		return ConfigDataUtils._0024MGb(value);
 	}
 
 	public void Add(int _1, string _1)

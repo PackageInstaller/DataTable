@@ -10,7 +10,7 @@ public class GuideConditionBattleSceneStarted : GuideCondition
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			return Singleton<BattleManager>.Instance.mainBattle._0024eYC().ID == GetParam<int>(0);
+			return Singleton<BattleManager>.Instance.mainBattle._0024gdd().ID == GetParam<int>(0);
 		}
 		return false;
 	}

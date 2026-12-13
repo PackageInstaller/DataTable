@@ -14,6 +14,6 @@ public class WorldMapMazeRecordItemUIController : UIControllerBase
 	public void ShowView(int _1, int _1)
 	{
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
-		m_text.text = ConfigDataUtils._0024kGb(configDataWayPointEventInfo.DescStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(configDataWayPointEventInfo.DescStrKey);
 	}
 }

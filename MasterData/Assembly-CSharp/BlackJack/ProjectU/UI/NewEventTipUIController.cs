@@ -25,7 +25,7 @@ public class NewEventTipUIController : UIControllerBase
 		{
 			return;
 		}
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataWayPointEventInfo.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey);
 		m_panelStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
 		{
 			if (_1 != null)
@@ -43,7 +43,7 @@ public class NewEventTipUIController : UIControllerBase
 		{
 			return;
 		}
-		m_titleText2.text = ConfigDataUtils._0024kGb(configDataOperationInCamp.Title2StrKey);
+		m_titleText2.text = ConfigDataUtils._0024MGb(configDataOperationInCamp.Title2StrKey);
 		m_panelStateCtrl.SetToUIStateExtra("Show1", _1: false, _1: true, delegate
 		{
 			if (_1 != null)

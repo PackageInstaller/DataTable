@@ -16,61 +16,61 @@ public class ActorBufPassiveMoveByDirImm : ActorBufTriggerable, IActorBufWithDir
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024gq(), _0024Gq(), _0024hq());
 	}
 
-	public override bool _0024SgC()
+	public override bool _0024pKC()
 	{
 		return true;
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		List<BattleActorChar> list = _0024Iq();
 		if (list != null && list.Any())
 		{
-			BattleDir? battleDir = _0024mGC();
+			BattleDir? battleDir = _0024IlC();
 			if (battleDir.HasValue)
 			{
 				BattleActorChar owner = m_owner;
-				m_owner._0024bab();
-				BattlePassiveMoveHelper._0024QCb(((IBattleActorCompOwner)owner)._0024tNC(), battleDir.Value, list, _0024lHC(), _0024LHC(), _0024Hq(), m_srcSkill, null, null, _0024mHC());
-				m_owner._0024bab();
+				m_owner._0024Cab();
+				BattlePassiveMoveHelper._0024sCb(((IBattleActorCompOwner)owner)._0024qsC(), battleDir.Value, list, _0024HmC(), _0024imC(), _0024Hq(), m_srcSkill, null, null, _0024ImC());
+				m_owner._0024Cab();
 			}
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		if (_0024mGC().HasValue)
+		base._0024IkC(_1);
+		if (_0024IlC().HasValue)
 		{
-			_0024WFC();
+			_0024tkC();
 		}
 	}
 
-	public void _0024AgC(BattleDir _1)
+	public void _0024xkC(BattleDir _1)
 	{
 		_0024qI = _1;
-		_0024WFC();
+		_0024tkC();
 	}
 
 	protected int _0024gq()
@@ -88,12 +88,12 @@ public class ActorBufPassiveMoveByDirImm : ActorBufTriggerable, IActorBufWithDir
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected virtual PassiveMoveType _0024lHC()
+	protected virtual PassiveMoveType _0024HmC()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected virtual int _0024LHC()
+	protected virtual int _0024imC()
 	{
 		if (m_confInfo.FuncParams.Count < 5)
 		{
@@ -107,7 +107,7 @@ public class ActorBufPassiveMoveByDirImm : ActorBufTriggerable, IActorBufWithDir
 		return _0024iq(5);
 	}
 
-	public BattleDir? _0024mGC()
+	public BattleDir? _0024IlC()
 	{
 		if (_0024qI.HasValue)
 		{
@@ -130,15 +130,15 @@ public class ActorBufPassiveMoveByDirImm : ActorBufTriggerable, IActorBufWithDir
 		return m_confInfo.FuncParams.get_Item(_1);
 	}
 
-	protected virtual int? _0024mHC()
+	protected virtual int? _0024ImC()
 	{
 		return _0024iq(7);
 	}
 
 	private List<BattleActorChar> _0024Iq()
 	{
-		List<BattleActorChar> list = new List<BattleActorChar>(_0024nFC().Count);
-		foreach (BattleActorBase item2 in _0024nFC())
+		List<BattleActorChar> list = new List<BattleActorChar>(_0024JkC().Count);
+		foreach (BattleActorBase item2 in _0024JkC())
 		{
 			if (item2 is BattleActorChar item)
 			{

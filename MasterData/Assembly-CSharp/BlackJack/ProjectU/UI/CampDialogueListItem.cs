@@ -44,10 +44,10 @@ public class CampDialogueListItem : UIControllerBase
 
 	public void ShowDialogue(ConfigDataOperationInCamp _1)
 	{
-		string[] array = ConfigDataUtils._0024kGb(_1.Title2StrKey).Split('|');
+		string[] array = ConfigDataUtils._0024MGb(_1.Title2StrKey).Split('|');
 		if (array.Length <= 1)
 		{
-			m_txtTitle.text = ConfigDataUtils._0024kGb(_1.Title2StrKey);
+			m_txtTitle.text = ConfigDataUtils._0024MGb(_1.Title2StrKey);
 		}
 		else
 		{

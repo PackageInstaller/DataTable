@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiZhanJiChallengeLevelCharacterScoreInfo
 {
 	[CompilerGenerated]
-	private int _0024uTA;
+	private int _0024EUA;
 
 	[CompilerGenerated]
-	private int _0024UTA;
+	private int _0024fUA;
 
 	[CompilerGenerated]
-	private int _0024vTA;
+	private int _0024FUA;
 
 	public int CharacterId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uTA;
+			return _0024EUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uTA = value;
+			_0024EUA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TianDiZhanJiChallengeLevelCharacterScoreInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UTA;
+			return _0024fUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UTA = value;
+			_0024fUA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class TianDiZhanJiChallengeLevelCharacterScoreInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vTA;
+			return _0024FUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vTA = value;
+			_0024FUA = value;
 		}
 	}
 }

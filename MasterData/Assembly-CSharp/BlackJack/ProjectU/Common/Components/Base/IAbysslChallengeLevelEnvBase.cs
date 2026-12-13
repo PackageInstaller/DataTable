@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IAbysslChallengeLevelEnvBase
 {
-	DateTime _0024bbD();
+	DateTime _0024ZFD();
 
-	string _0024BbD();
+	string _0024agD();
 
-	void _0024nbD(string _1, params object[] _1);
+	void _0024LgD(string _1, params object[] _1);
 
-	void _0024NbD(string _1, params object[] _1);
+	void _0024mgD(string _1, params object[] _1);
 }

@@ -61,8 +61,8 @@ public class EnchantmentSuitableCharactersUIController : UIControllerBase
 		if (_1 != null && _1 != null)
 		{
 			m_iconUIcontroller.SetItemInfo(_1.ItemType, _1.ID, "", _1: false);
-			m_itemDescText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
-			m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			m_itemDescText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 			charSuitInfoList = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSuitableCharacters(_1.ID)?.SuitableCharacterList;
 			m_itemPool.Deactive();
 		}

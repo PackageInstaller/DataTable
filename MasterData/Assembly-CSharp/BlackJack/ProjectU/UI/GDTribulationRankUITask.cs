@@ -95,14 +95,14 @@ public class GDTribulationRankUITask(string _1) : UITask(_1)
 
 	protected override void UpdateDataCache()
 	{
-		string text = RankingListHelper._0024vkb(m_rankType, m_entryId);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(m_rankType, m_entryId);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 	}
 
 	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
 	{
 		int structParam = (_1 as UIIntentCustom).GetStructParam<int>(ParamKey_EntryId);
-		SendGetRankingInfoReq(m_rankType, structParam, GameStaticVar.gamePlayer._0024PeD(), _1);
+		SendGetRankingInfoReq(m_rankType, structParam, GameStaticVar.gamePlayer._0024ojD(), _1);
 	}
 
 	protected override void UpdateView()
@@ -133,8 +133,8 @@ public class GDTribulationRankUITask(string _1) : UITask(_1)
 	private void SendGetRankingInfoReq(RankingListType _1, int _1, string _1, Action<bool> _1)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(_1, _1);
-		rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(_1, _1);
+		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null)
 		{
 			ClearBattleRecord(_1, _1);
@@ -223,7 +223,7 @@ public class GDTribulationRankUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_viewType = 1;
-		SendGetRankingInfoReq(m_rankType, m_entryId, GameStaticVar.gamePlayer._0024PeD(), (bool flag) =>
+		SendGetRankingInfoReq(m_rankType, m_entryId, GameStaticVar.gamePlayer._0024ojD(), (bool flag) =>
 		{
 			if (flag)
 			{
@@ -244,7 +244,7 @@ public class GDTribulationRankUITask(string _1) : UITask(_1)
 	private void OnRankingListItemClick(int _1)
 	{
 		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankType, _1, m_entryId);
-		if (playerSummaryInfo != null && GameStaticVar.gamePlayer != null && playerSummaryInfo != null && !(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024PeD()))
+		if (playerSummaryInfo != null && GameStaticVar.gamePlayer != null && playerSummaryInfo != null && !(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(playerSummaryInfo, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)

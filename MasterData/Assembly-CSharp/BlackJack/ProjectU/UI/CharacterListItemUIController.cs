@@ -200,13 +200,13 @@ public sealed class CharacterListItemUIController : UIControllerBase
 		SetSelect(_1: false);
 		m_lvText.text = "";
 		int num = 0;
-		BagItem bagItem = obj.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
+		BagItem bagItem = obj.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
 		if (bagItem != null)
 		{
 			num = bagItem.m_count;
 		}
 		int composeCount = m_showInfo.m_growInfo.ComposeCount;
-		m_nameText.text = ConfigDataUtils._0024kGb(m_showInfo.m_confInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_showInfo.m_confInfo.NameStrKey);
 		m_godWeapon.SetActiveSafely(_1: false);
 		m_alreadyHave.SetActiveSafely(_1: false);
 		m_collectIcon.SetActiveSafely(_1: false);
@@ -214,7 +214,7 @@ public sealed class CharacterListItemUIController : UIControllerBase
 		if (m_type == CharacterListItemType.CharacterList)
 		{
 			UpdateRedPoint();
-			m_collectIcon.SetActiveSafely(GameStaticVar.gamePlayer._0024WhD().Contains(m_showInfo.m_confInfo.ID));
+			m_collectIcon.SetActiveSafely(GameStaticVar.gamePlayer._0024MMD().Contains(m_showInfo.m_confInfo.ID));
 		}
 		else
 		{
@@ -229,12 +229,12 @@ public sealed class CharacterListItemUIController : UIControllerBase
 		}
 		if (m_type == CharacterListItemType.Cfg)
 		{
-			StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_showInfo.m_confInfo.ID) as StaticActor;
-			UIUtility.SetGameObjectChildrenActive(m_starGroup, staticActor?._0024FbC() ?? m_showInfo.m_confInfo.InitStar);
+			StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_showInfo.m_confInfo.ID) as StaticActor;
+			UIUtility.SetGameObjectChildrenActive(m_starGroup, staticActor?._0024BFC() ?? m_showInfo.m_confInfo.InitStar);
 			m_alreadyHave.SetActiveSafely(staticActor != null);
-			int num2 = staticActor?._0024ReC() ?? 0;
+			int num2 = staticActor?._0024NIC() ?? 0;
 			m_heroIcon.sprite = AssetUtility.GetSprite(m_showInfo.m_confInfo.GetCharacterHeadIconPath(num2));
-			rarity = staticActor?._0024IbC() ?? rarity;
+			rarity = staticActor?._0024EFC() ?? rarity;
 			SetQuality(rarity, CharacterUtil.IsURLCollectionChr(m_showInfo.m_confInfo.ID));
 			UIUtility.SetCharacterRareBg(m_qualityImage, rarity, m_showInfo.m_confInfo.ID);
 			m_stateController.SetToUIStateExtra("Normal");
@@ -245,13 +245,13 @@ public sealed class CharacterListItemUIController : UIControllerBase
 		}
 		if (m_showInfo.m_info != null)
 		{
-			m_lvText.text = m_showInfo.m_info._0024fbC().ToString();
-			m_heroIcon.sprite = AssetUtility.GetSprite(m_showInfo.m_confInfo.GetCharacterHeadIconPath(m_showInfo.m_info._0024ReC()));
+			m_lvText.text = m_showInfo.m_info._0024bFC().ToString();
+			m_heroIcon.sprite = AssetUtility.GetSprite(m_showInfo.m_confInfo.GetCharacterHeadIconPath(m_showInfo.m_info._0024NIC()));
 			SetHeroImage(false, false);
-			UIUtility.SetGameObjectChildrenActive(m_starGroup, m_showInfo.m_info._0024FbC());
+			UIUtility.SetGameObjectChildrenActive(m_starGroup, m_showInfo.m_info._0024BFC());
 			m_stateController.SetToUIStateExtra("Normal");
-			rarity = m_showInfo.m_info._0024IbC();
-			UIUtility.SetCharacterRareBg(m_qualityImage, rarity, m_showInfo.m_info._0024QeC());
+			rarity = m_showInfo.m_info._0024EFC();
+			UIUtility.SetCharacterRareBg(m_qualityImage, rarity, m_showInfo.m_info._0024MIC());
 			SetQuality(rarity, CharacterUtil.IsURLCollectionChr(m_showInfo.m_confInfo.ID));
 			m_llrFrameImage.SetActiveSafely(_1: true);
 			UpdateGodWeapon();
@@ -324,9 +324,9 @@ public sealed class CharacterListItemUIController : UIControllerBase
 
 	private void UpdateReinforceInfo()
 	{
-		if (m_showInfo.m_info != null && m_showInfo.m_info._0024hCC())
+		if (m_showInfo.m_info != null && m_showInfo.m_info._0024ChC())
 		{
-			bool flag = m_showInfo.m_info._0024ICC().Any();
+			bool flag = m_showInfo.m_info._0024ehC().Any();
 			m_reinforceState.SetToUIStateExtra(flag ? "Light" : "Gray");
 		}
 	}
@@ -343,8 +343,8 @@ public sealed class CharacterListItemUIController : UIControllerBase
 		ActorSign actorSign = m_showInfo.m_confInfo.ActorSign;
 		bool has3cSkill = false;
 		List<int> list = new List<int>();
-		list.AddRange(m_showInfo.m_info._0024vCC());
-		list.AddRange(m_showInfo.m_info._0024rCC());
+		list.AddRange(m_showInfo.m_info._0024QhC());
+		list.AddRange(m_showInfo.m_info._0024MhC());
 		list.ForEach((int num) =>
 		{
 			if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(num))
@@ -360,13 +360,13 @@ public sealed class CharacterListItemUIController : UIControllerBase
 	{
 		if (m_redPointComponent != null)
 		{
-			m_redPointComponent._0024Dpb(0, m_showInfo.m_confInfo.ID);
-			m_redPointComponent._0024cpb();
+			m_redPointComponent._0024hpb(0, m_showInfo.m_confInfo.ID);
+			m_redPointComponent._0024Fpb();
 		}
 		if (m_yellowPointComponent != null)
 		{
-			m_yellowPointComponent._0024Dpb(0, m_showInfo.m_confInfo.ID);
-			m_yellowPointComponent._0024cpb();
+			m_yellowPointComponent._0024hpb(0, m_showInfo.m_confInfo.ID);
+			m_yellowPointComponent._0024Fpb();
 		}
 	}
 

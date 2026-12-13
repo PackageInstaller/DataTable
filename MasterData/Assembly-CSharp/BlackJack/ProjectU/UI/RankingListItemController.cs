@@ -127,7 +127,7 @@ public class RankingListItemController : ScrollItemBaseUIController
 		}
 		ShowCGTween();
 		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024VdD().ToString();
+		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
 		NameTextState.SetToUIStateExtra("Self");
 		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
 		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
@@ -174,7 +174,7 @@ public class RankingListItemController : ScrollItemBaseUIController
 		}
 		ShowCGTween();
 		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024VdD().ToString();
+		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
 		NameTextState.SetToUIStateExtra("Self");
 		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
 		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
@@ -254,16 +254,16 @@ public class RankingListItemController : ScrollItemBaseUIController
 		{
 			text2 = "CombatEffectiveness";
 			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(_1.ChampionCharId);
-			empty = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FalseData);
-			StrongCharNameText.text = ((configDataCharacterInfo2 != null) ? ConfigDataUtils._0024kGb(configDataCharacterInfo2.NameStrKey) : empty);
+			empty = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData);
+			StrongCharNameText.text = ((configDataCharacterInfo2 != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo2.NameStrKey) : empty);
 			break;
 		}
 		case RankingListType.RankingListType_SingleChar:
 		{
 			text2 = "CombatEffectiveness";
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_curRankCharId);
-			empty = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FalseData);
-			StrongCharNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey) : empty);
+			empty = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData);
+			StrongCharNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : empty);
 			break;
 		}
 		default:

@@ -74,16 +74,16 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 
 	private void RegisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024oNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024RNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
 	private void UnregisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024QNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024uNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
 	private void OnTeamActive(BattleTeamBase _1, bool _1, Action _1)
@@ -107,7 +107,7 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 	private void OnActorFocus(BattleActorInfo _1)
 	{
 		BattleActorChar battleActorChar = _1?.BattleActor;
-		m_selectedActorId = ((battleActorChar != null && battleActorChar._0024KbC() == BattleStaticVar.hostTeam) ? battleActorChar._0024EbC() : 0);
+		m_selectedActorId = ((battleActorChar != null && battleActorChar._0024GFC() == BattleStaticVar.hostTeam) ? battleActorChar._0024AFC() : 0);
 		Refresh();
 	}
 
@@ -119,22 +119,22 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 		{
 			return;
 		}
-		List<LingMaiDamageRateInfo> list = mainBattle._0024luC();
+		List<LingMaiDamageRateInfo> list = mainBattle._0024nYC();
 		BattleActorChar battleActorChar = BattleActorInfoManager.Instance.GetActor(m_selectedActorId)?.BattleActor;
 		BattleActorChar displayActor = GetDisplayActor(battleActorChar);
 		int num = -1;
-		if (battleActorChar != null && !battleActorChar._0024LbC())
+		if (battleActorChar != null && !battleActorChar._0024HFC())
 		{
 			for (int num2 = list.Count - 1; num2 >= 0; num2--)
 			{
-				if (list.get_Item(num2).m_charId == displayActor._0024QeC())
+				if (list.get_Item(num2).m_charId == displayActor._0024MIC())
 				{
 					num = num2;
 					break;
 				}
 			}
 		}
-		else if (battleActorChar != null && battleActorChar._0024QEC() && list.Count > 0 && list.get_Item(list.Count - 1).m_charId == displayActor._0024QeC())
+		else if (battleActorChar != null && battleActorChar._0024MjC() && list.Count > 0 && list.get_Item(list.Count - 1).m_charId == displayActor._0024MIC())
 		{
 			num = list.Count - 1;
 		}
@@ -145,10 +145,10 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 			GetActorItem(num3).UpdateView(lingMaiDamageRateInfo.m_charId, num3 + 1, i == num, lingMaiDamageRateInfo);
 			num3++;
 		}
-		if (battleActorChar != null && battleActorChar._0024LbC() && num < 0)
+		if (battleActorChar != null && battleActorChar._0024HFC() && num < 0)
 		{
 			UpdateSelectRateInfo(battleActorChar, mainBattle);
-			GetActorItem(num3).UpdateView(displayActor._0024QeC(), num3 + 1, _1: true, m_selectRateInfo);
+			GetActorItem(num3).UpdateView(displayActor._0024MIC(), num3 + 1, _1: true, m_selectRateInfo);
 			num3++;
 		}
 		int num4 = Math.Max(num3, GetFormationActorCount(hostTeam));
@@ -193,9 +193,9 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 			return m_formationActorCount;
 		}
 		m_formationActorCount = 0;
-		foreach (BattleActorBase item in _1._0024MHA())
+		foreach (BattleActorBase item in _1._0024JHA())
 		{
-			if (item is BattleActorChar battleActorChar && battleActorChar._0024ebC() == BattleActorType.Player && battleActorChar._0024DbC() == BattleActorSourceType.Formation && !battleActorChar._0024QbC())
+			if (item is BattleActorChar battleActorChar && battleActorChar._0024aFC() == BattleActorType.Player && battleActorChar._0024ZfC() == BattleActorSourceType.Formation && !battleActorChar._0024MFC())
 			{
 				m_formationActorCount++;
 			}
@@ -205,9 +205,9 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 
 	private BattleActorChar GetActor(BattleTeamBase _1, int _1)
 	{
-		foreach (BattleActorBase item in _1._0024MHA())
+		foreach (BattleActorBase item in _1._0024JHA())
 		{
-			if (item is BattleActorChar battleActorChar && battleActorChar._0024ebC() == BattleActorType.Player && battleActorChar._0024DbC() == BattleActorSourceType.Formation && battleActorChar._0024QeC() == _1)
+			if (item is BattleActorChar battleActorChar && battleActorChar._0024aFC() == BattleActorType.Player && battleActorChar._0024ZfC() == BattleActorSourceType.Formation && battleActorChar._0024MIC() == _1)
 			{
 				return battleActorChar;
 			}
@@ -233,9 +233,9 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 		{
 			m_selectRateInfo = new LingMaiDamageRateInfo(0, 0, 0);
 		}
-		m_selectRateInfo.m_charId = GetDisplayActor(_1)._0024QeC();
-		m_selectRateInfo.m_baseRate = _1._0024IuC(_1);
-		m_selectRateInfo.m_finalRate = _1._0024juC(_1);
+		m_selectRateInfo.m_charId = GetDisplayActor(_1)._0024MIC();
+		m_selectRateInfo.m_baseRate = _1._0024KYC(_1);
+		m_selectRateInfo.m_finalRate = _1._0024lYC(_1);
 	}
 
 	private BattleActorChar GetDisplayActor(BattleActorChar _1)

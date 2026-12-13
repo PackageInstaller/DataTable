@@ -49,7 +49,7 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 		m_buildingType = _1;
 		m_bindObj = _1;
 		MainUITask = _1;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
 		RectTransform rectTransform = gameObject.transform.parent.transform as RectTransform;
 		m_halfWidth = rectTransform.rect.width / 2f - (gameObject.transform as RectTransform).rect.width / 2f;
 		m_halfHeight = rectTransform.rect.height / 2f - (gameObject.transform as RectTransform).rect.height * 0.4f;
@@ -70,7 +70,7 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_isMatchCondition = HomeUtility.CanFirstUpgrade(m_homeBuilding);
-		string text = ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault);
+		string text = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault);
 		m_imageIcon.sprite = AssetUtility.GetSprite(text);
 		UpdateStatus(MainUITask.HomeSceneController.CampCamera);
 	}
@@ -199,6 +199,6 @@ public class HomeBuildingUpgradeItemUIController : UIControllerBase
 
 	private void OnBubbleClick()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
 	}
 }

@@ -12,7 +12,7 @@ public static class WishJewelryUIUtil
 	public static bool IsFuncOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SelectWishJewelry, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SelectWishJewelry, out var _))
 		{
 			if (_1)
 			{
@@ -24,8 +24,8 @@ public static class WishJewelryUIUtil
 		{
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SelectWishJewelry);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SelectWishJewelry);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -38,7 +38,7 @@ public static class WishJewelryUIUtil
 
 	public static WishJewelryPoolInfo GetPoolInfo(int _1)
 	{
-		WishJewelryPoolInfo wishJewelryPoolInfo = GameStaticVar.gamePlayer._0024DXD(_1);
+		WishJewelryPoolInfo wishJewelryPoolInfo = GameStaticVar.gamePlayer._0024Bde(_1);
 		if (wishJewelryPoolInfo == null)
 		{
 			return new WishJewelryPoolInfo(_1);
@@ -69,12 +69,12 @@ public static class WishJewelryUIUtil
 		{
 			return null;
 		}
-		return GameStaticVar.gamePlayer._0024ETD(_1, ActivtyOpenLimitFlag.InOperation) as ILBSelectWishJewelryOperationalActivityBase;
+		return GameStaticVar.gamePlayer._0024wYD(_1, ActivtyOpenLimitFlag.InOperation) as ILBSelectWishJewelryOperationalActivityBase;
 	}
 
 	public static bool HasGiftItems(int _1)
 	{
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024cXD(_1);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(_1);
 		if (configDataWishJewelryOperationalInfo != null && configDataWishJewelryOperationalInfo.GiftItems != null)
 		{
 			return configDataWishJewelryOperationalInfo.GiftItems.Count > 0;
@@ -87,7 +87,7 @@ public static class WishJewelryUIUtil
 		ILBSelectWishJewelryOperationalActivityBase activity = GetActivity(_1);
 		if (activity != null && HasGiftItems(_1))
 		{
-			return !activity._0024WCe();
+			return !activity._0024Ije();
 		}
 		return false;
 	}
@@ -99,7 +99,7 @@ public static class WishJewelryUIUtil
 			return false;
 		}
 		GetPoolInfo(_1);
-		if (!GameStaticVar.gamePlayer._0024CXD(_1, _1))
+		if (!GameStaticVar.gamePlayer._0024Ade(_1, _1))
 		{
 			return false;
 		}
@@ -108,7 +108,7 @@ public static class WishJewelryUIUtil
 			return false;
 		}
 		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1, out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1, out _2);
 		if (_2 == null)
 		{
 			_2 = new List<int>();
@@ -118,10 +118,10 @@ public static class WishJewelryUIUtil
 
 	public static void AddPoolIdRead(int _1, int _1)
 	{
-		if (IsFuncOpen() && GameStaticVar.gamePlayer._0024CXD(_1, _1))
+		if (IsFuncOpen() && GameStaticVar.gamePlayer._0024Ade(_1, _1))
 		{
 			List<int> _2 = null;
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1, out _2);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1, out _2);
 			if (_2 == null)
 			{
 				_2 = new List<int>();
@@ -129,8 +129,8 @@ public static class WishJewelryUIUtil
 			if (!_2.Contains(_1))
 			{
 				_2.Add(_1);
-				GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1);
-				GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1, _2);
+				GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1);
+				GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_SelectWishJewelry, _1, _2);
 			}
 		}
 	}
@@ -163,12 +163,12 @@ public static class WishJewelryUIUtil
 	public static int GetExtraDrawRemainTime(int _1)
 	{
 		ILBSelectWishJewelryOperationalActivityBase activity = GetActivity(_1);
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024cXD(_1);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(_1);
 		if (activity == null || configDataWishJewelryOperationalInfo == null)
 		{
 			return 0;
 		}
-		return configDataWishJewelryOperationalInfo.ExtSelectTimeMax - activity._0024VCe();
+		return configDataWishJewelryOperationalInfo.ExtSelectTimeMax - activity._0024Hje();
 	}
 
 	public static List<ItemInfo> GetSelectNeedConsumeItems(int _1, int _1, bool _1, out int _1, out int _1)
@@ -188,7 +188,7 @@ public static class WishJewelryUIUtil
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(singleConsumeItem.ItemId);
 			if (configDataItemInfo != null && singleConsumeItem.Count > 0)
 			{
-				int num2 = (int)((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType));
+				int num2 = (int)((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType));
 				num = ((num != -1) ? Math.Min(num, num2 / singleConsumeItem.Count) : (num2 / singleConsumeItem.Count));
 			}
 		}
@@ -222,8 +222,8 @@ public static class WishJewelryUIUtil
 		int num4 = num3 - num;
 		if (num4 > 0)
 		{
-			ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024cXD(activity._0024dCe());
-			int val = configDataWishJewelryOperationalInfo.ExtSelectTimeMax - activity._0024VCe();
+			ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(activity._0024pIe());
+			int val = configDataWishJewelryOperationalInfo.ExtSelectTimeMax - activity._0024Hje();
 			num4 = Math.Min(num4, val);
 			if (num4 > 0)
 			{
@@ -232,7 +232,7 @@ public static class WishJewelryUIUtil
 					ConfigDataItemInfo configDataItemInfo3 = ConfigDataLoader.Instance.GetConfigDataItemInfo(singleExtConsumeItem.ItemId);
 					if (configDataItemInfo3 != null && singleExtConsumeItem.Count > 0)
 					{
-						int num5 = (int)((configDataItemInfo3.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)configDataItemInfo3.ID) : GameStaticVar.gamePlayer._0024MOd(configDataItemInfo3.ID, configDataItemInfo3.ItemType));
+						int num5 = (int)((configDataItemInfo3.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo3.ID) : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo3.ID, configDataItemInfo3.ItemType));
 						num4 = Math.Min(num4, num5 / singleExtConsumeItem.Count);
 					}
 				}

@@ -61,11 +61,11 @@ public class BattleResultFriendInfoUIController : UIControllerBase
 		m_levelText.text = _1.friendAidRewardInfo.CharLevel.ToString();
 		if (_1.friendAidRewardInfo.IsFriend)
 		{
-			m_reputationText.text = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FriendAssistanceFriendReward).ToString();
+			m_reputationText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FriendAssistanceFriendReward).ToString();
 		}
 		else
 		{
-			m_reputationText.text = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FriendAssistanceStrangerReward).ToString();
+			m_reputationText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FriendAssistanceStrangerReward).ToString();
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 		m_switchStateCtrl.SetToUIStateExtra(_1.friendAidRewardInfo.IsFriend ? "Friend" : "NotFriend");

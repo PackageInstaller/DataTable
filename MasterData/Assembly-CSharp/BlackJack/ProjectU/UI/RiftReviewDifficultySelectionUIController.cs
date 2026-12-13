@@ -63,10 +63,10 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_toggleGroup._0024qSb(m_challengeButton);
-		m_toggleGroup._0024qSb(m_hardButton);
-		m_hardButton._0024SSb(RiftChapterDifficult.RiftChapterDifficult_Hard);
-		m_challengeButton._0024SSb(RiftChapterDifficult.RiftChapterDifficult_Difficult);
+		m_toggleGroup._0024USb(m_challengeButton);
+		m_toggleGroup._0024USb(m_hardButton);
+		m_hardButton._0024xSb(RiftChapterDifficult.RiftChapterDifficult_Hard);
+		m_challengeButton._0024xSb(RiftChapterDifficult.RiftChapterDifficult_Difficult);
 		m_toggleGroup.actionOnSelectionChanged = OnSelectionChanged;
 		m_levelText.AddRange(new Text[2] { m_hardLevelText, m_challengeLevelText });
 		m_awardGroup.AddRange(new Transform[2] { m_hardAwardImageGroup, m_challengeAwardImageGroup });
@@ -93,10 +93,10 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 		switch (m_selectedDifficulty)
 		{
 		case RiftChapterDifficult.RiftChapterDifficult_Hard:
-			m_toggleGroup._0024OSb(m_hardButton, _1: true);
+			m_toggleGroup._0024tSb(m_hardButton, _1: true);
 			break;
 		case RiftChapterDifficult.RiftChapterDifficult_Difficult:
-			m_toggleGroup._0024OSb(m_challengeButton, _1: true);
+			m_toggleGroup._0024tSb(m_challengeButton, _1: true);
 			break;
 		}
 		switch (m_currDifficulty)
@@ -160,6 +160,6 @@ public class RiftReviewDifficultySelectionUIController : UIControllerBase
 
 	private void OnSelectionChanged(ToggleStateBtnUIController _1)
 	{
-		m_selectedDifficulty = (RiftChapterDifficult)_1._0024tSb();
+		m_selectedDifficulty = (RiftChapterDifficult)_1._0024XSb();
 	}
 }

@@ -45,7 +45,7 @@ public class ULRCollectCharActor : ULRCollectActorBase
 	public override void PointClick()
 	{
 		PlayClickAnimation();
-		Singleton<EventManager>.Instance._0024SNb(EventID.ULR_Type_Click, m_slotSetting.m_type, m_cardInfo.ID);
+		Singleton<EventManager>.Instance._0024wNb(EventID.ULR_Type_Click, m_slotSetting.m_type, m_cardInfo.ID);
 		AudioPlayUtility.PlayUISound("UI_Collection_ButtonClick_KaPian");
 	}
 }

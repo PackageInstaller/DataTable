@@ -10,7 +10,7 @@ public static class XYSTeamDetailHelper
 {
 	public static IEnumerable<KeyValuePair<int, int>> ClimbTowerAllTreasures(int _1)
 	{
-		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024OID(_1).GetGameTreasureCards();
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024EoD(_1).GetGameTreasureCards();
 	}
 
 	public static int GetHeroPropertyValueFromTreasure(int _1, int _1, PropertiesId _1)

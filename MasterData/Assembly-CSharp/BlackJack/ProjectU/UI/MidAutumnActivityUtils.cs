@@ -19,7 +19,7 @@ public static class MidAutumnActivityUtils
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(GetActivityId());
-		if (activityInfo == null || !activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -88,7 +88,7 @@ public static class MidAutumnActivityUtils
 		{
 			return false;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024ECe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
 		WindowJumpIntent windowJumpIntent = new WindowJumpIntent();
 		windowJumpIntent.PushParam("activity");
 		if (configDataOperationalActivityInfo.OperationalActivityParms.Count > 0)
@@ -116,26 +116,26 @@ public static class MidAutumnActivityUtils
 	public static bool UpdateRedPoint(MidAutumnActivityVersion _1)
 	{
 		bool flag = IsActivityOpen(_1: false);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMECOPY, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMEDICE, (flag && IsGameDiceShowRedPoint()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMECOPY, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMEDICE, (flag && IsGameDiceShowRedPoint()) ? 1 : 0);
 		if (_1 == MidAutumnActivityVersion.OB19)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, 0);
 		}
 		if (_1 == MidAutumnActivityVersion.OB19)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, (flag && IsGiftPacksShowRedPoint()) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, (flag && IsGiftPacksShowRedPoint()) ? 1 : 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, 0);
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_WEBACTIVITY, (flag && IsWebActivityShowRedPoint(_1)) ? 1 : 0);
-		return Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN) > 0;
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_WEBACTIVITY, (flag && IsWebActivityShowRedPoint(_1)) ? 1 : 0);
+		return Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN) > 0;
 	}
 
 	public static bool IsUnrealSeaShowRedPoint()
@@ -159,8 +159,8 @@ public static class MidAutumnActivityUtils
 
 	public static bool IsGiftPacksShowRedPoint()
 	{
-		string text = Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP);
-		return Singleton<RedPointSystem>.Instance._0024mpb(text) > 0;
+		string text = Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP);
+		return Singleton<RedPointSystem>.Instance._0024Ppb(text) > 0;
 	}
 
 	public static bool IsWebActivityShowRedPoint(MidAutumnActivityVersion _1)
@@ -197,7 +197,7 @@ public static class MidAutumnActivityUtils
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.BookTitle1StrKey);
+			return ConfigDataUtils._0024MGb(_1.BookTitle1StrKey);
 		}
 		return string.Empty;
 	}
@@ -206,7 +206,7 @@ public static class MidAutumnActivityUtils
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.BookTitle2StrKey);
+			return ConfigDataUtils._0024MGb(_1.BookTitle2StrKey);
 		}
 		return string.Empty;
 	}

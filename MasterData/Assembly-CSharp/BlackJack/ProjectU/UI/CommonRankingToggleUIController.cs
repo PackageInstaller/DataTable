@@ -81,7 +81,7 @@ public class CommonRankingToggleUIController : UIControllerBase
 		m_param = _1;
 		ShowOrHideSubToggle(_1: false);
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024kGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
 		if (m_type == RankingListType.RankingListType_BuddhaChallengeScore)
 		{
 			ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(_1);
@@ -89,7 +89,7 @@ public class CommonRankingToggleUIController : UIControllerBase
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_Buddha);
 			if (configDataBuddhaCityInfo != null && configDataBuddhaCityInfo.Type == BuddhaType.BuddhaType_Activity && activityInfo != null)
 			{
-				text = ConfigDataUtils._0024kGb(activityInfo._0024ECe().TitleStrKey);
+				text = ConfigDataUtils._0024MGb(activityInfo._0024QIe().TitleStrKey);
 			}
 		}
 		else if (m_type == RankingListType.RankingListType_CliqueChallengeEnergyAct)

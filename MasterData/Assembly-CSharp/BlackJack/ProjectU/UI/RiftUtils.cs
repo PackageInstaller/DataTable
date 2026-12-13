@@ -106,7 +106,7 @@ public class RiftUtils
 		foreach (int item in _1)
 		{
 			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(item);
-			if (configDataBattleAchievementInfo != null && !configDataBattleAchievementInfo.IsHide && GameStaticVar.gamePlayer._0024ufd(item))
+			if (configDataBattleAchievementInfo != null && !configDataBattleAchievementInfo.IsHide && GameStaticVar.gamePlayer._0024wJd(item))
 			{
 				num++;
 			}
@@ -123,7 +123,7 @@ public class RiftUtils
 		int num = 0;
 		foreach (int item in _1)
 		{
-			if (GameStaticVar.gamePlayer._0024Wfd(item))
+			if (GameStaticVar.gamePlayer._0024YJd(item))
 			{
 				num++;
 			}
@@ -140,7 +140,7 @@ public class RiftUtils
 		{
 			return true;
 		}
-		bool result = projectUPlayerContext.GamePlayer._0024VrD(_1, out _1);
+		bool result = projectUPlayerContext.GamePlayer._0024nWD(_1, out _1);
 		if (configDataRiftSectionInfo.SectionContentType == RiftSectionContentType.RiftSectionContentType_Dialog)
 		{
 			return result;
@@ -161,7 +161,7 @@ public class RiftUtils
 		{
 			return true;
 		}
-		bool result = projectUPlayerContext.GamePlayer._0024VrD(_1, out _1);
+		bool result = projectUPlayerContext.GamePlayer._0024nWD(_1, out _1);
 		if (configDataRiftSectionInfo.SectionContentType == RiftSectionContentType.RiftSectionContentType_Dialog)
 		{
 			return result;
@@ -187,7 +187,7 @@ public class RiftUtils
 				collection.CollectFromTaskAfterReceive(task);
 				SweepResultUITask.StartTaskRift(_1, collection, _1, delegate
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					if (_1 != null)
 					{
 						_1();
@@ -206,9 +206,9 @@ public class RiftUtils
 	{
 		return _1 switch
 		{
-			RiftChapterDifficult.RiftChapterDifficult_Normal => ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftTip1), 
-			RiftChapterDifficult.RiftChapterDifficult_Hard => ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftTip2), 
-			_ => ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftTip3), 
+			RiftChapterDifficult.RiftChapterDifficult_Normal => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftTip1), 
+			RiftChapterDifficult.RiftChapterDifficult_Hard => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftTip2), 
+			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftTip3), 
 		};
 	}
 
@@ -225,8 +225,8 @@ public class RiftUtils
 		}
 		if (configDataRiftChapterInfo != null && configDataRiftChapterInfo.RiftBookInfo != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024pUd(GameFunctionType.GameFunctionType_Rift, -1);
-			projectUPlayerContext.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_Rift, -1, _1);
+			projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_Rift, -1);
+			projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_Rift, -1, _1);
 		}
 	}
 
@@ -236,7 +236,7 @@ public class RiftUtils
 		{
 			return null;
 		}
-		if (projectUPlayerContext.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_Rift, -1, out var ))
+		if (projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_Rift, -1, out var ))
 		{
 			foreach (KeyValuePair<int, ConfigDataRiftChapterInfo> item in ConfigDataLoader.Instance.GetAllConfigDataRiftChapterInfo())
 			{
@@ -271,7 +271,7 @@ public class RiftUtils
 		}
 		int _2 = 0;
 		int _3 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_Rift, -1, out _3);
+		bool flag = projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_Rift, -1, out _3);
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = null;
 		if (flag)
 		{
@@ -313,8 +313,8 @@ public class RiftUtils
 		{
 			for (int num = configDataRiftBookInfo.Chapters.Count - 1; num >= 0; num--)
 			{
-				bool flag2 = projectUPlayerContext.GamePlayer._0024yrD(configDataRiftBookInfo.Chapters.get_Item(num), out _2);
-				bool flag3 = projectUPlayerContext.GamePlayer._0024YrD(configDataRiftBookInfo.Chapters.get_Item(num));
+				bool flag2 = projectUPlayerContext.GamePlayer._0024PWD(configDataRiftBookInfo.Chapters.get_Item(num), out _2);
+				bool flag3 = projectUPlayerContext.GamePlayer._0024qWD(configDataRiftBookInfo.Chapters.get_Item(num));
 				if (flag2 && !flag3)
 				{
 					return ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(configDataRiftBookInfo.Chapters.get_Item(num));
@@ -322,8 +322,8 @@ public class RiftUtils
 			}
 			for (int num2 = configDataRiftBookInfo.HardChapters.Count - 1; num2 >= 0; num2--)
 			{
-				bool flag4 = projectUPlayerContext.GamePlayer._0024yrD(configDataRiftBookInfo.HardChapters.get_Item(num2), out _2);
-				bool flag5 = projectUPlayerContext.GamePlayer._0024YrD(configDataRiftBookInfo.HardChapters.get_Item(num2));
+				bool flag4 = projectUPlayerContext.GamePlayer._0024PWD(configDataRiftBookInfo.HardChapters.get_Item(num2), out _2);
+				bool flag5 = projectUPlayerContext.GamePlayer._0024qWD(configDataRiftBookInfo.HardChapters.get_Item(num2));
 				if (flag4 && !flag5)
 				{
 					return ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(configDataRiftBookInfo.HardChapters.get_Item(num2));
@@ -337,7 +337,7 @@ public class RiftUtils
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_Rift, _1);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Rift, _1);
 		}
 	}
 
@@ -349,12 +349,12 @@ public class RiftUtils
 		{
 			return false;
 		}
-		if (projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_Rift, _1))
+		if (projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Rift, _1))
 		{
 			return false;
 		}
 		int _2 = 0;
-		if (configDataRiftBookInfo.Chapters.Count < 1 || !projectUPlayerContext.GamePlayer._0024yrD(configDataRiftBookInfo.Chapters.get_Item(0), out _2))
+		if (configDataRiftBookInfo.Chapters.Count < 1 || !projectUPlayerContext.GamePlayer._0024PWD(configDataRiftBookInfo.Chapters.get_Item(0), out _2))
 		{
 			return false;
 		}

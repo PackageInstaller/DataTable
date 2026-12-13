@@ -168,7 +168,7 @@ public sealed class ConfigDataTaiWuXiShuaiMasterNodeInfo : IMessage<ConfigDataTa
 		}
 	}
 
-	public string MasterName => ConfigDataUtils._0024kGb(MasterStrKey);
+	public string MasterName => ConfigDataUtils._0024MGb(MasterStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiMasterNodeInfo()

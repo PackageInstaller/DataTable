@@ -225,6 +225,13 @@ internal sealed class NetSocket
 		_1.SendBufferSize = 1048576;
 		try
 		{
+			_1.IOControl(-1744830452, new byte[1], null);
+		}
+		catch
+		{
+		}
+		try
+		{
 			_1.ExclusiveAddressUse = !_1;
 			_1.SetSocketOption(SocketOptionLevel.Socket, SocketOptionName.ReuseAddress, _1);
 		}

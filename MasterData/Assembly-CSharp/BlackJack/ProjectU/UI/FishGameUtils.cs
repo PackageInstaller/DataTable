@@ -24,7 +24,7 @@ public static class FishGameUtils
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			return projectUPlayerContext.GamePlayer._0024KOD();
+			return projectUPlayerContext.GamePlayer._0024AuD();
 		}
 		return 0;
 	}
@@ -68,27 +68,27 @@ public static class FishGameUtils
 		bool flag = IsActivityAchievementShowRedPoint();
 		if (!FestivalUtility.CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_Fish, _1: false))
 		{
-			Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_FishGame);
+			Singleton<RedPointSystem>.Instance._0024Vpb(RedPointSystem.E_UIList.E_MAIN_FishGame);
 			return;
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_FishGame_ACH, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_FishGame_ACH, flag ? 1 : 0);
 		ConfigDataFishGameInfo configDataFishGameInfo = ConfigDataLoader.Instance.GetConfigDataFishGameInfo(GetCurrentGameId());
 		for (int i = 0; i < configDataFishGameInfo.InitGroupInfoId.Count; i++)
 		{
 			int num = configDataFishGameInfo.InitGroupInfoId.get_Item(i);
-			bool flag2 = GameStaticVar.gamePlayer._0024SRd(num);
+			bool flag2 = GameStaticVar.gamePlayer._0024Wwd(num);
 			int  = 0;
-			bool flag3 = GameStaticVar.gamePlayer._0024kOD(num, 0, EnumerableEmptyRefs.EmptyListInts, out );
+			bool flag3 = GameStaticVar.gamePlayer._0024auD(num, 0, EnumerableEmptyRefs.EmptyListInts, out );
 			bool flag4 = LocalUserConfig.Instance.Data.FishLevelIds != null && !LocalUserConfig.Instance.Data.FishLevelIds.Contains(num);
 			if (!flag2 & flag3 & flag4)
 			{
-				string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_FishGame_LEVEL_ID), num);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, 1);
+				string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_FishGame_LEVEL_ID), num);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
 			}
 			else
 			{
-				string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_FishGame_LEVEL_ID), num);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text2, 0);
+				string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_FishGame_LEVEL_ID), num);
+				Singleton<RedPointSystem>.Instance._0024ppb(text2, 0);
 			}
 		}
 	}
@@ -103,8 +103,8 @@ public static class FishGameUtils
 		}
 		foreach (int task in configDataFishGameInfo.TaskList)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(task);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024FBe() != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(task);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024RHe() != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return true;
 			}

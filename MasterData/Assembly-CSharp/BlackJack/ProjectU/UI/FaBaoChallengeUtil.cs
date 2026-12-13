@@ -38,18 +38,18 @@ public static class FaBaoChallengeUtil
 		{
 			return true;
 		}
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0, out var );
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0, out var );
 		if ( != GetCurrActivityId())
 		{
-			GameStaticVar.gamePlayer._0024oUd(GameFunctionType.GameFunctionType_FaBaoChallenge);
+			GameStaticVar.gamePlayer._0024yzd(GameFunctionType.GameFunctionType_FaBaoChallenge);
 		}
 		foreach (int levelId in configDataFaBaoChallengeActivityInfo.LevelIds)
 		{
 			ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(levelId);
 			if (configDataFaBaoChallengeLevelInfo != null)
 			{
-				GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_FaBaoChallenge, configDataFaBaoChallengeLevelInfo.LevelDifficulty, out var _2);
-				int num = GameStaticVar.gamePlayer._0024dND(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
+				GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FaBaoChallenge, configDataFaBaoChallengeLevelInfo.LevelDifficulty, out var _2);
+				int num = GameStaticVar.gamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
 				if (_2 < num)
 				{
 					return true;
@@ -69,8 +69,8 @@ public static class FaBaoChallengeUtil
 		int num = 0;
 		foreach (int missionId in configDataFaBaoChallengeActivityInfo.MissionIds)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(missionId);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(missionId);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				num++;
 			}
@@ -154,10 +154,10 @@ public static class FaBaoChallengeUtil
 		{
 			return 0;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_FaBaoChallenge);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_FaBaoChallenge);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			return iLBOperationalActivityBase._0024dCe();
+			return iLBOperationalActivityBase._0024pIe();
 		}
 		return 0;
 	}
@@ -175,8 +175,8 @@ public static class FaBaoChallengeUtil
 			ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(curActivityLevelIds.get_Item(i));
 			if (configDataFaBaoChallengeLevelInfo != null)
 			{
-				int num = gamePlayer._0024dND(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
-				int num2 = (gamePlayer._0024ERd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, num + 1) ? (num + 1) : num);
+				int num = gamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
+				int num2 = (gamePlayer._0024Iwd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, num + 1) ? (num + 1) : num);
 				SetLocalOpenHighNumber(configDataFaBaoChallengeLevelInfo.LevelDifficulty, num2);
 			}
 		}
@@ -187,29 +187,29 @@ public static class FaBaoChallengeUtil
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
-			gamePlayer._0024PUd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0, out var _2);
+			gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0, out var _2);
 			if (_2 != GetCurrActivityId())
 			{
-				gamePlayer._0024pUd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0);
-				gamePlayer._0024OUd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0, GetCurrActivityId());
+				gamePlayer._0024zzd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0);
+				gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_FaBaoChallenge, 0, GetCurrActivityId());
 			}
-			gamePlayer._0024PUd(GameFunctionType.GameFunctionType_FaBaoChallenge, _1, out var _3);
+			gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FaBaoChallenge, _1, out var _3);
 			if (_3 != _1)
 			{
-				gamePlayer._0024pUd(GameFunctionType.GameFunctionType_FaBaoChallenge, _1);
-				gamePlayer._0024OUd(GameFunctionType.GameFunctionType_FaBaoChallenge, _1, _1);
+				gamePlayer._0024zzd(GameFunctionType.GameFunctionType_FaBaoChallenge, _1);
+				gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_FaBaoChallenge, _1, _1);
 			}
 		}
 	}
 
 	public static void RecordDifficult(int _1)
 	{
-		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024PeD() + "FaBaoChallenge", _1);
+		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "FaBaoChallenge", _1);
 		PlayerPrefs.Save();
 	}
 
 	public static int GetDifficult()
 	{
-		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024PeD() + "FaBaoChallenge");
+		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "FaBaoChallenge");
 	}
 }

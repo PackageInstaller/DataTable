@@ -34,14 +34,14 @@ public class FormationStartReqNetTask : BattleNetTaskBase
 		{
 			return false;
 		}
-		string text = projectUPlayerContext.GamePlayer._0024PeD();
-		BattleCamp battleCamp = BattleStaticVar.mainBattle._0024xqC(text);
-		int num = BattleStaticVar.mainBattle._0024OXC(battleCamp);
-		IList<int> list = BattleStaticVar.mainBattle._0024QSC(text);
+		string text = projectUPlayerContext.GamePlayer._0024ojD();
+		BattleCamp battleCamp = BattleStaticVar.mainBattle._0024ZUC(text);
+		int num = BattleStaticVar.mainBattle._0024Qcd(battleCamp);
+		IList<int> list = BattleStaticVar.mainBattle._0024txC(text);
 		BattleFormationArchiveType formationArchiveType = GameStaticVar.playerContext.GetFormationArchiveType();
-		ControllerId controllerId = BattleStaticVar.mainBattle._0024WqC(text)?._0024rHA() ?? BattleStaticVar.hostTeamControllerId;
-		List<int> list2 = BattleStaticVar.mainBattle._0024atC(controllerId);
-		int num2 = projectUPlayerContext.GamePlayer._0024qfd();
+		ControllerId controllerId = BattleStaticVar.mainBattle._0024zUC(text)?._0024oHA() ?? BattleStaticVar.hostTeamControllerId;
+		List<int> list2 = BattleStaticVar.mainBattle._0024CXC(controllerId);
+		int num2 = projectUPlayerContext.GamePlayer._0024sJd();
 		if (num2 > 0)
 		{
 			int num3 = list.IndexOf(num2);
@@ -51,7 +51,7 @@ public class FormationStartReqNetTask : BattleNetTaskBase
 			}
 			list2.Remove(num2);
 		}
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list3 = BattleStaticVar.mainBattle._0024rPC(controllerId);
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> list3 = BattleStaticVar.mainBattle._0024OuC(controllerId);
 		List<PlayerTeamBattleFormationInfo.ReInforceItem> list4 = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem item in list3)
 		{

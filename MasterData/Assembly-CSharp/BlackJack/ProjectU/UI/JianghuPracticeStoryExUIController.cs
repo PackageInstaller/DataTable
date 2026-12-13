@@ -88,7 +88,7 @@ public class JianghuPracticeStoryExUIController : JianghuPracticeStoryUIControll
 		{
 			m_storyId = _1;
 			ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
-			string text = ConfigDataUtils._0024kGb(configDataCliqueChallengeCliqueInfo.NameStrKey);
+			string text = ConfigDataUtils._0024MGb(configDataCliqueChallengeCliqueInfo.NameStrKey);
 			if (m_firstWordNameText != null)
 			{
 				m_firstWordNameText.text = ((!text.IsNullOrWhitespace()) ? text.get_Chars(0).ToString() : "");

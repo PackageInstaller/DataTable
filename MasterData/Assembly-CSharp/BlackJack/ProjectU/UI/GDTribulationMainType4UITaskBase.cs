@@ -271,11 +271,11 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 			GDTribulationMainType4Util.GetProgressLevelIds(m_entryId, out m_curLevelId, out m_nextLevelId);
 			m_curSelectLevelId = ((m_levelFromBattleId != 0) ? m_levelFromBattleId : GDTribulationMainType4Util.GetDefaultSelectLevelIdOfScene(m_entryId, SceneType));
 			LogFlow($"UpdateDataCache progress entryId={m_entryId}, curLevelId={m_curLevelId}, nextLevelId={m_nextLevelId}, selectLevelId={m_curSelectLevelId}, levelFromBattle={m_levelFromBattleId}");
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-			if (iLBOperationalActivityBase != null && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value))
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+			if (iLBOperationalActivityBase != null && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
 			{
-				string text = RankingListHelper._0024vkb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
-				m_rankInfo = GameStaticVar.gamePlayer._0024BUd(text);
+				string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
+				m_rankInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 			}
 		}
 		m_tickCounter = 1f;
@@ -362,7 +362,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 	{
 		LogFlow("Show process finished");
 		EnableUIInput(_1: true);
-		Singleton<EventManager>.Instance._0024SNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
+		Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
 		TryPlayMapProcessState();
 	}
 
@@ -506,8 +506,8 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void OnJump2ActivityButtonClick()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
@@ -614,7 +614,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		{
 			if (flag)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.GDTribulation_CheckAchievement);
+				Singleton<EventManager>.Instance._0024vNb(EventID.GDTribulation_CheckAchievement);
 			}
 		};
 		if (configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_NormalBattle)
@@ -771,7 +771,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private int GetCurrentLeaderId(ConfigDataGDTribulationEntryInfo _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
 		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.LeaderCharId > 0)
 		{
 			return gDTribulationEntryInfo.LeaderCharId;
@@ -785,8 +785,8 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		{
 			m_mainCtrl?.FinishMapFxProcessStateByConfig();
 			m_isWaitingGuideForMapState = true;
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		}
 		else
 		{
@@ -826,7 +826,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 	private void PlayMapProcessState()
 	{
 		m_isWaitingGuideForMapState = false;
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		if (!(m_mainCtrl == null))
 		{
 			EnableUIInput(false, true);
@@ -841,7 +841,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void OnGuideStepGroupFinished(int _1)
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		if (m_isWaitingGuideForMapState)
 		{
 			TryPlayMapProcessState();
@@ -865,15 +865,15 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		m_isWaitingGuideForMapState = false;
 		m_isWaitingCommonVisibleGateForMapState = false;
 	}

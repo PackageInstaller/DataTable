@@ -75,7 +75,7 @@ public class BuildingMaxLevelReminderUITask(string _1) : UITask(_1)
 		{
 			PlayUIProcess(m_controller.CreateUIProcess("Show"));
 		}
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(m_buildingType);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
 		ConfigDataHomeBuildingInfo configDataHomeBuildingInfo = ConfigDataLoader.Instance.GetConfigDataHomeBuildingInfo(homeBuilding.Id);
 		ConfigDataHomeBuildingLevelInfo levelConfInfo = configDataHomeBuildingInfo.GetLevelConfInfo(homeBuilding.GetLevel());
 		m_controller.UpdateView(configDataHomeBuildingInfo, levelConfInfo);

@@ -41,14 +41,14 @@ public abstract class ProcessHandlerState : BattleStateBase
 	protected override void OnInit()
 	{
 		base.OnInit();
-		Singleton<EventManager>.Instance._0024MNb(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
+		Singleton<EventManager>.Instance._0024qNb(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
 	}
 
 	protected override void OnUninit()
 	{
 		base.OnUninit();
 		m_processList.Clear();
-		Singleton<EventManager>.Instance._0024pNb(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
+		Singleton<EventManager>.Instance._0024SNb(EventID.BattleStateLogRunningProcess, OnLogRunningProcess);
 		if (m_processHandler != null)
 		{
 			m_processHandler.Clear();
@@ -154,13 +154,13 @@ public abstract class ProcessHandlerState : BattleStateBase
 		{
 			if (_1.get_Item(num) is ActionProcessRevive actionProcessRevive)
 			{
-				list.Add(actionProcessRevive.m_owner._0024EbC());
-				m_battleInstance._0024dWA(actionProcessRevive);
+				list.Add(actionProcessRevive.m_owner._0024AFC());
+				m_battleInstance._0024EWA(actionProcessRevive);
 				_1.RemoveAt(num);
 			}
-			if (_1.get_Item(num) is ActionProcessDead { m_finalDead: false } actionProcessDead && list.Contains(actionProcessDead.m_owner._0024EbC()))
+			if (_1.get_Item(num) is ActionProcessDead { m_finalDead: false } actionProcessDead && list.Contains(actionProcessDead.m_owner._0024AFC()))
 			{
-				m_battleInstance._0024dWA(actionProcessDead);
+				m_battleInstance._0024EWA(actionProcessDead);
 				_1.RemoveAt(num);
 			}
 		}

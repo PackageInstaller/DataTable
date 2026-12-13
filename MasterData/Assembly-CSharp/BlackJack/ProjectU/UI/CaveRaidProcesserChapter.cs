@@ -120,7 +120,7 @@ public class CaveRaidProcesserChapter : CaveRaidProcesser
 
 	private void ShowIndexTip(StringTableId _1)
 	{
-		string format = ConfigDataUtils._0024KGb(_1);
+		string format = ConfigDataUtils._0024nGb(_1);
 		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(chapterInfo.index + 1);
 		TipWindowUITask.ShowTipWindow(string.Format(format, configDataNumberInfo.Complex));
 	}

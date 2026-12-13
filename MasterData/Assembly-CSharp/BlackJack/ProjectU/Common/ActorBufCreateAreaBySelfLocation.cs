@@ -24,14 +24,14 @@ public class ActorBufCreateAreaBySelfLocation : ActorBufBase
 		_0024xH = new ActorBufEffectTargetsCollectorByArea(this, _1.FuncParams.get_Item(1), _1.FuncParams.get_Item(2));
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024XH = _1._0024WbC();
+		base._0024IkC(_1);
+		_0024XH = _1._0024SFC();
 		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(m_confInfo.FuncParams.get_Item(0));
 		if (_0024XH != null && configDataBufRangeToForm != null)
 		{
-			ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)_1)._0024qNC()._0024EPC(_0024XH, configDataBufRangeToForm.FormType, _1._0024PbC());
+			ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)_1)._0024nsC()._0024buC(_0024XH, configDataBufRangeToForm.FormType, _1._0024LFC());
 			if (listUsePool != null)
 			{
 				foreach (BattleGrid item in listUsePool)
@@ -41,15 +41,15 @@ public class ActorBufCreateAreaBySelfLocation : ActorBufBase
 						_0024wH.Add(item);
 					}
 				}
-				listUsePool._0024Hf();
+				listUsePool._0024if();
 			}
 		}
-		_0024El()._0024zad(this);
+		_0024El()._0024bfd(this);
 	}
 
-	public override void _0024ggC(BattleActorChar _1)
+	public override void _0024CKC(BattleActorChar _1)
 	{
-		base._0024ggC(_1);
+		base._0024CKC(_1);
 		_0024CM();
 	}
 
@@ -69,26 +69,26 @@ public class ActorBufCreateAreaBySelfLocation : ActorBufBase
 
 	public bool _0024cM()
 	{
-		if (_0024XH == null || _0024El()._0024rad(_0024XH._0024dH()) != _0024XH)
+		if (_0024XH == null || _0024El()._0024tEd(_0024XH._0024DH()) != _0024XH)
 		{
 			return true;
 		}
 		if (m_confInfo.FuncParams.get_Item(4) == 1)
 		{
-			if (!m_owner._0024QbC() && !m_owner._0024sEC())
+			if (!m_owner._0024MFC() && !m_owner._0024ojC())
 			{
-				return !_0024BM(m_owner._0024WbC());
+				return !_0024BM(m_owner._0024SFC());
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public override bool _0024CgC()
+	public override bool _0024zkC()
 	{
 		if (!_0024yH && !_0024cM())
 		{
-			return base._0024CgC();
+			return base._0024zkC();
 		}
 		return false;
 	}
@@ -101,24 +101,24 @@ public class ActorBufCreateAreaBySelfLocation : ActorBufBase
 		}
 		if (_0024cM())
 		{
-			m_owner._0024JcC(this);
+			m_owner._0024fGC(this);
 			return;
 		}
 		_0024YH = true;
 		try
 		{
 			List<BattleActorBase> list = new List<BattleActorBase>();
-			if (_0024CgC())
+			if (_0024zkC())
 			{
-				_0024xH._0024vFC();
-				_0024xH._0024yGC();
-				list.AddRange(_0024xH._0024YGC());
+				_0024xH._0024RkC();
+				_0024xH._0024UlC();
+				list.AddRange(_0024xH._0024vlC());
 			}
 			foreach (BattleActorBase item in new List<BattleActorBase>(_0024WH))
 			{
-				if (!list.Contains(item) && (!item._0024QbC() || !_0024CgC()))
+				if (!list.Contains(item) && (!item._0024MFC() || !_0024zkC()))
 				{
-					item._0024ccC(this);
+					item._0024XgC(this);
 					_0024WH.Remove(item);
 				}
 			}
@@ -132,12 +132,12 @@ public class ActorBufCreateAreaBySelfLocation : ActorBufBase
 				{
 					_0024WH.Add(item2);
 				}
-				if (item2._0024BcC(this) == null)
+				if (item2._0024xgC(this) == null)
 				{
-					item2._0024jcC(m_confInfo.FuncParams.get_Item(3), 1, -1, BufSrcType.AreaApply, m_owner, null, null, this);
+					item2._0024EGC(m_confInfo.FuncParams.get_Item(3), 1, -1, BufSrcType.AreaApply, m_owner, null, null, this);
 					if (_0024yH)
 					{
-						item2._0024ccC(this);
+						item2._0024XgC(this);
 					}
 				}
 			}
@@ -148,23 +148,23 @@ public class ActorBufCreateAreaBySelfLocation : ActorBufBase
 		}
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
 		if (_0024yH)
 		{
 			return;
 		}
 		_0024yH = true;
-		_0024El()._0024Zad(this);
+		_0024El()._0024Bfd(this);
 		foreach (BattleActorBase item in new List<BattleActorBase>(_0024WH))
 		{
-			item._0024ccC(this);
+			item._0024XgC(this);
 		}
 		_0024WH.Clear();
-		base._0024pFC();
+		base._0024LkC();
 		if (m_confInfo.FuncParams.get_Item(5) > 0)
 		{
-			m_owner._0024jcC(m_confInfo.FuncParams.get_Item(5), 1, -1, BufSrcType.BuffApply, m_owner, null, null, this, false, null, true, false);
+			m_owner._0024EGC(m_confInfo.FuncParams.get_Item(5), 1, -1, BufSrcType.BuffApply, m_owner, null, null, this, false, null, true, false);
 		}
 	}
 }

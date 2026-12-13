@@ -204,7 +204,7 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 	public void UpdateCurrencyCount()
 	{
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(TianDiZhanJiUITask.CurrencyItemId);
-		m_currencyCountText.text = GameStaticVar.gamePlayer._0024nOd(configDataItemInfo.ItemType, configDataItemInfo.ID).ToString();
+		m_currencyCountText.text = GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, configDataItemInfo.ID).ToString();
 	}
 
 	private void OnSelectLevel(int _1)
@@ -250,7 +250,7 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 
 	private bool HasRecord(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024fWD(_1) != null;
+		return GameStaticVar.gamePlayer._0024WBe(_1) != null;
 	}
 
 	private void UpdateRecordScore()

@@ -17,9 +17,9 @@ public class ActorBufActiveCondSkillId : ActorBufActiveCondWithActionCtx
 		_0024Hh.Add(_1.CondParam5);
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -30,7 +30,7 @@ public class ActorBufActiveCondSkillId : ActorBufActiveCondWithActionCtx
 		}
 		foreach (int item in _0024Hh)
 		{
-			if (item != 0 && item == activeSkill._0024AoC())
+			if (item != 0 && item == activeSkill._0024XsC())
 			{
 				return true;
 			}

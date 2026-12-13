@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompCondBuf : IBattleCompBase
 {
-	List<IBufProvider> _0024ibd(BattleActorChar _1);
+	List<IBufProvider> _0024kFd(BattleActorChar _1);
 }

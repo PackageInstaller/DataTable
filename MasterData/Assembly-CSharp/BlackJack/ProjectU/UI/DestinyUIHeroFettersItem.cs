@@ -49,7 +49,7 @@ public class DestinyUIHeroFettersItem : UIControllerBase
 			m_imgGrayHeroIcon.SetSpriteSafely(m_imgHeroIcon.sprite);
 			if (_1 != null)
 			{
-				ShowStarGroup(_1._0024FbC());
+				ShowStarGroup(_1._0024BFC());
 			}
 			else
 			{
@@ -83,7 +83,7 @@ public class DestinyUIHeroFettersItem : UIControllerBase
 
 	public void UpdateView()
 	{
-		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024ahD(m_chrID) != null)
+		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024qmD(m_chrID) != null)
 		{
 			m_uiState.SetToUIStateExtra("Normal");
 		}

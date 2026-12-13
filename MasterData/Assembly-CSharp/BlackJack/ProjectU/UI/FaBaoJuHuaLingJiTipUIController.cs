@@ -102,14 +102,14 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 			if (configDataItemInfo != null)
 			{
 				m_iconImg.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-				m_titleTxt.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+				m_titleTxt.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 			}
 			else
 			{
 				m_iconImg.sprite = null;
 				m_titleTxt.text = "";
 			}
-			if (m_fabaoActor._0024WjC(m_forgeSlotCfg.ID))
+			if (m_fabaoActor._0024tNC(m_forgeSlotCfg.ID))
 			{
 				m_iconStateCtrl.SetToUIStateExtra("Normal", true, false);
 			}
@@ -136,7 +136,7 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 	{
 		if (m_needMaterial != null && m_fabaoActor != null)
 		{
-			bool flag = m_fabaoActor._0024WjC(m_forgeSlotCfg.ID);
+			bool flag = m_fabaoActor._0024tNC(m_forgeSlotCfg.ID);
 			m_getBtn.SetActiveSafely(!flag);
 			m_equipBtn.SetActiveSafely(!flag);
 			m_equipedTip.SetActiveSafely(flag);
@@ -182,7 +182,7 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)commonPropertyInfo.Id);
 			if (configDataPropertiesInfo != null)
 			{
-				text += ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+				text += ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 				if (commonPropertyInfo.Value > 0 && configDataPropertiesInfo.ShowType != PropertyShowType.PropertyShowType_ShowMinusPercent)
 				{
 					text += "+";

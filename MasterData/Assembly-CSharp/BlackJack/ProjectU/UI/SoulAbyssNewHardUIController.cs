@@ -136,7 +136,7 @@ public class SoulAbyssNewHardUIController : UIControllerBase
 
 	private void UpdateTime(AbyssChallengeRoundInfo _1)
 	{
-		m_refreshTimeText.SetTextSafely(UIUtility.TimeSpanToString2(_1.EndTime - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024KGb(StringTableId.StringTableId_RefreshAfterwards));
+		m_refreshTimeText.SetTextSafely(UIUtility.TimeSpanToString2(_1.EndTime - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_RefreshAfterwards));
 	}
 
 	public void UpdateBuffDescPanel(int _1, GameObject _1)

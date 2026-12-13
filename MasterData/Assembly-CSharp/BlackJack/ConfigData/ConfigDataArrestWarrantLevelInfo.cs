@@ -287,7 +287,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string Strategy => ConfigDataUtils._0024kGb(StrategyStrKey);
+	public string Strategy => ConfigDataUtils._0024MGb(StrategyStrKey);
 
 	[DebuggerNonUserCode]
 	public string OfficerNameStrKey
@@ -302,7 +302,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string OfficerName => ConfigDataUtils._0024kGb(OfficerNameStrKey);
+	public string OfficerName => ConfigDataUtils._0024MGb(OfficerNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TargetNameStrKey
@@ -317,7 +317,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string TargetName => ConfigDataUtils._0024kGb(TargetNameStrKey);
+	public string TargetName => ConfigDataUtils._0024MGb(TargetNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleNameStrKey
@@ -332,7 +332,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string TitleName => ConfigDataUtils._0024kGb(TitleNameStrKey);
+	public string TitleName => ConfigDataUtils._0024MGb(TitleNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArrestWarrantLevelInfo()

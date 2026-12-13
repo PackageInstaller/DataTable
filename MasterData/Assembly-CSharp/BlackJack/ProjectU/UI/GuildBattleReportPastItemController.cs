@@ -36,7 +36,7 @@ public class GuildBattleReportPastItemController : ScrollItemBaseUIController
 			m_items.get_Item(j).SetActiveSafely(_1: false);
 		}
 		DateTime dateTime = ((_1 != null) ? new DateTime(_1.SeasonStartDate) : DateTime.Now);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuilBattleSeasonRankDate);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuilBattleSeasonRankDate);
 		m_dateTimeTxt.text = string.Format(format, dateTime.ToString("yyyy"), dateTime.ToString("MM"), dateTime.ToString("dd"));
 	}
 }

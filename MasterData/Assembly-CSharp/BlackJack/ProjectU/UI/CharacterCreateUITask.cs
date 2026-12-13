@@ -109,7 +109,7 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 		AudioPlayUtility.PlaySoundIndependently("Play_ui_Generic_chouqian_click");
 		CharacterCreateUIController obj = _1 as CharacterCreateUIController;
 		RandNameHelper randNameHelper = new RandNameHelper();
-		obj.m_inputName.text = randNameHelper._0024Rf();
+		obj.m_inputName.text = randNameHelper._0024sf();
 	}
 
 	private void OnConfirmButtonCb(UIControllerBase _1)
@@ -130,7 +130,7 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 			return;
 		}
 		text = CommonUtility.FilterEmoji(text);
-		if (Singleton<SensitiveWordManager>.Instance._0024Jdb("", text))
+		if (Singleton<SensitiveWordManager>.Instance._0024ldb("", text))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(-7);
 		}
@@ -200,7 +200,7 @@ public sealed class CharacterCreateUITask(string _1) : UITask(typeof(CharacterCr
 		Singleton<RedPointListener>.CreateInstance();
 		GuideUITask.StartTask(null);
 		Stop();
-		PlayerPrefs.SetInt($"NeedPlayOpening_{(PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024PeD()}", 1);
+		PlayerPrefs.SetInt($"NeedPlayOpening_{(PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ojD()}", 1);
 		PlayerPrefs.Save();
 		Singleton<OpenSceneCreator>.Instance.EnterOpenScene(20100100);
 	}

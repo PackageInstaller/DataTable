@@ -43,15 +43,15 @@ public class CooperateBaseProcessAdapter : AttackBaseProcessAdapter
 		base.OnPrepareGetClip();
 		if (FindActionProcessByProcessType(ProcessType.ProcessType_OnHit) is ActionProcessOnHit actionProcessOnHit)
 		{
-			int num = actionProcessOnHit.m_owner._0024EbC();
+			int num = actionProcessOnHit.m_owner._0024AFC();
 			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(num);
 		}
 		else if (FindActionProcessByProcessType(ProcessType.ProcessType_AttachBuf) is ActionProcessAttachBuf actionProcessAttachBuf)
 		{
-			int num2 = actionProcessAttachBuf.m_owner._0024EbC();
+			int num2 = actionProcessAttachBuf.m_owner._0024AFC();
 			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(num2);
 		}
-		int num3 = GetParentOf(ProcessType.ProcessType_SkillHead).openProcess.m_owner._0024EbC();
+		int num3 = GetParentOf(ProcessType.ProcessType_SkillHead).openProcess.m_owner._0024AFC();
 		m_leader = BattleSceneActorManager.Instance.GetSceneActor(num3);
 		m_dramaHandler.SetLeader(m_leader);
 	}
@@ -70,7 +70,7 @@ public class CooperateBaseProcessAdapter : AttackBaseProcessAdapter
 
 	protected DramaTimeline GetHandledDrama(string _1, bool _1, Action _1)
 	{
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024Jub(_1);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024oub(_1);
 		if (dramaSequenceAnimationWrap == null)
 		{
 			Debug.LogError("cannot find drama: " + _1 + " in " + m_attacker.name);

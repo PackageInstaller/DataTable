@@ -63,7 +63,7 @@ public class WorldMapWayPointBigController : WorldMapWayPointBaseController
 			if (cityEffectId != 0)
 			{
 				float y = (float)configDataWayPointSpecialShow.CityEffectBigHeight / 100f;
-				m_praticleTransform = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+				m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 				{
 					EfxId = cityEffectId,
 					Offset = new Vector3(0f, y, 0f),

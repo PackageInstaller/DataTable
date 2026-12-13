@@ -36,7 +36,7 @@ public class SkillReinforceUICtrl : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra(_1, _1);
 		List<SkillWrap> list = Singleton<BattleManager>.Instance.ReinforceSkills(BattleStaticVar.ActiveTeamControllerId);
 		int num = list?.Count ?? 0;
-		BattleTeamBase battleTeamBase = BattleStaticVar.mainBattle._0024IqC(BattleStaticVar.hostTeamControllerId);
+		BattleTeamBase battleTeamBase = BattleStaticVar.mainBattle._0024lUC(BattleStaticVar.hostTeamControllerId);
 		for (int i = 0; i < ConstDefine.ReinforceHeroNum; i++)
 		{
 			if (num <= i)
@@ -45,11 +45,11 @@ public class SkillReinforceUICtrl : UIControllerBase
 				continue;
 			}
 			SkillWrap skillWrap = list.get_Item(i);
-			if (battleTeamBase._0024ZiA(skillWrap.SkillId))
+			if (battleTeamBase._0024wiA(skillWrap.SkillId))
 			{
 				m_pointStateCtrl[i].SetToUIStateExtra("None");
 			}
-			else if (battleTeamBase._0024aIA() > 0)
+			else if (battleTeamBase._0024WiA() > 0)
 			{
 				m_pointStateCtrl[i].SetToUIStateExtra("Cool");
 			}

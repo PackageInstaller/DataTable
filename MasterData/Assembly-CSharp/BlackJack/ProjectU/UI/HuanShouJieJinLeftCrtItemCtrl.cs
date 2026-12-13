@@ -110,11 +110,11 @@ public class HuanShouJieJinLeftCrtItemCtrl : UIControllerBase
 			return;
 		}
 		m_ctrl.SetToUIStateExtra("Activate");
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024tFe());
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024fme());
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_levelText.text = m_huanShouCryStalInfo._0024UFe().ToString();
-		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024xFe());
-		switch (m_huanShouCryStalInfo._0024vFe())
+		m_levelText.text = m_huanShouCryStalInfo._0024Gme().ToString();
+		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024jme());
+		switch (m_huanShouCryStalInfo._0024hme())
 		{
 		case 0:
 			m_orderGroup.SetToUIStateExtra("1");

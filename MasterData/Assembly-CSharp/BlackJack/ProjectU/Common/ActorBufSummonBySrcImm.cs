@@ -9,14 +9,14 @@ public class ActorBufSummonBySrcImm : ActorBufSummonImm
 	{
 	}
 
-	protected override BattleActorChar _0024giC()
+	protected override BattleActorChar _0024CMC()
 	{
 		BattleActorChar battleActorChar = _0024bl();
 		if (battleActorChar != null)
 		{
 			return battleActorChar;
 		}
-		DebugUtility._0024Pdb("ActorBufSummonBySrcImm srcActor is null, bufId:{0}, ownerActorId:{1}", _0024wK(), m_owner._0024EbC());
+		DebugUtility._0024rdb("ActorBufSummonBySrcImm srcActor is null, bufId:{0}, ownerActorId:{1}", _0024wK(), m_owner._0024AFC());
 		return m_owner;
 	}
 }

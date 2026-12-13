@@ -28,7 +28,7 @@ public class EnchantmentSuitableCharacterItemUIController : UIControllerBase
 	{
 		m_bgImage.SetActiveSafely(_1 % 2 == 0);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharacterID);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		m_qualityImage.SetSpriteSafely(AssetUtility.GetSprite(configDataCharacterInfo.GetSmallHeadRarityPath()));
 		m_headImage.SetSpriteSafely(AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(configDataCharacterInfo.ID)));
 		m_percent.text = (float)_1.Percent / 100f + "%";

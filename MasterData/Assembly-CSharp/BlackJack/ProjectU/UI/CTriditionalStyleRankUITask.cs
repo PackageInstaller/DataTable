@@ -155,8 +155,8 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 				m_index = 0;
 			}
 		}
-		string text = RankingListHelper._0024vkb(m_rankingListType, m_rankKeyList.get_Item(m_index));
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(m_rankingListType, m_rankKeyList.get_Item(m_index));
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 	}
 
 	protected override void UpdateView()
@@ -227,7 +227,7 @@ public class CTriditionalStyleRankUITask(string _1) : UITask(typeof(CTriditional
 	private void OnRankingListItemClick(UserSummary _1, GameObject _1)
 	{
 		Debug.Log("CTriditionalStyleRankUITask.OnRankingListItemClick");
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, _1.transform.position, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)

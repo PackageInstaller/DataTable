@@ -156,7 +156,7 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string SuccessedStrKey
@@ -171,7 +171,7 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 		}
 	}
 
-	public string SuccessedContent => ConfigDataUtils._0024kGb(SuccessedStrKey);
+	public string SuccessedContent => ConfigDataUtils._0024MGb(SuccessedStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBaoQingTianQuestionInfo()

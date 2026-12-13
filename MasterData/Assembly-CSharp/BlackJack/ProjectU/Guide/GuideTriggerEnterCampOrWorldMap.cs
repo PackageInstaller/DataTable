@@ -10,15 +10,15 @@ public class GuideTriggerEnterCampOrWorldMap : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnEnterCompleted, TryTrigger);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnEnterMapEnd, TryTrigger);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnEnterCompleted, TryTrigger);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnEnterMapEnd, TryTrigger);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnEnterCompleted, TryTrigger);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnEnterMapEnd, TryTrigger);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnEnterCompleted, TryTrigger);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnEnterMapEnd, TryTrigger);
 	}
 
 	protected override bool CheckTrigger()

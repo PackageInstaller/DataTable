@@ -36,7 +36,7 @@ public class OnHitHealHandler : OnHitBaseHandler
 			IsEnd = true;
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub(ConstDefine.m_hitAnimationClipName);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
 		if (dramaSequenceAnimationWrap == null)
 		{
 			IsEnd = true;

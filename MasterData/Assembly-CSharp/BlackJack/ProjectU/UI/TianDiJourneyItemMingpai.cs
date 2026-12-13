@@ -48,7 +48,7 @@ public class TianDiJourneyItemMingpai : TianDiJourneyUIDetailItemBase
 				return;
 			}
 			UIUtility.SetPlayerNameplate(m_nameBorderDummy, _1.KeyId);
-			m_nameText.text = string.Format(ConfigDataUtils._0024kGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024kGb(configDataNameplateInfo.NameStrKey));
+			m_nameText.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataNameplateInfo.NameStrKey));
 		}
 	}
 

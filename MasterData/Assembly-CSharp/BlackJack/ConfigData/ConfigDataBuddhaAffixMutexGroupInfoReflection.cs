@@ -12,7 +12,7 @@ public static class ConfigDataBuddhaAffixMutexGroupInfoReflection
 
 	static ConfigDataBuddhaAffixMutexGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CilDb25maWdEYXRhQnVkZGhhQWZmaXhNdXRleEdyb3VwSW5mby5wcm90bxIU\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iSAojQ29uZmlnRGF0YUJ1ZGRoYUFmZml4\n            TXV0ZXhHcm91cEluZm8SCgoCSUQYAiABKAUSFQoNTXV0ZXhBZmZpeElkcxgD\n            IAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CilDb25maWdEYXRhQnVkZGhhQWZmaXhNdXRleEdyb3VwSW5mby5wcm90bxIU\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\r\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iSAojQ29uZmlnRGF0YUJ1ZGRoYUFmZml4\r\n            TXV0ZXhHcm91cEluZm8SCgoCSUQYAiABKAUSFQoNTXV0ZXhBZmZpeElkcxgD\r\n            IAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

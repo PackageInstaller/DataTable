@@ -66,7 +66,7 @@ public class BufTriggerAnnounceGroupProcessAdapter : WrapProcessAdapter
 	{
 		if (_1 is InnerSkillProcessAdapter { openProcess: not null } innerSkillProcessAdapter && innerSkillProcessAdapter.openProcess.m_owner != null)
 		{
-			return innerSkillProcessAdapter.openProcess.m_owner._0024EbC();
+			return innerSkillProcessAdapter.openProcess.m_owner._0024AFC();
 		}
 		if (!(_1 is BlockProcessAdapter blockProcessAdapter) || !blockProcessAdapter.IsAllSameActor())
 		{
@@ -77,7 +77,7 @@ public class BufTriggerAnnounceGroupProcessAdapter : WrapProcessAdapter
 			BattleActorBase owner = blockProcessAdapter.processList.get_Item(i).m_owner;
 			if (owner != null)
 			{
-				return owner._0024EbC();
+				return owner._0024AFC();
 			}
 		}
 		return -1;

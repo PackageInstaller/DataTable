@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterDivineWeaponPropertiesProvider : CommonPropertiesProvider
 {
-	private readonly List<CharacterDivineWeaponEnhanceUnitInfo> _0024Xw = new List<CharacterDivineWeaponEnhanceUnitInfo>();
+	private readonly List<CharacterDivineWeaponEnhanceUnitInfo> _0024AW = new List<CharacterDivineWeaponEnhanceUnitInfo>();
 
-	public void _0024MAb(List<CharacterDivineWeaponEnhanceUnitInfo> _1)
+	public void _0024oAb(List<CharacterDivineWeaponEnhanceUnitInfo> _1)
 	{
-		_0024Xw.Clear();
+		_0024AW.Clear();
 		for (int i = 0; i < _1.Count; i++)
 		{
-			_0024Xw.Add(_1.get_Item(i).Copy());
+			_0024AW.Add(_1.get_Item(i).Copy());
 		}
-		_0024nAb();
+		_0024OAb();
 	}
 
-	private void _0024nAb()
+	private void _0024OAb()
 	{
-		_0024Pbb();
-		foreach (CharacterDivineWeaponEnhanceUnitInfo item in _0024Xw)
+		_0024rbb();
+		foreach (CharacterDivineWeaponEnhanceUnitInfo item in _0024AW)
 		{
 			if (item.Config == null || item.Level <= 0 || item.Level > item.Config.UnitLevelInfos.Count)
 			{
@@ -34,36 +34,36 @@ public class CharacterDivineWeaponPropertiesProvider : CommonPropertiesProvider
 			}
 			foreach (CommonPropertyInfo property in configDataDivineWeaponEnhanceUnitLevelInfo.Properties)
 			{
-				_0024obb(new CommonPropertyInfo
+				_0024Pbb(new CommonPropertyInfo
 				{
 					Id = property.Id,
 					Value = property.Value
 				});
 			}
 		}
-		_0024Nbb();
+		_0024pbb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024NAb(CharacterDivineWeaponEnhanceUnitInfo _1)
+	public void _0024pAb(CharacterDivineWeaponEnhanceUnitInfo _1)
 	{
 		bool flag = false;
-		for (int i = 0; i < _0024Xw.Count; i++)
+		for (int i = 0; i < _0024AW.Count; i++)
 		{
-			if (_0024Xw.get_Item(i).UnitId == _1.UnitId)
+			if (_0024AW.get_Item(i).UnitId == _1.UnitId)
 			{
-				_0024Xw.get_Item(i).Level = _1.Level;
+				_0024AW.get_Item(i).Level = _1.Level;
 				flag = true;
 				break;
 			}
 		}
 		if (!flag)
 		{
-			_0024Xw.Add(_1.Copy());
+			_0024AW.Add(_1.Copy());
 		}
-		_0024nAb();
+		_0024OAb();
 	}
 }

@@ -80,7 +80,7 @@ public static class SignUtils
 		case 9:
 			return UIUtility.GetSingleChineseNumber(_1);
 		case 10:
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_SignTip2);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_SignTip2);
 		case 11:
 		case 12:
 		case 13:
@@ -174,7 +174,7 @@ public static class SignUtils
 		{
 			int num = _1 / 10;
 			int num2 = _1 % 10;
-			empty = UIUtility.GetSingleChineseNumber(num) + "\n" + ConfigDataUtils._0024KGb(StringTableId.StringTableId_SignTip2);
+			empty = UIUtility.GetSingleChineseNumber(num) + "\n" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_SignTip2);
 			if (num2 != 0)
 			{
 				empty = empty + "\n" + UIUtility.GetSingleChineseNumber(num2);

@@ -317,7 +317,7 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -332,7 +332,7 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string ResidentRewardStrKey
@@ -347,7 +347,7 @@ public sealed class ConfigDataOperationalActivityInfo : IMessage<ConfigDataOpera
 		}
 	}
 
-	public string ResidentReward => ConfigDataUtils._0024kGb(ResidentRewardStrKey);
+	public string ResidentReward => ConfigDataUtils._0024MGb(ResidentRewardStrKey);
 
 	public bool IsRechargeRebatesMultiRewardMode(int _1)
 	{

@@ -10,12 +10,12 @@ public class GuideTriggerBattleActorActionEnded : GuideTrigger
 
 	protected override void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
 	}
 
 	protected override void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
 	}
 
 	private void OnActorActionEnd(int _1)

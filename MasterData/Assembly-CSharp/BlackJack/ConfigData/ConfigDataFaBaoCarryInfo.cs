@@ -134,7 +134,7 @@ public sealed class ConfigDataFaBaoCarryInfo : IMessage<ConfigDataFaBaoCarryInfo
 		}
 	}
 
-	public string UnLockTipStr => ConfigDataUtils._0024kGb(UnLockTipStrKey);
+	public string UnLockTipStr => ConfigDataUtils._0024MGb(UnLockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoCarryInfo()

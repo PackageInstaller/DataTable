@@ -7,40 +7,40 @@ namespace BlackJack.ProjectU.Common;
 public class RelicBattleLevelRecordInfo
 {
 	[CompilerGenerated]
-	private int _0024yNA;
+	private int _0024IOA;
 
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024YNA;
+	private List<CharSimpleInfo> _0024jOA;
 
 	[CompilerGenerated]
-	private int _0024zNA;
+	private int _0024JOA;
 
 	[CompilerGenerated]
-	private int _0024ZNA;
+	private int _0024kOA;
 
 	[CompilerGenerated]
-	private int _0024aoA;
+	private int _0024KOA;
 
 	[CompilerGenerated]
-	private int _0024AoA;
+	private int _0024lOA;
 
 	[CompilerGenerated]
-	private int _0024boA;
+	private int _0024LOA;
 
 	[CompilerGenerated]
-	private List<int> _0024BoA;
+	private List<int> _0024mOA;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024yNA;
+			return _0024IOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yNA = value;
+			_0024IOA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RelicBattleLevelRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YNA;
+			return _0024jOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YNA = value;
+			_0024jOA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RelicBattleLevelRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zNA;
+			return _0024JOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zNA = value;
+			_0024JOA = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class RelicBattleLevelRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZNA;
+			return _0024kOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZNA = value;
+			_0024kOA = value;
 		}
 	}
 
@@ -91,12 +91,12 @@ public class RelicBattleLevelRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aoA;
+			return _0024KOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aoA = value;
+			_0024KOA = value;
 		}
 	}
 
@@ -105,12 +105,12 @@ public class RelicBattleLevelRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AoA;
+			return _0024lOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AoA = value;
+			_0024lOA = value;
 		}
 	}
 
@@ -119,12 +119,12 @@ public class RelicBattleLevelRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024boA;
+			return _0024LOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024boA = value;
+			_0024LOA = value;
 		}
 	}
 
@@ -133,12 +133,12 @@ public class RelicBattleLevelRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BoA;
+			return _0024mOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BoA = value;
+			_0024mOA = value;
 		}
 	}
 

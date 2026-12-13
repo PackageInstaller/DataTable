@@ -12,7 +12,7 @@ public static class ConfigDataDanmuInfoReflection
 
 	static ConfigDataDanmuInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChlDb25maWdEYXRhRGFubXVJbmZvLnByb3RvEhRCbGFja0phY2suQ29uZmln\n            RGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURlZmluZS5w\n            cm90byI1ChNDb25maWdEYXRhRGFubXVJbmZvEgoKAklEGAIgASgFEhIKCkRl\n            c2NTdHJLZXkYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChlDb25maWdEYXRhRGFubXVJbmZvLnByb3RvEhRCbGFja0phY2suQ29uZmln\r\n            RGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURlZmluZS5w\r\n            cm90byI1ChNDb25maWdEYXRhRGFubXVJbmZvEgoKAklEGAIgASgFEhIKCkRl\r\n            c2NTdHJLZXkYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

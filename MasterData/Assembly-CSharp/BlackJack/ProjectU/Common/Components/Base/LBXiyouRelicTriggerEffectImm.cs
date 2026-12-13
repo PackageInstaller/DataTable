@@ -7,13 +7,13 @@ public class LBXiyouRelicTriggerEffectImm : LBXiyouRelic
 	{
 	}
 
-	public void _0024Xnc()
+	public void _0024Prc()
 	{
-		m_env._0024qke(_0024ync());
+		m_env._0024kQe(_0024qrc());
 	}
 
-	private int _0024ync()
+	private int _0024qrc()
 	{
-		return _0024Qnc().P1;
+		return _0024Irc().P1;
 	}
 }

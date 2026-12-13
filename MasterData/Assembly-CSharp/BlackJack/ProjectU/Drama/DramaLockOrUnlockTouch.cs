@@ -34,7 +34,7 @@ public class DramaLockOrUnlockTouch : DramaBase
 
 	protected override void OnStart()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.Drama, m_isLock);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Drama, m_isLock);
 		base.OnStart();
 		mbCheckEnd = true;
 	}

@@ -29,7 +29,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		m_dsBase.m_continuousSelectTimesWithoutRare = 0;
 		m_dsBase.m_m_continuousSelectTimesWithoutRareOfGroup.Clear();
 		m_dsBase.m_guaranteeId2Times.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void SetCustomCardIds(int _1, IEnumerable<int> _1)
@@ -37,8 +37,8 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		CardPoolInfo cardPoolInfo = GetCardPoolInfo(_1);
 		if (cardPoolInfo != null)
 		{
-			cardPoolInfo._0024OKb(_1);
-			m_dsBase._0024scd();
+			cardPoolInfo._0024sKb(_1);
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -47,8 +47,8 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		CardPoolInfo cardPoolInfo = GetCardPoolInfo(_1);
 		if (cardPoolInfo != null)
 		{
-			cardPoolInfo._0024pKb();
-			m_dsBase._0024scd();
+			cardPoolInfo._0024SKb();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -68,7 +68,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 			m_dsBase.m_cardPoolInfos.get_Item(_1).TenSelectedTimes++;
 			m_dsBase.m_cardPoolInfos.get_Item(_1).NoExchangeSelectTimesInCurOpen += 10;
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public bool IsFirstSelect(int _1, bool _1)
@@ -94,7 +94,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 				m_dsBase.m_cardPoolInfos.set_Item(_1, new CardPoolInfo(_1));
 			}
 			m_dsBase.m_cardPoolInfos.get_Item(_1).IsSummonRareCharacter = true;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -131,7 +131,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		if (_1 != null)
 		{
 			m_dsBase.m_cardPoolInfos.set_Item(_1.Id, _1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -159,7 +159,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		{
 			m_dsBase.m_m_continuousSelectTimesWithoutRareOfGroup.set_Item(_1, _1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public CardGuaranteeTimesInfo GetCardGuaranteeTimesInfo(int _1)
@@ -174,7 +174,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 	public void SetGuaranteeTimesInfo(CardGuaranteeTimesInfo _1)
 	{
 		m_dsBase.m_guaranteeId2Times.set_Item(_1.GuaranteedId, _1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void SetGuaranteeCurTimes(int _1, int _1)
@@ -182,11 +182,11 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		if (m_dsBase.m_guaranteeId2Times.ContainsKey(_1))
 		{
 			m_dsBase.m_guaranteeId2Times.get_Item(_1).CurSelectedTimes = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 		else
 		{
-			DebugUtility._0024Pdb("dont contain guarantee info id：" + _1);
+			DebugUtility._0024rdb("dont contain guarantee info id：" + _1);
 		}
 	}
 
@@ -195,11 +195,11 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		if (m_dsBase.m_guaranteeId2Times.ContainsKey(_1))
 		{
 			m_dsBase.m_guaranteeId2Times.get_Item(_1).LoopTimes = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 		else
 		{
-			DebugUtility._0024Pdb("dont contain guarantee info id：" + _1);
+			DebugUtility._0024rdb("dont contain guarantee info id：" + _1);
 		}
 	}
 
@@ -208,11 +208,11 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		if (m_dsBase.m_guaranteeId2Times.ContainsKey(_1))
 		{
 			m_dsBase.m_guaranteeId2Times.get_Item(_1).GuaranteedTimes = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 		else
 		{
-			DebugUtility._0024Pdb("dont contain guarantee info id：" + _1);
+			DebugUtility._0024rdb("dont contain guarantee info id：" + _1);
 		}
 	}
 
@@ -224,13 +224,13 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 	public void AddDailySelectedPoolId(int _1)
 	{
 		m_dsBase.m_dailySelectedPoolIds.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void ClearDailySelectedPoolIds()
 	{
 		m_dsBase.m_dailySelectedPoolIds.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void SetNoExchangeSelectTimesInCurOpen(int _1, int _1)
@@ -240,14 +240,14 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 			if (m_dsBase.m_cardPoolInfos.get_Item(_1).NoExchangeSelectTimesInCurOpen != _1)
 			{
 				m_dsBase.m_cardPoolInfos.get_Item(_1).NoExchangeSelectTimesInCurOpen = _1;
-				m_dsBase._0024scd();
+				m_dsBase._0024uGd();
 			}
 		}
 		else
 		{
 			m_dsBase.m_cardPoolInfos.set_Item(_1, new CardPoolInfo(_1));
 			m_dsBase.m_cardPoolInfos.get_Item(_1).NoExchangeSelectTimesInCurOpen = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -258,13 +258,13 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 			if (m_dsBase.m_exchangeTimes.get_Item(_1) != _1)
 			{
 				m_dsBase.m_exchangeTimes.set_Item(_1, _1);
-				m_dsBase._0024scd();
+				m_dsBase._0024uGd();
 			}
 		}
 		else
 		{
 			m_dsBase.m_exchangeTimes.set_Item(_1, _1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -282,7 +282,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		ConfigDataCardPoolExchangeInfo configDataCardPoolExchangeInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeInfo(_1);
 		if (configDataCardPoolExchangeInfo == null)
 		{
-			DebugUtility._0024Pdb("SetExchangeItemTimes exchangeId:{0} failed, times:{1}", _1, _1);
+			DebugUtility._0024rdb("SetExchangeItemTimes exchangeId:{0} failed, times:{1}", _1, _1);
 			return;
 		}
 		int cardPoolId = configDataCardPoolExchangeInfo.CardPoolId;
@@ -291,7 +291,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 			m_dsBase.m_cardPoolInfos.set_Item(cardPoolId, new CardPoolInfo(cardPoolId));
 		}
 		m_dsBase.m_cardPoolInfos.get_Item(cardPoolId).ExchangeId2Times.set_Item(_1, _1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void SetNewExchangeItemTimes(int _1, int _1, int _1, int _1)
@@ -316,7 +316,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 				value.NewExchangeTimes.Add(selectCardExchangeInfo);
 			}
 			selectCardExchangeInfo.Times = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -325,7 +325,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		ConfigDataCardPoolExchangeInfo configDataCardPoolExchangeInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeInfo(_1);
 		if (configDataCardPoolExchangeInfo == null)
 		{
-			DebugUtility._0024Pdb("GetExchangeItemTimes exchangeId:{0} failed", _1);
+			DebugUtility._0024rdb("GetExchangeItemTimes exchangeId:{0} failed", _1);
 			return 0;
 		}
 		int cardPoolId = configDataCardPoolExchangeInfo.CardPoolId;
@@ -361,14 +361,14 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 			if (m_dsBase.m_cardPoolInfos.get_Item(_1).LastSelectTime != _1)
 			{
 				m_dsBase.m_cardPoolInfos.get_Item(_1).LastSelectTime = _1;
-				m_dsBase._0024scd();
+				m_dsBase._0024uGd();
 			}
 		}
 		else
 		{
 			m_dsBase.m_cardPoolInfos.set_Item(_1, new CardPoolInfo(_1));
 			m_dsBase.m_cardPoolInfos.get_Item(_1).LastSelectTime = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -385,7 +385,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 	public void SetCondCardPoolUnlockInfo(int _1, CondCardPoolUnlockInfo _1)
 	{
 		m_dsBase.m_poolId2CondCardPoolUnlockInfo.set_Item(_1, _1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public Dictionary<int, int> GetBackFlowGiftId2UsedFreeTimes()
@@ -403,13 +403,13 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 		{
 			m_dsBase.m_backFlowGiftId2UsedFreeTimes.Add(_1, 1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void ResetBackFlowGiftUsedFreeTimes()
 	{
 		m_dsBase.m_backFlowGiftId2UsedFreeTimes.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void ResetBackFlowCardPool(int _1)
@@ -422,7 +422,7 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 			cardPoolInfo.CustomCardIds.Clear();
 			cardPoolInfo.CustomResetTimes = 0;
 			cardPoolInfo.LastSelectRareCardItemsInfoId = 0;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -434,6 +434,6 @@ public class SelectCardDataContainerBase : ISelectCardDataContainerBase
 	public void SetSelectTimesByMonthCardDailyFree(int _1)
 	{
 		m_dsBase.m_selectTimesByMonthCardDailyFree = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 }

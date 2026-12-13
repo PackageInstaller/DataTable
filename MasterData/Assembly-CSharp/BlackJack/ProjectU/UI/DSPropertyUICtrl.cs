@@ -37,7 +37,7 @@ public class DSPropertyUICtrl : UIControllerBase
 		m_props.Add(GameObjectUtility.AddControllerToGameObject<DSPropertyItemUICtrl>(m_activateprop1));
 		m_props.Add(GameObjectUtility.AddControllerToGameObject<DSPropertyItemUICtrl>(m_activateprop2));
 		m_props.Add(GameObjectUtility.AddControllerToGameObject<DSPropertyItemUICtrl>(m_activateprop3));
-		stringUnActivated = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NoActive);
+		stringUnActivated = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoActive);
 	}
 
 	public void ShowProperty(ConfigDataCharacterStargazingLevelInfo _1, bool _1 = false)
@@ -48,7 +48,7 @@ public class DSPropertyUICtrl : UIControllerBase
 			return;
 		}
 		SetPropActive(true);
-		string[] array = ConfigDataUtils._0024kGb(_1.Descript2StrKey).Split('/');
+		string[] array = ConfigDataUtils._0024MGb(_1.Descript2StrKey).Split('/');
 		if (!_1)
 		{
 			for (int i = 0; i < m_props.Count; i++)
@@ -91,7 +91,7 @@ public class DSPropertyUICtrl : UIControllerBase
 			}
 			else
 			{
-				m_txtActivateTip.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnLockFetter), _1);
+				m_txtActivateTip.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockFetter), _1);
 			}
 		}
 	}

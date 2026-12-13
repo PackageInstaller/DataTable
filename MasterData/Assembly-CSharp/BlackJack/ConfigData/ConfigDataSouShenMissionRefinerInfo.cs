@@ -113,7 +113,7 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -128,7 +128,7 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenMissionRefinerInfo()

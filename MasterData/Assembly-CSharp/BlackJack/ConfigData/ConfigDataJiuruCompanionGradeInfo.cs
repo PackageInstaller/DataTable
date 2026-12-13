@@ -93,7 +93,7 @@ public sealed class ConfigDataJiuruCompanionGradeInfo : IMessage<ConfigDataJiuru
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public void AddDifficultyInfo(ConfigDataJiuruCompanionDifficultyInfo _1)
 	{

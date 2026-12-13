@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class TeamViewInfo
 {
 	[CompilerGenerated]
-	private GameFunctionType _0024ssA;
+	private GameFunctionType _0024CtA;
 
 	public List<int> SectionIds = new List<int>();
 
@@ -16,12 +16,12 @@ public class TeamViewInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ssA;
+			return _0024CtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ssA = value;
+			_0024CtA = value;
 		}
 	}
 }

@@ -22,9 +22,9 @@ public class ActorBufActiveCondTargetNearbyActorCount : ActorBufActiveCondWithAc
 		m_isFriend = _1.CondParam4;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -34,12 +34,12 @@ public class ActorBufActiveCondTargetNearbyActorCount : ActorBufActiveCondWithAc
 			return false;
 		}
 		BattleActorChar battleActorChar = _1._0024al();
-		foreach (BattleActorBase item in activeSkill._0024ZeA())
+		foreach (BattleActorBase item in activeSkill._0024XeA())
 		{
 			if (item != battleActorChar)
 			{
-				int num = ((m_isFriend != 1) ? item._0024BBC(m_range) : item._0024bBC(m_range));
-				if (PropertyCompare._0024Lf(m_operator, num, m_condCount))
+				int num = ((m_isFriend != 1) ? item._0024XFC(m_range) : item._0024xFC(m_range));
+				if (PropertyCompare._0024mf(m_operator, num, m_condCount))
 				{
 					return true;
 				}

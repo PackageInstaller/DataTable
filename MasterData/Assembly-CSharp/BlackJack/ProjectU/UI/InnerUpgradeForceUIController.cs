@@ -99,8 +99,8 @@ public class InnerUpgradeForceUIController : UIControllerBase
 	{
 		m_charId = _1;
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024Yhd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
 		if (characterInnerForceInfo != null && innerForceRefinedInfo != null)
 		{
 			UpdateProperties(_1, characterInnerForceInfo, innerForceRefinedInfo);
@@ -111,8 +111,8 @@ public class InnerUpgradeForceUIController : UIControllerBase
 	public void UpdateProperties(int _1)
 	{
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024Yhd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_charId);
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ((configDataInnerForceCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId) : null);
 		if (characterInnerForceInfo == null || innerForceRefinedInfo == null || configDataInnerForceRefinedTemplateInfo == null)
@@ -149,8 +149,8 @@ public class InnerUpgradeForceUIController : UIControllerBase
 	public void UpdateSlots()
 	{
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024Yhd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
 		if (characterInnerForceInfo != null && innerForceRefinedInfo != null)
 		{
 			m_slotParentCtrl.UpdateView(m_charId, innerForceRefinedInfo, _1: false);
@@ -179,7 +179,7 @@ public class InnerUpgradeForceUIController : UIControllerBase
 
 	private void PlayActiveEffect(int _1, List<UIPlayingEffectInfo> _1, UIProcess.ProcessExecMode _1, Action _1 = null)
 	{
-		List<InnerForceRefinedUnitInfo> list = (InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024Yhd())?.UnitInfos;
+		List<InnerForceRefinedUnitInfo> list = (InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024bmd())?.UnitInfos;
 		bool isSucess = false;
 		if (list != null)
 		{

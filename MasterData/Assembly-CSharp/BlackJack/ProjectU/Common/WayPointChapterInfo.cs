@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class WayPointChapterInfo
 {
 	[CompilerGenerated]
-	private int _0024huA;
+	private int _0024yVA;
 
 	[CompilerGenerated]
-	private bool _0024HuA;
+	private bool _0024YVA;
 
 	[CompilerGenerated]
-	private bool _0024iuA;
+	private bool _0024zVA;
 
 	[CompilerGenerated]
-	private bool _0024IuA;
+	private bool _0024ZVA;
 
 	public int ChapterId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024huA;
+			return _0024yVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024huA = value;
+			_0024yVA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class WayPointChapterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HuA;
+			return _0024YVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HuA = value;
+			_0024YVA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class WayPointChapterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iuA;
+			return _0024zVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iuA = value;
+			_0024zVA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class WayPointChapterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IuA;
+			return _0024ZVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IuA = value;
+			_0024ZVA = value;
 		}
 	}
 

@@ -56,7 +56,7 @@ public class GuildMemberItemScrollUIController : ScrollItemBaseUIController
 	{
 		get
 		{
-			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && memeberInfo != null && memeberInfo.Summary != null && memeberInfo.Summary.UserId == projectUPlayerContext.GamePlayer._0024PeD())
+			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && memeberInfo != null && memeberInfo.Summary != null && memeberInfo.Summary.UserId == projectUPlayerContext.GamePlayer._0024ojD())
 			{
 				return "Self";
 			}
@@ -77,7 +77,7 @@ public class GuildMemberItemScrollUIController : ScrollItemBaseUIController
 		{
 			UIUtility.SetPlayerHead(memeberInfo.Summary, m_head, m_rarity, m_headFrame);
 			TimeSpan timeSpan = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now) - memeberInfo.Summary.LogoutTime;
-			m_offlineText.text = (memeberInfo.Summary.Online ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(timeSpan));
+			m_offlineText.text = (memeberInfo.Summary.Online ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(timeSpan));
 			m_level.text = memeberInfo.Summary.Level.ToString();
 			m_name.text = memeberInfo.Summary.Name;
 			m_activityText.text = memeberInfo.ActivityPoint.ToString();

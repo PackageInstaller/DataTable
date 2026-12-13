@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleStageRecordGuildInfo
 {
 	[CompilerGenerated]
-	private ulong _0024nIA;
+	private ulong _0024qIA;
 
 	[CompilerGenerated]
-	private string _0024NIA;
+	private string _0024QIA;
 
 	public PlayerSimpleInfo Chairman = new PlayerSimpleInfo();
 
 	[CompilerGenerated]
-	private int _0024oIA;
+	private int _0024rIA;
 
 	[CompilerGenerated]
-	private int _0024OIA;
+	private int _0024RIA;
 
 	[CompilerGenerated]
-	private int _0024pIA;
+	private int _0024sIA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nIA;
+			return _0024qIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nIA = value;
+			_0024qIA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class GuildBattleStageRecordGuildInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NIA;
+			return _0024QIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NIA = value;
+			_0024QIA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class GuildBattleStageRecordGuildInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oIA;
+			return _0024rIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oIA = value;
+			_0024rIA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class GuildBattleStageRecordGuildInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OIA;
+			return _0024RIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OIA = value;
+			_0024RIA = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class GuildBattleStageRecordGuildInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pIA;
+			return _0024sIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pIA = value;
+			_0024sIA = value;
 		}
 	}
 }

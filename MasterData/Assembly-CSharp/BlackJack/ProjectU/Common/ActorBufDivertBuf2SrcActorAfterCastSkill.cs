@@ -10,7 +10,7 @@ public class ActorBufDivertBuf2SrcActorAfterCastSkill : ActorBufDivertBuf
 		m_bufFlow = m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		if (m_srcActorChar == null)
 		{
@@ -19,22 +19,22 @@ public class ActorBufDivertBuf2SrcActorAfterCastSkill : ActorBufDivertBuf
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSrcActor(m_srcActorChar);
 	}
 
-	protected override int _0024qGC()
+	protected override int _0024MlC()
 	{
 		return 0;
 	}
 
-	protected override int _0024QGC()
+	protected override int _0024nlC()
 	{
 		return 0;
 	}
 
-	protected override int _0024rGC()
+	protected override int _0024NlC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024RGC()
+	protected override int _0024olC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

@@ -109,14 +109,14 @@ public class GuildBattleScoreRankingUIController : UIControllerBase
 	private string GetRemainTimeTip(TimeSpan _1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Common_Remain));
+		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain));
 		if (_1.Days > 0)
 		{
-			string value = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+			string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 			stringBuilder.Append(_1.Days.ToString());
 			stringBuilder.Append(value);
 		}
-		string value2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
+		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
 		stringBuilder.Append(_1.Hours.ToString());
 		stringBuilder.Append(value2);
 		return stringBuilder.ToString();

@@ -91,7 +91,7 @@ public class JiuRuCompanionUIController : UIControllerBase
 	public UIProcess GetLevelCompUIProcess()
 	{
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024Ktd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
 		foreach (JiuRuCompanionLevelItemUIController levelItem in m_levelItemList)
 		{
 			if (!dictionary.ContainsKey(levelItem.Type))
@@ -153,16 +153,16 @@ public class JiuRuCompanionUIController : UIControllerBase
 				m_leveTabList.get_Item(j).SetActiveSafely(_1: false);
 			}
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 		if (iLBOperationalActivityBase != null)
 		{
-			string arg = iLBOperationalActivityBase._0024FCe().ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			string arg2 = iLBOperationalActivityBase._0024gCe().ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+			string arg = iLBOperationalActivityBase._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			string arg2 = iLBOperationalActivityBase._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityEnded));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
 		}
 		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = EquipSeparatorWrapper.GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_JiuruCompanion, _1);
 		m_equipSeparatorChuanGongObj.SetActiveSafely(equipSeparatorTypeInfoByActivity != null && equipSeparatorTypeInfoByActivity.CharKongFu > 0);
@@ -182,7 +182,7 @@ public class JiuRuCompanionUIController : UIControllerBase
 		{
 			rewardItem.UpdateItem(_1, _1);
 		}
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024Ktd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
 		m_resetButton.SetActiveSafely(dictionary.Count > 0);
 	}
 

@@ -151,7 +151,7 @@ public class HallBossUIController : UIControllerBase
 			int num2 = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (GameStaticVar.gamePlayer._0024ufd(battleAchievementId))
+				if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
 				{
 					num2++;
 				}

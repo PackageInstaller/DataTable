@@ -160,7 +160,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			{
 				foreach (BattleActorInfo hostTeamCanMoveActor in m_hostTeamCanMoveActors)
 				{
-					if (hostTeamCanMoveActor.BattleActor._0024QEC())
+					if (hostTeamCanMoveActor.BattleActor._0024MjC())
 					{
 						result = true;
 						break;
@@ -180,7 +180,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			{
 				foreach (BattleActorInfo hostTeamCanMoveActor in m_hostTeamCanMoveActors)
 				{
-					if (hostTeamCanMoveActor.BattleActor._0024QEC())
+					if (hostTeamCanMoveActor.BattleActor._0024MjC())
 					{
 						result = hostTeamCanMoveActor;
 						break;
@@ -386,8 +386,8 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	protected override void UpdateView()
 	{
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024fqd(ChatChannelType.Guild));
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
 		EventOnBattleWinConditionChange();
 		UpdateLingHangSkillInfo();
 	}
@@ -397,43 +397,43 @@ public class BattleUITask(string _1) : UITask(_1)
 		if (!m_registered)
 		{
 			m_registered = true;
-			Singleton<EventManager>.Instance._0024MNb(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
-			Singleton<EventManager>.Instance._0024MNb(EventID.BattleMessage_BattleTurnStarting, EventOnBattleTurnStarting);
-			Singleton<EventManager>.Instance._0024nNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnd);
-			Singleton<EventManager>.Instance._0024NNb<int, SkillTypeEnum>(EventID.SkillFunctionUISkillButtonClick, OnSkillButtonClick);
-			Singleton<EventManager>.Instance._0024NNb<BattleActorInfo, ISkill>(EventID.FaBaoSkillFunctionUISkillButtonClick, OnFaBaoSkillButtonClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.FaBaoSkillFunctionUIExpandButtonClick, OnFaBaoSkillFunctionExpandButtonClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.SkillFunctionUIReturnButtonClick, OnSkillReturnButtonClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.SkillFunctionUISkipButtonClick, OnStandbyButtonClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.SkillFunctionUISkillPreCancelButtonClick, OnPreCancelButtonClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.SkillFunctionUISkillCancleButtonClick, OnCancelButtonClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.SkillFunctionUISkillConfirmButtonClick, OnConfirmButtonClick);
-			Singleton<EventManager>.Instance._0024nNb<Vector2>(EventID.SceneCameraFingerOnClick, OnFingerClick);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
-			Singleton<EventManager>.Instance._0024nNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
-			Singleton<EventManager>.Instance._0024NNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
-			Singleton<EventManager>.Instance._0024NNb<int, Grid2D>(EventID.CombatFlow_OnCastSkillBegin, EventOnCastSkillBegin);
-			Singleton<EventManager>.Instance._0024MNb(EventID.CombatFlow_OnCastSkillEnd, EventOnCastSkillEnd);
-			Singleton<EventManager>.Instance._0024MNb(EventID.CombatFlow_OnCombatEndByTargetDead, OnCombatEndByTargetDead);
-			Singleton<EventManager>.Instance._0024MNb(EventID.CombatFlow_OnActionEnd, EventOnActorActionEnd);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.BattleEvent_ExtraAction, EventOnActorExtraAction);
-			Singleton<EventManager>.Instance._0024NNb<bool, bool>(EventID.Battle_SetAutoState, EventOnSetAutoState);
-			Singleton<EventManager>.Instance._0024nNb<CombatActorWrap>(EventID.CombatFlow_OnShowCombatUIPanel, EventOnShowCombatUIPane);
-			Singleton<EventManager>.Instance._0024oNb<BattleActorInfo, BattleActorInfo, int>(EventID.CombatFlow_OnShowActorBattleInfo, EventOnShowActorBattleInfo);
-			Singleton<EventManager>.Instance._0024ONb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-			Singleton<EventManager>.Instance._0024oNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
-			Singleton<EventManager>.Instance._0024nNb<ControllerId>(EventID.BattleActorOperatingTimeOut, BattleActorOperatingTimeOut);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.BattleActorSelect, EventOnBattleActorSelect);
-			Singleton<EventManager>.Instance._0024MNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.RemoveSceneActorBlood, EventOnRemoveSceneActorBlood);
-			Singleton<EventManager>.Instance._0024nNb<ControllerId>(EventID.BattleMessage_OnStartTeamQuitVote, EventOnStartTeamQuitVote);
-			Singleton<EventManager>.Instance._0024MNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
-			Singleton<EventManager>.Instance._0024MNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
-			Singleton<EventManager>.Instance._0024MNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.CombatFlow_OnActorExtraActive, EventOnActorExtraActive);
-			Singleton<EventManager>.Instance._0024nNb<BattleModeType>(EventID.Battle_BattleModeTypeChange, EventOnBattleModeTypeChange);
-			Singleton<EventManager>.Instance._0024MNb(EventID.WithDrawTurnEnd, EventOnWithDrawEnd);
+			Singleton<EventManager>.Instance._0024qNb(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
+			Singleton<EventManager>.Instance._0024qNb(EventID.BattleMessage_BattleTurnStarting, EventOnBattleTurnStarting);
+			Singleton<EventManager>.Instance._0024QNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnd);
+			Singleton<EventManager>.Instance._0024rNb<int, SkillTypeEnum>(EventID.SkillFunctionUISkillButtonClick, OnSkillButtonClick);
+			Singleton<EventManager>.Instance._0024rNb<BattleActorInfo, ISkill>(EventID.FaBaoSkillFunctionUISkillButtonClick, OnFaBaoSkillButtonClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.FaBaoSkillFunctionUIExpandButtonClick, OnFaBaoSkillFunctionExpandButtonClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SkillFunctionUIReturnButtonClick, OnSkillReturnButtonClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SkillFunctionUISkipButtonClick, OnStandbyButtonClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SkillFunctionUISkillPreCancelButtonClick, OnPreCancelButtonClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SkillFunctionUISkillCancleButtonClick, OnCancelButtonClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SkillFunctionUISkillConfirmButtonClick, OnConfirmButtonClick);
+			Singleton<EventManager>.Instance._0024QNb<Vector2>(EventID.SceneCameraFingerOnClick, OnFingerClick);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
+			Singleton<EventManager>.Instance._0024QNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
+			Singleton<EventManager>.Instance._0024rNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
+			Singleton<EventManager>.Instance._0024rNb<int, Grid2D>(EventID.CombatFlow_OnCastSkillBegin, EventOnCastSkillBegin);
+			Singleton<EventManager>.Instance._0024qNb(EventID.CombatFlow_OnCastSkillEnd, EventOnCastSkillEnd);
+			Singleton<EventManager>.Instance._0024qNb(EventID.CombatFlow_OnCombatEndByTargetDead, OnCombatEndByTargetDead);
+			Singleton<EventManager>.Instance._0024qNb(EventID.CombatFlow_OnActionEnd, EventOnActorActionEnd);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.BattleEvent_ExtraAction, EventOnActorExtraAction);
+			Singleton<EventManager>.Instance._0024rNb<bool, bool>(EventID.Battle_SetAutoState, EventOnSetAutoState);
+			Singleton<EventManager>.Instance._0024QNb<CombatActorWrap>(EventID.CombatFlow_OnShowCombatUIPanel, EventOnShowCombatUIPane);
+			Singleton<EventManager>.Instance._0024RNb<BattleActorInfo, BattleActorInfo, int>(EventID.CombatFlow_OnShowActorBattleInfo, EventOnShowActorBattleInfo);
+			Singleton<EventManager>.Instance._0024sNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+			Singleton<EventManager>.Instance._0024RNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
+			Singleton<EventManager>.Instance._0024QNb<ControllerId>(EventID.BattleActorOperatingTimeOut, BattleActorOperatingTimeOut);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.BattleActorSelect, EventOnBattleActorSelect);
+			Singleton<EventManager>.Instance._0024qNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.RemoveSceneActorBlood, EventOnRemoveSceneActorBlood);
+			Singleton<EventManager>.Instance._0024QNb<ControllerId>(EventID.BattleMessage_OnStartTeamQuitVote, EventOnStartTeamQuitVote);
+			Singleton<EventManager>.Instance._0024qNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnActorExtraActive, EventOnActorExtraActive);
+			Singleton<EventManager>.Instance._0024QNb<BattleModeType>(EventID.Battle_BattleModeTypeChange, EventOnBattleModeTypeChange);
+			Singleton<EventManager>.Instance._0024qNb(EventID.WithDrawTurnEnd, EventOnWithDrawEnd);
 			if (m_playerContext != null)
 			{
 				m_playerContext.EventOnReceiveChatMsg += RedPointOfChatMessage;
@@ -457,7 +457,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		BattleReplay4Online replay = m_playerContext.m_replay;
 		if (replay != null)
 		{
-			UpdateBattleCommandTime(replay._0024bNb());
+			UpdateBattleCommandTime(replay._0024ENb());
 		}
 	}
 
@@ -466,43 +466,43 @@ public class BattleUITask(string _1) : UITask(_1)
 		if (m_registered)
 		{
 			m_registered = false;
-			Singleton<EventManager>.Instance._0024pNb(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
-			Singleton<EventManager>.Instance._0024pNb(EventID.BattleMessage_BattleTurnStarting, EventOnBattleTurnStarting);
-			Singleton<EventManager>.Instance._0024PNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnd);
-			Singleton<EventManager>.Instance._0024qNb<int, SkillTypeEnum>(EventID.SkillFunctionUISkillButtonClick, OnSkillButtonClick);
-			Singleton<EventManager>.Instance._0024qNb<BattleActorInfo, ISkill>(EventID.FaBaoSkillFunctionUISkillButtonClick, OnFaBaoSkillButtonClick);
-			Singleton<EventManager>.Instance._0024pNb(EventID.FaBaoSkillFunctionUIExpandButtonClick, OnFaBaoSkillFunctionExpandButtonClick);
-			Singleton<EventManager>.Instance._0024pNb(EventID.SkillFunctionUIReturnButtonClick, OnSkillReturnButtonClick);
-			Singleton<EventManager>.Instance._0024pNb(EventID.SkillFunctionUISkipButtonClick, OnStandbyButtonClick);
-			Singleton<EventManager>.Instance._0024pNb(EventID.SkillFunctionUISkillPreCancelButtonClick, OnPreCancelButtonClick);
-			Singleton<EventManager>.Instance._0024pNb(EventID.SkillFunctionUISkillCancleButtonClick, OnCancelButtonClick);
-			Singleton<EventManager>.Instance._0024pNb(EventID.SkillFunctionUISkillConfirmButtonClick, OnConfirmButtonClick);
-			Singleton<EventManager>.Instance._0024PNb<Vector2>(EventID.SceneCameraFingerOnClick, OnFingerClick);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
-			Singleton<EventManager>.Instance._0024PNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
-			Singleton<EventManager>.Instance._0024qNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
-			Singleton<EventManager>.Instance._0024qNb<int, Grid2D>(EventID.CombatFlow_OnCastSkillBegin, EventOnCastSkillBegin);
-			Singleton<EventManager>.Instance._0024pNb(EventID.CombatFlow_OnCastSkillEnd, EventOnCastSkillEnd);
-			Singleton<EventManager>.Instance._0024pNb(EventID.CombatFlow_OnCombatEndByTargetDead, OnCombatEndByTargetDead);
-			Singleton<EventManager>.Instance._0024pNb(EventID.CombatFlow_OnActionEnd, EventOnActorActionEnd);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.BattleEvent_ExtraAction, EventOnActorExtraAction);
-			Singleton<EventManager>.Instance._0024qNb<bool, bool>(EventID.Battle_SetAutoState, EventOnSetAutoState);
-			Singleton<EventManager>.Instance._0024PNb<CombatActorWrap>(EventID.CombatFlow_OnShowCombatUIPanel, EventOnShowCombatUIPane);
-			Singleton<EventManager>.Instance._0024QNb<BattleActorInfo, BattleActorInfo, int>(EventID.CombatFlow_OnShowActorBattleInfo, EventOnShowActorBattleInfo);
-			Singleton<EventManager>.Instance._0024rNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-			Singleton<EventManager>.Instance._0024QNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
-			Singleton<EventManager>.Instance._0024PNb<ControllerId>(EventID.BattleActorOperatingTimeOut, BattleActorOperatingTimeOut);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.BattleActorSelect, EventOnBattleActorSelect);
-			Singleton<EventManager>.Instance._0024pNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.RemoveSceneActorBlood, EventOnRemoveSceneActorBlood);
-			Singleton<EventManager>.Instance._0024PNb<ControllerId>(EventID.BattleMessage_OnStartTeamQuitVote, EventOnStartTeamQuitVote);
-			Singleton<EventManager>.Instance._0024pNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
-			Singleton<EventManager>.Instance._0024pNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
-			Singleton<EventManager>.Instance._0024pNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.CombatFlow_OnActorExtraActive, EventOnActorExtraActive);
-			Singleton<EventManager>.Instance._0024PNb<BattleModeType>(EventID.Battle_BattleModeTypeChange, EventOnBattleModeTypeChange);
-			Singleton<EventManager>.Instance._0024pNb(EventID.WithDrawTurnEnd, EventOnWithDrawEnd);
+			Singleton<EventManager>.Instance._0024SNb(EventID.BattleMessage_MainBattleStart, EventOnBattleStart);
+			Singleton<EventManager>.Instance._0024SNb(EventID.BattleMessage_BattleTurnStarting, EventOnBattleTurnStarting);
+			Singleton<EventManager>.Instance._0024tNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnd);
+			Singleton<EventManager>.Instance._0024TNb<int, SkillTypeEnum>(EventID.SkillFunctionUISkillButtonClick, OnSkillButtonClick);
+			Singleton<EventManager>.Instance._0024TNb<BattleActorInfo, ISkill>(EventID.FaBaoSkillFunctionUISkillButtonClick, OnFaBaoSkillButtonClick);
+			Singleton<EventManager>.Instance._0024SNb(EventID.FaBaoSkillFunctionUIExpandButtonClick, OnFaBaoSkillFunctionExpandButtonClick);
+			Singleton<EventManager>.Instance._0024SNb(EventID.SkillFunctionUIReturnButtonClick, OnSkillReturnButtonClick);
+			Singleton<EventManager>.Instance._0024SNb(EventID.SkillFunctionUISkipButtonClick, OnStandbyButtonClick);
+			Singleton<EventManager>.Instance._0024SNb(EventID.SkillFunctionUISkillPreCancelButtonClick, OnPreCancelButtonClick);
+			Singleton<EventManager>.Instance._0024SNb(EventID.SkillFunctionUISkillCancleButtonClick, OnCancelButtonClick);
+			Singleton<EventManager>.Instance._0024SNb(EventID.SkillFunctionUISkillConfirmButtonClick, OnConfirmButtonClick);
+			Singleton<EventManager>.Instance._0024tNb<Vector2>(EventID.SceneCameraFingerOnClick, OnFingerClick);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
+			Singleton<EventManager>.Instance._0024tNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
+			Singleton<EventManager>.Instance._0024TNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
+			Singleton<EventManager>.Instance._0024TNb<int, Grid2D>(EventID.CombatFlow_OnCastSkillBegin, EventOnCastSkillBegin);
+			Singleton<EventManager>.Instance._0024SNb(EventID.CombatFlow_OnCastSkillEnd, EventOnCastSkillEnd);
+			Singleton<EventManager>.Instance._0024SNb(EventID.CombatFlow_OnCombatEndByTargetDead, OnCombatEndByTargetDead);
+			Singleton<EventManager>.Instance._0024SNb(EventID.CombatFlow_OnActionEnd, EventOnActorActionEnd);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.BattleEvent_ExtraAction, EventOnActorExtraAction);
+			Singleton<EventManager>.Instance._0024TNb<bool, bool>(EventID.Battle_SetAutoState, EventOnSetAutoState);
+			Singleton<EventManager>.Instance._0024tNb<CombatActorWrap>(EventID.CombatFlow_OnShowCombatUIPanel, EventOnShowCombatUIPane);
+			Singleton<EventManager>.Instance._0024uNb<BattleActorInfo, BattleActorInfo, int>(EventID.CombatFlow_OnShowActorBattleInfo, EventOnShowActorBattleInfo);
+			Singleton<EventManager>.Instance._0024UNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+			Singleton<EventManager>.Instance._0024uNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, BattleTeamActiving);
+			Singleton<EventManager>.Instance._0024tNb<ControllerId>(EventID.BattleActorOperatingTimeOut, BattleActorOperatingTimeOut);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.BattleActorSelect, EventOnBattleActorSelect);
+			Singleton<EventManager>.Instance._0024SNb(EventID.BattleWinConditionChange, EventOnBattleWinConditionChange);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.RemoveSceneActorBlood, EventOnRemoveSceneActorBlood);
+			Singleton<EventManager>.Instance._0024tNb<ControllerId>(EventID.BattleMessage_OnStartTeamQuitVote, EventOnStartTeamQuitVote);
+			Singleton<EventManager>.Instance._0024SNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
+			Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
+			Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnActorExtraActive, EventOnActorExtraActive);
+			Singleton<EventManager>.Instance._0024tNb<BattleModeType>(EventID.Battle_BattleModeTypeChange, EventOnBattleModeTypeChange);
+			Singleton<EventManager>.Instance._0024SNb(EventID.WithDrawTurnEnd, EventOnWithDrawEnd);
 			if (m_playerContext != null)
 			{
 				m_playerContext.EventOnReceiveChatMsg -= RedPointOfChatMessage;
@@ -575,9 +575,9 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	public void ShowPreBattleActorInfo(BattleActorInfo _1, BattleActorInfo _1, Action _1, Action _1, int _1, bool _1 = true)
 	{
-		BattleActorInfo battleActorInfo = _1._0024RTb(_1);
-		ActorSkillBase actorSkillBase = _1._0024lTb(_1);
-		BattleActorInfo battleActorInfo2 = _1._0024sTb(_1, actorSkillBase);
+		BattleActorInfo battleActorInfo = _1._0024wTb(_1);
+		ActorSkillBase actorSkillBase = _1._0024PTb(_1);
+		BattleActorInfo battleActorInfo2 = _1._0024WTb(_1, actorSkillBase);
 		bool hideCombatInfo = HideCombatInfo(_1);
 		m_battleCombatUIController.UpdateAndShowInfo(_1, battleActorInfo, _1, battleActorInfo2, _1, () =>
 		{
@@ -608,7 +608,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	public void StartWithdraw(bool _1)
 	{
-		m_mainCtrl.ShowOrHideContinueBattleButton(BattleHelper._0024hUb());
+		m_mainCtrl.ShowOrHideContinueBattleButton(BattleHelper._0024LUb());
 		BattleUIController mainCtrl = m_mainCtrl;
 		bool flag = (Singleton<BattleManager>.Instance.IsActiveContinuousBattle = false);
 		mainCtrl.UpdateContinueBattleState(flag);
@@ -638,25 +638,25 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	public void ShowFacilityInfo(Grid2D _1)
 	{
-		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1);
+		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1);
 		if (battleGrid == null)
 		{
 			return;
 		}
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		BattleActorFacilitie battleActorFacilitie = battleGrid._0024NH();
+		BattleActorFacilitie battleActorFacilitie = battleGrid._0024oH();
 		if (battleActorFacilitie != null)
 		{
-			BattleSceneFacilitie sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneFacilitie>(battleActorFacilitie._0024EbC());
+			BattleSceneFacilitie sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneFacilitie>(battleActorFacilitie._0024AFC());
 			if (sceneActor != null && sceneActor.IsVisible)
 			{
 				list.Add(battleActorFacilitie);
 			}
 		}
-		BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024oH();
+		BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024OH();
 		if (battleActorGroundBuf != null)
 		{
-			BattleSceneGBuf sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneGBuf>(battleActorGroundBuf._0024EbC());
+			BattleSceneGBuf sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneGBuf>(battleActorGroundBuf._0024AFC());
 			if (sceneActor2 != null && sceneActor2.IsVisible)
 			{
 				list.Add(battleActorGroundBuf);
@@ -761,13 +761,13 @@ public class BattleUITask(string _1) : UITask(_1)
 			OnSouShenTurnFinish();
 			return;
 		}
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnEnd);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnEnd);
 		m_turnFinashMessageBoxId = MessageBox.Show(text, () =>
 		{
 			Singleton<BattleModeHandler>.Instance.HideAllGridAndGridEffect();
 			BattleStaticVar.isPlayerTurnEnd = true;
 			BattleActorInfo actionActor = Singleton<BattleModeHandler>.Instance.ActionActor;
-			if (actionActor != null && ControllerUtility.HasControllerPermission(actionActor) && actionActor.BattleActor._0024LbC() && actionActor._0024utb(SceneActorType.Character))
+			if (actionActor != null && ControllerUtility.HasControllerPermission(actionActor) && actionActor.BattleActor._0024HFC() && actionActor._0024Ytb(SceneActorType.Character))
 			{
 				ActorActionEnd(Singleton<BattleModeHandler>.Instance.ActionActor);
 			}
@@ -785,7 +785,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void ChatButtonOnClick(UIControllerBase _1)
 	{
-		if ((BattleHelper._0024jUb(_1: false) || BattleHelper._0024IUb()) && !Singleton<BattleManager>.Instance.isReportReplay)
+		if ((BattleHelper._0024NUb(_1: false) || BattleHelper._0024nUb()) && !Singleton<BattleManager>.Instance.isReportReplay)
 		{
 			EmotionUITask.StartEmotionUITaskInBattle(new Vector2(114f, 298f));
 		}
@@ -811,7 +811,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void AutoCombatButtonOnClick(UIControllerBase _1)
 	{
-		BattleAutoPlayType autoBattleType = BattleStaticVar.mainBattle._0024eYC().AutoBattleType;
+		BattleAutoPlayType autoBattleType = BattleStaticVar.mainBattle._0024gdd().AutoBattleType;
 		if (m_mainCtrl.IsAutoFight)
 		{
 			SetAutoCombat(false, false);
@@ -823,7 +823,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			SetAutoCombat(true, false);
 			break;
 		case BattleAutoPlayType.BattleAutoPlayType_TipsTrasureBox:
-			if (BattleStaticVar.hasShowNotRecomendAutoBattleTips || !BattleStaticVar.mainBattle._0024GXA().Any())
+			if (BattleStaticVar.hasShowNotRecomendAutoBattleTips || !BattleStaticVar.mainBattle._0024iXA().Any())
 			{
 				SetAutoCombat(true, false);
 			}
@@ -853,7 +853,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_FightAuto, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_FightAuto, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_FightAuto);
 		}
@@ -864,11 +864,11 @@ public class BattleUITask(string _1) : UITask(_1)
 				return;
 			}
 			bool isAutoFight = m_mainCtrl.IsAutoFight;
-			if (isAutoFight && Singleton<BattleManager>.Instance.mainBattle._0024gyC())
+			if (isAutoFight && Singleton<BattleManager>.Instance.mainBattle._0024iCd())
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ArenaAutoBattleCannotCancel);
 			}
-			else if (BattleHelper._0024iUb() && !isAutoFight)
+			else if (BattleHelper._0024MUb() && !isAutoFight)
 			{
 				m_autoBattleMessageBoxId = MessageBox.Show(StringTableId.StringTableId_AutoBattleSecondConfirmTips, () =>
 				{
@@ -886,7 +886,7 @@ public class BattleUITask(string _1) : UITask(_1)
 	{
 		Singleton<BattleModeHandler>.Instance.SetUIState2Default();
 		m_mainCtrl.OnAutoBattleStateChange(BattleStaticVar.hostTeamControllerId, _1);
-		if (_1 && BattleHelper._0024hUb())
+		if (_1 && BattleHelper._0024LUb())
 		{
 			m_mainCtrl.ShowOrHideContinueBattleButton(_1: true);
 			return;
@@ -898,7 +898,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void AnimationSwitchButtonOnClick(UIControllerBase _1)
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SkipAnimation, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SkipAnimation, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SkipAnimation);
 			return;
@@ -929,7 +929,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void AnimationSpeedButtonOnClick(UIControllerBase _1)
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_TwoTimesSpeed, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_TwoTimesSpeed, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_TwoTimesSpeed);
 		}
@@ -960,18 +960,18 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void OnDanmuButtonClick(UIControllerBase _1)
 	{
-		if (!BattleHelper._0024EUb())
+		if (!BattleHelper._0024jUb())
 		{
 			m_mainCtrl.UpdateDanmuUIState(false, false);
 			return;
 		}
-		bool flag = BattleHelper._0024fUb();
+		bool flag = BattleHelper._0024JUb();
 		flag = !flag;
-		BattleHelper._0024FUb(flag);
+		BattleHelper._0024kUb(flag);
 		m_mainCtrl.UpdateDanmuUIState(_1: true, flag);
 		if (flag)
 		{
-			m_battleDanmuUIController.ShowCurTurnDanmaku(Singleton<BattleManager>.Instance.mainBattle._0024gUC() + 1);
+			m_battleDanmuUIController.ShowCurTurnDanmaku(Singleton<BattleManager>.Instance.mainBattle._0024izC() + 1);
 		}
 		else
 		{
@@ -987,12 +987,12 @@ public class BattleUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CannotSendEmptyDanmakuTip);
 			return;
 		}
-		if (BattleHelper._0024gUb())
+		if (BattleHelper._0024KUb())
 		{
 			DanmakuEntry danmakuEntry = new DanmakuEntry
 			{
-				Content = Singleton<SensitiveWordManager>.Instance._0024kdb("", danmuInputFieldValue),
-				UserId = m_playerContext.GamePlayer._0024PeD()
+				Content = Singleton<SensitiveWordManager>.Instance._0024Ldb("", danmuInputFieldValue),
+				UserId = m_playerContext.GamePlayer._0024ojD()
 			};
 			ShowOneDanmaku(danmakuEntry);
 			m_mainCtrl.CloseDanmuInputFieldPanel();
@@ -1001,7 +1001,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		PostDanmakuEntry postDanmakuEntry = new PostDanmakuEntry
 		{
 			Content = danmuInputFieldValue,
-			Turn = Singleton<BattleManager>.Instance.mainBattle._0024gUC() + 1
+			Turn = Singleton<BattleManager>.Instance.mainBattle._0024izC() + 1
 		};
 		if (BattleReportWallUtil.IsShowCurReportDanmoku)
 		{
@@ -1020,7 +1020,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void OnXunZiBtnClick(UIControllerBase _1)
 	{
-		CrosswordAchievementUITask.StartUITask(BattleStaticVar.mainBattle._0024eYC());
+		CrosswordAchievementUITask.StartUITask(BattleStaticVar.mainBattle._0024gdd());
 	}
 
 	private void OnSkipBattleButtonClick(UIControllerBase _1)
@@ -1035,7 +1035,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_WaitActionEndUseWithdrawButton);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_Regret, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_Regret, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Regret);
 			return;
@@ -1070,13 +1070,13 @@ public class BattleUITask(string _1) : UITask(_1)
 		}
 		try
 		{
-			int huanShouId = Singleton<BattleManager>.Instance.mainBattle._0024aTC(BattleStaticVar.hostTeamControllerId).HuanShouId;
-			if (!Singleton<BattleManager>.Instance.mainBattle._0024iUC(BattleStaticVar.hostTeamControllerId, huanShouId, out var _2))
+			int huanShouId = Singleton<BattleManager>.Instance.mainBattle._0024CyC(BattleStaticVar.hostTeamControllerId).HuanShouId;
+			if (!Singleton<BattleManager>.Instance.mainBattle._0024kzC(BattleStaticVar.hostTeamControllerId, huanShouId, out var _2))
 			{
 				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 				return;
 			}
-			IEnumerable<BattleGrid> enumerable = Singleton<BattleManager>.Instance.mainBattle._0024jUC(BattleStaticVar.hostTeamControllerId, huanShouId);
+			IEnumerable<BattleGrid> enumerable = Singleton<BattleManager>.Instance.mainBattle._0024lzC(BattleStaticVar.hostTeamControllerId, huanShouId);
 			if (enumerable != null && enumerable.Any())
 			{
 				Singleton<BattleModeHandler>.Instance.SetUIState2Default();
@@ -1125,8 +1125,8 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void OnRelicMissionClick(UIControllerBase _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024VUd();
-		int num2 = GameStaticVar.gamePlayer._0024wUd();
+		int num = GameStaticVar.gamePlayer._0024FZd();
+		int num2 = GameStaticVar.gamePlayer._0024gZd();
 		RelicBattleLevelInfo levelInfo = RelicBattleMainUtil.GetLevelInfo(num, num2);
 		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(num2);
 		RelicBattleMissionUITask.StartTask(levelInfo, configDataRelicBattleLevelInfo);
@@ -1142,7 +1142,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		SetAutoCombat(false, true);
 		if (!Singleton<WithdrawLocalHandler>.Instance.CanWithdraw())
 		{
-			if (!m_playerContext.GamePlayer._0024juD(m_mouthCardId))
+			if (!m_playerContext.GamePlayer._0024AZD(m_mouthCardId))
 			{
 				MessageBox.Show(StringTableId.StringTableId_InBattleBuyWithdrawTips, () =>
 				{
@@ -1283,7 +1283,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		Singleton<BattleModeHandler>.Instance.SmartFocusButtonClick(m_hostTeamCanMoveActors);
 		m_withdrawUIController.UpdateActionNumText();
 		EventOnBattleWinConditionChange();
-		if (BattleStaticVar.curTurnNum < maxTurnIndex + 1 && BattleHelper._0024sUb())
+		if (BattleStaticVar.curTurnNum < maxTurnIndex + 1 && BattleHelper._0024WUb())
 		{
 			MonoSingleton<WithDrawSnapShotLocalDataManager>.Instance.DeleteRangeTurn(BattleStaticVar.curTurnNum + 1, maxTurnIndex + 1);
 		}
@@ -1370,7 +1370,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateBattleTeamInfo();
 		m_isShowGridBorderLine = false;
 		Singleton<BattleSceneGridManager>.Instance.ShowOrHideGridBorderLine(m_isShowGridBorderLine);
-		m_mainCtrl.ShowOrHideGridBorderButton(BattleHelper._0024jUb() || BattleHelper._0024IUb());
+		m_mainCtrl.ShowOrHideGridBorderButton(BattleHelper._0024NUb() || BattleHelper._0024nUb());
 		UpdateGuildAttackInfo();
 		OnSouShenBattleStart();
 		m_mainCtrl.InitBossBasicInfo();
@@ -1378,17 +1378,17 @@ public class BattleUITask(string _1) : UITask(_1)
 		{
 		case BattleType.BattleType_AbysslChallenge:
 		{
-			int num5 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num5 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			IGamePlayer gamePlayer = m_playerContext.GamePlayer;
-			int num6 = gamePlayer._0024hfd()[0];
-			AbysslChallengeLevel abysslChallengeLevel = gamePlayer._0024tAD<AbysslChallengeLevel>(num6);
+			int num6 = gamePlayer._0024jJd()[0];
+			AbysslChallengeLevel abysslChallengeLevel = gamePlayer._0024RFD<AbysslChallengeLevel>(num6);
 			m_mainCtrl.InitBossDamageNum(num5, abysslChallengeLevel);
 			break;
 		}
 		case BattleType.BattleType_AbysslChallengeNewHard:
-			if (!BattleHelper._0024vUb())
+			if (!BattleHelper._0024ZUb())
 			{
-				int num4 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+				int num4 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 				m_mainCtrl.InitBossDamageNum(num4, null);
 			}
 			else
@@ -1399,7 +1399,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		case BattleType.BattleType_SouShenBoss:
 		case BattleType.BattleType_XiyouBoss:
 		{
-			int num2 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num2 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			m_mainCtrl.InitBossDamageNum(num2, null);
 			break;
 		}
@@ -1411,25 +1411,25 @@ public class BattleUITask(string _1) : UITask(_1)
 		case BattleType.BattleType_BotGameOldWorld:
 		case BattleType.BattleType_BotGameRewardOldWorld:
 		{
-			int num7 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num7 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			m_mainCtrl.InitBossDamageNum(num7, null);
 			break;
 		}
 		case BattleType.BattleType_BossChallenge:
 		{
-			if (!BattleHelper._0024avb())
+			if (!BattleHelper._0024Evb())
 			{
 				m_mainCtrl.DisableBossDamageNum();
 				break;
 			}
-			int num3 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num3 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			m_mainCtrl.InitBossDamageNum(num3, null);
 			break;
 		}
 		case BattleType.BattleType_SixXuanXu:
 			if (SixXuanXuUtil.IsChallengeBattle())
 			{
-				int num = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+				int num = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 				m_mainCtrl.InitBossDamageNum(num, null);
 			}
 			break;
@@ -1441,7 +1441,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void EventOnBattleTurnStarting()
 	{
-		if (Singleton<BattleManager>.Instance.mainBattle._0024gUC() == 0)
+		if (Singleton<BattleManager>.Instance.mainBattle._0024izC() == 0)
 		{
 			Singleton<BattleModeHandler>.Instance.UpdateDangerRange();
 		}
@@ -1472,12 +1472,12 @@ public class BattleUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			if (!actionActor._0024iTb(_1, out var _))
+			if (!actionActor._0024MTb(_1, out var _))
 			{
 				return;
 			}
-			ActorSkillBase actorSkillBase = actionActor._0024lTb(_1);
-			if (actorSkillBase == null || actorSkillBase._0024BoC() > 0)
+			ActorSkillBase actorSkillBase = actionActor._0024PTb(_1);
+			if (actorSkillBase == null || actorSkillBase._0024YsC() > 0)
 			{
 				Debug.LogError("skill is null skillConfig is null or skill is cding");
 				return;
@@ -1512,7 +1512,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		if (!Singleton<BattleManager>.Instance.isBusy && IsValid && _1 != null && _1 != null)
 		{
 			Singleton<BattleModeHandler>.Instance.ActionActor = _1;
-			int num = _1._0024AoC();
+			int num = _1._0024XsC();
 			ActorSkillBase actorSkillBase = _1 as ActorSkillBase;
 			if (ConfigDataLoader.Instance.GetConfigDataSkillInfo(num).GridSelectFormType == SkillFormType.SkillFormType_SingleGridOrSelf)
 			{
@@ -1592,7 +1592,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			{
 				Debug.LogError($"EventOnMoveSectionBegin {_1} actorId is not Exist");
 			}
-			else if (actor._0024Stb() || Singleton<BattleManager>.Instance.mainBattle._0024gyC() || !ControllerUtility.HasControllerPermission(actor))
+			else if (actor._0024xtb() || Singleton<BattleManager>.Instance.mainBattle._0024iCd() || !ControllerUtility.HasControllerPermission(actor))
 			{
 				FinishActorActionRemainTimingForPeakArea();
 				Singleton<BattleModeHandler>.Instance.HideAllGridAndGridEffect();
@@ -1621,12 +1621,12 @@ public class BattleUITask(string _1) : UITask(_1)
 			Debug.LogError("in EventOnMoveSectionEnd, actorInfo or sceneActor is null! ");
 			return;
 		}
-		if (Grid2D._0024ZEb(actor.Location, actor.RawLocation))
+		if (Grid2D._0024bfb(actor.Location, actor.RawLocation))
 		{
 			Singleton<BattleSceneGridManager>.Instance.AddGirdSomeEfx(actor.Location, GridEffectType.Active);
 			Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
 		}
-		if (!battleSceneActor.IsCancelMoveAction && Grid2D._0024ZEb(Singleton<BattleModeHandler>.Instance.TargetGrid, actor.RawLocation) && EventOnMoveEnd != null)
+		if (!battleSceneActor.IsCancelMoveAction && Grid2D._0024bfb(Singleton<BattleModeHandler>.Instance.TargetGrid, actor.RawLocation) && EventOnMoveEnd != null)
 		{
 			EventOnMoveEnd();
 			EventOnMoveEnd = null;
@@ -1785,9 +1785,9 @@ public class BattleUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		if ((BattleHelper._0024EUb() && BattleHelper._0024fUb()) & _1)
+		if ((BattleHelper._0024jUb() && BattleHelper._0024JUb()) & _1)
 		{
-			if (!BattleHelper._0024gUb() && BattleStaticVar.curTurnNum == 1 && !BattleReportWallUtil.IsShowCurReportDanmoku)
+			if (!BattleHelper._0024KUb() && BattleStaticVar.curTurnNum == 1 && !BattleReportWallUtil.IsShowCurReportDanmoku)
 			{
 				StartGetDanmuReqNetTask();
 			}
@@ -1796,8 +1796,8 @@ public class BattleUITask(string _1) : UITask(_1)
 				ShowCurTurnDanmaku(BattleStaticVar.curTurnNum);
 			}
 		}
-		m_mainCtrl.UpdateWeatherSkill(Singleton<BattleManager>.Instance.mainBattle._0024TYC());
-		m_mainCtrl.UpdateEnclosureSkill(Singleton<BattleManager>.Instance.mainBattle._0024UYC());
+		m_mainCtrl.UpdateWeatherSkill(Singleton<BattleManager>.Instance.mainBattle._0024Vdd());
+		m_mainCtrl.UpdateEnclosureSkill(Singleton<BattleManager>.Instance.mainBattle._0024Wdd());
 		Singleton<BattleModeHandler>.Instance.ActionEnd(_1: false);
 		Singleton<BattleModeHandler>.Instance.UpdateDangerRange();
 		m_mainCtrl.ShowOrHideFaBaoSkillFunctionUI(_1 == BattleStaticVar.hostTeamCamp, false, false);
@@ -1830,7 +1830,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void UpdateActorActionRemainTimeForSouShen()
 	{
-		if (CheckIsInBattle() && BattleStaticVar.isInMainBattleState && BattleHelper._0024IUb())
+		if (CheckIsInBattle() && BattleStaticVar.isInMainBattleState && BattleHelper._0024nUb())
 		{
 			m_timingFlag = true;
 			m_timeOutFireEventFlag = true;
@@ -1840,7 +1840,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			}
 			else
 			{
-				m_battleActionTime = (float)(BattleBase._0024GuC() - m_playerContext.GetCurrServerTime()).TotalSeconds;
+				m_battleActionTime = (float)(BattleBase._0024IYC() - m_playerContext.GetCurrServerTime()).TotalSeconds;
 			}
 			m_mainCtrl.StartActorActionRemainTiming(BattleStaticVar.ActiveTeamControllerId);
 			m_mainCtrl.UpdateActorActionRemainTime(m_battleActionTime, 0f, BattleStaticVar.ActiveTeamControllerId);
@@ -1853,9 +1853,9 @@ public class BattleUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		if (m_timeOut2ActorWaitOperation && (BattleHelper._0024jUb() || BattleHelper._0024IUb()))
+		if (m_timeOut2ActorWaitOperation && (BattleHelper._0024NUb() || BattleHelper._0024nUb()))
 		{
-			if (BattleHelper._0024jUb())
+			if (BattleHelper._0024NUb())
 			{
 				m_timeOut2ActorWaitOperation = false;
 				BattleActorInfo battleActorInfo = Singleton<BattleModeHandler>.Instance.ActionActor;
@@ -1863,7 +1863,7 @@ public class BattleUITask(string _1) : UITask(_1)
 				{
 					battleActorInfo = ForceActionActor;
 				}
-				else if (battleActorInfo == null || !battleActorInfo._0024rtb() || !ControllerUtility.HasControllerPermission(battleActorInfo))
+				else if (battleActorInfo == null || !battleActorInfo._0024Vtb() || !ControllerUtility.HasControllerPermission(battleActorInfo))
 				{
 					UpdateSmartFocusButtonInfo();
 					if (m_hostTeamCanMoveActors.Count > 0)
@@ -1873,7 +1873,7 @@ public class BattleUITask(string _1) : UITask(_1)
 				}
 				ActorActionEnd(battleActorInfo, _1: true);
 			}
-			else if (BattleHelper._0024IUb())
+			else if (BattleHelper._0024nUb())
 			{
 				ConfirmEndTurn();
 			}
@@ -1895,13 +1895,13 @@ public class BattleUITask(string _1) : UITask(_1)
 		switch (_1)
 		{
 		case ChatChannelType.Wisper:
-			if (_1.m_playerInfo.UserId != m_playerContext.GamePlayer._0024PeD())
+			if (_1.m_playerInfo.UserId != m_playerContext.GamePlayer._0024ojD())
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
 			}
 			break;
 		case ChatChannelType.Guild:
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024fqd(ChatChannelType.Guild));
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
 			break;
 		}
 	}
@@ -1958,8 +1958,8 @@ public class BattleUITask(string _1) : UITask(_1)
 		bool flag2 = false;
 		foreach (IBattleCommand item in _1)
 		{
-			BattleCommandType battleCommandType = item._0024ndd();
-			IRawBattleCommand rawBattleCommand = item._0024Ndd();
+			BattleCommandType battleCommandType = item._0024pHd();
+			IRawBattleCommand rawBattleCommand = item._0024PHd();
 			if (battleCommandType == BattleCommandType.FormationConfirm)
 			{
 				RawBattleCommandFormationConfirm rawBattleCommandFormationConfirm = rawBattleCommand as RawBattleCommandFormationConfirm;
@@ -2026,7 +2026,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		{
 			SetCommonButtonState(BattleUILayoutEnum.BasicCommonButton);
 		}
-		else if (BattleHelper._0024iUb() && !BattleHelper._0024IUb())
+		else if (BattleHelper._0024MUb() && !BattleHelper._0024nUb())
 		{
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
 			if (actor == null)
@@ -2038,18 +2038,18 @@ public class BattleUITask(string _1) : UITask(_1)
 			if (m_lastExecuteTime > 0)
 			{
 				TimeSpan timeSpan = m_playerContext.GetCurrServerTime() - new DateTime(m_lastExecuteTime);
-				m_battleActionTime = (float)BattleBase._0024rXA() / 1000f - (float)timeSpan.TotalSeconds;
+				m_battleActionTime = (float)BattleBase._0024SXA() / 1000f - (float)timeSpan.TotalSeconds;
 			}
 			else
 			{
 				int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaFirstTurnExtraTime);
-				m_battleActionTime = (float)BattleBase._0024rXA() / 1000f + (float)configDataConfigableConstInt;
+				m_battleActionTime = (float)BattleBase._0024SXA() / 1000f + (float)configDataConfigableConstInt;
 				if (m_formationConfirmTime > 0)
 				{
 					m_battleActionTime -= (float)(m_playerContext.GetCurrServerTime() - new DateTime(m_formationConfirmTime)).TotalSeconds;
 				}
 			}
-			if (BattleHelper._0024jUb(_1: false) && !m_isGameSessionReconnecting)
+			if (BattleHelper._0024NUb(_1: false) && !m_isGameSessionReconnecting)
 			{
 				int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_MockActorActionTimeOut) * 2;
 				if (m_battleActionTime < (float)num)
@@ -2058,7 +2058,7 @@ public class BattleUITask(string _1) : UITask(_1)
 				}
 			}
 			m_oneSecond = 0f;
-			float num2 = (float)BattleBase._0024nXA(BattleStaticVar.ActiveTeamControllerId) / 1000f;
+			float num2 = (float)BattleBase._0024OXA(BattleStaticVar.ActiveTeamControllerId) / 1000f;
 			m_mainCtrl.StartActorActionRemainTiming(actor.ControllerId);
 			m_mainCtrl.UpdateActorActionRemainTime(m_battleActionTime, num2, BattleStaticVar.ActiveTeamControllerId);
 		}
@@ -2071,7 +2071,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void TickPlayerTimeText(float _1)
 	{
-		float num = (float)(int)BattleBase._0024nXA(BattleStaticVar.ActiveTeamControllerId) / 1000f;
+		float num = (float)(int)BattleBase._0024OXA(BattleStaticVar.ActiveTeamControllerId) / 1000f;
 		if (m_battleActionTime + num > 0f)
 		{
 			m_oneSecond += _1;
@@ -2084,7 +2084,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		}
 		else if (m_timeOutFireEventFlag && BattleStaticVar.activeTeam != null)
 		{
-			BattleActorOperatingTimeOut(BattleStaticVar.activeTeam._0024rHA());
+			BattleActorOperatingTimeOut(BattleStaticVar.activeTeam._0024oHA());
 			m_timingFlag = false;
 			m_battleActionTime = 0f;
 		}
@@ -2093,16 +2093,16 @@ public class BattleUITask(string _1) : UITask(_1)
 	private void EventOnBattleWinConditionChange()
 	{
 		string text = string.Empty;
-		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024SyC();
+		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024UCd();
 		if (battleCompReferee != null)
 		{
-			if (BattleHelper._0024iUb())
+			if (BattleHelper._0024MUb())
 			{
-				text = battleCompReferee._0024NVC();
+				text = battleCompReferee._0024Pad();
 			}
 			else
 			{
-				text = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024NVC() : battleCompReferee._0024OVC());
+				text = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024Pad() : battleCompReferee._0024Qad());
 			}
 		}
 		m_mainCtrl.UpdateConditionValue(text);
@@ -2121,9 +2121,9 @@ public class BattleUITask(string _1) : UITask(_1)
 		UpdateSmartFocusButtonInfo();
 		if (BattleStaticVar.isTeamUpMode && BattleBase != null)
 		{
-			if (BattleBase._0024MZC())
+			if (BattleBase._0024Oed())
 			{
-				TeamQuitVoteInfo teamQuitVoteInfo = BattleBase._0024nZC();
+				TeamQuitVoteInfo teamQuitVoteInfo = BattleBase._0024ped();
 				Debug.Log($"[Battle] IsOnTeamQuitVote: true, IsConfirmQuit: {teamQuitVoteInfo.m_isConfirmQuit}");
 				BattleVoteRetreatUITask.StartUITask();
 			}
@@ -2138,29 +2138,29 @@ public class BattleUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.BattleWinConditionChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.BattleWinConditionChange);
 		}
-		m_mainCtrl.UpdateWeatherSkill(Singleton<BattleManager>.Instance.mainBattle._0024TYC());
-		m_mainCtrl.UpdateEnclosureSkill(Singleton<BattleManager>.Instance.mainBattle._0024UYC());
+		m_mainCtrl.UpdateWeatherSkill(Singleton<BattleManager>.Instance.mainBattle._0024Vdd());
+		m_mainCtrl.UpdateEnclosureSkill(Singleton<BattleManager>.Instance.mainBattle._0024Wdd());
 		m_mainCtrl.UpdateFaBaoSkillFunctionInfo(_1: true);
-		int num = Singleton<BattleManager>.Instance.mainBattle._0024yZC();
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024aEd();
 		UpdateMoraleInfo(num, num);
 		UpdateBossBasicInfo();
 		switch (BattleStaticVar.battleType)
 		{
 		case BattleType.BattleType_AbysslChallenge:
 		{
-			int num6 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num6 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			IGamePlayer gamePlayer = m_playerContext.GamePlayer;
-			int num7 = gamePlayer._0024hfd()[0];
-			AbysslChallengeLevel abysslChallengeLevel = gamePlayer._0024tAD<AbysslChallengeLevel>(num7);
+			int num7 = gamePlayer._0024jJd()[0];
+			AbysslChallengeLevel abysslChallengeLevel = gamePlayer._0024RFD<AbysslChallengeLevel>(num7);
 			m_mainCtrl.InitBossDamageNum(num6, abysslChallengeLevel);
 			break;
 		}
 		case BattleType.BattleType_AbysslChallengeNewHard:
-			if (!BattleHelper._0024vUb())
+			if (!BattleHelper._0024ZUb())
 			{
-				int num5 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+				int num5 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 				m_mainCtrl.InitBossDamageNum(num5, null);
 			}
 			else
@@ -2171,13 +2171,13 @@ public class BattleUITask(string _1) : UITask(_1)
 		case BattleType.BattleType_SouShenBoss:
 		case BattleType.BattleType_XiyouBoss:
 		{
-			int num3 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num3 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			m_mainCtrl.InitBossDamageNum(num3, null);
 			break;
 		}
 		case BattleType.BattleType_AbyssReappear:
 		{
-			int num9 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num9 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			m_mainCtrl.InitBossDamageNum(num9, null);
 			break;
 		}
@@ -2186,25 +2186,25 @@ public class BattleUITask(string _1) : UITask(_1)
 		case BattleType.BattleType_BotGameOldWorld:
 		case BattleType.BattleType_BotGameRewardOldWorld:
 		{
-			int num8 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num8 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			m_mainCtrl.InitBossDamageNum(num8, null);
 			break;
 		}
 		case BattleType.BattleType_BossChallenge:
 		{
-			if (!BattleHelper._0024avb())
+			if (!BattleHelper._0024Evb())
 			{
 				m_mainCtrl.DisableBossDamageNum();
 				break;
 			}
-			int num4 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+			int num4 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 			m_mainCtrl.InitBossDamageNum(num4, null);
 			break;
 		}
 		case BattleType.BattleType_SixXuanXu:
 			if (SixXuanXuUtil.IsChallengeBattle())
 			{
-				int num2 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+				int num2 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 				m_mainCtrl.InitBossDamageNum(num2, null);
 			}
 			break;
@@ -2238,7 +2238,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			m_hostTeamCanMoveActors = new List<BattleActorInfo>();
 		}
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
-		if (actor != null && actor._0024rtb() && actor._0024utb(SceneActorType.Character) && !m_hostTeamCanMoveActors.Contains(actor) && !actor._0024Vtb())
+		if (actor != null && actor._0024Vtb() && actor._0024Ytb(SceneActorType.Character) && !m_hostTeamCanMoveActors.Contains(actor) && !actor._0024aTb())
 		{
 			m_hostTeamCanMoveActors.Add(actor);
 			int totalCanMoveActorCount = GetTotalCanMoveActorCount();
@@ -2261,7 +2261,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void FinishActorActionRemainTimingForPeakArea()
 	{
-		if (!BattleHelper._0024IUb())
+		if (!BattleHelper._0024nUb())
 		{
 			m_timeOutFireEventFlag = false;
 			m_mainCtrl.FinishActorActionRemainTiming();
@@ -2270,7 +2270,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void FinishActorActionRemainTimingForSouShenPvp()
 	{
-		if (BattleHelper._0024IUb())
+		if (BattleHelper._0024nUb())
 		{
 			m_timeOutFireEventFlag = false;
 			m_mainCtrl.FinishActorActionRemainTiming();
@@ -2279,7 +2279,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void ActorActionEnd(BattleActorInfo _1, bool _1 = false)
 	{
-		if (_1 != null && BattleBase._0024fWA(_1.ControllerId, _1.ActorId))
+		if (_1 != null && BattleBase._0024GWA(_1.ControllerId, _1.ActorId))
 		{
 			if (m_battleCombatUIController != null && m_battleCombatUIController.m_isOpened)
 			{
@@ -2291,7 +2291,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			{
 				sceneActor.SaveActorCurrentDir();
 			}
-			uint num = (_1 ? BattleBase._0024NXA() : 0u);
+			uint num = (_1 ? BattleBase._0024pXA() : 0u);
 			if (m_playerContext.ManualActionCtxMakeWait(_1.ControllerId, _1.ActorId, _1.RawLocation, _1: false, out var _, num))
 			{
 				Debug.Log($"[BattleAction] {_1.Name} ({_1.CharacterId}_{_1.ActorId}) ActorActionEnd, RawLocation {_1.RawLocation}");
@@ -2301,7 +2301,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private bool CheckIsInBattle()
 	{
-		if (BattleBase != null && BattleBase._0024eYC().IsSkipBattle)
+		if (BattleBase != null && BattleBase._0024gdd().IsSkipBattle)
 		{
 			return false;
 		}
@@ -2341,7 +2341,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		m_hostTeamCanMoveActors.Clear();
 		foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 		{
-			if (ControllerUtility.HasControllerPermission(item) && BattleStaticVar.activeTeam != null && item._0024utb(SceneActorType.Character) && item.ControllerId == BattleStaticVar.activeTeam._0024rHA() && !item._0024Vtb() && item._0024rtb())
+			if (ControllerUtility.HasControllerPermission(item) && BattleStaticVar.activeTeam != null && item._0024Ytb(SceneActorType.Character) && item.ControllerId == BattleStaticVar.activeTeam._0024oHA() && !item._0024aTb() && item._0024Vtb())
 			{
 				m_hostTeamCanMoveActors.Add(item);
 			}
@@ -2350,11 +2350,11 @@ public class BattleUITask(string _1) : UITask(_1)
 		{
 			m_hostTeamCanMoveActors.Sort((BattleActorInfo battleActorInfo, BattleActorInfo battleActorInfo2) =>
 			{
-				if (battleActorInfo._0024STb() > battleActorInfo2._0024STb())
+				if (battleActorInfo._0024xTb() > battleActorInfo2._0024xTb())
 				{
 					return -1;
 				}
-				return (battleActorInfo._0024STb() < battleActorInfo2._0024STb()) ? 1 : 0;
+				return (battleActorInfo._0024xTb() < battleActorInfo2._0024xTb()) ? 1 : 0;
 			});
 		}
 		int totalCanMoveActorCount = GetTotalCanMoveActorCount();
@@ -2366,7 +2366,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		int num = 0;
 		foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 		{
-			if (ControllerUtility.HasControllerPermission(item) && BattleStaticVar.activeTeam != null && item._0024utb(SceneActorType.Character) && item.ControllerId == BattleStaticVar.activeTeam._0024rHA() && !item._0024Vtb())
+			if (ControllerUtility.HasControllerPermission(item) && BattleStaticVar.activeTeam != null && item._0024Ytb(SceneActorType.Character) && item.ControllerId == BattleStaticVar.activeTeam._0024oHA() && !item._0024aTb())
 			{
 				num++;
 			}
@@ -2381,7 +2381,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			m_guildAttackTimingFlag = false;
 			return;
 		}
-		GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = m_playerContext.GamePlayer._0024BVD();
+		GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = m_playerContext.GamePlayer._0024tAe();
 		if (guildBattleAttackBattleInfo == null || guildBattleAttackBattleInfo.FormationInfo == null || guildBattleAttackBattleInfo.FormationInfo.ActorDetailInfos == null)
 		{
 			return;
@@ -2392,7 +2392,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			list.Add(actorDetailInfo.m_charIntanceInfo.m_charId);
 		}
 		m_mainCtrl.UpdateGuildFetterInfo(list);
-		m_mainCtrl.UpdateGuildAttackTimeText(BattleHelper._0024MUb());
+		m_mainCtrl.UpdateGuildAttackTimeText(BattleHelper._0024rUb());
 		m_mainCtrl.ShowOrHideGuildAttackRemainTime(_1: true);
 		m_oneSecond = 0f;
 		m_guildAttackTimingFlag = true;
@@ -2401,11 +2401,11 @@ public class BattleUITask(string _1) : UITask(_1)
 	private void UpdateLingHangSkillInfo()
 	{
 		int num = 0;
-		if (BattleHelper._0024PUb())
+		if (BattleHelper._0024uUb())
 		{
 			foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 			{
-				if (item.ControllerId == BattleStaticVar.hostTeamControllerId && item._0024utb(SceneActorType.Character) && !item.BattleActor._0024QbC() && GameStaticVar.gamePlayer._0024ysd(item.CharacterId))
+				if (item.ControllerId == BattleStaticVar.hostTeamControllerId && item._0024Ytb(SceneActorType.Character) && !item.BattleActor._0024MFC() && GameStaticVar.gamePlayer._0024cxd(item.CharacterId))
 				{
 					num = item.CharacterId;
 					break;
@@ -2428,7 +2428,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_oneSecond--;
-		int num = BattleHelper._0024MUb();
+		int num = BattleHelper._0024rUb();
 		if (num > 0)
 		{
 			m_mainCtrl.UpdateGuildAttackTimeText(num);
@@ -2439,14 +2439,14 @@ public class BattleUITask(string _1) : UITask(_1)
 		m_guildAttackTimingFlag = false;
 		if (Singleton<BattleManager>.HasInstance)
 		{
-			m_playerContext.GiveUp(BattleStaticVar.hostTeam._0024rHA(), out var _);
+			m_playerContext.GiveUp(BattleStaticVar.hostTeam._0024oHA(), out var _);
 		}
 	}
 
 	private void StartGetDanmuReqNetTask()
 	{
 		BattleType battleType = BattleStaticVar.battleType;
-		int iD = Singleton<BattleManager>.Instance.mainBattle._0024eYC().ID;
+		int iD = Singleton<BattleManager>.Instance.mainBattle._0024gdd().ID;
 		GetLevelDanmakuReqNetTask getLevelDanmakuReqNetTask = new GetLevelDanmakuReqNetTask((int)battleType, iD);
 		getLevelDanmakuReqNetTask.EventOnStop += (Task task) =>
 		{
@@ -2461,7 +2461,7 @@ public class BattleUITask(string _1) : UITask(_1)
 	private void StartPosttDanmuReqNetTask(PostDanmakuEntry _1)
 	{
 		BattleType battleType = BattleStaticVar.battleType;
-		int iD = Singleton<BattleManager>.Instance.mainBattle._0024eYC().ID;
+		int iD = Singleton<BattleManager>.Instance.mainBattle._0024gdd().ID;
 		PostLevelDanmakuReqNetTask postLevelDanmakuReqNetTask = new PostLevelDanmakuReqNetTask((int)battleType, iD, _1);
 		postLevelDanmakuReqNetTask.EventOnStop += (Task task) =>
 		{
@@ -2638,29 +2638,29 @@ public class BattleUITask(string _1) : UITask(_1)
 			m_mainCtrl.EventOnCardDetailUIClose += OnCardInfoUIClose;
 			m_mainCtrl.m_battleCardCharInfoUI.EventOnShowSkillDes += OnSkillDescBtnClick;
 			m_mainCtrl.m_battleCardYokaiInfoUI.EventOnShowSkillDes += OnSkillDescBtnClick;
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardOnDrag, EventOnHandItemOnDrag);
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragBegin, EventOnHandItemDragBegin);
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, EventOnHandItemDragEnd);
-			Singleton<EventManager>.Instance._0024nNb<BattleCardInstanceInfo>(EventID.SouShenBattleCardHistoryCardItemClick, OnCardHistoryItemClick);
-			Singleton<EventManager>.Instance._0024nNb<BattleCardInstanceInfo>(EventID.SouShenBattleHandCardOnClick, OnHandItemClick);
-			Singleton<EventManager>.Instance._0024nNb<bool>(EventID.SouShenBattleHistoryCloseEnd, OnCardHistoryCloseEnd);
-			Singleton<EventManager>.Instance._0024oNb<BattleSouShenCard, bool, Action>(EventID.SouShenBattlePutCardIntoHand, OnPlayPutCardIntoHand);
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenCard, Action>(EventID.SouShenBattleCardDiscard, OnPlayCardDiscard);
-			Singleton<EventManager>.Instance._0024MNb(EventID.SouShenBattleRefinerSkillBtnClick, OnRefinerSkillBtnClick);
-			Singleton<EventManager>.Instance._0024nNb<SouShenCardTargetData>(EventID.SouShenBattlePlayerStartPlayCard, OnPlayerStartPlayCard);
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, OnPlayerPlayedCard);
-			Singleton<EventManager>.Instance._0024oNb<List<BattleSouShenCard>, SouShenCardRemoveSrcType, Action>(EventID.SouShenBattleRemoveCardFromHand, OnPlayerRemoveCard);
-			Singleton<EventManager>.Instance._0024MNb(EventID.SouShenBattleRefreshFinishBtn, RefreshFinishBtn);
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillOnDrag, EventOnRefinerSkillOnDrag);
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragBegin, EventOnRefinerSkillDragBegin);
-			Singleton<EventManager>.Instance._0024NNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, EventOnRefinerSkillDragEnd);
-			Singleton<EventManager>.Instance._0024oNb<int, Action, bool>(EventID.SouShenBattleCardCostUpdate, OnPlayerCardCostManaUpdate);
-			Singleton<EventManager>.Instance._0024NNb<List<int>, Action>(EventID.SouShenBattlePutHandCardIntoLib, OnPlayerPutHandCardIntoLib);
-			Singleton<EventManager>.Instance._0024nNb<CardRecord>(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, OnCardHistoryRefinerSkillItemClick);
-			Singleton<EventManager>.Instance._0024nNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
-			Singleton<EventManager>.Instance._0024oNb<List<BattleSouShenCard>, List<BattleSouShenCard>, Action>(EventID.SouShenBattleReplaceHandCards, OnReplaceHandCards);
-			Singleton<EventManager>.Instance._0024nNb<Action>(EventID.SouShenBattleDamageToRefiner, OnDamageToRefiner);
-			if (BattleHelper._0024RUb())
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardOnDrag, EventOnHandItemOnDrag);
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragBegin, EventOnHandItemDragBegin);
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, EventOnHandItemDragEnd);
+			Singleton<EventManager>.Instance._0024QNb<BattleCardInstanceInfo>(EventID.SouShenBattleCardHistoryCardItemClick, OnCardHistoryItemClick);
+			Singleton<EventManager>.Instance._0024QNb<BattleCardInstanceInfo>(EventID.SouShenBattleHandCardOnClick, OnHandItemClick);
+			Singleton<EventManager>.Instance._0024QNb<bool>(EventID.SouShenBattleHistoryCloseEnd, OnCardHistoryCloseEnd);
+			Singleton<EventManager>.Instance._0024RNb<BattleSouShenCard, bool, Action>(EventID.SouShenBattlePutCardIntoHand, OnPlayPutCardIntoHand);
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenCard, Action>(EventID.SouShenBattleCardDiscard, OnPlayCardDiscard);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SouShenBattleRefinerSkillBtnClick, OnRefinerSkillBtnClick);
+			Singleton<EventManager>.Instance._0024QNb<SouShenCardTargetData>(EventID.SouShenBattlePlayerStartPlayCard, OnPlayerStartPlayCard);
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, OnPlayerPlayedCard);
+			Singleton<EventManager>.Instance._0024RNb<List<BattleSouShenCard>, SouShenCardRemoveSrcType, Action>(EventID.SouShenBattleRemoveCardFromHand, OnPlayerRemoveCard);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SouShenBattleRefreshFinishBtn, RefreshFinishBtn);
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillOnDrag, EventOnRefinerSkillOnDrag);
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragBegin, EventOnRefinerSkillDragBegin);
+			Singleton<EventManager>.Instance._0024rNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, EventOnRefinerSkillDragEnd);
+			Singleton<EventManager>.Instance._0024RNb<int, Action, bool>(EventID.SouShenBattleCardCostUpdate, OnPlayerCardCostManaUpdate);
+			Singleton<EventManager>.Instance._0024rNb<List<int>, Action>(EventID.SouShenBattlePutHandCardIntoLib, OnPlayerPutHandCardIntoLib);
+			Singleton<EventManager>.Instance._0024QNb<CardRecord>(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, OnCardHistoryRefinerSkillItemClick);
+			Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
+			Singleton<EventManager>.Instance._0024RNb<List<BattleSouShenCard>, List<BattleSouShenCard>, Action>(EventID.SouShenBattleReplaceHandCards, OnReplaceHandCards);
+			Singleton<EventManager>.Instance._0024QNb<Action>(EventID.SouShenBattleDamageToRefiner, OnDamageToRefiner);
+			if (BattleHelper._0024wUb())
 			{
 				m_mainCtrl.SetButtonClickListener("m_xiyouRelicBagBtn", OnXiYouRelicBagBtnClick);
 				m_mainCtrl.m_xiyouRelicBagUI.EventOnRelicItemClick += OnXiYouRelicBagItemClick;
@@ -2672,29 +2672,29 @@ public class BattleUITask(string _1) : UITask(_1)
 	{
 		if (BattleCardGameHelper.IsCardGame())
 		{
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardOnDrag, EventOnHandItemOnDrag);
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragBegin, EventOnHandItemDragBegin);
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, EventOnHandItemDragEnd);
-			Singleton<EventManager>.Instance._0024PNb<BattleCardInstanceInfo>(EventID.SouShenBattleCardHistoryCardItemClick, OnCardHistoryItemClick);
-			Singleton<EventManager>.Instance._0024PNb<BattleCardInstanceInfo>(EventID.SouShenBattleHandCardOnClick, OnHandItemClick);
-			Singleton<EventManager>.Instance._0024PNb<bool>(EventID.SouShenBattleHistoryCloseEnd, OnCardHistoryCloseEnd);
-			Singleton<EventManager>.Instance._0024QNb<BattleSouShenCard, bool, Action>(EventID.SouShenBattlePutCardIntoHand, OnPlayPutCardIntoHand);
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenCard, Action>(EventID.SouShenBattleCardDiscard, OnPlayCardDiscard);
-			Singleton<EventManager>.Instance._0024pNb(EventID.SouShenBattleRefinerSkillBtnClick, OnRefinerSkillBtnClick);
-			Singleton<EventManager>.Instance._0024PNb<SouShenCardTargetData>(EventID.SouShenBattlePlayerStartPlayCard, OnPlayerStartPlayCard);
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, OnPlayerPlayedCard);
-			Singleton<EventManager>.Instance._0024QNb<List<BattleSouShenCard>, SouShenCardRemoveSrcType, Action>(EventID.SouShenBattleRemoveCardFromHand, OnPlayerRemoveCard);
-			Singleton<EventManager>.Instance._0024pNb(EventID.SouShenBattleRefreshFinishBtn, RefreshFinishBtn);
-			Singleton<EventManager>.Instance._0024PNb<BattleCardDetailInfoUIBase>(EventID.SouShenBattleCardInfoUIClose, OnCardInfoUIClose);
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillOnDrag, EventOnRefinerSkillOnDrag);
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragBegin, EventOnRefinerSkillDragBegin);
-			Singleton<EventManager>.Instance._0024qNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, EventOnRefinerSkillDragEnd);
-			Singleton<EventManager>.Instance._0024QNb<int, Action, bool>(EventID.SouShenBattleCardCostUpdate, OnPlayerCardCostManaUpdate);
-			Singleton<EventManager>.Instance._0024qNb<List<int>, Action>(EventID.SouShenBattlePutHandCardIntoLib, OnPlayerPutHandCardIntoLib);
-			Singleton<EventManager>.Instance._0024PNb<CardRecord>(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, OnCardHistoryRefinerSkillItemClick);
-			Singleton<EventManager>.Instance._0024PNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
-			Singleton<EventManager>.Instance._0024QNb<List<BattleSouShenCard>, List<BattleSouShenCard>, Action>(EventID.SouShenBattleReplaceHandCards, OnReplaceHandCards);
-			Singleton<EventManager>.Instance._0024PNb<Action>(EventID.SouShenBattleDamageToRefiner, OnDamageToRefiner);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardOnDrag, EventOnHandItemOnDrag);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragBegin, EventOnHandItemDragBegin);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, EventOnHandItemDragEnd);
+			Singleton<EventManager>.Instance._0024tNb<BattleCardInstanceInfo>(EventID.SouShenBattleCardHistoryCardItemClick, OnCardHistoryItemClick);
+			Singleton<EventManager>.Instance._0024tNb<BattleCardInstanceInfo>(EventID.SouShenBattleHandCardOnClick, OnHandItemClick);
+			Singleton<EventManager>.Instance._0024tNb<bool>(EventID.SouShenBattleHistoryCloseEnd, OnCardHistoryCloseEnd);
+			Singleton<EventManager>.Instance._0024uNb<BattleSouShenCard, bool, Action>(EventID.SouShenBattlePutCardIntoHand, OnPlayPutCardIntoHand);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenCard, Action>(EventID.SouShenBattleCardDiscard, OnPlayCardDiscard);
+			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleRefinerSkillBtnClick, OnRefinerSkillBtnClick);
+			Singleton<EventManager>.Instance._0024tNb<SouShenCardTargetData>(EventID.SouShenBattlePlayerStartPlayCard, OnPlayerStartPlayCard);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, OnPlayerPlayedCard);
+			Singleton<EventManager>.Instance._0024uNb<List<BattleSouShenCard>, SouShenCardRemoveSrcType, Action>(EventID.SouShenBattleRemoveCardFromHand, OnPlayerRemoveCard);
+			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleRefreshFinishBtn, RefreshFinishBtn);
+			Singleton<EventManager>.Instance._0024tNb<BattleCardDetailInfoUIBase>(EventID.SouShenBattleCardInfoUIClose, OnCardInfoUIClose);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillOnDrag, EventOnRefinerSkillOnDrag);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragBegin, EventOnRefinerSkillDragBegin);
+			Singleton<EventManager>.Instance._0024TNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, EventOnRefinerSkillDragEnd);
+			Singleton<EventManager>.Instance._0024uNb<int, Action, bool>(EventID.SouShenBattleCardCostUpdate, OnPlayerCardCostManaUpdate);
+			Singleton<EventManager>.Instance._0024TNb<List<int>, Action>(EventID.SouShenBattlePutHandCardIntoLib, OnPlayerPutHandCardIntoLib);
+			Singleton<EventManager>.Instance._0024tNb<CardRecord>(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, OnCardHistoryRefinerSkillItemClick);
+			Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnTeamFormationEnd);
+			Singleton<EventManager>.Instance._0024uNb<List<BattleSouShenCard>, List<BattleSouShenCard>, Action>(EventID.SouShenBattleReplaceHandCards, OnReplaceHandCards);
+			Singleton<EventManager>.Instance._0024tNb<Action>(EventID.SouShenBattleDamageToRefiner, OnDamageToRefiner);
 		}
 	}
 
@@ -2739,7 +2739,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			m_mainCtrl.m_battleCardGameHandUIController.ShowCancelPlayCardManaCostUI(_1.m_cardInstanceInfo.CurrentCostMana);
 			return;
 		}
-		if (!BattleStaticVar.mainBattle._0024rWA(BattleStaticVar.ActiveTeamControllerId, dragCardInstanceId, out var _2))
+		if (!BattleStaticVar.mainBattle._0024SWA(BattleStaticVar.ActiveTeamControllerId, dragCardInstanceId, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			m_mainCtrl.dragHandItemRootUI.SetActiveSafely(_1: false);
@@ -2750,7 +2750,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		}
 		int _3 = 0;
 		bool isNormalSkillSpellCard = BattleCardGameHelper.IsNormalSkillSpellCard(_1.m_cardInstanceInfo.CardConfigId, out _3);
-		if (!BattleStaticVar.mainBattle._0024RuC(BattleStaticVar.ActiveTeamControllerId, dragCardInstanceId, out _2, out var _4))
+		if (!BattleStaticVar.mainBattle._0024TYC(BattleStaticVar.ActiveTeamControllerId, dragCardInstanceId, out _2, out var _4))
 		{
 			PlayCardEffectWhenDragEnd(() =>
 			{
@@ -2764,7 +2764,7 @@ public class BattleUITask(string _1) : UITask(_1)
 				}
 			});
 		}
-		else if (Grid2D._0024ZEb(dragGrid, Grid2D.Null))
+		else if (Grid2D._0024bfb(dragGrid, Grid2D.Null))
 		{
 			m_mainCtrl.dragHandItemRootUI.SetActiveSafely(_1: false);
 			SetCommonButtonState(BattleUILayoutEnum.SouShenHandCard);
@@ -2785,7 +2785,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void PlayCardHasTarget(int _1, Grid2D _1)
 	{
-		if (BattleStaticVar.mainBattle._0024YQC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1)._0024oLA() == SouShenCardType.SouShenCardType_Spell)
+		if (BattleStaticVar.mainBattle._0024bVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1)._0024SLA() == SouShenCardType.SouShenCardType_Spell)
 		{
 			PlayCardEffectWhenDragEnd(() =>
 			{
@@ -2850,7 +2850,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			m_mainCtrl.m_battleCardGameHandUIController.RefreshManaUI();
 			m_mainCtrl.m_battleCardGameHandUIController.ShowCancelPlayCardManaCostUI(num);
 		}
-		else if (!BattleStaticVar.mainBattle._0024BqC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId)._0024zhA(out _2))
+		else if (!BattleStaticVar.mainBattle._0024eUC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId)._0024whA(out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			m_mainCtrl.mDragDragRefinerSkillUI.SetActiveSafely(_1: false);
@@ -2858,12 +2858,12 @@ public class BattleUITask(string _1) : UITask(_1)
 			m_mainCtrl.m_battleCardGameHandUIController.RefreshManaUI();
 			m_mainCtrl.m_battleCardGameHandUIController.ShowCancelPlayCardManaCostUI(num);
 		}
-		else if (!BattleStaticVar.mainBattle._0024tuC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, out _2, out _3))
+		else if (!BattleStaticVar.mainBattle._0024vYC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, out _2, out _3))
 		{
 			m_mainCtrl.mDragDragRefinerSkillUI.SetActiveSafely(_1: false);
 			Singleton<BattleModeHandler>.Instance.SetUiState2RefinerSkillTargetConfirm(Grid2D.Null, _1: false);
 		}
-		else if (Grid2D._0024ZEb(lastDragTouchGrid, Grid2D.Null) || !_3.Contains(lastDragTouchGrid))
+		else if (Grid2D._0024bfb(lastDragTouchGrid, Grid2D.Null) || !_3.Contains(lastDragTouchGrid))
 		{
 			m_mainCtrl.mDragDragRefinerSkillUI.SetActiveSafely(_1: false);
 			SetCommonButtonState(BattleUILayoutEnum.SouShenHandCard);
@@ -2887,14 +2887,14 @@ public class BattleUITask(string _1) : UITask(_1)
 		Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
 		if (!MonoSingleton<BattleSceneCameraManager>.Instance.GetGrid2DByScreenPosition(vector, out var ))
 		{
-			if (Grid2D._0024afb(BattleStaticVar.LastDragTouchGrid, Grid2D.Null))
+			if (Grid2D._0024Bfb(BattleStaticVar.LastDragTouchGrid, Grid2D.Null))
 			{
 				List<GridDecalData> dragRefinerSkillGridDecal = BattleCardGameHelper.GetDragRefinerSkillGridDecal(BattleStaticVar.ActiveTeamControllerId, Grid2D.Null);
 				Singleton<BattleSceneGridManager>.Instance.ShowGridDecal(dragRefinerSkillGridDecal, _1: true);
 			}
 			BattleStaticVar.LastDragTouchGrid = Grid2D.Null;
 		}
-		else if (!Grid2D._0024ZEb(BattleStaticVar.LastDragTouchGrid, ))
+		else if (!Grid2D._0024bfb(BattleStaticVar.LastDragTouchGrid, ))
 		{
 			BattleStaticVar.LastDragTouchGrid = ;
 			List<GridDecalData> dragRefinerSkillGridDecal = BattleCardGameHelper.GetDragRefinerSkillGridDecal(BattleStaticVar.ActiveTeamControllerId, BattleStaticVar.LastDragTouchGrid);
@@ -2910,7 +2910,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void OnSouShenCardHistoryBtnClick(UIControllerBase _1)
 	{
-		IEnumerable<CardRecord> source = BattleStaticVar.mainBattle._0024BrC();
+		IEnumerable<CardRecord> source = BattleStaticVar.mainBattle._0024eVC();
 		if (!source.Any())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SouShenNoCardHistory);
@@ -3040,14 +3040,14 @@ public class BattleUITask(string _1) : UITask(_1)
 		if (!MonoSingleton<BattleSceneCameraManager>.Instance.GetGrid2DByScreenPosition(vector, out var ))
 		{
 			 = Grid2D.Null;
-			if (Grid2D._0024afb(BattleStaticVar.LastDragTouchGrid, Grid2D.Null))
+			if (Grid2D._0024Bfb(BattleStaticVar.LastDragTouchGrid, Grid2D.Null))
 			{
 				List<GridDecalData> dragCardGridDecal = BattleCardGameHelper.GetDragCardGridDecal(BattleStaticVar.ActiveTeamControllerId, BattleStaticVar.CurrentDragCard.CardInstanceId, , Grid2D.Null);
 				Singleton<BattleSceneGridManager>.Instance.ShowGridDecal(dragCardGridDecal, _1: true);
 			}
 			BattleStaticVar.LastDragTouchGrid = Grid2D.Null;
 		}
-		else if (!Grid2D._0024ZEb(BattleStaticVar.LastDragTouchGrid, ))
+		else if (!Grid2D._0024bfb(BattleStaticVar.LastDragTouchGrid, ))
 		{
 			BattleStaticVar.LastDragTouchGrid = ;
 			List<GridDecalData> dragCardGridDecal = BattleCardGameHelper.GetDragCardGridDecal(BattleStaticVar.ActiveTeamControllerId, BattleStaticVar.CurrentDragCard.CardInstanceId, , Grid2D.Null);
@@ -3115,7 +3115,7 @@ public class BattleUITask(string _1) : UITask(_1)
 				m_turnFinashMessageBoxId = MessageBox.Show(text, ConfirmEndTurn, null, (bool flag3) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SoushenTurnFinish, !flag3);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else
 			{
@@ -3131,7 +3131,7 @@ public class BattleUITask(string _1) : UITask(_1)
 	private void ConfirmEndTurn()
 	{
 		BattleStaticVar.isPlayerTurnEnd = true;
-		if (!GameStaticVar.playerContext.ManualActionCtxMakeEndTurn(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, BattleStaticVar.hostTeam._0024JHA(), out var ))
+		if (!GameStaticVar.playerContext.ManualActionCtxMakeEndTurn(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, BattleStaticVar.hostTeam._0024GHA(), out var ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 		}
@@ -3144,7 +3144,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			if (_1)
 			{
 				m_mainCtrl.m_battleCardGameHandUIController.RefreshHandUI(_1: true);
-				Singleton<SouShenBattleClientManager>.Instance.AddCardToHand(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1._0024NLA());
+				Singleton<SouShenBattleClientManager>.Instance.AddCardToHand(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1._0024sLA());
 				PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayPutCardInHandProcess(_1), _1: true, delegate
 				{
 					m_mainCtrl.m_battleCardGameHandUIController.RefreshHandUI();
@@ -3157,7 +3157,7 @@ public class BattleUITask(string _1) : UITask(_1)
 			else
 			{
 				m_mainCtrl.m_battleCardGameHandUIController.RefreshHandUI();
-				Singleton<SouShenBattleClientManager>.Instance.AddCardToHand(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1._0024NLA());
+				Singleton<SouShenBattleClientManager>.Instance.AddCardToHand(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1._0024sLA());
 				PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayCardAppearProcess(_1), _1: true, delegate
 				{
 					if (_1 != null)
@@ -3174,7 +3174,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		m_mainCtrl.SwitchToPutHandToHandUI(delegate
 		{
 			m_mainCtrl.m_battleCardGameHandUIController.RefreshHandUI(_1: true);
-			PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayCardDiscardProcess(new BattleCardInstanceInfo(_1._0024NLA(), _1._0024MLA(), Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId)), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayCardDiscardProcess(new BattleCardInstanceInfo(_1._0024sLA(), _1._0024rLA(), Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId)), _1: true, delegate
 			{
 				m_mainCtrl.m_battleCardGameHandUIController.m_discardCardUI.SetActiveSafely(_1: false);
 				m_mainCtrl.m_battleCardGameHandUIController.RefreshHandUI();
@@ -3205,10 +3205,10 @@ public class BattleUITask(string _1) : UITask(_1)
 	{
 		ControllerId activeHandCardControllerId = Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId;
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		BattleSouShenCard battleSouShenCard = mainBattle._0024YQC(activeHandCardControllerId, _1);
-		if (battleSouShenCard != null && battleSouShenCard._0024tLA())
+		BattleSouShenCard battleSouShenCard = mainBattle._0024bVC(activeHandCardControllerId, _1);
+		if (battleSouShenCard != null && battleSouShenCard._0024XLA())
 		{
-			List<int> list = mainBattle._0024hrC(activeHandCardControllerId, battleSouShenCard);
+			List<int> list = mainBattle._0024JVC(activeHandCardControllerId, battleSouShenCard);
 			if (list.IsNullOrEmpty())
 			{
 				PlayerPlayCardInternalDirect(_1, _1, _1, _1);
@@ -3240,7 +3240,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void OnPlayerPlayedCard(BattleSouShenCard _1, Action _1)
 	{
-		PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayCardDisappearProcess(_1._0024NLA()), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayCardDisappearProcess(_1._0024sLA()), _1: true, delegate
 		{
 			PlayerRightCardMoveToLeft(_1, _1);
 		});
@@ -3248,9 +3248,9 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void PlayerRightCardMoveToLeft(BattleSouShenCard _1, Action _1)
 	{
-		PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayCardDummyDecreaseProcess(_1._0024NLA()), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.m_battleCardGameHandUIController.PlayCardDummyDecreaseProcess(_1._0024sLA()), _1: true, delegate
 		{
-			Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1._0024NLA());
+			Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1._0024sLA());
 			m_mainCtrl.m_battleCardGameHandUIController.RefreshUI();
 			if (_1 != null)
 			{
@@ -3287,7 +3287,7 @@ public class BattleUITask(string _1) : UITask(_1)
 		{
 			if (item != null)
 			{
-				list.Add(item._0024NLA());
+				list.Add(item._0024sLA());
 			}
 		}
 		m_mainCtrl.SwitchToPutHandToHandUI(delegate
@@ -3469,7 +3469,7 @@ public class BattleUITask(string _1) : UITask(_1)
 
 	private void OnXiYouRelicBagBtnClick(UIControllerBase _1)
 	{
-		if (BattleHelper._0024RUb())
+		if (BattleHelper._0024wUb())
 		{
 			Debug.Log("OnXiYouRelicBagBtnClick");
 			if (m_mainCtrl.m_xiyouRelicBagUI.m_closeSelfUIWhenClickOut.m_isOpen)
@@ -3486,7 +3486,7 @@ public class BattleUITask(string _1) : UITask(_1)
 	{
 		Debug.Log($"OnXiYouRelicBagItemClick relicId:{_1.m_id}");
 		GameObject gameObject = m_mainCtrl.m_xiyouRelicBagUI.m_tipsPanelDummy.gameObject;
-		List<XiyouRelicInfo> list = BattleStaticVar.mainBattle._0024HrC().ToList();
+		List<XiyouRelicInfo> list = BattleStaticVar.mainBattle._0024kVC().ToList();
 		XiYouRelicTipUITask.StartUITask(m_currIntent, _1, gameObject, list, (bool flag) =>
 		{
 			if (flag)

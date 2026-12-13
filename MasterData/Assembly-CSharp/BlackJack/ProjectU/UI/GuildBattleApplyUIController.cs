@@ -94,7 +94,7 @@ public class GuildBattleApplyUIController : UIControllerBase
 	public void UpdateView()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024HSd() : null);
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || guild == null)
 		{
 			return;
@@ -108,7 +108,7 @@ public class GuildBattleApplyUIController : UIControllerBase
 		bool flag3 = !num & flag;
 		UIUtility.SetPlayerHead(GuildUIUtil.GetChairmanSummaryInfo(), m_head, m_rarity, m_headFrame);
 		GuildBattleMainUIUtil.ShowGuildBattleGrade(m_starGroup, m_starBGGroup, m_icon, m_levelName);
-		m_guildName.text = guild._0024AWc();
+		m_guildName.text = guild._0024WAC();
 		m_nextSeasonCtrl.SetToUIStateExtra(flag ? "Season" : "NoSeason");
 		CancelInvoke();
 		if (flag)
@@ -170,7 +170,7 @@ public class GuildBattleApplyUIController : UIControllerBase
 		empty = UIUtility.TimeSpanToString4(timeSpan);
 		if (string.IsNullOrEmpty(empty))
 		{
-			empty = "0" + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Second);
+			empty = "0" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
 		}
 		if (null != m_timeTxt)
 		{

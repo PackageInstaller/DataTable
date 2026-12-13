@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectBattleGridRepelInfo
 {
 	[CompilerGenerated]
-	private SBSectBattleGrid _0024sqA;
+	private SBSectBattleGrid _0024CrA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024SqA;
+	private HashSet<int> _0024drA;
 
 	public SBSectBattleGrid Pos
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024sqA;
+			return _0024CrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sqA = value;
+			_0024CrA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class SBSectBattleGridRepelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SqA;
+			return _0024drA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SqA = value;
+			_0024drA = value;
 		}
 	}
 }

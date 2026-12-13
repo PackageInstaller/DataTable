@@ -101,7 +101,7 @@ public sealed class ConfigDataXiyouMonsterRefinerInfo : IMessage<ConfigDataXiyou
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouMonsterRefinerInfo()

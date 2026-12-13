@@ -96,9 +96,9 @@ public class MLActivityLevelDlgUICtrl : UIControllerBase
 		m_Cfg = _1;
 		m_Setting = _1;
 		m_DlgCfg = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(m_Cfg.DialogSectionId);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_txtContent.text = ConfigDataUtils._0024kGb(_1.ScenarioStrKey);
-		m_goRedMark.SetActiveSafely(!PlayerContext.GamePlayer._0024xTD(m_Cfg.ID));
+		m_txtTitle.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_txtContent.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
+		m_goRedMark.SetActiveSafely(!PlayerContext.GamePlayer._0024OzD(m_Cfg.ID));
 	}
 
 	public void Hide()

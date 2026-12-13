@@ -19,7 +19,7 @@ public class AnimationPlayer
 
 	public float PlayRandomTimer;
 
-	public float _0024GNb(string _1)
+	public float _0024kNb(string _1)
 	{
 		if (PlayAnimator == null)
 		{
@@ -31,7 +31,7 @@ public class AnimationPlayer
 		return PlayOnceTimer;
 	}
 
-	public void _0024hNb(float _1)
+	public void _0024KNb(float _1)
 	{
 		if (!Enable || PlayAnimator == null)
 		{
@@ -51,12 +51,12 @@ public class AnimationPlayer
 			PlayRandomTimer -= _1;
 			if (PlayRandomTimer <= 0f)
 			{
-				_0024GNb(RandomAnimation.get_Item(Time.frameCount % RandomAnimation.Count));
+				_0024kNb(RandomAnimation.get_Item(Time.frameCount % RandomAnimation.Count));
 			}
 		}
 	}
 
-	public void _0024HNb()
+	public void _0024lNb()
 	{
 		if (!(PlayAnimator == null))
 		{

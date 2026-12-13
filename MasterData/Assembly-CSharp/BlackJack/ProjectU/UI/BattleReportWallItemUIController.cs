@@ -166,17 +166,17 @@ public class BattleReportWallItemUIController : UIControllerBase
 		int num = 0;
 		foreach (ConfigDataBattleReportWallAdvancedRule item in GetAdvanceRuleListWithOrder(_1.Tags))
 		{
-			if (num < ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleReportWallTagCount))
+			if (num < ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallTagCount))
 			{
 				m_tagItemPool.Allocate().UpdateTag(item.NameStrKey);
 				num++;
 			}
 		}
 		DateTime dateTime = new DateTime(_1.CreatedTime);
-		m_dateText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		m_dateText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeText.text = $"/{dateTime.Hour:D2}:{dateTime.Minute:D2}";
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxLikeCount);
-		int num3 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxViewCount);
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxLikeCount);
+		int num3 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxViewCount);
 		m_likeText.text = ((_1.LikeCount <= num2) ? _1.LikeCount.ToString() : $"{num2}+");
 		m_likeButtonStateCtrl.SetToUIStateExtra((!_1.IsLike) ? "Active" : "Inactive");
 		m_viewText.text = ((_1.WatchCount <= num2) ? _1.WatchCount.ToString() : $"{num3}+");

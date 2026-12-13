@@ -34,9 +34,12 @@ from KalpaCommon import (
     HOTUPDATE_MAIN_DLL_NAME,
     HOT_UPDATE_REMOTE_DIR,
     MANIFEST_BUNDLE_NAME,
+    PLATFORM_NAME,
     SETTING_URL,
+    assets_platform_dir,
     console,
     file_md5,
+    hotupdate_platform_dir,
     load_json_file,
     mode_root,
     save_json_file,
@@ -192,7 +195,7 @@ def parse_hot_update_filelist(text: str) -> List[Dict[str, Any]]:
 def get_asset_bundle_list(asset_base: str, out_dir: Path, force: bool, retries: int) -> List[Dict[str, Any]]:
     """下载并解析 AssetBundleManifest，返回全部资源包信息。"""
     out_dir.mkdir(parents=True, exist_ok=True)
-    manifest_url = f"{asset_base}/Android/{MANIFEST_BUNDLE_NAME}"
+    manifest_url = f"{asset_base}/{PLATFORM_NAME}/{MANIFEST_BUNDLE_NAME}"
     manifest_path = out_dir / MANIFEST_BUNDLE_NAME
 
     # 清单必须每次刷新，否则无法发现新增/变更资源
@@ -340,7 +343,7 @@ def fetch_bundle_entries(
     if not asset_bases:
         raise RuntimeError("ServerSetting 里没有可用的资源下载地址")
     asset_base = asset_bases[0]
-    out = Path(out_root) / "Assets" / "Android"
+    out = assets_platform_dir(out_root)
     out.mkdir(parents=True, exist_ok=True)
     entries = get_asset_bundle_list(asset_base, out, force=False, retries=retries)
     if not entries:
@@ -371,7 +374,7 @@ def download_asset_bundles(
         asset_base, entries_all = manifest
     else:
         asset_base, entries_all = fetch_bundle_entries(out_root, retries)
-    out = Path(out_root) / "Assets" / "Android"
+    out = assets_platform_dir(out_root)
 
     entries = [e for e in entries_all if (not only) or only(str(e.get("name") or ""))]
     report: Dict[str, Any] = {
@@ -494,7 +497,7 @@ def download_asset_bundles(
                         name = str(e.get("name"))
                         size = int(e.get("size") or 0)
                         dest = out / name
-                        url = f"{asset_base}/Android/{name}"
+                        url = f"{asset_base}/{PLATFORM_NAME}/{name}"
                         dl_ok = download_file(
                             url, dest, expected_size=size, force=True, retries=retries,
                         )
@@ -570,7 +573,7 @@ def download_hotupdate_files(
     if not hot_bases:
         raise RuntimeError("未配置 HotUpdateDataDownLoadServerList")
     hot_base = hot_bases[0]
-    out = Path(out_root) / "HotUpdate" / "Default" / "Android"
+    out = hotupdate_platform_dir(out_root)
     out.mkdir(parents=True, exist_ok=True)
 
     list_url = f"{hot_base}/{HOT_UPDATE_REMOTE_DIR}/AllFilesPath.txt"
@@ -751,7 +754,7 @@ def sync_bundles(
 def ensure_hotupdate_dll(out_root: Optional[str], args) -> Path:
     """确保热更主程序集 Assembly-CSharp.dll.bytes 存在且为最新版本（仅同步该文件）。"""
     root = mode_root(out_root)
-    dest = root / "HotUpdate" / "Default" / "Android" / HOTUPDATE_MAIN_DLL_NAME
+    dest = hotupdate_platform_dir(out_root) / HOTUPDATE_MAIN_DLL_NAME
     try:
         download_hotupdate_files(
             out_root=str(root),

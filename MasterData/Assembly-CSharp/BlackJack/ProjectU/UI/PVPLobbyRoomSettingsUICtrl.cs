@@ -334,7 +334,7 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 			}
 			m_rankSliderText.SetTextSafely(configDataPeakArenaDanInfo.Name);
 		}
-		PVPLobbyBattleModeType pVPLobbyBattleModeType = m_roomInitInfo._0024Ekb();
+		PVPLobbyBattleModeType pVPLobbyBattleModeType = m_roomInitInfo._0024ikb();
 		SetBtnSel(m_zhuLuBtn, pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal || pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic);
 		SetBtnSel(m_qunXiongBtn, pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus);
 		bool flag = pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic || pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus;
@@ -379,7 +379,7 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 	{
 		if (_1 == null || _1.Length == 0)
 		{
-			m_roomNameInput.text = string.Format(StringTableId.StringTableId_PVPLobbyRoomNameSetting.GetString(), GameStaticVar.gamePlayer._0024OSD().Name);
+			m_roomNameInput.text = string.Format(StringTableId.StringTableId_PVPLobbyRoomNameSetting.GetString(), GameStaticVar.gamePlayer._0024gyD().Name);
 		}
 		else
 		{

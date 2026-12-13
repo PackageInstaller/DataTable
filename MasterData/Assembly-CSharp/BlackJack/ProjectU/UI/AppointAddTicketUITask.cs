@@ -118,7 +118,7 @@ public class AppointAddTicketUITask : UITask
 		{
 			if (!netTask.IsNetworkError && netTask.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.Appoint_SetUseDailyRewardTimes);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_SetUseDailyRewardTimes);
 				m_mainCtrl.PlayClose(Pause);
 			}
 			else

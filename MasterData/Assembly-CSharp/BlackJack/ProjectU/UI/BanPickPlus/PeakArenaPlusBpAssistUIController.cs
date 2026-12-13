@@ -140,7 +140,7 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 		foreach (PeakArenaAssistInfo assistInfo in _1)
 		{
 			PeakArenaAssistInfo.StateFlag stateFlag = PeakArenaAssistInfo.StateFlag.Active;
-			if (BattleAssistHelper._0024wDb(assistInfo.m_configId, list, out var _))
+			if (BattleAssistHelper._0024XDb(assistInfo.m_configId, list, out var _))
 			{
 				assistInfo.m_stateFlag = stateFlag;
 				continue;

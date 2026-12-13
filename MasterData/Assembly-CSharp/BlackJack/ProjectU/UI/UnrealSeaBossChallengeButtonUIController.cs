@@ -71,7 +71,7 @@ public class UnrealSeaBossChallengeButtonUIController : UIControllerBase
 		stateCtrl.SetToUIStateExtra(text);
 		SetTimeText();
 		int dayOfYear = currServerTime.DayOfYear;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_BossChallengeBattle, 0, out var _2);
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeBattle, 0, out var _2);
 		m_redPointObj.SetActiveSafely(flag && _2 != dayOfYear);
 	}
 
@@ -89,24 +89,24 @@ public class UnrealSeaBossChallengeButtonUIController : UIControllerBase
 				if (timeSpan.Days > 0)
 				{
 					stringBuilder.Append(timeSpan.Days.ToString());
-					stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day));
+					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day));
 				}
 				else if (timeSpan.Hours > 0)
 				{
 					stringBuilder.Append(timeSpan.Hours.ToString());
-					stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour2));
+					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour2));
 				}
 				else if (timeSpan.Minutes > 0)
 				{
 					stringBuilder.Append(timeSpan.Minutes.ToString());
-					stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute));
+					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute));
 				}
 				else
 				{
 					stringBuilder.Append("1");
-					stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute));
+					stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute));
 				}
-				stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmTimeUnlock), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), string.Empty);
 				m_unlockText.text = stringBuilder.ToString();
 				m_unlockText.SetActiveSafely(_1: true);
 			}

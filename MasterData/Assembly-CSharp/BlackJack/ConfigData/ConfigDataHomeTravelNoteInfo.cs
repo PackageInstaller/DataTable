@@ -125,7 +125,7 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameLoc);
+	public string Name => ConfigDataUtils._0024MGb(NameLoc);
 
 	[DebuggerNonUserCode]
 	public string DescTitleLoc
@@ -140,7 +140,7 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string DescTitle => ConfigDataUtils._0024kGb(DescTitleLoc);
+	public string DescTitle => ConfigDataUtils._0024MGb(DescTitleLoc);
 
 	[DebuggerNonUserCode]
 	public string DescContentLoc
@@ -155,7 +155,7 @@ public sealed class ConfigDataHomeTravelNoteInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string DescContent => ConfigDataUtils._0024kGb(DescContentLoc);
+	public string DescContent => ConfigDataUtils._0024MGb(DescContentLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelNoteInfo()

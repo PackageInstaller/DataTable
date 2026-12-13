@@ -8,29 +8,29 @@ namespace BlackJack.ProjectU.Common;
 
 public class DeviceInfoRatingHelper
 {
-	private const float _0024IVA = 1800f;
+	private const float _0024ZxA = 1800f;
 
-	private const float _0024jVA = 2000f;
+	private const float _0024aXA = 2000f;
 
-	private const float _0024JVA = 2300f;
+	private const float _0024AXA = 2300f;
 
-	private const int _0024kVA = 4;
+	private const int _0024bXA = 4;
 
-	private const int _0024KVA = 6;
+	private const int _0024BXA = 6;
 
-	private const float _0024lVA = 2049f;
+	private const float _0024cXA = 2049f;
 
-	private const float _0024LVA = 4097f;
+	private const float _0024CXA = 4097f;
 
-	private const float _0024mVA = 5999f;
+	private const float _0024dXA = 5999f;
 
-	private const float _0024MVA = 4095f;
+	private const float _0024DXA = 4095f;
 
-	private const float _0024nVA = 4097f;
+	private const float _0024eXA = 4097f;
 
-	private const float _0024NVA = 5999f;
+	private const float _0024EXA = 5999f;
 
-	public static DeviceRatingLevel _0024iNb()
+	public static DeviceRatingLevel _0024LNb()
 	{
 		Debug.Log($"SystemInfo graphicsDeviceName: {SystemInfo.graphicsDeviceName}; graphicsDeviceVendor {SystemInfo.graphicsDeviceVendor}; gMemory:{SystemInfo.graphicsMemorySize}; graphicsDeviceVersion:{SystemInfo.graphicsDeviceVersion}");
 		if (Application.isEditor)
@@ -40,10 +40,10 @@ public class DeviceInfoRatingHelper
 		switch (Application.platform)
 		{
 		case RuntimePlatform.Android:
-			return _0024jNb();
+			return _0024MNb();
 		case RuntimePlatform.OSXPlayer:
 		case RuntimePlatform.IPhonePlayer:
-			return _0024lNb();
+			return _0024ONb();
 		case RuntimePlatform.WindowsPlayer:
 			return DeviceRatingLevel.DeviceRatingLevel_Perfect;
 		default:
@@ -51,7 +51,7 @@ public class DeviceInfoRatingHelper
 		}
 	}
 
-	public static bool _0024INb()
+	public static bool _0024mNb()
 	{
 		int systemMemorySize = SystemInfo.systemMemorySize;
 		switch (Application.platform)
@@ -66,7 +66,7 @@ public class DeviceInfoRatingHelper
 		}
 	}
 
-	private static DeviceRatingLevel _0024jNb()
+	private static DeviceRatingLevel _0024MNb()
 	{
 		try
 		{
@@ -78,13 +78,13 @@ public class DeviceInfoRatingHelper
 					Debug.LogError($"GetCurrSystemInfoRatingLevel4Android gpuDeviceName: {graphicsDeviceName}  matched {item.Value.GpuNameMatchStr}, level {item.Value.DeviceRatingLevel}");
 					if (item.Value.DeviceRatingLevel == DeviceRatingLevel.DeviceRatingLevel_Medium)
 					{
-						return (DeviceRatingLevel)Math.Min((int)_0024JNb(SystemInfo.systemMemorySize), (int)_0024mNb(item.Value.DeviceRatingLevel));
+						return (DeviceRatingLevel)Math.Min((int)_0024nNb(SystemInfo.systemMemorySize), (int)_0024PNb(item.Value.DeviceRatingLevel));
 					}
 					return item.Value.DeviceRatingLevel;
 				}
 			}
 			Debug.LogError($"GetCurrSystemInfoRatingLevel4Android gpuDeviceName: {graphicsDeviceName} not matched");
-			return _0024LNb();
+			return _0024pNb();
 		}
 		catch (Exception arg)
 		{
@@ -93,7 +93,7 @@ public class DeviceInfoRatingHelper
 		}
 	}
 
-	private static DeviceRatingLevel _0024JNb(int _1)
+	private static DeviceRatingLevel _0024nNb(int _1)
 	{
 		if ((float)_1 < 2049f)
 		{
@@ -114,7 +114,7 @@ public class DeviceInfoRatingHelper
 		return DeviceRatingLevel.DeviceRatingLevel_Medium;
 	}
 
-	private static DeviceRatingLevel _0024kNb(int _1)
+	private static DeviceRatingLevel _0024NNb(int _1)
 	{
 		if (_1 < 4)
 		{
@@ -135,7 +135,7 @@ public class DeviceInfoRatingHelper
 		return DeviceRatingLevel.DeviceRatingLevel_Medium;
 	}
 
-	private static DeviceRatingLevel _0024KNb(int _1)
+	private static DeviceRatingLevel _0024oNb(int _1)
 	{
 		if ((float)_1 < 1800f)
 		{
@@ -156,14 +156,14 @@ public class DeviceInfoRatingHelper
 		return DeviceRatingLevel.DeviceRatingLevel_Medium;
 	}
 
-	private static DeviceRatingLevel _0024lNb()
+	private static DeviceRatingLevel _0024ONb()
 	{
 		string value = SystemInfo.deviceModel.ToLower();
 		foreach (KeyValuePair<int, ConfigDataIosDeviceSystemInfo> item in ConfigDataHelper.ConfigDataLoader.GetAllConfigDataIosDeviceSystemInfo())
 		{
 			if (item.Value.DeviceModel.ToLower().Contains(value))
 			{
-				return _0024mNb(item.Value.DeviceRatingLevel);
+				return _0024PNb(item.Value.DeviceRatingLevel);
 			}
 		}
 		int systemMemorySize = SystemInfo.systemMemorySize;
@@ -182,14 +182,14 @@ public class DeviceInfoRatingHelper
 		return DeviceRatingLevel.DeviceRatingLevel_High;
 	}
 
-	private static DeviceRatingLevel _0024LNb()
+	private static DeviceRatingLevel _0024pNb()
 	{
-		DeviceRatingLevel val = _0024JNb(SystemInfo.systemMemorySize);
-		DeviceRatingLevel val2 = _0024kNb(SystemInfo.processorCount);
-		return (DeviceRatingLevel)Math.Min(val2: (int)_0024KNb(SystemInfo.processorFrequency), val1: Math.Min((int)val, (int)val2));
+		DeviceRatingLevel val = _0024nNb(SystemInfo.systemMemorySize);
+		DeviceRatingLevel val2 = _0024NNb(SystemInfo.processorCount);
+		return (DeviceRatingLevel)Math.Min(val2: (int)_0024oNb(SystemInfo.processorFrequency), val1: Math.Min((int)val, (int)val2));
 	}
 
-	private static DeviceRatingLevel _0024mNb(DeviceRatingLevel _1)
+	private static DeviceRatingLevel _0024PNb(DeviceRatingLevel _1)
 	{
 		return _1 switch
 		{

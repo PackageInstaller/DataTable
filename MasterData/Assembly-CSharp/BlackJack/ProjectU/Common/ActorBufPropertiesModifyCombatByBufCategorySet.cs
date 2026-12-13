@@ -10,37 +10,37 @@ public class ActorBufPropertiesModifyCombatByBufCategorySet : ActorBufProperties
 	{
 	}
 
-	protected override bool _0024MgC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (base._0024MgC(_1, out var _2))
+		if (base._0024jKC(_1, out var _2))
 		{
-			_1 = _2 * new Fix64(_0024zq());
+			_1 = _2 * new Fix64(_0024Yq());
 			return true;
 		}
 		_1 = Fix64.Zero;
 		return false;
 	}
 
-	protected int _0024zq()
+	protected int _0024Yq()
 	{
-		int num = m_owner.BattleActorBufContainer._0024icC(_0024Zq());
-		if (_0024aQ() == -1)
+		int num = m_owner.BattleActorBufContainer._0024DGC(_0024zq());
+		if (_0024Zq() == -1)
 		{
 			return num;
 		}
-		if (num >= _0024aQ())
+		if (num >= _0024Zq())
 		{
-			return _0024aQ();
+			return _0024Zq();
 		}
 		return num;
 	}
 
-	private int _0024Zq()
+	private int _0024zq()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024aQ()
+	private int _0024Zq()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

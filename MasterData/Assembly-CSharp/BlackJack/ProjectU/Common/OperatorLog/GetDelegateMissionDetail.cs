@@ -17,10 +17,10 @@ public class GetDelegateMissionDetail
 		times = _1;
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = _1._0024ahD(item);
+			IStaticActor staticActor = _1._0024qmD(item);
 			if (staticActor != null)
 			{
-				heros.Add(new DelegateMissionActorInfo(item, staticActor._0024fbC(), staticActor._0024GfC()));
+				heros.Add(new DelegateMissionActorInfo(item, staticActor._0024bFC(), staticActor._0024dJC()));
 			}
 		}
 	}

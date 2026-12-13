@@ -126,14 +126,14 @@ public class JiuRuCompanionLevelDescUITask(string _1) : UITask(typeof(JiuRuCompa
 	protected void OnBattleButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("JiuRuCompanionLevelDescUITask.OnBattleButtonClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024iCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiuruCompanion);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024kxD(m_level, out _2))
+		if (!GameStaticVar.gamePlayer._0024BCe(m_level, out _2))
 		{
 			JiuRuTowerCompanionStartBattleNetTask jiuRuTowerCompanionStartBattleNetTask = new JiuRuTowerCompanionStartBattleNetTask(m_level);
 			jiuRuTowerCompanionStartBattleNetTask.EventOnStop += (Task task) =>

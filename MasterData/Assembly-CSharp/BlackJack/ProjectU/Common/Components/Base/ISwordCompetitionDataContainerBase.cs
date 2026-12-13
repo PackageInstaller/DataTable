@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISwordCompetitionDataContainerBase
 {
-	void _0024PBE(SwordCompetitionDataSectionBase _1);
+	void _0024yiE(SwordCompetitionDataSectionBase _1);
 
-	bool _0024qBE(int _1, int _1);
+	bool _0024YiE(int _1, int _1);
 
-	void _0024QBE(int _1, int _1);
+	void _0024ziE(int _1, int _1);
 
-	void _0024rBE(int _1);
+	void _0024ZiE(int _1);
 
-	int _0024RBE();
+	int _0024aIE();
 
-	IEnumerable<SwordCompetitionChapterInfo> _0024sBE();
+	IEnumerable<SwordCompetitionChapterInfo> _0024AIE();
 }

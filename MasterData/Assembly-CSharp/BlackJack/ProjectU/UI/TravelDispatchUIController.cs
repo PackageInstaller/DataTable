@@ -109,8 +109,8 @@ public class TravelDispatchUIController : UIControllerBase
 			int num2 = 0;
 			if (configDataItemInfo != null)
 			{
-				num = m_playerContext.GamePlayer._0024iCD(configDataItemInfo.ItemType, _1);
-				num2 = m_playerContext.GamePlayer._0024nOd(configDataItemInfo.ItemType, _1);
+				num = m_playerContext.GamePlayer._0024GHD(configDataItemInfo.ItemType, _1);
+				num2 = m_playerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, _1);
 			}
 			string amountText;
 			if (_1 == 402081001)

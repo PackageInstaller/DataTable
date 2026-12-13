@@ -10,16 +10,16 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerBusinessCardInfo
 {
 	[CompilerGenerated]
-	private int _0024NFA;
+	private int _0024QFA;
 
 	[CompilerGenerated]
-	private int _0024oFA;
+	private int _0024rFA;
 
 	[CompilerGenerated]
-	private int _0024OFA;
+	private int _0024RFA;
 
 	[CompilerGenerated]
-	private int _0024pFA;
+	private int _0024sFA;
 
 	public List<CharSimplestInfo> Characters = new List<CharSimplestInfo>();
 
@@ -30,101 +30,17 @@ public class PlayerBusinessCardInfo
 	public List<PeakArenaInfo> PeakArenaInfos = new List<PeakArenaInfo>();
 
 	[CompilerGenerated]
-	private int _0024PFA;
+	private int _0024SFA;
 
 	[CompilerGenerated]
-	private List<KeyValuePair<int, DateTime>> _0024qFA;
+	private List<KeyValuePair<int, DateTime>> _0024tFA;
 
 	[CompilerGenerated]
-	private int _0024QFA;
+	private int _0024TFA;
 
 	public Dictionary<Rarity, int> UnlockTrophiesRarityAndCount = new Dictionary<Rarity, int>();
 
 	public int BattlePower
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024NFA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024NFA = value;
-		}
-	}
-
-	public int MissionAchievementCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024oFA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024oFA = value;
-		}
-	}
-
-	public int RiftStars
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024OFA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024OFA = value;
-		}
-	}
-
-	public int RiftAchievementCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024pFA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024pFA = value;
-		}
-	}
-
-	public int SelectedPeakArenaIndex
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024PFA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024PFA = value;
-		}
-	}
-
-	public List<KeyValuePair<int, DateTime>> EquipBadges
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024qFA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024qFA = value;
-		}
-	}
-
-	public int UnlockBadgeCount
 	{
 		[CompilerGenerated]
 		get
@@ -135,6 +51,90 @@ public class PlayerBusinessCardInfo
 		set
 		{
 			_0024QFA = value;
+		}
+	}
+
+	public int MissionAchievementCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024rFA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024rFA = value;
+		}
+	}
+
+	public int RiftStars
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024RFA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024RFA = value;
+		}
+	}
+
+	public int RiftAchievementCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024sFA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024sFA = value;
+		}
+	}
+
+	public int SelectedPeakArenaIndex
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024SFA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024SFA = value;
+		}
+	}
+
+	public List<KeyValuePair<int, DateTime>> EquipBadges
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024tFA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024tFA = value;
+		}
+	}
+
+	public int UnlockBadgeCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024TFA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024TFA = value;
 		}
 	}
 

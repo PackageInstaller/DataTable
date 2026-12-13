@@ -44,21 +44,21 @@ public abstract class ActorBufActiveCondStandOnSPLandformBase : ActorBufActiveCo
 		}
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!(_0024KFC(_1) is BattleActorChar battleActorChar))
+		if (!(_0024hkC(_1) is BattleActorChar battleActorChar))
 		{
 			return false;
 		}
-		if (_0024fJ(battleActorChar._0024pbC(), battleActorChar))
+		if (_0024fJ(battleActorChar._0024lFC(), battleActorChar))
 		{
 			return true;
 		}
 		if (battleActorChar._0024LI())
 		{
-			foreach (BattleGrid item in battleActorChar._0024WbC()._0024lH())
+			foreach (BattleGrid item in battleActorChar._0024SFC()._0024LH())
 			{
-				if (_0024fJ(item._0024dH(), battleActorChar))
+				if (_0024fJ(item._0024DH(), battleActorChar))
 				{
 					return true;
 				}
@@ -69,12 +69,12 @@ public abstract class ActorBufActiveCondStandOnSPLandformBase : ActorBufActiveCo
 
 	private bool _0024fJ(Grid2D _1, BattleActorChar _1)
 	{
-		BattleActorGroundBuf battleActorGroundBuf = ((IBattleActorCompOwner)_1)._0024tNC()._0024SqC(_1);
+		BattleActorGroundBuf battleActorGroundBuf = ((IBattleActorCompOwner)_1)._0024qsC()._0024vUC(_1);
 		if (battleActorGroundBuf == null)
 		{
 			return false;
 		}
-		if (_0024kFC(battleActorGroundBuf))
+		if (_0024GkC(battleActorGroundBuf))
 		{
 			if (_0024nh == 0)
 			{
@@ -82,12 +82,12 @@ public abstract class ActorBufActiveCondStandOnSPLandformBase : ActorBufActiveCo
 			}
 			if (_0024nh == 1)
 			{
-				if (BattleTeamTypeRelationship._0024FyA(_1, battleActorGroundBuf))
+				if (BattleTeamTypeRelationship._0024hyA(_1, battleActorGroundBuf))
 				{
 					return true;
 				}
 			}
-			else if (_0024nh == 2 && !BattleTeamTypeRelationship._0024FyA(_1, battleActorGroundBuf))
+			else if (_0024nh == 2 && !BattleTeamTypeRelationship._0024hyA(_1, battleActorGroundBuf))
 			{
 				return true;
 			}
@@ -95,14 +95,14 @@ public abstract class ActorBufActiveCondStandOnSPLandformBase : ActorBufActiveCo
 		return false;
 	}
 
-	protected virtual bool _0024kFC(BattleActorGroundBuf _1)
+	protected virtual bool _0024GkC(BattleActorGroundBuf _1)
 	{
-		if (_1._0024QeC() != _0024Nh && _1._0024QeC() != _0024oh && _1._0024QeC() != _0024Oh)
+		if (_1._0024MIC() != _0024Nh && _1._0024MIC() != _0024oh && _1._0024MIC() != _0024Oh)
 		{
-			return _1._0024QeC() == _0024ph;
+			return _1._0024MIC() == _0024ph;
 		}
 		return true;
 	}
 
-	protected abstract BattleActorBase _0024KFC(ActorBufBase _1);
+	protected abstract BattleActorBase _0024hkC(ActorBufBase _1);
 }

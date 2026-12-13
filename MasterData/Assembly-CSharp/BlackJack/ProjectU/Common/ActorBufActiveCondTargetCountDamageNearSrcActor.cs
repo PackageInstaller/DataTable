@@ -20,9 +20,9 @@ public class ActorBufActiveCondTargetCountDamageNearSrcActor : ActorBufActiveCon
 		_0024wh = _1.CondParam3;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -33,9 +33,9 @@ public class ActorBufActiveCondTargetCountDamageNearSrcActor : ActorBufActiveCon
 		}
 		BattleActorChar battleActorChar = ((_1._0024bl() != null) ? _1._0024bl() : _1._0024al());
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024UyA())
+		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024wyA())
 		{
-			if (item.m_damageInfo != null && item.m_damageInfo.AllDamage != 0 && item.m_destActor != null && item.m_destActor._0024xbC()._0024cf(battleActorChar._0024xbC()) <= _0024Vh && (_0024wh == 0 || ActorBufTargetFilter._0024VT(_1._0024al(), item.m_destActor, _0024wh, _1)) && !list.Contains(item.m_destActor))
+			if (item.m_damageInfo != null && item.m_damageInfo.AllDamage != 0 && item.m_destActor != null && item.m_destActor._0024tFC()._0024Cf(battleActorChar._0024tFC()) <= _0024Vh && (_0024wh == 0 || ActorBufTargetFilter._0024vT(_1._0024al(), item.m_destActor, _0024wh, _1)) && !list.Contains(item.m_destActor))
 			{
 				list.Add(item.m_destActor);
 			}

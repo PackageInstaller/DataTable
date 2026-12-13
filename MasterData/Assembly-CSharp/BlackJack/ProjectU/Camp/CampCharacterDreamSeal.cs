@@ -58,15 +58,15 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 		RefreshState(_1: true);
 		m_fShowUITimer = 0f;
-		PlayerContext.GamePlayer._0024hkd(OnItemGet, ItemType.ItemType_Material, 0);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnPetChg, WorldPetChg);
+		PlayerContext.GamePlayer._0024kOd(OnItemGet, ItemType.ItemType_Material, 0);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnPetChg, WorldPetChg);
 	}
 
 	public override void Destroy()
 	{
 		base.Destroy();
-		PlayerContext.GamePlayer._0024Hkd(OnItemGet, ItemType.ItemType_Material, 0);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnPetChg, WorldPetChg);
+		PlayerContext.GamePlayer._0024KOd(OnItemGet, ItemType.ItemType_Material, 0);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnPetChg, WorldPetChg);
 		DestroyPetModel();
 	}
 
@@ -98,7 +98,7 @@ public class CampCharacterDreamSeal : CampCharacter
 
 	public void CreateModelByPet()
 	{
-		int num = PlayerContext.GamePlayer._0024lDD();
+		int num = PlayerContext.GamePlayer._0024JID();
 		if (num > 0 && num != ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DefaultPetId))
 		{
 			ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(num);
@@ -421,7 +421,7 @@ public class CampCharacterDreamSeal : CampCharacter
 		}
 		foreach (KeyValuePair<int, ConfigDataHalloweenLevel> item in ConfigDataLoader.Instance.GetAllConfigDataHalloweenLevel())
 		{
-			if (!PlayerContext.GamePlayer._0024PSd().Contains(item.Value.ID) && PlayerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_Material, item.Value.NeedItemId) != null)
+			if (!PlayerContext.GamePlayer._0024uxd().Contains(item.Value.ID) && PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, item.Value.NeedItemId) != null)
 			{
 				return true;
 			}

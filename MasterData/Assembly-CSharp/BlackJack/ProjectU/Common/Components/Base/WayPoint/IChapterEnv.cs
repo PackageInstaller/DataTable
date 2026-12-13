@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public interface IChapterEnv
 {
-	bool _0024nJe(List<ConditionInfo> _1, out int _1);
+	bool _0024hqe(List<ConditionInfo> _1, out int _1);
 
-	IChapter _0024OrD(int _1);
+	IChapter _0024gWD(int _1);
 }

@@ -30,7 +30,7 @@ public sealed class SimulationGamePerformanceTuneConditionItemUIController : UIC
 		SimulationGameUtility.GetSimulationGameInfo();
 		m_tempIds.Clear();
 		m_tempIds.AddRange(_1.JoinActorIds);
-		bool flag = GameStaticVar.gamePlayer._0024KYD(m_tempIds, _1);
+		bool flag = GameStaticVar.gamePlayer._0024Iee(m_tempIds, _1);
 		m_stateCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
 		string text = ((_1.Conf.ShowConds.IndexOf(_1) == 0) ? _1.Conf.ShowCond1Msg : _1.Conf.ShowCond2Msg);
 		m_content.SetTextSafely(text);

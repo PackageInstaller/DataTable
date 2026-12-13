@@ -60,7 +60,7 @@ public class SouShenAchievementTabUIController : UIControllerBase
 				component.mDynamicParams.Clear();
 			}
 			component.mDynamicParams.Add(_1.ToString());
-			component._0024cpb();
+			component._0024Fpb();
 		}
 	}
 
@@ -72,7 +72,7 @@ public class SouShenAchievementTabUIController : UIControllerBase
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			component._0024cpb();
+			component._0024Fpb();
 		}
 	}
 

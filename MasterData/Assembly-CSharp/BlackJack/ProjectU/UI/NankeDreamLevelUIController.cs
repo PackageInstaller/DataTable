@@ -134,22 +134,22 @@ public class NankeDreamLevelUIController : UIControllerBase
 	private void UpdateLevelInfo()
 	{
 		m_levelStageText.SetActiveSafely(_1: false);
-		m_levelNameText.text = ConfigDataUtils._0024kGb(m_sectionInfo.NameStrKey);
-		string text = ConfigDataUtils._0024kGb(m_sectionInfo.DescStrKey);
+		m_levelNameText.text = ConfigDataUtils._0024MGb(m_sectionInfo.NameStrKey);
+		string text = ConfigDataUtils._0024MGb(m_sectionInfo.DescStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_levelDescText.text = text;
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_levelInfo.BattleSceneId);
-		m_winConditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
-		m_difficultValueText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficulty).RecommendLevel;
+		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficulty).RecommendLevel;
 		if (!string.IsNullOrEmpty(configDataBattleSceneInfo.MinMap))
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		}
 		m_perfectImage.SetActiveSafely(_1: false);
-		bool flag = GameStaticVar.gamePlayer._0024WWD(m_sectionInfo.ID);
+		bool flag = GameStaticVar.gamePlayer._0024oce(m_sectionInfo.ID);
 		m_passImage.SetActiveSafely(flag);
 		m_treasureBox.SetActiveSafely(configDataBattleSceneInfo.BattleTreasureBoxIds.Count > 0);
 		m_treasureBoxValueText.text = RiftUtils.GetCompleteBattleShowBoxNum(configDataBattleSceneInfo.BattleTreasureBoxIds) + "/" + configDataBattleSceneInfo.BattleTreasureBoxIds.Count;
@@ -177,7 +177,7 @@ public class NankeDreamLevelUIController : UIControllerBase
 		{
 			itemDummy.SetActiveSafely(_1: false);
 		}
-		if (GameStaticVar.gamePlayer._0024WWD(m_sectionInfo.ID))
+		if (GameStaticVar.gamePlayer._0024oce(m_sectionInfo.ID))
 		{
 			return;
 		}

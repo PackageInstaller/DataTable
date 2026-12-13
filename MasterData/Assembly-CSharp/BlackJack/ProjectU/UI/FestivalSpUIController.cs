@@ -123,27 +123,27 @@ public sealed class FestivalSpUIController : UIControllerBase
 			Debug.LogError("================ UpdateBottomUI UpdateBottomUI");
 			return;
 		}
-		int num = festivalInfo._0024fde();
+		int num = festivalInfo._0024rje();
 		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(num);
-		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(num, festivalInfo._0024gde());
-		string text = config.Name + "(" + festivalInfo._0024gde() + "/" + maxLevel + ")";
+		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(num, festivalInfo._0024sje());
+		string text = config.Name + "(" + festivalInfo._0024sje() + "/" + maxLevel + ")";
 		m_textNum.text = text;
-		Debug.LogWarning("info.GetFestiveValue()  " + festivalInfo._0024Fde());
+		Debug.LogWarning("info.GetFestiveValue()  " + festivalInfo._0024Rje());
 		m_expBar.value = 0f;
-		if (festivalInfo._0024gde() == maxLevel)
+		if (festivalInfo._0024sje() == maxLevel)
 		{
 			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num);
-			m_bloodText.text = festivalInfo._0024Fde() + "/" + configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue;
-			float value = ((configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024Fde() / (float)configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue) : 0f);
+			m_bloodText.text = festivalInfo._0024Rje() + "/" + configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue;
+			float value = ((configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024Rje() / (float)configDataSpringFestivalInfo.DecorateBoxNeedFestiveValue) : 0f);
 			m_expBar.value = value;
-			m_experienceInfoTxt.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringExperienceInfo1));
+			m_experienceInfoTxt.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringExperienceInfo1));
 		}
 		else
 		{
-			m_bloodText.text = festivalInfo._0024Fde() + "/" + config.NeedFestiveValue;
-			float value2 = ((config.NeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024Fde() / (float)config.NeedFestiveValue) : 0f);
+			m_bloodText.text = festivalInfo._0024Rje() + "/" + config.NeedFestiveValue;
+			float value2 = ((config.NeedFestiveValue > 0) ? Mathf.Clamp01((float)festivalInfo._0024Rje() / (float)config.NeedFestiveValue) : 0f);
 			m_expBar.value = value2;
-			m_experienceInfoTxt.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringExperienceInfo0));
+			m_experienceInfoTxt.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringExperienceInfo0));
 		}
 		bool flag = FestivalUtility.CanReceiveReward(out var _);
 		CommonUIStateController component = m_headInfoGroup.GetComponent<CommonUIStateController>();
@@ -152,7 +152,7 @@ public sealed class FestivalSpUIController : UIControllerBase
 			component.SetToUIStateExtra(flag ? "CanGot" : "Normal");
 		}
 		m_redMark.SetActiveSafely(flag);
-		IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024BpD();
+		IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024RuD();
 		bool flag2 = enumerable == null || !enumerable.Any();
 		FestivalUIItemBaseController wordItem = GetWordItem();
 		wordItem.SetActiveSafely(!flag2);
@@ -172,7 +172,7 @@ public sealed class FestivalSpUIController : UIControllerBase
 
 	private void UpdateCharName()
 	{
-		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024BpD().ToList();
+		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024RuD().ToList();
 		m_charNamePool.Deactive();
 		bool flag = false;
 		foreach (ReceiveWordInfo item in list)
@@ -181,7 +181,7 @@ public sealed class FestivalSpUIController : UIControllerBase
 			string text;
 			if (item.m_source == ReceiveWordSource.System && !flag)
 			{
-				text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip5);
+				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip5);
 				flag = true;
 			}
 			else

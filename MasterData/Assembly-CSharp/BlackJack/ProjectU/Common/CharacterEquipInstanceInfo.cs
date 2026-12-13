@@ -44,27 +44,27 @@ public class CharacterEquipInstanceInfo
 		}
 		if (m_charId != characterEquipInstanceInfo.m_charId)
 		{
-			DebugUtility._0024Pdb("CharacterEquipInstanceInfo::Equals m_charId != dest.m_charId)");
+			DebugUtility._0024rdb("CharacterEquipInstanceInfo::Equals m_charId != dest.m_charId)");
 			return false;
 		}
 		if (m_equipType != characterEquipInstanceInfo.m_equipType)
 		{
-			DebugUtility._0024Pdb("CharacterEquipInstanceInfo::Equals m_equipType != dest.m_equipType)");
+			DebugUtility._0024rdb("CharacterEquipInstanceInfo::Equals m_equipType != dest.m_equipType)");
 			return false;
 		}
 		if (m_section != characterEquipInstanceInfo.m_section)
 		{
-			DebugUtility._0024Pdb("CharacterEquipInstanceInfo::Equals m_section != dest.m_section)");
+			DebugUtility._0024rdb("CharacterEquipInstanceInfo::Equals m_section != dest.m_section)");
 			return false;
 		}
 		if ((m_scrollInfo != null && characterEquipInstanceInfo.m_scrollInfo == null) || (m_scrollInfo == null && characterEquipInstanceInfo.m_scrollInfo != null))
 		{
-			DebugUtility._0024Pdb("CharacterEquipInstanceInfo::Equals m_scrollId != dest.m_scrollId)");
+			DebugUtility._0024rdb("CharacterEquipInstanceInfo::Equals m_scrollId != dest.m_scrollId)");
 			return false;
 		}
 		if (m_scrollInfo != null && !m_scrollInfo.Equals(characterEquipInstanceInfo.m_scrollInfo))
 		{
-			DebugUtility._0024Pdb("CharacterEquipInstanceInfo::Equals m_scrollId != dest.m_scrollId)");
+			DebugUtility._0024rdb("CharacterEquipInstanceInfo::Equals m_scrollId != dest.m_scrollId)");
 			return false;
 		}
 		return true;
@@ -75,7 +75,7 @@ public class CharacterEquipInstanceInfo
 		return base.GetHashCode();
 	}
 
-	public CharacterEquipInstanceInfo _0024tFb()
+	public CharacterEquipInstanceInfo _0024VFb()
 	{
 		CharacterEquipInstanceInfo characterEquipInstanceInfo = new CharacterEquipInstanceInfo();
 		characterEquipInstanceInfo.m_charId = m_charId;
@@ -83,7 +83,7 @@ public class CharacterEquipInstanceInfo
 		characterEquipInstanceInfo.m_section = m_section;
 		if (m_scrollInfo != null)
 		{
-			characterEquipInstanceInfo.m_scrollInfo = (InstanceBagItem)m_scrollInfo._0024bCd();
+			characterEquipInstanceInfo.m_scrollInfo = (InstanceBagItem)m_scrollInfo._0024dhd();
 		}
 		return characterEquipInstanceInfo;
 	}

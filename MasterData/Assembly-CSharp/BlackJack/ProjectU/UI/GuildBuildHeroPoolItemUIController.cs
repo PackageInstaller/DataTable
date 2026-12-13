@@ -60,12 +60,12 @@ public class GuildBuildHeroPoolItemUIController : UIControllerBase
 			m_charId = 0;
 			return;
 		}
-		m_charId = _1.sActor._0024QeC();
+		m_charId = _1.sActor._0024MIC();
 		UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, m_charId);
 		ActorSignCareerCtrl.SetInfo(m_data.sActor, m_propertyDummy);
-		m_levelValueText.text = m_data.sActor._0024fbC().ToString();
-		List<int> list = m_data.sActor._0024ZfC();
-		if (m_data.sActor._0024aFC() && list.Count > 0)
+		m_levelValueText.text = m_data.sActor._0024bFC().ToString();
+		List<int> list = m_data.sActor._0024wJC();
+		if (m_data.sActor._0024WJC() && list.Count > 0)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 			m_battleAssitIconImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);

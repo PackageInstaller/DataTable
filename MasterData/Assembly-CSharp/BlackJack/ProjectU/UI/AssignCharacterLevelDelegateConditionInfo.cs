@@ -9,9 +9,9 @@ public class AssignCharacterLevelDelegateConditionInfo : AssignCharacterP2CountD
 
 	public override int GetCount(IStaticActor _1)
 	{
-		if (_1._0024QeC() == GetParam(0))
+		if (_1._0024MIC() == GetParam(0))
 		{
-			return _1._0024fbC();
+			return _1._0024bFC();
 		}
 		return 0;
 	}

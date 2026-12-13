@@ -34,7 +34,7 @@ public class DelegateProgressBarUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024clD();
+		int num = GameStaticVar.gamePlayer._0024sqD();
 		int stashMissionSlotCount = DelegateUIUtility.GetStashMissionSlotCount();
 		UpdateView(num, stashMissionSlotCount);
 	}

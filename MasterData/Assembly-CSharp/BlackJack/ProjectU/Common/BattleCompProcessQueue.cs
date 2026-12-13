@@ -45,7 +45,7 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		}
 	}
 
-	public void _0024aZc(List<ActionProcess> _1)
+	public void _0024wDC(List<ActionProcess> _1)
 	{
 		m_playingProcessList.AddRange(_1);
 		if (_0024OF != null)
@@ -54,7 +54,7 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		}
 	}
 
-	public void _0024AZc()
+	public void _0024WDC()
 	{
 		if (m_pendingProcessList.Count <= 0 || _0024OF == null)
 		{
@@ -68,7 +68,7 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		m_pendingProcessList.Clear();
 	}
 
-	public void _0024bZc()
+	public void _0024xDC()
 	{
 		if (m_playingProcessList.Count > 0 && _0024OF != null)
 		{
@@ -76,26 +76,26 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		}
 	}
 
-	public void _0024dZc(ActionProcess _1)
+	public void _0024YDC(ActionProcess _1)
 	{
 		m_pendingProcessList.Add(_1);
-		if (_1._0024iBd())
+		if (_1._0024kgd())
 		{
 			BattleBase battleBase = (BattleBase)m_owner;
 			if (battleBase != null)
 			{
 				string text = $"ActionProcess:{_1.ToString()}";
-				battleBase._0024wXA(text);
+				battleBase._0024XXA(text);
 			}
 		}
 	}
 
-	public IReadOnlyList<ActionProcess> _0024cZc()
+	public IReadOnlyList<ActionProcess> _0024LhB()
 	{
 		return m_playingProcessList;
 	}
 
-	public bool _0024BZc()
+	public bool _0024XDC()
 	{
 		while (m_playingProcessList.Count > 0 && m_playingProcessList.get_Item(0).Type == ProcessType.ProcessType_BlockBar)
 		{
@@ -104,7 +104,7 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		return m_playingProcessList.Count != 0;
 	}
 
-	public void _0024CZc(ActionProcess _1)
+	public void _0024yDC(ActionProcess _1)
 	{
 		m_playingProcessList.Remove(_1);
 	}

@@ -94,13 +94,13 @@ public class BuildingWrap
 
 	public bool RemoveBuildingByType(HomeBuildingType _1)
 	{
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
 		return RemoveBuilding(homeBuilding);
 	}
 
 	public bool RemoveBuildingById(int _1)
 	{
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024iVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(_1);
 		return RemoveBuilding(homeBuilding);
 	}
 

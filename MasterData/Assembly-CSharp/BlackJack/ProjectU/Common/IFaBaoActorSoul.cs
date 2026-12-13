@@ -5,21 +5,21 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IFaBaoActorSoul
 {
-	bool _0024IKd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
+	bool _0024Lpd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
 
-	bool _0024jKd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
+	bool _0024mpd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
 
-	bool _0024JKd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
+	bool _0024Mpd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
 
-	bool _0024kKd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
+	bool _0024npd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1);
 
-	bool _0024KKd(int _1, FaBaoLinbaoHandBookInfo _1, out int _1);
+	bool _0024Npd(int _1, FaBaoLinbaoHandBookInfo _1, out int _1);
 
-	bool _0024lKd(int _1, FaBaoLinbaoHandBookInfo _1, out int _1, out int _1);
+	bool _0024opd(int _1, FaBaoLinbaoHandBookInfo _1, out int _1, out int _1);
 
-	bool _0024LKd(int _1, int _1, out int _1);
+	bool _0024Opd(int _1, int _1, out int _1);
 
-	bool _0024mKd(int _1);
+	bool _0024ppd(int _1);
 
-	IEnumerable<int> _0024MKd();
+	IEnumerable<int> _0024Ppd();
 }

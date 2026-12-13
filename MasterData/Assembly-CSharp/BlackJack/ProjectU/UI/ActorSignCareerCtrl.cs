@@ -86,7 +86,7 @@ public class ActorSignCareerCtrl : UIControllerBase
 		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
 		if (!(null == actorSignCareerCtrl) && _1 != null)
 		{
-			actorSignCareerCtrl.UpdateInfo(_1.ActorSign, _1.CareerType, _1.BattleActor._0024QeC());
+			actorSignCareerCtrl.UpdateInfo(_1.ActorSign, _1.CareerType, _1.BattleActor._0024MIC());
 			actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1.ActorSign, GodDemonUIUtil.GetAttackSlotAddSign(_1.BattleActor), GodDemonUIUtil.GetDefenseSlotAddSign(_1.BattleActor));
 		}
 	}
@@ -96,8 +96,8 @@ public class ActorSignCareerCtrl : UIControllerBase
 		ActorSignCareerCtrl actorSignCareerCtrl = Get(_1);
 		if (!(null == actorSignCareerCtrl) && _1 != null)
 		{
-			actorSignCareerCtrl.UpdateInfo(_1._0024gbC(), _1._0024ibC(), _1._0024QeC());
-			actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1._0024gbC(), GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
+			actorSignCareerCtrl.UpdateInfo(_1._0024cFC(), _1._0024eFC(), _1._0024MIC());
+			actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1._0024cFC(), GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
 		}
 	}
 
@@ -126,8 +126,8 @@ public class ActorSignCareerCtrl : UIControllerBase
 		{
 			return null;
 		}
-		actorSignCareerCtrl.UpdateInfo(_1._0024QeC());
-		actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1._0024gbC(), GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
+		actorSignCareerCtrl.UpdateInfo(_1._0024MIC());
+		actorSignCareerCtrl.UpdateGodDemonSlotAddInfo(_1._0024cFC(), GodDemonUIUtil.GetAttackSlotAddSign(_1), GodDemonUIUtil.GetDefenseSlotAddSign(_1));
 		return actorSignCareerCtrl;
 	}
 

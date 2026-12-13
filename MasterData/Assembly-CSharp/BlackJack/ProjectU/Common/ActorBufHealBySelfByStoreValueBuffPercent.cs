@@ -11,22 +11,22 @@ public class ActorBufHealBySelfByStoreValueBuffPercent : ActorBufHealBySelf
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024ihC() > 0)
+		if (_0024ELC() > 0)
 		{
-			return _0024nFC().Count > 0;
+			return _0024JkC().Count > 0;
 		}
 		return false;
 	}
 
-	protected override int _0024ihC()
+	protected override int _0024ELC()
 	{
-		if (!(m_owner._0024QBC(_0024jp()) is IActorBufStoreValue actorBufStoreValue))
+		if (!(m_owner._0024mgC(_0024jp()) is IActorBufStoreValue actorBufStoreValue))
 		{
 			return 0;
 		}
-		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024rHC();
+		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024NmC();
 		int num = 0;
 		switch (_0024kp())
 		{
@@ -49,12 +49,12 @@ public class ActorBufHealBySelfByStoreValueBuffPercent : ActorBufHealBySelf
 		return (int)(long)(new Fix64(num) * (new Fix64(_0024Jp()) / Formula.Fix64_10000));
 	}
 
-	protected override int _0024LhC()
+	protected override int _0024iLC()
 	{
 		return 0;
 	}
 
-	protected override bool _0024MhC()
+	protected override bool _0024jLC()
 	{
 		return true;
 	}

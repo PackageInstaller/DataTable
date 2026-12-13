@@ -57,7 +57,7 @@ public class ArenaKnockoutsInfoUIController : UIControllerBase
 				EventOnClosePanel();
 			}
 		});
-		m_seasonId = PeakArenaHelper._0024yjb(m_playerContext.GetCurrServerTime());
+		m_seasonId = PeakArenaHelper._0024BJb(m_playerContext.GetCurrServerTime());
 		ArenaKnockoutsInfoItemUIController item = GameObjectUtility.AddControllerToGameObject<ArenaKnockoutsInfoItemUIController>(m_infoItem);
 		m_infoItemUIControllers.Add(item);
 		for (int num = 0; num < 7; num++)

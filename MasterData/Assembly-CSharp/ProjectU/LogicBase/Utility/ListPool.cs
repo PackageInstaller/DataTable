@@ -7,7 +7,7 @@ public class ListPool<T>
 {
 	private List<ListUsePool<T>> _0024hf = new List<ListUsePool<T>>();
 
-	public ListUsePool<T> _0024jf(int _1)
+	public ListUsePool<T> _0024Jf(int _1)
 	{
 		if (_1 <= 0)
 		{
@@ -19,7 +19,7 @@ public class ListPool<T>
 			{
 				ListUsePool<T> listUsePool = _0024hf.get_Item(i);
 				_0024hf.RemoveAt(i);
-				listUsePool._0024if(this);
+				listUsePool._0024If(this);
 				return listUsePool;
 			}
 		}
@@ -31,16 +31,16 @@ public class ListPool<T>
 		int num3 = 1 << num;
 		if (num3 > 10000)
 		{
-			DebugUtility._0024pdb("ListPool New Warning:Too Big List");
+			DebugUtility._0024Qdb("ListPool New Warning:Too Big List");
 		}
 		ListUsePool<T> listUsePool2 = new ListUsePool<T>(num3);
-		listUsePool2._0024if(this);
+		listUsePool2._0024If(this);
 		return listUsePool2;
 	}
 
-	public void _0024Jf(ListUsePool<T> _1)
+	public void _0024kf(ListUsePool<T> _1)
 	{
 		_0024hf.Add(_1);
-		_1._0024If();
+		_1._0024jf();
 	}
 }

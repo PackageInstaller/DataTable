@@ -12,7 +12,7 @@ public static class ConfigDataBotGameJoinModeGroupInfoReflection
 
 	static ConfigDataBotGameJoinModeGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CihDb25maWdEYXRhQm90R2FtZUpvaW5Nb2RlR3JvdXBJbmZvLnByb3RvEhRC\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\n            U3ViRGF0YURlZmluZS5wcm90byJVCiJDb25maWdEYXRhQm90R2FtZUpvaW5N\n            b2RlR3JvdXBJbmZvEgoKAklEGAIgASgFEhIKCkpvaW5Nb2RlSWQYAyABKAUS\n            DwoHS2V5TGlzdBgEIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CihDb25maWdEYXRhQm90R2FtZUpvaW5Nb2RlR3JvdXBJbmZvLnByb3RvEhRC\r\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\r\n            U3ViRGF0YURlZmluZS5wcm90byJVCiJDb25maWdEYXRhQm90R2FtZUpvaW5N\r\n            b2RlR3JvdXBJbmZvEgoKAklEGAIgASgFEhIKCkpvaW5Nb2RlSWQYAyABKAUS\r\n            DwoHS2V5TGlzdBgEIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

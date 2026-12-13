@@ -52,7 +52,7 @@ public class GuildBattleGradeRewardItemUIController : UIControllerBase
 		m_grade = _1.Grade;
 		m_bgStateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Normal");
 		m_gradeIcon.sprite = AssetUtility.GetSprite(_1.ResPath);
-		m_gradeName.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_gradeName.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		for (int i = 0; i < m_itemList.Count; i++)
 		{
 			m_itemList.get_Item(i).Init(OnItemClick);

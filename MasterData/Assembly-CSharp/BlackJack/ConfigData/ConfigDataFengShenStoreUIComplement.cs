@@ -78,7 +78,7 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 		}
 	}
 
-	public string ChapterDesc => ConfigDataUtils._0024kGb(ChapterDescStrKey);
+	public string ChapterDesc => ConfigDataUtils._0024MGb(ChapterDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TipsStrKey
@@ -93,7 +93,7 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 		}
 	}
 
-	public string Tips => ConfigDataUtils._0024kGb(TipsStrKey);
+	public string Tips => ConfigDataUtils._0024MGb(TipsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenStoreUIComplement()

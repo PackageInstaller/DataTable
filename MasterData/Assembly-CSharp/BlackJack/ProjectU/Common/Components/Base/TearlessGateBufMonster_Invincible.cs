@@ -10,30 +10,30 @@ public class TearlessGateBufMonster_Invincible : TearlessGateBufBase
 	{
 	}
 
-	public bool _0024okc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
+	public bool _0024NMc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
 	{
-		if (!_0024sIe())
+		if (!_0024epe())
 		{
 			return false;
 		}
-		int num = _0024Okc();
-		int num2 = (int)Math.Floor((float)(_1._0024cKc().MaxHp * num) / 10000f);
-		int hp = _1._0024cKc().Hp;
+		int num = _0024oMc();
+		int num2 = (int)Math.Floor((float)(_1._0024Bnc().MaxHp * num) / 10000f);
+		int hp = _1._0024Bnc().Hp;
 		if (hp - _1.Damage < num2)
 		{
 			_1.Damage = Math.Max(0, hp - num2);
-			_1._0024Umb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerHpProtect);
-			_0024bkc();
+			_1._0024ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerHpProtect);
+			_0024AMc();
 		}
 		return true;
 	}
 
-	public int _0024Okc()
+	public int _0024oMc()
 	{
-		return _0024pkc() + (int)(long)m_env._0024wie(PropertiesId.PropertiesId_TearlessGateInvincibleHpLockPercentAdd_NC);
+		return _0024OMc() + (int)(long)m_env._0024iOe(PropertiesId.PropertiesId_TearlessGateInvincibleHpLockPercentAdd_NC);
 	}
 
-	private int _0024pkc()
+	private int _0024OMc()
 	{
 		return Config.P1;
 	}

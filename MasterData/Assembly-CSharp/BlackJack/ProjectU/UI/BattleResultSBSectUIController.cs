@@ -105,7 +105,7 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 	{
 		m_battleResult = _1.m_sbSectAttackCityBattleResult;
 		m_reputations = _1.m_SBSectAttackCityReputationInfos;
-		m_challengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		m_challengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 	}
 
 	private void UpdateMoraleUI()
@@ -116,11 +116,11 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 
 	private void RefreshMoraleUI()
 	{
-		SBSectBattleSettlementRuleHelper._0024rlb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 1, out var , out var _2);
+		SBSectBattleSettlementRuleHelper._0024Ulb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 1, out var , out var _2);
 		int num = _2;
-		SBSectBattleSettlementRuleHelper._0024rlb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 2, out , out _2);
+		SBSectBattleSettlementRuleHelper._0024Ulb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 2, out , out _2);
 		int num2 = _2 - num;
-		SBSectBattleSettlementRuleHelper._0024rlb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 3, out , out _2);
+		SBSectBattleSettlementRuleHelper._0024Ulb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 3, out , out _2);
 		int num3 = _2 - num - num2;
 		m_levelGroups.get_Item(0).RefreshUI(num);
 		m_levelGroups.get_Item(1).RefreshUI(num2);
@@ -168,8 +168,8 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 		m_destoryOrganReputationText.text = m_reputations.get_Item(2).ToString();
 		m_totalReputationText.text = m_battleResult.AddReputation.ToString();
 		m_realGetTotalReputationText.text = m_battleResult.GetReputation.ToString();
-		int num = GameStaticVar.gamePlayer._0024YyD();
-		int num2 = GameStaticVar.gamePlayer._0024zyD() - m_battleResult.GetReputation;
+		int num = GameStaticVar.gamePlayer._0024WDe();
+		int num2 = GameStaticVar.gamePlayer._0024xDe() - m_battleResult.GetReputation;
 		int num3 = m_challengeInfo.GetTotalReputation - m_battleResult.GetReputation;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectChallengeCanGetMaxReputation);
 		Debug.Log($"UpdateReputationUI weekLimit:{num} challengeLimit :{configDataConfigableConstInt} AddReputation:{m_battleResult.AddReputation} ");

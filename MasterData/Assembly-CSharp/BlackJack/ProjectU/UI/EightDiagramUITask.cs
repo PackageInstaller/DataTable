@@ -266,7 +266,7 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 	private void OnEventEnterBattle(ConfigDataEightDiagramLevelInfo _1, bool _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024zlD(_1.ID, _1, out _2))
+		if (!GameStaticVar.gamePlayer._0024pQD(_1.ID, _1, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;
@@ -290,7 +290,7 @@ public class EightDiagramUITask(string _1) : UITask(typeof(EightDiagramUITask).N
 	private void OnResetLevel(ConfigDataEightDiagramLevelInfo _1, bool _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024ZlD(_1.ID, out _2))
+		if (!GameStaticVar.gamePlayer._0024PQD(_1.ID, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;

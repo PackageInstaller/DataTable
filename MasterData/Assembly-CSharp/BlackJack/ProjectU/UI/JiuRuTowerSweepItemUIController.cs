@@ -66,21 +66,21 @@ public class JiuRuTowerSweepItemUIController : UIControllerBase
 			m_itemCtrl.ShowNorState();
 			if (num == int.MaxValue)
 			{
-				m_descText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerSweepMaxEfficiencyTip);
+				m_descText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerSweepMaxEfficiencyTip);
 			}
 			else
 			{
-				m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerSweepIncreaseTip), num);
+				m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerSweepIncreaseTip), num);
 			}
 		}
 		else
 		{
 			m_itemCtrl.SetItemInfo(_1, _1: false);
 			m_itemCtrl.ShowLockState();
-			m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerSweepUnlockTip), num);
+			m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerSweepUnlockTip), num);
 		}
 		m_buttonCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
-		m_energyCost.text = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_JiuruTowerSweepEnergyCost).ToString();
+		m_energyCost.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_JiuruTowerSweepEnergyCost).ToString();
 	}
 
 	private void OnItemSweepButtonClick()

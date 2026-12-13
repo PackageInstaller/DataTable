@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ITearlessGateBufOwner
 {
-	void _0024Jie(ITearlessGateBuf _1);
+	void _0024Voe(ITearlessGateBuf _1);
 
-	List<ITearlessGateBuf> _0024kie();
+	List<ITearlessGateBuf> _0024woe();
 
-	Grid2D _0024Kie();
+	Grid2D _0024Woe();
 }

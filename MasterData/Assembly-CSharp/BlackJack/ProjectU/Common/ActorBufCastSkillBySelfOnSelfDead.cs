@@ -9,9 +9,9 @@ public class ActorBufCastSkillBySelfOnSelfDead : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024ZeC(_0024tL(), this)._0024VoC(m_owner._0024WbC());
+		m_owner._0024VIC(_0024tL(), this)._0024SSC(m_owner._0024SFC());
 	}
 
 	private int _0024tL()

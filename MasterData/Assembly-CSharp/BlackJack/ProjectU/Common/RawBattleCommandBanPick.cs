@@ -7,15 +7,15 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandBanPick : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024KGA;
+	private int _0024NGA;
 
 	public List<int> TargetCharIds = new List<int>();
 
 	[CompilerGenerated]
-	private uint _0024lGA;
+	private uint _0024oGA;
 
 	[CompilerGenerated]
-	private long _0024LGA;
+	private long _0024OGA;
 
 	public List<CharInstanceInfo> PickedCharInfos = new List<CharInstanceInfo>();
 
@@ -24,12 +24,12 @@ public class RawBattleCommandBanPick : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024KGA;
+			return _0024NGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KGA = value;
+			_0024NGA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class RawBattleCommandBanPick : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024lGA;
+			return _0024oGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024lGA = value;
+			_0024oGA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class RawBattleCommandBanPick : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024LGA;
+			return _0024OGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LGA = value;
+			_0024OGA = value;
 		}
 	}
 
@@ -71,11 +71,11 @@ public class RawBattleCommandBanPick : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		string text = $"CommandType:{_0024ndd()}, ControllerId:{_0024Mdd()}, BanPickType:{BanPickType}, TargetCharIds:";
+		string text = $"CommandType:{_0024pHd()}, ControllerId:{_0024OHd()}, BanPickType:{BanPickType}, TargetCharIds:";
 		return CommonReportLog.CollectionReportLog(TargetCharIds, text, ",");
 	}
 
-	public void _0024AIb(uint _1)
+	public void _0024dIb(uint _1)
 	{
 		UsedPublicBanPickTimeOut = _1;
 	}

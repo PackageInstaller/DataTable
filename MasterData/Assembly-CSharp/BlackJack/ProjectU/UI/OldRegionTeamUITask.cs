@@ -248,7 +248,7 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		}
 		ConfigDataOldRegionLevelInfo info = m_curOldLevelInfo;
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024xUD(info.ID, _1: false, out _2))
+		if (!m_playerContext.GamePlayer._0024Oae(info.ID, _1: false, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 		}
@@ -297,7 +297,7 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		int iD = m_curOldLevelInfo.ID;
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OldRegion, iD))
 		{
-			if (!m_playerContext.GamePlayer._0024YUD(iD, out var _2))
+			if (!m_playerContext.GamePlayer._0024qae(iD, out var _2))
 			{
 				WorldMapUtil.HanleEnterLevelError(_2);
 				return;

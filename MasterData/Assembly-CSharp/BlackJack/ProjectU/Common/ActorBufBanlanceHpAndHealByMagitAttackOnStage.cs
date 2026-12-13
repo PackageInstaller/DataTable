@@ -11,25 +11,25 @@ public class ActorBufBanlanceHpAndHealByMagitAttackOnStage : ActorBufBanlanceHpO
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		base._0024LFC();
+		base._0024ikC();
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		list.Add(m_owner);
-		foreach (BattleActorBase item in _0024nFC())
+		foreach (BattleActorBase item in _0024JkC())
 		{
 			list.Add(item);
 		}
-		ActorSkillBase actorSkillBase = m_owner._0024ZeC(8051, this);
-		actorSkillBase._0024KCA(_0024TK());
-		actorSkillBase._0024jdA(0);
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Attack, 0);
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)new Fix64(_0024tK()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, 0);
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, 0);
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, 0);
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, 0);
-		actorSkillBase._0024VoC(null, list);
+		ActorSkillBase actorSkillBase = m_owner._0024VIC(8051, this);
+		actorSkillBase._0024iCA(_0024TK());
+		actorSkillBase._0024GdA(0);
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Attack, 0);
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)new Fix64(_0024tK()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, 0);
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, 0);
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, 0);
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, 0);
+		actorSkillBase._0024SSC(null, list);
 	}
 
 	private int _0024tK()

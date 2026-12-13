@@ -65,8 +65,8 @@ public class BattleFirstCardItemUI : UIControllerBase
 		if (_1 != 0)
 		{
 			ControllerId activeHandCardControllerId = Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId;
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024YQC(activeHandCardControllerId, _1);
-			num = BattleStaticVar.mainBattle._0024frC(activeHandCardControllerId, battleSouShenCard);
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(activeHandCardControllerId, _1);
+			num = BattleStaticVar.mainBattle._0024HVC(activeHandCardControllerId, battleSouShenCard);
 		}
 		else
 		{

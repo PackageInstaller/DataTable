@@ -127,7 +127,7 @@ public class BattleCTriditionalStyleBufBagUIController : UIControllerBase
 	public void UpdatePanel(List<int> _1)
 	{
 		m_bufIds = ((_1 == null) ? new List<int>() : _1);
-		int num = Singleton<BattleManager>.Instance.mainBattle._0024cad();
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024eEd();
 		m_lev.text = num.ToString();
 		m_contentState.SetToUIStateExtra((_1 != null && _1.Count > 0) ? "Common" : "None");
 		UpdateBufs();

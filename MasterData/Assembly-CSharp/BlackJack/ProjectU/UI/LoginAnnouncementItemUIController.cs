@@ -39,18 +39,18 @@ public class LoginAnnouncementItemUIController : UIControllerBase
 	{
 		if (mcsMonth == null)
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_January);
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_February);
-			string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_March);
-			string text4 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_April);
-			string text5 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_May);
-			string text6 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_June);
-			string text7 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_July);
-			string text8 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_August);
-			string text9 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_September);
-			string text10 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_October);
-			string text11 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_November);
-			string text12 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_December);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_January);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_February);
+			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_March);
+			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_April);
+			string text5 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_May);
+			string text6 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_June);
+			string text7 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_July);
+			string text8 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_August);
+			string text9 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_September);
+			string text10 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_October);
+			string text11 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_November);
+			string text12 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_December);
 			mcsMonth = new string[12]
 			{
 				text, text2, text3, text4, text5, text6, text7, text8, text9, text10,

@@ -111,7 +111,7 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 				int[] array2 = _2;
 				foreach (int num2 in array2)
 				{
-					int count = GameStaticVar.gamePlayer._0024MOd(num2, ItemType.ItemType_Material);
+					int count = GameStaticVar.gamePlayer._0024Qtd(num2, ItemType.ItemType_Material);
 					m_exchangeInfos.Add(new UTuple<ItemInfo, ItemInfo>(new ItemInfo
 					{
 						ItemId = num2,
@@ -181,7 +181,7 @@ public sealed class SpecificResourceExchangeUITask(string _1) : UITask(typeof(Sp
 
 	private void OnExchange(int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024yhD(m_charId, _1, _1: true, out var _, out var _, out var _4))
+		if (!GameStaticVar.gamePlayer._0024oMD(m_charId, _1, _1: true, out var _, out var _, out var _4))
 		{
 			TipWindowUITask.ShowTipWindow(_4, TipWindowUITask.TipType.Normal);
 			return;

@@ -300,7 +300,7 @@ public sealed class ConfigDataYunShanRepeatInfo : IMessage<ConfigDataYunShanRepe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public void SetAreaInfo(ConfigDataYunShanAreaInfo _1)
 	{

@@ -167,9 +167,9 @@ public class WorldMapMazeUIController : UIControllerBase
 		{
 			int num = (int)BagUtilty.GetItemNum(configDataMazeInfo.MirrortemId);
 			RepeatedField<int> rollEventList = configDataMazeInfo.RollEventList;
-			int count = rollEventList.FindAll((int num2) => m_playerContext.GamePlayer._0024LrD(num2)).Count;
+			int count = rollEventList.FindAll((int num2) => m_playerContext.GamePlayer._0024dWD(num2)).Count;
 			RepeatedField<int> stoneEventList = configDataMazeInfo.StoneEventList;
-			int count2 = stoneEventList.FindAll((int num2) => m_playerContext.GamePlayer._0024LrD(num2)).Count;
+			int count2 = stoneEventList.FindAll((int num2) => m_playerContext.GamePlayer._0024dWD(num2)).Count;
 			m_mirrorObj.SetActiveSafely(num != 0);
 			m_mirrorText.text = num.ToString();
 			text = count + "/" + rollEventList.Count;
@@ -183,7 +183,7 @@ public class WorldMapMazeUIController : UIControllerBase
 	{
 		if (!WorldMapUtil.IsMapGroupBattleAndBoxEventComplete(m_mazeMapId))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MazeTip2), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MazeTip2), () =>
 			{
 				if (EventOnSkip != null)
 				{

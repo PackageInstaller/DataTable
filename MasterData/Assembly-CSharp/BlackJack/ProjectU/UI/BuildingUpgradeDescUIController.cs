@@ -118,16 +118,16 @@ public class BuildingUpgradeDescUIController : UIControllerBase
 		if (conditions.Count == 0)
 		{
 			ConditionItemController conditionItemController = m_conditionPool.Allocate();
-			conditionItemController.UpdateText(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeNoCondition));
+			conditionItemController.UpdateText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeNoCondition));
 			conditionItemController.SwitchState(_1: true);
 			return;
 		}
-		string text = ConfigDataUtils._0024kGb(_1.ConditioStringStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.ConditioStringStrKey);
 		Debug.Log(text);
 		string[] array = text.Split(';');
 		foreach (ConditionInfo item in conditions)
 		{
-			m_conditionPool.Allocate().SwitchState(GameStaticVar.gamePlayer._0024JkD(item, out var _));
+			m_conditionPool.Allocate().SwitchState(GameStaticVar.gamePlayer._0024ZpD(item, out var _));
 		}
 		List<ConditionItemController> list = m_conditionPool.GetList();
 		for (int i = 0; i < list.Count; i++)
@@ -149,13 +149,13 @@ public class BuildingUpgradeDescUIController : UIControllerBase
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(material.ItemId);
 			consumeItemController.RefreshItem(material, configDataItemInfo, _1);
 		}
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip5);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip5);
 		m_consumeTimeText.text = string.Format(format, UIUtility.TimeSpanToString(TimeSpan.FromSeconds(_1.NeedTime), true));
 	}
 
 	private void UpdateRedPoint()
 	{
-		if (GameStaticVar.gamePlayer._0024IVD(m_id, out var _))
+		if (GameStaticVar.gamePlayer._0024abe(m_id, out var _))
 		{
 			m_redMark.SetActiveSafely(_1: true);
 		}
@@ -167,17 +167,17 @@ public class BuildingUpgradeDescUIController : UIControllerBase
 
 	public void RefreshUpdateSection(HomeBuildingType _1)
 	{
-		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1).LevelUpEndTime - GameStaticVar.gamePlayer._0024Jpd();
+		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1).LevelUpEndTime - GameStaticVar.gamePlayer._0024NTd();
 		m_remainingTimeText.text = UIUtility.TimeSpanToStringHMS(timeSpan);
 		RefreshUpdateState(_1);
 	}
 
 	public void RefreshUpdateState(HomeBuildingType _1)
 	{
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
 		string empty = string.Empty;
 		empty = ((!homeBuilding.IsInLevelUp()) ? "Update" : "UpdateRemain");
-		if (homeBuilding.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024Jpd()))
+		if (homeBuilding.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd()))
 		{
 			empty = "UpdateCompelete";
 		}

@@ -131,7 +131,7 @@ public static class CharacterHelper
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(characterId);
 		if (configDataInnerPowerInfo == null)
 		{
-			DebugUtility._0024Pdb("CharacterHelper::GetSkillIds no innerPowerConfig for char:{0}", characterId);
+			DebugUtility._0024rdb("CharacterHelper::GetSkillIds no innerPowerConfig for char:{0}", characterId);
 			_1 = new List<int>();
 			_1 = new List<int>();
 			return;

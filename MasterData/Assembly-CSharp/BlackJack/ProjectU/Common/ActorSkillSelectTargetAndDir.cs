@@ -9,42 +9,42 @@ public class ActorSkillSelectTargetAndDir : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override bool _0024NoC(BattleGrid _1)
+	protected override bool _0024KSC(BattleGrid _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		return _0024LoC(_1);
+		return _0024ISC(_1);
 	}
 
-	protected override Grid2D _0024DOC()
+	protected override Grid2D _0024atC()
 	{
 		if (m_skillPipeSelectGrid2 == null || m_skillPipeSelectGrid == null)
 		{
-			return base._0024DOC();
+			return base._0024atC();
 		}
-		return Grid2D._0024dfb(m_skillPipeSelectGrid2._0024dH(), m_skillPipeSelectGrid._0024dH());
+		return Grid2D._0024Efb(m_skillPipeSelectGrid2._0024DH(), m_skillPipeSelectGrid._0024DH());
 	}
 
-	protected override BattleDir _0024oOC(BattleGrid _1, BattleGrid _1)
+	protected override BattleDir _0024KtC(BattleGrid _1, BattleGrid _1)
 	{
 		if (_1 == null)
 		{
-			return base._0024oOC(_1, null);
+			return base._0024KtC(_1, null);
 		}
-		return _1._0024dH()._0024Gfb(_1._0024dH());
+		return _1._0024DH()._0024ifb(_1._0024DH());
 	}
 
-	protected override bool _0024loC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
+	protected override bool _0024iSC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
 	{
 		if (_1 == null)
 		{
-			return base._0024loC(_1, _1);
+			return base._0024iSC(_1, _1);
 		}
 		foreach (SkillTargetGridSelectCondType item in m_conf.GridSelectCond2)
 		{
-			if (item == SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir && !_0024NEA(_1, _1._0024dH()))
+			if (item == SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir && !_0024LEA(_1, _1._0024DH()))
 			{
 				return false;
 			}
@@ -52,7 +52,7 @@ public class ActorSkillSelectTargetAndDir : ActorSkillNonNormalAttackBase
 		return true;
 	}
 
-	protected override Grid2D _0024tOC(Grid2D? _1 = null)
+	protected override Grid2D _0024PtC(Grid2D? _1 = null)
 	{
 		if (_1.HasValue)
 		{
@@ -60,12 +60,12 @@ public class ActorSkillSelectTargetAndDir : ActorSkillNonNormalAttackBase
 		}
 		if (m_skillPipeSelectGrid != null)
 		{
-			return m_skillPipeSelectGrid._0024dH();
+			return m_skillPipeSelectGrid._0024DH();
 		}
-		return m_owner._0024pbC();
+		return m_owner._0024lFC();
 	}
 
-	protected override bool _0024LoC(BattleGrid _1)
+	protected override bool _0024ISC(BattleGrid _1)
 	{
 		if (m_conf.GridSelectCond2.Count == 0)
 		{
@@ -75,16 +75,16 @@ public class ActorSkillSelectTargetAndDir : ActorSkillNonNormalAttackBase
 		{
 			return false;
 		}
-		return _0024loC(_1, null);
+		return _0024iSC(_1, null);
 	}
 
-	public override bool _0024TOC(BattleGrid _1, Grid2D _1, Grid2D _1, out int _1)
+	public override bool _0024qtC(BattleGrid _1, Grid2D _1, Grid2D _1, out int _1)
 	{
-		if (!base._0024TOC(_1, _1, _1, out _1))
+		if (!base._0024qtC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
-		if (_0024oEA(_1, _1))
+		if (_0024mEA(_1, _1))
 		{
 			_1 = 0;
 			return true;
@@ -93,7 +93,7 @@ public class ActorSkillSelectTargetAndDir : ActorSkillNonNormalAttackBase
 		return false;
 	}
 
-	protected override BattleGrid _0024OOC(BattleGrid _1, BattleGrid _1)
+	protected override BattleGrid _0024ltC(BattleGrid _1, BattleGrid _1)
 	{
 		return _1;
 	}

@@ -10,67 +10,67 @@ public class CommonActorCompStargazingFake : CommonActorCompBase, ICommonActorCo
 	{
 	}
 
-	public IEnumerable<CharacterStargazingStepInfo> _0024hjC()
+	public IEnumerable<CharacterStargazingStepInfo> _0024DNC()
 	{
 		return null;
 	}
 
-	public CharacterStargazingStepInfo _0024HjC(int _1)
+	public CharacterStargazingStepInfo _0024eNC(int _1)
 	{
 		return null;
 	}
 
-	public IEnumerable<CharacterStargazingStepInfo> _0024ijC()
+	public IEnumerable<CharacterStargazingStepInfo> _0024ENC()
 	{
 		return null;
 	}
 
-	public CharacterStargazingStepInfo _0024IjC(int _1)
+	public CharacterStargazingStepInfo _0024fNC(int _1)
 	{
 		return null;
 	}
 
-	public CharacterStargazingStepInfo _0024jjC()
+	public CharacterStargazingStepInfo _0024FNC()
 	{
 		return null;
 	}
 
-	public int _0024JjC()
+	public int _0024gNC()
 	{
 		return 0;
 	}
 
-	public int _0024kjC()
+	public int _0024GNC()
 	{
 		return 0;
 	}
 
-	public void _0024mv(int _1, int _1)
+	public void _0024Lv(int _1, int _1)
 	{
 	}
 
-	public void _0024KjC(int _1)
+	public void _0024hNC(int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024ljC(int _1, int _1)
+	public void _0024HNC(int _1, int _1)
 	{
 	}
 
-	public void _0024LjC(int _1)
+	public void _0024iNC(int _1)
 	{
 	}
 
-	public void _0024mjC(Action<int> _1)
+	public void _0024INC(Action<int> _1)
 	{
 	}
 
-	public void _0024MjC(Action<int> _1)
+	public void _0024jNC(Action<int> _1)
 	{
 	}
 
-	public void _0024njC(Action<int> _1)
+	public void _0024JNC(Action<int> _1)
 	{
 	}
 }

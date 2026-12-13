@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class CharDivineWeaponSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024NcA;
+	private int _0024QcA;
 
 	[CompilerGenerated]
-	private int _0024ocA;
+	private int _0024rcA;
 
 	public List<int> UnitIdsForUnlockStarCrystalSlot = new List<int>();
 
@@ -18,12 +18,12 @@ public class CharDivineWeaponSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NcA;
+			return _0024QcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NcA = value;
+			_0024QcA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class CharDivineWeaponSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ocA;
+			return _0024rcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ocA = value;
+			_0024rcA = value;
 		}
 	}
 

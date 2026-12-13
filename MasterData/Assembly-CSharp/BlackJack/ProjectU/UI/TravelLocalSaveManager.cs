@@ -42,7 +42,7 @@ public class TravelLocalSaveManager : Singleton<TravelLocalSaveManager>
 
 	public string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return $"Travel_{arg}";
 	}
 

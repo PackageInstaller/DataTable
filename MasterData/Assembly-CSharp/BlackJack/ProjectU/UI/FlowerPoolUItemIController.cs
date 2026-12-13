@@ -58,7 +58,7 @@ public class FlowerPoolUItemIController : UIControllerBase
 	public void ShowItem(ConfigDataFlowerPoolNodeInfo _1)
 	{
 		NodeInfoConf = _1;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		List<int> list = m_homeBuilding.GetAllUnlockedNodeIds().ToList();
 		int processingUnlockNode = m_homeBuilding.ProcessingUnlockNode;
 		int _2;
@@ -71,7 +71,7 @@ public class FlowerPoolUItemIController : UIControllerBase
 			m_panelState.SetToUIStateExtra("Blossoming");
 			ShowTick();
 		}
-		else if (GameStaticVar.gamePlayer._0024kkD(NodeInfoConf.ConditionInfos, out _2))
+		else if (GameStaticVar.gamePlayer._0024aPD(NodeInfoConf.ConditionInfos, out _2))
 		{
 			m_panelState.SetToUIStateExtra("CanBlossomy");
 		}
@@ -127,7 +127,7 @@ public class FlowerPoolUItemIController : UIControllerBase
 
 	private void UpdateRedPoint()
 	{
-		m_redCmp._0024dpb(0, NodeInfoConf.ID.ToString());
-		m_redCmp._0024cpb();
+		m_redCmp._0024Gpb(0, NodeInfoConf.ID.ToString());
+		m_redCmp._0024Fpb();
 	}
 }

@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 public class DecorateHouseInfo
 {
 	[CompilerGenerated]
-	private int _0024aKA;
+	private int _0024KlA;
 
 	public int FestiveLevel = 1;
 
@@ -14,12 +14,12 @@ public class DecorateHouseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aKA;
+			return _0024KlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aKA = value;
+			_0024KlA = value;
 		}
 	}
 }

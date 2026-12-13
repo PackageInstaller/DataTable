@@ -369,7 +369,7 @@ public sealed class ConfigDataTearlessGateEventInfo : IMessage<ConfigDataTearles
 		}
 	}
 
-	public string CondTip => ConfigDataUtils._0024kGb(CondTipStrKey);
+	public string CondTip => ConfigDataUtils._0024MGb(CondTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateEventInfo()

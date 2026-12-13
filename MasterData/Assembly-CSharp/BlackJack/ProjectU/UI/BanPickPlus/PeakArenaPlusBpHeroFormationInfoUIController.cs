@@ -166,7 +166,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		m_bgBtn.AddClickListener(OnBGBtnClick);
 		m_mainRootUIController.SetActiveSafely(_1: false);
 		m_isCharShow = false;
-		Singleton<EventManager>.Instance._0024ONb<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
+		Singleton<EventManager>.Instance._0024sNb<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
 		m_skillItems.Add(GameObjectUtility.AddControllerToGameObject<SkillUIItem>(m_activeSkill3));
 		m_skillItems.Add(GameObjectUtility.AddControllerToGameObject<SkillUIItem>(m_activeSkill2));
 		m_skillItems.Add(GameObjectUtility.AddControllerToGameObject<SkillUIItem>(m_activeSkill1));
@@ -198,7 +198,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 
 	public override void Clear()
 	{
-		Singleton<EventManager>.Instance._0024rNb<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
+		Singleton<EventManager>.Instance._0024UNb<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
 		m_isCharShow = false;
 		m_isEquipShow = false;
 		m_charConf = null;
@@ -233,42 +233,42 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_staticActor._0024QeC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_staticActor._0024MIC());
 		if (configDataCharacterInfo == null)
 		{
 			return;
 		}
-		bool flag = m_charConf == null || m_charConf.ID != m_staticActor._0024QeC() || m_staticActor._0024PGD() == StaticActorSourceFromType.Mercenary;
+		bool flag = m_charConf == null || m_charConf.ID != m_staticActor._0024MIC() || m_staticActor._0024oLD() == StaticActorSourceFromType.Mercenary;
 		m_charConf = configDataCharacterInfo;
-		m_actorHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataCharacterInfo.GetCharacterHeadIconPath(m_staticActor._0024ReC()));
-		m_bloodText.text = string.Format("{0}/{0}", m_staticActor._0024akC());
+		m_actorHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataCharacterInfo.GetCharacterHeadIconPath(m_staticActor._0024NIC()));
+		m_bloodText.text = string.Format("{0}/{0}", m_staticActor._0024WoC());
 		m_bloodBar.value = 1f;
-		m_levelText.text = m_staticActor._0024fbC().ToString();
-		m_name.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		m_levelText.text = m_staticActor._0024bFC().ToString();
+		m_name.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		m_typeGroup.SetToUIStateExtra("We");
 		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy.transform);
-		ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024qHd();
+		ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Smd();
 		if (configDataSkillRangeInfo != null)
 		{
 			string text = (configDataCharacterInfo.IsGiantism ? configDataSkillRangeInfo.BossSkillSelectRangeStrKey : configDataSkillRangeInfo.SkillSelectRangeStrKey);
-			m_attackRangeValue.text = ConfigDataUtils._0024kGb(text);
+			m_attackRangeValue.text = ConfigDataUtils._0024MGb(text);
 		}
 		else
 		{
 			m_attackRangeValue.text = "Config Error";
 		}
 		m_physicalAttackValue.text = m_staticActor.GetAttack().ToString();
-		m_physicalArmorValue.text = m_staticActor._0024WAC().ToString();
-		m_craftValue.text = m_staticActor._0024xub().ToString();
-		m_movementValue.text = ((float)(int)(long)m_staticActor._0024AbC() / 1000f).ToString(CultureInfo.CurrentCulture);
+		m_physicalArmorValue.text = m_staticActor._0024SfC().ToString();
+		m_craftValue.text = m_staticActor._0024BUb().ToString();
+		m_movementValue.text = ((float)(int)(long)m_staticActor._0024WfC() / 1000f).ToString(CultureInfo.CurrentCulture);
 		m_magicAttackValue.text = m_staticActor.GetSpirit().ToString();
-		m_magicArmorValue.text = m_staticActor._0024XAC().ToString();
+		m_magicArmorValue.text = m_staticActor._0024TfC().ToString();
 		foreach (SkillUIItem skillItem in m_skillItems)
 		{
 			skillItem.Hide();
 		}
 		int num = 0;
-		foreach (int item in m_staticActor._0024OCC())
+		foreach (int item in m_staticActor._0024khC())
 		{
 			if (num >= 3)
 			{
@@ -281,7 +281,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 				num++;
 			}
 		}
-		foreach (int item2 in m_staticActor._0024sCC())
+		foreach (int item2 in m_staticActor._0024NhC())
 		{
 			if (num >= 3)
 			{
@@ -295,7 +295,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 			}
 		}
 		m_talentSkill.SetActiveSafely(_1: false);
-		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(m_staticActor._0024ckC());
+		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(m_staticActor._0024YoC());
 		if (configDataPassiveSkillInfo2 != null)
 		{
 			m_talentSkillImage.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataPassiveSkillInfo2.Icon);
@@ -399,7 +399,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		m_charDataType = _1;
 		if (m_battleActor != null)
 		{
-			bool num = m_charConf == null || m_charConf.ID != m_battleActor.CharacterId || !_1.BattleActor._0024jeC();
+			bool num = m_charConf == null || m_charConf.ID != m_battleActor.CharacterId || !_1.BattleActor._0024EIC();
 			m_charConf = m_battleActor.CharacterInfo;
 			m_actorHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(_1.CharacterShowInfo.Head);
 			m_bloodText.text = $"{_1.Hp}/{_1.MaxHp}";
@@ -422,18 +422,18 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 			m_typeGroup.SetToUIStateExtra(text);
 			ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy.transform);
 			ActorSkillBase normalSkill = _1.NormalSkill;
-			ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(normalSkill._0024fEA());
+			ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(normalSkill._0024dEA());
 			if (skillRangeInfoBySkillFormType != null)
 			{
 				string text2 = (m_charConf.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
-				m_attackRangeValue.text = ConfigDataUtils._0024kGb(text2);
+				m_attackRangeValue.text = ConfigDataUtils._0024MGb(text2);
 			}
-			m_physicalAttackValue.text = normalSkill._0024MdA().ToString();
-			m_physicalArmorValue.text = normalSkill._0024OdA().ToString();
-			m_craftValue.text = ((int)(long)normalSkill._0024ndA() / 10).ToString();
-			m_movementValue.text = _1._0024ktb().ToString();
-			m_magicAttackValue.text = normalSkill._0024odA().ToString();
-			m_magicArmorValue.text = normalSkill._0024pdA().ToString();
+			m_physicalAttackValue.text = normalSkill._0024kdA().ToString();
+			m_physicalArmorValue.text = normalSkill._0024mdA().ToString();
+			m_craftValue.text = ((int)(long)normalSkill._0024KdA() / 10).ToString();
+			m_movementValue.text = _1._0024Otb().ToString();
+			m_magicAttackValue.text = normalSkill._0024LdA().ToString();
+			m_magicArmorValue.text = normalSkill._0024MdA().ToString();
 			m_talentSkill.SetActiveSafely(_1: true);
 			InitializeActorSkills(_1.ActorId);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1.TalentPassiveSkillId);
@@ -453,17 +453,17 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 				m_transform.localPosition = _1.Value;
 			}
 			bool flag;
-			if (BattleHelper._0024NUb())
+			if (BattleHelper._0024sUb())
 			{
 				int curActivityEntryId = YunShanBigMapUIUtil.GetCurActivityEntryId();
-				flag = GameStaticVar.gamePlayer._0024ozd(curActivityEntryId, _1.CharacterId) != null;
+				flag = GameStaticVar.gamePlayer._0024LeD(curActivityEntryId, _1.CharacterId) != null;
 			}
 			else
 			{
-				flag = GameStaticVar.gamePlayer._0024ahD(_1.CharacterId) != null;
+				flag = GameStaticVar.gamePlayer._0024qmD(_1.CharacterId) != null;
 			}
 			flag &= TeamUtility.IsHostTeamActor(_1);
-			_1._0024Utb();
+			_1._0024ztb();
 			if (num || m_isFriendAidActor != _1)
 			{
 				m_isFriendAidActor = _1;
@@ -516,7 +516,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(ConfigDataLoader.Instance.GetConfigDataSkillInfo(configDataCharacterInfo.InitNormalSkillId).GridSelectFormType);
 		if (skillRangeInfoBySkillFormType != null)
 		{
-			m_attackRangeValue.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
+			m_attackRangeValue.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
 		}
 		else
 		{
@@ -664,7 +664,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 
 	private void OnSoulStoneClick(int _1, UIControllerBase _1)
 	{
-		if (m_soulItems.Count > _1 && m_soulItems.get_Item(_1) != null && m_soulItems.get_Item(_1)._0024bCd() is SoulItemInfo soulItemInfo)
+		if (m_soulItems.Count > _1 && m_soulItems.get_Item(_1) != null && m_soulItems.get_Item(_1)._0024dhd() is SoulItemInfo soulItemInfo)
 		{
 			soulItemInfo.InstanceId = 0L;
 			SoulStoneDesTask.StartTask(soulItemInfo, _1.gameObject);
@@ -685,10 +685,10 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024xDC(_1._0024wDC());
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024SiC(_1._0024RiC());
 		if (configDataWeaponGradeInfo != null)
 		{
-			int num = _1._0024vDC();
+			int num = _1._0024QiC();
 			m_equipLevelText.text = num.ToString();
 			m_equipIcon.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon);
 			m_equipLevelGroup.SetActiveSafely(_1: true);
@@ -703,7 +703,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		{
 			m_soulStoneCtrls[i].SetActiveSafely(_1: false);
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 		for (int j = 0; j < array.Length && j < 3; j++)
 		{
 			KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[j];
@@ -712,13 +712,13 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 				m_soulStoneCtrls[j].SetActiveSafely(_1: true);
 				SetSoulStoneItemInfo(m_soulStoneCtrls[j], keyValuePair.Value, _1, _1);
 				m_soulStoneCtrls[j].SetLock(_1: false);
-				m_soulStoneCtrls[j].SetInsertHero(_1._0024QeC());
+				m_soulStoneCtrls[j].SetInsertHero(_1._0024MIC());
 			}
 		}
-		m_equipOfHead.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass));
-		m_equipOfBody.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Helmet));
-		m_equipOfBelt.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Hangings));
-		m_equipOfHand.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Utensil));
+		m_equipOfHead.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass));
+		m_equipOfBody.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Helmet));
+		m_equipOfBelt.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Hangings));
+		m_equipOfHand.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Utensil));
 		UpdateCurrentSoulItems(_1);
 	}
 
@@ -728,11 +728,11 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = _1.BattleActor._0024wDC();
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1.BattleActor._0024xDC(num);
+		int num = _1.BattleActor._0024RiC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1.BattleActor._0024SiC(num);
 		if (configDataWeaponGradeInfo != null)
 		{
-			int num2 = _1.BattleActor._0024vDC();
+			int num2 = _1.BattleActor._0024QiC();
 			m_equipLevelText.text = num2.ToString();
 			m_equipIcon.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon);
 			m_equipLevelGroup.SetActiveSafely(_1: true);
@@ -747,7 +747,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		{
 			m_soulStoneCtrls[i].SetActiveSafely(_1: false);
 		}
-		SoulItemInfo[] array = _1.BattleActor._0024VDC();
+		SoulItemInfo[] array = _1.BattleActor._0024riC();
 		for (int j = 0; j < array.Length && j < 3; j++)
 		{
 			SoulItemInfo soulItemInfo = array[j];
@@ -763,13 +763,13 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		if (charInstanceInfo != null && charInstanceInfo.m_equips != null)
 		{
 			CharacterEquipInstanceInfo characterEquipInstanceInfo = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Cuirass);
-			m_equipOfHead.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo));
+			m_equipOfHead.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo));
 			CharacterEquipInstanceInfo characterEquipInstanceInfo2 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Helmet);
-			m_equipOfBody.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo2));
+			m_equipOfBody.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo2));
 			CharacterEquipInstanceInfo characterEquipInstanceInfo3 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Hangings);
-			m_equipOfBelt.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo3));
+			m_equipOfBelt.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo3));
 			CharacterEquipInstanceInfo characterEquipInstanceInfo4 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Utensil);
-			m_equipOfHand.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo4));
+			m_equipOfHand.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo4));
 		}
 		UpdateCurrentSoulItems(_1);
 	}
@@ -789,7 +789,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 	private void UpdateCurrentSoulItems(StaticActor _1)
 	{
 		m_soulItems.Clear();
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 		for (int i = 0; i < 3; i++)
 		{
 			SoulItemInfo item = null;
@@ -808,7 +808,7 @@ public class PeakArenaPlusBpHeroFormationInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		SoulItemInfo[] array = _1.BattleActor._0024VDC();
+		SoulItemInfo[] array = _1.BattleActor._0024riC();
 		for (int i = 0; i < 3; i++)
 		{
 			SoulItemInfo item = null;

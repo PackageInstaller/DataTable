@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class FormationPlayerInfo
 {
 	[CompilerGenerated]
-	private string _0024Hz;
+	private string _0024Kz;
 
 	[CompilerGenerated]
-	private string _0024iz;
+	private string _0024lz;
 
 	public int Level = 1;
 
@@ -26,12 +26,12 @@ public class FormationPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Hz;
+			return _0024Kz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Hz = value;
+			_0024Kz = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class FormationPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iz;
+			return _0024lz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iz = value;
+			_0024lz = value;
 		}
 	}
 }

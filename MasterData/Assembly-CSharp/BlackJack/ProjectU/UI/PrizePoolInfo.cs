@@ -71,13 +71,13 @@ public class PrizePoolInfo
 				return false;
 			}
 			int affiliatedActivityId = m_pinBallSlotMachine.GetAffiliatedActivityId();
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(affiliatedActivityId);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(affiliatedActivityId);
 			if (iLBOperationalActivityBase == null)
 			{
 				return false;
 			}
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			return m_pinBallSlotMachine.IsPrizePoolOpen(currServerTime, iLBOperationalActivityBase._0024FCe(), PoolId);
+			return m_pinBallSlotMachine.IsPrizePoolOpen(currServerTime, iLBOperationalActivityBase._0024RIe(), PoolId);
 		}
 	}
 

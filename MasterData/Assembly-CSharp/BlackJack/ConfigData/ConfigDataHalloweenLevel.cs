@@ -158,7 +158,7 @@ public sealed class ConfigDataHalloweenLevel : IMessage<ConfigDataHalloweenLevel
 		}
 	}
 
-	public string LevelTag => ConfigDataUtils._0024kGb(LevelTagStrKey);
+	public string LevelTag => ConfigDataUtils._0024MGb(LevelTagStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHalloweenLevel()

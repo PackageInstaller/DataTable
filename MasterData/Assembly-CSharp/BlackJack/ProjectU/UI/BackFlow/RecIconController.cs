@@ -63,7 +63,7 @@ public class RecIconController : UIControllerBase
 	public void ShowHeroIcon(int _1, int _1)
 	{
 		m_iconState.SetToUIStateExtra("Hero");
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.Log("actor is null: " + _1);
@@ -187,7 +187,7 @@ public class RecIconController : UIControllerBase
 
 	private bool CanWeaponDivineFirstLevelUp(IStaticActor _1)
 	{
-		return _1._0024FJC() == 0;
+		return _1._0024coC() == 0;
 	}
 
 	private bool CanWeaponDivineLevelUp(IStaticActor _1)
@@ -198,8 +198,8 @@ public class RecIconController : UIControllerBase
 		}
 		if (_1 is StaticActor)
 		{
-			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)((StaticActor)_1)._0024kAC())._0024pv();
-			return _1._0024FJC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
+			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)((StaticActor)_1)._0024gfC())._0024Ov();
+			return _1._0024coC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
 		}
 		return false;
 	}
@@ -211,30 +211,30 @@ public class RecIconController : UIControllerBase
 
 	private bool CanArcaneSkillUpgrade(IStaticActor _1)
 	{
-		return _1._0024xCC();
+		return _1._0024ShC();
 	}
 
 	private bool CanArcaneSkillUnlock(IStaticActor _1)
 	{
-		return !_1._0024xCC();
+		return !_1._0024ShC();
 	}
 
 	private bool CanStargazingStarEnhance(IStaticActor _1)
 	{
-		return _1._0024kjC() <= m_bigStarTotalLevelLimit;
+		return _1._0024GNC() <= m_bigStarTotalLevelLimit;
 	}
 
 	private bool CanStargazingStarActive(IStaticActor _1)
 	{
-		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(_1._0024QeC());
+		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(_1._0024MIC());
 		if (configDataCharacterStargazingInfo == null)
 		{
-			Debug.LogError("CharacterStargazingInfo not found:" + _1._0024QeC());
+			Debug.LogError("CharacterStargazingInfo not found:" + _1._0024MIC());
 			return false;
 		}
 		foreach (int item in configDataCharacterStargazingInfo.StarStepKey)
 		{
-			CharacterStargazingStepInfo characterStargazingStepInfo = _1._0024IjC(item);
+			CharacterStargazingStepInfo characterStargazingStepInfo = _1._0024fNC(item);
 			if (characterStargazingStepInfo == null || characterStargazingStepInfo.Level < 0)
 			{
 				return true;

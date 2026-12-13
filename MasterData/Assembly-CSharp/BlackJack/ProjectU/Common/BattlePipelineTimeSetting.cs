@@ -91,19 +91,19 @@ public class BattlePipelineTimeSetting : ScriptableObject
 	[Header("Buff移除护盾效果时间")]
 	public float m_buffRemoveSheildTime = 1f;
 
-	private static BattlePipelineTimeSetting _0024PzA;
+	private static BattlePipelineTimeSetting _0024lbb;
 
-	private const string _0024qzA = "Assets/GameProject/RuntimeAssets/Setting_ABS/BattlePipelineTimeSetting.asset";
+	private const string _0024Lbb = "Assets/GameProject/RuntimeAssets/Setting_ABS/BattlePipelineTimeSetting.asset";
 
 	public static BattlePipelineTimeSetting Instance
 	{
 		get
 		{
-			if (_0024PzA == null)
+			if (_0024lbb == null)
 			{
-				_0024PzA = ResourceManager.Instance.LoadAssetSync<BattlePipelineTimeSetting>("Assets/GameProject/RuntimeAssets/Setting_ABS/BattlePipelineTimeSetting.asset");
+				_0024lbb = ResourceManager.Instance.LoadAssetSync<BattlePipelineTimeSetting>("Assets/GameProject/RuntimeAssets/Setting_ABS/BattlePipelineTimeSetting.asset");
 			}
-			return _0024PzA;
+			return _0024lbb;
 		}
 	}
 

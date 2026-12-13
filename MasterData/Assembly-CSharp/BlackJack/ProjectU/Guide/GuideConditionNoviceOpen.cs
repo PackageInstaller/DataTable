@@ -7,6 +7,6 @@ public class GuideConditionNoviceOpen : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		return !gamePlayer._0024YsD();
+		return !gamePlayer._0024qXD();
 	}
 }

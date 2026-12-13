@@ -7,42 +7,42 @@ public class FaBaoDataContainerBase : IFaBaoDataContainerBase
 {
 	protected FaBaoDataSectionBase m_dsBase;
 
-	public virtual void _0024lZd(FaBaoDataSectionBase _1)
+	public virtual void _0024IED(FaBaoDataSectionBase _1)
 	{
 		m_dsBase = _1;
 	}
 
-	public FaBaoInfo _0024cRe(int _1)
+	public FaBaoInfo _0024wXe(int _1)
 	{
-		return m_dsBase._0024mQc(_1);
+		return m_dsBase._0024hvc(_1);
 	}
 
-	public bool _0024CRe(FaBaoInfo _1)
+	public bool _0024WXe(FaBaoInfo _1)
 	{
-		return m_dsBase._0024KQc(_1);
+		return m_dsBase._0024Fvc(_1);
 	}
 
-	public bool _0024dRe(FaBaoInfo _1)
+	public bool _0024xXe(FaBaoInfo _1)
 	{
-		return m_dsBase._0024lQc(_1);
+		return m_dsBase._0024gvc(_1);
 	}
 
-	public bool _0024DRe(int _1)
+	public bool _0024XXe(int _1)
 	{
-		return m_dsBase._0024LQc(_1);
+		return m_dsBase._0024Gvc(_1);
 	}
 
-	public IEnumerable<FaBaoInfo> _0024eRe()
+	public IEnumerable<FaBaoInfo> _0024yXe()
 	{
-		return m_dsBase._0024MQc();
+		return m_dsBase._0024Hvc();
 	}
 
-	public IEnumerable<FaBaoLinbaoHandBookInfo> _0024ERe()
+	public IEnumerable<FaBaoLinbaoHandBookInfo> _0024YXe()
 	{
 		return m_dsBase.m_fabaoLinbaoHandBooks.Values;
 	}
 
-	public FaBaoLinbaoHandBookInfo _0024fRe(int _1)
+	public FaBaoLinbaoHandBookInfo _0024zXe(int _1)
 	{
 		if (!m_dsBase.m_fabaoLinbaoHandBooks.TryGetValue(_1, out var value))
 		{
@@ -51,36 +51,36 @@ public class FaBaoDataContainerBase : IFaBaoDataContainerBase
 		return value;
 	}
 
-	public void _0024FRe(int _1, int _1)
+	public void _0024ZXe(int _1, int _1)
 	{
-		if (_0024fRe(_1) == null)
+		if (_0024zXe(_1) == null)
 		{
 			FaBaoLinbaoHandBookInfo value = new FaBaoLinbaoHandBookInfo(_1, _1);
 			m_dsBase.m_fabaoLinbaoHandBooks.Add(_1, value);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024gRe(int _1, int _1)
+	public void _0024aye(int _1, int _1)
 	{
-		FaBaoLinbaoHandBookInfo faBaoLinbaoHandBookInfo = _0024fRe(_1);
+		FaBaoLinbaoHandBookInfo faBaoLinbaoHandBookInfo = _0024zXe(_1);
 		if (faBaoLinbaoHandBookInfo != null)
 		{
 			faBaoLinbaoHandBookInfo.LinbaoId = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024GRe(int _1, int _1)
+	public void _0024Aye(int _1, int _1)
 	{
-		FaBaoLinbaoHandBookInfo faBaoLinbaoHandBookInfo = _0024fRe(_1);
+		FaBaoLinbaoHandBookInfo faBaoLinbaoHandBookInfo = _0024zXe(_1);
 		if (faBaoLinbaoHandBookInfo != null)
 		{
 			faBaoLinbaoHandBookInfo.FaBaoId = _1;
 		}
 	}
 
-	public ConfigDataFaBaoCarry _0024hRe()
+	public ConfigDataFaBaoCarry _0024bye()
 	{
 		if (m_dsBase.CurCarryInfo == null)
 		{
@@ -89,17 +89,17 @@ public class FaBaoDataContainerBase : IFaBaoDataContainerBase
 			{
 				CarryId = defaultCarryProcess.ID
 			};
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 		ConfigDataFaBaoCarryProcessInfo processOfCarryId = ConfigDataFaBaoCarryProcessInfo.GetProcessOfCarryId(m_dsBase.CurCarryInfo.CarryId);
 		if (processOfCarryId == null)
 		{
-			DebugUtility._0024Pdb("[FaBao] GetProcessOfCarryId:{0} is null", m_dsBase.CurCarryInfo.CarryId);
+			DebugUtility._0024rdb("[FaBao] GetProcessOfCarryId:{0} is null", m_dsBase.CurCarryInfo.CarryId);
 		}
 		return processOfCarryId?.CarryInfo;
 	}
 
-	public void _0024HRe(ConfigDataFaBaoCarry _1)
+	public void _0024Bye(ConfigDataFaBaoCarry _1)
 	{
 		if (_1 != null)
 		{
@@ -112,11 +112,11 @@ public class FaBaoDataContainerBase : IFaBaoDataContainerBase
 				};
 			}
 			m_dsBase.CurCarryInfo.CarryId = _1.CarryId;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public int _0024iRe(int _1)
+	public int _0024cye(int _1)
 	{
 		if (m_dsBase.CurCarryInfo == null)
 		{
@@ -130,7 +130,7 @@ public class FaBaoDataContainerBase : IFaBaoDataContainerBase
 		return m_dsBase.CurCarryInfo.FaBaoIds.get_Item(_1);
 	}
 
-	public void _0024IRe(int _1, int _1)
+	public void _0024Cye(int _1, int _1)
 	{
 		if (m_dsBase.CurCarryInfo == null)
 		{
@@ -146,28 +146,28 @@ public class FaBaoDataContainerBase : IFaBaoDataContainerBase
 			if (m_dsBase.CurCarryInfo.FaBaoIds.get_Item(_1) != _1)
 			{
 				m_dsBase.CurCarryInfo.FaBaoIds.set_Item(_1, _1);
-				m_dsBase._0024scd();
+				m_dsBase._0024uGd();
 			}
 		}
 	}
 
-	public IEnumerable<FaBaoModeLimitOpenInfo> _0024jRe()
+	public IEnumerable<FaBaoModeLimitOpenInfo> _0024dye()
 	{
-		return m_dsBase._0024oQc().Values;
+		return m_dsBase._0024jvc().Values;
 	}
 
-	public void _0024JRe(FaBaoModeLimitOpenInfo _1)
+	public void _0024Dye(FaBaoModeLimitOpenInfo _1)
 	{
 		if (_1 != null)
 		{
-			m_dsBase._0024oQc().set_Item(_1.ModeType, _1);
-			m_dsBase._0024scd();
+			m_dsBase._0024jvc().set_Item(_1.ModeType, _1);
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public FaBaoModeLimitOpenInfo _0024kRe(FaBaoActivityModeType _1)
+	public FaBaoModeLimitOpenInfo _0024eye(FaBaoActivityModeType _1)
 	{
-		Dictionary<FaBaoActivityModeType, FaBaoModeLimitOpenInfo> dictionary = m_dsBase._0024oQc();
+		Dictionary<FaBaoActivityModeType, FaBaoModeLimitOpenInfo> dictionary = m_dsBase._0024jvc();
 		FaBaoModeLimitOpenInfo value = null;
 		if (!dictionary.TryGetValue(_1, out value))
 		{
@@ -176,28 +176,28 @@ public class FaBaoDataContainerBase : IFaBaoDataContainerBase
 		return value;
 	}
 
-	public void _0024KRe(FaBaoActivityModeType _1)
+	public void _0024Eye(FaBaoActivityModeType _1)
 	{
-		if (m_dsBase._0024oQc().Remove(_1))
+		if (m_dsBase._0024jvc().Remove(_1))
 		{
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024lRe()
+	public void _0024fye()
 	{
-		m_dsBase._0024oQc().Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024jvc().Clear();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024LRe(int _1, ConfigDataFaBaoSoulSlotInfo _1)
+	public void _0024Fye(int _1, ConfigDataFaBaoSoulSlotInfo _1)
 	{
-		FaBaoInfo faBaoInfo = _0024cRe(_1);
+		FaBaoInfo faBaoInfo = _0024wXe(_1);
 		if (faBaoInfo != null && _1 != null)
 		{
-			FaBaoSoulSlotInfo faBaoSoulSlotInfo = FaBaoSoulSlotInfo._0024Yhb(_1.ID);
+			FaBaoSoulSlotInfo faBaoSoulSlotInfo = FaBaoSoulSlotInfo._0024bHb(_1.ID);
 			faBaoInfo.SoulSlotInfos.set_Item(faBaoSoulSlotInfo.SlotId, faBaoSoulSlotInfo);
-			m_dsBase._0024nQc(faBaoInfo);
+			m_dsBase._0024ivc(faBaoInfo);
 		}
 	}
 }

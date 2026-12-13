@@ -21,7 +21,7 @@ public class GuildBattleDefendLockItemUIController : UIControllerBase
 	public void UpdateItem(int _1)
 	{
 		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(_1);
-		bool flag = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
+		bool flag = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
 		m_scoreStateCtrl.SetToUIStateExtra(flag ? "HighScore" : "LowScore");
 		m_scoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.Distance.ToString() : "0");
 	}

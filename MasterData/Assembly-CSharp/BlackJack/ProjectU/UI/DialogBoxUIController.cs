@@ -93,14 +93,14 @@ public class DialogBoxUIController : UIControllerBase
 		m_fullScreenAsideSpeechText.SetText("", _1: true);
 		m_curDialogInfo = _1;
 		CurrentName = "？？？";
-		CurrentContent = ConfigDataUtils._0024kGb(m_curDialogInfo.WordsStrKey);
+		CurrentContent = ConfigDataUtils._0024MGb(m_curDialogInfo.WordsStrKey);
 		int num = 0;
 		if (m_curDialogInfo.Position == PositionType.PositionType_Left)
 		{
 			ConfigDataCharacterPicture configDataCharacterPicture = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(m_curDialogInfo.LeftCharImageId);
 			if (configDataCharacterPicture != null)
 			{
-				CurrentName = ConfigDataUtils._0024kGb(configDataCharacterPicture.CharNameStrKey);
+				CurrentName = ConfigDataUtils._0024MGb(configDataCharacterPicture.CharNameStrKey);
 				num = -1;
 			}
 			m_nameTextLeft.text = CurrentName;
@@ -111,7 +111,7 @@ public class DialogBoxUIController : UIControllerBase
 			ConfigDataCharacterPicture configDataCharacterPicture2 = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(_1.RightCharImageId);
 			if (configDataCharacterPicture2 != null)
 			{
-				CurrentName = ConfigDataUtils._0024kGb(configDataCharacterPicture2.CharNameStrKey);
+				CurrentName = ConfigDataUtils._0024MGb(configDataCharacterPicture2.CharNameStrKey);
 				num = 1;
 			}
 			m_nameTextRight.text = CurrentName;
@@ -122,7 +122,7 @@ public class DialogBoxUIController : UIControllerBase
 			ConfigDataCharacterPicture configDataCharacterPicture3 = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(_1.CenterCharImageId);
 			if (configDataCharacterPicture3 != null)
 			{
-				CurrentName = ConfigDataUtils._0024kGb(configDataCharacterPicture3.CharNameStrKey);
+				CurrentName = ConfigDataUtils._0024MGb(configDataCharacterPicture3.CharNameStrKey);
 				num = -1;
 			}
 			m_nameTextLeft.text = CurrentName;
@@ -188,14 +188,14 @@ public class DialogBoxUIController : UIControllerBase
 
 	public void Play(Action _1 = null)
 	{
-		string text = ConfigDataUtils._0024kGb(m_curDialogInfo.WordsStrKey);
+		string text = ConfigDataUtils._0024MGb(m_curDialogInfo.WordsStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		if (GameManager.Instance != null && text.Contains("#username#") && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			text = text.Replace("#username#", projectUPlayerContext.GamePlayer._0024UdD());
+			text = text.Replace("#username#", projectUPlayerContext.GamePlayer._0024tiD());
 		}
 		IsComplete = false;
 		m_tempEventOnFinish = _1;
@@ -210,7 +210,7 @@ public class DialogBoxUIController : UIControllerBase
 			m_fullScreenAsideSpeechText.alignment = ((textGenerator.lineCount <= 1) ? TextAnchor.MiddleCenter : m_fullScreenAsideSpeechTextAnchor);
 		}
 		m_currentSpeechText.EnableLineHeadPunctuationHanging = true;
-		m_currentSpeechText.PlaySpeed(text, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DialogTextPlaySpeed));
+		m_currentSpeechText.PlaySpeed(text, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DialogTextPlaySpeed));
 		Debug.Log("[Dialog] DialogBoxUIController.Play.End");
 	}
 

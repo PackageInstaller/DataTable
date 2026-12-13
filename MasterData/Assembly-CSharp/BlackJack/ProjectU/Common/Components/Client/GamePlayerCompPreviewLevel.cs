@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompPreviewLevel : GamePlayerCompPreviewLevelBase, IGamePlayerCompPreviewLevel, IGamePlayerCompPreviewLevelBase, IGamePlayerComp, IGamePlayerPreviewLevelBase, IGamePlayerPreviewLevel
 {
-	private IGamePlayerCompBattle _0024lcb;
+	private IGamePlayerCompBattle _0024Heb;
 
-	private IGamePlayerCompBag _0024Lcb;
+	private IGamePlayerCompBag _0024ieb;
 
-	private IPreviewLevelDataContainer _0024mcb;
+	private IPreviewLevelDataContainer _0024Ieb;
 
 	public GamePlayerCompPreviewLevel(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -22,18 +22,18 @@ public sealed class GamePlayerCompPreviewLevel : GamePlayerCompPreviewLevelBase,
 		{
 			return false;
 		}
-		_0024lcb = _0024kPB()._0024ikD<IGamePlayerCompBattle>("Battle");
-		_0024Lcb = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
-		_0024mcb = _0024kPB()._0024emd() as IPreviewLevelDataContainer;
+		_0024Heb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
+		_0024ieb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024Ieb = _0024fQB()._0024hQd() as IPreviewLevelDataContainer;
 		return true;
 	}
 
-	public void _0024vud(int _1, int _1)
+	public void _0024fzd(int _1, int _1)
 	{
-		_0024wBc(_1, _1);
+		_0024Vec(_1, _1);
 	}
 
-	public PreviewLevelBattleFinishInterfaceInfo _0024Vud(int _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, List<BagItem> _1)
+	public PreviewLevelBattleFinishInterfaceInfo _0024Fzd(int _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, List<BagItem> _1)
 	{
 		PreviewLevelBattleFinishInterfaceInfo previewLevelBattleFinishInterfaceInfo = new PreviewLevelBattleFinishInterfaceInfo
 		{
@@ -52,14 +52,14 @@ public sealed class GamePlayerCompPreviewLevel : GamePlayerCompPreviewLevelBase,
 		}
 		if (_1 != null && _1.m_battleState > 4)
 		{
-			_0024WBc(_1, _1, _1, _1, _1, _0024lcb._0024Kpd()._0024lEb());
+			_0024wec(_1, _1, _1, _1, _1, _0024Heb._0024OTd()._0024MEb());
 			if (_1 != null && _1.Count > 0)
 			{
-				_0024Lcb._0024LOd(_1);
+				_0024ieb._0024Ptd(_1);
 			}
 			if (_1 != null && _1.Count > 0)
 			{
-				_0024Lcb._0024LOd(_1);
+				_0024ieb._0024Ptd(_1);
 			}
 		}
 		return previewLevelBattleFinishInterfaceInfo;

@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerHotSpring : IGamePlayerHotSpringBase
 {
-	int _0024zSd(int _1);
+	int _0024DXd(int _1);
 
-	HotSpringRoleInfo _0024ZSd(int _1);
+	HotSpringRoleInfo _0024eXd(int _1);
 
-	int _0024atd();
+	int _0024EXd();
 
-	int _0024Atd();
+	int _0024fXd();
 
-	IEnumerable<int> _0024btd();
+	IEnumerable<int> _0024FXd();
 
-	void _0024Btd(int _1, int _1, List<int> _1);
+	void _0024gXd(int _1, int _1, List<int> _1);
 
-	void _0024ctd(int _1, HotSpringGameStatisticInfo _1);
+	void _0024GXd(int _1, HotSpringGameStatisticInfo _1);
 
-	void _0024Ctd();
+	void _0024hXd();
 
-	void _0024dtd(int _1, int _1, List<BagItem> _1);
+	void _0024HXd(int _1, int _1, List<BagItem> _1);
 
-	void _0024Dtd(List<HotSpringBroadcastInfo> _1);
+	void _0024iXd(List<HotSpringBroadcastInfo> _1);
 
-	bool _0024etd();
+	bool _0024IXd();
 
-	HotSpringBroadcastInfo _0024Etd();
+	HotSpringBroadcastInfo _0024jXd();
 }

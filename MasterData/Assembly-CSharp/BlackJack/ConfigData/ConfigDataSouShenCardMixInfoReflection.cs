@@ -12,7 +12,7 @@ public static class ConfigDataSouShenCardMixInfoReflection
 
 	static ConfigDataSouShenCardMixInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiJDb25maWdEYXRhU291U2hlbkNhcmRNaXhJbmZvLnByb3RvEhRCbGFja0ph\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\n            YURlZmluZS5wcm90byJQChxDb25maWdEYXRhU291U2hlbkNhcmRNaXhJbmZv\n            EgoKAklEGAIgASgFEg8KB0NhcmRJZHMYAyADKAUSEwoLTWl4ZWRDYXJkSWQY\n            BCABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiJDb25maWdEYXRhU291U2hlbkNhcmRNaXhJbmZvLnByb3RvEhRCbGFja0ph\r\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\r\n            YURlZmluZS5wcm90byJQChxDb25maWdEYXRhU291U2hlbkNhcmRNaXhJbmZv\r\n            EgoKAklEGAIgASgFEg8KB0NhcmRJZHMYAyADKAUSEwoLTWl4ZWRDYXJkSWQY\r\n            BCABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

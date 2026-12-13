@@ -58,12 +58,12 @@ public class GuildExpeditMonsterItemUIController : MonoBehaviour
 	private void UpdateTime()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024HSd() != null)
+		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024mxd() != null)
 		{
-			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc()._0024Ewc(m_bossInfo.ID);
+			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()._0024AAC(m_bossInfo.ID);
 			if (iLBExpeditionBossBase != null)
 			{
-				m_countDownTimeTxt.text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024ZVc() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				m_countDownTimeTxt.text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024VaC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
 			}
 		}
 	}

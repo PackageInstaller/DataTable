@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenTrainingExecInstructionInfo
 {
 	[CompilerGenerated]
-	private int _0024PfA;
+	private int _0024SfA;
 
 	[CompilerGenerated]
-	private int _0024qfA;
+	private int _0024tfA;
 
 	[CompilerGenerated]
-	private bool _0024QfA;
+	private bool _0024TfA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PfA;
+			return _0024SfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PfA = value;
+			_0024SfA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class FengShenTrainingExecInstructionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qfA;
+			return _0024tfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qfA = value;
+			_0024tfA = value;
 		}
 	}
 
@@ -47,16 +47,16 @@ public class FengShenTrainingExecInstructionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QfA;
+			return _0024TfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QfA = value;
+			_0024TfA = value;
 		}
 	}
 
-	public ConfigDataFengShenTrainingInstructionInfo _0024cHb()
+	public ConfigDataFengShenTrainingInstructionInfo _0024EHb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(Id);
 	}

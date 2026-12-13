@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufMovementLimit
 {
-	bool _0024cHC(BattleGrid _1);
+	bool _0024YLC(BattleGrid _1);
 }

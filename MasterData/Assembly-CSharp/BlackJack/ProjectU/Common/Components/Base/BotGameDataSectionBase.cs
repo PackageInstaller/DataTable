@@ -8,10 +8,10 @@ public abstract class BotGameDataSectionBase : DataSection
 	public readonly Dictionary<int, BotGameGSEntryInfo> m_entryInfos = new Dictionary<int, BotGameGSEntryInfo>();
 
 	[CompilerGenerated]
-	private BotGameBottedInfo _0024lqb;
+	private BotGameBottedInfo _0024Htb;
 
 	[CompilerGenerated]
-	private BotGameSeasonRedisInfo _0024Lqb;
+	private BotGameSeasonRedisInfo _0024itb;
 
 	public Dictionary<ulong, int> m_instanceId2CacheIndex = new Dictionary<ulong, int>();
 
@@ -24,12 +24,12 @@ public abstract class BotGameDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024lqb;
+			return _0024Htb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lqb = value;
+			_0024Htb = value;
 		}
 	}
 
@@ -38,16 +38,16 @@ public abstract class BotGameDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Lqb;
+			return _0024itb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Lqb = value;
+			_0024itb = value;
 		}
 	}
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_BotGame;
 	}
@@ -56,7 +56,7 @@ public abstract class BotGameDataSectionBase : DataSection
 	{
 		base.ClearInitedData();
 		m_entryInfos.Clear();
-		m_aidLogInfos._0024bnb();
+		m_aidLogInfos._0024Enb();
 		m_instanceId2CacheIndex.Clear();
 	}
 }

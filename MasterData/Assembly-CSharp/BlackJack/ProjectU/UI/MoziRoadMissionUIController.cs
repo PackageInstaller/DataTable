@@ -175,7 +175,7 @@ public class MoziRoadMissionUIController : UIControllerBase
 		if (m_currMissionType != _1)
 		{
 			m_currMissionType = _1;
-			m_titleText.text = ((_1 == MoziRoadMissionUITask.MoziMissionType.Weekily) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziWeeklyMission) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziChallengeMission));
+			m_titleText.text = ((_1 == MoziRoadMissionUITask.MoziMissionType.Weekily) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziWeeklyMission) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziChallengeMission));
 			m_limitedTimeTips.SetActive(_1 == MoziRoadMissionUITask.MoziMissionType.Weekily);
 			m_scrollView.RefillCells();
 		}
@@ -198,10 +198,10 @@ public class MoziRoadMissionUIController : UIControllerBase
 		if (m_currMissionType == MoziRoadMissionUITask.MoziMissionType.Weekily)
 		{
 			ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			DateTime dateTime = obj.GamePlayer._0024rtd();
+			DateTime dateTime = obj.GamePlayer._0024byd();
 			DateTime currServerTime = obj.GetCurrServerTime();
-			string arg = dateTime.ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			FinishedTimeText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziWeeklyMissionUpdateTime), arg);
+			string arg = dateTime.ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			FinishedTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziWeeklyMissionUpdateTime), arg);
 			RestTimeText.text = UIUtility.TimeSpanToString2(dateTime - currServerTime);
 		}
 	}
@@ -244,7 +244,7 @@ public class MoziRoadMissionUIController : UIControllerBase
 
 	private void UpdateScoreRewardView()
 	{
-		int num = playerContext.GamePlayer._0024nuD(MoziRoadUITask.s_moziContentId);
+		int num = playerContext.GamePlayer._0024EZD(MoziRoadUITask.s_moziContentId);
 		m_currentScoreText.text = num.ToString();
 		ConfigDataMoziContent configDataMoziContent = ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId);
 		if (configDataMoziContent != null)
@@ -264,7 +264,7 @@ public class MoziRoadMissionUIController : UIControllerBase
 				moziRoadMissionScoreItemUIController.SetShow(_1: false);
 			}
 		}
-		string[] array = ConfigDataUtils._0024kGb(configDataMoziContent.MissionRewardTipStrKey).Split(new char[1] { '/' }, 2);
+		string[] array = ConfigDataUtils._0024MGb(configDataMoziContent.MissionRewardTipStrKey).Split(new char[1] { '/' }, 2);
 		if (array.Length != 0)
 		{
 			m_rewardTipRoot.SetActiveSafely(_1: true);
@@ -311,21 +311,21 @@ public class MoziRoadMissionUIController : UIControllerBase
 		m_doneMissions.Clear();
 		m_completeMissionsGroupDic.Clear();
 		m_processingMissionsGroupDic.Clear();
-		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024tRD())
+		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024KxD())
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
-			if (configDataMissionInfo == null || (configDataMissionInfo.MissionType != MissionType.MissionType_Mozi && configDataMissionInfo.MissionType != MissionType.MissionType_MoziDaily) || configDataMissionInfo.RelatedActivityId != MoziRoadUITask.s_moziActivityId || (m_currMissionType == MoziRoadMissionUITask.MoziMissionType.Weekily && !configDataMissionInfo.IsWeekly) || (m_currMissionType == MoziRoadMissionUITask.MoziMissionType.Challenge && configDataMissionInfo.IsWeekly) || (!item._0024hBe() && configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
+			if (configDataMissionInfo == null || (configDataMissionInfo.MissionType != MissionType.MissionType_Mozi && configDataMissionInfo.MissionType != MissionType.MissionType_MoziDaily) || configDataMissionInfo.RelatedActivityId != MoziRoadUITask.s_moziActivityId || (m_currMissionType == MoziRoadMissionUITask.MoziMissionType.Weekily && !configDataMissionInfo.IsWeekly) || (m_currMissionType == MoziRoadMissionUITask.MoziMissionType.Challenge && configDataMissionInfo.IsWeekly) || (!item._0024tHe() && configDataMissionInfo.IsClientHide))
 			{
 				continue;
 			}
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (m_completeMissionsGroupDic.TryGetValue(groupId, out var value))
 					{
-						if (value._0024GBe() > configDataMissionInfo.ID)
+						if (value._0024SHe() > configDataMissionInfo.ID)
 						{
 							m_completeMissionsGroupDic.set_Item(groupId, item);
 						}
@@ -346,7 +346,7 @@ public class MoziRoadMissionUIController : UIControllerBase
 			{
 				if (m_processingMissionsGroupDic.TryGetValue(groupId2, out var value2))
 				{
-					if (value2._0024GBe() > configDataMissionInfo.ID)
+					if (value2._0024SHe() > configDataMissionInfo.ID)
 					{
 						m_processingMissionsGroupDic.Add(groupId2, item);
 					}
@@ -365,7 +365,7 @@ public class MoziRoadMissionUIController : UIControllerBase
 		m_currentCompletedMissions.Sort(Compare);
 		m_currentProcessingMissions.AddRange(m_processingMissionsGroupDic.Values);
 		m_currentProcessingMissions.Sort(Compare);
-		foreach (int item2 in playerContext.GamePlayer._0024uRD())
+		foreach (int item2 in playerContext.GamePlayer._0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
 			if (configDataMissionInfo2 != null && (configDataMissionInfo2.MissionType == MissionType.MissionType_Mozi || configDataMissionInfo2.MissionType == MissionType.MissionType_MoziDaily) && (m_currMissionType != MoziRoadMissionUITask.MoziMissionType.Weekily || configDataMissionInfo2.IsWeekly) && (m_currMissionType != MoziRoadMissionUITask.MoziMissionType.Challenge || !configDataMissionInfo2.IsWeekly) && configDataMissionInfo2.RelatedActivityId == MoziRoadUITask.s_moziActivityId)
@@ -377,12 +377,12 @@ public class MoziRoadMissionUIController : UIControllerBase
 
 	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		int num = _1._0024FBe().MissionType - _1._0024FBe().MissionType;
+		int num = _1._0024RHe().MissionType - _1._0024RHe().MissionType;
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1._0024FBe().SortId - _1._0024FBe().SortId;
+		return _1._0024RHe().SortId - _1._0024RHe().SortId;
 	}
 
 	private void InitScoreItem(int _1, Text _1, GameObject _1)

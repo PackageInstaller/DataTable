@@ -56,7 +56,7 @@ public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUI
 		{
 			int  = 0;
 			int _2 = 0;
-			GameStaticVar.gamePlayer._0024kYd(item.ID, out _2, out );
+			GameStaticVar.gamePlayer._0024HDD(item.ID, out _2, out );
 			num += ;
 			num2 += _2;
 		}
@@ -153,7 +153,7 @@ public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUI
 		if (configDataUnrealSeaSetting != null)
 		{
 			UnRealSeaUtil.JumpUnrealSeaWithPermanentActivity(configDataUnrealSeaSetting.ActivityID, m_currIntent);
-			GameStaticVar.gamePlayer._0024NUd(GameFunctionType.GameFunctionType_TianDiCollect, _1);
+			GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_TianDiCollect, _1);
 			Stop();
 		}
 	}

@@ -10,11 +10,11 @@ public sealed class EquipSeparatorDataSection : EquipSeparatorDataSectionBase, I
 	{
 		ClearInitedData();
 		EquipSeparatorDataSectionNtf equipSeparatorDataSectionNtf = _1 as EquipSeparatorDataSectionNtf;
-		_0024jcb((ushort)equipSeparatorDataSectionNtf.Version, (ushort)equipSeparatorDataSectionNtf.Version);
+		_0024Kcb((ushort)equipSeparatorDataSectionNtf.Version, (ushort)equipSeparatorDataSectionNtf.Version);
 		foreach (ProEquipSeparatorEntityInfo allEntityInfo in equipSeparatorDataSectionNtf.AllEntityInfos)
 		{
-			EquipSeparatorEntityInfo equipSeparatorEntityInfo = PBTransformer._0024gzb(allEntityInfo);
-			_0024aQc(equipSeparatorEntityInfo);
+			EquipSeparatorEntityInfo equipSeparatorEntityInfo = PBTransformer._0024Lzb(allEntityInfo);
+			_0024vUc(equipSeparatorEntityInfo);
 		}
 	}
 }

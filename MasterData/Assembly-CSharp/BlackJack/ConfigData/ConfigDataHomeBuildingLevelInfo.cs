@@ -216,7 +216,7 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 	}
 
-	public string BuildingLevelFuncDesc => ConfigDataUtils._0024kGb(BuildingLevelFuncDescStrKey);
+	public string BuildingLevelFuncDesc => ConfigDataUtils._0024MGb(BuildingLevelFuncDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string ConditioStringStrKey
@@ -231,7 +231,7 @@ public sealed class ConfigDataHomeBuildingLevelInfo : IMessage<ConfigDataHomeBui
 		}
 	}
 
-	public string ConditionString => ConfigDataUtils._0024kGb(ConditioStringStrKey);
+	public string ConditionString => ConfigDataUtils._0024MGb(ConditioStringStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeBuildingLevelInfo()

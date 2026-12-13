@@ -238,7 +238,7 @@ public class MiniFishGridUICtrl : UIControllerBase
 		ConfigDataFishInfo conf = ConfigDataLoader.Instance.GetConfigDataFishInfo(randomBumberByAccumulateWeight);
 		if (_1)
 		{
-			Singleton<EventManager>.Instance._0024tNb(EventID.Fish_FishPoint_Start_Click, conf, fishPointInfo, _1.transform);
+			Singleton<EventManager>.Instance._0024WNb(EventID.Fish_FishPoint_Start_Click, conf, fishPointInfo, _1.transform);
 			if (Singleton<FishGameContext>.Instance.GetFishStatus == FishStatus.Normal)
 			{
 				_1.SetDropAni(null, conf);
@@ -250,7 +250,7 @@ public class MiniFishGridUICtrl : UIControllerBase
 					LockUITask.HideLockUI();
 					if (Singleton<FishGameContext>.Instance.GetCurrentState() == E_FishGameState.Running)
 					{
-						Singleton<EventManager>.Instance._0024tNb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, _1.transform);
+						Singleton<EventManager>.Instance._0024WNb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, _1.transform);
 						HideCtrl(_1);
 					}
 				});
@@ -272,7 +272,7 @@ public class MiniFishGridUICtrl : UIControllerBase
 				LockUITask.HideLockUI();
 				if (Singleton<FishGameContext>.Instance.GetCurrentState() == E_FishGameState.Running)
 				{
-					Singleton<EventManager>.Instance._0024tNb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, _1.transform);
+					Singleton<EventManager>.Instance._0024WNb(EventID.Fish_FishPoint_Click, conf, fishPointInfo, _1.transform);
 				}
 			});
 		}

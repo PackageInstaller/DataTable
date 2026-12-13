@@ -23,59 +23,59 @@ public class ChasmNodeBase : IChasmNodeBase
 		m_completedTime = _1;
 	}
 
-	public ConfigDataChasmNodeInfo _0024pCd()
+	public ConfigDataChasmNodeInfo _0024rhd()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(m_nodeId);
 	}
 
-	public ChasmNodeType _0024PCd()
+	public ChasmNodeType _0024Rhd()
 	{
-		return _0024pCd().NodeType;
+		return _0024rhd().NodeType;
 	}
 
-	public int _0024qCd()
+	public int _0024shd()
 	{
 		return m_nodeId;
 	}
 
-	public bool _0024QCd()
+	public bool _0024Shd()
 	{
 		return m_isCompleted;
 	}
 
-	public void _0024rCd(bool _1, DateTime _1)
+	public void _0024thd(bool _1, DateTime _1)
 	{
 		m_isCompleted = _1;
 		m_completedTime = _1;
 	}
 
-	public DateTime _0024RCd()
+	public DateTime _0024Thd()
 	{
 		return m_completedTime;
 	}
 
-	public virtual bool _0024sCd()
+	public virtual bool _0024uhd()
 	{
-		if (_0024QCd() && _0024pCd().DropId > 0)
+		if (_0024Shd() && _0024rhd().DropId > 0)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public DateTime? _0024SCd()
+	public DateTime? _0024Uhd()
 	{
-		return m_owner._0024Add(this);
+		return m_owner._0024CHd(this);
 	}
 
-	public List<int> _0024tCd()
+	public List<int> _0024vhd()
 	{
-		return _0024pCd().EffectList;
+		return _0024rhd().EffectList;
 	}
 
-	public bool _0024TCd()
+	public bool _0024Vhd()
 	{
-		foreach (int item in _0024tCd())
+		foreach (int item in _0024vhd())
 		{
 			ConfigDataGlobalEventEffectInfo configDataGlobalEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(item);
 			if (configDataGlobalEventEffectInfo != null && configDataGlobalEventEffectInfo.EffectType == GlobalEventEffectType.GlobalEventEffectType_OldRegion)
@@ -86,14 +86,14 @@ public class ChasmNodeBase : IChasmNodeBase
 		return false;
 	}
 
-	public DateTime? _0024uCd()
+	public DateTime? _0024whd()
 	{
-		if (!_0024QCd())
+		if (!_0024Shd())
 		{
 			return null;
 		}
-		DateTime dateTime = _0024RCd();
-		foreach (int item in _0024tCd())
+		DateTime dateTime = _0024Thd();
+		foreach (int item in _0024vhd())
 		{
 			ConfigDataGlobalEventEffectInfo configDataGlobalEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(item);
 			if (configDataGlobalEventEffectInfo == null || configDataGlobalEventEffectInfo.EffectType != GlobalEventEffectType.GlobalEventEffectType_OldRegion)

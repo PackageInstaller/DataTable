@@ -7,33 +7,33 @@ public class Condition : ConditionBase
 {
 	private class ConditionTask : _0024C
 	{
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
 			return true;
 		}
 
-		protected override void _0024dUc(Agent _1, EBTStatus _1)
+		protected override void _0024zYc(Agent _1, EBTStatus _1)
 		{
 		}
 
-		protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 		{
-			if (!((Condition)_0024rD())._0024Puc(_1))
+			if (!((Condition)_0024rD())._0024LYc(_1))
 			{
 				return EBTStatus.BT_FAILURE;
 			}
@@ -47,9 +47,9 @@ public class Condition : ConditionBase
 
 	protected EOperatorType m_operator = EOperatorType.E_EQUAL;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -82,26 +82,26 @@ public class Condition : ConditionBase
 		}
 	}
 
-	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public override bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		if (!(_1._0024rD() is Condition))
 		{
 			return false;
 		}
-		return base._0024Ruc(_1, _1);
+		return base._0024NYc(_1, _1);
 	}
 
-	public override bool _0024Puc(Agent _1)
+	public override bool _0024LYc(Agent _1)
 	{
 		if (m_opl != null && m_opr != null)
 		{
-			return m_opl._0024TTc(_1, m_opr, m_operator);
+			return m_opl._0024Pyc(_1, m_opr, m_operator);
 		}
 		EBTStatus eBTStatus = EBTStatus.BT_INVALID;
-		return _0024Uuc(_1, eBTStatus) == EBTStatus.BT_SUCCESS;
+		return _0024QYc(_1, eBTStatus) == EBTStatus.BT_SUCCESS;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new ConditionTask();
 	}

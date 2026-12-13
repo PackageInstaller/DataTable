@@ -223,7 +223,7 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -238,7 +238,7 @@ public sealed class ConfigDataTearlessGateBattleEventInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string Attributes => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Attributes => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateBattleEventInfo()

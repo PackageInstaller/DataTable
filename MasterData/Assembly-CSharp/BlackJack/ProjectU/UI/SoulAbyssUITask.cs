@@ -84,7 +84,7 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 	public static bool IsSoulAbyssLevelsOpen(int _1 = -1, bool _1 = true)
 	{
 		List<SoulAbyssGroupInfo> openedGroupInfos = GetOpenedGroupInfos();
-		bool flag = ((_1 > 0) ? (openedGroupInfos.FindIndex((SoulAbyssGroupInfo soulAbyssGroupInfo) => soulAbyssGroupInfo.LevelId == _1 && soulAbyssGroupInfo.AbyssChangeLevel._0024tEE()) >= 0) : (openedGroupInfos.Count > 0));
+		bool flag = ((_1 > 0) ? (openedGroupInfos.FindIndex((SoulAbyssGroupInfo soulAbyssGroupInfo) => soulAbyssGroupInfo.LevelId == _1 && soulAbyssGroupInfo.AbyssChangeLevel._0024JmE()) >= 0) : (openedGroupInfos.Count > 0));
 		if (!flag & _1)
 		{
 			TipWindowUITask.ShowTipWindow(12300, TipWindowUITask.TipType.Normal);
@@ -129,7 +129,7 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		CollectHeadIconRes(GameStaticVar.gamePlayer._0024XdD(), list);
+		CollectHeadIconRes(GameStaticVar.gamePlayer._0024wiD(), list);
 		if (m_rankingListInfo != null && m_rankingListInfo.PlayerList != null)
 		{
 			foreach (RankingListPlayerInfo player in m_rankingListInfo.PlayerList)
@@ -152,7 +152,7 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.PlayShowAnim();
-			if (m_currentAbyssGroupInfo.AbyssChangeLevel._0024kEE() && SoulAbyssUtility.NeedTipRankReset())
+			if (m_currentAbyssGroupInfo.AbyssChangeLevel._0024AmE() && SoulAbyssUtility.NeedTipRankReset())
 			{
 				SoulAbyssUtility.SetRankResetData();
 				MessageBox.Show(StringTableId.StringTableId_SoulAbyssRecordChangeTip, null, null);
@@ -226,8 +226,8 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 	{
 		if (State == TaskState.Running)
 		{
-			int num = GameStaticVar.gamePlayer._0024uAD();
-			int num2 = GameStaticVar.gamePlayer._0024UAD();
+			int num = GameStaticVar.gamePlayer._0024SFD();
+			int num2 = GameStaticVar.gamePlayer._0024tFD();
 			int num3 = num - num2;
 			if (num3 <= 0)
 			{
@@ -246,10 +246,10 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 		if (_1 <= 0)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(SweepExchangeTicketId);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ItemNotEnough), ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ItemNotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024yAD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024WFD(_1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			m_mainCtrl.CloseSweepAddPanel();
@@ -296,11 +296,11 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 
 	private void OnSweepBtnClick()
 	{
-		if (m_currentAbyssGroupInfo.isOpened && m_currentAbyssGroupInfo.AbyssChangeLevel._0024HEE() != AbysslChallengeType.AbysslChallengeType_Hard && SceneManager.Instance.PushLayer(m_layerArray[1]))
+		if (m_currentAbyssGroupInfo.isOpened && m_currentAbyssGroupInfo.AbyssChangeLevel._0024yLE() != AbysslChallengeType.AbysslChallengeType_Hard && SceneManager.Instance.PushLayer(m_layerArray[1]))
 		{
-			bool flag = GameStaticVar.gamePlayer._0024abD(m_currentAbyssGroupInfo.AbyssChangeLevel._0024iEE(), 1, out var _);
-			int sweepEnergy = m_currentAbyssGroupInfo.AbyssChangeLevel._0024rEE().SweepEnergy;
-			m_raidCtrl.Show(m_currentAbyssGroupInfo.AbyssChangeLevel._0024ZaD(), sweepEnergy, GetSweepRewardInfo(), flag);
+			bool flag = GameStaticVar.gamePlayer._0024YFD(m_currentAbyssGroupInfo.AbyssChangeLevel._0024YLE(), 1, out var _);
+			int sweepEnergy = m_currentAbyssGroupInfo.AbyssChangeLevel._0024HmE().SweepEnergy;
+			m_raidCtrl.Show(m_currentAbyssGroupInfo.AbyssChangeLevel._0024yfD(), sweepEnergy, GetSweepRewardInfo(), flag);
 		}
 	}
 
@@ -325,7 +325,7 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024abD(m_currentAbyssGroupInfo.LevelId, 1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024YFD(m_currentAbyssGroupInfo.LevelId, 1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -333,7 +333,7 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		int prevBagSoulCount = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count();
+		int prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
 		SoulAbyssSweepNetTask netTask = new SoulAbyssSweepNetTask(m_currentAbyssGroupInfo.LevelId, 1);
 		netTask.EventOnStop += delegate
 		{
@@ -346,9 +346,9 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 				collection.CollectFromTaskAfterReceive(netTask);
 				SweepResultUITask.StartSweepTask(SweepResultUITask.ESweepType.SoulAbyss, m_currentAbyssGroupInfo.LevelId, collection, null, (bool flag) =>
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					m_mainCtrl.RefreshResourceGroup();
-					if (flag && GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count() > prevBagSoulCount)
+					if (flag && GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count() > prevBagSoulCount)
 					{
 						BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 					}
@@ -360,18 +360,18 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 
 	private void OnChallengeBtnClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024YAD(m_currentAbyssGroupInfo.LevelId, out var ))
+		if (!GameStaticVar.gamePlayer._0024xFD(m_currentAbyssGroupInfo.LevelId, out var ))
 		{
 			if ( == 12306)
 			{
 				foreach (ConditionInfo levelConfigCondition in m_currentAbyssGroupInfo.LevelConfig.Conditions)
 				{
-					if (levelConfigCondition.CondType == ConditionType.ConditionType_AbysslChallengeDamageStage && !GameStaticVar.gamePlayer._0024JkD(levelConfigCondition, out ))
+					if (levelConfigCondition.CondType == ConditionType.ConditionType_AbysslChallengeDamageStage && !GameStaticVar.gamePlayer._0024ZpD(levelConfigCondition, out ))
 					{
-						string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AbyssChallengeConditionStageLess);
-						IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024tAD<IAbysslChallengeLevel>(levelConfigCondition.P1);
-						TipWindowUITask.ShowTipWindow(string.Format(arg1: abysslChallengeLevel._0024QEE().ToList().Find((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo) => configDataAbysslChallengeDamageInfo.StageIndex == levelConfigCondition.P2)
-							.StageDamage, format: format, arg0: abysslChallengeLevel._0024rEE().Name));
+						string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeConditionStageLess);
+						IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024RFD<IAbysslChallengeLevel>(levelConfigCondition.P1);
+						TipWindowUITask.ShowTipWindow(string.Format(arg1: abysslChallengeLevel._0024hmE().ToList().Find((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo) => configDataAbysslChallengeDamageInfo.StageIndex == levelConfigCondition.P2)
+							.StageDamage, format: format, arg0: abysslChallengeLevel._0024HmE().Name));
 						break;
 					}
 				}
@@ -381,8 +381,8 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 		}
 		else if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.AbyssChallengeFirstPassRewardTip, MessageBox.MaskExpireType.ThisWeek))
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssChallengeRewardTip);
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotHintThisWeek);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssChallengeRewardTip);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotHintThisWeek);
 			MessageBox.Show(text, EnterChallengeBattle, null, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.AbyssChallengeFirstPassRewardTip, !flag, MessageBox.MaskExpireType.ThisWeek);
@@ -443,8 +443,8 @@ public sealed class SoulAbyssUITask(string _1) : UITask(typeof(SoulAbyssUITask).
 
 	private List<BagItem> GetSweepRewardInfo()
 	{
-		List<ConfigDataAbysslChallengeDamageInfo> list = m_currentAbyssGroupInfo.AbyssChangeLevel._0024QEE().ToList();
-		int num = m_currentAbyssGroupInfo.AbyssChangeLevel._0024OEE();
+		List<ConfigDataAbysslChallengeDamageInfo> list = m_currentAbyssGroupInfo.AbyssChangeLevel._0024hmE().ToList();
+		int num = m_currentAbyssGroupInfo.AbyssChangeLevel._0024fmE();
 		if (num >= 0 && num < list.Count)
 		{
 			CommonLogicUtil.ConvertDropIdToBagItemBase(list.ElementAt(num).DropId, out var );

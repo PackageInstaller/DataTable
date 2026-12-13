@@ -59,8 +59,8 @@ public class FaBaoMainLockCtrl : UIControllerBase
 		}
 		gameObject.SetActiveSafely(_1: true);
 		ShowInternal();
-		m_redCmp._0024dpb(0, _1.ID.ToString());
-		m_redCmp._0024cpb();
+		m_redCmp._0024Gpb(0, _1.ID.ToString());
+		m_redCmp._0024Fpb();
 	}
 
 	protected override void OnBindFiledsCompleted()

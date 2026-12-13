@@ -38,7 +38,7 @@ public class JiuRuTowerAffixTabUIController : UIControllerBase
 	{
 		AffixId = _1;
 		ConfigDataJiuruAffixInfo configDataJiuruAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruAffixInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataJiuruAffixInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataJiuruAffixInfo.NameStrKey);
 		string text = ((configDataJiuruAffixInfo.EffectType != JiuruAffixEffectType.JiuruAffixEffectType_Property) ? "Common" : (_1 switch
 		{
 			JiuruTowerType.JiuruTowerType_Light => "Light", 
@@ -55,7 +55,7 @@ public class JiuRuTowerAffixTabUIController : UIControllerBase
 	{
 		AffixId = _1;
 		ConfigDataJiuruCompanionAffixInfo configDataJiuruCompanionAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionAffixInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataJiuruCompanionAffixInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataJiuruCompanionAffixInfo.NameStrKey);
 		string text = null;
 		text = configDataJiuruCompanionAffixInfo.EnterType switch
 		{

@@ -15,7 +15,7 @@ public class GuildTalentDataSectionBase : GuildSelfDataSectionBase
 		m_recommendedTalentId = 0;
 	}
 
-	public override GuildDataSectionId _0024Azc()
+	public override GuildDataSectionId _0024WdC()
 	{
 		return GuildDataSectionId.TalentDS;
 	}

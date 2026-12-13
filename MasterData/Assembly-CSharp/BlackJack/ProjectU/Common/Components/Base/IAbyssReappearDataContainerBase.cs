@@ -2,19 +2,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IAbyssReappearDataContainerBase
 {
-	AbyssReappearLevelInfo _0024ple(int _1);
+	AbyssReappearLevelInfo _0024jRe(int _1);
 
-	void _0024Ple(int _1);
+	void _0024JRe(int _1);
 
-	int _0024qle(int _1);
+	int _0024kRe(int _1);
 
-	void _0024Qle(int _1, int _1);
+	void _0024KRe(int _1, int _1);
 
-	int _0024rle(int _1);
+	int _0024lRe(int _1);
 
-	void _0024Rle(int _1, int _1);
+	void _0024LRe(int _1, int _1);
 
-	int _0024sle(int _1);
+	int _0024mRe(int _1);
 
-	void _0024Sle(int _1, int _1);
+	void _0024MRe(int _1, int _1);
 }

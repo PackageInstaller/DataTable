@@ -9,19 +9,19 @@ public class TearlessGateBufMonster_DamageProtect : TearlessGateBufBase
 	{
 	}
 
-	public bool _0024kkc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
+	public bool _0024JMc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
 	{
-		if (!_0024sIe())
+		if (!_0024epe())
 		{
 			return false;
 		}
-		_1.Damage = Math.Min(_1.Damage, _0024Kkc());
-		_1._0024Umb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerDamageProtect);
-		_0024bkc();
+		_1.Damage = Math.Min(_1.Damage, _0024kMc());
+		_1._0024ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_TriggerDamageProtect);
+		_0024AMc();
 		return true;
 	}
 
-	private int _0024Kkc()
+	private int _0024kMc()
 	{
 		return Config.P1;
 	}

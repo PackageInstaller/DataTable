@@ -119,7 +119,7 @@ public class RiftUnrealSeaUIController : UIControllerBase
 					riftUnrealSeaChapterItemUIController.Init();
 					riftUnrealSeaChapterItemUIController.EventOnChapterClick += OnChapterItemClick;
 				}
-				riftUnrealSeaChapterItemUIController.UpdateItem(_1._0024dCe(), value.ID);
+				riftUnrealSeaChapterItemUIController.UpdateItem(_1._0024pIe(), value.ID);
 				m_chapterItemList.Add(riftUnrealSeaChapterItemUIController);
 			}
 		}
@@ -137,9 +137,9 @@ public class RiftUnrealSeaUIController : UIControllerBase
 			anchoredPosition2.x = 0f;
 			m_chapterListRoot.anchoredPosition = anchoredPosition2;
 		}
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-		m_activityTimeText.SetTextSafely($"{_1._0024FCe().ToString(text)}-{_1._0024gCe().ToString(text)}");
-		m_rewardTimeText.SetTextSafely($"{_1._0024fCe().ToString(text)}-{_1._0024GCe().ToString(text)}");
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		m_activityTimeText.SetTextSafely($"{_1._0024RIe().ToString(text)}-{_1._0024sIe().ToString(text)}");
+		m_rewardTimeText.SetTextSafely($"{_1._0024rIe().ToString(text)}-{_1._0024SIe().ToString(text)}");
 		m_nameText.SetTextSafely(configDataRiftUnrealSeaInfo.Name);
 		m_levelPanelCtrl.ShowOrHidePanel(false, true);
 		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)configDataRiftUnrealSeaInfo.EquipSeparatorType);

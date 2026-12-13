@@ -119,7 +119,7 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		CollectHeadIconRes(m_playerContext.GamePlayer._0024XdD(), list);
+		CollectHeadIconRes(m_playerContext.GamePlayer._0024wiD(), list);
 		foreach (UserSummary userSummary in m_userSummaryList)
 		{
 			CollectHeadIconRes(userSummary.HeadIcon, list);
@@ -136,7 +136,7 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 	{
 		m_userSummaryList.Clear();
 		m_scoreList.Clear();
-		List<GuildMemberInfo> list = new List<GuildMemberInfo>(m_playerContext.GamePlayer._0024HSd()._0024Fxc());
+		List<GuildMemberInfo> list = new List<GuildMemberInfo>(m_playerContext.GamePlayer._0024mxd()._0024BBC());
 		switch (m_curRankTab)
 		{
 		case GuildBattleRankTab.GuildActivity:
@@ -170,8 +170,8 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 		{
 			m_mainCtrl.UpdateTabToggle(new List<string>
 			{
-				ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleScoreRankName),
-				ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleActivityRankName)
+				ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleScoreRankName),
+				ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleActivityRankName)
 			});
 		}
 		m_mainCtrl.UpdateRankingList(m_userSummaryList, m_scoreList);
@@ -198,7 +198,7 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 	{
 		Debug.Log("GuildBattleRankUITask.OnRankingListItemClick");
 		UserSummary userSummary = ((m_userSummaryList.Count > _1) ? m_userSummaryList.get_Item(_1) : null);
-		if (userSummary != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && userSummary != null && !(userSummary.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (userSummary != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && userSummary != null && !(userSummary.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(userSummary, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)

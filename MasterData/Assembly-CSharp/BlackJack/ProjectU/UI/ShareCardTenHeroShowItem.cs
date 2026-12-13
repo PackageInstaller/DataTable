@@ -31,7 +31,7 @@ public class ShareCardTenHeroShowItem : UIControllerBase
 		{
 			GameObjectInstanteUtil.Instantiate(asset).transform.SetParent(m_heroRoot.transform, worldPositionStays: false);
 		}
-		m_txtName.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		UIUtility.SetRareImg(m_qualityImg, _1.Rarity, _1.ID);
 	}
 }

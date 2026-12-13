@@ -8,7 +8,7 @@ public class BattleTeamControllerHelper
 
 	public const int RealPlayerControllerCountMaxOfSingleSide = 3;
 
-	public static ControllerId _0024aeb(BattleCamp _1, int _1)
+	public static ControllerId _0024Beb(BattleCamp _1, int _1)
 	{
 		switch (_1)
 		{

@@ -47,8 +47,8 @@ public class GuideActionDragRefinerSKillToGrid : GuideAction
 			m_vertexList.get_Item(i) += gridItem.BattleGridDecal.Position;
 		}
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(OnDragCardEnd);
-		Singleton<EventManager>.Instance._0024NNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
-		Singleton<EventManager>.Instance._0024SNb(EventID.GuideDragActorToGrid, refinerSkillItemUI.gameObject, m_vertexList);
+		Singleton<EventManager>.Instance._0024rNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
+		Singleton<EventManager>.Instance._0024wNb(EventID.GuideDragActorToGrid, refinerSkillItemUI.gameObject, m_vertexList);
 	}
 
 	private void OnRefinerSKillDragEnd(BattleSouShenRefinerSKillItemUI _1, Vector2 _1)
@@ -74,7 +74,7 @@ public class GuideActionDragRefinerSKillToGrid : GuideAction
 	{
 		base.OnEnd();
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(null);
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideDragActorToGridEnd);
-		Singleton<EventManager>.Instance._0024qNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideDragActorToGridEnd);
+		Singleton<EventManager>.Instance._0024TNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
 	}
 }

@@ -68,11 +68,11 @@ public class DunHuangMainUIController : UIControllerBase
 	{
 		DunHuangHelper.UpdateRedPoint();
 		m_challengeButtonUIState.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(_1: false) ? "Normal" : "Lock");
-		int num = ((DunHuangHelper.GetActivityInfo() != null) ? DunHuangHelper.GetActivityInfo()._0024dCe() : 0);
+		int num = ((DunHuangHelper.GetActivityInfo() != null) ? DunHuangHelper.GetActivityInfo()._0024pIe() : 0);
 		m_storeRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(num));
 		foreach (RedPointComponent item in gameObject.GetComponentsInChildren<RedPointComponent>(includeInactive: true).ToList())
 		{
-			item._0024cpb();
+			item._0024Fpb();
 		}
 		SelectCardUITask.UpdateRedPoint();
 	}
@@ -85,7 +85,7 @@ public class DunHuangMainUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024dCe());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024pIe());
 		if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.OperationalActivityParms.Count == 0)
 		{
 			return;
@@ -98,11 +98,11 @@ public class DunHuangMainUIController : UIControllerBase
 			return;
 		}
 		int  = 0;
-		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024LRD(p, out ))
+		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out ))
 		{
 			m_summonButton.SetActiveSafely(_1: true);
 		}
-		else if (GameStaticVar.gamePlayer._0024HRD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
+		else if (GameStaticVar.gamePlayer._0024zWD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
 		{
 			m_summonButton.SetActiveSafely(_1: false);
 		}

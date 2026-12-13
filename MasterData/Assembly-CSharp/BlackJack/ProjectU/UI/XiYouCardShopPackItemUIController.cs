@@ -47,7 +47,7 @@ public class XiYouCardShopPackItemUIController : UIControllerBase
 		m_priceText.SetTextSafely(_1.PackShopCoinCount);
 		m_nameText.SetTextSafely(_1.Name);
 		m_iconImage.SetSpriteSafely(_1.IconRes);
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		bool flag = xiyouGameInfo != null && xiyouGameInfo.CardShopInfo != null && xiyouGameInfo.CardShopInfo.PackCoinCount > 0;
 		m_priceText.SetColorSafely(flag ? Color.white : Color.red);
 	}

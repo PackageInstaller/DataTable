@@ -8,21 +8,21 @@ namespace BlackJack.ProjectU.Common;
 public class RankQueryQueue
 {
 	[CompilerGenerated]
-	private List<RankQueryItem> _0024KNA;
+	private List<RankQueryItem> _0024voA;
 
-	private const int _0024lNA = 2;
+	private const int _0024VoA = 2;
 
 	public List<RankQueryItem> RankQueryItems
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KNA;
+			return _0024voA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KNA = value;
+			_0024voA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class RankQueryQueue
 		RankQueryItems = _1;
 	}
 
-	private void _0024xkb(RankQueryItem _1)
+	private void _0024AKb(RankQueryItem _1)
 	{
 		RankQueryItems.Add(_1);
 	}
 
-	private bool _0024Xkb()
+	private bool _0024bKb()
 	{
 		if (RankQueryItems.Count > 0)
 		{
@@ -51,7 +51,7 @@ public class RankQueryQueue
 		return false;
 	}
 
-	public DateTime _0024ykb()
+	public DateTime _0024BKb()
 	{
 		if (RankQueryItems == null || RankQueryItems.Count == 0)
 		{
@@ -60,7 +60,7 @@ public class RankQueryQueue
 		return RankQueryItems.Max((RankQueryItem rankQueryItem) => rankQueryItem.QueryTime);
 	}
 
-	public int _0024Ykb(DateTime _1)
+	public int _0024cKb(DateTime _1)
 	{
 		if (RankQueryItems == null)
 		{
@@ -75,7 +75,7 @@ public class RankQueryQueue
 		return list.Find((RankQueryItem rankQueryItem) => rankQueryItem.QueryTime == dt).Rank;
 	}
 
-	public int _0024zkb(DateTime _1)
+	public int _0024CKb(DateTime _1)
 	{
 		if (RankQueryItems == null)
 		{
@@ -90,7 +90,7 @@ public class RankQueryQueue
 		return list.Find((RankQueryItem rankQueryItem) => rankQueryItem.QueryTime == dt).RankCount;
 	}
 
-	public void _0024Zkb(DateTime _1, int _1, int _1)
+	public void _0024dKb(DateTime _1, int _1, int _1)
 	{
 		RankQueryItem rankQueryItem = RankQueryItems.Find((RankQueryItem rankQueryItem2) => rankQueryItem2.QueryTime.Date == _1.Date);
 		if (rankQueryItem != null)
@@ -102,9 +102,9 @@ public class RankQueryQueue
 		}
 		if (RankQueryItems.Count >= 2)
 		{
-			_0024Xkb();
+			_0024bKb();
 		}
-		_0024xkb(new RankQueryItem
+		_0024AKb(new RankQueryItem
 		{
 			QueryTime = _1,
 			Rank = _1,

@@ -14,6 +14,6 @@ public class CharacterStarCliqueConditionInfo : CliqueSingleParamBoolConditionIn
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024FbC() >= GetParam(0);
+		return _1._0024BFC() >= GetParam(0);
 	}
 }

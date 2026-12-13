@@ -99,17 +99,17 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		List<int>  = new List<int>();
 		int _2 = 0;
-		obj.GamePlayer._0024OED(out , out _2);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_GETREWARD, .Count);
+		obj.GamePlayer._0024nJD(out , out _2);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_GETREWARD, .Count);
 		int battlePassMissionComCount = BattlePassUtil.GetBattlePassMissionComCount(MissionType.MissionType_BattlePassDaily);
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_MISSION_Tab), MissionType.MissionType_BattlePassDaily.ToString());
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, battlePassMissionComCount);
+		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_MISSION_Tab), MissionType.MissionType_BattlePassDaily.ToString());
+		Singleton<RedPointSystem>.Instance._0024ppb(text, battlePassMissionComCount);
 		battlePassMissionComCount = BattlePassUtil.GetBattlePassMissionComCount(MissionType.MissionType_BattlePassWeekly);
-		text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_MISSION_Tab), MissionType.MissionType_BattlePassWeekly.ToString());
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, battlePassMissionComCount);
+		text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_MISSION_Tab), MissionType.MissionType_BattlePassWeekly.ToString());
+		Singleton<RedPointSystem>.Instance._0024ppb(text, battlePassMissionComCount);
 		battlePassMissionComCount = BattlePassUtil.GetBattlePassMissionComCount(MissionType.MissionType_BattlePass);
-		text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_MISSION_Tab), MissionType.MissionType_BattlePass.ToString());
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, battlePassMissionComCount);
+		text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_BATTLEPASS_MISSION_Tab), MissionType.MissionType_BattlePass.ToString());
+		Singleton<RedPointSystem>.Instance._0024ppb(text, battlePassMissionComCount);
 	}
 
 	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
@@ -273,7 +273,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		List<int> list = new List<int>();
 		foreach (ILBGamePlayerProcessingMissionBase processingMission in m_processingMissions)
 		{
-			list.Add(processingMission._0024GBe());
+			list.Add(processingMission._0024SHe());
 		}
 		foreach (ConfigDataMissionInfo completedMission in m_completedMissionList)
 		{
@@ -281,7 +281,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		}
 		foreach (int item in list)
 		{
-			ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(GameStaticVar.gamePlayer._0024bSD(item));
+			ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(GameStaticVar.gamePlayer._0024SXD(item));
 			if (configDataDropGroupInfo == null)
 			{
 				continue;
@@ -349,11 +349,11 @@ public class BattlePassUITask(string _1) : UITask(_1)
 	private bool IsValidMissionType(MissionType _1)
 	{
 		HashSet<int> hashSet = new HashSet<int>(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(m_battlePassId).MissionList);
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024TRD(_1);
-		IEnumerable<int> enumerable2 = m_playerContext.GamePlayer._0024uRD();
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024lxD(_1);
+		IEnumerable<int> enumerable2 = m_playerContext.GamePlayer._0024LxD();
 		foreach (ILBGamePlayerProcessingMissionBase item in enumerable)
 		{
-			if (hashSet.Contains(item._0024GBe()))
+			if (hashSet.Contains(item._0024SHe()))
 			{
 				return true;
 			}
@@ -371,14 +371,14 @@ public class BattlePassUITask(string _1) : UITask(_1)
 
 	private void UpdateOverviewDataCache()
 	{
-		m_curLevel = m_playerContext.GamePlayer._0024PED();
+		m_curLevel = m_playerContext.GamePlayer._0024oJD();
 	}
 
 	private void UpdateMissionPanelDataCache()
 	{
 		HashSet<int> hashSet = new HashSet<int>(ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(m_battlePassId).MissionList);
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024TRD(m_curMissionType);
-		IEnumerable<int> enumerable2 = m_playerContext.GamePlayer._0024uRD();
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024lxD(m_curMissionType);
+		IEnumerable<int> enumerable2 = m_playerContext.GamePlayer._0024LxD();
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		List<ILBGamePlayerProcessingMissionBase> list2 = new List<ILBGamePlayerProcessingMissionBase>();
 		Dictionary<int, ILBGamePlayerProcessingMissionBase> dictionary = new Dictionary<int, ILBGamePlayerProcessingMissionBase>();
@@ -387,19 +387,19 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		m_completedMissionList.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase item in enumerable)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
-			if (configDataMissionInfo == null || (!item._0024hBe() && configDataMissionInfo.IsClientHide) || !hashSet.Contains(item._0024GBe()))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
+			if (configDataMissionInfo == null || (!item._0024tHe() && configDataMissionInfo.IsClientHide) || !hashSet.Contains(item._0024SHe()))
 			{
 				continue;
 			}
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (dictionary.ContainsKey(groupId))
 					{
-						if (dictionary.TryGetValue(groupId, out var value) && value._0024GBe() > configDataMissionInfo.ID)
+						if (dictionary.TryGetValue(groupId, out var value) && value._0024SHe() > configDataMissionInfo.ID)
 						{
 							dictionary.set_Item(groupId, item);
 						}
@@ -420,7 +420,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 			{
 				if (dictionary2.ContainsKey(groupId2))
 				{
-					if (dictionary2.TryGetValue(groupId2, out var value2) && value2._0024GBe() > configDataMissionInfo.ID)
+					if (dictionary2.TryGetValue(groupId2, out var value2) && value2._0024SHe() > configDataMissionInfo.ID)
 					{
 						dictionary2.set_Item(groupId2, item);
 					}
@@ -459,7 +459,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 
 	private int MissionCompare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		return _1._0024FBe().SortId - _1._0024FBe().SortId;
+		return _1._0024RHe().SortId - _1._0024RHe().SortId;
 	}
 
 	private void UpdateLevelPurchaseDataCache()
@@ -500,14 +500,14 @@ public class BattlePassUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			int num = BattlePassUtil.GetActivityInfo()?._0024dCe() ?? 0;
+			int num = BattlePassUtil.GetActivityInfo()?._0024pIe() ?? 0;
 			int  = 0;
-			m_playerContext.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_BattlePass, 0, out );
+			m_playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BattlePass, 0, out );
 			if ( != num)
 			{
 				OnBattlePassPurchaseButtonClick(null);
-				m_playerContext.GamePlayer._0024pUd(GameFunctionType.GameFunctionType_BattlePass, 0);
-				m_playerContext.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_BattlePass, 0, num);
+				m_playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BattlePass, 0);
+				m_playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BattlePass, 0, num);
 			}
 		}
 	}
@@ -529,7 +529,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 
 	private void UpdateMainPanel()
 	{
-		m_mainCtrl.UpdatePanel(m_battlePassId, m_curLevel, m_playerContext.GamePlayer._0024qED(), m_battlePassLevelInfo, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ResetScrollView));
+		m_mainCtrl.UpdatePanel(m_battlePassId, m_curLevel, m_playerContext.GamePlayer._0024OJD(), m_battlePassLevelInfo, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ResetScrollView));
 	}
 
 	private void UpdateMissionPanel()
@@ -666,7 +666,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 	private void OnBuyLevelButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("BattlePassUITask.OnBuyLevelButtonClick");
-		if (m_playerContext.GamePlayer._0024PED() < m_battlePassLevelInfo.get_Item(m_battlePassLevelInfo.Count - 1).Level)
+		if (m_playerContext.GamePlayer._0024oJD() < m_battlePassLevelInfo.get_Item(m_battlePassLevelInfo.Count - 1).Level)
 		{
 			SwitchMode("LevelPurchasePanelMode");
 		}
@@ -677,7 +677,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		Debug.Log("BattlePassUITask.OnShowMissionPanelButtonClick");
 		if (BattlePassUtil.IsBattlePassEnd())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityEnded));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
 		}
 		else
 		{
@@ -703,7 +703,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		{
 			if (_2 == 3001)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattlePassBagFullTip));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassBagFullTip));
 				return;
 			}
 			BattlePassGetRewardNetTask battlePassGetRewardNetTask = new BattlePassGetRewardNetTask();
@@ -734,20 +734,20 @@ public class BattlePassUITask(string _1) : UITask(_1)
 	private void OnGetMissionRewardButtonClick(int _1)
 	{
 		Debug.Log("BattlePassUITask.OnGetMissionRewardButtonClick");
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(_1);
-		if (iLBGamePlayerProcessingMissionBase._0024hBe() && iLBGamePlayerProcessingMissionBase._0024FBe().MissionType != MissionType.MissionType_BattlePass)
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
+		if (iLBGamePlayerProcessingMissionBase._0024tHe() && iLBGamePlayerProcessingMissionBase._0024RHe().MissionType != MissionType.MissionType_BattlePass)
 		{
 			int totalWeeklyExp = BattlePassUtil.GetTotalWeeklyExp();
-			int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
+			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
 			if (totalWeeklyExp >= num)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_BattlePassExpOutOfLimitTip);
 				return;
 			}
 		}
-		if (m_playerContext.GamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
 				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(_1);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
@@ -811,7 +811,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		Debug.Log("BattlePassUITask.OnLevelPurchaseConfirmButtonClick");
 		long _2 = 0L;
 		int _3 = 0;
-		if (!m_playerContext.GamePlayer._0024oED(_1, out _2, out _3))
+		if (!m_playerContext.GamePlayer._0024MJD(_1, out _2, out _3))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_3);
 			if (_3 != 2008)
@@ -852,11 +852,11 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		foreach (MissionType missionType in m_missionTypeList)
 		{
-			list.AddRange(m_playerContext.GamePlayer._0024TRD(missionType));
+			list.AddRange(m_playerContext.GamePlayer._0024lxD(missionType));
 		}
 		foreach (ILBGamePlayerProcessingMissionBase item in list)
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				return false;
 			}
@@ -870,7 +870,7 @@ public class BattlePassUITask(string _1) : UITask(_1)
 		ILBOperationalActivityBase activityInfo = BattlePassUtil.GetActivityInfo();
 		if (activityInfo != null)
 		{
-			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(activityInfo._0024dCe());
+			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(activityInfo._0024pIe());
 			if (configDataOperationalActivityDescription != null)
 			{
 				FunctionDescUITask.StartTask(configDataOperationalActivityDescription);
@@ -907,15 +907,15 @@ public class BattlePassUITask(string _1) : UITask(_1)
 
 	private void OpenLevelUpTask()
 	{
-		if (m_curLevel >= m_playerContext.GamePlayer._0024PED())
+		if (m_curLevel >= m_playerContext.GamePlayer._0024oJD())
 		{
 			return;
 		}
 		ConfigDataBattlePassInfo configDataBattlePassInfo = ConfigDataLoader.Instance.GetConfigDataBattlePassInfo(m_battlePassId);
-		List<int> list = m_playerContext.GamePlayer._0024tED(m_curLevel, m_playerContext.GamePlayer._0024PED(), BattlePassUtil.IsPremiumPassActivated(m_battlePassId), m_curLevel);
+		List<int> list = m_playerContext.GamePlayer._0024RJD(m_curLevel, m_playerContext.GamePlayer._0024oJD(), BattlePassUtil.IsPremiumPassActivated(m_battlePassId), m_curLevel);
 		if (m_curLevel < configDataBattlePassInfo.LevelMax || (list != null && list.Count > 0))
 		{
-			BattlePassLevelUpUITask.StartUITask(m_currIntent, m_battlePassId, m_curLevel, m_playerContext.GamePlayer._0024PED(), () =>
+			BattlePassLevelUpUITask.StartUITask(m_currIntent, m_battlePassId, m_curLevel, m_playerContext.GamePlayer._0024oJD(), () =>
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.ResetScrollView);
 				SwitchMode("OverviewMode", _1: true);

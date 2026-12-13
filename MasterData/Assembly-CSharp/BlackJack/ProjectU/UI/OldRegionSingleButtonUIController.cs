@@ -40,7 +40,7 @@ public class OldRegionSingleButtonUIController : UIControllerBase
 		m_bigBossImage.sprite = AssetUtility.GetSprite(_1.Icon);
 		int _2 = 0;
 		OldRegionUtils.GetBattleAchCount(_1.BattleSceneId, out var _3, out _2);
-		IsPass = GameStaticVar.gamePlayer._0024wUD(_1.ID);
+		IsPass = GameStaticVar.gamePlayer._0024Nae(_1.ID);
 		CanIn = OldRegionUtils.CanSinlgeLevelIn(_1);
 		if (CanIn)
 		{

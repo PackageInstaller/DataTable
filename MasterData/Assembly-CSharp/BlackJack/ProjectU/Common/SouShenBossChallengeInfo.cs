@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenBossChallengeInfo
 {
 	[CompilerGenerated]
-	private bool _0024erA;
+	private bool _0024ORA;
 
 	[CompilerGenerated]
-	private bool _0024ErA;
+	private bool _0024pRA;
 
 	[CompilerGenerated]
-	private int _0024frA;
+	private int _0024PRA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenBossChallengeInfo _0024FrA;
+	private ConfigDataSouShenBossChallengeInfo _0024qRA;
 
 	public int Id => BossChallengeInfoConf.ID;
 
@@ -29,12 +29,12 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024erA;
+			return _0024ORA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024erA = value;
+			_0024ORA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ErA;
+			return _0024pRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ErA = value;
+			_0024pRA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024frA;
+			return _0024PRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024frA = value;
+			_0024PRA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FrA;
+			return _0024qRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FrA = value;
+			_0024qRA = value;
 		}
 	}
 
@@ -87,7 +87,7 @@ public class SouShenBossChallengeInfo
 		DamageMax = _1;
 	}
 
-	public bool _0024qLb(int _1)
+	public bool _0024TLb(int _1)
 	{
 		if (BossChallengeInfoConf.UnlockCondition.Count == 0)
 		{

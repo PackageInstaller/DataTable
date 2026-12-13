@@ -204,7 +204,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropName1 => ConfigDataUtils._0024kGb(PropName1StrKey);
+	public string PropName1 => ConfigDataUtils._0024MGb(PropName1StrKey);
 
 	[DebuggerNonUserCode]
 	public string PropAddDesc1StrKey
@@ -219,7 +219,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropAddDesc1 => ConfigDataUtils._0024kGb(PropAddDesc1StrKey);
+	public string PropAddDesc1 => ConfigDataUtils._0024MGb(PropAddDesc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string PropName2StrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropName2 => ConfigDataUtils._0024kGb(PropName2StrKey);
+	public string PropName2 => ConfigDataUtils._0024MGb(PropName2StrKey);
 
 	[DebuggerNonUserCode]
 	public string PropAddDesc2StrKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string PropAddDesc2 => ConfigDataUtils._0024kGb(PropAddDesc2StrKey);
+	public string PropAddDesc2 => ConfigDataUtils._0024MGb(PropAddDesc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDescStrKey
@@ -264,7 +264,7 @@ public sealed class ConfigDataCTriditionalStyleBufInfo : IMessage<ConfigDataCTri
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024kGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCTriditionalStyleBufInfo()

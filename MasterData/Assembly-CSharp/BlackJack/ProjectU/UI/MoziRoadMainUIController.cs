@@ -262,7 +262,7 @@ public class MoziRoadMainUIController : UIControllerBase
 		}
 		if (m_recommendHeroTipText != null)
 		{
-			m_recommendHeroTipText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziRecommendHeroTip));
+			m_recommendHeroTipText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziRecommendHeroTip));
 		}
 	}
 
@@ -496,7 +496,7 @@ public class MoziRoadMainUIController : UIControllerBase
 	private void UpdateChallengeInfo(int[] _1, bool _1)
 	{
 		int num = 0;
-		int num2 = playerContext.GamePlayer._0024LuD(MoziRoadUITask.s_moziContentId);
+		int num2 = playerContext.GamePlayer._0024dZD(MoziRoadUITask.s_moziContentId);
 		int num3 = _1[0];
 		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ((num3 > 0) ? ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(num3) : null);
 		if (configDataMoziCoreUnit != null)
@@ -511,7 +511,7 @@ public class MoziRoadMainUIController : UIControllerBase
 			}
 			int count = m_tempIntList.Count;
 			m_bossInfoId = MoziRoadSkillTree.ResolveMapid(MoziRoadUITask.s_moziContentId, num3, m_tempIntList, null);
-			num = playerContext.GamePlayer._0024VuD(m_bossInfoId);
+			num = playerContext.GamePlayer._0024nZD(m_bossInfoId);
 			m_bossLevelText.text = configDataMoziCoreUnit.BossLevel.ToString();
 			m_bossSkillNumText.text = count.ToString();
 		}
@@ -634,7 +634,7 @@ public class MoziRoadMainUIController : UIControllerBase
 
 	private void UpdateBtns()
 	{
-		string text = ((!OperateActivityUIUtil.GetActivityInfo(MoziRoadUITask.s_moziActivityId)._0024ECe().IsResident) ? "Normal" : "None");
+		string text = ((!OperateActivityUIUtil.GetActivityInfo(MoziRoadUITask.s_moziActivityId)._0024QIe().IsResident) ? "Normal" : "None");
 		if (m_rankBtnStateCtrl != null)
 		{
 			m_rankBtnStateCtrl.SetToUIStateExtra(text);
@@ -771,30 +771,30 @@ public class MoziRoadMainUIController : UIControllerBase
 	[ContextMenu("删除保存技能")]
 	private void ClearLocalSavedSlotID()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadSlotIDArr, playerContext.GamePlayer._0024PeD(), MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadSlotIDArr, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId));
 	}
 
 	[ContextMenu("删除通关")]
 	private void ClearLocalSavedPassLevel()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadPassLevel, playerContext.GamePlayer._0024PeD(), MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadPassLevel, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId));
 	}
 
 	[ContextMenu("删除每日任务")]
 	private void ClearLocalSavedDailyMission()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyMissionCheck, playerContext.GamePlayer._0024PeD(), MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyMissionCheck, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId));
 	}
 
 	[ContextMenu("删除首次打开")]
 	private void ClearFirstOpen()
 	{
-		PlayerPrefs.SetInt(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadOpenDialog_1, playerContext.GamePlayer._0024PeD(), MoziRoadUITask.s_moziContentId), -1);
+		PlayerPrefs.SetInt(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadOpenDialog_1, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId), -1);
 	}
 
 	[ContextMenu("删除每日墨子道")]
 	private void ClearDailyMoziRoad()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyCheck, playerContext.GamePlayer._0024PeD(), MoziRoadUITask.s_moziContentId, MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyCheck, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId, MoziRoadUITask.s_moziContentId));
 	}
 }

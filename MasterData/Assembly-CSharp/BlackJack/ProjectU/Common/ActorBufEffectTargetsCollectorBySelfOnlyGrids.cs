@@ -18,7 +18,7 @@ public class ActorBufEffectTargetsCollectorBySelfOnlyGrids : IActorBufEffectTarg
 		_0024Pi = _1;
 	}
 
-	public void _0024yGC()
+	public void _0024UlC()
 	{
 		_0024qi.Clear();
 		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024Pi);
@@ -28,38 +28,38 @@ public class ActorBufEffectTargetsCollectorBySelfOnlyGrids : IActorBufEffectTarg
 		}
 		if (configDataBufRangeToForm.FormType == SkillFormType.SkillFormType_All)
 		{
-			m_buf._0024El()._0024Rad((BattleGrid battleGrid2) =>
+			m_buf._0024El()._0024TEd((BattleGrid battleGrid2) =>
 			{
 				if (battleGrid2 != null)
 				{
-					_0024qi.Add(battleGrid2._0024dH());
+					_0024qi.Add(battleGrid2._0024DH());
 				}
 			});
 			return;
 		}
-		BattleGrid battleGrid = m_buf._0024al()._0024WbC();
-		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024qNC()._0024EPC(battleGrid, configDataBufRangeToForm.FormType, m_buf._0024al()._0024PbC());
+		BattleGrid battleGrid = m_buf._0024al()._0024SFC();
+		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024nsC()._0024buC(battleGrid, configDataBufRangeToForm.FormType, m_buf._0024al()._0024LFC());
 		foreach (BattleGrid item in listUsePool)
 		{
 			if (item != null)
 			{
-				_0024qi.Add(item._0024dH());
+				_0024qi.Add(item._0024DH());
 			}
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 	}
 
-	public List<BattleActorBase> _0024YGC()
+	public List<BattleActorBase> _0024vlC()
 	{
 		return EnumerableEmptyRefs.EmptyActorList;
 	}
 
-	public List<Grid2D> _0024dgC()
+	public List<Grid2D> _0024ZkC()
 	{
 		return _0024qi;
 	}
 
-	public void _0024vFC()
+	public void _0024RkC()
 	{
 	}
 }

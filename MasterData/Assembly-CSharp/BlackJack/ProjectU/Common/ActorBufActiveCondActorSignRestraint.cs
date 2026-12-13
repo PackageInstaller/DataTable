@@ -12,9 +12,9 @@ public class ActorBufActiveCondActorSignRestraint : ActorBufActiveCondWithAction
 		_0024qg = _1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -23,12 +23,12 @@ public class ActorBufActiveCondActorSignRestraint : ActorBufActiveCondWithAction
 		{
 			return false;
 		}
-		if (_1._0024al() == actorSkillBase._0024boC())
+		if (_1._0024al() == actorSkillBase._0024ysC())
 		{
-			ActorSign actorSign = actorSkillBase._0024kCA();
-			foreach (BattleActorBase item in actorSkillBase._0024ZeA())
+			ActorSign actorSign = actorSkillBase._0024HCA();
+			foreach (BattleActorBase item in actorSkillBase._0024XeA())
 			{
-				ActorSign actorSign2 = item._0024gbC();
+				ActorSign actorSign2 = item._0024cFC();
 				if (ActorSignMultHelper.GetActorSignRestraint(actorSign, actorSign2) == _0024qg)
 				{
 					return true;
@@ -37,8 +37,8 @@ public class ActorBufActiveCondActorSignRestraint : ActorBufActiveCondWithAction
 		}
 		else
 		{
-			ActorSign actorSign3 = _1._0024al()._0024gbC();
-			ActorSign actorSign4 = actorSkillBase._0024kCA();
+			ActorSign actorSign3 = _1._0024al()._0024cFC();
+			ActorSign actorSign4 = actorSkillBase._0024HCA();
 			if (ActorSignMultHelper.GetActorSignRestraint(actorSign3, actorSign4) == _0024qg)
 			{
 				return true;

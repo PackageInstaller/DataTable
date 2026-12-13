@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class BossChallengeEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024MaA;
+	private int _0024PaA;
 
 	[CompilerGenerated]
-	private int _0024naA;
+	private int _0024qaA;
 
 	public Dictionary<int, BossChallengeNodeInfo> NodeInfos = new Dictionary<int, BossChallengeNodeInfo>();
 
@@ -18,12 +18,12 @@ public class BossChallengeEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MaA;
+			return _0024PaA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024MaA = value;
+			_0024PaA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class BossChallengeEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024naA;
+			return _0024qaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024naA = value;
+			_0024qaA = value;
 		}
 	}
 

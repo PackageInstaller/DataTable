@@ -74,7 +74,7 @@ public class SouShenPVPLoadingUIController : LoadingUIController
 			m_uiStateController.SetToUIStateExtra("Show", _1: false, _1: false, _1);
 			return;
 		}
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		if (souShenPVPPlayerSimpleInfoClient2.UserId == text)
 		{
 			SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient3 = souShenPVPPlayerSimpleInfoClient;

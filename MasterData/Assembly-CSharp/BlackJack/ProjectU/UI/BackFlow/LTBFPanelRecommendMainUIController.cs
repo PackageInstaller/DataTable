@@ -65,15 +65,15 @@ public class LTBFPanelRecommendMainUIController : LTBFPanelBaseUIController
 
 	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
 	{
-		foreach (int item in GameStaticVar.gamePlayer._0024HOd())
+		foreach (int item in GameStaticVar.gamePlayer._0024Ltd())
 		{
-			if (GameStaticVar.gamePlayer._0024JcD(item, out var _))
+			if (GameStaticVar.gamePlayer._0024ihD(item, out var _))
 			{
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, _1.ID, item);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, _1.ID, item);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, _1.ID, item);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, _1.ID, item);
 			}
 		}
 	}
@@ -82,8 +82,8 @@ public class LTBFPanelRecommendMainUIController : LTBFPanelBaseUIController
 	{
 		m_backFlowActivityCfg = _1;
 		m_backFlowBlessCfg = _1;
-		m_activityRedComp._0024dpb(0, _1.ID.ToString());
-		m_activityRedComp._0024cpb();
+		m_activityRedComp._0024Gpb(0, _1.ID.ToString());
+		m_activityRedComp._0024Fpb();
 		m_activityRecPanel.InitRecInfo(_1, _1);
 	}
 

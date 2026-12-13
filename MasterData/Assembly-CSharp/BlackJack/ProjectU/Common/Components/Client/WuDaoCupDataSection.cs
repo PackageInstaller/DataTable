@@ -10,15 +10,15 @@ public sealed class WuDaoCupDataSection : WuDaoCupDataSectionBase, IClientDataSe
 	{
 		ClearInitedData();
 		WuDaoCupDataSectionNtf wuDaoCupDataSectionNtf = _1 as WuDaoCupDataSectionNtf;
-		_0024jcb((ushort)wuDaoCupDataSectionNtf.Version, (ushort)wuDaoCupDataSectionNtf.Version);
+		_0024Kcb((ushort)wuDaoCupDataSectionNtf.Version, (ushort)wuDaoCupDataSectionNtf.Version);
 		foreach (ProWuDaoCupEntryInfo entry in wuDaoCupDataSectionNtf.Entries)
 		{
-			WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024wjB(entry);
+			WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024vkB(entry);
 			m_entryInfos.set_Item(wuDaoCupEntryInfo.EntryId, wuDaoCupEntryInfo);
 		}
 	}
 
-	private WuDaoCupEntryInfo _0024wjB(ProWuDaoCupEntryInfo _1)
+	private WuDaoCupEntryInfo _0024vkB(ProWuDaoCupEntryInfo _1)
 	{
 		WuDaoCupEntryInfo wuDaoCupEntryInfo = new WuDaoCupEntryInfo();
 		wuDaoCupEntryInfo.EntryId = _1.EntryId;
@@ -30,12 +30,12 @@ public sealed class WuDaoCupDataSection : WuDaoCupDataSectionBase, IClientDataSe
 		}
 		foreach (ProWuDaoCupSectPassRecord item2 in _1.PassedSectMax)
 		{
-			WuDaoCupSectPassRecord wuDaoCupSectPassRecord = PBTransformer._0024kgB(item2);
+			WuDaoCupSectPassRecord wuDaoCupSectPassRecord = PBTransformer._0024NGB(item2);
 			wuDaoCupEntryInfo.PassedSectMax.set_Item(wuDaoCupSectPassRecord.SectId, wuDaoCupSectPassRecord);
 		}
 		foreach (ProWuDaoCupRewardSlot rewardedSlot in _1.RewardedSlots)
 		{
-			RewardSlotKey item = PBTransformer._0024lgB(rewardedSlot);
+			RewardSlotKey item = PBTransformer._0024OGB(rewardedSlot);
 			wuDaoCupEntryInfo.RewardedSlots.Add(item);
 		}
 		foreach (ProWuDaoCupChampion champion in _1.Champions)

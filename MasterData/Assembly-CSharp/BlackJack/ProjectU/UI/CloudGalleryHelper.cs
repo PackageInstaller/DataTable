@@ -41,12 +41,12 @@ public static class CloudGalleryHelper
 
 	public static int? CurrentEntryId()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_CloudGallery).FirstOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_CloudGallery).FirstOrDefault();
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		int num = iLBOperationalActivityBase._0024dCe();
+		int num = iLBOperationalActivityBase._0024pIe();
 		foreach (KeyValuePair<int, ConfigDataCloudGalleryEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCloudGalleryEntryInfo())
 		{
 			if (item.Value.ActivityId == num)
@@ -76,7 +76,7 @@ public static class CloudGalleryHelper
 			return false;
 		}
 		int ;
-		return GameStaticVar.gamePlayer._0024AkD(num.Value, out );
+		return GameStaticVar.gamePlayer._0024QpD(num.Value, out );
 	}
 
 	public static bool IsFormationBonusMax()
@@ -90,7 +90,7 @@ public static class CloudGalleryHelper
 		int num2 = 0;
 		int scoreUpCharacterAddition = configDataCloudGalleryEntryInfo.ScoreUpCharacterAddition;
 		int scoreAdditionLimit = configDataCloudGalleryEntryInfo.ScoreAdditionLimit;
-		foreach (int item in BattleStaticVar.mainBattle._0024qSC(BattleStaticVar.hostTeamControllerId))
+		foreach (int item in BattleStaticVar.mainBattle._0024SxC(BattleStaticVar.hostTeamControllerId))
 		{
 			if (IsBonusActor(item))
 			{
@@ -108,7 +108,7 @@ public static class CloudGalleryHelper
 	public static int ActorLeftUseCount(int _1)
 	{
 		ConfigDataCloudGalleryEntryInfo entryInfo = GetEntryInfo();
-		return entryInfo.CharacterUseCountLimit - GameStaticVar.gamePlayer._0024dQd(entryInfo.ID, _1);
+		return entryInfo.CharacterUseCountLimit - GameStaticVar.gamePlayer._0024hvd(entryInfo.ID, _1);
 	}
 
 	public static bool IsRewardReceived(int _1)
@@ -123,7 +123,7 @@ public static class CloudGalleryHelper
 			return false;
 		}
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024BQd(entryInfo.ID, out _2))
+		if (!GameStaticVar.gamePlayer._0024Fvd(entryInfo.ID, out _2))
 		{
 			return false;
 		}
@@ -166,7 +166,7 @@ public static class CloudGalleryHelper
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024cQd(num.Value);
+		return GameStaticVar.gamePlayer._0024gvd(num.Value);
 	}
 
 	public static int GetPlayerTotalBonusActorCount()
@@ -175,7 +175,7 @@ public static class CloudGalleryHelper
 		int num = 0;
 		foreach (int scoreUpCharacterId in entryInfo.ScoreUpCharacterIdList)
 		{
-			if (GameStaticVar.gamePlayer._0024ahD(scoreUpCharacterId) != null)
+			if (GameStaticVar.gamePlayer._0024qmD(scoreUpCharacterId) != null)
 			{
 				num++;
 			}
@@ -190,7 +190,7 @@ public static class CloudGalleryHelper
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024CQd(num.Value, GetCurrentActivityDifficultyInfo(CloudGalleryDifficultyType.CloudGalleryDifficultyType_Hard).ID);
+		return GameStaticVar.gamePlayer._0024Gvd(num.Value, GetCurrentActivityDifficultyInfo(CloudGalleryDifficultyType.CloudGalleryDifficultyType_Hard).ID);
 	}
 
 	public static int FirstRewardIdAfterPassHardMode()
@@ -230,7 +230,7 @@ public static class CloudGalleryHelper
 			return 0;
 		}
 		int  = 0;
-		GameStaticVar.gamePlayer._0024AkD(num.Value, out );
+		GameStaticVar.gamePlayer._0024QpD(num.Value, out );
 		return ;
 	}
 
@@ -242,8 +242,8 @@ public static class CloudGalleryHelper
 			return 0;
 		}
 		int  = 0;
-		GameStaticVar.gamePlayer._0024AkD(num.Value, out );
-		IEnumerable<CloudGalleryLevelInfo> enumerable = GameStaticVar.gamePlayer._0024bQd(num.Value);
+		GameStaticVar.gamePlayer._0024QpD(num.Value, out );
+		IEnumerable<CloudGalleryLevelInfo> enumerable = GameStaticVar.gamePlayer._0024fvd(num.Value);
 		int num2 = 0;
 		foreach (CloudGalleryLevelInfo item in enumerable)
 		{
@@ -264,7 +264,7 @@ public static class CloudGalleryHelper
 			return 0;
 		}
 		int num2 = 0;
-		foreach (CloudGalleryLevelInfo item in GameStaticVar.gamePlayer._0024bQd(num.Value))
+		foreach (CloudGalleryLevelInfo item in GameStaticVar.gamePlayer._0024fvd(num.Value))
 		{
 			num2 += item.ObtainedScore;
 		}
@@ -313,7 +313,7 @@ public static class CloudGalleryHelper
 
 	public static bool IsCloudGalleryOpen(bool _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CloudGallery, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CloudGallery, out var _))
 		{
 			if (_1)
 			{

@@ -62,7 +62,7 @@ public class OPATLinearGiftUnitUIController : MonoBehaviour
 		m_param.P2 = (_1.IsFree ? 1 : 0);
 		double num = (_1.IsFree ? 0.0 : configDataGiftStoreItemInfo.Discount);
 		bool flag = OperateActivityUIUtil.IsGiftExpired(m_giftCnfId);
-		m_discountTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Discount), num.ToString("F1"));
+		m_discountTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Discount), num.ToString("F1"));
 		m_discountCtrl.SetToUIStateExtra(_1.IsFree ? "Free" : "Normal");
 		CommonUIStateController buyStateCtrl = m_buyStateCtrl;
 		string text;
@@ -89,7 +89,7 @@ public class OPATLinearGiftUnitUIController : MonoBehaviour
 			m_voucherImage.SetActiveSafely(flag2);
 			m_voucherText.SetActiveSafely(flag2);
 		}
-		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024rCe();
+		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024dje();
 		bool flag3 = list.get_Item(0) == _1;
 		bool flag4 = list.get_Item(list.Count - 1) == _1;
 		int num2 = list.IndexOf(_1);
@@ -133,7 +133,7 @@ public class OPATLinearGiftUnitUIController : MonoBehaviour
 		OperateActivityUIUtil.SetItemGroup(m_itemGroup, configDataGiftStoreItemInfo.Reward);
 		double price = configDataGiftStoreItemInfo.Price;
 		string text3 = "¥";
-		m_priceTxt.text = (flag ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_Mail_Expired) : $"<size=40>{text3}</size>{price}");
+		m_priceTxt.text = (flag ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_Mail_Expired) : $"<size=40>{text3}</size>{price}");
 		double num3 = ((configDataGiftStoreItemInfo.Discount > 0.0) ? (price * 10.0 / configDataGiftStoreItemInfo.Discount) : price);
 		m_originPriceTxt.text = text3 + " " + Mathf.CeilToInt((float)num3);
 	}

@@ -303,7 +303,7 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 		int iD = DunHuangHelper.GetPaintInfoByAreaIndex(DunHuangHelper.GetDunHuangActivityId(), _1).ID;
 		try
 		{
-			if (!GameStaticVar.gamePlayer._0024vlD(iD, _1: false, out var _))
+			if (!GameStaticVar.gamePlayer._0024lQD(iD, _1: false, out var _))
 			{
 				ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(iD);
 				ConfigDataDunHuangUIComplement configDataDunHuangUIComplement = ConfigDataLoader.Instance.GetConfigDataDunHuangUIComplement(configDataDunHuangMuralPaintInfo.PaintUnlock.get_Item(0).CondType);
@@ -315,7 +315,7 @@ public class FillColorMainUITask(string _1) : UITask(typeof(FillColorMainUITask)
 					Debug.LogError("ShowMuralArea battleSectionConfig==null ");
 					return;
 				}
-				string text = ConfigDataUtils._0024kGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
+				string text = ConfigDataUtils._0024MGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DunHuangMuralLockTip, TipWindowUITask.TipType.Normal, text);
 			}
 			else

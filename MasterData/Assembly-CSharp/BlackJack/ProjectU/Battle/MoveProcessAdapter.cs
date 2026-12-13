@@ -54,11 +54,11 @@ public class MoveProcessAdapter : BlockProcessAdapter
 	{
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
 		ActionProcess process = _1.get_Item(0);
-		int num = process.m_owner._0024EbC();
+		int num = process.m_owner._0024AFC();
 		BattleSceneActor sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num) as BattleSceneActor;
 		if (sceneActor != null)
 		{
-			if (!m_isInSceneAction && sceneActor.BattleActorInfo._0024Stb())
+			if (!m_isInSceneAction && sceneActor.BattleActorInfo._0024xtb())
 			{
 				CameraFocusPosProcessClip cameraFocusPosProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraFocusPosProcessClip>();
 				cameraFocusPosProcessClip.lookAtTrans = sceneActor.transform;
@@ -76,7 +76,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 				cameraSetFollowActorProcessClip.mode = (ControllerUtility.HasControllerPermission(sceneActor) ? CameraFollowMode.RangeProtect : CameraFollowMode.Follow);
 				sequenceProcessClip.Add(cameraSetFollowActorProcessClip);
 			}
-			bool flag = sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo.BattleActor != null && sceneActor.BattleActorInfo._0024aTb(FightLogicFlag.FightLogicFlag_MoveRapid);
+			bool flag = sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo.BattleActor != null && sceneActor.BattleActorInfo._0024ETb(FightLogicFlag.FightLogicFlag_MoveRapid);
 			if (flag)
 			{
 				ActorMoveStartProcessClip actorMoveStartProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ActorMoveStartProcessClip>();
@@ -116,7 +116,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 				{
 					sceneActor.SetAnimatorParam("Move", _1: false);
 				}
-				Singleton<EventManager>.Instance._0024sNb(EventID.CombatFlow_OnMoveSectionEnd, process.m_owner._0024EbC());
+				Singleton<EventManager>.Instance._0024VNb(EventID.CombatFlow_OnMoveSectionEnd, process.m_owner._0024AFC());
 				if (m_isInSceneAction)
 				{
 					sceneActor.SaveActorCurrentDir();
@@ -139,12 +139,12 @@ public class MoveProcessAdapter : BlockProcessAdapter
 	private ProcessClip GetMoveClip(ActionProcessMove _1, SceneActorBase _1, bool _1, out bool _1)
 	{
 		_1 = false;
-		int actorId = _1.m_owner._0024EbC();
+		int actorId = _1.m_owner._0024AFC();
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
 		bool flag = true;
 		for (int i = 0; i < _1.m_path.Count; i++)
 		{
-			Grid2D grid2D = _1.m_path.get_Item(i)._0024dH();
+			Grid2D grid2D = _1.m_path.get_Item(i)._0024DH();
 			Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(grid2D);
 			int _2 = i;
 			if (!FindNextDestination(_1, _1.BattleActorInfo, ref _2, out var _3, out var _4))
@@ -158,7 +158,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 				sequenceProcessClip.Add(GetMoveClip(_1, _1.m_moveType > 0, _1));
 				if (CanShowPath(_1))
 				{
-					List<BattleGrid> gridList = _1.BattleActorInfo._0024hTb(_3);
+					List<BattleGrid> gridList = _1.BattleActorInfo._0024LTb(_3);
 					ShowGuidePathProcessClip showGuidePathProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ShowGuidePathProcessClip>();
 					showGuidePathProcessClip.gridList = gridList;
 					sequenceProcessClip.Add(showGuidePathProcessClip);
@@ -166,7 +166,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 				ActorQingGongMoveProcessClip actorQingGongMoveProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ActorQingGongMoveProcessClip>();
 				actorQingGongMoveProcessClip.actorId = actorId;
 				actorQingGongMoveProcessClip.destPos = posFollowGrid2D;
-				actorQingGongMoveProcessClip.isLarge = Grid2D._0024YEb(grid2D, _3) > 3;
+				actorQingGongMoveProcessClip.isLarge = Grid2D._0024afb(grid2D, _3) > 3;
 				actorQingGongMoveProcessClip.isRapid = _1;
 				sequenceProcessClip.Add(actorQingGongMoveProcessClip);
 				ActorSetRawLocationProcessClip actorSetRawLocationProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ActorSetRawLocationProcessClip>();
@@ -184,7 +184,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 		}
 		if (!flag)
 		{
-			m_wayPointList.Add(_1.m_path.get_Item(_1.m_path.Count - 1)._0024dH());
+			m_wayPointList.Add(_1.m_path.get_Item(_1.m_path.Count - 1)._0024DH());
 		}
 		sequenceProcessClip.Add(GetMoveClip(_1, _1.m_moveType > 0, _1));
 		return sequenceProcessClip;
@@ -203,7 +203,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 		{
 			for (int i = 1; i < m_wayPointList.Count; i++)
 			{
-				List<BattleGrid> item = _1.BattleActorInfo._0024hTb(m_wayPointList.get_Item(i));
+				List<BattleGrid> item = _1.BattleActorInfo._0024LTb(m_wayPointList.get_Item(i));
 				actorMoveProcessClipNew.showPathList.Add(item);
 			}
 		}
@@ -215,7 +215,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 
 	private bool CanShowPath(SceneActorBase _1)
 	{
-		if (ControllerUtility.HasControllerPermission(_1) && !_1.BattleActorInfo._0024Stb() && !BattleLocalManager.Instance.IsReplaying && !m_isInSceneAction)
+		if (ControllerUtility.HasControllerPermission(_1) && !_1.BattleActorInfo._0024xtb() && !BattleLocalManager.Instance.IsReplaying && !m_isInSceneAction)
 		{
 			return true;
 		}
@@ -227,16 +227,16 @@ public class MoveProcessAdapter : BlockProcessAdapter
 		_1 = false;
 		for (int i = _1 + 1; i < _1.m_path.Count; i++)
 		{
-			Grid2D grid2D = _1.m_path.get_Item(i)._0024dH();
+			Grid2D grid2D = _1.m_path.get_Item(i)._0024DH();
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(grid2D, _1: true);
-			bool flag = actor == null || _1._0024Ntb(actor);
-			BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024xwA(grid2D);
-			if (_1.BattleActor._0024Ri() && !_1._0024otb(battleGrid))
+			bool flag = actor == null || _1._0024stb(actor);
+			BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024YwA(grid2D);
+			if (_1.BattleActor._0024Ri() && !_1._0024Stb(battleGrid))
 			{
 				_1 = true;
 				continue;
 			}
-			if (_1.MoveType == MoveType.MoveType_QingKuang && (!flag || !_1._0024otb(battleGrid)))
+			if (_1.MoveType == MoveType.MoveType_QingKuang && (!flag || !_1._0024Stb(battleGrid)))
 			{
 				_1 = true;
 				continue;
@@ -251,7 +251,7 @@ public class MoveProcessAdapter : BlockProcessAdapter
 
 	public bool IsCanPass(BattleActorInfo _1, BattleGrid _1)
 	{
-		ConfigDataBattleGridTypeInfo configDataBattleGridTypeInfo = ConfigDataLoader.Instance.GetConfigDataBattleGridTypeInfo((int)_1._0024BH());
+		ConfigDataBattleGridTypeInfo configDataBattleGridTypeInfo = ConfigDataLoader.Instance.GetConfigDataBattleGridTypeInfo((int)_1._0024cH());
 		if (_1.MoveType == MoveType.MoveType_Fly)
 		{
 			if ((configDataBattleGridTypeInfo.GridStayFlags & 2) != 0)

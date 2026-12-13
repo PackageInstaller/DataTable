@@ -10,35 +10,35 @@ namespace BlackJack.ProjectU.Common;
 public class SoulItemInfo : InstanceBagItem
 {
 	[CompilerGenerated]
-	private int _0024VY;
+	private int _0024YY;
 
 	[CompilerGenerated]
-	private int _0024wY;
+	private int _0024zY;
 
 	[CompilerGenerated]
-	private int _0024WY;
+	private int _0024ZY;
 
 	[CompilerGenerated]
-	private bool _0024xY;
+	private bool _0024az;
 
 	public int m_redefineLockPropertyId = -1;
 
 	public List<CommonPropertyInfo> AdvanceProperties = new List<CommonPropertyInfo>();
 
 	[JsonIgnore]
-	private ConfigDataSoulStoneInfo _0024XY;
+	private ConfigDataSoulStoneInfo _0024Az;
 
 	public int Level
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024VY;
+			return _0024YY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VY = value;
+			_0024YY = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class SoulItemInfo : InstanceBagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024wY;
+			return _0024zY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wY = value;
+			_0024zY = value;
 		}
 	}
 
@@ -61,12 +61,12 @@ public class SoulItemInfo : InstanceBagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024WY;
+			return _0024ZY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WY = value;
+			_0024ZY = value;
 		}
 	}
 
@@ -75,12 +75,12 @@ public class SoulItemInfo : InstanceBagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024xY;
+			return _0024az;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xY = value;
+			_0024az = value;
 		}
 	}
 
@@ -91,11 +91,11 @@ public class SoulItemInfo : InstanceBagItem
 	{
 		get
 		{
-			if (_0024XY == null)
+			if (_0024Az == null)
 			{
-				_0024XY = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(m_itemId);
+				_0024Az = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(m_itemId);
 			}
-			return _0024XY;
+			return _0024Az;
 		}
 	}
 
@@ -160,7 +160,7 @@ public class SoulItemInfo : InstanceBagItem
 		return base.GetHashCode();
 	}
 
-	public override string _0024BCd(Dictionary<string, object> _1 = null)
+	public override string _0024Dhd(Dictionary<string, object> _1 = null)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("realid", (object)InstanceId);
@@ -180,18 +180,18 @@ public class SoulItemInfo : InstanceBagItem
 		return JsonConvert.SerializeObject(dictionary);
 	}
 
-	public bool _0024uDb()
+	public bool _0024VDb()
 	{
 		if (!ConfigDataSoulRarityInfo.Rarity2Info.ContainsKey(ItemConfig.Rarity))
 		{
-			DebugUtility._0024Pdb("soul id:{0} instanceId:{1} rarity:{2}", m_itemId, InstanceId, ItemConfig.Rarity);
+			DebugUtility._0024rdb("soul id:{0} instanceId:{1} rarity:{2}", m_itemId, InstanceId, ItemConfig.Rarity);
 			return true;
 		}
 		int levelLimit = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(ItemConfig.Rarity).LevelLimit;
 		return Level >= levelLimit;
 	}
 
-	public override BagItem _0024bCd()
+	public override BagItem _0024dhd()
 	{
 		SoulItemInfo soulItemInfo = new SoulItemInfo(m_type, m_itemId, InstanceId, Level);
 		soulItemInfo.IsLocked = IsLocked;

@@ -12,23 +12,23 @@ public class CommonActorCompCharacterCostFix : ActorCompPropertiesProvider
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024jJ = m_owner._0024TAC();
+		_0024jJ = m_owner._0024PfC();
 		return true;
 	}
 
-	public void _0024Ov(int _1)
+	public void _0024ov(int _1)
 	{
 		if (_1 == ConfigDataSouShenConstInfo.ConstValue.CostFixNum)
 		{
 			return;
 		}
-		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(m_owner._0024Qcd()._0024QeC());
+		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(m_owner._0024SGd()._0024MIC());
 		if (characterCardByCharId == null || characterCardByCharId.CostPropteriesFix == 0)
 		{
 			return;
@@ -44,6 +44,6 @@ public class CommonActorCompCharacterCostFix : ActorCompPropertiesProvider
 		{
 			list.Add(new CommonPropertyInfo(properties.Id, properties.Value * num));
 		}
-		_0024jJ._0024IJC(list);
+		_0024jJ._0024foC(list);
 	}
 }

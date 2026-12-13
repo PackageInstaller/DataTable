@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenRoundInfo
 {
 	[CompilerGenerated]
-	private int _0024IfA;
-
-	[CompilerGenerated]
-	private int _0024jfA;
-
-	[CompilerGenerated]
-	private int _0024JfA;
-
-	[CompilerGenerated]
-	private int _0024kfA;
-
-	[CompilerGenerated]
-	private int _0024KfA;
-
-	[CompilerGenerated]
-	private int _0024lfA;
-
-	[CompilerGenerated]
 	private int _0024LfA;
 
 	[CompilerGenerated]
-	private bool _0024mfA;
+	private int _0024mfA;
+
+	[CompilerGenerated]
+	private int _0024MfA;
+
+	[CompilerGenerated]
+	private int _0024nfA;
+
+	[CompilerGenerated]
+	private int _0024NfA;
+
+	[CompilerGenerated]
+	private int _0024ofA;
+
+	[CompilerGenerated]
+	private int _0024OfA;
+
+	[CompilerGenerated]
+	private bool _0024pfA;
 
 	public Dictionary<int, FengShenActorInfo> Actors = new Dictionary<int, FengShenActorInfo>();
 
@@ -38,12 +38,12 @@ public class FengShenRoundInfo
 	public HashSet<int> LearnedPracticeNodes = new HashSet<int>();
 
 	[CompilerGenerated]
-	private int _0024MfA;
+	private int _0024PfA;
 
 	public List<FengShenDailyExtraAddGoldEffectInfo> DailyExtraAddGoldInfos = new List<FengShenDailyExtraAddGoldEffectInfo>();
 
 	[CompilerGenerated]
-	private FengShenTrainingInfo _0024nfA;
+	private FengShenTrainingInfo _0024qfA;
 
 	public List<FengShenMapEventInfo> MapEvents = new List<FengShenMapEventInfo>();
 
@@ -52,90 +52,6 @@ public class FengShenRoundInfo
 	public List<int> SelectedAssists = new List<int>();
 
 	public int Round
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024IfA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024IfA = value;
-		}
-	}
-
-	public int Loop
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024jfA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024jfA = value;
-		}
-	}
-
-	public int Schedule
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024JfA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024JfA = value;
-		}
-	}
-
-	public int ChiefId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024kfA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024kfA = value;
-		}
-	}
-
-	public int AssistId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024KfA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024KfA = value;
-		}
-	}
-
-	public int TeamLevel
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024lfA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024lfA = value;
-		}
-	}
-
-	public int Exp
 	{
 		[CompilerGenerated]
 		get
@@ -149,7 +65,7 @@ public class FengShenRoundInfo
 		}
 	}
 
-	public bool IsBattleWin
+	public int Loop
 	{
 		[CompilerGenerated]
 		get
@@ -163,7 +79,7 @@ public class FengShenRoundInfo
 		}
 	}
 
-	public int Gold
+	public int Schedule
 	{
 		[CompilerGenerated]
 		get
@@ -177,7 +93,7 @@ public class FengShenRoundInfo
 		}
 	}
 
-	public FengShenTrainingInfo TrainingInfo
+	public int ChiefId
 	{
 		[CompilerGenerated]
 		get
@@ -188,6 +104,90 @@ public class FengShenRoundInfo
 		set
 		{
 			_0024nfA = value;
+		}
+	}
+
+	public int AssistId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024NfA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024NfA = value;
+		}
+	}
+
+	public int TeamLevel
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ofA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ofA = value;
+		}
+	}
+
+	public int Exp
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024OfA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024OfA = value;
+		}
+	}
+
+	public bool IsBattleWin
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024pfA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024pfA = value;
+		}
+	}
+
+	public int Gold
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024PfA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024PfA = value;
+		}
+	}
+
+	public FengShenTrainingInfo TrainingInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024qfA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024qfA = value;
 		}
 	}
 }

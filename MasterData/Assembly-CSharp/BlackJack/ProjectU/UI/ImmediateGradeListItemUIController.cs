@@ -55,6 +55,6 @@ public class ImmediateGradeListItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBg, m_actor._0024QeC());
+		UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBg, m_actor._0024MIC());
 	}
 }

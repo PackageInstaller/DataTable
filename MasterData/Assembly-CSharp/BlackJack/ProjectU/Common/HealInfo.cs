@@ -56,12 +56,12 @@ public class HealInfo
 		m_isFromActiveSkill = _1;
 	}
 
-	public HealInfo _0024jyA()
+	public HealInfo _0024KyA()
 	{
 		return new HealInfo(m_srcActor, m_destActor, m_isHealSelf, m_heal, m_shieldHeal, m_showHeal, m_showShieldHeal, m_flag, m_isFromActiveSkill);
 	}
 
-	public bool _0024JyA()
+	public bool _0024lyA()
 	{
 		if (m_overHeal > 0)
 		{
@@ -75,11 +75,11 @@ public class HealInfo
 		StringBuilder stringBuilder = StrExt.GetStringBuilder();
 		if (m_srcActor != null)
 		{
-			stringBuilder.AppendFormat(" src actor:{0}", m_srcActor._0024EbC());
+			stringBuilder.AppendFormat(" src actor:{0}", m_srcActor._0024AFC());
 		}
 		if (m_destActor != null)
 		{
-			stringBuilder.AppendFormat(" dest actor:{0}", m_destActor._0024EbC());
+			stringBuilder.AppendFormat(" dest actor:{0}", m_destActor._0024AFC());
 		}
 		stringBuilder.AppendFormat(" heal:{0} overHeal:{1} Flag:{2} m_shieldHeal:{3}", m_heal, m_overHeal, m_flag, m_shieldHeal);
 		return stringBuilder.ToString();

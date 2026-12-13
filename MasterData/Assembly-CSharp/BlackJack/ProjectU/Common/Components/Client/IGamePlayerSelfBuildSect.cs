@@ -7,139 +7,139 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerSelfBuildSect : IGamePlayerSelfBuildSectBase
 {
-	bool _0024Uvd(int _1, out int _1, out int _1, out int _1);
+	bool _0024EaD(int _1, out int _1, out int _1, out int _1);
 
-	int _0024vvd(long _1);
+	int _0024faD(long _1);
 
-	int _0024Vvd(long _1);
+	int _0024FaD(long _1);
 
-	int _0024wvd();
+	int _0024gaD();
 
-	void _0024Wvd(bool _1, List<SBSectCharacterInfo> _1);
+	void _0024GaD(bool _1, List<SBSectCharacterInfo> _1);
 
-	void _0024xvd();
+	void _0024haD();
 
-	void _0024Xvd();
+	void _0024HaD();
 
-	void _0024yvd(int _1);
+	void _0024iaD(int _1);
 
-	void _0024Yvd(int _1);
+	void _0024IaD(int _1);
 
-	void _0024zvd(Dictionary<int, int> _1);
+	void _0024jaD(Dictionary<int, int> _1);
 
-	void _0024Zvd(int _1, int _1);
+	void _0024JaD(int _1, int _1);
 
-	void _0024aVd(int _1, int _1, bool _1, bool _1);
+	void _0024kaD(int _1, int _1, bool _1, bool _1);
 
-	void _0024AVd(int _1, int _1, bool _1, bool _1);
+	void _0024KaD(int _1, int _1, bool _1, bool _1);
 
-	void _0024bVd(int _1, long _1);
+	void _0024laD(int _1, long _1);
 
-	void _0024BVd(int _1, CharacterEquipType _1);
+	void _0024LaD(int _1, CharacterEquipType _1);
 
-	void _0024cVd(int _1, long _1, int _1);
+	void _0024maD(int _1, long _1, int _1);
 
-	void _0024CVd(int _1, long _1);
+	void _0024MaD(int _1, long _1);
 
-	void _0024dVd(int _1, SBSectSeasonStage _1, int _1);
+	void _0024naD(int _1, SBSectSeasonStage _1, int _1);
 
-	void _0024DVd(int _1, SBSectSeasonStage _1, int _1);
+	void _0024NaD(int _1, SBSectSeasonStage _1, int _1);
 
-	void _0024eVd(int _1, SBSectSeasonStage _1);
+	void _0024oaD(int _1, SBSectSeasonStage _1);
 
-	void _0024EVd(int _1);
+	void _0024OaD(int _1);
 
-	void _0024fVd(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1);
+	void _0024paD(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1);
 
-	void _0024FVd(ulong _1, bool _1);
+	void _0024PaD(ulong _1, bool _1);
 
-	void _0024gVd(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1, ulong _1);
+	void _0024qaD(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1, ulong _1);
 
-	void _0024GVd(int _1, List<BagItem> _1);
+	void _0024QaD(int _1, List<BagItem> _1);
 
-	IEnumerable<SBSectChallengeReportInfo> _0024hVd();
+	IEnumerable<SBSectChallengeReportInfo> _0024raD();
 
-	void _0024HVd();
+	void _0024RaD();
 
-	IEnumerable<SBSectCityInfo> _0024iVd();
+	IEnumerable<SBSectCityInfo> _0024saD();
 
-	bool _0024IVd();
+	bool _0024SaD();
 
-	void _0024jVd(List<BagItem> _1);
+	void _0024taD(List<BagItem> _1);
 
-	SBSectDefenceInfo _0024JVd();
+	SBSectDefenceInfo _0024TaD();
 
-	void _0024kVd(SBSectCityDefenceSimpleInfo _1);
+	void _0024uaD(SBSectCityDefenceSimpleInfo _1);
 
-	void _0024KVd(int _1, int _1);
+	void _0024UaD(int _1, int _1);
 
-	void _0024lVd(int _1, SBSectAttackCityBattleResult _1, BattleRecord _1, out List<int> _1);
+	void _0024vaD(int _1, SBSectAttackCityBattleResult _1, BattleRecord _1, out List<int> _1);
 
-	void _0024LVd();
+	void _0024VaD();
 
-	void _0024mVd(bool _1);
+	void _0024waD(bool _1);
 
-	bool _0024MVd(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1);
+	bool _0024WaD(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1);
 
-	void _0024nVd(List<SBSectChallengeReportInfo> _1);
+	void _0024xaD(List<SBSectChallengeReportInfo> _1);
 
-	bool _0024NVd();
+	bool _0024XaD();
 
-	DateTime _0024oVd();
+	DateTime _0024yaD();
 
-	void _0024OVd(int _1, int _1);
+	void _0024YaD(int _1, int _1);
 
-	void _0024pVd(int _1);
+	void _0024zaD(int _1);
 
-	bool _0024PVd(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1);
+	bool _0024ZaD(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1);
 
-	void _0024QVd(long _1, List<ItemInfo> _1, int _1);
+	void _0024AAD(long _1, List<ItemInfo> _1, int _1);
 
-	void _0024rVd(long _1, List<int> _1, int _1, SBSectHuanShouCrystalTermInfo _1);
+	void _0024bAD(long _1, List<int> _1, int _1, SBSectHuanShouCrystalTermInfo _1);
 
-	void _0024RVd(long _1, int _1, SBSectHuanShouCrystalTermInfo _1);
+	void _0024BAD(long _1, int _1, SBSectHuanShouCrystalTermInfo _1);
 
-	void _0024sVd(long _1, bool _1);
+	void _0024cAD(long _1, bool _1);
 
-	void _0024SVd(int _1, int _1, long _1);
+	void _0024CAD(int _1, int _1, long _1);
 
-	void _0024tVd(int _1, int _1);
+	void _0024dAD(int _1, int _1);
 
-	void _0024TVd(int _1, int _1);
+	void _0024DAD(int _1, int _1);
 
-	void _0024uVd(int _1, string _1);
+	void _0024eAD(int _1, string _1);
 
-	void _0024UVd(int _1);
+	void _0024EAD(int _1);
 
-	void _0024vVd(int _1, int _1);
+	void _0024fAD(int _1, int _1);
 
-	void _0024VVd(int _1, string _1);
+	void _0024FAD(int _1, string _1);
 
-	void _0024wVd(int _1, int _1);
+	void _0024gAD(int _1, int _1);
 
-	void _0024WVd(int _1);
+	void _0024GAD(int _1);
 
-	void _0024xVd(int _1);
+	void _0024hAD(int _1);
 
-	void _0024XVd(List<long> _1);
+	void _0024HAD(List<long> _1);
 
-	void _0024yVd(List<KeyValuePair<int, int>> _1);
+	void _0024iAD(List<KeyValuePair<int, int>> _1);
 
-	void _0024YVd(Dictionary<int, DateTime> _1);
+	void _0024IAD(Dictionary<int, DateTime> _1);
 
-	void _0024zVd(int _1);
+	void _0024jAD(int _1);
 
-	int _0024ZVd(int _1);
+	int _0024JAD(int _1);
 
-	bool _0024awd(int _1);
+	bool _0024kAD(int _1);
 
-	void _0024Awd(int _1);
+	void _0024KAD(int _1);
 
-	PlayerTeamBattleFormationInfo.HuanShouItem _0024bwd();
+	PlayerTeamBattleFormationInfo.HuanShouItem _0024lAD();
 
-	PlayerTeamBattleFormationInfo.HuanShouItem _0024Bwd(int _1);
+	PlayerTeamBattleFormationInfo.HuanShouItem _0024LAD(int _1);
 
-	int _0024cwd();
+	int _0024mAD();
 
-	List<SBSectHuanShouCrystalInstance> _0024Cwd();
+	List<SBSectHuanShouCrystalInstance> _0024MAD();
 }

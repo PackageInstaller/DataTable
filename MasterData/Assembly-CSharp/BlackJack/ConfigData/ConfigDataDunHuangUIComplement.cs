@@ -128,7 +128,7 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChapterNameStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 		}
 	}
 
-	public string ChapterName => ConfigDataUtils._0024kGb(ChapterNameStrKey);
+	public string ChapterName => ConfigDataUtils._0024MGb(ChapterNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDunHuangUIComplement()

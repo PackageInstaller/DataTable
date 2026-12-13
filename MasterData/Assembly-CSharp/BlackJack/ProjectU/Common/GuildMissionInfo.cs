@@ -7,32 +7,32 @@ namespace BlackJack.ProjectU.Common;
 public class GuildMissionInfo
 {
 	[CompilerGenerated]
-	private int _0024oHA;
+	private int _0024rHA;
 
 	[CompilerGenerated]
-	private DateTime _0024OHA;
+	private DateTime _0024RHA;
 
 	public List<int> CompleteCondProgress = new List<int>();
 
 	[CompilerGenerated]
-	private bool _0024pHA;
+	private bool _0024sHA;
 
 	public List<string> GetRewardMembers = new List<string>();
 
 	[CompilerGenerated]
-	private int _0024PHA;
+	private int _0024SHA;
 
 	public int MissionId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oHA;
+			return _0024rHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oHA = value;
+			_0024rHA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class GuildMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OHA;
+			return _0024RHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OHA = value;
+			_0024RHA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class GuildMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pHA;
+			return _0024sHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pHA = value;
+			_0024sHA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class GuildMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PHA;
+			return _0024SHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PHA = value;
+			_0024SHA = value;
 		}
 	}
 }

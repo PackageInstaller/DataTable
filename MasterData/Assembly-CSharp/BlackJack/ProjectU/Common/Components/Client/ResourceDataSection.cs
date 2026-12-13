@@ -10,10 +10,10 @@ public sealed class ResourceDataSection : ResourceDataSectionBase, IClientDataSe
 	{
 		ClearInitedData();
 		ResourceDataSectionNtf resourceDataSectionNtf = _1 as ResourceDataSectionNtf;
-		_0024jcb((ushort)resourceDataSectionNtf.Version, (ushort)resourceDataSectionNtf.Version);
+		_0024Kcb((ushort)resourceDataSectionNtf.Version, (ushort)resourceDataSectionNtf.Version);
 		foreach (ProMonthCard monthCard in resourceDataSectionNtf.MonthCards)
 		{
-			m_monthCards.Add(PBTransformer._0024udB(monthCard));
+			m_monthCards.Add(PBTransformer._0024HDB(monthCard));
 		}
 	}
 

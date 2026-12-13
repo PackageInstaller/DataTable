@@ -8,7 +8,7 @@ public class BattleRecordRelicExtraInfo : BattleRecordExtraInfo
 
 	public int m_relicId;
 
-	public override int _0024CCd()
+	public override int _0024Ehd()
 	{
 		return 5;
 	}

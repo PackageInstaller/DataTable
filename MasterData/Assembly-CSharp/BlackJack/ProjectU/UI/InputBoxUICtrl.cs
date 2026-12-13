@@ -33,7 +33,7 @@ public sealed class InputBoxUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SoulPlanNameLengthUpperLimit);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SoulPlanNameLengthUpperLimit);
 		m_inputName.characterLimit = UIUtility.GetInputFieldCharacterLimit(num);
 	}
 }

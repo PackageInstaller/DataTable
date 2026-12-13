@@ -110,7 +110,7 @@ public class RiftReviewEnterLevelUITask(string _1) : UITask(typeof(RiftReviewEnt
 	private void OnEnterSection(UIControllerBase _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024VWD(m_confSection.ID, out _2))
+		if (!GameStaticVar.gamePlayer._0024nce(m_confSection.ID, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 		}

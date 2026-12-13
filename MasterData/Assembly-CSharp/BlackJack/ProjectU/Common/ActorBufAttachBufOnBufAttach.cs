@@ -11,21 +11,21 @@ public class ActorBufAttachBufOnBufAttach : ActorBufTriggerable, IActorBufTrigge
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorBufTriggerHelper._0024yu(m_owner, _0024Uk(), 1, -1, BufSrcType.BuffApply, m_owner, null, m_triggerBuf);
+		ActorBufTriggerHelper._0024Xu(m_owner, _0024Uk(), 1, -1, BufSrcType.BuffApply, m_owner, null, m_triggerBuf);
 	}
 
-	public void _0024xFC(ActorBufBase _1)
+	public void _0024TkC(ActorBufBase _1)
 	{
 		if (_1._0024wK() == _0024uk())
 		{
 			m_triggerBuf = _1;
-			_0024WFC();
+			_0024tkC();
 		}
 	}
 
-	public int _0024XFC()
+	public int _0024ukC()
 	{
 		return 0;
 	}

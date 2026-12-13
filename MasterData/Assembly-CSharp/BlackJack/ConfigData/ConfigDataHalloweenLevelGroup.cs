@@ -97,7 +97,7 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Reward_InfoStrKey
@@ -112,7 +112,7 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 		}
 	}
 
-	public string Reward_Info => ConfigDataUtils._0024kGb(Reward_InfoStrKey);
+	public string Reward_Info => ConfigDataUtils._0024MGb(Reward_InfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHalloweenLevelGroup()

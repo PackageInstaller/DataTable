@@ -117,7 +117,7 @@ public class HuanShouPrayAddTimeUITask(string _1) : UITask(typeof(HuanShouPrayAd
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			List<BagItem> list = new List<BagItem>();
-			list.AddRange(GameStaticVar.gamePlayer._0024lOd<BagItem>(m_itemFunType));
+			list.AddRange(GameStaticVar.gamePlayer._0024ptd<BagItem>(m_itemFunType));
 			if (list.Count > 0)
 			{
 				m_itemInfo = list.get_Item(0).ItemConfig;
@@ -134,7 +134,7 @@ public class HuanShouPrayAddTimeUITask(string _1) : UITask(typeof(HuanShouPrayAd
 				}
 			}
 		}
-		m_itemCount = ((m_itemInfo != null) ? GameStaticVar.gamePlayer._0024MOd(m_itemInfo.ID, m_itemInfo.ItemType) : 0);
+		m_itemCount = ((m_itemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(m_itemInfo.ID, m_itemInfo.ItemType) : 0);
 	}
 
 	protected override void UpdateView()
@@ -162,7 +162,7 @@ public class HuanShouPrayAddTimeUITask(string _1) : UITask(typeof(HuanShouPrayAd
 	{
 		if (m_itemCount == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(GetItemNotEnoughTipStrTableId(m_itemFunType)));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(GetItemNotEnoughTipStrTableId(m_itemFunType)));
 			return;
 		}
 		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(m_itemInfo.ID, m_itemInfo.ItemType, 1);

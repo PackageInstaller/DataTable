@@ -7,9 +7,9 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorSouShenMonsterRefiner : BattleActorChar
 {
-	private ConfigDataSouShenMonsterRefinerInfo _0024PP;
+	private ConfigDataSouShenMonsterRefinerInfo _0024kP;
 
-	private int _0024qP;
+	private int _0024KP;
 
 	protected int m_cd;
 
@@ -20,76 +20,76 @@ public class BattleActorSouShenMonsterRefiner : BattleActorChar
 	{
 	}
 
-	public void _0024xhA(ConfigDataSouShenMonsterRefinerInfo _1)
+	public void _0024uhA(ConfigDataSouShenMonsterRefinerInfo _1)
 	{
-		if (_0024PP != null)
+		if (_0024kP != null)
 		{
-			DebugUtility._0024Pdb("SetMonsterRefinerInfoConfig, actor:{0} already has config set, old id:{1}, new id:{2}", _0024EbC(), _0024PP.ID, _1.ID);
+			DebugUtility._0024rdb("SetMonsterRefinerInfoConfig, actor:{0} already has config set, old id:{1}, new id:{2}", _0024AFC(), _0024kP.ID, _1.ID);
 		}
 		else
 		{
-			_0024PP = _1;
-			_0024XhA();
-			_0024YhA();
+			_0024kP = _1;
+			_0024UhA();
+			_0024VhA();
 		}
 	}
 
-	protected override IBattleActorCompBasicCtx _0024SaC()
+	protected override IBattleActorCompBasicCtx _0024oEC()
 	{
 		return new BattleActorCompBasicCtx(this, m_sourceType, BattleActorType.Player, m_actorId);
 	}
 
-	protected override IBattleActorCompCmdExec _0024leC()
+	protected override IBattleActorCompCmdExec _0024GIC()
 	{
 		return new BattleActorCompCmdExec4MonsterRefiner(this);
 	}
 
-	protected override IBattleActorCompTalent _0024VaC()
+	protected override IBattleActorCompTalent _0024rEC()
 	{
 		return new BattleActorCompTalent4MonsterRefiner(this);
 	}
 
-	protected override IBattleActorCompSkill _0024WaC()
+	protected override IBattleActorCompSkill _0024sEC()
 	{
 		return new BattleActorCompSkill4MonsterRefiner(this);
 	}
 
-	protected override IBattleActorCompAction _0024meC()
+	protected override IBattleActorCompAction _0024HIC()
 	{
 		return new BattleActorCompAction4SouShenMonsterRefiner(this);
 	}
 
-	protected override ICommonActorCompWeapon _0024ZaC()
+	protected override ICommonActorCompWeapon _0024vEC()
 	{
 		return new CommonActorCompWeaponFake(this);
 	}
 
-	protected override ICommonActorCompEquip _0024aAC()
+	protected override ICommonActorCompEquip _0024VEC()
 	{
 		return new CommonActorCompEquipFake(this);
 	}
 
-	protected override ICommonActorCompInnerPower _0024cAC()
+	protected override ICommonActorCompInnerPower _0024XEC()
 	{
 		return new CommonActorCompInnerPowerFake(this);
 	}
 
-	protected override ICommonActorCompFetterGroup _0024CAC()
+	protected override ICommonActorCompFetterGroup _0024yEC()
 	{
 		return new CommonActorCompFetterGroupFake(this);
 	}
 
-	protected override ICommonActorCompDivineWeapon _0024dAC()
+	protected override ICommonActorCompDivineWeapon _0024YEC()
 	{
 		return new CommonActorCompDivineWeaponFake(this);
 	}
 
-	protected override ICommonActorCompStargazing _0024bAC()
+	protected override ICommonActorCompStargazing _0024WEC()
 	{
 		return new CommonActorCompStargazingFake(this);
 	}
 
-	protected override ICommonActorCompBasic _0024AAC(bool _1 = false)
+	protected override ICommonActorCompBasic _0024wEC(bool _1 = false)
 	{
 		if (_1)
 		{
@@ -98,24 +98,24 @@ public class BattleActorSouShenMonsterRefiner : BattleActorChar
 		return new CommonActorCompBasic4SouShenMonsterRefiner(this, m_dc);
 	}
 
-	public override ActorSign _0024gbC()
+	public override ActorSign _0024cFC()
 	{
 		return ActorSign.ActorSign_None;
 	}
 
-	public override CareerType _0024ibC()
+	public override CareerType _0024eFC()
 	{
 		return CareerType.CareerType_Yulingshi;
 	}
 
-	public override long _0024lbC()
+	public override long _0024hFC()
 	{
 		return 0L;
 	}
 
-	public override bool _0024keC(BattleActorSourceType _1, IBattleActorCharacterDataContainer _1, IBattleActorEnv _1, Dictionary<PropertiesId, Fix64> _1 = null)
+	public override bool _0024FIC(BattleActorSourceType _1, IBattleActorCharacterDataContainer _1, IBattleActorEnv _1, Dictionary<PropertiesId, Fix64> _1 = null)
 	{
-		if (!base._0024keC(_1, _1, _1, _1))
+		if (!base._0024FIC(_1, _1, _1, _1))
 		{
 			return false;
 		}
@@ -123,62 +123,62 @@ public class BattleActorSouShenMonsterRefiner : BattleActorChar
 		return true;
 	}
 
-	public override void _0024maC()
+	public override void _0024HEC()
 	{
-		base._0024maC();
-		ControllerId controllerId = _0024KbC()._0024rHA();
-		m_actorEnv._0024AzC(controllerId);
+		base._0024HEC();
+		ControllerId controllerId = _0024GFC()._0024oHA();
+		m_actorEnv._0024CDd(controllerId);
 	}
 
-	protected override void _0024kaC()
+	protected override void _0024FEC()
 	{
-		base._0024kaC();
-		foreach (KeyValuePair<int, int> item in m_actorEnv._0024tZC())
+		base._0024FEC();
+		foreach (KeyValuePair<int, int> item in m_actorEnv._0024ved())
 		{
-			if (_0024EbC() == item.Key)
+			if (_0024AFC() == item.Key)
 			{
-				_0024eBC(item.Value);
+				_0024agC(item.Value);
 			}
 		}
 	}
 
-	protected override BattleActorCompCharCtx _0024KeC()
+	protected override BattleActorCompCharCtx _0024gIC()
 	{
 		return new BattleActorCompCharCtx4MonsterRefiner(this, m_confInfo);
 	}
 
-	public override bool _0024qeC()
+	public override bool _0024LIC()
 	{
 		return true;
 	}
 
-	public override bool _0024hFC(FightCmdType _1, out int _1)
+	public override bool _0024DkC(FightCmdType _1, out int _1)
 	{
 		_1 = 1110;
 		return false;
 	}
 
-	protected override ICommonActorCompStarCrystal _0024DAC()
+	protected override ICommonActorCompStarCrystal _0024zEC()
 	{
 		return new CommonActorCompStarCrystalFake(this);
 	}
 
-	public override bool _0024OaC()
+	public override bool _0024kEC()
 	{
 		return false;
 	}
 
-	private void _0024XhA()
+	private void _0024UhA()
 	{
-		_0024yhA(_0024PP.SpellEffects);
-		if (_0024PP.TalentId != null && _0024PP.TalentId.Count > 0)
+		_0024vhA(_0024kP.SpellEffects);
+		if (_0024kP.TalentId != null && _0024kP.TalentId.Count > 0)
 		{
-			ControllerId controllerId = _0024KbC()._0024rHA();
-			m_actorEnv._0024ZYC(controllerId, _0024PP.TalentId);
+			ControllerId controllerId = _0024GFC()._0024oHA();
+			m_actorEnv._0024BDd(controllerId, _0024kP.TalentId);
 		}
 	}
 
-	private void _0024yhA(IEnumerable<int> _1)
+	private void _0024vhA(IEnumerable<int> _1)
 	{
 		if (_1 == null)
 		{
@@ -191,44 +191,44 @@ public class BattleActorSouShenMonsterRefiner : BattleActorChar
 			{
 				if (configDataSouShenEffectInfo.EffectType == SouShenEffectType.SouShenEffectType_CastSkill)
 				{
-					m_compSkill4MonsterRefiner._0024UX(configDataSouShenEffectInfo.P1);
+					m_compSkill4MonsterRefiner._0024uX(configDataSouShenEffectInfo.P1);
 				}
 				else if (configDataSouShenEffectInfo.EffectType == SouShenEffectType.SouShenEffectType_Discover)
 				{
-					m_compSkill4MonsterRefiner._0024VX(item);
+					m_compSkill4MonsterRefiner._0024vX(item);
 				}
 			}
 		}
 	}
 
-	private void _0024YhA()
+	private void _0024VhA()
 	{
-		if (_0024PP.InherentBufIds != null && _0024PP.InherentBufIds.Count > 0)
+		if (_0024kP.InherentBufIds != null && _0024kP.InherentBufIds.Count > 0)
 		{
-			m_compTalent._0024TmC(_0024PP.InherentBufIds);
+			m_compTalent._0024qQC(_0024kP.InherentBufIds);
 		}
 	}
 
-	public bool _0024zhA(out int _1)
+	public bool _0024whA(out int _1)
 	{
-		if (_0024PP.SpellEffects == null || _0024PP.SpellEffects.Count == 0)
+		if (_0024kP.SpellEffects == null || _0024kP.SpellEffects.Count == 0)
 		{
 			_1 = 13871;
 			return false;
 		}
-		ControllerId controllerId = _0024KbC()._0024rHA();
-		int num = m_actorEnv._0024EzC(controllerId);
-		if (_0024BHA() > num)
+		ControllerId controllerId = _0024GFC()._0024oHA();
+		int num = m_actorEnv._0024GDd(controllerId);
+		if (_0024YhA() > num)
 		{
 			_1 = 13854;
 			return false;
 		}
-		if (_0024PP.SpellUseLimit > 0 && _0024qP >= _0024PP.SpellUseLimit)
+		if (_0024kP.SpellUseLimit > 0 && _0024KP >= _0024kP.SpellUseLimit)
 		{
 			_1 = 13872;
 			return false;
 		}
-		if (_0024cHA())
+		if (_0024zhA())
 		{
 			_1 = 1027;
 			return false;
@@ -237,14 +237,14 @@ public class BattleActorSouShenMonsterRefiner : BattleActorChar
 		return true;
 	}
 
-	public bool _0024ZhA(Grid2D _1, Grid2D _1, out int _1)
+	public bool _0024WhA(Grid2D _1, Grid2D _1, out int _1)
 	{
-		if (!_0024zhA(out _1))
+		if (!_0024whA(out _1))
 		{
 			return false;
 		}
-		ControllerId controllerId = _0024KbC()._0024rHA();
-		if (!m_actorEnv._0024UuC(controllerId, _1, _1, out _1))
+		ControllerId controllerId = _0024GFC()._0024oHA();
+		if (!m_actorEnv._0024WYC(controllerId, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -252,115 +252,115 @@ public class BattleActorSouShenMonsterRefiner : BattleActorChar
 		return true;
 	}
 
-	public IEnumerable<int> _0024aHA()
+	public IEnumerable<int> _0024xhA()
 	{
-		return _0024PP.SpellEffects;
+		return _0024kP.SpellEffects;
 	}
 
-	public int _0024AHA()
+	public int _0024XhA()
 	{
-		return _0024PP.ID;
+		return _0024kP.ID;
 	}
 
-	public ConfigDataSouShenMonsterRefinerInfo _0024bHA()
+	public ConfigDataSouShenMonsterRefinerInfo _0024yhA()
 	{
-		return _0024PP;
+		return _0024kP;
 	}
 
-	public int _0024BHA()
+	public int _0024YhA()
 	{
-		return _0024PP.MonsterRefinerSpellCost;
+		return _0024kP.MonsterRefinerSpellCost;
 	}
 
-	public bool _0024cHA()
+	public bool _0024zhA()
 	{
-		return _0024CHA() > 0;
+		return _0024ZhA() > 0;
 	}
 
-	public int _0024CHA()
+	public int _0024ZhA()
 	{
 		return m_cd;
 	}
 
-	public int _0024dHA()
+	public int _0024aHA()
 	{
-		return _0024qP;
+		return _0024KP;
 	}
 
-	public void _0024DHA(int _1 = 1)
+	public void _0024AHA(int _1 = 1)
 	{
 		m_cd -= _1;
 		m_cd = Math.Max(0, m_cd);
-		_0024gHA()?._0024CoC(_1);
+		_0024dHA()?._0024ZsC(_1);
 	}
 
-	public void _0024eHA()
+	public void _0024bHA()
 	{
-		ControllerId controllerId = _0024KbC()._0024rHA();
-		int num = _0024BHA();
+		ControllerId controllerId = _0024GFC()._0024oHA();
+		int num = _0024YhA();
 		if (num > 0)
 		{
-			m_actorEnv._0024fzC(controllerId, -num);
+			m_actorEnv._0024hDd(controllerId, -num);
 		}
-		_0024qP++;
-		_0024EHA();
+		_0024KP++;
+		_0024BHA();
 	}
 
-	private void _0024EHA()
+	private void _0024BHA()
 	{
-		if (_0024PP.SpellCoolDown > 0)
+		if (_0024kP.SpellCoolDown > 0)
 		{
-			m_cd = _0024PP.SpellCoolDown;
+			m_cd = _0024kP.SpellCoolDown;
 		}
 	}
 
-	public void _0024fHA()
+	public void _0024cHA()
 	{
 		LogicEventDefault logicEventDefault = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Battle, LogicEventIDDefine.LogicEventIDDefine_PreActionExec);
-		m_compEventPipe._0024wbC(logicEventDefault);
+		m_compEventPipe._0024sFC(logicEventDefault);
 	}
 
-	public void _0024FHA()
+	public void _0024CHA()
 	{
-		_0024OBC().ActionInitiator = this;
-		m_compAction._0024FMC();
+		_0024kgC().ActionInitiator = this;
+		m_compAction._0024crC();
 		LogicEvent logicEvent = new LogicEventActionExec(_1: true);
-		m_compEventPipe._0024wbC(logicEvent);
-		_0024DHA();
+		m_compEventPipe._0024sFC(logicEvent);
+		_0024AHA();
 		logicEvent = new LogicEventPostActionExec(_1: true);
-		m_compEventPipe._0024wbC(logicEvent);
-		m_compPropertiesCalc._0024KKC(1);
+		m_compEventPipe._0024sFC(logicEvent);
+		m_compPropertiesCalc._0024hpC(1);
 		logicEvent = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_ActorActionEnd);
-		m_compEventPipe._0024wbC(logicEvent);
-		m_compBufContainer._0024RBC();
-		foreach (ActorBufBase item in m_compBufContainer._0024uBC())
+		m_compEventPipe._0024sFC(logicEvent);
+		m_compBufContainer._0024ngC();
+		foreach (ActorBufBase item in m_compBufContainer._0024PgC())
 		{
-			this._0024Jab(this, item);
+			this._0024lab(this, item);
 		}
 	}
 
-	public ActorSkillBase _0024gHA()
+	public ActorSkillBase _0024dHA()
 	{
-		return m_compSkill4MonsterRefiner._0024vX();
+		return m_compSkill4MonsterRefiner._0024UX();
 	}
 
-	public bool _0024GHA()
+	public bool _0024DHA()
+	{
+		return m_compSkill4MonsterRefiner._0024VX();
+	}
+
+	public int _0024eHA()
 	{
 		return m_compSkill4MonsterRefiner._0024wX();
 	}
 
-	public int _0024hHA()
+	public List<int> _0024EHA()
 	{
-		return m_compSkill4MonsterRefiner._0024WX();
+		return m_compSkill4MonsterRefiner._0024xX();
 	}
 
-	public List<int> _0024HHA()
+	public void _0024fHA()
 	{
-		return m_compSkill4MonsterRefiner._0024XX();
-	}
-
-	public void _0024iHA()
-	{
-		m_compSkill4MonsterRefiner._0024xX();
+		m_compSkill4MonsterRefiner._0024WX();
 	}
 }

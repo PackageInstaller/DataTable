@@ -9,7 +9,7 @@ public sealed class BattlePassDataSection : BattlePassDataSectionBase, IClientDa
 	{
 		ClearInitedData();
 		BattlePassDataSectionNtf battlePassDataSectionNtf = _1 as BattlePassDataSectionNtf;
-		_0024jcb((ushort)battlePassDataSectionNtf.Version, (ushort)battlePassDataSectionNtf.Version);
+		_0024Kcb((ushort)battlePassDataSectionNtf.Version, (ushort)battlePassDataSectionNtf.Version);
 		m_currBattlePassId = battlePassDataSectionNtf.CurrBattlePassId;
 		m_battlePassLevel = battlePassDataSectionNtf.BattlePassLevel;
 		m_battlePassExp = battlePassDataSectionNtf.BattlePassExp;

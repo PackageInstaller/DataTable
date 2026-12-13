@@ -40,10 +40,10 @@ public class BattleResultSouShen : BattleResultLocal
 		{
 			m_battleParam = new SouShenBattleParam();
 		}
-		m_battleParam.m_battleFrom = GameStaticVar.gamePlayer._0024Gfd(1);
-		m_battleParam.m_param1 = GameStaticVar.gamePlayer._0024Gfd(2);
-		m_battleParam.m_param2 = GameStaticVar.gamePlayer._0024Gfd(3);
-		m_battleParam.m_monsterRefinerId = GameStaticVar.gamePlayer._0024Gfd(4);
+		m_battleParam.m_battleFrom = GameStaticVar.gamePlayer._0024IJd(1);
+		m_battleParam.m_param1 = GameStaticVar.gamePlayer._0024IJd(2);
+		m_battleParam.m_param2 = GameStaticVar.gamePlayer._0024IJd(3);
+		m_battleParam.m_monsterRefinerId = GameStaticVar.gamePlayer._0024IJd(4);
 		m_battleParam.m_isReviewBattle = BattleStaticVar.IsReviewBattle;
 	}
 
@@ -67,7 +67,7 @@ public class BattleResultSouShen : BattleResultLocal
 		{
 			return true;
 		}
-		return GameStaticVar.gamePlayer._0024OzD(m_param1);
+		return GameStaticVar.gamePlayer._0024MEe(m_param1);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -84,7 +84,7 @@ public class BattleResultSouShen : BattleResultLocal
 		if (m_isReviewBattle)
 		{
 			Random random = new Random();
-			GameStaticVar.gamePlayer._0024Ifd(random.Next());
+			GameStaticVar.gamePlayer._0024KJd(random.Next());
 			return false;
 		}
 		if (IsFromHall)

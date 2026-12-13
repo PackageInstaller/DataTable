@@ -88,7 +88,7 @@ public class HotSpringMainUIController : UIControllerBase
 		{
 			return;
 		}
-		if (!gamePlayer._0024etd())
+		if (!gamePlayer._0024IXd())
 		{
 			HotSpringGetBroadcastInfoNetwork hotSpringGetBroadcastInfoNetwork = new HotSpringGetBroadcastInfoNetwork();
 			hotSpringGetBroadcastInfoNetwork.Start();
@@ -114,18 +114,18 @@ public class HotSpringMainUIController : UIControllerBase
 	private void ShowBroadcastScore()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (!gamePlayer._0024etd())
+		if (!gamePlayer._0024IXd())
 		{
 			m_scoreTipUICtrl.SetToUIStateExtra("Close", true, false);
 			return;
 		}
-		HotSpringBroadcastInfo hotSpringBroadcastInfo = gamePlayer._0024Etd();
+		HotSpringBroadcastInfo hotSpringBroadcastInfo = gamePlayer._0024jXd();
 		int score = hotSpringBroadcastInfo.Score;
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024BxD();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
 		if (configDataHotSpringGameInfo != null && score >= configDataHotSpringGameInfo.ShowMinScore && score <= configDataHotSpringGameInfo.ShowMaxScore)
 		{
 			m_playerNameText.text = hotSpringBroadcastInfo.Name;
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HotSpringBroadcastTipFormat);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HotSpringBroadcastTipFormat);
 			m_playerScoreText.text = string.Format(format, m_level4Text.text, score.ToString());
 			m_scoreTipUICtrl.SetToUIStateExtra("Show");
 		}
@@ -137,7 +137,7 @@ public class HotSpringMainUIController : UIControllerBase
 		List<ConfigDataHotSpringLevelInfo> list = ConfigDataLoader.Instance.GetAllConfigDataHotSpringLevelInfo().Values.ToList();
 		for (int i = 0; i < list.Count; i++)
 		{
-			array[i].text = ConfigDataUtils._0024kGb(list.get_Item(i).NameStrKey);
+			array[i].text = ConfigDataUtils._0024MGb(list.get_Item(i).NameStrKey);
 		}
 	}
 }

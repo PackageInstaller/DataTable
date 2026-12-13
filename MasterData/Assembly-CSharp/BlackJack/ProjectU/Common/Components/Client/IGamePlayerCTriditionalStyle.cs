@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCTriditionalStyle : IGamePlayerCTriditionalStyleBase
 {
-	void _0024bPd(int _1, int _1, int _1);
+	void _0024fud(int _1, int _1, int _1);
 
-	void _0024BPd(int _1, int _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1);
+	void _0024Fud(int _1, int _1, List<BagItem> _1, BattleRecord _1, BattleResultStatInfo _1);
 }

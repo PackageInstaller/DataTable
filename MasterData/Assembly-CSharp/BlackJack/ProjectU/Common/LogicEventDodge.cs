@@ -25,6 +25,6 @@ public class LogicEventDodge : LogicEvent
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_Dodge;
-		DamageInfo = _1._0024iyA();
+		DamageInfo = _1._0024JyA();
 	}
 }

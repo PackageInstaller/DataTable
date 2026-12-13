@@ -9,30 +9,30 @@ public class SouShenBufActiveCondSelfLastTurnBeDamaged : SouShenBufActiveCondBas
 	{
 	}
 
-	public override bool _0024RQC(SouShenBufBase _1)
+	public override bool _0024uvC(SouShenBufBase _1)
 	{
-		if (!(_1._0024HJA() is BattleSouShenCard battleSouShenCard) || battleSouShenCard._0024SLA() == null)
+		if (!(_1._0024mJA() is BattleSouShenCard battleSouShenCard) || battleSouShenCard._0024xLA() == null)
 		{
 			return false;
 		}
-		if (!(_1._0024iJA() is BattlePlayerCardGroup battlePlayerCardGroup))
+		if (!(_1._0024MJA() is BattlePlayerCardGroup battlePlayerCardGroup))
 		{
 			return false;
 		}
-		IBattlePlayerCardGroupEnv battlePlayerCardGroupEnv = battlePlayerCardGroup._0024ZKA();
+		IBattlePlayerCardGroupEnv battlePlayerCardGroupEnv = battlePlayerCardGroup._0024elA();
 		if (battlePlayerCardGroupEnv == null)
 		{
 			return false;
 		}
-		SouShenCardStat souShenCardStat = battlePlayerCardGroupEnv._0024KRC(battleSouShenCard._0024NLA());
-		if (souShenCardStat == null || souShenCardStat.PlayedTurn == battlePlayerCardGroupEnv._0024cRC())
+		SouShenCardStat souShenCardStat = battlePlayerCardGroupEnv._0024nwC(battleSouShenCard._0024sLA());
+		if (souShenCardStat == null || souShenCardStat.PlayedTurn == battlePlayerCardGroupEnv._0024EwC())
 		{
 			return false;
 		}
 		int num = 0;
 		foreach (SouShenCardDamageInfo beHitDamageInfo in souShenCardStat.BeHitDamageInfoList)
 		{
-			if (beHitDamageInfo.Turn == battlePlayerCardGroupEnv._0024cRC() - 1)
+			if (beHitDamageInfo.Turn == battlePlayerCardGroupEnv._0024EwC() - 1)
 			{
 				num += beHitDamageInfo.Damage;
 			}

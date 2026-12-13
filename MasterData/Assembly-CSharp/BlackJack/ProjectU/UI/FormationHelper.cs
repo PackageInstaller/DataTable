@@ -21,7 +21,7 @@ public class FormationHelper
 		{
 			return false;
 		}
-		if (BattleHelper._0024NUb())
+		if (BattleHelper._0024sUb())
 		{
 			return false;
 		}
@@ -29,7 +29,7 @@ public class FormationHelper
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_FriendAssistance, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_FriendAssistance, out var _))
 		{
 			if (_1)
 			{
@@ -38,21 +38,21 @@ public class FormationHelper
 			return false;
 		}
 		int _3;
-		return GameStaticVar.gamePlayer._0024Mfd(out _3);
+		return GameStaticVar.gamePlayer._0024OJd(out _3);
 	}
 
 	public static CharInstanceInfo GetCharInstanceInfo(StaticActor _1)
 	{
-		return _1?._0024oGD();
+		return _1?._0024MLD();
 	}
 
 	public static int GetBattleAssistId(StaticActor _1)
 	{
-		if (!_1._0024aFC())
+		if (!_1._0024WJC())
 		{
 			return 0;
 		}
-		return _1._0024ZfC().get_Item(0);
+		return _1._0024wJC().get_Item(0);
 	}
 
 	public static bool CheckIsGray(ref List<int> _1, ConfigDataBattleAssistActiveCondInfo _1, out int _1, bool _1 = true)
@@ -104,7 +104,7 @@ public class FormationHelper
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_EyeCharacter:
 			_1.ForEach((int num) =>
 			{
-				if (BattleAssistHelper._0024xDb(num))
+				if (BattleAssistHelper._0024YDb(num))
 				{
 					checkoutId = num;
 				}
@@ -204,8 +204,8 @@ public class FormationHelper
 			break;
 		case FormationActorSortType.ActorSource:
 		{
-			int num3 = (int)_1.m_staticActor._0024PGD();
-			int value4 = (int)_1.m_staticActor._0024PGD();
+			int num3 = (int)_1.m_staticActor._0024oLD();
+			int value4 = (int)_1.m_staticActor._0024oLD();
 			value = -num3.CompareTo(value4);
 			break;
 		}
@@ -233,8 +233,8 @@ public class FormationHelper
 		case FormationActorSortType.IsGDLeader:
 			if (BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
 			{
-				bool flag11 = GameStaticVar.gamePlayer._0024ysd(_1.CharacterId);
-				bool flag12 = GameStaticVar.gamePlayer._0024ysd(_1.CharacterId);
+				bool flag11 = GameStaticVar.gamePlayer._0024cxd(_1.CharacterId);
+				bool flag12 = GameStaticVar.gamePlayer._0024cxd(_1.CharacterId);
 				if (flag11 != flag12)
 				{
 					value = flag12.CompareTo(flag11);
@@ -243,14 +243,14 @@ public class FormationHelper
 			break;
 		case FormationActorSortType.ActorRarity:
 		{
-			int value2 = (int)_1.m_staticActor._0024IbC();
-			value = ((int)_1.m_staticActor._0024IbC()).CompareTo(value2);
+			int value2 = (int)_1.m_staticActor._0024EFC();
+			value = ((int)_1.m_staticActor._0024EFC()).CompareTo(value2);
 			break;
 		}
 		case FormationActorSortType.ActorRelic:
 		{
-			bool value5 = BattleHelper._0024qUb(_1.CharacterId);
-			value = BattleHelper._0024qUb(_1.CharacterId).CompareTo(value5);
+			bool value5 = BattleHelper._0024UUb(_1.CharacterId);
+			value = BattleHelper._0024UUb(_1.CharacterId).CompareTo(value5);
 			break;
 		}
 		case FormationActorSortType.ActorSortOrder:
@@ -264,7 +264,7 @@ public class FormationHelper
 		}
 		case FormationActorSortType.IsSpActor:
 		{
-			int num = GameStaticVar.gamePlayer._0024fgD();
+			int num = GameStaticVar.gamePlayer._0024DlD();
 			bool flag7 = GDTribulationMainUtil.IsSPCharacter(num, _1.m_staticActor);
 			bool flag8 = GDTribulationMainUtil.IsSPCharacter(num, _1.m_staticActor);
 			if (flag7 != flag8)
@@ -279,14 +279,14 @@ public class FormationHelper
 
 	public static int CalSortResultByReinforce(FormationStaticActor _1, FormationStaticActor _1)
 	{
-		bool flag = _1.m_staticActor._0024ICC().Any();
-		bool flag2 = _1.m_staticActor._0024ICC().Any();
+		bool flag = _1.m_staticActor._0024ehC().Any();
+		bool flag2 = _1.m_staticActor._0024ehC().Any();
 		if (flag != flag2)
 		{
 			return flag2.CompareTo(flag);
 		}
-		bool flag3 = _1.m_staticActor._0024hCC();
-		bool flag4 = _1.m_staticActor._0024hCC();
+		bool flag3 = _1.m_staticActor._0024ChC();
+		bool flag4 = _1.m_staticActor._0024ChC();
 		if (flag3 != flag4)
 		{
 			return flag4.CompareTo(flag3);
@@ -296,7 +296,7 @@ public class FormationHelper
 
 	public static bool IsOnlineTeamLeader(ControllerId _1)
 	{
-		if (BattleHelper._0024iUb() && (_1 == ControllerId.ControllerId_AttackPlayer0 || _1 == ControllerId.ControllerId_DefendPlayer0))
+		if (BattleHelper._0024MUb() && (_1 == ControllerId.ControllerId_AttackPlayer0 || _1 == ControllerId.ControllerId_DefendPlayer0))
 		{
 			return true;
 		}

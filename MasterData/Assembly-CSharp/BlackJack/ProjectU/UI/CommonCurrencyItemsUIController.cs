@@ -118,10 +118,10 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024iJd(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
 			m_playerContext.EventOnPlayerInfoInitEnd += UpdatePlayerResource;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, UpdatePlayerResource);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, UpdatePlayerResource);
 	}
 
 	protected override void OnDestroy()
@@ -136,10 +136,10 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024IJd(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
 			m_playerContext.EventOnPlayerInfoInitEnd -= UpdatePlayerResource;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, UpdatePlayerResource);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, UpdatePlayerResource);
 	}
 
 	private void UpdatePlayerResource()

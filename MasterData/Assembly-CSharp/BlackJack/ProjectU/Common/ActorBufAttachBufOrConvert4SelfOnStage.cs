@@ -21,32 +21,32 @@ public class ActorBufAttachBufOrConvert4SelfOnStage : ActorBufAttachBufOrConvert
 	{
 	}
 
-	protected override int _0024PFC()
+	protected override int _0024mkC()
 	{
 		return 0;
 	}
 
-	protected override int _0024qFC()
+	protected override int _0024MkC()
 	{
 		return 0;
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024YFC()
+	protected override int _0024vkC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024zFC()
+	protected override int _0024VkC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

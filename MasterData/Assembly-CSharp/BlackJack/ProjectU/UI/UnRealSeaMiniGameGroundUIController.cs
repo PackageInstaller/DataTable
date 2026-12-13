@@ -362,22 +362,22 @@ public class UnRealSeaMiniGameGroundUIController : UIControllerBase
 		switch (_1)
 		{
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_A:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShilipoBuffA);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffA);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_B:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShilipoBuffB);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffB);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_C:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShilipoBuffC);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffC);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_D:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShilipoBuffD);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffD);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_E:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShilipoBuffE);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffE);
 			break;
 		case XianJianKilledEffectType.XianJianKilledEffectType_Buff_F:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShilipoBuffF);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShilipoBuffF);
 			break;
 		}
 		if (text != null)

@@ -70,7 +70,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 
 	public static TaiWuXiShuaiMainUITask StartUITask(int _1, UIIntent _1, Action<bool> _1 = null, Action _1 = null, int _1 = 0)
 	{
-		if (!GameStaticVar.gamePlayer._0024TzD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024REe(_1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return null;
@@ -90,7 +90,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024TzD(_1, out var _))
+		if (!GameStaticVar.gamePlayer._0024REe(_1, out var _))
 		{
 			return false;
 		}
@@ -111,7 +111,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024BZD(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024ZEe(_1);
 		if (configDataTaiWuXiShuaiEntryInfo != null)
 		{
 			return HaveRedMark(configDataTaiWuXiShuaiEntryInfo.ID);
@@ -137,7 +137,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 		foreach (int mapId in configDataTaiWuXiShuaiEntryInfo.MapIdList)
 		{
-			if (!GameStaticVar.gamePlayer._0024uzD(_1, mapId, out var _2))
+			if (!GameStaticVar.gamePlayer._0024sEe(_1, mapId, out var _2))
 			{
 				continue;
 			}
@@ -149,7 +149,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 			foreach (int otherNodeId in configDataTaiWuXiShuaiMapInfo.OtherNodeIds)
 			{
 				ConfigDataTaiWuXiShuaiNodeInfo configDataTaiWuXiShuaiNodeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiNodeInfo(otherNodeId);
-				if (configDataTaiWuXiShuaiNodeInfo != null && configDataTaiWuXiShuaiNodeInfo.NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure && GameStaticVar.gamePlayer._0024bZD(_1, mapId, otherNodeId, out _2))
+				if (configDataTaiWuXiShuaiNodeInfo != null && configDataTaiWuXiShuaiNodeInfo.NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure && GameStaticVar.gamePlayer._0024zEe(_1, mapId, otherNodeId, out _2))
 				{
 					return true;
 				}
@@ -443,7 +443,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024aZD(m_entryId, m_currentMapId, m_selectedMasterNodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024yEe(m_entryId, m_currentMapId, m_selectedMasterNodeId, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -492,7 +492,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 
 	private void OnCatchNodeClick(TaiWuXiShuaiMainNodeViewData _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024UzD(m_entryId, m_currentMapId, _1.NodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024SEe(m_entryId, m_currentMapId, _1.NodeId, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -508,7 +508,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 
 	private void OnMasterNodeClick(TaiWuXiShuaiMainNodeViewData _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024aZD(m_entryId, m_currentMapId, _1.NodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024yEe(m_entryId, m_currentMapId, _1.NodeId, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -536,7 +536,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 	{
 		if (_1 > 0 && GameStaticVar.gamePlayer != null)
 		{
-			return GameStaticVar.gamePlayer._0024SUd(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, _1);
+			return GameStaticVar.gamePlayer._0024CZd(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, _1);
 		}
 		return false;
 	}
@@ -545,7 +545,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 	{
 		if (_1 > 0 && GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024sUd(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, _1);
+			GameStaticVar.gamePlayer._0024cZd(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, _1);
 		}
 	}
 
@@ -562,7 +562,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 
 	private void OnTreasureNodeClick(TaiWuXiShuaiMainNodeViewData _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024bZD(m_entryId, m_currentMapId, _1.NodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024zEe(m_entryId, m_currentMapId, _1.NodeId, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -617,7 +617,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024uzD(m_entryId, visibleMapIdByIndex, out var _2))
+		if (!GameStaticVar.gamePlayer._0024sEe(m_entryId, visibleMapIdByIndex, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -645,13 +645,13 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			if (m_currentMapId > 0 && GameStaticVar.gamePlayer._0024uzD(m_entryId, m_currentMapId, out var ))
+			if (m_currentMapId > 0 && GameStaticVar.gamePlayer._0024sEe(m_entryId, m_currentMapId, out var ))
 			{
 				return;
 			}
 			foreach (int mapId in entryConfig.MapIdList)
 			{
-				if (GameStaticVar.gamePlayer._0024uzD(m_entryId, mapId, out ))
+				if (GameStaticVar.gamePlayer._0024sEe(m_entryId, mapId, out ))
 				{
 					m_currentMapId = mapId;
 					return;
@@ -682,7 +682,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024uzD(m_entryId, m_mapViewRecordMapId, out var _))
+		if (!GameStaticVar.gamePlayer._0024sEe(m_entryId, m_mapViewRecordMapId, out var _))
 		{
 			ClearMapViewRecord();
 			return false;
@@ -698,7 +698,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024uzD(m_entryId, xiShuaiMapIdByLinkageMapClientId, out var _))
+		if (!GameStaticVar.gamePlayer._0024sEe(m_entryId, xiShuaiMapIdByLinkageMapClientId, out var _))
 		{
 			return false;
 		}

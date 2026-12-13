@@ -79,7 +79,7 @@ public class MonthCardBuyCtrl : UIControllerBase
 			currencyType = (CurrencyType)_1.ItemCfg.Reward.get_Item(0).ItemId;
 			num = _1.ItemCfg.Reward.get_Item(0).Count;
 		}
-		m_txtItemDes.text = ConfigDataUtils._0024kGb(configDataMonthCardInfo.DescStrKey);
+		m_txtItemDes.text = ConfigDataUtils._0024MGb(configDataMonthCardInfo.DescStrKey);
 		if (num > 0)
 		{
 			m_goGetDiamondGroup.SetActiveSafely(_1: true);
@@ -88,7 +88,7 @@ public class MonthCardBuyCtrl : UIControllerBase
 				ItemInfo itemInfo = _1.ItemCfg.Reward.get_Item(0);
 				m_txtExtraGet.text = itemInfo.Count.ToString();
 			}
-			string text = BagItemHelper._0024lKB(ItemType.ItemType_Currency, (int)currencyType);
+			string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)currencyType);
 			if (!string.IsNullOrEmpty(text))
 			{
 				m_imgExtraGet.sprite = AssetUtility.GetSprite(text);
@@ -124,7 +124,7 @@ public class MonthCardBuyCtrl : UIControllerBase
 		{
 			if (_1.ExpiredTime >= projectUPlayerContext.GetCurrServerTime())
 			{
-				if (projectUPlayerContext.GamePlayer._0024UTD(_1.ItemCfg.ID) >= _1.ItemCfg.Count)
+				if (projectUPlayerContext.GamePlayer._0024mzD(_1.ItemCfg.ID) >= _1.ItemCfg.Count)
 				{
 					m_btnBuy.SetActiveSafely(_1: false);
 					m_btnContinue.SetActiveSafely(_1: false);

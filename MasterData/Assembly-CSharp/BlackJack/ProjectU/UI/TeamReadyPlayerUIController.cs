@@ -129,8 +129,8 @@ public class TeamReadyPlayerUIController : UIControllerBase, IDragHandler, IEven
 		{
 			m_blessingGroup.SetActiveSafely(_1: true);
 			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.secretBuffId);
-			m_blessingTipsTitle.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
-			m_blessingTipsDesc.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey);
+			m_blessingTipsTitle.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+			m_blessingTipsDesc.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
 		}
 		else
 		{

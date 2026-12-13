@@ -15,9 +15,9 @@ public class ActorBufActiveCondInGarrisonAttackRange : ActorBufActiveCondWithAct
 		m_bufFindType = _1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -26,7 +26,7 @@ public class ActorBufActiveCondInGarrisonAttackRange : ActorBufActiveCondWithAct
 		{
 			return false;
 		}
-		BattleGrid battleGrid = activeSkill._0024aEA();
+		BattleGrid battleGrid = activeSkill._0024yeA();
 		if (battleGrid == null)
 		{
 			return false;
@@ -37,19 +37,19 @@ public class ActorBufActiveCondInGarrisonAttackRange : ActorBufActiveCondWithAct
 			return false;
 		}
 		m_checkGrids.Clear();
-		foreach (BattleActorBase item in activeSkill._0024ZeA())
+		foreach (BattleActorBase item in activeSkill._0024XeA())
 		{
-			if (!(item is BattleActorChar battleActorChar2) || battleActorChar2._0024QbC() || battleActorChar2._0024sEC())
+			if (!(item is BattleActorChar battleActorChar2) || battleActorChar2._0024MFC() || battleActorChar2._0024ojC())
 			{
 				continue;
 			}
-			BattleGrid battleGrid2 = item._0024WbC();
+			BattleGrid battleGrid2 = item._0024SFC();
 			if (battleGrid2 != null)
 			{
 				m_checkGrids.Add(battleGrid2);
 				if (battleActorChar2._0024LI())
 				{
-					m_checkGrids.AddRange(battleGrid2._0024lH());
+					m_checkGrids.AddRange(battleGrid2._0024LH());
 				}
 			}
 		}
@@ -57,7 +57,7 @@ public class ActorBufActiveCondInGarrisonAttackRange : ActorBufActiveCondWithAct
 		{
 			m_checkGrids.Add(battleGrid);
 		}
-		foreach (ActorBufDamageByFixedLocationAfterOtherCastSkill item2 in battleActorChar._0024WBC<ActorBufDamageByFixedLocationAfterOtherCastSkill>(BufFuncType.BufFuncType_DamageByFixedLocationAfterOtherCastSkill))
+		foreach (ActorBufDamageByFixedLocationAfterOtherCastSkill item2 in battleActorChar._0024sgC<ActorBufDamageByFixedLocationAfterOtherCastSkill>(BufFuncType.BufFuncType_DamageByFixedLocationAfterOtherCastSkill))
 		{
 			if (item2._0024WM(m_checkGrids))
 			{

@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompFaBaoChallenge : GamePlayerCompFaBaoChallengeBase, IGamePlayerCompFaBaoChallenge, IGamePlayerCompFaBaoChallengeBase, IGamePlayerComp, IGamePlayerFaBaoChallengeBase, IGamePlayerFaBaoChallenge
 {
-	private IFaBaoChallengeDataContainer _0024aBb;
+	private IFaBaoChallengeDataContainer _0024Vdb;
 
 	public GamePlayerCompFaBaoChallenge(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -18,23 +18,23 @@ public sealed class GamePlayerCompFaBaoChallenge : GamePlayerCompFaBaoChallengeB
 		{
 			return false;
 		}
-		_0024aBb = _0024kPB()._0024Imd() as IFaBaoChallengeDataContainer;
+		_0024Vdb = _0024fQB()._0024LQd() as IFaBaoChallengeDataContainer;
 		return true;
 	}
 
-	public bool _0024ERd(int _1, int _1)
+	public bool _0024Iwd(int _1, int _1)
 	{
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024WRB(_1, _1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(_1, _1);
 		if (configDataFaBaoChallengeLevelInfo == null)
 		{
 			return false;
 		}
-		int num = _0024aBb._0024aRe(_1);
+		int num = _0024Vdb._0024uXe(_1);
 		if (_1 > num + 1)
 		{
 			return false;
 		}
-		if (!_0024zRB(configDataFaBaoChallengeLevelInfo))
+		if (!_0024uSB(configDataFaBaoChallengeLevelInfo))
 		{
 			return false;
 		}

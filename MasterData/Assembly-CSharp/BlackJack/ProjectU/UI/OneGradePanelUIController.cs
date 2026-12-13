@@ -137,9 +137,9 @@ public sealed class OneGradePanelUIController : UIControllerBase
 	[AutoBind("./Detail/UpGroup/TitleGroup/LevelText2", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_titleEquipText;
 
-	private WeaponInfo WeaponInfo => m_actor._0024fid();
+	private WeaponInfo WeaponInfo => m_actor._0024HMd();
 
-	private ConfigDataWeaponGradeInfo GradeInfo => m_actor._0024WDC();
+	private ConfigDataWeaponGradeInfo GradeInfo => m_actor._0024siC();
 
 	public event Action<ItemType, int, int> OnItemPath;
 
@@ -153,10 +153,10 @@ public sealed class OneGradePanelUIController : UIControllerBase
 
 	public void UpdateView(int _1, OneGradePanelUITask.CharOneGradePanelType _1, CharacterEquipType _1)
 	{
-		m_actor = GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor;
+		m_actor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
 		m_panelType = _1;
 		m_characterEquipType = _1;
-		m_equipInfo = m_actor._0024bhd(_1);
+		m_equipInfo = m_actor._0024DLd(_1);
 		UpdateLevel();
 		ShowInternal();
 	}
@@ -165,7 +165,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 	{
 		if (m_panelType == OneGradePanelUITask.CharOneGradePanelType.Weapon)
 		{
-			m_maxLevel = m_actor._0024zfC();
+			m_maxLevel = m_actor._0024VJC();
 			m_curLevel = ((m_curLevel == 0) ? GetWeaponMaxLevel() : m_curLevel);
 			m_curLevel = ((m_curLevel < ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv) ? m_curLevel : ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv);
 			m_minLevel = WeaponInfo.EnhanceLevel;
@@ -195,9 +195,9 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		m_costGroup0.SetActiveSafely(_1: false);
 		m_minusButton.onClick.AddListener(OnMinusClick);
 		m_addButton.onClick.AddListener(OnAddClick);
-		m_propertiesCalculater._0024mw(m_enhanceProvider);
-		m_propertiesCalculater._0024mw(m_gradeProvider);
-		m_enhanceProvider._0024Ibb(1);
+		m_propertiesCalculater._0024Lw(m_enhanceProvider);
+		m_propertiesCalculater._0024Lw(m_gradeProvider);
+		m_enhanceProvider._0024kbb(1);
 		m_right.onClick.AddListener(OnRightCb);
 		m_left.onClick.AddListener(OnLeftCb);
 		m_slider.onValueChanged.AddListener(OnProgressCb);
@@ -241,16 +241,16 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		m_titleEquipText.SetActiveSafely(m_panelType != OneGradePanelUITask.CharOneGradePanelType.Weapon);
 		if (m_panelType == OneGradePanelUITask.CharOneGradePanelType.Weapon)
 		{
-			m_weaponNameText.text = ConfigDataUtils._0024kGb(GradeInfo.NameStrKey);
+			m_weaponNameText.text = ConfigDataUtils._0024MGb(GradeInfo.NameStrKey);
 			m_weaponDummy.sprite = AssetUtility.GetSprite(GradeInfo.Image);
-			m_middleDi.SetActiveSafely(ConfigDataUtils._0024kGb(GradeInfo.NameStrKey).Length <= 3);
-			m_longDi.SetActiveSafely(ConfigDataUtils._0024kGb(GradeInfo.NameStrKey).Length > 3);
+			m_middleDi.SetActiveSafely(ConfigDataUtils._0024MGb(GradeInfo.NameStrKey).Length <= 3);
+			m_longDi.SetActiveSafely(ConfigDataUtils._0024MGb(GradeInfo.NameStrKey).Length > 3);
 			return;
 		}
 		ConfigDataCharacterEquipRarityInfo confEquipRarityInfo = CharacterUtil.GetConfEquipRarityInfo(m_equipInfo);
-		m_jingHuanameText.text = ConfigDataUtils._0024kGb(confEquipRarityInfo.NameStrKey);
+		m_jingHuanameText.text = ConfigDataUtils._0024MGb(confEquipRarityInfo.NameStrKey);
 		int curSectionByRaraty = CharacterUtil.GetCurSectionByRaraty(m_equipInfo);
-		m_equipInfo._0024ogb(out var );
+		m_equipInfo._0024Qgb(out var );
 		m_equipIemCtrl.ShowInfo(confEquipRarityInfo, , curSectionByRaraty);
 		m_equipIemCtrl.ShowStarGroup(_1: false);
 		m_equipIemCtrl.transform.SetAsFirstSibling();
@@ -281,7 +281,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		bool flag = m_curLevel > m_minLevel;
 		m_confirmButton.GetComponent<CommonUIStateController>();
 		m_confirmButton.SetActiveSafely(flag);
-		bool flag2 = GameStaticVar.gamePlayer._0024ucD(m_confItems);
+		bool flag2 = GameStaticVar.gamePlayer._0024ShD(m_confItems);
 		if (flag)
 		{
 			if (flag2)
@@ -323,10 +323,10 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		switch (m_panelType)
 		{
 		case OneGradePanelUITask.CharOneGradePanelType.Weapon:
-			num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId2);
+			num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId2);
 			break;
 		case OneGradePanelUITask.CharOneGradePanelType.Equip:
-			num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId1);
+			num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId1);
 			break;
 		}
 		if ((bool)m_oneKeyCompletionView)
@@ -348,9 +348,9 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		m_confItems.Clear();
 		if (m_panelType == OneGradePanelUITask.CharOneGradePanelType.Weapon)
 		{
-			for (int i = m_actor._0024vDC(); i < _1; i++)
+			for (int i = m_actor._0024QiC(); i < _1; i++)
 			{
-				foreach (ItemInfo item2 in m_actor._0024gid(i))
+				foreach (ItemInfo item2 in m_actor._0024IMd(i))
 				{
 					AddItem(item2);
 				}
@@ -368,7 +368,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		int num = 0;
 		for (int num2 = section; num2 < _1; num2++)
 		{
-			ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfoByIdAndType = CharacterUtil.GetConfEquipEnhanceInfoByIdAndType(m_actor._0024QeC(), m_equipInfo.EquipType, num2);
+			ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfoByIdAndType = CharacterUtil.GetConfEquipEnhanceInfoByIdAndType(m_actor._0024MIC(), m_equipInfo.EquipType, num2);
 			foreach (ItemInfo needItem in confEquipEnhanceInfoByIdAndType.NeedItems)
 			{
 				AddItem(needItem);
@@ -414,8 +414,8 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		if (m_panelType == OneGradePanelUITask.CharOneGradePanelType.Weapon)
 		{
 			CharacterUtil.GetCharWeaponShowProp(m_curProp, m_actor);
-			m_enhanceProvider._0024jbb(m_curLevel);
-			m_gradeProvider._0024Hbb(GradeInfo);
+			m_enhanceProvider._0024Kbb(m_curLevel);
+			m_gradeProvider._0024jbb(GradeInfo);
 			PropertyShow propValue = GetPropValue(PropertiesId.PropertiesId_HpMaxWeapon_F);
 			if (propValue != null)
 			{
@@ -471,7 +471,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 
 	private PropertyShow GetPropValue(PropertiesId _1)
 	{
-		Fix64 fix = m_propertiesCalculater._0024ubC(_1);
+		Fix64 fix = m_propertiesCalculater._0024qFC(_1);
 		if (fix > Fix64.Zero)
 		{
 			return new PropertyShow
@@ -496,7 +496,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		Text text = UIUtility.FindChildComponent<Text>(_1, "AddValueText");
 		Text text2 = UIUtility.FindChildComponent<Text>(_1, "TitleText");
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.m_propertyId);
-		text2.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		text2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		string propertyValueById = CharacterUtil.GetPropertyValueById((int)_1.m_propertyId, (int)(long)_1.m_propertyValue);
 		text.text = propertyValueById;
 		UIUtility.SetCharacterPropImg(image, _1.m_propertyId);
@@ -537,7 +537,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		for (int i = m_equipLst.IndexOf(m_characterEquipType) + 1; i < m_equipLst.Count; i++)
 		{
 			CharacterEquipType characterEquipType = m_equipLst.get_Item(i);
-			int section = m_actor._0024bhd(m_equipLst.get_Item(i)).Section;
+			int section = m_actor._0024DLd(m_equipLst.get_Item(i)).Section;
 			int actorMaxSection = CharacterUtil.GetActorMaxSection(m_actor, characterEquipType);
 			if (section < actorMaxSection)
 			{
@@ -545,7 +545,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 				break;
 			}
 		}
-		m_equipInfo = m_actor._0024bhd(m_characterEquipType);
+		m_equipInfo = m_actor._0024DLd(m_characterEquipType);
 		UpdateLevel();
 		m_curLevel = GetCanEquipMaxLevel();
 		ShowInternal();
@@ -560,7 +560,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		for (int num = m_equipLst.IndexOf(m_characterEquipType) - 1; num >= 0; num--)
 		{
 			CharacterEquipType characterEquipType = m_equipLst.get_Item(num);
-			int section = m_actor._0024bhd(m_equipLst.get_Item(num)).Section;
+			int section = m_actor._0024DLd(m_equipLst.get_Item(num)).Section;
 			int actorMaxSection = CharacterUtil.GetActorMaxSection(m_actor, characterEquipType);
 			if (section < actorMaxSection)
 			{
@@ -568,7 +568,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 				break;
 			}
 		}
-		m_equipInfo = m_actor._0024bhd(m_characterEquipType);
+		m_equipInfo = m_actor._0024DLd(m_characterEquipType);
 		UpdateLevel();
 		m_curLevel = GetCanEquipMaxLevel();
 		ShowInternal();
@@ -583,7 +583,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 		int result = m_equipInfo.Section;
 		int section = m_equipInfo.Section;
 		int actorMaxSection = CharacterUtil.GetActorMaxSection(m_actor, m_equipInfo.EquipType);
-		for (int i = section + 1; i <= actorMaxSection && CharacterUtil.CanEquipEnhanceTarget(m_actor._0024QeC(), m_equipInfo.EquipType, i); i++)
+		for (int i = section + 1; i <= actorMaxSection && CharacterUtil.CanEquipEnhanceTarget(m_actor._0024MIC(), m_equipInfo.EquipType, i); i++)
 		{
 			result = i;
 		}
@@ -594,7 +594,7 @@ public sealed class OneGradePanelUIController : UIControllerBase
 	{
 		int  = 0;
 		int i;
-		for (i = WeaponInfo.EnhanceLevel + 1; i <= m_maxLevel && GameStaticVar.gamePlayer._0024riD(m_actor._0024QeC(), i, out ); i++)
+		for (i = WeaponInfo.EnhanceLevel + 1; i <= m_maxLevel && GameStaticVar.gamePlayer._0024hND(m_actor._0024MIC(), i, out ); i++)
 		{
 		}
 		return i - 1;

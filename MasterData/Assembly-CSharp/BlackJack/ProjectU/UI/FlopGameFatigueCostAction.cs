@@ -25,12 +25,12 @@ public class FlopGameFatigueCostAction : FlopGameAction
 		{
 			FlopGameGridItemUIBaseController itemCtrlByGrid = flopGameUITask.GetCurGridCtrl().GetItemCtrlByGrid(classParam.Pos);
 			flopGameUITask.OnFatigueShow(param, End);
-			Singleton<EventManager>.Instance._0024TNb(EventID.FlopGame_ShowFatigueTips, classParam.Pos._0024WEb().ToString(), itemCtrlByGrid.transform.position, M_FatigueType.Fatigue, param);
+			Singleton<EventManager>.Instance._0024xNb(EventID.FlopGame_ShowFatigueTips, classParam.Pos._0024yEb().ToString(), itemCtrlByGrid.transform.position, M_FatigueType.Fatigue, param);
 			End();
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024TNb(EventID.FlopGame_ShowFatigueTips, "Zero", Vector3.zero, M_FatigueType.Fatigue, param);
+			Singleton<EventManager>.Instance._0024xNb(EventID.FlopGame_ShowFatigueTips, "Zero", Vector3.zero, M_FatigueType.Fatigue, param);
 			End();
 		}
 	}

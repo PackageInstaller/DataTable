@@ -23,7 +23,7 @@ public class ActivityCampMemoryItemUIController : UIControllerBase
 	{
 		OperationInCamp = _1;
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024kkD(_1.AppearCondition, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024aPD(_1.AppearCondition, out _2);
 		m_panelState.SetToUIStateExtra(flag ? "Normal" : "Lock");
 	}
 

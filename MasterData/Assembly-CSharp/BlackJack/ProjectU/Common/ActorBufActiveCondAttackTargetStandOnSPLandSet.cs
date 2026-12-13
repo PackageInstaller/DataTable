@@ -13,19 +13,19 @@ public class ActorBufActiveCondAttackTargetStandOnSPLandSet : ActorBufActiveCond
 		_0024qh = (GroundBufCategory)_1.CondParam2;
 	}
 
-	protected override bool _0024kFC(BattleActorGroundBuf _1)
+	protected override bool _0024GkC(BattleActorGroundBuf _1)
 	{
 		return _1.Config.Categories.Contains(_0024qh);
 	}
 
-	protected override BattleActorBase _0024KFC(ActorBufBase _1)
+	protected override BattleActorBase _0024hkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		if (battleActorChar._0024OBC().CurStage == BattleActionStage.None)
+		if (battleActorChar._0024kgC().CurStage == BattleActionStage.None)
 		{
 			return null;
 		}
-		ActorSkillBase actorSkillBase = ((battleActorChar._0024kBC() || battleActorChar._0024LBC()) ? battleActorChar._0024lBC() : null);
+		ActorSkillBase actorSkillBase = ((battleActorChar._0024FgC() || battleActorChar._0024hgC()) ? battleActorChar._0024GgC() : null);
 		if (actorSkillBase == null)
 		{
 			actorSkillBase = _1._0024el();
@@ -34,27 +34,27 @@ public class ActorBufActiveCondAttackTargetStandOnSPLandSet : ActorBufActiveCond
 		{
 			return null;
 		}
-		BattleActorBase battleActorBase = actorSkillBase._0024aCA();
+		BattleActorBase battleActorBase = actorSkillBase._0024XcA();
 		if (battleActorBase == null)
 		{
-			if (battleActorChar != actorSkillBase._0024boC())
+			if (battleActorChar != actorSkillBase._0024ysC())
 			{
-				return actorSkillBase._0024boC();
+				return actorSkillBase._0024ysC();
 			}
-			List<BattleActorBase> list = actorSkillBase._0024ZeA();
+			List<BattleActorBase> list = actorSkillBase._0024XeA();
 			if (list.Count != 0)
 			{
 				return list.get_Item(0);
 			}
 			return null;
 		}
-		if (battleActorChar == actorSkillBase._0024boC())
+		if (battleActorChar == actorSkillBase._0024ysC())
 		{
 			return battleActorBase;
 		}
 		if (battleActorChar == battleActorBase)
 		{
-			return actorSkillBase._0024boC();
+			return actorSkillBase._0024ysC();
 		}
 		return null;
 	}

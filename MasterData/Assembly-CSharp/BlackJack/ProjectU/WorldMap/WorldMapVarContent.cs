@@ -85,7 +85,7 @@ public class WorldMapVarContent
 
 	public void PointEventOpen(IPointEvent _1)
 	{
-		int num = _1._0024ufE();
+		int num = _1._0024KME();
 		m_campUnLockWayPointId = ((m_campUnLockWayPointId > num) ? m_campUnLockWayPointId : num);
 	}
 

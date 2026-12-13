@@ -231,7 +231,7 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 
 	public void UpdateLeftTime()
 	{
-		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceDrawDailyCount) - GameStaticVar.gamePlayer._0024tlD();
+		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceDrawDailyCount) - GameStaticVar.gamePlayer._0024jQD();
 		m_leftDrawTimeText.SetTextSafely(num);
 	}
 

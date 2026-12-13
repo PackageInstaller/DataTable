@@ -12,7 +12,7 @@ public class BanPickSimpleCharInfo
 
 	public int m_currentSkin;
 
-	public static BanPickSimpleCharInfo _0024UDb(CharInstanceInfo _1, CharInstanceInfoType _1)
+	public static BanPickSimpleCharInfo _0024wDb(CharInstanceInfo _1, CharInstanceInfoType _1)
 	{
 		return new BanPickSimpleCharInfo
 		{

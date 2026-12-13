@@ -76,7 +76,7 @@ public class AppointAddTicketInternalUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeTip);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip);
 		m_leftItemCountText.text = string.Format(format, m_addTicketContext.leftItemCount);
 		m_needItemCountText.text = m_addTicketContext.needItemCount.ToString();
 		m_ticketCountText.text = (m_addTicketContext.changeTicketCount * m_addTicketContext.needItemCount).ToString();

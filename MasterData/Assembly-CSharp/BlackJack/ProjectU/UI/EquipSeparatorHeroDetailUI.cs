@@ -115,20 +115,20 @@ public class EquipSeparatorHeroDetailUI : UIControllerBase
 	{
 		try
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024QeC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024MIC());
 			if (m_staticActor != null && configDataCharacterInfo != null)
 			{
 				ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 				m_jobNameText.SetTextSafely(configDataCareerInfo.Name);
-				m_LevelNumText.text = m_staticActor._0024fbC().ToString();
+				m_LevelNumText.text = m_staticActor._0024bFC().ToString();
 				ActorSignCareerCtrl.SetInfo(m_staticActor, m_propertyDummy);
-				ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024qHd();
+				ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Smd();
 				if (configDataSkillRangeInfo != null)
 				{
-					m_attackTypeText.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-					m_attackRangeText.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-					m_moveNumText.text = ((int)(long)m_staticActor._0024AbC() / 1000).ToString();
-					m_moveTypeText.text = UIUtility.GetMoveTypeStr(m_staticActor._0024QeC());
+					m_attackTypeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+					m_attackRangeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+					m_moveNumText.text = ((int)(long)m_staticActor._0024WfC() / 1000).ToString();
+					m_moveTypeText.text = UIUtility.GetMoveTypeStr(m_staticActor._0024MIC());
 				}
 			}
 		}
@@ -152,7 +152,7 @@ public class EquipSeparatorHeroDetailUI : UIControllerBase
 
 	private void RefreshHunLianGroup()
 	{
-		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024gbC());
+		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024cFC());
 		m_hunLianPanel.SetActiveSafely(flag);
 		if (flag)
 		{

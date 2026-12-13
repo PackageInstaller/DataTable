@@ -115,14 +115,14 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 
 	protected override void UpdateDataCache()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024wfD();
+		m_entryInfo = GameStaticVar.gamePlayer._0024UkD();
 		if (m_bottedInfo?.BeBottedScoreMax >= m_entryInfo.HisBattleScore)
 		{
 			BotGameBottedInfo bottedInfo = m_bottedInfo;
 			if (bottedInfo != null && bottedInfo.BotUserInfos?.Count > 0)
 			{
 				string showUserId = ((m_bottedInfo.BeBottedScoreMax > 0) ? m_bottedInfo.BeBottedScoreMaxUserId : m_bottedInfo.BotUserInfos.Aggregate((KeyValuePair<string, int> keyValuePair, KeyValuePair<string, int> keyValuePair2) => (keyValuePair.Value <= keyValuePair2.Value) ? keyValuePair2 : keyValuePair).Key);
-				m_botNum = m_bottedInfo._0024Kfb(showUserId);
+				m_botNum = m_bottedInfo._0024mfb(showUserId);
 				GuildNetworkUtil.GetUserSummaryList(showUserId, (bool flag, List<UserSummary> list) =>
 				{
 					if (flag)
@@ -133,7 +133,7 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 							if (botGameRankQueryNetTask != null && botGameRankQueryNetTask.UserRanks.ContainsKey(showUserId))
 							{
 								m_showUserRank = botGameRankQueryNetTask.UserRanks.get_Item(showUserId);
-								m_maxScore = GameStaticVar.gamePlayer._0024Xpd();
+								m_maxScore = GameStaticVar.gamePlayer._0024Bud();
 								m_isSelf = false;
 								m_actionOnUserSummaryUpdate?.Invoke(m_maxScore, m_showUserSummaryInfo, m_showUserRank, m_botNum, m_isSelf);
 							}
@@ -143,15 +143,15 @@ public sealed class BotGameBattleDamageRewardUITask(string _1) : UITask(typeof(B
 				return;
 			}
 		}
-		m_showUserSummaryInfo = GameStaticVar.gamePlayer._0024OSD();
-		m_botNum = m_bottedInfo?._0024Kfb(m_showUserSummaryInfo.UserId) ?? 0;
+		m_showUserSummaryInfo = GameStaticVar.gamePlayer._0024gyD();
+		m_botNum = m_bottedInfo?._0024mfb(m_showUserSummaryInfo.UserId) ?? 0;
 		m_isSelf = true;
 		new BotGameRankQueryNetTask(m_entryInfo.EntryId, new List<string> { m_showUserSummaryInfo.UserId }).Send((BotGameRankQueryNetTask botGameRankQueryNetTask) =>
 		{
 			if (botGameRankQueryNetTask != null && botGameRankQueryNetTask.UserRanks.ContainsKey(m_showUserSummaryInfo.UserId))
 			{
 				m_showUserRank = botGameRankQueryNetTask.UserRanks.get_Item(m_showUserSummaryInfo.UserId);
-				m_maxScore = GameStaticVar.gamePlayer._0024Xpd();
+				m_maxScore = GameStaticVar.gamePlayer._0024Bud();
 				m_actionOnUserSummaryUpdate?.Invoke(m_maxScore, m_showUserSummaryInfo, m_showUserRank, m_botNum, m_isSelf);
 			}
 		});

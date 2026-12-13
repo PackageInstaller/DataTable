@@ -10,18 +10,18 @@ public class GuideActionClickChildPathButton : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
 		End();
 	}
 
@@ -67,7 +67,7 @@ public class GuideActionClickChildPathButton : GuideActionClickBase
 		{
 			CheckAndHandleButtonEx(transform2);
 			HandleCommonParamsFrom(3);
-			Singleton<EventManager>.Instance._0024sNb(EventID.GuideTouchMaskShowByRect, transform2 as RectTransform);
+			Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByRect, transform2 as RectTransform);
 		}
 	}
 }

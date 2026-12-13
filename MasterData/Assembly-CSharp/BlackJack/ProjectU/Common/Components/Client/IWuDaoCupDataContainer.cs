@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IWuDaoCupDataContainer : IWuDaoCupDataContainerBase
 {
-	IEnumerable<WuDaoCupEntryInfo> _0024SaD();
+	IEnumerable<WuDaoCupEntryInfo> _0024rfD();
 }

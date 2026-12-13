@@ -6,55 +6,55 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillTeleportAndSummonRush(ConfigDataSkillInfo _1, ISkillEnv _1) : ActorSkillTeleportAndCastDirSkill(_1, _1)
 {
-	private readonly List<BattleActorChar> _0024Lp = new List<BattleActorChar>();
+	private readonly List<BattleActorChar> _0024gp = new List<BattleActorChar>();
 
-	public override bool _0024FoC(out int _1, List<int> _1 = null)
+	public override bool _0024CSC(out int _1, List<int> _1 = null)
 	{
-		if (!base._0024FoC(out _1, _1))
+		if (!base._0024CSC(out _1, _1))
 		{
 			return false;
 		}
-		if (m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanSummon) || (m_conf.FuncParams.get_Item(2) == 1 && _0024Lp.Exists((BattleActorChar battleActorChar) => !battleActorChar._0024QbC() && !battleActorChar._0024sEC())))
+		if (m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanSummon) || (m_conf.FuncParams.get_Item(2) == 1 && _0024gp.Exists((BattleActorChar battleActorChar) => !battleActorChar._0024MFC() && !battleActorChar._0024ojC())))
 		{
 			_1 = 1033;
 			return false;
 		}
-		return m_env._0024JmC()._0024PAd(m_owner._0024KbC(), 1, out _1);
+		return m_env._0024gQC()._0024Rfd(m_owner._0024GFC(), 1, out _1);
 	}
 
-	protected override bool _0024JoC(BattleGrid _1)
+	protected override bool _0024GSC(BattleGrid _1)
 	{
-		if (_1 != null && _1._0024jH() == null)
+		if (_1 != null && _1._0024JH() == null)
 		{
-			return base._0024JoC(_1);
+			return base._0024GSC(_1);
 		}
 		return false;
 	}
 
-	protected override bool _0024sOC(BattleGrid _1)
+	protected override bool _0024OtC(BattleGrid _1)
 	{
-		return _0024JoC(_1);
+		return _0024GSC(_1);
 	}
 
-	protected override bool _0024loC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
+	protected override bool _0024iSC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
 	{
 		BattleGrid battleGrid = _1 ?? m_skillPipeSelectGrid;
-		if (battleGrid == null || _1 == null || battleGrid == _1 || !Grid2D._0024Afb(battleGrid._0024dH(), _1._0024dH()) || !base._0024loC(_1, _1, battleGrid))
+		if (battleGrid == null || _1 == null || battleGrid == _1 || !Grid2D._0024cfb(battleGrid._0024DH(), _1._0024DH()) || !base._0024iSC(_1, _1, battleGrid))
 		{
 			return false;
 		}
 		Grid2D _2;
-		return _0024wgA(battleGrid, _1, out _2) != null;
+		return _0024tgA(battleGrid, _1, out _2) != null;
 	}
 
-	public override bool _0024TOC(BattleGrid _1, Grid2D _1, Grid2D _1, out int _1)
+	public override bool _0024qtC(BattleGrid _1, Grid2D _1, Grid2D _1, out int _1)
 	{
-		if (!base._0024TOC(_1, _1, _1, out _1))
+		if (!base._0024qtC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
-		IBattleActorEnv battleActorEnv = m_env._0024JmC();
-		if (!_0024loC(battleActorEnv._0024rad(_1), m_owner, battleActorEnv._0024rad(_1)))
+		IBattleActorEnv battleActorEnv = m_env._0024gQC();
+		if (!_0024iSC(battleActorEnv._0024tEd(_1), m_owner, battleActorEnv._0024tEd(_1)))
 		{
 			_1 = 1032;
 			return false;
@@ -62,19 +62,19 @@ public class ActorSkillTeleportAndSummonRush(ConfigDataSkillInfo _1, ISkillEnv _
 		return true;
 	}
 
-	private BattleGrid _0024wgA(BattleGrid _1, BattleGrid _1, out Grid2D _1, bool _1 = false)
+	private BattleGrid _0024tgA(BattleGrid _1, BattleGrid _1, out Grid2D _1, bool _1 = false)
 	{
-		Grid2D grid2D = _1._0024dH();
-		Grid2D grid2D2 = Grid2D._0024dfb(_1._0024dH(), grid2D);
+		Grid2D grid2D = _1._0024DH();
+		Grid2D grid2D2 = Grid2D._0024Efb(_1._0024DH(), grid2D);
 		_1 = grid2D;
 		int num = 0;
-		ListUsePool<BattleGrid> listUsePool = _0024JEA(_1, _0024HEA(_1), _0024oOC(_1, _1));
+		ListUsePool<BattleGrid> listUsePool = _0024HEA(_1, _0024FEA(_1), _0024KtC(_1, _1));
 		foreach (BattleGrid item in listUsePool)
 		{
-			Grid2D grid2D3 = item._0024dH();
-			if (Grid2D._0024Afb(grid2D, grid2D3) && Grid2D._0024Bfb(grid2D, Grid2D._0024Cfb(grid2D, grid2D2), grid2D, grid2D3))
+			Grid2D grid2D3 = item._0024DH();
+			if (Grid2D._0024cfb(grid2D, grid2D3) && Grid2D._0024dfb(grid2D, Grid2D._0024efb(grid2D, grid2D2), grid2D, grid2D3))
 			{
-				int num2 = Grid2D._0024YEb(grid2D, grid2D3);
+				int num2 = Grid2D._0024afb(grid2D, grid2D3);
 				if (num2 > num)
 				{
 					num = num2;
@@ -82,16 +82,16 @@ public class ActorSkillTeleportAndSummonRush(ConfigDataSkillInfo _1, ISkillEnv _
 				}
 			}
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 		if (num == 0)
 		{
 			return null;
 		}
 		ConfigDataCharacterInfo characterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_conf.FuncParams.get_Item(0));
 		BattleGrid destGrid = null;
-		GridUtility._0024Df(m_env._0024JmC()._0024gYC(), _1, 1, (BattleGrid battleGrid) =>
+		GridUtility._0024ef(m_env._0024gQC()._0024idd(), _1, 1, (BattleGrid battleGrid) =>
 		{
-			if (battleGrid == null || battleGrid == _1 || !battleGrid._0024FH(characterInfo.MoveType) || (battleGrid._0024jH() != null && (_1 || battleGrid._0024jH() != m_owner)))
+			if (battleGrid == null || battleGrid == _1 || !battleGrid._0024gH(characterInfo.MoveType) || (battleGrid._0024JH() != null && (_1 || battleGrid._0024JH() != m_owner)))
 			{
 				return false;
 			}
@@ -101,8 +101,8 @@ public class ActorSkillTeleportAndSummonRush(ConfigDataSkillInfo _1, ISkillEnv _
 				{
 					for (int j = -1; j <= 1; j++)
 					{
-						BattleGrid battleGrid2 = m_env._0024JmC()._0024rad(Grid2D._0024Cfb(battleGrid._0024dH(), new Grid2D(i, j)));
-						if (battleGrid2 == null || battleGrid2._0024BH() == GridType.GridType_Invalid)
+						BattleGrid battleGrid2 = m_env._0024gQC()._0024tEd(Grid2D._0024efb(battleGrid._0024DH(), new Grid2D(i, j)));
+						if (battleGrid2 == null || battleGrid2._0024cH() == GridType.GridType_Invalid)
 						{
 							return false;
 						}
@@ -115,103 +115,103 @@ public class ActorSkillTeleportAndSummonRush(ConfigDataSkillInfo _1, ISkillEnv _
 		return destGrid;
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		IBattleActorEnv battleActorEnv = m_env._0024JmC();
-		if (!_0024JoC(_1) || m_skillPipeSelectGrid2 == null || m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanSummon) || m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanTeleportPostive))
+		IBattleActorEnv battleActorEnv = m_env._0024gQC();
+		if (!_0024GSC(_1) || m_skillPipeSelectGrid2 == null || m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanSummon) || m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanTeleportPostive))
 		{
 			return;
 		}
-		m_owner._0024Gab(m_owner);
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
-		m_owner._0024zZA(m_owner, _1._0024dH(), _1: true, actionProcessAttackBase?.m_id ?? 0, 0);
-		battleActorEnv._0024dZC(m_charOwner, _1._0024dH());
-		_0024KeA(m_owner);
-		m_charOwner._0024nDC(m_charOwner);
-		m_charOwner._0024NDC(m_owner._0024EbC());
-		_0024fDA();
-		m_owner._0024hab(m_owner);
-		m_owner._0024bab();
-		if (m_owner._0024QbC() || m_charOwner._0024sEC())
+		m_owner._0024iab(m_owner);
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		m_owner._0024Aab(m_owner, _1._0024DH(), _1: true, actionProcessAttackBase?.m_id ?? 0, 0);
+		battleActorEnv._0024fed(m_charOwner, _1._0024DH());
+		_0024IeA(m_owner);
+		m_charOwner._0024IiC(m_charOwner);
+		m_charOwner._0024jiC(m_owner._0024AFC());
+		_0024CDA();
+		m_owner._0024Iab(m_owner);
+		m_owner._0024Cab();
+		if (m_owner._0024MFC() || m_charOwner._0024ojC())
 		{
 			return;
 		}
 		if (m_conf.FuncParams.get_Item(2) == 2)
 		{
-			foreach (BattleActorChar item in _0024Lp)
+			foreach (BattleActorChar item in _0024gp)
 			{
-				if (!item._0024QbC() && !item._0024sEC())
+				if (!item._0024MFC() && !item._0024ojC())
 				{
-					item._0024SEC();
-					item._0024oab(item, true);
+					item._0024OjC();
+					item._0024Pab(item, true);
 				}
 			}
-			_0024Lp.Clear();
-			m_owner._0024bab();
+			_0024gp.Clear();
+			m_owner._0024Cab();
 		}
-		BattleGrid battleGrid = _0024wgA(_1, m_skillPipeSelectGrid2, out var _2, _1: true);
+		BattleGrid battleGrid = _0024tgA(_1, m_skillPipeSelectGrid2, out var _2, _1: true);
 		if (battleGrid == null)
 		{
-			battleActorEnv._0024JAd();
+			battleActorEnv._0024Lfd();
 			return;
 		}
-		PropertyUtil._0024rf(out var _3, m_charOwner, m_conf.FuncParams.get_Item(5));
-		int num = ((m_conf.FuncParams.get_Item(1) == 0) ? m_charOwner._0024fbC() : m_conf.FuncParams.get_Item(1));
+		PropertyUtil._0024Rf(out var _3, m_charOwner, m_conf.FuncParams.get_Item(5));
+		int num = ((m_conf.FuncParams.get_Item(1) == 0) ? m_charOwner._0024bFC() : m_conf.FuncParams.get_Item(1));
 		int num2 = ((m_conf.FuncParams.get_Item(4) == 0) ? m_owner.GetHpPercent() : m_conf.FuncParams.get_Item(4));
-		battleActorEnv._0024uad(_1: false);
+		battleActorEnv._0024wEd(_1: false);
 		BattleActorBase _4;
 		try
 		{
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-			if (battleActorEnv._0024bAd(m_conf.FuncParams.get_Item(0), num, num2, (int)m_owner._0024kbC(), m_charOwner._0024JbC(), battleGrid._0024dH().X, battleGrid._0024dH().Y, _3, out _4, out var _5, m_owner))
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+			if (battleActorEnv._0024dfd(m_conf.FuncParams.get_Item(0), num, num2, (int)m_owner._0024gFC(), m_charOwner._0024FFC(), battleGrid._0024DH().X, battleGrid._0024DH().Y, _3, out _4, out var _5, m_owner))
 			{
 				BattleActorChar battleActorChar = (BattleActorChar)_4;
-				_0024Lp.Add(battleActorChar);
-				battleActorChar._0024uEC();
-				m_owner._0024Kab(m_owner, battleActorChar, 0, 0, null, m_conf.FuncParams.get_Item(3), Grid2D._0024dfb(m_skillPipeSelectGrid2._0024dH(), _1._0024dH()), _1._0024dH(), _2);
-				m_charOwner._0024nDC(battleActorChar);
+				_0024gp.Add(battleActorChar);
+				battleActorChar._0024qjC();
+				m_owner._0024mab(m_owner, battleActorChar, 0, 0, null, m_conf.FuncParams.get_Item(3), Grid2D._0024Efb(m_skillPipeSelectGrid2._0024DH(), _1._0024DH()), _1._0024DH(), _2);
+				m_charOwner._0024IiC(battleActorChar);
 			}
 			else
 			{
-				DebugUtility._0024Pdb("TeleportAndSummonRush skillId:{0} summon failed:{1}", _0024AoC(), _5);
+				DebugUtility._0024rdb("TeleportAndSummonRush skillId:{0} summon failed:{1}", _0024XsC(), _5);
 			}
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
-			m_owner._0024bab();
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+			m_owner._0024Cab();
 		}
 		finally
 		{
-			battleActorEnv._0024uad(_1: true);
+			battleActorEnv._0024wEd(_1: true);
 		}
-		battleActorEnv._0024vad();
-		if (_4 is BattleActorChar battleActorChar2 && !battleActorChar2._0024QbC() && !battleActorChar2._0024sEC())
+		battleActorEnv._0024xEd();
+		if (_4 is BattleActorChar battleActorChar2 && !battleActorChar2._0024MFC() && !battleActorChar2._0024ojC())
 		{
-			_0024WgA(_1, m_skillPipeSelectGrid2, battleActorChar2);
+			_0024TgA(_1, m_skillPipeSelectGrid2, battleActorChar2);
 		}
-		battleActorEnv._0024JAd();
+		battleActorEnv._0024Lfd();
 	}
 
-	private void _0024WgA(BattleGrid _1, BattleGrid _1, BattleActorChar _1)
+	private void _0024TgA(BattleGrid _1, BattleGrid _1, BattleActorChar _1)
 	{
 		if (m_conf.FuncParams.get_Item(6) == 0)
 		{
 			return;
 		}
-		ListUsePool<BattleGrid> listUsePool = _0024JEA(_1, _0024HEA(_1), _0024oOC(_1, _1));
+		ListUsePool<BattleGrid> listUsePool = _0024HEA(_1, _0024FEA(_1), _0024KtC(_1, _1));
 		List<BattleActorChar> list = new List<BattleActorChar>();
 		foreach (BattleGrid item in listUsePool)
 		{
-			BattleActorChar battleActorChar = item._0024jH();
-			if (battleActorChar != null && !battleActorChar._0024QbC() && !battleActorChar._0024sEC() && !BattleTeamTypeRelationship._0024FyA(_1, battleActorChar) && !list.Contains(battleActorChar))
+			BattleActorChar battleActorChar = item._0024JH();
+			if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC() && !BattleTeamTypeRelationship._0024hyA(_1, battleActorChar) && !list.Contains(battleActorChar))
 			{
 				list.Add(battleActorChar);
 			}
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 		foreach (BattleActorChar item2 in list)
 		{
-			if (!item2._0024QbC() && !item2._0024sEC())
+			if (!item2._0024MFC() && !item2._0024ojC())
 			{
-				item2._0024jcC(m_conf.FuncParams.get_Item(6), m_conf.FuncParams.get_Item(7), -1, BufSrcType.SkillAttach, _1, this, null, null);
+				item2._0024EGC(m_conf.FuncParams.get_Item(6), m_conf.FuncParams.get_Item(7), -1, BufSrcType.SkillAttach, _1, this, null, null);
 			}
 		}
 	}

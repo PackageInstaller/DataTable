@@ -45,11 +45,11 @@ public struct XYSTreasureItem(int _1, bool _1, int _1 = 0)
 		}
 	}
 
-	public string TreasureName => ConfigDataUtils._0024kGb(m_treasureConfig.NameStrKey);
+	public string TreasureName => ConfigDataUtils._0024MGb(m_treasureConfig.NameStrKey);
 
-	public string TreasureDes => ConfigDataUtils._0024kGb(m_treasureConfig.ItemDescriptStrKey);
+	public string TreasureDes => ConfigDataUtils._0024MGb(m_treasureConfig.ItemDescriptStrKey);
 
-	public string TreasureStory => ConfigDataUtils._0024kGb(m_treasureConfig.StoryDescriptStrKey);
+	public string TreasureStory => ConfigDataUtils._0024MGb(m_treasureConfig.StoryDescriptStrKey);
 
 	public Sprite TreasureIconImage => ResourceManager.Instance.LoadAssetSync<Sprite>(m_treasureConfig.Icon);
 }

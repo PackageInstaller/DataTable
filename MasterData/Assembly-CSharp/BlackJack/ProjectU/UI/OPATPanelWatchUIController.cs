@@ -23,8 +23,8 @@ public class OPATPanelWatchUIController : OPATPanelBaseUIController
 		base.UpdateInfo(_1);
 		if (_1 != null)
 		{
-			ActivityParam activityParam = _1._0024ECe().OperationalActivityParms.get_Item(0);
-			OperateActivityUIUtil.SetItemGroup(m_rewardItemGroup, _1, _1._0024ECe().OperationalActivityParms.get_Item(0));
+			ActivityParam activityParam = _1._0024QIe().OperationalActivityParms.get_Item(0);
+			OperateActivityUIUtil.SetItemGroup(m_rewardItemGroup, _1, _1._0024QIe().OperationalActivityParms.get_Item(0));
 			bool flag = OperateActivityUIUtil.CanMissionGetReward(_1, activityParam);
 			string text;
 			if (OperateActivityUIUtil.GetMissionStatus(_1, activityParam) == OperationalActivityMissionStatus.GetReward)
@@ -62,7 +62,7 @@ public class OPATPanelWatchUIController : OPATPanelBaseUIController
 	{
 		if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
 		}
 	}
 }

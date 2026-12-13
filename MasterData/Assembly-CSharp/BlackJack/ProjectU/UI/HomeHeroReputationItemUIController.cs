@@ -66,8 +66,8 @@ public sealed class HomeHeroReputationItemUIController : UIControllerBase
 	{
 		Actor = _1;
 		HomeCharInfo = _1;
-		Rarity rarity = _1._0024IbC();
-		m_charImage.sprite = AssetUtility.GetSprite(_1._0024mGd().GetCharacterCircleHeadIconPath(_1._0024ReC()));
+		Rarity rarity = _1._0024EFC();
+		m_charImage.sprite = AssetUtility.GetSprite(_1._0024Old().GetCharacterCircleHeadIconPath(_1._0024NIC()));
 		UIUtility.SetCircleRarityImgByCharId(_1.GetCharacterId(), rarity, m_rarityImage);
 		m_valueText.text = _1.Level.ToString();
 		int dailyMission = _1.DailyMission;
@@ -78,15 +78,15 @@ public sealed class HomeHeroReputationItemUIController : UIControllerBase
 			Debug.LogError("in HomeHeroReputationItemUIController, confDailyMissionInfo is null ,id is " + dailyMission);
 			return;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _1._0024Hgd(configDataHomeCharacterDailyMissionInfo.ID);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _1._0024kKd(configDataHomeCharacterDailyMissionInfo.ID);
 		if (iLBStaticActorProcessingAchievement == null)
 		{
 			m_panelState.SetToUIStateExtra("Normal");
 		}
 		else
 		{
-			bool flag = iLBStaticActorProcessingAchievement._0024cgd();
-			if (iLBStaticActorProcessingAchievement._0024Cgd())
+			bool flag = iLBStaticActorProcessingAchievement._0024EKd();
+			if (iLBStaticActorProcessingAchievement._0024fKd())
 			{
 				m_panelState.SetToUIStateExtra("Finish");
 			}
@@ -106,8 +106,8 @@ public sealed class HomeHeroReputationItemUIController : UIControllerBase
 	{
 		if (m_redPointComponent != null)
 		{
-			m_redPointComponent._0024dpb(0, HomeCharInfo.CharacterId.ToString());
-			m_redPointComponent._0024cpb();
+			m_redPointComponent._0024Gpb(0, HomeCharInfo.CharacterId.ToString());
+			m_redPointComponent._0024Fpb();
 		}
 	}
 

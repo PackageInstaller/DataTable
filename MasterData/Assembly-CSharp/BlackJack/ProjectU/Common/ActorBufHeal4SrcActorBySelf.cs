@@ -9,7 +9,7 @@ public class ActorBufHeal4SrcActorBySelf : ActorBufHeal4Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		if (m_srcActorChar == null)
 		{
@@ -18,42 +18,42 @@ public class ActorBufHeal4SrcActorBySelf : ActorBufHeal4Targets
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSrcActor(m_srcActorChar);
 	}
 
-	public override bool _0024BgC()
+	public override bool _0024ykC()
 	{
 		return m_confInfo.FuncParams.get_Item(0) == 1;
 	}
 
-	protected override int _0024ihC()
+	protected override int _0024ELC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024IhC()
+	protected override int _0024fLC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024jhC()
+	protected override int _0024FLC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024JhC()
+	protected override int _0024gLC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override int _0024khC()
+	protected override int _0024GLC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected override int _0024KhC()
+	protected override int _0024hLC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	protected override int _0024lhC()
+	protected override int _0024HLC()
 	{
 		return m_confInfo.FuncParams.get_Item(7);
 	}

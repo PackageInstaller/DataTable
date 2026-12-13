@@ -2,43 +2,43 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorAction
 {
-	bool _0024OEC();
+	bool _0024KjC();
 
-	void _0024pEC(bool _1);
+	void _0024ljC(bool _1);
 
-	bool _0024PEC();
+	bool _0024LjC();
 
-	bool _0024qEC();
+	bool _0024mjC();
 
-	bool _0024QEC();
+	bool _0024MjC();
 
-	bool _0024DCC(bool _1 = true);
+	bool _0024zGC(bool _1 = true);
 
-	bool _0024rEC();
+	bool _0024njC();
 
-	bool _0024REC();
+	bool _0024NjC();
 
-	bool _0024sEC();
+	bool _0024ojC();
 
-	void _0024SEC();
+	void _0024OjC();
 
-	void _0024tEC();
+	void _0024pjC();
 
-	void _0024TEC();
+	void _0024PjC();
 
-	void _0024uEC();
+	void _0024qjC();
 
-	bool _0024UEC();
+	bool _0024QjC();
 
-	void _0024vEC(bool _1 = true);
+	void _0024rjC(bool _1 = true);
 
-	void _0024VEC();
+	void _0024RjC();
 
-	void _0024wEC(bool _1);
+	void _0024sjC(bool _1);
 
-	bool _0024WEC();
+	bool _0024SjC();
 
-	bool _0024xEC();
+	bool _0024tjC();
 
-	void _0024XEC();
+	void _0024TjC();
 }

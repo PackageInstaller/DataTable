@@ -47,7 +47,7 @@ public class GDTribulationSPCharacterUITask(string _1) : UITask(typeof(GDTribula
 
 	public static GDTribulationSPCharacterUITask StartUITask(UIIntent _1, int _1, int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		if (gDTribulationEntryInfo == null || !gDTribulationEntryInfo.SPCharInfos.ContainsKey(_1))
 		{
 			return null;
@@ -144,7 +144,7 @@ public class GDTribulationSPCharacterUITask(string _1) : UITask(typeof(GDTribula
 		m_mainCtrl.UpdatePanel(m_entryId, m_spCharInfo);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+			GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
 			if (gDTribulationEntryInfo != null)
 			{
 				EquipSeparatorWrapper.EnterEquipSeparator(Name, gDTribulationEntryInfo.Config.ESType);
@@ -201,7 +201,7 @@ public class GDTribulationSPCharacterUITask(string _1) : UITask(typeof(GDTribula
 			gDSpCharacterEnergyBuyNetTask.Start();
 		};
 		int needSPPoints = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId).SPCharSetupCfg.GetNeedSPPoints(m_spCharInfo.UpInnerCosts + 1);
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTSpCharacterBuyEnergyTip), needSPPoints), action, null);
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTSpCharacterBuyEnergyTip), needSPPoints), action, null);
 	}
 
 	private void OnSkillLearnButtonClick(int _1, SkillTypeEnum _1)
@@ -228,7 +228,7 @@ public class GDTribulationSPCharacterUITask(string _1) : UITask(typeof(GDTribula
 			gDSpCharacterLearnSkillNetTask.Start();
 		};
 		int num = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId)?.SPCharSetupCfg.Study3CNeedSp ?? 0;
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTSpCharacterStudySkillTip), num), action, null);
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTSpCharacterStudySkillTip), num), action, null);
 	}
 
 	private void OnJueXueHuaShenButtonClick(UIControllerBase _1)
@@ -261,13 +261,13 @@ public class GDTribulationSPCharacterUITask(string _1) : UITask(typeof(GDTribula
 	private void OnResetButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("GDTribulationSPCharacterUITask.ResetButtonClick");
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTSpCharacterResetTip), GDTribulationSpUtil.GetSPCharacterCostPoint(m_entryId, m_spCharInfo.CharId)), OnResetButtonSecondConfirm, null);
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTSpCharacterResetTip), GDTribulationSpUtil.GetSPCharacterCostPoint(m_entryId, m_spCharInfo.CharId)), OnResetButtonSecondConfirm, null);
 	}
 
 	private void OnResetButtonSecondConfirm()
 	{
 		bool flag = false;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
 		if (gDTribulationEntryInfo.LevelInfos != null)
 		{
 			foreach (KeyValuePair<int, GDTribulationLevelInfo> levelInfo in gDTribulationEntryInfo.LevelInfos)
@@ -288,7 +288,7 @@ public class GDTribulationSPCharacterUITask(string _1) : UITask(typeof(GDTribula
 		}
 		if (flag)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTSpCharacterResetTip2), GDTribulationSpUtil.GetSPCharacterCostPoint(m_entryId, m_spCharInfo.CharId)), DoResetChar, null);
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTSpCharacterResetTip2), GDTribulationSpUtil.GetSPCharacterCostPoint(m_entryId, m_spCharInfo.CharId)), DoResetChar, null);
 		}
 		else
 		{

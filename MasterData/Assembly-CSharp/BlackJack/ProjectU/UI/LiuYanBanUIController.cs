@@ -51,7 +51,7 @@ public class LiuYanBanUIController : UIControllerBase
 
 	public void UpdateViewWithUserDanmu(LevelDanmaku _1)
 	{
-		m_playerContext.GamePlayer._0024NQd();
+		m_playerContext.GamePlayer._0024Rvd();
 		m_danmus.Clear();
 		foreach (TurnDanmaku turnDanmaku in _1.TurnDanmakus)
 		{
@@ -75,7 +75,7 @@ public class LiuYanBanUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 		if (configDataBattleSceneInfo == null)
 		{
 			return;
@@ -102,7 +102,7 @@ public class LiuYanBanUIController : UIControllerBase
 					m_turn = num,
 					m_danmakuEntry = new DanmakuEntry
 					{
-						Content = ConfigDataUtils._0024kGb(configDataDanmuInfo.DescStrKey)
+						Content = ConfigDataUtils._0024MGb(configDataDanmuInfo.DescStrKey)
 					}
 				});
 			}

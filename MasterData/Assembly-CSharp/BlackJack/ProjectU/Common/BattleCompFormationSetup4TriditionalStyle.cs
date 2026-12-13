@@ -6,38 +6,38 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFormationSetup4TriditionalStyle : BattleCompFormationSetup4SinglePlayer
 {
-	private readonly int _0024rR;
+	private readonly int _0024vR;
 
 	protected IBattleCompSelectBuf m_compSelectBuf;
 
-	private IBattleCompAssist _0024RR;
+	private IBattleCompAssist _0024VR;
 
 	public BattleCompFormationSetup4TriditionalStyle(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, uint _1, int _1)
 		: base(_1, _1, _1)
 	{
-		_0024rR = _1;
+		_0024vR = _1;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		m_compSelectBuf = m_owner._0024DYC();
-		_0024RR = m_owner._0024yyC();
+		m_compSelectBuf = m_owner._0024Fdd();
+		_0024VR = m_owner._0024add();
 		return true;
 	}
 
-	protected override void _0024OSC()
+	protected override void _0024rxC()
 	{
-		_0024tmA();
-		base._0024OSC();
+		_0024XmA();
+		base._0024rxC();
 	}
 
-	protected void _0024tmA()
+	protected void _0024XmA()
 	{
-		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(_0024rR);
+		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(_0024vR);
 		if (configDataCTriditionalStyleEntryExtInfo == null)
 		{
 			return;
@@ -47,7 +47,7 @@ public class BattleCompFormationSetup4TriditionalStyle : BattleCompFormationSetu
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
 		List<int> list3 = new List<int>();
-		foreach (int item in _0024qSC(ControllerId.ControllerId_AttackPlayer0))
+		foreach (int item in _0024SxC(ControllerId.ControllerId_AttackPlayer0))
 		{
 			int relationalBasicCharacterId = CharacterHelper.GetRelationalBasicCharacterId(item);
 			ConfigDataCTriditionalStyleExtCharsInfo cTriditionalStyleExtCharsInfoByGroupAndChar = ConfigDataLoader.Instance.GetCTriditionalStyleExtCharsInfoByGroupAndChar(charGroupId, relationalBasicCharacterId);
@@ -75,15 +75,15 @@ public class BattleCompFormationSetup4TriditionalStyle : BattleCompFormationSetu
 		}
 		if (list.Count > 0)
 		{
-			m_compSelectBuf._0024ocd(list, charBufGroupLimit);
+			m_compSelectBuf._0024qGd(list, charBufGroupLimit);
 		}
 		if (list2.Count > 0)
 		{
-			_0024RR._0024sXC(BattleCamp.Attack, list2, _1: false);
+			_0024VR._0024ucd(BattleCamp.Attack, list2, _1: false);
 		}
 		if (list3.Count > 0)
 		{
-			_0024RR._0024sXC(BattleCamp.Defend, list3, _1: false);
+			_0024VR._0024ucd(BattleCamp.Defend, list3, _1: false);
 		}
 	}
 }

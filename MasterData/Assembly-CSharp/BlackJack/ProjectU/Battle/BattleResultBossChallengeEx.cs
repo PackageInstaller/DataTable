@@ -14,7 +14,7 @@ public class BattleResultBossChallengeEx : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
 	}
 
 	protected override bool IsLevelCompleted()

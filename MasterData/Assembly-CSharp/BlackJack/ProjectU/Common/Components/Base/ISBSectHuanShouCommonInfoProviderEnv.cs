@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISBSectHuanShouCommonInfoProviderEnv
 {
-	int _0024Pge();
+	int _0024BMe();
 
-	int _0024qge();
+	int _0024cMe();
 
-	List<SBSectHuanShouCrystalInstance> _0024Qge();
+	List<SBSectHuanShouCrystalInstance> _0024CMe();
 
-	PropertiesCalculater _0024vfe();
+	PropertiesCalculater _0024hLe();
 }

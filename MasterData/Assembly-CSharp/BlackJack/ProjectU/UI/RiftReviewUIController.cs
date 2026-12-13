@@ -221,7 +221,7 @@ public class RiftReviewUIController : UIControllerBase
 		Text component = _1.transform.Find("Text").GetComponent<Text>();
 		if ((bool)component)
 		{
-			component.text = GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType) + "/" + _1.MaxCount;
+			component.text = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) + "/" + _1.MaxCount;
 		}
 		Image component2 = _1.transform.Find("CoinIcon").GetComponent<Image>();
 		if ((bool)component2)
@@ -246,7 +246,7 @@ public class RiftReviewUIController : UIControllerBase
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_RiftReview);
 		if (activityInfo != null)
 		{
-			text = XiYouUtils.GetFormatDateTime(activityInfo._0024FCe(), activityInfo._0024gCe());
+			text = XiYouUtils.GetFormatDateTime(activityInfo._0024RIe(), activityInfo._0024sIe());
 		}
 		m_timeText.text = text;
 		m_timeText.gameObject.SetActiveSafely(!string.IsNullOrEmpty(text));

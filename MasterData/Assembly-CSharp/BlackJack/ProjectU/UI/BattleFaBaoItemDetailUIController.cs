@@ -106,27 +106,27 @@ public class BattleFaBaoItemDetailUIController : UIControllerBase
 			HidePanel();
 			return;
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024AKd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024Dpd();
 		if (configDataFaBaoInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataFaBaoInfo.NameStrKey);
-			_1._0024XjC(out var _2, out var _3);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
+			_1._0024uNC(out var _2, out var _3);
 			if (_3 != null)
 			{
 				m_powerCastText.text = _3.SkillEnergyCost.ToString();
 			}
 			if (_2 != null)
 			{
-				m_typeInfoText.text = ConfigDataUtils._0024kGb(_2.SkillTypeDescStrKey);
+				m_typeInfoText.text = ConfigDataUtils._0024MGb(_2.SkillTypeDescStrKey);
 				UpdateSkillRangeInfo(_2.CastAreaFormType, _1: false);
-				m_cdInfoText.text = $"{_2.SkillCD}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+				m_cdInfoText.text = $"{_2.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 				m_descText.text = BattleFaBaoHelper.GetFaBaoDescription(FaBaoActor);
 			}
-			m_hpValueText.text = FaBaoActor._0024ubC(PropertiesId.PropertiesId_HpMax_F).ToString();
-			m_atValueText.text = FaBaoActor._0024ubC(PropertiesId.PropertiesId_Attack_F).ToString();
-			m_dfValueText.text = FaBaoActor._0024ubC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
-			m_mgValueText.text = FaBaoActor._0024ubC(PropertiesId.PropertiesId_Spirit_F).ToString();
-			m_mdValueText.text = FaBaoActor._0024ubC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
+			m_hpValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_HpMax_F).ToString();
+			m_atValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_Attack_F).ToString();
+			m_dfValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
+			m_mgValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_Spirit_F).ToString();
+			m_mdValueText.text = FaBaoActor._0024qFC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
 		}
 		bool flag = BattleFaBaoHelper.IsFaBaoEquipped(FaBaoActor);
 		m_equipButton.SetActiveSafely(!flag);
@@ -147,7 +147,7 @@ public class BattleFaBaoItemDetailUIController : UIControllerBase
 			if (item.Value.SrcSkillFromType == _1)
 			{
 				string text = (_1 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
-				m_rangeInfoText.text = ConfigDataUtils._0024kGb(text);
+				m_rangeInfoText.text = ConfigDataUtils._0024MGb(text);
 			}
 		}
 	}

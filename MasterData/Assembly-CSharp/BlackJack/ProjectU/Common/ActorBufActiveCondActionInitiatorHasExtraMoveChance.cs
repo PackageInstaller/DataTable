@@ -9,12 +9,12 @@ public class ActorBufActiveCondActionInitiatorHasExtraMoveChance : ActorBufActiv
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (_1._0024El()._0024gzC() == null)
+		if (_1._0024El()._0024iDd() == null)
 		{
 			return false;
 		}
-		return _1._0024El()._0024gzC()._0024MbC();
+		return _1._0024El()._0024iDd()._0024IFC();
 	}
 }

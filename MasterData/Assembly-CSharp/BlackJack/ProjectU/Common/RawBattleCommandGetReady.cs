@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandGetReady : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private long _0024kGA;
+	private long _0024nGA;
 
 	public long GetReadyTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024kGA;
+			return _0024nGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024kGA = value;
+			_0024nGA = value;
 		}
 	}
 
@@ -27,7 +27,7 @@ public class RawBattleCommandGetReady : AbstractRawBattleCommand
 		GetReadyTime = _1;
 	}
 
-	public void _0024aIb(long _1)
+	public void _0024CIb(long _1)
 	{
 		GetReadyTime = _1;
 	}

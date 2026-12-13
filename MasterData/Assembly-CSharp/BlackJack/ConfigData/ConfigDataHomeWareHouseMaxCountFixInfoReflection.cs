@@ -12,7 +12,7 @@ public static class ConfigDataHomeWareHouseMaxCountFixInfoReflection
 
 	static ConfigDataHomeWareHouseMaxCountFixInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CixDb25maWdEYXRhSG9tZVdhcmVIb3VzZU1heENvdW50Rml4SW5mby5wcm90\n            bxIUQmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJv\n            dG8aE1N1YkRhdGFEZWZpbmUucHJvdG8ifAomQ29uZmlnRGF0YUhvbWVXYXJl\n            SG91c2VNYXhDb3VudEZpeEluZm8SCgoCSUQYAiABKAUSRgoRSXRlbUNvdW50\n            TGltaXRGaXgYAyADKAsyKy5CbGFja0phY2suQ29uZmlnRGF0YS5JdGVtQ291\n            bnRMaW1pdEZpeEluZm9iBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CixDb25maWdEYXRhSG9tZVdhcmVIb3VzZU1heENvdW50Rml4SW5mby5wcm90\r\n            bxIUQmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJv\r\n            dG8aE1N1YkRhdGFEZWZpbmUucHJvdG8ifAomQ29uZmlnRGF0YUhvbWVXYXJl\r\n            SG91c2VNYXhDb3VudEZpeEluZm8SCgoCSUQYAiABKAUSRgoRSXRlbUNvdW50\r\n            TGltaXRGaXgYAyADKAsyKy5CbGFja0phY2suQ29uZmlnRGF0YS5JdGVtQ291\r\n            bnRMaW1pdEZpeEluZm9iBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

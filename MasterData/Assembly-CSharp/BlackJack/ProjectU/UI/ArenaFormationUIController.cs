@@ -44,8 +44,8 @@ public class ArenaFormationUIController : FormationUIControllerBase
 		if (configDataBattleAssistInfo != null)
 		{
 			m_battleBufRoot.SetActiveSafely(_1: true);
-			m_mapNameText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
-			m_bufDescText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_mapNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_bufDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 		else
 		{
@@ -65,7 +65,7 @@ public class ArenaFormationUIController : FormationUIControllerBase
 		{
 			return false;
 		}
-		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024IbC(), _1.CharacterId))
+		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024EFC(), _1.CharacterId))
 		{
 			return false;
 		}

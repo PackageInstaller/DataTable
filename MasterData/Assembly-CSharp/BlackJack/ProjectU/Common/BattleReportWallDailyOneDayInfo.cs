@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class BattleReportWallDailyOneDayInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024jaA;
+	private DateTime _0024maA;
 
 	public List<BattleReportWallDataInfo> DataInfos = new List<BattleReportWallDataInfo>();
 
@@ -16,12 +16,12 @@ public class BattleReportWallDailyOneDayInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jaA;
+			return _0024maA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jaA = value;
+			_0024maA = value;
 		}
 	}
 }

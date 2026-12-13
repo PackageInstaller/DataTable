@@ -69,7 +69,7 @@ public class DelegateSlotItemUIController : UIControllerBase
 		ConfigDataDelegateMissionSlotInfo configDataDelegateMissionSlotInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionSlotInfo(num);
 		if (configDataDelegateMissionSlotInfo != null)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Delegate_SlotUnlockLevel);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_SlotUnlockLevel);
 			m_unlockLevelText.text = string.Format(format, configDataDelegateMissionSlotInfo.Level);
 		}
 	}
@@ -95,10 +95,10 @@ public class DelegateSlotItemUIController : UIControllerBase
 		{
 			if (_1 != null)
 			{
-				m_completeTime = _1._0024FlD();
-				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024elD());
-				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
-				UIUtility.SetHeadIcon(m_heroImage, _1._0024ilD());
+				m_completeTime = _1._0024VqD();
+				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024uqD());
+				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
+				UIUtility.SetHeadIcon(m_heroImage, _1._0024yqD());
 				UpdateLeftTime();
 			}
 			else
@@ -117,7 +117,7 @@ public class DelegateSlotItemUIController : UIControllerBase
 			{
 				m_completeTime = default;
 				ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1.m_id);
-				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
+				m_nameText.text = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey) : string.Empty);
 				UIUtility.SetHeadIcon(m_heroImage, _1.m_characters.GetValueSafely(0, 0));
 				UpdateLeftTime();
 			}
@@ -174,7 +174,7 @@ public class DelegateSlotItemUIController : UIControllerBase
 		{
 			return EState.Normal;
 		}
-		if (_1._0024HlD())
+		if (_1._0024XqD())
 		{
 			return EState.Complete;
 		}

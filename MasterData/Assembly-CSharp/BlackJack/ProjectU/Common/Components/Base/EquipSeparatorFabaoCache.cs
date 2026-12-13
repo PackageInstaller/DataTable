@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public class EquipSeparatorFabaoCache
 {
 	[CompilerGenerated]
-	private int _0024THb;
+	private int _0024TJb;
 
 	[CompilerGenerated]
-	private Dictionary<int, FaBaoEnchantSlotInfo> _0024uHb;
+	private Dictionary<int, FaBaoEnchantSlotInfo> _0024uJb;
 
 	public int FabaoId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024THb;
+			return _0024TJb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024THb = value;
+			_0024TJb = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class EquipSeparatorFabaoCache
 		[CompilerGenerated]
 		get
 		{
-			return _0024uHb;
+			return _0024uJb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024uHb = value;
+			_0024uJb = value;
 		}
 	}
 
@@ -45,7 +45,7 @@ public class EquipSeparatorFabaoCache
 		EnchantSlotInfos = new Dictionary<int, FaBaoEnchantSlotInfo>();
 	}
 
-	public FaBaoEnchantSlotInfo _0024QrB(int _1)
+	public FaBaoEnchantSlotInfo _0024LsB(int _1)
 	{
 		if (!EnchantSlotInfos.TryGetValue(_1, out var value))
 		{
@@ -54,9 +54,9 @@ public class EquipSeparatorFabaoCache
 		return value;
 	}
 
-	public void _0024rrB(int _1, int _1)
+	public void _0024msB(int _1, int _1)
 	{
-		if (_0024QrB(_1) == null)
+		if (_0024LsB(_1) == null)
 		{
 			FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = new FaBaoEnchantSlotInfo();
 			faBaoEnchantSlotInfo.CharacterId = _1;
@@ -65,15 +65,15 @@ public class EquipSeparatorFabaoCache
 		}
 	}
 
-	public void _0024RrB(int _1)
+	public void _0024MsB(int _1)
 	{
-		if (_0024QrB(_1) != null)
+		if (_0024LsB(_1) != null)
 		{
 			EnchantSlotInfos.Remove(_1);
 		}
 	}
 
-	public bool _0024srB(int _1)
+	public bool _0024nsB(int _1)
 	{
 		foreach (FaBaoEnchantSlotInfo value in EnchantSlotInfos.Values)
 		{

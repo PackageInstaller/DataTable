@@ -102,12 +102,12 @@ public class StoreRechargeWareItem : StoreItem<IRechargeDataItem>
 				if (_1.FreeCrystalNums != _1.GotCrystalNums)
 				{
 					m_uiExtraState.SetToUIStateExtra("Give");
-					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FreeCrystalNums);
+					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FreeCrystalNums);
 				}
 				else
 				{
 					m_uiExtraState.SetToUIStateExtra("Double");
-					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FreeCrystalNums);
+					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FreeCrystalNums);
 				}
 			}
 			else
@@ -123,7 +123,7 @@ public class StoreRechargeWareItem : StoreItem<IRechargeDataItem>
 		else
 		{
 			m_goSeldOut.SetActiveSafely(_1: false);
-			if (PlayerContext.GamePlayer._0024STD(_1.ID))
+			if (PlayerContext.GamePlayer._0024kzD(_1.ID))
 			{
 				m_bFirst = true;
 				if (_1.FirstCrystalNums > 0)
@@ -136,7 +136,7 @@ public class StoreRechargeWareItem : StoreItem<IRechargeDataItem>
 					{
 						m_uiExtraState.SetToUIStateExtra("Give");
 					}
-					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FirstCrystalNums);
+					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FirstCrystalNums);
 				}
 				else
 				{
@@ -150,7 +150,7 @@ public class StoreRechargeWareItem : StoreItem<IRechargeDataItem>
 				if (_1.FreeCrystalNums > 0)
 				{
 					m_uiExtraState.SetToUIStateExtra("Give");
-					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FreeCrystalNums);
+					m_txtExtraGet.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExtraBuyPresent), _1.FreeCrystalNums);
 				}
 				else
 				{

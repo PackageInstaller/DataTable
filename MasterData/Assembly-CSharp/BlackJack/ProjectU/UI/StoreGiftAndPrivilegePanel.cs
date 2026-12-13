@@ -62,7 +62,7 @@ public class StoreGiftAndPrivilegePanel
 			bool flag = value.GiftType == GiftType.GiftType_Item || value.GiftType == GiftType.GiftType_BackFlow || value.GiftType == GiftType.GiftType_Collection;
 			if (((value.StoreId == _1) & flag) && GameDoPay.CheckGoods(value.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024TTD(value.ID);
+				GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024lzD(value.ID);
 				if (StoreGiftPanel.IsValidGiftGood(value, giftStoreItem, currServerTime))
 				{
 					num++;
@@ -72,10 +72,10 @@ public class StoreGiftAndPrivilegePanel
 		StoreId fixedStoreIdByGift = StoreGiftUtility.GetFixedStoreIdByGift(_1);
 		if (fixedStoreIdByGift != StoreId.StoreId_None)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD((int)fixedStoreIdByGift);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)fixedStoreIdByGift);
 			if (fixedStore != null)
 			{
-				IEnumerable<FixedStoreItem> enumerable = fixedStore._0024Hib();
+				IEnumerable<FixedStoreItem> enumerable = fixedStore._0024kib();
 				if (enumerable != null)
 				{
 					foreach (FixedStoreItem item2 in enumerable)

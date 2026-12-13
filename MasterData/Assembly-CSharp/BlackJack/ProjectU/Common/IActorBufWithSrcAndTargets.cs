@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufWithSrcAndTargets
 {
-	BattleActorBase _0024WgC();
+	BattleActorBase _0024tKC();
 
-	List<BattleActorBase> _0024xgC();
+	List<BattleActorBase> _0024TKC();
 }

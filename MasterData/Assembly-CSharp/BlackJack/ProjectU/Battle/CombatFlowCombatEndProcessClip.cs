@@ -35,7 +35,7 @@ public class CombatFlowCombatEndProcessClip : ProcessClip
 				}
 			}
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.CombatFlow_OnCombatEnd, actorList, isLastSkillInPipeLine);
+		Singleton<EventManager>.Instance._0024wNb(EventID.CombatFlow_OnCombatEnd, actorList, isLastSkillInPipeLine);
 		End();
 	}
 }

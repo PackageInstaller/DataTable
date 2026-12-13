@@ -51,18 +51,18 @@ public class MiniGameShiLiPoAchievementItemUIController : UIControllerBase
 
 	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
 	{
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
+		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
 		if (m_achievementTitleText.text == null)
 		{
 			Debug.LogError("m_achievementTitleText.text is null!");
 			return;
 		}
-		m_achievementTitleText.text = ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey);
-		m_achievementId = _1._0024GBe();
+		m_achievementTitleText.text = ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
+		m_achievementId = _1._0024SHe();
 		FillRewardItem(configDataMissionInfo.DropReward);
-		ShowProgress(_1._0024HBe(), _1._0024iBe());
-		if (_1._0024hBe())
+		ShowProgress(_1._0024THe(), _1._0024uHe());
+		if (_1._0024tHe())
 		{
 			CreateNormalUIProcess().Start();
 		}
@@ -74,11 +74,11 @@ public class MiniGameShiLiPoAchievementItemUIController : UIControllerBase
 
 	public void UpdateView(ConfigDataMissionInfo _1)
 	{
-		m_achievementTitleText.text = ConfigDataUtils._0024kGb(_1.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_achievementTitleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		m_achievementId = _1.ID;
 		FillRewardItem(_1.DropReward);
-		int num = _1._0024Pjb(0);
+		int num = _1._0024tjb(0);
 		ShowProgress(num, num);
 		CreateDoneUIProcess().Start();
 	}

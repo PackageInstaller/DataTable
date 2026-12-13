@@ -23,9 +23,9 @@ public class EntrustInfo
 
 	private List<ItemInfo> m_itemList;
 
-	public string nameStr => ConfigDataUtils._0024kGb(config.NameStrKey);
+	public string nameStr => ConfigDataUtils._0024MGb(config.NameStrKey);
 
-	public string descStr => ConfigDataUtils._0024kGb(config.DesStrKey);
+	public string descStr => ConfigDataUtils._0024MGb(config.DesStrKey);
 
 	public bool needShowDialog => ConfigDataLoader.Instance.GetConfigDataDialogueInfo(dialogId) != null;
 
@@ -43,7 +43,7 @@ public class EntrustInfo
 			{
 				foreach (ConfigDataBattleAchievementInfo battleAchievementInfo in configDataBattleSceneInfo.BattleAchievementInfos)
 				{
-					targetStrList.Add(ConfigDataUtils._0024kGb(battleAchievementInfo.DescStrKey));
+					targetStrList.Add(ConfigDataUtils._0024MGb(battleAchievementInfo.DescStrKey));
 				}
 			}
 			return m_targetStrList;

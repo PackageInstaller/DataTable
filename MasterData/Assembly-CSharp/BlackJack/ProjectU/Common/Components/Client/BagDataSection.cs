@@ -12,17 +12,17 @@ public class BagDataSection : BagDataSectionBase, IClientDataSection, IDataSecti
 	{
 		ClearInitedData();
 		BagInfoDataSectionNtf bagInfoDataSectionNtf = _1 as BagInfoDataSectionNtf;
-		_0024kcb((ushort)bagInfoDataSectionNtf.Version);
+		_0024Lcb((ushort)bagInfoDataSectionNtf.Version);
 		foreach (ProBagItemInfo bagItemInfo in bagInfoDataSectionNtf.BagItemInfos)
 		{
-			BagItem bagItem = PBTransformer._0024MVb(bagItemInfo);
-			_0024Cqc(bagItem);
+			BagItem bagItem = PBTransformer._0024rVb(bagItemInfo);
+			_0024Xuc(bagItem);
 		}
 		foreach (ProSoulRemakeWaitSelectItemInfo waitSelectItemInfo in bagInfoDataSectionNtf.WaitSelectItemInfos)
 		{
 			m_soulRemakeWaitSelectItems.Add(new SoulRemakeWaitSelectItemInfo
 			{
-				SoulItem = (PBTransformer._0024MVb(waitSelectItemInfo.BagItemInfo) as SoulItemInfo),
+				SoulItem = (PBTransformer._0024rVb(waitSelectItemInfo.BagItemInfo) as SoulItemInfo),
 				IsNew = waitSelectItemInfo.IsNew
 			});
 		}

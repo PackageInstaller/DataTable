@@ -20,14 +20,14 @@ public class LTBFPanelCardUIController : LTBFPanelBaseUIController
 
 	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1.OperationalActivityParms.get_Item(0).P1);
-		if (cardPoolInfo._0024LKb() && !cardPoolInfo._0024nKb().Any())
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1.OperationalActivityParms.get_Item(0).P1);
+		if (cardPoolInfo._0024pKb() && !cardPoolInfo._0024QKb().Any())
 		{
-			Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, _1.ID);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
 		}
 	}
 

@@ -63,7 +63,7 @@ public class CelebrifyStoryMainUICtrl : UIControllerBase
 
 	public void UpdateView(CelebrityStoryEntryInfo _1)
 	{
-		SetStartGameButton(_1._0024dFb());
+		SetStartGameButton(_1._0024EFb());
 	}
 
 	private void OnQuitBntClick()

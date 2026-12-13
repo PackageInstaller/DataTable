@@ -11,7 +11,7 @@ public class CommonActorCompBasicPreset4SouShenMonsterRefiner : CommonActorCompB
 	{
 	}
 
-	public override IEnumerable<int> _0024OIC()
+	public override IEnumerable<int> _0024lnC()
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}

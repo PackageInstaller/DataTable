@@ -105,7 +105,7 @@ public class GuildBattleAttackUIController : UIControllerBase
 		m_easyObjectPool.GetPoolInfoByName("GuildBattleAttackItem").prefab = m_defendItem;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_totalDistanceDescText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleAttackDistanceDescTip);
+		m_totalDistanceDescText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleAttackDistanceDescTip);
 		m_distanceDescPanelCtrl.SetToUIStateExtra("Close", true);
 	}
 
@@ -139,7 +139,7 @@ public class GuildBattleAttackUIController : UIControllerBase
 		SelectedIndex = _1;
 		GuildBattleEntityGroupInfo.EntitySummary guildBattleEntitySummaryInfo = GuildBattleUtil.GetGuildBattleEntitySummaryInfo(_1);
 		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(_1);
-		m_titleText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleAttackTitle), guildBattleEntitySummaryInfo.GuildInfo.GuildName);
+		m_titleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleAttackTitle), guildBattleEntitySummaryInfo.GuildInfo.GuildName);
 		m_scoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.SuccessScore.ToString() : "0");
 		m_sweepCoinTxt.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.SuccessAddSweepCount.ToString() : "0");
 		m_sweepCoinImage.sprite = AssetUtility.GetSprite(GuildBattleUtil.GetSweepCoinIconPath());

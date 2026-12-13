@@ -6,103 +6,103 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompBagBase : IGamePlayerBagBase, IGamePlayerComp
 {
-	void _0024NcD(ItemType _1, int _1, int _1, GameFunctionType _1, string _1 = null);
+	void _0024mhD(ItemType _1, int _1, int _1, GameFunctionType _1, string _1 = null);
 
-	void _0024ocD(ItemType _1, int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
+	void _0024MhD(ItemType _1, int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
 
-	void _0024PcD(long _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
+	void _0024ohD(long _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
 
-	void _0024QcD(BagItem _1, GameFunctionType _1, string _1 = null);
+	void _0024phD(BagItem _1, GameFunctionType _1, string _1 = null);
 
-	void _0024rcD(IEnumerable<ItemInfo> _1, GameFunctionType _1, string _1 = null);
+	void _0024PhD(IEnumerable<ItemInfo> _1, GameFunctionType _1, string _1 = null);
 
-	void _0024rcD(IEnumerable<long> _1, GameFunctionType _1, string _1 = null);
+	void _0024PhD(IEnumerable<long> _1, GameFunctionType _1, string _1 = null);
 
-	void _0024RcD(ItemType _1, GameFunctionType _1, string _1 = null);
+	void _0024qhD(ItemType _1, GameFunctionType _1, string _1 = null);
 
-	bool _0024scD(BagType _1);
+	bool _0024QhD(BagType _1);
 
-	bool _0024ScD(BagType _1, int _1);
+	bool _0024rhD(BagType _1, int _1);
 
-	bool _0024TcD(out int _1);
+	bool _0024shD(out int _1);
 
-	void _0024XCD(long _1, int _1);
+	void _0024wHD(long _1, int _1);
 
-	void _0024yCD(long _1);
+	void _0024WHD(long _1);
 
-	List<SoulItemInfo> _0024YCD(int _1);
+	List<SoulItemInfo> _0024xHD(int _1);
 
-	void _0024wcD(long _1, int _1);
+	void _0024UhD(long _1, int _1);
 
-	void _0024WcD(long _1);
+	void _0024vhD(long _1);
 
-	Dictionary<long, int> _0024xcD();
+	Dictionary<long, int> _0024VhD();
 
-	bool _0024ycD(ItemType _1, int _1, int _1);
+	bool _0024WhD(ItemType _1, int _1, int _1);
 
-	bool _0024YcD(long _1, Predicate<InstanceBagItem> _1 = null);
+	bool _0024xhD(long _1, Predicate<InstanceBagItem> _1 = null);
 
-	bool _0024zcD(IEnumerable<long> _1, Predicate<InstanceBagItem> _1 = null);
+	bool _0024XhD(IEnumerable<long> _1, Predicate<InstanceBagItem> _1 = null);
 
-	void _0024bCD(BagType _1, GameFunctionType _1);
+	void _0024ZhD(BagType _1, GameFunctionType _1);
 
-	SoulItemInfo _0024UCD(long _1, int _1);
+	SoulItemInfo _0024tHD(long _1, int _1);
 
-	int _0024BCD(long _1);
+	int _0024aHD(long _1);
 
-	int _0024VCD(int _1, int _1, int _1);
+	int _0024uHD(int _1, int _1, int _1);
 
-	void _0024cCD();
+	void _0024AHD();
 
-	void _0024CCD();
+	void _0024bHD();
 
-	bool _0024cdD(IEnumerable<long> _1, bool _1, out HashSet<long> _1, out int _1);
+	bool _0024AiD(IEnumerable<long> _1, bool _1, out HashSet<long> _1, out int _1);
 
-	bool _0024ECD(long _1, bool _1, out int _1);
+	bool _0024dHD(long _1, bool _1, out int _1);
 
-	bool _0024fCD(IEnumerable<long> _1, bool _1, out HashSet<long> _1, out int _1);
+	bool _0024DHD(IEnumerable<long> _1, bool _1, out HashSet<long> _1, out int _1);
 
-	long _0024FCD(int _1);
+	long _0024eHD(int _1);
 
-	void _0024dCD(Action<BagItem> _1, ItemType _1, int _1);
+	void _0024BHD(Action<BagItem> _1, ItemType _1, int _1);
 
-	void _0024DCD(Action<BagItem> _1, ItemType _1, int _1);
+	void _0024cHD(Action<BagItem> _1, ItemType _1, int _1);
 
-	void _0024eCD(BagItem _1);
+	void _0024CHD(BagItem _1);
 
-	int _0024fdD(int _1);
+	int _0024DiD(int _1);
 
-	int _0024gpd();
+	int _0024kTd();
 
-	void _0024FdD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
+	void _0024eiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
 
-	int _0024gdD(int _1);
+	int _0024EiD(int _1);
 
-	int _0024GdD();
+	int _0024fiD();
 
-	void _0024hdD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
+	void _0024FiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
 
-	int _0024Gpd(int _1);
+	int _0024KTd(int _1);
 
-	int _0024HdD();
+	int _0024giD();
 
-	void _0024idD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
+	void _0024GiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
 
-	int _0024IdD(int _1);
+	int _0024hiD(int _1);
 
-	int _0024jdD();
+	int _0024HiD();
 
-	void _0024JdD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
+	void _0024iiD(int _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
 
-	List<int> _0024KdD(int _1, StarCrystalSlotType _1);
+	List<int> _0024jiD(int _1, StarCrystalSlotType _1);
 
-	int _0024ldD(StarCrystalSlotType _1);
+	int _0024JiD(StarCrystalSlotType _1);
 
-	int _0024LdD();
+	int _0024kiD();
 
-	int _0024mdD();
+	int _0024KiD();
 
-	int _0024MdD();
+	int _0024liD();
 
-	void _0024ndD(int _1, StarCrystalSlotType _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
+	void _0024LiD(int _1, StarCrystalSlotType _1, int _1, GameFunctionType _1, string _1 = null, string _1 = null);
 }

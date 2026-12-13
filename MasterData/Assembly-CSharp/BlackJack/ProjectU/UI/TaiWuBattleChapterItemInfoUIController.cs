@@ -399,7 +399,7 @@ public class TaiWuBattleChapterItemInfoUIController : UIControllerBase
 	{
 		if (_1 != null && GameStaticVar.gamePlayer != null)
 		{
-			return GameStaticVar.gamePlayer._0024WTD(_1.ID);
+			return GameStaticVar.gamePlayer._0024ozD(_1.ID);
 		}
 		return false;
 	}

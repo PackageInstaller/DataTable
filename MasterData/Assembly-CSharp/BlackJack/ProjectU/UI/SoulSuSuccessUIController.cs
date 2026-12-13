@@ -63,7 +63,7 @@ public class SoulSuSuccessUIController : UIControllerBase
 			SoulSuSuccessPropUICtrl soulSuSuccessPropUICtrl = m_itemPool.Refresh(i, out var _);
 			CommonPropertyInfo commonPropertyInfo = _1.AdvanceProperties.get_Item(i);
 			KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = source.FirstOrDefault((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Value.UnlockCount > i);
-			GameStaticVar.gamePlayer._0024ddD(_1, (int)commonPropertyInfo.Id);
+			GameStaticVar.gamePlayer._0024BiD(_1, (int)commonPropertyInfo.Id);
 			bool flag = _1?.Contains((int)commonPropertyInfo.Id) ?? false;
 			if (keyValuePair.Value != null)
 			{

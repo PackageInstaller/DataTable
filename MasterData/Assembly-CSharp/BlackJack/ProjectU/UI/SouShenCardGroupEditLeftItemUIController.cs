@@ -54,7 +54,7 @@ public class SouShenCardGroupEditLeftItemUIController : ScrollItemBaseUIControll
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			projectUPlayerContext.GamePlayer._0024czD(_1);
+			projectUPlayerContext.GamePlayer._0024aEe(_1);
 		}
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{

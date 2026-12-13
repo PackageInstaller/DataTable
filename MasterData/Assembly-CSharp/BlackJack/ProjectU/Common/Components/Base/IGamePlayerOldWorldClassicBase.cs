@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerOldWorldClassicBase
 {
-	bool _0024lxD();
+	bool _0024jCe();
 
-	bool _0024LxD();
+	bool _0024JCe();
 
-	void _0024mxD(out List<ItemInfo> _1, out int _1, out int _1);
+	void _0024kCe(out List<ItemInfo> _1, out int _1, out int _1);
 
-	bool _0024MxD(GameFunctionType _1, out int _1);
+	bool _0024KCe(GameFunctionType _1, out int _1);
 
-	bool _0024nxD(out int _1);
+	bool _0024lCe(out int _1);
 }

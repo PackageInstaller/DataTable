@@ -143,25 +143,25 @@ public class GuildExpeditUIControllerNew : UIControllerBase
 		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
 		m_stateCtrl.SetToUIStateExtra("Show");
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024HSd() != null)
+		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024mxd() != null)
 		{
-			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc()?._0024Ewc(_1.ID);
+			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()?._0024AAC(_1.ID);
 			GuildExpeditBossState expeditBossState = GuildUIUtilExpedit.GetExpeditBossState(_1.ID);
 			m_lbBoss = iLBExpeditionBossBase;
 			m_combatStage.SetActiveSafely(expeditBossState == GuildExpeditBossState.waitFight);
 			m_stateTxt.text = expeditBossState switch
 			{
-				GuildExpeditBossState.fighting => ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditUnderway), 
-				GuildExpeditBossState.waitFight => ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditPrepared), 
-				_ => ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditEnd), 
+				GuildExpeditBossState.fighting => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditUnderway), 
+				GuildExpeditBossState.waitFight => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditPrepared), 
+				_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditEnd), 
 			};
 			UpdateTime();
 			InvokeRepeating("UpdateTime", 0f, 1f);
-			string text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 			m_bossBattle.text = _1.Fight.ToString();
 			m_bossNametxt.text = text;
-			m_bossValuetxt.text = ConfigDataUtils._0024kGb(_1.LevelDescStrKey);
-			int num = iLBExpeditionBossBase?._0024xVc() ?? 0;
+			m_bossValuetxt.text = ConfigDataUtils._0024MGb(_1.LevelDescStrKey);
+			int num = iLBExpeditionBossBase?._0024taC() ?? 0;
 			m_teamBattle.text = num.ToString();
 			m_bossBattleTarget.text = _1.Fight.ToString();
 			m_bossSlider.value = (float)num / ((float)_1.Fight * 1f);
@@ -192,13 +192,13 @@ public class GuildExpeditUIControllerNew : UIControllerBase
 	private void UpdateTime()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024HSd() != null && projectUPlayerContext.GamePlayer._0024HSd()._0024vwc() != null)
+		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024mxd() != null && projectUPlayerContext.GamePlayer._0024mxd()._0024rAC() != null)
 		{
-			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc()._0024Ewc(m_bossInfo.ID);
+			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()._0024AAC(m_bossInfo.ID);
 			if (iLBExpeditionBossBase != null)
 			{
-				string text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024ZVc() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
-				string text2 = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024awc() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				string text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024VaC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				string text2 = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024waC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
 				m_combatTimeTxt.text = text;
 				m_underBattle.UpdateTime(text2);
 			}

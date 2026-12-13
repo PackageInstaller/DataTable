@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class CondBufFilterHelper
 {
-	public static ICondBufFilter _0024DzA(IBattleCompOwner _1, CondBufFilterType _1, List<int> _1)
+	public static ICondBufFilter _0024fzA(IBattleCompOwner _1, CondBufFilterType _1, List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{

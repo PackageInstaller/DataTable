@@ -12,7 +12,7 @@ public static class ConfigDataClimbTowerTriggerInfoReflection
 
 	static ConfigDataClimbTowerTriggerInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhQ2xpbWJUb3dlclRyaWdnZXJJbmZvLnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byJXCh9Db25maWdEYXRhQ2xpbWJUb3dlclRyaWdn\n            ZXJJbmZvEgoKAklEGAIgASgFEhYKDkJhdHRsZUxldmVsSWRzGAMgAygFEhAK\n            CFRyaWdnZXJzGAQgAygFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhQ2xpbWJUb3dlclRyaWdnZXJJbmZvLnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byJXCh9Db25maWdEYXRhQ2xpbWJUb3dlclRyaWdn\r\n            ZXJJbmZvEgoKAklEGAIgASgFEhYKDkJhdHRsZUxldmVsSWRzGAMgAygFEhAK\r\n            CFRyaWdnZXJzGAQgAygFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

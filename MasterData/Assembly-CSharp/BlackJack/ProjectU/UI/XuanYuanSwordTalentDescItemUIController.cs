@@ -23,7 +23,7 @@ public class XuanYuanSwordTalentDescItemUIController : UIControllerBase
 			return;
 		}
 		m_stateCtrl.SetToUIStateExtra("normal");
-		m_descText.text = ConfigDataUtils._0024kGb(configDataClimbTowerTalentInfo.EffectDescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataClimbTowerTalentInfo.EffectDescStrKey);
 	}
 
 	public void SetMaxLevel()

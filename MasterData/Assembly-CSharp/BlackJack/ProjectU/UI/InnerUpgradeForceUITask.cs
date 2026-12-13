@@ -120,7 +120,7 @@ public class InnerUpgradeForceUITask : UITask
 			return;
 		}
 		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024QHD(m_charId, _1, out _2);
+		bool flag = projectUPlayerContext.GamePlayer._0024GnD(m_charId, _1, out _2);
 		Debug.Log("InnerUpgrade OnInnerForceRefinedUnitLight errCode=" + _2 + " canLight=" + flag + " slotId=" + _1 + " charId=" + m_charId);
 		if (flag)
 		{
@@ -158,8 +158,8 @@ public class InnerUpgradeForceUITask : UITask
 
 	private void CheckOpenRefinedCompleteUITask()
 	{
-		InnerForceRefinedInfo innerForceRefinedInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024Yhd();
-		if (innerForceRefinedInfo == null || !innerForceRefinedInfo._0024Bjb())
+		InnerForceRefinedInfo innerForceRefinedInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024bmd();
+		if (innerForceRefinedInfo == null || !innerForceRefinedInfo._0024ejb())
 		{
 			return;
 		}

@@ -31,14 +31,14 @@ public class JianghuPracticeEditLeftPanelCtrl : UIControllerBase
 		m_condsCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEventCondPanelUICtrl>(m_listPanel);
 		m_herosCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEventHeroListUICtrl>(m_heroListPanel);
 		m_herosCtrl.actionAfterActorClick += OnActorSelectionChanged;
-		Singleton<EventManager>.Instance._0024oNb<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
-		Singleton<EventManager>.Instance._0024MNb(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
+		Singleton<EventManager>.Instance._0024RNb<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
+		Singleton<EventManager>.Instance._0024qNb(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
 	}
 
 	public void UnRegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
-		Singleton<EventManager>.Instance._0024QNb<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
+		Singleton<EventManager>.Instance._0024SNb(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
+		Singleton<EventManager>.Instance._0024uNb<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
 		m_herosCtrl.UnRegisterListener();
 	}
 

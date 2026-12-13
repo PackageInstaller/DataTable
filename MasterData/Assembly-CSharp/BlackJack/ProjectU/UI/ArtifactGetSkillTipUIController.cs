@@ -41,16 +41,16 @@ public sealed class ArtifactGetSkillTipUIController : UIControllerBase
 
 	public void UpdateView(int _1, int _1)
 	{
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
 		{
 			Debug.LogError("in ShowItem, staticActor is null!");
 			return;
 		}
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024rGd(_1);
-		int num = ((staticActor._0024FJC() <= 0) ? 1 : staticActor._0024FJC());
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor._0024Tld(_1);
+		int num = ((staticActor._0024coC() <= 0) ? 1 : staticActor._0024coC());
 		ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = characterDivineWeaponEnhanceUnitInfo.GetLevelConf(num);
-		m_nameText.text = ConfigDataUtils._0024kGb(levelConf.NameStrKey);
-		m_dscribeText.text = ConfigDataUtils._0024kGb(levelConf.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(levelConf.NameStrKey);
+		m_dscribeText.text = ConfigDataUtils._0024MGb(levelConf.DescStrKey);
 		m_valueText.text = UIUtility.GetChineseNumbers(num);
 		m_soulImage.sprite = AssetUtility.GetSprite(levelConf.Icon);
 	}

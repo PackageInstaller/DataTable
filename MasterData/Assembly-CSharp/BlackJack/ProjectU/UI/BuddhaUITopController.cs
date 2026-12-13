@@ -58,7 +58,7 @@ public class BuddhaUITopController : MonoBehaviour
 			m_currencyCtrl.UpdatePlayerResource();
 			return;
 		}
-		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024pFD(_1.BuddhaId) : 0);
+		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024NKD(_1.BuddhaId) : 0);
 		m_consumeTxt.text = num.ToString();
 		if (m_itemCnf != null && null != m_consumeImg)
 		{

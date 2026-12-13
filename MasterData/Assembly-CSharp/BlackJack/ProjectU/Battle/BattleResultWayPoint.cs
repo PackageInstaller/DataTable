@@ -14,13 +14,13 @@ public class BattleResultWayPoint : BattleResultLocal
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024LrD(m_eventId);
+		return GameStaticVar.gamePlayer._0024dWD(m_eventId);
 	}
 
 	protected override void OnInit()
 	{
-		m_wayPointId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_eventId = GameStaticVar.gamePlayer._0024Gfd(1);
+		m_wayPointId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_eventId = GameStaticVar.gamePlayer._0024IJd(1);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

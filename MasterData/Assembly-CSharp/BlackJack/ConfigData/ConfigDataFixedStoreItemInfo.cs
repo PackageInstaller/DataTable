@@ -604,7 +604,7 @@ public sealed class ConfigDataFixedStoreItemInfo : IMessage<ConfigDataFixedStore
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFixedStoreItemInfo()

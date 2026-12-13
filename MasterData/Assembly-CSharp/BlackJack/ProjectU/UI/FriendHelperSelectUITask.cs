@@ -161,7 +161,7 @@ public class FriendHelperSelectUITask(string _1) : UITask(_1)
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(friendAidSelectCharacterNetTask2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(friendAidSelectCharacterNetTask2.Result));
 				}
 			}
 		};
@@ -178,12 +178,12 @@ public class FriendHelperSelectUITask(string _1) : UITask(_1)
 			{
 				if (friendAidGetCharacterListNetTask2.Result == 0)
 				{
-					m_friendHelperActorList.AddRange(m_playerContext.GamePlayer._0024Gsd());
+					m_friendHelperActorList.AddRange(m_playerContext.GamePlayer._0024KWd());
 					m_mainCtrl.UpdateFriendHelperSelectPanel(m_friendHelperActorList);
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(friendAidGetCharacterListNetTask2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(friendAidGetCharacterListNetTask2.Result));
 				}
 			}
 		};

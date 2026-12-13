@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class MountainCurrentNodeState
 {
 	[CompilerGenerated]
-	private MountainNodeInfo _0024XJA;
+	private MountainNodeInfo _0024iKA;
 
 	[CompilerGenerated]
-	private int _0024yJA;
+	private int _0024IKA;
 
 	[CompilerGenerated]
-	private int _0024YJA;
+	private int _0024jKA;
 
 	[CompilerGenerated]
-	private int _0024zJA;
+	private int _0024JKA;
 
 	[CompilerGenerated]
-	private bool _0024ZJA;
+	private bool _0024kKA;
 
 	[CompilerGenerated]
-	private int _0024akA;
+	private int _0024KKA;
 
 	public List<int> ShopBoughtIndexes = new List<int>();
 
@@ -30,12 +30,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024XJA;
+			return _0024iKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XJA = value;
+			_0024iKA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024yJA;
+			return _0024IKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yJA = value;
+			_0024IKA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024YJA;
+			return _0024jKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YJA = value;
+			_0024jKA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024zJA;
+			return _0024JKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zJA = value;
+			_0024JKA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZJA;
+			return _0024kKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZJA = value;
+			_0024kKA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024akA;
+			return _0024KKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024akA = value;
+			_0024KKA = value;
 		}
 	}
 

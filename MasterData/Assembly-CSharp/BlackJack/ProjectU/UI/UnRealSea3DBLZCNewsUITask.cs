@@ -113,7 +113,7 @@ public class UnRealSea3DBLZCNewsUITask(string _1) : UITask(_1)
 			Debug.LogError("UnRealSea3DBLZCNewsUITask OnGetItemReward settingCnf is null,id:" + m_settingId);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024fuD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2))
+		if (!GameStaticVar.gamePlayer._0024WzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

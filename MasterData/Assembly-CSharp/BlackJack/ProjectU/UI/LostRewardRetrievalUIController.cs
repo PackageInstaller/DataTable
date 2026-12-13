@@ -88,7 +88,7 @@ public class LostRewardRetrievalUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_retrievalInfo = GameStaticVar.gamePlayer._0024BED();
+		m_retrievalInfo = GameStaticVar.gamePlayer._0024aJD();
 		if (m_retrievalInfo != null)
 		{
 			if (m_tickTimeCoroutine != null)
@@ -104,7 +104,7 @@ public class LostRewardRetrievalUIController : UIControllerBase
 			}
 			m_itemPool.Deactive();
 			m_rewardList.Clear();
-			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024Vtd(_1: false);
+			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024Fyd(_1: false);
 			if (enumerable != null)
 			{
 				CommonLogicUtil.CovertDropIdsToBagItem(enumerable, m_rewardList);
@@ -116,7 +116,7 @@ public class LostRewardRetrievalUIController : UIControllerBase
 				m_itemPool.Allocate(out var _, m_freeRewardContainer).SetItemData(bagItem, m_retrievalInfo.CommonRetrieval);
 			}
 			m_rewardList.Clear();
-			IEnumerable<int> enumerable2 = GameStaticVar.gamePlayer._0024Vtd(_1: true);
+			IEnumerable<int> enumerable2 = GameStaticVar.gamePlayer._0024Fyd(_1: true);
 			if (enumerable2 != null)
 			{
 				CommonLogicUtil.CovertDropIdsToBagItem(enumerable2, m_rewardList);

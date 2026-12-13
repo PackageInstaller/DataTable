@@ -6,160 +6,160 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BuddhaDataContainerBase : IBuddhaDataContainerBase
 {
-	private BuddhaDataSectionBase _0024pOb;
+	private BuddhaDataSectionBase _0024LRb;
 
-	public virtual void _0024cZd(BuddhaDataSectionBase _1)
+	public virtual void _0024ZeD(BuddhaDataSectionBase _1)
 	{
-		_0024pOb = _1;
+		_0024LRb = _1;
 	}
 
-	public BuddhaLevelInfo _0024Eoe(int _1)
+	public BuddhaLevelInfo _0024Yue(int _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		int buddhaId = configDataBuddhaAffixLevelInfo.BuddhaId;
-		if (!_0024pOb.m_buddhaId2Infos.ContainsKey(buddhaId))
+		if (!_0024LRb.m_buddhaId2Infos.ContainsKey(buddhaId))
 		{
 			return null;
 		}
-		return _0024pOb.m_buddhaId2Infos.get_Item(buddhaId)._0024aFb(configDataBuddhaAffixLevelInfo.Group, _1);
+		return _0024LRb.m_buddhaId2Infos.get_Item(buddhaId)._0024BFb(configDataBuddhaAffixLevelInfo.Group, _1);
 	}
 
-	public BuddhaUnitInfo _0024foe(int _1)
+	public BuddhaUnitInfo _0024zue(int _1)
 	{
-		if (_0024pOb.m_buddhaId2Infos.ContainsKey(_1))
+		if (_0024LRb.m_buddhaId2Infos.ContainsKey(_1))
 		{
-			return _0024pOb.m_buddhaId2Infos.get_Item(_1);
+			return _0024LRb.m_buddhaId2Infos.get_Item(_1);
 		}
 		return null;
 	}
 
-	public Dictionary<int, BuddhaUnitInfo> _0024Foe()
+	public Dictionary<int, BuddhaUnitInfo> _0024Zue()
 	{
-		return _0024pOb.m_buddhaId2Infos;
+		return _0024LRb.m_buddhaId2Infos;
 	}
 
-	public void _0024WNe(int _1, int _1)
+	public void _0024Que(int _1, int _1)
 	{
-		_0024jOc(_1);
-		_0024Eoe(_1).HighestDifficulty = _1;
-		_0024pOb._0024scd();
+		_0024bSc(_1);
+		_0024Yue(_1).HighestDifficulty = _1;
+		_0024LRb._0024uGd();
 	}
 
-	public int _0024xNe(int _1)
+	public int _0024rue(int _1)
 	{
-		return _0024Eoe(_1)?.HighestDifficulty ?? 0;
+		return _0024Yue(_1)?.HighestDifficulty ?? 0;
 	}
 
-	public void _0024XNe(int _1, int _1)
+	public void _0024Rue(int _1, int _1)
 	{
-		_0024jOc(_1);
-		_0024Eoe(_1).Score = _1;
-		_0024pOb._0024scd();
+		_0024bSc(_1);
+		_0024Yue(_1).Score = _1;
+		_0024LRb._0024uGd();
 	}
 
-	public int _0024yNe(int _1)
+	public int _0024sue(int _1)
 	{
-		return _0024Eoe(_1)?.Score ?? 0;
+		return _0024Yue(_1)?.Score ?? 0;
 	}
 
-	public List<int> _0024YNe(int _1)
+	public List<int> _0024Sue(int _1)
 	{
-		return _0024Eoe(_1)?.CurSelectedOurAffixIds;
+		return _0024Yue(_1)?.CurSelectedOurAffixIds;
 	}
 
-	public void _0024zNe(int _1, List<int> _1)
+	public void _0024tue(int _1, List<int> _1)
 	{
-		_0024jOc(_1);
-		BuddhaLevelInfo buddhaLevelInfo = _0024Eoe(_1);
+		_0024bSc(_1);
+		BuddhaLevelInfo buddhaLevelInfo = _0024Yue(_1);
 		buddhaLevelInfo.CurSelectedOurAffixIds.Clear();
 		buddhaLevelInfo.CurSelectedOurAffixIds.AddRange(_1);
-		_0024pOb._0024scd();
+		_0024LRb._0024uGd();
 	}
 
-	public List<int> _0024ZNe(int _1)
+	public List<int> _0024Tue(int _1)
 	{
-		return _0024Eoe(_1)?.CurSelectedEnemyAffixIds;
+		return _0024Yue(_1)?.CurSelectedEnemyAffixIds;
 	}
 
-	public void _0024aoe(int _1, List<int> _1)
+	public void _0024uue(int _1, List<int> _1)
 	{
-		_0024jOc(_1);
-		BuddhaLevelInfo buddhaLevelInfo = _0024Eoe(_1);
+		_0024bSc(_1);
+		BuddhaLevelInfo buddhaLevelInfo = _0024Yue(_1);
 		buddhaLevelInfo.CurSelectedEnemyAffixIds.Clear();
 		buddhaLevelInfo.CurSelectedEnemyAffixIds.AddRange(_1);
-		_0024pOb._0024scd();
+		_0024LRb._0024uGd();
 	}
 
-	public void _0024Aoe(int _1, int _1)
+	public void _0024Uue(int _1, int _1)
 	{
-		_0024JOc(_1);
-		_0024pOb.m_buddhaId2Infos.get_Item(_1).BoughtAffixIds.Add(_1);
-		_0024pOb._0024scd();
+		_0024BSc(_1);
+		_0024LRb.m_buddhaId2Infos.get_Item(_1).BoughtAffixIds.Add(_1);
+		_0024LRb._0024uGd();
 	}
 
-	public List<int> _0024boe(int _1)
+	public List<int> _0024vue(int _1)
 	{
-		if (_0024pOb.m_buddhaId2Infos.ContainsKey(_1))
+		if (_0024LRb.m_buddhaId2Infos.ContainsKey(_1))
 		{
-			return _0024pOb.m_buddhaId2Infos.get_Item(_1).BoughtAffixIds;
+			return _0024LRb.m_buddhaId2Infos.get_Item(_1).BoughtAffixIds;
 		}
 		return null;
 	}
 
-	public int _0024Boe(int _1)
+	public int _0024Vue(int _1)
 	{
-		if (_0024pOb.m_buddhaId2Infos.ContainsKey(_1))
+		if (_0024LRb.m_buddhaId2Infos.ContainsKey(_1))
 		{
-			return _0024pOb.m_buddhaId2Infos.get_Item(_1).SupportPoint;
+			return _0024LRb.m_buddhaId2Infos.get_Item(_1).SupportPoint;
 		}
 		return 0;
 	}
 
-	public void _0024coe(int _1, int _1)
+	public void _0024wue(int _1, int _1)
 	{
-		_0024JOc(_1);
-		_0024pOb.m_buddhaId2Infos.get_Item(_1).SupportPoint = _1;
-		_0024pOb._0024scd();
+		_0024BSc(_1);
+		_0024LRb.m_buddhaId2Infos.get_Item(_1).SupportPoint = _1;
+		_0024LRb._0024uGd();
 	}
 
-	public DateTime _0024Coe(int _1)
+	public DateTime _0024Wue(int _1)
 	{
-		if (_0024pOb.m_buddhaId2Infos.TryGetValue(_1, out var value))
+		if (_0024LRb.m_buddhaId2Infos.TryGetValue(_1, out var value))
 		{
 			return value.NextRefreshTime;
 		}
 		return DateTime.MinValue;
 	}
 
-	public void _0024doe(int _1, DateTime _1)
+	public void _0024xue(int _1, DateTime _1)
 	{
-		_0024JOc(_1);
-		_0024pOb.m_buddhaId2Infos.get_Item(_1).NextRefreshTime = _1;
-		_0024pOb._0024scd();
+		_0024BSc(_1);
+		_0024LRb.m_buddhaId2Infos.get_Item(_1).NextRefreshTime = _1;
+		_0024LRb._0024uGd();
 	}
 
-	public int _0024Doe(int _1)
+	public int _0024Xue(int _1)
 	{
-		if (_0024pOb.m_buddhaId2Infos.ContainsKey(_1))
+		if (_0024LRb.m_buddhaId2Infos.ContainsKey(_1))
 		{
-			return _0024pOb.m_buddhaId2Infos.get_Item(_1).TodayDailyLevelId;
+			return _0024LRb.m_buddhaId2Infos.get_Item(_1).TodayDailyLevelId;
 		}
 		return -1;
 	}
 
-	public void _0024eoe(int _1, int _1)
+	public void _0024yue(int _1, int _1)
 	{
-		_0024JOc(_1);
-		_0024pOb.m_buddhaId2Infos.get_Item(_1).TodayDailyLevelId = _1;
-		_0024pOb._0024scd();
+		_0024BSc(_1);
+		_0024LRb.m_buddhaId2Infos.get_Item(_1).TodayDailyLevelId = _1;
+		_0024LRb._0024uGd();
 	}
 
-	protected void _0024jOc(int _1)
+	protected void _0024bSc(int _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		int buddhaId = configDataBuddhaAffixLevelInfo.BuddhaId;
-		_0024JOc(buddhaId);
-		BuddhaUnitInfo buddhaUnitInfo = _0024pOb.m_buddhaId2Infos.get_Item(buddhaId);
+		_0024BSc(buddhaId);
+		BuddhaUnitInfo buddhaUnitInfo = _0024LRb.m_buddhaId2Infos.get_Item(buddhaId);
 		if (!buddhaUnitInfo.LevelGroupId2Infos.ContainsKey(configDataBuddhaAffixLevelInfo.Group))
 		{
 			buddhaUnitInfo.LevelGroupId2Infos.set_Item(configDataBuddhaAffixLevelInfo.Group, new BuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group));
@@ -171,37 +171,37 @@ public class BuddhaDataContainerBase : IBuddhaDataContainerBase
 		}
 	}
 
-	protected void _0024JOc(int _1)
+	protected void _0024BSc(int _1)
 	{
-		if (!_0024pOb.m_buddhaId2Infos.ContainsKey(_1))
+		if (!_0024LRb.m_buddhaId2Infos.ContainsKey(_1))
 		{
-			_0024pOb.m_buddhaId2Infos.set_Item(_1, new BuddhaUnitInfo(_1));
+			_0024LRb.m_buddhaId2Infos.set_Item(_1, new BuddhaUnitInfo(_1));
 		}
 	}
 
-	public void _0024goe()
+	public void _0024aUe()
 	{
-		_0024pOb.m_buddhaHighestInfos.Clear();
-		_0024pOb._0024scd();
+		_0024LRb.m_buddhaHighestInfos.Clear();
+		_0024LRb._0024uGd();
 	}
 
-	public BuddhaHighestInfo _0024Goe(OldRegionCopyBattleType _1)
+	public BuddhaHighestInfo _0024AUe(OldRegionCopyBattleType _1)
 	{
-		return _0024pOb.m_buddhaHighestInfos.Find((BuddhaHighestInfo buddhaHighestInfo) => buddhaHighestInfo.Type == _1);
+		return _0024LRb.m_buddhaHighestInfos.Find((BuddhaHighestInfo buddhaHighestInfo) => buddhaHighestInfo.Type == _1);
 	}
 
-	public void _0024hoe(OldRegionCopyBattleType _1, int _1)
+	public void _0024bUe(OldRegionCopyBattleType _1, int _1)
 	{
-		_0024kOc(_1);
-		_0024Goe(_1).Difficulty = _1;
-		_0024pOb._0024scd();
+		_0024cSc(_1);
+		_0024AUe(_1).Difficulty = _1;
+		_0024LRb._0024uGd();
 	}
 
-	public void _0024Hoe(OldRegionCopyBattleType _1, IEnumerable<int> _1)
+	public void _0024BUe(OldRegionCopyBattleType _1, IEnumerable<int> _1)
 	{
-		_0024kOc(_1);
+		_0024cSc(_1);
 		bool flag = false;
-		BuddhaHighestInfo buddhaHighestInfo = _0024Goe(_1);
+		BuddhaHighestInfo buddhaHighestInfo = _0024AUe(_1);
 		foreach (int item in _1)
 		{
 			if (!buddhaHighestInfo.BattleAchievementIndexes.Contains(item))
@@ -212,15 +212,15 @@ public class BuddhaDataContainerBase : IBuddhaDataContainerBase
 		}
 		if (flag)
 		{
-			_0024pOb._0024scd();
+			_0024LRb._0024uGd();
 		}
 	}
 
-	public void _0024ioe(OldRegionCopyBattleType _1, IEnumerable<int> _1)
+	public void _0024cUe(OldRegionCopyBattleType _1, IEnumerable<int> _1)
 	{
-		_0024kOc(_1);
+		_0024cSc(_1);
 		bool flag = false;
-		BuddhaHighestInfo buddhaHighestInfo = _0024Goe(_1);
+		BuddhaHighestInfo buddhaHighestInfo = _0024AUe(_1);
 		foreach (int item in _1)
 		{
 			if (!buddhaHighestInfo.MissionIndexes.Contains(item))
@@ -231,27 +231,27 @@ public class BuddhaDataContainerBase : IBuddhaDataContainerBase
 		}
 		if (flag)
 		{
-			_0024pOb._0024scd();
+			_0024LRb._0024uGd();
 		}
 	}
 
-	protected void _0024kOc(OldRegionCopyBattleType _1)
+	protected void _0024cSc(OldRegionCopyBattleType _1)
 	{
-		if (_0024Goe(_1) == null)
+		if (_0024AUe(_1) == null)
 		{
-			_0024pOb.m_buddhaHighestInfos.Add(new BuddhaHighestInfo(_1));
-			_0024pOb._0024scd();
+			_0024LRb.m_buddhaHighestInfos.Add(new BuddhaHighestInfo(_1));
+			_0024LRb._0024uGd();
 		}
 	}
 
-	public bool _0024Ioe()
+	public bool _0024CUe()
 	{
-		return _0024pOb.m_isHighestInfosInit;
+		return _0024LRb.m_isHighestInfosInit;
 	}
 
-	public void _0024joe(bool _1)
+	public void _0024dUe(bool _1)
 	{
-		_0024pOb.m_isHighestInfosInit = _1;
-		_0024pOb._0024scd();
+		_0024LRb.m_isHighestInfosInit = _1;
+		_0024LRb._0024uGd();
 	}
 }

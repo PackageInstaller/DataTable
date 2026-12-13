@@ -30,6 +30,6 @@ public class HuanShouJieJinInfoUnlockCtrl : UIControllerBase
 	public void UpdateInfo(ConfigDataSBSectHuanShouBaseInfo _1)
 	{
 		string seasonLvName = HuanShouUtils.GetSeasonLvName(_1.UnlockSectLevel);
-		m_unlockText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg9), seasonLvName);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg9), seasonLvName);
 	}
 }

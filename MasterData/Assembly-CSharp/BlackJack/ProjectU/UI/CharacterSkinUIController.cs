@@ -214,7 +214,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 			{
 				return m_characterShowInfo.m_info;
 			}
-			return m_playerContext.GamePlayer._0024ahD(m_skinConfInfo.OwnCharShowInfo.OwnerCharId) as StaticActor;
+			return m_playerContext.GamePlayer._0024qmD(m_skinConfInfo.OwnCharShowInfo.OwnerCharId) as StaticActor;
 		}
 	}
 
@@ -238,7 +238,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 			{
 				if (m_curSkinItemCtrl == null)
 				{
-					return m_characterShowInfo.m_info._0024ReC();
+					return m_characterShowInfo.m_info._0024NIC();
 				}
 				if (m_curSkinItemCtrl.SkinItemInfo.m_groupConf != null && m_curSkinItemCtrl.SkinItemInfo.m_groupConf.SKinIds.Count > m_showGroupIndex && m_showGroupIndex != -1)
 				{
@@ -453,7 +453,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		if (!string.IsNullOrEmpty(_1))
 		{
 			DateTime.TryParse(_1, out result);
-			if (result > m_playerContext.GamePlayer._0024RDD())
+			if (result > m_playerContext.GamePlayer._0024qID())
 			{
 				return true;
 			}
@@ -495,7 +495,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		GetAllSkin(ref );
 		if (staticActor != null)
 		{
-			hashSet = staticActor._0024jGd();
+			hashSet = staticActor._0024Lld();
 		}
 		foreach (CharacterSkinItemInfo item in )
 		{
@@ -524,12 +524,12 @@ public sealed class CharacterSkinUIController : UIControllerBase
 			{
 				if (!flag)
 				{
-					flag3 = itemHeadShowSkinConf != null && staticActor._0024ReC() == itemHeadShowSkinConf.ID;
+					flag3 = itemHeadShowSkinConf != null && staticActor._0024NIC() == itemHeadShowSkinConf.ID;
 				}
 				else
 				{
-					ConfigDataCharacterSkinInfo configDataCharacterSkinInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(staticActor._0024ReC());
-					if (itemHeadShowSkinConf != null && (staticActor._0024ReC() == itemHeadShowSkinConf.ID || (configDataCharacterSkinInfo2 != null && configDataCharacterSkinInfo2.SkinGroupConf != null && itemHeadShowSkinConf.SkinGroupConf != null && configDataCharacterSkinInfo2.SkinGroupConf.ID == itemHeadShowSkinConf.SkinGroupConf.ID && configDataCharacterSkinInfo2.PutInIdentityTag != 0 && configDataCharacterSkinInfo2.PutInIdentityTag == itemHeadShowSkinConf.PutInIdentityTag)))
+					ConfigDataCharacterSkinInfo configDataCharacterSkinInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(staticActor._0024NIC());
+					if (itemHeadShowSkinConf != null && (staticActor._0024NIC() == itemHeadShowSkinConf.ID || (configDataCharacterSkinInfo2 != null && configDataCharacterSkinInfo2.SkinGroupConf != null && itemHeadShowSkinConf.SkinGroupConf != null && configDataCharacterSkinInfo2.SkinGroupConf.ID == itemHeadShowSkinConf.SkinGroupConf.ID && configDataCharacterSkinInfo2.PutInIdentityTag != 0 && configDataCharacterSkinInfo2.PutInIdentityTag == itemHeadShowSkinConf.PutInIdentityTag)))
 					{
 						flag3 = true;
 					}
@@ -582,7 +582,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 	private bool IsGetSkin(int _1)
 	{
 		StaticActor staticActor = null;
-		return (((m_showMode != CharacterSkinShowMode.CharcterShow) ? (m_playerContext.GamePlayer._0024ahD(m_skinConfInfo.OwnCharShowInfo.OwnerCharId) as StaticActor) : ((m_characterMode != CharacterMode.MyCharacter) ? (m_playerContext.GamePlayer._0024ahD(m_characterShowInfo.m_confInfo.ID) as StaticActor) : m_characterShowInfo.m_info))?._0024jGd())?.Contains(_1) ?? false;
+		return (((m_showMode != CharacterSkinShowMode.CharcterShow) ? (m_playerContext.GamePlayer._0024qmD(m_skinConfInfo.OwnCharShowInfo.OwnerCharId) as StaticActor) : ((m_characterMode != CharacterMode.MyCharacter) ? (m_playerContext.GamePlayer._0024qmD(m_characterShowInfo.m_confInfo.ID) as StaticActor) : m_characterShowInfo.m_info))?._0024Lld())?.Contains(_1) ?? false;
 	}
 
 	private void SetIndexItemSel(int _1)
@@ -678,9 +678,9 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		int num2 = 0;
 		if (StaticActor != null)
 		{
-			rarity = StaticActor._0024IbC();
-			num = StaticActor._0024FbC();
-			num2 = StaticActor._0024QeC();
+			rarity = StaticActor._0024EFC();
+			num = StaticActor._0024BFC();
+			num2 = StaticActor._0024MIC();
 		}
 		else
 		{
@@ -690,19 +690,19 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		UIUtility.SetGameObjectChildrenActive(m_starGroup.gameObject, num);
 		if (CurSelSkinConf != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024kGb(CurSelSkinConf.NameStrKey);
-			string[] array = ConfigDataUtils._0024kGb(CurSelSkinConf.DescStrKey).Split('|');
+			m_nameText.text = ConfigDataUtils._0024MGb(CurSelSkinConf.NameStrKey);
+			string[] array = ConfigDataUtils._0024MGb(CurSelSkinConf.DescStrKey).Split('|');
 			SetSingleText(m_descText1, 0, array);
 			SetSingleText(m_descText2, 1, array);
 			SetSingleText(m_descText3, 2, array);
 			SetSingleText(m_descText4, 3, array);
 			UIUtility.SetCharacterName(m_nameTextDummy.transform, CurSelSkinConf.OwnCharShowInfo);
 			m_nameTextGroup.SetActiveSafely(_1: false);
-			if (!string.IsNullOrEmpty(ConfigDataUtils._0024kGb(CurSelSkinConf.PeakLabelDescStrKey)))
+			if (!string.IsNullOrEmpty(ConfigDataUtils._0024MGb(CurSelSkinConf.PeakLabelDescStrKey)))
 			{
 				SetDescVisible(_1: false);
 				m_nameTextGroup.SetActiveSafely(_1: true);
-				string[] array2 = ConfigDataUtils._0024kGb(CurSelSkinConf.PeakLabelDescStrKey).Split('|');
+				string[] array2 = ConfigDataUtils._0024MGb(CurSelSkinConf.PeakLabelDescStrKey).Split('|');
 				SetSingleText(m_nameGrouptext1, 0, array2);
 				SetSingleText(m_nameGrouptext2, 1, array2);
 				SetSingleText(m_nameGrouptext3, 2, array2);
@@ -713,7 +713,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 				SetDescVisible(_1: true);
 			}
 			m_nameText1.text = CurSelSkinConf.OwnCharShowInfo.NamePingYing;
-			m_cVText.text = ConfigDataUtils._0024kGb(CurSelSkinConf.OwnCharShowInfo.CVNameStrKey);
+			m_cVText.text = ConfigDataUtils._0024MGb(CurSelSkinConf.OwnCharShowInfo.CVNameStrKey);
 			m_dialogUICtrl.InitDialog(CurSelSkinConf.OwnCharShowInfo.ID, CharacterDialogUIController.DialogShowState.OverView, m_heroWrap);
 		}
 	}
@@ -732,7 +732,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		{
 			return;
 		}
-		m_getPathText.text = ConfigDataUtils._0024kGb(CurSelSkinConf.SourceStrKey);
+		m_getPathText.text = ConfigDataUtils._0024MGb(CurSelSkinConf.SourceStrKey);
 		m_buyButton.SetActiveSafely(_1: false);
 		m_unlockConditionGroup.SetActiveSafely(_1: false);
 		m_changeSkin.SetActiveSafely(_1: false);
@@ -741,7 +741,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		int curSelSkinId = CurSelSkinId;
 		if (m_showMode == CharacterSkinShowMode.StoreBuy)
 		{
-			if (m_playerContext.GamePlayer._0024MhD(curSelSkinId))
+			if (m_playerContext.GamePlayer._0024CMD(curSelSkinId))
 			{
 				m_stateGroup.SetActiveSafely(_1: false);
 				return;
@@ -755,8 +755,8 @@ public sealed class CharacterSkinUIController : UIControllerBase
 			m_stateGroup.SetToUIStateExtra("GetPath");
 			return;
 		}
-		bool flag = StaticActor._0024ReC() == curSelSkinId;
-		bool flag2 = StaticActor._0024jGd().Contains(curSelSkinId);
+		bool flag = StaticActor._0024NIC() == curSelSkinId;
+		bool flag2 = StaticActor._0024Lld().Contains(curSelSkinId);
 		bool flag3 = m_characterMode == CharacterMode.MyCharacter;
 		if (flag)
 		{
@@ -780,7 +780,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(unlockItemId);
 			if (configDataItemInfo != null)
 			{
-				int num = GameStaticVar.gamePlayer._0024MOd(unlockItemId, configDataItemInfo.ItemType);
+				int num = GameStaticVar.gamePlayer._0024Qtd(unlockItemId, configDataItemInfo.ItemType);
 				int num2 = 1;
 				bool flag4 = num >= num2;
 				m_unlockConditionGroup.SetToUIStateExtra(flag4 ? "Unlock" : "Lock");
@@ -792,9 +792,9 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		else if (missionId > 0)
 		{
 			m_stateGroup.SetToUIStateExtra("Condition", true);
-			bool flag5 = GameStaticVar.gamePlayer._0024URD(missionId)?._0024hBe() ?? false;
+			bool flag5 = GameStaticVar.gamePlayer._0024mxD(missionId)?._0024tHe() ?? false;
 			m_unlockConditionGroup.SetToUIStateExtra(flag5 ? "Unlock" : "Lock");
-			m_unlockConditionGroupText.text = ConfigDataUtils._0024kGb(CurSelSkinConf.SourceStrKey);
+			m_unlockConditionGroupText.text = ConfigDataUtils._0024MGb(CurSelSkinConf.SourceStrKey);
 			m_unlockConditionGroupText.SetActiveSafely(_1: true);
 		}
 		else
@@ -860,7 +860,7 @@ public sealed class CharacterSkinUIController : UIControllerBase
 		{
 			return;
 		}
-		if (m_cost > m_playerContext.GamePlayer._0024BeD())
+		if (m_cost > m_playerContext.GamePlayer._0024ajD())
 		{
 			if (EventOnCurrency != null)
 			{

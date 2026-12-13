@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateDestinationEventResultInfo : TearlessGateEventResultInfo
 {
 	[CompilerGenerated]
-	private int _0024HtA;
+	private int _0024sTA;
 
 	[CompilerGenerated]
-	private TearlessGateLevelInfo _0024itA;
+	private TearlessGateLevelInfo _0024STA;
 
 	[CompilerGenerated]
-	private TearlessGateResidentShopInfo _0024ItA;
+	private TearlessGateResidentShopInfo _0024tTA;
 
 	public int NextLevelGroupConfId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HtA;
+			return _0024sTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HtA = value;
+			_0024sTA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TearlessGateDestinationEventResultInfo : TearlessGateEventResultInf
 		[CompilerGenerated]
 		get
 		{
-			return _0024itA;
+			return _0024STA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024itA = value;
+			_0024STA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class TearlessGateDestinationEventResultInfo : TearlessGateEventResultInf
 		[CompilerGenerated]
 		get
 		{
-			return _0024ItA;
+			return _0024tTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ItA = value;
+			_0024tTA = value;
 		}
 	}
 

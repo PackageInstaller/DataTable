@@ -24,7 +24,7 @@ public class ActorEffectProcessClip : ActionProcessClip
 		}
 		if (actionProcessActorEffect.m_battleGrid != null)
 		{
-			Grid2D grid2D = actionProcessActorEffect.m_battleGrid._0024dH();
+			Grid2D grid2D = actionProcessActorEffect.m_battleGrid._0024DH();
 			Vector3 physicsPosition = SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(grid2D));
 			Transform transform = Singleton<BattleSceneManager>.Instance.SceneEffectRoot.transform;
 			long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
@@ -38,7 +38,7 @@ public class ActorEffectProcessClip : ActionProcessClip
 			});
 			Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(num);
 			Grid2D dir = actionProcessActorEffect.m_dir;
-			if (Grid2D._0024ZEb(dir, Grid2D.Null) || effect == null)
+			if (Grid2D._0024bfb(dir, Grid2D.Null) || effect == null)
 			{
 				End();
 				return;
@@ -47,7 +47,7 @@ public class ActorEffectProcessClip : ActionProcessClip
 		}
 		else
 		{
-			int actorId = m_actionProcess.m_owner._0024EbC();
+			int actorId = m_actionProcess.m_owner._0024AFC();
 			Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 			{
 				EfxId = actionProcessActorEffect.m_effectId,

@@ -12,47 +12,47 @@ public class ActorBufPropertiesModifyCombatByOtherCharacter : ActorBufProperties
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024CQ(), _0024dQ(), _0024DQ());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024cQ(), _0024CQ(), _0024dQ());
 	}
 
-	protected override bool _0024MgC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (base._0024MgC(_1, out var _2))
+		if (base._0024jKC(_1, out var _2))
 		{
-			_1 = _2 * new Fix64(_0024cQ());
+			_1 = _2 * new Fix64(_0024BQ());
 			return true;
 		}
 		_1 = Fix64.Zero;
 		return false;
 	}
 
-	protected int _0024cQ()
+	protected int _0024BQ()
 	{
-		int num = ActorBufTargetFilter._0024TT(_0024El(), m_owner, _0024CQ(), _0024dQ(), this);
-		if (_0024DQ() == -1)
+		int num = ActorBufTargetFilter._0024tT(_0024El(), m_owner, _0024cQ(), _0024CQ(), this);
+		if (_0024dQ() == -1)
 		{
 			return num;
 		}
-		if (num >= _0024DQ())
+		if (num >= _0024dQ())
 		{
-			return _0024DQ();
+			return _0024dQ();
 		}
 		return num;
 	}
 
-	private int _0024CQ()
+	private int _0024cQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024dQ()
+	private int _0024CQ()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024DQ()
+	private int _0024dQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

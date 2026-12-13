@@ -151,7 +151,7 @@ public class GDChallengeBattleUICtrl : UIControllerBase
 		m_treasureEndTime = treasureEndTime;
 		num2 = ((num2 > 0.8f) ? 1f : num2);
 		m_progressBar.fillAmount = num2;
-		TimeSpan timeSpan = m_treasureEndTime - GameStaticVar.gamePlayer._0024Jpd();
+		TimeSpan timeSpan = m_treasureEndTime - GameStaticVar.gamePlayer._0024NTd();
 		UpdateTreasureExpiredTime(timeSpan);
 	}
 
@@ -159,7 +159,7 @@ public class GDChallengeBattleUICtrl : UIControllerBase
 	{
 		if (!(m_treasureEndTime == DateTime.MaxValue))
 		{
-			TimeSpan timeSpan = m_treasureEndTime - GameStaticVar.gamePlayer._0024Jpd();
+			TimeSpan timeSpan = m_treasureEndTime - GameStaticVar.gamePlayer._0024NTd();
 			if (timeSpan.Days <= 0)
 			{
 				UpdateTreasureExpiredTime(timeSpan);
@@ -223,7 +223,7 @@ public class GDChallengeBattleUICtrl : UIControllerBase
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip);
 			m_rewardTimeText.SetTextSafely(UIUtility.TimeSpanToString4(_1, text));
 		}
 	}
@@ -231,7 +231,7 @@ public class GDChallengeBattleUICtrl : UIControllerBase
 	private void UpdateAchieveInfo(ConfigDataGDTribulationChallengeBattleInfo _1)
 	{
 		GDChallengeLevelInfo gDChallengeLevelInfo = _1.BattleSceneIDS.get_Item(0);
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024VUb(ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId), BattleType.BattleType_None);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId), BattleType.BattleType_None);
 		int num = 0;
 		int num2 = 0;
 		foreach (ConfigDataBattleAchievementInfo item in list)

@@ -7,106 +7,106 @@ namespace BlackJack.ProjectU.Common;
 
 public class PresetGamePlayerActorEnv : IGamePlayerActorEnv
 {
-	private static readonly string _0024rXA = "PresetGamePlayerActorEnv";
+	private static readonly string _0024iZA = "PresetGamePlayerActorEnv";
 
-	public void _0024Bjd(IGameEventPipeListener _1)
+	public void _0024ENd(IGameEventPipeListener _1)
 	{
 	}
 
-	public void _0024cjd(IGameEventPipeListener _1)
+	public void _0024fNd(IGameEventPipeListener _1)
 	{
 	}
 
-	public void _0024Cjd(GameEvent _1)
+	public void _0024FNd(GameEvent _1)
 	{
 	}
 
-	public int _0024djd()
+	public int _0024gNd()
 	{
 		return ConfigDataPlayerLevelInfo.GetPlayerLevelMax();
 	}
 
-	public long _0024Djd(int _1, CharStatisticalDataType _1)
+	public long _0024GNd(int _1, CharStatisticalDataType _1)
 	{
 		return 0L;
 	}
 
-	public long _0024ejd(int _1, CharStatisticalDataType _1, int _1)
+	public long _0024hNd(int _1, CharStatisticalDataType _1, int _1)
 	{
 		return 0L;
 	}
 
-	public long _0024Ejd(StatisticalDataType _1)
+	public long _0024HNd(StatisticalDataType _1)
 	{
 		return 0L;
 	}
 
-	public long _0024fjd(StatisticalDataType _1, int _1)
+	public long _0024iNd(StatisticalDataType _1, int _1)
 	{
 		return 0L;
 	}
 
-	public void _0024Fjd(StatisticalDataType _1, long _1)
+	public void _0024INd(StatisticalDataType _1, long _1)
 	{
 	}
 
-	public void _0024gjd(StatisticalDataType _1, int _1, long _1)
+	public void _0024jNd(StatisticalDataType _1, int _1, long _1)
 	{
 	}
 
-	public void _0024Gjd(int _1, CharStatisticalDataType _1, long _1)
+	public void _0024JNd(int _1, CharStatisticalDataType _1, long _1)
 	{
 	}
 
-	public void _0024hjd(int _1, CharStatisticalDataType _1, int _1, long _1)
+	public void _0024kNd(int _1, CharStatisticalDataType _1, int _1, long _1)
 	{
 	}
 
-	public void _0024Hjd(int _1)
+	public void _0024KNd(int _1)
 	{
 	}
 
-	public List<int> _0024Yrb(int _1)
+	public List<int> _0024BRb(int _1)
 	{
 		return new List<int>(0);
 	}
 
-	public bool _0024zrb(int _1)
+	public bool _0024cRb(int _1)
 	{
 		return false;
 	}
 
-	public void _0024ijd(Action<int> _1)
+	public void _0024lNd(Action<int> _1)
 	{
 	}
 
-	public IOperateLog _0024Ijd()
+	public IOperateLog _0024LNd()
 	{
 		return null;
 	}
 
-	public string _0024jjd()
+	public string _0024mNd()
 	{
 		return string.Empty;
 	}
 
-	public bool _0024Jjd(int _1, int _1)
+	public bool _0024MNd(int _1, int _1)
 	{
 		return false;
 	}
 
-	public void _0024kjd(string _1, params object[] _1)
+	public void _0024nNd(string _1, params object[] _1)
 	{
-		DebugUtility._0024Odb("{0}:{1}", _0024rXA, string.Format(_1, _1));
+		DebugUtility._0024qdb("{0}:{1}", _0024iZA, string.Format(_1, _1));
 	}
 
-	public void _0024Kjd(string _1, params object[] _1)
+	public void _0024NNd(string _1, params object[] _1)
 	{
-		DebugUtility._0024pdb("{0}:{1}", _0024rXA, string.Format(_1, _1));
+		DebugUtility._0024Qdb("{0}:{1}", _0024iZA, string.Format(_1, _1));
 	}
 
-	public void _0024ljd(string _1, params object[] _1)
+	public void _0024oNd(string _1, params object[] _1)
 	{
-		DebugUtility._0024Pdb("{0}:{1}", _0024rXA, string.Format(_1, _1));
+		DebugUtility._0024rdb("{0}:{1}", _0024iZA, string.Format(_1, _1));
 	}
 }

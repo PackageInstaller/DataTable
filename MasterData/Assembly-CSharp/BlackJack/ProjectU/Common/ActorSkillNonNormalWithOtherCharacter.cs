@@ -8,39 +8,39 @@ namespace BlackJack.ProjectU.Common;
 public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOtherCharacterBase
 {
 	[CompilerGenerated]
-	private int _0024zO;
+	private int _0024TO;
 
 	[CompilerGenerated]
-	private int _0024ZO;
+	private int _0024uO;
 
 	[CompilerGenerated]
-	private int _0024ap;
+	private int _0024UO;
 
 	[CompilerGenerated]
-	private bool _0024Ap;
+	private bool _0024vO;
 
 	protected Predicate<BattleActorChar> m_targetPredicate;
 
 	[CompilerGenerated]
-	private int _0024bp;
+	private int _0024VO;
 
 	[CompilerGenerated]
-	private int _0024Bp;
+	private int _0024wO;
 
 	[CompilerGenerated]
-	private int _0024cp;
+	private int _0024WO;
 
 	public int TargetSelectRange
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zO;
+			return _0024TO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zO = value;
+			_0024TO = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZO;
+			return _0024uO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZO = value;
+			_0024uO = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		[CompilerGenerated]
 		get
 		{
-			return _0024ap;
+			return _0024UO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ap = value;
+			_0024UO = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ap;
+			return _0024vO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Ap = value;
+			_0024vO = value;
 		}
 	}
 
@@ -91,12 +91,12 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		[CompilerGenerated]
 		get
 		{
-			return _0024bp;
+			return _0024VO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024bp = value;
+			_0024VO = value;
 		}
 	}
 
@@ -105,12 +105,12 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		[CompilerGenerated]
 		get
 		{
-			return _0024Bp;
+			return _0024wO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Bp = value;
+			_0024wO = value;
 		}
 	}
 
@@ -119,12 +119,12 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		[CompilerGenerated]
 		get
 		{
-			return _0024cp;
+			return _0024WO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024cp = value;
+			_0024WO = value;
 		}
 	}
 
@@ -140,10 +140,10 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		AddMeAndPassengerToTarget = ((m_conf.FuncParams.Count > 6) ? m_conf.FuncParams.get_Item(6) : 0);
 	}
 
-	protected override void _0024WoC()
+	protected override void _0024tSC()
 	{
-		base._0024WoC();
-		List<BattleActorChar> list = _0024rFA();
+		base._0024tSC();
+		List<BattleActorChar> list = _0024OFA();
 		m_targetsPassiveMove.AddRange(list);
 		if (AddMeAndPassengerToTarget != 1)
 		{
@@ -162,18 +162,18 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		}
 	}
 
-	public override List<BattleActorChar> _0024POC(BattleGrid _1, BattleGrid _1, BattleGrid _1 = null)
+	public override List<BattleActorChar> _0024mtC(BattleGrid _1, BattleGrid _1, BattleGrid _1 = null)
 	{
-		List<BattleActorChar> list = base._0024POC(_1, _1, _1);
+		List<BattleActorChar> list = base._0024mtC(_1, _1, _1);
 		Grid2D? grid2D = null;
 		if (_1 != null)
 		{
-			Grid2D value = Grid2D._0024dfb(_1._0024dH(), m_owner._0024pbC());
+			Grid2D value = Grid2D._0024Efb(_1._0024DH(), m_owner._0024lFC());
 			value.m_x = Math.Sign(value.m_x);
 			value.m_y = Math.Sign(value.m_y);
 			grid2D = value;
 		}
-		foreach (BattleActorChar item in _0024rFA(grid2D))
+		foreach (BattleActorChar item in _0024OFA(grid2D))
 		{
 			if (!list.Contains(item))
 			{
@@ -183,59 +183,59 @@ public class ActorSkillNonNormalWithOtherCharacter : ActorSkillNonNormalWithOthe
 		return list;
 	}
 
-	private List<BattleActorChar> _0024rFA(Grid2D? _1 = null)
+	private List<BattleActorChar> _0024OFA(Grid2D? _1 = null)
 	{
 		if (m_targetPredicate == null)
 		{
-			m_targetPredicate = (BattleActorChar battleActorChar) => !battleActorChar._0024FcC(FightLogicFlag.FightLogicFlag_BanTeleportPostive) && battleActorChar._0024kbC() == m_owner._0024kbC();
+			m_targetPredicate = (BattleActorChar battleActorChar) => !battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_BanTeleportPostive) && battleActorChar._0024gFC() == m_owner._0024gFC();
 		}
 		if ((PreferMode == 2 || PreferMode == 3) && TargetMax == 2)
 		{
-			return ActorSkillHelper._0024FFA(this, PreferMode, m_targetPredicate, _1);
+			return ActorSkillHelper._0024DFA(this, PreferMode, m_targetPredicate, _1);
 		}
-		return ActorBufTargetFilter._0024uT(m_env._0024JmC(), m_charOwner, TargetSelectRange, TargetFilterId, TargetMax, _1: false, m_targetPredicate, null);
+		return ActorBufTargetFilter._0024hBA(m_env._0024gQC(), m_charOwner, TargetSelectRange, TargetFilterId, TargetMax, _1: false, m_targetPredicate, null);
 	}
 
-	protected override void _0024ZoC(bool _1)
+	protected override void _0024wSC(bool _1)
 	{
-		_0024GpC();
+		_0024dTC();
 		if (BuffIdForPassenger <= 0)
 		{
 			return;
 		}
 		foreach (BattleActorChar item in m_targetsPassiveMove)
 		{
-			item._0024jcC(BuffIdForPassenger, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+			item._0024EGC(BuffIdForPassenger, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 		}
 	}
 
-	protected virtual void _0024GpC()
+	protected virtual void _0024dTC()
 	{
 		if (PreferMode == 0)
 		{
-			base._0024ZoC(IsHideTarget);
+			base._0024wSC(IsHideTarget);
 		}
 		else if (PreferMode == 1 && TargetMax == 1 && m_targetsPassiveMove.Count == 1)
 		{
-			if (!ActorSkillHelper._0024fFA(this, m_targetsPassiveMove, IsHideTarget))
+			if (!ActorSkillHelper._0024dFA(this, m_targetsPassiveMove, IsHideTarget))
 			{
-				base._0024ZoC(IsHideTarget);
+				base._0024wSC(IsHideTarget);
 			}
 		}
 		else if (PreferMode == 2 && TargetMax == 2)
 		{
-			List<BattleActorChar> list = ActorSkillHelper._0024gFA(this, m_targetsPassiveMove, IsHideTarget);
+			List<BattleActorChar> list = ActorSkillHelper._0024eFA(this, m_targetsPassiveMove, IsHideTarget);
 			if (list.Count > 0)
 			{
-				ActorSkillHelper._0024EFA(this, list, IsHideTarget);
+				ActorSkillHelper._0024CFA(this, list, IsHideTarget);
 			}
 		}
 		else if (PreferMode == 3 && TargetMax == 2)
 		{
-			List<BattleActorChar> list2 = ActorSkillHelper._0024GFA(this, m_targetsPassiveMove, IsHideTarget);
+			List<BattleActorChar> list2 = ActorSkillHelper._0024EFA(this, m_targetsPassiveMove, IsHideTarget);
 			if (list2.Count > 0)
 			{
-				ActorSkillHelper._0024EFA(this, list2, IsHideTarget);
+				ActorSkillHelper._0024CFA(this, list2, IsHideTarget);
 			}
 		}
 	}

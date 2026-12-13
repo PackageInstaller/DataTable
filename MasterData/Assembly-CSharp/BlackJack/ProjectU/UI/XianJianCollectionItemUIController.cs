@@ -57,7 +57,7 @@ public class XianJianCollectionItemUIController : UIControllerBase
 	{
 		CollectionId = _1.ID;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		bool flag = !PlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
+		bool flag = !PlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
 		IsEmpty = !_1;
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		string text;
@@ -78,7 +78,7 @@ public class XianJianCollectionItemUIController : UIControllerBase
 		ConfigDataCollectionInfo configDataCollectionInfo = ConfigDataLoader.Instance.GetConfigDataCollectionInfo(CollectionId);
 		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(configDataCollectionInfo.Reward);
 		int  = 0;
-		if (PlayerContext.GamePlayer._0024rbD(CollectionId, out ) && configDataDropGroupInfo != null)
+		if (PlayerContext.GamePlayer._0024PgD(CollectionId, out ) && configDataDropGroupInfo != null)
 		{
 			ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(configDataDropGroupInfo.ConstantDropIds.get_Item(0)).DropRewards.get_Item(0);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
@@ -104,7 +104,7 @@ public class XianJianCollectionItemUIController : UIControllerBase
 			m_selectedImage.SetActiveSafely(_1);
 			if (_1)
 			{
-				PlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
+				PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
 				m_stateCtrl.SetToUIStateExtra("Normal", false, false);
 			}
 		}

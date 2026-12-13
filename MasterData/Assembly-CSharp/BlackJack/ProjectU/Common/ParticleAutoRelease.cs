@@ -11,7 +11,7 @@ public class ParticleAutoRelease : MonoBehaviour
 	[SerializeField]
 	private float m_duration;
 
-	private void _0024uob()
+	private void _0024Xob()
 	{
 		m_duration = transform.GetParticleDuration();
 		if ((double)m_duration < 1E-05)
@@ -22,7 +22,7 @@ public class ParticleAutoRelease : MonoBehaviour
 
 	private void OnEnable()
 	{
-		_0024uob();
+		_0024Xob();
 		m_isSurvive = true;
 		InvokeRepeating("AutoRealease", m_duration, m_duration);
 	}
@@ -32,7 +32,7 @@ public class ParticleAutoRelease : MonoBehaviour
 		if (m_isSurvive)
 		{
 			m_isSurvive = false;
-			Singleton<ParticleManager>.Instance._0024zob(transform);
+			Singleton<ParticleManager>.Instance._0024COb(transform);
 			CancelInvoke("AutoRealease");
 		}
 	}

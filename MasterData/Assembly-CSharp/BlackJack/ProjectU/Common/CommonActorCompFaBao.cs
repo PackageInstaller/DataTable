@@ -19,62 +19,62 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 		_0024iJ = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		if (_0024VjC() > 0)
+		if (_0024sNC() > 0)
 		{
-			_0024nv();
+			_0024Mv();
 		}
 		return true;
 	}
 
-	public ConfigDataFaBaoInfo _0024QjC()
+	public ConfigDataFaBaoInfo _0024nNC()
 	{
-		return _0024iJ._0024hNC();
+		return _0024iJ._0024esC();
 	}
 
-	public void _0024rjC()
+	public void _0024NNC()
 	{
-		_0024nv();
+		_0024Mv();
 	}
 
-	public void _0024RjC(int _1)
+	public void _0024oNC(int _1)
 	{
-		ConfigDataFaBaoForgeSlotInfo forgeSlotInfoById = _0024iJ._0024hNC().GetLevelInfo(_0024VjC()).GetForgeSlotInfoById(_1);
+		ConfigDataFaBaoForgeSlotInfo forgeSlotInfoById = _0024iJ._0024esC().GetLevelInfo(_0024sNC()).GetForgeSlotInfoById(_1);
 		if (forgeSlotInfoById.PropertiesList.Count != 0)
 		{
 			SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(forgeSlotInfoById.PropertiesList);
 			_0024hJ.Add(_1, simplePropertiesProvider);
-			_0024BJC(simplePropertiesProvider);
+			_0024yNC(simplePropertiesProvider);
 		}
 	}
 
-	public void _0024sjC(int _1)
+	public void _0024ONC(int _1)
 	{
-		_0024ov(_1);
+		_0024Nv(_1);
 	}
 
-	public void _0024SjC(int _1)
+	public void _0024pNC(int _1)
 	{
-		if (!_0024YjC(_1))
+		if (!_0024vNC(_1))
 		{
 			return;
 		}
-		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024hNC().GetSoulSlotInfoById(_1);
-		if (!_0024iJ._0024kNC(_1, out var _2, out var _3) || soulSlotInfoById == null)
+		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024esC().GetSoulSlotInfoById(_1);
+		if (!_0024iJ._0024hsC(_1, out var _2, out var _3) || soulSlotInfoById == null)
 		{
 			return;
 		}
@@ -88,13 +88,13 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 				if (_0024HJ.TryGetValue(_1, out var value2))
 				{
 					_0024HJ.Remove(_1);
-					_0024cJC(value2);
+					_0024YNC(value2);
 				}
 				if (pointLevelInfo.PointPropertiesList.Count > 0)
 				{
 					SimplePropertiesProvider simplePropertiesProvider2 = new SimplePropertiesProvider(pointLevelInfo.PointPropertiesList);
 					_0024HJ.Add(_1, simplePropertiesProvider2);
-					_0024BJC(simplePropertiesProvider2);
+					_0024yNC(simplePropertiesProvider2);
 				}
 			}
 			break;
@@ -111,13 +111,13 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 				if (_0024HJ.TryGetValue(_1, out var value))
 				{
 					_0024HJ.Remove(_1);
-					_0024cJC(value);
+					_0024YNC(value);
 				}
 				if (configDataFaBaoLinbaoInfo.PropertiesList.Count > 0)
 				{
 					SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(configDataFaBaoLinbaoInfo.PropertiesList);
 					_0024HJ.Add(_1, simplePropertiesProvider);
-					_0024BJC(simplePropertiesProvider);
+					_0024yNC(simplePropertiesProvider);
 				}
 			}
 			break;
@@ -125,14 +125,14 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 		}
 	}
 
-	public void _0024tjC(int _1, int _1)
+	public void _0024PNC(int _1, int _1)
 	{
-		if (!_0024YjC(_1))
+		if (!_0024vNC(_1))
 		{
 			return;
 		}
-		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024hNC().GetSoulSlotInfoById(_1);
-		if (soulSlotInfoById == null || !_0024iJ._0024kNC(_1, out var _2, out var _3) || _3 != FaBaoSoulType.FaBaoSoulType_Point || _2.PointLevel != _1)
+		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024esC().GetSoulSlotInfoById(_1);
+		if (soulSlotInfoById == null || !_0024iJ._0024hsC(_1, out var _2, out var _3) || _3 != FaBaoSoulType.FaBaoSoulType_Point || _2.PointLevel != _1)
 		{
 			return;
 		}
@@ -142,27 +142,27 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 			if (_0024HJ.TryGetValue(_1, out var value))
 			{
 				_0024HJ.Remove(_1);
-				_0024cJC(value);
+				_0024YNC(value);
 			}
 			if (pointLevelInfo.PointPropertiesList.Count > 0)
 			{
 				SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(pointLevelInfo.PointPropertiesList);
 				_0024HJ.Add(_1, simplePropertiesProvider);
-				_0024BJC(simplePropertiesProvider);
+				_0024yNC(simplePropertiesProvider);
 			}
 		}
 	}
 
-	public void _0024TjC(int _1, int _1, int _1)
+	public void _0024qNC(int _1, int _1, int _1)
 	{
-		if (!_0024YjC(_1) || _0024iJ._0024hNC().GetSoulSlotInfoById(_1) == null || !_0024iJ._0024kNC(_1, out var _2, out var _3) || _3 != FaBaoSoulType.FaBaoSoulType_Linbao)
+		if (!_0024vNC(_1) || _0024iJ._0024esC().GetSoulSlotInfoById(_1) == null || !_0024iJ._0024hsC(_1, out var _2, out var _3) || _3 != FaBaoSoulType.FaBaoSoulType_Linbao)
 		{
 			return;
 		}
 		if (_0024HJ.TryGetValue(_1, out var value))
 		{
 			_0024HJ.Remove(_1);
-			_0024cJC(value);
+			_0024YNC(value);
 		}
 		if (_2.LinbaoId > 0)
 		{
@@ -171,21 +171,21 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 			{
 				SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(configDataFaBaoLinbaoInfo.PropertiesList);
 				_0024HJ.Add(_1, simplePropertiesProvider);
-				_0024BJC(simplePropertiesProvider);
+				_0024yNC(simplePropertiesProvider);
 			}
 		}
 	}
 
-	public void _0024ujC(int _1, int _1, int _1)
+	public void _0024QNC(int _1, int _1, int _1)
 	{
-		if (!_0024YjC(_1) || _0024iJ._0024hNC().GetSoulSlotInfoById(_1) == null || !_0024iJ._0024kNC(_1, out var _2, out var _3) || _3 != FaBaoSoulType.FaBaoSoulType_Linbao || _2.LinbaoHandBookId != _1)
+		if (!_0024vNC(_1) || _0024iJ._0024esC().GetSoulSlotInfoById(_1) == null || !_0024iJ._0024hsC(_1, out var _2, out var _3) || _3 != FaBaoSoulType.FaBaoSoulType_Linbao || _2.LinbaoHandBookId != _1)
 		{
 			return;
 		}
 		if (_0024HJ.TryGetValue(_1, out var value))
 		{
 			_0024HJ.Remove(_1);
-			_0024cJC(value);
+			_0024YNC(value);
 		}
 		if (_2.LinbaoId > 0)
 		{
@@ -194,62 +194,62 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 			{
 				SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(configDataFaBaoLinbaoInfo.PropertiesList);
 				_0024HJ.Add(_1, simplePropertiesProvider);
-				_0024BJC(simplePropertiesProvider);
+				_0024yNC(simplePropertiesProvider);
 			}
 		}
 	}
 
-	public void _0024UjC()
+	public void _0024rNC()
 	{
-		if (_0024wjC())
+		if (_0024SNC())
 		{
-			_0024Nv();
+			_0024nv();
 		}
 	}
 
-	public int _0024vjC()
+	public int _0024RNC()
 	{
-		return _0024iJ._0024HNC();
+		return _0024iJ._0024EsC();
 	}
 
-	public int _0024VjC()
+	public int _0024sNC()
 	{
-		return _0024iJ._0024INC();
+		return _0024iJ._0024FsC();
 	}
 
-	public bool _0024wjC()
+	public bool _0024SNC()
 	{
-		return _0024iJ._0024iNC();
+		return _0024iJ._0024fsC();
 	}
 
-	public bool _0024WjC(int _1)
+	public bool _0024tNC(int _1)
 	{
-		if (!_0024wjC())
+		if (!_0024SNC())
 		{
 			return false;
 		}
-		return _0024iJ._0024jNC(_1);
+		return _0024iJ._0024gsC(_1);
 	}
 
-	public FaBaoForgeSlotInfo _0024xjC(int _1)
+	public FaBaoForgeSlotInfo _0024TNC(int _1)
 	{
-		if (!_0024wjC())
+		if (!_0024SNC())
 		{
 			return null;
 		}
-		return _0024iJ._0024JNC(_1);
+		return _0024iJ._0024GsC(_1);
 	}
 
-	public bool _0024XjC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1)
+	public bool _0024uNC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1)
 	{
 		_1 = null;
 		_1 = null;
-		if (!_0024wjC())
+		if (!_0024SNC())
 		{
 			return false;
 		}
-		int num = _0024iJ._0024INC();
-		ConfigDataFaBaoLevelInfo levelInfo = _0024iJ._0024hNC().GetLevelInfo(num);
+		int num = _0024iJ._0024FsC();
+		ConfigDataFaBaoLevelInfo levelInfo = _0024iJ._0024esC().GetLevelInfo(num);
 		if (levelInfo == null)
 		{
 			return false;
@@ -259,29 +259,29 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 		return true;
 	}
 
-	public int _0024yjC()
+	public int _0024UNC()
 	{
-		if (!_0024wjC())
+		if (!_0024SNC())
 		{
 			return 0;
 		}
-		int num = _0024iJ._0024INC();
-		return _0024iJ._0024hNC().GetLevelInfo(num)?.CarrySlotRatio ?? 0;
+		int num = _0024iJ._0024FsC();
+		return _0024iJ._0024esC().GetLevelInfo(num)?.CarrySlotRatio ?? 0;
 	}
 
-	public bool _0024YjC(int _1)
+	public bool _0024vNC(int _1)
 	{
-		if (!_0024iJ._0024kNC(_1, out var _2, out var _))
+		if (!_0024iJ._0024hsC(_1, out var _2, out var _))
 		{
 			return false;
 		}
 		return _2.Unlock;
 	}
 
-	public bool _0024zjC(int _1, out FaBaoSoulType _1)
+	public bool _0024VNC(int _1, out FaBaoSoulType _1)
 	{
 		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
-		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024hNC().GetSoulSlotInfoById(_1);
+		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024esC().GetSoulSlotInfoById(_1);
 		if (soulSlotInfoById == null)
 		{
 			return false;
@@ -290,21 +290,21 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 		return true;
 	}
 
-	public FaBaoSoulSlotInfo _0024ZjC(int _1, out FaBaoSoulType _1)
+	public FaBaoSoulSlotInfo _0024wNC(int _1, out FaBaoSoulType _1)
 	{
 		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
-		if (!_0024iJ._0024kNC(_1, out var _2, out _1))
+		if (!_0024iJ._0024hsC(_1, out var _2, out _1))
 		{
 			return null;
 		}
 		return _2;
 	}
 
-	public bool _0024aJC(int _1, out int _1)
+	public bool _0024WNC(int _1, out int _1)
 	{
 		_1 = 0;
-		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024hNC().GetSoulSlotInfoById(_1);
-		if (!_0024iJ._0024kNC(_1, out var _2, out var _3) || soulSlotInfoById == null || _3 != FaBaoSoulType.FaBaoSoulType_Point)
+		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024esC().GetSoulSlotInfoById(_1);
+		if (!_0024iJ._0024hsC(_1, out var _2, out var _3) || soulSlotInfoById == null || _3 != FaBaoSoulType.FaBaoSoulType_Point)
 		{
 			return false;
 		}
@@ -321,29 +321,29 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 		return true;
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.FaBao;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
 		List<int> list = new List<int>();
-		if (!_0024wjC())
+		if (!_0024SNC())
 		{
 			return list;
 		}
-		foreach (int soulSlot in _0024iJ._0024hNC().SoulSlots)
+		foreach (int soulSlot in _0024iJ._0024esC().SoulSlots)
 		{
-			_0024Mv(soulSlot, list);
+			_0024mv(soulSlot, list);
 		}
 		return list;
 	}
 
-	protected void _0024Mv(int _1, List<int> _1)
+	protected void _0024mv(int _1, List<int> _1)
 	{
-		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024hNC().GetSoulSlotInfoById(_1);
-		if (_0024iJ._0024kNC(_1, out var _2, out var _3) && soulSlotInfoById != null && _3 == FaBaoSoulType.FaBaoSoulType_Linbao && _2.Unlock && _2.LinbaoId > 0)
+		ConfigDataFaBaoSoulSlotInfo soulSlotInfoById = _0024iJ._0024esC().GetSoulSlotInfoById(_1);
+		if (_0024iJ._0024hsC(_1, out var _2, out var _3) && soulSlotInfoById != null && _3 == FaBaoSoulType.FaBaoSoulType_Linbao && _2.Unlock && _2.LinbaoId > 0)
 		{
 			ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(_2.LinbaoId);
 			if (configDataFaBaoLinbaoInfo != null && configDataFaBaoLinbaoInfo.BufIds.Count > 0)
@@ -353,60 +353,60 @@ public class CommonActorCompFaBao : ActorCompPropertiesProvider, ICommonActorCom
 		}
 	}
 
-	protected void _0024nv()
+	protected void _0024Mv()
 	{
-		_0024AJC();
-		_0024GJ = new FaBaoLevelPropertiesProvider(_0024iJ._0024HNC(), _0024iJ._0024INC());
-		_0024BJC(_0024GJ);
-		foreach (ConfigDataFaBaoForgeSlotInfo forgeSlotInfo in _0024iJ._0024hNC().GetLevelInfo(_0024VjC()).ForgeSlotInfos)
+		_0024xNC();
+		_0024GJ = new FaBaoLevelPropertiesProvider(_0024iJ._0024EsC(), _0024iJ._0024FsC());
+		_0024yNC(_0024GJ);
+		foreach (ConfigDataFaBaoForgeSlotInfo forgeSlotInfo in _0024iJ._0024esC().GetLevelInfo(_0024sNC()).ForgeSlotInfos)
 		{
-			if (_0024iJ._0024jNC(forgeSlotInfo.ID) && forgeSlotInfo.PropertiesList.Count != 0)
+			if (_0024iJ._0024gsC(forgeSlotInfo.ID) && forgeSlotInfo.PropertiesList.Count != 0)
 			{
 				SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(forgeSlotInfo.PropertiesList);
 				_0024hJ.Add(forgeSlotInfo.ID, simplePropertiesProvider);
-				_0024BJC(simplePropertiesProvider);
+				_0024yNC(simplePropertiesProvider);
 			}
 		}
-		foreach (int soulSlot in _0024iJ._0024hNC().SoulSlots)
+		foreach (int soulSlot in _0024iJ._0024esC().SoulSlots)
 		{
-			_0024SjC(soulSlot);
+			_0024pNC(soulSlot);
 		}
 	}
 
-	protected void _0024Nv()
+	protected void _0024nv()
 	{
-		_0024bJC();
+		_0024XNC();
 	}
 
-	protected virtual void _0024AJC()
+	protected virtual void _0024xNC()
 	{
-		m_owner._0024Ocd()._0024zJC(this);
-		m_owner._0024pcd()._0024gjC(this);
+		m_owner._0024QGd()._0024VoC(this);
+		m_owner._0024rGd()._0024CNC(this);
 	}
 
-	protected virtual void _0024bJC()
+	protected virtual void _0024XNC()
 	{
-		m_owner._0024Ocd()._0024ZJC(this);
-		m_owner._0024pcd()._0024GjC(this);
+		m_owner._0024QGd()._0024woC(this);
+		m_owner._0024rGd()._0024dNC(this);
 	}
 
-	protected virtual void _0024BJC(IPropertiesProvider _1)
+	protected virtual void _0024yNC(IPropertiesProvider _1)
+	{
+		_0024pV(_1);
+	}
+
+	protected virtual void _0024YNC(IPropertiesProvider _1)
 	{
 		_0024PV(_1);
 	}
 
-	protected virtual void _0024cJC(IPropertiesProvider _1)
-	{
-		_0024qV(_1);
-	}
-
-	protected void _0024ov(int _1)
+	protected void _0024Nv(int _1)
 	{
 		foreach (CommonPropertiesProvider value in _0024hJ.Values)
 		{
-			_0024cJC(value);
+			_0024YNC(value);
 		}
 		_0024hJ.Clear();
-		_0024GJ._0024Tbb(_1);
+		_0024GJ._0024vbb(_1);
 	}
 }

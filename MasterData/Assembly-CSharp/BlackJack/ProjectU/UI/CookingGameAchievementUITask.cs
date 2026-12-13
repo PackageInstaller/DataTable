@@ -58,8 +58,8 @@ public class CookingGameAchievementUITask(string _1) : UITask(_1)
 
 	protected override void UpdateView()
 	{
-		List<ILBGamePlayerProcessingMissionBase> list = GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_HomeCooking).ToList();
-		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024uRD(), MissionType.MissionType_HomeCooking);
+		List<ILBGamePlayerProcessingMissionBase> list = GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_HomeCooking).ToList();
+		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024LxD(), MissionType.MissionType_HomeCooking);
 		m_controller.UpdateView(list, receivedMissionInfosByType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
@@ -92,7 +92,7 @@ public class CookingGameAchievementUITask(string _1) : UITask(_1)
 			}
 			else if (missionCompletedConfirmReqNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.HomeCooking_UpdateAchievementRedPoint);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HomeCooking_UpdateAchievementRedPoint);
 				StartUpdatePipeLine();
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 			}

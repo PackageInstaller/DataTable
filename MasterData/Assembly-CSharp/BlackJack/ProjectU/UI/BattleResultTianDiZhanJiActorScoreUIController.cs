@@ -17,7 +17,7 @@ public class BattleResultTianDiZhanJiActorScoreUIController : UIControllerBase
 
 	public void UpdateView(int _1, int _1)
 	{
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn);
 		string singleChineseNumber = UIUtility.GetSingleChineseNumber(_1);
 		m_turnText.text = string.Format(format, singleChineseNumber);
 		m_scoreText.text = _1.ToString();

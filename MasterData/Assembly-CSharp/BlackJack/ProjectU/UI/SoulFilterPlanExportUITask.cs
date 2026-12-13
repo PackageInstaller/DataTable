@@ -133,7 +133,7 @@ public class SoulFilterPlanExportUITask(string _1) : UITask(typeof(SoulFilterPla
 	private void OnCopyBtnClick(UIControllerBase _1)
 	{
 		UniClipboard.SetText(m_key);
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CopyToClipboard));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CopyToClipboard));
 		OnBackButtonClick(null);
 	}
 

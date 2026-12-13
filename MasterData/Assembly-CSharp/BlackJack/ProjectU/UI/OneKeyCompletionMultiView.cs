@@ -162,7 +162,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		Dictionary<int, int> notEnoughItemDict = new Dictionary<int, int>(_1.Count);
 		_1.ForEach((ItemInfo itemInfo) =>
 		{
-			int num = GameStaticVar.gamePlayer._0024nOd(itemInfo.ItemType, itemInfo.ItemId);
+			int num = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
 			int count = itemInfo.Count;
 			if (num < count)
 			{
@@ -271,7 +271,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
 			if (configDataItemInfo != null)
 			{
-				int num2 = PlayerContext.GamePlayer._0024nOd(configDataItemInfo.ItemType, item.Key);
+				int num2 = PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, item.Key);
 				oneKeyCompletionMultiItemCtrl.Show(item.Key, configDataItemInfo.ItemType, item.Value, num2);
 			}
 			num++;
@@ -286,7 +286,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		foreach (KeyValuePair<int, int> item in m_universalMatDict)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
-			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024nOd(configDataItemInfo.ItemType, item.Key) < item.Value)
+			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, item.Key) < item.Value)
 			{
 				return false;
 			}
@@ -299,7 +299,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 		foreach (KeyValuePair<int, int> item in m_universalMatDict)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
-			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024nOd(configDataItemInfo.ItemType, item.Key) < item.Value)
+			if (configDataItemInfo != null && PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, item.Key) < item.Value)
 			{
 				return new KeyValuePair<int, int>(item.Key, item.Value);
 			}
@@ -322,7 +322,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 			LogWarning("OnItemClick: invalid");
 			return;
 		}
-		int num = PlayerContext.GamePlayer._0024nOd(_1.NeedItemType, _1.NeedItemId);
+		int num = PlayerContext.GamePlayer._0024rtd(_1.NeedItemType, _1.NeedItemId);
 		Log($"OnItemClick: {num} / {_1.NeedItemCount}");
 		if (num < _1.NeedItemCount)
 		{
@@ -350,7 +350,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(firstNotEnoughMaterial.Value.Key);
 				if (configDataItemInfo != null)
 				{
-					PlayerContext.GamePlayer._0024nOd(configDataItemInfo.ItemType, firstNotEnoughMaterial.Value.Key);
+					PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, firstNotEnoughMaterial.Value.Key);
 					UIIntent uIIntent = ((m_belongTask != null) ? m_belongTask.CurrentIntent : null);
 					ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, firstNotEnoughMaterial.Value.Key, uIIntent, firstNotEnoughMaterial.Value.Value);
 				}
@@ -435,7 +435,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 			return;
 		}
 		StoreId storeId = StoreId.StoreId_UniversalMaterialStore;
-		if (!PlayerContext.GamePlayer._0024dnD((int)storeId, _1, out var _, out var _, out var _4))
+		if (!PlayerContext.GamePlayer._0024tsD((int)storeId, _1, out var _, out var _, out var _4))
 		{
 			Log("RequestOneKeyCompletion: can't buy errCode " + _4);
 			CommonUtility.ShowErrorCodeStringInfo(_4);
@@ -462,7 +462,7 @@ public class OneKeyCompletionMultiView : UIControllerBase
 					EventOneKeyCompletionDone(this, result);
 				}
 				Refresh(m_rawItemInfos, _1: false);
-				Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 			}
 			else
 			{

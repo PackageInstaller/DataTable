@@ -77,7 +77,7 @@ public class FengShenRoundResultUIController : UIControllerBase
 		{
 			m_levelTxt.text = _1.TeamLevel.ToString();
 			ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1.RoundId);
-			m_roundNameTxt.text = ConfigDataUtils._0024kGb(configDataFengShenRoundInfo.TitleStrKey);
+			m_roundNameTxt.text = ConfigDataUtils._0024MGb(configDataFengShenRoundInfo.TitleStrKey);
 			m_attributeCtrl.UpdatePanel(_1.TrainingProperties);
 			m_commandTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(_1.RoundId, _1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command));
 			m_forceTxt.text = CharacterUtil.GetCharQualityStr(GetPropertyQuality(_1.RoundId, _1.TrainingProperties, FengShenTrainingPropertyType.FengShenTrainingPropertyType_Intellect));

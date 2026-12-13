@@ -218,7 +218,7 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_UnrealSea);
 		if (activityInfo != null)
 		{
-			int num = activityInfo._0024dCe();
+			int num = activityInfo._0024pIe();
 			UnRealSeaManualUITask_V4.StartUITask(CurrentIntent, num);
 			Pause();
 		}

@@ -203,7 +203,7 @@ public class CTriditionalStyleStoryUIController : UIControllerBase
 		}
 		ResetLevelRootPos(_1);
 		m_storyDescStateCtrl.SetToUIStateExtra("Close", true);
-		m_storeButton.SetActiveSafely(_1?._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false);
+		m_storeButton.SetActiveSafely(_1?._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false);
 	}
 
 	public void UpdateEventTip(int _1, Dictionary<string, GameObject> _1)
@@ -215,7 +215,7 @@ public class CTriditionalStyleStoryUIController : UIControllerBase
 			if (value.SettingId == _1 && value.Type == 1 && _1.ContainsKey(value.Name))
 			{
 				int _2 = 0;
-				if (GameStaticVar.gamePlayer._0024kkD(value.ShowCond, out _2) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024kkD(value.HideCond, out _2)))
+				if (GameStaticVar.gamePlayer._0024aPD(value.ShowCond, out _2) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(value.HideCond, out _2)))
 				{
 					list.Add(value.Name);
 				}
@@ -236,13 +236,13 @@ public class CTriditionalStyleStoryUIController : UIControllerBase
 	public void UpdatePanel(ILBOperationalActivityBase _1, int _1, int _1, GameObject _1)
 	{
 		m_currencyCtrl.Refresh();
-		bool flag = _1?._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
+		bool flag = _1?._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
 		UpdateTitle(_1);
 		UpdateLevelInfo(_1, flag);
 		UpdateCharacterSign(_1, _1, _1);
 		UpdateStoryDesc(_1);
-		m_storeRedMark.SetActiveSafely(flag && StrangeMazeUtil.HasExchangeNewGood(_1._0024dCe()));
-		m_challengeEntryRedMark.SetActiveSafely(Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_CTriditionalStyle) > 0);
+		m_storeRedMark.SetActiveSafely(flag && StrangeMazeUtil.HasExchangeNewGood(_1._0024pIe()));
+		m_challengeEntryRedMark.SetActiveSafely(Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_CTriditionalStyle) > 0);
 	}
 
 	private void ResetLevelRootPos(int _1)
@@ -297,7 +297,7 @@ public class CTriditionalStyleStoryUIController : UIControllerBase
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
 		if (configDataUnrealSeaLevelInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024WTD(_1);
+			bool flag = GameStaticVar.gamePlayer._0024ozD(_1);
 			List<ItemInfo> list = new List<ItemInfo>();
 			int num = 0;
 			UIUtility.AddItemInfoToListByDropGroup(_1 ? configDataUnrealSeaLevelInfo.FirstRewardDropId : configDataUnrealSeaLevelInfo.CommonFirstRewardDropId, list);

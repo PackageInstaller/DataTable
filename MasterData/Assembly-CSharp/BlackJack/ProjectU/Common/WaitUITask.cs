@@ -10,101 +10,101 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class WaitUITask : CustomYieldInstruction
 {
-	private string _0024RzA;
+	private string _0024nbb;
 
 	[CompilerGenerated]
-	private Action<string> _0024szA;
+	private Action<string> _0024Nbb;
 
-	private static readonly Dictionary<Task, WaitUITask>[] _0024SzA = new Dictionary<Task, WaitUITask>[3];
+	private static readonly Dictionary<Task, WaitUITask>[] _0024obb = new Dictionary<Task, WaitUITask>[3];
 
-	private static Action<Task> _0024tzA = (Task task) =>
+	private static Action<Task> _0024Obb = (Task task) =>
 	{
-		_0024btb((UITaskBase)task, "Stop", "");
+		_0024Ftb((UITaskBase)task, "Stop", "");
 	};
 
-	private static Action<UITaskBase, string, string> _0024TzA = (UITaskBase uITaskBase, string text, string text2) =>
+	private static Action<UITaskBase, string, string> _0024pbb = (UITaskBase uITaskBase, string text, string text2) =>
 	{
-		_0024btb(uITaskBase, text, text2);
+		_0024Ftb(uITaskBase, text, text2);
 	};
 
-	private static Action<UITaskBase, string, string> _0024uzA = (UITaskBase uITaskBase, string text, string text2) =>
+	private static Action<UITaskBase, string, string> _0024Pbb = (UITaskBase uITaskBase, string text, string text2) =>
 	{
-		_0024btb(uITaskBase, text, text2);
+		_0024Ftb(uITaskBase, text, text2);
 	};
 
 	public string Result
 	{
 		get
 		{
-			return _0024RzA;
+			return _0024nbb;
 		}
 		set
 		{
-			_0024RzA = value;
-			if (_0024szA != null)
+			_0024nbb = value;
+			if (_0024Nbb != null)
 			{
-				_0024szA(value);
+				_0024Nbb(value);
 			}
 		}
 	}
 
-	public override bool keepWaiting => _0024RzA == null;
+	public override bool keepWaiting => _0024nbb == null;
 
 	public event Action<string> CustomAction
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<string> action = _0024szA;
+			Action<string> action = _0024Nbb;
 			Action<string> action2;
 			do
 			{
 				action2 = action;
 				Action<string> value2 = (Action<string>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024szA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Nbb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<string> action = _0024szA;
+			Action<string> action = _0024Nbb;
 			Action<string> action2;
 			do
 			{
 				action2 = action;
 				Action<string> value2 = (Action<string>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024szA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Nbb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public static WaitUITask _0024atb(UITaskBase _1, WaitUITaskNtfType _1, Action<string> _1 = null)
+	public static WaitUITask _0024Etb(UITaskBase _1, WaitUITaskNtfType _1, Action<string> _1 = null)
 	{
 		if (_1 == null || (_1 == WaitUITaskNtfType.LoadComplete && !_1.IsAnyPipeLineRuning()) || (_1 == WaitUITaskNtfType.Stop && _1.State == Task.TaskState.Stopped))
 		{
 			return null;
 		}
-		Dictionary<Task, WaitUITask> dictionary = _0024Btb(_1);
+		Dictionary<Task, WaitUITask> dictionary = _0024gtb(_1);
 		if (!dictionary.TryGetValue(_1, out var value))
 		{
 			value = new WaitUITask();
 			switch (_1)
 			{
 			case WaitUITaskNtfType.Stop:
-				_1.EventOnStop += _0024tzA;
+				_1.EventOnStop += _0024Obb;
 				break;
 			case WaitUITaskNtfType.LoadComplete:
 				if (dictionary.Count == 0)
 				{
-					UIManager.Instance.EventOnUITaskNotify += _0024uzA;
+					UIManager.Instance.EventOnUITaskNotify += _0024Pbb;
 				}
 				break;
 			case WaitUITaskNtfType.Ready:
 				if (dictionary.Count == 0)
 				{
-					UIManager.Instance.EventOnUITaskNotify += _0024TzA;
+					UIManager.Instance.EventOnUITaskNotify += _0024pbb;
 				}
 				break;
 			}
@@ -117,7 +117,7 @@ public sealed class WaitUITask : CustomYieldInstruction
 		return value;
 	}
 
-	public static WaitUITask _0024Atb(string _1, WaitUITaskNtfType _1, Action<string> _1 = null)
+	public static WaitUITask _0024ftb(string _1, WaitUITaskNtfType _1, Action<string> _1 = null)
 	{
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(_1);
 		if (uITaskBase == null && _1 == WaitUITaskNtfType.Stop)
@@ -125,17 +125,17 @@ public sealed class WaitUITask : CustomYieldInstruction
 			return null;
 		}
 		uITaskBase = UIManager.Instance.StartUITask(new UIIntent(_1));
-		return _0024atb(uITaskBase, _1, _1);
+		return _0024Etb(uITaskBase, _1, _1);
 	}
 
-	private static void _0024btb(UITaskBase _1, string _1, string _1)
+	private static void _0024Ftb(UITaskBase _1, string _1, string _1)
 	{
 		WaitUITaskNtfType waitUITaskNtfType = ((!(_1 == "Stop")) ? ((_1 == UIManager.UITaskNotifyType.UpdateViewComplete.ToString()) ? WaitUITaskNtfType.LoadComplete : ((_1 == "Ready") ? WaitUITaskNtfType.Ready : WaitUITaskNtfType.Count)) : WaitUITaskNtfType.Stop);
 		if (waitUITaskNtfType == WaitUITaskNtfType.Count)
 		{
 			return;
 		}
-		Dictionary<Task, WaitUITask> dictionary = _0024Btb(waitUITaskNtfType);
+		Dictionary<Task, WaitUITask> dictionary = _0024gtb(waitUITaskNtfType);
 		if (dictionary.TryGetValue(_1, out var value) && value != null)
 		{
 			dictionary.Remove(_1);
@@ -144,7 +144,7 @@ public sealed class WaitUITask : CustomYieldInstruction
 			{
 				if (_1 is IStopWithResult stopWithResult)
 				{
-					text = stopWithResult._0024uNd();
+					text = stopWithResult._0024ysd();
 				}
 				if (text == null)
 				{
@@ -156,29 +156,29 @@ public sealed class WaitUITask : CustomYieldInstruction
 		switch (waitUITaskNtfType)
 		{
 		case WaitUITaskNtfType.Stop:
-			_1.EventOnStop -= _0024tzA;
+			_1.EventOnStop -= _0024Obb;
 			break;
 		case WaitUITaskNtfType.LoadComplete:
 			if (dictionary.Count == 0)
 			{
-				UIManager.Instance.EventOnUITaskNotify -= _0024uzA;
+				UIManager.Instance.EventOnUITaskNotify -= _0024Pbb;
 			}
 			break;
 		case WaitUITaskNtfType.Ready:
 			if (dictionary.Count == 0)
 			{
-				UIManager.Instance.EventOnUITaskNotify -= _0024TzA;
+				UIManager.Instance.EventOnUITaskNotify -= _0024pbb;
 			}
 			break;
 		}
 	}
 
-	private static Dictionary<Task, WaitUITask> _0024Btb(WaitUITaskNtfType _1)
+	private static Dictionary<Task, WaitUITask> _0024gtb(WaitUITaskNtfType _1)
 	{
-		if (_0024SzA[(int)_1] == null)
+		if (_0024obb[(int)_1] == null)
 		{
-			_0024SzA[(int)_1] = new Dictionary<Task, WaitUITask>();
+			_0024obb[(int)_1] = new Dictionary<Task, WaitUITask>();
 		}
-		return _0024SzA[(int)_1];
+		return _0024obb[(int)_1];
 	}
 }

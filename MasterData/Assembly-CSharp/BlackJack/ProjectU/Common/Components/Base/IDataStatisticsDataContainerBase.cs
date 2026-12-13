@@ -2,43 +2,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IDataStatisticsDataContainerBase
 {
-	void _0024Mqe(StatisticalDataType _1, int _1);
+	void _0024GWe(StatisticalDataType _1, int _1);
 
-	void _0024nqe(StatisticalDataType _1, int _1, int _1);
+	void _0024hWe(StatisticalDataType _1, int _1, int _1);
 
-	void _0024Nqe(StatisticalDataType _1, long _1);
+	void _0024HWe(StatisticalDataType _1, long _1);
 
-	void _0024oqe(StatisticalDataType _1, int _1, long _1);
+	void _0024iWe(StatisticalDataType _1, int _1, long _1);
 
-	long _0024Oqe(StatisticalDataType _1);
+	long _0024IWe(StatisticalDataType _1);
 
-	long _0024pqe(StatisticalDataType _1);
+	long _0024jWe(StatisticalDataType _1);
 
-	long _0024Pqe(StatisticalDataType _1, int _1);
+	long _0024JWe(StatisticalDataType _1, int _1);
 
-	long _0024qqe(StatisticalDataType _1, int _1);
+	long _0024kWe(StatisticalDataType _1, int _1);
 
-	void _0024Qqe();
+	void _0024KWe();
 
-	void _0024rqe(StatisticalDataType _1);
+	void _0024lWe(StatisticalDataType _1);
 
-	void _0024Rqe(StatisticalDataType _1, int _1);
+	void _0024LWe(StatisticalDataType _1, int _1);
 
-	void _0024sqe(StatisticalDataType _1);
+	void _0024mWe(StatisticalDataType _1);
 
-	void _0024Sqe(StatisticalDataType _1);
+	void _0024MWe(StatisticalDataType _1);
 
-	void _0024tqe(int _1, CharStatisticalDataType _1, int _1);
+	void _0024nWe(int _1, CharStatisticalDataType _1, int _1);
 
-	void _0024Tqe(int _1, CharStatisticalDataType _1, int _1, int _1);
+	void _0024NWe(int _1, CharStatisticalDataType _1, int _1, int _1);
 
-	long _0024uqe(int _1, CharStatisticalDataType _1);
+	long _0024oWe(int _1, CharStatisticalDataType _1);
 
-	long _0024Uqe(int _1, CharStatisticalDataType _1, int _1);
+	long _0024OWe(int _1, CharStatisticalDataType _1, int _1);
 
-	void _0024vqe(int _1, CharStatisticalDataType _1, long _1);
+	void _0024pWe(int _1, CharStatisticalDataType _1, long _1);
 
-	void _0024Vqe(int _1, CharStatisticalDataType _1, int _1, long _1);
+	void _0024PWe(int _1, CharStatisticalDataType _1, int _1, long _1);
 
-	void _0024wqe(int _1);
+	void _0024qWe(int _1);
 }

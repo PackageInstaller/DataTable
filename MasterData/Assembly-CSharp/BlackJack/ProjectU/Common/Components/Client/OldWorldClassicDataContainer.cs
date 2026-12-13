@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class OldWorldClassicDataContainer : OldWorldClassicDataContainerBase, IOldWorldClassicDataContainer, IOldWorldClassicDataContainerBase
 {
-	private OldWorldClassicDataSection _0024eeb;
+	private OldWorldClassicDataSection _0024cgb;
 
-	public override void _0024UZd(OldWorldClassicDataSectionBase _1)
+	public override void _0024sED(OldWorldClassicDataSectionBase _1)
 	{
-		base._0024UZd(_1);
-		_0024eeb = _1 as OldWorldClassicDataSection;
+		base._0024sED(_1);
+		_0024cgb = _1 as OldWorldClassicDataSection;
 	}
 }

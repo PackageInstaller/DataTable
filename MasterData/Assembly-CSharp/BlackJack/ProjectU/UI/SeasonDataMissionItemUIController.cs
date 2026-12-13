@@ -83,7 +83,7 @@ public class SeasonDataMissionItemUIController : UIControllerBase
 		m_decorateValue1.SetTextSafely(configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(0));
 		m_decorateValue2.SetTextSafely(configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(1));
 		m_decorateValue3.SetTextSafely(configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(2));
-		int num = GameStaticVar.gamePlayer._0024QsD(_1)?._0024xJb(configDataPeakArenaCharEliteTaskInfo.TaskType) ?? 0;
+		int num = GameStaticVar.gamePlayer._0024iXD(_1)?._0024Akb(configDataPeakArenaCharEliteTaskInfo.TaskType) ?? 0;
 		int count = configDataPeakArenaCharEliteTaskInfo.TargetNum.Count;
 		RectTransform rectTransform = m_progressBar.rectTransform;
 		float width = rectTransform.rect.width;

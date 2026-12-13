@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleCampHelper
 {
-	public static BattleCamp _0024zDb(BattleTeamType _1)
+	public static BattleCamp _0024Aeb(BattleTeamType _1)
 	{
 		switch (_1)
 		{
@@ -17,7 +17,7 @@ public static class BattleCampHelper
 		}
 	}
 
-	public static BattleTeamType _0024ZDb(BattleCamp _1)
+	public static BattleTeamType _0024beb(BattleCamp _1)
 	{
 		if (_1 != BattleCamp.Attack)
 		{

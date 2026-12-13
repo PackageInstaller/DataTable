@@ -55,7 +55,7 @@ public class AppointBorrowItemCtrl : UIControllerBase
 		m_appointInfoConf = _1;
 		if (m_info != null)
 		{
-			m_isUnlocked = GameStaticVar.gamePlayer._0024lpD(UnchartedUIUtility.AdaptGameFunctionType(m_info.CopyType), out m_errorCode);
+			m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(UnchartedUIUtility.AdaptGameFunctionType(m_info.CopyType), out m_errorCode);
 		}
 		ShowInternal();
 	}
@@ -76,9 +76,9 @@ public class AppointBorrowItemCtrl : UIControllerBase
 	{
 		UpdateRewardCountText();
 		m_stateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey");
-		List<GameFunctionType> list = GameStaticVar.gamePlayer._0024yod();
+		List<GameFunctionType> list = GameStaticVar.gamePlayer._0024ctd();
 		m_borrowCtrl.SetToUIStateExtra(list.Contains(m_appointInfoConf.FunctionType) ? "Borrow" : "Borrowing");
-		bool flag = GameStaticVar.gamePlayer._0024Yod() == m_appointInfoConf.FunctionType;
+		bool flag = GameStaticVar.gamePlayer._0024Ctd() == m_appointInfoConf.FunctionType;
 		m_doubleGroup.SetActiveSafely(flag);
 		m_frameImageLight.SetActiveSafely(list.Contains(m_appointInfoConf.FunctionType) & flag);
 	}
@@ -90,7 +90,7 @@ public class AppointBorrowItemCtrl : UIControllerBase
 		{
 			if (m_info.CopyType == SecretsCopyType.SecretsCopyType_ArrestWarrant)
 			{
-				val = GameStaticVar.gamePlayer._0024kSD(m_info.CopyType);
+				val = GameStaticVar.gamePlayer._0024ByD(m_info.CopyType);
 			}
 			else if (m_info.CopyType == SecretsCopyType.SecretsCopyType_CaveRaid)
 			{
@@ -102,16 +102,16 @@ public class AppointBorrowItemCtrl : UIControllerBase
 			}
 			else if (m_info.CopyType == SecretsCopyType.SecretsCopyType_AbyssChallenge)
 			{
-				val = GameStaticVar.gamePlayer._0024UAD();
+				val = GameStaticVar.gamePlayer._0024tFD();
 			}
 			else if (m_info.CopyType == SecretsCopyType.SecretsCopyType_AbyssChallengeNewHard)
 			{
-				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 				val = ((abyssChallengeRoundInfo != null) ? (ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - abyssChallengeRoundInfo.WeekSweepTimes) : 0);
 			}
 			else
 			{
-				val = GameStaticVar.gamePlayer._0024iSD(m_info.CopyType);
+				val = GameStaticVar.gamePlayer._0024ZXD(m_info.CopyType);
 			}
 		}
 		if (m_rewardCountText != null)

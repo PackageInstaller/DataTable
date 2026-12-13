@@ -12,39 +12,39 @@ public class ChasmNodeOfBossBase : ChasmNodeBase, IChasmNodeOfBossBase, IChasmNo
 		m_killerUserId = _1;
 	}
 
-	public string _0024UCd()
+	public string _0024Whd()
 	{
 		return m_killerUserId;
 	}
 
-	public override bool _0024sCd()
+	public override bool _0024uhd()
 	{
-		if (!base._0024sCd())
+		if (!base._0024uhd())
 		{
 			return false;
 		}
-		if (string.IsNullOrEmpty(_0024UCd()))
+		if (string.IsNullOrEmpty(_0024Whd()))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024vCd(string _1)
+	public void _0024xhd(string _1)
 	{
 		m_killerUserId = _1;
 	}
 
-	public bool _0024VCd()
+	public bool _0024Xhd()
 	{
 		return !string.IsNullOrEmpty(m_killerUserId);
 	}
 
-	public int _0024wCd()
+	public int _0024yhd()
 	{
-		if (_0024pCd().NodeParam.Count >= 1)
+		if (_0024rhd().NodeParam.Count >= 1)
 		{
-			return _0024pCd().NodeParam.get_Item(0);
+			return _0024rhd().NodeParam.get_Item(0);
 		}
 		return 0;
 	}

@@ -100,8 +100,8 @@ public class FaBaoChallengeLevelUITask(string _1) : UITask(_1)
 		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(m_levelId);
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && configDataFaBaoChallengeLevelInfo != null)
 		{
-			int num = (((projectUPlayerContext.GamePlayer._0024dND(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0) >= configDataFaBaoChallengeLevelInfo.LevelNumber) ? configDataFaBaoChallengeLevelInfo.EnergySuccess : configDataFaBaoChallengeLevelInfo.FirstEnergySuccess);
-			if (!projectUPlayerContext.GamePlayer._0024bDD(num))
+			int num = (((projectUPlayerContext.GamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0) >= configDataFaBaoChallengeLevelInfo.LevelNumber) ? configDataFaBaoChallengeLevelInfo.EnergySuccess : configDataFaBaoChallengeLevelInfo.FirstEnergySuccess);
+			if (!projectUPlayerContext.GamePlayer._0024ZiD(num))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(2005);
 				return;

@@ -67,22 +67,22 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 
 	protected void RegisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnFormationSceneActorAdd);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
-		Singleton<EventManager>.Instance._0024NNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
-		Singleton<EventManager>.Instance._0024ONb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFormationFaBaoActorAdd);
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFormationFaBaoActorRemove);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnFormationSceneActorAdd);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
+		Singleton<EventManager>.Instance._0024rNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
+		Singleton<EventManager>.Instance._0024sNb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFormationFaBaoActorAdd);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFormationFaBaoActorRemove);
 	}
 
 	protected void UnregisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnFormationSceneActorAdd);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
-		Singleton<EventManager>.Instance._0024qNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
-		Singleton<EventManager>.Instance._0024rNb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFormationFaBaoActorAdd);
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFormationFaBaoActorRemove);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnFormationSceneActorAdd);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
+		Singleton<EventManager>.Instance._0024TNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
+		Singleton<EventManager>.Instance._0024UNb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFormationFaBaoActorAdd);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFormationFaBaoActorRemove);
 	}
 
 	private void Excute()
@@ -93,7 +93,7 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 		}
 		if (m_commandInfos.Count == 0)
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.Formation_SceneActorLoadEnd);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Formation_SceneActorLoadEnd);
 		}
 		else
 		{
@@ -109,7 +109,7 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 			{
 				m_isLoadingCharacterResource = true;
 				int characterId = command.ActorInfo.CharacterId;
-				int num = command.ActorInfo.BattleActor._0024wDC();
+				int num = command.ActorInfo.BattleActor._0024RiC();
 				int characterShowId = command.ActorInfo.CharacterShowId;
 				LoaderCombatCharacter loaderCombatCharacter = new LoaderCombatCharacter(characterId, num, characterShowId);
 				if (Singleton<LoaderManager>.Instance.AddLoader(loaderCombatCharacter))
@@ -165,7 +165,7 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 	{
 		if (IsNeedPushCommand2Queue(_1.ActorId))
 		{
-			_1._0024jtb(_1);
+			_1._0024Ntb(_1);
 			m_commandInfos.Add(new CommandInfo(ExcuteCommandType.Move, _1));
 			Excute();
 		}
@@ -175,9 +175,9 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 	{
 		if (IsNeedPushCommand2Queue(_1.ActorId))
 		{
-			_1._0024jtb(_1);
+			_1._0024Ntb(_1);
 			m_commandInfos.Add(new CommandInfo(ExcuteCommandType.Move, _1));
-			_1._0024jtb(_1);
+			_1._0024Ntb(_1);
 			m_commandInfos.Add(new CommandInfo(ExcuteCommandType.Move, _1));
 			Excute();
 		}
@@ -187,10 +187,10 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 	{
 		SceneActorBase sceneActorBase = BattleSceneActorManager.Instance.AddSceneActor(_1);
 		sceneActorBase.SetActorPosition(_1.Location, _1: true);
-		Grid2D grid2D = Singleton<BattleManager>.Instance.curBattleState.battleInstance._0024eYC()._0024hnA(_1.Location);
+		Grid2D grid2D = Singleton<BattleManager>.Instance.curBattleState.battleInstance._0024gdd()._0024LnA(_1.Location);
 		Vector3 vector = new Vector3(grid2D.m_x - _1.Location.m_x, 0f, grid2D.m_y - _1.Location.m_y);
 		sceneActorBase.UpdateActorPhysicalDir(vector, 0, _1: true);
-		int efxId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FormationConstEfxID);
+		int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FormationConstEfxID);
 		Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 		{
 			EfxId = efxId,
@@ -201,15 +201,15 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 
 	private void AddFormationSceneActor(BattleActorInfo _1)
 	{
-		bool flag = _1._0024Ttb() == SceneActorType.Character && Singleton<BattleManager>.Instance.curBattleStateType != EBattleStateType.PostCutScene && Singleton<BattleManager>.Instance.curBattleStateType != EBattleStateType.PreCutScene;
+		bool flag = _1._0024ytb() == SceneActorType.Character && Singleton<BattleManager>.Instance.curBattleStateType != EBattleStateType.PostCutScene && Singleton<BattleManager>.Instance.curBattleStateType != EBattleStateType.PreCutScene;
 		SceneActorBase sceneActorBase = BattleSceneActorManager.Instance.AddSceneActor(_1, flag);
 		sceneActorBase.SetActorPosition(_1.Location, _1: true);
-		if (_1._0024Ttb() != SceneActorType.FaBaoActor)
+		if (_1._0024ytb() != SceneActorType.FaBaoActor)
 		{
 			UpdateSceneActorPhysicalDir(sceneActorBase);
 			if (Singleton<BattleManager>.Instance.curBattleStateType == EBattleStateType.Prepare)
 			{
-				int efxId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FormationConstEfxID);
+				int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FormationConstEfxID);
 				Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 				{
 					EfxId = efxId,
@@ -242,7 +242,7 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 
 	private bool IsNeedPushCommand2Queue(int _1)
 	{
-		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024iUb())
+		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024MUb())
 		{
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
 			if (actor == null)
@@ -262,8 +262,8 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 		Vector3 vector = Vector3.forward;
 		BattleActorInfo actorInfo = _1.BattleActorInfo;
 		int actorId = _1.ActorId;
-		RepeatedField<BattleSceneActorSetupInfo> charActorSetups = BattleBase._0024eYC().CharActorSetups;
-		RepeatedField<BattleSceneFaciliteActorSetupInfo> faciliteActorSetups = BattleBase._0024eYC().FaciliteActorSetups;
+		RepeatedField<BattleSceneActorSetupInfo> charActorSetups = BattleBase._0024gdd().CharActorSetups;
+		RepeatedField<BattleSceneFaciliteActorSetupInfo> faciliteActorSetups = BattleBase._0024gdd().FaciliteActorSetups;
 		BattleSceneActorSetupInfo battleSceneActorSetupInfo = charActorSetups.Find((BattleSceneActorSetupInfo battleSceneActorSetupInfo2) => battleSceneActorSetupInfo2.ActorId == actorId);
 		if (battleSceneActorSetupInfo != null)
 		{
@@ -278,10 +278,10 @@ public class SceneActorLoadTask : Singleton<SceneActorLoadTask>
 			}
 			else
 			{
-				ConfActorPose confActorPose = BattleBase._0024eYC().AttackTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
+				ConfActorPose confActorPose = BattleBase._0024gdd().AttackTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
 				if (confActorPose == null)
 				{
-					confActorPose = BattleBase._0024eYC().DefendTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
+					confActorPose = BattleBase._0024gdd().DefendTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
 				}
 				if (confActorPose != null)
 				{

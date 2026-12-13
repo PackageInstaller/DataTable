@@ -166,7 +166,7 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 
 	protected override void UpdateDataCache()
 	{
-		m_challengeActivity = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_RiftChallenge);
+		m_challengeActivity = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_RiftChallenge);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -297,7 +297,7 @@ public class RiftUITask(string _1) : UITask(typeof(RiftUITask).Name)
 	{
 		m_clickRiftChapterInfo = _1;
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024yrD(_1.ID, out _2))
+		if (!m_playerContext.GamePlayer._0024PWD(_1.ID, out _2))
 		{
 			UnLockHintUITask.StartByRiftChapter(_1.ID);
 			return;

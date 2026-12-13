@@ -18,7 +18,7 @@ public class SweepInstanceStore : SweepInstanceBase
 
 	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024DnD(m_storeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024TsD(m_storeId, out var _2))
 		{
 			if (_1 != null)
 			{

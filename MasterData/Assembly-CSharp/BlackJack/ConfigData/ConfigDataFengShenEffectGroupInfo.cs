@@ -138,7 +138,7 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 		}
 	}
 
-	public string EffectName => ConfigDataUtils._0024kGb(EffectNameStrKey);
+	public string EffectName => ConfigDataUtils._0024MGb(EffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -153,7 +153,7 @@ public sealed class ConfigDataFengShenEffectGroupInfo : IMessage<ConfigDataFengS
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenEffectGroupInfo()

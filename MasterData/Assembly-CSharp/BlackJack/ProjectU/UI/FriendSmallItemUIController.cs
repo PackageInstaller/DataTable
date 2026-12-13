@@ -130,7 +130,7 @@ public class FriendSmallItemUIController : UIControllerBase
 		if (_1.Online)
 		{
 			m_charStateCtrl.SetToUIStateExtra("Light");
-			m_friendOnlineLongText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendOnline);
+			m_friendOnlineLongText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendOnline);
 			m_friendOnlineUIStateController.SetToUIStateExtra("Online");
 		}
 		else

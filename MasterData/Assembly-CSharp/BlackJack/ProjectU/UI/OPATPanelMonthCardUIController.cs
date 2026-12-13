@@ -28,7 +28,7 @@ public class OPATPanelMonthCardUIController : OPATPanelBaseUIController
 		base.UpdateInfo(_1);
 		if (_1 != null)
 		{
-			ActivityParam activityParam = _1._0024ECe().OperationalActivityParms.get_Item(0);
+			ActivityParam activityParam = _1._0024QIe().OperationalActivityParms.get_Item(0);
 			bool flag = GameDoPay.HaveVoucher((activityParam != null) ? ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(activityParam.P1) : null);
 			OperationalActivityMissionStatus missionStatus = OperateActivityUIUtil.GetMissionStatus(_1, activityParam);
 			bool flag2 = missionStatus == OperationalActivityMissionStatus.Completed || missionStatus == OperationalActivityMissionStatus.GetReward;
@@ -65,7 +65,7 @@ public class OPATPanelMonthCardUIController : OPATPanelBaseUIController
 	{
 		if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
 		}
 	}
 }

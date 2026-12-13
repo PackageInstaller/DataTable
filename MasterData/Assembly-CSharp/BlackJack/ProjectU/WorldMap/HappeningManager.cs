@@ -59,7 +59,7 @@ public class HappeningManager : Singleton<HappeningManager>
 		if (_1)
 		{
 			int _2 = 0;
-			if (!m_playerContext.GamePlayer._0024srD(_1.m_id, _1, 0, out _2))
+			if (!m_playerContext.GamePlayer._0024JWD(_1.m_id, _1, 0, out _2))
 			{
 				WorldMapUtil.HandlePlayerMoveError(_2, _1);
 				_1?.Invoke();
@@ -296,7 +296,7 @@ public class HappeningManager : Singleton<HappeningManager>
 				StartHappening(BattleType.BattleType_Rift, battleSceneId, ConfigDataLoader.Instance.GetConfigDataDialogueInfo(confRiftSectionInfo.DialogBeforeId2));
 				happening.m_stepEndAction = () =>
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Rift_OnSectionTypeDialogEnd);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Rift_OnSectionTypeDialogEnd);
 					if (riftSectionStartNetTask.Rewards != null && riftSectionStartNetTask.Rewards.Count > 0)
 					{
 						ShowRewardUITask.StartUITask(riftSectionStartNetTask.Rewards);
@@ -350,7 +350,7 @@ public class HappeningManager : Singleton<HappeningManager>
 		{
 			return true;
 		}
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return PlayerPrefs.GetInt($"BATTLEONCEPERRFORMANCE_{arg}_{_1}_{_1}", 0) == 1;
 	}
 
@@ -358,7 +358,7 @@ public class HappeningManager : Singleton<HappeningManager>
 	{
 		if (_1 != 0)
 		{
-			string arg = GameStaticVar.gamePlayer._0024PeD();
+			string arg = GameStaticVar.gamePlayer._0024ojD();
 			PlayerPrefs.SetInt($"BATTLEONCEPERRFORMANCE_{arg}_{_1}_{_1}", 1);
 			PlayerPrefs.Save();
 		}
@@ -366,14 +366,14 @@ public class HappeningManager : Singleton<HappeningManager>
 
 	public static void SetOncePerformanceEnable(bool _1)
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		PlayerPrefs.SetInt($"BATTLEONCEPRERFORMANCEENABLE_{arg}", _1 ? 1 : 0);
 		PlayerPrefs.Save();
 	}
 
 	public static bool IsOncePerformanceEnable()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return PlayerPrefs.GetInt($"BATTLEONCEPRERFORMANCEENABLE_{arg}", 0) == 1;
 	}
 
@@ -381,7 +381,7 @@ public class HappeningManager : Singleton<HappeningManager>
 	{
 		if (WorldMapTask.IsActive && WorldMapUtil.GetCurMapInfo().Type == WorldMapType.WorldMapType_Maze && (m_happening.m_eventInfo == null || m_happening.m_eventInfo.m_eventConfInfo.FuncType != WayPointEventFuncType.WayPointEventFuncType_Dialog) && WorldMapUtil.IsMapGroupBattleAndBoxEventComplete(WorldMapUtil.GetCurMapInfo().ID))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MazeTip1), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MazeTip1), () =>
 			{
 				ConfigDataWorldMapInfo curMapInfo = WorldMapUtil.GetCurMapInfo();
 				int num = ((curMapInfo.ReturnWorldMapId == 0) ? 1 : curMapInfo.ReturnWorldMapId);
@@ -430,7 +430,7 @@ public class HappeningManager : Singleton<HappeningManager>
 				else
 				{
 					WorldMapUtil.HandlePlayerMoveError(wayPointEventStartNetTask2.Result);
-					Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+					Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 				}
 			}
 		};
@@ -484,15 +484,15 @@ public class HappeningManager : Singleton<HappeningManager>
 	protected override void Init()
 	{
 		m_mapVarContent.Init();
-		m_playerContext.GamePlayer._0024dkd(OnChapterStateChanged);
+		m_playerContext.GamePlayer._0024gOd(OnChapterStateChanged);
 		foreach (KeyValuePair<int, ConfigDataUnLockWayPointNotification> item in ConfigDataLoader.Instance.GetAllConfigDataUnLockWayPointNotification())
 		{
 			foreach (UnLockWayPointIfno item2 in item.Value.UnLockInfo)
 			{
-				IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(item2.WayPointId);
+				IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(item2.WayPointId);
 				if (pointNode != null)
 				{
-					pointNode._0024IFE(OnPointEventOpen, item2.EventId);
+					pointNode._0024zME(OnPointEventOpen, item2.EventId);
 				}
 				else
 				{
@@ -507,10 +507,10 @@ public class HappeningManager : Singleton<HappeningManager>
 		m_happening = null;
 		m_mapVarContent.UnInit();
 		m_mapVarContent = null;
-		m_playerContext.GamePlayer._0024Dkd(OnChapterStateChanged);
+		m_playerContext.GamePlayer._0024GOd(OnChapterStateChanged);
 		foreach (UnLockWayPointIfno item in ConfigDataLoader.Instance.GetConfigDataUnLockWayPointNotification(1).UnLockInfo)
 		{
-			m_playerContext.GamePlayer._0024RrD(item.WayPointId)._0024jFE(OnPointEventOpen, item.EventId);
+			m_playerContext.GamePlayer._0024jWD(item.WayPointId)._0024ZME(OnPointEventOpen, item.EventId);
 		}
 	}
 

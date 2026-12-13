@@ -69,10 +69,10 @@ public sealed class SimulationGamePerformanceTuneItemUIController : ScrollItemBa
 			}
 			SimulationGameInfo simulationGameInfo = SimulationGameUtility.GetSimulationGameInfo();
 			ConfigDataSimulationGameFameInfo curFrameInfo = SimulationGameUtility.GetCurFrameInfo();
-			int num = GameStaticVar.gamePlayer._0024lYD(_1, simulationGameInfo, curFrameInfo);
+			int num = GameStaticVar.gamePlayer._0024jee(_1, simulationGameInfo, curFrameInfo);
 			m_incomeTxt.SetTextSafely(string.Format(StringTableId.StringTableId_SimulationGamePerDay.GetString(), "+" + num));
 			m_incomeAdd.SetActive(num > _1.Conf.FamePointsBase);
-			bool flag = GameStaticVar.gamePlayer._0024kYD(_1, simulationGameInfo);
+			bool flag = GameStaticVar.gamePlayer._0024iee(_1, simulationGameInfo);
 			m_performanceState.SetToUIStateExtra(flag ? "Normal" : "Gray");
 			m_bgImage.SetActiveSafely(ItemIndex % 2 != 0);
 			UpdateActorIcons(_1.JoinActorIds);
@@ -85,7 +85,7 @@ public sealed class SimulationGamePerformanceTuneItemUIController : ScrollItemBa
 		SimulationGameInfo simulationGameInfo = SimulationGameUtility.GetSimulationGameInfo();
 		if (simulationGameInfo != null && TuneInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024kYD(TuneInfo, simulationGameInfo);
+			bool flag = GameStaticVar.gamePlayer._0024iee(TuneInfo, simulationGameInfo);
 			if ((null != m_fxStateCtrl) & flag)
 			{
 				m_fxStateCtrl.SetToUIStateExtra("Show");

@@ -185,7 +185,7 @@ public sealed class TaiWuXiShuaiDuelChooseUITask(string _1) : UITask(_1)
 
 	private void RefreshCricketData()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024cZD(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
 		m_availableCrickets.Clear();
 		if (m_entryInfo?.CricketInfos != null)
 		{

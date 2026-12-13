@@ -219,7 +219,7 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string RecordDescKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataFengShenTrainingInstructionInfo : IMessage<ConfigD
 		}
 	}
 
-	public string RecordDesc => ConfigDataUtils._0024kGb(RecordDescKey);
+	public string RecordDesc => ConfigDataUtils._0024MGb(RecordDescKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenTrainingInstructionInfo()

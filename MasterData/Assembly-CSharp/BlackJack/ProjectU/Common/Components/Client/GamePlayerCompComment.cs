@@ -13,13 +13,13 @@ public class GamePlayerCompComment(IGamePlayerCompOwner _1) : GamePlayerCompComm
 		public List<CharCommentEntry> m_commentEntries;
 	}
 
-	private IGamePlayerCompBasicCtx _0024gbb;
+	private IGamePlayerCompBasicCtx _0024Bdb;
 
-	private readonly Dictionary<int, CachedCharComment> _0024Gbb = new Dictionary<int, CachedCharComment>();
+	private readonly Dictionary<int, CachedCharComment> _0024cdb = new Dictionary<int, CachedCharComment>();
 
-	private readonly Dictionary<int, CachedCharComment> _0024hbb = new Dictionary<int, CachedCharComment>();
+	private readonly Dictionary<int, CachedCharComment> _0024Cdb = new Dictionary<int, CachedCharComment>();
 
-	private const float _0024Hbb = 15f;
+	private const float _0024ddb = 15f;
 
 	public override bool Init()
 	{
@@ -27,20 +27,20 @@ public class GamePlayerCompComment(IGamePlayerCompOwner _1) : GamePlayerCompComm
 		{
 			return false;
 		}
-		_0024gbb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
+		_0024Bdb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
 		return true;
 	}
 
-	public List<CharCommentEntry> _0024DQd(int _1, CommentType _1)
+	public List<CharCommentEntry> _0024Hvd(int _1, CommentType _1)
 	{
 		CachedCharComment value;
 		switch (_1)
 		{
 		case CommentType.HotComment:
-			_0024Gbb.TryGetValue(_1, out value);
+			_0024cdb.TryGetValue(_1, out value);
 			break;
 		case CommentType.LastestComment:
-			_0024hbb.TryGetValue(_1, out value);
+			_0024Cdb.TryGetValue(_1, out value);
 			break;
 		default:
 			value = null;
@@ -50,15 +50,15 @@ public class GamePlayerCompComment(IGamePlayerCompOwner _1) : GamePlayerCompComm
 		{
 			return null;
 		}
-		if (value.m_outTime < _0024gbb._0024Jpd())
+		if (value.m_outTime < _0024Bdb._0024NTd())
 		{
 			switch (_1)
 			{
 			case CommentType.HotComment:
-				_0024Gbb.Remove(_1);
+				_0024cdb.Remove(_1);
 				break;
 			case CommentType.LastestComment:
-				_0024hbb.Remove(_1);
+				_0024Cdb.Remove(_1);
 				break;
 			}
 			return null;
@@ -66,20 +66,20 @@ public class GamePlayerCompComment(IGamePlayerCompOwner _1) : GamePlayerCompComm
 		return value.m_commentEntries;
 	}
 
-	public void _0024eQd(int _1, CommentType _1, List<CharCommentEntry> _1)
+	public void _0024ivd(int _1, CommentType _1, List<CharCommentEntry> _1)
 	{
 		CachedCharComment value = new CachedCharComment
 		{
-			m_outTime = _0024gbb._0024Jpd().AddSeconds(15.0),
+			m_outTime = _0024Bdb._0024NTd().AddSeconds(15.0),
 			m_commentEntries = _1
 		};
 		switch (_1)
 		{
 		case CommentType.HotComment:
-			_0024Gbb.set_Item(_1, value);
+			_0024cdb.set_Item(_1, value);
 			break;
 		case CommentType.LastestComment:
-			_0024hbb.set_Item(_1, value);
+			_0024Cdb.set_Item(_1, value);
 			break;
 		}
 	}

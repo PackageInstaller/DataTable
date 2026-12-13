@@ -109,7 +109,7 @@ public class BotGameChampionsListUIController : UIControllerBase
 		m_consecutiveWinCounts = _1;
 		m_scrollView.totalCount = m_championList.Count + 3;
 		m_scrollView.RefillCells();
-		bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024wfD().EntryId);
+		bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024UkD().EntryId);
 		m_gameModeTagObj.SetActiveSafely(flag);
 	}
 }

@@ -241,8 +241,8 @@ public class YiJianLuBookUICtrl : UIControllerBase
 
 	public void RefreshActivityInfo()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
-		bool flag = iLBOperationalActivityBase?._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
+		bool flag = iLBOperationalActivityBase?._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
 		m_activityRoot.SetActiveSafely(flag);
 		if (!flag)
 		{
@@ -250,13 +250,13 @@ public class YiJianLuBookUICtrl : UIControllerBase
 		}
 		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(iLBOperationalActivityBase));
 		m_activityRewardTimeText.SetTextSafely(OperateActivityUIUtil.GetRewardTimeStr(iLBOperationalActivityBase));
-		m_activityNameText.SetTextSafely(iLBOperationalActivityBase._0024ECe().Title);
-		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo(iLBOperationalActivityBase._0024dCe());
+		m_activityNameText.SetTextSafely(iLBOperationalActivityBase._0024QIe().Title);
+		ConfigDataAchievementActivityExtInfo configDataAchievementActivityExtInfo = ConfigDataLoader.Instance.GetConfigDataAchievementActivityExtInfo(iLBOperationalActivityBase._0024pIe());
 		int count = configDataAchievementActivityExtInfo.AchievementIds.Count;
 		int num = 0;
 		foreach (int achievementId in configDataAchievementActivityExtInfo.AchievementIds)
 		{
-			if (GameStaticVar.gamePlayer._0024ufd(achievementId))
+			if (GameStaticVar.gamePlayer._0024wJd(achievementId))
 			{
 				num++;
 			}

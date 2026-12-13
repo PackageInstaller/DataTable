@@ -126,7 +126,7 @@ public class BattleCardHistoryUIController : UIControllerBase
 		{
 			historyUI.ShowMainUI(false, false).Start(delegate
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattleHistoryCloseEnd, _1: false);
+				Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleHistoryCloseEnd, _1: false);
 				historyUI.HideAllScroll();
 			});
 		};
@@ -207,7 +207,7 @@ public class BattleCardHistoryUIController : UIControllerBase
 			case RecordType.RecordType_PlayCard:
 			{
 				bool _3 = false;
-				if (cardRecord.Card._0024oLA() == SouShenCardType.SouShenCardType_Spell)
+				if (cardRecord.Card._0024SLA() == SouShenCardType.SouShenCardType_Spell)
 				{
 					BattleCardHistorySpellItem battleCardHistorySpellItem = m_spellCardItemPool.Allocate(out _3, gameObject);
 					if (_3)

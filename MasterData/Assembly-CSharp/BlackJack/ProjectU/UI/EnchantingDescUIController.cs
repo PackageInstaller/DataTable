@@ -41,9 +41,9 @@ public sealed class EnchantingDescUIController : UIControllerBase
 			m_panelState.SetToUIStateExtra("Show");
 		}
 		m_isShow = true;
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_desc2Text.GetComponent<CommonUIStateController>().SetToUIStateExtra("Active");
-		m_desc2Text.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_desc2Text.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 	}
 
 	protected override void OnBindFiledsCompleted()

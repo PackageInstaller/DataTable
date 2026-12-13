@@ -128,8 +128,8 @@ public class SouShenEntryUIController : UIControllerBase
 	{
 		new List<int>
 		{
-			ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
-			ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
+			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
+			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
 		};
 		ConfigDataSouShenPVPConstInfo value = ConfigDataLoader.Instance.GetAllConfigDataSouShenPVPConstInfo().LastOrDefault().Value;
 		if (value != null)
@@ -138,7 +138,7 @@ public class SouShenEntryUIController : UIControllerBase
 		}
 		bool flag = SouShenPvPUITask.IsPvPFuncOpen() && SouShenPvPUITask.CanPvPMatch();
 		m_pvpBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
-		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024xYD();
+		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
 		if (souShenGuildHallInfo == null || souShenGuildHallInfo.PVPInfo == null)
 		{
 			m_rewardState.SetToUIStateExtra("Normal");
@@ -162,8 +162,8 @@ public class SouShenEntryUIController : UIControllerBase
 		}
 		m_newMapState.SetActiveSafely(SouShenUIUtility.ShowNewChapterTag());
 		m_roguelikeRedMark.SetActiveSafely(XiYouRogueEnterUIUtil.IsMissionComplete());
-		bool flag3 = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
-		bool flag4 = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
+		bool flag3 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall) > 0;
+		bool flag4 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_MENTORVOLUME) > 0;
 		m_soushenMapRedMark.SetActiveSafely(flag3 | flag4);
 		if (_1)
 		{

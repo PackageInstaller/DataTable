@@ -61,8 +61,8 @@ public sealed class CliqueItemUICtrl : UIControllerBase
 		RedPointComponent component = GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			component._0024dpb(0, _1.ID.ToString());
-			component._0024cpb();
+			component._0024Gpb(0, _1.ID.ToString());
+			component._0024Fpb();
 		}
 		if (_1)
 		{
@@ -72,10 +72,10 @@ public sealed class CliqueItemUICtrl : UIControllerBase
 		else
 		{
 			m_uiState.SetToUIStateExtra("Normal", true);
-			string text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 			if (string.IsNullOrEmpty(text))
 			{
-				text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+				text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 			}
 			m_CliqueNameTxt.text = text;
 			m_BigTxt.text = text.Substring(0, 1);

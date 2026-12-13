@@ -9,28 +9,28 @@ public class ChasmShowInfo
 	public class ChasmNodeInfo
 	{
 		[CompilerGenerated]
-		private int _0024mdA;
+		private int _0024pdA;
 
 		[CompilerGenerated]
-		private bool _0024MdA;
+		private bool _0024PdA;
 
 		[CompilerGenerated]
-		private DateTime? _0024ndA;
+		private DateTime? _0024qdA;
 
 		[CompilerGenerated]
-		private string _0024NdA;
+		private string _0024QdA;
 
 		public int NodeId
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024mdA;
+				return _0024pdA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024mdA = value;
+				_0024pdA = value;
 			}
 		}
 
@@ -39,12 +39,12 @@ public class ChasmShowInfo
 			[CompilerGenerated]
 			get
 			{
-				return _0024MdA;
+				return _0024PdA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024MdA = value;
+				_0024PdA = value;
 			}
 		}
 
@@ -53,12 +53,12 @@ public class ChasmShowInfo
 			[CompilerGenerated]
 			get
 			{
-				return _0024ndA;
+				return _0024qdA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024ndA = value;
+				_0024qdA = value;
 			}
 		}
 
@@ -67,45 +67,45 @@ public class ChasmShowInfo
 			[CompilerGenerated]
 			get
 			{
-				return _0024NdA;
+				return _0024QdA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024NdA = value;
+				_0024QdA = value;
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private int _0024jdA;
+	private int _0024mdA;
 
 	[CompilerGenerated]
-	private DateTime _0024JdA;
+	private DateTime _0024MdA;
 
 	[CompilerGenerated]
-	private DateTime _0024kdA;
+	private DateTime _0024ndA;
 
 	[CompilerGenerated]
-	private long _0024KdA;
+	private long _0024NdA;
 
 	[CompilerGenerated]
-	private long _0024ldA;
+	private long _0024odA;
 
 	[CompilerGenerated]
-	private List<ChasmNodeInfo> _0024LdA;
+	private List<ChasmNodeInfo> _0024OdA;
 
 	public int ChasmId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jdA;
+			return _0024mdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jdA = value;
+			_0024mdA = value;
 		}
 	}
 
@@ -114,12 +114,12 @@ public class ChasmShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JdA;
+			return _0024MdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JdA = value;
+			_0024MdA = value;
 		}
 	}
 
@@ -128,12 +128,12 @@ public class ChasmShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kdA;
+			return _0024ndA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kdA = value;
+			_0024ndA = value;
 		}
 	}
 
@@ -142,12 +142,12 @@ public class ChasmShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KdA;
+			return _0024NdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KdA = value;
+			_0024NdA = value;
 		}
 	}
 
@@ -156,12 +156,12 @@ public class ChasmShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ldA;
+			return _0024odA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ldA = value;
+			_0024odA = value;
 		}
 	}
 
@@ -170,12 +170,12 @@ public class ChasmShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LdA;
+			return _0024OdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LdA = value;
+			_0024OdA = value;
 		}
 	}
 }

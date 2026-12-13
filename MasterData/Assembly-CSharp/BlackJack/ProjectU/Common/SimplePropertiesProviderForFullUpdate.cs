@@ -7,14 +7,14 @@ public sealed class SimplePropertiesProviderForFullUpdate : CommonPropertiesProv
 {
 	public SimplePropertiesProviderForFullUpdate(IEnumerable<CommonPropertyInfo> _1)
 	{
-		_0024Ubb(_1);
+		_0024wbb(_1);
 	}
 
-	public void _0024Ubb(IEnumerable<CommonPropertyInfo> _1)
+	public void _0024wbb(IEnumerable<CommonPropertyInfo> _1)
 	{
-		_0024Pbb();
-		_0024Obb(_1);
-		_0024Nbb();
+		_0024rbb();
+		_0024qbb(_1);
+		_0024pbb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

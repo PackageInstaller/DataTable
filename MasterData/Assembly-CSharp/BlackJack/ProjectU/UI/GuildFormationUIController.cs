@@ -44,7 +44,7 @@ public class GuildFormationUIController : FormationUIControllerBase
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("GuildBattleFetterUIPrefab"), m_margin);
 			m_guildBattleFetterUIController = GameObjectUtility.AddControllerToGameObject<GuildBattleFetterUIController>(gameObject);
-			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildDefendFetter));
+			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDefendFetter));
 			m_guildBattleFetterUIController.UpdateFetterButtonUIState(_1: false);
 			m_guildBattleFetterUIController.Show();
 		}
@@ -64,8 +64,8 @@ public class GuildFormationUIController : FormationUIControllerBase
 		if (configDataBattleAssistInfo != null)
 		{
 			m_battleBufRoot.SetActiveSafely(_1: true);
-			m_mapNameText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
-			m_bufDescText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_mapNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_bufDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 		else
 		{
@@ -85,7 +85,7 @@ public class GuildFormationUIController : FormationUIControllerBase
 		{
 			return false;
 		}
-		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024IbC(), _1.CharacterId))
+		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024EFC(), _1.CharacterId))
 		{
 			return false;
 		}

@@ -129,7 +129,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Effect1NameStrKey
@@ -144,7 +144,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 	}
 
-	public string EffectDesc1 => ConfigDataUtils._0024kGb(Effect1NameStrKey);
+	public string EffectDesc1 => ConfigDataUtils._0024MGb(Effect1NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Effect2NameStrKey
@@ -159,7 +159,7 @@ public sealed class ConfigDataJewelrySuitInfo : IMessage<ConfigDataJewelrySuitIn
 		}
 	}
 
-	public string EffectDesc2 => ConfigDataUtils._0024kGb(Effect2NameStrKey);
+	public string EffectDesc2 => ConfigDataUtils._0024MGb(Effect2NameStrKey);
 
 	public bool HaveSecondEffect()
 	{

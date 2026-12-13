@@ -7,29 +7,29 @@ public class TearlessGateBufDropOrTriggerEventByFishCoinCountOnStage : TearlessG
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		int num = m_env._0024Qie() / Config.P1;
-		if (_0024Ckc() != 0)
+		int num = m_env._0024COe() / Config.P1;
+		if (_0024cMc() != 0)
 		{
-			m_env._0024RHe(Config.ID, _0024Ckc(), num);
+			m_env._0024Doe(Config.ID, _0024cMc(), num);
 		}
-		if (_0024dkc() != 0)
+		if (_0024CMc() != 0)
 		{
 			while (num > 0)
 			{
-				m_env._0024THe(_0024akc(), _0024dkc());
+				m_env._0024Foe(_0024Zmc(), _0024CMc());
 				num--;
 			}
 		}
 	}
 
-	private int _0024Ckc()
+	private int _0024cMc()
 	{
 		return Config.P2;
 	}
 
-	private int _0024dkc()
+	private int _0024CMc()
 	{
 		return Config.P3;
 	}

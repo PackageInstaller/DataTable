@@ -65,7 +65,7 @@ public class WishJewelrySelectUIController : UIControllerBase
 			m_rewardList.Add(wishJewelrySelectItemUIController);
 		}
 		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(_1);
-		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_WishJewelrySelectTip), configDataWishJewelryPoolInfo.TrackUpTimes - 1));
+		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelrySelectTip), configDataWishJewelryPoolInfo.TrackUpTimes - 1));
 	}
 
 	public void UpdatePanel(int _1, int _1)

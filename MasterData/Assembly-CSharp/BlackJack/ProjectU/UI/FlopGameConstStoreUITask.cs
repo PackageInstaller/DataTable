@@ -138,7 +138,7 @@ public class FlopGameConstStoreUITask(string _1) : UITask(typeof(FlopGameConstSt
 	{
 		m_dataList.Clear();
 		m_currencyList.Clear();
-		foreach (TearlessGateStoreItem item in GameStaticVar.gamePlayer._0024Jyd())
+		foreach (TearlessGateStoreItem item in GameStaticVar.gamePlayer._0024TCD())
 		{
 			FlopGameRandomStoreUITask.RandomStoreItemData randomStoreItemData = new FlopGameRandomStoreUITask.RandomStoreItemData(item);
 			m_dataList.Add(randomStoreItemData);
@@ -158,7 +158,7 @@ public class FlopGameConstStoreUITask(string _1) : UITask(typeof(FlopGameConstSt
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			int  = 0;
-			bool flag = GameStaticVar.gamePlayer._0024OWD(out );
+			bool flag = GameStaticVar.gamePlayer._0024gce(out );
 			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, flag));
 		}
 	}
@@ -175,9 +175,9 @@ public class FlopGameConstStoreUITask(string _1) : UITask(typeof(FlopGameConstSt
 	{
 		Debug.Log("FlopGameConstStoreUITask OnRefreshButtonClicked");
 		int err = 0;
-		if (GameStaticVar.gamePlayer._0024pWD(out err))
+		if (GameStaticVar.gamePlayer._0024Gce(out err))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateShopRefreshTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateShopRefreshTip), () =>
 			{
 				TearlessGateLevelStoreRefreshNetTask tearlessGateLevelStoreRefreshNetTask = new TearlessGateLevelStoreRefreshNetTask();
 				tearlessGateLevelStoreRefreshNetTask.EventOnStop += (Task task) =>
@@ -187,7 +187,7 @@ public class FlopGameConstStoreUITask(string _1) : UITask(typeof(FlopGameConstSt
 						CommonUtility.ShowErrorCodeStringInfo(err);
 					}
 					StartUpdatePipeLine();
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				};
 				tearlessGateLevelStoreRefreshNetTask.Start();
 			}, () =>
@@ -217,7 +217,7 @@ public class FlopGameConstStoreUITask(string _1) : UITask(typeof(FlopGameConstSt
 				PlayUIProcess(m_panelCtrl.GetShowOrCloseUIProcess(_1: true));
 			}
 		};
-		if (GameStaticVar.gamePlayer._0024PWD(_1.m_data.ItemInfo.Id, 1, out var _, out err))
+		if (GameStaticVar.gamePlayer._0024hce(_1.m_data.ItemInfo.Id, 1, out var _, out err))
 		{
 			action();
 		}
@@ -248,7 +248,7 @@ public class FlopGameConstStoreUITask(string _1) : UITask(typeof(FlopGameConstSt
 	{
 		Debug.Log("FlopGameConstStoreUITask OnBuyButtonClicked");
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024PWD(_1.m_data.ItemInfo.Id, _1, out var _, out _2))
+		if (GameStaticVar.gamePlayer._0024hce(_1.m_data.ItemInfo.Id, _1, out var _, out _2))
 		{
 			TearlessGateLevelStoreExchangeItemNetTask tearlessGateLevelStoreExchangeItemNetTask = new TearlessGateLevelStoreExchangeItemNetTask(_1.m_data.ItemInfo.Id, _1);
 			tearlessGateLevelStoreExchangeItemNetTask.EventOnStop += (Task task) =>
@@ -263,7 +263,7 @@ public class FlopGameConstStoreUITask(string _1) : UITask(typeof(FlopGameConstSt
 					{
 						ShowRewardUITask.StartUITask(tearlessGateLevelStoreExchangeItemNetTask2.m_returnItems);
 					}
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					StartUpdatePipeLine();
 				}
 			};

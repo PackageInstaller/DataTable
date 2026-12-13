@@ -5,49 +5,49 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerFaBaoBase : IGamePlayerFaBaoConditionBase
 {
-	bool _0024fnD(out int _1);
+	bool _0024vsD(out int _1);
 
-	bool _0024FnD(out int _1);
+	bool _0024VsD(out int _1);
 
-	IEnumerable<IFaBaoActor> _0024gnD();
+	IEnumerable<IFaBaoActor> _0024wsD();
 
-	IFaBaoActor _0024GnD(int _1);
+	IFaBaoActor _0024WsD(int _1);
 
-	bool _0024hnD(int _1, out int _1);
+	bool _0024xsD(int _1, out int _1);
 
-	bool _0024HnD(int _1, int _1, out int _1);
+	bool _0024XsD(int _1, int _1, out int _1);
 
-	bool _0024inD(int _1, out int _1);
+	bool _0024ysD(int _1, out int _1);
 
-	bool _0024InD(int _1, int _1, out int _1);
+	bool _0024YsD(int _1, int _1, out int _1);
 
-	bool _0024jnD(int _1, int _1, out int _1);
+	bool _0024zsD(int _1, int _1, out int _1);
 
-	bool _0024JnD(int _1, int _1, int _1, out int _1);
+	bool _0024ZsD(int _1, int _1, int _1, out int _1);
 
-	int _0024knD();
+	int _0024aSD();
 
-	bool _0024KnD(int _1);
+	bool _0024ASD(int _1);
 
-	bool _0024lnD(int _1, int _1, int _1, out int _1);
+	bool _0024bSD(int _1, int _1, int _1, out int _1);
 
-	IFaBaoActor _0024MnD(int _1);
+	IFaBaoActor _0024CSD(int _1);
 
-	Dictionary<int, IFaBaoActor> _0024nnD();
+	Dictionary<int, IFaBaoActor> _0024dSD();
 
-	IEnumerable<FaBaoLinbaoHandBookInfo> _0024LnD();
+	IEnumerable<FaBaoLinbaoHandBookInfo> _0024BSD();
 
-	IEnumerable<FaBaoLinbaoHandBookInfo> _0024mnD(FaBaoLinbaoType _1);
+	IEnumerable<FaBaoLinbaoHandBookInfo> _0024cSD(FaBaoLinbaoType _1);
 
-	bool _0024NnD(int _1);
+	bool _0024DSD(int _1);
 
-	int _0024onD(int _1);
+	int _0024eSD(int _1);
 
-	bool _0024OnD(int _1);
+	bool _0024ESD(int _1);
 
-	IEnumerable<FaBaoModeLimitOpenInfo> _0024pnD();
+	IEnumerable<FaBaoModeLimitOpenInfo> _0024fSD();
 
-	bool _0024PnD(int _1, out int _1);
+	bool _0024FSD(int _1, out int _1);
 
-	bool _0024qnD(Dictionary<int, int> _1, out int _1);
+	bool _0024gSD(Dictionary<int, int> _1, out int _1);
 }

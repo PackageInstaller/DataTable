@@ -42,7 +42,7 @@ public abstract class UnchartedButtonConfig : MonoBehaviour
 		get
 		{
 			int ;
-			return GameStaticVar.gamePlayer._0024lpD(gameFuncType, out );
+			return GameStaticVar.gamePlayer._0024bUD(gameFuncType, out );
 		}
 	}
 
@@ -79,9 +79,9 @@ public abstract class UnchartedButtonConfig : MonoBehaviour
 		m_allObjList.AddRange(m_prepareObjList);
 		m_allObjList.AddRange(m_duringObjList);
 		m_allObjList.AddRange(m_rewardObjList);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityShowEndTime);
-		string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityRewardEndTime);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityShowEndTime);
+		string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityRewardEndTime);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
 		m_timeText.enabled = true;
 		switch (_1)
 		{

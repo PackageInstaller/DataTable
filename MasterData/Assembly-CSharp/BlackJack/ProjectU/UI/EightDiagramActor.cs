@@ -102,7 +102,7 @@ public class EightDiagramActor : HomeActorBase, IPointerClickHandler, IEventSyst
 	public virtual void PointClick()
 	{
 		m_isPlayInteractAnimation = true;
-		Singleton<EventManager>.Instance._0024RNb(EventID.EightDiagram_Actor_Click);
+		Singleton<EventManager>.Instance._0024vNb(EventID.EightDiagram_Actor_Click);
 	}
 
 	protected override void OnTick()

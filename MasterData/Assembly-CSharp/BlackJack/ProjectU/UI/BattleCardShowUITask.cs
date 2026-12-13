@@ -110,9 +110,9 @@ public class BattleCardShowUITask : UITask
 	{
 		PlayUIProcess(m_mainCtrl.ShowMainUI(false, true), _1: true, delegate
 		{
-			m_mainCtrl.m_splineEffectPlayer._0024LPb(() =>
+			m_mainCtrl.m_splineEffectPlayer._0024pPb(() =>
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattleHistoryCloseEnd, _1: true);
+				Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleHistoryCloseEnd, _1: true);
 				OnClose();
 			});
 		});

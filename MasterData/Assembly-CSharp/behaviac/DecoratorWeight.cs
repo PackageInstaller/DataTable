@@ -8,25 +8,25 @@ public class DecoratorWeight : DecoratorNode
 	{
 		public int _0024Se(Agent _1)
 		{
-			return ((DecoratorWeight)_0024rD())?._0024kUc(_1) ?? 0;
+			return ((DecoratorWeight)_0024rD())?._0024gzc(_1) ?? 0;
 		}
 
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
-		protected override EBTStatus _0024fUc(EBTStatus _1)
+		protected override EBTStatus _0024bzc(EBTStatus _1)
 		{
 			return _1;
 		}
@@ -34,9 +34,9 @@ public class DecoratorWeight : DecoratorNode
 
 	protected IInstanceMember m_weight;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -47,21 +47,21 @@ public class DecoratorWeight : DecoratorNode
 		}
 	}
 
-	protected virtual int _0024kUc(Agent _1)
+	protected virtual int _0024gzc(Agent _1)
 	{
 		if (m_weight != null)
 		{
-			return ((CInstanceMember<int>)m_weight)._0024XTc(_1);
+			return ((CInstanceMember<int>)m_weight)._0024Tyc(_1);
 		}
 		return 0;
 	}
 
-	public override bool _0024suc()
+	public override bool _0024oYc()
 	{
 		return false;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new DecoratorWeightTask();
 	}

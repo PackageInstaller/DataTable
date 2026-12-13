@@ -128,8 +128,8 @@ public sealed class WorldMapEventListUITask(string _1) : UITask(typeof(WorldMapE
 
 	private void MainCtrlOnEventOnEnter(IPointEvent _1)
 	{
-		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024vfE();
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(worldWayPointEventInfo.Config.GetWayPointId());
+		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024LME();
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(worldWayPointEventInfo.Config.GetWayPointId());
 		if (worldWayPointEventInfo.EventId != 0)
 		{
 			WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(worldWayPointEventInfo.EventId, null);
@@ -140,12 +140,12 @@ public sealed class WorldMapEventListUITask(string _1) : UITask(typeof(WorldMapE
 		}
 		int _2 = 0;
 		int eventId = worldWayPointEventInfo.EventId;
-		if (!m_playerContext.GamePlayer._0024srD(wayPointInfo.m_id, eventId, 0, out _2))
+		if (!m_playerContext.GamePlayer._0024JWD(wayPointInfo.m_id, eventId, 0, out _2))
 		{
 			WorldMapUtil.HandlePlayerMoveError(_2, eventId);
 			return;
 		}
-		Singleton<HappeningManager>.Instance.StartWaypointEvent(worldWayPointEventInfo.EventId, wayPointInfo, (m_prePointNode != null) ? m_prePointNode._0024aFE() : null, _1: true, MoveToPre);
+		Singleton<HappeningManager>.Instance.StartWaypointEvent(worldWayPointEventInfo.EventId, wayPointInfo, (m_prePointNode != null) ? m_prePointNode._0024QME() : null, _1: true, MoveToPre);
 		Pause();
 	}
 
@@ -163,7 +163,7 @@ public sealed class WorldMapEventListUITask(string _1) : UITask(typeof(WorldMapE
 
 	private void MoveToPre()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 	}
 
 	private void MainCtrlOnEventOnBack()
@@ -174,13 +174,13 @@ public sealed class WorldMapEventListUITask(string _1) : UITask(typeof(WorldMapE
 
 	private void OnEventSweep(IPointEvent _1)
 	{
-		StartWayPointEventRaidNetTask(_1._0024ufE(), _1._0024vfE().EventId, OnSweepCb);
+		StartWayPointEventRaidNetTask(_1._0024KME(), _1._0024LME().EventId, OnSweepCb);
 	}
 
 	private void OnSweepCb()
 	{
 		UpdateView();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -214,7 +214,7 @@ public sealed class WorldMapEventListUITask(string _1) : UITask(typeof(WorldMapE
 	public void StartWayPointEventRaidNetTask(int _1, int _1, Action _1 = null, ItemGetApproachData _1 = null)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024TrD(_1, _1, 0, out _2))
+		if (!m_playerContext.GamePlayer._0024lWD(_1, _1, 0, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;

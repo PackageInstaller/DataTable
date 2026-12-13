@@ -129,8 +129,8 @@ public sealed class HomeDailyUIController : UIControllerBase
 	public void UpdateView(int _1, HomeDiaryUIMode _1 = HomeDiaryUIMode.Diary, HomeGiftType _1 = HomeGiftType.HomeGiftType_None)
 	{
 		m_charId = _1;
-		m_staticActor = GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		HomeCharInfo = m_homeBuilding.GetCharacterInfo(m_charId);
 		m_giftType = _1;
 		m_giftCtrl.SetQuenchBtnUp();
@@ -160,7 +160,7 @@ public sealed class HomeDailyUIController : UIControllerBase
 	public void UpdateDialog(int _1)
 	{
 		int _2 = 0;
-		if (!(m_dialogCtrl != null) || GameStaticVar.gamePlayer._0024zVD(m_charId, out _2) || !m_dialogCtrl.CanPlay)
+		if (!(m_dialogCtrl != null) || GameStaticVar.gamePlayer._0024Qbe(m_charId, out _2) || !m_dialogCtrl.CanPlay)
 		{
 			return;
 		}
@@ -216,8 +216,8 @@ public sealed class HomeDailyUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_sortToggle.actionOnSelectionChanged = ActionOnModeChanged;
-		m_sortToggle._0024qSb(m_item1);
-		m_sortToggle._0024qSb(m_item2);
+		m_sortToggle._0024USb(m_item1);
+		m_sortToggle._0024USb(m_item2);
 		m_charDummy.Init(m_charImg);
 		m_dailyCtrl = GameObjectUtility.AddControllerToGameObject<HomeDailyInternalUIController>(m_detail1);
 		m_giftCtrl = GameObjectUtility.AddControllerToGameObject<HomeHeroGiftInternalUIController>(m_detail2);
@@ -274,7 +274,7 @@ public sealed class HomeDailyUIController : UIControllerBase
 
 	private void UpdateBasicInfo()
 	{
-		m_nameText.text = ConfigDataUtils._0024kGb(m_staticActor._0024mGd().NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_staticActor._0024Old().NameStrKey);
 		m_textNUM1.text = HomeCharInfo.Level + "/" + ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCharacterLevelInfo().Count;
 		m_textNUM2.text = HomeCharInfo.Exp + "/" + HomeCharInfo.GetNextLevelNeedExp();
 	}
@@ -297,19 +297,19 @@ public sealed class HomeDailyUIController : UIControllerBase
 
 	public void UpdateToggle()
 	{
-		m_sortToggle._0024OSb((m_uiMode == HomeDiaryUIMode.Diary) ? m_item1 : m_item2, true, false);
+		m_sortToggle._0024tSb((m_uiMode == HomeDiaryUIMode.Diary) ? m_item1 : m_item2, true, false);
 	}
 
 	private void ShowActor()
 	{
-		m_charDummy.SetActor(m_staticActor._0024ReC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_charDummy.SetActor(m_staticActor._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_charDummy.SetNormalColor();
 		m_charDummy.Stop(0f);
 	}
 
 	private void UpdateDlg()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024zVD(m_charId, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024Qbe(m_charId, out var _);
 		m_dialog.SetActiveSafely(flag);
 		m_dialogText.text = "";
 		ConfigDataHomeCharacterGiveGiftInfo configDataHomeCharacterGiveGiftInfo = ConfigDataLoader.Instance.GetConfigDataHomeCharacterGiveGiftInfo(m_charId);
@@ -339,8 +339,8 @@ public sealed class HomeDailyUIController : UIControllerBase
 	private void UpdateDailyMission()
 	{
 		int dailyMission = HomeCharInfo.DailyMission;
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = m_staticActor._0024Hgd(dailyMission);
-		if (iLBStaticActorProcessingAchievement == null || (iLBStaticActorProcessingAchievement._0024cgd() && iLBStaticActorProcessingAchievement._0024Cgd()) || HomeUtility.GetHomeReputationLeftCount() <= 0)
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = m_staticActor._0024kKd(dailyMission);
+		if (iLBStaticActorProcessingAchievement == null || (iLBStaticActorProcessingAchievement._0024EKd() && iLBStaticActorProcessingAchievement._0024fKd()) || HomeUtility.GetHomeReputationLeftCount() <= 0)
 		{
 			m_none.SetActiveSafely(_1: true);
 			return;

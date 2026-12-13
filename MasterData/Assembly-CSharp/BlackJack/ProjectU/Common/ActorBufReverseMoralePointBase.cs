@@ -9,12 +9,12 @@ public abstract class ActorBufReverseMoralePointBase : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		IBattleActorEnv battleActorEnv = _0024El();
-		int num = battleActorEnv._0024YZC();
-		int num2 = battleActorEnv._0024yZC();
+		int num = battleActorEnv._0024AEd();
+		int num2 = battleActorEnv._0024aEd();
 		int num3 = num - num2;
-		battleActorEnv._0024ZZC(num3 - num2);
+		battleActorEnv._0024BEd(num3 - num2);
 	}
 }

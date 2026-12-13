@@ -2,31 +2,31 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildCompOwner
 {
-	IGuildCompBasicBase _0024lXc();
+	IGuildCompBasicBase _0024hcC();
 
-	IGuildCompMembersBase _0024LXc();
+	IGuildCompMembersBase _0024HcC();
 
-	IGuildCompSummaryBase _0024mXc();
+	IGuildCompSummaryBase _0024icC();
 
-	IGuildCompMomentBase _0024MXc();
+	IGuildCompMomentBase _0024IcC();
 
-	IGuildCompMissionBase _0024nXc();
+	IGuildCompMissionBase _0024jcC();
 
-	IGuildCompEventPipeBase _0024NXc();
+	IGuildCompEventPipeBase _0024JcC();
 
-	IGuildCompEventDispatcherBase _0024oXc();
+	IGuildCompEventDispatcherBase _0024kcC();
 
-	IGuildCompActivityBase _0024OXc();
+	IGuildCompActivityBase _0024KcC();
 
-	IGuildCompGMCmdBase _0024pXc();
+	IGuildCompGMCmdBase _0024lcC();
 
-	IGuildCompOperationalActivityBase _0024PXc();
+	IGuildCompOperationalActivityBase _0024LcC();
 
-	IGuildCompGuildBattleBase _0024RXc();
+	IGuildCompGuildBattleBase _0024NcC();
 
-	IGuildCompTalentBase _0024qXc();
+	IGuildCompTalentBase _0024mcC();
 
-	IGuildCompExpeditionTeamBase _0024QXc();
+	IGuildCompExpeditionTeamBase _0024McC();
 
-	IGuildCompBattlePveBase _0024rXc();
+	IGuildCompBattlePveBase _0024ncC();
 }

@@ -46,16 +46,16 @@ public class GuildBattleBuildMissionItemController : ScrollItemBaseUIController
 		m_valueTxt.text = $"<size=40><color=#F19149FF>{_1}</color></size>/{100}";
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && m_curMission != null)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(_1);
-			bool flag = iLBGamePlayerProcessingMissionBase?._0024hBe() ?? false;
-			float num = m_curMission._0024Pjb(0);
-			float num2 = ((iLBGamePlayerProcessingMissionBase != null) ? ((float)iLBGamePlayerProcessingMissionBase._0024HBe() * 1f) : num);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
+			bool flag = iLBGamePlayerProcessingMissionBase?._0024tHe() ?? false;
+			float num = m_curMission._0024tjb(0);
+			float num2 = ((iLBGamePlayerProcessingMissionBase != null) ? ((float)iLBGamePlayerProcessingMissionBase._0024THe() * 1f) : num);
 			bool flag2 = m_curMission.CompleteCondList.Count > 0 && !IsNotGotoMission(m_curMission.CompleteCondList.get_Item(0));
 			m_btnStateCtrl.SetToUIStateExtra(flag ? "Done" : "Goto");
 			m_gotoBtn.SetActiveSafely(!flag & flag2);
 			if (m_curMission != null)
 			{
-				string text = ConfigDataUtils._0024kGb(m_curMission.TitleStrKey);
+				string text = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
 				m_titleTxt.text = text;
 			}
 			m_progessBar.fillAmount = num2 / num;

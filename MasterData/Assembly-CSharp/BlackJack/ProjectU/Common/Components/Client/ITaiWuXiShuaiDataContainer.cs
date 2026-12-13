@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ITaiWuXiShuaiDataContainer : ITaiWuXiShuaiDataContainerBase
 {
-	double _0024MaD();
+	double _0024kfD();
 
-	IEnumerable<TaiWuXiShuaiEntryInfo> _0024naD();
+	IEnumerable<TaiWuXiShuaiEntryInfo> _0024KfD();
 }

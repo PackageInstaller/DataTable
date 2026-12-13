@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024OGA;
+	private int _0024RGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024pGA;
+	private Grid2D _0024sGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024PGA;
+	private Grid2D _0024SGA;
 
 	[CompilerGenerated]
-	private int _0024qGA;
+	private int _0024tGA;
 
 	[CompilerGenerated]
-	private int _0024QGA;
+	private int _0024TGA;
 
 	public int FightStep
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OGA;
+			return _0024RGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024OGA = value;
+			_0024RGA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024pGA;
+			return _0024sGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pGA = value;
+			_0024sGA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024PGA;
+			return _0024SGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PGA = value;
+			_0024SGA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024qGA;
+			return _0024tGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qGA = value;
+			_0024tGA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024QGA;
+			return _0024TGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QGA = value;
+			_0024TGA = value;
 		}
 	}
 
@@ -101,6 +101,6 @@ public class RawBattleCommandCardPlayCard : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()}, CardInstanceId:{CardInstanceId} ExtraIntParam:{ExtraIntParam}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()}, CardInstanceId:{CardInstanceId} ExtraIntParam:{ExtraIntParam}";
 	}
 }

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class EightDiagramFightRecord
 {
 	[CompilerGenerated]
-	private int _0024TeA;
+	private int _0024WeA;
 
 	[CompilerGenerated]
-	private int _0024ueA;
+	private int _0024xeA;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TeA;
+			return _0024WeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TeA = value;
+			_0024WeA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class EightDiagramFightRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024ueA;
+			return _0024xeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ueA = value;
+			_0024xeA = value;
 		}
 	}
 }

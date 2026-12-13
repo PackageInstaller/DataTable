@@ -126,7 +126,7 @@ public class NewBossChallengeSweepUITask(string _1) : UITask(typeof(NewBossChall
 	private void StartBossLevelSweepNetTask(int _1, Action _1 = null, ItemGetApproachData _1 = null)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024FfD(_1, out _2))
+		if (!m_playerContext.GamePlayer._0024ekD(_1, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;
@@ -145,7 +145,7 @@ public class NewBossChallengeSweepUITask(string _1) : UITask(typeof(NewBossChall
 					collection.CollectFromTaskAfterReceive(task);
 					SweepResultUITask.StartTaskBossChallengeEx(_1, collection, _1, delegate
 					{
-						Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+						Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					});
 				}
 			}

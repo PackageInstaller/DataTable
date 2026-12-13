@@ -12,7 +12,7 @@ public class OldRegionGroupInfo : UnchartedGroupInfo
 
 	public override int id => 0;
 
-	public override string name => ConfigDataUtils._0024kGb(config.NameDescStrKey);
+	public override string name => ConfigDataUtils._0024MGb(config.NameDescStrKey);
 
 	public override bool canTeamWork => true;
 

@@ -10,23 +10,23 @@ public class LBSelectWishJewelryOperationalActivityBase : LBOperationalActivityB
 		m_readOnly = _1;
 	}
 
-	public int _0024VCe()
+	public int _0024Hje()
 	{
 		return m_readOnly.UsedExtSelectTime;
 	}
 
-	public void _0024wCe(int _1)
+	public void _0024ije(int _1)
 	{
-		m_env._0024zde(this, _1);
+		m_env._0024lJe(this, _1);
 	}
 
-	public bool _0024WCe()
+	public bool _0024Ije()
 	{
 		return m_readOnly.GiftItemsClaimed;
 	}
 
-	public void _0024xCe()
+	public void _0024jje()
 	{
-		m_env._0024Zde(this);
+		m_env._0024LJe(this);
 	}
 }

@@ -12,7 +12,7 @@ public class NotifyMoveSectionChangeProcessClip : ProcessClip
 	{
 		if (BattleStaticVar.isInMainBattleState)
 		{
-			Singleton<EventManager>.Instance._0024sNb(isBegin ? EventID.CombatFlow_OnMoveSectionBegin : EventID.CombatFlow_OnMoveSectionEnd, actorId);
+			Singleton<EventManager>.Instance._0024VNb(isBegin ? EventID.CombatFlow_OnMoveSectionBegin : EventID.CombatFlow_OnMoveSectionEnd, actorId);
 		}
 		End();
 	}

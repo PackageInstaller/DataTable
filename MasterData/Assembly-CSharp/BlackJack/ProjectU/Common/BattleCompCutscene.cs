@@ -17,43 +17,43 @@ public class BattleCompCutscene : BattleCompBase, IBattleCompCutscene, IBattleCo
 	{
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		m_compFight = m_owner._0024RyC();
-		m_compSceneActionHandler = m_owner._0024TyC();
-		int sceneActionGroupId = m_compBasicCtx._0024hzc().SceneActionGroupId;
-		m_compSceneActionHandler._0024uwC(sceneActionGroupId);
+		m_compFight = m_owner._0024TCd();
+		m_compSceneActionHandler = m_owner._0024VCd();
+		int sceneActionGroupId = m_compBasicCtx._0024dDC().SceneActionGroupId;
+		m_compSceneActionHandler._0024wAd(sceneActionGroupId);
 		return true;
 	}
 
-	public override void _0024Gzc(uint _1)
+	public override void _0024CDC(uint _1)
 	{
 		if (m_playingBattle4CutScene != null)
 		{
-			if (m_playingBattle4CutScene._0024TXC())
+			if (m_playingBattle4CutScene._0024Vcd())
 			{
 				m_playingBattle4CutScene = null;
 			}
 			else
 			{
-				m_playingBattle4CutScene._0024DyC(_1);
+				m_playingBattle4CutScene._0024FCd(_1);
 			}
 		}
 	}
 
-	public bool _0024JTC()
+	public bool _0024myC()
 	{
 		if (m_playingBattle4CutScene != null)
 		{
-			if (m_playingBattle4CutScene._0024uXC())
+			if (m_playingBattle4CutScene._0024wcd())
 			{
 				return false;
 			}
-			if (!m_playingBattle4CutScene._0024TXC())
+			if (!m_playingBattle4CutScene._0024Vcd())
 			{
 				return true;
 			}
@@ -62,22 +62,22 @@ public class BattleCompCutscene : BattleCompBase, IBattleCompCutscene, IBattleCo
 		return false;
 	}
 
-	public Battle4CutScene _0024kTC(int _1)
+	public Battle4CutScene _0024MyC(int _1)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = _0024NNA(_1);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = _0024sNA(_1);
 		if (configDataBattleSceneInfo == null)
 		{
 			return null;
 		}
 		m_playingBattle4CutScene = new Battle4CutScene(m_compBasicCtx);
-		if (!m_playingBattle4CutScene._0024lwA(configDataBattleSceneInfo, m_owner._0024WyC()._0024FXC()))
+		if (!m_playingBattle4CutScene._0024MwA(configDataBattleSceneInfo, m_owner._0024YCd()._0024Hcd()))
 		{
 			return null;
 		}
 		return m_playingBattle4CutScene;
 	}
 
-	protected ConfigDataBattleSceneInfo _0024NNA(int _1)
+	protected ConfigDataBattleSceneInfo _0024sNA(int _1)
 	{
 		return ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
 	}

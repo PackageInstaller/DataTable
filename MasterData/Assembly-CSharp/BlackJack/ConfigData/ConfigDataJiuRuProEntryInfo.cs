@@ -287,7 +287,7 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChallengeDescStrKey
@@ -302,7 +302,7 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 	}
 
-	public string ChallengeDesc => ConfigDataUtils._0024kGb(ChallengeDescStrKey);
+	public string ChallengeDesc => ConfigDataUtils._0024MGb(ChallengeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string LevelDifficultyDescStrKey
@@ -317,7 +317,7 @@ public sealed class ConfigDataJiuRuProEntryInfo : IMessage<ConfigDataJiuRuProEnt
 		}
 	}
 
-	public string LevelDifficultyDesc => ConfigDataUtils._0024kGb(LevelDifficultyDescStrKey);
+	public string LevelDifficultyDesc => ConfigDataUtils._0024MGb(LevelDifficultyDescStrKey);
 
 	public ConfigDataJiuRuProLevelInfo GetLevelInfo(int _1)
 	{

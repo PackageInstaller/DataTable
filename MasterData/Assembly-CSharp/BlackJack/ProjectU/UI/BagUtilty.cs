@@ -46,7 +46,7 @@ public static class BagUtilty
 		{
 			return;
 		}
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024KOd<BagItem>(BagType.BagType_Item);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024Otd<BagItem>(BagType.BagType_Item);
 		bool flag = false;
 		foreach (BagItem item in enumerable)
 		{
@@ -56,7 +56,7 @@ public static class BagUtilty
 				flag = item.m_count >= num;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_BAG_ITEM_ITEMCOMPOSE, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BAG_ITEM_ITEMCOMPOSE, flag ? 1 : 0);
 	}
 
 	public static bool CheckBagOverflowWithBagType(BagType _1)
@@ -71,13 +71,13 @@ public static class BagUtilty
 
 	public static int MaxBagCapacityByBagType(BagType _1)
 	{
-		return GameStaticVar.gamePlayer._0024uOd(_1);
+		return GameStaticVar.gamePlayer._0024ytd(_1);
 	}
 
 	public static int GetBagItemCountByBagType(BagType _1)
 	{
 		int num = 0;
-		IEnumerable<BagItem> enumerable = ((ProjectUPlayerContext)GameManager.Instance.PlayerContext).GamePlayer._0024KOd<BagItem>(_1);
+		IEnumerable<BagItem> enumerable = ((ProjectUPlayerContext)GameManager.Instance.PlayerContext).GamePlayer._0024Otd<BagItem>(_1);
 		if (enumerable != null)
 		{
 			foreach (BagItem item in enumerable)
@@ -101,9 +101,9 @@ public static class BagUtilty
 		if (_1 == ItemType.ItemType_Currency)
 		{
 			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo(_1);
-			return projectUPlayerContext.GamePlayer._0024BeD(configDataCurrencyInfo.CurrencyType);
+			return projectUPlayerContext.GamePlayer._0024ajD(configDataCurrencyInfo.CurrencyType);
 		}
-		return projectUPlayerContext.GamePlayer._0024MOd(_1, _1);
+		return projectUPlayerContext.GamePlayer._0024Qtd(_1, _1);
 	}
 
 	public static void SetContentTxt(Text _1, string _1)
@@ -129,9 +129,9 @@ public static class BagUtilty
 		if (configDataItemInfo.ItemType == ItemType.ItemType_Currency)
 		{
 			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo(_1);
-			return projectUPlayerContext.GamePlayer._0024BeD(configDataCurrencyInfo.CurrencyType);
+			return projectUPlayerContext.GamePlayer._0024ajD(configDataCurrencyInfo.CurrencyType);
 		}
-		return projectUPlayerContext.GamePlayer._0024MOd(_1, configDataItemInfo.ItemType);
+		return projectUPlayerContext.GamePlayer._0024Qtd(_1, configDataItemInfo.ItemType);
 	}
 
 	public static void UseItemNetTask(BagItem _1, int _1, int _1, List<int> _1 = null, Action<List<BagItem>> _1 = null)
@@ -151,7 +151,7 @@ public static class BagUtilty
 				{
 					_1(itemUseNetTask2.Items);
 					_1 = null;
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				}
 			}
 			else
@@ -240,8 +240,8 @@ public static class BagUtilty
 
 	public static bool TryShowBagSoulFullWarning(UIIntent _1, bool _1 = false)
 	{
-		int num = GameStaticVar.gamePlayer._0024oOd<SoulItemInfo>(ItemType.ItemType_Soul).Count();
-		int num2 = GameStaticVar.gamePlayer._0024uOd(BagType.BagType_Soul);
+		int num = GameStaticVar.gamePlayer._0024std<SoulItemInfo>(ItemType.ItemType_Soul).Count();
+		int num2 = GameStaticVar.gamePlayer._0024ytd(BagType.BagType_Soul);
 		if (num >= num2)
 		{
 			if (_1)
@@ -292,8 +292,8 @@ public static class BagUtilty
 
 	public static bool ShowBagSoulFullWarning(UIIntent _1, bool _1 = false)
 	{
-		int num = GameStaticVar.gamePlayer._0024oOd<SoulItemInfo>(ItemType.ItemType_Soul).Count();
-		int num2 = GameStaticVar.gamePlayer._0024uOd(BagType.BagType_Soul);
+		int num = GameStaticVar.gamePlayer._0024std<SoulItemInfo>(ItemType.ItemType_Soul).Count();
+		int num2 = GameStaticVar.gamePlayer._0024ytd(BagType.BagType_Soul);
 		if (num >= num2)
 		{
 			if (_1)
@@ -311,8 +311,8 @@ public static class BagUtilty
 
 	public static bool CheckShowNearFullTip(UIIntent _1, bool _1 = false, Action _1 = null)
 	{
-		int num = GameStaticVar.gamePlayer._0024oOd<SoulItemInfo>(ItemType.ItemType_Soul).Count();
-		int num2 = GameStaticVar.gamePlayer._0024uOd(BagType.BagType_Soul);
+		int num = GameStaticVar.gamePlayer._0024std<SoulItemInfo>(ItemType.ItemType_Soul).Count();
+		int num2 = GameStaticVar.gamePlayer._0024ytd(BagType.BagType_Soul);
 		ConfigDataBagInfo bagInfoByType = ConfigDataLoader.Instance.GetBagInfoByType(BagType.BagType_Soul);
 		int extraCapacity = Math.Max(0, num2 - bagInfoByType.Capacity);
 		KeyValuePair<int, ConfigDataSoulExtraCapacityInfo> keyValuePair = ConfigDataLoader.Instance.GetAllConfigDataSoulExtraCapacityInfo().FirstOrDefault((KeyValuePair<int, ConfigDataSoulExtraCapacityInfo> keyValuePair2) => keyValuePair2.Value.ExtraCapacity == extraCapacity);
@@ -330,7 +330,7 @@ public static class BagUtilty
 
 	public static int GetWorldRiftBattleTicketNum()
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_WorldRiftBattleTicketId);
-		return GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Item);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_WorldRiftBattleTicketId);
+		return GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Item);
 	}
 }

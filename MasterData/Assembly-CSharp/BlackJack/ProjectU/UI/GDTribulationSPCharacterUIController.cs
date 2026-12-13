@@ -151,12 +151,12 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 	public void UpdatePanel(int _1, GDTribulationSPCharInfo _1)
 	{
 		m_spCharInfo = _1;
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024tpD(_1, m_spCharInfo.CharId) as StaticActor;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024jUD(_1, m_spCharInfo.CharId) as StaticActor;
 		UpdateCharacterInfo(staticActor);
 		UpdateEnergyAndSpInfo(_1, staticActor);
 		UpdateSkillInfo(_1, staticActor);
 		UpdateTreasureInfo();
-		m_chuanGongObj.SetActiveSafely(staticActor._0024PGD() == StaticActorSourceFromType.ESKongFu);
+		m_chuanGongObj.SetActiveSafely(staticActor._0024oLD() == StaticActorSourceFromType.ESKongFu);
 	}
 
 	public void ShowEnergyUpgradeEffect(int _1, int _1)
@@ -188,14 +188,14 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 		int num = configDataCharacterInfo.CharacterShowId;
 		if (_1 != null)
 		{
-			num = _1._0024ReC();
+			num = _1._0024NIC();
 		}
 		m_heroWrap.SetActor(num, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_heroWrap.SetNormalColor();
 		m_heroWrap.Stop(0f);
 		m_heroWrap.SetParticleActive(_1: true);
 		int characterShowId = configDataCharacterInfo.CharacterShowId;
-		characterShowId = _1?._0024ReC() ?? characterShowId;
+		characterShowId = _1?._0024NIC() ?? characterShowId;
 		m_dialogUICtrl.InitDialog(characterShowId, CharacterDialogUIController.DialogShowState.All, m_heroWrap);
 		if (_1 != null)
 		{
@@ -217,7 +217,7 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 		m_spCountText.SetTextSafely(GDTribulationSpUtil.GetSpCount(_1));
 		m_usedSpCountText.SetTextSafely(GDTribulationSpUtil.GetSPCharacterCostPoint(_1, m_spCharInfo.CharId));
 		int num = configDataGDTribulationEntryInfo?.SPCharSetupCfg.SkillPointUpConsumes.Count ?? 0;
-		int num2 = _1?._0024wCC() ?? 5;
+		int num2 = _1?._0024RhC() ?? 5;
 		int num3 = m_energyRoot.GetChildren().Count();
 		bool flag = m_spCharInfo.UpInnerCosts < num && configDataGDTribulationEntryInfo != null && num2 + m_spCharInfo.UpInnerCosts < num3;
 		m_energyBuyButton.SetActiveSafely(flag);
@@ -262,7 +262,7 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 				GDTribulationSPCharacterSkillItemUIController gDTribulationSPCharacterSkillItemUIController = m_3cSkillItemList.get_Item(num2);
 				gDTribulationSPCharacterSkillItemUIController.SetActiveSafely(_1: true);
 				int skill = configDataInnerForceArcaneSkillInfo.Skill2;
-				bool flag = (_1 != null && (_1._0024rCC().Contains(skill) || _1._0024vCC().Contains(skill))) || m_spCharInfo.Study3CActiveSkillIds.Contains(skill) || m_spCharInfo.Study3CPassiveSkillIds.Contains(skill);
+				bool flag = (_1 != null && (_1._0024MhC().Contains(skill) || _1._0024QhC().Contains(skill))) || m_spCharInfo.Study3CActiveSkillIds.Contains(skill) || m_spCharInfo.Study3CPassiveSkillIds.Contains(skill);
 				gDTribulationSPCharacterSkillItemUIController.UpdateItem(_1, skill, SBSectMechanismUIUtil.GetSkillType(skill), flag, num);
 			}
 			num2++;

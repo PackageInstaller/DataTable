@@ -4,47 +4,47 @@ namespace BlackJack.ProjectU.Common;
 
 public class FreshGameObjectCache<T> where T : CacheGameObject, new()
 {
-	private LinkedList<T> _0024jx;
+	private LinkedList<T> _0024mx;
 
-	private Dictionary<string, LinkedListNode<T>> _0024Jx = new Dictionary<string, LinkedListNode<T>>();
+	private Dictionary<string, LinkedListNode<T>> _0024Mx = new Dictionary<string, LinkedListNode<T>>();
 
-	private int _0024kx;
+	private int _0024nx;
 
 	public FreshGameObjectCache(int _1)
 	{
-		_0024jx = new LinkedList<T>();
-		_0024kx = _1;
+		_0024mx = new LinkedList<T>();
+		_0024nx = _1;
 	}
 
-	public void _0024mcb(T _1)
+	public void _0024Ncb(T _1)
 	{
-		lock (_0024jx)
+		lock (_0024mx)
 		{
-			if (_0024Jx.TryGetValue(_1._0024ucd(), out var value))
+			if (_0024Mx.TryGetValue(_1._0024wGd(), out var value))
 			{
 				value.Value = _1;
 				return;
 			}
-			if (_0024jx.Count >= _0024kx)
+			if (_0024mx.Count >= _0024nx)
 			{
-				LinkedListNode<T> first = _0024jx.First;
-				_0024jx.RemoveFirst();
-				_0024Jx.Remove(first.Value._0024ucd());
+				LinkedListNode<T> first = _0024mx.First;
+				_0024mx.RemoveFirst();
+				_0024Mx.Remove(first.Value._0024wGd());
 			}
 			LinkedListNode<T> linkedListNode = new LinkedListNode<T>(_1);
-			_0024jx.AddLast(linkedListNode);
-			_0024Jx.Add(_1._0024ucd(), linkedListNode);
+			_0024mx.AddLast(linkedListNode);
+			_0024Mx.Add(_1._0024wGd(), linkedListNode);
 		}
 	}
 
-	public T _0024Mcb(string _1)
+	public T _0024ocb(string _1)
 	{
-		lock (_0024jx)
+		lock (_0024mx)
 		{
-			if (_0024Jx.TryGetValue(_1, out var value))
+			if (_0024Mx.TryGetValue(_1, out var value))
 			{
-				_0024jx.Remove(value);
-				_0024jx.AddLast(value);
+				_0024mx.Remove(value);
+				_0024mx.AddLast(value);
 				return value.Value;
 			}
 			return default;

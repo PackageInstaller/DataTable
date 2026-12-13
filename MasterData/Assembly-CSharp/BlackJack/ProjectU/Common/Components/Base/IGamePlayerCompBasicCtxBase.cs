@@ -16,71 +16,71 @@ public interface IGamePlayerCompBasicCtxBase : IGamePlayerBasicCtxBase, IGamePla
 
 	event Action EventOnWeekRefresh;
 
-	void _0024CeD(int _1, GameFunctionType _1, string _1 = null);
+	void _0024bjD(int _1, GameFunctionType _1, string _1 = null);
 
-	void _0024EeD();
+	void _0024djD();
 
-	void _0024feD();
+	void _0024DjD();
 
-	void _0024TdD();
+	void _0024siD();
 
-	void _0024peD(int _1);
+	void _0024NjD(int _1);
 
-	void _0024uDD(List<int> _1);
+	void _0024SID(List<int> _1);
 
-	void _0024UDD();
+	void _0024tID();
 
-	Random _0024yDD();
+	Random _0024WID();
 
-	DateTime _0024AeD(DateTime _1);
+	DateTime _0024zID(DateTime _1);
 
-	void _0024beD(DateTime _1);
+	void _0024ZID(DateTime _1);
 
-	void _0024CED(int _1);
+	void _0024bJD(int _1);
 
-	void _0024neD(DateTime _1);
+	void _0024LjD(DateTime _1);
 
-	void _0024NeD(DateTime _1);
+	void _0024mjD(DateTime _1);
 
-	bool _0024mDD(int _1, out int _1);
+	bool _0024KID(int _1, out int _1);
 
-	bool _0024MDD(int _1, out int _1);
+	bool _0024lID(int _1, out int _1);
 
-	bool _0024nDD(int _1, out int _1);
+	bool _0024LID(int _1, out int _1);
 
-	DateTime _0024NDD();
+	DateTime _0024mID();
 
-	void _0024oDD(CurrencyType _1);
+	void _0024MID(CurrencyType _1);
 
-	long _0024ODD(CurrencyType _1, long _1);
+	long _0024nID(CurrencyType _1, long _1);
 
-	long _0024pDD(CurrencyType _1, long _1);
+	long _0024NID(CurrencyType _1, long _1);
 
-	void _0024PDD(CurrencyType _1);
+	void _0024oID(CurrencyType _1);
 
-	void _0024SeD(int _1);
+	void _0024rjD(int _1);
 
-	void _0024teD(int _1, DateTime _1);
+	void _0024RjD(int _1, DateTime _1);
 
-	void _0024cED(int _1, DateTime _1, int _1);
+	void _0024AJD(int _1, DateTime _1, int _1);
 
-	void _0024TeD(Rarity _1, int _1);
+	void _0024sjD(Rarity _1, int _1);
 
-	void _0024UeD(int _1);
+	void _0024tjD(int _1);
 
-	void _0024veD(int _1);
+	void _0024TjD(int _1);
 
-	void _0024xeD(DateTime _1, int _1);
+	void _0024VjD(DateTime _1, int _1);
 
-	void _0024XeD(bool _1);
+	void _0024wjD(bool _1);
 
-	bool _0024yeD(int _1, out int _1);
+	bool _0024WjD(int _1, out int _1);
 
-	void _0024YeD(int _1, int _1);
+	void _0024xjD(int _1, int _1);
 
-	void _0024zeD();
+	void _0024XjD();
 
-	void _0024jED(string _1);
+	void _0024HJD(string _1);
 
-	void _0024kED(int _1);
+	void _0024IJD(int _1);
 }

@@ -117,7 +117,7 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCondBufInfo()

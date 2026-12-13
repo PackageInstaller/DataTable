@@ -7,13 +7,13 @@ public class TearlessGateBufMonster_HealHpMaxOnRevealOtherMonster : TearlessGate
 	{
 	}
 
-	public void _0024lkc(Grid2D _1)
+	public void _0024KMc(Grid2D _1)
 	{
-		m_env._0024nie(_0024Lkc(), _0024Lkc(), _1, _0024akc());
-		_0024bkc();
+		m_env._0024zoe(_0024lMc(), _0024lMc(), _1, _0024Zmc());
+		_0024AMc();
 	}
 
-	private int _0024Lkc()
+	private int _0024lMc()
 	{
 		return Config.P1;
 	}

@@ -98,7 +98,7 @@ public class FlopGameGridItemUIController : FlopGameGridItemUIBaseController
 	protected override void ShowInternal()
 	{
 		m_gateState = m_gridInfo.GridState;
-		m_canReveal = GameStaticVar.gamePlayer._0024JWD(m_gridInfo.Pos, out var );
+		m_canReveal = GameStaticVar.gamePlayer._0024bce(m_gridInfo.Pos, out var );
 		if (m_gateState == TearlessGateGridState.Init)
 		{
 			string text = (( == 12705) ? "CannotOpenLock" : "CannotOpen");
@@ -112,7 +112,7 @@ public class FlopGameGridItemUIController : FlopGameGridItemUIBaseController
 		{
 			m_panelState.SetToUIStateExtra("Opened", true);
 		}
-		if (GameStaticVar.gamePlayer._0024fyd().GameConfId == 1)
+		if (GameStaticVar.gamePlayer._0024pCD().GameConfId == 1)
 		{
 			m_openImage.sprite = AssetUtility.GetSprite(FlopGameUtils.GetRandomIconBg(m_gridInfo.Pos));
 			m_image.sprite = AssetUtility.GetSprite(FlopGameUtils.GetRandomIconBg(m_gridInfo.Pos));
@@ -128,13 +128,13 @@ public class FlopGameGridItemUIController : FlopGameGridItemUIBaseController
 
 	private void UpdateImageGrass()
 	{
-		TearlessGateLevelInfo tearlessGateLevelInfo = GameStaticVar.gamePlayer._0024Fyd();
+		TearlessGateLevelInfo tearlessGateLevelInfo = GameStaticVar.gamePlayer._0024PCD();
 		RepeatedField<GridMatInfo> gridMaterial = ConfigDataLoader.Instance.GetConfigDataTearlessGateLevelInfo(tearlessGateLevelInfo.LevelConfId).GridMaterial;
 		if (gridMaterial == null || gridMaterial.Count == 0 || (m_random != null && gridMaterial.Equals(m_preListMat)))
 		{
 			return;
 		}
-		m_random = new System.Random(m_gridInfo.Pos._0024WEb());
+		m_random = new System.Random(m_gridInfo.Pos._0024yEb());
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (GridMatInfo item in gridMaterial)
 		{

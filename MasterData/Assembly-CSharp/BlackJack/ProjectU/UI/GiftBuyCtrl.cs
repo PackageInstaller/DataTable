@@ -114,7 +114,7 @@ public class GiftBuyCtrl : UIControllerBase
 			if (_1.ItemCfg.GiftType == GiftType.GiftType_NoviceLevelMission)
 			{
 				m_descContent.SetActiveSafely(_1: true);
-				m_descContent.SetTextSafely(ConfigDataUtils._0024kGb(_1.ItemCfg.DescStrKey));
+				m_descContent.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemCfg.DescStrKey));
 				return;
 			}
 		}
@@ -131,13 +131,13 @@ public class GiftBuyCtrl : UIControllerBase
 	public bool HasGiftGroupBuyKey()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		return PlayerPrefs.HasKey("GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024PeD());
+		return PlayerPrefs.HasKey("GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024ojD());
 	}
 
 	public void ClearGiftGroupBuyKey(bool _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string key = "GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024PeD();
+		string key = "GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024ojD();
 		if (_1)
 		{
 			PlayerPrefs.SetInt(key, 1);
@@ -154,7 +154,7 @@ public class GiftBuyCtrl : UIControllerBase
 		{
 			if (!HasGiftGroupBuyKey())
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GiftBuyGroup), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GiftBuyGroup), () =>
 				{
 					if (OnBuyOperation != null)
 					{
@@ -165,7 +165,7 @@ public class GiftBuyCtrl : UIControllerBase
 				}, (bool flag) =>
 				{
 					ClearGiftGroupBuyKey(flag);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_ConfirmDefaultSince));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_ConfirmDefaultSince));
 			}
 			else if (OnBuyOperation != null)
 			{

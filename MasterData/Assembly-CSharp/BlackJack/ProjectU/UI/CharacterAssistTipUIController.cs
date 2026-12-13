@@ -75,16 +75,16 @@ public sealed class CharacterAssistTipUIController : UIControllerBase
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.CharacterDescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.CharacterDescStrKey);
 		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		m_headImage.sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.Head);
 		UpdatePanelPos(_1, m_descTip1);
 	}
 
 	public void ShowLitTip(ConfigDataBattleAssistActiveCondInfo _1, GameObject _1)
 	{
-		m_text2.text = ConfigDataUtils._0024kGb(_1.ConditionDescStrKey);
+		m_text2.text = ConfigDataUtils._0024MGb(_1.ConditionDescStrKey);
 		switch (_1.ActiveCondType)
 		{
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Career:

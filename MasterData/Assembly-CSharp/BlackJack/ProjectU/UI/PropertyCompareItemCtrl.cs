@@ -26,7 +26,7 @@ public class PropertyCompareItemCtrl : UIControllerBase
 	{
 		m_stateCtrl.SetToUIStateExtra("Normal");
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		string text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
 		ConfigDataConstColor configDataConstColor = ConfigDataLoader.Instance.GetConfigDataConstColor(1);
 		if (configDataConstColor != null)
@@ -45,7 +45,7 @@ public class PropertyCompareItemCtrl : UIControllerBase
 		}
 		m_stateCtrl.SetToUIStateExtra("Add");
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
 		string text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
 		if (_1 > _1)

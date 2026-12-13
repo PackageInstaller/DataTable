@@ -165,17 +165,17 @@ public class ChangeCampUITask : UITask
 								CampMapTask.Instance.HideUI();
 								CampMapTask.Instance.RefreshCampId(CommonLogicUtil.GetCurCampId(), () =>
 								{
-									Singleton<UICameraManager>.Instance._0024xPb();
+									Singleton<UICameraManager>.Instance._0024Aqb();
 									CommonUITask.Instance.StartUnLoadUnUseAsset();
 									CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 									CampMapTask.Instance.ShowUI();
-									Singleton<EventManager>.Instance._0024RNb(EventID.Common_Change_Camp);
+									Singleton<EventManager>.Instance._0024vNb(EventID.Common_Change_Camp);
 								});
 							});
 						}
 						else
 						{
-							Singleton<EventManager>.Instance._0024RNb(EventID.Common_Change_Camp);
+							Singleton<EventManager>.Instance._0024vNb(EventID.Common_Change_Camp);
 						}
 						TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DiyCampSuccess);
 						if (m_autoClose)

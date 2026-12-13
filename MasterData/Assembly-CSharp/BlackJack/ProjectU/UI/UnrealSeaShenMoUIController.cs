@@ -117,13 +117,13 @@ public class UnrealSeaShenMoUIController : UIControllerBase
 				m_levelItemList.Add(unrealSeaShenMoLevelItemUIController);
 			}
 		}
-		m_storeButton.SetActiveSafely(_1?._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false);
+		m_storeButton.SetActiveSafely(_1?._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false);
 	}
 
 	public void UpdatePanel(ILBOperationalActivityBase _1, int _1, bool _1 = false)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024xTD(_1);
-		bool flag2 = _1?._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
+		bool flag = GameStaticVar.gamePlayer._0024OzD(_1);
+		bool flag2 = _1?._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
 		UnrealSeaShenMoLevelItemUIController unrealSeaShenMoLevelItemUIController = null;
 		foreach (UnrealSeaShenMoLevelItemUIController levelItem in m_levelItemList)
 		{
@@ -171,7 +171,7 @@ public class UnrealSeaShenMoUIController : UIControllerBase
 		}
 		m_energyText.SetTextSafely(num);
 		m_energyRoot.SetActiveSafely(num != 0);
-		m_storeRedMark.SetActiveSafely(flag2 && StrangeMazeUtil.HasExchangeNewGood(_1._0024dCe()));
+		m_storeRedMark.SetActiveSafely(flag2 && StrangeMazeUtil.HasExchangeNewGood(_1._0024pIe()));
 		if (!_1)
 		{
 			return;

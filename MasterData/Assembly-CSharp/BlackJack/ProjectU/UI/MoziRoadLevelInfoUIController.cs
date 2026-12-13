@@ -153,18 +153,18 @@ public class MoziRoadLevelInfoUIController : UIControllerBase
 		{
 			ConfigDataMoziBattleSectionInfo levelConfig = m_moziBattleInfo.levelConfig;
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(levelConfig.BattleSceneId);
-			m_descText.text = ConfigDataUtils._0024kGb(levelConfig.SectionDescStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(levelConfig.SectionDescStrKey);
 			m_passImage.gameObject.SetActive(m_moziBattleInfo.isCompleted);
 			m_perfectImage.gameObject.SetActive(value: false);
 			if (configDataBattleSceneInfo != null)
 			{
-				m_levelNameText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.SceneNameStrKey);
+				m_levelNameText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
 				m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
-				m_conditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+				m_conditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 			}
 			else
 			{
-				m_levelNameText.text = ConfigDataUtils._0024kGb(levelConfig.NameStrKey);
+				m_levelNameText.text = ConfigDataUtils._0024MGb(levelConfig.NameStrKey);
 				m_mapImage.sprite = null;
 				m_conditionText.text = string.Empty;
 			}

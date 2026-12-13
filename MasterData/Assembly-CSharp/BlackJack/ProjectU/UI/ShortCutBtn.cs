@@ -44,7 +44,7 @@ public class ShortCutBtn : MonoBehaviour
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 		}
-		else if (activityInfo._0024eCe() == OperationalActivityType.OperationalActivityType_WindowJump)
+		else if (activityInfo._0024qIe() == OperationalActivityType.OperationalActivityType_WindowJump)
 		{
 			GeneralJump(activityInfo);
 		}
@@ -52,9 +52,9 @@ public class ShortCutBtn : MonoBehaviour
 
 	private void GeneralJump(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null)
+		if (_1 != null && _1._0024QIe() != null)
 		{
-			RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
 			int num = ((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P1 : (-1));
 			if (Enum.IsDefined(typeof(OperationalActivityType), num) && num == 35)
 			{

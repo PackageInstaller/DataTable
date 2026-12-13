@@ -9,17 +9,17 @@ public abstract class CommonActorCompBase : ICommonActorComp
 		m_owner = _1;
 	}
 
-	public virtual bool _0024GIC()
+	public virtual bool _0024dnC()
 	{
 		return true;
 	}
 
-	public virtual bool _0024hIC()
+	public virtual bool _0024DnC()
 	{
 		return true;
 	}
 
-	public virtual void _0024pIC()
+	public virtual void _0024LnC()
 	{
 	}
 }

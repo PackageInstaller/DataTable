@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public abstract class TearlessGateDataSectionBase : DataSection
 {
 	[CompilerGenerated]
-	private TearlessGateGameInfo _0024HQb;
+	private TearlessGateGameInfo _0024ETb;
 
 	[CompilerGenerated]
-	private int _0024iQb;
+	private int _0024fTb;
 
 	public HashSet<int> WeeklyRewardIdxSet = new HashSet<int>();
 
@@ -28,12 +28,12 @@ public abstract class TearlessGateDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024HQb;
+			return _0024ETb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HQb = value;
+			_0024ETb = value;
 		}
 	}
 
@@ -42,16 +42,16 @@ public abstract class TearlessGateDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024iQb;
+			return _0024fTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iQb = value;
+			_0024fTb = value;
 		}
 	}
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_TearlessGate;
 	}

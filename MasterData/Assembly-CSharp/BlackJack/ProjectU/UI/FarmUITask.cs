@@ -86,7 +86,7 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		if (Time.time > m_totalTime && m_uiCtrl != null)
 		{
 			m_totalTime = Time.time + m_interval;
-			m_uiCtrl.UpdateAllLands(GameStaticVar.gamePlayer._0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant));
+			m_uiCtrl.UpdateAllLands(GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant));
 		}
 	}
 
@@ -135,13 +135,13 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 			m_uiCtrl.EventOnPlantAllLandWithOneSeed += OnPlantAllEmptyLandWithOneSeed;
 		}
 		m_btnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_uiCtrl.m_buttonDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_Plant, null);
-		Singleton<EventManager>.Instance._0024nNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024PNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
 	}
 
 	protected override void UpdateView()
@@ -150,7 +150,7 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		{
 			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
 		}
-		m_plantBuilding = GameStaticVar.gamePlayer._0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		m_plantBuilding = GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		m_uiCtrl.UpdateView(m_plantBuilding);
 		m_btnCtrl.SetInfo(m_currIntent, HomeBuildingType.HomeBuildingType_Plant);
 	}
@@ -189,7 +189,7 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 
 	private void OnHarvestAllButtonClicked(UIControllerBase _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024mwD())
+		if (!GameStaticVar.gamePlayer._0024DBe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip17);
 			return;

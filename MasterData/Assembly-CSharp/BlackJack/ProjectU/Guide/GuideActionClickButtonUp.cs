@@ -10,18 +10,18 @@ public class GuideActionClickButtonUp : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideCenterBtnClickedUp, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClickedUp, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideCenterBtnClickedUp, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClickedUp, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
 		End();
 	}
 
@@ -35,7 +35,7 @@ public class GuideActionClickButtonUp : GuideActionClickBase
 			if (!(handlerChild == null))
 			{
 				HandleCommonParamsFrom(1);
-				Singleton<EventManager>.Instance._0024sNb(EventID.GuideTouchMaskShowByRect, handlerChild as RectTransform);
+				Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByRect, handlerChild as RectTransform);
 			}
 		}
 	}

@@ -50,16 +50,16 @@ public class OnHitOtherHandler : OnHitBaseHandler
 	{
 		if (_1 != null && _1.m_owner != null)
 		{
-			int num = _1.m_owner._0024EbC();
-			BattleActorInfoManager.Instance.GetActor(num)?._0024Ftb(_1: false);
-			Singleton<EventManager>.Instance._0024sNb(EventID.BattleEvent_TeamChanged, num);
+			int num = _1.m_owner._0024AFC();
+			BattleActorInfoManager.Instance.GetActor(num)?._0024ktb(_1: false);
+			Singleton<EventManager>.Instance._0024VNb(EventID.BattleEvent_TeamChanged, num);
 		}
 		IsEnd = true;
 	}
 
 	private void HandleSummon(ActionProcessSummon _1)
 	{
-		BattleHelper._0024Xub(_1, overrideSummonEffect, _1: false, () =>
+		BattleHelper._0024cUb(_1, overrideSummonEffect, _1: false, () =>
 		{
 			SummonHelper.OnSummonEnd(_1);
 			IsEnd = true;
@@ -68,11 +68,11 @@ public class OnHitOtherHandler : OnHitBaseHandler
 
 	private void HandleTeleport(ActionProcessTeleport _1)
 	{
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.m_owner._0024EbC());
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.m_owner._0024AFC());
 		if (sceneActor != null)
 		{
 			sceneActor.BattleActorInfo.RawLocation = _1.m_destLocation;
-			sceneActor.BattleActorInfo._0024jtb(sceneActor.BattleActorInfo.RawLocation);
+			sceneActor.BattleActorInfo._0024Ntb(sceneActor.BattleActorInfo.RawLocation);
 			sceneActor.SetActorPosition(_1.m_destLocation, _1: true);
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(sceneActor.ActorId);
 			if (_1.m_cameraFocus)
@@ -103,7 +103,7 @@ public class OnHitOtherHandler : OnHitBaseHandler
 			IsEnd = true;
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = target.DramaContainer._0024Jub(ConstDefine.m_hitAnimationClipName);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = target.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
 		if (dramaSequenceAnimationWrap == null)
 		{
 			Debug.LogError($"{target.name} Drama Dont Exist");
@@ -142,18 +142,18 @@ public class OnHitOtherHandler : OnHitBaseHandler
 		BattleActorInfo actorWithRawLocation2 = BattleActorInfoManager.Instance.GetActorWithRawLocation(targetActorLocation, _1: true);
 		if (actorWithRawLocation != null)
 		{
-			BattleHelper._0024bUb(actorWithRawLocation.ActorId, targetActorLocation, _1: false);
+			BattleHelper._0024FUb(actorWithRawLocation.ActorId, targetActorLocation, _1: false);
 		}
 		if (actorWithRawLocation2 != null)
 		{
-			BattleHelper._0024bUb(actorWithRawLocation2.ActorId, location, _1: false);
+			BattleHelper._0024FUb(actorWithRawLocation2.ActorId, location, _1: false);
 		}
 		IsEnd = true;
 	}
 
 	private void HandleMetamorphosis(ActionProcessMetamorphosis _1)
 	{
-		BattleSceneActorMultiForm battleSceneActorMultiForm = BattleSceneActorManager.Instance.GetSceneActor(_1.m_owner._0024EbC()) as BattleSceneActorMultiForm;
+		BattleSceneActorMultiForm battleSceneActorMultiForm = BattleSceneActorManager.Instance.GetSceneActor(_1.m_owner._0024AFC()) as BattleSceneActorMultiForm;
 		if (battleSceneActorMultiForm != null)
 		{
 			battleSceneActorMultiForm.ChangeForm(_1.Morph);

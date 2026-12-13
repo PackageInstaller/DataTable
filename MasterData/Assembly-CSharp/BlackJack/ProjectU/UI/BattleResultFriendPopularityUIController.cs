@@ -26,8 +26,8 @@ public class BattleResultFriendPopularityUIController : UIControllerBase
 			return;
 		}
 		m_numText.text = _1.friendAidRewardInfo.Reputation.ToString();
-		long num = GameStaticVar.gamePlayer._0024iED(CurrencyType.CurrencyType_OldWorldCoin2);
-		long num2 = GameStaticVar.gamePlayer._0024GDD(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024iED(CurrencyType.CurrencyType_OldWorldCoin2);
+		long num = GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2);
+		long num2 = GameStaticVar.gamePlayer._0024fID(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2);
 		m_totalText.text = $"{num}/{num2}";
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}

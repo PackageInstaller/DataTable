@@ -57,7 +57,7 @@ public class CrosswordLevelDetailUIController : UIControllerBase
 		m_bookStateCtrl.SetToUIStateExtra($"Book{_1 + 1}");
 		ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(_1);
 		ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataCrosswordLevelInfo.SceneId);
-		bool flag = !GameStaticVar.gamePlayer._0024FQd(_1);
+		bool flag = !GameStaticVar.gamePlayer._0024Jvd(_1);
 		m_energyRoot.SetActiveSafely(flag && configDataCrosswordLevelInfo.FirstEnergySuccess > 0);
 		m_energyCountText.SetTextSafely(configDataCrosswordLevelInfo.FirstEnergySuccess);
 		m_achieveItemPool.Deactive();

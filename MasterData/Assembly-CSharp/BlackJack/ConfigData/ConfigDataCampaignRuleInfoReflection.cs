@@ -12,7 +12,7 @@ public static class ConfigDataCampaignRuleInfoReflection
 
 	static ConfigDataCampaignRuleInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiBDb25maWdEYXRhQ2FtcGFpZ25SdWxlSW5mby5wcm90bxIUQmxhY2tKYWNr\n            LkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFE\n            ZWZpbmUucHJvdG8iRQoaQ29uZmlnRGF0YUNhbXBhaWduUnVsZUluZm8SCgoC\n            SUQYAiABKAUSGwoTQ29udGFpbmVyQ2hhcHRlcklkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiBDb25maWdEYXRhQ2FtcGFpZ25SdWxlSW5mby5wcm90bxIUQmxhY2tKYWNr\r\n            LkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFE\r\n            ZWZpbmUucHJvdG8iRQoaQ29uZmlnRGF0YUNhbXBhaWduUnVsZUluZm8SCgoC\r\n            SUQYAiABKAUSGwoTQ29udGFpbmVyQ2hhcHRlcklkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

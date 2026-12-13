@@ -10,13 +10,13 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 	{
 	}
 
-	public override bool _0024SfE(out int _1, int _1 = 0)
+	public override bool _0024jME(out int _1, int _1 = 0)
 	{
-		if (!base._0024SfE(out _1, _1))
+		if (!base._0024jME(out _1, _1))
 		{
 			return false;
 		}
-		if (!_0024TfE(0))
+		if (!_0024kME(0))
 		{
 			return true;
 		}
@@ -25,9 +25,9 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 		{
 			return true;
 		}
-		IWayPointEnv wayPointEnv = _0024xfE()._0024sfE();
-		DateTime dateTime = wayPointEnv._0024NJe();
-		DateTime dateTime2 = m_dc._0024BDE(m_eventId);
+		IWayPointEnv wayPointEnv = _0024NME()._0024IME();
+		DateTime dateTime = wayPointEnv._0024Hqe();
+		DateTime dateTime2 = m_dc._0024sKE(m_eventId);
 		switch (configDataWayPointEventLogicFuncInfo.RefreshType)
 		{
 		case WayPointEventRefreshType.WayPointEventRefreshType_Daily:
@@ -36,8 +36,8 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 			{
 				return true;
 			}
-			DateTime date = wayPointEnv._0024oJe(dateTime).Date;
-			DateTime date2 = wayPointEnv._0024oJe(dateTime2).Date;
+			DateTime date = wayPointEnv._0024iqe(dateTime).Date;
+			DateTime date2 = wayPointEnv._0024iqe(dateTime2).Date;
 			if ((date - date2).Days >= configDataWayPointEventLogicFuncInfo.RefreshParam1)
 			{
 				return true;
@@ -57,15 +57,15 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 		}
 	}
 
-	public override void _0024UfE(int _1)
+	public override void _0024lME(int _1)
 	{
-		int num = _0024tRc() - 1;
+		int num = _0024pwc() - 1;
 		if (num > 0)
 		{
-			int num2 = m_dc._0024YdE(m_eventId);
-			m_dc._0024ydE(m_eventId, (sbyte)(num2 + num));
-			int num3 = m_dc._0024ZdE(m_eventId);
-			m_dc._0024zdE(m_eventId, (sbyte)(num3 + num));
+			int num2 = m_dc._0024pKE(m_eventId);
+			m_dc._0024OKE(m_eventId, (sbyte)(num2 + num));
+			int num3 = m_dc._0024qKE(m_eventId);
+			m_dc._0024PKE(m_eventId, (sbyte)(num3 + num));
 		}
 		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(m_eventId);
 		if (configDataWayPointEventLogicFuncInfo != null)
@@ -73,14 +73,14 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 			WayPointEventRefreshType refreshType = configDataWayPointEventLogicFuncInfo.RefreshType;
 			if ((uint)(refreshType - 1) <= 1u)
 			{
-				DateTime dateTime = _0024xfE()._0024sfE()._0024NJe();
-				m_dc._0024bDE(m_eventId, dateTime);
+				DateTime dateTime = _0024NME()._0024IME()._0024Hqe();
+				m_dc._0024RKE(m_eventId, dateTime);
 			}
 		}
-		base._0024UfE(_1);
+		base._0024lME(_1);
 	}
 
-	public int _0024tRc()
+	public int _0024pwc()
 	{
 		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(m_eventId);
 		if (configDataWayPointEventLogicFuncInfo == null || !configDataWayPointEventLogicFuncInfo.IsSuperpositionReward)
@@ -88,9 +88,9 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 			return 1;
 		}
 		int num = 0;
-		if (_0024VfE().Groups != null)
+		if (_0024mME().Groups != null)
 		{
-			foreach (ConfigDataWayPointEventGroupInfo group in _0024VfE().Groups)
+			foreach (ConfigDataWayPointEventGroupInfo group in _0024mME().Groups)
 			{
 				if (group.ActivityId > 0)
 				{
@@ -100,19 +100,19 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 			}
 		}
 		bool flag = false;
-		DateTime dateTime = m_dc._0024BDE(m_eventId);
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024xfE()._0024sfE()._0024PJe(num);
+		DateTime dateTime = m_dc._0024sKE(m_eventId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024NME()._0024IME()._0024Jqe(num);
 		if (dateTime == DateTime.MinValue || dateTime == DateTime.MaxValue)
 		{
 			if (iLBOperationalActivityBase == null)
 			{
 				return 1;
 			}
-			dateTime = iLBOperationalActivityBase._0024FCe();
+			dateTime = iLBOperationalActivityBase._0024RIe();
 			flag = true;
 		}
-		IWayPointEnv wayPointEnv = _0024xfE()._0024sfE();
-		DateTime dateTime2 = wayPointEnv._0024NJe();
+		IWayPointEnv wayPointEnv = _0024NME()._0024IME();
+		DateTime dateTime2 = wayPointEnv._0024Hqe();
 		int val = 1;
 		switch (configDataWayPointEventLogicFuncInfo.RefreshType)
 		{
@@ -123,8 +123,8 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 				val = 1;
 				break;
 			}
-			DateTime date = wayPointEnv._0024oJe(dateTime2).Date;
-			DateTime date2 = wayPointEnv._0024oJe(dateTime).Date;
+			DateTime date = wayPointEnv._0024iqe(dateTime2).Date;
+			DateTime date2 = wayPointEnv._0024iqe(dateTime).Date;
 			val = (date - date2).Days / configDataWayPointEventLogicFuncInfo.RefreshParam1;
 			val = (flag ? (val + 1) : val);
 			break;
@@ -134,6 +134,6 @@ public class RefreshEventDecorate : TimesLimitEventDecorate
 			break;
 		}
 		val = Math.Max(1, val);
-		return Math.Min(val, _0024WRc());
+		return Math.Min(val, _0024Swc());
 	}
 }

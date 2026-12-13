@@ -287,7 +287,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -302,7 +302,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string SpellEffectNameStrKey
@@ -317,7 +317,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string SpellEffectName => ConfigDataUtils._0024kGb(SpellEffectNameStrKey);
+	public string SpellEffectName => ConfigDataUtils._0024MGb(SpellEffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SpellEffectDescStrKey
@@ -332,7 +332,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string SpellEffectDesc => ConfigDataUtils._0024kGb(SpellEffectDescStrKey);
+	public string SpellEffectDesc => ConfigDataUtils._0024MGb(SpellEffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SpellEffectDescOutOfBattleStrKey
@@ -347,7 +347,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string SpellEffectDescOutOfBattle => ConfigDataUtils._0024kGb(SpellEffectDescOutOfBattleStrKey);
+	public string SpellEffectDescOutOfBattle => ConfigDataUtils._0024MGb(SpellEffectDescOutOfBattleStrKey);
 
 	[DebuggerNonUserCode]
 	public string RangeDescStrKey
@@ -362,7 +362,7 @@ public sealed class ConfigDataSouShenMonsterRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string RangeDesc => ConfigDataUtils._0024kGb(RangeDescStrKey);
+	public string RangeDesc => ConfigDataUtils._0024MGb(RangeDescStrKey);
 
 	public static void RegistCharacterRefiner(ConfigDataSouShenMonsterRefinerInfo _1)
 	{

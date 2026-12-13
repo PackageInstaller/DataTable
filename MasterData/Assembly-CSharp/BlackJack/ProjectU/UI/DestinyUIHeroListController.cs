@@ -81,9 +81,9 @@ public class DestinyUIHeroListController : UIControllerBase
 	{
 		m_HeroList.Clear();
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		foreach (IStaticActor item2 in projectUPlayerContext.GamePlayer._0024AhD())
+		foreach (IStaticActor item2 in projectUPlayerContext.GamePlayer._0024QmD())
 		{
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024QeC()) != null && !projectUPlayerContext.GamePlayer._0024jiD(item2._0024QeC(), out var _))
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024MIC()) != null && !projectUPlayerContext.GamePlayer._0024znD(item2._0024MIC(), out var _))
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_HeroList.Add(item);
@@ -191,21 +191,21 @@ public class DestinyUIHeroListController : UIControllerBase
 		num5 *= m_isAscend;
 		if (_1.m_info != null && _1.m_info != null)
 		{
-			num = _1.m_info._0024fbC() - _1.m_info._0024fbC();
+			num = _1.m_info._0024bFC() - _1.m_info._0024bFC();
 			num *= m_isAscend;
-			num2 = _1.m_info._0024FbC() - _1.m_info._0024FbC();
+			num2 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
 			num2 *= m_isAscend;
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1.m_info._0024QeC());
-			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024ahD(_1.m_info._0024QeC());
-			num3 = (staticActor2._0024GfC() - staticActor._0024GfC()) * m_isAscend;
-			num4 = staticActor2._0024IbC() - staticActor._0024IbC();
-			int num6 = (int)staticActor._0024IbC();
-			int num7 = (int)staticActor2._0024IbC();
-			if (CharacterUtil.IsURLCollectionChr(staticActor._0024QeC()))
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
+			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
+			num3 = (staticActor2._0024dJC() - staticActor._0024dJC()) * m_isAscend;
+			num4 = staticActor2._0024EFC() - staticActor._0024EFC();
+			int num6 = (int)staticActor._0024EFC();
+			int num7 = (int)staticActor2._0024EFC();
+			if (CharacterUtil.IsURLCollectionChr(staticActor._0024MIC()))
 			{
 				num6++;
 			}
-			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024QeC()))
+			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024MIC()))
 			{
 				num7++;
 			}
@@ -323,19 +323,19 @@ public class DestinyUIHeroListController : UIControllerBase
 		string text = string.Empty;
 		if (m_characterSortType == CharacterSortType.Lv)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Level);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Level);
 		}
 		else if (m_characterSortType == CharacterSortType.StarLv)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_StarLv);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_StarLv);
 		}
 		else if (m_characterSortType == CharacterSortType.Rarity)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Rarity);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Rarity);
 		}
 		else if (m_characterSortType == CharacterSortType.Power)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Power);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Power);
 		}
 		if (!string.IsNullOrEmpty(text))
 		{

@@ -22,7 +22,7 @@ public class FlowerPoolItemLineUIController : UIControllerBase
 			Debug.LogError("in FlowerPoolItemLineUIController, get conf error !!");
 			return;
 		}
-		m_isUnLock = GameStaticVar.gamePlayer._0024kkD(_1.ConditionInfos, out var _);
+		m_isUnLock = GameStaticVar.gamePlayer._0024aPD(_1.ConditionInfos, out var _);
 		m_panelState.SetToUIStateExtra(m_isUnLock ? "Light" : "Normal");
 	}
 

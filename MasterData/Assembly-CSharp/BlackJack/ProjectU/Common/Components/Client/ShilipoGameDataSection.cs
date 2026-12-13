@@ -9,7 +9,7 @@ public sealed class ShilipoGameDataSection : ShilipoGameDataSectionBase, IClient
 	{
 		ClearInitedData();
 		ShilipoGameDataSectionNtf shilipoGameDataSectionNtf = _1 as ShilipoGameDataSectionNtf;
-		_0024jcb((ushort)shilipoGameDataSectionNtf.Version, (ushort)shilipoGameDataSectionNtf.Version);
+		_0024Kcb((ushort)shilipoGameDataSectionNtf.Version, (ushort)shilipoGameDataSectionNtf.Version);
 		m_gameInfoId = shilipoGameDataSectionNtf.GameInfoId;
 		m_level = shilipoGameDataSectionNtf.Level;
 		m_exp = shilipoGameDataSectionNtf.Exp;

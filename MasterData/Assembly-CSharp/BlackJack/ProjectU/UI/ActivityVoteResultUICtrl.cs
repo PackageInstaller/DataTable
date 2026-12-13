@@ -57,9 +57,9 @@ public class ActivityVoteResultUICtrl : UIControllerBase
 	public void UpdateView(int _1, List<KeyValuePair<int, int>> _1)
 	{
 		ConfigDataVoteEntryInfo configDataVoteEntryInfo = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(_1);
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
 		StringTableId stringTableId = ((configDataVoteEntryInfo.VoteEndTimeDT > dateTime) ? StringTableId.StringTableId_VoteTimeTip1 : StringTableId.StringTableId_VoteTimeTip2);
-		m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(stringTableId));
+		m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(stringTableId));
 		int num = 0;
 		int num2 = 0;
 		foreach (KeyValuePair<int, int> item in _1)

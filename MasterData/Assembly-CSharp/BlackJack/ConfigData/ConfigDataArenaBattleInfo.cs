@@ -156,7 +156,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -171,7 +171,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DefendWinCondStrKey
@@ -186,7 +186,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string DefendWinCond => ConfigDataUtils._0024kGb(DefendWinCondStrKey);
+	public string DefendWinCond => ConfigDataUtils._0024MGb(DefendWinCondStrKey);
 
 	[DebuggerNonUserCode]
 	public string DefendLoseCondStrKey
@@ -201,7 +201,7 @@ public sealed class ConfigDataArenaBattleInfo : IMessage<ConfigDataArenaBattleIn
 		}
 	}
 
-	public string DefendLoseCond => ConfigDataUtils._0024kGb(DefendLoseCondStrKey);
+	public string DefendLoseCond => ConfigDataUtils._0024MGb(DefendLoseCondStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaBattleInfo()

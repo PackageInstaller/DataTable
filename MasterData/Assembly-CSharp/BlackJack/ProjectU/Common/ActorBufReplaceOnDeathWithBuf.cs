@@ -9,17 +9,17 @@ public class ActorBufReplaceOnDeathWithBuf : ActorBufReplaceOnDeath
 	{
 	}
 
-	protected override int _0024NHC()
+	protected override int _0024kmC()
 	{
 		return 3;
 	}
 
-	protected override int _0024qHC()
+	protected override int _0024MmC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024QHC()
+	protected override int _0024nmC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public static class StoreIdExtensions
 {
-	public static GameFunctionType? _0024SSB(this StoreId _1)
+	public static GameFunctionType? _0024NTB(this StoreId _1)
 	{
 		GameFunctionType? result = null;
 		if (StoreId.StoreId_SnowPrestigeShop == _1)

@@ -85,7 +85,7 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	public bool HaveRatioOfSlot()
 	{

@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class RedPointDataContainer : RedPointDataContainerBase, IRedPointDataContainer, IRedPointDataContainerBase
 {
-	private RedPointDataSection _0024geb;
+	private RedPointDataSection _0024egb;
 
-	public override void _0024xZd(RedPointDataSectionBase _1)
+	public override void _0024UED(RedPointDataSectionBase _1)
 	{
-		base._0024xZd(_1);
-		_0024geb = _1 as RedPointDataSection;
+		base._0024UED(_1);
+		_0024egb = _1 as RedPointDataSection;
 	}
 }

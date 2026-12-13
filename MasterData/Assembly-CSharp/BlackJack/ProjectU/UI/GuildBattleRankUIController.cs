@@ -52,7 +52,7 @@ public class GuildBattleRankUIController : RankingListUIController
 		m_titleName.Add(TitleName1);
 		m_titleName.Add(TitleName2);
 		m_titleName.Add(TitleName3);
-		StringBuilder stringBuilder = new StringBuilder(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleRankName));
+		StringBuilder stringBuilder = new StringBuilder(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleRankName));
 		if (stringBuilder.Length <= 0)
 		{
 			return;
@@ -78,7 +78,7 @@ public class GuildBattleRankUIController : RankingListUIController
 		int num = 0;
 		for (int i = 0; i < m_summaryList.Count; i++)
 		{
-			if (m_summaryList.get_Item(i).UserId == GameStaticVar.gamePlayer._0024PeD())
+			if (m_summaryList.get_Item(i).UserId == GameStaticVar.gamePlayer._0024ojD())
 			{
 				num = i + 1;
 				break;
@@ -92,9 +92,9 @@ public class GuildBattleRankUIController : RankingListUIController
 
 	public void UpdateTitle(StringTableId _1)
 	{
-		RankCharImageTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_RankCharImage);
-		RankCharNameTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_RankCharName);
-		LeadboardName.text = ConfigDataUtils._0024KGb(_1);
+		RankCharImageTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RankCharImage);
+		RankCharNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RankCharName);
+		LeadboardName.text = ConfigDataUtils._0024nGb(_1);
 	}
 
 	public void UpdateTabToggle(List<string> _1)

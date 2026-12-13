@@ -10,19 +10,19 @@ public class GamePlayerCompHalloween : GamePlayerCompHalloweenBase, IGamePlayerC
 	{
 	}
 
-	public HashSet<int> _0024qSd()
+	public HashSet<int> _0024Uxd()
 	{
-		return m_dcBase._0024fue();
+		return m_dcBase._0024zaE();
 	}
 
-	public void _0024pSd(bool _1, int _1, BattleRecord _1)
+	public void _0024Txd(bool _1, int _1, BattleRecord _1)
 	{
-		BattleResultStatInfo battleResultStatInfo = (m_compBattleBase as IGamePlayerCompBattle)._0024Kpd();
-		_0024aTD(_1, _1, _1, battleResultStatInfo._0024lEb());
+		BattleResultStatInfo battleResultStatInfo = (m_compBattleBase as IGamePlayerCompBattle)._0024OTd();
+		_0024RYD(_1, _1, _1, battleResultStatInfo._0024MEb());
 	}
 
-	public HashSet<int> _0024PSd()
+	public HashSet<int> _0024uxd()
 	{
-		return m_dcBase._0024eue();
+		return m_dcBase._0024yaE();
 	}
 }

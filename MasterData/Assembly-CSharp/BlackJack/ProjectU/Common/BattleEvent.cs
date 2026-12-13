@@ -6,7 +6,7 @@ public abstract class BattleEvent
 
 	protected object[] m_params = new object[8];
 
-	public BattleEventType _0024FYA()
+	public BattleEventType _0024GYA()
 	{
 		return m_type;
 	}

@@ -81,7 +81,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 
 	private void OnKickOutBtnClick()
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildKickoutHint), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildKickoutHint), () =>
 		{
 			KickOutImp(m_userSummary.UserId);
 		}, null);
@@ -96,7 +96,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 			if (guildKickNetTask2.Result == 0)
 			{
 				GuildUITask.RefreshGuildTask();
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildKickoutSuccessHint));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildKickoutSuccessHint));
 				Pause();
 			}
 			else
@@ -111,14 +111,14 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 	{
 		if (GuildUIUtil.GetTitleByUserId(m_userSummary.UserId) == GuildTitle.ViceChairman)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildCancelViceHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildCancelViceHint), () =>
 			{
 				DisAppointViceImp(m_userSummary.UserId);
 			}, null);
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildViceHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildViceHint), () =>
 			{
 				AppointViceImp(m_userSummary.UserId);
 			}, null);
@@ -165,7 +165,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 
 	private void OnImpeachClick()
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildImpeachHint), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildImpeachHint), () =>
 		{
 			ImpeachImp();
 		}, null);
@@ -179,7 +179,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 			GuildImpeachNetWork guildImpeachNetWork2 = task as GuildImpeachNetWork;
 			if (guildImpeachNetWork2.Result == 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildImpeachSuccessHint));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildImpeachSuccessHint));
 			}
 			else
 			{
@@ -193,7 +193,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 	{
 		if (m_userSummary.UserId == GuildUIUtil.GetDemiseTargetId())
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildCancelDemiseHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildCancelDemiseHint), () =>
 			{
 				CancelDemisImp(m_userSummary.UserId);
 				UpdateGuildInfo();
@@ -201,7 +201,7 @@ public class GuildPlayerSimpleInfoUITask(string _1) : PlayerSimpleInfoUITask(typ
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildDemiseHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDemiseHint), () =>
 			{
 				DemiseImp(m_userSummary.UserId);
 			}, null);

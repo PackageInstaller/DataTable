@@ -36,7 +36,7 @@ public class BattleReportWallDateItemUIController : UIControllerBase
 	public void UpdateItem(DateTime _1, bool _1)
 	{
 		m_time = _1;
-		string text = _1.ToString(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
+		string text = _1.ToString(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
 		m_inactiveText.text = text;
 		m_activeText.text = text;
 		m_widthCtrl.ExpendItem(_1);

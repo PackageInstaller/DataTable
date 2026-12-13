@@ -79,7 +79,7 @@ public class ArrestWarrantTrainItemUIController : UnchartedDailyTrainItemUIContr
 		m_officerNameText.text = config.OfficerName;
 		m_nameText.text = config.TargetName;
 		m_descText.text = config.Strategy;
-		m_unlockText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SeaArrestLevelUnlock), _1.openedLevel);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SeaArrestLevelUnlock), _1.openedLevel);
 		m_ticketCountText.text = config.TicketCost.ToString();
 		m_iconImage.sprite = AssetUtility.GetAsset<Sprite>(config.Icon);
 	}

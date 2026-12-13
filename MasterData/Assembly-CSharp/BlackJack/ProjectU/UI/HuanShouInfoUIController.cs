@@ -137,7 +137,7 @@ public class HuanShouInfoUIController : UIControllerBase
 
 	public void UpdateSinglePanel(SBSectHuanShouPrefabInstance _1)
 	{
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024ege()));
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024qme()));
 		UpdateBasic(configDataSBSectHuanShouBaseInfo, _1: false);
 		ShowBasicProp(_1, configDataSBSectHuanShouBaseInfo);
 		ShowTalent(configDataSBSectHuanShouBaseInfo);
@@ -147,7 +147,7 @@ public class HuanShouInfoUIController : UIControllerBase
 
 	public void UpdateSnapPanel(SBSectHuanShouSnapshotInstanceInfo _1)
 	{
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024rge()));
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = (m_singleConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024dMe()));
 		UpdateBasic(configDataSBSectHuanShouBaseInfo);
 		ShowBasicProp(_1, configDataSBSectHuanShouBaseInfo);
 		ShowTalent(configDataSBSectHuanShouBaseInfo);
@@ -203,7 +203,7 @@ public class HuanShouInfoUIController : UIControllerBase
 		foreach (ConfigDataSBSectHuanShouBaseInfo item2 in m_confLst)
 		{
 			bool  = false;
-			bool flag = GameStaticVar.gamePlayer._0024sXD(item2.ID);
+			bool flag = GameStaticVar.gamePlayer._0024qde(item2.ID);
 			if (item2.SeasonId == curSeasonID)
 			{
 				HuanShouInfoHeadItemUIController huanShouInfoHeadItemUIController = m_pool.Allocate(out );

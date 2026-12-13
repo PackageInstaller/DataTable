@@ -9,7 +9,7 @@ public class ReplaceProcessClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
-		int num = m_actionProcess.m_owner._0024EbC();
+		int num = m_actionProcess.m_owner._0024AFC();
 		BattleSceneActorManager.Instance.RemoveSceneActor(num);
 		BattleActorInfoManager.Instance.RemoveBattleActorInfo(num);
 		if (!(m_actionProcess is ActionProcessReplace actionProcessReplace))
@@ -22,18 +22,18 @@ public class ReplaceProcessClip : ActionProcessClip
 		BattleActorChar battleActorChar2 = (BattleActorChar)m_actionProcess.m_owner;
 		if (battleActorChar2 != null)
 		{
-			num2 = battleActorChar2._0024ReC();
+			num2 = battleActorChar2._0024NIC();
 		}
-		int num3 = BattleHelper._0024kUb(battleActorChar._0024UbC(), num2);
+		int num3 = BattleHelper._0024OUb(battleActorChar._0024QFC(), num2);
 		BattleActorInfo actorInfo = BattleActorInfoManager.Instance.UpdateBattleActorInfo(battleActorChar, num3);
 		if (actorInfo == null)
 		{
-			Debug.LogError("初始化ActorInfo失败， ActorId: " + actionProcessReplace.m_replaceactor._0024EbC());
+			Debug.LogError("初始化ActorInfo失败， ActorId: " + actionProcessReplace.m_replaceactor._0024AFC());
 			End();
 			return;
 		}
-		actorInfo._0024Ftb();
-		actorInfo._0024jtb(actionProcessReplace.m_replaceActorLocation);
+		actorInfo._0024ktb();
+		actorInfo._0024Ntb(actionProcessReplace.m_replaceActorLocation);
 		if (actionProcessReplace.m_actorSnapshot != null)
 		{
 			actorInfo.Hp = actionProcessReplace.m_actorSnapshot.m_hp;
@@ -59,13 +59,13 @@ public class ReplaceProcessClip : ActionProcessClip
 			{
 				SetSceneActorActionEnd(sceneActor);
 			}
-			Singleton<EventManager>.Instance._0024sNb(EventID.ShowSceneActorBlood, actorInfo.ActorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ShowSceneActorBlood, actorInfo.ActorId);
 			AttachBuff(sceneActor, isNeedAttachBufs);
 			End();
 			return;
 		}
 		DramaTimeline dramaTimeline = null;
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub("Replace");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub("Replace");
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -96,7 +96,7 @@ public class ReplaceProcessClip : ActionProcessClip
 		else if (actionProcessReplace.m_fadeInEffectId == 2)
 		{
 			DramaPlayEfx dramaPlayEfx = (DramaPlayEfx)dramaSequence.CreateDrama(DramaBase.E_DramaType.E_PlayEfx);
-			int num4 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CommonSummonEffectId);
+			int num4 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CommonSummonEffectId);
 			dramaPlayEfx.Set("efxId", num4);
 			dramaPlayEfx.AddActorId(actorInfo.ActorId);
 			dramaPlayEfx.ParseData();
@@ -109,7 +109,7 @@ public class ReplaceProcessClip : ActionProcessClip
 		else
 		{
 			DramaPlayEfx dramaPlayEfx2 = (DramaPlayEfx)dramaSequence.CreateDrama(DramaBase.E_DramaType.E_PlayEfx);
-			int valueOrDefault = actionProcessReplace.m_fadeInEffectId.GetValueOrDefault(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CommonSummonEffectId));
+			int valueOrDefault = actionProcessReplace.m_fadeInEffectId.GetValueOrDefault(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CommonSummonEffectId));
 			dramaPlayEfx2.Set("efxId", valueOrDefault);
 			dramaPlayEfx2.AddActorId(actorInfo.ActorId);
 			dramaPlayEfx2.ParseData();
@@ -124,7 +124,7 @@ public class ReplaceProcessClip : ActionProcessClip
 		dramaDelayTime.ParseData();
 		dramaTimeline.Start(() =>
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ShowSceneActorBlood, actorInfo.ActorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ShowSceneActorBlood, actorInfo.ActorId);
 			AttachBuff(sceneActor, isNeedAttachBufs);
 			End();
 		});
@@ -132,7 +132,7 @@ public class ReplaceProcessClip : ActionProcessClip
 
 	private void SetSceneActorActionEnd(SceneActorBase _1)
 	{
-		if (!_1.BattleActorInfo.BattleActor._0024LbC())
+		if (!_1.BattleActorInfo.BattleActor._0024HFC())
 		{
 			_1.SceneActorMaterialHandle.IsActionEnd = true;
 		}
@@ -150,8 +150,8 @@ public class ReplaceProcessClip : ActionProcessClip
 			_1.AttachBuf(buf.BufInstanceId);
 		}
 		UpdateBuffLoopEffect(_1 as BattleSceneActor);
-		_1.BattleActorInfo._0024gtb();
-		_1.BattleActorInfo._0024Gtb();
+		_1.BattleActorInfo._0024Ktb();
+		_1.BattleActorInfo._0024ltb();
 	}
 
 	private void UpdateBuffLoopEffect(BattleSceneActor _1)

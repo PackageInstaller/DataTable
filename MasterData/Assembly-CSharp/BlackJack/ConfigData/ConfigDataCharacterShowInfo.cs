@@ -866,7 +866,7 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 	}
 
-	public string NamePingYing => ConfigDataUtils._0024kGb(NamePingYingStrKey);
+	public string NamePingYing => ConfigDataUtils._0024MGb(NamePingYingStrKey);
 
 	[DebuggerNonUserCode]
 	public string CVNameStrKey
@@ -881,7 +881,7 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 	}
 
-	public string CVName => ConfigDataUtils._0024kGb(CVNameStrKey);
+	public string CVName => ConfigDataUtils._0024MGb(CVNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string HeroPoetryStrKey
@@ -896,7 +896,7 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 	}
 
-	public string HeroPoetry => ConfigDataUtils._0024kGb(HeroPoetryStrKey);
+	public string HeroPoetry => ConfigDataUtils._0024MGb(HeroPoetryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterShowInfo()

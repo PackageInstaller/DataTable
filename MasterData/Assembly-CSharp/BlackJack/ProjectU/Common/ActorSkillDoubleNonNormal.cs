@@ -13,17 +13,17 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 
 	protected List<BattleActorBase> m_skillPipeTargetList2 = new List<BattleActorBase>();
 
-	protected override BattleGrid _0024koC(BattleGrid _1)
+	protected override BattleGrid _0024hSC(BattleGrid _1)
 	{
-		return m_owner._0024WbC();
+		return m_owner._0024SFC();
 	}
 
-	public override List<BattleGridInfo4Attack> _0024KoC(BattleGrid _1, bool _1 = false, bool _1 = false, BattleGrid _1 = null, SkillFormType? _1 = null)
+	public override List<BattleGridInfo4Attack> _0024HSC(BattleGrid _1, bool _1 = false, bool _1 = false, BattleGrid _1 = null, SkillFormType? _1 = null)
 	{
-		List<BattleGridInfo4Attack> list = base._0024KoC(_1, _1, _1, _1, _1);
+		List<BattleGridInfo4Attack> list = base._0024HSC(_1, _1, _1, _1, _1);
 		if (_1 != null)
 		{
-			List<BattleGridInfo4Attack> list2 = base._0024KoC(_1, _1, _1, null, _1);
+			List<BattleGridInfo4Attack> list2 = base._0024HSC(_1, _1, _1, null, _1);
 			if (list2.Count > 0)
 			{
 				foreach (BattleGridInfo4Attack item in list)
@@ -46,18 +46,18 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 		return list;
 	}
 
-	public override List<BattleGridInfo4Attack> _0024pOC(BattleGrid _1, bool _1 = false, bool _1 = false, BattleGrid _1 = null)
+	public override List<BattleGridInfo4Attack> _0024LtC(BattleGrid _1, bool _1 = false, bool _1 = false, BattleGrid _1 = null)
 	{
 		if (_1 == null)
 		{
 			return EnumerableEmptyRefs.Empty4AttGridLst;
 		}
-		List<BattleGridInfo4Attack> list = base._0024KoC(_1, _1, _1, _1);
+		List<BattleGridInfo4Attack> list = base._0024HSC(_1, _1, _1, _1);
 		if (list.Count == 0)
 		{
 			return EnumerableEmptyRefs.Empty4AttGridLst;
 		}
-		List<BattleGridInfo4Attack> list2 = base._0024KoC(_1, _1, _1);
+		List<BattleGridInfo4Attack> list2 = base._0024HSC(_1, _1, _1);
 		if (list2.Count == 0)
 		{
 			return EnumerableEmptyRefs.Empty4AttGridLst;
@@ -81,9 +81,9 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 		return list3;
 	}
 
-	protected override bool _0024loC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
+	protected override bool _0024iSC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
 	{
-		BattleActorChar battleActorChar = _1._0024jH();
+		BattleActorChar battleActorChar = _1._0024JH();
 		if (battleActorChar == null)
 		{
 			return false;
@@ -92,19 +92,19 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 		{
 			return false;
 		}
-		return _0024JoC(_1);
+		return _0024GSC(_1);
 	}
 
-	protected override bool _0024LoC(BattleGrid _1)
+	protected override bool _0024ISC(BattleGrid _1)
 	{
-		return _0024loC(_1, null);
+		return _0024iSC(_1, null);
 	}
 
-	protected override void _0024WoC()
+	protected override void _0024tSC()
 	{
 		if (m_skillPipeSelectGrid2 == null)
 		{
-			base._0024WoC();
+			base._0024tSC();
 			return;
 		}
 		if (m_skillPipeSelectGrid != null)
@@ -115,7 +115,7 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 			m_skillPipeTargetList1.Clear();
 			m_skillPipeGridList2.Clear();
 			m_skillPipeTargetList2.Clear();
-			foreach (BattleGridInfo4Attack item in base._0024KoC(m_skillPipeSelectGrid, _1: false, _1: false, m_skillPipeSelectGrid2))
+			foreach (BattleGridInfo4Attack item in base._0024HSC(m_skillPipeSelectGrid, _1: false, _1: false, m_skillPipeSelectGrid2))
 			{
 				BattleGrid battleGrid = item.m_battleGrid;
 				m_skillPipeGridList.Add(battleGrid);
@@ -125,7 +125,7 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 					m_skillPipeExtraLogicGridList.Add(battleGrid);
 				}
 			}
-			foreach (BattleGridInfo4Attack item2 in base._0024KoC(m_skillPipeSelectGrid2))
+			foreach (BattleGridInfo4Attack item2 in base._0024HSC(m_skillPipeSelectGrid2))
 			{
 				BattleGrid battleGrid2 = item2.m_battleGrid;
 				if (!m_skillPipeGridList.Contains(battleGrid2))
@@ -138,8 +138,8 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 					m_skillPipeExtraLogicGridList.Add(battleGrid2);
 				}
 			}
-			_0024woC(m_skillPipeGridList1, m_skillPipeTargetList1);
-			_0024woC(m_skillPipeGridList2, m_skillPipeTargetList2);
+			_0024GDA(m_skillPipeGridList1, m_skillPipeTargetList1);
+			_0024GDA(m_skillPipeGridList2, m_skillPipeTargetList2);
 			foreach (BattleActorBase item3 in m_skillPipeTargetList1)
 			{
 				if (!m_skillPipeTargetList.Contains(item3))
@@ -154,32 +154,32 @@ public class ActorSkillDoubleNonNormal(ConfigDataSkillInfo _1, ISkillEnv _1) : A
 					m_skillPipeTargetList.Add(item4);
 				}
 			}
-			_0024woC(m_skillPipeExtraLogicGridList, m_skillPipeExtraLogicTargetList);
+			_0024GDA(m_skillPipeExtraLogicGridList, m_skillPipeExtraLogicTargetList);
 		}
 		else
 		{
-			m_skillPipeTargetList.RemoveAll((BattleActorBase battleActorBase) => !_0024PEA(battleActorBase._0024WbC(), m_conf.CastTargetFilterType));
+			m_skillPipeTargetList.RemoveAll((BattleActorBase battleActorBase) => !_0024NEA(battleActorBase._0024SFC(), m_conf.CastTargetFilterType));
 		}
-		_0024kDA();
-		_0024KDA();
+		_0024iDA();
+		_0024IDA();
 	}
 
-	public override void _0024CpC(AttackInfo _1)
+	public override void _0024ztC(AttackInfo _1)
 	{
 		if (m_skillPipeTargetList2.Count == 0)
 		{
-			base._0024CpC(_1);
+			base._0024ztC(_1);
 			return;
 		}
-		_0024KFA(_1, m_skillPipeTargetList1);
-		_0024KFA(_1, m_skillPipeTargetList2);
-		_0024lFA(_1, m_skillPipeTargetList1);
-		_0024lFA(_1, m_skillPipeTargetList2);
+		_0024IFA(_1, m_skillPipeTargetList1);
+		_0024IFA(_1, m_skillPipeTargetList2);
+		_0024jFA(_1, m_skillPipeTargetList1);
+		_0024jFA(_1, m_skillPipeTargetList2);
 	}
 
-	protected override void _0024noC(bool _1 = false)
+	protected override void _0024kSC(bool _1 = false)
 	{
-		base._0024noC(_1);
+		base._0024kSC(_1);
 		m_skillPipeGridList1.Clear();
 		m_skillPipeTargetList1.Clear();
 		m_skillPipeGridList2.Clear();

@@ -9,8 +9,8 @@ public class ActorBufTransformToCharacterBack : ActorBufTransformToCharacterBase
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		_0024eu();
+		_0024Du();
 	}
 }

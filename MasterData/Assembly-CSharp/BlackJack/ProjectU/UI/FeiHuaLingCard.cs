@@ -51,12 +51,12 @@ public class FeiHuaLingCard : UIControllerBase
 	public void RefreshViewState(int _1)
 	{
 		ViewState viewState = ViewState.Lock;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(m_missionId);
-		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(m_missionId);
+		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			viewState = ViewState.CanUnlock;
 		}
-		else if (GameStaticVar.gamePlayer._0024ZRD(m_missionId))
+		else if (GameStaticVar.gamePlayer._0024rxD(m_missionId))
 		{
 			viewState = ViewState.Normal;
 		}

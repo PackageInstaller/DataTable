@@ -8,123 +8,39 @@ namespace BlackJack.ProjectU.Common;
 public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 {
 	[CompilerGenerated]
-	private bool _0024uX;
+	private bool _0024xX;
 
 	[CompilerGenerated]
-	private bool _0024UX;
+	private bool _0024XX;
 
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024vX;
+	private List<CharSimpleInfo> _0024yX;
 
 	[CompilerGenerated]
-	private List<int> _0024VX;
+	private List<int> _0024YX;
 
 	[CompilerGenerated]
-	private int _0024wX;
+	private int _0024zX;
 
 	[CompilerGenerated]
-	private List<int> _0024WX;
+	private List<int> _0024ZX;
 
 	[CompilerGenerated]
-	private AbysslChallengeNewHardCompletedInfo _0024xX;
+	private AbysslChallengeNewHardCompletedInfo _0024ay;
 
 	[CompilerGenerated]
-	private int _0024XX;
+	private int _0024Ay;
 
 	[CompilerGenerated]
-	private int _0024yX;
+	private int _0024by;
 
 	[CompilerGenerated]
-	private int _0024YX;
+	private int _0024By;
 
 	[CompilerGenerated]
-	private DateTime _0024zX;
+	private DateTime _0024cy;
 
 	public bool FirstHalfPass
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024uX;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024uX = value;
-		}
-	}
-
-	public bool FirstHalfRewardGet
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024UX;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024UX = value;
-		}
-	}
-
-	public List<CharSimpleInfo> FirstHalfCharSimpleInfos
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024vX;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024vX = value;
-		}
-	}
-
-	public List<int> FirstHalfAchievementIds
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024VX;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024VX = value;
-		}
-	}
-
-	public int SecondTopDamage
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024wX;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024wX = value;
-		}
-	}
-
-	public List<int> SecondFormationCharIds
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024WX;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024WX = value;
-		}
-	}
-
-	public AbysslChallengeNewHardCompletedInfo SecondCompetedInfo
 	{
 		[CompilerGenerated]
 		get
@@ -138,7 +54,7 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		}
 	}
 
-	public int WeekSweepTimes
+	public bool FirstHalfRewardGet
 	{
 		[CompilerGenerated]
 		get
@@ -152,7 +68,7 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		}
 	}
 
-	public int TotalSweepTimes
+	public List<CharSimpleInfo> FirstHalfCharSimpleInfos
 	{
 		[CompilerGenerated]
 		get
@@ -166,7 +82,7 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		}
 	}
 
-	public int SweepRewardNum
+	public List<int> FirstHalfAchievementIds
 	{
 		[CompilerGenerated]
 		get
@@ -180,7 +96,7 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		}
 	}
 
-	public DateTime NextWeeklyRefreshTime
+	public int SecondTopDamage
 	{
 		[CompilerGenerated]
 		get
@@ -194,6 +110,90 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		}
 	}
 
+	public List<int> SecondFormationCharIds
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ZX;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ZX = value;
+		}
+	}
+
+	public AbysslChallengeNewHardCompletedInfo SecondCompetedInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ay;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ay = value;
+		}
+	}
+
+	public int WeekSweepTimes
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024Ay;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024Ay = value;
+		}
+	}
+
+	public int TotalSweepTimes
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024by;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024by = value;
+		}
+	}
+
+	public int SweepRewardNum
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024By;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024By = value;
+		}
+	}
+
+	public DateTime NextWeeklyRefreshTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024cy;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024cy = value;
+		}
+	}
+
 	public AbyssChallengeRoundInfo()
 	{
 		FirstHalfCharSimpleInfos = new List<CharSimpleInfo>();
@@ -203,12 +203,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		NextWeeklyRefreshTime = DateTime.MinValue;
 	}
 
-	public ConfigDataAbysslChallengeHalfPartInfo _0024zdb()
+	public ConfigDataAbysslChallengeHalfPartInfo _0024ADb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(FirstHalfConfId);
 	}
 
-	public ConfigDataAbysslChallengeHalfPartInfo _0024Zdb()
+	public ConfigDataAbysslChallengeHalfPartInfo _0024bDb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(SecondHalfConfId);
 	}

@@ -125,10 +125,10 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024xDC(_1._0024wDC());
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024SiC(_1._0024RiC());
 		if (configDataWeaponGradeInfo != null)
 		{
-			int num = _1._0024vDC();
+			int num = _1._0024QiC();
 			m_equipLevelText.text = num.ToString();
 			m_equipIcon.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon);
 			m_equipLevelGroup.SetActiveSafely(_1: true);
@@ -143,7 +143,7 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		{
 			m_soulStoneCtrls[i].SetActiveSafely(_1: false);
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 		for (int j = 0; j < array.Length && j < 3; j++)
 		{
 			KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[j];
@@ -152,13 +152,13 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 				m_soulStoneCtrls[j].SetActiveSafely(_1: true);
 				m_soulStoneCtrls[j].SetItemInfo(keyValuePair.Value, _1: false, _1);
 				m_soulStoneCtrls[j].SetLock(_1: false);
-				m_soulStoneCtrls[j].SetInsertHero(_1._0024QeC());
+				m_soulStoneCtrls[j].SetInsertHero(_1._0024MIC());
 			}
 		}
-		m_equipOfHead.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass));
-		m_equipOfBody.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Helmet));
-		m_equipOfBelt.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Hangings));
-		m_equipOfHand.UpdateView(_1, _1._0024bhd(CharacterEquipType.CharacterEquipType_Utensil));
+		m_equipOfHead.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass));
+		m_equipOfBody.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Helmet));
+		m_equipOfBelt.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Hangings));
+		m_equipOfHand.UpdateView(_1, _1._0024DLd(CharacterEquipType.CharacterEquipType_Utensil));
 		UpdateCurrentSoulItems(_1);
 		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
 	}
@@ -169,11 +169,11 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = _1.BattleActor._0024wDC();
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1.BattleActor._0024xDC(num);
+		int num = _1.BattleActor._0024RiC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1.BattleActor._0024SiC(num);
 		if (configDataWeaponGradeInfo != null)
 		{
-			int num2 = _1.BattleActor._0024vDC();
+			int num2 = _1.BattleActor._0024QiC();
 			m_equipLevelText.text = num2.ToString();
 			m_equipIcon.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Icon);
 			m_equipLevelGroup.SetActiveSafely(_1: true);
@@ -188,7 +188,7 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		{
 			m_soulStoneCtrls[i].SetActiveSafely(_1: false);
 		}
-		SoulItemInfo[] array = _1.BattleActor._0024VDC();
+		SoulItemInfo[] array = _1.BattleActor._0024riC();
 		for (int j = 0; j < array.Length && j < 3; j++)
 		{
 			SoulItemInfo soulItemInfo = array[j];
@@ -204,13 +204,13 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		if (charInstanceInfo != null && charInstanceInfo.m_equips != null)
 		{
 			CharacterEquipInstanceInfo characterEquipInstanceInfo = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Cuirass);
-			m_equipOfHead.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo));
+			m_equipOfHead.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo));
 			CharacterEquipInstanceInfo characterEquipInstanceInfo2 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Helmet);
-			m_equipOfBody.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo2));
+			m_equipOfBody.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo2));
 			CharacterEquipInstanceInfo characterEquipInstanceInfo3 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Hangings);
-			m_equipOfBelt.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo3));
+			m_equipOfBelt.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo3));
 			CharacterEquipInstanceInfo characterEquipInstanceInfo4 = charInstanceInfo.m_equips.Find((CharacterEquipInstanceInfo characterEquipInstanceInfo5) => characterEquipInstanceInfo5.m_equipType == CharacterEquipType.CharacterEquipType_Utensil);
-			m_equipOfHand.UpdateView(_1, CharacterEquipInfo._0024ngb(characterEquipInstanceInfo4));
+			m_equipOfHand.UpdateView(_1, CharacterEquipInfo._0024Pgb(characterEquipInstanceInfo4));
 		}
 		UpdateCurrentSoulItems(_1);
 		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
@@ -224,7 +224,7 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 	private void UpdateCurrentSoulItems(StaticActor _1)
 	{
 		m_soulItems.Clear();
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 		for (int i = 0; i < 3; i++)
 		{
 			SoulItemInfo item = null;
@@ -243,7 +243,7 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		SoulItemInfo[] array = _1.BattleActor._0024VDC();
+		SoulItemInfo[] array = _1.BattleActor._0024riC();
 		for (int i = 0; i < 3; i++)
 		{
 			SoulItemInfo item = null;
@@ -257,7 +257,7 @@ public class FormationActorEquipInfoUIController : UIControllerBase
 
 	private void OnSoulStoneClick(int _1, UIControllerBase _1)
 	{
-		if (m_soulItems.Count > _1 && m_soulItems.get_Item(_1) != null && m_soulItems.get_Item(_1)._0024bCd() is SoulItemInfo soulItemInfo)
+		if (m_soulItems.Count > _1 && m_soulItems.get_Item(_1) != null && m_soulItems.get_Item(_1)._0024dhd() is SoulItemInfo soulItemInfo)
 		{
 			soulItemInfo.InstanceId = 0L;
 			SoulStoneDesTask.StartTask(soulItemInfo, _1.gameObject);

@@ -122,7 +122,7 @@ public class FengShenSelectAssistUITask(string _1) : UITask(_1)
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId);
 				if (configDataCharacterInfo != null)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip9.GetString(), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip9.GetString(), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 				}
 				OnBackButtonClick(null);
 				FengShenGameTaskSequenceUtil.StopTask("FengShenSelectAssistUITask", null);

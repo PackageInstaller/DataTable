@@ -127,7 +127,7 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
 			if (actor != null)
 			{
-				int num2 = BattleHelper._0024Uub(actor.CharacterShowInfo, configDataSkillInfo, _1);
+				int num2 = BattleHelper._0024zub(actor.CharacterShowInfo, configDataSkillInfo, _1);
 				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num2);
 				if (configDataDramaBehavior != null)
 				{
@@ -193,7 +193,7 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 				{
 					item.SetAction(delegate
 					{
-						Singleton<EventManager>.Instance._0024RNb(EventID.Battle_SkillAnnounceStart_3C);
+						Singleton<EventManager>.Instance._0024vNb(EventID.Battle_SkillAnnounceStart_3C);
 						Singleton<BattleSceneEffectManager>.Instance.ShowOrHideEffectWithActorId(_1, false, false);
 						sceneActor.transform.position = timelineTargetPosition;
 						sceneActor.transform.rotation = Quaternion.Euler(timelineTargetEuler);
@@ -222,7 +222,7 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		}
 		dramaTimeline.Start(() =>
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.Battle_SkillAnnounceEnd_3C);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Battle_SkillAnnounceEnd_3C);
 			On3CSkillAnnounceTimelinePlayEnd(_1);
 		});
 	}
@@ -254,15 +254,15 @@ public class SkillFullScreenAnnounceUIController : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(configDataSkillInfo.AnotherNameStrKey))
 			{
-				result = ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey);
+				result = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
 			}
 			else if (Singleton<BattleManager>.Instance.isReportReplay || BattleLocalManager.Instance.IsReplaying || BattleStaticVar.isSpectator)
 			{
-				result = ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey);
+				result = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
 			}
 			else
 			{
-				result = ((!TeamUtility.IsHostCamp(_1)) ? ConfigDataUtils._0024kGb(configDataSkillInfo.AnotherNameStrKey) : ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey));
+				result = ((!TeamUtility.IsHostCamp(_1)) ? ConfigDataUtils._0024MGb(configDataSkillInfo.AnotherNameStrKey) : ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
 			}
 		}
 		return result;

@@ -6,18 +6,18 @@ public class ActorBufHeal4SelfByHitNumber(int _1, ConfigDataActorBufInfo _1, int
 {
 	private int _0024si = 1;
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = _0024Gp();
 		if (num != 0)
 		{
 			_0024si = num;
-			base._0024LFC();
+			base._0024ikC();
 		}
 	}
 
@@ -25,10 +25,10 @@ public class ActorBufHeal4SelfByHitNumber(int _1, ConfigDataActorBufInfo _1, int
 	{
 		int num = m_confInfo.FuncParams.get_Item(8);
 		int num2 = 0;
-		FightCtx fightCtx = m_owner._0024OBC();
+		FightCtx fightCtx = m_owner._0024kgC();
 		if (fightCtx.ActiveSkillAttackInfo != null)
 		{
-			foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024UyA())
+			foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024wyA())
 			{
 				DamageInfo damageInfo = item.m_damageInfo;
 				if (damageInfo != null && damageInfo.m_destActor != null && (damageInfo.m_damageFlag & 2) == 0)
@@ -44,42 +44,42 @@ public class ActorBufHeal4SelfByHitNumber(int _1, ConfigDataActorBufInfo _1, int
 		return num;
 	}
 
-	public override bool _0024BgC()
+	public override bool _0024ykC()
 	{
 		return m_confInfo.FuncParams.get_Item(0) == 1;
 	}
 
-	protected override int _0024ihC()
+	protected override int _0024ELC()
 	{
 		return m_confInfo.FuncParams.get_Item(1) * _0024si;
 	}
 
-	protected override int _0024IhC()
+	protected override int _0024fLC()
 	{
 		return m_confInfo.FuncParams.get_Item(2) * _0024si;
 	}
 
-	protected override int _0024jhC()
+	protected override int _0024FLC()
 	{
 		return m_confInfo.FuncParams.get_Item(3) * _0024si;
 	}
 
-	protected override int _0024JhC()
+	protected override int _0024gLC()
 	{
 		return m_confInfo.FuncParams.get_Item(4) * _0024si;
 	}
 
-	protected override int _0024khC()
+	protected override int _0024GLC()
 	{
 		return m_confInfo.FuncParams.get_Item(5) * _0024si;
 	}
 
-	protected override int _0024KhC()
+	protected override int _0024hLC()
 	{
 		return m_confInfo.FuncParams.get_Item(6) * _0024si;
 	}
 
-	protected override int _0024lhC()
+	protected override int _0024HLC()
 	{
 		return m_confInfo.FuncParams.get_Item(7) * _0024si;
 	}

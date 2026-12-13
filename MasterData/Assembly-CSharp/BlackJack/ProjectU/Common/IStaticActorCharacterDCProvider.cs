@@ -2,43 +2,43 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorCharacterDCProvider
 {
-	ICommonActorBasicDataContainer _0024RId();
+	ICommonActorBasicDataContainer _0024Und();
 
-	ICommonActorEquipDataContainer _0024sId();
+	ICommonActorEquipDataContainer _0024vnd();
 
-	ICommonActorWeaponDataContainer _0024SId();
+	ICommonActorWeaponDataContainer _0024Vnd();
 
-	ICommonActorStargazingDataContainer _0024tId();
+	ICommonActorStargazingDataContainer _0024wnd();
 
-	ICommonActorBattlePowerDataContainer _0024TId();
+	ICommonActorBattlePowerDataContainer _0024Wnd();
 
-	ICommonActorInnerPowerDataContainer _0024uId();
+	ICommonActorInnerPowerDataContainer _0024xnd();
 
-	ICommonActorFetterGroupDataContainer _0024UId();
+	ICommonActorFetterGroupDataContainer _0024Xnd();
 
-	ICommonActorStarCrystalDataContainer _0024vId();
+	ICommonActorStarCrystalDataContainer _0024ynd();
 
-	ICommonActorDivineWeaponDataContainer _0024VId();
+	ICommonActorDivineWeaponDataContainer _0024Ynd();
 
-	IStaticActorStargazingDataContainer _0024wId();
+	IStaticActorStargazingDataContainer _0024znd();
 
-	IStaticActorAchievementDataContainer _0024WId();
+	IStaticActorAchievementDataContainer _0024Znd();
 
-	IStaticActorSkillDataContainer _0024xId();
+	IStaticActorSkillDataContainer _0024aNd();
 
-	IStaticActorBasicDataContainer _0024XId();
+	IStaticActorBasicDataContainer _0024ANd();
 
-	IStaticActorEquipDataContainer _0024yId();
+	IStaticActorEquipDataContainer _0024bNd();
 
-	IStaticActorWeaponDataContainer _0024YId();
+	IStaticActorWeaponDataContainer _0024BNd();
 
-	IStaticActorInnerPowerDataContainer _0024zId();
+	IStaticActorInnerPowerDataContainer _0024cNd();
 
-	IStaticActorFetterGroupDataContainer _0024ZId();
+	IStaticActorFetterGroupDataContainer _0024CNd();
 
-	IStaticActorDivineWeaponDataContainer _0024ajd();
+	IStaticActorDivineWeaponDataContainer _0024dNd();
 
-	IStaticActorStarCrystalDataContainer _0024Ajd();
+	IStaticActorStarCrystalDataContainer _0024DNd();
 
-	ICommonActorGodDemonDataContainer _0024bjd();
+	ICommonActorGodDemonDataContainer _0024eNd();
 }

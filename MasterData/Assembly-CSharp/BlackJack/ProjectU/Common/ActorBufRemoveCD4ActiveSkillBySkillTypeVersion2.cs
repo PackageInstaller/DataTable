@@ -40,26 +40,26 @@ public class ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2 : ActorBufTriggerab
 	{
 	}
 
-	public override bool _0024UFC()
+	public override bool _0024rkC()
 	{
-		if (!base._0024UFC())
+		if (!base._0024rkC())
 		{
 			return false;
 		}
-		int num = _0024OFC();
+		int num = _0024lkC();
 		if (num == 0)
 		{
 			return false;
 		}
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			if (item._0024AoC() == m_owner._0024NCC() || !item._0024sCA().ContainsForSkillGroup((SkillGroup)_0024gr()))
+			if (item._0024XsC() == m_owner._0024jhC() || !item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024Fr()))
 			{
 				continue;
 			}
 			if (num > 0)
 			{
-				if (item._0024BoC() > 0)
+				if (item._0024YsC() > 0)
 				{
 					return true;
 				}
@@ -72,14 +72,14 @@ public class ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2 : ActorBufTriggerab
 				}
 				if (Mode == 0)
 				{
-					if (item._0024BoC() > 0)
+					if (item._0024YsC() > 0)
 					{
 						return true;
 					}
 				}
 				else if (Mode == 2)
 				{
-					if (item._0024BoC() <= 0)
+					if (item._0024YsC() <= 0)
 					{
 						return true;
 					}
@@ -93,80 +93,80 @@ public class ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2 : ActorBufTriggerab
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (!this._0024fU())
+		if (!this._0024EU())
 		{
 			return;
 		}
 		int num = 0;
 		List<int> list = new List<int>();
-		ShuffleTools._0024wf(((IBattleActorCompOwner)m_owner)._0024tNC(), m_owner._0024JCC().ToList(), out var );
+		ShuffleTools._0024Wf(((IBattleActorCompOwner)m_owner)._0024qsC(), m_owner._0024fhC().ToList(), out var );
 		if (SortRuleBySkillConfCd > 0)
 		{
-			int random = ((IBattleActorCompOwner)m_owner)._0024tNC()._0024NAd(100);
+			int random = ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(100);
 			if (SortRuleBySkillConfCd == 1)
 			{
 				.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase3) =>
 				{
-					if (actorSkillBase2._0024hCA() != actorSkillBase3._0024hCA())
+					if (actorSkillBase2._0024ECA() != actorSkillBase3._0024ECA())
 					{
-						if (actorSkillBase2._0024hCA() <= actorSkillBase3._0024hCA())
+						if (actorSkillBase2._0024ECA() <= actorSkillBase3._0024ECA())
 						{
 							return -1;
 						}
 						return 1;
 					}
-					return (random > 50) ? (actorSkillBase2._0024AoC() - actorSkillBase3._0024AoC()) : (actorSkillBase3._0024AoC() - actorSkillBase2._0024AoC());
+					return (random > 50) ? (actorSkillBase2._0024XsC() - actorSkillBase3._0024XsC()) : (actorSkillBase3._0024XsC() - actorSkillBase2._0024XsC());
 				});
 			}
 			else if (SortRuleBySkillConfCd == 2)
 			{
 				.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase3) =>
 				{
-					if (actorSkillBase2._0024hCA() != actorSkillBase3._0024hCA())
+					if (actorSkillBase2._0024ECA() != actorSkillBase3._0024ECA())
 					{
-						if (actorSkillBase2._0024hCA() >= actorSkillBase3._0024hCA())
+						if (actorSkillBase2._0024ECA() >= actorSkillBase3._0024ECA())
 						{
 							return -1;
 						}
 						return 1;
 					}
-					return (random > 50) ? (actorSkillBase2._0024AoC() - actorSkillBase3._0024AoC()) : (actorSkillBase3._0024AoC() - actorSkillBase2._0024AoC());
+					return (random > 50) ? (actorSkillBase2._0024XsC() - actorSkillBase3._0024XsC()) : (actorSkillBase3._0024XsC() - actorSkillBase2._0024XsC());
 				});
 			}
 		}
 		else if (SortRuleBySkillCurCd > 0)
 		{
-			int random2 = ((IBattleActorCompOwner)m_owner)._0024tNC()._0024NAd(100);
+			int random2 = ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(100);
 			if (SortRuleBySkillCurCd == 1)
 			{
 				.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase3) =>
 				{
-					if (actorSkillBase2._0024BoC() != actorSkillBase3._0024BoC())
+					if (actorSkillBase2._0024YsC() != actorSkillBase3._0024YsC())
 					{
-						if (actorSkillBase2._0024BoC() <= actorSkillBase3._0024BoC())
+						if (actorSkillBase2._0024YsC() <= actorSkillBase3._0024YsC())
 						{
 							return -1;
 						}
 						return 1;
 					}
-					return (random2 > 50) ? (actorSkillBase2._0024AoC() - actorSkillBase3._0024AoC()) : (actorSkillBase3._0024AoC() - actorSkillBase2._0024AoC());
+					return (random2 > 50) ? (actorSkillBase2._0024XsC() - actorSkillBase3._0024XsC()) : (actorSkillBase3._0024XsC() - actorSkillBase2._0024XsC());
 				});
 			}
 			else if (SortRuleBySkillCurCd == 2)
 			{
 				.Sort((ActorSkillBase actorSkillBase2, ActorSkillBase actorSkillBase3) =>
 				{
-					if (actorSkillBase2._0024BoC() != actorSkillBase3._0024BoC())
+					if (actorSkillBase2._0024YsC() != actorSkillBase3._0024YsC())
 					{
-						if (actorSkillBase2._0024BoC() >= actorSkillBase3._0024BoC())
+						if (actorSkillBase2._0024YsC() >= actorSkillBase3._0024YsC())
 						{
 							return -1;
 						}
 						return 1;
 					}
-					return (random2 > 50) ? (actorSkillBase2._0024AoC() - actorSkillBase3._0024AoC()) : (actorSkillBase3._0024AoC() - actorSkillBase2._0024AoC());
+					return (random2 > 50) ? (actorSkillBase2._0024XsC() - actorSkillBase3._0024XsC()) : (actorSkillBase3._0024XsC() - actorSkillBase2._0024XsC());
 				});
 			}
 		}
@@ -176,20 +176,20 @@ public class ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2 : ActorBufTriggerab
 			{
 				break;
 			}
-			if (item._0024AoC() == m_owner._0024NCC() || list.Contains(item._0024AoC()) || !item._0024sCA().ContainsForSkillGroup((SkillGroup)_0024gr()))
+			if (item._0024XsC() == m_owner._0024jhC() || list.Contains(item._0024XsC()) || !item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024Fr()))
 			{
 				continue;
 			}
 			if (Mode == 0)
 			{
-				if (item._0024BoC() <= 0)
+				if (item._0024YsC() <= 0)
 				{
 					continue;
 				}
 			}
 			else if (Mode == 2)
 			{
-				if (item._0024BoC() > 0)
+				if (item._0024YsC() > 0)
 				{
 					continue;
 				}
@@ -199,14 +199,14 @@ public class ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2 : ActorBufTriggerab
 				_ = Mode;
 				_ = 1;
 			}
-			ActorSkillBase actorSkillBase = m_owner._0024XCC(item._0024AoC());
+			ActorSkillBase actorSkillBase = m_owner._0024thC(item._0024XsC());
 			if (actorSkillBase != null)
 			{
-				actorSkillBase._0024CoC(_0024OFC());
-				if (ConfigDataLoader.Instance.IsHomologySkillChildId(item._0024AoC()))
+				actorSkillBase._0024ZsC(_0024lkC());
+				if (ConfigDataLoader.Instance.IsHomologySkillChildId(item._0024XsC()))
 				{
-					((IBattleActorCharCompOwner)m_owner)._0024RNC()._0024CMC(item._0024AoC());
-					int homologySkillParentIdByChildId = ConfigDataLoader.Instance.GetHomologySkillParentIdByChildId(item._0024AoC());
+					((IBattleActorCharCompOwner)m_owner)._0024OsC()._0024zQC(item._0024XsC());
+					int homologySkillParentIdByChildId = ConfigDataLoader.Instance.GetHomologySkillParentIdByChildId(item._0024XsC());
 					List<int> homologySkillChildIdsByParentId = ConfigDataLoader.Instance.GetHomologySkillChildIdsByParentId(homologySkillParentIdByChildId);
 					list.AddRange(homologySkillChildIdsByParentId);
 				}
@@ -215,12 +215,12 @@ public class ActorBufRemoveCD4ActiveSkillBySkillTypeVersion2 : ActorBufTriggerab
 		}
 	}
 
-	public virtual int _0024OFC()
+	public virtual int _0024lkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024gr()
+	protected int _0024Fr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

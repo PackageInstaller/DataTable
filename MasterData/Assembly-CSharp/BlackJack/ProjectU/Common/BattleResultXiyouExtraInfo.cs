@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class BattleResultXiyouExtraInfo : BattleResultExtraInfo
 {
 	[CompilerGenerated]
-	private int _0024fvA;
+	private int _0024wWA;
 
 	[CompilerGenerated]
-	private int _0024FvA;
+	private int _0024WWA;
 
 	public int GameConfId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fvA;
+			return _0024wWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fvA = value;
+			_0024wWA = value;
 		}
 	}
 
@@ -29,16 +29,16 @@ public class BattleResultXiyouExtraInfo : BattleResultExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FvA;
+			return _0024WWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FvA = value;
+			_0024WWA = value;
 		}
 	}
 
-	public override BattleResultExtraInfoType _0024gCd()
+	public override BattleResultExtraInfoType _0024ihd()
 	{
 		return BattleResultExtraInfoType.Xiyou;
 	}

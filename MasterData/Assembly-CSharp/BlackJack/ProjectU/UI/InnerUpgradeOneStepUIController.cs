@@ -121,7 +121,7 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 	public void ShowUI(int _1)
 	{
 		m_actor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		int num = m_actor._0024bHd();
+		int num = m_actor._0024Dmd();
 		m_countSliderCtrl.UpdateSliderInfo(m_countSliderCtrl.UpgradeCount, num);
 		FillForcePoint(m_countSliderCtrl.UpgradeCount);
 		FillProperties(m_countSliderCtrl.UpgradeCount);
@@ -136,7 +136,7 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 
 	private void FillForcePoint(int _1)
 	{
-		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024Amd();
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_forcePointParentFrom.gameObject, characterInnerForceInfo.Point);
 		int num = characterInnerForceInfo.Point + _1 * 2;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_forcePointParentTo.gameObject, (num <= 2) ? 2 : Math.Min(num, 6));
@@ -145,11 +145,11 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 	private void FillProperties(int _1)
 	{
 		m_maxedPropertiesIds.Clear();
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_actor._0024QeC());
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_actor._0024MIC());
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId);
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_OneClickInnerForceRefinedPropertyIncreaseRatio;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024Amd();
 		for (int i = 0; i < m_propertyCtrlList.Count; i++)
 		{
 			if (i >= configDataInnerForceRefinedTemplateInfo.TotalProperties.Count)
@@ -175,12 +175,12 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		int num2 = 0;
 		m_matPool.Deactive();
 		m_batchExchangeMaterials.Clear();
-		foreach (ItemInfo item in (from itemInfo in m_actor._0024cHd(_1)
+		foreach (ItemInfo item in (from itemInfo in m_actor._0024Emd(_1)
 			orderby ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId).RewardSortIndex descending
 			select itemInfo).ToList())
 		{
 			CharacterInnerMatUIController characterInnerMatUIController = m_matPool.Allocate();
-			characterInnerMatUIController.ShowView(m_actor._0024QeC(), item);
+			characterInnerMatUIController.ShowView(m_actor._0024MIC(), item);
 			characterInnerMatUIController.OnEventProp = (CharacterInnerMatUIController characterInnerMatUIController2) =>
 			{
 				if (ActionOnMaterialClick != null)
@@ -188,7 +188,7 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 					ActionOnMaterialClick(characterInnerMatUIController2.ItemInfo);
 				}
 			};
-			int num3 = GameStaticVar.gamePlayer._0024nOd(item.ItemType, item.ItemId);
+			int num3 = GameStaticVar.gamePlayer._0024rtd(item.ItemType, item.ItemId);
 			if (num3 < item.Count)
 			{
 				ItemInfo neededCommonExchangeMaterialCount = GetNeededCommonExchangeMaterialCount(item, out var _2);
@@ -202,11 +202,11 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		}
 		m_commonExchangeMaterialItem.SetActiveSafely(num > 0);
 		m_commonExchangeBtn.SetActiveSafely(num > 0);
-		int num4 = GameStaticVar.gamePlayer._0024MOd(num2, ItemType.ItemType_Material);
+		int num4 = GameStaticVar.gamePlayer._0024Qtd(num2, ItemType.ItemType_Material);
 		UIUtility.SetItemIcon(m_commonExchangeMaterialIcon, num2);
 		string text = ((num4 >= num) ? $"<color=#23ED7DFF>{num}</color>/{num4}" : $"<color=#F31B19FF>{num}</color>/{num4}");
 		m_commonExchangeMaterialCount.SetTextSafely(text);
-		bool flag = GameStaticVar.gamePlayer._0024RHD(m_actor._0024QeC(), _1, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024HnD(m_actor._0024MIC(), _1, out var _);
 		if (m_upgradeBtnState != null)
 		{
 			m_upgradeBtnState.SetToUIStateExtra(flag ? "Normal" : "Gray");
@@ -227,7 +227,7 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 			{
 				continue;
 			}
-			int num = _1.Count - GameStaticVar.gamePlayer._0024nOd(_1.ItemType, _1.ItemId);
+			int num = _1.Count - GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ItemId);
 			if (num > 0)
 			{
 				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(item.ID);
@@ -266,7 +266,7 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 	{
 		if (ActionOnUpgradeClick != null)
 		{
-			ActionOnUpgradeClick(m_actor._0024QeC(), m_countSliderCtrl.UpgradeCount);
+			ActionOnUpgradeClick(m_actor._0024MIC(), m_countSliderCtrl.UpgradeCount);
 		}
 	}
 
@@ -276,7 +276,7 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		{
 			return;
 		}
-		if (m_batchExchangeMaterials.Sum((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> tuple) => tuple.Item1.Count) > GameStaticVar.gamePlayer._0024MOd(m_batchExchangeMaterials.get_Item(0).Item1.ItemId, m_batchExchangeMaterials.get_Item(0).Item1.ItemType))
+		if (m_batchExchangeMaterials.Sum((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> tuple) => tuple.Item1.Count) > GameStaticVar.gamePlayer._0024Qtd(m_batchExchangeMaterials.get_Item(0).Item1.ItemId, m_batchExchangeMaterials.get_Item(0).Item1.ItemType))
 		{
 			TipWindowUITask.ShowTipWindow(5603, TipWindowUITask.TipType.Normal);
 		}

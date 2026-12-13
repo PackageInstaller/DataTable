@@ -28,32 +28,32 @@ public class ActorBufChangeTeam : ActorBufBase
 
 	private BattleTeamBase _0024pm(int _1, BattleTeamType _1)
 	{
-		return ((IBattleCompOwner)(BattleBase)((IBattleActorCompOwner)m_owner)._0024tNC())._0024pyC()._0024DQC(_1, _1);
+		return ((IBattleCompOwner)(BattleBase)((IBattleActorCompOwner)m_owner)._0024qsC())._0024rCd()._0024gvC(_1, _1);
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 		BattleTeamType battleTeamType = (BattleTeamType)_0024sH;
 		int num = _0024RH;
 		if (num < 0 && m_srcActorChar != null)
 		{
-			num = m_srcActorChar._0024JbC();
+			num = m_srcActorChar._0024FFC();
 		}
 		BattleTeamBase battleTeamBase = _0024pm(num, battleTeamType);
 		if (battleTeamBase != null)
 		{
 			if (_0024SH)
 			{
-				_0024tH = m_owner._0024JbC();
-				_0024TH = m_owner._0024kbC();
+				_0024tH = m_owner._0024FFC();
+				_0024TH = m_owner._0024gFC();
 			}
-			m_owner._0024bab();
+			m_owner._0024Cab();
 			if (m_owner._0024ii(battleTeamBase))
 			{
-				m_owner._0024dbC(0);
-				m_owner._0024iAb(m_owner);
-				m_owner._0024bab();
+				m_owner._0024zfC(0);
+				m_owner._0024JAb(m_owner);
+				m_owner._0024Cab();
 			}
 		}
 		else
@@ -62,19 +62,19 @@ public class ActorBufChangeTeam : ActorBufBase
 		}
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
 		if (_0024SH)
 		{
 			BattleTeamBase battleTeamBase = _0024pm(_0024tH, _0024TH);
 			if (battleTeamBase != null)
 			{
-				m_owner._0024bab();
+				m_owner._0024Cab();
 				m_owner._0024ii(battleTeamBase);
-				m_owner._0024iAb(m_owner);
-				m_owner._0024bab();
+				m_owner._0024JAb(m_owner);
+				m_owner._0024Cab();
 			}
 		}
-		base._0024pFC();
+		base._0024LkC();
 	}
 }

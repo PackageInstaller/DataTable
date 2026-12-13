@@ -123,7 +123,7 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 		FillLimit(_1);
 		if (TrySetUnlockState(_1))
 		{
-			m_stateCtrl.SetToUIStateExtra(_1.itemfix._0024THb() ? "Get" : "Normal");
+			m_stateCtrl.SetToUIStateExtra(_1.itemfix._0024wHb() ? "Get" : "Normal");
 		}
 		m_buyBtnState.SetToUIStateExtra(_1.satisfy ? "Normal" : "Gray");
 	}
@@ -149,7 +149,7 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 		{
 			m_goodsItemQualityStateCtrl.SetActiveSafely(_1: false);
 		}
-		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024kGb(getItemConfigInfo.ItemNameStrKey));
+		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024MGb(getItemConfigInfo.ItemNameStrKey));
 		m_goodsNum.SetTextSafely(_1.goodsItemInfo.Count);
 	}
 
@@ -183,7 +183,7 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 	private void FillLimit(StoreExchangeItemData _1)
 	{
 		m_limitTitleText.gameObject.SetActiveSafely(_1: false);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLimit);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLimit);
 		m_limitGroupLeft.SetActiveSafely(_1: true);
 		m_limitGroupRight.SetActiveSafely(_1: true);
 		switch (_1.refreshType)
@@ -193,13 +193,13 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 			m_limitGroupRight.SetActiveSafely(_1: false);
 			break;
 		case StoreItemRefreshType.StoreItemRefreshType_FixedTime:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeExchangeGoodsDayLimit);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsDayLimit);
 			break;
 		case StoreItemRefreshType.StoreItemRefreshType_WeekTime:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeExchangeGoodsWeekLimit);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsWeekLimit);
 			break;
 		case StoreItemRefreshType.StoreItemRefreshType_MonthTime:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeExchangeGoodsMonthLimit);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsMonthLimit);
 			break;
 		}
 		if (!string.IsNullOrEmpty(text))
@@ -211,22 +211,22 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 
 	private bool TrySetUnlockState(StoreExchangeItemData _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLock);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLock);
 		if (_1.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
 		{
 			_1.isUnlock = true;
 		}
 		else if (_1.lockedType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
 		{
-			IHomeBuilding homeBuilding = PlayerContext.GamePlayer._0024iVD<IHomeBuilding>(_1.lockParam1);
+			IHomeBuilding homeBuilding = PlayerContext.GamePlayer._0024ZAe<IHomeBuilding>(_1.lockParam1);
 			if (homeBuilding != null)
 			{
 				_1.isUnlock = homeBuilding.GetLevel() >= _1.lockLevel;
 			}
 			if (!_1.isUnlock)
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeExchangeGoodsBuildingLock);
-				string arg = ConfigDataUtils._0024kGb(ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeBuildingInfo(_1.lockParam1).BuildingNameStrKey);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsBuildingLock);
+				string arg = ConfigDataUtils._0024MGb(ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeBuildingInfo(_1.lockParam1).BuildingNameStrKey);
 				text = string.Format(format, arg, _1.lockLevel);
 			}
 		}

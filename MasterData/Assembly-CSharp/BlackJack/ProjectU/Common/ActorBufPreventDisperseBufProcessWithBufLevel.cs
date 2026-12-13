@@ -16,7 +16,7 @@ public class ActorBufPreventDisperseBufProcessWithBufLevel : ActorBufBase
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public bool _0024yq()
+	public bool _0024Mt()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -25,9 +25,9 @@ public class ActorBufPreventDisperseBufProcessWithBufLevel : ActorBufBase
 		return false;
 	}
 
-	public bool _0024Yq(IEnumerable<BufCategory> _1)
+	public bool _0024yq(IEnumerable<BufCategory> _1)
 	{
-		if (!_0024CgC() || (!_0024yq() && _0024xK() <= 0))
+		if (!_0024zkC() || (!_0024Mt() && _0024xK() <= 0))
 		{
 			return false;
 		}

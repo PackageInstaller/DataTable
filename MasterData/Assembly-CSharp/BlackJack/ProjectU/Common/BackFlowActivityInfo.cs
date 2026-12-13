@@ -7,34 +7,34 @@ namespace BlackJack.ProjectU.Common;
 public class BackFlowActivityInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024SkA;
+	private DateTime _0024dlA;
 
 	[CompilerGenerated]
-	private int _0024tkA;
+	private int _0024DlA;
 
 	public List<int> RewardClaim = new List<int>();
 
 	public List<int> ExtRewardClaim = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024TkA;
+	private int _0024elA;
 
 	public List<int> MissionRewardClaim = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024ukA;
+	private int _0024ElA;
 
 	public DateTime LastLoginDate
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SkA;
+			return _0024dlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SkA = value;
+			_0024dlA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class BackFlowActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tkA;
+			return _0024DlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tkA = value;
+			_0024DlA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class BackFlowActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TkA;
+			return _0024elA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TkA = value;
+			_0024elA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class BackFlowActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ukA;
+			return _0024ElA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ukA = value;
+			_0024ElA = value;
 		}
 	}
 }

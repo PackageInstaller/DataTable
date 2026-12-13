@@ -161,9 +161,9 @@ public sealed class GamePlotSubEntryYiWenUITask(string _1) : UITask(typeof(GameP
 		{
 			IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_StorySummaryEntrance;
-			if (!gamePlayer._0024lUd(gameFunctionType, _1))
+			if (!gamePlayer._0024vzd(gameFunctionType, _1))
 			{
-				gamePlayer._0024NUd(gameFunctionType, _1);
+				gamePlayer._0024Xzd(gameFunctionType, _1);
 				ActivityIntegrationEntryUtility.UpdateStorySummaryRedPoint();
 			}
 		}

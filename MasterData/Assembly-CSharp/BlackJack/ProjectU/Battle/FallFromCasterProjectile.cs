@@ -38,7 +38,7 @@ public class FallFromCasterProjectile : ProjectileBase
 		SceneActorBase component2 = _1.GetComponent<SceneActorBase>();
 		if (component2 != null && component2.BoneBinder != null)
 		{
-			m_targetTransform = component2.BoneBinder._0024fub(_1);
+			m_targetTransform = component2.BoneBinder._0024Jub(_1);
 		}
 		m_projectileTrans.position = m_casTransform.position + vector;
 		float magnitude = (m_projectileTrans.position - m_targetTransform.position).magnitude;

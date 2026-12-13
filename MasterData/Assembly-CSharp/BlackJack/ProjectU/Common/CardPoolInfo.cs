@@ -10,25 +10,25 @@ public class CardPoolInfo
 	public List<int> SelectFrontXRareCardItemsInfoIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024MoA;
+	private int _0024xOA;
 
 	[CompilerGenerated]
-	private int _0024noA;
+	private int _0024XOA;
 
 	[CompilerGenerated]
-	private int _0024NoA;
+	private int _0024yOA;
 
 	[CompilerGenerated]
-	private int _0024ooA;
+	private int _0024YOA;
 
 	[CompilerGenerated]
-	private bool _0024OoA;
+	private bool _0024zOA;
 
 	[CompilerGenerated]
-	private int _0024poA;
+	private int _0024ZOA;
 
 	[CompilerGenerated]
-	private DateTime _0024PoA;
+	private DateTime _0024apA;
 
 	public Dictionary<int, int> ExchangeId2Times = new Dictionary<int, int>();
 
@@ -39,19 +39,19 @@ public class CardPoolInfo
 	public int CustomResetTimes;
 
 	[CompilerGenerated]
-	private ConfigDataCardPoolInfo _0024qoA;
+	private ConfigDataCardPoolInfo _0024ApA;
 
 	public int LastSelectRareCardItemsInfoId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024MoA;
+			return _0024xOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MoA = value;
+			_0024xOA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024noA;
+			return _0024XOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024noA = value;
+			_0024XOA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NoA;
+			return _0024yOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NoA = value;
+			_0024yOA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ooA;
+			return _0024YOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ooA = value;
+			_0024YOA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OoA;
+			return _0024zOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OoA = value;
+			_0024zOA = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024poA;
+			return _0024ZOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024poA = value;
+			_0024ZOA = value;
 		}
 	}
 
@@ -130,12 +130,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PoA;
+			return _0024apA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PoA = value;
+			_0024apA = value;
 		}
 	}
 
@@ -144,12 +144,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qoA;
+			return _0024ApA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qoA = value;
+			_0024ApA = value;
 		}
 	}
 
@@ -162,12 +162,12 @@ public class CardPoolInfo
 		Config = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 	}
 
-	public int _0024lKb()
+	public int _0024OKb()
 	{
 		return TenSelectedTimes * 10 + SingleSelectedTimes;
 	}
 
-	public bool _0024LKb()
+	public bool _0024pKb()
 	{
 		if (!Config.IsCustom)
 		{
@@ -176,22 +176,22 @@ public class CardPoolInfo
 		return true;
 	}
 
-	public IReadOnlyList<int> _0024mKb()
+	public IReadOnlyList<int> _0024PKb()
 	{
 		return Config.CustomCandidateCardIds;
 	}
 
-	public int _0024MKb()
+	public int _0024qKb()
 	{
 		return Config.CustomCount;
 	}
 
-	public IEnumerable<int> _0024nKb()
+	public IEnumerable<int> _0024QKb()
 	{
 		return CustomCardIds;
 	}
 
-	public bool _0024NKb()
+	public bool _0024rKb()
 	{
 		if (CustomCardIds.Count == 0 || Config.CustomSelectCountForActivePool == 0)
 		{
@@ -200,19 +200,19 @@ public class CardPoolInfo
 		return CustomCardIds.Count == Config.CustomSelectCountForActivePool;
 	}
 
-	public int _0024oKb(int _1)
+	public int _0024RKb(int _1)
 	{
 		return 0;
 	}
 
-	public void _0024OKb(IEnumerable<int> _1)
+	public void _0024sKb(IEnumerable<int> _1)
 	{
 		CustomCardIds.Clear();
 		CustomCardIds.AddRange(_1);
 		CustomCardIds.Sort();
 	}
 
-	public void _0024pKb()
+	public void _0024SKb()
 	{
 		CustomResetTimes++;
 		CustomCardIds.Clear();
@@ -220,22 +220,22 @@ public class CardPoolInfo
 		LastSelectRareCardItemsInfoId = 0;
 	}
 
-	public int _0024PKb()
+	public int _0024tKb()
 	{
 		return CustomResetTimes;
 	}
 
-	public int _0024qKb()
+	public int _0024TKb()
 	{
 		return Config.CustomResetTimes;
 	}
 
-	public ConfigDataCardPoolGroupInfo _0024QKb(int _1)
+	public ConfigDataCardPoolGroupInfo _0024uKb(int _1)
 	{
 		return Config.GroupInfos.get_Item(_1);
 	}
 
-	public void _0024rKb(CardPoolInfo _1, ConfigDataCardPoolGroupInfo _1, Dictionary<int, int> _1)
+	public void _0024UKb(CardPoolInfo _1, ConfigDataCardPoolGroupInfo _1, Dictionary<int, int> _1)
 	{
 		if (_1 == null)
 		{
@@ -244,9 +244,9 @@ public class CardPoolInfo
 		_1.Clear();
 		foreach (KeyValuePair<int, ConfigDataCardItemsInfo> cardItemInfo in _1.CardItemInfos)
 		{
-			_1.Add(cardItemInfo.Value.ID, _0024RKb(cardItemInfo.Value));
+			_1.Add(cardItemInfo.Value.ID, _0024vKb(cardItemInfo.Value));
 		}
-		if (!_1._0024LKb() || _1.Config.PoolType != CardPoolType.CardPoolType_CustomActive || _1.Config.PoolUpType != CardPoolUpType.CardPoolUpType_Single || !_1.IsRare)
+		if (!_1._0024pKb() || _1.Config.PoolType != CardPoolType.CardPoolType_CustomActive || _1.Config.PoolUpType != CardPoolUpType.CardPoolUpType_Single || !_1.IsRare)
 		{
 			return;
 		}
@@ -254,18 +254,18 @@ public class CardPoolInfo
 		{
 			if (!_1.ContainsKey(customCardId))
 			{
-				int value = _0024oKb(customCardId);
+				int value = _0024RKb(customCardId);
 				_1.Add(customCardId, value);
 			}
 		}
 	}
 
-	private int _0024RKb(ConfigDataCardItemsInfo _1)
+	private int _0024vKb(ConfigDataCardItemsInfo _1)
 	{
 		return 0;
 	}
 
-	public List<int> _0024sKb(ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024VKb(ConfigDataCardPoolGroupInfo _1)
 	{
 		if (!_1.IsRare)
 		{
@@ -274,22 +274,22 @@ public class CardPoolInfo
 		return _1.ChoicenessItemIds;
 	}
 
-	public List<int> _0024SKb(ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024wKb(ConfigDataCardPoolGroupInfo _1)
 	{
 		if (!_1.IsRare)
 		{
 			return new List<int>();
 		}
-		if (_0024LKb() && Config.PoolUpType != CardPoolUpType.CardPoolUpType_GuaranteeSP)
+		if (_0024pKb() && Config.PoolUpType != CardPoolUpType.CardPoolUpType_GuaranteeSP)
 		{
 			return CustomCardIds;
 		}
 		return _1.UpCardItemIds;
 	}
 
-	public bool _0024tKb(int _1)
+	public bool _0024WKb(int _1)
 	{
-		if (_0024LKb())
+		if (_0024pKb())
 		{
 			return CustomCardIds.Contains(_1);
 		}
@@ -304,26 +304,26 @@ public class CardPoolInfo
 		return false;
 	}
 
-	public List<int> _0024TKb(ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024xKb(ConfigDataCardPoolGroupInfo _1)
 	{
 		if (!_1.IsRare)
 		{
 			return new List<int>();
 		}
-		if (_0024LKb() && Config.PoolType != CardPoolType.CardPoolType_CustomActive)
+		if (_0024pKb() && Config.PoolType != CardPoolType.CardPoolType_CustomActive)
 		{
 			return CustomCardIds;
 		}
 		return _1.FiveTimesSelect;
 	}
 
-	public List<int> _0024uKb(CardPoolInfo _1, ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024XKb(CardPoolInfo _1, ConfigDataCardPoolGroupInfo _1)
 	{
 		if (!_1.IsRare)
 		{
 			return new List<int>();
 		}
-		if (_1._0024LKb())
+		if (_1._0024pKb())
 		{
 			return CustomCardIds;
 		}

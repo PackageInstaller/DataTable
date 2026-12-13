@@ -76,7 +76,7 @@ public class SelectedCardUnit
 		return stringBuilder.ToString();
 	}
 
-	public void _0024vKb()
+	public void _0024YKb()
 	{
 		m_cardPoolId = 0;
 		m_times = 0;

@@ -99,7 +99,7 @@ public sealed class TaiWuXiShuaiDescUICtrl : UIControllerBase
 			{
 				m_cricketSpine.PlayIdle();
 			}
-			if (TaiWuXiShuaiHelper.Instance._0024qhc(_1, out var _2, out var _))
+			if (TaiWuXiShuaiHelper.Instance._0024PJc(_1, out var _2, out var _))
 			{
 				SetPropertyValues(_2.Core);
 			}

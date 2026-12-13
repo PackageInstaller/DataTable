@@ -16,113 +16,113 @@ public class CommonActorCompPassiveSkill : CommonActorCompBase, ICommonActorComp
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024lk = m_owner._0024Rcd();
+		_0024lk = m_owner._0024TGd();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		_0024lk._0024ekC((int num) =>
+		_0024lk._0024AOC((int num) =>
 		{
-			_0024Lk._0024zy(num);
+			_0024Lk._0024Xy(num);
 		});
-		_0024lk._0024EkC((int num) =>
+		_0024lk._0024bOC((int num) =>
 		{
-			_0024Lk._0024Zy(num);
+			_0024Lk._0024yy(num);
 		});
 		_0024Lk = new CharacterCompPassiveSkillPropertiesProvider(m_owner);
-		IEnumerable<int> enumerable = _0024lk._0024sCC();
-		_0024Lk._0024Yy(enumerable);
-		m_owner._0024Ocd()._0024zJC(this);
-		m_owner._0024lAC()._0024zJC(this);
+		IEnumerable<int> enumerable = _0024lk._0024NhC();
+		_0024Lk._0024xy(enumerable);
+		m_owner._0024QGd()._0024VoC(this);
+		m_owner._0024hfC()._0024VoC(this);
 		return true;
 	}
 
-	public void _0024MkC(int _1, int _1)
+	public void _0024jOC(int _1, int _1)
 	{
-		_0024Lk._0024Zy(_1);
-		_0024Lk._0024zy(_1);
+		_0024Lk._0024yy(_1);
+		_0024Lk._0024Xy(_1);
+	}
+
+	private void _0024gV(int _1)
+	{
+		_0024Lk._0024Xy(_1);
 	}
 
 	private void _0024GV(int _1)
 	{
-		_0024Lk._0024zy(_1);
+		_0024Lk._0024yy(_1);
 	}
 
-	private void _0024hV(int _1)
+	public bool _0024enC(int _1)
 	{
-		_0024Lk._0024Zy(_1);
+		return _0024Lk._0024enC(_1);
 	}
 
-	public bool _0024HIC(int _1)
+	public bool _0024EnC(PropertiesId _1)
 	{
-		return _0024Lk._0024HIC(_1);
+		return _0024Lk._0024EnC(_1);
 	}
 
-	public bool _0024iIC(PropertiesId _1)
+	public int _0024fnC()
 	{
-		return _0024Lk._0024iIC(_1);
+		return _0024Lk._0024fnC();
 	}
 
-	public int _0024IIC()
+	public bool _0024FnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024Lk._0024IIC();
+		return _0024Lk._0024FnC(_1, out _1);
 	}
 
-	public bool _0024jIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024gnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024Lk._0024jIC(_1, out _1);
+		return _0024Lk._0024gnC(_1, out _1);
 	}
 
-	public bool _0024JIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024GnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024Lk._0024JIC(_1, out _1);
+		return _0024Lk._0024GnC(_1, out _1);
 	}
 
-	public bool _0024kIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024hnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024Lk._0024kIC(_1, out _1);
+		return _0024Lk._0024hnC(_1, out _1);
 	}
 
-	public bool _0024KIC(PropertiesId _1, out Fix64 _1)
+	public bool _0024HnC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024Lk._0024KIC(_1, out _1);
+		return _0024Lk._0024HnC(_1, out _1);
 	}
 
-	public bool _0024lIC(PropertiesId _1, out Fix64 _1)
+	public void _0024inC(Action<int> _1)
 	{
-		return _0024Lk._0024lIC(_1, out _1);
+		_0024Lk._0024inC(_1);
 	}
 
-	public void _0024LIC(Action<int> _1)
+	public void _0024InC(Action<int> _1)
 	{
-		_0024Lk._0024LIC(_1);
+		_0024Lk._0024InC(_1);
 	}
 
-	public void _0024mIC(Action<int> _1)
-	{
-		_0024Lk._0024mIC(_1);
-	}
-
-	public BufSrcType _0024HV()
+	public BufSrcType _0024hV()
 	{
 		return BufSrcType.PassiveSkill;
 	}
 
-	public IEnumerable<int> _0024iV()
+	public IEnumerable<int> _0024HV()
 	{
 		List<int> list = new List<int>();
-		foreach (int item in _0024lk._0024sCC())
+		foreach (int item in _0024lk._0024NhC())
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item);
 			if (configDataPassiveSkillInfo != null && configDataPassiveSkillInfo.BufIds.Count > 0)
@@ -133,9 +133,9 @@ public class CommonActorCompPassiveSkill : CommonActorCompBase, ICommonActorComp
 		return list;
 	}
 
-	public override void _0024pIC()
+	public override void _0024LnC()
 	{
-		base._0024pIC();
-		_0024Lk._0024pIC();
+		base._0024LnC();
+		_0024Lk._0024LnC();
 	}
 }

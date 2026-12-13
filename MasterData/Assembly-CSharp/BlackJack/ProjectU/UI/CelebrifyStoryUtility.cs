@@ -35,7 +35,7 @@ public static class CelebrifyStoryUtility
 	public static bool IsCelebrifyStoryOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CelebrityStory, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CelebrityStory, out var _))
 		{
 			if (_1)
 			{
@@ -43,8 +43,8 @@ public static class CelebrifyStoryUtility
 			}
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CelebrityStory);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CelebrityStory);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -59,23 +59,23 @@ public static class CelebrifyStoryUtility
 	{
 		if (!IsCelebrifyStoryOpen())
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024mGD() == 0)
+		if (GameStaticVar.gamePlayer._0024KLD() == 0)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
 			return;
 		}
 		int num = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_CelebrityStory))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_CelebrityStory))
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory_Mission, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory_Mission, num);
 	}
 
 	public static Dictionary<int, int> SplitPoint(int _1)
@@ -87,7 +87,7 @@ public static class CelebrifyStoryUtility
 			dictionary.set_Item((int)propId, 0);
 		}
 		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1);
-		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024LGD(_1);
+		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024kLD(_1);
 		int num2 = 5;
 		while (num2-- > 0)
 		{

@@ -32,7 +32,7 @@ public class EquipSeparatorWeaponSoulItemUI : UIControllerBase
 		{
 			if (m_soulItemInfo != null)
 			{
-				SoulItemInfo obj = m_soulItemInfo._0024bCd() as SoulItemInfo;
+				SoulItemInfo obj = m_soulItemInfo._0024dhd() as SoulItemInfo;
 				obj.InstanceId = 0L;
 				SoulStoneDesTask.StartTask(obj, base.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
 			}

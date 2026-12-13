@@ -10,13 +10,13 @@ public sealed class StarShiftDataSection : StarShiftDataSectionBase, IClientData
 	{
 		ClearInitedData();
 		StarShiftDataSectionNtf starShiftDataSectionNtf = _1 as StarShiftDataSectionNtf;
-		_0024jcb((ushort)starShiftDataSectionNtf.Version, (ushort)starShiftDataSectionNtf.Version);
+		_0024Kcb((ushort)starShiftDataSectionNtf.Version, (ushort)starShiftDataSectionNtf.Version);
 		m_initialized = starShiftDataSectionNtf.Initialized;
 		m_canGetReturnMaterials = starShiftDataSectionNtf.CanGetReturnMaterials;
 		foreach (ProActorSignCultivateInfo cultivateInfo in starShiftDataSectionNtf.CultivateInfos)
 		{
-			ActorSignCultivateInfo actorSignCultivateInfo = PBTransformer._0024SEB(cultivateInfo);
-			_0024DRc(actorSignCultivateInfo);
+			ActorSignCultivateInfo actorSignCultivateInfo = PBTransformer._0024gfB(cultivateInfo);
+			_0024YVc(actorSignCultivateInfo);
 		}
 	}
 }

@@ -51,15 +51,15 @@ public class LianYaoBookMissionItemUI : UIControllerBase
 
 	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
 	{
-		ConfigDataMissionInfo missionInfo = _1._0024FBe();
+		ConfigDataMissionInfo missionInfo = _1._0024RHe();
 		if (m_achievementTitleText.text == null)
 		{
 			Debug.LogError("m_achievementTitleText.text is null!");
 			return;
 		}
 		SetMissionInfo(missionInfo);
-		ShowProgress(_1._0024HBe(), _1._0024iBe());
-		if (_1._0024hBe())
+		ShowProgress(_1._0024THe(), _1._0024uHe());
+		if (_1._0024tHe())
 		{
 			m_receiveBtnUIState.SetToUIStateExtra("Normal");
 		}
@@ -72,15 +72,15 @@ public class LianYaoBookMissionItemUI : UIControllerBase
 	public void UpdateView(ConfigDataMissionInfo _1)
 	{
 		SetMissionInfo(_1);
-		int num = _1._0024Pjb(0);
+		int num = _1._0024tjb(0);
 		ShowProgress(num, num);
 		m_receiveBtnUIState.SetToUIStateExtra("Got");
 	}
 
 	public void SetMissionInfo(ConfigDataMissionInfo _1)
 	{
-		m_achievementTitleText.text = ConfigDataUtils._0024kGb(_1.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_achievementTitleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		m_missionId = _1.ID;
 		FillRewardItem(_1.DropReward);
 	}

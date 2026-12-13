@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerClientFuncEntry : IGamePlayerClientFuncEntryBase
 {
-	bool _0024jqd(ClientFuncEntry _1);
+	bool _0024nUd(ClientFuncEntry _1);
 
-	void _0024Jqd(IEnumerable<ClientFuncEntry> _1);
+	void _0024NUd(IEnumerable<ClientFuncEntry> _1);
 }

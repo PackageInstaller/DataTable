@@ -56,7 +56,7 @@ public sealed class SimulationGameBuildingUpgradeUIController : UIControllerBase
 			int level = value.Level;
 			ConfigDataSimulationGameHallTechInfo conf = value.Conf;
 			ConfigDataSimulationGameHallTechInfo nextLevel = ConfigDataSimulationGameHallTechInfo.GetNextLevel(techId, level);
-			bool flag = GameStaticVar.gamePlayer._0024FYD(_1, techId, out var _);
+			bool flag = GameStaticVar.gamePlayer._0024Dee(_1, techId, out var _);
 			bool flag2 = nextLevel != null && _1.CurInComes >= nextLevel.ConsumeInCome;
 			SimulationGameBuildingUpgradeItemUIController simulationGameBuildingUpgradeItemUIController = m_itemPool.Allocate(out var _);
 			if (simulationGameBuildingUpgradeItemUIController == null)

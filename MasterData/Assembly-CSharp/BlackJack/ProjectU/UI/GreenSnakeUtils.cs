@@ -34,10 +34,10 @@ public static class GreenSnakeUtils
 		{
 			return TimeSpan.Zero;
 		}
-		DateTime dateTime = GetSnakeActivityInfo()._0024FCe();
-		DateTime dateTime2 = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GetSnakeActivityInfo()._0024RIe();
+		DateTime dateTime2 = GameStaticVar.gamePlayer._0024NTd();
 		DateTime dateTime3 = dateTime.AddDays(_1.DaysSinceFuncOpen);
-		DateTime dateTime4 = GameStaticVar.gamePlayer._0024fDD(dateTime3);
+		DateTime dateTime4 = GameStaticVar.gamePlayer._0024DID(dateTime3);
 		if (dateTime2 < dateTime4)
 		{
 			return dateTime4 - dateTime2;
@@ -54,11 +54,11 @@ public static class GreenSnakeUtils
 			return result;
 		}
 		int  = 0;
-		if (GameStaticVar.gamePlayer._0024yTD(snakeActivityInfo._0024dCe(), ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GreenSnakeSpeicalNode2), out ))
+		if (GameStaticVar.gamePlayer._0024PzD(snakeActivityInfo._0024pIe(), ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GreenSnakeSpeicalNode2), out ))
 		{
 			result = "Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Scene_Qingshe_ABS/Scene_Qingshe2_Graphic_Prefab.prefab";
 		}
-		else if (GameStaticVar.gamePlayer._0024yTD(snakeActivityInfo._0024dCe(), ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GreenSnakeSpeicalNode1), out ))
+		else if (GameStaticVar.gamePlayer._0024PzD(snakeActivityInfo._0024pIe(), ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GreenSnakeSpeicalNode1), out ))
 		{
 			result = "Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Scene_Qingshe_ABS/Scene_Qingshe1_Graphic_Prefab.prefab";
 		}
@@ -76,7 +76,7 @@ public static class GreenSnakeUtils
 		{
 			return false;
 		}
-		if (!snakeActivityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!snakeActivityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -131,7 +131,7 @@ public static class GreenSnakeUtils
 			return true;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (!snakeActivityInfo._0024JCe(currServerTime) || snakeActivityInfo._0024ICe(currServerTime))
+		if (!snakeActivityInfo._0024VIe(currServerTime) || snakeActivityInfo._0024UIe(currServerTime))
 		{
 			if (_1)
 			{
@@ -145,7 +145,7 @@ public static class GreenSnakeUtils
 	public static void GetConfList(ref ConfigDataUnrealSeaSetting _1, List<ConfigDataUnrealSeaInfo> _1)
 	{
 		ILBOperationalActivityBase snakeActivityInfo = GetSnakeActivityInfo();
-		if (snakeActivityInfo == null || !ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(snakeActivityInfo._0024dCe(), out _1))
+		if (snakeActivityInfo == null || !ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(snakeActivityInfo._0024pIe(), out _1))
 		{
 			return;
 		}
@@ -176,15 +176,15 @@ public static class GreenSnakeUtils
 		{
 			if (item.DaysSinceFuncOpen > 0)
 			{
-				bool flag = GameStaticVar.gamePlayer._0024yTD(GetSnakeActivityInfo()._0024dCe(), item.ID, out _2);
-				if (!GameStaticVar.gamePlayer._0024xTD(item.ID) & flag)
+				bool flag = GameStaticVar.gamePlayer._0024PzD(GetSnakeActivityInfo()._0024pIe(), item.ID, out _2);
+				if (!GameStaticVar.gamePlayer._0024OzD(item.ID) & flag)
 				{
-					Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_GREENSNAKE), 1);
+					Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_GREENSNAKE), 1);
 					return;
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_GREENSNAKE), 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_GREENSNAKE), 0);
 	}
 
 	public static bool IsEffectActivityOpen()
@@ -195,11 +195,11 @@ public static class GreenSnakeUtils
 		{
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_GreenSnake, 1407, out );
-		if (GameStaticVar.gamePlayer._0024yTD(snakeActivityInfo._0024dCe(), 1407, out var _) && snakeActivityInfo._0024dCe() != 0 &&  != snakeActivityInfo._0024dCe())
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GreenSnake, 1407, out );
+		if (GameStaticVar.gamePlayer._0024PzD(snakeActivityInfo._0024pIe(), 1407, out var _) && snakeActivityInfo._0024pIe() != 0 &&  != snakeActivityInfo._0024pIe())
 		{
-			GameStaticVar.gamePlayer._0024qUd(GameFunctionType.GameFunctionType_GreenSnake);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_GreenSnake, 0, snakeActivityInfo._0024dCe());
+			GameStaticVar.gamePlayer._0024aZd(GameFunctionType.GameFunctionType_GreenSnake);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GreenSnake, 0, snakeActivityInfo._0024pIe());
 			return true;
 		}
 		return false;

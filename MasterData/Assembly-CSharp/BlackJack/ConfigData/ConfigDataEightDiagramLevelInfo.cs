@@ -283,7 +283,7 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -298,7 +298,7 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public void SetEntryInfo(ConfigDataEightDiagramEntryInfo _1)
 	{

@@ -223,7 +223,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 	{
 		if (m_soulInstanceID > 0)
 		{
-			m_curListSoulItem = m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(m_soulInstanceID);
+			m_curListSoulItem = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(m_soulInstanceID);
 		}
 	}
 
@@ -338,16 +338,16 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 					bool flag = false;
 					if (itemDiscardNetTask2.m_isDiscard)
 					{
-						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bvD(m_curListSoulItem.InstanceId);
+						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Sae(m_curListSoulItem.InstanceId);
 						if (list != null && list.Count > 0)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 							flag = true;
 						}
 					}
 					if (!flag)
 					{
-						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip2));
+						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
 					}
 				}
 				else
@@ -407,7 +407,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		ConfigDataSoulRedefineInfo configDataSoulRedefineInfo = ConfigDataLoader.Instance.GetConfigDataSoulRedefineInfo(1);
 		if (configDataSoulRedefineInfo != null)
 		{
-			int num = m_playerContext.GamePlayer._0024MOd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			int count = configDataSoulRedefineInfo.MaterialList.get_Item(0).Count;
 			if (count > num)
 			{
@@ -422,14 +422,14 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 
 	private void ShowSoullist(bool _1 = false)
 	{
-		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024NOd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_iTotalSoulCount = enumerable.Count();
 		m_bagItems.Clear();
 		m_itemCtrlList.Clear();
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{
-			m_playerContext.GamePlayer._0024zCD(item.InstanceId);
+			m_playerContext.GamePlayer._0024XHD(item.InstanceId);
 			if (item.ItemConfig != null && item.ItemConfig.Rarity >= Rarity.Rarity_SSR && item.Config != null)
 			{
 				m_nofilterbagItems.Add(item);
@@ -566,8 +566,8 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			m_curBigIcon.SetActiveSafely(_1: true);
 			UpdateLockState();
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_curListSoulItem.m_itemId);
-			m_txtSoulDes.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
-			m_txtSoulName.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+			m_txtSoulDes.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+			m_txtSoulName.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 			m_txtLevel.text = m_curListSoulItem.Level.ToString();
 			UpdateRefineInfo();
 		}
@@ -582,7 +582,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 
 	public void UpdateRefineInfo()
 	{
-		int num = m_playerContext.GamePlayer._0024pCD();
+		int num = m_playerContext.GamePlayer._0024NHD();
 		Image progress = m_Progress;
 		float fillAmount = (m_ProgressAdd.fillAmount = (float)num / 100f);
 		progress.fillAmount = fillAmount;
@@ -599,7 +599,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		ConfigDataSoulRedefineInfo configDataSoulRedefineInfo = ConfigDataLoader.Instance.GetConfigDataSoulRedefineInfo(1);
 		if (configDataSoulRedefineInfo != null)
 		{
-			int num3 = m_playerContext.GamePlayer._0024MOd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+			int num3 = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			int count = configDataSoulRedefineInfo.MaterialList.get_Item(0).Count;
 			if (count > num3)
 			{
@@ -612,14 +612,14 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			UIUtility.SetItemIcon(m_imgMatCost, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			if (m_curListSoulItem.m_redefineLockPropertyId > 0)
 			{
-				m_txtRate.text = $"{(int)Math.Round((float)(m_playerContext.GamePlayer._0024QOd(m_curListSoulItem.InstanceId) * new Fix64(100)))}%";
+				m_txtRate.text = $"{(int)Math.Round((float)(m_playerContext.GamePlayer._0024Utd(m_curListSoulItem.InstanceId) * new Fix64(100)))}%";
 			}
 		}
 	}
 
 	public void UpdateLockState()
 	{
-		if (!m_playerContext.GamePlayer._0024zCD(m_curListSoulItem.InstanceId) && !m_curListSoulItem.IsLocked)
+		if (!m_playerContext.GamePlayer._0024XHD(m_curListSoulItem.InstanceId) && !m_curListSoulItem.IsLocked)
 		{
 			m_stateDiscard.SetToUIStateExtra(m_curListSoulItem.PreDiscard ? "Lock" : "Unlock");
 		}
@@ -660,7 +660,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = source.FirstOrDefault((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Value.UnlockCount > i);
 			if (configDataSoulLevelInfo.UnlockCount > i)
 			{
-				int num = m_playerContext.GamePlayer._0024SOd(m_curListSoulItem, (int)m_curListSoulItem.AdvanceProperties.get_Item(i).Id);
+				int num = m_playerContext.GamePlayer._0024Wtd(m_curListSoulItem, (int)m_curListSoulItem.AdvanceProperties.get_Item(i).Id);
 				if (redefineLockPropertyId > 0)
 				{
 					propertyRefineItemCtrl.ShowProp(m_curListSoulItem.AdvanceProperties.get_Item(i), 0, redefineLockPropertyId != (int)m_curListSoulItem.AdvanceProperties.get_Item(i).Id, num);
@@ -735,7 +735,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		{
 			return true;
 		}
-		int num = m_playerContext.GamePlayer._0024MOd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+		int num = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 		if (configDataSoulRedefineInfo.MaterialList.get_Item(0).Count > num)
 		{
 			return false;
@@ -884,7 +884,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		ConfigDataSoulRedefineInfo configDataSoulRedefineInfo = ConfigDataLoader.Instance.GetConfigDataSoulRedefineInfo(1);
 		if (configDataSoulRedefineInfo != null)
 		{
-			int num = m_playerContext.GamePlayer._0024MOd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			int count = configDataSoulRedefineInfo.MaterialList.get_Item(0).Count;
 			if (count > num)
 			{

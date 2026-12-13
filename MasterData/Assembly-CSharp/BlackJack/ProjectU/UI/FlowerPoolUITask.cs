@@ -109,13 +109,13 @@ public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask
 			m_mainCtrl.SetButtonClickListener("m_explainButton", OnExplainCb);
 		}
 		m_btnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_mainCtrl.m_buttonDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_FlowerPool, null);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
 		m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf += PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
 		m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf -= PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
 		base.ClearAllContextAndRes();
 	}

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildRedPointPushlishDelegateMissionInfo : GuildRedPointInfo
 {
 	[CompilerGenerated]
-	private string _0024ZIA;
+	private string _0024CjA;
 
 	[CompilerGenerated]
-	private int _0024ajA;
+	private int _0024djA;
 
 	public string PushlishUserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZIA;
+			return _0024CjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZIA = value;
+			_0024CjA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class GuildRedPointPushlishDelegateMissionInfo : GuildRedPointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ajA;
+			return _0024djA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ajA = value;
+			_0024djA = value;
 		}
 	}
 }

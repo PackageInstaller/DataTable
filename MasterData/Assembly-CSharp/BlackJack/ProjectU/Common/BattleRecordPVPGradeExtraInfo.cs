@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 public class BattleRecordPVPGradeExtraInfo : BattleRecordExtraInfo
 {
 	[CompilerGenerated]
-	private Dictionary<string, BiPVPGradeInfo> _0024jz;
+	private Dictionary<string, BiPVPGradeInfo> _0024mz;
 
 	public Dictionary<string, BiPVPGradeInfo> PlayerBiGradeInfos
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jz;
+			return _0024mz;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024jz = value;
+			_0024mz = value;
 		}
 	}
 
@@ -27,7 +27,7 @@ public class BattleRecordPVPGradeExtraInfo : BattleRecordExtraInfo
 		PlayerBiGradeInfos = new Dictionary<string, BiPVPGradeInfo>();
 	}
 
-	public BiPVPGradeInfo _0024fEb(string _1)
+	public BiPVPGradeInfo _0024GEb(string _1)
 	{
 		BiPVPGradeInfo value = null;
 		if (!PlayerBiGradeInfos.TryGetValue(_1, out value))
@@ -37,7 +37,7 @@ public class BattleRecordPVPGradeExtraInfo : BattleRecordExtraInfo
 		return value;
 	}
 
-	public BiPVPGradeInfo _0024FEb(string _1)
+	public BiPVPGradeInfo _0024hEb(string _1)
 	{
 		BiPVPGradeInfo value = null;
 		if (!PlayerBiGradeInfos.TryGetValue(_1, out value))
@@ -48,7 +48,7 @@ public class BattleRecordPVPGradeExtraInfo : BattleRecordExtraInfo
 		return value;
 	}
 
-	public override int _0024CCd()
+	public override int _0024Ehd()
 	{
 		return 4;
 	}

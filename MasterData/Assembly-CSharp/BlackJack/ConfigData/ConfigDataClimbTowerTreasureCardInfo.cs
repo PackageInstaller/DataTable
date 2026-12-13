@@ -219,7 +219,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ItemDescriptStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string ItemDescript => ConfigDataUtils._0024kGb(ItemDescriptStrKey);
+	public string ItemDescript => ConfigDataUtils._0024MGb(ItemDescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public string StoryDescriptStrKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string StoryDescript => ConfigDataUtils._0024kGb(StoryDescriptStrKey);
+	public string StoryDescript => ConfigDataUtils._0024MGb(StoryDescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public string ItemDescriptTitleStrKey
@@ -264,7 +264,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string ItemDescriptTitle => ConfigDataUtils._0024kGb(ItemDescriptTitleStrKey);
+	public string ItemDescriptTitle => ConfigDataUtils._0024MGb(ItemDescriptTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ItemDescriptDetailStrKey
@@ -279,7 +279,7 @@ public sealed class ConfigDataClimbTowerTreasureCardInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public string ItemDescriptDetail => ConfigDataUtils._0024kGb(ItemDescriptDetailStrKey);
+	public string ItemDescriptDetail => ConfigDataUtils._0024MGb(ItemDescriptDetailStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerTreasureCardInfo()

@@ -12,7 +12,7 @@ public static class ConfigDataNameForGetPathTypeReflection
 
 	static ConfigDataNameForGetPathTypeReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiJDb25maWdEYXRhTmFtZUZvckdldFBhdGhUeXBlLnByb3RvEhRCbGFja0ph\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\n            YURlZmluZS5wcm90byI+ChxDb25maWdEYXRhTmFtZUZvckdldFBhdGhUeXBl\n            EgoKAklEGAIgASgFEhIKCk5hbWVTdHJLZXkYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiJDb25maWdEYXRhTmFtZUZvckdldFBhdGhUeXBlLnByb3RvEhRCbGFja0ph\r\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\r\n            YURlZmluZS5wcm90byI+ChxDb25maWdEYXRhTmFtZUZvckdldFBhdGhUeXBl\r\n            EgoKAklEGAIgASgFEhIKCk5hbWVTdHJLZXkYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

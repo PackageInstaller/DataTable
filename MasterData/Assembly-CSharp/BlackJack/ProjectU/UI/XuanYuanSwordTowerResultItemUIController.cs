@@ -76,7 +76,7 @@ public class XuanYuanSwordTowerResultItemUIController : UIControllerBase
 	public void UpdateViewByTalent(int _1)
 	{
 		bool flag = false;
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 		if (configDataItemInfo != null)
 		{

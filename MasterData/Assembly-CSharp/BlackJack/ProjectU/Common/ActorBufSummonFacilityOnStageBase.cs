@@ -9,16 +9,16 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 	{
 	}
 
-	protected override Grid2D? _0024piC(BattleActorBase _1)
+	protected override Grid2D? _0024LMC(BattleActorBase _1)
 	{
-		if (_0024QiC())
+		if (_0024nMC())
 		{
 			return null;
 		}
-		return base._0024piC(_1);
+		return base._0024LMC(_1);
 	}
 
-	protected override bool _0024PiC()
+	protected override bool _0024mMC()
 	{
 		if (m_confInfo.FuncParams.Count > 4)
 		{
@@ -27,7 +27,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override bool _0024liC()
+	protected override bool _0024HMC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -36,7 +36,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override int _0024LiC()
+	protected override int _0024iMC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -45,7 +45,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return 0;
 	}
 
-	protected override bool _0024miC()
+	protected override bool _0024IMC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -54,7 +54,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override bool _0024qiC()
+	protected override bool _0024MMC()
 	{
 		if (m_confInfo.FuncParams.Count > 8)
 		{
@@ -63,7 +63,7 @@ public abstract class ActorBufSummonFacilityOnStageBase : ActorBufSummonFacility
 		return false;
 	}
 
-	protected override bool _0024QiC()
+	protected override bool _0024nMC()
 	{
 		if (m_confInfo.FuncParams.Count > 9)
 		{

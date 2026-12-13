@@ -42,7 +42,7 @@ public class NewBossChallengeRankUITask(string _1) : CommonActivityRankUITask(_1
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
 		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_RankingListType, new List<RankingListType> { RankingListType.RankingListType_BossChallengeExTotalScore });
-		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_RankingParam, new List<int> { GameStaticVar.gamePlayer._0024spd() });
+		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_RankingParam, new List<int> { GameStaticVar.gamePlayer._0024wTd() });
 		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
 	}
 

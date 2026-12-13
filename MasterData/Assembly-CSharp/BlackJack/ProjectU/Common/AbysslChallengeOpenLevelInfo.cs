@@ -7,27 +7,27 @@ namespace BlackJack.ProjectU.Common;
 public class AbysslChallengeOpenLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024EX;
+	private int _0024HX;
 
 	public List<int> AffixIds = new List<int>();
 
 	[CompilerGenerated]
-	private DateTime _0024fX;
+	private DateTime _0024iX;
 
 	[CompilerGenerated]
-	private DateTime _0024FX;
+	private DateTime _0024IX;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024EX;
+			return _0024HX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EX = value;
+			_0024HX = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class AbysslChallengeOpenLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fX;
+			return _0024iX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fX = value;
+			_0024iX = value;
 		}
 	}
 
@@ -50,16 +50,16 @@ public class AbysslChallengeOpenLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FX;
+			return _0024IX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FX = value;
+			_0024IX = value;
 		}
 	}
 
-	public AbysslChallengeOpenLevelInfo _0024wdb()
+	public AbysslChallengeOpenLevelInfo _0024Xdb()
 	{
 		AbysslChallengeOpenLevelInfo abysslChallengeOpenLevelInfo = new AbysslChallengeOpenLevelInfo();
 		abysslChallengeOpenLevelInfo.LevelId = LevelId;

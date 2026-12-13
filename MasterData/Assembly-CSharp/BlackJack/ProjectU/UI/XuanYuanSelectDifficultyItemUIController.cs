@@ -40,7 +40,7 @@ public class XuanYuanSelectDifficultyItemUIController : MonoBehaviour
 		m_stateCtrl.SetToUIStateExtra(text, true, false);
 		m_idTxt.text = siblingIndex.ToString();
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(siblingIndex);
-		m_strTxt.text = ((configDataClimbTowerDifficultyInfo != null) ? ConfigDataUtils._0024kGb(configDataClimbTowerDifficultyInfo.DescriptionStrKey) : string.Empty);
+		m_strTxt.text = ((configDataClimbTowerDifficultyInfo != null) ? ConfigDataUtils._0024MGb(configDataClimbTowerDifficultyInfo.DescriptionStrKey) : string.Empty);
 	}
 
 	public void UpdateText(string _1)
@@ -48,7 +48,7 @@ public class XuanYuanSelectDifficultyItemUIController : MonoBehaviour
 		int siblingIndex = transform.GetSiblingIndex();
 		m_idTxt.text = siblingIndex.ToString();
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(siblingIndex);
-		string arg = ((configDataClimbTowerDifficultyInfo != null) ? ConfigDataUtils._0024kGb(configDataClimbTowerDifficultyInfo.DescriptionStrKey) : string.Empty);
+		string arg = ((configDataClimbTowerDifficultyInfo != null) ? ConfigDataUtils._0024MGb(configDataClimbTowerDifficultyInfo.DescriptionStrKey) : string.Empty);
 		m_strTxt.text = string.Format(_1, arg);
 	}
 }

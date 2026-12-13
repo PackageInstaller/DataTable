@@ -6,22 +6,22 @@ public class DecoratorLoopUntil : DecoratorCount
 {
 	private class DecoratorLoopUntilTask : DecoratorCountTask
 	{
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
-		protected override EBTStatus _0024fUc(EBTStatus _1)
+		protected override EBTStatus _0024bzc(EBTStatus _1)
 		{
 			if (m_n > 0)
 			{
@@ -53,9 +53,9 @@ public class DecoratorLoopUntil : DecoratorCount
 		m_until = true;
 	}
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -73,7 +73,7 @@ public class DecoratorLoopUntil : DecoratorCount
 		}
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new DecoratorLoopUntilTask();
 	}

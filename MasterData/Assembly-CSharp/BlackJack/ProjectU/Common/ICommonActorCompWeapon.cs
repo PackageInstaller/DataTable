@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompWeapon : ICommonActorComp, ICommonActorWeapon
 {
-	void _0024AjC(int _1);
+	void _0024xnC(int _1);
 
-	void _0024bjC();
+	void _0024XnC();
 
-	void _0024BjC();
+	void _0024ynC();
 
-	void _0024cjC();
+	void _0024YnC();
 
-	SoulItemInfo _0024CjC(long _1);
+	SoulItemInfo _0024znC(long _1);
 
-	int _0024djC();
+	int _0024ZnC();
 
-	bool _0024DjC(SoulItemInfo _1, int _1, out int _1);
+	bool _0024aNC(SoulItemInfo _1, int _1, out int _1);
 
-	bool _0024ejC(SoulItemInfo _1, int _1, out int _1);
+	bool _0024ANC(SoulItemInfo _1, int _1, out int _1);
 
-	void _0024EjC(SoulItemInfo _1, int _1);
+	void _0024bNC(SoulItemInfo _1, int _1);
 
-	void _0024fjC(long _1);
+	void _0024BNC(long _1);
 
-	void _0024FjC(Action _1);
+	void _0024cNC(Action _1);
 }

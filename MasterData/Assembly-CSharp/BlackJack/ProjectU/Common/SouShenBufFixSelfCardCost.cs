@@ -10,15 +10,15 @@ public class SouShenBufFixSelfCardCost : SouShenBufBase
 	{
 	}
 
-	protected override void _0024tQC(BattleEvent _1)
+	protected override void _0024VvC(BattleEvent _1)
 	{
 		if (m_owner is BattleSouShenCard battleSouShenCard)
 		{
-			battleSouShenCard._0024WLA(NumericalId.NumericalId_CardCost, NumericalALG.NumericalALG_Add, new Fix64(_0024sJA()));
+			battleSouShenCard._0024bmA(NumericalId.NumericalId_CardCost, NumericalALG.NumericalALG_Add, new Fix64(_0024WJA()));
 		}
 	}
 
-	private int _0024sJA()
+	private int _0024WJA()
 	{
 		return m_conf.P1;
 	}

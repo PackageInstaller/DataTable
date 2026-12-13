@@ -87,11 +87,11 @@ public static class PlayerInfoHeadSuitUIUtility
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(_1) != null)
 			{
-				return _1.GamePlayer._0024eED().Contains(_1);
+				return _1.GamePlayer._0024CJD().Contains(_1);
 			}
 			return false;
 		}
-		return _1.GamePlayer._0024ahD(_1) != null;
+		return _1.GamePlayer._0024qmD(_1) != null;
 	}
 
 	public static bool IsHeadFrameAvailable(int _1, ProjectUPlayerContext _1)
@@ -107,7 +107,7 @@ public static class PlayerInfoHeadSuitUIUtility
 		{
 			return false;
 		}
-		if (_1.GamePlayer._0024DED().Contains(_1))
+		if (_1.GamePlayer._0024cJD().Contains(_1))
 		{
 			return true;
 		}
@@ -128,9 +128,9 @@ public static class PlayerInfoHeadSuitUIUtility
 		{
 			return false;
 		}
-		if (_1.GamePlayer._0024OSD().EquipTitleId != _1)
+		if (_1.GamePlayer._0024gyD().EquipTitleId != _1)
 		{
-			return _1.GamePlayer._0024ICD(_1, out _1);
+			return _1.GamePlayer._0024hHD(_1, out _1);
 		}
 		return true;
 	}

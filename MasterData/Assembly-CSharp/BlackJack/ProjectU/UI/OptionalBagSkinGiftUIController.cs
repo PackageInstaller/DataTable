@@ -357,11 +357,11 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 						}
 						bool flag2 = false;
 						bool flag3 = false;
-						IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(configDataCharacterSkinInfo.OwnCharShowInfo.OwnerCharId);
-						flag2 = GameStaticVar.gamePlayer._0024MhD(configDataCharacterSkinInfo.ID);
+						IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(configDataCharacterSkinInfo.OwnCharShowInfo.OwnerCharId);
+						flag2 = GameStaticVar.gamePlayer._0024CMD(configDataCharacterSkinInfo.ID);
 						if (staticActor != null)
 						{
-							flag3 = staticActor._0024ReC() == configDataCharacterSkinInfo.ID;
+							flag3 = staticActor._0024NIC() == configDataCharacterSkinInfo.ID;
 						}
 						characterSkinItemUIController.ShowGiftItem(configDataCharacterSkinInfo, flag2, flag3);
 						characterSkinItemUIController.SetSelect2(flag);

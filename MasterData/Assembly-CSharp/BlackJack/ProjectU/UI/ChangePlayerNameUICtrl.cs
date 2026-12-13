@@ -30,7 +30,7 @@ public sealed class ChangePlayerNameUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayerNameMaxLength);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerNameMaxLength);
 		m_inputName.characterLimit = UIUtility.GetInputFieldCharacterLimit(num);
 	}
 }

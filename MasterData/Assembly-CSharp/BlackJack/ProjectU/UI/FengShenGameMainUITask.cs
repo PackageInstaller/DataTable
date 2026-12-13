@@ -215,7 +215,7 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 			return;
 		}
 		int _2 = 0;
-		if (!gamePlayer._0024TND(out _2))
+		if (!gamePlayer._0024JtD(out _2))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 			return;
@@ -281,7 +281,7 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 				break;
 			}
 			int _2 = 0;
-			if (!gamePlayer._0024wND(out _2))
+			if (!gamePlayer._0024mtD(out _2))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 				break;

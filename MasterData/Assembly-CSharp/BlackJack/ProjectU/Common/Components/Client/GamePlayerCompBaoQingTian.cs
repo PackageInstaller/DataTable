@@ -18,9 +18,9 @@ public class GamePlayerCompBaoQingTian : GamePlayerCompBaoQingTianBase, IGamePla
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}

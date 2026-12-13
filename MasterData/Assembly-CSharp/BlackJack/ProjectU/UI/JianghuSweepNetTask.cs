@@ -23,7 +23,7 @@ public class JianghuSweepNetTask : NetWorkTaskBase
 		{
 			bool flag = false;
 			List<ItemInfo> list = new List<ItemInfo>();
-			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateSweepRewardDropId), list);
+			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateSweepRewardDropId), list);
 			foreach (ItemInfo itemInfo in list)
 			{
 				if (RewardList.Find((BagItem bagItem) => bagItem.m_itemId == itemInfo.ItemId) != null)

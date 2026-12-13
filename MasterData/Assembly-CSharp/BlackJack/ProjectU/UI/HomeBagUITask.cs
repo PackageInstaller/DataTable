@@ -99,11 +99,11 @@ public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name
 		{
 			m_displayType = ItemType.ItemType_HomeIngredient;
 		}
-		IEnumerable<BagItem> collection = m_playerContext.GamePlayer._0024NOd<BagItem>(m_displayType);
+		IEnumerable<BagItem> collection = m_playerContext.GamePlayer._0024Rtd<BagItem>(m_displayType);
 		m_bagCache.AddRange(collection);
 		if (m_displayType == ItemType.ItemType_HomeGift)
 		{
-			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_HomeFood);
+			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeFood);
 			if (enumerable != null)
 			{
 				m_bagCache.AddRange(enumerable);

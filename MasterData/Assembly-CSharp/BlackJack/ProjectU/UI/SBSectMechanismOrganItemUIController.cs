@@ -80,15 +80,15 @@ public class SBSectMechanismOrganItemUIController : UIControllerBase
 		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_1);
 		bool flag = SBSectMechanismUIUtil.IsOrganUnlock(_1);
 		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(_1);
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024Tlb(_1, (organLevel == 0) ? 1 : organLevel);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024xlb(_1, (organLevel == 0) ? 1 : organLevel);
 		if (configDataSelfBuildSectOrganLevelInfo == null)
 		{
 			return;
 		}
 		m_image.sprite = AssetUtility.GetSprite(configDataSelfBuildSectOrganLevelInfo.Icon);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
 		m_levelText.text = organLevel.ToString();
-		m_countText.text = GameStaticVar.gamePlayer._0024kXD(_1).ToString();
+		m_countText.text = GameStaticVar.gamePlayer._0024ide(_1).ToString();
 		SBSectMechanismUIUtil.SetOrganTypeState(m_typeStateCtrl, configDataSelfBuildSectOrganInfo.Type);
 		m_mainStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Lock");
 		m_selectObj.SetActiveSafely(_1 == _1);
@@ -104,7 +104,7 @@ public class SBSectMechanismOrganItemUIController : UIControllerBase
 				component.mDynamicParams.Clear();
 			}
 			component.mDynamicParams.Add(_1.ToString());
-			component._0024cpb();
+			component._0024Fpb();
 		}
 	}
 

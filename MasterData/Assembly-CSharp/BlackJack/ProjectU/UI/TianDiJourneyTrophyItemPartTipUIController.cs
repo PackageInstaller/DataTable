@@ -60,6 +60,6 @@ public class TianDiJourneyTrophyItemPartTipUIController : UIControllerBase
 				m_icon.SetNativeSize();
 			}
 		}
-		m_desc.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey) : string.Empty);
+		m_desc.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey) : string.Empty);
 	}
 }

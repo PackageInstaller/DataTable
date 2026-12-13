@@ -64,7 +64,7 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string RecoveDescStrKey
@@ -79,7 +79,7 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string RecoveDesc => ConfigDataUtils._0024kGb(RecoveDescStrKey);
+	public string RecoveDesc => ConfigDataUtils._0024MGb(RecoveDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -94,7 +94,7 @@ public sealed class ConfigDataFaBaoChallengeFabaoLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoChallengeFabaoLevelInfo()

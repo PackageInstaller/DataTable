@@ -16,7 +16,7 @@ public class BattleResultPeakArenaWatchQuit : BattleResultBase
 		m_isStartResult = true;
 		GameStaticVar.playerContext.m_replay = null;
 		GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
-		GameStaticVar.playerContext.GamePlayer._0024Npd();
+		GameStaticVar.playerContext.GamePlayer._0024RTd();
 		CommonUtility.SetReconnectBattleId(0);
 		HandleResult();
 	}
@@ -35,6 +35,6 @@ public class BattleResultPeakArenaWatchQuit : BattleResultBase
 			return ArenaKnockoutsGroupType.GroupNone;
 		}
 		string userId = _1.m_playerFormationList.get_Item(0).m_playerInfo.UserId;
-		return GameStaticVar.gamePlayer._0024Eud(userId, _1: true);
+		return GameStaticVar.gamePlayer._0024OYd(userId, _1: true);
 	}
 }

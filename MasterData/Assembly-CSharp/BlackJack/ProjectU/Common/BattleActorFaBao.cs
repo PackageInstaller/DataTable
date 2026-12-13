@@ -17,67 +17,67 @@ public class BattleActorFaBao : BattleActorChar
 		_0024ig = _1;
 	}
 
-	protected override ICommonActorCompSkill _0024raC()
+	protected override ICommonActorCompSkill _0024MEC()
 	{
 		return new CommonActorCompSkill(this, m_confInfo.InitNormalSkillId, m_fabaoDc);
 	}
 
-	protected override IBattleActorCompBasicCtx _0024SaC()
+	protected override IBattleActorCompBasicCtx _0024oEC()
 	{
 		return new BattleActorCompBasicCtx4FaBao(this, m_sourceType, BattleActorType.FaBao, m_actorId);
 	}
 
-	protected override IBattleActorCompPropertiesCalc _0024taC()
+	protected override IBattleActorCompPropertiesCalc _0024OEC()
 	{
 		return m_compPropertiesCalc;
 	}
 
-	protected override IBattleActorCompSkill _0024WaC()
+	protected override IBattleActorCompSkill _0024sEC()
 	{
 		return new BattleActorCompSkill4FaBao(this);
 	}
 
-	protected override IBattleActorCompAction _0024meC()
+	protected override IBattleActorCompAction _0024HIC()
 	{
 		return new BattleActorCompAction4FaBao(this);
 	}
 
-	protected override ICommonActorCompWeapon _0024ZaC()
+	protected override ICommonActorCompWeapon _0024vEC()
 	{
 		return new CommonActorCompWeaponFake(this);
 	}
 
-	protected override ICommonActorCompEquip _0024aAC()
+	protected override ICommonActorCompEquip _0024VEC()
 	{
 		return new CommonActorCompEquipFake(this);
 	}
 
-	protected override ICommonActorCompBasic _0024AAC(bool _1 = false)
+	protected override ICommonActorCompBasic _0024wEC(bool _1 = false)
 	{
 		return new CommonActorCompBasicFabao(this, _0024ig.CharacterID);
 	}
 
-	protected override ICommonActorCompBattlePower _0024BAC()
+	protected override ICommonActorCompBattlePower _0024xEC()
 	{
 		return new CommonActorCompBattlePower(this, m_fabaoDc);
 	}
 
-	protected override ICommonActorCompShield _0024eAC()
+	protected override ICommonActorCompShield _0024ZEC()
 	{
 		return new CommonActorCompShieldFake(this);
 	}
 
-	protected override ICommonActorCompFaBao _0024EAC()
+	protected override ICommonActorCompFaBao _0024afC()
 	{
 		return new CommonActorCompFaBao(this, m_fabaoDc);
 	}
 
-	public override bool _0024KfC()
+	public override bool _0024hJC()
 	{
 		return _0024UI();
 	}
 
-	public override bool _0024hFC(FightCmdType _1, out int _1)
+	public override bool _0024DkC(FightCmdType _1, out int _1)
 	{
 		switch (_1)
 		{
@@ -94,41 +94,41 @@ public class BattleActorFaBao : BattleActorChar
 		}
 	}
 
-	public override bool _0024HFC()
+	public override bool _0024ekC()
 	{
 		return false;
 	}
 
-	public override bool _0024OaC()
+	public override bool _0024kEC()
 	{
 		return false;
 	}
 
-	public override bool _0024keC(BattleActorSourceType _1, IBattleActorCharacterDataContainer _1, IBattleActorEnv _1, Dictionary<PropertiesId, Fix64> _1 = null)
+	public override bool _0024FIC(BattleActorSourceType _1, IBattleActorCharacterDataContainer _1, IBattleActorEnv _1, Dictionary<PropertiesId, Fix64> _1 = null)
 	{
-		DebugUtility._0024Pdb("Use BattleActorFaBao.InitFaBao");
+		DebugUtility._0024rdb("Use BattleActorFaBao.InitFaBao");
 		return false;
 	}
 
 	public bool _0024Gj(BattleActorSourceType _1, IBattleActorFaBaoDataContainer _1, IBattleActorEnv _1, Dictionary<PropertiesId, Fix64> _1 = null)
 	{
 		m_fabaoDc = _1;
-		m_actorId = _1._0024lNC();
-		int num = m_fabaoDc._0024INC();
+		m_actorId = _1._0024isC();
+		int num = m_fabaoDc._0024FsC();
 		int num2 = 0;
 		int num3 = 10000;
-		string text = m_fabaoDc._0024LNC();
-		if (!_0024ZH(m_actorId, num, num2, num3, 0, text, _1, _1, _1))
+		string text = m_fabaoDc._0024IsC();
+		if (!_0024ai(m_actorId, num, num2, num3, 0, text, _1, _1, _1))
 		{
 			return false;
 		}
-		m_compBattlePowerCommon._0024KFE();
+		m_compBattlePowerCommon._0024bnE();
 		return true;
 	}
 
 	public FaBaoInstanceInfo _0024hj()
 	{
-		return m_fabaoDc._0024KNC();
+		return m_fabaoDc._0024HsC();
 	}
 
 	public int _0024Hj()
@@ -138,25 +138,25 @@ public class BattleActorFaBao : BattleActorChar
 
 	public int _0024ij()
 	{
-		return m_compFaBaoCommon._0024yjC();
+		return m_compFaBaoCommon._0024UNC();
 	}
 
 	public Fix64 _0024Ij()
 	{
-		return _0024ubC(PropertiesId.PropertiesId_FaBaoEnergyInit_F);
+		return _0024qFC(PropertiesId.PropertiesId_FaBaoEnergyInit_F);
 	}
 
 	public Fix64 _0024jj()
 	{
-		return _0024ubC(PropertiesId.PropertiesId_FaBaoEnergyRestore_F);
+		return _0024qFC(PropertiesId.PropertiesId_FaBaoEnergyRestore_F);
 	}
 
 	public IEnumerable<int> _0024Jj()
 	{
 		List<int> list = null;
-		foreach (FaBaoSoulSlotInfo value in m_fabaoDc._0024KNC().SoulSlotInfos.Values)
+		foreach (FaBaoSoulSlotInfo value in m_fabaoDc._0024HsC().SoulSlotInfos.Values)
 		{
-			if (value.Unlock && m_compFaBaoCommon._0024aJC(value.SlotId, out var ))
+			if (value.Unlock && m_compFaBaoCommon._0024WNC(value.SlotId, out var ))
 			{
 				if (list == null)
 				{

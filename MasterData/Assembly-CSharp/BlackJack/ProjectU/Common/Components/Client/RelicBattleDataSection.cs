@@ -10,10 +10,10 @@ public sealed class RelicBattleDataSection : RelicBattleDataSectionBase, IClient
 	{
 		ClearInitedData();
 		RelicBattleDataSectionNtf relicBattleDataSectionNtf = _1 as RelicBattleDataSectionNtf;
-		_0024jcb((ushort)relicBattleDataSectionNtf.Version, (ushort)relicBattleDataSectionNtf.Version);
+		_0024Kcb((ushort)relicBattleDataSectionNtf.Version, (ushort)relicBattleDataSectionNtf.Version);
 		foreach (ProRelicBattleEntryInfo entryInfo in relicBattleDataSectionNtf.EntryInfos)
 		{
-			RelicBattleEntryInfo relicBattleEntryInfo = PBTransformer._0024odB(entryInfo);
+			RelicBattleEntryInfo relicBattleEntryInfo = PBTransformer._0024BDB(entryInfo);
 			if (relicBattleEntryInfo != null)
 			{
 				m_entryInfos.set_Item(relicBattleEntryInfo.Id, relicBattleEntryInfo);

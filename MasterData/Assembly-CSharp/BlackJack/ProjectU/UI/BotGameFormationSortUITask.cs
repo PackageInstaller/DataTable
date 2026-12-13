@@ -169,7 +169,7 @@ public class BotGameFormationSortUITask(string _1) : UITask(typeof(BotGameFormat
 				}
 			}
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.BotGame_SorFormation, m_charIndexDic);
+		Singleton<EventManager>.Instance._0024VNb(EventID.BotGame_SorFormation, m_charIndexDic);
 		OnBackButtonClick(null);
 	}
 

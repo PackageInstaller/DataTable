@@ -83,11 +83,11 @@ public class DunHuangChapterStageBtnUI : UIControllerBase
 	public void RefreshUI(int _1)
 	{
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataUnrealSeaInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataUnrealSeaInfo.NameStrKey);
 		ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
 		int _2 = 0;
-		bool flag = activityInfo != null && GameStaticVar.gamePlayer._0024yTD(activityInfo._0024dCe(), _1, out _2);
-		bool flag2 = GameStaticVar.gamePlayer._0024xTD(_1);
+		bool flag = activityInfo != null && GameStaticVar.gamePlayer._0024PzD(activityInfo._0024pIe(), _1, out _2);
+		bool flag2 = GameStaticVar.gamePlayer._0024OzD(_1);
 		m_uiSpineActor.Init();
 		m_uiSpineActor.Play(flag ? m_animStateUnselected : m_animStateLocked, 0f, true);
 		m_uiState.SetToUIStateExtra(flag ? "Normal" : "Lock", true);

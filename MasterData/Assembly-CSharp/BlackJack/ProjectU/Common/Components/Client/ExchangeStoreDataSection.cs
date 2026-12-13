@@ -10,11 +10,11 @@ public sealed class ExchangeStoreDataSection : ExchangeStoreDataSectionBase, ICl
 	{
 		ClearInitedData();
 		ExchangeStoreDataSectionNtf exchangeStoreDataSectionNtf = _1 as ExchangeStoreDataSectionNtf;
-		_0024jcb((ushort)exchangeStoreDataSectionNtf.Version, (ushort)exchangeStoreDataSectionNtf.Version);
+		_0024Kcb((ushort)exchangeStoreDataSectionNtf.Version, (ushort)exchangeStoreDataSectionNtf.Version);
 		foreach (ProExchangeStoreInfo exchangeStore2 in exchangeStoreDataSectionNtf.ExchangeStores)
 		{
-			ExchangeStore exchangeStore = PBTransformer._0024Izb(exchangeStore2);
-			_0024fQc(exchangeStore);
+			ExchangeStore exchangeStore = PBTransformer._0024ozb(exchangeStore2);
+			_0024avc(exchangeStore);
 		}
 	}
 }

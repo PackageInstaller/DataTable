@@ -10,29 +10,29 @@ public class ActorBufActiveCondIsAttackSrcActorInDir : ActorBufActiveCondWithAct
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
-		ActorSkillBase actionInitiatorActiveSkill = _1._0024El()._0024SYC().ActionInitiatorActiveSkill;
+		ActorSkillBase actionInitiatorActiveSkill = _1._0024El()._0024Udd().ActionInitiatorActiveSkill;
 		if (actionInitiatorActiveSkill == null)
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = actionInitiatorActiveSkill._0024boC();
+		BattleActorBase battleActorBase = actionInitiatorActiveSkill._0024ysC();
 		if (battleActorBase == null)
 		{
 			return false;
 		}
-		BattleGrid battleGrid = _1._0024al()._0024WbC();
-		BattleGrid battleGrid2 = battleActorBase._0024WbC();
+		BattleGrid battleGrid = _1._0024al()._0024SFC();
+		BattleGrid battleGrid2 = battleActorBase._0024SFC();
 		if (battleGrid == null || battleGrid2 == null)
 		{
 			return false;
 		}
-		return _0024zj(battleGrid._0024dH(), battleGrid2._0024dH());
+		return _0024zj(battleGrid._0024DH(), battleGrid2._0024DH());
 	}
 
 	private bool _0024zj(Grid2D _1, Grid2D _1)

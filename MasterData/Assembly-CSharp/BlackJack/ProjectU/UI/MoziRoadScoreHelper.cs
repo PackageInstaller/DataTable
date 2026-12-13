@@ -160,7 +160,7 @@ public class MoziRoadScoreHelper
 		case MoziRoadScoreType.Turn:
 			if (Singleton<BattleManager>.HasInstance)
 			{
-				m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024gUC() + 1;
+				m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024izC() + 1;
 			}
 			break;
 		case MoziRoadScoreType.SurvivalCount:
@@ -169,7 +169,7 @@ public class MoziRoadScoreHelper
 				BattleTeamBase hostTeam = TeamUtility.GetHostTeam();
 				if (hostTeam != null)
 				{
-					m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024lqC(hostTeam._0024rHA());
+					m_params[0] = Singleton<BattleManager>.Instance.mainBattle._0024NUC(hostTeam._0024oHA());
 				}
 			}
 			break;

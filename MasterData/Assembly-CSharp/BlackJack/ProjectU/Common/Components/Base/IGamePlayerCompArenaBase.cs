@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompArenaBase : IGamePlayerComp, IGamePlayerArenaBase
 {
-	void _0024nBD();
+	void _0024LGD();
 
-	void _0024QBD(int _1, GameFunctionType _1);
+	void _0024pGD(int _1, GameFunctionType _1);
 
-	void _0024rBD(int _1, GameFunctionType _1);
+	void _0024PGD(int _1, GameFunctionType _1);
 
-	bool _0024qBD();
+	bool _0024OGD();
 
-	void _0024uBD(ushort _1);
+	void _0024SGD(ushort _1);
 
-	void _0024yBD(int _1);
+	void _0024WGD(int _1);
 
-	bool _0024zBD(int _1, int _1, out int _1);
+	bool _0024XGD(int _1, int _1, out int _1);
 
-	void _0024ZBD(int _1);
+	void _0024yGD(int _1);
 
-	int _0024acD();
+	int _0024YGD();
 
-	int _0024AcD();
+	int _0024zGD();
 
-	bool _0024kBD();
+	bool _0024IGD();
 
-	DateTime _0024fBD(int _1, bool _1, int _1);
+	DateTime _0024DGD(int _1, bool _1, int _1);
 }

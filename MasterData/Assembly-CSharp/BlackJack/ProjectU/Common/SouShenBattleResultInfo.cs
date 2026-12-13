@@ -12,46 +12,46 @@ public class SouShenBattleResultInfo
 	public const int BattleGuildHall_MonsterRefiner_GMTEST = 3;
 
 	[CompilerGenerated]
-	private int _0024vrA;
+	private int _0024FsA;
 
 	[CompilerGenerated]
-	private bool _0024VrA;
+	private bool _0024gsA;
 
 	[CompilerGenerated]
-	private int _0024wrA;
+	private int _0024GsA;
 
 	[CompilerGenerated]
-	private int _0024WrA;
+	private int _0024hsA;
 
 	[CompilerGenerated]
-	private bool _0024xrA;
+	private bool _0024HsA;
 
 	[CompilerGenerated]
-	private int _0024XrA;
+	private int _0024isA;
 
 	[CompilerGenerated]
-	private List<int> _0024yrA;
+	private List<int> _0024IsA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024YrA;
+	private List<BagItem> _0024jsA;
 
 	[CompilerGenerated]
-	private List<int> _0024zrA;
+	private List<int> _0024JsA;
 
 	[CompilerGenerated]
-	private List<int> _0024ZrA;
+	private List<int> _0024ksA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024vrA;
+			return _0024FsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vrA = value;
+			_0024FsA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VrA;
+			return _0024gsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VrA = value;
+			_0024gsA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wrA;
+			return _0024GsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wrA = value;
+			_0024GsA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WrA;
+			return _0024hsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WrA = value;
+			_0024hsA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xrA;
+			return _0024HsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xrA = value;
+			_0024HsA = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XrA;
+			return _0024isA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XrA = value;
+			_0024isA = value;
 		}
 	}
 
@@ -130,12 +130,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yrA;
+			return _0024IsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yrA = value;
+			_0024IsA = value;
 		}
 	}
 
@@ -144,12 +144,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YrA;
+			return _0024jsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YrA = value;
+			_0024jsA = value;
 		}
 	}
 
@@ -158,12 +158,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zrA;
+			return _0024JsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zrA = value;
+			_0024JsA = value;
 		}
 	}
 
@@ -172,12 +172,12 @@ public class SouShenBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZrA;
+			return _0024ksA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZrA = value;
+			_0024ksA = value;
 		}
 	}
 

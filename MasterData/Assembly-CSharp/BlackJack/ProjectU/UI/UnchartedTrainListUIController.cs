@@ -307,17 +307,17 @@ public class UnchartedTrainListUIController : UIControllerBase
 				{
 					return false;
 				}
-				return GameStaticVar.gamePlayer._0024ETd().HasValue;
+				return GameStaticVar.gamePlayer._0024Oyd().HasValue;
 			}
 			return UnchartedUIUtility.NeedShowUnchartedItemByActivity(GetActivityId(_1.ActivityButtonId));
 		case SecretsTopType.SecretsTopType_Past:
 			if (_1.GameFuncType != GameFunctionType.GameFunctionType_None)
 			{
-				return GameStaticVar.gamePlayer._0024LpD(_1.GameFuncType);
+				return GameStaticVar.gamePlayer._0024BUD(_1.GameFuncType);
 			}
 			return UnchartedUIUtility.NeedShowUnchartedItemByActivity(GetActivityId(_1.ActivityButtonId));
 		case SecretsTopType.SecretsTopType_Special:
-			return GameStaticVar.gamePlayer._0024LpD(_1.GameFuncType);
+			return GameStaticVar.gamePlayer._0024BUD(_1.GameFuncType);
 		default:
 			return CheckSecretsEntryActive(_1);
 		}
@@ -419,7 +419,7 @@ public class UnchartedTrainListUIController : UIControllerBase
 			{
 				return false;
 			}
-			return GameStaticVar.gamePlayer._0024ETd().HasValue;
+			return GameStaticVar.gamePlayer._0024Oyd().HasValue;
 		}
 		return false;
 	}

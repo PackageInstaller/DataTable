@@ -136,9 +136,9 @@ public class FaoBaoUITask(string _1) : UITask(typeof(FaoBaoUITask).Name)
 			FaBaoJuHuaLingJiTipUIController lingJiTipCtrl2 = m_lingJiTipCtrl;
 			lingJiTipCtrl2.EventOnOpenGetWay = (Action<List<ItemInfo>>)Delegate.Combine(lingJiTipCtrl2.EventOnOpenGetWay, new Action<List<ItemInfo>>(OnEventFaBaoLingJiGetWay));
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.FaBao_SlotUnLock, OnSoulSlotOpen);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.FaBao_SlotLinBaoChg, SlotLinBaoChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.FaBao_SlotUnLock, OnSoulSlotOpen);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.FaBao_SlotLinBaoChg, SlotLinBaoChg);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -149,9 +149,9 @@ public class FaoBaoUITask(string _1) : UITask(typeof(FaoBaoUITask).Name)
 			m_mainCtrl.EventOnFaBaoJuHua -= OnEventFaBaoJuHua;
 			m_mainCtrl.EventOnFaBaoLingJiClick -= OnEventOpenLingJiTip;
 		}
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.FaBao_SlotUnLock, OnSoulSlotOpen);
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.FaBao_SlotLinBaoChg, SlotLinBaoChg);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.FaBao_SlotUnLock, OnSoulSlotOpen);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.FaBao_SlotLinBaoChg, SlotLinBaoChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -234,15 +234,15 @@ public class FaoBaoUITask(string _1) : UITask(typeof(FaoBaoUITask).Name)
 
 	protected void OnSelectCb(UIControllerBase _1)
 	{
-		int times = m_playerContext.GamePlayer._0024knD();
+		int times = m_playerContext.GamePlayer._0024aSD();
 		if (times > 0)
 		{
 			int configDataFaBaoLinbaoPerExtractNum = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoPerExtractNum();
 			int num = times * configDataFaBaoLinbaoPerExtractNum;
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoLingBaoExtractConfirm), num, times), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLingBaoExtractConfirm), num, times), () =>
 			{
 				FaBaoUtility.m_originFaBao.Clear();
-				foreach (FaBaoLinbaoHandBookInfo item in GameStaticVar.gamePlayer._0024LnD())
+				foreach (FaBaoLinbaoHandBookInfo item in GameStaticVar.gamePlayer._0024BSD())
 				{
 					FaBaoUtility.m_originFaBao.Add(item.LinbaoId);
 				}
@@ -253,12 +253,12 @@ public class FaoBaoUITask(string _1) : UITask(typeof(FaoBaoUITask).Name)
 		{
 			KeyValuePair<int, ConfigDataCliqueChallengeLinBaoMatCollectInfo> keyValuePair = ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeLinBaoMatCollectInfo().First();
 			int _2 = 0;
-			bool flag = GameStaticVar.gamePlayer._0024kkD(keyValuePair.Value.Conditions, out _2);
+			bool flag = GameStaticVar.gamePlayer._0024aPD(keyValuePair.Value.Conditions, out _2);
 			if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FaBaoLinbaoFragmentExchange, _1: false) & flag)
 			{
 				FaBaoExchangeUITask.StartUITask(m_currIntent);
 			}
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoLingBaoExtractMaterialNotEnough));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLingBaoExtractMaterialNotEnough));
 		}
 	}
 
@@ -284,20 +284,20 @@ public class FaoBaoUITask(string _1) : UITask(typeof(FaoBaoUITask).Name)
 	private void OnEventFaBaoJuHua(FaBaoActor _1)
 	{
 		int _2 = 0;
-		if (_1 != null && !_1._0024Xrb())
+		if (_1 != null && !_1._0024ARb())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoJuHuaNeedMaterial));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoJuHuaNeedMaterial));
 		}
-		else if (_1 != null && _1._0024hKd(out _2))
+		else if (_1 != null && _1._0024kpd(out _2))
 		{
-			int prevLevel = _1._0024VjC();
-			new FaBaoLevelUpNetTask(_1._0024vjC()).Send((FaBaoLevelUpNetTask faBaoLevelUpNetTask) =>
+			int prevLevel = _1._0024sNC();
+			new FaBaoLevelUpNetTask(_1._0024RNC()).Send((FaBaoLevelUpNetTask faBaoLevelUpNetTask) =>
 			{
 				if (faBaoLevelUpNetTask.Result == 0)
 				{
 					PlayFaBaoJuHuaAnim(() =>
 					{
-						OpenShowFabaoLevelUp(_1._0024vjC(), prevLevel, _1._0024VjC());
+						OpenShowFabaoLevelUp(_1._0024RNC(), prevLevel, _1._0024sNC());
 						UpdateView();
 					});
 				}
@@ -331,13 +331,13 @@ public class FaoBaoUITask(string _1) : UITask(typeof(FaoBaoUITask).Name)
 
 	private void OnEventFaBaoLingJiEquip(FaBaoActor _1, ConfigDataFaBaoForgeSlotInfo _1)
 	{
-		if (_1 == null || _1 == null || _1._0024WjC(_1.ID))
+		if (_1 == null || _1 == null || _1._0024tNC(_1.ID))
 		{
 			return;
 		}
 		if (FaBaoUtility.IsMaterialsEnough(_1.ActiveNeedItems))
 		{
-			new FaBaoForgeActiveNetTask(_1._0024vjC(), _1.ID).Send((FaBaoForgeActiveNetTask faBaoForgeActiveNetTask) =>
+			new FaBaoForgeActiveNetTask(_1._0024RNC(), _1.ID).Send((FaBaoForgeActiveNetTask faBaoForgeActiveNetTask) =>
 			{
 				if (faBaoForgeActiveNetTask.Result == 0)
 				{
@@ -345,7 +345,7 @@ public class FaoBaoUITask(string _1) : UITask(typeof(FaoBaoUITask).Name)
 					UpdateView();
 					if (m_mainCtrl != null && m_mainCtrl.m_juHuaCtrl != null)
 					{
-						m_mainCtrl.m_juHuaCtrl.PlayLingJiActiveAnim(_1._0024vjC(), _1.ID);
+						m_mainCtrl.m_juHuaCtrl.PlayLingJiActiveAnim(_1._0024RNC(), _1.ID);
 					}
 				}
 			});

@@ -98,7 +98,7 @@ public class BattleSceneActor : SceneActorBase
 		}
 		foreach (Transform item2 in m_divineWeaponEffect)
 		{
-			Singleton<ParticleManager>.Instance._0024zob(item2);
+			Singleton<ParticleManager>.Instance._0024COb(item2);
 		}
 		m_divineWeaponEffect = null;
 	}
@@ -162,7 +162,7 @@ public class BattleSceneActor : SceneActorBase
 	{
 		if (SceneActorMaterialHandle.IsGray)
 		{
-			bool isGray = BattleActorInfo._0024ETb();
+			bool isGray = BattleActorInfo._0024jTb();
 			SceneActorMaterialHandle.IsGray = isGray;
 		}
 		else if (_1)
@@ -194,14 +194,14 @@ public class BattleSceneActor : SceneActorBase
 		{
 			return;
 		}
-		Buf buf = BattleActorInfo._0024Wtb(_1);
+		Buf buf = BattleActorInfo._0024bTb(_1);
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId);
 		if (configDataActorBufInfo == null)
 		{
 			Debug.LogErrorFormat("Missing BufId {0}", buf.BufId);
 			return;
 		}
-		if (!BattleLocalManager.Instance.needSkipPerform && BattleHelper._0024LUb(ActorId))
+		if (!BattleLocalManager.Instance.needSkipPerform && BattleHelper._0024qUb(ActorId))
 		{
 			if (configDataActorBufInfo.AddEffect != 0)
 			{
@@ -434,7 +434,7 @@ public class BattleSceneActor : SceneActorBase
 	public void TryUpdateActorBuffState()
 	{
 		IsStun = IsActorStun();
-		IsGuardIdle = BattleActorInfo._0024eTb();
+		IsGuardIdle = BattleActorInfo._0024ITb();
 		UpdateStunState();
 		UpdateGuardAttackState();
 		UpdateStoneState();
@@ -507,7 +507,7 @@ public class BattleSceneActor : SceneActorBase
 
 	private bool IsActorStun()
 	{
-		foreach (ActorBufBase item in BattleActorInfo._0024cTb())
+		foreach (ActorBufBase item in BattleActorInfo._0024GTb())
 		{
 			if (m_disableBufInstanceIdList == null || !m_disableBufInstanceIdList.Contains(item._0024WK()))
 			{
@@ -519,7 +519,7 @@ public class BattleSceneActor : SceneActorBase
 
 	private void UpdateStunState()
 	{
-		if (BattleActorInfo._0024ETb())
+		if (BattleActorInfo._0024jTb())
 		{
 			return;
 		}
@@ -538,7 +538,7 @@ public class BattleSceneActor : SceneActorBase
 
 	private void UpdateGuardAttackState()
 	{
-		if (!BattleActorInfo._0024ETb())
+		if (!BattleActorInfo._0024jTb())
 		{
 			if (IsGuardIdle && AnimCtrl.CanReplaceClip("NormalIdle", "GuardIdle"))
 			{
@@ -553,7 +553,7 @@ public class BattleSceneActor : SceneActorBase
 
 	public void UpdateStoneState()
 	{
-		if (BattleActorInfo._0024ETb())
+		if (BattleActorInfo._0024jTb())
 		{
 			AnimCtrl.SetSpeed(EActorAnimSpeedPriority.Stone, 0f);
 			SceneActorMaterialHandle.IsStone = true;
@@ -595,7 +595,7 @@ public class BattleSceneActor : SceneActorBase
 
 	protected void InitActorDivineWeapon()
 	{
-		if (BattleActorInfo._0024tTb() <= 0 && !CharacterShowInfo.DivineWeaponEffectEnable)
+		if (BattleActorInfo._0024XTb() <= 0 && !CharacterShowInfo.DivineWeaponEffectEnable)
 		{
 			return;
 		}
@@ -607,7 +607,7 @@ public class BattleSceneActor : SceneActorBase
 		{
 			foreach (Transform item in m_divineWeaponEffect)
 			{
-				Singleton<ParticleManager>.Instance._0024zob(item);
+				Singleton<ParticleManager>.Instance._0024COb(item);
 			}
 			m_divineWeaponEffect.Clear();
 		}
@@ -624,7 +624,7 @@ public class BattleSceneActor : SceneActorBase
 				Offset = Vector3.zero,
 				AddActorContainer = true
 			};
-			m_divineWeaponEffect.Add(Singleton<ParticleManager>.Instance._0024Uob(efxOptions));
+			m_divineWeaponEffect.Add(Singleton<ParticleManager>.Instance._0024yob(efxOptions));
 		}
 	}
 

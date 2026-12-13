@@ -210,7 +210,7 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 		}
 		int _2 = 0;
 		Dictionary<int, int> param = AdventureEventSweepUtils.GetSweepAdventureNetParam(m_selectedRandomEventList);
-		if (GameStaticVar.gamePlayer._0024UrD(param, out _2))
+		if (GameStaticVar.gamePlayer._0024mWD(param, out _2))
 		{
 			string text = AdventureEventSweepUtils.CheckAdventureWayPointEventBagFull(m_selectedRandomEventList);
 			if (text != string.Empty)
@@ -246,7 +246,7 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 			{
 				if (AdventureEventSweepUtils.isShiLunZhiYuTask(selectedRandomEvent.Config))
 				{
-					MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AdventureEventSweepItemFull), () =>
+					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AdventureEventSweepItemFull), () =>
 					{
 						SendNetTask(_1);
 					}, null, MessageBoxType.Normal, _1: true);
@@ -265,15 +265,15 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 	private void SendNetTask(Dictionary<int, int> _1)
 	{
 		AdventureEventSweepNetTask adventureEventSweepNetTask = new AdventureEventSweepNetTask(_1);
-		int preLevel = GameStaticVar.gamePlayer._0024VdD();
-		int preExp = GameStaticVar.gamePlayer._0024WdD();
+		int preLevel = GameStaticVar.gamePlayer._0024uiD();
+		int preExp = GameStaticVar.gamePlayer._0024viD();
 		adventureEventSweepNetTask.EventOnStop += (Task task) =>
 		{
 			AdventureEventSweepNetTask adventureEventSweepNetTask2 = task as AdventureEventSweepNetTask;
 			if (adventureEventSweepNetTask2 != null && adventureEventSweepNetTask2.Result == 0)
 			{
-				int num = GameStaticVar.gamePlayer._0024VdD();
-				int num2 = GameStaticVar.gamePlayer._0024WdD();
+				int num = GameStaticVar.gamePlayer._0024uiD();
+				int num2 = GameStaticVar.gamePlayer._0024viD();
 				OnGetReward(adventureEventSweepNetTask2.Rewards, preLevel, preExp, num, num2);
 			}
 			else
@@ -307,7 +307,7 @@ public class AdventureEventSweepUITask(string _1) : UITask(typeof(AdventureEvent
 				SceneManager.Instance.PopLayer(m_layerArray[1]);
 			}
 			OnCloseButtonClicked(null);
-			if (WorldMapTask.IsActive && GameStaticVar.gamePlayer._0024rYd().Count > 0)
+			if (WorldMapTask.IsActive && GameStaticVar.gamePlayer._0024ODD().Count > 0)
 			{
 				WorldMapUITask.Instance.ShowAdventureEvtList();
 			}

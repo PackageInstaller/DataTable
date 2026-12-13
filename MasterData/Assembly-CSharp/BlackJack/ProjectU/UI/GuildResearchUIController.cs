@@ -199,7 +199,7 @@ internal class GuildResearchUIController : UIControllerBase
 	public void UpdateGiftPanel(GuildResearchNodeInfo _1, GuildTitle _1)
 	{
 		UpdateRecommendLabelCheckBox(_1, _1);
-		playerContext.GamePlayer._0024HSd();
+		playerContext.GamePlayer._0024mxd();
 		if (_1 != null)
 		{
 			int currentLevel = _1.CurrentLevel;

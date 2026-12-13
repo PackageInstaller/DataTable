@@ -123,7 +123,7 @@ public class EntrustReadyUITask : UITask
 	{
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, m_info.battleSceneId))
 		{
-			if (!((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024gSD(m_info.groupItemInfo.secretsType, m_info.groupItemInfo.id, out var ))
+			if (!((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024XXD(m_info.groupItemInfo.secretsType, m_info.groupItemInfo.id, out var ))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial();
 			}

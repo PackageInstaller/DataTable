@@ -44,9 +44,9 @@ public class ShareUIController : UIControllerBase
 
 	public void Show(int _1)
 	{
-		m_PlayerName.text = PlayerContext.GamePlayer._0024UdD();
+		m_PlayerName.text = PlayerContext.GamePlayer._0024tiD();
 		m_ServerTxt.text = LoginUITask.GetCurrentSelectServerInfo().m_serverName;
-		m_LevelTxt.text = PlayerContext.GamePlayer._0024VdD().ToString();
+		m_LevelTxt.text = PlayerContext.GamePlayer._0024uiD().ToString();
 		m_lifepoety.SetActiveSafely(_1: false);
 		m_cardheropoety1.SetActiveSafely(_1 == 2);
 		m_cardheropoety2.SetActiveSafely(_1 == 2);
@@ -56,7 +56,7 @@ public class ShareUIController : UIControllerBase
 
 	public void ShowHeroCfg(ConfigDataCharacterInfo _1)
 	{
-		string[] array = ConfigDataUtils._0024kGb(_1.GetCharacterShowInfo().HeroPoetryStrKey).Split('|');
+		string[] array = ConfigDataUtils._0024MGb(_1.GetCharacterShowInfo().HeroPoetryStrKey).Split('|');
 		if (array.Length != 0)
 		{
 			m_cardheropoety1.text = array[0];

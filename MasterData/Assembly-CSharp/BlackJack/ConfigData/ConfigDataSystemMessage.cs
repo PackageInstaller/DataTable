@@ -73,7 +73,7 @@ public sealed class ConfigDataSystemMessage : IMessage<ConfigDataSystemMessage>,
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSystemMessage()

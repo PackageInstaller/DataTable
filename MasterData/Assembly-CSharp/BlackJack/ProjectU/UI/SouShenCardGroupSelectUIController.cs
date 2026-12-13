@@ -89,7 +89,7 @@ public class SouShenCardGroupSelectUIController : UIControllerBase
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			m_groupLst.Clear();
-			m_groupLst.AddRange(projectUPlayerContext.GamePlayer._0024CzD());
+			m_groupLst.AddRange(projectUPlayerContext.GamePlayer._0024AEe());
 			m_groupLst.Sort((SouShenCardGroupInfo souShenCardGroupInfo, SouShenCardGroupInfo souShenCardGroupInfo2) => souShenCardGroupInfo.SortId - souShenCardGroupInfo2.SortId);
 			UpdatePanelView(_1, _1);
 		}

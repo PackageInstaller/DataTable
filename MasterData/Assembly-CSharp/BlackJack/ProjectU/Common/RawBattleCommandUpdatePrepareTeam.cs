@@ -9,19 +9,19 @@ public class RawBattleCommandUpdatePrepareTeam : AbstractRawBattleCommand
 	public List<int> BoxCharIds = new List<int>();
 
 	[CompilerGenerated]
-	private long _0024nGA;
+	private long _0024qGA;
 
 	public long ExecuteTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nGA;
+			return _0024qGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nGA = value;
+			_0024qGA = value;
 		}
 	}
 
@@ -33,7 +33,7 @@ public class RawBattleCommandUpdatePrepareTeam : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		string text = $"CommandType:{_0024ndd()}, ControllerId:{_0024Mdd()}, BoxCharIds:";
+		string text = $"CommandType:{_0024pHd()}, ControllerId:{_0024OHd()}, BoxCharIds:";
 		return CommonReportLog.CollectionReportLog(BoxCharIds, text, ",");
 	}
 }

@@ -121,7 +121,7 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 		{
 			return;
 		}
-		string key = GameStaticVar.gamePlayer._0024PeD();
+		string key = GameStaticVar.gamePlayer._0024ojD();
 		_1.UserRanks.TryGetValue(key, out var value);
 		m_selfRankText.SetTextSafely(value);
 		m_rankState.SetToUIStateExtra(value switch
@@ -132,9 +132,9 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 			1 => "one", 
 			_ => "NumSelf", 
 		});
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		m_selfScoreText.SetTextSafely(SoulAbyssUtility.FormatDamage(botGameGSEntryInfo.HisBattleScore));
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var _2);
 		m_rankItemPool.Deactive();
 		for (int i = 0; i < _1.UserSummaries.Count; i++)
 		{
@@ -172,7 +172,7 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024wfD()._0024Sfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024ufb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -180,7 +180,7 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 
@@ -191,14 +191,14 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 
 	private void OnNameGroupClick(int _1, BotGameChallengeRankItemUICtrl _1)
 	{
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var _2);
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var _2);
 		if (_2 == null)
 		{
 			_2 = new List<int>();
 		}
 		_2.AddUnique(_1);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, _2);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, _2);
 		_1.ResetNameGroup(null, _1: true);
 	}
 

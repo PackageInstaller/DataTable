@@ -158,7 +158,7 @@ public sealed class ConfigDataCelebrifyStoryEndInfo : IMessage<ConfigDataCelebri
 		}
 	}
 
-	public string EndDesc => ConfigDataUtils._0024kGb(EndDescStrKey);
+	public string EndDesc => ConfigDataUtils._0024MGb(EndDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCelebrifyStoryEndInfo()

@@ -32,7 +32,7 @@ public class StoreVoucherCurrencySlot : UIControllerBase, IPointerClickHandler, 
 
 	public void Refresh()
 	{
-		int num = GameStaticVar.gamePlayer._0024JED();
+		int num = GameStaticVar.gamePlayer._0024iJD();
 		m_txtValue.SetTextSafely(num);
 		gameObject.SetActiveSafely(m_showIfHaveVoucher && num > 0);
 	}

@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024scA;
+	private Dictionary<int, int> _0024vcA;
 
 	[CompilerGenerated]
-	private bool _0024ScA;
+	private bool _0024VcA;
 
 	public override int TargetLevel => 0;
 
@@ -19,12 +19,12 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024scA;
+			return _0024vcA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024scA = value;
+			_0024vcA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ScA;
+			return _0024VcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ScA = value;
+			_0024VcA = value;
 		}
 	}
 
@@ -60,7 +60,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		}
 	}
 
-	public override int _0024oCd()
+	public override int _0024qhd()
 	{
 		new Dictionary<DivineWeaponEnhanceGroupType, int>();
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(Owner.CharId).Weapon.DivineWeaponInfo;
@@ -103,7 +103,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		return num2 * 100 / num;
 	}
 
-	public override int _0024NCd()
+	public override int _0024Phd()
 	{
 		new Dictionary<DivineWeaponEnhanceGroupType, int>();
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(Owner.CharId).Weapon.DivineWeaponInfo;
@@ -149,7 +149,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		return num2 * 100 / num;
 	}
 
-	public override bool _0024OCd()
+	public override bool _0024Qhd()
 	{
 		if (Owner.TargetLevelConf.DivineWeaponLevel > 0)
 		{
@@ -162,7 +162,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 				return true;
 			}
 		}
-		foreach (KeyValuePair<int, int> item in _0024Cgb())
+		foreach (KeyValuePair<int, int> item in _0024fgb())
 		{
 			if (item.Value > 0)
 			{
@@ -179,7 +179,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		return false;
 	}
 
-	public Dictionary<int, int> _0024Cgb()
+	public Dictionary<int, int> _0024fgb()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(Owner.CharId).Weapon.DivineWeaponInfo;

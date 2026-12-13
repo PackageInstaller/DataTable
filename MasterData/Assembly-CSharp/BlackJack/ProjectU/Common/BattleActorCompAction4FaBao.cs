@@ -9,111 +9,111 @@ public class BattleActorCompAction4FaBao : BattleActorCompAction, IBattleActorCo
 	{
 	}
 
-	public new bool _0024OEC()
+	public new bool _0024KjC()
 	{
 		return false;
 	}
 
-	public new bool _0024qEC()
+	public new bool _0024mjC()
 	{
 		return true;
 	}
 
-	public new bool _0024QEC()
+	public new bool _0024MjC()
 	{
 		return false;
 	}
 
-	public new bool _0024DCC(bool _1 = true)
+	public new bool _0024zGC(bool _1 = true)
 	{
 		return true;
 	}
 
-	public new bool _0024rEC()
+	public new bool _0024njC()
 	{
 		return false;
 	}
 
-	public new bool _0024REC()
+	public new bool _0024NjC()
 	{
 		return true;
 	}
 
-	public new void _0024tEC()
+	public new void _0024pjC()
 	{
 	}
 
-	public new void _0024vEC(bool _1 = true)
+	public new void _0024rjC(bool _1 = true)
 	{
 	}
 
-	public new void _0024VEC()
+	public new void _0024RjC()
 	{
 	}
 
-	public new void _0024wEC(bool _1)
+	public new void _0024sjC(bool _1)
 	{
 	}
 
-	public new bool _0024WEC()
-	{
-		return false;
-	}
-
-	public new bool _0024xEC()
+	public new bool _0024SjC()
 	{
 		return false;
 	}
 
-	public new void _0024XEC()
+	public new bool _0024tjC()
+	{
+		return false;
+	}
+
+	public new void _0024TjC()
 	{
 	}
 
-	public override void _0024BMC(int _1)
+	public override void _0024yQC(int _1)
 	{
 		if (m_owner is BattleActorFaBao battleActorFaBao)
 		{
-			battleActorFaBao._0024KbC()?._0024vPC(_1);
+			battleActorFaBao._0024GFC()?._0024SuC(_1);
 		}
 	}
 
-	public new void _0024ymC(bool _1 = false, BattleActorBase _1 = null)
+	public new void _0024UQC(bool _1 = false, BattleActorBase _1 = null)
 	{
 	}
 
-	public new void _0024YmC(bool _1 = false, BattleActorBase _1 = null)
+	public new void _0024vQC(bool _1 = false, BattleActorBase _1 = null)
 	{
 	}
 
-	public new void _0024zmC(int _1, bool _1 = false)
+	public new void _0024VQC(int _1, bool _1 = false)
 	{
 	}
 
-	public new void _0024bMC(int _1, IEnumerable<int> _1)
+	public new void _0024XQC(int _1, IEnumerable<int> _1)
 	{
 	}
 
-	public new void _0024aMC(int _1, IEnumerable<int> _1, ActorBufBase _1)
+	public new void _0024WQC(int _1, IEnumerable<int> _1, ActorBufBase _1)
 	{
 	}
 
-	public new void _0024AMC(int _1)
+	public new void _0024xQC(int _1)
 	{
 	}
 
-	public new void _0024ZmC(int _1)
+	public new void _0024wQC(int _1)
 	{
 	}
 
-	public new void _0024EMC()
+	public new void _0024brC()
 	{
 	}
 
-	public override void _0024HMC(string _1 = "")
+	public override void _0024erC(string _1 = "")
 	{
 	}
 
-	public new void _0024GMC()
+	public new void _0024drC()
 	{
 	}
 }

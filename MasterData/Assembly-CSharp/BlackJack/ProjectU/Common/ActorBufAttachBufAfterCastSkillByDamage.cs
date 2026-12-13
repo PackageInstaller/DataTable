@@ -9,15 +9,15 @@ public class ActorBufAttachBufAfterCastSkillByDamage : ActorBufAttachBuf
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		if (_0024PFC() == 0)
+		if (_0024mkC() == 0)
 		{
 			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelfByDamage(m_owner);
 		}
 		else
 		{
-			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorByDamage(this, _0024qFC(), _0024QFC());
+			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorByDamage(this, _0024MkC(), _0024nkC());
 		}
 	}
 }

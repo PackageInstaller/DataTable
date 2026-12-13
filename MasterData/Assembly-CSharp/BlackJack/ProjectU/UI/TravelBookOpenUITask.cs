@@ -156,7 +156,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 				case 0:
 					ShowRewardUITask.StartUITask(homeTravelNoteFullCollectionRewardNetTask2.RespBagItems);
 					UpdateView();
-					Singleton<EventManager>.Instance._0024RNb(EventID.HomeTravel_RefreshRedPoint);
+					Singleton<EventManager>.Instance._0024vNb(EventID.HomeTravel_RefreshRedPoint);
 					break;
 				default:
 					CommonUtility.ShowErrorCodeStringInfo(result);
@@ -172,7 +172,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 	private void OnAchievementRewardButtonClick(UIControllerBase _1)
 	{
 		ConfigDataHomeTravelAchievementInfo achievementVO = (_1 as TravelBookAchievementCard).m_achievementVO;
-		if (m_playerContext.GamePlayer._0024RwD(achievementVO.ID, out var _2))
+		if (m_playerContext.GamePlayer._0024jBe(achievementVO.ID, out var _2))
 		{
 			HomeTravelAchievementRewardNetTask homeTravelAchievementRewardNetTask = new HomeTravelAchievementRewardNetTask(m_data.BookVO.ID, achievementVO.ID);
 			homeTravelAchievementRewardNetTask.EventOnStop += (Task task) =>
@@ -189,7 +189,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 					{
 						ShowRewardUITask.StartUITask(homeTravelAchievementRewardNetTask2.RespBagItems);
 						UpdateView();
-						Singleton<EventManager>.Instance._0024RNb(EventID.HomeTravel_RefreshRedPoint);
+						Singleton<EventManager>.Instance._0024vNb(EventID.HomeTravel_RefreshRedPoint);
 					}
 					else
 					{
@@ -208,7 +208,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 	private void InitData(UIIntentCustom _1)
 	{
 		m_data = _1.GetClassParam<TravelBookOpenUIParam>("data");
-		m_travelBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 	}
 
 	public void Quit()
@@ -259,7 +259,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataHomeTravelAchievementInfo.Reward, out var );
 			if ( != null && .Count > 1)
 			{
-				Debug.LogWarning($"游记'{bookVO.ID} {ConfigDataUtils._0024kGb(bookVO.NameLoc)}'的成就'{configDataHomeTravelAchievementInfo.ID} {ConfigDataUtils._0024kGb(configDataHomeTravelAchievementInfo.TitleLoc)}'奖励有{.Count}个，但只能显示1个");
+				Debug.LogWarning($"游记'{bookVO.ID} {ConfigDataUtils._0024MGb(bookVO.NameLoc)}'的成就'{configDataHomeTravelAchievementInfo.ID} {ConfigDataUtils._0024MGb(configDataHomeTravelAchievementInfo.TitleLoc)}'奖励有{.Count}个，但只能显示1个");
 			}
 			travelBookAchievementCard.SetRewardInfo();
 			travelBookAchievementCard.SetButtonClickListener("m_btnReward", OnAchievementRewardButtonClick);

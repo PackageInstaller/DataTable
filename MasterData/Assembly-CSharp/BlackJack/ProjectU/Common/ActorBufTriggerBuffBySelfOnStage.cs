@@ -9,12 +9,12 @@ public class ActorBufTriggerBuffBySelfOnStage : ActorBufTriggerBuff
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Su(), _0024Pu(), _0024qu());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024su(), _0024pu(), _0024Pu());
 	}
 
-	private int _0024Su()
+	private int _0024su()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

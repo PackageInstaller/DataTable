@@ -164,7 +164,7 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 				ProjectileBase projectileBase = ProjectileBase.SpawnProjectile(configDataFlyObjetInfo?.TrajectoryType ?? TrajectoryType.TrajectoryType_Unknow);
 				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(item.Key);
 				Transform transform = ((sceneActor != null) ? sceneActor.transform : null);
-				if (Grid2D._0024afb(m_centerGridForSeveralAoeSkill, Grid2D.Null))
+				if (Grid2D._0024Bfb(m_centerGridForSeveralAoeSkill, Grid2D.Null))
 				{
 					transform = Singleton<BattleSceneGridManager>.Instance.GetGridItem(m_centerGridForSeveralAoeSkill).BattleGridDecal.GoTransform;
 				}
@@ -219,7 +219,7 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 			return _1;
 		}
 		CharacterSocketType socketTypeByBufDir = GetSocketTypeByBufDir(_1.Value);
-		Transform transform = characterBoneBinder._0024fub(socketTypeByBufDir);
+		Transform transform = characterBoneBinder._0024Jub(socketTypeByBufDir);
 		if (!(transform != null))
 		{
 			return _1;

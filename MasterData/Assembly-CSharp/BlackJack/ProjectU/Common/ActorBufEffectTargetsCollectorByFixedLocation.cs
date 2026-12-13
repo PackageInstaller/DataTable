@@ -15,12 +15,12 @@ public class ActorBufEffectTargetsCollectorByFixedLocation : ActorBufEffectTarge
 		m_skillFormType = _1;
 	}
 
-	protected override SkillFormType? _0024ZGC()
+	protected override SkillFormType? _0024wlC()
 	{
 		return m_skillFormType;
 	}
 
-	protected override BattleGrid _0024BhC()
+	protected override BattleGrid _0024ylC()
 	{
 		return m_fixedGrid;
 	}

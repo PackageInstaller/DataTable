@@ -181,7 +181,7 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 		}
 	}
 
-	public string TreasureName => ConfigDataUtils._0024kGb(TreasureNameStrKey);
+	public string TreasureName => ConfigDataUtils._0024MGb(TreasureNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TreasureDescStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataGDTribulationTreasureInfo : IMessage<ConfigDataGDT
 		}
 	}
 
-	public string TreasureDesc => ConfigDataUtils._0024kGb(TreasureDescStrKey);
+	public string TreasureDesc => ConfigDataUtils._0024MGb(TreasureDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationTreasureInfo()

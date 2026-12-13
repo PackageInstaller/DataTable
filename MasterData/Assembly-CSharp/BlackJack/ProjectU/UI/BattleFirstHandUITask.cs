@@ -184,18 +184,18 @@ public class BattleFirstHandUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024nNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += OnGameServerDisconnected;
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		base.UnregisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024PNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= OnGameServerDisconnected;
 	}
 
@@ -228,7 +228,7 @@ public class BattleFirstHandUITask : UITask
 		if (Singleton<BattleManager>.HasInstance && !m_isPauseBattleStateMachine)
 		{
 			m_isPauseBattleStateMachine = true;
-			if (!BattleHelper._0024IUb())
+			if (!BattleHelper._0024nUb())
 			{
 				UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: false);
 			}
@@ -241,7 +241,7 @@ public class BattleFirstHandUITask : UITask
 		if (Singleton<BattleManager>.HasInstance && m_isPauseBattleStateMachine)
 		{
 			m_isPauseBattleStateMachine = false;
-			if (!BattleHelper._0024IUb())
+			if (!BattleHelper._0024nUb())
 			{
 				UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: true);
 			}
@@ -255,7 +255,7 @@ public class BattleFirstHandUITask : UITask
 		{
 			OnCardItemClick4Select(_1);
 		}
-		else if (BattleStaticVar.isInPrepareState && !BattleStaticVar.mainBattle._0024DtC(BattleStaticVar.hostTeamControllerId))
+		else if (BattleStaticVar.isInPrepareState && !BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
 		{
 			if (m_selectCardInstanceIdList.Contains(_1))
 			{
@@ -285,11 +285,11 @@ public class BattleFirstHandUITask : UITask
 		}
 		else
 		{
-			if (m_isMyTeamFormationEnd || (BattleHelper._0024IUb() && m_isConfirmClicked))
+			if (m_isMyTeamFormationEnd || (BattleHelper._0024nUb() && m_isConfirmClicked))
 			{
 				return;
 			}
-			if (BattleStaticVar.mainBattle._0024DtC(BattleStaticVar.hostTeamControllerId))
+			if (BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
 			{
 				Debug.LogError("BattleFirstHandUITask OnReplaceClick IsFormationConfirm");
 				return;
@@ -321,7 +321,7 @@ public class BattleFirstHandUITask : UITask
 
 	private void OnReplaceClick4Select()
 	{
-		if (BattleHelper._0024IUb() || !m_selectCardInstanceIdList.IsNullOrEmpty())
+		if (BattleHelper._0024nUb() || !m_selectCardInstanceIdList.IsNullOrEmpty())
 		{
 			Close();
 		}
@@ -331,8 +331,8 @@ public class BattleFirstHandUITask : UITask
 	{
 		if (m_currentShowCardInstanceId != _1)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024YQC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1);
-			BattleCardInstanceInfo battleCardInstanceInfo = ((battleSouShenCard == null) ? new BattleCardInstanceInfo(0, _1, Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) : new BattleCardInstanceInfo(_1, battleSouShenCard._0024MLA(), Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId));
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1);
+			BattleCardInstanceInfo battleCardInstanceInfo = ((battleSouShenCard == null) ? new BattleCardInstanceInfo(0, _1, Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) : new BattleCardInstanceInfo(_1, battleSouShenCard._0024rLA(), Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId));
 			BattleCardDetailInfoUIBase battleCardDetailInfoUIBase = null;
 			switch (battleCardInstanceInfo.CardType)
 			{
@@ -407,7 +407,7 @@ public class BattleFirstHandUITask : UITask
 		}
 		try
 		{
-			if (BattleHelper._0024IUb())
+			if (BattleHelper._0024nUb())
 			{
 				m_mainCtrl.m_bottomBtnState.SetToUIStateExtra("ReadyTip");
 				m_mainCtrl.m_readyTipsStateCtrl.SetToUIStateExtra("Waiting");
@@ -426,7 +426,7 @@ public class BattleFirstHandUITask : UITask
 					m_mainCtrl.RefreshCards(m_cardInstanceIdList);
 					PlayUIProcess(m_mainCtrl.ShowNewCardsUIProcess(m_selectIndexList), _1: true, delegate
 					{
-						if (!m_isFirstHand && BattleHelper._0024IUb())
+						if (!m_isFirstHand && BattleHelper._0024nUb())
 						{
 							PlayUIProcess(m_mainCtrl.ShowSecondHandChangeUIProcess(), _1: true, delegate
 							{
@@ -476,7 +476,7 @@ public class BattleFirstHandUITask : UITask
 
 	private void EventOnTeamFormationEnd(BattleTeamPlayer _1)
 	{
-		if ((!Singleton<BattleManager>.HasInstance || !Singleton<BattleManager>.Instance.isReportReplay) && !m_isMyTeamFormationEnd && _1._0024rHA() == BattleStaticVar.hostTeam._0024rHA())
+		if ((!Singleton<BattleManager>.HasInstance || !Singleton<BattleManager>.Instance.isReportReplay) && !m_isMyTeamFormationEnd && _1._0024oHA() == BattleStaticVar.hostTeam._0024oHA())
 		{
 			Debug.Log("BattleFirstHandUITask EventOnTeamFormationEnd");
 			m_isMyTeamFormationEnd = true;
@@ -497,7 +497,7 @@ public class BattleFirstHandUITask : UITask
 
 	private void EventOnPvpTimeOut()
 	{
-		if (BattleHelper._0024IUb() && !m_isNetDisconnected)
+		if (BattleHelper._0024nUb() && !m_isNetDisconnected)
 		{
 			OnReplaceClick(m_mainCtrl);
 		}

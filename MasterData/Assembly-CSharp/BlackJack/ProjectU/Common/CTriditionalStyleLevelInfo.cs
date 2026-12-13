@@ -6,20 +6,20 @@ namespace BlackJack.ProjectU.Common;
 public class CTriditionalStyleLevelInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024dBA;
+	private readonly int _0024gBA;
 
 	[CompilerGenerated]
-	private bool _0024DBA;
+	private bool _0024GBA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024eBA;
+	private readonly Dictionary<int, int> _0024hBA;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dBA;
+			return _0024gBA;
 		}
 	}
 
@@ -28,12 +28,12 @@ public class CTriditionalStyleLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DBA;
+			return _0024GBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DBA = value;
+			_0024GBA = value;
 		}
 	}
 
@@ -42,13 +42,13 @@ public class CTriditionalStyleLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eBA;
+			return _0024hBA;
 		}
 	}
 
 	public CTriditionalStyleLevelInfo(int _1)
 	{
-		_0024dBA = _1;
-		_0024eBA = new Dictionary<int, int>();
+		_0024gBA = _1;
+		_0024hBA = new Dictionary<int, int>();
 	}
 }

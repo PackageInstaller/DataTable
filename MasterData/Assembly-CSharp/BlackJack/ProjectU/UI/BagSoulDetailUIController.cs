@@ -90,11 +90,11 @@ public class BagSoulDetailUIController : UIControllerBase
 			ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1.m_itemId);
 			if (configDataSoulStoneInfo != null)
 			{
-				m_descText.text = ConfigDataUtils._0024kGb(configDataSoulStoneInfo.ItemDescStrKey);
+				m_descText.text = ConfigDataUtils._0024MGb(configDataSoulStoneInfo.ItemDescStrKey);
 			}
 			m_lockState.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1.IsLocked ? "Lock" : "Unlock");
 			m_lockState.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ItemDecompose, _1: false));
-			bool flag = GameStaticVar.gamePlayer._0024zCD(_1.InstanceId);
+			bool flag = GameStaticVar.gamePlayer._0024XHD(_1.InstanceId);
 			bool flag2 = !_1.IsLocked && !flag;
 			m_refuseState.SetActiveSafely(flag2);
 			if (flag2)
@@ -169,13 +169,13 @@ public class BagSoulDetailUIController : UIControllerBase
 	private void UpdateSuit(SoulItemInfo _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = projectUPlayerContext.GamePlayer._0024zCD(_1.InstanceId);
+		bool flag = projectUPlayerContext.GamePlayer._0024XHD(_1.InstanceId);
 		int _2 = 0;
 		int num = 0;
 		if (flag)
 		{
-			int num2 = projectUPlayerContext.GamePlayer._0024ZCD(_1.InstanceId);
-			num = CommonActorCompWeapon._0024hv((from keyValuePair in projectUPlayerContext.GamePlayer._0024ahD(num2)._0024Did()
+			int num2 = projectUPlayerContext.GamePlayer._0024yHD(_1.InstanceId);
+			num = CommonActorCompWeapon._0024Gv((from keyValuePair in projectUPlayerContext.GamePlayer._0024qmD(num2)._0024gMd()
 				select keyValuePair.Value).ToList(), ref _2);
 		}
 		int num3 = 0;
@@ -212,8 +212,8 @@ public class BagSoulDetailUIController : UIControllerBase
 			m_suitActiveText.SetActiveSafely(_1: true);
 			m_suitActiveText.text = "";
 		}
-		m_suitText1.text = ConfigDataUtils._0024kGb(configDataSoulSuitInfo.TweDesStrKey);
-		m_suitText2.text = ConfigDataUtils._0024kGb(configDataSoulSuitInfo.ThreeDesStrKey);
+		m_suitText1.text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.TweDesStrKey);
+		m_suitText2.text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey);
 		if (_2 <= 1)
 		{
 			m_preopertyItem1.SetToUIStateExtra("Unactive");
@@ -222,7 +222,7 @@ public class BagSoulDetailUIController : UIControllerBase
 		{
 			m_preopertyItem1.SetToUIStateExtra("Active");
 		}
-		if (!string.IsNullOrEmpty(ConfigDataUtils._0024kGb(configDataSoulSuitInfo.ThreeDesStrKey)))
+		if (!string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey)))
 		{
 			m_preopertyItem2.SetActiveSafely(_1: true);
 			if (_2 < 3)

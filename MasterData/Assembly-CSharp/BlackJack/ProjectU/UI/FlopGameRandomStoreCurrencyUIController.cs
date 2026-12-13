@@ -32,6 +32,6 @@ public class FlopGameRandomStoreCurrencyUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_valueText.text = GameStaticVar.gamePlayer._0024MOd(m_itemConfig.ID, m_itemConfig.ItemType).ToString();
+		m_valueText.text = GameStaticVar.gamePlayer._0024Qtd(m_itemConfig.ID, m_itemConfig.ItemType).ToString();
 	}
 }

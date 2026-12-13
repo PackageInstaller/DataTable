@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompFundBase : IGamePlayerComp, IGamePlayerFundBase
 {
-	bool _0024MpD(int _1);
+	bool _0024CUD(int _1);
 }

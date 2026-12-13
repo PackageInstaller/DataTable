@@ -7,15 +7,15 @@ public interface IBattleCompSceneActionHandler : IBattleCompBase
 {
 	bool HasAction { get; }
 
-	bool _0024twC();
+	bool _0024vAd();
 
-	void _0024TwC(ConfigDataBattleSceneActionInfo _1);
+	void _0024VAd(ConfigDataBattleSceneActionInfo _1);
 
-	void _0024uwC(int _1);
+	void _0024wAd(int _1);
 
-	void _0024UwC(List<int> _1);
+	void _0024WAd(List<int> _1);
 
-	void _0024vwC();
+	void _0024xAd();
 
-	bool _0024SwC();
+	bool _0024UAd();
 }

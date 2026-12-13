@@ -99,11 +99,11 @@ public class WuDaoCupSectItemUIController : UIControllerBase
 			return;
 		}
 		m_headImage.SetSpriteSafely(UIUtility.GetHeadIconWithSkin(_1));
-		if (GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor)
+		if (GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor)
 		{
-			m_levelText.SetTextSafely(staticActor._0024fbC());
+			m_levelText.SetTextSafely(staticActor._0024bFC());
 			ActorSignCareerCtrl.SetInfo(staticActor, m_jobDummy);
-			List<int> list = staticActor._0024ZfC();
+			List<int> list = staticActor._0024wJC();
 			if (!list.IsNullOrEmpty())
 			{
 				ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));

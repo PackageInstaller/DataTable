@@ -45,22 +45,22 @@ public class HuanShouPropertyItemUIController : UIControllerBase
 			switch (_1)
 			{
 			case PropertiesId.PropertiesId_HpMax_F:
-				num = (int)(long)_1._0024ZFe();
+				num = (int)(long)_1._0024Lme();
 				break;
 			case PropertiesId.PropertiesId_Attack_F:
-				num = (int)(long)_1._0024age();
+				num = (int)(long)_1._0024mme();
 				break;
 			case PropertiesId.PropertiesId_PhysicDefend_F:
-				num = (int)(long)_1._0024Age();
+				num = (int)(long)_1._0024Mme();
 				break;
 			case PropertiesId.PropertiesId_Spirit_F:
-				num = (int)(long)_1._0024bge();
+				num = (int)(long)_1._0024nme();
 				break;
 			case PropertiesId.PropertiesId_MagicDefend_F:
-				num = (int)(long)_1._0024Bge();
+				num = (int)(long)_1._0024Nme();
 				break;
 			case PropertiesId.PropertiesId_CriticalRate_F:
-				num = Mathf.RoundToInt((float)_1._0024cge() / 10f);
+				num = Mathf.RoundToInt((float)_1._0024ome() / 10f);
 				break;
 			}
 		}

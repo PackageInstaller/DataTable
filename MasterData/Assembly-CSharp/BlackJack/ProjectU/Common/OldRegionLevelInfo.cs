@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class OldRegionLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024fkA;
+	private int _0024PKA;
 
 	[CompilerGenerated]
-	private int _0024FkA;
+	private int _0024qKA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fkA;
+			return _0024PKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fkA = value;
+			_0024PKA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class OldRegionLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FkA;
+			return _0024qKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FkA = value;
+			_0024qKA = value;
 		}
 	}
 }

@@ -7,11 +7,11 @@ public class TearlessGateBufTriggerDamage : TearlessGateBufTriggerable
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		if (m_env._0024SHe().Next(10000) < Config.P2)
+		if (m_env._0024Eoe().Next(10000) < Config.P2)
 		{
-			m_env._0024Lie(Config.P1, m_env._0024qHe());
+			m_env._0024Xoe(Config.P1, m_env._0024coe());
 		}
 	}
 }

@@ -22,11 +22,11 @@ public abstract class GamePlayerCompPushBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024zld();
+		m_dcBase = _0024fQB()._0024cqd();
 		return true;
 	}
 
-	public virtual bool _0024SRD(bool _1, SystemPushType _1, out int _1)
+	public virtual bool _0024kxD(bool _1, SystemPushType _1, out int _1)
 	{
 		if (_1 <= SystemPushType.SystemPushType_InvalidEnum || _1 >= SystemPushType.SystemPushType_Max)
 		{
@@ -36,8 +36,8 @@ public abstract class GamePlayerCompPushBase : GamePlayerCompBase, IGamePlayerCo
 		_1 = 0;
 		if (!_1)
 		{
-			return m_dcBase._0024yXe(_1);
+			return m_dcBase._0024GEE(_1);
 		}
-		return m_dcBase._0024XXe(_1);
+		return m_dcBase._0024gEE(_1);
 	}
 }

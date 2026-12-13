@@ -12,29 +12,29 @@ public class ActorBufLifetimeNotReduceAfterPostImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
+		m_bufEffectTargetsCollector._0024RkC();
 		_0024Yp();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		List<BufCategory> list = new List<BufCategory>();
 		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024zp());
@@ -42,17 +42,17 @@ public class ActorBufLifetimeNotReduceAfterPostImm : ActorBufTriggerable
 		{
 			list = configDataBufCategorySetInfo.Categories;
 		}
-		ActorBufTriggerHelper._0024BU(_0024nFC(), list, _0024Zp(), _0024aP());
+		ActorBufTriggerHelper._0024bU(_0024JkC(), list, _0024Zp(), _0024aP());
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
 	protected void _0024Yp()
 	{
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
 	protected int _0024zp()

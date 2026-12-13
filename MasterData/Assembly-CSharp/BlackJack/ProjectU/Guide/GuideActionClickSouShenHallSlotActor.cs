@@ -21,22 +21,22 @@ public class GuideActionClickSouShenHallSlotActor : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
 		End();
 		if (CampMapTask.Instance != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.Hall_MonsterCharClick, m_slot);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Hall_MonsterCharClick, m_slot);
 		}
 	}
 
@@ -51,7 +51,7 @@ public class GuideActionClickSouShenHallSlotActor : GuideActionClickBase
 			if (!(m_slot == null) && !(collider == null))
 			{
 				HandleCommonParamsFrom(1);
-				Singleton<EventManager>.Instance._0024sNb(EventID.GuideTouchMaskShowByBounds, collider.bounds);
+				Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByBounds, collider.bounds);
 			}
 		}
 	}

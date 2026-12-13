@@ -39,14 +39,14 @@ public class JianghuCollectLimitInfoTipUIController : UIControllerBase
 	public void UpdatePanel(CliqueChallengeCollectLimitOpenInfo _1)
 	{
 		ConfigDataCliqueChallengeCollectLimitOpenInfo configDataCliqueChallengeCollectLimitOpenInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCollectLimitOpenInfo(_1.Source);
-		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JianghuCollectLimitDescTip), configDataCliqueChallengeCollectLimitOpenInfo.ShowCollectNum));
+		m_descText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuCollectLimitDescTip), configDataCliqueChallengeCollectLimitOpenInfo.ShowCollectNum));
 		UpdateTime(_1);
 	}
 
 	public void UpdateTime(CliqueChallengeCollectLimitOpenInfo _1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RemainTimeTip));
+		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RemainTimeTip));
 		stringBuilder.Append(UIUtility.TimeSpanToString(_1.EndDate - GameStaticVar.playerContext.GetCurrServerTime()));
 		m_leftTimeText.SetTextSafely(stringBuilder.ToString());
 	}

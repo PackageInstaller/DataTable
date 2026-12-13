@@ -84,7 +84,7 @@ public static class SouShenUIUtility
 			result = false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_ManHuang);
-		if (activityInfo == null || activityInfo._0024iCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo == null || activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -98,7 +98,7 @@ public static class SouShenUIUtility
 	public static bool IsSouShenOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SouShen, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShen, out var _))
 		{
 			if (_1)
 			{
@@ -223,14 +223,14 @@ public static class SouShenUIUtility
 	{
 		if (_1 != 0)
 		{
-			return GameStaticVar.gamePlayer._0024OzD(_1);
+			return GameStaticVar.gamePlayer._0024MEe(_1);
 		}
 		return true;
 	}
 
 	public static void StartSouShenBattle(int _1, Action _1 = null)
 	{
-		BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024gfd(), _1, null, _1);
+		BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024iJd(), _1, null, _1);
 	}
 
 	public static void StartEventBattle(ConfigDataSouShenExploreEventInfo _1, Action _1 = null)
@@ -241,7 +241,7 @@ public static class SouShenUIUtility
 			{
 				ConfigDataDialogueInfo configDataDialogueInfo = ((_1.DialogBeforeId > 0) ? ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1.DialogBeforeId) : null);
 				int num = ((CurrentIsNight() && _1.Param2 > 0) ? _1.Param2 : _1.Param1);
-				BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024gfd(), num, configDataDialogueInfo, () =>
+				BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024iJd(), num, configDataDialogueInfo, () =>
 				{
 					CancelBattle();
 					if (CommonUITask.Instance != null)
@@ -268,7 +268,7 @@ public static class SouShenUIUtility
 
 	public static bool CurrentIsNight()
 	{
-		return GameStaticVar.gamePlayer._0024WYD()?.DayPeriod.IsNight() ?? false;
+		return GameStaticVar.gamePlayer._0024Uee()?.DayPeriod.IsNight() ?? false;
 	}
 
 	public static bool IsNight(this SouShenDayPeriod _1)
@@ -283,17 +283,17 @@ public static class SouShenUIUtility
 	public static Dictionary<int, int> GetOverflowCardDic()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (SouShenMonsterCard item in GameStaticVar.gamePlayer._0024hWd())
+		foreach (SouShenMonsterCard item in GameStaticVar.gamePlayer._0024rbD())
 		{
-			int num = item._0024gXd() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
+			int num = item._0024qcD() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
 			if (num > 0)
 			{
 				dictionary.set_Item(item.ID, num);
 			}
 		}
-		foreach (SouShenSpellCard item2 in GameStaticVar.gamePlayer._0024iWd())
+		foreach (SouShenSpellCard item2 in GameStaticVar.gamePlayer._0024sbD())
 		{
-			int num2 = item2._0024gXd() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
+			int num2 = item2._0024qcD() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
 			if (num2 > 0)
 			{
 				dictionary.set_Item(item2.ID, num2);
@@ -418,7 +418,7 @@ public static class SouShenUIUtility
 
 	public static void ShowRefinerSkillDescByInfoTool(ControllerId _1, Text _1, Text _1, Text _1, Text _1, GameObject _1, GameObject _1, GameObject _1, GameObject _1)
 	{
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024BqC(_1)._0024bHA();
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024eUC(_1)._0024yhA();
 		if (configDataSouShenMonsterRefinerInfo != null)
 		{
 			ShowRefinerSkillDescByInfoTool(configDataSouShenMonsterRefinerInfo.ID, _1, _1, _1, _1, _1, _1, _1, _1);
@@ -453,7 +453,7 @@ public static class SouShenUIUtility
 			{
 				_1.SetActiveSafely(_1: true);
 				int spellCoolDown = configDataSouShenMonsterRefinerInfo.SpellCoolDown;
-				_1.text = ((spellCoolDown != 0) ? $"{spellCoolDown.ToString()}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}" : "-");
+				_1.text = ((spellCoolDown != 0) ? $"{spellCoolDown.ToString()}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}" : "-");
 			}
 			if (_1 != null)
 			{
@@ -475,7 +475,7 @@ public static class SouShenUIUtility
 		{
 			_1.SetActiveSafely(_1: true);
 			int spellCoolDown2 = configDataSouShenMonsterRefinerInfo.SpellCoolDown;
-			_1.text = ((spellCoolDown2 != 0) ? $"{spellCoolDown2.ToString()}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}" : "-");
+			_1.text = ((spellCoolDown2 != 0) ? $"{spellCoolDown2.ToString()}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}" : "-");
 		}
 	}
 
@@ -512,7 +512,7 @@ public static class SouShenUIUtility
 
 	public static StaticActor GetCharacterCardStaticActor(int _1, int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024BWd(_1, _1) is StaticActor result)
+		if (GameStaticVar.gamePlayer._0024LbD(_1, _1) is StaticActor result)
 		{
 			return result;
 		}
@@ -522,17 +522,17 @@ public static class SouShenUIUtility
 			return null;
 		}
 		int num = 0;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(configDataSouShenCharacterCardInfo.CharacterId);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(configDataSouShenCharacterCardInfo.CharacterId);
 		if (staticActor != null)
 		{
-			num = staticActor._0024ReC();
+			num = staticActor._0024NIC();
 		}
-		return SouShenCharacterHelper._0024MIB(configDataSouShenCharacterCardInfo.CharacterId, num, SouShenCardGroupEditUtil.GetCardCost(_1, ENSouShenCardGroupCardType.Character) * 100) as StaticActor;
+		return SouShenCharacterHelper._0024YjB(configDataSouShenCharacterCardInfo.CharacterId, num, SouShenCardGroupEditUtil.GetCardCost(_1, ENSouShenCardGroupCardType.Character) * 100) as StaticActor;
 	}
 
 	public static bool IsCrossWeek(DateTime _1, DateTime _1)
 	{
-		return UnnaturalTimeCalculator._0024tMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour) != UnnaturalTimeCalculator._0024tMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
+		return UnnaturalTimeCalculator._0024WMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour) != UnnaturalTimeCalculator._0024WMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
 	}
 
 	public static ENSouShenCardGroupCardType GetENCardType(SouShenCardType _1)

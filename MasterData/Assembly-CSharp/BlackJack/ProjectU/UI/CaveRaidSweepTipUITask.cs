@@ -54,11 +54,11 @@ public class CaveRaidSweepTipUITask : UITask
 	public static bool CanSweepLevel(int _1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (gamePlayer == null || gamePlayer._0024dTd() < _1)
+		if (gamePlayer == null || gamePlayer._0024nyd() < _1)
 		{
 			return false;
 		}
-		MountainHomeBuilding mountainHomeBuilding = gamePlayer._0024HVD<MountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain);
+		MountainHomeBuilding mountainHomeBuilding = gamePlayer._0024zAe<MountainHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain);
 		if (mountainHomeBuilding == null)
 		{
 			return false;
@@ -79,7 +79,7 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024Ytd();
+		int num = GameStaticVar.gamePlayer._0024Iyd();
 		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(num);
 		if (configDataMountainInfo == null)
 		{
@@ -94,8 +94,8 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024CTd();
-		int num = GameStaticVar.gamePlayer._0024Ytd();
+		GameStaticVar.gamePlayer._0024Myd();
+		int num = GameStaticVar.gamePlayer._0024Iyd();
 		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(num);
 		if (configDataMountainInfo == null)
 		{
@@ -106,7 +106,7 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			num2 += chapter.Nodes.Count;
 		}
-		return GameStaticVar.gamePlayer._0024aTd() == num2 - 1;
+		return GameStaticVar.gamePlayer._0024kyd() == num2 - 1;
 	}
 
 	public static int GetSweepEnergy()
@@ -115,7 +115,7 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			return 0;
 		}
-		return GetSweepEnergy(GameStaticVar.gamePlayer._0024Ytd());
+		return GetSweepEnergy(GameStaticVar.gamePlayer._0024Iyd());
 	}
 
 	public static int GetSweepEnergy(int _1)
@@ -129,7 +129,7 @@ public class CaveRaidSweepTipUITask : UITask
 		{
 			return 0;
 		}
-		int num = GameStaticVar.gamePlayer._0024aTd();
+		int num = GameStaticVar.gamePlayer._0024kyd();
 		int num2 = 0;
 		int num3 = 0;
 		foreach (ConfigDataMountainChapterInfo chapter in configDataMountainInfo.Chapters)
@@ -257,7 +257,7 @@ public class CaveRaidSweepTipUITask : UITask
 			{
 				break;
 			}
-			if (gamePlayer._0024aDD() < GetSweepEnergy(m_mountainId))
+			if (gamePlayer._0024YiD() < GetSweepEnergy(m_mountainId))
 			{
 				BuyEnergyUITask.StartUITask();
 				Stop();
@@ -278,7 +278,7 @@ public class CaveRaidSweepTipUITask : UITask
 		case Mode.Reward:
 		{
 			ConfigDataOldWorldClassicWeeklyRewardInfo configDataOldWorldClassicWeeklyRewardInfo = ConfigDataLoader.Instance.GetConfigDataOldWorldClassicWeeklyRewardInfo(m_mountainId);
-			int num = m_playerContext.GamePlayer._0024aDD();
+			int num = m_playerContext.GamePlayer._0024YiD();
 			if (configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost > num)
 			{
 				BuyEnergyUITask.StartUITask(configDataOldWorldClassicWeeklyRewardInfo.TreasureBoxEnergyCost - num);

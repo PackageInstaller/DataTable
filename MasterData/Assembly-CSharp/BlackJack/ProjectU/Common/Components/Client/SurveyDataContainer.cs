@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class SurveyDataContainer : SurveyDataContainerBase, ISurveyDataContainer, ISurveyDataContainerBase
 {
-	private SurveyDataSection _0024Oeb;
+	private SurveyDataSection _0024Mgb;
 
-	public override void _0024maD(SurveyDataSectionBase _1)
+	public override void _0024JfD(SurveyDataSectionBase _1)
 	{
-		base._0024maD(_1);
-		_0024Oeb = _1 as SurveyDataSection;
+		base._0024JfD(_1);
+		_0024Mgb = _1 as SurveyDataSection;
 	}
 }

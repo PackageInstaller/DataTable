@@ -155,13 +155,13 @@ public class XiYouRoundResultUITask : UITask
 
 	private void AnalyzeIntent(UIIntentCustom _1)
 	{
-		m_recordInfos = GameStaticVar.gamePlayer._0024LZD().ToList();
+		m_recordInfos = GameStaticVar.gamePlayer._0024IFe().ToList();
 		m_success = _1.GetStructParam<bool>("p0");
 		EventOnClose = _1.GetClassParam<Action>("p1");
 		m_gameInfo = _1.GetClassParam<XiyouGameInfo>("p3");
 		if (m_gameInfo == null)
 		{
-			m_gameInfo = GameStaticVar.gamePlayer._0024TUD();
+			m_gameInfo = GameStaticVar.gamePlayer._0024lae();
 		}
 		_1.RemoveParam("p0");
 		_1.RemoveParam("p1");
@@ -231,7 +231,7 @@ public class XiYouRoundResultUITask : UITask
 	{
 		if (m_gameInfo != null)
 		{
-			SouShenCardSpellTipUITask.StartRefinerUITask(m_gameInfo.CardGroupInfo._0024nLb(), _1: false);
+			SouShenCardSpellTipUITask.StartRefinerUITask(m_gameInfo.CardGroupInfo._0024QLb(), _1: false);
 		}
 	}
 
@@ -258,7 +258,7 @@ public class XiYouRoundResultUITask : UITask
 			return;
 		}
 		int selectedRecordId = m_recordCtrl.SelectedRecordId;
-		if (!GameStaticVar.gamePlayer._0024KZD(selectedRecordId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024HFe(selectedRecordId, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

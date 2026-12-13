@@ -745,7 +745,7 @@ public class GmUIController : UIControllerBase
 
 	public void ShowOutputBagItem(List<BagItem> _1)
 	{
-		_1 = BagItemHelper._0024NKB(_1);
+		_1 = BagItemHelper._0024MLB(_1);
 		string text;
 		if (_1 == null || _1.Count == 0)
 		{
@@ -785,7 +785,7 @@ public class GmUIController : UIControllerBase
 	private string ShowItem(BagItem _1)
 	{
 		int count = _1.m_count;
-		string arg = ((_1.m_type != ItemType.ItemType_Character) ? ConfigDataUtils._0024kGb(_1.ItemConfig.ItemNameStrKey) : ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_itemId).NameStrKey));
+		string arg = ((_1.m_type != ItemType.ItemType_Character) ? ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey) : ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_itemId).NameStrKey));
 		return $"{arg}:{count}:{_1.ItemConfig.Rarity}";
 	}
 
@@ -819,7 +819,7 @@ public class GmUIController : UIControllerBase
 		{
 			CurrencyType currencyType = item2.Value.CurrencyType;
 			CurrencyTypeList.Add(currencyType);
-			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(item2.Key).ItemNameStrKey));
+			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(item2.Key).ItemNameStrKey));
 			m_currencyDropdown.options.Add(item);
 		}
 		SetDropdownCaption(m_currencyDropdown);
@@ -831,7 +831,7 @@ public class GmUIController : UIControllerBase
 		{
 			int key = item3.Key;
 			RiftSectionIdList.Add(key);
-			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024kGb(item3.Value.NameStrKey));
+			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024MGb(item3.Value.NameStrKey));
 			m_riftSectionDropdown.options.Add(item);
 		}
 		SetDropdownCaption(m_riftSectionDropdown);
@@ -851,7 +851,7 @@ public class GmUIController : UIControllerBase
 		{
 			int key = item2.Key;
 			WayPointEventIdList.Add(key);
-			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024kGb(item2.Value.NameStrKey));
+			Dropdown.OptionData item = new Dropdown.OptionData(ConfigDataUtils._0024MGb(item2.Value.NameStrKey));
 			m_scenarioDropdown.options.Add(item);
 		}
 		SetDropdownCaption(m_scenarioDropdown);
@@ -941,6 +941,6 @@ public class GmUIController : UIControllerBase
 
 	private void OperateFail(int _1)
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(_1));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_1));
 	}
 }

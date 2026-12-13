@@ -19,8 +19,8 @@ public class BattleResultEightDiagram : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_isHard = GameStaticVar.gamePlayer._0024Gfd(2);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_isHard = GameStaticVar.gamePlayer._0024IJd(2);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

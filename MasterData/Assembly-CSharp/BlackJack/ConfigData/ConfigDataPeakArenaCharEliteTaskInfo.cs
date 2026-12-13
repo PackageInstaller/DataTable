@@ -92,7 +92,7 @@ public sealed class ConfigDataPeakArenaCharEliteTaskInfo : IMessage<ConfigDataPe
 		}
 	}
 
-	public string Descript => ConfigDataUtils._0024kGb(DescriptStrKey);
+	public string Descript => ConfigDataUtils._0024MGb(DescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaCharEliteTaskInfo()

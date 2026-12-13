@@ -12,7 +12,7 @@ public static class ConfigDataCampMusicCategoryInfoReflection
 
 	static ConfigDataCampMusicCategoryInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhQ2FtcE11c2ljQ2F0ZWdvcnlJbmZvLnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byJPCh9Db25maWdEYXRhQ2FtcE11c2ljQ2F0ZWdv\n            cnlJbmZvEgoKAklEGAIgASgFEgwKBFNvcnQYAyABKAUSEgoKTmFtZVN0cktl\n            eRgEIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhQ2FtcE11c2ljQ2F0ZWdvcnlJbmZvLnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byJPCh9Db25maWdEYXRhQ2FtcE11c2ljQ2F0ZWdv\r\n            cnlJbmZvEgoKAklEGAIgASgFEgwKBFNvcnQYAyABKAUSEgoKTmFtZVN0cktl\r\n            eRgEIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

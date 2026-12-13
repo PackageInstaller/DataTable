@@ -40,7 +40,7 @@ public sealed class SoulStoneMergeMakeResNetTask : NetWorkTaskBase
 		m_selinstanceId = _1;
 		m_resItems.Clear();
 		m_resItems.AddRange(_1);
-		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1);
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.OnSoulItemChangeCb_AutoMark(soulItemInfo);

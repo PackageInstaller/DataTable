@@ -250,7 +250,7 @@ public sealed class FarmUIController : UIControllerBase
 				farmLandUIController.UpdateLandContent(_1.GetPlant(i));
 			}
 			string text;
-			if (GameStaticVar.gamePlayer._0024mwD())
+			if (GameStaticVar.gamePlayer._0024DBe())
 			{
 				text = ((!FarmUtility.FarmAnyLandSatisfyFilter(LandStateType.Ripe)) ? "Normal" : "Remind");
 			}
@@ -260,7 +260,7 @@ public sealed class FarmUIController : UIControllerBase
 			}
 			m_harvestAllButtonState.SetToUIStateExtra(text, false, false);
 			string text2;
-			if (GameStaticVar.gamePlayer._0024MwD())
+			if (GameStaticVar.gamePlayer._0024eBe())
 			{
 				text2 = ((!FarmUtility.FarmAnyLandSatisfyFilter(LandStateType.Unlock)) ? "Normal" : "Remind");
 			}
@@ -290,7 +290,7 @@ public sealed class FarmUIController : UIControllerBase
 
 	private void OnAddSeedButtonClicked(int _1, GameObject _1)
 	{
-		if (_1 == -1 && !GameStaticVar.gamePlayer._0024MwD())
+		if (_1 == -1 && !GameStaticVar.gamePlayer._0024eBe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip17);
 			return;
@@ -331,7 +331,7 @@ public sealed class FarmUIController : UIControllerBase
 	private void OnFertilizeBubbleClicked(int _1, int _1)
 	{
 		PlantSeedEventInfo seedEvent = m_plantBuilding.GetSeedEvent(_1, _1);
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
 		Debug.LogWarningFormat("After Clicked : seedEventId : {0}, seedEventStartTime: {1}, seedEventEndTime: {2} landIndex : {3}", _1, seedEvent.StartTime, seedEvent.EndTime, _1);
 		Debug.LogWarning(dateTime);
 		if (dateTime < seedEvent.StartTime || dateTime > seedEvent.EndTime)
@@ -350,6 +350,6 @@ public sealed class FarmUIController : UIControllerBase
 
 	private void OnLockBubbleClicked(int _1)
 	{
-		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip16), s_numberLandsToLevelDict.get_Item(_1 + 1)));
+		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip16), s_numberLandsToLevelDict.get_Item(_1 + 1)));
 	}
 }

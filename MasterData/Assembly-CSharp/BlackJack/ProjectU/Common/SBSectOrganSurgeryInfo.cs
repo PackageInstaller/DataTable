@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectOrganSurgeryInfo
 {
 	[CompilerGenerated]
-	private int _0024qqA;
+	private int _0024ArA;
 
 	[CompilerGenerated]
-	private SBSectOrganSurgeryState _0024QqA;
+	private SBSectOrganSurgeryState _0024brA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024qqA;
+			return _0024ArA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qqA = value;
+			_0024ArA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class SBSectOrganSurgeryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QqA;
+			return _0024brA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QqA = value;
+			_0024brA = value;
 		}
 	}
 

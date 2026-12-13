@@ -24,7 +24,7 @@ public class TreasureBoxGainedProcessClip : ActionProcessClip
 		{
 			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataDropGroupInfo.ID, out var );
 			ShowRewardUITask.StartUITask(, _1: false, OnUIClosed);
-			Singleton<EventManager>.Instance._0024RNb(EventID.BattleTreasureBoxGained);
+			Singleton<EventManager>.Instance._0024vNb(EventID.BattleTreasureBoxGained);
 		}
 		else
 		{

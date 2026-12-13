@@ -9,7 +9,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 	{
 	}
 
-	protected override bool _0024hHC()
+	protected override bool _0024DmC()
 	{
 		if (m_confInfo.FuncParams.Count > 9)
 		{
@@ -18,12 +18,12 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return false;
 	}
 
-	protected override PassiveMoveType _0024XgC()
+	protected override PassiveMoveType _0024uKC()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024HHC()
+	protected override int _0024emC()
 	{
 		if (m_confInfo.FuncParams.Count < 2)
 		{
@@ -32,12 +32,12 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int? _0024ygC()
+	protected override int? _0024UKC()
 	{
 		return _0024Eq(2);
 	}
 
-	protected override PositveMoveType _0024iHC()
+	protected override PositveMoveType _0024EmC()
 	{
 		if (m_confInfo.FuncParams.Count < 4)
 		{
@@ -46,7 +46,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return (PositveMoveType)m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024IHC()
+	protected override int _0024fmC()
 	{
 		if (m_confInfo.FuncParams.Count < 5)
 		{
@@ -55,7 +55,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override bool _0024jHC()
+	protected override bool _0024FmC()
 	{
 		if (m_confInfo.FuncParams.Count < 6)
 		{
@@ -64,7 +64,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return m_confInfo.FuncParams.get_Item(5) == 1;
 	}
 
-	protected override int? _0024JHC()
+	protected override int? _0024gmC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -73,7 +73,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return -1;
 	}
 
-	protected override bool _0024kHC()
+	protected override bool _0024GmC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -82,7 +82,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return false;
 	}
 
-	public int _0024GHC()
+	public int _0024dmC()
 	{
 		if (m_confInfo.FuncParams.Count > 8 && m_confInfo.FuncParams.get_Item(8) > 0)
 		{
@@ -91,7 +91,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return 0;
 	}
 
-	protected override int? _0024KHC()
+	protected override int? _0024hmC()
 	{
 		return _0024Eq(10);
 	}

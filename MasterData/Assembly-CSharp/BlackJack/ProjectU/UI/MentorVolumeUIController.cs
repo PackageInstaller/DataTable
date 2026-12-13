@@ -196,7 +196,7 @@ public class MentorVolumeUIController : UIControllerBase
 	{
 		foreach (KeyValuePair<int, HashSet<int>> showedItemId in m_showedItemIds)
 		{
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, out var );
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, out var );
 			if ( != null)
 			{
 				.AddRange(showedItemId.Value);
@@ -206,8 +206,8 @@ public class MentorVolumeUIController : UIControllerBase
 				 = showedItemId.Value.ToList();
 			}
 			 = .Distinct().ToList();
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key);
-			GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, );
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key);
+			GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, );
 		}
 	}
 }

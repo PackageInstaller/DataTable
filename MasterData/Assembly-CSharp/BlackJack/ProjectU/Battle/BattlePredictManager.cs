@@ -28,7 +28,7 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		{
 			for (int i = 0; i < m_predictShow.Count; i++)
 			{
-				Singleton<ParticleManager>.Instance._0024zob(m_predictShow.get_Item(i));
+				Singleton<ParticleManager>.Instance._0024COb(m_predictShow.get_Item(i));
 			}
 			m_predictShow.Clear();
 		}
@@ -96,7 +96,7 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		if (IsValid(_1.m_id))
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1.m_predictedSkillId);
-			int efxId = ((configDataSkillInfo == null || configDataSkillInfo.SkillFlag != 4256) ? ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorEffect) : ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorRangeEffect));
+			int efxId = ((configDataSkillInfo == null || configDataSkillInfo.SkillFlag != 4256) ? ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorEffect) : ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictLockActorRangeEffect));
 			List<Transform> list = new List<Transform>();
 			long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 			{
@@ -137,12 +137,12 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 				return;
 			}
 			List<Transform> list = new List<Transform>();
-			int efxId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
+			int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
 			Vector3 vector = new Vector3(0f, 0.1f, 0f);
 			foreach (Grid2D item2 in _1)
 			{
 				Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item2);
-				Transform item = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+				Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 				{
 					EfxId = efxId,
 					Offset = posFollowGrid2D + vector,
@@ -219,7 +219,7 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		{
 			item2.Value.ForEach((Transform transform) =>
 			{
-				Singleton<ParticleManager>.Instance._0024zob(transform);
+				Singleton<ParticleManager>.Instance._0024COb(transform);
 			});
 			item2.Value.Clear();
 		}
@@ -240,7 +240,7 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 			{
 				m_sceneActorGuardInfoMap.get_Item(actorId).ForEach((Transform transform) =>
 				{
-					Singleton<ParticleManager>.Instance._0024zob(transform);
+					Singleton<ParticleManager>.Instance._0024COb(transform);
 				});
 				m_sceneActorGuardInfoMap.get_Item(actorId).Clear();
 				m_sceneActorGuardInfoMap.Remove(actorId);
@@ -252,11 +252,11 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 			{
 				m_sceneActorGuardInfoMap.set_Item(item3, new List<Transform>());
 				List<BattleGrid> list2 = BattleActorInfoManager.Instance.GetActor(item3).BattleActor._0024Xi();
-				int efxId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
+				int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillPredictGridEffect);
 				foreach (BattleGrid item4 in list2)
 				{
-					Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item4._0024dH());
-					Transform item = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+					Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item4._0024DH());
+					Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 					{
 						EfxId = efxId,
 						Offset = posFollowGrid2D,
@@ -278,7 +278,7 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 		{
 			item2.Value.ForEach((Transform transform) =>
 			{
-				Singleton<ParticleManager>.Instance._0024zob(transform);
+				Singleton<ParticleManager>.Instance._0024COb(transform);
 			});
 			item2.Value.Clear();
 		}
@@ -301,18 +301,18 @@ public class BattlePredictManager : Singleton<BattlePredictManager>
 			int num = configDataCharacterShowInfo.SkillPredictGridEffectFriend;
 			if (num <= 0)
 			{
-				num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectFriend);
+				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectFriend);
 			}
 			int num2 = configDataCharacterShowInfo.SkillPredictGridEffectEnemy;
 			if (num2 <= 0)
 			{
-				num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectEnemy);
+				num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CardSkillPredictGridEffectEnemy);
 			}
 			int efxId = (flag ? num : num2);
 			foreach (BattleGrid item4 in list)
 			{
-				Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item4._0024dH());
-				Transform item = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+				Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(item4._0024DH());
+				Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 				{
 					EfxId = efxId,
 					Offset = posFollowGrid2D,

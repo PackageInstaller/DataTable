@@ -65,7 +65,7 @@ public sealed class ChatReportUIController : UIControllerBase
 	public void UpdateInfo()
 	{
 		m_inputField.text = string.Empty;
-		m_characterLimit = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ComplaintReasonTextMaxCount);
+		m_characterLimit = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ComplaintReasonTextMaxCount);
 		m_inputField.characterLimit = m_characterLimit;
 		for (int i = 0; i < m_reportInfoList.Count; i++)
 		{

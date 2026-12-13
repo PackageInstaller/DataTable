@@ -7,21 +7,21 @@ public class LBXiyouRelicTriggerEffectOnOpenCardPack : LBXiyouRelic, IEventListe
 	{
 	}
 
-	public void _0024jdd(XiyouEvent _1)
+	public void _0024lHd(XiyouEvent _1)
 	{
 		if (_1 is XiyouEventOpenCardPackage)
 		{
-			_0024Znc();
+			_0024Rrc();
 		}
 	}
 
-	private void _0024Znc()
+	private void _0024Rrc()
 	{
-		m_env._0024qke(_0024aNc());
+		m_env._0024kQe(_0024src());
 	}
 
-	private int _0024aNc()
+	private int _0024src()
 	{
-		return _0024Qnc().P1;
+		return _0024Irc().P1;
 	}
 }

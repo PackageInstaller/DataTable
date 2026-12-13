@@ -93,13 +93,29 @@ public class TouchEffectSystem : Singleton<TouchEffectSystem>
 		{
 			return;
 		}
-		for (int i = 0; i < Input.touchCount; i++)
+		for (int i = 0; i < 3; i++)
 		{
-			Touch touch = Input.GetTouch(i);
-			TouchInfo touchInfo = GetTouchInfo(touch.fingerId);
-			touchInfo.phase = touch.phase;
-			touchInfo.position = touch.position;
-			m_tempTouchInfoList.Add(touchInfo);
+			if (Input.GetMouseButtonDown(i))
+			{
+				TouchInfo touchInfo = GetTouchInfo(i);
+				touchInfo.phase = TouchPhase.Began;
+				touchInfo.position = Input.mousePosition;
+				m_tempTouchInfoList.Add(touchInfo);
+			}
+			else if (Input.GetMouseButton(i))
+			{
+				TouchInfo touchInfo2 = GetTouchInfo(i);
+				touchInfo2.phase = TouchPhase.Moved;
+				touchInfo2.position = Input.mousePosition;
+				m_tempTouchInfoList.Add(touchInfo2);
+			}
+			else
+			{
+				TouchInfo touchInfo3 = GetTouchInfo(i);
+				touchInfo3.phase = TouchPhase.Ended;
+				touchInfo3.position = Input.mousePosition;
+				m_tempTouchInfoList.Add(touchInfo3);
+			}
 		}
 		for (int j = 0; j < m_touchInfoList.Count; j++)
 		{
@@ -111,29 +127,29 @@ public class TouchEffectSystem : Singleton<TouchEffectSystem>
 		m_tempTouchInfoList.Clear();
 		for (int num = m_touchInfoList.Count - 1; num >= 0; num--)
 		{
-			TouchInfo touchInfo2 = m_touchInfoList.get_Item(num);
-			switch (touchInfo2.phase)
+			TouchInfo touchInfo4 = m_touchInfoList.get_Item(num);
+			switch (touchInfo4.phase)
 			{
 			case TouchPhase.Began:
 			case TouchPhase.Moved:
 			case TouchPhase.Stationary:
 			{
-				Vector3 vector = m_camera.ScreenToWorldPoint(touchInfo2.position);
+				Vector3 vector = m_camera.ScreenToWorldPoint(touchInfo4.position);
 				vector.z += 10f;
-				if (touchInfo2.touchObj == null)
+				if (touchInfo4.touchObj == null)
 				{
 					CreateClickEffect(vector);
-					touchInfo2.touchObj = m_touchPool.Fetch().obj;
+					touchInfo4.touchObj = m_touchPool.Fetch().obj;
 				}
-				touchInfo2.touchObj.transform.position = vector;
+				touchInfo4.touchObj.transform.position = vector;
 				break;
 			}
 			case TouchPhase.Ended:
 			case TouchPhase.Canceled:
-				if (touchInfo2.touchObj != null)
+				if (touchInfo4.touchObj != null)
 				{
-					m_touchPool.Release(touchInfo2.touchObj);
-					touchInfo2.touchObj = null;
+					m_touchPool.Release(touchInfo4.touchObj);
+					touchInfo4.touchObj = null;
 				}
 				break;
 			}
@@ -156,7 +172,7 @@ public class TouchEffectSystem : Singleton<TouchEffectSystem>
 		obj.transform.position = _1;
 		m_clickObjList.Add(obj);
 		m_clickTimeList.Add(1f);
-		Singleton<EventManager>.Instance._0024RNb(EventID.GlobalFingerClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GlobalFingerClick);
 	}
 
 	public void LogOutStartingTouches()

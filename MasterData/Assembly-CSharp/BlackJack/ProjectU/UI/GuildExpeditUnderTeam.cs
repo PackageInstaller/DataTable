@@ -41,13 +41,13 @@ public class GuildExpeditUnderTeam : MonoBehaviour
 		ProjectUPlayerContext ctx = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (_1 != null && _1 != null && ctx != null && ctx.GamePlayer != null)
 		{
-			bool flag = _1?._0024Bwc(ctx.GamePlayer._0024PeD()) ?? false;
+			bool flag = _1?._0024XaC(ctx.GamePlayer._0024ojD()) ?? false;
 			m_stateCtrl.SetToUIStateExtra(flag ? "GoToBattle" : "Empty");
-			GuildExpeditionFightInfo guildExpeditionFightInfo = _1._0024cwc().Find((GuildExpeditionFightInfo guildExpeditionFightInfo2) => guildExpeditionFightInfo2.UserId == ctx.GamePlayer._0024PeD());
+			GuildExpeditionFightInfo guildExpeditionFightInfo = _1._0024yaC().Find((GuildExpeditionFightInfo guildExpeditionFightInfo2) => guildExpeditionFightInfo2.UserId == ctx.GamePlayer._0024ojD());
 			m_myFightValue.text = ((guildExpeditionFightInfo != null) ? guildExpeditionFightInfo.Fight.ToString() : 0.ToString());
 			for (int num = 0; num < m_heroItems.Length; num++)
 			{
-				m_heroItems[num].ShowCharacterHeadImage(ctx.GamePlayer._0024PeD(), (flag && guildExpeditionFightInfo != null && guildExpeditionFightInfo.Characters.Count > num) ? guildExpeditionFightInfo.Characters.get_Item(num) : 0);
+				m_heroItems[num].ShowCharacterHeadImage(ctx.GamePlayer._0024ojD(), (flag && guildExpeditionFightInfo != null && guildExpeditionFightInfo.Characters.Count > num) ? guildExpeditionFightInfo.Characters.get_Item(num) : 0);
 			}
 		}
 	}

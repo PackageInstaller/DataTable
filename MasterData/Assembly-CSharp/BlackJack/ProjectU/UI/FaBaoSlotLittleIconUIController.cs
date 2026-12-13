@@ -54,7 +54,7 @@ public class FaBaoSlotLittleIconUIController : UIControllerBase
 		m_slotId = _1;
 		m_faBaoActor = _1;
 		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024ZjC(_1, out m_soulType);
+		m_slotInfo = _1._0024wNC(_1, out m_soulType);
 		ShowInternal();
 	}
 
@@ -68,7 +68,7 @@ public class FaBaoSlotLittleIconUIController : UIControllerBase
 		if (!IsUnlock)
 		{
 			int  = 0;
-			bool flag = GameStaticVar.gamePlayer._0024rnD(m_faBaoActor, m_slotConf.GetPointLevelInfo(m_slotInfo.PointLevel + 1).PreCondInfoList, out );
+			bool flag = GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, m_slotConf.GetPointLevelInfo(m_slotInfo.PointLevel + 1).PreCondInfoList, out );
 			m_panelState.SetToUIStateExtra(flag ? "Gray" : "Lock", true);
 			if (!string.IsNullOrEmpty(m_slotConf.SlotIcon))
 			{

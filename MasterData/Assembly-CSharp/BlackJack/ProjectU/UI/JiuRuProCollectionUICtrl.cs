@@ -126,7 +126,7 @@ public class JiuRuProCollectionUICtrl : UIControllerBase
 
 	public void UpdateView(JiuRuProCollectionPanelType _1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024AxD();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
 		if (jiuRuProEntryInfo != null)
 		{
 			m_entryId = jiuRuProEntryInfo.EntryId;

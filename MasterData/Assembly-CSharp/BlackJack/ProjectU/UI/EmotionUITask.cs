@@ -56,9 +56,9 @@ public sealed class EmotionUITask(string _1) : UITask(_1)
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
 			BattleCamp battleCamp = ((BattleStaticVar.hostTeamCamp == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
-			foreach (ControllerId item in Singleton<BattleManager>.Instance.mainBattle._0024YSC(battleCamp))
+			foreach (ControllerId item in Singleton<BattleManager>.Instance.mainBattle._0024bXC(battleCamp))
 			{
-				FormationPlayerInfo formationPlayerInfo = Singleton<BattleManager>.Instance.mainBattle._0024sSC(item);
+				FormationPlayerInfo formationPlayerInfo = Singleton<BattleManager>.Instance.mainBattle._0024UxC(item);
 				if (formationPlayerInfo != null)
 				{
 					text = formationPlayerInfo.UserId;
@@ -212,7 +212,7 @@ public sealed class EmotionUITask(string _1) : UITask(_1)
 			else
 			{
 				OnCloseButtonClick(null);
-				Singleton<EventManager>.Instance._0024SNb(EventID.OnPeakArenaExpressionChatAck, m_playerContext.GamePlayer._0024PeD(), _1);
+				Singleton<EventManager>.Instance._0024wNb(EventID.OnPeakArenaExpressionChatAck, m_playerContext.GamePlayer._0024ojD(), _1);
 			}
 		};
 		peakArenaExpressionReqNetTask.Start();

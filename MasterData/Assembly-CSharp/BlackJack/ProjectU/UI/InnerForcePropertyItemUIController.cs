@@ -29,7 +29,7 @@ public class InnerForcePropertyItemUIController : UIControllerBase
 			ConfigDataInnerForceRefinedProperties configDataInnerForceRefinedProperties = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedProperties((int)_1);
 			if (configDataInnerForceRefinedProperties != null)
 			{
-				m_nameTxt.text = ConfigDataUtils._0024kGb(configDataInnerForceRefinedProperties.NameStrKey);
+				m_nameTxt.text = ConfigDataUtils._0024MGb(configDataInnerForceRefinedProperties.NameStrKey);
 				m_progressImg.sprite = AssetUtility.GetSprite(configDataInnerForceRefinedProperties.Icon);
 				m_progressImg.fillAmount = (float)_1 / ((float)_1 * 1f);
 				m_progressImg.SetNativeSize();

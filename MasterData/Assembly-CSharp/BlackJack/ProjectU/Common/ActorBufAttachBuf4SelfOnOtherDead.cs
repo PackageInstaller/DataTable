@@ -9,25 +9,25 @@ public class ActorBufAttachBuf4SelfOnOtherDead : ActorBufAttachBuf4Self
 	{
 	}
 
-	protected override bool _0024TFC(params object[] _1)
+	protected override bool _0024qkC(params object[] _1)
 	{
 		if (!(_1[0] is BattleActorChar battleActorChar) || battleActorChar == m_owner)
 		{
 			return false;
 		}
-		if (_0024dk() != -1 && Grid2D._0024YEb(battleActorChar._0024pbC(), m_owner._0024pbC()) > _0024dk())
+		if (_0024dk() != -1 && Grid2D._0024afb(battleActorChar._0024lFC(), m_owner._0024lFC()) > _0024dk())
 		{
 			return false;
 		}
-		if (_0024Dk() == 0 && !BattleTeamTypeRelationship._0024FyA(battleActorChar, m_owner))
+		if (_0024Dk() == 0 && !BattleTeamTypeRelationship._0024hyA(battleActorChar, m_owner))
 		{
 			return false;
 		}
-		if (_0024Dk() == 1 && BattleTeamTypeRelationship._0024FyA(battleActorChar, m_owner))
+		if (_0024Dk() == 1 && BattleTeamTypeRelationship._0024hyA(battleActorChar, m_owner))
 		{
 			return false;
 		}
-		if (_0024ek() > 0 && !ActorBufTargetFilter._0024VT(m_owner, battleActorChar, _0024ek(), this))
+		if (_0024ek() > 0 && !ActorBufTargetFilter._0024vT(m_owner, battleActorChar, _0024ek(), this))
 		{
 			return false;
 		}
@@ -44,12 +44,12 @@ public class ActorBufAttachBuf4SelfOnOtherDead : ActorBufAttachBuf4Self
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

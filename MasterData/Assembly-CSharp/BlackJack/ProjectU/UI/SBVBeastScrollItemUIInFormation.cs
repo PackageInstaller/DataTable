@@ -28,10 +28,10 @@ public class SBVBeastScrollItemUIInFormation : UIControllerBase
 	public void RefreshUI(SBSectHuanShouPrefabInstance _1)
 	{
 		m_huanShouPrefabInstance = _1;
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024ege());
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024qme());
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSBSectHuanShouBaseInfo.CharId);
 		m_beastImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
-		int num = _1._0024fge();
+		int num = _1._0024rme();
 		if (num == 0)
 		{
 			m_panImage.SetActiveSafely(_1: false);

@@ -166,7 +166,7 @@ public class BattleCardGameHandUIController : UIControllerBase
 		InitCardDummy();
 		m_refinerSkillBtn.OnClick.AddListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattleRefinerSkillBtnClick);
+			Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattleRefinerSkillBtnClick);
 		});
 		m_manaAreaBtn = m_manaArea.GetComponent<ButtonEx>();
 		if ((bool)m_manaAreaBtn)
@@ -316,7 +316,7 @@ public class BattleCardGameHandUIController : UIControllerBase
 		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[_1.Count];
 		for (int i = 0; i < array.Length; i++)
 		{
-			int num = _1.get_Item(i)._0024NLA();
+			int num = _1.get_Item(i)._0024sLA();
 			int index = Singleton<SouShenBattleClientManager>.Instance.IndexOfHandCard(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, num);
 			CommonUIStateController component = m_animateCardDummyList.get_Item(index).GetComponent<CommonUIStateController>();
 			array[i] = new UIPlayingEffectInfo(component, "MoveToBottom");
@@ -328,14 +328,14 @@ public class BattleCardGameHandUIController : UIControllerBase
 	{
 		for (int i = 0; i < _1.Count; i++)
 		{
-			int num = _1.get_Item(i)._0024NLA();
+			int num = _1.get_Item(i)._0024sLA();
 			int index = Singleton<SouShenBattleClientManager>.Instance.IndexOfHandCard(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, num);
 			m_animateCardDummyList.get_Item(index).SetActiveSafely(_1: false);
 		}
 		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[_1.Count];
 		for (int j = 0; j < array.Length; j++)
 		{
-			int num2 = _1.get_Item(j)._0024NLA();
+			int num2 = _1.get_Item(j)._0024sLA();
 			int index2 = Singleton<SouShenBattleClientManager>.Instance.IndexOfHandCard(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, num2);
 			BattleSouShenHandItemRootUI battleSouShenHandItemRootUI = m_cardItemPool.Allocate(out var _, m_animateCardDummyList.get_Item(index2));
 			battleSouShenHandItemRootUI.SetData(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, num2, true, true);
@@ -518,8 +518,8 @@ public class BattleCardGameHandUIController : UIControllerBase
 		m_heroSkillImage.sprite = AssetUtility.GetSprite(BattleCardGameHelper.PlayerRefinerSkillIcon());
 		int num = BattleCardGameHelper.PlayerRefinerSkillCost();
 		m_heroSkillCostNumText.text = num.ToString();
-		bool flag = BattleCardGameHelper.GetPlayerRefiner()._0024bHA().SpellEffects.IsNullOrEmpty();
-		bool flag2 = BattleCardGameHelper.GetPlayerRefiner()._0024bHA().TalentId.IsNullOrEmpty();
+		bool flag = BattleCardGameHelper.GetPlayerRefiner()._0024yhA().SpellEffects.IsNullOrEmpty();
+		bool flag2 = BattleCardGameHelper.GetPlayerRefiner()._0024yhA().TalentId.IsNullOrEmpty();
 		bool flag3 = flag;
 		string text = (flag3 ? "Passive" : "Cost");
 		m_heroSkillState.SetToUIStateExtra(text);
@@ -528,7 +528,7 @@ public class BattleCardGameHandUIController : UIControllerBase
 			int num2 = BattleCardGameHelper.CardGameCurrentCostLeft();
 			m_heroSkillCostState.SetToUIStateExtra((num2 >= num) ? "Normal" : "Gray");
 		}
-		int num3 = BattleCardGameHelper.GetPlayerRefiner()._0024CHA();
+		int num3 = BattleCardGameHelper.GetPlayerRefiner()._0024ZhA();
 		bool flag4 = num3 > 0;
 		m_cdCover.SetActiveSafely(!flag3 & flag4);
 		m_cdText.text = num3.ToString();

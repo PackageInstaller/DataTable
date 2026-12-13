@@ -167,7 +167,7 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 				getPlayerInfoNetTask.UserReportIds.TryGetValue(userSummary2.UserId, out value);
 				customIntent.SetParam(ParamKey_DisplayInfo, displayInfo);
 				customIntent.SetParam(ParamKey_RecordId, value);
-				CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameTotalScore, GameStaticVar.gamePlayer._0024tfD(), (bool flag) =>
+				CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameTotalScore, GameStaticVar.gamePlayer._0024RkD(), (bool flag) =>
 				{
 					if (_1 != null)
 					{
@@ -276,7 +276,7 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 					m_joinModeIdList.Add(new KeyValuePair<int, int>(botGameDisPlayJoinModeSortId, botGameJoinModeInfoRankKey));
 				}
 			}
-			int num = GameStaticVar.gamePlayer._0024tfD();
+			int num = GameStaticVar.gamePlayer._0024RkD();
 			if (m_uiMode == UIMode.History && CurrentIntent is UIIntentCustom uIIntentCustom)
 			{
 				BotGameChampionRedisInfo classParam = uIIntentCustom.GetClassParam<BotGameChampionRedisInfo>(ParamKey_ChampionRedisInfo);
@@ -285,12 +285,12 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 					num = classParam.EntryId;
 				}
 			}
-			string text = RankingListHelper._0024vkb(RankingListType.RankingListType_BotGameTotalScore, num);
-			RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+			string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameTotalScore, num);
+			RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 			m_rankInfo = rankingListInfo?.PlayerList.Find((RankingListPlayerInfo rankingListPlayerInfo) => rankingListPlayerInfo.UserSummary.UserId == m_userSummary.UserId);
 			m_rank = ((m_rankInfo != null) ? rankingListInfo.PlayerList.IndexOf(m_rankInfo) : (-1));
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
-			m_seasonStage = botGameGSEntryInfo._0024Rfb(GameStaticVar.playerContext.GetCurrServerTime());
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+			m_seasonStage = botGameGSEntryInfo._0024tfb(GameStaticVar.playerContext.GetCurrServerTime());
 		}
 		Dictionary<string, int> myBotUserInfos = BotGameUtility.GetMyBotUserInfos();
 		m_botCount = (myBotUserInfos.ContainsKey(m_userSummary.UserId) ? myBotUserInfos.get_Item(m_userSummary.UserId) : 0);
@@ -357,12 +357,12 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 		Debug.Log("BotGameRecordFormationUITask.OnRecordViewButtonClick");
 		if (m_seasonStage < BotGameSeasonStage.RewardStage)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BotGameRecordLockTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BotGameRecordLockTip), () =>
 			{
 			});
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
 		{
 			new BotGameBattleRecordReqNetTask(m_reportId).Send((BotGameBattleRecordReqNetTask botGameBattleRecordReqNetTask) =>
 			{

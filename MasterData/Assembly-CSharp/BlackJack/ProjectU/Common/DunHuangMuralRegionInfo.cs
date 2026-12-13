@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class DunHuangMuralRegionInfo
 {
 	[CompilerGenerated]
-	private int _0024seA;
+	private int _0024veA;
 
 	[CompilerGenerated]
-	private int _0024SeA;
+	private int _0024VeA;
 
 	[CompilerGenerated]
-	private DunHuangPaintColorRGBInfo _0024teA;
+	private DunHuangPaintColorRGBInfo _0024weA;
 
 	public int RegionId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024seA;
+			return _0024veA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024seA = value;
+			_0024veA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class DunHuangMuralRegionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SeA;
+			return _0024VeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SeA = value;
+			_0024VeA = value;
 		}
 	}
 
@@ -47,16 +47,16 @@ public class DunHuangMuralRegionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024teA;
+			return _0024weA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024teA = value;
+			_0024weA = value;
 		}
 	}
 
-	public DunHuangMuralRegionInfo _0024tGb()
+	public DunHuangMuralRegionInfo _0024VGb()
 	{
 		return new DunHuangMuralRegionInfo
 		{

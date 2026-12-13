@@ -24,11 +24,11 @@ public class AccumulateSelectCardJumpUIController : UIControllerBase
 	[AutoBind("./Text (1)", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_rewardCountText;
 
-	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_AccumulateSelectCard).FirstOrDefault() : null) as ILBAccumulateSelectCardOperationalActivityBase;
+	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_AccumulateSelectCard).FirstOrDefault() : null) as ILBAccumulateSelectCardOperationalActivityBase;
 
 	public void UpdateView()
 	{
-		if (ActivityInfo == null || ActivityInfo._0024Pce() || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OperationalActivity, _1: false))
+		if (ActivityInfo == null || ActivityInfo._0024BIe() || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OperationalActivity, _1: false))
 		{
 			gameObject.SetActiveSafely(_1: false);
 			return;

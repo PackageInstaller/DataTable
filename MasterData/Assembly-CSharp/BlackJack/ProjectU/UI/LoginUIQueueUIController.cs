@@ -45,16 +45,16 @@ public class LoginUIQueueUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_cancelBtn", OnCancelButtonClick);
 		SetButtonClickListener("m_serverBtn", OnServerButtonClick);
-		Singleton<EventManager>.Instance._0024MNb(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
-		Singleton<EventManager>.Instance._0024MNb(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
-		Singleton<EventManager>.Instance._0024MNb(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
+		Singleton<EventManager>.Instance._0024qNb(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
+		Singleton<EventManager>.Instance._0024qNb(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
+		Singleton<EventManager>.Instance._0024qNb(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
 	}
 
 	public override void Clear()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
-		Singleton<EventManager>.Instance._0024pNb(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
-		Singleton<EventManager>.Instance._0024pNb(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
+		Singleton<EventManager>.Instance._0024SNb(EventID.LOGIN_QUEUE_CANCEL_SUCCESS, OnCancelQueue);
+		Singleton<EventManager>.Instance._0024SNb(EventID.LOGIN_QUEUE_QUERY_WAITING, OnWaitQueue);
+		Singleton<EventManager>.Instance._0024SNb(EventID.LOGIN_QUEUE_RETURN_SELECTSERVER, OnReturnSelectServer);
 		base.Clear();
 	}
 
@@ -119,9 +119,9 @@ public class LoginUIQueueUIController : UIControllerBase
 
 	public void Refresh()
 	{
-		m_serverText.text = LoginQueueTask._0024Jvb()._0024mvb().ToString();
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnitMinute);
-		m_timeText.text = LoginQueueTask._0024Jvb()._0024Lvb() + text;
-		m_playerNumText.text = LoginQueueTask._0024Jvb()._0024lvb().ToString();
+		m_serverText.text = LoginQueueTask._0024ovb()._0024Qvb().ToString();
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnitMinute);
+		m_timeText.text = LoginQueueTask._0024ovb()._0024qvb() + text;
+		m_playerNumText.text = LoginQueueTask._0024ovb()._0024Pvb().ToString();
 	}
 }

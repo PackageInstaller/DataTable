@@ -15,14 +15,14 @@ public class ActorBufEffectTargetsCollectorByTargetActor : ActorBufEffectTargets
 		m_checkTargetActor = _1;
 	}
 
-	protected override BattleDir _0024ahC()
+	protected override BattleDir _0024WlC()
 	{
-		return m_buf._0024al()._0024qbC(m_checkTargetActor._0024pbC());
+		return m_buf._0024al()._0024mFC(m_checkTargetActor._0024lFC());
 	}
 
-	protected override BattleGrid _0024BhC()
+	protected override BattleGrid _0024ylC()
 	{
-		return m_targetActor._0024WbC();
+		return m_targetActor._0024SFC();
 	}
 
 	public void _0024FO(BattleActorBase _1, BattleActorBase _1)
@@ -37,6 +37,6 @@ public class ActorBufEffectTargetsCollectorByTargetActor : ActorBufEffectTargets
 
 	public Grid2D _0024gO()
 	{
-		return _0024BhC()._0024dH();
+		return _0024ylC()._0024DH();
 	}
 }

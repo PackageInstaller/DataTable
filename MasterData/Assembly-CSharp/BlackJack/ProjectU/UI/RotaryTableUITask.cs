@@ -312,7 +312,7 @@ public class RotaryTableUITask : UITask
 
 	private void OnRewardPanelClose()
 	{
-		int num = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count();
+		int num = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
 		if (num > m_prevBagSoulCount)
 		{
 			BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
@@ -322,7 +322,7 @@ public class RotaryTableUITask : UITask
 
 	private void UpdateData()
 	{
-		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count();
+		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
 	}
 
 	private void HandleUIAudio()

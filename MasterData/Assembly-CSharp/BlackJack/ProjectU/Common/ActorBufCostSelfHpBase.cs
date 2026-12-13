@@ -11,7 +11,7 @@ public abstract class ActorBufCostSelfHpBase : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		if (m_confInfo.FuncParams.get_Item(0) == 0)
 		{
@@ -20,7 +20,7 @@ public abstract class ActorBufCostSelfHpBase : ActorBufTriggerable
 		}
 		else if (m_confInfo.FuncParams.get_Item(0) == 1)
 		{
-			int num2 = (int)(long)Fix64.Floor(new Fix64(_0024aM()) * new Fix64(m_owner._0024dBC()) / Formula.Fix64_10000);
+			int num2 = (int)(long)Fix64.Floor(new Fix64(_0024aM()) * new Fix64(m_owner._0024zFC()) / Formula.Fix64_10000);
 			_0024Zm(num2);
 		}
 	}
@@ -35,10 +35,10 @@ public abstract class ActorBufCostSelfHpBase : ActorBufTriggerable
 			}
 			if (_0024AM())
 			{
-				m_owner._0024OBC()?.ActiveSkill?._0024kdA(_1);
+				m_owner._0024kgC()?.ActiveSkill?._0024HdA(_1);
 			}
-			((IBattleActorCompOwner)_0024al())._0024tNC()._0024SYC().ActionInitiatorBloodCost += _1;
-			ActorBufTriggerHelper._0024DU(m_owner, _1, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, m_owner, null, m_owner, _1: true);
+			((IBattleActorCompOwner)_0024al())._0024qsC()._0024Udd().ActionInitiatorBloodCost += _1;
+			ActorBufTriggerHelper._0024dU(m_owner, _1, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, m_owner, null, m_owner, _1: true);
 		}
 	}
 

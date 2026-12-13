@@ -17,7 +17,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 
 	protected GamePlayerCompCharacterBase m_compCharacterBase;
 
-	private IGamePlayerCompOperationalActivityBase _0024NLb;
+	private IGamePlayerCompOperationalActivityBase _0024oob;
 
 	protected IGamePlayerConditionBase m_compConditionBase;
 
@@ -47,21 +47,21 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024Uld();
-		m_compBagBase = _0024kPB()._0024ikD<GamePlayerCompBagBase>("Bag");
-		m_compBasicBase = _0024kPB()._0024ikD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharacterBase = _0024kPB()._0024ikD<GamePlayerCompCharacterBase>("Character");
-		_0024NLb = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compGiftStoreBase = _0024kPB()._0024ikD<GamePlayerCompGiftStoreBase>("GiftStore");
-		m_compResourceBase = _0024kPB()._0024ikD<GamePlayerCompResourceBase>("Resource");
+		m_dcBase = _0024fQB()._0024XPd();
+		m_compBagBase = _0024fQB()._0024ypD<GamePlayerCompBagBase>("Bag");
+		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacterBase = _0024fQB()._0024ypD<GamePlayerCompCharacterBase>("Character");
+		_0024oob = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compGiftStoreBase = _0024fQB()._0024ypD<GamePlayerCompGiftStoreBase>("GiftStore");
+		m_compResourceBase = _0024fQB()._0024ypD<GamePlayerCompResourceBase>("Resource");
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
@@ -71,20 +71,20 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			m_dcBase.ResetBackFlowGiftUsedFreeTimes();
 			m_dcBase.SetSelectTimesByMonthCardDailyFree(0);
 		};
-		_0024WCc();
-		m_compEventPipeBase._0024ZMD(this);
+		_0024wfc();
+		m_compEventPipeBase._0024PsD(this);
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
-		_0024OCc();
+		base._0024DUd(_1);
+		_0024ofc();
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -96,22 +96,22 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 	{
 		if (_1.m_eventId == GameEventIdDefine.PlayerLevelUp)
 		{
-			_0024WCc();
+			_0024wfc();
 		}
 	}
 
-	protected void _0024OCc()
+	protected void _0024ofc()
 	{
-		DateTime dateTime = m_compBasicBase._0024Jpd();
+		DateTime dateTime = m_compBasicBase._0024NTd();
 		foreach (KeyValuePair<int, CardPoolInfo> cardPool in m_dcBase.GetCardPools())
 		{
 			CardPoolInfo value = cardPool.Value;
-			DateTime dateTime2 = _0024hRD(cardPool.Key);
+			DateTime dateTime2 = _0024YWD(cardPool.Key);
 			if (value.LastSelectTime < dateTime2)
 			{
 				m_dcBase.SetLastSelectTime(value.Id, dateTime2);
 			}
-			DateTime dateTime3 = _0024HRD(cardPool.Key);
+			DateTime dateTime3 = _0024zWD(cardPool.Key);
 			if (value.LastSelectTime < dateTime3 && dateTime > dateTime3)
 			{
 				m_dcBase.SetLastSelectTime(value.Id, dateTime3);
@@ -119,14 +119,14 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		}
 	}
 
-	protected void _0024pCc()
+	protected void _0024Ofc()
 	{
 		m_dcBase.ClearDailySelectedPoolIds();
 		m_dcBase.ResetBackFlowGiftUsedFreeTimes();
 		m_dcBase.SetSelectTimesByMonthCardDailyFree(0);
 	}
 
-	public bool _0024eRD(int _1, bool _1, DateTime _1, out SelectCardCostTypeResult _1, out int _1)
+	public bool _0024VWD(int _1, bool _1, DateTime _1, out SelectCardCostTypeResult _1, out int _1)
 	{
 		_1 = new SelectCardCostTypeResult();
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
@@ -135,10 +135,10 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			_1 = 3101;
 			return false;
 		}
-		if (_0024PCc(_1))
+		if (_0024pfc(_1))
 		{
-			CardPoolInfo cardPoolInfo = _0024IRD(_1);
-			if (cardPoolInfo != null && cardPoolInfo._0024NKb())
+			CardPoolInfo cardPoolInfo = _0024axD(_1);
+			if (cardPoolInfo != null && cardPoolInfo._0024rKb())
 			{
 				_1 = 3604;
 				return false;
@@ -155,23 +155,23 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			_1 = 3607;
 			return false;
 		}
-		if (!_0024qCc(configDataCardPoolInfo, out _1))
+		if (!_0024Pfc(configDataCardPoolInfo, out _1))
 		{
 			return false;
 		}
-		_1 = _0024FRD(_1, _1, _1);
+		_1 = _0024xWD(_1, _1, _1);
 		if (!_1.CanSelect)
 		{
 			_1 = 3602;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		CardPoolInfo cardPoolInfo2 = _0024QCc(_1);
-		if (cardPoolInfo2._0024LKb() && !cardPoolInfo2._0024nKb().Any())
+		CardPoolInfo cardPoolInfo2 = _0024qfc(_1);
+		if (cardPoolInfo2._0024pKb() && !cardPoolInfo2._0024QKb().Any())
 		{
 			_1 = 3613;
 			return false;
@@ -180,7 +180,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return true;
 	}
 
-	protected bool _0024PCc(int _1)
+	protected bool _0024pfc(int _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		if (configDataCardPoolInfo == null)
@@ -194,30 +194,30 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return false;
 	}
 
-	private bool _0024qCc(ConfigDataCardPoolInfo _1, out int _1)
+	private bool _0024Pfc(ConfigDataCardPoolInfo _1, out int _1)
 	{
 		int iD = _1.ID;
 		if (_1.PoolType == CardPoolType.CardPoolType_Omen)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024NLb._0024Pde(iD);
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024oob._0024BJe(iD);
 			if (iLBOperationalActivityBase == null)
 			{
 				_1 = 3611;
 				return false;
 			}
-			if (iLBOperationalActivityBase._0024lCe())
+			if (iLBOperationalActivityBase._0024xIe())
 			{
 				_1 = 3610;
 				return false;
 			}
-			if (!iLBOperationalActivityBase._0024LCe())
+			if (!iLBOperationalActivityBase._0024XIe())
 			{
 				_1 = 3612;
 				return false;
 			}
 		}
-		DateTime dateTime = m_compBasicBase._0024Jpd();
-		if (_0024hRD(iD) > dateTime || _0024HRD(iD) < dateTime)
+		DateTime dateTime = m_compBasicBase._0024NTd();
+		if (_0024YWD(iD) > dateTime || _0024zWD(iD) < dateTime)
 		{
 			_1 = 3604;
 			return false;
@@ -226,7 +226,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return true;
 	}
 
-	public bool _0024ERD(int _1, IReadOnlyList<int> _1, out int _1)
+	public bool _0024wWD(int _1, IReadOnlyList<int> _1, out int _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		if (configDataCardPoolInfo == null)
@@ -234,17 +234,17 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			_1 = 3101;
 			return false;
 		}
-		if (!_0024qCc(configDataCardPoolInfo, out _1))
+		if (!_0024Pfc(configDataCardPoolInfo, out _1))
 		{
 			return false;
 		}
-		CardPoolInfo cardPoolInfo = _0024QCc(_1);
-		if (!cardPoolInfo._0024LKb())
+		CardPoolInfo cardPoolInfo = _0024qfc(_1);
+		if (!cardPoolInfo._0024pKb())
 		{
 			_1 = 3615;
 			return false;
 		}
-		if (cardPoolInfo._0024nKb().Any())
+		if (cardPoolInfo._0024QKb().Any())
 		{
 			_1 = 3617;
 			return false;
@@ -256,7 +256,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		}
 		int count = _1.Count;
 		int customSelectCountForActivePool = cardPoolInfo.Config.CustomSelectCountForActivePool;
-		int num = cardPoolInfo._0024MKb();
+		int num = cardPoolInfo._0024qKb();
 		if (customSelectCountForActivePool > 0)
 		{
 			if (count != customSelectCountForActivePool && count != num)
@@ -272,7 +272,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		}
 		foreach (int item in _1)
 		{
-			if (!cardPoolInfo._0024mKb().Contains(item))
+			if (!cardPoolInfo._0024PKb().Contains(item))
 			{
 				_1 = 3616;
 				return false;
@@ -282,7 +282,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return true;
 	}
 
-	public bool _0024fRD(int _1, out int _1)
+	public bool _0024WWD(int _1, out int _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		if (configDataCardPoolInfo == null)
@@ -290,22 +290,22 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			_1 = 3101;
 			return false;
 		}
-		if (!_0024qCc(configDataCardPoolInfo, out _1))
+		if (!_0024Pfc(configDataCardPoolInfo, out _1))
 		{
 			return false;
 		}
-		CardPoolInfo cardPoolInfo = _0024QCc(_1);
-		if (!cardPoolInfo._0024LKb())
+		CardPoolInfo cardPoolInfo = _0024qfc(_1);
+		if (!cardPoolInfo._0024pKb())
 		{
 			_1 = 3615;
 			return false;
 		}
-		if (!cardPoolInfo._0024nKb().Any())
+		if (!cardPoolInfo._0024QKb().Any())
 		{
 			_1 = 3613;
 			return false;
 		}
-		if (cardPoolInfo._0024PKb() >= cardPoolInfo._0024qKb())
+		if (cardPoolInfo._0024tKb() >= cardPoolInfo._0024TKb())
 		{
 			_1 = 3618;
 			return false;
@@ -314,7 +314,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return true;
 	}
 
-	public CardPoolInfo _0024QCc(int _1)
+	public CardPoolInfo _0024qfc(int _1)
 	{
 		CardPoolInfo cardPoolInfo = m_dcBase.GetCardPoolInfo(_1);
 		if (cardPoolInfo == null)
@@ -325,19 +325,19 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return cardPoolInfo;
 	}
 
-	protected int _0024rCc(int _1, int _1, int _1, string _1 = null)
+	protected int _0024Qfc(int _1, int _1, int _1, string _1 = null)
 	{
-		BagItem bagItem = m_compBagBase._0024KcD<BagItem>(ItemType.ItemType_Item, _1);
+		BagItem bagItem = m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_Item, _1);
 		if (bagItem == null)
 		{
 			return 0;
 		}
 		int num = Math.Min(_1, bagItem.m_count);
-		m_compBagBase._0024ocD(ItemType.ItemType_Item, _1, num, GameFunctionType.GameFunctionType_CharacterSelect, _1.ToString(), _1);
+		m_compBagBase._0024MhD(ItemType.ItemType_Item, _1, num, GameFunctionType.GameFunctionType_CharacterSelect, _1.ToString(), _1);
 		return num;
 	}
 
-	protected void _0024RCc(int _1, bool _1, DateTime _1, SelectCardCostTypeResult _1)
+	protected void _0024rfc(int _1, bool _1, DateTime _1, SelectCardCostTypeResult _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		int num = (_1 ? 1 : 10);
@@ -347,17 +347,17 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			m_dcBase.AddDailySelectedPoolId(_1);
 			break;
 		case SelectCardCostType.ActivityFreeTen:
-			_0024NLb._0024CDe(_1);
+			_0024oob._0024OJe(_1);
 			break;
 		case SelectCardCostType.SpecialTicket:
 		{
-			string text2 = _0024uCc(_1, _1);
+			string text2 = _0024Tfc(_1, _1);
 			SpecialTicketInfo specialTicketInfo = configDataCardPoolInfo.SpecialTickets.FirstOrDefault((SpecialTicketInfo specialTicketInfo2) => specialTicketInfo2.Ticket == _1.SpecialTicketId);
 			int num5 = ((specialTicketInfo == null || !specialTicketInfo.IsSingle) ? 1 : num);
-			int num6 = _0024rCc(_1, _1.SpecialTicketId, num5, text2);
+			int num6 = _0024Qfc(_1, _1.SpecialTicketId, num5, text2);
 			if (num6 != num5)
 			{
-				_0024MPB("Deduct special ticket not match needCount={0} deductedCount={1}", num5, num6);
+				_0024HQB("Deduct special ticket not match needCount={0} deductedCount={1}", num5, num6);
 			}
 			break;
 		}
@@ -369,20 +369,20 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			break;
 		default:
 		{
-			string text = _0024uCc(_1, _1);
-			int num2 = _0024rCc(_1, configDataCardPoolInfo.Ticket, num, text);
+			string text = _0024Tfc(_1, _1);
+			int num2 = _0024Qfc(_1, configDataCardPoolInfo.Ticket, num, text);
 			int num3 = num - num2;
 			if (num3 > 0)
 			{
 				int num4 = -configDataCardPoolInfo.TicketPrice * num3;
-				m_compBasicBase._0024FDD(CurrencyType.CurrencyType_Crystal, num4, GameFunctionType.GameFunctionType_CharacterSelect, _1.ToString(), _1: false, text);
+				m_compBasicBase._0024eID(CurrencyType.CurrencyType_Crystal, num4, GameFunctionType.GameFunctionType_CharacterSelect, _1.ToString(), _1: false, text);
 			}
 			break;
 		}
 		}
 	}
 
-	public SelectCardCostTypeResult _0024FRD(int _1, bool _1, DateTime _1)
+	public SelectCardCostTypeResult _0024xWD(int _1, bool _1, DateTime _1)
 	{
 		SelectCardCostTypeResult selectCardCostTypeResult = new SelectCardCostTypeResult
 		{
@@ -400,23 +400,23 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			selectCardCostTypeResult.CostType = SelectCardCostType.DailyFirstFree;
 			return selectCardCostTypeResult;
 		}
-		if (_0024NLb._0024mTD(_1, _1, _1, out var _2))
+		if (_0024oob._0024DzD(_1, _1, _1, out var _2))
 		{
 			selectCardCostTypeResult.CostType = SelectCardCostType.ActivityFreeTen;
 			return selectCardCostTypeResult;
 		}
-		if (_0024VCc(_1, _1, _1, selectCardCostTypeResult, out _2))
+		if (_0024vfc(_1, _1, _1, selectCardCostTypeResult, out _2))
 		{
 			return selectCardCostTypeResult;
 		}
-		if (_0024wCc(_1, selectCardCostTypeResult, out _2))
+		if (_0024Vfc(_1, selectCardCostTypeResult, out _2))
 		{
 			return selectCardCostTypeResult;
 		}
 		int num = (_1 ? 1 : 10);
 		foreach (SpecialTicketInfo specialTicket in configDataCardPoolInfo.SpecialTickets)
 		{
-			if (specialTicket.IsSingle == _1 && m_compBagBase._0024ycD(ItemType.ItemType_Item, specialTicket.Ticket, 1))
+			if (specialTicket.IsSingle == _1 && m_compBagBase._0024WhD(ItemType.ItemType_Item, specialTicket.Ticket, 1))
 			{
 				selectCardCostTypeResult.CostType = SelectCardCostType.SpecialTicket;
 				selectCardCostTypeResult.SpecialTicketId = specialTicket.Ticket;
@@ -427,7 +427,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		{
 			foreach (SpecialTicketInfo specialTicket2 in configDataCardPoolInfo.SpecialTickets)
 			{
-				if (specialTicket2.IsSingle && m_compBagBase._0024ycD(ItemType.ItemType_Item, specialTicket2.Ticket, num))
+				if (specialTicket2.IsSingle && m_compBagBase._0024WhD(ItemType.ItemType_Item, specialTicket2.Ticket, num))
 				{
 					selectCardCostTypeResult.CostType = SelectCardCostType.SpecialTicket;
 					selectCardCostTypeResult.SpecialTicketId = specialTicket2.Ticket;
@@ -435,14 +435,14 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 				}
 			}
 		}
-		if (m_compBagBase._0024ycD(ItemType.ItemType_Item, configDataCardPoolInfo.Ticket, num))
+		if (m_compBagBase._0024WhD(ItemType.ItemType_Item, configDataCardPoolInfo.Ticket, num))
 		{
 			selectCardCostTypeResult.CostType = SelectCardCostType.OnlyNormalTicket;
 			return selectCardCostTypeResult;
 		}
-		int num2 = m_compBagBase._0024KcD<BagItem>(ItemType.ItemType_Item, configDataCardPoolInfo.Ticket)?.m_count ?? 0;
+		int num2 = m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_Item, configDataCardPoolInfo.Ticket)?.m_count ?? 0;
 		int num3 = num - num2;
-		if (m_compBasicBase._0024reD(CurrencyType.CurrencyType_Crystal, num3 * configDataCardPoolInfo.TicketPrice))
+		if (m_compBasicBase._0024PjD(CurrencyType.CurrencyType_Crystal, num3 * configDataCardPoolInfo.TicketPrice))
 		{
 			selectCardCostTypeResult.CostType = SelectCardCostType.NormalTicketAndCrystal;
 			return selectCardCostTypeResult;
@@ -451,7 +451,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return selectCardCostTypeResult;
 	}
 
-	public bool _0024sCc(int _1, out int _1)
+	public bool _0024Rfc(int _1, out int _1)
 	{
 		ConfigDataSelectTimesExchangeInfo configDataSelectTimesExchangeInfo = ConfigDataLoader.Instance.GetConfigDataSelectTimesExchangeInfo(_1);
 		if (configDataSelectTimesExchangeInfo == null)
@@ -464,7 +464,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			_1 = 3608;
 			return false;
 		}
-		if (!_0024iRD(configDataSelectTimesExchangeInfo.CardPoolId))
+		if (!_0024ZWD(configDataSelectTimesExchangeInfo.CardPoolId))
 		{
 			_1 = 3604;
 			return false;
@@ -484,7 +484,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return true;
 	}
 
-	public void _0024GRD(int _1)
+	public void _0024yWD(int _1)
 	{
 		int exchangeRewardTimes = m_dcBase.GetExchangeRewardTimes(_1);
 		m_dcBase.SetExchangeRewardTimes(_1, exchangeRewardTimes + 1);
@@ -498,7 +498,7 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		m_dcBase.SetNoExchangeSelectTimesInCurOpen(configDataSelectTimesExchangeInfo.CardPoolId, num - configDataSelectTimesExchangeInfo.NeedSelectTimes);
 	}
 
-	public DateTime _0024hRD(int _1)
+	public DateTime _0024YWD(int _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		if (configDataCardPoolInfo == null)
@@ -508,20 +508,20 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		switch (configDataCardPoolInfo.PoolType)
 		{
 		case CardPoolType.CardPoolType_Omen:
-			return _0024NLb._0024Pde(_1)?._0024FCe() ?? DateTime.MaxValue;
+			return _0024oob._0024BJe(_1)?._0024RIe() ?? DateTime.MaxValue;
 		case CardPoolType.CardPoolType_Activity:
 		{
 			CardPoolInfo cardPoolInfo2 = m_dcBase.GetCardPoolInfo(_1);
-			if (_0024PCc(_1) && cardPoolInfo2 != null && cardPoolInfo2._0024NKb())
+			if (_0024pfc(_1) && cardPoolInfo2 != null && cardPoolInfo2._0024rKb())
 			{
 				return DateTime.MaxValue;
 			}
-			return _0024NLb._0024FTD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024SCc(iLBOperationalActivityBase, _1))?._0024FCe() ?? DateTime.MaxValue;
+			return _0024oob._0024xYD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024sfc(iLBOperationalActivityBase, _1))?._0024RIe() ?? DateTime.MaxValue;
 		}
 		case CardPoolType.CardPoolType_Condition:
 			return m_dcBase.GetCondCardPoolUnlockInfo(_1)?.StartTime ?? DateTime.MaxValue;
 		case CardPoolType.CardPoolType_BackFlow:
-			return _0024NLb._0024FTD(OperationalActivityType.OperationalActivityType_BackFlow, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024tCc(iLBOperationalActivityBase, _1))?._0024FCe() ?? DateTime.MaxValue;
+			return _0024oob._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024Sfc(iLBOperationalActivityBase, _1))?._0024RIe() ?? DateTime.MaxValue;
 		case CardPoolType.CardPoolType_CustomActive:
 		{
 			ConfigDataCardPoolInfo sourcePoolConf = configDataCardPoolInfo.CustomActiveSourcePoolConfig;
@@ -530,18 +530,18 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 				return DateTime.MaxValue;
 			}
 			CardPoolInfo cardPoolInfo = m_dcBase.GetCardPoolInfo(sourcePoolConf.ID);
-			if (cardPoolInfo == null || !cardPoolInfo._0024NKb())
+			if (cardPoolInfo == null || !cardPoolInfo._0024rKb())
 			{
 				return DateTime.MaxValue;
 			}
-			return _0024NLb._0024FTD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024SCc(iLBOperationalActivityBase, sourcePoolConf.ID))?._0024FCe() ?? DateTime.MaxValue;
+			return _0024oob._0024xYD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024sfc(iLBOperationalActivityBase, sourcePoolConf.ID))?._0024RIe() ?? DateTime.MaxValue;
 		}
 		default:
 			return configDataCardPoolInfo.StartTime;
 		}
 	}
 
-	public DateTime _0024HRD(int _1)
+	public DateTime _0024zWD(int _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		if (configDataCardPoolInfo == null)
@@ -551,20 +551,20 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		switch (configDataCardPoolInfo.PoolType)
 		{
 		case CardPoolType.CardPoolType_Omen:
-			return _0024NLb._0024Pde(_1)?._0024gCe() ?? DateTime.MinValue;
+			return _0024oob._0024BJe(_1)?._0024sIe() ?? DateTime.MinValue;
 		case CardPoolType.CardPoolType_Activity:
 		{
 			CardPoolInfo cardPoolInfo2 = m_dcBase.GetCardPoolInfo(_1);
-			if (_0024PCc(_1) && cardPoolInfo2 != null && cardPoolInfo2._0024NKb())
+			if (_0024pfc(_1) && cardPoolInfo2 != null && cardPoolInfo2._0024rKb())
 			{
 				return DateTime.MinValue;
 			}
-			return _0024NLb._0024FTD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024SCc(iLBOperationalActivityBase, _1))?._0024gCe() ?? DateTime.MinValue;
+			return _0024oob._0024xYD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024sfc(iLBOperationalActivityBase, _1))?._0024sIe() ?? DateTime.MinValue;
 		}
 		case CardPoolType.CardPoolType_Condition:
 			return m_dcBase.GetCondCardPoolUnlockInfo(_1)?.EndTime ?? DateTime.MinValue;
 		case CardPoolType.CardPoolType_BackFlow:
-			return _0024NLb._0024FTD(OperationalActivityType.OperationalActivityType_BackFlow, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024tCc(iLBOperationalActivityBase, _1))?._0024gCe() ?? DateTime.MinValue;
+			return _0024oob._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024Sfc(iLBOperationalActivityBase, _1))?._0024sIe() ?? DateTime.MinValue;
 		case CardPoolType.CardPoolType_CustomActive:
 		{
 			ConfigDataCardPoolInfo sourcePoolConf = configDataCardPoolInfo.CustomActiveSourcePoolConfig;
@@ -573,20 +573,20 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 				return DateTime.MinValue;
 			}
 			CardPoolInfo cardPoolInfo = m_dcBase.GetCardPoolInfo(sourcePoolConf.ID);
-			if (cardPoolInfo == null || !cardPoolInfo._0024NKb())
+			if (cardPoolInfo == null || !cardPoolInfo._0024rKb())
 			{
 				return DateTime.MinValue;
 			}
-			return _0024NLb._0024FTD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024SCc(iLBOperationalActivityBase, sourcePoolConf.ID))?._0024gCe() ?? DateTime.MinValue;
+			return _0024oob._0024xYD(OperationalActivityType.OperationalActivityType_SelectCard, (ILBOperationalActivityBase iLBOperationalActivityBase) => _0024sfc(iLBOperationalActivityBase, sourcePoolConf.ID))?._0024sIe() ?? DateTime.MinValue;
 		}
 		default:
 			return configDataCardPoolInfo.EndTime;
 		}
 	}
 
-	private bool _0024SCc(ILBOperationalActivityBase _1, int _1)
+	private bool _0024sfc(ILBOperationalActivityBase _1, int _1)
 	{
-		int num = _1._0024dCe();
+		int num = _1._0024pIe();
 		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(num);
 		if (configDataOperationalActivityInfo == null)
 		{
@@ -599,9 +599,9 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1 == _1;
 	}
 
-	private bool _0024tCc(ILBOperationalActivityBase _1, int _1)
+	private bool _0024Sfc(ILBOperationalActivityBase _1, int _1)
 	{
-		int num = _1._0024dCe();
+		int num = _1._0024pIe();
 		if (ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(num) == null)
 		{
 			return false;
@@ -618,9 +618,9 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return backFlowActivityInfo.OperationalActivityParms.Exists((ActivityParam activityParam) => activityParam != null && activityParam.P1 == _1);
 	}
 
-	public bool _0024iRD(int _1)
+	public bool _0024ZWD(int _1)
 	{
-		DateTime dateTime = m_compBasicBase._0024Jpd();
+		DateTime dateTime = m_compBasicBase._0024NTd();
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		if (configDataCardPoolInfo == null)
 		{
@@ -628,46 +628,46 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		}
 		if (configDataCardPoolInfo.PoolType == CardPoolType.CardPoolType_Omen)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024NLb._0024Pde(_1);
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024oob._0024BJe(_1);
 			if (iLBOperationalActivityBase == null)
 			{
 				return false;
 			}
-			if (iLBOperationalActivityBase._0024lCe())
+			if (iLBOperationalActivityBase._0024xIe())
 			{
 				return false;
 			}
-			if (!iLBOperationalActivityBase._0024LCe())
+			if (!iLBOperationalActivityBase._0024XIe())
 			{
 				return false;
 			}
-			if (dateTime <= iLBOperationalActivityBase._0024FCe())
+			if (dateTime <= iLBOperationalActivityBase._0024RIe())
 			{
 				return false;
 			}
-			if (dateTime >= iLBOperationalActivityBase._0024gCe())
+			if (dateTime >= iLBOperationalActivityBase._0024sIe())
 			{
 				return false;
 			}
 			return true;
 		}
-		if (dateTime >= _0024hRD(_1))
+		if (dateTime >= _0024YWD(_1))
 		{
-			return dateTime <= _0024HRD(_1);
+			return dateTime <= _0024zWD(_1);
 		}
 		return false;
 	}
 
-	public CardPoolInfo _0024IRD(int _1)
+	public CardPoolInfo _0024axD(int _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1) == null)
 		{
 			return null;
 		}
-		return _0024QCc(_1);
+		return _0024qfc(_1);
 	}
 
-	public bool _0024jRD(int _1, bool _1, int _1, int _1, out int _1)
+	public bool _0024AxD(int _1, bool _1, int _1, int _1, out int _1)
 	{
 		if (_1)
 		{
@@ -803,12 +803,12 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 				_1 = 3609;
 				return false;
 			}
-			if (!m_compBagBase._0024ucD(configDataCardPoolExchangeNewInfo.OtherConsumeItems))
+			if (!m_compBagBase._0024ShD(configDataCardPoolExchangeNewInfo.OtherConsumeItems))
 			{
 				_1 = 3002;
 				return false;
 			}
-			if (!m_compBagBase._0024ucD(list))
+			if (!m_compBagBase._0024ShD(list))
 			{
 				_1 = 3002;
 				return false;
@@ -820,8 +820,8 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 					_1 = 3017;
 					return false;
 				}
-				IStaticActor staticActor = m_compCharacterBase._0024ahD(value);
-				if (staticActor == null || !staticActor._0024dGd())
+				IStaticActor staticActor = m_compCharacterBase._0024qmD(value);
+				if (staticActor == null || !staticActor._0024Fld())
 				{
 					_1 = 3017;
 					return false;
@@ -841,12 +841,12 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 				_1 = 3609;
 				return false;
 			}
-			if (!m_compBagBase._0024ucD(configDataCardPoolExchangeInfo.BeforeExchangeItems))
+			if (!m_compBagBase._0024ShD(configDataCardPoolExchangeInfo.BeforeExchangeItems))
 			{
 				_1 = 3002;
 				return false;
 			}
-			if (!m_compConditionBase._0024kkD(configDataCardPoolExchangeInfo.ExchangeCondList, out _1))
+			if (!m_compConditionBase._0024aPD(configDataCardPoolExchangeInfo.ExchangeCondList, out _1))
 			{
 				return false;
 			}
@@ -855,27 +855,27 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return true;
 	}
 
-	public int _0024JRD(int _1)
+	public int _0024bxD(int _1)
 	{
 		return m_dcBase.GetExchangeItemTimes(_1);
 	}
 
-	public int _0024kRD(int _1, int _1, int _1)
+	public int _0024BxD(int _1, int _1, int _1)
 	{
 		return m_dcBase.GetNewExchangeItemTimes(_1, _1, _1);
 	}
 
-	public void _0024KRD(int _1)
+	public void _0024cxD(int _1)
 	{
 		foreach (ItemInfo beforeExchangeItem in ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeInfo(_1).BeforeExchangeItems)
 		{
-			m_compBagBase._0024qcD(beforeExchangeItem, GameFunctionType.GameFunctionType_CardPoolExchange, _1.ToString());
+			m_compBagBase._0024OhD(beforeExchangeItem, GameFunctionType.GameFunctionType_CardPoolExchange, _1.ToString());
 		}
 		int exchangeItemTimes = m_dcBase.GetExchangeItemTimes(_1);
 		m_dcBase.SetExchangeItemTimes(_1, exchangeItemTimes + 1);
 	}
 
-	public void _0024lRD(int _1, int _1, int _1)
+	public void _0024CxD(int _1, int _1, int _1)
 	{
 		ConfigDataCardPoolExchangeNewInfo configDataCardPoolExchangeNewInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeNewInfo(_1);
 		if (_1 > 0)
@@ -886,17 +886,17 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 				ItemId = _1,
 				Count = configDataCardPoolExchangeNewInfo.ItemNum
 			};
-			m_compBagBase._0024qcD(itemInfo, GameFunctionType.GameFunctionType_CardPoolExchange, _1.ToString());
+			m_compBagBase._0024OhD(itemInfo, GameFunctionType.GameFunctionType_CardPoolExchange, _1.ToString());
 		}
 		if (configDataCardPoolExchangeNewInfo.OtherConsumeItems.Count > 0)
 		{
-			m_compBagBase._0024rcD(configDataCardPoolExchangeNewInfo.OtherConsumeItems, GameFunctionType.GameFunctionType_CardPoolExchange, _1.ToString());
+			m_compBagBase._0024PhD(configDataCardPoolExchangeNewInfo.OtherConsumeItems, GameFunctionType.GameFunctionType_CardPoolExchange, _1.ToString());
 		}
 		int newExchangeItemTimes = m_dcBase.GetNewExchangeItemTimes(configDataCardPoolExchangeNewInfo.ID, _1, _1);
 		m_dcBase.SetNewExchangeItemTimes(configDataCardPoolExchangeNewInfo.ID, _1, _1, newExchangeItemTimes + 1);
 	}
 
-	public bool _0024LRD(int _1, out int _1)
+	public bool _0024dxD(int _1, out int _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		if (configDataCardPoolInfo == null)
@@ -914,17 +914,17 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			_1 = 3625;
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(configDataCardPoolInfo.UnLockCondition, out _1))
+		if (!m_compConditionBase._0024aPD(configDataCardPoolInfo.UnLockCondition, out _1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024TCc(int _1)
+	protected void _0024tfc(int _1)
 	{
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
-		DateTime startTime = m_compBasicBase._0024Jpd();
+		DateTime startTime = m_compBasicBase._0024NTd();
 		m_dcBase.SetCondCardPoolUnlockInfo(_1, new CondCardPoolUnlockInfo
 		{
 			StartTime = startTime,
@@ -932,11 +932,11 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		});
 	}
 
-	protected string _0024uCc(int _1, SelectCardCostTypeResult _1)
+	protected string _0024Tfc(int _1, SelectCardCostTypeResult _1)
 	{
 		Dictionary<string, object> dictionary = null;
-		CardPoolInfo cardPoolInfo = _0024IRD(_1);
-		if (cardPoolInfo != null && cardPoolInfo._0024LKb())
+		CardPoolInfo cardPoolInfo = _0024axD(_1);
+		if (cardPoolInfo != null && cardPoolInfo._0024pKb())
 		{
 			if (dictionary == null)
 			{
@@ -979,57 +979,57 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return JsonConvert.SerializeObject(dictionary);
 	}
 
-	protected virtual void _0024Bfe(int _1, bool _1, List<int> _1, DateTime _1, SelectCardCostTypeResult _1)
+	protected virtual void _0024Nle(int _1, bool _1, List<int> _1, DateTime _1, SelectCardCostTypeResult _1)
 	{
 		m_dcBase.IncreaseCardPoolSelectedTimes(_1, _1);
-		m_dcBase.SetLastSelectTime(_1, m_compBasicBase._0024Jpd());
-		_0024RCc(_1, _1, _1, _1);
+		m_dcBase.SetLastSelectTime(_1, m_compBasicBase._0024NTd());
+		_0024rfc(_1, _1, _1, _1);
 		ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
 		int num = (_1 ? 1 : 10);
 		EnumableGameEvent enumableGameEvent = new EnumableGameEvent(GameEventIdDefine.SelectCard, _1, _1 ? 1 : 0, num, 0, 0, 0, _1);
-		_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(enumableGameEvent);
+		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(enumableGameEvent);
 	}
 
-	protected void _0024UCc(int _1, IReadOnlyList<int> _1)
+	protected void _0024ufc(int _1, IReadOnlyList<int> _1)
 	{
 		m_dcBase.SetCustomCardIds(_1, _1);
 		CardPoolInfo cardPoolInfo = m_dcBase.GetCardPoolInfo(_1);
-		if (!_0024PCc(_1) || !cardPoolInfo._0024NKb())
+		if (!_0024pfc(_1) || !cardPoolInfo._0024rKb())
 		{
 			return;
 		}
 		foreach (int item in cardPoolInfo.Config.CustomActivePool)
 		{
-			_0024QCc(item);
+			_0024qfc(item);
 			m_dcBase.SetCustomCardIds(item, _1);
 		}
 	}
 
-	protected void _0024vCc(int _1)
+	protected void _0024Ufc(int _1)
 	{
 		m_dcBase.CustomReset(_1);
-		if (!_0024PCc(_1))
+		if (!_0024pfc(_1))
 		{
 			return;
 		}
 		foreach (int item in m_dcBase.GetCardPoolInfo(_1).Config.CustomActivePool)
 		{
-			_0024QCc(item);
+			_0024qfc(item);
 			m_dcBase.CustomReset(item);
 		}
 	}
 
-	public bool _0024gRD(int _1)
+	public bool _0024XWD(int _1)
 	{
 		return m_dcBase.GetDailySelectedPoolIds().Contains(_1);
 	}
 
-	public void _0024cfe(int _1)
+	public void _0024ole(int _1)
 	{
 		m_dcBase.GMReset(_1);
 	}
 
-	public void _0024Cfe(int _1)
+	public void _0024Ole(int _1)
 	{
 		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
 		if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.ActivityType != OperationalActivityType.OperationalActivityType_BackFlow)
@@ -1044,29 +1044,29 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		foreach (ActivityParam operationalActivityParm in backFlowActivityInfo.OperationalActivityParms)
 		{
 			m_dcBase.ResetBackFlowCardPool(operationalActivityParm.P1);
-			_0024lPB("TryResetBackFlowCardPool ActivityId={0} CardPoolId={1}", _1, operationalActivityParm.P1);
+			_0024gQB("TryResetBackFlowCardPool ActivityId={0} CardPoolId={1}", _1, operationalActivityParm.P1);
 		}
 	}
 
-	public void _0024dfe(int _1, int _1)
+	public void _0024ple(int _1, int _1)
 	{
 		m_dcBase.SetNoExchangeSelectTimesInCurOpen(_1, _1);
 	}
 
-	protected bool _0024VCc(int _1, bool _1, DateTime _1, SelectCardCostTypeResult _1, out int _1)
+	protected bool _0024vfc(int _1, bool _1, DateTime _1, SelectCardCostTypeResult _1, out int _1)
 	{
-		if (_0024NLb._0024ITD())
+		if (_0024oob._0024azD())
 		{
 			_1 = 6924;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024NLb._0024FTD(OperationalActivityType.OperationalActivityType_BackFlow);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024iCe(_1))
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024oob._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(_1))
 		{
 			_1 = 6924;
 			return false;
 		}
-		ConfigDataBackFlowActivity backFlowActivityInfo = ConfigDataLoader.Instance.GetBackFlowActivityInfo(iLBOperationalActivityBase._0024dCe(), BackFlowType.BackFlowType_SelectCardGift);
+		ConfigDataBackFlowActivity backFlowActivityInfo = ConfigDataLoader.Instance.GetBackFlowActivityInfo(iLBOperationalActivityBase._0024pIe(), BackFlowType.BackFlowType_SelectCardGift);
 		if (backFlowActivityInfo == null)
 		{
 			_1 = 6924;
@@ -1080,12 +1080,12 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 			{
 				continue;
 			}
-			GiftStoreItem giftStoreItem = m_compGiftStoreBase._0024TTD(configDataGiftStoreItemInfo.ID);
+			GiftStoreItem giftStoreItem = m_compGiftStoreBase._0024lzD(configDataGiftStoreItemInfo.ID);
 			if (giftStoreItem == null)
 			{
 				continue;
 			}
-			DateTime dateTime = UnnaturalTimeCalculator._0024RMb(giftStoreItem.BoughtTime).AddDays(configDataBackFlowCardPoolGiftItemInfo.DurationDays);
+			DateTime dateTime = UnnaturalTimeCalculator._0024vMb(giftStoreItem.BoughtTime).AddDays(configDataBackFlowCardPoolGiftItemInfo.DurationDays);
 			if (!(_1 >= dateTime))
 			{
 				Dictionary<int, int> backFlowGiftId2UsedFreeTimes = m_dcBase.GetBackFlowGiftId2UsedFreeTimes();
@@ -1105,14 +1105,14 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return false;
 	}
 
-	protected bool _0024wCc(bool _1, SelectCardCostTypeResult _1, out int _1)
+	protected bool _0024Vfc(bool _1, SelectCardCostTypeResult _1, out int _1)
 	{
 		if (!_1)
 		{
 			_1 = 3626;
 			return false;
 		}
-		int num = m_compResourceBase._0024JuD(MonthCardEffectType.MonthCardEffectType_DailyFreeSingleSelectCard);
+		int num = m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_DailyFreeSingleSelectCard);
 		if (num <= 0)
 		{
 			_1 = 3627;
@@ -1129,14 +1129,14 @@ public class GamePlayerCompSelectCardBase : GamePlayerCompBase, IGamePlayerCompS
 		return true;
 	}
 
-	private void _0024WCc()
+	private void _0024wfc()
 	{
 		foreach (KeyValuePair<int, ConfigDataCardPoolInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCardPoolInfo())
 		{
 			ConfigDataCardPoolInfo value = item.Value;
-			if (value.PoolType == CardPoolType.CardPoolType_Condition && !value.NeedManualUnlock && m_dcBase.GetCondCardPoolUnlockInfo(value.ID) == null && m_compConditionBase._0024kkD(value.UnLockCondition, out var _))
+			if (value.PoolType == CardPoolType.CardPoolType_Condition && !value.NeedManualUnlock && m_dcBase.GetCondCardPoolUnlockInfo(value.ID) == null && m_compConditionBase._0024aPD(value.UnLockCondition, out var _))
 			{
-				DateTime startTime = m_compBasicBase._0024Jpd();
+				DateTime startTime = m_compBasicBase._0024NTd();
 				m_dcBase.SetCondCardPoolUnlockInfo(value.ID, new CondCardPoolUnlockInfo
 				{
 					StartTime = startTime,

@@ -110,15 +110,15 @@ public class TeamCampSceneTask : MapSceneTaskBase
 	public TeamCampSceneTask(string _1)
 		: base(_1)
 	{
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
-		Singleton<EventManager>.Instance._0024MNb(EventID.TeamCamp_HideHighlight, OnHideHighlight);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
+		Singleton<EventManager>.Instance._0024qNb(EventID.TeamCamp_HideHighlight, OnHideHighlight);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
-		Singleton<EventManager>.Instance._0024pNb(EventID.TeamCamp_HideHighlight, OnHideHighlight);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.TeamCamp_ShowHighlight, OnShowHighlight);
+		Singleton<EventManager>.Instance._0024SNb(EventID.TeamCamp_HideHighlight, OnHideHighlight);
 	}
 
 	private void OnShowHighlight(int _1, int _1)
@@ -192,7 +192,7 @@ public class TeamCampSceneTask : MapSceneTaskBase
 		m_memberList.Clear();
 		if (_1 != null)
 		{
-			m_memberList.AddRange(_1._0024Zdd());
+			m_memberList.AddRange(_1._0024Bid());
 		}
 		for (int i = 0; i < m_slotList.Count; i++)
 		{

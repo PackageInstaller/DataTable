@@ -7,18 +7,18 @@ public class BattleCompFight4CutScene : BattleCompFightBase
 	{
 	}
 
-	public override void _0024gzc()
+	public override void _0024cDC()
 	{
-		_0024mQA((BattleTeamBase battleTeamBase) =>
+		_0024OQA((BattleTeamBase battleTeamBase) =>
 		{
-			battleTeamBase._0024zHA();
+			battleTeamBase._0024wHA();
 		});
 	}
 
-	public override void _0024Gzc(uint _1)
+	public override void _0024CDC(uint _1)
 	{
 		m_currTime += _1;
-		if (!_0024BQA())
+		if (!_0024eQA())
 		{
 			m_state = BattleFightState.BattleEnd;
 		}

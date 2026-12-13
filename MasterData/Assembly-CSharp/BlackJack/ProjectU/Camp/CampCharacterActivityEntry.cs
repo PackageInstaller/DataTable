@@ -56,7 +56,7 @@ public class CampCharacterActivityEntry : CampCharacter
 
 	public static bool IsSpringFestivalActivityOpen(bool _1)
 	{
-		bool flag = OperateActivityUIUtil.IsActivityOpen(GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestival));
+		bool flag = OperateActivityUIUtil.IsActivityOpen(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival));
 		if (!flag & _1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
@@ -68,8 +68,8 @@ public class CampCharacterActivityEntry : CampCharacter
 	{
 		if (IsSpringFestivalActivityOpen(_1: true))
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestival);
-			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P2);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival);
+			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P2);
 			if (((configDataSpringFestivalInfo != null) ? configDataSpringFestivalInfo.UITaskName : "").Equals("FestivalSpUITask"))
 			{
 				FestivalSpUITask.StartUITask(_1, _1);

@@ -8,131 +8,45 @@ namespace BlackJack.ProjectU.Common;
 public class GuildMemberInfo
 {
 	[CompilerGenerated]
-	private string _0024QIA;
+	private string _0024TIA;
 
 	[CompilerGenerated]
-	private UserSummary _0024rIA;
-
-	[CompilerGenerated]
-	private int _0024RIA;
-
-	[CompilerGenerated]
-	private GuildTitle _0024sIA;
-
-	[CompilerGenerated]
-	private DateTime _0024SIA;
-
-	[CompilerGenerated]
-	private int _0024tIA;
-
-	[CompilerGenerated]
-	private int _0024TIA;
-
-	[CompilerGenerated]
-	private int _0024uIA;
+	private UserSummary _0024uIA;
 
 	[CompilerGenerated]
 	private int _0024UIA;
 
 	[CompilerGenerated]
-	private int _0024vIA;
+	private GuildTitle _0024vIA;
 
 	[CompilerGenerated]
-	private int _0024VIA;
+	private DateTime _0024VIA;
 
 	[CompilerGenerated]
-	private bool _0024wIA;
+	private int _0024wIA;
 
 	[CompilerGenerated]
-	private bool _0024WIA;
+	private int _0024WIA;
+
+	[CompilerGenerated]
+	private int _0024xIA;
+
+	[CompilerGenerated]
+	private int _0024XIA;
+
+	[CompilerGenerated]
+	private int _0024yIA;
+
+	[CompilerGenerated]
+	private int _0024YIA;
+
+	[CompilerGenerated]
+	private bool _0024zIA;
+
+	[CompilerGenerated]
+	private bool _0024ZIA;
 
 	public string UserId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024QIA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024QIA = value;
-		}
-	}
-
-	public UserSummary Summary
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024rIA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024rIA = value;
-		}
-	}
-
-	public int EnergyConsume
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024RIA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024RIA = value;
-		}
-	}
-
-	public int ActivityPoint => EnergyConsume + GuildBattleWeekScore / ConfigDataLoader.Instance.GetGuildActivityExchangeRatio();
-
-	public GuildTitle Title
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024sIA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024sIA = value;
-		}
-	}
-
-	public DateTime JoinTime
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024SIA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024SIA = value;
-		}
-	}
-
-	public int WeekDonationCrystal
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024tIA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024tIA = value;
-		}
-	}
-
-	public int WeekDonationItem
 	{
 		[CompilerGenerated]
 		get
@@ -146,7 +60,7 @@ public class GuildMemberInfo
 		}
 	}
 
-	public int GuildBattleWeekScore
+	public UserSummary Summary
 	{
 		[CompilerGenerated]
 		get
@@ -160,7 +74,7 @@ public class GuildMemberInfo
 		}
 	}
 
-	public int GuildBattleSeasonScore
+	public int EnergyConsume
 	{
 		[CompilerGenerated]
 		get
@@ -174,7 +88,9 @@ public class GuildMemberInfo
 		}
 	}
 
-	public int GuildBattleStageBattleTimes
+	public int ActivityPoint => EnergyConsume + GuildBattleWeekScore / ConfigDataLoader.Instance.GetGuildActivityExchangeRatio();
+
+	public GuildTitle Title
 	{
 		[CompilerGenerated]
 		get
@@ -188,7 +104,7 @@ public class GuildMemberInfo
 		}
 	}
 
-	public int GuildBattleSeasonBattleTimes
+	public DateTime JoinTime
 	{
 		[CompilerGenerated]
 		get
@@ -202,7 +118,7 @@ public class GuildMemberInfo
 		}
 	}
 
-	public bool IsJoinCurrentStage
+	public int WeekDonationCrystal
 	{
 		[CompilerGenerated]
 		get
@@ -216,7 +132,7 @@ public class GuildMemberInfo
 		}
 	}
 
-	public bool IsUrgeAttack
+	public int WeekDonationItem
 	{
 		[CompilerGenerated]
 		get
@@ -227,6 +143,90 @@ public class GuildMemberInfo
 		set
 		{
 			_0024WIA = value;
+		}
+	}
+
+	public int GuildBattleWeekScore
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024xIA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024xIA = value;
+		}
+	}
+
+	public int GuildBattleSeasonScore
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024XIA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024XIA = value;
+		}
+	}
+
+	public int GuildBattleStageBattleTimes
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024yIA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024yIA = value;
+		}
+	}
+
+	public int GuildBattleSeasonBattleTimes
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024YIA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024YIA = value;
+		}
+	}
+
+	public bool IsJoinCurrentStage
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024zIA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024zIA = value;
+		}
+	}
+
+	public bool IsUrgeAttack
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ZIA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ZIA = value;
 		}
 	}
 }

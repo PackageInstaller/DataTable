@@ -240,7 +240,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		{
 			if (m_curSelectedHeadPortraitItem == 0)
 			{
-				return m_playerContext.GamePlayer._0024ydD();
+				return m_playerContext.GamePlayer._0024WiD();
 			}
 			return m_curSelectedHeadPortraitItem;
 		}
@@ -291,12 +291,12 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 			_1 = _2.ID;
 			return true;
 		}
-		if (m_curPanelType == PlayerInfoHeadIconPanelType.HeadFrame && PlayerInfoHeadSuitUIUtility.TryGetSuitByHeadFrame((m_curSelectedHeadFrameItem != 0) ? m_curSelectedHeadFrameItem : m_playerContext.GamePlayer._0024YdD(), out _2))
+		if (m_curPanelType == PlayerInfoHeadIconPanelType.HeadFrame && PlayerInfoHeadSuitUIUtility.TryGetSuitByHeadFrame((m_curSelectedHeadFrameItem != 0) ? m_curSelectedHeadFrameItem : m_playerContext.GamePlayer._0024xiD(), out _2))
 		{
 			_1 = _2.ID;
 			return true;
 		}
-		if (m_curPanelType == PlayerInfoHeadIconPanelType.Nameplate && PlayerInfoHeadSuitUIUtility.TryGetSuitByNameplate((m_curSelectedNameplateItem != 0) ? m_curSelectedNameplateItem : m_playerContext.GamePlayer._0024OSD().EquipTitleId, out _2))
+		if (m_curPanelType == PlayerInfoHeadIconPanelType.Nameplate && PlayerInfoHeadSuitUIUtility.TryGetSuitByNameplate((m_curSelectedNameplateItem != 0) ? m_curSelectedNameplateItem : m_playerContext.GamePlayer._0024gyD().EquipTitleId, out _2))
 		{
 			_1 = _2.ID;
 			return true;
@@ -340,7 +340,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		m_headToggleBG4.SetActiveSafely(_1: true);
 		m_setButton.SetActiveSafely(_1: false);
 		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_TiandiJourneyTitle, out );
+		bool flag = GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_TiandiJourneyTitle, out );
 		m_nameTagToggle.SetActiveSafely(flag);
 		m_headFilterCtrl = GameObjectUtility.AddControllerToGameObject<CharacterFiltrateSimpleUIController>(m_headFilterPanel);
 		m_headFilterCtrl.SetPanelInfo(null, typeof(Rarity), typeof(ActorGender));
@@ -418,14 +418,14 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 	{
 		if (_1)
 		{
-			IEnumerable<IStaticActor> enumerable = m_playerContext.GamePlayer._0024AhD();
+			IEnumerable<IStaticActor> enumerable = m_playerContext.GamePlayer._0024QmD();
 			m_allHeadIds.Clear();
 			if (m_curPanelType == PlayerInfoHeadIconPanelType.HeadPortrait)
 			{
 				m_tmpHeadIds.Clear();
 				foreach (IStaticActor item in enumerable)
 				{
-					m_tmpHeadIds.Add(item._0024QeC());
+					m_tmpHeadIds.Add(item._0024MIC());
 				}
 				m_headFilterCtrl.GetFilterResult(m_tmpHeadIds, m_allHeadIds);
 			}
@@ -463,7 +463,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		{
 			text = ((configDataCustomizedHeadInfo != null) ? configDataCustomizedHeadInfo.NameStrKey : string.Empty);
 		}
-		return ConfigDataUtils._0024kGb(text);
+		return ConfigDataUtils._0024MGb(text);
 	}
 
 	private void OnHeadortraitPoolObjectCreated(string _1, GameObject _1)
@@ -521,7 +521,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		m_hasGroupId.Clear();
 		m_tmpShowConf.Clear();
 		Dictionary<int, ConfigDataHeadFrameInfo> allConfigDataHeadFrameInfo = ConfigDataLoader.Instance.GetAllConfigDataHeadFrameInfo();
-		m_hasFrameInfo = GameStaticVar.gamePlayer._0024DED().ToList();
+		m_hasFrameInfo = GameStaticVar.gamePlayer._0024cJD().ToList();
 		foreach (KeyValuePair<int, ConfigDataHeadFrameInfo> item in allConfigDataHeadFrameInfo)
 		{
 			if (!item.Value.IsHide)
@@ -601,7 +601,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 
 	private void OnFrameItemNeedFill(UIControllerBase _1)
 	{
-		int num = ((m_curSelectedHeadFrameItem != 0) ? m_curSelectedHeadFrameItem : m_playerContext.GamePlayer._0024YdD());
+		int num = ((m_curSelectedHeadFrameItem != 0) ? m_curSelectedHeadFrameItem : m_playerContext.GamePlayer._0024xiD());
 		PlayerInfoHeadFrameItemUIController playerInfoHeadFrameItemUIController = _1 as PlayerInfoHeadFrameItemUIController;
 		if (playerInfoHeadFrameItemUIController == null)
 		{
@@ -616,7 +616,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 			}
 			int iD = m_confShowList.get_Item(itemIndex).ID;
 			bool flag = iD == num;
-			playerInfoHeadFrameItemUIController.UpdateItemInfo(iD, m_playerContext.GamePlayer._0024DED().Contains(iD), flag);
+			playerInfoHeadFrameItemUIController.UpdateItemInfo(iD, m_playerContext.GamePlayer._0024cJD().Contains(iD), flag);
 		}
 		else
 		{
@@ -687,8 +687,8 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 
 	private void OnPetItemNeedFill(UIControllerBase _1)
 	{
-		IEnumerable<int> source = m_playerContext.GamePlayer._0024EED();
-		int num = ((m_curPetItemCtrl != 0) ? m_curPetItemCtrl : m_playerContext.GamePlayer._0024lDD());
+		IEnumerable<int> source = m_playerContext.GamePlayer._0024dJD();
+		int num = ((m_curPetItemCtrl != 0) ? m_curPetItemCtrl : m_playerContext.GamePlayer._0024JID());
 		PlayerInfoPetItemUIController playerInfoPetItemUIController = _1 as PlayerInfoPetItemUIController;
 		if (playerInfoPetItemUIController == null)
 		{
@@ -717,7 +717,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 
 	private bool CheckPetIdCanShow(ConfigDataPetInfo _1)
 	{
-		IEnumerable<int> enumerable = m_playerContext.GamePlayer._0024EED();
+		IEnumerable<int> enumerable = m_playerContext.GamePlayer._0024dJD();
 		if (_1.IsHide)
 		{
 			return false;
@@ -743,7 +743,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		{
 			return false;
 		}
-		string text = ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_SpiecalPetIDlist);
+		string text = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_SpiecalPetIDlist);
 		string[] array = text.Split(new string[1] { "/" }, StringSplitOptions.RemoveEmptyEntries);
 		if (array.Length == 0)
 		{
@@ -768,7 +768,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		{
 			return 0;
 		}
-		int num = gamePlayer._0024ydD();
+		int num = gamePlayer._0024WiD();
 		bool flag = num == _1;
 		bool flag2 = num == _1;
 		if (flag != flag2)
@@ -779,7 +779,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 			}
 			return -1;
 		}
-		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(gamePlayer._0024XdD(), gamePlayer._0024zdD());
+		ConfigDataCharacterShowInfo characterShowInfoByHeadIcon = UIUtility.GetCharacterShowInfoByHeadIcon(gamePlayer._0024wiD(), gamePlayer._0024XiD());
 		bool flag3 = characterShowInfoByHeadIcon != null && characterShowInfoByHeadIcon.OwnerCharId == _1;
 		bool flag4 = characterShowInfoByHeadIcon != null && characterShowInfoByHeadIcon.OwnerCharId == _1;
 		if (flag3 != flag4)
@@ -800,12 +800,12 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 			}
 			return -1;
 		}
-		IStaticActor staticActor = gamePlayer._0024ahD(_1);
-		IStaticActor staticActor2 = gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = gamePlayer._0024qmD(_1);
+		IStaticActor staticActor2 = gamePlayer._0024qmD(_1);
 		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(_1);
 		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo2 = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(_1);
-		Rarity rarity = staticActor?._0024IbC() ?? configDataCustomizedHeadInfo?.Rarity ?? Rarity.Rarity_N;
-		Rarity rarity2 = staticActor2?._0024IbC() ?? configDataCustomizedHeadInfo2?.Rarity ?? Rarity.Rarity_N;
+		Rarity rarity = staticActor?._0024EFC() ?? configDataCustomizedHeadInfo?.Rarity ?? Rarity.Rarity_N;
+		Rarity rarity2 = staticActor2?._0024EFC() ?? configDataCustomizedHeadInfo2?.Rarity ?? Rarity.Rarity_N;
 		if (rarity != rarity2)
 		{
 			return rarity2 - rarity;
@@ -817,7 +817,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 	{
 		Dictionary<int, ConfigDataNameplateInfo> allConfigDataNameplateInfo = ConfigDataLoader.Instance.GetAllConfigDataNameplateInfo();
 		m_nameplateInfos.Clear();
-		IList<int> unlocked = GameStaticVar.gamePlayer._0024ReD();
+		IList<int> unlocked = GameStaticVar.gamePlayer._0024qjD();
 		foreach (KeyValuePair<int, ConfigDataNameplateInfo> item in allConfigDataNameplateInfo)
 		{
 			if (!item.Value.IsHide)
@@ -835,7 +835,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		});
 		if (m_curSelectedNameplateItem == 0)
 		{
-			m_curSelectedNameplateItem = m_playerContext.GamePlayer._0024OSD().EquipTitleId;
+			m_curSelectedNameplateItem = m_playerContext.GamePlayer._0024gyD().EquipTitleId;
 		}
 		m_nameTagScrollView.totalCount = m_nameplateInfos.Count;
 		Vector2 normalizedPosition = m_nameTagScrollView.normalizedPosition;
@@ -873,8 +873,8 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 
 	private void OnNameplateNeedFill(UIControllerBase _1)
 	{
-		IList<int> list = m_playerContext.GamePlayer._0024ReD();
-		HashSet<int> hashSet = m_playerContext.GamePlayer._0024VeD();
+		IList<int> list = m_playerContext.GamePlayer._0024qjD();
+		HashSet<int> hashSet = m_playerContext.GamePlayer._0024ujD();
 		PlayerInfoNameplateUIController playerInfoNameplateUIController = _1 as PlayerInfoNameplateUIController;
 		if (playerInfoNameplateUIController == null)
 		{
@@ -939,7 +939,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		m_changeButton.SetActiveSafely(_1: false);
 		m_twoButtonsGroup.SetActiveSafely(_1: false);
 		m_LimitTimeText.SetActiveSafely(_1: false);
-		IEnumerable<int> source = m_playerContext.GamePlayer._0024DED();
+		IEnumerable<int> source = m_playerContext.GamePlayer._0024cJD();
 		num = CurSelectedHeadPortraitItem;
 		text = GetHeadIconName(num);
 		UIUtility.SetSmallHeadIcon(m_charImage, m_charBgImage, num);
@@ -951,15 +951,15 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		{
 			UIUtility.SetSelfPlayerHeadFrame(m_previewHeadFrameTransform, m_curSelectedHeadFrameItem);
 			configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(m_curSelectedHeadFrameItem);
-			text2 = ConfigDataUtils._0024kGb(configDataHeadFrameInfo.NameStrKey);
-			text3 = ConfigDataUtils._0024kGb(configDataHeadFrameInfo.DescStrKey);
+			text2 = ConfigDataUtils._0024MGb(configDataHeadFrameInfo.NameStrKey);
+			text3 = ConfigDataUtils._0024MGb(configDataHeadFrameInfo.DescStrKey);
 			m_bottomBuutonExchange.SetToUIStateExtra((configDataHeadFrameInfo.PeakArenaSeasonId != 0) ? "TwoButtons" : "OneButton");
 			bool flag = source.Contains(m_curSelectedHeadFrameItem);
 			m_changeButton_1.SetActiveSafely(flag);
 			m_changeButton_1Ctr.SetToUIStateExtra("Change");
 			m_changeButton.SetActiveSafely((configDataHeadFrameInfo.PeakArenaSeasonId == 0) & flag);
 			m_scoreButton.SetActiveSafely(flag);
-			bool flag2 = GameStaticVar.gamePlayer._0024meD(PeakArenaFlag.HeadIcon);
+			bool flag2 = GameStaticVar.gamePlayer._0024KjD(PeakArenaFlag.HeadIcon);
 			if (flag)
 			{
 				m_scoreCtr.SetToUIStateExtra(flag2 ? "Show" : "Hide");
@@ -967,13 +967,13 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		}
 		else
 		{
-			int num2 = ((m_playerContext.GamePlayer._0024YdD() == 0) ? 1 : m_playerContext.GamePlayer._0024YdD());
+			int num2 = ((m_playerContext.GamePlayer._0024xiD() == 0) ? 1 : m_playerContext.GamePlayer._0024xiD());
 			UIUtility.SetSelfPlayerHeadFrame(m_previewHeadFrameTransform, num2);
 			configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(num2);
 			if (configDataHeadFrameInfo != null)
 			{
-				text2 = ConfigDataUtils._0024kGb(configDataHeadFrameInfo.NameStrKey);
-				text3 = ConfigDataUtils._0024kGb(configDataHeadFrameInfo.DescStrKey);
+				text2 = ConfigDataUtils._0024MGb(configDataHeadFrameInfo.NameStrKey);
+				text3 = ConfigDataUtils._0024MGb(configDataHeadFrameInfo.DescStrKey);
 			}
 		}
 		if (IsCurHeadToggle)
@@ -1016,7 +1016,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		SetToggleState(m_frameToggle.gameObject, _1: false);
 		SetToggleState(m_nameTagToggle.gameObject, _1: false);
 		m_panelStateCtrl.SetToUIStateExtra("XiangRui");
-		IEnumerable<int> source = m_playerContext.GamePlayer._0024EED();
+		IEnumerable<int> source = m_playerContext.GamePlayer._0024dJD();
 		m_petQualityImage.SetActiveSafely(_1: false);
 		m_charBgImage.SetActiveSafely(_1: false);
 		m_limitedGroup.SetActiveSafely(_1: false);
@@ -1025,7 +1025,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		m_petDestText.text = "";
 		if (m_curPetItemCtrl == 0)
 		{
-			m_curPetItemCtrl = m_playerContext.GamePlayer._0024lDD();
+			m_curPetItemCtrl = m_playerContext.GamePlayer._0024JID();
 		}
 		if (m_curPetItemCtrl != 0)
 		{
@@ -1037,8 +1037,8 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 				return;
 			}
 			m_petImage.sprite = AssetUtility.GetSprite(configDataPetInfo.Image);
-			m_nameTextXiangRui.text = ConfigDataUtils._0024kGb(configDataPetInfo.NameStrKey);
-			m_petDestText.text = ConfigDataUtils._0024kGb(configDataPetInfo.DescStrKey);
+			m_nameTextXiangRui.text = ConfigDataUtils._0024MGb(configDataPetInfo.NameStrKey);
+			m_petDestText.text = ConfigDataUtils._0024MGb(configDataPetInfo.DescStrKey);
 			bool flag = source.Contains(curPetItemCtrl);
 			m_changeButton.SetActiveSafely(flag);
 		}
@@ -1056,13 +1056,13 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 		m_fameDestText.text = "";
 		m_panelStateCtrl.SetToUIStateExtra("NameTag");
 		m_LimitTimeText.SetActiveSafely(_1: false);
-		IList<int> list = m_playerContext.GamePlayer._0024ReD();
-		int equipTitleId = m_playerContext.GamePlayer._0024OSD().EquipTitleId;
+		IList<int> list = m_playerContext.GamePlayer._0024qjD();
+		int equipTitleId = m_playerContext.GamePlayer._0024gyD().EquipTitleId;
 		if (m_curSelectedNameplateItem != 0 && ConfigDataLoader.Instance.GetConfigDataNameplateInfo(m_curSelectedNameplateItem) != null)
 		{
 			ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(m_curSelectedNameplateItem);
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataNameplateInfo.NameStrKey);
-			m_fameDestText.text = ConfigDataUtils._0024kGb(configDataNameplateInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataNameplateInfo.NameStrKey);
+			m_fameDestText.text = ConfigDataUtils._0024MGb(configDataNameplateInfo.DescStrKey);
 			UIUtility.SetPlayerNameplate(m_nameTagDummy, configDataNameplateInfo.ID);
 			m_changeButton.SetActiveSafely(list.Contains(configDataNameplateInfo.ID) && m_curSelectedNameplateItem != equipTitleId);
 			DateTime  = DateTime.MinValue;
@@ -1072,7 +1072,7 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 			if (flag)
 			{
 				m_LimitTimeText.SetActiveSafely(_1: true);
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PlayerCardNameTip1);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PlayerCardNameTip1);
 				m_LimitTimeText.text = string.Format(format, .Month, .Day, .Hour, .Minute, _2.Month, _2.Day, _2.Hour, _2.Minute);
 			}
 		}
@@ -1127,13 +1127,13 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 	private void ChangeHeadFrameAndPortrait()
 	{
 		int curSelectedHeadPortraitItem = CurSelectedHeadPortraitItem;
-		int num = ((m_curSelectedHeadFrameItem != 0) ? m_curSelectedHeadFrameItem : m_playerContext.GamePlayer._0024YdD());
-		if (!m_playerContext.GamePlayer._0024DED().Contains(num))
+		int num = ((m_curSelectedHeadFrameItem != 0) ? m_curSelectedHeadFrameItem : m_playerContext.GamePlayer._0024xiD());
+		if (!m_playerContext.GamePlayer._0024cJD().Contains(num))
 		{
 			ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(num);
-			if (configDataHeadFrameInfo != null && !string.IsNullOrEmpty(ConfigDataUtils._0024kGb(configDataHeadFrameInfo.SourceStrKey)))
+			if (configDataHeadFrameInfo != null && !string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataHeadFrameInfo.SourceStrKey)))
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024kGb(configDataHeadFrameInfo.SourceStrKey));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataHeadFrameInfo.SourceStrKey));
 			}
 			else
 			{
@@ -1148,13 +1148,13 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 
 	private void ChangePet()
 	{
-		int num = ((m_curPetItemCtrl != 0) ? m_curPetItemCtrl : m_playerContext.GamePlayer._0024lDD());
-		if (!m_playerContext.GamePlayer._0024EED().Contains(num))
+		int num = ((m_curPetItemCtrl != 0) ? m_curPetItemCtrl : m_playerContext.GamePlayer._0024JID());
+		if (!m_playerContext.GamePlayer._0024dJD().Contains(num))
 		{
 			ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(num);
-			if (configDataPetInfo != null && !string.IsNullOrEmpty(ConfigDataUtils._0024kGb(configDataPetInfo.DescStrKey)))
+			if (configDataPetInfo != null && !string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataPetInfo.DescStrKey)))
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024kGb(configDataPetInfo.DescStrKey));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataPetInfo.DescStrKey));
 			}
 			else
 			{
@@ -1169,10 +1169,10 @@ public sealed class PlayerInfoChgHeadUIController : UIControllerBase
 
 	private void ChangeNameplate()
 	{
-		int num = ((m_curSelectedNameplateItem != 0) ? m_curSelectedNameplateItem : m_playerContext.GamePlayer._0024OSD().EquipTitleId);
-		m_playerContext.GamePlayer._0024ReD();
+		int num = ((m_curSelectedNameplateItem != 0) ? m_curSelectedNameplateItem : m_playerContext.GamePlayer._0024gyD().EquipTitleId);
+		m_playerContext.GamePlayer._0024qjD();
 		int  = 0;
-		if (m_playerContext.GamePlayer._0024ICD(num, out ))
+		if (m_playerContext.GamePlayer._0024hHD(num, out ))
 		{
 			if (EventOnChangeNameplate != null)
 			{

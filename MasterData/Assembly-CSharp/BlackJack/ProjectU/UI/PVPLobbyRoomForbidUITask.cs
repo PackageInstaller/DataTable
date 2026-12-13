@@ -79,9 +79,9 @@ public class PVPLobbyRoomForbidUITask(string _1) : UITask(_1)
 
 	protected override void UpdateDataCache()
 	{
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024OxD();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
 		m_heroIds.Clear();
-		m_heroIds.AddRange(gSPVPLobbyInfo.CurRoomInfo._0024Hkb());
+		m_heroIds.AddRange(gSPVPLobbyInfo.CurRoomInfo._0024lkb());
 	}
 
 	protected override void InitAllUIControllers()

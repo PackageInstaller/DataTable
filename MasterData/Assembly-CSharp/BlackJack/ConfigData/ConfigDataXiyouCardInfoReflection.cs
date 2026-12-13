@@ -12,7 +12,7 @@ public static class ConfigDataXiyouCardInfoReflection
 
 	static ConfigDataXiyouCardInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch1Db25maWdEYXRhWGl5b3VDYXJkSW5mby5wcm90bxIUQmxhY2tKYWNrLkNv\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\n            bmUucHJvdG8iRwoXQ29uZmlnRGF0YVhpeW91Q2FyZEluZm8SCgoCSUQYAiAB\n            KAUSIAoYQ2hhcmFjdGVyQ2FyZFNraWxsSW5mb0lkGAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch1Db25maWdEYXRhWGl5b3VDYXJkSW5mby5wcm90bxIUQmxhY2tKYWNrLkNv\r\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\r\n            bmUucHJvdG8iRwoXQ29uZmlnRGF0YVhpeW91Q2FyZEluZm8SCgoCSUQYAiAB\r\n            KAUSIAoYQ2hhcmFjdGVyQ2FyZFNraWxsSW5mb0lkGAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

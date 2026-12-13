@@ -17,7 +17,7 @@ public class ActorBufPreventDeleteFacilitie : ActorBufBase
 		{
 			return false;
 		}
-		if (m_owner._0024sEC() || m_owner._0024Ci())
+		if (m_owner._0024ojC() || m_owner._0024di())
 		{
 			return false;
 		}
@@ -32,9 +32,9 @@ public class ActorBufPreventDeleteFacilitie : ActorBufBase
 			return true;
 		}
 		bool result = false;
-		BattleGrid battleGrid = m_owner._0024WbC();
-		BattleGrid battleGrid2 = _1._0024WbC();
-		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024By(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
+		BattleGrid battleGrid = m_owner._0024SFC();
+		BattleGrid battleGrid2 = _1._0024SFC();
+		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
 		foreach (BattleGrid item in listUsePool)
 		{
 			if (item != null && item == battleGrid2)
@@ -43,7 +43,7 @@ public class ActorBufPreventDeleteFacilitie : ActorBufBase
 				break;
 			}
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 		return result;
 	}
 

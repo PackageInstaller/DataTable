@@ -53,12 +53,12 @@ public class DefenseHeroItemUICtrl : UIControllerBase
 		}
 		if (_1)
 		{
-			if (GameStaticVar.gamePlayer._0024ayD(_1) is StaticActor staticActor)
+			if (GameStaticVar.gamePlayer._0024yde(_1) is StaticActor staticActor)
 			{
-				m_levelText.SetTextSafely(staticActor._0024fbC());
+				m_levelText.SetTextSafely(staticActor._0024bFC());
 				if (m_starGroupUICtrl != null)
 				{
-					m_starGroupUICtrl.UpdateStar(staticActor._0024FbC());
+					m_starGroupUICtrl.UpdateStar(staticActor._0024BFC());
 				}
 			}
 		}

@@ -2,32 +2,32 @@ namespace behaviac;
 
 public class CompareValueByte : ICompareValue<sbyte>
 {
-	public override bool _0024HTc(sbyte _1, sbyte _1)
+	public override bool _0024Dyc(sbyte _1, sbyte _1)
 	{
 		return _1 == _1;
 	}
 
-	public override bool _0024iTc(sbyte _1, sbyte _1)
+	public override bool _0024eyc(sbyte _1, sbyte _1)
 	{
 		return _1 != _1;
 	}
 
-	public override bool _0024ITc(sbyte _1, sbyte _1)
+	public override bool _0024Eyc(sbyte _1, sbyte _1)
 	{
 		return _1 > _1;
 	}
 
-	public override bool _0024jTc(sbyte _1, sbyte _1)
+	public override bool _0024fyc(sbyte _1, sbyte _1)
 	{
 		return _1 >= _1;
 	}
 
-	public override bool _0024JTc(sbyte _1, sbyte _1)
+	public override bool _0024Fyc(sbyte _1, sbyte _1)
 	{
 		return _1 < _1;
 	}
 
-	public override bool _0024kTc(sbyte _1, sbyte _1)
+	public override bool _0024gyc(sbyte _1, sbyte _1)
 	{
 		return _1 <= _1;
 	}

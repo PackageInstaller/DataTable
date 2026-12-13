@@ -84,7 +84,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 		}
 		if (string.IsNullOrEmpty(_1))
 		{
-			_1 = projectUPlayerContext.GamePlayer._0024PeD();
+			_1 = projectUPlayerContext.GamePlayer._0024ojD();
 		}
 		BusinessCardGetNetTask businessCardGetNetTask = new BusinessCardGetNetTask(_1);
 		businessCardGetNetTask.EventOnStop += (Task task) =>
@@ -156,10 +156,10 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 		if (_1 is UIIntentCustom uIIntentCustom)
 		{
 			BusinessCard classParam = uIIntentCustom.GetClassParam<BusinessCard>("BusinessCard");
-			if (classParam != null && classParam.Summary.UserId == GameStaticVar.gamePlayer._0024PeD())
+			if (classParam != null && classParam.Summary.UserId == GameStaticVar.gamePlayer._0024ojD())
 			{
 				uIIntentCustom.RemoveParam("BusinessCard");
-				classParam = GameStaticVar.gamePlayer._0024oSD();
+				classParam = GameStaticVar.gamePlayer._0024FyD();
 				uIIntentCustom.SetParam("BusinessCard", classParam);
 			}
 		}
@@ -241,7 +241,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 		}
 		UIUtility.SetLayerProperty(MainLayer, 99);
 		UIUtility.SetLayerProperty(m_layerArray[1], 99);
-		Singleton<EventManager>.Instance._0024nNb<BusinessCard>(EventID.BusinessCard_InfoChg, OnInfoChg);
+		Singleton<EventManager>.Instance._0024QNb<BusinessCard>(EventID.BusinessCard_InfoChg, OnInfoChg);
 		m_badgeChangeController = m_uiCtrlArray[2] as PlayerCardBadgeChangeUIController;
 		if (m_badgeChangeController != null)
 		{
@@ -251,7 +251,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 			PlayerCardBadgeChangeUIController badgeChangeController2 = m_badgeChangeController;
 			badgeChangeController2.EventOnEquipButtonClicked = (Action)Delegate.Combine(badgeChangeController2.EventOnEquipButtonClicked, new Action(PlayerCardBadgeChangeUIController_OnEquipClicked));
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Common_Change_Camp, OnMapChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Common_Change_Camp, OnMapChg);
 	}
 
 	private void OnMapChg()
@@ -267,10 +267,10 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			bool flag = false;
-			if (m_cardInfo.Summary.UserId == GameStaticVar.gamePlayer._0024PeD())
+			if (m_cardInfo.Summary.UserId == GameStaticVar.gamePlayer._0024ojD())
 			{
 				int  = 0;
-				flag = GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_BussinessCardSecondPage, out );
+				flag = GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_BussinessCardSecondPage, out );
 			}
 			else
 			{
@@ -329,8 +329,8 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 			m_mainCtrl.EventOnBadgeClicked -= PlayerCardBadgeChangeUIController_OnPlaneOpen;
 			m_mainCtrl.EventOnBadgeDetailClicked -= PlayerCardBadgeChangeUIController_OnDetailClicked;
 		}
-		Singleton<EventManager>.Instance._0024PNb<BusinessCard>(EventID.BusinessCard_InfoChg, OnInfoChg);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Common_Change_Camp, OnMapChg);
+		Singleton<EventManager>.Instance._0024tNb<BusinessCard>(EventID.BusinessCard_InfoChg, OnInfoChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Common_Change_Camp, OnMapChg);
 	}
 
 	private void PlayerInfoCardUIController_OnReturn()
@@ -360,9 +360,9 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 
 	private void PlayerInfoCardUIController_OnCharInfo(CharSimplestInfo _1, bool _1)
 	{
-		if (m_cardInfo.Summary.UserId == m_playerContext.GamePlayer._0024PeD() && m_playerContext.GamePlayer._0024ahD(_1.CharId) != null)
+		if (m_cardInfo.Summary.UserId == m_playerContext.GamePlayer._0024ojD() && m_playerContext.GamePlayer._0024qmD(_1.CharId) != null)
 		{
-			CharacterSinlgeDetailUITask.StartUITask(m_playerContext.GamePlayer._0024ahD(_1.CharId)._0024OGD(), null, _1, PlayerInfoCardUIController_OnReplace);
+			CharacterSinlgeDetailUITask.StartUITask(m_playerContext.GamePlayer._0024qmD(_1.CharId)._0024nLD(), null, _1, PlayerInfoCardUIController_OnReplace);
 		}
 		else
 		{
@@ -388,7 +388,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 			dictionary.Add((BusinessCardDisPlayCharacterSite)i, _1.get_Item(i));
 		}
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024tOD(dictionary, out _2))
+		if (!m_playerContext.GamePlayer._0024juD(dictionary, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -413,7 +413,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 
 	private void PlayerInfoCardUIController_ShowReport(UIControllerBase _1)
 	{
-		bool flag = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024PeD());
+		bool flag = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD());
 		if (flag)
 		{
 			PlayerCardReportUITask.StartUITask(m_currIntent, m_cardInfo);
@@ -424,7 +424,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayCardTip1);
 			}
-			else if (!flag && m_cardInfo.Summary._0024rib(PeakArenaFlag.HistoryRecord))
+			else if (!flag && m_cardInfo.Summary._0024Tib(PeakArenaFlag.HistoryRecord))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PlayCardTip2);
 			}
@@ -572,7 +572,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 			BusinessCardChangeBadgeNetTask businessCardChangeBadgeNetTask = task as BusinessCardChangeBadgeNetTask;
 			if (businessCardChangeBadgeNetTask.Result == 0)
 			{
-				m_cardInfo = GameStaticVar.gamePlayer._0024oSD();
+				m_cardInfo = GameStaticVar.gamePlayer._0024FyD();
 				m_badgeChangeController.UpdateEquipItemState(m_cardInfo.CardInfo.EquipBadges);
 				m_badgeChangeController.UpdateBadgeInfo(m_currSelectedBadgeItem, m_currSelectedEquipBadgeItem.Index);
 				StartUpdatePipeLine();
@@ -595,7 +595,7 @@ public sealed class PlayerCardUITask(string _1) : UITask(typeof(PlayerCardUITask
 	private void SendChangeNetTask(int _1, int _1, Action<Task> _1)
 	{
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024JCD(_1, _1, out _2))
+		if (GameStaticVar.gamePlayer._0024iHD(_1, _1, out _2))
 		{
 			BusinessCardChangeBadgeNetTask businessCardChangeBadgeNetTask = new BusinessCardChangeBadgeNetTask(_1, _1);
 			businessCardChangeBadgeNetTask.EventOnStop += (Task obj) =>

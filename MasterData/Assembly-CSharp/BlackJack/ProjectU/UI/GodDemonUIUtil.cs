@@ -62,9 +62,9 @@ public static class GodDemonUIUtil
 		{
 			return false;
 		}
-		bool flag = IsAttackSlot(_1._0024gbC(), _1);
+		bool flag = IsAttackSlot(_1._0024cFC(), _1);
 		int _2;
-		return _1._0024aeC(flag, _1, out _2);
+		return _1._0024ViC(flag, _1, out _2);
 	}
 
 	public static bool IsSlotUnlock(CharInstanceInfo _1, int _1)
@@ -83,7 +83,7 @@ public static class GodDemonUIUtil
 		{
 			return false;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024gbC());
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024cFC());
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return false;
@@ -113,7 +113,7 @@ public static class GodDemonUIUtil
 		{
 			return false;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024gbC());
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024cFC());
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return false;
@@ -122,7 +122,7 @@ public static class GodDemonUIUtil
 		for (int i = 0; i < repeatedField.Count; i++)
 		{
 			int num = repeatedField.get_Item(i);
-			if (IsSlotUnlock(_1, num) && _1._0024AeC(_1, num) == 0)
+			if (IsSlotUnlock(_1, num) && _1._0024wiC(_1, num) == 0)
 			{
 				return false;
 			}
@@ -163,7 +163,7 @@ public static class GodDemonUIUtil
 		{
 			return 0;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024gbC());
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024cFC());
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return 0;
@@ -172,7 +172,7 @@ public static class GodDemonUIUtil
 		for (int i = 0; i < attackLinkSlotIds.Count; i++)
 		{
 			int num = attackLinkSlotIds.get_Item(i);
-			if (_1._0024AeC(_1: true, num) == _1)
+			if (_1._0024wiC(_1: true, num) == _1)
 			{
 				return num;
 			}
@@ -181,7 +181,7 @@ public static class GodDemonUIUtil
 		for (int j = 0; j < attackLinkSlotIds.Count; j++)
 		{
 			int num2 = attackLinkSlotIds.get_Item(j);
-			if (_1._0024AeC(_1: false, num2) == _1)
+			if (_1._0024wiC(_1: false, num2) == _1)
 			{
 				return num2;
 			}
@@ -195,7 +195,7 @@ public static class GodDemonUIUtil
 		{
 			return 0;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024gbC());
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_1._0024cFC());
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return 0;
@@ -204,7 +204,7 @@ public static class GodDemonUIUtil
 		for (int i = 0; i < attackLinkSlotIds.Count; i++)
 		{
 			int num = attackLinkSlotIds.get_Item(i);
-			if (_1._0024AeC(_1: true, num) == _1)
+			if (_1._0024wiC(_1: true, num) == _1)
 			{
 				return num;
 			}
@@ -213,7 +213,7 @@ public static class GodDemonUIUtil
 		for (int j = 0; j < attackLinkSlotIds.Count; j++)
 		{
 			int num2 = attackLinkSlotIds.get_Item(j);
-			if (_1._0024AeC(_1: false, num2) == _1)
+			if (_1._0024wiC(_1: false, num2) == _1)
 			{
 				return num2;
 			}
@@ -224,7 +224,7 @@ public static class GodDemonUIUtil
 	public static ActorSign GetAttackSlotAddSign(StaticActor _1)
 	{
 		ActorSign _2 = ActorSign.ActorSign_Unknow;
-		if (_1 == null || !_1._0024BeC(_1: true, out _2))
+		if (_1 == null || !_1._0024xiC(_1: true, out _2))
 		{
 			return ActorSign.ActorSign_Unknow;
 		}
@@ -238,13 +238,13 @@ public static class GodDemonUIUtil
 
 	public static int GetAttackSlotAddCharNum(StaticActor _1)
 	{
-		return _1?._0024ceC(true) ?? 0;
+		return _1?._0024XiC(true) ?? 0;
 	}
 
 	public static ActorSign GetAttackSlotAddSign(BattleActorChar _1)
 	{
 		ActorSign _2 = ActorSign.ActorSign_Unknow;
-		if (_1 == null || !_1._0024BeC(_1: true, out _2))
+		if (_1 == null || !_1._0024xiC(_1: true, out _2))
 		{
 			return ActorSign.ActorSign_Unknow;
 		}
@@ -258,7 +258,7 @@ public static class GodDemonUIUtil
 
 	public static int GetAttackSlotAddCharNum(BattleActorChar _1)
 	{
-		return _1?._0024ceC(true) ?? 0;
+		return _1?._0024XiC(true) ?? 0;
 	}
 
 	public static ActorSign GetAttackSlotAddSign(CharSimpleInfo _1)
@@ -315,7 +315,7 @@ public static class GodDemonUIUtil
 	public static ActorSign GetDefenseSlotAddSign(StaticActor _1)
 	{
 		ActorSign _2 = ActorSign.ActorSign_Unknow;
-		if (_1 == null || !_1._0024BeC(_1: false, out _2))
+		if (_1 == null || !_1._0024xiC(_1: false, out _2))
 		{
 			return ActorSign.ActorSign_Unknow;
 		}
@@ -329,13 +329,13 @@ public static class GodDemonUIUtil
 
 	public static int GetDefenseSlotAddCharNum(StaticActor _1)
 	{
-		return _1?._0024ceC(false) ?? 0;
+		return _1?._0024XiC(false) ?? 0;
 	}
 
 	public static ActorSign GetDefenseSlotAddSign(BattleActorChar _1)
 	{
 		ActorSign _2 = ActorSign.ActorSign_Unknow;
-		if (_1 == null || !_1._0024BeC(_1: false, out _2))
+		if (_1 == null || !_1._0024xiC(_1: false, out _2))
 		{
 			return ActorSign.ActorSign_Unknow;
 		}
@@ -349,7 +349,7 @@ public static class GodDemonUIUtil
 
 	public static int GetDefenseSlotAddCharNum(BattleActorChar _1)
 	{
-		return _1?._0024ceC(false) ?? 0;
+		return _1?._0024XiC(false) ?? 0;
 	}
 
 	public static ActorSign GetDefenseSlotAddSign(CharSimpleInfo _1)
@@ -410,7 +410,7 @@ public static class GodDemonUIUtil
 			return 0;
 		}
 		ActorSign attackSlotAddSignRestraint = GetAttackSlotAddSignRestraint(_1);
-		return _1._0024CeC(_1: true, _1, attackSlotAddSignRestraint);
+		return _1._0024yiC(_1: true, _1, attackSlotAddSignRestraint);
 	}
 
 	public static int GetAttackSlotAddRatio(BattleActorChar _1, List<int> _1)
@@ -420,7 +420,7 @@ public static class GodDemonUIUtil
 			return 0;
 		}
 		ActorSign attackSlotAddSignRestraint = GetAttackSlotAddSignRestraint(_1);
-		return _1._0024CeC(_1: true, _1, attackSlotAddSignRestraint);
+		return _1._0024yiC(_1: true, _1, attackSlotAddSignRestraint);
 	}
 
 	public static int GetAttackSlotAddRatio(CharSimpleInfo _1)
@@ -467,7 +467,7 @@ public static class GodDemonUIUtil
 			return 0;
 		}
 		ActorSign defenseSlotAddSignRestriant = GetDefenseSlotAddSignRestriant(_1);
-		return -_1._0024CeC(_1: false, _1, defenseSlotAddSignRestriant);
+		return -_1._0024yiC(_1: false, _1, defenseSlotAddSignRestriant);
 	}
 
 	public static int GetDefenseSlotAddRatio(BattleActorChar _1, List<int> _1)
@@ -477,7 +477,7 @@ public static class GodDemonUIUtil
 			return 0;
 		}
 		ActorSign defenseSlotAddSignRestriant = GetDefenseSlotAddSignRestriant(_1);
-		return -_1._0024CeC(_1: false, _1, defenseSlotAddSignRestriant);
+		return -_1._0024yiC(_1: false, _1, defenseSlotAddSignRestriant);
 	}
 
 	public static int GetDefenseSlotAddRatio(CharSimpleInfo _1)
@@ -533,8 +533,8 @@ public static class GodDemonUIUtil
 		{
 			return 0;
 		}
-		bool flag = IsGodDemon(_1._0024gbC());
-		Fix64 actorSignRestrainedMult = ActorSignMultHelper.GetActorSignRestrainedMult(_1._0024gbC(), _1);
+		bool flag = IsGodDemon(_1._0024cFC());
+		Fix64 actorSignRestrainedMult = ActorSignMultHelper.GetActorSignRestrainedMult(_1._0024cFC(), _1);
 		if (!flag)
 		{
 			return (int)(long)actorSignRestrainedMult;
@@ -554,8 +554,8 @@ public static class GodDemonUIUtil
 		{
 			return 0;
 		}
-		bool flag = IsGodDemon(_1._0024gbC());
-		Fix64 actorSignRestrainedMult = ActorSignMultHelper.GetActorSignRestrainedMult(_1, _1._0024gbC());
+		bool flag = IsGodDemon(_1._0024cFC());
+		Fix64 actorSignRestrainedMult = ActorSignMultHelper.GetActorSignRestrainedMult(_1, _1._0024cFC());
 		if (!flag)
 		{
 			return (int)(long)actorSignRestrainedMult;
@@ -575,13 +575,13 @@ public static class GodDemonUIUtil
 		{
 			return string.Empty;
 		}
-		ActorSkillBase actorSkillBase = ((_1 > 0) ? _1.BattleActor._0024XCC(_1) : null);
-		actorSkillBase = actorSkillBase ?? _1.BattleActor._0024XCC(_1.NormalSkillId);
+		ActorSkillBase actorSkillBase = ((_1 > 0) ? _1.BattleActor._0024thC(_1) : null);
+		actorSkillBase = actorSkillBase ?? _1.BattleActor._0024thC(_1.NormalSkillId);
 		if (actorSkillBase == null)
 		{
 			return string.Empty;
 		}
-		Fix64 fix = actorSkillBase._0024WCA(_1.BattleActor);
+		Fix64 fix = actorSkillBase._0024uCA(_1.BattleActor);
 		return string.Format((Fix64.Sign(fix) < 0) ? "{0:f2}%" : "+{0:f2}%", fix / Formula.Fix64_100);
 	}
 
@@ -609,23 +609,23 @@ public static class GodDemonUIUtil
 		{
 			return;
 		}
-		int num = _1._0024fbC();
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FormaitonPlayerLevel_WeaponStoneNotEquipped);
-		int num3 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FormationPlayerLevel_EquipNotEquipped);
+		int num = _1._0024bFC();
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FormaitonPlayerLevel_WeaponStoneNotEquipped);
+		int num3 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FormationPlayerLevel_EquipNotEquipped);
 		int num4 = 0;
 		int num5 = 0;
 		if (_1 != null)
 		{
 			foreach (CharacterEquipType value in Enum.GetValues(typeof(CharacterEquipType)))
 			{
-				if (_1._0024bhd(value) != null && ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1._0024bhd(value).ScrollId) != null)
+				if (_1._0024DLd(value) != null && ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1._0024DLd(value).ScrollId) != null)
 				{
 					num4++;
 				}
 			}
-			if (_1._0024Pjd() != null && _1._0024Pjd()._0024Did() != null)
+			if (_1._0024SNd() != null && _1._0024SNd()._0024gMd() != null)
 			{
-				KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Pjd()._0024Did();
+				KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024SNd()._0024gMd();
 				foreach (KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair in array)
 				{
 					if (keyValuePair.Value != null)
@@ -637,23 +637,23 @@ public static class GodDemonUIUtil
 		}
 		if (num4 < 4 && num >= num2 && num5 < 3 && num >= num3)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationTip_WeaponStoneAndEquipNotEquipped), ConfigDataUtils._0024kGb(_1._0024mGd().NameStrKey)), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationTip_WeaponStoneAndEquipNotEquipped), ConfigDataUtils._0024MGb(_1._0024Old().NameStrKey)), TipWindowUITask.TipType.Loop);
 		}
 		else if (num4 < 4 && num >= num3)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationTip_EquipNotEquipped), ConfigDataUtils._0024kGb(_1._0024mGd().NameStrKey)), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationTip_EquipNotEquipped), ConfigDataUtils._0024MGb(_1._0024Old().NameStrKey)), TipWindowUITask.TipType.Loop);
 		}
 		else if (num5 < 3 && num >= num2)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationTip_WeaponStoneNotEquipped), ConfigDataUtils._0024kGb(_1._0024mGd().NameStrKey)), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationTip_WeaponStoneNotEquipped), ConfigDataUtils._0024MGb(_1._0024Old().NameStrKey)), TipWindowUITask.TipType.Loop);
 		}
 		if (IsFormationGodDemonConflict(_1, _1, _1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Loop);
 		}
-		if (IsGodDemon(_1._0024QeC()) && (!IsSlotFull(_1, _1: true) || !IsSlotFull(_1, _1: false)))
+		if (IsGodDemon(_1._0024MIC()) && (!IsSlotFull(_1, _1: true) || !IsSlotFull(_1, _1: false)))
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_GodDemonNotFull.GetString(), _1._0024mGd().Name), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_GodDemonNotFull.GetString(), _1._0024Old().Name), TipWindowUITask.TipType.Loop);
 		}
 	}
 
@@ -665,14 +665,14 @@ public static class GodDemonUIUtil
 			return false;
 		}
 		bool flag = false;
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		bool flag2 = IsGodDemon(num);
 		StringBuilder stringBuilder = new StringBuilder();
 		string arg = string.Empty;
 		if (flag2)
 		{
 			arg = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num).Name;
-			IEnumerable<int> source = _1._0024geC();
+			IEnumerable<int> source = _1._0024BIC();
 			for (int i = 0; i < _1.Count; i++)
 			{
 				int num2 = _1.get_Item(i);
@@ -695,10 +695,10 @@ public static class GodDemonUIUtil
 				if (IsGodDemon(item))
 				{
 					StaticActor staticActor = _1(item);
-					if (staticActor != null && staticActor._0024geC().Contains(num))
+					if (staticActor != null && staticActor._0024BIC().Contains(num))
 					{
 						flag = true;
-						arg = staticActor._0024mGd().Name;
+						arg = staticActor._0024Old().Name;
 						stringBuilder.Append(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num).Name);
 					}
 				}

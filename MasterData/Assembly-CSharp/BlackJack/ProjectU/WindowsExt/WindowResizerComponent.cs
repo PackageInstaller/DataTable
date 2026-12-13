@@ -14,7 +14,7 @@ public class WindowResizerComponent : MonoBehaviour
 
 	private void Start()
 	{
-		enabled = false;
+		Singleton<WindowResizer>.Instance.Init(m_designRatio, m_threshold4RealFullScreen);
 	}
 
 	private void Update()

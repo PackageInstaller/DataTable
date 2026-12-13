@@ -41,7 +41,7 @@ public class ActorBufCooperateAttack : ActorBufCooperateBase
 	{
 	}
 
-	protected sealed override void _0024LFC()
+	protected sealed override void _0024ikC()
 	{
 	}
 

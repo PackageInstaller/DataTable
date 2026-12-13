@@ -152,7 +152,7 @@ public sealed class FlowerPoolUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		UpdateLeftGroup();
 		UpdateCurNodes();
 	}
@@ -241,7 +241,7 @@ public sealed class FlowerPoolUIController : UIControllerBase
 	{
 		foreach (ConfigDataFlowerPoolNodeInfo item in _1.NodesConf)
 		{
-			if (GameStaticVar.gamePlayer._0024kkD(item.ConditionInfos, out var _))
+			if (GameStaticVar.gamePlayer._0024aPD(item.ConditionInfos, out var _))
 			{
 				return true;
 			}

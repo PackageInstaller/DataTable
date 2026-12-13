@@ -112,7 +112,7 @@ public class DelegateDispatchDetailUITask : UITask
 	{
 		base.RegisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024pJd(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024sod(OnDelegateMissionSlotUpdate);
 		obj.EventOnProcessingDelegateMissionCompleted += OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate += OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf += OnCooperateDelegateMissionAssisted;
@@ -123,7 +123,7 @@ public class DelegateDispatchDetailUITask : UITask
 	{
 		base.UnregisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024PJd(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024Sod(OnDelegateMissionSlotUpdate);
 		obj.EventOnProcessingDelegateMissionCompleted -= OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate -= OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnCooperateDelegateMissionAssistedNtf -= OnCooperateDelegateMissionAssisted;
@@ -148,7 +148,7 @@ public class DelegateDispatchDetailUITask : UITask
 
 	private void OnItemCtrlBackBtnClicked(int _1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Delegate_Cancel), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_Cancel), () =>
 		{
 			SendDelegateCancelMission(_1);
 		}, null);
@@ -193,7 +193,7 @@ public class DelegateDispatchDetailUITask : UITask
 	{
 		int num = -1;
 		int num2 = 0;
-		foreach (PendingDelegateMissionInfo item in GameStaticVar.gamePlayer._0024ClD())
+		foreach (PendingDelegateMissionInfo item in GameStaticVar.gamePlayer._0024SqD())
 		{
 			if (item.Id == _1)
 			{
@@ -246,7 +246,7 @@ public class DelegateDispatchDetailUITask : UITask
 		{
 			StartUpdatePipeLine();
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.Delegate_CancelComplete);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Delegate_CancelComplete);
 	}
 
 	private void SendDelegateCancelMission(int _1)
@@ -260,9 +260,9 @@ public class DelegateDispatchDetailUITask : UITask
 	{
 		m_processingMissionList.Clear();
 		List<int> list = new List<int>();
-		foreach (ILBProcessingDelegateMissionBase item2 in GameStaticVar.gamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item2 in GameStaticVar.gamePlayer._0024wPD())
 		{
-			int item = item2._0024elD();
+			int item = item2._0024uqD();
 			if (!list.Contains(item))
 			{
 				list.Add(item);
@@ -270,7 +270,7 @@ public class DelegateDispatchDetailUITask : UITask
 			}
 		}
 		m_waitMissionList.Clear();
-		foreach (WaitCooperateDelegateMissionInfo item3 in GameStaticVar.gamePlayer._0024PKD())
+		foreach (WaitCooperateDelegateMissionInfo item3 in GameStaticVar.gamePlayer._0024FqD())
 		{
 			int id = item3.m_id;
 			if (!list.Contains(id))

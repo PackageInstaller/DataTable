@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorBasicDataContainer : ICommonActorBasicDataContainer
 {
-	int _0024enC();
+	int _0024bRC();
 
-	int _0024EnC();
+	int _0024BRC();
 
-	string _0024fnC();
+	string _0024cRC();
 }

@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompAbysslChallenge : GamePlayerCompAbysslChallengeBase, IGamePlayerCompAbysslChallenge, IGamePlayerCompAbysslChallengeBase, IGamePlayerComp, IGamePlayerAbysslChallengeBase, IGamePlayerAbysslChallenge, ICustomizedProviderClientForBattle, ICustomizedProviderForBattle
 {
-	private IGamePlayerCompBasicCtx _0024xab;
+	private IGamePlayerCompBasicCtx _0024Scb;
 
-	private IAbysslChallengeDataContainer _0024Xab;
+	private IAbysslChallengeDataContainer _0024tcb;
 
 	public GamePlayerCompAbysslChallenge(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -21,102 +21,102 @@ public class GamePlayerCompAbysslChallenge : GamePlayerCompAbysslChallengeBase, 
 		{
 			return false;
 		}
-		_0024xab = _0024kPB()._0024ikD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024Xab = _0024kPB()._0024WLd() as IAbysslChallengeDataContainer;
+		_0024Scb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024tcb = _0024fQB()._0024Zqd() as IAbysslChallengeDataContainer;
 		return true;
 	}
 
-	public void _0024hod(int _1, bool _1)
+	public void _0024lSd(int _1, bool _1)
 	{
-		_0024oJB(_1, _1);
+		_0024nKB(_1, _1);
 	}
 
-	public void _0024Hod(BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024LSd(BattleRecord _1, BattleResultStatInfo _1)
 	{
-		_0024qJB(_1, _1);
+		_0024pKB(_1, _1);
 	}
 
-	public void _0024iod(int _1, int _1, int _1)
+	public void _0024mSd(int _1, int _1, int _1)
 	{
-		_0024NJB(_1, _1);
+		_0024MKB(_1, _1);
 	}
 
-	public void _0024Iod(int _1)
+	public void _0024MSd(int _1)
 	{
-		_0024rJB(_1);
+		_0024qKB(_1);
 	}
 
-	public void _0024jod(int _1, int _1)
+	public void _0024nSd(int _1, int _1)
 	{
-		_0024sJB(_1, _1);
+		_0024rKB(_1, _1);
 	}
 
-	public int _0024Jod()
+	public int _0024NSd()
 	{
-		return _0024pJB();
+		return _0024oKB();
 	}
 
-	public int _0024kod()
+	public int _0024oSd()
 	{
-		return _0024OJB();
+		return _0024NKB();
 	}
 
-	public bool _0024Kod()
+	public bool _0024OSd()
 	{
-		return _0024PJB();
+		return _0024OKB();
 	}
 
-	public void _0024lod(Dictionary<int, int> _1)
+	public void _0024pSd(Dictionary<int, int> _1)
 	{
-		m_dcBase._0024DLe(_1);
+		m_dcBase._0024XRe(_1);
 	}
 
-	public Dictionary<int, int> _0024Lod()
+	public Dictionary<int, int> _0024PSd()
 	{
-		return m_dcBase._0024eLe();
+		return m_dcBase._0024yRe();
 	}
 
-	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024mod(int _1)
+	public IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024qSd(int _1)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
-		bool flag = _0024PJB();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
+		bool flag = _0024OKB();
 		if ((abyssChallengeRoundInfo == null) | flag)
 		{
 			yield break;
 		}
 		foreach (int secondFormationCharId in abyssChallengeRoundInfo.SecondFormationCharIds)
 		{
-			IStaticActor staticActor = _0024SJB(secondFormationCharId);
+			IStaticActor staticActor = _0024RKB(secondFormationCharId);
 			if (staticActor != null)
 			{
 				PlayerTeamBattleFormationInfo.Item item = new PlayerTeamBattleFormationInfo.Item();
-				item.m_charIntanceInfo = staticActor._0024oGD();
+				item.m_charIntanceInfo = staticActor._0024MLD();
 				item.m_actionValue = _1++;
 				yield return item;
 			}
 		}
 	}
 
-	public bool _0024Mod(BattleType _1, List<int> _1)
+	public bool _0024QSd(BattleType _1, List<int> _1)
 	{
 		return false;
 	}
 
-	public bool _0024nod(BattleType _1)
+	public bool _0024rSd(BattleType _1)
 	{
 		return true;
 	}
 
-	public void _0024Nod(BattleType _1, bool _1, ref bool _1, List<int> _1)
+	public void _0024RSd(BattleType _1, bool _1, ref bool _1, List<int> _1)
 	{
 	}
 
-	public bool _0024ood(BattleType _1, int _1)
+	public bool _0024sSd(BattleType _1, int _1)
 	{
 		if (_1 == BattleType.BattleType_AbysslChallengeNewHard)
 		{
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
-			bool flag = _0024PJB();
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
+			bool flag = _0024OKB();
 			if ((abyssChallengeRoundInfo == null) | flag)
 			{
 				return true;

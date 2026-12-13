@@ -25,7 +25,7 @@ public class LTBFPanelBlessUIController : LTBFPanelBaseUIController
 	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
 	{
 		base.UpdatePanel(_1, _1);
-		ConfigDataBackFlowBlessItemInfo[] array = GameStaticVar.gamePlayer._0024JOd();
+		ConfigDataBackFlowBlessItemInfo[] array = GameStaticVar.gamePlayer._0024Ntd();
 		m_blessItemsPool.Deactive();
 		ConfigDataBackFlowBlessItemInfo[] array2 = array;
 		foreach (ConfigDataBackFlowBlessItemInfo configDataBackFlowBlessItemInfo in array2)

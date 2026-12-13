@@ -9,7 +9,7 @@ public class BattleActorCompCharCtx4MonsterRefiner : BattleActorCompCharCtx
 	{
 	}
 
-	public override bool _0024dKC()
+	public override bool _0024ZOC()
 	{
 		return true;
 	}

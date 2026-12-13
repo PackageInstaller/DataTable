@@ -39,7 +39,7 @@ public class JianghuAddSweepTimeUIController : UIControllerBase
 
 	public void UpdatePanel(ConfigDataItemInfo _1, int _1)
 	{
-		m_leftCountText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeTip), _1.ToString());
+		m_leftCountText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), _1.ToString());
 		if (_1 != null)
 		{
 			RepeatedField<int> funParams = _1.FunParams;
@@ -50,7 +50,7 @@ public class JianghuAddSweepTimeUIController : UIControllerBase
 			}
 			StringBuilder stringBuilder = new StringBuilder();
 			stringBuilder.Append("<size=40>+</size>");
-			stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeTip), num.ToString());
+			stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), num.ToString());
 			m_addCountText.text = stringBuilder.ToString();
 			UIUtility.SetItemIcon(m_itemImage, _1.ID, _1.ItemType);
 		}

@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCompXiyou : IGamePlayerCompXiyouBase, IGamePlayerComp, IGamePlayerXiyouBase, IXiyouGameEnv, IGamePlayerXiyou
 {
-	void _0024mzd(int _1, int _1);
+	void _0024JeD(int _1, int _1);
 }

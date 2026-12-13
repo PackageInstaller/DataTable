@@ -9,19 +9,19 @@ public class ActorBufRandomShiftSingleAfterCastSkill : ActorBufRandomShiftSingle
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		if (_0024tQ() == 0)
+		if (_0024SQ() == 0)
 		{
-			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner, _0024TQ());
+			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner, _0024tQ());
 		}
 		else
 		{
-			m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024TQ());
+			m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024tQ());
 		}
 	}
 
-	private int _0024tQ()
+	private int _0024SQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

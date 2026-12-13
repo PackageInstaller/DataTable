@@ -190,7 +190,7 @@ public class DelegateMapItemUIController : UIControllerBase
 		foreach (ConfigDataDelegateMissionInfo mission in districtInfo.missionList)
 		{
 			int iD = mission.ID;
-			if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MountainRiverMission, iD, false) && GameStaticVar.gamePlayer._0024nKD(iD, out var _) && GameStaticVar.gamePlayer._0024GKD(iD) == null && GameStaticVar.gamePlayer._0024qKD(iD) == null && (!GameStaticVar.gamePlayer._0024JKD(iD) || !mission.IsDisposable) && GameStaticVar.gamePlayer._0024KKD(iD) && GameStaticVar.gamePlayer._0024lUd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtInfo.type, iD))
+			if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MountainRiverMission, iD, false) && GameStaticVar.gamePlayer._0024dqD(iD, out var _) && GameStaticVar.gamePlayer._0024WPD(iD) == null && GameStaticVar.gamePlayer._0024gqD(iD) == null && (!GameStaticVar.gamePlayer._0024ZPD(iD) || !mission.IsDisposable) && GameStaticVar.gamePlayer._0024AqD(iD) && GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtInfo.type, iD))
 			{
 				return true;
 			}
@@ -206,7 +206,7 @@ public class DelegateMapItemUIController : UIControllerBase
 		{
 			bool flag = DelegateUIUtility.IsMissionAssist(mission);
 			bool flag2 = DelegateUIUtility.IsMissionDaily(mission);
-			if (GameStaticVar.gamePlayer._0024nKD(mission.ID, out var _))
+			if (GameStaticVar.gamePlayer._0024dqD(mission.ID, out var _))
 			{
 				if (flag)
 				{

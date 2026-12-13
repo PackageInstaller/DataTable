@@ -59,7 +59,7 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 
 	public static ArenaRewardUITask StartUITask(ArenaRewardTabType _1 = ArenaRewardTabType.Reward)
 	{
-		if (!ArenaHelper._0024GDb())
+		if (!ArenaHelper._0024iDb())
 		{
 			return null;
 		}
@@ -156,7 +156,7 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 		if (!(m_countdownTimer < 1f))
 		{
 			m_countdownTimer--;
-			DateTime now = GameStaticVar.gamePlayer._0024Jpd();
+			DateTime now = GameStaticVar.gamePlayer._0024NTd();
 			bool flag = m_shiLunMissions.Any((ArenaShiLunMissionUIData arenaShiLunMissionUIData) => arenaShiLunMissionUIData.IsRewardLocked(m_lastUpdateTime) != arenaShiLunMissionUIData.IsRewardLocked(now));
 			m_lastUpdateTime = now;
 			if (flag)
@@ -179,8 +179,8 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 
 	private void RefreshData()
 	{
-		m_arenaPlayerInfo = GameStaticVar.gamePlayer._0024KBD();
-		m_lastUpdateTime = GameStaticVar.gamePlayer._0024Jpd();
+		m_arenaPlayerInfo = GameStaticVar.gamePlayer._0024jGD();
+		m_lastUpdateTime = GameStaticVar.gamePlayer._0024NTd();
 		RefreshSeasonLevelInfos();
 		RefreshShiLunMissions();
 	}
@@ -218,18 +218,18 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 	private void RefreshShiLunMissions()
 	{
 		m_shiLunMissions.Clear();
-		List<ILBGamePlayerProcessingMissionBase> list = GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_ArenaCopreation).ToList();
-		List<int> list2 = GameStaticVar.gamePlayer._0024uRD().ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_ArenaCopreation).ToList();
+		List<int> list2 = GameStaticVar.gamePlayer._0024LxD().ToList();
 		ConfigDataArenaSeasonInfo configDataArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataArenaSeasonInfo(m_arenaPlayerInfo.Season);
 		if (configDataArenaSeasonInfo == null || configDataArenaSeasonInfo.CopreationTaskList.Count == 0)
 		{
 			return;
 		}
-		DateTime now = GameStaticVar.gamePlayer._0024Jpd();
-		DateTime dateTime = GameStaticVar.gamePlayer._0024JBD();
+		DateTime now = GameStaticVar.gamePlayer._0024NTd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024iGD();
 		foreach (ArenaSeasonInfoCopreationTaskList taskInfo in configDataArenaSeasonInfo.CopreationTaskList)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = list.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024GBe() == taskInfo.MissionId);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = list.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024SHe() == taskInfo.MissionId);
 			bool flag = list2.Contains(taskInfo.MissionId);
 			if (iLBGamePlayerProcessingMissionBase == null && !flag)
 			{
@@ -270,7 +270,7 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 		{
 			return 2;
 		}
-		if (_1.Mission == null || !_1.Mission._0024hBe())
+		if (_1.Mission == null || !_1.Mission._0024tHe())
 		{
 			return 1;
 		}
@@ -289,7 +289,7 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 
 	private void OnGetLevelReward(int _1, int _1)
 	{
-		if (!ArenaHelper._0024GDb())
+		if (!ArenaHelper._0024iDb())
 		{
 			return;
 		}
@@ -309,7 +309,7 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 
 	private void OnGetMissionReward(int _1)
 	{
-		if (!ArenaHelper._0024GDb())
+		if (!ArenaHelper._0024iDb())
 		{
 			return;
 		}
@@ -318,9 +318,9 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(_1);
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
-		if (iLBGamePlayerProcessingMissionBase == null || !iLBGamePlayerProcessingMissionBase._0024hBe() || iLBGamePlayerProcessingMissionBase._0024KBe(dateTime))
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(_1);
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+		if (iLBGamePlayerProcessingMissionBase == null || !iLBGamePlayerProcessingMissionBase._0024tHe() || iLBGamePlayerProcessingMissionBase._0024WHe(dateTime))
 		{
 			return;
 		}
@@ -353,8 +353,8 @@ public class ArenaRewardUITask(string _1) : UITask(_1)
 
 	private void UpdateRedPoint()
 	{
-		ArenaHelper._0024kDb(m_arenaPlayerInfo);
-		m_mainCtrl.UpdateTabRedPoint(ArenaHelper._0024HDb(m_arenaPlayerInfo), ArenaHelper._0024KDb(m_arenaPlayerInfo));
+		ArenaHelper._0024LDb(m_arenaPlayerInfo);
+		m_mainCtrl.UpdateTabRedPoint(ArenaHelper._0024jDb(m_arenaPlayerInfo), ArenaHelper._0024mDb(m_arenaPlayerInfo));
 	}
 
 	private void RefreshArenaMainTaskTopInfo()

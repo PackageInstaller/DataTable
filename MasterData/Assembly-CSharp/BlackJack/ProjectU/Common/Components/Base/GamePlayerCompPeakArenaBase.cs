@@ -44,109 +44,109 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024Yld();
-		m_compBasicBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compGuildBase = _0024kPB()._0024ikD<IGamePlayerCompGuildBase>("Guild");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compEquipSeparatorBase = _0024kPB()._0024ikD<IGamePlayerCompEquipSeparatorBase>("EquipSeparator");
-		m_compBattleBase = _0024kPB()._0024ikD<GamePlayerCompBattleBase>("Battle");
+		m_dcBase = _0024fQB()._0024Bqd();
+		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compGuildBase = _0024fQB()._0024ypD<IGamePlayerCompGuildBase>("Guild");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compEquipSeparatorBase = _0024fQB()._0024ypD<IGamePlayerCompEquipSeparatorBase>("EquipSeparator");
+		m_compBattleBase = _0024fQB()._0024ypD<GamePlayerCompBattleBase>("Battle");
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		m_compBasicBase.EventOnWeekRefresh += () =>
 		{
-			_0024iUD();
+			_0024ZZD();
 		};
 		m_compBasicBase.EventOnDailyRefresh += () =>
 		{
-			m_dcBase._0024vxe(0);
-			m_dcBase._0024lxe()?.BetInfo?._0024qJb();
-			_0024kBc();
+			m_dcBase._0024DeE(0);
+			m_dcBase._0024TDE()?.BetInfo?._0024TJb();
+			_0024Jec();
 		};
 		m_compBasicBase.EventOnPlayerLevelUp += delegate
 		{
 			if (!m_isFuncOpen)
 			{
-				m_isFuncOpen = m_compBasicBase._0024tDD(GameFunctionType.GameFunctionType_PeakArena);
+				m_isFuncOpen = m_compBasicBase._0024RID(GameFunctionType.GameFunctionType_PeakArena);
 				if (m_isFuncOpen)
 				{
-					_0024kBc();
+					_0024Jec();
 				}
 			}
 		};
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
 			{
-				_0024kBc();
+				_0024Jec();
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
 			{
-				_0024kBc();
+				_0024Jec();
 			}
 		};
 		m_compMissionBase.EventOnMissionCompleted += (ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase, List<BagItem> list) =>
 		{
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
-				ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024FBe();
+				ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024RHe();
 				if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_PeakArenaAchieveTask)
 				{
 					foreach (KeyValuePair<int, ConfigDataPeakArenaAchieveInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaAchieveInfo())
 					{
 						ConfigDataPeakArenaAchieveInfo value = item.Value;
-						if (value.RelatedMissionId == iLBGamePlayerProcessingMissionBase._0024GBe())
+						if (value.RelatedMissionId == iLBGamePlayerProcessingMissionBase._0024SHe())
 						{
 							if (value.StartTimeDT != DateTime.MinValue)
 							{
-								DateTime dateTime = m_compBasicBase._0024Jpd();
+								DateTime dateTime = m_compBasicBase._0024NTd();
 								if (dateTime < value.StartTimeDT || dateTime > value.EndTimeDT)
 								{
 									break;
 								}
 							}
-							m_dcBase._0024pXe(value.TagId);
+							m_dcBase._0024XeE(value.TagId);
 							break;
 						}
 					}
 				}
 			}
 		};
-		m_isFuncOpen = m_compBasicBase._0024tDD(GameFunctionType.GameFunctionType_PeakArena);
-		m_compBattleBase._0024gFd(this);
+		m_isFuncOpen = m_compBasicBase._0024RID(GameFunctionType.GameFunctionType_PeakArena);
+		m_compBattleBase._0024Ikd(this);
 		return true;
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 		if (m_compOperationalActivityBase != null)
 		{
 			m_compOperationalActivityBase.EventOnAddNewOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 			{
-				if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
+				if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
 				{
-					_0024kBc();
+					_0024Jec();
 				}
 			};
 			m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 			{
-				if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
+				if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
 				{
-					_0024kBc();
+					_0024Jec();
 				}
 			};
 		}
@@ -156,23 +156,23 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			{
 				if (iLBGamePlayerProcessingMissionBase != null)
 				{
-					ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024FBe();
+					ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024RHe();
 					if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_PeakArenaAchieveTask)
 					{
 						foreach (KeyValuePair<int, ConfigDataPeakArenaAchieveInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaAchieveInfo())
 						{
 							ConfigDataPeakArenaAchieveInfo value = item.Value;
-							if (value.RelatedMissionId == iLBGamePlayerProcessingMissionBase._0024GBe())
+							if (value.RelatedMissionId == iLBGamePlayerProcessingMissionBase._0024SHe())
 							{
 								if (value.StartTimeDT != DateTime.MinValue)
 								{
-									DateTime dateTime = m_compBasicBase._0024Jpd();
+									DateTime dateTime = m_compBasicBase._0024NTd();
 									if (dateTime < value.StartTimeDT || dateTime > value.EndTimeDT)
 									{
 										break;
 									}
 								}
-								m_dcBase._0024pXe(value.TagId);
+								m_dcBase._0024XeE(value.TagId);
 								break;
 							}
 						}
@@ -188,113 +188,113 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return "PeakArena";
 	}
 
-	public int _0024xuD()
+	public int _0024OZD()
 	{
 		return m_seasonId;
 	}
 
-	public PeakArenaPlayerInfo _0024cAD()
+	public PeakArenaPlayerInfo _0024AFD()
 	{
-		return m_dcBase._0024kxe();
+		return m_dcBase._0024SDE();
 	}
 
-	public PeakArenaSeasonInfo _0024CAD()
+	public PeakArenaSeasonInfo _0024bFD()
 	{
-		return m_dcBase._0024lxe();
+		return m_dcBase._0024TDE();
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
+		base._0024DUd(_1);
 		if (m_seasonId <= 0)
 		{
 			return;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		if (peakArenaPlayerInfo != null)
 		{
-			DateTime dateTime = m_compBasicBase._0024Jpd();
+			DateTime dateTime = m_compBasicBase._0024NTd();
 			if (peakArenaPlayerInfo.MatchmakingBannedTime != DateTime.MinValue && dateTime >= peakArenaPlayerInfo.MatchmakingBannedTime)
 			{
-				_0024GBc();
+				_0024gec();
 			}
 			if (peakArenaPlayerInfo.GMTMatchmakingBannedTime != DateTime.MinValue && dateTime >= peakArenaPlayerInfo.GMTMatchmakingBannedTime)
 			{
-				_0024yuD(DateTime.MinValue);
+				_0024PZD(DateTime.MinValue);
 			}
 			if (peakArenaPlayerInfo.MatchmakingPunishCountTime != DateTime.MinValue && dateTime >= peakArenaPlayerInfo.MatchmakingPunishCountTime)
 			{
-				_0024hBc();
+				_0024Gec();
 			}
 			if (peakArenaPlayerInfo.MatchmakingPunishWatchTime != DateTime.MinValue && dateTime >= peakArenaPlayerInfo.MatchmakingPunishWatchTime)
 			{
-				_0024HBc();
+				_0024hec();
 			}
 		}
 	}
 
-	private void _0024GBc()
+	private void _0024gec()
 	{
-		DateTime dateTime = m_compBasicBase._0024Jpd();
+		DateTime dateTime = m_compBasicBase._0024NTd();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaPunishAggregateTimer);
 		DateTime dateTime2 = dateTime.AddMinutes(configDataConfigableConstInt);
-		m_dcBase._0024Pxe(dateTime2);
-		_0024lPB("SetMatchingUnBanned, watchTime:{0}", dateTime2);
+		m_dcBase._0024yDE(dateTime2);
+		_0024gQB("SetMatchingUnBanned, watchTime:{0}", dateTime2);
 	}
 
-	private void _0024hBc()
+	private void _0024Gec()
 	{
-		m_dcBase._0024qxe();
-		_0024KPB("ClearMatchingPunishCount");
+		m_dcBase._0024YDE();
+		_0024FQB("ClearMatchingPunishCount");
 	}
 
-	private void _0024HBc()
+	private void _0024hec()
 	{
-		m_dcBase._0024Qxe();
-		_0024KPB("ClearMatchingPunishWatch");
+		m_dcBase._0024zDE();
+		_0024FQB("ClearMatchingPunishWatch");
 	}
 
-	public void _0024dAD(PeakArenaBattleReportInfo _1)
+	public void _0024BFD(PeakArenaBattleReportInfo _1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ArenaBattleReportMaxNums);
-		byte nextBattleReportIndex = GamePlayerCompArenaBase._0024skB(m_dcBase.NextBattleReportIndex, configDataConfigableConstInt);
+		byte nextBattleReportIndex = GamePlayerCompArenaBase._0024rlB(m_dcBase.NextBattleReportIndex, configDataConfigableConstInt);
 		_1.HandledResult = true;
-		if (m_dcBase._0024sxe() == configDataConfigableConstInt)
+		if (m_dcBase._0024AeE() == configDataConfigableConstInt)
 		{
-			m_dcBase._0024txe(m_dcBase.NextBattleReportIndex, _1);
+			m_dcBase._0024BeE(m_dcBase.NextBattleReportIndex, _1);
 		}
 		else
 		{
-			m_dcBase._0024Txe(_1);
+			m_dcBase._0024ceE(_1);
 		}
 		m_dcBase.NextBattleReportIndex = nextBattleReportIndex;
 	}
 
-	public List<PeakArenaBattleReportInfo> _0024zuD()
+	public List<PeakArenaBattleReportInfo> _0024QZD()
 	{
-		return m_dcBase._0024Vxe();
+		return m_dcBase._0024eeE();
 	}
 
-	public int _0024YuD()
+	public int _0024qZD()
 	{
 		return m_dcBase.NextBattleReportIndex;
 	}
 
-	public bool _0024ZuD(ulong _1, int _1, out int _1)
+	public bool _0024rZD(ulong _1, int _1, out int _1)
 	{
-		if (m_dcBase._0024Rxe(_1) == null)
+		if (m_dcBase._0024aeE(_1) == null)
 		{
 			_1 = 4511;
 			return false;
 		}
-		if (_1 == 0 && !m_compGuildBase._0024YSD())
+		if (_1 == 0 && !m_compGuildBase._0024qyD())
 		{
 			_1 = 6105;
 			return false;
 		}
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_ArenaShareBattleRecordTimesDaily;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		int num = m_dcBase._0024Uxe();
+		int num = m_dcBase._0024deE();
 		if (configDataConfigableConstInt <= num)
 		{
 			_1 = 4534;
@@ -304,20 +304,20 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public PeakArenaBattleReportInfo _0024aUD(ulong _1)
+	public PeakArenaBattleReportInfo _0024RZD(ulong _1)
 	{
-		return m_dcBase._0024Rxe(_1);
+		return m_dcBase._0024aeE(_1);
 	}
 
-	public void _0024AUD(ulong _1)
+	public void _0024sZD(ulong _1)
 	{
-		int num = m_dcBase._0024Uxe();
-		m_dcBase._0024vxe(++num);
+		int num = m_dcBase._0024deE();
+		m_dcBase._0024DeE(++num);
 	}
 
-	public bool _0024bUD(out int _1)
+	public bool _0024SZD(out int _1)
 	{
-		DateTime dateTime = m_compBasicBase._0024Jpd();
+		DateTime dateTime = m_compBasicBase._0024NTd();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaExpressionIntervalTime);
 		if (m_lastExpressionTime.AddMilliseconds(configDataConfigableConstInt) >= dateTime)
 		{
@@ -329,10 +329,10 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024DAD()
+	public bool _0024cFD()
 	{
-		DateTime dateTime = m_compBasicBase._0024Jpd();
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		DateTime dateTime = m_compBasicBase._0024NTd();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		if (peakArenaPlayerInfo != null)
 		{
 			if (!(dateTime < peakArenaPlayerInfo.MatchmakingBannedTime))
@@ -344,31 +344,31 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return false;
 	}
 
-	public TimeSpan _0024XuD()
+	public TimeSpan _0024pZD()
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		if (peakArenaPlayerInfo != null)
 		{
 			DateTime dateTime = ((peakArenaPlayerInfo.MatchmakingBannedTime >= peakArenaPlayerInfo.GMTMatchmakingBannedTime) ? peakArenaPlayerInfo.MatchmakingBannedTime : peakArenaPlayerInfo.GMTMatchmakingBannedTime);
 			if (dateTime != DateTime.MinValue)
 			{
-				DateTime value = m_compBasicBase._0024Jpd();
+				DateTime value = m_compBasicBase._0024NTd();
 				return dateTime.Subtract(value);
 			}
 		}
 		return TimeSpan.Zero;
 	}
 
-	public void _0024yuD(DateTime _1)
+	public void _0024PZD(DateTime _1)
 	{
-		m_dcBase._0024rxe(_1);
-		_0024lPB("SetGMTMatchingBannedTime, banTime:{0}", _1);
+		m_dcBase._0024ZDE(_1);
+		_0024gQB("SetGMTMatchingBannedTime, banTime:{0}", _1);
 	}
 
-	public virtual bool _0024BUD(int _1, int _1)
+	public virtual bool _0024tZD(int _1, int _1)
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
-		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024lxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024TDE();
 		if (peakArenaPlayerInfo == null || peakArenaSeasonInfo == null || _1 < 1 || _1 < 0)
 		{
 			return false;
@@ -381,9 +381,9 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		{
 			peakArenaSeasonInfo.ReachGradeRewardAcquired.Add(i);
 		}
-		m_dcBase._0024Kxe(peakArenaSeasonInfo);
-		m_dcBase._0024Jxe(peakArenaPlayerInfo);
-		PeakArenaInfo peakArenaInfo = _0024nUD(peakArenaSeasonInfo.SeasonId);
+		m_dcBase._0024tDE(peakArenaSeasonInfo);
+		m_dcBase._0024sDE(peakArenaPlayerInfo);
+		PeakArenaInfo peakArenaInfo = _0024Eae(peakArenaSeasonInfo.SeasonId);
 		PeakArenaInfo peakArenaInfo2 = new PeakArenaInfo
 		{
 			SeasonId = peakArenaSeasonInfo.SeasonId,
@@ -392,11 +392,11 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			Wins = (peakArenaInfo?.Wins ?? 0),
 			PlayOffRank = (peakArenaInfo?.PlayOffRank ?? 0)
 		};
-		m_dcBase._0024nxe(peakArenaInfo2);
+		m_dcBase._0024VDE(peakArenaInfo2);
 		return true;
 	}
 
-	public void _0024cUD(BattleType _1, List<int> _1, List<int> _1, List<int> _1, List<int> _1)
+	public void _0024TZD(BattleType _1, List<int> _1, List<int> _1, List<int> _1, List<int> _1)
 	{
 		if (_1 == null)
 		{
@@ -405,25 +405,25 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		switch (_1)
 		{
 		case BattleType.BattleType_PeakArenaPlus:
-			m_dcBase._0024xxe(_1, _1);
+			m_dcBase._0024FeE(_1, _1);
 			break;
 		case BattleType.BattleType_PeakArenaOldWorld:
-			m_dcBase._0024Xxe(_1);
+			m_dcBase._0024geE(_1);
 			break;
 		case BattleType.BattleType_PeakArena:
-			m_dcBase._0024Wxe(_1, _1, _1, _1);
+			m_dcBase._0024feE(_1, _1, _1, _1);
 			break;
 		}
 	}
 
-	protected CharInstanceInfo _0024iBc(CharInstanceInfo _1)
+	protected CharInstanceInfo _0024Hec(CharInstanceInfo _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
-		CharInstanceInfo charInstanceInfo = _1._0024LFb();
-		PeakArenaPublicBoxCharacterCustomInfo peakArenaPublicBoxCharacterCustomInfo = m_dcBase._0024cXe(_1.m_charId);
+		CharInstanceInfo charInstanceInfo = _1._0024nFb();
+		PeakArenaPublicBoxCharacterCustomInfo peakArenaPublicBoxCharacterCustomInfo = m_dcBase._0024KeE(_1.m_charId);
 		if (peakArenaPublicBoxCharacterCustomInfo != null)
 		{
 			charInstanceInfo.m_selectedSkillIds.Clear();
@@ -434,29 +434,29 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return charInstanceInfo;
 	}
 
-	public bool _0024CUD(int _1)
+	public bool _0024uZD(int _1)
 	{
-		return m_dcBase._0024yxe(_1);
+		return m_dcBase._0024GeE(_1);
 	}
 
-	public bool _0024dUD(int _1)
+	public bool _0024UZD(int _1)
 	{
-		return m_dcBase._0024Yxe(_1);
+		return m_dcBase._0024heE(_1);
 	}
 
-	public bool _0024DUD(int _1)
+	public bool _0024vZD(int _1)
 	{
-		return m_dcBase._0024zxe(_1);
+		return m_dcBase._0024HeE(_1);
 	}
 
-	public bool _0024eUD(int _1)
+	public bool _0024VZD(int _1)
 	{
-		return m_dcBase._0024Zxe(_1);
+		return m_dcBase._0024ieE(_1);
 	}
 
-	public void _0024EUD(out List<int> _1, out List<int> _1, out List<int> _1, out List<int> _1)
+	public void _0024wZD(out List<int> _1, out List<int> _1, out List<int> _1, out List<int> _1)
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		_1 = new List<int>();
 		_1.AddRange(peakArenaPlayerInfo.SelectedSelfBoxCharInfos);
 		_1 = new List<int>();
@@ -467,69 +467,69 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		_1.AddRange(peakArenaPlayerInfo.SelectedReInforceIds);
 	}
 
-	public void _0024fUD(out List<int> _1, out List<int> _1)
+	public void _0024WZD(out List<int> _1, out List<int> _1)
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		_1 = new List<int>();
 		_1.AddRange(peakArenaPlayerInfo.SelectedSelfBoxCharInfosOfPlus);
 		_1 = new List<int>();
 		_1.AddRange(peakArenaPlayerInfo.SelectedReInforceIdsOfPlus);
 	}
 
-	public void _0024FUD(out List<int> _1)
+	public void _0024xZD(out List<int> _1)
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		_1 = new List<int>();
 		_1.AddRange(peakArenaPlayerInfo.SelectedSelfBoxCharInfosOfOldWorld);
 	}
 
-	public bool _0024gUD(int _1, bool _1, int _1, out int _1)
+	public bool _0024XZD(int _1, bool _1, int _1, out int _1)
 	{
-		IStaticActor staticActor = _0024hUD(_1);
+		IStaticActor staticActor = _0024YZD(_1);
 		if (staticActor == null)
 		{
 			_1 = 3200;
 			return false;
 		}
-		if (!staticActor._0024LHd(_1, _1, out _1))
+		if (!staticActor._0024omd(_1, _1, out _1))
 		{
 			return false;
 		}
-		return staticActor._0024MHd(_1, _1, out _1);
+		return staticActor._0024pmd(_1, _1, out _1);
 	}
 
-	public bool _0024GUD(int _1, bool _1, int _1, out int _1)
+	public bool _0024yZD(int _1, bool _1, int _1, out int _1)
 	{
-		IStaticActor staticActor = _0024hUD(_1);
+		IStaticActor staticActor = _0024YZD(_1);
 		if (staticActor == null)
 		{
 			_1 = 3200;
 			return false;
 		}
-		if (!staticActor._0024kHd(_1, _1, out _1))
+		if (!staticActor._0024Mmd(_1, _1, out _1))
 		{
 			return false;
 		}
-		return staticActor._0024lHd(_1, _1, out _1);
+		return staticActor._0024Nmd(_1, _1, out _1);
 	}
 
-	public IStaticActor _0024hUD(int _1)
+	public IStaticActor _0024YZD(int _1)
 	{
 		if (m_charId2Actors.TryGetValue(_1, out var value))
 		{
 			return value;
 		}
-		CharInstanceInfo charInstanceInfo = _0024jBc(_1);
+		CharInstanceInfo charInstanceInfo = _0024Iec(_1);
 		if (charInstanceInfo == null)
 		{
 			return null;
 		}
-		value = StaticActor.Builder._0024UnB(charInstanceInfo, (CharacterInfo characterInfo) =>
+		value = StaticActor.Builder._0024PoB(charInstanceInfo, (CharacterInfo characterInfo) =>
 		{
 			if (characterInfo != null)
 			{
-				m_dcBase._0024bXe(characterInfo.CharId, characterInfo.SelectedActiveSkillIds, characterInfo.SelectedPassiveSkillIds);
-				m_dcBase._0024BXe(characterInfo.CharId, characterInfo.SelectedActiveSkillIds, characterInfo.SelectedPassiveSkillIds);
+				m_dcBase._0024JeE(characterInfo.CharId, characterInfo.SelectedActiveSkillIds, characterInfo.SelectedPassiveSkillIds);
+				m_dcBase._0024keE(characterInfo.CharId, characterInfo.SelectedActiveSkillIds, characterInfo.SelectedPassiveSkillIds);
 			}
 		}, StaticActorSourceFromType.PeakArenaPublicBox);
 		if (value != null)
@@ -539,26 +539,26 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return value;
 	}
 
-	public bool _0024HUD(int _1, out int _1)
+	public bool _0024zZD(int _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 != 22 && _1 != 60 && _1 != 75)
 		{
 			return true;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = _0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = _0024AFD();
 		EquipSeparatorType equipSeparatorType = EquipSeparatorType.EquipSeparatorType_Unknow;
 		if (_1 == 75)
 		{
 			ConfigDataEquipSeparatorTypeInfo pVPOldWorldConst = ConfigDataEquipSeparatorTypeInfo.PVPOldWorldConst;
 			if (pVPOldWorldConst == null)
 			{
-				_0024MPB("CheckPeakArenaPlayerBox: PVPOldWorldConst is null");
+				_0024HQB("CheckPeakArenaPlayerBox: PVPOldWorldConst is null");
 				_1 = 3101;
 				return false;
 			}
 			equipSeparatorType = pVPOldWorldConst.ESType;
-			if (!m_compEquipSeparatorBase._0024sMD(equipSeparatorType))
+			if (!m_compEquipSeparatorBase._0024isD(equipSeparatorType))
 			{
 				_1 = 14621;
 				return false;
@@ -567,7 +567,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		int num = m_seasonId;
 		if (num < 0)
 		{
-			num = PeakArenaHelper._0024zjb(m_compBasicBase._0024Jpd());
+			num = PeakArenaHelper._0024CJb(m_compBasicBase._0024NTd());
 		}
 		if (_1 == 22 || _1 == 75)
 		{
@@ -590,7 +590,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 					int num2 = 0;
 					foreach (int supportCharId in configDataPeakArenaOldWorldSeasonInfo.SupportCharIds)
 					{
-						if (m_compEquipSeparatorBase._0024QMD(equipSeparatorType, supportCharId) != null)
+						if (m_compEquipSeparatorBase._0024GsD(equipSeparatorType, supportCharId) != null)
 						{
 							num2++;
 						}
@@ -620,7 +620,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			enumerable = peakArenaPlayerInfo.SelectedSelfBoxCharInfosOfOldWorld;
 			break;
 		}
-		if (!PeakArenaSetupHelper._0024YRc(enumerable, enumerable2, out _1))
+		if (!PeakArenaSetupHelper._0024Uwc(enumerable, enumerable2, out _1))
 		{
 			return false;
 		}
@@ -694,7 +694,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			ConfigDataPeakArenaOldWorldSeasonInfo configDataPeakArenaOldWorldSeasonInfo2 = ConfigDataLoader.Instance.GetConfigDataPeakArenaOldWorldSeasonInfo(num);
 			if (configDataPeakArenaOldWorldSeasonInfo2 == null)
 			{
-				_0024MPB("CheckPeakArenaPlayerBox: ConfigDataPeakArenaOldWorldSeasonInfo is null for seasonId:{0}", num);
+				_0024HQB("CheckPeakArenaPlayerBox: ConfigDataPeakArenaOldWorldSeasonInfo is null for seasonId:{0}", num);
 				_1 = 3101;
 				return false;
 			}
@@ -711,7 +711,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 					_1 = 8987;
 					return false;
 				}
-				if (m_compEquipSeparatorBase._0024QMD(equipSeparatorType, item) == null)
+				if (m_compEquipSeparatorBase._0024GsD(equipSeparatorType, item) == null)
 				{
 					_1 = 3200;
 					return false;
@@ -721,23 +721,23 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public void _0024iUD()
+	public void _0024ZZD()
 	{
-		m_dcBase._0024wxe();
+		m_dcBase._0024EeE();
 	}
 
-	public bool _0024IUD(string _1)
+	public bool _0024aae(string _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
-			_1 = m_compBasicBase._0024PeD();
+			_1 = m_compBasicBase._0024ojD();
 		}
-		PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo = _0024Kud(_1);
+		PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo = _0024UYd(_1);
 		if (peakArenaPlayOffMatchupInfo == null)
 		{
 			return false;
 		}
-		if (peakArenaPlayOffMatchupInfo.WinnerId._0024cJb())
+		if (peakArenaPlayOffMatchupInfo.WinnerId._0024FJb())
 		{
 			return false;
 		}
@@ -752,31 +752,31 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		{
 			text = ((peakArenaPlayOffMatchupInfo.PlayerOnLeft != null) ? peakArenaPlayOffMatchupInfo.PlayerOnLeft.UserId : null);
 		}
-		return text._0024CJb();
+		return text._0024gJb();
 	}
 
-	public virtual PeakArenaPlayOffMatchupInfo _0024Kud(string _1)
+	public virtual PeakArenaPlayOffMatchupInfo _0024UYd(string _1)
 	{
 		return null;
 	}
 
-	public void _0024jUD(ulong _1)
+	public void _0024Aae(ulong _1)
 	{
 		m_liveRoomId = _1;
 	}
 
-	public ulong _0024JUD()
+	public ulong _0024bae()
 	{
 		return m_liveRoomId;
 	}
 
-	public int _0024kUD(int _1)
+	public int _0024Bae(int _1)
 	{
 		if (m_seasonId == _1)
 		{
-			return _0024cAD()?.Score ?? 0;
+			return _0024AFD()?.Score ?? 0;
 		}
-		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024CAD();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024bFD();
 		if (peakArenaSeasonInfo == null)
 		{
 			return 0;
@@ -788,13 +788,13 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return 0;
 	}
 
-	public int _0024KUD(int _1)
+	public int _0024cae(int _1)
 	{
 		if (m_seasonId == _1)
 		{
-			return _0024cAD()?.Grade ?? 0;
+			return _0024AFD()?.Grade ?? 0;
 		}
-		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024CAD();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024bFD();
 		if (peakArenaSeasonInfo == null)
 		{
 			return 0;
@@ -806,27 +806,27 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return 0;
 	}
 
-	public bool _0024lUD(int _1, out int _1)
+	public bool _0024Cae(int _1, out int _1)
 	{
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaStakeCountPerPurchase);
 		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaStakeMaxPurchaseCount) * configDataConfigableConstInt;
-		if (m_dcBase._0024lxe().BetInfo.TodayBuyJettonNums + _1 > num)
+		if (m_dcBase._0024TDE().BetInfo.TodayBuyJettonNums + _1 > num)
 		{
 			_1 = 8961;
 			return false;
 		}
-		if (!PeakArenaHelper._0024jJb(m_compBasicBase._0024Jpd()))
+		if (!PeakArenaHelper._0024MJb(m_compBasicBase._0024NTd()))
 		{
 			_1 = 8962;
 			return false;
 		}
 		int num2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaStakeItemToGold) * _1;
-		if (!m_compBagBase._0024ycD(ItemType.ItemType_Currency, 1, num2))
+		if (!m_compBagBase._0024WhD(ItemType.ItemType_Currency, 1, num2))
 		{
 			_1 = 2007;
 			return false;
@@ -835,14 +835,14 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public virtual bool _0024lud(int _1, string _1, int _1, out int _1)
+	public virtual bool _0024vYd(int _1, string _1, int _1, out int _1)
 	{
 		if (_1 <= 0)
 		{
 			_1 = 8957;
 			return false;
 		}
-		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024CAD();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024bFD();
 		if (peakArenaSeasonInfo == null)
 		{
 			_1 = 8923;
@@ -865,15 +865,15 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			_1 = 8959;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024Jpd();
-		int num2 = PeakArenaHelper._0024HJb(_1);
-		if (!PeakArenaHelper._0024IJb(dateTime, num2))
+		DateTime dateTime = m_compBasicBase._0024NTd();
+		int num2 = PeakArenaHelper._0024lJb(_1);
+		if (!PeakArenaHelper._0024mJb(dateTime, num2))
 		{
 			_1 = 8954;
 			return false;
 		}
 		int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaStakeItemId);
-		if (!m_compBagBase._0024ycD(ItemType.ItemType_Item, configDataConfigableConstInt2, _1))
+		if (!m_compBagBase._0024WhD(ItemType.ItemType_Item, configDataConfigableConstInt2, _1))
 		{
 			_1 = 8960;
 			return false;
@@ -882,69 +882,69 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public virtual void _0024Lud(int _1, int _1, string _1, int _1)
+	public virtual void _0024VYd(int _1, int _1, string _1, int _1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaStakeItemId);
-		m_compBagBase._0024ocD(ItemType.ItemType_Item, configDataConfigableConstInt, _1, GameFunctionType.GameFunctionType_PeakArena);
-		m_dcBase._0024dXe(_1, _1, _1, _1);
+		m_compBagBase._0024MhD(ItemType.ItemType_Item, configDataConfigableConstInt, _1, GameFunctionType.GameFunctionType_PeakArena);
+		m_dcBase._0024LeE(_1, _1, _1, _1);
 	}
 
-	public int _0024LUD(int _1, string _1)
+	public int _0024dae(int _1, string _1)
 	{
-		return _0024CAD().BetInfo._0024RJb(_1, _1);
+		return _0024bFD().BetInfo._0024vJb(_1, _1);
 	}
 
-	public bool _0024mUD(int _1)
+	public bool _0024Dae(int _1)
 	{
-		return _0024CAD().BetInfo.JettonRoundMaiList.IndexOf(_1) >= 0;
+		return _0024bFD().BetInfo.JettonRoundMaiList.IndexOf(_1) >= 0;
 	}
 
-	public void _0024MUD(int _1)
+	public void _0024eae(int _1)
 	{
-		m_dcBase._0024eXe(_1);
+		m_dcBase._0024MeE(_1);
 	}
 
-	public PeakArenaInfo _0024nUD(int _1)
+	public PeakArenaInfo _0024Eae(int _1)
 	{
-		return m_dcBase._0024mxe(_1);
+		return m_dcBase._0024UDE(_1);
 	}
 
-	public IEnumerable<PeakArenaInfo> _0024NUD()
+	public IEnumerable<PeakArenaInfo> _0024fae()
 	{
-		return m_dcBase._0024Lxe();
+		return m_dcBase._0024uDE();
 	}
 
-	public bool _0024oUD(int _1, out int _1)
+	public bool _0024Fae(int _1, out int _1)
 	{
-		IEnumerable<PeakArenaInfo> source = m_dcBase._0024Lxe();
+		IEnumerable<PeakArenaInfo> source = m_dcBase._0024uDE();
 		if ((_1 < 0 && _1 != -1) || _1 >= source.Count())
 		{
 			_1 = 8963;
 			return false;
 		}
-		m_dcBase._0024Nxe(_1);
+		m_dcBase._0024wDE(_1);
 		if (_1 == -1)
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.PeakArenaFlagClear, 2));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.PeakArenaFlagClear, 2));
 		}
 		else
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.PeakArenaFlagSet, 2));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.PeakArenaFlagSet, 2));
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.PeakArenaIndexUpdate, _1));
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.PeakArenaIndexUpdate, _1));
 		_1 = 0;
 		return true;
 	}
 
-	public int _0024OUD()
+	public int _0024gae()
 	{
-		return m_dcBase._0024oxe();
+		return m_dcBase._0024WDE();
 	}
 
-	public PeakArenaInfo _0024pUD()
+	public PeakArenaInfo _0024Gae()
 	{
-		List<PeakArenaInfo> list = m_dcBase._0024Lxe().ToList();
-		int num = m_dcBase._0024oxe();
+		List<PeakArenaInfo> list = m_dcBase._0024uDE().ToList();
+		int num = m_dcBase._0024WDE();
 		if (num < 0 || num >= list.Count)
 		{
 			return null;
@@ -952,9 +952,9 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return list.get_Item(num);
 	}
 
-	public int _0024gsD()
+	public int _0024XxD()
 	{
-		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024CAD();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = _0024bFD();
 		if (peakArenaSeasonInfo == null)
 		{
 			return 0;
@@ -962,28 +962,28 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return peakArenaSeasonInfo.HistoricalScoreInfos.Values.Max() / 100000;
 	}
 
-	public int _0024GsD()
+	public int _0024yxD()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaProtectItemId);
-		return m_compBagBase._0024KcD<BagItem>(ItemType.ItemType_Item, configDataConfigableConstInt)?.m_count ?? 0;
+		return m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_Item, configDataConfigableConstInt)?.m_count ?? 0;
 	}
 
-	public bool _0024hsD(int _1, out int _1)
+	public bool _0024YxD(int _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == 22 || _1 == 60 || _1 == 75)
 		{
-			if (_0024GsD() < 1)
+			if (_0024yxD() < 1)
 			{
 				_1 = 3002;
 				return false;
 			}
-			if (_0024msD() <= 0)
+			if (_0024DXD() <= 0)
 			{
 				_1 = 8967;
 				return false;
 			}
-			PeakArenaPlayerInfo peakArenaPlayerInfo = _0024cAD();
+			PeakArenaPlayerInfo peakArenaPlayerInfo = _0024AFD();
 			if (peakArenaPlayerInfo != null)
 			{
 				ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(peakArenaPlayerInfo.Grade);
@@ -997,19 +997,19 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024IBc(out int _1)
+	public bool _0024iec(out int _1)
 	{
-		if (_0024nsD() == null)
+		if (_0024EXD() == null)
 		{
 			_1 = 6906;
 			return false;
 		}
-		if (_0024ksD() < 1)
+		if (_0024BXD() < 1)
 		{
 			_1 = 3002;
 			return false;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = _0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = _0024AFD();
 		if (peakArenaPlayerInfo != null)
 		{
 			ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(peakArenaPlayerInfo.Grade);
@@ -1023,24 +1023,24 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public virtual void _0024HsD()
+	public virtual void _0024zxD()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaProtectItemId);
-		m_compBagBase._0024ocD(ItemType.ItemType_Item, configDataConfigableConstInt, 1, GameFunctionType.GameFunctionType_PeakArena);
+		m_compBagBase._0024MhD(ItemType.ItemType_Item, configDataConfigableConstInt, 1, GameFunctionType.GameFunctionType_PeakArena);
 	}
 
-	public void _0024isD()
+	public void _0024ZxD()
 	{
-		int num = _0024ksD();
+		int num = _0024BXD();
 		if (num > 0)
 		{
-			_0024KsD(num - 1);
+			_0024cXD(num - 1);
 		}
 	}
 
-	public bool _0024IsD()
+	public bool _0024aXD()
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		if (peakArenaPlayerInfo != null)
 		{
 			ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(peakArenaPlayerInfo.Grade);
@@ -1052,63 +1052,63 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public void _0024jsD(int _1)
+	public void _0024AXD(int _1)
 	{
-		m_dcBase._0024FXe(_1);
+		m_dcBase._0024oeE(_1);
 	}
 
-	public int _0024JsD()
+	public int _0024bXD()
 	{
-		return m_dcBase._0024fXe();
+		return m_dcBase._0024NeE();
 	}
 
-	public int _0024ksD()
+	public int _0024BXD()
 	{
-		return m_dcBase._0024gXe();
+		return m_dcBase._0024OeE();
 	}
 
-	public void _0024KsD(int _1)
+	public void _0024cXD(int _1)
 	{
-		m_dcBase._0024GXe(_1);
+		m_dcBase._0024peE(_1);
 	}
 
-	public int _0024lsD()
+	public int _0024CXD()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaProtectItemMaxUseCount);
 	}
 
-	public int _0024LsD()
+	public int _0024dXD()
 	{
-		return _0024CAD()?.ProtectItemUseCount ?? 0;
+		return _0024bFD()?.ProtectItemUseCount ?? 0;
 	}
 
-	public int _0024msD()
+	public int _0024DXD()
 	{
-		return _0024lsD() - _0024LsD();
+		return _0024CXD() - _0024dXD();
 	}
 
-	public bool _0024MsD(ulong _1)
+	public bool _0024eXD(ulong _1)
 	{
 		return ((_1 >> 49) & 0x3FFF) != 0;
 	}
 
-	public ConfigDataPeakArenaProtectStarActivityInfo _0024nsD()
+	public ConfigDataPeakArenaProtectStarActivityInfo _0024EXD()
 	{
-		if (_0024xuD() <= 0)
+		if (_0024OZD() <= 0)
 		{
 			return null;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024dTD(OperationalActivityType.OperationalActivityType_PeakArenaProtectStar, ActivtyOpenLimitFlag.InOperation);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024UYD(OperationalActivityType.OperationalActivityType_PeakArenaProtectStar, ActivtyOpenLimitFlag.InOperation);
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(iLBOperationalActivityBase._0024dCe());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(iLBOperationalActivityBase._0024pIe());
 		if (configDataOperationalActivityInfo == null)
 		{
 			return null;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024kxe();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = m_dcBase._0024SDE();
 		if (peakArenaPlayerInfo == null)
 		{
 			return null;
@@ -1125,58 +1125,58 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return null;
 	}
 
-	protected virtual void _0024tDe(CharacterInfo _1)
+	protected virtual void _0024fke(CharacterInfo _1)
 	{
 		if (_1 != null)
 		{
-			m_dcBase._0024bXe(_1.CharId, _1.SelectedActiveSkillIds, _1.SelectedPassiveSkillIds);
-			m_dcBase._0024BXe(_1.CharId, _1.SelectedActiveSkillIds, _1.SelectedPassiveSkillIds);
+			m_dcBase._0024JeE(_1.CharId, _1.SelectedActiveSkillIds, _1.SelectedPassiveSkillIds);
+			m_dcBase._0024keE(_1.CharId, _1.SelectedActiveSkillIds, _1.SelectedPassiveSkillIds);
 		}
 	}
 
-	protected CharInstanceInfo _0024jBc(int _1)
+	protected CharInstanceInfo _0024Iec(int _1)
 	{
-		return _0024cAD().PublicBoxCharInfos.FirstOrDefault((PeakArenaSelectedPublicBoxCharacterInfo peakArenaSelectedPublicBoxCharacterInfo) => peakArenaSelectedPublicBoxCharacterInfo.CharInstance.m_charId == _1)?.CharInstance;
+		return _0024AFD().PublicBoxCharInfos.FirstOrDefault((PeakArenaSelectedPublicBoxCharacterInfo peakArenaSelectedPublicBoxCharacterInfo) => peakArenaSelectedPublicBoxCharacterInfo.CharInstance.m_charId == _1)?.CharInstance;
 	}
 
-	private void _0024JBc()
+	private void _0024jec()
 	{
-		m_dcBase._0024vxe(0);
-		m_dcBase._0024lxe()?.BetInfo?._0024qJb();
-		_0024kBc();
+		m_dcBase._0024DeE(0);
+		m_dcBase._0024TDE()?.BetInfo?._0024TJb();
+		_0024Jec();
 	}
 
-	protected void _0024kBc()
+	protected void _0024Jec()
 	{
-		int num = _0024nsD()?.ProtectCountDaily ?? 0;
-		_0024KsD(num);
-		_0024lPB("GamePlayerCompPeakArenaBase.UpdateProtectStarActivityCount count: {0}", num);
+		int num = _0024EXD()?.ProtectCountDaily ?? 0;
+		_0024cXD(num);
+		_0024gQB("GamePlayerCompPeakArenaBase.UpdateProtectStarActivityCount count: {0}", num);
 	}
 
-	protected virtual void _0024kud()
+	protected virtual void _0024uYd()
 	{
-		_0024iUD();
+		_0024ZZD();
 	}
 
-	protected void _0024KBc(ILBOperationalActivityBase _1)
+	protected void _0024kec(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
 		{
-			_0024kBc();
+			_0024Jec();
 		}
 	}
 
-	protected void _0024lBc(ILBOperationalActivityBase _1)
+	protected void _0024Kec(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_PeakArenaProtectStar)
 		{
-			_0024kBc();
+			_0024Jec();
 		}
 	}
 
-	protected void _0024LBc(int _1)
+	protected void _0024lec(int _1)
 	{
-		m_compMissionBase._0024Kbe(MissionType.MissionType_PeakArenaPlus);
+		m_compMissionBase._0024Whe(MissionType.MissionType_PeakArenaPlus);
 		ConfigDataPeakArenaPlusSeasonInfo configDataPeakArenaPlusSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaPlusSeasonInfo(_1);
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1);
 		if (configDataPeakArenaSeasonInfo == null || configDataPeakArenaPlusSeasonInfo == null || configDataPeakArenaPlusSeasonInfo.PlusTaskIds.Count == 0 || !configDataPeakArenaSeasonInfo.PlusModeIsOpen)
@@ -1185,24 +1185,24 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		}
 		foreach (int plusTaskId in configDataPeakArenaPlusSeasonInfo.PlusTaskIds)
 		{
-			if (!m_compMissionBase._0024cSD(plusTaskId, out var _, out var _3, _1: false) && _3 != 4601)
+			if (!m_compMissionBase._0024TXD(plusTaskId, out var _, out var _3, _1: false) && _3 != 4601)
 			{
-				_0024MPB("OnNewSeason:{0} mission:{1} Accept failed, err:{2}", _1, plusTaskId, _3);
+				_0024HQB("OnNewSeason:{0} mission:{1} Accept failed, err:{2}", _1, plusTaskId, _3);
 			}
 		}
-		_0024lPB("OnNewSeason:{0} create plus tasks.", _1);
+		_0024gQB("OnNewSeason:{0} create plus tasks.", _1);
 	}
 
-	protected void _0024mBc(int _1)
+	protected void _0024Lec(int _1)
 	{
-		m_compMissionBase._0024Kbe(MissionType.MissionType_PeakArenaOldWorld);
-		if (_0024MBc(_1))
+		m_compMissionBase._0024Whe(MissionType.MissionType_PeakArenaOldWorld);
+		if (_0024mec(_1))
 		{
-			_0024lPB("OnNewSeasonOldWorld:{0} create old world tasks.", _1);
+			_0024gQB("OnNewSeasonOldWorld:{0} create old world tasks.", _1);
 		}
 	}
 
-	protected bool _0024MBc(int _1)
+	protected bool _0024mec(int _1)
 	{
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1);
 		ConfigDataPeakArenaOldWorldSeasonInfo configDataPeakArenaOldWorldSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaOldWorldSeasonInfo(_1);
@@ -1210,202 +1210,202 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		{
 			return false;
 		}
-		HashSet<int> hashSet = new HashSet<int>(m_compMissionBase._0024uRD());
-		foreach (ILBGamePlayerProcessingMissionBase item in m_compMissionBase._0024TRD(MissionType.MissionType_PeakArenaOldWorld))
+		HashSet<int> hashSet = new HashSet<int>(m_compMissionBase._0024LxD());
+		foreach (ILBGamePlayerProcessingMissionBase item in m_compMissionBase._0024lxD(MissionType.MissionType_PeakArenaOldWorld))
 		{
-			hashSet.Add(item._0024GBe());
+			hashSet.Add(item._0024SHe());
 		}
 		foreach (int oldWorldTaskId in configDataPeakArenaOldWorldSeasonInfo.OldWorldTaskIds)
 		{
-			if (!hashSet.Contains(oldWorldTaskId) && !m_compMissionBase._0024cSD(oldWorldTaskId, out var _, out var _3, _1: false) && _3 != 4601 && _3 != 4600)
+			if (!hashSet.Contains(oldWorldTaskId) && !m_compMissionBase._0024TXD(oldWorldTaskId, out var _, out var _3, _1: false) && _3 != 4601 && _3 != 4600)
 			{
-				_0024MPB("TryAcceptOldWorldSeasonTasks:{0} mission:{1} Accept failed, err:{2}", _1, oldWorldTaskId, _3);
+				_0024HQB("TryAcceptOldWorldSeasonTasks:{0} mission:{1} Accept failed, err:{2}", _1, oldWorldTaskId, _3);
 			}
 		}
 		return true;
 	}
 
-	protected virtual void _0024TDe(int _1)
+	protected virtual void _0024Fke(int _1)
 	{
 		if (!m_isFuncOpen)
 		{
-			m_isFuncOpen = m_compBasicBase._0024tDD(GameFunctionType.GameFunctionType_PeakArena);
+			m_isFuncOpen = m_compBasicBase._0024RID(GameFunctionType.GameFunctionType_PeakArena);
 			if (m_isFuncOpen)
 			{
-				_0024kBc();
+				_0024Jec();
 			}
 		}
 	}
 
-	public IEnumerable<BattleType> _0024nFd()
+	public IEnumerable<BattleType> _0024Pkd()
 	{
 		yield return BattleType.BattleType_PeakArenaLobby;
 	}
 
-	private bool _0024uDe(BattleType _1, out int _1)
+	private bool _0024gke(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $uDe
-		return this._0024uDe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gke
+		return this._0024gke(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024UDe(BattleType _1)
+	private IEnumerable<int> _0024Gke(BattleType _1)
 	{
 		if (_1 != BattleType.BattleType_PeakArenaLobby)
 		{
 			yield break;
 		}
-		foreach (int item in _0024Oud())
+		foreach (int item in _0024YYd())
 		{
 			yield return item;
 		}
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $UDe
-		return this._0024UDe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Gke
+		return this._0024Gke(_1);
 	}
 
-	protected virtual List<int> _0024Oud()
+	protected virtual List<int> _0024YYd()
 	{
 		return new List<int>();
 	}
 
-	private BattleBase _0024vDe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024hke(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4CTriditionalStyle(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $vDe
-		return this._0024vDe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $hke
+		return this._0024hke(_1, _1);
 	}
 
-	private void _0024VDe(BattleType _1)
+	private void _0024Hke(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $VDe
-		this._0024VDe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Hke
+		this._0024Hke(_1);
 	}
 
-	private void _0024wDe(BattleType _1, out int _1)
+	private void _0024ike(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $wDe
-		this._0024wDe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ike
+		this._0024ike(_1, out _1);
 	}
 
-	private BattleCamp _0024WDe(BattleType _1)
+	private BattleCamp _0024Ike(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WDe
-		return this._0024WDe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ike
+		return this._0024Ike(_1);
 	}
 
-	private bool _0024xDe(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $xDe
-		return this._0024xDe(_1);
-	}
-
-	private bool _0024XDe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XDe
-		return this._0024XDe(_1, _1, out _1);
-	}
-
-	public bool _0024uEd(BattleType _1)
+	private bool _0024jke(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $jke
+		return this._0024jke(_1);
+	}
+
+	private bool _0024Jke(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024yDe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Jke
+		return this._0024Jke(_1, _1, out _1);
+	}
+
+	public bool _0024wjd(BattleType _1)
+	{
+		return false;
+	}
+
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024kke(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yDe
-		this._0024yDe(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $kke
+		this._0024kke(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024YDe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $YDe
-		this._0024YDe(_1, ref _1, ref _1, _1);
-	}
-
-	private void _0024zDe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024Kke(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $zDe
-		this._0024zDe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Kke
+		this._0024Kke(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024ZDe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024lke(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ZDe
-		this._0024ZDe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $lke
+		this._0024lke(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024aee(BattleType _1)
+	private void _0024Lke(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Lke
+		this._0024Lke(_1, _1, ref _1, ref _1);
+	}
+
+	private IEnumerable<int> _0024mke(BattleType _1)
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $aee
-		return this._0024aee(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $mke
+		return this._0024mke(_1);
 	}
 
-	public void _0024Aee()
+	public void _0024Mke()
 	{
-		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024lxe();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024TDE();
 		if (peakArenaSeasonInfo == null)
 		{
 			return;
@@ -1417,49 +1417,49 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		}
 		List<int> list = new List<int>();
 		int num = configDataPeakArenaSeasonInfo.PlusMaxTeamMember;
-		foreach (IStaticActor item in m_compCharacterBase._0024AhD())
+		foreach (IStaticActor item in m_compCharacterBase._0024QmD())
 		{
 			if (num <= 0)
 			{
 				break;
 			}
-			list.Add(item._0024QeC());
+			list.Add(item._0024MIC());
 			num--;
 		}
-		m_dcBase._0024jXe(list);
+		m_dcBase._0024ReE(list);
 	}
 
-	public void _0024bee()
+	public void _0024nke()
 	{
-		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024lxe();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024TDE();
 		if (peakArenaSeasonInfo != null)
 		{
 			peakArenaSeasonInfo.RankingMatch.IgnorePlayers.Clear();
-			m_dcBase._0024Kxe(peakArenaSeasonInfo);
+			m_dcBase._0024tDE(peakArenaSeasonInfo);
 		}
 	}
 
-	public void _0024Bee(int _1, int _1)
+	public void _0024Nke(int _1, int _1)
 	{
-		m_dcBase._0024qXe(_1, _1);
+		m_dcBase._0024YeE(_1, _1);
 	}
 
-	public void _0024cee()
+	public void _0024oke()
 	{
-		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024lxe();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = m_dcBase._0024TDE();
 		if (peakArenaSeasonInfo != null)
 		{
-			m_dcBase._0024QXe(peakArenaSeasonInfo.SeasonId);
+			m_dcBase._0024zeE(peakArenaSeasonInfo.SeasonId);
 		}
 	}
 
-	public virtual bool _0024RxD(PVPLobbyRoomUpdateState _1)
+	public virtual bool _0024PCe(PVPLobbyRoomUpdateState _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		PVPLobbyRoomBaseInfo curRoomInfo = gSPVPLobbyInfo.CurRoomInfo;
 		if (curRoomInfo == null)
 		{
@@ -1477,7 +1477,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		}
 		if (!string.IsNullOrEmpty(_1.RemoveUserId))
 		{
-			if (m_compBasicBase._0024PeD() == _1.RemoveUserId)
+			if (m_compBasicBase._0024ojD() == _1.RemoveUserId)
 			{
 				gSPVPLobbyInfo.CurRoomInfo = null;
 				return true;
@@ -1498,7 +1498,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		}
 		if (_1.AddUserInfo != null)
 		{
-			curRoomInfo._0024gkb(_1.AddUserInfo, _1: false);
+			curRoomInfo._0024Jkb(_1.AddUserInfo, _1: false);
 		}
 		if (_1.DisconnectUserIds != null)
 		{
@@ -1514,7 +1514,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			{
 				curRoomInfo.PlayerState.Remove(disconnectUserId);
 				curRoomInfo.PlayerInfos.Remove(disconnectUserId);
-				if (m_compBasicBase._0024PeD() == disconnectUserId)
+				if (m_compBasicBase._0024ojD() == disconnectUserId)
 				{
 					gSPVPLobbyInfo.CurRoomInfo = null;
 					return true;
@@ -1525,12 +1525,12 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024NxD()
+	public bool _0024LCe()
 	{
-		return m_compOperationalActivityBase._0024CTD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault() != null;
+		return m_compOperationalActivityBase._0024uYD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault() != null;
 	}
 
-	public List<ConfigDataPVPLobbyBattleTeamInfo> _0024oxD()
+	public List<ConfigDataPVPLobbyBattleTeamInfo> _0024mCe()
 	{
 		List<ConfigDataPVPLobbyBattleTeamInfo> list = new List<ConfigDataPVPLobbyBattleTeamInfo>();
 		foreach (PVPLobbyBattleModeType battleMode in ConfigDataPVPLobbySetupInfo.Default.BattleModes)
@@ -1548,15 +1548,15 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return list;
 	}
 
-	public GSPVPLobbyInfo _0024OxD()
+	public GSPVPLobbyInfo _0024MCe()
 	{
-		return m_dcBase._0024fxe();
+		return m_dcBase._0024NDE();
 	}
 
-	public bool _0024pxD(int _1, List<int> _1, List<int> _1, out int _1)
+	public bool _0024nCe(int _1, List<int> _1, List<int> _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024NxD())
+		if (!_0024LCe())
 		{
 			_1 = 15601;
 			return false;
@@ -1570,7 +1570,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			_1 = -33;
 			return false;
 		}
-		if (!PeakArenaSetupHelper._0024YRc(_1, _1, out _1))
+		if (!PeakArenaSetupHelper._0024Uwc(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -1603,7 +1603,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			_1 = 1123;
 			return false;
 		}
-		ConfigDataPVPLobbyBattleTeamInfo configDataPVPLobbyBattleTeamInfo = _0024oxD().Find((ConfigDataPVPLobbyBattleTeamInfo configDataPVPLobbyBattleTeamInfo2) => configDataPVPLobbyBattleTeamInfo2.ID == _1);
+		ConfigDataPVPLobbyBattleTeamInfo configDataPVPLobbyBattleTeamInfo = _0024mCe().Find((ConfigDataPVPLobbyBattleTeamInfo configDataPVPLobbyBattleTeamInfo2) => configDataPVPLobbyBattleTeamInfo2.ID == _1);
 		if (configDataPVPLobbyBattleTeamInfo == null)
 		{
 			_1 = 15611;
@@ -1614,8 +1614,8 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			_1 = 15612;
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
-		List<int> list = m_compEquipSeparatorBase._0024rMD(ConfigDataPVPLobbySetupInfo.Default.ESType);
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
+		List<int> list = m_compEquipSeparatorBase._0024hsD(ConfigDataPVPLobbySetupInfo.Default.ESType);
 		foreach (int item4 in _1)
 		{
 			if (!list.Contains(item4))
@@ -1623,7 +1623,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 				_1 = 15613;
 				return false;
 			}
-			if (gSPVPLobbyInfo.CurRoomInfo != null && gSPVPLobbyInfo.CurRoomInfo._0024hkb(item4))
+			if (gSPVPLobbyInfo.CurRoomInfo != null && gSPVPLobbyInfo.CurRoomInfo._0024Kkb(item4))
 			{
 				_1 = 15614;
 				return false;
@@ -1635,18 +1635,18 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			foreach (int item5 in _1)
 			{
 				ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(item5);
-				IStaticActor staticActor = m_compCharacterBase._0024ahD(configDataCharacterReInforceInfo2.CharId);
-				if (staticActor == null || !staticActor._0024hCC())
+				IStaticActor staticActor = m_compCharacterBase._0024qmD(configDataCharacterReInforceInfo2.CharId);
+				if (staticActor == null || !staticActor._0024ChC())
 				{
 					_1 = 1121;
 					return false;
 				}
-				if (!staticActor._0024ICC().Contains(item5))
+				if (!staticActor._0024ehC().Contains(item5))
 				{
 					_1 = 1122;
 					return false;
 				}
-				CareerType item = staticActor._0024ibC();
+				CareerType item = staticActor._0024eFC();
 				if (hashSet2.Contains(item))
 				{
 					_1 = 1124;
@@ -1658,56 +1658,56 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	protected void _0024nBc(int _1, List<int> _1, List<int> _1)
+	protected void _0024Mec(int _1, List<int> _1, List<int> _1)
 	{
-		m_dcBase._0024Fxe(_1, _1, _1);
+		m_dcBase._0024oDE(_1, _1, _1);
 	}
 
-	public List<CharInstanceInfo> _0024PxD(PVPLobbyBattleModeType _1)
+	public List<CharInstanceInfo> _0024NCe(PVPLobbyBattleModeType _1)
 	{
 		List<CharInstanceInfo> list = new List<CharInstanceInfo>();
 		ConfigDataPVPLobbyBattleModeInfo configDataPVPLobbyBattleModeInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleModeInfo((int)_1);
 		EquipSeparatorType eSType = ConfigDataPVPLobbySetupInfo.Default.ESType;
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		List<int> list2 = null;
-		list2 = ((configDataPVPLobbyBattleModeInfo.BattleTeamId <= 0) ? m_compEquipSeparatorBase._0024rMD(eSType) : gSPVPLobbyInfo._0024mkb(configDataPVPLobbyBattleModeInfo.BattleTeamId));
+		list2 = ((configDataPVPLobbyBattleModeInfo.BattleTeamId <= 0) ? m_compEquipSeparatorBase._0024hsD(eSType) : gSPVPLobbyInfo._0024Pkb(configDataPVPLobbyBattleModeInfo.BattleTeamId));
 		foreach (int item in list2)
 		{
-			IStaticActor staticActor = m_compEquipSeparatorBase._0024QMD(eSType, item);
+			IStaticActor staticActor = m_compEquipSeparatorBase._0024GsD(eSType, item);
 			if (staticActor != null)
 			{
-				list.Add(staticActor._0024oGD());
+				list.Add(staticActor._0024MLD());
 			}
 		}
 		return list;
 	}
 
-	public List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024qxD(PVPLobbyBattleModeType _1)
+	public List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024oCe(PVPLobbyBattleModeType _1)
 	{
 		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 		ConfigDataPVPLobbyBattleModeInfo configDataPVPLobbyBattleModeInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleModeInfo((int)_1);
 		EquipSeparatorType eSType = ConfigDataPVPLobbySetupInfo.Default.ESType;
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		if (configDataPVPLobbyBattleModeInfo.BattleTeamId > 0)
 		{
-			foreach (int item in gSPVPLobbyInfo._0024Mkb(configDataPVPLobbyBattleModeInfo.BattleTeamId))
+			foreach (int item in gSPVPLobbyInfo._0024qkb(configDataPVPLobbyBattleModeInfo.BattleTeamId))
 			{
 				ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(item);
 				if (configDataCharacterReInforceInfo == null)
 				{
 					continue;
 				}
-				IStaticActor staticActor = m_compEquipSeparatorBase._0024QMD(eSType, configDataCharacterReInforceInfo.CharId);
+				IStaticActor staticActor = m_compEquipSeparatorBase._0024GsD(eSType, configDataCharacterReInforceInfo.CharId);
 				if (staticActor != null)
 				{
 					int value = 0;
-					if (staticActor._0024jCC().TryGetValue(item, out value) && value > 0)
+					if (staticActor._0024EhC().TryGetValue(item, out value) && value > 0)
 					{
 						list.Add(new PlayerTeamBattleFormationInfo.ReInforceItem
 						{
-							m_charId = staticActor._0024QeC(),
-							m_skinId = staticActor._0024ReC(),
-							m_star = staticActor._0024FbC(),
+							m_charId = staticActor._0024MIC(),
+							m_skinId = staticActor._0024NIC(),
+							m_star = staticActor._0024BFC(),
 							m_skillId = value
 						});
 					}
@@ -1717,7 +1717,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return list;
 	}
 
-	protected bool _0024NBc(PVPLobbyRoomInitInfo _1)
+	protected bool _0024nec(PVPLobbyRoomInitInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1831,43 +1831,43 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public void _0024QxD(PVPLobbyRoomBaseInfo _1)
+	public void _0024OCe(PVPLobbyRoomBaseInfo _1)
 	{
-		m_dcBase._0024fxe().CurRoomInfo = _1;
+		m_dcBase._0024NDE().CurRoomInfo = _1;
 	}
 
-	public void _0024rxD(PVPLobbyRoomBaseInfo _1)
+	public void _0024pCe(PVPLobbyRoomBaseInfo _1)
 	{
-		m_dcBase._0024fxe().CurRoomInfo = _1;
+		m_dcBase._0024NDE().CurRoomInfo = _1;
 	}
 
-	public bool _0024sxD(int _1, PVPLobbyRoomInitInfo _1, out PVPLobbyRoomBaseInfo _1, out int _1)
+	public bool _0024qCe(int _1, PVPLobbyRoomInitInfo _1, out PVPLobbyRoomBaseInfo _1, out int _1)
 	{
 		_1 = 0;
 		_1 = null;
-		if (!_0024NxD())
+		if (!_0024LCe())
 		{
 			_1 = 15601;
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null || gSPVPLobbyInfo.CurRoomInfo.RoomId != _1)
 		{
 			_1 = 15605;
 			return false;
 		}
 		_1 = gSPVPLobbyInfo.CurRoomInfo;
-		if (!_0024NBc(_1))
+		if (!_0024nec(_1))
 		{
 			_1 = -33;
 			return false;
 		}
-		if (_1.HostUserId != m_compBasicBase._0024PeD())
+		if (_1.HostUserId != m_compBasicBase._0024ojD())
 		{
 			_1 = 15615;
 			return false;
 		}
-		if (!_1._0024ikb())
+		if (!_1._0024Lkb())
 		{
 			_1 = 15616;
 			return false;
@@ -1875,11 +1875,11 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024SxD(int _1, List<int> _1, out PVPLobbyRoomBaseInfo _1, out int _1)
+	public bool _0024QCe(int _1, List<int> _1, out PVPLobbyRoomBaseInfo _1, out int _1)
 	{
 		_1 = 0;
 		_1 = null;
-		if (!_0024NxD())
+		if (!_0024LCe())
 		{
 			_1 = 15601;
 			return false;
@@ -1898,19 +1898,19 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			_1 = -33;
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null || gSPVPLobbyInfo.CurRoomInfo.RoomId != _1)
 		{
 			_1 = 15605;
 			return false;
 		}
 		_1 = gSPVPLobbyInfo.CurRoomInfo;
-		if (_1.HostUserId != m_compBasicBase._0024PeD())
+		if (_1.HostUserId != m_compBasicBase._0024ojD())
 		{
 			_1 = 15615;
 			return false;
 		}
-		if (!_1._0024ikb())
+		if (!_1._0024Lkb())
 		{
 			_1 = 15616;
 			return false;
@@ -1931,23 +1931,23 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024txD(int _1, out PVPLobbyRoomBaseInfo _1, out int _1)
+	public bool _0024rCe(int _1, out PVPLobbyRoomBaseInfo _1, out int _1)
 	{
 		_1 = 0;
 		_1 = null;
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null || gSPVPLobbyInfo.CurRoomInfo.RoomId != _1)
 		{
 			_1 = 15605;
 			return false;
 		}
 		_1 = gSPVPLobbyInfo.CurRoomInfo;
-		if (!_1.PlayerInfos.ContainsKey(m_compBasicBase._0024PeD()))
+		if (!_1.PlayerInfos.ContainsKey(m_compBasicBase._0024ojD()))
 		{
 			_1 = 15619;
 			return false;
 		}
-		if (!_1._0024ikb())
+		if (!_1._0024Lkb())
 		{
 			_1 = 15616;
 			return false;
@@ -1955,33 +1955,33 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024TxD(int _1, string _1, out PVPLobbyRoomBaseInfo _1, out int _1)
+	public bool _0024RCe(int _1, string _1, out PVPLobbyRoomBaseInfo _1, out int _1)
 	{
 		_1 = 0;
 		_1 = null;
-		if (!_0024NxD())
+		if (!_0024LCe())
 		{
 			_1 = 15601;
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null || gSPVPLobbyInfo.CurRoomInfo.RoomId != _1)
 		{
 			_1 = 15605;
 			return false;
 		}
 		_1 = gSPVPLobbyInfo.CurRoomInfo;
-		if (_1.HostUserId != m_compBasicBase._0024PeD())
+		if (_1.HostUserId != m_compBasicBase._0024ojD())
 		{
 			_1 = 15615;
 			return false;
 		}
-		if (!_1._0024ikb())
+		if (!_1._0024Lkb())
 		{
 			_1 = 15616;
 			return false;
 		}
-		if (_1 == m_compBasicBase._0024PeD())
+		if (_1 == m_compBasicBase._0024ojD())
 		{
 			_1 = 15620;
 			return false;
@@ -1994,33 +1994,33 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024uxD(int _1, bool _1, out PVPLobbyRoomBaseInfo _1, out int _1)
+	public bool _0024sCe(int _1, bool _1, out PVPLobbyRoomBaseInfo _1, out int _1)
 	{
 		_1 = 0;
 		_1 = null;
-		if (!_0024NxD())
+		if (!_0024LCe())
 		{
 			_1 = 15601;
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null || gSPVPLobbyInfo.CurRoomInfo.RoomId != _1)
 		{
 			_1 = 15605;
 			return false;
 		}
 		_1 = gSPVPLobbyInfo.CurRoomInfo;
-		if (!_1.PlayerInfos.ContainsKey(m_compBasicBase._0024PeD()))
+		if (!_1.PlayerInfos.ContainsKey(m_compBasicBase._0024ojD()))
 		{
 			_1 = 15619;
 			return false;
 		}
-		if (!_1._0024ikb())
+		if (!_1._0024Lkb())
 		{
 			_1 = 15616;
 			return false;
 		}
-		if (_1.HostUserId == m_compBasicBase._0024PeD())
+		if (_1.HostUserId == m_compBasicBase._0024ojD())
 		{
 			if (!_1)
 			{
@@ -2032,19 +2032,19 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 				_1 = 15621;
 				return false;
 			}
-			if (!_0024Cee(out _1))
+			if (!_0024Oke(out _1))
 			{
 				return false;
 			}
 		}
-		if (_1._0024kkb(m_compBasicBase._0024PeD()) == _1)
+		if (_1._0024Nkb(m_compBasicBase._0024ojD()) == _1)
 		{
 			_1 = -33;
 			return false;
 		}
 		if (_1)
 		{
-			ConfigDataPVPLobbyBattleModeInfo configDataPVPLobbyBattleModeInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleModeInfo((int)_1._0024lkb());
+			ConfigDataPVPLobbyBattleModeInfo configDataPVPLobbyBattleModeInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleModeInfo((int)_1._0024Okb());
 			if (configDataPVPLobbyBattleModeInfo == null)
 			{
 				_1 = 3101;
@@ -2052,7 +2052,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			}
 			if (configDataPVPLobbyBattleModeInfo.BattleTeamId > 0)
 			{
-				List<int> list = gSPVPLobbyInfo._0024mkb(configDataPVPLobbyBattleModeInfo.BattleTeamId);
+				List<int> list = gSPVPLobbyInfo._0024Pkb(configDataPVPLobbyBattleModeInfo.BattleTeamId);
 				if (list.Count <= 0)
 				{
 					_1 = 15603;
@@ -2060,7 +2060,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 				}
 				foreach (int item in list)
 				{
-					if (_1._0024hkb(item))
+					if (_1._0024Kkb(item))
 					{
 						_1 = 15614;
 						return false;
@@ -2070,11 +2070,11 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			else
 			{
 				EquipSeparatorType eSType = ConfigDataPVPLobbySetupInfo.Default.ESType;
-				List<int> list2 = m_compEquipSeparatorBase._0024rMD(eSType);
+				List<int> list2 = m_compEquipSeparatorBase._0024hsD(eSType);
 				int num = 0;
 				foreach (int item2 in list2)
 				{
-					if (!gSPVPLobbyInfo.CurRoomInfo._0024hkb(item2))
+					if (!gSPVPLobbyInfo.CurRoomInfo._0024Kkb(item2))
 					{
 						num++;
 					}
@@ -2091,16 +2091,16 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	protected virtual bool _0024Cee(out int _1)
+	protected virtual bool _0024Oke(out int _1)
 	{
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024UxD(List<int> _1, List<int> _1, out int _1)
+	public bool _0024SCe(List<int> _1, List<int> _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024NxD())
+		if (!_0024LCe())
 		{
 			_1 = 15601;
 			return false;
@@ -2136,16 +2136,16 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public bool _0024WxD(out PVPLobbyRoomBaseInfo _1, out int _1)
+	public bool _0024UCe(out PVPLobbyRoomBaseInfo _1, out int _1)
 	{
 		_1 = 0;
 		_1 = null;
-		if (!_0024NxD())
+		if (!_0024LCe())
 		{
 			_1 = 15601;
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024fxe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = m_dcBase._0024NDE();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null)
 		{
 			_1 = 15605;
@@ -2155,38 +2155,38 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	public void _0024vxD(PVPLobbyBattleReportInfo _1)
+	public void _0024tCe(PVPLobbyBattleReportInfo _1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ArenaBattleReportMaxNums);
-		byte nextPVPLobbyBattleReportIndex = GamePlayerCompArenaBase._0024skB(m_dcBase.NextPVPLobbyBattleReportIndex, configDataConfigableConstInt);
-		if (m_dcBase._0024Hxe() == configDataConfigableConstInt)
+		byte nextPVPLobbyBattleReportIndex = GamePlayerCompArenaBase._0024rlB(m_dcBase.NextPVPLobbyBattleReportIndex, configDataConfigableConstInt);
+		if (m_dcBase._0024qDE() == configDataConfigableConstInt)
 		{
-			m_dcBase._0024ixe(m_dcBase.NextPVPLobbyBattleReportIndex, _1);
+			m_dcBase._0024QDE(m_dcBase.NextPVPLobbyBattleReportIndex, _1);
 		}
 		else
 		{
-			m_dcBase._0024Ixe(_1);
+			m_dcBase._0024rDE(_1);
 		}
 		m_dcBase.NextPVPLobbyBattleReportIndex = nextPVPLobbyBattleReportIndex;
 	}
 
-	public List<PVPLobbyBattleReportInfo> _0024wxD()
+	public List<PVPLobbyBattleReportInfo> _0024uCe()
 	{
-		return m_dcBase._0024hxe();
+		return m_dcBase._0024PDE();
 	}
 
-	public int _0024VxD()
+	public int _0024TCe()
 	{
 		return m_dcBase.NextPVPLobbyBattleReportIndex;
 	}
 
-	protected void _0024oBc(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
+	protected void _0024Nec(ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
+		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
 		if (configDataMissionInfo == null || configDataMissionInfo.MissionType != MissionType.MissionType_PeakArenaAchieveTask)
 		{
 			return;
@@ -2194,24 +2194,24 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		foreach (KeyValuePair<int, ConfigDataPeakArenaAchieveInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaAchieveInfo())
 		{
 			ConfigDataPeakArenaAchieveInfo value = item.Value;
-			if (value.RelatedMissionId != _1._0024GBe())
+			if (value.RelatedMissionId != _1._0024SHe())
 			{
 				continue;
 			}
 			if (value.StartTimeDT != DateTime.MinValue)
 			{
-				DateTime dateTime = m_compBasicBase._0024Jpd();
+				DateTime dateTime = m_compBasicBase._0024NTd();
 				if (dateTime < value.StartTimeDT || dateTime > value.EndTimeDT)
 				{
 					break;
 				}
 			}
-			m_dcBase._0024pXe(value.TagId);
+			m_dcBase._0024XeE(value.TagId);
 			break;
 		}
 	}
 
-	public void _0024NsD(PeakArenaBattleDataInfo _1)
+	public void _0024fXD(PeakArenaBattleDataInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -2220,17 +2220,17 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		PeakArenaInfo arenaInfo = _1.ArenaInfo;
 		if (arenaInfo == null)
 		{
-			_0024MPB("reportId:{1} ArenaInfo is null seasonId:{0}", _1.SeasonId, _1.ReportId);
+			_0024HQB("reportId:{1} ArenaInfo is null seasonId:{0}", _1.SeasonId, _1.ReportId);
 			return;
 		}
 		if (_1.SeasonId <= 0)
 		{
-			_0024MPB("reportId:{1} seasonId:{0}", _1.SeasonId, _1.ReportId);
+			_0024HQB("reportId:{1} seasonId:{0}", _1.SeasonId, _1.ReportId);
 			return;
 		}
 		int seasonId = _1.SeasonId;
 		ConfigDataPeakArenaCharStatisticSetupInfo value = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaCharStatisticSetupInfo().First().Value;
-		m_dcBase._0024mXe(seasonId, arenaInfo);
+		m_dcBase._0024UeE(seasonId, arenaInfo);
 		bool flag = false;
 		if (_1.OldGrade >= value.EliteStartDan)
 		{
@@ -2240,27 +2240,27 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		{
 			int num = charData.get_Item(PeakArenaBattleCharStatisticType.CharId);
 			PeakArenaCharCategoryType peakArenaCharCategoryType = (PeakArenaCharCategoryType)charData.get_Item(PeakArenaBattleCharStatisticType.Category);
-			m_dcBase._0024JXe(seasonId, num, peakArenaCharCategoryType, _1.IsWin, charData, flag);
+			m_dcBase._0024seE(seasonId, num, peakArenaCharCategoryType, _1.IsWin, charData, flag);
 		}
-		m_dcBase._0024kXe(seasonId, _1.OldGrade, _1.MapId, _1.IsWin);
+		m_dcBase._0024SeE(seasonId, _1.OldGrade, _1.MapId, _1.IsWin);
 		foreach (Dictionary<PeakArenaBattleCharStatisticType, int> charData2 in _1.CharDatas)
 		{
 			int num2 = charData2.get_Item(PeakArenaBattleCharStatisticType.CharId);
 			PeakArenaCharCategoryType peakArenaCharCategoryType2 = (PeakArenaCharCategoryType)charData2.get_Item(PeakArenaBattleCharStatisticType.Category);
 			foreach (int eliteTaskId in value.GetEliteTaskIds(peakArenaCharCategoryType2))
 			{
-				_0024OBc(num2, peakArenaCharCategoryType2, eliteTaskId);
+				_0024oec(num2, peakArenaCharCategoryType2, eliteTaskId);
 			}
 		}
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.PeakArenaDataShow, 1);
-		objectGameEvent._0024ZGb(0, _1);
-		m_compEventPipeBase._0024AnD(objectGameEvent);
-		_0024lPB("pvp battle data process, reportId={0} isPlayOff:{1}", _1.ReportId, _1.IsPlayOff);
+		objectGameEvent._0024chb(0, _1);
+		m_compEventPipeBase._0024QsD(objectGameEvent);
+		_0024gQB("pvp battle data process, reportId={0} isPlayOff:{1}", _1.ReportId, _1.IsPlayOff);
 	}
 
-	private void _0024OBc(int _1, PeakArenaCharCategoryType _1, int _1)
+	private void _0024oec(int _1, PeakArenaCharCategoryType _1, int _1)
 	{
-		PeakArenaCharacterTotalInfo peakArenaCharacterTotalInfo = m_dcBase._0024NXe(_1);
+		PeakArenaCharacterTotalInfo peakArenaCharacterTotalInfo = m_dcBase._0024weE(_1);
 		if (peakArenaCharacterTotalInfo == null)
 		{
 			return;
@@ -2278,7 +2278,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		{
 			return;
 		}
-		int num = peakArenaCharacterTotalInfo._0024xJb(configDataPeakArenaCharEliteTaskInfo.TaskType);
+		int num = peakArenaCharacterTotalInfo._0024Akb(configDataPeakArenaCharEliteTaskInfo.TaskType);
 		for (int i = 1; i <= configDataPeakArenaCharEliteTaskInfo.TargetNum.Count; i++)
 		{
 			if (i > value)
@@ -2287,13 +2287,13 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 				{
 					break;
 				}
-				m_dcBase._0024KXe(_1, _1, i, configDataPeakArenaCharEliteTaskInfo.GiveElitePoints.get_Item(i - 1));
-				_0024lPB("CharEliteTaskReward charId:{0} cType:{1} taskId:{2} rewardIndex:{3} addpoint:{4}", _1, _1, _1, i, configDataPeakArenaCharEliteTaskInfo.GiveElitePoints.get_Item(i - 1));
+				m_dcBase._0024teE(_1, _1, i, configDataPeakArenaCharEliteTaskInfo.GiveElitePoints.get_Item(i - 1));
+				_0024gQB("CharEliteTaskReward charId:{0} cType:{1} taskId:{2} rewardIndex:{3} addpoint:{4}", _1, _1, _1, i, configDataPeakArenaCharEliteTaskInfo.GiveElitePoints.get_Item(i - 1));
 			}
 		}
 	}
 
-	public bool _0024osD(int _1, int _1, out int _1)
+	public bool _0024FXD(int _1, int _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataPeakArenaCharStatisticSetupInfo value = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaCharStatisticSetupInfo().First().Value;
@@ -2308,7 +2308,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 			_1 = -33;
 			return false;
 		}
-		PeakArenaCharacterTotalInfo peakArenaCharacterTotalInfo = m_dcBase._0024NXe(_1);
+		PeakArenaCharacterTotalInfo peakArenaCharacterTotalInfo = m_dcBase._0024weE(_1);
 		if (peakArenaCharacterTotalInfo == null)
 		{
 			_1 = 8978;
@@ -2336,13 +2336,13 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	protected void _0024pBc(int _1, int _1)
+	protected void _0024Oec(int _1, int _1)
 	{
-		m_dcBase._0024OXe(_1, _1);
-		m_compCharacterBase._0024zHD(_1, _1);
+		m_dcBase._0024xeE(_1, _1);
+		m_compCharacterBase._0024pnD(_1, _1);
 	}
 
-	public bool _0024OsD(List<int> _1, out int _1)
+	public bool _0024gXD(List<int> _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataPeakArenaCharStatisticSetupInfo value = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaCharStatisticSetupInfo().First().Value;
@@ -2358,7 +2358,7 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		}
 		HashSet<int> hashSet = new HashSet<int>();
 		int num = 0;
-		PeakArenaAchieveInfo peakArenaAchieveInfo = m_dcBase._0024oXe();
+		PeakArenaAchieveInfo peakArenaAchieveInfo = m_dcBase._0024WeE();
 		foreach (int item in _1)
 		{
 			if (item != 0)
@@ -2380,40 +2380,40 @@ public abstract class GamePlayerCompPeakArenaBase(IGamePlayerCompOwner _1) : Gam
 		return true;
 	}
 
-	protected void _0024PBc(List<int> _1)
+	protected void _0024pec(List<int> _1)
 	{
-		m_dcBase._0024PXe(_1);
+		m_dcBase._0024yeE(_1);
 	}
 
-	public IEnumerable<PeakArenaPlayerSeasonInfo> _0024psD()
+	public IEnumerable<PeakArenaPlayerSeasonInfo> _0024GXD()
 	{
-		return m_dcBase._0024MXe();
+		return m_dcBase._0024veE();
 	}
 
-	public PeakArenaPlayerSeasonInfo _0024PsD(int _1)
+	public PeakArenaPlayerSeasonInfo _0024hXD(int _1)
 	{
-		return m_dcBase._0024LXe(_1);
+		return m_dcBase._0024ueE(_1);
 	}
 
-	public IEnumerable<PeakArenaCharacterTotalInfo> _0024qsD()
+	public IEnumerable<PeakArenaCharacterTotalInfo> _0024HXD()
 	{
-		return m_dcBase._0024nXe();
+		return m_dcBase._0024VeE();
 	}
 
-	public PeakArenaCharacterTotalInfo _0024QsD(int _1)
+	public PeakArenaCharacterTotalInfo _0024iXD(int _1)
 	{
-		return m_dcBase._0024NXe(_1);
+		return m_dcBase._0024weE(_1);
 	}
 
-	public PeakArenaAchieveInfo _0024rsD()
+	public PeakArenaAchieveInfo _0024IXD()
 	{
-		return m_dcBase._0024oXe();
+		return m_dcBase._0024WeE();
 	}
 
-	public int _0024dee(int _1, bool _1)
+	public int _0024pke(int _1, bool _1)
 	{
 		int num = 0;
-		PeakArenaAchieveInfo peakArenaAchieveInfo = m_dcBase._0024oXe();
+		PeakArenaAchieveInfo peakArenaAchieveInfo = m_dcBase._0024WeE();
 		if (peakArenaAchieveInfo == null)
 		{
 			return num;

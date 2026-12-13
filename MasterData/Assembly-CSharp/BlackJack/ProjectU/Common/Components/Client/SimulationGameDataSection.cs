@@ -10,10 +10,10 @@ public sealed class SimulationGameDataSection : SimulationGameDataSectionBase, I
 	{
 		ClearInitedData();
 		SimulationGameDataSectionNtf simulationGameDataSectionNtf = _1 as SimulationGameDataSectionNtf;
-		_0024jcb((ushort)simulationGameDataSectionNtf.Version, (ushort)simulationGameDataSectionNtf.Version);
+		_0024Kcb((ushort)simulationGameDataSectionNtf.Version, (ushort)simulationGameDataSectionNtf.Version);
 		foreach (ProSimulationGameInfo info in simulationGameDataSectionNtf.Infos)
 		{
-			SimulationGameInfo simulationGameInfo = PBTransformer._0024ReB(info);
+			SimulationGameInfo simulationGameInfo = PBTransformer._0024fEB(info);
 			if (simulationGameInfo != null)
 			{
 				m_gameInfos.set_Item(simulationGameInfo.EntryId, simulationGameInfo);

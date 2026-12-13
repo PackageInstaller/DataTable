@@ -66,11 +66,11 @@ public class JianghuSweepRewardItemUIController : UIControllerBase
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		if (m_nameText != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 		}
 		if (m_ownCountText != null)
 		{
-			m_ownCountText.SetTextSafely(GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType));
+			m_ownCountText.SetTextSafely(GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType));
 		}
 		RefreshItem();
 	}
@@ -80,7 +80,7 @@ public class JianghuSweepRewardItemUIController : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ItemId);
 		if (m_ownCountText != null && configDataItemInfo != null)
 		{
-			m_ownCountText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OwnTextTip), GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType)));
+			m_ownCountText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OwnTextTip), GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType)));
 		}
 	}
 

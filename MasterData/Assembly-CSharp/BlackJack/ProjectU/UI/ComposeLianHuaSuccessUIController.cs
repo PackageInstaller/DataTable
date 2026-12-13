@@ -56,12 +56,12 @@ public class ComposeLianHuaSuccessUIController : UIControllerBase
 
 	public void ShowWeaponSuccess(StaticActor _1, Action _1 = null)
 	{
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024WDC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
 		m_weaponSueecssEndAction = _1;
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Show");
 		m_rewardItemCtrl.SetActiveSafely(_1: false);
 		m_weaponImage.SetActiveSafely(_1: true);
-		m_composeSuccessItemText.text = ConfigDataUtils._0024kGb(configDataWeaponGradeInfo.NameStrKey);
+		m_composeSuccessItemText.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
 		if (!string.IsNullOrEmpty(configDataWeaponGradeInfo.Image))
 		{
 			m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);

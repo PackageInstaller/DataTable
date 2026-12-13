@@ -16,18 +16,18 @@ public static class CommonLogicUtil
 
 	public static int GetCurCampId()
 	{
-		int result = GameStaticVar.gamePlayer._0024xgD(CampType.CampType_Normal);
+		int result = GameStaticVar.gamePlayer._0024VlD(CampType.CampType_Normal);
 		int  = 0;
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DiyMap, _1: false) && GameStaticVar.gamePlayer._0024aGD() != 0)
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DiyMap, _1: false) && GameStaticVar.gamePlayer._0024YlD() != 0)
 		{
-			result = GameStaticVar.gamePlayer._0024aGD();
+			result = GameStaticVar.gamePlayer._0024YlD();
 		}
-		if (GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_OperationalActivity, out ))
+		if (GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_OperationalActivity, out ))
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_SpringFestival);
-			if (FestivalUtility.IsOpen() && activityInfo._0024ECe().OperationalActivityParms.Count > 0)
+			if (FestivalUtility.IsOpen() && activityInfo._0024QIe().OperationalActivityParms.Count > 0)
 			{
-				result = activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1;
+				result = activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
 			}
 		}
 		return result;
@@ -218,7 +218,7 @@ public static class CommonLogicUtil
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		foreach (ILBGamePlayerProcessingMissionBase item in _1)
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				list.Add(item);
 			}
@@ -231,7 +231,7 @@ public static class CommonLogicUtil
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		foreach (ILBGamePlayerProcessingMissionBase item in _1)
 		{
-			if (!item._0024hBe())
+			if (!item._0024tHe())
 			{
 				list.Add(item);
 			}
@@ -246,7 +246,7 @@ public static class CommonLogicUtil
 		List<int> pastActivityUnlockItemIdList = OperateActivityUIUtil.GetPastActivityUnlockItemIdList();
 		foreach (BagItem item in _2)
 		{
-			if (pastActivityUnlockItemIdList.Contains(item.m_itemId) && GameStaticVar.gamePlayer._0024iCD(item.m_type, item.m_itemId) <= GameStaticVar.gamePlayer._0024MOd(item.m_itemId, item.m_type))
+			if (pastActivityUnlockItemIdList.Contains(item.m_itemId) && GameStaticVar.gamePlayer._0024GHD(item.m_type, item.m_itemId) <= GameStaticVar.gamePlayer._0024Qtd(item.m_itemId, item.m_type))
 			{
 				list.Add(item.m_itemId);
 			}

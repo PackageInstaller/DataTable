@@ -59,18 +59,18 @@ public class ChatNetHandlerWrapPVPLobby : ChatNetHandlerWrapBase
 		case ChatChannelType.World:
 		case ChatChannelType.System:
 		case ChatChannelType.Recruit:
-			return GameStaticVar.gamePlayer._0024Cqd(_1);
+			return GameStaticVar.gamePlayer._0024GUd(_1);
 		case ChatChannelType.Wisper:
 		{
-			UserSummary userSummary = GameStaticVar.gamePlayer._0024eqd();
+			UserSummary userSummary = GameStaticVar.gamePlayer._0024iUd();
 			if (userSummary != null)
 			{
-				return GameStaticVar.gamePlayer._0024Cqd(ChatChannelType.Wisper, userSummary.UserId);
+				return GameStaticVar.gamePlayer._0024GUd(ChatChannelType.Wisper, userSummary.UserId);
 			}
 			break;
 		}
 		case ChatChannelType.Team:
-			return GameStaticVar.gamePlayer._0024rud(PVPLobbyRoomUtil.GetRoomId());
+			return GameStaticVar.gamePlayer._0024bzd(PVPLobbyRoomUtil.GetRoomId());
 		}
 		return m_emptyList;
 	}
@@ -82,7 +82,7 @@ public class ChatNetHandlerWrapPVPLobby : ChatNetHandlerWrapBase
 			_1 = 0;
 			return true;
 		}
-		return GameStaticVar.gamePlayer._0024HID(_1, out _1);
+		return GameStaticVar.gamePlayer._0024XND(_1, out _1);
 	}
 
 	public override bool CanChangeChannel(ChatChannelType _1, bool _1)
@@ -90,7 +90,7 @@ public class ChatNetHandlerWrapPVPLobby : ChatNetHandlerWrapBase
 		bool flag = true;
 		if (_1 == ChatChannelType.Guild)
 		{
-			flag = GameStaticVar.gamePlayer._0024YSD();
+			flag = GameStaticVar.gamePlayer._0024qyD();
 			if (!flag & _1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChatOfNoGuide);

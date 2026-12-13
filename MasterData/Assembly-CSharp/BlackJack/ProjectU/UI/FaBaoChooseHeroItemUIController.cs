@@ -61,9 +61,9 @@ public class FaBaoChooseHeroItemUIController : UIControllerBase
 		if (_1 != null)
 		{
 			m_selectImg.SetActiveSafely(_1.isSelect);
-			m_heroBgImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(_1.sActor._0024IbC()));
-			m_heroImg.sprite = ((_1.m_heroCfg != null) ? AssetUtility.GetSprite(_1.m_heroCfg.GetCharacterCircleHeadIconPath(_1.sActor._0024ReC())) : null);
-			m_levelTxt.text = _1.sActor._0024fbC().ToString();
+			m_heroBgImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(_1.sActor._0024EFC()));
+			m_heroImg.sprite = ((_1.m_heroCfg != null) ? AssetUtility.GetSprite(_1.m_heroCfg.GetCharacterCircleHeadIconPath(_1.sActor._0024NIC())) : null);
+			m_levelTxt.text = _1.sActor._0024bFC().ToString();
 			ActorSignCareerCtrl.SetInfo(_1.sActor, m_propertyDummy);
 		}
 	}

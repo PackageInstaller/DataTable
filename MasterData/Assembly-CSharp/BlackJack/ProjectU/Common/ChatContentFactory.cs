@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ChatContentFactory
 {
-	public static ChatInfo _0024dGb(ChatContentType _1, ChatSrcType _1, UserSummary _1, DateTime _1)
+	public static ChatInfo _0024FGb(ChatContentType _1, ChatSrcType _1, UserSummary _1, DateTime _1)
 	{
 		ChatInfo chatInfo = null;
 		switch (_1)
@@ -35,7 +35,7 @@ public static class ChatContentFactory
 			chatInfo.m_sendTime = _1;
 			if (_1 != null)
 			{
-				chatInfo.m_playerInfo = _1._0024pib();
+				chatInfo.m_playerInfo = _1._0024Rib();
 			}
 		}
 		return chatInfo;

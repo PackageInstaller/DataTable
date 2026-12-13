@@ -9,17 +9,17 @@ public class CommonActorCompShieldFake : CommonActorCompBase, ICommonActorCompSh
 	{
 	}
 
-	public bool _0024AkC()
+	public bool _0024xoC()
 	{
 		return false;
 	}
 
-	public int _0024bkC()
+	public int _0024XoC()
 	{
 		return 0;
 	}
 
-	public ConfigDataBattleActorShieldInfo _0024BkC()
+	public ConfigDataBattleActorShieldInfo _0024yoC()
 	{
 		return null;
 	}

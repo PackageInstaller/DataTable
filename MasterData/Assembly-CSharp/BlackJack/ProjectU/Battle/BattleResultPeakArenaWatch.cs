@@ -57,13 +57,13 @@ public class BattleResultPeakArenaWatch : BattleResultBase
 		if (canStartHandleResult)
 		{
 			CollectPlayerInfo();
-			GameStaticVar.gamePlayer._0024Npd();
-			GameStaticVar.gamePlayer._0024Nfd();
-			GameStaticVar.gamePlayer._0024jUD(0uL);
+			GameStaticVar.gamePlayer._0024RTd();
+			GameStaticVar.gamePlayer._0024PJd();
+			GameStaticVar.gamePlayer._0024Aae(0uL);
 			CommonUtility.SetReconnectBattleId(0);
 			if (m_record.m_isGiveUp)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_3), GetLoserUserName(m_record)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), GetLoserUserName(m_record)));
 				HandleResult();
 			}
 			else
@@ -96,7 +96,7 @@ public class BattleResultPeakArenaWatch : BattleResultBase
 		{
 			return;
 		}
-		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024mwA();
+		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024NwA();
 		if (battleRecord == null)
 		{
 			return;
@@ -119,10 +119,10 @@ public class BattleResultPeakArenaWatch : BattleResultBase
 	{
 		if (_1.m_winTeam.HasValue)
 		{
-			BattleCamp battleCamp = BattleCampHelper._0024zDb(_1.m_winTeam.Value);
+			BattleCamp battleCamp = BattleCampHelper._0024Aeb(_1.m_winTeam.Value);
 			if (battleCamp != BattleCamp.Neutral)
 			{
-				ControllerId controllerId = BattleTeamControllerHelper._0024aeb(battleCamp, 0);
+				ControllerId controllerId = BattleTeamControllerHelper._0024Beb(battleCamp, 0);
 				PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = _1.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_controllerId != controllerId);
 				if (playerTeamBattleFormationInfo != null && playerTeamBattleFormationInfo.m_playerInfo != null)
 				{
@@ -140,6 +140,6 @@ public class BattleResultPeakArenaWatch : BattleResultBase
 			return ArenaKnockoutsGroupType.GroupNone;
 		}
 		string userId = _1.m_playerFormationList.get_Item(0).m_playerInfo.UserId;
-		return GameStaticVar.gamePlayer._0024Eud(userId, _1: true);
+		return GameStaticVar.gamePlayer._0024OYd(userId, _1: true);
 	}
 }

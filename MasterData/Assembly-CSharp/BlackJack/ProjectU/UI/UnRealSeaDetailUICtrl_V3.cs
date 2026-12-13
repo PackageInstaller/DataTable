@@ -61,7 +61,7 @@ public sealed class UnRealSeaDetailUICtrl_V3 : UIControllerBase
 		if (activityInfo != null)
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			if (!activityInfo._0024JCe(currServerTime) || activityInfo._0024iCe(currServerTime))
+			if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
 			{
 				flag = true;
 			}
@@ -144,7 +144,7 @@ public sealed class UnRealSeaDetailUICtrl_V3 : UIControllerBase
 						m_goNoneStory.SetActiveSafely(_1: true);
 					}
 				}
-				flag2 = projectUPlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID);
+				flag2 = projectUPlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
 			}
 		}
 		m_Cfg = _1;
@@ -173,11 +173,11 @@ public sealed class UnRealSeaDetailUICtrl_V3 : UIControllerBase
 
 	public static bool HasNewBattle(int _1)
 	{
-		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
+		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
 	}
 
 	public static void ClearNew(int _1)
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
 	}
 }

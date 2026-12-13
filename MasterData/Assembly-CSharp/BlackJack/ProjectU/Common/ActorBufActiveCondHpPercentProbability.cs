@@ -15,9 +15,9 @@ public class ActorBufActiveCondHpPercentProbability : ActorBufActiveCondBase
 		_0024nG = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (((IBattleActorCompOwner)_1._0024al())._0024tNC()._0024NAd(10000) < _0024Yj(_1._0024al()))
+		if (((IBattleActorCompOwner)_1._0024al())._0024qsC()._0024Pfd(10000) < _0024Yj(_1._0024al()))
 		{
 			return true;
 		}

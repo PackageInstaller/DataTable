@@ -9,7 +9,7 @@ public class HalloweenDataSection : HalloweenDataSectionBase, IClientDataSection
 	{
 		ClearInitedData();
 		HalloweenDataSectionNtf halloweenDataSectionNtf = _1 as HalloweenDataSectionNtf;
-		_0024jcb((ushort)halloweenDataSectionNtf.Version, (ushort)halloweenDataSectionNtf.Version);
+		_0024Kcb((ushort)halloweenDataSectionNtf.Version, (ushort)halloweenDataSectionNtf.Version);
 		halloweenDataSectionNtf.CompletedLevelIds.ForEach((int item) =>
 		{
 			CompletedLevelIds.Add(item);

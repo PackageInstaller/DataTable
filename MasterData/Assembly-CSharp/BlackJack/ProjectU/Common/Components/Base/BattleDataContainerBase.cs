@@ -7,23 +7,23 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 {
 	protected BattleInfoDataSectionBase m_battleInfoDs;
 
-	public virtual void _0024tne(BattleInfoDataSectionBase _1)
+	public virtual void _0024nTe(BattleInfoDataSectionBase _1)
 	{
 		m_battleInfoDs = _1;
 	}
 
-	public BattleProcessInfo _0024Tmd()
+	public BattleProcessInfo _0024XQd()
 	{
 		return m_battleInfoDs.m_battleInfo.m_battleProcessInfo;
 	}
 
-	public void _0024umd(BattleType _1, params int[] _1)
+	public void _0024yQd(BattleType _1, params int[] _1)
 	{
 		m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_battleType = _1;
 		int num = m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_params.Length;
 		if (_1.Length > num)
 		{
-			DebugUtility._0024Pdb("GamePlayerCompBattleBase.GetProcessBattleParam length:{0}", _1.Length);
+			DebugUtility._0024rdb("GamePlayerCompBattleBase.GetProcessBattleParam length:{0}", _1.Length);
 		}
 		else
 		{
@@ -36,32 +36,32 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 				m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_params[j] = 0;
 			}
 		}
-		m_battleInfoDs._0024scd();
+		m_battleInfoDs._0024uGd();
 	}
 
-	public int _0024Umd()
+	public int _0024YQd()
 	{
 		return m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_randomSeed;
 	}
 
-	public void _0024vmd(int _1)
+	public void _0024zQd(int _1)
 	{
 		m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_randomSeed = _1;
-		m_battleInfoDs._0024scd();
+		m_battleInfoDs._0024uGd();
 	}
 
-	public ControllerId _0024Vmd()
+	public ControllerId _0024ZQd()
 	{
 		return m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_controllerId;
 	}
 
-	public void _0024wmd(ControllerId _1)
+	public void _0024ard(ControllerId _1)
 	{
 		m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_controllerId = _1;
-		m_battleInfoDs._0024scd();
+		m_battleInfoDs._0024uGd();
 	}
 
-	public void _0024Wmd(string _1, string _1, bool _1, CharInstanceInfo _1, long _1)
+	public void _0024Ard(string _1, string _1, bool _1, CharInstanceInfo _1, long _1)
 	{
 		m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_friendAidBattleInfo = new FriendAidBattleInfo
 		{
@@ -72,34 +72,34 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 			m_headIcon = _1,
 			m_isConfirm = false
 		};
-		m_battleInfoDs._0024scd();
+		m_battleInfoDs._0024uGd();
 	}
 
-	public void _0024Xmd()
+	public void _0024Brd()
 	{
 		FriendAidBattleInfo friendAidBattleInfo = m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_friendAidBattleInfo;
 		if (friendAidBattleInfo != null && !friendAidBattleInfo.m_isConfirm)
 		{
 			friendAidBattleInfo.m_isConfirm = true;
-			m_battleInfoDs._0024scd();
+			m_battleInfoDs._0024uGd();
 		}
 	}
 
-	public FriendAidBattleInfo _0024xmd()
+	public FriendAidBattleInfo _0024brd()
 	{
 		return m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_friendAidBattleInfo;
 	}
 
-	public void _0024ymd()
+	public void _0024crd()
 	{
 		if (m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_friendAidBattleInfo != null)
 		{
 			m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_friendAidBattleInfo = null;
-			m_battleInfoDs._0024scd();
+			m_battleInfoDs._0024uGd();
 		}
 	}
 
-	public void _0024Ymd(string _1, int _1, CharInstanceInfo _1)
+	public void _0024Crd(string _1, int _1, CharInstanceInfo _1)
 	{
 		if (m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo == null)
 		{
@@ -107,7 +107,7 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 		}
 		foreach (BotGameAidBattleInfo item in m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo)
 		{
-			if (item.UserId == _1 && item._0024Zfb() == _1)
+			if (item.UserId == _1 && item._0024bFb() == _1)
 			{
 				m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo.Remove(item);
 				break;
@@ -119,12 +119,12 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 			botGameAidBattleInfo.UserId = _1;
 			botGameAidBattleInfo.CharInfo = _1;
 			m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo.Add(botGameAidBattleInfo);
-			_0024ymd();
+			_0024crd();
 		}
-		m_battleInfoDs._0024scd();
+		m_battleInfoDs._0024uGd();
 	}
 
-	public List<BotGameAidBattleInfo> _0024zmd()
+	public List<BotGameAidBattleInfo> _0024drd()
 	{
 		if (m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo == null)
 		{
@@ -133,7 +133,7 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 		return m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo;
 	}
 
-	public void _0024Zmd(string _1, int _1, bool _1)
+	public void _0024Drd(string _1, int _1, bool _1)
 	{
 		if (m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo == null)
 		{
@@ -141,25 +141,25 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 		}
 		foreach (BotGameAidBattleInfo item in m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo)
 		{
-			if (item.UserId == _1 && item._0024Zfb() == _1)
+			if (item.UserId == _1 && item._0024bFb() == _1)
 			{
 				item.IsConfirm = _1;
-				m_battleInfoDs._0024scd();
+				m_battleInfoDs._0024uGd();
 				break;
 			}
 		}
 	}
 
-	public void _0024aMd()
+	public void _0024erd()
 	{
 		if (m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo != null)
 		{
 			m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_botGameAidBattleInfo.Clear();
-			m_battleInfoDs._0024scd();
+			m_battleInfoDs._0024uGd();
 		}
 	}
 
-	public void _0024AMd()
+	public void _0024Erd()
 	{
 		m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_battleType = BattleType.BattleType_None;
 		for (int i = 0; i < m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_params.Length; i++)
@@ -167,68 +167,68 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 			m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_params[i] = 0;
 		}
 		m_battleInfoDs.m_battleInfo.m_battleProcessInfo.m_friendAidBattleInfo = null;
-		_0024vmd(0);
-		_0024GMd(0uL);
-		m_battleInfoDs._0024scd();
+		_0024zQd(0);
+		_0024Krd(0uL);
+		m_battleInfoDs._0024uGd();
 	}
 
-	public List<int> _0024bMd()
+	public List<int> _0024frd()
 	{
 		return m_battleInfoDs.m_battleInfo.m_completedAchievementIds;
 	}
 
-	public void _0024BMd(int _1)
+	public void _0024Frd(int _1)
 	{
 		if (!m_battleInfoDs.m_battleInfo.m_completedAchievementIds.Contains(_1))
 		{
 			m_battleInfoDs.m_battleInfo.m_completedAchievementIds.Add(_1);
-			m_battleInfoDs._0024scd();
+			m_battleInfoDs._0024uGd();
 		}
 	}
 
-	public bool _0024cMd(int _1)
+	public bool _0024grd(int _1)
 	{
 		return m_battleInfoDs.m_battleInfo.m_completedAchievementIds.Contains(_1);
 	}
 
-	public void _0024CMd(int _1)
+	public void _0024Grd(int _1)
 	{
 		if (m_battleInfoDs.m_battleInfo.m_completedAchievementIds.Contains(_1))
 		{
 			m_battleInfoDs.m_battleInfo.m_completedAchievementIds.Remove(_1);
-			m_battleInfoDs._0024scd();
+			m_battleInfoDs._0024uGd();
 		}
 	}
 
-	public List<int> _0024dMd()
+	public List<int> _0024hrd()
 	{
 		return m_battleInfoDs.m_battleInfo.m_gainedTreasureBoxIds;
 	}
 
-	public void _0024DMd(int _1)
+	public void _0024Hrd(int _1)
 	{
 		if (!m_battleInfoDs.m_battleInfo.m_gainedTreasureBoxIds.Contains(_1))
 		{
 			m_battleInfoDs.m_battleInfo.m_gainedTreasureBoxIds.Add(_1);
-			m_battleInfoDs._0024scd();
+			m_battleInfoDs._0024uGd();
 		}
 	}
 
-	public bool _0024eMd(int _1)
+	public bool _0024ird(int _1)
 	{
 		return m_battleInfoDs.m_battleInfo.m_gainedTreasureBoxIds.Contains(_1);
 	}
 
-	public void _0024EMd(int _1)
+	public void _0024Ird(int _1)
 	{
 		if (m_battleInfoDs.m_battleInfo.m_gainedTreasureBoxIds.Contains(_1))
 		{
 			m_battleInfoDs.m_battleInfo.m_gainedTreasureBoxIds.Remove(_1);
-			m_battleInfoDs._0024scd();
+			m_battleInfoDs._0024uGd();
 		}
 	}
 
-	public BattleFormationArchiveInfo _0024fMd(BattleFormationArchiveType _1)
+	public BattleFormationArchiveInfo _0024jrd(BattleFormationArchiveType _1)
 	{
 		if (m_battleInfoDs.m_battleInfo.m_archType2Info.ContainsKey(_1))
 		{
@@ -237,7 +237,7 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 		return BattleFormationArchiveInfo.Empty;
 	}
 
-	public void _0024FMd(BattleFormationArchiveType _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void _0024Jrd(BattleFormationArchiveType _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1, IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
 	{
 		BattleFormationArchiveInfo battleFormationArchiveInfo = new BattleFormationArchiveInfo
 		{
@@ -267,21 +267,21 @@ public class BattleDataContainerBase : IBattleDataContainerBase
 		{
 			m_battleInfoDs.m_battleInfo.m_archType2Info.Add(_1, battleFormationArchiveInfo);
 		}
-		m_battleInfoDs._0024scd();
+		m_battleInfoDs._0024uGd();
 	}
 
-	public ulong _0024gMd()
+	public ulong _0024krd()
 	{
 		return m_battleInfoDs.m_battleInfo.GameSessionId;
 	}
 
-	public void _0024GMd(ulong _1)
+	public void _0024Krd(ulong _1)
 	{
 		m_battleInfoDs.m_battleInfo.GameSessionId = _1;
-		m_battleInfoDs._0024scd();
+		m_battleInfoDs._0024uGd();
 	}
 
-	private static BattleFormationArchiveType _0024iOc(BattleType _1)
+	private static BattleFormationArchiveType _0024aSc(BattleType _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataBattleTypeRelationshipWithBattleFormationArchiveType> item in ConfigDataLoader.Instance.GetAllConfigDataBattleTypeRelationshipWithBattleFormationArchiveType())
 		{

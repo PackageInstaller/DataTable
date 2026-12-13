@@ -30,18 +30,18 @@ public abstract class GuildCompEventPipeBase : GuildCompBase, IGuildCompEventPip
 		return true;
 	}
 
-	public void _0024uWc(IGameEventPipeListener _1)
+	public void _0024qbC(IGameEventPipeListener _1)
 	{
-		m_pipe._0024Gdd(_1);
+		m_pipe._0024IHd(_1);
 	}
 
-	public void _0024UWc(IGameEventPipeListener _1)
+	public void _0024QbC(IGameEventPipeListener _1)
 	{
-		m_pipe._0024hdd(_1);
+		m_pipe._0024jHd(_1);
 	}
 
-	public void _0024vWc(GameEvent _1)
+	public void _0024rbC(GameEvent _1)
 	{
-		m_pipe._0024Hdd(_1);
+		m_pipe._0024JHd(_1);
 	}
 }

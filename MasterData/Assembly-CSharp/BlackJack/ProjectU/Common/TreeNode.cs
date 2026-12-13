@@ -9,28 +9,28 @@ namespace BlackJack.ProjectU.Common;
 public class TreeNode<T> : IEnumerable<TreeNode<T>>, IEnumerable
 {
 	[CompilerGenerated]
-	private T _0024oWA;
+	private T _0024fYA;
 
 	[CompilerGenerated]
-	private TreeNode<T> _0024OWA;
+	private TreeNode<T> _0024FYA;
 
 	[CompilerGenerated]
-	private ICollection<TreeNode<T>> _0024pWA;
+	private ICollection<TreeNode<T>> _0024gYA;
 
 	[CompilerGenerated]
-	private ICollection<TreeNode<T>> _0024PWA;
+	private ICollection<TreeNode<T>> _0024GYA;
 
 	public T Data
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oWA;
+			return _0024fYA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oWA = value;
+			_0024fYA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class TreeNode<T> : IEnumerable<TreeNode<T>>, IEnumerable
 		[CompilerGenerated]
 		get
 		{
-			return _0024OWA;
+			return _0024FYA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OWA = value;
+			_0024FYA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class TreeNode<T> : IEnumerable<TreeNode<T>>, IEnumerable
 		[CompilerGenerated]
 		get
 		{
-			return _0024pWA;
+			return _0024gYA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pWA = value;
+			_0024gYA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class TreeNode<T> : IEnumerable<TreeNode<T>>, IEnumerable
 		[CompilerGenerated]
 		get
 		{
-			return _0024PWA;
+			return _0024GYA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PWA = value;
+			_0024GYA = value;
 		}
 	}
 
@@ -104,22 +104,22 @@ public class TreeNode<T> : IEnumerable<TreeNode<T>>, IEnumerable
 		ElementsIndex.Add(this);
 	}
 
-	public TreeNode<T> _0024SPb(T _1)
+	public TreeNode<T> _0024wPb(T _1)
 	{
 		TreeNode<T> treeNode = new TreeNode<T>(_1)
 		{
 			Parent = this
 		};
 		Children.Add(treeNode);
-		_0024TPb(treeNode);
+		_0024xPb(treeNode);
 		return treeNode;
 	}
 
-	public TreeNode<T> _0024tPb(TreeNode<T> _1)
+	public TreeNode<T> _0024WPb(TreeNode<T> _1)
 	{
 		_1.Parent = this;
 		Children.Add(_1);
-		_0024TPb(_1);
+		_0024xPb(_1);
 		return _1;
 	}
 
@@ -132,29 +132,29 @@ public class TreeNode<T> : IEnumerable<TreeNode<T>>, IEnumerable
 		return Data.ToString();
 	}
 
-	protected void _0024TPb(TreeNode<T> _1)
+	protected void _0024xPb(TreeNode<T> _1)
 	{
 		ElementsIndex.Add(_1);
 		if (Parent != null)
 		{
-			Parent._0024TPb(_1);
+			Parent._0024xPb(_1);
 		}
 	}
 
-	public TreeNode<T> _0024uPb(Func<TreeNode<T>, bool> _1)
+	public TreeNode<T> _0024XPb(Func<TreeNode<T>, bool> _1)
 	{
 		return ElementsIndex.FirstOrDefault(_1);
 	}
 
-	private IEnumerator _0024lEd()
+	private IEnumerator _0024njd()
 	{
 		return GetEnumerator();
 	}
 
 	IEnumerator IEnumerable.GetEnumerator()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lEd
-		return this._0024lEd();
+		//ILSpy generated this explicit interface implementation from .override directive in $njd
+		return this._0024njd();
 	}
 
 	public IEnumerator<TreeNode<T>> GetEnumerator()

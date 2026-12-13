@@ -126,7 +126,7 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 		{
 			commonItemIconUIController.SetItemInfo(m_item, false);
 		}
-		m_txtName.text = ConfigDataUtils._0024kGb(m_item.ItemConfig.ItemNameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(m_item.ItemConfig.ItemNameStrKey);
 		UpdateLockState();
 	}
 
@@ -197,7 +197,7 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 					{
 						UpdateLockState();
 					}
-					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip2));
+					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
 				}
 				else
 				{

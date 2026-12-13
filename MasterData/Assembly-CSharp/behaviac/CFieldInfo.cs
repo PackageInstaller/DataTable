@@ -15,26 +15,26 @@ public class CFieldInfo : CMemberBase
 		field_ = _1;
 	}
 
-	public override bool _0024Luc()
+	public override bool _0024HYc()
 	{
 		return field_.IsStatic;
 	}
 
-	public override string _0024muc()
+	public override string _0024iYc()
 	{
 		return field_.DeclaringType.FullName;
 	}
 
-	public override object _0024ouc(object _1)
+	public override object _0024kYc(object _1)
 	{
-		if (_0024Luc())
+		if (_0024HYc())
 		{
 			return field_.GetValue(null);
 		}
 		return field_.GetValue(_1);
 	}
 
-	public override void _0024Ouc(object _1, object _1)
+	public override void _0024KYc(object _1, object _1)
 	{
 		field_.SetValue(_1, _1);
 	}

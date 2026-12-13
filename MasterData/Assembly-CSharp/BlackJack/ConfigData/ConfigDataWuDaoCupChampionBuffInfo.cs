@@ -87,7 +87,7 @@ public sealed class ConfigDataWuDaoCupChampionBuffInfo : IMessage<ConfigDataWuDa
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public static void ClearConfigDataCacheForGM()
 	{

@@ -71,10 +71,10 @@ public class DishOutputTipUITask : UITask
 
 	protected override void UpdateDataCache()
 	{
-		PlantHomeBuilding plantHomeBuilding = m_playerContext.GamePlayer._0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		PlantHomeBuilding plantHomeBuilding = m_playerContext.GamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		m_currPlantLevel = plantHomeBuilding.GetLevel();
 		m_maxPlantLevel = plantHomeBuilding.GetMaxLevel();
-		m_currCookingLevel = m_playerContext.GamePlayer._0024HVD<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetLevel();
+		m_currCookingLevel = m_playerContext.GamePlayer._0024zAe<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetLevel();
 		if (ConfigDataLoader.Instance.GetConfigDataHomeAutoProductFoodRate(m_currPlantLevel).CookLevel > m_currCookingLevel)
 		{
 			m_currPlantLevel--;

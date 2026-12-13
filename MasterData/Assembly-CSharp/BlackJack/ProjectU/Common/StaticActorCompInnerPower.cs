@@ -8,69 +8,69 @@ namespace BlackJack.ProjectU.Common;
 
 public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompInnerPower, ICommonActorComp, IStaticActorInnerPower
 {
-	private ICommonActorCompBasic _0024yxA;
+	private ICommonActorCompBasic _0024pzA;
 
-	private ICommonActorCompInnerPower _0024YxA;
+	private ICommonActorCompInnerPower _0024PzA;
 
-	private ICommonActorCompWeapon _0024zxA;
+	private ICommonActorCompWeapon _0024qzA;
 
-	private IStaticActorCompSkill _0024ZxA;
+	private IStaticActorCompSkill _0024QzA;
 
-	private IStaticActorInnerPowerDataContainer _0024aXA;
+	private IStaticActorInnerPowerDataContainer _0024rzA;
 
 	protected ConfigDataInnerPowerInfo m_innerPowerConfig;
 
-	private ConfigDataInnerForceCharacterInfo _0024a => ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_0024yxA._0024QeC());
+	private ConfigDataInnerForceCharacterInfo _0024a => ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_0024pzA._0024MIC());
 
 	public StaticActorCompInnerPower(IStaticActorCompOwner _1, IStaticActorInnerPowerDataContainer _1)
 		: base(_1)
 	{
-		_0024aXA = _1;
+		_0024rzA = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024yxA = m_owner._0024Qcd();
-		_0024YxA = m_owner._0024IAC();
-		_0024ZxA = m_owner._0024Ojd();
-		_0024zxA = m_owner._0024qcd();
-		int num = _0024yxA._0024QeC();
+		_0024pzA = m_owner._0024SGd();
+		_0024PzA = m_owner._0024EfC();
+		_0024QzA = m_owner._0024RNd();
+		_0024qzA = m_owner._0024sGd();
+		int num = _0024pzA._0024MIC();
 		m_innerPowerConfig = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(num);
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		InnerForceRefinedInfo innerForceRefinedInfo = _0024Yhd();
-		if (innerForceRefinedInfo != null && innerForceRefinedInfo._0024Bjb())
+		InnerForceRefinedInfo innerForceRefinedInfo = _0024bmd();
+		if (innerForceRefinedInfo != null && innerForceRefinedInfo._0024ejb())
 		{
-			_0024aXA._0024DId(null);
+			_0024rzA._0024Gnd(null);
 		}
 		return true;
 	}
 
-	public int _0024Shd(InnerPowerBranch _1)
+	public int _0024vLd(InnerPowerBranch _1)
 	{
-		return _0024aXA._0024Zid(_1);
+		return _0024rzA._0024Cnd(_1);
 	}
 
-	public int _0024thd(InnerPowerBranch _1)
+	public int _0024VLd(InnerPowerBranch _1)
 	{
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_0024yxA._0024QeC());
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_0024pzA._0024MIC());
 		if (configDataInnerPowerInfo == null || configDataInnerPowerInfo.Branch2Units == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(_1))
 		{
 			return 0;
 		}
 		List<ConfigDataInnerPowerUnitInfo> list = configDataInnerPowerInfo.Branch2Units.get_Item(_1);
-		int num = _0024Shd(_1);
+		int num = _0024vLd(_1);
 		for (int i = 0; i < list.Count; i++)
 		{
 			if (list.get_Item(i).NeedCharLevel == num)
@@ -81,22 +81,22 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return 0;
 	}
 
-	public ConfigDataInnerPowerUnitInfo _0024Thd(InnerPowerBranch _1)
+	public ConfigDataInnerPowerUnitInfo _0024wLd(InnerPowerBranch _1)
 	{
-		return _0024aXA._0024aId(_1);
+		return _0024rzA._0024dnd(_1);
 	}
 
-	public bool _0024uhd(InnerPowerBranch _1, out int _1, int _1 = -1)
+	public bool _0024WLd(InnerPowerBranch _1, out int _1, int _1 = -1)
 	{
-		int num = _0024yxA._0024QeC();
+		int num = _0024pzA._0024MIC();
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(num);
 		if (!configDataInnerPowerInfo.Branch2Units.ContainsKey(_1))
 		{
-			_0024Urb("五内分支错误：" + _1);
+			_0024Xrb("五内分支错误：" + _1);
 			_1 = 3226;
 			return false;
 		}
-		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = _0024aXA._0024aId(_1);
+		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = _0024rzA._0024dnd(_1);
 		if (configDataInnerPowerUnitInfo == null)
 		{
 			_1 = 3213;
@@ -113,20 +113,20 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		}
 		if (configDataInnerPowerUnitInfo.DependencyUnitId > 0)
 		{
-			InnerPowerBranch innerPowerBranch = _0024arb(configDataInnerPowerUnitInfo.DependencyUnitId);
+			InnerPowerBranch innerPowerBranch = _0024Drb(configDataInnerPowerUnitInfo.DependencyUnitId);
 			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo2 = ConfigDataLoader.Instance.GetConfigDataInnerPowerUnitInfo(configDataInnerPowerUnitInfo.DependencyUnitId);
-			if (configDataInnerPowerUnitInfo2 != null && _0024aXA._0024Zid(innerPowerBranch) < configDataInnerPowerUnitInfo2.NeedCharLevel)
+			if (configDataInnerPowerUnitInfo2 != null && _0024rzA._0024Cnd(innerPowerBranch) < configDataInnerPowerUnitInfo2.NeedCharLevel)
 			{
 				_1 = 3232;
 				return false;
 			}
 		}
-		if (configDataInnerPowerUnitInfo == configDataInnerPowerInfo.AwakenUnit && (_0024aXA._0024aId(InnerPowerBranch.InnerPowerBranch_Support1) != null || _0024aXA._0024aId(InnerPowerBranch.InnerPowerBranch_Support2) != null))
+		if (configDataInnerPowerUnitInfo == configDataInnerPowerInfo.AwakenUnit && (_0024rzA._0024dnd(InnerPowerBranch.InnerPowerBranch_Support1) != null || _0024rzA._0024dnd(InnerPowerBranch.InnerPowerBranch_Support2) != null))
 		{
 			_1 = 3229;
 			return false;
 		}
-		int num2 = _0024yxA._0024fbC();
+		int num2 = _0024pzA._0024bFC();
 		if (configDataInnerPowerUnitInfo.NeedCharLevel > num2)
 		{
 			_1 = 3212;
@@ -136,13 +136,13 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	public InnerPowerBranch _0024arb(int _1)
+	public InnerPowerBranch _0024Drb(int _1)
 	{
-		int num = _0024yxA._0024QeC();
+		int num = _0024pzA._0024MIC();
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(num);
 		if (configDataInnerPowerInfo == null)
 		{
-			_0024Urb("找不到英灵{0}的五内配置信息", num);
+			_0024Xrb("找不到英灵{0}的五内配置信息", num);
 			return InnerPowerBranch.InnerPowerBranch_Unknow;
 		}
 		foreach (KeyValuePair<InnerPowerBranch, List<ConfigDataInnerPowerUnitInfo>> branch2Unit in configDataInnerPowerInfo.Branch2Units)
@@ -158,44 +158,44 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return InnerPowerBranch.InnerPowerBranch_Unknow;
 	}
 
-	public bool _0024Uhd(InnerPowerBranch _1, out int _1)
+	public bool _0024xLd(InnerPowerBranch _1, out int _1)
 	{
-		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = _0024aXA._0024aId(_1);
-		int num = _0024whd();
+		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = _0024rzA._0024dnd(_1);
+		int num = _0024YLd();
 		if (num < configDataInnerPowerUnitInfo.CostPointCount)
 		{
-			_0024aXA._0024BId(configDataInnerPowerUnitInfo.CostPointCount - num);
+			_0024rzA._0024End(configDataInnerPowerUnitInfo.CostPointCount - num);
 		}
-		_0024Arb(_1);
+		_0024erb(_1);
 		_1 = 0;
 		return true;
 	}
 
-	private void _0024Arb(InnerPowerBranch _1)
+	private void _0024erb(InnerPowerBranch _1)
 	{
-		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = _0024aXA._0024aId(_1);
+		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = _0024rzA._0024dnd(_1);
 		if (configDataInnerPowerUnitInfo != null)
 		{
-			_0024aXA._0024AId(_1, configDataInnerPowerUnitInfo.NeedCharLevel);
-			_0024YxA._0024UJC(_1, configDataInnerPowerUnitInfo.NeedCharLevel);
-			int num = _0024yxA._0024QeC();
-			int num2 = _0024yxA._0024fbC();
-			int num3 = _0024yxA._0024FbC();
-			int num4 = _0024aXA._0024Zid(_1);
+			_0024rzA._0024Dnd(_1, configDataInnerPowerUnitInfo.NeedCharLevel);
+			_0024PzA._0024roC(_1, configDataInnerPowerUnitInfo.NeedCharLevel);
+			int num = _0024pzA._0024MIC();
+			int num2 = _0024pzA._0024bFC();
+			int num3 = _0024pzA._0024BFC();
+			int num4 = _0024rzA._0024Cnd(_1);
 			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerPowerGradeUp, num, (int)_1, configDataInnerPowerUnitInfo.NeedCharLevel, num2, num3, num4);
-			m_env._0024Cjd(gameEventDefault);
-			InnerPowerSkillInfo innerPowerSkillInfo = _0024crb(configDataInnerPowerUnitInfo, _1);
+			m_env._0024FNd(gameEventDefault);
+			InnerPowerSkillInfo innerPowerSkillInfo = _0024Frb(configDataInnerPowerUnitInfo, _1);
 			if (innerPowerSkillInfo != null)
 			{
-				KeyValuePair<bool, int> keyValuePair = _0024brb(innerPowerSkillInfo.IsActive, innerPowerSkillInfo.Id);
-				_0024Brb(keyValuePair.Value, keyValuePair.Key);
+				KeyValuePair<bool, int> keyValuePair = _0024Erb(innerPowerSkillInfo.IsActive, innerPowerSkillInfo.Id);
+				_0024frb(keyValuePair.Value, keyValuePair.Key);
 			}
 		}
 	}
 
-	private KeyValuePair<bool, int> _0024brb(bool _1, int _1)
+	private KeyValuePair<bool, int> _0024Erb(bool _1, int _1)
 	{
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _0024zxA._0024WDC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _0024qzA._0024siC();
 		if (configDataWeaponGradeInfo.BeReplaceIsActive == _1 && configDataWeaponGradeInfo.BeReplaceSkillId == _1)
 		{
 			return new KeyValuePair<bool, int>(configDataWeaponGradeInfo.ReplaceIsActive, configDataWeaponGradeInfo.ReplaceSkillId);
@@ -203,22 +203,22 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return new KeyValuePair<bool, int>(_1, _1);
 	}
 
-	private void _0024Brb(int _1, bool _1)
+	private void _0024frb(int _1, bool _1)
 	{
-		int num = _0024yxA._0024QeC();
+		int num = _0024pzA._0024MIC();
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterLearnSkill, num, _1, _1 ? 1 : 2);
-		m_env._0024Cjd(gameEventDefault);
-		if (_0024ZxA._0024kHd(_1, _1, out var _2))
+		m_env._0024FNd(gameEventDefault);
+		if (_0024QzA._0024Mmd(_1, _1, out var _2))
 		{
-			_0024ZxA._0024KHd(_1, _1, out _2);
+			_0024QzA._0024nmd(_1, _1, out _2);
 		}
 	}
 
-	private InnerPowerSkillInfo _0024crb(ConfigDataInnerPowerUnitInfo _1, InnerPowerBranch _1)
+	private InnerPowerSkillInfo _0024Frb(ConfigDataInnerPowerUnitInfo _1, InnerPowerBranch _1)
 	{
-		int num = _0024yxA._0024QeC();
+		int num = _0024pzA._0024MIC();
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(num);
-		Dictionary<InnerPowerBranch, int> dictionary = _0024aXA._0024RnC();
+		Dictionary<InnerPowerBranch, int> dictionary = _0024rzA._0024ORC();
 		foreach (InnerPowerSkillInfo skill in configDataInnerPowerInfo.Skills)
 		{
 			switch (_1)
@@ -246,14 +246,14 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return null;
 	}
 
-	public IEnumerable<ItemInfo> _0024vhd(InnerPowerBranch _1, int _1 = -1)
+	public IEnumerable<ItemInfo> _0024XLd(InnerPowerBranch _1, int _1 = -1)
 	{
-		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((_1 == -1) ? _0024aXA._0024aId(_1) : ConfigDataLoader.Instance.GetConfigDataInnerPowerUnitInfo(_1));
+		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((_1 == -1) ? _0024rzA._0024dnd(_1) : ConfigDataLoader.Instance.GetConfigDataInnerPowerUnitInfo(_1));
 		if (configDataInnerPowerUnitInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyItemInfos;
 		}
-		int key = _0024yxA._0024QeC();
+		int key = _0024pzA._0024MIC();
 		Dictionary<int, Dictionary<int, ConfigDataInnerPowerLearnNeedItemInfo>> charId2Infos = ConfigDataInnerPowerLearnNeedItemInfo.CharId2Infos;
 		if (!charId2Infos.ContainsKey(key) || !charId2Infos.get_Item(key).ContainsKey(configDataInnerPowerUnitInfo.NeedCharLevel))
 		{
@@ -269,25 +269,25 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		};
 	}
 
-	public int _0024Vhd(InnerPowerBranch _1)
+	public int _0024yLd(InnerPowerBranch _1)
 	{
-		return _0024aXA._0024aId(_1)?.CostPointCount ?? 0;
+		return _0024rzA._0024dnd(_1)?.CostPointCount ?? 0;
 	}
 
-	public int _0024whd()
+	public int _0024YLd()
 	{
-		int num = _0024aXA._0024bId();
-		int num2 = _0024Crb();
-		int num3 = _0024yxA._0024fbC();
+		int num = _0024rzA._0024end();
+		int num2 = _0024grb();
+		int num3 = _0024pzA._0024bFC();
 		return ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(num3).InnerPowerPoint + num - num2;
 	}
 
-	private int _0024Crb()
+	private int _0024grb()
 	{
 		int num = 0;
 		foreach (KeyValuePair<InnerPowerBranch, List<ConfigDataInnerPowerUnitInfo>> branch2Unit in m_innerPowerConfig.Branch2Units)
 		{
-			int num2 = _0024aXA._0024RnC().get_Item(branch2Unit.Key);
+			int num2 = _0024rzA._0024ORC().get_Item(branch2Unit.Key);
 			foreach (ConfigDataInnerPowerUnitInfo item in branch2Unit.Value)
 			{
 				if (item.NeedCharLevel <= num2)
@@ -299,18 +299,18 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return num;
 	}
 
-	public bool _0024Whd()
+	public bool _0024zLd()
 	{
-		int num = _0024aXA._0024Zid(InnerPowerBranch.InnerPowerBranch_Main);
+		int num = _0024rzA._0024Cnd(InnerPowerBranch.InnerPowerBranch_Main);
 		return m_innerPowerConfig.AwakenUnit.NeedCharLevel <= num;
 	}
 
-	public int _0024xhd(int _1)
+	public int _0024ZLd(int _1)
 	{
 		return ConfigDataLoader.Instance.GetConfigDataInnerPowerUnitInfo(_1)?.CostPointCount ?? 0;
 	}
 
-	public List<int> _0024Xhd(InnerPowerBranch _1, int _1)
+	public List<int> _0024amd(InnerPowerBranch _1, int _1)
 	{
 		List<int> emptyListInts = EnumerableEmptyRefs.EmptyListInts;
 		if (_1 == InnerPowerBranch.InnerPowerBranch_Unknow)
@@ -326,11 +326,11 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		{
 			return emptyListInts;
 		}
-		if (configDataInnerPowerUnitInfo.NeedCharLevel <= _0024Shd(_1))
+		if (configDataInnerPowerUnitInfo.NeedCharLevel <= _0024vLd(_1))
 		{
 			return emptyListInts;
 		}
-		int fromPointConfId = _0024Thd(_1).ID;
+		int fromPointConfId = _0024wLd(_1).ID;
 		List<int> list = (from configDataInnerPowerUnitInfo2 in m_innerPowerConfig.Branch2Units.get_Item(_1)
 			select configDataInnerPowerUnitInfo2.ID).ToList();
 		int num = list.FindIndex((int num3) => num3 == fromPointConfId);
@@ -342,26 +342,26 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return list.GetRange(num, num2 - num + 1);
 	}
 
-	public void _0024iHd(ConfigDataShenlinjindanInfo _1)
+	public void _0024Kmd(ConfigDataShenlinjindanInfo _1)
 	{
-		while (_0024thd(InnerPowerBranch.InnerPowerBranch_Main) < _1.InnerPowerMainLevel && _0024Thd(InnerPowerBranch.InnerPowerBranch_Main) != null)
+		while (_0024VLd(InnerPowerBranch.InnerPowerBranch_Main) < _1.InnerPowerMainLevel && _0024wLd(InnerPowerBranch.InnerPowerBranch_Main) != null)
 		{
-			_0024Arb(InnerPowerBranch.InnerPowerBranch_Main);
-			_0024Trb("UseShenlinjindan, InnerPowerLevelUp, level={0}", _0024thd(InnerPowerBranch.InnerPowerBranch_Main));
+			_0024erb(InnerPowerBranch.InnerPowerBranch_Main);
+			_0024Wrb("UseShenlinjindan, InnerPowerLevelUp, level={0}", _0024VLd(InnerPowerBranch.InnerPowerBranch_Main));
 		}
 	}
 
-	public CharacterInnerForceInfo _0024yhd()
+	public CharacterInnerForceInfo _0024Amd()
 	{
-		return _0024aXA._0024cId();
+		return _0024rzA._0024fnd();
 	}
 
-	public InnerForceRefinedInfo _0024Yhd()
+	public InnerForceRefinedInfo _0024bmd()
 	{
-		return _0024aXA._0024cId().RefinedInfo;
+		return _0024rzA._0024fnd().RefinedInfo;
 	}
 
-	public bool _0024zhd(out int _1)
+	public bool _0024Bmd(out int _1)
 	{
 		if (_0024a == null)
 		{
@@ -373,23 +373,23 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			_1 = 11118;
 			return false;
 		}
-		if (_0024yxA._0024fbC() < _0024a.NeedCharLevel)
+		if (_0024pzA._0024bFC() < _0024a.NeedCharLevel)
 		{
 			_1 = 3212;
 			return false;
 		}
-		if (_0024aXA._0024aId(InnerPowerBranch.InnerPowerBranch_Main) != null)
+		if (_0024rzA._0024dnd(InnerPowerBranch.InnerPowerBranch_Main) != null)
 		{
 			_1 = 11101;
 			return false;
 		}
-		InnerForceRefinedInfo innerForceRefinedInfo = _0024Yhd();
-		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024Bjb())
+		InnerForceRefinedInfo innerForceRefinedInfo = _0024bmd();
+		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024ejb())
 		{
 			_1 = 11100;
 			return false;
 		}
-		if (_0024drb())
+		if (_0024Grb())
 		{
 			_1 = 11102;
 			return false;
@@ -398,18 +398,18 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	public void _0024Zhd(InnerForceRefinedInfo _1)
+	public void _0024cmd(InnerForceRefinedInfo _1)
 	{
-		_0024aXA._0024DId(_1);
+		_0024rzA._0024Gnd(_1);
 		if (_1 != null)
 		{
-			_0024Trb("SetInnerForceRefinedInfo insId={0} tempConfId={1} totalCount={2}", _1.InstanceId, _1.TempStageConfId, _1.TotalCount);
+			_0024Wrb("SetInnerForceRefinedInfo insId={0} tempConfId={1} totalCount={2}", _1.InstanceId, _1.TempStageConfId, _1.TotalCount);
 		}
 	}
 
-	public bool _0024aHd(int _1, out int _1)
+	public bool _0024Cmd(int _1, out int _1)
 	{
-		InnerForceRefinedInfo innerForceRefinedInfo = _0024Yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = _0024bmd();
 		if (innerForceRefinedInfo == null)
 		{
 			_1 = 11103;
@@ -420,7 +420,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			_1 = 11104;
 			return false;
 		}
-		if (innerForceRefinedInfo._0024Bjb())
+		if (innerForceRefinedInfo._0024ejb())
 		{
 			_1 = 11108;
 			return false;
@@ -430,7 +430,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			_1 = 11105;
 			return false;
 		}
-		if (!_0024Frb(_1, innerForceRefinedInfo, out _1))
+		if (!_0024jrb(_1, innerForceRefinedInfo, out _1))
 		{
 			return false;
 		}
@@ -438,27 +438,27 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	public void _0024AHd(int _1, bool _1)
+	public void _0024dmd(int _1, bool _1)
 	{
-		InnerForceRefinedInfo innerForceRefinedInfo = _0024Yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = _0024bmd();
 		InnerForceRefinedUnitInfo innerForceRefinedUnitInfo = innerForceRefinedInfo.UnitInfos.get_Item(_1);
-		_0024aXA._0024eId(innerForceRefinedInfo.CurrCount - 1);
+		_0024rzA._0024hnd(innerForceRefinedInfo.CurrCount - 1);
 		if (!_1)
 		{
-			_0024aXA._0024fId(_1, innerForceRefinedUnitInfo.Config.FailAddPercentage);
+			_0024rzA._0024ind(_1, innerForceRefinedUnitInfo.Config.FailAddPercentage);
 			return;
 		}
-		_0024aXA._0024EId(_1, _1: true);
-		_0024Drb(innerForceRefinedUnitInfo);
-		_0024erb(innerForceRefinedUnitInfo);
-		if (innerForceRefinedInfo._0024Bjb())
+		_0024rzA._0024Hnd(_1, _1: true);
+		_0024hrb(innerForceRefinedUnitInfo);
+		_0024Hrb(innerForceRefinedUnitInfo);
+		if (innerForceRefinedInfo._0024ejb())
 		{
-			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerForceRefineOne, _0024yxA._0024QeC(), 1);
-			m_env._0024Cjd(gameEventDefault);
+			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerForceRefineOne, _0024pzA._0024MIC(), 1);
+			m_env._0024FNd(gameEventDefault);
 		}
 	}
 
-	public int _0024bHd()
+	public int _0024Dmd()
 	{
 		if (_0024a == null)
 		{
@@ -476,7 +476,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			return 0;
 		}
 		int num = 0;
-		CharacterInnerForceInfo characterInnerForceInfo = _0024aXA._0024cId();
+		CharacterInnerForceInfo characterInnerForceInfo = _0024rzA._0024fnd();
 		foreach (CommonPropertyInfo totalProperty in configDataInnerForceRefinedTemplateInfo.TotalProperties)
 		{
 			characterInnerForceInfo.TotalProperties.TryGetValue(totalProperty.Id, out var value);
@@ -497,7 +497,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return num;
 	}
 
-	public bool _0024BHd(int _1, out int _1)
+	public bool _0024emd(int _1, out int _1)
 	{
 		if (_0024a == null)
 		{
@@ -509,23 +509,23 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			_1 = 11118;
 			return false;
 		}
-		if (_0024yxA._0024fbC() < _0024a.NeedCharLevel)
+		if (_0024pzA._0024bFC() < _0024a.NeedCharLevel)
 		{
 			_1 = 3212;
 			return false;
 		}
-		if (_0024aXA._0024aId(InnerPowerBranch.InnerPowerBranch_Main) != null)
+		if (_0024rzA._0024dnd(InnerPowerBranch.InnerPowerBranch_Main) != null)
 		{
 			_1 = 11101;
 			return false;
 		}
-		InnerForceRefinedInfo innerForceRefinedInfo = _0024Yhd();
-		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024Bjb())
+		InnerForceRefinedInfo innerForceRefinedInfo = _0024bmd();
+		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024ejb())
 		{
 			_1 = 11100;
 			return false;
 		}
-		int num = _0024bHd();
+		int num = _0024Dmd();
 		if (0 >= _1 || _1 > num)
 		{
 			_1 = 11119;
@@ -535,7 +535,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	public List<ItemInfo> _0024cHd(int _1)
+	public List<ItemInfo> _0024Emd(int _1)
 	{
 		if (_1 <= 0)
 		{
@@ -553,23 +553,23 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_OneClickInnerForceRefinedPropertyIncreaseRatio;
 		double num = (double)ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId) * 1.0 / 10000.0 * 100.0;
 		int num2 = 2;
-		int num3 = _0024aXA._0024tnC();
-		double num4 = _0024EHd() * 100.0;
+		int num3 = _0024rzA._0024qRC();
+		double num4 = _0024hmd() * 100.0;
 		List<ItemInfo> list = new List<ItemInfo>();
 		for (int i = 0; i < _1; i++)
 		{
-			ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = CharacterExtend._0024Ggb(configDataInnerForceRefinedTemplateInfo, num3, num4);
+			ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = CharacterExtend._0024jgb(configDataInnerForceRefinedTemplateInfo, num3, num4);
 			list.AddRange(configDataInnerForceRefinedTemplateStageInfo.Materials);
 			num3 += num2;
 			num4 += num;
 		}
-		return BagItemHelper._0024qKB(list);
+		return BagItemHelper._0024pLB(list);
 	}
 
-	public void _0024CHd(int _1)
+	public void _0024fmd(int _1)
 	{
 		int num = 6;
-		int num2 = _0024aXA._0024tnC();
+		int num2 = _0024rzA._0024qRC();
 		if (num2 < num)
 		{
 			num2 += 2 * _1;
@@ -577,10 +577,10 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			{
 				num2 = num;
 			}
-			if (_0024aXA._0024CId(num2))
+			if (_0024rzA._0024Fnd(num2))
 			{
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerPointChange, _0024yxA._0024QeC(), num2);
-				m_env._0024Cjd(gameEventDefault);
+				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerPointChange, _0024pzA._0024MIC(), num2);
+				m_env._0024FNd(gameEventDefault);
 			}
 		}
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(_0024a.RefinedTemplateId);
@@ -590,7 +590,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		}
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_OneClickInnerForceRefinedPropertyIncreaseRatio;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		CharacterInnerForceInfo characterInnerForceInfo = _0024aXA._0024cId();
+		CharacterInnerForceInfo characterInnerForceInfo = _0024rzA._0024fnd();
 		foreach (CommonPropertyInfo totalProperty in configDataInnerForceRefinedTemplateInfo.TotalProperties)
 		{
 			int num3 = (int)Math.Ceiling((double)totalProperty.Value * 1.0 * (double)_1 * (double)configDataConfigableConstInt / 10000.0);
@@ -598,15 +598,15 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			int num4 = Math.Min(value + num3, totalProperty.Value);
 			if (value != num4)
 			{
-				_0024aXA._0024dId(totalProperty.Id, num4);
+				_0024rzA._0024gnd(totalProperty.Id, num4);
 			}
 		}
-		_0024YxA._0024VJC(_0024aXA._0024snC());
-		GameEventDefault gameEventDefault2 = new GameEventDefault(GameEventIdDefine.CharacterInnerForceRefineOne, _0024yxA._0024QeC(), _1);
-		m_env._0024Cjd(gameEventDefault2);
+		_0024PzA._0024soC(_0024rzA._0024pRC());
+		GameEventDefault gameEventDefault2 = new GameEventDefault(GameEventIdDefine.CharacterInnerForceRefineOne, _0024pzA._0024MIC(), _1);
+		m_env._0024FNd(gameEventDefault2);
 	}
 
-	public void _0024dHd(int _1, out int _1, out int _1)
+	public void _0024Fmd(int _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
@@ -617,7 +617,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		}
 		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_OneClickInnerForceRefinedPropertyIncreaseRatio;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		CharacterInnerForceInfo characterInnerForceInfo = _0024aXA._0024cId();
+		CharacterInnerForceInfo characterInnerForceInfo = _0024rzA._0024fnd();
 		foreach (CommonPropertyInfo totalProperty in configDataInnerForceRefinedTemplateInfo.TotalProperties)
 		{
 			int num = (int)Math.Ceiling((double)totalProperty.Value * 1.0 * (double)_1 * (double)configDataConfigableConstInt / 10000.0);
@@ -628,24 +628,24 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		}
 	}
 
-	public bool _0024DHd(int _1, out int _1)
+	public bool _0024gmd(int _1, out int _1)
 	{
 		if (!ConfigDataLoader.Instance.IsInnerForceArcaneSkill(_1))
 		{
 			_1 = 11109;
 			return false;
 		}
-		if (_0024YxA._0024BFC(_1) == null)
+		if (_0024PzA._0024yJC(_1) == null)
 		{
 			_1 = 11110;
 			return false;
 		}
-		if (!_0024gHd(_1, out _1))
+		if (!_0024Imd(_1, out _1))
 		{
 			return false;
 		}
-		CharacterInnerForceInfo characterInnerForceInfo = _0024aXA._0024cId();
-		if (!_0024FHd(_1, out var _2))
+		CharacterInnerForceInfo characterInnerForceInfo = _0024rzA._0024fnd();
+		if (!_0024imd(_1, out var _2))
 		{
 			_1 = int.MinValue;
 			return false;
@@ -656,7 +656,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 			return false;
 		}
 		int innerForceArcaneSkillPreSkill = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(_1);
-		if (!_0024FHd(innerForceArcaneSkillPreSkill, out var _3))
+		if (!_0024imd(innerForceArcaneSkillPreSkill, out var _3))
 		{
 			_1 = int.MinValue;
 			return false;
@@ -669,7 +669,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 				return false;
 			}
 		}
-		else if (!_0024YxA._0024vJC(_3).Contains(innerForceArcaneSkillPreSkill))
+		else if (!_0024PzA._0024RoC(_3).Contains(innerForceArcaneSkillPreSkill))
 		{
 			_1 = 11112;
 			return false;
@@ -678,27 +678,27 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	public void _0024eHd(int _1)
+	public void _0024Gmd(int _1)
 	{
-		_0024FHd(_1, out var _2);
-		_0024aXA._0024FId(_1, _2);
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterLearnSkill, _0024yxA._0024QeC(), _1, _2 ? 1 : 2);
-		m_env._0024Cjd(gameEventDefault);
-		_0024Erb(_1);
-		if (_0024ZxA._0024kHd(_2, _1, out var _3))
+		_0024imd(_1, out var _2);
+		_0024rzA._0024Ind(_1, _2);
+		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterLearnSkill, _0024pzA._0024MIC(), _1, _2 ? 1 : 2);
+		m_env._0024FNd(gameEventDefault);
+		_0024irb(_1);
+		if (_0024QzA._0024Mmd(_2, _1, out var _3))
 		{
-			_0024ZxA._0024KHd(_2, _1, out _3);
+			_0024QzA._0024nmd(_2, _1, out _3);
 		}
 	}
 
-	public double _0024EHd()
+	public double _0024hmd()
 	{
 		if (_0024a == null || _0024a.RefinedTemplateId == 0)
 		{
 			return 0.0;
 		}
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(_0024a.RefinedTemplateId);
-		CharacterInnerForceInfo characterInnerForceInfo = _0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = _0024Amd();
 		double num = 0.0;
 		int count = configDataInnerForceRefinedTemplateInfo.TotalProperties.Count;
 		foreach (CommonPropertyInfo totalProperty in configDataInnerForceRefinedTemplateInfo.TotalProperties)
@@ -711,15 +711,15 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return num / (double)count;
 	}
 
-	public ConfigDataInnerForceRefinedTemplateStageInfo _0024fHd()
+	public ConfigDataInnerForceRefinedTemplateStageInfo _0024Hmd()
 	{
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(_0024a.RefinedTemplateId);
 		int count = configDataInnerForceRefinedTemplateInfo.StageConfs.Count;
-		double num = _0024EHd() * 100.0;
+		double num = _0024hmd() * 100.0;
 		for (int num2 = count - 1; num2 >= 0; num2--)
 		{
 			ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = configDataInnerForceRefinedTemplateInfo.StageConfs.get_Item(num2);
-			if (_0024yhd().Point >= configDataInnerForceRefinedTemplateStageInfo.NeedInnerForcePoint && !(num < (double)configDataInnerForceRefinedTemplateStageInfo.TotalPropertiesProgress))
+			if (_0024Amd().Point >= configDataInnerForceRefinedTemplateStageInfo.NeedInnerForcePoint && !(num < (double)configDataInnerForceRefinedTemplateStageInfo.TotalPropertiesProgress))
 			{
 				return configDataInnerForceRefinedTemplateStageInfo;
 			}
@@ -727,10 +727,10 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return configDataInnerForceRefinedTemplateInfo.StageConfs.get_Item(0);
 	}
 
-	public bool _0024FHd(int _1, out bool _1)
+	public bool _0024imd(int _1, out bool _1)
 	{
 		_1 = true;
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = _0024YxA._0024BFC(_1);
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = _0024PzA._0024yJC(_1);
 		if (configDataInnerForceArcaneSkillInfo == null)
 		{
 			return false;
@@ -753,15 +753,15 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return false;
 	}
 
-	public bool _0024gHd(int _1, out int _1)
+	public bool _0024Imd(int _1, out int _1)
 	{
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = _0024YxA._0024BFC(_1);
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = _0024PzA._0024yJC(_1);
 		if (configDataInnerForceArcaneSkillInfo == null || _1 == configDataInnerForceArcaneSkillInfo.OriginalSkillId)
 		{
 			_1 = 11109;
 			return false;
 		}
-		CharacterInnerForceInfo characterInnerForceInfo = _0024aXA._0024cId();
+		CharacterInnerForceInfo characterInnerForceInfo = _0024rzA._0024fnd();
 		if (_1 == configDataInnerForceArcaneSkillInfo.Skill1 && characterInnerForceInfo.Point < configDataInnerForceArcaneSkillInfo.NeedInnerForcePoint1)
 		{
 			_1 = 11113;
@@ -779,9 +779,9 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	private bool _0024drb()
+	private bool _0024Grb()
 	{
-		CharacterInnerForceInfo characterInnerForceInfo = _0024aXA._0024cId();
+		CharacterInnerForceInfo characterInnerForceInfo = _0024rzA._0024fnd();
 		foreach (CommonPropertyInfo totalProperty in ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(_0024a.RefinedTemplateId).TotalProperties)
 		{
 			if (characterInnerForceInfo.TotalProperties.TryGetValue(totalProperty.Id, out var value))
@@ -797,46 +797,46 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	private void _0024Drb(InnerForceRefinedUnitInfo _1)
+	private void _0024hrb(InnerForceRefinedUnitInfo _1)
 	{
 		if (_1.Config.InnerForcePoint != 0)
 		{
-			CharacterInnerForceInfo characterInnerForceInfo = _0024aXA._0024cId();
-			if (_0024aXA._0024CId(characterInnerForceInfo.Point + _1.Config.InnerForcePoint))
+			CharacterInnerForceInfo characterInnerForceInfo = _0024rzA._0024fnd();
+			if (_0024rzA._0024Fnd(characterInnerForceInfo.Point + _1.Config.InnerForcePoint))
 			{
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerPointChange, _0024yxA._0024QeC(), _0024aXA._0024tnC());
-				m_env._0024Cjd(gameEventDefault);
+				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerPointChange, _0024pzA._0024MIC(), _0024rzA._0024qRC());
+				m_env._0024FNd(gameEventDefault);
 			}
 		}
 	}
 
-	private void _0024erb(InnerForceRefinedUnitInfo _1)
+	private void _0024Hrb(InnerForceRefinedUnitInfo _1)
 	{
 		if (_1.Config.Properties.Count == 0)
 		{
 			return;
 		}
 		bool flag = false;
-		Dictionary<PropertiesId, int> dictionary = _0024aXA._0024snC();
+		Dictionary<PropertiesId, int> dictionary = _0024rzA._0024pRC();
 		foreach (CommonPropertyInfo property in _1.Config.Properties)
 		{
 			int value = 0;
 			dictionary.TryGetValue(property.Id, out value);
-			int val = _0024grb(property.Id);
+			int val = _0024Jrb(property.Id);
 			int num = Math.Min(value + property.Value, val);
 			if (num != value)
 			{
 				flag = true;
-				_0024aXA._0024dId(property.Id, num);
+				_0024rzA._0024gnd(property.Id, num);
 			}
 		}
 		if (flag)
 		{
-			_0024YxA._0024VJC(_0024aXA._0024snC());
+			_0024PzA._0024soC(_0024rzA._0024pRC());
 		}
 	}
 
-	private void _0024Erb(int _1)
+	private void _0024irb(int _1)
 	{
 		if (!ConfigDataLoader.Instance.IsInnerForceArcaneSkill(_1))
 		{
@@ -845,20 +845,20 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		int innerForceArcaneSkillPreSkill = ConfigDataLoader.Instance.GetInnerForceArcaneSkillPreSkill(_1);
 		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(innerForceArcaneSkillPreSkill))
 		{
-			_0024FHd(innerForceArcaneSkillPreSkill, out var _2);
-			if (_0024ZxA._0024LHd(_2, innerForceArcaneSkillPreSkill, out var _3))
+			_0024imd(innerForceArcaneSkillPreSkill, out var _2);
+			if (_0024QzA._0024omd(_2, innerForceArcaneSkillPreSkill, out var _3))
 			{
-				_0024ZxA._0024mHd(_2, innerForceArcaneSkillPreSkill, out _3);
+				_0024QzA._0024Omd(_2, innerForceArcaneSkillPreSkill, out _3);
 			}
-			_0024FHd(_1, out var _4);
-			if (_0024ZxA._0024kHd(_4, _1, out _3))
+			_0024imd(_1, out var _4);
+			if (_0024QzA._0024Mmd(_4, _1, out _3))
 			{
-				_0024ZxA._0024KHd(_4, _1, out _3);
+				_0024QzA._0024nmd(_4, _1, out _3);
 			}
 		}
 	}
 
-	private bool _0024Frb(int _1, InnerForceRefinedInfo _1, out int _1)
+	private bool _0024jrb(int _1, InnerForceRefinedInfo _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataInnerForceRefinedSlotInfo configDataInnerForceRefinedSlotInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedSlotInfo(_1);
@@ -897,7 +897,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return true;
 	}
 
-	private int _0024grb(PropertiesId _1)
+	private int _0024Jrb(PropertiesId _1)
 	{
 		foreach (CommonPropertyInfo totalProperty in ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(_0024a.RefinedTemplateId).TotalProperties)
 		{
@@ -909,7 +909,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		return 0;
 	}
 
-	public void _0024GHd(bool _1)
+	public void _0024jmd(bool _1)
 	{
 		if (_0024a == null)
 		{
@@ -918,18 +918,18 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_InnerForcePointMax);
 		configDataConfigableConstInt = (_1 ? configDataConfigableConstInt : 0);
 		int num = (_1 ? 99999 : 0);
-		_0024hHd(configDataConfigableConstInt, -1, num);
-		int num2 = _0024yxA._0024QeC();
+		_0024Jmd(configDataConfigableConstInt, -1, num);
+		int num2 = _0024pzA._0024MIC();
 		foreach (int arcaneSkill in _0024a.ArcaneSkills)
 		{
 			ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(num2, arcaneSkill);
-			_0024HHd(_1, configDataInnerForceArcaneSkillInfo.Skill1);
-			_0024HHd(_1, configDataInnerForceArcaneSkillInfo.Skill2);
+			_0024kmd(_1, configDataInnerForceArcaneSkillInfo.Skill1);
+			_0024kmd(_1, configDataInnerForceArcaneSkillInfo.Skill2);
 		}
-		_0024aXA._0024DId(null);
+		_0024rzA._0024Gnd(null);
 	}
 
-	public void _0024hHd(int _1, int _1, int _1)
+	public void _0024Jmd(int _1, int _1, int _1)
 	{
 		if (_0024a == null)
 		{
@@ -940,27 +940,27 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		{
 			return;
 		}
-		if (_0024aXA._0024CId(_1))
+		if (_0024rzA._0024Fnd(_1))
 		{
-			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerPointChange, _0024yxA._0024QeC(), _1);
-			m_env._0024Cjd(gameEventDefault);
+			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CharacterInnerPointChange, _0024pzA._0024MIC(), _1);
+			m_env._0024FNd(gameEventDefault);
 		}
 		if (_1 == -1)
 		{
 			foreach (CommonPropertyInfo totalProperty in configDataInnerForceRefinedTemplateInfo.TotalProperties)
 			{
-				_0024aXA._0024dId(totalProperty.Id, Math.Min(_1, totalProperty.Value));
+				_0024rzA._0024gnd(totalProperty.Id, Math.Min(_1, totalProperty.Value));
 			}
 			return;
 		}
 		if (_1 > 0 && _1 <= configDataInnerForceRefinedTemplateInfo.TotalProperties.Count)
 		{
 			CommonPropertyInfo commonPropertyInfo = configDataInnerForceRefinedTemplateInfo.TotalProperties.get_Item(_1 - 1);
-			_0024aXA._0024dId(commonPropertyInfo.Id, Math.Min(_1, commonPropertyInfo.Value));
+			_0024rzA._0024gnd(commonPropertyInfo.Id, Math.Min(_1, commonPropertyInfo.Value));
 		}
 	}
 
-	public void _0024HHd(bool _1, int _1)
+	public void _0024kmd(bool _1, int _1)
 	{
 		if (_0024a == null)
 		{
@@ -969,7 +969,7 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		List<int> list = new List<int>();
 		if (_1 == 0)
 		{
-			int num = _0024yxA._0024QeC();
+			int num = _0024pzA._0024MIC();
 			foreach (int arcaneSkill in _0024a.ArcaneSkills)
 			{
 				ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(num, arcaneSkill);
@@ -983,15 +983,15 @@ public class StaticActorCompInnerPower : StaticActorCompBase, IStaticActorCompIn
 		}
 		foreach (int item in list)
 		{
-			if (_0024FHd(item, out var _2))
+			if (_0024imd(item, out var _2))
 			{
 				if (_1)
 				{
-					_0024aXA._0024FId(item, _2);
+					_0024rzA._0024Ind(item, _2);
 				}
 				else
 				{
-					_0024aXA._0024gId(item, _2);
+					_0024rzA._0024jnd(item, _2);
 				}
 			}
 		}

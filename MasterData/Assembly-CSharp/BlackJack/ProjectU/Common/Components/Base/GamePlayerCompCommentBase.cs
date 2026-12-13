@@ -27,21 +27,21 @@ public abstract class GamePlayerCompCommentBase : GamePlayerCompBase, IGamePlaye
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024GLd();
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024fQB()._0024Jqd();
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public bool _0024EkD(int _1, out int _1)
+	public bool _0024UpD(int _1, out int _1)
 	{
 		_1 = 0;
-		if (m_compCharacterBase._0024ahD(_1) == null)
+		if (m_compCharacterBase._0024qmD(_1) == null)
 		{
 			_1 = 3200;
 			return false;
 		}
-		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024XPe(_1);
+		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024Rwe(_1);
 		if (playerCharCommentEntry == null)
 		{
 			return true;
@@ -55,15 +55,15 @@ public abstract class GamePlayerCompCommentBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024fkD(int _1, ulong _1, out int _1)
+	public bool _0024vpD(int _1, ulong _1, out int _1)
 	{
 		_1 = 0;
-		if (m_compCharacterBase._0024ahD(_1) == null)
+		if (m_compCharacterBase._0024qmD(_1) == null)
 		{
 			_1 = 3200;
 			return false;
 		}
-		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024XPe(_1);
+		PlayerCharCommentEntry playerCharCommentEntry = m_dcBase._0024Rwe(_1);
 		if (playerCharCommentEntry == null)
 		{
 			return true;
@@ -76,10 +76,10 @@ public abstract class GamePlayerCompCommentBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024FkD(int _1, out int _1)
+	public bool _0024VpD(int _1, out int _1)
 	{
 		_1 = 0;
-		if (m_compCharacterBase._0024ahD(_1) == null)
+		if (m_compCharacterBase._0024qmD(_1) == null)
 		{
 			_1 = 3200;
 			return false;
@@ -87,9 +87,9 @@ public abstract class GamePlayerCompCommentBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024gkD()
+	public bool _0024wpD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		return m_dcBase._0024xPe(dateTime);
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		return m_dcBase._0024rwe(dateTime);
 	}
 }

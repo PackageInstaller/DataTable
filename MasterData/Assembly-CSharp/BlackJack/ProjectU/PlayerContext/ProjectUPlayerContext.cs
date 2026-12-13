@@ -2186,12 +2186,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return;
 		}
-		m_gamePlayer._0024WjB(num);
+		m_gamePlayer._0024VkB(num);
 		TickPersistenceDataSave();
 		if (m_replay != null)
 		{
-			m_replay._0024xnb();
-			if (m_replay != null && m_replay.m_battle != null && m_replay.m_battle._0024UwA())
+			m_replay._0024ANb();
+			if (m_replay != null && m_replay.m_battle != null && m_replay.m_battle._0024wwA())
 			{
 				m_replay = null;
 			}
@@ -2207,7 +2207,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024Odb("LoadPlayerContextPersistenceData Failed, Error=" + ex);
+			DebugUtility._0024qdb("LoadPlayerContextPersistenceData Failed, Error=" + ex);
 		}
 	}
 
@@ -2233,15 +2233,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		try
 		{
-			if (m_nextSavePersistenceDataTime <= m_gamePlayer._0024Jpd())
+			if (m_nextSavePersistenceDataTime <= m_gamePlayer._0024NTd())
 			{
 				GameManager.Instance.StartCorutine(FlushPlayerContextPersistenceDataOnCorutine);
-				m_nextSavePersistenceDataTime = m_gamePlayer._0024Jpd().AddSeconds(30.0);
+				m_nextSavePersistenceDataTime = m_gamePlayer._0024NTd().AddSeconds(30.0);
 			}
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024Pdb("SavePlayerContextPersistenceData:{0}", ex);
+			DebugUtility._0024rdb("SavePlayerContextPersistenceData:{0}", ex);
 		}
 	}
 
@@ -2264,7 +2264,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		PlayerInfoInitReq playerInfoInitReq = new PlayerInfoInitReq();
 		foreach (BlackJack.ProjectU.Common.Components.Base.DataSection ds in m_dsList)
 		{
-			playerInfoInitReq.DataSectionIds.Add((int)ds._0024GkD());
+			playerInfoInitReq.DataSectionIds.Add((int)ds._0024WpD());
 			playerInfoInitReq.DataSectionVersions.Add(ds.ClientVersion);
 		}
 		return SendMessage(playerInfoInitReq);
@@ -2304,7 +2304,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return null;
 		}
-		return m_gamePlayer._0024HSd()?._0024AWc();
+		return m_gamePlayer._0024mxd()?._0024WAC();
 	}
 
 	public void LogDebug(string _1)
@@ -2324,7 +2324,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void LogErrorFormatEx(string _1, params object[] _1)
 	{
-		DebugUtility._0024Pdb(_1, _1);
+		DebugUtility._0024rdb(_1, _1);
 	}
 
 	protected void InitCommonLog()
@@ -2381,16 +2381,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public BattleBase OpenBattle(int _1, bool _1, BattleType _1 = BattleType.BattleType_None, bool _1 = false)
 	{
-		m_battleType = GamePlayer._0024gfd();
+		m_battleType = GamePlayer._0024iJd();
 		if (m_battleType == BattleType.BattleType_GMTest)
 		{
 			return OpenBattle4PVPOnline(_1, _1, _1);
 		}
-		m_battleBase = GamePlayer._0024jFd(m_battleType);
+		m_battleBase = GamePlayer._0024Lkd(m_battleType);
 		m_battleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
 		BattleInitInfo battleInitInfo = CreateBattleInitInfo(_1, _1, m_battleType);
-		bool flag = m_battleBase._0024YXC(battleInitInfo);
-		BattleLogManager.Instance.NewLog(m_gamePlayer._0024PeD(), m_battleBase._0024eYC().ID, m_battleBase._0024mwA().m_randomSeed);
+		bool flag = m_battleBase._0024ACd(battleInitInfo);
+		BattleLogManager.Instance.NewLog(m_gamePlayer._0024ojD(), m_battleBase._0024gdd().ID, m_battleBase._0024NwA().m_randomSeed);
 		if (!flag)
 		{
 			throw new NullReferenceException($"[BattleInitFailException] 战斗初始化失败，关卡ID：{_1}");
@@ -2400,10 +2400,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public BattleBase OpenBattle(BattleBase _1)
 	{
-		m_battleType = GamePlayer._0024gfd();
+		m_battleType = GamePlayer._0024iJd();
 		m_battleBase = _1;
-		m_battleSceneInfo = m_battleBase._0024eYC();
-		BattleLogManager.Instance.NewLog(m_gamePlayer._0024PeD(), m_battleBase._0024eYC().ID, m_battleBase._0024mwA().m_randomSeed);
+		m_battleSceneInfo = m_battleBase._0024gdd();
+		BattleLogManager.Instance.NewLog(m_gamePlayer._0024ojD(), m_battleBase._0024gdd().ID, m_battleBase._0024NwA().m_randomSeed);
 		return m_battleBase;
 	}
 
@@ -2415,10 +2415,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			m_randomSeed = _1.battleRecord.m_randomSeed
 		};
 		m_battleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.battleRecord.m_battleSceneId);
-		m_battleBase._0024LwA(_1.battleRecord, _1: false, _1.skipPreCutScene, _1.skipPostCutScene, _1: true);
-		m_battleBase._0024vyC().NeedWaitView = !_1;
+		m_battleBase._0024nwA(_1.battleRecord, _1: false, _1.skipPreCutScene, _1.skipPostCutScene, _1: true);
+		m_battleBase._0024xCd().NeedWaitView = !_1;
 		m_battleType = _1.battleType;
-		BattleInitInfo battleInitInfo = BattleInitInfoHelper._0024iYA(_1.battleRecord, m_battleSceneInfo, m_gamePlayer._0024ofd(), m_gamePlayer._0024Ofd(), battleBeginInfo, _1.skipPreCutScene, _1.skipPostCutScene);
+		BattleInitInfo battleInitInfo = BattleInitInfoHelper._0024jYA(_1.battleRecord, m_battleSceneInfo, m_gamePlayer._0024qJd(), m_gamePlayer._0024QJd(), battleBeginInfo, _1.skipPreCutScene, _1.skipPostCutScene);
 		if (_1.battleType == BattleType.BattleType_PeakArenaLobby && _1.pvpLobbyReport != null && _1.pvpLobbyReport.ReportInfo != null)
 		{
 			foreach (KeyValuePair<GameInitParamType, int> item in _1.pvpLobbyReport.ReportInfo.BattleParamExt)
@@ -2426,8 +2426,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				battleInitInfo.m_battleParamExts.set_Item(item.Key, item.Value);
 			}
 		}
-		bool flag = m_battleBase._0024YXC(battleInitInfo);
-		BattleLogManager.Instance.NewLog(m_gamePlayer._0024PeD(), m_battleBase._0024eYC().ID, m_battleBase._0024mwA().m_randomSeed);
+		bool flag = m_battleBase._0024ACd(battleInitInfo);
+		BattleLogManager.Instance.NewLog(m_gamePlayer._0024ojD(), m_battleBase._0024gdd().ID, m_battleBase._0024NwA().m_randomSeed);
 		if (!flag)
 		{
 			throw new NullReferenceException($"[BattleInitFailException] BattleReplayContext 战斗初始化失败，关卡ID：{_1.battleRecord.m_battleSceneId}");
@@ -2437,28 +2437,28 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public BattleFormationArchiveType GetFormationArchiveType()
 	{
-		BattleType battleType = GamePlayer._0024gfd();
-		bool flag = m_gamePlayer != null && m_gamePlayer._0024Rfd() != 0;
+		BattleType battleType = GamePlayer._0024iJd();
+		bool flag = m_gamePlayer != null && m_gamePlayer._0024TJd() != 0;
 		switch (battleType)
 		{
 		case BattleType.BattleType_SecretsCreateLife:
 			if (m_gamePlayer != null)
 			{
-				int num = m_gamePlayer._0024Gfd(0);
+				int num = m_gamePlayer._0024IJd(0);
 				return GetBattleFormationArchiveTypeBySecrets(SecretsCopyType.SecretsCopyType_CreateLife, num, flag);
 			}
 			break;
 		case BattleType.BattleType_SecretsSpiritLight:
 			if (m_gamePlayer != null)
 			{
-				int num2 = m_gamePlayer._0024Gfd(0);
+				int num2 = m_gamePlayer._0024IJd(0);
 				return GetBattleFormationArchiveTypeBySecrets(SecretsCopyType.SecretsCopyType_SpiritLight, num2, flag);
 			}
 			break;
 		case BattleType.BattleType_JiuruTower:
 			if (m_gamePlayer != null)
 			{
-				JiuruTowerType jiuruTowerType = (JiuruTowerType)m_gamePlayer._0024Gfd(0);
+				JiuruTowerType jiuruTowerType = (JiuruTowerType)m_gamePlayer._0024IJd(0);
 				return GetJiuruTowerBattleFormationArchiveType(jiuruTowerType);
 			}
 			break;
@@ -2482,7 +2482,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (m_gamePlayer != null)
 		{
-			SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = m_gamePlayer._0024LSD(_1, _1);
+			SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = m_gamePlayer._0024dyD(_1, _1);
 			if (!_1)
 			{
 				return secretsDailyCopyCalcConfigInfo.m_pveArchiveType;
@@ -2514,8 +2514,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			Debug.Log("[Error] ProjectUPlayerContext m_battleSceneInfo = null");
 			return null;
 		}
-		BattleType battleType = m_gamePlayer._0024gfd();
-		if (battleType._0024feb())
+		BattleType battleType = m_gamePlayer._0024iJd();
+		if (battleType._0024Geb())
 		{
 			return null;
 		}
@@ -2530,18 +2530,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			return recommendFormationOfBossBattleEx;
 		}
 		BattleFormationArchiveType formationArchiveType = GetFormationArchiveType();
-		return m_gamePlayer._0024kpd(battleType, formationArchiveType, m_battleSceneInfo, BattleCamp.Attack, out _1);
+		return m_gamePlayer._0024oTd(battleType, formationArchiveType, m_battleSceneInfo, BattleCamp.Attack, out _1);
 	}
 
 	private Dictionary<int, Grid2D> GetRecommendFormationOfBossBattleEx()
 	{
-		BattleType battleType = m_gamePlayer._0024gfd();
+		BattleType battleType = m_gamePlayer._0024iJd();
 		if (m_battleSceneInfo == null || battleType != BattleType.BattleType_BossChallengeEx)
 		{
 			return null;
 		}
-		int num = m_gamePlayer._0024Gfd(0);
-		IEnumerable<int> enumerable = m_gamePlayer._0024IfD(num);
+		int num = m_gamePlayer._0024IJd(0);
+		IEnumerable<int> enumerable = m_gamePlayer._0024hkD(num);
 		if (enumerable == null || enumerable.Count() == 0)
 		{
 			return null;
@@ -2564,7 +2564,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private Dictionary<int, Grid2D> GetRecommendFormationOfSkillEffectPreview()
 	{
-		BattleType battleType = m_gamePlayer._0024gfd();
+		BattleType battleType = m_gamePlayer._0024iJd();
 		if (m_battleSceneInfo == null || battleType != BattleType.BattleType_SkillEffectPreview)
 		{
 			return null;
@@ -2576,7 +2576,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Dictionary<int, Grid2D> dictionary = new Dictionary<int, Grid2D>();
 		ConfActorPose confActorPose = m_battleSceneInfo.AttackTeamFormationGrids.get_Item(0);
 		Grid2D value = new Grid2D(confActorPose.X, confActorPose.Y);
-		int key = m_gamePlayer._0024Gfd(0);
+		int key = m_gamePlayer._0024IJd(0);
 		dictionary.Add(key, value);
 		return dictionary;
 	}
@@ -2588,7 +2588,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			Debug.Log("[Error] ProjectUPlayerContext m_battleSceneInfo = null");
 			return EnumerableEmptyRefs.EmptyFaBaoInstanceInfos;
 		}
-		if (!GamePlayer._0024OnD(m_battleSceneInfo.ID))
+		if (!GamePlayer._0024ESD(m_battleSceneInfo.ID))
 		{
 			return EnumerableEmptyRefs.EmptyFaBaoInstanceInfos;
 		}
@@ -2600,15 +2600,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in configDataFaBaoCarry.CarrySlots)
 		{
-			int num = m_gamePlayer._0024onD(carrySlot.SlotId);
-			IFaBaoActor faBaoActor = m_gamePlayer._0024GnD(num);
-			if (faBaoActor == null || !faBaoActor._0024wjC())
+			int num = m_gamePlayer._0024eSD(carrySlot.SlotId);
+			IFaBaoActor faBaoActor = m_gamePlayer._0024WsD(num);
+			if (faBaoActor == null || !faBaoActor._0024SNC())
 			{
 				list.Add(null);
 			}
 			else
 			{
-				list.Add(faBaoActor._0024WKd());
+				list.Add(faBaoActor._0024Zpd());
 			}
 		}
 		return list;
@@ -2621,19 +2621,19 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			Debug.Log("[Error] ProjectUPlayerContext m_battleSceneInfo = null");
 			return null;
 		}
-		if (!GamePlayer._0024hXD(m_battleSceneInfo.ID))
+		if (!GamePlayer._0024fde(m_battleSceneInfo.ID))
 		{
 			return null;
 		}
-		return GamePlayer._0024bwd();
+		return GamePlayer._0024lAD();
 	}
 
 	public List<CharInstanceInfo> GetOwnedCharacters()
 	{
 		List<CharInstanceInfo> list = new List<CharInstanceInfo>();
-		foreach (IStaticActor item in m_gamePlayer._0024AhD())
+		foreach (IStaticActor item in m_gamePlayer._0024QmD())
 		{
-			list.Add(item._0024oGD());
+			list.Add(item._0024MLD());
 		}
 		return list;
 	}
@@ -2647,47 +2647,47 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private BattleInitInfo CreateBattleInitInfo(bool _1, bool _1, BattleType _1 = BattleType.BattleType_None)
 	{
-		m_battleType = GamePlayer._0024gfd();
+		m_battleType = GamePlayer._0024iJd();
 		if (m_battleType == BattleType.BattleType_None && _1 != BattleType.BattleType_None)
 		{
 			m_battleType = _1;
 		}
 		List<PlayerTeamBattleFormationInfo> list = CreateBattleTeamFormationInfos();
-		m_gamePlayer._0024dFd(m_battleType, list, out var _2, out var _3);
-		m_gamePlayer._0024CFd(m_battleType, list, out var _4, out var _5);
-		PlayerEnvironmentInfo playerEnvironmentInfo = m_gamePlayer._0024BFd(m_battleType, m_gamePlayer._0024hfd());
+		m_gamePlayer._0024Fkd(m_battleType, list, out var _2, out var _3);
+		m_gamePlayer._0024fkd(m_battleType, list, out var _4, out var _5);
+		PlayerEnvironmentInfo playerEnvironmentInfo = m_gamePlayer._0024ekd(m_battleType, m_gamePlayer._0024jJd());
 		List<PlayerEnvironmentInfo> list2 = new List<PlayerEnvironmentInfo>();
 		if (playerEnvironmentInfo != null)
 		{
 			list2.Add(playerEnvironmentInfo);
 		}
-		IEnumerable<int> enumerable = m_gamePlayer._0024cFd(m_battleType, m_gamePlayer._0024hfd());
-		m_gamePlayer._0024DFd(m_battleType, out var _6, out var _7, out var _8, out var _9);
+		IEnumerable<int> enumerable = m_gamePlayer._0024Ekd(m_battleType, m_gamePlayer._0024jJd());
+		m_gamePlayer._0024gkd(m_battleType, out var _6, out var _7, out var _8, out var _9);
 		BattleBeginInfo battleBeginInfo = new BattleBeginInfo
 		{
-			m_randomSeed = m_gamePlayer._0024ifd()
+			m_randomSeed = m_gamePlayer._0024kJd()
 		};
 		if (_1 == BattleType.BattleType_None && battleBeginInfo.m_randomSeed == 0)
 		{
 			battleBeginInfo.m_randomSeed = UnityEngine.Random.Range(1, int.MaxValue);
 		}
 		Debug.Log($"ProjectUPlayerContext::CreateBattleInitInfo randomSeed:{battleBeginInfo.m_randomSeed}");
-		BattleInitInfo battleInitInfo = BattleInitInfoHelper._0024IYA(m_battleSceneInfo, list, battleBeginInfo, m_gamePlayer._0024ofd(), m_gamePlayer._0024Ofd(), list2, _2, _3, _4, _5, enumerable, _6, _7, _8, _9, _1, _1);
+		BattleInitInfo battleInitInfo = BattleInitInfoHelper._0024JYA(m_battleSceneInfo, list, battleBeginInfo, m_gamePlayer._0024qJd(), m_gamePlayer._0024QJd(), list2, _2, _3, _4, _5, enumerable, _6, _7, _8, _9, _1, _1);
 		battleInitInfo.m_battleType = m_battleType;
 		if (m_battleType == BattleType.BattleType_RelicBattle)
 		{
-			int item = m_gamePlayer._0024Gfd(0);
-			int item2 = m_gamePlayer._0024Gfd(1);
-			int item3 = m_gamePlayer._0024Gfd(3);
+			int item = m_gamePlayer._0024IJd(0);
+			int item2 = m_gamePlayer._0024IJd(1);
+			int item3 = m_gamePlayer._0024IJd(3);
 			battleInitInfo.m_battleParams.Add(item);
 			battleInitInfo.m_battleParams.Add(item2);
 			battleInitInfo.m_battleParams.Add(item3);
 		}
 		else if (m_battleType == BattleType.BattleType_GDTribulation)
 		{
-			int item4 = m_gamePlayer._0024Gfd(0);
-			int item5 = m_gamePlayer._0024Gfd(1);
-			if (m_gamePlayer._0024Xsd(m_battleSceneInfo, out var _10, out var _))
+			int item4 = m_gamePlayer._0024IJd(0);
+			int item5 = m_gamePlayer._0024IJd(1);
+			if (m_gamePlayer._0024Bxd(m_battleSceneInfo, out var _10, out var _))
 			{
 				battleInitInfo.m_battleParams.Add(item4);
 				battleInitInfo.m_battleParams.Add(item5);
@@ -2696,32 +2696,32 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		else if (m_battleType == BattleType.BattleType_CTriditionalStyle)
 		{
-			int item6 = m_gamePlayer._0024Gfd(0);
-			int item7 = m_gamePlayer._0024Gfd(1);
-			int item8 = m_gamePlayer._0024Gfd(3);
+			int item6 = m_gamePlayer._0024IJd(0);
+			int item7 = m_gamePlayer._0024IJd(1);
+			int item8 = m_gamePlayer._0024IJd(3);
 			battleInitInfo.m_battleParams.Add(item6);
 			battleInitInfo.m_battleParams.Add(item7);
 			battleInitInfo.m_battleParams.Add(item8);
 		}
 		else if (m_battleType == BattleType.BattleType_SixXuanXu)
 		{
-			battleInitInfo.m_battleParams.AddRange(m_gamePlayer._0024hfd());
+			battleInitInfo.m_battleParams.AddRange(m_gamePlayer._0024jJd());
 		}
 		return battleInitInfo;
 	}
 
 	private BattleBase OpenBattle4PVPOnline(int _1, bool _1, BattleType _1)
 	{
-		m_battleType = GamePlayer._0024gfd();
-		m_battleBase = GamePlayer._0024jFd(m_battleType);
+		m_battleType = GamePlayer._0024iJd();
+		m_battleBase = GamePlayer._0024Lkd(m_battleType);
 		m_battleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
 		BattleBeginInfo battleBeginInfo = new BattleBeginInfo
 		{
-			m_randomSeed = m_gamePlayer._0024ifd()
+			m_randomSeed = m_gamePlayer._0024kJd()
 		};
-		BattleInitInfo battleInitInfo = BattleInitInfoHelper._0024IYA(m_battleSceneInfo, CreateBattlePVPTeamFormationInfos(), battleBeginInfo, null, null, null, null, null, null, null, null, null, null, null, null, _1);
+		BattleInitInfo battleInitInfo = BattleInitInfoHelper._0024JYA(m_battleSceneInfo, CreateBattlePVPTeamFormationInfos(), battleBeginInfo, null, null, null, null, null, null, null, null, null, null, null, null, _1);
 		battleInitInfo.m_battleType = m_battleType;
-		m_battleBase._0024YXC(battleInitInfo);
+		m_battleBase._0024ACd(battleInitInfo);
 		return m_battleBase;
 	}
 
@@ -2731,7 +2731,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Dictionary<int, Grid2D> recommendFormationCharIds = GetRecommendFormationCharIds(out var _);
 		if (recommendFormationCharIds != null)
 		{
-			IEnumerable<int> enumerable = m_gamePlayer._0024Tfd(m_battleType);
+			IEnumerable<int> enumerable = m_gamePlayer._0024VJd(m_battleType);
 			if (enumerable != null)
 			{
 				foreach (KeyValuePair<int, Grid2D> item in recommendFormationCharIds)
@@ -2744,7 +2744,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			}
 			if (20202500 == m_battleSceneInfo.ID)
 			{
-				Dictionary<int, Grid2D> dictionary = m_battleSceneInfo._0024fnA(BattleTeamType.TeamA);
+				Dictionary<int, Grid2D> dictionary = m_battleSceneInfo._0024JnA(BattleTeamType.TeamA);
 				foreach (KeyValuePair<int, Grid2D> item2 in recommendFormationCharIds)
 				{
 					if (!dictionary.ContainsValue(item2.Value))
@@ -2762,15 +2762,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<PlayerTeamBattleFormationInfo> list = new List<PlayerTeamBattleFormationInfo>();
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = new PlayerTeamBattleFormationInfo
 		{
-			m_playerCtxKey = m_gamePlayer._0024PeD(),
+			m_playerCtxKey = m_gamePlayer._0024ojD(),
 			m_playerInfo = new FormationPlayerInfo
 			{
-				UserId = m_gamePlayer._0024PeD(),
-				Name = m_gamePlayer._0024UdD(),
-				Level = m_gamePlayer._0024VdD(),
-				HeadIcon = m_gamePlayer._0024XdD(),
-				EquipTitleId = m_gamePlayer._0024QSD(),
-				BattleShowIcon = m_gamePlayer._0024zdD()
+				UserId = m_gamePlayer._0024ojD(),
+				Name = m_gamePlayer._0024tiD(),
+				Level = m_gamePlayer._0024uiD(),
+				HeadIcon = m_gamePlayer._0024wiD(),
+				EquipTitleId = m_gamePlayer._0024iyD(),
+				BattleShowIcon = m_gamePlayer._0024XiD()
 			},
 			m_battleCamp = BattleCamp.Attack,
 			m_controllerId = ControllerId.ControllerId_AttackPlayer0
@@ -2779,12 +2779,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (recommendFormationCharIds != null)
 		{
 			List<int> currentBattleIgnoreCharIds = GetCurrentBattleIgnoreCharIds();
-			int num = GamePlayer._0024EFd(m_battleSceneInfo);
-			IEnumerable<IStaticActor> enumerable = GamePlayer._0024OhD(m_battleSceneInfo.AttackStaticActorPoolId, num)._0024Lld();
+			int num = GamePlayer._0024hkd(m_battleSceneInfo);
+			IEnumerable<IStaticActor> enumerable = GamePlayer._0024EMD(m_battleSceneInfo.AttackStaticActorPoolId, num)._0024OPd();
 			foreach (KeyValuePair<int, Grid2D> item3 in recommendFormationCharIds)
 			{
 				int key = item3.Key;
-				if (GamePlayer._0024lsd(LockedGameFunction.LockedGameFunction_CharacterLock, key) || currentBattleIgnoreCharIds.Contains(key))
+				if (GamePlayer._0024pWd(LockedGameFunction.LockedGameFunction_CharacterLock, key) || currentBattleIgnoreCharIds.Contains(key))
 				{
 					continue;
 				}
@@ -2793,7 +2793,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				{
 					foreach (IStaticActor item4 in enumerable)
 					{
-						if (item4._0024QeC() == key)
+						if (item4._0024MIC() == key)
 						{
 							staticActor = item4;
 							break;
@@ -2804,7 +2804,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				{
 					continue;
 				}
-				CharInstanceInfo charInstanceInfo = staticActor._0024oGD();
+				CharInstanceInfo charInstanceInfo = staticActor._0024MLD();
 				if (charInstanceInfo != null)
 				{
 					PlayerTeamBattleFormationInfo.Item item = new PlayerTeamBattleFormationInfo.Item
@@ -2812,7 +2812,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 						m_charIntanceInfo = charInstanceInfo,
 						m_actionValue = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(key).InitActionValue
 					};
-					if (Grid2D._0024afb(item3.Value, Grid2D.Null))
+					if (Grid2D._0024Bfb(item3.Value, Grid2D.Null))
 					{
 						item.m_location = item3.Value;
 					}
@@ -2837,17 +2837,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		playerTeamBattleFormationInfo.m_fabaoCarryId = GetFabaoCarryId();
 		playerTeamBattleFormationInfo.m_controllerId = ControllerId.ControllerId_AttackPlayer0;
 		playerTeamBattleFormationInfo.m_huanShouItem = GetRecommendHuanShouItem();
-		ISouShenProviderForBattle souShenProviderForBattle = m_gamePlayer._0024HFd(m_battleType);
-		if (souShenProviderForBattle != null && souShenProviderForBattle._0024UFd(m_battleType))
+		ISouShenProviderForBattle souShenProviderForBattle = m_gamePlayer._0024kkd(m_battleType);
+		if (souShenProviderForBattle != null && souShenProviderForBattle._0024xkd(m_battleType))
 		{
-			souShenProviderForBattle._0024vFd(m_battleType, playerTeamBattleFormationInfo);
+			souShenProviderForBattle._0024Xkd(m_battleType, playerTeamBattleFormationInfo);
 		}
-		ICustomizedFaBaoProviderForBattle customizedFaBaoProviderForBattle = m_gamePlayer._0024IFd(m_battleType);
-		if (customizedFaBaoProviderForBattle != null && customizedFaBaoProviderForBattle._0024yFd(m_battleType))
+		ICustomizedFaBaoProviderForBattle customizedFaBaoProviderForBattle = m_gamePlayer._0024lkd(m_battleType);
+		if (customizedFaBaoProviderForBattle != null && customizedFaBaoProviderForBattle._0024AKd(m_battleType))
 		{
-			customizedFaBaoProviderForBattle._0024YFd(m_battleType, playerTeamBattleFormationInfo);
+			customizedFaBaoProviderForBattle._0024bKd(m_battleType, playerTeamBattleFormationInfo);
 		}
-		if (m_gamePlayer._0024PnD(m_battleSceneInfo.ID, out var _2))
+		if (m_gamePlayer._0024FSD(m_battleSceneInfo.ID, out var _2))
 		{
 			playerTeamBattleFormationInfo.m_fabaoAttachEnergyId = _2;
 		}
@@ -2856,20 +2856,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			playerTeamBattleFormationInfo.m_reforceItems.AddRange();
 		}
 		list.Add(playerTeamBattleFormationInfo);
-		if (souShenProviderForBattle != null && souShenProviderForBattle._0024UFd(m_battleType) && souShenProviderForBattle._0024wFd(m_battleType))
+		if (souShenProviderForBattle != null && souShenProviderForBattle._0024xkd(m_battleType) && souShenProviderForBattle._0024Ykd(m_battleType))
 		{
 			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = new PlayerTeamBattleFormationInfo();
 			playerTeamBattleFormationInfo2.m_playerCtxKey = "0";
 			playerTeamBattleFormationInfo2.m_battleCamp = BattleCamp.Defend;
 			playerTeamBattleFormationInfo2.m_controllerId = ControllerId.ControllerId_DefendPlayer0;
-			souShenProviderForBattle._0024WFd(m_battleType, playerTeamBattleFormationInfo2);
+			souShenProviderForBattle._0024zkd(m_battleType, playerTeamBattleFormationInfo2);
 			list.Add(playerTeamBattleFormationInfo2);
 		}
 		switch (m_battleType)
 		{
 		case BattleType.BattleType_ArenaAttack:
 		{
-			ArenaBattleInfo arenaBattleInfo = GamePlayer._0024GBD();
+			ArenaBattleInfo arenaBattleInfo = GamePlayer._0024fGD();
 			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo4 = new PlayerTeamBattleFormationInfo
 			{
 				m_playerCtxKey = arenaBattleInfo.Snapshot.PlayerInfo.UserId,
@@ -2892,7 +2892,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		case BattleType.BattleType_GuildBattleAttack:
 		{
-			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = GamePlayer._0024BVD();
+			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = GamePlayer._0024tAe();
 			if (guildBattleAttackBattleInfo != null)
 			{
 				_ = guildBattleAttackBattleInfo.AttackIndexInfo.AttackCharacterKilledSet;
@@ -2912,14 +2912,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 					m_battleCamp = BattleCamp.Defend,
 					m_controllerId = ControllerId.ControllerId_DefendPlayer0
 				};
-				playerTeamBattleFormationInfo5.m_members.AddRange(GuildBattleHelper._0024wIb(guildBattleAttackBattleInfo));
+				playerTeamBattleFormationInfo5.m_members.AddRange(GuildBattleHelper._0024YIb(guildBattleAttackBattleInfo));
 				list.Add(playerTeamBattleFormationInfo5);
 			}
 			break;
 		}
 		case BattleType.BattleType_GuildBattlePveHero:
 		{
-			GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = GamePlayer._0024DVD();
+			GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = GamePlayer._0024vAe();
 			if (guildBattlePVEBattleInfo != null || guildBattlePVEBattleInfo.ActorDetailInfos != null)
 			{
 				PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo3 = new PlayerTeamBattleFormationInfo
@@ -2949,7 +2949,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			AddAbysslChallengeNewHardAttackTeamFormation(playerTeamBattleFormationInfo);
 			break;
 		case BattleType.BattleType_GDTribulation:
-			m_gamePlayer._0024xsd(playerTeamBattleFormationInfo, m_battleSceneInfo);
+			m_gamePlayer._0024bxd(playerTeamBattleFormationInfo, m_battleSceneInfo);
 			break;
 		}
 		PostHandleReinforceItems(playerTeamBattleFormationInfo);
@@ -2958,7 +2958,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void AddSBSectDefenderTeamFormation(List<PlayerTeamBattleFormationInfo> _1)
 	{
-		if (GamePlayer._0024MVd(out var _2, out var _3))
+		if (GamePlayer._0024WaD(out var _2, out var _3))
 		{
 			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = new PlayerTeamBattleFormationInfo();
 			playerTeamBattleFormationInfo.m_playerCtxKey = "0";
@@ -2975,7 +2975,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void AddSBSectDefenderTeamFormationOfDefenceTest(List<PlayerTeamBattleFormationInfo> _1)
 	{
-		if (GamePlayer._0024PVd(out var _2, out var _3))
+		if (GamePlayer._0024ZaD(out var _2, out var _3))
 		{
 			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = new PlayerTeamBattleFormationInfo();
 			playerTeamBattleFormationInfo.m_playerCtxKey = "0";
@@ -2997,12 +2997,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			num = _1.m_members.get_Item(_1.m_members.Count - 1).m_actionValue + 1;
 		}
-		foreach (PlayerTeamBattleFormationInfo.Item item in GamePlayer._0024yQd(num))
+		foreach (PlayerTeamBattleFormationInfo.Item item in GamePlayer._0024cVd(num))
 		{
 			_ = item;
 			_1.m_members.Clear();
 		}
-		foreach (PlayerTeamBattleFormationInfo.Item item2 in GamePlayer._0024yQd(num))
+		foreach (PlayerTeamBattleFormationInfo.Item item2 in GamePlayer._0024cVd(num))
 		{
 			_1.m_members.Add(item2);
 		}
@@ -3012,7 +3012,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		_1.m_members.Clear();
 		int num = 1;
-		foreach (PlayerTeamBattleFormationInfo.Item item in GamePlayer._0024NRd(num))
+		foreach (PlayerTeamBattleFormationInfo.Item item in GamePlayer._0024Rwd(num))
 		{
 			_1.m_members.Add(item);
 		}
@@ -3027,7 +3027,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int count = m_battleSceneInfo.AttackTeamFormationGrids.Count;
 		List<PlayerTeamBattleFormationInfo.Item> list = new List<PlayerTeamBattleFormationInfo.Item>();
 		int num = 1;
-		foreach (PlayerTeamBattleFormationInfo.Item item in GamePlayer._0024mod(num))
+		foreach (PlayerTeamBattleFormationInfo.Item item in GamePlayer._0024qSd(num))
 		{
 			if (list.Count < count && item.m_charIntanceInfo != null)
 			{
@@ -3075,15 +3075,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		PlayerTeamBattleFormationInfo item = new PlayerTeamBattleFormationInfo
 		{
-			m_playerCtxKey = m_gamePlayer._0024PeD(),
+			m_playerCtxKey = m_gamePlayer._0024ojD(),
 			m_playerInfo = new FormationPlayerInfo
 			{
-				UserId = m_gamePlayer._0024PeD(),
-				Name = m_gamePlayer._0024UdD(),
-				Level = m_gamePlayer._0024VdD(),
-				HeadIcon = m_gamePlayer._0024XdD(),
-				EquipTitleId = m_gamePlayer._0024QSD(),
-				BattleShowIcon = m_gamePlayer._0024zdD()
+				UserId = m_gamePlayer._0024ojD(),
+				Name = m_gamePlayer._0024tiD(),
+				Level = m_gamePlayer._0024uiD(),
+				HeadIcon = m_gamePlayer._0024wiD(),
+				EquipTitleId = m_gamePlayer._0024iyD(),
+				BattleShowIcon = m_gamePlayer._0024XiD()
 			},
 			m_battleCamp = BattleCamp.Attack,
 			m_controllerId = ControllerId.ControllerId_AttackPlayer0
@@ -3122,7 +3122,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				return new Battle4MultiPlayer(_1.battleType);
 			}
-			return GamePlayer._0024jFd(_1.battleType);
+			return GamePlayer._0024Lkd(_1.battleType);
 		case BattleType.BattleType_ArenaBattle:
 			return new Battle4MultiPlayer(_1.battleType);
 		case BattleType.BattleType_SelfBuildSect:
@@ -3136,7 +3136,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		case BattleType.BattleType_SixXuanXu:
 			return new Battle4SixXuanXu((_1.battleRecord != null) ? _1.battleRecord.m_extraInfo : null);
 		default:
-			return GamePlayer._0024jFd(_1.battleType);
+			return GamePlayer._0024Lkd(_1.battleType);
 		}
 	}
 
@@ -3145,7 +3145,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		bool result = false;
 		if (m_gamePlayer != null)
 		{
-			IEnumerable<int> enumerable = m_gamePlayer._0024Tfd(m_battleType);
+			IEnumerable<int> enumerable = m_gamePlayer._0024VJd(m_battleType);
 			if (enumerable != null && enumerable.Contains(_1))
 			{
 				result = true;
@@ -3156,7 +3156,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public IEnumerable<int> GetFormationIgnoreCharIds()
 	{
-		return m_gamePlayer._0024Tfd(m_battleType);
+		return m_gamePlayer._0024VJd(m_battleType);
 	}
 
 	private int GetFabaoCarryId()
@@ -3166,21 +3166,21 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			Debug.Log("[Error] ProjectUPlayerContext m_battleSceneInfo = null");
 			return 0;
 		}
-		if (GamePlayer._0024OnD(m_battleSceneInfo.ID))
+		if (GamePlayer._0024ESD(m_battleSceneInfo.ID))
 		{
-			return GamePlayer._0024cRd();
+			return GamePlayer._0024gwd();
 		}
 		return 0;
 	}
 
 	public bool IsFormationConfirm(ControllerId _1)
 	{
-		return m_battleBase._0024DtC(_1);
+		return m_battleBase._0024gXC(_1);
 	}
 
 	public bool FormationConfirm(ControllerId _1, out int _1)
 	{
-		if (!m_battleBase._0024QtC(_1, out _1))
+		if (!m_battleBase._0024tXC(_1, out _1))
 		{
 			return false;
 		}
@@ -3188,12 +3188,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.FormationConfirm(_1, out _1);
 		}
-		return m_battleBase._0024qtC(_1, out _1);
+		return m_battleBase._0024SXC(_1, out _1);
 	}
 
 	public bool CancelFormationConfirm(ControllerId _1, out int _1)
 	{
-		if (!m_battleBase._0024LSC(_1, out _1))
+		if (!m_battleBase._0024oxC(_1, out _1))
 		{
 			return false;
 		}
@@ -3201,7 +3201,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.CancelFormationConfirm(_1, out _1);
 		}
-		return m_battleBase._0024lSC(_1, out _1);
+		return m_battleBase._0024NxC(_1, out _1);
 	}
 
 	public BattleBase GetCurBattle()
@@ -3211,7 +3211,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SetPlayerActorInFormation(ControllerId _1, CharInstanceInfo _1, Grid2D _1, out int _1)
 	{
-		if (!m_battleBase._0024GtC(_1, _1, _1, out _1))
+		if (!m_battleBase._0024jXC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -3219,12 +3219,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.SetPlayerActorInFormation(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024gtC(_1, _1, _1, out _1);
+		return m_battleBase._0024IXC(_1, _1, _1, out _1);
 	}
 
 	public bool MovePlayerActorInFormation(ControllerId _1, int _1, Grid2D _1, out int _1)
 	{
-		if (!m_battleBase._0024ItC(_1, _1, _1, out _1))
+		if (!m_battleBase._0024lXC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -3232,12 +3232,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.MovePlayerActorInFormation(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024itC(_1, _1, _1, out _1);
+		return m_battleBase._0024KXC(_1, _1, _1, out _1);
 	}
 
 	public bool RemovePlayerActorInFormation(ControllerId _1, int _1, out int _1)
 	{
-		if (!m_battleBase._0024KtC(_1, _1, out _1))
+		if (!m_battleBase._0024nXC(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -3245,7 +3245,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.RemovePlayerActorInFormation(_1, _1, out _1);
 		}
-		return m_battleBase._0024ktC(_1, _1, out _1);
+		return m_battleBase._0024MXC(_1, _1, out _1);
 	}
 
 	public bool ManualActionCtxMakeSetTrusteeship(ControllerId _1, bool _1, out int _1)
@@ -3254,7 +3254,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxMakeSetTrusteeship(_1, _1, out _1);
 		}
-		m_battleBase._0024jWA(_1, _1);
+		m_battleBase._0024KWA(_1, _1);
 		_1 = 0;
 		return true;
 	}
@@ -3265,7 +3265,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxMakeCastSkill(_1, _1, _1, _1, _1, _1, out _1);
 		}
-		return m_battleBase._0024hWA(_1, _1, _1, _1, _1, _1, out _1, _1, _1);
+		return m_battleBase._0024IWA(_1, _1, _1, _1, _1, _1, out _1, _1, _1);
 	}
 
 	public bool ManualActionCtxMakeWait(ControllerId _1, int _1, Grid2D _1, bool _1, out int _1, uint _1 = 0u)
@@ -3274,42 +3274,42 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxMakeWait(_1, _1, _1, out _1, _1);
 		}
-		return m_battleBase._0024iWA(_1, _1, _1, _1, out _1);
+		return m_battleBase._0024JWA(_1, _1, _1, _1, out _1);
 	}
 
 	public bool SetFaBaoActorInFormation(ControllerId _1, FaBaoInstanceInfo _1, int _1, out int _1)
 	{
-		if (!m_battleBase._0024LtC(_1, _1, _1, out _1))
+		if (!m_battleBase._0024oXC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
 		if (CurBattleIsOnline())
 		{
-			DebugUtility._0024Pdb("SetFaBaoActorInFormation not support online");
+			DebugUtility._0024rdb("SetFaBaoActorInFormation not support online");
 			_1 = 1091;
 			return false;
 		}
-		return m_battleBase._0024ltC(_1, _1, _1, out _1);
+		return m_battleBase._0024NXC(_1, _1, _1, out _1);
 	}
 
 	public bool RemoveFaBaoActorInFormation(ControllerId _1, int _1, out int _1)
 	{
-		if (!m_battleBase._0024MtC(_1, _1, out _1))
+		if (!m_battleBase._0024pXC(_1, _1, out _1))
 		{
 			return false;
 		}
 		if (CurBattleIsOnline())
 		{
-			DebugUtility._0024Pdb("RemoveFaBaoActorInFormation not support online");
+			DebugUtility._0024rdb("RemoveFaBaoActorInFormation not support online");
 			_1 = 1091;
 			return false;
 		}
-		return m_battleBase._0024mtC(_1, _1, out _1);
+		return m_battleBase._0024OXC(_1, _1, out _1);
 	}
 
 	public bool SetReInforceActorInFormation(ControllerId _1, int _1, int _1, int _1, int _1, out int _1)
 	{
-		if (!m_battleBase._0024NtC(_1, _1, _1, _1, _1, out _1))
+		if (!m_battleBase._0024qXC(_1, _1, _1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -3317,12 +3317,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.SetReInforceActorInFormation(_1, _1, _1, _1, _1, out _1);
 		}
-		return m_battleBase._0024ntC(_1, _1, _1, _1, _1, out _1);
+		return m_battleBase._0024PXC(_1, _1, _1, _1, _1, out _1);
 	}
 
 	public bool RemoveReInforceActorInFormation(ControllerId _1, int _1, int _1, out int _1)
 	{
-		if (!m_battleBase._0024OtC(_1, _1, _1, out _1))
+		if (!m_battleBase._0024rXC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -3330,12 +3330,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.RemoveReInforceActorInFormation(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024otC(_1, _1, _1, out _1);
+		return m_battleBase._0024QXC(_1, _1, _1, out _1);
 	}
 
 	public bool MoveReInforceActorInFormation(ControllerId _1, int _1, int _1, out int _1)
 	{
-		if (!m_battleBase._0024PtC(_1, _1, _1, out _1))
+		if (!m_battleBase._0024sXC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -3343,18 +3343,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.MoveReInforceActorInFormation(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024ptC(_1, _1, _1, out _1);
+		return m_battleBase._0024RXC(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxMakeCastFaBaoSkill(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
 	{
 		if (CurBattleIsOnline())
 		{
-			DebugUtility._0024Pdb("ManualActionCtxMakeCastFaBaoSkill not support online");
+			DebugUtility._0024rdb("ManualActionCtxMakeCastFaBaoSkill not support online");
 			_1 = 1091;
 			return false;
 		}
-		return m_battleBase._0024IWA(_1, _1, _1, _1, _1, out _1);
+		return m_battleBase._0024kWA(_1, _1, _1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxSelectSkill(ControllerId _1, int _1, int _1, out int _1)
@@ -3363,7 +3363,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxSelectSkill(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024JWA(_1, _1, _1, out _1);
+		return m_battleBase._0024lWA(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxUnSelectSkill(ControllerId _1, int _1, int _1, out int _1)
@@ -3372,7 +3372,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxUnSelectSkill(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024KWA(_1, _1, _1, out _1);
+		return m_battleBase._0024mWA(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxSelectPassiveSkill(ControllerId _1, int _1, int _1, out int _1)
@@ -3381,7 +3381,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxSelectPassiveSkill(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024lWA(_1, _1, _1, out _1);
+		return m_battleBase._0024MWA(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxUnSelectPassiveSkill(ControllerId _1, int _1, int _1, out int _1)
@@ -3390,7 +3390,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxUnSelectPassiveSkill(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024LWA(_1, _1, _1, out _1);
+		return m_battleBase._0024nWA(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxTakeOnJewelry(ControllerId _1, int _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
@@ -3400,7 +3400,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			_1 = int.MinValue;
 			return false;
 		}
-		return m_battleBase._0024mWA(_1, _1, _1, _1, out _1);
+		return m_battleBase._0024NWA(_1, _1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxTakeDownJewelry(ControllerId _1, int _1, CharacterEquipType _1, out int _1)
@@ -3410,7 +3410,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			_1 = int.MinValue;
 			return false;
 		}
-		return m_battleBase._0024nWA(_1, _1, _1, out _1);
+		return m_battleBase._0024OWA(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxFindAndTakeDownJewelry(ControllerId _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
@@ -3425,7 +3425,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			_1 = int.MinValue;
 			return false;
 		}
-		return m_battleBase._0024NWA(_1, _1, _1, out _1);
+		return m_battleBase._0024pWA(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxWeaponInlaySoul(ControllerId _1, int _1, SoulItemInfo _1, SoulItemInfo _1, SoulItemInfo _1, out int _1)
@@ -3444,20 +3444,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		long num2 = _1?.InstanceId ?? 0;
 		long num3 = _1?.InstanceId ?? 0;
 		ManualActionCtxFindAndTakeDownSoul(_1, num, num2, num3, out _1);
-		m_battleBase._0024pWA(_1, _1, 0, null, out _1);
-		m_battleBase._0024pWA(_1, _1, 1, null, out _1);
-		m_battleBase._0024pWA(_1, _1, 2, null, out _1);
+		m_battleBase._0024QWA(_1, _1, 0, null, out _1);
+		m_battleBase._0024QWA(_1, _1, 1, null, out _1);
+		m_battleBase._0024QWA(_1, _1, 2, null, out _1);
 		if (_1 != null)
 		{
-			m_battleBase._0024pWA(_1, _1, 0, _1, out _1);
+			m_battleBase._0024QWA(_1, _1, 0, _1, out _1);
 		}
 		if (_1 != null)
 		{
-			m_battleBase._0024pWA(_1, _1, 1, _1, out _1);
+			m_battleBase._0024QWA(_1, _1, 1, _1, out _1);
 		}
 		if (_1 != null)
 		{
-			m_battleBase._0024pWA(_1, _1, 2, _1, out _1);
+			m_battleBase._0024QWA(_1, _1, 2, _1, out _1);
 		}
 		return true;
 	}
@@ -3474,9 +3474,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			_1 = int.MinValue;
 			return false;
 		}
-		m_battleBase._0024OWA(_1, _1, _1, out _1);
-		m_battleBase._0024OWA(_1, _1, _1, out _1);
-		m_battleBase._0024OWA(_1, _1, _1, out _1);
+		m_battleBase._0024qWA(_1, _1, _1, out _1);
+		m_battleBase._0024qWA(_1, _1, _1, out _1);
+		m_battleBase._0024qWA(_1, _1, _1, out _1);
 		return true;
 	}
 
@@ -3492,9 +3492,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			_1 = int.MinValue;
 			return false;
 		}
-		m_battleBase._0024PWA(_1, _1, out _1);
-		m_battleBase._0024PWA(_1, _1, out _1);
-		m_battleBase._0024PWA(_1, _1, out _1);
+		m_battleBase._0024rWA(_1, _1, out _1);
+		m_battleBase._0024rWA(_1, _1, out _1);
+		m_battleBase._0024rWA(_1, _1, out _1);
 		return true;
 	}
 
@@ -3502,31 +3502,31 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (CurBattleIsOnline())
 		{
-			DebugUtility._0024Pdb("ManualActionCtxMakeSummonHuanShou not support online");
+			DebugUtility._0024rdb("ManualActionCtxMakeSummonHuanShou not support online");
 			_1 = 13651;
 			return false;
 		}
-		return m_battleBase._0024qWA(_1, _1, _1, out _1);
+		return m_battleBase._0024RWA(_1, _1, _1, out _1);
 	}
 
 	public bool SetHuanShouItemInFormation(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1, out int _1)
 	{
-		if (!m_battleBase._0024BTC(_1, _1, out _1))
+		if (!m_battleBase._0024eyC(_1, _1, out _1))
 		{
 			return false;
 		}
 		if (CurBattleIsOnline())
 		{
-			DebugUtility._0024Pdb("SetHuanShouItemInFormation not support online");
+			DebugUtility._0024rdb("SetHuanShouItemInFormation not support online");
 			_1 = 13651;
 			return false;
 		}
-		return m_battleBase._0024bTC(_1, _1, out _1);
+		return m_battleBase._0024DyC(_1, _1, out _1);
 	}
 
 	public bool SetHuanShouItemInFormation(ControllerId _1, int _1, out int _1)
 	{
-		PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = m_gamePlayer._0024Bwd(_1);
+		PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = m_gamePlayer._0024LAD(_1);
 		if (huanShouItem == null)
 		{
 			_1 = 13584;
@@ -3537,17 +3537,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool RemoveHuanShouItemInFormation(ControllerId _1, out int _1)
 	{
-		if (!m_battleBase._0024CTC(_1, out _1))
+		if (!m_battleBase._0024fyC(_1, out _1))
 		{
 			return false;
 		}
 		if (CurBattleIsOnline())
 		{
-			DebugUtility._0024Pdb("RemoveHuanShouItemInFormation not support online");
+			DebugUtility._0024rdb("RemoveHuanShouItemInFormation not support online");
 			_1 = 13651;
 			return false;
 		}
-		return m_battleBase._0024cTC(_1, out _1);
+		return m_battleBase._0024EyC(_1, out _1);
 	}
 
 	public bool ManualActionCtxExchangeHandCard(ControllerId _1, List<int> _1, long _1, out int _1)
@@ -3556,7 +3556,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxExchangeHandCard(_1, _1, _1, out _1);
 		}
-		return m_battleBase._0024tzC(_1, _1, _1, out _1);
+		return m_battleBase._0024vDd(_1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxMakePlayCard(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
@@ -3565,7 +3565,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxMakePlayCard(_1, _1, _1, _1, _1, out _1);
 		}
-		return m_battleBase._0024QWA(_1, _1, _1, _1, _1, out _1);
+		return m_battleBase._0024sWA(_1, _1, _1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxMakeEndTurn(ControllerId _1, int _1, out int _1)
@@ -3574,7 +3574,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxMakeEndTurn(_1, _1, out _1);
 		}
-		return m_battleBase._0024sWA(_1, _1, out _1);
+		return m_battleBase._0024TWA(_1, _1, out _1);
 	}
 
 	public bool ManualActionCtxMakeCastMonsterRefinerSpell(ControllerId _1, Grid2D _1, Grid2D _1, int _1, out int _1)
@@ -3583,7 +3583,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxMakeCastMonsterRefinerSpell(_1, _1, _1, _1, out _1);
 		}
-		return m_battleBase._0024SWA(_1, _1, _1, _1, out _1);
+		return m_battleBase._0024uWA(_1, _1, _1, _1, out _1);
 	}
 
 	public bool ManualActionCtxMakeGMCmd(ControllerId _1, string _1, out int _1)
@@ -3592,7 +3592,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.ManualActionCtxMakeGMCmd(_1, _1, out _1);
 		}
-		return m_battleBase._0024tWA(_1, _1, out _1);
+		return m_battleBase._0024UWA(_1, _1, out _1);
 	}
 
 	public bool SetBattleAssist(ControllerId _1, int _1, out int _1)
@@ -3601,7 +3601,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.SetBattleAssist(_1, _1, out _1);
 		}
-		return m_battleBase._0024PXC(_1, _1, out _1);
+		return m_battleBase._0024Rcd(_1, _1, out _1);
 	}
 
 	public bool GiveUp(ControllerId _1, out int _1)
@@ -3610,7 +3610,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.GiveUp(_1, out _1);
 		}
-		return m_battleBase._0024TzC(_1, GiveUpType.GiveUp, out _1);
+		return m_battleBase._0024VDd(_1, GiveUpType.GiveUp, out _1);
 	}
 
 	public bool CurBattleIsOnline()
@@ -3624,7 +3624,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool StartTeamQuitVote(ControllerId _1, out int _1)
 	{
-		if (!m_battleBase._0024oZC(_1, out _1))
+		if (!m_battleBase._0024qed(_1, out _1))
 		{
 			return false;
 		}
@@ -3632,12 +3632,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.StartTeamQuitVote(_1, out _1);
 		}
-		return m_battleBase._0024NZC(_1, out _1);
+		return m_battleBase._0024Ped(_1, out _1);
 	}
 
 	public bool JoinTeamQuitVote(ControllerId _1, TeamVoteStatus _1, out int _1)
 	{
-		if (!m_battleBase._0024pZC(_1, out _1))
+		if (!m_battleBase._0024red(_1, out _1))
 		{
 			return false;
 		}
@@ -3645,12 +3645,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.JoinTeamQuitVote(_1, _1, out _1);
 		}
-		return m_battleBase._0024OZC(_1, _1, out _1);
+		return m_battleBase._0024Qed(_1, _1, out _1);
 	}
 
 	public bool ManualActionCtxBanPick(ControllerId _1, int _1, List<int> _1, out int _1)
 	{
-		if (!m_battleBase._0024zsC(_1, _1, _1, out _1))
+		if (!m_battleBase._0024BxC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -3660,12 +3660,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		long ticks = DateTime.Now.Ticks;
 		List<CharInstanceInfo> _2 = new List<CharInstanceInfo>();
-		return m_battleBase._0024ZsC(_1, _1, _1, ticks, out _1, ref _2);
+		return m_battleBase._0024cxC(_1, _1, _1, ticks, out _1, ref _2);
 	}
 
 	public bool SetFirstAction(ControllerId _1, bool _1, out int _1)
 	{
-		if (!m_battleBase._0024BSC(_1, _1, out _1))
+		if (!m_battleBase._0024exC(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -3673,12 +3673,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.SetFirstAction(_1, _1, out _1);
 		}
-		return m_battleBase._0024cSC(_1, _1, DateTime.Now.Ticks, out _1);
+		return m_battleBase._0024ExC(_1, _1, DateTime.Now.Ticks, out _1);
 	}
 
 	public bool UpdatePrepareTeam(ControllerId _1, List<int> _1, out int _1)
 	{
-		if (!m_battleBase._0024CSC(_1, _1, out _1))
+		if (!m_battleBase._0024fxC(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -3686,7 +3686,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return m_battleOperateProxy.UpdatePrepareTeam(_1, _1, out _1);
 		}
-		return m_battleBase._0024dSC(_1, _1, DateTime.Now.Ticks, out _1);
+		return m_battleBase._0024FxC(_1, _1, DateTime.Now.Ticks, out _1);
 	}
 
 	public void SetGameSessionOperateProxy(IBattleOperateProxy _1)
@@ -3911,340 +3911,340 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		DataContainerProvider dataContainerProvider = new DataContainerProvider();
 		PlayerBasicInfoDataContainer playerBasicInfoDataContainer = new PlayerBasicInfoDataContainer();
-		playerBasicInfoDataContainer._0024hMd(m_playerBasicInfoDS);
-		dataContainerProvider._0024ERb(playerBasicInfoDataContainer);
+		playerBasicInfoDataContainer._0024lrd(m_playerBasicInfoDS);
+		dataContainerProvider._0024iRb(playerBasicInfoDataContainer);
 		WorldMapDataContainer worldMapDataContainer = new WorldMapDataContainer();
-		worldMapDataContainer._0024bUe(m_worldMapDS);
-		dataContainerProvider._0024fRb(worldMapDataContainer);
+		worldMapDataContainer._0024vAE(m_worldMapDS);
+		dataContainerProvider._0024IRb(worldMapDataContainer);
 		CharacterDataContainer characterDataContainer = new CharacterDataContainer();
-		characterDataContainer._0024AOe(m_characterDS);
-		dataContainerProvider._0024FRb(characterDataContainer);
+		characterDataContainer._0024UUe(m_characterDS);
+		dataContainerProvider._0024jRb(characterDataContainer);
 		BagDataContainer bagDataContainer = new BagDataContainer();
-		bagDataContainer._0024Ene(m_bagDS);
-		dataContainerProvider._0024gRb(bagDataContainer);
+		bagDataContainer._0024Yte(m_bagDS);
+		dataContainerProvider._0024JRb(bagDataContainer);
 		BattleDataContainer battleDataContainer = new BattleDataContainer();
-		battleDataContainer._0024tne(m_battleInfoDS);
-		dataContainerProvider._0024hRb(battleDataContainer);
+		battleDataContainer._0024nTe(m_battleInfoDS);
+		dataContainerProvider._0024KRb(battleDataContainer);
 		RiftDataContainer riftDataContainer = new RiftDataContainer();
 		riftDataContainer.Init(m_riftDS);
-		dataContainerProvider._0024GRb(riftDataContainer);
+		dataContainerProvider._0024kRb(riftDataContainer);
 		MailDataContainer mailDataContainer = new MailDataContainer();
 		mailDataContainer.Init(m_mailDS);
-		dataContainerProvider._0024iRb(mailDataContainer);
+		dataContainerProvider._0024LRb(mailDataContainer);
 		ChatDataContainerBase chatDataContainerBase = new ChatDataContainerBase();
-		chatDataContainerBase._0024Ape(m_chatDS);
-		dataContainerProvider._0024IRb(chatDataContainerBase);
+		chatDataContainerBase._0024Uve(m_chatDS);
+		dataContainerProvider._0024mRb(chatDataContainerBase);
 		FriendDataContainerBase friendDataContainerBase = new FriendDataContainerBase();
-		friendDataContainerBase._0024XSe(m_friendDS);
-		dataContainerProvider._0024jRb(friendDataContainerBase);
+		friendDataContainerBase._0024Rze(m_friendDS);
+		dataContainerProvider._0024MRb(friendDataContainerBase);
 		DelegateMissionDataContainerBase delegateMissionDataContainerBase = new DelegateMissionDataContainerBase();
-		delegateMissionDataContainerBase._0024WQe(m_delegateMissionDS);
-		dataContainerProvider._0024JRb(delegateMissionDataContainerBase);
+		delegateMissionDataContainerBase._0024Qxe(m_delegateMissionDS);
+		dataContainerProvider._0024nRb(delegateMissionDataContainerBase);
 		PrestigeDataContainerBase prestigeDataContainerBase = new PrestigeDataContainerBase();
-		prestigeDataContainerBase._0024uXe(m_prestigeDS);
-		dataContainerProvider._0024kRb(prestigeDataContainerBase);
+		prestigeDataContainerBase._0024CEE(m_prestigeDS);
+		dataContainerProvider._0024NRb(prestigeDataContainerBase);
 		EveryDaySignDataContainer everyDaySignDataContainer = new EveryDaySignDataContainer();
-		everyDaySignDataContainer._0024vre(m_everyDaySignDS);
-		dataContainerProvider._0024KRb(everyDaySignDataContainer);
+		everyDaySignDataContainer._0024pXe(m_everyDaySignDS);
+		dataContainerProvider._0024oRb(everyDaySignDataContainer);
 		ArenaDataContainer arenaDataContainer = new ArenaDataContainer();
-		arenaDataContainer._0024ULe(m_arenaDS);
-		dataContainerProvider._0024lRb(arenaDataContainer);
+		arenaDataContainer._0024Ose(m_arenaDS);
+		dataContainerProvider._0024ORb(arenaDataContainer);
 		PeakArenaDataContainer peakArenaDataContainer = new PeakArenaDataContainer();
-		peakArenaDataContainer._0024spc(m_peakArenaDS);
-		dataContainerProvider._0024LRb(peakArenaDataContainer);
+		peakArenaDataContainer._0024mtc(m_peakArenaDS);
+		dataContainerProvider._0024pRb(peakArenaDataContainer);
 		PushDataContainer pushDataContainer = new PushDataContainer();
-		pushDataContainer._0024bye(m_pushDS);
-		dataContainerProvider._0024mRb(pushDataContainer);
+		pushDataContainer._0024JEE(m_pushDS);
+		dataContainerProvider._0024PRb(pushDataContainer);
 		MissionDataContainerBase missionDataContainerBase = new MissionDataContainerBase();
-		missionDataContainerBase._0024iVe(m_missionDS);
-		dataContainerProvider._0024MRb(missionDataContainerBase);
+		missionDataContainerBase._0024QcE(m_missionDS);
+		dataContainerProvider._0024qRb(missionDataContainerBase);
 		DataStatisticsDataContainerBase dataStatisticsDataContainerBase = new DataStatisticsDataContainerBase();
-		dataStatisticsDataContainerBase._0024Wqe(m_dataStatisticsDS);
-		dataContainerProvider._0024nRb(dataStatisticsDataContainerBase);
+		dataStatisticsDataContainerBase._0024QWe(m_dataStatisticsDS);
+		dataContainerProvider._0024QRb(dataStatisticsDataContainerBase);
 		FixedStoresDataContainer fixedStoresDataContainer = new FixedStoresDataContainer();
-		fixedStoresDataContainer._0024ljB(m_fixedStoresDS);
-		dataContainerProvider._0024NRb(fixedStoresDataContainer);
+		fixedStoresDataContainer._0024kkB(m_fixedStoresDS);
+		dataContainerProvider._0024rRb(fixedStoresDataContainer);
 		RandomStoresDataContainer randomStoresDataContainer = new RandomStoresDataContainer();
 		randomStoresDataContainer.Init(m_randomStoresDS);
-		dataContainerProvider._0024oRb(randomStoresDataContainer);
+		dataContainerProvider._0024RRb(randomStoresDataContainer);
 		SecretsDailyCopyDataContainer secretsDailyCopyDataContainer = new SecretsDailyCopyDataContainer();
-		secretsDailyCopyDataContainer._0024HYe(m_secretsDailyCopyDS);
-		dataContainerProvider._0024ORb(secretsDailyCopyDataContainer);
+		secretsDailyCopyDataContainer._0024qfE(m_secretsDailyCopyDS);
+		dataContainerProvider._0024sRb(secretsDailyCopyDataContainer);
 		ComposeDataContainerBase composeDataContainerBase = new ComposeDataContainerBase();
-		composeDataContainerBase._0024ROc(m_composeDS);
-		dataContainerProvider._0024rRb(composeDataContainerBase);
+		composeDataContainerBase._0024JSc(m_composeDS);
+		dataContainerProvider._0024URb(composeDataContainerBase);
 		SummaryDataContainer summaryDataContainer = new SummaryDataContainer();
-		summaryDataContainer._0024KTe(m_summaryDS);
-		dataContainerProvider._0024pRb(summaryDataContainer);
+		summaryDataContainer._0024EaE(m_summaryDS);
+		dataContainerProvider._0024SRb(summaryDataContainer);
 		BusinessCardDataContainerBase businessCardDataContainerBase = new BusinessCardDataContainerBase();
-		businessCardDataContainerBase._0024zte(m_businessCardDS);
-		dataContainerProvider._0024PRb(businessCardDataContainerBase);
+		businessCardDataContainerBase._0024tZe(m_businessCardDS);
+		dataContainerProvider._0024tRb(businessCardDataContainerBase);
 		UserSimpleInfoDataContainerBase userSimpleInfoDataContainerBase = new UserSimpleInfoDataContainerBase();
-		userSimpleInfoDataContainerBase._0024Cpc(m_userSimpleInfoDS);
-		dataContainerProvider._0024qRb(userSimpleInfoDataContainerBase);
+		userSimpleInfoDataContainerBase._0024USc(m_userSimpleInfoDS);
+		dataContainerProvider._0024TRb(userSimpleInfoDataContainerBase);
 		SurveyDataContainer surveyDataContainer = new SurveyDataContainer();
-		surveyDataContainer._0024maD(m_surveyDS);
-		dataContainerProvider._0024RRb(surveyDataContainer);
+		surveyDataContainer._0024JfD(m_surveyDS);
+		dataContainerProvider._0024vRb(surveyDataContainer);
 		CampsiteDataContainerBase campsiteDataContainerBase = new CampsiteDataContainerBase();
 		campsiteDataContainerBase.Init(m_campDS);
-		dataContainerProvider._0024sRb(campsiteDataContainerBase);
+		dataContainerProvider._0024VRb(campsiteDataContainerBase);
 		GuildDataContainer guildDataContainer = new GuildDataContainer();
-		guildDataContainer._0024due(m_guildDS);
-		dataContainerProvider._0024tRb(guildDataContainer);
+		guildDataContainer._0024xaE(m_guildDS);
+		dataContainerProvider._0024WRb(guildDataContainer);
 		SelectCardDataContainer selectCardDataContainer = new SelectCardDataContainer();
 		selectCardDataContainer.Init(m_selectCardDS);
-		dataContainerProvider._0024HRb(selectCardDataContainer);
+		dataContainerProvider._0024lRb(selectCardDataContainer);
 		CommentDataContainer commentDataContainer = new CommentDataContainer();
-		commentDataContainer._0024yPe(m_commentDS);
-		dataContainerProvider._0024TRb(commentDataContainer);
+		commentDataContainer._0024swe(m_commentDS);
+		dataContainerProvider._0024xRb(commentDataContainer);
 		CliqueManualDataContainer cliqueManualDataContainer = new CliqueManualDataContainer();
-		cliqueManualDataContainer._0024fZd(m_cliqueManualDS);
-		dataContainerProvider._0024URb(cliqueManualDataContainer);
+		cliqueManualDataContainer._0024CED(m_cliqueManualDS);
+		dataContainerProvider._0024yRb(cliqueManualDataContainer);
 		MountainDataContainer mountainDataContainer = new MountainDataContainer();
-		mountainDataContainer._0024Kpc(m_mountainDS);
-		dataContainerProvider._0024uRb(mountainDataContainer);
+		mountainDataContainer._0024Etc(m_mountainDS);
+		dataContainerProvider._0024XRb(mountainDataContainer);
 		ShrineDataContainer shrineDataContainer = new ShrineDataContainer();
-		shrineDataContainer._0024NaE(m_shrineDS);
-		dataContainerProvider._0024vRb(shrineDataContainer);
+		shrineDataContainer._0024wGE(m_shrineDS);
+		dataContainerProvider._0024YRb(shrineDataContainer);
 		HalloweenDataContainerBase halloweenDataContainerBase = new HalloweenDataContainerBase();
-		halloweenDataContainerBase._0024Due(m_halloweenDS);
-		dataContainerProvider._0024VRb(halloweenDataContainerBase);
+		halloweenDataContainerBase._0024XaE(m_halloweenDS);
+		dataContainerProvider._0024zRb(halloweenDataContainerBase);
 		OperationalActivityDataContainer operationalActivityDataContainer = new OperationalActivityDataContainer();
-		operationalActivityDataContainer._0024vZd(m_operationalActivityDS);
-		dataContainerProvider._0024wRb(operationalActivityDataContainer);
+		operationalActivityDataContainer._0024SED(m_operationalActivityDS);
+		dataContainerProvider._0024ZRb(operationalActivityDataContainer);
 		ShareBookDataContainer shareBookDataContainer = new ShareBookDataContainer();
-		shareBookDataContainer._0024faE(m_shareBookDS);
-		dataContainerProvider._0024WRb(shareBookDataContainer);
+		shareBookDataContainer._0024NGE(m_shareBookDS);
+		dataContainerProvider._0024asb(shareBookDataContainer);
 		RankingListDataContainer rankingListDataContainer = new RankingListDataContainer();
-		rankingListDataContainer._0024Bye(m_rankingListDS);
-		dataContainerProvider._0024xRb(rankingListDataContainer);
+		rankingListDataContainer._0024kEE(m_rankingListDS);
+		dataContainerProvider._0024Asb(rankingListDataContainer);
 		ResourceDataContainer resourceDataContainer = new ResourceDataContainer();
-		resourceDataContainer._0024yZd(m_resourceDS);
-		dataContainerProvider._0024XRb(resourceDataContainer);
+		resourceDataContainer._0024VED(m_resourceDS);
+		dataContainerProvider._0024bsb(resourceDataContainer);
 		GiftStoreDataContainer giftStoreDataContainer = new GiftStoreDataContainer();
-		giftStoreDataContainer._0024pZd(m_giftStoreDS);
-		dataContainerProvider._0024yRb(giftStoreDataContainer);
+		giftStoreDataContainer._0024MED(m_giftStoreDS);
+		dataContainerProvider._0024Bsb(giftStoreDataContainer);
 		RechargeStoreDataContainer rechargeStoreDataContainer = new RechargeStoreDataContainer();
-		rechargeStoreDataContainer._0024Dye(m_rechargeStoreDS);
-		dataContainerProvider._0024YRb(rechargeStoreDataContainer);
+		rechargeStoreDataContainer._0024mEE(m_rechargeStoreDS);
+		dataContainerProvider._0024csb(rechargeStoreDataContainer);
 		UnrealSeaDataContainerBase unrealSeaDataContainerBase = new UnrealSeaDataContainerBase();
-		unrealSeaDataContainerBase._0024odE(m_unrealSeaDS);
-		dataContainerProvider._0024zRb(unrealSeaDataContainerBase);
+		unrealSeaDataContainerBase._0024EKE(m_unrealSeaDS);
+		dataContainerProvider._0024Csb(unrealSeaDataContainerBase);
 		TeamDataContainerBase teamDataContainerBase = new TeamDataContainerBase();
-		teamDataContainerBase._0024iPc(m_teamDS);
-		dataContainerProvider._0024ZRb(teamDataContainerBase);
+		teamDataContainerBase._0024cTc(m_teamDS);
+		dataContainerProvider._0024dsb(teamDataContainerBase);
 		MotseTheoryDataContainerBase motseTheoryDataContainerBase = new MotseTheoryDataContainerBase();
-		motseTheoryDataContainerBase._0024kpc(m_motseDS);
-		dataContainerProvider._0024asb(motseTheoryDataContainerBase);
+		motseTheoryDataContainerBase._0024etc(m_motseDS);
+		dataContainerProvider._0024Dsb(motseTheoryDataContainerBase);
 		ExchangeStoreDataContainer exchangeStoreDataContainer = new ExchangeStoreDataContainer();
-		exchangeStoreDataContainer._0024kZd(m_exchangeStoreDS);
-		dataContainerProvider._0024Asb(exchangeStoreDataContainer);
+		exchangeStoreDataContainer._0024HED(m_exchangeStoreDS);
+		dataContainerProvider._0024esb(exchangeStoreDataContainer);
 		ChasmDataContainer chasmDataContainer = new ChasmDataContainer();
-		chasmDataContainer._0024VOe(m_chasmDS);
-		dataContainerProvider._0024eRb(chasmDataContainer);
+		chasmDataContainer._0024Pve(m_chasmDS);
+		dataContainerProvider._0024HRb(chasmDataContainer);
 		OldRegionDataContainer oldRegionDataContainer = new OldRegionDataContainer();
-		oldRegionDataContainer._0024uZd(m_oldRegionDS);
-		dataContainerProvider._0024bsb(oldRegionDataContainer);
+		oldRegionDataContainer._0024RED(m_oldRegionDS);
+		dataContainerProvider._0024Esb(oldRegionDataContainer);
 		BuddhaDataContainer buddhaDataContainer = new BuddhaDataContainer();
-		buddhaDataContainer._0024cZd(m_buddhaDS);
-		dataContainerProvider._0024Bsb(buddhaDataContainer);
+		buddhaDataContainer._0024ZeD(m_buddhaDS);
+		dataContainerProvider._0024fsb(buddhaDataContainer);
 		SoulPlanDataContainer soulPlanDataContainer = new SoulPlanDataContainer();
-		soulPlanDataContainer._0024JaD(m_soulPlanDS);
-		dataContainerProvider._0024csb(soulPlanDataContainer);
+		soulPlanDataContainer._0024hfD(m_soulPlanDS);
+		dataContainerProvider._0024Fsb(soulPlanDataContainer);
 		ActivityCampDataContainer activityCampDataContainer = new ActivityCampDataContainer();
-		activityCampDataContainer._0024Vzd(m_activityCampDS);
-		dataContainerProvider._0024Csb(activityCampDataContainer);
+		activityCampDataContainer._0024teD(m_activityCampDS);
+		dataContainerProvider._0024gsb(activityCampDataContainer);
 		ShilipoGameDataContainer shilipoGameDataContainer = new ShilipoGameDataContainer();
-		shilipoGameDataContainer._0024EaD(m_shilipoGameDS);
-		dataContainerProvider._0024dsb(shilipoGameDataContainer);
+		shilipoGameDataContainer._0024cfD(m_shilipoGameDS);
+		dataContainerProvider._0024Gsb(shilipoGameDataContainer);
 		BossChallengeDataContainer bossChallengeDataContainer = new BossChallengeDataContainer();
-		bossChallengeDataContainer._0024AZd(m_bossChallengeDS);
-		dataContainerProvider._0024Dsb(bossChallengeDataContainer);
+		bossChallengeDataContainer._0024yeD(m_bossChallengeDS);
+		dataContainerProvider._0024hsb(bossChallengeDataContainer);
 		BattlePassDataContainer battlePassDataContainer = new BattlePassDataContainer();
-		battlePassDataContainer._0024Zzd(m_battlePassDS);
-		dataContainerProvider._0024esb(battlePassDataContainer);
+		battlePassDataContainer._0024xeD(m_battlePassDS);
+		dataContainerProvider._0024Hsb(battlePassDataContainer);
 		DiceDataContainerBase diceDataContainerBase = new DiceDataContainerBase();
-		diceDataContainerBase._0024xQe(m_diceDS);
-		dataContainerProvider._0024Esb(diceDataContainerBase);
+		diceDataContainerBase._0024rxe(m_diceDS);
+		dataContainerProvider._0024isb(diceDataContainerBase);
 		ClimbTowerDataContainer climbTowerDataContainer = new ClimbTowerDataContainer();
-		climbTowerDataContainer._0024mOc(m_climbTowerDS);
-		dataContainerProvider._0024fsb(climbTowerDataContainer);
+		climbTowerDataContainer._0024eSc(m_climbTowerDS);
+		dataContainerProvider._0024Isb(climbTowerDataContainer);
 		JiuruTowerDataContainer jiuruTowerDataContainer = new JiuruTowerDataContainer();
-		jiuruTowerDataContainer._0024mve(m_jiuruTowerDS);
-		dataContainerProvider._0024Fsb(jiuruTowerDataContainer);
+		jiuruTowerDataContainer._0024gBE(m_jiuruTowerDS);
+		dataContainerProvider._0024jsb(jiuruTowerDataContainer);
 		FundDataContainer fundDataContainer = new FundDataContainer();
-		fundDataContainer._0024MZd(m_fundDS);
-		dataContainerProvider._0024gsb(fundDataContainer);
+		fundDataContainer._0024kED(m_fundDS);
+		dataContainerProvider._0024Jsb(fundDataContainer);
 		GuildBattleDataContainer guildBattleDataContainer = new GuildBattleDataContainer();
-		guildBattleDataContainer._0024TTe(m_guildBattleDS);
-		dataContainerProvider._0024ESb(guildBattleDataContainer);
+		guildBattleDataContainer._0024NaE(m_guildBattleDS);
+		dataContainerProvider._0024ISb(guildBattleDataContainer);
 		HomeDataContainer homeDataContainer = new HomeDataContainer();
-		homeDataContainer._0024LjB(m_homeDS);
-		dataContainerProvider._0024Gsb(homeDataContainer);
+		homeDataContainer._0024KkB(m_homeDS);
+		dataContainerProvider._0024ksb(homeDataContainer);
 		BaoQingTianDataContainer baoQingTianDataContainer = new BaoQingTianDataContainer();
-		baoQingTianDataContainer._0024HOc(m_baoQingTianDS);
-		dataContainerProvider._0024hsb(baoQingTianDataContainer);
+		baoQingTianDataContainer._0024Zsc(m_baoQingTianDS);
+		dataContainerProvider._0024Ksb(baoQingTianDataContainer);
 		BossChallengeExDataContainer bossChallengeExDataContainer = new BossChallengeExDataContainer();
-		bossChallengeExDataContainer._0024bZd(m_bossChallengeExDS);
-		dataContainerProvider._0024Hsb(bossChallengeExDataContainer);
+		bossChallengeExDataContainer._0024YeD(m_bossChallengeExDS);
+		dataContainerProvider._0024lsb(bossChallengeExDataContainer);
 		CliqueChallengeDataContainer cliqueChallengeDataContainer = new CliqueChallengeDataContainer();
-		cliqueChallengeDataContainer._0024ePe(m_cliqueChallengeDS);
-		dataContainerProvider._0024isb(cliqueChallengeDataContainer);
+		cliqueChallengeDataContainer._0024yVe(m_cliqueChallengeDS);
+		dataContainerProvider._0024Lsb(cliqueChallengeDataContainer);
 		AbysslChallengeDataContainer abysslChallengeDataContainer = new AbysslChallengeDataContainer();
-		abysslChallengeDataContainer._0024vzd(m_abysslChallengeDS);
-		dataContainerProvider._0024Isb(abysslChallengeDataContainer);
+		abysslChallengeDataContainer._0024SeD(m_abysslChallengeDS);
+		dataContainerProvider._0024msb(abysslChallengeDataContainer);
 		SwordCompetitionDataContainer swordCompetitionDataContainer = new SwordCompetitionDataContainer();
-		swordCompetitionDataContainer._0024PBE(m_swordCompetitionDS);
-		dataContainerProvider._0024jsb(swordCompetitionDataContainer);
+		swordCompetitionDataContainer._0024yiE(m_swordCompetitionDS);
+		dataContainerProvider._0024Msb(swordCompetitionDataContainer);
 		RaffleDataContainer raffleDataContainer = new RaffleDataContainer();
 		raffleDataContainer.Init(m_raffleDS);
-		dataContainerProvider._0024fSb(raffleDataContainer);
+		dataContainerProvider._0024jSb(raffleDataContainer);
 		JewelryPlanDataContainer jewelryPlanDataContainer = new JewelryPlanDataContainer();
-		jewelryPlanDataContainer._0024QZd(m_jewelryPlanDS);
-		dataContainerProvider._0024Jsb(jewelryPlanDataContainer);
+		jewelryPlanDataContainer._0024oED(m_jewelryPlanDS);
+		dataContainerProvider._0024nsb(jewelryPlanDataContainer);
 		TianDiZhanJiDataContainer tianDiZhanJiDataContainer = new TianDiZhanJiDataContainer();
-		tianDiZhanJiDataContainer._0024raD(m_tianDiZhanJiDS);
-		dataContainerProvider._0024ksb(tianDiZhanJiDataContainer);
+		tianDiZhanJiDataContainer._0024OfD(m_tianDiZhanJiDS);
+		dataContainerProvider._0024Nsb(tianDiZhanJiDataContainer);
 		TianDiJourneyDataContainer tianDiJourneyDataContainer = new TianDiJourneyDataContainer();
-		tianDiJourneyDataContainer._0024QaD(m_tianDiJourneyDS);
-		dataContainerProvider._0024Ksb(tianDiJourneyDataContainer);
+		tianDiJourneyDataContainer._0024ofD(m_tianDiJourneyDS);
+		dataContainerProvider._0024osb(tianDiJourneyDataContainer);
 		TearlessGateDataContainer tearlessGateDataContainer = new TearlessGateDataContainer();
-		tearlessGateDataContainer._0024qaD(m_tearlessGateDS);
-		dataContainerProvider._0024lsb(tearlessGateDataContainer);
+		tearlessGateDataContainer._0024NfD(m_tearlessGateDS);
+		dataContainerProvider._0024Osb(tearlessGateDataContainer);
 		DunHuangMuralDataContainer dunHuangMuralDataContainer = new DunHuangMuralDataContainer();
-		dunHuangMuralDataContainer._0024hZd(m_dunHuangMuralDS);
-		dataContainerProvider._0024Lsb(dunHuangMuralDataContainer);
+		dunHuangMuralDataContainer._0024EED(m_dunHuangMuralDS);
+		dataContainerProvider._0024psb(dunHuangMuralDataContainer);
 		FishDataContainer fishDataContainer = new FishDataContainer();
-		fishDataContainer._0024mZd(m_fishDS);
-		dataContainerProvider._0024msb(fishDataContainer);
+		fishDataContainer._0024JED(m_fishDS);
+		dataContainerProvider._0024Psb(fishDataContainer);
 		FaBaoDataContainer faBaoDataContainer = new FaBaoDataContainer();
-		faBaoDataContainer._0024lZd(m_fabaoDS);
-		dataContainerProvider._0024FSb(faBaoDataContainer);
+		faBaoDataContainer._0024IED(m_fabaoDS);
+		dataContainerProvider._0024JSb(faBaoDataContainer);
 		YunShanDataContainer yunShanDataContainer = new YunShanDataContainer();
-		yunShanDataContainer._0024waD(m_yunShanDS);
-		dataContainerProvider._0024Msb(yunShanDataContainer);
+		yunShanDataContainer._0024UfD(m_yunShanDS);
+		dataContainerProvider._0024qsb(yunShanDataContainer);
 		BackFlowDataContainer backFlowDataContainer = new BackFlowDataContainer();
-		backFlowDataContainer._0024Xzd(m_backFlowDS);
-		dataContainerProvider._0024nsb(backFlowDataContainer);
+		backFlowDataContainer._0024veD(m_backFlowDS);
+		dataContainerProvider._0024Qsb(backFlowDataContainer);
 		ProgressRewardDataContainer progressRewardDataContainer = new ProgressRewardDataContainer();
-		progressRewardDataContainer._0024WZd(m_progressRewardDS);
-		dataContainerProvider._0024Nsb(progressRewardDataContainer);
+		progressRewardDataContainer._0024uED(m_progressRewardDS);
+		dataContainerProvider._0024rsb(progressRewardDataContainer);
 		CustomizedCharacterDataContainer customizedCharacterDataContainer = new CustomizedCharacterDataContainer();
-		customizedCharacterDataContainer._0024GZd(m_customizedCharacterDS);
-		dataContainerProvider._0024osb(customizedCharacterDataContainer);
+		customizedCharacterDataContainer._0024eED(m_customizedCharacterDS);
+		dataContainerProvider._0024Rsb(customizedCharacterDataContainer);
 		SelfBuildSectDataContainer selfBuildSectDataContainer = new SelfBuildSectDataContainer();
-		selfBuildSectDataContainer._0024baD(m_selfBuildSectDS);
-		dataContainerProvider._0024Osb(selfBuildSectDataContainer);
+		selfBuildSectDataContainer._0024YED(m_selfBuildSectDS);
+		dataContainerProvider._0024ssb(selfBuildSectDataContainer);
 		PreviewLevelDataContainer previewLevelDataContainer = new PreviewLevelDataContainer();
-		previewLevelDataContainer._0024wZd(m_previewLevelDS);
-		dataContainerProvider._0024psb(previewLevelDataContainer);
+		previewLevelDataContainer._0024TED(m_previewLevelDS);
+		dataContainerProvider._0024Ssb(previewLevelDataContainer);
 		SouShenDataContainer souShenDataContainer = new SouShenDataContainer();
-		souShenDataContainer._0024IaD(m_souShenDS);
-		dataContainerProvider._0024Psb(souShenDataContainer);
+		souShenDataContainer._0024gfD(m_souShenDS);
+		dataContainerProvider._0024tsb(souShenDataContainer);
 		AppointDataContainer appointDataContainer = new AppointDataContainer();
-		appointDataContainer._0024wzd(m_appointDS);
-		dataContainerProvider._0024qsb(appointDataContainer);
+		appointDataContainer._0024TeD(m_appointDS);
+		dataContainerProvider._0024Tsb(appointDataContainer);
 		XiyouDataContainer xiyouDataContainer = new XiyouDataContainer();
-		xiyouDataContainer._0024uaD(m_xiyouDS);
-		dataContainerProvider._0024Qsb(xiyouDataContainer);
+		xiyouDataContainer._0024SfD(m_xiyouDS);
+		dataContainerProvider._0024usb(xiyouDataContainer);
 		EquipSeparatorDataContainer equipSeparatorDataContainer = new EquipSeparatorDataContainer();
-		equipSeparatorDataContainer._0024jZd(m_equipSeparatorDS);
-		dataContainerProvider._0024rsb(equipSeparatorDataContainer);
+		equipSeparatorDataContainer._0024GED(m_equipSeparatorDS);
+		dataContainerProvider._0024Usb(equipSeparatorDataContainer);
 		StarShiftDataContainer starShiftDataContainer = new StarShiftDataContainer();
-		starShiftDataContainer._0024kaD(m_starShiftDS);
-		dataContainerProvider._0024Rsb(starShiftDataContainer);
+		starShiftDataContainer._0024HfD(m_starShiftDS);
+		dataContainerProvider._0024vsb(starShiftDataContainer);
 		RiftReviewDataContainer riftReviewDataContainer = new RiftReviewDataContainer();
-		riftReviewDataContainer._0024YZd(m_riftReviewDS);
-		dataContainerProvider._0024ssb(riftReviewDataContainer);
+		riftReviewDataContainer._0024wED(m_riftReviewDS);
+		dataContainerProvider._0024Vsb(riftReviewDataContainer);
 		JiuruCompanionDataContainer jiuruCompanionDataContainer = new JiuruCompanionDataContainer();
-		jiuruCompanionDataContainer._0024tZd(m_jiuruCompanionDS);
-		dataContainerProvider._0024Ssb(jiuruCompanionDataContainer);
+		jiuruCompanionDataContainer._0024QED(m_jiuruCompanionDS);
+		dataContainerProvider._0024wsb(jiuruCompanionDataContainer);
 		WuDaoCupDataContainer wuDaoCupDataContainer = new WuDaoCupDataContainer();
-		wuDaoCupDataContainer._0024taD(m_wuDaoCupDS);
-		dataContainerProvider._0024dSb(wuDaoCupDataContainer);
+		wuDaoCupDataContainer._0024RfD(m_wuDaoCupDS);
+		dataContainerProvider._0024GSb(wuDaoCupDataContainer);
 		ULRBoxDataContainer uLRBoxDataContainer = new ULRBoxDataContainer();
-		uLRBoxDataContainer._0024RaD(m_uLRBoxDS);
-		dataContainerProvider._0024tsb(uLRBoxDataContainer);
+		uLRBoxDataContainer._0024qfD(m_uLRBoxDS);
+		dataContainerProvider._0024Wsb(uLRBoxDataContainer);
 		FaBaoChallengeDataContainer faBaoChallengeDataContainer = new FaBaoChallengeDataContainer();
-		faBaoChallengeDataContainer._0024KZd(m_faBaoChallengeDS);
-		dataContainerProvider._0024Tsb(faBaoChallengeDataContainer);
+		faBaoChallengeDataContainer._0024iED(m_faBaoChallengeDS);
+		dataContainerProvider._0024xsb(faBaoChallengeDataContainer);
 		EightDiagramDataContainer eightDiagramDataContainer = new EightDiagramDataContainer();
-		eightDiagramDataContainer._0024IZd(m_eightDiagramDS);
-		dataContainerProvider._0024usb(eightDiagramDataContainer);
+		eightDiagramDataContainer._0024gED(m_eightDiagramDS);
+		dataContainerProvider._0024Xsb(eightDiagramDataContainer);
 		AbyssReappearDataContainer abyssReappearDataContainer = new AbyssReappearDataContainer();
-		abyssReappearDataContainer._0024Uzd(m_abyssReappearDS);
-		dataContainerProvider._0024Usb(abyssReappearDataContainer);
+		abyssReappearDataContainer._0024seD(m_abyssReappearDS);
+		dataContainerProvider._0024ysb(abyssReappearDataContainer);
 		CloudGalleryDataContainer cloudGalleryDataContainer = new CloudGalleryDataContainer();
-		cloudGalleryDataContainer._0024FZd(m_cloudGalleryDS);
-		dataContainerProvider._0024vsb(cloudGalleryDataContainer);
+		cloudGalleryDataContainer._0024dED(m_cloudGalleryDS);
+		dataContainerProvider._0024Ysb(cloudGalleryDataContainer);
 		FengShenDataContainer fengShenDataContainer = new FengShenDataContainer();
-		fengShenDataContainer._0024LZd(m_fengShenDS);
-		dataContainerProvider._0024Vsb(fengShenDataContainer);
+		fengShenDataContainer._0024jED(m_fengShenDS);
+		dataContainerProvider._0024zsb(fengShenDataContainer);
 		CrosswordDataContainer crosswordDataContainer = new CrosswordDataContainer();
-		crosswordDataContainer._0024gZd(m_crosswordDS);
-		dataContainerProvider._0024wsb(crosswordDataContainer);
+		crosswordDataContainer._0024DED(m_crosswordDS);
+		dataContainerProvider._0024Zsb(crosswordDataContainer);
 		HotSpringDataContainer hotSpringDataContainer = new HotSpringDataContainer();
-		hotSpringDataContainer._0024qZd(m_hotSpringDS);
-		dataContainerProvider._0024Wsb(hotSpringDataContainer);
+		hotSpringDataContainer._0024NED(m_hotSpringDS);
+		dataContainerProvider._0024aSb(hotSpringDataContainer);
 		SelectWishJewelryDataContainer selectWishJewelryDataContainer = new SelectWishJewelryDataContainer();
-		selectWishJewelryDataContainer._0024ZZd(m_selectWishJewelryDS);
-		dataContainerProvider._0024xsb(selectWishJewelryDataContainer);
+		selectWishJewelryDataContainer._0024xED(m_selectWishJewelryDS);
+		dataContainerProvider._0024ASb(selectWishJewelryDataContainer);
 		GDTribulationDataContainer gDTribulationDataContainer = new GDTribulationDataContainer();
-		gDTribulationDataContainer._0024nZd(m_gDTribulationDS);
-		dataContainerProvider._0024Xsb(gDTribulationDataContainer);
+		gDTribulationDataContainer._0024KED(m_gDTribulationDS);
+		dataContainerProvider._0024bSb(gDTribulationDataContainer);
 		RelicBattleDataContainer relicBattleDataContainer = new RelicBattleDataContainer();
-		relicBattleDataContainer._0024XZd(m_relicBattleDS);
-		dataContainerProvider._0024ysb(relicBattleDataContainer);
+		relicBattleDataContainer._0024vED(m_relicBattleDS);
+		dataContainerProvider._0024BSb(relicBattleDataContainer);
 		CTriditionalStyleDataContainer cTriditionalStyleDataContainer = new CTriditionalStyleDataContainer();
-		cTriditionalStyleDataContainer._0024CZd(m_cTriditionalStyleDS);
-		dataContainerProvider._0024Ysb(cTriditionalStyleDataContainer);
+		cTriditionalStyleDataContainer._0024aED(m_cTriditionalStyleDS);
+		dataContainerProvider._0024cSb(cTriditionalStyleDataContainer);
 		BotGameDataContainer botGameDataContainer = new BotGameDataContainer();
-		botGameDataContainer._0024BZd(m_botGameDS);
-		dataContainerProvider._0024zsb(botGameDataContainer);
+		botGameDataContainer._0024zeD(m_botGameDS);
+		dataContainerProvider._0024CSb(botGameDataContainer);
 		VoteDataContainer voteDataContainer = new VoteDataContainer();
-		voteDataContainer._0024saD(m_voteDS);
-		dataContainerProvider._0024Zsb(voteDataContainer);
+		voteDataContainer._0024QfD(m_voteDS);
+		dataContainerProvider._0024dSb(voteDataContainer);
 		JiuRuProDataContainer jiuRuProDataContainer = new JiuRuProDataContainer();
-		jiuRuProDataContainer._0024rZd(m_jiuRuProDS);
-		dataContainerProvider._0024aSb(jiuRuProDataContainer);
+		jiuRuProDataContainer._0024OED(m_jiuRuProDS);
+		dataContainerProvider._0024DSb(jiuRuProDataContainer);
 		CelebrityStoryDataContainer celebrityStoryDataContainer = new CelebrityStoryDataContainer();
-		celebrityStoryDataContainer._0024dZd(m_celebrityStoryDS);
-		dataContainerProvider._0024ASb(celebrityStoryDataContainer);
+		celebrityStoryDataContainer._0024AED(m_celebrityStoryDS);
+		dataContainerProvider._0024eSb(celebrityStoryDataContainer);
 		StorySummaryDataContainer storySummaryDataContainer = new StorySummaryDataContainer();
-		storySummaryDataContainer._0024laD(m_storySummaryDS);
-		dataContainerProvider._0024bSb(storySummaryDataContainer);
+		storySummaryDataContainer._0024IfD(m_storySummaryDS);
+		dataContainerProvider._0024ESb(storySummaryDataContainer);
 		OldWorldClassicDataContainer oldWorldClassicDataContainer = new OldWorldClassicDataContainer();
-		oldWorldClassicDataContainer._0024UZd(m_oldWorldClassicDS);
-		dataContainerProvider._0024BSb(oldWorldClassicDataContainer);
+		oldWorldClassicDataContainer._0024sED(m_oldWorldClassicDS);
+		dataContainerProvider._0024fSb(oldWorldClassicDataContainer);
 		RedPointDataContainer redPointDataContainer = new RedPointDataContainer();
-		redPointDataContainer._0024xZd(m_redPointDS);
-		dataContainerProvider._0024cSb(redPointDataContainer);
+		redPointDataContainer._0024UED(m_redPointDS);
+		dataContainerProvider._0024FSb(redPointDataContainer);
 		SimulationGameDataContainer simulationGameDataContainer = new SimulationGameDataContainer();
-		simulationGameDataContainer._0024faD(m_simulationGameDS);
-		dataContainerProvider._0024CSb(simulationGameDataContainer);
+		simulationGameDataContainer._0024CfD(m_simulationGameDS);
+		dataContainerProvider._0024gSb(simulationGameDataContainer);
 		SixXuanXuDataContainer sixXuanXuDataContainer = new SixXuanXuDataContainer();
-		sixXuanXuDataContainer._0024gaD(m_sixXuanXuDS);
-		dataContainerProvider._0024DSb(sixXuanXuDataContainer);
+		sixXuanXuDataContainer._0024DfD(m_sixXuanXuDS);
+		dataContainerProvider._0024hSb(sixXuanXuDataContainer);
 		TaiWuXiShuaiDataContainer taiWuXiShuaiDataContainer = new TaiWuXiShuaiDataContainer();
-		taiWuXiShuaiDataContainer._0024NaD(m_taiWuXiShuaiDS);
-		dataContainerProvider._0024eSb(taiWuXiShuaiDataContainer);
+		taiWuXiShuaiDataContainer._0024lfD(m_taiWuXiShuaiDS);
+		dataContainerProvider._0024HSb(taiWuXiShuaiDataContainer);
 		return dataContainerProvider;
 	}
 
 	public int GetWeaponGrade(int _1)
 	{
-		if (GamePlayer._0024ahD(_1) is StaticActor staticActor)
+		if (GamePlayer._0024qmD(_1) is StaticActor staticActor)
 		{
-			return staticActor._0024wDC();
+			return staticActor._0024RiC();
 		}
 		return 0;
 	}
 
 	public int GetSkinId(int _1)
 	{
-		if (GamePlayer._0024ahD(_1) is StaticActor staticActor)
+		if (GamePlayer._0024qmD(_1) is StaticActor staticActor)
 		{
-			return staticActor._0024ReC();
+			return staticActor._0024NIC();
 		}
 		return 0;
 	}
@@ -4283,7 +4283,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public override string GetSessionToken()
 	{
-		return base.GetSessionToken() + LoginQueueTask._0024Jvb()._0024Mvb();
+		return base.GetSessionToken() + LoginQueueTask._0024ovb()._0024rvb();
 	}
 
 	public string GetSessionTokenWithOutLoginQueueAuth()
@@ -4294,7 +4294,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public void LoadRedPointData()
 	{
 		FileStream fileStream = null;
-		string text = string.Format(LocalConfig.Instance.GetRedPointSavePathFormat(), m_gamePlayer._0024PeD());
+		string text = string.Format(LocalConfig.Instance.GetRedPointSavePathFormat(), m_gamePlayer._0024ojD());
 		if (!File.Exists(text))
 		{
 			return;
@@ -4304,7 +4304,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			fileStream = File.OpenRead(text);
 			if (new BinaryFormatter().Deserialize(fileStream) is RedPointPersistenceData redPointPersistenceData)
 			{
-				m_gamePlayer._0024nUd(redPointPersistenceData);
+				m_gamePlayer._0024xzd(redPointPersistenceData);
 				Debug.Log("Load RedPointPersistenceData Success,file:" + text);
 			}
 		}
@@ -4328,10 +4328,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		FileStream fileStream = null;
 		try
 		{
-			RedPointPersistenceData redPointPersistenceData = m_gamePlayer._0024MUd();
+			RedPointPersistenceData redPointPersistenceData = m_gamePlayer._0024Wzd();
 			if (redPointPersistenceData != null)
 			{
-				fileStream = File.Create(string.Format(LocalConfig.Instance.GetRedPointSavePathFormat(), m_gamePlayer._0024PeD()));
+				fileStream = File.Create(string.Format(LocalConfig.Instance.GetRedPointSavePathFormat(), m_gamePlayer._0024ojD()));
 				new BinaryFormatter().Serialize(fileStream, redPointPersistenceData);
 				Debug.Log("SaveRedPointData Success");
 			}
@@ -4371,7 +4371,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendGMCmd(string _1)
 	{
-		DebugUtility._0024Odb("SendGMCmd cmd:{0}", _1);
+		DebugUtility._0024qdb("SendGMCmd cmd:{0}", _1);
 		GMCmdReq gMCmdReq = new GMCmdReq();
 		gMCmdReq.Cmd = _1;
 		if (!SendMessage(gMCmdReq))
@@ -4384,7 +4384,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendGetEnergyReq()
 	{
-		DebugUtility._0024Odb("SendGetEnergyReq");
+		DebugUtility._0024qdb("SendGetEnergyReq");
 		GetEnergyReq getEnergyReq = new GetEnergyReq();
 		if (!SendMessage(getEnergyReq))
 		{
@@ -4502,7 +4502,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPlayerNameChangeReq(string _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendPlayerNameChangeReq NewPlayerName:{0} isGuideChangeName:{1}", _1, _1);
+		DebugUtility._0024qdb("SendPlayerNameChangeReq NewPlayerName:{0} isGuideChangeName:{1}", _1, _1);
 		PlayerNameChangeReq playerNameChangeReq = new PlayerNameChangeReq
 		{
 			NewPlayerName = _1,
@@ -4518,7 +4518,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPetSetReq(int _1)
 	{
-		DebugUtility._0024Odb("SendPetSetReq PetId:{0}", _1);
+		DebugUtility._0024qdb("SendPetSetReq PetId:{0}", _1);
 		PetSetReq petSetReq = new PetSetReq
 		{
 			PetId = _1
@@ -7948,11 +7948,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PlayerInfoInitEndNtf _1)
 	{
-		m_gamePlayer._0024AWB();
+		m_gamePlayer._0024AXB();
 		m_isPlayerInfoInitEnd = true;
 		OnPlayerInfoInitEndNtf();
 		SendMountainGetNodesReq();
-		if (m_gamePlayer._0024tDD(GameFunctionType.GameFunctionType_Arena))
+		if (m_gamePlayer._0024RID(GameFunctionType.GameFunctionType_Arena))
 		{
 			SendArenaPlayerInfoGetReq();
 		}
@@ -7978,7 +7978,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024hpd(_1.NewPlayerName, _1.IsGuideChangeName);
+			GamePlayer._0024lTd(_1.NewPlayerName, _1.IsGuideChangeName);
 		}
 		if (EventOnPlayerNameChangeAck != null)
 		{
@@ -7990,7 +7990,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024IDD(_1.HeadPortraitId, _1.HeadFrameId, out var _);
+			GamePlayer._0024hID(_1.HeadPortraitId, _1.HeadFrameId, out var _);
 		}
 		if (EventOnHeadIconSetAck != null)
 		{
@@ -8002,7 +8002,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024leD((PeakArenaFlag)_1.PeakArenaFlag, out var _);
+			GamePlayer._0024JjD((PeakArenaFlag)_1.PeakArenaFlag, out var _);
 		}
 		if (EventOndPeakArenaFlagSetAck != null)
 		{
@@ -8014,7 +8014,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024LeD((PeakArenaFlag)_1.PeakArenaFlag, out var _);
+			GamePlayer._0024kjD((PeakArenaFlag)_1.PeakArenaFlag, out var _);
 		}
 		if (EventOndPeakArenaFlagSetAck != null)
 		{
@@ -8026,7 +8026,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024oUD(_1.SelectedPeakArenaIndex, out var _);
+			GamePlayer._0024Fae(_1.SelectedPeakArenaIndex, out var _);
 		}
 		if (EventOndSelectedPeakArenaIndexSetAck != null)
 		{
@@ -8036,12 +8036,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(GetEnergyAck _1)
 	{
-		m_gamePlayer._0024aDD();
-		DebugUtility._0024Odb("GetEnergyAck, Result={0} ClientEnergy={1} ServerEnergy={2} ClientBoxEnergy={3} ServerBoxEnergy={4}", _1.Result, m_gamePlayer._0024aDD(), _1.Energy, m_gamePlayer._0024ADD(), _1.BoxEnergy);
+		m_gamePlayer._0024YiD();
+		DebugUtility._0024qdb("GetEnergyAck, Result={0} ClientEnergy={1} ServerEnergy={2} ClientBoxEnergy={3} ServerBoxEnergy={4}", _1.Result, m_gamePlayer._0024YiD(), _1.Energy, m_gamePlayer._0024ziD(), _1.BoxEnergy);
 		if (_1.Result == 0)
 		{
 			DateTime dateTime = new DateTime(_1.FlushTime);
-			m_gamePlayer._0024ipd(_1.Energy, _1.BoxEnergy, dateTime, _1.BoxFlush);
+			m_gamePlayer._0024mTd(_1.Energy, _1.BoxEnergy, dateTime, _1.BoxFlush);
 		}
 		if (EventOnGetEnergyAck != null)
 		{
@@ -8053,7 +8053,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024jDD(_1.HeadPortraitId, out var _);
+			GamePlayer._0024HID(_1.HeadPortraitId, out var _);
 		}
 		if (EventOnHeadPortraitSetAck != null)
 		{
@@ -8065,7 +8065,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024JDD(_1.HeadPortraitId, out var _);
+			GamePlayer._0024iID(_1.HeadPortraitId, out var _);
 		}
 		if (EventOnHeadBattleShowSetAck != null)
 		{
@@ -8077,7 +8077,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024kDD(_1.HeadFrameId, out var _);
+			GamePlayer._0024IID(_1.HeadFrameId, out var _);
 		}
 		if (EventOnHeadFrameSetAck != null)
 		{
@@ -8088,7 +8088,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(ShareAck _1)
 	{
 		Debug.Log("Receive ShareAck");
-		m_gamePlayer._0024JeD();
+		m_gamePlayer._0024ijD();
 		if (EventOnShareAck != null)
 		{
 			EventOnShareAck();
@@ -8099,7 +8099,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024KDD(_1.PetId, out var _);
+			GamePlayer._0024jID(_1.PetId, out var _);
 		}
 		if (EventOnPetSetAck != null)
 		{
@@ -8111,7 +8111,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024SDD(_1.CompleteStepIds, out var _);
+			GamePlayer._0024rID(_1.CompleteStepIds, out var _);
 		}
 		if (EventOnUserGuideSetAck != null)
 		{
@@ -8123,7 +8123,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("Receive PlayerDailyRereshNtf");
 		UpdateServerTime(_1.ServerTime);
-		m_gamePlayer._0024qeD();
+		m_gamePlayer._0024OjD();
 		if (EventOnDailyRefreshNtf != null)
 		{
 			EventOnDailyRefreshNtf();
@@ -8134,7 +8134,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("Receive PlayerWeekRefreshNtf");
 		UpdateServerTime(_1.ServerTime);
-		m_gamePlayer._0024hED();
+		m_gamePlayer._0024FJD();
 		if (EventOnWeekRefreshNtf != null)
 		{
 			EventOnWeekRefreshNtf();
@@ -8150,7 +8150,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(BuyEnergyAck _1)
 	{
 		Debug.Log("receive BuyEnergyAck result:" + _1.Result);
-		m_gamePlayer._0024WDD(out var _);
+		m_gamePlayer._0024vID(out var _);
 		if (EventOnBuyEnergy != null)
 		{
 			EventOnBuyEnergy(_1.Result);
@@ -8162,7 +8162,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive EnergyBoxMoveAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Hpd(_1.Energy);
+			m_gamePlayer._0024LTd(_1.Energy);
 		}
 		if (EventOnEnergyBoxMove != null)
 		{
@@ -8175,7 +8175,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive RedPointSetAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024WeD(_1.RedPoints, out var _);
+			m_gamePlayer._0024vjD(_1.RedPoints, out var _);
 		}
 		if (EventOnRedPointSetAck != null)
 		{
@@ -8201,7 +8201,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<UserSummary>();
 			foreach (ProUserSummary summary in _1.Summaries)
 			{
-				list.Add(PBTransformer._0024jZb(summary));
+				list.Add(PBTransformer._0024OZb(summary));
 			}
 		}
 		if (EventOnUserSummaryGetAck != null)
@@ -8213,8 +8213,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(FuncProgressPointChangeNtf _1)
 	{
 		DateTime dateTime = new DateTime(_1.Point);
-		DebugUtility._0024Odb("receive FuncProgressPointChangeNtf time:{0}", dateTime.ToString("u"));
-		m_gamePlayer._0024qDD(dateTime);
+		DebugUtility._0024qdb("receive FuncProgressPointChangeNtf time:{0}", dateTime.ToString("u"));
+		m_gamePlayer._0024OID(dateTime);
 		if (EventOnFuncProgressPointChange != null)
 		{
 			EventOnFuncProgressPointChange(dateTime);
@@ -8224,15 +8224,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SkinShowProgressPointChangeNtf _1)
 	{
 		DateTime dateTime = new DateTime(_1.Point);
-		DebugUtility._0024Odb("receive SkinShowProgressPointChangeNtf time:{0}", dateTime.ToString("u"));
-		m_gamePlayer._0024rDD(dateTime);
+		DebugUtility._0024qdb("receive SkinShowProgressPointChangeNtf time:{0}", dateTime.ToString("u"));
+		m_gamePlayer._0024PID(dateTime);
 	}
 
 	private void OnMessage(RecoverEnergyNtf _1)
 	{
-		DebugUtility._0024Odb("receive RecoverEnergyNtf energy:{0} BoxEnergy:{1} flushTime:{2} bBoxFlush:{3}", _1.Energy, _1.BoxEnergy, new DateTime(_1.FlushTime), _1.BoxFlush);
+		DebugUtility._0024qdb("receive RecoverEnergyNtf energy:{0} BoxEnergy:{1} flushTime:{2} bBoxFlush:{3}", _1.Energy, _1.BoxEnergy, new DateTime(_1.FlushTime), _1.BoxFlush);
 		DateTime dateTime = new DateTime(_1.FlushTime);
-		m_gamePlayer._0024ipd(_1.Energy, _1.BoxEnergy, dateTime, _1.BoxFlush);
+		m_gamePlayer._0024mTd(_1.Energy, _1.BoxEnergy, dateTime, _1.BoxFlush);
 		if (EventOnRecoverEnergy != null)
 		{
 			EventOnRecoverEnergy(_1.Energy, _1.BoxEnergy, dateTime, _1.BoxFlush);
@@ -8241,8 +8241,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleInvitationFlagSetAck _1)
 	{
-		DebugUtility._0024Odb("receive ArenaBattleInvitationFlagSetAck Accept:{0}", _1.Accept);
-		m_gamePlayer._0024geD(_1.Accept);
+		DebugUtility._0024qdb("receive ArenaBattleInvitationFlagSetAck Accept:{0}", _1.Accept);
+		m_gamePlayer._0024EjD(_1.Accept);
 		if (EventOnSetArenaBattleInvationFlag != null)
 		{
 			EventOnSetArenaBattleInvationFlag(_1.Accept);
@@ -8251,7 +8251,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PlayerCharacterShowStateSetAck _1)
 	{
-		DebugUtility._0024Odb("receive PlayerCharacterShowStateSetAck");
+		DebugUtility._0024qdb("receive PlayerCharacterShowStateSetAck");
 		if (_1.Result == 0 && _1.CharacterShowSwitchStates != null)
 		{
 			List<KeyValuePair<CharacterShowSwitchType, bool>> list = new List<KeyValuePair<CharacterShowSwitchType, bool>>();
@@ -8259,7 +8259,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				list.Add(new KeyValuePair<CharacterShowSwitchType, bool>((CharacterShowSwitchType)characterShowSwitchState.Key, characterShowSwitchState.Value));
 			}
-			m_gamePlayer._0024eeD(list);
+			m_gamePlayer._0024CjD(list);
 		}
 		if (EventOnPlayerCharacterShowStateSet != null)
 		{
@@ -8270,8 +8270,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(ServerCreateTimeSettleDownNtf _1)
 	{
 		DateTime dateTime = new DateTime(_1.CreateTime);
-		DebugUtility._0024Odb("receive ServerCreateTimeSettleDownNtf createTime:{0}", dateTime.ToString("s"));
-		m_gamePlayer._0024jeD(dateTime);
+		DebugUtility._0024qdb("receive ServerCreateTimeSettleDownNtf createTime:{0}", dateTime.ToString("s"));
+		m_gamePlayer._0024HjD(dateTime);
 		if (EventOnServerCreateTimeSettleDown != null)
 		{
 			EventOnServerCreateTimeSettleDown(dateTime);
@@ -8280,12 +8280,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PlayerLostRewardRetrievalAck _1)
 	{
-		DebugUtility._0024Odb("receive PlayerLostRewardRetrievalAck");
+		DebugUtility._0024qdb("receive PlayerLostRewardRetrievalAck");
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024vtd(_1.IsPay, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024fyd(_1.IsPay, list);
 		}
 		if (EventOnPlayerLostRewardRetrievalAck != null)
 		{
@@ -8325,10 +8325,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("SendAbyssReappearBattleFinishReq, levelId={0}", _1);
 		AbyssReappearBattleFinishReq abyssReappearBattleFinishReq = new AbyssReappearBattleFinishReq();
 		abyssReappearBattleFinishReq.LevelId = _1;
-		abyssReappearBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		abyssReappearBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			abyssReappearBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			abyssReappearBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -8381,8 +8381,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive AbyssReappearBattleStartAck, Result={0}, LevelId={1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Fod(_1.LevelId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024JSd(_1.LevelId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnAbyssReappearBattleStartAck != null)
 		{
@@ -8395,9 +8395,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive AbyssReappearBattleFinishAck, Result={0}, LevelId={1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024god(_1.LevelId, battleRecord, battleResultStatInfo, out var _);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024kSd(_1.LevelId, battleRecord, battleResultStatInfo, out var _);
 		}
 		if (EventOnAbyssReappearBattleFinishAck != null)
 		{
@@ -8411,8 +8411,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024fod(_1.LevelId, _1.TargetRewardIndex, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024jSd(_1.LevelId, _1.TargetRewardIndex, list);
 		}
 		if (EventOnAbyssReappearReceiveDamageRewardAck != null)
 		{
@@ -8426,7 +8426,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		AbyssReappearLevelCompletedInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024Tvb(_1.LevelCompletedInfo);
+			arg = PBTransformer._0024yvb(_1.LevelCompletedInfo);
 		}
 		if (EventOnAbyssReappearQueryTopDamageCompletedInfoAck != null)
 		{
@@ -8452,10 +8452,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("AbysslChallengeBattleFinishReq, levelId={0}", _1);
 		AbysslChallengeBattleFinishReq abysslChallengeBattleFinishReq = new AbysslChallengeBattleFinishReq();
 		abysslChallengeBattleFinishReq.LevelId = _1;
-		abysslChallengeBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		abysslChallengeBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			abysslChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			abysslChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -8515,10 +8515,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		AbysslChallengeNewHardBattleFinishReq abysslChallengeNewHardBattleFinishReq = new AbysslChallengeNewHardBattleFinishReq();
 		abysslChallengeNewHardBattleFinishReq.Round = _1;
 		abysslChallengeNewHardBattleFinishReq.FirstHalf = _1;
-		abysslChallengeNewHardBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		abysslChallengeNewHardBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			abysslChallengeNewHardBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			abysslChallengeNewHardBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -8590,8 +8590,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(AbysslChallengeGlobalInfoUpdateNtf _1)
 	{
 		Debug.Log("Receive AbysslChallengeGlobalInfoUpdateNtf leveId:" + _1.CurOpenLevelInfo.LevelId);
-		AbysslChallengeOpenLevelInfo abysslChallengeOpenLevelInfo = PBTransformer._0024Uvb(_1.CurOpenLevelInfo);
-		m_gamePlayer._0024XAD(abysslChallengeOpenLevelInfo);
+		AbysslChallengeOpenLevelInfo abysslChallengeOpenLevelInfo = PBTransformer._0024zvb(_1.CurOpenLevelInfo);
+		m_gamePlayer._0024wFD(abysslChallengeOpenLevelInfo);
 	}
 
 	private void OnMessage(AbysslChallengeBattleStartAck _1)
@@ -8599,9 +8599,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive AbysslChallengeBattleStartAck, Result={0}, LevelId={1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024zAD(_1.LevelId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024XFD(_1.LevelId);
 		}
 		if (EventOnAbysslChallengeBattleStartAck != null)
 		{
@@ -8615,11 +8615,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024ZAD(_1.LevelId, battleRecord, battleResultStatInfo);
-			list = PBTransformer._0024NVb(_1.DamageStageRewards);
-			m_gamePlayer._0024LOd(list);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024yFD(_1.LevelId, battleRecord, battleResultStatInfo);
+			list = PBTransformer._0024sVb(_1.DamageStageRewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnAbysslChallengeBattleFinishAck != null)
 		{
@@ -8633,9 +8633,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024AbD(_1.LevelId, _1.SweepTimes);
-			list = PBTransformer._0024NVb(_1.TopDamageStageReward);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024zFD(_1.LevelId, _1.SweepTimes);
+			list = PBTransformer._0024sVb(_1.TopDamageStageReward);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnAbysslChallengeSweepAck != null)
 		{
@@ -8649,7 +8649,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		AbysslChallengeLevelCompletedInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024Vvb(_1.CompetedInfo);
+			arg = PBTransformer._0024aVb(_1.CompetedInfo);
 		}
 		if (EventOnAbysslChallengeQueryTopDamageCompletedInfoAck != null)
 		{
@@ -8660,14 +8660,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(AbysslChallengeNewGlobalInfoUpdateNtf _1)
 	{
 		Debug.Log("Receive AbysslChallengeNewGlobalInfoUpdateNtf Round:" + ((_1.CurRoundInfo != null) ? _1.CurRoundInfo.Round : 0));
-		AbyssChallengeRoundGlobalInfo abyssChallengeRoundGlobalInfo = PBTransformer._0024Wvb(_1.CurRoundInfo);
+		AbyssChallengeRoundGlobalInfo abyssChallengeRoundGlobalInfo = PBTransformer._0024bVb(_1.CurRoundInfo);
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (KeyValuePair<int, int> item in _1.Boss2RankP1)
 		{
 			dictionary.set_Item(item.Key, item.Value);
 		}
-		m_gamePlayer._0024DbD(abyssChallengeRoundGlobalInfo);
-		m_gamePlayer._0024lod(dictionary);
+		m_gamePlayer._0024cgD(abyssChallengeRoundGlobalInfo);
+		m_gamePlayer._0024pSd(dictionary);
 		if (EventOnAbysslChallengeNewHardRoundSync != null)
 		{
 			EventOnAbysslChallengeNewHardRoundSync(abyssChallengeRoundGlobalInfo?.Round ?? 0);
@@ -8679,9 +8679,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive AbysslChallengeNewHardBattleStartAck, Result={0}, Round={1} FirstHalf={2}", _1.Result, _1.Round, _1.FirstHalf);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024hod(_1.Round, _1.FirstHalf);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024lSd(_1.Round, _1.FirstHalf);
 		}
 		if (EventOnAbysslChallengeNewHardBattleStartAck != null)
 		{
@@ -8695,11 +8695,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024Hod(battleRecord, battleResultStatInfo);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024LSd(battleRecord, battleResultStatInfo);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnAbysslChallengeNewHardBattleFinishAck != null)
 		{
@@ -8712,7 +8712,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive AbysslChallengeNewHardSetCharOfPosAck, Result={0}, Round={1}", _1.Result, _1.Round);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iod(_1.Round, _1.Pos, _1.CharId);
+			m_gamePlayer._0024mSd(_1.Round, _1.Pos, _1.CharId);
 		}
 		if (EventOnAbysslChallengeNewHardSetCharOfPosAck != null)
 		{
@@ -8727,11 +8727,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Iod(_1.Round);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.MCRewards);
-			m_gamePlayer._0024LOd(list2);
+			m_gamePlayer._0024MSd(_1.Round);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.MCRewards);
+			m_gamePlayer._0024Ptd(list2);
 		}
 		if (EventOnAbysslChallengeNewHardSweepAck != null)
 		{
@@ -8745,9 +8745,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jod(_1.Round, _1.SweepNum);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024nSd(_1.Round, _1.SweepNum);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnAbysslChallengeNewHardSweepRewardAck != null)
 		{
@@ -8761,7 +8761,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		AbysslChallengeNewHardCompletedInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024Yvb(_1.CompetedInfo);
+			arg = PBTransformer._0024dVb(_1.CompetedInfo);
 		}
 		if (EventOnAbysslChallengeNewHardTopDamageCompletedInfoAck != null)
 		{
@@ -8777,12 +8777,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendActivityCampLevelUpReq(int _1)
 	{
-		DebugUtility._0024Odb("SendActivityCampLevelUpReq");
+		DebugUtility._0024qdb("SendActivityCampLevelUpReq");
 		ActivityCampLevelUpReq activityCampLevelUpReq = new ActivityCampLevelUpReq();
 		activityCampLevelUpReq.ActivityId = _1;
 		if (!SendMessage(activityCampLevelUpReq))
 		{
-			DebugUtility._0024Pdb("SendActivityCampLevelUpReq failed! activityId:" + _1);
+			DebugUtility._0024rdb("SendActivityCampLevelUpReq failed! activityId:" + _1);
 			return false;
 		}
 		return true;
@@ -8790,13 +8790,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ActivityCampLevelUpAck _1)
 	{
-		DebugUtility._0024Odb("receive ActivityCampLevelUpAck result:{0} activityId:{1}", _1.Result, _1.ActivityId);
+		DebugUtility._0024qdb("receive ActivityCampLevelUpAck result:{0} activityId:{1}", _1.Result, _1.ActivityId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024ObD(_1.ActivityId);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024ngD(_1.ActivityId);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnActivityCampLevelUp != null)
 		{
@@ -8806,7 +8806,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendActivityCampOperateReq(int _1, int _1, byte _1)
 	{
-		DebugUtility._0024Odb("SendActivityCampOperateReq charInCampId:{0} operationInCampId:{1} selectIndex:{2}", _1, _1, _1);
+		DebugUtility._0024qdb("SendActivityCampOperateReq charInCampId:{0} operationInCampId:{1} selectIndex:{2}", _1, _1, _1);
 		ActivityCampOperateReq activityCampOperateReq = new ActivityCampOperateReq();
 		activityCampOperateReq.OperationInfo = new ProActivityOperationInfo();
 		activityCampOperateReq.OperationInfo.CharInCampId = _1;
@@ -8814,7 +8814,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		activityCampOperateReq.OperationInfo.SelectIndex = _1;
 		if (!SendMessage(activityCampOperateReq))
 		{
-			DebugUtility._0024Pdb("SendActivityCampOperateReq charInCampId:{0} operationInCampId:{1} selectIndex:{2} failed!", _1, _1, _1);
+			DebugUtility._0024rdb("SendActivityCampOperateReq charInCampId:{0} operationInCampId:{1} selectIndex:{2} failed!", _1, _1, _1);
 			return false;
 		}
 		return true;
@@ -8822,13 +8822,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ActivityCampOperateAck _1)
 	{
-		DebugUtility._0024Odb("receive ActivityCampOperateAck result:{0} charInCampId:{1} operationInCampId:{2} selectIndex:{3}", _1.Result, _1.OperationInfo.CharInCampId, _1.OperationInfo.OperationId, _1.OperationInfo.SelectIndex);
+		DebugUtility._0024qdb("receive ActivityCampOperateAck result:{0} charInCampId:{1} operationInCampId:{2} selectIndex:{3}", _1.Result, _1.OperationInfo.CharInCampId, _1.OperationInfo.OperationId, _1.OperationInfo.SelectIndex);
 		List<BagItem> list = new List<BagItem>();
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024sod(_1.OperationInfo.CharInCampId, _1.OperationInfo.OperationId, (sbyte)_1.OperationInfo.SelectIndex);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024wSd(_1.OperationInfo.CharInCampId, _1.OperationInfo.OperationId, (sbyte)_1.OperationInfo.SelectIndex);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnActivityCampOperate != null)
 		{
@@ -8838,12 +8838,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendActivityPlayTimeline(int _1)
 	{
-		DebugUtility._0024Odb("SendActivityPlayTimeline timelineId:" + _1);
+		DebugUtility._0024qdb("SendActivityPlayTimeline timelineId:" + _1);
 		ActivityPlayCampTimelineReq activityPlayCampTimelineReq = new ActivityPlayCampTimelineReq();
 		activityPlayCampTimelineReq.TimelineId = _1;
 		if (!SendMessage(activityPlayCampTimelineReq))
 		{
-			DebugUtility._0024Pdb("SendActivityPlayTimeline failed! timelineId:{0}", _1);
+			DebugUtility._0024rdb("SendActivityPlayTimeline failed! timelineId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -8851,10 +8851,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ActivityPlayCampTimelineAck _1)
 	{
-		DebugUtility._0024Odb("receive ActivityPlayCampTimelineAck result:{0} timelineId:{1}", _1.Result, _1.TimelineId);
+		DebugUtility._0024qdb("receive ActivityPlayCampTimelineAck result:{0} timelineId:{1}", _1.Result, _1.TimelineId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024QbD(_1.TimelineId);
+			m_gamePlayer._0024pgD(_1.TimelineId);
 		}
 		if (EventOnActionActivityCampPlayTimeline != null)
 		{
@@ -8864,12 +8864,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendActivityCampReceiveCollectionRewardReq(int _1)
 	{
-		DebugUtility._0024Odb("SendActivityCampReceiveCollectionRewardReq collectionId:" + _1);
+		DebugUtility._0024qdb("SendActivityCampReceiveCollectionRewardReq collectionId:" + _1);
 		ActivityCampReceiveCollectionRewardReq activityCampReceiveCollectionRewardReq = new ActivityCampReceiveCollectionRewardReq();
 		activityCampReceiveCollectionRewardReq.CollectionId = _1;
 		if (!SendMessage(activityCampReceiveCollectionRewardReq))
 		{
-			DebugUtility._0024Pdb("SendActivityCampReceiveCollectionRewardReq failed");
+			DebugUtility._0024rdb("SendActivityCampReceiveCollectionRewardReq failed");
 			return false;
 		}
 		return true;
@@ -8877,13 +8877,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ActivityCampReceiveCollectionRewardAck _1)
 	{
-		DebugUtility._0024Odb("Receive ActivityCampReceiveCollectionRewardAck result:{0} collectionId:{1}", _1.Result, _1.CollectionId);
+		DebugUtility._0024qdb("Receive ActivityCampReceiveCollectionRewardAck result:{0} collectionId:{1}", _1.Result, _1.CollectionId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024RbD(_1.CollectionId);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024qgD(_1.CollectionId);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnActivityCampReceiveCollectionReward != null)
 		{
@@ -8908,7 +8908,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive AppointStartAck Result={_1.Result} AppointId={_1.AppointId} Round={_1.Round} CharIdList={list.ToString('|')} StartTime={dateTime} CompleteTimeSec={_1.CompleteTimeSec}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Sod(_1.AppointId, _1.Round, list, dateTime, _1.CompleteTimeSec);
+			m_gamePlayer._0024WSd(_1.AppointId, _1.Round, list, dateTime, _1.CompleteTimeSec);
 		}
 		if (EventOnAppointStartAck != null)
 		{
@@ -8928,10 +8928,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (_1.Rewards != null)
 		{
-			appointCompleteInfo.Rewards.AddRange(PBTransformer._0024NVb(_1.Rewards));
+			appointCompleteInfo.Rewards.AddRange(PBTransformer._0024sVb(_1.Rewards));
 		}
 		Debug.Log($"Receive AppointCompleteNtf AppointInfoId={appointCompleteInfo.AppointInfoId} UseDailyRewardFunctionType={appointCompleteInfo.UseDailyRewardFunctionType} NextStartTime={appointCompleteInfo.NextStartTime} AutoUseEnergyFishCount={appointCompleteInfo.AutoUseEnergyFishCount} AutoUseBoxEnergyCount={appointCompleteInfo.AutoUseBoxEnergyCount}");
-		m_gamePlayer._0024wod(appointCompleteInfo);
+		m_gamePlayer._0024atd(appointCompleteInfo);
 		if (EventOnAppointCompleteNtf != null)
 		{
 			EventOnAppointCompleteNtf(appointCompleteInfo);
@@ -8943,7 +8943,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive AppointCancelAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024tod();
+			m_gamePlayer._0024xSd();
 		}
 		if (EventOnAppointCancelAck != null)
 		{
@@ -8956,7 +8956,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive AppointSetUseDailyRewardTimesAck Result={_1.Result} FunctionType={(GameFunctionType)_1.FunctionType} CanUse={_1.CanUse}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Tod((GameFunctionType)_1.FunctionType, _1.CanUse);
+			m_gamePlayer._0024XSd((GameFunctionType)_1.FunctionType, _1.CanUse);
 		}
 		if (EventOnAppointSetUseDailyRewardTimesAck != null)
 		{
@@ -8969,7 +8969,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive AppointSetPreferDailyRewardTimesAck Result={_1.Result} FunctionType={(GameFunctionType)_1.FunctionType}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024uod((GameFunctionType)_1.FunctionType);
+			m_gamePlayer._0024ySd((GameFunctionType)_1.FunctionType);
 		}
 		if (EventOnAppointSetPreferDailyRewardTimesAck != null)
 		{
@@ -8982,7 +8982,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive AppointAddEngeryFishAck Result={_1.Result} Count={_1.Count}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Uod(_1.Count);
+			m_gamePlayer._0024YSd(_1.Count);
 		}
 		if (EventOnAppointAddEngeryFishAck != null)
 		{
@@ -8995,7 +8995,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive AppointAddBoxEnergyAck Result={_1.Result} Count={_1.Count}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024vod(_1.Count);
+			m_gamePlayer._0024zSd(_1.Count);
 		}
 		if (EventOnAppointAddBoxEnergyAck != null)
 		{
@@ -9008,7 +9008,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive AppointResetAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Vod();
+			m_gamePlayer._0024ZSd();
 		}
 		if (EventOnAppointResetAck != null)
 		{
@@ -9126,10 +9126,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaPlayerInfoGetAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaPlayerInfoGetAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaPlayerInfoGetAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024dOd(PBTransformer._0024BVb(_1.ArenaPlayerInfo));
+			m_gamePlayer._0024htd(PBTransformer._0024gVb(_1.ArenaPlayerInfo));
 		}
 		if (EventOnArenaPlayerInfoGetAck != null)
 		{
@@ -9139,10 +9139,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaFlushOpponentsAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaFlushOpponentsAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaFlushOpponentsAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024DOd(_1: false);
+			m_gamePlayer._0024Htd(_1: false);
 		}
 		if (EventOnArenaFlushOpponentsAck != null)
 		{
@@ -9152,7 +9152,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaOpponentViewAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaOpponentViewAck Result:{0} ArenaBattleId:{1}", _1.Result, _1.ArenaBattleId);
+		DebugUtility._0024qdb("Receive ArenaOpponentViewAck Result:{0} ArenaBattleId:{1}", _1.Result, _1.ArenaBattleId);
 		if (EventOnArenaOpponentViewAck == null)
 		{
 			return;
@@ -9160,19 +9160,19 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<CharInstanceInfo> list = new List<CharInstanceInfo>();
 		foreach (ProPlayerTeamBattleFormationMember character in _1.Characters)
 		{
-			list.Add(PBTransformer._0024Pwb(character.CharInstanceInfo));
+			list.Add(PBTransformer._0024vwb(character.CharInstanceInfo));
 		}
 		EventOnArenaOpponentViewAck(_1.Result, list, _1.BattlePower, _1.ArenaBattleId);
 	}
 
 	private void OnMessage(ArenaOpponentAttackAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaOpponentAttackAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaOpponentAttackAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			ArenaBattleInfo arenaBattleInfo = PBTransformer._0024EVb(_1.OpponentDefensiveBattleInfo);
-			m_gamePlayer._0024zod(arenaBattleInfo, _1.AutoBattle);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			ArenaBattleInfo arenaBattleInfo = PBTransformer._0024jVb(_1.OpponentDefensiveBattleInfo);
+			m_gamePlayer._0024dtd(arenaBattleInfo, _1.AutoBattle);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnArenaOpponentAttackAck != null)
 		{
@@ -9182,15 +9182,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleFinishedAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaBattleFinishedAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaBattleFinishedAck Result:" + _1.Result);
 		List<BagItem> list = new List<BagItem>();
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
-		BattleRecord battleRecord = GetCurBattle()._0024mwA();
-		m_gamePlayer._0024bOd(_1.Result, _1.Win, battleRecord);
+		BattleRecord battleRecord = GetCurBattle()._0024NwA();
+		m_gamePlayer._0024ftd(_1.Result, _1.Win, battleRecord);
 		if (EventOnArenaBattleFinishedAck != null)
 		{
 			EventOnArenaBattleFinishedAck(_1.Result, list, _1.GotArenaPoint, _1.Win);
@@ -9199,7 +9199,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaRevengeOpponentGetAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaRevengeOpponentGetAck Result:{0} ArenaBattleId:{1}", _1.Result, _1.ArenaBattleId);
+		DebugUtility._0024qdb("Receive ArenaRevengeOpponentGetAck Result:{0} ArenaBattleId:{1}", _1.Result, _1.ArenaBattleId);
 		ArenaPlayerSimpleInfo arg = null;
 		List<CharInstanceInfo> list = null;
 		if (_1.Result == 0)
@@ -9207,9 +9207,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<CharInstanceInfo>();
 			foreach (ProPlayerTeamBattleFormationMember character in _1.Characters)
 			{
-				list.Add(PBTransformer._0024Pwb(character.CharInstanceInfo));
+				list.Add(PBTransformer._0024vwb(character.CharInstanceInfo));
 			}
-			arg = PBTransformer._0024gVb(_1.Opponent);
+			arg = PBTransformer._0024KVb(_1.Opponent);
 		}
 		if (EventOnArenaRevengeOpponentGetAck != null)
 		{
@@ -9219,12 +9219,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaOpponentRevengeAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaOpponentRevengeAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaOpponentRevengeAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			ArenaBattleInfo arenaBattleInfo = PBTransformer._0024EVb(_1.OpponentDefensiveBattleInfo);
-			m_gamePlayer._0024aOd(_1.BattleReportInstanceId, _1.AutoBattle, arenaBattleInfo);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			ArenaBattleInfo arenaBattleInfo = PBTransformer._0024jVb(_1.OpponentDefensiveBattleInfo);
+			m_gamePlayer._0024etd(_1.BattleReportInstanceId, _1.AutoBattle, arenaBattleInfo);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnArenaOpponentRevengeAck != null)
 		{
@@ -9234,11 +9234,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaPlayerSetDefensiveInfoAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaPlayerSetDefensiveInfoAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaPlayerSetDefensiveInfoAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			ArenaDefensiveInfo arenaDefensiveInfo = PBTransformer._0024CVb(_1.DefensiveTeam);
-			m_gamePlayer._0024NBD(arenaDefensiveInfo);
+			ArenaDefensiveInfo arenaDefensiveInfo = PBTransformer._0024hVb(_1.DefensiveTeam);
+			m_gamePlayer._0024mGD(arenaDefensiveInfo);
 		}
 		if (EventOnArenaPlayerSetDefensiveTeamAck != null)
 		{
@@ -9248,13 +9248,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaVictoryPointsRewardGainAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaVictoryPointsRewardGainAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaVictoryPointsRewardGainAck Result:" + _1.Result);
 		List<BagItem> list = new List<BagItem>();
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024FBD(_1.RewardIndex);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024eGD(_1.RewardIndex);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnArenaVictoryPointsRewardGainAck != null)
 		{
@@ -9264,15 +9264,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleReportBasicDataGetAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaBattleReportBasicDataGetAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaBattleReportBasicDataGetAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
 			List<ArenaBattleReportInfo> list = new List<ArenaBattleReportInfo>();
 			foreach (ProArenaBattleReportInfo report in _1.Reports)
 			{
-				list.Add(PBTransformer._0024IVb(report));
+				list.Add(PBTransformer._0024nVb(report));
 			}
-			m_gamePlayer._0024cOd(list, _1.NextBattleReportIndex);
+			m_gamePlayer._0024gtd(list, _1.NextBattleReportIndex);
 		}
 		if (EventOnArenaBattleReportBasicDataGetAck != null)
 		{
@@ -9282,14 +9282,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaTopRankPlayersGetAck _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaTopRankPlayersGetAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive ArenaTopRankPlayersGetAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024mBD(_1.MineRank);
+			m_gamePlayer._0024KGD(_1.MineRank);
 			m_gamePlayer.ArenaTopRankPlayers.Clear();
 			foreach (ProArenaTopRankUserSummary topRankPlayer in _1.TopRankPlayers)
 			{
-				m_gamePlayer.ArenaTopRankPlayers.Add(PBTransformer._0024iVb(topRankPlayer));
+				m_gamePlayer.ArenaTopRankPlayers.Add(PBTransformer._0024MVb(topRankPlayer));
 			}
 		}
 		if (EventOnArenaTopRankPlayersGetAck != null)
@@ -9300,9 +9300,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleReportNtf _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaBattleReportNtf");
-		ArenaBattleReportInfo arenaBattleReportInfo = PBTransformer._0024IVb(_1.BattleReport);
-		m_gamePlayer._0024bcD(arenaBattleReportInfo, _1.ArenaLevelId, (ushort)_1.ArenaPoints);
+		DebugUtility._0024qdb("Receive ArenaBattleReportNtf");
+		ArenaBattleReportInfo arenaBattleReportInfo = PBTransformer._0024nVb(_1.BattleReport);
+		m_gamePlayer._0024ZGD(arenaBattleReportInfo, _1.ArenaLevelId, (ushort)_1.ArenaPoints);
 		if (EventOnArenaBattleReportNtf != null)
 		{
 			EventOnArenaBattleReportNtf();
@@ -9311,13 +9311,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaFlushOpponentsNtf _1)
 	{
-		DebugUtility._0024Odb("Receive ArenaFlushOpponentsNtf");
+		DebugUtility._0024qdb("Receive ArenaFlushOpponentsNtf");
 		List<ArenaPlayerSimpleInfo> list = new List<ArenaPlayerSimpleInfo>();
 		foreach (ProArenaPlayerSimpleInfo opponent in _1.Opponents)
 		{
-			list.Add(PBTransformer._0024gVb(opponent));
+			list.Add(PBTransformer._0024KVb(opponent));
 		}
-		m_gamePlayer._0024BOd(list, _1.NextFlushOpponentTime);
+		m_gamePlayer._0024Ftd(list, _1.NextFlushOpponentTime);
 		if (EventOnArenaFlushOpponentsNtf != null)
 		{
 			EventOnArenaFlushOpponentsNtf();
@@ -9326,8 +9326,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(BuyArenaTicketAck _1)
 	{
-		DebugUtility._0024Odb("Receive BuyArenaTicketAck result:" + _1.Result);
-		m_gamePlayer._0024TBD(out var _);
+		DebugUtility._0024qdb("Receive BuyArenaTicketAck result:" + _1.Result);
+		m_gamePlayer._0024sGD(out var _);
 		if (EventOnBuyArenaTicketAck != null)
 		{
 			EventOnBuyArenaTicketAck(_1.Result);
@@ -9336,13 +9336,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaReceiveLevelRewardAck _1)
 	{
-		DebugUtility._0024Odb("ArenaReceiveLevelRewardAck result:{0} battleId:{1}", _1.Result, _1.BattleId);
+		DebugUtility._0024qdb("ArenaReceiveLevelRewardAck result:{0} battleId:{1}", _1.Result, _1.BattleId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024VBD(_1.Level, _1.BattleId, _1.NextLevelRewardBattleMapIds);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024uGD(_1.Level, _1.BattleId, _1.NextLevelRewardBattleMapIds);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnArenaReceiveLevelReward != null)
 		{
@@ -9352,10 +9352,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaReceiveDefendRewardAck _1)
 	{
-		DebugUtility._0024Odb("ArenaReceiveDefendRewardAck result:{0}", _1.Result);
+		DebugUtility._0024qdb("ArenaReceiveDefendRewardAck result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024wBD();
+			m_gamePlayer._0024UGD();
 		}
 		if (EventOnArenaReceiveDefendReward != null)
 		{
@@ -9365,13 +9365,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaReceiveDefendAchievementRewardAck _1)
 	{
-		DebugUtility._0024Odb("ArenaReceiveDefendAchievementRewardAck result:{0} achievementId:{1}", _1.Result, _1.AchievementId);
+		DebugUtility._0024qdb("ArenaReceiveDefendAchievementRewardAck result:{0} achievementId:{1}", _1.Result, _1.AchievementId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024iBD(_1.AchievementId);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024GGD(_1.AchievementId);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnArenaReceiveDefendAchievementReward != null)
 		{
@@ -9381,10 +9381,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaSelectDefendBattleMapAck _1)
 	{
-		DebugUtility._0024Odb("ArenaSelectDefendBattleMapAck result:{0} achievementId:{1}", _1.Result, _1.BattleMapId);
+		DebugUtility._0024qdb("ArenaSelectDefendBattleMapAck result:{0} achievementId:{1}", _1.Result, _1.BattleMapId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024XBD(_1.BattleMapId);
+			m_gamePlayer._0024wGD(_1.BattleMapId);
 		}
 		if (EventOnSelectDefendBattleMap != null)
 		{
@@ -9394,13 +9394,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaReceiveBattleAchievementRewardAck _1)
 	{
-		DebugUtility._0024Odb("ArenaReceiveBattleAchievementRewardAck result:{0} achievementId:{1}", _1.Result, _1.AchievementId);
+		DebugUtility._0024qdb("ArenaReceiveBattleAchievementRewardAck result:{0} achievementId:{1}", _1.Result, _1.AchievementId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024xBD(_1.AchievementId);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024VGD(_1.AchievementId);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnArenaReceiveBattleAchievementReward != null)
 		{
@@ -9410,16 +9410,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaSweepAck _1)
 	{
-		DebugUtility._0024Odb("ArenaSweepAck Result:{0} BattleReportInstanceId:{1}", _1.Result, _1.BattleReportInstanceId);
+		DebugUtility._0024qdb("ArenaSweepAck Result:{0} BattleReportInstanceId:{1}", _1.Result, _1.BattleReportInstanceId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
 			if (_1.Rewards != null)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
+				list = PBTransformer._0024sVb(_1.Rewards);
 			}
-			m_gamePlayer._0024PBD(_1.BattleReportInstanceId);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024oGD(_1.BattleReportInstanceId);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnArenaSweepAck != null)
 		{
@@ -9429,7 +9429,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleInviteAck _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleInviteAck Result:{0} OverdueTime:{1}", _1.Result, _1.OverdueTime);
+		DebugUtility._0024qdb("ArenaBattleInviteAck Result:{0} OverdueTime:{1}", _1.Result, _1.OverdueTime);
 		if (EventOnArenaBattleInviteAck != null)
 		{
 			EventOnArenaBattleInviteAck(_1.Result, _1.OverdueTime);
@@ -9438,7 +9438,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleInvitedNtf _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleInvitedNtf InviterUserId:{0} InviterName:{1} InviterLevel:{2} OverdueTime:{3} BattleType:{4} BattleMode:{5} SceneId:{6}", _1.InviterUserId, _1.InviterName, _1.InviterLevel, _1.OverdueTime, _1.BattleType, _1.BattleMode, _1.ArenaTypeSceneId);
+		DebugUtility._0024qdb("ArenaBattleInvitedNtf InviterUserId:{0} InviterName:{1} InviterLevel:{2} OverdueTime:{3} BattleType:{4} BattleMode:{5} SceneId:{6}", _1.InviterUserId, _1.InviterName, _1.InviterLevel, _1.OverdueTime, _1.BattleType, _1.BattleMode, _1.ArenaTypeSceneId);
 		if (EventOnArenaBattleInvitedNtf != null)
 		{
 			EventOnArenaBattleInvitedNtf(_1.Result, _1.InviterUserId, _1.InviterName, _1.InviterLevel, _1.OverdueTime, _1.BattleType, _1.BattleMode, _1.ArenaTypeSceneId);
@@ -9447,7 +9447,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleCancelAck _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleCancelAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("ArenaBattleCancelAck Result:{0}", _1.Result);
 		if (EventOnArenaBattleCancelAck != null)
 		{
 			EventOnArenaBattleCancelAck(_1.Result);
@@ -9456,7 +9456,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleAcceptAck _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleAcceptAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("ArenaBattleAcceptAck Result:{0}", _1.Result);
 		if (EventOnArenaBattleAcceptAck != null)
 		{
 			EventOnArenaBattleAcceptAck(_1.Result);
@@ -9465,7 +9465,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleDeclineAck _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleDeclineAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("ArenaBattleDeclineAck Result:{0}", _1.Result);
 		if (EventOnArenaBattleDeclineAck != null)
 		{
 			EventOnArenaBattleDeclineAck(_1.Result);
@@ -9474,7 +9474,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleDeclineNtf _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleDeclineNtf");
+		DebugUtility._0024qdb("ArenaBattleDeclineNtf");
 		if (EventOnArenaBattleDeclineNtf != null)
 		{
 			EventOnArenaBattleDeclineNtf();
@@ -9483,7 +9483,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleTimeoutNtf _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleTimeoutNtf");
+		DebugUtility._0024qdb("ArenaBattleTimeoutNtf");
 		if (EventOnArenaBattleTimeoutNtf != null)
 		{
 			EventOnArenaBattleTimeoutNtf();
@@ -9492,7 +9492,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ArenaBattleCancelNtf _1)
 	{
-		DebugUtility._0024Odb("ArenaBattleCancelNtf, result:{0}", _1.Result);
+		DebugUtility._0024qdb("ArenaBattleCancelNtf, result:{0}", _1.Result);
 		if (EventOnArenaBattleCancelNtf != null)
 		{
 			EventOnArenaBattleCancelNtf(_1.Result, _1.InviterUserId);
@@ -9580,10 +9580,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("SendArenaBattleFinishedReq");
 		ArenaBattleFinishedReq arenaBattleFinishedReq = new ArenaBattleFinishedReq();
-		arenaBattleFinishedReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		arenaBattleFinishedReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			arenaBattleFinishedReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			arenaBattleFinishedReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -9606,7 +9606,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		arenaPlayerSetDefensiveInfoReq.DefensiveTeam.BattleAssistId = _1;
 		foreach (ArenaPlayerCharActionInfo item in _1)
 		{
-			arenaPlayerSetDefensiveInfoReq.DefensiveTeam.DefenderCharacteres.Add(PBTransformer._0024eVb(item));
+			arenaPlayerSetDefensiveInfoReq.DefensiveTeam.DefenderCharacteres.Add(PBTransformer._0024IVb(item));
 		}
 		if (!SendMessage(arenaPlayerSetDefensiveInfoReq))
 		{
@@ -9793,13 +9793,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendShareBattleRecord(ulong _1, int _1)
 	{
-		DebugUtility._0024Odb("SendShareBattleRecord InstanceId:{0} Destination:{1}", _1, _1);
+		DebugUtility._0024qdb("SendShareBattleRecord InstanceId:{0} Destination:{1}", _1, _1);
 		ShareBattleRecordReq shareBattleRecordReq = new ShareBattleRecordReq();
 		shareBattleRecordReq.InstanceId = (long)_1;
 		shareBattleRecordReq.Destination = _1;
 		if (!SendMessage(shareBattleRecordReq))
 		{
-			DebugUtility._0024Pdb("SendShareBattleRecord failed instanceId:{0}", _1);
+			DebugUtility._0024rdb("SendShareBattleRecord failed instanceId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -9807,10 +9807,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ShareBattleRecordAck _1)
 	{
-		DebugUtility._0024Odb("ShareBattleRecordAck instanceId:{0} destination:{1}", _1.InstanceId, _1.Destination);
+		DebugUtility._0024qdb("ShareBattleRecordAck instanceId:{0} destination:{1}", _1.InstanceId, _1.Destination);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ccD((ulong)_1.InstanceId);
+			m_gamePlayer._0024AhD((ulong)_1.InstanceId);
 		}
 		if (EventOnShareBattleRecordAck != null)
 		{
@@ -9821,13 +9821,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(ArenaSeasonRefreshNtf _1)
 	{
 		string text = _1.NextMapIds.ToString('|');
-		DebugUtility._0024Odb("InitArenaSeasonNtf SeasonId:{0} IsRoundRobin:{1} Round:{2} PointLevel:{3} ArenaPoint:{4} NextMapIds:{5}", _1.SeasonId, _1.IsRoundRobin, _1.Round, _1.Level, _1.ArenaPoint, text);
+		DebugUtility._0024qdb("InitArenaSeasonNtf SeasonId:{0} IsRoundRobin:{1} Round:{2} PointLevel:{3} ArenaPoint:{4} NextMapIds:{5}", _1.SeasonId, _1.IsRoundRobin, _1.Round, _1.Level, _1.ArenaPoint, text);
 		ArenaSeasonHistoryInfo arenaSeasonHistoryInfo = null;
 		if (_1.HistoryInfo != null)
 		{
-			arenaSeasonHistoryInfo = PBTransformer._0024lVb(_1.HistoryInfo);
+			arenaSeasonHistoryInfo = PBTransformer._0024PVb(_1.HistoryInfo);
 		}
-		m_gamePlayer._0024GOd(_1.SeasonId, _1.IsRoundRobin, _1.Round, _1.Level, _1.ArenaPoint, _1.NextMapIds, arenaSeasonHistoryInfo);
+		m_gamePlayer._0024Ktd(_1.SeasonId, _1.IsRoundRobin, _1.Round, _1.Level, _1.ArenaPoint, _1.NextMapIds, arenaSeasonHistoryInfo);
 		if (EventOnInitArenaSeasonNtf != null)
 		{
 			EventOnInitArenaSeasonNtf();
@@ -9859,9 +9859,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024hOd(_1.ConfId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024ltd(_1.ConfId);
 		}
 		if (EventOnBackFlowHeadlinesReceiveRewardAck != null)
 		{
@@ -9881,9 +9881,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.BagItemInfos);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024KYd((ItemType)_1.ItemType, _1.ItemId, _1.InstanceId, _1.Count, _1.Params, _1: false, GameFunctionType.GameFunctionType_UseItem, string.Empty);
+			list = PBTransformer._0024sVb(_1.BagItemInfos);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024iDD((ItemType)_1.ItemType, _1.ItemId, _1.InstanceId, _1.Count, _1.Params, _1: false, GameFunctionType.GameFunctionType_UseItem, string.Empty);
 		}
 		if (EventOnUseItemAck != null)
 		{
@@ -9894,7 +9894,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(LockItemAck _1)
 	{
 		Debug.Log("LockItemAck result:{0} InstanceIds:{1} IsLock:{2}", _1.Result, string.Join(",", _1.InstanceIds.Select((long num) => num.ToString()).ToArray()), _1.IsLock);
-		m_gamePlayer._0024GCD(_1.InstanceIds, _1.IsLock, out var _);
+		m_gamePlayer._0024fHD(_1.InstanceIds, _1.IsLock, out var _);
 		if (EventOnLockItemAck != null)
 		{
 			EventOnLockItemAck(_1.Result, _1.InstanceIds);
@@ -9929,7 +9929,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			lockItemReq.InstanceIds.Add(item);
 		}
-		DebugUtility._0024Odb("SendLockItemReq InstanceIds=[{0}] IsLock={1}", string.Join(",", lockItemReq.InstanceIds.Select((long num) => num.ToString()).ToArray()), lockItemReq.IsLock);
+		DebugUtility._0024qdb("SendLockItemReq InstanceIds=[{0}] IsLock={1}", string.Join(",", lockItemReq.InstanceIds.Select((long num) => num.ToString()).ToArray()), lockItemReq.IsLock);
 		if (!SendMessage(lockItemReq))
 		{
 			Debug.LogError("SendLockItem failed!");
@@ -9953,13 +9953,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ComposeSoulAck _1)
 	{
-		DebugUtility._0024Odb("ComposeSoul Rarity:{0} Count:{1} Result{2}", _1.Rarity, _1.Count, _1.Result);
+		DebugUtility._0024qdb("ComposeSoul Rarity:{0} Count:{1} Result{2}", _1.Rarity, _1.Count, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024AdD((Rarity)_1.Rarity, _1.Count);
-			list = PBTransformer._0024NVb(_1.Souls);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024zHD((Rarity)_1.Rarity, _1.Count);
+			list = PBTransformer._0024sVb(_1.Souls);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnComposeSoul != null)
 		{
@@ -9981,11 +9981,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(RecycleCharacterFragmentsAck _1)
 	{
-		DebugUtility._0024Odb("RecycleCharacterFragmentsAck Result{0}", _1.Result);
+		DebugUtility._0024qdb("RecycleCharacterFragmentsAck Result{0}", _1.Result);
 		long arg = 0L;
 		if (_1.Result == 0)
 		{
-			arg = m_gamePlayer._0024POd(_1.Fragments);
+			arg = m_gamePlayer._0024Ttd(_1.Fragments);
 		}
 		if (EventOnRecycleCharacterFragments != null)
 		{
@@ -10003,7 +10003,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			setItemPreDiscardReq.InstanceIds.Add(item);
 		}
-		DebugUtility._0024Odb("SendSetItemPreDiscardReq InstanceIds=[{0}] PreDiscard={1}", string.Join(",", setItemPreDiscardReq.InstanceIds.Select((long num) => num.ToString()).ToArray()), setItemPreDiscardReq.PreDiscard);
+		DebugUtility._0024qdb("SendSetItemPreDiscardReq InstanceIds=[{0}] PreDiscard={1}", string.Join(",", setItemPreDiscardReq.InstanceIds.Select((long num) => num.ToString()).ToArray()), setItemPreDiscardReq.PreDiscard);
 		if (!SendMessage(setItemPreDiscardReq))
 		{
 			Debug.LogError("SendSetItemPreDiscardReq failed!");
@@ -10014,8 +10014,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SetItemPreDiscardAck _1)
 	{
-		DebugUtility._0024Odb("SetItemPreDiscardAck result={0} PreDiscard={1} InstanceIds={2}", _1.Result, _1.PreDiscard, string.Join(",", _1.InstanceIds.Select((long num) => num.ToString()).ToArray()));
-		m_gamePlayer._0024CdD(_1.InstanceIds, _1.PreDiscard, out var _);
+		DebugUtility._0024qdb("SetItemPreDiscardAck result={0} PreDiscard={1} InstanceIds={2}", _1.Result, _1.PreDiscard, string.Join(",", _1.InstanceIds.Select((long num) => num.ToString()).ToArray()));
+		m_gamePlayer._0024biD(_1.InstanceIds, _1.PreDiscard, out var _);
 		if (EventOnSetItemPreDiscardAck != null)
 		{
 			EventOnSetItemPreDiscardAck(_1.Result, _1.InstanceIds, _1.PreDiscard);
@@ -10039,10 +10039,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SoulRemakeAck _1)
 	{
-		DebugUtility._0024Odb("SetItemPreDiscardAck result={0}", _1.Result);
+		DebugUtility._0024qdb("SetItemPreDiscardAck result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024rOd(_1.SoulMaterialInsIds, PBTransformer._0024MVb(_1.NewSoulItem));
+			m_gamePlayer._0024vtd(_1.SoulMaterialInsIds, PBTransformer._0024rVb(_1.NewSoulItem));
 		}
 		if (EventOnSoulRemakeAck != null)
 		{
@@ -10052,13 +10052,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SoulRemakeSelectedAck _1)
 	{
-		DebugUtility._0024Odb("SoulRemakeSelectedAck result={0}", _1.Result);
-		List<BagItem> list = PBTransformer._0024NVb(_1.AllProduct);
+		DebugUtility._0024qdb("SoulRemakeSelectedAck result={0}", _1.Result);
+		List<BagItem> list = PBTransformer._0024sVb(_1.AllProduct);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ROd(_1.SelectedSoulInsId);
-			m_gamePlayer._0024LOd(list);
-			list.Add(m_gamePlayer._0024lcD<SoulItemInfo>(_1.SelectedSoulInsId));
+			m_gamePlayer._0024Vtd(_1.SelectedSoulInsId);
+			m_gamePlayer._0024Ptd(list);
+			list.Add(m_gamePlayer._0024JhD<SoulItemInfo>(_1.SelectedSoulInsId));
 		}
 		if (EventOnSoulRemakeSelectedAck != null)
 		{
@@ -10082,10 +10082,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SoulRedefineLockPropertyAck _1)
 	{
-		DebugUtility._0024Odb("SoulRemakeSelectedAck result={0}", _1.Result);
+		DebugUtility._0024qdb("SoulRemakeSelectedAck result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qCD(_1.SoulStoneInsId, _1.LockPropertyId);
+			m_gamePlayer._0024OHD(_1.SoulStoneInsId, _1.LockPropertyId);
 		}
 		if (EventOnSoulRedefineLockPropertyIdAck != null)
 		{
@@ -10110,10 +10110,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SoulRedefineAck _1)
 	{
-		DebugUtility._0024Odb("SoulRedefineAck result={0}", _1.Result);
+		DebugUtility._0024qdb("SoulRedefineAck result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024sOd(_1.SoulStoneInsId, _1.IsRedefineSuccess);
+			m_gamePlayer._0024wtd(_1.SoulStoneInsId, _1.IsRedefineSuccess);
 		}
 		if (EventOnSoulRedefineAck != null)
 		{
@@ -10181,7 +10181,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("ChangeEquipTitleAck result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jCD(_1.TitleId);
+			m_gamePlayer._0024HHD(_1.TitleId);
 		}
 		if (EventOnChangeTitleAck != null)
 		{
@@ -10210,15 +10210,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("ChangeEquipBadgeAck result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			IDictionary<int, DateTime> dictionary = m_gamePlayer._0024seD();
+			IDictionary<int, DateTime> dictionary = m_gamePlayer._0024QjD();
 			if (_1.BadgeId == 0)
 			{
-				m_gamePlayer._0024kCD(_1.BadgeId, DateTime.MinValue, _1.Index);
+				m_gamePlayer._0024IHD(_1.BadgeId, DateTime.MinValue, _1.Index);
 			}
 			else
 			{
 				DateTime dateTime = dictionary.get_Item(_1.BadgeId);
-				m_gamePlayer._0024kCD(_1.BadgeId, dateTime, _1.Index);
+				m_gamePlayer._0024IHD(_1.BadgeId, dateTime, _1.Index);
 			}
 		}
 		if (EvenOnChangeEquipBadgeAck != null)
@@ -10229,8 +10229,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SoulLabelAck _1)
 	{
-		DebugUtility._0024Odb("SoulLabelAck result={0} label={1} ids={2}", _1.Result, _1.SoulLabel, _1.SoulStoneInsIds);
-		m_gamePlayer._0024tOd(_1.SoulLabel, _1.SoulStoneInsIds);
+		DebugUtility._0024qdb("SoulLabelAck result={0} label={1} ids={2}", _1.Result, _1.SoulLabel, _1.SoulStoneInsIds);
+		m_gamePlayer._0024xtd(_1.SoulLabel, _1.SoulStoneInsIds);
 		if (EventOnSoulLabelAck != null)
 		{
 			EventOnSoulLabelAck(_1.Result, _1.SoulLabel, _1.SoulStoneInsIds);
@@ -10268,10 +10268,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CharacterFragmentLockAck _1)
 	{
-		DebugUtility._0024Odb("CharacterFragmentLockAck result={0} FragmentId={1} Locked={2}", _1.Result, _1.FragmentId, _1.Locked);
+		DebugUtility._0024qdb("CharacterFragmentLockAck result={0} FragmentId={1} Locked={2}", _1.Result, _1.FragmentId, _1.Locked);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024UOd(_1.FragmentId, _1.Locked);
+			m_gamePlayer._0024Ytd(_1.FragmentId, _1.Locked);
 		}
 		if (EventOnCharacterFragmentLockAck != null)
 		{
@@ -10281,13 +10281,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ItemTreasureBoxAutoDecomposeAck _1)
 	{
-		DebugUtility._0024Odb("ItemTreasureBoxAutoDecomposeAck result={0}", _1.Result);
+		DebugUtility._0024qdb("ItemTreasureBoxAutoDecomposeAck result={0}", _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			List<BagItem> list2 = PBTransformer._0024NVb(_1.DecomposeItemIds);
-			list = PBTransformer._0024NVb(_1.GetMaterials);
-			m_gamePlayer._0024vOd(list2, list);
+			List<BagItem> list2 = PBTransformer._0024sVb(_1.DecomposeItemIds);
+			list = PBTransformer._0024sVb(_1.GetMaterials);
+			m_gamePlayer._0024ztd(list2, list);
 		}
 		if (EventOnTreasureBoxAutoDecomposeAck != null)
 		{
@@ -10297,7 +10297,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSoulSuhunReq(List<long> _1, List<int> _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendSoulSuhunReq selectedSoulInstanceIds:{0} lockedProperties:{1} isSlimMode={2}", _1.ToString('|'), _1.ToString('|'), _1);
+		DebugUtility._0024qdb("SendSoulSuhunReq selectedSoulInstanceIds:{0} lockedProperties:{1} isSlimMode={2}", _1.ToString('|'), _1.ToString('|'), _1);
 		SoulSuhunReq soulSuhunReq = new SoulSuhunReq();
 		soulSuhunReq.SelectedSoulInstanceIds.AddRange(_1);
 		soulSuhunReq.LockedPropertys.AddRange(_1);
@@ -10315,13 +10315,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		LogDebugFormatEx("Receive SoulSuhunAck Result:{0} msg:{1}", _1.Result, _1.NewSoulItem);
 		BagItem bagItem = null;
-		List<BagItem> list = PBTransformer._0024NVb(_1.OtherProduct);
+		List<BagItem> list = PBTransformer._0024sVb(_1.OtherProduct);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list);
-			List<ItemInfo> list2 = PBTransformer._0024qVb(_1.UsedMaterials);
-			bagItem = PBTransformer._0024MVb(_1.NewSoulItem);
-			m_gamePlayer._0024VOd(_1.SelectedSoulInstanceIds, list2, bagItem, _1.lockedPropertyCount);
+			m_gamePlayer._0024Ptd(list);
+			List<ItemInfo> list2 = PBTransformer._0024UVb(_1.UsedMaterials);
+			bagItem = PBTransformer._0024rVb(_1.NewSoulItem);
+			m_gamePlayer._0024Ztd(_1.SelectedSoulInstanceIds, list2, bagItem, _1.lockedPropertyCount);
 		}
 		if (EventOnSoulSuhunAck != null)
 		{
@@ -10331,7 +10331,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDustOfTimeRecycleCharacterFragmentsReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("Send DustOfTimeRecycleCharacterFragmentsReq fragmentId:{0} batchCount:{1}", _1, _1);
+		DebugUtility._0024qdb("Send DustOfTimeRecycleCharacterFragmentsReq fragmentId:{0} batchCount:{1}", _1, _1);
 		DustOfTimeRecycleCharacterFragmentsReq dustOfTimeRecycleCharacterFragmentsReq = new DustOfTimeRecycleCharacterFragmentsReq();
 		dustOfTimeRecycleCharacterFragmentsReq.FragmentId = _1;
 		dustOfTimeRecycleCharacterFragmentsReq.BatchCount = _1;
@@ -10349,7 +10349,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive DustOfTimeRecycleCharacterFragmentsAck Result:{0} FragmentId:{1} BatchCount:{2} ProductCurrencyCount:{3}", _1.Result, _1.FragmentId, _1.BatchCount, _1.ProductCurrencyCount);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024WOd(_1.FragmentId, _1.BatchCount, _1.ProductCurrencyCount);
+			m_gamePlayer._0024ATd(_1.FragmentId, _1.BatchCount, _1.ProductCurrencyCount);
 		}
 		if (EventOnDustOfTimeRecycleCharacterFragmentsAck != null)
 		{
@@ -10390,10 +10390,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage BaoQingTianCourtBattleFinishReq caseId={_1}");
 		BaoQingTianCourtBattleFinishReq baoQingTianCourtBattleFinishReq = new BaoQingTianCourtBattleFinishReq();
 		baoQingTianCourtBattleFinishReq.CaseId = _1;
-		baoQingTianCourtBattleFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		baoQingTianCourtBattleFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			baoQingTianCourtBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			baoQingTianCourtBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -10431,7 +10431,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BaoQingTianQuestionCompleteAck Result={_1.Result} caseId={_1.CaseId} questionId={_1.QuestionId} clueIds={JsonConvert.SerializeObject(_1.ClueIds)}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qdD(_1.CaseId, _1.QuestionId);
+			m_gamePlayer._0024OiD(_1.CaseId, _1.QuestionId);
 		}
 		if (EventOnBaoQingTianQuestionCompleteAck != null)
 		{
@@ -10444,8 +10444,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BaoQingTianCourtBattleStartAck Result={_1.Result} caseId={_1.CaseId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024QdD(_1.CaseId, out var _);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024piD(_1.CaseId, out var _);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnBaoQingTianCourtBattleStartAck != null)
 		{
@@ -10459,12 +10459,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024rdD(_1.CaseId, battleResultStatInfo.m_userId2FormationCharIds.get_Item(m_gamePlayer._0024PeD()), _1.IsWin);
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024PiD(_1.CaseId, battleResultStatInfo.m_userId2FormationCharIds.get_Item(m_gamePlayer._0024ojD()), _1.IsWin);
 			if (_1.Reward.Count > 0)
 			{
-				list = PBTransformer._0024NVb(_1.Reward);
-				m_gamePlayer._0024LOd(list);
+				list = PBTransformer._0024sVb(_1.Reward);
+				m_gamePlayer._0024Ptd(list);
 			}
 		}
 		if (EventOnBaoQingTianCourtBattleFinishAck != null)
@@ -10478,7 +10478,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BaoQingTianBookDialogueCompleteAck Result={_1.Result} bookDialogueId={_1.BookDialogueId} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024sdD(_1.BookDialogueId, out var _);
+			m_gamePlayer._0024QiD(_1.BookDialogueId, out var _);
 		}
 		if (EventOnBaoQingTianBookDialogueCompleteAck != null)
 		{
@@ -10498,7 +10498,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (PlayerTeamBattleFormationInfo.ReInforceItem item in _1)
 			{
-				battleFormationArchiveUpdateReq.ReInforceItems.Add(PBTransformer._0024nwb(item));
+				battleFormationArchiveUpdateReq.ReInforceItems.Add(PBTransformer._0024Swb(item));
 			}
 		}
 		if (!m_networkClient.SendMessage(battleFormationArchiveUpdateReq))
@@ -10542,17 +10542,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		foreach (PlayerTeamBattleFormationInfo.Item item in _1)
 		{
-			checkCharacterClientServerConsistencyReq.Members.Add(PBTransformer._0024jwb(item));
+			checkCharacterClientServerConsistencyReq.Members.Add(PBTransformer._0024Owb(item));
 		}
 		foreach (PlayerTeamBattleFormationInfo.FaBaoItem item2 in _1)
 		{
-			checkCharacterClientServerConsistencyReq.FabaoItems.Add(PBTransformer._0024Kwb(item2));
+			checkCharacterClientServerConsistencyReq.FabaoItems.Add(PBTransformer._0024qwb(item2));
 		}
 		foreach (PlayerTeamBattleFormationInfo.ReInforceItem item3 in _1)
 		{
-			checkCharacterClientServerConsistencyReq.ReInforceItems.Add(PBTransformer._0024nwb(item3));
+			checkCharacterClientServerConsistencyReq.ReInforceItems.Add(PBTransformer._0024Swb(item3));
 		}
-		checkCharacterClientServerConsistencyReq.HuanShouItem = PBTransformer._0024Lwb(_1);
+		checkCharacterClientServerConsistencyReq.HuanShouItem = PBTransformer._0024rwb(_1);
 		if (!SendMessage(checkCharacterClientServerConsistencyReq))
 		{
 			Debug.LogError("SendCheckCharacterClientServerConsistencyReq failed!");
@@ -10563,7 +10563,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CheckCharacterClientServerConsistencyAck _1)
 	{
-		DebugUtility._0024Odb("receive CheckCharacterClientServerConsistencyAck result:{0}", _1.Result);
+		DebugUtility._0024qdb("receive CheckCharacterClientServerConsistencyAck result:{0}", _1.Result);
 		if (EventOnCheckCharacterClientServerConsistencyAck != null)
 		{
 			EventOnCheckCharacterClientServerConsistencyAck(_1.Result);
@@ -10600,10 +10600,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				list = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
 				foreach (ProPlayerTeamBattleFormationReInforceItem reInforceItem in _1.ReInforceItems)
 				{
-					list.Add(PBTransformer._0024Mwb(reInforceItem));
+					list.Add(PBTransformer._0024swb(reInforceItem));
 				}
 			}
-			GamePlayer._0024Pfd((BattleFormationArchiveType)_1.BattleFormationArchiveType, _1.FormationCharIds, _1.BattleAssistId, _1.ForceActionOrderCharIds, list);
+			GamePlayer._0024RJd((BattleFormationArchiveType)_1.BattleFormationArchiveType, _1.FormationCharIds, _1.BattleAssistId, _1.ForceActionOrderCharIds, list);
 		}
 		if (EventOnFormationArchiveUpdateAck != null)
 		{
@@ -10616,7 +10616,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BattleCancelAck");
 		if (_1.Result == 0)
 		{
-			GamePlayer._0024Nfd();
+			GamePlayer._0024PJd();
 		}
 		if (EventOnBattleCancelAck != null)
 		{
@@ -10630,7 +10630,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		ArenaBattleReport arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024yVb(_1.Record) as ArenaBattleReport;
+			arg = PBTransformer._0024Cwb(_1.Record) as ArenaBattleReport;
 		}
 		if (EventOnGetBattleRecordAck != null)
 		{
@@ -10644,7 +10644,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BattleRecord arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024yVb(_1.Record);
+			arg = PBTransformer._0024Cwb(_1.Record);
 		}
 		if (EventOnCommonBattleRecordGetAck != null)
 		{
@@ -10663,7 +10663,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BattlePassBuyLevelAck Result={0} Level={1}", _1.Result, _1.TargetLevel);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ppd(_1.TargetLevel);
+			m_gamePlayer._0024tTd(_1.TargetLevel);
 		}
 		if (EventOnBattlePassBuyLevelAck != null)
 		{
@@ -10674,11 +10674,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(BattlePassGetRewardAck _1)
 	{
 		Debug.Log("Receive BattlePassGetRewardAck Result={0}", _1.Result);
-		List<BagItem> list = PBTransformer._0024NVb(_1.BagItemList);
+		List<BagItem> list = PBTransformer._0024sVb(_1.BagItemList);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ppd(_1.LevelOfNormalRewardInvalid, _1.LevelOfAdvanceRewardInvalid);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_BattlePassReward);
+			m_gamePlayer._0024TTd(_1.LevelOfNormalRewardInvalid, _1.LevelOfAdvanceRewardInvalid);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_BattlePassReward);
 		}
 		if (EventOnBattlePassGetRewardAck != null)
 		{
@@ -10689,11 +10689,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(BattlePassBuyGiftNtf _1)
 	{
 		Debug.Log("Receive BattlePassBuyGiftNtf GiftStoreItemId={0} IsActivated={1}", _1.GiftStoreItemId, _1.IsActivated);
-		List<BagItem> list = PBTransformer._0024NVb(_1.BagItemList);
-		m_gamePlayer._0024qpd(_1.IsActivated);
+		List<BagItem> list = PBTransformer._0024sVb(_1.BagItemList);
+		m_gamePlayer._0024uTd(_1.IsActivated);
 		if (list != null && list.Count > 0)
 		{
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_BattlePassGift);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_BattlePassGift);
 		}
 		if (EventOnBattlePassBuyGiftNtf != null)
 		{
@@ -10762,7 +10762,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BattleReportWallBattleRecordLevelDanmakuPostReq battleReportWallBattleRecordLevelDanmakuPostReq = new BattleReportWallBattleRecordLevelDanmakuPostReq
 		{
 			InstanceId = _1,
-			Entry = PBTransformer._0024UYb(_1)
+			Entry = PBTransformer._0024azb(_1)
 		};
 		if (!m_networkClient.SendMessage(battleReportWallBattleRecordLevelDanmakuPostReq))
 		{
@@ -10781,9 +10781,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProBattleReportWallDailyInfo dailyInfo in _1.DailyInfos)
 			{
-				list.Add(PBTransformer._0024QWb(dailyInfo));
+				list.Add(PBTransformer._0024wWb(dailyInfo));
 			}
-			arg = PBTransformer._0024rWb(_1.WeeklyInfo);
+			arg = PBTransformer._0024WWb(_1.WeeklyInfo);
 		}
 		if (EventOnGetBattleReportWallInfoAck != null)
 		{
@@ -10800,10 +10800,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			arg = new PeakArenaBattleReport
 			{
-				BattleRecord = PBTransformer._0024yVb(_1.Record),
-				ReportInfo = PBTransformer._0024scB(_1.ReportInfo)
+				BattleRecord = PBTransformer._0024Cwb(_1.Record),
+				ReportInfo = PBTransformer._0024FCB(_1.ReportInfo)
 			};
-			arg2 = PBTransformer._0024tYb(_1.LevelDanmaku);
+			arg2 = PBTransformer._0024YYb(_1.LevelDanmaku);
 		}
 		if (EventOnGetBattleReportWallBattleInfoAck != null)
 		{
@@ -10825,7 +10825,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BattleReportWallBattleRecordLevelDanmakuPostAck Result={0}", _1.Result);
 		if (_1.Result == 0 && _1.Entry != null)
 		{
-			PBTransformer._0024uYb(_1.Entry);
+			PBTransformer._0024ZYb(_1.Entry);
 		}
 		string arg = "";
 		if (_1.Entry != null)
@@ -10849,9 +10849,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BossChallengeBattleStartAck, msg.levelId={_1.LevelId} msg.result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024VED(_1.LevelId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024uJD(_1.LevelId);
 		}
 		if (EventOnBossChallengeBattleStartAck != null)
 		{
@@ -10869,17 +10869,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list4 = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.ClearLevelRewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list2);
-			list3 = PBTransformer._0024NVb(_1.TreasureRewards);
-			m_gamePlayer._0024LOd(list3);
-			list4 = PBTransformer._0024NVb(_1.ScoreRewards);
-			m_gamePlayer._0024LOd(list4);
-			flag = GetCurBattle()._0024mwA()._0024Zeb(m_gamePlayer._0024PeD());
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024Rpd(flag, _1.LevelId, _1.LevelScore, battleResultStatInfo);
+			list = PBTransformer._0024sVb(_1.ClearLevelRewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list2);
+			list3 = PBTransformer._0024sVb(_1.TreasureRewards);
+			m_gamePlayer._0024Ptd(list3);
+			list4 = PBTransformer._0024sVb(_1.ScoreRewards);
+			m_gamePlayer._0024Ptd(list4);
+			flag = GetCurBattle()._0024NwA()._0024bEb(m_gamePlayer._0024ojD());
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024VTd(flag, _1.LevelId, _1.LevelScore, battleResultStatInfo);
 		}
 		if (EventOnBossChallengeBattleFinishAck != null)
 		{
@@ -10892,7 +10892,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BossChallengeResetNodeInfoAck, msg={_1} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024wED(_1.NodeId);
+			m_gamePlayer._0024UJD(_1.NodeId);
 		}
 		if (EventOnBossChallengeResetNodeInfoAck != null)
 		{
@@ -10912,10 +10912,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		BossChallengeBattleFinishReq bossChallengeBattleFinishReq = new BossChallengeBattleFinishReq();
 		bossChallengeBattleFinishReq.LevelId = _1;
-		bossChallengeBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		bossChallengeBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			bossChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			bossChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -10944,9 +10944,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BossChallengeExBattleStartAck, msg.levelId={_1.LevelId} msg.result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024ffD(_1.LevelId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024DkD(_1.LevelId);
 		}
 		if (EventOnBossChallengeExBattleStartAck != null)
 		{
@@ -10963,15 +10963,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list3 = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.ClearLevelRewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list2);
-			list3 = PBTransformer._0024NVb(_1.TreasureRewards);
-			m_gamePlayer._0024LOd(list3);
-			flag = GetCurBattle()._0024mwA()._0024Zeb(m_gamePlayer._0024PeD());
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024Tpd(flag, _1.LevelId, _1.IsOverwrite, battleResultStatInfo);
+			list = PBTransformer._0024sVb(_1.ClearLevelRewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list2);
+			list3 = PBTransformer._0024sVb(_1.TreasureRewards);
+			m_gamePlayer._0024Ptd(list3);
+			flag = GetCurBattle()._0024NwA()._0024bEb(m_gamePlayer._0024ojD());
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024XTd(flag, _1.LevelId, _1.IsOverwrite, battleResultStatInfo);
 		}
 		if (EventOnBossChallengeExBattleFinishAck != null)
 		{
@@ -10984,7 +10984,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BossChallengeExResetLevelInfoAck, msg={_1} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024hfD(_1.LevelId);
+			m_gamePlayer._0024FkD(_1.LevelId);
 		}
 		if (EventOnBossChallengeExResetLevelInfoAck != null)
 		{
@@ -10998,7 +10998,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BossChallengeExResultInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024UWb(_1.ResultInfo);
+			arg = PBTransformer._0024axb(_1.ResultInfo);
 		}
 		if (EventOnBossChallengeExRankResultInfoAck != null)
 		{
@@ -11012,9 +11012,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024gfD(_1.LevelId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024EkD(_1.LevelId);
 		}
 		if (EventOnBossChallengeExBattleSweepAck != null)
 		{
@@ -11027,7 +11027,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BossChallengeExFormationSetAck, msg.result={_1.Result} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Spd(_1.LevelId, _1.IsEquip, _1.IsReset, _1.CharIds);
+			m_gamePlayer._0024WTd(_1.LevelId, _1.IsEquip, _1.IsReset, _1.CharIds);
 		}
 		if (EventOnBossChallengeExFormationSetAck != null)
 		{
@@ -11040,7 +11040,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BossChallengeExFormationResetAck, msg.result={_1.Result} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024tpd(_1.EntryId);
+			m_gamePlayer._0024xTd(_1.EntryId);
 		}
 		if (EventOnBossChallengeExFormationResetAck != null)
 		{
@@ -11061,10 +11061,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BossChallengeExBattleFinishReq bossChallengeExBattleFinishReq = new BossChallengeExBattleFinishReq();
 		bossChallengeExBattleFinishReq.LevelId = _1;
 		bossChallengeExBattleFinishReq.IsOverwrite = _1;
-		bossChallengeExBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		bossChallengeExBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			bossChallengeExBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			bossChallengeExBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -11142,9 +11142,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGamePlayerJoinAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			BotGameDisplayInfo botGameDisplayInfo = PBTransformer._0024Exb(_1.DisplayInfo);
-			BotGameSeasonRedisInfo botGameSeasonRedisInfo = PBTransformer._0024Ixb(_1.SeasonInfo);
-			m_gamePlayer._0024upd(botGameDisplayInfo, botGameSeasonRedisInfo);
+			BotGameDisplayInfo botGameDisplayInfo = PBTransformer._0024kxb(_1.DisplayInfo);
+			BotGameSeasonRedisInfo botGameSeasonRedisInfo = PBTransformer._0024oxb(_1.SeasonInfo);
+			m_gamePlayer._0024yTd(botGameDisplayInfo, botGameSeasonRedisInfo);
 		}
 		if (EventOnBotGamePlayerJoinAck != null)
 		{
@@ -11173,9 +11173,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<CharSimplestInfo> list = new List<CharSimplestInfo>();
 			foreach (ProCharSimplestInfo charInf in _1.CharInfs)
 			{
-				list.Add(PBTransformer._0024jXb(charInf));
+				list.Add(PBTransformer._0024OXb(charInf));
 			}
-			m_gamePlayer._0024Upd(list);
+			m_gamePlayer._0024YTd(list);
 		}
 		if (EventOnBotGameFormationUpdateAck != null)
 		{
@@ -11203,8 +11203,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameBotAck beBottedUserId:{0} botPoint:{1} bAdd:{2} Result:{3}", _1.BeBottedUserId, _1.BotPoints, _1.AddBot, _1.Result);
 		if (_1.Result == 0)
 		{
-			BotGameBottedInfo botGameBottedInfo = PBTransformer._0024Dxb(_1.BottedInfo);
-			m_gamePlayer._0024vpd(_1.BotPoints, _1.AddBot, botGameBottedInfo);
+			BotGameBottedInfo botGameBottedInfo = PBTransformer._0024jxb(_1.BottedInfo);
+			m_gamePlayer._0024zTd(_1.BotPoints, _1.AddBot, botGameBottedInfo);
 		}
 		if (EventOnBotGameBotAck != null)
 		{
@@ -11231,8 +11231,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024Vpd(_1.MissionId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024ZTd(_1.MissionId, list);
 		}
 		if (EventOnBotGameGetMissionRewardAck != null)
 		{
@@ -11258,8 +11258,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BotGameSeasonRedisInfo botGameSeasonRedisInfo = null;
 		if (_1.Result == 0)
 		{
-			botGameSeasonRedisInfo = PBTransformer._0024Ixb(_1.SeasonInfo);
-			m_gamePlayer._0024WfD(botGameSeasonRedisInfo);
+			botGameSeasonRedisInfo = PBTransformer._0024oxb(_1.SeasonInfo);
+			m_gamePlayer._0024vkD(botGameSeasonRedisInfo);
 		}
 		if (EventOnBotGameGetSeasonAck != null)
 		{
@@ -11285,8 +11285,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BotGameBottedInfo botGameBottedInfo = null;
 		if (_1.Result == 0)
 		{
-			botGameBottedInfo = PBTransformer._0024Dxb(_1.BotInfo);
-			m_gamePlayer._0024XfD(botGameBottedInfo);
+			botGameBottedInfo = PBTransformer._0024jxb(_1.BotInfo);
+			m_gamePlayer._0024wkD(botGameBottedInfo);
 		}
 		if (EventOnBotGameGetMyBotInfoAck != null)
 		{
@@ -11323,11 +11323,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			}
 			foreach (KeyValuePair<string, ProBotGameDisplayInfo> userBotInfo in _1.UserBotInfos)
 			{
-				dictionary2.set_Item(userBotInfo.Key, PBTransformer._0024Exb(userBotInfo.Value));
+				dictionary2.set_Item(userBotInfo.Key, PBTransformer._0024kxb(userBotInfo.Value));
 			}
 			foreach (KeyValuePair<string, ProUserSummary> item in _1.UsersSummary)
 			{
-				dictionary3.set_Item(item.Key, PBTransformer._0024jZb(item.Value));
+				dictionary3.set_Item(item.Key, PBTransformer._0024OZb(item.Value));
 			}
 		}
 		if (EventOnBotGameGetBotListAck != null)
@@ -11396,7 +11396,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list.AddRange(_1.UserIds);
 			foreach (ProBotGameDisplayInfo userInfo in _1.UserInfos)
 			{
-				list2.Add(PBTransformer._0024Exb(userInfo));
+				list2.Add(PBTransformer._0024kxb(userInfo));
 			}
 			foreach (KeyValuePair<string, ulong> userReportId in _1.UserReportIds)
 			{
@@ -11426,8 +11426,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameBattleStartAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ifd(_1.BeginInfo.RandomSeed);
-			m_gamePlayer._0024wpd();
+			m_gamePlayer._0024KJd(_1.BeginInfo.RandomSeed);
+			m_gamePlayer._0024aud();
 		}
 		if (EventOnBotGameBattleStartAck != null)
 		{
@@ -11439,10 +11439,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("send BotGameBattleFinishReq");
 		BotGameBattleFinishReq botGameBattleFinishReq = new BotGameBattleFinishReq();
-		botGameBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		botGameBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			botGameBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			botGameBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -11456,13 +11456,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameBattleFinishAck Result:{0} Score:{1}", _1.Result, _1.Score);
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024Wpd(_1.Score, _1.ReportId, battleRecord, battleResultStatInfo);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024Aud(_1.Score, _1.ReportId, battleRecord, battleResultStatInfo);
 		}
 		if (EventOnBotGameBattleFinishAck != null)
 		{
-			BotGameBattleDisplayInfo arg = ((_1.Result == 0) ? PBTransformer._0024Bxb(_1.BattleDisplayInfo) : null);
+			BotGameBattleDisplayInfo arg = ((_1.Result == 0) ? PBTransformer._0024hxb(_1.BattleDisplayInfo) : null);
 			EventOnBotGameBattleFinishAck(_1.Result, arg);
 		}
 	}
@@ -11481,8 +11481,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024xpd(_1.RewardScore, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024bud(_1.RewardScore, list);
 		}
 		if (EventOnBotGameBattleRewardGetAck != null)
 		{
@@ -11509,8 +11509,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024ypd(_1.MissionId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024cud(_1.MissionId, list);
 		}
 		if (EventOnBotGameGetBattleMissionRewardAck != null)
 		{
@@ -11541,8 +11541,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				UserScores = _1.ScoreInfos.ToDictionary((KeyValuePair<string, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<string, int> keyValuePair) => keyValuePair.Value),
 				UserRanks = _1.RankInfos.ToDictionary((KeyValuePair<string, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<string, int> keyValuePair) => keyValuePair.Value),
-				UserDisplayInfos = _1.UserBotInfos.ToDictionary((KeyValuePair<string, ProBotGameDisplayInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<string, ProBotGameDisplayInfo> keyValuePair) => PBTransformer._0024Exb(keyValuePair.Value)),
-				UserSummaries = _1.UsersSummary.ToDictionary((KeyValuePair<string, ProUserSummary> keyValuePair) => keyValuePair.Key, (KeyValuePair<string, ProUserSummary> keyValuePair) => PBTransformer._0024jZb(keyValuePair.Value))
+				UserDisplayInfos = _1.UserBotInfos.ToDictionary((KeyValuePair<string, ProBotGameDisplayInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<string, ProBotGameDisplayInfo> keyValuePair) => PBTransformer._0024kxb(keyValuePair.Value)),
+				UserSummaries = _1.UsersSummary.ToDictionary((KeyValuePair<string, ProUserSummary> keyValuePair) => keyValuePair.Key, (KeyValuePair<string, ProUserSummary> keyValuePair) => PBTransformer._0024OZb(keyValuePair.Value))
 			};
 			Debug.Log("[BotGame] BotGameGetCompeteUsersAck - RankInfos:{0}", _1.RankInfos.Count);
 		}
@@ -11573,11 +11573,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProBotGamePreviewBotItemInfo previewInfo in _1.PreviewInfos)
 			{
-				list.Add(PBTransformer._0024Oxb(previewInfo));
+				list.Add(PBTransformer._0024uxb(previewInfo));
 			}
 			foreach (KeyValuePair<string, ProUserSummary> item in _1.UsersSummary)
 			{
-				dictionary.Add(item.Key, PBTransformer._0024jZb(item.Value));
+				dictionary.Add(item.Key, PBTransformer._0024OZb(item.Value));
 			}
 			Debug.Log("[BotGame] BotGamePreviewBotAck - PreviewInfos:{0}", _1.PreviewInfos.Count);
 		}
@@ -11608,7 +11608,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProBotGameChampionRedisInfo championInfo in _1.ChampionInfos)
 			{
-				BotGameChampionRedisInfo botGameChampionRedisInfo = PBTransformer._0024Pxb(championInfo);
+				BotGameChampionRedisInfo botGameChampionRedisInfo = PBTransformer._0024vxb(championInfo);
 				if (botGameChampionRedisInfo != null)
 				{
 					list.Add(botGameChampionRedisInfo);
@@ -11638,8 +11638,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameBattleRewardStartAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ifd(_1.BeginInfo.RandomSeed);
-			m_gamePlayer._0024Ypd();
+			m_gamePlayer._0024KJd(_1.BeginInfo.RandomSeed);
+			m_gamePlayer._0024Cud();
 		}
 		if (EventOnBotGameBattleRewardStartAck != null)
 		{
@@ -11651,10 +11651,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("send BotGameBattleRewardFinishReq");
 		BotGameBattleRewardFinishReq botGameBattleRewardFinishReq = new BotGameBattleRewardFinishReq();
-		botGameBattleRewardFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		botGameBattleRewardFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			botGameBattleRewardFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			botGameBattleRewardFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -11668,9 +11668,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameBattleRewardFinishAck Result:{0} Score:{1}", _1.Result, _1.Score);
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024zpd(_1.Score, battleRecord, battleResultStatInfo);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024dud(_1.Score, battleRecord, battleResultStatInfo);
 		}
 		if (EventOnBotGameBattleRewardFinishAck != null)
 		{
@@ -11693,7 +11693,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProBotGameAssistUserInfo userInfo in _1.UserInfos)
 			{
-				list.Add(PBTransformer._0024Qxb(userInfo));
+				list.Add(PBTransformer._0024wxb(userInfo));
 			}
 		}
 		if (EventOnBotGameAssistAllUsersGetAck != null)
@@ -11718,11 +11718,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProBotGameAssistUserInfo userInfo in _1.UserInfos)
 			{
-				list2.Add(PBTransformer._0024Qxb(userInfo));
+				list2.Add(PBTransformer._0024wxb(userInfo));
 			}
 			foreach (ProBotGameAssistCharInfo charInfo in _1.CharInfos)
 			{
-				list.Add(PBTransformer._0024Rxb(charInfo));
+				list.Add(PBTransformer._0024xxb(charInfo));
 			}
 		}
 		if (EventOnBotGameAssistGetCharsAck != null)
@@ -11744,8 +11744,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameAssistSelectCharAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			CharInstanceInfo charInstanceInfo = PBTransformer._0024Pwb(_1.CharInfo);
-			m_gamePlayer._0024KFd(_1.AssistKey, charInstanceInfo, out var _);
+			CharInstanceInfo charInstanceInfo = PBTransformer._0024vwb(_1.CharInfo);
+			m_gamePlayer._0024nkd(_1.AssistKey, charInstanceInfo, out var _);
 		}
 		if (EventOnBotGameAssistSelectCharAck != null)
 		{
@@ -11769,7 +11769,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameAssistRemoveCharAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024lFd(_1.AssistKeys, out var _);
+			m_gamePlayer._0024Nkd(_1.AssistKeys, out var _);
 		}
 		if (EventOnBotGameAssistRemoveCharAck != null)
 		{
@@ -11793,7 +11793,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive BotGameAssistCharConfirmAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LFd(_1.AssistKey, out var _);
+			m_gamePlayer._0024okd(_1.AssistKey, out var _);
 		}
 		if (EventOnBotGameAssistCharConfirmAck != null)
 		{
@@ -11815,7 +11815,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		CharInstanceInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024Pwb(_1.CharInfo);
+			arg = PBTransformer._0024vwb(_1.CharInfo);
 		}
 		if (EventOnBotGameAssistCharQueryAck != null)
 		{
@@ -11825,8 +11825,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(BotGameAssistAidLogNtf _1)
 	{
-		BotGameAidLogInfo botGameAidLogInfo = PBTransformer._0024Txb(_1.LogInfo);
-		m_gamePlayer._0024bFD(botGameAidLogInfo);
+		BotGameAidLogInfo botGameAidLogInfo = PBTransformer._0024zxb(_1.LogInfo);
+		m_gamePlayer._0024ZkD(botGameAidLogInfo);
 		if (EventOnBotGameAssistAidLogNtf != null && botGameAidLogInfo != null)
 		{
 			EventOnBotGameAssistAidLogNtf(botGameAidLogInfo.Id);
@@ -11841,13 +11841,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendBuddhaBuyAffix(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendBuyBuddhaAffix buddhaId:{0} affixId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendBuyBuddhaAffix buddhaId:{0} affixId:{1}", _1, _1);
 		BuddhaBuyAffixReq buddhaBuyAffixReq = new BuddhaBuyAffixReq();
 		buddhaBuyAffixReq.BuddhaId = _1;
 		buddhaBuyAffixReq.AffixId = _1;
 		if (!SendMessage(buddhaBuyAffixReq))
 		{
-			DebugUtility._0024Pdb("SendBuyBuddhaAffix buddhaId:{0} affixId:{1} failed!", _1, _1);
+			DebugUtility._0024rdb("SendBuyBuddhaAffix buddhaId:{0} affixId:{1} failed!", _1, _1);
 			return false;
 		}
 		return true;
@@ -11855,10 +11855,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(BuddhaBuyAffixAck _1)
 	{
-		DebugUtility._0024Odb("BuddhaBuyAffixAck buddhaId:{0} affixId:{1} Result:{2}", _1.BuddhaId, _1.AffixId, _1.Result);
+		DebugUtility._0024qdb("BuddhaBuyAffixAck buddhaId:{0} affixId:{1} Result:{2}", _1.BuddhaId, _1.AffixId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LFD(_1.BuddhaId, _1.AffixId);
+			m_gamePlayer._0024kKD(_1.BuddhaId, _1.AffixId);
 		}
 		if (EventOnBuddhaBuyAffix != null)
 		{
@@ -11868,14 +11868,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendBuddhaBattleStart(int _1, List<int> _1, List<int> _1)
 	{
-		DebugUtility._0024Odb("SendBuddhaBattleStart LevelId:{0} OurAffixIds:{1} EnemyAffixIds:{2}", _1, _1.ToString('|'), _1.ToString('|'));
+		DebugUtility._0024qdb("SendBuddhaBattleStart LevelId:{0} OurAffixIds:{1} EnemyAffixIds:{2}", _1, _1.ToString('|'), _1.ToString('|'));
 		BuddhaBattleStartReq buddhaBattleStartReq = new BuddhaBattleStartReq();
 		buddhaBattleStartReq.LevelId = _1;
 		buddhaBattleStartReq.OurAffixIds.AddRange(_1);
 		buddhaBattleStartReq.EnemyAffixIds.AddRange(_1);
 		if (!SendMessage(buddhaBattleStartReq))
 		{
-			DebugUtility._0024Pdb("SendBuddhaBattleStart failed!");
+			DebugUtility._0024rdb("SendBuddhaBattleStart failed!");
 			return false;
 		}
 		return true;
@@ -11883,13 +11883,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(BuddhaBattleStartAck _1)
 	{
-		DebugUtility._0024Odb("BuddhaBattleStartAck LevelId:{0} OurAffixIds:{1} EnemyAffixIds:{2} Result:{3}", _1.LevelId, _1.OurAffixIds.ToString('|'), _1.EnemyAffixIds.ToString('|'), _1.Result);
+		DebugUtility._0024qdb("BuddhaBattleStartAck LevelId:{0} OurAffixIds:{1} EnemyAffixIds:{2} Result:{3}", _1.LevelId, _1.OurAffixIds.ToString('|'), _1.EnemyAffixIds.ToString('|'), _1.Result);
 		if (_1.Result == 0)
 		{
 			ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1.LevelId);
-			m_gamePlayer._0024MFD(_1.LevelId, _1.OurAffixIds, _1.EnemyAffixIds);
-			m_gamePlayer._0024Ifd(_1.BeginInfo.RandomSeed);
-			m_gamePlayer._0024Hfd(configDataBuddhaAffixLevelInfo.BattleType, _1.LevelId);
+			m_gamePlayer._0024lKD(_1.LevelId, _1.OurAffixIds, _1.EnemyAffixIds);
+			m_gamePlayer._0024KJd(_1.BeginInfo.RandomSeed);
+			m_gamePlayer._0024JJd(configDataBuddhaAffixLevelInfo.BattleType, _1.LevelId);
 		}
 		if (EventOnBuddhaBattleStart != null)
 		{
@@ -11899,13 +11899,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendBuddhaBattleFinish(int _1, BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendBuddhaBattleFinish");
+		DebugUtility._0024qdb("SendBuddhaBattleFinish");
 		BuddhaBattleFinishReq buddhaBattleFinishReq = new BuddhaBattleFinishReq();
 		buddhaBattleFinishReq.LevelId = _1;
-		buddhaBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		buddhaBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			buddhaBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			buddhaBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -11913,7 +11913,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(buddhaBattleFinishReq))
 		{
-			DebugUtility._0024Pdb("SendBuddhaBattleFinish failed!");
+			DebugUtility._0024rdb("SendBuddhaBattleFinish failed!");
 			return false;
 		}
 		return true;
@@ -11921,32 +11921,32 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(BuddhaBattleFinishAck _1)
 	{
-		DebugUtility._0024Odb("BuddhaBattleFinishAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
+		DebugUtility._0024qdb("BuddhaBattleFinishAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1.LevelId);
-		int arg = m_gamePlayer._0024RFD(_1.LevelId);
+		int arg = m_gamePlayer._0024qKD(_1.LevelId);
 		if (configDataBuddhaAffixLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge)
 		{
-			arg = m_gamePlayer._0024QFD(configDataBuddhaAffixLevelInfo.Group);
+			arg = m_gamePlayer._0024pKD(configDataBuddhaAffixLevelInfo.Group);
 		}
-		bool flag = GetCurBattle()._0024mwA()._0024Zeb(m_gamePlayer._0024PeD());
-		m_gamePlayer._0024Zpd(_1.Result, flag, _1.LevelId);
+		bool flag = GetCurBattle()._0024NwA()._0024bEb(m_gamePlayer._0024ojD());
+		m_gamePlayer._0024Dud(_1.Result, flag, _1.LevelId);
 		BuddhaBattleResult buddhaBattleResult = new BuddhaBattleResult(_1.LevelId, _1.Result);
-		buddhaBattleResult.StatInfo = GetCurBattle()._0024eyC();
-		buddhaBattleResult.DropRewards.AddRange(PBTransformer._0024NVb(_1.DropRewards));
-		buddhaBattleResult.HighestDifficultyRewards.AddRange(PBTransformer._0024NVb(_1.HighestDifficultyRewards));
-		buddhaBattleResult.AchievementRewards.AddRange(PBTransformer._0024NVb(_1.AchievementRewards));
-		buddhaBattleResult.TreasureRewards.AddRange(PBTransformer._0024NVb(_1.TreasureRewards));
+		buddhaBattleResult.StatInfo = GetCurBattle()._0024gCd();
+		buddhaBattleResult.DropRewards.AddRange(PBTransformer._0024sVb(_1.DropRewards));
+		buddhaBattleResult.HighestDifficultyRewards.AddRange(PBTransformer._0024sVb(_1.HighestDifficultyRewards));
+		buddhaBattleResult.AchievementRewards.AddRange(PBTransformer._0024sVb(_1.AchievementRewards));
+		buddhaBattleResult.TreasureRewards.AddRange(PBTransformer._0024sVb(_1.TreasureRewards));
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(buddhaBattleResult.DropRewards);
-			m_gamePlayer._0024LOd(buddhaBattleResult.HighestDifficultyRewards);
-			m_gamePlayer._0024LOd(buddhaBattleResult.AchievementRewards);
-			m_gamePlayer._0024LOd(buddhaBattleResult.TreasureRewards);
+			m_gamePlayer._0024Ptd(buddhaBattleResult.DropRewards);
+			m_gamePlayer._0024Ptd(buddhaBattleResult.HighestDifficultyRewards);
+			m_gamePlayer._0024Ptd(buddhaBattleResult.AchievementRewards);
+			m_gamePlayer._0024Ptd(buddhaBattleResult.TreasureRewards);
 		}
-		int arg2 = m_gamePlayer._0024RFD(_1.LevelId);
+		int arg2 = m_gamePlayer._0024qKD(_1.LevelId);
 		if (configDataBuddhaAffixLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge)
 		{
-			arg2 = m_gamePlayer._0024QFD(configDataBuddhaAffixLevelInfo.Group);
+			arg2 = m_gamePlayer._0024pKD(configDataBuddhaAffixLevelInfo.Group);
 		}
 		if (EventOnBuddhaBattleFinish != null)
 		{
@@ -11956,12 +11956,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendBuddhaQuickChallengeReq(int _1)
 	{
-		DebugUtility._0024Odb("Send BuddhaQuickChallengeReq levelId:{0}", _1);
+		DebugUtility._0024qdb("Send BuddhaQuickChallengeReq levelId:{0}", _1);
 		BuddhaQuickChallengeReq buddhaQuickChallengeReq = new BuddhaQuickChallengeReq();
 		buddhaQuickChallengeReq.LevelId = _1;
 		if (!SendMessage(buddhaQuickChallengeReq))
 		{
-			DebugUtility._0024Pdb("Send BuddhaQuickChallengeReq failed!");
+			DebugUtility._0024rdb("Send BuddhaQuickChallengeReq failed!");
 			return false;
 		}
 		return true;
@@ -11969,20 +11969,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(BuddhaQuickChallengeAck _1)
 	{
-		DebugUtility._0024Odb("Receive BuddhaQuickChallengeAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
+		DebugUtility._0024qdb("Receive BuddhaQuickChallengeAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1.LevelId);
-		int arg = m_gamePlayer._0024QFD(configDataBuddhaAffixLevelInfo.Group);
+		int arg = m_gamePlayer._0024pKD(configDataBuddhaAffixLevelInfo.Group);
 		List<BagItem> list = null;
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024APd(_1.LevelId);
-			list = PBTransformer._0024NVb(_1.DifficultyRewards);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024LOd(list2);
+			m_gamePlayer._0024Eud(_1.LevelId);
+			list = PBTransformer._0024sVb(_1.DifficultyRewards);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024Ptd(list2);
 		}
-		int arg2 = m_gamePlayer._0024QFD(configDataBuddhaAffixLevelInfo.Group);
+		int arg2 = m_gamePlayer._0024pKD(configDataBuddhaAffixLevelInfo.Group);
 		if (EventOnBuddhaQuickChallengeAck != null)
 		{
 			EventOnBuddhaQuickChallengeAck(_1.Result, _1.LevelId, arg, arg2, list, list2);
@@ -12015,9 +12015,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CTriditionalStyleBattleStartAck EntryId:{0} levelId:{1} Result:{2}", _1.EntryId, _1.LevelId, _1.Result);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024bPd(_1.EntryId, _1.LevelId, _1.InitSecretId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024fud(_1.EntryId, _1.LevelId, _1.InitSecretId);
 		}
 		if (EventOnCTriditionalStyleStartBattleAck != null)
 		{
@@ -12031,10 +12031,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		CTriditionalStyleBattleFinishReq cTriditionalStyleBattleFinishReq = new CTriditionalStyleBattleFinishReq();
 		cTriditionalStyleBattleFinishReq.EntryId = _1;
 		cTriditionalStyleBattleFinishReq.LevelId = _1;
-		cTriditionalStyleBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		cTriditionalStyleBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			cTriditionalStyleBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			cTriditionalStyleBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -12051,11 +12051,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
+				list = PBTransformer._0024sVb(_1.Rewards);
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024BPd(_1.EntryId, _1.LevelId, list, battleRecord, battleResultStatInfo);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024Fud(_1.EntryId, _1.LevelId, list, battleRecord, battleResultStatInfo);
 		}
 		if (EventOnCTriditionalStyleFinishBattleAck != null)
 		{
@@ -12078,7 +12078,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		CTriditionalStyleCompletedInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024AXb(_1.CompleteInfo);
+			arg = PBTransformer._0024gXb(_1.CompleteInfo);
 		}
 		if (EventOnCTriditionalStyleRecordGetAck != null)
 		{
@@ -12102,7 +12102,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		CTriditionalStyleExtCompletedInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024CXb(_1.CompleteInfo);
+			arg = PBTransformer._0024iXb(_1.CompleteInfo);
 		}
 		if (EventOnCTriditionalStyleExtRecordGetAck != null)
 		{
@@ -12118,12 +12118,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CampPlayerLevelUpAck _1)
 	{
-		DebugUtility._0024Odb("Receive CampPlayerLevelUpAck result:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive CampPlayerLevelUpAck result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024UgD(null, out var _);
-			List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024tlD(null, out var _);
+			List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnCampPlayerLevelUp != null)
 		{
@@ -12133,13 +12133,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CampDialogAck _1)
 	{
-		DebugUtility._0024Odb("Receive CampsiteDialogAck result:{0} refreshInCampId:{1} charInCampId:{2} operationInCampId index:{3}", _1.Result, _1.RefreshInCampId, _1.CharInCampId, _1.SelectIndex);
+		DebugUtility._0024qdb("Receive CampsiteDialogAck result:{0} refreshInCampId:{1} charInCampId:{2} operationInCampId index:{3}", _1.Result, _1.RefreshInCampId, _1.CharInCampId, _1.SelectIndex);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024CPd(_1.RefreshInCampId, _1.CharInCampId, _1.OperationInCampId, (sbyte)_1.SelectIndex);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024Gud(_1.RefreshInCampId, _1.CharInCampId, _1.OperationInCampId, (sbyte)_1.SelectIndex);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnCampsiteDialog != null)
 		{
@@ -12149,10 +12149,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PlayCampStageAck _1)
 	{
-		DebugUtility._0024Odb("Receive PlayCampStageAck result:{0} campStageId:{1}", _1.Result, _1.CampStageId);
+		DebugUtility._0024qdb("Receive PlayCampStageAck result:{0} campStageId:{1}", _1.Result, _1.CampStageId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024dGD(_1.CampStageId, out var _);
+			m_gamePlayer._0024BLD(_1.CampStageId, out var _);
 		}
 		if (EventOnPlayCampStage != null)
 		{
@@ -12162,9 +12162,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CampDialogCompleteNtf _1)
 	{
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-		m_gamePlayer._0024cPd(_1.RefreshInCampId, _1.CharInCampId, _1.OperationInCampId, (sbyte)_1.SelectIndex);
-		m_gamePlayer._0024LOd(list);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+		m_gamePlayer._0024gud(_1.RefreshInCampId, _1.CharInCampId, _1.OperationInCampId, (sbyte)_1.SelectIndex);
+		m_gamePlayer._0024Ptd(list);
 		if (EventOnCampsiteDialog != null)
 		{
 			EventOnCampsiteDialog(0, _1.RefreshInCampId, _1.CharInCampId, _1.OperationInCampId, _1.SelectIndex, list);
@@ -12173,10 +12173,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CampSelectAck _1)
 	{
-		DebugUtility._0024Odb("Receive CampSelectAck result:{0}, CampId:{1}", _1.Result, _1.CampId);
+		DebugUtility._0024qdb("Receive CampSelectAck result:{0}, CampId:{1}", _1.Result, _1.CampId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024dPd(_1.CampId);
+			m_gamePlayer._0024hud(_1.CampId);
 		}
 		if (EventOnCampSelect != null)
 		{
@@ -12186,10 +12186,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CampMusicSelectAck _1)
 	{
-		DebugUtility._0024Odb("Receive CampMusicSelectAck result:{0}, MusicId:{1}", _1.Result, _1.MusicId);
+		DebugUtility._0024qdb("Receive CampMusicSelectAck result:{0}, MusicId:{1}", _1.Result, _1.MusicId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024DPd(_1.MusicId);
+			m_gamePlayer._0024Hud(_1.MusicId);
 		}
 		if (EventOnCampMusicSelectAck != null)
 		{
@@ -12199,7 +12199,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCampPlayerLevelUp()
 	{
-		DebugUtility._0024Odb("SendCampPlayerLevelUp");
+		DebugUtility._0024qdb("SendCampPlayerLevelUp");
 		CampPlayerLevelUpReq campPlayerLevelUpReq = new CampPlayerLevelUpReq();
 		if (!SendMessage(campPlayerLevelUpReq))
 		{
@@ -12211,7 +12211,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCampsiteDialog(int _1, int _1, int _1, int _1 = -1)
 	{
-		DebugUtility._0024Odb("SendCampsiteDialog refreshInCampId:{0} charInCampId:{1} operationId:{2} selectIndex:{3}", _1, _1, _1, _1);
+		DebugUtility._0024qdb("SendCampsiteDialog refreshInCampId:{0} charInCampId:{1} operationId:{2} selectIndex:{3}", _1, _1, _1, _1);
 		CampDialogReq campDialogReq = new CampDialogReq
 		{
 			RefreshInCampId = _1,
@@ -12229,7 +12229,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPlayCampStage(int _1)
 	{
-		DebugUtility._0024Odb("SendPlayCampStage campStageId:{0}", _1);
+		DebugUtility._0024qdb("SendPlayCampStage campStageId:{0}", _1);
 		PlayCampStageReq playCampStageReq = new PlayCampStageReq
 		{
 			CampStageId = _1
@@ -12244,7 +12244,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendReceiveCampGroupReward(int _1)
 	{
-		DebugUtility._0024Odb("SendReceiveCampGroupReward campGroupId:{0}", _1);
+		DebugUtility._0024qdb("SendReceiveCampGroupReward campGroupId:{0}", _1);
 		ReceiveCampGroupRewardReq receiveCampGroupRewardReq = new ReceiveCampGroupRewardReq
 		{
 			CampGroupId = _1
@@ -12259,7 +12259,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCampSelectReq(int _1)
 	{
-		DebugUtility._0024Odb("SendCampSelectReq campId:{0}", _1);
+		DebugUtility._0024qdb("SendCampSelectReq campId:{0}", _1);
 		CampSelectReq campSelectReq = new CampSelectReq
 		{
 			CampId = _1
@@ -12274,7 +12274,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCampMusicSelectReq(int _1)
 	{
-		DebugUtility._0024Odb("SendCampMusicSelectReq musicId:{0}", _1);
+		DebugUtility._0024qdb("SendCampMusicSelectReq musicId:{0}", _1);
 		CampMusicSelectReq campMusicSelectReq = new CampMusicSelectReq
 		{
 			MusicId = _1
@@ -12289,9 +12289,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ReceiveCampGroupRewardAck _1)
 	{
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-		m_gamePlayer._0024FGD(_1.CampGroupId);
-		m_gamePlayer._0024LOd(list);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+		m_gamePlayer._0024eLD(_1.CampGroupId);
+		m_gamePlayer._0024Ptd(list);
 		if (EventOnReceiveCampGroupReward != null)
 		{
 			EventOnReceiveCampGroupReward(_1.Result, _1.CampGroupId, list);
@@ -12333,8 +12333,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.Add(originProp.Key, originProp.Value);
 			}
-			celebrityStoryEventInfo = PBTransformer._0024EXb(_1.DoEventInfo);
-			m_gamePlayer._0024ePd(_1.EntryId, _1.OriginIds, dictionary, celebrityStoryEventInfo);
+			celebrityStoryEventInfo = PBTransformer._0024kXb(_1.DoEventInfo);
+			m_gamePlayer._0024iud(_1.EntryId, _1.OriginIds, dictionary, celebrityStoryEventInfo);
 		}
 		if (EventOnCelebrityStoryStartAck != null)
 		{
@@ -12360,7 +12360,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CelebrityStoryCancelAck EntryId:{0} Result:{1}", _1.EntryId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024EPd(_1.EntryId);
+			m_gamePlayer._0024Iud(_1.EntryId);
 		}
 		if (EventOnCelebrityStoryCancelAck != null)
 		{
@@ -12387,8 +12387,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		CelebrityStoryEventInfo celebrityStoryEventInfo = null;
 		if (_1.Result == 0)
 		{
-			celebrityStoryEventInfo = PBTransformer._0024EXb(_1.DoEventInfo);
-			m_gamePlayer._0024fPd(_1.EntryId, celebrityStoryEventInfo);
+			celebrityStoryEventInfo = PBTransformer._0024kXb(_1.DoEventInfo);
+			m_gamePlayer._0024jud(_1.EntryId, celebrityStoryEventInfo);
 		}
 		if (EventOnCelebrityStoryNextYearAck != null)
 		{
@@ -12417,7 +12417,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		_ = _1.Result;
 		if (EventOnCelebrityStoryBattleRecordInfoAck != null)
 		{
-			EventOnCelebrityStoryBattleRecordInfoAck(_1.Result, _1.UserId, PBTransformer._0024FXb(_1.CompletedInfo));
+			EventOnCelebrityStoryBattleRecordInfoAck(_1.Result, _1.UserId, PBTransformer._0024lXb(_1.CompletedInfo));
 		}
 	}
 
@@ -12445,7 +12445,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.CharSimpleInfo != null)
 			{
-				arg = PBTransformer._0024iXb(_1.CharSimpleInfo);
+				arg = PBTransformer._0024NXb(_1.CharSimpleInfo);
 			}
 			if (_1.CharacterShowSwitchStates != null)
 			{
@@ -12474,7 +12474,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024whD(_1.ID, out _2);
+			m_gamePlayer._0024mMD(_1.ID, out _2);
 		}
 		if (EventOnComposeCharacter != null)
 		{
@@ -12488,7 +12488,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024DhD(_1.ID, out _2);
+			m_gamePlayer._0024TmD(_1.ID, out _2);
 		}
 		if (EventOnStarUpCharacter != null)
 		{
@@ -12502,7 +12502,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024ciD(_1.CharId, _1: true, _1.SkillId, out _2);
+			m_gamePlayer._0024snD(_1.CharId, _1: true, _1.SkillId, out _2);
 		}
 		if (EventOnUnequipActiveSkill != null)
 		{
@@ -12516,7 +12516,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024biD(_1.CharId, _1: true, _1.SkillId, out _2);
+			m_gamePlayer._0024rnD(_1.CharId, _1: true, _1.SkillId, out _2);
 		}
 		if (EventOnEquipActiveSkill != null)
 		{
@@ -12530,7 +12530,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024ciD(_1.CharId, _1: false, _1.SkillId, out _2);
+			m_gamePlayer._0024snD(_1.CharId, _1: false, _1.SkillId, out _2);
 		}
 		if (EventOnUnequipPassiveSkill != null)
 		{
@@ -12544,7 +12544,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024biD(_1.CharId, _1: false, _1.SkillId, out _2);
+			m_gamePlayer._0024rnD(_1.CharId, _1: false, _1.SkillId, out _2);
 		}
 		if (EventOnEquipPassiveSkill != null)
 		{
@@ -12558,7 +12558,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024FhD(_1.CharId, (InnerPowerBranch)_1.Branch, out _2);
+			m_gamePlayer._0024VmD(_1.CharId, (InnerPowerBranch)_1.Branch, out _2);
 		}
 		if (EventOnLearnInnerPower != null)
 		{
@@ -12664,13 +12664,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharSkinChange(int _1, int _1)
 	{
-		DebugUtility._0024Odb("Send char skin change charId:{0} skinInd:{1}", _1, _1);
+		DebugUtility._0024qdb("Send char skin change charId:{0} skinInd:{1}", _1, _1);
 		CharSkinChangeReq charSkinChangeReq = new CharSkinChangeReq();
 		charSkinChangeReq.CharId = _1;
 		charSkinChangeReq.SkinId = _1;
 		if (!SendMessage(charSkinChangeReq))
 		{
-			DebugUtility._0024Pdb("Send char skin change failed!");
+			DebugUtility._0024rdb("Send char skin change failed!");
 			return false;
 		}
 		return true;
@@ -12678,10 +12678,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(CharSkinChangeAck _1)
 	{
-		DebugUtility._0024Odb("receive char skin change charId:{0} skinInd:{1}", _1.CharId, _1.SkinId);
+		DebugUtility._0024qdb("receive char skin change charId:{0} skinInd:{1}", _1.CharId, _1.SkinId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024thD(_1.CharId, _1.SkinId, out var _);
+			m_gamePlayer._0024jMD(_1.CharId, _1.SkinId, out var _);
 		}
 		if (EventOnCharSkinChange != null)
 		{
@@ -12691,13 +12691,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharSkillEffectChangeReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("Send char skill effect change charId:{0} effectId:{1}", _1, _1);
+		DebugUtility._0024qdb("Send char skill effect change charId:{0} effectId:{1}", _1, _1);
 		CharSkillEffectChangeReq charSkillEffectChangeReq = new CharSkillEffectChangeReq();
 		charSkillEffectChangeReq.CharId = _1;
 		charSkillEffectChangeReq.SkillEffectId = _1;
 		if (!SendMessage(charSkillEffectChangeReq))
 		{
-			DebugUtility._0024Pdb("Send char skin change failed!");
+			DebugUtility._0024rdb("Send char skin change failed!");
 			return false;
 		}
 		return true;
@@ -12705,10 +12705,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(CharSkillEffectChangeAck _1)
 	{
-		DebugUtility._0024Odb("receive char skill effect change charId:{0} skinInd:{1}", _1.CharId, _1.SkillEffectId);
+		DebugUtility._0024qdb("receive char skill effect change charId:{0} skinInd:{1}", _1.CharId, _1.SkillEffectId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ThD(_1.CharId, _1.SkillEffectId, out var _);
+			m_gamePlayer._0024JMD(_1.CharId, _1.SkillEffectId, out var _);
 		}
 		if (EventOnCharSkillEffectChangeAck != null)
 		{
@@ -12718,7 +12718,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharSkinUnlock(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendCharSkinUnlock charId:{0} skinInd:{1}", _1, _1);
+		DebugUtility._0024qdb("SendCharSkinUnlock charId:{0} skinInd:{1}", _1, _1);
 		CharSkinUnlockReq charSkinUnlockReq = new CharSkinUnlockReq
 		{
 			CharId = _1,
@@ -12726,7 +12726,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (!SendMessage(charSkinUnlockReq))
 		{
-			DebugUtility._0024Pdb("SendCharSkinUnlock failed!");
+			DebugUtility._0024rdb("SendCharSkinUnlock failed!");
 			return false;
 		}
 		return true;
@@ -12734,10 +12734,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(CharSkinUnlockAck _1)
 	{
-		DebugUtility._0024Odb("receive CharSkinUnlockAck charId:{0} skinInd:{1}", _1.CharId, _1.SkinId);
+		DebugUtility._0024qdb("receive CharSkinUnlockAck charId:{0} skinInd:{1}", _1.CharId, _1.SkinId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024kPd(_1.CharId, _1.SkinId);
+			m_gamePlayer._0024oud(_1.CharId, _1.SkinId);
 		}
 		if (EventOnCharacterSkinUnlockAck != null)
 		{
@@ -12747,7 +12747,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharacterExclusiveMaterialExchangeReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendCharacterExclusiveMaterialExchangeReq characterId:{0} count:{1}", _1, _1);
+		DebugUtility._0024qdb("SendCharacterExclusiveMaterialExchangeReq characterId:{0} count:{1}", _1, _1);
 		CharacterExclusiveMaterialExchangeReq characterExclusiveMaterialExchangeReq = new CharacterExclusiveMaterialExchangeReq
 		{
 			CharacterId = _1,
@@ -12755,7 +12755,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (!SendMessage(characterExclusiveMaterialExchangeReq))
 		{
-			DebugUtility._0024Pdb("SendCharacterExclusiveMaterialExchangeReq failed!");
+			DebugUtility._0024rdb("SendCharacterExclusiveMaterialExchangeReq failed!");
 			return false;
 		}
 		return true;
@@ -12763,10 +12763,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(CharacterExclusiveMaterialExchangeAck _1)
 	{
-		DebugUtility._0024Odb("receive CharacterExclusiveMaterialExchangeAck charId:{0} ExchangeCount:{1} ExclusiveMaterialId={2}", _1.CharacterId, _1.ExchangeCount, _1.ExclusiveMaterialId);
+		DebugUtility._0024qdb("receive CharacterExclusiveMaterialExchangeAck charId:{0} ExchangeCount:{1} ExclusiveMaterialId={2}", _1.CharacterId, _1.ExchangeCount, _1.ExclusiveMaterialId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024KPd(_1.CharacterId, _1.ExclusiveMaterialId, _1.ExchangeCount);
+			m_gamePlayer._0024Oud(_1.CharacterId, _1.ExclusiveMaterialId, _1.ExchangeCount);
 		}
 		if (EventOnCharacterExclusiveMaterialExchangeAck != null)
 		{
@@ -12776,13 +12776,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharacterBatchEatExp(int _1, List<BagItem> _1)
 	{
-		DebugUtility._0024Odb("SendCharacterBatchEatExp charId:{0} expMaterials:{1}", _1, _1.ToString('|'));
+		DebugUtility._0024qdb("SendCharacterBatchEatExp charId:{0} expMaterials:{1}", _1, _1.ToString('|'));
 		CharacterBatchEatExpReq characterBatchEatExpReq = new CharacterBatchEatExpReq();
 		characterBatchEatExpReq.CharacterId = _1;
-		characterBatchEatExpReq.ExpMaterials.AddRange(PBTransformer._0024oVb(_1));
+		characterBatchEatExpReq.ExpMaterials.AddRange(PBTransformer._0024SVb(_1));
 		if (!SendMessage(characterBatchEatExpReq))
 		{
-			DebugUtility._0024Pdb("SendCharacterBatchEatExp failed!");
+			DebugUtility._0024rdb("SendCharacterBatchEatExp failed!");
 			return false;
 		}
 		return true;
@@ -12790,10 +12790,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CharacterBatchEatExpAck _1)
 	{
-		List<BagItem> list = PBTransformer._0024NVb(_1.ExpMaterials);
+		List<BagItem> list = PBTransformer._0024sVb(_1.ExpMaterials);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HPd(_1.CharacterId, list);
+			m_gamePlayer._0024Lud(_1.CharacterId, list);
 		}
 		if (EventOnCharacterBatchEatExp != null)
 		{
@@ -12803,14 +12803,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDivineWeaponEnhanceReq(int _1, DivineWeaponEnhanceGroupType _1, int _1)
 	{
-		DebugUtility._0024Odb("SendDivineWeaponEnhanceReq charId:{0} groupType:{1} index:{2}", _1, _1, _1);
+		DebugUtility._0024qdb("SendDivineWeaponEnhanceReq charId:{0} groupType:{1} index:{2}", _1, _1, _1);
 		DivineWeaponEnhanceReq divineWeaponEnhanceReq = new DivineWeaponEnhanceReq();
 		divineWeaponEnhanceReq.CharacterId = _1;
 		divineWeaponEnhanceReq.GroupType = (int)_1;
 		divineWeaponEnhanceReq.Index = _1;
 		if (!SendMessage(divineWeaponEnhanceReq))
 		{
-			DebugUtility._0024Pdb("SendDivineWeaponEnhanceReq failed!");
+			DebugUtility._0024rdb("SendDivineWeaponEnhanceReq failed!");
 			return false;
 		}
 		return true;
@@ -12818,10 +12818,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DivineWeaponEnhanceAck _1)
 	{
-		DebugUtility._0024Odb("receive DivineWeaponEnhanceAck result:{0} charId:{1} groupType:{2} index:{3}", _1.Result, _1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index);
+		DebugUtility._0024qdb("receive DivineWeaponEnhanceAck result:{0} charId:{1} groupType:{2} index:{3}", _1.Result, _1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024BHD(_1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index, out var _);
+			m_gamePlayer._0024RMD(_1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index, out var _);
 		}
 		if (EventOnDivineWeaponEnhance != null)
 		{
@@ -12831,7 +12831,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDivineWeaponEnhanceOneClickUpgradeReq(int _1, DivineWeaponEnhanceGroupType _1, int _1, int _1)
 	{
-		DebugUtility._0024Odb("DivineWeaponEnhanceOneClickUpgradeReq charId:{0} groupType:{1} index:{2} level:{3}", _1, _1, _1, _1);
+		DebugUtility._0024qdb("DivineWeaponEnhanceOneClickUpgradeReq charId:{0} groupType:{1} index:{2} level:{3}", _1, _1, _1, _1);
 		DivineWeaponEnhanceOneClickUpgradeReq divineWeaponEnhanceOneClickUpgradeReq = new DivineWeaponEnhanceOneClickUpgradeReq();
 		divineWeaponEnhanceOneClickUpgradeReq.CharacterId = _1;
 		divineWeaponEnhanceOneClickUpgradeReq.GroupType = (int)_1;
@@ -12839,7 +12839,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		divineWeaponEnhanceOneClickUpgradeReq.Level = _1;
 		if (!SendMessage(divineWeaponEnhanceOneClickUpgradeReq))
 		{
-			DebugUtility._0024Pdb("SendDivineWeaponEnhanceOneClickUpgradeReq failed!");
+			DebugUtility._0024rdb("SendDivineWeaponEnhanceOneClickUpgradeReq failed!");
 			return false;
 		}
 		return true;
@@ -12847,10 +12847,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DivineWeaponEnhanceOneClickUpgradeAck _1)
 	{
-		DebugUtility._0024Odb("receive DivineWeaponEnhanceOneClickUpgradeAck result:{0} charId:{1} groupType:{2} index:{3} level:{4}", _1.Result, _1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index, _1.Level);
+		DebugUtility._0024qdb("receive DivineWeaponEnhanceOneClickUpgradeAck result:{0} charId:{1} groupType:{2} index:{3} level:{4}", _1.Result, _1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index, _1.Level);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024eHD(_1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index, _1.Level);
+			m_gamePlayer._0024uMD(_1.CharacterId, (DivineWeaponEnhanceGroupType)_1.GroupType, _1.Index, _1.Level);
 		}
 		if (EventOnDivineWeaponEnhanceOneClickUpgradeAck != null)
 		{
@@ -12860,13 +12860,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDivineWeaponAchievementStartReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendDivineWeaponAchievementStartReq charId:{0} achievementId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendDivineWeaponAchievementStartReq charId:{0} achievementId:{1}", _1, _1);
 		DivineWeaponAchievementStartReq divineWeaponAchievementStartReq = new DivineWeaponAchievementStartReq();
 		divineWeaponAchievementStartReq.CharacterId = _1;
 		divineWeaponAchievementStartReq.AchievementId = _1;
 		if (!SendMessage(divineWeaponAchievementStartReq))
 		{
-			DebugUtility._0024Pdb("SendDivineWeaponAchievementStartReq failed!");
+			DebugUtility._0024rdb("SendDivineWeaponAchievementStartReq failed!");
 			return false;
 		}
 		return true;
@@ -12874,11 +12874,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DivineWeaponAchievementStartAck _1)
 	{
-		DebugUtility._0024Odb("receive DivineWeaponAchievementStartAck result:{0} charId:{1} achievementId:{2}", _1.Result, _1.CharacterId, _1.AchievementId);
+		DebugUtility._0024qdb("receive DivineWeaponAchievementStartAck result:{0} charId:{1} achievementId:{2}", _1.Result, _1.CharacterId, _1.AchievementId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024cHD(_1.CharacterId, _1.AchievementId, out var _);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024sMD(_1.CharacterId, _1.AchievementId, out var _);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnDivineWeaponAchievementStart != null)
 		{
@@ -12888,14 +12888,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDivineWeaponAchievementBattleFinishReq(int _1, int _1, BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendDivineWeaponAchievementBattleFinishReq charId:{0} achievementId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendDivineWeaponAchievementBattleFinishReq charId:{0} achievementId:{1}", _1, _1);
 		DivineWeaponAchievementBattleFinishReq divineWeaponAchievementBattleFinishReq = new DivineWeaponAchievementBattleFinishReq();
 		divineWeaponAchievementBattleFinishReq.CharacterId = _1;
 		divineWeaponAchievementBattleFinishReq.AchievementId = _1;
-		divineWeaponAchievementBattleFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		divineWeaponAchievementBattleFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			divineWeaponAchievementBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			divineWeaponAchievementBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -12903,7 +12903,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(divineWeaponAchievementBattleFinishReq))
 		{
-			DebugUtility._0024Pdb("SendDivineWeaponAchievementBattleFinishReq failed!");
+			DebugUtility._0024rdb("SendDivineWeaponAchievementBattleFinishReq failed!");
 			return false;
 		}
 		return true;
@@ -12911,11 +12911,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DivineWeaponAchievementBattleFinishAck _1)
 	{
-		DebugUtility._0024Odb("receive DivineWeaponAchievementBattleFinishAck result:{0} charId:{1} achievementId:{2}", _1.Result, _1.CharacterId, _1.AchievementId);
+		DebugUtility._0024qdb("receive DivineWeaponAchievementBattleFinishAck result:{0} charId:{1} achievementId:{2}", _1.Result, _1.CharacterId, _1.AchievementId);
 		if (_1.Result == 0)
 		{
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024CHD(_1.CharacterId, _1.AchievementId, battleResultStatInfo.m_userId2FormationCharIds.get_Item(m_gamePlayer._0024PeD()), _1.IsWin);
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024SMD(_1.CharacterId, _1.AchievementId, battleResultStatInfo.m_userId2FormationCharIds.get_Item(m_gamePlayer._0024ojD()), _1.IsWin);
 		}
 		if (EventOnDivineWeaponAchievementBattleFinish != null)
 		{
@@ -12946,10 +12946,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int characterId = _1.CharacterId;
 		int innerPowerBranch = _1.InnerPowerBranch;
 		int destinationPointConfId = _1.DestinationPointConfId;
-		DebugUtility._0024Odb("receive CharacterInnerPowerOneClickUpgradeAck result:{0} charId:{1} destPoint{2} branch{3}", result, characterId, destinationPointConfId, innerPowerBranch);
+		DebugUtility._0024qdb("receive CharacterInnerPowerOneClickUpgradeAck result:{0} charId:{1} destPoint{2} branch{3}", result, characterId, destinationPointConfId, innerPowerBranch);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ghD(characterId, (InnerPowerBranch)innerPowerBranch, destinationPointConfId);
+			m_gamePlayer._0024wmD(characterId, (InnerPowerBranch)innerPowerBranch, destinationPointConfId);
 		}
 		if (EventOnCharacterInnerPowerOneClickUpgradeAck != null)
 		{
@@ -12959,12 +12959,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendInnerForceRefinedStartReq(int _1)
 	{
-		DebugUtility._0024Odb("SendInnerForceRefinedStartReq charId:{0} ", _1);
+		DebugUtility._0024qdb("SendInnerForceRefinedStartReq charId:{0} ", _1);
 		InnerForceRefinedStartReq innerForceRefinedStartReq = new InnerForceRefinedStartReq();
 		innerForceRefinedStartReq.CharacterId = _1;
 		if (!SendMessage(innerForceRefinedStartReq))
 		{
-			DebugUtility._0024Pdb("SendInnerForceRefinedStartReq failed!");
+			DebugUtility._0024rdb("SendInnerForceRefinedStartReq failed!");
 			return false;
 		}
 		return true;
@@ -12972,13 +12972,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendInnerForceRefinedUnitLightReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendInnerForceRefinedUnitLightReq charId:{0} slotId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendInnerForceRefinedUnitLightReq charId:{0} slotId:{1}", _1, _1);
 		InnerForceRefinedUnitLightReq innerForceRefinedUnitLightReq = new InnerForceRefinedUnitLightReq();
 		innerForceRefinedUnitLightReq.CharacterId = _1;
 		innerForceRefinedUnitLightReq.SlotId = _1;
 		if (!SendMessage(innerForceRefinedUnitLightReq))
 		{
-			DebugUtility._0024Pdb("SendInnerForceRefinedUnitLightReq failed!");
+			DebugUtility._0024rdb("SendInnerForceRefinedUnitLightReq failed!");
 			return false;
 		}
 		return true;
@@ -12986,13 +12986,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendLearnInnerForceArcaneSkillReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendLearnInnerForceArcaneSkillReq charId:{0} skillId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendLearnInnerForceArcaneSkillReq charId:{0} skillId:{1}", _1, _1);
 		LearnInnerForceArcaneSkillReq learnInnerForceArcaneSkillReq = new LearnInnerForceArcaneSkillReq();
 		learnInnerForceArcaneSkillReq.CharacterId = _1;
 		learnInnerForceArcaneSkillReq.SkillId = _1;
 		if (!SendMessage(learnInnerForceArcaneSkillReq))
 		{
-			DebugUtility._0024Pdb("SendLearnInnerForceArcaneSkillReq failed!");
+			DebugUtility._0024rdb("SendLearnInnerForceArcaneSkillReq failed!");
 			return false;
 		}
 		return true;
@@ -13000,12 +13000,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(InnerForceRefinedStartAck _1)
 	{
-		DebugUtility._0024Odb("receive InnerForceRefinedStartAck result:{0} charId:{1}", _1.Result, _1.CharacterId);
+		DebugUtility._0024qdb("receive InnerForceRefinedStartAck result:{0} charId:{1}", _1.Result, _1.CharacterId);
 		InnerForceRefinedInfo innerForceRefinedInfo = null;
 		if (_1.Result == 0)
 		{
-			innerForceRefinedInfo = PBTransformer._0024VXb(_1.RefinedInfo);
-			m_gamePlayer._0024qHD(_1.CharacterId, innerForceRefinedInfo);
+			innerForceRefinedInfo = PBTransformer._0024byb(_1.RefinedInfo);
+			m_gamePlayer._0024gnD(_1.CharacterId, innerForceRefinedInfo);
 		}
 		if (EventOnInnerForceRefinedStartAck != null)
 		{
@@ -13015,10 +13015,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(InnerForceRefinedUnitLightAck _1)
 	{
-		DebugUtility._0024Odb("receive InnerForceRefinedUnitLightAck result:{0} charId:{1} slotId:{2} isSuccess:{3}", _1.Result, _1.CharacterId, _1.SlotId, _1.IsSuccess);
+		DebugUtility._0024qdb("receive InnerForceRefinedUnitLightAck result:{0} charId:{1} slotId:{2} isSuccess:{3}", _1.Result, _1.CharacterId, _1.SlotId, _1.IsSuccess);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024rHD(_1.CharacterId, _1.SlotId, _1.IsSuccess);
+			m_gamePlayer._0024hnD(_1.CharacterId, _1.SlotId, _1.IsSuccess);
 		}
 		if (EventOnInnerForceRefinedUnitLightAck != null)
 		{
@@ -13045,7 +13045,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive InnerForceRefinedOneClickAck Result:{0} CharacterId:{1} Count:{2}", _1.Result, _1.CharacterId, _1.Count);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024lPd(_1.CharacterId, _1.Count);
+			m_gamePlayer._0024pud(_1.CharacterId, _1.Count);
 		}
 		if (EventOnInnerForceRefinedOneClickAck != null)
 		{
@@ -13055,10 +13055,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(LearnInnerForceArcaneSkillAck _1)
 	{
-		DebugUtility._0024Odb("receive LearnInnerForceArcaneSkillAck result:{0} charId:{1} skillId:{2}", _1.Result, _1.CharacterId, _1.SkillId);
+		DebugUtility._0024qdb("receive LearnInnerForceArcaneSkillAck result:{0} charId:{1} skillId:{2}", _1.Result, _1.CharacterId, _1.SkillId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024SHD(_1.CharacterId, _1.SkillId);
+			m_gamePlayer._0024InD(_1.CharacterId, _1.SkillId);
 		}
 		if (EventOnLearnInnerForceArcaneSkillAck != null)
 		{
@@ -13068,13 +13068,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharacterCollectReq(int _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendCharacterCollectReq charId:{0} isCancel:{1}", _1, _1);
+		DebugUtility._0024qdb("SendCharacterCollectReq charId:{0} isCancel:{1}", _1, _1);
 		CharacterCollectReq characterCollectReq = new CharacterCollectReq();
 		characterCollectReq.CharacterId = _1;
 		characterCollectReq.IsCancel = _1;
 		if (!SendMessage(characterCollectReq))
 		{
-			DebugUtility._0024Pdb("SendCharacterCollectReq failed!");
+			DebugUtility._0024rdb("SendCharacterCollectReq failed!");
 			return false;
 		}
 		return true;
@@ -13082,16 +13082,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CharacterCollectAck _1)
 	{
-		DebugUtility._0024Odb("receive CharacterCollectAck result:{0} charId:{1} isCancel:{2}", _1.Result, _1.CharacterId, _1.IsCancel);
+		DebugUtility._0024qdb("receive CharacterCollectAck result:{0} charId:{1} isCancel:{2}", _1.Result, _1.CharacterId, _1.IsCancel);
 		if (_1.Result == 0)
 		{
 			if (_1.IsCancel)
 			{
-				m_gamePlayer._0024XhD(_1.CharacterId);
+				m_gamePlayer._0024NMD(_1.CharacterId);
 			}
 			else
 			{
-				m_gamePlayer._0024xhD(_1.CharacterId);
+				m_gamePlayer._0024nMD(_1.CharacterId);
 			}
 		}
 		if (EventOnCharacterCollectAck != null)
@@ -13102,7 +13102,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendKillEffectSkinChangeReq(int _1, int _1, bool _1, int _1 = 0)
 	{
-		DebugUtility._0024Odb("SendCharacterCollectReq characterId:{0} killEffectId:{1} isEquip:{2}", _1, _1, _1);
+		DebugUtility._0024qdb("SendCharacterCollectReq characterId:{0} killEffectId:{1} isEquip:{2}", _1, _1, _1);
 		KillEffectSkinChangeReq killEffectSkinChangeReq = new KillEffectSkinChangeReq
 		{
 			CharacterId = _1,
@@ -13112,7 +13112,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (!SendMessage(killEffectSkinChangeReq))
 		{
-			DebugUtility._0024Pdb("SendKillEffectSkinChangeReq failed!");
+			DebugUtility._0024rdb("SendKillEffectSkinChangeReq failed!");
 			return false;
 		}
 		return true;
@@ -13125,11 +13125,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.IsEquip)
 			{
-				m_gamePlayer._0024WHD(_1.CharacterId, _1.KillEffectId, _1.DisplacedCharId);
+				m_gamePlayer._0024MnD(_1.CharacterId, _1.KillEffectId, _1.DisplacedCharId);
 			}
 			else
 			{
-				m_gamePlayer._0024xHD(_1.CharacterId, _1.KillEffectId);
+				m_gamePlayer._0024nnD(_1.CharacterId, _1.KillEffectId);
 			}
 		}
 		if (EventOnKillEffectSkinChange != null)
@@ -13155,7 +13155,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharacterAchievementUseTicketReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendAchievementUseTicket charId:{0} achvId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendAchievementUseTicket charId:{0} achvId:{1}", _1, _1);
 		CharacterAchievementUseTicketReq characterAchievementUseTicketReq = new CharacterAchievementUseTicketReq();
 		characterAchievementUseTicketReq.CharId = _1;
 		characterAchievementUseTicketReq.AchievementId = _1;
@@ -13168,9 +13168,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
+			list = PBTransformer._0024sVb(_1.Rewards);
 			int _2 = 0;
-			m_gamePlayer._0024mPd(_1.CharId, _1.AchievementId, list, out _2);
+			m_gamePlayer._0024qud(_1.CharId, _1.AchievementId, list, out _2);
 			if (_2 != 0)
 			{
 				Debug.LogError($"GetAchievementReward Error, Errcode={_2}");
@@ -13188,8 +13188,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			if (!m_gamePlayer._0024MPd(_1.CharId, _1.AchievementIds, list, out var _2))
+			list = PBTransformer._0024sVb(_1.Rewards);
+			if (!m_gamePlayer._0024Qud(_1.CharId, _1.AchievementIds, list, out var _2))
 			{
 				Debug.LogErrorFormat("GetAllAchievementReward Error ErrCode:{0}", _2);
 			}
@@ -13206,8 +13206,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024nPd(_1.CharId, _1.AchievementId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024rud(_1.CharId, _1.AchievementId, list);
 		}
 		if (EventOnOnCharacterAchievementUseTicketAck != null)
 		{
@@ -13220,7 +13220,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive CharacterEquipEnhanceAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024hHD(_1.CharId, (CharacterEquipType)_1.EquipType, out var _2);
+			m_gamePlayer._0024xMD(_1.CharId, (CharacterEquipType)_1.EquipType, out var _2);
 			Debug.Log($"EquipEnhance: charId:{_1.CharId} equipType:{_1.EquipType} errCode:{_2} ");
 		}
 		if (EventOnCharacterEquipEnhanceAck != null)
@@ -13252,10 +13252,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int charId = _1.CharId;
 		int equipType = _1.EquipType;
 		int destLevel = _1.DestLevel;
-		DebugUtility._0024Odb("receive CharacterEquipEnhanceOneClickAck result:{0} charId:{1} equipType:{2} destLevel{3}", result, charId, equipType, destLevel);
+		DebugUtility._0024qdb("receive CharacterEquipEnhanceOneClickAck result:{0} charId:{1} equipType:{2} destLevel{3}", result, charId, equipType, destLevel);
 		if (result == 0)
 		{
-			m_gamePlayer._0024kHD(charId, (CharacterEquipType)equipType, destLevel);
+			m_gamePlayer._0024anD(charId, (CharacterEquipType)equipType, destLevel);
 		}
 		if (EventOnCharacterEquipEnhanceOneClickAck != null)
 		{
@@ -13265,11 +13265,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CharacterEquipEnchantmentAck _1)
 	{
-		DebugUtility._0024Odb("receive CharacterEquipEnchantmentAck charId:{0} instanceId:{1} result:{2}", _1.CharId, _1.ScrollInstanceId, _1.Result);
+		DebugUtility._0024qdb("receive CharacterEquipEnchantmentAck charId:{0} instanceId:{1} result:{2}", _1.CharId, _1.ScrollInstanceId, _1.Result);
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024iHD(_1.CharId, _1.ScrollInstanceId, _1.IsRecycleOld, out _2);
+			m_gamePlayer._0024yMD(_1.CharId, _1.ScrollInstanceId, _1.IsRecycleOld, out _2);
 		}
 		if (EventOnCharacterEquipEnchantmentAck != null)
 		{
@@ -13314,13 +13314,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCharacterTakeDownEquipJewelryReq(int _1, CharacterEquipType _1)
 	{
-		DebugUtility._0024Odb("SendCharacterTakeDownEquipJewelryReq charId:{0} characterEquipType:{1}", _1, _1);
+		DebugUtility._0024qdb("SendCharacterTakeDownEquipJewelryReq charId:{0} characterEquipType:{1}", _1, _1);
 		CharacterEquipTakeDownJewelryReq characterEquipTakeDownJewelryReq = new CharacterEquipTakeDownJewelryReq();
 		characterEquipTakeDownJewelryReq.CharId = _1;
 		characterEquipTakeDownJewelryReq.EquipType = (int)_1;
 		if (!SendMessage(characterEquipTakeDownJewelryReq))
 		{
-			DebugUtility._0024Pdb("SendCharacterTakeDownEquipJewelryReq charId:{0} scrollId:{1} isRecycle:{2}", _1, _1);
+			DebugUtility._0024rdb("SendCharacterTakeDownEquipJewelryReq charId:{0} scrollId:{1} isRecycle:{2}", _1, _1);
 			return false;
 		}
 		return true;
@@ -13331,7 +13331,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive CharacterEquipTakeDownJewelryAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jHD(_1.CharId, (CharacterEquipType)_1.EquipType);
+			m_gamePlayer._0024zMD(_1.CharId, (CharacterEquipType)_1.EquipType);
 		}
 		if (EventOnTakeDownJewelryAck != null)
 		{
@@ -13374,7 +13374,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		characterStarCrystalCondenseSparkleUpReq.CharacterId = _1;
 		characterStarCrystalCondenseSparkleUpReq.SlotId = _1;
 		characterStarCrystalCondenseSparkleUpReq.MaterialId = _1;
-		characterStarCrystalCondenseSparkleUpReq.LowMaterialItems.AddRange(PBTransformer._0024oVb(_1));
+		characterStarCrystalCondenseSparkleUpReq.LowMaterialItems.AddRange(PBTransformer._0024SVb(_1));
 		return SendMessage(characterStarCrystalCondenseSparkleUpReq);
 	}
 
@@ -13385,7 +13385,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			int _2 = 0;
 			int _3 = 0;
-			m_gamePlayer._0024diD(_1.CharacterId, _1.SlotId, out _3, out _2);
+			m_gamePlayer._0024tnD(_1.CharacterId, _1.SlotId, out _3, out _2);
 		}
 		if (EventOnCharacterStarCrystalReplaceAck != null)
 		{
@@ -13399,7 +13399,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024eiD(_1.CharacterId, _1.SlotId, out _2);
+			m_gamePlayer._0024unD(_1.CharacterId, _1.SlotId, out _2);
 		}
 		if (EventOnCharacterStarCrystalDropAck != null)
 		{
@@ -13412,7 +13412,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive CharacterStarCrystalCondenseAck, Result={_1.Result} CharId={_1.CharacterId} SlotId={_1.SlotId} RawStarCrystalId={_1.RawStarCrystalId} SparkleLevelUpStarCrystalId={_1.SparkleLevelUpStarCrystalId} SlotType={_1.SlotType} SlotSparkValue={_1.SlotSparkValue} MaterialId={_1.MaterialId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024JPd(_1.CharacterId, _1.SlotId, _1.SlotType, _1.MaterialId, _1.RawStarCrystalId, _1.SparkleLevelUpStarCrystalId, _1.SlotSparkValue);
+			m_gamePlayer._0024Nud(_1.CharacterId, _1.SlotId, _1.SlotType, _1.MaterialId, _1.RawStarCrystalId, _1.SparkleLevelUpStarCrystalId, _1.SlotSparkValue);
 		}
 		if (EventOnCharacterStarCrystalCondenseAck != null)
 		{
@@ -13423,10 +13423,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public void OnCharacterStarCrystalCondenseSparkleUpAck(CharacterStarCrystalCondenseSparkleUpAck _1)
 	{
 		Debug.Log($"Receive CharacterStarCrystalCondenseSparkleUpAck, Result={_1.Result} CharId={_1.CharacterId} SlotId={_1.SlotId} RawStarCrystalId={_1.RawStarCrystalId} SparkleLevelUpStarCrystalId={_1.SparkleLevelUpStarCrystalId} SlotType={_1.SlotType} MaterialId={_1.MaterialId} LowMaterialItems={_1.LowMaterialItems}");
-		List<BagItem> list = PBTransformer._0024NVb(_1.LowMaterialItems);
+		List<BagItem> list = PBTransformer._0024sVb(_1.LowMaterialItems);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024IPd(_1.CharacterId, _1.SlotId, _1.MaterialId, list, _1.SlotType, _1.SparkleLevelUpStarCrystalId);
+			m_gamePlayer._0024Mud(_1.CharacterId, _1.SlotId, _1.MaterialId, list, _1.SlotType, _1.SparkleLevelUpStarCrystalId);
 		}
 		if (EventOnCharacterStarCrystalCondenseSparkleUpAck != null)
 		{
@@ -13448,7 +13448,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"CharacterStarCrystalReforgeAck Result:{_1.Result} CharId:{_1.CharacterId} SlotId:{_1.SlotId} StarCrystalId:{_1.StarCrystalId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jPd(_1.CharacterId, _1.SlotId, _1.StarCrystalId);
+			m_gamePlayer._0024nud(_1.CharacterId, _1.SlotId, _1.StarCrystalId);
 		}
 		if (EventOnCharacterStarCrystalReforgeAck != null)
 		{
@@ -13556,7 +13556,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive StargazingLevelUpAck, Result={_1.Result} CharId={_1.CharId} StepID={_1.StepID}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iiD(_1.CharId, _1.StepID);
+			m_gamePlayer._0024ynD(_1.CharId, _1.StepID);
 		}
 		if (EventOnStargazingLevelUpAck != null)
 		{
@@ -13570,11 +13570,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024JiD(_1.CharId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024ZnD(_1.CharId);
 			if (list.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024Ptd(list);
 			}
 		}
 		if (EventOnGetCharacterCollectionRewardAck != null)
@@ -13589,14 +13589,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
+			list = PBTransformer._0024sVb(_1.Rewards);
 			foreach (int collectionCharId in _1.CollectionCharIds)
 			{
-				m_gamePlayer._0024JiD(collectionCharId);
+				m_gamePlayer._0024ZnD(collectionCharId);
 			}
 			if (list.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024Ptd(list);
 			}
 		}
 		if (EventOnGetAllCharacterCollectionRewardAck != null)
@@ -13611,11 +13611,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024KiD(_1.CharId, _1.RewardLevel);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024AND(_1.CharId, _1.RewardLevel);
 			if (list.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024Ptd(list);
 			}
 		}
 		if (EventOnGetCharacterStargazingLevelRewardAck != null)
@@ -13630,8 +13630,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Items);
-			m_gamePlayer._0024RPd(_1.CharId, list);
+			list = PBTransformer._0024sVb(_1.Items);
+			m_gamePlayer._0024Vud(_1.CharId, list);
 		}
 		if (EventOnRecycleCharacterFootprintAck != null)
 		{
@@ -13644,7 +13644,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BigStarStepLevelUpAck, Result={_1.Result} CharId={_1.CharId} StepID={_1.StepID}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024miD(_1.CharId, _1.StepID, out var _);
+			m_gamePlayer._0024cND(_1.CharId, _1.StepID, out var _);
 		}
 		if (EventOnBigStarStepLevelUpAck != null)
 		{
@@ -13657,7 +13657,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BigStarStepSelectAck, Result={_1.Result} CharId={_1.CharId} StepID={_1.StepID}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024niD(_1.CharId, _1.StepID, out var _);
+			m_gamePlayer._0024dND(_1.CharId, _1.StepID, out var _);
 		}
 		if (EventOnBigStarStepSelectAck != null)
 		{
@@ -13670,7 +13670,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GazingLevelUpOneClickAck, Result={_1.Result} CharId={_1.CharacterId} StepID={_1.StepId} DestLevel={_1.TargetLevel}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024QiD(_1.CharacterId, _1.StepId, _1.TargetLevel);
+			m_gamePlayer._0024GND(_1.CharacterId, _1.StepId, _1.TargetLevel);
 		}
 		if (EventOnGazingLevelUpOneClickAck != null)
 		{
@@ -13684,7 +13684,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int _2 = 0;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024pPd(_1.GodDemonCharId, _1.AttackOrDefend, _1.SlotId, _1.JoinCharId, out _2);
+			m_gamePlayer._0024tud(_1.GodDemonCharId, _1.AttackOrDefend, _1.SlotId, _1.JoinCharId, out _2);
 		}
 		if (EventOnCharacterGodDemonCharJoinAck != null)
 		{
@@ -13706,7 +13706,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive CharacterReInforceUnlockAck, Result={_1.Result} CharId={_1.CharId} ReInforceId={_1.ReInforceId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HhD(_1.CharId, _1.ReInforceId, out var _);
+			m_gamePlayer._0024XmD(_1.CharId, _1.ReInforceId, out var _);
 		}
 		if (EventOnCharacterReInforceUnlockAck != null)
 		{
@@ -13728,7 +13728,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive CharacterFastUpgradeAck, Result={_1.Result} CharId={_1.CharId} Level={_1.CharLevel}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024NHD(_1.CharId, _1.CharLevel);
+			m_gamePlayer._0024DnD(_1.CharId, _1.CharLevel);
 		}
 		if (EventOnCharacterFastUpgradeAck != null)
 		{
@@ -13792,11 +13792,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GetGlobalEventOfChasmInfoAck Result={_1.Result} point={num} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024SPd(_1.ChasmInfo);
+			m_gamePlayer._0024Wud(_1.ChasmInfo);
 		}
 		else
 		{
-			m_gamePlayer._0024SPd(null);
+			m_gamePlayer._0024Wud(null);
 		}
 		if (EventOnGetGlobalEventOfChasmInfoAck != null)
 		{
@@ -13810,11 +13810,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024fID(_1.ChasmId, _1.NodeId);
-			list = PBTransformer._0024NVb(_1.OutputItems);
+			m_gamePlayer._0024vND(_1.ChasmId, _1.NodeId);
+			list = PBTransformer._0024sVb(_1.OutputItems);
 			if (list != null && list.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024Ptd(list);
 			}
 		}
 		if (EventOnGetChasmNodeRewardAck != null)
@@ -13826,7 +13826,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GlobalEventOfChasmInfoNtf _1)
 	{
 		Debug.Log($"Receive GlobalEventOfChasmInfoNtf");
-		m_gamePlayer._0024tPd(_1.ChasmInfo);
+		m_gamePlayer._0024xud(_1.ChasmInfo);
 		if (EventOnGlobalEventOfChasmInfoNtf != null)
 		{
 			EventOnGlobalEventOfChasmInfoNtf();
@@ -13836,7 +13836,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(ChasmStartNtf _1)
 	{
 		Debug.Log($"Receive ChasmStartNtf");
-		m_gamePlayer._0024UPd(_1.ChasmInfo);
+		m_gamePlayer._0024Yud(_1.ChasmInfo);
 		if (EventOnChasmStartNtf != null)
 		{
 			EventOnChasmStartNtf();
@@ -13846,7 +13846,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(ChasmEndNtf _1)
 	{
 		Debug.Log($"Receive ChasmEndNtf");
-		m_gamePlayer._0024GID(_1.ChasmId);
+		m_gamePlayer._0024WND(_1.ChasmId);
 		if (EventOnChasmEndNtf != null)
 		{
 			EventOnChasmEndNtf();
@@ -13857,7 +13857,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		DateTime dateTime = new DateTime(_1.CompletedTime);
 		Debug.Log($"Receive ChasmNodeCompletedNtf, chasmId:{_1.ChasmId} nodeId:{_1.NodeId} isCompleted:{_1.IsCompleted} CompletedTime:{dateTime}");
-		m_gamePlayer._0024uPd(_1.ChasmId, _1.NodeId, _1.IsCompleted, dateTime);
+		m_gamePlayer._0024yud(_1.ChasmId, _1.NodeId, _1.IsCompleted, dateTime);
 		if (EventOnChasmNodeCompletedNtf != null)
 		{
 			EventOnChasmNodeCompletedNtf(_1.ChasmId, _1.NodeId, _1.IsCompleted);
@@ -13870,17 +13870,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024gID(_1.ChasmId, _1.SubmitItemCout);
-			list = PBTransformer._0024NVb(_1.OutputItems);
+			m_gamePlayer._0024wND(_1.ChasmId, _1.SubmitItemCout);
+			list = PBTransformer._0024sVb(_1.OutputItems);
 			if (list != null && list.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024sPd().AddChasmSubmitItemInfo(new ChasmSubmitInfo
+			m_gamePlayer._0024wud().AddChasmSubmitItemInfo(new ChasmSubmitInfo
 			{
-				UserId = m_gamePlayer._0024PeD(),
+				UserId = m_gamePlayer._0024ojD(),
 				SubmitItemCount = _1.SubmitItemCout,
-				SubmitPlayerName = m_gamePlayer._0024UdD()
+				SubmitPlayerName = m_gamePlayer._0024tiD()
 			});
 		}
 		if (EventOnSubmitChasmItemAck != null)
@@ -13892,16 +13892,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(ChasmSubmitItemInfoNtf _1)
 	{
 		Debug.Log($"Receive ChasmSubmitItemInfoNtf ");
-		if (m_gamePlayer._0024sPd() == null)
+		if (m_gamePlayer._0024wud() == null)
 		{
 			return;
 		}
 		foreach (ProChasmSubmitInfo submitInfo in _1.SubmitInfos)
 		{
-			ChasmSubmitInfo chasmSubmitInfo = PBTransformer._0024Cyb(submitInfo);
-			if (!(chasmSubmitInfo.UserId == m_gamePlayer._0024PeD()))
+			ChasmSubmitInfo chasmSubmitInfo = PBTransformer._0024iyb(submitInfo);
+			if (!(chasmSubmitInfo.UserId == m_gamePlayer._0024ojD()))
 			{
-				m_gamePlayer._0024sPd().AddChasmSubmitItemInfo(chasmSubmitInfo);
+				m_gamePlayer._0024wud().AddChasmSubmitItemInfo(chasmSubmitInfo);
 				if (EventOnChasmSubmitItemInfoNtf != null)
 				{
 					EventOnChasmSubmitItemInfoNtf(chasmSubmitInfo);
@@ -13913,9 +13913,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(ChasmBossNodeKillerCompetedNtf _1)
 	{
 		Debug.Log($"Receive ChasmBossNodeKillerCompetedNtf, killerUserId={_1.killerUserId} NodeId={_1.NodeId}");
-		if (m_gamePlayer._0024sPd() != null)
+		if (m_gamePlayer._0024wud() != null)
 		{
-			m_gamePlayer._0024sPd()._0024ddd(_1.NodeId, _1.killerUserId);
+			m_gamePlayer._0024wud()._0024fHd(_1.NodeId, _1.killerUserId);
 		}
 	}
 
@@ -13925,7 +13925,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			ChatInfo = new ProChatInfo()
 		};
-		chatInWorldChannelReq.ChatInfo = PBTransformer._0024kyb(_1);
+		chatInWorldChannelReq.ChatInfo = PBTransformer._0024Pyb(_1);
 		if (!m_networkClient.SendMessage(chatInWorldChannelReq))
 		{
 			Debug.LogError("SendMessage send SendChatInWorldChannelReq fail");
@@ -13942,7 +13942,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			ChatInfo = new ProChatInfo(),
 			DestGameUserId = _1
 		};
-		chatInWisperReq.ChatInfo = PBTransformer._0024kyb(_1);
+		chatInWisperReq.ChatInfo = PBTransformer._0024Pyb(_1);
 		if (!m_networkClient.SendMessage(chatInWisperReq))
 		{
 			Debug.LogError("SendMessage send SendWisperChatMsgReq fail");
@@ -13973,7 +13973,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			ChatInfo = new ProChatInfo()
 		};
-		chatInGuildChannelReq.ChatInfo = PBTransformer._0024kyb(_1);
+		chatInGuildChannelReq.ChatInfo = PBTransformer._0024Pyb(_1);
 		if (!m_networkClient.SendMessage(chatInGuildChannelReq))
 		{
 			Debug.LogError("SendMessage send ChatInGuildChannelReq fail");
@@ -13988,7 +13988,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			ChatInfo = new ProChatInfo()
 		};
-		chatInTeamChannelReq.ChatInfo = PBTransformer._0024kyb(_1);
+		chatInTeamChannelReq.ChatInfo = PBTransformer._0024Pyb(_1);
 		if (!m_networkClient.SendMessage(chatInTeamChannelReq))
 		{
 			Debug.LogError("SendMessage send ChatInTeamChannelReq fail");
@@ -14058,7 +14058,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive ChatInWorldChannelAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iID(ChatChannelType.World);
+			m_gamePlayer._0024yND(ChatChannelType.World);
 			ChatInfo chatInfo = TransferChatInfo(_1.ChatInfo);
 			if (chatInfo != null)
 			{
@@ -14076,7 +14076,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive ChatInWisperAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iID(ChatChannelType.Wisper, null, _1.DestGameUserId);
+			m_gamePlayer._0024yND(ChatChannelType.Wisper, null, _1.DestGameUserId);
 		}
 		if (EventOnChatInWisperChannelAck != null)
 		{
@@ -14140,7 +14140,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive ChatInGuildChannelAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iID(ChatChannelType.Guild);
+			m_gamePlayer._0024yND(ChatChannelType.Guild);
 			ChatInfo chatInfo = TransferChatInfo(_1.ChatInfo);
 			if (chatInfo != null)
 			{
@@ -14179,7 +14179,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive ChatInTeamChannelAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iID(ChatChannelType.Team);
+			m_gamePlayer._0024yND(ChatChannelType.Team);
 		}
 		if (EventOnChatInTeamChannelAck != null)
 		{
@@ -14201,11 +14201,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"receive ChatBannedNtf BannedType:{_1.BannedType} BannedTime:{_1.BannedTime} BannedReason:{_1.BannedReason}");
 		if (_1.BannedType == 0)
 		{
-			m_gamePlayer._0024lID();
+			m_gamePlayer._0024boD();
 			return;
 		}
 		DateTime dateTime = new DateTime(_1.BannedTime);
-		m_gamePlayer._0024KID(_1.BannedType, dateTime, _1.BannedReason);
+		m_gamePlayer._0024AoD(_1.BannedType, dateTime, _1.BannedReason);
 	}
 
 	private void OnMessage(ChatReportAck _1)
@@ -14213,7 +14213,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("receive ChatReportAck Result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024mID(_1.UserId, _1.ReportItem, _1.ReportReason);
+			m_gamePlayer._0024coD(_1.UserId, _1.ReportItem, _1.ReportReason);
 		}
 		if (EventOnChatReportAck != null)
 		{
@@ -14224,9 +14224,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public int GetNewMessagePlayerCount(ChatChannelType _1)
 	{
 		int num = 0;
-		foreach (UserSummary item in GamePlayer._0024dqd())
+		foreach (UserSummary item in GamePlayer._0024hUd())
 		{
-			if (GamePlayer._0024fqd(_1, item.UserId) > 0)
+			if (GamePlayer._0024jUd(_1, item.UserId) > 0)
 			{
 				num++;
 			}
@@ -14247,7 +14247,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				break;
 			}
-			if (_1.m_playerInfo.UserId == m_gamePlayer._0024PeD())
+			if (_1.m_playerInfo.UserId == m_gamePlayer._0024ojD())
 			{
 				if (_1.m_contentType == ChatContentType.GuildHelpDelegateMission)
 				{
@@ -14260,11 +14260,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			}
 			else
 			{
-				if (_1.m_contentType == ChatContentType.GuildHelpDelegateMission && (!(_1 is ChatContentGuildHelpDelegateMission chatContentGuildHelpDelegateMission) || chatContentGuildHelpDelegateMission.TargetName != m_gamePlayer._0024UdD()))
+				if (_1.m_contentType == ChatContentType.GuildHelpDelegateMission && (!(_1 is ChatContentGuildHelpDelegateMission chatContentGuildHelpDelegateMission) || chatContentGuildHelpDelegateMission.TargetName != m_gamePlayer._0024tiD()))
 				{
 					return true;
 				}
-				if (m_gamePlayer._0024bsd(_1.m_playerInfo.UserId))
+				if (m_gamePlayer._0024fWd(_1.m_playerInfo.UserId))
 				{
 					return true;
 				}
@@ -14276,14 +14276,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				break;
 			}
-			if (_1.m_playerInfo.UserId == m_gamePlayer._0024PeD())
+			if (_1.m_playerInfo.UserId == m_gamePlayer._0024ojD())
 			{
 				if ((_1.m_srcType == ChatSrcType.Player) & _1)
 				{
 					return true;
 				}
 			}
-			else if (m_gamePlayer._0024bsd(_1.m_playerInfo.UserId))
+			else if (m_gamePlayer._0024fWd(_1.m_playerInfo.UserId))
 			{
 				return true;
 			}
@@ -14293,14 +14293,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				break;
 			}
-			if (_1.m_playerInfo.UserId == m_gamePlayer._0024PeD())
+			if (_1.m_playerInfo.UserId == m_gamePlayer._0024ojD())
 			{
 				if (_1)
 				{
 					return true;
 				}
 			}
-			else if (m_gamePlayer._0024bsd(_1.m_playerInfo.UserId))
+			else if (m_gamePlayer._0024fWd(_1.m_playerInfo.UserId))
 			{
 				return true;
 			}
@@ -14311,7 +14311,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private ChatInfo TransferChatInfo(ProChatInfo _1)
 	{
-		ChatInfo chatInfo = PBTransformer._0024Kyb(_1);
+		ChatInfo chatInfo = PBTransformer._0024qyb(_1);
 		if (chatInfo == null)
 		{
 			return null;
@@ -14365,20 +14365,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			switch (configDataCharacterInfo.Rarity)
 			{
 			case Rarity.Rarity_N:
-				item3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_N);
+				item3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_N);
 				break;
 			case Rarity.Rarity_R:
-				item3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_R);
+				item3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_R);
 				break;
 			case Rarity.Rarity_SR:
-				item3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SR);
+				item3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SR);
 				break;
 			case Rarity.Rarity_SSR:
-				item3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SSR);
+				item3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SSR);
 				break;
 			}
 			list.Add(item3);
-			list.Add(ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey));
+			list.Add(ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey));
 			break;
 		}
 		case SystemMessageId.SystemMessageId_ChasmProgress:
@@ -14406,7 +14406,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			}
 			catch (Exception ex)
 			{
-				DebugUtility._0024Pdb("e:{0}", ex);
+				DebugUtility._0024rdb("e:{0}", ex);
 				return false;
 			}
 			break;
@@ -14426,7 +14426,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1 is ChatContentText { m_text: not null } chatContentText)
 		{
-			chatContentText.m_text = Singleton<SensitiveWordManager>.Default._0024kdb(m_gamePlayer._0024jpd(), chatContentText.m_text);
+			chatContentText.m_text = Singleton<SensitiveWordManager>.Default._0024Ldb(m_gamePlayer._0024nTd(), chatContentText.m_text);
 		}
 	}
 
@@ -14436,11 +14436,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			return;
 		}
-		string path = string.Format(LocalConfig.Instance.GetChatHistorySavePathFormat(), m_gamePlayer._0024PeD());
+		string path = string.Format(LocalConfig.Instance.GetChatHistorySavePathFormat(), m_gamePlayer._0024ojD());
 		FileStream fileStream = null;
 		try
 		{
-			LocalChatSaveData localChatSaveData = LocalChatSaveData._0024DGb(m_gamePlayer._0024hqd());
+			LocalChatSaveData localChatSaveData = LocalChatSaveData._0024gGb(m_gamePlayer._0024lUd());
 			if (localChatSaveData != null)
 			{
 				fileStream = File.Create(path);
@@ -14467,7 +14467,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public void LoadChatHistoryData()
 	{
 		FileStream fileStream = null;
-		string text = string.Format(LocalConfig.Instance.GetChatHistorySavePathFormat(), m_gamePlayer._0024PeD());
+		string text = string.Format(LocalConfig.Instance.GetChatHistorySavePathFormat(), m_gamePlayer._0024ojD());
 		if (!File.Exists(text))
 		{
 			return;
@@ -14477,10 +14477,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			fileStream = File.OpenRead(text);
 			if (new BinaryFormatter().Deserialize(fileStream) is LocalChatSaveData localChatSaveData)
 			{
-				ChatSaveData chatSaveData = LocalChatSaveData._0024eGb(localChatSaveData);
+				ChatSaveData chatSaveData = LocalChatSaveData._0024GGb(localChatSaveData);
 				if (chatSaveData != null)
 				{
-					m_gamePlayer._0024Hqd(chatSaveData);
+					m_gamePlayer._0024LUd(chatSaveData);
 					Debug.Log("LoadChatHistoryData Success, file:" + text);
 				}
 			}
@@ -14513,11 +14513,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1 == ChatChannelType.Wisper && !string.IsNullOrEmpty(_1))
 		{
-			m_gamePlayer._0024bqd(_1, _1);
+			m_gamePlayer._0024fUd(_1, _1);
 		}
 		else
 		{
-			m_gamePlayer._0024Aqd(_1, _1);
+			m_gamePlayer._0024EUd(_1, _1);
 		}
 		if (EventOnReceiveChatMsg != null)
 		{
@@ -14542,7 +14542,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			list.Add((ClientFuncEntry)clientFuncEntry);
 		}
-		m_gamePlayer._0024Jqd(list);
+		m_gamePlayer._0024NUd(list);
 	}
 
 	public bool SendClimbTowerStartTowerGameReq(int _1, IEnumerable<int> _1, int _1, IEnumerable<int> _1)
@@ -14653,9 +14653,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage SendClimbTowerCompletedWayPointEventReqOnBattleEvent, towerId={_1} eventId={_1}");
 		ClimbTowerBattleEventParam climbTowerBattleEventParam = new ClimbTowerBattleEventParam();
 		climbTowerBattleEventParam.BattleReport = _1;
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			climbTowerBattleEventParam.StatisticsInfo = m_gamePlayer._0024Kpd()._0024lEb();
+			climbTowerBattleEventParam.StatisticsInfo = m_gamePlayer._0024OTd()._0024MEb();
 		}
 		else
 		{
@@ -14664,7 +14664,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		ClimbTowerCompletedWayPointEventReq climbTowerCompletedWayPointEventReq = new ClimbTowerCompletedWayPointEventReq();
 		climbTowerCompletedWayPointEventReq.TowerId = _1;
 		climbTowerCompletedWayPointEventReq.EventId = _1;
-		climbTowerCompletedWayPointEventReq.BattleEventParam = PBTransformer._0024pyb(climbTowerBattleEventParam);
+		climbTowerCompletedWayPointEventReq.BattleEventParam = PBTransformer._0024Uyb(climbTowerBattleEventParam);
 		if (!m_networkClient.SendMessage(climbTowerCompletedWayPointEventReq))
 		{
 			Debug.LogError("SendMessage send SendClimbTowerCompletedWayPointEventReqOnBattleEvent fail");
@@ -14679,7 +14679,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		ClimbTowerCompletedWayPointEventReq climbTowerCompletedWayPointEventReq = new ClimbTowerCompletedWayPointEventReq();
 		climbTowerCompletedWayPointEventReq.TowerId = _1;
 		climbTowerCompletedWayPointEventReq.EventId = _1;
-		climbTowerCompletedWayPointEventReq.ChooseEventParam = PBTransformer._0024ryb(_1);
+		climbTowerCompletedWayPointEventReq.ChooseEventParam = PBTransformer._0024Wyb(_1);
 		if (!m_networkClient.SendMessage(climbTowerCompletedWayPointEventReq))
 		{
 			Debug.LogError("SendMessage send SendClimbTowerCompletedWayPointEventReqOnChooseEvent fail");
@@ -14694,7 +14694,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		ClimbTowerCompletedWayPointEventReq climbTowerCompletedWayPointEventReq = new ClimbTowerCompletedWayPointEventReq();
 		climbTowerCompletedWayPointEventReq.TowerId = _1;
 		climbTowerCompletedWayPointEventReq.EventId = _1;
-		climbTowerCompletedWayPointEventReq.TreasureCardDropEventParam = PBTransformer._0024qyb(_1);
+		climbTowerCompletedWayPointEventReq.TreasureCardDropEventParam = PBTransformer._0024Vyb(_1);
 		if (!m_networkClient.SendMessage(climbTowerCompletedWayPointEventReq))
 		{
 			Debug.LogError("SendMessage send SendClimbTowerCompletedWayPointEventReqOnTreasureCardDropEvent fail");
@@ -14740,8 +14740,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ClimbTowerStartTowerGameAck Result={_1.Result} ");
 		if (_1.Result == 0)
 		{
-			ClimbTowerSingleGameInfo climbTowerSingleGameInfo = PBTransformer._0024Oyb(_1.GameInfo);
-			m_gamePlayer._0024QID(climbTowerSingleGameInfo);
+			ClimbTowerSingleGameInfo climbTowerSingleGameInfo = PBTransformer._0024uyb(_1.GameInfo);
+			m_gamePlayer._0024GoD(climbTowerSingleGameInfo);
 		}
 		if (EventOnClimbTowerStartTowerGameAck != null)
 		{
@@ -14754,7 +14754,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ClimbTowerQuitTowerGameAck Result={_1.Result} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024RID(_1.TowerId);
+			m_gamePlayer._0024HoD(_1.TowerId);
 		}
 		if (EventOnClimbTowerQuitTowerGameAck != null)
 		{
@@ -14767,8 +14767,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ClimbTowerEnterWayPointAck Result={_1.Result} ");
 		if (_1.Result == 0)
 		{
-			ClimbTowerEventInfo climbTowerEventInfo = PBTransformer._0024Lyb(_1.CurrEventInfo);
-			m_gamePlayer._0024SID(_1.TowerId, _1.MoveWayPointId, climbTowerEventInfo);
+			ClimbTowerEventInfo climbTowerEventInfo = PBTransformer._0024ryb(_1.CurrEventInfo);
+			m_gamePlayer._0024IoD(_1.TowerId, _1.MoveWayPointId, climbTowerEventInfo);
 		}
 		if (EventOnClimbTowerEnterWayPointAck != null)
 		{
@@ -14781,8 +14781,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ClimbTowerBattleStartAck Result={_1.Result} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024TID(_1.TowerId, _1.EventId);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024JoD(_1.TowerId, _1.EventId);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnClimbTowerBattleStartAck != null)
 		{
@@ -14795,7 +14795,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ClimbTowerBuyTreasureCardAck Result={_1.Result} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024UID(_1.TowerId, _1.EventId, _1.StoreItemId);
+			m_gamePlayer._0024KoD(_1.TowerId, _1.EventId, _1.StoreItemId);
 		}
 		if (EventOnClimbTowerBuyTreasureCardAck != null)
 		{
@@ -14809,8 +14809,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		ClimbTowerEventInfo climbTowerEventInfo = null;
 		if (_1.Result == 0)
 		{
-			climbTowerEventInfo = PBTransformer._0024Lyb(_1.NewEventInfo);
-			m_gamePlayer._0024lqd(_1.TowerId, climbTowerEventInfo);
+			climbTowerEventInfo = PBTransformer._0024ryb(_1.NewEventInfo);
+			m_gamePlayer._0024pUd(_1.TowerId, climbTowerEventInfo);
 		}
 		if (EventOnClimbTowerRefreshTreasureCardDropAck != null)
 		{
@@ -14827,35 +14827,35 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			climbTowerCompletedWayPointEventResult = new ClimbTowerCompletedWayPointEventResult();
 			if (_1.BattleEventResult != null)
 			{
-				climbTowerCompletedWayPointEventResult.BattleEventResult = PBTransformer._0024Ryb(_1.BattleEventResult);
-				climbTowerCompletedWayPointEventResult.BattleEventResult.Record = GetCurBattle()._0024mwA();
-				climbTowerCompletedWayPointEventResult.BattleEventResult.StatInfo = GetCurBattle()._0024eyC();
+				climbTowerCompletedWayPointEventResult.BattleEventResult = PBTransformer._0024xyb(_1.BattleEventResult);
+				climbTowerCompletedWayPointEventResult.BattleEventResult.Record = GetCurBattle()._0024NwA();
+				climbTowerCompletedWayPointEventResult.BattleEventResult.StatInfo = GetCurBattle()._0024gCd();
 			}
 			else if (_1.ChooseEventResult != null)
 			{
-				climbTowerCompletedWayPointEventResult.ChooseEventResult = PBTransformer._0024Tyb(_1.ChooseEventResult);
+				climbTowerCompletedWayPointEventResult.ChooseEventResult = PBTransformer._0024zyb(_1.ChooseEventResult);
 			}
 			else if (_1.TreaureBoxEventResult != null)
 			{
-				climbTowerCompletedWayPointEventResult.TreaureBoxEventResult = PBTransformer._0024Uyb(_1.TreaureBoxEventResult);
+				climbTowerCompletedWayPointEventResult.TreaureBoxEventResult = PBTransformer._0024aYb(_1.TreaureBoxEventResult);
 			}
 			else if (_1.TreasureCardDropEventResult != null)
 			{
-				climbTowerCompletedWayPointEventResult.TreasureCardDropEventResult = PBTransformer._0024Vyb(_1.TreasureCardDropEventResult);
+				climbTowerCompletedWayPointEventResult.TreasureCardDropEventResult = PBTransformer._0024bYb(_1.TreasureCardDropEventResult);
 			}
 			if (_1.NewEventInfo != null)
 			{
-				climbTowerCompletedWayPointEventResult.NewEventInfo = PBTransformer._0024Lyb(_1.NewEventInfo);
+				climbTowerCompletedWayPointEventResult.NewEventInfo = PBTransformer._0024ryb(_1.NewEventInfo);
 			}
 			if (_1.NextFloorWayPointInitInfos.Count > 0)
 			{
 				climbTowerCompletedWayPointEventResult.NextFloorWayPointInitInfos = new List<ClimbTowerWayPointInitInfo>();
 				foreach (ProClimbTowerWayPointInitInfo nextFloorWayPointInitInfo in _1.NextFloorWayPointInitInfos)
 				{
-					climbTowerCompletedWayPointEventResult.NextFloorWayPointInitInfos.Add(PBTransformer._0024Myb(nextFloorWayPointInitInfo));
+					climbTowerCompletedWayPointEventResult.NextFloorWayPointInitInfos.Add(PBTransformer._0024syb(nextFloorWayPointInitInfo));
 				}
 			}
-			m_gamePlayer._0024Kqd(_1.TowerId, _1.EventId, climbTowerCompletedWayPointEventResult);
+			m_gamePlayer._0024OUd(_1.TowerId, _1.EventId, climbTowerCompletedWayPointEventResult);
 		}
 		if (EventOnClimbTowerCompletedWayPointEventAck != null)
 		{
@@ -14869,7 +14869,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int reviveCharId = _1.ReviveCharId;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024xID(_1.TowerId, _1.ReviveCharId);
+			m_gamePlayer._0024noD(_1.TowerId, _1.ReviveCharId);
 		}
 		if (EventOnClimbTowerReviveCharacterAck != null)
 		{
@@ -14882,7 +14882,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ClimbTowerUnlockTalentAck Result={_1.Result} TalentId={_1.TalentId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024zID(_1.TalentId);
+			m_gamePlayer._0024poD(_1.TalentId);
 		}
 		if (EventOnClimbTowerUnlockTalentAck != null)
 		{
@@ -14908,10 +14908,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage CliqueChallengeBattleFinishReq LevelId={_1}");
 		CliqueChallengeBattleFinishReq cliqueChallengeBattleFinishReq = new CliqueChallengeBattleFinishReq();
 		cliqueChallengeBattleFinishReq.LevelId = _1;
-		cliqueChallengeBattleFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		cliqueChallengeBattleFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			cliqueChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			cliqueChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -14929,7 +14929,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"SendMessage CliqueChallengeCompleteEventReq CliqueType={_1.CliqueType} LevelId={_1.LevelId} CharIds={_1.CharIds.ToString(',')} IsComplete={_1.IsComplete}");
 		CliqueChallengeCompleteEventReq cliqueChallengeCompleteEventReq = new CliqueChallengeCompleteEventReq();
-		cliqueChallengeCompleteEventReq.EventInfo = PBTransformer._0024Yyb(_1);
+		cliqueChallengeCompleteEventReq.EventInfo = PBTransformer._0024eYb(_1);
 		if (!m_networkClient.SendMessage(cliqueChallengeCompleteEventReq))
 		{
 			Debug.LogError("SendMessage send CliqueChallengeCompleteEventReq fail");
@@ -14946,7 +14946,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (item != null)
 			{
-				cliqueChallengeUpdateEventsReq.EventInfoList.Add(PBTransformer._0024Yyb(item));
+				cliqueChallengeUpdateEventsReq.EventInfoList.Add(PBTransformer._0024eYb(item));
 			}
 		}
 		if (!m_networkClient.SendMessage(cliqueChallengeUpdateEventsReq))
@@ -15059,8 +15059,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive CliqueChallengeBattleStartAck, Result={_1.Result} LevelId={_1.LevelId} FirstPass={_1.FirstPass} RandomSeed={num}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Oqd(_1.LevelId, _1.FirstPass);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024SUd(_1.LevelId, _1.FirstPass);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnCliqueChallengeBattleStartAck != null)
 		{
@@ -15077,10 +15077,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<BagItem> list = new List<BagItem>();
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024pqd(_1.LevelId, _1.FirstPass, battleRecord, _1.IsWin, _1.AchievementIds, list, out _2);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024tUd(_1.LevelId, _1.FirstPass, battleRecord, _1.IsWin, _1.AchievementIds, list, out _2);
 		}
 		if (EventOnCliqueChallengeBattleFinishAck != null)
 		{
@@ -15094,11 +15094,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		CliqueChallengeEventInfo cliqueChallengeEventInfo = null;
 		if (_1.EventInfo != null)
 		{
-			cliqueChallengeEventInfo = PBTransformer._0024yyb(_1.EventInfo);
+			cliqueChallengeEventInfo = PBTransformer._0024DYb(_1.EventInfo);
 		}
 		if (_1.Result == 0 && cliqueChallengeEventInfo != null)
 		{
-			m_gamePlayer._0024Pqd(cliqueChallengeEventInfo);
+			m_gamePlayer._0024TUd(cliqueChallengeEventInfo);
 		}
 		if (EventOnCliqueChallengeCompleteEventAck != null)
 		{
@@ -15116,13 +15116,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				if (eventInfo != null)
 				{
-					list.Add(PBTransformer._0024yyb(eventInfo));
+					list.Add(PBTransformer._0024DYb(eventInfo));
 				}
 			}
 		}
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qqd(list);
+			m_gamePlayer._0024uUd(list);
 		}
 		if (EventOnCliqueChallengeUpdateEventsAck != null)
 		{
@@ -15140,12 +15140,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		if (_1.CompletedRewards != null)
 		{
-			list = PBTransformer._0024NVb(_1.CompletedRewards);
+			list = PBTransformer._0024sVb(_1.CompletedRewards);
 		}
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_CliqueChallenge);
-			m_gamePlayer._0024oqd(_1.CliqueType, _1.MaterialContainerIdx, out var _, out var _);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_CliqueChallenge);
+			m_gamePlayer._0024sUd(_1.CliqueType, _1.MaterialContainerIdx, out var _, out var _);
 		}
 		if (EventOnSweepCliqueChallengeLevelAck != null)
 		{
@@ -15166,9 +15166,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.CompletedRewards != null)
 			{
-				list2.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list2.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
-			m_gamePlayer._0024Qqd(list, _1.MaterialContainerIdx, list2);
+			m_gamePlayer._0024UUd(list, _1.MaterialContainerIdx, list2);
 		}
 		if (EventOnCliqueChallengeCollectAck != null)
 		{
@@ -15184,9 +15184,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.MatItems != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.MatItems));
+				list.AddRange(PBTransformer._0024sVb(_1.MatItems));
 			}
-			m_gamePlayer._0024rqd(list);
+			m_gamePlayer._0024vUd(list);
 		}
 		if (EventOnCliqueChallengeLinBaoMatCollectAck != null)
 		{
@@ -15202,15 +15202,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.RewardItems != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.RewardItems));
+				list.AddRange(PBTransformer._0024sVb(_1.RewardItems));
 			}
 			if (_1.Racing == 1)
 			{
-				m_gamePlayer._0024uqd(_1.RewardIndex, list);
+				m_gamePlayer._0024yUd(_1.RewardIndex, list);
 			}
 			else if (_1.Racing == 2)
 			{
-				m_gamePlayer._0024Uqd(_1.ChallengeId, _1.RewardIndex, list);
+				m_gamePlayer._0024YUd(_1.ChallengeId, _1.RewardIndex, list);
 			}
 		}
 		if (EventOnCliqueChallengeSparringMatchGetRewardAck != null)
@@ -15227,7 +15227,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		CliqueChallengeScoreInfoFacade arg = null;
 		if (result == 0)
 		{
-			arg = PBTransformer._0024aYb(_1.ResultInfo);
+			arg = PBTransformer._0024FYb(_1.ResultInfo);
 		}
 		if (EventOnCliqueChallengeRankResultInfoAck != null)
 		{
@@ -15247,9 +15247,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024vqd(_1.id);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024zUd(_1.id);
 		}
 		if (EventOnCliqueMissionGainReward != null)
 		{
@@ -15322,10 +15322,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("SendCloudGalleryBattleFinishReq, LevelId = {0}", _1);
 		CloudGalleryBattleFinishReq cloudGalleryBattleFinishReq = new CloudGalleryBattleFinishReq();
 		cloudGalleryBattleFinishReq.LevelId = _1;
-		cloudGalleryBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		cloudGalleryBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			cloudGalleryBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			cloudGalleryBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -15365,7 +15365,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CloudGalleryBattleResetAck, Result = {0}, EntryId = {1}", _1.Result, _1.EntryId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Xqd(_1.EntryId);
+			m_gamePlayer._0024Bvd(_1.EntryId);
 		}
 		if (EventOnCloudGalleryBattleResetAck != null)
 		{
@@ -15378,7 +15378,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CloudGalleryBattleInitAck, Result = {0}, DifficultyId = {1}", _1.Result, _1.DifficultyId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024yqd(_1.DifficultyId, _1.LevelIdList);
+			m_gamePlayer._0024cvd(_1.DifficultyId, _1.LevelIdList);
 		}
 		if (EventOnCloudGalleryBattleInitAck != null)
 		{
@@ -15391,8 +15391,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CloudGalleryBattleStartAck, Result = {0}, LevelId = {1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Yqd(_1.LevelId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024Cvd(_1.LevelId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnCloudGalleryBattleStartAck != null)
 		{
@@ -15405,9 +15405,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CloudGalleryBattleFinishAck, Result = {0}, LevelId = {1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024zqd(_1.LevelId, battleRecord, battleResultStatInfo._0024lEb(), _1.CompleteCharIdList);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024dvd(_1.LevelId, battleRecord, battleResultStatInfo._0024MEb(), _1.CompleteCharIdList);
 		}
 		if (EventOnCloudGalleryBattleFinishAck != null)
 		{
@@ -15421,8 +15421,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024Zqd(_1.TargetScoreRewardId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Dvd(_1.TargetScoreRewardId, list);
 		}
 		if (EventOnCloudGalleryReceiveScoreRewardAck != null)
 		{
@@ -15485,10 +15485,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<CharCommentEntry> list = new List<CharCommentEntry>();
 			foreach (ProCharCommentEntry commentEntry in _1.CharComment.CommentEntries)
 			{
-				CharCommentEntry item = PBTransformer._0024jYb(commentEntry);
+				CharCommentEntry item = PBTransformer._0024OYb(commentEntry);
 				list.Add(item);
 			}
-			m_gamePlayer._0024eQd(charId, commentType, list);
+			m_gamePlayer._0024ivd(charId, commentType, list);
 		}
 		if (EventOnCharCommentGetAck != null)
 		{
@@ -15523,9 +15523,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(DecomposeAck _1)
 	{
 		Debug.Log($"Receive DecomposeAck result:{_1.Result} ");
-		List<BagItem> list = PBTransformer._0024NVb(_1.OutputItems);
+		List<BagItem> list = PBTransformer._0024sVb(_1.OutputItems);
 		int arg = 0;
-		if (_1.Result == 0 && !m_gamePlayer._0024EQd(PBTransformer._0024NVb(_1.Items), list, out var _2))
+		if (_1.Result == 0 && !m_gamePlayer._0024Ivd(PBTransformer._0024sVb(_1.Items), list, out var _2))
 		{
 			Debug.LogError($"DecomposeItems Failed, errCode={_2}");
 		}
@@ -15541,7 +15541,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.OutputItems);
+			list = PBTransformer._0024sVb(_1.OutputItems);
 			m_gamePlayer.ComposeItem(_1.RecipeId, _1.Count, list, out var _);
 		}
 		if (EventOnComposeItemAck != null)
@@ -15558,23 +15558,23 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.NormalItems.Count > 0)
 			{
-				List<BagItem> list = PBTransformer._0024NVb(_1.NormalItems);
+				List<BagItem> list = PBTransformer._0024sVb(_1.NormalItems);
 				dictionary.set_Item(TripodDropType.TripodDropType_Normal, list);
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024Ptd(list);
 			}
 			if (_1.BetterItems.Count > 0)
 			{
-				List<BagItem> list2 = PBTransformer._0024NVb(_1.BetterItems);
+				List<BagItem> list2 = PBTransformer._0024sVb(_1.BetterItems);
 				dictionary.set_Item(TripodDropType.TripodDropType_Better, list2);
-				m_gamePlayer._0024LOd(list2);
+				m_gamePlayer._0024Ptd(list2);
 			}
 			if (_1.BestItems.Count > 0)
 			{
-				List<BagItem> list3 = PBTransformer._0024NVb(_1.BestItems);
+				List<BagItem> list3 = PBTransformer._0024sVb(_1.BestItems);
 				dictionary.set_Item(TripodDropType.TripodDropType_Best, list3);
-				m_gamePlayer._0024LOd(list3);
+				m_gamePlayer._0024Ptd(list3);
 			}
-			m_gamePlayer._0024fQd(_1.PoolId, _1.Single);
+			m_gamePlayer._0024jvd(_1.PoolId, _1.Single);
 		}
 		if (EventOnTripodSelectAck != null)
 		{
@@ -15585,7 +15585,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public bool SendDecomposeReq(List<BagItem> _1)
 	{
 		DecomposeReq decomposeReq = new DecomposeReq();
-		decomposeReq.Items.AddRange(PBTransformer._0024oVb(_1));
+		decomposeReq.Items.AddRange(PBTransformer._0024SVb(_1));
 		if (!SendMessage(decomposeReq))
 		{
 			Debug.LogError("SendDecompose failed!");
@@ -15609,7 +15609,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendTripodSelectReq(int _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendTripodSelectReq poolId:{0} single:{1}", _1, _1);
+		DebugUtility._0024qdb("SendTripodSelectReq poolId:{0} single:{1}", _1, _1);
 		TripodSelectReq tripodSelectReq = new TripodSelectReq();
 		tripodSelectReq.PoolId = _1;
 		tripodSelectReq.Single = _1;
@@ -15623,7 +15623,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSoulDecomposeReq(List<Rarity> _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendSoulDecomposeReq Rarities:{0} ContainDiscard:{1}", _1.ToString('|'), _1);
+		DebugUtility._0024qdb("SendSoulDecomposeReq Rarities:{0} ContainDiscard:{1}", _1.ToString('|'), _1);
 		SoulDecomposeReq soulDecomposeReq = new SoulDecomposeReq();
 		soulDecomposeReq.IsContainDiscard = _1;
 		foreach (Rarity item in _1)
@@ -15650,7 +15650,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				rarities.Add((Rarity)item);
 			});
 			arg = m_gamePlayer.OnSoulDecompose(rarities, _1.IsContainDiscard);
-			arg = BagItemHelper._0024NKB(arg);
+			arg = BagItemHelper._0024MLB(arg);
 		}
 		if (EventOnSoulDecompose != null)
 		{
@@ -15660,7 +15660,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendClearWeaponRecipeReq()
 	{
-		DebugUtility._0024Odb("Send ClearWeaponRecipeReq");
+		DebugUtility._0024qdb("Send ClearWeaponRecipeReq");
 		ClearWeaponRecipeReq clearWeaponRecipeReq = new ClearWeaponRecipeReq();
 		if (!SendMessage(clearWeaponRecipeReq))
 		{
@@ -15675,9 +15675,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ClearWeaponRecipeAck Result:{_1.Result}");
 		if (_1.Result == 0)
 		{
-			foreach (BagItem item in PBTransformer._0024NVb(_1.Items))
+			foreach (BagItem item in PBTransformer._0024sVb(_1.Items))
 			{
-				m_gamePlayer._0024OcD(item.InstanceId, GameFunctionType.GameFunctionType_ItemCompose);
+				m_gamePlayer._0024nhD(item.InstanceId, GameFunctionType.GameFunctionType_ItemCompose);
 			}
 		}
 		if (EventOnClearWeaponRecipeAck != null)
@@ -15697,7 +15697,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive CrosswordSentenceGameFinishAck Result:{0} ids:{1}", _1.Result, JsonConvert.SerializeObject(_1.CrosswordAnswerIds));
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024lkD(_1.CrosswordAnswerIds);
+			m_gamePlayer._0024bPD(_1.CrosswordAnswerIds);
 		}
 		if (EventOnCrosswordSentenceGameFinishAck != null)
 		{
@@ -15710,8 +15710,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive CrosswordBattleStartAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
-			m_gamePlayer._0024mkD(_1.LevelId);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024cPD(_1.LevelId);
 		}
 		if (EventOnCrosswordBattleStartAck != null)
 		{
@@ -15724,10 +15724,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive CrosswordBattleFinishAck Result:{0}", _1.Result);
 		if (_1.Result == 0 && _1.IsWin)
 		{
-			List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_Crossword);
-			m_gamePlayer._0024Kpd().m_userId2FormationCharIds.get_Item(m_gamePlayer._0024PeD());
-			m_gamePlayer._0024MkD(_1.LevelId, _1.IsWin, _1.AchievementIds);
+			List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_Crossword);
+			m_gamePlayer._0024OTd().m_userId2FormationCharIds.get_Item(m_gamePlayer._0024ojD());
+			m_gamePlayer._0024CPD(_1.LevelId, _1.IsWin, _1.AchievementIds);
 		}
 		if (EventOnCrosswordBattleFinishAck != null)
 		{
@@ -15766,10 +15766,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Send CrosswordBattleFinishReq id:{0}", _1);
 		CrosswordBattleFinishReq crosswordBattleFinishReq = new CrosswordBattleFinishReq();
 		crosswordBattleFinishReq.LevelId = _1;
-		crosswordBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		crosswordBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			crosswordBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			crosswordBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -15806,11 +15806,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProCustomizedCharacterInfo pVPCharList in _1.PVPCharLists)
 				{
-					CustomizedCharacterInfo item = PBTransformer._0024qYb(pVPCharList);
+					CustomizedCharacterInfo item = PBTransformer._0024VYb(pVPCharList);
 					list.Add(item);
 				}
 			}
-			m_gamePlayer._0024IQd(_1.FirstEnter, list);
+			m_gamePlayer._0024Mvd(_1.FirstEnter, list);
 		}
 		if (EventOnCustomizedCharacterEnterAck != null)
 		{
@@ -15830,7 +15830,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CustomizedCharacterLeaveAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024JQd();
+			m_gamePlayer._0024Nvd();
 		}
 		if (EventOnCustomizedCharacterLeaveAck != null)
 		{
@@ -15855,11 +15855,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProCustomizedCharacterInfo pVPCharList in _1.PVPCharLists)
 				{
-					CustomizedCharacterInfo item = PBTransformer._0024qYb(pVPCharList);
+					CustomizedCharacterInfo item = PBTransformer._0024VYb(pVPCharList);
 					list.Add(item);
 				}
 			}
-			m_gamePlayer._0024jQd(list);
+			m_gamePlayer._0024nvd(list);
 		}
 		if (EventOnCustomizedCharacterPlanCopyAck != null)
 		{
@@ -15883,7 +15883,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CustomizedCharEquipSkillAck charId:{0} skillId:{1} result:{2} ", _1.CharId, _1.SkillId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024KQd(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
+			m_gamePlayer._0024Ovd(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
 		}
 		if (EventOnCustomizedCharEquipSkillAck != null)
 		{
@@ -15907,7 +15907,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CustomizedCharUnEquipSkillAck charId:{0} skillId:{1} result:{2} ", _1.CharId, _1.SkillId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024lQd(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
+			m_gamePlayer._0024pvd(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
 		}
 		if (EventOnCustomizedCharUnEquipSkillAck != null)
 		{
@@ -15929,7 +15929,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CustomizedCharEquipScrollAck charId:{0} ScrollInstanceId:{1} result:{2} ", _1.CharId, _1.ScrollInstanceId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LQd(_1.CharId, _1.ScrollInstanceId);
+			m_gamePlayer._0024Pvd(_1.CharId, _1.ScrollInstanceId);
 		}
 		if (EventOnCustomizedCharEquipScrollAck != null)
 		{
@@ -15951,7 +15951,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CustomizedCharUnEquipScrollAck charId:{0} EquipType:{1} result:{2} ", _1.CharId, _1.EquipType, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024mQd(_1.CharId, (CharacterEquipType)_1.EquipType);
+			m_gamePlayer._0024qvd(_1.CharId, (CharacterEquipType)_1.EquipType);
 		}
 		if (EventOnCustomizedCharUnEquipScrollAck != null)
 		{
@@ -15974,7 +15974,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CustomizedCharEquipSoulAck charId:{0} SoulInstanceId:{1} SlotIndex:{2} result:{3} ", _1.CharId, _1.SoulInstanceId, _1.SlotIndex, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024MQd(_1.CharId, _1.SoulInstanceId, _1.SlotIndex);
+			m_gamePlayer._0024Qvd(_1.CharId, _1.SoulInstanceId, _1.SlotIndex);
 		}
 		if (EventOnCustomizedCharEquipSoulAck != null)
 		{
@@ -15996,7 +15996,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CustomizedCharUnEquipSoulAck charId:{0} SoulInstanceId:{1} result:{2} ", _1.CharId, _1.SoulInstanceId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nQd(_1.CharId, _1.SoulInstanceId);
+			m_gamePlayer._0024rvd(_1.CharId, _1.SoulInstanceId);
 		}
 		if (EventOnCustomizedCharUnEquipSoulAck != null)
 		{
@@ -16025,7 +16025,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			BattleType = _1,
 			BattleSceneId = _1,
-			Entry = PBTransformer._0024UYb(_1)
+			Entry = PBTransformer._0024azb(_1)
 		};
 		if (!m_networkClient.SendMessage(levelDanmakuPostReq))
 		{
@@ -16037,11 +16037,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(LevelDanmakuGetAck _1)
 	{
-		DebugUtility._0024Odb("Receive LevelDanmakuGetAck Result={0}", _1.Result);
+		DebugUtility._0024qdb("Receive LevelDanmakuGetAck Result={0}", _1.Result);
 		if (_1.Result == 0 && _1.LevelDanmaku != null)
 		{
-			LevelDanmaku levelDanmaku = PBTransformer._0024tYb(_1.LevelDanmaku);
-			m_gamePlayer._0024oQd(levelDanmaku);
+			LevelDanmaku levelDanmaku = PBTransformer._0024YYb(_1.LevelDanmaku);
+			m_gamePlayer._0024svd(levelDanmaku);
 		}
 		if (EventOnGetLevelDanmakuAck != null)
 		{
@@ -16054,8 +16054,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive LevelDanmakuPostAck Result={0}", _1.Result);
 		if (_1.Result == 0 && _1.Entry != null)
 		{
-			PostDanmakuEntry postDanmakuEntry = PBTransformer._0024uYb(_1.Entry);
-			m_gamePlayer._0024OQd(postDanmakuEntry);
+			PostDanmakuEntry postDanmakuEntry = PBTransformer._0024ZYb(_1.Entry);
+			m_gamePlayer._0024Svd(postDanmakuEntry);
 		}
 		string arg = "";
 		if (_1.Entry != null)
@@ -16176,7 +16176,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnProcessingDelegateMissionCompletedNtf(ProcessingDelegateMissionCompletedNtf _1)
 	{
 		Debug.Log($"Receive ProcessingDelegateMissionCompletedNtf, ConfigId={_1.ConfigId}");
-		m_gamePlayer._0024tQd(_1.ConfigId);
+		m_gamePlayer._0024xvd(_1.ConfigId);
 		if (EventOnProcessingDelegateMissionCompleted != null)
 		{
 			EventOnProcessingDelegateMissionCompleted(_1.ConfigId);
@@ -16190,18 +16190,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Info != null)
 			{
-				ProcessingDelegateMissionInfo processingDelegateMissionInfo = PBTransformer._0024yYb(_1.Info);
-				m_gamePlayer._0024sQd(processingDelegateMissionInfo);
+				ProcessingDelegateMissionInfo processingDelegateMissionInfo = PBTransformer._0024Dzb(_1.Info);
+				m_gamePlayer._0024wvd(processingDelegateMissionInfo);
 			}
 			else if (_1.AssistInfo != null)
 			{
-				WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo = PBTransformer._0024zYb(_1.AssistInfo);
-				m_gamePlayer._0024SQd(waitCooperateDelegateMissionInfo);
+				WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo = PBTransformer._0024Ezb(_1.AssistInfo);
+				m_gamePlayer._0024Wvd(waitCooperateDelegateMissionInfo);
 			}
 			else if (_1.PendingInfo != null)
 			{
-				PendingDelegateMissionInfo pendingDelegateMissionInfo = PBTransformer._0024xYb(_1.PendingInfo);
-				m_gamePlayer._0024RQd(pendingDelegateMissionInfo);
+				PendingDelegateMissionInfo pendingDelegateMissionInfo = PBTransformer._0024Czb(_1.PendingInfo);
+				m_gamePlayer._0024Vvd(pendingDelegateMissionInfo);
 			}
 		}
 		if (EventOnAcceptDelegateMissionAck != null)
@@ -16214,7 +16214,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"Receive ProcessingDelegateMissionEndTimeUpdateNtf, ConfigID={_1.ConfigId}");
 		DateTime dateTime = new DateTime(_1.EndTime);
-		m_gamePlayer._0024PQd(_1.ConfigId, dateTime);
+		m_gamePlayer._0024Tvd(_1.ConfigId, dateTime);
 		if (EventOnProcessingDelegateMissionEndTimeUpdate != null)
 		{
 			EventOnProcessingDelegateMissionEndTimeUpdate(_1.ConfigId);
@@ -16226,7 +16226,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive CancelDelegateMissionAck, Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024TQd(_1.ConfigId);
+			m_gamePlayer._0024Xvd(_1.ConfigId);
 		}
 		if (EventOnCancelDelegateMissionAck != null)
 		{
@@ -16241,13 +16241,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024lKD(_1.ConfigId);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.BonusRewards);
+			m_gamePlayer._0024bqD(_1.ConfigId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.BonusRewards);
 			if (list2.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list2);
+				m_gamePlayer._0024Ptd(list2);
 			}
 		}
 		if (EventOnGetCompletedDelegateMissionRewardAck != null)
@@ -16259,7 +16259,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(CooperateDelegateMissionAssistedNtf _1)
 	{
 		Debug.Log($"Receive CooperateDelegateMissionAssistedNtf, DelegateMissionId={_1.Info.Id} AssistUser={_1.AssistUser}");
-		m_gamePlayer._0024qQd(PBTransformer._0024yYb(_1.Info));
+		m_gamePlayer._0024uvd(PBTransformer._0024Dzb(_1.Info));
 		if (EventOnCooperateDelegateMissionAssistedNtf != null)
 		{
 			EventOnCooperateDelegateMissionAssistedNtf(_1.Info.Id);
@@ -16269,7 +16269,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SharedDelegateMissionAssistedNtf _1)
 	{
 		Debug.Log($"Receive SharedDelegateMissionAssistedNtf, DelegateMissionId={_1.DelegateMissionId} AssistUser={_1.AssistUser}");
-		if (m_gamePlayer._0024sKD(_1.AssistUser, _1.DelegateMissionId, out var _) && EventOnSharedDelegateMissionAssistedNtf != null)
+		if (m_gamePlayer._0024iqD(_1.AssistUser, _1.DelegateMissionId, out var _) && EventOnSharedDelegateMissionAssistedNtf != null)
 		{
 			EventOnSharedDelegateMissionAssistedNtf(_1.DelegateMissionId);
 		}
@@ -16280,7 +16280,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive DelegateMissionBuyDecreaseTimeAck, Result={_1.Result} DelegateMissionId={_1.DelegateMissionId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024vKD(_1.DelegateMissionId);
+			m_gamePlayer._0024lqD(_1.DelegateMissionId);
 		}
 		if (EventOnDelegateMissionBuyDecreaseTimeAck != null)
 		{
@@ -16293,7 +16293,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive RefreshSharedDelegateMissionAck, Result={_1.Result} DelegateMissionId={_1.DelegateMissionId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024tKD(_1.DelegateMissionId, _1.GuildSeq);
+			m_gamePlayer._0024jqD(_1.DelegateMissionId, _1.GuildSeq);
 		}
 		if (EventOnRefreshSharedDelegateMissionAck != null)
 		{
@@ -16306,7 +16306,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive RefreshCooperateDelegateMissionAck, Result={_1.Result} DelegateMissionId={_1.DelegateMissionId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024uKD(_1.DelegateMissionId, _1.GuildSeq);
+			m_gamePlayer._0024kqD(_1.DelegateMissionId, _1.GuildSeq);
 		}
 		if (EventOnRefreshCooperateDelegateMissionAck != null)
 		{
@@ -16319,7 +16319,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive UpPendingDelegateMissionIndexAck, Result={_1.Result} Index={_1.Index}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024RKD(_1.Index);
+			m_gamePlayer._0024HqD(_1.Index);
 		}
 		if (EventOnUpPendingDelegateMissionIndexAck != null)
 		{
@@ -16330,7 +16330,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(UnlockRandomDelegateMissionNtf _1)
 	{
 		Debug.Log($"Receive UnlockRandomDelegateMissionNtf, MissionId={_1.DelegateMissionId} AddOrRemove:{_1.AddOrRemove}");
-		m_gamePlayer._0024QQd(_1.DelegateMissionId, _1.AddOrRemove);
+		m_gamePlayer._0024Uvd(_1.DelegateMissionId, _1.AddOrRemove);
 	}
 
 	public bool SendDiceInfoReq(int _1)
@@ -16339,7 +16339,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		diceInfoReq.ActivityId = _1;
 		if (!SendMessage(diceInfoReq))
 		{
-			DebugUtility._0024Pdb("SendDiceInfoReq failed!");
+			DebugUtility._0024rdb("SendDiceInfoReq failed!");
 			return false;
 		}
 		return true;
@@ -16347,7 +16347,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DiceDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive DiceDataSectionNtf");
+		DebugUtility._0024qdb("Receive DiceDataSectionNtf");
 		m_diceDS.InitFromPB(_1);
 		if (EventOnReceiveDiceInfoNtf != null)
 		{
@@ -16357,13 +16357,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDiceRollReq(int _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendDiceRollReq activityId:{0}, isTen:{1}", _1, _1);
+		DebugUtility._0024qdb("SendDiceRollReq activityId:{0}, isTen:{1}", _1, _1);
 		DiceRollReq diceRollReq = new DiceRollReq();
 		diceRollReq.ActivityId = _1;
 		diceRollReq.IsTen = _1;
 		if (!SendMessage(diceRollReq))
 		{
-			DebugUtility._0024Pdb("SendDiceRollReq failed!");
+			DebugUtility._0024rdb("SendDiceRollReq failed!");
 			return false;
 		}
 		return true;
@@ -16371,18 +16371,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DiceRollAck _1)
 	{
-		DebugUtility._0024Odb("Receive DiceRollAck ActivityId:{0} IsTen:{1} Result:{2} StopSlot:{3} DiceRound:{4} LuckyValue:{5} RollNum:{6}", _1.ActivityId, _1.IsTen, _1.Result, _1.StopSlot, _1.DiceRound, _1.LuckyValue, _1.RollNum);
+		DebugUtility._0024qdb("Receive DiceRollAck ActivityId:{0} IsTen:{1} Result:{2} StopSlot:{3} DiceRound:{4} LuckyValue:{5} RollNum:{6}", _1.ActivityId, _1.IsTen, _1.Result, _1.StopSlot, _1.DiceRound, _1.LuckyValue, _1.RollNum);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nlD(_1.StopSlot);
-			m_gamePlayer._0024mlD(_1.LuckyValue);
-			int num = m_gamePlayer._0024NlD();
-			m_gamePlayer._0024olD(_1.DiceRound - num);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024rlD(list, _1.RewardTicks);
-			m_gamePlayer._0024qlD(_1.ActivityId, _1.IsTen);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024dQD(_1.StopSlot);
+			m_gamePlayer._0024cQD(_1.LuckyValue);
+			int num = m_gamePlayer._0024DQD();
+			m_gamePlayer._0024eQD(_1.DiceRound - num);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024hQD(list, _1.RewardTicks);
+			m_gamePlayer._0024gQD(_1.ActivityId, _1.IsTen);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnReceiveDiceRollAck != null)
 		{
@@ -16392,13 +16392,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDiceRoundRewardClaimReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendDiceRoundRewardClaimReq activityId:{0}, round:{1}", _1, _1);
+		DebugUtility._0024qdb("SendDiceRoundRewardClaimReq activityId:{0}, round:{1}", _1, _1);
 		DiceRoundRewardClaimReq diceRoundRewardClaimReq = new DiceRoundRewardClaimReq();
 		diceRoundRewardClaimReq.ActivityId = _1;
 		diceRoundRewardClaimReq.ClaimRound = _1;
 		if (!SendMessage(diceRoundRewardClaimReq))
 		{
-			DebugUtility._0024Pdb("SendDiceRoundRewardClaimReq failed!");
+			DebugUtility._0024rdb("SendDiceRoundRewardClaimReq failed!");
 			return false;
 		}
 		return true;
@@ -16406,13 +16406,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DiceRoundRewardClaimAck _1)
 	{
-		DebugUtility._0024Odb("Receive DiceRoundRewardClaimAck activityId:{0} round:{1} result:{2}", _1.ActivityId, _1.ClaimRound, _1.Result);
+		DebugUtility._0024qdb("Receive DiceRoundRewardClaimAck activityId:{0} round:{1} result:{2}", _1.ActivityId, _1.ClaimRound, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024plD(_1.ClaimRound);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024fQD(_1.ClaimRound);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnReceiveDiceRoundRewardAck != null)
 		{
@@ -16422,17 +16422,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DunHuangMuralDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive DunHuangMuralDataSectionNtf version:" + _1.Version);
+		DebugUtility._0024qdb("Receive DunHuangMuralDataSectionNtf version:" + _1.Version);
 		m_dunHuangMuralDS.InitFromPB(_1);
 	}
 
 	private void OnMessage(DunHuangMuralRepairPaintInfoAck _1)
 	{
-		DebugUtility._0024Odb("Receive DunHuangMuralRepairPaintInfoAck, result:{0}, paintId:{1}", _1.Result, _1.PaintId);
+		DebugUtility._0024qdb("Receive DunHuangMuralRepairPaintInfoAck, result:{0}, paintId:{1}", _1.Result, _1.PaintId);
 		if (_1.Result == 0)
 		{
-			List<DunHuangMuralRegionInfo> list = PBTransformer._0024Czb(_1.PaintRegionInfos);
-			m_gamePlayer._0024uQd(_1.PaintId, list);
+			List<DunHuangMuralRegionInfo> list = PBTransformer._0024izb(_1.PaintRegionInfos);
+			m_gamePlayer._0024yvd(_1.PaintId, list);
 		}
 		if (EventOnDunHuangMuralRepairPaintInfoAck != null)
 		{
@@ -16442,10 +16442,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(DunHuangMuralShareAck _1)
 	{
-		DebugUtility._0024Odb("Receive DunHuangMuralShareAck, result:{0}, MuralId:{1}", _1.Result, _1.MuralId);
+		DebugUtility._0024qdb("Receive DunHuangMuralShareAck, result:{0}, MuralId:{1}", _1.Result, _1.MuralId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024UQd(_1.MuralId);
+			m_gamePlayer._0024Yvd(_1.MuralId);
 		}
 		if (EventOnDunHuangMuralShareAck != null)
 		{
@@ -16455,15 +16455,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDunHuangMuralRepairPaintInfoReq(int _1, List<DunHuangMuralRegionInfo> _1)
 	{
-		DebugUtility._0024Odb("Send DunHuangMuralRepairPaintInfoReq, paintId:{0}, info:{1}", _1, _1.ToString(','));
+		DebugUtility._0024qdb("Send DunHuangMuralRepairPaintInfoReq, paintId:{0}, info:{1}", _1, _1.ToString(','));
 		DunHuangMuralRepairPaintInfoReq dunHuangMuralRepairPaintInfoReq = new DunHuangMuralRepairPaintInfoReq
 		{
 			PaintId = _1
 		};
-		dunHuangMuralRepairPaintInfoReq.PaintRegionInfos.AddRange(PBTransformer._0024czb(_1));
+		dunHuangMuralRepairPaintInfoReq.PaintRegionInfos.AddRange(PBTransformer._0024Hzb(_1));
 		if (!SendMessage(dunHuangMuralRepairPaintInfoReq))
 		{
-			DebugUtility._0024Pdb("SendDunHuangMuralRepairPaintInfoReq failed!");
+			DebugUtility._0024rdb("SendDunHuangMuralRepairPaintInfoReq failed!");
 			return false;
 		}
 		return true;
@@ -16471,14 +16471,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendDunHuangMuralShareReq(int _1)
 	{
-		DebugUtility._0024Odb("SendDunHuangMuralShareReq, muralId:{0}", _1);
+		DebugUtility._0024qdb("SendDunHuangMuralShareReq, muralId:{0}", _1);
 		DunHuangMuralShareReq dunHuangMuralShareReq = new DunHuangMuralShareReq
 		{
 			MuralId = _1
 		};
 		if (!SendMessage(dunHuangMuralShareReq))
 		{
-			DebugUtility._0024Pdb("SendDunHuangMuralShareReq failed!");
+			DebugUtility._0024rdb("SendDunHuangMuralShareReq failed!");
 			return false;
 		}
 		return true;
@@ -16509,8 +16509,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive EightDiagramBattleStartAck Result:{0} LevelId:{1} IsHard:{2}", _1.Result, _1.LevelId, _1.IsHard);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024vQd(_1.LevelId, _1.IsHard, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024zvd(_1.LevelId, _1.IsHard, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnEightDiagramBattleStartAck != null)
 		{
@@ -16524,10 +16524,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		EightDiagramBattleFinishReq eightDiagramBattleFinishReq = new EightDiagramBattleFinishReq();
 		eightDiagramBattleFinishReq.LevelId = _1;
 		eightDiagramBattleFinishReq.IsHard = _1;
-		eightDiagramBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		eightDiagramBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			eightDiagramBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			eightDiagramBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -16547,10 +16547,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			bool flag = battleRecord._0024Zeb(m_gamePlayer._0024PeD());
-			m_gamePlayer._0024VQd(_1.LevelId, _1.IsHard, flag, list, battleRecord);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			bool flag = battleRecord._0024bEb(m_gamePlayer._0024ojD());
+			m_gamePlayer._0024Zvd(_1.LevelId, _1.IsHard, flag, list, battleRecord);
 		}
 		if (EventOnEightDiagramBattleFinishAck != null)
 		{
@@ -16576,7 +16576,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive EightDiagramLevelResetAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024wQd(_1.LevelId);
+			m_gamePlayer._0024aVd(_1.LevelId);
 		}
 		if (EventOnEightDiagramLevelResetAck != null)
 		{
@@ -16595,7 +16595,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive EquipSeparatorEnterAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024crd((EquipSeparatorType)_1.ESType);
+			m_gamePlayer._0024gVd((EquipSeparatorType)_1.ESType);
 		}
 		if (EquipSeparatorEnterAck != null)
 		{
@@ -16608,7 +16608,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive EquipSeparatorEquipSkillAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Drd((EquipSeparatorType)_1.ESType, _1.CharId, _1.SkillId, _1.Active, _1.Equip);
+			m_gamePlayer._0024HVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.SkillId, _1.Active, _1.Equip);
 		}
 		if (EquipSeparatorEquipSkillAck != null)
 		{
@@ -16622,7 +16622,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<int> _2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024erd((EquipSeparatorType)_1.ESType, _1.CharId, _1.EquipType, _1.ScrollInstanceId, _1.Equip, out _2);
+			m_gamePlayer._0024iVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.EquipType, _1.ScrollInstanceId, _1.Equip, out _2);
 		}
 		if (EquipSeparatorEquipScrollAck != null)
 		{
@@ -16636,7 +16636,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<int> _2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Erd((EquipSeparatorType)_1.ESType, _1.CharId, _1.SoulInstanceId, _1.SlotIndex, _1.Equip, out _2);
+			m_gamePlayer._0024IVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.SoulInstanceId, _1.SlotIndex, _1.Equip, out _2);
 		}
 		if (EquipSeparatorEquipSoulAck != null)
 		{
@@ -16649,7 +16649,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive EquipSeparatorEquipFabaoAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024frd((EquipSeparatorType)_1.ESType, _1.CharId, _1.FabaoId, _1.EnhanceSlot, _1.Equip);
+			m_gamePlayer._0024jVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.FabaoId, _1.EnhanceSlot, _1.Equip);
 		}
 		if (EquipSeparatorEquipFabaoAck != null)
 		{
@@ -16662,7 +16662,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive EquipSeparatorBigStarSelectAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Frd((EquipSeparatorType)_1.ESType, _1.CharId, _1.BigStarStepId);
+			m_gamePlayer._0024JVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.BigStarStepId);
 		}
 		if (EquipSeparatorBigStarSelectAck != null)
 		{
@@ -16676,7 +16676,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<int> _2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024grd((EquipSeparatorType)_1.ESType, _1.CharId, _1.PlanId, out _2);
+			m_gamePlayer._0024kVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.PlanId, out _2);
 		}
 		if (EquipSeparatorSoulPlanApplyAck != null)
 		{
@@ -16690,7 +16690,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<int> _2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Grd((EquipSeparatorType)_1.ESType, _1.CharId, _1.JewelryIndex, out _2);
+			m_gamePlayer._0024KVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.JewelryIndex, out _2);
 		}
 		if (EquipSeparatorJewelryPlanApplyAck != null)
 		{
@@ -16703,7 +16703,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive EquipSeparatorEntitySyncAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Crd((EquipSeparatorType)_1.ESType);
+			m_gamePlayer._0024GVd((EquipSeparatorType)_1.ESType);
 		}
 		if (EquipSeparatorEntitySyncAck != null)
 		{
@@ -16716,7 +16716,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive EquipSeparatorCharacterSyncAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024drd((EquipSeparatorType)_1.ESType, _1.CharId, _1.FullCover);
+			m_gamePlayer._0024hVd((EquipSeparatorType)_1.ESType, _1.CharId, _1.FullCover);
 		}
 		if (EquipSeparatorCharacterSyncAck != null)
 		{
@@ -16730,7 +16730,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int _2 = 0;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024hrd((EquipSeparatorType)_1.ESType, _1.GodDemonCharId, _1.AttackOrDefend, _1.SlotId, _1.JoinCharId, out _2);
+			m_gamePlayer._0024lVd((EquipSeparatorType)_1.ESType, _1.GodDemonCharId, _1.AttackOrDefend, _1.SlotId, _1.JoinCharId, out _2);
 		}
 		if (EquipSeparatorGodDemonCharJoinAck != null)
 		{
@@ -16877,9 +16877,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BagItem bagItem = null;
 		if (_1.Result == 0)
 		{
-			bagItem = PBTransformer._0024MVb(_1.SignedReward);
-			GamePlayer._0024trd(new DateTime(_1.SignedYear, _1.SignedMonth, _1.SignedDay), _1.SignedDays);
-			GamePlayer._0024LOd(new BagItem[1] { bagItem });
+			bagItem = PBTransformer._0024rVb(_1.SignedReward);
+			GamePlayer._0024xVd(new DateTime(_1.SignedYear, _1.SignedMonth, _1.SignedDay), _1.SignedDays);
+			GamePlayer._0024Ptd(new BagItem[1] { bagItem });
 		}
 		if (EventOnEveryDaySignAck != null)
 		{
@@ -16899,12 +16899,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.ChangedItems);
-			if (!m_gamePlayer._0024Trd(_1.StoreId, _1.StoreItemId, _1.Count, out var _2))
+			list = PBTransformer._0024sVb(_1.ChangedItems);
+			if (!m_gamePlayer._0024XVd(_1.StoreId, _1.StoreItemId, _1.Count, out var _2))
 			{
 				Debug.Log("OnBuyItemFromExchangeStore errCode={0}", _2);
 			}
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_None, "", _1: true);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_None, "", _1: true);
 		}
 		if (EventOnBuyItemFromExchangeStoreAck != null)
 		{
@@ -16923,12 +16923,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.set_Item(storeItemInfo.StoreItemId, storeItemInfo.StoreItemCount);
 			}
-			list = PBTransformer._0024NVb(_1.ChangedItems);
-			if (!m_gamePlayer._0024urd(_1.StoreId, dictionary, out var _2))
+			list = PBTransformer._0024sVb(_1.ChangedItems);
+			if (!m_gamePlayer._0024yVd(_1.StoreId, dictionary, out var _2))
 			{
 				Debug.Log("OnBuyItemFromExchangeStore errCode={0}", _2);
 			}
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_None, "", _1: true);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_None, "", _1: true);
 		}
 		if (EventOnBuyItemFromExchangeStoreBatchAck == null)
 		{
@@ -16948,9 +16948,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024vrd(_1.StoreId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024zVd(_1.StoreId);
 		}
 		if (EventOnSweepAck != null)
 		{
@@ -17093,7 +17093,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(FaBaoDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive FaBaoDataSectionNtf version:" + _1.Version);
+		DebugUtility._0024qdb("Receive FaBaoDataSectionNtf version:" + _1.Version);
 		m_fabaoDS.InitFromPB(_1);
 	}
 
@@ -17102,7 +17102,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoUnlockAck fabaoId:{0} result:{1} ", _1.FaBaoId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024wrd(_1.FaBaoId);
+			m_gamePlayer._0024awd(_1.FaBaoId);
 		}
 		if (EventOnFaBaoUnlockAck != null)
 		{
@@ -17115,7 +17115,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoForgeActiveAck fabaoId:{0} slotId:{1} result:{2} ", _1.FaBaoId, _1.SlotId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Wrd(_1.FaBaoId, _1.SlotId);
+			m_gamePlayer._0024Awd(_1.FaBaoId, _1.SlotId);
 		}
 		if (EventOnFaBaoForgeActiveAck != null)
 		{
@@ -17128,7 +17128,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoLevelUpAck fabaoId:{0} result:{1} ", _1.FaBaoId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024xrd(_1.FaBaoId);
+			m_gamePlayer._0024bwd(_1.FaBaoId);
 		}
 		if (EventOnFaBaoLevelUpAck != null)
 		{
@@ -17141,7 +17141,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoSoulSlotUnlockAck fabaoId:{0} slotId:{1} result:{2} ", _1.FaBaoId, _1.SlotId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Xrd(_1.FaBaoId, _1.SlotId);
+			m_gamePlayer._0024Bwd(_1.FaBaoId, _1.SlotId);
 		}
 		if (EventOnFaBaoSoulSlotUnlockAck != null)
 		{
@@ -17154,7 +17154,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoSoulSlotLevelUpAck fabaoId:{0} slotId:{1} result:{2} ", _1.FaBaoId, _1.SlotId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024yrd(_1.FaBaoId, _1.SlotId);
+			m_gamePlayer._0024cwd(_1.FaBaoId, _1.SlotId);
 		}
 		if (EventOnFaBaoSoulSlotLevelUpAck != null)
 		{
@@ -17167,7 +17167,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoSoulSlotLinbaoEquipAck fabaoId:{0} slotId:{1} handBookId:{2} result:{3} ", _1.FaBaoId, _1.SlotId, _1.LinbaoHandBookId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Yrd(_1.FaBaoId, _1.SlotId, _1.LinbaoHandBookId);
+			m_gamePlayer._0024Cwd(_1.FaBaoId, _1.SlotId, _1.LinbaoHandBookId);
 		}
 		if (EventOnFaBaoSoulSlotLinbaoEquipAck != null)
 		{
@@ -17182,12 +17182,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int _3 = 0;
 		if (_1.Result == 0)
 		{
-			List<BagItem> list = PBTransformer._0024NVb(_1.LinbaoItems);
-			m_gamePlayer._0024Zrd(_1.ExtractCount, _1.PerMaterialNum, list, out _2, out _3);
+			List<BagItem> list = PBTransformer._0024sVb(_1.LinbaoItems);
+			m_gamePlayer._0024Dwd(_1.ExtractCount, _1.PerMaterialNum, list, out _2, out _3);
 		}
 		if (EventOnFaBaoLinbaoExtractAck != null)
 		{
-			List<BagItem> arg = PBTransformer._0024NVb(_1.LinbaoItems);
+			List<BagItem> arg = PBTransformer._0024sVb(_1.LinbaoItems);
 			EventOnFaBaoLinbaoExtractAck(_1.Result, _1.ExtractCount, _1.PerMaterialNum, arg, _2, _3);
 		}
 	}
@@ -17197,7 +17197,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoEnchantCharAck fabaoId:{0} slotId:{1} charId:{2} result:{3} ", _1.FaBaoId, _1.SlotId, _1.CharacterId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024zrd(_1.FaBaoId, _1.SlotId, _1.CharacterId);
+			m_gamePlayer._0024dwd(_1.FaBaoId, _1.SlotId, _1.CharacterId);
 		}
 		if (EventOnFaBaoEnchantCharAck != null)
 		{
@@ -17210,7 +17210,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FaBaoCarrySlotEquipAck slotId:{0} fabaoId:{1} result:{2} ", _1.SlotId, _1.FaBaoId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ARd(_1.SlotId, _1.FaBaoId);
+			m_gamePlayer._0024Ewd(_1.SlotId, _1.FaBaoId);
 		}
 		if (EventOnFaBaoCarrySlotEquipAck != null)
 		{
@@ -17228,7 +17228,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.set_Item(material.Key, material.Value);
 			}
-			m_gamePlayer._0024BRd(dictionary);
+			m_gamePlayer._0024Fwd(dictionary);
 		}
 		if (EventOnFaBaoLinBaoFragmentAck != null)
 		{
@@ -17248,9 +17248,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BattleBeginInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024dwb(_1.BattleBeginInfo);
-			m_gamePlayer._0024BND(_1.LevelDifficulty, _1.LevelNumber);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			arg = PBTransformer._0024Iwb(_1.BattleBeginInfo);
+			m_gamePlayer._0024RSD(_1.LevelDifficulty, _1.LevelNumber);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnFaBaoChallengeBattleStartAck != null)
 		{
@@ -17263,8 +17263,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive FaBaoChallengeBattleFinishAck LevelDifficulty:{_1.LevelDifficulty} LevelNumber:{_1.LevelNumber} Result:{_1.Result}");
 		if (_1.Result == 0 && _1.IsWin)
 		{
-			List<int> list = m_gamePlayer._0024Kpd().m_userId2FormationCharIds.get_Item(m_gamePlayer._0024PeD());
-			m_gamePlayer._0024cND(_1.LevelDifficulty, _1.LevelNumber, _1.AchievementIds, list);
+			List<int> list = m_gamePlayer._0024OTd().m_userId2FormationCharIds.get_Item(m_gamePlayer._0024ojD());
+			m_gamePlayer._0024sSD(_1.LevelDifficulty, _1.LevelNumber, _1.AchievementIds, list);
 		}
 		if (EventOnFaBaoChallengeBattleFinishAck != null)
 		{
@@ -17296,10 +17296,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			LevelDifficulty = _1,
 			LevelNumber = _1
 		};
-		faBaoChallengeBattleFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		faBaoChallengeBattleFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			faBaoChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			faBaoChallengeBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -17338,7 +17338,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenStartRoundAck Result:{0} RoundId:{1} ChiefId:{2}", _1.Result, _1.RoundId, _1.ChiefId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024GRd(_1.RoundId, _1.ChiefId);
+			m_gamePlayer._0024Kwd(_1.RoundId, _1.ChiefId);
 		}
 		if (EventOnFengShenStartRoundAck != null)
 		{
@@ -17364,7 +17364,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		FengShenFinalStatisticsInfo _2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024hRd(out _2);
+			m_gamePlayer._0024lwd(out _2);
 		}
 		if (EventOnFengShenGiveUpRoundAck != null)
 		{
@@ -17390,7 +17390,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenSelectAssistAck Result:{0} AssistId:{1}", _1.Result, _1.AssistId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HRd(_1.AssistId);
+			m_gamePlayer._0024Lwd(_1.AssistId);
 		}
 		if (EventOnFengShenSelectAssistAck != null)
 		{
@@ -17418,7 +17418,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenEquipSkillAck Result:{0} CharId:{1} SkillId:{2} IsActiveSkill:{3}", _1.Result, _1.CharId, _1.SkillId, _1.IsActiveSkill);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iRd(_1.CharId, _1.SkillId, _1.IsActiveSkill);
+			m_gamePlayer._0024mwd(_1.CharId, _1.SkillId, _1.IsActiveSkill);
 		}
 		if (EventOnFengShenEquipSkillAck != null)
 		{
@@ -17446,7 +17446,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenUnequipSkillAck Result:{0} CharId:{1} SkillId:{2} IsActiveSkill:{3}", _1.Result, _1.CharId, _1.SkillId, _1.IsActiveSkill);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024IRd(_1.CharId, _1.SkillId, _1.IsActiveSkill);
+			m_gamePlayer._0024Mwd(_1.CharId, _1.SkillId, _1.IsActiveSkill);
 		}
 		if (EventOnFengShenUnequipSkillAck != null)
 		{
@@ -17472,7 +17472,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenPracticeAck Result:{0} NodeId:{1}", _1.Result, _1.NodeId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jRd(_1.NodeId);
+			m_gamePlayer._0024nwd(_1.NodeId);
 		}
 		if (EventOnFengShenPracticeAck != null)
 		{
@@ -17497,9 +17497,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenIntoNextDayAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			FengShenTrainingInfo fengShenTrainingInfo = PBTransformer._0024Wzb(_1.TrainingInfo);
-			IEnumerable<FengShenMapEventInfo> enumerable = PBTransformer._0024DZb(_1.MapEventInfos);
-			m_gamePlayer._0024JRd(fengShenTrainingInfo, enumerable);
+			FengShenTrainingInfo fengShenTrainingInfo = PBTransformer._0024cZb(_1.TrainingInfo);
+			IEnumerable<FengShenMapEventInfo> enumerable = PBTransformer._0024jZb(_1.MapEventInfos);
+			m_gamePlayer._0024Nwd(fengShenTrainingInfo, enumerable);
 		}
 		if (EventOnFengShenIntoNextDayAck != null)
 		{
@@ -17525,7 +17525,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenSelectFaBaoAck Result:{0} SelectedFaBao:{1}", _1.Result, _1.SelectedFaBao.ToString('|'));
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024kRd(_1.SelectedFaBao);
+			m_gamePlayer._0024owd(_1.SelectedFaBao);
 		}
 		if (EventOnFengShenSelectFaBaoAck != null)
 		{
@@ -17550,8 +17550,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenStartBattleAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024KRd(battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024Owd(battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnFengShenStartBattleAck != null)
 		{
@@ -17563,10 +17563,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		LogDebug("Send FengShenFinishBattleReq");
 		FengShenFinishBattleReq fengShenFinishBattleReq = new FengShenFinishBattleReq();
-		fengShenFinishBattleReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		fengShenFinishBattleReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			fengShenFinishBattleReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			fengShenFinishBattleReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -17586,9 +17586,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		FengShenFinalStatisticsInfo _2 = null;
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			bool flag = battleRecord._0024Zeb(m_gamePlayer._0024PeD());
-			m_gamePlayer._0024lRd(battleRecord.m_battleSceneId, flag, out _2);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			bool flag = battleRecord._0024bEb(m_gamePlayer._0024ojD());
+			m_gamePlayer._0024pwd(battleRecord.m_battleSceneId, flag, out _2);
 		}
 		if (EventOnFengShenFinishBattleAck != null)
 		{
@@ -17614,7 +17614,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenTrainingInstructionUpgradeAck Result:{0} id:{1}", _1.Result, _1.InstructionId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qoD(_1.InstructionId);
+			m_gamePlayer._0024gTD(_1.InstructionId);
 		}
 		if (EventOnFengShenTrainingInstructionUpgradeAck != null)
 		{
@@ -17641,7 +17641,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenTrainingAck Result:{0}", _1.Result);
 		if (_1.Result == 0 && _1.TrainingInfo != null)
 		{
-			m_gamePlayer._0024nRd(PBTransformer._0024Wzb(_1.TrainingInfo));
+			m_gamePlayer._0024rwd(PBTransformer._0024cZb(_1.TrainingInfo));
 		}
 		if (EventOnFengShenTrainingAck != null)
 		{
@@ -17669,7 +17669,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive FengShenHandleEventAck Result:{0} eventId:{1} location:{2} index:{3}", _1.Result, _1.EventId, _1.Location, _1.SelectedIndex);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024poD(_1.EventId, _1.Location, _1.SelectedIndex);
+			m_gamePlayer._0024fTD(_1.EventId, _1.Location, _1.SelectedIndex);
 		}
 		if (EventOnFengShenHandleEventAck != null)
 		{
@@ -17717,7 +17717,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive FishGameFinishAck, Result={_1.Result} LevelId={_1.LevelId}, Score={_1.Score} FishList={_1.FishList.ToString('|')}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024rRd(_1.LevelId, _1.Score, _1.FishList);
+			m_gamePlayer._0024vwd(_1.LevelId, _1.Score, _1.FishList);
 		}
 		if (EventFishGameFinishAck != null)
 		{
@@ -17743,7 +17743,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 					});
 				}
 			}
-			m_gamePlayer._0024RRd(list);
+			m_gamePlayer._0024Vwd(list);
 		}
 		if (EventFishGetScoreInfoAck != null)
 		{
@@ -17774,13 +17774,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.ChangedItems);
-			if (!m_gamePlayer._0024URd(_1.StoreId, _1.FixedStoreItemId, _1.Count, new DateTime(_1.ConfirmTime), out var _2))
+			list = PBTransformer._0024sVb(_1.ChangedItems);
+			if (!m_gamePlayer._0024Ywd(_1.StoreId, _1.FixedStoreItemId, _1.Count, new DateTime(_1.ConfirmTime), out var _2))
 			{
 				Debug.Log("OnBuyItemFromFixedStore errCode={0}", _2);
 			}
 			ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(_1.FixedStoreItemId);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_None, "", configDataFixedStoreItemInfo.CanExceedLimit);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_None, "", configDataFixedStoreItemInfo.CanExceedLimit);
 		}
 		if (EventOnBuyItemFromFixedStoreAck != null)
 		{
@@ -17987,7 +17987,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendFriendAidSetCharactersReq(List<int> _1)
 	{
-		DebugUtility._0024Odb("SendFriendAidSetCharactersReq, charId:{0}", BlackJack.UtilityTools.ListExtensions.ToVisualString(_1));
+		DebugUtility._0024qdb("SendFriendAidSetCharactersReq, charId:{0}", BlackJack.UtilityTools.ListExtensions.ToVisualString(_1));
 		FriendAidSetCharactersReq friendAidSetCharactersReq = new FriendAidSetCharactersReq();
 		friendAidSetCharactersReq.CharIds.AddRange(_1);
 		return SendMessage(friendAidSetCharactersReq);
@@ -17995,7 +17995,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendFriendAidGetCharacterListReq(bool _1 = false)
 	{
-		DebugUtility._0024Odb("SendFriendAidGetCharacterListReq");
+		DebugUtility._0024qdb("SendFriendAidGetCharacterListReq");
 		FriendAidGetCharacterListReq friendAidGetCharacterListReq = new FriendAidGetCharacterListReq
 		{
 			IsRefresh = _1
@@ -18005,7 +18005,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendFriendAidGetCharacterInstanceInfoReq(string _1, int _1)
 	{
-		DebugUtility._0024Odb("Send FriendAidGetCharacterInstanceInfoReq userId={0} charId={1}", _1, _1);
+		DebugUtility._0024qdb("Send FriendAidGetCharacterInstanceInfoReq userId={0} charId={1}", _1, _1);
 		FriendAidGetCharacterInstanceInfoReq friendAidGetCharacterInstanceInfoReq = new FriendAidGetCharacterInstanceInfoReq
 		{
 			UserId = _1,
@@ -18016,7 +18016,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendFriendAidSelectCharacterReq(string _1, string _1, bool _1, int _1)
 	{
-		DebugUtility._0024Odb("Send FriendAidSelectCharacterReq userId={0},userName={1},isFriend={2},charId={3}", _1, _1, _1, _1);
+		DebugUtility._0024qdb("Send FriendAidSelectCharacterReq userId={0},userName={1},isFriend={2},charId={3}", _1, _1, _1, _1);
 		FriendAidSelectCharacterReq friendAidSelectCharacterReq = new FriendAidSelectCharacterReq
 		{
 			UserId = _1,
@@ -18029,7 +18029,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendFriendAidCharacterFormationConfirmReq(string _1, int _1)
 	{
-		DebugUtility._0024Odb("Send FriendAidCharacterFormationConfirmReq userId={0}, charId={1}", _1, _1);
+		DebugUtility._0024qdb("Send FriendAidCharacterFormationConfirmReq userId={0}, charId={1}", _1, _1);
 		FriendAidCharacterFormationConfirmReq friendAidCharacterFormationConfirmReq = new FriendAidCharacterFormationConfirmReq
 		{
 			UserId = _1,
@@ -18040,7 +18040,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendFriendAidCharacterFormationCancelReq()
 	{
-		DebugUtility._0024Odb("Send FriendAidCharacterFormationCancelReq");
+		DebugUtility._0024qdb("Send FriendAidCharacterFormationCancelReq");
 		FriendAidCharacterFormationCancelReq friendAidCharacterFormationCancelReq = new FriendAidCharacterFormationCancelReq();
 		return SendMessage(friendAidCharacterFormationCancelReq);
 	}
@@ -18056,7 +18056,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive FriendGetSocialRelationAck, Result={_1}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024XRd(PBTransformer._0024hZb(_1.UserSocialRelationInfo));
+			m_gamePlayer._0024BWd(PBTransformer._0024MZb(_1.UserSocialRelationInfo));
 		}
 		if (EventOnFriendGetSocialRelationAck != null)
 		{
@@ -18072,10 +18072,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (item != null)
 			{
-				list.Add(PBTransformer._0024jZb(item));
+				list.Add(PBTransformer._0024OZb(item));
 			}
 		}
-		m_gamePlayer._0024yRd((FriendSocialRelationFlag)_1.SocialFlag, _1.AddOrDel, list);
+		m_gamePlayer._0024cWd((FriendSocialRelationFlag)_1.SocialFlag, _1.AddOrDel, list);
 		if (EventOnFriendGetSocialRelationAck != null)
 		{
 			EventOnFriendGetSocialRelationAck(0);
@@ -18087,7 +18087,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive FriendInviteAck, Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024OOD(_1.InviteUserId);
+			m_gamePlayer._0024EuD(_1.InviteUserId);
 		}
 		if (EventOnFriendInviteAck != null)
 		{
@@ -18100,7 +18100,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive FriendInviteAcceptAck, Result={_1.Result}");
 		if (EventOnFriendInviteAcceptAck != null)
 		{
-			EventOnFriendInviteAcceptAck(_1.Result, (_1.FailedUser != null) ? PBTransformer._0024jZb(_1.FailedUser) : null);
+			EventOnFriendInviteAcceptAck(_1.Result, (_1.FailedUser != null) ? PBTransformer._0024OZb(_1.FailedUser) : null);
 		}
 	}
 
@@ -18118,7 +18118,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive FriendInviteDeclineNtf, UserId={_1.Decliner.UserId}");
 		if (EventOnFriendInviteDeclineNtf != null)
 		{
-			EventOnFriendInviteDeclineNtf(PBTransformer._0024jZb(_1.Decliner));
+			EventOnFriendInviteDeclineNtf(PBTransformer._0024OZb(_1.Decliner));
 		}
 	}
 
@@ -18158,9 +18158,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<UserSummary> list = new List<UserSummary>();
 			foreach (ProUserSummary user in _1.Users)
 			{
-				list.Add(PBTransformer._0024jZb(user));
+				list.Add(PBTransformer._0024OZb(user));
 			}
-			m_gamePlayer._0024ZRd(list);
+			m_gamePlayer._0024DWd(list);
 		}
 		if (EventOnFriendFindAck != null)
 		{
@@ -18178,7 +18178,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				if (list.Find((UserSummary userSummary) => userSummary.UserId == user.UserId) == null)
 				{
-					list.Add(PBTransformer._0024jZb(user));
+					list.Add(PBTransformer._0024OZb(user));
 				}
 			}
 			list.Sort((UserSummary userSummary, UserSummary userSummary2) =>
@@ -18197,7 +18197,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				}
 				return (!(userSummary2.LogoutTime < userSummary.LogoutTime)) ? 1 : (-1);
 			});
-			m_gamePlayer._0024asd(list);
+			m_gamePlayer._0024eWd(list);
 		}
 		if (EventOnFriendSuggestedAck != null)
 		{
@@ -18211,10 +18211,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BusinessCard businessCard = null;
 		if (_1.Result == 0)
 		{
-			businessCard = PBTransformer._0024oZb(_1.BusinessCard);
-			if (_1.TargetUserId == m_gamePlayer._0024PeD())
+			businessCard = PBTransformer._0024TZb(_1.BusinessCard);
+			if (_1.TargetUserId == m_gamePlayer._0024ojD())
 			{
-				m_gamePlayer._0024sSD(businessCard);
+				m_gamePlayer._0024JyD(businessCard);
 			}
 		}
 		if (EventOnBusinessCardSelectAck != null)
@@ -18228,7 +18228,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FriendLikeAck Result={0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qOD(_1.TargetUserId);
+			m_gamePlayer._0024guD(_1.TargetUserId);
 		}
 		if (EventOnFriendLikeAck != null)
 		{
@@ -18241,7 +18241,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("OnMessage BusinessCardSetDescAck msg={0}", _1);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024sOD(_1.Desc);
+			m_gamePlayer._0024iuD(_1.Desc);
 		}
 		if (EventOnBusinessCardSetDescAck != null)
 		{
@@ -18259,11 +18259,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.set_Item((BusinessCardDisPlayCharacterSite)characterId.Key, characterId.Value);
 			}
-			m_gamePlayer._0024Bsd(dictionary);
+			m_gamePlayer._0024FWd(dictionary);
 		}
 		if (EventOnBusinessCardSetDisplayCharacterAck != null)
 		{
-			EventOnBusinessCardSetDisplayCharacterAck(_1.Result, m_gamePlayer._0024oSD());
+			EventOnBusinessCardSetDisplayCharacterAck(_1.Result, m_gamePlayer._0024FyD());
 		}
 	}
 
@@ -18273,9 +18273,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int arg = 0;
 		if (_1.Result == 0)
 		{
-			long num = m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2);
-			m_gamePlayer._0024uOD(_1.TargetUserId);
-			arg = (int)Math.Max(m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2) - num, 0L);
+			long num = m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2);
+			m_gamePlayer._0024kuD(_1.TargetUserId);
+			arg = (int)Math.Max(m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2) - num, 0L);
 		}
 		if (EventOnFriendGiveReputationAck != null)
 		{
@@ -18289,9 +18289,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int arg = 0;
 		if (_1.Result == 0)
 		{
-			long num = m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2);
-			m_gamePlayer._0024Jsd(_1.GiveCount);
-			arg = (int)Math.Max(m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2) - num, 0L);
+			long num = m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2);
+			m_gamePlayer._0024NWd(_1.GiveCount);
+			arg = (int)Math.Max(m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2) - num, 0L);
 		}
 		if (EventOnFriendAllGiveReputationAck != null)
 		{
@@ -18302,7 +18302,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(FriendReceivedReputationNtf _1)
 	{
 		Debug.Log("Receive FriendReceivedReputationNtf GiverUserId={0}", _1.GiverUserId);
-		m_gamePlayer._0024vOD(_1.GiverUserId);
+		m_gamePlayer._0024luD(_1.GiverUserId);
 		if (EventOnFriendReceivedReputationNtf != null)
 		{
 			EventOnFriendReceivedReputationNtf(_1.GiverUserId);
@@ -18314,7 +18314,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FriendRecvReputationAck Result={0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024VOD(_1.TargetUserId);
+			m_gamePlayer._0024LuD(_1.TargetUserId);
 		}
 		if (EventOnFriendRecvReputationAck != null)
 		{
@@ -18327,7 +18327,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive FriendAllRecvReputationAck Result={0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024csd(_1.RecvList);
+			m_gamePlayer._0024gWd(_1.RecvList);
 		}
 		if (EventOnFriendAllRecvReputationAck != null)
 		{
@@ -18341,7 +18341,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive WordsAuspiciousFillWordAck result={0} scrollType={1} wordId={2} wordIndex={3}", _1.Result, _1.CoupletsScrollType, _1.WordId, _1.WordIndex);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Csd((CoupletsScrollType)_1.CoupletsScrollType, _1.WordId, _1.WordIndex);
+			m_gamePlayer._0024GWd((CoupletsScrollType)_1.CoupletsScrollType, _1.WordId, _1.WordIndex);
 		}
 		if (EventOnWordsAuspiciousFillWordAck != null)
 		{
@@ -18355,9 +18355,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024dsd();
-			list = PBTransformer._0024NVb(_1.BagItemList);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_WordsAuspicious);
+			m_gamePlayer._0024hWd();
+			list = PBTransformer._0024sVb(_1.BagItemList);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_WordsAuspicious);
 		}
 		if (EventOnWordsAuspiciousReceiveRewardAck != null)
 		{
@@ -18371,9 +18371,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<ReceiveWordInfo> list = new List<ReceiveWordInfo>();
 		foreach (ProReceiveWordInfo receiveWordInfo in _1.ReceiveWordInfoList)
 		{
-			list.Add(PBTransformer._0024qZb(receiveWordInfo));
+			list.Add(PBTransformer._0024VZb(receiveWordInfo));
 		}
-		m_gamePlayer._0024fpD(_1.AskWordId, list);
+		m_gamePlayer._0024vuD(_1.AskWordId, list);
 	}
 
 	private void OnMessage(WordsAuspiciousSetAskWordAck _1)
@@ -18381,7 +18381,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive WordsAuspiciousSetAskWordAck result={0} wordId={1}", _1.Result, _1.WordId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024epD(_1.WordId);
+			m_gamePlayer._0024uuD(_1.WordId);
 		}
 		if (EventOnWordsAuspiciousSetAskWordAck != null)
 		{
@@ -18395,9 +18395,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<ReceiveWordInfo> list = new List<ReceiveWordInfo>();
 		foreach (ProReceiveWordInfo receiveWordInfo in _1.ReceiveWordInfoList)
 		{
-			list.Add(PBTransformer._0024qZb(receiveWordInfo));
+			list.Add(PBTransformer._0024VZb(receiveWordInfo));
 		}
-		m_gamePlayer._0024EpD(list);
+		m_gamePlayer._0024UuD(list);
 		if (EventOnWordsAuspiciousReceiveWordNtf != null)
 		{
 			EventOnWordsAuspiciousReceiveWordNtf(list);
@@ -18410,9 +18410,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.BagItemList);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024esd(_1.WordIdList);
+			list = PBTransformer._0024sVb(_1.BagItemList);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024iWd(_1.WordIdList);
 		}
 		if (EventOnWordsAuspiciousConfirmWordAck != null)
 		{
@@ -18433,7 +18433,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<AskWordInfo>();
 			foreach (ProAskWordInfo askWordInfo in _1.AskWordInfoList)
 			{
-				list.Add(PBTransformer._0024rZb(askWordInfo));
+				list.Add(PBTransformer._0024WZb(askWordInfo));
 			}
 		}
 		EventOnWordsAuspiciousGetAskWordOfFriendsAck(_1.Result, list);
@@ -18445,9 +18445,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.BagItemList);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024Dsd(_1.FriendUserId, _1.GiveWordId, _1.GainWordId);
+			list = PBTransformer._0024sVb(_1.BagItemList);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024HWd(_1.FriendUserId, _1.GiveWordId, _1.GainWordId);
 		}
 		if (EventOnWordsAuspiciousGiveWordAck != null)
 		{
@@ -18457,10 +18457,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(FriendAidSetCharactersAck _1)
 	{
-		DebugUtility._0024Odb("Receive FriendAidSetCharactersAck result={0} charIds={1}", _1.Result, BlackJack.UtilityTools.ListExtensions.ToVisualString(_1.CharIds));
+		DebugUtility._0024qdb("Receive FriendAidSetCharactersAck result={0} charIds={1}", _1.Result, BlackJack.UtilityTools.ListExtensions.ToVisualString(_1.CharIds));
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Esd(_1.CharIds);
+			m_gamePlayer._0024IWd(_1.CharIds);
 		}
 		if (EventOnFriendAidSetCharactersAck != null)
 		{
@@ -18470,13 +18470,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(FriendAidGetCharacterListAck _1)
 	{
-		DebugUtility._0024Odb("Receive FriendAidGetCharacterListAck result={0} char count={1}", _1.Result, _1.FriendAidCharSimpleInfoList.Count);
+		DebugUtility._0024qdb("Receive FriendAidGetCharacterListAck result={0} char count={1}", _1.Result, _1.FriendAidCharSimpleInfoList.Count);
 		List<FriendAidCharSimpleInfo> list = new List<FriendAidCharSimpleInfo>();
 		foreach (ProFriendAidCharSimpleInfo friendAidCharSimpleInfo in _1.FriendAidCharSimpleInfoList)
 		{
-			list.Add(PBTransformer._0024tZb(friendAidCharSimpleInfo));
+			list.Add(PBTransformer._0024YZb(friendAidCharSimpleInfo));
 		}
-		m_gamePlayer._0024gsd(list);
+		m_gamePlayer._0024kWd(list);
 		if (EventOnFriendAidGetCharacterListAck != null)
 		{
 			EventOnFriendAidGetCharacterListAck(_1.Result);
@@ -18485,32 +18485,32 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(FriendAidGetCharacterInstanceInfoAck _1)
 	{
-		DebugUtility._0024Odb("Receive FriendAidGetCharacterInstanceInfoAck result={0}, userId={1}, charId={2}", _1.Result, _1.UserId, _1.CharId);
-		CharInstanceInfo charInstanceInfo = PBTransformer._0024Pwb(_1.CharInstanceInfo);
-		m_gamePlayer._0024hsd(_1.UserId, charInstanceInfo);
+		DebugUtility._0024qdb("Receive FriendAidGetCharacterInstanceInfoAck result={0}, userId={1}, charId={2}", _1.Result, _1.UserId, _1.CharId);
+		CharInstanceInfo charInstanceInfo = PBTransformer._0024vwb(_1.CharInstanceInfo);
+		m_gamePlayer._0024lWd(_1.UserId, charInstanceInfo);
 	}
 
 	private void OnMessage(FriendAidSelectCharacterAck _1)
 	{
-		DebugUtility._0024Odb("Receive FriendAidSelectCharacterAck result={0}, userId={1}, charId={2}", _1.Result, _1.UserId, _1.CharId);
+		DebugUtility._0024qdb("Receive FriendAidSelectCharacterAck result={0}, userId={1}, charId={2}", _1.Result, _1.UserId, _1.CharId);
 		if (_1.Result == 0)
 		{
-			CharInstanceInfo charInstanceInfo = PBTransformer._0024Pwb(_1.CharInstanceInfo);
-			m_gamePlayer._0024Kfd(_1.UserId, _1.UserName, _1.IsFriend, charInstanceInfo, 0L);
+			CharInstanceInfo charInstanceInfo = PBTransformer._0024vwb(_1.CharInstanceInfo);
+			m_gamePlayer._0024MJd(_1.UserId, _1.UserName, _1.IsFriend, charInstanceInfo, 0L);
 		}
 		if (EventOnFriendAidSelectCharacterAck != null)
 		{
-			CharInstanceInfo arg = ((_1.Result == 0) ? PBTransformer._0024Pwb(_1.CharInstanceInfo) : null);
+			CharInstanceInfo arg = ((_1.Result == 0) ? PBTransformer._0024vwb(_1.CharInstanceInfo) : null);
 			EventOnFriendAidSelectCharacterAck(_1.Result, arg);
 		}
 	}
 
 	private void OnMessage(FriendAidCharacterFormationConfirmAck _1)
 	{
-		DebugUtility._0024Odb("Receive FriendAidCharacterFormationConfirmAck result={0}, userId={1}, charId={2}", _1.Result, _1.UserId, _1.CharId);
+		DebugUtility._0024qdb("Receive FriendAidCharacterFormationConfirmAck result={0}, userId={1}, charId={2}", _1.Result, _1.UserId, _1.CharId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024fsd();
+			m_gamePlayer._0024jWd();
 		}
 		if (EventOnFriendAidCharacterFormationConfirmAck != null)
 		{
@@ -18520,10 +18520,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(FriendAidCharacterFormationCancelAck _1)
 	{
-		DebugUtility._0024Odb("Receive FriendAidCharacterFormationCancelAck result={0}", _1.Result);
+		DebugUtility._0024qdb("Receive FriendAidCharacterFormationCancelAck result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Fsd();
+			m_gamePlayer._0024JWd();
 		}
 		if (EventOnFriendAidCharacterFormationCancelAck != null)
 		{
@@ -18533,8 +18533,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(FriendAidAddReputationNtf _1)
 	{
-		DebugUtility._0024Odb("Receive FriendAidAddReputationNtf reputation={0}", _1.Reputation);
-		m_gamePlayer._0024Isd(_1.Reputation, _1: false);
+		DebugUtility._0024qdb("Receive FriendAidAddReputationNtf reputation={0}", _1.Reputation);
+		m_gamePlayer._0024MWd(_1.Reputation, _1: false);
 	}
 
 	private void OnMessage(FundDataSectionNtf _1)
@@ -18549,9 +18549,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024Lsd(_1.RewardId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024PWd(_1.RewardId);
 		}
 		if (EventOnGetFundRewardAck != null)
 		{
@@ -18596,11 +18596,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
+				list = PBTransformer._0024sVb(_1.Rewards);
 			}
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024msd(_1.EntryId, _1.LevelId, _1.Difficulty, list);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024qWd(_1.EntryId, _1.LevelId, _1.Difficulty, list);
 		}
 		if (EventOnGDTribulationBattleStartAck != null)
 		{
@@ -18614,10 +18614,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		GDTribulationBattleFinishReq gDTribulationBattleFinishReq = new GDTribulationBattleFinishReq();
 		gDTribulationBattleFinishReq.EntryId = _1;
 		gDTribulationBattleFinishReq.LevelId = _1;
-		gDTribulationBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		gDTribulationBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			gDTribulationBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			gDTribulationBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -18634,11 +18634,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
+				list = PBTransformer._0024sVb(_1.Rewards);
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024Msd(_1.EntryId, _1.LevelId, _1.AchievementIds, list, battleRecord, battleResultStatInfo);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024QWd(_1.EntryId, _1.LevelId, _1.AchievementIds, list, battleRecord, battleResultStatInfo);
 		}
 		if (EventOnGDTribulationBattleFinishAck != null)
 		{
@@ -18661,7 +18661,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationBattleRecordResetAck EntryId:{0} levelId:{1} recordIndex:{2} Result:{3}", _1.EntryId, _1.LevelId, _1.RecordIndex, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nsd(_1.EntryId, _1.LevelId, _1.RecordIndex);
+			m_gamePlayer._0024rWd(_1.EntryId, _1.LevelId, _1.RecordIndex);
 		}
 		if (EventOnGDTribulationBattleRecordResetAck != null)
 		{
@@ -18687,9 +18687,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
+				list = PBTransformer._0024sVb(_1.Rewards);
 			}
-			m_gamePlayer._0024Nsd(_1.EntryId, _1.LevelId, _1.TId, list);
+			m_gamePlayer._0024RWd(_1.EntryId, _1.LevelId, _1.TId, list);
 		}
 		if (EventOnGDTribulationLimitTreasureGetAck != null)
 		{
@@ -18714,9 +18714,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
+				list = PBTransformer._0024sVb(_1.Rewards);
 			}
-			m_gamePlayer._0024osd(_1.EntryId, _1.StageIndex, list);
+			m_gamePlayer._0024sWd(_1.EntryId, _1.StageIndex, list);
 		}
 		if (EventOnGDTribulationBossBattleCreditGetAck != null)
 		{
@@ -18738,7 +18738,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationFaBaoUnlockAck EntryId:{0} fabaoId:{1} Result:{2}", _1.EntryId, _1.FaBaoId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Osd(_1.EntryId, _1.FaBaoId);
+			m_gamePlayer._0024SWd(_1.EntryId, _1.FaBaoId);
 		}
 		if (EventOnGDTribulationFaBaoUnlockAck != null)
 		{
@@ -18761,7 +18761,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationStrengthLevelUpAck EntryId:{0} SType:{1} TargetLevel:{2} Result:{3}", _1.EntryId, _1.SType, _1.TargetLevel, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024psd(_1.EntryId, _1.SType, _1.TargetLevel);
+			m_gamePlayer._0024tWd(_1.EntryId, _1.SType, _1.TargetLevel);
 		}
 		if (EventOnGDTribulationStrengthLevelUpAck != null)
 		{
@@ -18783,7 +18783,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationFaBaoResetAck EntryId:{0} resetTypes:{1} Result:{2}", _1.EntryId, _1.ResetTypes, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Psd(_1.EntryId, _1.ResetTypes);
+			m_gamePlayer._0024TWd(_1.EntryId, _1.ResetTypes);
 		}
 		if (EventOnGDTribulationFaBaoResetAck != null)
 		{
@@ -18805,7 +18805,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationSPCharInnerUpAck EntryId:{0} SPCharId:{1} Result:{2}", _1.EntryId, _1.SPCharId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qsd(_1.EntryId, _1.SPCharId);
+			m_gamePlayer._0024uWd(_1.EntryId, _1.SPCharId);
 		}
 		if (EventOnGDTribulationSPCharInnerUpAck != null)
 		{
@@ -18829,7 +18829,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationSPCharStudy3CSkillAck EntryId:{0} SPCharId:{1} skillId:{2} isActive:{3} Result:{4}", _1.EntryId, _1.SPCharId, _1.SkillId, _1.IsActive, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Qsd(_1.EntryId, _1.SPCharId, _1.SkillId, _1.IsActive);
+			m_gamePlayer._0024UWd(_1.EntryId, _1.SPCharId, _1.SkillId, _1.IsActive);
 		}
 		if (EventOnGDTribulationSPCharStudy3CSkillAck != null)
 		{
@@ -18853,7 +18853,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationSPCharEquipTreasureAck EntryId:{0} SPCharId:{1} TreasureId:{2} Equip:{3} Result:{4}", _1.EntryId, _1.SPCharId, _1.TreasureId, _1.Equip, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024rsd(_1.EntryId, _1.SPCharId, _1.TreasureId, _1.Equip, _1.EffectedBossLevelIds);
+			m_gamePlayer._0024vWd(_1.EntryId, _1.SPCharId, _1.TreasureId, _1.Equip, _1.EffectedBossLevelIds);
 		}
 		if (EventOnGDTribulationSPCharEquipTreasureAck != null)
 		{
@@ -18875,7 +18875,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationSPCharResetAck EntryId:{0} SPCharId:{1} Result:{2}", _1.EntryId, _1.SPCharId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Rsd(_1.EntryId, _1.SPCharId, _1.EffectedBossLevelIds);
+			m_gamePlayer._0024VWd(_1.EntryId, _1.SPCharId, _1.EffectedBossLevelIds);
 		}
 		if (EventOnGDTribulationSPCharResetAck != null)
 		{
@@ -18902,7 +18902,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			for (int i = 0; i < _1.RecordInfos.Count; i++)
 			{
 				string text = _1.UserId.get_Item(i);
-				GDTribulationBossBattleCompletedInfo item = PBTransformer._0024aaB(_1.RecordInfos.get_Item(i), _1.EntryId, text);
+				GDTribulationBossBattleCompletedInfo item = PBTransformer._0024FaB(_1.RecordInfos.get_Item(i), _1.EntryId, text);
 				list.Add(item);
 			}
 		}
@@ -18928,9 +18928,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.RewardItems != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.RewardItems));
+				list.AddRange(PBTransformer._0024sVb(_1.RewardItems));
 			}
-			m_gamePlayer._0024ssd(_1.RewardIndex, list);
+			m_gamePlayer._0024wWd(_1.RewardIndex, list);
 		}
 		if (EventOnGDTribulationChallengeGetRewardAck != null)
 		{
@@ -18952,7 +18952,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GDTribulationChangeLeaderAck EntryId:{0} CharId:{1} Result:{2}", _1.EntryId, _1.CharId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ssd(_1.EntryId, _1.CharId);
+			m_gamePlayer._0024WWd(_1.EntryId, _1.CharId);
 		}
 		if (EventOnGDTribulationChangeLeaderAck != null)
 		{
@@ -18968,9 +18968,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<LockGameFuncParam> list = new List<LockGameFuncParam>();
 			foreach (ProLockGameFuncParam param in lockedGameFuction.ParamList)
 			{
-				list.Add(PBTransformer._0024ABB(param));
+				list.Add(PBTransformer._0024gBB(param));
 			}
-			m_gamePlayer._0024ksd((LockedGameFunction)lockedGameFuction.GameFunction, list);
+			m_gamePlayer._0024oWd((LockedGameFunction)lockedGameFuction.GameFunction, list);
 		}
 	}
 
@@ -18994,20 +18994,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendBattleCommandCommitReq(ulong _1, IRawBattleCommand _1)
 	{
-		DebugUtility._0024Odb("Send BattleCommandCommitReq, rawCommandType={0} cmd={1}", _1._0024ndd(), _1.ToString());
+		DebugUtility._0024qdb("Send BattleCommandCommitReq, rawCommandType={0} cmd={1}", _1._0024pHd(), _1.ToString());
 		BattleCommandCommitReq battleCommandCommitReq = new BattleCommandCommitReq
 		{
 			GameSessionId = _1,
-			ProRawBattleCommand = PBTransformer._0024uVb(_1).ToByteArray()
+			ProRawBattleCommand = PBTransformer._0024YVb(_1).ToByteArray()
 		};
 		return SendMessage(battleCommandCommitReq);
 	}
 
 	private void OnMessage(GameSessionEnterNtf _1)
 	{
-		DebugUtility._0024Odb("Recv GameSessionEnterNtf, GameSessionId={0} BattleType={1}", _1.GameSessionId, _1.BattleType);
-		m_gamePlayer._0024sfd(_1.GameSessionId);
-		GamePlayer._0024mpd(_1.GameSessionId);
+		DebugUtility._0024qdb("Recv GameSessionEnterNtf, GameSessionId={0} BattleType={1}", _1.GameSessionId, _1.BattleType);
+		m_gamePlayer._0024uJd(_1.GameSessionId);
+		GamePlayer._0024qTd(_1.GameSessionId);
 		if (EventOnGameSessionEnterNtf != null)
 		{
 			EventOnGameSessionEnterNtf(_1.GameSessionId, _1.BattleType);
@@ -19016,28 +19016,28 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(GameSessionInitInfoGetAck _1)
 	{
-		DebugUtility._0024Odb("Recv GameSessionInitInfoGetAck, GameSessionId={0} Result:{1}", _1.GameSessionId, _1.Result);
+		DebugUtility._0024qdb("Recv GameSessionInitInfoGetAck, GameSessionId={0} Result:{1}", _1.GameSessionId, _1.Result);
 		if (_1.Result != 0)
 		{
 			return;
 		}
-		GamePlayer._0024mpd(_1.GameSessionId);
-		if (GamePlayer._0024npd(PBTransformer._0024caB(_1.InitInfo)))
+		GamePlayer._0024qTd(_1.GameSessionId);
+		if (GamePlayer._0024rTd(PBTransformer._0024HaB(_1.InitInfo)))
 		{
-			GameSessionInitInfo gameSessionInitInfo = PBTransformer._0024caB(_1.InitInfo);
-			GamePlayer._0024Ifd(gameSessionInitInfo.BattleRandomSeed);
-			GamePlayer._0024Hfd(gameSessionInitInfo.BattleType, gameSessionInitInfo.BattleParams.ToArray());
-			m_battleBase = GamePlayer._0024Mpd()._0024aed();
+			GameSessionInitInfo gameSessionInitInfo = PBTransformer._0024HaB(_1.InitInfo);
+			GamePlayer._0024KJd(gameSessionInitInfo.BattleRandomSeed);
+			GamePlayer._0024JJd(gameSessionInitInfo.BattleType, gameSessionInitInfo.BattleParams.ToArray());
+			m_battleBase = GamePlayer._0024QTd()._0024cId();
 			GameSessionStartTime = _1.GameSessionStartTime;
-			IClientGameSession clientGameSession = GamePlayer._0024Mpd();
-			IClientGameSessionController controller = clientGameSession._0024Yed(GamePlayer._0024PeD());
+			IClientGameSession clientGameSession = GamePlayer._0024QTd();
+			IClientGameSessionController controller = clientGameSession._0024Ajd(GamePlayer._0024ojD());
 			m_replay = new BattleReplay4Online
 			{
-				m_battle = clientGameSession._0024aed(),
+				m_battle = clientGameSession._0024cId(),
 				m_controller = controller
 			};
-			clientGameSession._0024aed()._0024uWA(m_replay);
-			clientGameSession._0024aed()._0024tXA(GameSessionStartTime);
+			clientGameSession._0024cId()._0024VWA(m_replay);
+			clientGameSession._0024cId()._0024UXA(GameSessionStartTime);
 			if (EventOnGameSessionInit != null)
 			{
 				EventOnGameSessionInit(_1.Result);
@@ -19047,10 +19047,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(GameSessionSyncAck _1)
 	{
-		DebugUtility._0024Odb("Recv GameSessionSyncAck, GameSessionId={0}", _1.GameSessionId);
-		foreach (IBattleCommand item in PBTransformer._0024SVb(_1.ProBattleCommands))
+		DebugUtility._0024qdb("Recv GameSessionSyncAck, GameSessionId={0}", _1.GameSessionId);
+		foreach (IBattleCommand item in PBTransformer._0024xVb(_1.ProBattleCommands))
 		{
-			m_replay._0024aNb(item);
+			m_replay._0024DNb(item);
 		}
 		if (EventOnGameSessionSyncAck != null)
 		{
@@ -19060,8 +19060,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(BattleCommandCommitAck _1)
 	{
-		IRawBattleCommand rawBattleCommand = PBTransformer._0024vVb(_1.ProRawBattleCommand);
-		DebugUtility._0024Odb("Recv BattleCommandCommitAck, msg:{0}", rawBattleCommand.ToString());
+		IRawBattleCommand rawBattleCommand = PBTransformer._0024ZVb(_1.ProRawBattleCommand);
+		DebugUtility._0024qdb("Recv BattleCommandCommitAck, msg:{0}", rawBattleCommand.ToString());
 		if (EventOnBattleCommandCommitAck != null)
 		{
 			EventOnBattleCommandCommitAck(rawBattleCommand, _1.Result);
@@ -19070,20 +19070,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(BattleCommandCommitNtf _1)
 	{
-		DebugUtility._0024Odb("Recv BattleCommandCommitNtf");
-		IClientGameSession clientGameSession = GamePlayer._0024Mpd();
-		if (clientGameSession != null && _1.GameSessionId == clientGameSession._0024zDd())
+		DebugUtility._0024qdb("Recv BattleCommandCommitNtf");
+		IClientGameSession clientGameSession = GamePlayer._0024QTd();
+		if (clientGameSession != null && _1.GameSessionId == clientGameSession._0024bId())
 		{
-			IEnumerable<IBattleCommand> enumerable = PBTransformer._0024SVb(_1.ProBattleCommands);
+			IEnumerable<IBattleCommand> enumerable = PBTransformer._0024xVb(_1.ProBattleCommands);
 			foreach (IBattleCommand item in enumerable)
 			{
 				if (m_replay != null)
 				{
-					m_replay._0024aNb(item);
+					m_replay._0024DNb(item);
 				}
 				else
 				{
-					DebugUtility._0024Odb("Recv BattleCommandCommitNtf m_replay is Null");
+					DebugUtility._0024qdb("Recv BattleCommandCommitNtf m_replay is Null");
 				}
 			}
 			if (EventOnBattleCommandNtf != null)
@@ -19093,37 +19093,37 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		else
 		{
-			DebugUtility._0024Odb("Recv BattleCommandCommitNtf, session is null");
+			DebugUtility._0024qdb("Recv BattleCommandCommitNtf, session is null");
 		}
 	}
 
 	private void OnMessage(GameSessionEndNtf _1)
 	{
-		DebugUtility._0024Odb("Recv GameSessionEndNtf, GameSessionId={0}", _1.GameSessionId);
+		DebugUtility._0024qdb("Recv GameSessionEndNtf, GameSessionId={0}", _1.GameSessionId);
 		GameSessionEndRewardInfo gameSessionEndRewardInfo = new GameSessionEndRewardInfo();
 		if (_1.CompletedReward.Count > 0)
 		{
-			gameSessionEndRewardInfo.CompletedReward.AddRange(PBTransformer._0024NVb(_1.CompletedReward));
-			m_gamePlayer._0024LOd(gameSessionEndRewardInfo.CompletedReward);
+			gameSessionEndRewardInfo.CompletedReward.AddRange(PBTransformer._0024sVb(_1.CompletedReward));
+			m_gamePlayer._0024Ptd(gameSessionEndRewardInfo.CompletedReward);
 		}
 		if (_1.DailyReward.Count > 0)
 		{
-			gameSessionEndRewardInfo.DailyReward.AddRange(PBTransformer._0024NVb(_1.DailyReward));
-			m_gamePlayer._0024LOd(gameSessionEndRewardInfo.DailyReward);
+			gameSessionEndRewardInfo.DailyReward.AddRange(PBTransformer._0024sVb(_1.DailyReward));
+			m_gamePlayer._0024Ptd(gameSessionEndRewardInfo.DailyReward);
 		}
 		if (_1.TeamPlusReward.Count > 0)
 		{
-			gameSessionEndRewardInfo.TeamPlusReward.AddRange(PBTransformer._0024NVb(_1.TeamPlusReward));
-			m_gamePlayer._0024LOd(gameSessionEndRewardInfo.TeamPlusReward);
+			gameSessionEndRewardInfo.TeamPlusReward.AddRange(PBTransformer._0024sVb(_1.TeamPlusReward));
+			m_gamePlayer._0024Ptd(gameSessionEndRewardInfo.TeamPlusReward);
 		}
 		if (_1.NoviceSpeedRewards.Count > 0)
 		{
-			gameSessionEndRewardInfo.NoviceSpeedRewards.AddRange(PBTransformer._0024NVb(_1.NoviceSpeedRewards));
-			m_gamePlayer._0024LOd(gameSessionEndRewardInfo.NoviceSpeedRewards);
+			gameSessionEndRewardInfo.NoviceSpeedRewards.AddRange(PBTransformer._0024sVb(_1.NoviceSpeedRewards));
+			m_gamePlayer._0024Ptd(gameSessionEndRewardInfo.NoviceSpeedRewards);
 		}
 		if (_1.StatisticsInfo != null)
 		{
-			gameSessionEndRewardInfo.StatisticsInfo = PBTransformer._0024cWb(_1.StatisticsInfo);
+			gameSessionEndRewardInfo.StatisticsInfo = PBTransformer._0024HWb(_1.StatisticsInfo);
 		}
 		if (EventOnGameSessionEndNtf != null)
 		{
@@ -19133,7 +19133,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool IsTeamVoteQuitSuccess()
 	{
-		return GamePlayer._0024Mpd()?._0024aed()._0024PZC() ?? false;
+		return GamePlayer._0024QTd()?._0024cId()._0024Red() ?? false;
 	}
 
 	private void OnMessage(GiftStoreDataSectionNtf _1)
@@ -19170,7 +19170,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive PullOrderRewardAck Id={_1.Id}, Result={result}");
 		if (result == 0)
 		{
-			arg = PBTransformer._0024haB(_1.Reward);
+			arg = PBTransformer._0024MaB(_1.Reward);
 		}
 		if (EventOnPullOrderRewardAck != null)
 		{
@@ -19186,13 +19186,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		DateTime dateTime = new DateTime(_1.NextRefreshTime);
 		int rechargeMoneyNum = _1.RechargeMoneyNum;
 		bool isCompensation = _1.IsCompensation;
-		List<BagItem> list = PBTransformer._0024NVb(_1.ChangedItems);
+		List<BagItem> list = PBTransformer._0024sVb(_1.ChangedItems);
 		DateTime dateTime2 = new DateTime(_1.MonthCardExpiredTime);
 		DateTime dateTime3 = new DateTime(_1.BoughtTime);
 		Debug.Log($"Receive GiftStoreDeliverItemNtf StoreItemId={itemId} BoughtNum={boughtNum} NextRefreshTime={dateTime} OrderId={orderId} RechargeMoneyNum={rechargeMoneyNum} IsCompensation={isCompensation} MonthCardExpiredTime={dateTime2} BoughtTime={dateTime3}");
-		m_gamePlayer._0024LOd(list);
-		m_gamePlayer._0024fSd(orderId, itemId, boughtNum, dateTime, rechargeMoneyNum, isCompensation, dateTime2, dateTime3);
-		m_gamePlayer._0024dUd(_1.VoucherNum);
+		m_gamePlayer._0024Ptd(list);
+		m_gamePlayer._0024Jxd(orderId, itemId, boughtNum, dateTime, rechargeMoneyNum, isCompensation, dateTime2, dateTime3);
+		m_gamePlayer._0024nzd(_1.VoucherNum);
 		if (EventOnGiftStoreBuyItemNtf != null)
 		{
 			EventOnGiftStoreBuyItemNtf(orderId);
@@ -19212,9 +19212,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.ChangedItems != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.ChangedItems));
+				list.AddRange(PBTransformer._0024sVb(_1.ChangedItems));
 			}
-			m_gamePlayer._0024gSd(_1.Id, list, dateTime);
+			m_gamePlayer._0024Kxd(_1.Id, list, dateTime);
 		}
 		if (EventOnGiftStoreItemExchangeAck != null)
 		{
@@ -19257,23 +19257,23 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (EventOnNewMarqueeNtf != null)
 		{
-			EventOnNewMarqueeNtf(PBTransformer._0024CcB(_1.MarqueueInfo));
+			EventOnNewMarqueeNtf(PBTransformer._0024qcB(_1.MarqueueInfo));
 		}
 	}
 
 	private void OnMessage(GMCmdAck _1)
 	{
-		DebugUtility._0024Odb("Receive GMCmdAck cmd={0} errcode={1}", _1.Cmd, _1.Result);
-		CommandLineCore.Print($"GMCmdAck cmd:{_1.Cmd},result:({_1.Result}){ConfigDataUtils._0024lGb(_1.Result)}");
+		DebugUtility._0024qdb("Receive GMCmdAck cmd={0} errcode={1}", _1.Cmd, _1.Result);
+		CommandLineCore.Print($"GMCmdAck cmd:{_1.Cmd},result:({_1.Result}){ConfigDataUtils._0024NGb(_1.Result)}");
 		if (_1.Result == 0)
 		{
 			List<BagItem> _2 = new List<BagItem>();
 			foreach (string item in _1.SuccessCmd)
 			{
-				m_gamePlayer._0024qPD(item, out var _, out _2);
+				m_gamePlayer._0024gvD(item, out var _, out _2);
 			}
-			_2 = PBTransformer._0024NVb(_1.outputs);
-			m_gamePlayer._0024LOd(_2);
+			_2 = PBTransformer._0024sVb(_1.outputs);
+			m_gamePlayer._0024Ptd(_2);
 			if (EventOnOutputBagItem != null)
 			{
 				EventOnOutputBagItem(_2);
@@ -19310,8 +19310,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (IGuildDataSection allD in m_guildContext.GetAllDS())
 			{
-				guildInfoGetReq.DataSectionIds.Add((int)allD._0024Azc());
-				guildInfoGetReq.DSClientVersions.Add(allD._0024ezc());
+				guildInfoGetReq.DataSectionIds.Add((int)allD._0024WdC());
+				guildInfoGetReq.DSClientVersions.Add(allD._0024aDC());
 			}
 		}
 		else
@@ -19337,7 +19337,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int item = 0;
 		if (m_guildContext != null)
 		{
-			item = m_guildContext.GetDS(_1)._0024ezc();
+			item = m_guildContext.GetDS(_1)._0024aDC();
 		}
 		guildInfoGetReq.DataSectionIds.Add((int)_1);
 		guildInfoGetReq.DSClientVersions.Add(item);
@@ -19857,9 +19857,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildCreateAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024BtD();
+			m_gamePlayer._0024tyD();
 			ulong guildId = _1.GuildInfo.BasicInfo.GuildId;
-			m_gamePlayer._0024ZSD(guildId);
+			m_gamePlayer._0024ryD(guildId);
 			BuildClientGuild(_1.GuildInfo);
 			OnUpdateSummaryGuildName();
 		}
@@ -19893,7 +19893,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildAnnounceModifyAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024dWc(m_gamePlayer._0024jpd(), m_gamePlayer._0024PeD(), _1.Announce, out var _);
+			m_gamePlayer._0024mxd()?._0024zAC(m_gamePlayer._0024nTd(), m_gamePlayer._0024ojD(), _1.Announce, out var _);
 		}
 		if (EventOnGuildAnnounceModifyAck != null)
 		{
@@ -19906,7 +19906,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GuildAnnounceModifyAck Result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			IGuild guild = m_gamePlayer._0024HSd();
+			IGuild guild = m_gamePlayer._0024mxd();
 			if (guild != null)
 			{
 				guild.OnGuildNameModify(_1.GuildName);
@@ -19932,7 +19932,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"Receive GuildJointNtf GuilId={_1.Guild.BasicInfo.GuildId}");
 		ulong guildId = _1.Guild.BasicInfo.GuildId;
-		m_gamePlayer._0024ZSD(guildId);
+		m_gamePlayer._0024ryD(guildId);
 		BuildClientGuild(_1.Guild);
 		OnUpdateSummaryGuildName();
 		if (EventOnGuildJointNtf != null)
@@ -19944,15 +19944,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnUpdateSummaryGuildName()
 	{
 		string guildName = GetGuildName();
-		m_gamePlayer._0024PSD(guildName);
+		m_gamePlayer._0024hyD(guildName);
 	}
 
 	private void OnMessage(GuildApproveApplyAck _1)
 	{
 		Debug.Log($"Receive GuildApproveApplyAck Result={_1.Result}");
-		if (m_gamePlayer._0024HSd() != null)
+		if (m_gamePlayer._0024mxd() != null)
 		{
-			m_gamePlayer._0024HSd()._0024Kxc(_1.ApplyUser);
+			m_gamePlayer._0024mxd()._0024GBC(_1.ApplyUser);
 		}
 		if (EventOnGuildApproveApplyAck != null)
 		{
@@ -19963,9 +19963,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildApproveAllApplyAck _1)
 	{
 		Debug.Log($"Receive GuildApproveAllApplyAck Result={_1.Result}");
-		if (m_gamePlayer._0024HSd() != null)
+		if (m_gamePlayer._0024mxd() != null)
 		{
-			m_gamePlayer._0024HSd()._0024lxc();
+			m_gamePlayer._0024mxd()._0024hBC();
 		}
 		if (EventOnGuildApproveAllApplyAck != null)
 		{
@@ -19976,9 +19976,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildRefuseApplyAck _1)
 	{
 		Debug.Log($"Receive GuildRefuseApplyAck Result={_1.Result}");
-		if (m_gamePlayer._0024HSd() != null)
+		if (m_gamePlayer._0024mxd() != null)
 		{
-			m_gamePlayer._0024HSd()._0024Kxc(_1.ApplyUser);
+			m_gamePlayer._0024mxd()._0024GBC(_1.ApplyUser);
 		}
 		if (EventOnGuildRefuseApplyAck != null)
 		{
@@ -19989,9 +19989,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildRefuseAllApplyAck _1)
 	{
 		Debug.Log($"Receive GuildRefuseAllApplyAck Result={_1.Result}");
-		if (m_gamePlayer._0024HSd() != null)
+		if (m_gamePlayer._0024mxd() != null)
 		{
-			m_gamePlayer._0024HSd()._0024lxc();
+			m_gamePlayer._0024mxd()._0024hBC();
 		}
 		if (EventOnGuildRefuseAllApplyAck != null)
 		{
@@ -20008,7 +20008,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<GuildSummaryInfo>();
 			foreach (ProGuildSummaryInfo guild in _1.GuildList)
 			{
-				list.Add(PBTransformer._0024CAB(guild));
+				list.Add(PBTransformer._0024iAB(guild));
 			}
 		}
 		if (EventOnGuildSearchAck != null)
@@ -20025,7 +20025,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<GuildSummaryInfo>();
 			foreach (ProGuildSummaryInfo guild in _1.GuildList)
 			{
-				list.Add(PBTransformer._0024CAB(guild));
+				list.Add(PBTransformer._0024iAB(guild));
 			}
 		}
 		Debug.Log($"Receive GuildRandomListAck Result={_1.Result} count={list?.Count ?? 0}");
@@ -20040,8 +20040,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildQuitAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024atD();
-			m_gamePlayer._0024iSd(null);
+			m_gamePlayer._0024RyD();
+			m_gamePlayer._0024Mxd(null);
 			m_guildContext = null;
 			OnUpdateSummaryGuildName();
 		}
@@ -20057,10 +20057,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024GXc(m_gamePlayer._0024PeD(), _1.MomentSeq, _1.DelegateMissionId, out var _);
-			m_gamePlayer._0024gtD();
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024mxd()?._0024CcC(m_gamePlayer._0024ojD(), _1.MomentSeq, _1.DelegateMissionId, out var _);
+			m_gamePlayer._0024XyD();
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnGuildAssistCooperateDelegateMissionAck != null)
 		{
@@ -20073,7 +20073,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildKickOutAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024Lxc(m_gamePlayer._0024PeD(), _1.TargetUserId, out var _);
+			m_gamePlayer._0024mxd()?._0024HBC(m_gamePlayer._0024ojD(), _1.TargetUserId, out var _);
 		}
 		if (EventOnGuildKickOutAck != null)
 		{
@@ -20084,8 +20084,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildKickOutNtf _1)
 	{
 		Debug.Log("Receive GuildKickOutNtf ");
-		m_gamePlayer._0024AtD();
-		m_gamePlayer._0024iSd(null);
+		m_gamePlayer._0024syD();
+		m_gamePlayer._0024Mxd(null);
 		m_guildContext = null;
 		OnUpdateSummaryGuildName();
 		if (EventOnGuildKickOutNtf != null)
@@ -20099,7 +20099,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildAppointAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024mxc(m_gamePlayer._0024PeD(), _1.TargetUserId, out var _);
+			m_gamePlayer._0024mxd()?._0024iBC(m_gamePlayer._0024ojD(), _1.TargetUserId, out var _);
 		}
 		if (EventOnGuildAppointAck != null)
 		{
@@ -20112,7 +20112,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildDismissAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024Mxc(m_gamePlayer._0024PeD(), _1.TargetUserId, out var _);
+			m_gamePlayer._0024mxd()?._0024IBC(m_gamePlayer._0024ojD(), _1.TargetUserId, out var _);
 		}
 		if (EventOnGuildDismissAck != null)
 		{
@@ -20125,7 +20125,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildDemiseAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024EWc(m_gamePlayer._0024PeD(), _1.TargetUserId, out var _);
+			m_gamePlayer._0024mxd()?._0024AbC(m_gamePlayer._0024ojD(), _1.TargetUserId, out var _);
 		}
 		if (EventOnGuildDemiseAck != null)
 		{
@@ -20138,7 +20138,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildCancelDemiseAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024fWc(m_gamePlayer._0024PeD(), out var _);
+			m_gamePlayer._0024mxd()?._0024bbC(m_gamePlayer._0024ojD(), out var _);
 		}
 		if (EventOnGuildCancelDemiseAck != null)
 		{
@@ -20151,7 +20151,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildImpeachAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024FWc(m_gamePlayer._0024PeD());
+			m_gamePlayer._0024mxd()?._0024BbC(m_gamePlayer._0024ojD());
 		}
 		if (EventOnGuildImpeachAck != null)
 		{
@@ -20164,11 +20164,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildSettingModifyAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			IGuild guild = m_gamePlayer._0024HSd();
+			IGuild guild = m_gamePlayer._0024mxd();
 			if (guild != null)
 			{
-				string text = m_gamePlayer._0024PeD();
-				guild._0024eWc(text, _1.AutoJoin, out var _);
+				string text = m_gamePlayer._0024ojD();
+				guild._0024abC(text, _1.AutoJoin, out var _);
 			}
 		}
 		if (EventOnGuildSettingModifyAck != null)
@@ -20182,7 +20182,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildExpeditionAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024GtD();
+			m_gamePlayer._0024yyD();
 		}
 		if (EventOnGuildExpeditionAck != null)
 		{
@@ -20193,7 +20193,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildMemberExpeditionNtf _1)
 	{
 		Debug.Log($"Receive GuildMemberExpeditionNtf MemberUserId={_1.UserId} Fight={_1.Fight} InstanceId={_1.ActivityInstanceId} BossId={_1.BossId}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (guild != null)
 		{
 			guild.OnGuildMemberExpeditionNtf(_1.UserId, _1.ActivityInstanceId, _1.BossId, _1.Fight, _1.ExpeditionCharacters);
@@ -20210,21 +20210,21 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024twc(m_gamePlayer._0024PeD(), _1.ActivityInstanceId, _1.BossId);
-			list = PBTransformer._0024NVb(_1.Rewards);
+			m_gamePlayer._0024mxd()?._0024pAC(m_gamePlayer._0024ojD(), _1.ActivityInstanceId, _1.BossId);
+			list = PBTransformer._0024sVb(_1.Rewards);
 			List<BagItem> list2 = new List<BagItem>();
 			foreach (BagItem item in list)
 			{
 				if (item.m_type == ItemType.ItemType_Currency && item.m_itemId == 6)
 				{
-					m_gamePlayer._0024FDD((CurrencyType)item.m_itemId, item.m_count, GameFunctionType.GameFunctionType_Guild, _1.ActivityInstanceId.ToString(), true);
+					m_gamePlayer._0024eID((CurrencyType)item.m_itemId, item.m_count, GameFunctionType.GameFunctionType_Guild, _1.ActivityInstanceId.ToString(), true);
 				}
 				else
 				{
 					list2.Add(item);
 				}
 			}
-			m_gamePlayer._0024LOd(list2);
+			m_gamePlayer._0024Ptd(list2);
 		}
 		if (EventOnGuildExpeditionGetRewardAck != null)
 		{
@@ -20238,10 +20238,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int arg = 0;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024gXc(m_gamePlayer._0024PeD(), _1.MomentSeq, out var _);
-			long num = m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2);
-			m_gamePlayer._0024FtD();
-			arg = (int)Math.Max(m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2) - num, 0L);
+			m_gamePlayer._0024mxd()?._0024ccC(m_gamePlayer._0024ojD(), _1.MomentSeq, out var _);
+			long num = m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2);
+			m_gamePlayer._0024xyD();
+			arg = (int)Math.Max(m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2) - num, 0L);
 		}
 		if (EventOnGuildAssistSharedDelegateMissionAck != null)
 		{
@@ -20255,21 +20255,21 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024Uxc(_1.MissionId, m_gamePlayer._0024PeD());
-			list = PBTransformer._0024NVb(_1.Rewards);
+			m_gamePlayer._0024mxd()?._0024QBC(_1.MissionId, m_gamePlayer._0024ojD());
+			list = PBTransformer._0024sVb(_1.Rewards);
 			List<BagItem> list2 = new List<BagItem>();
 			foreach (BagItem item in list)
 			{
 				if (item.m_type == ItemType.ItemType_Currency && item.m_itemId == 6)
 				{
-					m_gamePlayer._0024FDD((CurrencyType)item.m_itemId, item.m_count, GameFunctionType.GameFunctionType_Guild, _1.MissionId.ToString(), true);
+					m_gamePlayer._0024eID((CurrencyType)item.m_itemId, item.m_count, GameFunctionType.GameFunctionType_Guild, _1.MissionId.ToString(), true);
 				}
 				else
 				{
 					list2.Add(item);
 				}
 			}
-			m_gamePlayer._0024LOd(list2);
+			m_gamePlayer._0024Ptd(list2);
 		}
 		if (EventOnGuildMissionGetRewardAck != null)
 		{
@@ -20280,7 +20280,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildNewRedPointNtf _1)
 	{
 		Debug.Log($"Receive GuildNewRedPointNtf,id:{_1.RedPointInfo.GuildDataSectionId} type:{_1.RedPointInfo.RedPointType}");
-		GuildRedPointInfo guildRedPointInfo = PBTransformer._0024KAB(_1.RedPointInfo);
+		GuildRedPointInfo guildRedPointInfo = PBTransformer._0024qAB(_1.RedPointInfo);
 		HandleGuildRedPoint(guildRedPointInfo);
 		if (EventOnGuildNewRedPointNtf != null)
 		{
@@ -20293,8 +20293,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GuildDisbandAck Result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			string text = RankingListHelper._0024vkb(RankingListType.RankingListType_GuildBattlePower);
-			m_gamePlayer._0024AUd(text);
+			string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GuildBattlePower);
+			m_gamePlayer._0024Kzd(text);
 		}
 		if (EventOnGuildDisbandAck != null)
 		{
@@ -20305,12 +20305,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildDisbandNtf _1)
 	{
 		Debug.Log("Receive GuildDisbandNtf");
-		m_gamePlayer._0024htD();
-		m_gamePlayer._0024iSd(null);
+		m_gamePlayer._0024YyD();
+		m_gamePlayer._0024Mxd(null);
 		m_guildContext = null;
 		OnUpdateSummaryGuildName();
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_GuildBattlePower);
-		m_gamePlayer._0024AUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GuildBattlePower);
+		m_gamePlayer._0024Kzd(text);
 		if (EventOnGuildDisbandNtf != null)
 		{
 			EventOnGuildDisbandNtf();
@@ -20322,7 +20322,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GuildRecruitAck Result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024mWc(m_gamePlayer._0024PeD());
+			m_gamePlayer._0024mxd()?._0024ibC(m_gamePlayer._0024ojD());
 		}
 		if (EventOnGuildRecruitAck != null)
 		{
@@ -20342,8 +20342,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildInvitedNtf _1)
 	{
 		Debug.Log("Receive GuildInvitedNtf GuildId={0}", _1.Info.GuildId);
-		GuildInviteInfo guildInviteInfo = PBTransformer._0024MAB(_1.Info);
-		m_gamePlayer._0024jtD(guildInviteInfo);
+		GuildInviteInfo guildInviteInfo = PBTransformer._0024sAB(_1.Info);
+		m_gamePlayer._0024AYD(guildInviteInfo);
 		if (EventOnGuildInvitedNtf != null)
 		{
 			EventOnGuildInvitedNtf(guildInviteInfo);
@@ -20359,7 +20359,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<GuildSimpleInfo>();
 			foreach (ProGuildSimpleInfo guildInfo in _1.GuildInfos)
 			{
-				list.Add(PBTransformer._0024KdB(guildInfo));
+				list.Add(PBTransformer._0024ydB(guildInfo));
 			}
 		}
 		if (EventOnGetGuildSimpleInfoAck != null)
@@ -20372,7 +20372,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("Receive GuildInviteAcceptAck Result={0}", _1.Result);
 		bool flag = _1.Result == 0;
-		m_gamePlayer._0024ltD(flag, _1.GuildId);
+		m_gamePlayer._0024CYD(flag, _1.GuildId);
 		if (EventOnGuildInviteAcceptAck != null)
 		{
 			EventOnGuildInviteAcceptAck(_1.Result);
@@ -20384,7 +20384,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GuildInviteDeclineAck Result={0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LtD(_1.GuildId);
+			m_gamePlayer._0024dYD(_1.GuildId);
 		}
 		if (EventOnGuildInviteDeclineAck != null)
 		{
@@ -20410,12 +20410,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildTalentDonateAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			IGuild guild = m_gamePlayer._0024HSd();
+			IGuild guild = m_gamePlayer._0024mxd();
 			if (guild != null)
 			{
-				ItemInfo itemInfo = PBTransformer._0024PVb(_1.UsedItem);
-				guild.UpdateTalentLevelExp(_1.TalentID, _1.Level, _1.Experience, m_gamePlayer._0024PeD(), itemInfo.ItemType != ItemType.ItemType_Currency);
-				m_gamePlayer._0024qcD(itemInfo, GameFunctionType.GameFunctionType_GuildTalentDonate);
+				ItemInfo itemInfo = PBTransformer._0024uVb(_1.UsedItem);
+				guild.UpdateTalentLevelExp(_1.TalentID, _1.Level, _1.Experience, m_gamePlayer._0024ojD(), itemInfo.ItemType != ItemType.ItemType_Currency);
+				m_gamePlayer._0024OhD(itemInfo, GameFunctionType.GameFunctionType_GuildTalentDonate);
 			}
 		}
 		if (EventOnGuildTalentDonateAck != null)
@@ -20429,7 +20429,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildTalentSetRecommendationAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024dxc(_1.TalentID);
+			m_gamePlayer._0024mxd()?._0024zbC(_1.TalentID);
 		}
 		if (EventOnGuildTalentSetRecommendationAck != null)
 		{
@@ -20442,7 +20442,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildTalentCancelRecommendationAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?._0024dxc(0);
+			m_gamePlayer._0024mxd()?._0024zbC(0);
 		}
 		if (EventOnGuildTalentCancelRecommendationAck != null)
 		{
@@ -20455,7 +20455,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildTalentGetTodayItemAck Result={_1.Result} Index={_1.Index} CharIds={_1.CharIds.ToString('|')}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HSd()?.SaveExpeditionTeam(_1.Index, _1.CharIds);
+			m_gamePlayer._0024mxd()?.SaveExpeditionTeam(_1.Index, _1.CharIds);
 		}
 		if (EventOnGuildExpeditionTeamSaveAck != null)
 		{
@@ -20474,20 +20474,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProGuildAssistCooperateDelegateMissionAck successCooperateMission in _1.SuccessCooperateMissions)
 			{
-				List<BagItem> list3 = PBTransformer._0024NVb(successCooperateMission.Rewards);
+				List<BagItem> list3 = PBTransformer._0024sVb(successCooperateMission.Rewards);
 				list.AddRange(list3);
 				list2.Add(successCooperateMission.MomentSeq);
-				m_gamePlayer._0024HSd()?._0024GXc(m_gamePlayer._0024PeD(), successCooperateMission.MomentSeq, successCooperateMission.DelegateMissionId, out var _);
-				m_gamePlayer._0024gtD();
-				m_gamePlayer._0024LOd(list3);
+				m_gamePlayer._0024mxd()?._0024CcC(m_gamePlayer._0024ojD(), successCooperateMission.MomentSeq, successCooperateMission.DelegateMissionId, out var _);
+				m_gamePlayer._0024XyD();
+				m_gamePlayer._0024Ptd(list3);
 			}
 			foreach (ulong successSharedMission in _1.SuccessSharedMissions)
 			{
 				list2.Add(successSharedMission);
-				m_gamePlayer._0024HSd()?._0024gXc(m_gamePlayer._0024PeD(), successSharedMission, out var _);
-				long num2 = m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2);
-				m_gamePlayer._0024FtD();
-				num += (int)Math.Max(m_gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2) - num2, 0L);
+				m_gamePlayer._0024mxd()?._0024ccC(m_gamePlayer._0024ojD(), successSharedMission, out var _);
+				long num2 = m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2);
+				m_gamePlayer._0024xyD();
+				num += (int)Math.Max(m_gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2) - num2, 0L);
 			}
 		}
 		if (EventOnGuildAssistOneClickAck != null)
@@ -20504,10 +20504,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			GuildRedPointPushlishDelegateMissionInfo guildRedPointPushlishDelegateMissionInfo = _1 as GuildRedPointPushlishDelegateMissionInfo;
 			string pushlishUserId = guildRedPointPushlishDelegateMissionInfo.PushlishUserId;
-			IGuild guild = m_gamePlayer._0024HSd();
+			IGuild guild = m_gamePlayer._0024mxd();
 			if (guild != null)
 			{
-				GuildMemberInfo guildMemberInfo = guild._0024Jxc(pushlishUserId);
+				GuildMemberInfo guildMemberInfo = guild._0024FBC(pushlishUserId);
 				if (guildMemberInfo != null && guildMemberInfo.Summary != null)
 				{
 					AddGuildChatDelegateMissionMsg(guildRedPointPushlishDelegateMissionInfo.DelegateMissionId, guildMemberInfo.Summary);
@@ -20525,7 +20525,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	protected void AddGuildChatDelegateMissionMsg(int _1, UserSummary _1)
 	{
 		_1.Online = true;
-		if (ChatContentFactory._0024dGb(ChatContentType.GuildDelegateMission, ChatSrcType.PlayerSys, _1, GetCurrServerTime()) is ChatContentGuildDelegateMission chatContentGuildDelegateMission)
+		if (ChatContentFactory._0024FGb(ChatContentType.GuildDelegateMission, ChatSrcType.PlayerSys, _1, GetCurrServerTime()) is ChatContentGuildDelegateMission chatContentGuildDelegateMission)
 		{
 			chatContentGuildDelegateMission.DelegateMissionId = _1;
 			AddChatMsg(ChatChannelType.Guild, chatContentGuildDelegateMission);
@@ -20538,7 +20538,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			m_guildContext = new GuildContext(this);
 			m_guildContext.CreateGuildFromPB(_1);
-			m_gamePlayer._0024iSd(m_guildContext.GetGuild());
+			m_gamePlayer._0024Mxd(m_guildContext.GetGuild());
 		}
 		else
 		{
@@ -20549,14 +20549,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildMemberJoinNtf _1)
 	{
 		Debug.Log($"Receive GuildMemberJoinNtf");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (guild == null)
 		{
-			DebugUtility._0024pdb("GuildMemberJoinNtf Guild is null");
+			DebugUtility._0024Qdb("GuildMemberJoinNtf Guild is null");
 			return;
 		}
-		GuildMemberInfo guildMemberInfo = PBTransformer._0024AAB(_1.MemberInfo);
-		guild._0024pxc(guildMemberInfo);
+		GuildMemberInfo guildMemberInfo = PBTransformer._0024gAB(_1.MemberInfo);
+		guild._0024lBC(guildMemberInfo);
 		if (EventOnGuildMemberJoinNtf != null)
 		{
 			EventOnGuildMemberJoinNtf(guildMemberInfo);
@@ -20566,16 +20566,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildMemberQuitNtf _1)
 	{
 		Debug.Log($"Receive GuildMemberQuitNtf");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (guild == null)
 		{
-			DebugUtility._0024pdb("GuildMemberQuitNtf Guild is null");
+			DebugUtility._0024Qdb("GuildMemberQuitNtf Guild is null");
 			return;
 		}
-		GuildMemberInfo guildMemberInfo = guild._0024Jxc(_1.QuitUserId);
+		GuildMemberInfo guildMemberInfo = guild._0024FBC(_1.QuitUserId);
 		if (guildMemberInfo != null)
 		{
-			guild._0024Pxc(_1.QuitUserId, (GuildMemberQuitReasonType)_1.ReasonType);
+			guild._0024LBC(_1.QuitUserId, (GuildMemberQuitReasonType)_1.ReasonType);
 			if (EventOnGuildMemberQuitNtf != null)
 			{
 				EventOnGuildMemberQuitNtf(guildMemberInfo);
@@ -20586,22 +20586,22 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildDailyRefreshNtf _1)
 	{
 		Debug.Log($"Receive GuildDailyRefreshNtf");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (guild != null)
 		{
-			DateTime dateTime = m_gamePlayer._0024Jpd();
-			guild._0024IWc(dateTime);
+			DateTime dateTime = m_gamePlayer._0024NTd();
+			guild._0024EbC(dateTime);
 		}
 	}
 
 	private void OnMessage(GuildWeeklyRefreshNtf _1)
 	{
 		Debug.Log($"Receive GuildWeeklyRefreshNtf");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (guild != null)
 		{
-			DateTime dateTime = m_gamePlayer._0024Jpd();
-			guild._0024JWc(dateTime);
+			DateTime dateTime = m_gamePlayer._0024NTd();
+			guild._0024FbC(dateTime);
 		}
 	}
 
@@ -20698,7 +20698,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		GuildBattleSetDefFormationInfoReq guildBattleSetDefFormationInfoReq = new GuildBattleSetDefFormationInfoReq();
 		guildBattleSetDefFormationInfoReq.Index = _1;
-		guildBattleSetDefFormationInfoReq.SetDefFormationInfo = PBTransformer._0024uaB(_1);
+		guildBattleSetDefFormationInfoReq.SetDefFormationInfo = PBTransformer._0024ZaB(_1);
 		if (!m_networkClient.SendMessage(guildBattleSetDefFormationInfoReq))
 		{
 			Debug.LogError("SendMessage send SendGuildBattleSetDefFormationInfoReq fail");
@@ -20782,10 +20782,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("SendMessage SendGuildBattleSimulateAttackFormationFinishReq AttackIdx={0}", _1);
 		GuildBattleSimulateAttackFormationFinishReq guildBattleSimulateAttackFormationFinishReq = new GuildBattleSimulateAttackFormationFinishReq();
 		guildBattleSimulateAttackFormationFinishReq.AttackIdx = _1;
-		guildBattleSimulateAttackFormationFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		guildBattleSimulateAttackFormationFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			guildBattleSimulateAttackFormationFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			guildBattleSimulateAttackFormationFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -20825,10 +20825,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		guildBattleAttackFormationFinishReq.TargetGuildId = _1;
 		guildBattleAttackFormationFinishReq.AttackIdx = _1;
 		guildBattleAttackFormationFinishReq.TeamIdx = _1;
-		guildBattleAttackFormationFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		guildBattleAttackFormationFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			guildBattleAttackFormationFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			guildBattleAttackFormationFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -20867,11 +20867,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			LibraryId = _1,
 			TeamIndex = _1,
-			Record = PBTransformer._0024YVb(_1)
+			Record = PBTransformer._0024dwb(_1)
 		};
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			guildBattlePveFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			guildBattlePveFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -20986,7 +20986,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleApplyAck _1)
 	{
 		Debug.Log($"Receive GuildBattleApplyAck Result={_1.Result} ApplyOrCancel={_1.ApplyOrCancel}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0)
 		{
 			guild?.OnGuildBattleApplyAck(_1.ApplyOrCancel);
@@ -21000,7 +21000,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleSetAutoApplyAck _1)
 	{
 		Debug.Log($"Receive GuildBattleSetAutoApplyAck Result={_1.Result} Auto={_1.Auto}, IsApply={_1.IsApply}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0)
 		{
 			guild?.OnGuildBattleSetAutoApplyAck(_1.Auto, _1.IsApply);
@@ -21014,14 +21014,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleSetDefFormationInfoAck _1)
 	{
 		Debug.Log($"Receive GuildBattleSetDefFormationInfoAck Result={_1.Result}");
-		GuildBattleDefFormationSimpleInfo guildBattleDefFormationSimpleInfo = PBTransformer._0024qaB(_1.SimpleInfo);
-		IGuild guild = m_gamePlayer._0024HSd();
+		GuildBattleDefFormationSimpleInfo guildBattleDefFormationSimpleInfo = PBTransformer._0024VaB(_1.SimpleInfo);
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
 			guild.OnGuildBattleSetDefFormationInfoAck(guildBattleDefFormationSimpleInfo);
 			if (_1.SetDefFormationInfo != null)
 			{
-				m_gamePlayer._0024eVD(PBTransformer._0024UaB(_1.SetDefFormationInfo));
+				m_gamePlayer._0024VAe(PBTransformer._0024aAB(_1.SetDefFormationInfo));
 			}
 		}
 		if (EventOnGuildBattleSetDefFormationInfoAck != null)
@@ -21035,11 +21035,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GuildBattleViewDefFormationInfoAck Result={_1.Result}");
 		List<GuildBattleDefFormationSimpleInfo> list = null;
 		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = null;
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
-			list = PBTransformer._0024raB(_1.InfoList);
-			guildBattleAttackIndexInfo = PBTransformer._0024vaB(_1.AttackIndexInfo);
+			list = PBTransformer._0024WaB(_1.InfoList);
+			guildBattleAttackIndexInfo = PBTransformer._0024AAB(_1.AttackIndexInfo);
 			guild.OnGuildBattleDefFormationInfoGetAck(_1.TargetGuildId, guildBattleAttackIndexInfo, list);
 		}
 		if (EventOnGuildBattleViewDefFormationInfoAck != null)
@@ -21051,7 +21051,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleResetDefFormationInfoAck _1)
 	{
 		Debug.Log($"Receive GuildBattleResetDefFormationInfoAck Result={_1.Result} Index={_1.Index}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0)
 		{
 			guild?.OnGuildBattleResetDefFormationInfoAck(_1.Index);
@@ -21065,7 +21065,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleSwapDefFormationIndexAck _1)
 	{
 		Debug.Log($"Receive GuildBattleSwapDefFormationIndexAck Result={_1.Result} FromIndex={_1.FromIndex}, ToIndex={_1.ToIndex}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0)
 		{
 			guild?.OnGuildBattleSwapDefFormationIndexAck(_1.FromIndex, _1.ToIndex);
@@ -21080,10 +21080,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"Receive GuildBattleOrderDefFormationAck Result={_1.Result}");
 		List<GuildBattleDefFormationSimpleInfo> list = null;
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
-			list = PBTransformer._0024raB(_1.InfoList);
+			list = PBTransformer._0024WaB(_1.InfoList);
 			guild.OnGuildBattleOrderDefFormationAck(list);
 		}
 		if (EventOnGuildBattleOrderDefFormationAck != null)
@@ -21095,16 +21095,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleSimulateAttackFormationStartAck _1)
 	{
 		Debug.Log($"Receive GuildBattleSimulateAttackFormationStartAck Result={_1.Result}, AttackIdx={_1.AttackIdx}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
 			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = null;
 			if (_1.BattleInfo != null)
 			{
-				guildBattleAttackBattleInfo = PBTransformer._0024xaB(_1.BattleInfo);
+				guildBattleAttackBattleInfo = PBTransformer._0024CAB(_1.BattleInfo);
 			}
-			m_gamePlayer._0024jSd(_1.AttackIdx, guildBattleAttackBattleInfo);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024Nxd(_1.AttackIdx, guildBattleAttackBattleInfo);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnGuildBattleSimulateAttackFormationStartAck != null)
 		{
@@ -21115,11 +21115,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleSimulateAttackFormationFinishAck _1)
 	{
 		Debug.Log($"Receive GuildBattleAttackFormationFinishAck Result={_1.Result}, AttackIdx={_1.AttackIdx} IsWin={_1.IsWin}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024JSd(_1.AttackIdx, battleRecord, _1.IsWin);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024oxd(_1.AttackIdx, battleRecord, _1.IsWin);
 		}
 		if (EventOnGuildBattleSimulateAttackFormationFinishAck != null)
 		{
@@ -21130,17 +21130,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleAttackFormationStartAck _1)
 	{
 		Debug.Log($"Receive GuildBattleAttackFormationStartAck Result={_1.Result}, TargetGuildId={_1.TargetGuildId}, TeamIdx={_1.TeamIdx}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
 			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = null;
 			if (_1.BattleInfo != null)
 			{
-				guildBattleAttackBattleInfo = PBTransformer._0024xaB(_1.BattleInfo);
+				guildBattleAttackBattleInfo = PBTransformer._0024CAB(_1.BattleInfo);
 				Debug.Log($"OnMessage GuildBattleAttackFormationStartAck AttackCrystalLostHpPercentList={guildBattleAttackBattleInfo.AttackIndexInfo.AttackCrystalLostHpPercentList.ToString(',')}");
 			}
-			m_gamePlayer._0024kSd(_1.TeamIdx, guildBattleAttackBattleInfo);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024Oxd(_1.TeamIdx, guildBattleAttackBattleInfo);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnGuildBattleAttackFormationStartAck != null)
 		{
@@ -21152,15 +21152,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"Receive GuildBattleAttackFormationFinishAck Result={_1.Result}, TargetGuildId={_1.TargetGuildId}, TeamIdx={_1.TeamIdx} IsWin={_1.IsWin} Score={_1.Score} AddSweepStorageCount={_1.AddSweepStorageCount}");
 		GuildBattleAttackFormationFinishInterfaceInfo _2 = null;
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
 			List<BagItem> list = new List<BagItem>();
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
 			List<int> list2 = new List<int>();
 			if (battleRecord != null)
 			{
@@ -21177,8 +21177,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 					break;
 				}
 			}
-			m_gamePlayer._0024KSd(_1.TargetGuildId, _1.TeamIdx, battleRecord, _1.IsWin, _1.AchievementIds, list, _1.AddSweepStorageCount, out _2);
-			guild.OnGuildBattleAttackFormationFinishAck(m_gamePlayer._0024PeD(), _1.Score, list2, _2);
+			m_gamePlayer._0024pxd(_1.TargetGuildId, _1.TeamIdx, battleRecord, _1.IsWin, _1.AchievementIds, list, _1.AddSweepStorageCount, out _2);
+			guild.OnGuildBattleAttackFormationFinishAck(m_gamePlayer._0024ojD(), _1.Score, list2, _2);
 			if (_1.Score > 0)
 			{
 				int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleScoreShowItem);
@@ -21192,7 +21192,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (_1.IsUseTeam)
 		{
-			m_gamePlayer._0024GVD();
+			m_gamePlayer._0024yAe();
 		}
 		if (EventOnGuildBattleAttackFormationFinishAck != null)
 		{
@@ -21203,16 +21203,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattlePveStartAck _1)
 	{
 		Debug.Log($"Receive GuildBattlePveStartAck Result={_1.Result}");
-		m_gamePlayer._0024HSd();
+		m_gamePlayer._0024mxd();
 		GuildBattlePVEBattleInfo guildBattlePVEBattleInfo = null;
 		if (_1.Result == 0)
 		{
 			if (_1.BattleInfo != null)
 			{
-				guildBattlePVEBattleInfo = PBTransformer._0024zaB(_1.BattleInfo);
+				guildBattlePVEBattleInfo = PBTransformer._0024EAB(_1.BattleInfo);
 			}
-			m_gamePlayer._0024lSd(_1.TeamIndex, guildBattlePVEBattleInfo);
-			m_gamePlayer._0024Ifd(_1.BeginInfo.RandomSeed);
+			m_gamePlayer._0024Pxd(_1.TeamIndex, guildBattlePVEBattleInfo);
+			m_gamePlayer._0024KJd(_1.BeginInfo.RandomSeed);
 		}
 		if (EventOnGuildBattlePveStartAck != null)
 		{
@@ -21224,15 +21224,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"Receive GuildBattlePveFinishAck Result={_1.Result}, LibraryId={_1.LibraryId}, LevelGroupId={_1.LevelGroupId}, TeamIdx={_1.TeamIdx} IsWin={_1.IsWin} Score={_1.Score} AddSweepStorageCount={_1.AddSweepStorageCount}");
 		GuildBattlePVEFinishInterfaceInfo guildBattlePVEFinishInterfaceInfo = null;
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0 && guild != null)
 		{
 			List<BagItem> list = new List<BagItem>();
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
 			List<int> list2 = new List<int>();
 			if (battleRecord != null)
 			{
@@ -21253,8 +21253,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			guildBattlePVEFinishInterfaceInfo.LibraryId = _1.LibraryId;
 			guildBattlePVEFinishInterfaceInfo.CurLevelGroupId = guild.GetCurPveLevelGroupId(_1.LibraryId);
 			guildBattlePVEFinishInterfaceInfo.NextLevelGroupId = _1.LevelGroupId;
-			m_gamePlayer._0024LSd(_1.TeamIdx, battleRecord, _1.IsWin, _1.AchievementIds, list, _1.AddSweepStorageCount, guildBattlePVEFinishInterfaceInfo);
-			guild.OnGuildBattlePVEFinishAck(m_gamePlayer._0024PeD(), _1.Score, list2, guildBattlePVEFinishInterfaceInfo);
+			m_gamePlayer._0024qxd(_1.TeamIdx, battleRecord, _1.IsWin, _1.AchievementIds, list, _1.AddSweepStorageCount, guildBattlePVEFinishInterfaceInfo);
+			guild.OnGuildBattlePVEFinishAck(m_gamePlayer._0024ojD(), _1.Score, list2, guildBattlePVEFinishInterfaceInfo);
 			if (_1.Score > 0)
 			{
 				int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleScoreShowItem);
@@ -21268,7 +21268,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (_1.IsUseTeam)
 		{
-			m_gamePlayer._0024GVD();
+			m_gamePlayer._0024yAe();
 		}
 		if (EventOnGuildBattlePveFinishAck != null)
 		{
@@ -21284,9 +21284,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.SeasonRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.SeasonRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.SeasonRewards));
 			}
-			m_gamePlayer._0024mSd(list);
+			m_gamePlayer._0024Qxd(list);
 		}
 		if (EventOnGuildBattleGetSeasonRewardAck != null)
 		{
@@ -21300,7 +21300,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BattleRecord arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024yVb(_1.Record);
+			arg = PBTransformer._0024Cwb(_1.Record);
 		}
 		if (EventOnGuildBattleGetBattleRecordAck != null)
 		{
@@ -21317,7 +21317,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<GuildBattleSeasonRecord>();
 			foreach (ProGuildBattleSeasonRecord record in _1.Records)
 			{
-				list.Add(PBTransformer._0024SAB(record));
+				list.Add(PBTransformer._0024yAB(record));
 			}
 		}
 		if (EventOnGuildBattleGetSeasonRecordAck != null)
@@ -21335,7 +21335,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<GuildBattleStageRecordInfo>();
 			foreach (ProGuildBattleStageRecordInfo record in _1.Records)
 			{
-				list.Add(PBTransformer._0024UAB(record));
+				list.Add(PBTransformer._0024abB(record));
 			}
 		}
 		if (EventOnGuildBattleGetStageRecordAck != null)
@@ -21347,7 +21347,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleUrgeAttackAck _1)
 	{
 		Debug.Log($"Receive GuildBattleUrgeAttackAck Result={_1.Result}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0)
 		{
 			guild?.OnGuildBattleUrgeAttackAck(_1.UserId);
@@ -21361,7 +21361,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleAutoUrgeAttackAck _1)
 	{
 		Debug.Log($"Receive GuildBattleAutoUrgeAttackAck Result={_1.Result}");
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0)
 		{
 			guild?.OnGuildBattleAutoUrgeAttackAck();
@@ -21389,7 +21389,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattleSetAttackInstructionAck _1)
 	{
 		LogDebugFormatEx("Receive GuildBattleSetAttackInstructionAck Result:{0} GuildId:{1} InstructionId:{2}", _1.Result, _1.GuildId, _1.InstructionId);
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		if (_1.Result == 0)
 		{
 			guild?.OnGuildBattleSetAttackInstructionAck(_1.GuildId, _1.InstructionId);
@@ -21419,13 +21419,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(GuildBattlePveSweepAck _1)
 	{
 		LogDebugFormatEx("Receive GuildBattlePveSweepAck Result:{0} LibraryId:{1} LevelGroupId:{2} TeamIndex:{3} Score:{4}", _1.Result, _1.LibraryId, _1.LevelGroupId, _1.TeamIndex, _1.Score);
-		IGuild guild = m_gamePlayer._0024HSd();
+		IGuild guild = m_gamePlayer._0024mxd();
 		List<BagItem> list = null;
 		if (_1.Result == 0 && guild != null)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			guild.OnGuildBattlePveSweepAck(m_gamePlayer._0024PeD(), _1.TeamIndex, _1.LibraryId, _1.LevelGroupId, _1.Score);
-			m_gamePlayer._0024oSd(_1.LevelGroupId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			guild.OnGuildBattlePveSweepAck(m_gamePlayer._0024ojD(), _1.TeamIndex, _1.LibraryId, _1.LevelGroupId, _1.Score);
+			m_gamePlayer._0024Sxd(_1.LevelGroupId, list);
 			if (_1.Score > 0)
 			{
 				int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleScoreShowItem);
@@ -21451,18 +21451,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(HalloweenDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("HalloweenDataSectionNtf Version:{0}", _1.Version);
+		DebugUtility._0024qdb("HalloweenDataSectionNtf Version:{0}", _1.Version);
 		m_halloweenDS.InitFromPB(_1);
 	}
 
 	public bool SendReceiveHalloweenGroupReward(int _1)
 	{
-		DebugUtility._0024Odb("SendReceiveHalloweenGroupReward GroupId:" + _1);
+		DebugUtility._0024qdb("SendReceiveHalloweenGroupReward GroupId:" + _1);
 		HalloweenReceiveGroupRewardReq halloweenReceiveGroupRewardReq = new HalloweenReceiveGroupRewardReq();
 		halloweenReceiveGroupRewardReq.GroupId = _1;
 		if (!SendMessage(halloweenReceiveGroupRewardReq))
 		{
-			DebugUtility._0024Odb("SendReceiveHalloweenGroupReward failed GroupId:" + _1);
+			DebugUtility._0024qdb("SendReceiveHalloweenGroupReward failed GroupId:" + _1);
 			return false;
 		}
 		return true;
@@ -21470,13 +21470,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(HalloweenReceiveGroupRewardAck _1)
 	{
-		DebugUtility._0024Odb("HalloweenReceiveGroupRewardAck Result:{0} GroupId:{1}", _1.Result, _1.GroupId);
+		DebugUtility._0024qdb("HalloweenReceiveGroupRewardAck Result:{0} GroupId:{1}", _1.Result, _1.GroupId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024bTD(_1.GroupId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024SYD(_1.GroupId);
 		}
 		if (EventOnReceiveHalloweenGroupReward != null)
 		{
@@ -21486,12 +21486,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendHalloweenBattleStartReq(int _1)
 	{
-		DebugUtility._0024Odb("SendHalloweenBattleStartReq LevelId:{0}", _1);
+		DebugUtility._0024qdb("SendHalloweenBattleStartReq LevelId:{0}", _1);
 		HalloweenBattleStartReq halloweenBattleStartReq = new HalloweenBattleStartReq();
 		halloweenBattleStartReq.LevelId = _1;
 		if (!SendMessage(halloweenBattleStartReq))
 		{
-			DebugUtility._0024Odb("SendHalloweenBattleStartReq failed LevelId:{0}", _1);
+			DebugUtility._0024qdb("SendHalloweenBattleStartReq failed LevelId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -21499,12 +21499,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(HalloweenBattleStartAck _1)
 	{
-		DebugUtility._0024Odb("HalloweenBattleStartAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
+		DebugUtility._0024qdb("HalloweenBattleStartAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024ZtD(_1.LevelId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024rYD(_1.LevelId);
 		}
 		if (EventOnHalloweenBattleStart != null)
 		{
@@ -21514,13 +21514,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendHalloweenBattleFinishReq(int _1, BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendHalloweenBattleFinishReq LevelId:{0}", _1);
+		DebugUtility._0024qdb("SendHalloweenBattleFinishReq LevelId:{0}", _1);
 		HalloweenBattleFinishReq halloweenBattleFinishReq = new HalloweenBattleFinishReq();
 		halloweenBattleFinishReq.LevelId = _1;
-		halloweenBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		halloweenBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			halloweenBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			halloweenBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -21528,7 +21528,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(halloweenBattleFinishReq))
 		{
-			DebugUtility._0024Odb("SendHalloweenBattleFinishReq failed LevelId:{0}", _1);
+			DebugUtility._0024qdb("SendHalloweenBattleFinishReq failed LevelId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -21536,14 +21536,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(HalloweenBattleFinishAck _1)
 	{
-		DebugUtility._0024Odb("HalloweenBattleStartAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
+		DebugUtility._0024qdb("HalloweenBattleStartAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024pSd(_1.IsWin, _1.LevelId, battleRecord);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024Txd(_1.IsWin, _1.LevelId, battleRecord);
 		}
 		if (EventOnHalloweenBattleFinish != null)
 		{
@@ -21801,7 +21801,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"SendMessage HomeMusicSongCompletedReq songResult:{JsonConvert.SerializeObject(_1)}");
 		HomeMusicSongCompletedReq homeMusicSongCompletedReq = new HomeMusicSongCompletedReq();
-		homeMusicSongCompletedReq.SongPlayResult = PBTransformer._0024EbB(_1);
+		homeMusicSongCompletedReq.SongPlayResult = PBTransformer._0024kbB(_1);
 		if (!m_networkClient.SendMessage(homeMusicSongCompletedReq))
 		{
 			Debug.LogError("SendMessage send HomeMusicSongCompletedReq fail");
@@ -21933,7 +21933,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage GiveHomeCharacterGiftReq characterId={_1} giftItemId={_1.m_itemId} count={_1.m_count}");
 		GiveHomeCharacterGiftReq giveHomeCharacterGiftReq = new GiveHomeCharacterGiftReq();
 		giveHomeCharacterGiftReq.CharacterId = _1;
-		giveHomeCharacterGiftReq.Gift = PBTransformer._0024nVb(_1);
+		giveHomeCharacterGiftReq.Gift = PBTransformer._0024RVb(_1);
 		if (!m_networkClient.SendMessage(giveHomeCharacterGiftReq))
 		{
 			Debug.LogError("SendMessage send GiveHomeCharacterGiftReq fail");
@@ -21986,7 +21986,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		homeAutoDataUpdateReq.FoodId = _1;
 		foreach (HomeAutoTravelData item in _1)
 		{
-			homeAutoDataUpdateReq.TravelDatas.Add(PBTransformer._0024PbB(item));
+			homeAutoDataUpdateReq.TravelDatas.Add(PBTransformer._0024vbB(item));
 		}
 		if (!m_networkClient.SendMessage(homeAutoDataUpdateReq))
 		{
@@ -22019,7 +22019,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive HomeBuildingUpgradeAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jVD(_1.BuildingId);
+			m_gamePlayer._0024Abe(_1.BuildingId);
 		}
 		if (EventOnHomeBuildingUpgradeAck != null)
 		{
@@ -22033,7 +22033,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024JVD(_1.BuildingId, out _2);
+			m_gamePlayer._0024bbe(_1.BuildingId, out _2);
 		}
 		if (EventOnHomeBuildingUpgradeCompleteAck != null)
 		{
@@ -22047,9 +22047,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.BackMaterials);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeBuildingUpgrade);
-			m_gamePlayer._0024KVD(_1.BuildingId);
+			list = PBTransformer._0024sVb(_1.BackMaterials);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeBuildingUpgrade);
+			m_gamePlayer._0024cbe(_1.BuildingId);
 		}
 		if (EventOnHomeBuildingUpgradeCancelAck != null)
 		{
@@ -22060,7 +22060,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnHomeBuildingPlantInfoUpdateNtf(HomeBuildingPlantInfoUpdateNtf _1)
 	{
 		Debug.Log("Receive HomeBuildingPlantInfoUpdateNtf");
-		m_gamePlayer._0024FwD(PBTransformer._0024dbB(_1.PlantInfos));
+		m_gamePlayer._0024xbe(PBTransformer._0024IbB(_1.PlantInfos));
 	}
 
 	private void OnHomePlantSeedAck(HomePlantSeedAck _1)
@@ -22077,8 +22077,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive HomePlantSeedAck Result={_1.Result} index={num} seedId={num2} buildingId={num3}");
 		if (_1.Result == 0)
 		{
-			List<PlantSeedEventInfo> list = new List<PlantSeedEventInfo>(PBTransformer._0024AbB(_1.Events));
-			m_gamePlayer._0024tSd(_1.PlantInfo.BuildingId, _1.PlantInfo.Index, _1.PlantInfo.SeedId, new DateTime(_1.PlantInfo.StartTime), new DateTime(_1.PlantInfo.RipenTime), list);
+			List<PlantSeedEventInfo> list = new List<PlantSeedEventInfo>(PBTransformer._0024gbB(_1.Events));
+			m_gamePlayer._0024Xxd(_1.PlantInfo.BuildingId, _1.PlantInfo.Index, _1.PlantInfo.SeedId, new DateTime(_1.PlantInfo.StartTime), new DateTime(_1.PlantInfo.RipenTime), list);
 		}
 		if (EventOnHomePlantSeedAck != null)
 		{
@@ -22091,13 +22091,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<int> list = new List<int>();
 		if (_1.Result == 0)
 		{
-			foreach (PlantInfo item in PBTransformer._0024dbB(_1.PlantInfos))
+			foreach (PlantInfo item in PBTransformer._0024IbB(_1.PlantInfos))
 			{
-				m_gamePlayer._0024tSd(item.BuildingId, item.Index, item.SeedId, new DateTime(item.StartTime), new DateTime(item.RipenTime), null);
+				m_gamePlayer._0024Xxd(item.BuildingId, item.Index, item.SeedId, new DateTime(item.StartTime), new DateTime(item.RipenTime), null);
 				list.Add(item.Index);
 			}
-			IEnumerable<PlantSeedEventInfo> enumerable = PBTransformer._0024AbB(_1.Events);
-			m_gamePlayer._0024TSd(_1.BuildingId, enumerable);
+			IEnumerable<PlantSeedEventInfo> enumerable = PBTransformer._0024gbB(_1.Events);
+			m_gamePlayer._0024yxd(_1.BuildingId, enumerable);
 		}
 		Debug.Log($"Receive HomePlantBatchSeedAck Result={_1.Result} buildingId={_1.BuildingId} seedId={_1.SeedId} index={JsonConvert.SerializeObject(list)}");
 		if (EventOnHomePlantBatchSeedAck != null)
@@ -22109,11 +22109,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnHomePlantCompleteAck(HomePlantCompleteAck _1)
 	{
 		Debug.Log($"Receive HomePlantCompleteAck Result={_1.Result} index={_1.Index} buildingId={_1.BuildingId}");
-		List<BagItem> list = PBTransformer._0024NVb(_1.Reward);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Reward);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomePlant);
-			m_gamePlayer._0024iwD(_1.BuildingId, _1.Index);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomePlant);
+			m_gamePlayer._0024Zbe(_1.BuildingId, _1.Index);
 		}
 		if (EventOnHomePlantCompleteAck != null)
 		{
@@ -22129,10 +22129,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProHomePlantRewardInfo plantRewardInfo in _1.PlantRewardInfos)
 			{
-				List<BagItem> list = PBTransformer._0024NVb(plantRewardInfo.Reward);
+				List<BagItem> list = PBTransformer._0024sVb(plantRewardInfo.Reward);
 				dictionary.set_Item(plantRewardInfo.Index, list);
-				m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomePlant);
-				m_gamePlayer._0024iwD(_1.BuildingId, plantRewardInfo.Index);
+				m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomePlant);
+				m_gamePlayer._0024Zbe(_1.BuildingId, plantRewardInfo.Index);
 			}
 		}
 		if (EventOnHomePlantBatchCompleteAck != null)
@@ -22147,9 +22147,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jwD(_1.BuildingId, _1.Index);
-			list = PBTransformer._0024NVb(_1.BackItems);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomePlant);
+			m_gamePlayer._0024ABe(_1.BuildingId, _1.Index);
+			list = PBTransformer._0024sVb(_1.BackItems);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomePlant);
 		}
 		if (EventOnHomePlantCancelAck != null)
 		{
@@ -22162,7 +22162,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive HomePlantSeedEventCompleteAck Result={_1.Result} index={_1.Index} eventId={_1.EventId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024KwD(_1.Index, _1.EventId);
+			m_gamePlayer._0024cBe(_1.Index, _1.EventId);
 		}
 		if (EventOnHomePlantSeedEventCompleteAck != null)
 		{
@@ -22179,17 +22179,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProHomePlantRewardInfo plantRewardInfo in _1.PlantRewardInfos)
 			{
-				List<BagItem> list2 = PBTransformer._0024NVb(plantRewardInfo.Reward);
+				List<BagItem> list2 = PBTransformer._0024sVb(plantRewardInfo.Reward);
 				dictionary.set_Item(plantRewardInfo.Index, list2);
-				m_gamePlayer._0024LOd(list2, GameFunctionType.GameFunctionType_HomePlant);
-				m_gamePlayer._0024iwD(_1.BuildingId, plantRewardInfo.Index);
+				m_gamePlayer._0024Ptd(list2, GameFunctionType.GameFunctionType_HomePlant);
+				m_gamePlayer._0024Zbe(_1.BuildingId, plantRewardInfo.Index);
 			}
 			foreach (int cancelIndex in _1.CancelIndexList)
 			{
-				m_gamePlayer._0024jwD(_1.BuildingId, cancelIndex);
+				m_gamePlayer._0024ABe(_1.BuildingId, cancelIndex);
 			}
-			list = PBTransformer._0024NVb(_1.BackItems);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomePlant);
+			list = PBTransformer._0024sVb(_1.BackItems);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomePlant);
 		}
 		if (EventOnHomeAutoAllMutexPlantCancelAck != null)
 		{
@@ -22202,7 +22202,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive UnlockFlowerPoolNodeAck Result={_1.Result} nodeId={_1.NodeId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024AwD(_1.NodeId);
+			m_gamePlayer._0024sbe(_1.NodeId);
 		}
 		if (EventOnUnlockFlowerPoolNodeAck != null)
 		{
@@ -22215,9 +22215,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive CancelUnlockFlowerPoolNodeAck Result={_1.Result} nodeId={_1.NodeId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(PBTransformer._0024NVb(_1.Materials));
+			m_gamePlayer._0024Ptd(PBTransformer._0024sVb(_1.Materials));
 			List<BagItem> _2 = null;
-			m_gamePlayer._0024cwD(out _2);
+			m_gamePlayer._0024Tbe(out _2);
 		}
 		if (EventOnCancelUnlockFlowerPoolNodeAck != null)
 		{
@@ -22228,7 +22228,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(UnlockFlowerPoolNodeCompletedNtf _1)
 	{
 		Debug.Log($"Receive UnlockFlowerPoolNodeCompletedNtf");
-		m_gamePlayer._0024bwD(_1.NodeId);
+		m_gamePlayer._0024Sbe(_1.NodeId);
 		if (EventOnUnlockFlowerPoolNodeCompleteNtf != null)
 		{
 			EventOnUnlockFlowerPoolNodeCompleteNtf();
@@ -22245,9 +22245,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				list.Add((HomeCookingSeasoningType)seasoningSequence);
 			}
-			m_gamePlayer._0024LOd(PBTransformer._0024NVb(_1.Products));
+			m_gamePlayer._0024Ptd(PBTransformer._0024sVb(_1.Products));
 			List<BagItem> _2 = null;
-			m_gamePlayer._0024DwD(_1.FoodId, _1.ChangeKnackVal, out _2, list);
+			m_gamePlayer._0024vbe(_1.FoodId, _1.ChangeKnackVal, out _2, list);
 		}
 		if (EventOnCompletedCookingAck != null)
 		{
@@ -22261,8 +22261,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			List<BagItem> _2 = null;
-			m_gamePlayer._0024EwD(_1.Id, _1.Count, out _2);
-			m_gamePlayer._0024LOd(PBTransformer._0024NVb(_1.Products));
+			m_gamePlayer._0024wbe(_1.Id, _1.Count, out _2);
+			m_gamePlayer._0024Ptd(PBTransformer._0024sVb(_1.Products));
 		}
 		if (EventOnAutoCookingAck != null)
 		{
@@ -22275,7 +22275,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive PutOnHomeSceneCustomizeObjectAck Result={_1.Result} PosType={_1.PosType} ObjectType={_1.ObjectType} ObjectId={_1.ObjectId} ");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024MVD((HomeSceneCustsomizePosType)_1.PosType, (HomeSceneCustsomizeObjectType)_1.ObjectType, _1.ObjectId, out var _);
+			m_gamePlayer._0024ebe((HomeSceneCustsomizePosType)_1.PosType, (HomeSceneCustsomizeObjectType)_1.ObjectType, _1.ObjectId, out var _);
 		}
 		if (EventOnPutOnHomeSceneCustomizeObjectAck != null)
 		{
@@ -22288,7 +22288,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive PutOffHomeSceneCustomizeObjectAck Result={_1.Result} PosType={_1.PosType}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nVD((HomeSceneCustsomizePosType)_1.PosType, out var _);
+			m_gamePlayer._0024Ebe((HomeSceneCustsomizePosType)_1.PosType, out var _);
 		}
 		if (EventOnPutOffHomeSceneCustomizeObjectAck != null)
 		{
@@ -22304,10 +22304,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (int item in _1.PosType)
 			{
-				m_gamePlayer._0024oVD((HomeSceneCustsomizePosType)item);
+				m_gamePlayer._0024Fbe((HomeSceneCustsomizePosType)item);
 			}
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnGetHomeSceneObjectGiftAck != null)
 		{
@@ -22318,7 +22318,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(HomeSceneObjectGiftRefreshNtf _1)
 	{
 		Debug.Log($"Receive HomeSceneObjectGiftRefreshNtf typs={_1.PosTypes}");
-		m_gamePlayer._0024NVD(_1.PosTypes);
+		m_gamePlayer._0024fbe(_1.PosTypes);
 	}
 
 	private void OnMessage(HomeMusicSongCompletedAck _1)
@@ -22327,10 +22327,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			MusicGameSongPlayResult musicGameSongPlayResult = PBTransformer._0024fbB(_1.SongPlayResult);
-			m_gamePlayer._0024qVD(musicGameSongPlayResult);
-			list = PBTransformer._0024NVb(_1.BagItems);
-			m_gamePlayer._0024LOd(list);
+			MusicGameSongPlayResult musicGameSongPlayResult = PBTransformer._0024KbB(_1.SongPlayResult);
+			m_gamePlayer._0024Hbe(musicGameSongPlayResult);
+			list = PBTransformer._0024sVb(_1.BagItems);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnHomeMusicSongCompletedAck != null)
 		{
@@ -22343,7 +22343,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SetHomeBgmSongAck Result={_1.Result} SongId={_1.SongId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024rVD(_1.SongId, out var _);
+			m_gamePlayer._0024Ibe(_1.SongId, out var _);
 		}
 		if (EventOnSetHomeBgmSongAck != null)
 		{
@@ -22356,7 +22356,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive HomeTravelStartAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qwD(PBTransformer._0024ibB(_1.TravelInfo), _1: true);
+			m_gamePlayer._0024HBe(PBTransformer._0024NbB(_1.TravelInfo), _1: true);
 		}
 		if (EventOnHomeTravelStartAck != null)
 		{
@@ -22367,7 +22367,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(HomeTravelCompleteNtf _1)
 	{
 		Debug.Log($"Receive HomeTravelCompleteNtf cityId={_1.CityId}");
-		m_gamePlayer._0024sSd(_1.CityId);
+		m_gamePlayer._0024Wxd(_1.CityId);
 	}
 
 	private void OnMessage(HomeTravelCompleteAck _1)
@@ -22376,10 +22376,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		HomeTravelHistoryInfo homeTravelHistoryInfo = null;
 		if (_1.Result == 0)
 		{
-			List<BagItem> list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeTravel);
-			homeTravelHistoryInfo = PBTransformer._0024obB(_1.TravelHistory);
-			m_gamePlayer._0024QSd(_1.CityId, _1.CityExp, _1.CharacterExp, homeTravelHistoryInfo);
+			List<BagItem> list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeTravel);
+			homeTravelHistoryInfo = PBTransformer._0024TbB(_1.TravelHistory);
+			m_gamePlayer._0024vxd(_1.CityId, _1.CityExp, _1.CharacterExp, homeTravelHistoryInfo);
 		}
 		if (EventOnHomeTravelCompleteAck != null)
 		{
@@ -22393,10 +22393,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		HomeTravelHistoryInfo homeTravelHistoryInfo = null;
 		if (_1.Result == 0)
 		{
-			List<BagItem> list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeTravel);
-			homeTravelHistoryInfo = PBTransformer._0024obB(_1.TravelHistory);
-			m_gamePlayer._0024rSd(_1.CityId, _1.CityExp, _1.CharacterExp, homeTravelHistoryInfo);
+			List<BagItem> list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeTravel);
+			homeTravelHistoryInfo = PBTransformer._0024TbB(_1.TravelHistory);
+			m_gamePlayer._0024Vxd(_1.CityId, _1.CityExp, _1.CharacterExp, homeTravelHistoryInfo);
 		}
 		if (EventOnHomeTravelCancelAck != null)
 		{
@@ -22410,9 +22410,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeTravel);
-			m_gamePlayer._0024RSd(PBTransformer._0024PYb(_1.CityExpDict), PBTransformer._0024PYb(_1.CityCharacterExpDict));
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeTravel);
+			m_gamePlayer._0024wxd(PBTransformer._0024vYb(_1.CityExpDict), PBTransformer._0024vYb(_1.CityCharacterExpDict));
 		}
 		if (EventOnHomeTravelCancelAllAck != null)
 		{
@@ -22426,9 +22426,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeTravel);
-			m_gamePlayer._0024rwD(_1.NoteId);
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeTravel);
+			m_gamePlayer._0024IBe(_1.NoteId);
 		}
 		if (EventOnGetHomeTravelNoteFullCollectionRewardAck != null)
 		{
@@ -22442,9 +22442,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeTravel);
-			m_gamePlayer._0024swD(_1.AchievementId);
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeTravel);
+			m_gamePlayer._0024JBe(_1.AchievementId);
 		}
 		if (EventOnGetHomeTravelAchievementRewardAck != null)
 		{
@@ -22462,7 +22462,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive HomeRecoverItemAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024vVD(_1.CharacterId, out var _);
+			m_gamePlayer._0024Mbe(_1.CharacterId, out var _);
 		}
 		if (EventOnRecoverItemAck != null)
 		{
@@ -22476,8 +22476,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024YSd(_1.Character, list, _1.Exp);
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024dXd(_1.Character, list, _1.Exp);
 		}
 		if (EventOnReceiveHomeDailyMissionRewardAck != null)
 		{
@@ -22490,7 +22490,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GiveHomeCharacterGiftAck Result={_1.Result} charId={_1.CharacterId} giftItemId={_1.Gift.ID} count={_1.Gift.Count}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024yVD(_1.CharacterId, PBTransformer._0024MVb(_1.Gift));
+			m_gamePlayer._0024Pbe(_1.CharacterId, PBTransformer._0024rVb(_1.Gift));
 		}
 		if (EventOnGiveHomeCharacterGiftAck != null)
 		{
@@ -22505,11 +22505,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeReputation);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeReputation);
 			foreach (int level in _1.Levels)
 			{
-				m_gamePlayer._0024ZVD(characterId, level);
+				m_gamePlayer._0024rbe(characterId, level);
 			}
 		}
 		if (EventOnReceiveHomeCharacterLevelRewardAck != null)
@@ -22523,18 +22523,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive HomeCharacterDailyMissionRefreshNtf");
 		foreach (ProHomeCharacterDailyMissionRefreshInfo refreshInfo in _1.RefreshInfos)
 		{
-			m_gamePlayer._0024wVD(refreshInfo.CharacterId, refreshInfo.NewMissionId, _1: false);
+			m_gamePlayer._0024Nbe(refreshInfo.CharacterId, refreshInfo.NewMissionId, _1: false);
 		}
 		foreach (ProHomeCharacterDailyMissionUpdateInfo forceUpdateInfo in _1.ForceUpdateInfos)
 		{
-			m_gamePlayer._0024wVD(forceUpdateInfo.CharacterId, forceUpdateInfo.NewMissionId, _1: true);
+			m_gamePlayer._0024Nbe(forceUpdateInfo.CharacterId, forceUpdateInfo.NewMissionId, _1: true);
 		}
 	}
 
 	private void OnMessage(HomeAddInitResourcesNtf _1)
 	{
 		Debug.Log($"Receive ProHomeAddInitResourcesNtf");
-		m_gamePlayer._0024LOd(PBTransformer._0024NVb(_1.Resources));
+		m_gamePlayer._0024Ptd(PBTransformer._0024sVb(_1.Resources));
 	}
 
 	private void OnMessage(HomeAutoOpenAck _1)
@@ -22543,7 +22543,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive HomeAutoOpenAck Result={_1.Result} time={dateTime}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024uSd(dateTime);
+			m_gamePlayer._0024Yxd(dateTime);
 		}
 		if (EventOnHomeAutoOpenAck != null)
 		{
@@ -22557,10 +22557,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeAuto);
-			m_gamePlayer._0024LOd(PBTransformer._0024NVb(_1.Cost), GameFunctionType.GameFunctionType_HomeAuto);
-			m_gamePlayer._0024USd();
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeAuto);
+			m_gamePlayer._0024Ptd(PBTransformer._0024sVb(_1.Cost), GameFunctionType.GameFunctionType_HomeAuto);
+			m_gamePlayer._0024zxd();
 		}
 		if (EventOnHomeAutoCloseAck != null)
 		{
@@ -22574,10 +22574,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeAuto);
-			m_gamePlayer._0024LOd(PBTransformer._0024NVb(_1.Cost), GameFunctionType.GameFunctionType_HomeAuto);
-			m_gamePlayer._0024vSd(PBTransformer._0024rbB(_1.AutoData));
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeAuto);
+			m_gamePlayer._0024Ptd(PBTransformer._0024sVb(_1.Cost), GameFunctionType.GameFunctionType_HomeAuto);
+			m_gamePlayer._0024Zxd(PBTransformer._0024WbB(_1.AutoData));
 		}
 		if (EventOnHomeAutoDataUpdateAck != null)
 		{
@@ -22591,10 +22591,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Reward);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_HomeAuto);
-			m_gamePlayer._0024LOd(PBTransformer._0024NVb(_1.Cost), GameFunctionType.GameFunctionType_HomeAuto);
-			m_gamePlayer._0024vSd(PBTransformer._0024rbB(_1.AutoData));
+			list = PBTransformer._0024sVb(_1.Reward);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_HomeAuto);
+			m_gamePlayer._0024Ptd(PBTransformer._0024sVb(_1.Cost), GameFunctionType.GameFunctionType_HomeAuto);
+			m_gamePlayer._0024Zxd(PBTransformer._0024WbB(_1.AutoData));
 		}
 		if (EventOnHomeAutoGetRewardAck != null)
 		{
@@ -22607,14 +22607,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<HomeTravelInfo> list = new List<HomeTravelInfo>();
 		foreach (ProHomeTravelInfo travelInfo in _1.TravelInfos)
 		{
-			list.Add(PBTransformer._0024ibB(travelInfo));
+			list.Add(PBTransformer._0024NbB(travelInfo));
 		}
-		m_gamePlayer._0024XSd(list);
+		m_gamePlayer._0024cXd(list);
 	}
 
 	private void OnMessage(HomeAutoExtraDataUpdateNtf _1)
 	{
-		m_gamePlayer._0024ySd(PBTransformer._0024PYb(_1.CityExpDict), PBTransformer._0024PYb(_1.CharacterExpDict));
+		m_gamePlayer._0024CXd(PBTransformer._0024vYb(_1.CityExpDict), PBTransformer._0024vYb(_1.CharacterExpDict));
 	}
 
 	private void OnMessage(HotSpringDataSectionNtf _1)
@@ -22641,7 +22641,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive HotSpringStartGameAck Result:{0} msg:{1}", _1.Result, _1);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Btd(_1.LevelId, _1.StartRandomSeed, _1.RandomRoles);
+			m_gamePlayer._0024gXd(_1.LevelId, _1.StartRandomSeed, _1.RandomRoles);
 		}
 		if (EventOnHotSpringStartGameAck != null)
 		{
@@ -22654,7 +22654,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		HotSpringFinishGameReq hotSpringFinishGameReq = new HotSpringFinishGameReq();
 		hotSpringFinishGameReq.LevelId = _1;
 		hotSpringFinishGameReq.StartRandomSeed = _1;
-		hotSpringFinishGameReq.Statistic = PBTransformer._0024ubB(_1);
+		hotSpringFinishGameReq.Statistic = PBTransformer._0024ZbB(_1);
 		if (!SendMessage(hotSpringFinishGameReq))
 		{
 			Debug.LogError("Send HotSpringFinishGameReq failed");
@@ -22669,8 +22669,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive HotSpringFinishGameAck Result:{0} msg:{1}", _1.Result, _1);
 		if (_1.Result == 0)
 		{
-			HotSpringGameStatisticInfo hotSpringGameStatisticInfo = PBTransformer._0024TbB(_1.Statistic);
-			m_gamePlayer._0024ctd(_1.LevelId, hotSpringGameStatisticInfo);
+			HotSpringGameStatisticInfo hotSpringGameStatisticInfo = PBTransformer._0024zbB(_1.Statistic);
+			m_gamePlayer._0024GXd(_1.LevelId, hotSpringGameStatisticInfo);
 		}
 		if (EventOnHotSpringFinishGameAck != null)
 		{
@@ -22695,7 +22695,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive HotSpringCancelGameAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ctd();
+			m_gamePlayer._0024hXd();
 		}
 		if (EventOnHotSpringCancelGameAck != null)
 		{
@@ -22723,8 +22723,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024dtd(_1.RoleId, _1.Index, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024HXd(_1.RoleId, _1.Index, list);
 		}
 		if (EventOnHotSpringGetRoleFeelingRewardAck != null)
 		{
@@ -22749,8 +22749,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive HotSpringGetBroadcastInfoAck Result:{0} msg:{1}", _1.Result, _1);
 		if (_1.Result == 0)
 		{
-			List<HotSpringBroadcastInfo> list = PBTransformer._0024UbB(_1.Infos);
-			m_gamePlayer._0024Dtd(list);
+			List<HotSpringBroadcastInfo> list = PBTransformer._0024aBB(_1.Infos);
+			m_gamePlayer._0024iXd(list);
 		}
 		if (EventOnHotSpringGetBroadcastInfoAck != null)
 		{
@@ -22763,7 +22763,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("SendMessage send JewelryPlanUpdateReq. charId={0} index={1} name={2}", _1.m_charId, _1.m_index, _1.m_name);
 		JewelryPlanUpdateReq jewelryPlanUpdateReq = new JewelryPlanUpdateReq
 		{
-			JewelryPlanInfo = PBTransformer._0024wbB(_1)
+			JewelryPlanInfo = PBTransformer._0024BBB(_1)
 		};
 		return SendMessage(jewelryPlanUpdateReq);
 	}
@@ -22791,8 +22791,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		JewelryPlanInfo jewelryPlanInfo = null;
 		if (_1.Result == 0)
 		{
-			jewelryPlanInfo = PBTransformer._0024VbB(_1.JewelryPlanInfo);
-			m_gamePlayer._0024ftd(jewelryPlanInfo);
+			jewelryPlanInfo = PBTransformer._0024bBB(_1.JewelryPlanInfo);
+			m_gamePlayer._0024JXd(jewelryPlanInfo);
 		}
 		if (EventOnJewelryPlanUpdateAck != null)
 		{
@@ -22805,7 +22805,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive JewelryPlanApplyAck. result={0} charId={1} index={2}", _1.Result, _1.CharId, _1.Index);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024gtd(_1.CharId, _1.Index);
+			m_gamePlayer._0024KXd(_1.CharId, _1.Index);
 		}
 		if (EventOnJewelryPlanApplyAck != null)
 		{
@@ -22839,9 +22839,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive JiuRuProBattleStartAck activityId:{0} level:{1} Result:{2}", _1.ActivityId, _1.Level, _1.Result);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024Gtd(_1.ActivityId, _1.Level, _1.AffixIds, _1.BattleSceneId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024lXd(_1.ActivityId, _1.Level, _1.AffixIds, _1.BattleSceneId);
 		}
 		if (EventOnJiuRuProBattleStartAck != null)
 		{
@@ -22855,10 +22855,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		JiuRuProBattleFinishReq jiuRuProBattleFinishReq = new JiuRuProBattleFinishReq();
 		jiuRuProBattleFinishReq.ActivityId = _1;
 		jiuRuProBattleFinishReq.Level = _1;
-		jiuRuProBattleFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		jiuRuProBattleFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			jiuRuProBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			jiuRuProBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -22872,9 +22872,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive JiuRuProBattleFinishAck activityId:{0} level:{1} Result:{2}", _1.ActivityId, _1.Level, _1.Result);
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024htd(_1.ActivityId, _1.Level, _1.TurnRound, _1.DiedChar, battleRecord, battleResultStatInfo);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024LXd(_1.ActivityId, _1.Level, _1.TurnRound, _1.DiedChar, battleRecord, battleResultStatInfo);
 		}
 		if (EventOnJiuRuProBattleFinishAck != null)
 		{
@@ -22902,7 +22902,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		_ = _1.Result;
 		if (EventOnJiuRuProBattleRecordInfoAck != null)
 		{
-			EventOnJiuRuProBattleRecordInfoAck(_1.Result, _1.UserId, PBTransformer._0024ybB(_1.CompletedInfo));
+			EventOnJiuRuProBattleRecordInfoAck(_1.Result, _1.UserId, PBTransformer._0024DBB(_1.CompletedInfo));
 		}
 	}
 
@@ -22930,8 +22930,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive JiuruCompanionBattleStartAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Htd(_1.LevelId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024mXd(_1.LevelId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnJiuruCompanionBattleStartAck != null)
 		{
@@ -22944,10 +22944,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Send JiuruCompanionBattleFinishReq LevelId:{0}", _1);
 		JiuruCompanionBattleFinishReq jiuruCompanionBattleFinishReq = new JiuruCompanionBattleFinishReq();
 		jiuruCompanionBattleFinishReq.LevelId = _1;
-		jiuruCompanionBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		jiuruCompanionBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			jiuruCompanionBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			jiuruCompanionBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -22967,10 +22967,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			bool flag = battleRecord._0024Zeb(m_gamePlayer._0024PeD());
-			m_gamePlayer._0024itd(_1.LevelId, flag, list, _1.RewardDifficulties, battleRecord);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			bool flag = battleRecord._0024bEb(m_gamePlayer._0024ojD());
+			m_gamePlayer._0024MXd(_1.LevelId, flag, list, _1.RewardDifficulties, battleRecord);
 		}
 		if (EventOnJiuruCompanionBattleFinishAck != null)
 		{
@@ -22997,8 +22997,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024Itd(_1.LevelId, list, _1.RewardDifficulties);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024nXd(_1.LevelId, list, _1.RewardDifficulties);
 		}
 		if (EventOnJiuruCompanionSweepAck != null)
 		{
@@ -23023,7 +23023,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive JiuruCompanionResetAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jtd();
+			m_gamePlayer._0024NXd();
 		}
 		if (EventOnJiuruCompanionResetAck != null)
 		{
@@ -23053,10 +23053,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		jiuruTowerBattleFinishReq.TowerType = (int)_1;
 		jiuruTowerBattleFinishReq.LevelId = _1;
 		jiuruTowerBattleFinishReq.SubLevelId = _1;
-		jiuruTowerBattleFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		jiuruTowerBattleFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			jiuruTowerBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			jiuruTowerBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -23113,8 +23113,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive JiuruTowerBattleStartAck, Result={_1.Result}, TowerType={_1.TowerType} LevelId={_1.LevelId} SubLevelId={_1.SubLevelId} RandomSeed={num}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Mtd((JiuruTowerType)_1.TowerType, _1.LevelId, _1.SubLevelId);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024rXd((JiuruTowerType)_1.TowerType, _1.LevelId, _1.SubLevelId);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnJiuruTowerBattleStartAck != null)
 		{
@@ -23131,10 +23131,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<BagItem> list = new List<BagItem>();
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024ntd((JiuruTowerType)_1.TowerType, _1.LevelId, _1.SubLevelId, battleRecord, _1.IsWin, _1.AchievementIds, list, out _2);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024RXd((JiuruTowerType)_1.TowerType, _1.LevelId, _1.SubLevelId, battleRecord, _1.IsWin, _1.AchievementIds, list, out _2);
 		}
 		if (EventOnJiuruTowerBattleFinishAck != null)
 		{
@@ -23147,7 +23147,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive JiuruTowerResetSubLevelFormationAck, Result={_1.Result}, SubLevelId={_1.SubLevelId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ntd(_1.SubLevelId);
+			m_gamePlayer._0024sXd(_1.SubLevelId);
 		}
 		if (EventOnJiuruTowerResetSubLevelFormationAck != null)
 		{
@@ -23164,9 +23164,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<BagItem> list = new List<BagItem>();
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
-			m_gamePlayer._0024otd((JiuruTowerType)_1.TowerType, _1.MaterialIdx, list, out _2);
+			m_gamePlayer._0024SXd((JiuruTowerType)_1.TowerType, _1.MaterialIdx, list, out _2);
 		}
 		if (EventOnJiuruTowerSweepAck != null)
 		{
@@ -23176,11 +23176,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMailsGetReq()
 	{
-		DebugUtility._0024Odb("SendMailsGetReq");
+		DebugUtility._0024qdb("SendMailsGetReq");
 		MailsGetReq mailsGetReq = new MailsGetReq();
 		if (!SendMessage(mailsGetReq))
 		{
-			DebugUtility._0024Odb("SendMailsGetReq failed!");
+			DebugUtility._0024qdb("SendMailsGetReq failed!");
 			return false;
 		}
 		return true;
@@ -23188,12 +23188,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMailReadReq(ulong _1)
 	{
-		DebugUtility._0024Odb("SendMailReadReq InstanceId:" + _1);
+		DebugUtility._0024qdb("SendMailReadReq InstanceId:" + _1);
 		MailReadReq mailReadReq = new MailReadReq();
 		mailReadReq.InstanceId = _1;
 		if (!SendMessage(mailReadReq))
 		{
-			DebugUtility._0024Odb("SendMailReadReq InstanceId:" + _1);
+			DebugUtility._0024qdb("SendMailReadReq InstanceId:" + _1);
 			return false;
 		}
 		return true;
@@ -23201,12 +23201,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMailAttachmentsGetReq(ulong _1)
 	{
-		DebugUtility._0024Odb("SendMailAttachmentsGetReq InstanceId:" + _1);
+		DebugUtility._0024qdb("SendMailAttachmentsGetReq InstanceId:" + _1);
 		MailAttachmentGetReq mailAttachmentGetReq = new MailAttachmentGetReq();
 		mailAttachmentGetReq.InstanceId = _1;
 		if (!SendMessage(mailAttachmentGetReq))
 		{
-			DebugUtility._0024Odb("SendMailAttachmentsGetReq failed InstanceId:" + _1);
+			DebugUtility._0024qdb("SendMailAttachmentsGetReq failed InstanceId:" + _1);
 			return false;
 		}
 		return true;
@@ -23214,11 +23214,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMailAttachmentGetAllReq()
 	{
-		DebugUtility._0024Odb("SendMailAttachmentGetAllReq");
+		DebugUtility._0024qdb("SendMailAttachmentGetAllReq");
 		MailAttachmentGetAllReq mailAttachmentGetAllReq = new MailAttachmentGetAllReq();
 		if (!SendMessage(mailAttachmentGetAllReq))
 		{
-			DebugUtility._0024Odb("SendMailAttachmentGetAllReq failed!");
+			DebugUtility._0024qdb("SendMailAttachmentGetAllReq failed!");
 			return false;
 		}
 		return true;
@@ -23226,12 +23226,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendRemoveMailReq(List<ulong> _1)
 	{
-		DebugUtility._0024Odb("RemoveMail InstanceIds:" + _1.ToString('|'));
+		DebugUtility._0024qdb("RemoveMail InstanceIds:" + _1.ToString('|'));
 		MailRemoveReq mailRemoveReq = new MailRemoveReq();
 		mailRemoveReq.InstanceIds.AddRange(_1);
 		if (!SendMessage(mailRemoveReq))
 		{
-			DebugUtility._0024Odb("SendRemoveMailReq Failed");
+			DebugUtility._0024qdb("SendRemoveMailReq Failed");
 			return false;
 		}
 		return true;
@@ -23239,11 +23239,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendRemoveAllReadMailReq()
 	{
-		DebugUtility._0024Odb("SendRemoveAllReadMailReq:");
+		DebugUtility._0024qdb("SendRemoveAllReadMailReq:");
 		MailRemoveAllReadReq mailRemoveAllReadReq = new MailRemoveAllReadReq();
 		if (!SendMessage(mailRemoveAllReadReq))
 		{
-			DebugUtility._0024Odb("SendRemoveAllReadMailReq Failed");
+			DebugUtility._0024qdb("SendRemoveAllReadMailReq Failed");
 			return false;
 		}
 		return true;
@@ -23251,15 +23251,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MailDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive MailDataSectionNtf version:" + _1.Version);
+		DebugUtility._0024qdb("Receive MailDataSectionNtf version:" + _1.Version);
 		m_mailDS.InitFromPB(_1);
 	}
 
 	private void OnMessage(MailsGetAck _1)
 	{
-		List<Mail> list = PBTransformer._0024dBB(_1.Mails);
-		DebugUtility._0024Odb("Receive MailsGetAck:" + list.ToString('\n'));
-		m_gamePlayer._0024Otd(list);
+		List<Mail> list = PBTransformer._0024IBB(_1.Mails);
+		DebugUtility._0024qdb("Receive MailsGetAck:" + list.ToString('\n'));
+		m_gamePlayer._0024tXd(list);
 		if (EventOnMailsGetAck != null)
 		{
 			EventOnMailsGetAck();
@@ -23268,12 +23268,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MailAddNtf _1)
 	{
-		DebugUtility._0024Odb("Receive MailAddNtf");
+		DebugUtility._0024qdb("Receive MailAddNtf");
 		int _2 = 0;
 		foreach (ProMail mail in _1.Mails)
 		{
-			m_gamePlayer._0024nRD(PBTransformer._0024CBB(mail), out _2);
-			DebugUtility._0024Odb("InstanceId: " + mail.InstanceId);
+			m_gamePlayer._0024ExD(PBTransformer._0024iBB(mail), out _2);
+			DebugUtility._0024qdb("InstanceId: " + mail.InstanceId);
 		}
 		if (EventOnMailsChangedNtf != null)
 		{
@@ -23283,8 +23283,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MailReadAck _1)
 	{
-		DebugUtility._0024Odb("Receive MailReadAck InstanceId:{0} Result:{1}", _1.InstanceId, _1.Result);
-		if (_1.Result == 0 && !m_gamePlayer._0024ORD(_1.InstanceId, out var _))
+		DebugUtility._0024qdb("Receive MailReadAck InstanceId:{0} Result:{1}", _1.InstanceId, _1.Result);
+		if (_1.Result == 0 && !m_gamePlayer._0024gxD(_1.InstanceId, out var _))
 		{
 			Debug.LogError("m_gamePlayer.ReadMail failed");
 		}
@@ -23300,10 +23300,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024PRD(_1.InstanceId);
-			MailAttachmentInfo mailAttachmentInfo = PBTransformer._0024DBB(_1.Info);
+			m_gamePlayer._0024hxD(_1.InstanceId);
+			MailAttachmentInfo mailAttachmentInfo = PBTransformer._0024jBB(_1.Info);
 			list = mailAttachmentInfo.Attachment;
-			m_gamePlayer._0024mOd(list, mailAttachmentInfo.AddCurrencyRules);
+			m_gamePlayer._0024qtd(list, mailAttachmentInfo.AddCurrencyRules);
 		}
 		if (EventOnMailAttachmentsGetAck != null)
 		{
@@ -23316,18 +23316,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ptd();
+			m_gamePlayer._0024TXd();
 			foreach (ProMailAttachmentInfo info in _1.Infos)
 			{
-				MailAttachmentInfo mailAttachmentInfo = PBTransformer._0024DBB(info);
+				MailAttachmentInfo mailAttachmentInfo = PBTransformer._0024jBB(info);
 				if (list == null)
 				{
 					list = new List<BagItem>();
 				}
-				m_gamePlayer._0024mOd(mailAttachmentInfo.Attachment, mailAttachmentInfo.AddCurrencyRules);
+				m_gamePlayer._0024qtd(mailAttachmentInfo.Attachment, mailAttachmentInfo.AddCurrencyRules);
 				list.AddRange(mailAttachmentInfo.Attachment);
 			}
-			list = BagItemHelper._0024NKB(list);
+			list = BagItemHelper._0024MLB(list);
 		}
 		if (EventOnMailAttachmentGetAllAck != null)
 		{
@@ -23340,7 +23340,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive MailRemoveAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qtd(_1.RemoveSucessInstanceIds);
+			m_gamePlayer._0024UXd(_1.RemoveSucessInstanceIds);
 		}
 		if (EventOnRemoveMailAck != null)
 		{
@@ -23353,7 +23353,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive MailRemoveAllReadAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qRD(out var _);
+			m_gamePlayer._0024HxD(out var _);
 		}
 		if (EventOnRemoveAllReadMailAck != null)
 		{
@@ -23408,8 +23408,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(LoginQueueSignUpdateNtf _1)
 	{
 		DateTime dateTime = new DateTime(_1.expiredTime);
-		DebugUtility._0024Odb("Recv LoginQueueSignUpdateNtf, time={0} sign={1}", dateTime, _1.Sign);
-		LoginQueueTask._0024Jvb()._0024nvb(dateTime, _1.Sign);
+		DebugUtility._0024qdb("Recv LoginQueueSignUpdateNtf, time={0} sign={1}", dateTime, _1.Sign);
+		LoginQueueTask._0024ovb()._0024Rvb(dateTime, _1.Sign);
 	}
 
 	public bool SendMissionCompletedConfirmReq(int _1)
@@ -23480,24 +23480,24 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = null;
 		if (_1.Result == 0)
 		{
-			iLBGamePlayerProcessingMissionBase = m_gamePlayer._0024URD(_1.MissionConfigId);
-			m_gamePlayer._0024Rtd(_1.MissionConfigId);
-			list = PBTransformer._0024NVb(_1.Rewards);
+			iLBGamePlayerProcessingMissionBase = m_gamePlayer._0024mxD(_1.MissionConfigId);
+			m_gamePlayer._0024Byd(_1.MissionConfigId);
+			list = PBTransformer._0024sVb(_1.Rewards);
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1.MissionConfigId);
-			GameFunctionType gameFunctionType = m_gamePlayer._0024Qtd(configDataMissionInfo.MissionType);
-			m_gamePlayer._0024LOd(list, gameFunctionType);
+			GameFunctionType gameFunctionType = m_gamePlayer._0024Ayd(configDataMissionInfo.MissionType);
+			m_gamePlayer._0024Ptd(list, gameFunctionType);
 			if (_1.NoviceSpeedRewards != null)
 			{
-				list2 = PBTransformer._0024NVb(_1.NoviceSpeedRewards);
-				m_gamePlayer._0024LOd(list2, gameFunctionType);
+				list2 = PBTransformer._0024sVb(_1.NoviceSpeedRewards);
+				m_gamePlayer._0024Ptd(list2, gameFunctionType);
 			}
 		}
 		else
 		{
-			iLBGamePlayerProcessingMissionBase = m_gamePlayer._0024URD(_1.MissionConfigId);
+			iLBGamePlayerProcessingMissionBase = m_gamePlayer._0024mxD(_1.MissionConfigId);
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
-				Debug.LogError($"OnMissionCompletedConfirmAck, ConfigId:{iLBGamePlayerProcessingMissionBase._0024GBe()}, SeverTime Now:{m_gamePlayer._0024Jpd()} Statue:{iLBGamePlayerProcessingMissionBase._0024hBe()} Progress:{iLBGamePlayerProcessingMissionBase._0024HBe()}");
+				Debug.LogError($"OnMissionCompletedConfirmAck, ConfigId:{iLBGamePlayerProcessingMissionBase._0024SHe()}, SeverTime Now:{m_gamePlayer._0024NTd()} Statue:{iLBGamePlayerProcessingMissionBase._0024tHe()} Progress:{iLBGamePlayerProcessingMissionBase._0024THe()}");
 			}
 			else
 			{
@@ -23514,11 +23514,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"Receive MissionCompletedConfirmNtf, MissionConfigId={_1.MissionConfigId}");
 		List<BagItem> list = null;
-		m_gamePlayer._0024Rtd(_1.MissionConfigId);
-		list = PBTransformer._0024NVb(_1.Rewards);
+		m_gamePlayer._0024Byd(_1.MissionConfigId);
+		list = PBTransformer._0024sVb(_1.Rewards);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1.MissionConfigId);
-		GameFunctionType gameFunctionType = m_gamePlayer._0024Qtd(configDataMissionInfo.MissionType);
-		m_gamePlayer._0024LOd(list, gameFunctionType);
+		GameFunctionType gameFunctionType = m_gamePlayer._0024Ayd(configDataMissionInfo.MissionType);
+		m_gamePlayer._0024Ptd(list, gameFunctionType);
 	}
 
 	private void OnMessage(NoviceMissionReceiveRewardAck _1)
@@ -23527,8 +23527,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024std(_1.GroupId, _1.StageId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024cyd(_1.GroupId, _1.StageId, list);
 		}
 		if (EventOnNoviceMissionReceiveRewardAck != null)
 		{
@@ -23543,14 +23543,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024Ttd((MissionType)_1.MissionType, _1.MissionList);
-			GameFunctionType gameFunctionType = m_gamePlayer._0024Qtd((MissionType)_1.MissionType);
-			m_gamePlayer._0024LOd(list, gameFunctionType);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Dyd((MissionType)_1.MissionType, _1.MissionList);
+			GameFunctionType gameFunctionType = m_gamePlayer._0024Ayd((MissionType)_1.MissionType);
+			m_gamePlayer._0024Ptd(list, gameFunctionType);
 			if (_1.NoviceSpeedRewards != null)
 			{
-				list2 = PBTransformer._0024NVb(_1.NoviceSpeedRewards);
-				m_gamePlayer._0024LOd(list2);
+				list2 = PBTransformer._0024sVb(_1.NoviceSpeedRewards);
+				m_gamePlayer._0024Ptd(list2);
 			}
 		}
 		if (EventOnMissionCompletedAllConfirmAck != null)
@@ -23569,9 +23569,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<GlobalMissionInfo> list = new List<GlobalMissionInfo>();
 		foreach (ProGlobalMissionInfo info in _1.Infos)
 		{
-			list.Add(PBTransformer._0024HaB(info));
+			list.Add(PBTransformer._0024naB(info));
 		}
-		m_gamePlayer._0024vRD(list);
+		m_gamePlayer._0024MxD(list);
 	}
 
 	private void OnMessage(NoviceLevelMissionGetScoreRewardAck _1)
@@ -23580,8 +23580,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024utd(_1.Score, _1.IsFree, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024eyd(_1.Score, _1.IsFree, list);
 		}
 		if (EventOnNoviceLevelMissionGetScoreRewardAck != null)
 		{
@@ -23611,8 +23611,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024xtd(_1.Score, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024hyd(_1.Score, list);
 		}
 		if (EventOnDailyMissionGetScoreRewardAck != null)
 		{
@@ -23640,8 +23640,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024ttd(_1.GroupId, _1.Point, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024dyd(_1.GroupId, _1.Point, list);
 		}
 		if (EventOnNoviceMissionReceiveExtraRewardAck != null)
 		{
@@ -23657,12 +23657,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMotseStoryBattleStartReq(int _1)
 	{
-		DebugUtility._0024Odb("SendMotseStoryBattleStartReq LevelId:{0}", _1);
+		DebugUtility._0024qdb("SendMotseStoryBattleStartReq LevelId:{0}", _1);
 		MotseTheoryStoryBattleStartReq motseTheoryStoryBattleStartReq = new MotseTheoryStoryBattleStartReq();
 		motseTheoryStoryBattleStartReq.LevelId = _1;
 		if (!SendMessage(motseTheoryStoryBattleStartReq))
 		{
-			DebugUtility._0024Pdb("SendMotseStoryBattleStartReq failed");
+			DebugUtility._0024rdb("SendMotseStoryBattleStartReq failed");
 			return false;
 		}
 		return true;
@@ -23670,15 +23670,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(MotseTheoryStoryBattleStartAck _1)
 	{
-		DebugUtility._0024Odb("MotseTheoryStoryBattleStartAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
+		DebugUtility._0024qdb("MotseTheoryStoryBattleStartAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024quD(_1.LevelId);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024HZD(_1.LevelId);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnMotseStoryBattleStart != null)
 		{
@@ -23688,13 +23688,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMotseStoryBattleFinish(int _1, BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendMotseStoryBattleFinish LevelId:{0}", _1);
+		DebugUtility._0024qdb("SendMotseStoryBattleFinish LevelId:{0}", _1);
 		MotseTheoryStoryBattleFinishReq motseTheoryStoryBattleFinishReq = new MotseTheoryStoryBattleFinishReq();
 		motseTheoryStoryBattleFinishReq.LevelId = _1;
-		motseTheoryStoryBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		motseTheoryStoryBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			motseTheoryStoryBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			motseTheoryStoryBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -23702,7 +23702,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(motseTheoryStoryBattleFinishReq))
 		{
-			DebugUtility._0024Pdb("SendMotseStoryBattleFinish failed");
+			DebugUtility._0024rdb("SendMotseStoryBattleFinish failed");
 			return false;
 		}
 		return true;
@@ -23710,21 +23710,21 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(MotseTheoryStoryBattleFinishAck _1)
 	{
-		DebugUtility._0024Odb("MotseTheoryStoryBattleFinishAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
+		DebugUtility._0024qdb("MotseTheoryStoryBattleFinishAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		List<BagItem> list = null;
 		List<BagItem> list2 = null;
 		List<BagItem> list3 = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
-			list3 = PBTransformer._0024NVb(_1.TreasureRewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024LOd(list2);
-			m_gamePlayer._0024LOd(list3);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			bool flag = battleRecord._0024Zeb(m_gamePlayer._0024PeD());
-			m_gamePlayer._0024Xtd(flag, _1.LevelId, battleRecord);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
+			list3 = PBTransformer._0024sVb(_1.TreasureRewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024Ptd(list2);
+			m_gamePlayer._0024Ptd(list3);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			bool flag = battleRecord._0024bEb(m_gamePlayer._0024ojD());
+			m_gamePlayer._0024Hyd(flag, _1.LevelId, battleRecord);
 		}
 		if (EventOnMotseStoryBattleFinish != null)
 		{
@@ -23734,12 +23734,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMotseBossBattleStartReq(int _1)
 	{
-		DebugUtility._0024Odb("SendMotseBossBattleStartReq BossBattleId:{0}", _1);
+		DebugUtility._0024qdb("SendMotseBossBattleStartReq BossBattleId:{0}", _1);
 		MotseTheoryBossBattleStartReq motseTheoryBossBattleStartReq = new MotseTheoryBossBattleStartReq();
 		motseTheoryBossBattleStartReq.BossBattleId = _1;
 		if (!SendMessage(motseTheoryBossBattleStartReq))
 		{
-			DebugUtility._0024Pdb("SendMotseBossBattleStartReq failed");
+			DebugUtility._0024rdb("SendMotseBossBattleStartReq failed");
 			return false;
 		}
 		return true;
@@ -23747,12 +23747,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(MotseTheoryBossBattleStartAck _1)
 	{
-		DebugUtility._0024Odb("MotseTheoryBossBattleStartAck Result:{0} BossBattleId:{1}", _1.Result, _1.BossBattleId);
+		DebugUtility._0024qdb("MotseTheoryBossBattleStartAck Result:{0} BossBattleId:{1}", _1.Result, _1.BossBattleId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024RuD(_1.BossBattleId);
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024jZD(_1.BossBattleId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnMotseBossBattleStart != null)
 		{
@@ -23762,13 +23762,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMotseBossBattleFinishReq(int _1, BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendMotseBossBattleFinishReq BossBattleId:{0}", _1);
+		DebugUtility._0024qdb("SendMotseBossBattleFinishReq BossBattleId:{0}", _1);
 		MotseTheoryBossBattleFinishReq motseTheoryBossBattleFinishReq = new MotseTheoryBossBattleFinishReq();
 		motseTheoryBossBattleFinishReq.BossBattleId = _1;
-		motseTheoryBossBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		motseTheoryBossBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			motseTheoryBossBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			motseTheoryBossBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -23776,7 +23776,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(motseTheoryBossBattleFinishReq))
 		{
-			DebugUtility._0024Pdb("SendMotseBossBattleFinishReq failed");
+			DebugUtility._0024rdb("SendMotseBossBattleFinishReq failed");
 			return false;
 		}
 		return true;
@@ -23784,21 +23784,21 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(MotseTheoryBossBattleFinishAck _1)
 	{
-		DebugUtility._0024Odb("MotseTheoryBossBattleFinishAck Result:{0} BossBattleId:{1}", _1.Result, _1.BossBattleId);
+		DebugUtility._0024qdb("MotseTheoryBossBattleFinishAck Result:{0} BossBattleId:{1}", _1.Result, _1.BossBattleId);
 		List<BagItem> list = null;
 		List<BagItem> list2 = null;
 		List<BagItem> list3 = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.AchievementRewards);
-			list2 = PBTransformer._0024NVb(_1.TreasureRewards);
-			list3 = PBTransformer._0024NVb(_1.CommonRewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024LOd(list2);
-			m_gamePlayer._0024LOd(list3);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			bool flag = battleRecord._0024Zeb(m_gamePlayer._0024PeD());
-			m_gamePlayer._0024ytd(flag, _1.BossBattleId, battleRecord, _1.Score);
+			list = PBTransformer._0024sVb(_1.AchievementRewards);
+			list2 = PBTransformer._0024sVb(_1.TreasureRewards);
+			list3 = PBTransformer._0024sVb(_1.CommonRewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024Ptd(list2);
+			m_gamePlayer._0024Ptd(list3);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			bool flag = battleRecord._0024bEb(m_gamePlayer._0024ojD());
+			m_gamePlayer._0024iyd(flag, _1.BossBattleId, battleRecord, _1.Score);
 		}
 		if (EventOnMotseBossBattleFinish != null)
 		{
@@ -23808,12 +23808,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMotseReceiveScoreRewardReq(int _1)
 	{
-		DebugUtility._0024Odb("SendMotseReceiveScoreRewardReq id:{0}", _1);
+		DebugUtility._0024qdb("SendMotseReceiveScoreRewardReq id:{0}", _1);
 		MotseTheoryReceiveScoreRewardReq motseTheoryReceiveScoreRewardReq = new MotseTheoryReceiveScoreRewardReq();
 		motseTheoryReceiveScoreRewardReq.Id = _1;
 		if (!SendMessage(motseTheoryReceiveScoreRewardReq))
 		{
-			DebugUtility._0024Pdb("SendMotseReceiveScoreRewardReq failed");
+			DebugUtility._0024rdb("SendMotseReceiveScoreRewardReq failed");
 			return false;
 		}
 		return true;
@@ -23821,13 +23821,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(MotseTheoryReceiveScoreRewardAck _1)
 	{
-		DebugUtility._0024Odb("MotseTheoryReceiveScoreRewardAck Result:{0} Id:{1}", _1.Result, _1.Id);
+		DebugUtility._0024qdb("MotseTheoryReceiveScoreRewardAck Result:{0} Id:{1}", _1.Result, _1.Id);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024TuD(_1.Id);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024lZD(_1.Id);
 		}
 		if (EventOnMotseReceiveScoreReward != null)
 		{
@@ -23837,12 +23837,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMotseReceiveMissionScoreRewardReq(int _1)
 	{
-		DebugUtility._0024Odb("SendMotseReceiveMissionScoreRewardReq id:{0}", _1);
+		DebugUtility._0024qdb("SendMotseReceiveMissionScoreRewardReq id:{0}", _1);
 		MotseTheoryReceiveMissionScoreRewardReq motseTheoryReceiveMissionScoreRewardReq = new MotseTheoryReceiveMissionScoreRewardReq();
 		motseTheoryReceiveMissionScoreRewardReq.Id = _1;
 		if (!SendMessage(motseTheoryReceiveMissionScoreRewardReq))
 		{
-			DebugUtility._0024Pdb("MotseTheoryReceiveMissionScoreRewardReq failed");
+			DebugUtility._0024rdb("MotseTheoryReceiveMissionScoreRewardReq failed");
 			return false;
 		}
 		return true;
@@ -23850,13 +23850,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void OnMessage(MotseTheoryReceiveMissionScoreRewardAck _1)
 	{
-		DebugUtility._0024Odb("MotseTheoryReceiveMissionScoreRewardAck Result:{0} Id:{1}", _1.Result, _1.Id);
+		DebugUtility._0024qdb("MotseTheoryReceiveMissionScoreRewardAck Result:{0} Id:{1}", _1.Result, _1.Id);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024vuD(_1.Id);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024MZD(_1.Id);
 		}
 		if (EventOnMotseReceiveMissionScoreReward != null)
 		{
@@ -23866,20 +23866,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive MountainDataSectionNtf version:" + _1.Version);
+		DebugUtility._0024qdb("Receive MountainDataSectionNtf version:" + _1.Version);
 		m_mountainDS.InitFromPB(_1);
 	}
 
 	public bool SendMountainGetNodesReq(int _1 = 0)
 	{
-		DebugUtility._0024Odb("SendMountainGetNodesReq MountainId:" + _1);
+		DebugUtility._0024qdb("SendMountainGetNodesReq MountainId:" + _1);
 		MountainGetNodesReq mountainGetNodesReq = new MountainGetNodesReq
 		{
 			MountainId = _1
 		};
 		if (!SendMessage(mountainGetNodesReq))
 		{
-			DebugUtility._0024Pdb("SendMountainGetNodesReq failed MountainId:" + _1);
+			DebugUtility._0024rdb("SendMountainGetNodesReq failed MountainId:" + _1);
 			return false;
 		}
 		return true;
@@ -23887,24 +23887,24 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainGetNodesAck _1)
 	{
-		DebugUtility._0024Odb("Receive SendMountainGetNodesAck Result:{0} MountainId:{1}", _1.Result, _1.MountainId);
+		DebugUtility._0024qdb("Receive SendMountainGetNodesAck Result:{0} MountainId:{1}", _1.Result, _1.MountainId);
 		DateTime dateTime = new DateTime(_1.NextRefreshTime);
-		m_gamePlayer._0024eAD(dateTime);
+		m_gamePlayer._0024CFD(dateTime);
 		if (_1.Result == 0)
 		{
 			Queue<MountainBattleNodeInfo> queue = new Queue<MountainBattleNodeInfo>();
 			foreach (ProMountainBattleNodeInfo battle in _1.Battles)
 			{
-				MountainBattleNodeInfo item = PBTransformer._0024IBB(battle);
+				MountainBattleNodeInfo item = PBTransformer._0024wBB(battle);
 				queue.Enqueue(item);
 			}
 			Queue<MountainEventNodeInfo> queue2 = new Queue<MountainEventNodeInfo>();
 			foreach (ProMountainEventNodeInfo @event in _1.Events)
 			{
-				MountainEventNodeInfo item2 = PBTransformer._0024JBB(@event);
+				MountainEventNodeInfo item2 = PBTransformer._0024xBB(@event);
 				queue2.Enqueue(item2);
 			}
-			m_gamePlayer._0024Ztd(_1.MountainId, dateTime, queue, queue2);
+			m_gamePlayer._0024Jyd(_1.MountainId, dateTime, queue, queue2);
 		}
 		if (EventOnMountainGetNodes != null)
 		{
@@ -23914,14 +23914,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainEventNodeSelectIndexReq(int _1)
 	{
-		DebugUtility._0024Odb("SendMountainEventNodeSelectIndexReq SelectIndex:" + _1);
+		DebugUtility._0024qdb("SendMountainEventNodeSelectIndexReq SelectIndex:" + _1);
 		MountainEventNodeSelectIndexReq mountainEventNodeSelectIndexReq = new MountainEventNodeSelectIndexReq
 		{
 			SelectIndex = _1
 		};
 		if (!SendMessage(mountainEventNodeSelectIndexReq))
 		{
-			DebugUtility._0024Pdb("SendMountainEventNodeSelectIndexReq failed! SelectIndex:" + _1);
+			DebugUtility._0024rdb("SendMountainEventNodeSelectIndexReq failed! SelectIndex:" + _1);
 			return false;
 		}
 		return true;
@@ -23929,10 +23929,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainEventNodeSelectIndexAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainEventNodeSelectIndexAck Result:{0} SelectIndex:{1}", _1.Result, _1.SelectIndex);
+		DebugUtility._0024qdb("Receive MountainEventNodeSelectIndexAck Result:{0} SelectIndex:{1}", _1.Result, _1.SelectIndex);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024MtD(_1.SelectIndex);
+			m_gamePlayer._0024eYD(_1.SelectIndex);
 		}
 		if (EventOnMountainEventNodeSelectIndex != null)
 		{
@@ -23942,14 +23942,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainShopBuy(int _1)
 	{
-		DebugUtility._0024Odb("SendMountainShopBuy buyIndex:" + _1);
+		DebugUtility._0024qdb("SendMountainShopBuy buyIndex:" + _1);
 		MountainShopBuyReq mountainShopBuyReq = new MountainShopBuyReq
 		{
 			Index = _1
 		};
 		if (!SendMessage(mountainShopBuyReq))
 		{
-			DebugUtility._0024Pdb("SendMountainShopBuy failed! buyIndex:" + _1);
+			DebugUtility._0024rdb("SendMountainShopBuy failed! buyIndex:" + _1);
 			return false;
 		}
 		return true;
@@ -23957,13 +23957,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainShopBuyAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainShopBuyAck Result:{0} BuyIndex:{1}", _1.Result, _1.Index);
+		DebugUtility._0024qdb("Receive MountainShopBuyAck Result:{0} BuyIndex:{1}", _1.Result, _1.Index);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024ntD(_1.Index, list);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024EYD(_1.Index, list);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnMountainShopBuy != null)
 		{
@@ -23973,14 +23973,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainPray(int _1)
 	{
-		DebugUtility._0024Odb("SendMountainPray charId:" + _1);
+		DebugUtility._0024qdb("SendMountainPray charId:" + _1);
 		MountainPrayReq mountainPrayReq = new MountainPrayReq
 		{
 			CharId = _1
 		};
 		if (!SendMessage(mountainPrayReq))
 		{
-			DebugUtility._0024Pdb("SendMountainPray failed! charId:" + _1);
+			DebugUtility._0024rdb("SendMountainPray failed! charId:" + _1);
 			return false;
 		}
 		return true;
@@ -23988,10 +23988,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainPrayAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainPrayAck Result:{0} CharId:{1}", _1.Result, _1.CharId);
+		DebugUtility._0024qdb("Receive MountainPrayAck Result:{0} CharId:{1}", _1.Result, _1.CharId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024NtD(_1.CharId);
+			m_gamePlayer._0024fYD(_1.CharId);
 		}
 		if (EventOnMountainPray != null)
 		{
@@ -24001,11 +24001,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainLottery()
 	{
-		DebugUtility._0024Odb("SendMountainLottery");
+		DebugUtility._0024qdb("SendMountainLottery");
 		MountainLotteryReq mountainLotteryReq = new MountainLotteryReq();
 		if (!SendMessage(mountainLotteryReq))
 		{
-			DebugUtility._0024Pdb("SendMountainLottery failed!");
+			DebugUtility._0024rdb("SendMountainLottery failed!");
 			return false;
 		}
 		return true;
@@ -24013,13 +24013,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainLotteryAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainLotteryAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive MountainLotteryAck Result:{0}", _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024otD(list);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024FYD(list);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnMountainLottery != null)
 		{
@@ -24029,14 +24029,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainDialogEventReq(int _1)
 	{
-		DebugUtility._0024Odb("SendMountainDialogEventReq selectIndex:" + _1);
+		DebugUtility._0024qdb("SendMountainDialogEventReq selectIndex:" + _1);
 		MountainDialogEventReq mountainDialogEventReq = new MountainDialogEventReq
 		{
 			SelectIndex = _1
 		};
 		if (!SendMessage(mountainDialogEventReq))
 		{
-			DebugUtility._0024Pdb("SendMountainDialogFinishReq failed! selectIndex:" + _1);
+			DebugUtility._0024rdb("SendMountainDialogFinishReq failed! selectIndex:" + _1);
 			return false;
 		}
 		return true;
@@ -24044,13 +24044,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainDialogEventAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainDialogFinishAck Result:{0} SelectIndex:{1}", _1.Result, _1.SelectIndex);
+		DebugUtility._0024qdb("Receive MountainDialogFinishAck Result:{0} SelectIndex:{1}", _1.Result, _1.SelectIndex);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024ptD(list);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024GYD(list);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnMountainDialogEventAck != null)
 		{
@@ -24060,11 +24060,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainEventNodeFinishReq()
 	{
-		DebugUtility._0024Odb("SendMountainEventNodeFinishReq ");
+		DebugUtility._0024qdb("SendMountainEventNodeFinishReq ");
 		MountainEventNodeFinishReq mountainEventNodeFinishReq = new MountainEventNodeFinishReq();
 		if (!SendMessage(mountainEventNodeFinishReq))
 		{
-			DebugUtility._0024Pdb("SendMountainEventNodeFinishReq failed!");
+			DebugUtility._0024rdb("SendMountainEventNodeFinishReq failed!");
 			return false;
 		}
 		return true;
@@ -24072,10 +24072,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainEventNodeFinishAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainEventNodeFinishAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive MountainEventNodeFinishAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024QtD();
+			m_gamePlayer._0024iYD();
 		}
 		if (EventOnMountainCurEventNodeFinish != null)
 		{
@@ -24085,12 +24085,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainBattleBeforeSelectReq(MountainBattleBeforeChoice _1)
 	{
-		DebugUtility._0024Odb("SendMountainBattleBeforeSelectReq choice：" + _1);
+		DebugUtility._0024qdb("SendMountainBattleBeforeSelectReq choice：" + _1);
 		MountainBattleBeforeSelectReq mountainBattleBeforeSelectReq = new MountainBattleBeforeSelectReq();
 		mountainBattleBeforeSelectReq.SelectIndex = (int)_1;
 		if (!SendMessage(mountainBattleBeforeSelectReq))
 		{
-			DebugUtility._0024Pdb("SendMountainBattleBeforeSelectReq failed! choice:" + _1);
+			DebugUtility._0024rdb("SendMountainBattleBeforeSelectReq failed! choice:" + _1);
 			return false;
 		}
 		return true;
@@ -24099,13 +24099,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(MountainBattleBeforeSelectAck _1)
 	{
 		MountainBattleBeforeChoice selectIndex = (MountainBattleBeforeChoice)_1.SelectIndex;
-		DebugUtility._0024Odb("Receive MountainBattleBeforeSelectAck Result:{0}, Angry:{1} Choice:{2}", _1.Result, _1.Angry, selectIndex);
+		DebugUtility._0024qdb("Receive MountainBattleBeforeSelectAck Result:{0}, Angry:{1} Choice:{2}", _1.Result, _1.Angry, selectIndex);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024PtD(selectIndex, _1.Angry, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024hYD(selectIndex, _1.Angry, list);
 		}
 		if (EventOnMountainBattleBeforeSelect != null)
 		{
@@ -24115,14 +24115,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainBattleStartReq(int _1)
 	{
-		DebugUtility._0024Odb("SendMountainBattleStartReq useArtifact:" + _1);
+		DebugUtility._0024qdb("SendMountainBattleStartReq useArtifact:" + _1);
 		MountainBattleStartReq mountainBattleStartReq = new MountainBattleStartReq
 		{
 			UseArtifactId = _1
 		};
 		if (!SendMessage(mountainBattleStartReq))
 		{
-			DebugUtility._0024Pdb("SendMountainBattleStartReq failed! useArtifact:" + _1);
+			DebugUtility._0024rdb("SendMountainBattleStartReq failed! useArtifact:" + _1);
 			return false;
 		}
 		return true;
@@ -24130,13 +24130,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainBattleStartAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainBattleStartAck Result:{0} UseArtifact:{1}", _1.Result, _1.UseArtifactId);
+		DebugUtility._0024qdb("Receive MountainBattleStartAck Result:{0} UseArtifact:{1}", _1.Result, _1.UseArtifactId);
 		BattleBeginInfo battleBeginInfo = null;
 		if (_1.Result == 0)
 		{
-			battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024qtD(_1.UseArtifactId);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
+			battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024HYD(_1.UseArtifactId);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnMountainBattleStart != null)
 		{
@@ -24146,12 +24146,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendMountainBattleFinishReq(BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendMountainBattleFinishReq");
+		DebugUtility._0024qdb("SendMountainBattleFinishReq");
 		MountainBattleFinishReq mountainBattleFinishReq = new MountainBattleFinishReq();
-		mountainBattleFinishReq.BattleRecord = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		mountainBattleFinishReq.BattleRecord = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			mountainBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			mountainBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -24159,7 +24159,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(mountainBattleFinishReq))
 		{
-			DebugUtility._0024Pdb("SendMountainBattleFinishReq failed!");
+			DebugUtility._0024rdb("SendMountainBattleFinishReq failed!");
 			return false;
 		}
 		return true;
@@ -24167,17 +24167,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(MountainBattleFinishAck _1)
 	{
-		DebugUtility._0024Odb("Receive MountainBattleFinishAck Result:{0} IsWin:{1}", _1.Result, _1.IsWin);
+		DebugUtility._0024qdb("Receive MountainBattleFinishAck Result:{0} IsWin:{1}", _1.Result, _1.IsWin);
 		List<BagItem> list = null;
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			list2 = PBTransformer._0024NVb(_1.ExchangeRewards);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024LOd(list2);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024ztd(_1.IsWin, list, list2, battleRecord);
-			m_gamePlayer._0024LOd(list);
+			list2 = PBTransformer._0024sVb(_1.ExchangeRewards);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024Ptd(list2);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024jyd(_1.IsWin, list, list2, battleRecord);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnMountainBattleFinish != null)
 		{
@@ -24203,8 +24203,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024DTd(_1.CostEnergy, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Nyd(_1.CostEnergy, list);
 		}
 		if (EventOnMountainSweepAck != null)
 		{
@@ -24223,9 +24223,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log(string.Format("Receive OldRegionBattleStartAck, msg.Result={0},msg.LevelId={0} ", _1.Result, _1.LevelId));
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024XUD(_1.LevelId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024pae(_1.LevelId);
 		}
 		if (EventOnOldRegionBattleStartAck != null)
 		{
@@ -24243,17 +24243,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list4 = null;
 		if (_1.Result == 0 && copyId.HasValue)
 		{
-			list = PBTransformer._0024NVb(_1.FirstRewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list2);
-			list3 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list3);
-			list4 = PBTransformer._0024NVb(_1.TreasureRewards);
-			m_gamePlayer._0024LOd(list4);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024fTd(_1.IsWin, _1.LevelId, _1.Score, copyId.Value, battleRecord, battleResultStatInfo);
+			list = PBTransformer._0024sVb(_1.FirstRewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list2);
+			list3 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list3);
+			list4 = PBTransformer._0024sVb(_1.TreasureRewards);
+			m_gamePlayer._0024Ptd(list4);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024pyd(_1.IsWin, _1.LevelId, _1.Score, copyId.Value, battleRecord, battleResultStatInfo);
 		}
 		if (EventOnOldRegionBattleFinishAck != null)
 		{
@@ -24263,16 +24263,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(OldRegionSweepAck _1)
 	{
-		DebugUtility._0024Odb("Receive OldRegionSweepAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
+		DebugUtility._0024qdb("Receive OldRegionSweepAck Result:{0} LevelId:{1}", _1.Result, _1.LevelId);
 		List<BagItem> list = null;
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024gTd(_1.LevelId);
-			list = PBTransformer._0024NVb(_1.PassRewards);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024LOd(list2);
+			m_gamePlayer._0024qyd(_1.LevelId);
+			list = PBTransformer._0024sVb(_1.PassRewards);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024Ptd(list2);
 		}
 		if (EventOnOldRegionSweepAck != null)
 		{
@@ -24292,10 +24292,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		OldRegionBattleFinishReq oldRegionBattleFinishReq = new OldRegionBattleFinishReq();
 		oldRegionBattleFinishReq.LevelId = _1;
-		oldRegionBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		oldRegionBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			oldRegionBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			oldRegionBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -24307,12 +24307,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendOldRegionSweepReq(int _1)
 	{
-		DebugUtility._0024Odb("Send OldRegionSweepReq levelId:{0}", _1);
+		DebugUtility._0024qdb("Send OldRegionSweepReq levelId:{0}", _1);
 		OldRegionSweepReq oldRegionSweepReq = new OldRegionSweepReq();
 		oldRegionSweepReq.LevelId = _1;
 		if (!SendMessage(oldRegionSweepReq))
 		{
-			DebugUtility._0024Pdb("Send OldRegionSweepReq failed!");
+			DebugUtility._0024rdb("Send OldRegionSweepReq failed!");
 			return false;
 		}
 		return true;
@@ -24330,9 +24330,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024hTd((GameFunctionType)_1.GameFunctionType);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024ryd((GameFunctionType)_1.GameFunctionType);
 		}
 		if (EventOnOldWorldClassisWeeklyTreasureBoxGetAck != null)
 		{
@@ -24346,9 +24346,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
-			m_gamePlayer._0024HTd();
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_OldWorldClassicTruly);
+			m_gamePlayer._0024Ryd();
 		}
 		if (EventOnOldWorldClassisWeeklyCurrencyGetAck != null)
 		{
@@ -24432,12 +24432,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendWeChatOfficialAccountsFollowGainRewardReq()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_gamePlayer._0024fTD(OperationalActivityType.OperationalActivityType_WeChatOfficialAccountsFollow);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_gamePlayer._0024WYD(OperationalActivityType.OperationalActivityType_WeChatOfficialAccountsFollow);
 		if (iLBOperationalActivityBase != null)
 		{
-			return SendOperationalActivityGainRewardReq(iLBOperationalActivityBase._0024DCe(), 0);
+			return SendOperationalActivityGainRewardReq(iLBOperationalActivityBase._0024PIe(), 0);
 		}
-		DebugUtility._0024Pdb("WeChatOfficialAccountsFollow activity is not exists");
+		DebugUtility._0024rdb("WeChatOfficialAccountsFollow activity is not exists");
 		return false;
 	}
 
@@ -24602,19 +24602,19 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(OperationalActivityDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("OperationalActivityDataSectionNtf Version:{0}", _1.Version);
+		DebugUtility._0024qdb("OperationalActivityDataSectionNtf Version:{0}", _1.Version);
 		m_operationalActivityDS.InitFromPB(_1);
 	}
 
 	private void OnMessage(OperationalActivityGainRewardAck _1)
 	{
-		DebugUtility._0024Odb("Receive OperationalActivityGainRewardAck Result={0}", _1.Result);
+		DebugUtility._0024qdb("Receive OperationalActivityGainRewardAck Result={0}", _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024JTD(_1.InstanceId, _1.MissionIndex);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024bzD(_1.InstanceId, _1.MissionIndex);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnOperationalActivityGainRewardAck != null)
 		{
@@ -24624,16 +24624,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(OperationalActivityGainRewardBatchAck _1)
 	{
-		DebugUtility._0024Odb("Receive OperationalActivityGainRewardBatchAck Result={0}", _1.Result);
+		DebugUtility._0024qdb("Receive OperationalActivityGainRewardBatchAck Result={0}", _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
 			foreach (int missionIndex in _1.MissionIndexList)
 			{
-				m_gamePlayer._0024JTD(_1.InstanceId, missionIndex);
+				m_gamePlayer._0024bzD(_1.InstanceId, missionIndex);
 			}
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnOperationalActivityGainRewardBatchAck != null)
 		{
@@ -24643,10 +24643,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(AddNewOperationalActivityNtf _1)
 	{
-		DebugUtility._0024Odb("Receive AddNewOperationalActivityNtf ActivityId={0}", _1.info.OperationalActivityBasInfo.ActivityId);
-		OperationalActivityInfoBase operationalActivityInfoBase = PBTransformer._0024TBB(_1.info);
+		DebugUtility._0024qdb("Receive AddNewOperationalActivityNtf ActivityId={0}", _1.info.OperationalActivityBasInfo.ActivityId);
+		OperationalActivityInfoBase operationalActivityInfoBase = PBTransformer._0024hcB(_1.info);
 		ILBOperationalActivityBase _2 = null;
-		if (m_gamePlayer._0024iTd(operationalActivityInfoBase, out _2) && EventOnAddNewOperationalActivityNtf != null)
+		if (m_gamePlayer._0024syd(operationalActivityInfoBase, out _2) && EventOnAddNewOperationalActivityNtf != null)
 		{
 			EventOnAddNewOperationalActivityNtf(_2);
 		}
@@ -24654,9 +24654,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(OperationActivityUpdateNtf _1)
 	{
-		DebugUtility._0024Odb("Receive OperationActivityUpdateNtf ActivityId={0}", _1.info.ActivityId);
+		DebugUtility._0024qdb("Receive OperationActivityUpdateNtf ActivityId={0}", _1.info.ActivityId);
 		ILBOperationalActivityBase _2 = null;
-		if (m_gamePlayer._0024ITd(_1.info, out _2) && EventOnOperationalActivityUpdateNtf != null)
+		if (m_gamePlayer._0024Syd(_1.info, out _2) && EventOnOperationalActivityUpdateNtf != null)
 		{
 			EventOnOperationalActivityUpdateNtf(_2);
 		}
@@ -24664,15 +24664,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(RemoveSelfOperationActivityNtf _1)
 	{
-		DebugUtility._0024Odb("Receive RemoveSelfOperationActivityNtf ActivityId={0}", _1.ActivityId);
-		m_gamePlayer._0024HTD(_1.ActivityId, out var _);
+		DebugUtility._0024qdb("Receive RemoveSelfOperationActivityNtf ActivityId={0}", _1.ActivityId);
+		m_gamePlayer._0024zYD(_1.ActivityId, out var _);
 	}
 
 	private void OnMessage(WeChatOfficialAccountsFollowAck _1)
 	{
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jTd();
+			m_gamePlayer._0024tyd();
 		}
 		if (EventOnWeChatOfficialAccountsFollowAck != null)
 		{
@@ -24692,7 +24692,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024JTd(_1.surveyIndex);
+			m_gamePlayer._0024Tyd(_1.surveyIndex);
 		}
 		if (EventOnSurveyCommitAck != null)
 		{
@@ -24702,13 +24702,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TurntableOperationalActivityLotteryAck _1)
 	{
-		DebugUtility._0024Odb("Receive TurntableOperationalActivityLotteryAck AckResult={0} ActivityId={1} RewardId={2}", _1.Result, _1.ActivityId, _1.RewardId);
+		DebugUtility._0024qdb("Receive TurntableOperationalActivityLotteryAck AckResult={0} ActivityId={1} RewardId={2}", _1.Result, _1.ActivityId, _1.RewardId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024kTd(_1.ActivityId, _1.RewardId);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024uyd(_1.ActivityId, _1.RewardId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnTurntableOperationalActivityLotteryAck != null)
 		{
@@ -24723,7 +24723,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive GetRechargeBenefitRewardAck result = {result} InstanceId = {instanceId}");
 		if (result == 0)
 		{
-			m_gamePlayer._0024KTd(instanceId, PBTransformer._0024uBB(_1.ActivityInfo));
+			m_gamePlayer._0024Uyd(instanceId, PBTransformer._0024HcB(_1.ActivityInfo));
 		}
 		if (EventOnGetRechargeBenefitInfoAck != null)
 		{
@@ -24742,10 +24742,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (result == 0)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
-				m_gamePlayer._0024LOd(list);
+				list = PBTransformer._0024sVb(_1.Rewards);
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024lTd(instanceId);
+			m_gamePlayer._0024vyd(instanceId);
 		}
 		if (EventOnGetRechargeBenefitRewardAck != null)
 		{
@@ -24756,7 +24756,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(WebInfoShowControlUpdateNtf _1)
 	{
 		Debug.Log("Receive WebControlInfoUpdateNtf");
-		m_gamePlayer._0024LTd(PBTransformer._0024WBB(_1.WebInfo));
+		m_gamePlayer._0024Vyd(PBTransformer._0024kcB(_1.WebInfo));
 		if (EventOnWebInfoShowControlUpdateNtf != null)
 		{
 			EventOnWebInfoShowControlUpdateNtf();
@@ -24771,21 +24771,21 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.SignedReward != null && _1.SignedReward.Count > 0)
 			{
-				List<BagItem> list = PBTransformer._0024NVb(_1.SignedReward);
-				m_gamePlayer._0024LOd(list);
+				List<BagItem> list = PBTransformer._0024sVb(_1.SignedReward);
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024nTd(_1.InstanceId, _1.RewardIndex);
+			m_gamePlayer._0024xyd(_1.InstanceId, _1.RewardIndex);
 		}
 		if (EventBackFlowActivityDailySignAck != null)
 		{
-			List<BagItem> arg = PBTransformer._0024NVb(_1.SignedReward);
+			List<BagItem> arg = PBTransformer._0024sVb(_1.SignedReward);
 			EventBackFlowActivityDailySignAck(_1.Result, _1.SignedDays, arg);
 		}
 	}
 
 	private void OnMessage(BackFlowActivityStatusNtf _1)
 	{
-		m_gamePlayer._0024iTD(_1.Closed);
+		m_gamePlayer._0024ZYD(_1.Closed);
 		if (EventBackFlowActivityStatusNtf != null)
 		{
 			EventBackFlowActivityStatusNtf(_1.Closed);
@@ -24798,14 +24798,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.SignedReward != null && _1.SignedReward.Count > 0)
 			{
-				List<BagItem> list = PBTransformer._0024NVb(_1.SignedReward);
-				m_gamePlayer._0024LOd(list);
+				List<BagItem> list = PBTransformer._0024sVb(_1.SignedReward);
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024NTd(_1.InstanceId, _1.RewardIndex);
+			m_gamePlayer._0024Xyd(_1.InstanceId, _1.RewardIndex);
 		}
 		if (EventBackFlowActivityMissionRewardAck != null)
 		{
-			List<BagItem> arg = PBTransformer._0024NVb(_1.SignedReward);
+			List<BagItem> arg = PBTransformer._0024sVb(_1.SignedReward);
 			EventBackFlowActivityMissionRewardAck(_1.Result, arg);
 		}
 	}
@@ -24817,9 +24817,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SharingActivityReq result = {result} instanceId = {instanceId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024MTd(instanceId);
+			m_gamePlayer._0024Wyd(instanceId);
 		}
-		m_gamePlayer._0024JeD();
+		m_gamePlayer._0024ijD();
 		if (EventOnSharingActivityAck != null)
 		{
 			EventOnSharingActivityAck(result, instanceId);
@@ -24833,11 +24833,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive BackFlowActivityDailySignReq result = {result} instanceId = {instanceId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nTd(instanceId, _1.RewardIndex);
+			m_gamePlayer._0024xyd(instanceId, _1.RewardIndex);
 		}
 		if (EventBackFlowActivityDailySignAck != null)
 		{
-			List<BagItem> arg = PBTransformer._0024NVb(_1.SignedReward);
+			List<BagItem> arg = PBTransformer._0024sVb(_1.SignedReward);
 			EventBackFlowActivityDailySignAck(result, _1.SignedDays, arg);
 		}
 	}
@@ -24848,9 +24848,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_EnchantmentScrollSelect);
-			m_gamePlayer._0024oTd();
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_EnchantmentScrollSelect);
+			m_gamePlayer._0024yyd();
 		}
 		if (EventOnEnchantmentScrollSelectAck != null)
 		{
@@ -24864,9 +24864,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_EnchantmentScrollSelect);
-			m_gamePlayer._0024OTd(_1.SelectTimesRewardIndex);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_EnchantmentScrollSelect);
+			m_gamePlayer._0024Yyd(_1.SelectTimesRewardIndex);
 		}
 		if (EventOnEnchantmentScrollSelectReceiveRewardAck != null)
 		{
@@ -24880,9 +24880,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_GuildConvene);
-			m_gamePlayer._0024pTd(_1.RewardIndex);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_GuildConvene);
+			m_gamePlayer._0024zyd(_1.RewardIndex);
 		}
 		if (EventOnGuildConveneReceiveContributionRewardAck != null)
 		{
@@ -24895,7 +24895,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive ResidentOperationalActivityOpenAck result={_1.Result} activityId={_1.ActivityId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024PTd(_1.ActivityId);
+			m_gamePlayer._0024Zyd(_1.ActivityId);
 		}
 		if (EventOnResidentActivityOpenAck != null)
 		{
@@ -24921,9 +24921,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		if (result == 0)
 		{
-			m_gamePlayer._0024XvD();
-			list.AddRange(PBTransformer._0024NVb(_1.Rewards));
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024pAe();
+			list.AddRange(PBTransformer._0024sVb(_1.Rewards));
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnGetSpringFestivalFestiveLevelRewardAck != null)
 		{
@@ -24949,9 +24949,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		if (result == 0)
 		{
-			m_gamePlayer._0024nTD();
-			list.AddRange(PBTransformer._0024NVb(_1.Rewards));
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024EzD();
+			list.AddRange(PBTransformer._0024sVb(_1.Rewards));
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnGetSpringFestivalDecorateBoxRewardAck != null)
 		{
@@ -24963,8 +24963,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log($"Receive SpringFestivalPrayerMissionAcceptNtf result");
 		ILBGamePlayerProcessingMissionBase _2 = null;
-		m_gamePlayer._0024cSD(_1.MissionId, out _2, out var _, _1: false);
-		m_gamePlayer._0024qTD(_1.Day, _1.MissionId);
+		m_gamePlayer._0024TXD(_1.MissionId, out _2, out var _, _1: false);
+		m_gamePlayer._0024HzD(_1.Day, _1.MissionId);
 		if (EventOnSpringFestivalPrayerMissionAcceptNtf != null)
 		{
 			EventOnSpringFestivalPrayerMissionAcceptNtf();
@@ -24978,9 +24978,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		if (result == 0)
 		{
-			m_gamePlayer._0024PTD(_1: true);
-			list.AddRange(PBTransformer._0024NVb(_1.Rewards));
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024hzD(_1: true);
+			list.AddRange(PBTransformer._0024sVb(_1.Rewards));
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnGetSpringFestivalPrayerBoxAck != null)
 		{
@@ -25006,9 +25006,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		if (result == 0)
 		{
-			m_gamePlayer._0024xvD(_1.SongConfId, _1.Score, _1.Evaluation, _1.BlowCount, _1.BatterCount);
-			list.AddRange(PBTransformer._0024NVb(_1.BagItems));
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_SpringFestivalLionDance);
+			m_gamePlayer._0024OAe(_1.SongConfId, _1.Score, _1.Evaluation, _1.BlowCount, _1.BatterCount);
+			list.AddRange(PBTransformer._0024sVb(_1.BagItems));
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_SpringFestivalLionDance);
 		}
 		if (EventOnCompletedLionDanceAck != null)
 		{
@@ -25038,7 +25038,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		int result = _1.Result;
 		Debug.Log($"Receive CompletedMakeMoneyGameAck result = {result}");
-		List<BagItem> list = PBTransformer._0024NVb(_1.BagItems);
+		List<BagItem> list = PBTransformer._0024sVb(_1.BagItems);
 		if (result == 0)
 		{
 			Dictionary<int, int> dictionary = new Dictionary<int, int>();
@@ -25046,8 +25046,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.Add(item.Key, item.Value);
 			}
-			m_gamePlayer._0024svD(dictionary, _1.ScoreOffset);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_SpringFestivallMakeMoney);
+			m_gamePlayer._0024JAe(dictionary, _1.ScoreOffset);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_SpringFestivallMakeMoney);
 		}
 		if (EventOnCompletedMakeMoneyAck != null)
 		{
@@ -25061,9 +25061,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024vvD(_1.InstanceId, _1.Id, _1.Day);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024MAe(_1.InstanceId, _1.Id, _1.Day);
 		}
 		if (EventOnGetRechargeSignActivityRewardsAck != null)
 		{
@@ -25077,9 +25077,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024qTd(_1.InstanceId, _1.GiftId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024aYd(_1.InstanceId, _1.GiftId);
 		}
 		if (EventOnActivityGetFreeLinearGiftRewardsAck != null)
 		{
@@ -25093,9 +25093,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024QTd(_1.InstanceId, _1.RelatedId, (AccumulateSelectCardReceiveRewardType)_1.ReceiveRewardType);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024AYd(_1.InstanceId, _1.RelatedId, (AccumulateSelectCardReceiveRewardType)_1.ReceiveRewardType);
 		}
 		if (EventOnAccumulateSelectCardReceiveRewardsAck != null)
 		{
@@ -25122,12 +25122,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Items);
+			list = PBTransformer._0024sVb(_1.Items);
 			if (list != null && list.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_OperationalActivity);
+				m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_OperationalActivity);
 			}
-			m_gamePlayer._0024sTd(_1.InstanceId);
+			m_gamePlayer._0024cYd(_1.InstanceId);
 		}
 		if (EventOnCharacterSkinReClaimGetAck != null)
 		{
@@ -25137,9 +25137,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PVPLobbyBattleStartNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PVPLobbyBattleStartNtf, GameSessionId={0}", _1.GameSessionId);
-		m_gamePlayer._0024sfd(_1.GameSessionId);
-		GamePlayer._0024mpd(_1.GameSessionId);
+		DebugUtility._0024qdb("Receive PVPLobbyBattleStartNtf, GameSessionId={0}", _1.GameSessionId);
+		m_gamePlayer._0024uJd(_1.GameSessionId);
+		GamePlayer._0024qTd(_1.GameSessionId);
 		if (EventOnPVPLobbyGameStart != null)
 		{
 			EventOnPVPLobbyGameStart(_1.GameSessionId);
@@ -25169,7 +25169,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyTeamBoxSetAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Qud(_1.TeamId, _1.CharIds.ToList(), _1.SelectedReInforceIds.ToList());
+			m_gamePlayer._0024Azd(_1.TeamId, _1.CharIds.ToList(), _1.SelectedReInforceIds.ToList());
 		}
 		if (EventOnPVPLobbyTeamBoxSetAck != null)
 		{
@@ -25180,8 +25180,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(PVPLobbyRoomUpdateNtf _1)
 	{
 		Debug.Log("Receive PVPLobbyRoomUpdateNtf roomId:{0} state:{1} close:{2}", _1.RoomUpdate.RoomId, _1.RoomUpdate.RoomState, _1.RoomUpdate.RoomClosed);
-		PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024KcB(_1.RoomUpdate);
-		m_gamePlayer._0024RxD(pVPLobbyRoomUpdateState);
+		PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024ycB(_1.RoomUpdate);
+		m_gamePlayer._0024PCe(pVPLobbyRoomUpdateState);
 		if (EventOnPVPLobbyRoomUpdateNtf != null)
 		{
 			EventOnPVPLobbyRoomUpdateNtf(pVPLobbyRoomUpdateState);
@@ -25192,7 +25192,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("send PVPLobbyRoomCreateReq");
 		PVPLobbyRoomCreateReq pVPLobbyRoomCreateReq = new PVPLobbyRoomCreateReq();
-		pVPLobbyRoomCreateReq.InitInfo = PBTransformer._0024gcB(_1);
+		pVPLobbyRoomCreateReq.InitInfo = PBTransformer._0024TcB(_1);
 		if (!SendMessage(pVPLobbyRoomCreateReq))
 		{
 			Debug.LogError("Send PVPLobbyRoomCreateReq failed");
@@ -25206,8 +25206,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyRoomCreateAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			PVPLobbyRoomBaseInfo pVPLobbyRoomBaseInfo = PBTransformer._0024HcB(_1.RoomInfo);
-			m_gamePlayer._0024QxD(pVPLobbyRoomBaseInfo);
+			PVPLobbyRoomBaseInfo pVPLobbyRoomBaseInfo = PBTransformer._0024vcB(_1.RoomInfo);
+			m_gamePlayer._0024OCe(pVPLobbyRoomBaseInfo);
 			Debug.Log("CreateRoom roomId:{0} state:{1} hostUserId:{2}", pVPLobbyRoomBaseInfo.RoomId, pVPLobbyRoomBaseInfo.RoomState, pVPLobbyRoomBaseInfo.HostUserId);
 		}
 		if (EventOnPVPLobbyRoomCreateAck != null)
@@ -25236,8 +25236,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyRoomJoinAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			PVPLobbyRoomBaseInfo pVPLobbyRoomBaseInfo = PBTransformer._0024HcB(_1.RoomInfo);
-			m_gamePlayer._0024rxD(pVPLobbyRoomBaseInfo);
+			PVPLobbyRoomBaseInfo pVPLobbyRoomBaseInfo = PBTransformer._0024vcB(_1.RoomInfo);
+			m_gamePlayer._0024pCe(pVPLobbyRoomBaseInfo);
 			Debug.Log("Join roomId:{0} state:{1} hostUserId:{2}", pVPLobbyRoomBaseInfo.RoomId, pVPLobbyRoomBaseInfo.RoomState, pVPLobbyRoomBaseInfo.HostUserId);
 		}
 		if (EventOnPVPLobbyRoomJoinAck != null)
@@ -25251,7 +25251,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("send PVPLobbyRoomModifyReq");
 		PVPLobbyRoomModifyReq pVPLobbyRoomModifyReq = new PVPLobbyRoomModifyReq();
 		pVPLobbyRoomModifyReq.RoomId = _1;
-		pVPLobbyRoomModifyReq.InitInfo = PBTransformer._0024gcB(_1);
+		pVPLobbyRoomModifyReq.InitInfo = PBTransformer._0024TcB(_1);
 		if (!SendMessage(pVPLobbyRoomModifyReq))
 		{
 			Debug.LogError("Send PVPLobbyRoomModifyReq failed");
@@ -25265,8 +25265,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyRoomModifyAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024KcB(_1.RoomUpdate);
-			m_gamePlayer._0024RxD(pVPLobbyRoomUpdateState);
+			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024ycB(_1.RoomUpdate);
+			m_gamePlayer._0024PCe(pVPLobbyRoomUpdateState);
 			Debug.Log("room modify roomId:{0} state:{1} close:{2}", _1.RoomUpdate.RoomId, _1.RoomUpdate.RoomState, _1.RoomUpdate.RoomClosed);
 		}
 		if (EventOnPVPLobbyRoomModifyAck != null)
@@ -25294,8 +25294,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyRoomIgnoreCharAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024KcB(_1.RoomUpdate);
-			m_gamePlayer._0024RxD(pVPLobbyRoomUpdateState);
+			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024ycB(_1.RoomUpdate);
+			m_gamePlayer._0024PCe(pVPLobbyRoomUpdateState);
 			Debug.Log("room ignorechar set roomId:{0} state:{1} close:{2}", _1.RoomUpdate.RoomId, _1.RoomUpdate.RoomState, _1.RoomUpdate.RoomClosed);
 		}
 		if (EventOnPVPLobbyRoomIgnoreCharAck != null)
@@ -25322,8 +25322,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyRoomQuitAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024KcB(_1.RoomUpdate);
-			m_gamePlayer._0024RxD(pVPLobbyRoomUpdateState);
+			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024ycB(_1.RoomUpdate);
+			m_gamePlayer._0024PCe(pVPLobbyRoomUpdateState);
 			Debug.Log("room quit roomId:{0} state:{1} close:{2}", _1.RoomUpdate.RoomId, _1.RoomUpdate.RoomState, _1.RoomUpdate.RoomClosed);
 		}
 		if (EventOnPVPLobbyRoomQuitAck != null)
@@ -25351,8 +25351,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyRoomKickOffAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024KcB(_1.RoomUpdate);
-			m_gamePlayer._0024RxD(pVPLobbyRoomUpdateState);
+			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024ycB(_1.RoomUpdate);
+			m_gamePlayer._0024PCe(pVPLobbyRoomUpdateState);
 			Debug.Log("room kickoff roomId:{0} state:{1} close:{2}", _1.RoomUpdate.RoomId, _1.RoomUpdate.RoomState, _1.RoomUpdate.RoomClosed);
 		}
 		if (EventOnPVPLobbyRoomKickOffAck != null)
@@ -25380,8 +25380,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PVPLobbyRoomReadyAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024KcB(_1.RoomUpdate);
-			m_gamePlayer._0024RxD(pVPLobbyRoomUpdateState);
+			PVPLobbyRoomUpdateState pVPLobbyRoomUpdateState = PBTransformer._0024ycB(_1.RoomUpdate);
+			m_gamePlayer._0024PCe(pVPLobbyRoomUpdateState);
 			Debug.Log("room ready roomId:{0} state:{1} close:{2}", _1.RoomUpdate.RoomId, _1.RoomUpdate.RoomState, _1.RoomUpdate.RoomClosed);
 		}
 		if (EventOnPVPLobbyRoomReadyAck != null)
@@ -25418,7 +25418,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProPVPLobbyRoomBaseInfo roomInfo in _1.RoomInfos)
 			{
-				list.Add(PBTransformer._0024HcB(roomInfo));
+				list.Add(PBTransformer._0024vcB(roomInfo));
 			}
 		}
 		if (EventOnPVPLobbyRoomQueryAck != null)
@@ -25448,8 +25448,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			arg = new PVPLobbyBattleReport
 			{
-				BattleRecord = PBTransformer._0024yVb(_1.Record),
-				ReportInfo = PBTransformer._0024ecB(_1.ReportInfo)
+				BattleRecord = PBTransformer._0024Cwb(_1.Record),
+				ReportInfo = PBTransformer._0024RcB(_1.ReportInfo)
 			};
 		}
 		if (EventOnPVPLobbyGetBattleRecordAck != null)
@@ -25460,9 +25460,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PVPLobbyBattleReportNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PVPLobbyBattleReportNtf");
-		PVPLobbyBattleReportInfo pVPLobbyBattleReportInfo = PBTransformer._0024ecB(_1.BattleReport);
-		m_gamePlayer._0024vxD(pVPLobbyBattleReportInfo);
+		DebugUtility._0024qdb("Receive PVPLobbyBattleReportNtf");
+		PVPLobbyBattleReportInfo pVPLobbyBattleReportInfo = PBTransformer._0024RcB(_1.BattleReport);
+		m_gamePlayer._0024tCe(pVPLobbyBattleReportInfo);
 		if (EventOnPVPLobbyBattleReportNtf != null)
 		{
 			EventOnPVPLobbyBattleReportNtf(pVPLobbyBattleReportInfo);
@@ -25473,7 +25473,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("SendPVPLobbyChatReq");
 		PVPLobbyChatReq pVPLobbyChatReq = new PVPLobbyChatReq();
-		pVPLobbyChatReq.ChatInfo = PBTransformer._0024kyb(_1);
+		pVPLobbyChatReq.ChatInfo = PBTransformer._0024Pyb(_1);
 		if (!SendMessage(pVPLobbyChatReq))
 		{
 			Debug.LogError("SendPVPLobbyChatReq failed!");
@@ -25495,10 +25495,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(PVPLobbyChatNtf _1)
 	{
 		Debug.Log("Receive PVPLobbyChatNtf");
-		ChatInfo chatInfo = PBTransformer._0024Kyb(_1.ChatInfo);
+		ChatInfo chatInfo = PBTransformer._0024qyb(_1.ChatInfo);
 		if (chatInfo != null)
 		{
-			m_gamePlayer._0024Rud(_1.RoomId, chatInfo);
+			m_gamePlayer._0024Bzd(_1.RoomId, chatInfo);
 			if (EventOnPVPLobbyChatNtf != null)
 			{
 				EventOnPVPLobbyChatNtf(_1.RoomId, _1.SendUserId, chatInfo);
@@ -25549,7 +25549,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				if (summaryInfo != null)
 				{
-					list.Add(PBTransformer._0024mcB(summaryInfo));
+					list.Add(PBTransformer._0024ZcB(summaryInfo));
 				}
 			}
 		}
@@ -25565,7 +25565,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BattleRecord arg = null;
 		if (_1.Result == 0 && _1.BattleRecord != null)
 		{
-			arg = PBTransformer._0024yVb(_1.BattleRecord);
+			arg = PBTransformer._0024Cwb(_1.BattleRecord);
 		}
 		if (EventOnGetPassLevelRecordBattleRecordAck != null)
 		{
@@ -25582,24 +25582,24 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(PeakArenaDataUpdateNtf _1)
 	{
 		Debug.Log("Receive PeakArenaUpdateNtf SeasonId:" + _1.SeasonId);
-		m_gamePlayer._0024TTd(_1.SeasonId);
-		m_peakArenaDS.m_PeakArenaPlayerInfo = PBTransformer._0024pcB(_1.PeakArenaPlayerData);
-		m_peakArenaDS.m_PeakArenaSeasonInfo = PBTransformer._0024ocB(_1.PeakArenaSeaonData);
+		m_gamePlayer._0024DYd(_1.SeasonId);
+		m_peakArenaDS.m_PeakArenaPlayerInfo = PBTransformer._0024CCB(_1.PeakArenaPlayerData);
+		m_peakArenaDS.m_PeakArenaSeasonInfo = PBTransformer._0024BCB(_1.PeakArenaSeaonData);
 		if (_1.UseProtectItemType == 1)
 		{
-			m_gamePlayer._0024HsD();
+			m_gamePlayer._0024zxD();
 		}
 		else if (_1.UseProtectItemType == 2)
 		{
-			m_gamePlayer._0024isD();
+			m_gamePlayer._0024ZxD();
 		}
 		if (_1.SeasonState == 1)
 		{
-			m_gamePlayer._0024STd(_1.SeasonId);
+			m_gamePlayer._0024CYd(_1.SeasonId);
 		}
 		else if (_1.SeasonState == 2)
 		{
-			m_gamePlayer._0024tTd(_1.SeasonId);
+			m_gamePlayer._0024dYd(_1.SeasonId);
 		}
 		if (EventPeakArenaDataUpdateNtf != null)
 		{
@@ -25614,14 +25614,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null && _1.Rewards.Count > 0)
 			{
-				List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-				m_gamePlayer._0024LOd(list);
+				List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024uTd(_1.Status);
+			m_gamePlayer._0024eYd(_1.Status);
 		}
 		if (EventPeakArenaWeekFirstWinAck != null)
 		{
-			List<BagItem> arg = PBTransformer._0024NVb(_1.Rewards);
+			List<BagItem> arg = PBTransformer._0024sVb(_1.Rewards);
 			EventPeakArenaWeekFirstWinAck(_1.Result, arg);
 		}
 	}
@@ -25633,14 +25633,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null && _1.Rewards.Count > 0)
 			{
-				List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-				m_gamePlayer._0024LOd(list);
+				List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024UTd(_1.Grade, _1.Status);
+			m_gamePlayer._0024EYd(_1.Grade, _1.Status);
 		}
 		if (EventPeakArenaGradeRewardAck != null)
 		{
-			List<BagItem> arg = PBTransformer._0024NVb(_1.Rewards);
+			List<BagItem> arg = PBTransformer._0024sVb(_1.Rewards);
 			EventPeakArenaGradeRewardAck(_1.Result, _1.Grade, arg);
 		}
 	}
@@ -25650,7 +25650,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PeakArenaMatchingAck, result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jsD(_1.UseProtectItemType);
+			m_gamePlayer._0024AXD(_1.UseProtectItemType);
 		}
 		if (EventPeakArenaMatchingAck != null)
 		{
@@ -25665,8 +25665,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Result == 0)
 			{
-				m_gamePlayer._0024sfd(_1.GameSessionId);
-				GamePlayer._0024mpd(_1.GameSessionId);
+				m_gamePlayer._0024uJd(_1.GameSessionId);
+				GamePlayer._0024qTd(_1.GameSessionId);
 			}
 			EventPeakArenaMatchingResultNtf(_1.Result, _1.BattleType, _1.GameSessionId);
 		}
@@ -25691,16 +25691,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<PeakArenaRankListUserSummary> list = new List<PeakArenaRankListUserSummary>();
 		foreach (ProPeakArenaRankListUserSummary item in _1.List)
 		{
-			list.Add(PBTransformer._0024rcB(item));
+			list.Add(PBTransformer._0024ECB(item));
 		}
 		EventPeakArenaRankingListAck(_1.Result, _1.CurrRank, list);
 	}
 
 	private void OnMessage(PeakArenaBattleReportNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaBattleReportNtf");
-		PeakArenaBattleReportInfo peakArenaBattleReportInfo = PBTransformer._0024scB(_1.BattleReport);
-		m_gamePlayer._0024dAD(peakArenaBattleReportInfo);
+		DebugUtility._0024qdb("Receive PeakArenaBattleReportNtf");
+		PeakArenaBattleReportInfo peakArenaBattleReportInfo = PBTransformer._0024FCB(_1.BattleReport);
+		m_gamePlayer._0024BFD(peakArenaBattleReportInfo);
 	}
 
 	private void OnMessage(PeakArenaGetBattleRecordAck _1)
@@ -25711,8 +25711,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			arg = new PeakArenaBattleReport
 			{
-				BattleRecord = PBTransformer._0024yVb(_1.Record),
-				ReportInfo = PBTransformer._0024scB(_1.ReportInfo)
+				BattleRecord = PBTransformer._0024Cwb(_1.Record),
+				ReportInfo = PBTransformer._0024FCB(_1.ReportInfo)
 			};
 		}
 		if (EventOnGetPeakArenaBattleRecordAck != null)
@@ -25723,10 +25723,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaShareBattleRecordAck _1)
 	{
-		DebugUtility._0024Odb("PeakArenaShareBattleRecordAck instanceId:{0} destination:{1}", _1.InstanceId, _1.Destination);
+		DebugUtility._0024qdb("PeakArenaShareBattleRecordAck instanceId:{0} destination:{1}", _1.InstanceId, _1.Destination);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024AUD((ulong)_1.InstanceId);
+			m_gamePlayer._0024sZD((ulong)_1.InstanceId);
 		}
 		if (EventOnSharePeakArenaBattleRecordAck != null)
 		{
@@ -25736,15 +25736,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaBattleReportBasicDataGetAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaBattleReportBasicDataGetAck Result:" + _1.Result);
+		DebugUtility._0024qdb("Receive PeakArenaBattleReportBasicDataGetAck Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
 			List<PeakArenaBattleReportInfo> list = new List<PeakArenaBattleReportInfo>();
 			foreach (ProPeakArenaBattleReportInfo report in _1.Reports)
 			{
-				list.Add(PBTransformer._0024scB(report));
+				list.Add(PBTransformer._0024FCB(report));
 			}
-			m_gamePlayer._0024vTd(list, _1.NextBattleReportIndex);
+			m_gamePlayer._0024fYd(list, _1.NextBattleReportIndex);
 		}
 		if (EventOnPeakArenaBattleReportBasicDataGetAck != null)
 		{
@@ -25754,7 +25754,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaGlobalSwitchNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaGlobalSwitchNtf Status:" + _1.IsPeakArenaClosed);
+		DebugUtility._0024qdb("Receive PeakArenaGlobalSwitchNtf Status:" + _1.IsPeakArenaClosed);
 		if (EventPeakArenaGlobalSwitchNtf != null)
 		{
 			EventPeakArenaGlobalSwitchNtf(_1.IsPeakArenaClosed);
@@ -25763,10 +25763,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaExpressionAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaExpressionAck Result: " + _1.Result);
+		DebugUtility._0024qdb("Receive PeakArenaExpressionAck Result: " + _1.Result);
 		if (EventOnPeakArenaExpressionAck != null)
 		{
-			EventOnPeakArenaExpressionAck(GamePlayer._0024PeD(), _1.Result);
+			EventOnPeakArenaExpressionAck(GamePlayer._0024ojD(), _1.Result);
 		}
 	}
 
@@ -25775,7 +25775,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		string srcGameUserId = _1.ExpressionData.SrcGameUserId;
 		string tgtGameUserId = _1.ExpressionData.TgtGameUserId;
 		int expressionId = _1.ExpressionData.ExpressionId;
-		DebugUtility._0024Odb("Receive PeakArenaExpressionNtf SrcGameUserId:{0}, TgtGameUserId:{1}, ExpressionId:{2}", srcGameUserId, tgtGameUserId, expressionId);
+		DebugUtility._0024qdb("Receive PeakArenaExpressionNtf SrcGameUserId:{0}, TgtGameUserId:{1}, ExpressionId:{2}", srcGameUserId, tgtGameUserId, expressionId);
 		if (EventOnPeakArenaExpressionNtf != null)
 		{
 			EventOnPeakArenaExpressionNtf(srcGameUserId, tgtGameUserId, expressionId);
@@ -25784,7 +25784,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaPublicBoxCharacterInfosAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPublicBoxCharacterInfosAck result:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive PeakArenaPublicBoxCharacterInfosAck result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
 			List<PeakArenaPublicBoxCharacterInfo> list = new List<PeakArenaPublicBoxCharacterInfo>();
@@ -25795,7 +25795,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				{
 					UserId = publicBoxCharacterInfo.UserId,
 					UserName = publicBoxCharacterInfo.UserName,
-					CharInstance = PBTransformer._0024Pwb(publicBoxCharacterInfo.CharInstance)
+					CharInstance = PBTransformer._0024vwb(publicBoxCharacterInfo.CharInstance)
 				};
 				list.Add(peakArenaPublicBoxCharacterInfo);
 				PeakArenaSelectedPublicBoxCharacterInfo item = new PeakArenaSelectedPublicBoxCharacterInfo
@@ -25804,9 +25804,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 					CharInstance = peakArenaPublicBoxCharacterInfo.CharInstance
 				};
 				list2.Add(item);
-				DebugUtility._0024Odb("PublicBoxCharacterInfos userid:{0}, charid:{1}", peakArenaPublicBoxCharacterInfo.UserId, peakArenaPublicBoxCharacterInfo.CharInstance.m_charId);
+				DebugUtility._0024qdb("PublicBoxCharacterInfos userid:{0}, charid:{1}", peakArenaPublicBoxCharacterInfo.UserId, peakArenaPublicBoxCharacterInfo.CharInstance.m_charId);
 			}
-			m_gamePlayer._0024wTd(list2);
+			m_gamePlayer._0024gYd(list2);
 		}
 		if (EventOnPeakArenaPublicBoxCharacterInfosNtf != null)
 		{
@@ -25816,10 +25816,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaBoxSelectAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaBoxSelectAck result:{0}, self count:{1}, public count:{2}, prepared count:{3} battleType:{4}", _1.Result, _1.SelectedSelfCharInfos.Count, _1.SelectedPublicCharInfos.Count, _1.SelectedPreparedCharInfos.Count, _1.BattleType);
+		DebugUtility._0024qdb("Receive PeakArenaBoxSelectAck result:{0}, self count:{1}, public count:{2}, prepared count:{3} battleType:{4}", _1.Result, _1.SelectedSelfCharInfos.Count, _1.SelectedPublicCharInfos.Count, _1.SelectedPreparedCharInfos.Count, _1.BattleType);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024cUD((BattleType)_1.BattleType, _1.SelectedSelfCharInfos, _1.SelectedPublicCharInfos, _1.SelectedPreparedCharInfos, _1.SelectedReInforceIds);
+			m_gamePlayer._0024TZD((BattleType)_1.BattleType, _1.SelectedSelfCharInfos, _1.SelectedPublicCharInfos, _1.SelectedPreparedCharInfos, _1.SelectedReInforceIds);
 		}
 		if (EventOnPeakArenaBoxSelectNtf != null)
 		{
@@ -25829,10 +25829,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaPublicBoxUnequipSkillAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPublicBoxUnequipSkillAck result:{0}, charid:{1}, skillid:{2}, isactive:{3}", _1.Result, _1.CharId, _1.SkillId, _1.IsActiveSkill);
+		DebugUtility._0024qdb("Receive PeakArenaPublicBoxUnequipSkillAck result:{0}, charid:{1}, skillid:{2}, isactive:{3}", _1.Result, _1.CharId, _1.SkillId, _1.IsActiveSkill);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024gUD(_1.CharId, _1.IsActiveSkill, _1.SkillId, out var _);
+			m_gamePlayer._0024XZD(_1.CharId, _1.IsActiveSkill, _1.SkillId, out var _);
 		}
 		if (EventOnPeakArenaUnequipPublicBoxSkill != null)
 		{
@@ -25842,10 +25842,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaPublicBoxEquipSkillAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPublicBoxEquipSkillAck result:{0}, charid:{1}, skillid:{2}, isactive:{3}", _1.Result, _1.CharId, _1.SkillId, _1.IsActiveSkill);
+		DebugUtility._0024qdb("Receive PeakArenaPublicBoxEquipSkillAck result:{0}, charid:{1}, skillid:{2}, isactive:{3}", _1.Result, _1.CharId, _1.SkillId, _1.IsActiveSkill);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024GUD(_1.CharId, _1.IsActiveSkill, _1.SkillId, out var _);
+			m_gamePlayer._0024yZD(_1.CharId, _1.IsActiveSkill, _1.SkillId, out var _);
 		}
 		if (EventOnPeakArenaEquipPublicBoxSkill != null)
 		{
@@ -25855,17 +25855,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaPublicBoxRefreshNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPublicBoxRefreshNtf");
+		DebugUtility._0024qdb("Receive PeakArenaPublicBoxRefreshNtf");
 		List<PeakArenaSelectedPublicBoxCharacterInfo> list = new List<PeakArenaSelectedPublicBoxCharacterInfo>();
 		foreach (ProPeakArenaSelectedPublicBoxCharacterInfo publicBoxCharacterInfo in _1.PublicBoxCharacterInfos)
 		{
-			PeakArenaSelectedPublicBoxCharacterInfo peakArenaSelectedPublicBoxCharacterInfo = PBTransformer._0024ucB(publicBoxCharacterInfo);
+			PeakArenaSelectedPublicBoxCharacterInfo peakArenaSelectedPublicBoxCharacterInfo = PBTransformer._0024HCB(publicBoxCharacterInfo);
 			if (peakArenaSelectedPublicBoxCharacterInfo != null)
 			{
 				list.Add(peakArenaSelectedPublicBoxCharacterInfo);
 			}
 		}
-		m_gamePlayer._0024wTd(list);
+		m_gamePlayer._0024gYd(list);
 		if (EventOnPeakArenaPublicBoxRefreshNtf != null)
 		{
 			EventOnPeakArenaPublicBoxRefreshNtf();
@@ -25874,10 +25874,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaPlayOffBattleSetReadyAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPlayOffBattleSetReadyAck, result={0}, ready={1}", _1.Result, _1.IsReady);
+		DebugUtility._0024qdb("Receive PeakArenaPlayOffBattleSetReadyAck, result={0}, ready={1}", _1.Result, _1.IsReady);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Dud(_1.IsReady);
+			m_gamePlayer._0024NYd(_1.IsReady);
 		}
 		if (EventOnPeakArenaPlayOffBattleSetReadyAck != null)
 		{
@@ -25887,22 +25887,22 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaPlayOffInfoGetAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPlayOffInfoGetAck");
-		PeakArenaGlobalSeasonInfo peakArenaGlobalSeasonInfo = PBTransformer._0024BCB(_1.Info);
-		m_gamePlayer._0024YTd(peakArenaGlobalSeasonInfo, _1.Version);
+		DebugUtility._0024qdb("Receive PeakArenaPlayOffInfoGetAck");
+		PeakArenaGlobalSeasonInfo peakArenaGlobalSeasonInfo = PBTransformer._0024pCB(_1.Info);
+		m_gamePlayer._0024IYd(peakArenaGlobalSeasonInfo, _1.Version);
 		if (_1.NextMatchIndex != -1)
 		{
 			return;
 		}
-		List<PeakArenaPlayOffMatchupInfo> list = m_gamePlayer._0024ZTd(1);
+		List<PeakArenaPlayOffMatchupInfo> list = m_gamePlayer._0024JYd(1);
 		HashSet<string> hashSet = new HashSet<string>();
 		foreach (PeakArenaPlayOffMatchupInfo item in list)
 		{
-			if (item.PlayerOnLeft != null && item.PlayerOnLeft.UserId._0024CJb())
+			if (item.PlayerOnLeft != null && item.PlayerOnLeft.UserId._0024gJb())
 			{
 				hashSet.Add(item.PlayerOnLeft.UserId);
 			}
-			if (item.PlayerOnRight != null && item.PlayerOnRight.UserId._0024CJb())
+			if (item.PlayerOnRight != null && item.PlayerOnRight.UserId._0024gJb())
 			{
 				hashSet.Add(item.PlayerOnRight.UserId);
 			}
@@ -25923,7 +25923,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		EventOnUserSummaryGetAck -= OnUserSummaryGetAck;
 		if (_1 == 0)
 		{
-			m_gamePlayer._0024bud(_1);
+			m_gamePlayer._0024lYd(_1);
 		}
 		if (EventOnPeakArenaPlayOffInfoUpdate != null)
 		{
@@ -25933,11 +25933,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaCurrentPlayOffStartTimeUpdateNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaCurrentPlayOffStartTimeUpdateNtf, stage:{0}, startTime:{1}", _1.Stage, _1.StartTime);
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = PeakArenaHelper._0024aJb(GetCurrServerTime());
+		DebugUtility._0024qdb("Receive PeakArenaCurrentPlayOffStartTimeUpdateNtf, stage:{0}, startTime:{1}", _1.Stage, _1.StartTime);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = PeakArenaHelper._0024DJb(GetCurrServerTime());
 		if (configDataPeakArenaSeasonInfo == null)
 		{
-			DebugUtility._0024Odb("PeakArenaCurrentPlayOffStartTimeUpdateNtf, no season config");
+			DebugUtility._0024qdb("PeakArenaCurrentPlayOffStartTimeUpdateNtf, no season config");
 			return;
 		}
 		if (_1.Stage == 0 && _1.StartTime == 0L)
@@ -25946,14 +25946,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			return;
 		}
 		DateTime dateTime = new DateTime(_1.StartTime);
-		configDataPeakArenaSeasonInfo._0024EJb(_1.Stage, dateTime);
+		configDataPeakArenaSeasonInfo._0024iJb(_1.Stage, dateTime);
 	}
 
 	private void OnMessage(PeakArenaPlayOffStartNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPlayOffStartNtf, GameSessionId={0}, MatchupId={1}, BattleIndex={2}", _1.GameSessionId, _1.MatchupId, _1.BattleIndex);
-		m_gamePlayer._0024sfd(_1.GameSessionId);
-		GamePlayer._0024mpd(_1.GameSessionId);
+		DebugUtility._0024qdb("Receive PeakArenaPlayOffStartNtf, GameSessionId={0}, MatchupId={1}, BattleIndex={2}", _1.GameSessionId, _1.MatchupId, _1.BattleIndex);
+		m_gamePlayer._0024uJd(_1.GameSessionId);
+		GamePlayer._0024qTd(_1.GameSessionId);
 		if (_1.BattleIndex == 0)
 		{
 			if (EventPeakArenaMatchingResultNtf != null)
@@ -25992,26 +25992,26 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			ulong gameSessionId = _1.LiveInfo.BattleInfo.GameSessionId;
-			GameSessionInitInfo gameSessionInitInfo = PBTransformer._0024caB(_1.LiveInfo.BattleInfo.BattleInitInfo);
-			GamePlayer._0024mpd(gameSessionId);
-			if (GamePlayer._0024npd(gameSessionInitInfo))
+			GameSessionInitInfo gameSessionInitInfo = PBTransformer._0024HaB(_1.LiveInfo.BattleInfo.BattleInitInfo);
+			GamePlayer._0024qTd(gameSessionId);
+			if (GamePlayer._0024rTd(gameSessionInitInfo))
 			{
-				GamePlayer._0024Ifd(gameSessionInitInfo.BattleRandomSeed);
-				GamePlayer._0024Hfd(gameSessionInitInfo.BattleType, gameSessionInitInfo.BattleParams.ToArray());
-				m_battleBase = GamePlayer._0024Mpd()._0024aed();
+				GamePlayer._0024KJd(gameSessionInitInfo.BattleRandomSeed);
+				GamePlayer._0024JJd(gameSessionInitInfo.BattleType, gameSessionInitInfo.BattleParams.ToArray());
+				m_battleBase = GamePlayer._0024QTd()._0024cId();
 				GameSessionStartTime = _1.LiveInfo.BattleInfo.BORoundStartTime;
-				int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
+				int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
 				GameSessionStartTime = new DateTime(GameSessionStartTime).AddSeconds(num).Ticks;
-				IClientGameSession clientGameSession = GamePlayer._0024Mpd();
+				IClientGameSession clientGameSession = GamePlayer._0024QTd();
 				string userId = gameSessionInitInfo.ControllerInfos.get_Item(0).BasicInfo.UserId;
-				IClientGameSessionController controller = clientGameSession._0024Yed(userId);
+				IClientGameSessionController controller = clientGameSession._0024Ajd(userId);
 				m_replay = new BattleReplay4Online
 				{
-					m_battle = clientGameSession._0024aed(),
+					m_battle = clientGameSession._0024cId(),
 					m_controller = controller
 				};
-				clientGameSession._0024aed()._0024uWA(m_replay);
-				clientGameSession._0024aed()._0024tXA(GameSessionStartTime);
+				clientGameSession._0024cId()._0024VWA(m_replay);
+				clientGameSession._0024cId()._0024UXA(GameSessionStartTime);
 				if (EventOnGameSessionInit != null)
 				{
 					EventOnGameSessionInit(_1.Result);
@@ -26019,11 +26019,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				RepeatedField<ProBattleCommand> battleCommands = _1.LiveInfo.BattleInfo.BattleCommands;
 				if (battleCommands.Count > 0)
 				{
-					IEnumerable<IBattleCommand> enumerable = PBTransformer._0024SVb(battleCommands);
+					IEnumerable<IBattleCommand> enumerable = PBTransformer._0024xVb(battleCommands);
 					OnBattleLiveBattleCommand(enumerable);
 				}
 			}
-			GamePlayer._0024jUD(_1.RoomId);
+			GamePlayer._0024Aae(_1.RoomId);
 		}
 		if (EventOnPeakArenaBattleLiveRoomJoinAck != null)
 		{
@@ -26033,45 +26033,45 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void UpdateLiveBattleCommandExecuteTime(IEnumerable<IBattleCommand> _1)
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
 		foreach (IBattleCommand item in _1)
 		{
-			if (item._0024ndd() == BattleCommandType.SetFirstAction)
+			if (item._0024pHd() == BattleCommandType.SetFirstAction)
 			{
-				if (item._0024Ndd() is RawBattleCommandSetFirstAction rawBattleCommandSetFirstAction)
+				if (item._0024PHd() is RawBattleCommandSetFirstAction rawBattleCommandSetFirstAction)
 				{
 					rawBattleCommandSetFirstAction.ExecuteTime = new DateTime(rawBattleCommandSetFirstAction.ExecuteTime).AddSeconds(num).Ticks;
 				}
 			}
-			else if (item._0024ndd() == BattleCommandType.UpdatePrepareTeam)
+			else if (item._0024pHd() == BattleCommandType.UpdatePrepareTeam)
 			{
-				if (item._0024Ndd() is RawBattleCommandUpdatePrepareTeam rawBattleCommandUpdatePrepareTeam)
+				if (item._0024PHd() is RawBattleCommandUpdatePrepareTeam rawBattleCommandUpdatePrepareTeam)
 				{
 					rawBattleCommandUpdatePrepareTeam.ExecuteTime = new DateTime(rawBattleCommandUpdatePrepareTeam.ExecuteTime).AddSeconds(num).Ticks;
 				}
 			}
-			else if (item._0024ndd() == BattleCommandType.BanPick)
+			else if (item._0024pHd() == BattleCommandType.BanPick)
 			{
-				if (item._0024Ndd() is RawBattleCommandBanPick rawBattleCommandBanPick)
+				if (item._0024PHd() is RawBattleCommandBanPick rawBattleCommandBanPick)
 				{
 					rawBattleCommandBanPick.ExecuteTime = new DateTime(rawBattleCommandBanPick.ExecuteTime).AddSeconds(num).Ticks;
 				}
 			}
-			else if (item._0024ndd() == BattleCommandType.FormationConfirm)
+			else if (item._0024pHd() == BattleCommandType.FormationConfirm)
 			{
-				if (item._0024Ndd() is RawBattleCommandFormationConfirm rawBattleCommandFormationConfirm)
+				if (item._0024PHd() is RawBattleCommandFormationConfirm rawBattleCommandFormationConfirm)
 				{
 					rawBattleCommandFormationConfirm.ExecuteTime = new DateTime(rawBattleCommandFormationConfirm.ExecuteTime).AddSeconds(num).Ticks;
 				}
 			}
-			else if (item._0024ndd() == BattleCommandType.Wait)
+			else if (item._0024pHd() == BattleCommandType.Wait)
 			{
-				if (item._0024Ndd() is RawBattleCommandActorWait rawBattleCommandActorWait)
+				if (item._0024PHd() is RawBattleCommandActorWait rawBattleCommandActorWait)
 				{
 					rawBattleCommandActorWait.ExecuteTime = new DateTime(rawBattleCommandActorWait.ExecuteTime).AddSeconds(num).Ticks;
 				}
 			}
-			else if (item._0024ndd() == BattleCommandType.CastSkill && item._0024Ndd() is RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill)
+			else if (item._0024pHd() == BattleCommandType.CastSkill && item._0024PHd() is RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill)
 			{
 				rawBattleCommandActorCastSkill.ExecuteTime = new DateTime(rawBattleCommandActorCastSkill.ExecuteTime).AddSeconds(num).Ticks;
 			}
@@ -26085,10 +26085,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (m_replay != null)
 			{
-				m_replay._0024aNb(item);
+				m_replay._0024DNb(item);
 				continue;
 			}
-			DebugUtility._0024Odb("OnBattleLiveBattleCommand m_replay is Null");
+			DebugUtility._0024qdb("OnBattleLiveBattleCommand m_replay is Null");
 			break;
 		}
 		if (EventOnBattleCommandNtf != null)
@@ -26100,23 +26100,23 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(PeakArenaBattleLiveRoomBattleCommandNtf _1)
 	{
 		Debug.Log("Receive PeakArenaBattleLiveRoomBattleCommandNtf");
-		IClientGameSession clientGameSession = GamePlayer._0024Mpd();
-		if (clientGameSession != null && _1.GameSessionId == clientGameSession._0024zDd())
+		IClientGameSession clientGameSession = GamePlayer._0024QTd();
+		if (clientGameSession != null && _1.GameSessionId == clientGameSession._0024bId())
 		{
-			IEnumerable<IBattleCommand> enumerable = PBTransformer._0024SVb(_1.ProBattleCommands);
+			IEnumerable<IBattleCommand> enumerable = PBTransformer._0024xVb(_1.ProBattleCommands);
 			OnBattleLiveBattleCommand(enumerable);
 		}
 		else
 		{
-			DebugUtility._0024Odb("Recv PeakArenaBattleLiveRoomBattleCommandNtf, session is null");
+			DebugUtility._0024qdb("Recv PeakArenaBattleLiveRoomBattleCommandNtf, session is null");
 		}
 	}
 
 	private void OnMessage(PeakArenaBattleLiveRoomBattleFinishNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaBattleLiveRoomBattleFinishNtf, session:{0}, winner:{1}", _1.GameSessionId, _1.WinUserId);
-		DebugUtility._0024Odb("Attacker id:{0}, win count:{1}", _1.AttackerInfo.SimpleInfo.UserId, _1.AttackerInfo.MatchWinCount);
-		DebugUtility._0024Odb("Defender id:{0}, win count:{1}", _1.DefenderInfo.SimpleInfo.UserId, _1.DefenderInfo.MatchWinCount);
+		DebugUtility._0024qdb("Receive PeakArenaBattleLiveRoomBattleFinishNtf, session:{0}, winner:{1}", _1.GameSessionId, _1.WinUserId);
+		DebugUtility._0024qdb("Attacker id:{0}, win count:{1}", _1.AttackerInfo.SimpleInfo.UserId, _1.AttackerInfo.MatchWinCount);
+		DebugUtility._0024qdb("Defender id:{0}, win count:{1}", _1.DefenderInfo.SimpleInfo.UserId, _1.DefenderInfo.MatchWinCount);
 		if (EventOnPeakArenaBattleLiveRoomBattleFinishNtf != null)
 		{
 			EventOnPeakArenaBattleLiveRoomBattleFinishNtf(_1.AttackerInfo, _1.DefenderInfo, _1.WinUserId, _1.IsGiveUp);
@@ -26126,10 +26126,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(PeakArenaBattleLiveRoomQuitAck _1)
 	{
 		Debug.Log("Receive PeakArenaBattleLiveRoomQuitAck");
-		GamePlayer._0024Npd();
-		GamePlayer._0024Nfd();
+		GamePlayer._0024RTd();
+		GamePlayer._0024PJd();
 		m_replay = null;
-		GamePlayer._0024jUD(0uL);
+		GamePlayer._0024Aae(0uL);
 		if (EventOnPeakArenaBattleLiveRoomQuitAck != null)
 		{
 			EventOnPeakArenaBattleLiveRoomQuitAck(_1.Result);
@@ -26147,12 +26147,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaHistoricalRankAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaHistoricalRankAck, SeasonId:{0}, PlayOffRank:{1}, PeakArenaScore:{2}, PeakArenaRank:{3}", _1.SeasonId, _1.PlayOffRank, _1.PeakArenaScore, _1.PeakArenaRank);
+		DebugUtility._0024qdb("Receive PeakArenaHistoricalRankAck, SeasonId:{0}, PlayOffRank:{1}, PeakArenaScore:{2}, PeakArenaRank:{3}", _1.SeasonId, _1.PlayOffRank, _1.PeakArenaScore, _1.PeakArenaRank);
 	}
 
 	private void OnMessage(PeakArenaAllSeasonChampionsAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaAllSeasonChampionsAck, Result:{0}, ChampionsCount:{1}", _1.Result, _1.Champions.Count);
+		DebugUtility._0024qdb("Receive PeakArenaAllSeasonChampionsAck, Result:{0}, ChampionsCount:{1}", _1.Result, _1.Champions.Count);
 		if (EventPeakArenaAllSeasonChampionsAck == null)
 		{
 			return;
@@ -26176,24 +26176,24 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		else
 		{
-			DebugUtility._0024Pdb("PeakArenaAllSeasonChampionsAck failed, Result:{0}", _1.Result);
+			DebugUtility._0024rdb("PeakArenaAllSeasonChampionsAck failed, Result:{0}", _1.Result);
 			EventPeakArenaAllSeasonChampionsAck(_1.Result, null);
 		}
 	}
 
 	private void OnMessage(PeakArenaPlayOffMatchStartNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaPlayOffMatchStartNtf, msg:{0}", _1.msg);
+		DebugUtility._0024qdb("Receive PeakArenaPlayOffMatchStartNtf, msg:{0}", _1.msg);
 	}
 
 	private void OnMessage(JettonBuyAck _1)
 	{
-		DebugUtility._0024Odb("Receive JettonBuyAck, ret:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive JettonBuyAck, ret:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Fud(_1.Count);
-			List<BagItem> list = PBTransformer._0024NVb(_1.ChangedItems);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024PYd(_1.Count);
+			List<BagItem> list = PBTransformer._0024sVb(_1.ChangedItems);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnPeakArenaBuyTicketAck != null)
 		{
@@ -26203,10 +26203,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaBetAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaBetAck, ret:{0},  season:{1}, matchId:{2}, userId:{3}, num:{4}, total num:{5}", _1.Result, _1.SeasonId, _1.MatchupId, _1.UserId, _1.JettonNums, _1.TotalJettonNums);
+		DebugUtility._0024qdb("Receive PeakArenaBetAck, ret:{0},  season:{1}, matchId:{2}, userId:{3}, num:{4}, total num:{5}", _1.Result, _1.SeasonId, _1.MatchupId, _1.UserId, _1.JettonNums, _1.TotalJettonNums);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Lud(_1.SeasonId, _1.MatchupId, _1.UserId, _1.JettonNums);
+			m_gamePlayer._0024VYd(_1.SeasonId, _1.MatchupId, _1.UserId, _1.JettonNums);
 		}
 		if (EventOnPeakArenaBetAck != null)
 		{
@@ -26216,15 +26216,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaDataShowUpdateNtf _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaDataShowUpdateNtf report:{0}", _1.DataInfo.ReportId);
-		PeakArenaBattleDataInfo peakArenaBattleDataInfo = PBTransformer._0024VCB(_1.DataInfo);
-		m_gamePlayer._0024iud(peakArenaBattleDataInfo);
+		DebugUtility._0024qdb("Receive PeakArenaDataShowUpdateNtf report:{0}", _1.DataInfo.ReportId);
+		PeakArenaBattleDataInfo peakArenaBattleDataInfo = PBTransformer._0024jdB(_1.DataInfo);
+		m_gamePlayer._0024sYd(peakArenaBattleDataInfo);
 		EventOnPeakArenaDataUpdate?.Invoke(peakArenaBattleDataInfo);
 	}
 
 	public bool SendPeakArenaBloodTitleUnlockReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendMessage PeakArenaBloodTitleUnlockReq CharId:{0} TitleId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendMessage PeakArenaBloodTitleUnlockReq CharId:{0} TitleId:{1}", _1, _1);
 		PeakArenaBloodTitleUnlockReq peakArenaBloodTitleUnlockReq = new PeakArenaBloodTitleUnlockReq();
 		peakArenaBloodTitleUnlockReq.CharId = _1;
 		peakArenaBloodTitleUnlockReq.BloodTitleId = _1;
@@ -26238,10 +26238,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaBloodTitleUnlockAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaBloodTitleUnlockAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive PeakArenaBloodTitleUnlockAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Iud(_1.CharId, _1.BloodTitleId);
+			m_gamePlayer._0024SYd(_1.CharId, _1.BloodTitleId);
 		}
 		if (EventOnPeakArenaBloodTitleUnlockAck != null)
 		{
@@ -26251,7 +26251,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaAchieveTagSetReq(List<int> _1)
 	{
-		DebugUtility._0024Odb("SendMessage PeakArenaAchieveTagSetReq");
+		DebugUtility._0024qdb("SendMessage PeakArenaAchieveTagSetReq");
 		PeakArenaAchieveTagSetReq peakArenaAchieveTagSetReq = new PeakArenaAchieveTagSetReq();
 		if (_1 != null)
 		{
@@ -26267,10 +26267,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(PeakArenaAchieveTagSetAck _1)
 	{
-		DebugUtility._0024Odb("Receive PeakArenaAchieveTagSetAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive PeakArenaAchieveTagSetAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jud(_1.TagIds);
+			m_gamePlayer._0024tYd(_1.TagIds);
 		}
 		if (EventOnPeakArenaAchieveTagSetAck != null)
 		{
@@ -26354,7 +26354,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSharePeakArenaBattleRecord(ulong _1, int _1)
 	{
-		DebugUtility._0024Odb("SendSharePeakArenaBattleRecord InstanceId:{0} Destination:{1}", _1, _1);
+		DebugUtility._0024qdb("SendSharePeakArenaBattleRecord InstanceId:{0} Destination:{1}", _1, _1);
 		PeakArenaShareBattleRecordReq peakArenaShareBattleRecordReq = new PeakArenaShareBattleRecordReq
 		{
 			InstanceId = (long)_1,
@@ -26362,7 +26362,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (!SendMessage(peakArenaShareBattleRecordReq))
 		{
-			DebugUtility._0024Pdb("SendSharePeakArenaBattleRecord failed instanceId:{0}", _1);
+			DebugUtility._0024rdb("SendSharePeakArenaBattleRecord failed instanceId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -26382,7 +26382,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaExpressionReq(string _1, int _1)
 	{
-		DebugUtility._0024Odb("SendPeakArenaExpressionReq TgtGameUserId:{0} ExpressionId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendPeakArenaExpressionReq TgtGameUserId:{0} ExpressionId:{1}", _1, _1);
 		PeakArenaExpressionReq peakArenaExpressionReq = new PeakArenaExpressionReq
 		{
 			TgtGameUserId = _1,
@@ -26390,7 +26390,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (!SendMessage(peakArenaExpressionReq))
 		{
-			DebugUtility._0024Pdb("SendMessage send SendPeakArenaExpressionReq fail");
+			DebugUtility._0024rdb("SendMessage send SendPeakArenaExpressionReq fail");
 			return false;
 		}
 		return true;
@@ -26398,11 +26398,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaPublicBoxCharacterInfosReq()
 	{
-		DebugUtility._0024Odb("SendPeakArenaPublicBoxCharacterInfosReq");
+		DebugUtility._0024qdb("SendPeakArenaPublicBoxCharacterInfosReq");
 		PeakArenaPublicBoxCharacterInfosReq peakArenaPublicBoxCharacterInfosReq = new PeakArenaPublicBoxCharacterInfosReq();
 		if (!SendMessage(peakArenaPublicBoxCharacterInfosReq))
 		{
-			DebugUtility._0024Pdb("SendMessage PeakArenaPublicBoxCharacterInfosReq fail");
+			DebugUtility._0024rdb("SendMessage PeakArenaPublicBoxCharacterInfosReq fail");
 			return false;
 		}
 		return true;
@@ -26410,7 +26410,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaBoxSelectReq(List<int> _1, List<int> _1, List<int> _1 = null, List<int> _1 = null, BattleType _1 = BattleType.BattleType_PeakArena)
 	{
-		DebugUtility._0024Odb("SendPeakArenaBoxSelectReq:{0}", _1);
+		DebugUtility._0024qdb("SendPeakArenaBoxSelectReq:{0}", _1);
 		PeakArenaBoxSelectReq peakArenaBoxSelectReq = new PeakArenaBoxSelectReq();
 		peakArenaBoxSelectReq.BattleType = (int)_1;
 		switch (_1)
@@ -26440,7 +26440,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(peakArenaBoxSelectReq))
 		{
-			DebugUtility._0024Pdb("SendMessage PeakArenaBoxSelectReq fail");
+			DebugUtility._0024rdb("SendMessage PeakArenaBoxSelectReq fail");
 			return false;
 		}
 		return true;
@@ -26448,7 +26448,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaPublicBoxUnequipSkillReq(int _1, int _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendPeakArenaPublicBoxUnequipSkillReq");
+		DebugUtility._0024qdb("SendPeakArenaPublicBoxUnequipSkillReq");
 		PeakArenaPublicBoxUnequipSkillReq peakArenaPublicBoxUnequipSkillReq = new PeakArenaPublicBoxUnequipSkillReq
 		{
 			CharId = _1,
@@ -26457,7 +26457,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (!SendMessage(peakArenaPublicBoxUnequipSkillReq))
 		{
-			DebugUtility._0024Pdb("SendMessage PeakArenaPublicBoxUnequipSkillReq fail");
+			DebugUtility._0024rdb("SendMessage PeakArenaPublicBoxUnequipSkillReq fail");
 			return false;
 		}
 		return true;
@@ -26465,7 +26465,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaPublicBoxEquipSkillReq(int _1, int _1, bool _1)
 	{
-		DebugUtility._0024Odb("SendPeakArenaPublicBoxEquipSkillReq");
+		DebugUtility._0024qdb("SendPeakArenaPublicBoxEquipSkillReq");
 		PeakArenaPublicBoxEquipSkillReq peakArenaPublicBoxEquipSkillReq = new PeakArenaPublicBoxEquipSkillReq
 		{
 			CharId = _1,
@@ -26474,7 +26474,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (!SendMessage(peakArenaPublicBoxEquipSkillReq))
 		{
-			DebugUtility._0024Pdb("SendMessage PeakArenaPublicBoxEquipSkillReq fail");
+			DebugUtility._0024rdb("SendMessage PeakArenaPublicBoxEquipSkillReq fail");
 			return false;
 		}
 		return true;
@@ -26482,14 +26482,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaPlayOffBattleReadyReq(bool _1)
 	{
-		DebugUtility._0024Odb("SendPeakArenaPlayOffBattleReadyReq");
+		DebugUtility._0024qdb("SendPeakArenaPlayOffBattleReadyReq");
 		PeakArenaPlayOffBattleSetReadyReq peakArenaPlayOffBattleSetReadyReq = new PeakArenaPlayOffBattleSetReadyReq
 		{
 			IsReady = _1
 		};
 		if (!SendMessage(peakArenaPlayOffBattleSetReadyReq))
 		{
-			DebugUtility._0024Pdb("SendMessage PeakArenaPlayOffBattleSetReadyReq fail");
+			DebugUtility._0024rdb("SendMessage PeakArenaPlayOffBattleSetReadyReq fail");
 			return false;
 		}
 		return true;
@@ -26499,13 +26499,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1 == 0)
 		{
-			_1 = m_gamePlayer._0024xuD();
+			_1 = m_gamePlayer._0024OZD();
 		}
 		PeakArenaPlayOffInfoGetReq peakArenaPlayOffInfoGetReq = new PeakArenaPlayOffInfoGetReq
 		{
 			Season = _1,
 			StartMatchIndex = 0,
-			Version = m_gamePlayer._0024yTd()
+			Version = m_gamePlayer._0024iYd()
 		};
 		if (!SendMessage(peakArenaPlayOffInfoGetReq))
 		{
@@ -26573,7 +26573,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendPeakArenaAllSeasonChampionsReq()
 	{
-		DebugUtility._0024Odb("SendPeakArenaAllSeasonChampionsReq");
+		DebugUtility._0024qdb("SendPeakArenaAllSeasonChampionsReq");
 		PeakArenaAllSeasonChampionsReq peakArenaAllSeasonChampionsReq = new PeakArenaAllSeasonChampionsReq();
 		if (!SendMessage(peakArenaAllSeasonChampionsReq))
 		{
@@ -26639,11 +26639,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			CardPoolId = _1,
 			LevelId = _1,
-			BattleReport = PBTransformer._0024YVb(_1)
+			BattleReport = PBTransformer._0024dwb(_1)
 		};
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			previewLevelBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			previewLevelBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -26673,8 +26673,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive PreviewLevelBattleStartAck, Result={_1.Result}, CardPoolId={_1.CardPoolId} LevelId={_1.LevelId} RandomSeed={num}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024vud(_1.CardPoolId, _1.LevelId);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024fzd(_1.CardPoolId, _1.LevelId);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnPreviewLevelBattleStartAck != null)
 		{
@@ -26691,15 +26691,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<BagItem> list = new List<BagItem>();
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
 			List<BagItem> list2 = new List<BagItem>();
 			if (_1.AchievementRewards != null)
 			{
-				list2.AddRange(PBTransformer._0024NVb(_1.AchievementRewards));
+				list2.AddRange(PBTransformer._0024sVb(_1.AchievementRewards));
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			arg = m_gamePlayer._0024Vud(_1.CardPoolId, _1.LevelId, battleRecord, _1.IsWin, _1.AchievementIds, list, list2);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			arg = m_gamePlayer._0024Fzd(_1.CardPoolId, _1.LevelId, battleRecord, _1.IsWin, _1.AchievementIds, list, list2);
 		}
 		if (EventOnPreviewLevelBattleFinishAck != null)
 		{
@@ -26733,9 +26733,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024wud(_1.Id, _1.Progress);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024gzd(_1.Id, _1.Progress);
 		}
 		if (EventOnProgressRewardReceiveAck != null)
 		{
@@ -26803,7 +26803,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive PushTypeAttentionAck AckResult:{0} IsOpenOperate:{1} pushType:{2}", _1.Result, _1.IsOpenOperate, _1.PushType);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024SRD(_1.IsOpenOperate, (SystemPushType)_1.PushType, out var _);
+			m_gamePlayer._0024kxD(_1.IsOpenOperate, (SystemPushType)_1.PushType, out var _);
 		}
 		if (EventOnOperatePushTypeAck != null)
 		{
@@ -26817,9 +26817,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024Xud();
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024Hzd();
 		}
 		if (EventOnGetPushRewardAck != null)
 		{
@@ -26872,9 +26872,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 					Id = prizeRecord.Id
 				});
 			}
-			m_gamePlayer._0024yud(_1.PinBallSlotMachineId, _1.DrawResult, list2, _1.PrizePoolId);
-			list = PBTransformer._0024NVb(_1.ProBagItemInfoList);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024izd(_1.PinBallSlotMachineId, _1.DrawResult, list2, _1.PrizePoolId);
+			list = PBTransformer._0024sVb(_1.ProBagItemInfoList);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnDrawFromPinBallSlotMachineAck != null)
 		{
@@ -26920,8 +26920,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		RandomStore randomStore = null;
 		if (_1.Result == 0)
 		{
-			randomStore = PBTransformer._0024GdB(_1.Store);
-			m_gamePlayer._0024Yud(randomStore);
+			randomStore = PBTransformer._0024udB(_1.Store);
+			m_gamePlayer._0024Izd(randomStore);
 		}
 		if (EventOnRandomStoreGetAck != null)
 		{
@@ -26935,8 +26935,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		RandomStore randomStore = null;
 		if (_1.Result == 0)
 		{
-			randomStore = PBTransformer._0024GdB(_1.Store);
-			m_gamePlayer._0024zud(randomStore);
+			randomStore = PBTransformer._0024udB(_1.Store);
+			m_gamePlayer._0024jzd(randomStore);
 		}
 		if (EventOnRandomStoreRefreshAck != null)
 		{
@@ -26950,9 +26950,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.ChangedItems);
-			m_gamePlayer._0024Zud(_1.StoreId, _1.Index, _1.StoreItemId);
-			m_gamePlayer._0024LOd(list);
+			list = PBTransformer._0024sVb(_1.ChangedItems);
+			m_gamePlayer._0024Jzd(_1.StoreId, _1.Index, _1.StoreItemId);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnBuyItemFromRandomStoreAck != null)
 		{
@@ -26980,9 +26980,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive RankingListInfoQueryAck Result={_1.Result}");
 		if (_1.Result == 0 && _1.RankingListInfo != null)
 		{
-			RankingListInfo rankingListInfo = PBTransformer._0024JdB(_1.RankingListInfo);
-			DebugUtility._0024Odb(rankingListInfo.ToString());
-			m_gamePlayer._0024bUd(rankingListInfo);
+			RankingListInfo rankingListInfo = PBTransformer._0024xdB(_1.RankingListInfo);
+			DebugUtility._0024qdb(rankingListInfo.ToString());
+			m_gamePlayer._0024lzd(rankingListInfo);
 		}
 		if (EventOnRankingListInfoQueryAck != null)
 		{
@@ -27000,11 +27000,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		int itemId = _1.ItemId;
 		string orderId = _1.OrderId;
-		List<BagItem> list = PBTransformer._0024NVb(_1.ChangedItems);
+		List<BagItem> list = PBTransformer._0024sVb(_1.ChangedItems);
 		int rechargeMoneyNum = _1.RechargeMoneyNum;
 		Debug.Log($"Receive RechargeStoreDeliverItemNtf StoreItemId={itemId} OrderId={orderId} rechargeMoneyNum={rechargeMoneyNum}");
-		m_gamePlayer._0024LOd(list);
-		m_gamePlayer._0024cUd(itemId, rechargeMoneyNum, orderId);
+		m_gamePlayer._0024Ptd(list);
+		m_gamePlayer._0024mzd(itemId, rechargeMoneyNum, orderId);
 		if (EventOnRechargeStoreBoughtItemNtf != null)
 		{
 			EventOnRechargeStoreBoughtItemNtf(orderId);
@@ -27014,7 +27014,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(RechargeStoreResetFirstRechargeNtf _1)
 	{
 		Debug.Log("Receive RechargeStoreResetFirstRechargeNtf");
-		m_gamePlayer._0024tTD();
+		m_gamePlayer._0024KzD();
 		if (EventOnRechargeStoreResetFirstRechargeNtf != null)
 		{
 			EventOnRechargeStoreResetFirstRechargeNtf();
@@ -27029,7 +27029,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive VoucherRechargeAck result = {result} ziLongResult = {ziLongResult} ziLongVoucherId = {ziLongVoucherId} ZilongVoucherNum = {_1.ZilongVoucherNum}");
 		if (ziLongResult == "1")
 		{
-			m_gamePlayer._0024dUd(_1.ZilongVoucherNum);
+			m_gamePlayer._0024nzd(_1.ZilongVoucherNum);
 		}
 		if (EventOnVoucherRechargeAck != null)
 		{
@@ -27046,7 +27046,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive VoucherNumQueryAck result = {result} ziLongResult = {ziLongResult} ziLongVoucherId = {ziLongVoucherId} ziLongVoucherNum = {zilongVoucherNum}");
 		if (ziLongResult == "1")
 		{
-			m_gamePlayer._0024dUd(zilongVoucherNum);
+			m_gamePlayer._0024nzd(zilongVoucherNum);
 		}
 		if (EventOnVoucherRechargeAck != null)
 		{
@@ -27082,7 +27082,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("Send RedPointCharSetupUpdateReq");
 		RedPointCharSetupUpdateReq redPointCharSetupUpdateReq = new RedPointCharSetupUpdateReq();
-		redPointCharSetupUpdateReq.UpdateInfo = PBTransformer._0024LdB(_1);
+		redPointCharSetupUpdateReq.UpdateInfo = PBTransformer._0024zdB(_1);
 		if (!SendMessage(redPointCharSetupUpdateReq))
 		{
 			Debug.LogError("send RedPointCharSetupUpdateReq failed!");
@@ -27096,10 +27096,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive RedPointCharSetupUpdateAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			RedPointCharSetUpInfo redPointCharSetUpInfo = PBTransformer._0024mdB(_1.UpdateInfo);
+			RedPointCharSetUpInfo redPointCharSetUpInfo = PBTransformer._0024ZdB(_1.UpdateInfo);
 			if (redPointCharSetUpInfo != null)
 			{
-				m_gamePlayer._0024zxD(redPointCharSetUpInfo);
+				m_gamePlayer._0024xCe(redPointCharSetUpInfo);
 			}
 		}
 		EventOnRedPointCharSetupUpdateAck?.Invoke(_1.Result);
@@ -27130,9 +27130,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive RelicBattleStartBattleAck EntryId:{0} levelId:{1} Result:{2}", _1.EntryId, _1.LevelId, _1.Result);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024tUd(_1.EntryId, _1.LevelId);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024dZd(_1.EntryId, _1.LevelId);
 		}
 		if (EventOnRelicBattleStartBattleAck != null)
 		{
@@ -27146,10 +27146,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		RelicBattleFinishBattleReq relicBattleFinishBattleReq = new RelicBattleFinishBattleReq();
 		relicBattleFinishBattleReq.EntryId = _1;
 		relicBattleFinishBattleReq.LevelId = _1;
-		relicBattleFinishBattleReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		relicBattleFinishBattleReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			relicBattleFinishBattleReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			relicBattleFinishBattleReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -27166,11 +27166,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.Rewards != null)
 			{
-				list = PBTransformer._0024NVb(_1.Rewards);
+				list = PBTransformer._0024sVb(_1.Rewards);
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-			m_gamePlayer._0024TUd(_1.EntryId, _1.LevelId, _1.AchievementIds, list, battleRecord, battleResultStatInfo);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+			m_gamePlayer._0024DZd(_1.EntryId, _1.LevelId, _1.AchievementIds, list, battleRecord, battleResultStatInfo);
 		}
 		if (EventOnRelicBattleFinishBattleAck != null)
 		{
@@ -27192,7 +27192,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive RelicBattleResetBattleAck EntryId:{0} levelId:{1} Result:{2}", _1.EntryId, _1.LevelId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024uUd(_1.EntryId, _1.LevelId);
+			m_gamePlayer._0024eZd(_1.EntryId, _1.LevelId);
 		}
 		if (EventOnRelicBattleResetBattleAck != null)
 		{
@@ -27224,21 +27224,21 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProRelicBattleCompletedInfo totalUserInfo in _1.TotalUserInfos)
 				{
-					list.Add(PBTransformer._0024rdB(totalUserInfo));
+					list.Add(PBTransformer._0024EDB(totalUserInfo));
 				}
 			}
 			if (_1.CharUserInfos != null)
 			{
 				foreach (ProRelicBattleCompletedInfo charUserInfo in _1.CharUserInfos)
 				{
-					list2.Add(PBTransformer._0024rdB(charUserInfo));
+					list2.Add(PBTransformer._0024EDB(charUserInfo));
 				}
 			}
 			if (_1.SkillUserInfos != null)
 			{
 				foreach (ProRelicBattleCompletedInfo skillUserInfo in _1.SkillUserInfos)
 				{
-					list3.Add(PBTransformer._0024rdB(skillUserInfo));
+					list3.Add(PBTransformer._0024EDB(skillUserInfo));
 				}
 			}
 		}
@@ -27268,13 +27268,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<RelicBattleEntryRankInfo> list = new List<RelicBattleEntryRankInfo>();
 			foreach (ProRelicBattleEntryRankInfo rankInfo in _1.RankInfos)
 			{
-				RelicBattleEntryRankInfo relicBattleEntryRankInfo = PBTransformer._0024SdB(rankInfo);
+				RelicBattleEntryRankInfo relicBattleEntryRankInfo = PBTransformer._0024gDB(rankInfo);
 				if (relicBattleEntryRankInfo != null)
 				{
 					list.Add(relicBattleEntryRankInfo);
 				}
 			}
-			m_gamePlayer._0024BXD(list);
+			m_gamePlayer._0024ZCe(list);
 		}
 		if (EventOnRelicBattleHisEntryGetRankAck != null)
 		{
@@ -27301,11 +27301,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		BattleBeginInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024dwb(_1.BattleBeginInfo);
-			m_gamePlayer._0024ZrD(_1.SectionId, null, out var _);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			arg = PBTransformer._0024Iwb(_1.BattleBeginInfo);
+			m_gamePlayer._0024rWD(_1.SectionId, null, out var _);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnRiftSectionStartAck != null)
 		{
@@ -27322,24 +27322,24 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list4 = null;
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
 			int num = 0;
 			if (_1.FriendRewardInfo != null)
 			{
 				num = _1.FriendRewardInfo.CharId;
 			}
-			m_gamePlayer._0024Fvd(_1.SectionId, _1.Grade, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, battleRecord, num, _1.UseWorldRiftTicket);
-			m_gamePlayer._0024LOd(list = PBTransformer._0024NVb(_1.Rewards));
-			m_gamePlayer._0024LOd(list2 = PBTransformer._0024NVb(_1.TreasureRewards));
-			m_gamePlayer._0024LOd(list3 = PBTransformer._0024NVb(_1.AchievementRewards));
+			m_gamePlayer._0024PZd(_1.SectionId, _1.Grade, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, battleRecord, num, _1.UseWorldRiftTicket);
+			m_gamePlayer._0024Ptd(list = PBTransformer._0024sVb(_1.Rewards));
+			m_gamePlayer._0024Ptd(list2 = PBTransformer._0024sVb(_1.TreasureRewards));
+			m_gamePlayer._0024Ptd(list3 = PBTransformer._0024sVb(_1.AchievementRewards));
 			if (_1.NoviceSpeedRewards != null)
 			{
-				list4 = PBTransformer._0024NVb(_1.NoviceSpeedRewards);
-				m_gamePlayer._0024LOd(list4);
+				list4 = PBTransformer._0024sVb(_1.NoviceSpeedRewards);
+				m_gamePlayer._0024Ptd(list4);
 			}
 			if (_1.FriendRewardInfo != null)
 			{
-				m_gamePlayer._0024Isd(_1.FriendRewardInfo.Reputation, _1: true);
+				m_gamePlayer._0024MWd(_1.FriendRewardInfo.Reputation, _1: true);
 			}
 			LogReward("RiftBattleSectionFinishedAck", list);
 		}
@@ -27356,13 +27356,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024gvd(_1.SectionId, _1.Nums);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024qZd(_1.SectionId, _1.Nums);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 			if (_1.NoviceSpeedRewards != null)
 			{
-				list2 = PBTransformer._0024NVb(_1.NoviceSpeedRewards);
-				m_gamePlayer._0024LOd(list2);
+				list2 = PBTransformer._0024sVb(_1.NoviceSpeedRewards);
+				m_gamePlayer._0024Ptd(list2);
 			}
 		}
 		if (EventOnRiftBattleSectionRaid != null)
@@ -27377,9 +27377,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Gvd(_1.ChapterId, _1.Index);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024QZd(_1.ChapterId, _1.Index);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnRiftChapterRewardGain != null)
 		{
@@ -27390,7 +27390,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public void OnMessage(RiftRefreshChallengeNumsNtf _1)
 	{
 		Debug.Log("Receive RiftRefreshChallengeNumsNtf Version: ", _1.Version);
-		m_riftDS._0024yrc();
+		m_riftDS._0024tVc();
 		if (EventOnRiftRefreshChallengeNums != null)
 		{
 			EventOnRiftRefreshChallengeNums();
@@ -27416,10 +27416,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		RiftBattleSectionFinishedReq riftBattleSectionFinishedReq = new RiftBattleSectionFinishedReq();
 		riftBattleSectionFinishedReq.SectionId = _1;
 		riftBattleSectionFinishedReq.UseWorldRiftTicket = _1;
-		riftBattleSectionFinishedReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		riftBattleSectionFinishedReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			riftBattleSectionFinishedReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			riftBattleSectionFinishedReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -27469,7 +27469,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		stringBuilder.AppendLine();
 		foreach (BagItem item in _1)
 		{
-			stringBuilder.Append(BagItemHelper._0024mKB(item.m_type, item.m_itemId));
+			stringBuilder.Append(BagItemHelper._0024lLB(item.m_type, item.m_itemId));
 			stringBuilder.Append(" type:");
 			stringBuilder.Append(item.m_type);
 			stringBuilder.Append(" id:");
@@ -27492,8 +27492,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive RiftReviewSectionStartAck SectionId:{_1.SectionId} Result:{_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ivd(_1.SectionId);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024SZd(_1.SectionId);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnRiftReviewStartAck != null)
 		{
@@ -27509,15 +27509,15 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list3 = null;
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			List<RiftReviewSectionInfo> list4 = PBTransformer._0024wdB(_1.RecordRewards);
-			m_gamePlayer._0024jvd(_1.SectionId, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, battleRecord, list4);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.TreasureRewards);
-			m_gamePlayer._0024LOd(list2);
-			list3 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list3);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			List<RiftReviewSectionInfo> list4 = PBTransformer._0024JDB(_1.RecordRewards);
+			m_gamePlayer._0024tZd(_1.SectionId, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, battleRecord, list4);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.TreasureRewards);
+			m_gamePlayer._0024Ptd(list2);
+			list3 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list3);
 		}
 		if (EventOnRiftReviewBattleSectionFinished != null)
 		{
@@ -27530,7 +27530,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive RiftReviewAchievementDialogueAck DialogueId:{_1.AchievementDialogueId} Result:{_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Kvd(_1.AchievementDialogueId);
+			m_gamePlayer._0024UZd(_1.AchievementDialogueId);
 		}
 		if (EventOnRiftReviewDialogFinish != null)
 		{
@@ -27559,11 +27559,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		RiftReviewBattleSectionFinishedReq riftReviewBattleSectionFinishedReq = new RiftReviewBattleSectionFinishedReq
 		{
 			SectionId = _1,
-			BattleReport = PBTransformer._0024YVb(_1)
+			BattleReport = PBTransformer._0024dwb(_1)
 		};
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			riftReviewBattleSectionFinishedReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			riftReviewBattleSectionFinishedReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -27579,7 +27579,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public void SendRiftReviewAchievementDialogueStartReq(int _1)
 	{
-		m_gamePlayer._0024lvd(_1, out var _, out var _);
+		m_gamePlayer._0024vZd(_1, out var _, out var _);
 	}
 
 	public bool SendRiftReviewAchievementDialogueFinishReq(int _1)
@@ -27605,9 +27605,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<ItemInfo> list = new List<ItemInfo>();
 			foreach (ProItemInfo useItem in _1.UseItems)
 			{
-				list.Add(PBTransformer._0024PVb(useItem));
+				list.Add(PBTransformer._0024uVb(useItem));
 			}
-			m_gamePlayer._0024QVd(_1.CrystalInstId, list, _1.NewExp);
+			m_gamePlayer._0024AAD(_1.CrystalInstId, list, _1.NewExp);
 		}
 		if (EventOnSBSectHuanShouCrystalStrengthenAck != null)
 		{
@@ -27623,9 +27623,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.NewTerm != null)
 			{
-				sBSectHuanShouCrystalTermInfo = PBTransformer._0024heB(_1.NewTerm);
+				sBSectHuanShouCrystalTermInfo = PBTransformer._0024UeB(_1.NewTerm);
 			}
-			m_gamePlayer._0024rVd(_1.CrystalInstId, _1.RemoveTermTypes, _1.NewEvolveTimes, sBSectHuanShouCrystalTermInfo);
+			m_gamePlayer._0024bAD(_1.CrystalInstId, _1.RemoveTermTypes, _1.NewEvolveTimes, sBSectHuanShouCrystalTermInfo);
 		}
 		if (EventOnSBSectHuanShouCrystalUpgradeAck != null)
 		{
@@ -27641,9 +27641,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.ReforgeTerm != null)
 			{
-				sBSectHuanShouCrystalTermInfo = PBTransformer._0024heB(_1.ReforgeTerm);
+				sBSectHuanShouCrystalTermInfo = PBTransformer._0024UeB(_1.ReforgeTerm);
 			}
-			m_gamePlayer._0024RVd(_1.CrystalInstId, _1.SlotIdx, sBSectHuanShouCrystalTermInfo);
+			m_gamePlayer._0024BAD(_1.CrystalInstId, _1.SlotIdx, sBSectHuanShouCrystalTermInfo);
 		}
 		if (EventOnSBSectHuanShouCrystalReforgeAck != null)
 		{
@@ -27656,7 +27656,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouCrystalReforgeConfirmAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024sVd(_1.CrystalInstId, _1.Accepted);
+			m_gamePlayer._0024cAD(_1.CrystalInstId, _1.Accepted);
 		}
 		if (EventOnSBSectHuanShouCrystalReforgeConfirmAck != null)
 		{
@@ -27673,10 +27673,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<BagItem>();
 			foreach (ProBagItemInfo item in _1.Output)
 			{
-				list.Add(PBTransformer._0024MVb(item));
+				list.Add(PBTransformer._0024rVb(item));
 			}
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024XVd(_1.CrystalIdList);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024HAD(_1.CrystalIdList);
 		}
 		if (EventOnSBSectHuanShouCrystalDecomposeAck != null)
 		{
@@ -27693,10 +27693,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<BagItem>();
 			foreach (ProBagItemInfo item in _1.Output)
 			{
-				list.Add(PBTransformer._0024MVb(item));
+				list.Add(PBTransformer._0024rVb(item));
 			}
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024xVd(_1.RewardIdx);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024hAD(_1.RewardIdx);
 		}
 		if (EventOnSBSectHuanShouCrystalGainFragRewardAck != null)
 		{
@@ -27709,7 +27709,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouPrefabChangeBaseAck result :" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024vVd(_1.PrefabIdx, _1.HuanShouId);
+			m_gamePlayer._0024fAD(_1.PrefabIdx, _1.HuanShouId);
 		}
 		if (EventOnSBSectHuanShouPrefabChangeBaseAck != null)
 		{
@@ -27722,7 +27722,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouPrefabChangeCrystalPlanAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024wVd(_1.PrefabIdx, _1.CrystalPlanId);
+			m_gamePlayer._0024gAD(_1.PrefabIdx, _1.CrystalPlanId);
 		}
 		if (EventOnSBSectHuanShouPrefabChangeCrystalPlanAck != null)
 		{
@@ -27735,7 +27735,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouPrefabChangeNameAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024VVd(_1.PrefabIdx, _1.Name);
+			m_gamePlayer._0024FAD(_1.PrefabIdx, _1.Name);
 		}
 		if (EventOnSBSectHuanShouPrefabChangeNameAck != null)
 		{
@@ -27748,7 +27748,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouPrefabClearAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024WVd(_1.PrefabIdx);
+			m_gamePlayer._0024GAD(_1.PrefabIdx);
 		}
 		if (EventOnSBSectHuanShouPrefabClearAck != null)
 		{
@@ -27761,7 +27761,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouCrystalPlanEquipCrystalAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024SVd(_1.CrystalPlanIdx, _1.CrystalSlotIdx, _1.CrystalInstId);
+			m_gamePlayer._0024CAD(_1.CrystalPlanIdx, _1.CrystalSlotIdx, _1.CrystalInstId);
 		}
 		if (EventOnSBSectHuanShouCrystalPlanEquipCrystalAck != null)
 		{
@@ -27774,7 +27774,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouCrystalPlanUnequipCrystalAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024tVd(_1.CrystalPlanIdx, _1.CrystalSlotIdx);
+			m_gamePlayer._0024dAD(_1.CrystalPlanIdx, _1.CrystalSlotIdx);
 		}
 		if (EventOnSBSectHuanShouCrystalPlanUnequipCrystalAck != null)
 		{
@@ -27787,7 +27787,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouCrystalPlanChangePlateAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024TVd(_1.CrystalPlanIdx, _1.CrystalPlateId);
+			m_gamePlayer._0024DAD(_1.CrystalPlanIdx, _1.CrystalPlateId);
 		}
 		if (EventOnSBSectHuanShouCrystalPlanChangePlateAck != null)
 		{
@@ -27800,7 +27800,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouCrystalPlanChangeNameAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024uVd(_1.CrystalPlanIdx, _1.Name);
+			m_gamePlayer._0024eAD(_1.CrystalPlanIdx, _1.Name);
 		}
 		if (EventOnSBSectHuanShouCrystalPlanChangeNameAck != null)
 		{
@@ -27813,7 +27813,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouCrystalPlanClearAck version:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024UVd(_1.CrystalPlanIdx);
+			m_gamePlayer._0024EAD(_1.CrystalPlanIdx);
 		}
 		if (EventOnSBSectHuanShouCrystalPlanClearAck != null)
 		{
@@ -27831,7 +27831,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				list.Add(new KeyValuePair<int, int>(slotPrefabSaveInfo.Key, slotPrefabSaveInfo.Value));
 			}
-			m_gamePlayer._0024yVd(list);
+			m_gamePlayer._0024iAD(list);
 		}
 		if (EventOnSBSectHuanShouSaveSnapshotAck != null)
 		{
@@ -27848,9 +27848,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<BagItem>();
 			foreach (ProBagItemInfo reward in _1.Rewards)
 			{
-				list.Add(PBTransformer._0024MVb(reward));
+				list.Add(PBTransformer._0024rVb(reward));
 			}
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024Ptd(list);
 			Dictionary<int, DateTime> dictionary = null;
 			if (_1.NewProduceStartTsInfos != null)
 			{
@@ -27860,7 +27860,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 					dictionary.set_Item(newProduceStartTsInfo.Key, new DateTime(newProduceStartTsInfo.Value));
 				}
 			}
-			m_gamePlayer._0024YVd(dictionary);
+			m_gamePlayer._0024IAD(dictionary);
 		}
 		if (EventOnSBSectHuanShouTakeResourcePointAck != null)
 		{
@@ -27877,10 +27877,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<BagItem>();
 			foreach (ProBagItemInfo reward in _1.Rewards)
 			{
-				list.Add(PBTransformer._0024MVb(reward));
+				list.Add(PBTransformer._0024rVb(reward));
 			}
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024zVd(_1.PrayId);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024jAD(_1.PrayId);
 		}
 		if (EventOnSBSectHuanShouPrayAck != null)
 		{
@@ -27893,7 +27893,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHuanShouSaveFormationPrefabAck result:{0}, prefab:{1}", _1.Result, _1.FormationPrefabIndex);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Awd(_1.FormationPrefabIndex);
+			m_gamePlayer._0024KAD(_1.FormationPrefabIndex);
 		}
 		if (EventOnSBSectHuanShouSaveFormationPrefabAck != null)
 		{
@@ -27907,9 +27907,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = new List<BagItem>();
 		foreach (ProBagItemInfo item in _1.ItemList)
 		{
-			list.Add(PBTransformer._0024MVb(item));
+			list.Add(PBTransformer._0024rVb(item));
 		}
-		m_gamePlayer._0024LOd(list);
+		m_gamePlayer._0024Ptd(list);
 	}
 
 	public bool SendSBSectHuanShouCrystalStrengthenReq(long _1, int _1, List<ItemInfo> _1)
@@ -27925,7 +27925,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		sBSectHuanShouCrystalStrengthenReq.CurrExp = _1;
 		foreach (ItemInfo item in _1)
 		{
-			sBSectHuanShouCrystalStrengthenReq.UseItems.Add(PBTransformer._0024OVb(item));
+			sBSectHuanShouCrystalStrengthenReq.UseItems.Add(PBTransformer._0024tVb(item));
 		}
 		if (!m_networkClient.SendMessage(sBSectHuanShouCrystalStrengthenReq))
 		{
@@ -28211,10 +28211,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		secretsDailyCopyFinishedReq.CopyType = (int)_1;
 		secretsDailyCopyFinishedReq.SectionId = _1;
 		secretsDailyCopyFinishedReq.CliqueMissionId = _1;
-		secretsDailyCopyFinishedReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		secretsDailyCopyFinishedReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			secretsDailyCopyFinishedReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			secretsDailyCopyFinishedReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -28254,8 +28254,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SecretsDailyCopyStartAck, Result={_1.Result}, CopyType={_1.CopyType} SectionId={_1.SectionId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Lvd((SecretsCopyType)_1.CopyType, _1.SectionId, _1.CliqueMissionId);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024VZd((SecretsCopyType)_1.CopyType, _1.SectionId, _1.CliqueMissionId);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnSecretsDailyCopyStartAck != null)
 		{
@@ -28274,24 +28274,24 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<BagItem> list3 = null;
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
 			if (_1.DailyRewards != null)
 			{
-				list2.AddRange(PBTransformer._0024NVb(_1.DailyRewards));
+				list2.AddRange(PBTransformer._0024sVb(_1.DailyRewards));
 			}
 			if (_1.NoviceSpeedRewards != null)
 			{
-				list3 = PBTransformer._0024NVb(_1.NoviceSpeedRewards);
+				list3 = PBTransformer._0024sVb(_1.NoviceSpeedRewards);
 			}
 			int num = 0;
 			if (_1.FriendRewardInfo != null)
 			{
-				m_gamePlayer._0024Isd(_1.FriendRewardInfo.Reputation, _1: true);
+				m_gamePlayer._0024MWd(_1.FriendRewardInfo.Reputation, _1: true);
 				num = _1.FriendRewardInfo.CharId;
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024mvd((SecretsCopyType)_1.CopyType, _1.SectionId, _1.CliqueMissionId, battleRecord, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, list, list2, list3, out _2, num);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024wZd((SecretsCopyType)_1.CopyType, _1.SectionId, _1.CliqueMissionId, battleRecord, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, list, list2, list3, out _2, num);
 		}
 		if (EventOnSecretsDailyCopyFinishedAck != null)
 		{
@@ -28310,17 +28310,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<BagItem> list3 = null;
 			if (_1.CompletedRewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.CompletedRewards));
+				list.AddRange(PBTransformer._0024sVb(_1.CompletedRewards));
 			}
 			if (_1.DailyRewards != null)
 			{
-				list2.AddRange(PBTransformer._0024NVb(_1.DailyRewards));
+				list2.AddRange(PBTransformer._0024sVb(_1.DailyRewards));
 			}
 			if (_1.NoviceSpeedRewards != null)
 			{
-				list3 = PBTransformer._0024NVb(_1.NoviceSpeedRewards);
+				list3 = PBTransformer._0024sVb(_1.NoviceSpeedRewards);
 			}
-			m_gamePlayer._0024Mvd((SecretsCopyType)_1.CopyType, _1.SectionId, _1.UseSweepItem, list, list2, list3, out _2);
+			m_gamePlayer._0024WZd((SecretsCopyType)_1.CopyType, _1.SectionId, _1.UseSweepItem, list, list2, list3, out _2);
 		}
 		if (EventOnSecretsDailyCopySweepAck != null)
 		{
@@ -28351,10 +28351,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<BagItem>();
 			if (_1.Rewards != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.Rewards));
-				m_gamePlayer._0024LOd(list);
+				list.AddRange(PBTransformer._0024sVb(_1.Rewards));
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024nvd(_1.SpiritLightId, _1.Num);
+			m_gamePlayer._0024xZd(_1.SpiritLightId, _1.Num);
 		}
 		if (EventOnSecretsSpiritLightSweepAck != null)
 		{
@@ -28377,19 +28377,19 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list3 = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.ExtraDrop);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.LiYuZhaoHuanItems);
-			m_gamePlayer._0024LOd(list2);
-			list3 = PBTransformer._0024NVb(_1.TeXuanFengLiItems);
-			m_gamePlayer._0024LOd(list3);
-			List<BagItem> list4 = PBTransformer._0024NVb(_1.ChangedItems);
+			list = PBTransformer._0024sVb(_1.ExtraDrop);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.LiYuZhaoHuanItems);
+			m_gamePlayer._0024Ptd(list2);
+			list3 = PBTransformer._0024sVb(_1.TeXuanFengLiItems);
+			m_gamePlayer._0024Ptd(list3);
+			List<BagItem> list4 = PBTransformer._0024sVb(_1.ChangedItems);
 			List<int> list5 = new List<int>();
 			list5.AddRange(_1.NewCharacters);
-			SelectCardCostTypeResult selectCardCostTypeResult = PBTransformer._0024EDB(_1.CostResult);
-			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = PBTransformer._0024DDB(_1.GuaranteedTimesInfo);
-			GamePlayer._0024Nvd(_1.CardPoolId, _1.IsSingle, list5, cardGuaranteeTimesInfo, new DateTime(_1.SelectDateTime), selectCardCostTypeResult);
-			m_gamePlayer._0024LOd(list4);
+			SelectCardCostTypeResult selectCardCostTypeResult = PBTransformer._0024sDB(_1.CostResult);
+			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = PBTransformer._0024rDB(_1.GuaranteedTimesInfo);
+			GamePlayer._0024XZd(_1.CardPoolId, _1.IsSingle, list5, cardGuaranteeTimesInfo, new DateTime(_1.SelectDateTime), selectCardCostTypeResult);
+			m_gamePlayer._0024Ptd(list4);
 			arg = list4.FindAll((BagItem bagItem) => bagItem.m_count > 0);
 		}
 		if (EventOnSelectCard != null)
@@ -28403,19 +28403,19 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Dictionary<int, SelectedPoolStatistics> dictionary = new Dictionary<int, SelectedPoolStatistics>();
 		foreach (ProSelectedPoolStatistics statistic in _1.Statistics)
 		{
-			SelectedPoolStatistics selectedPoolStatistics = PBTransformer._0024cDB(statistic);
+			SelectedPoolStatistics selectedPoolStatistics = PBTransformer._0024PDB(statistic);
 			dictionary.Add(selectedPoolStatistics.m_poolId, selectedPoolStatistics);
 		}
 		List<SelectedCardUnit> list = new List<SelectedCardUnit>();
 		foreach (ProSelectedCardUnit unit in _1.Units)
 		{
-			list.Add(PBTransformer._0024bDB(unit));
+			list.Add(PBTransformer._0024ODB(unit));
 			if (ConfigDataLoader.Instance.GetConfigDataCardPoolGroupInfo(unit.SelectedGroupId) == null)
 			{
-				DebugUtility._0024Pdb("找不到抽卡组" + unit.SelectedGroupId);
+				DebugUtility._0024rdb("找不到抽卡组" + unit.SelectedGroupId);
 			}
 		}
-		m_gamePlayer._0024pvd(_1.StartIndex, list, dictionary);
+		m_gamePlayer._0024zZd(_1.StartIndex, list, dictionary);
 		if (EventOnSelectCardStatistics != null)
 		{
 			EventOnSelectCardStatistics(dictionary, list);
@@ -28424,12 +28424,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SelectCardTimesExchangeRewardAck _1)
 	{
-		DebugUtility._0024Odb("SelectCardTimesExchangeRewardAck ExchangeId:{0} Result:{1} Rewards:{2}", _1.ExchangeId, _1.Result, _1.Rewards.ToString('|'));
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		DebugUtility._0024qdb("SelectCardTimesExchangeRewardAck ExchangeId:{0} Result:{1} Rewards:{2}", _1.ExchangeId, _1.Result, _1.Rewards.ToString('|'));
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024GRD(_1.ExchangeId);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024yWD(_1.ExchangeId);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnReceiveSelectReward != null)
 		{
@@ -28442,7 +28442,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CardPoolCustomSetAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024ovd(_1.PoolId, _1.CustomCardIds);
+			m_gamePlayer._0024yZd(_1.PoolId, _1.CustomCardIds);
 		}
 		if (EventOnCardPoolCustomSet != null)
 		{
@@ -28455,7 +28455,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive CardPoolCustomResetAck result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ovd(_1.PoolId);
+			m_gamePlayer._0024YZd(_1.PoolId);
 		}
 		if (EventOnCardPoolCustomReset != null)
 		{
@@ -28492,7 +28492,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCardPoolExchangeReq(int _1, bool _1 = false, int _1 = 0, int _1 = 0)
 	{
-		DebugUtility._0024Odb("SendCardPoolExchangeReq exchangeId:{0}", _1);
+		DebugUtility._0024qdb("SendCardPoolExchangeReq exchangeId:{0}", _1);
 		CardPoolExchangeReq cardPoolExchangeReq = new CardPoolExchangeReq();
 		cardPoolExchangeReq.ExchangeId = _1;
 		cardPoolExchangeReq.IsNew = _1;
@@ -28500,7 +28500,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		cardPoolExchangeReq.ToExchangeId = _1;
 		if (!SendMessage(cardPoolExchangeReq))
 		{
-			DebugUtility._0024Pdb("SendCardPoolExchangeReq failed! exchangeId:{0}", _1);
+			DebugUtility._0024rdb("SendCardPoolExchangeReq failed! exchangeId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -28508,13 +28508,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCardPoolCustomSetReq(int _1, IEnumerable<int> _1)
 	{
-		DebugUtility._0024Odb("Send CardPoolCustomSetReq exchangeId:{0} customCardIds:{1}", _1, _1.ToString('|'));
+		DebugUtility._0024qdb("Send CardPoolCustomSetReq exchangeId:{0} customCardIds:{1}", _1, _1.ToString('|'));
 		CardPoolCustomSetReq cardPoolCustomSetReq = new CardPoolCustomSetReq();
 		cardPoolCustomSetReq.PoolId = _1;
 		cardPoolCustomSetReq.CustomCardIds.AddRange(_1);
 		if (!SendMessage(cardPoolCustomSetReq))
 		{
-			DebugUtility._0024Odb("Send CardPoolCustomSetReq failed! exchangeId:{0} customCardIds:{1}", _1, _1.ToString('|'));
+			DebugUtility._0024qdb("Send CardPoolCustomSetReq failed! exchangeId:{0} customCardIds:{1}", _1, _1.ToString('|'));
 			return false;
 		}
 		return true;
@@ -28522,12 +28522,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendCardPoolCustomResetReq(int _1)
 	{
-		DebugUtility._0024Odb("Send CardPoolCustomResetReq exchangeId:{0}", _1);
+		DebugUtility._0024qdb("Send CardPoolCustomResetReq exchangeId:{0}", _1);
 		CardPoolCustomResetReq cardPoolCustomResetReq = new CardPoolCustomResetReq();
 		cardPoolCustomResetReq.PoolId = _1;
 		if (!SendMessage(cardPoolCustomResetReq))
 		{
-			DebugUtility._0024Odb("Send CardPoolCustomResetReq failed! exchangeId:{0}", _1);
+			DebugUtility._0024qdb("Send CardPoolCustomResetReq failed! exchangeId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -28535,14 +28535,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendManualUnlockCardPoolReq(int _1)
 	{
-		DebugUtility._0024Odb("SendManualUnlockCardPoolReq PoolId:{0}", _1);
+		DebugUtility._0024qdb("SendManualUnlockCardPoolReq PoolId:{0}", _1);
 		ManualUnlockCardPoolReq manualUnlockCardPoolReq = new ManualUnlockCardPoolReq
 		{
 			PoolId = _1
 		};
 		if (!SendMessage(manualUnlockCardPoolReq))
 		{
-			DebugUtility._0024Pdb("SendManualUnlockCardPoolReq failed! poolId:{0}", _1);
+			DebugUtility._0024rdb("SendManualUnlockCardPoolReq failed! poolId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -28550,20 +28550,20 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(CardPoolExchangeAck _1)
 	{
-		DebugUtility._0024Odb("receive CardPoolExchangeAck result:{0} exchangeId:{1}", _1.Result, _1.ExchangeId);
+		DebugUtility._0024qdb("receive CardPoolExchangeAck result:{0} exchangeId:{1}", _1.Result, _1.ExchangeId);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.OutputItems);
+			list = PBTransformer._0024sVb(_1.OutputItems);
 			if (_1.IsNew)
 			{
-				m_gamePlayer._0024lRD(_1.ExchangeId, _1.FromExchangeId, _1.ToExchangeId);
+				m_gamePlayer._0024CxD(_1.ExchangeId, _1.FromExchangeId, _1.ToExchangeId);
 			}
 			else
 			{
-				m_gamePlayer._0024KRD(_1.ExchangeId);
+				m_gamePlayer._0024cxD(_1.ExchangeId);
 			}
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnCardPoolExchange != null)
 		{
@@ -28573,10 +28573,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ManualUnlockCardPoolAck _1)
 	{
-		DebugUtility._0024Odb("receive ManualUnlockCardPoolAck result:{0} poolId:{1}", _1.Result, _1.PoolId);
+		DebugUtility._0024qdb("receive ManualUnlockCardPoolAck result:{0} poolId:{1}", _1.Result, _1.PoolId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Svd(_1.PoolId);
+			m_gamePlayer._0024CaD(_1.PoolId);
 		}
 		if (EventOnManualUnlockCardPoolAck != null)
 		{
@@ -28596,8 +28596,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		WishJewelrySelectResultInfo wishJewelrySelectResultInfo = null;
 		if (_1.Result == 0)
 		{
-			wishJewelrySelectResultInfo = PBTransformer._0024HDB(_1.ResultInfo, _1.ActivityId, _1.PoolId, _1.IsSingle, _1.Result);
-			m_gamePlayer._0024tvd(wishJewelrySelectResultInfo);
+			wishJewelrySelectResultInfo = PBTransformer._0024vDB(_1.ResultInfo, _1.ActivityId, _1.PoolId, _1.IsSingle, _1.Result);
+			m_gamePlayer._0024daD(wishJewelrySelectResultInfo);
 		}
 		if (EventOnSelectWishJewelryAck != null)
 		{
@@ -28610,7 +28610,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SelectWishJewelrySetTrackItemAck ActivityId:{0} PoolId:{1} TrackItemId:{2} Result:{3}", _1.ActivityId, _1.PoolId, _1.TrackItemId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Tvd(_1.ActivityId, _1.PoolId, _1.TrackItemId);
+			m_gamePlayer._0024DaD(_1.ActivityId, _1.PoolId, _1.TrackItemId);
 		}
 		if (EventOnSelectWishJewelrySetTrackItemAck != null)
 		{
@@ -28624,8 +28624,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Items);
-			m_gamePlayer._0024uvd(_1.InstanceId, list);
+			list = PBTransformer._0024sVb(_1.Items);
+			m_gamePlayer._0024eaD(_1.InstanceId, list);
 		}
 		if (EventOnSelectWishJewelryClaimGiftItemsAck != null)
 		{
@@ -28635,14 +28635,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSelectWishJewelryReq(int _1, int _1, bool _1)
 	{
-		DebugUtility._0024Odb("Send SelectWishJewelryReq activityId:{0} poolId:{1} isSingle:{2}", _1, _1, _1);
+		DebugUtility._0024qdb("Send SelectWishJewelryReq activityId:{0} poolId:{1} isSingle:{2}", _1, _1, _1);
 		SelectWishJewelryReq selectWishJewelryReq = new SelectWishJewelryReq();
 		selectWishJewelryReq.ActivityId = _1;
 		selectWishJewelryReq.PoolId = _1;
 		selectWishJewelryReq.IsSingle = _1;
 		if (!SendMessage(selectWishJewelryReq))
 		{
-			DebugUtility._0024Pdb("Send SelectWishJewelryReq failed! activityId:{0} poolId:{1} isSingle:{2}", _1, _1, _1);
+			DebugUtility._0024rdb("Send SelectWishJewelryReq failed! activityId:{0} poolId:{1} isSingle:{2}", _1, _1, _1);
 			return false;
 		}
 		return true;
@@ -28650,14 +28650,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSelectWishJewelrySetTrackItemReq(int _1, int _1, int _1)
 	{
-		DebugUtility._0024Odb("Send SelectWishJewelrySetTrackItemReq activityId:{0} poolId:{1} trackItemId:{2}", _1, _1, _1);
+		DebugUtility._0024qdb("Send SelectWishJewelrySetTrackItemReq activityId:{0} poolId:{1} trackItemId:{2}", _1, _1, _1);
 		SelectWishJewelrySetTrackItemReq selectWishJewelrySetTrackItemReq = new SelectWishJewelrySetTrackItemReq();
 		selectWishJewelrySetTrackItemReq.ActivityId = _1;
 		selectWishJewelrySetTrackItemReq.PoolId = _1;
 		selectWishJewelrySetTrackItemReq.TrackItemId = _1;
 		if (!SendMessage(selectWishJewelrySetTrackItemReq))
 		{
-			DebugUtility._0024Pdb("Send SelectWishJewelrySetTrackItemReq failed! activityId:{0} poolId:{1} trackItemId:{2}", _1, _1, _1);
+			DebugUtility._0024rdb("Send SelectWishJewelrySetTrackItemReq failed! activityId:{0} poolId:{1} trackItemId:{2}", _1, _1, _1);
 			return false;
 		}
 		return true;
@@ -28665,14 +28665,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSelectWishJewelryClaimGiftItemsReq(ulong _1)
 	{
-		DebugUtility._0024Odb("Send SelectWishJewelryClaimGiftItemsReq instanceId:{0}", _1);
+		DebugUtility._0024qdb("Send SelectWishJewelryClaimGiftItemsReq instanceId:{0}", _1);
 		SelectWishJewelryClaimGiftItemsReq selectWishJewelryClaimGiftItemsReq = new SelectWishJewelryClaimGiftItemsReq
 		{
 			InstanceId = _1
 		};
 		if (!SendMessage(selectWishJewelryClaimGiftItemsReq))
 		{
-			DebugUtility._0024Pdb("Send SelectWishJewelryClaimGiftItemsReq failed! instanceId:{0}", _1);
+			DebugUtility._0024rdb("Send SelectWishJewelryClaimGiftItemsReq failed! instanceId:{0}", _1);
 			return false;
 		}
 		return true;
@@ -28701,11 +28701,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProSBSectCharacterInfo sectCharList in _1.SectCharLists)
 				{
-					SBSectCharacterInfo item = PBTransformer._0024LDB(sectCharList);
+					SBSectCharacterInfo item = PBTransformer._0024zDB(sectCharList);
 					list.Add(item);
 				}
 			}
-			m_gamePlayer._0024Wvd(_1.FirstEnter, list);
+			m_gamePlayer._0024GaD(_1.FirstEnter, list);
 		}
 		if (EventOnSBSectCharacterEnterAck != null)
 		{
@@ -28725,7 +28725,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectCharacterLeaveAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024xvd();
+			m_gamePlayer._0024haD();
 		}
 		if (EventOnSBSectCharacterLeaveAck != null)
 		{
@@ -28746,7 +28746,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectHomeStyleChangeAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024yvd(_1.HomeStyleId);
+			m_gamePlayer._0024iaD(_1.HomeStyleId);
 		}
 		if (EventOnSBSectHomeStyleChangeAck != null)
 		{
@@ -28767,7 +28767,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectPlaqueStyleChangeAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Yvd(_1.PlaqueStyleId);
+			m_gamePlayer._0024IaD(_1.PlaqueStyleId);
 		}
 		if (EventOnSBSectPlaqueStyleChangeAck != null)
 		{
@@ -28802,7 +28802,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.Add(shiFuId.Key, shiFuId.Value);
 			}
-			m_gamePlayer._0024zvd(dictionary);
+			m_gamePlayer._0024jaD(dictionary);
 		}
 		if (EventOnSBSectShiTuRelationReadyAck != null)
 		{
@@ -28824,7 +28824,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectTuDiChangeAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Zvd(_1.SlotId, _1.CharId);
+			m_gamePlayer._0024JaD(_1.SlotId, _1.CharId);
 		}
 		if (EventOnSBSectTuDiChangeAck != null)
 		{
@@ -28848,7 +28848,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectCharEquipSkillAck charId:{0} skillId:{1} result:{2} ", _1.CharId, _1.SkillId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024aVd(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
+			m_gamePlayer._0024kaD(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
 		}
 		if (EventOnSBSectCharEquipSkillAck != null)
 		{
@@ -28872,7 +28872,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectCharUnEquipSkillAck charId:{0} skillId:{1} result:{2} ", _1.CharId, _1.SkillId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024AVd(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
+			m_gamePlayer._0024KaD(_1.CharId, _1.SkillId, _1.Active, _1.FromBattle);
 		}
 		if (EventOnSBSectCharUnEquipSkillAck != null)
 		{
@@ -28894,7 +28894,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectCharEquipScrollAck charId:{0} ScrollInstanceId:{1} result:{2} ", _1.CharId, _1.ScrollInstanceId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024bVd(_1.CharId, _1.ScrollInstanceId);
+			m_gamePlayer._0024laD(_1.CharId, _1.ScrollInstanceId);
 		}
 		if (EventOnSBSectCharEquipScrollAck != null)
 		{
@@ -28916,7 +28916,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectCharUnEquipScrollAck charId:{0} EquipType:{1} result:{2} ", _1.CharId, _1.EquipType, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024BVd(_1.CharId, (CharacterEquipType)_1.EquipType);
+			m_gamePlayer._0024LaD(_1.CharId, (CharacterEquipType)_1.EquipType);
 		}
 		if (EventOnSBSectCharUnEquipScrollAck != null)
 		{
@@ -28939,7 +28939,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectCharEquipSoulAck charId:{0} SoulInstanceId:{1} SlotIndex:{2} result:{3} ", _1.CharId, _1.SoulInstanceId, _1.SlotIndex, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024cVd(_1.CharId, _1.SoulInstanceId, _1.SlotIndex);
+			m_gamePlayer._0024maD(_1.CharId, _1.SoulInstanceId, _1.SlotIndex);
 		}
 		if (EventOnSBSectCharEquipSoulAck != null)
 		{
@@ -28961,7 +28961,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectCharUnEquipSoulAck charId:{0} SoulInstanceId:{1} result:{2} ", _1.CharId, _1.SoulInstanceId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024CVd(_1.CharId, _1.SoulInstanceId);
+			m_gamePlayer._0024MaD(_1.CharId, _1.SoulInstanceId);
 		}
 		if (EventOnSBSectCharUnEquipSoulAck != null)
 		{
@@ -28972,35 +28972,35 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SBSectSeasonInitNtf _1)
 	{
 		Debug.Log("Receive SBSectSeasonInitNtf SeasonId:{0} ", _1.SeasonId);
-		m_gamePlayer._0024dVd(_1.SeasonId, (SBSectSeasonStage)_1.Stage, _1.Force);
+		m_gamePlayer._0024naD(_1.SeasonId, (SBSectSeasonStage)_1.Stage, _1.Force);
 		if (!_1.IsInChallenge)
 		{
-			m_gamePlayer._0024HVd();
+			m_gamePlayer._0024RaD();
 		}
 	}
 
 	private void OnMessage(SBSectNewSeasonNtf _1)
 	{
 		Debug.Log("Receive SBSectNewSeasonNtf SeasonId:{0} ", _1.SeasonId);
-		m_gamePlayer._0024dVd(_1.SeasonId, (SBSectSeasonStage)_1.Stage, 0);
+		m_gamePlayer._0024naD(_1.SeasonId, (SBSectSeasonStage)_1.Stage, 0);
 	}
 
 	private void OnMessage(SBSectJoinSeasonNtf _1)
 	{
 		Debug.Log("Receive SBSectJoinSeasonNtf SeasonId:{0} ", _1.SeasonId);
-		m_gamePlayer._0024DVd(_1.SeasonId, (SBSectSeasonStage)_1.Stage, _1.Force);
+		m_gamePlayer._0024NaD(_1.SeasonId, (SBSectSeasonStage)_1.Stage, _1.Force);
 	}
 
 	private void OnMessage(SBSectSeasonStageUpdateNtf _1)
 	{
 		Debug.Log("Receive SBSectSeasonStageUpdateNtf");
-		m_gamePlayer._0024eVd(_1.SeasonId, (SBSectSeasonStage)_1.Stage);
+		m_gamePlayer._0024oaD(_1.SeasonId, (SBSectSeasonStage)_1.Stage);
 	}
 
 	private void OnMessage(SBSectUserForceUpdateNtf _1)
 	{
 		Debug.Log("Receive SBSectUserForceUpdateNtf");
-		m_gamePlayer._0024EVd(_1.CurForce);
+		m_gamePlayer._0024OaD(_1.CurForce);
 	}
 
 	public bool SendSBSectBattleMatchReq()
@@ -29018,12 +29018,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			DateTime dateTime = new DateTime(_1.ConfirmEndTime);
-			sBSectDefenceInfo = PBTransformer._0024WDB(_1.MatchedUserInfo);
+			sBSectDefenceInfo = PBTransformer._0024keB(_1.MatchedUserInfo);
 			if (_1.DefenderSummaryInfo != null)
 			{
-				sBSectDefencePlayerSummaryInfo = PBTransformer._0024PDB(_1.DefenderSummaryInfo);
+				sBSectDefencePlayerSummaryInfo = PBTransformer._0024deB(_1.DefenderSummaryInfo);
 			}
-			m_gamePlayer._0024fVd(_1.InstanceId, sBSectDefenceInfo, sBSectDefencePlayerSummaryInfo, dateTime, _1.OtherForce);
+			m_gamePlayer._0024paD(_1.InstanceId, sBSectDefenceInfo, sBSectDefencePlayerSummaryInfo, dateTime, _1.OtherForce);
 		}
 		if (EventOnSBSectBattleMatchAck != null)
 		{
@@ -29045,7 +29045,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SBSectBattleMatchConfirmAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024FVd(_1.InstanceId, _1.Agree);
+			m_gamePlayer._0024PaD(_1.InstanceId, _1.Agree);
 		}
 		if (EventOnSBSectBattleMatchConfirmAck != null)
 		{
@@ -29069,12 +29069,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			DateTime dateTime = new DateTime(_1.ConfirmEndTime);
-			sBSectDefenceInfo = PBTransformer._0024WDB(_1.MatchedUserInfo);
+			sBSectDefenceInfo = PBTransformer._0024keB(_1.MatchedUserInfo);
 			if (_1.DefenderSummaryInfo != null)
 			{
-				sBSectDefencePlayerSummaryInfo = PBTransformer._0024PDB(_1.DefenderSummaryInfo);
+				sBSectDefencePlayerSummaryInfo = PBTransformer._0024deB(_1.DefenderSummaryInfo);
 			}
-			m_gamePlayer._0024gVd(_1.InstanceId, sBSectDefenceInfo, sBSectDefencePlayerSummaryInfo, dateTime, _1.OtherForce, _1.FromRevengeId);
+			m_gamePlayer._0024qaD(_1.InstanceId, sBSectDefenceInfo, sBSectDefencePlayerSummaryInfo, dateTime, _1.OtherForce, _1.FromRevengeId);
 		}
 		if (EventOnSBSectBattleRevengeAck != null)
 		{
@@ -29094,7 +29094,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectRankListAck Result:{_1.Result},myRank:{_1.CurRank},Count:{((_1.Users != null) ? _1.Users.Count : 0)}");
 		if (EventOnSBSectRankListAck != null)
 		{
-			EventOnSBSectRankListAck(_1.Result, _1.CurRank, PBTransformer._0024CeB(_1.Users));
+			EventOnSBSectRankListAck(_1.Result, _1.CurRank, PBTransformer._0024qeB(_1.Users));
 		}
 	}
 
@@ -29125,10 +29125,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SBSectClaimReputationRewardAck _1)
 	{
 		Debug.Log("Receive SBSectClaimReputationRewardAck result:{0} ", _1.Result);
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024GVd(_1.ClaimedLevel, list);
+			m_gamePlayer._0024QaD(_1.ClaimedLevel, list);
 		}
 		if (EventOnSBSectClaimReputationRewardAck != null)
 		{
@@ -29169,7 +29169,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SBSectDefenceInfo4Export arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024deB(_1.DefenceInfo);
+			arg = PBTransformer._0024QeB(_1.DefenceInfo);
 		}
 		if (EventOnSBSectCityDefenceGetAck != null)
 		{
@@ -29195,7 +29195,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectOrganSurgeryStudyAck Result={_1.Result} id={_1.Id}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iXD(_1.Id);
+			m_gamePlayer._0024gde(_1.Id);
 		}
 		if (EventOnSBSectOrganSurgeryStudyAck != null)
 		{
@@ -29221,7 +29221,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectOrganUpgradeAck Result={_1.Result} id={_1.Id}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jXD(_1.Id);
+			m_gamePlayer._0024hde(_1.Id);
 		}
 		if (EventOnSBSectOrganUpgradeAck != null)
 		{
@@ -29247,8 +29247,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024jVd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024taD(list);
 		}
 		if (EventOnSBSectGetEmbattleRewardAck != null)
 		{
@@ -29260,7 +29260,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("Send SBSectSaveCityDefenceInfoReq");
 		SBSectSaveCityDefenceInfoReq sBSectSaveCityDefenceInfoReq = new SBSectSaveCityDefenceInfoReq();
-		sBSectSaveCityDefenceInfoReq.CitySimpleInfo = PBTransformer._0024wDB(_1);
+		sBSectSaveCityDefenceInfoReq.CitySimpleInfo = PBTransformer._0024JeB(_1);
 		if (!m_networkClient.SendMessage(sBSectSaveCityDefenceInfoReq))
 		{
 			Debug.LogError("Send SBSectSaveCityDefenceInfoReq fail");
@@ -29274,8 +29274,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectSaveCityDefenceInfoAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			SBSectCityDefenceSimpleInfo sBSectCityDefenceSimpleInfo = PBTransformer._0024VDB(_1.CitySimpleInfo);
-			m_gamePlayer._0024kVd(sBSectCityDefenceSimpleInfo);
+			SBSectCityDefenceSimpleInfo sBSectCityDefenceSimpleInfo = PBTransformer._0024jeB(_1.CitySimpleInfo);
+			m_gamePlayer._0024uaD(sBSectCityDefenceSimpleInfo);
 		}
 		if (EventOnSBSectSaveCityDefenceInfoAck != null)
 		{
@@ -29301,8 +29301,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectAttackCityStartAck Result={_1.Result} CityId={_1.CityId}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024KVd(_1.CityId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024UaD(_1.CityId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnSBSectAttackCityStartAck != null)
 		{
@@ -29315,11 +29315,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Send SBSectAttackCityFinishReq CityId:{_1}");
 		SBSectAttackCityFinishReq sBSectAttackCityFinishReq = new SBSectAttackCityFinishReq();
 		sBSectAttackCityFinishReq.CityId = _1;
-		sBSectAttackCityFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		sBSectAttackCityFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024Kpd()._0024lEb();
-			sBSectAttackCityFinishReq.StatisticsInfo = PBTransformer._0024CWb(battleStatisticsInfo);
+			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024OTd()._0024MEb();
+			sBSectAttackCityFinishReq.StatisticsInfo = PBTransformer._0024iWb(battleStatisticsInfo);
 		}
 		else
 		{
@@ -29340,8 +29340,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<int> _2 = null;
 		if (_1.Result == 0)
 		{
-			sBSectAttackCityBattleResult = PBTransformer._0024ZDB(_1.BattleResult);
-			m_gamePlayer._0024lVd(_1.CityId, sBSectAttackCityBattleResult, GetCurBattle()._0024mwA(), out _2);
+			sBSectAttackCityBattleResult = PBTransformer._0024neB(_1.BattleResult);
+			m_gamePlayer._0024vaD(_1.CityId, sBSectAttackCityBattleResult, GetCurBattle()._0024NwA(), out _2);
 		}
 		if (EventOnSBSectAttackCityFinishAck != null)
 		{
@@ -29366,7 +29366,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectQuitChallengeAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LVd();
+			m_gamePlayer._0024VaD();
 		}
 		if (EventOnSBSectQuitChallengeAck != null)
 		{
@@ -29377,7 +29377,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SBSectChallengeEndNtf _1)
 	{
 		Debug.Log($"Receive SBSectChallengeEndNtf IsWin={_1.IsWin} IsTimeout={_1.IsTimeout} AddForce={_1.AddForce} InstanceId={_1.InstanceId}");
-		m_gamePlayer._0024mVd(_1.IsTimeout);
+		m_gamePlayer._0024waD(_1.IsTimeout);
 		if (EventOnSBSectChallengeEndNtf != null)
 		{
 			EventOnSBSectChallengeEndNtf(_1.IsWin, _1.IsTimeout, _1.AddForce, _1.InstanceId);
@@ -29402,8 +29402,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectDefenceTestBattleStartAck Result={_1.Result} CityId={_1.CityId}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024OVd(_1.CityId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024YaD(_1.CityId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnSBSectDefenceTestBattleStartAck != null)
 		{
@@ -29429,7 +29429,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SBSectDefenceTestBattleFinishAck Result={_1.Result} CityId={_1.CityId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024pVd(_1.CityId);
+			m_gamePlayer._0024zaD(_1.CityId);
 		}
 		if (EventOnSBSectDefenceTestBattleFinishAck != null)
 		{
@@ -29439,11 +29439,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSBSectGetAllChallengeReportReq()
 	{
-		DebugUtility._0024Odb("Send SBSectGetAllChallengeReportReq");
+		DebugUtility._0024qdb("Send SBSectGetAllChallengeReportReq");
 		SBSectGetAllChallengeReportReq sBSectGetAllChallengeReportReq = new SBSectGetAllChallengeReportReq();
 		if (!SendMessage(sBSectGetAllChallengeReportReq))
 		{
-			DebugUtility._0024Pdb("Send SBSectGetAllChallengeReportReq failed");
+			DebugUtility._0024rdb("Send SBSectGetAllChallengeReportReq failed");
 			return false;
 		}
 		return true;
@@ -29457,9 +29457,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<SBSectChallengeReportInfo> list = new List<SBSectChallengeReportInfo>();
 			foreach (ProSBSectChallengeReportInfo report in _1.Reports)
 			{
-				list.Add(PBTransformer._0024eeB(report));
+				list.Add(PBTransformer._0024ReB(report));
 			}
-			m_gamePlayer._0024nVd(list);
+			m_gamePlayer._0024xaD(list);
 		}
 		if (EventOnSBSectGetAllChallengeReportAck != null)
 		{
@@ -29470,8 +29470,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SBSectChallengeReportAddNtf _1)
 	{
 		Debug.Log($"Receive SBSectChallengeReportAddNtf insId:{_1.Report.InstanceId}");
-		SBSectChallengeReportInfo sBSectChallengeReportInfo = PBTransformer._0024eeB(_1.Report);
-		m_gamePlayer._0024OXD(sBSectChallengeReportInfo);
+		SBSectChallengeReportInfo sBSectChallengeReportInfo = PBTransformer._0024ReB(_1.Report);
+		m_gamePlayer._0024Mde(sBSectChallengeReportInfo);
 		if (EventOnSBSectChallengeReportAddNtf != null)
 		{
 			EventOnSBSectChallengeReportAddNtf(sBSectChallengeReportInfo);
@@ -29480,14 +29480,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSBSectShareBattleRecordReq(ulong _1, ulong _1, int _1)
 	{
-		DebugUtility._0024Odb("Send SBSectShareBattleRecordReq ChallengeReportIId:{0} cityReportId:{1} Destination:{2}", _1, _1, _1);
+		DebugUtility._0024qdb("Send SBSectShareBattleRecordReq ChallengeReportIId:{0} cityReportId:{1} Destination:{2}", _1, _1, _1);
 		SBSectShareBattleRecordReq sBSectShareBattleRecordReq = new SBSectShareBattleRecordReq();
 		sBSectShareBattleRecordReq.ChallengeReportInsId = _1;
 		sBSectShareBattleRecordReq.BattleReportInsId = _1;
 		sBSectShareBattleRecordReq.Destination = _1;
 		if (!SendMessage(sBSectShareBattleRecordReq))
 		{
-			DebugUtility._0024Pdb("Send SBSectShareBattleRecordReq failed");
+			DebugUtility._0024rdb("Send SBSectShareBattleRecordReq failed");
 			return false;
 		}
 		return true;
@@ -29495,10 +29495,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SBSectShareBattleRecordAck _1)
 	{
-		DebugUtility._0024Odb("Receive SBSectShareBattleRecordAck result:{0} ChallengeReportIId:{1} cityReportId:{2} Destination:{3}", _1.Result, _1.ChallengeReportInsId, _1.BattleReportInsId, _1.Destination);
+		DebugUtility._0024qdb("Receive SBSectShareBattleRecordAck result:{0} ChallengeReportIId:{1} cityReportId:{2} Destination:{3}", _1.Result, _1.ChallengeReportInsId, _1.BattleReportInsId, _1.Destination);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qXD(_1.ChallengeReportInsId, _1.BattleReportInsId);
+			m_gamePlayer._0024ode(_1.ChallengeReportInsId, _1.BattleReportInsId);
 		}
 		if (EventOnSBSectShareBattleRecordAck != null)
 		{
@@ -29530,7 +29530,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024gwd(_1.ID);
+			m_gamePlayer._0024qAD(_1.ID);
 		}
 		if (EventOnPictureAlbumShareAck != null)
 		{
@@ -29554,7 +29554,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.Add(item.Key, item.Value);
 			}
-			m_gamePlayer._0024hwd(dictionary);
+			m_gamePlayer._0024rAD(dictionary);
 		}
 		if (EventOnShilipoGameCompleteAck != null)
 		{
@@ -29601,10 +29601,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TributeAck _1)
 	{
-		DebugUtility._0024Odb($"Receive TributeAck, Result={_1.Result}");
+		DebugUtility._0024qdb($"Receive TributeAck, Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024xtD();
+			m_gamePlayer._0024OYD();
 		}
 		if (EventOnTributeAck != null)
 		{
@@ -29614,29 +29614,29 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(GetShrineRewardAck _1)
 	{
-		DebugUtility._0024Odb($"Receive GetShrineRewardAck, Result={_1.Result},RewardType={_1.RewardType}");
+		DebugUtility._0024qdb($"Receive GetShrineRewardAck, Result={_1.Result},RewardType={_1.RewardType}");
 		RewardType rewardType = (RewardType)_1.RewardType;
-		List<BagItem> list = PBTransformer._0024NVb(_1.AccumulateReward);
-		List<BagItem> list2 = PBTransformer._0024NVb(_1.DailyReward);
-		List<BagItem> list3 = PBTransformer._0024NVb(_1.BonusReward);
+		List<BagItem> list = PBTransformer._0024sVb(_1.AccumulateReward);
+		List<BagItem> list2 = PBTransformer._0024sVb(_1.DailyReward);
+		List<BagItem> list3 = PBTransformer._0024sVb(_1.BonusReward);
 		if (_1.Result == 0)
 		{
 			if (rewardType == RewardType.LastReward)
 			{
-				m_gamePlayer._0024iwd(_1.BonusRewardId);
-				m_gamePlayer._0024LOd(list2);
-				m_gamePlayer._0024LOd(list3);
+				m_gamePlayer._0024sAD(_1.BonusRewardId);
+				m_gamePlayer._0024Ptd(list2);
+				m_gamePlayer._0024Ptd(list3);
 			}
 			if (rewardType == RewardType.AccumulateReward)
 			{
-				m_gamePlayer._0024jwd();
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024tAD();
+				m_gamePlayer._0024Ptd(list);
 			}
 			if (rewardType == RewardType.DailyReward)
 			{
-				m_gamePlayer._0024Iwd(_1.BonusRewardId);
-				m_gamePlayer._0024LOd(list2);
-				m_gamePlayer._0024LOd(list3);
+				m_gamePlayer._0024SAD(_1.BonusRewardId);
+				m_gamePlayer._0024Ptd(list2);
+				m_gamePlayer._0024Ptd(list3);
 			}
 		}
 		switch (rewardType)
@@ -29664,7 +29664,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ShrineDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive ShrineDataSectionNtf varsion" + _1.Version);
+		DebugUtility._0024qdb("Receive ShrineDataSectionNtf varsion" + _1.Version);
 		m_shrineDS.InitFromPB(_1);
 	}
 
@@ -29683,10 +29683,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ShrineShowChangeAck _1)
 	{
-		DebugUtility._0024Odb("Receive ShrineShowChangeAck");
+		DebugUtility._0024qdb("Receive ShrineShowChangeAck");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Lwd(_1.ShrineId);
+			m_gamePlayer._0024VAD(_1.ShrineId);
 		}
 		if (EventOnShrineShowChangeAck != null)
 		{
@@ -29706,8 +29706,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SimulationGameOperateInfo simulationGameOperateInfo = null;
 		if (_1.Result == 0)
 		{
-			simulationGameOperateInfo = PBTransformer._0024SeB(_1.ResultInfo);
-			m_gamePlayer._0024mwd(_1.EntryId, simulationGameOperateInfo);
+			simulationGameOperateInfo = PBTransformer._0024gEB(_1.ResultInfo);
+			m_gamePlayer._0024wAD(_1.EntryId, simulationGameOperateInfo);
 		}
 		EventOnSimulationGameOperateAck?.Invoke(_1.Result, _1.EntryId, simulationGameOperateInfo);
 	}
@@ -29717,7 +29717,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SimulationGameAssignActorAck entryId:" + _1.EntryId + " Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Mwd(_1.EntryId, _1.TuneTitleId, _1.ActorIds, _1.AddOrRemove);
+			m_gamePlayer._0024WAD(_1.EntryId, _1.TuneTitleId, _1.ActorIds, _1.AddOrRemove);
 		}
 		EventOnSimulationGameAssignActorAck?.Invoke(_1.Result, _1.EntryId, _1.TuneTitleId);
 	}
@@ -29727,7 +29727,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SimulationGameRecruitActorAck entryId:" + _1.EntryId + " Result:" + _1.Result + " newActorId:" + _1.NewActorId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nwd(_1.EntryId, _1.NewActorId);
+			m_gamePlayer._0024xAD(_1.EntryId, _1.NewActorId);
 		}
 		EventOnSimulationGameRecruitActorAck?.Invoke(_1.Result, _1.EntryId, _1.NewActorId);
 	}
@@ -29737,7 +29737,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SimulationGameUpgradeTechAck entryId:" + _1.EntryId + " Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Nwd(_1.EntryId, _1.TechId, _1.NewLevel);
+			m_gamePlayer._0024XAD(_1.EntryId, _1.TechId, _1.NewLevel);
 		}
 		EventOnSimulationGameUpgradeTechAck?.Invoke(_1.Result, _1.EntryId, _1.TechId);
 	}
@@ -29747,7 +29747,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SimulationGameLikeCommentAck entryId:" + _1.EntryId + " Result:" + _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024owd(_1.EntryId, _1.CommentId);
+			m_gamePlayer._0024yAD(_1.EntryId, _1.CommentId);
 		}
 		EventOnSimulationGameLikeCommentAck?.Invoke(_1.Result, _1.EntryId, _1.CommentId);
 	}
@@ -29837,7 +29837,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive SixXuanXuEquipTalismansAck Result:{0} EntryId:{1} TalismanCount:{2}", _1.Result, _1.EntryId, _1.TalismanIds.Count);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Pwd(_1.EntryId, _1.TalismanIds);
+			m_gamePlayer._0024ZAD(_1.EntryId, _1.TalismanIds);
 		}
 		if (EventOnSixXuanXuEquipTalismansAck != null)
 		{
@@ -29864,8 +29864,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive SixXuanXuBattleStartAck Result:{0} EntryId:{1} LevelId:{2}", _1.Result, _1.EntryId, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024fJB(_1.EntryId, _1.LevelId, battleBeginInfo?.m_randomSeed ?? 0);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024eKB(_1.EntryId, _1.LevelId, battleBeginInfo?.m_randomSeed ?? 0);
 		}
 		if (EventOnSixXuanXuBattleStartAck != null)
 		{
@@ -29884,10 +29884,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SixXuanXuBattleFinishReq sixXuanXuBattleFinishReq = new SixXuanXuBattleFinishReq();
 		sixXuanXuBattleFinishReq.EntryId = _1;
 		sixXuanXuBattleFinishReq.LevelId = _1;
-		sixXuanXuBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		sixXuanXuBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			sixXuanXuBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			sixXuanXuBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -29904,10 +29904,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SixXuanXuBattleFinishAck _1)
 	{
 		LogDebugFormatEx("Receive SixXuanXuBattleFinishAck Result:{0} EntryId:{1} LevelId:{2}", _1.Result, _1.EntryId, _1.LevelId);
-		SixXuanXuBattleFinishResult sixXuanXuBattleFinishResult = PBTransformer._0024xeB(_1);
-		BattleRecord battleRecord = GetCurBattle()._0024mwA();
-		BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024Kpd();
-		m_gamePlayer._0024Qwd(sixXuanXuBattleFinishResult, battleRecord, battleResultStatInfo);
+		SixXuanXuBattleFinishResult sixXuanXuBattleFinishResult = PBTransformer._0024KEB(_1);
+		BattleRecord battleRecord = GetCurBattle()._0024NwA();
+		BattleResultStatInfo battleResultStatInfo = m_gamePlayer._0024OTd();
+		m_gamePlayer._0024AbD(sixXuanXuBattleFinishResult, battleRecord, battleResultStatInfo);
 		if (EventOnSixXuanXuBattleFinishAck != null)
 		{
 			EventOnSixXuanXuBattleFinishAck(_1.Result, sixXuanXuBattleFinishResult);
@@ -29933,7 +29933,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive SixXuanXuChallengeResetAck Result:{0} EntryId:{1} LevelId:{2}", _1.Result, _1.EntryId, _1.LevelId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024rwd(_1.EntryId, _1.LevelId);
+			m_gamePlayer._0024bbD(_1.EntryId, _1.LevelId);
 		}
 		if (EventOnSixXuanXuChallengeResetAck != null)
 		{
@@ -29958,7 +29958,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SixXuanXuRankDetailQueryAck _1)
 	{
 		LogDebugFormatEx("Receive SixXuanXuRankDetailQueryAck Result:{0} EntryId:{1} UserId:{2}", _1.Result, _1.EntryId, _1.UserId);
-		SixXuanXuRankDetailInfo arg = PBTransformer._0024WeB(_1.RankDetail);
+		SixXuanXuRankDetailInfo arg = PBTransformer._0024kEB(_1.RankDetail);
 		if (EventOnSixXuanXuRankDetailQueryAck != null)
 		{
 			EventOnSixXuanXuRankDetailQueryAck(_1.Result, _1.EntryId, _1.UserId, arg);
@@ -29976,9 +29976,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenAchievementGainRewardAck.");
 		if (_1.Result == 0)
 		{
-			List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024Swd((SouShenAchieveType)_1.AchieveType);
+			List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024CbD((SouShenAchieveType)_1.AchieveType);
 		}
 		if (EventOnSouShenAchievementGainRewardAck != null)
 		{
@@ -29992,9 +29992,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024twd(_1.SweepId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024dbD(_1.SweepId);
 		}
 		if (EventOnSouShenStoreSweepAck != null)
 		{
@@ -30015,9 +30015,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int arg = -1;
 		if (_1.Result == 0)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = PBTransformer._0024BEB(_1.GroupInfo);
+			SouShenCardGroupInfo souShenCardGroupInfo = PBTransformer._0024pEB(_1.GroupInfo);
 			arg = souShenCardGroupInfo.GroupId;
-			m_gamePlayer._0024jWd(souShenCardGroupInfo);
+			m_gamePlayer._0024tbD(souShenCardGroupInfo);
 		}
 		if (EventSouShenNewCardGroupAck != null)
 		{
@@ -30047,7 +30047,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenCardGroupAddCharAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024JWd(_1.GroupId, _1.CardId, _1.ActiveSkillIds, _1.PassiveSkillIds);
+			m_gamePlayer._0024TbD(_1.GroupId, _1.CardId, _1.ActiveSkillIds, _1.PassiveSkillIds);
 		}
 		if (EventSouShenCardGroupAddCharAck != null)
 		{
@@ -30071,7 +30071,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenSaveCardGroupAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024kWd(_1.AddCard, _1.GroupId, _1.CardId, _1.IsMonsterRefiner);
+			m_gamePlayer._0024ubD(_1.AddCard, _1.GroupId, _1.CardId, _1.IsMonsterRefiner);
 		}
 		if (EventSouShenSaveCardGroupAck != null)
 		{
@@ -30093,7 +30093,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenRenameCardGroupAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024KWd(_1.GroupId, _1.GroupName);
+			m_gamePlayer._0024UbD(_1.GroupId, _1.GroupName);
 		}
 		if (EventSouShenRenameCardGroupAck != null)
 		{
@@ -30114,7 +30114,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenDelCardGroupAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024lWd(_1.GroupId, _1.SortGroupIds);
+			m_gamePlayer._0024vbD(_1.GroupId, _1.SortGroupIds);
 		}
 		if (EventOnSouShenDelCardGroupAck != null)
 		{
@@ -30135,7 +30135,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenCardGroupSortAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024mWd(_1.GroupIds);
+			m_gamePlayer._0024wbD(_1.GroupIds);
 		}
 		if (EventOnSouShenCardGroupSortAck != null)
 		{
@@ -30160,7 +30160,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenCharCardEquipSkillAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024MWd(_1.GroupId, _1.CharCardId, _1.SkillId, _1.Active, _1.EquipSkill);
+			m_gamePlayer._0024WbD(_1.GroupId, _1.CharCardId, _1.SkillId, _1.Active, _1.EquipSkill);
 		}
 		if (EventSouShenCardGroupEquipSkillAck != null)
 		{
@@ -30181,7 +30181,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenGuildHallRestAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nWd(_1.DayPeriodNum);
+			m_gamePlayer._0024xbD(_1.DayPeriodNum);
 		}
 		if (EventSouShenRestAck != null)
 		{
@@ -30202,7 +30202,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenCardComposeAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024NWd(_1.ConsumeYaoChen, _1.GetCards);
+			m_gamePlayer._0024XbD(_1.ConsumeYaoChen, _1.GetCards);
 		}
 		if (EventOnSouShenCardComposeAck != null)
 		{
@@ -30223,8 +30223,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenCardDecomposeAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			List<BagItem> list = PBTransformer._0024NVb(_1.GetYaoChen);
-			m_gamePlayer._0024oWd(_1.CardIds, list);
+			List<BagItem> list = PBTransformer._0024sVb(_1.GetYaoChen);
+			m_gamePlayer._0024ybD(_1.CardIds, list);
 		}
 		if (EventSouShenCardDecomposeAck != null)
 		{
@@ -30264,7 +30264,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SouShenCardGroupExportInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024DEB(_1.GroupInfo);
+			arg = PBTransformer._0024rEB(_1.GroupInfo);
 		}
 		if (EventSouShenGetExportInfoAck != null)
 		{
@@ -30276,7 +30276,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		SouShenCardGroupReplaceReq souShenCardGroupReplaceReq = new SouShenCardGroupReplaceReq();
 		souShenCardGroupReplaceReq.GroupId = _1;
-		souShenCardGroupReplaceReq.GroupInfo = PBTransformer._0024eEB(_1);
+		souShenCardGroupReplaceReq.GroupInfo = PBTransformer._0024REB(_1);
 		Debug.Log($"SendMessage send SouShenCardGroupReplaceReq msg={souShenCardGroupReplaceReq}");
 		return SendMessage(souShenCardGroupReplaceReq);
 	}
@@ -30286,8 +30286,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenCardGroupReplaceAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			SouShenCardGroupExportInfo souShenCardGroupExportInfo = PBTransformer._0024DEB(_1.GroupInfo);
-			m_gamePlayer._0024OWd(_1.GroupId, souShenCardGroupExportInfo);
+			SouShenCardGroupExportInfo souShenCardGroupExportInfo = PBTransformer._0024rEB(_1.GroupInfo);
+			m_gamePlayer._0024YbD(_1.GroupId, souShenCardGroupExportInfo);
 		}
 		if (EventSouShenReplaceCardGroupAck != null)
 		{
@@ -30299,7 +30299,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		Debug.Log("Receive SouShenGuildHallMonsterRefinerFreshNtf");
 		DateTime dateTime = new DateTime(_1.RefreshTime);
-		m_gamePlayer._0024pWd(_1.Onlines, dateTime);
+		m_gamePlayer._0024zbD(_1.Onlines, dateTime);
 		if (EventShenGuildHallMonsterRefinerFres != null)
 		{
 			EventShenGuildHallMonsterRefinerFres(_1.Onlines);
@@ -30319,7 +30319,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenMissionNPCCompleteAck");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qWd(_1.NpcId);
+			m_gamePlayer._0024aBD(_1.NpcId);
 		}
 		if (EventOnSouShenMissionNpcAck != null)
 		{
@@ -30342,8 +30342,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenBattleStartAck");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024SWd(_1.FromGuildHall, _1.Param1, _1.Param2, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024CBD(_1.FromGuildHall, _1.Param1, _1.Param2, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnSouShenBattleStartAck != null)
 		{
@@ -30354,11 +30354,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public bool SendSouShenBattleFinishReq(BattleRecord _1)
 	{
 		SouShenBattleFinishReq souShenBattleFinishReq = new SouShenBattleFinishReq();
-		souShenBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		souShenBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024Kpd()._0024lEb();
-			souShenBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(battleStatisticsInfo);
+			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024OTd()._0024MEb();
+			souShenBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(battleStatisticsInfo);
 		}
 		else
 		{
@@ -30374,8 +30374,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SouShenBattleResultInfo souShenBattleResultInfo = null;
 		if (_1.Result == 0)
 		{
-			souShenBattleResultInfo = PBTransformer._0024HEB(_1.BattleResultInfo);
-			m_gamePlayer._0024tWd(GetCurBattle()._0024mwA(), souShenBattleResultInfo);
+			souShenBattleResultInfo = PBTransformer._0024vEB(_1.BattleResultInfo);
+			m_gamePlayer._0024dBD(GetCurBattle()._0024NwA(), souShenBattleResultInfo);
 		}
 		if (EventOnSouShenBattleFinishAck != null)
 		{
@@ -30396,7 +30396,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SouShenSelectCardGroupAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024RWd(_1.CardGroupId);
+			m_gamePlayer._0024BBD(_1.CardGroupId);
 		}
 		if (EventOnSouShenBattleSelectCardGroupAck != null)
 		{
@@ -30449,8 +30449,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024Vwd(_1.EventId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024FbD(_1.EventId, list);
 		}
 		if (EventOnSouShenExploreNormalEventFinishAck != null)
 		{
@@ -30509,7 +30509,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SouShenPVPAlterEffectInfo arg = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024NEB(_1.AlterEffectInfo);
+			arg = PBTransformer._0024bfB(_1.AlterEffectInfo);
 		}
 		if (EventOnSouShenPvPAlterEffectAck != null)
 		{
@@ -30530,8 +30530,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024TWd(list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024DBD(list);
 		}
 		if (EventOnSouShenPvPGetWeekRewardAck != null)
 		{
@@ -30583,8 +30583,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenPVPMatchingResultNtf result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024sfd(_1.GameSessionId);
-			GamePlayer._0024mpd(_1.GameSessionId);
+			m_gamePlayer._0024uJd(_1.GameSessionId);
+			GamePlayer._0024qTd(_1.GameSessionId);
 		}
 		if (EventOnSouShenPvPMatchingResultNtf != null)
 		{
@@ -30595,10 +30595,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SouShenPVPNewBattleReportNtf _1)
 	{
 		Debug.Log("Receive SouShenPVPNewBattleReportNtf");
-		SouShenPVPBattleReportInfo souShenPVPBattleReportInfo = PBTransformer._0024OEB(_1.ReportInfo);
+		SouShenPVPBattleReportInfo souShenPVPBattleReportInfo = PBTransformer._0024cfB(_1.ReportInfo);
 		if (souShenPVPBattleReportInfo != null)
 		{
-			m_gamePlayer._0024uWd(souShenPVPBattleReportInfo);
+			m_gamePlayer._0024eBD(souShenPVPBattleReportInfo);
 		}
 	}
 
@@ -30619,8 +30619,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<int> arg2 = new List<int>(_1.DecomposeCardIds);
 		if (_1.Result == 0)
 		{
-			souShenCardPoolInfo = PBTransformer._0024YeB(_1.PoolInfo);
-			m_gamePlayer._0024vWd(souShenCardPoolInfo, _1.CardNum, _1.CardIds, _1.DecomposeCardIds, _1.DecomposeItemNum);
+			souShenCardPoolInfo = PBTransformer._0024mEB(_1.PoolInfo);
+			m_gamePlayer._0024fBD(souShenCardPoolInfo, _1.CardNum, _1.CardIds, _1.DecomposeCardIds, _1.DecomposeItemNum);
 		}
 		if (EventOnSouShenSouShenSelectCardAck != null)
 		{
@@ -30641,7 +30641,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SouShenComposeCardAck result:{0} ", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024VWd(_1.CardId);
+			m_gamePlayer._0024FBD(_1.CardId);
 		}
 		if (EventOnSouShenComposeCardAck != null)
 		{
@@ -30662,9 +30662,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_SouShenActiveTask);
-			m_gamePlayer._0024wWd(_1.ActiveNumWhenGetReward);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_SouShenActiveTask);
+			m_gamePlayer._0024gBD(_1.ActiveNumWhenGetReward);
 		}
 		if (EventOnSouShenActiveGetRewardAck != null)
 		{
@@ -30677,7 +30677,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("SendMessage send SoulPlanUpdateReq. instanceId={0} name={1}", _1.m_instanceId, _1.m_name);
 		SoulPlanUpdateReq soulPlanUpdateReq = new SoulPlanUpdateReq
 		{
-			SoulPlanInfo = PBTransformer._0024rEB(_1)
+			SoulPlanInfo = PBTransformer._0024EfB(_1)
 		};
 		return SendMessage(soulPlanUpdateReq);
 	}
@@ -30726,8 +30726,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SoulPlanInfo soulPlanInfo = null;
 		if (_1.Result == 0)
 		{
-			soulPlanInfo = PBTransformer._0024QEB(_1.SoulPlanInfo);
-			m_gamePlayer._0024hXd(soulPlanInfo);
+			soulPlanInfo = PBTransformer._0024efB(_1.SoulPlanInfo);
+			m_gamePlayer._0024rcD(soulPlanInfo);
 		}
 		if (EventOnSoulPlanUpdateAck != null)
 		{
@@ -30740,7 +30740,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SoulPlanRemoveAck. result={0} instanceId={1}", _1.Result, _1.InstanceId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HXd(_1.InstanceId);
+			m_gamePlayer._0024RcD(_1.InstanceId);
 		}
 		if (EventOnSoulPlanRemoveAck != null)
 		{
@@ -30753,7 +30753,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SoulPlanSetTopStateAck. result={0} instanceId={1} isTop={3}", _1.Result, _1.InstanceId, _1.IsTop);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024IXd(_1.InstanceId, _1.IsTop);
+			m_gamePlayer._0024ScD(_1.InstanceId, _1.IsTop);
 		}
 		if (EventOnSoulPlanSetTopStateAck != null)
 		{
@@ -30766,7 +30766,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive SoulPlanApplyAck. result={0} instanceId={1} charId={2}", _1.Result, _1.InstanceId, _1.CharId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024iXd(_1.InstanceId, _1.CharId);
+			m_gamePlayer._0024scD(_1.InstanceId, _1.CharId);
 		}
 		if (EventOnSoulPlanApplyAck != null)
 		{
@@ -30778,7 +30778,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		LogDebugFormatEx("Send SoulFilterPlanAddReq Plan:{0}", FormatSoulFilterPlanLog(_1));
 		SoulFilterPlanAddReq soulFilterPlanAddReq = new SoulFilterPlanAddReq();
-		soulFilterPlanAddReq.FilterPlanInfo = PBTransformer._0024sEB(_1);
+		soulFilterPlanAddReq.FilterPlanInfo = PBTransformer._0024FfB(_1);
 		if (!SendMessage(soulFilterPlanAddReq))
 		{
 			Debug.LogError("Send SoulFilterPlanAddReq failed");
@@ -30793,8 +30793,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SoulFilterPlanInfo soulFilterPlanInfo = null;
 		if (_1.Result == 0)
 		{
-			soulFilterPlanInfo = PBTransformer._0024REB(_1.FilterPlanInfo);
-			m_gamePlayer._0024JXd(soulFilterPlanInfo);
+			soulFilterPlanInfo = PBTransformer._0024ffB(_1.FilterPlanInfo);
+			m_gamePlayer._0024TcD(soulFilterPlanInfo);
 		}
 		if (EventOnSoulFilterPlanAddAck != null)
 		{
@@ -30807,7 +30807,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Send SoulFilterPlanUpdateReq Index:{0} Plan:{1}", _1, FormatSoulFilterPlanLog(_1));
 		SoulFilterPlanUpdateReq soulFilterPlanUpdateReq = new SoulFilterPlanUpdateReq();
 		soulFilterPlanUpdateReq.Index = _1;
-		soulFilterPlanUpdateReq.FilterPlanInfo = PBTransformer._0024sEB(_1);
+		soulFilterPlanUpdateReq.FilterPlanInfo = PBTransformer._0024FfB(_1);
 		if (!SendMessage(soulFilterPlanUpdateReq))
 		{
 			Debug.LogError("Send SoulFilterPlanUpdateReq failed");
@@ -30821,8 +30821,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive SoulFilterPlanUpdateAck Result:{0} Index:{1}", _1.Result, _1.Index);
 		if (_1.Result == 0)
 		{
-			SoulFilterPlanInfo soulFilterPlanInfo = PBTransformer._0024REB(_1.FilterPlanInfo);
-			m_gamePlayer._0024kXd(_1.Index, soulFilterPlanInfo);
+			SoulFilterPlanInfo soulFilterPlanInfo = PBTransformer._0024ffB(_1.FilterPlanInfo);
+			m_gamePlayer._0024ucD(_1.Index, soulFilterPlanInfo);
 		}
 		if (EventOnSoulFilterPlanUpdateAck != null)
 		{
@@ -30850,7 +30850,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive SoulFilterPlanRenameAck Result:{0} Index:{1} NewName:{2}", _1.Result, _1.Index, (_1.NewName == null) ? "" : _1.NewName);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024KXd(_1.Index, _1.NewName);
+			m_gamePlayer._0024UcD(_1.Index, _1.NewName);
 		}
 		if (EventOnSoulFilterPlanRenameAck != null)
 		{
@@ -30876,7 +30876,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive SoulFilterPlanRemoveAck Result:{0} Index:{1}", _1.Result, _1.Index);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024lXd(_1.Index);
+			m_gamePlayer._0024vcD(_1.Index);
 		}
 		if (EventOnSoulFilterPlanRemoveAck != null)
 		{
@@ -30926,11 +30926,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<SoulFilterPlanInfo> list = null;
 		if (_1.Result == 0)
 		{
-			arg = PBTransformer._0024mYb(_1.Sharer);
+			arg = PBTransformer._0024RYb(_1.Sharer);
 			list = new List<SoulFilterPlanInfo>();
 			foreach (ProSoulFilterPlanInfo filterPlanInfo in _1.FilterPlanInfos)
 			{
-				list.Add(PBTransformer._0024REB(filterPlanInfo));
+				list.Add(PBTransformer._0024ffB(filterPlanInfo));
 			}
 		}
 		if (EventOnSoulFilterPlanGetExportedInfoAck != null)
@@ -30946,7 +30946,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		foreach (SoulFilterPlanInfo item in _1)
 		{
 			LogDebugFormatEx("Send SoulFilterPlanImportReq BatchIndex:{0} Plan:{1}", soulFilterPlanImportReq.FilterPlanInfos.Count, FormatSoulFilterPlanLog(item));
-			soulFilterPlanImportReq.FilterPlanInfos.Add(PBTransformer._0024sEB(item));
+			soulFilterPlanImportReq.FilterPlanInfos.Add(PBTransformer._0024FfB(item));
 		}
 		if (!SendMessage(soulFilterPlanImportReq))
 		{
@@ -30965,9 +30965,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			list = new List<SoulFilterPlanInfo>();
 			foreach (ProSoulFilterPlanInfo filterPlanInfo in _1.FilterPlanInfos)
 			{
-				list.Add(PBTransformer._0024REB(filterPlanInfo));
+				list.Add(PBTransformer._0024ffB(filterPlanInfo));
 			}
-			m_gamePlayer._0024LXd(list);
+			m_gamePlayer._0024VcD(list);
 		}
 		if (EventOnSoulFilterPlanImportAck != null)
 		{
@@ -31003,7 +31003,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive StorySummaryItemChangeNtf");
 		foreach (ProStorySummaryItemOfClientInfo itemInfo in _1.ItemInfos)
 		{
-			StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024vEB(itemInfo);
+			StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024IfB(itemInfo);
 			if (m_storySummaryDS.m_entryInfoOfClient != null)
 			{
 				m_storySummaryDS.m_entryInfoOfClient.ItemInfos.set_Item(storySummaryItemOfClientInfo.ItemId, storySummaryItemOfClientInfo);
@@ -31032,7 +31032,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProStorySummaryItemOfClientInfo itemInfo in _1.ItemInfos)
 			{
-				StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024vEB(itemInfo);
+				StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024IfB(itemInfo);
 				if (m_storySummaryDS.m_entryInfoOfClient != null)
 				{
 					m_storySummaryDS.m_entryInfoOfClient.ItemInfos.set_Item(storySummaryItemOfClientInfo.ItemId, storySummaryItemOfClientInfo);
@@ -31063,9 +31063,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024nXd(_1.CataLogId, _1.Percent);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024xcD(_1.CataLogId, _1.Percent);
 		}
 		EventOnStorySummaryCataLogRewardGetAck?.Invoke(_1.Result, list);
 	}
@@ -31081,7 +31081,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive GetSurveyRewardAck AckResult={0} Id={1}", _1.Result, _1.Id);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024oXd(_1.Id);
+			m_gamePlayer._0024ycD(_1.Id);
 		}
 		if (EventOnChangeSurvey != null)
 		{
@@ -31092,11 +31092,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(NewSurveyNtf _1)
 	{
 		Debug.Log("Receive NewSurveyNtf");
-		Survey survey = PBTransformer._0024VEB(_1.Survey);
+		Survey survey = PBTransformer._0024jfB(_1.Survey);
 		if (survey != null)
 		{
 			Debug.Log($"Receive NewSurveyNtf {survey.ToString()}");
-			m_gamePlayer._0024OXd(survey);
+			m_gamePlayer._0024YcD(survey);
 		}
 		if (EventOnChangeSurvey != null)
 		{
@@ -31107,11 +31107,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(UpdateSurveyNtf _1)
 	{
 		Debug.Log("Receive UpdateSurveyNtf");
-		Survey survey = PBTransformer._0024VEB(_1.Survey);
+		Survey survey = PBTransformer._0024jfB(_1.Survey);
 		if (survey != null)
 		{
 			Debug.Log($"Receive UpdateSurveyNtf {survey.ToString()}");
-			m_gamePlayer._0024pXd(survey);
+			m_gamePlayer._0024zcD(survey);
 		}
 		if (EventOnChangeSurvey != null)
 		{
@@ -31122,7 +31122,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(SetSurveyIsHideNtf _1)
 	{
 		Debug.Log("Receive SetSurveyIsHideNtf Id={0} IsHide={1}", _1.Id, _1.IsHide);
-		m_gamePlayer._0024PXd(_1.Id, _1.IsHide);
+		m_gamePlayer._0024ZcD(_1.Id, _1.IsHide);
 		if (EventOnChangeSurvey != null)
 		{
 			EventOnChangeSurvey();
@@ -31146,14 +31146,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSwordCompetitionSelectChapterReq(int _1)
 	{
-		DebugUtility._0024Odb("SendSwordCompetitionSelectChapterReq chapterId:{0}", _1);
+		DebugUtility._0024qdb("SendSwordCompetitionSelectChapterReq chapterId:{0}", _1);
 		SwordCompetitionSelectChapterReq swordCompetitionSelectChapterReq = new SwordCompetitionSelectChapterReq
 		{
 			ChapterId = _1
 		};
 		if (!SendMessage(swordCompetitionSelectChapterReq))
 		{
-			DebugUtility._0024Pdb("SendSwordCompetitionSelectChapterReq failed!");
+			DebugUtility._0024rdb("SendSwordCompetitionSelectChapterReq failed!");
 			return false;
 		}
 		return true;
@@ -31161,14 +31161,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSwordCompetitionPointStartReq(int _1)
 	{
-		DebugUtility._0024Odb("SendSwordCompetitionPointStartReq pointId:{0}", _1);
+		DebugUtility._0024qdb("SendSwordCompetitionPointStartReq pointId:{0}", _1);
 		SwordCompetitionPointStartReq swordCompetitionPointStartReq = new SwordCompetitionPointStartReq
 		{
 			PointId = _1
 		};
 		if (!SendMessage(swordCompetitionPointStartReq))
 		{
-			DebugUtility._0024Pdb("SendSwordCompetitionPointStartReq failed!");
+			DebugUtility._0024rdb("SendSwordCompetitionPointStartReq failed!");
 			return false;
 		}
 		return true;
@@ -31176,23 +31176,23 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendSwordCompetitionPointFinishReq(int _1, BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendSwordCompetitionPointFinishReq pointId:{0}", _1);
+		DebugUtility._0024qdb("SendSwordCompetitionPointFinishReq pointId:{0}", _1);
 		SwordCompetitionPointFinishReq swordCompetitionPointFinishReq = new SwordCompetitionPointFinishReq
 		{
 			PointId = _1
 		};
-		swordCompetitionPointFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		swordCompetitionPointFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			swordCompetitionPointFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			swordCompetitionPointFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
-			DebugUtility._0024Pdb("SendSwordCompetitionPointFinishReq Get Battle StatisticsInfo fail");
+			DebugUtility._0024rdb("SendSwordCompetitionPointFinishReq Get Battle StatisticsInfo fail");
 		}
 		if (!SendMessage(swordCompetitionPointFinishReq))
 		{
-			DebugUtility._0024Pdb($"SendSwordCompetitionPointFinishReq pointId:{_1} Failed");
+			DebugUtility._0024rdb($"SendSwordCompetitionPointFinishReq pointId:{_1} Failed");
 			return false;
 		}
 		return true;
@@ -31200,16 +31200,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SwordCompetitionDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaDataSectionNtf");
+		DebugUtility._0024qdb("Receive UnrealSeaDataSectionNtf");
 		m_swordCompetitionDS.InitFromPB(_1);
 	}
 
 	private void OnMessage(SwordCompetitionSelectChapterAck _1)
 	{
-		DebugUtility._0024Odb("Receive SwordCompetitionSelectChapterAck ChapterId:{0} Result:{1}", _1.ChapterId, _1.Result);
+		DebugUtility._0024qdb("Receive SwordCompetitionSelectChapterAck ChapterId:{0} Result:{1}", _1.ChapterId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024QXd(_1.ChapterId);
+			m_gamePlayer._0024ACD(_1.ChapterId);
 		}
 		if (EventOnSwordCompetitionSelectChapterAck != null)
 		{
@@ -31219,18 +31219,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SwordCompetitionPointStartAck _1)
 	{
-		DebugUtility._0024Odb("Receive SwordCompetitionPointStartAck PointId:{0} Result:{1}", _1.PointId, _1.Result);
+		DebugUtility._0024qdb("Receive SwordCompetitionPointStartAck PointId:{0} Result:{1}", _1.PointId, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024ZwD(_1.PointId, null, out var _);
-			list = PBTransformer._0024NVb(_1.Rewards);
+			PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024rBe(_1.PointId, null, out var _);
+			list = PBTransformer._0024sVb(_1.Rewards);
 			if (list.Count > 0)
 			{
-				m_gamePlayer._0024LOd(list);
+				m_gamePlayer._0024Ptd(list);
 			}
-			m_gamePlayer._0024Ifd(_1.BeginInfo.RandomSeed);
+			m_gamePlayer._0024KJd(_1.BeginInfo.RandomSeed);
 		}
 		if (EventOnSwordCompetitionPointStartAck != null)
 		{
@@ -31240,14 +31240,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SwordCompetitionPointFinishAck _1)
 	{
-		DebugUtility._0024Odb("Receive SwordCompetitionPointFinishAck PointId:{0} Result:{1}", _1.PointId, _1.Result);
+		DebugUtility._0024qdb("Receive SwordCompetitionPointFinishAck PointId:{0} Result:{1}", _1.PointId, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024rXd(_1.PointId, _1.IsWin, battleRecord, _1.AchievementIds);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024bCD(_1.PointId, _1.IsWin, battleRecord, _1.AchievementIds);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnSwordCompetitionPointFinishAck != null)
 		{
@@ -31277,7 +31277,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive TaiWuXiShuaiToolBuyAck Result:{0} EntryId:{1} ToolId:{2} Count:{3}", _1.Result, _1.EntryId, _1.ToolId, _1.Count);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024SXd(_1.EntryId, _1.ToolId, _1.Count);
+			m_gamePlayer._0024CCD(_1.EntryId, _1.ToolId, _1.Count);
 		}
 		if (EventOnTaiWuXiShuaiToolBuyAck != null)
 		{
@@ -31302,7 +31302,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		TaiWuXiShuaiCaptureStartResult taiWuXiShuaiCaptureStartResult = BuildCaptureStartResult(_1);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024tXd(taiWuXiShuaiCaptureStartResult);
+			m_gamePlayer._0024dCD(taiWuXiShuaiCaptureStartResult);
 		}
 		if (EventOnTaiWuXiShuaiCaptureStartAck != null)
 		{
@@ -31325,7 +31325,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		LogDebugFormatEx("Receive TaiWuXiShuaiCaptureToolUseAck Result:{0} EntryId:{1} SessionId:{2} ToolId:{3}", _1.Result, _1.EntryId, _1.SessionId, _1.ToolId);
 		TaiWuXiShuaiCaptureToolUseResult taiWuXiShuaiCaptureToolUseResult = BuildCaptureToolUseResult(_1);
-		m_gamePlayer._0024TXd(_1.Result, taiWuXiShuaiCaptureToolUseResult);
+		m_gamePlayer._0024DCD(_1.Result, taiWuXiShuaiCaptureToolUseResult);
 		if (EventOnTaiWuXiShuaiCaptureToolUseAck != null)
 		{
 			EventOnTaiWuXiShuaiCaptureToolUseAck(_1.Result, taiWuXiShuaiCaptureToolUseResult);
@@ -31347,7 +31347,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		LogDebugFormatEx("Receive TaiWuXiShuaiCaptureCommitAck Result:{0} EntryId:{1} SessionId:{2} GridIndex:{3}", _1.Result, _1.EntryId, _1.SessionId, _1.GridIndex);
 		TaiWuXiShuaiCaptureCommitResult taiWuXiShuaiCaptureCommitResult = BuildCaptureCommitResult(_1);
-		m_gamePlayer._0024uXd(_1.Result, taiWuXiShuaiCaptureCommitResult);
+		m_gamePlayer._0024eCD(_1.Result, taiWuXiShuaiCaptureCommitResult);
 		if (EventOnTaiWuXiShuaiCaptureCommitAck != null)
 		{
 			EventOnTaiWuXiShuaiCaptureCommitAck(_1.Result, taiWuXiShuaiCaptureCommitResult);
@@ -31369,7 +31369,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		LogDebugFormatEx("Receive TaiWuXiShuaiCaptureLeaveAck Result:{0} EntryId:{1} SessionId:{2}", _1.Result, _1.EntryId, _1.SessionId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024UXd(_1.EntryId);
+			m_gamePlayer._0024ECD(_1.EntryId);
 		}
 		if (EventOnTaiWuXiShuaiCaptureLeaveAck != null)
 		{
@@ -31394,10 +31394,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		LogDebugFormatEx("Receive TaiWuXiShuaiCricketSellAck Result:{0} EntryId:{1} CricketCount:{2} RewardCount:{3}", _1.Result, _1.EntryId, _1.CricketUids.Count, _1.Rewards.Count);
 		List<long> list = new List<long>(_1.CricketUids);
-		List<BagItem> list2 = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list2 = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024vXd(_1.EntryId, list, list2);
+			m_gamePlayer._0024fCD(_1.EntryId, list, list2);
 		}
 		if (EventOnTaiWuXiShuaiCricketSellAck != null)
 		{
@@ -31417,10 +31417,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TaiWuXiShuaiCricketBatchSellAck _1)
 	{
 		LogDebugFormatEx("Receive TaiWuXiShuaiCricketBatchSellAck Result:{0} EntryId:{1} RewardCount:{2}", _1.Result, _1.EntryId, _1.Rewards.Count);
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024VXd(_1.EntryId, list);
+			m_gamePlayer._0024FCD(_1.EntryId, list);
 		}
 		if (EventOnTaiWuXiShuaiCricketBatchSellAck != null)
 		{
@@ -31447,7 +31447,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<long> list = new List<long>(_1.CricketUids);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024wXd(_1.EntryId, list);
+			m_gamePlayer._0024gCD(_1.EntryId, list);
 		}
 		if (EventOnTaiWuXiShuaiCommonCricketSetAck != null)
 		{
@@ -31471,7 +31471,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		TaiWuXiShuaiIdentifyResult taiWuXiShuaiIdentifyResult = BuildIdentifyResult(_1);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024WXd(taiWuXiShuaiIdentifyResult);
+			m_gamePlayer._0024GCD(taiWuXiShuaiIdentifyResult);
 		}
 		if (EventOnTaiWuXiShuaiCricketIdentifyAck != null)
 		{
@@ -31492,10 +31492,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TaiWuXiShuaiHandbookRewardReceiveAck _1)
 	{
 		LogDebugFormatEx("Receive TaiWuXiShuaiHandbookRewardReceiveAck Result:{0} EntryId:{1} XiShuaiNum:{2}", _1.Result, _1.EntryId, _1.XiShuaiNum);
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024xXd(_1.EntryId, _1.XiShuaiNum, list);
+			m_gamePlayer._0024hCD(_1.EntryId, _1.XiShuaiNum, list);
 		}
 		if (EventOnTaiWuXiShuaiHandbookRewardReceiveAck != null)
 		{
@@ -31513,7 +31513,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (_1 != null)
 		{
-			taiWuXiShuaiMasterChallengeReq.BattleResult = PBTransformer._0024gfB(_1);
+			taiWuXiShuaiMasterChallengeReq.BattleResult = PBTransformer._0024TfB(_1);
 		}
 		return SendTaiWuXiShuaiReq(taiWuXiShuaiMasterChallengeReq, "TaiWuXiShuaiMasterChallengeReq");
 	}
@@ -31521,10 +31521,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TaiWuXiShuaiMasterChallengeAck _1)
 	{
 		LogDebugFormatEx("Receive TaiWuXiShuaiMasterChallengeAck Result:{0} EntryId:{1} MasterNodeId:{2} IsFirstPass:{3}", _1.Result, _1.EntryId, _1.MasterNodeId, _1.IsFirstPass);
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024XXd(_1.EntryId, _1.MasterNodeId, _1.IsFirstPass, list);
+			m_gamePlayer._0024HCD(_1.EntryId, _1.MasterNodeId, _1.IsFirstPass, list);
 		}
 		if (EventOnTaiWuXiShuaiMasterChallengeAck != null)
 		{
@@ -31546,10 +31546,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TaiWuXiShuaiTreasureReceiveAck _1)
 	{
 		LogDebugFormatEx("Receive TaiWuXiShuaiTreasureReceiveAck Result:{0} EntryId:{1} TreasureNodeId:{2}", _1.Result, _1.EntryId, _1.TreasureNodeId);
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024yXd(_1.EntryId, _1.TreasureNodeId, list);
+			m_gamePlayer._0024iCD(_1.EntryId, _1.TreasureNodeId, list);
 		}
 		if (EventOnTaiWuXiShuaiTreasureReceiveAck != null)
 		{
@@ -31572,8 +31572,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		return new TaiWuXiShuaiCaptureStartResult
 		{
 			EntryId = _1.EntryId,
-			CatchNodeState = PBTransformer._0024afB(_1.CatchNodeState),
-			CaptureSessionInfo = PBTransformer._0024zEB(_1.CaptureSession)
+			CatchNodeState = PBTransformer._0024NfB(_1.CatchNodeState),
+			CaptureSessionInfo = PBTransformer._0024MfB(_1.CaptureSession)
 		};
 	}
 
@@ -31597,7 +31597,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			SessionId = _1.SessionId,
 			GridIndex = _1.GridIndex,
 			CatchPointId = _1.CatchPointId,
-			CricketInfo = PBTransformer._0024bfB(_1.CricketInfo),
+			CricketInfo = PBTransformer._0024OfB(_1.CricketInfo),
 			CricketLuck = _1.CricketLuck
 		};
 	}
@@ -31609,7 +31609,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			EntryId = _1.EntryId,
 			SourceCricketUid = _1.SourceCricketUid,
 			Success = _1.Success,
-			NewCricketInfo = PBTransformer._0024bfB(_1.NewCricketInfo),
+			NewCricketInfo = PBTransformer._0024OfB(_1.NewCricketInfo),
 			CricketLuck = _1.CricketLuck
 		};
 	}
@@ -31621,7 +31621,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			GameFunctionType = (int)_1,
 			SectionId = _1,
-			Setting = PBTransformer._0024IfB(_1)
+			Setting = PBTransformer._0024wfB(_1)
 		};
 		return SendMessage(teamCreateReq);
 	}
@@ -31712,7 +31712,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		TeamMemberPositionChangeReq teamMemberPositionChangeReq = new TeamMemberPositionChangeReq();
 		foreach (TeamMemberPositionInfo item in _1)
 		{
-			teamMemberPositionChangeReq.PositionInfos.Add(PBTransformer._0024LfB(item));
+			teamMemberPositionChangeReq.PositionInfos.Add(PBTransformer._0024zfB(item));
 		}
 		return SendMessage(teamMemberPositionChangeReq);
 	}
@@ -31778,12 +31778,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SectionTeam sectionTeam = null;
 		if (_1.Result == 0 && _1.Team != null)
 		{
-			sectionTeam = PBTransformer._0024nfB(_1.Team);
-			m_gamePlayer._0024ZXd(sectionTeam);
+			sectionTeam = PBTransformer._0024AFB(_1.Team);
+			m_gamePlayer._0024JCD(sectionTeam);
 		}
-		else if (m_gamePlayer._0024VSD())
+		else if (m_gamePlayer._0024nyD())
 		{
-			m_gamePlayer._0024YXd();
+			m_gamePlayer._0024ICD();
 		}
 		if (EventOnTeamInfoGetAck != null)
 		{
@@ -31797,8 +31797,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SectionTeam sectionTeam = null;
 		if (_1.Result == 0)
 		{
-			sectionTeam = PBTransformer._0024nfB(_1.Team);
-			m_gamePlayer._0024ZXd(sectionTeam);
+			sectionTeam = PBTransformer._0024AFB(_1.Team);
+			m_gamePlayer._0024JCD(sectionTeam);
 		}
 		if (EventOnTeamCreateAck != null)
 		{
@@ -31812,8 +31812,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SectionTeam sectionTeam = null;
 		if (_1.Result == 0)
 		{
-			sectionTeam = PBTransformer._0024nfB(_1.Team);
-			m_gamePlayer._0024ZXd(sectionTeam);
+			sectionTeam = PBTransformer._0024AFB(_1.Team);
+			m_gamePlayer._0024JCD(sectionTeam);
 		}
 		if (EventOnTeamInvitationAcceptAck != null)
 		{
@@ -31829,7 +31829,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProTeam team in _1.Teams)
 			{
-				list.Add(PBTransformer._0024nfB(team));
+				list.Add(PBTransformer._0024AFB(team));
 			}
 		}
 		if (EventOnTeamViewAck != null)
@@ -31843,7 +31843,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive TeamAuthorityChangeAck, Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024zXd()?._0024jDd((TeamAuthority)_1.Authority);
+			m_gamePlayer._0024jCD()?._0024lid((TeamAuthority)_1.Authority);
 		}
 		if (EventOnTeamAuthorityChangeAck != null)
 		{
@@ -31857,8 +31857,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SectionTeam sectionTeam = null;
 		if (_1.Result == 0)
 		{
-			sectionTeam = PBTransformer._0024nfB(_1.Team);
-			m_gamePlayer._0024ZXd(sectionTeam);
+			sectionTeam = PBTransformer._0024AFB(_1.Team);
+			m_gamePlayer._0024JCD(sectionTeam);
 		}
 		if (EventOnTeamJoinAck != null)
 		{
@@ -31869,11 +31869,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnTeamMemberJoinNtf(TeamMemberJoinNtf _1)
 	{
 		Debug.Log($"Receive TeamMemberJoinNtf, NewMember={_1.Member.Summary.Summary.UserId}");
-		ISectionTeam sectionTeam = m_gamePlayer._0024zXd();
+		ISectionTeam sectionTeam = m_gamePlayer._0024jCD();
 		if (sectionTeam != null)
 		{
-			SectionTeamMember sectionTeamMember = PBTransformer._0024kfB(_1.Member);
-			sectionTeam._0024xdd(sectionTeamMember);
+			SectionTeamMember sectionTeamMember = PBTransformer._0024XfB(_1.Member);
+			sectionTeam._0024zHd(sectionTeamMember);
 			if (EventOnTeamMemberJoinNtf != null)
 			{
 				EventOnTeamMemberJoinNtf(sectionTeamMember);
@@ -31886,7 +31886,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive TeamQuitAck, Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024YXd();
+			m_gamePlayer._0024ICD();
 		}
 		if (EventOnTeamQuitAck != null)
 		{
@@ -31897,18 +31897,18 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnTeamMemberQuitNtf(TeamMemberQuitNtf _1)
 	{
 		Debug.Log($"Receive TeamMemberQuitNtf, Result={_1.QuitUserId}");
-		ISectionTeam sectionTeam = m_gamePlayer._0024zXd();
+		ISectionTeam sectionTeam = m_gamePlayer._0024jCD();
 		if (sectionTeam == null)
 		{
 			return;
 		}
-		ISectionTeamMember sectionTeamMember = sectionTeam._0024gDd(_1.QuitUserId);
+		ISectionTeamMember sectionTeamMember = sectionTeam._0024iid(_1.QuitUserId);
 		if (sectionTeamMember != null)
 		{
-			sectionTeam._0024Xdd(_1.QuitUserId);
+			sectionTeam._0024ZHd(_1.QuitUserId);
 			if (!string.IsNullOrEmpty(_1.Leader))
 			{
-				sectionTeam._0024hDd(_1.Leader, _1: false);
+				sectionTeam._0024jid(_1.Leader, _1: false);
 				sectionTeam.LeaderKickOutTime = new DateTime(_1.LeaderKickOutTime);
 			}
 			if (EventOnTeamMemberQuitNtf != null)
@@ -31945,7 +31945,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnTeamMemberPositionChangeNtf(TeamMemberPositionChangeNtf _1)
 	{
 		Debug.Log($"Receive TeamMemberPositionChangeNtf");
-		ISectionTeam sectionTeam = m_gamePlayer._0024zXd();
+		ISectionTeam sectionTeam = m_gamePlayer._0024jCD();
 		if (sectionTeam == null)
 		{
 			return;
@@ -31953,9 +31953,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<TeamMemberPositionInfo> list = new List<TeamMemberPositionInfo>();
 		foreach (ProTeamMemberPositionInfo positionInfo in _1.PositionInfos)
 		{
-			list.Add(PBTransformer._0024lfB(positionInfo));
+			list.Add(PBTransformer._0024YfB(positionInfo));
 		}
-		if (!sectionTeam._0024ADd(list, out var _2))
+		if (!sectionTeam._0024Cid(list, out var _2))
 		{
 			Debug.LogErrorFormat("TeamMemberPositionChangeNtf::Change Position Failed, ErrCode={0} TeamId={1}", _2, sectionTeam.InstanceId);
 		}
@@ -31968,9 +31968,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnTeamSelfKickOutNtf(TeamSelfKickOutNtf _1)
 	{
 		Debug.Log($"Receive TeamSelfKickOutNtf, Reason={_1.Reason}");
-		if (m_gamePlayer._0024zXd() != null)
+		if (m_gamePlayer._0024jCD() != null)
 		{
-			m_gamePlayer._0024YXd();
+			m_gamePlayer._0024ICD();
 			if (EventOnTeamSelfKickOutNtf != null)
 			{
 				EventOnTeamSelfKickOutNtf((TeamKickOutReason)_1.Reason);
@@ -31981,7 +31981,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnTeamInviteNtf(TeamInviteNtf _1)
 	{
 		Debug.Log($"Receive TeamInviteNtf, Inviter={_1.InviteInfo.Inviter.Summary.Summary.UserId} TeamId={_1.InviteInfo.TeamInstanceId}");
-		TeamInviteInfo obj = PBTransformer._0024mfB(_1.InviteInfo);
+		TeamInviteInfo obj = PBTransformer._0024ZfB(_1.InviteInfo);
 		if (EventOnTeamInviteNtf != null)
 		{
 			EventOnTeamInviteNtf(obj);
@@ -32009,8 +32009,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnPlayerAutoMatchTeamSuccessNtf(PlayerAutoMatchTeamSuccessNtf _1)
 	{
 		Debug.Log($"Receive PlayerAutoMatchTeamSuccessNtf");
-		SectionTeam sectionTeam = PBTransformer._0024nfB(_1.Team);
-		m_gamePlayer._0024ZXd(sectionTeam);
+		SectionTeam sectionTeam = PBTransformer._0024AFB(_1.Team);
+		m_gamePlayer._0024JCD(sectionTeam);
 		if (EventOnPlayerAutoMatchTeamSuccessNtf != null)
 		{
 			EventOnPlayerAutoMatchTeamSuccessNtf(sectionTeam);
@@ -32020,10 +32020,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnTeamAuthorityChangeNtf(TeamAuthorityChangeNtf _1)
 	{
 		Debug.Log($"Receive TeamAuthorityChangeNtf");
-		ISectionTeam sectionTeam = m_gamePlayer._0024zXd();
+		ISectionTeam sectionTeam = m_gamePlayer._0024jCD();
 		if (sectionTeam != null)
 		{
-			sectionTeam._0024jDd((TeamAuthority)_1.Authority);
+			sectionTeam._0024lid((TeamAuthority)_1.Authority);
 			if (EventOnTeamAuthorityChangeNtf != null)
 			{
 				EventOnTeamAuthorityChangeNtf();
@@ -32054,7 +32054,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive TeamChangeStayFlagAck, Result={_1.Result} StayAtTeamFlag={_1.StayAtTeamFlag}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024xSD(_1.StayAtTeamFlag);
+			m_gamePlayer._0024OyD(_1.StayAtTeamFlag);
 		}
 		if (EventOnTeamChangeStayFlagAck != null)
 		{
@@ -32083,10 +32083,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TeamMemberReadyStatusNtf _1)
 	{
 		Debug.Log($"Receive TeamMemberReadyStatusNtf, UserID={_1.TargetUserId} ReadyStatus={_1.ReadyStatus}");
-		ISectionTeam sectionTeam = m_gamePlayer._0024zXd();
+		ISectionTeam sectionTeam = m_gamePlayer._0024jCD();
 		if (sectionTeam != null)
 		{
-			ISectionTeamMember sectionTeamMember = sectionTeam._0024gDd(_1.TargetUserId);
+			ISectionTeamMember sectionTeamMember = sectionTeam._0024iid(_1.TargetUserId);
 			if (sectionTeamMember != null)
 			{
 				sectionTeamMember.IsReady = _1.ReadyStatus;
@@ -32142,7 +32142,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage TearlessGateRevealGridReq Pos={_1}");
 		TearlessGateRevealGridReq tearlessGateRevealGridReq = new TearlessGateRevealGridReq
 		{
-			Pos = PBTransformer._0024Ewb(_1)
+			Pos = PBTransformer._0024kwb(_1)
 		};
 		if (!m_networkClient.SendMessage(tearlessGateRevealGridReq))
 		{
@@ -32157,7 +32157,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage TearlessGateCompleteEventReq Pos={_1} EventId={_1} IntParam={_1}");
 		TearlessGateCompleteEventReq tearlessGateCompleteEventReq = new TearlessGateCompleteEventReq
 		{
-			Pos = PBTransformer._0024Ewb(_1),
+			Pos = PBTransformer._0024kwb(_1),
 			EventId = _1,
 			IntParam = _1
 		};
@@ -32174,7 +32174,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage SendTearlessGateBattleStartReq Pos={_1} ChooseIdx={_1}");
 		TearlessGateBattleStartReq tearlessGateBattleStartReq = new TearlessGateBattleStartReq
 		{
-			Pos = PBTransformer._0024Ewb(_1),
+			Pos = PBTransformer._0024kwb(_1),
 			ChooseIndex = _1
 		};
 		if (_1 != null && _1.Count > 0)
@@ -32194,12 +32194,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage SendTearlessGateBattleFinishReq Pos={_1}");
 		TearlessGateBattleFinishReq tearlessGateBattleFinishReq = new TearlessGateBattleFinishReq
 		{
-			Pos = PBTransformer._0024Ewb(_1)
+			Pos = PBTransformer._0024kwb(_1)
 		};
-		tearlessGateBattleFinishReq.BattleReport = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		tearlessGateBattleFinishReq.BattleReport = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			tearlessGateBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			tearlessGateBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -32230,7 +32230,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("SendMessage TearlessGateEnterHiddenLevelReq Pos={0}", _1);
 		TearlessGateEnterHiddenLevelReq tearlessGateEnterHiddenLevelReq = new TearlessGateEnterHiddenLevelReq
 		{
-			Pos = PBTransformer._0024Ewb(_1)
+			Pos = PBTransformer._0024kwb(_1)
 		};
 		if (!m_networkClient.SendMessage(tearlessGateEnterHiddenLevelReq))
 		{
@@ -32245,7 +32245,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("SendMessage TearlessGateExitHiddenLevelReq Pos={0}", _1);
 		TearlessGateExitHiddenLevelReq tearlessGateExitHiddenLevelReq = new TearlessGateExitHiddenLevelReq
 		{
-			Pos = PBTransformer._0024Ewb(_1)
+			Pos = PBTransformer._0024kwb(_1)
 		};
 		if (!m_networkClient.SendMessage(tearlessGateExitHiddenLevelReq))
 		{
@@ -32262,7 +32262,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			Id = _1,
 			Count = _1,
-			Pos = PBTransformer._0024Ewb(_1)
+			Pos = PBTransformer._0024kwb(_1)
 		};
 		if (!m_networkClient.SendMessage(tearlessGateExchangeItemReq))
 		{
@@ -32305,7 +32305,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage TearlessGateUseItemReq itemId={_1} Pos={_1}");
 		TearlessGateUseItemReq tearlessGateUseItemReq = new TearlessGateUseItemReq();
 		tearlessGateUseItemReq.ItemId = _1;
-		tearlessGateUseItemReq.Pos = PBTransformer._0024Ewb(_1);
+		tearlessGateUseItemReq.Pos = PBTransformer._0024kwb(_1);
 		if (!m_networkClient.SendMessage(tearlessGateUseItemReq))
 		{
 			Debug.LogError("SendMessage send TearlessGateUseItemReq fail");
@@ -32319,7 +32319,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendMessage TearlessGateUseFaBaoItemReq fabaoId={_1} Pos={_1}");
 		TearlessGateUseFaBaoItemReq tearlessGateUseFaBaoItemReq = new TearlessGateUseFaBaoItemReq();
 		tearlessGateUseFaBaoItemReq.FaBaoId = _1;
-		tearlessGateUseFaBaoItemReq.Pos = PBTransformer._0024Ewb(_1);
+		tearlessGateUseFaBaoItemReq.Pos = PBTransformer._0024kwb(_1);
 		if (!m_networkClient.SendMessage(tearlessGateUseFaBaoItemReq))
 		{
 			Debug.LogError("SendMessage send TearlessGateUseFaBaoItemReq fail");
@@ -32397,14 +32397,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
 					}
 				}
 			}
-			m_gamePlayer._0024ayd(list);
+			m_gamePlayer._0024kCD(list);
 		}
 		if (EventOnTearlessGateGameStartAck != null)
 		{
@@ -32418,10 +32418,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		TearlessGateFinishStatInfo arg = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ayd();
+			m_gamePlayer._0024KCD();
 			if (_1.StatInfo != null)
 			{
-				arg = PBTransformer._0024pFB(_1.StatInfo);
+				arg = PBTransformer._0024CgB(_1.StatInfo);
 			}
 		}
 		if (EventOnTearlessGateGameFinishAck != null)
@@ -32432,7 +32432,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateRevealGridAck _1)
 	{
-		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024ewb(_1.Pos));
+		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024Jwb(_1.Pos));
 		List<TearlessGateResultInfo> list = new List<TearlessGateResultInfo>();
 		Debug.Log($"Receive TearlessGateRevealGridAck Result={_1.Result} Pos={grid2D}");
 		if (_1.Result == 0)
@@ -32441,14 +32441,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
 					}
 				}
 			}
-			m_gamePlayer._0024byd(list);
+			m_gamePlayer._0024lCD(list);
 		}
 		if (EventOnTearlessGateRevealGridAck != null)
 		{
@@ -32458,7 +32458,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateCompleteEventAck _1)
 	{
-		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024ewb(_1.Pos));
+		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024Jwb(_1.Pos));
 		Debug.Log($"Receive TearlessGateCompleteEventAck Result={_1.Result} Pos={grid2D} EventId={_1.EventId}");
 		List<TearlessGateResultInfo> list = new List<TearlessGateResultInfo>();
 		if (_1.Result == 0)
@@ -32467,14 +32467,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
 					}
 				}
 			}
-			m_gamePlayer._0024Byd(list);
+			m_gamePlayer._0024LCD(list);
 		}
 		if (EventOnTearlessGateCompleteEventAck != null)
 		{
@@ -32484,7 +32484,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateBattleStartAck _1)
 	{
-		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024ewb(_1.Pos));
+		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024Jwb(_1.Pos));
 		int num = 0;
 		if (_1.BattleBeginInfo != null)
 		{
@@ -32493,8 +32493,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive TearlessGateBattleStartAck Result={_1.Result} Pos={grid2D} ChooseIndex={_1.ChooseIndex} RandomSeed={num}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024cyd(grid2D, _1.UsedBattleActiveItems, _1.ChooseIndex);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			m_gamePlayer._0024mCD(grid2D, _1.UsedBattleActiveItems, _1.ChooseIndex);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 		}
 		if (EventOnTearlessGateBattleStartAck != null)
 		{
@@ -32504,7 +32504,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateBattleFinishAck _1)
 	{
-		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024ewb(_1.Pos));
+		Grid2D grid2D = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024Jwb(_1.Pos));
 		Debug.Log($"Receive TearlessGateBattleFinishAck, Result={_1.Result}, Pos={grid2D} CostFatigueValue={_1.CostFatigueValue}");
 		TearlessGateBattleFinishResult tearlessGateBattleFinishResult = new TearlessGateBattleFinishResult
 		{
@@ -32514,16 +32514,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		};
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
 			if (_1.AchievementIds != null)
 			{
 				tearlessGateBattleFinishResult.AchievementIds.AddRange(_1.AchievementIds);
 			}
 			if (_1.RewardItems != null)
 			{
-				tearlessGateBattleFinishResult.RewardItems.AddRange(PBTransformer._0024NVb(_1.RewardItems));
+				tearlessGateBattleFinishResult.RewardItems.AddRange(PBTransformer._0024sVb(_1.RewardItems));
 			}
-			m_gamePlayer._0024Cyd(grid2D, battleRecord, tearlessGateBattleFinishResult);
+			m_gamePlayer._0024MCD(grid2D, battleRecord, tearlessGateBattleFinishResult);
 		}
 		if (EventOnTearlessGateBattleFinishAck != null)
 		{
@@ -32539,9 +32539,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			if (_1.RewardItems != null)
 			{
-				list.AddRange(PBTransformer._0024NVb(_1.RewardItems));
+				list.AddRange(PBTransformer._0024sVb(_1.RewardItems));
 			}
-			m_gamePlayer._0024dyd(list);
+			m_gamePlayer._0024nCD(list);
 		}
 		if (EventOnTearlessGateGetRewardAck != null)
 		{
@@ -32551,7 +32551,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateEnterHiddenLevelAck _1)
 	{
-		Grid2D arg = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024ewb(_1.Pos));
+		Grid2D arg = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024Jwb(_1.Pos));
 		List<TearlessGateResultInfo> list = new List<TearlessGateResultInfo>();
 		Debug.Log($"Receive TearlessGateEnterHiddenLevelAck Result={_1.Result}");
 		if (_1.Result == 0)
@@ -32560,14 +32560,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
 					}
 				}
 			}
-			m_gamePlayer._0024Dyd(list);
+			m_gamePlayer._0024NCD(list);
 		}
 		if (EventOnTearlessGateEnterHiddenLevelAck != null)
 		{
@@ -32577,11 +32577,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateExitHiddenLevelAck _1)
 	{
-		Grid2D arg = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024ewb(_1.Pos));
+		Grid2D arg = ((_1.Pos == null) ? Grid2D.Null : PBTransformer._0024Jwb(_1.Pos));
 		Debug.Log($"Receive TearlessGateExitHiddenLevelAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024eyd();
+			m_gamePlayer._0024oCD();
 		}
 		if (EventOnTearlessGateExitHiddenLevelAck != null)
 		{
@@ -32592,7 +32592,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TearlessGateSyncDataNtf _1)
 	{
 		Debug.Log("Receive TearlessGateSyncDataNtf");
-		m_gamePlayer._0024Eyd(PBTransformer._0024ofB(_1.GameInfo));
+		m_gamePlayer._0024OCD(PBTransformer._0024BFB(_1.GameInfo));
 		if (EventOnTearlessGateSyncDataNtf != null)
 		{
 			EventOnTearlessGateSyncDataNtf();
@@ -32606,12 +32606,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			list2 = PBTransformer._0024NVb(_1.ExchangedItems);
+			list2 = PBTransformer._0024sVb(_1.ExchangedItems);
 			if (_1.ResultInfos != null && _1.ResultInfos.Count > 0)
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
@@ -32619,11 +32619,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				}
 			}
 			int _2 = 0;
-			if (!m_gamePlayer._0024Hyd(PBTransformer._0024ewb(_1.Pos), _1.Id, _1.Count, list, out _2))
+			if (!m_gamePlayer._0024RCD(PBTransformer._0024Jwb(_1.Pos), _1.Id, _1.Count, list, out _2))
 			{
 				Debug.Log("OnTearlessGateRandomStoreExchange errCode={0}", _2);
 			}
-			m_gamePlayer._0024LOd(list2);
+			m_gamePlayer._0024Ptd(list2);
 		}
 		if (EventOnTearlessGateExchangeItemNtf != null)
 		{
@@ -32638,12 +32638,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			list2 = PBTransformer._0024NVb(_1.ExchangedItems);
+			list2 = PBTransformer._0024sVb(_1.ExchangedItems);
 			if (_1.ResultInfos != null && _1.ResultInfos.Count > 0)
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
@@ -32651,11 +32651,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 				}
 			}
 			int _2 = 0;
-			if (!m_gamePlayer._0024jyd(_1.Id, _1.Count, list, out _2))
+			if (!m_gamePlayer._0024tCD(_1.Id, _1.Count, list, out _2))
 			{
 				Debug.Log("OnTearlessGateLevelStoreExchange errCode={0}", _2);
 			}
-			m_gamePlayer._0024LOd(list2);
+			m_gamePlayer._0024Ptd(list2);
 		}
 		if (EventOnTearlessGateLevelStoreExchangeItemNtf != null)
 		{
@@ -32671,9 +32671,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		{
 			foreach (ProTearlessGateStoreItemInfo storeItem in _1.StoreItems)
 			{
-				list.Add(PBTransformer._0024iFB(storeItem));
+				list.Add(PBTransformer._0024VFB(storeItem));
 			}
-			if (!m_gamePlayer._0024kyd(list))
+			if (!m_gamePlayer._0024uCD(list))
 			{
 				Debug.Log("OnTearlessGateLevelStoreRefresh failed");
 			}
@@ -32686,7 +32686,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateUseItemAck _1)
 	{
-		Grid2D grid2D = PBTransformer._0024ewb(_1.Pos);
+		Grid2D grid2D = PBTransformer._0024Jwb(_1.Pos);
 		Debug.Log($"Receive TearlessGateUseItemAck Result={_1.Result} itemId={_1.ItemId} pos={grid2D}");
 		List<TearlessGateResultInfo> list = new List<TearlessGateResultInfo>();
 		if (_1.Result == 0)
@@ -32695,14 +32695,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
 					}
 				}
 			}
-			m_gamePlayer._0024Kyd(_1.ItemId, grid2D, list);
+			m_gamePlayer._0024UCD(_1.ItemId, grid2D, list);
 		}
 		if (EventOnTearlessGateUseItemAck != null)
 		{
@@ -32712,7 +32712,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(TearlessGateUseFaBaoItemAck _1)
 	{
-		Grid2D grid2D = PBTransformer._0024ewb(_1.Pos);
+		Grid2D grid2D = PBTransformer._0024Jwb(_1.Pos);
 		Debug.Log($"Receive TearlessGateUseFaBaoItemAck Result={_1.Result} fabaoId={_1.FaBaoId} pos={grid2D} cost={_1.EnergyCost}");
 		List<TearlessGateResultInfo> list = new List<TearlessGateResultInfo>();
 		if (_1.Result == 0)
@@ -32721,14 +32721,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				foreach (ProTearlessGateCommonResultInfo resultInfo in _1.ResultInfos)
 				{
-					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024gFB(resultInfo);
+					TearlessGateResultInfo tearlessGateResultInfo = PBTransformer._0024TFB(resultInfo);
 					if (tearlessGateResultInfo != null)
 					{
 						list.Add(tearlessGateResultInfo);
 					}
 				}
 			}
-			m_gamePlayer._0024Tyd(_1.FaBaoId, grid2D, _1.EnergyCost, list);
+			m_gamePlayer._0024DdD(_1.FaBaoId, grid2D, _1.EnergyCost, list);
 		}
 		if (EventOnTearlessGateUseFaBaoItemAck != null)
 		{
@@ -32741,7 +32741,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive TearlessGateFacultyStudyAck Result={_1.Result} facultyId={_1.FacultyId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Zyd(_1.FacultyId);
+			m_gamePlayer._0024JdD(_1.FacultyId);
 		}
 		if (EventOnTearlessGateFacultyStudyAck != null)
 		{
@@ -32752,11 +32752,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TearlessGateHandbookItemRewardReceiveAck _1)
 	{
 		Debug.Log($"Receive TearlessGateHandbookItemRewardReceiveAck Result={_1.Result} ItemId={_1.ItemId}");
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_TearlessGate);
-			m_gamePlayer._0024pyd(_1.ItemId);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_TearlessGate);
+			m_gamePlayer._0024zCD(_1.ItemId);
 		}
 		if (EventOnTearlessGateHandbookItemRewardReceiveAck != null)
 		{
@@ -32767,11 +32767,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TearlessGateHandbookSeriesRewardReceiveAck _1)
 	{
 		Debug.Log($"Receive TearlessGateHandbookSeriesRewardReceiveAck Result={_1.Result} SeriesId={_1.SeriesId}");
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_TearlessGate);
-			m_gamePlayer._0024Pyd(_1.SeriesId);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_TearlessGate);
+			m_gamePlayer._0024ZCD(_1.SeriesId);
 		}
 		if (EventOnTearlessGateHandbookSeriesRewardReceiveAck != null)
 		{
@@ -32782,11 +32782,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(TearlessGateHandbookChapterProgressRewardReceiveAck _1)
 	{
 		Debug.Log($"Receive TearlessGateHandbookChapterProgressRewardReceiveAck Result={_1.Result} ChapterId={_1.ChapterId} Progress={_1.Progress}");
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list, GameFunctionType.GameFunctionType_TearlessGate);
-			m_gamePlayer._0024qyd(_1.ChapterId, _1.Progress);
+			m_gamePlayer._0024Ptd(list, GameFunctionType.GameFunctionType_TearlessGate);
+			m_gamePlayer._0024adD(_1.ChapterId, _1.Progress);
 		}
 		if (EventOnTearlessGateHandbookChapterProgressRewardReceiveAck != null)
 		{
@@ -32808,9 +32808,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<TianDiJourneyMilestoneRankQueryItem> list = new List<TianDiJourneyMilestoneRankQueryItem>();
 			foreach (ProTianDiJourneyMilestoneRankQueryItem queryRet in _1.QueryRetList)
 			{
-				list.Add(PBTransformer._0024tFB(queryRet));
+				list.Add(PBTransformer._0024GgB(queryRet));
 			}
-			m_gamePlayer._0024CYd(list);
+			m_gamePlayer._0024MdD(list);
 		}
 		if (EventOnTianDiJourneyMilestoneBossChallengeRankAck != null)
 		{
@@ -32826,9 +32826,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			List<TianDiJourneyAbyssChallengeHardItem> list = new List<TianDiJourneyAbyssChallengeHardItem>();
 			foreach (ProTianDiJourneyAbyssChallengeHardItem abyssChallengeHardItem in _1.AbyssChallengeHardItems)
 			{
-				list.Add(PBTransformer._0024wFB(abyssChallengeHardItem));
+				list.Add(PBTransformer._0024JgB(abyssChallengeHardItem));
 			}
-			m_gamePlayer._0024dYd(list);
+			m_gamePlayer._0024ndD(list);
 		}
 		if (EventOnTianDiJourneyInfoFetchAck != null)
 		{
@@ -32871,9 +32871,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive TianDiZhanJiBattleStartAck, msg.levelId={_1.LevelId} msg.result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
-			m_gamePlayer._0024eYd(_1.LevelId, _1.BattleSceneLevel, _1.PickAffixIds);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
+			m_gamePlayer._0024odD(_1.LevelId, _1.BattleSceneLevel, _1.PickAffixIds);
 		}
 		if (EventOnTianDiZhanJiBattleStartAck != null)
 		{
@@ -32891,19 +32891,19 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.ClearLevelRewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list2);
-			list3 = PBTransformer._0024NVb(_1.TreasureRewards);
-			m_gamePlayer._0024LOd(list3);
-			list4 = PBTransformer._0024NVb(_1.ScoreRewards);
-			m_gamePlayer._0024LOd(list4);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			BattleResultStatInfo battleResultStatInfo = GetCurBattle()._0024eyC();
-			bool flag = battleRecord._0024Zeb(m_gamePlayer._0024PeD());
-			tianDiZhanJiChallengeLevelInfo = PBTransformer._0024AgB(_1.LevelInfo);
-			m_gamePlayer._0024EYd(flag, tianDiZhanJiChallengeLevelInfo, battleResultStatInfo);
+			list = PBTransformer._0024sVb(_1.ClearLevelRewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list2);
+			list3 = PBTransformer._0024sVb(_1.TreasureRewards);
+			m_gamePlayer._0024Ptd(list3);
+			list4 = PBTransformer._0024sVb(_1.ScoreRewards);
+			m_gamePlayer._0024Ptd(list4);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			BattleResultStatInfo battleResultStatInfo = GetCurBattle()._0024gCd();
+			bool flag = battleRecord._0024bEb(m_gamePlayer._0024ojD());
+			tianDiZhanJiChallengeLevelInfo = PBTransformer._0024ogB(_1.LevelInfo);
+			m_gamePlayer._0024OdD(flag, tianDiZhanJiChallengeLevelInfo, battleResultStatInfo);
 		}
 		if (EventOnTianDiZhanJiBattleFinishAck != null)
 		{
@@ -32917,9 +32917,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024fYd(_1.LevelId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024pdD(_1.LevelId);
 		}
 		if (EventOnTianDiZhanJiBattleSweepAck != null)
 		{
@@ -32947,10 +32947,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendTianDiZhanJiBattleFinishReq levelId:{_1}");
 		TianDiZhanJiBattleFinishReq tianDiZhanJiBattleFinishReq = new TianDiZhanJiBattleFinishReq();
 		tianDiZhanJiBattleFinishReq.LevelId = _1;
-		tianDiZhanJiBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		tianDiZhanJiBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			tianDiZhanJiBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			tianDiZhanJiBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -32989,19 +32989,19 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaDataSectionNtf _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaDataSectionNtf");
+		DebugUtility._0024qdb("Receive UnrealSeaDataSectionNtf");
 		m_unrealSeaDS.InitFromPB(_1);
 	}
 
 	public bool SendUnrealSeaBattleStart(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendUnrealSeaBattleStart activityId:{0} levelId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendUnrealSeaBattleStart activityId:{0} levelId:{1}", _1, _1);
 		UnrealSeaBattleSectionStartReq unrealSeaBattleSectionStartReq = new UnrealSeaBattleSectionStartReq();
 		unrealSeaBattleSectionStartReq.ActivityId = _1;
 		unrealSeaBattleSectionStartReq.LevelId = _1;
 		if (!SendMessage(unrealSeaBattleSectionStartReq))
 		{
-			DebugUtility._0024Pdb("SendUnrealSeaBattleStart failed!");
+			DebugUtility._0024rdb("SendUnrealSeaBattleStart failed!");
 			return false;
 		}
 		return true;
@@ -33009,12 +33009,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaBattleSectionStartAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaBattleStart ActivityId:{0} LevelId:{1} Result:{2}", _1.ActivityId, _1.LevelId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaBattleStart ActivityId:{0} LevelId:{1} Result:{2}", _1.ActivityId, _1.LevelId, _1.Result);
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024auD(_1.ActivityId, _1.LevelId);
-			m_gamePlayer._0024Ifd(battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024RzD(_1.ActivityId, _1.LevelId);
+			m_gamePlayer._0024KJd(battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnUnrealSeaBattleStartAck != null)
 		{
@@ -33024,14 +33024,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaBattleFinish(int _1, int _1, BattleRecord _1)
 	{
-		DebugUtility._0024Odb("SendUnrealSeaBattleFinish activityId:{0} levelId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendUnrealSeaBattleFinish activityId:{0} levelId:{1}", _1, _1);
 		UnrealSeaBattleSectionFinishReq unrealSeaBattleSectionFinishReq = new UnrealSeaBattleSectionFinishReq();
 		unrealSeaBattleSectionFinishReq.ActivityId = _1;
 		unrealSeaBattleSectionFinishReq.LevelId = _1;
-		unrealSeaBattleSectionFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		unrealSeaBattleSectionFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			unrealSeaBattleSectionFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			unrealSeaBattleSectionFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -33039,7 +33039,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (!SendMessage(unrealSeaBattleSectionFinishReq))
 		{
-			DebugUtility._0024Odb("SendUnrealSeaBattleFinish failed");
+			DebugUtility._0024qdb("SendUnrealSeaBattleFinish failed");
 			return false;
 		}
 		return true;
@@ -33047,17 +33047,17 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaBattleSectionFinishAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaBattleSectionFinishAck ActivityId:{0} LevelId:{1} Result:{2}", _1.ActivityId, _1.LevelId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaBattleSectionFinishAck ActivityId:{0} LevelId:{1} Result:{2}", _1.ActivityId, _1.LevelId, _1.Result);
 		List<BagItem> list = null;
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024iYd(_1.LevelId, _1.IsWin, battleRecord);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
-			m_gamePlayer._0024LOd(list2);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024FDD(_1.LevelId, _1.IsWin, battleRecord);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
+			m_gamePlayer._0024Ptd(list2);
 		}
 		if (EventOnUnrealSeaBattleFinish != null)
 		{
@@ -33067,13 +33067,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaTreasureBoxReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendUnrealSeaTreasureBoxReq activityId:{0} id:{1}", _1, _1);
+		DebugUtility._0024qdb("SendUnrealSeaTreasureBoxReq activityId:{0} id:{1}", _1, _1);
 		UnrealSeaTreasureBoxSectionReq unrealSeaTreasureBoxSectionReq = new UnrealSeaTreasureBoxSectionReq();
 		unrealSeaTreasureBoxSectionReq.ActivityId = _1;
 		unrealSeaTreasureBoxSectionReq.SectionId = _1;
 		if (!SendMessage(unrealSeaTreasureBoxSectionReq))
 		{
-			DebugUtility._0024Pdb("SendUnrealSeaTreasureBoxReq failed");
+			DebugUtility._0024rdb("SendUnrealSeaTreasureBoxReq failed");
 			return false;
 		}
 		return true;
@@ -33081,13 +33081,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaTreasureBoxSectionAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaTreasureBoxSectionAck activityId:{0} id:{1} result:{2}", _1.ActivityId, _1.SectionId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaTreasureBoxSectionAck activityId:{0} id:{1} result:{2}", _1.ActivityId, _1.SectionId, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024BuD(_1.SectionId);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024tzD(_1.SectionId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnUnrealSeaTreasureBoxSectionAck != null)
 		{
@@ -33097,13 +33097,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaDialogReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendUnrealSeaDialogReq activityId:{0} id:{1} ", _1, _1);
+		DebugUtility._0024qdb("SendUnrealSeaDialogReq activityId:{0} id:{1} ", _1, _1);
 		UnrealSeaDialogSectionReq unrealSeaDialogSectionReq = new UnrealSeaDialogSectionReq();
 		unrealSeaDialogSectionReq.ActivityId = _1;
 		unrealSeaDialogSectionReq.SectionId = _1;
 		if (!SendMessage(unrealSeaDialogSectionReq))
 		{
-			DebugUtility._0024Pdb("SendUnrealSeaDialogReq failed");
+			DebugUtility._0024rdb("SendUnrealSeaDialogReq failed");
 			return false;
 		}
 		return true;
@@ -33111,13 +33111,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaDialogSectionAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaDialogSectionAck activityId:{0} id:{1} result:{2}", _1.ActivityId, _1.SectionId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaDialogSectionAck activityId:{0} id:{1} result:{2}", _1.ActivityId, _1.SectionId, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024buD(_1.SectionId);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024SzD(_1.SectionId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnUnrealSeaDialogSectionAck != null)
 		{
@@ -33127,13 +33127,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaReceiveStarRewardReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendUnrealSeaReceiveStarRewardReq activityId:{0} id:{1}", _1, _1);
+		DebugUtility._0024qdb("SendUnrealSeaReceiveStarRewardReq activityId:{0} id:{1}", _1, _1);
 		UnrealSeaReceiveStarRewardReq unrealSeaReceiveStarRewardReq = new UnrealSeaReceiveStarRewardReq();
 		unrealSeaReceiveStarRewardReq.ActivityId = _1;
 		unrealSeaReceiveStarRewardReq.StarRewardTableId = _1;
 		if (!SendMessage(unrealSeaReceiveStarRewardReq))
 		{
-			DebugUtility._0024Pdb("SendUnrealSeaReceiveStarRewardReq failed");
+			DebugUtility._0024rdb("SendUnrealSeaReceiveStarRewardReq failed");
 			return false;
 		}
 		return true;
@@ -33141,13 +33141,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaReceiveStarRewardAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaReceiveStarRewardAck activityId:{0} id:{1} result:{2}", _1.ActivityId, _1.StarRewardTableId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaReceiveStarRewardAck activityId:{0} id:{1} result:{2}", _1.ActivityId, _1.StarRewardTableId, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024CuD(_1.StarRewardTableId);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024uzD(_1.StarRewardTableId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnUnrealSeaReceiveStarRewardAck != null)
 		{
@@ -33157,13 +33157,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaBattleSectionSweepReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("SendUnrealSeaBattleSectionSweepReq activityId:{0} levelId:{1}", _1, _1);
+		DebugUtility._0024qdb("SendUnrealSeaBattleSectionSweepReq activityId:{0} levelId:{1}", _1, _1);
 		UnrealSeaBattleSectionSweepReq unrealSeaBattleSectionSweepReq = new UnrealSeaBattleSectionSweepReq();
 		unrealSeaBattleSectionSweepReq.ActivityId = _1;
 		unrealSeaBattleSectionSweepReq.LevelId = _1;
 		if (!SendMessage(unrealSeaBattleSectionSweepReq))
 		{
-			DebugUtility._0024Pdb("SendUnrealSeaBattleSectionSweepReq failed");
+			DebugUtility._0024rdb("SendUnrealSeaBattleSectionSweepReq failed");
 			return false;
 		}
 		return true;
@@ -33171,13 +33171,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaBattleSectionSweepAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaBattleSectionSweepAck activityId:{0} levelId:{1} result:{2}", _1.ActivityId, _1.LevelId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaBattleSectionSweepAck activityId:{0} levelId:{1} result:{2}", _1.ActivityId, _1.LevelId, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024euD(_1.LevelId);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024VzD(_1.LevelId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnUnrealSeaBattleSectionSweepAck != null)
 		{
@@ -33187,13 +33187,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaAnniversaryNewFinishReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("UnrealSeaAnniversaryNewFinishReq activityId:{0} newsId:{1}", _1, _1);
+		DebugUtility._0024qdb("UnrealSeaAnniversaryNewFinishReq activityId:{0} newsId:{1}", _1, _1);
 		UnrealSeaAnniversaryNewFinishReq unrealSeaAnniversaryNewFinishReq = new UnrealSeaAnniversaryNewFinishReq();
 		unrealSeaAnniversaryNewFinishReq.ActivityId = _1;
 		unrealSeaAnniversaryNewFinishReq.NewsId = _1;
 		if (!SendMessage(unrealSeaAnniversaryNewFinishReq))
 		{
-			DebugUtility._0024Pdb("UnrealSeaAnniversaryNewFinishReq failed");
+			DebugUtility._0024rdb("UnrealSeaAnniversaryNewFinishReq failed");
 			return false;
 		}
 		return true;
@@ -33201,10 +33201,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaAnniversaryNewFinishAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaAnniversaryNewFinishAck activityId:{0} newsid:{1} result:{2}", _1.ActivityId, _1.NewsId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaAnniversaryNewFinishAck activityId:{0} newsid:{1} result:{2}", _1.ActivityId, _1.NewsId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024IYd(_1.ActivityId, _1.NewsId);
+			m_gamePlayer._0024gDD(_1.ActivityId, _1.NewsId);
 		}
 		if (EventOnUnrealSeaAnniversaryNewFinishAck != null)
 		{
@@ -33214,13 +33214,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaAnniversaryNewGetRewardReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("UnrealSeaAnniversaryNewGetRewardReq activityId:{0} newsId:{1}", _1, _1);
+		DebugUtility._0024qdb("UnrealSeaAnniversaryNewGetRewardReq activityId:{0} newsId:{1}", _1, _1);
 		UnrealSeaAnniversaryNewGetRewardReq unrealSeaAnniversaryNewGetRewardReq = new UnrealSeaAnniversaryNewGetRewardReq();
 		unrealSeaAnniversaryNewGetRewardReq.ActivityId = _1;
 		unrealSeaAnniversaryNewGetRewardReq.NewsId = _1;
 		if (!SendMessage(unrealSeaAnniversaryNewGetRewardReq))
 		{
-			DebugUtility._0024Pdb("UnrealSeaAnniversaryNewGetRewardReq failed");
+			DebugUtility._0024rdb("UnrealSeaAnniversaryNewGetRewardReq failed");
 			return false;
 		}
 		return true;
@@ -33228,13 +33228,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaAnniversaryNewGetRewardAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaAnniversaryNewGetRewardAck activityId:{0} newsid:{1} result:{2}", _1.ActivityId, _1.NewsId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaAnniversaryNewGetRewardAck activityId:{0} newsid:{1} result:{2}", _1.ActivityId, _1.NewsId, _1.Result);
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024jYd(_1.ActivityId, _1.NewsId);
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024GDD(_1.ActivityId, _1.NewsId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnUnrealSeaAnniversaryNewGetRewardAck != null)
 		{
@@ -33244,13 +33244,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendUnrealSeaAnniversaryActionFinishReq(int _1, int _1)
 	{
-		DebugUtility._0024Odb("UnrealSeaAnniversaryActionFinishReq activityId:{0} actionId:{1}", _1, _1);
+		DebugUtility._0024qdb("UnrealSeaAnniversaryActionFinishReq activityId:{0} actionId:{1}", _1, _1);
 		UnrealSeaAnniversaryActionFinishReq unrealSeaAnniversaryActionFinishReq = new UnrealSeaAnniversaryActionFinishReq();
 		unrealSeaAnniversaryActionFinishReq.ActivityId = _1;
 		unrealSeaAnniversaryActionFinishReq.ActionId = _1;
 		if (!SendMessage(unrealSeaAnniversaryActionFinishReq))
 		{
-			DebugUtility._0024Pdb("UnrealSeaAnniversaryActionFinishReq failed");
+			DebugUtility._0024rdb("UnrealSeaAnniversaryActionFinishReq failed");
 			return false;
 		}
 		return true;
@@ -33258,10 +33258,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(UnrealSeaAnniversaryActionFinishAck _1)
 	{
-		DebugUtility._0024Odb("Receive UnrealSeaAnniversaryActionFinishAck activityId:{0} ActionId:{1} result:{2}", _1.ActivityId, _1.ActionId, _1.Result);
+		DebugUtility._0024qdb("Receive UnrealSeaAnniversaryActionFinishAck activityId:{0} ActionId:{1} result:{2}", _1.ActivityId, _1.ActionId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024JYd(_1.ActivityId, _1.ActionId);
+			m_gamePlayer._0024hDD(_1.ActivityId, _1.ActionId);
 		}
 		if (EventOnUnrealSeaAnniversaryActionFinishAck != null)
 		{
@@ -33293,7 +33293,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive VoteGetTicketAck Result:{0}", _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024HZD(_1.Id, out var _);
+			m_gamePlayer._0024EFe(_1.Id, out var _);
 		}
 		if (EventOnVoteGetTicketAck != null)
 		{
@@ -33328,7 +33328,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 			{
 				dictionary.set_Item(voteItemInfo.Key, voteItemInfo.Value);
 			}
-			m_gamePlayer._0024IZD(_1.Id, dictionary);
+			m_gamePlayer._0024FFe(_1.Id, dictionary);
 		}
 		if (EventOnVoteDoOnceAck != null)
 		{
@@ -33366,7 +33366,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _3 = 0;
-			m_gamePlayer._0024RiD(_1.CharId, _1.Level, ref _2, out _3);
+			m_gamePlayer._0024HND(_1.CharId, _1.Level, ref _2, out _3);
 			Debug.Log($"WeaponEnhanceAck OpenSlotIndex:{_2}");
 		}
 		if (EventOnWeaponEnhanceAck != null)
@@ -33381,7 +33381,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024SiD(_1.CharId, out _2);
+			m_gamePlayer._0024IND(_1.CharId, out _2);
 		}
 		if (EventOnWeaponGradeUp != null)
 		{
@@ -33394,9 +33394,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive SoulStoneStarUpAck Result:{_1.Result} InstanceId:{_1.PrincipalSoul.SoulInfo.InstanceId}");
 		if (_1.Result == 0)
 		{
-			SoulItemInfo soulItemInfo = PBTransformer._0024MVb(_1.PrincipalSoul) as SoulItemInfo;
-			List<BagItem> list = PBTransformer._0024NVb(_1.CommonMaterials);
-			m_gamePlayer._0024qOd(soulItemInfo, _1.SoulMaterialInstanceIds, list);
+			SoulItemInfo soulItemInfo = PBTransformer._0024rVb(_1.PrincipalSoul) as SoulItemInfo;
+			List<BagItem> list = PBTransformer._0024sVb(_1.CommonMaterials);
+			m_gamePlayer._0024utd(soulItemInfo, _1.SoulMaterialInstanceIds, list);
 		}
 		if (EventOnSoulAddExpAck != null)
 		{
@@ -33410,7 +33410,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024uiD(_1.CharId, _1.SoulInstanceId, _1.SlotIndex, out _2);
+			m_gamePlayer._0024kND(_1.CharId, _1.SoulInstanceId, _1.SlotIndex, out _2);
 		}
 		if (EventOnWeaponInlaySoulAck != null)
 		{
@@ -33424,7 +33424,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		if (_1.Result == 0)
 		{
 			int _2 = 0;
-			m_gamePlayer._0024viD(_1.CharId, _1.SoulInstanceId, out _2);
+			m_gamePlayer._0024lND(_1.CharId, _1.SoulInstanceId, out _2);
 		}
 		if (EventOnWeaponTakeDownAck != null)
 		{
@@ -33464,7 +33464,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		SoulAddExpReq soulAddExpReq = new SoulAddExpReq();
 		soulAddExpReq.PrincipalSoulInstanceId = _1;
 		soulAddExpReq.SoulMaterialInstanceIds.AddRange(_1);
-		soulAddExpReq.CommonMaterials.AddRange(PBTransformer._0024oVb(_1));
+		soulAddExpReq.CommonMaterials.AddRange(PBTransformer._0024SVb(_1));
 		if (!SendMessage(soulAddExpReq))
 		{
 			Debug.LogError("SendSoulStoneStarUp failed!");
@@ -33512,10 +33512,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024PYd(_1.WayPointId, _1.EventId, _1.SelectIndex);
-			m_gamePlayer._0024Ifd(_1.BattleBeginInfo.RandomSeed);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024nDD(_1.WayPointId, _1.EventId, _1.SelectIndex);
+			m_gamePlayer._0024KJd(_1.BattleBeginInfo.RandomSeed);
 			LogReward("WayPointEventStartAck", list);
 		}
 		if (EventOnWayPointEventStartAck != null)
@@ -33532,22 +33532,22 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> arg2 = null;
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list = PBTransformer._0024NVb(_1.Rewards));
-			m_gamePlayer._0024LOd(arg = PBTransformer._0024NVb(_1.TreasureRewards));
-			m_gamePlayer._0024LOd(arg2 = PBTransformer._0024NVb(_1.AchievementRewards));
+			m_gamePlayer._0024Ptd(list = PBTransformer._0024sVb(_1.Rewards));
+			m_gamePlayer._0024Ptd(arg = PBTransformer._0024sVb(_1.TreasureRewards));
+			m_gamePlayer._0024Ptd(arg2 = PBTransformer._0024sVb(_1.AchievementRewards));
 			int num = 0;
 			if (_1.FriendRewardInfo != null)
 			{
-				m_gamePlayer._0024Isd(_1.FriendRewardInfo.Reputation, _1: true);
+				m_gamePlayer._0024MWd(_1.FriendRewardInfo.Reputation, _1: true);
 				num = _1.FriendRewardInfo.CharId;
 			}
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024qYd(_1.WayPointId, _1.EventId, _1.SelectIndex, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, battleRecord, num, _1.UseWorldRiftTicket);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024NDD(_1.WayPointId, _1.EventId, _1.SelectIndex, _1.IsWin, _1.AchievementIds, _1.BattleTreasures, battleRecord, num, _1.UseWorldRiftTicket);
 			LogReward("WayPointEventBattleFinishedAck", list);
 		}
 		else if (_1.Result != 1061)
 		{
-			m_gamePlayer._0024Nfd();
+			m_gamePlayer._0024PJd();
 		}
 		if (EventOnWayPointEventBattleFinishedAck != null)
 		{
@@ -33560,10 +33560,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log("Receive WorldMapPlayerChangeCurrentWayPointAck PlayerCurrentWayPoint:{0} reesult:{1}", _1.Destination, _1.Result);
 		if (_1.Result == 0)
 		{
-			List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
+			List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
 			int _2 = _1.Destination;
-			GamePlayer._0024pYd(ref _2);
+			GamePlayer._0024MDD(ref _2);
 			LogReward("WorldMapPlayerWayPointMoveAck", list);
 		}
 		if (EventOnWorldMapPlayerWayPointMoveAck != null)
@@ -33575,8 +33575,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(RandomEventNtf _1)
 	{
 		Debug.Log("RandomEventNtf");
-		RandomEvent randomEvent = PBTransformer._0024ggB(_1.RandomEvent);
-		m_gamePlayer._0024trD(randomEvent);
+		RandomEvent randomEvent = PBTransformer._0024JGB(_1.RandomEvent);
+		m_gamePlayer._0024KWD(randomEvent);
 		if (EventOnRandomEvent != null)
 		{
 			EventOnRandomEvent(randomEvent);
@@ -33585,9 +33585,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(WorldChapterCompleteNtf _1)
 	{
-		DebugUtility._0024Odb("Receive WayPointChapterCompleteNtf ChapterId:{0}", _1.ChapterId);
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
-		m_gamePlayer._0024LOd(list);
+		DebugUtility._0024qdb("Receive WayPointChapterCompleteNtf ChapterId:{0}", _1.ChapterId);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
+		m_gamePlayer._0024Ptd(list);
 		if (EventOnWayPointChapterComplete != null)
 		{
 			EventOnWayPointChapterComplete(_1.ChapterId, list);
@@ -33596,10 +33596,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ChangeWorldMapAck _1)
 	{
-		DebugUtility._0024Odb("Receive ChangeWorldMapAck TargetWorld:{0} Result:{1}", _1.TargetWorldId, _1.Result);
+		DebugUtility._0024qdb("Receive ChangeWorldMapAck TargetWorld:{0} Result:{1}", _1.TargetWorldId, _1.Result);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nrD(_1.TargetWorldId);
+			m_gamePlayer._0024EWD(_1.TargetWorldId);
 		}
 		if (EventOnChangeWorld != null)
 		{
@@ -33609,12 +33609,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(WayPointEventSweepAck _1)
 	{
-		DebugUtility._0024Odb($"Receive WayPointEventSweepAck Result={_1.Result},WayPointId={_1.WayPointId} EventId={_1.EventId} SelectIndex={_1.SelectIndex}");
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		DebugUtility._0024qdb($"Receive WayPointEventSweepAck Result={_1.Result},WayPointId={_1.WayPointId} EventId={_1.EventId} SelectIndex={_1.SelectIndex}");
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024uYd(_1.WayPointId, _1.EventId, _1.SelectIndex);
-			m_gamePlayer._0024LOd(list);
+			m_gamePlayer._0024RDD(_1.WayPointId, _1.EventId, _1.SelectIndex);
+			m_gamePlayer._0024Ptd(list);
 		}
 		if (EventOnWayPointEventSweep != null)
 		{
@@ -33652,7 +33652,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendWayPointEventStart(int _1, int _1, int _1 = 0)
 	{
-		DebugUtility._0024Odb("SendWayPointEventStart wayPointId:{0} eventId:{1} selectIndex:{2}", _1, _1, _1);
+		DebugUtility._0024qdb("SendWayPointEventStart wayPointId:{0} eventId:{1} selectIndex:{2}", _1, _1, _1);
 		WayPointEventStartReq wayPointEventStartReq = new WayPointEventStartReq();
 		wayPointEventStartReq.WayPointId = _1;
 		wayPointEventStartReq.EventId = _1;
@@ -33667,16 +33667,16 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	public bool SendWayPointEventBattleFinishedReq(int _1, int _1, BattleRecord _1, int _1 = 0, bool _1 = false)
 	{
-		DebugUtility._0024Odb("SendWayPointEventBattleFinishedReq wayPointId:{0} eventId:{1} index:{2} bUseWorldRiftTicket:{3}", _1, _1, _1, _1);
+		DebugUtility._0024qdb("SendWayPointEventBattleFinishedReq wayPointId:{0} eventId:{1} index:{2} bUseWorldRiftTicket:{3}", _1, _1, _1, _1);
 		WayPointEventBattleFinishedReq wayPointEventBattleFinishedReq = new WayPointEventBattleFinishedReq();
 		wayPointEventBattleFinishedReq.WayPointId = _1;
 		wayPointEventBattleFinishedReq.EventId = _1;
 		wayPointEventBattleFinishedReq.SelectIndex = _1;
-		wayPointEventBattleFinishedReq.BattleRecord = PBTransformer._0024YVb(_1);
+		wayPointEventBattleFinishedReq.BattleRecord = PBTransformer._0024dwb(_1);
 		wayPointEventBattleFinishedReq.UseWorldRiftTicket = _1;
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			wayPointEventBattleFinishedReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			wayPointEventBattleFinishedReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -33752,12 +33752,12 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ReceiveWorldChapterRewardAck _1)
 	{
-		DebugUtility._0024Odb("Receive ReceiveWorldChapterRewardAck Chapter:{0} Result:{1}", _1.ChapterId, _1.Result);
-		List<BagItem> list = PBTransformer._0024NVb(_1.Rewards);
+		DebugUtility._0024qdb("Receive ReceiveWorldChapterRewardAck Chapter:{0} Result:{1}", _1.ChapterId, _1.Result);
+		List<BagItem> list = PBTransformer._0024sVb(_1.Rewards);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024PrD(_1.ChapterId);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024hWD(_1.ChapterId);
 		}
 		if (EventOnReceiveWorldChapterReward != null)
 		{
@@ -33767,10 +33767,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(ChangeWorldGroupAck _1)
 	{
-		DebugUtility._0024Odb("Receive ChangeWorldGroupAck Result:{0}, WorldGroupId:{1}, WorldId:{2}", _1.Result, _1.WorldGroupId, _1.WorldId);
+		DebugUtility._0024qdb("Receive ChangeWorldGroupAck Result:{0}, WorldGroupId:{1}, WorldId:{2}", _1.Result, _1.WorldGroupId, _1.WorldId);
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024orD(_1.WorldGroupId, _1.WorldId);
+			m_gamePlayer._0024FWD(_1.WorldGroupId, _1.WorldId);
 		}
 		if (EventOnChangeWorldGroup != null)
 		{
@@ -33780,13 +33780,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 
 	private void OnMessage(SweepFortuitousWayPointsAck _1)
 	{
-		DebugUtility._0024Odb("Receive SweepFortuitousWayPointsAck Result:{0}", _1.Result);
+		DebugUtility._0024qdb("Receive SweepFortuitousWayPointsAck Result:{0}", _1.Result);
 		List<BagItem> list = new List<BagItem>();
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024LOd(list);
-			m_gamePlayer._0024QYd(_1.WayPointIdAndEventId);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024Ptd(list);
+			m_gamePlayer._0024oDD(_1.WayPointIdAndEventId);
 		}
 		if (EventOnSweepFortuitousWayPoints != null)
 		{
@@ -33813,7 +33813,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024zjB(_1.EntryId, _1.Difficulty);
+			m_gamePlayer._0024ykB(_1.EntryId, _1.Difficulty);
 		}
 		if (EventOnWuDaoCupSelectDifficultyAck != null)
 		{
@@ -33833,8 +33833,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024ZjB(_1.EntryId, _1.LevelId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024YkB(_1.EntryId, _1.LevelId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnWuDaoCupBattleStartAck != null)
 		{
@@ -33852,10 +33852,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		WuDaoCupBattleFinishReq wuDaoCupBattleFinishReq = new WuDaoCupBattleFinishReq();
 		wuDaoCupBattleFinishReq.EntryId = _1;
 		wuDaoCupBattleFinishReq.LevelId = _1;
-		wuDaoCupBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		wuDaoCupBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			wuDaoCupBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			wuDaoCupBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		return SendMessage(wuDaoCupBattleFinishReq);
 	}
@@ -33866,23 +33866,23 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list2 = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			list2 = PBTransformer._0024NVb(_1.AchievementRewards);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			list2 = PBTransformer._0024sVb(_1.AchievementRewards);
 			List<RewardSlotKey> list3 = new List<RewardSlotKey>();
 			foreach (ProWuDaoCupRewardSlot rewardSlot in _1.RewardSlots)
 			{
-				list3.Add(PBTransformer._0024lgB(rewardSlot));
+				list3.Add(PBTransformer._0024OGB(rewardSlot));
 			}
-			BattleRecord battleRecord = GetCurBattle()?._0024mwA();
+			BattleRecord battleRecord = GetCurBattle()?._0024NwA();
 			if (battleRecord == null)
 			{
 				Debug.LogError("WuDaoCupBattleFinishAck failed, current battle record is null.");
 			}
 			else
 			{
-				bool flag = battleRecord._0024Zeb(m_gamePlayer._0024PeD());
+				bool flag = battleRecord._0024bEb(m_gamePlayer._0024ojD());
 				List<int> list4 = new List<int>(_1.FinishedLevels);
-				m_gamePlayer._0024aJB(_1.EntryId, _1.LevelId, flag, list, list2, list3, _1.NewProsperityLevel, _1.ChallengeUnlocked, list4, battleRecord, _1.CompleteAchievementIds);
+				m_gamePlayer._0024zkB(_1.EntryId, _1.LevelId, flag, list, list2, list3, _1.NewProsperityLevel, _1.ChallengeUnlocked, list4, battleRecord, _1.CompleteAchievementIds);
 			}
 		}
 		if (EventOnWuDaoCupBattleFinishAck != null)
@@ -33904,14 +33904,14 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
+			list = PBTransformer._0024sVb(_1.Rewards);
 			List<RewardSlotKey> list2 = new List<RewardSlotKey>();
 			foreach (ProWuDaoCupRewardSlot rewardSlot in _1.RewardSlots)
 			{
-				list2.Add(PBTransformer._0024lgB(rewardSlot));
+				list2.Add(PBTransformer._0024OGB(rewardSlot));
 			}
 			List<int> list3 = new List<int>(_1.FinishedLevels);
-			m_gamePlayer._0024AJB(_1.EntryId, _1.LevelId, list, list2, list3);
+			m_gamePlayer._0024ZkB(_1.EntryId, _1.LevelId, list, list2, list3);
 		}
 		if (EventOnWuDaoCupSweepAck != null)
 		{
@@ -33930,7 +33930,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024bJB(_1.EntryId);
+			m_gamePlayer._0024aKB(_1.EntryId);
 		}
 		if (EventOnWuDaoCupResetAck != null)
 		{
@@ -33951,7 +33951,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	{
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024BJB(_1.EntryId, _1.SectId, _1.CharId);
+			m_gamePlayer._0024AKB(_1.EntryId, _1.SectId, _1.CharId);
 		}
 		if (EventOnWuDaoCupSetChampionAck != null)
 		{
@@ -33971,8 +33971,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		XiyouGameInfo xiyouGameInfo = null;
 		if (_1.Result == 0)
 		{
-			xiyouGameInfo = PBTransformer._0024qgB(_1.GameInfo);
-			m_gamePlayer._0024Bzd(xiyouGameInfo);
+			xiyouGameInfo = PBTransformer._0024TGB(_1.GameInfo);
+			m_gamePlayer._0024zDD(xiyouGameInfo);
 		}
 		if (EventOnXiyouStartGameAck != null)
 		{
@@ -33983,10 +33983,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(XiyouFinishGameAck _1)
 	{
 		Debug.Log($"Receive XiyouFinishGameAck Result={_1.Result}");
-		XiyouGameInfo arg = m_gamePlayer._0024TUD();
+		XiyouGameInfo arg = m_gamePlayer._0024lae();
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024czd();
+			m_gamePlayer._0024ZDD();
 		}
 		if (EventOnXiyouFinishGameAck != null)
 		{
@@ -34000,8 +34000,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		XiyouWayPointInfo xiyouWayPointInfo = null;
 		if (_1.Result == 0)
 		{
-			xiyouWayPointInfo = PBTransformer._0024ngB(_1.WayPointInfo);
-			m_gamePlayer._0024Czd(xiyouWayPointInfo);
+			xiyouWayPointInfo = PBTransformer._0024QGB(_1.WayPointInfo);
+			m_gamePlayer._0024aeD(xiyouWayPointInfo);
 		}
 		if (EventOnXiyouSelectWayPointAck != null)
 		{
@@ -34019,7 +34019,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024dzd(_1.ShopItemId, list);
+			m_gamePlayer._0024AeD(_1.ShopItemId, list);
 		}
 		if (EventOnXiyouWayPointShopBuyAck != null)
 		{
@@ -34038,8 +34038,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		XiyouEventInfo xiyouEventInfo = null;
 		if (_1.Result == 0)
 		{
-			xiyouEventInfo = PBTransformer._0024mgB(_1.NextEventInfo);
-			m_gamePlayer._0024Dzd(_1.ChooseIndex, list, xiyouEventInfo);
+			xiyouEventInfo = PBTransformer._0024PGB(_1.NextEventInfo);
+			m_gamePlayer._0024beD(_1.ChooseIndex, list, xiyouEventInfo);
 		}
 		if (EventOnXiyouWayPointCompleteEventAck != null)
 		{
@@ -34061,7 +34061,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 					SubIndex = param.SubIndex
 				});
 			}
-			m_gamePlayer._0024ezd(list);
+			m_gamePlayer._0024BeD(list);
 		}
 		if (EventOnXiyouWayPointGetRewardAck != null)
 		{
@@ -34074,7 +34074,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		XiyouOpenedCardPackInfo xiyouOpenedCardPackInfo = null;
 		if (_1.OpenedPackInfo != null)
 		{
-			xiyouOpenedCardPackInfo = PBTransformer._0024rgB(_1.OpenedPackInfo);
+			xiyouOpenedCardPackInfo = PBTransformer._0024UGB(_1.OpenedPackInfo);
 			Debug.Log($"Receive XiyouOpenCardPackAck Result={_1.Result} PackId={xiyouOpenedCardPackInfo.PackId} CardIdList={xiyouOpenedCardPackInfo.PackCards.ToString('|')} IsLucky={xiyouOpenedCardPackInfo.IsLucky} SelectCount={xiyouOpenedCardPackInfo.SelectCount} AddCardPackCount={_1.AddCardPackCount}");
 		}
 		else
@@ -34083,7 +34083,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Ezd(xiyouOpenedCardPackInfo, _1.PackId, _1.AddCardPackCount);
+			m_gamePlayer._0024ceD(xiyouOpenedCardPackInfo, _1.PackId, _1.AddCardPackCount);
 		}
 		if (EventOnXiyouOpenCardPackAck != null)
 		{
@@ -34101,7 +34101,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive XiyouPackChooseCardAck Result={_1.Result} IndexList={list.ToString('|')}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024fzd(list);
+			m_gamePlayer._0024CeD(list);
 		}
 		if (EventOnXiyouPackChooseCardAck != null)
 		{
@@ -34114,8 +34114,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive XiyouWayPointBattleStartAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024Fzd(_1.EventId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024deD(_1.EventId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnXiYouWayPointBattleStartAck != null)
 		{
@@ -34130,10 +34130,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		int arg = 0;
 		if (_1.Result == 0)
 		{
-			xiyouWayPointBattleResultInfo = PBTransformer._0024SgB(_1.BattleResultInfo);
+			xiyouWayPointBattleResultInfo = PBTransformer._0024wGB(_1.BattleResultInfo);
 			xiyouWayPointBattleResultInfo.ErrCode = _1.Result;
-			arg = m_gamePlayer._0024TUD().MosterRefinerCurHp;
-			m_gamePlayer._0024gzd(GetCurBattle()._0024mwA(), xiyouWayPointBattleResultInfo);
+			arg = m_gamePlayer._0024lae().MosterRefinerCurHp;
+			m_gamePlayer._0024DeD(GetCurBattle()._0024NwA(), xiyouWayPointBattleResultInfo);
 		}
 		if (EventOnXiYouWayPointBattleFinishAck != null)
 		{
@@ -34146,8 +34146,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive XiyouGameRecordSaveAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = PBTransformer._0024WgB(_1.GameRecordInfo);
-			m_gamePlayer._0024Gzd(_1.ReplaceGameRecordId, xiyouGameRecordInfo);
+			XiyouGameRecordInfo xiyouGameRecordInfo = PBTransformer._0024ahB(_1.GameRecordInfo);
+			m_gamePlayer._0024eeD(_1.ReplaceGameRecordId, xiyouGameRecordInfo);
 		}
 		if (EventOnXiyouGameRecordSaveAck != null)
 		{
@@ -34160,7 +34160,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive XiyouGameRecordDeleteAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024hzd(_1.GameRecordId);
+			m_gamePlayer._0024EeD(_1.GameRecordId);
 		}
 	}
 
@@ -34169,8 +34169,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive XiyouBossBattleStartAck Result={_1.Result}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024kzd(_1.GameRecordId, _1.BossId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024HeD(_1.GameRecordId, _1.BossId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnXiYouBossBattleStartAck != null)
 		{
@@ -34184,13 +34184,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		XiyouBossBattleResultInfo xiyouBossBattleResultInfo = null;
 		if (_1.Result == 0)
 		{
-			xiyouBossBattleResultInfo = PBTransformer._0024TgB(_1.BattleResultInfo);
+			xiyouBossBattleResultInfo = PBTransformer._0024xGB(_1.BattleResultInfo);
 			xiyouBossBattleResultInfo.ErrCode = _1.Result;
 			if (xiyouBossBattleResultInfo.Rewards.Count > 0)
 			{
-				m_gamePlayer._0024LOd(xiyouBossBattleResultInfo.Rewards);
+				m_gamePlayer._0024Ptd(xiyouBossBattleResultInfo.Rewards);
 			}
-			m_gamePlayer._0024Kzd(GetCurBattle()._0024mwA(), xiyouBossBattleResultInfo);
+			m_gamePlayer._0024ieD(GetCurBattle()._0024NwA(), xiyouBossBattleResultInfo);
 		}
 		if (EventOnXiYouBossBattleFinishAck != null)
 		{
@@ -34203,7 +34203,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive XiyouFacultyStudyAck Result={_1.Result} FacultyId={_1.FacultyId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024qZD(_1.FacultyId);
+			m_gamePlayer._0024nFe(_1.FacultyId);
 		}
 		if (EventOnXiyouFacultyStudyReq != null)
 		{
@@ -34214,7 +34214,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	private void OnMessage(XiyouCardPackAddNtf _1)
 	{
 		Debug.Log($"Receive XiyouCardPackAddNtf PackId={_1.PackId} Count={_1.Count}");
-		m_gamePlayer._0024lzd(_1.PackId, _1.Count);
+		m_gamePlayer._0024IeD(_1.PackId, _1.Count);
 		if (EventXiyouCardPackAddNtf != null)
 		{
 			EventXiyouCardPackAddNtf(_1.PackId, _1.Count);
@@ -34366,11 +34366,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public bool SendXiyouWayPointBattleFinishReq(BattleRecord _1)
 	{
 		XiyouWayPointBattleFinishReq xiyouWayPointBattleFinishReq = new XiyouWayPointBattleFinishReq();
-		xiyouWayPointBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		xiyouWayPointBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024Kpd()._0024lEb();
-			xiyouWayPointBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(battleStatisticsInfo);
+			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024OTd()._0024MEb();
+			xiyouWayPointBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(battleStatisticsInfo);
 		}
 		else
 		{
@@ -34408,11 +34408,11 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 	public bool SendXiyouBossBattleFinishReq(BattleRecord _1)
 	{
 		XiyouBossBattleFinishReq xiyouBossBattleFinishReq = new XiyouBossBattleFinishReq();
-		xiyouBossBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		xiyouBossBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024Kpd()._0024lEb();
-			xiyouBossBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(battleStatisticsInfo);
+			BattleStatisticsInfo battleStatisticsInfo = m_gamePlayer._0024OTd()._0024MEb();
+			xiyouBossBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(battleStatisticsInfo);
 		}
 		else
 		{
@@ -34446,7 +34446,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive YunShanEquipSkillAck result:{_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Mzd(_1.EntryId, _1.CharId, _1.IsActiveSkill, _1.SkillId);
+			m_gamePlayer._0024keD(_1.EntryId, _1.CharId, _1.IsActiveSkill, _1.SkillId);
 		}
 		if (EventOnYunShanEquipSkill != null)
 		{
@@ -34459,7 +34459,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive YunShanUnequipSkillAck result:{_1.Result}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024nzd(_1.EntryId, _1.CharId, _1.IsActiveSkill, _1.SkillId);
+			m_gamePlayer._0024KeD(_1.EntryId, _1.CharId, _1.IsActiveSkill, _1.SkillId);
 		}
 		if (EventOnYunShanUnequipSkill != null)
 		{
@@ -34473,8 +34473,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024Nzd(_1.AreaId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024leD(_1.AreaId, list);
 		}
 		if (EventOnYunShanAreaProgressRewardGetAck != null)
 		{
@@ -34487,8 +34487,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive YunShanEventBattleStartAck Result:{_1.Result} EventId:{_1.EventId}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024pzd(_1.EventId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024MeD(_1.EventId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnYunShanEventBattleStartAck != null)
 		{
@@ -34503,13 +34503,13 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		YunShanEventBattleResult yunShanEventBattleResult = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
+			list = PBTransformer._0024sVb(_1.Rewards);
 			if (_1.BattleResult != null)
 			{
-				yunShanEventBattleResult = PBTransformer._0024DGB(_1.BattleResult);
-				yunShanEventBattleResult.Record = GetCurBattle()._0024mwA();
+				yunShanEventBattleResult = PBTransformer._0024hhB(_1.BattleResult);
+				yunShanEventBattleResult.Record = GetCurBattle()._0024NwA();
 			}
-			m_gamePlayer._0024Pzd(_1.EventId, list, yunShanEventBattleResult);
+			m_gamePlayer._0024neD(_1.EventId, list, yunShanEventBattleResult);
 		}
 		if (EventOnYunShanEventFinishAck != null)
 		{
@@ -34522,7 +34522,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive YunShanEquipGuardAck Result:{_1.Result} EntryId:{_1.EntryId} CharId:{_1.CharId} Pos:{_1.Pos} InstanceId:{_1.InstanceId}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024rzd(_1.EntryId, _1.CharId, (ushort)_1.Pos, _1.InstanceId);
+			m_gamePlayer._0024OeD(_1.EntryId, _1.CharId, (ushort)_1.Pos, _1.InstanceId);
 		}
 		if (EventOnYunShanEquipGuardAck != null)
 		{
@@ -34535,7 +34535,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive YunShanUnequipGuardAck Result:{_1.Result} EntryId:{_1.EntryId} CharId:{_1.CharId} Pos:{_1.Pos}");
 		if (_1.Result == 0)
 		{
-			m_gamePlayer._0024Rzd(_1.EntryId, _1.CharId, (ushort)_1.Pos);
+			m_gamePlayer._0024peD(_1.EntryId, _1.CharId, (ushort)_1.Pos);
 		}
 		if (EventOnYunShanUnequipGuardAck != null)
 		{
@@ -34548,8 +34548,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive YunShanRepeatBattleStartAck Result:{_1.Result} RepeatId:{_1.RepeatId}");
 		if (_1.Result == 0)
 		{
-			BattleBeginInfo battleBeginInfo = PBTransformer._0024dwb(_1.BeginInfo);
-			m_gamePlayer._0024szd(_1.RepeatId, battleBeginInfo.m_randomSeed);
+			BattleBeginInfo battleBeginInfo = PBTransformer._0024Iwb(_1.BeginInfo);
+			m_gamePlayer._0024PeD(_1.RepeatId, battleBeginInfo.m_randomSeed);
 		}
 		if (EventOnYunShanRepeatBattleStartAck != null)
 		{
@@ -34563,9 +34563,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			BattleRecord battleRecord = GetCurBattle()._0024mwA();
-			m_gamePlayer._0024Szd(_1.RepeatId, _1.IsWin, list, battleRecord);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			BattleRecord battleRecord = GetCurBattle()._0024NwA();
+			m_gamePlayer._0024qeD(_1.RepeatId, _1.IsWin, list, battleRecord);
 		}
 		if (EventOnYunShanRepeatBattleFinishAck != null)
 		{
@@ -34579,8 +34579,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		List<BagItem> list = null;
 		if (_1.Result == 0)
 		{
-			list = PBTransformer._0024NVb(_1.Rewards);
-			m_gamePlayer._0024tzd(_1.RepeatId, list);
+			list = PBTransformer._0024sVb(_1.Rewards);
+			m_gamePlayer._0024QeD(_1.RepeatId, list);
 		}
 		if (EventOnYunShanRepeatBattleSweepAck != null)
 		{
@@ -34593,8 +34593,8 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Receive YunShanRefineDemonSingleFinishAck result:{_1.Result}");
 		if (_1.Result == 0)
 		{
-			YunShanRefineDemonSingleGameStatistic yunShanRefineDemonSingleGameStatistic = PBTransformer._0024FGB(_1.GameStatistic);
-			m_gamePlayer._0024uzd(_1.EntryId, yunShanRefineDemonSingleGameStatistic);
+			YunShanRefineDemonSingleGameStatistic yunShanRefineDemonSingleGameStatistic = PBTransformer._0024jhB(_1.GameStatistic);
+			m_gamePlayer._0024ReD(_1.EntryId, yunShanRefineDemonSingleGameStatistic);
 		}
 		if (EventOnYunShanRefineDemonSingleFinish != null)
 		{
@@ -34678,9 +34678,9 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Send YunShanEventFinishReq for battle EventId:{_1}");
 		YunShanEventBattleParam yunShanEventBattleParam = new YunShanEventBattleParam();
 		yunShanEventBattleParam.Record = _1;
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			yunShanEventBattleParam.StatisticsInfo = m_gamePlayer._0024Kpd()._0024lEb();
+			yunShanEventBattleParam.StatisticsInfo = m_gamePlayer._0024OTd()._0024MEb();
 		}
 		else
 		{
@@ -34688,7 +34688,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		}
 		YunShanEventFinishReq yunShanEventFinishReq = new YunShanEventFinishReq();
 		yunShanEventFinishReq.EventId = _1;
-		yunShanEventFinishReq.BattleParam = PBTransformer._0024cGB(yunShanEventBattleParam);
+		yunShanEventFinishReq.BattleParam = PBTransformer._0024FhB(yunShanEventBattleParam);
 		if (!SendMessage(yunShanEventFinishReq))
 		{
 			Debug.LogError("Send YunShanEventFinishReq failed");
@@ -34746,10 +34746,10 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Send YunShanRepeatBattleFinishReq RepeatId:{_1}");
 		YunShanRepeatBattleFinishReq yunShanRepeatBattleFinishReq = new YunShanRepeatBattleFinishReq();
 		yunShanRepeatBattleFinishReq.RepeatId = _1;
-		yunShanRepeatBattleFinishReq.Record = PBTransformer._0024YVb(_1);
-		if (m_gamePlayer != null && m_gamePlayer._0024Kpd() != null)
+		yunShanRepeatBattleFinishReq.Record = PBTransformer._0024dwb(_1);
+		if (m_gamePlayer != null && m_gamePlayer._0024OTd() != null)
 		{
-			yunShanRepeatBattleFinishReq.StatisticsInfo = PBTransformer._0024CWb(m_gamePlayer._0024Kpd()._0024lEb());
+			yunShanRepeatBattleFinishReq.StatisticsInfo = PBTransformer._0024iWb(m_gamePlayer._0024OTd()._0024MEb());
 		}
 		else
 		{
@@ -34785,7 +34785,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"Send YunShanUploadClientDataReq EntryId:{_1} TeamLevel:{_1.TeamLevel} TeamExp:{_1.TeamExp} TeamMemberList:{_1.TeamMemberList.ToString('|')}");
 		YunShanUploadClientDataReq yunShanUploadClientDataReq = new YunShanUploadClientDataReq();
 		yunShanUploadClientDataReq.EntryId = _1;
-		yunShanUploadClientDataReq.ClientData = PBTransformer._0024gGB(_1);
+		yunShanUploadClientDataReq.ClientData = PBTransformer._0024JhB(_1);
 		if (!SendMessage(yunShanUploadClientDataReq))
 		{
 			Debug.LogError("Send YunShanUploadClientDataReq failed");
@@ -34799,7 +34799,7 @@ public class ProjectUPlayerContext : PlayerContextBase, IClientGamePlayerContext
 		Debug.Log($"SendYunShanRefineDemonSingleStartReq");
 		YunShanRefineDemonSingleFinishReq yunShanRefineDemonSingleFinishReq = new YunShanRefineDemonSingleFinishReq();
 		yunShanRefineDemonSingleFinishReq.EntryId = _1;
-		yunShanRefineDemonSingleFinishReq.GameStatistic = PBTransformer._0024fGB(_1);
+		yunShanRefineDemonSingleFinishReq.GameStatistic = PBTransformer._0024IhB(_1);
 		if (!SendMessage(yunShanRefineDemonSingleFinishReq))
 		{
 			Debug.LogError("SendYunShanRefineDemonSingleFinishReq failed");

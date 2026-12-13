@@ -42,7 +42,7 @@ public class FaBaoChallengeTipUIController : UIControllerBase
 	public void Init()
 	{
 		m_descGroup.SetActiveSafely(_1: false);
-		BattleActorFaBao battleActorFaBao = BattleHelper._0024TUb();
+		BattleActorFaBao battleActorFaBao = BattleHelper._0024yUb();
 		ConfigDataFaBaoLevelInfo levelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(battleActorFaBao._0024Hj()).GetLevelInfo(battleActorFaBao._0024hj().CurLevel.Level);
 		ConfigDataFaBaoChallengeFabaoLevelInfo configDataFaBaoChallengeFabaoLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeFabaoLevelInfo(levelInfo.ID);
 		if (configDataFaBaoChallengeFabaoLevelInfo != null)

@@ -9,12 +9,12 @@ public class ActorBufActiveCondIsStandOnCountlessTiesSegment : ActorBufActiveCon
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!_1._0024al()._0024jfC())
+		if (!_1._0024al()._0024FJC())
 		{
 			return false;
 		}
-		return _1._0024al()._0024ifC().Contains(_1._0024al()._0024WbC());
+		return _1._0024al()._0024EJC().Contains(_1._0024al()._0024SFC());
 	}
 }

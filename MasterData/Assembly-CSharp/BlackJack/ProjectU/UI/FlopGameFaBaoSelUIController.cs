@@ -230,11 +230,11 @@ public class FlopGameFaBaoSelUIController : UIControllerBase
 			ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyMissionEffectInfo.EffectId);
 			if (configDataTearlessGateFacultyEffectInfo != null)
 			{
-				bool flag = GameStaticVar.gamePlayer._0024ZRD(missionId);
+				bool flag = GameStaticVar.gamePlayer._0024rxD(missionId);
 				m_effPool.Allocate(out _2).ShowItem(configDataTearlessGateFacultyEffectInfo, flag);
 			}
 		}
-		int num = GameStaticVar.gamePlayer._0024SWD(faBaoInfo.ID);
+		int num = GameStaticVar.gamePlayer._0024kce(faBaoInfo.ID);
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(faBaoInfo.ID);
 		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataTearlessGateItemInfo.ID);

@@ -78,7 +78,7 @@ public sealed class HomeBGMUIController : UIControllerBase
 
 	public void ShowCards(List<ConfigDataBgmSongInfo> _1, Action<UIControllerBase> _1, int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024QVD();
+		int num = GameStaticVar.gamePlayer._0024ibe();
 		int num2 = _1?.Count ?? 0;
 		for (int i = 0; i < num2; i++)
 		{

@@ -292,7 +292,7 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 			return;
 		}
 		int buyCount = GetBuyCount(toolCfg.ID);
-		if (!GameStaticVar.gamePlayer._0024vzD(m_entryId, toolCfg.ID, buyCount, out var _2))
+		if (!GameStaticVar.gamePlayer._0024tEe(m_entryId, toolCfg.ID, buyCount, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -335,7 +335,7 @@ public sealed class TaiWuXiShuaiBuyUITask(string _1) : UITask(_1)
 			if (toolConfig != null)
 			{
 				int buyCount = GetBuyCount(toolConfig.ID);
-				m_canBuyStates.set_Item(toolConfig.ID, GameStaticVar.gamePlayer._0024vzD(m_entryId, toolConfig.ID, buyCount, out var _));
+				m_canBuyStates.set_Item(toolConfig.ID, GameStaticVar.gamePlayer._0024tEe(m_entryId, toolConfig.ID, buyCount, out var _));
 			}
 		}
 	}

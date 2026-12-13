@@ -85,7 +85,7 @@ public class FaBaoSlotIconUIController : UIControllerBase
 		m_slotId = _1;
 		m_faBaoActor = _1;
 		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024ZjC(_1, out m_soulType);
+		m_slotInfo = _1._0024wNC(_1, out m_soulType);
 		if (m_slotInfo != null)
 		{
 			m_confLinbao = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(m_slotInfo.LinbaoId);
@@ -196,7 +196,7 @@ public class FaBaoSlotIconUIController : UIControllerBase
 				m_icon.sprite = AssetUtility.GetSprite(m_slotConf.SlotIcon);
 			}
 			bool flag = false;
-			flag = GameStaticVar.gamePlayer._0024rnD(m_faBaoActor, m_slotConf.GetLinbaoSlotExtInfo().PreCondInfoList, out var _);
+			flag = GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, m_slotConf.GetLinbaoSlotExtInfo().PreCondInfoList, out var _);
 			m_panelState.SetToUIStateExtra(flag ? "Gray" : "EmptyWithLock");
 		}
 	}
@@ -225,7 +225,7 @@ public class FaBaoSlotIconUIController : UIControllerBase
 		{
 			m_icon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024AKd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024Dpd();
 		if (configDataFaBaoInfo != null && string.IsNullOrEmpty(configDataFaBaoInfo.SmallIcon))
 		{
 			m_subscriptImage.SetActiveSafely(_1: true);

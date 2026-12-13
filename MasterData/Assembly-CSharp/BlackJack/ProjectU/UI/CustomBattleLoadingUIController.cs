@@ -63,8 +63,8 @@ public class CustomBattleLoadingUIController : LoadingUIController
 			ConfigDataLoadingTextInfo configDataLoadingTextInfo = ConfigDataLoader.Instance.GetConfigDataLoadingTextInfo(num);
 			if (configDataLoadingTextInfo != null)
 			{
-				m_titleText.text = ConfigDataUtils._0024kGb(configDataLoadingTextInfo.LoadingTitleTextStrKey);
-				m_descText.text = ConfigDataUtils._0024kGb(configDataLoadingTextInfo.LoadingDescTextStrKey);
+				m_titleText.text = ConfigDataUtils._0024MGb(configDataLoadingTextInfo.LoadingTitleTextStrKey);
+				m_descText.text = ConfigDataUtils._0024MGb(configDataLoadingTextInfo.LoadingDescTextStrKey);
 			}
 			m_middleGroup.SetActiveSafely(_1: true);
 		}

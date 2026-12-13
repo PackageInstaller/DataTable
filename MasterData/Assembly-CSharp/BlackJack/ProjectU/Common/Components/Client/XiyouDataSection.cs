@@ -11,21 +11,21 @@ public sealed class XiyouDataSection : XiyouDataSectionBase, IClientDataSection,
 	{
 		ClearInitedData();
 		XiyouDataSectionNtf xiyouDataSectionNtf = _1 as XiyouDataSectionNtf;
-		_0024jcb((ushort)xiyouDataSectionNtf.Version, (ushort)xiyouDataSectionNtf.Version);
+		_0024Kcb((ushort)xiyouDataSectionNtf.Version, (ushort)xiyouDataSectionNtf.Version);
 		foreach (ProXiyouGameRecordSaveInfo gameRecordInfo in xiyouDataSectionNtf.GameRecordInfos)
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = PBTransformer._0024WgB(gameRecordInfo);
+			XiyouGameRecordInfo xiyouGameRecordInfo = PBTransformer._0024ahB(gameRecordInfo);
 			if (xiyouGameRecordInfo != null)
 			{
 				GameRecordInfos.set_Item(xiyouGameRecordInfo.RecordId, xiyouGameRecordInfo);
 			}
 		}
-		BossInfo = PBTransformer._0024VgB(xiyouDataSectionNtf.BossInfo);
+		BossInfo = PBTransformer._0024zGB(xiyouDataSectionNtf.BossInfo);
 		FacultyIds.AddRange(xiyouDataSectionNtf.FacultyIds);
-		GameInfo = PBTransformer._0024qgB(xiyouDataSectionNtf.GameInfo);
+		GameInfo = PBTransformer._0024TGB(xiyouDataSectionNtf.GameInfo);
 		foreach (KeyValuePair<int, ProXiyouGlobalInfo> item in xiyouDataSectionNtf.GameConfId2GlobalInfo)
 		{
-			GameConfId2GlobalInfo.Add(item.Key, PBTransformer._0024ygB(item.Value));
+			GameConfId2GlobalInfo.Add(item.Key, PBTransformer._0024BhB(item.Value));
 		}
 	}
 }

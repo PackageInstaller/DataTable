@@ -106,7 +106,7 @@ public class HomeXianLianCurrencyUIController : UIControllerBase
 	public void Refresh()
 	{
 		m_itemInfo.Clear();
-		m_itemInfo.AddRange(GameStaticVar.gamePlayer._0024wSd());
+		m_itemInfo.AddRange(GameStaticVar.gamePlayer._0024AXd());
 		RefreshItems();
 	}
 
@@ -135,8 +135,8 @@ public class HomeXianLianCurrencyUIController : UIControllerBase
 			return;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId);
-		int num = GameStaticVar.gamePlayer._0024nOd(configDataItemInfo.ItemType, _1.m_itemId);
-		int num2 = GameStaticVar.gamePlayer._0024iCD(configDataItemInfo.ItemType, _1.m_itemId);
+		int num = GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, _1.m_itemId);
+		int num2 = GameStaticVar.gamePlayer._0024GHD(configDataItemInfo.ItemType, _1.m_itemId);
 		_1.m_curText.text = num.ToString();
 		_1.m_curText.color = Color.white;
 		_1.m_curMax.text = num2.ToString();
@@ -146,7 +146,7 @@ public class HomeXianLianCurrencyUIController : UIControllerBase
 			_1.m_curText.text = string.Format("<color={0}>{1}</color>", "#FF0000FF", num);
 		}
 		ItemInfo itemInfo = m_itemInfo.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == _1.m_itemId);
-		if (itemInfo != null && GameStaticVar.gamePlayer._0024TVD().IsAuto)
+		if (itemInfo != null && GameStaticVar.gamePlayer._0024lbe().IsAuto)
 		{
 			_1.m_outGroup.SetActiveSafely(_1: true);
 			if (itemInfo.Count < 0)

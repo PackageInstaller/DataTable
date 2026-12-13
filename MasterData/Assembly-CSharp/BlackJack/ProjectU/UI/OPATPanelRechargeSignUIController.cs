@@ -42,9 +42,9 @@ public class OPATPanelRechargeSignUIController : OPATPanelBaseUIController
 		}
 		m_giftPool.Deactive();
 		bool _2 = false;
-		for (int i = 0; i < _1._0024ECe().OperationalActivityParms.Count; i++)
+		for (int i = 0; i < _1._0024QIe().OperationalActivityParms.Count; i++)
 		{
-			ActivityParam activityParam = _1._0024ECe().OperationalActivityParms.get_Item(i);
+			ActivityParam activityParam = _1._0024QIe().OperationalActivityParms.get_Item(i);
 			GameObject gameObject = m_giftPool.Allocate(out _2);
 			if (_2)
 			{
@@ -55,7 +55,7 @@ public class OPATPanelRechargeSignUIController : OPATPanelBaseUIController
 			if (null != component && configDataGiftStoreItemInfo != null)
 			{
 				component.m_onPanelItemClickCb = m_onPanelItemClickCb;
-				component.UpdateView(_1._0024DCe(), configDataGiftStoreItemInfo.ID, configDataGiftStoreItemInfo.GiftParams1);
+				component.UpdateView(_1._0024PIe(), configDataGiftStoreItemInfo.ID, configDataGiftStoreItemInfo.GiftParams1);
 			}
 		}
 	}

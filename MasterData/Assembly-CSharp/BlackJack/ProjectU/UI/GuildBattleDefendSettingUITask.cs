@@ -264,10 +264,10 @@ public class GuildBattleDefendSettingUITask(string _1) : UITask(_1)
 		{
 			GuildFormationUITask.StartGuildDefendFormation(GuildBattleUtil.GetDeployBattleSceneId(), _1, _1: false, this);
 		};
-		GuildBattleSetDefFormationInfo lastFormationInfo = m_playerContext.GamePlayer._0024EVD();
+		GuildBattleSetDefFormationInfo lastFormationInfo = m_playerContext.GamePlayer._0024wAe();
 		if (lastFormationInfo != null)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleQuickFormationSetTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleQuickFormationSetTip), () =>
 			{
 				GuildSetDefensiveTeamReqNetTask guildSetDefensiveTeamReqNetTask = new GuildSetDefensiveTeamReqNetTask(_1, lastFormationInfo);
 				guildSetDefensiveTeamReqNetTask.EventOnStop += (Task task) =>

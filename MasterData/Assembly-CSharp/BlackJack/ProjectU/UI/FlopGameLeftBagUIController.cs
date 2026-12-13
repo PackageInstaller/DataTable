@@ -143,7 +143,7 @@ public class FlopGameLeftBagUIController : UIControllerBase
 	public void ShowView(FlopGameContext _1, bool _1 = false)
 	{
 		m_context = _1;
-		m_bagCache = GameStaticVar.gamePlayer._0024LcD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem bagItem) =>
+		m_bagCache = GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem bagItem) =>
 		{
 			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(bagItem.m_itemId);
 			return configDataTearlessGateItemInfo != null && (configDataTearlessGateItemInfo.ItemType == TearlessGateItemType.TearlessGateItemType_Active || configDataTearlessGateItemInfo.ItemType == TearlessGateItemType.TearlessGateItemType_MissionActive);
@@ -410,7 +410,7 @@ public class FlopGameLeftBagUIController : UIControllerBase
 		int num2 = ((usedFaBaoList.Count > 1) ? usedFaBaoList.get_Item(1) : 0);
 		m_faBao1Ctrl.Show(num);
 		m_faBao2Ctrl.Show(num2);
-		m_energyText.text = m_context.m_gateGameInfo.FabaoEnergy + "/" + GameStaticVar.gamePlayer._0024Uyd();
+		m_energyText.text = m_context.m_gateGameInfo.FabaoEnergy + "/" + GameStaticVar.gamePlayer._0024EdD();
 		m_faBao1Ctrl.ShowFrame(m_faBao1Ctrl.Equals(CurFaBaoItemCtrl));
 		m_faBao2Ctrl.ShowFrame(m_faBao2Ctrl.Equals(CurFaBaoItemCtrl));
 	}

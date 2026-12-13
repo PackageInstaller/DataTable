@@ -64,8 +64,8 @@ public class FaBaoLingBaoTipUIController : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		if (configDataItemInfo != null)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
-			m_descTxt.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
+			m_titleTxt.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+			m_descTxt.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
 		}
 		m_descScrollRect.verticalNormalizedPosition = 1f;
 		m_iconCtrl.ShowItem(_1);

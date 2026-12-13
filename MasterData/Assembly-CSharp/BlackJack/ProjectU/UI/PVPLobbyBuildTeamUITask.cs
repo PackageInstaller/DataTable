@@ -45,7 +45,7 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 			return;
 		}
 		EquipSeparatorType equipSeparatorType = PVPLobbyBuildTeamUtils.ESType();
-		if (GameStaticVar.gamePlayer._0024Brd(equipSeparatorType))
+		if (GameStaticVar.gamePlayer._0024FVd(equipSeparatorType))
 		{
 			StartTaskInternal(_1, _1, _1, _1);
 			return;
@@ -149,8 +149,8 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 		}
 		if (m_mainCtrl.IsReinforceTab(m_mainCtrl.currTeamTab))
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024ivb(staticActor), _1, staticActor._0024ReC(), staticActor._0024FbC());
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024Mvb(staticActor), _1, staticActor._0024NIC(), staticActor._0024BFC());
 			return;
 		}
 		SaveDataIntoIntent();
@@ -213,7 +213,7 @@ public class PVPLobbyBuildTeamUITask(string _1) : UITask(_1)
 		{
 			if (myTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
 			{
-				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024QeC());
+				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024MIC());
 			}
 		}
 		return pvpTeamData;

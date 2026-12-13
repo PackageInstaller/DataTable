@@ -12,7 +12,7 @@ public static class ConfigDataMoziBattleGroupInfoReflection
 
 	static ConfigDataMoziBattleGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhTW96aUJhdHRsZUdyb3VwSW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iRAodQ29uZmlnRGF0YU1vemlCYXR0bGVHcm91cElu\n            Zm8SCgoCSUQYAiABKAUSFwoPQmF0dGxlU2NlbmVMaXN0GAMgAygFYgZwcm90\n            bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhTW96aUJhdHRsZUdyb3VwSW5mby5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iRAodQ29uZmlnRGF0YU1vemlCYXR0bGVHcm91cElu\r\n            Zm8SCgoCSUQYAiABKAUSFwoPQmF0dGxlU2NlbmVMaXN0GAMgAygFYgZwcm90\r\n            bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

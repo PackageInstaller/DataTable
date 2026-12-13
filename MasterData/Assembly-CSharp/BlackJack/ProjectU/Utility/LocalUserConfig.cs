@@ -342,7 +342,7 @@ public class LocalUserConfig
 
 	public void UpdateUserId()
 	{
-		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024PeD();
+		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024ojD();
 		m_savePathFormat = string.Format(m_savePathFormat, m_userId);
 	}
 

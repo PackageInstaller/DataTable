@@ -57,7 +57,7 @@ public class BotGameAssistLogUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_data = GameStaticVar.gamePlayer._0024BFD();
+		m_data = GameStaticVar.gamePlayer._0024aKD();
 		m_scrollRect.totalCount = m_data.Count;
 		m_scrollRect.RefillCells();
 		m_panelState.SetToUIStateExtra(m_data.IsNullOrEmpty() ? "None" : "Normal");

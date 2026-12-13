@@ -10,13 +10,13 @@ public class LBCharacterSkinReClaimOperationalActivityBase : LBOperationalActivi
 		m_readOnly = _1;
 	}
 
-	public bool _0024PCe()
+	public bool _0024Bje()
 	{
 		return m_readOnly.Claimed;
 	}
 
-	public void _0024qCe()
+	public void _0024cje()
 	{
-		m_env._0024aDe(this);
+		m_env._0024mJe(this);
 	}
 }

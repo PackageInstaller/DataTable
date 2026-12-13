@@ -82,7 +82,7 @@ public class TianDiZhanJiStoryReviewUIController : UIControllerBase
 		{
 			return;
 		}
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TianDiZhanJiConfirmReview), _1.Data.title), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiConfirmReview), _1.Data.title), () =>
 		{
 			if (EventOnReview != null)
 			{
@@ -113,9 +113,9 @@ public class TianDiZhanJiStoryReviewUIController : UIControllerBase
 				m_reviewDatas.Add(new TianDiZhanJiStoryReviewItemData
 				{
 					id = i,
-					isLocked = !GameStaticVar.gamePlayer._0024xTD(i),
-					title = ConfigDataUtils._0024kGb(configDataUnrealSeaInfo.NameStrKey),
-					content = ConfigDataUtils._0024kGb(configDataUnrealSeaInfo.ScenarioStrKey)
+					isLocked = !GameStaticVar.gamePlayer._0024OzD(i),
+					title = ConfigDataUtils._0024MGb(configDataUnrealSeaInfo.NameStrKey),
+					content = ConfigDataUtils._0024MGb(configDataUnrealSeaInfo.ScenarioStrKey)
 				});
 			}
 		}

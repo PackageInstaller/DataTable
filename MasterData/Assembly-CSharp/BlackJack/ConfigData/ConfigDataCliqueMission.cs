@@ -224,7 +224,7 @@ public sealed class ConfigDataCliqueMission : IMessage<ConfigDataCliqueMission>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DesStrKey
@@ -239,7 +239,7 @@ public sealed class ConfigDataCliqueMission : IMessage<ConfigDataCliqueMission>,
 		}
 	}
 
-	public string Des => ConfigDataUtils._0024kGb(DesStrKey);
+	public string Des => ConfigDataUtils._0024MGb(DesStrKey);
 
 	[DebuggerNonUserCode]
 	public string ClueStrKey
@@ -254,7 +254,7 @@ public sealed class ConfigDataCliqueMission : IMessage<ConfigDataCliqueMission>,
 		}
 	}
 
-	public string Clue => ConfigDataUtils._0024kGb(ClueStrKey);
+	public string Clue => ConfigDataUtils._0024MGb(ClueStrKey);
 
 	[DebuggerNonUserCode]
 	public string TipsStrKey
@@ -269,7 +269,7 @@ public sealed class ConfigDataCliqueMission : IMessage<ConfigDataCliqueMission>,
 		}
 	}
 
-	public string Tips => ConfigDataUtils._0024kGb(TipsStrKey);
+	public string Tips => ConfigDataUtils._0024MGb(TipsStrKey);
 
 	public bool IsSecretMission()
 	{

@@ -141,7 +141,7 @@ public class FengShenLearnSkillUITask(string _1) : UITask(_1)
 	private void OnLearnButtonClick(UIControllerBase _1)
 	{
 		int selectNodeId = m_mainCtrl.CurSelectNodeId;
-		if (!GameStaticVar.gamePlayer._0024VND(selectNodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024LtD(selectNodeId, out var _2))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 			return;

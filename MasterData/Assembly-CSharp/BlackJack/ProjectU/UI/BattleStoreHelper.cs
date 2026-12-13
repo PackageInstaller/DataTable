@@ -20,7 +20,7 @@ public static class BattleStoreHelper
 					num++;
 				}
 			}
-			int num2 = BattleStaticVar.mainBattle._0024xZC(_1);
+			int num2 = BattleStaticVar.mainBattle._0024zed(_1);
 			return ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(_1).SellNumMax - (num2 + num);
 		}
 		catch (Exception ex)
@@ -33,20 +33,20 @@ public static class BattleStoreHelper
 	public static int GetLeftStorePoint(int _1)
 	{
 		int currentBattleStorePointBuffID = GetCurrentBattleStorePointBuffID();
-		BattleActorBase battleActorBase = BattleStaticVar.mainBattle._0024RYC(_1);
+		BattleActorBase battleActorBase = BattleStaticVar.mainBattle._0024Tdd(_1);
 		if (battleActorBase == null)
 		{
 			Debug.LogError($"storeactor 找不到 actorId:{_1}");
 			return 0;
 		}
-		return battleActorBase._0024QBC(currentBattleStorePointBuffID)?._0024xK() ?? 0;
+		return battleActorBase._0024mgC(currentBattleStorePointBuffID)?._0024xK() ?? 0;
 	}
 
 	public static int GetCurrentBattleStorePointBuffID()
 	{
 		try
 		{
-			int num = BattleStaticVar.mainBattle._0024YYC();
+			int num = BattleStaticVar.mainBattle._0024ADd();
 			ConfigDataBattleSceneStoreInfo configDataBattleSceneStoreInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneStoreInfo(num);
 			int num2 = ConfigDataLoader.Instance.GetConfigDataBattleStoreInfo(configDataBattleSceneStoreInfo.StoreId).ItemList.get_Item(0);
 			return ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(num2).NeedBufId;

@@ -318,7 +318,7 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 	}
 
-	public string NameDesc => ConfigDataUtils._0024kGb(NameDescStrKey);
+	public string NameDesc => ConfigDataUtils._0024MGb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDescStrKey
@@ -333,7 +333,7 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024kGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFacilitieInfo()

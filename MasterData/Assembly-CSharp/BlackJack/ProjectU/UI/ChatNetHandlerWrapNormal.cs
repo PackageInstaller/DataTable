@@ -48,13 +48,13 @@ public class ChatNetHandlerWrapNormal : ChatNetHandlerWrapBase
 		case ChatChannelType.World:
 		case ChatChannelType.System:
 		case ChatChannelType.Recruit:
-			return GameStaticVar.gamePlayer._0024Cqd(_1);
+			return GameStaticVar.gamePlayer._0024GUd(_1);
 		case ChatChannelType.Wisper:
 		{
-			UserSummary userSummary = GameStaticVar.gamePlayer._0024eqd();
+			UserSummary userSummary = GameStaticVar.gamePlayer._0024iUd();
 			if (userSummary != null)
 			{
-				return GameStaticVar.gamePlayer._0024Cqd(ChatChannelType.Wisper, userSummary.UserId);
+				return GameStaticVar.gamePlayer._0024GUd(ChatChannelType.Wisper, userSummary.UserId);
 			}
 			break;
 		}
@@ -64,7 +64,7 @@ public class ChatNetHandlerWrapNormal : ChatNetHandlerWrapBase
 
 	public override bool CheckChatInChannel(ChatChannelType _1, out int _1)
 	{
-		return GameStaticVar.gamePlayer._0024HID(_1, out _1);
+		return GameStaticVar.gamePlayer._0024XND(_1, out _1);
 	}
 
 	public override bool CanChangeChannel(ChatChannelType _1, bool _1)
@@ -73,14 +73,14 @@ public class ChatNetHandlerWrapNormal : ChatNetHandlerWrapBase
 		switch (_1)
 		{
 		case ChatChannelType.Team:
-			flag = GameStaticVar.gamePlayer._0024VSD() || BattleStaticVar.isTeamUpMode;
+			flag = GameStaticVar.gamePlayer._0024nyD() || BattleStaticVar.isTeamUpMode;
 			if (!flag & _1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChatOfNoTeam);
 			}
 			break;
 		case ChatChannelType.Guild:
-			flag = GameStaticVar.gamePlayer._0024YSD();
+			flag = GameStaticVar.gamePlayer._0024qyD();
 			if (!flag & _1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChatOfNoGuide);

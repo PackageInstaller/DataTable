@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerProgressReward : IGamePlayerProgressRewardBase
 {
-	void _0024wud(int _1, int _1);
+	void _0024gzd(int _1, int _1);
 }

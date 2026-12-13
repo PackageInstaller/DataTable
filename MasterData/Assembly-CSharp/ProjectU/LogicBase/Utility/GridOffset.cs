@@ -56,7 +56,7 @@ public class GridOffset
 		}
 	}
 
-	public static GridOffset _0024bf(int _1, int _1)
+	public static GridOffset _0024Bf(int _1, int _1)
 	{
 		if (_1 < -WidthMax || _1 > WidthMax || _1 < -WidthMax || _1 > WidthMax)
 		{

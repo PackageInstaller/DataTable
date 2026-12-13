@@ -78,8 +78,8 @@ public class HuanShouHangUpRewardPreviewItemUIController : UIControllerBase
 		{
 			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = sBSectReputationSeasonInfo.ReputationLevelInfoMap.get_Item(configDataSBSectHuanShouResourcePointRewardInfo.SectLevel);
 			m_titleStateCtrl.SetToUIStateExtra(configDataSBSectReputationInfo.Quality.IsNullOrWhitespace() ? "N" : configDataSBSectReputationInfo.Quality);
-			m_levelNumText.text = ConfigDataUtils._0024kGb(configDataSBSectReputationInfo.LevelNameStrKey);
-			m_levelNameText.text = ConfigDataUtils._0024kGb(configDataSBSectReputationInfo.NameStrKey);
+			m_levelNumText.text = ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.LevelNameStrKey);
+			m_levelNameText.text = ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.NameStrKey);
 		}
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(configDataSBSectHuanShouResourcePointRewardInfo.OnceProduction, list);

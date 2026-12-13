@@ -94,16 +94,16 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024lXc();
-		m_compMembersBase = m_owner._0024LXc();
-		m_compTeamBase = m_owner._0024QXc();
+		m_compBasicBase = m_owner._0024hcC();
+		m_compMembersBase = m_owner._0024HcC();
+		m_compTeamBase = m_owner._0024McC();
 		return true;
 	}
 
 	public virtual bool CanGuildBattleApply(string _1, bool _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -120,7 +120,7 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 	public virtual bool CanGuildBattleSetAutoApply(string _1, bool _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -134,10 +134,10 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		return true;
 	}
 
-	public bool _0024yWc(string _1, out int _1)
+	public bool _0024ubC(string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -151,9 +151,9 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		return true;
 	}
 
-	public bool _0024YWc(string _1, string _1, out int _1)
+	public bool _0024UbC(string _1, string _1, out int _1)
 	{
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -164,23 +164,23 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 			_1 = 6111;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo2 = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo2 = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo2 == null)
 		{
 			_1 = 6110;
 			return false;
 		}
-		if (!_0024dG(guildMemberInfo2, out _1))
+		if (!_0024DG(guildMemberInfo2, out _1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024zWc(string _1, out int _1)
+	public bool _0024vbC(string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -194,14 +194,14 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		return true;
 	}
 
-	public bool _0024ZWc(string _1, ulong _1, int _1, out int _1)
+	public bool _0024VbC(string _1, ulong _1, int _1, out int _1)
 	{
-		if (_1 == m_compBasicBase._0024aWc())
+		if (_1 == m_compBasicBase._0024wAC())
 		{
 			_1 = 8164;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -221,12 +221,12 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		return true;
 	}
 
-	public virtual int _0024axc()
+	public virtual int _0024wbC()
 	{
 		return 0;
 	}
 
-	protected void _0024cG()
+	protected void _0024CG()
 	{
 		if (_0024Nf != null)
 		{
@@ -234,7 +234,7 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		}
 	}
 
-	protected void _0024CG()
+	protected void _0024dG()
 	{
 		if (_0024of != null)
 		{
@@ -242,14 +242,14 @@ public class GuildCompGuildBattleBase : GuildCompBase, IGuildCompGuildBattleBase
 		}
 	}
 
-	protected bool _0024dG(GuildMemberInfo _1, out int _1)
+	protected bool _0024DG(GuildMemberInfo _1, out int _1)
 	{
 		if (_1.IsUrgeAttack)
 		{
 			_1 = 8171;
 			return false;
 		}
-		if (_1.IsJoinCurrentStage || _1.GuildBattleStageBattleTimes >= m_compTeamBase._0024VWc())
+		if (_1.IsJoinCurrentStage || _1.GuildBattleStageBattleTimes >= m_compTeamBase._0024RbC())
 		{
 			_1 = 8170;
 			return false;

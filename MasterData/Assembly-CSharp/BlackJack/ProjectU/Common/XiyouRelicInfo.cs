@@ -18,7 +18,7 @@ public class XiyouRelicInfo : IEquatable<XiyouRelicInfo>
 		m_insId = _1;
 	}
 
-	public void _0024nnb(XiyouRelicInfo _1)
+	public void _0024Qnb(XiyouRelicInfo _1)
 	{
 		if (_1 != null)
 		{
@@ -29,24 +29,24 @@ public class XiyouRelicInfo : IEquatable<XiyouRelicInfo>
 		}
 	}
 
-	public XiyouRelicInfo _0024Nnb()
+	public XiyouRelicInfo _0024rnb()
 	{
 		XiyouRelicInfo xiyouRelicInfo = new XiyouRelicInfo(m_id, m_insId);
-		xiyouRelicInfo._0024nnb(this);
+		xiyouRelicInfo._0024Qnb(this);
 		return xiyouRelicInfo;
 	}
 
-	public ConfigDataXiyouRelicsInfo _0024onb()
+	public ConfigDataXiyouRelicsInfo _0024Rnb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(m_id);
 	}
 
-	public XiyouRelicsFuncType _0024Onb()
+	public XiyouRelicsFuncType _0024snb()
 	{
-		return _0024onb().FuncType;
+		return _0024Rnb().FuncType;
 	}
 
-	public int _0024pnb(int _1)
+	public int _0024Snb(int _1)
 	{
 		if (m_paramsInt.Count > _1)
 		{
@@ -55,7 +55,7 @@ public class XiyouRelicInfo : IEquatable<XiyouRelicInfo>
 		return 0;
 	}
 
-	public void _0024Pnb(int _1, int _1)
+	public void _0024tnb(int _1, int _1)
 	{
 		while (m_paramsInt.Count <= _1)
 		{
@@ -76,7 +76,7 @@ public class XiyouRelicInfo : IEquatable<XiyouRelicInfo>
 		}
 		if (m_id == _1.m_id)
 		{
-			return BattleHepler._0024Neb(m_paramsInt, _1.m_paramsInt);
+			return BattleHepler._0024peb(m_paramsInt, _1.m_paramsInt);
 		}
 		return false;
 	}

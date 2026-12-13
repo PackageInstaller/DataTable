@@ -34,14 +34,14 @@ public class BossChallengeRankItemUIController : RankingListItemController
 
 	public override void ShowSelfInfo(RankingListType _1, RankingListInfo _1)
 	{
-		m_userInfo = GameStaticVar.gamePlayer._0024OSD();
+		m_userInfo = GameStaticVar.gamePlayer._0024gyD();
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
 		ShowCGTween();
 		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024VdD().ToString();
+		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
 		NameTextState.SetToUIStateExtra("Self");
 		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
 		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
@@ -68,19 +68,19 @@ public class BossChallengeRankItemUIController : RankingListItemController
 		int num = (flag ? SwitchScoreToDifficulty(_1.Score) : 0);
 		int num2 = (flag ? SwitchScoreToRoundCount(_1.Score) : 0);
 		m_difficultyText.text = GetDifficultyStr(_1, num, flag);
-		m_roundText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziEndTurn), flag ? num2.ToString() : "-");
+		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), flag ? num2.ToString() : "-");
 	}
 
 	public override void ShowSelfInfo(RankingListType _1, int _1, int _1)
 	{
-		m_userInfo = GameStaticVar.gamePlayer._0024OSD();
+		m_userInfo = GameStaticVar.gamePlayer._0024gyD();
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
 		ShowCGTween();
 		UIUtility.SetPlayerHead(RankingListUIUtil.GetBottomSummaryInfo(_1), CharImage, RarityImage, FrameImage, _1: false);
-		LevelText.text = projectUPlayerContext.GamePlayer._0024VdD().ToString();
+		LevelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
 		NameTextState.SetToUIStateExtra("Self");
 		NameTextSelf.text = RankingListUIUtil.GetBottomName(_1);
 		RankingListUIUtil.SetBottomNameplate(_1, m_nameTagDummy);
@@ -107,7 +107,7 @@ public class BossChallengeRankItemUIController : RankingListItemController
 		int num = (flag ? SwitchScoreToDifficulty(_1) : 0);
 		int num2 = (flag ? SwitchScoreToRoundCount(_1) : 0);
 		m_difficultyText.text = GetDifficultyStr(_1, num, flag);
-		m_roundText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziEndTurn), flag ? num2.ToString() : "-");
+		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), flag ? num2.ToString() : "-");
 	}
 
 	protected override void ShowPlayerInfoImp(UserSummary _1, RankingListType _1, int _1, string _1)
@@ -141,7 +141,7 @@ public class BossChallengeRankItemUIController : RankingListItemController
 		int num = SwitchScoreToDifficulty(_1);
 		int num2 = SwitchScoreToRoundCount(_1);
 		m_difficultyText.text = GetDifficultyStr(_1, num);
-		m_roundText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziEndTurn), num2.ToString());
+		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), num2.ToString());
 	}
 
 	private void OnSquadDetailButtonClick()
@@ -156,7 +156,7 @@ public class BossChallengeRankItemUIController : RankingListItemController
 	{
 		if (m_scoreInfo == null || m_scoreInfo.Score != _1)
 		{
-			m_scoreInfo = BossChallengeExResultScoreInfo._0024Ifb(_1);
+			m_scoreInfo = BossChallengeExResultScoreInfo._0024kfb(_1);
 		}
 		return m_scoreInfo.Difficulty;
 	}
@@ -165,7 +165,7 @@ public class BossChallengeRankItemUIController : RankingListItemController
 	{
 		if (m_scoreInfo == null || m_scoreInfo.Score != _1)
 		{
-			m_scoreInfo = BossChallengeExResultScoreInfo._0024Ifb(_1);
+			m_scoreInfo = BossChallengeExResultScoreInfo._0024kfb(_1);
 		}
 		return m_scoreInfo.RoundCount;
 	}
@@ -174,8 +174,8 @@ public class BossChallengeRankItemUIController : RankingListItemController
 	{
 		if (_1 == RankingListType.RankingListType_BossChallengeExTotalScore)
 		{
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), _1 ? _1.ToString() : "-");
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), _1 ? _1.ToString() : "-");
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoRankTip1), _1);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoRankTip1), _1);
 	}
 }

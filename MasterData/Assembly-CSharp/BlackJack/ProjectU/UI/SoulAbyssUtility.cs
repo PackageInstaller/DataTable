@@ -48,7 +48,7 @@ public class SoulAbyssUtility
 			return false;
 		}
 		int curRankIndex = ConfigDataAbysslChallengeInfo.Default.CurRankIndex;
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, out var ))
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, out var ))
 		{
 			return  != curRankIndex;
 		}
@@ -60,8 +60,8 @@ public class SoulAbyssUtility
 		if (GameStaticVar.gamePlayer != null)
 		{
 			int curRankIndex = ConfigDataAbysslChallengeInfo.Default.CurRankIndex;
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, curRankIndex);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_AbysslChallenge, 1010, curRankIndex);
 		}
 	}
 }

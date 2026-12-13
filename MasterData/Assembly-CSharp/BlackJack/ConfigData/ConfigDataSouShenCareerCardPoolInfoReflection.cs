@@ -12,7 +12,7 @@ public static class ConfigDataSouShenCareerCardPoolInfoReflection
 
 	static ConfigDataSouShenCareerCardPoolInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CilDb25maWdEYXRhU291U2hlbkNhcmVlckNhcmRQb29sSW5mby5wcm90bxIU\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iRQojQ29uZmlnRGF0YVNvdVNoZW5DYXJl\n            ZXJDYXJkUG9vbEluZm8SCgoCSUQYAiABKAUSEgoKQ2FyZFBvb2xJZBgDIAEo\n            BWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CilDb25maWdEYXRhU291U2hlbkNhcmVlckNhcmRQb29sSW5mby5wcm90bxIU\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\r\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iRQojQ29uZmlnRGF0YVNvdVNoZW5DYXJl\r\n            ZXJDYXJkUG9vbEluZm8SCgoCSUQYAiABKAUSEgoKQ2FyZFBvb2xJZBgDIAEo\r\n            BWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

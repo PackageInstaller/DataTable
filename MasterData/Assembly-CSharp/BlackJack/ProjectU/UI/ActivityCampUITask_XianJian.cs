@@ -212,10 +212,10 @@ public class ActivityCampUITask_XianJian(string _1) : UITask(_1)
 		XianJianChallengeUtils.GetBossChallegneOpen(ref _2, ref _3);
 		if (!_2)
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen);
 			if (_3 != DateTime.MinValue)
 			{
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BOSSChallengeUnlock), _3.Month, _3.Day);
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BOSSChallengeUnlock), _3.Month, _3.Day);
 			}
 			TipWindowUITask.ShowTipWindow(text);
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6", m_ctrl.m_btnChallenge.gameObject);
@@ -239,9 +239,9 @@ public class ActivityCampUITask_XianJian(string _1) : UITask(_1)
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_XianJian);
-			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024ECe().OperationalActivityParms.Count > 0)
+			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024QIe().OperationalActivityParms.Count > 0)
 			{
-				SelectCardUITask.StartTask(CurrentIntent, null, activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P2);
+				SelectCardUITask.StartTask(CurrentIntent, null, activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2);
 			}
 			else
 			{

@@ -10,26 +10,26 @@ public class WorldMapDataSection : WorldMapDataSectionBase, IClientDataSection, 
 	{
 		ClearInitedData();
 		WorldMapInfoDataSectionNtf worldMapInfoDataSectionNtf = _1 as WorldMapInfoDataSectionNtf;
-		_0024jcb((ushort)worldMapInfoDataSectionNtf.Version, (ushort)worldMapInfoDataSectionNtf.Version);
+		_0024Kcb((ushort)worldMapInfoDataSectionNtf.Version, (ushort)worldMapInfoDataSectionNtf.Version);
 		m_curWorldId = (int)worldMapInfoDataSectionNtf.CurWorldId;
 		m_completeEventIds.AddRange(worldMapInfoDataSectionNtf.CompletedEventIds);
 		foreach (ProWayPointChapterInfo chapterInfo in worldMapInfoDataSectionNtf.ChapterInfos)
 		{
-			m_chapterId2Info.set_Item(chapterInfo.ChapterId, PBTransformer._0024igB(chapterInfo));
+			m_chapterId2Info.set_Item(chapterInfo.ChapterId, PBTransformer._0024LGB(chapterInfo));
 		}
 		foreach (ProWorldWayPointEventInfo eventInfo in worldMapInfoDataSectionNtf.EventInfos)
 		{
-			m_eventId2Info.set_Item(eventInfo.EventId, PBTransformer._0024jgB(eventInfo));
+			m_eventId2Info.set_Item(eventInfo.EventId, PBTransformer._0024MGB(eventInfo));
 		}
-		DebugUtility._0024Odb("InitFromPB random event ");
+		DebugUtility._0024qdb("InitFromPB random event ");
 		foreach (ProRandomEvent randomEvent in worldMapInfoDataSectionNtf.RandomEvents)
 		{
-			m_randomEventInfos.Add(PBTransformer._0024ggB(randomEvent));
-			DebugUtility._0024Odb("pointId:{0} eventId:{1}", randomEvent.WayPointId, randomEvent.EventId);
+			m_randomEventInfos.Add(PBTransformer._0024JGB(randomEvent));
+			DebugUtility._0024qdb("pointId:{0} eventId:{1}", randomEvent.WayPointId, randomEvent.EventId);
 		}
 		foreach (ProWorldInfo worldInfo in worldMapInfoDataSectionNtf.WorldInfos)
 		{
-			m_worldId2Info.set_Item(worldInfo.Id, PBTransformer._0024HgB(worldInfo));
+			m_worldId2Info.set_Item(worldInfo.Id, PBTransformer._0024lGB(worldInfo));
 		}
 		foreach (ProDictionary worldGroupInfo in worldMapInfoDataSectionNtf.WorldGroupInfos)
 		{

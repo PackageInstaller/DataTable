@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class JiuruTowerFormationInfo
 {
 	[CompilerGenerated]
-	private int _0024BJA;
+	private int _0024EJA;
 
 	public HashSet<int> Formations = new HashSet<int>();
 
@@ -15,12 +15,12 @@ public class JiuruTowerFormationInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BJA;
+			return _0024EJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BJA = value;
+			_0024EJA = value;
 		}
 	}
 

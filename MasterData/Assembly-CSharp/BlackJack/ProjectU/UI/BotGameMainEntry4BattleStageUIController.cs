@@ -94,7 +94,7 @@ public class BotGameMainEntry4BattleStageUIController : UIControllerBase
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024wfD()._0024Sfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024ufb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -102,7 +102,7 @@ public class BotGameMainEntry4BattleStageUIController : UIControllerBase
 			m_switchState = -1;
 			return;
 		}
-		m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+		m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		if (m_switchState < 0)
 		{
 			m_switchState++;

@@ -93,11 +93,11 @@ public sealed class UnRealSeaRepeatBattleLevelItemUICtrl : UIControllerBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		bool flag = false;
 		m_txtEnergyCount.text = "";
-		m_txtName.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			string arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel);
+			string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel);
 			m_txtLevel.text = $"[{arg}]";
 		}
 		else
@@ -108,7 +108,7 @@ public sealed class UnRealSeaRepeatBattleLevelItemUICtrl : UIControllerBase
 		m_goGot.SetActiveSafely(_1: false);
 		if (_1)
 		{
-			flag = projectUPlayerContext.GamePlayer._0024WTD(m_Cfg.ID);
+			flag = projectUPlayerContext.GamePlayer._0024ozD(m_Cfg.ID);
 			m_iEnergyCost = (flag ? m_Cfg.EnergySuccess : m_Cfg.FirstEnergySuccess);
 			m_txtEnergyCount.text = m_iEnergyCost.ToString();
 			CommonLogicUtil.ConvertDropIdToBagItemBase(flag ? m_Cfg.DropId : m_Cfg.FirstRewardDropId, out var _2);
@@ -192,7 +192,7 @@ public sealed class UnRealSeaRepeatBattleLevelItemUICtrl : UIControllerBase
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(m_iEnergyCost))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(m_iEnergyCost))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -232,7 +232,7 @@ public sealed class UnRealSeaRepeatBattleLevelItemUICtrl : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
-		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024DuD(m_iActivityID, m_Cfg.ID, out var ))
+		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzD(m_iActivityID, m_Cfg.ID, out var ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			if ( == 2005)
@@ -252,7 +252,7 @@ public sealed class UnRealSeaRepeatBattleLevelItemUICtrl : UIControllerBase
 				collection.CollectFromTaskAfterReceive(netTask);
 				SweepResultUITask.StartTaskUnRealSea(m_iActivityID, num2, collection, null, delegate
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				});
 			}
 			else

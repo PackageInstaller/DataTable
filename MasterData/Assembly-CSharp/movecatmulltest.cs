@@ -79,8 +79,8 @@ public class movecatmulltest : MonoBehaviour
 		{
 			for (int i = 0; i < 100; i++)
 			{
-				Vector3 vector = CatmullRom._0024iqb(mCatmull, (float)i / 100f);
-				Vector3 to = CatmullRom._0024iqb(mCatmull, (float)(i + 1) / 100f);
+				Vector3 vector = CatmullRom._0024Lqb(mCatmull, (float)i / 100f);
+				Vector3 to = CatmullRom._0024Lqb(mCatmull, (float)(i + 1) / 100f);
 				Gizmos.DrawLine(vector, to);
 			}
 			Vector3[] array = mCatmull;
@@ -118,16 +118,16 @@ public class movecatmulltest : MonoBehaviour
 		Vector3[] array = new Vector3[3] { startPos, middlePos, endPos };
 		for (int i = 0; i < 100; i++)
 		{
-			Vector3 vector = CatmullRom._0024iqb(array, (float)i / 100f);
-			Vector3 to = CatmullRom._0024iqb(array, (float)(i + 1) / 100f);
+			Vector3 vector = CatmullRom._0024Lqb(array, (float)i / 100f);
+			Vector3 to = CatmullRom._0024Lqb(array, (float)(i + 1) / 100f);
 			Gizmos.DrawLine(vector, to);
 		}
 		Gizmos.color = Color.red;
 		Vector3[] array2 = new Vector3[3] { endPos, middle1Pos, end1Pos };
 		for (int j = 0; j < 100; j++)
 		{
-			Vector3 vector2 = CatmullRom._0024iqb(array2, (float)j / 100f);
-			Vector3 to2 = CatmullRom._0024iqb(array2, (float)(j + 1) / 100f);
+			Vector3 vector2 = CatmullRom._0024Lqb(array2, (float)j / 100f);
+			Vector3 to2 = CatmullRom._0024Lqb(array2, (float)(j + 1) / 100f);
 			Gizmos.DrawLine(vector2, to2);
 		}
 	}

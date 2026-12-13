@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateChooseGridInfo : TearlessGateGridInfo
 {
 	[CompilerGenerated]
-	private int _0024dtA;
+	private int _0024NTA;
 
 	public int ChosenIdx
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dtA;
+			return _0024NTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dtA = value;
+			_0024NTA = value;
 		}
 	}
 }

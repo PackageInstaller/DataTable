@@ -39,7 +39,7 @@ public class OPATJianghuChallengePanelUIController : UIControllerBase
 
 	public void UpdatePanel(ILBOperationalActivityBase _1)
 	{
-		List<ConfigDataCliqueChallengeSMatchChallengeInfo> list = GameStaticVar.gamePlayer._0024AJD();
+		List<ConfigDataCliqueChallengeSMatchChallengeInfo> list = GameStaticVar.gamePlayer._0024QOD();
 		if (list.Count > 0)
 		{
 			m_story1Ctrl.UpdateItem((int)list.get_Item(0).ChallengeCliqueType, list.get_Item(0), _1);

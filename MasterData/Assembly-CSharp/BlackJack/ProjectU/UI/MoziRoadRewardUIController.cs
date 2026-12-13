@@ -76,8 +76,8 @@ public class MoziRoadRewardUIController : UIControllerBase
 	public void UpdateSelfInfo(int _1)
 	{
 		m_selfScore = _1;
-		UIUtility.SetSelfPlayerHeadIcon(playerCtx.GamePlayer._0024XdD(), m_charImage, m_rarityImage, m_headFrameDummy);
-		m_levelText.text = playerCtx.GamePlayer._0024VdD().ToString();
+		UIUtility.SetSelfPlayerHeadIcon(playerCtx.GamePlayer._0024wiD(), m_charImage, m_rarityImage, m_headFrameDummy);
+		m_levelText.text = playerCtx.GamePlayer._0024uiD().ToString();
 		m_scoreValueText.text = _1.ToString();
 	}
 

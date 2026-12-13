@@ -12,7 +12,7 @@ public static class ConfigDataRandomThirdNameInfoReflection
 
 	static ConfigDataRandomThirdNameInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhUmFuZG9tVGhpcmROYW1lSW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iTgodQ29uZmlnRGF0YVJhbmRvbVRoaXJkTmFtZUlu\n            Zm8SCgoCSUQYAiABKAUSIQoZUmFuZG9tVGhpcmROYW1lSW5mb1N0cktleRgD\n            IAEoCWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhUmFuZG9tVGhpcmROYW1lSW5mby5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iTgodQ29uZmlnRGF0YVJhbmRvbVRoaXJkTmFtZUlu\r\n            Zm8SCgoCSUQYAiABKAUSIQoZUmFuZG9tVGhpcmROYW1lSW5mb1N0cktleRgD\r\n            IAEoCWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

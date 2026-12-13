@@ -12,7 +12,7 @@ public static class ConfigDataWinCondAndGroupInfoReflection
 
 	static ConfigDataWinCondAndGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhV2luQ29uZEFuZEdyb3VwSW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iPQodQ29uZmlnRGF0YVdpbkNvbmRBbmRHcm91cElu\n            Zm8SCgoCSUQYAiABKAUSEAoIQ29uZExpc3QYAyADKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhV2luQ29uZEFuZEdyb3VwSW5mby5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iPQodQ29uZmlnRGF0YVdpbkNvbmRBbmRHcm91cElu\r\n            Zm8SCgoCSUQYAiABKAUSEAoIQ29uZExpc3QYAyADKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -11,15 +11,15 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 	public ActorBufDamageByTargetLocationAfterOtherCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
 		: base(_1, _1, _1, _1)
 	{
-		m_skillDamageFactorProvider._0024AhA(SkillDamageFactorType.SkillDamageFactorType_Attack, m_confInfo.FuncParams.get_Item(7));
-		m_skillDamageFactorProvider._0024AhA(SkillDamageFactorType.SkillDamageFactorType_Spirit, m_confInfo.FuncParams.get_Item(8));
-		m_skillDamageFactorProvider._0024AhA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, m_confInfo.FuncParams.get_Item(9));
-		m_skillDamageFactorProvider._0024AhA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, m_confInfo.FuncParams.get_Item(10));
-		m_skillDamageFactorProvider._0024AhA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, m_confInfo.FuncParams.get_Item(11));
-		m_skillDamageFactorProvider._0024AhA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, m_confInfo.FuncParams.get_Item(12));
+		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_Attack, m_confInfo.FuncParams.get_Item(7));
+		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_Spirit, m_confInfo.FuncParams.get_Item(8));
+		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, m_confInfo.FuncParams.get_Item(9));
+		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, m_confInfo.FuncParams.get_Item(10));
+		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, m_confInfo.FuncParams.get_Item(11));
+		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, m_confInfo.FuncParams.get_Item(12));
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 	}
 
@@ -38,7 +38,7 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override bool _0024FGC()
+	protected override bool _0024clC()
 	{
 		if (m_confInfo.FuncParams.Count > 18)
 		{
@@ -47,36 +47,36 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		List<BattleActorBase> list = _0024nFC();
-		if (!_0024FGC() || list == null || list.Count <= 1)
+		List<BattleActorBase> list = _0024JkC();
+		if (!_0024clC() || list == null || list.Count <= 1)
 		{
 			_0024qM(list);
 			return;
 		}
-		int num = _0024GGC();
+		int num = _0024dlC();
 		Grid2D grid2D = _0024yn();
-		m_owner._0024Hab(m_owner, grid2D, _1: true, num);
+		m_owner._0024jab(m_owner, grid2D, _1: true, num);
 		_0024qM(list, _1: false);
 	}
 
-	protected override void _0024DGC(ActorSkillBase _1, IEnumerable<BattleActorBase> _1)
+	protected override void _0024alC(ActorSkillBase _1, IEnumerable<BattleActorBase> _1)
 	{
-		FightCtx fightCtx = _0024El()._0024SYC();
+		FightCtx fightCtx = _0024El()._0024Udd();
 		ActorSkillBase activeSkill = fightCtx.ActiveSkill;
 		if (activeSkill != null)
 		{
 			CooperateAttackStage cooperateAttackStage = fightCtx.CooperateAttackStage;
 			fightCtx.CooperateAttackStage = CooperateAttackStage.DamageByTargetLocation;
-			activeSkill._0024seA(_1);
-			base._0024DGC(_1, _1);
+			activeSkill._0024qeA(_1);
+			base._0024alC(_1, _1);
 			fightCtx.CooperateAttackStage = cooperateAttackStage;
-			activeSkill._0024seA(null);
+			activeSkill._0024qeA(null);
 		}
 		else
 		{
-			base._0024DGC(_1, _1);
+			base._0024alC(_1, _1);
 		}
 	}
 
@@ -85,32 +85,32 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 		return (m_bufEffectTargetsCollector as ActorBufEffectTargetsCollectorByTargetActor)._0024gO();
 	}
 
-	protected override SkillDamageType _0024bGC()
+	protected override SkillDamageType _0024XKC()
 	{
 		return (SkillDamageType)m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override ActorSign _0024BGC()
+	protected override ActorSign _0024yKC()
 	{
 		return (ActorSign)m_confInfo.FuncParams.get_Item(4);
 	}
 
-	public override bool _0024BgC()
+	public override bool _0024ykC()
 	{
 		return m_confInfo.FuncParams.get_Item(5) == 1;
 	}
 
-	protected override int _0024cGC()
+	protected override int _0024YKC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	protected override int _0024CGC()
+	protected override int _0024zKC()
 	{
 		return m_confInfo.FuncParams.get_Item(13);
 	}
 
-	protected override int _0024dGC()
+	protected override int _0024ZKC()
 	{
 		return m_confInfo.FuncParams.get_Item(14);
 	}
@@ -169,11 +169,11 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 		{
 			return result;
 		}
-		if (!(m_owner._0024QBC(num) is IActorBufChangeableRange actorBufChangeableRange))
+		if (!(m_owner._0024mgC(num) is IActorBufChangeableRange actorBufChangeableRange))
 		{
 			return result;
 		}
-		int num2 = actorBufChangeableRange._0024XiC();
+		int num2 = actorBufChangeableRange._0024uMC();
 		if (num2 < 0)
 		{
 			return result;
@@ -181,35 +181,35 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 		return num2;
 	}
 
-	protected virtual SkillFormType? _0024HGC()
+	protected virtual SkillFormType? _0024elC()
 	{
 		int num = _0024BN();
 		return ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(num)?.FormType;
 	}
 
-	protected virtual BattleGrid _0024iGC()
+	protected virtual BattleGrid _0024ElC()
 	{
-		return m_owner._0024WbC();
+		return m_owner._0024SFC();
 	}
 
 	public bool _0024cN(BattleActorBase _1, bool _1 = true)
 	{
-		if (!(_1 is BattleActorChar battleActorChar) || battleActorChar._0024QbC() || battleActorChar._0024sEC())
+		if (!(_1 is BattleActorChar battleActorChar) || battleActorChar._0024MFC() || battleActorChar._0024ojC())
 		{
 			return false;
 		}
-		if (!ActorBufTargetFilter._0024VT(_0024al(), _1, _0024zn(), this))
+		if (!ActorBufTargetFilter._0024vT(_0024al(), _1, _0024zn(), this))
 		{
 			return false;
 		}
 		if (_1)
 		{
-			SkillFormType? skillFormType = _0024HGC();
+			SkillFormType? skillFormType = _0024elC();
 			if (!skillFormType.HasValue)
 			{
 				return false;
 			}
-			if (skillFormType.Value != SkillFormType.SkillFormType_All && !_0024IGC(_1, skillFormType.Value))
+			if (skillFormType.Value != SkillFormType.SkillFormType_All && !_0024flC(_1, skillFormType.Value))
 			{
 				return false;
 			}
@@ -217,9 +217,9 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 		return true;
 	}
 
-	protected virtual bool _0024IGC(BattleActorBase _1, SkillFormType _1)
+	protected virtual bool _0024flC(BattleActorBase _1, SkillFormType _1)
 	{
-		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_owner)._0024qNC()._0024EPC(_0024iGC(), _1, null);
+		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_owner)._0024nsC()._0024buC(_0024ElC(), _1, null);
 		bool result = false;
 		foreach (BattleGrid item in listUsePool)
 		{
@@ -229,27 +229,27 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 				break;
 			}
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 		return result;
 	}
 
 	public bool _0024CN(BattleActorBase _1, BattleActorBase _1, BattleActorBase _1)
 	{
-		_0024kGC(_1, _1);
-		if (!_0024WFC())
+		_0024GlC(_1, _1);
+		if (!_0024tkC())
 		{
 			return false;
 		}
-		_0024LGC(_1, _1, _0024nFC().Count);
+		_0024ilC(_1, _1, _0024JkC().Count);
 		return true;
 	}
 
-	protected virtual bool _0024jGC()
+	protected virtual bool _0024FlC()
 	{
 		return true;
 	}
 
-	public virtual bool _0024JGC()
+	public virtual bool _0024glC()
 	{
 		return false;
 	}
@@ -259,32 +259,32 @@ public class ActorBufDamageByTargetLocationAfterOtherCastSkill : ActorBufDamage2
 		int num = _0024bN();
 		if (num > 0)
 		{
-			_1?._0024jcC(num, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this, false, null, true, false);
+			_1?._0024EGC(num, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this, false, null, true, false);
 		}
 	}
 
-	protected virtual void _0024LGC(BattleActorBase _1, BattleActorBase _1, int _1)
+	protected virtual void _0024ilC(BattleActorBase _1, BattleActorBase _1, int _1)
 	{
 		if (_1 > 0)
 		{
 			int num = _0024aN();
 			if (num > 0)
 			{
-				_1?._0024jcC(num, _1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+				_1?._0024EGC(num, _1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 			}
 			num = _0024AN();
 			if (num > 0)
 			{
-				m_owner._0024jcC(num, _1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+				m_owner._0024EGC(num, _1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 			}
 		}
-		if (_0024jGC())
+		if (_0024FlC())
 		{
 			_0024dN(_1);
 		}
 	}
 
-	protected virtual void _0024kGC(BattleActorBase _1, BattleActorBase _1)
+	protected virtual void _0024GlC(BattleActorBase _1, BattleActorBase _1)
 	{
 		if (m_bufEffectTargetsCollector == null)
 		{

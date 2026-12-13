@@ -10,7 +10,7 @@ public class GuildOperationalActivityDataSectionBase : GuildSelfDataSectionBase
 	{
 	}
 
-	public override GuildDataSectionId _0024Azc()
+	public override GuildDataSectionId _0024WdC()
 	{
 		return GuildDataSectionId.OperationalActivityDS;
 	}

@@ -59,7 +59,7 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 			int num = 0;
 			for (int i = 0; i < m_actorList.Count; i++)
 			{
-				if (m_actorList.get_Item(i)._0024QeC() == _1)
+				if (m_actorList.get_Item(i)._0024MIC() == _1)
 				{
 					num = i;
 					break;
@@ -87,7 +87,7 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 			CharacterListItemUIController component = activeItem.GetComponent<CharacterListItemUIController>();
 			if ((bool)component)
 			{
-				component.SetSelect(component.ShowInfo.m_info._0024QeC() == _1);
+				component.SetSelect(component.ShowInfo.m_info._0024MIC() == _1);
 			}
 		}
 	}
@@ -133,16 +133,16 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 			StaticActor staticActor = m_actorList.get_Item(num);
 			CharacterShowInfo showInfo = GetShowInfo(staticActor);
 			characterListItemUIController.Initialize(showInfo, num, CharacterListItemUIController.CharacterListItemType.EquipSeparator);
-			characterListItemUIController.SetIsChuanGongActor(staticActor._0024PGD() == StaticActorSourceFromType.ESKongFu);
+			characterListItemUIController.SetIsChuanGongActor(staticActor._0024oLD() == StaticActorSourceFromType.ESKongFu);
 			characterListItemUIController.SetIsSpecialActor(EquipSeparatorWrapper.IsSpecialChar(staticActor));
-			characterListItemUIController.SetSelect(staticActor._0024QeC() == m_selectedCharId);
-			characterListItemUIController.SetIsInPvpTeam(m_equipData.IsShowTeamFlag(staticActor._0024QeC()));
-			characterListItemUIController.SetForbid(m_equipData.IsForbid(staticActor._0024QeC()));
+			characterListItemUIController.SetSelect(staticActor._0024MIC() == m_selectedCharId);
+			characterListItemUIController.SetIsInPvpTeam(m_equipData.IsShowTeamFlag(staticActor._0024MIC()));
+			characterListItemUIController.SetForbid(m_equipData.IsForbid(staticActor._0024MIC()));
 			if (m_equipData.PvpTeamData != null)
 			{
-				characterListItemUIController.SetIsInSparePvpTeam(m_equipData.PvpTeamData.m_spareTeamList.Contains(staticActor._0024QeC()));
+				characterListItemUIController.SetIsInSparePvpTeam(m_equipData.PvpTeamData.m_spareTeamList.Contains(staticActor._0024MIC()));
 				EquipSeparatorType equipSeparatorType = Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType();
-				characterListItemUIController.SetIsLackEquipInPvpTeam(GameStaticVar.gamePlayer._0024mrd(equipSeparatorType, staticActor._0024QeC(), out var _, out var _, out var _));
+				characterListItemUIController.SetIsLackEquipInPvpTeam(GameStaticVar.gamePlayer._0024qVd(equipSeparatorType, staticActor._0024MIC(), out var _, out var _, out var _));
 			}
 			else
 			{
@@ -153,10 +153,10 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 
 	private CharacterShowInfo GetShowInfo(StaticActor _1)
 	{
-		if (!m_showInfoDic.TryGetValue(_1._0024QeC(), out var value))
+		if (!m_showInfoDic.TryGetValue(_1._0024MIC(), out var value))
 		{
 			value = new CharacterShowInfo(_1, _1: true);
-			m_showInfoDic.Add(_1._0024QeC(), value);
+			m_showInfoDic.Add(_1._0024MIC(), value);
 		}
 		return value;
 	}

@@ -181,7 +181,7 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 
 	public override string GetTitleText()
 	{
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_MusicGameTitle2);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_MusicGameTitle2);
 	}
 
 	public override int GetEasySongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)

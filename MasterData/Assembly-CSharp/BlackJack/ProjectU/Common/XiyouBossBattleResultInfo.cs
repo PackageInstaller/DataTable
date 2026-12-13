@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouBossBattleResultInfo
 {
 	[CompilerGenerated]
-	private int _0024PUA;
+	private int _0024GWA;
 
 	[CompilerGenerated]
-	private int _0024qUA;
+	private int _0024hWA;
 
 	[CompilerGenerated]
-	private bool _0024QUA;
+	private bool _0024HWA;
 
 	[CompilerGenerated]
-	private int _0024rUA;
+	private int _0024iWA;
 
 	[CompilerGenerated]
-	private List<int> _0024RUA;
+	private List<int> _0024IWA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024sUA;
+	private List<BagItem> _0024jWA;
 
 	[CompilerGenerated]
-	private List<int> _0024SUA;
+	private List<int> _0024JWA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PUA;
+			return _0024GWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PUA = value;
+			_0024GWA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class XiyouBossBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qUA;
+			return _0024hWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qUA = value;
+			_0024hWA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class XiyouBossBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QUA;
+			return _0024HWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QUA = value;
+			_0024HWA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class XiyouBossBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rUA;
+			return _0024iWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rUA = value;
+			_0024iWA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class XiyouBossBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RUA;
+			return _0024IWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RUA = value;
+			_0024IWA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class XiyouBossBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sUA;
+			return _0024jWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sUA = value;
+			_0024jWA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class XiyouBossBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SUA;
+			return _0024JWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SUA = value;
+			_0024JWA = value;
 		}
 	}
 

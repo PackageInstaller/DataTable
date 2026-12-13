@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameJoinModeInfo
 {
 	[CompilerGenerated]
-	private int _0024AAA;
+	private int _0024DAA;
 
 	public Dictionary<int, int> P0Rank = new Dictionary<int, int>();
 
@@ -17,16 +17,16 @@ public class BotGameJoinModeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AAA;
+			return _0024DAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AAA = value;
+			_0024DAA = value;
 		}
 	}
 
-	public BotGameJoinModeInfo _0024nfb()
+	public BotGameJoinModeInfo _0024Ofb()
 	{
 		BotGameJoinModeInfo botGameJoinModeInfo = new BotGameJoinModeInfo();
 		botGameJoinModeInfo.Id = Id;
@@ -41,7 +41,7 @@ public class BotGameJoinModeInfo
 		return botGameJoinModeInfo;
 	}
 
-	public bool _0024Nfb(int _1, int _1)
+	public bool _0024pfb(int _1, int _1)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, int> item in P0Rank)
@@ -54,7 +54,7 @@ public class BotGameJoinModeInfo
 		return num >= _1;
 	}
 
-	public int _0024ofb()
+	public int _0024Pfb()
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, int> item in P0Weight)

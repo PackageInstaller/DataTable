@@ -49,7 +49,7 @@ public class FaBaoLimitOpenTipsUITask(string _1) : UITask(typeof(FaBaoLimitOpenT
 
 	public static bool IsShowRedPoint()
 	{
-		if (GameStaticVar.gamePlayer._0024pnD().Any())
+		if (GameStaticVar.gamePlayer._0024fSD().Any())
 		{
 			return LocalUserConfig.Instance.Data.IsShowFaBaoLimitOpenRedPoint;
 		}

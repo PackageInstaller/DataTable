@@ -246,7 +246,7 @@ public class FlopGameActorController : UIControllerBase
 			}
 		});
 		UpdateHp(_1.CurrHp, _1.MaxHp);
-		if (damage._0024vmb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Critical))
+		if (damage._0024Ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Critical))
 		{
 			OnCriticalAttack(damage);
 		}
@@ -284,7 +284,7 @@ public class FlopGameActorController : UIControllerBase
 	{
 		if (m_effTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024zob(m_effTransform);
+			Singleton<ParticleManager>.Instance._0024COb(m_effTransform);
 		}
 		m_effTransform = null;
 		m_key.SetActiveSafely(_1: false);
@@ -297,7 +297,7 @@ public class FlopGameActorController : UIControllerBase
 	{
 		if (_1 != 0)
 		{
-			m_effTransform = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+			m_effTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 			{
 				EfxId = _1,
 				Offset = gameObject.transform.position,
@@ -360,13 +360,13 @@ public class FlopGameActorController : UIControllerBase
 
 	private void UpdateImageGrass()
 	{
-		TearlessGateLevelInfo tearlessGateLevelInfo = GameStaticVar.gamePlayer._0024Fyd();
+		TearlessGateLevelInfo tearlessGateLevelInfo = GameStaticVar.gamePlayer._0024PCD();
 		RepeatedField<GridMatInfo> gridMaterial = ConfigDataLoader.Instance.GetConfigDataTearlessGateLevelInfo(tearlessGateLevelInfo.LevelConfId).GridMaterial;
 		if (gridMaterial == null || gridMaterial.Count == 0 || (m_random != null && gridMaterial.Equals(m_preListMat)))
 		{
 			return;
 		}
-		m_random = new System.Random(m_gridInfo.Pos._0024WEb());
+		m_random = new System.Random(m_gridInfo.Pos._0024yEb());
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (GridMatInfo item in gridMaterial)
 		{
@@ -386,8 +386,8 @@ public class FlopGameActorController : UIControllerBase
 		TearlessGateBattleGridInfo tearlessGateBattleGridInfo = m_gridInfo as TearlessGateBattleGridInfo;
 		List<int> bufIds = tearlessGateBattleGridInfo.BufIds;
 		UpdateHp(tearlessGateBattleGridInfo.Hp, tearlessGateBattleGridInfo.MaxHp);
-		m_break.SetActiveSafely(tearlessGateBattleGridInfo._0024wmb());
-		m_confBattleEvent = tearlessGateBattleGridInfo._0024aMb();
+		m_break.SetActiveSafely(tearlessGateBattleGridInfo._0024Zmb());
+		m_confBattleEvent = tearlessGateBattleGridInfo._0024DMb();
 		UpdateSign();
 		UpdateBufIcon(tearlessGateBattleGridInfo.BufIds);
 		UpdateBufSpine(bufIds);
@@ -435,19 +435,19 @@ public class FlopGameActorController : UIControllerBase
 	{
 		m_bufIcon1.SetActiveSafely(_1: false);
 		m_bufMonsterIcon.SetActiveSafely(_1: false);
-		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024RWD(m_gridInfo.Pos);
+		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024jce(m_gridInfo.Pos);
 		if (tearlessGateMonster == null)
 		{
 			return;
 		}
-		List<TearlessGateBufMonster_HpLock> list = tearlessGateMonster._0024eKc<TearlessGateBufMonster_HpLock>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HpLock);
+		List<TearlessGateBufMonster_HpLock> list = tearlessGateMonster._0024Dnc<TearlessGateBufMonster_HpLock>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HpLock);
 		float num = (float)BattleGrid.Hp / (float)BattleGrid.MaxHp * 10000f;
 		bool flag = false;
 		if (list != null)
 		{
 			foreach (TearlessGateBufMonster_HpLock item in list)
 			{
-				if (num <= (float)item._0024Nkc())
+				if (num <= (float)item._0024nMc())
 				{
 					flag = true;
 					break;
@@ -456,12 +456,12 @@ public class FlopGameActorController : UIControllerBase
 		}
 		if (!flag)
 		{
-			List<TearlessGateBufMonster_Invincible> list2 = tearlessGateMonster._0024eKc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible);
+			List<TearlessGateBufMonster_Invincible> list2 = tearlessGateMonster._0024Dnc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible);
 			if (list2 != null)
 			{
 				foreach (TearlessGateBufMonster_Invincible item2 in list2)
 				{
-					if (num <= (float)item2._0024Okc())
+					if (num <= (float)item2._0024oMc())
 					{
 						flag = true;
 						break;

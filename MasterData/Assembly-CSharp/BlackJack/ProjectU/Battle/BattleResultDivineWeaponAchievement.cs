@@ -21,9 +21,9 @@ public class BattleResultDivineWeaponAchievement : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_charId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_achievementId = GameStaticVar.gamePlayer._0024Gfd(1);
-		m_battleSceneId = GameStaticVar.gamePlayer._0024Gfd(2);
+		m_charId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_achievementId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_battleSceneId = GameStaticVar.gamePlayer._0024IJd(2);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

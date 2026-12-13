@@ -53,7 +53,7 @@ public class WorldMapEnterScenarioUIController : UIControllerBase
 		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_1);
 		UpdateChapterInfo(configDataWayPointChapterInfo);
 		UpdatePerotry(configDataWayPointChapterInfo);
-		if (!string.IsNullOrEmpty(ConfigDataUtils._0024kGb(configDataWayPointChapterInfo.PeotryStrKey)))
+		if (!string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataWayPointChapterInfo.PeotryStrKey)))
 		{
 			m_mainStateCtrl.SetToUIStateExtra("PoetryShow", _1: false, _1: true, (bool flag) =>
 			{
@@ -73,7 +73,7 @@ public class WorldMapEnterScenarioUIController : UIControllerBase
 
 	private void ShowStoryAni(bool _1)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.EnterScenario_PeotryEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.EnterScenario_PeotryEnd);
 		m_mainStateCtrl.SetToUIStateExtra("StoryShow", _1: false, _1: true, OnShowEnd);
 	}
 
@@ -89,7 +89,7 @@ public class WorldMapEnterScenarioUIController : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			string[] array = ConfigDataUtils._0024kGb(_1.PeotryStrKey).Split('|');
+			string[] array = ConfigDataUtils._0024MGb(_1.PeotryStrKey).Split('|');
 			SetSinleText(m_lineText1, 0, array);
 			SetSinleText(m_lineText2, 1, array);
 			SetSinleText(m_lineText3, 2, array);
@@ -101,8 +101,8 @@ public class WorldMapEnterScenarioUIController : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			m_chapterText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-			m_nameText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+			m_chapterText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 			SetSingleSprite(m_iconImage1, _1.ChapterIcon1);
 			SetSingleSprite(m_iconImage2, _1.ChapterIcon2);
 			SetSingleSprite(m_iconImage3, _1.ChapterIcon3);

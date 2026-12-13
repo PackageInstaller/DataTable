@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBGuildConveneOperationalActivityBase : ILBOperationalActivityBase
 {
-	bool _0024xce(int _1);
+	bool _0024jIe(int _1);
 
-	int _0024Xce();
+	int _0024JIe();
 
-	ConfigDataGuildConveneInfo _0024yce();
+	ConfigDataGuildConveneInfo _0024kIe();
 }

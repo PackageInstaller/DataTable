@@ -9,14 +9,14 @@ public class ActorBufRecalcMovePointImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024fEC(null, $"ActorBufRecalcMovePointImm id={_0024wK()}");
+		m_owner._0024bjC(null, $"ActorBufRecalcMovePointImm id={_0024wK()}");
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 }

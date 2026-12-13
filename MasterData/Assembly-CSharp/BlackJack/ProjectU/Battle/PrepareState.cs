@@ -45,11 +45,11 @@ public class PrepareState : BattleStateBase
 	protected override void OnLoadEnd()
 	{
 		base.OnLoadEnd();
-		if (battleSceneConfig != null && battleSceneConfig._0024rub() && UIManager.Instance.FindUITaskWithName(typeof(LoadingUITask).Name) is LoadingUITask { State: Task.TaskState.Running } loadingUITask && loadingUITask.IsLayerInStack())
+		if (battleSceneConfig != null && battleSceneConfig._0024Vub() && UIManager.Instance.FindUITaskWithName(typeof(LoadingUITask).Name) is LoadingUITask { State: Task.TaskState.Running } loadingUITask && loadingUITask.IsLayerInStack())
 		{
 			Debug.LogError($"loadUI is open when formation start, battleId = {battleSceneConfig.ID.ToString()}");
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.BeforeBattlePrepareEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.BeforeBattlePrepareEnd);
 		if (!IsStateMachinePaused)
 		{
 			OnTick(0.3f);
@@ -58,27 +58,27 @@ public class PrepareState : BattleStateBase
 
 	private void OnTeamFormationSetupStart(BattleTeamPlayer _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.Formation_OnTeamFormationStart, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Formation_OnTeamFormationStart, _1);
 	}
 
 	private void OnTeamFormationSetupTimeOut(ControllerId _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.Formation_OnTeamFormationTimeOut, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Formation_OnTeamFormationTimeOut, _1);
 	}
 
 	private void OnTeamFormationSetupEnd(BattleTeamPlayer _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.Formation_OnTeamFormationEnd, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Formation_OnTeamFormationEnd, _1);
 	}
 
 	private void OnBattleTeamCancelFormationConfirm(BattleTeamPlayer _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.Formation_OnTeamCancelFormationConfirm, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Formation_OnTeamCancelFormationConfirm, _1);
 	}
 
 	private void OnFormationSetupEnd()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.Formation_OnFormationSetupEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Formation_OnFormationSetupEnd);
 	}
 
 	private void OnActorFormationAdd(BattleActorBase _1, Grid2D _1)
@@ -86,7 +86,7 @@ public class PrepareState : BattleStateBase
 		if (!IsIgnore(_1))
 		{
 			BattleActorInfo battleActorInfo = UpdateBattleActorInfo(_1);
-			Singleton<EventManager>.Instance._0024sNb(EventID.Formation_SceneActorAdd, battleActorInfo);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Formation_SceneActorAdd, battleActorInfo);
 		}
 	}
 
@@ -94,7 +94,7 @@ public class PrepareState : BattleStateBase
 	{
 		if (!IsIgnore(_1))
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.Formation_SceneActorRemove, _1._0024EbC());
+			Singleton<EventManager>.Instance._0024VNb(EventID.Formation_SceneActorRemove, _1._0024AFC());
 		}
 	}
 
@@ -103,7 +103,7 @@ public class PrepareState : BattleStateBase
 		if (!IsIgnore(_1))
 		{
 			BattleActorInfo battleActorInfo = UpdateBattleActorInfo(_1);
-			Singleton<EventManager>.Instance._0024SNb(EventID.Formation_SceneActorMove, battleActorInfo, _1);
+			Singleton<EventManager>.Instance._0024wNb(EventID.Formation_SceneActorMove, battleActorInfo, _1);
 		}
 	}
 
@@ -113,19 +113,19 @@ public class PrepareState : BattleStateBase
 		{
 			BattleActorInfo battleActorInfo = UpdateBattleActorInfo(_1);
 			BattleActorInfo battleActorInfo2 = UpdateBattleActorInfo(_1);
-			Singleton<EventManager>.Instance._0024TNb(EventID.Formation_SceneActorExchangePos, battleActorInfo, battleActorInfo2, _1, _1);
+			Singleton<EventManager>.Instance._0024xNb(EventID.Formation_SceneActorExchangePos, battleActorInfo, battleActorInfo2, _1, _1);
 		}
 	}
 
 	private bool IsIgnore(BattleActorBase _1)
 	{
-		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024iUb())
+		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024MUb())
 		{
 			if (!(_1 is BattleActorChar battleActorChar))
 			{
 				return true;
 			}
-			if (battleActorChar._0024yfC() != BattleStaticVar.hostTeamControllerId)
+			if (battleActorChar._0024UJC() != BattleStaticVar.hostTeamControllerId)
 			{
 				return true;
 			}
@@ -135,40 +135,40 @@ public class PrepareState : BattleStateBase
 
 	private void OnActorSkillChange(int _1, SkillTypeEnum _1, int _1, bool _1)
 	{
-		Singleton<EventManager>.Instance._0024TNb(EventID.Formation_OnActorSkillChange, _1, _1, _1, _1);
-		Singleton<EventManager>.Instance._0024TNb(EventID.Formation_UpdateActorSkill, _1, _1, _1, _1);
+		Singleton<EventManager>.Instance._0024xNb(EventID.Formation_OnActorSkillChange, _1, _1, _1, _1);
+		Singleton<EventManager>.Instance._0024xNb(EventID.Formation_UpdateActorSkill, _1, _1, _1, _1);
 	}
 
 	private void BattleSetAssist(ControllerId _1, int _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_OnBattleAssistChange, _1, _1);
+		Singleton<EventManager>.Instance._0024wNb(EventID.Formation_OnBattleAssistChange, _1, _1);
 	}
 
 	private void OnFaBaoActorFormationSetup(BattleActorFaBao _1)
 	{
 		BattleActorInfo battleActorInfo = UpdateBattleActorInfo(_1);
-		Singleton<EventManager>.Instance._0024sNb(EventID.Formation_FaBaoActorAdd, battleActorInfo);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Formation_FaBaoActorAdd, battleActorInfo);
 	}
 
 	private void OnFaBaoActorFormationRemove(BattleActorFaBao _1)
 	{
 		BattleActorInfo battleActorInfo = UpdateBattleActorInfo(_1);
-		Singleton<EventManager>.Instance._0024sNb(EventID.Formation_FaBaoActorRemove, battleActorInfo);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Formation_FaBaoActorRemove, battleActorInfo);
 	}
 
 	private void OnReinforceActorFormationSetup(ControllerId _1, int _1, int _1, int _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_ReinforceActorChange, _1, EBattleEventID.ReInforceActorFormationSetup);
+		Singleton<EventManager>.Instance._0024wNb(EventID.Formation_ReinforceActorChange, _1, EBattleEventID.ReInforceActorFormationSetup);
 	}
 
 	private void OnReinforceActorFormationRemove(ControllerId _1, int _1, int _1, int _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_ReinforceActorChange, _1, EBattleEventID.ReInforceActorFormationRemove);
+		Singleton<EventManager>.Instance._0024wNb(EventID.Formation_ReinforceActorChange, _1, EBattleEventID.ReInforceActorFormationRemove);
 	}
 
 	private void OnReinforceActorFormationMove(ControllerId _1, int _1, int _1, int _1, int _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_ReinforceActorChange, _1, EBattleEventID.ReInforceActorFormationMove);
+		Singleton<EventManager>.Instance._0024wNb(EventID.Formation_ReinforceActorChange, _1, EBattleEventID.ReInforceActorFormationMove);
 	}
 
 	private BattleActorInfo UpdateBattleActorInfo(BattleActorBase _1)

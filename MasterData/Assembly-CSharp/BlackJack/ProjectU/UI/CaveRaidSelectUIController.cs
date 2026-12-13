@@ -139,7 +139,7 @@ public class CaveRaidSelectUIController : UIControllerBase
 			if (caveRaidSelectTrailItemUIController.info != null)
 			{
 				bool flag = caveRaidSelectTrailItemUIController.info == _1;
-				MountainSeasonState mountainSeasonState = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024CTd() : MountainSeasonState.NotStart);
+				MountainSeasonState mountainSeasonState = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024Myd() : MountainSeasonState.NotStart);
 				m_trainItemCtrlList.get_Item(i).Select(flag);
 				m_trainItemCtrlList.get_Item(i).RefreshRunningState(mountainSeasonState, flag);
 			}
@@ -205,7 +205,7 @@ public class CaveRaidSelectUIController : UIControllerBase
 	{
 		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext)
 		{
-			TimeSpan timeSpan = projectUPlayerContext.GamePlayer._0024RtD() - projectUPlayerContext.GetCurrServerTime();
+			TimeSpan timeSpan = projectUPlayerContext.GamePlayer._0024jYD() - projectUPlayerContext.GetCurrServerTime();
 			int num = (int)timeSpan.TotalSeconds;
 			if (m_leftSec != num)
 			{

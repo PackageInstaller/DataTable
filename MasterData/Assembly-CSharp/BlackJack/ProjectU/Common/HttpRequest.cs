@@ -16,9 +16,9 @@ public class HttpRequest
 
 	public UnityWebRequest mWebRequest;
 
-	private int _0024wVA;
+	private int _0024nXA;
 
-	public void _0024oob(RequestType _1, string _1, int _1, List<IMultipartFormSection> _1 = null)
+	public void _0024Rob(RequestType _1, string _1, int _1, List<IMultipartFormSection> _1 = null)
 	{
 		switch (_1)
 		{
@@ -32,17 +32,17 @@ public class HttpRequest
 			mWebRequest = UnityWebRequest.Post(_1, _1);
 			break;
 		}
-		_0024wVA = _1;
+		_0024nXA = _1;
 	}
 
-	public IEnumerator _0024Oob(Action<UnityWebRequest> _1, Action<UnityWebRequest> _1 = null)
+	public IEnumerator _0024sob(Action<UnityWebRequest> _1, Action<UnityWebRequest> _1 = null)
 	{
 		if (mWebRequest == null)
 		{
 			Debug.Log("WebRequest initialise error, should CreateRequest first!");
 			yield break;
 		}
-		mWebRequest.timeout = _0024wVA;
+		mWebRequest.timeout = _0024nXA;
 		yield return mWebRequest.SendWebRequest();
 		if (mWebRequest.isNetworkError || mWebRequest.isHttpError || !string.IsNullOrEmpty(mWebRequest.error))
 		{
@@ -55,6 +55,6 @@ public class HttpRequest
 		}
 		mWebRequest.Dispose();
 		mWebRequest = null;
-		MonoSingleton<HttpManager>.Instance._0024nob(this);
+		MonoSingleton<HttpManager>.Instance._0024Qob(this);
 	}
 }

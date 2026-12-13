@@ -179,20 +179,20 @@ public class DelegateActorListUIController : UIControllerBase
 		switch (m_sortType)
 		{
 		case ESortType.Quality:
-			m_sortText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Rarity);
+			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Rarity);
 			m_actorIdList.Sort(OnSortByQuality);
 			break;
 		case ESortType.Condition:
-			m_sortText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Delegate_ConditionFit);
+			m_sortText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Delegate_ConditionFit);
 			m_actorIdList.Sort(OnSortByCondition);
 			actionAfterSortByCondition?.Invoke(m_actorIdList);
 			break;
 		case ESortType.BattlePowerDown:
-			m_sortText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Power));
+			m_sortText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Power));
 			m_actorIdList.Sort(OnSortByPowerDown);
 			break;
 		case ESortType.BattlePowerUp:
-			m_sortText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Power));
+			m_sortText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Power));
 			m_actorIdList.Sort(OnSortByPowerUp);
 			break;
 		case ESortType.Max:
@@ -203,12 +203,12 @@ public class DelegateActorListUIController : UIControllerBase
 	private int OnSortByQuality(int _1, int _1)
 	{
 		GamePlayer obj = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
-		IStaticActor staticActor = obj._0024ahD(_1);
-		IStaticActor staticActor2 = obj._0024ahD(_1);
+		IStaticActor staticActor = obj._0024qmD(_1);
+		IStaticActor staticActor2 = obj._0024qmD(_1);
 		if (m_isMissionOfCharacterFregment)
 		{
-			int num = staticActor._0024FbC();
-			int num2 = staticActor2._0024FbC();
+			int num = staticActor._0024BFC();
+			int num2 = staticActor2._0024BFC();
 			if (num == 6 && num2 != 6)
 			{
 				return 1;
@@ -218,12 +218,12 @@ public class DelegateActorListUIController : UIControllerBase
 				return -1;
 			}
 		}
-		int num3 = (int)staticActor2._0024IbC();
+		int num3 = (int)staticActor2._0024EFC();
 		if (CharacterUtil.IsURLCollectionChr(_1))
 		{
 			num3++;
 		}
-		int num4 = (int)staticActor._0024IbC();
+		int num4 = (int)staticActor._0024EFC();
 		if (CharacterUtil.IsURLCollectionChr(_1))
 		{
 			num4++;
@@ -242,10 +242,10 @@ public class DelegateActorListUIController : UIControllerBase
 		IStaticActor staticActor2 = null;
 		if (m_isMissionOfCharacterFregment)
 		{
-			staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-			staticActor2 = GameStaticVar.gamePlayer._0024ahD(_1);
-			int num = staticActor._0024FbC();
-			int num2 = staticActor2._0024FbC();
+			staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			staticActor2 = GameStaticVar.gamePlayer._0024qmD(_1);
+			int num = staticActor._0024BFC();
+			int num2 = staticActor2._0024BFC();
 			if (num == 6 && num2 != 6)
 			{
 				return 1;
@@ -263,8 +263,8 @@ public class DelegateActorListUIController : UIControllerBase
 			num3 = funcOnCalcActorConditionFit(_1, arg2: true).CompareTo(value2);
 			if (num3 == 0)
 			{
-				IStaticActor staticActor3 = ((staticActor != null) ? staticActor : GameStaticVar.gamePlayer._0024ahD(_1));
-				num3 = ((staticActor2 != null) ? staticActor2 : GameStaticVar.gamePlayer._0024ahD(_1))._0024GfC().CompareTo(staticActor3._0024GfC());
+				IStaticActor staticActor3 = ((staticActor != null) ? staticActor : GameStaticVar.gamePlayer._0024qmD(_1));
+				num3 = ((staticActor2 != null) ? staticActor2 : GameStaticVar.gamePlayer._0024qmD(_1))._0024dJC().CompareTo(staticActor3._0024dJC());
 				if (num3 == 0)
 				{
 					num3 = _1.CompareTo(_1);
@@ -280,10 +280,10 @@ public class DelegateActorListUIController : UIControllerBase
 		{
 			return 0;
 		}
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(_1);
-		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024ahD(_1);
-		int num = staticActor?._0024GfC() ?? 0;
-		return (staticActor2?._0024GfC() ?? 0) - num;
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1);
+		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024qmD(_1);
+		int num = staticActor?._0024dJC() ?? 0;
+		return (staticActor2?._0024dJC() ?? 0) - num;
 	}
 
 	private int OnSortByPowerDown(int _1, int _1)
@@ -292,10 +292,10 @@ public class DelegateActorListUIController : UIControllerBase
 		{
 			return 0;
 		}
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(_1);
-		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024ahD(_1);
-		int num = staticActor?._0024GfC() ?? 0;
-		int num2 = staticActor2?._0024GfC() ?? 0;
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1);
+		IStaticActor staticActor2 = projectUPlayerContext.GamePlayer._0024qmD(_1);
+		int num = staticActor?._0024dJC() ?? 0;
+		int num2 = staticActor2?._0024dJC() ?? 0;
 		return num - num2;
 	}
 }

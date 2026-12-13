@@ -12,12 +12,12 @@ public abstract class PlayerBasicInfoDataSectionBase : DataSection
 
 	public PlayerBasicRedPointInfo m_redPointInfo;
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_BasicInfo;
 	}
 
-	public void _0024Lrc(PlayerBasicInfo _1)
+	public void _0024GVc(PlayerBasicInfo _1)
 	{
 		m_playerBasicInfo = _1;
 	}

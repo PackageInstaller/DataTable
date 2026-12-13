@@ -64,7 +64,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff256StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff256StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff256StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), 256.ToString(), 128.ToString())}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), 256.ToString(), 128.ToString())}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff256BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff256StartDateTime);
 			break;
@@ -72,7 +72,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff128StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff128StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff128StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), 128.ToString(), 64.ToString())}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), 128.ToString(), 64.ToString())}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff128BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff128StartDateTime);
 			break;
@@ -80,7 +80,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff64StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff64StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff64StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), 64.ToString(), 32.ToString())}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), 64.ToString(), 32.ToString())}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff64BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff64StartDateTime);
 			break;
@@ -88,7 +88,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff32StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff32StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff32StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), 32.ToString(), 16.ToString())}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), 32.ToString(), 16.ToString())}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff32BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff32StartDateTime);
 			break;
@@ -96,7 +96,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff16StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff16StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff16StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), 16.ToString(), 8.ToString())}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), 16.ToString(), 8.ToString())}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff16BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff16StartDateTime);
 			break;
@@ -104,7 +104,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff8StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff8StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff8StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), 8.ToString(), 4.ToString())}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), 8.ToString(), 4.ToString())}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff8BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff8StartDateTime);
 			break;
@@ -112,7 +112,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff4StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff4StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff4StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOff4)}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOff4)}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff4BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff4StartDateTime);
 			break;
@@ -120,7 +120,7 @@ public class ArenaKnockoutsInfoItemUIController : UIControllerBase
 			num = m_arenaSeasonInfo.PlayOff2StartDateTime.Month;
 			num2 = m_arenaSeasonInfo.PlayOff2StartDateTime.Day;
 			text = m_arenaSeasonInfo.PlayOff2StartDateTime.ToString("HH:mm");
-			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOff2)}";
+			text2 = $"S{ArenaKnockoutsHelper.GetSeasonShowId(m_seasonId).ToString()}-{ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOff2)}";
 			text3 = ArenaKnockoutsHelper.GetCompetitionTypeDes(m_arenaSeasonInfo.PlayOff2BattlesNumber);
 			text4 = GetUIState(m_arenaSeasonInfo.PlayOff2StartDateTime);
 			break;

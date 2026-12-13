@@ -79,8 +79,8 @@ public class AchievementItemUIController : UIControllerBase, IBattleResultProces
 		m_buffBtn.gameObject.SetActiveSafely(_1: false);
 		m_attachItemRoot.SetActiveSafely(_1: false);
 		m_config = _1;
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		if (_1)
 		{
 			m_buffBtn.gameObject.SetActiveSafely(_1: true);

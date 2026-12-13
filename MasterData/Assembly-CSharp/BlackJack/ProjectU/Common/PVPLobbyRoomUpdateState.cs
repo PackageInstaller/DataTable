@@ -6,49 +6,49 @@ namespace BlackJack.ProjectU.Common;
 public class PVPLobbyRoomUpdateState
 {
 	[CompilerGenerated]
-	private int _0024lMA;
+	private int _0024VnA;
 
 	[CompilerGenerated]
-	private ulong _0024LMA;
+	private ulong _0024wnA;
 
 	[CompilerGenerated]
-	private PVPLobbyRoomState _0024mMA;
+	private PVPLobbyRoomState _0024WnA;
 
 	[CompilerGenerated]
-	private string _0024MMA;
+	private string _0024xnA;
 
 	[CompilerGenerated]
-	private ulong _0024nMA;
+	private ulong _0024XnA;
 
 	[CompilerGenerated]
-	private bool _0024NMA;
+	private bool _0024ynA;
 
 	[CompilerGenerated]
-	private Dictionary<string, bool> _0024oMA;
+	private Dictionary<string, bool> _0024YnA;
 
 	[CompilerGenerated]
-	private PVPLobbyRoomInitInfo _0024OMA;
+	private PVPLobbyRoomInitInfo _0024znA;
 
 	[CompilerGenerated]
-	private string _0024pMA;
+	private string _0024ZnA;
 
 	[CompilerGenerated]
-	private PVPLobbyRoomPlayerBaseInfo _0024PMA;
+	private PVPLobbyRoomPlayerBaseInfo _0024aNA;
 
 	[CompilerGenerated]
-	private List<string> _0024qMA;
+	private List<string> _0024ANA;
 
 	public int RoomId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lMA;
+			return _0024VnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lMA = value;
+			_0024VnA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024LMA;
+			return _0024wnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LMA = value;
+			_0024wnA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024mMA;
+			return _0024WnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mMA = value;
+			_0024WnA = value;
 		}
 	}
 
@@ -85,12 +85,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024MMA;
+			return _0024xnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MMA = value;
+			_0024xnA = value;
 		}
 	}
 
@@ -99,12 +99,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024nMA;
+			return _0024XnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nMA = value;
+			_0024XnA = value;
 		}
 	}
 
@@ -113,12 +113,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024NMA;
+			return _0024ynA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NMA = value;
+			_0024ynA = value;
 		}
 	}
 
@@ -127,12 +127,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024oMA;
+			return _0024YnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oMA = value;
+			_0024YnA = value;
 		}
 	}
 
@@ -141,12 +141,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024OMA;
+			return _0024znA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OMA = value;
+			_0024znA = value;
 		}
 	}
 
@@ -155,12 +155,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024pMA;
+			return _0024ZnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pMA = value;
+			_0024ZnA = value;
 		}
 	}
 
@@ -169,12 +169,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024PMA;
+			return _0024aNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PMA = value;
+			_0024aNA = value;
 		}
 	}
 
@@ -183,12 +183,12 @@ public class PVPLobbyRoomUpdateState
 		[CompilerGenerated]
 		get
 		{
-			return _0024qMA;
+			return _0024ANA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qMA = value;
+			_0024ANA = value;
 		}
 	}
 

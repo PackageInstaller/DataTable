@@ -248,7 +248,7 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public static ConfigDataSelfBuildSectOrganLevelInfo GetOrganLevelInfoByIdLevel(int _1, int _1)
 	{

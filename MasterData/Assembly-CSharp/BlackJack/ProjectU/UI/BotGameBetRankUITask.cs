@@ -128,7 +128,7 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_entryId = GameStaticVar.gamePlayer._0024tfD();
+			m_entryId = GameStaticVar.gamePlayer._0024RkD();
 		}
 	}
 
@@ -139,15 +139,15 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 		{
 		case "BringWealth":
 		{
-			string text2 = RankingListHelper._0024vkb(RankingListType.RankingListType_BotGameBotPointLS, m_entryId);
-			RankingListInfo rankingListInfo2 = GameStaticVar.gamePlayer._0024BUd(text2);
+			string text2 = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameBotPointLS, m_entryId);
+			RankingListInfo rankingListInfo2 = GameStaticVar.gamePlayer._0024Lzd(text2);
 			m_mainCtrl.UpdateBringWealthRank(rankingListInfo2, m_userRanksDic);
 			break;
 		}
 		case "SpendWealth":
 		{
-			string text = RankingListHelper._0024vkb(RankingListType.RankingListType_BotGameBotDistributeLS, m_entryId);
-			RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+			string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameBotDistributeLS, m_entryId);
+			RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 			m_mainCtrl.UpdateSpendWealthRank(rankingListInfo);
 			break;
 		}
@@ -208,7 +208,7 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 	private void OnRankingListItemClick(UserSummary _1)
 	{
 		Debug.Log("BotGameBetRankUITask.OnRankingListItemClick");
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
@@ -243,8 +243,8 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 			}
 			return;
 		}
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_BotGameBotPointLS, _1);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameBotPointLS, _1);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
 			if (_1 != null)

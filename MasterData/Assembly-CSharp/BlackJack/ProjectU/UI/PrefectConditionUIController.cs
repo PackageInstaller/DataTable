@@ -35,15 +35,15 @@ public class PrefectConditionUIController : UIControllerBase
 			return;
 		}
 		m_mainUIState.SetToUIStateExtra("Normal", true);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_StageClear);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StageClear);
 		m_condition1.text = text;
 		if (_1.StarTurnMax > 0)
 		{
-			m_condition2.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarTurnMax), _1.StarTurnMax);
+			m_condition2.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarTurnMax), _1.StarTurnMax);
 		}
 		if (_1.StarDeadMax >= 0)
 		{
-			m_condition3.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarDeadMax), _1.StarDeadMax);
+			m_condition3.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarDeadMax), _1.StarDeadMax);
 		}
 		m_conditionRoot2.SetActiveSafely(_1.StarTurnMax > 0);
 		m_conditionRoot3.SetActiveSafely(_1.StarDeadMax >= 0);

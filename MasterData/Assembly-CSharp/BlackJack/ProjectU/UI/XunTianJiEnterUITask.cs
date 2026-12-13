@@ -49,8 +49,8 @@ public class XunTianJiEnterUITask : UITask
 			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(key);
 			if (configDataUnrealSeaSetting != null)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(configDataUnrealSeaSetting.ActivityID);
-				if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
+				if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 				{
 					return true;
 				}
@@ -63,7 +63,7 @@ public class XunTianJiEnterUITask : UITask
 	{
 		int  = 0;
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024MXd(30200, out , out _2);
+		GameStaticVar.gamePlayer._0024WcD(30200, out , out _2);
 		if ( != 0)
 		{
 			return (float)_2 / (float);
@@ -74,7 +74,7 @@ public class XunTianJiEnterUITask : UITask
 	public static bool IsOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
 		{
 			if (_1)
 			{
@@ -202,13 +202,13 @@ public class XunTianJiEnterUITask : UITask
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
 		if (ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(_1) != null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(configDataUnrealSeaSetting.ActivityID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
 			if (iLBOperationalActivityBase == null)
 			{
 				UnRealSeaManualUITask_V5.StartUITask(configDataUnrealSeaSetting.ActivityID, 0, m_currIntent);
 				Pause();
 			}
-			else if (!iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+			else if (!iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}

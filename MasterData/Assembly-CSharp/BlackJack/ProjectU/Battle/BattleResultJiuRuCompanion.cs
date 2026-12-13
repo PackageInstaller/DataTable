@@ -15,7 +15,7 @@ public class BattleResultJiuRuCompanion : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
 		ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_levelId);
 	}
 

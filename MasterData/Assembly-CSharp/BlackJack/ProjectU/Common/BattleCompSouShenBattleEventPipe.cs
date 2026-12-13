@@ -4,28 +4,28 @@ public class BattleCompSouShenBattleEventPipe(IBattleCompOwner _1) : BattleCompB
 {
 	protected SouShenBattleEventPipe m_pipe = new SouShenBattleEventPipe();
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		m_pipe._0024xLA(m_owner._0024ZyC());
+		m_pipe._0024BmA(m_owner._0024Bdd());
 		return true;
 	}
 
-	public void _0024WsC(ISouShenBattleEventListener _1)
+	public void _0024zWC(ISouShenBattleEventListener _1)
 	{
-		m_pipe._0024xLA(_1);
+		m_pipe._0024BmA(_1);
 	}
 
-	public void _0024xsC(ISouShenBattleEventListener _1)
+	public void _0024ZWC(ISouShenBattleEventListener _1)
 	{
-		m_pipe._0024XLA(_1);
+		m_pipe._0024cmA(_1);
 	}
 
-	public void _0024XsC(BattleEvent _1)
+	public void _0024axC(BattleEvent _1)
 	{
-		m_pipe._0024yLA(_1);
+		m_pipe._0024CmA(_1);
 	}
 }

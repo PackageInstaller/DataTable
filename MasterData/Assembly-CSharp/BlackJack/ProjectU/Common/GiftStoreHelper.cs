@@ -8,9 +8,9 @@ namespace BlackJack.ProjectU.Common;
 
 public static class GiftStoreHelper
 {
-	private static int _0024rhA;
+	private static int _0024uhA;
 
-	public static int _0024BIb(int _1, List<int> _1, List<ItemInfo> _1)
+	public static int _0024eIb(int _1, List<int> _1, List<ItemInfo> _1)
 	{
 		ConfigDataCollectionParamInfo configDataCollectionParamInfo = ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(_1);
 		if (configDataCollectionParamInfo == null)
@@ -34,7 +34,7 @@ public static class GiftStoreHelper
 		return 0;
 	}
 
-	public static int _0024cIb(int _1, string _1, out GiftStoreCollectionItemCustomParams _1, List<ItemInfo> _1 = null)
+	public static int _0024EIb(int _1, string _1, out GiftStoreCollectionItemCustomParams _1, List<ItemInfo> _1 = null)
 	{
 		_1 = null;
 		try
@@ -49,15 +49,15 @@ public static class GiftStoreHelper
 		{
 			return 7117;
 		}
-		return _0024BIb(_1, _1.SelectIndexes, _1);
+		return _0024eIb(_1, _1.SelectIndexes, _1);
 	}
 
-	public static long _0024CIb()
+	public static long _0024fIb()
 	{
-		return _0024dIb(Interlocked.Increment(ref _0024rhA));
+		return _0024FIb(Interlocked.Increment(ref _0024uhA));
 	}
 
-	private static long _0024dIb(int _1)
+	private static long _0024FIb(int _1)
 	{
 		uint num = Convert.ToUInt32(_1);
 		return (long)((((Convert.ToUInt64(DateTime.Now.Ticks) >> 24) & 0xFFFFFFFFFFFFL) << 17) | (num & 0x1FFFF));

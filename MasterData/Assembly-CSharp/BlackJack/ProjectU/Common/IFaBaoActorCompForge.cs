@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IFaBaoActorCompForge : ICommonActorComp, IFaBaoActorForge
 {
-	bool _0024iKd();
+	bool _0024lpd();
 }

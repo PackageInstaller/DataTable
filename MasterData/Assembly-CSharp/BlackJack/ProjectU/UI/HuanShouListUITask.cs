@@ -113,9 +113,9 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 			m_mainCtrl.EventOnEmptyItemClick += MainCtrlOnEventOnEmptyItemClick;
 			m_mainCtrl.EventOnplateClickl += MainCtrlOnEventOnplateClickl;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.HuanShou_ChgName, OnNameChg);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_ChgName, OnNameChg);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -126,9 +126,9 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 			m_mainCtrl.EventOnEmptyItemClick -= MainCtrlOnEventOnEmptyItemClick;
 			m_mainCtrl.EventOnplateClickl -= MainCtrlOnEventOnplateClickl;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.HuanShou_ChgName, OnNameChg);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_ChgName, OnNameChg);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -149,7 +149,7 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 			}
 		}
 		m_prefabInstances.Clear();
-		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024WXD();
+		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024Ude();
 		if (m_uiType == E_HuanShouType.List)
 		{
 			m_prefabInstances.AddRange(list);
@@ -158,15 +158,15 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 		{
 			foreach (SBSectHuanShouPrefabInstance item2 in list)
 			{
-				if (item2 != null && item2._0024zEc())
+				if (item2 != null && item2._0024Yhc())
 				{
 					m_prefabInstances.Add(item2);
 				}
 			}
 		}
 		m_planInfos.Clear();
-		List<SBSectHuanShouCrystalPlanInfo> list2 = GameStaticVar.gamePlayer._0024wXD();
-		m_planInfos = list2.FindAll((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo?._0024vlb() ?? false);
+		List<SBSectHuanShouCrystalPlanInfo> list2 = GameStaticVar.gamePlayer._0024ude();
+		m_planInfos = list2.FindAll((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo?._0024Ylb() ?? false);
 	}
 
 	protected override void UpdateView()
@@ -185,7 +185,7 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 		{
 			ResetIntent();
 			Pause();
-			Singleton<EventManager>.Instance._0024RNb(EventID.HuanShou_CloseInBattle);
+			Singleton<EventManager>.Instance._0024vNb(EventID.HuanShou_CloseInBattle);
 		}
 		else if (HuanShouUtils.GetEmptyPlateNum() > 0)
 		{
@@ -212,10 +212,10 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 			return;
 		}
 		SBSectHuanShouPrefabInstance huanShouInfo = m_mainCtrl.m_curItem.m_huanShouInfo;
-		int idx = m_mainCtrl.m_curItem.m_huanShouInfo._0024Ege();
+		int idx = m_mainCtrl.m_curItem.m_huanShouInfo._0024Qme();
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			HuanShouJieJinUITask.StartUITask(m_currIntent, HuanShouJieJinUITask.E_JieJinUIType.JinPan, idx, m_uiType, huanShouInfo._0024YEc(), () =>
+			HuanShouJieJinUITask.StartUITask(m_currIntent, HuanShouJieJinUITask.E_JieJinUIType.JinPan, idx, m_uiType, huanShouInfo._0024yhc(), () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(HuanShouJieJinUITask));
 			});
@@ -229,17 +229,17 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 		{
 			return;
 		}
-		if (m_mainCtrl.HuanShouPrefabIns == null || m_mainCtrl.HuanShouPrefabIns._0024fge() == 0)
+		if (m_mainCtrl.HuanShouPrefabIns == null || m_mainCtrl.HuanShouPrefabIns._0024rme() == 0)
 		{
-			int num = ((m_mainCtrl.m_curItem.m_huanShouInfo._0024Ege() >= 0) ? m_mainCtrl.m_curItem.m_huanShouInfo._0024Ege() : 0);
+			int num = ((m_mainCtrl.m_curItem.m_huanShouInfo._0024Qme() >= 0) ? m_mainCtrl.m_curItem.m_huanShouInfo._0024Qme() : 0);
 			HuanShouJieJinPanChooseUITask.StartTask(m_currIntent, num);
 			return;
 		}
 		SBSectHuanShouPrefabInstance huanShouInfo = m_mainCtrl.m_curItem.m_huanShouInfo;
-		int idx = huanShouInfo._0024Ege();
+		int idx = huanShouInfo._0024Qme();
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			HuanShouJieJinUITask.StartUITask(m_currIntent, HuanShouJieJinUITask.E_JieJinUIType.JinPan, idx, m_uiType, huanShouInfo._0024YEc(), () =>
+			HuanShouJieJinUITask.StartUITask(m_currIntent, HuanShouJieJinUITask.E_JieJinUIType.JinPan, idx, m_uiType, huanShouInfo._0024yhc(), () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(HuanShouJieJinUITask));
 			});
@@ -266,7 +266,7 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 		}
 		else
 		{
-			HuanShouGrowUpUITask.StartUITask(m_currIntent, curItem.m_huanShouInfo._0024ege());
+			HuanShouGrowUpUITask.StartUITask(m_currIntent, curItem.m_huanShouInfo._0024qme());
 		}
 	}
 
@@ -291,7 +291,7 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 
 	private void OnChooseBtn(UIControllerBase _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.HuanShou_SaveChoose, m_mainCtrl.m_curItem.m_huanShouInfo);
+		Singleton<EventManager>.Instance._0024VNb(EventID.HuanShou_SaveChoose, m_mainCtrl.m_curItem.m_huanShouInfo);
 		Pause();
 	}
 
@@ -302,7 +302,7 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 
 	private void OnSwitchCb(UIControllerBase _1)
 	{
-		HuanShouInfoUITask.StartUITask(m_currIntent, m_mainCtrl.m_curItem.m_huanShouInfo._0024YEc());
+		HuanShouInfoUITask.StartUITask(m_currIntent, m_mainCtrl.m_curItem.m_huanShouInfo._0024yhc());
 	}
 
 	private void OnLeftCb(UIControllerBase _1)
@@ -317,8 +317,8 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 
 	private void OnNextPlateChg(bool _1)
 	{
-		int num = m_mainCtrl.HuanShouPrefabIns._0024YEc();
-		int planIdx = m_mainCtrl.HuanShouPrefabIns._0024Ege();
+		int num = m_mainCtrl.HuanShouPrefabIns._0024yhc();
+		int planIdx = m_mainCtrl.HuanShouPrefabIns._0024Qme();
 		int num2 = m_planInfos.FindIndex((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo.PlanIdx == planIdx);
 		num2 = ((!_1) ? (--num2) : (++num2));
 		if (num2 < 0 || num2 >= m_planInfos.Count)
@@ -389,9 +389,9 @@ public class HuanShouListUITask(string _1) : UITask(typeof(HuanShouListUITask).N
 			Debug.LogError("~~ChgCryPlan, index is not zero!!!");
 			return;
 		}
-		int prefabIdx = _1._0024YEc();
-		SBSectHuanShouPrefabChangeCrystalPlanNetTask sBSectHuanShouPrefabChangeCrystalPlanNetTask = new SBSectHuanShouPrefabChangeCrystalPlanNetTask(_1._0024YEc(), HuanShouUtils.GetValidPlanIdx());
-		_1._0024fge();
+		int prefabIdx = _1._0024yhc();
+		SBSectHuanShouPrefabChangeCrystalPlanNetTask sBSectHuanShouPrefabChangeCrystalPlanNetTask = new SBSectHuanShouPrefabChangeCrystalPlanNetTask(_1._0024yhc(), HuanShouUtils.GetValidPlanIdx());
+		_1._0024rme();
 		sBSectHuanShouPrefabChangeCrystalPlanNetTask.EventOnStop += (Task task) =>
 		{
 			SBSectHuanShouPrefabChangeCrystalPlanNetTask sBSectHuanShouPrefabChangeCrystalPlanNetTask2 = task as SBSectHuanShouPrefabChangeCrystalPlanNetTask;

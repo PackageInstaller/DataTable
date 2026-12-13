@@ -306,13 +306,13 @@ public class BotGameBetListUITask(string _1) : UITask(typeof(BotGameBetListUITas
 	private void OnStoreButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("BotGameBetListUITask.OnStoreButtonClickButtonClick");
-		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
+		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
 		if (list.Count == 0)
 		{
 			Debug.LogError("in OnStoreButtonClickButtonClick,, OperationalActivityType_BaoQingTian isnull ");
 			return;
 		}
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024dCe());
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024pIe());
 		if (!storeId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");

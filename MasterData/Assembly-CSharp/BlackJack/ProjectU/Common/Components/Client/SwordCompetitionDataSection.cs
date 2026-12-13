@@ -12,7 +12,7 @@ public class SwordCompetitionDataSection : SwordCompetitionDataSectionBase, ICli
 		SwordCompetitionDataSectionNtf swordCompetitionDataSectionNtf = _1 as SwordCompetitionDataSectionNtf;
 		foreach (ProSwordCompetitionChapterInfo chapterInfo in swordCompetitionDataSectionNtf.ChapterInfos)
 		{
-			ChapterInfos.Add(PBTransformer._0024WEB(chapterInfo));
+			ChapterInfos.Add(PBTransformer._0024kfB(chapterInfo));
 		}
 		SelectedChapter = swordCompetitionDataSectionNtf.SelectedChapter;
 	}

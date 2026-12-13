@@ -9,17 +9,17 @@ public abstract class ActorBufEffectTargetsCollectorBySelfForSpecialTarget : Act
 	{
 	}
 
-	protected override IEnumerable<BattleActorChar> _0024AhC()
+	protected override IEnumerable<BattleActorChar> _0024xlC()
 	{
-		List<BattleActorChar> list = m_buf._0024El()._0024oqC();
+		List<BattleActorChar> list = m_buf._0024El()._0024QUC();
 		foreach (BattleActorChar item in list)
 		{
-			if (_0024DhC(item))
+			if (_0024aLC(item))
 			{
 				yield return item;
 			}
 		}
 	}
 
-	protected abstract bool _0024DhC(BattleActorChar _1);
+	protected abstract bool _0024aLC(BattleActorChar _1);
 }

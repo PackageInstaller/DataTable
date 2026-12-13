@@ -197,15 +197,15 @@ public class FlopGameTalentTreeDetailUICtrl : UIControllerBase
 	{
 		FacultyId = _1?.ID ?? 0;
 		FacultyCfg = _1;
-		Level = GameStaticVar.gamePlayer._0024qWD(FacultyId);
+		Level = GameStaticVar.gamePlayer._0024Hce(FacultyId);
 		FacultyLevelCfg = _1.GetLevelCfg(Level);
 		NextLevel = Level + 1;
 		FacultyNextLevelCfg = _1.GetLevelCfg(NextLevel);
-		MaxLevel = GameStaticVar.gamePlayer._0024BYd(FacultyCfg);
+		MaxLevel = GameStaticVar.gamePlayer._0024LdD(FacultyCfg);
 		bool flag = !_1.LevelConfs.IsNullOrEmpty();
-		bool flag2 = FacultyNextLevelCfg == null || GameStaticVar.gamePlayer._0024cYd(FacultyNextLevelCfg);
-		bool flag3 = GameStaticVar.gamePlayer._0024rWD(FacultyId);
-		bool flag4 = FacultyNextLevelCfg != null && GameStaticVar.gamePlayer._0024ucD(FacultyNextLevelCfg.NeedItems);
+		bool flag2 = FacultyNextLevelCfg == null || GameStaticVar.gamePlayer._0024mdD(FacultyNextLevelCfg);
+		bool flag3 = GameStaticVar.gamePlayer._0024Ice(FacultyId);
+		bool flag4 = FacultyNextLevelCfg != null && GameStaticVar.gamePlayer._0024ShD(FacultyNextLevelCfg.NeedItems);
 		string text = "Normal";
 		if (!flag)
 		{
@@ -235,7 +235,7 @@ public class FlopGameTalentTreeDetailUICtrl : UIControllerBase
 
 	public void RefreshLevelEffectDesc(ConfigDataTearlessGateFacultyInfo _1, ConfigDataTearlessGateFacultyLevelInfo _1, ConfigDataTearlessGateFacultyLevelInfo _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024rWD(_1.ID);
+		bool flag = GameStaticVar.gamePlayer._0024Ice(_1.ID);
 		m_desc1StateCtrl.SetToUIStateExtra((_1 == null) ? "lock" : "normal");
 		m_txtDesc1.SetTextSafely(_1.GetLocDesc());
 		m_desc2StateCtrl.SetToUIStateExtra("normal");
@@ -254,7 +254,7 @@ public class FlopGameTalentTreeDetailUICtrl : UIControllerBase
 			{
 				string unlockTips = FlopGameTalentTreeHelper.GetUnlockTips1(unlockFacultyLevel);
 				list.Add(unlockTips);
-				list2.Add(GameStaticVar.gamePlayer._0024QWD() >= unlockFacultyLevel);
+				list2.Add(GameStaticVar.gamePlayer._0024ice() >= unlockFacultyLevel);
 			}
 			foreach (KeyValueInfo unlockCond in _1.UnlockConds)
 			{
@@ -262,7 +262,7 @@ public class FlopGameTalentTreeDetailUICtrl : UIControllerBase
 				int value = unlockCond.Value;
 				string unlockTips2 = FlopGameTalentTreeHelper.GetUnlockTips2(ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(key).GetLocName("???"), value);
 				list.Add(unlockTips2);
-				list2.Add(GameStaticVar.gamePlayer._0024qWD(key) >= value);
+				list2.Add(GameStaticVar.gamePlayer._0024Hce(key) >= value);
 			}
 			if (list.IsNullOrEmpty())
 			{
@@ -300,7 +300,7 @@ public class FlopGameTalentTreeDetailUICtrl : UIControllerBase
 			BagItem bagItem = null;
 			try
 			{
-				bagItem = GameStaticVar.gamePlayer._0024vcD<BagItem>(itemType, itemId);
+				bagItem = GameStaticVar.gamePlayer._0024ThD<BagItem>(itemType, itemId);
 			}
 			catch (IndexOutOfRangeException ex)
 			{

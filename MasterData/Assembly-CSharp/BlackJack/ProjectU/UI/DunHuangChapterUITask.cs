@@ -333,14 +333,14 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 			Debug.LogError("ShowMuralArea uiConfig==null ");
 			return;
 		}
-		m_mainCtrl.m_chapterNametext.text = ConfigDataUtils._0024kGb(dunHuangUIConfig.ChapterNameStrKey);
+		m_mainCtrl.m_chapterNametext.text = ConfigDataUtils._0024MGb(dunHuangUIConfig.ChapterNameStrKey);
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(dunHuangUIConfig.ID);
 		if (((configDataUnrealSeaInfo != null) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId) : null) == null)
 		{
 			Debug.LogError("ShowMuralArea battleSectionConfig==null ");
 			return;
 		}
-		m_mainCtrl.m_levelNameText.text = ConfigDataUtils._0024kGb(dunHuangUIConfig.NameStrKey);
+		m_mainCtrl.m_levelNameText.text = ConfigDataUtils._0024MGb(dunHuangUIConfig.NameStrKey);
 		RefreshLiChengEnengyButton(configDataUnrealSeaInfo);
 	}
 
@@ -351,7 +351,7 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		if (configDataUnrealSeaBattleSectionInfo != null)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID))
+			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
 			{
 				m_mainCtrl.m_energy.SetActiveSafely(_1: true);
 				m_mainCtrl.m_energyValueText.text = configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString();
@@ -376,7 +376,7 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		}
 		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID))
+		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
 		{
 			DunHuangEventListUITask.StartTask(configDataUnrealSeaBattleSectionInfo, OperationalActivityType.OperationalActivityType_DunHuang);
 			return;
@@ -387,7 +387,7 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 
 	public void OnDlgEnd(int _1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(DunHuangHelper.GetActivityInfo()._0024dCe(), _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(DunHuangHelper.GetActivityInfo()._0024pIe(), _1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
@@ -424,7 +424,7 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 	private bool CheckLevel(ConfigDataUnrealSeaInfo _1, bool _1)
 	{
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024yTD(DunHuangHelper.GetActivityInfo()._0024dCe(), _1.ID, out _2))
+		if (GameStaticVar.gamePlayer._0024PzD(DunHuangHelper.GetActivityInfo()._0024pIe(), _1.ID, out _2))
 		{
 			return true;
 		}
@@ -437,16 +437,16 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 				TimeSpan timeSpan = TimeSpan.Zero;
 				if (_1.DaysSinceFuncOpen != 0)
 				{
-					DateTime dateTime = DunHuangHelper.GetActivityInfo()._0024FCe();
-					DateTime dateTime2 = GameStaticVar.gamePlayer._0024Jpd();
+					DateTime dateTime = DunHuangHelper.GetActivityInfo()._0024RIe();
+					DateTime dateTime2 = GameStaticVar.gamePlayer._0024NTd();
 					DateTime dateTime3 = dateTime.AddDays(_1.DaysSinceFuncOpen);
-					DateTime dateTime4 = GameStaticVar.gamePlayer._0024fDD(dateTime3);
+					DateTime dateTime4 = GameStaticVar.gamePlayer._0024DID(dateTime3);
 					if (dateTime2 < dateTime4)
 					{
 						timeSpan = dateTime4 - dateTime2;
 					}
 					string arg = UIUtility.TimeSpanToString(timeSpan);
-					arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
+					arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
 					TipWindowUITask.ShowTipWindow(arg);
 				}
 				break;
@@ -471,18 +471,18 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
 		if (activityInfo != null)
 		{
-			if (activityInfo._0024iCe(GameStaticVar.playerContext.GetCurrServerTime()))
+			if (activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(GameStaticVar.gamePlayer._0024WTD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(GameStaticVar.gamePlayer._0024ozD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
 			}
 			else
 			{
-				new UnRealSeaBattleReqNetTask(activityInfo._0024dCe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(activityInfo._0024pIe(), _1).Start();
 			}
 		}
 	}

@@ -98,7 +98,7 @@ public class UnRealSeaDetailUICtrl_V5 : UIControllerBase
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.CompleteLevel);
-				flag = GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID);
+				flag = GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
 				m_storyItemPool.Deactive();
 				m_battleItemPool.Deactive();
@@ -111,7 +111,7 @@ public class UnRealSeaDetailUICtrl_V5 : UIControllerBase
 						configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo2.Next);
 						continue;
 					}
-					if (configDataUnrealSeaLevelInfo2.PreLevel != null && !GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo2.PreLevel.ID))
+					if (configDataUnrealSeaLevelInfo2.PreLevel != null && !GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo2.PreLevel.ID))
 					{
 						GameObject gameObject = m_noneItemPool.Allocate(out var _);
 						gameObject.SetActiveSafely(_1: true);
@@ -121,11 +121,11 @@ public class UnRealSeaDetailUICtrl_V5 : UIControllerBase
 						{
 							if (configDataUnrealSeaLevelInfo2.PreLevel.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario)
 							{
-								componentInChildren.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_StoryLockTip);
+								componentInChildren.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StoryLockTip);
 							}
 							else
 							{
-								componentInChildren.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelUpTip);
+								componentInChildren.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelUpTip);
 							}
 						}
 					}
@@ -148,7 +148,7 @@ public class UnRealSeaDetailUICtrl_V5 : UIControllerBase
 			m_goText.SetActiveSafely(flag & flag2);
 			m_goText.transform.SetAsLastSibling();
 			m_scrollRect.verticalNormalizedPosition = 1f;
-			m_txtDesc.text = ConfigDataUtils._0024kGb(_1.ScenarioStrKey);
+			m_txtDesc.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
 		}
 		Vector2 anchoredPosition = m_rectTransform.anchoredPosition;
 		anchoredPosition.y = 0f;
@@ -189,11 +189,11 @@ public class UnRealSeaDetailUICtrl_V5 : UIControllerBase
 
 	public static bool HasNewBattle(int _1)
 	{
-		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
+		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
 	}
 
 	public static void ClearNew(int _1)
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaBattle, _1);
 	}
 }

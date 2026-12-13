@@ -28,8 +28,8 @@ public class BattleResultSixXuanXu : BattleResultLocal
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
-			m_levelId = gamePlayer._0024Gfd(0);
-			m_entryId = gamePlayer._0024Gfd(2);
+			m_levelId = gamePlayer._0024IJd(0);
+			m_entryId = gamePlayer._0024IJd(2);
 			m_levelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(m_levelId);
 			m_isChallengeLevel = SixXuanXuUtil.IsChallengeLevel(m_levelInfo);
 		}
@@ -94,11 +94,11 @@ public class BattleResultSixXuanXu : BattleResultLocal
 		{
 			return 0;
 		}
-		string text = ((GameStaticVar.gamePlayer == null) ? string.Empty : GameStaticVar.gamePlayer._0024PeD());
+		string text = ((GameStaticVar.gamePlayer == null) ? string.Empty : GameStaticVar.gamePlayer._0024ojD());
 		if (m_levelInfo != null && m_levelInfo.LevelType == SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE)
 		{
-			return m_collection.statInfo._0024LEb(text);
+			return m_collection.statInfo._0024nEb(text);
 		}
-		return m_collection.statInfo._0024mEb(text);
+		return m_collection.statInfo._0024NEb(text);
 	}
 }

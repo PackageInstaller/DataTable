@@ -124,8 +124,8 @@ public class SixXuanXuRankUITask : UITask
 
 	protected override void UpdateDataCache()
 	{
-		string text = RankingListHelper._0024vkb(m_rankType, m_entryId);
-		m_rankingListInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024BUd(text) : null);
+		string text = RankingListHelper._0024Ykb(m_rankType, m_entryId);
+		m_rankingListInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024Lzd(text) : null);
 	}
 
 	protected override void UpdateView()
@@ -158,7 +158,7 @@ public class SixXuanXuRankUITask : UITask
 		HashSet<int> hashSet = new HashSet<int>();
 		if (GameStaticVar.gamePlayer != null)
 		{
-			IEnumerable<SixXuanXuEntryInfo> enumerable = GameStaticVar.gamePlayer._0024Rwd();
+			IEnumerable<SixXuanXuEntryInfo> enumerable = GameStaticVar.gamePlayer._0024BbD();
 			if (enumerable != null)
 			{
 				foreach (SixXuanXuEntryInfo item in enumerable)
@@ -267,7 +267,7 @@ public class SixXuanXuRankUITask : UITask
 	private void OnRankingListItemClick(int _1)
 	{
 		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankType, _1, m_entryId);
-		if (playerSummaryInfo != null && GameStaticVar.gamePlayer != null && !(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024PeD()))
+		if (playerSummaryInfo != null && GameStaticVar.gamePlayer != null && !(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(playerSummaryInfo, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)

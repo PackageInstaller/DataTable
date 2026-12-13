@@ -18,7 +18,7 @@ public abstract class DataSectionBase
 
 	public ushort ClientCommitedVersion => m_clientCommitedVersion;
 
-	public void _0024jcb(ushort _1, ushort _1)
+	public void _0024Kcb(ushort _1, ushort _1)
 	{
 		m_dbVersion = _1;
 		m_dbVersion = (ushort)((m_dbVersion == 0) ? 1 : m_dbVersion);
@@ -27,7 +27,7 @@ public abstract class DataSectionBase
 		m_dbCommitedVersion = m_dbVersion;
 	}
 
-	public virtual void _0024scd(bool _1 = true)
+	public virtual void _0024uGd(bool _1 = true)
 	{
 		m_dbVersion++;
 		m_dbVersion = (ushort)((m_dbVersion == 0) ? 1 : m_dbVersion);
@@ -38,7 +38,7 @@ public abstract class DataSectionBase
 		}
 	}
 
-	public static ushort _0024Jcb(ushort _1)
+	public static ushort _0024lcb(ushort _1)
 	{
 		if (_1 != ushort.MaxValue)
 		{
@@ -47,32 +47,32 @@ public abstract class DataSectionBase
 		return 1;
 	}
 
-	public virtual void _0024Scd()
+	public virtual void _0024UGd()
 	{
 		m_dbCommitedVersion = m_dbVersion;
 	}
 
-	public void _0024kcb(ushort _1)
+	public void _0024Lcb(ushort _1)
 	{
 		m_clientCommitedVersion = _1;
 	}
 
-	public bool _0024Kcb()
+	public bool _0024mcb()
 	{
 		return true;
 	}
 
-	public void _0024lcb()
+	public void _0024Mcb()
 	{
 		m_clientCommitedVersion = m_clientVersion;
 	}
 
-	public virtual object _0024tcd()
+	public virtual object _0024vGd()
 	{
 		return null;
 	}
 
-	public virtual List<object> _0024Tcd()
+	public virtual List<object> _0024VGd()
 	{
 		return null;
 	}
@@ -81,7 +81,7 @@ public abstract class DataSectionBase
 	{
 	}
 
-	public bool _0024Lcb()
+	public bool _0024ncb()
 	{
 		return m_dbCommitedVersion != m_dbVersion;
 	}

@@ -12,9 +12,9 @@ public class ActorBufActiveCondProbability : ActorBufActiveCondBase
 		_0024Ch = _1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (((IBattleActorCompOwner)_1._0024al())._0024tNC()._0024NAd(10000) < _0024Ch)
+		if (((IBattleActorCompOwner)_1._0024al())._0024qsC()._0024Pfd(10000) < _0024Ch)
 		{
 			return true;
 		}

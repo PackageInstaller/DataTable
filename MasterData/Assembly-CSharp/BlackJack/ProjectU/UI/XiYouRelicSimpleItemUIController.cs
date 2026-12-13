@@ -54,7 +54,7 @@ public class XiYouRelicSimpleItemUIController : UIControllerBase
 
 	public void UpdateView(XiyouRelicInfo _1, bool _1 = true)
 	{
-		UpdateView(_1._0024onb(), _1);
+		UpdateView(_1._0024Rnb(), _1);
 	}
 
 	public void UpdateView(int _1, bool _1 = true)

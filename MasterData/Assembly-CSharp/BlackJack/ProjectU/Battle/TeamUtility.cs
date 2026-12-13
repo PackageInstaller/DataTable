@@ -7,12 +7,12 @@ public static class TeamUtility
 {
 	public static BattleTeamType GetHostTeamType()
 	{
-		return GetHostTeam()?._0024kHA() ?? BattleTeamType.Invalid;
+		return GetHostTeam()?._0024hHA() ?? BattleTeamType.Invalid;
 	}
 
 	public static int GetHostTeamId()
 	{
-		return GetHostTeam()?._0024JHA() ?? (-1);
+		return GetHostTeam()?._0024GHA() ?? (-1);
 	}
 
 	public static BattleTeamBase GetHostTeam()
@@ -45,7 +45,7 @@ public static class TeamUtility
 		{
 			return false;
 		}
-		return _1._0024JHA() == GetHostTeamId();
+		return _1._0024GHA() == GetHostTeamId();
 	}
 
 	public static bool IsHostTeamType(BattleTeamType _1)

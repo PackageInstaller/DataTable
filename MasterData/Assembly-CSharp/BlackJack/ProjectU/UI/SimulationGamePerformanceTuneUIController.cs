@@ -45,7 +45,7 @@ public sealed class SimulationGamePerformanceTuneUIController : UIControllerBase
 	{
 		m_tuneList = _1;
 		SimulationGameInfo simulationGameInfo = SimulationGameUtility.GetSimulationGameInfo();
-		int num = GameStaticVar.gamePlayer._0024LYD(simulationGameInfo, out var _);
+		int num = GameStaticVar.gamePlayer._0024Jee(simulationGameInfo, out var _);
 		m_income.SetTextSafely(string.Format(StringTableId.StringTableId_SimulationGamePerDay.GetString(), "+" + num));
 		RefreshScrollView(_1);
 	}

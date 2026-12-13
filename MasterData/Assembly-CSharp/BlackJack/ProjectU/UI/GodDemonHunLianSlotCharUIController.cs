@@ -58,10 +58,10 @@ public class GodDemonHunLianSlotCharUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra(text);
 		if (_1 != null)
 		{
-			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1._0024gbC()));
-			int num = _1?._0024ReC() ?? 0;
-			m_heroImg.sprite = AssetUtility.GetSprite(_1._0024mGd().GetCharacterCircleHeadIconPath(num));
-			UIUtility.SetCircleRarityImgByCharId(_1._0024QeC(), _1._0024IbC(), m_qualityImg);
+			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1._0024cFC()));
+			int num = _1?._0024NIC() ?? 0;
+			m_heroImg.sprite = AssetUtility.GetSprite(_1._0024Old().GetCharacterCircleHeadIconPath(num));
+			UIUtility.SetCircleRarityImgByCharId(_1._0024MIC(), _1._0024EFC(), m_qualityImg);
 		}
 	}
 

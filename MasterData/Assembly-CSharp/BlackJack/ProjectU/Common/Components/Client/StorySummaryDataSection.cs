@@ -19,10 +19,10 @@ public sealed class StorySummaryDataSection : StorySummaryDataSectionBase, IClie
 	{
 		ClearInitedData();
 		StorySummaryDataSectionNtf storySummaryDataSectionNtf = _1 as StorySummaryDataSectionNtf;
-		_0024jcb((ushort)storySummaryDataSectionNtf.Version, (ushort)storySummaryDataSectionNtf.Version);
+		_0024Kcb((ushort)storySummaryDataSectionNtf.Version, (ushort)storySummaryDataSectionNtf.Version);
 		foreach (ProStorySummaryItemOfClientInfo itemInfo in storySummaryDataSectionNtf.ItemInfos)
 		{
-			StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024vEB(itemInfo);
+			StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024IfB(itemInfo);
 			if (storySummaryItemOfClientInfo != null)
 			{
 				m_entryInfoOfClient.ItemInfos.set_Item(storySummaryItemOfClientInfo.ItemId, storySummaryItemOfClientInfo);

@@ -6,111 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationBattleRecordInfo
 {
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024lgA;
+	private List<CharSimpleInfo> _0024ogA;
 
 	[CompilerGenerated]
-	private List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024LgA;
+	private List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024OgA;
 
 	[CompilerGenerated]
-	private int _0024mgA;
+	private int _0024pgA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024MgA;
+	private Dictionary<int, int> _0024PgA;
 
 	[CompilerGenerated]
-	private int _0024ngA;
+	private int _0024qgA;
 
 	[CompilerGenerated]
-	private int _0024NgA;
+	private int _0024QgA;
 
 	[CompilerGenerated]
-	private int _0024ogA;
+	private int _0024rgA;
 
 	public List<CharSimpleInfo> CharInfos
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024lgA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024lgA = value;
-		}
-	}
-
-	public List<PlayerTeamBattleFormationInfo.ReInforceItem> ReInforceSkills
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024LgA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024LgA = value;
-		}
-	}
-
-	public int Difficulty
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024mgA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024mgA = value;
-		}
-	}
-
-	public Dictionary<int, int> SPCharIds
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024MgA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024MgA = value;
-		}
-	}
-
-	public int Score
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024ngA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024ngA = value;
-		}
-	}
-
-	public int TurnCount
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024NgA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024NgA = value;
-		}
-	}
-
-	public int DiedCharNum
 	{
 		[CompilerGenerated]
 		get
@@ -121,6 +37,90 @@ public class GDTribulationBattleRecordInfo
 		set
 		{
 			_0024ogA = value;
+		}
+	}
+
+	public List<PlayerTeamBattleFormationInfo.ReInforceItem> ReInforceSkills
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024OgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024OgA = value;
+		}
+	}
+
+	public int Difficulty
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024pgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024pgA = value;
+		}
+	}
+
+	public Dictionary<int, int> SPCharIds
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024PgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024PgA = value;
+		}
+	}
+
+	public int Score
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024qgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024qgA = value;
+		}
+	}
+
+	public int TurnCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024QgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024QgA = value;
+		}
+	}
+
+	public int DiedCharNum
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024rgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024rgA = value;
 		}
 	}
 

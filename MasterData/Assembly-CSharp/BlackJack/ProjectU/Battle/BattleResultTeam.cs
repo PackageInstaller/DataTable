@@ -12,12 +12,12 @@ public class BattleResultTeam : BattleResultMultiPlayer
 
 	protected override void OnHandleReturn()
 	{
-		if (GameStaticVar.gamePlayer._0024WSD())
+		if (GameStaticVar.gamePlayer._0024oyD())
 		{
 			TeamInfoGetNetTask teamInfoGetNetTask = new TeamInfoGetNetTask();
 			teamInfoGetNetTask.EventOnStop += delegate
 			{
-				Debug.Log("重新获取队伍" + GameStaticVar.gamePlayer._0024zXd());
+				Debug.Log("重新获取队伍" + GameStaticVar.gamePlayer._0024jCD());
 				base.OnHandleReturn();
 			};
 			teamInfoGetNetTask.Start();

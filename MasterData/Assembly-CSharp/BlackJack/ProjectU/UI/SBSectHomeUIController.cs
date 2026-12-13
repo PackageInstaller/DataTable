@@ -148,13 +148,13 @@ public class SBSectHomeUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
-		m_forceTxt.text = projectUPlayerContext.GamePlayer._0024RyD().ToString();
-		m_prestigeTxt.text = projectUPlayerContext.GamePlayer._0024zyD() + "/" + projectUPlayerContext.GamePlayer._0024YyD();
+		ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
+		m_forceTxt.text = projectUPlayerContext.GamePlayer._0024PDe().ToString();
+		m_prestigeTxt.text = projectUPlayerContext.GamePlayer._0024xDe() + "/" + projectUPlayerContext.GamePlayer._0024WDe();
 		SBSectHomeUIUtil.GetReputationInfo(out var _2, out var _, out var _);
 		ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = SBSectHomeUIUtil.LevelToReputationCnf(_2);
-		m_reputationTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024kGb(configDataSBSectReputationInfo.NameStrKey) : string.Empty, (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024kGb(configDataSBSectReputationInfo.LevelNameStrKey) : "n");
-		m_forceTxt.transform.parent.SetActiveSafely(!SBSectHomeUIUtil.IsOffSeason() && projectUPlayerContext.GamePlayer._0024pyD());
+		m_reputationTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.NameStrKey) : string.Empty, (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.LevelNameStrKey) : "n");
+		m_forceTxt.transform.parent.SetActiveSafely(!SBSectHomeUIUtil.IsOffSeason() && projectUPlayerContext.GamePlayer._0024nDe());
 		m_prestigeTxt.transform.parent.SetActiveSafely(!SBSectHomeUIUtil.IsOffSeason());
 		m_shenshouGuajiBtn.SetActiveSafely(HuanShouHangUpUtil.CanTakeResourcePoint(_1: true));
 		if (m_shenshouGuajiBtn.gameObject.activeSelf)
@@ -163,7 +163,7 @@ public class SBSectHomeUIController : UIControllerBase
 		}
 		SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy);
 		GameObject gameObject = SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy);
-		int num = projectUPlayerContext.GamePlayer._0024kyD();
+		int num = projectUPlayerContext.GamePlayer._0024iDe();
 		if (m_lastPlaqueId != num && null != gameObject)
 		{
 			m_lastPlaqueId = num;
@@ -181,7 +181,7 @@ public class SBSectHomeUIController : UIControllerBase
 				((SBSectDefenseRedPointComponent)m_gotDefenseRewardRdComp).SetRewardItemInfo(sBSectDefenseRewardItem);
 			}
 		}
-		m_gotDefenseRewardRdComp._0024cpb();
+		m_gotDefenseRewardRdComp._0024Fpb();
 	}
 
 	private void UpdateGrayMaterial()

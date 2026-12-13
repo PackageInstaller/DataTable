@@ -34,7 +34,7 @@ public sealed class UnRealSeaDlgUICtrl_V5 : UIControllerBase
 		gameObject.SetActiveSafely(_1: true);
 		m_Cfg = _1;
 		m_DlgCfg = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(m_Cfg.DialogSectionId);
-		m_txtDesc.text = ConfigDataUtils._0024kGb(_1.ScenarioStrKey);
+		m_txtDesc.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
 		m_goRedMark.SetActiveSafely(_1: false);
 	}
 

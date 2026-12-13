@@ -156,7 +156,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		{
 			projectUPlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContext_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnPause();
 		CallActionOnCloseUI();
 	}
@@ -202,7 +202,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		{
 			m_selectActivity = m_activityList.FirstOrDefault((ConfigDataBackFlowActivity configDataBackFlowActivity) => configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_RecommendActivity || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_Sign || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_Gift || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_ExchangeStore || configDataBackFlowActivity.ActivityType == BackFlowType.BackFlowType_SelectCardPool)?.ActivityType ?? BackFlowType.BackFlowType_RecommendActivity;
 		}
-		m_recActivityInfos = GameStaticVar.gamePlayer._0024HOd() ?? new List<int>();
+		m_recActivityInfos = GameStaticVar.gamePlayer._0024Ltd() ?? new List<int>();
 		GameDoPay.PDSDKRequestGoodsEX();
 	}
 
@@ -233,7 +233,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		{
 			foreach (ExchangeStoreItem storeItem in LTBFPanelShopUIController.GetStoreItemList(configDataBackFlowActivity2.ID))
 			{
-				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = storeItem._0024fhb();
+				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = storeItem._0024Hhb();
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataExchangeStoreItemInfo.ItemId);
 				list.Add(configDataItemInfo.ItemIcon);
 			}
@@ -256,7 +256,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		if (GameStaticVar.playerContext != null)
 		{
 			GameStaticVar.playerContext.EventOnGiftStoreBuyItemNtf += PlayerContext_OnGiftStoreBuyNtf;
@@ -269,7 +269,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 		{
 			GameStaticVar.playerContext.EventOnGiftStoreBuyItemNtf -= PlayerContext_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -395,7 +395,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			}
 			foreach (int itemId in item.Value.ItemIds)
 			{
-				List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024mXd(itemId);
+				List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024wcD(itemId);
 				if (list == null)
 				{
 					continue;
@@ -470,7 +470,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 
 	private void OnGetPreviewReward(int _1, ConfigDataBackFlowActivity _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024JcD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024ihD(_1, out var _2))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 			return;
@@ -500,7 +500,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			return;
 		}
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024lpD(configDataBackFlowHeadlinesItemInfo.GameFunctionType, out _2))
+		if (!m_playerContext.GamePlayer._0024bUD(configDataBackFlowHeadlinesItemInfo.GameFunctionType, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(configDataBackFlowHeadlinesItemInfo.GameFunctionType);
 			return;
@@ -567,15 +567,15 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 
 	private void OnExchangeStoreItemClick(ExchangeStoreItem _1)
 	{
-		ExchangeItemBuyUITask.StartTask(_1, _1._0024hhb(), (int num) =>
+		ExchangeItemBuyUITask.StartTask(_1, _1._0024Jhb(), (int num) =>
 		{
-			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024fhb();
-			if (!GameStaticVar.gamePlayer._0024CnD(configDataExchangeStoreItemInfo.StoreInstanceID, _1._0024Ehb(), num, out _1, out var _2))
+			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024Hhb();
+			if (!GameStaticVar.gamePlayer._0024SsD(configDataExchangeStoreItemInfo.StoreInstanceID, _1._0024hhb(), num, out _1, out var _2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 				return false;
 			}
-			ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(configDataExchangeStoreItemInfo.StoreInstanceID, _1._0024Ehb(), num);
+			ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(configDataExchangeStoreItemInfo.StoreInstanceID, _1._0024hhb(), num);
 			activityItemExchangeNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is ActivityItemExchangeNetTask { IsNetworkError: false } activityItemExchangeNetTask2)
@@ -614,7 +614,7 @@ public class OperateLongTimeBackFlowUITask(string _1) : UITask(_1)
 			bool result;
 			if (num > 1)
 			{
-				GameStaticVar.gamePlayer._0024uTD(buyingGiftData.ItemCfg.ID, out var _2);
+				GameStaticVar.gamePlayer._0024LzD(buyingGiftData.ItemCfg.ID, out var _2);
 				if (_2 != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(_2);

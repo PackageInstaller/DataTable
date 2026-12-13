@@ -52,7 +52,7 @@ public class CampShrineChangeUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024YtD();
+		int num = GameStaticVar.gamePlayer._0024qYD();
 		bool flag = false;
 		if (m_itemCtrls.IsNullOrEmpty())
 		{
@@ -94,8 +94,8 @@ public class CampShrineChangeUICtrl : UIControllerBase
 
 	private int SortConfig(ConfigDataShrineShowInfo _1, ConfigDataShrineShowInfo _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024XtD(_1.ID, out var _2);
-		bool flag2 = GameStaticVar.gamePlayer._0024XtD(_1.ID, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024pYD(_1.ID, out var _2);
+		bool flag2 = GameStaticVar.gamePlayer._0024pYD(_1.ID, out _2);
 		if (flag != flag2)
 		{
 			return flag2.CompareTo(flag);

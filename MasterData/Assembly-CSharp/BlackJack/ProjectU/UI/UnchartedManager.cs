@@ -153,7 +153,7 @@ public class UnchartedManager : Singleton<UnchartedManager>
 	{
 		UpdateAllState();
 		m_openedEntrustList.Clear();
-		IEnumerable<int> enumerable = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Wqd();
+		IEnumerable<int> enumerable = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Avd();
 		if (enumerable == null)
 		{
 			return;
@@ -180,7 +180,7 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		SecretsCopyType secretsCopyType = UnchartedUIUtility.AdaptSecretsCopyType(_1);
 		if (secretsCopyType != SecretsCopyType.SecretsCopyType_None)
 		{
-			list = GameStaticVar.gamePlayer._0024ESD(secretsCopyType);
+			list = GameStaticVar.gamePlayer._0024wXD(secretsCopyType);
 		}
 		List<UnchartedGroupInfo> groupList = GetGroupList(_1);
 		if (groupList == null)

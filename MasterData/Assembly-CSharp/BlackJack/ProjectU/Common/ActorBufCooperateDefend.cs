@@ -14,28 +14,28 @@ public class ActorBufCooperateDefend : ActorBufCooperateBase
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
-			return _1._0024SCA((SkillGroup)m_confInfo.FuncParams.get_Item(1));
+			return _1._0024qCA((SkillGroup)m_confInfo.FuncParams.get_Item(1));
 		}
 		return true;
 	}
 
 	public int _0024zm()
 	{
-		return _0024ZgC();
+		return _0024wKC();
 	}
 
-	protected override int _0024ZgC()
+	protected override int _0024wKC()
 	{
-		int num = ActorBufReduceCooperateDefend._0024Br(_0024zgC());
-		return Math.Max(0, base._0024ZgC() - num);
+		int num = ActorBufReduceCooperateDefend._0024br(_0024VKC());
+		return Math.Max(0, base._0024wKC() - num);
 	}
 
-	protected override bool _0024aGC(int _1)
+	protected override bool _0024WKC(int _1)
 	{
 		return _1 > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 	}
 }

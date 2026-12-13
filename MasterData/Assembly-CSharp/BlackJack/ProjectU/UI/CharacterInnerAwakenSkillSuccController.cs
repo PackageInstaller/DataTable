@@ -44,7 +44,7 @@ public class CharacterInnerAwakenSkillSuccController : UIControllerBase
 			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
 			m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, skillUIInfo.m_icon));
 			m_nameTxt.text = skillUIInfo.m_name;
-			m_levelTxt.text = ((_1 == configDataInnerForceArcaneSkillInfo.Skill2) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerForceSkill2) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerForceSkill1));
+			m_levelTxt.text = ((_1 == configDataInnerForceArcaneSkillInfo.Skill2) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkill2) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkill1));
 		}
 	}
 }

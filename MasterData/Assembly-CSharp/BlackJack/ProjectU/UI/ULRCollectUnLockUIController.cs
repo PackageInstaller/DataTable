@@ -37,8 +37,8 @@ public class ULRCollectUnLockUIController : UIControllerBase
 	public void UpdatePanel(ULRBoxInfo _1, ConfigDataULRBoxOtherInfo _1)
 	{
 		m_text.text = _1.BoxConf.Name;
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ULRGuideUnlockId);
-		m_goButton.SetActiveSafely(GameStaticVar.gamePlayer._0024XDD(num));
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ULRGuideUnlockId);
+		m_goButton.SetActiveSafely(GameStaticVar.gamePlayer._0024wID(num));
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -39,8 +39,8 @@ public class LTBFBtnUIController : UIControllerBase
 		BackFlowInfo = _1;
 		if (_1 != null)
 		{
-			m_redComp?._0024Dpb(0, _1.ID);
-			m_redComp?._0024cpb();
+			m_redComp?._0024hpb(0, _1.ID);
+			m_redComp?._0024Fpb();
 		}
 	}
 

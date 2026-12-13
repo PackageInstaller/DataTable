@@ -110,7 +110,7 @@ public class TravelBookUIController : UIControllerBase
 			{
 				if (isUnlock)
 				{
-					TravelBookOpenUITask.Log($"Open {noteVO.ID}: {ConfigDataUtils._0024kGb(noteVO.NameLoc)}, {ConfigDataUtils._0024kGb(noteVO.DescTitleLoc)}");
+					TravelBookOpenUITask.Log($"Open {noteVO.ID}: {ConfigDataUtils._0024MGb(noteVO.NameLoc)}, {ConfigDataUtils._0024MGb(noteVO.DescTitleLoc)}");
 					TravelBookOpenUITask.StartTask(new TravelBookOpenUIParam
 					{
 						BookVO = noteVO
@@ -118,7 +118,7 @@ public class TravelBookUIController : UIControllerBase
 				}
 				else
 				{
-					TravelBookOpenUITask.Log($"Lock {noteVO.ID}: {ConfigDataUtils._0024kGb(noteVO.NameLoc)}, {ConfigDataUtils._0024kGb(noteVO.DescTitleLoc)}");
+					TravelBookOpenUITask.Log($"Lock {noteVO.ID}: {ConfigDataUtils._0024MGb(noteVO.NameLoc)}, {ConfigDataUtils._0024MGb(noteVO.DescTitleLoc)}");
 					TravelUIUtility.ShowTip5();
 				}
 			});

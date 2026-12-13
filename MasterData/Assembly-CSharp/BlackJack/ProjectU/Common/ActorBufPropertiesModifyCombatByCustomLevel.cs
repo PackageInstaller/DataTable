@@ -7,18 +7,18 @@ public class ActorBufPropertiesModifyCombatByCustomLevel(int _1, ConfigDataActor
 {
 	private Fix64 _0024tI = Fix64.Zero;
 
-	protected override Fix64 _0024mgC(int _1)
+	protected override Fix64 _0024IKC(int _1)
 	{
 		if (_0024tI == Fix64.Zero)
 		{
-			_0024AQ();
+			_0024aQ();
 		}
 		return _0024tI;
 	}
 
-	private void _0024AQ()
+	private void _0024aQ()
 	{
-		int num = _0024El()._0024TAd(null, PlayerEnvExtType.JiuRuPro_Level);
+		int num = _0024El()._0024Vfd(null, PlayerEnvExtType.JiuRuPro_Level);
 		_0024tI = new Fix64(num);
 	}
 }

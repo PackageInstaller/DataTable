@@ -164,7 +164,7 @@ public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
 			onSweepSpiritLightClick();
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024DnD(m_storeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024TsD(m_storeId, out var _2))
 		{
 			if (_2 == 2005)
 			{
@@ -184,7 +184,7 @@ public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
 				collection.CollectFromTaskAfterReceive(storeSweepNetTask2);
 				SweepResultUITask.StartTaskStoreSweep(m_storeId, collection, null, delegate
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					if (State == TaskState.Running)
 					{
 						Stop();

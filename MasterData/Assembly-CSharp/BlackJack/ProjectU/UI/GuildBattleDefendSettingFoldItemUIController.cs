@@ -95,7 +95,7 @@ public class GuildBattleDefendSettingFoldItemUIController : UIControllerBase
 			m_isSelect = _1;
 			m_isManagerMode = _1;
 			m_isBroken = _1 != null && guildBattleAttackIndexInfo.AttackIdx > _1;
-			m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
+			m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
 			UpdateItemState();
 			m_ScoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.Distance.ToString() : "0");
 			if (_1 != null)

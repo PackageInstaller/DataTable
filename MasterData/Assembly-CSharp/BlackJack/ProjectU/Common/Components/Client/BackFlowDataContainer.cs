@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BackFlowDataContainer : BackFlowDataContainerBase, IBackFlowDataContainer, IBackFlowDataContainerBase
 {
-	private BackFlowDataSection _0024qDb;
+	private BackFlowDataSection _0024oFb;
 
-	public override void _0024Xzd(BackFlowDataSectionBase _1)
+	public override void _0024veD(BackFlowDataSectionBase _1)
 	{
-		base._0024Xzd(_1);
-		_0024qDb = _1 as BackFlowDataSection;
+		base._0024veD(_1);
+		_0024oFb = _1 as BackFlowDataSection;
 	}
 }

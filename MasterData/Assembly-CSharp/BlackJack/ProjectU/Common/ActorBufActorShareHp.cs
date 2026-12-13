@@ -9,41 +9,41 @@ public class ActorBufActorShareHp : ActorBufBase
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		_0024El()._0024SAd();
+		_0024El()._0024Ufd();
 	}
 
 	public void _0024FJ(DamageInfo _1, HealInfo _1)
 	{
 		_0024gJ(_1);
 		_0024GJ(_1);
-		_0024El()._0024iZC();
+		_0024El()._0024ked();
 	}
 
 	private void _0024gJ(DamageInfo _1)
 	{
-		if (_1 != null && _1.m_destActor != null && _1.m_destActor._0024EbC() == _0024hJ())
+		if (_1 != null && _1.m_destActor != null && _1.m_destActor._0024AFC() == _0024hJ())
 		{
-			BattleActorBase battleActorBase = _0024El()._0024RYC(_0024HJ());
+			BattleActorBase battleActorBase = _0024El()._0024Tdd(_0024HJ());
 			if (battleActorBase != null)
 			{
-				ActorBufTriggerHelper._0024dU(battleActorBase, _1.m_srcActor, _1.AllDamage, _1.m_damgeType, _1.m_damageSign, _1.m_sourceInfo, _1.m_directSrcActor, _1.m_isIgnoreShield);
+				ActorBufTriggerHelper._0024CU(battleActorBase, _1.m_srcActor, _1.AllDamage, _1.m_damgeType, _1.m_damageSign, _1.m_sourceInfo, _1.m_directSrcActor, _1.m_isIgnoreShield);
 			}
 		}
 	}
 
 	private void _0024GJ(HealInfo _1)
 	{
-		if (_1 != null && _1.m_destActor != null && _1.m_destActor._0024EbC() == _0024hJ() && _0024El()._0024RYC(_0024HJ()) is BattleActorChar battleActorChar)
+		if (_1 != null && _1.m_destActor != null && _1.m_destActor._0024AFC() == _0024hJ() && _0024El()._0024Tdd(_0024HJ()) is BattleActorChar battleActorChar)
 		{
-			ActorBufTriggerHelper._0024eU(_1.m_srcActor, battleActorChar, _1.m_heal, _1.m_isHealSelf, _1.m_flag, _1.m_isFromActiveSkill);
+			ActorBufTriggerHelper._0024DU(_1.m_srcActor, battleActorChar, _1.m_heal, _1.m_isHealSelf, _1.m_flag, _1.m_isFromActiveSkill);
 		}
 	}
 
 	private int _0024hJ()
 	{
-		int num = m_owner._0024EbC();
+		int num = m_owner._0024AFC();
 		if (m_confInfo.FuncParams.get_Item(0) == num)
 		{
 			return m_confInfo.FuncParams.get_Item(1);
@@ -53,6 +53,6 @@ public class ActorBufActorShareHp : ActorBufBase
 
 	private int _0024HJ()
 	{
-		return m_owner._0024EbC();
+		return m_owner._0024AFC();
 	}
 }

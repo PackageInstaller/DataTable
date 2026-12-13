@@ -122,7 +122,7 @@ public class GuideMaskUIController : UIControllerBase
 		SetAnchor(m_leftRectTrans, screenRate2.x, 1f, 0f, 1f);
 		SetAnchor(m_rightRectTrans, 0f, screenRate.x, 0f, 1f);
 		SetAnchor(m_centerRectTrans, screenRate.x, screenRate2.x, screenRate.y, screenRate2.y);
-		Singleton<EventManager>.Instance._0024sNb(EventID.GuideCenterBtnShow, (_1 + _1) / 2f);
+		Singleton<EventManager>.Instance._0024VNb(EventID.GuideCenterBtnShow, (_1 + _1) / 2f);
 	}
 
 	private void SetAnchor(RectTransform _1, float _1, float _1, float _1, float _1)

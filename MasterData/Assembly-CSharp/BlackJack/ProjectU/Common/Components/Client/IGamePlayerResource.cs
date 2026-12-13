@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerResource : IGamePlayerResourceBase
 {
-	void _0024dvd(int _1, DateTime _1);
+	void _0024nZd(int _1, DateTime _1);
 
-	int _0024Dvd();
+	int _0024NZd();
 }

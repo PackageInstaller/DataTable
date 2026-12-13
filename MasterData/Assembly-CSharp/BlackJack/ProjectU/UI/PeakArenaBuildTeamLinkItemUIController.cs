@@ -77,9 +77,9 @@ public class PeakArenaBuildTeamLinkItemUIController : UIControllerBase
 	public void FillInfos(int _1, List<int> _1, List<int> _1)
 	{
 		StaticActor actor = Singleton<EquipSeparatorDataManager>.Instance.GetActor(_1);
-		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, actor._0024QeC());
+		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, actor._0024MIC());
 		ActorSignCareerCtrl.SetInfo(actor, m_propertyDummy.transform);
-		m_heroLevel.SetTextSafely(actor._0024fbC().ToString());
+		m_heroLevel.SetTextSafely(actor._0024bFC().ToString());
 		string text = string.Empty;
 		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1);
 		if (battleAssistByCharId != 0)

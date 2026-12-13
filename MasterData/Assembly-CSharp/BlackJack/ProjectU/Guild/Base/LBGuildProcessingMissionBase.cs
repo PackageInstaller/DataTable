@@ -120,65 +120,65 @@ public class LBGuildProcessingMissionBase : ILBGuildProcessingMissionBase
 		m_contextEnvBase = _1;
 	}
 
-	protected DateTime _0024JG()
+	protected DateTime _0024kG()
 	{
 		return m_contextEnvBase.GetCurrDateTime();
 	}
 
-	public int _0024yxc()
+	public int _0024uBC()
 	{
 		return m_config.ID;
 	}
 
-	public int _0024Yxc()
+	public int _0024UBC()
 	{
 		return m_readOnlyInfo.FromScheduleId;
 	}
 
-	public DateTime _0024zxc()
+	public DateTime _0024vBC()
 	{
 		return m_readOnlyInfo.EndTime;
 	}
 
-	public ConfigDataGuildMissionInfo _0024Zxc()
+	public ConfigDataGuildMissionInfo _0024VBC()
 	{
 		return m_config;
 	}
 
-	public bool _0024aXc()
+	public bool _0024wBC()
 	{
 		return m_readOnlyInfo.IsCompleted;
 	}
 
-	public bool _0024AXc(string _1)
+	public bool _0024WBC(string _1)
 	{
 		return m_readOnlyInfo.GetRewardMembers.Contains(_1);
 	}
 
-	public void _0024bXc()
+	public void _0024xBC()
 	{
-		if (_0024JG() > _0024zxc())
+		if (_0024kG() > _0024vBC())
 		{
-			_0024LG();
+			_0024mG();
 		}
 	}
 
-	public int _0024BXc()
+	public int _0024XBC()
 	{
-		return _0024KG(0, m_config.CompleteCondList.get_Item(0));
+		return _0024lG(0, m_config.CompleteCondList.get_Item(0));
 	}
 
-	public int _0024cXc()
+	public int _0024yBC()
 	{
-		return _0024lG(m_config.CompleteCondList.get_Item(0));
+		return _0024LG(m_config.CompleteCondList.get_Item(0));
 	}
 
-	public void _0024CXc(int _1)
+	public void _0024YBC(int _1)
 	{
-		if (_0024Zxc().CompleteCondList.Count > 0)
+		if (_0024VBC().CompleteCondList.Count > 0)
 		{
-			GuildMissionCompleteCondInfo guildMissionCompleteCondInfo = _0024Zxc().CompleteCondList.get_Item(0);
-			int num = _0024lG(guildMissionCompleteCondInfo);
+			GuildMissionCompleteCondInfo guildMissionCompleteCondInfo = _0024VBC().CompleteCondList.get_Item(0);
+			int num = _0024LG(guildMissionCompleteCondInfo);
 			if (_1 > num)
 			{
 				_1 = num;
@@ -187,20 +187,20 @@ public class LBGuildProcessingMissionBase : ILBGuildProcessingMissionBase
 			{
 				_1 = 0;
 			}
-			_0024MG(0, _1);
-			if (_0024kG())
+			_0024nG(0, _1);
+			if (_0024KG())
 			{
-				_0024mG();
+				_0024MG();
 			}
 		}
 	}
 
-	public bool _0024kG()
+	public bool _0024KG()
 	{
 		for (int i = 0; i < m_config.CompleteCondList.Count; i++)
 		{
 			GuildMissionCompleteCondInfo guildMissionCompleteCondInfo = m_config.CompleteCondList.get_Item(i);
-			if (_0024KG(i, guildMissionCompleteCondInfo) < _0024lG(guildMissionCompleteCondInfo))
+			if (_0024lG(i, guildMissionCompleteCondInfo) < _0024LG(guildMissionCompleteCondInfo))
 			{
 				return false;
 			}
@@ -208,7 +208,7 @@ public class LBGuildProcessingMissionBase : ILBGuildProcessingMissionBase
 		return true;
 	}
 
-	protected int _0024KG(int _1, GuildMissionCompleteCondInfo _1)
+	protected int _0024lG(int _1, GuildMissionCompleteCondInfo _1)
 	{
 		GuildMissionCompleteCondType condType = _1.CondType;
 		if ((uint)(condType - 1) <= 8u)
@@ -218,7 +218,7 @@ public class LBGuildProcessingMissionBase : ILBGuildProcessingMissionBase
 		throw new ArgumentOutOfRangeException();
 	}
 
-	protected int _0024lG(GuildMissionCompleteCondInfo _1)
+	protected int _0024LG(GuildMissionCompleteCondInfo _1)
 	{
 		GuildMissionCompleteCondType condType = _1.CondType;
 		if ((uint)(condType - 1) <= 8u)
@@ -228,7 +228,7 @@ public class LBGuildProcessingMissionBase : ILBGuildProcessingMissionBase
 		throw new ArgumentOutOfRangeException();
 	}
 
-	protected void _0024LG()
+	protected void _0024mG()
 	{
 		if (_0024rf != null)
 		{
@@ -236,7 +236,7 @@ public class LBGuildProcessingMissionBase : ILBGuildProcessingMissionBase
 		}
 	}
 
-	protected void _0024mG()
+	protected void _0024MG()
 	{
 		if (_0024sf != null)
 		{
@@ -244,7 +244,7 @@ public class LBGuildProcessingMissionBase : ILBGuildProcessingMissionBase
 		}
 	}
 
-	protected void _0024MG(int _1, int _1)
+	protected void _0024nG(int _1, int _1)
 	{
 		if (_0024Rf != null)
 		{

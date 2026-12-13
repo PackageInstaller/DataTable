@@ -186,7 +186,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 	public static void StartUITask(EquipSeparatorType _1, UIIntent _1, Action<bool> _1, CharacterSortType _1 = CharacterSortType.Power, int _1 = 0, PvpTeamData _1 = null)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024jMD(_1, out _2) || !GameStaticVar.gamePlayer._0024JMD(_1, out _2))
+		if (!GameStaticVar.gamePlayer._0024zRD(_1, out _2) || !GameStaticVar.gamePlayer._0024ZRD(_1, out _2))
 		{
 			_1?.Invoke(obj: false);
 			TipWindowUITask.ShowTipWindow(14621, TipWindowUITask.TipType.Normal);
@@ -202,7 +202,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 	public static void StartUITask(UIIntent _1, EquipSeparatorData _1, Action<bool> _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024jMD(_1.EquipType, out _2) || !GameStaticVar.gamePlayer._0024JMD(_1.EquipType, out _2))
+		if (!GameStaticVar.gamePlayer._0024zRD(_1.EquipType, out _2) || !GameStaticVar.gamePlayer._0024ZRD(_1.EquipType, out _2))
 		{
 			_1?.Invoke(obj: false);
 			TipWindowUITask.ShowTipWindow(14621, TipWindowUITask.TipType.Normal);
@@ -265,7 +265,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 
 	protected override bool OnResume(UIIntent _1, Action<bool> _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024Brd(m_equipSeparatorType))
+		if (!GameStaticVar.gamePlayer._0024FVd(m_equipSeparatorType))
 		{
 			TipWindowUITask.ShowTipWindow(14620, TipWindowUITask.TipType.Normal);
 			ReturnPrevUITask();
@@ -310,12 +310,12 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 			InitSortFilterUI(sortType);
 			OnReloadAllActorAndRefreshUI(_1: false, selectCharId);
 			PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
-			bool flag = GameStaticVar.gamePlayer._0024Krd(m_equipSeparatorType);
+			bool flag = GameStaticVar.gamePlayer._0024OVd(m_equipSeparatorType);
 			m_mainCtrl.m_chuanGongBtn.SetActiveSafely(flag);
 		}
 		else
 		{
-			OnReloadAllActorAndRefreshUI(_1: false, m_selectedStaticActor._0024QeC());
+			OnReloadAllActorAndRefreshUI(_1: false, m_selectedStaticActor._0024MIC());
 		}
 		m_mainCtrl.SetFilterBtnUI(m_heroFiltrateInfo.HasValue());
 		m_stateMask = StateMask.None;
@@ -324,7 +324,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 	protected override void OnTick()
 	{
 		base.OnTick();
-		if (State == TaskState.Running && !m_currPipeLineCtx.m_isRuning && IsUIInputEnable && !GameStaticVar.gamePlayer._0024Brd(m_equipSeparatorType))
+		if (State == TaskState.Running && !m_currPipeLineCtx.m_isRuning && IsUIInputEnable && !GameStaticVar.gamePlayer._0024FVd(m_equipSeparatorType))
 		{
 			TipWindowUITask.ShowTipWindow(14620, TipWindowUITask.TipType.Normal);
 			OnBackBtnClick(null);
@@ -357,7 +357,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		{
 			return;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_selectedStaticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_selectedStaticActor._0024gMd();
 		for (int i = 0; i < array.Length; i++)
 		{
 			if (array[i].Key == WeaponSlotStatus.CantUnlock || array[i].Key == WeaponSlotStatus.CanUnlock)
@@ -366,7 +366,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 				return;
 			}
 		}
-		SoulPackSetUITask.StartTask(m_selectedStaticActor._0024fid(), m_currIntent, CharacterDetailDataType.EquipSeparator, m_equipSeparatorType, (bool flag) =>
+		SoulPackSetUITask.StartTask(m_selectedStaticActor._0024HMd(), m_currIntent, CharacterDetailDataType.EquipSeparator, m_equipSeparatorType, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -380,7 +380,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		if (EquipSeparatorWrapper.IsEquipValid(m_equipSeparatorType, _1: true))
 		{
 			Debug.Log("EquipSeparatorMainUITask-OnAccessoriesBtnClick-" + m_equipSeparatorType);
-			EnchantmentSetUITask.StartUITask(m_selectedStaticActor._0024QeC(), CharacterDetailDataType.EquipSeparator, m_equipSeparatorType, m_currIntent);
+			EnchantmentSetUITask.StartUITask(m_selectedStaticActor._0024MIC(), CharacterDetailDataType.EquipSeparator, m_equipSeparatorType, m_currIntent);
 		}
 	}
 
@@ -412,7 +412,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 
 	private void OnHeroSyncConfirmBtnClick(UIControllerBase _1)
 	{
-		string name = m_selectedStaticActor._0024mGd().Name;
+		string name = m_selectedStaticActor._0024Old().Name;
 		if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.EquipSeparatorHeroSync))
 		{
 			MessageBox.Show(string.Format(StringTableId.StringTableId_EquipmentSeparationTip3.GetString(), name, name), HandleHeroSyncConfirm, null, (bool flag) =>
@@ -429,7 +429,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 	private void HandleHeroSyncConfirm()
 	{
 		string  = string.Empty;
-		if (CheckHasConflict(m_selectedStaticActor._0024QeC(), out ))
+		if (CheckHasConflict(m_selectedStaticActor._0024MIC(), out ))
 		{
 			MessageBox.ShowByScrollView(, () =>
 			{
@@ -450,39 +450,39 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		bool flag = false;
 		_1 = "";
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendLine(string.Format(StringTableId.StringTableId_EquipmentSeparationTip1.GetString(), m_selectedStaticActor._0024mGd().Name));
-		if (!(GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, _1) is StaticActor staticActor))
+		stringBuilder.AppendLine(string.Format(StringTableId.StringTableId_EquipmentSeparationTip1.GetString(), m_selectedStaticActor._0024Old().Name));
+		if (!(GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, _1) is StaticActor staticActor))
 		{
 			return false;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = staticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = staticActor._0024gMd();
 		for (int i = 0; i < array.Length; i++)
 		{
 			KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[i];
 			if (keyValuePair.Key == WeaponSlotStatus.Inlayed)
 			{
-				int num = GameStaticVar.gamePlayer._0024Ird(m_equipSeparatorType, keyValuePair.Value.InstanceId);
+				int num = GameStaticVar.gamePlayer._0024MVd(m_equipSeparatorType, keyValuePair.Value.InstanceId);
 				if (num != 0 && num != _1)
 				{
 					flag = true;
 					string arg = StringTableId.StringTableId_EquipmentSeparationTip5.GetString();
 					string itemName = keyValuePair.Value.ItemConfig.ItemName;
-					IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, num);
-					string arg2 = ((staticActor2 != null) ? staticActor2._0024mGd().Name : string.Empty);
+					IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, num);
+					string arg2 = ((staticActor2 != null) ? staticActor2._0024Old().Name : string.Empty);
 					stringBuilder.AppendLine(string.Format(StringTableId.StringTableId_EquipmentSeparationTip2.GetString(), arg, itemName, arg2));
 				}
 			}
 		}
-		foreach (CharacterEquipInfo item in staticActor._0024Bhd())
+		foreach (CharacterEquipInfo item in staticActor._0024eLd())
 		{
-			int num2 = GameStaticVar.gamePlayer._0024jrd(m_equipSeparatorType, item.ScrollInstanceId);
+			int num2 = GameStaticVar.gamePlayer._0024nVd(m_equipSeparatorType, item.ScrollInstanceId);
 			if (num2 != 0 && num2 != _1)
 			{
 				flag = true;
 				string arg3 = StringTableId.StringTableId_SpecialCollectionEnchantmentScroll.GetString();
 				string itemName2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.ScrollId).ItemName;
-				IStaticActor staticActor3 = GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, num2);
-				string arg4 = ((staticActor3 != null) ? staticActor3._0024mGd().Name : string.Empty);
+				IStaticActor staticActor3 = GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, num2);
+				string arg4 = ((staticActor3 != null) ? staticActor3._0024Old().Name : string.Empty);
 				stringBuilder.AppendLine(string.Format(StringTableId.StringTableId_EquipmentSeparationTip2.GetString(), arg3, itemName2, arg4));
 			}
 		}
@@ -490,22 +490,22 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		int charWeaponUsingFaBao = staticActor.GetCharWeaponUsingFaBao(out _2);
 		if (charWeaponUsingFaBao > 0)
 		{
-			int num3 = GameStaticVar.gamePlayer._0024Jrd(m_equipSeparatorType, charWeaponUsingFaBao, _2);
+			int num3 = GameStaticVar.gamePlayer._0024NVd(m_equipSeparatorType, charWeaponUsingFaBao, _2);
 			if (num3 != 0 && num3 != _1)
 			{
 				flag = true;
 				string arg5 = StringTableId.StringTableId_EquipmentSeparationTip6.GetString();
 				string name = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(charWeaponUsingFaBao).Name;
-				IStaticActor staticActor4 = GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, num3);
-				string arg6 = ((staticActor4 != null) ? staticActor4._0024mGd().Name : string.Empty);
+				IStaticActor staticActor4 = GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, num3);
+				string arg6 = ((staticActor4 != null) ? staticActor4._0024Old().Name : string.Empty);
 				stringBuilder.AppendLine(string.Format(StringTableId.StringTableId_EquipmentSeparationTip2.GetString(), arg5, name, arg6));
 			}
 		}
 		bool flag2 = false;
 		StringBuilder stringBuilder2 = null;
-		if (GodDemonUIUtil.IsGodDemon(staticActor._0024gbC()))
+		if (GodDemonUIUtil.IsGodDemon(staticActor._0024cFC()))
 		{
-			foreach (int item2 in staticActor._0024geC())
+			foreach (int item2 in staticActor._0024BIC())
 			{
 				int charJoinedToGodDemonId = EquipSeparatorWrapper.GetCharJoinedToGodDemonId(item2);
 				if (charJoinedToGodDemonId != 0 && charJoinedToGodDemonId != _1)
@@ -514,12 +514,12 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 					if (stringBuilder2 == null)
 					{
 						stringBuilder2 = new StringBuilder();
-						stringBuilder2.AppendLine(string.Format(StringTableId.StringTableId_GodDemonEquipTip1.GetString(), m_selectedStaticActor._0024mGd().Name));
+						stringBuilder2.AppendLine(string.Format(StringTableId.StringTableId_GodDemonEquipTip1.GetString(), m_selectedStaticActor._0024Old().Name));
 					}
-					IStaticActor staticActor5 = GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, item2);
-					IStaticActor staticActor6 = GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, charJoinedToGodDemonId);
-					string arg7 = ((staticActor5 != null) ? staticActor5._0024mGd().Name : string.Empty);
-					string arg8 = ((staticActor6 != null) ? staticActor6._0024mGd().Name : string.Empty);
+					IStaticActor staticActor5 = GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, item2);
+					IStaticActor staticActor6 = GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, charJoinedToGodDemonId);
+					string arg7 = ((staticActor5 != null) ? staticActor5._0024Old().Name : string.Empty);
+					string arg8 = ((staticActor6 != null) ? staticActor6._0024Old().Name : string.Empty);
 					stringBuilder2.AppendLine(string.Format(StringTableId.StringTableId_EquipmentSeparationTip2.GetString(), arg7, arg8, string.Empty));
 				}
 			}
@@ -548,7 +548,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 
 	private void OnHeroSyncApply(bool _1)
 	{
-		new EquipSeparatorCharacterSyncReqNetTask(m_equipSeparatorType, m_selectedStaticActor._0024QeC(), _1).Send(delegate
+		new EquipSeparatorCharacterSyncReqNetTask(m_equipSeparatorType, m_selectedStaticActor._0024MIC(), _1).Send(delegate
 		{
 			m_heroSyncUI.SetActiveSafely(_1: false);
 			Singleton<EquipSeparatorDataManager>.Instance.ReloadAllActor();
@@ -566,7 +566,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		if (EquipSeparatorWrapper.IsEquipValid(m_equipSeparatorType, _1: true))
 		{
 			m_selectSkillUI.SetActiveSafely(_1: true);
-			m_charShowInfo._0024uSb(GetRealStaticActor(m_selectedStaticActor._0024QeC()));
+			m_charShowInfo._0024YSb(GetRealStaticActor(m_selectedStaticActor._0024MIC()));
 			m_selectSkillUI.UpdateCharacterView(m_charShowInfo, CharacterSelectChgType.EquipSeparator, null, m_equipSeparatorType);
 		}
 	}
@@ -576,7 +576,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		if (EquipSeparatorWrapper.IsEquipValid(m_equipSeparatorType, _1: true))
 		{
 			Debug.Log("EquipSeparatorMainUITask-OnAddFabaoBtnClick-" + m_equipSeparatorType);
-			CharacterWeaponUseFaBaoUITask.StartTask(CurrentIntent, m_selectedStaticActor._0024QeC(), null, m_equipSeparatorType, CharacterDetailDataType.EquipSeparator);
+			CharacterWeaponUseFaBaoUITask.StartTask(CurrentIntent, m_selectedStaticActor._0024MIC(), null, m_equipSeparatorType, CharacterDetailDataType.EquipSeparator);
 		}
 	}
 
@@ -587,7 +587,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 			return;
 		}
 		Debug.Log("EquipSeparatorMainUITask-OnChangeSoulBtnClick-" + m_equipSeparatorType);
-		SoulInsertUITask.StartTask(m_selectedStaticActor._0024fid(), 0, m_currIntent, _1: false, CharacterDetailDataType.EquipSeparator, (bool flag) =>
+		SoulInsertUITask.StartTask(m_selectedStaticActor._0024HMd(), 0, m_currIntent, _1: false, CharacterDetailDataType.EquipSeparator, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -603,12 +603,12 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		{
 			return;
 		}
-		CharacterEquipInfo characterEquipInfo = m_selectedStaticActor._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass);
+		CharacterEquipInfo characterEquipInfo = m_selectedStaticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass);
 		if (characterEquipInfo == null)
 		{
 			return;
 		}
-		CharacterEquipForgeUITask.StartTask(m_selectedStaticActor._0024QeC(), characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, _1: false, CharacterDetailDataType.EquipSeparator, m_equipSeparatorType, (bool flag) =>
+		CharacterEquipForgeUITask.StartTask(m_selectedStaticActor._0024MIC(), characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, _1: false, CharacterDetailDataType.EquipSeparator, m_equipSeparatorType, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -632,8 +632,8 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 	{
 		if (_1 != null)
 		{
-			m_heroListUI.SetSelectUI(_1._0024QeC());
-			m_selectedStaticActor = GetRealStaticActor(_1._0024QeC());
+			m_heroListUI.SetSelectUI(_1._0024MIC());
+			m_selectedStaticActor = GetRealStaticActor(_1._0024MIC());
 			m_heroDetailUI.RefreshUI(m_selectedStaticActor, _1: true);
 		}
 	}
@@ -646,7 +646,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 	private void OnCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
 	{
 		Debug.Log("OnCharacterSkillSelect");
-		m_charShowInfo._0024uSb(GetRealStaticActor(m_selectedStaticActor._0024QeC()));
+		m_charShowInfo._0024YSb(GetRealStaticActor(m_selectedStaticActor._0024MIC()));
 		m_selectSkillUI.UpdateCharacterView(m_charShowInfo, CharacterSelectChgType.EquipSeparator, null, m_equipSeparatorType);
 		StartUpdatePipeLine();
 	}
@@ -723,7 +723,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		UpdateHeroListBySortState();
 		if (_1 != 0)
 		{
-			m_selectedStaticActor = m_filterHeroList.Find((IStaticActor staticActor) => staticActor._0024QeC() == _1) as StaticActor;
+			m_selectedStaticActor = m_filterHeroList.Find((IStaticActor staticActor) => staticActor._0024MIC() == _1) as StaticActor;
 		}
 		else
 		{
@@ -758,7 +758,7 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		}
 		else
 		{
-			m_selectedStaticActor = GetRealStaticActor(m_selectedStaticActor._0024QeC(), _1: true);
+			m_selectedStaticActor = GetRealStaticActor(m_selectedStaticActor._0024MIC(), _1: true);
 		}
 	}
 
@@ -773,11 +773,11 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		{
 			return false;
 		}
-		if (m_equipData.OnlyShowCharIds != null && m_equipData.OnlyShowCharIds.Count > 0 && !m_equipData.OnlyShowCharIds.Contains(_1._0024QeC()))
+		if (m_equipData.OnlyShowCharIds != null && m_equipData.OnlyShowCharIds.Count > 0 && !m_equipData.OnlyShowCharIds.Contains(_1._0024MIC()))
 		{
 			return false;
 		}
-		return _1?.FiltrateChar(_1._0024QeC()) ?? true;
+		return _1?.FiltrateChar(_1._0024MIC()) ?? true;
 	}
 
 	private void OnFilterConfirm()
@@ -808,8 +808,8 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 	private int HeroCompare(IStaticActor _1, IStaticActor _1)
 	{
 		List<int> orderFirstCharIds = m_equipData.OrderFirstCharIds;
-		bool flag = orderFirstCharIds?.Contains(_1._0024QeC()) ?? false;
-		bool flag2 = orderFirstCharIds?.Contains(_1._0024QeC()) ?? false;
+		bool flag = orderFirstCharIds?.Contains(_1._0024MIC()) ?? false;
+		bool flag2 = orderFirstCharIds?.Contains(_1._0024MIC()) ?? false;
 		if (flag != flag2)
 		{
 			if (!flag)
@@ -818,17 +818,17 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 			}
 			return -1;
 		}
-		StaticActor actor = Singleton<EquipSeparatorDataManager>.Instance.GetActor(_1._0024QeC());
-		StaticActor actor2 = Singleton<EquipSeparatorDataManager>.Instance.GetActor(_1._0024QeC());
-		int num = Mathf.Clamp(_1._0024fbC() - _1._0024fbC(), -1, 1);
-		int num2 = Mathf.Clamp(_1._0024FbC() - _1._0024FbC(), -1, 1);
-		int num3 = (int)_1._0024IbC();
-		if (CharacterUtil.IsURLCollectionChr(_1._0024QeC()))
+		StaticActor actor = Singleton<EquipSeparatorDataManager>.Instance.GetActor(_1._0024MIC());
+		StaticActor actor2 = Singleton<EquipSeparatorDataManager>.Instance.GetActor(_1._0024MIC());
+		int num = Mathf.Clamp(_1._0024bFC() - _1._0024bFC(), -1, 1);
+		int num2 = Mathf.Clamp(_1._0024BFC() - _1._0024BFC(), -1, 1);
+		int num3 = (int)_1._0024EFC();
+		if (CharacterUtil.IsURLCollectionChr(_1._0024MIC()))
 		{
 			num3++;
 		}
-		int num4 = (int)_1._0024IbC();
-		if (CharacterUtil.IsURLCollectionChr(_1._0024QeC()))
+		int num4 = (int)_1._0024EFC();
+		if (CharacterUtil.IsURLCollectionChr(_1._0024MIC()))
 		{
 			num4++;
 		}
@@ -836,12 +836,12 @@ public class EquipSeparatorMainUITask(string _1) : UITask(typeof(EquipSeparatorM
 		int num6 = 0;
 		if (actor2 != null && actor != null)
 		{
-			num6 = Mathf.Clamp(actor2._0024GfC() - actor._0024GfC(), -1, 1);
+			num6 = Mathf.Clamp(actor2._0024dJC() - actor._0024dJC(), -1, 1);
 		}
-		int num7 = Mathf.Clamp(_1._0024QeC() - _1._0024QeC(), -1, 1);
-		int num8 = Mathf.Clamp(_1._0024gbC() - _1._0024gbC(), -1, 1);
-		int num9 = Mathf.Clamp(_1._0024ibC() - _1._0024ibC(), -1, 1);
-		int num10 = Mathf.Clamp(((_1._0024PGD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0) - ((_1._0024PGD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0), -1, 1) << 20;
+		int num7 = Mathf.Clamp(_1._0024MIC() - _1._0024MIC(), -1, 1);
+		int num8 = Mathf.Clamp(_1._0024cFC() - _1._0024cFC(), -1, 1);
+		int num9 = Mathf.Clamp(_1._0024eFC() - _1._0024eFC(), -1, 1);
+		int num10 = Mathf.Clamp(((_1._0024oLD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0) - ((_1._0024oLD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0), -1, 1) << 20;
 		num = ((m_characterSortType == CharacterSortType.Lv) ? (num << 19) : (num << 7));
 		num2 = ((m_characterSortType == CharacterSortType.StarLv) ? (num2 << 19) : (num2 << 6));
 		num5 = ((m_characterSortType == CharacterSortType.Rarity) ? (num5 << 19) : (num5 << 5));

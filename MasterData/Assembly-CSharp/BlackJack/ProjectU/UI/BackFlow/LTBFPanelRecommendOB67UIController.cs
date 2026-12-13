@@ -67,11 +67,11 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 
 	private void UpdateDatas()
 	{
-		List<int> list = GameStaticVar.gamePlayer._0024HOd();
+		List<int> list = GameStaticVar.gamePlayer._0024Ltd();
 		List<int> list2 = new List<int>();
 		foreach (int item in list)
 		{
-			if (GameStaticVar.gamePlayer._0024iOd(item))
+			if (GameStaticVar.gamePlayer._0024mtd(item))
 			{
 				list2.Add(item);
 			}
@@ -101,9 +101,9 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 				item.Value.SetActiveSafely(_1: true);
 				item.Value.transform.GetComponent<CommonUIStateController>().SetToUIStateExtra((num == item.Key) ? "Select" : "Unselect");
 				RedPointComponent component = item.Value.transform.Find("RedPoint").GetComponent<RedPointComponent>();
-				component?._0024Dpb(0, m_backFlowInfo.ID, _1: false);
-				component?._0024Dpb(1, m_funcType2IdDic.get_Item(item.Key));
-				component?._0024cpb();
+				component?._0024hpb(0, m_backFlowInfo.ID, _1: false);
+				component?._0024hpb(1, m_funcType2IdDic.get_Item(item.Key));
+				component?._0024Fpb();
 			}
 			else
 			{
@@ -155,7 +155,7 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 
 	private void OnRecActivityPreview(ConfigDataBackFlowActivity _1, int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024JcD(_1, out var _))
+		if (GameStaticVar.gamePlayer._0024ihD(_1, out var _))
 		{
 			if (ActionOnGetReward != null)
 			{
@@ -170,7 +170,7 @@ public class LTBFPanelRecommendOB67UIController : LTBFPanelBaseUIController
 
 	private void OnRecActivityPreviewReward(ConfigDataBackFlowActivity _1, int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024JcD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024ihD(_1, out var _2))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 		}

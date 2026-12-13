@@ -8,24 +8,6 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterBattleStatistics
 {
 	[CompilerGenerated]
-	private int _0024xz;
-
-	[CompilerGenerated]
-	private int _0024Xz;
-
-	[CompilerGenerated]
-	private int _0024yz;
-
-	[CompilerGenerated]
-	private int _0024Yz;
-
-	[CompilerGenerated]
-	private int _0024zz;
-
-	[CompilerGenerated]
-	private int _0024Zz;
-
-	[CompilerGenerated]
 	private int _0024aZ;
 
 	[CompilerGenerated]
@@ -70,10 +52,6 @@ public class CharacterBattleStatistics
 	[CompilerGenerated]
 	private int _0024hZ;
 
-	public Dictionary<int, int> UseSkill = new Dictionary<int, int>();
-
-	public Dictionary<int, int> Turn2KillEnemyCount = new Dictionary<int, int>();
-
 	[CompilerGenerated]
 	private int _0024HZ;
 
@@ -90,95 +68,33 @@ public class CharacterBattleStatistics
 	private int _0024JZ;
 
 	[CompilerGenerated]
-	private DamageSourceInfo _0024kZ;
+	private int _0024kZ;
+
+	public Dictionary<int, int> UseSkill = new Dictionary<int, int>();
+
+	public Dictionary<int, int> Turn2KillEnemyCount = new Dictionary<int, int>();
+
+	[CompilerGenerated]
+	private int _0024KZ;
+
+	[CompilerGenerated]
+	private int _0024lZ;
+
+	[CompilerGenerated]
+	private int _0024LZ;
+
+	[CompilerGenerated]
+	private int _0024mZ;
+
+	[CompilerGenerated]
+	private int _0024MZ;
+
+	[CompilerGenerated]
+	private DamageSourceInfo _0024nZ;
 
 	public Dictionary<int, int> TurnDamageDict = new Dictionary<int, int>();
 
 	public int CharId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024xz;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024xz = value;
-		}
-	}
-
-	public int ActorId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Xz;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Xz = value;
-		}
-	}
-
-	public int SkinId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024yz;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024yz = value;
-		}
-	}
-
-	public int Star
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Yz;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Yz = value;
-		}
-	}
-
-	public int Level
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024zz;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024zz = value;
-		}
-	}
-
-	public int MasterCharId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Zz;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Zz = value;
-		}
-	}
-
-	public int Guard
 	{
 		[CompilerGenerated]
 		get
@@ -192,7 +108,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int DoubleAttack
+	public int ActorId
 	{
 		[CompilerGenerated]
 		get
@@ -206,7 +122,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int ChasingStrike
+	public int SkinId
 	{
 		[CompilerGenerated]
 		get
@@ -220,7 +136,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int AttackFast
+	public int Star
 	{
 		[CompilerGenerated]
 		get
@@ -234,7 +150,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int Dodge
+	public int Level
 	{
 		[CompilerGenerated]
 		get
@@ -248,7 +164,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int Critical
+	public int MasterCharId
 	{
 		[CompilerGenerated]
 		get
@@ -262,7 +178,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int CooperateAttack
+	public int Guard
 	{
 		[CompilerGenerated]
 		get
@@ -276,7 +192,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int Damage
+	public int DoubleAttack
 	{
 		[CompilerGenerated]
 		get
@@ -290,7 +206,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int BossDamgage
+	public int ChasingStrike
 	{
 		[CompilerGenerated]
 		get
@@ -304,7 +220,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int BeDamaged
+	public int AttackFast
 	{
 		[CompilerGenerated]
 		get
@@ -318,7 +234,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int CurTurnBeDamaged
+	public int Dodge
 	{
 		[CompilerGenerated]
 		get
@@ -332,7 +248,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int LastTurnBeDamaged
+	public int Critical
 	{
 		[CompilerGenerated]
 		get
@@ -346,7 +262,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int Heal
+	public int CooperateAttack
 	{
 		[CompilerGenerated]
 		get
@@ -360,7 +276,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int HealNum
+	public int Damage
 	{
 		[CompilerGenerated]
 		get
@@ -374,7 +290,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int TreasureBoxes
+	public int BossDamgage
 	{
 		[CompilerGenerated]
 		get
@@ -388,7 +304,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int DeadTurn
+	public int BeDamaged
 	{
 		[CompilerGenerated]
 		get
@@ -402,7 +318,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int KillEnemies
+	public int CurTurnBeDamaged
 	{
 		[CompilerGenerated]
 		get
@@ -416,7 +332,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int KillCharacterEnemies
+	public int LastTurnBeDamaged
 	{
 		[CompilerGenerated]
 		get
@@ -430,7 +346,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int KillerId
+	public int Heal
 	{
 		[CompilerGenerated]
 		get
@@ -444,7 +360,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public int MaxDamage
+	public int HealNum
 	{
 		[CompilerGenerated]
 		get
@@ -458,7 +374,7 @@ public class CharacterBattleStatistics
 		}
 	}
 
-	public DamageSourceInfo MaxDamageSource
+	public int TreasureBoxes
 	{
 		[CompilerGenerated]
 		get
@@ -472,6 +388,90 @@ public class CharacterBattleStatistics
 		}
 	}
 
+	public int DeadTurn
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024KZ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024KZ = value;
+		}
+	}
+
+	public int KillEnemies
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024lZ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024lZ = value;
+		}
+	}
+
+	public int KillCharacterEnemies
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024LZ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024LZ = value;
+		}
+	}
+
+	public int KillerId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024mZ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024mZ = value;
+		}
+	}
+
+	public int MaxDamage
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024MZ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024MZ = value;
+		}
+	}
+
+	public DamageSourceInfo MaxDamageSource
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024nZ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024nZ = value;
+		}
+	}
+
 	public override bool Equals(object _1)
 	{
 		if (!(_1 is CharacterBattleStatistics characterBattleStatistics))
@@ -480,150 +480,150 @@ public class CharacterBattleStatistics
 		}
 		if (CharId != characterBattleStatistics.CharId)
 		{
-			DebugUtility._0024Pdb("CharId not match, src={0} dest={1}", CharId, characterBattleStatistics.CharId);
+			DebugUtility._0024rdb("CharId not match, src={0} dest={1}", CharId, characterBattleStatistics.CharId);
 			return false;
 		}
 		if (ActorId != characterBattleStatistics.ActorId)
 		{
-			DebugUtility._0024Pdb("ActorId not match, src={0} dest={1}", ActorId, characterBattleStatistics.ActorId);
+			DebugUtility._0024rdb("ActorId not match, src={0} dest={1}", ActorId, characterBattleStatistics.ActorId);
 			return false;
 		}
 		if (SkinId != characterBattleStatistics.SkinId)
 		{
-			DebugUtility._0024Pdb("SkinId not match, src={0} dest={1}", SkinId, characterBattleStatistics.SkinId);
+			DebugUtility._0024rdb("SkinId not match, src={0} dest={1}", SkinId, characterBattleStatistics.SkinId);
 			return false;
 		}
 		if (Star != characterBattleStatistics.Star)
 		{
-			DebugUtility._0024Pdb("Star not match, src={0} dest={1}", Star, characterBattleStatistics.Star);
+			DebugUtility._0024rdb("Star not match, src={0} dest={1}", Star, characterBattleStatistics.Star);
 			return false;
 		}
 		if (Level != characterBattleStatistics.Level)
 		{
-			DebugUtility._0024Pdb("Level not match, src={0} dest={1}", Level, characterBattleStatistics.Level);
+			DebugUtility._0024rdb("Level not match, src={0} dest={1}", Level, characterBattleStatistics.Level);
 			return false;
 		}
 		if (MasterCharId != characterBattleStatistics.MasterCharId)
 		{
-			DebugUtility._0024Pdb("MasterCharId not match, src={0} dest={1}", MasterCharId, characterBattleStatistics.MasterCharId);
+			DebugUtility._0024rdb("MasterCharId not match, src={0} dest={1}", MasterCharId, characterBattleStatistics.MasterCharId);
 			return false;
 		}
 		if (Guard != characterBattleStatistics.Guard)
 		{
-			DebugUtility._0024Pdb("Guard not match, src={0} dest={1}", Guard, characterBattleStatistics.Guard);
+			DebugUtility._0024rdb("Guard not match, src={0} dest={1}", Guard, characterBattleStatistics.Guard);
 			return false;
 		}
 		if (DoubleAttack != characterBattleStatistics.DoubleAttack)
 		{
-			DebugUtility._0024Pdb("DoubleAttack not match, src={0} dest={1}", DoubleAttack, characterBattleStatistics.DoubleAttack);
+			DebugUtility._0024rdb("DoubleAttack not match, src={0} dest={1}", DoubleAttack, characterBattleStatistics.DoubleAttack);
 			return false;
 		}
 		if (ChasingStrike != characterBattleStatistics.ChasingStrike)
 		{
-			DebugUtility._0024Pdb("ChasingStrike not match, src={0} dest={1}", ChasingStrike, characterBattleStatistics.ChasingStrike);
+			DebugUtility._0024rdb("ChasingStrike not match, src={0} dest={1}", ChasingStrike, characterBattleStatistics.ChasingStrike);
 			return false;
 		}
 		if (AttackFast != characterBattleStatistics.AttackFast)
 		{
-			DebugUtility._0024Pdb("AttackFast not match, src={0} dest={1}", AttackFast, characterBattleStatistics.AttackFast);
+			DebugUtility._0024rdb("AttackFast not match, src={0} dest={1}", AttackFast, characterBattleStatistics.AttackFast);
 			return false;
 		}
 		if (Dodge != characterBattleStatistics.Dodge)
 		{
-			DebugUtility._0024Pdb("Dodge not match, src={0} dest={1}", Dodge, characterBattleStatistics.Dodge);
+			DebugUtility._0024rdb("Dodge not match, src={0} dest={1}", Dodge, characterBattleStatistics.Dodge);
 			return false;
 		}
 		if (Critical != characterBattleStatistics.Critical)
 		{
-			DebugUtility._0024Pdb("Critical not match, src={0} dest={1}", Critical, characterBattleStatistics.Critical);
+			DebugUtility._0024rdb("Critical not match, src={0} dest={1}", Critical, characterBattleStatistics.Critical);
 			return false;
 		}
 		if (CooperateAttack != characterBattleStatistics.CooperateAttack)
 		{
-			DebugUtility._0024Pdb("CooperateAttack not match, src={0} dest={1}", CooperateAttack, characterBattleStatistics.CooperateAttack);
+			DebugUtility._0024rdb("CooperateAttack not match, src={0} dest={1}", CooperateAttack, characterBattleStatistics.CooperateAttack);
 			return false;
 		}
 		if (Damage != characterBattleStatistics.Damage)
 		{
-			DebugUtility._0024Pdb("Damage not match, src={0} dest={1}", Damage, characterBattleStatistics.Damage);
+			DebugUtility._0024rdb("Damage not match, src={0} dest={1}", Damage, characterBattleStatistics.Damage);
 			return false;
 		}
 		if (BossDamgage != characterBattleStatistics.BossDamgage)
 		{
-			DebugUtility._0024Pdb("BossDamgage not match, src={0} dest={1}", BossDamgage, characterBattleStatistics.BossDamgage);
+			DebugUtility._0024rdb("BossDamgage not match, src={0} dest={1}", BossDamgage, characterBattleStatistics.BossDamgage);
 			return false;
 		}
 		if (BeDamaged != characterBattleStatistics.BeDamaged)
 		{
-			DebugUtility._0024Pdb("BeDamaged not match, src={0} dest={1}", BeDamaged, characterBattleStatistics.BeDamaged);
+			DebugUtility._0024rdb("BeDamaged not match, src={0} dest={1}", BeDamaged, characterBattleStatistics.BeDamaged);
 			return false;
 		}
 		if (CurTurnBeDamaged != characterBattleStatistics.CurTurnBeDamaged)
 		{
-			DebugUtility._0024Pdb("CurTurnBeDamaged not match, src={0} dest={1}", CurTurnBeDamaged, characterBattleStatistics.CurTurnBeDamaged);
+			DebugUtility._0024rdb("CurTurnBeDamaged not match, src={0} dest={1}", CurTurnBeDamaged, characterBattleStatistics.CurTurnBeDamaged);
 			return false;
 		}
 		if (LastTurnBeDamaged != characterBattleStatistics.LastTurnBeDamaged)
 		{
-			DebugUtility._0024Pdb("LastTurnBeDamaged not match, src={0} dest={1}", LastTurnBeDamaged, characterBattleStatistics.LastTurnBeDamaged);
+			DebugUtility._0024rdb("LastTurnBeDamaged not match, src={0} dest={1}", LastTurnBeDamaged, characterBattleStatistics.LastTurnBeDamaged);
 			return false;
 		}
 		if (Heal != characterBattleStatistics.Heal)
 		{
-			DebugUtility._0024Pdb("Heal not match, src={0} dest={1}", Heal, characterBattleStatistics.Heal);
+			DebugUtility._0024rdb("Heal not match, src={0} dest={1}", Heal, characterBattleStatistics.Heal);
 			return false;
 		}
 		if (HealNum != characterBattleStatistics.HealNum)
 		{
-			DebugUtility._0024Pdb("HealNum not match, src={0} dest={1}", HealNum, characterBattleStatistics.HealNum);
+			DebugUtility._0024rdb("HealNum not match, src={0} dest={1}", HealNum, characterBattleStatistics.HealNum);
 			return false;
 		}
 		if (TreasureBoxes != characterBattleStatistics.TreasureBoxes)
 		{
-			DebugUtility._0024Pdb("TreasureBoxes not match, src={0} dest={1}", TreasureBoxes, characterBattleStatistics.TreasureBoxes);
+			DebugUtility._0024rdb("TreasureBoxes not match, src={0} dest={1}", TreasureBoxes, characterBattleStatistics.TreasureBoxes);
 			return false;
 		}
 		if (DeadTurn != characterBattleStatistics.DeadTurn)
 		{
-			DebugUtility._0024Pdb("DeadTurn not match, src={0} dest={1}", DeadTurn, characterBattleStatistics.DeadTurn);
+			DebugUtility._0024rdb("DeadTurn not match, src={0} dest={1}", DeadTurn, characterBattleStatistics.DeadTurn);
 			return false;
 		}
 		if (KillEnemies != characterBattleStatistics.KillEnemies)
 		{
-			DebugUtility._0024Pdb("KillEnemies not match, src={0} dest={1}", KillEnemies, characterBattleStatistics.KillEnemies);
+			DebugUtility._0024rdb("KillEnemies not match, src={0} dest={1}", KillEnemies, characterBattleStatistics.KillEnemies);
 			return false;
 		}
 		if (KillCharacterEnemies != characterBattleStatistics.KillCharacterEnemies)
 		{
-			DebugUtility._0024Pdb("KillCharacterEnemies not match, src={0} dest={1}", KillCharacterEnemies, characterBattleStatistics.KillCharacterEnemies);
+			DebugUtility._0024rdb("KillCharacterEnemies not match, src={0} dest={1}", KillCharacterEnemies, characterBattleStatistics.KillCharacterEnemies);
 			return false;
 		}
 		if (KillerId != characterBattleStatistics.KillerId)
 		{
-			DebugUtility._0024Pdb("KillerId not match, src={0} dest={1}", KillerId, characterBattleStatistics.KillerId);
+			DebugUtility._0024rdb("KillerId not match, src={0} dest={1}", KillerId, characterBattleStatistics.KillerId);
 			return false;
 		}
 		foreach (KeyValuePair<int, int> item in UseSkill)
 		{
 			if (!characterBattleStatistics.UseSkill.ContainsKey(item.Key))
 			{
-				DebugUtility._0024Pdb("UseSkill not contain, skillid={0}", item.Key);
+				DebugUtility._0024rdb("UseSkill not contain, skillid={0}", item.Key);
 				return false;
 			}
 			if (characterBattleStatistics.UseSkill.get_Item(item.Key) != item.Value)
 			{
-				DebugUtility._0024Pdb("UseSkill not match, skillid={0} src={1} dest={1}", item.Key, item.Value, characterBattleStatistics.UseSkill.get_Item(item.Key));
+				DebugUtility._0024rdb("UseSkill not match, skillid={0} src={1} dest={1}", item.Key, item.Value, characterBattleStatistics.UseSkill.get_Item(item.Key));
 				return false;
 			}
 		}
 		if (MaxDamage != characterBattleStatistics.MaxDamage)
 		{
-			DebugUtility._0024Pdb("MaxDamage not match, src={0} dest={1}", MaxDamage, characterBattleStatistics.MaxDamage);
+			DebugUtility._0024rdb("MaxDamage not match, src={0} dest={1}", MaxDamage, characterBattleStatistics.MaxDamage);
 			return false;
 		}
 		if (MaxDamageSource != null && !MaxDamageSource.Equals(characterBattleStatistics.MaxDamageSource))
 		{
-			DebugUtility._0024Pdb("MaxDamageSource not match, src={0} dest={1}", MaxDamageSource, characterBattleStatistics.MaxDamageSource);
+			DebugUtility._0024rdb("MaxDamageSource not match, src={0} dest={1}", MaxDamageSource, characterBattleStatistics.MaxDamageSource);
 			return false;
 		}
 		return true;
@@ -639,12 +639,12 @@ public class CharacterBattleStatistics
 		return JsonConvert.SerializeObject(this, Formatting.Indented);
 	}
 
-	public bool _0024REb()
+	public bool _0024tEb()
 	{
 		return DeadTurn != 0;
 	}
 
-	public int _0024sEb()
+	public int _0024TEb()
 	{
 		if (Turn2KillEnemyCount.Count == 0)
 		{
@@ -653,7 +653,7 @@ public class CharacterBattleStatistics
 		return Turn2KillEnemyCount.Max((KeyValuePair<int, int> keyValuePair) => keyValuePair.Value);
 	}
 
-	public int _0024SEb(int _1, int _1)
+	public int _0024uEb(int _1, int _1)
 	{
 		int num = 0;
 		for (int i = _1; i <= _1; i++)

@@ -34,10 +34,10 @@ public class SoulPackSetConfirmItem : UIControllerBase
 		if (mItemCtrl != null)
 		{
 			ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			SoulItemInfo soulItemInfo = obj.GamePlayer._0024lcD<SoulItemInfo>(_1);
+			SoulItemInfo soulItemInfo = obj.GamePlayer._0024JhD<SoulItemInfo>(_1);
 			mItemCtrl.SetItemInfo(soulItemInfo, _1: false, _1);
-			IStaticActor staticActor = obj.GamePlayer._0024ahD(_1);
-			m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024mGd().GetCharacterHeadIconPath(staticActor._0024ReC()));
+			IStaticActor staticActor = obj.GamePlayer._0024qmD(_1);
+			m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
 		}
 	}
 }

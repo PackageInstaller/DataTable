@@ -95,7 +95,7 @@ public sealed class ConfigDataJiuRuProRankRewardInfo : IMessage<ConfigDataJiuRuP
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public static void RegistRankRewardInfo(ConfigDataJiuRuProRankRewardInfo _1)
 	{

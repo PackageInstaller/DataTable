@@ -9,7 +9,7 @@ public static class AchievementUtility
 	{
 		if (GameManager.Instance != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			foreach (int item in projectUPlayerContext.GamePlayer._0024ofd())
+			foreach (int item in projectUPlayerContext.GamePlayer._0024qJd())
 			{
 				if (item == _1)
 				{

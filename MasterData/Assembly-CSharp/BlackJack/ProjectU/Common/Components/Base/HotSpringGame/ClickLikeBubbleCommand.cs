@@ -7,16 +7,16 @@ public class ClickLikeBubbleCommand : Command
 {
 	public int m_bubbleId;
 
-	public override void _0024JFE(GameInstance _1)
+	public override void _0024anE(GameInstance _1)
 	{
-		if (_1._0024Ssc(m_bubbleId) == null)
+		if (_1._0024OWc(m_bubbleId) == null)
 		{
-			DebugUtility._0024Pdb(" bubbleId:{0} 已经被点击过了", m_bubbleId);
+			DebugUtility._0024rdb(" bubbleId:{0} 已经被点击过了", m_bubbleId);
 			return;
 		}
-		LikeBubbleClickedEvent likeBubbleClickedEvent = _1._0024Esc<LikeBubbleClickedEvent>();
+		LikeBubbleClickedEvent likeBubbleClickedEvent = _1._0024AWc<LikeBubbleClickedEvent>();
 		likeBubbleClickedEvent.m_bubbleInstanceId = m_bubbleId;
-		_1._0024gsc(likeBubbleClickedEvent);
-		_1._0024tsc(m_bubbleId);
+		_1._0024cWc(likeBubbleClickedEvent);
+		_1._0024pWc(m_bubbleId);
 	}
 }

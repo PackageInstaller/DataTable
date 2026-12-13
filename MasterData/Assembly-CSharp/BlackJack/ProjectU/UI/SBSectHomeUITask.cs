@@ -242,7 +242,7 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 			SBSectPrepareDefenseAttackUITask.StartUITask(_1: false, matchedValidChallenge, CurrentIntent, Pause);
 			return;
 		}
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 		if (sBSectChallengeInfo != null && sBSectChallengeInfo.Status == SBSectChallengeStatus.WaitMatchConfirm)
 		{
 			AttackMatchData result = Singleton<SBSectAttackMatchLocalDataManager>.Instance.GetResult();
@@ -261,12 +261,12 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 				}
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024tyD(out var _2, out var _) && _2 != 13527 && _2 != 13526)
+		if (!GameStaticVar.gamePlayer._0024rDe(out var _2, out var _) && _2 != 13527 && _2 != 13526)
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		SBSectAttackDefenseUtility.RequestSBSectUserRank(GameStaticVar.gamePlayer._0024PeD(), (int num) =>
+		SBSectAttackDefenseUtility.RequestSBSectUserRank(GameStaticVar.gamePlayer._0024ojD(), (int num) =>
 		{
 			SBSectPreparePVPMatchUITask.StartUITask(num, CurrentIntent);
 		}, (int num) =>

@@ -16,9 +16,9 @@ public class ActorBufActiveCondAttackTargetSumNumberOfSkillInCD : ActorBufActive
 		_0024Vg = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -30,8 +30,8 @@ public class ActorBufActiveCondAttackTargetSumNumberOfSkillInCD : ActorBufActive
 		int num = 0;
 		foreach (BattleActorBase currentAffectTarget in fightCtx.CurrentAffectTargets)
 		{
-			num += currentAffectTarget._0024KCC();
+			num += currentAffectTarget._0024ghC();
 		}
-		return PropertyCompare._0024Lf(_0024vg, num, _0024Vg);
+		return PropertyCompare._0024mf(_0024vg, num, _0024Vg);
 	}
 }

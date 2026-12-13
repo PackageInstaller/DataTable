@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateEnterHiddenLevelResultInfo : TearlessGateResultInfo
 {
 	[CompilerGenerated]
-	private TearlessGateLevelInfo _0024otA;
+	private TearlessGateLevelInfo _0024YTA;
 
 	public TearlessGateLevelInfo LevelInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024otA;
+			return _0024YTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024otA = value;
+			_0024YTA = value;
 		}
 	}
 

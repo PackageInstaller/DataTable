@@ -16,15 +16,15 @@ public class ActorBufMovementLimitBySpecialActor : ActorBufBase, IActorBufMoveme
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
+		base._0024HkC();
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024iP(), 0);
 	}
 
-	public bool _0024cHC(BattleGrid _1)
+	public bool _0024YLC(BattleGrid _1)
 	{
-		if (!_0024CgC())
+		if (!_0024zkC())
 		{
 			return true;
 		}
@@ -33,7 +33,7 @@ public class ActorBufMovementLimitBySpecialActor : ActorBufBase, IActorBufMoveme
 		{
 			return true;
 		}
-		if (battleActorChar._0024sEC() || battleActorChar._0024QbC())
+		if (battleActorChar._0024ojC() || battleActorChar._0024MFC())
 		{
 			return true;
 		}
@@ -51,10 +51,10 @@ public class ActorBufMovementLimitBySpecialActor : ActorBufBase, IActorBufMoveme
 		{
 			return true;
 		}
-		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_owner)._0024qNC()._0024EPC(_1._0024WbC(), configDataBufRangeToForm.FormType, null);
+		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_owner)._0024nsC()._0024buC(_1._0024SFC(), configDataBufRangeToForm.FormType, null);
 		bool flag = listUsePool.Contains(_1);
-		bool flag2 = listUsePool.Contains(m_owner._0024xbC());
-		listUsePool._0024Hf();
+		bool flag2 = listUsePool.Contains(m_owner._0024tFC());
+		listUsePool._0024if();
 		if (flag)
 		{
 			return true;
@@ -78,9 +78,9 @@ public class ActorBufMovementLimitBySpecialActor : ActorBufBase, IActorBufMoveme
 		{
 			return m_cachedTarget;
 		}
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
-		List<BattleActorBase> list = m_bufEffectTargetsCollector._0024YGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
+		List<BattleActorBase> list = m_bufEffectTargetsCollector._0024vlC();
 		if (list.Count > 0)
 		{
 			m_cachedTarget = list.First() as BattleActorChar;

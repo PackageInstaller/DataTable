@@ -15,7 +15,7 @@ public static class BotGameAssistUIUtil
 			return false;
 		}
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_BotGameAssistance, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_BotGameAssistance, out var _))
 		{
 			if (_1)
 			{
@@ -27,8 +27,8 @@ public static class BotGameAssistUIUtil
 		{
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_BotGameAssistance);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BotGameAssistance);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -41,8 +41,8 @@ public static class BotGameAssistUIUtil
 
 	public static ILBOperationalActivityBase GetActivityInfo()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_BotGameAssistance);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BotGameAssistance);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return null;
 		}
@@ -57,18 +57,18 @@ public static class BotGameAssistUIUtil
 		}
 		if (_1)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_BotGameAssist, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BotGameAssist, 0);
 			return false;
 		}
 		bool flag = true;
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_BotGameAssistance, 0, out _2);
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BotGameAssistance, 0, out _2);
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
-		if (_2 == activityInfo._0024dCe())
+		if (_2 == activityInfo._0024pIe())
 		{
 			flag = false;
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_BotGameAssist, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BotGameAssist, flag ? 1 : 0);
 		return flag;
 	}
 }

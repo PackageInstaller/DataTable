@@ -10,25 +10,25 @@ namespace BlackJack.ProjectU.Common;
 public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAttackBase
 {
 	[CompilerGenerated]
-	private int _0024xO;
+	private int _0024RO;
 
 	[CompilerGenerated]
-	private int _0024XO;
+	private int _0024sO;
 
 	[CompilerGenerated]
-	private int _0024yO;
+	private int _0024SO;
 
 	public int P1
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xO;
+			return _0024RO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024xO = value;
+			_0024RO = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 		[CompilerGenerated]
 		get
 		{
-			return _0024XO;
+			return _0024sO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024XO = value;
+			_0024sO = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 		[CompilerGenerated]
 		get
 		{
-			return _0024yO;
+			return _0024SO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024yO = value;
+			_0024SO = value;
 		}
 	}
 
@@ -68,14 +68,14 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 		P3 = ((m_conf.FuncParams.Count > 2) ? m_conf.FuncParams.get_Item(2) : 0);
 	}
 
-	public override void _0024gpC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, out DamageInfo _1, out HealInfo _1)
+	public override void _0024CTC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, out DamageInfo _1, out HealInfo _1)
 	{
-		base._0024gpC(_1, _1, _1, _1, _1, out _1, out _1);
-		if (!_0024RCA())
+		base._0024CTC(_1, _1, _1, _1, _1, out _1, out _1);
+		if (!_0024pCA())
 		{
 			return;
 		}
-		int num = _1._0024WbC()._0024cf(m_owner._0024WbC()) - 1;
+		int num = _1._0024SFC()._0024Cf(m_owner._0024SFC()) - 1;
 		if (num >= P3 && P3 > 0)
 		{
 			num = P3;
@@ -93,7 +93,7 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 		}
 	}
 
-	public override void _0024rOC(List<BattleGridInfo4Attack> _1, BattleGrid _1, BattleGrid _1)
+	public override void _0024NtC(List<BattleGridInfo4Attack> _1, BattleGrid _1, BattleGrid _1)
 	{
 		if (P2 == 0 || P2 != 1)
 		{

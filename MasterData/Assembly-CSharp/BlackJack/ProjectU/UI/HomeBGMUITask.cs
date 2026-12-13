@@ -297,6 +297,6 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 
 	public int LoadBGM()
 	{
-		return m_playerContext.GamePlayer._0024QVD();
+		return m_playerContext.GamePlayer._0024ibe();
 	}
 }

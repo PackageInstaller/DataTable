@@ -560,7 +560,7 @@ public sealed class ConfigDataGiftStoreItemInfo : IMessage<ConfigDataGiftStoreIt
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -575,7 +575,7 @@ public sealed class ConfigDataGiftStoreItemInfo : IMessage<ConfigDataGiftStoreIt
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameDescStrKey
@@ -590,7 +590,7 @@ public sealed class ConfigDataGiftStoreItemInfo : IMessage<ConfigDataGiftStoreIt
 		}
 	}
 
-	public string OOAP => ConfigDataUtils._0024kGb(NameDescStrKey);
+	public string OOAP => ConfigDataUtils._0024MGb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGiftStoreItemInfo()

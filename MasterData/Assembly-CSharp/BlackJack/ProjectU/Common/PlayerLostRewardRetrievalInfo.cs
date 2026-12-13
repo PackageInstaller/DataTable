@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerLostRewardRetrievalInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024SnA;
+	private DateTime _0024doA;
 
 	[CompilerGenerated]
-	private int _0024tnA;
+	private int _0024DoA;
 
 	[CompilerGenerated]
-	private bool _0024TnA;
+	private bool _0024eoA;
 
 	[CompilerGenerated]
-	private bool _0024unA;
+	private bool _0024EoA;
 
 	public DateTime TriggerTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SnA;
+			return _0024doA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SnA = value;
+			_0024doA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class PlayerLostRewardRetrievalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tnA;
+			return _0024DoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tnA = value;
+			_0024DoA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class PlayerLostRewardRetrievalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TnA;
+			return _0024eoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TnA = value;
+			_0024eoA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class PlayerLostRewardRetrievalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024unA;
+			return _0024EoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024unA = value;
+			_0024EoA = value;
 		}
 	}
 }

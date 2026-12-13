@@ -36,18 +36,18 @@ public class GuideActionClickCampSlotActorHud : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
 		End();
 		if (m_slotType == CampSlotType.CampSlotType_Food)
 		{
@@ -73,7 +73,7 @@ public class GuideActionClickCampSlotActorHud : GuideActionClickBase
 			if (m_campActor != null && !(m_campActor.GetShowCharObj == null) && CampMapTask.Instance.CanInteractionWithScene())
 			{
 				HandleCommonParamsFrom(1);
-				Singleton<EventManager>.Instance._0024sNb(EventID.GuideTouchMaskShowByRect, m_campActor.Hud.m_mainRoot.gameObject.GetComponent<RectTransform>());
+				Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByRect, m_campActor.Hud.m_mainRoot.gameObject.GetComponent<RectTransform>());
 			}
 		}
 	}

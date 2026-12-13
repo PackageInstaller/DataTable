@@ -34,7 +34,7 @@ public class BattleXiYouRelicBagItemUI : UIControllerBase
 	public void RefreshUI(XiyouRelicInfo _1)
 	{
 		m_relicInfo = _1;
-		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = m_relicInfo._0024onb();
+		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = m_relicInfo._0024Rnb();
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 		m_icon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_relicNumText.text = XiYouRogueUIUtil.GetPlayerRelicCount(m_relicInfo.m_id).ToString();

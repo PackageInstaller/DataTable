@@ -37,11 +37,11 @@ public class JiuanghuSweepUnlockTipUIController : UIControllerBase
 		{
 			if (_1 == -1)
 			{
-				m_text.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JianghuSweepMaxEfficiencyTip);
+				m_text.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuSweepMaxEfficiencyTip);
 			}
 			else
 			{
-				m_text.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JianghuSweepIncreaseTip), JianghuPracticeUtil.GetStoryName(_1), _1);
+				m_text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuSweepIncreaseTip), JianghuPracticeUtil.GetStoryName(_1), _1);
 			}
 		}
 		else

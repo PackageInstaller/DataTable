@@ -25,95 +25,95 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		m_dc = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		m_compInnerPowerCommon = m_owner._0024IAC();
-		m_weaponConfig = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(m_dc._0024BNC());
-		int num = m_dc._0024BNC();
-		int num2 = m_dc._0024cNC();
-		int num3 = m_dc._0024CNC();
-		SoulItemInfo[] array = m_dc._0024DNC();
+		m_compInnerPowerCommon = m_owner._0024EfC();
+		m_weaponConfig = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(m_dc._0024YRC());
+		int num = m_dc._0024YRC();
+		int num2 = m_dc._0024zRC();
+		int num3 = m_dc._0024ZRC();
+		SoulItemInfo[] array = m_dc._0024AsC();
 		m_compWeaponPropertiesProvider = new ActorCompWeaponPropertiesProvider(m_owner, num, num2, num3, array);
-		_0024CJ = m_owner._0024Qcd();
+		_0024CJ = m_owner._0024SGd();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		m_owner._0024Ocd()._0024zJC(m_compWeaponPropertiesProvider);
-		m_owner._0024lAC()._0024zJC(m_compWeaponPropertiesProvider);
-		m_owner._0024pcd()._0024gjC(this);
+		m_owner._0024QGd()._0024VoC(m_compWeaponPropertiesProvider);
+		m_owner._0024hfC()._0024VoC(m_compWeaponPropertiesProvider);
+		m_owner._0024rGd()._0024CNC(this);
 		return true;
 	}
 
-	public void _0024AjC(int _1)
+	public void _0024xnC(int _1)
 	{
-		m_compWeaponPropertiesProvider._0024vV(_1);
-		_0024Ev();
+		m_compWeaponPropertiesProvider._0024UV(_1);
+		_0024ev();
 	}
 
-	public void _0024bjC()
+	public void _0024XnC()
 	{
-		int num = m_dc._0024CNC();
-		m_compWeaponPropertiesProvider._0024VV(num);
-		_0024Ev();
+		int num = m_dc._0024ZRC();
+		m_compWeaponPropertiesProvider._0024vV(num);
+		_0024ev();
 	}
 
-	public void _0024BjC()
+	public void _0024ynC()
 	{
-		SoulItemInfo[] array = m_dc._0024DNC();
+		SoulItemInfo[] array = m_dc._0024AsC();
+		m_compWeaponPropertiesProvider._0024VV(array);
+		_0024ev();
+	}
+
+	public void _0024PiC(SoulItemInfo _1)
+	{
+		SoulItemInfo[] array = m_dc._0024AsC();
 		m_compWeaponPropertiesProvider._0024wV(array);
-		_0024Ev();
+		_0024ev();
 	}
 
-	public void _0024uDC(SoulItemInfo _1)
+	public void _0024qiC()
 	{
-		SoulItemInfo[] array = m_dc._0024DNC();
-		m_compWeaponPropertiesProvider._0024WV(array);
-		_0024Ev();
+		m_compWeaponPropertiesProvider._0024xV(m_dc._0024AsC());
+		_0024ev();
 	}
 
-	public void _0024UDC()
+	public int _0024QiC()
 	{
-		m_compWeaponPropertiesProvider._0024XV(m_dc._0024DNC());
-		_0024Ev();
+		return m_dc._0024zRC();
 	}
 
-	public int _0024vDC()
+	public void _0024YnC()
 	{
-		return m_dc._0024cNC();
+		m_compWeaponPropertiesProvider._0024WV(m_dc._0024AsC());
+		_0024ev();
 	}
 
-	public void _0024cjC()
+	public SoulItemInfo _0024znC(long _1)
 	{
-		m_compWeaponPropertiesProvider._0024xV(m_dc._0024DNC());
-		_0024Ev();
+		return m_dc._0024asC(_1);
 	}
 
-	public SoulItemInfo _0024CjC(long _1)
+	public int _0024ZnC()
 	{
-		return m_dc._0024dNC(_1);
+		return _0024gv();
 	}
 
-	public int _0024djC()
-	{
-		return _0024Gv();
-	}
-
-	public void _0024FjC(Action _1)
+	public void _0024cNC(Action _1)
 	{
 		_0024cJ = (Action)Delegate.Combine(_0024cJ, _1);
 	}
 
-	private void _0024Ev()
+	private void _0024ev()
 	{
 		if (_0024cJ != null)
 		{
@@ -121,57 +121,57 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		}
 	}
 
-	public SoulItemInfo[] _0024VDC()
+	public SoulItemInfo[] _0024riC()
 	{
-		return m_dc._0024DNC();
+		return m_dc._0024AsC();
 	}
 
-	public int _0024wDC()
+	public int _0024RiC()
 	{
-		return m_dc._0024CNC();
+		return m_dc._0024ZRC();
 	}
 
-	public ConfigDataWeaponGradeInfo _0024WDC()
+	public ConfigDataWeaponGradeInfo _0024siC()
 	{
-		int num = m_dc._0024CNC();
+		int num = m_dc._0024ZRC();
 		if (m_weaponConfig.GradeInfos.Count <= num)
 		{
-			DebugUtility._0024Pdb("武器品阶越界id:" + m_weaponConfig.ID + " grade:" + num);
+			DebugUtility._0024rdb("武器品阶越界id:" + m_weaponConfig.ID + " grade:" + num);
 			return null;
 		}
 		return m_weaponConfig.GradeInfos.get_Item(num);
 	}
 
-	public ConfigDataWeaponGradeInfo _0024xDC(int _1)
+	public ConfigDataWeaponGradeInfo _0024SiC(int _1)
 	{
 		if (m_weaponConfig.GradeInfos.Count <= _1)
 		{
-			DebugUtility._0024Pdb("武器品阶越界id:" + m_weaponConfig.ID + " grade:" + _1);
+			DebugUtility._0024rdb("武器品阶越界id:" + m_weaponConfig.ID + " grade:" + _1);
 			return null;
 		}
 		return m_weaponConfig.GradeInfos.get_Item(_1);
 	}
 
-	public bool _0024XDC()
+	public bool _0024tiC()
 	{
-		return m_dc._0024bNC() != null;
+		return m_dc._0024yRC() != null;
 	}
 
-	public bool _0024DjC(SoulItemInfo _1, int _1, out int _1)
+	public bool _0024aNC(SoulItemInfo _1, int _1, out int _1)
 	{
-		if (!_0024ejC(_1, _1, out _1))
+		if (!_0024ANC(_1, _1, out _1))
 		{
 			return false;
 		}
 		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1.m_itemId);
 		if (configDataSoulStoneInfo.SoulType != SoulStoneType.SoulStoneType_None)
 		{
-			int num = m_dc._0024GNC();
+			int num = m_dc._0024DsC();
 			for (int i = 0; i < num; i++)
 			{
 				if (i != _1)
 				{
-					SoulItemInfo soulItemInfo = _0024fv(i);
+					SoulItemInfo soulItemInfo = _0024Ev(i);
 					if (soulItemInfo != null && soulItemInfo.Config.SoulType == configDataSoulStoneInfo.SoulType)
 					{
 						_1 = 3704;
@@ -184,15 +184,15 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		return true;
 	}
 
-	public bool _0024ejC(SoulItemInfo _1, int _1, out int _1)
+	public bool _0024ANC(SoulItemInfo _1, int _1, out int _1)
 	{
-		if (!_0024Fv(_1))
+		if (!_0024fv(_1))
 		{
 			_1 = 3707;
 			return false;
 		}
 		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1.m_itemId);
-		CareerType item = _0024CJ._0024ibC();
+		CareerType item = _0024CJ._0024eFC();
 		if (!configDataSoulStoneInfo.Careers.Contains(item))
 		{
 			_1 = 3222;
@@ -202,20 +202,20 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		return true;
 	}
 
-	public SoulItemInfo _0024fv(int _1)
+	public SoulItemInfo _0024Ev(int _1)
 	{
-		int num = m_dc._0024GNC();
+		int num = m_dc._0024DsC();
 		if (_1 >= num || _1 < 0)
 		{
-			DebugUtility._0024Pdb("查询的槽位索引越界 Index：{0}", _1);
+			DebugUtility._0024rdb("查询的槽位索引越界 Index：{0}", _1);
 			return null;
 		}
-		return m_dc._0024gNC(_1);
+		return m_dc._0024dsC(_1);
 	}
 
-	public bool _0024Fv(int _1)
+	public bool _0024fv(int _1)
 	{
-		ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(m_dc._0024BNC());
+		ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(m_dc._0024YRC());
 		if (configDataCharacterWeaponInfo == null)
 		{
 			return false;
@@ -225,29 +225,29 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		{
 			return false;
 		}
-		int num = m_dc._0024cNC();
+		int num = m_dc._0024zRC();
 		return openSlotEnhanceLevels.get_Item(_1) <= num;
 	}
 
-	public void _0024EjC(SoulItemInfo _1, int _1)
+	public void _0024bNC(SoulItemInfo _1, int _1)
 	{
-		m_dc._0024ENC(_1, _1);
+		m_dc._0024BsC(_1, _1);
 	}
 
-	public void _0024fjC(long _1)
+	public void _0024BNC(long _1)
 	{
-		m_dc._0024fNC(_1);
+		m_dc._0024csC(_1);
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.Weapon;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
-		List<int> list = _0024gv();
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _0024WDC();
+		List<int> list = _0024Fv();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _0024siC();
 		if (configDataWeaponGradeInfo == null)
 		{
 			return list;
@@ -256,7 +256,7 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		{
 			list = new List<int>();
 		}
-		WeaponOutSideEnhanceInstanceInfo weaponOutSideEnhanceInstanceInfo = m_dc._0024bNC();
+		WeaponOutSideEnhanceInstanceInfo weaponOutSideEnhanceInstanceInfo = m_dc._0024yRC();
 		if (weaponOutSideEnhanceInstanceInfo != null)
 		{
 			if (weaponOutSideEnhanceInstanceInfo.BufIds.Count > 0)
@@ -282,10 +282,10 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		return list;
 	}
 
-	private List<int> _0024gv()
+	private List<int> _0024Fv()
 	{
 		int  = 0;
-		int num = _0024hv(m_dc._0024DNC(), ref );
+		int num = _0024Gv(m_dc._0024AsC(), ref );
 		ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(num);
 		if (configDataSoulSuitInfo == null)
 		{
@@ -303,11 +303,11 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		return list;
 	}
 
-	private int _0024Gv()
+	private int _0024gv()
 	{
 		int num = 0;
 		int  = 0;
-		int num2 = _0024hv(m_dc._0024DNC(), ref );
+		int num2 = _0024Gv(m_dc._0024AsC(), ref );
 		ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(num2);
 		if (configDataSoulSuitInfo == null)
 		{
@@ -324,7 +324,7 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		return num;
 	}
 
-	public static int _0024hv(IEnumerable<SoulItemInfo> _1, ref int _1)
+	public static int _0024Gv(IEnumerable<SoulItemInfo> _1, ref int _1)
 	{
 		if (_1 == null)
 		{
@@ -367,9 +367,9 @@ public class CommonActorCompWeapon : CommonActorCompBase, ICommonActorCompWeapon
 		return 0;
 	}
 
-	public override void _0024pIC()
+	public override void _0024LnC()
 	{
-		base._0024pIC();
-		m_compWeaponPropertiesProvider._0024pIC();
+		base._0024LnC();
+		m_compWeaponPropertiesProvider._0024LnC();
 	}
 }

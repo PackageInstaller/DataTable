@@ -65,21 +65,21 @@ public class HomeXianLinYouLiOutputUITask(string _1) : UITask("HomeXianLinYouLiO
 
 	protected override void UpdateDataCache()
 	{
-		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024TVD();
+		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024lbe();
 		List<HomeAutoTravelData> list = new List<HomeAutoTravelData>();
 		if (homeAutoData != null && homeAutoData.TravelDatas.Capacity != 0)
 		{
 			list = homeAutoData.TravelDatas;
 		}
-		TravelHomeBuilding travelHomeBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		foreach (HomeAutoTravelData item2 in list)
 		{
 			int cityId = item2.CityId;
 			ConfigDataHomeTravelCityInfo configDataHomeTravelCityInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCityInfo(cityId);
-			string cityName = ConfigDataUtils._0024kGb(configDataHomeTravelCityInfo.NameLoc);
+			string cityName = ConfigDataUtils._0024MGb(configDataHomeTravelCityInfo.NameLoc);
 			int level = travelHomeBuilding.GetCityInfo(cityId).Level;
 			TravelUIUtility.GetSpecialtyHourRateAndIcon(cityId, level, out var _, out var _2);
-			string cityLevelStr = ConfigDataUtils._0024KGb((StringTableId)(114 + level));
+			string cityLevelStr = ConfigDataUtils._0024nGb((StringTableId)(114 + level));
 			List<int> list2 = new List<int> { homeAutoData.FoodId };
 			HomeXianLinYouLiOutputItemController.OutputInfo item = new HomeXianLinYouLiOutputItemController.OutputInfo
 			{
@@ -115,7 +115,7 @@ public class HomeXianLinYouLiOutputUITask(string _1) : UITask("HomeXianLinYouLiO
 				num = homeTravelCityLevelConf.Product.get_Item(0).Count;
 			}
 		}
-		double num3 = m_playerContext.GamePlayer._0024UwD(_1, _1, _1);
+		double num3 = m_playerContext.GamePlayer._0024mBe(_1, _1, _1);
 		return TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(num2, num, num3);
 	}
 

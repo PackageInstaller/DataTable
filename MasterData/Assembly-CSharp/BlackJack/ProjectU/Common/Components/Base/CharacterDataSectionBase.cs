@@ -26,67 +26,67 @@ public class CharacterDataSectionBase : DataSection
 
 	public Dictionary<int, KillEffectInfo> m_killEffectDict = new Dictionary<int, KillEffectInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Character;
 	}
 
 	public override void ClearInitedData()
 	{
-		m_characterCache._0024bnb();
+		m_characterCache._0024Enb();
 		m_id2CacheIndex.Clear();
 	}
 
-	public void _0024Jqc(CharacterInfo _1)
+	public void _0024EUc(CharacterInfo _1)
 	{
-		int value = m_characterCache._0024xMb(_1);
+		int value = m_characterCache._0024Anb(_1);
 		m_id2CacheIndex.Add(_1.CharId, value);
 	}
 
-	public void _0024kqc(CharacterInfo _1)
+	public void _0024fUc(CharacterInfo _1)
 	{
-		int value = m_characterCache._0024yMb(_1);
+		int value = m_characterCache._0024Bnb(_1);
 		m_id2CacheIndex.Add(_1.CharId, value);
-		_0024scd();
+		_0024uGd();
 	}
 
-	public void _0024Kqc(int _1)
+	public void _0024FUc(int _1)
 	{
-		int num = _0024Mqc(_1);
-		m_characterCache._0024zMb(num);
+		int num = _0024HUc(_1);
+		m_characterCache._0024Cnb(num);
 		m_id2CacheIndex.Remove(_1);
-		_0024scd();
+		_0024uGd();
 	}
 
-	public CharacterInfo _0024lqc(int _1)
+	public CharacterInfo _0024gUc(int _1)
 	{
 		if (m_id2CacheIndex.TryGetValue(_1, out var value))
 		{
-			return m_characterCache._0024Anb(value).Data;
+			return m_characterCache._0024enb(value).Data;
 		}
 		return null;
 	}
 
-	public IEnumerable<CharacterInfo> _0024Lqc()
+	public IEnumerable<CharacterInfo> _0024GUc()
 	{
-		return m_characterCache._0024cnb();
+		return m_characterCache._0024Fnb();
 	}
 
-	public void _0024mqc(CharacterInfo _1)
+	public void _0024hUc(CharacterInfo _1)
 	{
-		int num = _0024Mqc(_1.CharId);
-		m_characterCache._0024Anb(num).Dirty = true;
-		_0024scd();
+		int num = _0024HUc(_1.CharId);
+		m_characterCache._0024enb(num).Dirty = true;
+		_0024uGd();
 	}
 
-	private int _0024Mqc(int _1)
+	private int _0024HUc(int _1)
 	{
 		int value = 0;
 		if (m_id2CacheIndex.TryGetValue(_1, out value))
 		{
 			return value;
 		}
-		DebugUtility._0024Pdb("Cant find character cache index");
+		DebugUtility._0024rdb("Cant find character cache index");
 		return -1;
 	}
 }

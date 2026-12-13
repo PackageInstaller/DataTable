@@ -9,11 +9,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public static class BagItemHelper
 {
-	private static int _0024QFb = 0;
+	private static int _0024qHb = 0;
 
-	private static readonly ThreadSaftyRandom _0024rFb = new ThreadSaftyRandom();
+	private static readonly ThreadSaftyRandom _0024QHb = new ThreadSaftyRandom();
 
-	private static readonly List<ActorSign> _0024RFb = new List<ActorSign>
+	private static readonly List<ActorSign> _0024rHb = new List<ActorSign>
 	{
 		ActorSign.ActorSign_Fire,
 		ActorSign.ActorSign_Ice,
@@ -23,12 +23,12 @@ public static class BagItemHelper
 		ActorSign.ActorSign_Dusk
 	};
 
-	public static List<BagItem> _0024GKB(ItemType _1, int _1, int _1, List<BagItem> _1 = null)
+	public static List<BagItem> _0024FLB(ItemType _1, int _1, int _1, List<BagItem> _1 = null)
 	{
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		if (configDataItemInfo == null)
 		{
-			DebugUtility._0024Pdb("找不到物品 ID:" + _1);
+			DebugUtility._0024rdb("找不到物品 ID:" + _1);
 			if (_1 != null)
 			{
 				return _1;
@@ -37,7 +37,7 @@ public static class BagItemHelper
 		}
 		if (configDataItemInfo.ItemType != _1)
 		{
-			DebugUtility._0024Pdb("创建物品指定的类型和配置的类型不匹配");
+			DebugUtility._0024rdb("创建物品指定的类型和配置的类型不匹配");
 			if (_1 != null)
 			{
 				return _1;
@@ -45,11 +45,11 @@ public static class BagItemHelper
 			return new List<BagItem>();
 		}
 		List<BagItem> list = ((_1 == null) ? new List<BagItem>() : _1);
-		if (_0024PKB(_1))
+		if (_0024OLB(_1))
 		{
 			for (int i = 0; i < _1; i++)
 			{
-				InstanceBagItem instanceBagItem = _0024QKB(_1, _1);
+				InstanceBagItem instanceBagItem = _0024PLB(_1, _1);
 				if (instanceBagItem != null)
 				{
 					list.Add(instanceBagItem);
@@ -64,28 +64,28 @@ public static class BagItemHelper
 		return list;
 	}
 
-	public static List<BagItem> _0024hKB(ItemInfo _1, List<BagItem> _1 = null)
+	public static List<BagItem> _0024gLB(ItemInfo _1, List<BagItem> _1 = null)
 	{
-		return _0024GKB(_1.ItemType, _1.ItemId, _1.Count, _1);
+		return _0024FLB(_1.ItemType, _1.ItemId, _1.Count, _1);
 	}
 
-	public static List<BagItem> _0024HKB(List<ItemInfo> _1)
+	public static List<BagItem> _0024GLB(List<ItemInfo> _1)
 	{
 		List<BagItem> list = new List<BagItem>();
 		foreach (ItemInfo item in _1)
 		{
-			_0024hKB(item, list);
+			_0024gLB(item, list);
 		}
 		return list;
 	}
 
-	public static SoulItemInfo _0024iKB(int _1, List<CommonPropertyInfo> _1)
+	public static SoulItemInfo _0024hLB(int _1, List<CommonPropertyInfo> _1)
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1) == null)
 		{
 			return null;
 		}
-		long num = _0024RKB(ItemType.ItemType_Soul);
+		long num = _0024QLB(ItemType.ItemType_Soul);
 		SoulItemInfo soulItemInfo = new SoulItemInfo(ItemType.ItemType_Soul, _1, num);
 		if (_1 != null)
 		{
@@ -94,18 +94,18 @@ public static class BagItemHelper
 		return soulItemInfo;
 	}
 
-	public static SoulItemInfo _0024IKB(int _1, int _1, List<CommonPropertyInfo> _1 = null)
+	public static SoulItemInfo _0024HLB(int _1, int _1, List<CommonPropertyInfo> _1 = null)
 	{
 		if (_1 <= 0)
 		{
-			DebugUtility._0024Pdb("魂魄Level不能小于0 ");
+			DebugUtility._0024rdb("魂魄Level不能小于0 ");
 			return null;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1) == null)
 		{
 			return null;
 		}
-		SoulItemInfo soulItemInfo = _0024QKB(ItemType.ItemType_Soul, _1) as SoulItemInfo;
+		SoulItemInfo soulItemInfo = _0024PLB(ItemType.ItemType_Soul, _1) as SoulItemInfo;
 		soulItemInfo.Level = _1;
 		if (_1 != null && _1.Count > 0)
 		{
@@ -114,7 +114,7 @@ public static class BagItemHelper
 		return soulItemInfo;
 	}
 
-	public static ItemFunType _0024jKB(ItemType _1, int _1)
+	public static ItemFunType _0024iLB(ItemType _1, int _1)
 	{
 		ItemFunType result = ItemFunType.ItemFunType_None;
 		if ((uint)(_1 - 1) <= 2u)
@@ -132,7 +132,7 @@ public static class BagItemHelper
 		return result;
 	}
 
-	public static bool _0024JKB(this ItemType _1)
+	public static bool _0024ILB(this ItemType _1)
 	{
 		if (_1 == ItemType.ItemType_MountainArtifact || _1 == ItemType.ItemType_Shenlinjindan)
 		{
@@ -141,7 +141,7 @@ public static class BagItemHelper
 		return false;
 	}
 
-	public static int _0024kKB(BagItem _1)
+	public static int _0024jLB(BagItem _1)
 	{
 		if (_1 == null)
 		{
@@ -165,7 +165,7 @@ public static class BagItemHelper
 		}
 	}
 
-	public static Rarity _0024KKB(ItemType _1, int _1)
+	public static Rarity _0024JLB(ItemType _1, int _1)
 	{
 		switch (_1)
 		{
@@ -187,7 +187,7 @@ public static class BagItemHelper
 		}
 	}
 
-	public static string _0024lKB(ItemType _1, int _1)
+	public static string _0024kLB(ItemType _1, int _1)
 	{
 		switch (_1)
 		{
@@ -210,23 +210,23 @@ public static class BagItemHelper
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 			if (configDataItemInfo == null)
 			{
-				DebugUtility._0024pdb("Cant find item icon " + _1.ToString() + " " + _1);
+				DebugUtility._0024Qdb("Cant find item icon " + _1.ToString() + " " + _1);
 				return "";
 			}
 			return configDataItemInfo.ItemIcon;
 		}
 		default:
-			DebugUtility._0024pdb("Cant find item icon " + _1.ToString() + " " + _1);
+			DebugUtility._0024Qdb("Cant find item icon " + _1.ToString() + " " + _1);
 			return "";
 		}
 	}
 
-	public static string _0024LKB(ItemType _1, int _1)
+	public static string _0024KLB(ItemType _1, int _1)
 	{
 		switch (_1)
 		{
 		case ItemType.ItemType_Character:
-			return ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).CharacterDescStrKey);
+			return ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).CharacterDescStrKey);
 		case ItemType.ItemType_CharacterFragment:
 		case ItemType.ItemType_Item:
 		case ItemType.ItemType_Material:
@@ -237,19 +237,19 @@ public static class BagItemHelper
 		case ItemType.ItemType_MountainArtifact:
 		case ItemType.ItemType_FabaoLinbao:
 		case ItemType.ItemType_SouShenOriginalCard:
-			return ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).ItemDescStrKey);
+			return ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).ItemDescStrKey);
 		default:
-			DebugUtility._0024pdb("Cant find item des " + _1.ToString() + " " + _1);
+			DebugUtility._0024Qdb("Cant find item des " + _1.ToString() + " " + _1);
 			return "";
 		}
 	}
 
-	public static string _0024mKB(ItemType _1, int _1)
+	public static string _0024lLB(ItemType _1, int _1)
 	{
 		switch (_1)
 		{
 		case ItemType.ItemType_Character:
-			return ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).NameStrKey);
+			return ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).NameStrKey);
 		case ItemType.ItemType_CharacterFragment:
 		case ItemType.ItemType_Item:
 		case ItemType.ItemType_Material:
@@ -260,19 +260,19 @@ public static class BagItemHelper
 		case ItemType.ItemType_MountainArtifact:
 		case ItemType.ItemType_FabaoLinbao:
 		case ItemType.ItemType_SouShenOriginalCard:
-			return ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).ItemNameStrKey);
+			return ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).ItemNameStrKey);
 		default:
-			DebugUtility._0024pdb("Cant find item name " + _1.ToString() + " " + _1);
+			DebugUtility._0024Qdb("Cant find item name " + _1.ToString() + " " + _1);
 			return "";
 		}
 	}
 
-	public static string _0024MKB(ItemType _1, int _1)
+	public static string _0024LLB(ItemType _1, int _1)
 	{
-		return UIUtility.GetItemFrame(_0024KKB(_1, _1));
+		return UIUtility.GetItemFrame(_0024JLB(_1, _1));
 	}
 
-	public static ItemFunType _0024nKB(ItemType _1, int _1)
+	public static ItemFunType _0024mLB(ItemType _1, int _1)
 	{
 		switch (_1)
 		{
@@ -292,17 +292,17 @@ public static class BagItemHelper
 		case ItemType.ItemType_FabaoLinbao:
 			return ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).FunType;
 		default:
-			DebugUtility._0024pdb("Cant find item ItemFunType " + _1.ToString() + " " + _1);
+			DebugUtility._0024Qdb("Cant find item ItemFunType " + _1.ToString() + " " + _1);
 			return ItemFunType.ItemFunType_None;
 		}
 	}
 
-	public static List<BagItem> _0024NKB(IEnumerable<BagItem> _1)
+	public static List<BagItem> _0024MLB(IEnumerable<BagItem> _1)
 	{
 		List<BagItem> list = new List<BagItem>();
 		foreach (BagItem item in _1)
 		{
-			if (item._0024SDb())
+			if (item._0024uDb())
 			{
 				list.Add(item);
 				continue;
@@ -318,13 +318,13 @@ public static class BagItemHelper
 			}
 			if (!flag)
 			{
-				list.Add(item._0024bCd());
+				list.Add(item._0024dhd());
 			}
 		}
 		return list;
 	}
 
-	public static void _0024oKB(List<BagItem> _1, BagItem _1)
+	public static void _0024nLB(List<BagItem> _1, BagItem _1)
 	{
 		if (_1 == null || _1 == null)
 		{
@@ -346,7 +346,7 @@ public static class BagItemHelper
 		}
 	}
 
-	public static void _0024OKB(List<BagItem> _1, IEnumerable<BagItem> _1)
+	public static void _0024NLB(List<BagItem> _1, IEnumerable<BagItem> _1)
 	{
 		if (_1 == null || _1 == null)
 		{
@@ -354,11 +354,11 @@ public static class BagItemHelper
 		}
 		foreach (BagItem item in _1)
 		{
-			_0024oKB(_1, item);
+			_0024nLB(_1, item);
 		}
 	}
 
-	public static BagType _0024pKB(ItemType _1)
+	public static BagType _0024oLB(ItemType _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataItemType2BagType> item in ConfigDataLoader.Instance.GetAllConfigDataItemType2BagType())
 		{
@@ -370,7 +370,7 @@ public static class BagItemHelper
 		return BagType.BagType_None;
 	}
 
-	public static bool _0024PKB(ItemType _1)
+	public static bool _0024OLB(ItemType _1)
 	{
 		switch (_1)
 		{
@@ -385,7 +385,7 @@ public static class BagItemHelper
 		}
 	}
 
-	public static List<ItemInfo> _0024qKB(IEnumerable<ItemInfo> _1)
+	public static List<ItemInfo> _0024pLB(IEnumerable<ItemInfo> _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
 		foreach (ItemInfo item in _1)
@@ -407,9 +407,9 @@ public static class BagItemHelper
 		return list;
 	}
 
-	public static InstanceBagItem _0024QKB(ItemType _1, int _1, InstanceBagItemInitInfo _1 = null)
+	public static InstanceBagItem _0024PLB(ItemType _1, int _1, InstanceBagItemInitInfo _1 = null)
 	{
-		long num = _0024RKB(_1);
+		long num = _0024QLB(_1);
 		InstanceBagItem result = null;
 		switch (_1)
 		{
@@ -423,7 +423,7 @@ public static class BagItemHelper
 			}
 			else
 			{
-				soulItemInfo.AdvanceProperties = _0024rKB(_1);
+				soulItemInfo.AdvanceProperties = _0024qLB(_1);
 			}
 			result = soulItemInfo;
 			break;
@@ -456,16 +456,16 @@ public static class BagItemHelper
 			}
 			else
 			{
-				sBSectHuanShouCrystalTermInfo = SelfBuildHelper4HuanShou._0024ufc(_0024rFb, configDataSBSectHuanShouCrystalInfo.Type, 1, null);
+				sBSectHuanShouCrystalTermInfo = SelfBuildHelper4HuanShou._0024THc(_0024QHb, configDataSBSectHuanShouCrystalInfo.Type, 1, null);
 			}
 			if (sBSectHuanShouCrystalTermInfo == null)
 			{
-				DebugUtility._0024Pdb("Product HuanShou Crystal Generate Term Fail for " + _1);
+				DebugUtility._0024rdb("Product HuanShou Crystal Generate Term Fail for " + _1);
 				return null;
 			}
 			sBSectHuanShouCrystalItemInfo.InstanceInfo.TermList.Add(sBSectHuanShouCrystalTermInfo);
-			int index = _0024rFb.Next(0, _0024RFb.Count);
-			sBSectHuanShouCrystalItemInfo.InstanceInfo.OriginElement = _0024RFb.get_Item(index);
+			int index = _0024QHb.Next(0, _0024rHb.Count);
+			sBSectHuanShouCrystalItemInfo.InstanceInfo.OriginElement = _0024rHb.get_Item(index);
 			result = sBSectHuanShouCrystalItemInfo;
 			break;
 		}
@@ -473,7 +473,7 @@ public static class BagItemHelper
 		return result;
 	}
 
-	private static List<CommonPropertyInfo> _0024rKB(int _1)
+	private static List<CommonPropertyInfo> _0024qLB(int _1)
 	{
 		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1);
 		List<int> list = new List<int>();
@@ -491,7 +491,7 @@ public static class BagItemHelper
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		ConfigDataSoulRarityInfo configDataSoulRarityInfo = ConfigDataSoulRarityInfo.Rarity2Info.get_Item(configDataItemInfo.Rarity);
 		int num = Math.Min(list.Count, configDataSoulRarityInfo.Count);
-		_0024rFb.ShuffleWithWeight(list, list2);
+		_0024QHb.ShuffleWithWeight(list, list2);
 		Dictionary<int, int> property2Weight = new Dictionary<int, int>();
 		List<CommonPropertyInfo> list3 = new List<CommonPropertyInfo>();
 		for (int num2 = 0; num2 < num; num2++)
@@ -501,7 +501,7 @@ public static class BagItemHelper
 			{
 				property2Weight.set_Item(configDataSoulRandomPropertyInfo2.ID, configDataSoulRandomPropertyInfo2.Weight);
 			});
-			int randomBumberByAccumulateWeight = _0024rFb.GetRandomBumberByAccumulateWeight(property2Weight);
+			int randomBumberByAccumulateWeight = _0024QHb.GetRandomBumberByAccumulateWeight(property2Weight);
 			ConfigDataSoulRandomPropertyInfo configDataSoulRandomPropertyInfo = ConfigDataLoader.Instance.GetConfigDataSoulRandomPropertyInfo(randomBumberByAccumulateWeight);
 			list3.Add(new CommonPropertyInfo
 			{
@@ -512,13 +512,13 @@ public static class BagItemHelper
 		return list3;
 	}
 
-	private static long _0024RKB(ItemType _1)
+	private static long _0024QLB(ItemType _1)
 	{
-		int num = Interlocked.Increment(ref _0024QFb);
-		return _0024sKB(_1, num);
+		int num = Interlocked.Increment(ref _0024qHb);
+		return _0024rLB(_1, num);
 	}
 
-	public static long _0024sKB(ItemType _1, int _1)
+	public static long _0024rLB(ItemType _1, int _1)
 	{
 		uint num = Convert.ToUInt32(_1);
 		ulong num2 = Convert.ToUInt64(DateTime.Now.Ticks);

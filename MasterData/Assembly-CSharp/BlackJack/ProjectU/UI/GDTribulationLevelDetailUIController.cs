@@ -104,7 +104,7 @@ public class GDTribulationLevelDetailUIController : UIControllerBase
 
 	private void UpdateAchievementInfo(ConfigDataBattleSceneInfo _1)
 	{
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024VUb(_1, BattleType.BattleType_None);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, BattleType.BattleType_None);
 		int num = 0;
 		int num2 = 0;
 		foreach (ConfigDataBattleAchievementInfo item in list)

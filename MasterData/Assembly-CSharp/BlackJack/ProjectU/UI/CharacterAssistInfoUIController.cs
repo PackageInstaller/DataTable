@@ -120,9 +120,9 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 
 	private bool HasStaticActor(int _1)
 	{
-		foreach (IStaticActor item in m_playerContext.GamePlayer._0024AhD())
+		foreach (IStaticActor item in m_playerContext.GamePlayer._0024QmD())
 		{
-			if (item._0024QeC() == _1)
+			if (item._0024MIC() == _1)
 			{
 				return true;
 			}
@@ -188,8 +188,8 @@ public sealed class CharacterAssistInfoUIController : UIControllerBase
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(confAssist.Icon);
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(confAssist.SceneNameStrKey);
-		m_assistDescText.text = ConfigDataUtils._0024kGb(confAssist.AssistDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(confAssist.SceneNameStrKey);
+		m_assistDescText.text = ConfigDataUtils._0024MGb(confAssist.AssistDescStrKey);
 		bool  = false;
 		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out );
 		battleAssistConditionBaseItemUIController.UpdateInfo(confAssist.EyeCharacter);

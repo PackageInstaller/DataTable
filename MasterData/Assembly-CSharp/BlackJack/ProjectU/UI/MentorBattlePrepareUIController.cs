@@ -98,13 +98,13 @@ public class MentorBattlePrepareUIController : UIControllerBase
 		m_bubbleGroup.SetActiveSafely(_1: false);
 		m_getAllState.SetActiveSafely(_1: false);
 		m_cardItemPool.Deactive();
-		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024xYD();
+		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
 		if (souShenGuildHallInfo == null)
 		{
 			Debug.LogError("guildHall == null");
 			return;
 		}
-		SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024rLb(_1);
+		SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024ULb(_1);
 		if (souShenGuildHallMonsterRefinerInfo == null)
 		{
 			Debug.LogError("hallRefinerInfo == null:" + _1);

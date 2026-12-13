@@ -156,28 +156,28 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 				if ((bool)entryView)
 				{
 					entryView.SetRemindClickListener(OnEntryViewRemindBtnClick);
-					entryView.SetQuShuiLiuShangActivityId((m_activity != null) ? m_activity._0024dCe() : (-1));
+					entryView.SetQuShuiLiuShangActivityId((m_activity != null) ? m_activity._0024pIe() : (-1));
 				}
 			}
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.QuShuiLiuShang_RefreshEntries, OnEventRefreshEntries);
+		Singleton<EventManager>.Instance._0024qNb(EventID.QuShuiLiuShang_RefreshEntries, OnEventRefreshEntries);
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		m_playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivity;
 		m_playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOperationalActivity;
-		m_playerContext.GamePlayer._0024nkd(OnRemoveOperationalActivity);
-		m_playerContext.GamePlayer._0024uJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024qOd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		m_quShuiLiuShangMissionCfgs.Clear();
 		m_uiCtrl.EventOnCupViewClick -= OnCupViewClicked;
-		Singleton<EventManager>.Instance._0024pNb(EventID.QuShuiLiuShang_RefreshEntries, OnEventRefreshEntries);
+		Singleton<EventManager>.Instance._0024SNb(EventID.QuShuiLiuShang_RefreshEntries, OnEventRefreshEntries);
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 		m_playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivity;
 		m_playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOperationalActivity;
-		m_playerContext.GamePlayer._0024Nkd(OnRemoveOperationalActivity);
-		m_playerContext.GamePlayer._0024UJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024QOd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
 		base.ClearAllContextAndRes();
 	}
 
@@ -205,9 +205,9 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 
 	private void OnAddNewOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null)
+		if (_1 != null && _1._0024QIe() != null)
 		{
-			OperationalActivityType operationalActivityType = _1._0024eCe();
+			OperationalActivityType operationalActivityType = _1._0024qIe();
 			switch (operationalActivityType)
 			{
 			case OperationalActivityType.OperationalActivityType_Delegate:
@@ -215,7 +215,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 			case OperationalActivityType.OperationalActivityType_PinBallMachine:
 			case OperationalActivityType.OperationalActivityType_QuShuiLiuShang:
 			case OperationalActivityType.OperationalActivityType_FeiHuaLing:
-				Log($"OnAddNewOperationalActivity, id: {_1._0024dCe()}, type: {operationalActivityType}");
+				Log($"OnAddNewOperationalActivity, id: {_1._0024pIe()}, type: {operationalActivityType}");
 				RefreshViews(_1: false);
 				break;
 			}
@@ -224,9 +224,9 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 
 	private void OnUpdateOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null)
+		if (_1 != null && _1._0024QIe() != null)
 		{
-			OperationalActivityType operationalActivityType = _1._0024eCe();
+			OperationalActivityType operationalActivityType = _1._0024qIe();
 			switch (operationalActivityType)
 			{
 			case OperationalActivityType.OperationalActivityType_Delegate:
@@ -234,7 +234,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 			case OperationalActivityType.OperationalActivityType_PinBallMachine:
 			case OperationalActivityType.OperationalActivityType_QuShuiLiuShang:
 			case OperationalActivityType.OperationalActivityType_FeiHuaLing:
-				Log($"OnUpdateOperationalActivity, id: {_1._0024dCe()}, type: {operationalActivityType}");
+				Log($"OnUpdateOperationalActivity, id: {_1._0024pIe()}, type: {operationalActivityType}");
 				RefreshViews(_1: false);
 				break;
 			}
@@ -243,7 +243,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 
 	private void OnRemoveOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		OperationalActivityType operationalActivityType = _1._0024eCe();
+		OperationalActivityType operationalActivityType = _1._0024qIe();
 		switch (operationalActivityType)
 		{
 		case OperationalActivityType.OperationalActivityType_Delegate:
@@ -251,7 +251,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 		case OperationalActivityType.OperationalActivityType_PinBallMachine:
 		case OperationalActivityType.OperationalActivityType_QuShuiLiuShang:
 		case OperationalActivityType.OperationalActivityType_FeiHuaLing:
-			Log($"OnRemoveOperationalActivity, id: {_1._0024dCe()}, type: {operationalActivityType}");
+			Log($"OnRemoveOperationalActivity, id: {_1._0024pIe()}, type: {operationalActivityType}");
 			RefreshViews(_1: false);
 			break;
 		}
@@ -261,7 +261,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 	{
 		if ((bool)m_uiCtrl && m_uiCtrl.gameObject.activeSelf && _1 != null)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
+			ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
 			if (configDataMissionInfo != null && (configDataMissionInfo.MissionType == MissionType.MissionType_Activity || configDataMissionInfo.MissionType == MissionType.MissionType_QuShuiLiuShang || configDataMissionInfo.MissionType == MissionType.MissionType_ActivityDaily))
 			{
 				Log("OnMissionCompleteWaitEvent " + configDataMissionInfo.ID);
@@ -306,7 +306,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 		{
 			if (m_activity != null)
 			{
-				new SharingActivityReward(m_activity._0024DCe()).Start();
+				new SharingActivityReward(m_activity._0024PIe()).Start();
 			}
 		}, delegate
 		{
@@ -321,7 +321,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 		{
 			FeiHuaLingUITask.StartUITask(new FeiHuaLingUIParam
 			{
-				QuShuiLiuShangActivityId = ((m_activity != null) ? m_activity._0024dCe() : (-1))
+				QuShuiLiuShangActivityId = ((m_activity != null) ? m_activity._0024pIe() : (-1))
 			});
 		}
 	}
@@ -334,10 +334,10 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024FTD(quShuiEntryView.ActivityType);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(quShuiEntryView.ActivityType);
 		if (QuShuiLiuShangUIHelper.CheckAndHintEntryActivityOpenCommonLogic(iLBOperationalActivityBase, _1: true))
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
 			if (configDataOperationalActivityInfo == null || !configDataOperationalActivityInfo.OperationalActivityParms.IsIndexValid(0))
 			{
 				LogError($"activityCfg {configDataOperationalActivityInfo.ID} OperationalActivityParms not exist!");
@@ -358,16 +358,16 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 		{
 			return;
 		}
-		ILBFreeTenSelectOperationalActivity iLBFreeTenSelectOperationalActivity = m_playerContext.GamePlayer._0024fTD<ILBFreeTenSelectOperationalActivity>(quShuiEntryView.ActivityType);
+		ILBFreeTenSelectOperationalActivity iLBFreeTenSelectOperationalActivity = m_playerContext.GamePlayer._0024WYD<ILBFreeTenSelectOperationalActivity>(quShuiEntryView.ActivityType);
 		if (QuShuiLiuShangUIHelper.CheckAndHintEntryActivityOpenCommonLogic(iLBFreeTenSelectOperationalActivity, _1: true))
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBFreeTenSelectOperationalActivity._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBFreeTenSelectOperationalActivity._0024QIe();
 			if (configDataOperationalActivityInfo == null || !configDataOperationalActivityInfo.OperationalActivityParms.IsIndexValid(0))
 			{
 				LogError($"activityCfg {configDataOperationalActivityInfo.ID} OperationalActivityParms not exist!");
 				return;
 			}
-			int p = iLBFreeTenSelectOperationalActivity._0024ECe().OperationalActivityParms.get_Item(0).P1;
+			int p = iLBFreeTenSelectOperationalActivity._0024QIe().OperationalActivityParms.get_Item(0).P1;
 			int num = ConfigDataLoader.Instance.GetConfigDataFreeTenSelectTimesInfo(p).CardPoolId.FirstOrDefault();
 			Log("cardPoolID " + num);
 			SelectCardUITask.StartTask(CurrentIntent, null, num);
@@ -422,13 +422,13 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 			LogWarning("SendMissionCompletedConfirmReq: missionId is 0");
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
 		if (iLBGamePlayerProcessingMissionBase == null)
 		{
 			LogWarning("SendMissionCompletedConfirmReq: GetProcessingMissionByConfigId is null");
 			return;
 		}
-		if (!iLBGamePlayerProcessingMissionBase._0024hBe())
+		if (!iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 			return;
@@ -442,9 +442,9 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 			};
 			missionCompletedConfirmReqNetTask.Start();
 		};
-		if (m_playerContext.GamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), action, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), action, null);
 		}
 		else
 		{
@@ -462,9 +462,9 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 				{
 					ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 				}
-				else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask.MissionInfo))
+				else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
 				{
-					CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024bSD(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe()), out var _2);
+					CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
 					ShowRewardUITask.StartUITask(_2);
 				}
 				_1?.Invoke(missionCompletedConfirmReqNetTask);
@@ -486,32 +486,32 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 		base.OnReconnectInitEnd();
 		Log("OnReconnect");
 		InitData(m_currIntent, _1: false);
-		m_playerContext.GamePlayer._0024Nkd(OnRemoveOperationalActivity);
-		m_playerContext.GamePlayer._0024nkd(OnRemoveOperationalActivity);
-		m_playerContext.GamePlayer._0024UJd(OnMissionCompleteWaitEvent);
-		m_playerContext.GamePlayer._0024uJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024QOd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024qOd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
 	}
 
 	public void InitData(UIIntent _1, bool _1)
 	{
-		m_activity = m_playerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
+		m_activity = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
 		if (m_activity != null)
 		{
 			m_quShuiLiuShangMissionCfgs.Clear();
 			IEnumerable<ConfigDataMissionInfo> showQuShuiLiuShangCfgs = QuShuiLiuShangUIHelper.GetShowQuShuiLiuShangCfgs(m_activity);
 			m_quShuiLiuShangMissionCfgs.AddRange(showQuShuiLiuShangCfgs);
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = m_activity._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = m_activity._0024QIe();
 			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.OperationalActivityParms.IsIndexValid(0))
 			{
 				int p = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1;
-				ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024eTD(p);
+				ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024VYD(p);
 				if (iLBOperationalActivityBase != null)
 				{
-					m_shareActivity = OperationalNoticeUtil.GetNotice(iLBOperationalActivityBase._0024DCe());
+					m_shareActivity = OperationalNoticeUtil.GetNotice(iLBOperationalActivityBase._0024PIe());
 				}
 			}
 		}
-		Log(string.Format("InitData: m_activity {0}, m_shareActivity {1}", (m_activity == null) ? "null" : m_activity._0024dCe().ToString(), (m_shareActivity == null) ? "null" : m_shareActivity._0024dCe().ToString()));
+		Log(string.Format("InitData: m_activity {0}, m_shareActivity {1}", (m_activity == null) ? "null" : m_activity._0024pIe().ToString(), (m_shareActivity == null) ? "null" : m_shareActivity._0024pIe().ToString()));
 	}
 
 	public void Quit()
@@ -542,7 +542,7 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 	{
 		if ((bool)m_uiCtrl)
 		{
-			int num = ((m_activity != null) ? m_playerContext.GamePlayer._0024wvD(m_activity._0024dCe()) : 0);
+			int num = ((m_activity != null) ? m_playerContext.GamePlayer._0024NAe(m_activity._0024pIe()) : 0);
 			m_uiCtrl.SetCurrValueText(num.ToString());
 			m_uiCtrl.ShowCupViews(m_quShuiLiuShangMissionCfgs);
 		}
@@ -564,8 +564,8 @@ public class QuShuiLiuShangUITask(string _1) : UITask(typeof(QuShuiLiuShangUITas
 	{
 		if ((bool)m_uiCtrl && m_activity != null)
 		{
-			DateTime dateTime = m_activity._0024FCe();
-			DateTime dateTime2 = m_activity._0024gCe();
+			DateTime dateTime = m_activity._0024RIe();
+			DateTime dateTime2 = m_activity._0024sIe();
 			m_uiCtrl.SetTimeText(dateTime, dateTime2);
 		}
 	}

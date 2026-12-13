@@ -80,7 +80,7 @@ public class ComposeRongLianConfirmUIController : UIControllerBase
 		m_finalItems.Clear();
 		ComposeUtils.GetComposeItems(m_selectBagItems, m_finalItems, ref , ref );
 		ShowReward();
-		m_countText.text = m_selectBagItems.Count + "/" + ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DeComposeMaxNum);
+		m_countText.text = m_selectBagItems.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DeComposeMaxNum);
 	}
 
 	private void ShowReward()

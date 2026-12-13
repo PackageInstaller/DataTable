@@ -60,7 +60,7 @@ public class GDTribulationSpListItemUIController : UIControllerBase
 		m_entryId = _1;
 		bool flag = _1 == CharId;
 		CharId = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		ConfigDataCharacterInfo configDataCharacterInfo = ((_1 == 0) ? null : ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1));
 		CommonUIStateController mainStateController = m_mainStateController;
 		string text;
@@ -99,7 +99,7 @@ public class GDTribulationSpListItemUIController : UIControllerBase
 				m_lastPaintingObj.transform.SetParent(m_heroRoot.transform, worldPositionStays: false);
 			}
 		}
-		m_txtName.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		m_currencyTxt.SetTextSafely(GDTribulationSpUtil.GetSPCharacterCostPoint(_1, _1).ToString());
 	}
 

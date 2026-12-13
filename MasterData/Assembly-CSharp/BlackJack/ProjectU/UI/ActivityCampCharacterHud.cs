@@ -416,11 +416,11 @@ public class ActivityCampCharacterHud : UIControllerBase, IPointerClickHandler, 
 		}
 		if (_1 == null)
 		{
-			m_txtChatPopMsg.text = ConfigDataUtils._0024kGb(configDataDialogueInfo.WordsStrKey);
+			m_txtChatPopMsg.text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024kGb(configDataDialogueInfo.WordsStrKey);
+			string text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
 			foreach (KeyValuePair<string, string> item in _1)
 			{
 				text = text.Replace(item.Key, item.Value);

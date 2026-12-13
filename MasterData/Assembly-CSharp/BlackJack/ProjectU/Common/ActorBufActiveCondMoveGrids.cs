@@ -18,10 +18,10 @@ public class ActorBufActiveCondMoveGrids : ActorBufActiveCondBase
 		_0024TG = _1.CondParam3;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		int num = (_0024SG ? battleActorChar._0024jEC() : battleActorChar._0024GEC());
+		int num = (_0024SG ? battleActorChar._0024fjC() : battleActorChar._0024CjC());
 		return _0024tG switch
 		{
 			1 => num > _0024TG, 

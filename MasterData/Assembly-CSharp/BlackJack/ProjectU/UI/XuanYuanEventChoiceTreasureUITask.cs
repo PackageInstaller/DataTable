@@ -91,7 +91,7 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 			int structParam = obj.GetStructParam<int>("towerid");
 			int structParam2 = obj.GetStructParam<int>("eventid");
 			int _2 = 0;
-			projectUPlayerContext.GamePlayer._0024vID(structParam, structParam2, out _2);
+			projectUPlayerContext.GamePlayer._0024loD(structParam, structParam2, out _2);
 			if (_2 != 0)
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
@@ -114,7 +114,7 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 		{
 			UIIntentReturnable uIIntentReturnable = m_currIntent as UIIntentReturnable;
 			int structParam = uIIntentReturnable.GetStructParam<int>("towerid");
-			ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(structParam) : null)?.GetCurrEventInfo();
+			ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(structParam) : null)?.GetCurrEventInfo();
 			if (climbTowerEventInfo == null)
 			{
 				return;

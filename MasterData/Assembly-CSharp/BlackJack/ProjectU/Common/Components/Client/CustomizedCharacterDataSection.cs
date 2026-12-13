@@ -10,12 +10,12 @@ public sealed class CustomizedCharacterDataSection : CustomizedCharacterDataSect
 	{
 		ClearInitedData();
 		CustomizedCharacterDataSectionNtf customizedCharacterDataSectionNtf = _1 as CustomizedCharacterDataSectionNtf;
-		_0024jcb((ushort)customizedCharacterDataSectionNtf.Version, (ushort)customizedCharacterDataSectionNtf.Version);
+		_0024Kcb((ushort)customizedCharacterDataSectionNtf.Version, (ushort)customizedCharacterDataSectionNtf.Version);
 		PVPInited = customizedCharacterDataSectionNtf.PVPCharInited;
 		foreach (ProCustomizedCharacterInfo pVPChar in customizedCharacterDataSectionNtf.PVPCharList)
 		{
-			CustomizedCharacterInfo customizedCharacterInfo = PBTransformer._0024qYb(pVPChar);
-			_0024Wqc(customizedCharacterInfo);
+			CustomizedCharacterInfo customizedCharacterInfo = PBTransformer._0024VYb(pVPChar);
+			_0024RUc(customizedCharacterInfo);
 		}
 	}
 }

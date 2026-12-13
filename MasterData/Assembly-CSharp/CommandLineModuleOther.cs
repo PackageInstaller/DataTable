@@ -345,7 +345,7 @@ public class CommandLineModuleOther : CommandLineModule
 			for (int num3 = 0; num3 < num; num3++)
 			{
 				ConfigDataItemInfo configDataItemInfo = array[num3];
-				string text = string.Format("{0} {1} | {2} {3} | {4} {5} | Hidden {6} |", configDataItemInfo.ID, ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey), (int)configDataItemInfo.ItemType, configDataItemInfo.ItemType.ToString(), (int)configDataItemInfo.Rarity, configDataItemInfo.Rarity.ToString(), configDataItemInfo.Hidden ? "✔" : "✖");
+				string text = string.Format("{0} {1} | {2} {3} | {4} {5} | Hidden {6} |", configDataItemInfo.ID, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), (int)configDataItemInfo.ItemType, configDataItemInfo.ItemType.ToString(), (int)configDataItemInfo.Rarity, configDataItemInfo.Rarity.ToString(), configDataItemInfo.Hidden ? "✔" : "✖");
 				if (num3 < num2)
 				{
 					CommandLineModule.Print(text);

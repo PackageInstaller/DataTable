@@ -68,7 +68,7 @@ public class EquipSeparatorWeaponUI : UIControllerBase
 				return;
 			}
 			RefreshSoulStoneUI(_1);
-			WeaponInfo weaponInfo = _1._0024fid();
+			WeaponInfo weaponInfo = _1._0024HMd();
 			int _2 = 0;
 			int charWeaponUsingFaBao = _1.GetCharWeaponUsingFaBao(out _2);
 			bool flag = weaponInfo != null && FaBaoUtility.IsFuncOpen(_1: false) && charWeaponUsingFaBao > 0;
@@ -84,16 +84,16 @@ public class EquipSeparatorWeaponUI : UIControllerBase
 				m_weaponImage.SetActiveSafely(_1: false);
 				m_fabaoImage.SetActiveSafely(_1: true);
 				IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-				FaBaoActor faBaoActor = ((gamePlayer != null) ? (gamePlayer._0024GnD(charWeaponUsingFaBao) as FaBaoActor) : null);
+				FaBaoActor faBaoActor = ((gamePlayer != null) ? (gamePlayer._0024WsD(charWeaponUsingFaBao) as FaBaoActor) : null);
 				FaBaoUtility.SetFaBaoSmallIcon(m_fabaoImage, charWeaponUsingFaBao);
-				m_leveltext.text = ((faBaoActor != null) ? faBaoActor._0024VjC().ToString() : string.Empty);
+				m_leveltext.text = ((faBaoActor != null) ? faBaoActor._0024sNC().ToString() : string.Empty);
 				return;
 			}
 			if (flag2 && (bool)m_carryButtonUIState)
 			{
 				m_carryButtonUIState.SetToUIStateExtra("Use");
 			}
-			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024WDC();
+			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
 			if (configDataWeaponGradeInfo == null)
 			{
 				Debug.LogError("in UpdateWeaponBasicInfo, gradeInfo is null !!!");
@@ -102,7 +102,7 @@ public class EquipSeparatorWeaponUI : UIControllerBase
 			m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 			m_weaponImage.SetActiveSafely(_1: true);
 			m_fabaoImage.SetActiveSafely(_1: false);
-			m_leveltext.text = _1._0024fid().EnhanceLevel.ToString();
+			m_leveltext.text = _1._0024HMd().EnhanceLevel.ToString();
 		}
 		catch (Exception ex)
 		{
@@ -112,7 +112,7 @@ public class EquipSeparatorWeaponUI : UIControllerBase
 
 	private void RefreshSoulStoneUI(StaticActor _1)
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 		for (int i = 0; i < array.Length && i < m_slotUIs.Count; i++)
 		{
 			WeaponSlotStatus key = array[i].Key;
@@ -127,7 +127,7 @@ public class EquipSeparatorWeaponUI : UIControllerBase
 				m_slotUIs.get_Item(i).RefreshUI(null, false);
 				continue;
 			}
-			ConfigDataCharacterWeaponInfo config = _1._0024fid().Config;
+			ConfigDataCharacterWeaponInfo config = _1._0024HMd().Config;
 			string empty = string.Empty;
 			if (i < config.OpenSlotEnhanceLevels.Count)
 			{
@@ -135,7 +135,7 @@ public class EquipSeparatorWeaponUI : UIControllerBase
 			}
 			else
 			{
-				Debug.LogErrorFormat("{0}的武器槽索引{1}超过了总的槽位数B{2}", _1._0024QeC(), i, config.OpenSlotEnhanceLevels.Count);
+				Debug.LogErrorFormat("{0}的武器槽索引{1}超过了总的槽位数B{2}", _1._0024MIC(), i, config.OpenSlotEnhanceLevels.Count);
 				empty = string.Empty;
 			}
 			m_slotUIs.get_Item(i).RefreshUI(null, _1: true, empty);

@@ -9,7 +9,7 @@ public class FacilitieChangeStateProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessFacilitieChangeState actionProcessFacilitieChangeState)
 		{
-			int num = actionProcessFacilitieChangeState.m_owner._0024EbC();
+			int num = actionProcessFacilitieChangeState.m_owner._0024AFC();
 			if (actionProcessFacilitieChangeState.m_owner is BattleActorFacilitie battleActorFacilitie)
 			{
 				SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(num, ActorType.Facilitie);

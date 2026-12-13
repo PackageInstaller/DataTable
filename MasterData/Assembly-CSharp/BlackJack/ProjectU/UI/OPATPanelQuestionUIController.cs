@@ -16,7 +16,7 @@ public class OPATPanelQuestionUIController : OPATPanelBaseUIController
 		{
 			return;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
 		for (int i = 0; i < m_questionItems.Length; i++)
 		{
 			ActivityParam activityParam = ((i < operationalActivityParms.Count) ? operationalActivityParms.get_Item(i) : null);

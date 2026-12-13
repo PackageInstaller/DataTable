@@ -173,7 +173,7 @@ public class SouShenMapSceneController : YunShanMapSceneControllerBase
 		SouShenExploreClientData _2 = null;
 		SouShenAreaSaveData _3 = null;
 		bool positionByAreaId = Singleton<SouShenLocalDataManager>.Instance.GetPositionByAreaId(m_areaId, out _3);
-		bool flag = GameStaticVar.gamePlayer._0024wwd(m_areaId, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024gbD(m_areaId, out _2);
 		if (positionByAreaId && (_1 || _2 == null || _3.m_time >= _2.Time))
 		{
 			Debug.Log("SouShenMapSceneController.SpawnHeroActor use localData");

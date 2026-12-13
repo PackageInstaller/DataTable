@@ -184,7 +184,7 @@ public sealed class FestivalWordUIController : UIControllerBase
 	{
 		get
 		{
-			int num = GameStaticVar.gamePlayer._0024FpD();
+			int num = GameStaticVar.gamePlayer._0024VuD();
 			return ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num);
 		}
 	}
@@ -203,8 +203,8 @@ public sealed class FestivalWordUIController : UIControllerBase
 
 	public void ShowView(FestivalWordUITask.SendWordUIType _1, bool _1)
 	{
-		m_coupletsInfo = GameStaticVar.gamePlayer._0024ZOD();
-		m_ownWords = (from keyValuePair in GameStaticVar.gamePlayer._0024ApD()
+		m_coupletsInfo = GameStaticVar.gamePlayer._0024PuD();
+		m_ownWords = (from keyValuePair in GameStaticVar.gamePlayer._0024QuD()
 			orderby keyValuePair.Value
 			select keyValuePair).ToDictionary((KeyValuePair<int, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<int, int> keyValuePair) => keyValuePair.Value);
 		ChgPanelByType(_1, _1);
@@ -221,12 +221,12 @@ public sealed class FestivalWordUIController : UIControllerBase
 		UpdateScroll(m_topWordCtrlLst, ConfWordsAuspiciousCoupletsInfo.TopScrollContent, ConfWordsAuspiciousCoupletsInfo.TopScroll, CoupletsScrollType.CoupletsScrollType_TopScroll);
 		UpdateScroll(m_leftWordCtrlLst, ConfWordsAuspiciousCoupletsInfo.LeftScrollContent, ConfWordsAuspiciousCoupletsInfo.LeftScroll, CoupletsScrollType.CoupletsScrollType_LeftScroll);
 		UpdateScroll(m_rightWordCtrlLst, ConfWordsAuspiciousCoupletsInfo.RightScrollContent, ConfWordsAuspiciousCoupletsInfo.RightScroll, CoupletsScrollType.CoupletsScrollType_RightScroll);
-		int num = GameStaticVar.gamePlayer._0024apD().Count() + 1;
+		int num = GameStaticVar.gamePlayer._0024quD().Count() + 1;
 		int count = ConfigDataLoader.Instance.GetAllConfigDataWordsAuspiciousCoupletsInfo().Count;
 		num = ((num > count) ? count : num);
-		m_valueText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip2), num + "/" + count);
+		m_valueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip2), num + "/" + count);
 		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024XOD(out );
+		bool flag = GameStaticVar.gamePlayer._0024NuD(out );
 		m_fontText.SetActiveSafely(flag);
 		m_effectImage.SetActiveSafely(flag);
 	}
@@ -398,7 +398,7 @@ public sealed class FestivalWordUIController : UIControllerBase
 
 	private void UpdateAskWord()
 	{
-		int num = GameStaticVar.gamePlayer._0024bpD();
+		int num = GameStaticVar.gamePlayer._0024ruD();
 		m_askItemCtrl.Hide();
 		if (num != 0)
 		{

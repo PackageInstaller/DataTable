@@ -39,7 +39,7 @@ public class FillColorMainColorBtnUI : UIControllerBase
 		m_colorConfigId = _1;
 		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(_1);
 		Text colornNametext = m_colornNametext;
-		string text = (m_lockColorNameText.text = ConfigDataUtils._0024kGb(configDataDunHuangMuralColorInfo.ColorNameStrKey));
+		string text = (m_lockColorNameText.text = ConfigDataUtils._0024MGb(configDataDunHuangMuralColorInfo.ColorNameStrKey));
 		colornNametext.text = text;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataDunHuangMuralColorInfo.UnlockItem);
 		UIUtility.SetItemIcon(m_colorIconImage, configDataItemInfo.ID, configDataItemInfo.ItemType);

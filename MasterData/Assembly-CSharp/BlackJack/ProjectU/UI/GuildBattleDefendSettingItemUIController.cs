@@ -129,7 +129,7 @@ public class GuildBattleDefendSettingItemUIController : UIControllerBase
 	{
 		m_isInit = true;
 		m_formationInfo = _1;
-		m_selfFormation = _1 != null && _1.DeployerSummary.UserId == GameStaticVar.gamePlayer._0024PeD();
+		m_selfFormation = _1 != null && _1.DeployerSummary.UserId == GameStaticVar.gamePlayer._0024ojD();
 		m_canEditFormation = _1;
 		m_isSelect = _1 && !_1;
 		m_isManagerMode = _1;

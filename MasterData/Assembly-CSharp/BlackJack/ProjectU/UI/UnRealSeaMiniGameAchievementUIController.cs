@@ -47,9 +47,9 @@ public class UnRealSeaMiniGameAchievementUIController : UIControllerBase
 		m_completedMissionInfos.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase item in _1)
 		{
-			if (item._0024hBe() || !item._0024FBe().IsClientHide)
+			if (item._0024tHe() || !item._0024RHe().IsClientHide)
 			{
-				if (item._0024hBe())
+				if (item._0024tHe())
 				{
 					m_completedCanRewardMissions.Add(item);
 				}
@@ -107,7 +107,7 @@ public class UnRealSeaMiniGameAchievementUIController : UIControllerBase
 		{
 			if (EventOnRewardBtnClick != null)
 			{
-				EventOnRewardBtnClick(_1._0024GBe());
+				EventOnRewardBtnClick(_1._0024SHe());
 			}
 		});
 		return component;

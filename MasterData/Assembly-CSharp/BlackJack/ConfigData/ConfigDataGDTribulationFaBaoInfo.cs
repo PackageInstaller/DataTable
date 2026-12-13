@@ -121,7 +121,7 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string ModuleName => ConfigDataUtils._0024kGb(ModuleNameStrKey);
+	public string ModuleName => ConfigDataUtils._0024MGb(ModuleNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ModuleDescStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataGDTribulationFaBaoInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string ModuleDesc => ConfigDataUtils._0024kGb(ModuleDescStrKey);
+	public string ModuleDesc => ConfigDataUtils._0024MGb(ModuleDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationFaBaoInfo()

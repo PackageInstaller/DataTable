@@ -167,7 +167,7 @@ public class FengShenSelectInitHeroUIController : UIControllerBase
 	{
 		if (_1)
 		{
-			string text = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1).UnlockDescStrKey);
+			string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1).UnlockDescStrKey);
 			m_leftStateCtrl.SetToUIStateExtra("Gray", true);
 			m_leftStateCtrl.gameObject.FindChild("TipGroup/DescText").GetComponent<Text>().text = text;
 		}
@@ -177,7 +177,7 @@ public class FengShenSelectInitHeroUIController : UIControllerBase
 		}
 		if (_1)
 		{
-			string text2 = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1).UnlockDescStrKey);
+			string text2 = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1).UnlockDescStrKey);
 			m_rightStateCtrl.SetToUIStateExtra("Gray", true);
 			m_rightStateCtrl.gameObject.FindChild("TipGroup/DescText").GetComponent<Text>().text = text2;
 		}

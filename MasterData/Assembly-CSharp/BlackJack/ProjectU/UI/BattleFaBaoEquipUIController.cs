@@ -106,11 +106,11 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		m_propertyCtrlList.Add(GameObjectUtility.AddControllerToGameObject<BattleFaBaoPropertyUIController>(m_iconGroup4));
 		m_propertyCtrlList.Add(GameObjectUtility.AddControllerToGameObject<BattleFaBaoPropertyUIController>(m_iconGroup5));
 		m_propertiesMaxValue.Clear();
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoHpMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoPhysicAttackMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoPhysicDefendMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoMagicAttackMax));
-		m_propertiesMaxValue.Add(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoMagicDefendMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoHpMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoPhysicAttackMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoPhysicDefendMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMagicAttackMax));
+		m_propertiesMaxValue.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMagicDefendMax));
 		m_faBaoItemDetail = GameObjectUtility.AddControllerToGameObject<BattleFaBaoItemDetailUIController>(m_descPanel);
 		m_faBaoItemDetail.EventOnClose += FaBaoItemDetailPanelCloseButtonClick;
 		m_faBaoItemDetail.SetButtonClickListener("m_equipButton", FaBaoItemEquipButtonClick);
@@ -168,22 +168,22 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 
 	private void UpdateTitleInfo()
 	{
-		int num = GameStaticVar.gamePlayer._0024cRd();
+		int num = GameStaticVar.gamePlayer._0024gwd();
 		ConfigDataFaBaoCarry configDataFaBaoCarry = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(num);
 		int num2 = 0;
 		if (Singleton<BattleManager>.Instance != null && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			num2 = Singleton<BattleManager>.Instance.mainBattle._0024YYC();
+			num2 = Singleton<BattleManager>.Instance.mainBattle._0024ADd();
 		}
-		FaBaoFormationSetupActor faBaoFormationSetupActor = GameStaticVar.gamePlayer._0024aRd(num2);
+		FaBaoFormationSetupActor faBaoFormationSetupActor = GameStaticVar.gamePlayer._0024ewd(num2);
 		bool flag = false;
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in configDataFaBaoCarry.CarrySlots)
 		{
-			bool flag2 = GameStaticVar.gamePlayer._0024NnD(carrySlot.SlotId);
-			int num3 = GameStaticVar.gamePlayer._0024onD(carrySlot.SlotId);
-			int num4 = faBaoFormationSetupActor._0024HHB(carrySlot.SlotId);
+			bool flag2 = GameStaticVar.gamePlayer._0024DSD(carrySlot.SlotId);
+			int num3 = GameStaticVar.gamePlayer._0024eSD(carrySlot.SlotId);
+			int num4 = faBaoFormationSetupActor._0024tiB(carrySlot.SlotId);
 			string text = $"{num4 * 100 / 10000}%";
-			flag = num4 - faBaoFormationSetupActor._0024HHB(carrySlot.SlotId, _1: false) > 0;
+			flag = num4 - faBaoFormationSetupActor._0024tiB(carrySlot.SlotId, _1: false) > 0;
 			switch (carrySlot.SlotId)
 			{
 			case 1:
@@ -214,27 +214,27 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		}
 		if (faBaoFormationSetupActor != null)
 		{
-			m_initPowerValueText.text = $"{faBaoFormationSetupActor._0024GHB()}/{faBaoFormationSetupActor._0024hHB()}";
+			m_initPowerValueText.text = $"{faBaoFormationSetupActor._0024siB()}/{faBaoFormationSetupActor._0024SiB()}";
 			for (int i = 0; i < m_propertiesIds.Count; i++)
 			{
-				faBaoFormationSetupActor._0024fHB(1, m_propertiesIds.get_Item(i), _1: false, out var );
+				faBaoFormationSetupActor._0024QiB(1, m_propertiesIds.get_Item(i), _1: false, out var );
 				int num5 = (int)(long);
-				faBaoFormationSetupActor._0024fHB(2, m_propertiesIds.get_Item(i), _1: false, out );
+				faBaoFormationSetupActor._0024QiB(2, m_propertiesIds.get_Item(i), _1: false, out );
 				int num6 = (int)(long);
-				faBaoFormationSetupActor._0024fHB(3, m_propertiesIds.get_Item(i), _1: false, out );
+				faBaoFormationSetupActor._0024QiB(3, m_propertiesIds.get_Item(i), _1: false, out );
 				int num7 = (int)(long);
 				m_propertyCtrlList.get_Item(i).UpdateInfo(num5, num6, num7, m_propertiesMaxValue.get_Item(i));
-				Fix64 fix = faBaoFormationSetupActor._0024gHB(1, m_propertiesIds.get_Item(i));
-				Fix64 fix2 = faBaoFormationSetupActor._0024gHB(2, m_propertiesIds.get_Item(i));
-				Fix64 fix3 = faBaoFormationSetupActor._0024gHB(3, m_propertiesIds.get_Item(i));
+				Fix64 fix = faBaoFormationSetupActor._0024RiB(1, m_propertiesIds.get_Item(i));
+				Fix64 fix2 = faBaoFormationSetupActor._0024RiB(2, m_propertiesIds.get_Item(i));
+				Fix64 fix3 = faBaoFormationSetupActor._0024RiB(3, m_propertiesIds.get_Item(i));
 				int num8 = num5 * (int)(long)fix + num6 * (int)(long)fix2 + num7 * (int)(long)fix3;
-				faBaoFormationSetupActor._0024FHB(1, m_propertiesIds.get_Item(i), out var _2);
+				faBaoFormationSetupActor._0024riB(1, m_propertiesIds.get_Item(i), out var _2);
 				int num9 = (int)(long)_2;
-				faBaoFormationSetupActor._0024FHB(2, m_propertiesIds.get_Item(i), out _2);
+				faBaoFormationSetupActor._0024riB(2, m_propertiesIds.get_Item(i), out _2);
 				int num10 = (int)(long)_2;
-				faBaoFormationSetupActor._0024FHB(3, m_propertiesIds.get_Item(i), out _2);
+				faBaoFormationSetupActor._0024riB(3, m_propertiesIds.get_Item(i), out _2);
 				int num11 = (int)(long)_2;
-				faBaoFormationSetupActor._0024EHB(m_propertiesIds.get_Item(i), out var _);
+				faBaoFormationSetupActor._0024qiB(m_propertiesIds.get_Item(i), out var _);
 				m_propertyCtrlList.get_Item(i).UpdateExtra(num9, num10, num11, m_propertiesMaxValue.get_Item(i) + num8, flag);
 			}
 		}
@@ -246,7 +246,7 @@ public class BattleFaBaoEquipUIController : UIControllerBase
 		{
 			faBaoItem.Hide();
 		}
-		IEnumerable<IFaBaoActor> enumerable = GameStaticVar.gamePlayer._0024gnD();
+		IEnumerable<IFaBaoActor> enumerable = GameStaticVar.gamePlayer._0024wsD();
 		int num = 0;
 		foreach (IFaBaoActor item2 in enumerable)
 		{

@@ -14,7 +14,7 @@ public class CrosswordAnswerCompNetTask : NetWorkTaskBase
 	{
 		m_mapId = _1;
 		List<int> list = new List<int>();
-		foreach (int item in GameStaticVar.gamePlayer._0024nkD())
+		foreach (int item in GameStaticVar.gamePlayer._0024dPD())
 		{
 			ConfigDataCrosswordAnswerInfo configDataCrosswordAnswerInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordAnswerInfo(item);
 			if (configDataCrosswordAnswerInfo != null && configDataCrosswordAnswerInfo.MapId != _1)

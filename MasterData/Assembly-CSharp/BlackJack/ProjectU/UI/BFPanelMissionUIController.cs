@@ -117,7 +117,7 @@ public class BFPanelMissionUIController : BFPanelBaseUIController
 		{
 			return;
 		}
-		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024tce();
+		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024fIe();
 		if (OperateBackFlowUtil.GetMissionDay() > _1)
 		{
 			m_lastSelectDay = _1;
@@ -131,7 +131,7 @@ public class BFPanelMissionUIController : BFPanelBaseUIController
 
 	private bool CanDayGetReward(int _1)
 	{
-		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024tce();
+		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024fIe();
 		if (OperateBackFlowUtil.GetMissionDay() <= _1)
 		{
 			return false;

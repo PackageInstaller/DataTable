@@ -200,7 +200,7 @@ public class CTriditionalStyleType2SelectTreasureUITask(string _1) : UITask(type
 	{
 		Debug.Log("CTriditionalStyleType2SelectTreasureUITask.OnFightButtonClick");
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024EgD(m_entryId, m_levelId, m_selectBufId, out _2))
+		if (!GameStaticVar.gamePlayer._0024dlD(m_entryId, m_levelId, m_selectBufId, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;

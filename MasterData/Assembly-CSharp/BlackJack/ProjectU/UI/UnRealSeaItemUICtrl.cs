@@ -76,7 +76,7 @@ public sealed class UnRealSeaItemUICtrl : UIControllerBase
 		{
 			m_goRedMark.SetActiveSafely(_1: false);
 		}
-		m_txtNum.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_txtNum.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 	}
 
 	public void PlayShowState(float _1)

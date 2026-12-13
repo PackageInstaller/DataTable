@@ -9,32 +9,32 @@ public class ActorBufRebound : ActorBufTriggerable
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (!m_owner._0024OBC().ActiveSkill._0024OCA())
+		if (!m_owner._0024kgC().ActiveSkill._0024mCA())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		FightCtx fightCtx = m_owner._0024OBC();
+		FightCtx fightCtx = m_owner._0024kgC();
 		if (fightCtx.ActiveSkill != null && fightCtx.ActiveSkillAttackInfo != null)
 		{
 			int num = 0;
-			AttackEffectInfo attackEffectInfo = fightCtx.ActiveSkillAttackInfo._0024vyA(m_owner);
+			AttackEffectInfo attackEffectInfo = fightCtx.ActiveSkillAttackInfo._0024WyA(m_owner);
 			if (attackEffectInfo.m_damageInfo != null)
 			{
 				num = attackEffectInfo.m_damageInfo.m_showDamage;
 			}
-			int num2 = num * _0024yQ() / 10000;
-			ActorBufTriggerHelper._0024dU(fightCtx.ActiveSkill._0024boC(), m_owner, num2, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, new DamageSourceInfo(DamageSourceType.Buff, _0024wK()));
+			int num2 = num * _0024XQ() / 10000;
+			ActorBufTriggerHelper._0024CU(fightCtx.ActiveSkill._0024ysC(), m_owner, num2, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, new DamageSourceInfo(DamageSourceType.Buff, _0024wK()));
 		}
 	}
 
-	protected int _0024yQ()
+	protected int _0024XQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

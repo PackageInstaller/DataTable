@@ -151,7 +151,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		m_mainController.SetButtonClickListener("m_backButton", OnBackBtnClick);
 		m_mainController.EventOnHeroItemClick += OnHeroItemClick;
 		m_mainController.EventOnHeroItemDetailBtnClick += OnHeroItemDetailBtnClick;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 		m_mainController.SetButtonClickListener("m_filterButton", OnSortBtnClick);
 		m_mainController.SetButtonClickListener("m_closeButton", OnCloseBtnClick);
 	}
@@ -160,7 +160,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 	{
 		m_mainController.EventOnHeroItemClick -= OnHeroItemClick;
 		m_mainController.EventOnHeroItemDetailBtnClick -= OnHeroItemDetailBtnClick;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -176,7 +176,7 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		Debug.Log("确认选人按钮点击");
 		if (m_selectHeroInfos.Count != m_selectHeroNum)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
 			return;
 		}
 		List<int> list = new List<int>();
@@ -272,12 +272,12 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		{
 			if (m_selectHeroInfos.Count == 3)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerSelectCharacter));
 				return;
 			}
 			if (_1.m_heroItemInfo.HeroItemState == HeroItemState.Lock)
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ClimbTowerCharacterUnlockInfo);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ClimbTowerCharacterUnlockInfo);
 				int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
 				foreach (ClimbTowerActorUnlockCondition item in ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(towerId).ActorUnlockCondition)
 				{
@@ -308,8 +308,8 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		int actorPool = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(XuanYuanSwordTowerClimbData.Instance.TowerId).ActorPool;
 		foreach (int filterParam in ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(actorPool).FilterParams)
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024Lqd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam);
-			if (m_playerContext.GamePlayer._0024mqd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam))
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024PUd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam);
+			if (m_playerContext.GamePlayer._0024qUd(XuanYuanSwordTowerClimbData.Instance.TowerId, filterParam))
 			{
 				m_heroInfos.Add(new XYSHeroInfo(staticActor, XuanYuanSwordTowerClimbData.Instance.TowerId));
 			}
@@ -387,12 +387,12 @@ public class XYSCharacterSelectUITask(string _1) : UITask(typeof(XYSCharacterSel
 		string text = null;
 		if (m_sortBtnState == SortBtnState.Default)
 		{
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_Default);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_Default);
 		}
 		if (m_sortBtnState == SortBtnState.Career)
 		{
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
 		}
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeSign);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeSign);
 	}
 }

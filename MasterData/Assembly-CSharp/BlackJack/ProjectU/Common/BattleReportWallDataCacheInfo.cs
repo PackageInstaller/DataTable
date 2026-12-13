@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class BattleReportWallDataCacheInfo
 {
 	[CompilerGenerated]
-	private ulong _0024KaA;
+	private ulong _0024NaA;
 
 	public List<int> WinCharIds = new List<int>();
 
@@ -15,19 +15,19 @@ public class BattleReportWallDataCacheInfo
 	public List<int> Tags = new List<int>();
 
 	[CompilerGenerated]
-	private long _0024laA;
+	private long _0024oaA;
 
 	public ulong InstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KaA;
+			return _0024NaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KaA = value;
+			_0024NaA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class BattleReportWallDataCacheInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024laA;
+			return _0024oaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024laA = value;
+			_0024oaA = value;
 		}
 	}
 }

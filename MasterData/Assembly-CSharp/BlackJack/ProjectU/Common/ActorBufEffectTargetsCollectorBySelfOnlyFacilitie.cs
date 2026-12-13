@@ -7,17 +7,17 @@ public class ActorBufEffectTargetsCollectorBySelfOnlyFacilitie : ActorBufEffectT
 	{
 	}
 
-	protected override bool _0024DhC(BattleActorChar _1)
+	protected override bool _0024aLC(BattleActorChar _1)
 	{
-		if (_1._0024oeC())
+		if (_1._0024JIC())
 		{
 			return _1 is BattleActorFacilitie;
 		}
 		return false;
 	}
 
-	protected override BattleActorChar _0024bhC(BattleGrid _1)
+	protected override BattleActorChar _0024XlC(BattleGrid _1)
 	{
-		return _1._0024NH();
+		return _1._0024oH();
 	}
 }

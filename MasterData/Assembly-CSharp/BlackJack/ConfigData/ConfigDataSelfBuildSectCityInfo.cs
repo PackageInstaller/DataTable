@@ -167,7 +167,7 @@ public sealed class ConfigDataSelfBuildSectCityInfo : IMessage<ConfigDataSelfBui
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public void AddDefendFormationGrid(List<ConfActorPose> _1)
 	{

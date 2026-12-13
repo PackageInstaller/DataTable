@@ -23,7 +23,7 @@ public class ScreenRadialBlurBehaviour : TimelineBehaviourEx
 			ScreenRadialBlurClip screenRadialBlurClip = m_clip as ScreenRadialBlurClip;
 			if (screenRadialBlurClip != null)
 			{
-				Singleton<EventManager>.Instance._0024tNb(EventID.Timeline_ScreenRadialBlur, _1: false, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
+				Singleton<EventManager>.Instance._0024WNb(EventID.Timeline_ScreenRadialBlur, _1: false, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
 			}
 		}
 	}
@@ -36,7 +36,7 @@ public class ScreenRadialBlurBehaviour : TimelineBehaviourEx
 			ScreenRadialBlurClip screenRadialBlurClip = m_clip as ScreenRadialBlurClip;
 			if (screenRadialBlurClip != null)
 			{
-				Singleton<EventManager>.Instance._0024tNb(EventID.Timeline_ScreenRadialBlur, _1: true, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
+				Singleton<EventManager>.Instance._0024WNb(EventID.Timeline_ScreenRadialBlur, _1: true, screenRadialBlurClip.m_blurCenter, screenRadialBlurClip.m_blurFactor);
 			}
 			m_isPlayed = true;
 		}

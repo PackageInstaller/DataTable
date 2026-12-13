@@ -28,7 +28,7 @@ public class OPATPanelSevenDayUIController : OPATPanelBaseUIController
 			return;
 		}
 		ActivityParam activityParam = null;
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
 		for (int i = 0; i < operationalActivityParms.Count; i++)
 		{
 			if (i < m_dayItems.Length)
@@ -47,7 +47,7 @@ public class OPATPanelSevenDayUIController : OPATPanelBaseUIController
 		}
 		else
 		{
-			activityParam2 = ((activityParam != null) ? activityParam : _1._0024ECe().OperationalActivityParms.get_Item(0));
+			activityParam2 = ((activityParam != null) ? activityParam : _1._0024QIe().OperationalActivityParms.get_Item(0));
 		}
 		OnSelectDay(activityParam2);
 	}

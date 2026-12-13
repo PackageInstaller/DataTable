@@ -139,7 +139,7 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public string FixedTimeWordsStrKey
@@ -154,7 +154,7 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 		}
 	}
 
-	public string FixedTimeWords => ConfigDataUtils._0024kGb(FixedTimeWordsStrKey);
+	public string FixedTimeWords => ConfigDataUtils._0024MGb(FixedTimeWordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenQuestInfo()

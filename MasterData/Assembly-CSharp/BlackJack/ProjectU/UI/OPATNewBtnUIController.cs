@@ -27,7 +27,7 @@ public class OPATNewBtnUIController : MonoBehaviour
 
 	public void UpdateInfo(ILBOperationalActivityBase _1)
 	{
-		ActivityInstanceId = _1?._0024DCe() ?? 0;
+		ActivityInstanceId = _1?._0024PIe() ?? 0;
 		m_redMark.SetActiveSafely(OperateActivityUIUtil.HaveRedPoint(_1));
 		OPATNewBtnBGUIController.UpdateStateCtrls(m_statePosCtrl, m_stateSizeCtrl, transform.GetSiblingIndex());
 		OPATNewBtnBGUIController.UpdateTitle(m_titleTxt, _1);
@@ -35,7 +35,7 @@ public class OPATNewBtnUIController : MonoBehaviour
 
 	public void UpdateSelect(ILBOperationalActivityBase _1)
 	{
-		bool active = _1 != null && _1._0024DCe() == ActivityInstanceId;
+		bool active = _1 != null && _1._0024PIe() == ActivityInstanceId;
 		m_stateSizeCtrl.gameObject.SetActive(active);
 	}
 }

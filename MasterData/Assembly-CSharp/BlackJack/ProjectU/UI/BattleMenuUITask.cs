@@ -165,46 +165,46 @@ public class BattleMenuUITask : UITask
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			m_curSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+			m_curSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 			m_mainCtrl.UpdateView(m_curSceneInfo);
 		}
 	}
 
 	private void OnRetreatButtonClickCallBack(UIControllerBase _1)
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_QuitBattle, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_QuitBattle, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_QuitBattle);
 		}
 		else if (Singleton<BattleManager>.Instance.isReportReplay)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaReportReplayExitTip), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportReplayExitTip), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_ArenaAttack)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaEndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaEndBattle), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_GuildBattleAttack || BattleStaticVar.battleType == BattleType.BattleType_GuildBattlePveHero || BattleStaticVar.battleType == BattleType.BattleType_GuildBattlePveMonster)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleQuitConfirm), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleQuitConfirm), BattleRetreat, null);
 		}
 		else if ((BattleStaticVar.battleType == BattleType.BattleType_PeakArena || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaLobby || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaPlus || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaOldWorld) && BattleStaticVar.isSpectator)
 		{
 			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_StringTable_MsgBoxAudienceExitWatch, BattleRetreat, null);
 		}
-		else if (BattleStaticVar.battleType == BattleType.BattleType_AbysslChallenge || (BattleStaticVar.battleType == BattleType.BattleType_SouShenBoss && GameStaticVar.gamePlayer._0024Gfd(1) == 1) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss)
+		else if (BattleStaticVar.battleType == BattleType.BattleType_AbysslChallenge || (BattleStaticVar.battleType == BattleType.BattleType_SouShenBoss && GameStaticVar.gamePlayer._0024IJd(1) == 1) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_AbysslChallengeNewHard)
 		{
-			if (GameStaticVar.gamePlayer._0024Kod())
+			if (GameStaticVar.gamePlayer._0024OSd())
 			{
-				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AbyssChallengeNewHardFirstHalfBattleRetreatTip), BattleRetreat, null);
+				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeNewHardFirstHalfBattleRetreatTip), BattleRetreat, null);
 			}
 			else
 			{
-				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
+				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
 			}
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_SixXuanXu)
@@ -213,26 +213,26 @@ public class BattleMenuUITask : UITask
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_TearlessGate)
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateTip3), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip3), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_SelfBuildSect)
 		{
 			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_SBSectBattleQuitConfirmTip.GetString(), BattleRetreat, null);
 		}
-		else if (BattleHelper._0024UUb())
+		else if (BattleHelper._0024zUb())
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle), BattleRetreat, null);
 		}
 		else if (BattleStaticVar.isOnlineBattle || (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattleStateType != EBattleStateType.Prepare))
 		{
-			int num = BattleHelper._0024Zub(BattleStaticVar.battleType);
+			int num = BattleHelper._0024eUb(BattleStaticVar.battleType);
 			if (num > 0)
 			{
-				string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_EndBattleCostEnergy), num);
+				string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattleCostEnergy), num);
 				if (BattleStaticVar.isTeamUpMode && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattleStateType == EBattleStateType.MainBattleScene && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_TeamQuitVote, 0, false))
 				{
-					string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleVote2Retreat);
-					string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleForce2Retreat);
+					string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleVote2Retreat);
+					string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleForce2Retreat);
 					m_messageBoxId = MessageBox.Show(text, BattleVoteRetreat, BattleRetreat, text2, text3, MessageBoxType.Normal, _1: true);
 				}
 				else
@@ -242,12 +242,12 @@ public class BattleMenuUITask : UITask
 			}
 			else
 			{
-				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
+				m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
 			}
 		}
 		else
 		{
-			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
+			m_messageBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattle), BattleRetreat, null);
 		}
 	}
 
@@ -255,9 +255,9 @@ public class BattleMenuUITask : UITask
 	{
 		if (SixXuanXuUtil.IsChallengeLevel(GetSixXuanXuCurrentBattleLevelInfo()))
 		{
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_AbyssChallengeEndBattle);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_AbyssChallengeEndBattle);
 		}
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_EndBattle);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_EndBattle);
 	}
 
 	private ConfigDataSixXuanXuLevelInfo GetSixXuanXuCurrentBattleLevelInfo()
@@ -266,7 +266,7 @@ public class BattleMenuUITask : UITask
 		{
 			return null;
 		}
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		return ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(num);
 	}
 
@@ -294,19 +294,19 @@ public class BattleMenuUITask : UITask
 
 	private void OnStrategyButtonClickCallBack(UIControllerBase _1)
 	{
-		if (BattleHelper._0024gUb())
+		if (BattleHelper._0024KUb())
 		{
 			m_liuYanBanUIController.UpdateViewWithSystemDanmu();
 			return;
 		}
 		BattleType battleType = BattleStaticVar.battleType;
-		int iD = Singleton<BattleManager>.Instance.mainBattle._0024eYC().ID;
+		int iD = Singleton<BattleManager>.Instance.mainBattle._0024gdd().ID;
 		GetLevelDanmakuReqNetTask getLevelDanmakuReqNetTask = new GetLevelDanmakuReqNetTask((int)battleType, iD);
 		getLevelDanmakuReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is GetLevelDanmakuReqNetTask { IsNetworkError: false, Result: 0 })
 			{
-				m_liuYanBanUIController.UpdateViewWithUserDanmu(m_playerContext.GamePlayer._0024NQd());
+				m_liuYanBanUIController.UpdateViewWithUserDanmu(m_playerContext.GamePlayer._0024Rvd());
 			}
 		};
 		getLevelDanmakuReqNetTask.Start();
@@ -346,7 +346,7 @@ public class BattleMenuUITask : UITask
 		}
 		else if ((BattleStaticVar.battleType == BattleType.BattleType_PeakArena || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaPlus || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaOldWorld || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaLobby) && BattleStaticVar.isSpectator)
 		{
-			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024JUD()).Send(delegate
+			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024bae()).Send(delegate
 			{
 				Singleton<BattleManager>.Instance.HandleWatchEnd();
 			});

@@ -11,9 +11,9 @@ public abstract class ActorBufActiveCondWithActionCtx : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		FightCtx fightCtx = _1._0024al()._0024OBC();
+		FightCtx fightCtx = _1._0024al()._0024kgC();
 		if (fightCtx.CurStage == BattleActionStage.None)
 		{
 			return false;

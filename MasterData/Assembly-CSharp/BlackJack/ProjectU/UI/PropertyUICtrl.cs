@@ -29,7 +29,7 @@ public class PropertyUICtrl : UIControllerBase
 	public void Show(CommonPropertyInfo _1)
 	{
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.Id);
-		mNameText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		mNameText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		mValueText.text = "+" + CharacterUtil.GetPropertyValueById((int)_1.Id, _1.Value);
 		UIUtility.SetCharacterPropImg(mImgProp, _1.Id);
 	}

@@ -25,54 +25,54 @@ public class BattleActorCompBasicCtx4FaBao : BattleActorCompBase, IBattleActorCo
 		m_actorId = _1;
 	}
 
-	public void _0024dbC(int _1 = 1)
+	public void _0024zfC(int _1 = 1)
 	{
 	}
 
-	public BattleActorSourceType _0024DbC()
+	public BattleActorSourceType _0024ZfC()
 	{
 		return m_sourceType;
 	}
 
-	public BattleActorType _0024ebC()
+	public BattleActorType _0024aFC()
 	{
 		return m_actorType;
 	}
 
-	public int _0024EbC()
+	public int _0024AFC()
 	{
 		return m_actorId;
 	}
 
-	public void _0024jbC(BattleTeamBase _1)
+	public void _0024fFC(BattleTeamBase _1)
 	{
 		m_battleTeam = _1;
 	}
 
-	public int _0024JbC()
+	public int _0024FFC()
 	{
-		return m_battleTeam._0024JHA();
+		return m_battleTeam._0024GHA();
 	}
 
-	public BattleTeamType _0024kbC()
+	public BattleTeamType _0024gFC()
 	{
-		return m_battleTeam._0024kHA();
+		return m_battleTeam._0024hHA();
 	}
 
-	public BattleTeamBase _0024KbC()
+	public BattleTeamBase _0024GFC()
 	{
 		return m_battleTeam;
 	}
 
-	public bool _0024LbC()
+	public bool _0024HFC()
 	{
 		if (m_battleTeam == null)
 		{
 			return false;
 		}
-		foreach (BattleActorBase item in m_battleTeam._0024MHA())
+		foreach (BattleActorBase item in m_battleTeam._0024JHA())
 		{
-			if (item is BattleActorChar battleActorChar && !battleActorChar._0024OeC() && battleActorChar._0024LbC())
+			if (item is BattleActorChar battleActorChar && !battleActorChar._0024kIC() && battleActorChar._0024HFC())
 			{
 				return true;
 			}
@@ -80,147 +80,147 @@ public class BattleActorCompBasicCtx4FaBao : BattleActorCompBase, IBattleActorCo
 		return false;
 	}
 
-	public bool _0024mbC()
+	public bool _0024iFC()
 	{
 		return false;
 	}
 
-	public bool _0024MbC()
+	public bool _0024IFC()
 	{
 		return false;
 	}
 
-	public List<int> _0024nbC()
+	public List<int> _0024jFC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public void _0024NbC(Grid2D _1, BattleDir _1)
+	public void _0024JFC(Grid2D _1, BattleDir _1)
 	{
-		_0024obC(_1);
-		_0024ObC(_1);
+		_0024kFC(_1);
+		_0024KFC(_1);
 	}
 
-	public void _0024obC(Grid2D _1)
+	public void _0024kFC(Grid2D _1)
 	{
 		m_loaction = _1;
 	}
 
-	public void _0024ObC(BattleDir _1)
+	public void _0024KFC(BattleDir _1)
 	{
 		m_battleDir = _1;
 	}
 
-	public Grid2D _0024pbC()
+	public Grid2D _0024lFC()
 	{
 		return m_loaction;
 	}
 
-	public BattleDir _0024PbC()
+	public BattleDir _0024LFC()
 	{
 		return m_battleDir;
 	}
 
-	public BattleDir _0024qbC(Grid2D _1)
+	public BattleDir _0024mFC(Grid2D _1)
 	{
 		return m_battleDir;
 	}
 
-	public bool _0024QbC()
+	public bool _0024MFC()
 	{
 		return false;
 	}
 
-	public bool _0024rbC()
+	public bool _0024nFC()
 	{
 		return false;
 	}
 
-	public int _0024RbC()
+	public int _0024NFC()
 	{
 		return 0;
 	}
 
-	public void _0024sbC(int _1)
+	public void _0024oFC(int _1)
 	{
 	}
 
-	public bool _0024SbC()
-	{
-		return false;
-	}
-
-	public void _0024tbC()
-	{
-	}
-
-	public bool _0024RkC()
+	public bool _0024OFC()
 	{
 		return false;
 	}
 
-	public bool _0024skC()
+	public void _0024pFC()
+	{
+	}
+
+	public bool _0024oOC()
+	{
+		return false;
+	}
+
+	public bool _0024OOC()
 	{
 		return true;
 	}
 
-	public void _0024SkC()
+	public void _0024pOC()
 	{
 	}
 
-	public void _0024tkC()
+	public void _0024POC()
 	{
 	}
 
-	public void _0024TkC(IEnumerable<int> _1)
+	public void _0024qOC(IEnumerable<int> _1)
 	{
 	}
 
-	public void _0024ukC()
+	public void _0024QOC()
 	{
 	}
 
-	public void _0024UkC(DamageInfo _1)
+	public void _0024rOC(DamageInfo _1)
 	{
 	}
 
-	public BattleActorBase _0024vkC()
+	public BattleActorBase _0024ROC()
 	{
 		return null;
 	}
 
-	public DamageSourceInfo _0024VkC()
+	public DamageSourceInfo _0024sOC()
 	{
 		return DamageSourceInfo.None;
 	}
 
-	public BattleActorBase _0024wkC()
+	public BattleActorBase _0024SOC()
 	{
 		return null;
 	}
 
-	public void _0024WkC()
+	public void _0024tOC()
 	{
 	}
 
-	public void _0024xkC()
+	public void _0024TOC()
 	{
 	}
 
-	public void _0024XkC()
+	public void _0024uOC()
 	{
 	}
 
-	public void _0024ykC()
+	public void _0024UOC()
 	{
 	}
 
-	public bool _0024YkC()
+	public bool _0024vOC()
 	{
 		return false;
 	}
 
-	public void _0024zkC()
+	public void _0024VOC()
 	{
 	}
 }

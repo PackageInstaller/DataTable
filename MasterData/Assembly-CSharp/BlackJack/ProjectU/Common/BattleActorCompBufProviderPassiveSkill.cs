@@ -13,36 +13,36 @@ public class BattleActorCompBufProviderPassiveSkill : BattleActorCompBase, IBatt
 		_0024Zl = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		m_owner._0024pcd()._0024gjC(this);
+		m_owner._0024rGd()._0024CNC(this);
 		return true;
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.PassiveSkill;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
 		List<int> list = new List<int>();
-		foreach (ActorPassiveSkill item in _0024Zl._0024ydC())
+		foreach (ActorPassiveSkill item in _0024Zl._0024THC())
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item._0024AoC());
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item._0024XsC());
 			if (configDataPassiveSkillInfo != null && configDataPassiveSkillInfo.BufIds.Count > 0)
 			{
 				list.AddRange(configDataPassiveSkillInfo.BufIds);
@@ -51,8 +51,8 @@ public class BattleActorCompBufProviderPassiveSkill : BattleActorCompBase, IBatt
 		return list;
 	}
 
-	public IEnumerable<ActorPassiveSkill> _0024TLC()
+	public IEnumerable<ActorPassiveSkill> _0024qqC()
 	{
-		return _0024Zl._0024ydC();
+		return _0024Zl._0024THC();
 	}
 }

@@ -81,7 +81,7 @@ public class OPATTurnTableItemUIController : MonoBehaviour
 		switch (_1)
 		{
 		case "SSR":
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTurnTableReward), ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTurnTableReward_1));
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTurnTableReward), ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTurnTableReward_1));
 		case "SR":
 			num = 1;
 			break;
@@ -89,7 +89,7 @@ public class OPATTurnTableItemUIController : MonoBehaviour
 			num = 2;
 			break;
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTurnTableReward), UIUtility.GetChineseNumbers(num));
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTurnTableReward), UIUtility.GetChineseNumbers(num));
 	}
 
 	private void OnBtnClick()

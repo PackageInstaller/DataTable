@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanRefineDemonInfo
 {
 	[CompilerGenerated]
-	private int _0024VvA;
+	private int _0024MxA;
 
 	[CompilerGenerated]
-	private DateTime _0024wvA;
+	private DateTime _0024nxA;
 
 	public HashSet<int> CompletedFixOrders = new HashSet<int>();
 
@@ -19,12 +19,12 @@ public class YunShanRefineDemonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VvA;
+			return _0024MxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VvA = value;
+			_0024MxA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class YunShanRefineDemonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wvA;
+			return _0024nxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wvA = value;
+			_0024nxA = value;
 		}
 	}
 }

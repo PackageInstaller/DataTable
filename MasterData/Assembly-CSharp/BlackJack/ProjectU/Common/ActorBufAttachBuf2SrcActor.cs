@@ -9,7 +9,7 @@ public class ActorBufAttachBuf2SrcActor : ActorBufAttachBuf2Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		if (m_srcActorChar == null)
 		{
@@ -18,12 +18,12 @@ public class ActorBufAttachBuf2SrcActor : ActorBufAttachBuf2Targets
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSrcActor(m_srcActorChar);
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

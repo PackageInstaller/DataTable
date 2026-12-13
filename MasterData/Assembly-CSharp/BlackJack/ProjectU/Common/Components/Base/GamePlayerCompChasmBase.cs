@@ -28,17 +28,17 @@ public class GamePlayerCompChasmBase : GamePlayerCompBase, IGamePlayerCompChasmB
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024oLd();
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
+		m_dcBase = _0024fQB()._0024rqd();
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
@@ -50,7 +50,7 @@ public class GamePlayerCompChasmBase : GamePlayerCompBase, IGamePlayerCompChasmB
 		return "Chasm";
 	}
 
-	public bool _0024EID(int _1, int _1, out int _1)
+	public bool _0024UND(int _1, int _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataChasmInfo configDataChasmInfo = ConfigDataLoader.Instance.GetConfigDataChasmInfo(_1);
@@ -69,7 +69,7 @@ public class GamePlayerCompChasmBase : GamePlayerCompBase, IGamePlayerCompChasmB
 			_1 = -33;
 			return false;
 		}
-		if (m_dcBase._0024TOe(_1, _1))
+		if (m_dcBase._0024Nve(_1, _1))
 		{
 			_1 = 7800;
 			return false;
@@ -77,12 +77,12 @@ public class GamePlayerCompChasmBase : GamePlayerCompBase, IGamePlayerCompChasmB
 		return true;
 	}
 
-	public void _0024fID(int _1, int _1)
+	public void _0024vND(int _1, int _1)
 	{
-		m_dcBase._0024uOe(_1, _1);
+		m_dcBase._0024ove(_1, _1);
 	}
 
-	public bool _0024FID(int _1, int _1, out int _1, out int _1)
+	public bool _0024VND(int _1, int _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataChasmInfo configDataChasmInfo = ConfigDataLoader.Instance.GetConfigDataChasmInfo(_1);
@@ -102,7 +102,7 @@ public class GamePlayerCompChasmBase : GamePlayerCompBase, IGamePlayerCompChasmB
 			_1 = configDataChasmInfo.SubmitItemMax;
 		}
 		int itemId = configDataChasmInfo.ItemId;
-		if (!m_compBagBase._0024ycD(ItemType.ItemType_Item, itemId, _1))
+		if (!m_compBagBase._0024WhD(ItemType.ItemType_Item, itemId, _1))
 		{
 			_1 = 3002;
 			return false;
@@ -110,49 +110,49 @@ public class GamePlayerCompChasmBase : GamePlayerCompBase, IGamePlayerCompChasmB
 		return true;
 	}
 
-	public void _0024gID(int _1, int _1)
+	public void _0024wND(int _1, int _1)
 	{
 		int itemId = ConfigDataLoader.Instance.GetConfigDataChasmInfo(_1).ItemId;
-		m_compBagBase._0024ocD(ItemType.ItemType_Item, itemId, _1, GameFunctionType.GameFunctionType_Chasm, _1.ToString());
+		m_compBagBase._0024MhD(ItemType.ItemType_Item, itemId, _1, GameFunctionType.GameFunctionType_Chasm, _1.ToString());
 	}
 
-	public virtual IEnumerable<int> _0024TPd()
+	public virtual IEnumerable<int> _0024Xud()
 	{
 		throw new NotImplementedException();
 	}
 
-	public virtual void _0024uPd(int _1, int _1, bool _1, DateTime _1)
+	public virtual void _0024yud(int _1, int _1, bool _1, DateTime _1)
 	{
 		ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(_1);
 		if (configDataChasmNodeInfo != null && configDataChasmNodeInfo.EffectList.Count > 0)
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ChasmGlobalEventListUpdate, _1));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ChasmGlobalEventListUpdate, _1));
 		}
 	}
 
-	public virtual void _0024UPd(ProChasmInfo _1)
+	public virtual void _0024Yud(ProChasmInfo _1)
 	{
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ChasmBegin, _1.ChasmId));
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ChasmBegin, _1.ChasmId));
 		foreach (ProChasmNodeInfo node in _1.Nodes)
 		{
 			if (node.IsCompleted && ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(node.NodeId).EffectList.Count > 0)
 			{
-				m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ChasmGlobalEventListUpdate, _1.ChasmId));
+				m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ChasmGlobalEventListUpdate, _1.ChasmId));
 			}
 		}
 	}
 
-	public virtual void _0024GID(int _1)
+	public virtual void _0024WND(int _1)
 	{
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ChasmEnd, _1));
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ChasmEnd, _1));
 	}
 
-	public void _0024hID()
+	public void _0024xND()
 	{
-		m_dcBase._0024vOe();
+		m_dcBase._0024pve();
 	}
 
-	public virtual bool _0024vPd()
+	public virtual bool _0024zud()
 	{
 		throw new NotImplementedException("IsOldRegionOpen not Implemented");
 	}

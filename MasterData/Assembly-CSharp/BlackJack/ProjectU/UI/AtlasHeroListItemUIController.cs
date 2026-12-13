@@ -48,10 +48,10 @@ public class AtlasHeroListItemUIController : ScrollItemBaseUIController
 	{
 		IGamePlayer gamePlayer = ControllerUtility.PlayerContext.GamePlayer;
 		m_heroInfo = _1;
-		IStaticActor staticActor = gamePlayer._0024ahD(_1.ID);
+		IStaticActor staticActor = gamePlayer._0024qmD(_1.ID);
 		m_stateCtrl.SetToUIStateExtra((staticActor != null) ? "Normal" : "Unavailable");
 		m_heroImage.sprite = AssetUtility.GetSprite(_1.GetCharacterHeadIconPath());
-		m_heroName.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_heroName.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		UIUtility.SetCharacterRareBg(m_qualityBgImage, _1.GetRarity(6), _1.ID);
 		if (staticActor != null)
 		{

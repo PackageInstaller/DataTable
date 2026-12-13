@@ -7,7 +7,7 @@ public class BattleActorCharCompGridCtx : BattleActorCompGridCtx, IBattleActorCh
 	{
 	}
 
-	public bool _0024oEC(BattleGrid _1)
+	public bool _0024kjC(BattleGrid _1)
 	{
 		return true;
 	}

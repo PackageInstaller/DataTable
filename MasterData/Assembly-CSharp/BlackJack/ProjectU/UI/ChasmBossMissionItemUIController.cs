@@ -43,12 +43,12 @@ public class ChasmBossMissionItemUIController : MonoBehaviour, ChasmBossPanelIte
 		m_nodeConfig = _1;
 		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo(_1?.ID ?? 0);
 		ChasmNodeOfBossBase chasmNodeOfBossBase = nodeInfo as ChasmNodeOfBossBase;
-		m_stateCtrl.SetToUIStateExtra((chasmNodeOfBossBase != null && !string.IsNullOrEmpty(chasmNodeOfBossBase._0024UCd())) ? "Collected" : "NotCollect");
+		m_stateCtrl.SetToUIStateExtra((chasmNodeOfBossBase != null && !string.IsNullOrEmpty(chasmNodeOfBossBase._0024Whd())) ? "Collected" : "NotCollect");
 		if (_1 != null && nodeInfo != null && chasmNodeOfBossBase != null)
 		{
 			m_bossImage.sprite = AssetUtility.GetSprite(_1.BossIcon);
 			Text grayBossNameText = m_grayBossNameText;
-			string text = (m_bossNameTxt.text = ConfigDataUtils._0024kGb(_1.BossNameStrKey));
+			string text = (m_bossNameTxt.text = ConfigDataUtils._0024MGb(_1.BossNameStrKey));
 			grayBossNameText.text = text;
 		}
 	}

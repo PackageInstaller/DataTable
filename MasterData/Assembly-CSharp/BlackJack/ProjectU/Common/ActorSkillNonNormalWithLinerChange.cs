@@ -12,30 +12,30 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 	{
 	}
 
-	protected override void _0024WoC()
+	protected override void _0024tSC()
 	{
-		base._0024WoC();
-		if (_0024RCA())
+		base._0024tSC();
+		if (_0024pCA())
 		{
-			_0024OFA(m_owner, m_skillPipeSelectGrid, m_skillPipeGridList, m_skillPipeTargetList);
+			_0024mFA(m_owner, m_skillPipeSelectGrid, m_skillPipeGridList, m_skillPipeTargetList);
 		}
 	}
 
-	protected override void _0024noC(bool _1 = false)
+	protected override void _0024kSC(bool _1 = false)
 	{
-		base._0024noC(_1);
+		base._0024kSC(_1);
 		m_actorId2Mult.Clear();
 	}
 
-	public void _0024OFA(BattleActorBase _1, BattleGrid _1, List<BattleGrid> _1, List<BattleActorBase> _1)
+	public void _0024mFA(BattleActorBase _1, BattleGrid _1, List<BattleGrid> _1, List<BattleActorBase> _1)
 	{
-		if (!_0024RCA())
+		if (!_0024pCA())
 		{
 			return;
 		}
 		int num = 0;
 		int num2 = 0;
-		Grid2D grid2D = Grid2D._0024dfb(_1._0024dH(), _1._0024pbC());
+		Grid2D grid2D = Grid2D._0024Efb(_1._0024DH(), _1._0024lFC());
 		if (grid2D.m_x == 0)
 		{
 			if (grid2D.m_y > 0)
@@ -75,7 +75,7 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 		{
 			foreach (BattleGrid item in _1)
 			{
-				int y = item._0024dH().m_y;
+				int y = item._0024DH().m_y;
 				if (!dictionary.TryGetValue(y, out var value))
 				{
 					value = new List<BattleGrid>();
@@ -92,7 +92,7 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 		{
 			foreach (BattleGrid item2 in _1)
 			{
-				int x = item2._0024dH().m_x;
+				int x = item2._0024DH().m_x;
 				if (!dictionary.TryGetValue(x, out var value2))
 				{
 					value2 = new List<BattleGrid>();
@@ -110,19 +110,19 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 			switch (num)
 			{
 			case 1:
-				item3.Value.Sort((BattleGrid battleGrid, BattleGrid battleGrid2) => battleGrid._0024dH().m_x - battleGrid2._0024dH().m_x);
+				item3.Value.Sort((BattleGrid battleGrid, BattleGrid battleGrid2) => battleGrid._0024DH().m_x - battleGrid2._0024DH().m_x);
 				continue;
 			case -1:
-				item3.Value.Sort((BattleGrid battleGrid2, BattleGrid battleGrid) => battleGrid._0024dH().m_x - battleGrid2._0024dH().m_x);
+				item3.Value.Sort((BattleGrid battleGrid2, BattleGrid battleGrid) => battleGrid._0024DH().m_x - battleGrid2._0024DH().m_x);
 				continue;
 			}
 			switch (num2)
 			{
 			case 1:
-				item3.Value.Sort((BattleGrid battleGrid, BattleGrid battleGrid2) => battleGrid._0024dH().m_y - battleGrid2._0024dH().m_y);
+				item3.Value.Sort((BattleGrid battleGrid, BattleGrid battleGrid2) => battleGrid._0024DH().m_y - battleGrid2._0024DH().m_y);
 				break;
 			case -1:
-				item3.Value.Sort((BattleGrid battleGrid2, BattleGrid battleGrid) => battleGrid._0024dH().m_y - battleGrid2._0024dH().m_y);
+				item3.Value.Sort((BattleGrid battleGrid2, BattleGrid battleGrid) => battleGrid._0024DH().m_y - battleGrid2._0024DH().m_y);
 				break;
 			}
 		}
@@ -132,12 +132,12 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 			List<int> list = new List<int>();
 			foreach (BattleGrid item5 in item4.Value)
 			{
-				if (!_1.Contains(item5._0024jH()))
+				if (!_1.Contains(item5._0024JH()))
 				{
 					continue;
 				}
 				num3++;
-				int num4 = item5._0024jH()._0024EbC();
+				int num4 = item5._0024JH()._0024AFC();
 				if (!list.Contains(num4))
 				{
 					list.Add(num4);

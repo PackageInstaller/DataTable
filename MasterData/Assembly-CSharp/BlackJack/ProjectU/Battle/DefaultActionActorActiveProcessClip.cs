@@ -50,7 +50,7 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 			Singleton<BattleAutoCastSkillManager>.Instance.Next();
 			return;
 		}
-		actor?._0024Itb();
+		actor?._0024ntb();
 		if (isInstant)
 		{
 			End();
@@ -82,9 +82,9 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 			HandleInNormalBattle(_1);
 			return;
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattleRefreshFinishBtn);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattleRefreshFinishBtn);
 		BattleUITask.GetUITask().RefreshAllHandCardData();
-		if (_1 != null && _1._0024Vtb())
+		if (_1 != null && _1._0024aTb())
 		{
 			BattleUITask uITask = BattleUITask.GetUITask();
 			uITask.SetSouShenUI(BattleCardUIMask.None, true);
@@ -149,7 +149,7 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 				for (int i = 0; i < allActorByTeam.Count; i++)
 				{
 					BattleActorInfo battleActorInfo = allActorByTeam.get_Item(i);
-					if (battleActorInfo._0024Rtb() && battleActorInfo._0024rtb() && !battleActorInfo._0024Stb() && (num < 0 || Grid2D._0024YEb(battleActorInfo.Location, _2) < Grid2D._0024YEb(grid2D, _2)))
+					if (battleActorInfo._0024wtb() && battleActorInfo._0024Vtb() && !battleActorInfo._0024xtb() && (num < 0 || Grid2D._0024afb(battleActorInfo.Location, _2) < Grid2D._0024afb(grid2D, _2)))
 					{
 						num = battleActorInfo.ActorId;
 						grid2D = battleActorInfo.Location;
@@ -167,13 +167,13 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 			return;
 		}
 		float num2 = 0.01f;
-		if (!Singleton<BattleManager>.Instance.mainBattle._0024hXA())
+		if (!Singleton<BattleManager>.Instance.mainBattle._0024IXA())
 		{
 			Singleton<BattleModeHandler>.Instance.Reset();
 			if (_1 != null)
 			{
 				num2 = ProcessNormal(_1);
-				Singleton<EventManager>.Instance._0024sNb(EventID.BattleActorSelect, _1.ActorId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.BattleActorSelect, _1.ActorId);
 			}
 			else
 			{
@@ -218,11 +218,11 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 	private bool CheckIsCanActiveActor(BattleActorInfo _1)
 	{
 		BattleTeamBase activeTeam = BattleStaticVar.activeTeam;
-		if (_1.BattleActor._0024FcC(FightLogicFlag.FightLogicFlag_OutOfControl))
+		if (_1.BattleActor._0024bGC(FightLogicFlag.FightLogicFlag_OutOfControl))
 		{
 			return false;
 		}
-		if (_1._0024stb() || activeTeam == null || (activeTeam._0024Pub() && !activeTeam._0024PHA()) || !ControllerUtility.HasControllerPermission(_1) || BattleLocalManager.Instance.IsReplaying)
+		if (_1._0024Wtb() || activeTeam == null || (activeTeam._0024uub() && !activeTeam._0024MHA()) || !ControllerUtility.HasControllerPermission(_1) || BattleLocalManager.Instance.IsReplaying)
 		{
 			return false;
 		}
@@ -231,7 +231,7 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 
 	private void ActorActionEnd(BattleActorInfo _1)
 	{
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && Singleton<BattleManager>.Instance.mainBattle._0024fWA(_1.ControllerId, _1.ActorId))
+		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && Singleton<BattleManager>.Instance.mainBattle._0024GWA(_1.ControllerId, _1.ActorId))
 		{
 			Singleton<BattleModeHandler>.Instance.ActionEnd();
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.ActorId);
@@ -245,11 +245,11 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 
 	private bool IsNeedCameraFocus(BattleActorInfo _1)
 	{
-		if (_1.BattleActor._0024OeC())
+		if (_1.BattleActor._0024kIC())
 		{
 			return false;
 		}
-		if (_1._0024aTb(FightLogicFlag.FightLogicFlag_BanCameraFocusActiveActor))
+		if (_1._0024ETb(FightLogicFlag.FightLogicFlag_BanCameraFocusActiveActor))
 		{
 			return false;
 		}

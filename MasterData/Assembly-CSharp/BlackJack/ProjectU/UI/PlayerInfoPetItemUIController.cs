@@ -60,7 +60,7 @@ public class PlayerInfoPetItemUIController : UIControllerBase
 		m_headPortraitImage.sprite = AssetUtility.GetSprite(_1.Icon);
 		m_headImageGray.sprite = AssetUtility.GetSprite(_1.Icon);
 		UIUtility.SetCircleRarityImg(_1.Rarity, m_qualityImage);
-		m_wearObj.SetActiveSafely(PetId == m_playerContext.GamePlayer._0024lDD());
+		m_wearObj.SetActiveSafely(PetId == m_playerContext.GamePlayer._0024JID());
 	}
 
 	public void SetSelect(bool _1)

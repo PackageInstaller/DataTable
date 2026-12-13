@@ -50,17 +50,17 @@ public class FriendHelperUIController : UIControllerBase
 
 	public void UpdateFriendHelperInfo()
 	{
-		m_charIds = GameStaticVar.gamePlayer._0024gpD().ToList();
-		StaticActor staticActor = ((m_charIds.Count > 0) ? (GameStaticVar.gamePlayer._0024ahD(m_charIds.get_Item(0)) as StaticActor) : null);
+		m_charIds = GameStaticVar.gamePlayer._0024wuD().ToList();
+		StaticActor staticActor = ((m_charIds.Count > 0) ? (GameStaticVar.gamePlayer._0024qmD(m_charIds.get_Item(0)) as StaticActor) : null);
 		m_char1Info = ((staticActor != null) ? new CharacterShowInfo(staticActor) : null);
-		StaticActor staticActor2 = ((m_charIds.Count > 1) ? (GameStaticVar.gamePlayer._0024ahD(m_charIds.get_Item(1)) as StaticActor) : null);
+		StaticActor staticActor2 = ((m_charIds.Count > 1) ? (GameStaticVar.gamePlayer._0024qmD(m_charIds.get_Item(1)) as StaticActor) : null);
 		m_char2Info = ((staticActor2 != null) ? new CharacterShowInfo(staticActor2) : null);
 		m_helperChar1Ctrl.UpdateFriendHelperItem(m_char1Info);
 		m_helperChar2Ctrl.UpdateFriendHelperItem(m_char2Info);
 		m_helperCountText.text = m_charIds.Count + "/2";
-		long num = GameStaticVar.gamePlayer._0024GDD(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024iED(CurrencyType.CurrencyType_OldWorldCoin2);
-		m_fameGainedTodayText.text = GameStaticVar.gamePlayer._0024iED(CurrencyType.CurrencyType_OldWorldCoin2) + "/" + num;
-		m_helperFame.text = GameStaticVar.gamePlayer._0024IpD().ToString();
+		long num = GameStaticVar.gamePlayer._0024fID(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2);
+		m_fameGainedTodayText.text = GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2) + "/" + num;
+		m_helperFame.text = GameStaticVar.gamePlayer._0024YuD().ToString();
 	}
 
 	public UIProcess GetFriendHelperCloseProcess(bool _1)
@@ -88,7 +88,7 @@ public class FriendHelperUIController : UIControllerBase
 
 	private void OnSettingCharSelected(int _1)
 	{
-		int num = m_selectedHelperChar.m_showInfo?.m_info._0024QeC() ?? 0;
+		int num = m_selectedHelperChar.m_showInfo?.m_info._0024MIC() ?? 0;
 		List<int> list = new List<int>();
 		list.AddRange(m_charIds);
 		if (num != 0)

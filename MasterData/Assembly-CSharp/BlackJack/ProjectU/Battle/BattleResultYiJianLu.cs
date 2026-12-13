@@ -18,8 +18,8 @@ public class BattleResultYiJianLu : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		LevelId = GameStaticVar.gamePlayer._0024Gfd(0);
-		BattleSceneId = GameStaticVar.gamePlayer._0024Gfd(1);
+		LevelId = GameStaticVar.gamePlayer._0024IJd(0);
+		BattleSceneId = GameStaticVar.gamePlayer._0024IJd(1);
 	}
 
 	protected override bool IsLevelCompleted()

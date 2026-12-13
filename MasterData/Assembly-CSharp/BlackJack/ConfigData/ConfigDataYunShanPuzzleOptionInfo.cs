@@ -56,7 +56,7 @@ public sealed class ConfigDataYunShanPuzzleOptionInfo : IMessage<ConfigDataYunSh
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataYunShanPuzzleOptionInfo()

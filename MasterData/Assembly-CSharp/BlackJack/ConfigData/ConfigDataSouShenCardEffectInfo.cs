@@ -83,7 +83,7 @@ public sealed class ConfigDataSouShenCardEffectInfo : IMessage<ConfigDataSouShen
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenCardEffectInfo()

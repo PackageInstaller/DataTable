@@ -6,195 +6,195 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerSelfBuildSectBase
 {
-	bool _0024ZXD();
+	bool _0024Xde();
 
-	bool _0024byD(out int _1);
+	bool _0024zde(out int _1);
 
-	bool _0024ByD(out int _1);
+	bool _0024Zde(out int _1);
 
-	bool _0024cyD(out int _1);
+	bool _0024aDe(out int _1);
 
-	bool _0024CyD(out int _1);
+	bool _0024ADe(out int _1);
 
-	IStaticActor _0024ayD(int _1);
+	IStaticActor _0024yde(int _1);
 
-	IEnumerable<IStaticActor> _0024AyD();
+	IEnumerable<IStaticActor> _0024Yde();
 
-	bool _0024dyD(out int _1);
+	bool _0024bDe(out int _1);
 
-	bool _0024DyD(int _1, out int _1);
+	bool _0024BDe(int _1, out int _1);
 
-	bool _0024eyD(int _1, out int _1);
+	bool _0024cDe(int _1, out int _1);
 
-	bool _0024EyD(out int _1);
+	bool _0024CDe(out int _1);
 
-	bool _0024fyD(Dictionary<int, int> _1, out int _1);
+	bool _0024dDe(Dictionary<int, int> _1, out int _1);
 
-	bool _0024FyD(int _1, int _1, out int _1);
+	bool _0024DDe(int _1, int _1, out int _1);
 
-	bool _0024gyD(int _1, int _1, bool _1, out int _1);
+	bool _0024eDe(int _1, int _1, bool _1, out int _1);
 
-	bool _0024GyD(int _1, int _1, bool _1, out int _1);
+	bool _0024EDe(int _1, int _1, bool _1, out int _1);
 
-	bool _0024hyD(int _1, long _1, out int _1);
+	bool _0024fDe(int _1, long _1, out int _1);
 
-	bool _0024HyD(int _1, CharacterEquipType _1, out int _1);
+	bool _0024FDe(int _1, CharacterEquipType _1, out int _1);
 
-	bool _0024iyD(int _1, long _1, int _1, out int _1);
+	bool _0024gDe(int _1, long _1, int _1, out int _1);
 
-	bool _0024IyD(int _1, long _1, out int _1);
+	bool _0024GDe(int _1, long _1, out int _1);
 
-	int _0024jyD();
+	int _0024hDe();
 
-	IEnumerable<int> _0024JyD();
+	IEnumerable<int> _0024HDe();
 
-	int _0024kyD();
+	int _0024iDe();
 
-	IEnumerable<int> _0024KyD();
+	IEnumerable<int> _0024IDe();
 
-	bool _0024lyD(ref Dictionary<int, int> _1);
+	bool _0024jDe(ref Dictionary<int, int> _1);
 
-	bool _0024LyD(int _1);
+	bool _0024JDe(int _1);
 
-	bool _0024myD(ref Dictionary<int, int> _1);
+	bool _0024kDe(ref Dictionary<int, int> _1);
 
-	bool _0024MyD();
+	bool _0024KDe();
 
-	SBSectCustomizedActorInfo _0024nyD();
+	SBSectCustomizedActorInfo _0024lDe();
 
-	bool _0024NyD(IStaticActor _1, out int _1);
+	bool _0024LDe(IStaticActor _1, out int _1);
 
-	SBSectCustomizedActorInfo _0024oyD(List<IStaticActor> _1);
+	SBSectCustomizedActorInfo _0024mDe(List<IStaticActor> _1);
 
-	bool _0024tyD(out int _1, out bool _1);
+	bool _0024rDe(out int _1, out bool _1);
 
-	bool _0024TyD(ulong _1, out int _1);
+	bool _0024RDe(ulong _1, out int _1);
 
-	bool _0024uyD(ulong _1, out int _1, out SBSectChallengeReportInfo _1);
+	bool _0024sDe(ulong _1, out int _1, out SBSectChallengeReportInfo _1);
 
-	bool _0024UyD();
+	bool _0024SDe();
 
-	DateTime _0024vyD();
+	DateTime _0024tDe();
 
-	int _0024VyD();
+	int _0024TDe();
 
-	bool _0024OyD();
+	bool _0024MDe();
 
-	bool _0024pyD();
+	bool _0024nDe();
 
-	bool _0024PyD();
+	bool _0024NDe();
 
-	bool _0024qyD();
+	bool _0024oDe();
 
-	bool _0024QyD();
+	bool _0024ODe();
 
-	bool _0024ryD();
+	bool _0024pDe();
 
-	int _0024SyD();
+	int _0024QDe();
 
-	int _0024RyD();
+	int _0024PDe();
 
-	int _0024syD();
+	int _0024qDe();
 
-	bool _0024wyD(out int _1);
+	bool _0024uDe(out int _1);
 
-	int _0024WyD();
+	int _0024UDe();
 
-	int _0024xyD();
+	int _0024vDe();
 
-	int _0024XyD();
+	int _0024VDe();
 
-	void _0024yyD(out int _1, out int _1);
+	void _0024wDe(out int _1, out int _1);
 
-	int _0024YyD();
+	int _0024WDe();
 
-	int _0024zyD();
+	int _0024xDe();
 
-	int _0024ZyD(int _1);
+	int _0024XDe(int _1);
 
-	bool _0024aYD(out int _1);
+	bool _0024yDe(out int _1);
 
-	int _0024AYD(int _1);
+	int _0024YDe(int _1);
 
-	bool _0024bYD(SBSectCityDefenceSimpleInfo _1, out int _1);
+	bool _0024zDe(SBSectCityDefenceSimpleInfo _1, out int _1);
 
-	SBSectChallengeInfo _0024BYD();
+	SBSectChallengeInfo _0024ZDe();
 
-	bool _0024cYD(int _1, out int _1);
+	bool _0024aee(int _1, out int _1);
 
-	bool _0024CYD(out int _1);
+	bool _0024Aee(out int _1);
 
-	bool _0024dYD(int _1, out int _1);
+	bool _0024bee(int _1, out int _1);
 
-	bool _0024DYD(int _1, out int _1);
+	bool _0024Bee(int _1, out int _1);
 
-	void _0024OXD(SBSectChallengeReportInfo _1);
+	void _0024Mde(SBSectChallengeReportInfo _1);
 
-	bool _0024pXD(ulong _1, ulong _1, int _1, out int _1);
+	bool _0024nde(ulong _1, ulong _1, int _1, out int _1);
 
-	bool _0024PXD(ulong _1, ulong _1, out SBSectChallengeReportInfo _1, out SBSectChallengeReportCityInfo _1);
+	bool _0024Nde(ulong _1, ulong _1, out SBSectChallengeReportInfo _1, out SBSectChallengeReportCityInfo _1);
 
-	void _0024qXD(ulong _1, ulong _1);
+	void _0024ode(ulong _1, ulong _1);
 
-	IEnumerable<SBSectChallengeReportInfo> _0024QXD();
+	IEnumerable<SBSectChallengeReportInfo> _0024Ode();
 
-	int _0024rXD();
+	int _0024pde();
 
-	SBSectHuanShouCrystalInstance _0024RXD(long _1);
+	SBSectHuanShouCrystalInstance _0024Pde(long _1);
 
-	bool _0024sXD(int _1);
+	bool _0024qde(int _1);
 
-	bool _0024SXD(int _1);
+	bool _0024Qde(int _1);
 
-	bool _0024tXD(long _1, List<ItemInfo> _1, out int _1);
+	bool _0024rde(long _1, List<ItemInfo> _1, out int _1);
 
-	bool _0024TXD(long _1, out int _1);
+	bool _0024Rde(long _1, out int _1);
 
-	bool _0024uXD(long _1, int _1, out int _1);
+	bool _0024sde(long _1, int _1, out int _1);
 
-	bool _0024UXD(long _1, out int _1);
+	bool _0024Sde(long _1, out int _1);
 
-	bool _0024vXD(int _1, out int _1);
+	bool _0024tde(int _1, out int _1);
 
-	bool _0024VXD(long _1, out int _1);
+	bool _0024Tde(long _1, out int _1);
 
-	List<SBSectHuanShouCrystalPlanInfo> _0024wXD();
+	List<SBSectHuanShouCrystalPlanInfo> _0024ude();
 
-	List<SBSectHuanShouPrefabInstance> _0024WXD();
+	List<SBSectHuanShouPrefabInstance> _0024Ude();
 
-	List<KeyValuePair<int, int>> _0024xXD(int _1);
+	List<KeyValuePair<int, int>> _0024vde(int _1);
 
-	bool _0024XXD(int _1, out int _1);
+	bool _0024Vde(int _1, out int _1);
 
-	bool _0024yXD(int _1, out int _1);
+	bool _0024wde(int _1, out int _1);
 
-	bool _0024YXD(int _1);
+	bool _0024Wde(int _1);
 
-	bool _0024zXD(int _1);
+	bool _0024xde(int _1);
 
-	int _0024fXD();
+	int _0024dde();
 
-	int _0024FXD(int _1);
+	int _0024Dde(int _1);
 
-	SBSectHuanShouSnapshotInfo _0024gXD(int _1);
+	SBSectHuanShouSnapshotInfo _0024ede(int _1);
 
-	bool _0024GXD(int _1, out int _1);
+	bool _0024Ede(int _1, out int _1);
 
-	bool _0024hXD(int _1);
+	bool _0024fde(int _1);
 
-	bool _0024HXD(int _1, out int _1);
+	bool _0024Fde(int _1, out int _1);
 
-	void _0024iXD(int _1);
+	void _0024gde(int _1);
 
-	bool _0024IXD(int _1, out int _1);
+	bool _0024Gde(int _1, out int _1);
 
-	void _0024jXD(int _1);
+	void _0024hde(int _1);
 
-	int _0024JXD(int _1);
+	int _0024Hde(int _1);
 
-	int _0024kXD(int _1);
+	int _0024ide(int _1);
 
-	SBSectOrganSurgeryState _0024KXD(int _1);
+	SBSectOrganSurgeryState _0024Ide(int _1);
 
-	SBSectOrganInfo _0024lXD(int _1);
+	SBSectOrganInfo _0024jde(int _1);
 }

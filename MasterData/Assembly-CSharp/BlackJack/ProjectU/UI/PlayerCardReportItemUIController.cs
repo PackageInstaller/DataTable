@@ -73,7 +73,7 @@ public class PlayerCardReportItemUIController : UIControllerBase
 		else
 		{
 			m_rankGroup.SetToUIStateExtra("RegularRank");
-			m_rankText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade), m_arenaInfo.PlayOffRank);
+			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), m_arenaInfo.PlayOffRank);
 		}
 		int num = m_index % 2;
 		m_panelState.SetToUIStateExtra((num == 0) ? "WithWhiteBG" : "WithOrangeBG");

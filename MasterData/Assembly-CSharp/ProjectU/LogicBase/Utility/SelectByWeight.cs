@@ -16,10 +16,10 @@ public static class SelectByWeight
 		public int Wt;
 	}
 
-	public static int _0024Tf(GetWeightFunc _1, GetRandom _1)
+	public static int _0024uf(GetWeightFunc _1, GetRandom _1)
 	{
 		List<int> list = new List<int>();
-		_0024uf(_1, 1, _1, list);
+		_0024Uf(_1, 1, _1, list);
 		if (list.Count != 0)
 		{
 			return list.get_Item(0);
@@ -27,7 +27,7 @@ public static class SelectByWeight
 		return -1;
 	}
 
-	public static void _0024uf(GetWeightFunc _1, int _1, GetRandom _1, List<int> _1)
+	public static void _0024Uf(GetWeightFunc _1, int _1, GetRandom _1, List<int> _1)
 	{
 		int num = 0;
 		int num2 = 0;

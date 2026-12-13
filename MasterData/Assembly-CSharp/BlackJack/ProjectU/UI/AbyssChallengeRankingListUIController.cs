@@ -23,14 +23,14 @@ public class AbyssChallengeRankingListUIController : RankingListUIController
 	{
 		if (EventOnSelfStrongCharClick != null && m_rankingListInfo != null && m_rankingListInfo.PlayerList != null)
 		{
-			RankingListPlayerInfo rankingListPlayerInfo = m_rankingListInfo.PlayerList.FirstOrDefault((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && rankingListPlayerInfo2.UserSummary.UserId == GameStaticVar.gamePlayer._0024PeD());
+			RankingListPlayerInfo rankingListPlayerInfo = m_rankingListInfo.PlayerList.FirstOrDefault((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && rankingListPlayerInfo2.UserSummary.UserId == GameStaticVar.gamePlayer._0024ojD());
 			if (rankingListPlayerInfo == null)
 			{
 				rankingListPlayerInfo = new RankingListPlayerInfo
 				{
 					UserSummary = new UserSummary
 					{
-						UserId = GameStaticVar.gamePlayer._0024PeD()
+						UserId = GameStaticVar.gamePlayer._0024ojD()
 					}
 				};
 			}

@@ -32,7 +32,7 @@ public static class PeakArenaBattleHelper
 		public int Level;
 	}
 
-	private static Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaStaticsQueryType, PACharStatisticSeasonSaveType>> _0024cMA = new Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaStaticsQueryType, PACharStatisticSeasonSaveType>>
+	private static Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaStaticsQueryType, PACharStatisticSeasonSaveType>> _0024MnA = new Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaStaticsQueryType, PACharStatisticSeasonSaveType>>
 	{
 		{
 			PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar,
@@ -172,7 +172,7 @@ public static class PeakArenaBattleHelper
 		}
 	};
 
-	private static Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaCharEliteTaskType, PACharStatisticTotalSaveType>> _0024CMA = new Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaCharEliteTaskType, PACharStatisticTotalSaveType>>
+	private static Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaCharEliteTaskType, PACharStatisticTotalSaveType>> _0024nnA = new Dictionary<PeakArenaCharCategoryType, Dictionary<PeakArenaCharEliteTaskType, PACharStatisticTotalSaveType>>
 	{
 		{
 			PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar,
@@ -248,11 +248,11 @@ public static class PeakArenaBattleHelper
 		}
 	};
 
-	public static PeakArenaBattleDataInfo _0024XJb(int _1, string _1, int _1, bool _1, bool _1, int _1, BattleStatisticsInfo _1, ulong _1)
+	public static PeakArenaBattleDataInfo _0024bkb(int _1, string _1, int _1, bool _1, bool _1, int _1, BattleStatisticsInfo _1, ulong _1)
 	{
 		if (_1 <= 0)
 		{
-			DebugUtility._0024Pdb("GetDataFromStatistic seaonId:{0} reportId:{1}", _1, _1);
+			DebugUtility._0024rdb("GetDataFromStatistic seaonId:{0} reportId:{1}", _1, _1);
 			return null;
 		}
 		PeakArenaBattleDataInfo peakArenaBattleDataInfo = new PeakArenaBattleDataInfo();
@@ -264,12 +264,12 @@ public static class PeakArenaBattleHelper
 		peakArenaBattleDataInfo.ReportId = _1;
 		if (_1 != null)
 		{
-			PlayerBattleStatistics playerBattleStatistics = _1._0024teb(_1);
+			PlayerBattleStatistics playerBattleStatistics = _1._0024Ueb(_1);
 			if (playerBattleStatistics != null && playerBattleStatistics.ChacterBattleStatisticsInfos != null)
 			{
 				foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in playerBattleStatistics.ChacterBattleStatisticsInfos)
 				{
-					if (!chacterBattleStatisticsInfo._0024REb())
+					if (!chacterBattleStatisticsInfo._0024tEb())
 					{
 						int aliveChars = peakArenaBattleDataInfo.AliveChars + 1;
 						peakArenaBattleDataInfo.AliveChars = aliveChars;
@@ -277,7 +277,7 @@ public static class PeakArenaBattleHelper
 					PeakArenaCharCategoryType peakArenaCharCategory = ConfigDataLoader.Instance.GetPeakArenaCharCategory(chacterBattleStatisticsInfo.CharId);
 					if (peakArenaCharCategory != PeakArenaCharCategoryType.PeakArenaCharCategoryType_None)
 					{
-						Dictionary<PeakArenaBattleCharStatisticType, int> item = _0024Bkb(peakArenaCharCategory, chacterBattleStatisticsInfo);
+						Dictionary<PeakArenaBattleCharStatisticType, int> item = _0024fkb(peakArenaCharCategory, chacterBattleStatisticsInfo);
 						peakArenaBattleDataInfo.CharDatas.Add(item);
 					}
 				}
@@ -291,14 +291,14 @@ public static class PeakArenaBattleHelper
 		return peakArenaBattleDataInfo;
 	}
 
-	private static Dictionary<int, StatsAggregate> _0024yJb(BattleStatisticsInfo _1, string _1)
+	private static Dictionary<int, StatsAggregate> _0024Bkb(BattleStatisticsInfo _1, string _1)
 	{
 		Dictionary<int, StatsAggregate> dictionary = new Dictionary<int, StatsAggregate>();
 		if (_1 == null || string.IsNullOrEmpty(_1))
 		{
 			return dictionary;
 		}
-		PlayerBattleStatistics playerBattleStatistics = _1._0024teb(_1);
+		PlayerBattleStatistics playerBattleStatistics = _1._0024Ueb(_1);
 		if (playerBattleStatistics == null || playerBattleStatistics.ChacterBattleStatisticsInfos == null)
 		{
 			return dictionary;
@@ -339,7 +339,7 @@ public static class PeakArenaBattleHelper
 		return dictionary;
 	}
 
-	public static void _0024YJb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1, string _1)
+	public static void _0024ckb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1, string _1)
 	{
 		if (_1 == null || _1 == null || _1.IsPlayOff || string.IsNullOrEmpty(_1))
 		{
@@ -348,7 +348,7 @@ public static class PeakArenaBattleHelper
 		List<MvpCandidate> list = new List<MvpCandidate>();
 		foreach (KeyValuePair<string, PlayerBattleStatistics> playerStatisticsInfo in _1.PlayerStatisticsInfos)
 		{
-			foreach (KeyValuePair<int, StatsAggregate> item in _0024yJb(_1, playerStatisticsInfo.Key))
+			foreach (KeyValuePair<int, StatsAggregate> item in _0024Bkb(_1, playerStatisticsInfo.Key))
 			{
 				list.Add(new MvpCandidate
 				{
@@ -360,17 +360,17 @@ public static class PeakArenaBattleHelper
 		}
 		if (list.Count == 0)
 		{
-			DebugUtility._0024pdb("[CalcMvpInfo] allEntries为空，无法计算MVP");
+			DebugUtility._0024Qdb("[CalcMvpInfo] allEntries为空，无法计算MVP");
 			return;
 		}
-		DebugUtility._0024Odb("[CalcMvpInfo] ========== MVP计算开始 ==========");
-		DebugUtility._0024Odb("[CalcMvpInfo] 胜利方UserId={0}, 候选角色总数={1}", _1, list.Count);
+		DebugUtility._0024qdb("[CalcMvpInfo] ========== MVP计算开始 ==========");
+		DebugUtility._0024qdb("[CalcMvpInfo] 胜利方UserId={0}, 候选角色总数={1}", _1, list.Count);
 		int num = 0;
 		int num2 = 0;
 		List<MvpCandidate> list2 = new List<MvpCandidate>();
 		foreach (MvpCandidate item2 in list)
 		{
-			DebugUtility._0024Odb("[CalcMvpInfo] 候选角色 UserId={0}, CharId={1}, Damage={2}, Defend={3}, Heal={4}, KillNum={5}, Star={6}", item2.UserId, item2.CharId, item2.Stats.Damage, item2.Stats.Defend, item2.Stats.Heal, item2.Stats.KillNum, item2.Stats.Star);
+			DebugUtility._0024qdb("[CalcMvpInfo] 候选角色 UserId={0}, CharId={1}, Damage={2}, Defend={3}, Heal={4}, KillNum={5}, Star={6}", item2.UserId, item2.CharId, item2.Stats.Damage, item2.Stats.Defend, item2.Stats.Heal, item2.Stats.KillNum, item2.Stats.Star);
 			if (item2.UserId == _1)
 			{
 				list2.Add(item2);
@@ -380,13 +380,13 @@ public static class PeakArenaBattleHelper
 		}
 		if (list2.Count == 0)
 		{
-			DebugUtility._0024pdb("[CalcMvpInfo] 胜利方没有候选角色，无法计算MVP");
+			DebugUtility._0024Qdb("[CalcMvpInfo] 胜利方没有候选角色，无法计算MVP");
 			return;
 		}
-		DebugUtility._0024Odb("[CalcMvpInfo] 胜利方总计 totalDamage={0}, totalDefend={1}", num, num2);
+		DebugUtility._0024qdb("[CalcMvpInfo] 胜利方总计 totalDamage={0}, totalDefend={1}", num, num2);
 		if (num == 0 && num2 == 0)
 		{
-			DebugUtility._0024pdb("[CalcMvpInfo] 胜利方totalDamage和totalDefend均为0，无法计算MVP");
+			DebugUtility._0024Qdb("[CalcMvpInfo] 胜利方totalDamage和totalDefend均为0，无法计算MVP");
 			return;
 		}
 		string text = null;
@@ -398,7 +398,7 @@ public static class PeakArenaBattleHelper
 		int num7 = 0;
 		int mvpSkinId = 0;
 		int num8 = 0;
-		DebugUtility._0024Odb("[CalcMvpInfo] ------ 开始遍历胜利方角色 ------");
+		DebugUtility._0024qdb("[CalcMvpInfo] ------ 开始遍历胜利方角色 ------");
 		foreach (MvpCandidate item3 in list2)
 		{
 			int damage = item3.Stats.Damage;
@@ -408,10 +408,10 @@ public static class PeakArenaBattleHelper
 			double num10 = ((num2 > 0) ? ((double)defend / (double)num2 * 100.0 + (double)(killNum * 10)) : ((double)(killNum * 10)));
 			int num11 = ((num > 0) ? ((int)Math.Ceiling((double)damage / (double)num * 100.0)) : 0);
 			int num12 = ((num2 > 0) ? ((int)Math.Ceiling((double)defend / (double)num2 * 100.0)) : 0);
-			DebugUtility._0024Odb("[CalcMvpInfo] [评估] UserId={0}, CharId={1}, Damage={2}, Defend={3}, KillNum={4}, damageRatio={5}%, defendRatio={6}%, damageScore={7:F4}, defendScore={8:F4}, 当前bestScore={9:F4}, 当前bestType={10}", item3.UserId, item3.CharId, damage, defend, killNum, num11, num12, num9, num10, num4, peakArenaMvpType);
+			DebugUtility._0024qdb("[CalcMvpInfo] [评估] UserId={0}, CharId={1}, Damage={2}, Defend={3}, KillNum={4}, damageRatio={5}%, defendRatio={6}%, damageScore={7:F4}, defendScore={8:F4}, 当前bestScore={9:F4}, 当前bestType={10}", item3.UserId, item3.CharId, damage, defend, killNum, num11, num12, num9, num10, num4, peakArenaMvpType);
 			if (num9 > 0.0 && num9 >= num10 && num9 >= num4)
 			{
-				DebugUtility._0024Odb("[CalcMvpInfo] [命中DamageMvp] CharId={0}, damageScore={1:F4} >= defendScore={2:F4}, damageScore={1:F4} > 旧bestScore={3:F4}, 更新为DamageMvp", item3.CharId, num9, num10, num4);
+				DebugUtility._0024qdb("[CalcMvpInfo] [命中DamageMvp] CharId={0}, damageScore={1:F4} >= defendScore={2:F4}, damageScore={1:F4} > 旧bestScore={3:F4}, 更新为DamageMvp", item3.CharId, num9, num10, num4);
 				num4 = num9;
 				peakArenaMvpType = PeakArenaMvpType.DamageMvp;
 				text = item3.UserId;
@@ -424,7 +424,7 @@ public static class PeakArenaBattleHelper
 			}
 			else if (num10 > 0.0 && num10 > num9 && num10 > num4)
 			{
-				DebugUtility._0024Odb("[CalcMvpInfo] [命中DefendMvp] CharId={0}, defendScore={1:F4} > damageScore={2:F4}, defendScore={1:F4} > 旧bestScore={3:F4}, 更新为DefendMvp", item3.CharId, num10, num9, num4);
+				DebugUtility._0024qdb("[CalcMvpInfo] [命中DefendMvp] CharId={0}, defendScore={1:F4} > damageScore={2:F4}, defendScore={1:F4} > 旧bestScore={3:F4}, 更新为DefendMvp", item3.CharId, num10, num9, num4);
 				num4 = num10;
 				peakArenaMvpType = PeakArenaMvpType.DefendMvp;
 				text = item3.UserId;
@@ -437,19 +437,19 @@ public static class PeakArenaBattleHelper
 			}
 			else
 			{
-				DebugUtility._0024Odb("[CalcMvpInfo] [未命中] CharId={0}, damageScore={1:F4}, defendScore={2:F4}, bestScore={3:F4}, 条件不满足: damageScore>=defendScore={4}, defendScore>damageScore={5}, damageScore>bestScore={6}, defendScore>bestScore={7}", item3.CharId, num9, num10, num4, num9 >= num10, num10 > num9, num9 > num4, num10 > num4);
+				DebugUtility._0024qdb("[CalcMvpInfo] [未命中] CharId={0}, damageScore={1:F4}, defendScore={2:F4}, bestScore={3:F4}, 条件不满足: damageScore>=defendScore={4}, defendScore>damageScore={5}, damageScore>bestScore={6}, defendScore>bestScore={7}", item3.CharId, num9, num10, num4, num9 >= num10, num10 > num9, num9 > num4, num10 > num4);
 			}
 		}
-		DebugUtility._0024Odb("[CalcMvpInfo] ------ 遍历结束 ------");
+		DebugUtility._0024qdb("[CalcMvpInfo] ------ 遍历结束 ------");
 		if (num3 == 0)
 		{
-			DebugUtility._0024pdb("[CalcMvpInfo] 未找到有效MVP角色");
+			DebugUtility._0024Qdb("[CalcMvpInfo] 未找到有效MVP角色");
 			return;
 		}
 		int num13 = ((num > 0) ? ((int)Math.Ceiling((double)num5 / (double)num * 100.0)) : 0);
 		int num14 = ((num2 > 0) ? ((int)Math.Ceiling((double)num6 / (double)num2 * 100.0)) : 0);
-		DebugUtility._0024Odb("[CalcMvpInfo] ========== MVP最终结果 ==========");
-		DebugUtility._0024Odb("[CalcMvpInfo] UserId={0}, CharId={1}, MvpType={2}, bestScore={3:F4}, DamageRatio={4}%, DefendRatio={5}%, KillNum={6}, Star={7}", text, num3, peakArenaMvpType, num4, num13, num14, num7, num8);
+		DebugUtility._0024qdb("[CalcMvpInfo] ========== MVP最终结果 ==========");
+		DebugUtility._0024qdb("[CalcMvpInfo] UserId={0}, CharId={1}, MvpType={2}, bestScore={3:F4}, DamageRatio={4}%, DefendRatio={5}%, KillNum={6}, Star={7}", text, num3, peakArenaMvpType, num4, num13, num14, num7, num8);
 		_1.MvpInfo = new PeakArenaMvpInfo
 		{
 			UserId = text,
@@ -466,7 +466,7 @@ public static class PeakArenaBattleHelper
 		};
 	}
 
-	public static void _0024zJb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1)
+	public static void _0024Ckb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1)
 	{
 		if (_1 == null || _1.MvpInfo == null || _1 == null)
 		{
@@ -495,7 +495,7 @@ public static class PeakArenaBattleHelper
 		}
 	}
 
-	public static void _0024ZJb(PeakArenaBattleDataInfo _1, PeakArenaPlayerSimpleInfo _1, PeakArenaPlayerSimpleInfo _1)
+	public static void _0024dkb(PeakArenaBattleDataInfo _1, PeakArenaPlayerSimpleInfo _1, PeakArenaPlayerSimpleInfo _1)
 	{
 		if (_1 == null || _1.MvpInfo == null)
 		{
@@ -524,14 +524,14 @@ public static class PeakArenaBattleHelper
 		}
 	}
 
-	public static void _0024akb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1, string _1)
+	public static void _0024Dkb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1, string _1)
 	{
 		if (_1 == null || _1 == null || string.IsNullOrEmpty(_1) || _1.IsPlayOff)
 		{
 			return;
 		}
 		_1.TeamCharInfos.Clear();
-		Dictionary<int, StatsAggregate> dictionary = _0024yJb(_1, _1);
+		Dictionary<int, StatsAggregate> dictionary = _0024Bkb(_1, _1);
 		if (dictionary.Count == 0)
 		{
 			return;
@@ -594,23 +594,23 @@ public static class PeakArenaBattleHelper
 		}
 	}
 
-	public static void _0024Akb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1, PeakArenaPlayerSimpleInfo _1, PeakArenaPlayerSimpleInfo _1)
+	public static void _0024ekb(PeakArenaBattleDataInfo _1, BattleStatisticsInfo _1, PeakArenaPlayerSimpleInfo _1, PeakArenaPlayerSimpleInfo _1)
 	{
 		if (_1 != null && _1 != null && !_1.IsPlayOff)
 		{
 			_1.SideDetailInfos.Clear();
 			if (_1 != null && !string.IsNullOrEmpty(_1.UserId))
 			{
-				_1.SideDetailInfos.Add(_0024bkb(_1, _1));
+				_1.SideDetailInfos.Add(_0024Ekb(_1, _1));
 			}
 			if (_1 != null && !string.IsNullOrEmpty(_1.UserId))
 			{
-				_1.SideDetailInfos.Add(_0024bkb(_1, _1));
+				_1.SideDetailInfos.Add(_0024Ekb(_1, _1));
 			}
 		}
 	}
 
-	private static PeakArenaSideDetailInfo _0024bkb(BattleStatisticsInfo _1, PeakArenaPlayerSimpleInfo _1)
+	private static PeakArenaSideDetailInfo _0024Ekb(BattleStatisticsInfo _1, PeakArenaPlayerSimpleInfo _1)
 	{
 		PeakArenaSideDetailInfo peakArenaSideDetailInfo = new PeakArenaSideDetailInfo
 		{
@@ -620,7 +620,7 @@ public static class PeakArenaBattleHelper
 			Level = _1.Level,
 			Nameplate = _1.EquipTitle
 		};
-		foreach (KeyValuePair<int, StatsAggregate> item in _0024yJb(_1, _1.UserId))
+		foreach (KeyValuePair<int, StatsAggregate> item in _0024Bkb(_1, _1.UserId))
 		{
 			StatsAggregate value = item.Value;
 			peakArenaSideDetailInfo.CharInfos.Add(new PeakArenaSideCharInfo
@@ -638,7 +638,7 @@ public static class PeakArenaBattleHelper
 		return peakArenaSideDetailInfo;
 	}
 
-	private static Dictionary<PeakArenaBattleCharStatisticType, int> _0024Bkb(PeakArenaCharCategoryType _1, CharacterBattleStatistics _1)
+	private static Dictionary<PeakArenaBattleCharStatisticType, int> _0024fkb(PeakArenaCharCategoryType _1, CharacterBattleStatistics _1)
 	{
 		Dictionary<PeakArenaBattleCharStatisticType, int> dictionary = new Dictionary<PeakArenaBattleCharStatisticType, int>();
 		dictionary.set_Item(PeakArenaBattleCharStatisticType.CharId, _1.CharId);
@@ -661,13 +661,13 @@ public static class PeakArenaBattleHelper
 			dictionary.set_Item(PeakArenaBattleCharStatisticType.KillNum, _1.KillEnemies);
 			break;
 		}
-		dictionary.set_Item(PeakArenaBattleCharStatisticType.KillOneRound, _1._0024sEb());
+		dictionary.set_Item(PeakArenaBattleCharStatisticType.KillOneRound, _1._0024TEb());
 		return dictionary;
 	}
 
-	public static void _0024ckb(PeakArenaCharCategoryType _1, PeakArenaStaticsQueryType _1, int _1, Dictionary<PACharStatisticSeasonSaveType, int> _1)
+	public static void _0024Fkb(PeakArenaCharCategoryType _1, PeakArenaStaticsQueryType _1, int _1, Dictionary<PACharStatisticSeasonSaveType, int> _1)
 	{
-		if (_0024cMA.get_Item(_1).TryGetValue(_1, out var value))
+		if (_0024MnA.get_Item(_1).TryGetValue(_1, out var value))
 		{
 			int value2 = 0;
 			if (!_1.TryGetValue(value, out value2))
@@ -681,9 +681,9 @@ public static class PeakArenaBattleHelper
 		}
 	}
 
-	public static void _0024Ckb(PeakArenaCharCategoryType _1, PeakArenaStaticsQueryType _1, int _1, Dictionary<PACharStatisticSeasonSaveType, int> _1)
+	public static void _0024gkb(PeakArenaCharCategoryType _1, PeakArenaStaticsQueryType _1, int _1, Dictionary<PACharStatisticSeasonSaveType, int> _1)
 	{
-		if (_0024cMA.get_Item(_1).TryGetValue(_1, out var value))
+		if (_0024MnA.get_Item(_1).TryGetValue(_1, out var value))
 		{
 			int value2 = 0;
 			if (!_1.TryGetValue(value, out value2))
@@ -694,13 +694,13 @@ public static class PeakArenaBattleHelper
 		}
 	}
 
-	public static int _0024dkb(PeakArenaCharCategoryType _1, PeakArenaStaticsQueryType _1, Dictionary<PACharStatisticSeasonSaveType, int> _1)
+	public static int _0024Gkb(PeakArenaCharCategoryType _1, PeakArenaStaticsQueryType _1, Dictionary<PACharStatisticSeasonSaveType, int> _1)
 	{
-		if (!_0024cMA.ContainsKey(_1))
+		if (!_0024MnA.ContainsKey(_1))
 		{
 			return 0;
 		}
-		if (!_0024cMA.get_Item(_1).TryGetValue(_1, out var value))
+		if (!_0024MnA.get_Item(_1).TryGetValue(_1, out var value))
 		{
 			return 0;
 		}
@@ -712,9 +712,9 @@ public static class PeakArenaBattleHelper
 		return value2;
 	}
 
-	public static void _0024Dkb(PeakArenaCharCategoryType _1, PeakArenaCharEliteTaskType _1, int _1, Dictionary<PACharStatisticTotalSaveType, int> _1)
+	public static void _0024hkb(PeakArenaCharCategoryType _1, PeakArenaCharEliteTaskType _1, int _1, Dictionary<PACharStatisticTotalSaveType, int> _1)
 	{
-		if (_0024CMA.get_Item(_1).TryGetValue(_1, out var value))
+		if (_0024nnA.get_Item(_1).TryGetValue(_1, out var value))
 		{
 			int value2 = 0;
 			if (!_1.TryGetValue(value, out value2))
@@ -725,9 +725,9 @@ public static class PeakArenaBattleHelper
 		}
 	}
 
-	public static int _0024ekb(PeakArenaCharCategoryType _1, PeakArenaCharEliteTaskType _1, Dictionary<PACharStatisticTotalSaveType, int> _1)
+	public static int _0024Hkb(PeakArenaCharCategoryType _1, PeakArenaCharEliteTaskType _1, Dictionary<PACharStatisticTotalSaveType, int> _1)
 	{
-		if (!_0024CMA.get_Item(_1).TryGetValue(_1, out var value))
+		if (!_0024nnA.get_Item(_1).TryGetValue(_1, out var value))
 		{
 			return 0;
 		}

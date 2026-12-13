@@ -110,7 +110,7 @@ public class BotGameRankingListUIController : UIControllerBase
 
 	private void RefreshGameModeTag()
 	{
-		bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024wfD().EntryId);
+		bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024UkD().EntryId);
 		m_gameModeTagObj.SetActiveSafely(flag);
 	}
 }

@@ -27,19 +27,19 @@ public class CharInstanceStarCrystalInfo
 		}
 		if (charInstanceStarCrystalInfo.StarCrystalSlot.Count != StarCrystalSlot.Count)
 		{
-			DebugUtility._0024Pdb("CharInstanceStarCrystalInfo::Equals StarCrystalSlot.Count:{0} other.StarCrystalSlot.Count:{1}", StarCrystalSlot.Count, charInstanceStarCrystalInfo.StarCrystalSlot.Count);
+			DebugUtility._0024rdb("CharInstanceStarCrystalInfo::Equals StarCrystalSlot.Count:{0} other.StarCrystalSlot.Count:{1}", StarCrystalSlot.Count, charInstanceStarCrystalInfo.StarCrystalSlot.Count);
 			return false;
 		}
 		foreach (KeyValuePair<int, int> item in StarCrystalSlot)
 		{
 			if (!charInstanceStarCrystalInfo.StarCrystalSlot.ContainsKey(item.Key))
 			{
-				DebugUtility._0024Pdb("CharInstanceStarCrystalInfo::Equals !other.StarCrystalSlot.ContainsKey(slot.Key)");
+				DebugUtility._0024rdb("CharInstanceStarCrystalInfo::Equals !other.StarCrystalSlot.ContainsKey(slot.Key)");
 				return false;
 			}
 			if (charInstanceStarCrystalInfo.StarCrystalSlot.get_Item(item.Key) != item.Value)
 			{
-				DebugUtility._0024Pdb("CharInstanceStarCrystalInfo::Equals slot{0} this:{1} other:{2}", item.Key, item.Value, charInstanceStarCrystalInfo.StarCrystalSlot.get_Item(item.Key));
+				DebugUtility._0024rdb("CharInstanceStarCrystalInfo::Equals slot{0} this:{1} other:{2}", item.Key, item.Value, charInstanceStarCrystalInfo.StarCrystalSlot.get_Item(item.Key));
 				return false;
 			}
 		}
@@ -51,7 +51,7 @@ public class CharInstanceStarCrystalInfo
 		return base.GetHashCode();
 	}
 
-	public CharInstanceStarCrystalInfo _0024UFb()
+	public CharInstanceStarCrystalInfo _0024xFb()
 	{
 		CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = new CharInstanceStarCrystalInfo();
 		foreach (KeyValuePair<int, int> item in StarCrystalSlot)

@@ -26,7 +26,7 @@ public static class FestivalSpUtils
 		{
 			return null;
 		}
-		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_SpringFestival);
+		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_SpringFestival);
 		if (enumerable == null || !enumerable.Any())
 		{
 			return null;
@@ -101,7 +101,7 @@ public static class FestivalSpUtils
 		}
 		else if (_1.FuncType == GameFunctionType.GameFunctionType_WordsAuspicious)
 		{
-			IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024BpD();
+			IEnumerable<ReceiveWordInfo> enumerable = GameStaticVar.gamePlayer._0024RuD();
 			if (enumerable == null || !enumerable.Any())
 			{
 				FestivalWordUITask.StartUITask();
@@ -123,11 +123,11 @@ public static class FestivalSpUtils
 		{
 			if (_1.Version == 1)
 			{
-				FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024dCe(), uIIntent);
+				FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024pIe(), uIIntent);
 			}
 			else
 			{
-				FestivalSpLevelUITask.StartUITask(GetFestivalLevelInfo()._0024dCe(), uIIntent);
+				FestivalSpLevelUITask.StartUITask(GetFestivalLevelInfo()._0024pIe(), uIIntent);
 			}
 		}
 		else if (_1.FuncType == GameFunctionType.GameFunctionType_Fish)
@@ -171,7 +171,7 @@ public static class FestivalSpUtils
 
 	public static bool CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType _1, bool _1 = true)
 	{
-		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024cTD(_1);
+		IEnumerable<ILBOperationalActivityBase> enumerable = GameStaticVar.gamePlayer._0024TYD(_1);
 		if (enumerable == null || !enumerable.Any())
 		{
 			if (_1)
@@ -181,7 +181,7 @@ public static class FestivalSpUtils
 			return false;
 		}
 		ILBOperationalActivityBase iLBOperationalActivityBase = enumerable.First();
-		if (iLBOperationalActivityBase._0024ICe(GameStaticVar.gamePlayer._0024Jpd()) || !iLBOperationalActivityBase._0024JCe(GameStaticVar.gamePlayer._0024Jpd()))
+		if (iLBOperationalActivityBase._0024UIe(GameStaticVar.gamePlayer._0024NTd()) || !iLBOperationalActivityBase._0024VIe(GameStaticVar.gamePlayer._0024NTd()))
 		{
 			if (_1)
 			{
@@ -194,7 +194,7 @@ public static class FestivalSpUtils
 
 	public static bool CheckActivityOpenBetweenStartAndEnd(OperationalActivityType _1, bool _1 = true)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			if (_1)
@@ -203,7 +203,7 @@ public static class FestivalSpUtils
 			}
 			return false;
 		}
-		if (iLBOperationalActivityBase._0024iCe(GameStaticVar.gamePlayer._0024Jpd()) || !iLBOperationalActivityBase._0024JCe(GameStaticVar.gamePlayer._0024Jpd()))
+		if (iLBOperationalActivityBase._0024uIe(GameStaticVar.gamePlayer._0024NTd()) || !iLBOperationalActivityBase._0024VIe(GameStaticVar.gamePlayer._0024NTd()))
 		{
 			if (_1)
 			{
@@ -216,8 +216,8 @@ public static class FestivalSpUtils
 
 	private static void ShowActivityTimePopUp(ILBOperationalActivityBase _1)
 	{
-		DateTime dateTime = _1._0024FCe();
-		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip8), dateTime.Year, dateTime.Month, dateTime.Day, dateTime.Hour));
+		DateTime dateTime = _1._0024RIe();
+		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip8), dateTime.Year, dateTime.Month, dateTime.Day, dateTime.Hour));
 	}
 
 	public static bool CanReceiveReward(out int _1)
@@ -228,12 +228,12 @@ public static class FestivalSpUtils
 		{
 			return false;
 		}
-		int num = festivalInfo._0024gde();
-		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024fde());
+		int num = festivalInfo._0024sje();
+		int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024rje());
 		if (num >= maxLevel)
 		{
-			return GameStaticVar.gamePlayer._0024OTD(out _1);
+			return GameStaticVar.gamePlayer._0024gzD(out _1);
 		}
-		return GameStaticVar.gamePlayer._0024NTD(out _1);
+		return GameStaticVar.gamePlayer._0024fzD(out _1);
 	}
 }

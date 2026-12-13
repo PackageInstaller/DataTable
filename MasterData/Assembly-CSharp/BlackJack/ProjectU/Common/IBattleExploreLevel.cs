@@ -2,13 +2,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleExploreLevel
 {
-	int _0024cad();
+	int _0024eEd();
 
-	int _0024Cad();
+	int _0024EEd();
 
-	int _0024dad();
+	int _0024fEd();
 
-	int _0024Dad();
+	int _0024FEd();
 
-	void _0024ead(bool _1);
+	void _0024gEd(bool _1);
 }

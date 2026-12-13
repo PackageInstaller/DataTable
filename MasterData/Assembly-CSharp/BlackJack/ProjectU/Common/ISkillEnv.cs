@@ -7,43 +7,43 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ISkillEnv
 {
-	IBattleActorEnv _0024JmC();
+	IBattleActorEnv _0024gQC();
 
-	bool _0024zpC(BattleActorBase _1);
+	bool _0024VTC(BattleActorBase _1);
 
-	bool _0024ZpC(BattleActorBase _1);
+	bool _0024wTC(BattleActorBase _1);
 
-	bool _0024aPC(BattleActorBase _1);
+	bool _0024WTC(BattleActorBase _1);
 
-	void _0024APC(IEnumerator _1);
+	void _0024xTC(IEnumerator _1);
 
-	List<ActorBufBase> _0024bPC(BufFuncType _1);
+	List<ActorBufBase> _0024XTC(BufFuncType _1);
 
-	List<ActorBufBase> _0024BPC();
+	List<ActorBufBase> _0024yTC();
 
-	ActorSkillBase _0024cPC(int _1);
+	ActorSkillBase _0024YTC(int _1);
 
-	BattleGrid _0024CPC(Grid2D _1);
+	BattleGrid _0024zTC(Grid2D _1);
 
-	BattleGrid _0024dPC(int _1, int _1);
+	BattleGrid _0024ZTC(int _1, int _1);
 
-	BattleGrid[,] _0024OmC();
+	BattleGrid[,] _0024lQC();
 
-	BattleActorChar _0024DPC();
+	BattleActorChar _0024auC();
 
-	BattleActorBase _0024ePC();
+	BattleActorBase _0024AuC();
 
-	ListUsePool<BattleGrid> _0024EPC(BattleGrid _1, SkillFormType _1, BattleDir? _1, bool _1 = false, bool _1 = false, int _1 = 0);
+	ListUsePool<BattleGrid> _0024buC(BattleGrid _1, SkillFormType _1, BattleDir? _1, bool _1 = false, bool _1 = false, int _1 = 0);
 
-	ListUsePool<BattleGrid> _0024fPC(BattleGrid _1, SkillFormType _1, BattleDir? _1);
+	ListUsePool<BattleGrid> _0024BuC(BattleGrid _1, SkillFormType _1, BattleDir? _1);
 
-	void _0024FPC(ActionProcess _1);
+	void _0024cuC(ActionProcess _1);
 
-	void _0024gPC(IEnumerable<ActionProcess> _1);
+	void _0024CuC(IEnumerable<ActionProcess> _1);
 
-	void _0024GPC();
+	void _0024duC();
 
-	void _0024hPC(LogicEvent _1);
+	void _0024DuC(LogicEvent _1);
 
-	IPropertiesGet _0024tmC(ActorSkillBase _1);
+	IPropertiesGet _0024PQC(ActorSkillBase _1);
 }

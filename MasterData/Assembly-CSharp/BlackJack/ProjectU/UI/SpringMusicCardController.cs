@@ -93,7 +93,7 @@ public class SpringMusicCardController : EnhanceItem
 		m_evaluate = _1;
 		m_isUnlock = _1;
 		m_isCenter = false;
-		m_txtName.SetTextSafely(ConfigDataUtils._0024kGb(m_songInfo.NameLocKey));
+		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(m_songInfo.NameLocKey));
 		RefreshCardStyle(m_songInfo.Difficulty, m_isUnlock, m_bestScore, m_evaluate);
 	}
 

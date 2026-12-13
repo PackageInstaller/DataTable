@@ -7,61 +7,61 @@ public class GuildMomentDataContainerBase : IGuildMomentDataContainerBase
 {
 	protected GuildMomentDataSectionBase m_dsBase;
 
-	public virtual void _0024VYc(GuildMomentDataSectionBase _1)
+	public virtual void _0024RdC(GuildMomentDataSectionBase _1)
 	{
 		m_dsBase = _1;
 	}
 
-	public bool _0024sYc(GuildMomentInfo _1)
+	public bool _0024odC(GuildMomentInfo _1)
 	{
 		m_dsBase.m_momentInfos.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 		return true;
 	}
 
-	public GuildMomentInfo _0024SYc(ulong _1)
+	public GuildMomentInfo _0024OdC(ulong _1)
 	{
 		return m_dsBase.m_momentInfos.Find((GuildMomentInfo guildMomentInfo) => guildMomentInfo.Seq == _1);
 	}
 
-	public bool _0024tYc(ulong _1)
+	public bool _0024pdC(ulong _1)
 	{
-		GuildMomentInfo guildMomentInfo = _0024SYc(_1);
+		GuildMomentInfo guildMomentInfo = _0024OdC(_1);
 		if (guildMomentInfo == null)
 		{
 			return false;
 		}
 		m_dsBase.m_momentInfos.Remove(guildMomentInfo);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 		return true;
 	}
 
-	public List<GuildMomentInfo> _0024TYc()
+	public List<GuildMomentInfo> _0024PdC()
 	{
 		return m_dsBase.m_momentInfos;
 	}
 
-	public void _0024uYc()
+	public void _0024qdC()
 	{
 		m_dsBase.m_momentInfos.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024UYc(ulong _1, string _1)
+	public void _0024QdC(ulong _1, string _1)
 	{
-		if (_0024SYc(_1) is MomentOfAssistDelegateMission momentOfAssistDelegateMission)
+		if (_0024OdC(_1) is MomentOfAssistDelegateMission momentOfAssistDelegateMission)
 		{
 			momentOfAssistDelegateMission.AssistMembers.Add(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024vYc(ulong _1, string _1)
+	public void _0024rdC(ulong _1, string _1)
 	{
-		if (_0024SYc(_1) is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission)
+		if (_0024OdC(_1) is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission)
 		{
 			momentOfCooperateDelegateMission.AssistUser = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 }

@@ -171,17 +171,17 @@ public class RiftLevelDescUIController : UIControllerBase
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(m_info.RiftLevelInfo.BattleSceneInfo.MinMap);
 		}
-		string text = ConfigDataUtils._0024kGb(m_info.DescStrKey);
+		string text = ConfigDataUtils._0024MGb(m_info.DescStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_descText.text = text;
-		m_nameText.text = ConfigDataUtils._0024kGb(m_info.NameNumStrKey) + " " + ConfigDataUtils._0024kGb(m_info.NameStrKey);
-		m_stageLevelText.text = ConfigDataUtils._0024kGb(m_info.ChapterInfo.ChapterIndexStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_info.NameNumStrKey) + " " + ConfigDataUtils._0024MGb(m_info.NameStrKey);
+		m_stageLevelText.text = ConfigDataUtils._0024MGb(m_info.ChapterInfo.ChapterIndexStrKey);
 		if (m_info.RiftLevelInfo != null)
 		{
-			m_difficultValueText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLevel) + m_info.RiftLevelInfo.DefaultNpcLevel;
+			m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + m_info.RiftLevelInfo.DefaultNpcLevel;
 		}
 		m_stageLevelText.SetActiveSafely(_1: false);
 		m_passImage.SetActiveSafely(_1: false);
@@ -210,7 +210,7 @@ public class RiftLevelDescUIController : UIControllerBase
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_info.RiftLevelInfo.BattleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			m_winConditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+			m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 			int battleShowAchNum = RiftUtils.GetBattleShowAchNum(m_sectionBehavieInfo.m_achievements);
 			int battleShowAchNum2 = RiftUtils.GetBattleShowAchNum(configDataBattleSceneInfo.BattleAchievementIds);
 			m_achValueTxt.text = battleShowAchNum + "/" + battleShowAchNum2;
@@ -340,13 +340,13 @@ public class RiftLevelDescUIController : UIControllerBase
 			}
 			if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.FightHardRiftLevel) && isHardDifficult())
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftFightHardLevelHint), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftFightHardLevelHint), () =>
 				{
 					StartBattleHappening();
 				}, null, (bool flag) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.FightHardRiftLevel, !flag);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else
 			{
@@ -367,8 +367,8 @@ public class RiftLevelDescUIController : UIControllerBase
 		{
 			return false;
 		}
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FightHardRiftLevel);
-		return m_info.RiftLevelInfo.DefaultNpcLevel - projectUPlayerContext.GamePlayer._0024VdD() >= num;
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FightHardRiftLevel);
+		return m_info.RiftLevelInfo.DefaultNpcLevel - projectUPlayerContext.GamePlayer._0024uiD() >= num;
 	}
 
 	private bool CanSectionStart()
@@ -379,7 +379,7 @@ public class RiftLevelDescUIController : UIControllerBase
 			return false;
 		}
 		int  = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024VrD(m_info.ID, out );
+		bool flag = projectUPlayerContext.GamePlayer._0024nWD(m_info.ID, out );
 		if (!flag)
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial();
@@ -395,7 +395,7 @@ public class RiftLevelDescUIController : UIControllerBase
 			return false;
 		}
 		int  = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024xrD(m_info.ID, 1, out );
+		bool flag = projectUPlayerContext.GamePlayer._0024OWD(m_info.ID, 1, out );
 		if (!flag)
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial();

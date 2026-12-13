@@ -40,7 +40,7 @@ public static class CharacterFastUpgradeUtil
 			}
 			return false;
 		}
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
 		{
 			Debug.LogErrorFormat("CanOpenFastUpgrade error, can not find actor with charId {0}", _1);
 			if (_1)
@@ -49,8 +49,8 @@ public static class CharacterFastUpgradeUtil
 			}
 			return false;
 		}
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024Yhd();
-		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024Bjb())
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024bmd();
+		if (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024ejb())
 		{
 			CommonUtility.ShowErrorCodeStringInfo(11100);
 			return false;
@@ -64,14 +64,14 @@ public static class CharacterFastUpgradeUtil
 		{
 			return true;
 		}
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor))
 		{
 			Debug.LogErrorFormat("IsFastUpgradeMax error, can not find actor with charId {0}", _1);
 			return true;
 		}
-		GameStaticVar.gamePlayer._0024LHD(_1, out var _, out var _3);
-		GameStaticVar.gamePlayer._0024MHD(_1, _3, out var _4);
-		if (_4 == null || !_4._0024fgb())
+		GameStaticVar.gamePlayer._0024BnD(_1, out var _, out var _3);
+		GameStaticVar.gamePlayer._0024CnD(_1, _3, out var _4);
+		if (_4 == null || !_4._0024Hgb())
 		{
 			return true;
 		}

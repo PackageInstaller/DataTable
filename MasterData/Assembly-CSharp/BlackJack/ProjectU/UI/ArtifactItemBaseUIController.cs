@@ -34,16 +34,16 @@ public abstract class ArtifactItemBaseUIController : UIControllerBase
 		}
 	}
 
-	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024rGd(UnitInfoConf.ID);
+	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024Tld(UnitInfoConf.ID);
 
-	public bool IsLock => !StaticActor._0024tGd(DivineWeaponEnhanceUnitInfo);
+	public bool IsLock => !StaticActor._0024Vld(DivineWeaponEnhanceUnitInfo);
 
 	protected abstract RedPointComponent RedPointComp { get; }
 
 	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitInfo _1, StaticActor _1)
 	{
 		StaticActor = _1;
-		m_charId = _1._0024QeC();
+		m_charId = _1._0024MIC();
 		UnitInfoConf = _1;
 		OnShowItem();
 	}
@@ -76,9 +76,9 @@ public abstract class ArtifactItemBaseUIController : UIControllerBase
 	{
 		if (RedPointComp != null)
 		{
-			RedPointComp._0024dpb(0, m_charId.ToString(), _1: false);
-			RedPointComp._0024dpb(1, UnitInfoConf.ID.ToString());
-			RedPointComp._0024cpb();
+			RedPointComp._0024Gpb(0, m_charId.ToString(), _1: false);
+			RedPointComp._0024Gpb(1, UnitInfoConf.ID.ToString());
+			RedPointComp._0024Fpb();
 		}
 	}
 

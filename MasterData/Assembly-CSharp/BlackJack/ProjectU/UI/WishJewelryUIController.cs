@@ -200,7 +200,7 @@ public class WishJewelryUIController : UIControllerBase
 		}
 		buttonStateCtrl.SetToUIStateExtra(text);
 		m_changeSelectJewelryButton.SetActiveSafely(!flag5 & flag3);
-		m_changeSelectJewelryLeftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_WishJewelryTrackLeftTimeTip), Mathf.Max(1, poolInfo.Config.TrackUpTimes - poolInfo.CurTrackSSRTimes)));
+		m_changeSelectJewelryLeftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelryTrackLeftTimeTip), Mathf.Max(1, poolInfo.Config.TrackUpTimes - poolInfo.CurTrackSSRTimes)));
 		m_leftTimeText.SetTextSafely(poolInfo.Config.GuaranteeTimes - poolInfo.CurGuaranteedTimes);
 		m_unlockPoolText.SetTextSafely($"{_1}/{_1}");
 		RefreshCurrency(_1, _1);
@@ -220,22 +220,22 @@ public class WishJewelryUIController : UIControllerBase
 		m_currencyImage2.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		if (configDataItemInfo.ItemType == ItemType.ItemType_Currency)
 		{
-			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024BeD((CurrencyType)configDataItemInfo.ID).ToString());
+			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID).ToString());
 		}
 		else
 		{
-			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
+			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
 		}
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024cXD(_1);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(_1);
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryOperationalInfo.SingleExtConsumeItems.get_Item(0).ItemId);
 		m_currencyImage.sprite = AssetUtility.GetSprite(configDataItemInfo2.ItemIcon);
 		if (configDataItemInfo2.ItemType == ItemType.ItemType_Currency)
 		{
-			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024BeD((CurrencyType)configDataItemInfo2.ID).ToString());
+			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo2.ID).ToString());
 		}
 		else
 		{
-			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024MOd(configDataItemInfo2.ID, configDataItemInfo2.ItemType).ToString());
+			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo2.ID, configDataItemInfo2.ItemType).ToString());
 		}
 		m_crystalExchangeLeftTime.SetTextSafely(WishJewelryUIUtil.GetExtraDrawRemainTime(_1));
 	}

@@ -62,15 +62,15 @@ public class OpponentFormation3DController : UIControllerBase
 	{
 		if (_1)
 		{
-			int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_1);
+			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_1);
 			m_actorDic.Add(num, AddActor(num, 0, 0, _1: true, m_dummyParents.get_Item(0)));
-			num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_2);
+			num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_2);
 			m_actorDic.Add(num, AddActor(num, 0, 0, _1: true, m_dummyParents.get_Item(1)));
-			num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_3);
+			num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_3);
 			m_actorDic.Add(num, AddActor(num, 0, 0, _1: true, m_dummyParents.get_Item(2)));
-			num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_4);
+			num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_4);
 			m_actorDic.Add(num, AddActor(num, 0, 0, _1: true, m_dummyParents.get_Item(3)));
-			num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_5);
+			num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaMysteryOpponentHero_5);
 			m_actorDic.Add(num, AddActor(num, 0, 0, _1: true, m_dummyParents.get_Item(4)));
 		}
 		else

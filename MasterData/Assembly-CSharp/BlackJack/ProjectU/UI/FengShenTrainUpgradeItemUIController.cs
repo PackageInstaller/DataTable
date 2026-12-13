@@ -55,10 +55,10 @@ public class FengShenTrainUpgradeItemUIController : UIControllerBase
 	{
 		m_instructionId = _1.Id;
 		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1.Id);
-		string text = ConfigDataUtils._0024kGb(configDataFengShenTrainingInstructionInfo.NameStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.NameStrKey);
 		m_titleTxt.text = text;
 		m_instructionImg.sprite = AssetUtility.GetSprite(configDataFengShenTrainingInstructionInfo.Icon);
-		string text2 = ConfigDataUtils._0024kGb(configDataFengShenTrainingInstructionInfo.DescStrKey);
+		string text2 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.DescStrKey);
 		m_curDescTxt.text = text2;
 		int nextLevel = configDataFengShenTrainingInstructionInfo.NextLevel;
 		if (nextLevel == 0)
@@ -72,7 +72,7 @@ public class FengShenTrainUpgradeItemUIController : UIControllerBase
 		m_btnStateCtrl.SetActiveSafely(_1: true);
 		m_nexFullObj.SetActiveSafely(_1: false);
 		m_fullObj.SetActiveSafely(_1: false);
-		string text3 = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(nextLevel).DescStrKey);
+		string text3 = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(nextLevel).DescStrKey);
 		m_nexDescTxt.SetActiveSafely(_1: true);
 		m_nexDescTxt.text = text3;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(FengShenGameUtil.GetEntryInfo().CurrencyId);

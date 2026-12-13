@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase, IBattleStore
 {
-	private readonly ConfigDataBattleStoreInfo _0024VW;
+	private readonly ConfigDataBattleStoreInfo _0024YW;
 
-	private readonly Dictionary<int, int> _0024wW = new Dictionary<int, int>();
+	private readonly Dictionary<int, int> _0024zW = new Dictionary<int, int>();
 
 	protected IBattleCompSceneActionHandler m_compSceneActionHandler;
 
@@ -17,21 +17,21 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 	public BattleCompStore(IBattleCompOwner _1, int _1)
 		: base(_1)
 	{
-		_0024VW = ConfigDataLoader.Instance.GetConfigDataBattleStoreInfo(_1);
+		_0024YW = ConfigDataLoader.Instance.GetConfigDataBattleStoreInfo(_1);
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		m_compSceneActionHandler = m_owner._0024TyC();
-		m_compAchievement = m_owner._0024WyC();
+		m_compSceneActionHandler = m_owner._0024VCd();
+		m_compAchievement = m_owner._0024YCd();
 		return true;
 	}
 
-	public bool _0024Jcd(BattleActorBase _1, List<int> _1, out int _1)
+	public bool _0024LGd(BattleActorBase _1, List<int> _1, out int _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -42,7 +42,7 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 		int value;
 		foreach (int item in _1)
 		{
-			if (!_0024VW.ItemList.Contains(item))
+			if (!_0024YW.ItemList.Contains(item))
 			{
 				_1 = 1113;
 				return false;
@@ -57,7 +57,7 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 		foreach (KeyValuePair<int, int> item2 in dictionary)
 		{
 			int key = item2.Key;
-			if (_0024XZC(key))
+			if (_0024Zed(key))
 			{
 				_1 = 1118;
 				return false;
@@ -65,7 +65,7 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 			ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(key);
 			if (configDataBattleStoreItemInfo.SellNumMax < 0)
 			{
-				if (!_0024wW.TryGetValue(key, out value))
+				if (!_0024zW.TryGetValue(key, out value))
 				{
 					value = 0;
 				}
@@ -83,7 +83,7 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 		}
 		foreach (KeyValuePair<int, int> item3 in dictionary2)
 		{
-			ActorBufBase actorBufBase = _1._0024QBC(item3.Key);
+			ActorBufBase actorBufBase = _1._0024mgC(item3.Key);
 			if (actorBufBase == null || actorBufBase._0024xK() < item3.Value)
 			{
 				_1 = 2008;
@@ -94,14 +94,14 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 		return true;
 	}
 
-	public bool _0024kcd(BattleActorBase _1, List<int> _1, out int _1)
+	public bool _0024mGd(BattleActorBase _1, List<int> _1, out int _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
 			_1 = 0;
 			return true;
 		}
-		if (!_0024Jcd(_1, _1, out _1))
+		if (!_0024LGd(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -127,48 +127,48 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 		foreach (KeyValuePair<int, int> item2 in dictionary)
 		{
 			int key = item2.Key;
-			ActorBufBase actorBufBase = _1._0024QBC(key);
+			ActorBufBase actorBufBase = _1._0024mgC(key);
 			if (actorBufBase != null)
 			{
-				_1._0024KcC(actorBufBase, item2.Value);
+				_1._0024gGC(actorBufBase, item2.Value);
 			}
 		}
 		foreach (KeyValuePair<int, int> item3 in dictionary2)
 		{
 			int key2 = item3.Key;
-			if (!_0024wW.TryGetValue(key2, out value))
+			if (!_0024zW.TryGetValue(key2, out value))
 			{
 				value = 0;
 			}
-			_0024wW.set_Item(key2, item3.Value + value);
+			_0024zW.set_Item(key2, item3.Value + value);
 		}
-		m_compSceneActionHandler._0024UwC(list);
+		m_compSceneActionHandler._0024WAd(list);
 		_1 = 0;
 		return true;
 	}
 
-	public void _0024WZC(out List<int> _1)
+	public void _0024Yed(out List<int> _1)
 	{
 		_1 = new List<int>();
-		foreach (int item in _0024VW.ItemList)
+		foreach (int item in _0024YW.ItemList)
 		{
-			if (!_0024XZC(item))
+			if (!_0024Zed(item))
 			{
 				_1.Add(item);
 			}
 		}
 	}
 
-	public int _0024xZC(int _1)
+	public int _0024zed(int _1)
 	{
-		if (!_0024wW.TryGetValue(_1, out var value))
+		if (!_0024zW.TryGetValue(_1, out var value))
 		{
 			return 0;
 		}
 		return value;
 	}
 
-	public bool _0024XZC(int _1)
+	public bool _0024Zed(int _1)
 	{
 		ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(_1);
 		if (configDataBattleStoreItemInfo == null)
@@ -183,7 +183,7 @@ public class BattleCompStore : BattleCompBase, IBattleCompStore, IBattleCompBase
 			}
 			foreach (int unlockParam in configDataBattleStoreItemInfo.UnlockParamList)
 			{
-				if (!m_compAchievement._0024gXC(unlockParam))
+				if (!m_compAchievement._0024icd(unlockParam))
 				{
 					return true;
 				}

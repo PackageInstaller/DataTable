@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenMissionNPCInfo
 {
 	[CompilerGenerated]
-	private bool _0024grA;
+	private bool _0024QRA;
 
 	[CompilerGenerated]
-	private bool _0024GrA;
+	private bool _0024rRA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenMissionRefinerInfo _0024hrA;
+	private ConfigDataSouShenMissionRefinerInfo _0024RRA;
 
 	public List<int> UnlockConditions => MissionRefinerConf.UnlockConds;
 
@@ -24,12 +24,12 @@ public class SouShenMissionNPCInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024grA;
+			return _0024QRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024grA = value;
+			_0024QRA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SouShenMissionNPCInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GrA;
+			return _0024rRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GrA = value;
+			_0024rRA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class SouShenMissionNPCInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hrA;
+			return _0024RRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hrA = value;
+			_0024RRA = value;
 		}
 	}
 
@@ -68,7 +68,7 @@ public class SouShenMissionNPCInfo
 		Completed = false;
 	}
 
-	public bool _0024QLb(int _1)
+	public bool _0024uLb(int _1)
 	{
 		if (MissionRefinerConf.UnlockConds.Count == 0)
 		{

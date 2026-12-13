@@ -15,30 +15,30 @@ public class BattleActorCompSBSectOrgan : BattleActorCompBase, IBattleActorCompS
 	{
 	}
 
-	public void _0024CFC(int _1, int _1)
+	public void _0024zJC(int _1, int _1)
 	{
 		_0024Rk = true;
 		_0024sk = _1;
 		_0024Sk = _1;
 	}
 
-	public bool _0024dFC()
+	public bool _0024ZJC()
 	{
 		return _0024Rk;
 	}
 
-	public int _0024DFC()
+	public int _0024akC()
 	{
 		return _0024sk;
 	}
 
-	public int _0024eFC()
+	public int _0024AkC()
 	{
 		return _0024Sk;
 	}
 
-	public SBSectOrganType _0024EFC()
+	public SBSectOrganType _0024bkC()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_0024DFC())?.Type ?? SBSectOrganType.SBSectOrganType_None;
+		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_0024akC())?.Type ?? SBSectOrganType.SBSectOrganType_None;
 	}
 }

@@ -87,7 +87,7 @@ public class ArenaBattleReportItemUIController : UIControllerBase
 		{
 			return;
 		}
-		if (m_arenaBattleReport.ReportInfo.AttackerInfo.UserId == projectUPlayerContext.GamePlayer._0024PeD())
+		if (m_arenaBattleReport.ReportInfo.AttackerInfo.UserId == projectUPlayerContext.GamePlayer._0024ojD())
 		{
 			int gotArenaPoints = m_arenaBattleReport.ReportInfo.AttackerInfo.GotArenaPoints;
 			ShowInfo(m_arenaBattleReport.ReportInfo.DefenderInfo.Name, m_arenaBattleReport.ReportInfo.DefenderInfo.Level, gotArenaPoints);
@@ -147,9 +147,9 @@ public class ArenaBattleReportItemUIController : UIControllerBase
 		DateTime dateTime = DateTime.Now;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			dateTime = projectUPlayerContext.GamePlayer._0024Jpd();
+			dateTime = projectUPlayerContext.GamePlayer._0024NTd();
 		}
-		m_timeValue.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaReportTimeFormatText), UIUtility.TimeSpanToString(dateTime - new DateTime(_1)));
+		m_timeValue.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportTimeFormatText), UIUtility.TimeSpanToString(dateTime - new DateTime(_1)));
 	}
 
 	public void Init()

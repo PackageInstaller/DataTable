@@ -44,11 +44,11 @@ public class YunShanMapItemUIController : UIControllerBase
 		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_areaId);
 		if (configDataYunShanAreaInfo != null)
 		{
-			m_stateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024RZD(m_areaId) ? "Normal" : "Lock");
+			m_stateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024OFe(m_areaId) ? "Normal" : "Lock");
 			m_selectStateCtrl.SetToUIStateExtra((m_areaId == _1) ? "Live" : "Empty");
 			if (configDataYunShanAreaInfo.Type == YunShanAreaType.YunShanAreaType_Repeat)
 			{
-				gameObject.SetActiveSafely(GameStaticVar.gamePlayer._0024RZD(m_areaId));
+				gameObject.SetActiveSafely(GameStaticVar.gamePlayer._0024OFe(m_areaId));
 			}
 		}
 	}

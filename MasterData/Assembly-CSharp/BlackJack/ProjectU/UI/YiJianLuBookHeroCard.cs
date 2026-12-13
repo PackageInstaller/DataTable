@@ -55,7 +55,7 @@ public class YiJianLuBookHeroCard : UIControllerBase
 			m_redPoint.SetActiveSafely(_1: false);
 			return;
 		}
-		bool flag = Data.SwordAchievements.Any((int num) => GameStaticVar.gamePlayer._0024URD(num)?._0024hBe() ?? false);
+		bool flag = Data.SwordAchievements.Any((int num) => GameStaticVar.gamePlayer._0024mxD(num)?._0024tHe() ?? false);
 		m_redPoint.SetActiveSafely(flag);
 	}
 }

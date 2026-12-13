@@ -39,17 +39,17 @@ internal sealed class TaiWuXiShuaiMainNodeViewData
 	{
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Catch)
 		{
-			return GameStaticVar.gamePlayer._0024UzD(EntryId, MapId, NodeId, out _1);
+			return GameStaticVar.gamePlayer._0024SEe(EntryId, MapId, NodeId, out _1);
 		}
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Master)
 		{
-			return GameStaticVar.gamePlayer._0024aZD(EntryId, MapId, NodeId, out _1);
+			return GameStaticVar.gamePlayer._0024yEe(EntryId, MapId, NodeId, out _1);
 		}
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure)
 		{
-			return GameStaticVar.gamePlayer._0024AZD(EntryId, MapId, NodeId, out _1);
+			return GameStaticVar.gamePlayer._0024YEe(EntryId, MapId, NodeId, out _1);
 		}
-		return GameStaticVar.gamePlayer._0024uzD(EntryId, MapId, out _1);
+		return GameStaticVar.gamePlayer._0024sEe(EntryId, MapId, out _1);
 	}
 
 	public TaiWuXiShuaiMainNodeDisplayState GetDisplayState()
@@ -58,7 +58,7 @@ internal sealed class TaiWuXiShuaiMainNodeViewData
 		{
 			return TaiWuXiShuaiMainNodeDisplayState.Locked;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(EntryId);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(EntryId);
 		if (NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Catch)
 		{
 			int catchNodeRemainCount = TaiWuXiShuaiViewDataUtility.GetCatchNodeRemainCount(EntryId, NodeId);
@@ -134,7 +134,7 @@ internal sealed class TaiWuXiShuaiMainNodeViewData
 		{
 			return false;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(EntryId);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(EntryId);
 		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.PassedMasterNodeIds != null)
 		{
 			return taiWuXiShuaiEntryInfo.PassedMasterNodeIds.ContainsKey(NodeId);

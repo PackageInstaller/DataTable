@@ -144,7 +144,7 @@ public class ComposeSelectCardUIController : UIControllerBase
 			m_selectCardCenterGroup.transform.Find(array[i]).GetComponent<CommonUIStateController>().SetToUIStateExtra("Glow");
 		}
 		m_selectCardEffect.SetActiveSafely(_1: false);
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SelectRecipeBestSelectTimes);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SelectRecipeBestSelectTimes);
 		m_selectCardHighRewardStateCtrl.SetToUIStateExtra((selectedTimes >= num) ? "Glow" : "Dark");
 		CommonUIStateController component = m_selectCardCenterButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
@@ -157,8 +157,8 @@ public class ComposeSelectCardUIController : UIControllerBase
 			else
 			{
 				bool flag = m_selectRecipeTimes == 1;
-				DateTime dateTime = m_playerContext.GamePlayer._0024Jpd();
-				m_playerContext.GamePlayer._0024eRD(m_cardPoolInfo.ID, flag, dateTime, out var _, out var _);
+				DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
+				m_playerContext.GamePlayer._0024VWD(m_cardPoolInfo.ID, flag, dateTime, out var _, out var _);
 			}
 		}
 		m_selectCardSlider.value = (float)selectedTimes / (float)num;
@@ -174,7 +174,7 @@ public class ComposeSelectCardUIController : UIControllerBase
 		{
 			m_selectCardCenterEffectStateCtrl.SetToUIStateExtra("Fire");
 		}
-		m_selectCardCountDenominatorText.text = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SelectRecipeCostWakan) + ConfigDataUtils._0024KGb(StringTableId.StringTableId_StriangeMazeTip2);
+		m_selectCardCountDenominatorText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SelectRecipeCostWakan) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_StriangeMazeTip2);
 		m_selectCardTypeStateCtrl.SetActiveSafely(_1: false);
 		if (m_preRecipeDropType == 0)
 		{
@@ -258,7 +258,7 @@ public class ComposeSelectCardUIController : UIControllerBase
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_cardPoolInfo.Ticket);
 			m_payItemImg.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			int num = m_playerContext.GamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType);
+			int num = m_playerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType);
 			m_payValueText.text = num.ToString();
 			m_payDenominatorText.text = m_selectRecipeTimes.ToString();
 			RepeatedField<ItemInfo> selectCardPreview = m_cardPoolInfo.SelectCardPreview;
@@ -287,7 +287,7 @@ public class ComposeSelectCardUIController : UIControllerBase
 	private void UpdateCurWaken()
 	{
 		m_wakenNum.text = m_playerContext.GamePlayer.GetWakanCount().ToString();
-		m_wakenMaxNum.text = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxWakanNum).ToString();
+		m_wakenMaxNum.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxWakanNum).ToString();
 	}
 
 	private void OnSelectCardCb()

@@ -119,12 +119,12 @@ public class BattlePerformUITask(string _1) : UITaskBase(_1)
 		{
 			m_cutSceneSkipUICtrl.RegisterEvent(OnSkipButtonClicked);
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024nNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
-		Singleton<EventManager>.Instance._0024NNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
-		Singleton<EventManager>.Instance._0024nNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
-		Singleton<EventManager>.Instance._0024nNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
+		Singleton<EventManager>.Instance._0024rNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
+		Singleton<EventManager>.Instance._0024QNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
+		Singleton<EventManager>.Instance._0024QNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -156,12 +156,12 @@ public class BattlePerformUITask(string _1) : UITaskBase(_1)
 		{
 			m_cutSceneSkipUICtrl.UnRegisterEvent();
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024PNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
-		Singleton<EventManager>.Instance._0024qNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
-		Singleton<EventManager>.Instance._0024PNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
-		Singleton<EventManager>.Instance._0024PNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
+		Singleton<EventManager>.Instance._0024TNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
+		Singleton<EventManager>.Instance._0024tNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
+		Singleton<EventManager>.Instance._0024tNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
 	}
 
 	protected override void UpdateView()

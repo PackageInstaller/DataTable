@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class BiPVPGradeInfo
 {
 	[CompilerGenerated]
-	private int _0024Mz;
+	private int _0024Pz;
 
 	[CompilerGenerated]
-	private List<BiPVPRoudInfo> _0024nz;
+	private List<BiPVPRoudInfo> _0024qz;
 
 	public int Adjustment
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Mz;
+			return _0024Pz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Mz = value;
+			_0024Pz = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class BiPVPGradeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nz;
+			return _0024qz;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024nz = value;
+			_0024qz = value;
 		}
 	}
 
@@ -44,7 +44,7 @@ public class BiPVPGradeInfo
 		BiRoundInfos = new List<BiPVPRoudInfo>();
 	}
 
-	public int _0024GEb(int _1)
+	public int _0024iEb(int _1)
 	{
 		int num = 0;
 		foreach (BiPVPRoudInfo biRoundInfo in BiRoundInfos)
@@ -57,7 +57,7 @@ public class BiPVPGradeInfo
 		return num;
 	}
 
-	public int _0024hEb(int _1)
+	public int _0024IEb(int _1)
 	{
 		int num = 0;
 		foreach (BiPVPRoudInfo biRoundInfo in BiRoundInfos)

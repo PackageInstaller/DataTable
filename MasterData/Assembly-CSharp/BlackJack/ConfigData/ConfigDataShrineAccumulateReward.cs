@@ -90,7 +90,7 @@ public sealed class ConfigDataShrineAccumulateReward : IMessage<ConfigDataShrine
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataShrineAccumulateReward()

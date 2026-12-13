@@ -127,8 +127,8 @@ public class TurnTableOB0UITask(string _1) : UITask(_1)
 	{
 		if (CanSendTurntableReq())
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024DTD(m_instanceId);
-			OperationalTurntableReqNetTask operationalTurntableReqNetTask = new OperationalTurntableReqNetTask(iLBOperationalActivityBase._0024DCe(), iLBOperationalActivityBase._0024dCe());
+			ILBOperationalActivityBase iLBOperationalActivityBase = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vYD(m_instanceId);
+			OperationalTurntableReqNetTask operationalTurntableReqNetTask = new OperationalTurntableReqNetTask(iLBOperationalActivityBase._0024PIe(), iLBOperationalActivityBase._0024pIe());
 			operationalTurntableReqNetTask.EventOnStop += OnTurnGetRewardAck;
 			operationalTurntableReqNetTask.Start();
 		}
@@ -140,18 +140,18 @@ public class TurnTableOB0UITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (!(projectUPlayerContext.GamePlayer._0024DTD(m_instanceId) is ILBTurntableOperationalActivityBase iLBTurntableOperationalActivityBase))
+		if (!(projectUPlayerContext.GamePlayer._0024vYD(m_instanceId) is ILBTurntableOperationalActivityBase iLBTurntableOperationalActivityBase))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(6908);
 			return false;
 		}
 		int  = 0;
-		if (!projectUPlayerContext.GamePlayer._0024kTD(iLBTurntableOperationalActivityBase._0024dCe(), out ))
+		if (!projectUPlayerContext.GamePlayer._0024BzD(iLBTurntableOperationalActivityBase._0024pIe(), out ))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial();
 			if ( == 2008)
 			{
-				ConfigDataFateTurntableLotteryCostInfo configDataFateTurntableLotteryCostInfo = ConfigDataLoader.Instance.GetConfigDataFateTurntableLotteryCostInfo(iLBTurntableOperationalActivityBase._0024oCe() + 1);
+				ConfigDataFateTurntableLotteryCostInfo configDataFateTurntableLotteryCostInfo = ConfigDataLoader.Instance.GetConfigDataFateTurntableLotteryCostInfo(iLBTurntableOperationalActivityBase._0024aje() + 1);
 				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, configDataFateTurntableLotteryCostInfo.CurrencyType, m_currIntent);
 			}
 			return false;
@@ -187,21 +187,21 @@ public class TurnTableOB0UITask(string _1) : UITask(_1)
 		{
 			return int.MaxValue;
 		}
-		if (!(projectUPlayerContext.GamePlayer._0024DTD(m_instanceId) is ILBTurntableOperationalActivityBase iLBTurntableOperationalActivityBase))
+		if (!(projectUPlayerContext.GamePlayer._0024vYD(m_instanceId) is ILBTurntableOperationalActivityBase iLBTurntableOperationalActivityBase))
 		{
 			return int.MaxValue;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataFateTurntableLotteryCostInfo(iLBTurntableOperationalActivityBase._0024oCe() + 1)?.Cost ?? int.MaxValue;
+		return ConfigDataLoader.Instance.GetConfigDataFateTurntableLotteryCostInfo(iLBTurntableOperationalActivityBase._0024aje() + 1)?.Cost ?? int.MaxValue;
 	}
 
 	private void ExplainBtnClick(UIControllerBase _1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024DTD(m_instanceId);
+			ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024vYD(m_instanceId);
 			if (iLBOperationalActivityBase != null)
 			{
-				FunctionDescUITask.StartTask(ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024dCe()));
+				FunctionDescUITask.StartTask(ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024pIe()));
 			}
 		}
 	}

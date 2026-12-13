@@ -69,9 +69,9 @@ public sealed class MergeSoulIconUIController : UIControllerBase
 		}
 		num = config.OpenSlotEnhanceLevels.get_Item(_1);
 		m_levelTxt.text = num.ToString();
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1.CharacterId);
-		staticActor._0024fbC();
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024Did()[_1];
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.CharacterId);
+		staticActor._0024bFC();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
 		WeaponSlotStatus key = keyValuePair.Key;
 		SoulItemInfo value = keyValuePair.Value;
 		m_slotImage.SetActiveSafely(_1: true);
@@ -126,9 +126,9 @@ public sealed class MergeSoulIconUIController : UIControllerBase
 		RedPointComponent componentInChildren = GetComponentInChildren<RedPointComponent>();
 		if (componentInChildren != null)
 		{
-			componentInChildren._0024Dpb(0, _1.CharacterId, _1: false);
-			componentInChildren._0024Dpb(1, _1);
-			componentInChildren._0024cpb();
+			componentInChildren._0024hpb(0, _1.CharacterId, _1: false);
+			componentInChildren._0024hpb(1, _1);
+			componentInChildren._0024Fpb();
 		}
 	}
 

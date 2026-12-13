@@ -85,12 +85,12 @@ public class FlopGameRandomStorePanelUIController : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Config.ItemId);
 		if (configDataItemInfo != null)
 		{
-			m_itemTitleText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+			m_itemTitleText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 			m_descText.text = FlopGameUtils.GetArtifactDesc(_1.Config.ItemId);
 			m_countText.text = _1.Config.Count.ToString();
 			m_itemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_itemNum.text = GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString();
-			int num = GameStaticVar.gamePlayer._0024NWD();
+			m_itemNum.text = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString();
+			int num = GameStaticVar.gamePlayer._0024fce();
 			foreach (ItemInfo item in _1)
 			{
 				UIUtility.SetItemIcon(m_costIconImage, item.ItemId, item.ItemType);

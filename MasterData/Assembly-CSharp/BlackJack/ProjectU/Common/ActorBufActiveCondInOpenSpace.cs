@@ -20,29 +20,29 @@ public class ActorBufActiveCondInOpenSpace : ActorBufActiveCondBase
 		_0024pG = _1.CondParam3;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		BattleGrid battleGrid = battleActorChar._0024WbC();
-		IEnumerable<BattleGrid> enumerable = SkillFormHelper._0024Ay(_1._0024El(), battleGrid, null, _0024oG);
+		BattleGrid battleGrid = battleActorChar._0024SFC();
+		IEnumerable<BattleGrid> enumerable = SkillFormHelper._0024ay(_1._0024El(), battleGrid, null, _0024oG);
 		if (_0024pG > 0 && _0024pG != enumerable.Count())
 		{
 			return false;
 		}
 		foreach (BattleGrid item in enumerable)
 		{
-			BattleActorChar battleActorChar2 = item._0024jH();
+			BattleActorChar battleActorChar2 = item._0024JH();
 			if (battleActorChar2 != null && battleActorChar2 != battleActorChar)
 			{
 				return false;
 			}
-			if (item._0024BH() == GridType.GridType_Invalid)
+			if (item._0024cH() == GridType.GridType_Invalid)
 			{
 				return false;
 			}
 			if (_0024OG)
 			{
-				battleActorChar2 = item._0024NH();
+				battleActorChar2 = item._0024oH();
 				if (battleActorChar2 != null && battleActorChar2 != battleActorChar)
 				{
 					return false;

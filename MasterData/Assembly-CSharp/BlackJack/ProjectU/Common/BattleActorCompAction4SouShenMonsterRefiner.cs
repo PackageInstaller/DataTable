@@ -7,53 +7,53 @@ public class BattleActorCompAction4SouShenMonsterRefiner : BattleActorCompAction
 	{
 	}
 
-	public override bool _0024qEC()
+	public override bool _0024mjC()
 	{
 		return true;
 	}
 
-	public override bool _0024QEC()
+	public override bool _0024MjC()
 	{
 		return false;
 	}
 
-	public override bool _0024DCC(bool _1 = true)
+	public override bool _0024zGC(bool _1 = true)
 	{
 		return false;
 	}
 
-	public override void _0024GMC()
+	public override void _0024drC()
 	{
 	}
 
-	public override void _0024hMC(bool _1)
+	public override void _0024DrC(bool _1)
 	{
-		m_env._0024hAd(null);
-		m_env._0024iAd(null);
-		m_env._0024SYC()._0024MyA();
+		m_env._0024jfd(null);
+		m_env._0024kfd(null);
+		m_env._0024Udd()._0024oyA();
 		if (m_activeSkillId.HasValue)
 		{
-			m_env._0024SYC().ActiveSkill = m_compSkill._0024XCC(m_activeSkillId.Value);
-			m_env._0024SYC().ActionInitiatorActiveSkill = m_compSkill._0024XCC(m_activeSkillId.Value);
+			m_env._0024Udd().ActiveSkill = m_compSkill._0024thC(m_activeSkillId.Value);
+			m_env._0024Udd().ActionInitiatorActiveSkill = m_compSkill._0024thC(m_activeSkillId.Value);
 		}
-		m_env._0024SYC().ActionInitiator = m_owner as BattleActorChar;
-		m_env._0024SYC().CurStage = BattleActionStage.PreActionExec;
+		m_env._0024Udd().ActionInitiator = m_owner as BattleActorChar;
+		m_env._0024Udd().CurStage = BattleActionStage.PreActionExec;
 	}
 
-	public override void _0024cMC(int _1)
+	public override void _0024YQC(int _1)
 	{
 	}
 
-	public override void _0024dMC(bool _1)
+	public override void _0024ZQC(bool _1)
 	{
-		m_env._0024SYC().CurStage = BattleActionStage.ActionEnd;
-		m_env._0024MzC((BattleActorChar)m_owner);
+		m_env._0024Udd().CurStage = BattleActionStage.ActionEnd;
+		m_env._0024ODd((BattleActorChar)m_owner);
 	}
 
-	public void _0024Kz()
+	public void _0024jz()
 	{
-		m_env._0024SYC()._0024MyA();
-		m_env._0024hAd(null);
-		m_env._0024iAd(null);
+		m_env._0024Udd()._0024oyA();
+		m_env._0024jfd(null);
+		m_env._0024kfd(null);
 	}
 }

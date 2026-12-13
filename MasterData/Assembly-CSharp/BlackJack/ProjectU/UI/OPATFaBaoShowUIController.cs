@@ -49,7 +49,7 @@ public class OPATFaBaoShowUIController : OPATPanelBaseUIController
 	public override void UpdateInfo(ILBOperationalActivityBase _1)
 	{
 		base.UpdateInfo(_1);
-		ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(_1._0024ECe().ID);
+		ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(_1._0024QIe().ID);
 		if (configDataOperationalActivityExtension != null)
 		{
 			string[] array = configDataOperationalActivityExtension.StrParam1.Split('|');
@@ -80,7 +80,7 @@ public class OPATFaBaoShowUIController : OPATPanelBaseUIController
 		try
 		{
 			StringTableId stringTableId = (StringTableId)Enum.Parse(typeof(StringTableId), _1);
-			_1.text = ConfigDataUtils._0024KGb(stringTableId);
+			_1.text = ConfigDataUtils._0024nGb(stringTableId);
 		}
 		catch (Exception ex)
 		{

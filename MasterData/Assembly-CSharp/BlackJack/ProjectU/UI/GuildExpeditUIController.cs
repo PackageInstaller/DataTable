@@ -138,17 +138,17 @@ public class GuildExpeditUIController : UIControllerBase
 		m_bossInfo = _1;
 		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || projectUPlayerContext.GamePlayer._0024HSd() == null)
+		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || projectUPlayerContext.GamePlayer._0024mxd() == null)
 		{
 			return;
 		}
-		IGuild guild = projectUPlayerContext.GamePlayer._0024HSd();
-		ILBExpeditionBossBase iLBExpeditionBossBase = guild._0024vwc()?._0024Ewc(_1.ID);
+		IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
+		ILBExpeditionBossBase iLBExpeditionBossBase = guild._0024rAC()?._0024AAC(_1.ID);
 		GuildExpeditBossState expeditBossState = GuildUIUtilExpedit.GetExpeditBossState(_1.ID);
-		bool flag = iLBExpeditionBossBase?._0024Bwc(projectUPlayerContext.GamePlayer._0024PeD()) ?? false;
+		bool flag = iLBExpeditionBossBase?._0024XaC(projectUPlayerContext.GamePlayer._0024ojD()) ?? false;
 		if (iLBExpeditionBossBase != null)
 		{
-			_ = !iLBExpeditionBossBase._0024bwc(projectUPlayerContext.GamePlayer._0024PeD());
+			_ = !iLBExpeditionBossBase._0024xaC(projectUPlayerContext.GamePlayer._0024ojD());
 		}
 		else
 			_ = 0;
@@ -159,15 +159,15 @@ public class GuildExpeditUIController : UIControllerBase
 			child.SetActiveSafely(i < condList.Count);
 			SetWeakInfo(child, (i < condList.Count) ? condList.get_Item(i) : null);
 		}
-		string text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_bossBattle.text = _1.Fight.ToString();
-		int num = iLBExpeditionBossBase?._0024xVc() ?? 0;
+		int num = iLBExpeditionBossBase?._0024taC() ?? 0;
 		m_teamBattle.text = num.ToString();
 		m_teamBattleDown.SetActiveSafely(_1.Fight > num);
 		m_teamBattleUp.SetActiveSafely(_1.Fight <= num);
 		m_bossName1txt.text = ((text.Length > 0) ? text.Substring(0, 1) : string.Empty);
 		m_bossName2txt.text = ((text.Length > 1) ? text.Substring(1, text.Length - 1) : string.Empty);
-		m_teamNametxt.text = guild._0024AWc();
+		m_teamNametxt.text = guild._0024WAC();
 		m_teamDynamicView.content.anchoredPosition = new Vector2(m_teamDynamicView.content.anchoredPosition.x, 0f);
 		UpdateDynamicInfo();
 		m_teamBtn.interactable = expeditBossState == GuildExpeditBossState.waitFight && !flag;
@@ -205,10 +205,10 @@ public class GuildExpeditUIController : UIControllerBase
 
 	public void UpdateDynamicInfo(bool _1 = true)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024HSd() != null)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd() != null)
 		{
-			ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc();
-			ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024Ewc((m_bossInfo != null) ? m_bossInfo.ID : 0);
+			ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
+			ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024AAC((m_bossInfo != null) ? m_bossInfo.ID : 0);
 			if (iLBGuildExpeditionActivityBase != null && iLBExpeditionBossBase != null)
 			{
 				int num = GetFightInfoList(iLBExpeditionBossBase)?.Count ?? 0;
@@ -242,16 +242,16 @@ public class GuildExpeditUIController : UIControllerBase
 	private void UpdateTime()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024HSd() != null && projectUPlayerContext.GamePlayer._0024HSd()._0024vwc() != null)
+		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024mxd() != null && projectUPlayerContext.GamePlayer._0024mxd()._0024rAC() != null)
 		{
-			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc()._0024Ewc(m_bossInfo.ID);
+			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()._0024AAC(m_bossInfo.ID);
 			if (iLBExpeditionBossBase != null)
 			{
-				bool flag = iLBExpeditionBossBase?._0024Bwc(projectUPlayerContext.GamePlayer._0024PeD()) ?? false;
-				string text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024ZVc() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
-				string text2 = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024awc() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				bool flag = iLBExpeditionBossBase?._0024XaC(projectUPlayerContext.GamePlayer._0024ojD()) ?? false;
+				string text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024VaC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				string text2 = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024waC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
 				string arg = UIUtility.AddColorTag(text, new Color32(25, 242, 90, byte.MaxValue));
-				m_combatStage.Find("Text").GetComponent<Text>().text = ((!flag) ? string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditPrepare), arg) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditFight), arg));
+				m_combatStage.Find("Text").GetComponent<Text>().text = ((!flag) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditPrepare), arg) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditFight), arg));
 				m_crusade.GetComponent<GuildExpeditCrusadeGroup>().UpdateTime(text2);
 			}
 		}
@@ -269,26 +269,26 @@ public class GuildExpeditUIController : UIControllerBase
 			{
 				ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(126);
 				component.sprite = AssetUtility.GetAsset<Sprite>(configDataPropertiesInfo.SmallIconImage);
-				component2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeBattle);
+				component2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeBattle);
 				break;
 			}
 			case GuildExpeditionConditionType.GuildExpeditionConditionType_Career:
 			{
 				ConfigDataCareerShowInfo configDataCareerShowInfo = ConfigDataLoader.Instance.GetConfigDataCareerShowInfo(_1.P1);
 				component.sprite = AssetUtility.GetAsset<Sprite>((configDataCareerShowInfo != null) ? configDataCareerShowInfo.CareerImg : "");
-				component2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
+				component2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
 				break;
 			}
 			case GuildExpeditionConditionType.GuildExpeditionConditionType_Sign:
 			{
 				ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo(_1.P1);
 				component.sprite = AssetUtility.GetAsset<Sprite>((configDataActorSignInfo != null) ? configDataActorSignInfo.RectIconPath : "");
-				component2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeSign);
+				component2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeSign);
 				break;
 			}
 			case GuildExpeditionConditionType.GuildExpeditionConditionType_SpecifiedCharacter:
 				component.sprite = AssetUtility.GetAsset<Sprite>(GuildUIUtil.GetCircleHeadPath(_1.P1));
-				component2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeCharacter);
+				component2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCharacter);
 				break;
 			}
 			component.rectTransform.sizeDelta = ((_1.CondType == GuildExpeditionConditionType.GuildExpeditionConditionType_SpecifiedCharacter) ? new Vector2(120f, 120f) : new Vector2(88f, 88f));
@@ -336,10 +336,10 @@ public class GuildExpeditUIController : UIControllerBase
 
 	private void OnScrollCellIndex(GuildExpeditDynamicItem _1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024HSd() != null)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd() != null)
 		{
-			ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc();
-			ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024Ewc((m_bossInfo != null) ? m_bossInfo.ID : 0);
+			ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
+			ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase._0024AAC((m_bossInfo != null) ? m_bossInfo.ID : 0);
 			if (iLBGuildExpeditionActivityBase != null && iLBExpeditionBossBase != null)
 			{
 				List<GuildExpeditionFightInfo> fightInfoList = GetFightInfoList(iLBExpeditionBossBase);
@@ -355,7 +355,7 @@ public class GuildExpeditUIController : UIControllerBase
 		{
 			return m_tempFightInfoList;
 		}
-		foreach (GuildExpeditionFightInfo item in _1._0024cwc())
+		foreach (GuildExpeditionFightInfo item in _1._0024yaC())
 		{
 			if (GuildUIUtil.GetGuildMemeberInfoByUserId(item.UserId) != null)
 			{

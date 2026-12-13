@@ -54,7 +54,7 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 	[AutoBind("./exportGroup/Detail/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_keyCodeTxt;
 
-	private int MaxCount => ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxExportCount);
+	private int MaxCount => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxExportCount);
 
 	public List<int> SelectIdxs => m_selectIdxs;
 
@@ -102,7 +102,7 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int totalCount = projectUPlayerContext.GamePlayer._0024jXd().Count();
+			int totalCount = projectUPlayerContext.GamePlayer._0024tcD().Count();
 			m_planScrollView.totalCount = totalCount;
 			if (_1)
 			{
@@ -151,7 +151,7 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024jXd();
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
 			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
 			soulFilterPlanSimpleItemUIController.UpdateView(source.ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex));
 			soulFilterPlanSimpleItemUIController.UpdateToggleState(m_selectIdxs.Contains(soulFilterPlanSimpleItemUIController.ItemIndex), _1: true);
@@ -174,7 +174,7 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024jXd()?.Count() ?? 0;
+		int num = projectUPlayerContext.GamePlayer._0024tcD()?.Count() ?? 0;
 		if ((_1 && m_selectIdxs.Count >= num) || (!_1 && m_selectIdxs.Count == 0))
 		{
 			return;
@@ -199,7 +199,7 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 	{
 		string text = "<color=#FF0000FF>{0}</color>";
 		string text2 = "<color=#FFFFFFFF>{0}</color>";
-		string arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulFilterPlanTip9), m_selectIdxs.Count, MaxCount);
+		string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip9), m_selectIdxs.Count, MaxCount);
 		m_valueTxt.text = string.Format((m_selectIdxs.Count >= MaxCount) ? text : text2, arg);
 	}
 }

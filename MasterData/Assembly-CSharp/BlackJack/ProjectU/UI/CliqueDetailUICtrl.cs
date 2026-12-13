@@ -56,8 +56,8 @@ public sealed class CliqueDetailUICtrl : UIControllerBase
 		mSortedList.AddRange(_1.EventIDs);
 		mSortedList.Sort((int num2, int num3) =>
 		{
-			CliqueMissionInfo cliqueMissionInfo2 = PlayerContext.GamePlayer._0024wqd(num2);
-			CliqueMissionInfo cliqueMissionInfo3 = PlayerContext.GamePlayer._0024wqd(num3);
+			CliqueMissionInfo cliqueMissionInfo2 = PlayerContext.GamePlayer._0024avd(num2);
+			CliqueMissionInfo cliqueMissionInfo3 = PlayerContext.GamePlayer._0024avd(num3);
 			if (cliqueMissionInfo2 != null && cliqueMissionInfo3 != null)
 			{
 				if (cliqueMissionInfo2.State == cliqueMissionInfo3.State)
@@ -83,11 +83,11 @@ public sealed class CliqueDetailUICtrl : UIControllerBase
 		{
 			CliqueEventItemUICtrl cliqueEventItemUICtrl = m_EvtItemCtrls.CreateItem();
 			cliqueEventItemUICtrl.MainCtrl = rootCtrl;
-			CliqueMissionInfo cliqueMissionInfo = PlayerContext.GamePlayer._0024wqd(mSortedList.get_Item(num));
+			CliqueMissionInfo cliqueMissionInfo = PlayerContext.GamePlayer._0024avd(mSortedList.get_Item(num));
 			cliqueEventItemUICtrl.ShowEvent(mSortedList.get_Item(num), cliqueMissionInfo);
 		}
-		m_txtPoetry1.text = ConfigDataUtils._0024kGb(_1.Poetry1StrKey);
-		m_txtPoetry2.text = ConfigDataUtils._0024kGb(_1.Poetry2StrKey);
+		m_txtPoetry1.text = ConfigDataUtils._0024MGb(_1.Poetry1StrKey);
+		m_txtPoetry2.text = ConfigDataUtils._0024MGb(_1.Poetry2StrKey);
 		m_imgPortrait.sprite = AssetUtility.GetSprite(_1.Portrait);
 		m_CliqueCfg = _1;
 		UpdateSecretRd();
@@ -125,7 +125,7 @@ public sealed class CliqueDetailUICtrl : UIControllerBase
 			bool flag2 = false;
 			for (int i = 0; i < configDataCliqueSecret.EventIDs.Count; i++)
 			{
-				CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024wqd(configDataCliqueSecret.EventIDs.get_Item(i));
+				CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024avd(configDataCliqueSecret.EventIDs.get_Item(i));
 				if (cliqueMissionInfo == null || cliqueMissionInfo.State != CliqueMissionState.GainReward)
 				{
 					flag2 = true;

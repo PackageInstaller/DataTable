@@ -12,8 +12,8 @@ public class GuildLogDataSection : GuildLogDataSectionBase, IGuildDataSection, I
 		ProGuildLogDSInfo proGuildLogDSInfo = _1 as ProGuildLogDSInfo;
 		foreach (ProGuildLogInfo logInfo in proGuildLogDSInfo.LogInfos)
 		{
-			m_guildLogs.Enqueue(PBTransformer._0024FAB(logInfo));
+			m_guildLogs.Enqueue(PBTransformer._0024lAB(logInfo));
 		}
-		_0024jcb((ushort)proGuildLogDSInfo.Version, (ushort)proGuildLogDSInfo.Version);
+		_0024Kcb((ushort)proGuildLogDSInfo.Version, (ushort)proGuildLogDSInfo.Version);
 	}
 }

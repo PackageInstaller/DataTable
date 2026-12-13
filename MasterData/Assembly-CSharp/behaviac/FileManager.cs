@@ -26,7 +26,7 @@ public class FileManager
 		_0024Hb = this;
 	}
 
-	public virtual byte[] _0024NTc(string _1, string _1)
+	public virtual byte[] _0024Jyc(string _1, string _1)
 	{
 		try
 		{
@@ -64,11 +64,11 @@ public class FileManager
 		return null;
 	}
 
-	public virtual void _0024oTc(string _1, string _1, byte[] _1)
+	public virtual void _0024kyc(string _1, string _1, byte[] _1)
 	{
 	}
 
-	public virtual List<byte[]> _0024OTc(string _1, string _1)
+	public virtual List<byte[]> _0024Kyc(string _1, string _1)
 	{
 		List<byte[]> list = new List<byte[]>();
 		try
@@ -79,7 +79,7 @@ public class FileManager
 				string[] files = Directory.GetFiles(_1, searchPattern, SearchOption.TopDirectoryOnly);
 				foreach (string text in files)
 				{
-					byte[] item = _0024NTc(text, "");
+					byte[] item = _0024Jyc(text, "");
 					list.Add(item);
 				}
 				return list;
@@ -111,7 +111,7 @@ public class FileManager
 		return null;
 	}
 
-	public virtual bool _0024pTc(string _1, string _1)
+	public virtual bool _0024lyc(string _1, string _1)
 	{
 		return File.Exists(_1 + _1);
 	}

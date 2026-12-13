@@ -24,9 +24,9 @@ public class BattleResultTeamBattleEnd : BattleResultBase
 		if (isGiveUp)
 		{
 			bool flag = GameStaticVar.playerContext.IsTeamVoteQuitSuccess();
-			GameStaticVar.playerContext.GamePlayer._0024tfd(flag);
+			GameStaticVar.playerContext.GamePlayer._0024vJd(flag);
 		}
-		GameStaticVar.playerContext.GamePlayer._0024Npd();
+		GameStaticVar.playerContext.GamePlayer._0024RTd();
 		CommonUtility.SetReconnectBattleId(0);
 		new GetEnergyNetTask().Start(OnGetEnergyReceive);
 	}
@@ -44,12 +44,12 @@ public class BattleResultTeamBattleEnd : BattleResultBase
 
 	protected override void OnHandleReturn()
 	{
-		if (GameStaticVar.gamePlayer._0024WSD())
+		if (GameStaticVar.gamePlayer._0024oyD())
 		{
 			TeamInfoGetNetTask teamInfoGetNetTask = new TeamInfoGetNetTask();
 			teamInfoGetNetTask.EventOnStop += delegate
 			{
-				Debug.Log("重新获取队伍" + GameStaticVar.gamePlayer._0024zXd());
+				Debug.Log("重新获取队伍" + GameStaticVar.gamePlayer._0024jCD());
 				base.OnHandleReturn();
 			};
 			teamInfoGetNetTask.Start();

@@ -98,7 +98,7 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 		}
 	}
 
-	public string MarqueeTitle => ConfigDataUtils._0024kGb(MarqueeTitleStrKey);
+	public string MarqueeTitle => ConfigDataUtils._0024MGb(MarqueeTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string MarqueeContentStrKey
@@ -113,7 +113,7 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 		}
 	}
 
-	public string MarqueeContent => ConfigDataUtils._0024kGb(MarqueeContentStrKey);
+	public string MarqueeContent => ConfigDataUtils._0024MGb(MarqueeContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContestantNotifyStrKey
@@ -128,7 +128,7 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 		}
 	}
 
-	public string ContestantNotify => ConfigDataUtils._0024kGb(ContestantNotifyStrKey);
+	public string ContestantNotify => ConfigDataUtils._0024MGb(ContestantNotifyStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaPlayOffMatchNotifyInfo()

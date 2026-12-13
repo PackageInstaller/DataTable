@@ -52,13 +52,13 @@ public class BattleResultSpineActorUIController : UIControllerBase
 		{
 			m_flatActorWrap.SetSkinedActor(_1, EFlatActorRootType.Result);
 			ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = null;
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 			if (staticActor != null)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 				if (configDataCharacterInfo != null)
 				{
-					ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024ReC());
+					ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024NIC());
 					if (characterShowInfo != null)
 					{
 						int resultPerfermanceId = characterShowInfo.ResultPerfermanceId;
@@ -74,7 +74,7 @@ public class BattleResultSpineActorUIController : UIControllerBase
 			if (configDataCharacterPerformanceInfo != null)
 			{
 				m_wordRoot.SetActiveSafely(_1: true);
-				m_wordText.text = ConfigDataUtils._0024kGb(configDataCharacterPerformanceInfo.WordStrKey);
+				m_wordText.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
 				m_animName = configDataCharacterPerformanceInfo.Animation;
 				m_voiceName = configDataCharacterPerformanceInfo.Voice;
 			}

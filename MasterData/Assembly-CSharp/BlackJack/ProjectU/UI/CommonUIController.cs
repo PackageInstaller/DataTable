@@ -376,7 +376,7 @@ public sealed class CommonUIController : UIControllerBase
 			}
 		}
 		Debug.Log("[MessageBoxAndQuitApp] PDSDK quit finish");
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_QConfirmToQuitGame), Application.Quit, null);
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_QConfirmToQuitGame), Application.Quit, null);
 		Debug.Log("[MessageBoxAndQuitApp] QuitAppFunction End");
 		m_isRunningMessageBoxAndQuitApp = false;
 	}

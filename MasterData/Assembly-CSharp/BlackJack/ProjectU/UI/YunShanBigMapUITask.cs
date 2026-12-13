@@ -95,8 +95,8 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 	{
 		base.OnPause();
 		UnRegisterNetEvent();
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, m_standAreaId);
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, m_standAreaId);
 	}
 
 	protected override void OnStop()
@@ -166,7 +166,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		{
 			int num = (m_storyAreaList.IsIndexValid(i - 1) ? m_storyAreaList.get_Item(i - 1) : 0);
 			bool flag = YunShanBigMapUIUtil.IsAreaAllMainEventPass(num);
-			if ((GameStaticVar.gamePlayer._0024RZD(m_storyAreaList.get_Item(i)) && num != 0) & flag)
+			if ((GameStaticVar.gamePlayer._0024OFe(m_storyAreaList.get_Item(i)) && num != 0) & flag)
 			{
 				m_curProcessStoryAreaId = m_storyAreaList.get_Item(i);
 			}
@@ -184,7 +184,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 			m_mapLastShowAreaId = 0;
 		}
 		int  = 0;
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, out ) && m_storyAreaList.Contains() && GameStaticVar.gamePlayer._0024RZD())
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, out ) && m_storyAreaList.Contains() && GameStaticVar.gamePlayer._0024OFe())
 		{
 			m_standAreaId = ;
 		}
@@ -266,14 +266,14 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024RZD(configDataYunShanAreaInfo.ID))
+		if (!GameStaticVar.gamePlayer._0024OFe(configDataYunShanAreaInfo.ID))
 		{
 			int num = m_storyAreaList.IndexOf(configDataYunShanAreaInfo.ID) - 1;
-			DateTime dateTime = YunShanBigMapUIUtil.GetActivityInfo()._0024FCe().AddDays(configDataYunShanAreaInfo.DelayDays);
-			dateTime = GameStaticVar.gamePlayer._0024fDD(dateTime);
-			if (m_storyAreaList.IsIndexValid(num) && GameStaticVar.gamePlayer._0024RZD(m_storyAreaList.get_Item(num)) && dateTime > GameStaticVar.playerContext.GetCurrServerTime())
+			DateTime dateTime = YunShanBigMapUIUtil.GetActivityInfo()._0024RIe().AddDays(configDataYunShanAreaInfo.DelayDays);
+			dateTime = GameStaticVar.gamePlayer._0024DID(dateTime);
+			if (m_storyAreaList.IsIndexValid(num) && GameStaticVar.gamePlayer._0024OFe(m_storyAreaList.get_Item(num)) && dateTime > GameStaticVar.playerContext.GetCurrServerTime())
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(dateTime - GameStaticVar.playerContext.GetCurrServerTime())));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(dateTime - GameStaticVar.playerContext.GetCurrServerTime())));
 			}
 			else
 			{
@@ -282,7 +282,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 		else if (configDataYunShanAreaInfo.Type == YunShanAreaType.YunShanAreaType_Repeat)
 		{
-			if (GameStaticVar.gamePlayer._0024RZD(_1.AreaId))
+			if (GameStaticVar.gamePlayer._0024OFe(_1.AreaId))
 			{
 				YunShanRepeatChallengeUITask.StartUITask(m_currIntent, configDataYunShanAreaInfo.ID);
 			}
@@ -310,7 +310,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 			return;
 		}
 		m_mainCtrl.SetGuideObj(_1: false);
-		if (!GameStaticVar.gamePlayer._0024RZD(m_standAreaId))
+		if (!GameStaticVar.gamePlayer._0024OFe(m_standAreaId))
 		{
 			return;
 		}
@@ -362,13 +362,13 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 			return;
 		}
 		m_mainCtrl.SetGuideObj(_1: false);
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(YunShanBigMapUIUtil.GetActivityInfo()._0024dCe());
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(YunShanBigMapUIUtil.GetActivityInfo()._0024pIe());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			Debug.LogError("ActivityCampUICtrl storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;
@@ -412,7 +412,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 		m_mainCtrl.SetGuideObj(_1: false);
 		int _2 = 0;
-		if (ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1).GetEventInProgress().Any() && GameStaticVar.gamePlayer._0024sZD(_1, out _2))
+		if (ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1).GetEventInProgress().Any() && GameStaticVar.gamePlayer._0024pFe(_1, out _2))
 		{
 			YunShanUIUtility.GetAreaReward(_1, (bool flag) =>
 			{
@@ -456,7 +456,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		if (configDataYunShanEntryInfo != null)
 		{
 			string empty = string.Empty;
-			empty = ((!GameStaticVar.gamePlayer._0024fAD(configDataYunShanEntryInfo.ID, configDataYunShanEntryInfo.SpBGUnlockEventId)) ? ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_standAreaId).BackgroundMusic : configDataYunShanEntryInfo.SpBackgroundMusic);
+			empty = ((!GameStaticVar.gamePlayer._0024DFD(configDataYunShanEntryInfo.ID, configDataYunShanEntryInfo.SpBGUnlockEventId)) ? ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_standAreaId).BackgroundMusic : configDataYunShanEntryInfo.SpBackgroundMusic);
 			if (!empty.IsNullOrWhitespace())
 			{
 				AudioPlayUtility.PlayBackGroundMusic(empty);

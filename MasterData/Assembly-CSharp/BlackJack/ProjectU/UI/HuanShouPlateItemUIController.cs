@@ -44,15 +44,15 @@ public class HuanShouPlateItemUIController : UIControllerBase
 		m_crystalInfo = _1;
 		m_index = _1;
 		SetAddActive(_1: true);
-		if (_1 == null || _1._0024tFe() == 0)
+		if (_1 == null || _1._0024fme() == 0)
 		{
 			m_stateCtrl.SetToUIStateExtra("None", true);
 			return;
 		}
 		m_stateCtrl.SetToUIStateExtra("OnlyIcon", true);
 		m_numGroup.SetActiveSafely(_1: true);
-		m_numText.text = _1._0024UFe().ToString();
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024tFe());
+		m_numText.text = _1._0024Gme().ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024fme());
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 	}
 

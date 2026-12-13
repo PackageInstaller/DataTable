@@ -57,14 +57,14 @@ public class SBSectReportItemDetailUIController : ScrollItemBaseUIController
 			return;
 		}
 		m_instanceId = _1.Id;
-		string text = projectUPlayerContext.GamePlayer._0024PeD();
+		string text = projectUPlayerContext.GamePlayer._0024ojD();
 		m_reviewButtonBtn.SetActiveSafely(_1 != null);
 		m_shareButtonButtonBtn.SetActiveSafely(_1 != null);
 		_ = _1.AttackPlayer.UserId;
 		bool flag = _1 == null;
-		SBSectChallengeReportRevengeState sBSectChallengeReportRevengeState = _1._0024Slb(text);
+		SBSectChallengeReportRevengeState sBSectChallengeReportRevengeState = _1._0024wlb(text);
 		bool flag2 = (!flag && sBSectChallengeReportRevengeState != SBSectChallengeReportRevengeState.None) & _1;
-		m_revengeBtn.SetActiveSafely(flag2 && projectUPlayerContext.GamePlayer._0024PyD());
+		m_revengeBtn.SetActiveSafely(flag2 && projectUPlayerContext.GamePlayer._0024NDe());
 		if (m_revengeBtn.gameObject.activeSelf)
 		{
 			m_revengeBtn.interactable = sBSectChallengeReportRevengeState == SBSectChallengeReportRevengeState.CanRevenge;

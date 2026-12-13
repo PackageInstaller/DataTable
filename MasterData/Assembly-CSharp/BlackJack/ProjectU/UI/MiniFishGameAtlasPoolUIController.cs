@@ -49,7 +49,7 @@ public class MiniFishGameAtlasPoolUIController : MonoBehaviour
 			m_fishIds.AddRange(configDataFishLevelInfo.FishList);
 		}
 		m_fishIds.Sort(FishGameUtils.FishSortFunction);
-		m_titleTxt.text = ConfigDataUtils._0024kGb(configDataFishLevelInfo.NameStrKey);
+		m_titleTxt.text = ConfigDataUtils._0024MGb(configDataFishLevelInfo.NameStrKey);
 		if (null != m_poolImage)
 		{
 			m_poolImage.sprite = AssetUtility.GetSprite(configDataFishLevelInfo.ICON);
@@ -81,6 +81,6 @@ public class MiniFishGameAtlasPoolUIController : MonoBehaviour
 			miniFishGameAtlasPoolFishUIController = ((!_2) ? gameObject.GetComponent<MiniFishGameAtlasPoolFishUIController>() : gameObject.AddComponent<MiniFishGameAtlasPoolFishUIController>());
 			miniFishGameAtlasPoolFishUIController.UpdateView(m_fishIds.get_Item(i), _1.get_Item(m_fishIds.get_Item(i)));
 		}
-		m_titleTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FishGameResultRecord1), num);
+		m_titleTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FishGameResultRecord1), num);
 	}
 }

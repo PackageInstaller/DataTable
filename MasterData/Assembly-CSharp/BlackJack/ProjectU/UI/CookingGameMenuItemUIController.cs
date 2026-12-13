@@ -94,10 +94,10 @@ public class CookingGameMenuItemUIController : UIControllerBase
 		});
 		m_specialItemBtn.onClick.AddListener(() =>
 		{
-			if (!PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024PeD()}_{m_foodCfg.ID}"))
+			if (!PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{m_foodCfg.ID}"))
 			{
-				PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024PeD()}_{m_foodCfg.ID}", 1);
-				Singleton<RedPointSystem>.Instance._0024Lpb(m_redPoint.msTreeNodeName, 0);
+				PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024ojD()}_{m_foodCfg.ID}", 1);
+				Singleton<RedPointSystem>.Instance._0024ppb(m_redPoint.msTreeNodeName, 0);
 			}
 			if (EventOnSecretRecipeIconClicked != null)
 			{
@@ -133,7 +133,7 @@ public class CookingGameMenuItemUIController : UIControllerBase
 			{
 				m_specialItemState.SetToUIStateExtra("Grey");
 			}
-			m_titleText.text = ConfigDataUtils._0024kGb(_1.DishNameStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(_1.DishNameStrKey);
 			string itemIcon = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ID).ItemIcon;
 			m_iconImage.sprite = AssetUtility.GetSprite(itemIcon);
 			m_proficiencyText.text = $"{_1.GetFoodKnackCount(_1.ID)}%";
@@ -186,7 +186,7 @@ public class CookingGameMenuItemUIController : UIControllerBase
 			m_countPairList.get_Item(i).transform.SetAsLastSibling();
 			ItemInfo itemInfo = _1.get_Item(i);
 			m_itemList.get_Item(i).SetItemInfo(itemInfo, _1: false);
-			int num = GameStaticVar.gamePlayer._0024nOd(itemInfo.ItemType, itemInfo.ItemId);
+			int num = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
 			Math.Min(num, 99);
 			int count = itemInfo.Count;
 			string text = string.Format((num >= count) ? s_normalNeedHasPairFormat : s_lackNeedHasPairFormat, num, count);
@@ -196,7 +196,7 @@ public class CookingGameMenuItemUIController : UIControllerBase
 
 	private void UpdateRedPoint()
 	{
-		m_redPoint._0024dpb(0, m_foodCfg.ID.ToString());
-		m_redPoint._0024cpb();
+		m_redPoint._0024Gpb(0, m_foodCfg.ID.ToString());
+		m_redPoint._0024Fpb();
 	}
 }

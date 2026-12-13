@@ -34,7 +34,7 @@ public class GuildBuildSideToggleButtonUIController : UIControllerBase
 	public void UpdateView(int _1, bool _1 = false)
 	{
 		m_index = _1;
-		GuildExpeditionTeamInfo guildExpeditionTeamInfo = ((GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer)?._0024HSd())?.GetExpeditionTeam(m_index);
+		GuildExpeditionTeamInfo guildExpeditionTeamInfo = ((GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer)?._0024mxd())?.GetExpeditionTeam(m_index);
 		m_isCold = guildExpeditionTeamInfo?.ColdState ?? false;
 		if (_1)
 		{

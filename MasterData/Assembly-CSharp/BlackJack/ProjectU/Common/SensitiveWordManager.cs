@@ -12,9 +12,9 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 	}
 
 	[CompilerGenerated]
-	private bool _0024Qx;
+	private bool _0024Tx;
 
-	private static Dictionary<char, int> _0024rx = new Dictionary<char, int>
+	private static Dictionary<char, int> _0024ux = new Dictionary<char, int>
 	{
 		{ '!', 0 },
 		{ '@', 0 },
@@ -50,43 +50,43 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		{ '~', 0 }
 	};
 
-	private const string _0024Rx = "***";
+	private const string _0024Ux = "***";
 
-	private SensitiveWordMap _0024sx = new SensitiveWordMap();
+	private SensitiveWordMap _0024vx = new SensitiveWordMap();
 
-	private Dictionary<int, SensitiveWordMap> _0024Sx = new Dictionary<int, SensitiveWordMap>();
+	private Dictionary<int, SensitiveWordMap> _0024Vx = new Dictionary<int, SensitiveWordMap>();
 
-	private Dictionary<string, SensitiveWordMap> _0024tx = new Dictionary<string, SensitiveWordMap>();
+	private Dictionary<string, SensitiveWordMap> _0024wx = new Dictionary<string, SensitiveWordMap>();
 
 	public bool InitWordMap
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Qx;
+			return _0024Tx;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Qx = value;
+			_0024Tx = value;
 		}
 	}
 
-	public void _0024idb(string[] _1, int _1)
+	public void _0024Jdb(string[] _1, int _1)
 	{
 		if (_1 != null && _1.Length != 0)
 		{
 			if (_1 == 0)
 			{
-				_0024sx = _0024Idb(_1);
+				_0024vx = _0024kdb(_1);
 				return;
 			}
-			SensitiveWordMap value = _0024Idb(_1);
-			_0024Sx.set_Item(_1, value);
+			SensitiveWordMap value = _0024kdb(_1);
+			_0024Vx.set_Item(_1, value);
 		}
 	}
 
-	private SensitiveWordMap _0024Idb(string[] _1)
+	private SensitiveWordMap _0024kdb(string[] _1)
 	{
 		SensitiveWordMap sensitiveWordMap = new SensitiveWordMap();
 		sensitiveWordMap.sensitiveWordMap = new Dictionary<char, SensitiveWordNode>(_1.Length);
@@ -123,31 +123,31 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		return sensitiveWordMap;
 	}
 
-	public void _0024jdb(string _1, int _1)
+	public void _0024Kdb(string _1, int _1)
 	{
 		if (_1 != null && _1 > 0)
 		{
 			_1 = _1.ToLower().Trim();
-			if (!(_1 == "") && _0024Sx.TryGetValue(_1, out var value))
+			if (!(_1 == "") && _0024Vx.TryGetValue(_1, out var value))
 			{
-				_0024tx.set_Item(_1, value);
+				_0024wx.set_Item(_1, value);
 			}
 		}
 	}
 
-	public bool _0024Jdb(string _1, string _1)
+	public bool _0024ldb(string _1, string _1)
 	{
 		if (!InitWordMap)
 		{
 			return false;
 		}
-		List<SensitiveWordMap> list = _0024ldb(_1);
+		List<SensitiveWordMap> list = _0024Mdb(_1);
 		bool result = false;
 		foreach (SensitiveWordMap item in list)
 		{
 			for (int i = 0; i < _1.Length; i++)
 			{
-				if (_0024Ldb(item, _1, i) > 0)
+				if (_0024ndb(item, _1, i) > 0)
 				{
 					result = true;
 				}
@@ -156,17 +156,17 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		return result;
 	}
 
-	public string _0024kdb(string _1, string _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MAX)
+	public string _0024Ldb(string _1, string _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MAX)
 	{
 		if (!InitWordMap)
 		{
 			return _1;
 		}
-		List<SensitiveWordMap> list = _0024ldb(_1);
+		List<SensitiveWordMap> list = _0024Mdb(_1);
 		List<string> list2 = new List<string>();
 		foreach (SensitiveWordMap item in list)
 		{
-			foreach (string item2 in _0024mdb(item, _1, _1))
+			foreach (string item2 in _0024Ndb(item, _1, _1))
 			{
 				if (!list2.Contains(item2))
 				{
@@ -178,12 +178,12 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		string text = _1;
 		foreach (string item3 in list2)
 		{
-			text = text.Replace(item3, _0024Mdb());
+			text = text.Replace(item3, _0024odb());
 		}
 		return text;
 	}
 
-	public bool _0024Kdb(SensitiveWordMap _1, string _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MIN)
+	public bool _0024mdb(SensitiveWordMap _1, string _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MIN)
 	{
 		if (!InitWordMap || _1 == null)
 		{
@@ -192,7 +192,7 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		bool result = false;
 		for (int i = 0; i < _1.Length; i++)
 		{
-			if (_0024Ldb(_1, _1, i, _1) > 0)
+			if (_0024ndb(_1, _1, i, _1) > 0)
 			{
 				result = true;
 			}
@@ -200,17 +200,17 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		return result;
 	}
 
-	private List<SensitiveWordMap> _0024ldb(string _1)
+	private List<SensitiveWordMap> _0024Mdb(string _1)
 	{
 		List<SensitiveWordMap> list = new List<SensitiveWordMap>();
-		if (_0024sx != null)
+		if (_0024vx != null)
 		{
-			list.Add(_0024sx);
+			list.Add(_0024vx);
 		}
 		if (_1 != null)
 		{
 			_1 = _1.ToLower().Trim();
-			if (_1 != "" && _0024tx.TryGetValue(_1, out var value))
+			if (_1 != "" && _0024wx.TryGetValue(_1, out var value))
 			{
 				list.Add(value);
 			}
@@ -218,7 +218,7 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		return list;
 	}
 
-	private int _0024Ldb(SensitiveWordMap _1, string _1, int _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MIN)
+	private int _0024ndb(SensitiveWordMap _1, string _1, int _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MIN)
 	{
 		if (_1 == null)
 		{
@@ -253,7 +253,7 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 			}
 			else
 			{
-				if (num <= 0 || !_0024rx.ContainsKey(c))
+				if (num <= 0 || !_0024ux.ContainsKey(c))
 				{
 					break;
 				}
@@ -267,7 +267,7 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		return num;
 	}
 
-	public HashSet<string> _0024mdb(SensitiveWordMap _1, string _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MIN)
+	public HashSet<string> _0024Ndb(SensitiveWordMap _1, string _1, E_Match_Type _1 = E_Match_Type.E_MATCH_MIN)
 	{
 		if (!InitWordMap || _1 == null)
 		{
@@ -276,7 +276,7 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		HashSet<string> hashSet = new HashSet<string>();
 		for (int i = 0; i < _1.Length; i++)
 		{
-			int num = _0024Ldb(_1, _1, i, _1);
+			int num = _0024ndb(_1, _1, i, _1);
 			if (num > 0)
 			{
 				hashSet.Add(_1.Substring(i, num));
@@ -286,7 +286,7 @@ public class SensitiveWordManager : Singleton<SensitiveWordManager>
 		return hashSet;
 	}
 
-	private string _0024Mdb()
+	private string _0024odb()
 	{
 		return "***";
 	}

@@ -64,7 +64,7 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 
 	public void OnPointerClick(PointerEventData _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.WolrdMap_OnRoadRegionClick, m_chapterInfo);
+		Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadRegionClick, m_chapterInfo);
 	}
 
 	public void UpdateWaypointState()
@@ -72,12 +72,12 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		foreach (WorldMapWayPointBaseController wayPointCtrl in m_wayPointCtrls)
 		{
-			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024KrD(wayPointCtrl.WayPointInfo.m_id);
+			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024cWD(wayPointCtrl.WayPointInfo.m_id);
 			wayPointCtrl.UpdateInfoView(wayPointInfo);
 		}
 		foreach (WorldMapWayPointBigController wayPointBigCtrl in m_wayPointBigCtrls)
 		{
-			WayPointInfo wayPointInfo2 = projectUPlayerContext.GamePlayer._0024KrD(wayPointBigCtrl.WayPointInfo.m_id);
+			WayPointInfo wayPointInfo2 = projectUPlayerContext.GamePlayer._0024cWD(wayPointBigCtrl.WayPointInfo.m_id);
 			wayPointBigCtrl.UpdateInfoView(wayPointInfo2);
 		}
 	}
@@ -100,7 +100,7 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		foreach (WorldMapWayPointDes item in m_wayPointDesc)
 		{
-			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024KrD(item.m_id);
+			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024cWD(item.m_id);
 			if (wayPointInfo == null)
 			{
 				Debug.LogError("in InitRoadPointList,  wayPointInfo is null, wayPoint Id is  ", item.m_id);
@@ -114,7 +114,7 @@ public class WorldMapRegionController : PrefabControllerBase, IPointerClickHandl
 		}
 		foreach (WorldMapWayPointRelateDesc item2 in m_wayPointRelateDesc)
 		{
-			WayPointInfo wayPointInfo2 = projectUPlayerContext.GamePlayer._0024KrD(item2.WayPointId);
+			WayPointInfo wayPointInfo2 = projectUPlayerContext.GamePlayer._0024cWD(item2.WayPointId);
 			if (wayPointInfo2 == null)
 			{
 				Debug.LogError("in InitRoadPointList,  relate wayPointInfo is null, wayPoint Id is  ", item2.m_id);

@@ -104,16 +104,16 @@ public class ChasmUIController : UIControllerBase
 		ConfigDataItemInfo itemConfig = ChasmUIUtil.GetItemConfig();
 		m_iconImage.sprite = ((itemConfig != null) ? AssetUtility.GetSprite(itemConfig.ItemIcon) : m_iconImage.sprite);
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
-		m_slider.value = ((chasm != null) ? ((float)chasm._0024XCd() / 100f) : 0f);
-		m_percentTxt.text = ((chasm != null) ? (chasm._0024XCd() + "%") : "0%");
+		m_slider.value = ((chasm != null) ? ((float)chasm._0024Zhd() / 100f) : 0f);
+		m_percentTxt.text = ((chasm != null) ? (chasm._0024Zhd() + "%") : "0%");
 		if (chasm != null)
 		{
-			DateTime dateTime = chasm._0024YCd();
-			DateTime dateTime2 = chasm._0024zCd();
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+			DateTime dateTime = chasm._0024AHd();
+			DateTime dateTime2 = chasm._0024bHd();
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 			string arg = string.Format(text + " {2:D2}:{3:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes);
 			string arg2 = string.Format(text + " {2:D2}:{3:D2}", dateTime2.Month, dateTime2.Day, dateTime2.TimeOfDay.Hours, dateTime2.TimeOfDay.Minutes);
-			m_timeTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTime), arg, arg2);
+			m_timeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2);
 		}
 	}
 

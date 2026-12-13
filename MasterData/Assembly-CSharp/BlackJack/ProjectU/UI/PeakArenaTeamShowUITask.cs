@@ -253,8 +253,8 @@ public class PeakArenaTeamShowUITask : UITask
 			if (peakArenaKOReadyReqNetTask2.Result == 0)
 			{
 				m_mainCtrl?.SetReturnButtonInteractable(_1: false);
-				m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = GameStaticVar.gamePlayer._0024Jpd() + TimeSpan.FromSeconds(25.0);
-				int num = (int)(m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime - GameStaticVar.gamePlayer._0024Jpd()).TotalSeconds;
+				m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = GameStaticVar.gamePlayer._0024NTd() + TimeSpan.FromSeconds(25.0);
+				int num = (int)(m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
 				m_mainCtrl?.StartBo3CountDown(num);
 				m_isBo3CountingDown = true;
 			}

@@ -80,7 +80,7 @@ public class BattleResultPeakArenaDrawUIController : BattleResultProcessUIContro
 			PeakArenaDrawPlayerInfo hostPlayerInfo = null;
 			foreach (PlayerTeamBattleFormationInfo playerFormation in _1.record.m_playerFormationList)
 			{
-				int num = _1.statInfo._0024LEb(playerFormation.m_playerCtxKey);
+				int num = _1.statInfo._0024nEb(playerFormation.m_playerCtxKey);
 				PeakArenaDrawPlayerInfo peakArenaDrawPlayerInfo3 = new PeakArenaDrawPlayerInfo();
 				list.Add(peakArenaDrawPlayerInfo3);
 				peakArenaDrawPlayerInfo3.Set(playerFormation.m_playerInfo, _1.record, num);

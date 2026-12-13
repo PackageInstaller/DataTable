@@ -35,7 +35,7 @@ public class ArtifactMainItemUIController : ArtifactItemBaseUIController
 
 	public override int GetEnhanceUnitInfoLevel()
 	{
-		return StaticActor._0024FJC();
+		return StaticActor._0024coC();
 	}
 
 	protected override void SetNor()

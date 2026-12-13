@@ -17,29 +17,29 @@ public class CommonActorCompFetterGroup : ActorCompPropertiesProvider, ICommonAc
 		_0024MJ = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024mJ._0024tAb(_0024MJ._0024nnC());
-		_0024PV(_0024mJ);
-		m_owner._0024Ocd()._0024zJC(this);
-		m_owner._0024lAC()._0024zJC(this);
+		_0024mJ._0024UAb(_0024MJ._0024kRC());
+		_0024pV(_0024mJ);
+		m_owner._0024QGd()._0024VoC(this);
+		m_owner._0024hfC()._0024VoC(this);
 		return true;
 	}
 
-	public void _0024jJC(int _1, FettersConditionType _1, int _1)
+	public void _0024FoC(int _1, FettersConditionType _1, int _1)
 	{
-		_0024mJ._0024TAb(_1, _1, _1);
+		_0024mJ._0024vAb(_1, _1, _1);
 		if (_0024nJ != null)
 		{
 			_0024nJ();
 		}
 	}
 
-	public void _0024JJC(Action _1)
+	public void _0024goC(Action _1)
 	{
 		_0024nJ = (Action)Delegate.Combine(_0024nJ, _1);
 	}

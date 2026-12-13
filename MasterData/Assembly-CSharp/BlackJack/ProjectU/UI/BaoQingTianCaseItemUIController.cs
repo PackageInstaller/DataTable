@@ -30,7 +30,7 @@ public class BaoQingTianCaseItemUIController : UIControllerBase
 			{
 				return false;
 			}
-			if (GameStaticVar.gamePlayer._0024kkD(configDataBaoQingTianCaseInfo.UnlockCond, out var ))
+			if (GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCaseInfo.UnlockCond, out var ))
 			{
 				return true;
 			}
@@ -38,7 +38,7 @@ public class BaoQingTianCaseItemUIController : UIControllerBase
 			{
 				foreach (ConfigDataBaoQingTianCaseDescriptInfo descriptConf in configDataBaoQingTianCaseInfo.DescriptConfs)
 				{
-					if (GameStaticVar.gamePlayer._0024kkD(descriptConf.UnlockCond, out ))
+					if (GameStaticVar.gamePlayer._0024aPD(descriptConf.UnlockCond, out ))
 					{
 						return true;
 					}

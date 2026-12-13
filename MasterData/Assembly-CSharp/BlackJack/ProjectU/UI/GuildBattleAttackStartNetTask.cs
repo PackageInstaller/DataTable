@@ -42,7 +42,7 @@ public class GuildBattleAttackStartNetTask : NetWorkTaskBase
 		base.StartNetWorking();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo();
+			GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
 			return projectUPlayerContext.SendGuildBattleAttackFormationStartReq(m_targetGuildId, m_teamId, guildBattleEntityDynamicInfo.SeasonInfo.ConfigId, guildBattleEntityDynamicInfo.SeasonInfo.Stage, m_attackIndex);
 		}
 		return true;

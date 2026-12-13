@@ -25,7 +25,7 @@ public static class TianDiZhanJiUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_TianDiZhanJi, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_TianDiZhanJi, out var _))
 		{
 			if (_1)
 			{
@@ -48,7 +48,7 @@ public static class TianDiZhanJiUtils
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaSetting.EndID);
+		return GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaSetting.EndID);
 	}
 
 	public static TimeSpan GetChallengeModeUnlockRemainingTime()
@@ -59,12 +59,12 @@ public static class TianDiZhanJiUtils
 			return TimeSpan.Zero;
 		}
 		int activityId = GetActivityId();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(activityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(activityId);
 		if (iLBOperationalActivityBase == null)
 		{
 			return TimeSpan.Zero;
 		}
-		DateTime dateTime = iLBOperationalActivityBase._0024FCe() + new TimeSpan(entryConf.DaysSinceFuncOpen, 0, 0, 0);
+		DateTime dateTime = iLBOperationalActivityBase._0024RIe() + new TimeSpan(entryConf.DaysSinceFuncOpen, 0, 0, 0);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		return dateTime - currServerTime;
 	}
@@ -89,7 +89,7 @@ public static class TianDiZhanJiUtils
 		{
 			if (_1)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TianDiZhanJiChallengeTimeLocked), challengeModeUnlockRemainingDays));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiChallengeTimeLocked), challengeModeUnlockRemainingDays));
 			}
 			return false;
 		}
@@ -98,7 +98,7 @@ public static class TianDiZhanJiUtils
 
 	public static bool IsActivityOpen(bool _1 = false)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024DYd() > 0;
+		bool flag = GameStaticVar.gamePlayer._0024NdD() > 0;
 		if (!flag & _1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
@@ -113,7 +113,7 @@ public static class TianDiZhanJiUtils
 
 	public static ConfigDataTianDiZhanJiEntryInfo GetEntryConf()
 	{
-		int num = GameStaticVar.gamePlayer._0024DYd();
+		int num = GameStaticVar.gamePlayer._0024NdD();
 		if (num <= 0)
 		{
 			return null;
@@ -161,7 +161,7 @@ public static class TianDiZhanJiUtils
 			return false;
 		}
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024yTD(GetEntryConf().ActivityID, _1, out _2))
+		if (!GameStaticVar.gamePlayer._0024PzD(GetEntryConf().ActivityID, _1, out _2))
 		{
 			if (_1)
 			{
@@ -181,7 +181,7 @@ public static class TianDiZhanJiUtils
 
 	public static bool HasRecord(int _1, int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2))
+		if (GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2))
 		{
 			return _2.Contains(_1);
 		}
@@ -190,9 +190,9 @@ public static class TianDiZhanJiUtils
 
 	public static void AddRecord(int _1, int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2))
+		if (GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2))
 		{
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
 		}
 		if (_2 == null)
 		{
@@ -202,27 +202,27 @@ public static class TianDiZhanJiUtils
 		{
 			_2.Add(_1);
 		}
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, _2);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, _2);
 	}
 
 	public static void RemoveRecord(int _1, int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2) && _2 != null && _2.Contains(_1))
+		if (GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2) && _2 != null && _2.Contains(_1))
 		{
 			_2.Remove(_1);
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
-			GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, _2);
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
+			GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, _2);
 		}
 	}
 
 	public static void ClearRecord(int _1)
 	{
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
 	}
 
 	public static void ClearAllRecord()
 	{
-		GameStaticVar.gamePlayer._0024qUd(GameFunctionType.GameFunctionType_TianDiZhanJi);
+		GameStaticVar.gamePlayer._0024aZd(GameFunctionType.GameFunctionType_TianDiZhanJi);
 	}
 
 	public static int GetChallengeHistoryMaxScore()
@@ -232,7 +232,7 @@ public static class TianDiZhanJiUtils
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024EWD(entryConf.ID)?.HistoryMaxScore ?? 0;
+		return GameStaticVar.gamePlayer._0024wBe(entryConf.ID)?.HistoryMaxScore ?? 0;
 	}
 
 	public static bool IsChanllengeLevelUnlock(int _1)
@@ -242,22 +242,22 @@ public static class TianDiZhanJiUtils
 		{
 			return true;
 		}
-		return GameStaticVar.gamePlayer._0024fWD(unlockPreID) != null;
+		return GameStaticVar.gamePlayer._0024WBe(unlockPreID) != null;
 	}
 
 	public static bool CanChanllengeLevelSweep(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024fWD(_1) != null;
+		return GameStaticVar.gamePlayer._0024WBe(_1) != null;
 	}
 
 	public static int GetChanllengeLevelScore(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024fWD(_1)?.Score ?? 0;
+		return GameStaticVar.gamePlayer._0024WBe(_1)?.Score ?? 0;
 	}
 
 	public static bool HasChanllengeLevelPassed(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024fWD(_1) != null;
+		return GameStaticVar.gamePlayer._0024WBe(_1) != null;
 	}
 
 	public static void UpdateRedPoint()
@@ -268,7 +268,7 @@ public static class TianDiZhanJiUtils
 		}
 		int activityId = GetActivityId();
 		bool flag = false;
-		if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_TianDiZhanJi, 0, out var ))
+		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_TianDiZhanJi, 0, out var ))
 		{
 			flag = true;
 		}
@@ -278,26 +278,26 @@ public static class TianDiZhanJiUtils
 		}
 		if (flag)
 		{
-			GameStaticVar.gamePlayer._0024oUd(GameFunctionType.GameFunctionType_TianDiZhanJi);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_TianDiZhanJi, 0, activityId);
+			GameStaticVar.gamePlayer._0024yzd(GameFunctionType.GameFunctionType_TianDiZhanJi);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_TianDiZhanJi, 0, activityId);
 		}
 		bool flag2 = StrangeMazeUtil.HasExchangeNewGood(activityId);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_EXCHANGESTORE, flag2 ? 1 : 0);
-		if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_TianDiZhanJi, 2, out ))
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_EXCHANGESTORE, flag2 ? 1 : 0);
+		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_TianDiZhanJi, 2, out ))
 		{
 			 = 0;
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_TianDiZhanJi, 2, 0);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_TianDiZhanJi, 2, 0);
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_STORY, ( == 0) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_STORY, ( == 0) ? 1 : 0);
 		if (IsChallengeModeUnlocked(_1: false))
 		{
-			if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_TianDiZhanJi, 1, out ))
+			if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_TianDiZhanJi, 1, out ))
 			{
 				 = 0;
-				GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_TianDiZhanJi, 1, 0);
+				GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_TianDiZhanJi, 1, 0);
 			}
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_CHALLENGE, ( == 0) ? 1 : 0);
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_CHALLENGE_EXCHANGESTORE, flag2 ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_CHALLENGE, ( == 0) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_TIANDIZHANJI_CHALLENGE_EXCHANGESTORE, flag2 ? 1 : 0);
 		}
 	}
 
@@ -313,11 +313,11 @@ public static class TianDiZhanJiUtils
 
 	private static void TryRemoveRedPoint(int _1, RedPointSystem.E_UIList _1)
 	{
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2) && _2 == 0)
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, out var _2) && _2 == 0)
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, 1);
-			Singleton<RedPointSystem>.Instance._0024npb(_1, 0);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_TianDiZhanJi, _1, 1);
+			Singleton<RedPointSystem>.Instance._0024Qpb(_1, 0);
 		}
 	}
 }

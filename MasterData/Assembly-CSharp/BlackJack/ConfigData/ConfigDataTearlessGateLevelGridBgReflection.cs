@@ -12,7 +12,7 @@ public static class ConfigDataTearlessGateLevelGridBgReflection
 
 	static ConfigDataTearlessGateLevelGridBgReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CidDb25maWdEYXRhVGVhcmxlc3NHYXRlTGV2ZWxHcmlkQmcucHJvdG8SFEJs\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\n            dWJEYXRhRGVmaW5lLnByb3RvIjwKIUNvbmZpZ0RhdGFUZWFybGVzc0dhdGVM\n            ZXZlbEdyaWRCZxIKCgJJRBgCIAEoBRILCgNSZXMYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CidDb25maWdEYXRhVGVhcmxlc3NHYXRlTGV2ZWxHcmlkQmcucHJvdG8SFEJs\r\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\r\n            dWJEYXRhRGVmaW5lLnByb3RvIjwKIUNvbmZpZ0RhdGFUZWFybGVzc0dhdGVM\r\n            ZXZlbEdyaWRCZxIKCgJJRBgCIAEoBRILCgNSZXMYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -9,29 +9,29 @@ public class TearlessGateBufSilenceTargetOnStage : TearlessGateBufTriggerable
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		foreach (TearlessGateBattleGridInfo target in m_env._0024rHe().Targets)
+		foreach (TearlessGateBattleGridInfo target in m_env._0024doe().Targets)
 		{
-			TearlessGateMonsterType monsterType = target._0024aMb().MonsterType;
+			TearlessGateMonsterType monsterType = target._0024DMb().MonsterType;
 			if (monsterType == TearlessGateMonsterType.TearlessGateMonsterType_Boss || monsterType == TearlessGateMonsterType.TearlessGateMonsterType_Elite)
 			{
 				continue;
 			}
-			TearlessGateMonster tearlessGateMonster = m_env._0024rie(target.Pos);
+			TearlessGateMonster tearlessGateMonster = m_env._0024dOe(target.Pos);
 			if (tearlessGateMonster == null)
 			{
 				continue;
 			}
-			foreach (ITearlessGateBuf item in tearlessGateMonster._0024kie())
+			foreach (ITearlessGateBuf item in tearlessGateMonster._0024woe())
 			{
-				tearlessGateMonster._0024gKc(item);
+				tearlessGateMonster._0024Fnc(item);
 			}
-			tearlessGateMonster._0024fKc(_0024Tkc());
+			tearlessGateMonster._0024Enc(_0024tMc());
 		}
 	}
 
-	private int _0024Tkc()
+	private int _0024tMc()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateBufSilencedTagBufId);
 	}

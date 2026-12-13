@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IEightDiagramDataContainer : IEightDiagramDataContainerBase
 {
-	EightDiagramFightRecord _0024HZd(int _1);
+	EightDiagramFightRecord _0024fED(int _1);
 
-	EightDiagramRewardInfo _0024iZd(int _1);
+	EightDiagramRewardInfo _0024FED(int _1);
 }

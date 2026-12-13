@@ -73,8 +73,8 @@ public class CookingGameSecretDishPanel : UIControllerBase
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.DeliciousFoodId);
 		m_tipsIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_iconText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
-		string text = ConfigDataUtils._0024kGb(_1.SecretDishDescriptionStrKey);
+		m_iconText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.SecretDishDescriptionStrKey);
 		m_tipsDescText.text = text;
 		m_unknowDescText.text = text;
 		RepeatedField<HomeCookingSeasoningType> needSeasoningSequqnce = _1.NeedSeasoningSequqnce;

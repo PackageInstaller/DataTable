@@ -164,8 +164,8 @@ public class SoulAbyssRankUIController : AbyssChallengeRankingListUIController
 			{
 				soulAbyssRankLevelToggleCtrl.Init(OnToggleChange);
 			}
-			IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024tAD<IAbysslChallengeLevel>(_1.get_Item(i));
-			soulAbyssRankLevelToggleCtrl.UpdateToggle(i, _1.get_Item(i), (abysslChallengeLevel != null) ? abysslChallengeLevel._0024rEE().Name : "");
+			IAbysslChallengeLevel abysslChallengeLevel = GameStaticVar.gamePlayer._0024RFD<IAbysslChallengeLevel>(_1.get_Item(i));
+			soulAbyssRankLevelToggleCtrl.UpdateToggle(i, _1.get_Item(i), (abysslChallengeLevel != null) ? abysslChallengeLevel._0024HmE().Name : "");
 			m_toggleList.Add(soulAbyssRankLevelToggleCtrl);
 		}
 	}

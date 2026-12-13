@@ -78,11 +78,11 @@ public class FoodBox2EnergyUIController : UIControllerBase
 
 	public void UpdateView(int _1 = 1)
 	{
-		int num = GameStaticVar.gamePlayer._0024cDD();
-		int num2 = GameStaticVar.gamePlayer._0024ADD();
+		int num = GameStaticVar.gamePlayer._0024AID();
+		int num2 = GameStaticVar.gamePlayer._0024ziD();
 		m_foodBoxValue.SetTextSafely($"{num2}/{num}");
-		int num3 = GameStaticVar.gamePlayer._0024aDD();
-		int num4 = GameStaticVar.gamePlayer._0024BDD();
+		int num3 = GameStaticVar.gamePlayer._0024YiD();
+		int num4 = GameStaticVar.gamePlayer._0024aID();
 		m_energyValue.SetTextSafely($"{num3}/{num4}");
 		m_countSlider.minValue = 1f;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BoxEnergySingleMoveMax);
@@ -98,12 +98,12 @@ public class FoodBox2EnergyUIController : UIControllerBase
 
 	private void UpdateFlushTime()
 	{
-		int num = GameStaticVar.gamePlayer._0024cDD();
-		int num2 = GameStaticVar.gamePlayer._0024ADD();
-		if (GameStaticVar.gamePlayer._0024dDD() && num2 < num)
+		int num = GameStaticVar.gamePlayer._0024AID();
+		int num2 = GameStaticVar.gamePlayer._0024ziD();
+		if (GameStaticVar.gamePlayer._0024BID() && num2 < num)
 		{
-			DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
-			DateTime dateTime2 = GameStaticVar.gamePlayer._0024CDD().AddSeconds(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyBoxRegainTimeInterval));
+			DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+			DateTime dateTime2 = GameStaticVar.gamePlayer._0024bID().AddSeconds(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyBoxRegainTimeInterval));
 			string text = ((dateTime2 > dateTime) ? UIUtility.TimeSpanToStringDay2(dateTime2 - dateTime) : "00:00:00");
 			m_nextRefreshTime.SetTextSafely(StringTableId.StringTableId_NextFoodBoxRefreshTime.GetString() + " " + text);
 			m_nextRefreshTime.SetActiveSafely(_1: true);
@@ -120,7 +120,7 @@ public class FoodBox2EnergyUIController : UIControllerBase
 	public void UpdateBtnState()
 	{
 		m_maxBtnState.SetToUIStateExtra((m_countSlider.value < m_countSlider.maxValue) ? "Normal" : "Grey");
-		bool flag = (float)GameStaticVar.gamePlayer._0024ADD() >= m_countSlider.value && m_countSlider.value <= m_countSlider.maxValue;
+		bool flag = (float)GameStaticVar.gamePlayer._0024ziD() >= m_countSlider.value && m_countSlider.value <= m_countSlider.maxValue;
 		m_confirmBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 	}
 

@@ -33,8 +33,8 @@ public class AffixDescController : UIControllerBase
 		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(_1);
 		if (configDataAffixInfo != null)
 		{
-			m_title.SetTextSafely(ConfigDataUtils._0024kGb(configDataAffixInfo.NameStrKey));
-			m_desc.SetTextSafely(ConfigDataUtils._0024kGb(configDataAffixInfo.DescStrKey));
+			m_title.SetTextSafely(ConfigDataUtils._0024MGb(configDataAffixInfo.NameStrKey));
+			m_desc.SetTextSafely(ConfigDataUtils._0024MGb(configDataAffixInfo.DescStrKey));
 		}
 		else
 		{

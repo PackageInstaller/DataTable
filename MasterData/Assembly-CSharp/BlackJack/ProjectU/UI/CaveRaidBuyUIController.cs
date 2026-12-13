@@ -55,8 +55,8 @@ public class CaveRaidBuyUIController : UIControllerBase
 	public void UpdateView(ItemInfoWithWeight _1, int _1)
 	{
 		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1.Id);
-		m_nameText.text = BagItemHelper._0024mKB(_1.Type, _1.Id);
-		m_detailText.text = BagItemHelper._0024LKB(_1.Type, _1.Id);
+		m_nameText.text = BagItemHelper._0024lLB(_1.Type, _1.Id);
+		m_detailText.text = BagItemHelper._0024KLB(_1.Type, _1.Id);
 		m_countText.text = _1.Count.ToString();
 		string itemIcon = UIUtility.GetItemIcon(_1.Id, _1.Type);
 		m_itemIconImage.sprite = AssetUtility.GetSprite(itemIcon);

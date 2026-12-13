@@ -46,11 +46,11 @@ public class RecCombineItemUIController : UIControllerBase
 		{
 			return;
 		}
-		m_heroName.SetTextSafely(ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey));
+		m_heroName.SetTextSafely(ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey));
 		UIUtility.SetCircleRarityImgByCharId(_1, configDataCharacterInfo.Rarity, m_rareImg);
 		UIUtility.SetHeadIcon(m_headImg, _1);
 		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		m_haveImg.SetActiveSafely(staticActor != null);
 		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1);
 		bool flag2 = battleAssistByCharId != 0;

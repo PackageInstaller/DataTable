@@ -9,25 +9,25 @@ public class ActorBufActiveCondHasActionChanceInGroup : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (battleActorChar._0024LbC())
+		if (battleActorChar._0024HFC())
 		{
 			return true;
 		}
 		BattleActorChar master = battleActorChar.Master;
-		if (master != null && master._0024LbC())
+		if (master != null && master._0024HFC())
 		{
 			return true;
 		}
-		foreach (BattleActorChar item in _1._0024El()._0024nqC())
+		foreach (BattleActorChar item in _1._0024El()._0024PUC())
 		{
-			if (item != battleActorChar && item != master && (item.Master == battleActorChar || (master != null && item.Master == master)) && item._0024LbC())
+			if (item != battleActorChar && item != master && (item.Master == battleActorChar || (master != null && item.Master == master)) && item._0024HFC())
 			{
 				return true;
 			}

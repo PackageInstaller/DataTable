@@ -21,13 +21,13 @@ public abstract class ActorBufAttachBufOrConvert : ActorBufAttachBuf
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024bab();
-		foreach (BattleActorBase item in _0024nFC())
+		m_owner._0024Cab();
+		foreach (BattleActorBase item in _0024JkC())
 		{
 			BattleActorChar battleActorChar = item as BattleActorChar;
-			ActorBufBase actorBufBase = battleActorChar._0024QBC(_0024rFC());
+			ActorBufBase actorBufBase = battleActorChar._0024mgC(_0024NkC());
 			int num = 0;
 			if (actorBufBase != null)
 			{
@@ -35,14 +35,14 @@ public abstract class ActorBufAttachBufOrConvert : ActorBufAttachBuf
 			}
 			bool flag = false;
 			bool flag2 = true;
-			if (num != 0 && num + _0024RFC() >= _0024YFC())
+			if (num != 0 && num + _0024okC() >= _0024vkC())
 			{
 				flag = true;
 				if (!OrigRemain)
 				{
 					if (actorBufBase != null)
 					{
-						battleActorChar.BattleActorBufContainer._0024JcC(actorBufBase);
+						battleActorChar.BattleActorBufContainer._0024fGC(actorBufBase);
 					}
 					flag2 = false;
 				}
@@ -50,22 +50,22 @@ public abstract class ActorBufAttachBufOrConvert : ActorBufAttachBuf
 			if (flag)
 			{
 				BuffExtraLifeTimeSetByThisInfoWhenAttach buffExtraLifeTimeSetByThisInfoWhenAttach = _0024Wk();
-				ActorBufTriggerHelper._0024Yu(battleActorChar, _0024zFC(), _0024wk(), -1, BufSrcType.BuffApply, m_owner, null, this, buffExtraLifeTimeSetByThisInfoWhenAttach);
+				ActorBufTriggerHelper._0024yu(battleActorChar, _0024VkC(), _0024wk(), -1, BufSrcType.BuffApply, m_owner, null, this, buffExtraLifeTimeSetByThisInfoWhenAttach);
 			}
 			if (flag2)
 			{
-				ActorBufTriggerHelper._0024yu(battleActorChar, _0024rFC(), _0024RFC(), -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024Xu(battleActorChar, _0024NkC(), _0024okC(), -1, BufSrcType.BuffApply, m_owner, null, this);
 			}
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 
-	protected virtual int _0024YFC()
+	protected virtual int _0024vkC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected virtual int _0024zFC()
+	protected virtual int _0024VkC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}

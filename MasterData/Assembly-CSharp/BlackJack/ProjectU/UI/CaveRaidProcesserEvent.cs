@@ -39,7 +39,7 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 
 	protected CaveRaidEventNodeInfo m_nodeInfo;
 
-	private int selectedIndex => (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ATd().NodeSelectIndex;
+	private int selectedIndex => (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Kyd().NodeSelectIndex;
 
 	public override void SetNodeInfo(CaveRaidNodeInfo _1)
 	{
@@ -173,7 +173,7 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 					{
 						sceneTask.ClearSceneObj();
 					}
-					Singleton<EventManager>.Instance._0024RNb(EventID.CaveRaid_RefreshItemList);
+					Singleton<EventManager>.Instance._0024vNb(EventID.CaveRaid_RefreshItemList);
 					sceneTask.ActorPickUp(End);
 				});
 			});

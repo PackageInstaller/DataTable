@@ -342,7 +342,7 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 	private void RefreshCricketLuck(int _1)
 	{
 		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		int num = configDataTaiWuXiShuaiEntryInfo?.CricketLuckMin ?? 0;
 		int num2 = configDataTaiWuXiShuaiEntryInfo?.CricketLuckMax ?? 0;
 		int num3 = taiWuXiShuaiEntryInfo?.CricketLuck ?? num;
@@ -392,7 +392,7 @@ public sealed class TaiWuXiShuaiMainUIController : UIControllerBase
 		}
 		foreach (int mapId in configDataTaiWuXiShuaiEntryInfo.MapIdList)
 		{
-			if (GameStaticVar.gamePlayer._0024uzD(_1, mapId, out var _))
+			if (GameStaticVar.gamePlayer._0024sEe(_1, mapId, out var _))
 			{
 				list.Add(mapId);
 			}

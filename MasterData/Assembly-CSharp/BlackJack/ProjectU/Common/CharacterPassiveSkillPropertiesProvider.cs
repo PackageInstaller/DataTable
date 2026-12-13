@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterPassiveSkillPropertiesProvider : CommonPropertiesProvider
 {
 	[CompilerGenerated]
-	private int _0024dW;
+	private int _0024gW;
 
 	public int PassiveSkillId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dW;
+			return _0024gW;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024dW = value;
+			_0024gW = value;
 		}
 	}
 
@@ -30,9 +30,9 @@ public class CharacterPassiveSkillPropertiesProvider : CommonPropertiesProvider
 		{
 			foreach (CommonPropertyInfo properties in configDataPassiveSkillInfo.PropertiesList)
 			{
-				_0024obb(properties);
+				_0024Pbb(properties);
 			}
 		}
-		_0024Nbb();
+		_0024pbb();
 	}
 }

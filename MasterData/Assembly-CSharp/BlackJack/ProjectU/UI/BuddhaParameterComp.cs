@@ -45,13 +45,13 @@ public class BuddhaParameterComp : MonoBehaviour
 		get
 		{
 			m_selectAffixs.Clear();
-			m_selectAffixs.AddRange(m_affixSelector._0024WmB());
-			m_selectAffixs.AddRange(m_affixSelector._0024xmB());
+			m_selectAffixs.AddRange(m_affixSelector._0024VnB());
+			m_selectAffixs.AddRange(m_affixSelector._0024wnB());
 			return m_selectAffixs;
 		}
 	}
 
-	public List<int> SelectEnemyAffixIds => m_affixSelector._0024xmB();
+	public List<int> SelectEnemyAffixIds => m_affixSelector._0024wnB();
 
 	public string TowerUICommonCtrlState
 	{
@@ -141,29 +141,29 @@ public class BuddhaParameterComp : MonoBehaviour
 		GameFunctionType gameFunctionType = ((_1 == BuddhaLevelType.BuddhaLevelType_Daily) ? GameFunctionType.GameFunctionType_BuddhaDailyBattle : GameFunctionType.GameFunctionType_BuddhaChallengeBattle);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024rUd(gameFunctionType, _1);
+			projectUPlayerContext.GamePlayer._0024bZd(gameFunctionType, _1);
 			if (_1 != null)
 			{
-				projectUPlayerContext.GamePlayer._0024QUd(gameFunctionType, _1, _1);
+				projectUPlayerContext.GamePlayer._0024AZd(gameFunctionType, _1, _1);
 			}
 		}
 	}
 
 	public void UpdateSelectAffix(int _1)
 	{
-		bool flag = m_affixSelector._0024WmB().Contains(_1);
-		bool flag2 = m_affixSelector._0024xmB().Contains(_1);
+		bool flag = m_affixSelector._0024VnB().Contains(_1);
+		bool flag2 = m_affixSelector._0024wnB().Contains(_1);
 		bool flag3 = m_curLevelInfo.OurAffixIds.Contains(_1);
 		bool flag4 = m_curLevelInfo.EnemyAffixIds.Contains(_1);
 		if (flag | flag2)
 		{
 			if (flag)
 			{
-				m_affixSelector._0024vmB(_1);
+				m_affixSelector._0024unB(_1);
 			}
 			if (flag2)
 			{
-				m_affixSelector._0024VmB(_1);
+				m_affixSelector._0024UnB(_1);
 			}
 			ResetSuffixSelectAffix(_1);
 		}
@@ -172,53 +172,53 @@ public class BuddhaParameterComp : MonoBehaviour
 			int _2 = 0;
 			if (flag3)
 			{
-				m_affixSelector._0024umB(_1, out _2);
+				m_affixSelector._0024tnB(_1, out _2);
 			}
 			if (flag4)
 			{
-				m_affixSelector._0024UmB(_1, out _2);
+				m_affixSelector._0024TnB(_1, out _2);
 			}
 		}
 	}
 
 	public void ResetSelectAffixs()
 	{
-		List<int> list = m_affixSelector._0024WmB();
-		List<int> list2 = m_affixSelector._0024xmB();
+		List<int> list = m_affixSelector._0024VnB();
+		List<int> list2 = m_affixSelector._0024wnB();
 		for (int num = list.Count - 1; num >= 0; num--)
 		{
-			m_affixSelector._0024vmB(list.get_Item(num));
+			m_affixSelector._0024unB(list.get_Item(num));
 		}
 		for (int num2 = list2.Count - 1; num2 >= 0; num2--)
 		{
-			m_affixSelector._0024VmB(list2.get_Item(num2));
+			m_affixSelector._0024UnB(list2.get_Item(num2));
 		}
 	}
 
 	public List<int> GetSelectOurAffixs()
 	{
-		return m_affixSelector._0024WmB();
+		return m_affixSelector._0024VnB();
 	}
 
 	public List<int> GetSelectEnemyAffixs()
 	{
-		return m_affixSelector._0024xmB();
+		return m_affixSelector._0024wnB();
 	}
 
 	public bool IsAffixCanSelect(int _1, out int _1)
 	{
 		bool flag = m_curLevelInfo.OurAffixIds.Contains(_1);
-		return m_affixSelector._0024XmB(_1, flag, out _1);
+		return m_affixSelector._0024WnB(_1, flag, out _1);
 	}
 
 	public bool ExistMutexAffix(int _1)
 	{
-		return m_affixSelector._0024YmB(_1);
+		return m_affixSelector._0024XnB(_1);
 	}
 
 	public bool IsAffixUnlockDepend(int _1)
 	{
-		return m_affixSelector._0024zmB(_1);
+		return m_affixSelector._0024ynB(_1);
 	}
 
 	public void ResetMutexSelectAffix(int _1)
@@ -238,11 +238,11 @@ public class BuddhaParameterComp : MonoBehaviour
 			bool flag2 = m_curLevelInfo.EnemyAffixIds.Contains(num);
 			if (flag)
 			{
-				m_affixSelector._0024vmB(num);
+				m_affixSelector._0024unB(num);
 			}
 			else if (flag2)
 			{
-				m_affixSelector._0024VmB(num);
+				m_affixSelector._0024UnB(num);
 			}
 		}
 	}
@@ -264,11 +264,11 @@ public class BuddhaParameterComp : MonoBehaviour
 			bool flag2 = m_curLevelInfo.EnemyAffixIds.Contains(num);
 			if (flag)
 			{
-				m_affixSelector._0024vmB(num);
+				m_affixSelector._0024unB(num);
 			}
 			else if (flag2)
 			{
-				m_affixSelector._0024VmB(num);
+				m_affixSelector._0024UnB(num);
 			}
 		}
 	}
@@ -281,7 +281,7 @@ public class BuddhaParameterComp : MonoBehaviour
 			return;
 		}
 		int  = 0;
-		projectUPlayerContext.GamePlayer._0024RUd(gameFunctionType, m_curLevelInfo.ID, out var _2);
+		projectUPlayerContext.GamePlayer._0024BZd(gameFunctionType, m_curLevelInfo.ID, out var _2);
 		if (_2 == null)
 		{
 			return;
@@ -291,11 +291,11 @@ public class BuddhaParameterComp : MonoBehaviour
 			int num = _2.get_Item(i);
 			if (m_curLevelInfo.OurAffixIds.Contains(num))
 			{
-				m_affixSelector._0024umB(num, out );
+				m_affixSelector._0024tnB(num, out );
 			}
 			else
 			{
-				m_affixSelector._0024UmB(num, out );
+				m_affixSelector._0024TnB(num, out );
 			}
 		}
 	}

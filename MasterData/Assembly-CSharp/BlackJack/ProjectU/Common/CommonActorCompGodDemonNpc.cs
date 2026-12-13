@@ -136,20 +136,20 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024tJ = m_owner._0024Qcd();
-		_0024A = ConfigDataLoader.Instance.GetConfigDataNPCCharacterGodDemonLinkSlotInfo(_0024tJ._0024dIC().GodDemonSlotInfoID);
+		_0024tJ = m_owner._0024SGd();
+		_0024A = ConfigDataLoader.Instance.GetConfigDataNPCCharacterGodDemonLinkSlotInfo(_0024tJ._0024ZMC().GodDemonSlotInfoID);
 		return true;
 	}
 
-	public bool _0024zDC()
+	public bool _0024UiC()
 	{
-		ActorSign actorSign = _0024tJ._0024gbC();
+		ActorSign actorSign = _0024tJ._0024cFC();
 		if (actorSign != ActorSign.ActorSign_God)
 		{
 			return actorSign == ActorSign.ActorSign_Demon;
@@ -157,33 +157,33 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return true;
 	}
 
-	public CharInstanceGodDemonRefInfo _0024kJC()
+	public CharInstanceGodDemonRefInfo _0024GoC()
 	{
 		return null;
 	}
 
-	public ConfigDataCharacterBaseGodDemonInfo _0024ZDC()
+	public ConfigDataCharacterBaseGodDemonInfo _0024viC()
 	{
-		if (!_0024zDC())
+		if (!_0024UiC())
 		{
 			return null;
 		}
 		if (_0024a == null)
 		{
-			_0024a = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_0024tJ._0024gbC());
+			_0024a = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_0024tJ._0024cFC());
 		}
 		return _0024a;
 	}
 
-	public bool _0024aeC(bool _1, int _1, out int _1)
+	public bool _0024ViC(bool _1, int _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024zDC() || !_0024Tv())
+		if (!_0024UiC() || !_0024tv())
 		{
 			_1 = 15151;
 			return false;
 		}
-		int num = _0024tv(_1);
+		int num = _0024Sv(_1);
 		if (_1 > 0 && _1 <= num)
 		{
 			return true;
@@ -192,34 +192,34 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return false;
 	}
 
-	public int _0024AeC(bool _1, int _1)
+	public int _0024wiC(bool _1, int _1)
 	{
 		return 0;
 	}
 
-	public int _0024beC(bool _1, int _1)
+	public int _0024WiC(bool _1, int _1)
 	{
 		return 0;
 	}
 
-	public Dictionary<ActorSign, int> _0024KJC(bool _1, List<int> _1)
+	public Dictionary<ActorSign, int> _0024hoC(bool _1, List<int> _1)
 	{
 		Dictionary<ActorSign, int> dictionary = new Dictionary<ActorSign, int>(EqualityComparer.s_actorSignComparer);
-		if (!_0024zDC() || !_0024Tv())
+		if (!_0024UiC() || !_0024tv())
 		{
 			return dictionary;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024ZDC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return dictionary;
 		}
-		ActorSign actorSign = _0024Sv(_1);
+		ActorSign actorSign = _0024sv(_1);
 		if (actorSign == ActorSign.ActorSign_None)
 		{
 			return dictionary;
 		}
-		int num = _0024tv(_1);
+		int num = _0024Sv(_1);
 		RepeatedField<int> repeatedField = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
 		if (_1)
 		{
@@ -243,14 +243,14 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return dictionary;
 	}
 
-	public bool _0024BeC(bool _1, out ActorSign _1)
+	public bool _0024xiC(bool _1, out ActorSign _1)
 	{
 		_1 = ActorSign.ActorSign_Fire;
-		if (!_0024zDC() || !_0024Tv())
+		if (!_0024UiC() || !_0024tv())
 		{
 			return false;
 		}
-		_1 = _0024Sv(_1);
+		_1 = _0024sv(_1);
 		if (_1 != ActorSign.ActorSign_None)
 		{
 			return _1 != ActorSign.ActorSign_Unknow;
@@ -258,23 +258,23 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return false;
 	}
 
-	public int _0024ceC(bool _1, List<int> _1 = null)
+	public int _0024XiC(bool _1, List<int> _1 = null)
 	{
-		if (!_0024zDC() || !_0024Tv())
+		if (!_0024UiC() || !_0024tv())
 		{
 			return 0;
 		}
-		return _0024tv(_1);
+		return _0024Sv(_1);
 	}
 
-	public bool _0024lJC(bool _1, List<int> _1, out int _1)
+	public bool _0024HoC(bool _1, List<int> _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024zDC() || !_0024Tv())
+		if (!_0024UiC() || !_0024tv())
 		{
 			return false;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024ZDC();
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return false;
@@ -284,11 +284,11 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		{
 			list = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
-		if (_0024tv(_1) < list.Count)
+		if (_0024Sv(_1) < list.Count)
 		{
 			return false;
 		}
-		ActorSign actorSign = _0024Sv(_1);
+		ActorSign actorSign = _0024sv(_1);
 		if (actorSign == ActorSign.ActorSign_None)
 		{
 			return false;
@@ -313,13 +313,13 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return false;
 	}
 
-	public int _0024CeC(bool _1, List<int> _1, ActorSign _1)
+	public int _0024yiC(bool _1, List<int> _1, ActorSign _1)
 	{
-		if (!_0024zDC() || !_0024Tv())
+		if (!_0024UiC() || !_0024tv())
 		{
 			return 0;
 		}
-		if (!_0024BeC(_1, out var _2))
+		if (!_0024xiC(_1, out var _2))
 		{
 			return 0;
 		}
@@ -328,54 +328,54 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 			return 0;
 		}
 		int num = 0;
-		foreach (KeyValuePair<ActorSign, int> item in _0024KJC(_1, _1))
+		foreach (KeyValuePair<ActorSign, int> item in _0024hoC(_1, _1))
 		{
 			num += item.Value;
 		}
-		if (num > 0 && _0024lJC(_1, _1, out var _3))
+		if (num > 0 && _0024HoC(_1, _1, out var _3))
 		{
 			num += _3;
 		}
 		return num;
 	}
 
-	public bool _0024EeC(bool _1, int _1, int _1, int _1, out int _1)
+	public bool _0024aIC(bool _1, int _1, int _1, int _1, out int _1)
 	{
 		_1 = 15151;
 		return false;
 	}
 
-	public int _0024feC(bool _1, int _1, int _1, int _1)
+	public int _0024AIC(bool _1, int _1, int _1, int _1)
 	{
 		return 0;
 	}
 
-	public void _0024FeC(int _1)
+	public void _0024bIC(int _1)
 	{
 	}
 
-	public IEnumerable<int> _0024geC()
+	public IEnumerable<int> _0024BIC()
 	{
 		yield break;
 	}
 
-	public int _0024GeC(int _1, int _1, out int _1)
+	public int _0024cIC(int _1, int _1, out int _1)
 	{
 		_1 = 15151;
 		return 0;
 	}
 
-	public List<int> _0024deC(bool _1)
+	public List<int> _0024YiC(bool _1)
 	{
 		return new List<int>();
 	}
 
-	public List<int> _0024DeC(bool _1)
+	public List<int> _0024ziC(bool _1)
 	{
 		return new List<int>();
 	}
 
-	public void _0024eeC(bool _1, ActorSign? _1, int? _1)
+	public void _0024ZiC(bool _1, ActorSign? _1, int? _1)
 	{
 		if (_0024b == null)
 		{
@@ -393,7 +393,7 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		}
 	}
 
-	private ActorSign _0024Sv(bool _1)
+	private ActorSign _0024sv(bool _1)
 	{
 		if (_1)
 		{
@@ -420,7 +420,7 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return ActorSign.ActorSign_None;
 	}
 
-	private int _0024tv(bool _1)
+	private int _0024Sv(bool _1)
 	{
 		if (_1)
 		{
@@ -447,7 +447,7 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return 0;
 	}
 
-	private bool _0024Tv()
+	private bool _0024tv()
 	{
 		if (_0024A == null)
 		{

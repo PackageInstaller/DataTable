@@ -9,76 +9,76 @@ namespace BlackJack.ProjectU.Common;
 public class BounceFlyingObjectHit : IActorSkillProxy
 {
 	[CompilerGenerated]
-	private int _0024zp;
+	private int _0024Tp;
 
 	[CompilerGenerated]
-	private int _0024Zp;
+	private int _0024up;
 
 	[CompilerGenerated]
-	private int _0024aP;
+	private int _0024Up;
 
 	[CompilerGenerated]
-	private int _0024AP;
+	private int _0024vp;
 
 	[CompilerGenerated]
-	private int _0024bP;
+	private int _0024Vp;
 
 	[CompilerGenerated]
-	private int _0024BP;
+	private int _0024wp;
 
 	[CompilerGenerated]
-	private int _0024cP;
+	private int _0024Wp;
 
 	[CompilerGenerated]
-	private int _0024CP;
+	private int _0024xp;
 
 	[CompilerGenerated]
-	private int _0024dP;
+	private int _0024Xp;
 
 	[CompilerGenerated]
-	private int _0024DP;
+	private int _0024yp;
 
-	private readonly bool _0024eP;
+	private readonly bool _0024Yp;
 
-	private readonly bool _0024EP;
+	private readonly bool _0024zp;
 
-	private readonly bool _0024fP;
+	private readonly bool _0024Zp;
 
-	private readonly bool _0024FP;
+	private readonly bool _0024aP;
 
-	private BattleActorBase _0024gP;
+	private BattleActorBase _0024AP;
 
-	private BattleActorChar _0024GP;
+	private BattleActorChar _0024bP;
 
-	private ActorSkillNonNormalAttackBase _0024hP;
+	private ActorSkillNonNormalAttackBase _0024BP;
 
-	private List<BattleActorBase> _0024HP = new List<BattleActorBase>();
+	private List<BattleActorBase> _0024cP = new List<BattleActorBase>();
 
-	private bool _0024iP;
+	private bool _0024CP;
 
-	private ISkillEnv _0024IP;
+	private ISkillEnv _0024dP;
 
-	private readonly SkillCastTargetFilterType _0024jP;
+	private readonly SkillCastTargetFilterType _0024DP;
 
-	private int _0024JP;
+	private int _0024eP;
 
-	private bool _0024kP;
+	private bool _0024EP;
 
-	private bool _0024KP;
+	private bool _0024fP;
 
-	private int _0024lP;
+	private int _0024FP;
 
 	private int _0024a
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zp;
+			return _0024Tp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zp = value;
+			_0024Tp = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024Zp;
+			return _0024up;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Zp = value;
+			_0024up = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024aP;
+			return _0024Up;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aP = value;
+			_0024Up = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024AP;
+			return _0024vp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AP = value;
+			_0024vp = value;
 		}
 	}
 
@@ -129,12 +129,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024bP;
+			return _0024Vp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bP = value;
+			_0024Vp = value;
 		}
 	}
 
@@ -143,12 +143,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024BP;
+			return _0024wp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BP = value;
+			_0024wp = value;
 		}
 	}
 
@@ -157,12 +157,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024cP;
+			return _0024Wp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cP = value;
+			_0024Wp = value;
 		}
 	}
 
@@ -171,12 +171,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024CP;
+			return _0024xp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CP = value;
+			_0024xp = value;
 		}
 	}
 
@@ -185,12 +185,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024dP;
+			return _0024Xp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dP = value;
+			_0024Xp = value;
 		}
 	}
 
@@ -199,12 +199,12 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		[CompilerGenerated]
 		get
 		{
-			return _0024DP;
+			return _0024yp;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DP = value;
+			_0024yp = value;
 		}
 	}
 
@@ -220,132 +220,132 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		_0024B = _1.get_Item(8);
 		_0024C = _1.get_Item(9);
 		_0024E = ((_1.Count > 10) ? _1.get_Item(10) : 0);
-		_0024gP = _1;
-		_0024GP = _1;
-		IBattleActorCompOwner battleActorCompOwner = _0024gP;
+		_0024AP = _1;
+		_0024bP = _1;
+		IBattleActorCompOwner battleActorCompOwner = _0024AP;
 		if (battleActorCompOwner != null)
 		{
-			_0024IP = battleActorCompOwner._0024xNC();
+			_0024dP = battleActorCompOwner._0024usC();
 		}
-		_0024jP = _1;
-		_0024eP = _1;
-		_0024EP = _1;
-		_0024fP = _1;
-		_0024FP = _1;
+		_0024DP = _1;
+		_0024Yp = _1;
+		_0024zp = _1;
+		_0024Zp = _1;
+		_0024aP = _1;
 	}
 
-	private void _0024XpC(AttackInfo _1)
+	private void _0024uTC(AttackInfo _1)
 	{
 		if (_0024e == 0)
 		{
-			if (_0024iP)
+			if (_0024CP)
 			{
-				_0024MGA(_1);
+				_0024JGA(_1);
 			}
 			else
 			{
-				_0024lGA(_1);
+				_0024iGA(_1);
 			}
 		}
 		else if (_0024e == 1)
 		{
-			_0024nGA(_1);
+			_0024kGA(_1);
 		}
 	}
 
-	void IActorSkillProxy._0024HPC(AttackInfo _1)
+	void IActorSkillProxy._0024euC(AttackInfo _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XpC
-		this._0024XpC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $uTC
+		this._0024uTC(_1);
 	}
 
-	private bool _0024ypC()
+	private bool _0024UTC()
 	{
 		return true;
 	}
 
-	bool IActorSkillProxy._0024iPC()
+	bool IActorSkillProxy._0024EuC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ypC
-		return this._0024ypC();
+		//ILSpy generated this explicit interface implementation from .override directive in $UTC
+		return this._0024UTC();
 	}
 
-	private void _0024YpC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, DamageInfo _1, HealInfo _1)
+	private void _0024vTC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, DamageInfo _1, HealInfo _1)
 	{
-		if (_1 != null && _0024D == 0 && _1._0024EbC() == _0024gP._0024EbC())
+		if (_1 != null && _0024D == 0 && _1._0024AFC() == _0024AP._0024AFC())
 		{
 			_1.m_damage = 0;
 			_1.m_damageFlag &= -33;
 		}
 	}
 
-	void IActorSkillProxy._0024IPC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, DamageInfo _1, HealInfo _1)
+	void IActorSkillProxy._0024fuC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, DamageInfo _1, HealInfo _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $YpC
-		this._0024YpC(_1, _1, _1, _1, _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $vTC
+		this._0024vTC(_1, _1, _1, _1, _1, _1, _1);
 	}
 
-	public int _0024VpC()
+	public int _0024sTC()
 	{
-		if (_0024JP == 0)
+		if (_0024eP == 0)
 		{
-			return _0024hP._0024AoC();
+			return _0024BP._0024XsC();
 		}
-		return _0024JP;
+		return _0024eP;
 	}
 
-	public void _0024wpC(int _1)
+	public void _0024STC(int _1)
 	{
-		_0024JP = _1;
+		_0024eP = _1;
 	}
 
-	public void _0024WpC(bool _1)
+	public void _0024tTC(bool _1)
 	{
-		_0024kP = _1;
+		_0024EP = _1;
 	}
 
-	public void _0024FGA(BattleActorBase _1)
+	public void _0024CGA(BattleActorBase _1)
 	{
-		_0024gP = _1;
-		_0024GP = _1 as BattleActorChar;
-		IBattleActorCompOwner battleActorCompOwner = _0024gP;
+		_0024AP = _1;
+		_0024bP = _1 as BattleActorChar;
+		IBattleActorCompOwner battleActorCompOwner = _0024AP;
 		if (battleActorCompOwner != null)
 		{
-			_0024IP = battleActorCompOwner._0024xNC();
+			_0024dP = battleActorCompOwner._0024usC();
 		}
 	}
 
-	public bool _0024xpC()
+	public bool _0024TTC()
 	{
-		return _0024kP;
+		return _0024EP;
 	}
 
-	public void _0024gGA(ActorSkillNonNormalAttackBase _1, List<BattleActorBase> _1, bool _1, bool _1, int _1 = 0)
+	public void _0024dGA(ActorSkillNonNormalAttackBase _1, List<BattleActorBase> _1, bool _1, bool _1, int _1 = 0)
 	{
-		_0024hP = _1;
-		_0024HP = _1;
-		_0024iP = _1;
-		_0024KP = _1;
-		_0024lP = _1;
-		_0024GGA();
+		_0024BP = _1;
+		_0024cP = _1;
+		_0024CP = _1;
+		_0024fP = _1;
+		_0024FP = _1;
+		_0024DGA();
 	}
 
-	private void _0024GGA()
+	private void _0024DGA()
 	{
 		if (_0024e == 1)
 		{
-			_0024hGA();
+			_0024eGA();
 		}
 	}
 
-	private void _0024hGA()
+	private void _0024eGA()
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		int num = _0024A + 1;
-		BattleActorBase battleActorBase = _0024gP;
+		BattleActorBase battleActorBase = _0024AP;
 		while (true)
 		{
-			BattleActorBase battleActorBase2 = _0024HGA(battleActorBase, list);
+			BattleActorBase battleActorBase2 = _0024EGA(battleActorBase, list);
 			if (num <= 0 || battleActorBase2 == null)
 			{
 				break;
@@ -354,46 +354,46 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 			list.Add(battleActorBase2);
 			battleActorBase = battleActorBase2;
 		}
-		_0024HP.Clear();
-		_0024HP.AddRange(list);
+		_0024cP.Clear();
+		_0024cP.AddRange(list);
 	}
 
-	private BattleActorBase _0024HGA(BattleActorBase _1, List<BattleActorBase> _1)
+	private BattleActorBase _0024EGA(BattleActorBase _1, List<BattleActorBase> _1)
 	{
-		if (_0024KP && _1.Count == 0 && _0024HP.Count > 0)
+		if (_0024fP && _1.Count == 0 && _0024cP.Count > 0)
 		{
-			return _0024HP.get_Item(0);
+			return _0024cP.get_Item(0);
 		}
 		int num = 2;
-		if (_0024lP > 0 && _1.Count == 0)
+		if (_0024FP > 0 && _1.Count == 0)
 		{
-			num = _0024lP;
+			num = _0024FP;
 		}
 		for (int i = 1; i <= num; i++)
 		{
 			List<BattleActorBase> list = new List<BattleActorBase>();
-			foreach (BattleActorChar item in _0024IP._0024JmC()._0024NqC())
+			foreach (BattleActorChar item in _0024dP._0024gQC()._0024qUC())
 			{
-				if (!item._0024OeC() && !item._0024QbC() && ActorSkillHelper._0024dFA(item._0024WbC(), _0024jP, _0024gP, _0024IP, 0, out var _, _0024hP) && !_1.Contains(item) && _1._0024WbC()._0024cf(item._0024WbC()) == i)
+				if (!item._0024kIC() && !item._0024MFC() && ActorSkillHelper._0024bFA(item._0024SFC(), _0024DP, _0024AP, _0024dP, 0, out var _, _0024BP) && !_1.Contains(item) && _1._0024SFC()._0024Cf(item._0024SFC()) == i)
 				{
 					list.Add(item);
 				}
 			}
 			if (list.Count > 0)
 			{
-				ShuffleTools._0024wf(((IBattleActorCompOwner)_0024gP)._0024tNC(), list, out var _3);
+				ShuffleTools._0024Wf(((IBattleActorCompOwner)_0024AP)._0024qsC(), list, out var _3);
 				return _3.get_Item(0);
 			}
 		}
 		return null;
 	}
 
-	private int _0024iGA(List<BattleActorBase> _1)
+	private int _0024fGA(List<BattleActorBase> _1)
 	{
 		int num = 0;
 		foreach (BattleActorBase item in _1)
 		{
-			if (!item._0024QbC())
+			if (!item._0024MFC())
 			{
 				num++;
 			}
@@ -401,15 +401,15 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		return num;
 	}
 
-	private int _0024IGA(List<BattleGrid> _1)
+	private int _0024FGA(List<BattleGrid> _1)
 	{
 		int num = 0;
 		foreach (BattleGrid item in _1)
 		{
 			if (item != null)
 			{
-				BattleActorChar battleActorChar = item._0024jH();
-				if (battleActorChar != null && !battleActorChar._0024QbC())
+				BattleActorChar battleActorChar = item._0024JH();
+				if (battleActorChar != null && !battleActorChar._0024MFC())
 				{
 					num++;
 				}
@@ -418,11 +418,11 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		return num;
 	}
 
-	private BattleActorBase _0024jGA(List<BattleActorBase> _1)
+	private BattleActorBase _0024gGA(List<BattleActorBase> _1)
 	{
 		foreach (BattleActorBase item in _1)
 		{
-			if (!item._0024QbC())
+			if (!item._0024MFC())
 			{
 				return item;
 			}
@@ -430,14 +430,14 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		return null;
 	}
 
-	private BattleActorBase _0024JGA(List<BattleGrid> _1)
+	private BattleActorBase _0024GGA(List<BattleGrid> _1)
 	{
 		foreach (BattleGrid item in _1)
 		{
 			if (item != null)
 			{
-				BattleActorChar battleActorChar = item._0024jH();
-				if (battleActorChar != null && !battleActorChar._0024QbC())
+				BattleActorChar battleActorChar = item._0024JH();
+				if (battleActorChar != null && !battleActorChar._0024MFC())
 				{
 					return battleActorChar;
 				}
@@ -446,116 +446,116 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		return null;
 	}
 
-	private void _0024kGA(BattleActorBase _1, BattleActorBase _1, BattleGrid _1 = null)
+	private void _0024hGA(BattleActorBase _1, BattleActorBase _1, BattleGrid _1 = null)
 	{
-		ActionProcessCastSkill actionProcessCastSkill = ProcessFactory._0024pZA<ActionProcessCastSkill>(ProcessType.ProcessType_CastSkill);
+		ActionProcessCastSkill actionProcessCastSkill = ProcessFactory._0024QZA<ActionProcessCastSkill>(ProcessType.ProcessType_CastSkill);
 		actionProcessCastSkill.m_owner = _1;
-		actionProcessCastSkill.m_skillId = _0024VpC();
+		actionProcessCastSkill.m_skillId = _0024sTC();
 		if (_1 != null)
 		{
-			actionProcessCastSkill.m_centerGridForSeveralAoeSkill = _1._0024dH();
+			actionProcessCastSkill.m_centerGridForSeveralAoeSkill = _1._0024DH();
 		}
-		actionProcessCastSkill._0024KZA(_1._0024EbC());
-		_0024IP._0024FPC(actionProcessCastSkill);
+		actionProcessCastSkill._0024mZA(_1._0024AFC());
+		_0024dP._0024cuC(actionProcessCastSkill);
 	}
 
-	private void _0024KGA(AttackInfo _1, BattleActorBase _1)
+	private void _0024HGA(AttackInfo _1, BattleActorBase _1)
 	{
-		if (!_0024FP)
+		if (!_0024aP)
 		{
-			_0024hP._0024EpC(_0024gP, _1, out var _2, out var _3);
-			_1._0024uyA(_1, _2, _3);
-			_0024gP._0024OBC()._0024qyA(_2);
+			_0024BP._0024bTC(_0024AP, _1, out var _2, out var _3);
+			_1._0024VyA(_1, _2, _3);
+			_0024AP._0024kgC()._0024RyA(_2);
 		}
 	}
 
-	private void _0024lGA(AttackInfo _1)
+	private void _0024iGA(AttackInfo _1)
 	{
-		List<BattleActorBase> list = _0024HP.ToList();
-		list.Remove(_0024gP);
+		List<BattleActorBase> list = _0024cP.ToList();
+		list.Remove(_0024AP);
 		if (list.Count <= 0)
 		{
 			return;
 		}
 		List<BattleGrid> list2 = new List<BattleGrid>();
 		bool flag = false;
-		if (_0024eP)
+		if (_0024Yp)
 		{
 			foreach (BattleActorBase item in list)
 			{
-				BattleGrid battleGrid = item._0024WbC();
+				BattleGrid battleGrid = item._0024SFC();
 				list2.Add(battleGrid);
 				if (item is BattleActorChar battleActorChar && battleActorChar._0024LI())
 				{
 					flag = true;
-					list2.AddRange(battleGrid._0024lH());
+					list2.AddRange(battleGrid._0024LH());
 				}
 			}
 		}
 		if (flag)
 		{
-			_0024mGA(_1, list2);
+			_0024jGA(_1, list2);
 		}
 		else
 		{
-			_0024LGA(_1, list);
+			_0024IGA(_1, list);
 		}
 	}
 
-	private void _0024LGA(AttackInfo _1, List<BattleActorBase> _1)
+	private void _0024IGA(AttackInfo _1, List<BattleActorBase> _1)
 	{
 		BattleActorBase item = _1.get_Item(0);
 		_1.RemoveAt(0);
-		ShuffleTools._0024Vf(((IBattleActorCompOwner)_0024gP)._0024tNC(), _1, out var _2);
+		ShuffleTools._0024wf(((IBattleActorCompOwner)_0024AP)._0024qsC(), _1, out var _2);
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		list.Add(item);
 		list.AddRange(_2);
 		int num = _0024A + 1;
-		bool flag = _0024HP.Contains(_0024gP);
+		bool flag = _0024cP.Contains(_0024AP);
 		List<BattleActorBase> list2 = new List<BattleActorBase>();
 		int num2 = 0;
 		int num3 = _0024A + 1;
-		BattleActorBase battleActorBase = _0024gP;
-		int num4 = ((!_0024EP) ? 1 : 2);
+		BattleActorBase battleActorBase = _0024AP;
+		int num4 = ((!_0024zp) ? 1 : 2);
 		while (num2 <= num3)
 		{
 			num2++;
-			if (num <= 0 || _0024iGA(list) <= 0)
+			if (num <= 0 || _0024fGA(list) <= 0)
 			{
 				break;
 			}
 			foreach (BattleActorBase item2 in list)
 			{
-				if (num > 0 && _0024iGA(list) >= num4 && !item2._0024QbC())
+				if (num > 0 && _0024fGA(list) >= num4 && !item2._0024MFC())
 				{
 					num--;
-					_0024gP._0024bab();
-					_0024kGA(battleActorBase, item2);
+					_0024AP._0024Cab();
+					_0024hGA(battleActorBase, item2);
 					battleActorBase = item2;
-					_0024KGA(_1, item2);
-					_0024NGA(item2);
-					_0024gP._0024bab();
+					_0024HGA(_1, item2);
+					_0024KGA(item2);
+					_0024AP._0024Cab();
 				}
 			}
-			if (!_0024EP || num <= 0 || _0024iGA(list) != 1)
+			if (!_0024zp || num <= 0 || _0024fGA(list) != 1)
 			{
 				continue;
 			}
-			BattleActorBase battleActorBase2 = _0024jGA(list);
+			BattleActorBase battleActorBase2 = _0024gGA(list);
 			if (battleActorBase2 != null)
 			{
 				if (flag)
 				{
 					list2.Add(battleActorBase2);
-					list2.Add(_0024gP);
+					list2.Add(_0024AP);
 					break;
 				}
-				_0024gP._0024bab();
-				_0024kGA(battleActorBase, battleActorBase2);
+				_0024AP._0024Cab();
+				_0024hGA(battleActorBase, battleActorBase2);
 				battleActorBase = battleActorBase2;
-				_0024KGA(_1, battleActorBase2);
-				_0024NGA(battleActorBase2);
-				_0024gP._0024bab();
+				_0024HGA(_1, battleActorBase2);
+				_0024KGA(battleActorBase2);
+				_0024AP._0024Cab();
 			}
 			break;
 		}
@@ -563,81 +563,81 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		while (num2 <= num3)
 		{
 			num2++;
-			if (!list2.Any() || num <= 0 || _0024iGA(list) <= 0)
+			if (!list2.Any() || num <= 0 || _0024fGA(list) <= 0)
 			{
 				break;
 			}
 			foreach (BattleActorBase item3 in list2)
 			{
-				if (num > 0 && _0024iGA(list) >= 0 && !item3._0024QbC())
+				if (num > 0 && _0024fGA(list) >= 0 && !item3._0024MFC())
 				{
 					num--;
-					_0024gP._0024bab();
-					_0024kGA(battleActorBase, item3);
+					_0024AP._0024Cab();
+					_0024hGA(battleActorBase, item3);
 					battleActorBase = item3;
-					_0024KGA(_1, item3);
-					_0024NGA(item3);
-					_0024gP._0024bab();
+					_0024HGA(_1, item3);
+					_0024KGA(item3);
+					_0024AP._0024Cab();
 				}
 			}
 		}
 		num2 = 0;
 	}
 
-	private void _0024mGA(AttackInfo _1, List<BattleGrid> _1)
+	private void _0024jGA(AttackInfo _1, List<BattleGrid> _1)
 	{
 		BattleGrid item = _1.get_Item(0);
 		_1.RemoveAt(0);
-		ShuffleTools._0024Vf(((IBattleActorCompOwner)_0024gP)._0024tNC(), _1, out var _2);
+		ShuffleTools._0024wf(((IBattleActorCompOwner)_0024AP)._0024qsC(), _1, out var _2);
 		List<BattleGrid> list = new List<BattleGrid>();
 		list.Add(item);
 		list.AddRange(_2);
 		int num = _0024A + 1;
-		bool flag = _0024HP.Contains(_0024gP);
+		bool flag = _0024cP.Contains(_0024AP);
 		List<BattleActorBase> list2 = new List<BattleActorBase>();
 		int num2 = 0;
 		int num3 = _0024A + 1;
-		BattleActorBase battleActorBase = _0024gP;
+		BattleActorBase battleActorBase = _0024AP;
 		while (num2 <= num3)
 		{
 			num2++;
-			if (num <= 0 || _0024IGA(list) <= 0)
+			if (num <= 0 || _0024FGA(list) <= 0)
 			{
 				break;
 			}
 			foreach (BattleGrid item2 in list)
 			{
-				BattleActorChar battleActorChar = item2._0024jH();
-				if (battleActorChar != null && num > 0 && _0024IGA(list) >= 2 && !battleActorChar._0024QbC())
+				BattleActorChar battleActorChar = item2._0024JH();
+				if (battleActorChar != null && num > 0 && _0024FGA(list) >= 2 && !battleActorChar._0024MFC())
 				{
 					num--;
-					_0024gP._0024bab();
-					_0024kGA(battleActorBase, battleActorChar, item2);
+					_0024AP._0024Cab();
+					_0024hGA(battleActorBase, battleActorChar, item2);
 					battleActorBase = battleActorChar;
-					_0024KGA(_1, battleActorChar);
-					_0024NGA(battleActorChar);
-					_0024gP._0024bab();
+					_0024HGA(_1, battleActorChar);
+					_0024KGA(battleActorChar);
+					_0024AP._0024Cab();
 				}
 			}
-			if (!_0024EP || num <= 0 || _0024IGA(list) != 1)
+			if (!_0024zp || num <= 0 || _0024FGA(list) != 1)
 			{
 				continue;
 			}
-			BattleActorBase battleActorBase2 = _0024JGA(list);
+			BattleActorBase battleActorBase2 = _0024GGA(list);
 			if (battleActorBase2 != null)
 			{
 				if (flag)
 				{
 					list2.Add(battleActorBase2);
-					list2.Add(_0024gP);
+					list2.Add(_0024AP);
 					break;
 				}
-				_0024gP._0024bab();
-				_0024kGA(battleActorBase, battleActorBase2);
+				_0024AP._0024Cab();
+				_0024hGA(battleActorBase, battleActorBase2);
 				battleActorBase = battleActorBase2;
-				_0024KGA(_1, battleActorBase2);
-				_0024NGA(battleActorBase2);
-				_0024gP._0024bab();
+				_0024HGA(_1, battleActorBase2);
+				_0024KGA(battleActorBase2);
+				_0024AP._0024Cab();
 			}
 			break;
 		}
@@ -645,52 +645,52 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		while (num2 <= num3)
 		{
 			num2++;
-			if (!list2.Any() || num <= 0 || _0024IGA(list) <= 0)
+			if (!list2.Any() || num <= 0 || _0024FGA(list) <= 0)
 			{
 				break;
 			}
 			foreach (BattleActorBase item3 in list2)
 			{
-				if (num > 0 && _0024IGA(list) >= 0 && !item3._0024QbC())
+				if (num > 0 && _0024FGA(list) >= 0 && !item3._0024MFC())
 				{
 					num--;
-					_0024gP._0024bab();
-					_0024kGA(battleActorBase, item3);
+					_0024AP._0024Cab();
+					_0024hGA(battleActorBase, item3);
 					battleActorBase = item3;
-					_0024KGA(_1, item3);
-					_0024NGA(item3);
-					_0024gP._0024bab();
+					_0024HGA(_1, item3);
+					_0024KGA(item3);
+					_0024AP._0024Cab();
 				}
 			}
 		}
 		num2 = 0;
 	}
 
-	private void _0024MGA(AttackInfo _1)
+	private void _0024JGA(AttackInfo _1)
 	{
-		List<BattleActorBase> list = _0024HP.ToList();
+		List<BattleActorBase> list = _0024cP.ToList();
 		if (list.Count <= 0)
 		{
 			return;
 		}
-		BattleActorBase battleActorBase = _0024gP;
+		BattleActorBase battleActorBase = _0024AP;
 		BattleActorBase battleActorBase2 = list.get_Item(0);
-		_0024kGA(battleActorBase, battleActorBase2);
+		_0024hGA(battleActorBase, battleActorBase2);
 		battleActorBase = battleActorBase2;
-		_0024KGA(_1, battleActorBase2);
-		_0024NGA(battleActorBase2);
-		_0024gP._0024bab();
+		_0024HGA(_1, battleActorBase2);
+		_0024KGA(battleActorBase2);
+		_0024AP._0024Cab();
 		int num = _0024A;
 		int num2 = 0;
 		int num3 = _0024A;
-		IBattleActorEnv battleActorEnv = _0024IP._0024JmC();
+		IBattleActorEnv battleActorEnv = _0024dP._0024gQC();
 		List<BattleActorBase> list2 = new List<BattleActorBase>();
 		List<BattleActorBase> list3 = new List<BattleActorBase>();
 		list3.Add(battleActorBase);
-		while (!_0024gP._0024QbC() && num2 <= num3)
+		while (!_0024AP._0024MFC() && num2 <= num3)
 		{
 			num2++;
-			int num4 = _0024iGA(list);
+			int num4 = _0024fGA(list);
 			if (num <= 0 || num4 <= 0)
 			{
 				break;
@@ -703,7 +703,7 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 					return num7;
 				}
 				int num8 = battleActorBase5.GetCurrHp() - battleActorBase6.GetCurrHp();
-				return (num8 != 0) ? num8 : (battleActorBase5._0024EbC() - battleActorBase6._0024EbC());
+				return (num8 != 0) ? num8 : (battleActorBase5._0024AFC() - battleActorBase6._0024AFC());
 			});
 			battleActorBase2 = null;
 			if (list.get_Item(0).GetHpPercent() == 10000)
@@ -727,7 +727,7 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 							list2.Add(item);
 						}
 					}
-					int index = battleActorEnv._0024NAd(list2.Count);
+					int index = battleActorEnv._0024Pfd(list2.Count);
 					battleActorBase2 = list2.get_Item(index);
 					list3.Add(battleActorBase2);
 				}
@@ -737,7 +737,7 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 				for (int num5 = 0; num5 < list.Count; num5++)
 				{
 					BattleActorBase battleActorBase3 = list.get_Item(num5);
-					if (battleActorBase3 == battleActorBase || battleActorBase3._0024QbC())
+					if (battleActorBase3 == battleActorBase || battleActorBase3._0024MFC())
 					{
 						continue;
 					}
@@ -750,27 +750,27 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 					for (int num6 = num5; num6 < list.Count; num6++)
 					{
 						BattleActorBase battleActorBase4 = list.get_Item(num6);
-						if (battleActorBase4 != battleActorBase && !battleActorBase4._0024QbC())
+						if (battleActorBase4 != battleActorBase && !battleActorBase4._0024MFC())
 						{
 							list2.Add(battleActorBase4);
 						}
 					}
-					int index2 = battleActorEnv._0024NAd(list2.Count);
+					int index2 = battleActorEnv._0024Pfd(list2.Count);
 					battleActorBase2 = list2.get_Item(index2);
 					break;
 				}
 			}
 			if (battleActorBase2 != null)
 			{
-				if (!battleActorBase2._0024QbC())
+				if (!battleActorBase2._0024MFC())
 				{
 					num--;
-					_0024gP._0024bab();
-					_0024kGA(battleActorBase, battleActorBase2);
+					_0024AP._0024Cab();
+					_0024hGA(battleActorBase, battleActorBase2);
 					battleActorBase = battleActorBase2;
-					_0024KGA(_1, battleActorBase2);
-					_0024NGA(battleActorBase2);
-					_0024gP._0024bab();
+					_0024HGA(_1, battleActorBase2);
+					_0024KGA(battleActorBase2);
+					_0024AP._0024Cab();
 				}
 				continue;
 			}
@@ -778,48 +778,48 @@ public class BounceFlyingObjectHit : IActorSkillProxy
 		}
 	}
 
-	private void _0024nGA(AttackInfo _1)
+	private void _0024kGA(AttackInfo _1)
 	{
-		BattleActorBase battleActorBase = _0024gP;
-		foreach (BattleActorBase item in _0024HP)
+		BattleActorBase battleActorBase = _0024AP;
+		foreach (BattleActorBase item in _0024cP)
 		{
-			if (!item._0024QbC())
+			if (!item._0024MFC())
 			{
-				_0024gP._0024bab();
-				_0024kGA(battleActorBase, item);
+				_0024AP._0024Cab();
+				_0024hGA(battleActorBase, item);
 				battleActorBase = item;
-				_0024KGA(_1, item);
-				_0024NGA(item);
-				_0024gP._0024bab();
+				_0024HGA(_1, item);
+				_0024KGA(item);
+				_0024AP._0024Cab();
 			}
 		}
 	}
 
-	private void _0024NGA(BattleActorBase _1)
+	private void _0024KGA(BattleActorBase _1)
 	{
 		if (_0024d != 0)
 		{
-			_0024GP._0024jcC(_0024d, 1, -1, BufSrcType.SkillAttach, _0024GP, _0024hP, null, null);
+			_0024bP._0024EGC(_0024d, 1, -1, BufSrcType.SkillAttach, _0024bP, _0024BP, null, null);
 		}
-		if (_1 == _0024GP && !_0024iP)
+		if (_1 == _0024bP && !_0024CP)
 		{
 			return;
 		}
-		int num = ((IBattleActorCompOwner)_0024gP)._0024tNC()._0024NAd(10000);
-		if (_1._0024HcC(_0024a, 1, false, false))
+		int num = ((IBattleActorCompOwner)_0024AP)._0024qsC()._0024Pfd(10000);
+		if (_1._0024dGC(_0024a, 1, false, false))
 		{
 			if (_0024b != 0 && num < _0024B)
 			{
-				_1._0024jcC(_0024b, 1, -1, BufSrcType.SkillAttach, _0024GP, _0024hP, null, null, _1: false, null, _1: true, _0024fP);
+				_1._0024EGC(_0024b, 1, -1, BufSrcType.SkillAttach, _0024bP, _0024BP, null, null, _1: false, null, _1: true, _0024Zp);
 			}
 		}
 		else if (_0024c != 0 && num < _0024C)
 		{
-			_1._0024jcC(_0024c, 1, -1, BufSrcType.SkillAttach, _0024GP, _0024hP, null, null, _1: false, null, _1: true, _0024fP);
+			_1._0024EGC(_0024c, 1, -1, BufSrcType.SkillAttach, _0024bP, _0024BP, null, null, _1: false, null, _1: true, _0024Zp);
 		}
 		if (_0024E != 0)
 		{
-			_1._0024jcC(_0024E, 1, -1, BufSrcType.SkillAttach, _0024GP, _0024hP, null, null, _1: false, null, _1: true, _0024fP);
+			_1._0024EGC(_0024E, 1, -1, BufSrcType.SkillAttach, _0024bP, _0024BP, null, null, _1: false, null, _1: true, _0024Zp);
 		}
 	}
 }

@@ -2,8 +2,6 @@ using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime.Prefab;
 using BlackJack.BJFramework.Runtime.Resource;
 using BlackJack.BJFramework.Runtime.UI;
-using BlackJack.ConfigData;
-using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Utility;
 using UnityEngine;
 using UnityEngine.UI;
@@ -151,17 +149,12 @@ public class FillColorShareRecordShowUI : UIControllerBase
 		if (DunHuangHelper.HasAnyMuralShared(DunHuangHelper.GetDunHuangActivityId()))
 		{
 			m_firstShareReward.SetActiveSafely(_1: false);
-			return;
+			m_shareButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("baocun", true);
 		}
-		m_firstShareReward.SetActiveSafely(_1: true);
-		m_shareButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("fenxiang", true);
-		ConfigDataMailInfo dunHuangShareMailInfo = DunHuangHelper.GetDunHuangShareMailInfo();
-		if (dunHuangShareMailInfo.Attachments.Count > 0)
+		else
 		{
-			ItemInfo itemInfo = dunHuangShareMailInfo.Attachments.get_Item(0);
-			ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(itemInfo.ItemId, itemInfo.ItemType);
-			m_shareRewardCounttext.text = itemInfo.Count.ToString();
-			m_shareRewardIconImage.sprite = AssetUtility.GetSprite(itemUIInfo.m_icon);
+			m_firstShareReward.SetActiveSafely(_1: false);
+			m_shareButton.GetComponent<CommonUIStateController>().SetToUIStateExtra("baocun", true);
 		}
 	}
 }

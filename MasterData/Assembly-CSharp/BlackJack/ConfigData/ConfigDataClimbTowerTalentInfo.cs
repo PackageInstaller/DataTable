@@ -145,7 +145,7 @@ public sealed class ConfigDataClimbTowerTalentInfo : IMessage<ConfigDataClimbTow
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	public static void AddId2Type(ClimbTowerTalentType _1, ConfigDataClimbTowerTalentInfo _1)
 	{

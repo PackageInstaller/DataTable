@@ -12,90 +12,90 @@ public class BattleActorCompPlainPropertiesEntry : BattleActorCompBase, IBattleA
 	{
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		_0024XK = m_owner._0024lAC();
+		_0024XK = m_owner._0024hfC();
 		return true;
 	}
 
-	public Fix64 _0024pdC()
+	public Fix64 _0024KHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_HpMax_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_HpMax_F);
 	}
 
-	public Fix64 _0024PdC()
+	public Fix64 _0024lHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_Attack_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_Attack_F);
 	}
 
-	public Fix64 _0024qdC()
+	public Fix64 _0024LHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_Spirit_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_Spirit_F);
 	}
 
-	public Fix64 _0024QdC()
+	public Fix64 _0024mHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_Speed_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_Speed_F);
 	}
 
-	public Fix64 _0024rdC()
+	public Fix64 _0024MHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_DodgeRate_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_DodgeRate_F);
 	}
 
-	public Fix64 _0024RdC()
+	public Fix64 _0024nHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_PhysicDefend_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_PhysicDefend_F);
 	}
 
-	public Fix64 _0024sdC()
+	public Fix64 _0024NHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_PhysicDamageSub_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_PhysicDamageSub_F);
 	}
 
-	public Fix64 _0024SdC()
+	public Fix64 _0024oHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_MagicDefend_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_MagicDefend_F);
 	}
 
-	public Fix64 _0024tdC()
+	public Fix64 _0024OHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_MagicDamageSub_F);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_MagicDamageSub_F);
 	}
 
-	public Fix64 _0024TdC()
+	public Fix64 _0024pHC()
 	{
 		return Fix64.Zero;
 	}
 
-	public Fix64 _0024udC()
+	public Fix64 _0024PHC()
 	{
 		return Fix64.Zero;
+	}
+
+	public Fix64 _0024hw()
+	{
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_CriticalRateBase_S);
+	}
+
+	public Fix64 _0024qHC()
+	{
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_CriticalRate_F);
 	}
 
 	public Fix64 _0024Hw()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_CriticalRateBase_S);
+		return _0024XK._0024qFC(PropertiesId.PropertiesId_MovePointMax_F);
 	}
 
-	public Fix64 _0024UdC()
+	public Fix64 _0024QHC()
 	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_CriticalRate_F);
-	}
-
-	public Fix64 _0024iw()
-	{
-		return _0024XK._0024ubC(PropertiesId.PropertiesId_MovePointMax_F);
-	}
-
-	public Fix64 _0024vdC()
-	{
-		Fix64 fix = _0024iw() + _0024XK._0024ubC(PropertiesId.PropertiesId_MovePointBonus_D);
-		Fix64 fix2 = _0024XK._0024ubC(PropertiesId.PropertiesId_MovePointMax_D);
+		Fix64 fix = _0024Hw() + _0024XK._0024qFC(PropertiesId.PropertiesId_MovePointBonus_D);
+		Fix64 fix2 = _0024XK._0024qFC(PropertiesId.PropertiesId_MovePointMax_D);
 		if (fix2 == Fix64.Zero)
 		{
 			return fix;
@@ -103,28 +103,28 @@ public class BattleActorCompPlainPropertiesEntry : BattleActorCompBase, IBattleA
 		return Fix64.Min(fix2, fix);
 	}
 
-	public Fix64 _0024VdC()
+	public Fix64 _0024rHC()
 	{
-		return _0024iw();
+		return _0024Hw();
 	}
 
-	public int _0024wdC()
+	public int _0024RHC()
 	{
-		return (int)(long)_0024XK._0024ubC(PropertiesId.PropertiesId_AdditionalCommonSkillSelectRange_D);
+		return (int)(long)_0024XK._0024qFC(PropertiesId.PropertiesId_AdditionalCommonSkillSelectRange_D);
 	}
 
-	public int _0024WdC()
+	public int _0024sHC()
 	{
-		return (int)(long)_0024XK._0024ubC(PropertiesId.PropertiesId_AdditionalSkillSelectRange_D);
+		return (int)(long)_0024XK._0024qFC(PropertiesId.PropertiesId_AdditionalSkillSelectRange_D);
 	}
 
-	public int _0024xdC()
+	public int _0024SHC()
 	{
-		return (int)(long)_0024XK._0024ubC(PropertiesId.PropertiesId_AdditionalSkillEffectRange_D);
+		return (int)(long)_0024XK._0024qFC(PropertiesId.PropertiesId_AdditionalSkillEffectRange_D);
 	}
 
-	public Fix64 _0024XdC(PropertiesId _1)
+	public Fix64 _0024tHC(PropertiesId _1)
 	{
-		return _0024XK._0024ubC(_1);
+		return _0024XK._0024qFC(_1);
 	}
 }

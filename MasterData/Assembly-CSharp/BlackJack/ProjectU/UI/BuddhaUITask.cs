@@ -74,7 +74,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 	{
 		get
 		{
-			if (m_lastUserId == GameStaticVar.gamePlayer._0024PeD())
+			if (m_lastUserId == GameStaticVar.gamePlayer._0024ojD())
 			{
 				return m_lastChallengLevel;
 			}
@@ -83,7 +83,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		set
 		{
 			m_lastChallengLevel = value;
-			m_lastUserId = GameStaticVar.gamePlayer._0024PeD();
+			m_lastUserId = GameStaticVar.gamePlayer._0024ojD();
 		}
 	}
 
@@ -101,7 +101,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 	public static void StartTaskFromActivity(int _1, UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
 	{
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
-		int num = (OperateActivityUIUtil.IsValidActivity(activityInfo) ? ((activityInfo._0024ECe().OperationalActivityParms != null && activityInfo._0024ECe().OperationalActivityParms.Count > 0) ? activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1 : 0) : 0);
+		int num = (OperateActivityUIUtil.IsValidActivity(activityInfo) ? ((activityInfo._0024QIe().OperationalActivityParms != null && activityInfo._0024QIe().OperationalActivityParms.Count > 0) ? activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1 : 0) : 0);
 		if (num <= 0)
 		{
 			Debug.LogError($"浮屠城 StartTaskFromActivity 运营活动没开或者运营活动没有配置浮屠城ID, activityId={_1},buddhaId={num}");
@@ -145,13 +145,13 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnStop();
 	}
 
@@ -235,7 +235,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 	private void InitPipeline(UIIntent _1)
 	{
 		UIIntentCustom obj = _1 as UIIntentCustom;
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		int structParam = obj.GetStructParam<int>(m_sLevel);
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(structParam);
 		if (configDataBuddhaAffixLevelInfo == null)
@@ -293,7 +293,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 			int dailyLevelId = BuddhaUIUtil.GetDailyLevelId(m_curLevelInfo.BuddhaId);
 			if (dailyLevelId <= 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NoDailyLevel));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoDailyLevel));
 				return;
 			}
 			Debug.Log("buddha OnDaliyBtnClick dailyId=" + dailyLevelId);
@@ -362,7 +362,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			if (!projectUPlayerContext.GamePlayer._0024bDD(m_curLevelInfo.Energy))
+			if (!projectUPlayerContext.GamePlayer._0024ZiD(m_curLevelInfo.Energy))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(2005);
 				return;
@@ -426,9 +426,9 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 			}
 			bool flag = configDataBuddhaAffixLevelInfo.UnlockMaxScore <= BuddhaUIUtil.GetLevelHighestDifficultyScore(prevChallengeLevelId);
 			int unlockMaxScore = configDataBuddhaAffixLevelInfo.UnlockMaxScore;
-			if (!((projectUPlayerContext.GamePlayer._0024VdD() >= configDataBuddhaAffixLevelInfo.MinLevel) | flag))
+			if (!((projectUPlayerContext.GamePlayer._0024uiD() >= configDataBuddhaAffixLevelInfo.MinLevel) | flag))
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuddhaTips4), configDataBuddhaAffixLevelInfo.MinLevel, unlockMaxScore));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuddhaTips4), configDataBuddhaAffixLevelInfo.MinLevel, unlockMaxScore));
 				return;
 			}
 			m_currPipeLineCtx.SetUpdateMask(2);
@@ -570,9 +570,9 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId))
+		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId))
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId);
 			return true;
 		}
 		return false;

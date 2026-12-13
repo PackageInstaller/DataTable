@@ -12,7 +12,7 @@ public static class ConfigDataMultiDropInfoReflection
 
 	static ConfigDataMultiDropInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch1Db25maWdEYXRhTXVsdGlEcm9wSW5mby5wcm90bxIUQmxhY2tKYWNrLkNv\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\n            bmUucHJvdG8iSgoXQ29uZmlnRGF0YU11bHRpRHJvcEluZm8SCgoCSUQYAiAB\n            KAUSEQoJRGF5T2ZXZWVrGAMgAygFEhAKCERyb3BSYXRlGAQgASgFYgZwcm90\n            bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch1Db25maWdEYXRhTXVsdGlEcm9wSW5mby5wcm90bxIUQmxhY2tKYWNrLkNv\r\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\r\n            bmUucHJvdG8iSgoXQ29uZmlnRGF0YU11bHRpRHJvcEluZm8SCgoCSUQYAiAB\r\n            KAUSEQoJRGF5T2ZXZWVrGAMgAygFEhAKCERyb3BSYXRlGAQgASgFYgZwcm90\r\n            bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

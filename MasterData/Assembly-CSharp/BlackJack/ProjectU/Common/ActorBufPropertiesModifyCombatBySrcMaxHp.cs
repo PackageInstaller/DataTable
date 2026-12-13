@@ -16,19 +16,19 @@ public class ActorBufPropertiesModifyCombatBySrcMaxHp : ActorBufPropertiesModify
 		_0024YI = new Fix64(m_confInfo.FuncParams.get_Item(2));
 	}
 
-	protected override PropertiesId _0024hhC()
+	protected override PropertiesId _0024DLC()
 	{
 		PropertiesId propertiesId = (PropertiesId)m_confInfo.FuncParams.get_Item(1);
 		if (PropertiesHelper.Instance.GetPropertiesInfoById(propertiesId).Algorithm != PropertiesALG.PropertiesALG_Add)
 		{
-			DebugUtility._0024Pdb("ActorBufPropertiesModifyCombatBySrcMaxHp bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
+			DebugUtility._0024rdb("ActorBufPropertiesModifyCombatBySrcMaxHp bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
 		}
 		return propertiesId;
 	}
 
-	protected override Fix64 _0024HhC()
+	protected override Fix64 _0024eLC()
 	{
-		Fix64 fix = (Fix64)m_srcActorChar._0024dBC() / _0024yI;
+		Fix64 fix = (Fix64)m_srcActorChar._0024zFC() / _0024yI;
 		if (fix > _0024YI)
 		{
 			return _0024YI;

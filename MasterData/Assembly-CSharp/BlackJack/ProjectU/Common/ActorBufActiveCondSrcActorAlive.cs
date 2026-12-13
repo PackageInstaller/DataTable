@@ -9,14 +9,14 @@ public class ActorBufActiveCondSrcActorAlive : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024bl();
 		if (battleActorChar != null)
 		{
 			if (m_conf.CondParam1 == 1)
 			{
-				return !battleActorChar._0024QbC();
+				return !battleActorChar._0024MFC();
 			}
 			return true;
 		}

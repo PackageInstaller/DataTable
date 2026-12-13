@@ -33,7 +33,7 @@ public class GDTribulationRankRewardItemController : ScrollItemBaseUIController
 		if (text == "Common")
 		{
 			string empty = string.Empty;
-			empty = ((_1.RankRange.Count <= 1 || _1.RankRange.Contains(-1)) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotInRank) : (_1.RankRange.get_Item(0) + "-" + _1.RankRange.get_Item(1)));
+			empty = ((_1.RankRange.Count <= 1 || _1.RankRange.Contains(-1)) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank) : (_1.RankRange.get_Item(0) + "-" + _1.RankRange.get_Item(1)));
 			m_numTxt.text = empty;
 		}
 		m_numCtrl.SetToUIStateExtra(text);

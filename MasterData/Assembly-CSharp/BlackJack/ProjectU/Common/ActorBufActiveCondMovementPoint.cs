@@ -18,26 +18,26 @@ public class ActorBufActiveCondMovementPoint : ActorBufActiveCondBase
 		_0024vG = _1.CondParam3;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		int num = battleActorChar._0024dEC();
+		int num = battleActorChar._0024zIC();
 		if (_0024UG == 2)
 		{
-			num = battleActorChar._0024eEC();
+			num = battleActorChar._0024ajC();
 		}
 		else if (_0024UG == 3)
 		{
-			num = battleActorChar._0024hEC();
+			num = battleActorChar._0024djC();
 		}
 		else if (_0024UG == 4)
 		{
-			num = battleActorChar._0024DEC();
+			num = battleActorChar._0024ZIC();
 		}
-		if (battleActorChar._0024iEC(battleActorChar._0024QeC()) && (_0024wj() == 6001 || _0024wj() == 6007 || _0024wj() == 6008) && battleActorChar._0024KbC() is BattleTeamPlayer battleTeamPlayer)
+		if (battleActorChar._0024ejC(battleActorChar._0024MIC()) && (_0024wj() == 6001 || _0024wj() == 6007 || _0024wj() == 6008) && battleActorChar._0024GFC() is BattleTeamPlayer battleTeamPlayer)
 		{
-			string text = battleTeamPlayer._0024IIA();
-			DebugUtility._0024Odb("PROU-266695 MovementPoint Check, actorId:{0}, count:{1}, m_comparept:{2}, pos:{3}, playerCtx:{4}, condId:{5} ownerBuf={6}", battleActorChar._0024EbC(), num, _0024vG, battleActorChar._0024WbC(), text, _0024wj(), _1._0024wK());
+			string text = battleTeamPlayer._0024EIA();
+			DebugUtility._0024qdb("PROU-266695 MovementPoint Check, actorId:{0}, count:{1}, m_comparept:{2}, pos:{3}, playerCtx:{4}, condId:{5} ownerBuf={6}", battleActorChar._0024AFC(), num, _0024vG, battleActorChar._0024SFC(), text, _0024wj(), _1._0024wK());
 		}
 		return _0024uG switch
 		{

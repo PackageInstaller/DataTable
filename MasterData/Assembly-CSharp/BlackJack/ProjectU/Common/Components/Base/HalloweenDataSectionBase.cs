@@ -8,7 +8,7 @@ public class HalloweenDataSectionBase : DataSection
 
 	public HashSet<int> CompletedLevelIds = new HashSet<int>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Halloween;
 	}

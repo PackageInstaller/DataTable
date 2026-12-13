@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class ULRBoxInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024WTA;
+	private DateTime _0024NVA;
 
 	[CompilerGenerated]
-	private bool _0024xTA;
+	private bool _0024oVA;
 
 	[CompilerGenerated]
-	private ConfigDataULRBoxInfo _0024XTA;
+	private ConfigDataULRBoxInfo _0024OVA;
 
 	public int BoxId => BoxConf.ID;
 
@@ -22,12 +22,12 @@ public class ULRBoxInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WTA;
+			return _0024NVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WTA = value;
+			_0024NVA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class ULRBoxInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xTA;
+			return _0024oVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xTA = value;
+			_0024oVA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class ULRBoxInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XTA;
+			return _0024OVA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024XTA = value;
+			_0024OVA = value;
 		}
 	}
 
@@ -66,14 +66,14 @@ public class ULRBoxInfo
 		ULRVersion = _1;
 	}
 
-	public int _0024PMb()
+	public int _0024tMb()
 	{
 		return BoxConf.GetRelatedUnrealSeaSetting();
 	}
 
-	public int _0024qMb()
+	public int _0024TMb()
 	{
-		int num = _0024PMb();
+		int num = _0024tMb();
 		if (num <= 0)
 		{
 			return 0;
@@ -81,7 +81,7 @@ public class ULRBoxInfo
 		return ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(num)?.ActivityID ?? 0;
 	}
 
-	public ConfigDataULRBoxOtherInfo _0024QMb()
+	public ConfigDataULRBoxOtherInfo _0024uMb()
 	{
 		if (BoxConf.OtherIds.Count != 2)
 		{

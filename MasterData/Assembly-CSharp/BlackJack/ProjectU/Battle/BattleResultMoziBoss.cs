@@ -12,7 +12,7 @@ public class BattleResultMoziBoss : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_bossBattleId = GameStaticVar.gamePlayer._0024Gfd(0);
+		m_bossBattleId = GameStaticVar.gamePlayer._0024IJd(0);
 	}
 
 	protected override bool IsLevelCompleted()

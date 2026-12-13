@@ -104,7 +104,7 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string BackgroundStoryStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataTearlessGateHandbookSeriesInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string BackgroundStory => ConfigDataUtils._0024kGb(BackgroundStoryStrKey);
+	public string BackgroundStory => ConfigDataUtils._0024MGb(BackgroundStoryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateHandbookSeriesInfo()

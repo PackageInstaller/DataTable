@@ -13,14 +13,14 @@ public static class NewBossChallengeUtils
 	{
 		if (!IsNewBossChallengeOpen(_1: false))
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_DAILY, 0);
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_REWARD, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_DAILY, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_REWARD, 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_DAILY, (!IsEnterEntry()) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_DAILY, (!IsEnterEntry()) ? 1 : 0);
 			int rewardCount = GetRewardCount();
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_REWARD, rewardCount);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_NEWBOSSCHALLENGE_REWARD, rewardCount);
 		}
 	}
 
@@ -30,14 +30,14 @@ public static class NewBossChallengeUtils
 		{
 			return 0;
 		}
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_GlobalBossChallengeEx);
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_GlobalBossChallengeEx);
 		int num = 0;
-		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(GameStaticVar.gamePlayer._0024spd());
+		ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(GameStaticVar.gamePlayer._0024wTd());
 		if (configDataBossChallengeExEntryInfo != null)
 		{
 			foreach (ILBGamePlayerProcessingMissionBase item in enumerable)
 			{
-				if (item._0024hBe() && configDataBossChallengeExEntryInfo.MissionList.Contains(item._0024GBe()))
+				if (item._0024tHe() && configDataBossChallengeExEntryInfo.MissionList.Contains(item._0024SHe()))
 				{
 					num++;
 				}
@@ -48,25 +48,25 @@ public static class NewBossChallengeUtils
 
 	private static bool IsEnterEntry()
 	{
-		int num = GameStaticVar.gamePlayer._0024spd();
+		int num = GameStaticVar.gamePlayer._0024wTd();
 		int  = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_BossChallengeExBattle, num, out );
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BossChallengeExBattle, num, out );
 		return  != 0;
 	}
 
 	public static void EnterEntry()
 	{
-		int num = GameStaticVar.gamePlayer._0024spd();
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_BossChallengeExBattle, num);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_BossChallengeExBattle, num, 1);
+		int num = GameStaticVar.gamePlayer._0024wTd();
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_BossChallengeExBattle, num);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BossChallengeExBattle, num, 1);
 	}
 
 	public static BossChallengeExEntryInfo GetBossChallengeEntryInfo()
 	{
-		int num = GameStaticVar.gamePlayer._0024spd();
+		int num = GameStaticVar.gamePlayer._0024wTd();
 		if (num != 0)
 		{
-			return GameStaticVar.gamePlayer._0024HfD(num);
+			return GameStaticVar.gamePlayer._0024gkD(num);
 		}
 		return null;
 	}
@@ -76,7 +76,7 @@ public static class NewBossChallengeUtils
 		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
 		if (configDataBossChallengeExLevelInfo != null)
 		{
-			return GameStaticVar.gamePlayer._0024HfD(configDataBossChallengeExLevelInfo.EntryId);
+			return GameStaticVar.gamePlayer._0024gkD(configDataBossChallengeExLevelInfo.EntryId);
 		}
 		return null;
 	}
@@ -94,15 +94,15 @@ public static class NewBossChallengeUtils
 
 	public static bool AcitivityOpenBeforeReward(OperationalActivityType _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_BossChallengeEx);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BossChallengeEx);
 		if (iLBOperationalActivityBase == null)
 		{
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (currServerTime >= iLBOperationalActivityBase._0024fCe())
+		if (currServerTime >= iLBOperationalActivityBase._0024rIe())
 		{
-			return currServerTime < iLBOperationalActivityBase._0024GCe();
+			return currServerTime < iLBOperationalActivityBase._0024SIe();
 		}
 		return false;
 	}
@@ -113,7 +113,7 @@ public static class NewBossChallengeUtils
 		{
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_BossChallengeEx);
+		GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BossChallengeEx);
 		GameStaticVar.playerContext.GetCurrServerTime();
 		if (!AcitivityOpenBeforeReward(OperationalActivityType.OperationalActivityType_BossChallengeEx))
 		{
@@ -139,10 +139,10 @@ public static class NewBossChallengeUtils
 					}
 				}
 				Debug.LogWarning("Activity not open !!!!");
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen);
 				if (dateTime != DateTime.MinValue)
 				{
-					text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BOSSChallengeUnlock), dateTime.Month, dateTime.Day);
+					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BOSSChallengeUnlock), dateTime.Month, dateTime.Day);
 				}
 				TipWindowUITask.ShowTipWindow(text);
 			}

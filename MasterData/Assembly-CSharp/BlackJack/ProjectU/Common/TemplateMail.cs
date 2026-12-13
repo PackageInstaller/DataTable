@@ -11,19 +11,19 @@ public class TemplateMail : Mail
 	public List<string> ContentParams = new List<string>();
 
 	[CompilerGenerated]
-	private ConfigDataMailInfo _0024MJA;
+	private ConfigDataMailInfo _0024PJA;
 
 	public ConfigDataMailInfo Config
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024MJA;
+			return _0024PJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MJA = value;
+			_0024PJA = value;
 		}
 	}
 
@@ -47,17 +47,17 @@ public class TemplateMail : Mail
 		}
 	}
 
-	public override string _0024pdd()
+	public override string _0024rHd()
 	{
 		return Config.Title;
 	}
 
-	public override TimeSpan _0024Pdd(DateTime _1)
+	public override TimeSpan _0024RHd(DateTime _1)
 	{
-		return _0024ljb(_1, Config.ExpiredTime, Config.ReadExpiredTime, Config.GotDeleted);
+		return _0024Njb(_1, Config.ExpiredTime, Config.ReadExpiredTime, Config.GotDeleted);
 	}
 
-	public override bool _0024Odd()
+	public override bool _0024QHd()
 	{
 		if (Config != null)
 		{
@@ -66,7 +66,7 @@ public class TemplateMail : Mail
 		return false;
 	}
 
-	public override List<ItemInfo> _0024qdd()
+	public override List<ItemInfo> _0024sHd()
 	{
 		if (Config != null && Config.Attachments.Count > 0)
 		{
@@ -75,7 +75,7 @@ public class TemplateMail : Mail
 		return null;
 	}
 
-	public override string _0024Qdd()
+	public override string _0024SHd()
 	{
 		if (ContentParams != null && ContentParams.Count > 0)
 		{
@@ -84,22 +84,22 @@ public class TemplateMail : Mail
 		return Config.Content;
 	}
 
-	public override bool _0024rdd()
+	public override bool _0024tHd()
 	{
 		return Config.GotDeleted;
 	}
 
-	public override int _0024Rdd()
+	public override int _0024THd()
 	{
 		return Config.ID;
 	}
 
-	public override GameFunctionType _0024sdd()
+	public override GameFunctionType _0024uHd()
 	{
 		return Config.JumpFuncType;
 	}
 
-	public override Mail _0024Sdd()
+	public override Mail _0024UHd()
 	{
 		TemplateMail templateMail = new TemplateMail(Config.ID, ContentParams);
 		templateMail.MailType = MailType;
@@ -108,7 +108,7 @@ public class TemplateMail : Mail
 		templateMail.SendTime = SendTime;
 		templateMail.ReadTime = ReadTime;
 		templateMail.TargetTypeId = TargetTypeId;
-		templateMail._0024mjb(_0024Mjb());
+		templateMail._0024Ojb(_0024pjb());
 		return templateMail;
 	}
 }

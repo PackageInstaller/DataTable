@@ -53,8 +53,8 @@ public class UnrealSeaShenMoLevelItemUIController : UIControllerBase
 
 	public void UpdateItem(int _1)
 	{
-		bool flag = !GameStaticVar.gamePlayer._0024yTD(m_activityId, m_unrealSeaId, out var _);
-		bool flag2 = GameStaticVar.gamePlayer._0024xTD(m_unrealSeaId);
+		bool flag = !GameStaticVar.gamePlayer._0024PzD(m_activityId, m_unrealSeaId, out var _);
+		bool flag2 = GameStaticVar.gamePlayer._0024OzD(m_unrealSeaId);
 		bool flag3 = _1 == m_unrealSeaId;
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;

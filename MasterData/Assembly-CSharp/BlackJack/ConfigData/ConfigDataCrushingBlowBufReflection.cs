@@ -12,7 +12,7 @@ public static class ConfigDataCrushingBlowBufReflection
 
 	static ConfigDataCrushingBlowBufReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch9Db25maWdEYXRhQ3J1c2hpbmdCbG93QnVmLnByb3RvEhRCbGFja0phY2su\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\n            ZmluZS5wcm90byJKChlDb25maWdEYXRhQ3J1c2hpbmdCbG93QnVmEgoKAklE\n            GAIgASgFEhEKCUxldmVsRGlmZhgDIAEoBRIOCgZCdWZmSUQYBCABKAViBnBy\n            b3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch9Db25maWdEYXRhQ3J1c2hpbmdCbG93QnVmLnByb3RvEhRCbGFja0phY2su\r\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\r\n            ZmluZS5wcm90byJKChlDb25maWdEYXRhQ3J1c2hpbmdCbG93QnVmEgoKAklE\r\n            GAIgASgFEhEKCUxldmVsRGlmZhgDIAEoBRIOCgZCdWZmSUQYBCABKAViBnBy\r\n            b3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

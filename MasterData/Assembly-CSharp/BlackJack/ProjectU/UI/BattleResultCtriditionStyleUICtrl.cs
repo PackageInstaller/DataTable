@@ -38,12 +38,12 @@ public class BattleResultCtriditionStyleUICtrl : BattleResultProcessUIController
 	public void UpdateView(BattleResultDataCollection _1)
 	{
 		m_canStart = true;
-		CTriditionalStyleStatisticsInfo cTriditionalStyleStatisticsInfo = Singleton<BattleManager>.Instance.mainBattle._0024eyC().m_cTriditionalStyleStatisticsInfo;
+		CTriditionalStyleStatisticsInfo cTriditionalStyleStatisticsInfo = Singleton<BattleManager>.Instance.mainBattle._0024gCd().m_cTriditionalStyleStatisticsInfo;
 		if (cTriditionalStyleStatisticsInfo != null)
 		{
 			m_scoreText.SetTextSafely(cTriditionalStyleStatisticsInfo.TotalScore);
 			m_completeText.SetTextSafely(cTriditionalStyleStatisticsInfo.TotalWave);
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_OldRegionTip2);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip2);
 			format = string.Format(format, cTriditionalStyleStatisticsInfo.ExploreLevel);
 			m_levelText.SetTextSafely(format);
 			m_weaponText.SetTextSafely(cTriditionalStyleStatisticsInfo.WeaponBufNum);

@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IXiyouDataContainer : IXiyouDataContainerBase
 {
-	void _0024TaD(XiyouGameRecordInfo _1);
+	void _0024sfD(XiyouGameRecordInfo _1);
 }

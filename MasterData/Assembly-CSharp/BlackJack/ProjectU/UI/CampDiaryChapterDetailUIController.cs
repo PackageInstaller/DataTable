@@ -82,11 +82,11 @@ public class CampDiaryChapterDetailUIController : UIControllerBase
 		m_panelState.SetToUIStateExtra("Chapter");
 		m_curMode = DiaryUIMode.Chapter;
 		m_chapterConf = _1;
-		string text = ConfigDataUtils._0024kGb(m_chapterConf.DetailDescStrKey);
-		text = text.Replace("{username}", m_playerContext.GamePlayer._0024UdD());
+		string text = ConfigDataUtils._0024MGb(m_chapterConf.DetailDescStrKey);
+		text = text.Replace("{username}", m_playerContext.GamePlayer._0024tiD());
 		m_chapterStartInfoText.text = text;
-		text = ConfigDataUtils._0024kGb(m_chapterConf.EndDescStrKey);
-		text = text.Replace("{username}", m_playerContext.GamePlayer._0024UdD());
+		text = ConfigDataUtils._0024MGb(m_chapterConf.EndDescStrKey);
+		text = text.Replace("{username}", m_playerContext.GamePlayer._0024tiD());
 		m_endInfoText.text = text;
 		ShowChapterReward();
 		ShowChapterList();
@@ -130,7 +130,7 @@ public class CampDiaryChapterDetailUIController : UIControllerBase
 			if (CampDiaryUtils.CanShowChapterList(item))
 			{
 				m_chapterItemPool.Allocate(out ).ShowChapterItem(item, m_chapterConf, ++num);
-				if (m_playerContext.GamePlayer._0024LrD(item.ID))
+				if (m_playerContext.GamePlayer._0024dWD(item.ID))
 				{
 					num2++;
 				}
@@ -142,8 +142,8 @@ public class CampDiaryChapterDetailUIController : UIControllerBase
 	private void ShowChapterReward()
 	{
 		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024prD(m_chapterConf.ID, out );
-		if (m_playerContext.GamePlayer._0024qrD(m_chapterConf.ID))
+		bool flag = m_playerContext.GamePlayer._0024GWD(m_chapterConf.ID, out );
+		if (m_playerContext.GamePlayer._0024HWD(m_chapterConf.ID))
 		{
 			m_rewardGroup.SetToUIStateExtra("ChapterInfo");
 		}

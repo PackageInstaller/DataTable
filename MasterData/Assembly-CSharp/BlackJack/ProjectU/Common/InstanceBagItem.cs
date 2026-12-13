@@ -20,7 +20,7 @@ public class InstanceBagItem : BagItem
 		IsLocked = false;
 	}
 
-	public override BagItem _0024bCd()
+	public override BagItem _0024dhd()
 	{
 		return new InstanceBagItem(m_type, m_itemId, InstanceId);
 	}
@@ -55,7 +55,7 @@ public class InstanceBagItem : BagItem
 		return base.GetHashCode();
 	}
 
-	public virtual string _0024BCd(Dictionary<string, object> _1 = null)
+	public virtual string _0024Dhd(Dictionary<string, object> _1 = null)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("realid", (object)InstanceId);

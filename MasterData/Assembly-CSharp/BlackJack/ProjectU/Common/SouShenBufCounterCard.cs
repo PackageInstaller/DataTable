@@ -9,32 +9,32 @@ public class SouShenBufCounterCard : SouShenBufBase
 	{
 	}
 
-	public override void _0024TQC()
+	public override void _0024wvC()
 	{
-		m_env._0024gsC((ControllerId controllerId, BattleSouShenCard battleSouShenCard) =>
+		m_env._0024IWC((ControllerId controllerId, BattleSouShenCard battleSouShenCard) =>
 		{
 			// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-			if (m_env._0024FsC() != controllerId && battleSouShenCard._0024oLA() == _0024NJA())
+			if (m_env._0024iWC() != controllerId && battleSouShenCard._0024SLA() == _0024sJA())
 			{
-				m_env._0024GsC(_0024nJA);
+				m_env._0024jWC(_0024RJA);
 				return true;
 			}
 			return false;
 		});
 	}
 
-	public bool _0024nJA(ControllerId _1, BattleSouShenCard _1)
+	public bool _0024RJA(ControllerId _1, BattleSouShenCard _1)
 	{
 		// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-		if (m_env._0024FsC() != _1 && _1._0024oLA() == _0024NJA())
+		if (m_env._0024iWC() != _1 && _1._0024SLA() == _0024sJA())
 		{
-			m_env._0024GsC(_0024nJA);
+			m_env._0024jWC(_0024RJA);
 			return true;
 		}
 		return false;
 	}
 
-	private SouShenCardType _0024NJA()
+	private SouShenCardType _0024sJA()
 	{
 		return (SouShenCardType)m_conf.P1;
 	}

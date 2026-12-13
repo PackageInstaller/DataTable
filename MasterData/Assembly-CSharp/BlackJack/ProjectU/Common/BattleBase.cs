@@ -23,12 +23,12 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		public bool m_actionEnd;
 	}
 
-	private int? _0024dv;
+	private int? _0024Gv;
 
 	[CompilerGenerated]
-	private Action _0024Dv;
+	private Action _0024hv;
 
-	private readonly List<BattleActorChar> _0024ev = new List<BattleActorChar>(50);
+	private readonly List<BattleActorChar> _0024Hv = new List<BattleActorChar>(50);
 
 	protected bool m_started;
 
@@ -140,15 +140,15 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 
 	protected BattleType m_battleType;
 
-	private BattleTrace _0024Ev;
+	private BattleTrace _0024iv;
 
-	private readonly ListPool<BattleGrid> _0024fv = new ListPool<BattleGrid>();
+	private readonly ListPool<BattleGrid> _0024Iv = new ListPool<BattleGrid>();
 
-	private readonly ListPool<BattleActorBase> _0024Fv = new ListPool<BattleActorBase>();
+	private readonly ListPool<BattleActorBase> _0024jv = new ListPool<BattleActorBase>();
 
-	private readonly ListPool<BattleActorChar> _0024gv = new ListPool<BattleActorChar>();
+	private readonly ListPool<BattleActorChar> _0024Jv = new ListPool<BattleActorChar>();
 
-	private readonly IPropertiesCalculaterPool _0024Gv;
+	private readonly IPropertiesCalculaterPool _0024kv;
 
 	public List<int> m_attackCampInitBattleAssist = new List<int>();
 
@@ -160,43 +160,43 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 
 	protected long m_startTime;
 
-	private readonly List<string> _0024hv = new List<string>();
+	private readonly List<string> _0024Kv = new List<string>();
 
 	protected uint m_teamVoteTimeout;
 
 	protected uint m_teamVoteCD;
 
-	private int _0024Hv;
+	private int _0024lv;
 
-	private readonly List<TriggerGridObjectsOnStayContext> _0024iv = new List<TriggerGridObjectsOnStayContext>();
+	private readonly List<TriggerGridObjectsOnStayContext> _0024Lv = new List<TriggerGridObjectsOnStayContext>();
 
-	private bool _0024Iv;
+	private bool _0024mv;
 
 	public event Action EventBigBloodBossChanged
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024Dv;
+			Action action = _0024hv;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Dv, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024hv, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024Dv;
+			Action action = _0024hv;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Dv, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024hv, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -206,15 +206,15 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 	{
 		if (_1 == null)
 		{
-			_0024Gv = new PropertiesCalculater.PropertiesCalculaterPoolNoCache();
+			_0024kv = new PropertiesCalculater.PropertiesCalculaterPoolNoCache();
 		}
 		else
 		{
-			_0024Gv = _1;
+			_0024kv = _1;
 		}
 	}
 
-	public bool _0024YXC(BattleInitInfo _1)
+	public bool _0024ACd(BattleInitInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -248,46 +248,46 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		m_charId2HpRemainPercent = new Dictionary<int, int>(_1.m_charId2HpRemainPercent);
 		m_actorId2HpRemainValue = new Dictionary<int, int>(_1.m_actorId2HpRemainValue);
 		m_charId2HpRemainValue = new Dictionary<int, int>(_1.m_charId2HpRemainValue);
-		if (!_0024zXC(_1))
+		if (!_0024bCd(_1))
 		{
 			return false;
 		}
-		return _0024ayC();
+		return _0024cCd();
 	}
 
-	protected virtual bool _0024zXC(BattleInitInfo _1)
+	protected virtual bool _0024bCd(BattleInitInfo _1)
 	{
 		m_compAgent = new BattleCompAgent(this);
 		m_compList.Add(m_compAgent);
-		m_compBasicCtx = _0024vXC(_1);
-		m_compController = _0024iyC();
+		m_compBasicCtx = _0024xcd(_1);
+		m_compController = _0024kCd();
 		m_compProcessQueue = new BattleCompProcessQueue(this);
-		m_compMap = _0024MwA();
-		m_compActorContainer4Actor = _0024HyC();
-		m_compFormationSetup = _0024VXC();
-		m_compCutscene = _0024nwA();
-		m_compEventTrigger = _0024NwA();
-		m_compEventPipe = _0024IyC();
-		m_compFight = _0024wXC();
-		m_compRule = _0024xXC();
-		m_compReferee = _0024jyC();
-		m_compRecord = _0024owA();
-		m_compSceneActionHandler = _0024JyC();
-		m_compEventDispatcher = _0024kyC();
-		m_compChoose = _0024KyC();
-		m_compAchievement = _0024lyC();
-		m_compStat = _0024pwA();
-		m_compTreasureBox = _0024OwA();
-		m_compAssist = _0024PwA();
-		m_compParticularBufProvider = _0024LyC();
-		m_compPlayerEnv = _0024myC();
-		m_compTeamVote = _0024qwA();
-		m_compCondBuf = _0024QwA();
-		m_compBanPick = _0024MyC(_1);
-		m_compHpInherit = _0024rwA();
-		m_compFaBao = _0024WXC();
-		m_compStore = _0024RwA();
-		m_compMoralPoint = _0024swA();
+		m_compMap = _0024owA();
+		m_compActorContainer4Actor = _0024JCd();
+		m_compFormationSetup = _0024Xcd();
+		m_compCutscene = _0024OwA();
+		m_compEventTrigger = _0024pwA();
+		m_compEventPipe = _0024KCd();
+		m_compFight = _0024ycd();
+		m_compRule = _0024zcd();
+		m_compReferee = _0024lCd();
+		m_compRecord = _0024PwA();
+		m_compSceneActionHandler = _0024LCd();
+		m_compEventDispatcher = _0024mCd();
+		m_compChoose = _0024MCd();
+		m_compAchievement = _0024nCd();
+		m_compStat = _0024QwA();
+		m_compTreasureBox = _0024qwA();
+		m_compAssist = _0024rwA();
+		m_compParticularBufProvider = _0024NCd();
+		m_compPlayerEnv = _0024oCd();
+		m_compTeamVote = _0024RwA();
+		m_compCondBuf = _0024swA();
+		m_compBanPick = _0024OCd(_1);
+		m_compHpInherit = _0024SwA();
+		m_compFaBao = _0024Ycd();
+		m_compStore = _0024twA();
+		m_compMoralPoint = _0024TwA();
 		m_compList.Add(m_compBasicCtx);
 		m_compList.Add(m_compController);
 		m_compList.Add(m_compProcessQueue);
@@ -320,28 +320,28 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		}
 		m_compList.Add(m_compStore);
 		m_compList.Add(m_compMoralPoint);
-		_0024ZXC();
+		_0024BCd();
 		foreach (IBattleCompBase comp in m_compList)
 		{
-			if (comp != null && !comp._0024Fzc())
+			if (comp != null && !comp._0024BDC())
 			{
-				DebugUtility._0024Pdb("BattleComp Init Fail " + comp.GetType());
+				DebugUtility._0024rdb("BattleComp Init Fail " + comp.GetType());
 				return false;
 			}
 		}
 		return true;
 	}
 
-	protected virtual void _0024ZXC()
+	protected virtual void _0024BCd()
 	{
 	}
 
-	protected virtual bool _0024ayC()
+	protected virtual bool _0024cCd()
 	{
-		_0024AyC();
+		_0024CCd();
 		foreach (IBattleCompBase comp in m_compList)
 		{
-			if (!comp._0024FqC())
+			if (!comp._0024iUC())
 			{
 				return false;
 			}
@@ -349,11 +349,11 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	protected virtual void _0024AyC()
+	protected virtual void _0024CCd()
 	{
 	}
 
-	public virtual bool _0024byC(BattleRecord _1, bool _1, bool _1)
+	public virtual bool _0024dCd(BattleRecord _1, bool _1, bool _1)
 	{
 		if (_1 == null)
 		{
@@ -364,21 +364,21 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	public bool _0024LwA(BattleRecord _1, bool _1 = false, bool _1 = true, bool _1 = true, bool _1 = false)
+	public bool _0024nwA(BattleRecord _1, bool _1 = false, bool _1 = true, bool _1 = true, bool _1 = false)
 	{
 		if (_1 == null)
 		{
 			throw new ArgumentNullException("rebuildRecord");
 		}
-		m_compRebuild = _0024hyC(_1, _1, _1, _1, _1);
+		m_compRebuild = _0024jCd(_1, _1, _1, _1, _1);
 		m_compList.Add(m_compRebuild);
 		return true;
 	}
 
-	public virtual bool _0024ByC(bool _1)
+	public virtual bool _0024DCd(bool _1)
 	{
 		m_compViewSim4Server = new BattleCompViewSim4Server(this);
-		if (!m_compViewSim4Server._0024EXC(_1))
+		if (!m_compViewSim4Server._0024Gcd(_1))
 		{
 			return false;
 		}
@@ -386,26 +386,26 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	public void _0024cyC()
+	public void _0024eCd()
 	{
 		m_started = true;
 		foreach (IBattleCompBase comp in m_compList)
 		{
-			comp._0024gzc();
+			comp._0024cDC();
 		}
 	}
 
-	protected virtual bool _0024CyC()
+	protected virtual bool _0024ECd()
 	{
-		return m_compBasicCtx._0024Fzc();
+		return m_compBasicCtx._0024BDC();
 	}
 
-	protected virtual bool _0024dyC()
+	protected virtual bool _0024fCd()
 	{
-		return m_compFormationSetup._0024Fzc();
+		return m_compFormationSetup._0024BDC();
 	}
 
-	public void _0024DyC(uint _1)
+	public void _0024FCd(uint _1)
 	{
 		if (!m_started)
 		{
@@ -414,17 +414,17 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		m_battleDuration += _1;
 		foreach (IBattleCompBase comp in m_compList)
 		{
-			comp._0024Gzc(_1);
+			comp._0024CDC(_1);
 		}
 	}
 
-	public virtual BattleResultStatInfo _0024eyC()
+	public virtual BattleResultStatInfo _0024gCd()
 	{
 		BattleResultStatInfo battleResultStatInfo = new BattleResultStatInfo();
-		battleResultStatInfo.m_completedAchievementIds.AddRange(m_compAchievement._0024fXC());
-		battleResultStatInfo.m_gainedTreasureBoxIds.AddRange(m_compTreasureBox._0024lcd());
-		battleResultStatInfo.m_grade = m_compFight._0024hUC();
-		foreach (KeyValuePair<string, List<int>> item in m_compFormationSetup._0024SSC())
+		battleResultStatInfo.m_completedAchievementIds.AddRange(m_compAchievement._0024hcd());
+		battleResultStatInfo.m_gainedTreasureBoxIds.AddRange(m_compTreasureBox._0024nGd());
+		battleResultStatInfo.m_grade = m_compFight._0024jzC();
+		foreach (KeyValuePair<string, List<int>> item in m_compFormationSetup._0024vxC())
 		{
 			List<int> list = new List<int>();
 			foreach (int item2 in item.Value)
@@ -436,48 +436,48 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 			}
 			battleResultStatInfo.m_userId2FormationCharIds.Add(item.Key, list);
 		}
-		battleResultStatInfo.m_attackerKillEnemyList.AddRange(m_compStat._0024wBd());
-		battleResultStatInfo.m_userId2BattleStatistics = m_compStat._0024xBd();
-		battleResultStatInfo.m_npcCharId2BattleStatistics = m_compStat._0024XBd();
-		battleResultStatInfo.m_deadAttackerCharIds.AddRange(m_compStat._0024QBd(ControllerId.ControllerId_AttackPlayer0));
-		battleResultStatInfo.m_actionCount = BattleResultStatInfo._0024IEb(_0024mwA(), BattleTeamType.TeamA);
-		battleResultStatInfo.m_battleTurnCount = m_compFight._0024gUC() + 1;
+		battleResultStatInfo.m_attackerKillEnemyList.AddRange(m_compStat._0024ygd());
+		battleResultStatInfo.m_userId2BattleStatistics = m_compStat._0024zgd();
+		battleResultStatInfo.m_npcCharId2BattleStatistics = m_compStat._0024Zgd();
+		battleResultStatInfo.m_deadAttackerCharIds.AddRange(m_compStat._0024Sgd(ControllerId.ControllerId_AttackPlayer0));
+		battleResultStatInfo.m_actionCount = BattleResultStatInfo._0024kEb(_0024NwA(), BattleTeamType.TeamA);
+		battleResultStatInfo.m_battleTurnCount = m_compFight._0024izC() + 1;
 		battleResultStatInfo.m_battleSceneId = m_battleSceneInfo.ID;
-		battleResultStatInfo.m_actorHpRemainWhenBattleEndInfos.AddRange(m_compStat._0024Ecd());
-		battleResultStatInfo.m_statWithCondInfos = m_compStat._0024fcd();
-		battleResultStatInfo.m_sixXuanXuMaxBattleRate = m_compStat._0024YBd();
-		foreach (BattleTeamBase item3 in m_compActorContainer4Actor._0024hqC())
+		battleResultStatInfo.m_actorHpRemainWhenBattleEndInfos.AddRange(m_compStat._0024GGd());
+		battleResultStatInfo.m_statWithCondInfos = m_compStat._0024hGd();
+		battleResultStatInfo.m_sixXuanXuMaxBattleRate = m_compStat._0024AGd();
+		foreach (BattleTeamBase item3 in m_compActorContainer4Actor._0024JUC())
 		{
 			if (!(item3 is BattleTeamPlayer battleTeamPlayer))
 			{
 				continue;
 			}
-			string key = battleTeamPlayer._0024IIA();
-			ControllerId controllerId = battleTeamPlayer._0024rHA();
-			BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = _0024BqC(controllerId);
+			string key = battleTeamPlayer._0024EIA();
+			ControllerId controllerId = battleTeamPlayer._0024oHA();
+			BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = _0024eUC(controllerId);
 			if (battleActorSouShenMonsterRefiner == null)
 			{
 				continue;
 			}
 			PlayerSouShenCardStatistics playerSouShenCardStatistics = new PlayerSouShenCardStatistics();
-			playerSouShenCardStatistics.RemainLibCardCount = _0024ZQC(controllerId);
-			playerSouShenCardStatistics.MonsterRefinerId = battleActorSouShenMonsterRefiner._0024AHA();
-			playerSouShenCardStatistics.MonsterRefinerCharId = battleActorSouShenMonsterRefiner._0024QeC();
+			playerSouShenCardStatistics.RemainLibCardCount = _0024cVC(controllerId);
+			playerSouShenCardStatistics.MonsterRefinerId = battleActorSouShenMonsterRefiner._0024XhA();
+			playerSouShenCardStatistics.MonsterRefinerCharId = battleActorSouShenMonsterRefiner._0024MIC();
 			playerSouShenCardStatistics.MonsterRefinerHpPercent = battleActorSouShenMonsterRefiner.GetHpPercent();
-			playerSouShenCardStatistics.SkillId2Damage = m_compStat._0024acd(controllerId);
-			foreach (SouShenCardStat item4 in _0024CrC())
+			playerSouShenCardStatistics.SkillId2Damage = m_compStat._0024cGd(controllerId);
+			foreach (SouShenCardStat item4 in _0024fVC())
 			{
 				if (item4.ControllerId == controllerId)
 				{
 					playerSouShenCardStatistics.CardStats.Add(item4);
 				}
 			}
-			foreach (KeyValuePair<int, int> item5 in battleTeamPlayer._0024WiA())
+			foreach (KeyValuePair<int, int> item5 in battleTeamPlayer._0024tiA())
 			{
 				playerSouShenCardStatistics.TeammateAccBuffTotalLayerMap.set_Item(item5.Key, item5.Value);
 			}
-			BattleCamp battleCamp = battleTeamPlayer._0024QHA();
-			CampBattleStatistics campBattleStatistics = m_compStat._0024Dcd((int)battleCamp);
+			BattleCamp battleCamp = battleTeamPlayer._0024NHA();
+			CampBattleStatistics campBattleStatistics = m_compStat._0024FGd((int)battleCamp);
 			if (campBattleStatistics != null)
 			{
 				playerSouShenCardStatistics.MaxSummonActorExistCount = campBattleStatistics.MaxSummonActorExistCount;
@@ -487,119 +487,119 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 					playerSouShenCardStatistics.GuardAttackTriggerTimesOneTurn = Math.Max(item6.Value, playerSouShenCardStatistics.GuardAttackTriggerTimesOneTurn);
 				}
 				playerSouShenCardStatistics.CoDefendTriggerTimes = campBattleStatistics.GuardTriggerTimes;
-				playerSouShenCardStatistics.MonsterRefinerSpellUseCount = battleActorSouShenMonsterRefiner._0024dHA();
+				playerSouShenCardStatistics.MonsterRefinerSpellUseCount = battleActorSouShenMonsterRefiner._0024aHA();
 				playerSouShenCardStatistics.MillingCardCount = campBattleStatistics.MillingCardCount;
 			}
-			BattleActorDeadInfo battleActorDeadInfo = m_compStat._0024dcd(battleActorSouShenMonsterRefiner._0024QeC());
+			BattleActorDeadInfo battleActorDeadInfo = m_compStat._0024fGd(battleActorSouShenMonsterRefiner._0024MIC());
 			if (battleActorDeadInfo != null && battleActorDeadInfo.m_killSourceInfo != null)
 			{
 				playerSouShenCardStatistics.MonsterRefinerKillSourceInfo = battleActorDeadInfo.m_killSourceInfo;
 			}
-			foreach (BattleActorOnHitInfo item7 in m_compStat._0024Fcd())
+			foreach (BattleActorOnHitInfo item7 in m_compStat._0024HGd())
 			{
 				DamageInfo damageInfo = item7.m_damageInfo;
-				if (damageInfo.m_srcActor != null && damageInfo.m_srcActor._0024KbC()._0024rHA() == controllerId && damageInfo.m_damgeType == DamageInfo.DamageType.Absolute)
+				if (damageInfo.m_srcActor != null && damageInfo.m_srcActor._0024GFC()._0024oHA() == controllerId && damageInfo.m_damgeType == DamageInfo.DamageType.Absolute)
 				{
 					playerSouShenCardStatistics.TotalAbsoluteDamage += (ulong)damageInfo.m_damage;
 				}
 			}
-			foreach (BattleActorOnHealInfo item8 in m_compStat._0024gcd())
+			foreach (BattleActorOnHealInfo item8 in m_compStat._0024iGd())
 			{
 				HealInfo healInfo = item8.m_healInfo;
-				if (healInfo.m_srcActor != null && healInfo.m_srcActor._0024KbC()._0024rHA() == controllerId)
+				if (healInfo.m_srcActor != null && healInfo.m_srcActor._0024GFC()._0024oHA() == controllerId)
 				{
 					playerSouShenCardStatistics.TotalHeal += (ulong)healInfo.m_heal;
 				}
 			}
 			battleResultStatInfo.m_souShenCardStat.set_Item(key, playerSouShenCardStatistics);
 		}
-		foreach (BattleActorChar item9 in m_compActorContainer4Actor._0024NqC())
+		foreach (BattleActorChar item9 in m_compActorContainer4Actor._0024qUC())
 		{
-			battleResultStatInfo.m_actorSnapshotInfos.Add(item9._0024TbC());
+			battleResultStatInfo.m_actorSnapshotInfos.Add(item9._0024PFC());
 		}
 		return battleResultStatInfo;
 	}
 
-	public BattleTrace _0024EyC()
+	public BattleTrace _0024GCd()
 	{
-		return _0024Ev;
+		return _0024iv;
 	}
 
-	public void _0024fyC()
+	public void _0024hCd()
 	{
-		_0024Ev = new BattleTrace();
+		_0024iv = new BattleTrace();
 	}
 
-	public string _0024FyC()
+	public string _0024HCd()
 	{
-		return m_compFight._0024zUC();
+		return m_compFight._0024bZC();
 	}
 
-	public BattleRecord _0024mwA()
+	public BattleRecord _0024NwA()
 	{
-		return m_compRecord._0024VwC();
+		return m_compRecord._0024XAd();
 	}
 
-	public virtual bool _0024gyC()
+	public virtual bool _0024iCd()
 	{
 		return false;
 	}
 
-	public bool _0024GyC()
+	public bool _0024ICd()
 	{
 		return m_started;
 	}
 
-	public uint _0024yXC()
+	public uint _0024aCd()
 	{
 		return m_battleDuration;
 	}
 
-	protected virtual BattleCompRebuild _0024hyC(BattleRecord _1, bool _1, bool _1, bool _1, bool _1 = false)
+	protected virtual BattleCompRebuild _0024jCd(BattleRecord _1, bool _1, bool _1, bool _1, bool _1 = false)
 	{
 		return new BattleCompRebuild(this, _1, _1, _1, _1, _1);
 	}
 
-	protected virtual BattleCompBasicCtx _0024vXC(BattleInitInfo _1)
+	protected virtual BattleCompBasicCtx _0024xcd(BattleInitInfo _1)
 	{
 		return new BattleCompBasicCtx(this, m_battleSceneInfo, m_beginInfo, m_timeOutTolerance, m_ctxParams, _1.m_battleParamExts, m_skipPreCutScene, m_skipPostCutScene, m_battleType);
 	}
 
-	protected BattleCompMap _0024MwA()
+	protected BattleCompMap _0024owA()
 	{
 		return new BattleCompMap(this);
 	}
 
-	protected virtual BattleCompActorContainer _0024HyC()
+	protected virtual BattleCompActorContainer _0024JCd()
 	{
 		return new BattleCompActorContainer(this);
 	}
 
-	protected virtual BattleCompController _0024iyC()
+	protected virtual BattleCompController _0024kCd()
 	{
 		return new BattleCompController(this);
 	}
 
-	protected abstract BattleCompFormationSetupBase _0024VXC();
+	protected abstract BattleCompFormationSetupBase _0024Xcd();
 
-	protected BattleCompCutscene _0024nwA()
+	protected BattleCompCutscene _0024OwA()
 	{
 		return new BattleCompCutscene(this);
 	}
 
-	protected BattleCompEventTrigger _0024NwA()
+	protected BattleCompEventTrigger _0024pwA()
 	{
 		return new BattleCompEventTrigger(this, m_eventTriggerIds);
 	}
 
-	protected virtual BattleCompEventPipe _0024IyC()
+	protected virtual BattleCompEventPipe _0024KCd()
 	{
 		return new BattleCompEventPipe(this);
 	}
 
-	protected abstract BattleCompFightBase _0024wXC();
+	protected abstract BattleCompFightBase _0024ycd();
 
-	protected virtual BattleCompRuleBase _0024xXC()
+	protected virtual BattleCompRuleBase _0024zcd()
 	{
 		if (m_battleSceneInfo.BattleRule == BattleRuleType.BattleRuleType_Normal)
 		{
@@ -632,89 +632,89 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		throw new Exception("Invalid BattleRule");
 	}
 
-	protected virtual BattleCompReferee _0024jyC()
+	protected virtual BattleCompReferee _0024lCd()
 	{
 		return new BattleCompReferee(this);
 	}
 
-	protected BattleCompRecord _0024owA()
+	protected BattleCompRecord _0024PwA()
 	{
 		return new BattleCompRecord(this);
 	}
 
-	protected virtual BattleCompSceneActionHandler _0024JyC()
+	protected virtual BattleCompSceneActionHandler _0024LCd()
 	{
 		return new BattleCompSceneActionHandler(this);
 	}
 
-	protected virtual BattleCompEventDispatcher _0024kyC()
+	protected virtual BattleCompEventDispatcher _0024mCd()
 	{
 		return new BattleCompEventDispatcher(this);
 	}
 
-	protected virtual BattleCompChoose _0024KyC()
+	protected virtual BattleCompChoose _0024MCd()
 	{
 		return new BattleCompChoose(this);
 	}
 
-	protected virtual BattleCompAchievement _0024lyC()
+	protected virtual BattleCompAchievement _0024nCd()
 	{
 		return new BattleCompAchievement(this, m_completedAchievementIds);
 	}
 
-	protected BattleCompTreasureBox _0024OwA()
+	protected BattleCompTreasureBox _0024qwA()
 	{
 		return new BattleCompTreasureBox(this, m_gainedTreasureBoxIds);
 	}
 
-	protected BattleCompStat _0024pwA()
+	protected BattleCompStat _0024QwA()
 	{
 		return new BattleCompStat(this);
 	}
 
-	protected BattleCompAssist _0024PwA()
+	protected BattleCompAssist _0024rwA()
 	{
 		return new BattleCompAssist(this, m_attackCampInitBattleAssist, m_defendCampInitBattleAssist);
 	}
 
-	protected virtual BattleCompParticularBufProvider _0024LyC()
+	protected virtual BattleCompParticularBufProvider _0024NCd()
 	{
 		return new BattleCompParticularBufProvider(this, m_attackCampParticularBufInfos, m_defendCampParticularBufInfos);
 	}
 
-	protected virtual BattleCompPlayerEnv _0024myC()
+	protected virtual BattleCompPlayerEnv _0024oCd()
 	{
 		return new BattleCompPlayerEnv(this, m_playerEnvironmentInfos);
 	}
 
-	protected BattleCompTeamVote _0024qwA()
+	protected BattleCompTeamVote _0024RwA()
 	{
 		return new BattleCompTeamVote(this, m_teamVoteTimeout, m_teamVoteCD, this);
 	}
 
-	protected BattleCompCondBuf _0024QwA()
+	protected BattleCompCondBuf _0024swA()
 	{
 		return new BattleCompCondBuf(this);
 	}
 
-	protected virtual IBattleCompBanPick _0024MyC(BattleInitInfo _1)
+	protected virtual IBattleCompBanPick _0024OCd(BattleInitInfo _1)
 	{
 		return null;
 	}
 
-	protected BattleCompHpInherit _0024rwA()
+	protected BattleCompHpInherit _0024SwA()
 	{
 		return new BattleCompHpInherit(this, m_actorId2HpRemainPercent, m_charId2HpRemainPercent, m_actorId2HpRemainValue, m_charId2HpRemainValue);
 	}
 
-	protected virtual IBattleCompFaBao _0024WXC()
+	protected virtual IBattleCompFaBao _0024Ycd()
 	{
 		return new BattleCompFaBao(this);
 	}
 
-	protected IBattleCompStore _0024RwA()
+	protected IBattleCompStore _0024twA()
 	{
-		int num = _0024YYC();
+		int num = _0024ADd();
 		ConfigDataBattleSceneStoreInfo configDataBattleSceneStoreInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneStoreInfo(num);
 		if (configDataBattleSceneStoreInfo == null || configDataBattleSceneStoreInfo.StoreId == 0)
 		{
@@ -723,9 +723,9 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return new BattleCompStore(this, configDataBattleSceneStoreInfo.StoreId);
 	}
 
-	protected IBattleCompMoralePoint _0024swA()
+	protected IBattleCompMoralePoint _0024TwA()
 	{
-		int num = _0024YYC();
+		int num = _0024ADd();
 		ConfigDataBattleSceneMoraleInfo moraleInitConfig = ConfigDataLoader.Instance.GetMoraleInitConfig(num);
 		if (moraleInitConfig == null)
 		{
@@ -734,381 +734,381 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return new BattleCompMoralePoint(this, moraleInitConfig);
 	}
 
-	public IBattleCompBasicCtx _0024nyC()
+	public IBattleCompBasicCtx _0024pCd()
 	{
 		return m_compBasicCtx;
 	}
 
-	public IBattleCompController _0024NyC()
+	public IBattleCompController _0024PCd()
 	{
 		return m_compController;
 	}
 
-	public IBattleCompProcessQueue _0024oyC()
+	public IBattleCompProcessQueue _0024qCd()
 	{
 		return m_compProcessQueue;
 	}
 
-	public IBattleCompMap _0024OyC()
+	public IBattleCompMap _0024QCd()
 	{
 		return m_compMap;
 	}
 
-	public IBattleCompActorContainer _0024pyC()
+	public IBattleCompActorContainer _0024rCd()
 	{
 		return m_compActorContainer4Actor;
 	}
 
-	public IBattleCompFormationSetupBase _0024PyC()
+	public IBattleCompFormationSetupBase _0024RCd()
 	{
 		return m_compFormationSetup;
 	}
 
-	public IBattleCompCutscene _0024qyC()
+	public IBattleCompCutscene _0024sCd()
 	{
 		return m_compCutscene;
 	}
 
-	public IBattleCompEventTrigger _0024QyC()
+	public IBattleCompEventTrigger _0024SCd()
 	{
 		return m_compEventTrigger;
 	}
 
-	public IBattleCompEventPipe _0024ryC()
+	public IBattleCompEventPipe _0024tCd()
 	{
 		return m_compEventPipe;
 	}
 
-	public IBattleCompFightBase _0024RyC()
+	public IBattleCompFightBase _0024TCd()
 	{
 		return m_compFight;
 	}
 
-	public IBattleCompRule _0024syC()
+	public IBattleCompRule _0024uCd()
 	{
 		return m_compRule;
 	}
 
-	public IBattleCompReferee _0024SyC()
+	public IBattleCompReferee _0024UCd()
 	{
 		return m_compReferee;
 	}
 
-	public IBattleCompRecord _0024tyC()
+	public IBattleCompRecord _0024vCd()
 	{
 		return m_compRecord;
 	}
 
-	public IBattleCompSceneActionHandler _0024TyC()
+	public IBattleCompSceneActionHandler _0024VCd()
 	{
 		return m_compSceneActionHandler;
 	}
 
-	public IBattleCompEventDispatcher _0024uyC()
+	public IBattleCompEventDispatcher _0024wCd()
 	{
 		return m_compEventDispatcher;
 	}
 
-	public IBattleCompReplay _0024UyC()
+	public IBattleCompReplay _0024WCd()
 	{
 		return m_compReplay;
 	}
 
-	public IBattleCompRebuild _0024vyC()
+	public IBattleCompRebuild _0024xCd()
 	{
 		return m_compRebuild;
 	}
 
-	public void _0024VyC()
+	public void _0024XCd()
 	{
 		m_compRebuild = null;
 	}
 
-	public IBattleCompChoose _0024wyC()
+	public IBattleCompChoose _0024yCd()
 	{
 		return m_compChoose;
 	}
 
-	public IBattleCompAchievement _0024WyC()
+	public IBattleCompAchievement _0024YCd()
 	{
 		return m_compAchievement;
 	}
 
-	public IBattleCompTreasureBox _0024xyC()
+	public IBattleCompTreasureBox _0024zCd()
 	{
 		return m_compTreasureBox;
 	}
 
-	public IBattleCompStat _0024XyC()
+	public IBattleCompStat _0024ZCd()
 	{
 		return m_compStat;
 	}
 
-	public IBattleCompAssist _0024yyC()
+	public IBattleCompAssist _0024add()
 	{
 		return m_compAssist;
 	}
 
-	public IBattleCompTeamVote _0024YyC()
+	public IBattleCompTeamVote _0024Add()
 	{
 		return m_compTeamVote;
 	}
 
-	public IBattleCompBanPick _0024zyC()
+	public IBattleCompBanPick _0024bdd()
 	{
 		return m_compBanPick;
 	}
 
-	public virtual IBattleCompSouShenCardGroup _0024ZyC()
+	public virtual IBattleCompSouShenCardGroup _0024Bdd()
 	{
 		return null;
 	}
 
-	public virtual IBattleCompSouShenBattleEventPipe _0024aYC()
+	public virtual IBattleCompSouShenBattleEventPipe _0024cdd()
 	{
 		return null;
 	}
 
-	public IBattleCompHpInherit _0024AYC()
+	public IBattleCompHpInherit _0024Cdd()
 	{
 		return m_compHpInherit;
 	}
 
-	public IBattleCompFaBao _0024bYC()
+	public IBattleCompFaBao _0024ddd()
 	{
 		return m_compFaBao;
 	}
 
-	public IBattleCompPlayerEnv _0024BYC()
+	public IBattleCompPlayerEnv _0024Ddd()
 	{
 		return m_compPlayerEnv;
 	}
 
-	public IBattleCompParticularBufProvider _0024cYC()
+	public IBattleCompParticularBufProvider _0024edd()
 	{
 		return m_compParticularBufProvider;
 	}
 
-	public IBattleCompMoralePoint _0024CYC()
+	public IBattleCompMoralePoint _0024Edd()
 	{
 		return m_compMoralPoint;
 	}
 
-	public virtual IBattleCompExploreLevel _0024dYC()
+	public virtual IBattleCompExploreLevel _0024fdd()
 	{
 		return null;
 	}
 
-	public virtual IBattleCompSelectBuf _0024DYC()
+	public virtual IBattleCompSelectBuf _0024Fdd()
 	{
 		return null;
 	}
 
-	public bool _0024SwA(string[] _1)
+	public bool _0024uwA(string[] _1)
 	{
-		return m_compAgent._0024nXC(_1);
+		return m_compAgent._0024pcd(_1);
 	}
 
-	public ConfigDataBattleSceneInfo _0024eYC()
+	public ConfigDataBattleSceneInfo _0024gdd()
 	{
-		return m_compBasicCtx._0024hzc();
+		return m_compBasicCtx._0024dDC();
 	}
 
-	public int _0024twA()
+	public int _0024UwA()
 	{
-		return _0024dv ?? _0024eYC().BigBloodBossId;
+		return _0024Gv ?? _0024gdd().BigBloodBossId;
 	}
 
-	public void _0024TwA(int _1)
+	public void _0024vwA(int _1)
 	{
-		_0024dv = _1;
-		if (_0024Dv != null)
+		_0024Gv = _1;
+		if (_0024hv != null)
 		{
-			_0024Dv();
+			_0024hv();
 		}
 	}
 
-	public void _0024EYC(BattleActorChar _1, ActorSkillBase _1, DamageInfo _1, bool _1, bool _1)
+	public void _0024Gdd(BattleActorChar _1, ActorSkillBase _1, DamageInfo _1, bool _1, bool _1)
 	{
-		m_compFight._0024iuC(_1, _1, _1, _1, _1);
+		m_compFight._0024kYC(_1, _1, _1, _1, _1);
 	}
 
-	public uint _0024uwA()
+	public uint _0024VwA()
 	{
-		return m_compBasicCtx._0024Hzc();
-	}
-
-	public bool _0024UwA()
-	{
-		return m_compBasicCtx._0024izc();
-	}
-
-	public int _0024vwA()
-	{
-		return m_compBasicCtx._0024Nzc();
-	}
-
-	public int _0024VwA(ControllerId _1)
-	{
-		return m_compFormationSetup._0024USC(_1);
+		return m_compBasicCtx._0024DDC();
 	}
 
 	public bool _0024wwA()
 	{
-		return m_compFight._0024fvC();
+		return m_compBasicCtx._0024eDC();
 	}
 
-	public bool _0024WwA()
+	public int _0024WwA()
 	{
-		return m_compFight._0024fuC();
+		return m_compBasicCtx._0024JDC();
 	}
 
-	public bool _0024Uzc(ControllerId _1)
+	public int _0024xwA(ControllerId _1)
 	{
-		return m_compController._0024Uzc(_1);
+		return m_compFormationSetup._0024xxC(_1);
 	}
 
-	public void _0024vzc(ControllerId _1, bool _1)
+	public bool _0024XwA()
 	{
-		m_compController._0024vzc(_1, _1);
+		return m_compFight._0024hZC();
 	}
 
-	private Dijkstra _0024fYC()
+	public bool _0024ywA()
 	{
-		return m_compMap._0024iZc();
+		return m_compFight._0024hYC();
 	}
 
-	Dijkstra IBattleActorEnv._0024Qad()
+	public bool _0024QDC(ControllerId _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fYC
-		return this._0024fYC();
+		return m_compController._0024QDC(_1);
 	}
 
-	public BattleGrid _0024nUc(int _1, int _1)
+	public void _0024rDC(ControllerId _1, bool _1)
 	{
-		return m_compMap._0024EZc(_1, _1);
+		m_compController._0024rDC(_1, _1);
 	}
 
-	public BattleGrid _0024xwA(Grid2D _1)
+	private Dijkstra _0024hdd()
 	{
-		return m_compMap._0024fZc(_1);
+		return m_compMap._0024DeC();
 	}
 
-	public IEnumerable<BattleGrid> _0024FYC(Grid2D _1, int _1)
+	Dijkstra IBattleActorEnv._0024SEd()
 	{
-		return m_compMap._0024FZc(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $hdd
+		return this._0024hdd();
 	}
 
-	public BattleGrid[,] _0024gYC()
+	public BattleGrid _0024jzc(int _1, int _1)
 	{
-		return m_compMap._0024GZc();
+		return m_compMap._0024aeC(_1, _1);
 	}
 
-	public IEnumerable<BattleGrid> _0024NUc()
+	public BattleGrid _0024YwA(Grid2D _1)
 	{
-		return m_compMap._0024hZc();
+		return m_compMap._0024AeC(_1);
 	}
 
-	public ListPool<BattleGrid> _0024oUc()
+	public IEnumerable<BattleGrid> _0024Hdd(Grid2D _1, int _1)
 	{
-		return _0024lZC();
+		return m_compMap._0024beC(_1, _1);
 	}
 
-	public IEnumerable<BattleGrid> _0024GYC(int _1)
+	public BattleGrid[,] _0024idd()
 	{
-		return m_compMap._0024HZc(_1);
+		return m_compMap._0024ceC();
 	}
 
-	public bool _0024hYC()
+	public IEnumerable<BattleGrid> _0024Jzc()
 	{
-		return m_compMap._0024MZc();
+		return m_compMap._0024CeC();
 	}
 
-	public List<BattleGrid> _0024HYC()
+	public ListPool<BattleGrid> _0024kzc()
 	{
-		return m_compMap._0024OZc();
+		return _0024ned();
 	}
 
-	public BattleFogVisualFieldRuleType _0024iYC()
+	public IEnumerable<BattleGrid> _0024Idd(int _1)
 	{
-		return m_compMap._0024NZc();
+		return m_compMap._0024deC(_1);
 	}
 
-	public bool _0024IYC(int _1)
+	public bool _0024jdd()
 	{
-		return m_compFight._0024rwC(_1);
+		return m_compMap._0024ieC();
 	}
 
-	private void _0024jYC(IBattleMapChangeObserver _1)
+	public List<BattleGrid> _0024Jdd()
 	{
-		m_compFight._0024RwC(_1);
+		return m_compMap._0024keC();
 	}
 
-	void IBattleActorEnv._0024sad(IBattleMapChangeObserver _1)
+	public BattleFogVisualFieldRuleType _0024kdd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jYC
-		this._0024jYC(_1);
+		return m_compMap._0024jeC();
 	}
 
-	private void _0024JYC(IBattleMapChangeObserver _1)
+	public bool _0024Kdd(int _1)
 	{
-		m_compFight._0024swC(_1);
+		return m_compFight._0024tAd(_1);
 	}
 
-	void IBattleActorEnv._0024Sad(IBattleMapChangeObserver _1)
+	private void _0024ldd(IBattleMapChangeObserver _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JYC
-		this._0024JYC(_1);
+		m_compFight._0024TAd(_1);
 	}
 
-	private void _0024kYC(BattleActorBase _1, BattleGrid _1)
+	void IBattleActorEnv._0024uEd(IBattleMapChangeObserver _1)
 	{
-		m_compMap._0024daC(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ldd
+		this._0024ldd(_1);
 	}
 
-	void IBattleActorEnv._0024tad(BattleActorBase _1, BattleGrid _1)
+	private void _0024Ldd(IBattleMapChangeObserver _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kYC
-		this._0024kYC(_1, _1);
+		m_compFight._0024uAd(_1);
 	}
 
-	private bool _0024KYC()
+	void IBattleActorEnv._0024UEd(IBattleMapChangeObserver _1)
 	{
-		return _0024Hv <= 0;
+		//ILSpy generated this explicit interface implementation from .override directive in $Ldd
+		this._0024Ldd(_1);
 	}
 
-	bool IBattleActorEnv._0024Tad()
+	private void _0024mdd(BattleActorBase _1, BattleGrid _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KYC
-		return this._0024KYC();
+		m_compMap._0024YeC(_1, _1);
 	}
 
-	private void _0024lYC(bool _1)
+	void IBattleActorEnv._0024vEd(BattleActorBase _1, BattleGrid _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $mdd
+		this._0024mdd(_1, _1);
+	}
+
+	private bool _0024Mdd()
+	{
+		return _0024lv <= 0;
+	}
+
+	bool IBattleActorEnv._0024VEd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Mdd
+		return this._0024Mdd();
+	}
+
+	private void _0024ndd(bool _1)
 	{
 		if (_1)
 		{
-			if (_0024Hv > 0)
+			if (_0024lv > 0)
 			{
-				_0024Hv--;
+				_0024lv--;
 			}
 		}
 		else
 		{
-			_0024Hv++;
+			_0024lv++;
 		}
 	}
 
-	void IBattleActorEnv._0024uad(bool _1)
+	void IBattleActorEnv._0024wEd(bool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lYC
-		this._0024lYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ndd
+		this._0024ndd(_1);
 	}
 
-	private void _0024LYC(BattleGrid _1, BattleActorChar _1, bool _1)
+	private void _0024Ndd(BattleGrid _1, BattleActorChar _1, bool _1)
 	{
 		if (_1 != null && _1 != null)
 		{
-			_0024iv.Add(new TriggerGridObjectsOnStayContext
+			_0024Lv.Add(new TriggerGridObjectsOnStayContext
 			{
 				m_grid = _1,
 				m_actor = _1,
@@ -1117,158 +1117,158 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		}
 	}
 
-	void IBattleActorEnv._0024Uad(BattleGrid _1, BattleActorChar _1, bool _1)
+	void IBattleActorEnv._0024WEd(BattleGrid _1, BattleActorChar _1, bool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LYC
-		this._0024LYC(_1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ndd
+		this._0024Ndd(_1, _1, _1);
 	}
 
-	private void _0024mYC()
+	private void _0024odd()
 	{
-		while (_0024iv.Count > 0 && _0024Hv <= 0)
+		while (_0024Lv.Count > 0 && _0024lv <= 0)
 		{
-			TriggerGridObjectsOnStayContext triggerGridObjectsOnStayContext = _0024iv.get_Item(0);
-			_0024iv.RemoveAt(0);
-			if (_0024XwA(triggerGridObjectsOnStayContext))
+			TriggerGridObjectsOnStayContext triggerGridObjectsOnStayContext = _0024Lv.get_Item(0);
+			_0024Lv.RemoveAt(0);
+			if (_0024zwA(triggerGridObjectsOnStayContext))
 			{
-				triggerGridObjectsOnStayContext.m_grid._0024IH(triggerGridObjectsOnStayContext.m_actor, triggerGridObjectsOnStayContext.m_actionEnd);
+				triggerGridObjectsOnStayContext.m_grid._0024jH(triggerGridObjectsOnStayContext.m_actor, triggerGridObjectsOnStayContext.m_actionEnd);
 			}
 		}
 	}
 
-	void IBattleActorEnv._0024vad()
+	void IBattleActorEnv._0024xEd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mYC
-		this._0024mYC();
+		//ILSpy generated this explicit interface implementation from .override directive in $odd
+		this._0024odd();
 	}
 
-	private bool _0024XwA(TriggerGridObjectsOnStayContext _1)
+	private bool _0024zwA(TriggerGridObjectsOnStayContext _1)
 	{
 		if (_1 == null || _1.m_grid == null || _1.m_actor == null)
 		{
 			return false;
 		}
-		if (_1.m_actor._0024QbC() || _1.m_actor._0024sEC())
+		if (_1.m_actor._0024MFC() || _1.m_actor._0024ojC())
 		{
 			return false;
 		}
 		return _1.m_actor._0024CI(_1.m_grid);
 	}
 
-	private void _0024MYC(BattleActorBase _1)
+	private void _0024Odd(BattleActorBase _1)
 	{
-		m_compMap._0024eaC(_1);
+		m_compMap._0024ZeC(_1);
 	}
 
-	void IBattleActorEnv._0024wad(BattleActorBase _1)
+	void IBattleActorEnv._0024yEd(BattleActorBase _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MYC
-		this._0024MYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Odd
+		this._0024Odd(_1);
 	}
 
-	private void _0024nYC()
+	private void _0024pdd()
 	{
-		m_compMap._0024EaC();
+		m_compMap._0024aEC();
 	}
 
-	void IBattleActorEnv._0024Wad()
+	void IBattleActorEnv._0024YEd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nYC
-		this._0024nYC();
+		//ILSpy generated this explicit interface implementation from .override directive in $pdd
+		this._0024pdd();
 	}
 
-	private void _0024NYC(BattleActorBase _1)
+	private void _0024Pdd(BattleActorBase _1)
 	{
-		m_compMap._0024FaC(_1);
+		m_compMap._0024bEC(_1);
 	}
 
-	void IBattleActorEnv._0024xad(BattleActorBase _1)
+	void IBattleActorEnv._0024zEd(BattleActorBase _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NYC
-		this._0024NYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Pdd
+		this._0024Pdd(_1);
 	}
 
-	private BattleGrid _0024oYC(BattleActorBase _1)
+	private BattleGrid _0024qdd(BattleActorBase _1)
 	{
-		return m_compMap._0024faC(_1);
+		return m_compMap._0024AEC(_1);
 	}
 
-	BattleGrid IBattleActorEnv._0024Xad(BattleActorBase _1)
+	BattleGrid IBattleActorEnv._0024ZEd(BattleActorBase _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $oYC
-		return this._0024oYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $qdd
+		return this._0024qdd(_1);
 	}
 
-	private void _0024OYC(BattleActorBase _1, bool _1)
+	private void _0024Qdd(BattleActorBase _1, bool _1)
 	{
-		m_compMap._0024DaC(_1, _1);
+		m_compMap._0024zeC(_1, _1);
 	}
 
-	void IBattleActorEnv._0024Vad(BattleActorBase _1, bool _1)
+	void IBattleActorEnv._0024XEd(BattleActorBase _1, bool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $OYC
-		this._0024OYC(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Qdd
+		this._0024Qdd(_1, _1);
 	}
 
-	private void _0024pYC(IActorBufOnCharacterMove _1)
+	private void _0024rdd(IActorBufOnCharacterMove _1)
 	{
-		m_compMap._0024gaC(_1);
+		m_compMap._0024BEC(_1);
 	}
 
-	void IBattleActorEnv._0024yad(IActorBufOnCharacterMove _1)
+	void IBattleActorEnv._0024afd(IActorBufOnCharacterMove _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pYC
-		this._0024pYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $rdd
+		this._0024rdd(_1);
 	}
 
-	private void _0024PYC(IActorBufOnCharacterMove _1)
+	private void _0024Rdd(IActorBufOnCharacterMove _1)
 	{
-		m_compMap._0024GaC(_1);
+		m_compMap._0024cEC(_1);
 	}
 
-	void IBattleActorEnv._0024Yad(IActorBufOnCharacterMove _1)
+	void IBattleActorEnv._0024Afd(IActorBufOnCharacterMove _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $PYC
-		this._0024PYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Rdd
+		this._0024Rdd(_1);
 	}
 
-	private void _0024qYC(ActorBufCreateAreaBySelfLocation _1)
+	private void _0024sdd(ActorBufCreateAreaBySelfLocation _1)
 	{
-		m_compFight._0024wUC(_1);
+		m_compFight._0024yzC(_1);
 	}
 
-	void IBattleActorEnv._0024zad(ActorBufCreateAreaBySelfLocation _1)
+	void IBattleActorEnv._0024bfd(ActorBufCreateAreaBySelfLocation _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qYC
-		this._0024qYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $sdd
+		this._0024sdd(_1);
 	}
 
-	private void _0024QYC(ActorBufCreateAreaBySelfLocation _1)
+	private void _0024Sdd(ActorBufCreateAreaBySelfLocation _1)
 	{
-		m_compFight._0024WUC(_1);
+		m_compFight._0024YzC(_1);
 	}
 
-	void IBattleActorEnv._0024Zad(ActorBufCreateAreaBySelfLocation _1)
+	void IBattleActorEnv._0024Bfd(ActorBufCreateAreaBySelfLocation _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $QYC
-		this._0024QYC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Sdd
+		this._0024Sdd(_1);
 	}
 
-	private void _0024rYC()
+	private void _0024tdd()
 	{
-		m_compMap._0024haC();
+		m_compMap._0024CEC();
 	}
 
-	void IBattleActorEnv._0024aAd()
+	void IBattleActorEnv._0024cfd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rYC
-		this._0024rYC();
+		//ILSpy generated this explicit interface implementation from .override directive in $tdd
+		this._0024tdd();
 	}
 
-	public int _0024ywA()
+	public int _0024ZwA()
 	{
 		int num = 0;
-		foreach (BattleTeamBase item in m_compActorContainer4Actor._0024hqC())
+		foreach (BattleTeamBase item in m_compActorContainer4Actor._0024JUC())
 		{
 			if (item is BattleTeamPlayer)
 			{
@@ -1278,1281 +1278,1281 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return num;
 	}
 
-	public List<BattleTeamBase> _0024hqC()
+	public List<BattleTeamBase> _0024JUC()
 	{
-		return m_compActorContainer4Actor._0024hqC();
+		return m_compActorContainer4Actor._0024JUC();
 	}
 
-	public IEnumerable<BattleTeamBase> _0024HqC(BattleTeamType _1)
+	public IEnumerable<BattleTeamBase> _0024kUC(BattleTeamType _1)
 	{
-		return m_compActorContainer4Actor._0024HqC(_1);
+		return m_compActorContainer4Actor._0024kUC(_1);
 	}
 
-	public BattleActorBase _0024LqC(int _1, bool _1 = false)
+	public BattleActorBase _0024oUC(int _1, bool _1 = false)
 	{
-		return m_compActorContainer4Actor._0024LqC(_1, _1);
+		return m_compActorContainer4Actor._0024oUC(_1, _1);
 	}
 
-	public BattleActorChar _0024mqC(int _1, bool _1 = false)
+	public BattleActorChar _0024OUC(int _1, bool _1 = false)
 	{
-		return m_compActorContainer4Actor._0024mqC(_1, _1);
+		return m_compActorContainer4Actor._0024OUC(_1, _1);
 	}
 
-	public BattleActorBase _0024RYC(int _1)
+	public BattleActorBase _0024Tdd(int _1)
 	{
-		return m_compActorContainer4Actor._0024LqC(_1);
+		return m_compActorContainer4Actor._0024oUC(_1);
 	}
 
-	public IEnumerable<BattleActorChar> _0024MqC(BattleTeamType _1)
+	public IEnumerable<BattleActorChar> _0024pUC(BattleTeamType _1)
 	{
-		return m_compActorContainer4Actor._0024MqC(_1);
+		return m_compActorContainer4Actor._0024pUC(_1);
 	}
 
-	public List<int> _0024qSC(ControllerId _1)
+	public List<int> _0024SxC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024qSC(_1);
+		return m_compFormationSetup._0024SxC(_1);
 	}
 
-	public IList<int> _0024QSC(string _1)
+	public IList<int> _0024txC(string _1)
 	{
-		return m_compFormationSetup._0024QSC(_1);
+		return m_compFormationSetup._0024txC(_1);
 	}
 
-	public int _0024rSC(string _1)
+	public int _0024TxC(string _1)
 	{
-		return m_compFormationSetup._0024rSC(_1);
+		return m_compFormationSetup._0024TxC(_1);
 	}
 
-	public int _0024RSC(ControllerId _1)
+	public int _0024uxC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024RSC(_1);
+		return m_compFormationSetup._0024uxC(_1);
 	}
 
-	public FormationPlayerInfo _0024sSC(ControllerId _1)
+	public FormationPlayerInfo _0024UxC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024sSC(_1);
+		return m_compFormationSetup._0024UxC(_1);
 	}
 
-	public PlayerTeamBattleFormationInfo _0024StC(ControllerId _1)
+	public PlayerTeamBattleFormationInfo _0024vXC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024StC(_1);
+		return m_compFormationSetup._0024vXC(_1);
 	}
 
-	public IEnumerable<ControllerId> _0024YSC(BattleCamp _1)
+	public IEnumerable<ControllerId> _0024bXC(BattleCamp _1)
 	{
-		return m_compFormationSetup._0024YSC(_1);
+		return m_compFormationSetup._0024bXC(_1);
 	}
 
-	public string _0024zSC(ControllerId _1)
+	public string _0024BXC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024zSC(_1);
+		return m_compFormationSetup._0024BXC(_1);
 	}
 
-	public bool _0024ZSC(ControllerId _1, Dictionary<int, int> _1, out int _1)
+	public bool _0024cXC(ControllerId _1, Dictionary<int, int> _1, out int _1)
 	{
-		return m_compFormationSetup._0024ZSC(_1, _1, out _1);
+		return m_compFormationSetup._0024cXC(_1, _1, out _1);
 	}
 
-	public List<int> _0024atC(ControllerId _1)
+	public List<int> _0024CXC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024atC(_1);
+		return m_compFormationSetup._0024CXC(_1);
 	}
 
-	public void _0024YwA(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1)
+	public void _0024aWA(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1)
 	{
 		List<CharInstanceInfo> list = new List<CharInstanceInfo>(_1);
 		list.AddRange(_1);
-		m_compFormationSetup._0024AtC(_1, list, _1);
+		m_compFormationSetup._0024dXC(_1, list, _1);
 		if (m_compBanPick != null)
 		{
-			m_compBanPick._0024HSC(_1, _1, _1, _1);
+			m_compBanPick._0024kxC(_1, _1, _1, _1);
 		}
 	}
 
-	public CharInstanceInfo _0024ctC(BattleActorBase _1)
+	public CharInstanceInfo _0024EXC(BattleActorBase _1)
 	{
-		return m_compFormationSetup._0024ctC(_1);
+		return m_compFormationSetup._0024EXC(_1);
 	}
 
-	public bool _0024ZtC(ControllerId _1, int _1)
+	public bool _0024cyC(ControllerId _1, int _1)
 	{
-		return m_compFormationSetup._0024ZtC(_1, _1);
+		return m_compFormationSetup._0024cyC(_1, _1);
 	}
 
-	public SBSectHuanShouBattleInstanceInfo _0024aTC(ControllerId _1)
+	public SBSectHuanShouBattleInstanceInfo _0024CyC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024aTC(_1);
+		return m_compFormationSetup._0024CyC(_1);
 	}
 
-	public PlayerTeamBattleFormationInfo.HuanShouItem _0024ATC(ControllerId _1)
+	public PlayerTeamBattleFormationInfo.HuanShouItem _0024dyC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024ATC(_1);
+		return m_compFormationSetup._0024dyC(_1);
 	}
 
-	public bool _0024bTC(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1, out int _1)
+	public bool _0024DyC(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1, out int _1)
 	{
-		return m_compFormationSetup._0024bTC(_1, _1, out _1);
+		return m_compFormationSetup._0024DyC(_1, _1, out _1);
 	}
 
-	public bool _0024BTC(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1, out int _1)
+	public bool _0024eyC(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1, out int _1)
 	{
-		return m_compFormationSetup._0024BTC(_1, _1, out _1);
+		return m_compFormationSetup._0024eyC(_1, _1, out _1);
 	}
 
-	public bool _0024cTC(ControllerId _1, out int _1)
+	public bool _0024EyC(ControllerId _1, out int _1)
 	{
-		return m_compFormationSetup._0024cTC(_1, out _1);
+		return m_compFormationSetup._0024EyC(_1, out _1);
 	}
 
-	public bool _0024CTC(ControllerId _1, out int _1)
+	public bool _0024fyC(ControllerId _1, out int _1)
 	{
-		return m_compFormationSetup._0024CTC(_1, out _1);
+		return m_compFormationSetup._0024fyC(_1, out _1);
 	}
 
-	public List<BattleActorChar> _0024nqC()
+	public List<BattleActorChar> _0024PUC()
 	{
-		return m_compActorContainer4Actor._0024nqC();
+		return m_compActorContainer4Actor._0024PUC();
 	}
 
-	public List<BattleActorChar> _0024NqC()
+	public List<BattleActorChar> _0024qUC()
 	{
-		return m_compActorContainer4Actor._0024NqC();
+		return m_compActorContainer4Actor._0024qUC();
 	}
 
-	public List<BattleActorChar> _0024oqC(bool _1 = false)
+	public List<BattleActorChar> _0024QUC(bool _1 = false)
 	{
-		return m_compActorContainer4Actor._0024oqC(_1);
+		return m_compActorContainer4Actor._0024QUC(_1);
 	}
 
-	public List<BattleActorChar> _0024sYC(ActorBufAura _1)
+	public List<BattleActorChar> _0024udd(ActorBufAura _1)
 	{
-		_0024ev.Clear();
-		foreach (BattleActorChar item in m_compActorContainer4Actor._0024oqC())
+		_0024Hv.Clear();
+		foreach (BattleActorChar item in m_compActorContainer4Actor._0024QUC())
 		{
-			if (item._0024dCC() && item._0024CcC(_1) != null)
+			if (item._0024YGC() && item._0024ygC(_1) != null)
 			{
-				_0024ev.Add(item);
+				_0024Hv.Add(item);
 			}
 		}
-		return _0024ev;
+		return _0024Hv;
 	}
 
-	public BattleActorChar _0024RqC(Grid2D _1)
+	public BattleActorChar _0024uUC(Grid2D _1)
 	{
-		return m_compMap._0024fZc(_1)?._0024jH();
+		return m_compMap._0024AeC(_1)?._0024JH();
 	}
 
-	public BattleActorFacilitie _0024sqC(Grid2D _1)
+	public BattleActorFacilitie _0024UUC(Grid2D _1)
 	{
-		return m_compActorContainer4Actor._0024sqC(_1);
+		return m_compActorContainer4Actor._0024UUC(_1);
 	}
 
-	public BattleActorGroundBuf _0024SqC(Grid2D _1)
+	public BattleActorGroundBuf _0024vUC(Grid2D _1)
 	{
-		return m_compActorContainer4Actor._0024SqC(_1);
+		return m_compActorContainer4Actor._0024vUC(_1);
 	}
 
-	public BattleActorWeatherBuf _0024tqC(Grid2D _1)
+	public BattleActorWeatherBuf _0024VUC(Grid2D _1)
 	{
-		return m_compActorContainer4Actor._0024tqC(_1);
+		return m_compActorContainer4Actor._0024VUC(_1);
 	}
 
-	public BattleTeamBase _0024IqC(ControllerId _1)
+	public BattleTeamBase _0024lUC(ControllerId _1)
 	{
-		return m_compActorContainer4Actor._0024IqC(_1);
+		return m_compActorContainer4Actor._0024lUC(_1);
 	}
 
-	public BattleTeamBase _0024jqC(BattleTeamType _1)
+	public BattleTeamBase _0024LUC(BattleTeamType _1)
 	{
-		return m_compActorContainer4Actor._0024jqC(_1);
+		return m_compActorContainer4Actor._0024LUC(_1);
 	}
 
-	public BattleTeamBase _0024JqC(int _1)
+	public BattleTeamBase _0024mUC(int _1)
 	{
-		return m_compActorContainer4Actor._0024JqC(_1);
+		return m_compActorContainer4Actor._0024mUC(_1);
 	}
 
-	public BattleTeamBase _0024kqC(ControllerId _1)
+	public BattleTeamBase _0024MUC(ControllerId _1)
 	{
-		return m_compActorContainer4Actor._0024kqC(_1);
+		return m_compActorContainer4Actor._0024MUC(_1);
 	}
 
-	public IEnumerable<BattleTeamBase> _0024KqC(ControllerId _1)
+	public IEnumerable<BattleTeamBase> _0024nUC(ControllerId _1)
 	{
-		return m_compActorContainer4Actor._0024KqC(_1);
+		return m_compActorContainer4Actor._0024nUC(_1);
 	}
 
-	public int _0024lqC(ControllerId _1)
+	public int _0024NUC(ControllerId _1)
 	{
-		return m_compActorContainer4Actor._0024lqC(_1);
+		return m_compActorContainer4Actor._0024NUC(_1);
 	}
 
-	public BattleTeamPlayer _0024WqC(string _1)
+	public BattleTeamPlayer _0024zUC(string _1)
 	{
-		return m_compActorContainer4Actor._0024WqC(_1);
+		return m_compActorContainer4Actor._0024zUC(_1);
 	}
 
-	public BattleCamp _0024xqC(string _1)
+	public BattleCamp _0024ZUC(string _1)
 	{
-		return m_compActorContainer4Actor._0024xqC(_1);
+		return m_compActorContainer4Actor._0024ZUC(_1);
 	}
 
-	public BattleActorSouShenMonsterRefiner _0024BqC(ControllerId _1)
+	public BattleActorSouShenMonsterRefiner _0024eUC(ControllerId _1)
 	{
-		return m_compActorContainer4Actor._0024BqC(_1);
+		return m_compActorContainer4Actor._0024eUC(_1);
 	}
 
-	public bool _0024CtC()
+	public bool _0024fXC()
 	{
-		return m_compFormationSetup._0024CtC();
+		return m_compFormationSetup._0024fXC();
 	}
 
-	public bool _0024dtC()
+	public bool _0024FXC()
 	{
-		return m_compFormationSetup._0024dtC();
+		return m_compFormationSetup._0024FXC();
 	}
 
-	public bool _0024DtC(ControllerId _1)
+	public bool _0024gXC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024DtC(_1);
+		return m_compFormationSetup._0024gXC(_1);
 	}
 
-	public List<ConfActorPose> _0024etC()
+	public List<ConfActorPose> _0024GXC()
 	{
-		return m_compFormationSetup._0024etC();
+		return m_compFormationSetup._0024GXC();
 	}
 
-	public List<ConfActorPose> _0024EtC()
+	public List<ConfActorPose> _0024hXC()
 	{
-		return m_compFormationSetup._0024EtC();
+		return m_compFormationSetup._0024hXC();
 	}
 
-	public List<ConfActorPose> _0024ftC(ControllerId _1)
+	public List<ConfActorPose> _0024HXC(ControllerId _1)
 	{
-		return m_compFormationSetup._0024ftC(_1);
-	}
-
-	public bool _0024zwA()
-	{
-		return m_compFormationSetup._0024FtC();
-	}
-
-	public bool _0024gtC(ControllerId _1, CharInstanceInfo _1, Grid2D _1, out int _1)
-	{
-		if (!m_compFormationSetup._0024GtC(_1, _1, _1, out _1))
-		{
-			return false;
-		}
-		return m_compFormationSetup._0024gtC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024GtC(ControllerId _1, CharInstanceInfo _1, Grid2D _1, out int _1)
-	{
-		return m_compFormationSetup._0024GtC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024itC(ControllerId _1, int _1, Grid2D _1, out int _1)
-	{
-		if (!m_compFormationSetup._0024ItC(_1, _1, _1, out _1))
-		{
-			return false;
-		}
-		return m_compFormationSetup._0024itC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024ItC(ControllerId _1, int _1, Grid2D _1, out int _1)
-	{
-		return m_compFormationSetup._0024ItC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024jtC(BattleTeamBase _1, int _1, Grid2D _1, out int _1)
-	{
-		return m_compFormationSetup._0024jtC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024JtC(BattleTeamBase _1, int _1, Grid2D _1, out int _1)
-	{
-		if (!m_compFormationSetup._0024jtC(_1, _1, _1, out _1))
-		{
-			return false;
-		}
-		return m_compFormationSetup._0024JtC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024ktC(ControllerId _1, int _1, out int _1)
-	{
-		if (!_0024KtC(_1, _1, out _1))
-		{
-			return false;
-		}
-		return m_compFormationSetup._0024ktC(_1, _1, out _1);
-	}
-
-	public bool _0024KtC(ControllerId _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024KtC(_1, _1, out _1);
-	}
-
-	public bool _0024ZwA(ControllerId _1, int _1, Grid2D _1, out int _1)
-	{
-		return m_compFormationSetup._0024ktC(_1, _1, out _1);
-	}
-
-	public bool _0024ltC(ControllerId _1, FaBaoInstanceInfo _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024ltC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024LtC(ControllerId _1, FaBaoInstanceInfo _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024LtC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024mtC(ControllerId _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024mtC(_1, _1, out _1);
-	}
-
-	public bool _0024MtC(ControllerId _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024MtC(_1, _1, out _1);
-	}
-
-	public bool _0024ntC(ControllerId _1, int _1, int _1, int _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024ntC(_1, _1, _1, _1, _1, out _1);
-	}
-
-	public bool _0024NtC(ControllerId _1, int _1, int _1, int _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024NtC(_1, _1, _1, _1, _1, out _1);
-	}
-
-	public bool _0024otC(ControllerId _1, int _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024otC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024OtC(ControllerId _1, int _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024OtC(_1, _1, _1, out _1);
-	}
-
-	public List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024rPC(ControllerId _1)
-	{
-		return m_compFormationSetup._0024rPC(_1);
-	}
-
-	public bool _0024ptC(ControllerId _1, int _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024ptC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024PtC(ControllerId _1, int _1, int _1, out int _1)
-	{
-		return m_compFormationSetup._0024PtC(_1, _1, _1, out _1);
-	}
-
-	public bool _0024YtC(IBattleActorChar _1)
-	{
-		return m_compFormationSetup._0024YtC(_1);
-	}
-
-	public bool _0024ztC(IBattleActorChar _1)
-	{
-		return m_compFormationSetup._0024ztC(_1);
-	}
-
-	public bool _0024aWA(IBattleActorChar _1)
-	{
-		return m_compBasicCtx._0024hzc().CharActorSetups.Find((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.CharacterId == _1._0024QeC() && battleSceneActorSetupInfo.ActorId == _1._0024EbC())?.UseCharConfInstanceData ?? false;
-	}
-
-	public bool _0024qtC(ControllerId _1, out int _1)
-	{
-		if (!m_compFormationSetup._0024QtC(_1, out _1))
-		{
-			return false;
-		}
-		return m_compFormationSetup._0024qtC(_1, out _1);
-	}
-
-	public bool _0024lSC(ControllerId _1, out int _1)
-	{
-		return m_compFormationSetup._0024lSC(_1, out _1);
-	}
-
-	public bool _0024LSC(ControllerId _1, out int _1)
-	{
-		return m_compFormationSetup._0024LSC(_1, out _1);
-	}
-
-	public bool _0024QtC(ControllerId _1, out int _1)
-	{
-		return m_compFormationSetup._0024QtC(_1, out _1);
-	}
-
-	public List<int> _0024rtC(string _1)
-	{
-		return m_compFormationSetup._0024rtC(_1);
+		return m_compFormationSetup._0024HXC(_1);
 	}
 
 	public bool _0024AWA()
 	{
-		return m_compReferee._0024jVC();
+		return m_compFormationSetup._0024iXC();
 	}
 
-	public bool _0024bWA()
+	public bool _0024IXC(ControllerId _1, CharInstanceInfo _1, Grid2D _1, out int _1)
 	{
-		return m_compFight._0024fUC();
-	}
-
-	public bool _0024BWA()
-	{
-		return m_compFight._0024FUC();
-	}
-
-	public FightCtx _0024SYC()
-	{
-		return m_compFight._0024oUC();
-	}
-
-	public MovePassThroughInfo _0024tYC()
-	{
-		return m_compFight._0024OUC();
-	}
-
-	public BattleActorWeatherBuf _0024TYC()
-	{
-		return m_compFight._0024pUC();
-	}
-
-	public void _0024uYC(BattleActorWeatherBuf _1)
-	{
-		m_compFight._0024PUC(_1);
-	}
-
-	public BattleActorEnclosureBuf _0024UYC()
-	{
-		return m_compFight._0024qUC();
-	}
-
-	public void _0024vYC(BattleActorEnclosureBuf _1)
-	{
-		m_compFight._0024QUC(_1);
-	}
-
-	public ActorSkillBase _0024VYC()
-	{
-		return m_compFight._0024FvC();
-	}
-
-	private void _0024wYC(BattleActorBase _1)
-	{
-		m_compActorContainer4Actor._0024pqC(_1);
-	}
-
-	void IBattleActorEnv._0024fAd(BattleActorBase _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $wYC
-		this._0024wYC(_1);
-	}
-
-	private void _0024WYC(BattleActorBase _1)
-	{
-		m_compActorContainer4Actor._0024PqC(_1);
-	}
-
-	void IBattleActorEnv._0024FAd(BattleActorBase _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WYC
-		this._0024WYC(_1);
-	}
-
-	private List<BattleActorBase> _0024xYC()
-	{
-		return m_compActorContainer4Actor._0024qqC();
-	}
-
-	List<BattleActorBase> IBattleActorEnv._0024gAd()
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $xYC
-		return this._0024xYC();
-	}
-
-	private void _0024XYC(List<int> _1)
-	{
-		m_compSceneActionHandler._0024UwC(_1);
-	}
-
-	void IBattleActorEnv._0024sAd(List<int> _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XYC
-		this._0024XYC(_1);
-	}
-
-	public virtual void _0024yYC(int _1)
-	{
-	}
-
-	public int _0024YYC()
-	{
-		return m_battleSceneInfo.ID;
-	}
-
-	public BattleTeamType? _0024zYC()
-	{
-		return m_compReferee._0024JVC();
-	}
-
-	public int _0024gUC()
-	{
-		return m_compFight._0024gUC();
-	}
-
-	public int _0024GUC()
-	{
-		return m_compFight._0024GUC();
-	}
-
-	public int _0024hUC()
-	{
-		return m_compFight._0024hUC();
-	}
-
-	public int _0024HUC()
-	{
-		return m_compFight._0024HUC();
-	}
-
-	public int _0024IuC(BattleActorChar _1)
-	{
-		return m_compFight._0024IuC(_1);
-	}
-
-	public int _0024juC(BattleActorChar _1)
-	{
-		return m_compFight._0024juC(_1);
-	}
-
-	public int _0024JuC(BattleActorChar _1, out List<int> _1)
-	{
-		return m_compFight._0024JuC(_1, out _1);
-	}
-
-	public int _0024kuC(BattleActorChar _1, ActorSkillBase _1, BattleGrid _1, BattleGrid _1, out List<int> _1)
-	{
-		return m_compFight._0024kuC(_1, _1, _1, _1, out _1);
-	}
-
-	public bool _0024nuC(BattleActorChar _1)
-	{
-		return m_compFight._0024nuC(_1);
-	}
-
-	public int _0024KuC()
-	{
-		return m_compFight._0024KuC();
-	}
-
-	public List<LingMaiDamageRateInfo> _0024luC()
-	{
-		return m_compFight._0024luC();
-	}
-
-	public List<int> _0024LuC()
-	{
-		return m_compFight._0024LuC();
-	}
-
-	public int _0024OuC(int _1)
-	{
-		bool _2;
-		return _0024puC(_1, out _2);
-	}
-
-	public int _0024puC(int _1, out bool _1)
-	{
-		return m_compFight._0024puC(_1, out _1);
-	}
-
-	public bool _0024iUC(ControllerId _1, int _1, out int _1)
-	{
-		return m_compFight._0024iUC(_1, _1, out _1);
-	}
-
-	public bool _0024IUC(ControllerId _1, int _1, Grid2D _1, out int _1)
-	{
-		return m_compFight._0024IUC(_1, _1, _1, out _1);
-	}
-
-	public IEnumerable<BattleGrid> _0024jUC(ControllerId _1, int _1)
-	{
-		return m_compFight._0024jUC(_1, _1);
-	}
-
-	public int _0024JUC(ControllerId _1)
-	{
-		return m_compFight._0024JUC(_1);
-	}
-
-	public bool _0024RuC(ControllerId _1, int _1, out int _1, out List<Grid2D> _1)
-	{
-		return m_compFight._0024RuC(_1, _1, out _1, out _1);
-	}
-
-	public bool _0024suC(ControllerId _1, int _1, Grid2D _1, out int _1, out List<Grid2D> _1)
-	{
-		return m_compFight._0024suC(_1, _1, _1, out _1, out _1);
-	}
-
-	public IEnumerable<Grid2D> _0024SuC(ControllerId _1, int _1, Grid2D _1)
-	{
-		return m_compFight._0024SuC(_1, _1, _1);
-	}
-
-	public bool _0024tuC(ControllerId _1, out int _1, out List<Grid2D> _1)
-	{
-		return m_compFight._0024tuC(_1, out _1, out _1);
-	}
-
-	public bool _0024TuC(ControllerId _1, Grid2D _1, out int _1, out List<Grid2D> _1)
-	{
-		return m_compFight._0024TuC(_1, _1, out _1, out _1);
-	}
-
-	public bool _0024ZuC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
-	{
-		return m_compFight._0024ZuC(_1, _1, _1, out _1);
-	}
-
-	public IEnumerable<Grid2D> _0024uuC(ControllerId _1, Grid2D _1)
-	{
-		return m_compFight._0024uuC(_1, _1);
-	}
-
-	public bool _0024UuC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
-	{
-		return m_compFight._0024UuC(_1, _1, _1, out _1);
-	}
-
-	public int _0024vuC(ControllerId _1, int _1)
-	{
-		return m_compFight._0024vuC(_1, _1);
-	}
-
-	public int _0024VuC(ControllerId _1)
-	{
-		return m_compFight._0024VuC(_1);
-	}
-
-	public FightCmd _0024wuC(ControllerId _1, BattleActorChar _1)
-	{
-		return m_compFight._0024wuC(_1, _1);
-	}
-
-	public virtual void _0024ZYC(ControllerId _1, IEnumerable<int> _1)
-	{
-	}
-
-	private bool _0024azC(BattleTeamBase _1, int _1, out int _1)
-	{
-		return m_compFight._0024quC(_1, _1, out _1);
-	}
-
-	bool IBattleActorEnv._0024PAd(BattleTeamBase _1, int _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $azC
-		return this._0024azC(_1, _1, out _1);
-	}
-
-	public virtual void _0024AzC(ControllerId _1)
-	{
-	}
-
-	private IBattlePlayerCardGroupEnv _0024bzC()
-	{
-		return _0024ZyC();
-	}
-
-	IBattlePlayerCardGroupEnv IBattleActorEnv._0024qAd()
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $bzC
-		return this._0024bzC();
-	}
-
-	public virtual List<int> _0024BzC(ControllerId _1, int _1, ConfigDataSouShenEffectInfo _1)
-	{
-		return EnumerableEmptyRefs.EmptyListInts;
-	}
-
-	private IEnumerable<int> _0024czC(ControllerId _1)
-	{
-		return m_compPlayerEnv._0024sbd(_1);
-	}
-
-	IEnumerable<int> IBattleActorEnv._0024QAd(ControllerId _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $czC
-		return this._0024czC(_1);
-	}
-
-	public int _0024qPC(ControllerId _1)
-	{
-		return m_compFormationSetup._0024qPC(_1);
-	}
-
-	public int _0024QPC(ControllerId _1, FaBaoCustomizeType _1)
-	{
-		return m_compFormationSetup._0024QPC(_1, _1);
-	}
-
-	private List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024CzC(ControllerId _1)
-	{
-		return m_compFormationSetup._0024rPC(_1);
-	}
-
-	List<PlayerTeamBattleFormationInfo.ReInforceItem> IBattleTeamEnv._0024rPC(ControllerId _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $CzC
-		return this._0024CzC(_1);
-	}
-
-	private void _0024dzC(BattleCamp _1, List<int> _1, bool _1)
-	{
-		m_compAssist._0024sXC(_1, _1, _1);
-	}
-
-	void IBattleTeamEnv._0024RPC(BattleCamp _1, List<int> _1, bool _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $dzC
-		this._0024dzC(_1, _1, _1);
-	}
-
-	public void _0024UtC(List<CharInstanceInfo> _1, int _1)
-	{
-		m_compFormationSetup._0024UtC(_1, _1);
-	}
-
-	public List<CharInstanceInfo> _0024vtC()
-	{
-		return m_compFormationSetup._0024vtC();
-	}
-
-	public CharInstanceInfo _0024VtC(int _1)
-	{
-		return m_compFormationSetup._0024VtC(_1);
-	}
-
-	public int _0024wtC()
-	{
-		return m_compFormationSetup._0024wtC();
-	}
-
-	public int _0024WtC()
-	{
-		return m_compFormationSetup._0024WtC();
-	}
-
-	public int _0024xtC()
-	{
-		return m_compFormationSetup._0024xtC();
-	}
-
-	private bool _0024DzC(BattleActorBase _1, List<int> _1, out int _1)
-	{
-		return m_compStore._0024Jcd(_1, _1, out _1);
-	}
-
-	bool IBattleActorEnv._0024rAd(BattleActorBase _1, List<int> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $DzC
-		return this._0024DzC(_1, _1, out _1);
-	}
-
-	private bool _0024ezC(BattleActorBase _1, List<int> _1, out int _1)
-	{
-		return m_compStore._0024kcd(_1, _1, out _1);
-	}
-
-	bool IBattleActorEnv._0024RAd(BattleActorBase _1, List<int> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ezC
-		return this._0024ezC(_1, _1, out _1);
-	}
-
-	public int _0024EzC(ControllerId _1)
-	{
-		return _0024ArC(_1);
-	}
-
-	public void _0024fzC(ControllerId _1, int _1)
-	{
-		_0024brC(_1, _1);
-	}
-
-	public BattleTeamBase _0024FzC()
-	{
-		return m_compFight._0024KUC();
-	}
-
-	public BattleActorBase _0024gzC()
-	{
-		return m_compFight._0024lUC();
-	}
-
-	public void _0024GzC(BattleActorChar _1)
-	{
-		m_compFight._0024LUC(_1);
-	}
-
-	public void _0024hzC(BattleActorBase _1, SkillTypeEnum _1, int _1, bool _1)
-	{
-		m_compFight._0024sUC(_1, _1, _1, _1);
-	}
-
-	public void _0024HzC(BattleActorBase _1, CharacterEquipType _1, int _1)
-	{
-		m_compFight._0024SUC(_1, _1, _1);
-	}
-
-	public void _0024izC(BattleActorBase _1, CharacterEquipType _1)
-	{
-		m_compFight._0024tUC(_1, _1);
-	}
-
-	public void _0024IzC(BattleActorBase _1)
-	{
-		m_compFight._0024TUC(_1);
-	}
-
-	public bool _0024jzC()
-	{
-		if (m_compRebuild != null)
+		if (!m_compFormationSetup._0024jXC(_1, _1, _1, out _1))
 		{
-			return m_compBasicCtx._0024ozc();
+			return false;
 		}
-		return false;
+		return m_compFormationSetup._0024IXC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024JzC()
+	public bool _0024jXC(ControllerId _1, CharInstanceInfo _1, Grid2D _1, out int _1)
 	{
-		if (m_compRebuild != null)
+		return m_compFormationSetup._0024jXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024KXC(ControllerId _1, int _1, Grid2D _1, out int _1)
+	{
+		if (!m_compFormationSetup._0024lXC(_1, _1, _1, out _1))
 		{
-			return m_compRebuild._0024vxC();
+			return false;
 		}
-		return true;
+		return m_compFormationSetup._0024KXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024lXC(ControllerId _1, int _1, Grid2D _1, out int _1)
+	{
+		return m_compFormationSetup._0024lXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024LXC(BattleTeamBase _1, int _1, Grid2D _1, out int _1)
+	{
+		return m_compFormationSetup._0024LXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024mXC(BattleTeamBase _1, int _1, Grid2D _1, out int _1)
+	{
+		if (!m_compFormationSetup._0024LXC(_1, _1, _1, out _1))
+		{
+			return false;
+		}
+		return m_compFormationSetup._0024mXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024MXC(ControllerId _1, int _1, out int _1)
+	{
+		if (!_0024nXC(_1, _1, out _1))
+		{
+			return false;
+		}
+		return m_compFormationSetup._0024MXC(_1, _1, out _1);
+	}
+
+	public bool _0024nXC(ControllerId _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024nXC(_1, _1, out _1);
+	}
+
+	public bool _0024bWA(ControllerId _1, int _1, Grid2D _1, out int _1)
+	{
+		return m_compFormationSetup._0024MXC(_1, _1, out _1);
+	}
+
+	public bool _0024NXC(ControllerId _1, FaBaoInstanceInfo _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024NXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024oXC(ControllerId _1, FaBaoInstanceInfo _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024oXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024OXC(ControllerId _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024OXC(_1, _1, out _1);
+	}
+
+	public bool _0024pXC(ControllerId _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024pXC(_1, _1, out _1);
+	}
+
+	public bool _0024PXC(ControllerId _1, int _1, int _1, int _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024PXC(_1, _1, _1, _1, _1, out _1);
+	}
+
+	public bool _0024qXC(ControllerId _1, int _1, int _1, int _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024qXC(_1, _1, _1, _1, _1, out _1);
+	}
+
+	public bool _0024QXC(ControllerId _1, int _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024QXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024rXC(ControllerId _1, int _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024rXC(_1, _1, _1, out _1);
+	}
+
+	public List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024OuC(ControllerId _1)
+	{
+		return m_compFormationSetup._0024OuC(_1);
+	}
+
+	public bool _0024RXC(ControllerId _1, int _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024RXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024sXC(ControllerId _1, int _1, int _1, out int _1)
+	{
+		return m_compFormationSetup._0024sXC(_1, _1, _1, out _1);
+	}
+
+	public bool _0024byC(IBattleActorChar _1)
+	{
+		return m_compFormationSetup._0024byC(_1);
+	}
+
+	public bool _0024ByC(IBattleActorChar _1)
+	{
+		return m_compFormationSetup._0024ByC(_1);
+	}
+
+	public bool _0024BWA(IBattleActorChar _1)
+	{
+		return m_compBasicCtx._0024dDC().CharActorSetups.Find((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.CharacterId == _1._0024MIC() && battleSceneActorSetupInfo.ActorId == _1._0024AFC())?.UseCharConfInstanceData ?? false;
+	}
+
+	public bool _0024SXC(ControllerId _1, out int _1)
+	{
+		if (!m_compFormationSetup._0024tXC(_1, out _1))
+		{
+			return false;
+		}
+		return m_compFormationSetup._0024SXC(_1, out _1);
+	}
+
+	public bool _0024NxC(ControllerId _1, out int _1)
+	{
+		return m_compFormationSetup._0024NxC(_1, out _1);
+	}
+
+	public bool _0024oxC(ControllerId _1, out int _1)
+	{
+		return m_compFormationSetup._0024oxC(_1, out _1);
+	}
+
+	public bool _0024tXC(ControllerId _1, out int _1)
+	{
+		return m_compFormationSetup._0024tXC(_1, out _1);
+	}
+
+	public List<int> _0024TXC(string _1)
+	{
+		return m_compFormationSetup._0024TXC(_1);
 	}
 
 	public bool _0024cWA()
 	{
-		return m_compReplay != null;
+		return m_compReferee._0024lad();
 	}
 
-	private BattleActorChar _0024kzC()
+	public bool _0024CWA()
 	{
-		return m_compFight._0024pwC();
+		return m_compFight._0024hzC();
 	}
 
-	BattleActorChar IBattleActorEnv._0024GAd()
+	public bool _0024dWA()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kzC
-		return this._0024kzC();
+		return m_compFight._0024HzC();
 	}
 
-	private void _0024KzC(BattleActorChar _1)
+	public FightCtx _0024Udd()
 	{
-		m_compFight._0024PwC(_1);
+		return m_compFight._0024qzC();
 	}
 
-	void IBattleActorEnv._0024hAd(BattleActorChar _1)
+	public MovePassThroughInfo _0024vdd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KzC
-		this._0024KzC(_1);
+		return m_compFight._0024QzC();
 	}
 
-	private BattleActorChar _0024lzC()
+	public BattleActorWeatherBuf _0024Vdd()
 	{
-		return m_compFight._0024qwC();
+		return m_compFight._0024rzC();
 	}
 
-	BattleActorChar IBattleActorEnv._0024HAd()
+	public void _0024wdd(BattleActorWeatherBuf _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lzC
-		return this._0024lzC();
+		m_compFight._0024RzC(_1);
 	}
 
-	private void _0024LzC(BattleActorChar _1)
+	public BattleActorEnclosureBuf _0024Wdd()
 	{
-		m_compFight._0024QwC(_1);
+		return m_compFight._0024szC();
 	}
 
-	void IBattleActorEnv._0024iAd(BattleActorChar _1)
+	public void _0024xdd(BattleActorEnclosureBuf _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LzC
-		this._0024LzC(_1);
+		m_compFight._0024SzC(_1);
 	}
 
-	public void _0024mzC(BattleActorChar _1)
+	public ActorSkillBase _0024Xdd()
 	{
-		m_compFight._0024rUC(_1);
+		return m_compFight._0024HZC();
 	}
 
-	public void _0024MzC(BattleActorChar _1)
+	private void _0024ydd(BattleActorBase _1)
 	{
-		m_compFight._0024RUC(_1);
+		m_compActorContainer4Actor._0024RUC(_1);
 	}
 
-	public void _0024nzC(BattleActorChar _1)
+	void IBattleActorEnv._0024hfd(BattleActorBase _1)
 	{
-		m_compFight._0024uUC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ydd
+		this._0024ydd(_1);
 	}
 
-	private void _0024NzC()
+	private void _0024Ydd(BattleActorBase _1)
 	{
-		m_compFight._0024UUC();
+		m_compActorContainer4Actor._0024sUC(_1);
 	}
 
-	void IBattleActorEnv._0024IAd()
+	void IBattleActorEnv._0024Hfd(BattleActorBase _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NzC
-		this._0024NzC();
+		//ILSpy generated this explicit interface implementation from .override directive in $Ydd
+		this._0024Ydd(_1);
 	}
 
-	private void _0024ozC()
+	private List<BattleActorBase> _0024zdd()
 	{
-		m_compFight._0024vUC();
+		return m_compActorContainer4Actor._0024SUC();
 	}
 
-	void IBattleActorEnv._0024jAd()
+	List<BattleActorBase> IBattleActorEnv._0024ifd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ozC
-		this._0024ozC();
+		//ILSpy generated this explicit interface implementation from .override directive in $zdd
+		return this._0024zdd();
 	}
 
-	private void _0024OzC()
+	private void _0024Zdd(List<int> _1)
 	{
-		m_compFight._0024VUC();
+		m_compSceneActionHandler._0024WAd(_1);
 	}
 
-	void IBattleActorEnv._0024JAd()
+	void IBattleActorEnv._0024ufd(List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $OzC
-		this._0024OzC();
+		//ILSpy generated this explicit interface implementation from .override directive in $Zdd
+		this._0024Zdd(_1);
 	}
 
-	private void _0024pzC()
+	public virtual void _0024aDd(int _1)
 	{
-		m_compFight._0024xUC();
 	}
 
-	void IBattleActorEnv._0024kAd()
+	public int _0024ADd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pzC
-		this._0024pzC();
+		return m_battleSceneInfo.ID;
 	}
 
-	private SkillCastPreview _0024PzC()
+	public BattleTeamType? _0024bDd()
 	{
-		return m_compFight._0024evC();
+		return m_compReferee._0024Lad();
 	}
 
-	SkillCastPreview IBattleActorEnv._0024KAd()
+	public int _0024izC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $PzC
-		return this._0024PzC();
+		return m_compFight._0024izC();
 	}
 
-	private void _0024qzC(SkillCastPreview _1)
+	public int _0024IzC()
 	{
-		m_compFight._0024EvC(_1);
+		return m_compFight._0024IzC();
 	}
 
-	void IBattleActorEnv._0024lAd(SkillCastPreview _1)
+	public int _0024jzC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qzC
-		this._0024qzC(_1);
+		return m_compFight._0024jzC();
 	}
 
-	private void _0024QzC(int _1, IEnumerable<BattleGrid> _1, BattleActorChar _1, ActorSkillBase _1, BattleDir? _1, bool _1)
+	public int _0024JzC()
 	{
-		m_compMap._0024SZc(_1, _1, _1, _1, _1, _1);
+		return m_compFight._0024JzC();
 	}
 
-	void IBattleActorEnv._0024LAd(int _1, IEnumerable<BattleGrid> _1, BattleActorChar _1, ActorSkillBase _1, BattleDir? _1, bool _1)
+	public int _0024KYC(BattleActorChar _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $QzC
-		this._0024QzC(_1, _1, _1, _1, _1, _1);
+		return m_compFight._0024KYC(_1);
 	}
 
-	private void _0024rzC()
+	public int _0024lYC(BattleActorChar _1)
 	{
-		foreach (BattleActorChar item in _0024nqC())
+		return m_compFight._0024lYC(_1);
+	}
+
+	public int _0024LYC(BattleActorChar _1, out List<int> _1)
+	{
+		return m_compFight._0024LYC(_1, out _1);
+	}
+
+	public int _0024mYC(BattleActorChar _1, ActorSkillBase _1, BattleGrid _1, BattleGrid _1, out List<int> _1)
+	{
+		return m_compFight._0024mYC(_1, _1, _1, _1, out _1);
+	}
+
+	public bool _0024pYC(BattleActorChar _1)
+	{
+		return m_compFight._0024pYC(_1);
+	}
+
+	public int _0024MYC()
+	{
+		return m_compFight._0024MYC();
+	}
+
+	public List<LingMaiDamageRateInfo> _0024nYC()
+	{
+		return m_compFight._0024nYC();
+	}
+
+	public List<int> _0024NYC()
+	{
+		return m_compFight._0024NYC();
+	}
+
+	public int _0024QYC(int _1)
+	{
+		bool _2;
+		return _0024rYC(_1, out _2);
+	}
+
+	public int _0024rYC(int _1, out bool _1)
+	{
+		return m_compFight._0024rYC(_1, out _1);
+	}
+
+	public bool _0024kzC(ControllerId _1, int _1, out int _1)
+	{
+		return m_compFight._0024kzC(_1, _1, out _1);
+	}
+
+	public bool _0024KzC(ControllerId _1, int _1, Grid2D _1, out int _1)
+	{
+		return m_compFight._0024KzC(_1, _1, _1, out _1);
+	}
+
+	public IEnumerable<BattleGrid> _0024lzC(ControllerId _1, int _1)
+	{
+		return m_compFight._0024lzC(_1, _1);
+	}
+
+	public int _0024LzC(ControllerId _1)
+	{
+		return m_compFight._0024LzC(_1);
+	}
+
+	public bool _0024TYC(ControllerId _1, int _1, out int _1, out List<Grid2D> _1)
+	{
+		return m_compFight._0024TYC(_1, _1, out _1, out _1);
+	}
+
+	public bool _0024uYC(ControllerId _1, int _1, Grid2D _1, out int _1, out List<Grid2D> _1)
+	{
+		return m_compFight._0024uYC(_1, _1, _1, out _1, out _1);
+	}
+
+	public IEnumerable<Grid2D> _0024UYC(ControllerId _1, int _1, Grid2D _1)
+	{
+		return m_compFight._0024UYC(_1, _1, _1);
+	}
+
+	public bool _0024vYC(ControllerId _1, out int _1, out List<Grid2D> _1)
+	{
+		return m_compFight._0024vYC(_1, out _1, out _1);
+	}
+
+	public bool _0024VYC(ControllerId _1, Grid2D _1, out int _1, out List<Grid2D> _1)
+	{
+		return m_compFight._0024VYC(_1, _1, out _1, out _1);
+	}
+
+	public bool _0024BzC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
+	{
+		return m_compFight._0024BzC(_1, _1, _1, out _1);
+	}
+
+	public IEnumerable<Grid2D> _0024wYC(ControllerId _1, Grid2D _1)
+	{
+		return m_compFight._0024wYC(_1, _1);
+	}
+
+	public bool _0024WYC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
+	{
+		return m_compFight._0024WYC(_1, _1, _1, out _1);
+	}
+
+	public int _0024xYC(ControllerId _1, int _1)
+	{
+		return m_compFight._0024xYC(_1, _1);
+	}
+
+	public int _0024XYC(ControllerId _1)
+	{
+		return m_compFight._0024XYC(_1);
+	}
+
+	public FightCmd _0024yYC(ControllerId _1, BattleActorChar _1)
+	{
+		return m_compFight._0024yYC(_1, _1);
+	}
+
+	public virtual void _0024BDd(ControllerId _1, IEnumerable<int> _1)
+	{
+	}
+
+	private bool _0024cDd(BattleTeamBase _1, int _1, out int _1)
+	{
+		return m_compFight._0024sYC(_1, _1, out _1);
+	}
+
+	bool IBattleActorEnv._0024Rfd(BattleTeamBase _1, int _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $cDd
+		return this._0024cDd(_1, _1, out _1);
+	}
+
+	public virtual void _0024CDd(ControllerId _1)
+	{
+	}
+
+	private IBattlePlayerCardGroupEnv _0024dDd()
+	{
+		return _0024Bdd();
+	}
+
+	IBattlePlayerCardGroupEnv IBattleActorEnv._0024sfd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $dDd
+		return this._0024dDd();
+	}
+
+	public virtual List<int> _0024DDd(ControllerId _1, int _1, ConfigDataSouShenEffectInfo _1)
+	{
+		return EnumerableEmptyRefs.EmptyListInts;
+	}
+
+	private IEnumerable<int> _0024eDd(ControllerId _1)
+	{
+		return m_compPlayerEnv._0024uFd(_1);
+	}
+
+	IEnumerable<int> IBattleActorEnv._0024Sfd(ControllerId _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $eDd
+		return this._0024eDd(_1);
+	}
+
+	public int _0024NuC(ControllerId _1)
+	{
+		return m_compFormationSetup._0024NuC(_1);
+	}
+
+	public int _0024ouC(ControllerId _1, FaBaoCustomizeType _1)
+	{
+		return m_compFormationSetup._0024ouC(_1, _1);
+	}
+
+	private List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024EDd(ControllerId _1)
+	{
+		return m_compFormationSetup._0024OuC(_1);
+	}
+
+	List<PlayerTeamBattleFormationInfo.ReInforceItem> IBattleTeamEnv._0024OuC(ControllerId _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $EDd
+		return this._0024EDd(_1);
+	}
+
+	private void _0024fDd(BattleCamp _1, List<int> _1, bool _1)
+	{
+		m_compAssist._0024ucd(_1, _1, _1);
+	}
+
+	void IBattleTeamEnv._0024puC(BattleCamp _1, List<int> _1, bool _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $fDd
+		this._0024fDd(_1, _1, _1);
+	}
+
+	public void _0024xXC(List<CharInstanceInfo> _1, int _1)
+	{
+		m_compFormationSetup._0024xXC(_1, _1);
+	}
+
+	public List<CharInstanceInfo> _0024XXC()
+	{
+		return m_compFormationSetup._0024XXC();
+	}
+
+	public CharInstanceInfo _0024yXC(int _1)
+	{
+		return m_compFormationSetup._0024yXC(_1);
+	}
+
+	public int _0024YXC()
+	{
+		return m_compFormationSetup._0024YXC();
+	}
+
+	public int _0024zXC()
+	{
+		return m_compFormationSetup._0024zXC();
+	}
+
+	public int _0024ZXC()
+	{
+		return m_compFormationSetup._0024ZXC();
+	}
+
+	private bool _0024FDd(BattleActorBase _1, List<int> _1, out int _1)
+	{
+		return m_compStore._0024LGd(_1, _1, out _1);
+	}
+
+	bool IBattleActorEnv._0024tfd(BattleActorBase _1, List<int> _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $FDd
+		return this._0024FDd(_1, _1, out _1);
+	}
+
+	private bool _0024gDd(BattleActorBase _1, List<int> _1, out int _1)
+	{
+		return m_compStore._0024mGd(_1, _1, out _1);
+	}
+
+	bool IBattleActorEnv._0024Tfd(BattleActorBase _1, List<int> _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $gDd
+		return this._0024gDd(_1, _1, out _1);
+	}
+
+	public int _0024GDd(ControllerId _1)
+	{
+		return _0024dVC(_1);
+	}
+
+	public void _0024hDd(ControllerId _1, int _1)
+	{
+		_0024DVC(_1, _1);
+	}
+
+	public BattleTeamBase _0024HDd()
+	{
+		return m_compFight._0024MzC();
+	}
+
+	public BattleActorBase _0024iDd()
+	{
+		return m_compFight._0024nzC();
+	}
+
+	public void _0024IDd(BattleActorChar _1)
+	{
+		m_compFight._0024NzC(_1);
+	}
+
+	public void _0024jDd(BattleActorBase _1, SkillTypeEnum _1, int _1, bool _1)
+	{
+		m_compFight._0024uzC(_1, _1, _1, _1);
+	}
+
+	public void _0024JDd(BattleActorBase _1, CharacterEquipType _1, int _1)
+	{
+		m_compFight._0024UzC(_1, _1, _1);
+	}
+
+	public void _0024kDd(BattleActorBase _1, CharacterEquipType _1)
+	{
+		m_compFight._0024vzC(_1, _1);
+	}
+
+	public void _0024KDd(BattleActorBase _1)
+	{
+		m_compFight._0024VzC(_1);
+	}
+
+	public bool _0024lDd()
+	{
+		if (m_compRebuild != null)
 		{
-			item._0024iBC();
+			return m_compBasicCtx._0024kDC();
 		}
+		return false;
 	}
 
-	void IBattleActorEnv._0024mAd()
+	public bool _0024LDd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rzC
-		this._0024rzC();
-	}
-
-	private bool _0024RzC(ControllerId _1, BattleActorBase _1)
-	{
-		return m_compPlayerEnv._0024rbd(_1, _1);
-	}
-
-	bool IBattleActorEnv._0024MAd(ControllerId _1, BattleActorBase _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $RzC
-		return this._0024RzC(_1, _1);
-	}
-
-	public void _0024CWA(BattleViewProcessType _1)
-	{
-		m_compFight._0024gvC(_1);
-	}
-
-	public bool _0024szC()
-	{
-		return m_compFight._0024YuC();
-	}
-
-	public void _0024SzC(int _1, FightCmd _1)
-	{
-		m_compFight._0024GvC(_1);
-	}
-
-	public void _0024dWA(ActionProcess _1)
-	{
-		m_compProcessQueue._0024CZc(_1);
+		if (m_compRebuild != null)
+		{
+			return m_compRebuild._0024xBd();
+		}
+		return true;
 	}
 
 	public bool _0024DWA()
 	{
-		return m_compProcessQueue._0024BZc();
+		return m_compReplay != null;
 	}
 
-	public BattleActorChar _0024eWA()
+	private BattleActorChar _0024mDd()
 	{
-		return m_compFight._0024HvC();
+		return m_compFight._0024rAd();
 	}
 
-	public bool _0024EWA(ControllerId _1, int _1, out int _1)
+	BattleActorChar IBattleActorEnv._0024Ifd()
 	{
-		if (!_0024FWA())
+		//ILSpy generated this explicit interface implementation from .override directive in $mDd
+		return this._0024mDd();
+	}
+
+	private void _0024MDd(BattleActorChar _1)
+	{
+		m_compFight._0024RAd(_1);
+	}
+
+	void IBattleActorEnv._0024jfd(BattleActorChar _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $MDd
+		this._0024MDd(_1);
+	}
+
+	private BattleActorChar _0024nDd()
+	{
+		return m_compFight._0024sAd();
+	}
+
+	BattleActorChar IBattleActorEnv._0024Jfd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $nDd
+		return this._0024nDd();
+	}
+
+	private void _0024NDd(BattleActorChar _1)
+	{
+		m_compFight._0024SAd(_1);
+	}
+
+	void IBattleActorEnv._0024kfd(BattleActorChar _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $NDd
+		this._0024NDd(_1);
+	}
+
+	public void _0024oDd(BattleActorChar _1)
+	{
+		m_compFight._0024tzC(_1);
+	}
+
+	public void _0024ODd(BattleActorChar _1)
+	{
+		m_compFight._0024TzC(_1);
+	}
+
+	public void _0024pDd(BattleActorChar _1)
+	{
+		m_compFight._0024wzC(_1);
+	}
+
+	private void _0024PDd()
+	{
+		m_compFight._0024WzC();
+	}
+
+	void IBattleActorEnv._0024Kfd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $PDd
+		this._0024PDd();
+	}
+
+	private void _0024qDd()
+	{
+		m_compFight._0024xzC();
+	}
+
+	void IBattleActorEnv._0024lfd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $qDd
+		this._0024qDd();
+	}
+
+	private void _0024QDd()
+	{
+		m_compFight._0024XzC();
+	}
+
+	void IBattleActorEnv._0024Lfd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $QDd
+		this._0024QDd();
+	}
+
+	private void _0024rDd()
+	{
+		m_compFight._0024zzC();
+	}
+
+	void IBattleActorEnv._0024mfd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $rDd
+		this._0024rDd();
+	}
+
+	private SkillCastPreview _0024RDd()
+	{
+		return m_compFight._0024gZC();
+	}
+
+	SkillCastPreview IBattleActorEnv._0024Mfd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $RDd
+		return this._0024RDd();
+	}
+
+	private void _0024sDd(SkillCastPreview _1)
+	{
+		m_compFight._0024GZC(_1);
+	}
+
+	void IBattleActorEnv._0024nfd(SkillCastPreview _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $sDd
+		this._0024sDd(_1);
+	}
+
+	private void _0024SDd(int _1, IEnumerable<BattleGrid> _1, BattleActorChar _1, ActorSkillBase _1, BattleDir? _1, bool _1)
+	{
+		m_compMap._0024oeC(_1, _1, _1, _1, _1, _1);
+	}
+
+	void IBattleActorEnv._0024Nfd(int _1, IEnumerable<BattleGrid> _1, BattleActorChar _1, ActorSkillBase _1, BattleDir? _1, bool _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $SDd
+		this._0024SDd(_1, _1, _1, _1, _1, _1);
+	}
+
+	private void _0024tDd()
+	{
+		foreach (BattleActorChar item in _0024PUC())
+		{
+			item._0024CJC();
+		}
+	}
+
+	void IBattleActorEnv._0024ofd()
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $tDd
+		this._0024tDd();
+	}
+
+	private bool _0024TDd(ControllerId _1, BattleActorBase _1)
+	{
+		return m_compPlayerEnv._0024tFd(_1, _1);
+	}
+
+	bool IBattleActorEnv._0024Ofd(ControllerId _1, BattleActorBase _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $TDd
+		return this._0024TDd(_1, _1);
+	}
+
+	public void _0024eWA(BattleViewProcessType _1)
+	{
+		m_compFight._0024iZC(_1);
+	}
+
+	public bool _0024uDd()
+	{
+		return m_compFight._0024AzC();
+	}
+
+	public void _0024UDd(int _1, FightCmd _1)
+	{
+		m_compFight._0024IZC(_1);
+	}
+
+	public void _0024EWA(ActionProcess _1)
+	{
+		m_compProcessQueue._0024yDC(_1);
+	}
+
+	public bool _0024fWA()
+	{
+		return m_compProcessQueue._0024XDC();
+	}
+
+	public BattleActorChar _0024FWA()
+	{
+		return m_compFight._0024JZC();
+	}
+
+	public bool _0024gWA(ControllerId _1, int _1, out int _1)
+	{
+		if (!_0024hWA())
 		{
 			_1 = 1009;
 			return false;
 		}
-		return m_compFight._0024ivC(_1, _1, out _1);
+		return m_compFight._0024kZC(_1, _1, out _1);
 	}
 
-	public bool _0024fWA(ControllerId _1, int _1)
+	public bool _0024GWA(ControllerId _1, int _1)
 	{
-		if (!_0024FWA())
+		if (!_0024hWA())
 		{
 			return false;
 		}
-		return m_compFight._0024IvC(_1, _1);
+		return m_compFight._0024KZC(_1, _1);
 	}
 
-	private bool _0024FWA()
+	private bool _0024hWA()
 	{
 		if (BattleAutoCastSkillManager.IsInAutoPlaying())
 		{
 			return true;
 		}
-		if (m_compChoose._0024ebd())
+		if (m_compChoose._0024gFd())
 		{
 			return false;
 		}
-		if (_0024UwA())
-		{
-			return false;
-		}
-		return true;
-	}
-
-	public bool _0024gWA(ControllerId _1, int _1)
-	{
-		return m_compFight._0024jvC(_1, _1);
-	}
-
-	public bool _0024GWA(ControllerId _1, int _1, Grid2D _1)
-	{
-		return m_compFight._0024JvC(_1, _1, _1);
-	}
-
-	public bool _0024hWA(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, Grid2D _1, out int _1, List<int> _1 = null, bool _1 = false)
-	{
-		return m_compFight._0024kvC(_1, _1, _1, _1, _1, _1, out _1, _1, _1);
-	}
-
-	public bool _0024HWA(ControllerId _1, int _1, Grid2D _1, out int _1)
-	{
-		return m_compFight._0024lvC(_1, _1, _1, _1: false, out _1);
-	}
-
-	public bool _0024iWA(ControllerId _1, int _1, Grid2D _1, bool _1, out int _1)
-	{
-		return m_compFight._0024lvC(_1, _1, _1, _1, out _1);
-	}
-
-	public bool _0024IWA(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
-	{
-		return m_compFight._0024LvC(_1, _1, _1, _1, _1, out _1);
-	}
-
-	public void _0024jWA(ControllerId _1, bool _1)
-	{
-		m_compFight._0024MvC(_1, _1);
-	}
-
-	public bool _0024JWA(ControllerId _1, int _1, int _1, out int _1)
-	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
-		if (battleActorBase == null)
-		{
-			_1 = 1026;
-			return false;
-		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
-		{
-			_1 = 1044;
-			return false;
-		}
-		if (_0024dtC())
-		{
-			_1 = 1046;
-			return false;
-		}
-		if (!_0024kWA(battleActorBase, _1: true, _1, out _1))
-		{
-			return false;
-		}
-		battleActorBase._0024pCC(_1);
-		_1 = 0;
-		return true;
-	}
-
-	private bool _0024kWA(BattleActorBase _1, bool _1, int _1, out int _1)
-	{
-		if (!_1._0024VCC(_1, _1, out _1))
+		if (_0024wwA())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024KWA(ControllerId _1, int _1, int _1, out int _1)
+	public bool _0024HWA(ControllerId _1, int _1)
 	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
-		if (battleActorBase == null)
-		{
-			_1 = 1026;
-			return false;
-		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
-		{
-			_1 = 1044;
-			return false;
-		}
-		if (_0024dtC())
-		{
-			_1 = 1046;
-			return false;
-		}
-		if (battleActorBase._0024OCC().FirstOrDefault((int num) => num == _1) == 0)
-		{
-			_1 = 3207;
-			return false;
-		}
-		battleActorBase._0024qCC(_1);
-		_1 = 0;
-		return true;
+		return m_compFight._0024lZC(_1, _1);
+	}
+
+	public bool _0024iWA(ControllerId _1, int _1, Grid2D _1)
+	{
+		return m_compFight._0024LZC(_1, _1, _1);
+	}
+
+	public bool _0024IWA(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, Grid2D _1, out int _1, List<int> _1 = null, bool _1 = false)
+	{
+		return m_compFight._0024mZC(_1, _1, _1, _1, _1, _1, out _1, _1, _1);
+	}
+
+	public bool _0024jWA(ControllerId _1, int _1, Grid2D _1, out int _1)
+	{
+		return m_compFight._0024nZC(_1, _1, _1, _1: false, out _1);
+	}
+
+	public bool _0024JWA(ControllerId _1, int _1, Grid2D _1, bool _1, out int _1)
+	{
+		return m_compFight._0024nZC(_1, _1, _1, _1, out _1);
+	}
+
+	public bool _0024kWA(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
+	{
+		return m_compFight._0024NZC(_1, _1, _1, _1, _1, out _1);
+	}
+
+	public void _0024KWA(ControllerId _1, bool _1)
+	{
+		m_compFight._0024OZC(_1, _1);
 	}
 
 	public bool _0024lWA(ControllerId _1, int _1, int _1, out int _1)
 	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
 		if (battleActorBase == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
 		{
 			_1 = 1044;
 			return false;
 		}
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		if (!_0024kWA(battleActorBase, _1: false, _1, out _1))
+		if (!_0024LWA(battleActorBase, _1: true, _1, out _1))
 		{
 			return false;
 		}
-		battleActorBase._0024SCC(_1);
+		battleActorBase._0024KhC(_1);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024LWA(ControllerId _1, int _1, int _1, out int _1)
+	private bool _0024LWA(BattleActorBase _1, bool _1, int _1, out int _1)
 	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
+		if (!_1._0024rhC(_1, _1, out _1))
+		{
+			return false;
+		}
+		return true;
+	}
+
+	public bool _0024mWA(ControllerId _1, int _1, int _1, out int _1)
+	{
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
 		if (battleActorBase == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
 		{
 			_1 = 1044;
 			return false;
 		}
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		if (battleActorBase._0024sCC().FirstOrDefault((int num) => num == _1) == 0)
+		if (battleActorBase._0024khC().FirstOrDefault((int num) => num == _1) == 0)
 		{
 			_1 = 3207;
 			return false;
 		}
-		battleActorBase._0024TCC(_1);
+		battleActorBase._0024LhC(_1);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024mWA(ControllerId _1, int _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
+	public bool _0024MWA(ControllerId _1, int _1, int _1, out int _1)
 	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
 		if (battleActorBase == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
 		{
 			_1 = 1044;
 			return false;
 		}
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		if (!_0024MWA(battleActorBase, _1, _1, out _1))
+		if (!_0024LWA(battleActorBase, _1: false, _1, out _1))
 		{
 			return false;
 		}
-		if (!_0024NWA(_1, _1, _1, out _1))
+		battleActorBase._0024ohC(_1);
+		_1 = 0;
+		return true;
+	}
+
+	public bool _0024nWA(ControllerId _1, int _1, int _1, out int _1)
+	{
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
+		if (battleActorBase == null)
+		{
+			_1 = 1026;
+			return false;
+		}
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
+		{
+			_1 = 1044;
+			return false;
+		}
+		if (_0024FXC())
+		{
+			_1 = 1046;
+			return false;
+		}
+		if (battleActorBase._0024NhC().FirstOrDefault((int num) => num == _1) == 0)
+		{
+			_1 = 3207;
+			return false;
+		}
+		battleActorBase._0024phC(_1);
+		_1 = 0;
+		return true;
+	}
+
+	public bool _0024NWA(ControllerId _1, int _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
+	{
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
+		if (battleActorBase == null)
+		{
+			_1 = 1026;
+			return false;
+		}
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
+		{
+			_1 = 1044;
+			return false;
+		}
+		if (_0024FXC())
+		{
+			_1 = 1046;
+			return false;
+		}
+		if (!_0024oWA(battleActorBase, _1, _1, out _1))
+		{
+			return false;
+		}
+		if (!_0024pWA(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -2561,31 +2561,31 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	private bool _0024MWA(BattleActorBase _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
+	private bool _0024oWA(BattleActorBase _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
 	{
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024nWA(ControllerId _1, int _1, CharacterEquipType _1, out int _1)
+	public bool _0024OWA(ControllerId _1, int _1, CharacterEquipType _1, out int _1)
 	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
 		if (battleActorBase == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
 		{
 			_1 = 1044;
 			return false;
 		}
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		if (_0024oWA(battleActorBase))
+		if (_0024PWA(battleActorBase))
 		{
 			_1 = 1044;
 			return false;
@@ -2595,22 +2595,22 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	public bool _0024NWA(ControllerId _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
+	public bool _0024pWA(ControllerId _1, CharacterEquipType _1, InstanceBagItem _1, out int _1)
 	{
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		IEnumerable<BattleTeamBase> enumerable = m_compActorContainer4Actor._0024KqC(_1);
+		IEnumerable<BattleTeamBase> enumerable = m_compActorContainer4Actor._0024nUC(_1);
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		foreach (BattleTeamBase item in enumerable)
 		{
-			list.AddRange(item._0024MHA());
+			list.AddRange(item._0024JHA());
 		}
 		foreach (BattleActorBase item2 in list)
 		{
-			if (!_0024oWA(item2) && item2._0024Ui(_1, _1))
+			if (!_0024PWA(item2) && item2._0024Ui(_1, _1))
 			{
 				item2._0024ui(_1);
 			}
@@ -2619,7 +2619,7 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	private bool _0024oWA(BattleActorBase _1)
+	private bool _0024PWA(BattleActorBase _1)
 	{
 		if (!(_1 is BattleActorChar battleActorChar))
 		{
@@ -2638,25 +2638,25 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	public bool _0024OWA(ControllerId _1, int _1, long _1, out int _1)
+	public bool _0024qWA(ControllerId _1, int _1, long _1, out int _1)
 	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
 		if (battleActorBase == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
 		{
 			_1 = 1044;
 			return false;
 		}
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		if (_0024oWA(battleActorBase))
+		if (_0024PWA(battleActorBase))
 		{
 			_1 = 1044;
 			return false;
@@ -2666,25 +2666,25 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	public bool _0024pWA(ControllerId _1, int _1, int _1, SoulItemInfo _1, out int _1)
+	public bool _0024QWA(ControllerId _1, int _1, int _1, SoulItemInfo _1, out int _1)
 	{
-		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024LqC(_1);
+		BattleActorBase battleActorBase = m_compActorContainer4Actor._0024oUC(_1);
 		if (battleActorBase == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (battleActorBase._0024KbC()._0024rHA() != _1)
+		if (battleActorBase._0024GFC()._0024oHA() != _1)
 		{
 			_1 = 1044;
 			return false;
 		}
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		if (!_0024TWA(battleActorBase, _1, _1, out _1))
+		if (!_0024vWA(battleActorBase, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -2693,22 +2693,22 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	public bool _0024PWA(ControllerId _1, long _1, out int _1)
+	public bool _0024rWA(ControllerId _1, long _1, out int _1)
 	{
-		if (_0024dtC())
+		if (_0024FXC())
 		{
 			_1 = 1046;
 			return false;
 		}
-		IEnumerable<BattleTeamBase> enumerable = m_compActorContainer4Actor._0024KqC(_1);
+		IEnumerable<BattleTeamBase> enumerable = m_compActorContainer4Actor._0024nUC(_1);
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		foreach (BattleTeamBase item in enumerable)
 		{
-			list.AddRange(item._0024MHA());
+			list.AddRange(item._0024JHA());
 		}
 		foreach (BattleActorBase item2 in list)
 		{
-			if (!_0024oWA(item2) && item2._0024wi(_1) != null)
+			if (!_0024PWA(item2) && item2._0024wi(_1) != null)
 			{
 				item2._0024Vi(_1);
 			}
@@ -2717,523 +2717,523 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return true;
 	}
 
-	public bool _0024qWA(ControllerId _1, int _1, Grid2D _1, out int _1)
+	public bool _0024RWA(ControllerId _1, int _1, Grid2D _1, out int _1)
 	{
-		if (!_0024FWA())
+		if (!_0024hWA())
 		{
 			_1 = 1009;
 			return false;
 		}
-		return m_compFight._0024nvC(_1, _1, _1, out _1);
+		return m_compFight._0024pZC(_1, _1, _1, out _1);
 	}
 
-	public virtual bool _0024tzC(ControllerId _1, List<int> _1, long _1, out int _1)
+	public virtual bool _0024vDd(ControllerId _1, List<int> _1, long _1, out int _1)
 	{
-		return m_compFormationSetup._0024btC(_1, _1, _1, out _1);
+		return m_compFormationSetup._0024DXC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024QWA(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
+	public bool _0024sWA(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
 	{
-		return m_compFight._0024WuC(_1, _1, _1, _1, _1, out _1);
+		return m_compFight._0024YYC(_1, _1, _1, _1, _1, out _1);
 	}
 
-	public bool _0024rWA(ControllerId _1, int _1, out int _1)
+	public bool _0024SWA(ControllerId _1, int _1, out int _1)
 	{
-		return m_compFight._0024xuC(_1, _1, out _1);
+		return m_compFight._0024zYC(_1, _1, out _1);
 	}
 
-	public bool _0024RWA(ControllerId _1, int _1, Grid2D _1, Grid2D _1, out int _1)
+	public bool _0024tWA(ControllerId _1, int _1, Grid2D _1, Grid2D _1, out int _1)
 	{
-		return m_compFight._0024XuC(_1, _1, _1, _1, out _1);
+		return m_compFight._0024ZYC(_1, _1, _1, _1, out _1);
 	}
 
-	public bool _0024sWA(ControllerId _1, int _1, out int _1)
+	public bool _0024TWA(ControllerId _1, int _1, out int _1)
 	{
-		return m_compFight._0024yuC(_1, _1, out _1);
+		return m_compFight._0024azC(_1, _1, out _1);
 	}
 
-	public bool _0024SWA(ControllerId _1, Grid2D _1, Grid2D _1, int _1, out int _1)
+	public bool _0024uWA(ControllerId _1, Grid2D _1, Grid2D _1, int _1, out int _1)
 	{
-		return m_compFight._0024zuC(_1, _1, _1, _1, out _1);
+		return m_compFight._0024bzC(_1, _1, _1, _1, out _1);
 	}
 
-	public bool _0024tWA(ControllerId _1, string _1, out int _1)
+	public bool _0024UWA(ControllerId _1, string _1, out int _1)
 	{
-		return m_compFight._0024TvC(_1, _1, out _1);
+		return m_compFight._0024VZC(_1, _1, out _1);
 	}
 
-	private bool _0024TWA(BattleActorBase _1, int _1, SoulItemInfo _1, out int _1)
+	private bool _0024vWA(BattleActorBase _1, int _1, SoulItemInfo _1, out int _1)
 	{
 		_1 = 0;
 		return true;
 	}
 
-	public void _0024uWA(IBattleEventListener _1)
+	public void _0024VWA(IBattleEventListener _1)
 	{
-		m_compEventDispatcher._0024SxC(_1);
+		m_compEventDispatcher._0024UBd(_1);
 	}
 
-	public void _0024UWA(IBattleEventListener _1)
+	public void _0024wWA(IBattleEventListener _1)
 	{
-		m_compEventDispatcher._0024txC(_1);
+		m_compEventDispatcher._0024vBd(_1);
 	}
 
-	public void _0024vWA(Action<Battle4CutScene> _1)
+	public void _0024WWA(Action<Battle4CutScene> _1)
 	{
-		m_compEventDispatcher._0024ZwC(_1);
-	}
-
-	public void _0024VWA(Action<Battle4CutScene> _1)
-	{
-		m_compEventDispatcher._0024aWC(_1);
-	}
-
-	public void _0024wWA(Action _1)
-	{
-		m_compEventDispatcher._0024AWC(_1);
-	}
-
-	public void _0024WWA(Action _1)
-	{
-		m_compEventDispatcher._0024bWC(_1);
+		m_compEventDispatcher._0024Bbd(_1);
 	}
 
 	public void _0024xWA(Action<Battle4CutScene> _1)
 	{
-		m_compEventDispatcher._0024BWC(_1);
+		m_compEventDispatcher._0024cbd(_1);
 	}
 
-	public void _0024XWA(Action<Battle4CutScene> _1)
+	public void _0024XWA(Action _1)
 	{
-		m_compEventDispatcher._0024cWC(_1);
+		m_compEventDispatcher._0024Cbd(_1);
 	}
 
 	public void _0024yWA(Action _1)
 	{
-		m_compEventDispatcher._0024CWC(_1);
+		m_compEventDispatcher._0024dbd(_1);
 	}
 
-	public void _0024YWA(Action _1)
+	public void _0024YWA(Action<Battle4CutScene> _1)
 	{
-		m_compEventDispatcher._0024dWC(_1);
+		m_compEventDispatcher._0024Dbd(_1);
 	}
 
-	public void _0024zWA(Action<BattleRecord> _1)
+	public void _0024zWA(Action<Battle4CutScene> _1)
 	{
-		m_compEventDispatcher._0024DWC(_1);
+		m_compEventDispatcher._0024ebd(_1);
 	}
 
-	public void _0024ZWA(Action<BattleRecord> _1)
+	public void _0024ZWA(Action _1)
 	{
-		m_compEventDispatcher._0024eWC(_1);
+		m_compEventDispatcher._0024Ebd(_1);
 	}
 
-	public void _0024axA(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
+	public void _0024axA(Action _1)
 	{
-		m_compEventDispatcher._0024EWC(_1);
+		m_compEventDispatcher._0024fbd(_1);
 	}
 
-	public void _0024AxA(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
+	public void _0024AxA(Action<BattleRecord> _1)
 	{
-		m_compEventDispatcher._0024fWC(_1);
+		m_compEventDispatcher._0024Fbd(_1);
 	}
 
-	public void _0024bxA(Action<BattleTeamPlayer> _1)
+	public void _0024bxA(Action<BattleRecord> _1)
 	{
-		m_compEventDispatcher._0024FWC(_1);
+		m_compEventDispatcher._0024gbd(_1);
 	}
 
-	public void _0024BxA(Action<BattleTeamPlayer> _1)
+	public void _0024BxA(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
 	{
-		m_compEventDispatcher._0024gWC(_1);
+		m_compEventDispatcher._0024Gbd(_1);
 	}
 
-	public void _0024cxA(Action<BattleTeamPlayer> _1)
+	public void _0024cxA(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
 	{
-		m_compEventDispatcher._0024CxC(_1);
+		m_compEventDispatcher._0024hbd(_1);
 	}
 
 	public void _0024CxA(Action<BattleTeamPlayer> _1)
 	{
-		m_compEventDispatcher._0024dxC(_1);
+		m_compEventDispatcher._0024Hbd(_1);
 	}
 
-	public void _0024dxA(Action<ControllerId> _1)
+	public void _0024dxA(Action<BattleTeamPlayer> _1)
 	{
-		m_compEventDispatcher._0024ExC(_1);
+		m_compEventDispatcher._0024ibd(_1);
 	}
 
-	public void _0024DxA(Action<ControllerId> _1)
+	public void _0024DxA(Action<BattleTeamPlayer> _1)
 	{
-		m_compEventDispatcher._0024FxC(_1);
+		m_compEventDispatcher._0024EBd(_1);
 	}
 
-	public void _0024exA(Action<ControllerId> _1)
+	public void _0024exA(Action<BattleTeamPlayer> _1)
 	{
-		m_compEventDispatcher._0024fxC(_1);
+		m_compEventDispatcher._0024fBd(_1);
 	}
 
-	public void _0024ExA(Action<BattleTeamBase> _1)
+	public void _0024ExA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024GxC(_1);
+		m_compEventDispatcher._0024GBd(_1);
 	}
 
-	public void _0024fxA(Action<BattleTeamBase> _1)
+	public void _0024fxA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024hxC(_1);
+		m_compEventDispatcher._0024HBd(_1);
 	}
 
-	public void _0024FxA(Action<BattleTeamPlayer> _1)
+	public void _0024FxA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024HxC(_1);
+		m_compEventDispatcher._0024hBd(_1);
 	}
 
-	public void _0024gxA(Action<BattleTeamPlayer> _1)
+	public void _0024gxA(Action<BattleTeamBase> _1)
 	{
-		m_compEventDispatcher._0024ixC(_1);
+		m_compEventDispatcher._0024IBd(_1);
 	}
 
-	public void _0024GxA(Action _1)
+	public void _0024GxA(Action<BattleTeamBase> _1)
 	{
-		m_compEventDispatcher._0024IxC(_1);
+		m_compEventDispatcher._0024jBd(_1);
 	}
 
-	public void _0024hxA(Action _1)
+	public void _0024hxA(Action<BattleTeamPlayer> _1)
 	{
-		m_compEventDispatcher._0024jxC(_1);
+		m_compEventDispatcher._0024JBd(_1);
 	}
 
-	public void _0024HxA(Action<bool> _1)
+	public void _0024HxA(Action<BattleTeamPlayer> _1)
 	{
-		m_compEventDispatcher._0024JxC(_1);
+		m_compEventDispatcher._0024kBd(_1);
 	}
 
-	public void _0024ixA(Action<bool> _1)
+	public void _0024ixA(Action _1)
 	{
-		m_compEventDispatcher._0024kxC(_1);
+		m_compEventDispatcher._0024KBd(_1);
 	}
 
-	public void _0024IxA(Action<bool> _1)
+	public void _0024IxA(Action _1)
 	{
-		m_compEventDispatcher._0024KxC(_1);
+		m_compEventDispatcher._0024lBd(_1);
 	}
 
 	public void _0024jxA(Action<bool> _1)
 	{
-		m_compEventDispatcher._0024lxC(_1);
+		m_compEventDispatcher._0024LBd(_1);
 	}
 
 	public void _0024JxA(Action<bool> _1)
 	{
-		m_compEventDispatcher._0024LxC(_1);
+		m_compEventDispatcher._0024mBd(_1);
 	}
 
 	public void _0024kxA(Action<bool> _1)
 	{
-		m_compEventDispatcher._0024mxC(_1);
+		m_compEventDispatcher._0024MBd(_1);
 	}
 
-	public void _0024KxA(Action<BattleTeamBase, BattleTeamType, bool> _1)
+	public void _0024KxA(Action<bool> _1)
 	{
-		m_compEventDispatcher._0024MxC(_1);
+		m_compEventDispatcher._0024nBd(_1);
 	}
 
-	public void _0024lxA(Action<BattleTeamBase, BattleTeamType, bool> _1)
+	public void _0024lxA(Action<bool> _1)
 	{
-		m_compEventDispatcher._0024nxC(_1);
+		m_compEventDispatcher._0024NBd(_1);
 	}
 
-	public void _0024LxA(Action<BattleTeamBase, bool> _1)
+	public void _0024LxA(Action<bool> _1)
 	{
-		m_compEventDispatcher._0024NxC(_1);
+		m_compEventDispatcher._0024oBd(_1);
 	}
 
-	public void _0024mxA(Action<BattleTeamBase, bool> _1)
+	public void _0024mxA(Action<BattleTeamBase, BattleTeamType, bool> _1)
 	{
-		m_compEventDispatcher._0024oxC(_1);
+		m_compEventDispatcher._0024OBd(_1);
 	}
 
-	public void _0024MxA(Action<BattleRecord, bool> _1)
+	public void _0024MxA(Action<BattleTeamBase, BattleTeamType, bool> _1)
 	{
-		m_compEventDispatcher._0024OxC(_1);
+		m_compEventDispatcher._0024pBd(_1);
 	}
 
-	public void _0024nxA(Action<BattleRecord, bool> _1)
+	public void _0024nxA(Action<BattleTeamBase, bool> _1)
 	{
-		m_compEventDispatcher._0024pxC(_1);
+		m_compEventDispatcher._0024PBd(_1);
 	}
 
-	public void _0024NxA(Action<BattleRecord> _1)
+	public void _0024NxA(Action<BattleTeamBase, bool> _1)
 	{
-		m_compEventDispatcher._0024PxC(_1);
+		m_compEventDispatcher._0024qBd(_1);
 	}
 
-	public void _0024oxA(Action<BattleRecord> _1)
+	public void _0024oxA(Action<BattleRecord, bool> _1)
 	{
-		m_compEventDispatcher._0024qxC(_1);
+		m_compEventDispatcher._0024QBd(_1);
 	}
 
-	public void _0024OxA(Action<BattleActorBase, List<ActionProcess>> _1)
+	public void _0024OxA(Action<BattleRecord, bool> _1)
 	{
-		m_compEventDispatcher._0024QxC(_1);
+		m_compEventDispatcher._0024rBd(_1);
 	}
 
-	public void _0024pxA(Action<BattleActorBase, List<ActionProcess>> _1)
+	public void _0024pxA(Action<BattleRecord> _1)
 	{
-		m_compEventDispatcher._0024rxC(_1);
+		m_compEventDispatcher._0024RBd(_1);
 	}
 
-	public void _0024PxA(Action<ControllerId, bool> _1)
+	public void _0024PxA(Action<BattleRecord> _1)
 	{
-		m_compEventDispatcher._0024KWC(_1);
+		m_compEventDispatcher._0024sBd(_1);
 	}
 
-	public void _0024qxA(Action<ControllerId, bool> _1)
+	public void _0024qxA(Action<BattleActorBase, List<ActionProcess>> _1)
 	{
-		m_compEventDispatcher._0024lWC(_1);
+		m_compEventDispatcher._0024SBd(_1);
 	}
 
-	public void _0024QxA(Action<TeamQuitVoteInfo> _1)
+	public void _0024QxA(Action<BattleActorBase, List<ActionProcess>> _1)
 	{
-		m_compEventDispatcher._0024OWC(_1);
+		m_compEventDispatcher._0024tBd(_1);
 	}
 
-	public void _0024rxA(Action<TeamQuitVoteInfo> _1)
+	public void _0024rxA(Action<ControllerId, bool> _1)
 	{
-		m_compEventDispatcher._0024pWC(_1);
+		m_compEventDispatcher._0024Mbd(_1);
 	}
 
-	public void _0024RxA(Action<ControllerId, GiveUpType> _1)
+	public void _0024RxA(Action<ControllerId, bool> _1)
 	{
-		m_compEventDispatcher._0024PWC(_1);
+		m_compEventDispatcher._0024nbd(_1);
 	}
 
-	public void _0024sxA(Action<ControllerId, GiveUpType> _1)
+	public void _0024sxA(Action<TeamQuitVoteInfo> _1)
 	{
-		m_compEventDispatcher._0024qWC(_1);
+		m_compEventDispatcher._0024Qbd(_1);
 	}
 
-	public void _0024SxA(Action _1)
+	public void _0024SxA(Action<TeamQuitVoteInfo> _1)
 	{
-		m_compEventDispatcher._0024QWC(_1);
+		m_compEventDispatcher._0024rbd(_1);
 	}
 
-	public void _0024txA(Action _1)
+	public void _0024txA(Action<ControllerId, GiveUpType> _1)
 	{
-		m_compEventDispatcher._0024rWC(_1);
+		m_compEventDispatcher._0024Rbd(_1);
 	}
 
-	public void _0024TxA(Action<ControllerId> _1)
+	public void _0024TxA(Action<ControllerId, GiveUpType> _1)
 	{
-		m_compEventDispatcher._0024RWC(_1);
+		m_compEventDispatcher._0024sbd(_1);
 	}
 
-	public void _0024uxA(Action<ControllerId> _1)
+	public void _0024uxA(Action _1)
 	{
-		m_compEventDispatcher._0024sWC(_1);
+		m_compEventDispatcher._0024Sbd(_1);
 	}
 
 	public void _0024UxA(Action _1)
 	{
-		m_compEventDispatcher._0024SWC(_1);
+		m_compEventDispatcher._0024tbd(_1);
 	}
 
-	public void _0024vxA(Action _1)
+	public void _0024vxA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024tWC(_1);
+		m_compEventDispatcher._0024Tbd(_1);
 	}
 
-	public void _0024VxA(Action<ControllerId, bool> _1)
+	public void _0024VxA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024TWC(_1);
+		m_compEventDispatcher._0024ubd(_1);
 	}
 
-	public void _0024wxA(Action<ControllerId, bool> _1)
+	public void _0024wxA(Action _1)
 	{
-		m_compEventDispatcher._0024uWC(_1);
+		m_compEventDispatcher._0024Ubd(_1);
 	}
 
-	public void _0024WxA(Action<ControllerId> _1)
+	public void _0024WxA(Action _1)
 	{
-		m_compEventDispatcher._0024UWC(_1);
+		m_compEventDispatcher._0024vbd(_1);
 	}
 
-	public void _0024xxA(Action<ControllerId> _1)
+	public void _0024xxA(Action<ControllerId, bool> _1)
 	{
-		m_compEventDispatcher._0024vWC(_1);
+		m_compEventDispatcher._0024Vbd(_1);
 	}
 
-	public void _0024XxA(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
+	public void _0024XxA(Action<ControllerId, bool> _1)
 	{
-		m_compEventDispatcher._0024VWC(_1);
+		m_compEventDispatcher._0024wbd(_1);
 	}
 
-	public void _0024yxA(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
+	public void _0024yxA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024wWC(_1);
+		m_compEventDispatcher._0024Wbd(_1);
 	}
 
-	public void _0024YxA(Action<long, uint> _1)
+	public void _0024YxA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024WWC(_1);
+		m_compEventDispatcher._0024xbd(_1);
 	}
 
-	public void _0024zxA(Action<long, uint> _1)
+	public void _0024zxA(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
 	{
-		m_compEventDispatcher._0024xWC(_1);
+		m_compEventDispatcher._0024Xbd(_1);
 	}
 
-	public void _0024ZxA(Action<ControllerId, long> _1)
+	public void _0024ZxA(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
 	{
-		m_compEventDispatcher._0024XWC(_1);
+		m_compEventDispatcher._0024ybd(_1);
 	}
 
-	public void _0024aXA(Action<ControllerId, long> _1)
+	public void _0024aXA(Action<long, uint> _1)
 	{
-		m_compEventDispatcher._0024yWC(_1);
+		m_compEventDispatcher._0024Ybd(_1);
 	}
 
-	public void _0024AXA(Action<ControllerId> _1)
+	public void _0024AXA(Action<long, uint> _1)
 	{
-		m_compEventDispatcher._0024YWC(_1);
+		m_compEventDispatcher._0024zbd(_1);
 	}
 
-	public void _0024bXA(Action<ControllerId> _1)
+	public void _0024bXA(Action<ControllerId, long> _1)
 	{
-		m_compEventDispatcher._0024zWC(_1);
+		m_compEventDispatcher._0024Zbd(_1);
 	}
 
-	public void _0024BXA(Action _1)
+	public void _0024BXA(Action<ControllerId, long> _1)
 	{
-		m_compEventDispatcher._0024ZWC(_1);
+		m_compEventDispatcher._0024aBd(_1);
 	}
 
-	public void _0024cXA(Action _1)
+	public void _0024cXA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024axC(_1);
+		m_compEventDispatcher._0024ABd(_1);
 	}
 
-	public void _0024CXA(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
+	public void _0024CXA(Action<ControllerId> _1)
 	{
-		m_compEventDispatcher._0024AxC(_1);
+		m_compEventDispatcher._0024bBd(_1);
 	}
 
-	public void _0024dXA(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
+	public void _0024dXA(Action _1)
 	{
-		m_compEventDispatcher._0024bxC(_1);
+		m_compEventDispatcher._0024BBd(_1);
 	}
 
-	public bool _0024DXA(int _1, int _1, int _1 = 0)
+	public void _0024DXA(Action _1)
 	{
-		return m_compChoose._0024dbd(_1, _1, _1);
+		m_compEventDispatcher._0024cBd(_1);
 	}
 
-	public bool _0024eXA(ControllerId _1, out int _1)
+	public void _0024eXA(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
+	{
+		m_compEventDispatcher._0024CBd(_1);
+	}
+
+	public void _0024EXA(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
+	{
+		m_compEventDispatcher._0024dBd(_1);
+	}
+
+	public bool _0024fXA(int _1, int _1, int _1 = 0)
+	{
+		return m_compChoose._0024fFd(_1, _1, _1);
+	}
+
+	public bool _0024FXA(ControllerId _1, out int _1)
 	{
 		_1 = 0;
 		return true;
 	}
 
-	public virtual bool _0024TzC(ControllerId _1, GiveUpType _1, out int _1)
+	public virtual bool _0024VDd(ControllerId _1, GiveUpType _1, out int _1)
 	{
-		return m_compFight._0024QTC(_1, _1, out _1);
+		return m_compFight._0024SyC(_1, _1, out _1);
 	}
 
-	public bool _0024EXA()
+	public bool _0024gXA()
 	{
-		return m_compChoose._0024ebd();
-	}
-
-	public IEnumerable<int> _0024fXA()
-	{
-		return m_compAchievement._0024fXC();
-	}
-
-	public IEnumerable<int> _0024FXA()
-	{
-		return m_compTreasureBox._0024Kcd();
-	}
-
-	public IEnumerable<int> _0024gXA()
-	{
-		return m_compTreasureBox._0024lcd();
+		return m_compChoose._0024gFd();
 	}
 
 	public IEnumerable<int> _0024GXA()
 	{
-		return m_compTreasureBox._0024Lcd();
+		return m_compAchievement._0024hcd();
 	}
 
-	public bool _0024hXA()
+	public IEnumerable<int> _0024hXA()
 	{
-		return m_compReferee._0024jVC();
+		return m_compTreasureBox._0024MGd();
 	}
 
-	public BattleTeamType? _0024HXA()
+	public IEnumerable<int> _0024HXA()
 	{
-		return m_compReferee._0024JVC();
+		return m_compTreasureBox._0024nGd();
 	}
 
-	public virtual void _0024uzC(bool _1)
+	public IEnumerable<int> _0024iXA()
+	{
+		return m_compTreasureBox._0024NGd();
+	}
+
+	public bool _0024IXA()
+	{
+		return m_compReferee._0024lad();
+	}
+
+	public BattleTeamType? _0024jXA()
+	{
+		return m_compReferee._0024Lad();
+	}
+
+	public virtual void _0024wDd(bool _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024Pzc(int _1, bool _1)
+	public void _0024LDC(int _1, bool _1)
 	{
-		m_compBasicCtx._0024Pzc(_1, _1);
+		m_compBasicCtx._0024LDC(_1, _1);
 	}
 
-	public bool _0024qzc(int _1)
+	public bool _0024mDC(int _1)
 	{
-		return m_compBasicCtx._0024qzc(_1);
+		return m_compBasicCtx._0024mDC(_1);
 	}
 
-	public virtual void _0024UzC(int _1, int _1, int _1, int _1, int _1)
+	public virtual void _0024WDd(int _1, int _1, int _1, int _1, int _1)
 	{
-		if (m_compFight._0024avC(_1, (_1 > 0) ? _1 : m_compBasicCtx._0024hzc().DefaultNpcLevel, 0, _1, 0, _1, _1, null, out var _2, out var _))
+		if (m_compFight._0024cZC(_1, (_1 > 0) ? _1 : m_compBasicCtx._0024dDC().DefaultNpcLevel, 0, _1, 0, _1, _1, null, out var _2, out var _))
 		{
-			m_compProcessQueue._0024Kab(null, _2);
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024AZc();
-			m_compFight._0024VUC();
-			m_compFight._0024xUC();
+			m_compProcessQueue._0024mab(null, _2);
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024WDC();
+			m_compFight._0024XzC();
+			m_compFight._0024zzC();
 		}
 	}
 
-	public void _0024iXA(int _1, int _1, int _1, int _1 = 1, int _1 = -1)
+	public void _0024JXA(int _1, int _1, int _1, int _1 = 1, int _1 = -1)
 	{
-		if (m_compFight._0024BvC(_1, 0, 10000, 7, _1, _1, _1, _1, out var _2, out var _, null))
+		if (m_compFight._0024DZC(_1, 0, 10000, 7, _1, _1, _1, _1, out var _2, out var _, null))
 		{
-			m_compFight._0024VUC();
-			m_compFight._0024xUC();
-			m_compProcessQueue._0024Kab(null, _2, 0, 0, null, 0);
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024AZc();
+			m_compFight._0024XzC();
+			m_compFight._0024zzC();
+			m_compProcessQueue._0024mab(null, _2, 0, 0, null, 0);
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024WDC();
 		}
 	}
 
-	public void _0024IXA(int _1, int _1, int _1, int _1 = 1, int _1 = -1)
+	public void _0024kXA(int _1, int _1, int _1, int _1 = 1, int _1 = -1)
 	{
-		if (m_compFight._0024cvC(_1, 7, _1, _1, _1, _1, out var _2, out var _, null))
+		if (m_compFight._0024eZC(_1, 7, _1, _1, _1, _1, out var _2, out var _, null))
 		{
-			m_compProcessQueue._0024Kab(null, _2, 0, 0, null, 0);
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024AZc();
+			m_compProcessQueue._0024mab(null, _2, 0, 0, null, 0);
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024WDC();
 		}
 	}
 
-	public void _0024jXA(int _1, int _1, int _1, int _1, int _1, BattleActorChar _1)
+	public void _0024KXA(int _1, int _1, int _1, int _1, int _1, BattleActorChar _1)
 	{
-		BattleGrid battleGrid = m_compMap._0024EZc(_1, _1);
+		BattleGrid battleGrid = m_compMap._0024aeC(_1, _1);
 		if (battleGrid == null)
 		{
 			return;
 		}
-		BattleActorChar battleActorChar = battleGrid._0024jH();
+		BattleActorChar battleActorChar = battleGrid._0024JH();
 		if (battleActorChar == null)
 		{
-			battleActorChar = battleGrid._0024NH();
+			battleActorChar = battleGrid._0024oH();
 			if (battleActorChar == null)
 			{
 				return;
@@ -3243,298 +3243,298 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		{
 			_1 = battleActorChar;
 		}
-		battleActorChar._0024jcC(_1, _1, _1, BufSrcType.None, _1, null, null, null);
-		m_compProcessQueue._0024bab();
-		m_compProcessQueue._0024AZc();
+		battleActorChar._0024EGC(_1, _1, _1, BufSrcType.None, _1, null, null, null);
+		m_compProcessQueue._0024Cab();
+		m_compProcessQueue._0024WDC();
 	}
 
-	private void _0024vzC(Action _1)
+	private void _0024xDd(Action _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	void IBattleActorEnv._0024Pad(Action _1)
+	void IBattleActorEnv._0024REd(Action _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $vzC
-		this._0024vzC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xDd
+		this._0024xDd(_1);
 	}
 
-	private int _0024VzC()
+	private int _0024XDd()
 	{
-		return m_compMap._0024eZc();
+		return m_compMap._0024ZDC();
 	}
 
-	int IBattleActorEnv._0024qad()
+	int IBattleActorEnv._0024sEd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $VzC
-		return this._0024VzC();
+		//ILSpy generated this explicit interface implementation from .override directive in $XDd
+		return this._0024XDd();
 	}
 
-	private BattleGrid _0024wzC(Grid2D _1)
+	private BattleGrid _0024yDd(Grid2D _1)
 	{
-		return m_compMap._0024fZc(_1);
+		return m_compMap._0024AeC(_1);
 	}
 
-	BattleGrid IBattleActorEnv._0024rad(Grid2D _1)
+	BattleGrid IBattleActorEnv._0024tEd(Grid2D _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $wzC
-		return this._0024wzC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yDd
+		return this._0024yDd(_1);
 	}
 
-	private void _0024WzC(Action<BattleGrid> _1)
+	private void _0024YDd(Action<BattleGrid> _1)
 	{
-		m_compMap._0024IZc(_1);
+		m_compMap._0024eeC(_1);
 	}
 
-	void IBattleActorEnv._0024Rad(Action<BattleGrid> _1)
+	void IBattleActorEnv._0024TEd(Action<BattleGrid> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WzC
-		this._0024WzC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $YDd
+		this._0024YDd(_1);
 	}
 
-	public void _0024xzC()
+	public void _0024zDd()
 	{
-		m_compActorContainer4Actor._0024BQC();
+		m_compActorContainer4Actor._0024evC();
 	}
 
-	private void _0024XzC(FightCmd _1)
+	private void _0024ZDd(FightCmd _1)
 	{
-		m_compRecord._0024wwC(_1);
+		m_compRecord._0024yAd(_1);
 	}
 
-	void IBattleActorEnv._0024AAd(FightCmd _1)
+	void IBattleActorEnv._0024Cfd(FightCmd _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XzC
-		this._0024XzC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ZDd
+		this._0024ZDd(_1);
 	}
 
-	private bool _0024yzC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, Dictionary<PropertiesId, Fix64> _1, out BattleActorBase _1, out int _1, BattleActorBase _1, bool _1)
+	private bool _0024aed(int _1, int _1, int _1, int _1, int _1, int _1, int _1, Dictionary<PropertiesId, Fix64> _1, out BattleActorBase _1, out int _1, BattleActorBase _1, bool _1)
 	{
-		return m_compFight._0024avC(_1, (_1 > 0) ? _1 : m_compBasicCtx._0024hzc().DefaultNpcLevel, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1);
+		return m_compFight._0024cZC(_1, (_1 > 0) ? _1 : m_compBasicCtx._0024dDC().DefaultNpcLevel, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1);
 	}
 
-	bool IBattleActorEnv._0024bAd(int _1, int _1, int _1, int _1, int _1, int _1, int _1, Dictionary<PropertiesId, Fix64> _1, out BattleActorBase _1, out int _1, BattleActorBase _1, bool _1)
+	bool IBattleActorEnv._0024dfd(int _1, int _1, int _1, int _1, int _1, int _1, int _1, Dictionary<PropertiesId, Fix64> _1, out BattleActorBase _1, out int _1, BattleActorBase _1, bool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yzC
-		return this._0024yzC(_1, _1, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aed
+		return this._0024aed(_1, _1, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1);
 	}
 
-	private bool _0024YzC(CharInstanceInfo _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1, Dictionary<PropertiesId, Fix64> _1, bool _1)
+	private bool _0024Aed(CharInstanceInfo _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1, Dictionary<PropertiesId, Fix64> _1, bool _1)
 	{
-		return m_compFight._0024AvC(_1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
+		return m_compFight._0024CZC(_1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
 	}
 
-	bool IBattleActorEnv._0024BAd(CharInstanceInfo _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1, Dictionary<PropertiesId, Fix64> _1, bool _1)
+	bool IBattleActorEnv._0024Dfd(CharInstanceInfo _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1, Dictionary<PropertiesId, Fix64> _1, bool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $YzC
-		return this._0024YzC(_1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Aed
+		return this._0024Aed(_1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
 	}
 
-	public void _0024zzC(BattleActorBase _1)
+	public void _0024bed(BattleActorBase _1)
 	{
-		m_compActorContainer4Actor._0024AQC(_1);
+		m_compActorContainer4Actor._0024dvC(_1);
 	}
 
-	private bool _0024ZzC(int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1)
+	private bool _0024Bed(int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1)
 	{
-		return m_compFight._0024cvC(_1, _1, _1, _1, _1, _1, out _1, out _1, _1);
+		return m_compFight._0024eZC(_1, _1, _1, _1, _1, _1, out _1, out _1, _1);
 	}
 
-	bool IBattleActorEnv._0024CAd(int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1)
+	bool IBattleActorEnv._0024Efd(int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ZzC
-		return this._0024ZzC(_1, _1, _1, _1, _1, _1, out _1, out _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Bed
+		return this._0024Bed(_1, _1, _1, _1, _1, _1, out _1, out _1, _1);
 	}
 
-	private bool _0024aZC(BattleDir _1, Grid2D _1, int _1, BattleActorBase _1, BattleActorGroundBuf _1)
+	private bool _0024ced(BattleDir _1, Grid2D _1, int _1, BattleActorBase _1, BattleActorGroundBuf _1)
 	{
-		return m_compActorContainer4Actor._0024AqC(_1, _1, _1, _1, _1);
+		return m_compActorContainer4Actor._0024dUC(_1, _1, _1, _1, _1);
 	}
 
-	bool IBattleActorEnv._0024dAd(BattleDir _1, Grid2D _1, int _1, BattleActorBase _1, BattleActorGroundBuf _1)
+	bool IBattleActorEnv._0024ffd(BattleDir _1, Grid2D _1, int _1, BattleActorBase _1, BattleActorGroundBuf _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $aZC
-		return this._0024aZC(_1, _1, _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ced
+		return this._0024ced(_1, _1, _1, _1, _1);
 	}
 
-	private bool _0024AZC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
+	private bool _0024Ced(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
 	{
-		return m_compFight._0024dvC(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
+		return m_compFight._0024fZC(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
 	}
 
-	bool IBattleActorEnv._0024DAd(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
+	bool IBattleActorEnv._0024Ffd(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $AZC
-		return this._0024AZC(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ced
+		return this._0024Ced(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
 	}
 
-	private bool _0024bZC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
+	private bool _0024ded(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
 	{
-		return m_compFight._0024CvC(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
+		return m_compFight._0024EZC(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
 	}
 
-	bool IBattleActorEnv._0024eAd(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
+	bool IBattleActorEnv._0024gfd(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $bZC
-		return this._0024bZC(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ded
+		return this._0024ded(_1, _1, _1, _1, _1, _1, _1, out _1, out _1);
 	}
 
-	public bool _0024BZC(int _1, BattleTeamBase _1, Grid2D _1, out BattleActorBase _1, out int _1)
+	public bool _0024Ded(int _1, BattleTeamBase _1, Grid2D _1, out BattleActorBase _1, out int _1)
 	{
-		return m_compFight._0024DvC(_1, _1, _1, out _1, out _1);
+		return m_compFight._0024FZC(_1, _1, _1, out _1, out _1);
 	}
 
-	private bool _0024cZC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorChar _1, bool _1, Dictionary<PropertiesId, Fix64> _1)
+	private bool _0024eed(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorChar _1, bool _1, Dictionary<PropertiesId, Fix64> _1)
 	{
-		return m_compFight._0024BvC(_1, _1, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
+		return m_compFight._0024DZC(_1, _1, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
 	}
 
-	bool IBattleActorEnv._0024cAd(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorChar _1, bool _1, Dictionary<PropertiesId, Fix64> _1)
+	bool IBattleActorEnv._0024efd(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorChar _1, bool _1, Dictionary<PropertiesId, Fix64> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $cZC
-		return this._0024cZC(_1, _1, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $eed
+		return this._0024eed(_1, _1, _1, _1, _1, _1, _1, _1, out _1, out _1, _1, _1, _1);
 	}
 
-	private void _0024CZC(BattleActorBase _1, IEnumerable<BattleGrid> _1)
+	private void _0024Eed(BattleActorBase _1, IEnumerable<BattleGrid> _1)
 	{
-		m_compMap._0024KZc(_1, _1);
+		m_compMap._0024geC(_1, _1);
 	}
 
-	void IBattleActorEnv._0024EAd(BattleActorBase _1, IEnumerable<BattleGrid> _1)
+	void IBattleActorEnv._0024Gfd(BattleActorBase _1, IEnumerable<BattleGrid> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $CZC
-		this._0024CZC(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Eed
+		this._0024Eed(_1, _1);
 	}
 
-	public void _0024dZC(BattleActorChar _1, Grid2D _1, BattleDir? _1 = null, bool _1 = false, bool _1 = false)
+	public void _0024fed(BattleActorChar _1, Grid2D _1, BattleDir? _1 = null, bool _1 = false, bool _1 = false)
 	{
-		m_compMap._0024LZc(_1, _1, _1, _1, _1);
+		m_compMap._0024heC(_1, _1, _1, _1, _1);
 	}
 
-	private void _0024DZC(IEnumerator _1)
+	private void _0024Fed(IEnumerator _1)
 	{
-		m_compFight._0024OwC(_1);
+		m_compFight._0024QAd(_1);
 	}
 
-	void IBattleActorEnv._0024nAd(IEnumerator _1)
+	void IBattleActorEnv._0024pfd(IEnumerator _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $DZC
-		this._0024DZC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Fed
+		this._0024Fed(_1);
 	}
 
-	private int _0024eZC(int _1)
+	private int _0024ged(int _1)
 	{
-		return m_compBasicCtx._0024jzc(_1);
+		return m_compBasicCtx._0024fDC(_1);
 	}
 
-	int IBattleActorEnv._0024NAd(int _1)
+	int IBattleActorEnv._0024Pfd(int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $eZC
-		return this._0024eZC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ged
+		return this._0024ged(_1);
 	}
 
-	public int _0024EZC()
+	public int _0024Ged()
 	{
-		return m_compBasicCtx._0024Jzc();
+		return m_compBasicCtx._0024FDC();
 	}
 
-	public int _0024fZC()
+	public int _0024hed()
 	{
-		return m_compBasicCtx._0024Lzc();
+		return m_compBasicCtx._0024HDC();
 	}
 
-	public void _0024JXA(ulong _1)
+	public void _0024lXA(ulong _1)
 	{
 		m_gameSessionId = _1;
 	}
 
-	public ulong _0024FZC()
+	public ulong _0024Hed()
 	{
 		return m_gameSessionId;
 	}
 
-	public Func<int, int> _0024gZC()
+	public Func<int, int> _0024ied()
 	{
-		return m_compBasicCtx._0024Kzc();
+		return m_compBasicCtx._0024GDC();
 	}
 
-	public string _0024GZC()
+	public string _0024Ied()
 	{
-		return m_compBasicCtx._0024lzc();
+		return m_compBasicCtx._0024hDC();
 	}
 
-	private void _0024hZC(bool _1)
+	private void _0024jed(bool _1)
 	{
-		m_compBasicCtx._0024Mzc(_1);
+		m_compBasicCtx._0024IDC(_1);
 	}
 
-	void IBattleActorEnv._0024oAd(bool _1)
+	void IBattleActorEnv._0024qfd(bool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hZC
-		this._0024hZC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $jed
+		this._0024jed(_1);
 	}
 
-	private bool _0024HZC()
+	private bool _0024Jed()
 	{
-		return m_compBasicCtx._0024nzc();
+		return m_compBasicCtx._0024jDC();
 	}
 
-	bool IBattleActorEnv._0024OAd()
+	bool IBattleActorEnv._0024Qfd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HZC
-		return this._0024HZC();
+		//ILSpy generated this explicit interface implementation from .override directive in $Jed
+		return this._0024Jed();
 	}
 
-	public void _0024dZc(ActionProcess _1)
+	public void _0024YDC(ActionProcess _1)
 	{
-		m_compProcessQueue._0024dZc(_1);
+		m_compProcessQueue._0024YDC(_1);
 	}
 
-	public void _0024iZC()
+	public void _0024ked()
 	{
-		m_compProcessQueue._0024AZc();
+		m_compProcessQueue._0024WDC();
 	}
 
-	public void _0024kXA()
+	public void _0024LXA()
 	{
-		m_compProcessQueue._0024bZc();
+		m_compProcessQueue._0024xDC();
 	}
 
-	private void _0024IZC(BattleEvent _1)
+	private void _0024Ked(BattleEvent _1)
 	{
-		m_compFight._0024tvC(_1);
+		m_compFight._0024vZC(_1);
 	}
 
-	void IBattleActorEnv._0024pAd(BattleEvent _1)
+	void IBattleActorEnv._0024rfd(BattleEvent _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IZC
-		this._0024IZC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Ked
+		this._0024Ked(_1);
 	}
 
-	public void _0024jZC(string _1, bool _1 = false)
+	public void _0024led(string _1, bool _1 = false)
 	{
 		BattleLogManager.Instance.WriteLog(_1);
 		if (_1)
 		{
-			DebugUtility._0024Odb(_1);
+			DebugUtility._0024qdb(_1);
 		}
 	}
 
-	public void _0024JZC(string _1)
+	public void _0024Led(string _1)
 	{
-		DebugUtility._0024Odb(_1);
+		DebugUtility._0024qdb(_1);
 	}
 
-	public List<IBufProvider> _0024kZC(BattleActorChar _1)
+	public List<IBufProvider> _0024med(BattleActorChar _1)
 	{
 		List<IBufProvider> list = null;
-		List<IBufProvider> list2 = _0024KZC(_1);
+		List<IBufProvider> list2 = _0024Med(_1);
 		if (list2.Count > 0)
 		{
 			list = new List<IBufProvider>();
 			list.AddRange(list2);
 		}
-		List<IBufProvider> list3 = m_compParticularBufProvider._0024obd(_1);
+		List<IBufProvider> list3 = m_compParticularBufProvider._0024qFd(_1);
 		if (list3.Count > 0)
 		{
 			if (list == null)
@@ -3543,7 +3543,7 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 			}
 			list.AddRange(list3);
 		}
-		IEnumerable<IBufProvider> enumerable = m_compPlayerEnv._0024Pbd(_1);
+		IEnumerable<IBufProvider> enumerable = m_compPlayerEnv._0024RFd(_1);
 		if (enumerable.Count() > 0)
 		{
 			if (list == null)
@@ -3552,7 +3552,7 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 			}
 			list.AddRange(enumerable);
 		}
-		List<IBufProvider> list4 = m_compCondBuf._0024ibd(_1);
+		List<IBufProvider> list4 = m_compCondBuf._0024kFd(_1);
 		if (list4.Count > 0)
 		{
 			if (list == null)
@@ -3568,341 +3568,341 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 		return list;
 	}
 
-	public List<IBufProvider> _0024KZC(BattleActorChar _1)
+	public List<IBufProvider> _0024Med(BattleActorChar _1)
 	{
-		return m_compAssist._0024RXC(_1);
+		return m_compAssist._0024Tcd(_1);
 	}
 
-	public ListPool<BattleGrid> _0024lZC()
+	public ListPool<BattleGrid> _0024ned()
 	{
-		return _0024fv;
+		return _0024Iv;
 	}
 
-	public ListPool<BattleActorChar> _0024LZC()
+	public ListPool<BattleActorChar> _0024Ned()
 	{
-		return _0024gv;
+		return _0024Jv;
 	}
 
-	public IPropertiesCalculaterPool _0024mZC()
+	public IPropertiesCalculaterPool _0024oed()
 	{
-		return _0024Gv;
+		return _0024kv;
 	}
 
-	public List<int> _0024oXC(BattleCamp _1)
+	public List<int> _0024qcd(BattleCamp _1)
 	{
-		return m_compAssist._0024oXC(_1);
+		return m_compAssist._0024qcd(_1);
 	}
 
-	public int _0024OXC(BattleCamp _1)
+	public int _0024Qcd(BattleCamp _1)
 	{
-		return m_compAssist._0024OXC(_1);
+		return m_compAssist._0024Qcd(_1);
 	}
 
-	public bool _0024pXC(BattleCamp _1, int _1, ControllerId _1, out int _1)
+	public bool _0024rcd(BattleCamp _1, int _1, ControllerId _1, out int _1)
 	{
-		return m_compAssist._0024pXC(_1, _1, _1, out _1);
+		return m_compAssist._0024rcd(_1, _1, _1, out _1);
 	}
 
-	public bool _0024PXC(ControllerId _1, int _1, out int _1)
+	public bool _0024Rcd(ControllerId _1, int _1, out int _1)
 	{
-		return m_compAssist._0024PXC(_1, _1, out _1);
+		return m_compAssist._0024Rcd(_1, _1, out _1);
 	}
 
-	public bool _0024qXC(BattleCamp _1, int _1)
+	public bool _0024scd(BattleCamp _1, int _1)
 	{
-		return m_compAssist._0024qXC(_1, _1);
+		return m_compAssist._0024scd(_1, _1);
 	}
 
-	public bool _0024QXC(BattleCamp _1, int _1, out int _1, out List<int> _1)
+	public bool _0024Scd(BattleCamp _1, int _1, out int _1, out List<int> _1)
 	{
-		return m_compAssist._0024QXC(_1, _1, out _1, out _1);
+		return m_compAssist._0024Scd(_1, _1, out _1, out _1);
 	}
 
-	public int _0024rXC(ControllerId _1)
+	public int _0024tcd(ControllerId _1)
 	{
-		return m_compAssist._0024rXC(_1);
+		return m_compAssist._0024tcd(_1);
 	}
 
-	public bool _0024MZC()
+	public bool _0024Oed()
 	{
-		return m_compTeamVote._0024MZC();
+		return m_compTeamVote._0024Oed();
 	}
 
-	public TeamQuitVoteInfo _0024nZC()
+	public TeamQuitVoteInfo _0024ped()
 	{
-		return m_compTeamVote._0024nZC();
+		return m_compTeamVote._0024ped();
 	}
 
-	public bool _0024NZC(ControllerId _1, out int _1)
+	public bool _0024Ped(ControllerId _1, out int _1)
 	{
-		return m_compTeamVote._0024NZC(_1, out _1);
+		return m_compTeamVote._0024Ped(_1, out _1);
 	}
 
-	public bool _0024oZC(ControllerId _1, out int _1)
+	public bool _0024qed(ControllerId _1, out int _1)
 	{
-		return m_compTeamVote._0024oZC(_1, out _1);
+		return m_compTeamVote._0024qed(_1, out _1);
 	}
 
-	public bool _0024OZC(ControllerId _1, TeamVoteStatus _1, out int _1)
+	public bool _0024Qed(ControllerId _1, TeamVoteStatus _1, out int _1)
 	{
-		return m_compTeamVote._0024OZC(_1, _1, out _1);
+		return m_compTeamVote._0024Qed(_1, _1, out _1);
 	}
 
-	public bool _0024pZC(ControllerId _1, out int _1)
+	public bool _0024red(ControllerId _1, out int _1)
 	{
-		return m_compTeamVote._0024pZC(_1, out _1);
+		return m_compTeamVote._0024red(_1, out _1);
 	}
 
-	public bool _0024PZC()
+	public bool _0024Red()
 	{
-		return m_compTeamVote._0024PZC();
+		return m_compTeamVote._0024Red();
 	}
 
-	public bool _0024KXA(ControllerId _1)
+	public bool _0024mXA(ControllerId _1)
 	{
-		return m_compReferee._0024LVC(_1);
+		return m_compReferee._0024Nad(_1);
 	}
 
-	public string _0024lXA()
+	public string _0024MXA()
 	{
-		return m_compReferee._0024NVC();
+		return m_compReferee._0024Pad();
 	}
 
-	public string _0024LXA()
+	public string _0024nXA()
 	{
-		return m_compReferee._0024OVC();
+		return m_compReferee._0024Qad();
 	}
 
-	public virtual void _0024qZC()
+	public virtual void _0024sed()
 	{
 	}
 
-	public uint _0024mXA(ControllerId _1)
+	public uint _0024NXA(ControllerId _1)
 	{
-		return m_compController._0024Wzc(_1);
+		return m_compController._0024SDC(_1);
 	}
 
-	public void _0024MXA(ControllerId _1, uint _1)
+	public void _0024oXA(ControllerId _1, uint _1)
 	{
-		m_compController._0024yzc(_1, _1);
+		m_compController._0024uDC(_1, _1);
 	}
 
-	public uint _0024nXA(ControllerId _1)
+	public uint _0024OXA(ControllerId _1)
 	{
-		return m_compController._0024xzc(_1);
+		return m_compController._0024tDC(_1);
 	}
 
-	public uint _0024NXA()
+	public uint _0024pXA()
 	{
-		return m_compController._0024Xzc();
+		return m_compController._0024TDC();
 	}
 
-	public uint _0024oXA(ControllerId _1)
+	public uint _0024PXA(ControllerId _1)
 	{
-		return m_compController._0024Yzc(_1);
+		return m_compController._0024UDC(_1);
 	}
 
-	public void _0024OXA(ControllerId _1, uint _1)
+	public void _0024qXA(ControllerId _1, uint _1)
 	{
-		m_compController._0024Zzc(_1, _1);
+		m_compController._0024VDC(_1, _1);
 	}
 
-	public uint _0024pXA(ControllerId _1)
+	public uint _0024QXA(ControllerId _1)
 	{
-		return m_compController._0024zzc(_1);
+		return m_compController._0024vDC(_1);
 	}
 
-	public void _0024PXA(int _1)
+	public void _0024rXA(int _1)
 	{
-		m_compFight._0024FuC(_1);
+		m_compFight._0024HYC(_1);
 	}
 
-	public int _0024qXA(ControllerId _1)
+	public int _0024RXA(ControllerId _1)
 	{
-		return m_compFight._0024guC(_1);
+		return m_compFight._0024iYC(_1);
 	}
 
-	public virtual BattleType _0024Qzc()
+	public virtual BattleType _0024MDC()
 	{
-		return m_compBasicCtx._0024Qzc();
+		return m_compBasicCtx._0024MDC();
 	}
 
-	public int _0024rzc(GameInitParamType _1)
+	public int _0024nDC(GameInitParamType _1)
 	{
-		return m_compBasicCtx._0024rzc(_1);
+		return m_compBasicCtx._0024nDC(_1);
 	}
 
-	public Dictionary<GameInitParamType, int> _0024Rzc()
+	public Dictionary<GameInitParamType, int> _0024NDC()
 	{
-		return m_compBasicCtx._0024Rzc();
+		return m_compBasicCtx._0024NDC();
 	}
 
-	public virtual int _0024QZC()
+	public virtual int _0024Sed()
 	{
 		return 0;
 	}
 
-	public bool _0024QXA()
+	public bool _0024sXA()
 	{
-		return (_0024QZC() & 4) > 0;
+		return (_0024Sed() & 4) > 0;
 	}
 
-	public uint _0024rXA()
+	public uint _0024SXA()
 	{
 		return m_playerTeamInputTimeout;
 	}
 
-	public DateTime _0024GuC()
+	public DateTime _0024IYC()
 	{
-		return m_compFight._0024GuC();
+		return m_compFight._0024IYC();
 	}
 
-	public int _0024kUC()
+	public int _0024mzC()
 	{
-		return m_compFight._0024kUC();
+		return m_compFight._0024mzC();
 	}
 
-	public bool _0024RXA(ControllerId _1, long _1, out int _1)
+	public bool _0024tXA(ControllerId _1, long _1, out int _1)
 	{
-		if (_0024UwA())
+		if (_0024wwA())
 		{
 			_1 = 1035;
 			return false;
 		}
-		return m_compFormationSetup._0024tSC(_1, _1, out _1);
+		return m_compFormationSetup._0024VxC(_1, _1, out _1);
 	}
 
-	public bool _0024sXA()
+	public bool _0024TXA()
 	{
-		return m_compFormationSetup._0024TSC();
+		return m_compFormationSetup._0024wxC();
 	}
 
-	public List<ControllerId> _0024SXA()
+	public List<ControllerId> _0024uXA()
 	{
-		return m_compFormationSetup._0024uSC();
+		return m_compFormationSetup._0024WxC();
 	}
 
-	public void _0024tXA(long _1)
+	public void _0024UXA(long _1)
 	{
 		m_startTime = _1;
 	}
 
-	public long _0024TXA()
+	public long _0024vXA()
 	{
 		return m_startTime;
 	}
 
-	public virtual long _0024rZC()
+	public virtual long _0024ted()
 	{
 		return m_startTime;
 	}
 
-	public string _0024uXA()
+	public string _0024VXA()
 	{
-		return m_compRule._0024rVC();
+		return m_compRule._0024tad();
 	}
 
-	public BattleCamp _0024UXA()
+	public BattleCamp _0024wXA()
 	{
-		return m_compRule._0024RVC();
+		return m_compRule._0024Tad();
 	}
 
-	public void _0024vXA(BattleCamp _1)
+	public void _0024WXA(BattleCamp _1)
 	{
-		m_compRule._0024sVC(_1);
+		m_compRule._0024uad(_1);
 	}
 
-	public bool _0024VXA()
+	public bool _0024xXA()
 	{
 		return m_compBanPick != null;
 	}
 
-	public virtual void _0024RZC(string _1, List<CharInstanceInfo> _1)
+	public virtual void _0024Ted(string _1, List<CharInstanceInfo> _1)
 	{
 	}
 
-	public void _0024wXA(string _1)
+	public void _0024XXA(string _1)
 	{
-		_0024hv.Add(_1);
+		_0024Kv.Add(_1);
 		_ = BattleStaticVar.isSkippingBattlePerformance;
 	}
 
-	public void _0024WXA()
+	public void _0024yXA()
 	{
-		_0024hv.Clear();
+		_0024Kv.Clear();
 	}
 
-	public IEnumerable<string> _0024xXA()
+	public IEnumerable<string> _0024YXA()
 	{
-		foreach (string item in _0024hv)
+		foreach (string item in _0024Kv)
 		{
 			yield return item;
 		}
 	}
 
-	public abstract bool _0024XXC();
+	public abstract bool _0024Zcd();
 
-	public void _0024XXA(int _1, int _1)
+	public void _0024zXA(int _1, int _1)
 	{
-		m_compReplay._0024CXC(_1, _1);
+		m_compReplay._0024Ecd(_1, _1);
 	}
 
-	public int _0024yXA()
+	public int _0024ZXA()
 	{
-		return m_compReplay._0024dXC();
+		return m_compReplay._0024fcd();
 	}
 
-	public int _0024YXA()
+	public int _0024ayA()
 	{
-		return m_compReplay._0024DXC();
+		return m_compReplay._0024Fcd();
 	}
 
-	public int _0024zXA()
+	public int _0024AyA()
 	{
-		return m_compReplay._0024eXC();
+		return m_compReplay._0024gcd();
 	}
 
-	public void _0024ZXA(int _1, int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	public int _0024ayA(int _1)
+	public void _0024byA(int _1, int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024zsC(ControllerId _1, int _1, List<int> _1, out int _1)
+	public int _0024ByA(int _1)
+	{
+		throw new NotImplementedException();
+	}
+
+	public bool _0024BxC(ControllerId _1, int _1, List<int> _1, out int _1)
 	{
 		if (m_compBanPick == null)
 		{
 			_1 = 8930;
 			return false;
 		}
-		if (_0024UwA())
+		if (_0024wwA())
 		{
 			_1 = 1035;
 			return false;
 		}
-		return m_compBanPick._0024zsC(_1, _1, _1, out _1);
+		return m_compBanPick._0024BxC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024ZsC(ControllerId _1, int _1, List<int> _1, long _1, out int _1, ref List<CharInstanceInfo> _1)
+	public bool _0024cxC(ControllerId _1, int _1, List<int> _1, long _1, out int _1, ref List<CharInstanceInfo> _1)
 	{
 		if (m_compBanPick == null)
 		{
 			_1 = 8930;
 			return false;
 		}
-		if (_0024UwA())
+		if (_0024wwA())
 		{
 			_1 = 1035;
 			return false;
 		}
-		return m_compBanPick._0024ZsC(_1, _1, _1, _1, out _1, ref _1);
+		return m_compBanPick._0024cxC(_1, _1, _1, _1, out _1, ref _1);
 	}
 
-	public bool _0024aSC(out ControllerId _1, out int _1, out List<int> _1, out List<CharInstanceInfo> _1)
+	public bool _0024CxC(out ControllerId _1, out int _1, out List<int> _1, out List<CharInstanceInfo> _1)
 	{
 		if (m_compBanPick == null)
 		{
@@ -3912,432 +3912,432 @@ public abstract class BattleBase : IBattleBase, IBattleBasicCtx, IBattleFormatio
 			_1 = new List<CharInstanceInfo>();
 			return false;
 		}
-		return m_compBanPick._0024aSC(out _1, out _1, out _1, out _1);
+		return m_compBanPick._0024CxC(out _1, out _1, out _1, out _1);
 	}
 
-	public int _0024ASC()
+	public int _0024dxC()
 	{
 		if (m_compBanPick == null)
 		{
 			return -1;
 		}
-		return m_compBanPick._0024ASC();
+		return m_compBanPick._0024dxC();
 	}
 
-	public IEnumerable<BanPickInfo> _0024bSC(string _1)
+	public IEnumerable<BanPickInfo> _0024DxC(string _1)
 	{
 		if (m_compBanPick == null)
 		{
 			yield break;
 		}
-		foreach (BanPickInfo item in m_compBanPick._0024bSC(_1))
+		foreach (BanPickInfo item in m_compBanPick._0024DxC(_1))
 		{
 			yield return item;
 		}
 	}
 
-	public bool _0024BSC(ControllerId _1, bool _1, out int _1)
+	public bool _0024exC(ControllerId _1, bool _1, out int _1)
 	{
 		if (m_compBanPick == null)
 		{
 			_1 = 1080;
 			return false;
 		}
-		return m_compBanPick._0024BSC(_1, _1, out _1);
+		return m_compBanPick._0024exC(_1, _1, out _1);
 	}
 
-	public bool _0024cSC(ControllerId _1, bool _1, long _1, out int _1)
+	public bool _0024ExC(ControllerId _1, bool _1, long _1, out int _1)
 	{
 		if (m_compBanPick == null)
 		{
 			_1 = 1080;
 			return false;
 		}
-		if (_0024UwA())
+		if (_0024wwA())
 		{
 			_1 = 1035;
 			return false;
 		}
-		return m_compBanPick._0024cSC(_1, _1, _1, out _1);
+		return m_compBanPick._0024ExC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024CSC(ControllerId _1, List<int> _1, out int _1)
+	public bool _0024fxC(ControllerId _1, List<int> _1, out int _1)
 	{
 		if (m_compBanPick == null)
 		{
 			_1 = 8930;
 			return false;
 		}
-		if (_0024UwA())
+		if (_0024wwA())
 		{
 			_1 = 1035;
 			return false;
 		}
-		return m_compBanPick._0024CSC(_1, _1, out _1);
+		return m_compBanPick._0024fxC(_1, _1, out _1);
 	}
 
-	public bool _0024dSC(ControllerId _1, List<int> _1, long _1, out int _1)
+	public bool _0024FxC(ControllerId _1, List<int> _1, long _1, out int _1)
 	{
 		if (m_compBanPick == null)
 		{
 			_1 = 8930;
 			return false;
 		}
-		if (_0024UwA())
+		if (_0024wwA())
 		{
 			_1 = 1035;
 			return false;
 		}
-		return m_compBanPick._0024dSC(_1, _1, _1, out _1);
+		return m_compBanPick._0024FxC(_1, _1, _1, out _1);
 	}
 
-	public string _0024DSC()
+	public string _0024gxC()
 	{
 		if (m_compBanPick == null)
 		{
 			return string.Empty;
 		}
-		return m_compBanPick._0024DSC();
+		return m_compBanPick._0024gxC();
 	}
 
-	public bool _0024eSC()
+	public bool _0024GxC()
 	{
 		if (m_compBanPick == null)
 		{
 			return false;
 		}
-		return m_compBanPick._0024eSC();
+		return m_compBanPick._0024GxC();
 	}
 
-	public int _0024ESC(ControllerId _1)
+	public int _0024hxC(ControllerId _1)
 	{
 		if (m_compBanPick == null)
 		{
 			return 0;
 		}
-		return m_compBanPick._0024ESC(_1);
+		return m_compBanPick._0024hxC(_1);
 	}
 
-	public bool _0024fSC(ControllerId _1)
+	public bool _0024HxC(ControllerId _1)
 	{
 		if (m_compBanPick == null)
 		{
 			return false;
 		}
-		return m_compBanPick._0024fSC(_1);
+		return m_compBanPick._0024HxC(_1);
 	}
 
-	public Dictionary<int, int> _0024sZC()
+	public Dictionary<int, int> _0024ued()
 	{
 		return m_actorId2HpRemainPercent;
 	}
 
-	public Dictionary<int, int> _0024SZC()
+	public Dictionary<int, int> _0024Ued()
 	{
 		return m_charId2HpRemainPercent;
 	}
 
-	public Dictionary<int, int> _0024tZC()
+	public Dictionary<int, int> _0024ved()
 	{
 		return m_actorId2HpRemainValue;
 	}
 
-	public Dictionary<int, int> _0024AyA()
+	public Dictionary<int, int> _0024cyA()
 	{
 		return m_charId2HpRemainValue;
 	}
 
-	public int _0024TZC()
+	public int _0024Ved()
 	{
-		return m_compReferee._0024HVC();
+		return m_compReferee._0024Jad();
 	}
 
-	public int _0024uZC(string _1)
+	public int _0024wed(string _1)
 	{
-		return m_compStat._0024uZC(_1);
+		return m_compStat._0024wed(_1);
 	}
 
-	public int _0024UZC(string _1)
+	public int _0024Wed(string _1)
 	{
-		return m_compStat._0024UZC(_1);
+		return m_compStat._0024Wed(_1);
 	}
 
-	public IEnumerable<BattleActorChar> _0024vZC()
+	public IEnumerable<BattleActorChar> _0024xed()
 	{
-		return m_compStat._0024vZC();
+		return m_compStat._0024xed();
 	}
 
-	public void _0024Ozc(bool _1)
+	public void _0024KDC(bool _1)
 	{
-		m_compBasicCtx._0024Ozc(_1);
+		m_compBasicCtx._0024KDC(_1);
 	}
 
-	public virtual IEnumerable<CardRecord> _0024BrC()
-	{
-		return EnumerableEmptyRefs.EmptySouShenCardRecordList;
-	}
-
-	public virtual IEnumerable<CardRecord> _0024crC(int _1)
+	public virtual IEnumerable<CardRecord> _0024eVC()
 	{
 		return EnumerableEmptyRefs.EmptySouShenCardRecordList;
 	}
 
-	public virtual IEnumerable<SouShenCardStat> _0024CrC()
+	public virtual IEnumerable<CardRecord> _0024EVC(int _1)
+	{
+		return EnumerableEmptyRefs.EmptySouShenCardRecordList;
+	}
+
+	public virtual IEnumerable<SouShenCardStat> _0024fVC()
 	{
 		return EnumerableEmptyRefs.EmptySouShenCardStatList;
 	}
 
-	public virtual bool _0024drC(ControllerId _1, int _1, out int _1)
+	public virtual bool _0024FVC(ControllerId _1, int _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public virtual void _0024DrC(ControllerId _1, int _1)
+	public virtual void _0024gVC(ControllerId _1, int _1)
 	{
 	}
 
-	public virtual void _0024erC(ControllerId _1, int _1)
+	public virtual void _0024GVC(ControllerId _1, int _1)
 	{
 	}
 
-	public virtual void _0024ErC(ControllerId _1, int _1)
+	public virtual void _0024hVC(ControllerId _1, int _1)
 	{
 	}
 
-	public virtual void _0024VZC(ControllerId _1, int _1)
+	public virtual void _0024Xed(ControllerId _1, int _1)
 	{
 	}
 
-	public virtual int _0024frC(ControllerId _1, BattleSouShenCard _1)
+	public virtual int _0024HVC(ControllerId _1, BattleSouShenCard _1)
 	{
-		return (int)(long)_1._0024rLA();
+		return (int)(long)_1._0024VLA();
 	}
 
-	public virtual IEnumerable<SouShenCardDebugInfo> _0024FrC(ControllerId _1)
-	{
-		return Enumerable.Empty<SouShenCardDebugInfo>();
-	}
-
-	public virtual IEnumerable<SouShenCardDebugInfo> _0024grC(ControllerId _1)
+	public virtual IEnumerable<SouShenCardDebugInfo> _0024iVC(ControllerId _1)
 	{
 		return Enumerable.Empty<SouShenCardDebugInfo>();
 	}
 
-	public virtual IEnumerable<int> _0024GrC(ControllerId _1)
+	public virtual IEnumerable<SouShenCardDebugInfo> _0024IVC(ControllerId _1)
+	{
+		return Enumerable.Empty<SouShenCardDebugInfo>();
+	}
+
+	public virtual IEnumerable<int> _0024jVC(ControllerId _1)
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public virtual List<int> _0024hrC(ControllerId _1, BattleSouShenCard _1)
+	public virtual List<int> _0024JVC(ControllerId _1, BattleSouShenCard _1)
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public virtual IEnumerable<XiyouRelicInfo> _0024HrC()
+	public virtual IEnumerable<XiyouRelicInfo> _0024kVC()
 	{
 		return Enumerable.Empty<XiyouRelicInfo>();
 	}
 
-	public virtual List<BattleSouShenCard> _0024XQC(ControllerId _1)
+	public virtual List<BattleSouShenCard> _0024aVC(ControllerId _1)
 	{
 		return EnumerableEmptyRefs.EmptySouShenCardList;
 	}
 
-	public virtual BattleSouShenCard _0024yQC(ControllerId _1, int _1)
+	public virtual BattleSouShenCard _0024AVC(ControllerId _1, int _1)
 	{
 		return null;
 	}
 
-	public virtual BattleSouShenCard _0024YQC(ControllerId _1, int _1)
+	public virtual BattleSouShenCard _0024bVC(ControllerId _1, int _1)
 	{
 		return null;
 	}
 
-	public virtual BattleActorBase _0024zQC(ControllerId _1, int _1)
+	public virtual BattleActorBase _0024BVC(ControllerId _1, int _1)
 	{
 		return null;
 	}
 
-	public virtual int _0024ZQC(ControllerId _1)
+	public virtual int _0024cVC(ControllerId _1)
 	{
 		return 0;
 	}
 
-	public virtual int _0024arC(ControllerId _1)
+	public virtual int _0024CVC(ControllerId _1)
 	{
 		return 0;
 	}
 
-	public virtual int _0024ArC(ControllerId _1)
+	public virtual int _0024dVC(ControllerId _1)
 	{
 		return 0;
 	}
 
-	public virtual void _0024brC(ControllerId _1, int _1)
+	public virtual void _0024DVC(ControllerId _1, int _1)
 	{
 	}
 
-	public IEnumerable<int> _0024wZC(string _1, BufSrcType _1)
+	public IEnumerable<int> _0024yed(string _1, BufSrcType _1)
 	{
-		return m_compPlayerEnv._0024wZC(_1, _1);
+		return m_compPlayerEnv._0024yed(_1, _1);
 	}
 
-	public ListPool<BattleActorBase> _0024PPC()
+	public ListPool<BattleActorBase> _0024nuC()
 	{
-		return _0024Fv;
+		return _0024jv;
 	}
 
-	public void _0024WZC(out List<int> _1)
+	public void _0024Yed(out List<int> _1)
 	{
-		m_compStore._0024WZC(out _1);
+		m_compStore._0024Yed(out _1);
 	}
 
-	public int _0024xZC(int _1)
+	public int _0024zed(int _1)
 	{
-		return m_compStore._0024xZC(_1);
+		return m_compStore._0024zed(_1);
 	}
 
-	public bool _0024XZC(int _1)
+	public bool _0024Zed(int _1)
 	{
-		return m_compStore._0024XZC(_1);
+		return m_compStore._0024Zed(_1);
 	}
 
-	public int _0024yZC()
+	public int _0024aEd()
 	{
-		return m_compMoralPoint._0024yZC();
+		return m_compMoralPoint._0024aEd();
 	}
 
-	public int _0024YZC()
+	public int _0024AEd()
 	{
-		return m_compMoralPoint._0024YZC();
+		return m_compMoralPoint._0024AEd();
 	}
 
-	public int _0024zZC()
+	public int _0024bEd()
 	{
-		return m_compMoralPoint._0024zZC();
+		return m_compMoralPoint._0024bEd();
 	}
 
-	public void _0024ZZC(int _1)
+	public void _0024BEd(int _1)
 	{
-		m_compMoralPoint._0024ZZC(_1);
+		m_compMoralPoint._0024BEd(_1);
 	}
 
-	public void _0024aad(int _1)
+	public void _0024cEd(int _1)
 	{
-		m_compMoralPoint._0024aad(_1);
+		m_compMoralPoint._0024cEd(_1);
 	}
 
-	public void _0024Aad(int _1, bool _1)
+	public void _0024CEd(int _1, bool _1)
 	{
-		m_compMoralPoint._0024Nbd(_1, _1);
+		m_compMoralPoint._0024PFd(_1, _1);
 	}
 
-	public bool _0024bad()
+	public bool _0024dEd()
 	{
-		return m_compMoralPoint._0024bad();
+		return m_compMoralPoint._0024dEd();
 	}
 
-	public int _0024Bad()
+	public int _0024DEd()
 	{
-		return m_compMoralPoint._0024Bad();
+		return m_compMoralPoint._0024DEd();
 	}
 
-	public virtual int _0024cad()
-	{
-		return 0;
-	}
-
-	public virtual int _0024Cad()
+	public virtual int _0024eEd()
 	{
 		return 0;
 	}
 
-	public virtual int _0024dad()
+	public virtual int _0024EEd()
 	{
 		return 0;
 	}
 
-	public virtual int _0024Dad()
+	public virtual int _0024fEd()
 	{
 		return 0;
 	}
 
-	public virtual void _0024ead(bool _1)
-	{
-	}
-
-	public virtual int _0024Ead(CTriditionalStyleBufType _1)
+	public virtual int _0024FEd()
 	{
 		return 0;
 	}
 
-	public virtual int _0024fad()
+	public virtual void _0024gEd(bool _1)
+	{
+	}
+
+	public virtual int _0024GEd(CTriditionalStyleBufType _1)
 	{
 		return 0;
 	}
 
-	public virtual List<ConfigDataCTriditionalStyleBufInfo> _0024Fad()
+	public virtual int _0024hEd()
+	{
+		return 0;
+	}
+
+	public virtual List<ConfigDataCTriditionalStyleBufInfo> _0024HEd()
 	{
 		return null;
 	}
 
-	private void _0024gad()
+	private void _0024iEd()
 	{
-		_0024Iv = true;
+		_0024mv = true;
 	}
 
-	void IBattleActorEnv._0024SAd()
+	void IBattleActorEnv._0024Ufd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $gad
-		this._0024gad();
+		//ILSpy generated this explicit interface implementation from .override directive in $iEd
+		this._0024iEd();
 	}
 
-	private bool _0024Gad()
+	private bool _0024IEd()
 	{
-		return _0024Iv;
+		return _0024mv;
 	}
 
-	bool IBattleActorEnv._0024tAd()
+	bool IBattleActorEnv._0024vfd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Gad
-		return this._0024Gad();
+		//ILSpy generated this explicit interface implementation from .override directive in $IEd
+		return this._0024IEd();
 	}
 
-	private int _0024had(string _1, PlayerEnvExtType _1)
+	private int _0024jEd(string _1, PlayerEnvExtType _1)
 	{
-		return m_compPlayerEnv._0024Rbd(_1, _1);
+		return m_compPlayerEnv._0024TFd(_1, _1);
 	}
 
-	int IBattleActorEnv._0024TAd(string _1, PlayerEnvExtType _1)
+	int IBattleActorEnv._0024Vfd(string _1, PlayerEnvExtType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $had
-		return this._0024had(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $jEd
+		return this._0024jEd(_1, _1);
 	}
 
-	private void _0024Had(int _1, int _1, int _1, int _1)
+	private void _0024JEd(int _1, int _1, int _1, int _1)
 	{
-		m_compStat._0024uBd(_1, _1, _1);
-		m_compStat._0024vBd(_1, _1, _1);
+		m_compStat._0024wgd(_1, _1, _1);
+		m_compStat._0024xgd(_1, _1, _1);
 	}
 
-	void IBattleActorEnv._0024uAd(int _1, int _1, int _1, int _1)
+	void IBattleActorEnv._0024wfd(int _1, int _1, int _1, int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Had
-		this._0024Had(_1, _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $JEd
+		this._0024JEd(_1, _1, _1, _1);
 	}
 
-	public bool _0024byA()
+	public bool _0024CyA()
 	{
-		return ConfigDataCharacterReInforceInfo.BattleIsSupportReInforce(_0024Qzc());
+		return ConfigDataCharacterReInforceInfo.BattleIsSupportReInforce(_0024MDC());
 	}
 
-	public List<ActorSkillBase> _0024ByA(ControllerId _1)
+	public List<ActorSkillBase> _0024dyA(ControllerId _1)
 	{
-		BattleTeamBase battleTeamBase = m_compActorContainer4Actor._0024IqC(_1);
+		BattleTeamBase battleTeamBase = m_compActorContainer4Actor._0024lUC(_1);
 		if (battleTeamBase != null)
 		{
-			return battleTeamBase._0024ziA();
+			return battleTeamBase._0024ViA();
 		}
 		return EnumerableEmptyRefs.EmptySkills;
 	}

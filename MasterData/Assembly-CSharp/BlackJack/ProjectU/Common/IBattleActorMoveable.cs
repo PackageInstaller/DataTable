@@ -4,31 +4,31 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorMoveable
 {
-	bool _0024CEC(BattleGrid _1);
+	bool _0024YIC(BattleGrid _1);
 
-	int _0024dEC();
+	int _0024zIC();
 
-	int _0024DEC();
+	int _0024ZIC();
 
-	int _0024eEC();
+	int _0024ajC();
 
-	List<BattleGridInfo4Move> _0024EEC();
+	List<BattleGridInfo4Move> _0024AjC();
 
-	void _0024fEC(int? _1 = null, string _1 = "");
+	void _0024bjC(int? _1 = null, string _1 = "");
 
-	void _0024FEC();
+	void _0024BjC();
 
-	bool _0024gEC(Grid2D _1, bool _1 = true);
+	bool _0024cjC(Grid2D _1, bool _1 = true);
 
-	int _0024GEC();
+	int _0024CjC();
 
-	int _0024hEC();
+	int _0024djC();
 
-	int _0024HEC(BattleGrid _1);
+	int _0024DjC(BattleGrid _1);
 
-	bool _0024iEC(int _1);
+	bool _0024ejC(int _1);
 
-	int _0024IEC();
+	int _0024EjC();
 
-	int _0024jEC();
+	int _0024fjC();
 }

@@ -67,12 +67,12 @@ public class GuildBattleStageSubItemController : MonoBehaviour
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (_1 != null && _1.Chairman != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			IGuild guild = projectUPlayerContext.GamePlayer._0024HSd();
+			IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
 			UIUtility.SetPlayerHeadIcon(_1.Chairman.HeadIcon, m_head, m_rarity, m_headFrame);
 			m_leveTxt.text = _1.Chairman.Level.ToString();
 			m_playerNameTxt.text = _1.GuildName;
 			int num = ((_1.Distance > _1.LastDistance) ? (_1.Distance - _1.LastDistance) : 0);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageReachTargetHint);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageReachTargetHint);
 			m_distanceTxt.text = ((_1.LastDistance >= GuildBattleMainUIUtil.GetBattleGroupMaxScore()) ? text : ("+" + num));
 			m_scoreTxt.text = _1.Score.ToString();
 			string text2 = ((_1 < 1) ? "None" : "Other");
@@ -90,7 +90,7 @@ public class GuildBattleStageSubItemController : MonoBehaviour
 			}
 			m_numberState.SetToUIStateExtra(text2);
 			m_stateCtrl.SetToUIStateExtra((transform.GetSiblingIndex() % 2 == 1) ? "White" : "Normal");
-			if (guild != null && guild._0024aWc() == _1.GuildId)
+			if (guild != null && guild._0024wAC() == _1.GuildId)
 			{
 				m_stateCtrl.SetToUIStateExtra("Orange");
 			}

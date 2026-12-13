@@ -12,7 +12,7 @@ public class LocalChatSaveData
 
 	public Dictionary<string, List<LocalChatInfo>> m_wisperChatDataDict = new Dictionary<string, List<LocalChatInfo>>();
 
-	public static LocalChatSaveData _0024DGb(ChatSaveData _1)
+	public static LocalChatSaveData _0024gGb(ChatSaveData _1)
 	{
 		if (_1 == null)
 		{
@@ -21,14 +21,14 @@ public class LocalChatSaveData
 		LocalChatSaveData localChatSaveData = new LocalChatSaveData();
 		_1.m_recentWisperPlayers.ForEach((UserSummary userSummary) =>
 		{
-			localChatSaveData.m_recentWisperPlayers.Add(LocalUserSummary._0024FGb(userSummary));
+			localChatSaveData.m_recentWisperPlayers.Add(LocalUserSummary._0024iGb(userSummary));
 		});
 		foreach (KeyValuePair<string, List<ChatInfo>> item in _1.m_wisperChatDataDict)
 		{
 			localChatSaveData.m_wisperChatDataDict.set_Item(item.Key, new List<LocalChatInfo>());
 			foreach (ChatInfo item2 in item.Value)
 			{
-				LocalChatInfo localChatInfo = LocalChatInfo._0024GGb(item2);
+				LocalChatInfo localChatInfo = LocalChatInfo._0024jGb(item2);
 				if (localChatInfo != null)
 				{
 					localChatSaveData.m_wisperChatDataDict.get_Item(item.Key).Add(localChatInfo);
@@ -39,7 +39,7 @@ public class LocalChatSaveData
 		return localChatSaveData;
 	}
 
-	public static ChatSaveData _0024eGb(LocalChatSaveData _1)
+	public static ChatSaveData _0024GGb(LocalChatSaveData _1)
 	{
 		if (_1 == null)
 		{
@@ -48,14 +48,14 @@ public class LocalChatSaveData
 		ChatSaveData chatSaveData = new ChatSaveData();
 		_1.m_recentWisperPlayers.ForEach((LocalUserSummary localUserSummary) =>
 		{
-			chatSaveData.m_recentWisperPlayers.Add(LocalUserSummary._0024gGb(localUserSummary));
+			chatSaveData.m_recentWisperPlayers.Add(LocalUserSummary._0024IGb(localUserSummary));
 		});
 		foreach (KeyValuePair<string, List<LocalChatInfo>> item in _1.m_wisperChatDataDict)
 		{
 			chatSaveData.m_wisperChatDataDict.set_Item(item.Key, new List<ChatInfo>());
 			foreach (LocalChatInfo item2 in item.Value)
 			{
-				ChatInfo chatInfo = LocalChatInfo._0024hGb(item2);
+				ChatInfo chatInfo = LocalChatInfo._0024JGb(item2);
 				if (chatInfo != null)
 				{
 					chatSaveData.m_wisperChatDataDict.get_Item(item.Key).Add(chatInfo);

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public sealed class LionDanceSongInfo
 {
 	[CompilerGenerated]
-	private int _0024UkA;
+	private int _0024flA;
 
 	[CompilerGenerated]
-	private int _0024vkA;
+	private int _0024FlA;
 
 	public int SongConfId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UkA;
+			return _0024flA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UkA = value;
+			_0024flA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public sealed class LionDanceSongInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vkA;
+			return _0024FlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vkA = value;
+			_0024FlA = value;
 		}
 	}
 }

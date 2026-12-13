@@ -120,15 +120,15 @@ public class XiYouEntryUITask(string _1) : UITask(typeof(XiYouEntryUITask).Name)
 
 	private void OnShopCb(UIControllerBase _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_XiyouStory);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_XiyouStory);
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.LogError("activityConf == null: " + OperationalActivityType.OperationalActivityType_XiyouStory);
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			return;
 		}
-		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var setting);
-		if (setting != null && iLBOperationalActivityBase._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var setting);
+		if (setting != null && iLBOperationalActivityBase._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{

@@ -83,7 +83,7 @@ public sealed class ConfigDataBaoQingTianMapTitle : IMessage<ConfigDataBaoQingTi
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBaoQingTianMapTitle()

@@ -263,7 +263,7 @@ public class JiuRuTowerUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		int num2 = m_playerContext.GamePlayer._0024OvD(m_curTowerType);
+		int num2 = m_playerContext.GamePlayer._0024gAe(m_curTowerType);
 		m_curLevel = ((num2 >= m_curTowerLevelInfoList.get_Item(m_curTowerLevelInfoList.Count - 1).Level) ? num2 : (num2 + 1));
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = m_curTowerLevelInfoList.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo3) => configDataJiuruTowerLevelInfo3.Level == m_curLevel);
 		m_curFormationLevel = 0;
@@ -288,7 +288,7 @@ public class JiuRuTowerUITask(string _1) : UITask(_1)
 			{
 				foreach (int subLevel in configDataJiuruTowerLevelInfo2.SubLevelList)
 				{
-					Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024PvD();
+					Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024hAe();
 					if (dictionary.ContainsKey(subLevel) && dictionary.get_Item(subLevel).Formations.Count > 0)
 					{
 						m_actionType = JiuRuTowerActionType.ShowRoundFight;
@@ -310,12 +310,12 @@ public class JiuRuTowerUITask(string _1) : UITask(_1)
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024NNb<int, ItemType>(EventID.Bag_ItemUseSuccess, UpdateTopPanel);
+		Singleton<EventManager>.Instance._0024rNb<int, ItemType>(EventID.Bag_ItemUseSuccess, UpdateTopPanel);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024qNb<int, ItemType>(EventID.Bag_ItemUseSuccess, UpdateTopPanel);
+		Singleton<EventManager>.Instance._0024TNb<int, ItemType>(EventID.Bag_ItemUseSuccess, UpdateTopPanel);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -500,7 +500,7 @@ public class JiuRuTowerUITask(string _1) : UITask(_1)
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
 		if (configDataJiuruTowerLevelInfo != null)
 		{
-			if (configDataJiuruTowerLevelInfo.Level > m_curLevel || !m_playerContext.GamePlayer._0024ovD(configDataJiuruTowerLevelInfo.ID))
+			if (configDataJiuruTowerLevelInfo.Level > m_curLevel || !m_playerContext.GamePlayer._0024FAe(configDataJiuruTowerLevelInfo.ID))
 			{
 				OnRewardPreviewButtonClick(configDataJiuruTowerLevelInfo.ID);
 			}
@@ -518,7 +518,7 @@ public class JiuRuTowerUITask(string _1) : UITask(_1)
 	private void OnSweepButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("JiuRuTowerUITask.OnSweepButtonClick");
-		int clearLevel = m_playerContext.GamePlayer._0024OvD(m_curTowerType);
+		int clearLevel = m_playerContext.GamePlayer._0024gAe(m_curTowerType);
 		JiuRuTowerSweepUITask.StartUITask(null, m_curTowerLevelInfoList.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo) => configDataJiuruTowerLevelInfo.Level == clearLevel)?.ID ?? 0, m_curTowerType);
 	}
 
@@ -565,7 +565,7 @@ public class JiuRuTowerUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		int lastClearLevel = m_playerContext.GamePlayer._0024OvD(m_curTowerType);
+		int lastClearLevel = m_playerContext.GamePlayer._0024gAe(m_curTowerType);
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = m_curTowerLevelInfoList.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo2) => configDataJiuruTowerLevelInfo2.Level == lastClearLevel);
 		if (configDataJiuruTowerLevelInfo != null && configDataJiuruTowerLevelInfo.SubLevelList != null && configDataJiuruTowerLevelInfo.SubLevelList.Count > 0)
 		{

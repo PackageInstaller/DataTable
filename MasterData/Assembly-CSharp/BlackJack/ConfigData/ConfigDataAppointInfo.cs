@@ -377,7 +377,7 @@ public sealed class ConfigDataAppointInfo : IMessage<ConfigDataAppointInfo>, IMe
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -392,7 +392,7 @@ public sealed class ConfigDataAppointInfo : IMessage<ConfigDataAppointInfo>, IMe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string GoTOStrStrKey
@@ -407,7 +407,7 @@ public sealed class ConfigDataAppointInfo : IMessage<ConfigDataAppointInfo>, IMe
 		}
 	}
 
-	public string GoTOStr => ConfigDataUtils._0024kGb(GoTOStrStrKey);
+	public string GoTOStr => ConfigDataUtils._0024MGb(GoTOStrStrKey);
 
 	[DebuggerNonUserCode]
 	public string SourceStrKey
@@ -422,7 +422,7 @@ public sealed class ConfigDataAppointInfo : IMessage<ConfigDataAppointInfo>, IMe
 		}
 	}
 
-	public string SourceStr => ConfigDataUtils._0024kGb(SourceStrKey);
+	public string SourceStr => ConfigDataUtils._0024MGb(SourceStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockStrKey
@@ -437,7 +437,7 @@ public sealed class ConfigDataAppointInfo : IMessage<ConfigDataAppointInfo>, IMe
 		}
 	}
 
-	public string UnlockStr => ConfigDataUtils._0024kGb(UnlockStrKey);
+	public string UnlockStr => ConfigDataUtils._0024MGb(UnlockStrKey);
 
 	[DebuggerNonUserCode]
 	public string RewardTipStrKey
@@ -452,7 +452,7 @@ public sealed class ConfigDataAppointInfo : IMessage<ConfigDataAppointInfo>, IMe
 		}
 	}
 
-	public string RewardTipStr => ConfigDataUtils._0024kGb(RewardTipStrKey);
+	public string RewardTipStr => ConfigDataUtils._0024MGb(RewardTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAppointInfo()

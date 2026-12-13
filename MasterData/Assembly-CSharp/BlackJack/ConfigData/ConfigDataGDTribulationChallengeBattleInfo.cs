@@ -160,7 +160,7 @@ public sealed class ConfigDataGDTribulationChallengeBattleInfo : IMessage<Config
 		}
 	}
 
-	public string SceneDesc => ConfigDataUtils._0024kGb(SceneDescStrKey);
+	public string SceneDesc => ConfigDataUtils._0024MGb(SceneDescStrKey);
 
 	public LimitTreasureInfo GetLimitTreasure(int _1)
 	{

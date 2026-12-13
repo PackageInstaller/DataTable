@@ -93,7 +93,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format1))
 			{
-				m_format1 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateMissionTip1);
+				m_format1 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateMissionTip1);
 			}
 			return m_format1;
 		}
@@ -105,7 +105,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format2))
 			{
-				m_format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Format_DayHourMinute);
+				m_format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_DayHourMinute);
 			}
 			return m_format2;
 		}
@@ -117,7 +117,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format3))
 			{
-				m_format3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Format_HourMinute);
+				m_format3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_HourMinute);
 			}
 			return m_format3;
 		}
@@ -129,7 +129,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format4))
 			{
-				m_format4 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Format_Minute);
+				m_format4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_Minute);
 			}
 			return m_format4;
 		}
@@ -141,7 +141,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		{
 			if (string.IsNullOrEmpty(m_format5))
 			{
-				m_format5 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Format_DayHour);
+				m_format5 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_DayHour);
 			}
 			return m_format5;
 		}
@@ -262,14 +262,14 @@ public class FlopGameMissionUICtrl : UIControllerBase
 			LogError("Can't click getRewardBtn! missionId " + missionId);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024URD(missionId);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024mxD(missionId);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			if (iLBGamePlayerProcessingMissionBase._0024hBe())
+			if (iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
-				if (PlayerContext.GamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+				if (PlayerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 				{
-					MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 					{
 						MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(missionId);
 						missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmResp;
@@ -288,7 +288,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 				TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 			}
 		}
-		else if (!PlayerContext.GamePlayer._0024ZRD(missionId))
+		else if (!PlayerContext.GamePlayer._0024rxD(missionId))
 		{
 			TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 		}
@@ -312,9 +312,9 @@ public class FlopGameMissionUICtrl : UIControllerBase
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(PlayerContext.GamePlayer._0024bSD(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe()), out var _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(PlayerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
 				ShowRewardUITask.StartUITask(_2);
 			}
 		}
@@ -420,7 +420,7 @@ public class FlopGameMissionUICtrl : UIControllerBase
 		if (playerContext != null)
 		{
 			DateTime currServerTime = playerContext.GetCurrServerTime();
-			DateTime dateTime = UnnaturalTimeCalculator._0024TMb(currServerTime);
+			DateTime dateTime = UnnaturalTimeCalculator._0024xMb(currServerTime);
 			SetWeeklyRefreshTips(dateTime);
 			SetWeeklyRemainTime(dateTime - currServerTime);
 		}

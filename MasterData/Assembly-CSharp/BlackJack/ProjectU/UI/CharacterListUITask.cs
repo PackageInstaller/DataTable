@@ -313,7 +313,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	{
 		s_Instance = this;
 		InitFromIntent(_1);
-		Singleton<EventManager>.Instance._0024sNb(EventID.CharacterListPanelOpened, m_curMode);
+		Singleton<EventManager>.Instance._0024VNb(EventID.CharacterListPanelOpened, m_curMode);
 		HandleUIAudio();
 		return base.OnStart(_1, _1);
 	}
@@ -328,7 +328,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	protected override bool OnResume(UIIntent _1, Action<bool> _1)
 	{
 		InitFromIntent(_1);
-		Singleton<EventManager>.Instance._0024sNb(EventID.CharacterListPanelOpened, m_curMode);
+		Singleton<EventManager>.Instance._0024VNb(EventID.CharacterListPanelOpened, m_curMode);
 		HandleUIAudio();
 		return base.OnResume(_1, _1);
 	}
@@ -409,17 +409,17 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		{
 			return;
 		}
-		if (info._0024ckC() != 0)
+		if (info._0024YoC() != 0)
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(info._0024ckC());
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(info._0024YoC());
 			if (configDataPassiveSkillInfo != null)
 			{
 				_1.Add(configDataPassiveSkillInfo.Icon);
 			}
 		}
-		if (info._0024rCC() != null)
+		if (info._0024MhC() != null)
 		{
-			foreach (int item in info._0024rCC())
+			foreach (int item in info._0024MhC())
 			{
 				ConfigDataSkillInfo configDataSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataSkillInfo(item);
 				if (configDataSkillInfo != null)
@@ -428,11 +428,11 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 				}
 			}
 		}
-		if (info._0024vCC() == null)
+		if (info._0024QhC() == null)
 		{
 			return;
 		}
-		foreach (int item2 in info._0024vCC())
+		foreach (int item2 in info._0024QhC())
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(item2);
 			if (configDataPassiveSkillInfo2 != null)
@@ -449,7 +449,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		{
 			return;
 		}
-		foreach (CharacterEquipInfo item in curClickCharacterInfo.m_info._0024Bhd())
+		foreach (CharacterEquipInfo item in curClickCharacterInfo.m_info._0024eLd())
 		{
 			ConfigDataCharacterEquipRarityInfo confEquipRarityInfo = CharacterUtil.GetConfEquipRarityInfo(item);
 			if (confEquipRarityInfo != null)
@@ -482,16 +482,16 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			return;
 		}
 		CharacterShowInfo curClickCharacterInfo = GetCurClickCharacterInfo();
-		if (curClickCharacterInfo == null || curClickCharacterInfo.m_info == null || curClickCharacterInfo.m_info._0024fid() == null)
+		if (curClickCharacterInfo == null || curClickCharacterInfo.m_info == null || curClickCharacterInfo.m_info._0024HMd() == null)
 		{
 			return;
 		}
-		long[] soulStoneInstanceIds = curClickCharacterInfo.m_info._0024fid().SoulStoneInstanceIds;
+		long[] soulStoneInstanceIds = curClickCharacterInfo.m_info._0024HMd().SoulStoneInstanceIds;
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		long[] array = soulStoneInstanceIds;
 		foreach (long num in array)
 		{
-			BagItem bagItem = playerContext.GamePlayer._0024lcD<BagItem>(num);
+			BagItem bagItem = playerContext.GamePlayer._0024JhD<BagItem>(num);
 			if (bagItem != null)
 			{
 				string itemIcon = UIUtility.GetItemIcon(bagItem.m_itemId, bagItem.m_type);
@@ -505,7 +505,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		if (m_curMode == CharacterListMode.CharacterInner)
 		{
 			CharacterShowInfo curClickCharacterInfo = GetCurClickCharacterInfo();
-			if (curClickCharacterInfo != null && curClickCharacterInfo.m_info != null && curClickCharacterInfo.m_info._0024fid() != null)
+			if (curClickCharacterInfo != null && curClickCharacterInfo.m_info != null && curClickCharacterInfo.m_info._0024HMd() != null)
 			{
 				_1.Add("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonUIFX_ABS/UIFx/Prefab/PlayEFx_ui_Fire01.prefab");
 				_1.Add("Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonUIFX_ABS/UIFx/Prefab/PlayEFx_ui_Fire02.prefab");
@@ -520,7 +520,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		if (m_curMode == CharacterListMode.CharacterUniqueSkill)
 		{
 			CharacterShowInfo curClickCharacterInfo = GetCurClickCharacterInfo();
-			if (curClickCharacterInfo != null && curClickCharacterInfo.m_info != null && curClickCharacterInfo.m_info._0024fid() != null)
+			if (curClickCharacterInfo != null && curClickCharacterInfo.m_info != null && curClickCharacterInfo.m_info._0024HMd() != null)
 			{
 				_ = curClickCharacterInfo.m_info;
 			}
@@ -636,12 +636,12 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			m_characterSelectSkillUICtrl.EventOnClose += CharacterSelectSkill_OnReturn;
 			m_characterSelectSkillUICtrl.EventOnHeroSkillsSelect += CharacterSelectSkill_OnSkillSelcet;
 		}
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.CharcaterOneClickWeaponEnhance, OnCharcaterOneClickWeaponEnhance);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024MNb(EventID.CommonMat_Use, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024MNb(EventID.DivineWeapon_Quest_Complete, OnDivineQuestComplete);
-		Singleton<EventManager>.Instance._0024MNb(EventID.JewelryPlanAppliedToChar, OnPlayerEnchantmentChanged);
-		Singleton<EventManager>.Instance._0024MNb(EventID.FaBao_WeaponFuMoChanged, OnEventCharacterWeaponFaBaoFuMoChanged);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CharcaterOneClickWeaponEnhance, OnCharcaterOneClickWeaponEnhance);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.CommonMat_Use, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.DivineWeapon_Quest_Complete, OnDivineQuestComplete);
+		Singleton<EventManager>.Instance._0024qNb(EventID.JewelryPlanAppliedToChar, OnPlayerEnchantmentChanged);
+		Singleton<EventManager>.Instance._0024qNb(EventID.FaBao_WeaponFuMoChanged, OnEventCharacterWeaponFaBaoFuMoChanged);
 		GameStaticVar.playerContext.EventOnPlayerInfoInitEnd += OnPlayerInitEnd;
 		GameStaticVar.playerContext.EventOnCharacterStarCrystalReforgeAck += OnCharacterStarCrystalReforgeAck;
 	}
@@ -699,12 +699,12 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		{
 			m_characterLiftCtrl.EventOnVoiceClick -= CharacterLife_LifeItemClick;
 		}
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.CharcaterOneClickWeaponEnhance, OnCharcaterOneClickWeaponEnhance);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024pNb(EventID.CommonMat_Use, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024pNb(EventID.DivineWeapon_Quest_Complete, OnDivineQuestComplete);
-		Singleton<EventManager>.Instance._0024pNb(EventID.JewelryPlanAppliedToChar, OnPlayerEnchantmentChanged);
-		Singleton<EventManager>.Instance._0024pNb(EventID.FaBao_WeaponFuMoChanged, OnEventCharacterWeaponFaBaoFuMoChanged);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CharcaterOneClickWeaponEnhance, OnCharcaterOneClickWeaponEnhance);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.CommonMat_Use, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.DivineWeapon_Quest_Complete, OnDivineQuestComplete);
+		Singleton<EventManager>.Instance._0024SNb(EventID.JewelryPlanAppliedToChar, OnPlayerEnchantmentChanged);
+		Singleton<EventManager>.Instance._0024SNb(EventID.FaBao_WeaponFuMoChanged, OnEventCharacterWeaponFaBaoFuMoChanged);
 		GameStaticVar.playerContext.EventOnPlayerInfoInitEnd -= OnPlayerInitEnd;
 		GameStaticVar.playerContext.EventOnCharacterStarCrystalReforgeAck -= OnCharacterStarCrystalReforgeAck;
 	}
@@ -812,7 +812,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			m_mainCtrl.SetToggleStarCry();
 			m_characterCrystalCtrl.UpdateView(curHeroInfo, m_characterMode);
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.CharacterListPanelChangeMode, m_curMode);
+		Singleton<EventManager>.Instance._0024VNb(EventID.CharacterListPanelChangeMode, m_curMode);
 		if (m_curMode != CharacterListMode.ListMode)
 		{
 			m_lastMode = m_curMode;
@@ -837,7 +837,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 
 	private void CheckInnerPowerPointAdd(CharacterShowInfo _1, int _1)
 	{
-		int num = _1.m_info._0024fbC();
+		int num = _1.m_info._0024bFC();
 		ConfigDataCharacterLevelInfo configDataCharacterLevelInfo = ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(num);
 		ConfigDataCharacterLevelInfo configDataCharacterLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(_1);
 		if (configDataCharacterLevelInfo == null || configDataCharacterLevelInfo2 == null)
@@ -878,7 +878,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			}
 			foreach (int item3 in uIIntentReturnable.GetClassParam<List<int>>("CharacterShowList "))
 			{
-				CharacterShowInfo item = new CharacterShowInfo(StaticActor.Builder._0024SnB(item3) as StaticActor, _1: true);
+				CharacterShowInfo item = new CharacterShowInfo(StaticActor.Builder._0024NoB(item3) as StaticActor, _1: true);
 				m_unlockedList.Add(item);
 			}
 			m_curCharacterList.AddRange(m_unlockedList);
@@ -927,9 +927,9 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			}
 			else
 			{
-				foreach (IStaticActor item4 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AhD())
+				foreach (IStaticActor item4 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
 				{
-					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item4._0024QeC());
+					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item4._0024MIC());
 					if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, false))
 					{
 						CharacterShowInfo characterShowInfo = new CharacterShowInfo(item4 as StaticActor);
@@ -947,7 +947,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 						continue;
 					}
 					ConfigDataCharacterStarGrowInfo value = item2.Value;
-					BagItem bagItem = m_playerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, value.ComposeAndUpStarItemId);
+					BagItem bagItem = m_playerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, value.ComposeAndUpStarItemId);
 					if (bagItem != null && bagItem.m_count > 0 && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, item2.Value.ID, false))
 					{
 						CharacterShowInfo characterShowInfo2 = new CharacterShowInfo(item2.Value);
@@ -1016,7 +1016,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 				return flag2.CompareTo(flag);
 			}
 		}
-		IEnumerable<int> source = GameStaticVar.gamePlayer._0024WhD();
+		IEnumerable<int> source = GameStaticVar.gamePlayer._0024MMD();
 		if (source.Contains(_1.m_confInfo.ID) && !source.Contains(_1.m_confInfo.ID))
 		{
 			return -1;
@@ -1048,20 +1048,20 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		num9 *= m_isAscend;
 		if (_1.m_info != null && _1.m_info != null)
 		{
-			num = _1.m_info._0024fbC() - _1.m_info._0024fbC();
+			num = _1.m_info._0024bFC() - _1.m_info._0024bFC();
 			num *= m_isAscend;
-			num2 = _1.m_info._0024FbC() - _1.m_info._0024FbC();
+			num2 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
 			num2 *= m_isAscend;
 			StaticActor info = _1.m_info;
 			StaticActor info2 = _1.m_info;
-			num3 = (info2._0024GfC() - info._0024GfC()) * m_isAscend;
-			num6 = (int)info._0024IbC();
-			num7 = (int)info2._0024IbC();
-			if (CharacterUtil.IsURLCollectionChr(info._0024QeC()))
+			num3 = (info2._0024dJC() - info._0024dJC()) * m_isAscend;
+			num6 = (int)info._0024EFC();
+			num7 = (int)info2._0024EFC();
+			if (CharacterUtil.IsURLCollectionChr(info._0024MIC()))
 			{
 				num6++;
 			}
-			if (CharacterUtil.IsURLCollectionChr(info2._0024QeC()))
+			if (CharacterUtil.IsURLCollectionChr(info2._0024MIC()))
 			{
 				num7++;
 			}
@@ -1264,7 +1264,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		m_tmPropertyShows.Clear();
 		if (_1 != null)
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1.CharId);
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.CharId);
 			if (staticActor != null)
 			{
 				CharacterUtil.GetCharacterShowProperty(staticActor, ref m_tmPropertyShows);
@@ -1331,8 +1331,8 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		}
 		if (m_curMode == CharacterListMode.StarCrystal && m_clickCharacterId > 0)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_clickCharacterId);
-			if (staticActor != null && (!staticActor._0024TGd() || !ArtifactUtils.IsStaryCryOpen(staticActor as StaticActor)))
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_clickCharacterId);
+			if (staticActor != null && (!staticActor._0024wld() || !ArtifactUtils.IsStaryCryOpen(staticActor as StaticActor)))
 			{
 				m_curMode = CharacterListMode.DetailInfoMode;
 			}
@@ -1362,7 +1362,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		}
 		else if (m_characterMode == CharacterMode.ShowOther)
 		{
-			AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
+			AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
 		}
 	}
 
@@ -1416,7 +1416,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	{
 		if (CommonUITask.Instance.m_mainCtrl.IsOpenDebugGUI)
 		{
-			GMManager.Instance._0024bob(_1: false);
+			GMManager.Instance._0024Eob(_1: false);
 			if (_1 && m_gmHeroUILayer != null && m_gmHeroUILayer.State == SceneLayerBase.LayerState.InStack)
 			{
 				SceneManager.Instance.PopLayer(m_gmHeroUILayer);
@@ -1432,7 +1432,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			{
 				SceneManager.Instance.PushLayer(m_gmHeroUILayer);
 			}
-			GMManager.Instance._0024bob();
+			GMManager.Instance._0024Eob();
 		}
 	}
 
@@ -1529,12 +1529,12 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		CharacterShowInfo curClickCharacterInfo = GetCurClickCharacterInfo();
 		if (curClickCharacterInfo != null && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterEvaluate))
 		{
-			Action action = ((m_characterMode == CharacterMode.MyCharacter && CharacterFastUpgradeUtil.CanShowFastUpgradeBtn(curClickCharacterInfo.m_info._0024QeC())) ? ((Action)(() =>
+			Action action = ((m_characterMode == CharacterMode.MyCharacter && CharacterFastUpgradeUtil.CanShowFastUpgradeBtn(curClickCharacterInfo.m_info._0024MIC())) ? ((Action)(() =>
 			{
 				UIManager.Instance.PauseUITask(typeof(CharacterEvaluateTipUITask).Name);
 				CharacterFastUpgradeUIController_OnClick(null);
 			})) : null);
-			CharacterEvaluateTipUITask.StartTask(m_currIntent, curClickCharacterInfo.m_info._0024QeC(), action);
+			CharacterEvaluateTipUITask.StartTask(m_currIntent, curClickCharacterInfo.m_info._0024MIC(), action);
 		}
 	}
 
@@ -1578,7 +1578,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	{
 		if (m_mainCtrl.m_godWeaponToggle.isOn)
 		{
-			if (m_mainCtrl.GetCurHeroInfo().m_info._0024RGd() == null)
+			if (m_mainCtrl.GetCurHeroInfo().m_info._0024uld() == null)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DivineWeaponTip4);
 				return;
@@ -1597,7 +1597,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			CharacterList_OnCompose(curInfo.m_confInfo.ID);
 			return;
 		}
-		if (curInfo.m_info._0024dGd())
+		if (curInfo.m_info._0024Fld())
 		{
 			if (WindowJump.JumpToStore(StoreId.StoreId_Memory, 0, m_currIntent))
 			{
@@ -1611,7 +1611,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		CharacterUtil.GetCharFragCount(curInfo.m_info, ref _2, ref _3, ref _4);
 		if (_2 < _3 && _2 + _4 >= _3 && CharacterUtil.CanUserCommonFrag(curInfo.m_info))
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CommonCharFragTip1), (_3 - _2).ToString()), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CommonCharFragTip1), (_3 - _2).ToString()), () =>
 			{
 				CharacterList_OnStarUp(curInfo.m_confInfo.ID);
 			}, null);
@@ -1640,8 +1640,8 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		characterShowInfo = ((m_mainCtrl.CurHeroIndex >= m_unlockedList.Count - 1) ? m_unlockedList.get_Item(0) : m_unlockedList.get_Item(m_mainCtrl.CurHeroIndex + 1));
 		CheckCryStarMode(characterShowInfo);
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeClickHero);
-		UpdateViewOnCharacterChanged(characterShowInfo.m_info._0024QeC());
-		if ((!characterShowInfo.m_info._0024TGd() || !ArtifactUtils.IsStaryCryOpen(characterShowInfo.m_info)) && m_curMode == CharacterListMode.StarCrystal)
+		UpdateViewOnCharacterChanged(characterShowInfo.m_info._0024MIC());
+		if ((!characterShowInfo.m_info._0024wld() || !ArtifactUtils.IsStaryCryOpen(characterShowInfo.m_info)) && m_curMode == CharacterListMode.StarCrystal)
 		{
 			m_curMode = CharacterListMode.DetailInfoMode;
 		}
@@ -1654,13 +1654,13 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		characterShowInfo = ((m_mainCtrl.CurHeroIndex <= 0) ? m_unlockedList.get_Item(m_unlockedList.Count - 1) : m_unlockedList.get_Item(m_mainCtrl.CurHeroIndex - 1));
 		CheckCryStarMode(characterShowInfo);
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeClickHero);
-		UpdateViewOnCharacterChanged(characterShowInfo.m_info._0024QeC());
+		UpdateViewOnCharacterChanged(characterShowInfo.m_info._0024MIC());
 		StartUpdatePipeLine();
 	}
 
 	private void CheckCryStarMode(CharacterShowInfo _1)
 	{
-		if ((!_1.m_info._0024TGd() || !ArtifactUtils.IsStaryCryOpen(_1.m_info)) && m_curMode == CharacterListMode.StarCrystal)
+		if ((!_1.m_info._0024wld() || !ArtifactUtils.IsStaryCryOpen(_1.m_info)) && m_curMode == CharacterListMode.StarCrystal)
 		{
 			m_curMode = CharacterListMode.DetailInfoMode;
 		}
@@ -1669,7 +1669,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	private void OnWuNeiButtonCb(UIControllerBase _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _2))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_InnerPower);
 			return;
@@ -1709,7 +1709,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		{
 			return;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_playerContext.GamePlayer._0024ahD(_1.CharacterId)._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_playerContext.GamePlayer._0024qmD(_1.CharacterId)._0024gMd();
 		for (int i = 0; i < array.Length; i++)
 		{
 			if (array[i].Key == WeaponSlotStatus.CantUnlock || array[i].Key == WeaponSlotStatus.CanUnlock)
@@ -1889,7 +1889,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	{
 		if (m_characterMode != CharacterMode.ShowOther)
 		{
-			GodDemonChangeJoinUITask.StartTask(GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor, m_currIntent, new GodDemonChangeJoinIntentData(_1), delegate
+			GodDemonChangeJoinUITask.StartTask(GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor, m_currIntent, new GodDemonChangeJoinIntentData(_1), delegate
 			{
 				Pause();
 			});
@@ -1898,7 +1898,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 
 	private void CharacterList_OnSelectSkillCb()
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ChangeSkillInUI, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ChangeSkillInUI, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ChangeSkillInUI);
 			return;
@@ -1949,7 +1949,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	private void CharacterList_OnCompose(int _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024VhD(_1, out _2))
+		if (!m_playerContext.GamePlayer._0024LMD(_1, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -1989,16 +1989,16 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 	private void CharacterList_OnStarUp(int _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024dhD(_1, out _2))
+		if (!m_playerContext.GamePlayer._0024tmD(_1, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
 		}
-		BlackJack.ProjectU.Common.CharacterInfo characterInfo = m_playerContext.GamePlayer._0024yGD(_1);
+		BlackJack.ProjectU.Common.CharacterInfo characterInfo = m_playerContext.GamePlayer._0024omD(_1);
 		int talentSkillId = characterInfo.TalentSkillId;
 		InitTmpProperty(characterInfo);
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(characterInfo.CharId);
-		Rarity preRarity = staticActor._0024IbC();
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(characterInfo.CharId);
+		Rarity preRarity = staticActor._0024EFC();
 		StarUpCharacterNetTask starUpCharacterNetTask = new StarUpCharacterNetTask(_1);
 		starUpCharacterNetTask.EventOnStop += (Task task) =>
 		{
@@ -2037,7 +2037,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		int itemId = _1.m_itemId;
 		List<int> list = new List<int> { _1 };
 		CharacterShowInfo curHeroInfo = m_mainCtrl.GetCurHeroInfo();
-		int preLevel = curHeroInfo.m_info._0024fbC();
+		int preLevel = curHeroInfo.m_info._0024bFC();
 		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(itemId, type, _1, 0, list);
 		itemUseNetTask.SetBlockUI(_1: false);
 		itemUseNetTask.SetAutoRetry(_1: false);
@@ -2080,7 +2080,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		}
 		CharacterBatchExpNetTask characterBatchExpNetTask = new CharacterBatchExpNetTask(_1, _1);
 		CharacterShowInfo curHeroInfo = m_mainCtrl.GetCurHeroInfo();
-		int preLevel = curHeroInfo.m_info._0024fbC();
+		int preLevel = curHeroInfo.m_info._0024bFC();
 		characterBatchExpNetTask.SetAutoRetry(_1: false);
 		if (Singleton<GuideManager>.Instance.isGuiding)
 		{
@@ -2158,7 +2158,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 
 	private void CharacterEquipmentUIController_OnEquiptUnLoadCb(CharacterEquipInfo _1, UITask _1)
 	{
-		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024lcD<InstanceBagItem>(_1.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId);
 		if (instanceBagItem == null)
 		{
 			return;
@@ -2169,13 +2169,13 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			Debug.LogError("Missing scroll cfg " + instanceBagItem.m_itemId);
 			return;
 		}
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ScrollUnLoad);
-		GetCurClickCharacterInfo().m_info._0024Ghd(instanceBagItem.m_itemId, out var _2);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ScrollUnLoad);
+		GetCurClickCharacterInfo().m_info._0024jLd(instanceBagItem.m_itemId, out var _2);
 		if (_2)
 		{
-			format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ScrollUnLoad2);
+			format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ScrollUnLoad2);
 		}
-		MessageBox.Show(string.Format(format, ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.NameStrKey)), () =>
+		MessageBox.Show(string.Format(format, ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey)), () =>
 		{
 			CharacterEquipEnchantUnLoadNetTask characterEquipEnchantUnLoadNetTask = new CharacterEquipEnchantUnLoadNetTask(_1.CharId, _1.EquipType);
 			characterEquipEnchantUnLoadNetTask.EventOnStop += (Task task) =>
@@ -2228,7 +2228,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		{
 			if (_1 == "Opened" || _1 == "Opening")
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_EventReviewTip2));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventReviewTip2));
 			}
 			return;
 		}
@@ -2248,7 +2248,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			{
 				num = config.OpenSlotEnhanceLevels.get_Item(_1);
 			}
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSlotNotOpen), num));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSlotNotOpen), num));
 			break;
 		}
 		case "Insetted":
@@ -2357,14 +2357,14 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 
 	private void CharacterFastUpgradeUIController_OnClick(UIControllerBase _1)
 	{
-		int num = m_mainCtrl.GetCurHeroInfo().m_info._0024QeC();
+		int num = m_mainCtrl.GetCurHeroInfo().m_info._0024MIC();
 		CharacterFastUpgradeUITask.StartUITask(m_currIntent, num);
 	}
 
 	private void CharacterWeaponUIController_onClickCb()
 	{
 		CharacterShowInfo curHeroInfo = m_mainCtrl.GetCurHeroInfo();
-		OneGradePanelUITask.StartUITask(OneGradePanelUITask.CharOneGradePanelType.Weapon, curHeroInfo.m_info._0024QeC());
+		OneGradePanelUITask.StartUITask(OneGradePanelUITask.CharOneGradePanelType.Weapon, curHeroInfo.m_info._0024MIC());
 	}
 
 	private void CharacterWeaponUIController_OnUseFaBao(CharacterShowInfo _1)
@@ -2424,7 +2424,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		}
 		else
 		{
-			ArtifactSkillUITask.StartUITask(m_currIntent, curHeroInfo.m_info._0024QeC(), _1.Config);
+			ArtifactSkillUITask.StartUITask(m_currIntent, curHeroInfo.m_info._0024MIC(), _1.Config);
 		}
 	}
 
@@ -2433,16 +2433,16 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		CharacterShowInfo curHeroInfo = m_mainCtrl.GetCurHeroInfo();
 		if (_1.ItemStatus == CharacterStarCrystalItemUIController.StarCrystalItemStatus.Locked)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DivineWeaponTip2));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DivineWeaponTip2));
 			return;
 		}
 		if (_1.StarCryId != 0)
 		{
-			StarCrystalTipUITask.StartUITask(m_currIntent, curHeroInfo.m_info._0024QeC(), _1.UnitInfoId, _1.StarCryId);
+			StarCrystalTipUITask.StartUITask(m_currIntent, curHeroInfo.m_info._0024MIC(), _1.UnitInfoId, _1.StarCryId);
 			return;
 		}
 		PauseCharacterUITask();
-		StarCrystalUITask.StartUITask(m_currIntent, curHeroInfo.m_info._0024QeC(), _1.UnitInfoId);
+		StarCrystalUITask.StartUITask(m_currIntent, curHeroInfo.m_info._0024MIC(), _1.UnitInfoId);
 	}
 
 	private void OnDivineQuestComplete()
@@ -2483,7 +2483,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 
 	private void OnCollectCb(UIControllerBase _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024HYd(m_clickCharacterId);
+		int num = GameStaticVar.gamePlayer._0024fDD(m_clickCharacterId);
 		if (num == 0)
 		{
 			return;
@@ -2505,7 +2505,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 
 	private void OnCollectHeroButtonCb(UIControllerBase _1)
 	{
-		IEnumerable<int> source = GameStaticVar.gamePlayer._0024WhD();
+		IEnumerable<int> source = GameStaticVar.gamePlayer._0024MMD();
 		bool isCancel = source.Contains(m_clickCharacterId);
 		CharacterCollectNetTask characterCollectNetTask = new CharacterCollectNetTask(m_clickCharacterId, isCancel);
 		characterCollectNetTask.EventOnStop += (Task task) =>
@@ -2517,7 +2517,7 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 			else if (characterCollectNetTask2.Result == 0)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_clickCharacterId);
-				TipWindowUITask.ShowTipWindow(string.Format(isCancel ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_CanelCollectHeroTip) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_CollectHeroTip), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(isCancel ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_CanelCollectHeroTip) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_CollectHeroTip), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 				CharacterUtil.CharCollectSuccByServer(m_clickCharacterId, !isCancel);
 				StartUpdatePipeLine();
 			}
@@ -2544,9 +2544,9 @@ public class CharacterListUITask(string _1) : UITask(typeof(CharacterListUITask)
 		CharacterFiltrateUITask.StartUITask(m_currIntent, filtrateInfo, list, () =>
 		{
 			List<CharacterShowInfo> list2 = new List<CharacterShowInfo>();
-			foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AhD())
+			foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
 			{
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024QeC());
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024MIC());
 				if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, false))
 				{
 					CharacterShowInfo characterShowInfo = new CharacterShowInfo(item as StaticActor);

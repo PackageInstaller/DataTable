@@ -133,9 +133,9 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		{
 			return false;
 		}
-		m_compMembersBase = m_owner._0024LXc();
-		m_compEventPipeBase = m_owner._0024NXc();
-		m_compSummaryBase = m_owner._0024mXc();
+		m_compMembersBase = m_owner._0024HcC();
+		m_compEventPipeBase = m_owner._0024JcC();
+		m_compSummaryBase = m_owner._0024icC();
 		return true;
 	}
 
@@ -148,61 +148,39 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		return true;
 	}
 
-	public ulong _0024aWc()
+	public ulong _0024wAC()
 	{
-		return m_dcBase._0024zXc();
+		return m_dcBase._0024vcC();
 	}
 
-	public string _0024AWc()
+	public string _0024WAC()
 	{
-		return m_dcBase._0024ayc();
+		return m_dcBase._0024wcC();
 	}
 
-	public string _0024bWc()
+	public string _0024xAC()
 	{
-		return m_dcBase._0024byc();
+		return m_dcBase._0024xcC();
 	}
 
-	public string _0024BWc()
+	public string _0024XAC()
 	{
-		return m_dcBase._0024Eyc();
+		return m_dcBase._0024ACC();
 	}
 
-	public bool _0024cWc()
+	public bool _0024yAC()
 	{
-		return m_dcBase._0024Dyc();
+		return m_dcBase._0024ZcC();
 	}
 
-	public bool _0024CWc()
+	public bool _0024YAC()
 	{
-		return m_dcBase._0024Cyc();
+		return m_dcBase._0024YcC();
 	}
 
-	public bool _0024dWc(string _1, string _1, string _1, out int _1)
+	public bool _0024zAC(string _1, string _1, string _1, out int _1)
 	{
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
-		if (guildMemberInfo == null)
-		{
-			_1 = 6110;
-			return false;
-		}
-		if (guildMemberInfo.Title != GuildTitle.Chairman)
-		{
-			_1 = 6111;
-			return false;
-		}
-		if (!_0024Tg(_1, _1, out _1))
-		{
-			return false;
-		}
-		m_dcBase._0024Byc(_1);
-		_1 = 0;
-		return true;
-	}
-
-	public bool _0024DWc(string _1, string _1, string _1, out int _1)
-	{
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -217,7 +195,29 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		{
 			return false;
 		}
-		if (_0024gWc() >= _0024nWc())
+		m_dcBase._0024XcC(_1);
+		_1 = 0;
+		return true;
+	}
+
+	public bool _0024ZAC(string _1, string _1, string _1, out int _1)
+	{
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
+		if (guildMemberInfo == null)
+		{
+			_1 = 6110;
+			return false;
+		}
+		if (guildMemberInfo.Title != GuildTitle.Chairman)
+		{
+			_1 = 6111;
+			return false;
+		}
+		if (!_0024Ug(_1, _1, out _1))
+		{
+			return false;
+		}
+		if (_0024cbC() >= _0024jbC())
 		{
 			_1 = 6179;
 			return false;
@@ -226,9 +226,9 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		return true;
 	}
 
-	public void _0024eWc(string _1, bool _1, out int _1)
+	public void _0024abC(string _1, bool _1, out int _1)
 	{
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
@@ -240,13 +240,13 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			return;
 		}
 		_1 = 0;
-		m_dcBase._0024dyc(_1);
+		m_dcBase._0024zcC(_1);
 	}
 
-	public bool _0024EWc(string _1, string _1, out int _1)
+	public bool _0024AbC(string _1, string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -257,7 +257,7 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			_1 = 6111;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo2 = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo2 = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo2 == null)
 		{
 			_1 = 6110;
@@ -268,29 +268,29 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			_1 = 6121;
 			return false;
 		}
-		if (m_dcBase._0024Dyc())
+		if (m_dcBase._0024ZcC())
 		{
 			_1 = 6123;
 			return false;
 		}
-		DateTime dateTime = _0024gWc();
-		if (m_dcBase._0024fyc() > dateTime)
+		DateTime dateTime = _0024cbC();
+		if (m_dcBase._0024bCC() > dateTime)
 		{
 			_1 = 6125;
 			return false;
 		}
-		m_dcBase._0024eyc(_1: true, _1);
+		m_dcBase._0024aCC(_1: true, _1);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildDemiseCD);
-		m_dcBase._0024Fyc(dateTime.AddMinutes(configDataConfigableConstInt));
+		m_dcBase._0024BCC(dateTime.AddMinutes(configDataConfigableConstInt));
 		int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildApplyDemiseInterval);
-		m_dcBase._0024Gyc(dateTime.AddMinutes(configDataConfigableConstInt2));
+		m_dcBase._0024CCC(dateTime.AddMinutes(configDataConfigableConstInt2));
 		return true;
 	}
 
-	public bool _0024fWc(string _1, out int _1)
+	public bool _0024bbC(string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -301,83 +301,83 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			_1 = 6111;
 			return false;
 		}
-		if (!m_dcBase._0024Dyc())
+		if (!m_dcBase._0024ZcC())
 		{
 			_1 = 6124;
 			return false;
 		}
-		m_dcBase._0024eyc(false);
+		m_dcBase._0024aCC(false);
 		return true;
 	}
 
-	public bool _0024FWc(string _1)
+	public bool _0024BbC(string _1)
 	{
-		DateTime dateTime = _0024gWc();
-		m_dcBase._0024Hyc(_1: true);
+		DateTime dateTime = _0024cbC();
+		m_dcBase._0024DCC(_1: true);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildImpeachCD);
-		m_dcBase._0024Iyc(dateTime.AddMinutes(configDataConfigableConstInt));
+		m_dcBase._0024ECC(dateTime.AddMinutes(configDataConfigableConstInt));
 		int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildApplyImpeachInterval);
-		m_dcBase._0024Jyc(dateTime.AddMinutes(configDataConfigableConstInt2));
+		m_dcBase._0024FCC(dateTime.AddMinutes(configDataConfigableConstInt2));
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.GuildImpeach, 0);
-		m_compEventPipeBase._0024vWc(objectGameEvent);
+		m_compEventPipeBase._0024rbC(objectGameEvent);
 		return true;
 	}
 
-	public DateTime _0024gWc()
+	public DateTime _0024cbC()
 	{
 		return _0024lf.GetCurrDateTime();
 	}
 
-	public Random _0024GWc()
+	public Random _0024CbC()
 	{
 		return _0024Lf;
 	}
 
-	public void _0024hWc()
+	public void _0024dbC()
 	{
-		m_dcBase._0024Kyc(DateTime.MinValue);
+		m_dcBase._0024GCC(DateTime.MinValue);
 	}
 
-	public void _0024HWc()
+	public void _0024DbC()
 	{
-		m_dcBase._0024Nyc();
+		m_dcBase._0024JCC();
 	}
 
-	public bool _0024iWc()
+	public bool _0024ebC()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMemeberFlowFrequentlyCount);
 		int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ChairmanContinueLessActiveLevelDays);
-		if (m_dcBase._0024Oyc() >= configDataConfigableConstInt)
+		if (m_dcBase._0024KCC() >= configDataConfigableConstInt)
 		{
-			return m_dcBase._0024qyc() >= configDataConfigableConstInt2;
+			return m_dcBase._0024mCC() >= configDataConfigableConstInt2;
 		}
 		return false;
 	}
 
-	public void _0024IWc(DateTime _1)
+	public void _0024EbC(DateTime _1)
 	{
 		DateTime dateTime = ((_1.Hour < 5) ? _1.Date.AddHours(5.0) : _1.Date.AddDays(1.0).AddHours(5.0));
-		m_dcBase._0024Kyc(dateTime);
-		m_dcBase._0024oyc();
-		m_dcBase._0024ryc();
-		_0024Ug();
+		m_dcBase._0024GCC(dateTime);
+		m_dcBase._0024kCC();
+		m_dcBase._0024nCC();
+		_0024vg();
 		if (_0024mf != null)
 		{
 			_0024mf();
 		}
 	}
 
-	public DateTime _0024jWc()
+	public DateTime _0024fbC()
 	{
-		return m_dcBase._0024lyc();
+		return m_dcBase._0024hCC();
 	}
 
-	public virtual void _0024JWc(DateTime _1)
+	public virtual void _0024FbC(DateTime _1)
 	{
-		DateTime dateTime = UnnaturalTimeCalculator._0024TMb(_1);
-		m_dcBase._0024Lyc(dateTime);
+		DateTime dateTime = UnnaturalTimeCalculator._0024xMb(_1);
+		m_dcBase._0024HCC(dateTime);
 		List<long> list = new List<long>();
-		foreach (GuildMemberInfo item in m_compMembersBase._0024Fxc())
+		foreach (GuildMemberInfo item in m_compMembersBase._0024BBC())
 		{
 			if (item != null)
 			{
@@ -390,28 +390,28 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		{
 			num += list.get_Item(num2);
 		}
-		m_dcBase._0024Uyc(num);
+		m_dcBase._0024QCC(num);
 		if (_0024Mf != null)
 		{
 			_0024Mf();
 		}
 	}
 
-	public void _0024kWc()
+	public void _0024gbC()
 	{
-		DateTime dateTime = _0024gWc();
-		m_dcBase._0024Fyc(dateTime);
+		DateTime dateTime = _0024cbC();
+		m_dcBase._0024BCC(dateTime);
 	}
 
-	public void _0024KWc()
+	public void _0024GbC()
 	{
-		DateTime dateTime = _0024gWc();
-		m_dcBase._0024Iyc(dateTime);
+		DateTime dateTime = _0024cbC();
+		m_dcBase._0024ECC(dateTime);
 	}
 
-	public bool _0024lWc(string _1, out int _1)
+	public bool _0024hbC(string _1, out int _1)
 	{
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -423,15 +423,15 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			return false;
 		}
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.GuildDisband);
-		m_compEventPipeBase._0024vWc(gameEventDefault);
+		m_compEventPipeBase._0024rbC(gameEventDefault);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024LWc(string _1, out int _1)
+	public bool _0024HbC(string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -443,13 +443,13 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			return false;
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildRecruitMaxNum);
-		if (m_dcBase._0024Ryc() >= configDataConfigableConstInt)
+		if (m_dcBase._0024NCC() >= configDataConfigableConstInt)
 		{
 			_1 = 6171;
 			return false;
 		}
-		DateTime dateTime = _0024gWc();
-		if (m_dcBase._0024Syc() > dateTime)
+		DateTime dateTime = _0024cbC();
+		if (m_dcBase._0024OCC() > dateTime)
 		{
 			_1 = 6172;
 			return false;
@@ -457,29 +457,29 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		return true;
 	}
 
-	public virtual void _0024mWc(string _1)
+	public virtual void _0024ibC(string _1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildRecruitCD);
-		int num = m_dcBase._0024Ryc() + 1;
-		DateTime dateTime = _0024gWc();
-		m_dcBase._0024syc(num);
-		m_dcBase._0024tyc(dateTime.AddMinutes(configDataConfigableConstInt));
-		m_dcBase._0024Vyc(DateTime.Now);
+		int num = m_dcBase._0024NCC() + 1;
+		DateTime dateTime = _0024cbC();
+		m_dcBase._0024oCC(num);
+		m_dcBase._0024pCC(dateTime.AddMinutes(configDataConfigableConstInt));
+		m_dcBase._0024RCC(DateTime.Now);
 	}
 
-	public int _0024MWc()
+	public int _0024IbC()
 	{
-		return m_dcBase._0024Ryc();
+		return m_dcBase._0024NCC();
 	}
 
-	public DateTime _0024nWc()
+	public DateTime _0024jbC()
 	{
-		return m_dcBase._0024Tyc();
+		return m_dcBase._0024PCC();
 	}
 
-	public void _0024NWc(DateTime _1)
+	public void _0024JbC(DateTime _1)
 	{
-		m_dcBase._0024uyc(_1);
+		m_dcBase._0024qCC(_1);
 	}
 
 	public virtual void OnGuildNameModify(string _1)
@@ -490,17 +490,17 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		}
 	}
 
-	public long _0024oWc()
+	public long _0024kbC()
 	{
-		return m_dcBase._0024vyc();
+		return m_dcBase._0024rCC();
 	}
 
-	public DateTime _0024OWc()
+	public DateTime _0024KbC()
 	{
-		return m_dcBase._0024wyc();
+		return m_dcBase._0024sCC();
 	}
 
-	protected bool _0024Tg(string _1, string _1, out int _1)
+	protected bool _0024ug(string _1, string _1, out int _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
@@ -512,7 +512,7 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			_1 = 6162;
 			return false;
 		}
-		if (Singleton<SensitiveWordManager>.Default._0024Jdb(_1, _1))
+		if (Singleton<SensitiveWordManager>.Default._0024ldb(_1, _1))
 		{
 			_1 = 6167;
 			return false;
@@ -521,7 +521,7 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		return true;
 	}
 
-	protected bool _0024ug(string _1, string _1, out int _1)
+	protected bool _0024Ug(string _1, string _1, out int _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
@@ -533,12 +533,12 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 			_1 = 6161;
 			return false;
 		}
-		if (Singleton<SensitiveWordManager>.Default._0024Jdb(_1, _1))
+		if (Singleton<SensitiveWordManager>.Default._0024ldb(_1, _1))
 		{
 			_1 = 6107;
 			return false;
 		}
-		if (_0024AWc() == _1)
+		if (_0024WAC() == _1)
 		{
 			_1 = 6165;
 			return false;
@@ -547,13 +547,13 @@ public abstract class GuildCompBasicBase : GuildCompBase, IGuildCompBasicBase, I
 		return true;
 	}
 
-	private void _0024Ug()
+	private void _0024vg()
 	{
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024Hxc();
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024DBC();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ChairmanActiveLevel);
 		if (guildMemberInfo.Summary.Level <= configDataConfigableConstInt)
 		{
-			m_dcBase._0024Pyc();
+			m_dcBase._0024LCC();
 		}
 	}
 }

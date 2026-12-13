@@ -14,6 +14,6 @@ public class CharacterCliqueDelegateConditionInfo : DelegateSingleParamBoolCondi
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024hbC().Contains((CliqueType)GetParam(0));
+		return _1._0024dFC().Contains((CliqueType)GetParam(0));
 	}
 }

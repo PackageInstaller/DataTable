@@ -93,7 +93,7 @@ public class PeakArenaBattleSearchReportUIController : UIControllerBase
 		m_report = _1;
 		m_noneTransform.SetActiveSafely(_1 == null);
 		m_infoTransform.SetActiveSafely(_1 != null);
-		m_text.text = ((_1 != null) ? string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.ReportInfo.InstanceId) : string.Empty);
+		m_text.text = ((_1 != null) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.ReportInfo.InstanceId) : string.Empty);
 		if (_1 == null)
 		{
 			return;
@@ -101,13 +101,13 @@ public class PeakArenaBattleSearchReportUIController : UIControllerBase
 		PeakArenaUtils.ModifyPlayerInfo(_1);
 		PeakArenaPlayerSimpleInfo attackerInfo = _1.ReportInfo.AttackerInfo;
 		PeakArenaPlayerSimpleInfo defenderInfo = _1.ReportInfo.DefenderInfo;
-		bool flag = _1.BattleRecord._0024Zeb(attackerInfo.UserId);
+		bool flag = _1.BattleRecord._0024bEb(attackerInfo.UserId);
 		m_attackStateCtrl.SetToUIStateExtra(flag ? "Win" : "Lose");
 		m_defendStateCtrl.SetToUIStateExtra((!flag) ? "Win" : "Lose");
 		m_attackNameText.text = attackerInfo.Name;
 		m_defendNameText.text = defenderInfo.Name;
 		DateTime dateTime = new DateTime(_1.ReportInfo.CreateTime);
-		m_dateTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		m_dateTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeTxt.text = $"{dateTime.Hour:D2}:{dateTime.Minute:D2}";
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = null;
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = null;

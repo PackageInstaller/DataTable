@@ -12,7 +12,7 @@ public static class ConfigDataCelebrifyStorySpineInfoReflection
 
 	static ConfigDataCelebrifyStorySpineInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CidDb25maWdEYXRhQ2VsZWJyaWZ5U3RvcnlTcGluZUluZm8ucHJvdG8SFEJs\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\n            dWJEYXRhRGVmaW5lLnByb3RvIkIKIUNvbmZpZ0RhdGFDZWxlYnJpZnlTdG9y\n            eVNwaW5lSW5mbxIKCgJJRBgCIAEoBRIRCglTcGluZVBhdGgYAyABKAliBnBy\n            b3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CidDb25maWdEYXRhQ2VsZWJyaWZ5U3RvcnlTcGluZUluZm8ucHJvdG8SFEJs\r\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\r\n            dWJEYXRhRGVmaW5lLnByb3RvIkIKIUNvbmZpZ0RhdGFDZWxlYnJpZnlTdG9y\r\n            eVNwaW5lSW5mbxIKCgJJRBgCIAEoBRIRCglTcGluZVBhdGgYAyABKAliBnBy\r\n            b3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

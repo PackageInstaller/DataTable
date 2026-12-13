@@ -208,7 +208,7 @@ public class MoziRoadRewardUITask(string _1) : UITask(_1)
 				ShowRewardUITask.StartUITask(moziRoadReceiveScoreRewardNetTask.Rewards);
 				UpdateData();
 				m_mainCtrl.UpdateListView(m_rewardList, _1: false);
-				Singleton<EventManager>.Instance._0024RNb(EventID.MoziRoad_RefreshRedPoint);
+				Singleton<EventManager>.Instance._0024vNb(EventID.MoziRoad_RefreshRedPoint);
 			}
 		});
 	}
@@ -227,7 +227,7 @@ public class MoziRoadRewardUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		m_selfScore = m_playerContext.GamePlayer._0024LuD(m_moziContentId);
+		m_selfScore = m_playerContext.GamePlayer._0024dZD(m_moziContentId);
 		for (int i = 0; i < m_rewardList.Count; i++)
 		{
 			m_rewardList.get_Item(i).IsGot = MoziRoadUtils.IsRewardGot(m_moziContentId, m_rewardList.get_Item(i).RewardConfig.ID);

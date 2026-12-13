@@ -67,7 +67,7 @@ public class CaveRaidInfo : UnchartedGroupItemInfo
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		isOpened = true;
-		isUnlocked = projectUPlayerContext.GamePlayer._0024VdD() >= config.Level;
+		isUnlocked = projectUPlayerContext.GamePlayer._0024uiD() >= config.Level;
 		isCompleted = true;
 	}
 

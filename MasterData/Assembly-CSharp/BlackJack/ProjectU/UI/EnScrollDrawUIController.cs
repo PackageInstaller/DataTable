@@ -154,14 +154,14 @@ public class EnScrollDrawUIController : UIControllerBase
 		mActivityID = _1;
 		mCfg = null;
 		ILBEnchantmentScrollSelectOperationalActivityBase iLBEnchantmentScrollSelectOperationalActivityBase = OperateActivityUIUtil.GetActivityInfo(_1) as ILBEnchantmentScrollSelectOperationalActivityBase;
-		int num = iLBEnchantmentScrollSelectOperationalActivityBase?._0024Tce() ?? 0;
+		int num = iLBEnchantmentScrollSelectOperationalActivityBase?._0024FIe() ?? 0;
 		m_btnStateCtrl.SetToUIStateExtra((num > 0) ? "Free" : "Normal");
 		m_freeTxt.SetTextSafely(num.ToString());
 		if (iLBEnchantmentScrollSelectOperationalActivityBase != null)
 		{
-			int p = iLBEnchantmentScrollSelectOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P1;
+			int p = iLBEnchantmentScrollSelectOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P1;
 			mCfg = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSelectInfo(p);
-			m_txtCurTimes.text = iLBEnchantmentScrollSelectOperationalActivityBase._0024uce().ToString();
+			m_txtCurTimes.text = iLBEnchantmentScrollSelectOperationalActivityBase._0024gIe().ToString();
 		}
 		if (mCfg == null)
 		{
@@ -176,7 +176,7 @@ public class EnScrollDrawUIController : UIControllerBase
 			}
 			m_txtCost.text = mCfg.NeedItems.get_Item(0).Count.ToString();
 			m_imgCurrency.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
-			m_txtCurrency.text = PlayerContext.GamePlayer._0024MOd(mCfg.NeedItems.get_Item(0).ItemId, mCfg.NeedItems.get_Item(0).ItemType).ToString();
+			m_txtCurrency.text = PlayerContext.GamePlayer._0024Qtd(mCfg.NeedItems.get_Item(0).ItemId, mCfg.NeedItems.get_Item(0).ItemType).ToString();
 		}
 		List<BagItem> _2 = new List<BagItem>(3);
 		CommonLogicUtil.ConvertDropIdToBagItemBase(mCfg.Reward, out _2);
@@ -241,11 +241,11 @@ public class EnScrollDrawUIController : UIControllerBase
 			enScrollDrawItemGet.OnGetAction = null;
 			if (iLBEnchantmentScrollSelectOperationalActivityBase != null)
 			{
-				if (iLBEnchantmentScrollSelectOperationalActivityBase._0024vce(num2))
+				if (iLBEnchantmentScrollSelectOperationalActivityBase._0024hIe(num2))
 				{
 					num3 = 1;
 				}
-				else if (iLBEnchantmentScrollSelectOperationalActivityBase._0024uce() >= selectTimes)
+				else if (iLBEnchantmentScrollSelectOperationalActivityBase._0024gIe() >= selectTimes)
 				{
 					num3 = 0;
 					int idx = num2;
@@ -268,7 +268,7 @@ public class EnScrollDrawUIController : UIControllerBase
 	public void OnGetAccRwd(int _1)
 	{
 		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024lTD(_1, out _2))
+		if (!PlayerContext.GamePlayer._0024CzD(_1, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;

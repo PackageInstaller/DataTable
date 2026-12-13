@@ -53,7 +53,7 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 		for (int i = 0; i < configDataMissionSetInfo.MissionList.Count; i++)
 		{
 			m_itemPool.Allocate(out _2).UpdateView(_1, configDataMissionSetInfo.MissionList.get_Item(i), _1);
-			if (projectUPlayerContext.GamePlayer._0024ZRD(configDataMissionSetInfo.MissionList.get_Item(i)))
+			if (projectUPlayerContext.GamePlayer._0024rxD(configDataMissionSetInfo.MissionList.get_Item(i)))
 			{
 				num = i;
 			}
@@ -63,19 +63,19 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 		if (num < configDataMissionSetInfo.MissionList.Count - 1)
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ((num >= 0) ? ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(num)) : null);
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(configDataMissionSetInfo.MissionList.get_Item(num + 1));
-			int num4 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(num + 1))?._0024Pjb(0) ?? 1;
-			int num5 = iLBGamePlayerProcessingMissionBase?._0024HBe() ?? 1;
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(configDataMissionSetInfo.MissionList.get_Item(num + 1));
+			int num4 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(num + 1))?._0024tjb(0) ?? 1;
+			int num5 = iLBGamePlayerProcessingMissionBase?._0024THe() ?? 1;
 			if (configDataMissionInfo != null)
 			{
-				if (num5 < configDataMissionInfo._0024Pjb(0) || num4 < configDataMissionInfo._0024Pjb(0))
+				if (num5 < configDataMissionInfo._0024tjb(0) || num4 < configDataMissionInfo._0024tjb(0))
 				{
 					Debug.LogError("历程奖杯界面，分任务条件不是递增 ID=" + configDataMissionSetInfo.MissionList.get_Item(num + 1));
 				}
 				else
 				{
-					num5 -= configDataMissionInfo._0024Pjb(0);
-					num4 -= configDataMissionInfo._0024Pjb(0);
+					num5 -= configDataMissionInfo._0024tjb(0);
+					num4 -= configDataMissionInfo._0024tjb(0);
 				}
 			}
 			num3 = (float)num5 * 1f / (float)configDataMissionSetInfo.MissionList.Count / (float)num4;
@@ -83,16 +83,16 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 		m_progress.fillAmount = num2 + num3 * 0.95f;
 		int num6 = 0;
 		int index = ((num < configDataMissionSetInfo.MissionList.Count - 1) ? (num + 1) : (configDataMissionSetInfo.MissionList.Count - 1));
-		bool flag = projectUPlayerContext.GamePlayer._0024ZRD(configDataMissionSetInfo.MissionList.get_Item(index));
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = projectUPlayerContext.GamePlayer._0024URD(configDataMissionSetInfo.MissionList.get_Item(index));
-		int num7 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(index))?._0024Pjb(0) ?? 1;
+		bool flag = projectUPlayerContext.GamePlayer._0024rxD(configDataMissionSetInfo.MissionList.get_Item(index));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = projectUPlayerContext.GamePlayer._0024mxD(configDataMissionSetInfo.MissionList.get_Item(index));
+		int num7 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(index))?._0024tjb(0) ?? 1;
 		if (flag)
 		{
 			num6 = num7;
 		}
 		else if (iLBGamePlayerProcessingMissionBase2 != null)
 		{
-			num6 = Mathf.Min(iLBGamePlayerProcessingMissionBase2._0024HBe(), num7);
+			num6 = Mathf.Min(iLBGamePlayerProcessingMissionBase2._0024THe(), num7);
 		}
 		m_taskProgressTxt.text = num6.ToString();
 	}
@@ -107,7 +107,7 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 			{
 				if (item.Key == _1)
 				{
-					m_name.text = ConfigDataUtils._0024kGb(item.Value.NameStrKey);
+					m_name.text = ConfigDataUtils._0024MGb(item.Value.NameStrKey);
 				}
 			}
 			break;
@@ -118,7 +118,7 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 			{
 				if (item2.Key == _1)
 				{
-					m_name.text = ConfigDataUtils._0024kGb(item2.Value.NameStrKey);
+					m_name.text = ConfigDataUtils._0024MGb(item2.Value.NameStrKey);
 				}
 			}
 			break;
@@ -129,7 +129,7 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 			{
 				if (item3.Key == _1)
 				{
-					m_name.text = ConfigDataUtils._0024kGb(item3.Value.NameStrKey);
+					m_name.text = ConfigDataUtils._0024MGb(item3.Value.NameStrKey);
 				}
 			}
 			break;
@@ -140,7 +140,7 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 			{
 				if (item4.Key == _1)
 				{
-					m_name.text = ConfigDataUtils._0024kGb(item4.Value.NameStrKey);
+					m_name.text = ConfigDataUtils._0024MGb(item4.Value.NameStrKey);
 				}
 			}
 			break;
@@ -151,7 +151,7 @@ public class TianDiJourneyTrophyItemUIController : UIControllerBase
 			{
 				if (item5.Key == _1)
 				{
-					m_name.text = ConfigDataUtils._0024kGb(item5.Value.NameStrKey);
+					m_name.text = ConfigDataUtils._0024MGb(item5.Value.NameStrKey);
 				}
 			}
 			break;

@@ -4,35 +4,35 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IMotseTheoryDataContainerBase
 {
-	int _0024IVe(int _1);
+	int _0024rcE(int _1);
 
-	void _0024jVe(int _1, int _1);
+	void _0024RcE(int _1, int _1);
 
-	int _0024JVe(int _1);
+	int _0024scE(int _1);
 
-	void _0024kVe(int _1, int _1);
+	void _0024ScE(int _1, int _1);
 
-	int _0024KVe(int _1);
+	int _0024tcE(int _1);
 
-	void _0024lVe(int _1, int _1);
+	void _0024TcE(int _1, int _1);
 
-	HashSet<int> _0024LVe(int _1);
+	HashSet<int> _0024ucE(int _1);
 
-	void _0024mVe(int _1, int _1);
+	void _0024UcE(int _1, int _1);
 
-	void _0024MVe(int _1);
+	void _0024vcE(int _1);
 
-	HashSet<int> _0024nVe(int _1);
+	HashSet<int> _0024VcE(int _1);
 
-	void _0024NVe(int _1, int _1);
+	void _0024wcE(int _1, int _1);
 
-	void _0024oVe(int _1);
+	void _0024WcE(int _1);
 
-	Dictionary<int, MotseTheoryUnit> _0024OVe();
+	Dictionary<int, MotseTheoryUnit> _0024xcE();
 
-	void _0024pVe(int _1, int _1);
+	void _0024XcE(int _1, int _1);
 
-	int _0024PVe(int _1);
+	int _0024ycE(int _1);
 
-	void _0024qVe(int _1);
+	void _0024YcE(int _1);
 }

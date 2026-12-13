@@ -13,7 +13,7 @@ public class CommonActorCompInnerPower4SkillEffectPreview : CommonActorCompInner
 		_0024Ck = configDataCharacterInfo.RelationalBasicCharacterId;
 	}
 
-	protected override int _0024YJC()
+	protected override int _0024voC()
 	{
 		return _0024Ck;
 	}

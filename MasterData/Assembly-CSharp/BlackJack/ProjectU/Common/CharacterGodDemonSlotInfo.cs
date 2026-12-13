@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterGodDemonSlotInfo
 {
 	[CompilerGenerated]
-	private int _0024DdA;
+	private int _0024GdA;
 
 	[CompilerGenerated]
-	private int _0024edA;
+	private int _0024hdA;
 
 	[CompilerGenerated]
-	private int _0024EdA;
+	private int _0024HdA;
 
 	[CompilerGenerated]
-	private int _0024fdA;
+	private int _0024idA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024DdA;
+			return _0024GdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DdA = value;
+			_0024GdA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class CharacterGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024edA;
+			return _0024hdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024edA = value;
+			_0024hdA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class CharacterGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EdA;
+			return _0024HdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EdA = value;
+			_0024HdA = value;
 		}
 	}
 
@@ -63,16 +63,16 @@ public class CharacterGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fdA;
+			return _0024idA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fdA = value;
+			_0024idA = value;
 		}
 	}
 
-	public static CharacterGodDemonSlotInfo _0024aGb(CharInstanceGodDemonSlotInfo _1)
+	public static CharacterGodDemonSlotInfo _0024CGb(CharInstanceGodDemonSlotInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -93,7 +93,7 @@ public class CharacterGodDemonSlotInfo
 		DisplayOrder = 0;
 	}
 
-	public CharacterGodDemonSlotInfo _0024AGb()
+	public CharacterGodDemonSlotInfo _0024dGb()
 	{
 		return new CharacterGodDemonSlotInfo(SlotId)
 		{

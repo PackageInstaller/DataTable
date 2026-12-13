@@ -180,7 +180,7 @@ public sealed class SignUITask(string _1) : UITask(typeof(SignUITask).Name)
 
 	private void OnTodaySign(bool _1, ItemType _1 = ItemType.ItemType_Item, int _1 = 0, int _1 = 0)
 	{
-		if (m_playerContext.GamePlayer._0024cnD())
+		if (m_playerContext.GamePlayer._0024ssD())
 		{
 			EverydaySignNetTask everydaySignNetTask = new EverydaySignNetTask();
 			everydaySignNetTask.EventOnStop += (Task task) =>

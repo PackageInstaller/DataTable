@@ -14,7 +14,7 @@ public class FengShenYanYiPlotLocalDataManager : SingletonLocalDataManager<FengS
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return $"FengShenYanYiPlot_{arg}";
 	}
 

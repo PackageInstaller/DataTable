@@ -10,18 +10,18 @@ public sealed class OldRegionDataSection : OldRegionDataSectionBase, IClientData
 	{
 		ClearInitedData();
 		OldRegionDataSectionNtf oldRegionDataSectionNtf = _1 as OldRegionDataSectionNtf;
-		_0024jcb((ushort)oldRegionDataSectionNtf.Version, (ushort)oldRegionDataSectionNtf.Version);
+		_0024Kcb((ushort)oldRegionDataSectionNtf.Version, (ushort)oldRegionDataSectionNtf.Version);
 		foreach (ProOldRegionCopyInfo copyInfo in oldRegionDataSectionNtf.CopyInfos)
 		{
-			m_copyInfos.Add(copyInfo.Id, PBTransformer._0024mBB(copyInfo));
+			m_copyInfos.Add(copyInfo.Id, PBTransformer._0024ZBB(copyInfo));
 		}
 		foreach (ProOldRegionLevelInfo passedLeveInfo in oldRegionDataSectionNtf.PassedLeveInfos)
 		{
-			m_passedLevelInfos.Add(passedLeveInfo.Id, PBTransformer._0024nBB(passedLeveInfo));
+			m_passedLevelInfos.Add(passedLeveInfo.Id, PBTransformer._0024AcB(passedLeveInfo));
 		}
 		foreach (ProOldRegionHighestInfo highestInfo in oldRegionDataSectionNtf.HighestInfos)
 		{
-			m_highestInfos.Add(PBTransformer._0024oBB(highestInfo));
+			m_highestInfos.Add(PBTransformer._0024BcB(highestInfo));
 		}
 		m_isHighestInfosInit = oldRegionDataSectionNtf.IsHighestInfosInit;
 	}

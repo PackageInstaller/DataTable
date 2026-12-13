@@ -13,13 +13,13 @@ public class GuideTriggerTurnChanged : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
 	}
 
 	private void OnTeamActiveChangePerfromOver(int _1, int _1)

@@ -172,7 +172,7 @@ public class NewBossChallengeItemUIController : UIControllerBase
 	{
 		BossChallengeExLevelSate state = BossChallengeLevelInfo.State;
 		int  = 0;
-		CanEnter = GameStaticVar.gamePlayer._0024EfD(BossChallengeLevelInfo.Id, out );
+		CanEnter = GameStaticVar.gamePlayer._0024dkD(BossChallengeLevelInfo.Id, out );
 		IsPass = state != BossChallengeExLevelSate.New;
 		IsLock =  == 12003;
 		CommonUIStateController panelState = m_panelState;
@@ -191,7 +191,7 @@ public class NewBossChallengeItemUIController : UIControllerBase
 		bool flag = false;
 		if (state != BossChallengeExLevelSate.Cleared)
 		{
-			flag = GameStaticVar.gamePlayer._0024IfD(BossChallengeLevelInfo.Id).Count() > 0;
+			flag = GameStaticVar.gamePlayer._0024hkD(BossChallengeLevelInfo.Id).Count() > 0;
 		}
 		m_teamEditTrans.SetActiveSafely(flag);
 		if (BossChallengeExConf == null)

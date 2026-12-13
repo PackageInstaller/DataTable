@@ -5,114 +5,30 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandActorCastSkill : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024bGA;
+	private int _0024eGA;
 
 	[CompilerGenerated]
-	private int _0024BGA;
+	private int _0024EGA;
 
 	[CompilerGenerated]
-	private int _0024cGA;
+	private int _0024fGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024CGA;
+	private Grid2D _0024FGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024dGA;
+	private Grid2D _0024gGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024DGA;
+	private Grid2D _0024GGA;
 
 	[CompilerGenerated]
-	private uint _0024eGA;
+	private uint _0024hGA;
 
 	[CompilerGenerated]
-	private long _0024EGA;
+	private long _0024HGA;
 
 	public int FightStep
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024bGA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024bGA = value;
-		}
-	}
-
-	public int ActorId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024BGA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024BGA = value;
-		}
-	}
-
-	public int SkillId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024cGA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024cGA = value;
-		}
-	}
-
-	public Grid2D MoveLocation
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024CGA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024CGA = value;
-		}
-	}
-
-	public Grid2D CastLocation1
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024dGA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024dGA = value;
-		}
-	}
-
-	public Grid2D CastLocation2
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024DGA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024DGA = value;
-		}
-	}
-
-	public uint UsedPublicInputTimeOut
 	{
 		[CompilerGenerated]
 		get
@@ -126,7 +42,7 @@ public class RawBattleCommandActorCastSkill : AbstractRawBattleCommand
 		}
 	}
 
-	public long ExecuteTime
+	public int ActorId
 	{
 		[CompilerGenerated]
 		get
@@ -134,9 +50,93 @@ public class RawBattleCommandActorCastSkill : AbstractRawBattleCommand
 			return _0024EGA;
 		}
 		[CompilerGenerated]
-		set
+		private set
 		{
 			_0024EGA = value;
+		}
+	}
+
+	public int SkillId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024fGA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024fGA = value;
+		}
+	}
+
+	public Grid2D MoveLocation
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024FGA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024FGA = value;
+		}
+	}
+
+	public Grid2D CastLocation1
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024gGA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024gGA = value;
+		}
+	}
+
+	public Grid2D CastLocation2
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024GGA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024GGA = value;
+		}
+	}
+
+	public uint UsedPublicInputTimeOut
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024hGA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024hGA = value;
+		}
+	}
+
+	public long ExecuteTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024HGA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024HGA = value;
 		}
 	}
 
@@ -154,10 +154,10 @@ public class RawBattleCommandActorCastSkill : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} ActorId:{ActorId} SkillId:{SkillId} MoveLocation:{MoveLocation} CastLocation1:{CastLocation1} CastLocation2:{CastLocation2} FightStep:{FightStep}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} ActorId:{ActorId} SkillId:{SkillId} MoveLocation:{MoveLocation} CastLocation1:{CastLocation1} CastLocation2:{CastLocation2} FightStep:{FightStep}";
 	}
 
-	public void _0024zib(uint _1)
+	public void _0024BIb(uint _1)
 	{
 		UsedPublicInputTimeOut = _1;
 	}

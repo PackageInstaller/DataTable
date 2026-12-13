@@ -67,7 +67,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 		m_maxDistance += m_hitter.BattleActorInfo.CharacterShowInfo.ExtraTargetDistance;
 		m_maxDistance += m_attacker.BattleActorInfo.CharacterShowInfo.ExtraTargetDistance;
 		m_curDistance = Vector3.Distance(m_attacker.transform.position, m_hitter.transform.position);
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024Jub(ConstDefine.m_announceAnimationClipName);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024oub(ConstDefine.m_announceAnimationClipName);
 		SetActorEnterCombatTrigger(attackerId);
 		SetActorEnterCombatTrigger(hitterId);
 		if (dramaSequenceAnimationWrap == null)
@@ -89,7 +89,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 			return attackBaseProcessAdapter.characterMotion.SuitDistance;
 		}
 		bool flag = ConfigDataLoader.Instance.CheckSkillIsRange(skillId);
-		Grid2D grid2D = Grid2D._0024dfb(m_attacker.BattleActorInfo.RawLocation, m_hitter.BattleActorInfo.RawLocation);
+		Grid2D grid2D = Grid2D._0024Efb(m_attacker.BattleActorInfo.RawLocation, m_hitter.BattleActorInfo.RawLocation);
 		grid2D = new Grid2D(Mathf.Abs(grid2D.m_x), Mathf.Abs(grid2D.m_y));
 		bool flag2 = Mathf.Abs(grid2D.m_x) + Mathf.Abs(grid2D.m_y) == 1;
 		float nearRangeDistance = NormalActDelayContainer.Instance.m_nearRangeDistance;
@@ -122,7 +122,7 @@ public class WaitPreBattleProcessClip : ProcessClip
 		}
 		if (!CheckActorOverrideSceneObj(attackerId) && !CheckActorOverrideSceneObj(hitterId))
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.Battle_SetAllSceneObjActive, _1: false);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Battle_SetAllSceneObjActive, _1: false);
 		}
 		m_hitter.UpdateActorPhysicalDir(m_attacker.transform.position - m_hitter.transform.position);
 		m_attacker.UpdateActorPhysicalDir(m_hitter.transform.position - m_attacker.transform.position);

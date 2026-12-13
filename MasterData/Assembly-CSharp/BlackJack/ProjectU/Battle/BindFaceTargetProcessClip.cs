@@ -9,7 +9,7 @@ public class BindFaceTargetProcessClip : ActionProcessClip
 	protected override void OnStartClip()
 	{
 		ActionProcessBindFaceTarget actionProcessBindFaceTarget = m_actionProcess as ActionProcessBindFaceTarget;
-		BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024EbC()) as BattleSceneActor;
+		BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024AFC()) as BattleSceneActor;
 		if (battleSceneActor != null)
 		{
 			if (actionProcessBindFaceTarget != null)

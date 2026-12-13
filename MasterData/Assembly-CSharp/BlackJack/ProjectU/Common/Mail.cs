@@ -10,36 +10,36 @@ namespace BlackJack.ProjectU.Common;
 public abstract class Mail
 {
 	[CompilerGenerated]
-	private MailType _0024gJA;
+	private MailType _0024jJA;
 
 	[CompilerGenerated]
-	private ulong _0024GJA;
+	private ulong _0024JJA;
 
 	[CompilerGenerated]
-	private MailTargetType _0024hJA;
+	private MailTargetType _0024kJA;
 
 	[CompilerGenerated]
-	private MailStatus _0024HJA;
+	private MailStatus _0024KJA;
 
 	[CompilerGenerated]
-	private DateTime _0024iJA;
+	private DateTime _0024lJA;
 
 	[CompilerGenerated]
-	private DateTime _0024IJA;
+	private DateTime _0024LJA;
 
-	private JObject _0024jJA = new JObject();
+	private JObject _0024mJA = new JObject();
 
 	public MailType MailType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024gJA;
+			return _0024jJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gJA = value;
+			_0024jJA = value;
 		}
 	}
 
@@ -48,12 +48,12 @@ public abstract class Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024GJA;
+			return _0024JJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GJA = value;
+			_0024JJA = value;
 		}
 	}
 
@@ -62,12 +62,12 @@ public abstract class Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024hJA;
+			return _0024kJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hJA = value;
+			_0024kJA = value;
 		}
 	}
 
@@ -76,12 +76,12 @@ public abstract class Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024HJA;
+			return _0024KJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HJA = value;
+			_0024KJA = value;
 		}
 	}
 
@@ -90,12 +90,12 @@ public abstract class Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024iJA;
+			return _0024lJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iJA = value;
+			_0024lJA = value;
 		}
 	}
 
@@ -104,100 +104,100 @@ public abstract class Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024IJA;
+			return _0024LJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IJA = value;
+			_0024LJA = value;
 		}
 	}
 
-	public abstract bool _0024Odd();
+	public abstract bool _0024QHd();
 
-	public string _0024ijb()
+	public string _0024Kjb()
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		stringBuilder.AppendFormat("instanceId:{0}", InstanceId);
 		stringBuilder.AppendFormat("type:{0}", (int)MailType);
-		stringBuilder.AppendFormat("templateId:{0}", _0024Rdd());
+		stringBuilder.AppendFormat("templateId:{0}", _0024THd());
 		return stringBuilder.ToString();
 	}
 
-	public bool _0024Ijb()
+	public bool _0024ljb()
 	{
 		return (Status & MailStatus.GotAttachments) != 0;
 	}
 
-	public void _0024jjb()
+	public void _0024Ljb()
 	{
 		Status |= MailStatus.GotAttachments;
 	}
 
-	public bool _0024Jjb()
+	public bool _0024mjb()
 	{
 		return (Status & MailStatus.MarkRead) != 0;
 	}
 
-	public void _0024kjb()
+	public void _0024Mjb()
 	{
 		Status |= MailStatus.MarkRead;
 	}
 
-	public bool _0024Kjb(DateTime _1)
+	public bool _0024njb(DateTime _1)
 	{
-		return _0024Pdd(_1).TotalSeconds <= 0.0;
+		return _0024RHd(_1).TotalSeconds <= 0.0;
 	}
 
-	public abstract string _0024pdd();
+	public abstract string _0024rHd();
 
-	public abstract TimeSpan _0024Pdd(DateTime _1);
+	public abstract TimeSpan _0024RHd(DateTime _1);
 
-	protected TimeSpan _0024ljb(DateTime _1, uint _1, uint _1, bool _1)
+	protected TimeSpan _0024Njb(DateTime _1, uint _1, uint _1, bool _1)
 	{
 		DateTime dateTime = SendTime.AddSeconds(_1);
-		if (_0024Jjb())
+		if (_0024mjb())
 		{
 			dateTime = ReadTime.AddSeconds(_1);
 		}
-		if ((_0024Ijb() & _1) && dateTime > _1)
+		if ((_0024ljb() & _1) && dateTime > _1)
 		{
 			dateTime = _1;
 		}
 		return dateTime - _1;
 	}
 
-	public MailExtParamWrapper _0024Ljb()
+	public MailExtParamWrapper _0024ojb()
 	{
-		return MailExtParamWrapper._0024Gjb(_0024jJA);
+		return MailExtParamWrapper._0024jjb(_0024mJA);
 	}
 
-	public void _0024mjb(string _1)
+	public void _0024Ojb(string _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
-			_0024jJA = new JObject();
+			_0024mJA = new JObject();
 		}
 		else
 		{
-			_0024jJA = JObject.Parse(_1);
+			_0024mJA = JObject.Parse(_1);
 		}
 	}
 
-	public string _0024Mjb()
+	public string _0024pjb()
 	{
-		return _0024jJA.ToString();
+		return _0024mJA.ToString();
 	}
 
-	public abstract List<ItemInfo> _0024qdd();
+	public abstract List<ItemInfo> _0024sHd();
 
-	public abstract string _0024Qdd();
+	public abstract string _0024SHd();
 
-	public abstract bool _0024rdd();
+	public abstract bool _0024tHd();
 
-	public abstract int _0024Rdd();
+	public abstract int _0024THd();
 
-	public abstract GameFunctionType _0024sdd();
+	public abstract GameFunctionType _0024uHd();
 
-	public abstract Mail _0024Sdd();
+	public abstract Mail _0024UHd();
 }

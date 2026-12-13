@@ -113,16 +113,16 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 
 	public void UpdateResultPanel(int _1)
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
 		if (cardPoolInfo.Config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP)
 		{
 			m_mustComeGroup.SetActiveSafely(_1: true);
-			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024rvd(_1);
+			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024baD(_1);
 			m_mustComeContText.SetTextSafely(cardGuaranteeTimesInfo.GuaranteedTimes - cardGuaranteeTimesInfo.CurSelectedTimes);
 			int num = 0;
-			if (cardPoolInfo._0024LKb())
+			if (cardPoolInfo._0024pKb())
 			{
-				int num2 = cardPoolInfo._0024nKb().FirstOrDefault();
+				int num2 = cardPoolInfo._0024QKb().FirstOrDefault();
 				num = ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(num2).CardItems.FirstOrDefault((ItemInfo itemInfo) => itemInfo.ItemType == ItemType.ItemType_Character).ItemId;
 			}
 			else
@@ -152,9 +152,9 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 		{
 			if (configDataCardPoolInfo.TenSelectTimesMax >= 0)
 			{
-				num = configDataCardPoolInfo.TenSelectTimesMax - PlayerContext.GamePlayer._0024Pvd(_1, _1: false);
+				num = configDataCardPoolInfo.TenSelectTimesMax - PlayerContext.GamePlayer._0024ZZd(_1, _1: false);
 			}
-			SelectCardCostTypeResult selectCardCostTypeResult = PlayerContext.GamePlayer._0024FRD(_1, _1: false, PlayerContext.GamePlayer._0024Jpd());
+			SelectCardCostTypeResult selectCardCostTypeResult = PlayerContext.GamePlayer._0024xWD(_1, _1: false, PlayerContext.GamePlayer._0024NTd());
 			if (selectCardCostTypeResult.CostType == SelectCardCostType.SpecialTicket)
 			{
 				SelectCardUIUtil.UpdateSpecialTicketCostView(SelectCardUIUtil.GetSpecialTicketId(configDataCardPoolInfo, selectCardCostTypeResult, _1: false), m_txtTenSpecialCost, m_imgTenSpecialCost, _1: false);
@@ -167,7 +167,7 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 		else
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			SelectCardCostTypeResult selectCardCostTypeResult2 = PlayerContext.GamePlayer._0024FRD(_1, _1: true, currServerTime);
+			SelectCardCostTypeResult selectCardCostTypeResult2 = PlayerContext.GamePlayer._0024xWD(_1, _1: true, currServerTime);
 			UpdateSingleSpecialTicketCostView(configDataCardPoolInfo, selectCardCostTypeResult2);
 			if (!selectCardCostTypeResult2.CanSelect)
 			{
@@ -312,7 +312,7 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 		m_btnShare.OnClick.AddListener(OnShare);
 		if (m_sharebtnState != null)
 		{
-			m_sharebtnState.SetToUIStateExtra("fenxiang");
+			m_sharebtnState.SetToUIStateExtra("baocun");
 		}
 	}
 

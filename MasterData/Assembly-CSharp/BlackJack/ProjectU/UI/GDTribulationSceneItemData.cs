@@ -60,9 +60,9 @@ public class GDTribulationSceneItemData
 			RootName = _1.RootName,
 			SceneItemConfig = _1
 		};
-		gDTribulationSceneItemData.IsUnlock = GameStaticVar.gamePlayer._0024kkD(_1.UnlockCond, out var _2);
-		gDTribulationSceneItemData.IsComplete = gDTribulationSceneItemData.IsUnlock && GameStaticVar.gamePlayer._0024kkD(_1.CompleteCond, out _2);
-		bool flag = GameStaticVar.gamePlayer._0024kkD(_1.NextLevelCompeletCond, out _2);
+		gDTribulationSceneItemData.IsUnlock = GameStaticVar.gamePlayer._0024aPD(_1.UnlockCond, out var _2);
+		gDTribulationSceneItemData.IsComplete = gDTribulationSceneItemData.IsUnlock && GameStaticVar.gamePlayer._0024aPD(_1.CompleteCond, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024aPD(_1.NextLevelCompeletCond, out _2);
 		bool _3 = gDTribulationSceneItemData.IsUnlock;
 		bool _4 = gDTribulationSceneItemData.IsComplete;
 		if (!flag)

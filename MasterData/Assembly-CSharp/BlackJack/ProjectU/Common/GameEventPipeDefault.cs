@@ -8,7 +8,7 @@ public class GameEventPipeDefault : GameEventPipe
 {
 	protected List<IGameEventPipeListener> m_listenerList = new List<IGameEventPipeListener>();
 
-	public override void _0024Gdd(IGameEventPipeListener _1)
+	public override void _0024IHd(IGameEventPipeListener _1)
 	{
 		if (_1 != null)
 		{
@@ -16,7 +16,7 @@ public class GameEventPipeDefault : GameEventPipe
 		}
 	}
 
-	public override void _0024hdd(IGameEventPipeListener _1)
+	public override void _0024jHd(IGameEventPipeListener _1)
 	{
 		if (_1 != null)
 		{
@@ -24,7 +24,7 @@ public class GameEventPipeDefault : GameEventPipe
 		}
 	}
 
-	public override void _0024Hdd(GameEvent _1)
+	public override void _0024JHd(GameEvent _1)
 	{
 		EventCategory eventCategory = _1.m_eventCategory;
 		List<IGameEventPipeListener> list = new List<IGameEventPipeListener>(200);

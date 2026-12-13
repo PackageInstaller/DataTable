@@ -311,7 +311,7 @@ public class DesitnyUIMainPanelController : UIControllerBase
 			}
 		}
 		int num2 = 0;
-		IEnumerable<BlackJack.ProjectU.Common.CharacterInfo> enumerable = PlayerContext.GamePlayer._0024ChD();
+		IEnumerable<BlackJack.ProjectU.Common.CharacterInfo> enumerable = PlayerContext.GamePlayer._0024SmD();
 		int num3 = 0;
 		int num4 = 0;
 		foreach (BlackJack.ProjectU.Common.CharacterInfo item2 in enumerable)
@@ -371,7 +371,7 @@ public class DesitnyUIMainPanelController : UIControllerBase
 			}
 		}
 		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterStarGroup, out _2))
+		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStarGroup, out _2))
 		{
 			m_txtValue.SetActiveSafely(_1: false);
 			m_goFetterIcon.SetActiveSafely(_1: false);

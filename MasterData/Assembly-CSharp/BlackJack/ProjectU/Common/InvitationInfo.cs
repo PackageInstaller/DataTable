@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class InvitationInfo
 {
 	[CompilerGenerated]
-	private string _0024wFA;
+	private string _0024zFA;
 
 	[CompilerGenerated]
-	private DateTime _0024WFA;
+	private DateTime _0024ZFA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024wFA;
+			return _0024zFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wFA = value;
+			_0024zFA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class InvitationInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WFA;
+			return _0024ZFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WFA = value;
+			_0024ZFA = value;
 		}
 	}
 }

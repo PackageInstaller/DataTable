@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class SimulationGameOperateInfo
 {
 	[CompilerGenerated]
-	private int _0024BQA;
+	private int _0024mrA;
 
 	[CompilerGenerated]
-	private int _0024cQA;
+	private int _0024MrA;
 
 	[CompilerGenerated]
-	private int _0024CQA;
+	private int _0024nrA;
 
 	[CompilerGenerated]
-	private int _0024dQA;
+	private int _0024NrA;
 
 	[CompilerGenerated]
-	private List<int> _0024DQA;
+	private List<int> _0024orA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024eQA;
+	private HashSet<int> _0024OrA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SimulationGameTuneTitleInfo> _0024EQA;
+	private Dictionary<int, SimulationGameTuneTitleInfo> _0024prA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024fQA;
+	private HashSet<int> _0024PrA;
 
 	[CompilerGenerated]
-	private List<int> _0024FQA;
+	private List<int> _0024qrA;
 
 	public Dictionary<int, int> GiftHeadsRT = new Dictionary<int, int>();
 
@@ -39,12 +39,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BQA;
+			return _0024mrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BQA = value;
+			_0024mrA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cQA;
+			return _0024MrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cQA = value;
+			_0024MrA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CQA;
+			return _0024nrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CQA = value;
+			_0024nrA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dQA;
+			return _0024NrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dQA = value;
+			_0024NrA = value;
 		}
 	}
 
@@ -95,12 +95,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DQA;
+			return _0024orA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024DQA = value;
+			_0024orA = value;
 		}
 	}
 
@@ -109,12 +109,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eQA;
+			return _0024OrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024eQA = value;
+			_0024OrA = value;
 		}
 	}
 
@@ -123,12 +123,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EQA;
+			return _0024prA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024EQA = value;
+			_0024prA = value;
 		}
 	}
 
@@ -137,12 +137,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fQA;
+			return _0024PrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024fQA = value;
+			_0024PrA = value;
 		}
 	}
 
@@ -151,12 +151,12 @@ public class SimulationGameOperateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FQA;
+			return _0024qrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024FQA = value;
+			_0024qrA = value;
 		}
 	}
 
@@ -169,7 +169,7 @@ public class SimulationGameOperateInfo
 		PlayedTuneTitleIds = new List<int>();
 	}
 
-	public int _0024Wlb()
+	public int _0024aLb()
 	{
 		int cnt = InComeFromFame;
 		GiftInComes.ForEach((int num) =>

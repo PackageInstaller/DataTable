@@ -34,7 +34,7 @@ public class ShowingAccessoryUIController : UIControllerBase
 	{
 		InsItem = _1;
 		m_itemCtrl.SetActiveSafely(_1: true);
-		m_itemCtrl.SetItemInfo(_1, BattleHelper._0024SUb(), _1: false);
+		m_itemCtrl.SetItemInfo(_1, BattleHelper._0024xUb(), _1: false);
 		bool flag = SelectAccessoriesUIController.CanAccessoryBeEquipped(_1.m_itemId, _1);
 		m_itemCtrl.SetDark(!flag);
 		m_isInFormation.SetActiveSafely(_1);

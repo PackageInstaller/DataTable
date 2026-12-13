@@ -32,17 +32,17 @@ public class GuildExpeditCompletePanel : MonoBehaviour
 	public void ShowCompleteInfo(ConfigDataGuildExpeditionBossInfo _1, List<BagItem> _1)
 	{
 		transform.SetActiveSafely(_1: true);
-		if (_1 == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024HSd() == null)
+		if (_1 == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
 		{
 			return;
 		}
-		ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc()._0024Ewc(_1.ID);
+		ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()._0024AAC(_1.ID);
 		if (iLBExpeditionBossBase == null)
 		{
 			return;
 		}
 		m_closeBtn.interactable = false;
-		m_stateCtrl.SetToUIStateExtra(iLBExpeditionBossBase._0024XVc() ? "Success" : "Fail", _1: false, _1: true, OnStateFinished);
+		m_stateCtrl.SetToUIStateExtra(iLBExpeditionBossBase._0024TaC() ? "Success" : "Fail", _1: false, _1: true, OnStateFinished);
 		m_lastItems = _1;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemParent.gameObject, 0);
 		if (_1 != null)

@@ -11,13 +11,13 @@ public class GuideTriggerGuideStepGroupFinished : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 	}
 
 	private void OnGuideStepGroupFinished(int _1)

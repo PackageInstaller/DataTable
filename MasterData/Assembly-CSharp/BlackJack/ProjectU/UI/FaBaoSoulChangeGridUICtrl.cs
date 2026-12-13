@@ -30,8 +30,8 @@ public class FaBaoSoulChangeGridUICtrl : UIControllerBase
 		ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(_1.LinbaoId);
 		UIUtility.SetRareImg(m_font, configDataItemInfo.Rarity);
 		m_font.SetActiveSafely(_1: false);
-		m_text.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 		m_itemCtrl.ShowItem(_1, configDataFaBaoLinbaoInfo);
 	}
 

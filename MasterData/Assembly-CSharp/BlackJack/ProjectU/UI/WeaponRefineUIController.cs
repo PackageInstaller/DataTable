@@ -149,7 +149,7 @@ public class WeaponRefineUIController : UIControllerBase
 
 	public void ShowWeaponSuccess(int _1)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
 		if (staticActor != null)
 		{
 			m_refineSuccessCtrl.ShowWeaponSuccess(staticActor, () =>

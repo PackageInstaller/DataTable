@@ -134,7 +134,7 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 		}
 	}
 
-	public string Text => ConfigDataUtils._0024kGb(TextStrKey);
+	public string Text => ConfigDataUtils._0024MGb(TextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMountainDialogEventInfo()

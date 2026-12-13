@@ -91,14 +91,14 @@ public class ItemBuyCtrl : UIControllerBase
 
 	private void UpdateNextPrice(FixedStoreItem _1)
 	{
-		if (_1 != null && m_remindGroup != null && _1._0024mHb())
+		if (_1 != null && m_remindGroup != null && _1._0024OHb())
 		{
-			int num = _1._0024RHb();
-			if (num <= 0 || num - _1._0024rHb() > 1)
+			int num = _1._0024uHb();
+			if (num <= 0 || num - _1._0024THb() > 1)
 			{
 				m_remindGroup.SetActiveSafely(_1: true);
-				m_nextPrice.SetTextSafely(_1._0024MHb());
-				string text = BagItemHelper._0024lKB(ItemType.ItemType_Currency, (int)_1._0024KHb());
+				m_nextPrice.SetTextSafely(_1._0024pHb());
+				string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024nHb());
 				m_nextCurrency.SetSpriteSafely(AssetUtility.GetSprite(text));
 			}
 		}

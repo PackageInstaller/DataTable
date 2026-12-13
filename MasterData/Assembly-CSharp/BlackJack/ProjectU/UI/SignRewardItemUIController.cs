@@ -88,14 +88,14 @@ public class SignRewardItemUIController : UIControllerBase, IPointerClickHandler
 		m_itemCtrl.RegisterDefaultItemClick();
 		m_effCommonUIStateController.SetActiveSafely(_1: false);
 		m_valueText.text = m_itemCount.ToString();
-		if (_1 <= m_playerContext.GamePlayer._0024BnD())
+		if (_1 <= m_playerContext.GamePlayer._0024RsD())
 		{
 			m_signState = SignState.Signed;
 			m_signItemUIStateCtrl.SetToUIStateExtra("Got", true);
 			m_getStateCtrl.SetToUIStateExtra(m_getCount.ToString());
 			m_getCount = ((m_getCount == 3) ? 1 : m_getCount++);
 		}
-		else if (_1 == m_playerContext.GamePlayer._0024BnD() + 1 && m_playerContext.GamePlayer._0024cnD())
+		else if (_1 == m_playerContext.GamePlayer._0024RsD() + 1 && m_playerContext.GamePlayer._0024ssD())
 		{
 			m_signState = SignState.NeedSign;
 			m_signItemUIStateCtrl.SetToUIStateExtra("Normal", true);

@@ -20,7 +20,7 @@ public static class JiuRuTowerUtil
 	public static bool IsJiuRuTowerOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!PlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_JiuruTower, out var _))
+		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_JiuruTower, out var _))
 		{
 			if (_1)
 			{
@@ -37,13 +37,13 @@ public static class JiuRuTowerUtil
 
 	public static bool IsTowerNewOpen()
 	{
-		return PlayerContext.GamePlayer._0024LvD();
+		return PlayerContext.GamePlayer._0024dAe();
 	}
 
 	public static bool IsTowerClear(JiuruTowerType _1)
 	{
 		List<ConfigDataJiuruTowerLevelInfo> towerLevelInfoByTowerType = GetTowerLevelInfoByTowerType(_1);
-		int num = PlayerContext.GamePlayer._0024OvD(_1);
+		int num = PlayerContext.GamePlayer._0024gAe(_1);
 		if (towerLevelInfoByTowerType != null && towerLevelInfoByTowerType.get_Item(towerLevelInfoByTowerType.Count - 1).Level <= num)
 		{
 			return true;
@@ -54,7 +54,7 @@ public static class JiuRuTowerUtil
 	public static void SendBattleStartNetTask(JiuruTowerType _1, int _1, int _1, int _1)
 	{
 		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024MvD(_1, _1, _1, out _2))
+		if (!PlayerContext.GamePlayer._0024eAe(_1, _1, _1, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;
@@ -62,7 +62,7 @@ public static class JiuRuTowerUtil
 		if (IsLevelClear(_1))
 		{
 			BattleStaticVar.SetReviewBattle();
-			GameStaticVar.gamePlayer._0024Hfd(BattleType.BattleType_JiuruTower, (int)_1, _1, _1, _1);
+			GameStaticVar.gamePlayer._0024JJd(BattleType.BattleType_JiuruTower, (int)_1, _1, _1, _1);
 			Singleton<BattleManager>.Instance.StartBattle(_1);
 			return;
 		}
@@ -87,7 +87,7 @@ public static class JiuRuTowerUtil
 	public static bool IsLevelClear(int _1)
 	{
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-		int num = GameStaticVar.gamePlayer._0024OvD(configDataJiuruTowerLevelInfo.TowerType);
+		int num = GameStaticVar.gamePlayer._0024gAe(configDataJiuruTowerLevelInfo.TowerType);
 		List<ConfigDataJiuruTowerLevelInfo> towerLevelInfoByTowerType = GetTowerLevelInfoByTowerType(configDataJiuruTowerLevelInfo.TowerType);
 		int num2 = ((num >= towerLevelInfoByTowerType.get_Item(towerLevelInfoByTowerType.Count - 1).Level) ? num : (num + 1));
 		if (configDataJiuruTowerLevelInfo.Level >= num2)
@@ -101,9 +101,9 @@ public static class JiuRuTowerUtil
 	{
 		return _1 switch
 		{
-			JiuruTowerUnlockType.JiuruTowerUnlockType_MainTowerPass => $"{ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerMainTowerTip)}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChallengeUnlockTip)}", 
-			JiuruTowerUnlockType.JiuruTowerUnlockType_PropertyTowerTotalPass => $"{ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerPropertyTowerTip)}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChallengeUnlockTip)}", 
-			_ => ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChallengeUnlockTip), 
+			JiuruTowerUnlockType.JiuruTowerUnlockType_MainTowerPass => $"{ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerMainTowerTip)}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeUnlockTip)}", 
+			JiuruTowerUnlockType.JiuruTowerUnlockType_PropertyTowerTotalPass => $"{ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerPropertyTowerTip)}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeUnlockTip)}", 
+			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeUnlockTip), 
 		};
 	}
 
@@ -126,7 +126,7 @@ public static class JiuRuTowerUtil
 		switch (_1)
 		{
 		case JiuruTowerUnlockType.JiuruTowerUnlockType_MainTowerPass:
-			return PlayerContext.GamePlayer._0024OvD(JiuruTowerType.JiuruTowerType_Main);
+			return PlayerContext.GamePlayer._0024gAe(JiuruTowerType.JiuruTowerType_Main);
 		case JiuruTowerUnlockType.JiuruTowerUnlockType_PropertyTowerTotalPass:
 		{
 			int num = 0;
@@ -135,7 +135,7 @@ public static class JiuRuTowerUtil
 				{
 					if (value.TowerType != JiuruTowerType.JiuruTowerType_Main)
 					{
-						num += PlayerContext.GamePlayer._0024OvD(value.TowerType);
+						num += PlayerContext.GamePlayer._0024gAe(value.TowerType);
 					}
 				}
 				return num;
@@ -153,7 +153,7 @@ public static class JiuRuTowerUtil
 		{
 			return false;
 		}
-		if (!PlayerContext.GamePlayer._0024ovD(towerLevelInfoByTowerType.get_Item(0).ID))
+		if (!PlayerContext.GamePlayer._0024FAe(towerLevelInfoByTowerType.get_Item(0).ID))
 		{
 			return false;
 		}
@@ -162,7 +162,7 @@ public static class JiuRuTowerUtil
 
 	public static bool CheckTowerOpen(JiuruTowerType _1)
 	{
-		return PlayerContext.GamePlayer._0024mvD(_1);
+		return PlayerContext.GamePlayer._0024DAe(_1);
 	}
 
 	public static bool CanEnterTower(JiuruTowerType _1)
@@ -192,15 +192,15 @@ public static class JiuRuTowerUtil
 		{
 			if (value.TowerType != JiuruTowerType.JiuruTowerType_Main && !CheckTowerTypeUnlock(value.TowerType))
 			{
-				return PlayerContext.GamePlayer._0024pvD(JiuruTowerType.JiuruTowerType_Main);
+				return PlayerContext.GamePlayer._0024GAe(JiuruTowerType.JiuruTowerType_Main);
 			}
 		}
-		return PlayerContext.GamePlayer._0024mtd();
+		return PlayerContext.GamePlayer._0024QXd();
 	}
 
 	public static List<int> GetLockedCharacterIdListBySubLevelId(int _1)
 	{
-		Dictionary<int, JiuruTowerFormationInfo> dictionary = PlayerContext.GamePlayer._0024PvD();
+		Dictionary<int, JiuruTowerFormationInfo> dictionary = PlayerContext.GamePlayer._0024hAe();
 		List<int> list = new List<int>();
 		if (dictionary.ContainsKey(_1))
 		{
@@ -222,7 +222,7 @@ public static class JiuRuTowerUtil
 				stringBuilder.Append("、");
 			}
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerOpenTip), stringBuilder.ToString());
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerOpenTip), stringBuilder.ToString());
 	}
 
 	public static string GetTowerLockTip(JiuruTowerType _1)
@@ -236,23 +236,23 @@ public static class JiuRuTowerUtil
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = towerLevelInfoByTowerType.get_Item(0);
 		if (configDataJiuruTowerLevelInfo.UnlockType == JiuruTowerUnlockType.JiuruTowerUnlockType_MainTowerPass)
 		{
-			arg = ConfigDataUtils._0024kGb(GetTowerInfoByTowerType(JiuruTowerType.JiuruTowerType_Main).NameStrKey);
+			arg = ConfigDataUtils._0024MGb(GetTowerInfoByTowerType(JiuruTowerType.JiuruTowerType_Main).NameStrKey);
 		}
 		else if (configDataJiuruTowerLevelInfo.UnlockType == JiuruTowerUnlockType.JiuruTowerUnlockType_PropertyTowerTotalPass)
 		{
-			arg = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
+			arg = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerTowerUnlockTip), arg, configDataJiuruTowerLevelInfo.UnlockParam);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerTowerUnlockTip), arg, configDataJiuruTowerLevelInfo.UnlockParam);
 	}
 
 	private static string ConvertNumToWeekStr(int _1)
 	{
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_WeeklyUnit);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_WeeklyUnit);
 		if (_1 < 7 && _1 > 0)
 		{
 			return string.Format(format, UIUtility.GetSingleChineseNumber(_1));
 		}
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_SundayTip);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_SundayTip);
 	}
 
 	public static List<ItemInfo> GetLevelReward(int _1)
@@ -414,7 +414,7 @@ public static class JiuRuTowerUtil
 		{
 			if (item2.Value.FunType == ItemFunType.ItemFunType_AddJiuruTowerLeftTimes && item2.Value.ItemType == ItemType.ItemType_Item)
 			{
-				int num = PlayerContext.GamePlayer._0024MOd(item2.Value.ID, ItemType.ItemType_Item);
+				int num = PlayerContext.GamePlayer._0024Qtd(item2.Value.ID, ItemType.ItemType_Item);
 				RepeatedField<int> funParams2 = item2.Value.FunParams;
 				if (funParams2.Count > 0 && num > 0 && !((funParams2.get_Item(0) == 1) ^ _1))
 				{
@@ -433,7 +433,7 @@ public static class JiuRuTowerUtil
 	public static bool CanAddTime(JiuruTowerType _1)
 	{
 		ConfigDataItemInfo addChallengeTimeItem = GetAddChallengeTimeItem(_1 == JiuruTowerType.JiuruTowerType_Main);
-		if (addChallengeTimeItem != null && PlayerContext.GamePlayer._0024MOd(addChallengeTimeItem.ID, addChallengeTimeItem.ItemType) > 0)
+		if (addChallengeTimeItem != null && PlayerContext.GamePlayer._0024Qtd(addChallengeTimeItem.ID, addChallengeTimeItem.ItemType) > 0)
 		{
 			return true;
 		}
@@ -443,7 +443,7 @@ public static class JiuRuTowerUtil
 	public static int GetJiuRuTowerSweepMaterialIndex(JiuruTowerType _1, int _1)
 	{
 		List<ConfigDataJiuruTowerLevelInfo> towerLevelInfoByTowerType = GetTowerLevelInfoByTowerType(_1);
-		int clearLevel = GameStaticVar.gamePlayer._0024OvD(_1);
+		int clearLevel = GameStaticVar.gamePlayer._0024gAe(_1);
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = towerLevelInfoByTowerType.Find((ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo2) => configDataJiuruTowerLevelInfo2.Level == clearLevel);
 		if (configDataJiuruTowerLevelInfo == null)
 		{

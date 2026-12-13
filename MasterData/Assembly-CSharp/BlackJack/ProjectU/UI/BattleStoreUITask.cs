@@ -94,7 +94,7 @@ public class BattleStoreUITask(string _1) : UITask(typeof(BattleStoreUITask).Nam
 			m_storeActorId = uIIntentCustom.GetStructParam<int>("storeActorId");
 		}
 		m_recipeIdList.Clear();
-		BattleStaticVar.mainBattle._0024WZC(out m_goodList);
+		BattleStaticVar.mainBattle._0024Yed(out m_goodList);
 	}
 
 	private void OnBackBtnClick(UIControllerBase _1)

@@ -174,14 +174,14 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			EquipSeparatorType curEquipSeparatorType = BotGameUtility.GetCurEquipSeparatorType();
-			if (!GameStaticVar.gamePlayer._0024Brd(curEquipSeparatorType))
+			if (!GameStaticVar.gamePlayer._0024FVd(curEquipSeparatorType))
 			{
 				EquipSeparatorWrapper.SendEnterEquipSeparator(BotGameUtility.GetCurEquipSeparatorType());
 			}
 			if (m_formationPosDic == null)
 			{
 				m_formationPosDic = new Dictionary<int, int>();
-				BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+				BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 				for (int i = 0; i < 8; i++)
 				{
 					m_formationPosDic.set_Item(i, (botGameGSEntryInfo != null && botGameGSEntryInfo.DisplayInfo.FormationPosInfos.Count > i) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos.get_Item(i).CharId : 0);
@@ -193,21 +193,21 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshCharList))
 		{
 			m_charList.Clear();
-			IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024AhD();
+			IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024QmD();
 			List<IStaticActor> list = new List<IStaticActor>();
-			BotGameGSEntryInfo botGameGSEntryInfo2 = GameStaticVar.gamePlayer._0024wfD();
+			BotGameGSEntryInfo botGameGSEntryInfo2 = GameStaticVar.gamePlayer._0024UkD();
 			bool flag = botGameGSEntryInfo2 != null && BotGameUtility.IsOldWorldMode(botGameGSEntryInfo2.EntryId);
 			foreach (IStaticActor item in enumerable)
 			{
-				if (item._0024gbC() == m_actorSign && item._0024ibC() == m_actorCareer && (!flag || BotGameUtility.IsCharAllowed(item._0024QeC(), botGameGSEntryInfo2.Conf.AllowedCharIds)))
+				if (item._0024cFC() == m_actorSign && item._0024eFC() == m_actorCareer && (!flag || BotGameUtility.IsCharAllowed(item._0024MIC(), botGameGSEntryInfo2.Conf.AllowedCharIds)))
 				{
 					list.Add(item);
 				}
 			}
-			list.Sort((IStaticActor staticActor2, IStaticActor staticActor) => staticActor._0024GfC() - staticActor2._0024GfC());
+			list.Sort((IStaticActor staticActor2, IStaticActor staticActor) => staticActor._0024dJC() - staticActor2._0024dJC());
 			foreach (IStaticActor item2 in list)
 			{
-				m_charList.Add(item2._0024QeC());
+				m_charList.Add(item2._0024MIC());
 			}
 		}
 		m_timeTicker = 0f;
@@ -230,7 +230,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 				flag = uIIntentCustom.GetStructParam<bool>(ParamKey_ShowOldWorldTips);
 				uIIntentCustom.RemoveParam(ParamKey_ShowOldWorldTips);
 			}
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 			if ((botGameGSEntryInfo != null && BotGameUtility.IsOldWorldMode(botGameGSEntryInfo.EntryId) && !m_hasShownOldWorldTip) & flag)
 			{
 				m_hasShownOldWorldTip = true;
@@ -255,7 +255,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 
 	private void OnSceneHeroClick(int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024ahD(_1) == null)
+		if (GameStaticVar.gamePlayer._0024qmD(_1) == null)
 		{
 			return;
 		}
@@ -270,7 +270,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		}
 		if (flag)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BotGameEditFormationConfimTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BotGameEditFormationConfimTip), () =>
 			{
 				OnHeroItemClick(_1);
 			}, () =>
@@ -281,7 +281,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 
 	private void OnHeroItemClick(int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024ahD(_1) == null)
+		if (GameStaticVar.gamePlayer._0024qmD(_1) == null)
 		{
 			return;
 		}
@@ -317,7 +317,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		EquipSeparatorData equipSeparatorData = new EquipSeparatorData(BotGameUtility.GetCurEquipSeparatorType());
 		equipSeparatorData.OrderFirstCharIds = m_formationPosDic.Values.ToList();
 		equipSeparatorData.SelectCharId = _1;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		if (BotGameUtility.IsOldWorldMode(botGameGSEntryInfo.EntryId))
 		{
 			RepeatedField<int> allowedCharIds = botGameGSEntryInfo.Conf.AllowedCharIds;
@@ -327,7 +327,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 			List<int> list = new List<int>();
 			foreach (IStaticActor item2 in allActorList)
 			{
-				int item = item2._0024QeC();
+				int item = item2._0024MIC();
 				if (allowedCharIds == null || !allowedCharIds.Contains(item))
 				{
 					list.Add(item);
@@ -346,7 +346,7 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 
 	private void OnBackButtonClick(UIControllerBase _1)
 	{
-		BotGameGSEntryInfo entryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo entryInfo = GameStaticVar.gamePlayer._0024UkD();
 		int num = 0;
 		bool flag = false;
 		for (int i = 0; i < 8; i++)
@@ -368,12 +368,12 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 		}
 		if (num < 8)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BotGameFormationCharNotEnoughTip), ClosePanel, () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BotGameFormationCharNotEnoughTip), ClosePanel, () =>
 			{
 			});
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024KGb(entryInfo.IsJoin ? StringTableId.StringTableId_BotGameFormationSaveTip : StringTableId.StringTableId_BotGameFormationJoinTip), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(entryInfo.IsJoin ? StringTableId.StringTableId_BotGameFormationSaveTip : StringTableId.StringTableId_BotGameFormationJoinTip), () =>
 		{
 			if (entryInfo.IsJoin)
 			{
@@ -481,12 +481,12 @@ public class BotGameFormationUITask(string _1) : UITask(typeof(BotGameFormationU
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024nNb<Dictionary<int, int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
+		Singleton<EventManager>.Instance._0024QNb<Dictionary<int, int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024PNb<Dictionary<int, int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
+		Singleton<EventManager>.Instance._0024tNb<Dictionary<int, int>>(EventID.BotGame_SorFormation, OnRefresh3DPos);
 	}
 
 	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)

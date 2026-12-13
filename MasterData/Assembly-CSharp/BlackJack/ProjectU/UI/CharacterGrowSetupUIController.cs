@@ -57,7 +57,7 @@ public sealed class CharacterGrowSetupUIController : UIControllerBase
 	{
 		m_staticActor = _1;
 		bool flag = CharacterUtil.IsCharRedPointAllBtnClose();
-		bool flag2 = CharacterUtil.IsCharRedPointCloseByAllBtnLocalData(_1._0024QeC());
+		bool flag2 = CharacterUtil.IsCharRedPointCloseByAllBtnLocalData(_1._0024MIC());
 		m_ignoreBtn.interactable = flag;
 		m_ignoreSelectObj.SetActiveSafely(!flag2);
 		m_closeAllStateCtrl.SetToUIStateExtra(flag ? "Select" : "Unselect");

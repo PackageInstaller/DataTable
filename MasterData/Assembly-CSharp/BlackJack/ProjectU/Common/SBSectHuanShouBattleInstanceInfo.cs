@@ -32,24 +32,24 @@ public class SBSectHuanShouBattleInstanceInfo
 		{
 			return false;
 		}
-		if (!BattleHepler._0024Meb(CrystalTermBuffList, sBSectHuanShouBattleInstanceInfo.CrystalTermBuffList))
+		if (!BattleHepler._0024oeb(CrystalTermBuffList, sBSectHuanShouBattleInstanceInfo.CrystalTermBuffList))
 		{
-			DebugUtility._0024pdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalTermBuffList, destInfo.CrystalTermBuffList)");
+			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalTermBuffList, destInfo.CrystalTermBuffList)");
 			return false;
 		}
-		if (!BattleHepler._0024Meb(CrystalPlateBuffList, sBSectHuanShouBattleInstanceInfo.CrystalPlateBuffList))
+		if (!BattleHepler._0024oeb(CrystalPlateBuffList, sBSectHuanShouBattleInstanceInfo.CrystalPlateBuffList))
 		{
-			DebugUtility._0024pdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalPlateBuffList, destInfo.CrystalPlateBuffList)");
+			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalPlateBuffList, destInfo.CrystalPlateBuffList)");
 			return false;
 		}
-		if (!BattleHepler._0024Peb(PropertyInfo, sBSectHuanShouBattleInstanceInfo.PropertyInfo))
+		if (!BattleHepler._0024reb(PropertyInfo, sBSectHuanShouBattleInstanceInfo.PropertyInfo))
 		{
-			DebugUtility._0024pdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(PropertyInfo, destInfo.PropertyInfo)");
+			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(PropertyInfo, destInfo.PropertyInfo)");
 			return false;
 		}
-		if (!BattleHepler._0024Peb(ElementInfo, sBSectHuanShouBattleInstanceInfo.ElementInfo))
+		if (!BattleHepler._0024reb(ElementInfo, sBSectHuanShouBattleInstanceInfo.ElementInfo))
 		{
-			DebugUtility._0024pdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(ElementInfo, destInfo.ElementInfo)");
+			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(ElementInfo, destInfo.ElementInfo)");
 			return false;
 		}
 		return true;

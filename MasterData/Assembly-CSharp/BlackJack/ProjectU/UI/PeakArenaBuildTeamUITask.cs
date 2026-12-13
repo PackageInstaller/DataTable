@@ -80,7 +80,7 @@ public class PeakArenaBuildTeamUITask : UITask
 	{
 		PeakArenaBuildTeamUIController.TeamType teamType = GetTeamTypeFromIntent(_1);
 		EquipSeparatorType equipSeparatorType = GetEquipSeparatorType(teamType);
-		if (GameStaticVar.gamePlayer._0024Brd(equipSeparatorType))
+		if (GameStaticVar.gamePlayer._0024FVd(equipSeparatorType))
 		{
 			StartTaskInternal(_1, _1, teamType);
 			return;
@@ -301,7 +301,7 @@ public class PeakArenaBuildTeamUITask : UITask
 		{
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MercenaryHasUpdate), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MercenaryHasUpdate), () =>
 		{
 			if ((bool)m_mainCtrl && m_mainCtrl.currTeamType == PeakArenaBuildTeamUIController.TeamType.Normal)
 			{
@@ -348,8 +348,8 @@ public class PeakArenaBuildTeamUITask : UITask
 		}
 		if (m_mainCtrl.IsReinforceTab(m_mainCtrl.currTeamTab))
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024ivb(staticActor), _1, staticActor._0024ReC(), staticActor._0024FbC());
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024Mvb(staticActor), _1, staticActor._0024NIC(), staticActor._0024BFC());
 			return;
 		}
 		if (_1)
@@ -382,7 +382,7 @@ public class PeakArenaBuildTeamUITask : UITask
 		m_isMercenaryChangeSkill = _1;
 		if (_1)
 		{
-			if (_1 != 0 && m_playerContext.GamePlayer._0024hUD(_1) is StaticActor staticActor)
+			if (_1 != 0 && m_playerContext.GamePlayer._0024YZD(_1) is StaticActor staticActor)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[2]);
 				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.ByYourSelf);
@@ -391,7 +391,7 @@ public class PeakArenaBuildTeamUITask : UITask
 		else if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != 0)
 		{
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			if (m_playerContext.GamePlayer._0024QMD(currentEquipSeparatorType, _1) is StaticActor staticActor2)
+			if (m_playerContext.GamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor2)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[2]);
 				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor2, _1: true), CharacterSelectChgType.EquipSeparator, null, currentEquipSeparatorType);
@@ -417,7 +417,7 @@ public class PeakArenaBuildTeamUITask : UITask
 			{
 				m_isAnyHeroPowerChanged = true;
 				m_heroDetailsCtrl.RefreshOnPropertyChanged();
-				if (m_playerContext.GamePlayer._0024hUD(_1) is StaticActor staticActor2)
+				if (m_playerContext.GamePlayer._0024YZD(_1) is StaticActor staticActor2)
 				{
 					m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor2, _1: true), CharacterSelectChgType.ByYourSelf);
 				}
@@ -446,7 +446,7 @@ public class PeakArenaBuildTeamUITask : UITask
 			m_isAnyHeroPowerChanged = true;
 			m_heroDetailsCtrl.RefreshOnPropertyChanged();
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			if (m_playerContext.GamePlayer._0024QMD(currentEquipSeparatorType, _1) is StaticActor staticActor)
+			if (m_playerContext.GamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor)
 			{
 				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.EquipSeparator, null, currentEquipSeparatorType);
 			}
@@ -462,11 +462,11 @@ public class PeakArenaBuildTeamUITask : UITask
 		else if (_1 != 0)
 		{
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			if (GameStaticVar.gamePlayer._0024QMD(currentEquipSeparatorType, _1) is StaticActor staticActor)
+			if (GameStaticVar.gamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor)
 			{
 				SaveDataIntoIntent(_1);
 				Pause();
-				SoulInsertUITask.StartTask(staticActor._0024fid(), 0, m_currIntent, _1: false, CharacterDetailDataType.EquipSeparator, null, currentEquipSeparatorType);
+				SoulInsertUITask.StartTask(staticActor._0024HMd(), 0, m_currIntent, _1: false, CharacterDetailDataType.EquipSeparator, null, currentEquipSeparatorType);
 			}
 		}
 	}
@@ -480,7 +480,7 @@ public class PeakArenaBuildTeamUITask : UITask
 		else if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment) && _1 != 0)
 		{
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			CharacterEquipInfo characterEquipInfo = ((GameStaticVar.gamePlayer._0024QMD(currentEquipSeparatorType, _1) is StaticActor staticActor) ? staticActor._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
+			CharacterEquipInfo characterEquipInfo = ((GameStaticVar.gamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor) ? staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
 			if (characterEquipInfo != null)
 			{
 				SaveDataIntoIntent(_1);
@@ -517,14 +517,14 @@ public class PeakArenaBuildTeamUITask : UITask
 		{
 			if (myTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
 			{
-				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024QeC());
+				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024MIC());
 			}
 		}
 		foreach (PeakArenaBuildTeamUIController.TeamHeroUIData spareTeam in m_mainCtrl.m_spareTeamList)
 		{
 			if (spareTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
 			{
-				pvpTeamData.m_spareTeamList.Add(spareTeam.sActor._0024QeC());
+				pvpTeamData.m_spareTeamList.Add(spareTeam.sActor._0024MIC());
 			}
 		}
 		return pvpTeamData;
@@ -569,7 +569,7 @@ public class PeakArenaBuildTeamUITask : UITask
 			return;
 		}
 		EquipSeparatorType equipSeparatorType = GetEquipSeparatorType(_1);
-		if (GameStaticVar.gamePlayer._0024Brd(equipSeparatorType))
+		if (GameStaticVar.gamePlayer._0024FVd(equipSeparatorType))
 		{
 			SwitchEquipSeparatorAndRefresh(_1, equipSeparatorType);
 			return;
@@ -600,7 +600,7 @@ public class PeakArenaBuildTeamUITask : UITask
 
 	private void RequestNewestMercenaryInfo(Action _1)
 	{
-		List<PeakArenaSelectedPublicBoxCharacterInfo> list = m_playerContext.GamePlayer._0024WTd();
+		List<PeakArenaSelectedPublicBoxCharacterInfo> list = m_playerContext.GamePlayer._0024GYd();
 		if (list == null || list.Count <= 0)
 		{
 			new PeakArenaPublicMercenaryInfoReqNetTask().Send(delegate

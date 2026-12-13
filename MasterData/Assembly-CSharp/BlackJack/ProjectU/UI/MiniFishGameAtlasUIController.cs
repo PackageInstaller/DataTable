@@ -75,7 +75,7 @@ public class MiniFishGameAtlasUIController : UIControllerBase
 		}
 		else if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			m_recordCtrl.UpdateView(projectUPlayerContext.GamePlayer._0024MOD());
+			m_recordCtrl.UpdateView(projectUPlayerContext.GamePlayer._0024CuD());
 		}
 	}
 
@@ -90,7 +90,7 @@ public class MiniFishGameAtlasUIController : UIControllerBase
 		{
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_switchStateCtrl, "ScrollView1"), new UIPlayingEffectInfo(m_tujianStateCtrl, "Activate"), new UIPlayingEffectInfo(m_recordStateCtrl, "Inactivate"));
 		}
-		string text = ((((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024MOD().Count != 0) ? 1 : 0) <= (false ? 1 : 0)) ? "None" : "ScrollView2");
+		string text = ((((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024CuD().Count != 0) ? 1 : 0) <= (false ? 1 : 0)) ? "None" : "ScrollView2");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_switchStateCtrl, text), new UIPlayingEffectInfo(m_tujianStateCtrl, "Inactivate"), new UIPlayingEffectInfo(m_recordStateCtrl, "Activate"));
 	}
 }

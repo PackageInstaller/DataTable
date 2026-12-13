@@ -145,7 +145,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescForNumStrKey
@@ -160,7 +160,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalTermInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string DescForNum => ConfigDataUtils._0024kGb(DescForNumStrKey);
+	public string DescForNum => ConfigDataUtils._0024MGb(DescForNumStrKey);
 
 	public ConfigDataSBSectHuanShouCrystalTermEffectInfo GetEffectInfoByRarity(SBSectHuanShouCrystalTermRarity _1)
 	{

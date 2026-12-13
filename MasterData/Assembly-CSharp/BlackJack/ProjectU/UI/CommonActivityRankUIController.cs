@@ -55,7 +55,7 @@ public class CommonActivityRankUIController : RankingListUIController
 	public void UpdateTabToggle(RankingListType _1)
 	{
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		RankingListNameText.text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024kGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		RankingListNameText.text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
 	}
 
 	public void UpdateTabToggle(RankingListType _1, int _1, List<RankingListType> _1, List<int> _1)

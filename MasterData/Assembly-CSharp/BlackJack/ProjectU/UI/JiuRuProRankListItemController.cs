@@ -49,7 +49,7 @@ public class JiuRuProRankListItemController : RankingListItemController
 		TextState.SetToUIStateExtra("RankSelf");
 		int _2 = 0;
 		int _3 = 0;
-		JiuRuProEntryInfo._0024Ejb(_1, ref _2, ref _3);
+		JiuRuProEntryInfo._0024hjb(_1, ref _2, ref _3);
 		m_difficultlyText.SetTextSafely(_2);
 		m_roundText.SetTextSafely(_3);
 	}
@@ -61,7 +61,7 @@ public class JiuRuProRankListItemController : RankingListItemController
 		int _2 = 0;
 		int _3 = 0;
 		bool flag = RankingListUIUtil.IsMeInRank(_1);
-		JiuRuProEntryInfo._0024Ejb(flag ? _1.Score : 0, ref _2, ref _3);
+		JiuRuProEntryInfo._0024hjb(flag ? _1.Score : 0, ref _2, ref _3);
 		m_difficultlyText.SetTextSafely(flag ? _2.ToString() : "-");
 		m_roundText.SetTextSafely(flag ? _3.ToString() : "-");
 	}

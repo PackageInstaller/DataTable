@@ -73,11 +73,11 @@ public class FaBaoFuMoSlotItemUIController : UIControllerBase
 
 	private void SetHero(int _1)
 	{
-		StaticActor staticActor = ((_1 > 0) ? (GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor) : null);
+		StaticActor staticActor = ((_1 > 0) ? (GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor) : null);
 		if (staticActor != null)
 		{
-			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(staticActor._0024IbC()));
-			m_heroImg.sprite = ((staticActor._0024mGd() != null) ? AssetUtility.GetSprite(staticActor._0024mGd().GetCharacterCircleHeadIconPath(staticActor._0024ReC())) : null);
+			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(staticActor._0024EFC()));
+			m_heroImg.sprite = ((staticActor._0024Old() != null) ? AssetUtility.GetSprite(staticActor._0024Old().GetCharacterCircleHeadIconPath(staticActor._0024NIC())) : null);
 		}
 		else
 		{

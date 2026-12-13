@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleWinCondGroup
 {
-	private readonly List<BattleWinConditionState> _0024gu = new List<BattleWinConditionState>();
+	private readonly List<BattleWinConditionState> _0024ku = new List<BattleWinConditionState>();
 
-	private readonly List<BattleWinConditionState> _0024Gu = new List<BattleWinConditionState>();
+	private readonly List<BattleWinConditionState> _0024Ku = new List<BattleWinConditionState>();
 
-	public void _0024fRA(BattleWinConditionState _1)
+	public void _0024HRA(BattleWinConditionState _1)
 	{
 		if (_1.m_confInfo.PartialWin == 1)
 		{
-			if (!_0024Gu.Contains(_1))
+			if (!_0024Ku.Contains(_1))
 			{
-				_0024Gu.Add(_1);
+				_0024Ku.Add(_1);
 			}
 		}
-		else if (!_0024gu.Contains(_1))
+		else if (!_0024ku.Contains(_1))
 		{
-			_0024gu.Add(_1);
+			_0024ku.Add(_1);
 		}
 	}
 
-	public bool _0024FRA()
+	public bool _0024iRA()
 	{
-		foreach (BattleWinConditionState item in _0024gu)
+		foreach (BattleWinConditionState item in _0024ku)
 		{
 			if (!item.m_isMatch)
 			{
@@ -36,13 +36,13 @@ public class BattleWinCondGroup
 		return true;
 	}
 
-	public bool _0024gRA()
+	public bool _0024IRA()
 	{
-		if (_0024gu.Count == 0)
+		if (_0024ku.Count == 0)
 		{
-			return _0024Gu.All((BattleWinConditionState battleWinConditionState) => battleWinConditionState.m_isMatch);
+			return _0024Ku.All((BattleWinConditionState battleWinConditionState) => battleWinConditionState.m_isMatch);
 		}
-		foreach (BattleWinConditionState item in _0024gu)
+		foreach (BattleWinConditionState item in _0024ku)
 		{
 			if (!item.m_isMatch)
 			{
@@ -52,9 +52,9 @@ public class BattleWinCondGroup
 		return true;
 	}
 
-	public bool _0024GRA()
+	public bool _0024jRA()
 	{
-		foreach (BattleWinConditionState item in _0024Gu)
+		foreach (BattleWinConditionState item in _0024Ku)
 		{
 			if (item.m_isMatch)
 			{

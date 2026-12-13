@@ -65,7 +65,7 @@ public class AttackProgressUICtrl : UIControllerBase
 			Debug.LogError("confRules == null || confRules.Count < 2");
 			return;
 		}
-		SBSectBattleSettlementRuleHelper._0024rlb(_1.MyForce, _1.OtherForce, _1.GetTotalMorale, out var _2, out var _3);
+		SBSectBattleSettlementRuleHelper._0024Ulb(_1.MyForce, _1.OtherForce, _1.GetTotalMorale, out var _2, out var _3);
 		int num = 0;
 		int num2 = 0;
 		int num3 = 1;
@@ -73,7 +73,7 @@ public class AttackProgressUICtrl : UIControllerBase
 		{
 			list.get_Item(num2);
 			ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule = list.get_Item(num3);
-			SBSectBattleSettlementRuleHelper._0024rlb(_1.MyForce, _1.OtherForce, configDataSelfBuildSectBattleSettlementRule.MinMorale, out _2, out var _4);
+			SBSectBattleSettlementRuleHelper._0024Ulb(_1.MyForce, _1.OtherForce, configDataSelfBuildSectBattleSettlementRule.MinMorale, out _2, out var _4);
 			if (num2 < m_forceStageTexts.Length)
 			{
 				m_forceStageTexts[num2].SetTextSafely($"{_4 - num:+#;-#;0}");

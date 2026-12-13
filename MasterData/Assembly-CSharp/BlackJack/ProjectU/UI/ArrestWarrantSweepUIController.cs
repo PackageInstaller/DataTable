@@ -46,7 +46,7 @@ public class ArrestWarrantSweepUIController : UIControllerBase
 
 	public void UpdateView(ArrestWarrantInfo _1, int _1, int _1)
 	{
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArrestSweepNameFormat);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArrestSweepNameFormat);
 		m_titleText.text = string.Format(format, _1.config.TargetName, _1.level);
 		m_lastCountText.text = _1.ToString();
 		m_fullCountText.text = _1.ToString();

@@ -108,7 +108,7 @@ public sealed class ConfigDataCharacterLifeData : IMessage<ConfigDataCharacterLi
 		}
 	}
 
-	public string SmallTitle => ConfigDataUtils._0024kGb(SmallTitleStrKey);
+	public string SmallTitle => ConfigDataUtils._0024MGb(SmallTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleStrKey
@@ -123,7 +123,7 @@ public sealed class ConfigDataCharacterLifeData : IMessage<ConfigDataCharacterLi
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -138,7 +138,7 @@ public sealed class ConfigDataCharacterLifeData : IMessage<ConfigDataCharacterLi
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterLifeData()

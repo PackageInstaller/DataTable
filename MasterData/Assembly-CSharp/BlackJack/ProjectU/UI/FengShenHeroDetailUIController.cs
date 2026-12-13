@@ -160,9 +160,9 @@ public class FengShenHeroDetailUIController : UIControllerBase
 		{
 			return;
 		}
-		Rarity rarity = _1.m_info._0024IbC();
+		Rarity rarity = _1.m_info._0024EFC();
 		UIUtility.SetRareImg(m_qualityIcon, rarity, _1.m_confInfo.ID);
-		UIUtility.SetGameObjectChildrenActive(m_starGroup.gameObject, _1.m_info._0024FbC());
+		UIUtility.SetGameObjectChildrenActive(m_starGroup.gameObject, _1.m_info._0024BFC());
 		if (!string.IsNullOrEmpty(_1.m_confInfo.GetCharacterNameImgPath()) && (ShowInfo == null || ShowInfo.m_confInfo != _1.m_confInfo))
 		{
 			if (m_nameImage.transform.childCount > 0)
@@ -232,8 +232,8 @@ public class FengShenHeroDetailUIController : UIControllerBase
 			m_detailCtrl.m_talentToggle.isOn = true;
 			if (configDataFengShenEffectGroupInfo != null)
 			{
-				m_detailCtrl.m_assistNameText.text = ConfigDataUtils._0024kGb(configDataFengShenEffectGroupInfo.EffectNameStrKey);
-				m_detailCtrl.m_assistDescText.text = ConfigDataUtils._0024kGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
+				m_detailCtrl.m_assistNameText.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectNameStrKey);
+				m_detailCtrl.m_assistDescText.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
 			}
 		}
 	}
@@ -248,7 +248,7 @@ public class FengShenHeroDetailUIController : UIControllerBase
 		int num3 = ConfigDataLoader.Instance.GetConfigDataFengShenLevelInfo(num2)?.Exp ?? 0;
 		string text = num + " / " + num3;
 		float fillAmount = ((num3 > num && num3 > 0) ? ((float)num * 1f / (float)num3) : 0f);
-		format = string.Format(format, _1.m_info._0024fbC(), maxLevel);
+		format = string.Format(format, _1.m_info._0024bFC(), maxLevel);
 		m_detailCtrl.m_statusLevel.text = format;
 		m_detailCtrl.m_statusExpText.text = text;
 		m_detailCtrl.m_statusExpBar.fillAmount = fillAmount;

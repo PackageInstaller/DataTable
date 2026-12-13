@@ -124,7 +124,7 @@ public class CombatActorBloodUIController : UIControllerBase
 		ActorSignCareerCtrl.SetInfo(ActorInfo, m_propertyDummy);
 		if (m_shieldSlider != null)
 		{
-			m_shieldSlider.SetActiveSafely(ActorInfo._0024ntb());
+			m_shieldSlider.SetActiveSafely(ActorInfo._0024Rtb());
 		}
 		if (m_shiSlider != null)
 		{

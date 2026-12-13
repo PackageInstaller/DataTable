@@ -72,7 +72,7 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(XiYouRogueEnterUIUtil.GameId);
 		if (gamePlayer != null && configDataXiyouGameInfo != null)
 		{
-			gamePlayer._0024uUD(XiYouRogueEnterUIUtil.GameId);
+			gamePlayer._0024Lae(XiYouRogueEnterUIUtil.GameId);
 			m_allRefinerIds.Clear();
 			m_allRefinerIds.AddRange(configDataXiyouGameInfo.AllMonsterRefinerIdList);
 			m_allRelicIds.Clear();
@@ -99,7 +99,7 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		{
 			return false;
 		}
-		return gamePlayer._0024VUD(XiYouRogueEnterUIUtil.GameId).Contains(_1);
+		return gamePlayer._0024nae(XiYouRogueEnterUIUtil.GameId).Contains(_1);
 	}
 
 	public static bool IsRefinerUnlock(int _1)
@@ -110,7 +110,7 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		{
 			return false;
 		}
-		return gamePlayer._0024vUD(XiYouRogueEnterUIUtil.GameId).Contains(_1);
+		return gamePlayer._0024Mae(XiYouRogueEnterUIUtil.GameId).Contains(_1);
 	}
 
 	private void UpdateScroll(LoopHorizontalScrollRect _1, int _1, int _1)

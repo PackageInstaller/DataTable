@@ -51,7 +51,7 @@ public class BuyFixStoreItemNetWork : NetWorkTaskBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if ((projectUPlayerContext != null) & flag)
 		{
-			flag &= projectUPlayerContext.SendBuyItemFromFixedStoreReq(StoreId, m_itemInfo._0024JHb(), SelectIndex, Count);
+			flag &= projectUPlayerContext.SendBuyItemFromFixedStoreReq(StoreId, m_itemInfo._0024mHb(), SelectIndex, Count);
 		}
 		return flag;
 	}

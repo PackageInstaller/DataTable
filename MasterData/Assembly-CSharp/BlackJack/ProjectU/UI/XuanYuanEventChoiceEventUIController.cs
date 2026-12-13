@@ -82,7 +82,7 @@ public class XuanYuanEventChoiceEventUIController : UIControllerBase
 	public void UpdateEvent(int _1, int _1)
 	{
 		m_towerId = _1;
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		m_chooseConfig = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1)?.ChooseConfig;
 		string text = ((m_chooseConfig != null && m_chooseConfig.ChooseSpine > 0) ? "ShowWithSpine" : "Show");
 		m_closeState = ((m_chooseConfig != null && m_chooseConfig.ChooseSpine > 0) ? "CloseWithSpine" : "Close");
@@ -98,13 +98,13 @@ public class XuanYuanEventChoiceEventUIController : UIControllerBase
 			m_heroWrap.SetNormalColor();
 		}
 		m_iconGroup.SetActiveSafely(!string.IsNullOrEmpty(m_chooseConfig.Icon));
-		string text2 = ConfigDataUtils._0024kGb(m_chooseConfig.DescriptionStrKey);
+		string text2 = ConfigDataUtils._0024MGb(m_chooseConfig.DescriptionStrKey);
 		if (!string.IsNullOrEmpty(text2) && text2.Contains("\\n"))
 		{
 			text2 = text2.Replace("\\n", "\n");
 		}
 		m_descTxt.text = text2;
-		m_titleTxt.text = ConfigDataUtils._0024kGb(m_chooseConfig.TitleStrKey);
+		m_titleTxt.text = ConfigDataUtils._0024MGb(m_chooseConfig.TitleStrKey);
 		if (!string.IsNullOrEmpty(m_chooseConfig.Icon))
 		{
 			m_iconDummy.sprite = AssetUtility.GetSprite(m_chooseConfig.Icon);
@@ -126,13 +126,13 @@ public class XuanYuanEventChoiceEventUIController : UIControllerBase
 			switch (i)
 			{
 			case 0:
-				input = ConfigDataUtils._0024kGb(m_chooseConfig.ChooseString1StrKey);
+				input = ConfigDataUtils._0024MGb(m_chooseConfig.ChooseString1StrKey);
 				break;
 			case 1:
-				input = ConfigDataUtils._0024kGb(m_chooseConfig.ChooseString2StrKey);
+				input = ConfigDataUtils._0024MGb(m_chooseConfig.ChooseString2StrKey);
 				break;
 			case 2:
-				input = ConfigDataUtils._0024kGb(m_chooseConfig.ChooseString3StrKey);
+				input = ConfigDataUtils._0024MGb(m_chooseConfig.ChooseString3StrKey);
 				break;
 			}
 			string text3 = Regex.Replace(input, pattern, "（<color=#BD2B2CFF>$1</color>）");
@@ -195,7 +195,7 @@ public class XuanYuanEventChoiceEventUIController : UIControllerBase
 
 	private void OnBranchBtnClick(int _1, int _1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_towerId) : null);
 		ConfigDataClimbTowerChooseEffectInfo configDataClimbTowerChooseEffectInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerChooseEffectInfo(_1);
 		bool flag = ((configDataClimbTowerChooseEffectInfo != null && configDataClimbTowerChooseEffectInfo.Type == ClimbTowerChooseEffectType.ClimbTowerChooseEffectType_DelCurrency && configDataClimbTowerChooseEffectInfo.P1 == 15) ? true : false);
 		m_currency15Consume.text = (flag ? ("-" + configDataClimbTowerChooseEffectInfo.P2) : string.Empty);

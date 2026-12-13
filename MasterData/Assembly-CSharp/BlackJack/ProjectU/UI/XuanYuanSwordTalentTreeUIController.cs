@@ -111,7 +111,7 @@ public class XuanYuanSwordTalentTreeUIController : UIControllerBase
 		m_curTalentDescCtrl = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTalentDescItemUIController>(m_curTalentDescObj);
 		m_nextTalentDescCtrl = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTalentDescItemUIController>(m_nextTalentDescObj);
 		m_curIconCtrl = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordTalentItemUIController>(m_curTalentItemRoot);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID));
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID));
 		m_talentItemImage1.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_talentItemImage2.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		SetButtonClickListener("m_talentItemButton1", OnTalentIcon1Click);
@@ -160,10 +160,10 @@ public class XuanYuanSwordTalentTreeUIController : UIControllerBase
 
 	public void UpdateTalentPanel(int _1, int _1, int _1)
 	{
-		m_talentPointText.text = GameStaticVar.gamePlayer._0024Mqd().ToString();
+		m_talentPointText.text = GameStaticVar.gamePlayer._0024QUd().ToString();
 		ConfigDataClimbTowerTalentTreeNodeInfo configDataClimbTowerTalentTreeNodeInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentTreeNodeInfo(_1);
 		m_curIconCtrl.UpdateItem(_1);
-		m_curTalentNameText.text = ConfigDataUtils._0024kGb((configDataClimbTowerTalentTreeNodeInfo != null) ? configDataClimbTowerTalentTreeNodeInfo.NameStrKey : string.Empty);
+		m_curTalentNameText.text = ConfigDataUtils._0024MGb((configDataClimbTowerTalentTreeNodeInfo != null) ? configDataClimbTowerTalentTreeNodeInfo.NameStrKey : string.Empty);
 		m_curTalentLevelText.text = m_curIconCtrl.Level.ToString();
 		m_curTalentMaxLevelText.text = ((configDataClimbTowerTalentTreeNodeInfo != null) ? configDataClimbTowerTalentTreeNodeInfo.TalentIDList.Count.ToString() : "0");
 		m_talentLevelStateCtrl.SetToUIStateExtra(m_curIconCtrl.IsAllUnlock ? "Max" : "Normal");
@@ -187,17 +187,17 @@ public class XuanYuanSwordTalentTreeUIController : UIControllerBase
 		{
 			CommonUIStateController buttonStateCtrl = m_buttonStateCtrl;
 			string text;
-			if (configDataClimbTowerTalentTreeNodeInfo.UsedTalentPoints > GameStaticVar.gamePlayer._0024nqd())
+			if (configDataClimbTowerTalentTreeNodeInfo.UsedTalentPoints > GameStaticVar.gamePlayer._0024rUd())
 			{
 				text = "Lock";
 			}
 			else
 			{
-				text = ((GameStaticVar.gamePlayer._0024Mqd() < configDataClimbTowerTalentInfo.NeedTalentPoints) ? "CanNotBuy" : "Normal");
+				text = ((GameStaticVar.gamePlayer._0024QUd() < configDataClimbTowerTalentInfo.NeedTalentPoints) ? "CanNotBuy" : "Normal");
 			}
 			buttonStateCtrl.SetToUIStateExtra(text);
-			m_talentNeedPointText.text = $"{GameStaticVar.gamePlayer._0024Mqd()}/{configDataClimbTowerTalentInfo.NeedTalentPoints}";
-			m_levelUpText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordTalentUnlockTip), configDataClimbTowerTalentInfo.UsedTalentPoints);
+			m_talentNeedPointText.text = $"{GameStaticVar.gamePlayer._0024QUd()}/{configDataClimbTowerTalentInfo.NeedTalentPoints}";
+			m_levelUpText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordTalentUnlockTip), configDataClimbTowerTalentInfo.UsedTalentPoints);
 		}
 		foreach (XuanYuanSwordTalentLayerUIController talentLayerCtrl in m_talentLayerCtrlList)
 		{

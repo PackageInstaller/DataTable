@@ -21,8 +21,8 @@ public class WorldMapMirrorState : WorldMapHappenStateBase
 			return;
 		}
 		MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(_1: false);
-		IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(m_wayPointInfo.m_id);
-		m_playerContext.GamePlayer._0024RrD(m_preWayPointInfo.m_id);
+		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(m_wayPointInfo.m_id);
+		m_playerContext.GamePlayer._0024jWD(m_preWayPointInfo.m_id);
 		instance.Pause();
 		m_mirrorUITask = WorldMirrorUITask.StartTask(instance.CurrentIntent, pointNode, MirrorEnd);
 		base.OnEnter();

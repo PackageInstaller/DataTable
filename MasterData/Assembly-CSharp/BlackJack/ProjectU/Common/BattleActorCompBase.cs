@@ -14,17 +14,17 @@ public abstract class BattleActorCompBase : CommonActorCompBase, IBattleActorCom
 		: base(_1)
 	{
 		m_owner = _1;
-		m_env = _1._0024tNC();
-		m_compMap = ((IBattleCompOwner)m_env)._0024OyC();
+		m_env = _1._0024qsC();
+		m_compMap = ((IBattleCompOwner)m_env)._0024QCd();
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		m_compBasicCtx = m_owner._0024uNC();
+		m_compBasicCtx = m_owner._0024rsC();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
 		return true;
 	}

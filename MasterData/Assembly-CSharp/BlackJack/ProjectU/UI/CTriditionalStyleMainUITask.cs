@@ -106,7 +106,7 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 
 	protected override void UpdateDataCache()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024egD(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024ClD(m_entryId);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -208,7 +208,7 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 	private void OnLevelClick(int _1)
 	{
 		int num = 0;
-		if (!GameStaticVar.gamePlayer._0024EgD(m_entryInfo.Id, _1, num, out var _2))
+		if (!GameStaticVar.gamePlayer._0024dlD(m_entryInfo.Id, _1, num, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -233,7 +233,7 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 		}
 		else
 		{
-			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024PeD())
+			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD())
 			{
 				return;
 			}

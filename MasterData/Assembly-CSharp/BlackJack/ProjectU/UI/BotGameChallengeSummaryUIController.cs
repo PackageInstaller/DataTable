@@ -85,7 +85,7 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 		m_rankItemPool.Setup(m_rankItemProto, m_rankItemParent);
 		m_recorderBtn.AddClickListener(() =>
 		{
-			OnRecorderItemClick(GameStaticVar.gamePlayer._0024PeD());
+			OnRecorderItemClick(GameStaticVar.gamePlayer._0024ojD());
 		});
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 		m_reBattleBtn.AddClickListener(() =>
@@ -107,7 +107,7 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 		{
 			return;
 		}
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024OSD();
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
 		UIUtility.SetPlayerHead(userSummary, m_selfHeadImg, null, m_selfFrameDummy, _1: false);
 		m_selfLevel.SetTextSafely(userSummary.Level);
 		UIUtility.SetPlayerNameplate(m_selfNameTag.transform, userSummary.EquipTitleId);
@@ -150,7 +150,7 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 
 	public void UpdateTime()
 	{
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (botGameGSEntryInfo != null && botGameGSEntryInfo.SeasonEndTime > currServerTime)
 		{
@@ -158,7 +158,7 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 

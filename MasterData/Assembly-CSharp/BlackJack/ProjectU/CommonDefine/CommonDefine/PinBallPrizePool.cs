@@ -224,7 +224,7 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 			int count2 = prizePoolPrizeIdAndCountByPrizePoolId.get_Item(item3) - AlreadyGetNormalPrizeIdAndCount.get_Item(item3);
 			list.AddRange(Enumerable.Repeat(item3, count2));
 		}
-		DebugUtility._0024Odb("CombineAllLeftPrizeToList prizePool left prize ids is {0}", list.ToString());
+		DebugUtility._0024qdb("CombineAllLeftPrizeToList prizePool left prize ids is {0}", list.ToString());
 		return list;
 	}
 

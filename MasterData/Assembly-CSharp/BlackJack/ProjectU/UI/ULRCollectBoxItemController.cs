@@ -139,7 +139,7 @@ public class ULRCollectBoxItemController : UIControllerBase
 		string text = "Assets/GameProject/RuntimeAssets/Scenes/DianCang01Series/Props_ABS/Prefabs/DianCang01_Box_03_Stc.prefab";
 		if (_1 != null)
 		{
-			string boxAsset = _1._0024QMb().BoxAsset;
+			string boxAsset = _1._0024uMb().BoxAsset;
 			if (!string.IsNullOrEmpty(boxAsset))
 			{
 				text = boxAsset;

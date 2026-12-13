@@ -12,7 +12,7 @@ public static class ConfigDataPVPLobbyRoomTagColorInfoReflection
 
 	static ConfigDataPVPLobbyRoomTagColorInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CihDb25maWdEYXRhUFZQTG9iYnlSb29tVGFnQ29sb3JJbmZvLnByb3RvEhRC\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\n            U3ViRGF0YURlZmluZS5wcm90byJDCiJDb25maWdEYXRhUFZQTG9iYnlSb29t\n            VGFnQ29sb3JJbmZvEgoKAklEGAIgASgFEhEKCUNvbG9yUGF0aBgDIAEoCWIG\n            cHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CihDb25maWdEYXRhUFZQTG9iYnlSb29tVGFnQ29sb3JJbmZvLnByb3RvEhRC\r\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\r\n            U3ViRGF0YURlZmluZS5wcm90byJDCiJDb25maWdEYXRhUFZQTG9iYnlSb29t\r\n            VGFnQ29sb3JJbmZvEgoKAklEGAIgASgFEhEKCUNvbG9yUGF0aBgDIAEoCWIG\r\n            cHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

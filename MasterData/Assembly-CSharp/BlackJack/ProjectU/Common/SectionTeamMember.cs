@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class SectionTeamMember : ISectionTeamMember, ITeamMember
 {
 	[CompilerGenerated]
-	private TeamSummary _0024xsA;
+	private TeamSummary _0024HtA;
 
 	[CompilerGenerated]
-	private bool _0024XsA;
+	private bool _0024itA;
 
 	[CompilerGenerated]
-	private int _0024ysA;
+	private int _0024ItA;
 
 	public TeamSummary Summary
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xsA;
+			return _0024HtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xsA = value;
+			_0024HtA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class SectionTeamMember : ISectionTeamMember, ITeamMember
 		[CompilerGenerated]
 		get
 		{
-			return _0024XsA;
+			return _0024itA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XsA = value;
+			_0024itA = value;
 		}
 	}
 
@@ -48,12 +48,12 @@ public class SectionTeamMember : ISectionTeamMember, ITeamMember
 		[CompilerGenerated]
 		get
 		{
-			return _0024ysA;
+			return _0024ItA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ysA = value;
+			_0024ItA = value;
 		}
 	}
 

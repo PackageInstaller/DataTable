@@ -15,41 +15,41 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		m_playerEnvironmentInfos = _1;
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		m_compFormationSetup = m_owner._0024PyC() as BattleCompFormationSetupBase;
+		m_compFormationSetup = m_owner._0024RCd() as BattleCompFormationSetupBase;
 		return true;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		BattleRecord battleRecord = m_owner._0024tyC()._0024VwC();
+		BattleRecord battleRecord = m_owner._0024vCd()._0024XAd();
 		battleRecord.m_playerEnvironmentInfos.Clear();
 		foreach (PlayerEnvironmentInfo playerEnvironmentInfo in m_playerEnvironmentInfos)
 		{
-			battleRecord.m_playerEnvironmentInfos.Add(playerEnvironmentInfo._0024Leb());
+			battleRecord.m_playerEnvironmentInfos.Add(playerEnvironmentInfo._0024neb());
 		}
 		return true;
 	}
 
-	public virtual IEnumerable<IBufProvider> _0024Pbd(BattleActorChar _1)
+	public virtual IEnumerable<IBufProvider> _0024RFd(BattleActorChar _1)
 	{
-		if (_1._0024OeC())
+		if (_1._0024kIC())
 		{
 			return EnumerableEmptyRefs.EmptyBufProvidersList;
 		}
-		string text = m_compFormationSetup._0024zSC(_1._0024yfC());
+		string text = m_compFormationSetup._0024BXC(_1._0024UJC());
 		if (!string.IsNullOrEmpty(text))
 		{
-			List<PlayerEnvironmentInfo.BuffInfo> list = _0024TzA(text);
+			List<PlayerEnvironmentInfo.BuffInfo> list = _0024vzA(text);
 			if (list == null || list.Count == 0)
 			{
 				return EnumerableEmptyRefs.EmptyBufProvidersList;
@@ -74,7 +74,7 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		return EnumerableEmptyRefs.EmptyBufProvidersList;
 	}
 
-	public IEnumerable<int> _0024qbd(string _1)
+	public IEnumerable<int> _0024sFd(string _1)
 	{
 		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == _1);
 		if (playerEnvironmentInfo == null)
@@ -84,7 +84,7 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		return playerEnvironmentInfo.HXSkins;
 	}
 
-	public Dictionary<PlayerEnvExtType, int> _0024Qbd(string _1)
+	public Dictionary<PlayerEnvExtType, int> _0024SFd(string _1)
 	{
 		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == _1);
 		if (playerEnvironmentInfo == null)
@@ -94,14 +94,14 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		return playerEnvironmentInfo.ExtParams;
 	}
 
-	private List<PlayerEnvironmentInfo.BuffInfo> _0024TzA(string _1)
+	private List<PlayerEnvironmentInfo.BuffInfo> _0024vzA(string _1)
 	{
 		return m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo) => playerEnvironmentInfo.UserId == _1)?.EnvBuffs;
 	}
 
-	public IEnumerable<int> _0024wZC(string _1, BufSrcType _1)
+	public IEnumerable<int> _0024yed(string _1, BufSrcType _1)
 	{
-		List<PlayerEnvironmentInfo.BuffInfo> list = _0024TzA(_1);
+		List<PlayerEnvironmentInfo.BuffInfo> list = _0024vzA(_1);
 		if (list == null)
 		{
 			yield break;
@@ -115,12 +115,12 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		}
 	}
 
-	public virtual bool _0024rbd(ControllerId _1, BattleActorBase _1)
+	public virtual bool _0024tFd(ControllerId _1, BattleActorBase _1)
 	{
 		return false;
 	}
 
-	public int _0024Rbd(string _1, PlayerEnvExtType _1)
+	public int _0024TFd(string _1, PlayerEnvExtType _1)
 	{
 		int value = 0;
 		if (string.IsNullOrEmpty(_1))
@@ -140,7 +140,7 @@ public class BattleCompPlayerEnv : BattleCompBase, IBattleCompPlayerEnv, IBattle
 		return value;
 	}
 
-	public virtual IEnumerable<int> _0024sbd(ControllerId _1)
+	public virtual IEnumerable<int> _0024uFd(ControllerId _1)
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}

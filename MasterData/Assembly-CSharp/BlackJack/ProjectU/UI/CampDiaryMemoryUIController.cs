@@ -60,11 +60,11 @@ public class CampDiaryMemoryUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		int num = m_playerContext.GamePlayer._0024oYd();
+		int num = m_playerContext.GamePlayer._0024LDD();
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataCampDiaryMemory> item in ConfigDataLoader.Instance.GetAllConfigDataCampDiaryMemory())
 		{
-			if (m_playerContext.GamePlayer._0024eGD(item.Value.ID) && item.Value.ID > num2)
+			if (m_playerContext.GamePlayer._0024CLD(item.Value.ID) && item.Value.ID > num2)
 			{
 				num2 = item.Value.ID;
 			}
@@ -181,7 +181,7 @@ public class CampDiaryMemoryUIController : UIControllerBase
 			component.SetToUIStateExtra("Hero");
 			if ((bool)component3)
 			{
-				component3.text = _1.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024cGD(configDataOperationInCamp.ID)).Count + "/" + _1.Count;
+				component3.text = _1.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024ALD(configDataOperationInCamp.ID)).Count + "/" + _1.Count;
 			}
 			int charInCampId = _1.get_Item(0).CharInCampId;
 			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(charInCampId);
@@ -247,7 +247,7 @@ public class CampDiaryMemoryUIController : UIControllerBase
 			}
 			if ((bool)component3)
 			{
-				component3.text = mList.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024cGD(configDataOperationInCamp.ID)).Count + "/" + mList.Count;
+				component3.text = mList.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024ALD(configDataOperationInCamp.ID)).Count + "/" + mList.Count;
 			}
 			UIUtility.SetSmallHeadIcon(image, image2, _1);
 			if ((bool)commonUIStateController)

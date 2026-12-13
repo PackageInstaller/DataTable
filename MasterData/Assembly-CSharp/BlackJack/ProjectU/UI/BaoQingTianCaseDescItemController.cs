@@ -42,8 +42,8 @@ public class BaoQingTianCaseDescItemController : UIControllerBase
 	{
 		m_caseDescId = _1;
 		ConfigDataBaoQingTianCaseDescriptInfo configDataBaoQingTianCaseDescriptInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseDescriptInfo(m_caseDescId);
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataBaoQingTianCaseDescriptInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataBaoQingTianCaseDescriptInfo.DescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCaseDescriptInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCaseDescriptInfo.DescStrKey);
 		UIStateDesc uIStateDescByName = m_tabStateCtrl.GetUIStateDescByName(configDataBaoQingTianCaseDescriptInfo.TitleImageState.ToString());
 		m_tabStateCtrl.SetToUIStateExtra((uIStateDescByName != null) ? configDataBaoQingTianCaseDescriptInfo.TitleImageState.ToString() : "0");
 		m_recallButton.SetActiveSafely(configDataBaoQingTianCaseDescriptInfo.VideoId != 0 || configDataBaoQingTianCaseDescriptInfo.WayPointId != 0);

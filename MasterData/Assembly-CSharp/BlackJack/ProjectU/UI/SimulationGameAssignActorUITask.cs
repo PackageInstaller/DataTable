@@ -259,7 +259,7 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		int simulationGameEntryId = SimulationGameUtility.GetSimulationGameEntryId();
 		int _2 = 0;
 		List<int> list = new List<int> { _1 };
-		if (!GameStaticVar.gamePlayer._0024EYD(simulationGameEntryId, _1, list, _1: true, out _2))
+		if (!GameStaticVar.gamePlayer._0024Cee(simulationGameEntryId, _1, list, _1: true, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -279,7 +279,7 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		int simulationGameEntryId = SimulationGameUtility.GetSimulationGameEntryId();
 		int _2 = 0;
 		List<int> list = new List<int> { _1 };
-		if (!GameStaticVar.gamePlayer._0024EYD(simulationGameEntryId, _1, list, _1: false, out _2))
+		if (!GameStaticVar.gamePlayer._0024Cee(simulationGameEntryId, _1, list, _1: false, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

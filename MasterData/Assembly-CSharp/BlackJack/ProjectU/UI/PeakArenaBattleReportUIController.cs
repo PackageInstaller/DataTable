@@ -162,7 +162,7 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 	{
 		if (_1.Data != null && _1.Data.reportInfo != null)
 		{
-			Clipboard.Text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.Data.reportInfo.InstanceId);
+			Clipboard.Text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.Data.reportInfo.InstanceId);
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchCopyTip);
 		}
 	}
@@ -264,11 +264,11 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaShareBattleRecordTimesDaily);
-		int num2 = playerCtx.GamePlayer._0024VTd();
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaShareBattleRecordTimesDaily);
+		int num2 = playerCtx.GamePlayer._0024FYd();
 		if (num2 < num)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
 			{
 				SendShareMsg(_1, _1);
 			}, null);
@@ -288,7 +288,7 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 		switch (_1)
 		{
 		case SharePeakArenaRecordDestination.Guild:
-			if (!projectUPlayerContext.GamePlayer._0024YSD())
+			if (!projectUPlayerContext.GamePlayer._0024qyD())
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NeedJoinGuild);
 				return false;
@@ -296,21 +296,21 @@ public class PeakArenaBattleReportUIController : UIControllerBase
 			break;
 		case SharePeakArenaRecordDestination.WorldChat:
 		{
-			int num = projectUPlayerContext.GamePlayer._0024VdD();
+			int num = projectUPlayerContext.GamePlayer._0024uiD();
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldAllowChatPlayerLevel);
 			if (num < configDataConfigableConstInt)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(3909);
 				return false;
 			}
-			if (!projectUPlayerContext.GamePlayer._0024HID(ChatChannelType.World, out var _2))
+			if (!projectUPlayerContext.GamePlayer._0024XND(ChatChannelType.World, out var _2))
 			{
 				if (_2 == 3900)
 				{
 					DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-					DateTime dateTime = projectUPlayerContext.GamePlayer._0024IID();
-					string arg = projectUPlayerContext.GamePlayer._0024jID();
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Chat_PlayerMutedTip), arg, UIUtility.TimeSpanToString(dateTime - currServerTime)));
+					DateTime dateTime = projectUPlayerContext.GamePlayer._0024YND();
+					string arg = projectUPlayerContext.GamePlayer._0024zND();
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Chat_PlayerMutedTip), arg, UIUtility.TimeSpanToString(dateTime - currServerTime)));
 				}
 				else
 				{

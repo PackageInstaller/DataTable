@@ -6,73 +6,73 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class OldWorldClassicDataContainerBase : IOldWorldClassicDataContainerBase
 {
-	private OldWorldClassicDataSectionBase _0024BPb;
+	private OldWorldClassicDataSectionBase _0024ysb;
 
-	public virtual void _0024UZd(OldWorldClassicDataSectionBase _1)
+	public virtual void _0024sED(OldWorldClassicDataSectionBase _1)
 	{
-		_0024BPb = _1;
+		_0024ysb = _1;
 	}
 
-	public bool _0024Uwe()
+	public bool _0024ddE()
 	{
-		return _0024BPb.m_weeklyCurrencyGet;
+		return _0024ysb.m_weeklyCurrencyGet;
 	}
 
-	public void _0024vwe(bool _1)
+	public void _0024DdE(bool _1)
 	{
-		_0024BPb.m_weeklyCurrencyGet = _1;
-		_0024BPb._0024scd();
+		_0024ysb.m_weeklyCurrencyGet = _1;
+		_0024ysb._0024uGd();
 	}
 
-	public List<GameFunctionType> _0024Vwe()
+	public List<GameFunctionType> _0024edE()
 	{
-		return _0024BPb.m_weeklyTreasureBoxGet;
+		return _0024ysb.m_weeklyTreasureBoxGet;
 	}
 
-	public void _0024wwe(GameFunctionType _1)
+	public void _0024EdE(GameFunctionType _1)
 	{
-		if (!_0024BPb.m_weeklyTreasureBoxGet.Contains(_1))
+		if (!_0024ysb.m_weeklyTreasureBoxGet.Contains(_1))
 		{
-			_0024BPb.m_weeklyTreasureBoxGet.Add(_1);
-			_0024BPb._0024scd();
+			_0024ysb.m_weeklyTreasureBoxGet.Add(_1);
+			_0024ysb._0024uGd();
 		}
 	}
 
-	public void _0024Wwe()
+	public void _0024fdE()
 	{
-		_0024BPb.m_weeklyTreasureBoxGet.Clear();
-		_0024BPb._0024scd();
+		_0024ysb.m_weeklyTreasureBoxGet.Clear();
+		_0024ysb._0024uGd();
 	}
 
-	public List<List<GameFunctionType>> _0024xwe()
+	public List<List<GameFunctionType>> _0024FdE()
 	{
-		return _0024BPb.m_openFunctionTypeOnWeeklyRefresh;
+		return _0024ysb.m_openFunctionTypeOnWeeklyRefresh;
 	}
 
-	public void _0024Xwe(List<GameFunctionType> _1)
+	public void _0024gdE(List<GameFunctionType> _1)
 	{
-		_0024BPb.m_openFunctionTypeOnWeeklyRefresh.Add(_1);
-		if (_0024BPb.m_openFunctionTypeOnWeeklyRefresh.Count > 7)
+		_0024ysb.m_openFunctionTypeOnWeeklyRefresh.Add(_1);
+		if (_0024ysb.m_openFunctionTypeOnWeeklyRefresh.Count > 7)
 		{
-			_0024BPb.m_openFunctionTypeOnWeeklyRefresh.RemoveAt(0);
+			_0024ysb.m_openFunctionTypeOnWeeklyRefresh.RemoveAt(0);
 		}
-		_0024BPb._0024scd();
+		_0024ysb._0024uGd();
 	}
 
-	public void _0024ywe()
+	public void _0024GdE()
 	{
-		_0024BPb.m_openFunctionTypeOnWeeklyRefresh.Clear();
-		_0024BPb._0024scd();
+		_0024ysb.m_openFunctionTypeOnWeeklyRefresh.Clear();
+		_0024ysb._0024uGd();
 	}
 
-	public void _0024Ywe(DateTime _1)
+	public void _0024hdE(DateTime _1)
 	{
-		_0024BPb.m_lastCurrencyRefreshTime = _1;
-		_0024BPb._0024scd();
+		_0024ysb.m_lastCurrencyRefreshTime = _1;
+		_0024ysb._0024uGd();
 	}
 
-	public DateTime _0024zwe()
+	public DateTime _0024HdE()
 	{
-		return _0024BPb.m_lastCurrencyRefreshTime;
+		return _0024ysb.m_lastCurrencyRefreshTime;
 	}
 }

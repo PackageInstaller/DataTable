@@ -159,10 +159,10 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateProp()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_charInfo._0024QeC());
-		m_charInfo._0024IbC();
-		m_charInfo._0024FbC();
-		m_heroNameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_charInfo._0024MIC());
+		m_charInfo._0024EFC();
+		m_charInfo._0024BFC();
+		m_heroNameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		PropertiesId[] array = new PropertiesId[6]
 		{
 			PropertiesId.PropertiesId_HpMax_F,
@@ -193,7 +193,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateSkillInfo()
 	{
-		int num = m_charInfo._0024ckC();
+		int num = m_charInfo._0024YoC();
 		if (num != 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
@@ -202,7 +202,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 		int num2 = 0;
 		int num3 = 3;
 		m_skillPool.Deactive();
-		foreach (int item in m_charInfo._0024OCC())
+		foreach (int item in m_charInfo._0024khC())
 		{
 			if (num2 >= num3)
 			{
@@ -211,7 +211,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 			CreateOrGetSkillItemCtrl(num2).ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill);
 			num2++;
 		}
-		foreach (int item2 in m_charInfo._0024sCC())
+		foreach (int item2 in m_charInfo._0024NhC())
 		{
 			if (num2 >= num3)
 			{
@@ -225,7 +225,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateSkillCost()
 	{
-		int num = m_charInfo._0024wCC();
+		int num = m_charInfo._0024RhC();
 		int num2 = CalcTotalCostFromSkillList();
 		UIUtility.SetGameObjectChildrenActive(m_costGroup.gameObject, num2);
 		UIUtility.SetGameObjectChildrenActive(m_costBGGroup.gameObject, num);
@@ -235,12 +235,12 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 	{
 		int num = 0;
 		StaticActor charInfo = m_charInfo;
-		foreach (int item in charInfo._0024OCC())
+		foreach (int item in charInfo._0024khC())
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item);
 			num += configDataSkillInfo.SkillPointsCost;
 		}
-		foreach (int item2 in charInfo._0024sCC())
+		foreach (int item2 in charInfo._0024NhC())
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item2);
 			num += configDataPassiveSkillInfo.SkillPointsCost;
@@ -261,15 +261,15 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateWeaponInfo()
 	{
-		m_weaponLvText.text = m_charInfo._0024vDC().ToString();
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_charInfo._0024WDC();
+		m_weaponLvText.text = m_charInfo._0024QiC().ToString();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_charInfo._0024siC();
 		m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		UpdateSoulInfo();
 	}
 
 	private void UpdateEnchantingImg()
 	{
-		IEnumerable<CharacterEquipInfo> enumerable = m_charInfo._0024Bhd();
+		IEnumerable<CharacterEquipInfo> enumerable = m_charInfo._0024eLd();
 		int num = 0;
 		int num2 = 0;
 		foreach (CharacterEquipInfo item in enumerable)
@@ -318,7 +318,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 	{
 		if (_1.soulItemInfo != null)
 		{
-			SoulItemInfo obj = _1.soulItemInfo._0024bCd() as SoulItemInfo;
+			SoulItemInfo obj = _1.soulItemInfo._0024dhd() as SoulItemInfo;
 			obj.InstanceId = 0L;
 			SoulStoneDesTask.StartTask(obj, _1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
 		}

@@ -77,7 +77,7 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 		}
 	}
 
-	public string CoverTitle1 => ConfigDataUtils._0024kGb(CoverTitle1StrKey);
+	public string CoverTitle1 => ConfigDataUtils._0024MGb(CoverTitle1StrKey);
 
 	[DebuggerNonUserCode]
 	public string CoverTitle2StrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataUnrealSeaInfoUIComplement : IMessage<ConfigDataUnr
 		}
 	}
 
-	public string CoverTitle2 => ConfigDataUtils._0024kGb(CoverTitle2StrKey);
+	public string CoverTitle2 => ConfigDataUtils._0024MGb(CoverTitle2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaInfoUIComplement()

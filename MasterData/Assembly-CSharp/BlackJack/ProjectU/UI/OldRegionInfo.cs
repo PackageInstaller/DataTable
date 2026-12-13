@@ -12,7 +12,7 @@ public class OldRegionInfo : UnchartedDailyGroupItemInfo
 
 	public override int id => config.ID;
 
-	public override string name => ConfigDataUtils._0024kGb(config.NameStrKey);
+	public override string name => ConfigDataUtils._0024MGb(config.NameStrKey);
 
 	public override int level => config.MonsterLevel;
 

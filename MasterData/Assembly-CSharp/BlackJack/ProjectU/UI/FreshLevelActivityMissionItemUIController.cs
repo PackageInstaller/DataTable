@@ -59,8 +59,8 @@ public class FreshLevelActivityMissionItemUIController : UIControllerBase
 		{
 			return;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024URD(_1)?._0024hBe() ?? false;
-		bool flag2 = projectUPlayerContext.GamePlayer._0024ZRD(_1);
+		bool flag = projectUPlayerContext.GamePlayer._0024mxD(_1)?._0024tHe() ?? false;
+		bool flag2 = projectUPlayerContext.GamePlayer._0024rxD(_1);
 		bool flag3 = m_curMission.GoToFunction != GameFunctionType.GameFunctionType_None && m_curMission.GoToFunction != GameFunctionType.GameFunctionType_None;
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;
@@ -75,19 +75,19 @@ public class FreshLevelActivityMissionItemUIController : UIControllerBase
 		stateCtrl.SetToUIStateExtra(text);
 		if (flag || !flag3)
 		{
-			m_getBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(!flag || projectUPlayerContext.GamePlayer._0024VdD() < _1);
+			m_getBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(!flag || projectUPlayerContext.GamePlayer._0024uiD() < _1);
 		}
 		else if (!flag2)
 		{
-			m_gotoBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(projectUPlayerContext.GamePlayer._0024VdD() < _1);
+			m_gotoBtn.GetComponent<UIGraphicGrayComponent>().SetGrayState(projectUPlayerContext.GamePlayer._0024uiD() < _1);
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(_1);
-		int num = m_curMission._0024Pjb(0);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
+		int num = m_curMission._0024tjb(0);
 		Text txtValue = m_txtValue1;
 		string text2;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			text2 = iLBGamePlayerProcessingMissionBase._0024HBe().ToString();
+			text2 = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
 		}
 		else
 		{
@@ -95,14 +95,14 @@ public class FreshLevelActivityMissionItemUIController : UIControllerBase
 		}
 		txtValue.text = text2;
 		m_txtValue2.text = num.ToString();
-		int num2 = projectUPlayerContext.GamePlayer._0024bSD(_1);
+		int num2 = projectUPlayerContext.GamePlayer._0024SXD(_1);
 		num2 = ((num2 != 0) ? num2 : ((m_curMission != null) ? m_curMission.DropReward : 0));
 		if (m_curMission != null)
 		{
-			string text3 = ConfigDataUtils._0024kGb(m_curMission.DescStrKey);
+			string text3 = ConfigDataUtils._0024MGb(m_curMission.DescStrKey);
 			if (string.IsNullOrEmpty(text3))
 			{
-				text3 = ConfigDataUtils._0024kGb(m_curMission.DescStrKey);
+				text3 = ConfigDataUtils._0024MGb(m_curMission.DescStrKey);
 			}
 			m_txtName.text = text3;
 		}
@@ -112,7 +112,7 @@ public class FreshLevelActivityMissionItemUIController : UIControllerBase
 
 	private void OnBtnClick()
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && m_curMission != null && projectUPlayerContext.GamePlayer._0024VdD() >= m_level && m_eventOnClick != null)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && m_curMission != null && projectUPlayerContext.GamePlayer._0024uiD() >= m_level && m_eventOnClick != null)
 		{
 			m_eventOnClick(m_curMission.ID);
 		}

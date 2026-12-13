@@ -82,7 +82,7 @@ public class NewBossChallengePassTeamUITask(string _1) : UITask(_1)
 		int structParam2 = customIntent.GetStructParam<int>("Params");
 		if (structParam == RankingListType.RankingListType_BossChallengeExTotalScore)
 		{
-			NewBossChallengeRankResultInfoNetTask newBossChallengeRankResultInfoNetTask = new NewBossChallengeRankResultInfoNetTask(classParam.UserId, m_playerContext.GamePlayer._0024spd());
+			NewBossChallengeRankResultInfoNetTask newBossChallengeRankResultInfoNetTask = new NewBossChallengeRankResultInfoNetTask(classParam.UserId, m_playerContext.GamePlayer._0024wTd());
 			newBossChallengeRankResultInfoNetTask.EventOnStop += (Task task) =>
 			{
 				bool obj = true;

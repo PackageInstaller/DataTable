@@ -32,7 +32,7 @@ public class HuanShouJieJinPanToggleCtrl : ToggleUIController
 
 	public void UpdateView(ConfigDataSBSectHuanShouCrystalPlateInfo _1)
 	{
-		m_isUnlock = GameStaticVar.gamePlayer._0024SXD(_1.ID);
+		m_isUnlock = GameStaticVar.gamePlayer._0024Qde(_1.ID);
 		m_mainStateCtrl.SetToUIStateExtra(m_isUnlock ? "Nornal" : "Lock");
 		m_iconImage.sprite = AssetUtility.GetSprite(_1.Icon);
 	}

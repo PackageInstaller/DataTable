@@ -47,8 +47,8 @@ public class WindowJump
 			}
 			int _2 = 0;
 			int _3 = 0;
-			bool flag4 = projectUPlayerContext.GamePlayer._0024yrD(_1, out _2);
-			bool flag5 = projectUPlayerContext.GamePlayer._0024XrD(_1, out _3);
+			bool flag4 = projectUPlayerContext.GamePlayer._0024PWD(_1, out _2);
+			bool flag5 = projectUPlayerContext.GamePlayer._0024pWD(_1, out _3);
 			bool flag = flag4 & flag5;
 			if (!flag4 & _1)
 			{
@@ -71,7 +71,7 @@ public class WindowJump
 		case GameFunctionType.GameFunctionType_DelegateMission:
 			if (_1 > 0 && Enum.IsDefined(typeof(DistrictType), _1))
 			{
-				bool flag = GameStaticVar.gamePlayer._0024RRD((DistrictType)_1);
+				bool flag = GameStaticVar.gamePlayer._0024jxD((DistrictType)_1);
 				if (!flag & _1)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(4209);
@@ -134,12 +134,12 @@ public class WindowJump
 			{
 				return false;
 			}
-			bool flag = projectUPlayerContext.GamePlayer._0024HBD();
+			bool flag = projectUPlayerContext.GamePlayer._0024gGD();
 			if (flag & _1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ArenaresultCanNotBattle);
 			}
-			bool flag2 = projectUPlayerContext.GamePlayer._0024jBD();
+			bool flag2 = projectUPlayerContext.GamePlayer._0024HGD();
 			if (flag2 & _1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ArenaSeasonSettlement);
@@ -188,7 +188,7 @@ public class WindowJump
 		case GameFunctionType.GameFunctionType_None:
 			if (_1)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildNetworkTypeError));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
 			}
 			return false;
 		case GameFunctionType.GameFunctionType_AbysslChallenge:
@@ -240,10 +240,10 @@ public class WindowJump
 			{
 				m_SDKWebJumpIntent = _1;
 				int num = _1?.GetStructParam<int>(0) ?? 0;
-				Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
-				Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
-				Singleton<EventManager>.Instance._0024nNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
-				Singleton<EventManager>.Instance._0024nNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
+				Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
+				Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
+				Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
+				Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
 				Singleton<SDKProxy>.Instance.WebInvestigation(num);
 			}
 			else if (_1 != null && _1.m_onBack != null)
@@ -366,7 +366,7 @@ public class WindowJump
 			break;
 		}
 		case GameFunctionType.GameFunctionType_Arena:
-			if (!ArenaHelper._0024GDb())
+			if (!ArenaHelper._0024iDb())
 			{
 				flag2 = false;
 			}
@@ -515,7 +515,7 @@ public class WindowJump
 				break;
 			}
 			int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p1);
-			ExchangeStore exchangeStore = (recycleStoreInstanceId.HasValue ? GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value) : null);
+			ExchangeStore exchangeStore = (recycleStoreInstanceId.HasValue ? GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value) : null);
 			if (exchangeStore == null)
 			{
 				flag2 = false;
@@ -570,8 +570,8 @@ public class WindowJump
 			break;
 		case GameFunctionType.GameFunctionType_AbysslChallengeNewHard:
 		{
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
-			flag2 = SoulAbyssNewHardUITask.StartUITask(prevIntent, (p1 == 0) ? abyssChallengeRoundInfo._0024Zdb().ID : abyssChallengeRoundInfo._0024zdb().ID) != null;
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+			flag2 = SoulAbyssNewHardUITask.StartUITask(prevIntent, (p1 == 0) ? abyssChallengeRoundInfo._0024bDb().ID : abyssChallengeRoundInfo._0024ADb().ID) != null;
 			break;
 		}
 		case GameFunctionType.GameFunctionType_SelectWishJewelry:
@@ -649,22 +649,22 @@ public class WindowJump
 		{
 			if (WorldMapTask.Instance() != null)
 			{
-				int num = GameStaticVar.gamePlayer._0024nYd();
-				GameStaticVar.gamePlayer._0024oYd();
-				bool flag2 = GameStaticVar.gamePlayer._0024LrD(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId1));
-				bool flag3 = GameStaticVar.gamePlayer._0024LrD(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId2));
-				bool flag4 = GameStaticVar.gamePlayer._0024DGD(30);
-				bool flag5 = GameStaticVar.gamePlayer._0024LrD(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId1));
-				bool flag6 = GameStaticVar.gamePlayer._0024LrD(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId2));
+				int num = GameStaticVar.gamePlayer._0024KDD();
+				GameStaticVar.gamePlayer._0024LDD();
+				bool flag2 = GameStaticVar.gamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId1));
+				bool flag3 = GameStaticVar.gamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MirrorWayPointEventId2));
+				bool flag4 = GameStaticVar.gamePlayer._0024cLD(30);
+				bool flag5 = GameStaticVar.gamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId1));
+				bool flag6 = GameStaticVar.gamePlayer._0024dWD(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointEventId2));
 				if (num <= 0)
 				{
 					if (!flag2 || !flag3)
 					{
-						CurScenarioInternal(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MirrorWayPointId));
+						CurScenarioInternal(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MirrorWayPointId));
 					}
 					else if (flag4 && (!flag5 || !flag6))
 					{
-						CurScenarioInternal(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointId));
+						CurScenarioInternal(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_Mirror2WayPointId));
 					}
 					else
 					{
@@ -696,10 +696,10 @@ public class WindowJump
 
 	private static void CurScenarioInternal(int _1)
 	{
-		WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024KrD(_1);
-		if (WorldMapUtil.GetWorldMapIdByWayPointId(_1) == GameStaticVar.gamePlayer._0024MYd())
+		WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024cWD(_1);
+		if (WorldMapUtil.GetWorldMapIdByWayPointId(_1) == GameStaticVar.gamePlayer._0024kDD())
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
+			Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
 			return;
 		}
 		int worldMapIdByWayPointId = WorldMapUtil.GetWorldMapIdByWayPointId(_1);
@@ -723,7 +723,7 @@ public class WindowJump
 			{
 				if (flag)
 				{
-					Singleton<EventManager>.Instance._0024SNb(EventID.ULR_Type_Click, ULRBoxPosIndex.ULRBoxPosIndex_HeroDisplay, 0);
+					Singleton<EventManager>.Instance._0024wNb(EventID.ULR_Type_Click, ULRBoxPosIndex.ULRBoxPosIndex_HeroDisplay, 0);
 				}
 			});
 		});
@@ -756,7 +756,7 @@ public class WindowJump
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			return false;
 		}
-		CommonUITask.Instance.EnterActivityCamp(activityInfo._0024dCe(), null, _1);
+		CommonUITask.Instance.EnterActivityCamp(activityInfo._0024pIe(), null, _1);
 		return true;
 	}
 
@@ -783,7 +783,7 @@ public class WindowJump
 		{
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(configDataUnrealSeaSetting.ActivityID);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
 		if (iLBOperationalActivityBase == null)
 		{
 			int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(configDataUnrealSeaSetting.ActivityID);
@@ -815,11 +815,11 @@ public class WindowJump
 
 	public static bool IsHaveUnion(bool _1 = true)
 	{
-		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024YSD();
+		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024qyD();
 		bool flag2 = GuildUITask.CanOpenGuildPage(GuildPipelineMask.UpdateLayer, _1);
 		if ((flag2 && !flag) & _1)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NeedJoinGuild));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NeedJoinGuild));
 		}
 		return flag2 & flag;
 	}
@@ -877,7 +877,7 @@ public class WindowJump
 			return false;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_FixedStore, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_FixedStore, out _2))
 		{
 			if (_1)
 			{
@@ -999,8 +999,8 @@ public class WindowJump
 
 	private static void OnSuccessSurvey(string _1)
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
 		Debug.Log($"OnSuccessSurvey result:{_1}");
 		if (m_SDKWebJumpIntent != null && m_SDKWebJumpIntent.m_onBack != null)
 		{
@@ -1012,8 +1012,8 @@ public class WindowJump
 
 	private static void OnFailSurvey(string _1)
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_QUESTION_SUCCESS, OnSuccessSurvey);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_QUESTION_FAIL, OnFailSurvey);
 		Debug.Log($"OnFailSurvey result:{_1}");
 		if (m_SDKWebJumpIntent != null && m_SDKWebJumpIntent.m_onBack != null)
 		{
@@ -1037,7 +1037,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_WayPointEventFortuitousTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_AccWayPointEventFortuitousTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_CompletedDangerFortuitousNum:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_WorldMapFortuitous, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_WorldMapFortuitous, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_WorldMapFortuitous);
 				return false;
@@ -1054,7 +1054,7 @@ public class WindowJump
 			{
 				return false;
 			}
-			bool flag = projectUPlayerContext.GamePlayer._0024lrD(p, out _2);
+			bool flag = projectUPlayerContext.GamePlayer._0024CWD(p, out _2);
 			if (!flag)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -1075,7 +1075,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterRatiyNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterRatiyCareerNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterStarRirityNums:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterSelect, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterSelect, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterSelect);
 				return false;
@@ -1115,7 +1115,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_ResetSkillNums:
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnchantmentTimes:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_EquipEnhantment);
 				return false;
@@ -1123,7 +1123,7 @@ public class WindowJump
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnhanceTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnchantment:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhance, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhance, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_EquipEnhance);
 				return false;
@@ -1133,7 +1133,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponLevelNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponGradeNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponEnhanceNum:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_WeaponEnhance);
 				return false;
@@ -1143,7 +1143,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerGradeNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerGrade:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerLevelTimes:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_InnerPower);
 				return false;
@@ -1154,7 +1154,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterStargazingTotalLevelNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterAchievementPointsNums:
 		case MissionCompleteCondType.MissionCompleteCondType_GetFootprint:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterStargazingUI);
 				return false;
@@ -1165,7 +1165,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_FriendInviteNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccFriendInviteNums:
 		case MissionCompleteCondType.MissionCompleteCondType_FriendNums:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Friend, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Friend, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Friend);
 				return false;
@@ -1182,7 +1182,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_AccArenaTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_ArenaChallengeMysteryNums:
 		case MissionCompleteCondType.MissionCompleteCondType_ArenaPoints:
-			if (!ArenaHelper._0024GDb())
+			if (!ArenaHelper._0024iDb())
 			{
 				return false;
 			}
@@ -1198,7 +1198,7 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteQualityDelegateMissionNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccCompleteQualityDelegateMissionNums:
 		case MissionCompleteCondType.MissionCompleteCondType_DistrictPrestigeLevel:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_DelegateMission, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_DelegateMission, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_DelegateMission);
 				return false;
@@ -1209,28 +1209,28 @@ public class WindowJump
 			switch ((SecretsCopyType)_1.P1)
 			{
 			case SecretsCopyType.SecretsCopyType_CreateLife:
-				if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CreateLife, out _2))
+				if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CreateLife, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CreateLife);
 					return false;
 				}
 				return true;
 			case SecretsCopyType.SecretsCopyType_ExpInstance:
-				if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ExpInstance, out _2))
+				if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ExpInstance, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ExpInstance);
 					return false;
 				}
 				return true;
 			case SecretsCopyType.SecretsCopyType_ArrestWarrant:
-				if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
+				if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ArrestWarrant);
 					return false;
 				}
 				return true;
 			case SecretsCopyType.SecretsCopyType_SpiritLight:
-				if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
+				if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SpiritLight);
 					return false;
@@ -1241,21 +1241,21 @@ public class WindowJump
 			}
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteSpiritLvSections:
 		case MissionCompleteCondType.MissionCompleteCondType_BattleWithTeamNum:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SpiritLight);
 				return false;
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteCreateLifeLvSections:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CreateLife, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CreateLife, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CreateLife);
 				return false;
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_AccArrestWarrantDefeatNums:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ArrestWarrant);
 				return false;
@@ -1263,7 +1263,7 @@ public class WindowJump
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_SelectRecipeNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccSelectRecipeNums:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SoulStoneSelect);
 				return false;
@@ -1271,14 +1271,14 @@ public class WindowJump
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_ComposeItemNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccComposeItemNums:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemCompose, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemCompose, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ItemCompose);
 				return false;
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_AccDecomposeItemHeavenDustCount:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ItemDecompose);
 				return false;
@@ -1300,7 +1300,7 @@ public class WindowJump
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteMountainChapterTimes:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Mountain, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Mountain, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Mountain);
 				return false;
@@ -1309,24 +1309,24 @@ public class WindowJump
 		case MissionCompleteCondType.MissionCompleteCondType_HaveSoulStone:
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_ComposeSeal:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemComposeEnchantment, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemComposeEnchantment, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ItemComposeEnchantment);
 				return false;
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteCliqueMission:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Diary, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Diary, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Diary);
 				return false;
 			}
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CliqueManual, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CliqueManual, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CliqueManual);
 				return false;
 			}
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_BambooRoom, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_BambooRoom, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_BambooRoom);
 				return false;
@@ -1337,7 +1337,7 @@ public class WindowJump
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_ShareNum:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ShareBook, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ShareBook, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ShareBook);
 				return false;
@@ -1348,21 +1348,21 @@ public class WindowJump
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompletedHalloweenNums:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Halloween, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Halloween, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Halloween);
 				return false;
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_TributeShrineNum:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Shrine, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Shrine, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Shrine);
 				return false;
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_FriendAidUseComplete:
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_FriendAssistance, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_FriendAssistance, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_FriendAssistance);
 				return false;
@@ -1813,7 +1813,7 @@ public class WindowJump
 			break;
 		case MissionCompleteCondType.MissionCompleteCondType_FriendAidUseComplete:
 		{
-			if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Rift, out var _))
+			if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Rift, out var _))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Rift);
 			}
@@ -1875,13 +1875,13 @@ public class WindowJump
 			Debug.LogError("JumpToRiftWithFade: confRiftSectionInfo and chapterCnf are null, chapterId=" + _1 + ", sectionId=" + _1);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024yrD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024PWD(_1, out var _2))
 		{
 			_1 = ((_1 <= 0) ? configDataRiftChapterInfo.RiftSectionIds.get_Item(0) : _1);
 			CommonUtility.ShowDetailLevelLockTip(GameFunctionType.GameFunctionType_RiftChapter, _1);
 			return;
 		}
-		if (configDataRiftSectionInfo != null && !GameStaticVar.gamePlayer._0024XrD(_1, out _2))
+		if (configDataRiftSectionInfo != null && !GameStaticVar.gamePlayer._0024pWD(_1, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -1901,11 +1901,11 @@ public class WindowJump
 		{
 			cardPoolID = SelectCardUITask.GetCardPoolIdByCharacterId(_1);
 		}
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(cardPoolID);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(cardPoolID);
 		if (cardPoolInfo != null && cardPoolInfo.Config.IsCustom && cardPoolInfo.Config.CustomActivePool.Count > 0)
 		{
-			DateTime curDateTime = GameStaticVar.gamePlayer._0024Jpd();
-			int num = cardPoolInfo.Config.CustomActivePool.FirstOrDefault((int num2) => GameStaticVar.gamePlayer._0024eRD(num2, _1: true, curDateTime, out var _, out var _));
+			DateTime curDateTime = GameStaticVar.gamePlayer._0024NTd();
+			int num = cardPoolInfo.Config.CustomActivePool.FirstOrDefault((int num2) => GameStaticVar.gamePlayer._0024VWD(num2, _1: true, curDateTime, out var _, out var _));
 			if (num > 0)
 			{
 				cardPoolID = num;
@@ -2044,11 +2044,11 @@ public class WindowJump
 		{
 			return;
 		}
-		IStaticActor actor = GameStaticVar.gamePlayer._0024AhD().FirstOrDefault((IStaticActor staticActor) => GameStaticVar.gamePlayer._0024EhD(staticActor._0024QeC(), InnerPowerBranch.InnerPowerBranch_Main, out var _));
+		IStaticActor actor = GameStaticVar.gamePlayer._0024QmD().FirstOrDefault((IStaticActor staticActor) => GameStaticVar.gamePlayer._0024UmD(staticActor._0024MIC(), InnerPowerBranch.InnerPowerBranch_Main, out var _));
 		if (actor == null)
 		{
 			Debug.LogError("JumpToInnerForce: CanLearnInnerPower actor is null");
-			actor = GameStaticVar.gamePlayer._0024AhD().FirstOrDefault();
+			actor = GameStaticVar.gamePlayer._0024QmD().FirstOrDefault();
 			if (actor == null)
 			{
 				Debug.LogError("JumpToInnerForce: actor is null");
@@ -2057,7 +2057,7 @@ public class WindowJump
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			InnerUpgradeUITask.StartTask(actor._0024QeC(), _1, InnerPowerBranch.InnerPowerBranch_Unknow, null, () =>
+			InnerUpgradeUITask.StartTask(actor._0024MIC(), _1, InnerPowerBranch.InnerPowerBranch_Unknow, null, () =>
 			{
 				if (_1 != null)
 				{

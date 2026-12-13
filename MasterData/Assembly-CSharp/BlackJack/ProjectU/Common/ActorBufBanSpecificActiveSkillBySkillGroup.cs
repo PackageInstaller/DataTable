@@ -11,7 +11,7 @@ public class ActorBufBanSpecificActiveSkillBySkillGroup : ActorBufBase
 
 	public bool _0024rK(ActorSkillBase _1)
 	{
-		foreach (SkillGroup item in _1._0024sCA())
+		foreach (SkillGroup item in _1._0024PCA())
 		{
 			if (m_confInfo.FuncParams.Contains((int)item))
 			{

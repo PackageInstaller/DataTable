@@ -52,7 +52,7 @@ public class HomeCurrencyUIController : UIControllerBase
 			HomeCurrencyItemUIController homeCurrencyItemUIController = m_ctrlLst.get_Item(num);
 			int key = item.Key;
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(key);
-			if (GameStaticVar.gamePlayer._0024nOd(configDataItemInfo.ItemType, key) > 0)
+			if (GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, key) > 0)
 			{
 				homeCurrencyItemUIController.ShowItem(key);
 				homeCurrencyItemUIController.SetActiveSafely(_1: true);

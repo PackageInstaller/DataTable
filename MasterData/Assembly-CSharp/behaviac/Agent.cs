@@ -263,7 +263,7 @@ public class Agent
 			for (int i = 0; i < m_behaviorTreeTasks.Count; i++)
 			{
 				BehaviorTreeTask behaviorTreeTask = m_behaviorTreeTasks.get_Item(i);
-				Workspace.Instance._0024wE(behaviorTreeTask, this);
+				Workspace.Instance._0024WE(behaviorTreeTask, this);
 			}
 			m_behaviorTreeTasks.Clear();
 			m_behaviorTreeTasks = null;
@@ -512,7 +512,7 @@ public class Agent
 		{
 			return ExcutingTreeTask.LocalVars.get_Item(_1);
 		}
-		return Variables._0024mUc(_1);
+		return Variables._0024izc(_1);
 	}
 
 	private IProperty GetProperty(uint _1)
@@ -536,7 +536,7 @@ public class Agent
 		{
 			if (!typeof(VariableType).IsValueType)
 			{
-				_1 = (VariableType)instantiatedVariable._0024auc(this);
+				_1 = (VariableType)instantiatedVariable._0024wyc(this);
 				return true;
 			}
 			CVariable<VariableType> cVariable = (CVariable<VariableType>)instantiatedVariable;
@@ -623,12 +623,12 @@ public class Agent
 		{
 			if (!typeof(VariableType).IsValueType)
 			{
-				return (VariableType)property._0024VTc(this);
+				return (VariableType)property._0024Ryc(this);
 			}
 			CProperty<VariableType> cProperty = (CProperty<VariableType>)property;
 			if (cProperty != null)
 			{
-				return cProperty._0024YTc(this);
+				return cProperty._0024Uyc(this);
 			}
 		}
 		return default;
@@ -645,12 +645,12 @@ public class Agent
 		{
 			if (!typeof(VariableType).IsValueType)
 			{
-				return (VariableType)property._0024wTc(this, _1);
+				return (VariableType)property._0024syc(this, _1);
 			}
 			CProperty<VariableType> cProperty = (CProperty<VariableType>)property;
 			if (cProperty != null)
 			{
-				return cProperty._0024zTc(this, _1);
+				return cProperty._0024vyc(this, _1);
 			}
 		}
 		return default;
@@ -673,7 +673,7 @@ public class Agent
 			IProperty property = GetProperty(_1);
 			if (property != null)
 			{
-				((CProperty<VariableType>)property)?._0024UTc(this, _1);
+				((CProperty<VariableType>)property)?._0024Qyc(this, _1);
 			}
 		}
 	}
@@ -689,7 +689,7 @@ public class Agent
 			IProperty property = GetProperty(_1);
 			if (property != null)
 			{
-				((CProperty<VariableType>)property)?._0024yTc(this, _1, _1);
+				((CProperty<VariableType>)property)?._0024uyc(this, _1, _1);
 			}
 		}
 	}
@@ -700,11 +700,11 @@ public class Agent
 		IInstantiatedVariable instantiatedVariable = GetInstantiatedVariable(num);
 		if (instantiatedVariable != null)
 		{
-			instantiatedVariable._0024buc(this, _1);
+			instantiatedVariable._0024xyc(this, _1);
 		}
 		else
 		{
-			GetProperty(num)?._0024vTc(this, _1);
+			GetProperty(num)?._0024ryc(this, _1);
 		}
 	}
 
@@ -754,12 +754,12 @@ public class Agent
 		{
 			return;
 		}
-		if (!Workspace.Instance._0024uE(_1))
+		if (!Workspace.Instance._0024UE(_1))
 		{
 			string.Concat(GetType().FullName + "::", name);
 			return;
 		}
-		Workspace.Instance._0024qE(_1, this);
+		Workspace.Instance._0024QE(_1, this);
 		if (m_currentBT != null)
 		{
 			switch (_1)
@@ -806,7 +806,7 @@ public class Agent
 		}
 		if ((behaviorTreeTask == null) | flag)
 		{
-			behaviorTreeTask = Workspace.Instance._0024VE(_1);
+			behaviorTreeTask = Workspace.Instance._0024wE(_1);
 			BehaviorTreeTasks.Add(behaviorTreeTask);
 		}
 		CurrentTreeTask = behaviorTreeTask;
@@ -887,10 +887,10 @@ public class Agent
 
 	public bool btload(string _1, bool _1)
 	{
-		bool flag = Workspace.Instance._0024tE(_1, _1);
+		bool flag = Workspace.Instance._0024TE(_1, _1);
 		if (flag)
 		{
-			Workspace.Instance._0024qE(_1, this);
+			Workspace.Instance._0024QE(_1, this);
 		}
 		return flag;
 	}
@@ -922,12 +922,12 @@ public class Agent
 			BehaviorTreeTask behaviorTreeTask = BehaviorTreeTasks.get_Item(j);
 			if (behaviorTreeTask._0024Ce() == _1)
 			{
-				Workspace.Instance._0024wE(behaviorTreeTask, this);
+				Workspace.Instance._0024WE(behaviorTreeTask, this);
 				BehaviorTreeTasks.Remove(behaviorTreeTask);
 				break;
 			}
 		}
-		Workspace.Instance._0024QE(_1);
+		Workspace.Instance._0024rE(_1);
 	}
 
 	public virtual void bthotreloaded(BehaviorTree _1)
@@ -955,13 +955,13 @@ public class Agent
 			{
 				list.Add(behaviorTree);
 			}
-			Workspace.Instance._0024wE(behaviorTreeTask, this);
+			Workspace.Instance._0024WE(behaviorTreeTask, this);
 		}
 		for (int k = 0; k < list.Count; k++)
 		{
 			BehaviorTree behaviorTree2 = list.get_Item(k);
 			btunload_pars(behaviorTree2);
-			Workspace.Instance._0024QE(behaviorTree2._0024iD());
+			Workspace.Instance._0024rE(behaviorTree2._0024iD());
 		}
 		BehaviorTreeTasks.Clear();
 		CurrentTreeTask = null;
@@ -987,7 +987,7 @@ public class Agent
 			for (int j = 0; j < list.Count; j++)
 			{
 				string text = list.get_Item(j);
-				Workspace.Instance._0024tE(text, _1: true);
+				Workspace.Instance._0024TE(text, _1: true);
 			}
 			BehaviorTreeTasks.Clear();
 		}
@@ -999,7 +999,7 @@ public class Agent
 		Variables._0024ze(null, _1.Vars);
 		if (m_currentBT != null)
 		{
-			Workspace.Instance._0024wE(_1.BT, this);
+			Workspace.Instance._0024WE(_1.BT, this);
 			BehaviorNode behaviorNode = m_currentBT._0024rD();
 			if (behaviorNode != null)
 			{
@@ -1023,7 +1023,7 @@ public class Agent
 					BehaviorTreeTask behaviorTreeTask = m_behaviorTreeTasks.get_Item(i);
 					if (behaviorTreeTask == m_currentBT)
 					{
-						Workspace.Instance._0024wE(behaviorTreeTask, this);
+						Workspace.Instance._0024WE(behaviorTreeTask, this);
 						m_behaviorTreeTasks.Remove(behaviorTreeTask);
 						break;
 					}
@@ -1060,7 +1060,7 @@ public class Agent
 			uint num = Utils._0024fC(_1);
 			if (agentMeta._0024KB(num) != null)
 			{
-				m_currentBT._0024bUc(this, _1, _1);
+				m_currentBT._0024xYc(this, _1, _1);
 			}
 		}
 	}

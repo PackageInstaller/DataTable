@@ -42,7 +42,7 @@ public class HuanShouHangUpComposeRewardUIController : UIControllerBase
 		ConfigDataSBSectHuanShouCrystalComposeInfo configDataSBSectHuanShouCrystalComposeInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(_1);
 		if (configDataSBSectHuanShouCrystalComposeInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024vXD(_1, out var _2);
+			bool flag = GameStaticVar.gamePlayer._0024tde(_1, out var _2);
 			CommonUIStateController stateCtrl = m_stateCtrl;
 			string text;
 			if (flag)

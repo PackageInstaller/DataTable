@@ -11,7 +11,7 @@ public class ActiveSceneBehaviour : PlayableBehaviour
 	public override void OnBehaviourPlay(Playable _1, FrameData _1)
 	{
 		Debug.Log("[ActiveScene] Play.");
-		Singleton<EventManager>.Instance._0024sNb(EventID.Timeline_Active_Scene, sceneId);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Timeline_Active_Scene, sceneId);
 		base.OnBehaviourPlay(_1, _1);
 	}
 }

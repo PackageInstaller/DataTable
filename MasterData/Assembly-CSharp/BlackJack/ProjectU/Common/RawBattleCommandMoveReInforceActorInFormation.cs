@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandMoveReInforceActorInFormation : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024zGA;
+	private int _0024chA;
 
 	[CompilerGenerated]
-	private int _0024ZGA;
+	private int _0024ChA;
 
 	public int SkillId1
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zGA;
+			return _0024chA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zGA = value;
+			_0024chA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class RawBattleCommandMoveReInforceActorInFormation : AbstractRawBattleCo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZGA;
+			return _0024ChA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZGA = value;
+			_0024ChA = value;
 		}
 	}
 
@@ -47,6 +47,6 @@ public class RawBattleCommandMoveReInforceActorInFormation : AbstractRawBattleCo
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} SkillId1:{SkillId1} SkillId2:{SkillId2}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} SkillId1:{SkillId1} SkillId2:{SkillId2}";
 	}
 }

@@ -142,26 +142,26 @@ public class GDTribulationMainType3UIController : UIControllerBase
 		if (!configDataGDTribulationEntryInfo.IsResident)
 		{
 			m_activityTimeText.SetActiveSafely(_1: true);
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 			if (iLBOperationalActivityBase != null)
 			{
-				string arg = iLBOperationalActivityBase._0024FCe().ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-				string arg2 = iLBOperationalActivityBase._0024gCe().ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-				m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+				string arg = iLBOperationalActivityBase._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+				string arg2 = iLBOperationalActivityBase._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+				m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
 			}
 			else
 			{
-				m_activityTimeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityEnded));
+				m_activityTimeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
 			}
 		}
 		else
 		{
 			m_activityTimeText.SetActiveSafely(_1: false);
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+		ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
 		if (iLBOperationalActivityBase2 != null)
 		{
-			string text = UIUtility.TimeSpanToString(iLBOperationalActivityBase2._0024gCe() - GameStaticVar.gamePlayer._0024Jpd());
+			string text = UIUtility.TimeSpanToString(iLBOperationalActivityBase2._0024sIe() - GameStaticVar.gamePlayer._0024NTd());
 			m_challengeRemainTimeText.SetTextSafely(StringTableId.StringTableId_RemainTimeTip.GetString() + text);
 		}
 		UpdateFabaoSpine(_1);
@@ -173,7 +173,7 @@ public class GDTribulationMainType3UIController : UIControllerBase
 
 	public void UpdateFaBaoDynamicInfo(int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
 		string fabaoNextFreshTime = GDTribulationMainUtil.GetFabaoNextFreshTime(_1);
 		if (!string.IsNullOrEmpty(fabaoNextFreshTime))
@@ -185,7 +185,7 @@ public class GDTribulationMainType3UIController : UIControllerBase
 		{
 			m_faBaoChargeRoot.SetActiveSafely(_1: false);
 		}
-		int num = gDTribulationEntryInfo._0024Tib();
+		int num = gDTribulationEntryInfo._0024wib();
 		m_faBaoLevelText.SetTextSafely(UIUtility.GetComplexChineseNumber(num));
 		m_faBaoLevelState.SetToUIStateExtra((num == 0) ? "None" : "Common");
 		int remainSlotPointCount = GDTribulationMainUtil.GetRemainSlotPointCount(_1);
@@ -207,17 +207,17 @@ public class GDTribulationMainType3UIController : UIControllerBase
 			m_jump2ActivityBtn.SetActiveSafely(_1: false);
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(GameStaticVar.gamePlayer._0024Jpd()) || !ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(GameStaticVar.gamePlayer._0024NTd()) || !ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
 		{
 			m_jump2ActivityBtn.SetActiveSafely(_1: false);
 			return;
 		}
 		m_jump2ActivityBtn.SetActiveSafely(_1: true);
-		DateTime dateTime = iLBOperationalActivityBase._0024FCe().AddDays(value.JoinDays);
-		if (GameStaticVar.gamePlayer._0024Jpd() < dateTime)
+		DateTime dateTime = iLBOperationalActivityBase._0024RIe().AddDays(value.JoinDays);
+		if (GameStaticVar.gamePlayer._0024NTd() < dateTime)
 		{
-			m_rewardTimeText.SetTextSafely(StringTableId.StringTableId_GDRankEndTime.GetString() + UIUtility.TimeSpanToString(dateTime - GameStaticVar.gamePlayer._0024Jpd()));
+			m_rewardTimeText.SetTextSafely(StringTableId.StringTableId_GDRankEndTime.GetString() + UIUtility.TimeSpanToString(dateTime - GameStaticVar.gamePlayer._0024NTd()));
 			m_activityRewardState.SetToUIStateExtra("Time");
 			return;
 		}
@@ -316,9 +316,9 @@ public class GDTribulationMainType3UIController : UIControllerBase
 			m_showHeroIndex %= m_newHeroList.Count;
 			int num = m_newHeroList.get_Item(m_showHeroIndex);
 			m_heroIcon.sprite = UIUtility.GetHeadIconWithSkin(num);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-			UIUtility.SetCircleRarityImgByCharId(num, staticActor?._0024IbC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
+			UIUtility.SetCircleRarityImgByCharId(num, staticActor?._0024EFC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
 			m_heroItemCtrl.SetToUIStateExtra("Show");
 		}
 	}

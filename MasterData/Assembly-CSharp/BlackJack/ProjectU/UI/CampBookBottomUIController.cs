@@ -87,14 +87,14 @@ public class CampBookBottomUIController : UIControllerBase
 
 	public void UpdateInfo()
 	{
-		int num = m_playerContext.GamePlayer._0024VgD();
-		int num2 = m_playerContext.GamePlayer._0024WgD();
+		int num = m_playerContext.GamePlayer._0024ulD();
+		int num2 = m_playerContext.GamePlayer._0024vlD();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip);
 		m_levelText.text = string.Format(format, num);
 		CommonUIStateController component = m_headInfoGroup.GetComponent<CommonUIStateController>();
 		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024ugD(out );
+		bool flag = m_playerContext.GamePlayer._0024SlD(out );
 		float num3 = 0f;
 		if (configDataPlayerCampLevelInfo != null)
 		{
@@ -217,12 +217,12 @@ public class CampBookBottomUIController : UIControllerBase
 	private void OnPlayerLevelUp()
 	{
 		int  = 0;
-		if (!m_playerContext.GamePlayer._0024ugD(out ))
+		if (!m_playerContext.GamePlayer._0024SlD(out ))
 		{
 			ShowDesUI();
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024VgD();
+		int num = m_playerContext.GamePlayer._0024ulD();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
 		m_showReward.Clear();
 		CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out m_showReward);

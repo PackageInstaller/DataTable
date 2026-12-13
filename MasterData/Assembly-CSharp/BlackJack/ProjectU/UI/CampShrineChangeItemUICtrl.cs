@@ -48,7 +48,7 @@ public class CampShrineChangeItemUICtrl : UIControllerBase
 		{
 			UIUtility.SetCircleRarityImg((int)configDataCharacterInfo.Rarity, m_rarityIcon);
 		}
-		m_isUnlock = GameStaticVar.gamePlayer._0024XtD(_1.ID, out var _);
+		m_isUnlock = GameStaticVar.gamePlayer._0024pYD(_1.ID, out var _);
 		string text;
 		if (_1.ID == _1)
 		{

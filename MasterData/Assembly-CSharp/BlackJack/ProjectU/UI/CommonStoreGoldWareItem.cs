@@ -24,19 +24,19 @@ public class CommonStoreGoldWareItem : StoreGoldWareItem
 			return;
 		}
 		int num = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(_1.itemfix.Cfg.ItemId);
-		int num2 = GameStaticVar.gamePlayer._0024MOd(_1.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num);
-		if ((staticActor != null && staticActor._0024dGd()) || num2 >= staticActor?._0024fGd().Count)
+		int num2 = GameStaticVar.gamePlayer._0024Qtd(_1.itemfix.Cfg.ItemId, ItemType.ItemType_CharacterFragment);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
+		if ((staticActor != null && staticActor._0024Fld()) || num2 >= staticActor?._0024Hld().Count)
 		{
 			m_commonUIState.SetToUIStateExtra("FullStar");
 		}
 		ItemInfo itemInfo = _1.itemfix.Cfg.NeedItems.get_Item(0);
 		m_txtValue.SetTextSafely(itemInfo.Count.ToString());
-		string text = BagItemHelper._0024lKB(itemInfo.ItemType, itemInfo.ItemId);
+		string text = BagItemHelper._0024kLB(itemInfo.ItemType, itemInfo.ItemId);
 		m_currencyicon.SetSpriteSafely(AssetUtility.GetSprite(text));
 		ItemInfo itemInfo2 = _1.itemfix.Cfg.NeedItems.get_Item(1);
 		m_txtValue2.SetTextSafely(itemInfo2.Count.ToString());
-		text = BagItemHelper._0024lKB(itemInfo2.ItemType, itemInfo2.ItemId);
+		text = BagItemHelper._0024kLB(itemInfo2.ItemType, itemInfo2.ItemId);
 		m_imgIcon2.SetSpriteSafely(AssetUtility.GetSprite(text));
 		m_sellOut.SetActiveSafely(_1 && !_1);
 		if (m_sellOut.gameObject.activeSelf)
@@ -51,7 +51,7 @@ public class CommonStoreGoldWareItem : StoreGoldWareItem
 		m_fRefreshTime = 0f;
 		if (m_goDaysLater.gameObject.activeSelf)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 			m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(_1 - PlayerContext.GetCurrServerTime()));
 			m_fRefreshTime = 1f;
 		}

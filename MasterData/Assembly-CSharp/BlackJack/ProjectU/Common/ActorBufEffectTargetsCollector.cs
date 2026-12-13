@@ -38,23 +38,23 @@ public class ActorBufEffectTargetsCollector : IActorBufEffectTargetsCollector
 		m_targetCountMaxLimit = _1;
 	}
 
-	public virtual void _0024vFC()
+	public virtual void _0024RkC()
 	{
-		ActorSkillBase currentContextSkill = m_buf._0024al()._0024OBC().CurrentContextSkill;
+		ActorSkillBase currentContextSkill = m_buf._0024al()._0024kgC().CurrentContextSkill;
 		if (currentContextSkill != null)
 		{
-			if (currentContextSkill._0024boC() == m_buf._0024al())
+			if (currentContextSkill._0024ysC() == m_buf._0024al())
 			{
-				_0024zo(m_buf._0024al()._0024OBC().CurrentAffectTargets);
+				_0024zo(m_buf._0024al()._0024kgC().CurrentAffectTargets);
 			}
 			else
 			{
-				_0024Zo(currentContextSkill._0024boC());
+				_0024Zo(currentContextSkill._0024ysC());
 			}
 		}
 		else
 		{
-			_0024zo(m_buf._0024al()._0024OBC().CurrentAffectTargets);
+			_0024zo(m_buf._0024al()._0024kgC().CurrentAffectTargets);
 		}
 	}
 
@@ -77,11 +77,11 @@ public class ActorBufEffectTargetsCollector : IActorBufEffectTargetsCollector
 	{
 		if (m_srcTargets.Count != 0)
 		{
-			BattleActorCollector._0024Scb(m_buf._0024al(), m_buf._0024El(), m_srcTargets, m_targetFilterId, m_targetCountMaxLimit);
+			BattleActorCollector._0024ucb(m_buf._0024al(), m_buf._0024El(), m_srcTargets, m_targetFilterId, m_targetCountMaxLimit);
 		}
 	}
 
-	public virtual void _0024yGC()
+	public virtual void _0024UlC()
 	{
 		m_targets.Clear();
 		_0024aO();
@@ -95,24 +95,24 @@ public class ActorBufEffectTargetsCollector : IActorBufEffectTargetsCollector
 		}
 	}
 
-	public List<BattleActorBase> _0024YGC()
+	public List<BattleActorBase> _0024vlC()
 	{
 		return m_targets;
 	}
 
-	public virtual List<Grid2D> _0024dgC()
+	public virtual List<Grid2D> _0024ZkC()
 	{
 		m_targetGrids.Clear();
 		foreach (BattleActorBase target in m_targets)
 		{
-			m_targetGrids.Add(target._0024pbC());
+			m_targetGrids.Add(target._0024lFC());
 		}
 		return m_targetGrids;
 	}
 
-	protected virtual bool _0024zGC(BattleActorBase _1)
+	protected virtual bool _0024VlC(BattleActorBase _1)
 	{
-		if (_1._0024QbC())
+		if (_1._0024MFC())
 		{
 			if (m_targetFilterId != 0)
 			{
@@ -133,11 +133,11 @@ public class ActorBufEffectTargetsCollector : IActorBufEffectTargetsCollector
 		{
 			return true;
 		}
-		if (m_targetFilterId != 0 && !ActorBufTargetFilter._0024VT(m_buf._0024al(), _1, m_targetFilterId, m_buf))
+		if (m_targetFilterId != 0 && !ActorBufTargetFilter._0024vT(m_buf._0024al(), _1, m_targetFilterId, m_buf))
 		{
 			return false;
 		}
-		if (!_0024zGC(_1))
+		if (!_0024VlC(_1))
 		{
 			return false;
 		}

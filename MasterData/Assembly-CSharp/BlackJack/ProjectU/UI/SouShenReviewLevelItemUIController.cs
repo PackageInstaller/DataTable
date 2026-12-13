@@ -35,7 +35,7 @@ public class SouShenReviewLevelItemUIController : UIControllerBase
 		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
 		int num = _1.IndexOf(_1);
 		m_titleNameText.text = $"{_1 + 1}-{num + 1}";
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataSouShenExploreEventInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataSouShenExploreEventInfo.NameStrKey);
 	}
 
 	private void OnReviewButtonClick()

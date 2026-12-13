@@ -100,8 +100,8 @@ public class AchievementUIController : BattleResultProcessSequenceUIController, 
 		m_compeletedList.Clear();
 		m_compeletingList.Clear();
 		m_itemCtrlList.Clear();
-		m_isAbyssChallengeNewHard = _1 == BattleType.BattleType_AbysslChallengeNewHard && GameStaticVar.gamePlayer._0024ebD().SecondBattleSceneId != _1.ID;
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024VUb(_1, _1);
+		m_isAbyssChallengeNewHard = _1 == BattleType.BattleType_AbysslChallengeNewHard && GameStaticVar.gamePlayer._0024CgD().SecondBattleSceneId != _1.ID;
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, _1);
 		if (list != null)
 		{
 			foreach (ConfigDataBattleAchievementInfo item in list)
@@ -135,7 +135,7 @@ public class AchievementUIController : BattleResultProcessSequenceUIController, 
 			m_text.text = StringTableId.StringTableId_RiftReviewTip3.GetString();
 		}
 		StringTableId stringTableId = ((_1 == BattleType.BattleType_GDTribulation) ? StringTableId.StringTableId_AchievementInfo1 : StringTableId.StringTableId_AchievementInfo0);
-		m_promptToggleTxt.SetTextSafely(ConfigDataUtils._0024KGb(stringTableId));
+		m_promptToggleTxt.SetTextSafely(ConfigDataUtils._0024nGb(stringTableId));
 	}
 
 	public void SkipPlay()

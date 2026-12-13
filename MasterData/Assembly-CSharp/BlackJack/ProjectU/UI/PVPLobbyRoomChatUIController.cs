@@ -219,7 +219,7 @@ public class PVPLobbyRoomChatUIController : UIControllerBase
 
 	private string GetShowChatItemPoolName4Info(ChatInfo _1)
 	{
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		if (!(_1.m_playerInfo.UserId == text))
 		{
 			return "LeftChatItem";
@@ -258,7 +258,7 @@ public class PVPLobbyRoomChatUIController : UIControllerBase
 			return;
 		}
 		m_newMessageCount += _1;
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnreadXCountMsg);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnreadXCountMsg);
 		m_newMessageText.text = string.Format(format, m_newMessageCount);
 		m_newMessageButton.SetActiveSafely(_1: true);
 	}

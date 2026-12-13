@@ -64,7 +64,7 @@ public class SpecificResourceExchangeUIController : UIControllerBase
 		foreach (UTuple<ItemInfo, ItemInfo> item in _1)
 		{
 			SpecificResourceExchangeItemUIController specificResourceExchangeItemUIController = m_exchangeItemPool.Allocate();
-			GameStaticVar.gamePlayer._0024yhD(_1, item.Item1.ItemId, _1: false, out var _2, out var _3, out var _);
+			GameStaticVar.gamePlayer._0024oMD(_1, item.Item1.ItemId, _1: false, out var _2, out var _3, out var _);
 			bool flag = _3 == 0 && _1 != null && _1.Contains(item.Item1.ItemId);
 			specificResourceExchangeItemUIController.FillItem(item.Item1.ItemId, item.Item1.Count, item.Item2.ItemId, _2, _3, flag);
 			UTuple<ItemInfo, ItemInfo> exchangeInfoCopy = item;
@@ -93,8 +93,8 @@ public class SpecificResourceExchangeUIController : UIControllerBase
 
 	private int ExchangeItemsSort(UTuple<ItemInfo, ItemInfo> _1, UTuple<ItemInfo, ItemInfo> _1)
 	{
-		GameStaticVar.gamePlayer._0024yhD(m_charId, _1.Item1.ItemId, _1: false, out var _2, out var _3, out var _4);
-		GameStaticVar.gamePlayer._0024yhD(m_charId, _1.Item1.ItemId, _1: false, out var _5, out var _6, out _4);
+		GameStaticVar.gamePlayer._0024oMD(m_charId, _1.Item1.ItemId, _1: false, out var _2, out var _3, out var _4);
+		GameStaticVar.gamePlayer._0024oMD(m_charId, _1.Item1.ItemId, _1: false, out var _5, out var _6, out _4);
 		if (_3 == 0 && _6 == 0)
 		{
 			return _1.Item2.ItemId.CompareTo(_1.Item2.ItemId);

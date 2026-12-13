@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufChangeableRange
 {
-	int _0024XiC();
+	int _0024uMC();
 }

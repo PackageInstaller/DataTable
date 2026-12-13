@@ -10,22 +10,22 @@ public class ActorBufAttachBuf2SrcActorImm : ActorBufAttachBuf2SrcActor
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
 		if (_0024zJ())
 		{
 			_0024ZJ();
 		}
-		base._0024pFC();
+		base._0024LkC();
 	}
 
-	protected override bool _0024sFC()
+	protected override bool _0024OkC()
 	{
 		return _0024zJ();
 	}
@@ -46,18 +46,18 @@ public class ActorBufAttachBuf2SrcActorImm : ActorBufAttachBuf2SrcActor
 		{
 			return;
 		}
-		List<ActorBufBase> list = battleActorChar._0024uBC();
+		List<ActorBufBase> list = battleActorChar._0024PgC();
 		List<ActorBufBase> list2 = new List<ActorBufBase>();
 		foreach (ActorBufBase item in list)
 		{
-			if (item._0024wK() == _0024rFC() && item._0024Cl() == this)
+			if (item._0024wK() == _0024NkC() && item._0024Cl() == this)
 			{
 				list2.Add(item);
 			}
 		}
 		foreach (ActorBufBase item2 in list2)
 		{
-			battleActorChar._0024JcC(item2);
+			battleActorChar._0024fGC(item2);
 		}
 	}
 }

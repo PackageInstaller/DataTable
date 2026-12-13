@@ -231,7 +231,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 
 	private bool CheckCanTravelAgain(int _1, List<int> _1, List<int> _1, bool _1)
 	{
-		m_playerContext.GamePlayer._0024OwD(_1, _1, _1, out var _2);
+		m_playerContext.GamePlayer._0024gBe(_1, _1, _1, out var _2);
 		if (_2 != 0)
 		{
 			Log("charIds  is " + _1);
@@ -271,7 +271,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 					Quit();
 					Singleton<TimerManager>.Instance.Start(0.1f, () =>
 					{
-						Singleton<EventManager>.Instance._0024sNb(EventID.HomeTravel_RefreshCityMapByCityId, _1);
+						Singleton<EventManager>.Instance._0024VNb(EventID.HomeTravel_RefreshCityMapByCityId, _1);
 					});
 				}
 				else
@@ -291,7 +291,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 	{
 		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
 		m_uiParam = uIIntentCustom.GetClassParam<TravelEndUIParam>("data");
-		m_travelBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 	}
 
 	public void Quit()
@@ -303,7 +303,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 			ReturnPrevUITask();
 			if (autoCompleteNext)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.HomeTravel_AutoCompleteNext);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HomeTravel_AutoCompleteNext);
 			}
 		});
 	}
@@ -330,7 +330,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 		if (m_travelBuilding.IsCityLevelMax(cityId))
 		{
 			m_uiCtrl.SetCityExpSlider(1f);
-			m_uiCtrl.SetCityExpText(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc11));
+			m_uiCtrl.SetCityExpText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc11));
 			return;
 		}
 		ConfigDataHomeTravelCityLevelInfo homeTravelCityLevelConf = ConfigDataLoader.Instance.GetHomeTravelCityLevelConf(cityId, cityInfo.Level);
@@ -393,7 +393,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 	public void RefreshRewards()
 	{
 		HomeTravelHistoryInfo historyInfo = m_uiParam.HistoryInfo;
-		List<ItemInfo> list = BagItemHelper._0024qKB(historyInfo.CityReward);
+		List<ItemInfo> list = BagItemHelper._0024pLB(historyInfo.CityReward);
 		list.RemoveAll((ItemInfo itemInfo2) => itemInfo2.Count <= 0);
 		List<ItemInfo> eventRewards = new List<ItemInfo>();
 		historyInfo.EventTextInfos.ForEach((HomeTravelEventTextHistoryInfo homeTravelEventTextHistoryInfo) =>
@@ -401,7 +401,7 @@ public class TravelEndUITask(string _1) : UITask(typeof(TravelEndUITask).Name)
 			eventRewards.AddRange(homeTravelEventTextHistoryInfo.Reward);
 		});
 		eventRewards.AddRange(historyInfo.CitySpecialReward);
-		eventRewards = BagItemHelper._0024qKB(eventRewards);
+		eventRewards = BagItemHelper._0024pLB(eventRewards);
 		eventRewards.RemoveAll((ItemInfo itemInfo2) => itemInfo2.Count <= 0);
 		int count = list.Count;
 		int count2 = eventRewards.Count;

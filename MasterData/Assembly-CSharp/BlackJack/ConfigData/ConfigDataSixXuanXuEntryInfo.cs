@@ -240,7 +240,7 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -255,7 +255,7 @@ public sealed class ConfigDataSixXuanXuEntryInfo : IMessage<ConfigDataSixXuanXuE
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuEntryInfo()

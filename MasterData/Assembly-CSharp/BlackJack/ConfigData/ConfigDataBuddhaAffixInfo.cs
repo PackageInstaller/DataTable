@@ -185,7 +185,7 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(BuddhaAffixInfoStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(BuddhaAffixInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBuddhaAffixInfo()

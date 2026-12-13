@@ -7,51 +7,51 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectCustomizedActorInfo
 {
 	[CompilerGenerated]
-	private int _0024rOA;
+	private int _0024BPA;
 
 	[CompilerGenerated]
-	private int _0024ROA;
+	private int _0024cPA;
 
 	[CompilerGenerated]
-	private int _0024sOA;
+	private int _0024CPA;
 
 	[CompilerGenerated]
-	private int _0024SOA;
+	private int _0024dPA;
 
 	[CompilerGenerated]
-	private int _0024tOA;
+	private int _0024DPA;
 
 	[CompilerGenerated]
-	private int _0024TOA;
+	private int _0024ePA;
 
 	[CompilerGenerated]
-	private int _0024uOA;
+	private int _0024EPA;
 
 	[CompilerGenerated]
-	private int _0024UOA;
+	private int _0024fPA;
 
 	[CompilerGenerated]
-	private int _0024vOA;
+	private int _0024FPA;
 
-	private Dictionary<DivineWeaponEnhanceGroupType, int> _0024VOA = new Dictionary<DivineWeaponEnhanceGroupType, int>(EqualityComparer.s_divineWeaponEnhanceGroupTypeComparer);
+	private Dictionary<DivineWeaponEnhanceGroupType, int> _0024gPA = new Dictionary<DivineWeaponEnhanceGroupType, int>(EqualityComparer.s_divineWeaponEnhanceGroupTypeComparer);
 
-	private int[] _0024wOA = new int[6];
+	private int[] _0024GPA = new int[6];
 
-	private Dictionary<PropertiesId, int> _0024WOA = new Dictionary<PropertiesId, int>(EqualityComparer.m_propertiesIdComparer);
+	private Dictionary<PropertiesId, int> _0024hPA = new Dictionary<PropertiesId, int>(EqualityComparer.m_propertiesIdComparer);
 
-	private List<int> _0024xOA = new List<int>();
+	private List<int> _0024HPA = new List<int>();
 
 	public int Level
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024rOA;
+			return _0024BPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rOA = value;
+			_0024BPA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ROA;
+			return _0024cPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ROA = value;
+			_0024cPA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sOA;
+			return _0024CPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sOA = value;
+			_0024CPA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SOA;
+			return _0024dPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SOA = value;
+			_0024dPA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tOA;
+			return _0024DPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tOA = value;
+			_0024DPA = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TOA;
+			return _0024ePA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TOA = value;
+			_0024ePA = value;
 		}
 	}
 
@@ -130,12 +130,12 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uOA;
+			return _0024EPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uOA = value;
+			_0024EPA = value;
 		}
 	}
 
@@ -144,12 +144,12 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UOA;
+			return _0024fPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UOA = value;
+			_0024fPA = value;
 		}
 	}
 
@@ -158,24 +158,24 @@ public class SBSectCustomizedActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vOA;
+			return _0024FPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vOA = value;
+			_0024FPA = value;
 		}
 	}
 
-	public Dictionary<DivineWeaponEnhanceGroupType, int> DivineWeapon => _0024VOA;
+	public Dictionary<DivineWeaponEnhanceGroupType, int> DivineWeapon => _0024gPA;
 
-	public int[] StarCrystal => _0024wOA;
+	public int[] StarCrystal => _0024GPA;
 
-	public Dictionary<PropertiesId, int> InnerForceRefined => _0024WOA;
+	public Dictionary<PropertiesId, int> InnerForceRefined => _0024hPA;
 
-	public List<int> InnerArcaneSkills => _0024xOA;
+	public List<int> InnerArcaneSkills => _0024HPA;
 
-	public static SBSectCustomizedActorInfo _0024Blb()
+	public static SBSectCustomizedActorInfo _0024flb()
 	{
 		SBSectCustomizedActorInfo sBSectCustomizedActorInfo = new SBSectCustomizedActorInfo();
 		sBSectCustomizedActorInfo.Level = 66;
@@ -268,26 +268,26 @@ public class SBSectCustomizedActorInfo
 		return true;
 	}
 
-	public bool _0024clb()
+	public bool _0024Flb()
 	{
 		return DivineWeaponLevel > 0;
 	}
 
-	public bool _0024Clb()
+	public bool _0024glb()
 	{
-		return _0024WOA.Count > 0;
+		return _0024hPA.Count > 0;
 	}
 
-	public bool _0024dlb()
+	public bool _0024Glb()
 	{
-		return _0024xOA.Count > 0;
+		return _0024HPA.Count > 0;
 	}
 
-	public bool _0024Dlb()
+	public bool _0024hlb()
 	{
-		for (int i = 0; i < _0024wOA.Length; i++)
+		for (int i = 0; i < _0024GPA.Length; i++)
 		{
-			if (_0024wOA[i] > 0)
+			if (_0024GPA[i] > 0)
 			{
 				return true;
 			}
@@ -295,7 +295,7 @@ public class SBSectCustomizedActorInfo
 		return false;
 	}
 
-	public int _0024elb()
+	public int _0024Hlb()
 	{
 		int num = 0;
 		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, int> item in DivineWeapon)
@@ -308,7 +308,7 @@ public class SBSectCustomizedActorInfo
 		return num * 100 / 18;
 	}
 
-	public int _0024Elb()
+	public int _0024ilb()
 	{
 		int num = 0;
 		foreach (int value in InnerForceRefined.Values)
@@ -322,7 +322,7 @@ public class SBSectCustomizedActorInfo
 		return 0;
 	}
 
-	public int _0024flb()
+	public int _0024Ilb()
 	{
 		if (InnerArcaneSkills.Count != 0)
 		{

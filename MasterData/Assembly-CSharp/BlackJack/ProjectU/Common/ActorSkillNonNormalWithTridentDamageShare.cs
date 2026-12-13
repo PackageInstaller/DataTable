@@ -6,74 +6,74 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillNonNormalWithTridentDamageShare(ConfigDataSkillInfo _1, ISkillEnv _1) : ActorSkillNonNormalAttackBase(_1, _1)
 {
-	private List<List<BattleActorBase>> _0024Dp = new List<List<BattleActorBase>>();
+	private List<List<BattleActorBase>> _0024yO = new List<List<BattleActorBase>>();
 
-	private int _0024ep;
+	private int _0024YO;
 
-	protected override void _0024WoC()
+	protected override void _0024tSC()
 	{
-		base._0024WoC();
-		_0024Dp = _0024wFA(m_skillPipeSelectGrid, m_skillPipeGridList, m_skillPipeTargetList);
+		base._0024tSC();
+		_0024yO = _0024TFA(m_skillPipeSelectGrid, m_skillPipeGridList, m_skillPipeTargetList);
 	}
 
-	public override void _0024CpC(AttackInfo _1)
+	public override void _0024ztC(AttackInfo _1)
 	{
-		int num = _0024ep;
+		int num = _0024YO;
 		try
 		{
-			foreach (List<BattleActorBase> item in _0024Dp)
+			foreach (List<BattleActorBase> item in _0024yO)
 			{
-				_0024ep = item.Count;
-				_0024KFA(_1, item);
+				_0024YO = item.Count;
+				_0024IFA(_1, item);
 			}
-			foreach (List<BattleActorBase> item2 in _0024Dp)
+			foreach (List<BattleActorBase> item2 in _0024yO)
 			{
-				_0024ep = item2.Count;
-				_0024lFA(_1, item2);
+				_0024YO = item2.Count;
+				_0024jFA(_1, item2);
 			}
 		}
 		finally
 		{
-			_0024ep = num;
+			_0024YO = num;
 		}
 	}
 
-	protected override int _0024SoC()
+	protected override int _0024PSC()
 	{
-		return _0024ep;
+		return _0024YO;
 	}
 
-	protected override void _0024YoC()
+	protected override void _0024vSC()
 	{
-		_0024OeA(_0024DeA(), EnumerableEmptyRefs.EmptyListInts);
-		foreach (List<BattleActorBase> item in _0024Dp)
+		_0024qEA(_0024BeA(), EnumerableEmptyRefs.EmptyListInts);
+		foreach (List<BattleActorBase> item in _0024yO)
 		{
 			if (item.Count != 0)
 			{
-				List<int> list = new List<int>(_0024eeA());
+				List<int> list = new List<int>(_0024ceA());
 				if (item.Count == 1 && m_conf.FuncParams.Count > 0 && m_conf.FuncParams.get_Item(0) > 0)
 				{
 					list.Add(m_conf.FuncParams.get_Item(0));
 				}
-				_0024OeA(EnumerableEmptyRefs.EmptyListInts, list, item);
+				_0024qEA(EnumerableEmptyRefs.EmptyListInts, list, item);
 			}
 		}
 	}
 
-	public void _0024VFA(BattleActorBase _1, BattleGrid _1, List<BattleGrid> _1, List<BattleActorBase> _1, out int _1, out int _1)
+	public void _0024tFA(BattleActorBase _1, BattleGrid _1, List<BattleGrid> _1, List<BattleActorBase> _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
-		List<List<BattleActorBase>> list = _0024wFA(_1, _1, _1);
-		int num = _0024ep;
+		List<List<BattleActorBase>> list = _0024TFA(_1, _1, _1);
+		int num = _0024YO;
 		try
 		{
 			foreach (List<BattleActorBase> item in list)
 			{
 				if (item.Contains(_1))
 				{
-					_0024ep = item.Count;
-					_0024HFA(_1, out var _2, out var _3);
+					_0024YO = item.Count;
+					_0024FFA(_1, out var _2, out var _3);
 					_1 += _2;
 					_1 += _3;
 				}
@@ -81,11 +81,11 @@ public class ActorSkillNonNormalWithTridentDamageShare(ConfigDataSkillInfo _1, I
 		}
 		finally
 		{
-			_0024ep = num;
+			_0024YO = num;
 		}
 	}
 
-	private List<List<BattleActorBase>> _0024wFA(BattleGrid _1, List<BattleGrid> _1, List<BattleActorBase> _1)
+	private List<List<BattleActorBase>> _0024TFA(BattleGrid _1, List<BattleGrid> _1, List<BattleActorBase> _1)
 	{
 		List<List<BattleActorBase>> list = new List<List<BattleActorBase>>
 		{
@@ -97,21 +97,21 @@ public class ActorSkillNonNormalWithTridentDamageShare(ConfigDataSkillInfo _1, I
 		{
 			return list;
 		}
-		Grid2D grid2D = _0024OOC(_1, null)._0024dH();
-		BattleDir? battleDir = _0024REA(_0024oOC(_1, null));
-		Grid2D? grid2D2 = (battleDir.HasValue ? battleDir.Value._0024Ff() : ((Grid2D?)null));
+		Grid2D grid2D = _0024ltC(_1, null)._0024DH();
+		BattleDir? battleDir = _0024PEA(_0024KtC(_1, null));
+		Grid2D? grid2D2 = (battleDir.HasValue ? battleDir.Value._0024gf() : ((Grid2D?)null));
 		if (!grid2D2.HasValue)
 		{
 			return list;
 		}
 		foreach (BattleGrid item in _1)
 		{
-			BattleActorChar battleActorChar = item._0024jH();
+			BattleActorChar battleActorChar = item._0024JH();
 			if (battleActorChar == null || !_1.Contains(battleActorChar))
 			{
 				continue;
 			}
-			Grid2D grid2D3 = Grid2D._0024dfb(item._0024dH(), grid2D);
+			Grid2D grid2D3 = Grid2D._0024Efb(item._0024DH(), grid2D);
 			int num = grid2D3.X * grid2D2.Value.X + grid2D3.Y * grid2D2.Value.Y;
 			int num2 = grid2D3.Y * grid2D2.Value.X - grid2D3.X * grid2D2.Value.Y;
 			if (num > 0)
@@ -126,10 +126,10 @@ public class ActorSkillNonNormalWithTridentDamageShare(ConfigDataSkillInfo _1, I
 		return list;
 	}
 
-	protected override void _0024noC(bool _1 = false)
+	protected override void _0024kSC(bool _1 = false)
 	{
-		base._0024noC(_1);
-		_0024Dp.Clear();
-		_0024ep = 0;
+		base._0024kSC(_1);
+		_0024yO.Clear();
+		_0024YO = 0;
 	}
 }

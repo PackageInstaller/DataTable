@@ -14,10 +14,10 @@ public sealed class CliqueChallengeDataSection : CliqueChallengeDataSectionBase,
 		ClearInitedData();
 		if (!(_1 is CliqueChallengeDataSectionNtf cliqueChallengeDataSectionNtf))
 		{
-			DebugUtility._0024Pdb("CliqueChallengeDataSection", "InitFromPB", "objData is not CliqueChallengeDataSectionNtf");
+			DebugUtility._0024rdb("CliqueChallengeDataSection", "InitFromPB", "objData is not CliqueChallengeDataSectionNtf");
 			return;
 		}
-		_0024jcb((ushort)cliqueChallengeDataSectionNtf.Version, (ushort)cliqueChallengeDataSectionNtf.Version);
+		_0024Kcb((ushort)cliqueChallengeDataSectionNtf.Version, (ushort)cliqueChallengeDataSectionNtf.Version);
 		Dictionary<CliqueChallengeCliqueType, int> dictionary = new Dictionary<CliqueChallengeCliqueType, int>();
 		foreach (KeyValuePair<int, int> alreadyPassNormalLevelInfo in cliqueChallengeDataSectionNtf.AlreadyPassNormalLevelInfos)
 		{
@@ -36,12 +36,12 @@ public sealed class CliqueChallengeDataSection : CliqueChallengeDataSectionBase,
 		Dictionary<int, CliqueChallengeEventInfo> dictionary4 = new Dictionary<int, CliqueChallengeEventInfo>();
 		foreach (KeyValuePair<int, ProCliqueChallengeEventInfo> levelId2Event in cliqueChallengeDataSectionNtf.LevelId2Events)
 		{
-			dictionary4.Add(levelId2Event.Key, PBTransformer._0024yyb(levelId2Event.Value));
+			dictionary4.Add(levelId2Event.Key, PBTransformer._0024DYb(levelId2Event.Value));
 		}
 		Dictionary<CliqueChallengeCliqueType, CliqueChallengeEntryInfo> dictionary5 = new Dictionary<CliqueChallengeCliqueType, CliqueChallengeEntryInfo>();
 		foreach (KeyValuePair<int, ProCliqueChallengeEntryInfo> entryInfo in cliqueChallengeDataSectionNtf.EntryInfos)
 		{
-			dictionary5.Add((CliqueChallengeCliqueType)entryInfo.Key, PBTransformer._0024CYb(entryInfo.Value));
+			dictionary5.Add((CliqueChallengeCliqueType)entryInfo.Key, PBTransformer._0024iYb(entryInfo.Value));
 		}
 		CliqueChallenge info = new CliqueChallenge.CliqueChallengeBuilder().BuildChallengeHighestScore(dictionary3).BuildLevelId2Events(dictionary4).BuildPassedChallengeLevelInfos(dictionary2)
 			.BuildPassedNormalLevelInfos(dictionary)
@@ -58,7 +58,7 @@ public sealed class CliqueChallengeDataSection : CliqueChallengeDataSectionBase,
 		m_info = info;
 		foreach (KeyValuePair<int, ProCliqueChallengeSparringMatchInfo> sparringMatchInfo in cliqueChallengeDataSectionNtf.SparringMatchInfos)
 		{
-			CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = PBTransformer._0024dYb(sparringMatchInfo.Value);
+			CliqueChallengeSparringMatchInfo cliqueChallengeSparringMatchInfo = PBTransformer._0024IYb(sparringMatchInfo.Value);
 			if (cliqueChallengeSparringMatchInfo != null)
 			{
 				m_sparringMatchInfos.set_Item(sparringMatchInfo.Key, cliqueChallengeSparringMatchInfo);
@@ -66,7 +66,7 @@ public sealed class CliqueChallengeDataSection : CliqueChallengeDataSectionBase,
 		}
 		foreach (KeyValuePair<int, ProCliqueChallengeSMatchChallengeInfo> sMatchChallengeInfo in cliqueChallengeDataSectionNtf.SMatchChallengeInfos)
 		{
-			CliqueChallengeSMatchChallengeInfo cliqueChallengeSMatchChallengeInfo = PBTransformer._0024eYb(sMatchChallengeInfo.Value);
+			CliqueChallengeSMatchChallengeInfo cliqueChallengeSMatchChallengeInfo = PBTransformer._0024JYb(sMatchChallengeInfo.Value);
 			if (cliqueChallengeSMatchChallengeInfo != null)
 			{
 				m_challengeSMatchInfos.set_Item(sMatchChallengeInfo.Key, cliqueChallengeSMatchChallengeInfo);
@@ -74,7 +74,7 @@ public sealed class CliqueChallengeDataSection : CliqueChallengeDataSectionBase,
 		}
 		foreach (KeyValuePair<int, ProCliqueChallengeCollectLimitOpenInfo> collectLimitOpen in cliqueChallengeDataSectionNtf.CollectLimitOpens)
 		{
-			CliqueChallengeCollectLimitOpenInfo cliqueChallengeCollectLimitOpenInfo = PBTransformer._0024FYb(collectLimitOpen.Value);
+			CliqueChallengeCollectLimitOpenInfo cliqueChallengeCollectLimitOpenInfo = PBTransformer._0024lYb(collectLimitOpen.Value);
 			if (cliqueChallengeCollectLimitOpenInfo != null)
 			{
 				CollectLimitOpenInfos.set_Item(cliqueChallengeCollectLimitOpenInfo.CliqueType, cliqueChallengeCollectLimitOpenInfo);

@@ -93,7 +93,7 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 
 	protected override void UpdateDataCache()
 	{
-		m_gameInfo = GameStaticVar.gamePlayer._0024GYD(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
 	}
 
 	protected override void InitAllUIControllers()
@@ -165,7 +165,7 @@ public sealed class SimulationGameReportUITask(string _1) : UITask("SimulationGa
 		{
 			m_entryId = uIIntentReturnable.GetStructParam<int>("EntryId");
 			m_oldFameId = uIIntentReturnable.GetStructParam<int>("OldFameId");
-			m_gameInfo = GameStaticVar.gamePlayer._0024GYD(m_entryId);
+			m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
 			m_operateInfo = uIIntentReturnable.GetClassParam<SimulationGameOperateInfo>("OperateInfo");
 		}
 	}

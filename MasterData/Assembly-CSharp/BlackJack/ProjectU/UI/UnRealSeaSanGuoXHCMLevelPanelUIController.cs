@@ -155,7 +155,7 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 			_ = _1.LevelIdList;
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1.LevelIdList.get_Item(1));
 			bool flag = configDataUnrealSeaLevelInfo2 != null && configDataUnrealSeaLevelInfo2.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Difficult;
-			if (!GameStaticVar.gamePlayer._0024WTD(_1.LevelIdList.get_Item(1)))
+			if (!GameStaticVar.gamePlayer._0024ozD(_1.LevelIdList.get_Item(1)))
 			{
 				m_starStateCtrl.SetToUIStateExtra("Normal");
 			}
@@ -275,7 +275,7 @@ public class UnRealSeaSanGuoXHCMLevelPanelUIController : UIControllerBase
 			}
 			if (configDataUnrealSeaLevelInfo != null)
 			{
-				flag = GameStaticVar.gamePlayer._0024WTD(_1);
+				flag = GameStaticVar.gamePlayer._0024ozD(_1);
 				m_energyValueText.text = (flag ? "0" : configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString());
 				m_energyGroup.SetActiveSafely(!flag);
 				num = ((_1 > 0 && UnRealSea3DBLZCUtil.IsPermanentSetting(_1)) ? configDataUnrealSeaLevelInfo.CommonFirstRewardDropId : configDataUnrealSeaLevelInfo.FirstRewardDropId);

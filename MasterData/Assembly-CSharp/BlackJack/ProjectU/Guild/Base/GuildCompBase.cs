@@ -9,7 +9,7 @@ public abstract class GuildCompBase : IGuildCompBase
 		m_owner = _1;
 	}
 
-	public IGuildCompOwner _0024DG()
+	public IGuildCompOwner _0024eG()
 	{
 		return m_owner;
 	}

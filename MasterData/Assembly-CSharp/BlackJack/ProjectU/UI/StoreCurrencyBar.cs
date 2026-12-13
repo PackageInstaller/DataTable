@@ -57,12 +57,12 @@ public class StoreCurrencyBar : UIControllerBase
 		{
 			m_voucherSlotCtrl = GameObjectUtility.AddControllerToGameObject<StoreVoucherCurrencySlot>(m_voucherSlot);
 		}
-		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024gJd(OnChange);
+		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024jod(OnChange);
 	}
 
 	public override void Clear()
 	{
-		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024GJd(OnChange);
+		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024Jod(OnChange);
 		base.Clear();
 	}
 

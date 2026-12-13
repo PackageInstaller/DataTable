@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class BossChallengeExDataSectionBase : DataSection
 {
-	private readonly Dictionary<int, bool> _0024Kqb = new Dictionary<int, bool>();
+	private readonly Dictionary<int, bool> _0024htb = new Dictionary<int, bool>();
 
 	protected Dictionary<int, BossChallengeExEntryInfo> m_entryInfos = new Dictionary<int, BossChallengeExEntryInfo>();
 
 	public Dictionary<ActorSign, BossChallengeExSignFormationInfo> SignFormationInfos = new Dictionary<ActorSign, BossChallengeExSignFormationInfo>();
 
-	public void _0024Fqc(int _1)
+	public void _0024AUc(int _1)
 	{
-		_0024Kqb.set_Item(_1, true);
+		_0024htb.set_Item(_1, true);
 	}
 
-	public bool _0024gqc(int _1)
+	public bool _0024bUc(int _1)
 	{
-		if (_0024Kqb.ContainsKey(_1))
+		if (_0024htb.ContainsKey(_1))
 		{
-			return _0024Kqb.get_Item(_1);
+			return _0024htb.get_Item(_1);
 		}
 		return false;
 	}
 
-	public void _0024Gqc(int _1)
+	public void _0024BUc(int _1)
 	{
-		if (_0024Kqb.ContainsKey(_1))
+		if (_0024htb.ContainsKey(_1))
 		{
-			_0024Kqb.set_Item(_1, false);
+			_0024htb.set_Item(_1, false);
 		}
 	}
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_BossChallengeEx;
 	}
@@ -45,7 +45,7 @@ public abstract class BossChallengeExDataSectionBase : DataSection
 		SignFormationInfos.Clear();
 	}
 
-	public BossChallengeExEntryInfo _0024hqc(int _1)
+	public BossChallengeExEntryInfo _0024cUc(int _1)
 	{
 		if (m_entryInfos.TryGetValue(_1, out var value))
 		{
@@ -54,14 +54,14 @@ public abstract class BossChallengeExDataSectionBase : DataSection
 		return null;
 	}
 
-	public IEnumerable<BossChallengeExEntryInfo> _0024Hqc()
+	public IEnumerable<BossChallengeExEntryInfo> _0024CUc()
 	{
 		return m_entryInfos.Values;
 	}
 
-	public void _0024iqc(BossChallengeExEntryInfo _1)
+	public void _0024dUc(BossChallengeExEntryInfo _1)
 	{
 		m_entryInfos.Add(_1.Id, _1);
-		_0024scd();
+		_0024uGd();
 	}
 }

@@ -112,7 +112,7 @@ public class BotGameMainEntry4PrepareStageUIController : UIControllerBase
 		m_bossName.SetTextSafely(configDataCharacterInfo.Name);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)configDataCharacterInfo.ActorSign);
 		m_bossProperty.SetSpriteSafely(AssetUtility.GetSprite(configDataActorSignInfo?.NormalSignIconPath));
-		DateTime dateTime = GameStaticVar.gamePlayer._0024wfD()._0024sfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024Tfb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		m_battleStartTip.SetActiveSafely(dateTime < currServerTime.AddDays(3.0) && dateTime > currServerTime);
 		m_mainState.SetToUIStateExtra("Show");
@@ -133,7 +133,7 @@ public class BotGameMainEntry4PrepareStageUIController : UIControllerBase
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024wfD()._0024sfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024Tfb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -149,7 +149,7 @@ public class BotGameMainEntry4PrepareStageUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
 			m_leftTimeHint.SetActiveSafely(_1: false);
 			if (m_switchState < 0)
 			{

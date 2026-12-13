@@ -41,7 +41,7 @@ public class GuideActionSignIn : GuideAction
 	{
 		ShowWorldUI(_1: false);
 		bool signInGuideLocalState = GuideConditionCanSignIn.GetSignInGuideLocalState(out var );
-		if (GameStaticVar.gamePlayer._0024cnD())
+		if (GameStaticVar.gamePlayer._0024ssD())
 		{
 			m_currentStep = SignInStep.Start;
 		}
@@ -61,7 +61,7 @@ public class GuideActionSignIn : GuideAction
 		switch (m_currentStep)
 		{
 		case SignInStep.Start:
-			if (GameStaticVar.gamePlayer._0024cnD())
+			if (GameStaticVar.gamePlayer._0024ssD())
 			{
 				SignUITask.StartTask(null, OnSignEnd);
 			}

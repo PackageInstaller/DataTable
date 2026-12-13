@@ -116,7 +116,7 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 		if (configDataArenaBattleInfo != null)
 		{
 			m_sceneMapImage.sprite = AssetUtility.GetSprite(configDataArenaBattleInfo.Image);
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataArenaBattleInfo.NameStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataArenaBattleInfo.NameStrKey);
 			m_winConditionText.text = configDataArenaBattleInfo.DefendWinCond;
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataArenaBattleInfo.BattleSceneId);
 			if (configDataBattleSceneInfo != null)
@@ -124,11 +124,11 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 				ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataBattleSceneInfo.DefendBatteAssistId);
 				if (configDataBattleAssistInfo != null)
 				{
-					m_scenePorpretyText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+					m_scenePorpretyText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 				}
 			}
 		}
-		UpdateRedPoint(GameStaticVar.gamePlayer._0024KBD());
+		UpdateRedPoint(GameStaticVar.gamePlayer._0024jGD());
 		m_isInit = true;
 		if (_1)
 		{
@@ -144,12 +144,12 @@ public class ArenaDefendMapItemUIController : UIControllerBase
 
 	public void UpdateRedPoint(ArenaPlayerInfo _1)
 	{
-		if (ArenaHelper._0024mDb(m_arenaDefensiveInfo.ArenaBattleId))
+		if (ArenaHelper._0024NDb(m_arenaDefensiveInfo.ArenaBattleId))
 		{
 			m_redMark1.SetActiveSafely(_1: true);
 			m_redMark1.SetActiveSafely(_1: false);
 		}
-		else if (ArenaHelper._0024LDb(_1, m_arenaDefensiveInfo.ArenaBattleId))
+		else if (ArenaHelper._0024nDb(_1, m_arenaDefensiveInfo.ArenaBattleId))
 		{
 			m_redMark1.SetActiveSafely(_1: false);
 			m_redMark2.SetActiveSafely(_1: true);

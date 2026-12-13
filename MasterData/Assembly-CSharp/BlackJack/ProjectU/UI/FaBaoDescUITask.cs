@@ -86,7 +86,7 @@ public class FaBaoDescUITask(string _1) : UITask(typeof(FaBaoDescUITask).Name)
 			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
 		}
 		m_mainCtrl.UpdatePanel();
-		FaBaoUtility.RecordCarryId(GameStaticVar.gamePlayer._0024cRd());
+		FaBaoUtility.RecordCarryId(GameStaticVar.gamePlayer._0024gwd());
 	}
 
 	private void OnCoveredButtonClick(UIControllerBase _1)

@@ -98,7 +98,7 @@ public class CharacterStarCrystalUIController : UIControllerBase
 	public void UpdateView(CharacterShowInfo _1, CharacterMode _1 = CharacterMode.MyCharacter)
 	{
 		m_showInfo = _1;
-		if (m_showInfo.m_info._0024qjd() == null || m_showInfo.m_info._0024qjd()._0024RGd() == null)
+		if (m_showInfo.m_info._0024tNd() == null || m_showInfo.m_info._0024tNd()._0024uld() == null)
 		{
 			Debug.LogError("in CharacterStarCrystalUIController, no  DivineWeapon !!!");
 			return;
@@ -118,7 +118,7 @@ public class CharacterStarCrystalUIController : UIControllerBase
 
 	private void ShowStarCrystal()
 	{
-		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = m_showInfo.m_info._0024qjd()._0024RGd().EnhanceGroupInfoDic;
+		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = m_showInfo.m_info._0024tNd()._0024uld().EnhanceGroupInfoDic;
 		int num = 0;
 		GameObject[] array = new GameObject[6] { m_slotDummy1, m_slotDummy2, m_slotDummy3, m_slotDummy4, m_slotDummy5, m_slotDummy6 };
 		m_starCryItems.Clear();
@@ -160,9 +160,9 @@ public class CharacterStarCrystalUIController : UIControllerBase
 		}
 		if (_1 != null)
 		{
-			Dictionary<int, int> dictionary = m_showInfo.m_info._0024hkC();
-			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = m_showInfo.m_info._0024rGd(_1.ID);
-			bool flag = m_showInfo.m_info._0024tGd(characterDivineWeaponEnhanceUnitInfo);
+			Dictionary<int, int> dictionary = m_showInfo.m_info._0024DOC();
+			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = m_showInfo.m_info._0024Tld(_1.ID);
+			bool flag = m_showInfo.m_info._0024Vld(characterDivineWeaponEnhanceUnitInfo);
 			int num = 0;
 			if (dictionary.ContainsKey(_1.ID))
 			{
@@ -200,12 +200,12 @@ public class CharacterStarCrystalUIController : UIControllerBase
 	private void ShowCenter()
 	{
 		m_centerUnitInfo = null;
-		if (m_showInfo.m_info._0024qjd()._0024RGd().EnhanceGroupInfoDic.TryGetValue(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, out var value) && value.Count > 0)
+		if (m_showInfo.m_info._0024tNd()._0024uld().EnhanceGroupInfoDic.TryGetValue(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, out var value) && value.Count > 0)
 		{
-			int num = m_showInfo.m_info._0024FJC();
+			int num = m_showInfo.m_info._0024coC();
 			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = value.get_Item(0);
-			m_centerUnitInfo = m_showInfo.m_info._0024rGd(configDataDivineWeaponEnhanceUnitInfo.ID);
-			bool flag = m_showInfo.m_info._0024FJC() > 0;
+			m_centerUnitInfo = m_showInfo.m_info._0024Tld(configDataDivineWeaponEnhanceUnitInfo.ID);
+			bool flag = m_showInfo.m_info._0024coC() > 0;
 			m_slotBig.SetToUIStateExtra(flag ? "Normal" : "Gray");
 			int num2 = ((num <= 0) ? 1 : num);
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = m_centerUnitInfo.GetLevelConf(num2);
@@ -213,10 +213,10 @@ public class CharacterStarCrystalUIController : UIControllerBase
 			m_soulImageGray.sprite = AssetUtility.GetSprite(levelConf.Icon);
 			m_valueText.text = UIUtility.GetChineseNumbers(num);
 			m_levelGroup.SetActiveSafely(num > 0);
-			string text = ConfigDataUtils._0024kGb(m_centerUnitInfo.Config.NameStrKey);
+			string text = ConfigDataUtils._0024MGb(m_centerUnitInfo.Config.NameStrKey);
 			if (num > 0)
 			{
-				text = ConfigDataUtils._0024kGb(m_centerUnitInfo.GetLevelConf(num).NameStrKey);
+				text = ConfigDataUtils._0024MGb(m_centerUnitInfo.GetLevelConf(num).NameStrKey);
 			}
 			m_centerSkillName.text = text;
 		}
@@ -224,7 +224,7 @@ public class CharacterStarCrystalUIController : UIControllerBase
 
 	private void ShowPropList()
 	{
-		Dictionary<PropertiesId, int> dictionary = m_showInfo.m_info._0024VHd();
+		Dictionary<PropertiesId, int> dictionary = m_showInfo.m_info._0024ymd();
 		UIUtility.SetGameObjectChildrenActive(m_propertyGroup, 0);
 		PropertiesId[] array = new PropertiesId[6]
 		{
@@ -251,7 +251,7 @@ public class CharacterStarCrystalUIController : UIControllerBase
 
 	private void UpdateAllStar()
 	{
-		int num = m_showInfo.m_info._0024ikC();
+		int num = m_showInfo.m_info._0024EOC();
 		m_textNum.text = num.ToString();
 		m_starAllGroup.SetActiveSafely(num != 0);
 	}

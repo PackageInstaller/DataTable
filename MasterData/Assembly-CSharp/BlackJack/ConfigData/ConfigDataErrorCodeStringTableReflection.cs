@@ -12,7 +12,7 @@ public static class ConfigDataErrorCodeStringTableReflection
 
 	static ConfigDataErrorCodeStringTableReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiRDb25maWdEYXRhRXJyb3JDb2RlU3RyaW5nVGFibGUucHJvdG8SFEJsYWNr\n            SmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJE\n            YXRhRGVmaW5lLnByb3RvIkMKHkNvbmZpZ0RhdGFFcnJvckNvZGVTdHJpbmdU\n            YWJsZRIKCgJJRBgCIAEoBRIVCg1Db250ZW50U3RyS2V5GAMgASgJYgZwcm90\n            bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiRDb25maWdEYXRhRXJyb3JDb2RlU3RyaW5nVGFibGUucHJvdG8SFEJsYWNr\r\n            SmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJE\r\n            YXRhRGVmaW5lLnByb3RvIkMKHkNvbmZpZ0RhdGFFcnJvckNvZGVTdHJpbmdU\r\n            YWJsZRIKCgJJRBgCIAEoBRIVCg1Db250ZW50U3RyS2V5GAMgASgJYgZwcm90\r\n            bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

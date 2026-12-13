@@ -24,8 +24,8 @@ public class WaitOtherPlayerLoadOk : IEnumerator, IDisposable
 	{
 		m_IsOk = false;
 		m_startWaitTime = Time.realtimeSinceStartup;
-		_0024UNd();
-		_0024VNd();
+		_0024Ysd();
+		_0024Zsd();
 	}
 
 	public virtual void Dispose()
@@ -33,7 +33,7 @@ public class WaitOtherPlayerLoadOk : IEnumerator, IDisposable
 		if (!m_hasDisposed)
 		{
 			m_hasDisposed = true;
-			_0024vNd();
+			_0024zsd();
 		}
 	}
 
@@ -56,52 +56,52 @@ public class WaitOtherPlayerLoadOk : IEnumerator, IDisposable
 		}
 		if (m_isWaitingAck && Time.realtimeSinceStartup - m_lastSendTime > 5f)
 		{
-			_0024VNd();
+			_0024Zsd();
 		}
 		return true;
 	}
 
-	protected virtual void _0024UNd()
+	protected virtual void _0024Ysd()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Battle_OnAllPlayerGetReady, () =>
+		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_OnAllPlayerGetReady, () =>
 		{
 			m_IsOk = true;
 			Debug.Log("[WaitOtherPlayerLoadOk]收到后端通知都已准备好");
 		});
 		GameStaticVar.playerContext.EventOnBattleCommandCommitAck += (IRawBattleCommand rawBattleCommand, int num) =>
 		{
-			if (rawBattleCommand._0024ndd() == BattleCommandType.GetReady && rawBattleCommand._0024Mdd() == BattleStaticVar.hostTeamControllerId)
+			if (rawBattleCommand._0024pHd() == BattleCommandType.GetReady && rawBattleCommand._0024OHd() == BattleStaticVar.hostTeamControllerId)
 			{
 				m_isWaitingAck = false;
 			}
 		};
 	}
 
-	protected virtual void _0024vNd()
+	protected virtual void _0024zsd()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Battle_OnAllPlayerGetReady, () =>
+		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_OnAllPlayerGetReady, () =>
 		{
 			m_IsOk = true;
 			Debug.Log("[WaitOtherPlayerLoadOk]收到后端通知都已准备好");
 		});
 		GameStaticVar.playerContext.EventOnBattleCommandCommitAck -= (IRawBattleCommand rawBattleCommand, int num) =>
 		{
-			if (rawBattleCommand._0024ndd() == BattleCommandType.GetReady && rawBattleCommand._0024Mdd() == BattleStaticVar.hostTeamControllerId)
+			if (rawBattleCommand._0024pHd() == BattleCommandType.GetReady && rawBattleCommand._0024OHd() == BattleStaticVar.hostTeamControllerId)
 			{
 				m_isWaitingAck = false;
 			}
 		};
 	}
 
-	protected virtual void _0024VNd()
+	protected virtual void _0024Zsd()
 	{
-		if (_0024Nub())
+		if (_0024sub())
 		{
 			m_IsOk = true;
 			Debug.Log("[WaitOtherPlayerLoadOk]已准备好");
 			return;
 		}
-		if (_0024nub())
+		if (_0024Rub())
 		{
 			Debug.Log("[WaitOtherPlayerLoadOk]我观众已准备好，等待通知");
 			return;
@@ -109,20 +109,20 @@ public class WaitOtherPlayerLoadOk : IEnumerator, IDisposable
 		m_lastSendTime = Time.realtimeSinceStartup;
 		m_isWaitingAck = true;
 		RawBattleCommandGetReady rawBattleCommandGetReady = new RawBattleCommandGetReady(BattleStaticVar.hostTeamControllerId, 0L);
-		new BattleCommandCommitReqNetTask(GameStaticVar.gamePlayer._0024Rfd(), rawBattleCommandGetReady).Start();
+		new BattleCommandCommitReqNetTask(GameStaticVar.gamePlayer._0024TJd(), rawBattleCommandGetReady).Start();
 		Debug.Log("[WaitOtherPlayerLoadOk]通知后端已准备好");
 	}
 
-	private bool _0024nub()
+	private bool _0024Rub()
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle == null)
 		{
 			return false;
 		}
-		string text = GameStaticVar.gamePlayer._0024PeD();
-		FormationPlayerInfo formationPlayerInfo = mainBattle._0024sSC(ControllerId.ControllerId_AttackPlayer0);
-		FormationPlayerInfo formationPlayerInfo2 = mainBattle._0024sSC(ControllerId.ControllerId_DefendPlayer0);
+		string text = GameStaticVar.gamePlayer._0024ojD();
+		FormationPlayerInfo formationPlayerInfo = mainBattle._0024UxC(ControllerId.ControllerId_AttackPlayer0);
+		FormationPlayerInfo formationPlayerInfo2 = mainBattle._0024UxC(ControllerId.ControllerId_DefendPlayer0);
 		if (text != formationPlayerInfo.UserId)
 		{
 			return text != formationPlayerInfo2.UserId;
@@ -130,18 +130,18 @@ public class WaitOtherPlayerLoadOk : IEnumerator, IDisposable
 		return false;
 	}
 
-	private bool _0024Nub()
+	private bool _0024sub()
 	{
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
 		if (mainBattle == null)
 		{
 			return false;
 		}
-		if (mainBattle._0024sXA())
+		if (mainBattle._0024TXA())
 		{
 			return true;
 		}
-		List<ControllerId> list = mainBattle._0024SXA();
+		List<ControllerId> list = mainBattle._0024uXA();
 		if (list == null || list.Count == 0)
 		{
 			return true;
@@ -153,7 +153,7 @@ public class WaitOtherPlayerLoadOk : IEnumerator, IDisposable
 		}
 		foreach (ControllerId item in list)
 		{
-			if (!replay._0024ANb(BattleCommandType.GetReady, item))
+			if (!replay._0024eNb(BattleCommandType.GetReady, item))
 			{
 				return false;
 			}
@@ -161,15 +161,15 @@ public class WaitOtherPlayerLoadOk : IEnumerator, IDisposable
 		return true;
 	}
 
-	private void _0024oub()
+	private void _0024Sub()
 	{
 		m_IsOk = true;
 		Debug.Log("[WaitOtherPlayerLoadOk]收到后端通知都已准备好");
 	}
 
-	private void _0024Oub(IRawBattleCommand _1, int _1)
+	private void _0024tub(IRawBattleCommand _1, int _1)
 	{
-		if (_1._0024ndd() == BattleCommandType.GetReady && _1._0024Mdd() == BattleStaticVar.hostTeamControllerId)
+		if (_1._0024pHd() == BattleCommandType.GetReady && _1._0024OHd() == BattleStaticVar.hostTeamControllerId)
 		{
 			m_isWaitingAck = false;
 		}

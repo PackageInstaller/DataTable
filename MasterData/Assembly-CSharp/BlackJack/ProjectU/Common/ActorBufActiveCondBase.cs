@@ -20,15 +20,15 @@ public abstract class ActorBufActiveCondBase : IComparable<ActorBufActiveCondBas
 		return _0024Vj() - _1._0024Vj();
 	}
 
-	public abstract bool _0024iFC(ActorBufBase _1);
+	public abstract bool _0024EkC(ActorBufBase _1);
 
-	public virtual void _0024jFC(ActorBufBase _1)
+	public virtual void _0024FkC(ActorBufBase _1)
 	{
 	}
 
 	public bool _0024vj(ActorBufBase _1)
 	{
-		if (!_0024iFC(_1))
+		if (!_0024EkC(_1))
 		{
 			return Inverse;
 		}
@@ -52,14 +52,14 @@ public abstract class ActorBufActiveCondBase : IComparable<ActorBufActiveCondBas
 		{
 			return null;
 		}
-		if (_1._0024al() != actorSkillBase._0024boC())
+		if (_1._0024al() != actorSkillBase._0024ysC())
 		{
-			return actorSkillBase._0024boC();
+			return actorSkillBase._0024ysC();
 		}
-		if (actorSkillBase._0024ZeA().Count == 0)
+		if (actorSkillBase._0024XeA().Count == 0)
 		{
 			return null;
 		}
-		return actorSkillBase._0024ZeA().First();
+		return actorSkillBase._0024XeA().First();
 	}
 }

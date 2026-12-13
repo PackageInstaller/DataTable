@@ -37,9 +37,9 @@ public class HotSpringGameHeartUI : UIControllerBase
 		{
 			if (!m_hasClicked)
 			{
-				ClickLikeBubbleCommand clickLikeBubbleCommand = m_gameInstance._0024Dsc<ClickLikeBubbleCommand>();
+				ClickLikeBubbleCommand clickLikeBubbleCommand = m_gameInstance._0024Zwc<ClickLikeBubbleCommand>();
 				clickLikeBubbleCommand.m_bubbleId = m_instanceId;
-				m_gameInstance._0024Fsc(clickLikeBubbleCommand);
+				m_gameInstance._0024BWc(clickLikeBubbleCommand);
 			}
 		});
 	}
@@ -49,7 +49,7 @@ public class HotSpringGameHeartUI : UIControllerBase
 		m_instanceId = _1;
 		m_gameInstance = _1;
 		m_hasClicked = false;
-		LikeBubbleData likeBubbleData = m_gameInstance._0024Ssc(_1);
+		LikeBubbleData likeBubbleData = m_gameInstance._0024OWc(_1);
 		if (likeBubbleData == null)
 		{
 			Debug.LogError($"HotSpringGameHeartUI Init error bubbleData==null instanceId:{_1}");

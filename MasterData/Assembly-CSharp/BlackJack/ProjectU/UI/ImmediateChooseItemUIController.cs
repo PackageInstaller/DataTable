@@ -58,25 +58,25 @@ public class ImmediateChooseItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = m_actor._0024mGd();
+		ConfigDataCharacterInfo configDataCharacterInfo = m_actor._0024Old();
 		m_iconImage.sprite = AssetUtility.GetSprite(m_bagItem.ItemConfig.ItemIcon);
-		m_text.text = ConfigDataUtils._0024kGb(m_bagItem.ItemConfig.ItemNameStrKey);
-		m_currentHaveText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip9), m_bagItem.m_count);
-		bool flag = m_configDataSJInfo.IsSpecificForCharacter(m_actor._0024QeC());
-		bool flag2 = m_configDataSJInfo.IsSpecificForActorSign(m_actor._0024gbC());
+		m_text.text = ConfigDataUtils._0024MGb(m_bagItem.ItemConfig.ItemNameStrKey);
+		m_currentHaveText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip9), m_bagItem.m_count);
+		bool flag = m_configDataSJInfo.IsSpecificForCharacter(m_actor._0024MIC());
+		bool flag2 = m_configDataSJInfo.IsSpecificForActorSign(m_actor._0024cFC());
 		m_heroName.SetActiveSafely(flag | flag2);
 		if (flag)
 		{
-			m_heroText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			m_heroText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		}
 		else if (flag2)
 		{
-			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_actor._0024gbC());
-			m_heroText.text = ConfigDataUtils._0024kGb(configDataActorSignInfo.NameStrKey) + ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeSign);
+			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_actor._0024cFC());
+			m_heroText.text = ConfigDataUtils._0024MGb(configDataActorSignInfo.NameStrKey) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeSign);
 		}
 		m_shieldButton.SetActiveSafely(_1: false);
 		m_checkButton.SetActiveSafely(_1: false);
-		if (GameStaticVar.gamePlayer._0024khD(m_actor._0024QeC(), m_bagItem.m_itemId, out var ) ||  == 3024)
+		if (GameStaticVar.gamePlayer._0024aMD(m_actor._0024MIC(), m_bagItem.m_itemId, out var ) ||  == 3024)
 		{
 			m_checkButton.SetActiveSafely(m_bagItem.m_count == 0);
 			m_shieldButton.SetActiveSafely(m_bagItem.m_count > 0);

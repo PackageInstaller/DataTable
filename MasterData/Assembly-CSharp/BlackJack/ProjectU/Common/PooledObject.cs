@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface PooledObject
 {
-	void _0024RMC();
+	void _0024orC();
 }

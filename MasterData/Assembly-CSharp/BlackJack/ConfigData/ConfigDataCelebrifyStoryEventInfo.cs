@@ -245,7 +245,7 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 	}
 
-	public string EventDesc => ConfigDataUtils._0024kGb(EventDescStrKey);
+	public string EventDesc => ConfigDataUtils._0024MGb(EventDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -260,7 +260,7 @@ public sealed class ConfigDataCelebrifyStoryEventInfo : IMessage<ConfigDataCeleb
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	public static void RegistInfo(ConfigDataCelebrifyStoryEventInfo _1)
 	{

@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameChampionRedisInfo : BotGameChampionPlayerInfo
 {
 	[CompilerGenerated]
-	private int _0024hbA;
+	private int _0024kbA;
 
 	[CompilerGenerated]
-	private List<CharSimplestInfo> _0024HbA;
+	private List<CharSimplestInfo> _0024KbA;
 
 	[CompilerGenerated]
-	private List<BotGameJoinModeInfo> _0024ibA;
+	private List<BotGameJoinModeInfo> _0024lbA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024hbA;
+			return _0024kbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hbA = value;
+			_0024kbA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class BotGameChampionRedisInfo : BotGameChampionPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HbA;
+			return _0024KbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HbA = value;
+			_0024KbA = value;
 		}
 	}
 
@@ -47,16 +47,16 @@ public class BotGameChampionRedisInfo : BotGameChampionPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ibA;
+			return _0024lbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ibA = value;
+			_0024lbA = value;
 		}
 	}
 
-	public bool _0024Vfb()
+	public bool _0024xfb()
 	{
 		if (FormationPosInfos != null)
 		{
@@ -65,11 +65,11 @@ public class BotGameChampionRedisInfo : BotGameChampionPlayerInfo
 		return false;
 	}
 
-	public bool _0024wfb()
+	public bool _0024Xfb()
 	{
 		if (BattleDisplayInfo != null)
 		{
-			return BattleDisplayInfo._0024Pfb();
+			return BattleDisplayInfo._0024rfb();
 		}
 		return false;
 	}

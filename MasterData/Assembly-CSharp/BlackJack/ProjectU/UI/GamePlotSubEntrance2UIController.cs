@@ -72,7 +72,7 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 			float num = Mathf.Clamp01((float)cataLogReward.Percent / 100f);
 			UpdateSplitBarPosition(image, num);
 			CommonLogicUtil.ConvertDropIdToBagItemBase(cataLogReward.DropId, out var _);
-			bool flag = GameStaticVar.gamePlayer._0024NXd(_1) >= cataLogReward.Percent;
+			bool flag = GameStaticVar.gamePlayer._0024XcD(_1) >= cataLogReward.Percent;
 			if (CurrentProgress >= num)
 			{
 				if (!flag && (catalogRewardInfo == null || cataLogReward.Percent > catalogRewardInfo.Percent))
@@ -154,7 +154,7 @@ internal class GamePlotSubEntrance2UIController : GamePlotSubEntranceUIControlle
 		{
 			return new List<(BagItemWithGotState, string)>(0);
 		}
-		int num = GameStaticVar.gamePlayer._0024NXd(CatalogInfoId);
+		int num = GameStaticVar.gamePlayer._0024XcD(CatalogInfoId);
 		List<(BagItemWithGotState, string)> list = new List<(BagItemWithGotState, string)>();
 		foreach (CatalogRewardInfo cataLogReward in m_catalogInfo.CataLogRewards)
 		{

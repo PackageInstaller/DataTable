@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompMission : GamePlayerCompMissionBase, IGamePlayerCompMission, IGamePlayerCompMissionBase, IGamePlayerMissionBase, IGamePlayerComp, IGamePlayerMission
 {
-	private IGamePlayerCompBag _0024xBb;
+	private IGamePlayerCompBag _0024TDb;
 
 	public GamePlayerCompMission(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -20,11 +20,11 @@ public class GamePlayerCompMission : GamePlayerCompMissionBase, IGamePlayerCompM
 		{
 			return false;
 		}
-		_0024xBb = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
+		_0024TDb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public override GameFunctionType _0024Qtd(MissionType _1)
+	public override GameFunctionType _0024Ayd(MissionType _1)
 	{
 		GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_None;
 		switch (_1)
@@ -36,80 +36,80 @@ public class GamePlayerCompMission : GamePlayerCompMissionBase, IGamePlayerCompM
 		case MissionType.MissionType_ShilipoGame:
 			return GameFunctionType.GameFunctionType_ShilipoMiniGame;
 		default:
-			return base._0024Qtd(_1);
+			return base._0024Ayd(_1);
 		}
 	}
 
-	public DateTime _0024rtd()
+	public DateTime _0024byd()
 	{
-		return m_dcBase._0024Xve();
+		return m_dcBase._0024gcE();
 	}
 
-	public void _0024Rtd(int _1)
+	public void _0024Byd(int _1)
 	{
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(_1);
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			_0024tbe(iLBGamePlayerProcessingMissionBase, null);
+			_0024fHe(iLBGamePlayerProcessingMissionBase, null);
 		}
 	}
 
-	public void _0024std(int _1, int _1, List<BagItem> _1)
+	public void _0024cyd(int _1, int _1, List<BagItem> _1)
 	{
-		_0024vbe(_1, _1);
-		_0024xBb._0024LOd(_1);
+		_0024hHe(_1, _1);
+		_0024TDb._0024Ptd(_1);
 	}
 
-	public bool _0024Std(int _1, int _1)
+	public bool _0024Cyd(int _1, int _1)
 	{
-		return m_dcBase._0024Tve(_1, _1);
+		return m_dcBase._0024ccE(_1, _1);
 	}
 
-	public void _0024ttd(int _1, int _1, List<BagItem> _1)
+	public void _0024dyd(int _1, int _1, List<BagItem> _1)
 	{
-		_0024xBb._0024LOd(_1);
-		_0024bYB(_1, _1);
+		_0024TDb._0024Ptd(_1);
+		_0024abc(_1, _1);
 	}
 
-	public void _0024Ttd(MissionType _1, List<int> _1)
+	public void _0024Dyd(MissionType _1, List<int> _1)
 	{
 		foreach (int item in _1)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024URD(item);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = _0024mxD(item);
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
-				_0024tbe(iLBGamePlayerProcessingMissionBase, null);
+				_0024fHe(iLBGamePlayerProcessingMissionBase, null);
 			}
 		}
 	}
 
-	public void _0024utd(int _1, bool _1, List<BagItem> _1)
+	public void _0024eyd(int _1, bool _1, List<BagItem> _1)
 	{
-		_0024zyB(_1, _1);
-		_0024xBb._0024LOd(_1);
+		_0024yAc(_1, _1);
+		_0024TDb._0024Ptd(_1);
 	}
 
-	public int _0024Utd()
+	public int _0024Eyd()
 	{
-		return m_dcBase._0024BVe();
+		return m_dcBase._0024kcE();
 	}
 
-	public void _0024vtd(bool _1, List<BagItem> _1)
+	public void _0024fyd(bool _1, List<BagItem> _1)
 	{
 		if (_1)
 		{
-			int lostDayCount = m_compBasicCtxBase._0024BED().LostDayCount;
+			int lostDayCount = m_compBasicCtxBase._0024aJD().LostDayCount;
 			ConfigDataLostRewardRetrievalInfo configDataLostRewardRetrievalInfo = ConfigDataLoader.Instance.GetConfigDataLostRewardRetrievalInfo(lostDayCount);
-			m_compBasicCtxBase._0024FDD(CurrencyType.CurrencyType_Crystal, -1 * configDataLostRewardRetrievalInfo.PayCount, GameFunctionType.GameFunctionType_LostRewardRetrieval);
+			m_compBasicCtxBase._0024eID(CurrencyType.CurrencyType_Crystal, -1 * configDataLostRewardRetrievalInfo.PayCount, GameFunctionType.GameFunctionType_LostRewardRetrieval);
 		}
-		m_compBasicCtxBase._0024XeD(_1);
-		_0024xBb._0024LOd(_1, GameFunctionType.GameFunctionType_LostRewardRetrieval);
+		m_compBasicCtxBase._0024wjD(_1);
+		_0024TDb._0024Ptd(_1, GameFunctionType.GameFunctionType_LostRewardRetrieval);
 	}
 
-	public IEnumerable<int> _0024Vtd(bool _1)
+	public IEnumerable<int> _0024Fyd(bool _1)
 	{
 		List<int> list = new List<int>();
-		int lostDayCount = m_compBasicCtxBase._0024BED().LostDayCount;
+		int lostDayCount = m_compBasicCtxBase._0024aJD().LostDayCount;
 		ConfigDataLostRewardRetrievalInfo configDataLostRewardRetrievalInfo = ConfigDataLoader.Instance.GetConfigDataLostRewardRetrievalInfo(lostDayCount);
 		if (configDataLostRewardRetrievalInfo == null)
 		{
@@ -119,31 +119,31 @@ public class GamePlayerCompMission : GamePlayerCompMissionBase, IGamePlayerCompM
 		list.Add(item);
 		if (!_1)
 		{
-			list.Add(_0024gYB(lostDayCount));
+			list.Add(_0024fbc(lostDayCount));
 		}
 		return list;
 	}
 
-	public int _0024wtd()
+	public int _0024gyd()
 	{
-		return m_dcBase._0024EVe();
+		return m_dcBase._0024ncE();
 	}
 
-	public bool _0024Wtd(int _1)
+	public bool _0024Gyd(int _1)
 	{
-		return m_dcBase._0024gVe(_1);
+		return m_dcBase._0024OcE(_1);
 	}
 
-	public void _0024xtd(List<int> _1, List<BagItem> _1)
+	public void _0024hyd(List<int> _1, List<BagItem> _1)
 	{
-		_0024xBb._0024LOd(_1);
+		_0024TDb._0024Ptd(_1);
 		if (_1 == null)
 		{
 			return;
 		}
 		foreach (int item in _1)
 		{
-			m_dcBase._0024GVe(item);
+			m_dcBase._0024pcE(item);
 		}
 	}
 }

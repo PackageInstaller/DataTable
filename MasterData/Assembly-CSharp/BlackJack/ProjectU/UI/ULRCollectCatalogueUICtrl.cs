@@ -140,8 +140,8 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 	public void RefreshItem()
 	{
 		int  = 0;
-		bool flag = (m_isActivity ? GameStaticVar.gamePlayer._0024yTD(m_activityId, m_catalogueId, out ) : GameStaticVar.gamePlayer._0024YTD(m_activityId, m_catalogueId, out ));
-		bool flag2 = GameStaticVar.gamePlayer._0024xTD(m_catalogueId);
+		bool flag = (m_isActivity ? GameStaticVar.gamePlayer._0024PzD(m_activityId, m_catalogueId, out ) : GameStaticVar.gamePlayer._0024qzD(m_activityId, m_catalogueId, out ));
+		bool flag2 = GameStaticVar.gamePlayer._0024OzD(m_catalogueId);
 		CommonUIStateController bookStateCtrl = m_bookStateCtrl;
 		string text;
 		if (flag)
@@ -176,7 +176,7 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 			}
 			return;
 		}
-		m_dialogueGoButtonRedMark.SetActiveSafely(GameStaticVar.gamePlayer._0024xTD(m_catalogueId));
+		m_dialogueGoButtonRedMark.SetActiveSafely(GameStaticVar.gamePlayer._0024OzD(m_catalogueId));
 	}
 
 	public void UpdateLevelList()
@@ -205,7 +205,7 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 		{
 			m_dialogueDetailRoot.SetActiveSafely(_1: true);
 			m_dialogueDescText.SetTextSafely(configDataUnrealSeaInfo.Scenario);
-			m_dialogueGoButtonRedMark.SetActiveSafely(!GameStaticVar.gamePlayer._0024xTD(m_catalogueId));
+			m_dialogueGoButtonRedMark.SetActiveSafely(!GameStaticVar.gamePlayer._0024OzD(m_catalogueId));
 		}
 	}
 

@@ -142,12 +142,12 @@ public class OPATPanelParentUIController : MonoBehaviour
 		{
 			Transform child = transform.GetChild(i);
 			OPATPanelBaseUIController oPATPanelBaseUIController = ((null != child) ? child.GetComponent<OPATPanelBaseUIController>() : null);
-			if (null != oPATPanelBaseUIController && oPATPanelBaseUIController.ActivityInstanceId == _1._0024DCe())
+			if (null != oPATPanelBaseUIController && oPATPanelBaseUIController.ActivityInstanceId == _1._0024PIe())
 			{
 				return oPATPanelBaseUIController;
 			}
 		}
-		string advertisingImage = _1._0024ECe().AdvertisingImage;
+		string advertisingImage = _1._0024QIe().AdvertisingImage;
 		if (((_1 && _1 != null) & flag) && !string.IsNullOrEmpty(advertisingImage))
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(advertisingImage);

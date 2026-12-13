@@ -45,16 +45,16 @@ public class ActorBufActiveCondTriggerStage : ActorBufActiveCondWithActionCtx
 		_0024Yh = (BattleStageType)_1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
 		BattleActorChar battleActorChar = _1._0024al();
 		if (BattleStageType.BattleStageType_CampStart == _0024Yh)
 		{
-			BattleCamp battleCamp = battleActorChar._0024KbC()._0024QHA();
+			BattleCamp battleCamp = battleActorChar._0024GFC()._0024NHA();
 			if (_0024tj().CurStage == BattleActionStage.AttackCampStart)
 			{
 				return battleCamp == BattleCamp.Attack;

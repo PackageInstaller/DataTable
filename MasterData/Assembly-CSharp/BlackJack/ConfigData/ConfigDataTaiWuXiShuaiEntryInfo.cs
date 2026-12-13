@@ -393,7 +393,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 	}
 
-	public string OpenConditionDesc => ConfigDataUtils._0024kGb(OpenConditionDescStrKey);
+	public string OpenConditionDesc => ConfigDataUtils._0024MGb(OpenConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string HandbookButtonUnlockConditionDescStrKey
@@ -408,7 +408,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 	}
 
-	public string HandbookButtonUnlockConditionDesc => ConfigDataUtils._0024kGb(HandbookButtonUnlockConditionDescStrKey);
+	public string HandbookButtonUnlockConditionDesc => ConfigDataUtils._0024MGb(HandbookButtonUnlockConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string CricketJarButtonUnlockConditionDescStrKey
@@ -423,7 +423,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 	}
 
-	public string CricketJarButtonUnlockConditionDesc => ConfigDataUtils._0024kGb(CricketJarButtonUnlockConditionDescStrKey);
+	public string CricketJarButtonUnlockConditionDesc => ConfigDataUtils._0024MGb(CricketJarButtonUnlockConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiEntryInfo()

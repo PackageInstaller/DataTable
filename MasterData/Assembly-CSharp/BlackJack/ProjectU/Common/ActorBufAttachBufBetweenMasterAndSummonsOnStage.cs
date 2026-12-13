@@ -15,17 +15,17 @@ public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, Conf
 			_0024DH = _1;
 		}
 
-		public override void _0024vFC()
+		public override void _0024RkC()
 		{
 			_0024DH._0024Gk();
 			List<BattleActorBase> list = new List<BattleActorBase>();
 			HashSet<BattleActorBase> hashSet = new HashSet<BattleActorBase>();
 			foreach (Grid2D item in _0024DH._0024CH)
 			{
-				BattleGrid battleGrid = _0024DH._0024El()._0024rad(item);
+				BattleGrid battleGrid = _0024DH._0024El()._0024tEd(item);
 				if (battleGrid != null)
 				{
-					BattleActorChar battleActorChar = battleGrid._0024jH();
+					BattleActorChar battleActorChar = battleGrid._0024JH();
 					if (battleActorChar != null && hashSet.Add(battleActorChar))
 					{
 						list.Add(battleActorChar);
@@ -44,28 +44,28 @@ public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, Conf
 
 	private readonly HashSet<Grid2D> _0024dH = new HashSet<Grid2D>();
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBetweenMasterAndSummons(this);
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		return _0024BH.Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		this._0024Op(_0024kk(), _0024BH, false, false);
-		base._0024LFC();
+		base._0024ikC();
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
@@ -79,12 +79,12 @@ public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, Conf
 		BattleActorChar battleActorChar = m_owner.Master;
 		if (battleActorChar == null && m_owner.MasterID > 0)
 		{
-			battleActorChar = _0024El()._0024RYC(m_owner.MasterID) as BattleActorChar;
+			battleActorChar = _0024El()._0024Tdd(m_owner.MasterID) as BattleActorChar;
 		}
 		_0024hk(battleActorChar);
-		foreach (BattleActorChar item in _0024El()._0024NqC())
+		foreach (BattleActorChar item in _0024El()._0024qUC())
 		{
-			if (item != null && item.MasterID == m_owner._0024EbC())
+			if (item != null && item.MasterID == m_owner._0024AFC())
 			{
 				_0024hk(item);
 			}
@@ -93,12 +93,12 @@ public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, Conf
 
 	private void _0024hk(BattleActorChar _1)
 	{
-		if (_1 == null || _1._0024QbC() || _1._0024sEC() || !_0024Hk(_1))
+		if (_1 == null || _1._0024MFC() || _1._0024ojC() || !_0024Hk(_1))
 		{
 			return;
 		}
-		Grid2D grid2D = m_owner._0024pbC();
-		Grid2D grid2D2 = _1._0024pbC();
+		Grid2D grid2D = m_owner._0024lFC();
+		Grid2D grid2D2 = _1._0024lFC();
 		int num = ((grid2D.X < grid2D2.X) ? grid2D.X : grid2D2.X);
 		int num2 = ((grid2D.X >= grid2D2.X) ? grid2D.X : grid2D2.X);
 		int num3 = ((grid2D.Y < grid2D2.Y) ? grid2D.Y : grid2D2.Y);
@@ -124,7 +124,7 @@ public sealed class ActorBufAttachBufBetweenMasterAndSummonsOnStage(int _1, Conf
 
 	private bool _0024Hk(BattleActorChar _1)
 	{
-		return _1._0024QBC(_0024wK())?._0024CgC() ?? false;
+		return _1._0024mgC(_0024wK())?._0024zkC() ?? false;
 	}
 
 	private void _0024ik(Grid2D _1)

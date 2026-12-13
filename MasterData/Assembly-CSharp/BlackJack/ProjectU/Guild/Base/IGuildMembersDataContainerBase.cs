@@ -5,41 +5,41 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildMembersDataContainerBase
 {
-	void _0024eYc(GuildMemberInfo _1);
+	void _0024adC(GuildMemberInfo _1);
 
-	void _0024EYc(string _1);
+	void _0024AdC(string _1);
 
-	List<GuildMemberInfo> _0024fYc();
+	List<GuildMemberInfo> _0024bdC();
 
-	GuildMemberInfo _0024FYc(string _1);
+	GuildMemberInfo _0024BdC(string _1);
 
-	List<string> _0024gYc();
+	List<string> _0024cdC();
 
-	void _0024GYc(string _1);
+	void _0024CdC(string _1);
 
-	void _0024hYc(string _1);
+	void _0024ddC(string _1);
 
-	void _0024HYc();
+	void _0024DdC();
 
-	void _0024iYc(string _1, int _1);
+	void _0024edC(string _1, int _1);
 
-	void _0024IYc(string _1, GuildTitle _1);
+	void _0024EdC(string _1, GuildTitle _1);
 
-	void _0024jYc(string _1, UserSummary _1);
+	void _0024fdC(string _1, UserSummary _1);
 
-	void _0024JYc(string _1, bool _1);
+	void _0024FdC(string _1, bool _1);
 
-	void _0024kYc(string _1, int _1);
+	void _0024gdC(string _1, int _1);
 
-	void _0024KYc(string _1);
+	void _0024GdC(string _1);
 
-	void _0024lYc();
+	void _0024hdC();
 
-	void _0024LYc();
+	void _0024HdC();
 
-	void _0024mYc();
+	void _0024idC();
 
-	void _0024MYc();
+	void _0024IdC();
 
-	void _0024nYc(string _1);
+	void _0024jdC(string _1);
 }

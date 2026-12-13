@@ -63,9 +63,9 @@ public class BadgeDescUIController : UIControllerBase
 		if (_1 != null)
 		{
 			UIUtility.SetPlayerBadge(m_badgeDummy, _1.ID);
-			m_bigTitleText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-			m_descText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
-			m_sourceText.text = ConfigDataUtils._0024kGb(_1.SourceStrKey);
+			m_bigTitleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+			m_sourceText.text = ConfigDataUtils._0024MGb(_1.SourceStrKey);
 			if (_1 != DateTime.MinValue)
 			{
 				m_dateText.SetActiveSafely(_1: true);

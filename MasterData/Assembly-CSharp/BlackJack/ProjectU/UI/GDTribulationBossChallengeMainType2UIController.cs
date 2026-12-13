@@ -100,7 +100,7 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 
 	public void UpdatePanel(int _1, List<int> _1, bool _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		if (_1)
 		{
 			foreach (GDTribulationBossChallengeMainType2LevelItemUIController value in m_levelItemDic.Values)
@@ -124,7 +124,7 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 		if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1).IsResident)
 		{
 			m_rankButton.SetActiveSafely(_1: true);
-			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotInRank));
+			m_rankPercentText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank));
 		}
 		else
 		{
@@ -135,8 +135,8 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 	public void UpdateRankInfo(int _1)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_GDTribulationLS, _1);
-		rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationLS, _1);
+		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null || rankingListInfo.CurrRank == int.MaxValue || rankingListInfo.RankCount == 0)
 		{
 			m_rankStateCtrl.SetToUIStateExtra("None");
@@ -154,7 +154,7 @@ public class GDTribulationBossChallengeMainType2UIController : UIControllerBase
 			num++;
 		}
 		m_rankStateCtrl.SetToUIStateExtra("Normal");
-		m_rankPercentText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTribulationBossChallengeRankPercentTip), num));
+		m_rankPercentText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTribulationBossChallengeRankPercentTip), num));
 	}
 
 	public void UpdateFxState(bool _1, Action _1)

@@ -77,7 +77,7 @@ public sealed class ConfigDataAbysslChallengeExTianDiJourney : IMessage<ConfigDa
 		}
 	}
 
-	public string ShowText => ConfigDataUtils._0024kGb(ShowTextStrKey);
+	public string ShowText => ConfigDataUtils._0024MGb(ShowTextStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataAbysslChallengeExTianDiJourney : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAbysslChallengeExTianDiJourney()

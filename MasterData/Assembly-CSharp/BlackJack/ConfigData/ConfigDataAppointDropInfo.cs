@@ -109,7 +109,7 @@ public sealed class ConfigDataAppointDropInfo : IMessage<ConfigDataAppointDropIn
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAppointDropInfo()

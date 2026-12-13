@@ -10,25 +10,25 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 	public class CustomBufInfo
 	{
 		[CompilerGenerated]
-		private int _0024Ew;
+		private int _0024Hw;
 
 		[CompilerGenerated]
-		private SouShenCardCustomBufType _0024fw;
+		private SouShenCardCustomBufType _0024iw;
 
 		[CompilerGenerated]
-		private ConfigDataSouShenCardCustomBuf _0024Fw;
+		private ConfigDataSouShenCardCustomBuf _0024Iw;
 
 		public int BuffId
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024Ew;
+				return _0024Hw;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024Ew = value;
+				_0024Hw = value;
 			}
 		}
 
@@ -37,12 +37,12 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 			[CompilerGenerated]
 			get
 			{
-				return _0024fw;
+				return _0024iw;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024fw = value;
+				_0024iw = value;
 			}
 		}
 
@@ -51,12 +51,12 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 			[CompilerGenerated]
 			get
 			{
-				return _0024Fw;
+				return _0024Iw;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024Fw = value;
+				_0024Iw = value;
 			}
 		}
 	}
@@ -64,10 +64,10 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 	public class CustomBufEnvInfo
 	{
 		[CompilerGenerated]
-		private string _0024gw;
+		private string _0024jw;
 
 		[CompilerGenerated]
-		private ControllerId _0024Gw;
+		private ControllerId _0024Jw;
 
 		public readonly List<CustomBufInfo> CustomBufs = new List<CustomBufInfo>();
 
@@ -76,12 +76,12 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 			[CompilerGenerated]
 			get
 			{
-				return _0024gw;
+				return _0024jw;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024gw = value;
+				_0024jw = value;
 			}
 		}
 
@@ -90,19 +90,19 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 			[CompilerGenerated]
 			get
 			{
-				return _0024Gw;
+				return _0024Jw;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024Gw = value;
+				_0024Jw = value;
 			}
 		}
 	}
 
-	private readonly List<CustomBufEnvInfo> _0024Dw = new List<CustomBufEnvInfo>();
+	private readonly List<CustomBufEnvInfo> _0024Gw = new List<CustomBufEnvInfo>();
 
-	private IBattleCompProcessQueue _0024ew;
+	private IBattleCompProcessQueue _0024hw;
 
 	protected IBattleCompActorContainer m_compActorContainer;
 
@@ -114,17 +114,17 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 
 	protected readonly Dictionary<ControllerId, int> m_eachTurnChangeActorCount = new Dictionary<ControllerId, int>();
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		_0024ew = m_owner._0024oyC();
-		m_compActorContainer = m_owner._0024pyC();
-		m_compFight = m_owner._0024RyC();
-		m_compMap = m_owner._0024OyC();
-		m_compCardGroup = m_owner._0024ZyC();
+		_0024hw = m_owner._0024qCd();
+		m_compActorContainer = m_owner._0024rCd();
+		m_compFight = m_owner._0024TCd();
+		m_compMap = m_owner._0024QCd();
+		m_compCardGroup = m_owner._0024Bdd();
 		foreach (PlayerEnvironmentInfo playerEnvironmentInfo in m_playerEnvironmentInfos)
 		{
 			CustomBufEnvInfo customBufEnvInfo = null;
@@ -139,7 +139,7 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 				{
 					if (customBufEnvInfo == null)
 					{
-						ControllerId controllerId = m_compFormationSetup._0024DMA(playerEnvironmentInfo.UserId);
+						ControllerId controllerId = m_compFormationSetup._0024iMA(playerEnvironmentInfo.UserId);
 						customBufEnvInfo = new CustomBufEnvInfo
 						{
 							UserId = playerEnvironmentInfo.UserId,
@@ -156,15 +156,15 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 			}
 			if (customBufEnvInfo != null)
 			{
-				_0024Dw.Add(customBufEnvInfo);
+				_0024Gw.Add(customBufEnvInfo);
 			}
 		}
 		return true;
 	}
 
-	private void _0024WzA()
+	private void _0024yzA()
 	{
-		foreach (KeyValuePair<string, List<int>> item in m_compFormationSetup._0024SSC())
+		foreach (KeyValuePair<string, List<int>> item in m_compFormationSetup._0024vxC())
 		{
 			string userId = item.Key;
 			PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.FirstOrDefault((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == userId);
@@ -191,25 +191,25 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		}
 	}
 
-	public override IEnumerable<IBufProvider> _0024Pbd(BattleActorChar _1)
+	public override IEnumerable<IBufProvider> _0024RFd(BattleActorChar _1)
 	{
-		foreach (IBufProvider item in base._0024Pbd(_1))
+		foreach (IBufProvider item in base._0024RFd(_1))
 		{
 			yield return item;
 		}
-		if (_1._0024qeC())
+		if (_1._0024LIC())
 		{
 			yield break;
 		}
-		foreach (ConfigDataSouShenCardCustomBuf item2 in _0024eZA(_1._0024yfC(), SouShenCardCustomBufType.SouShenCardCustomBufType_AddBattleBuf))
+		foreach (ConfigDataSouShenCardCustomBuf item2 in _0024FZA(_1._0024UJC(), SouShenCardCustomBufType.SouShenCardCustomBufType_AddBattleBuf))
 		{
 			yield return new PlayerEnvBufProvider(BufSrcType.SouShenCardCustomBuf, item2.FuncParams.get_Item(0));
 		}
 	}
 
-	public override bool _0024rbd(ControllerId _1, BattleActorBase _1)
+	public override bool _0024tFd(ControllerId _1, BattleActorBase _1)
 	{
-		int num = _0024EZA(_1);
+		int num = _0024gZA(_1);
 		if (num <= 0)
 		{
 			return false;
@@ -226,24 +226,24 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		{
 			m_eachTurnChangeActorCount.Add(_1, 1);
 		}
-		int num2 = _0024fZA(_1);
+		int num2 = _0024GZA(_1);
 		if (num2 > 0)
 		{
-			_1._0024jcC(num2, 0, -1, BufSrcType.SouShenCardCustomBuf, null, null, null, null);
+			_1._0024EGC(num2, 0, -1, BufSrcType.SouShenCardCustomBuf, null, null, null, null);
 		}
 		return true;
 	}
 
-	public override IEnumerable<int> _0024sbd(ControllerId _1)
+	public override IEnumerable<int> _0024uFd(ControllerId _1)
 	{
-		int num = _0024dZA(_1);
+		int num = _0024EZA(_1);
 		if (num > 0)
 		{
 			yield return num;
 		}
 	}
 
-	public void _0024xzA(ControllerId _1, int _1)
+	public void _0024YzA(ControllerId _1, int _1)
 	{
 		ConfigDataSouShenCardCustomBuf configDataSouShenCardCustomBuf = ConfigDataLoader.Instance.GetConfigDataSouShenCardCustomBuf(_1);
 		if (configDataSouShenCardCustomBuf == null)
@@ -257,7 +257,7 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 			{
 				continue;
 			}
-			ControllerId controllerId = m_compFormationSetup._0024DMA(playerEnvironmentInfo.UserId);
+			ControllerId controllerId = m_compFormationSetup._0024iMA(playerEnvironmentInfo.UserId);
 			if (controllerId == _1)
 			{
 				if (customBufEnvInfo == null)
@@ -278,21 +278,21 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		}
 		if (customBufEnvInfo != null)
 		{
-			_0024Dw.Add(customBufEnvInfo);
+			_0024Gw.Add(customBufEnvInfo);
 		}
 	}
 
-	public IEnumerable<int> _0024XzA(ControllerId _1)
+	public IEnumerable<int> _0024zzA(ControllerId _1)
 	{
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_AddCardBuf))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_AddCardBuf))
 		{
 			yield return item.FuncParams.get_Item(0);
 		}
 	}
 
-	public int _0024yzA(ControllerId _1, SouShenCardCustomConfigDataType _1)
+	public int _0024ZzA(ControllerId _1, SouShenCardCustomConfigDataType _1)
 	{
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_CustomConfigData))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_CustomConfigData))
 		{
 			for (int i = 0; i < item.FuncParams.Count; i += 2)
 			{
@@ -305,36 +305,36 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		return 0;
 	}
 
-	private List<CustomBufInfo> _0024YzA(string _1)
+	private List<CustomBufInfo> _0024aZA(string _1)
 	{
-		return _0024Dw.Find((CustomBufEnvInfo customBufEnvInfo) => customBufEnvInfo.UserId == _1)?.CustomBufs;
+		return _0024Gw.Find((CustomBufEnvInfo customBufEnvInfo) => customBufEnvInfo.UserId == _1)?.CustomBufs;
 	}
 
-	public void _0024iqC(BattleEvent _1)
+	public void _0024KUC(BattleEvent _1)
 	{
-		if (_1._0024FYA() == BattleEventType.BattleEventType_OnBattleTurnStart)
+		if (_1._0024GYA() == BattleEventType.BattleEventType_OnBattleTurnStart)
 		{
 			m_eachTurnChangeActorCount.Clear();
-			_0024zzA(_1);
-			_0024bZA(_1);
-		}
-		else if (_1._0024FYA() == BattleEventType.BattleEventType_SouShen_EndTurn)
-		{
-			_0024cZA(_1);
-		}
-		else if (_1._0024FYA() == BattleEventType.BattleEventType_OnActorDie)
-		{
+			_0024AZA(_1);
 			_0024CZA(_1);
+		}
+		else if (_1._0024GYA() == BattleEventType.BattleEventType_SouShen_EndTurn)
+		{
+			_0024DZA(_1);
+		}
+		else if (_1._0024GYA() == BattleEventType.BattleEventType_OnActorDie)
+		{
+			_0024eZA(_1);
 		}
 	}
 
-	private void _0024zzA(BattleEvent _1)
+	private void _0024AZA(BattleEvent _1)
 	{
 		if (!(_1 is BattleEventOnBattleTurnStart { Turn: >=1 }))
 		{
 			return;
 		}
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(ControllerId.ControllerId_AttackPlayer0, SouShenCardCustomBufType.SouShenCardCustomBufType_RandomGroundBuf))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(ControllerId.ControllerId_AttackPlayer0, SouShenCardCustomBufType.SouShenCardCustomBufType_RandomGroundBuf))
 		{
 			int num = item.FuncParams.get_Item(0);
 			int num2 = 1;
@@ -348,16 +348,16 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 			{
 				num3 = item.FuncParams.get_Item(1);
 			}
-			_0024AZA(num, num2, num3);
+			_0024cZA(num, num2, num3);
 		}
 	}
 
-	private int _0024ZzA(int _1)
+	private int _0024bZA(int _1)
 	{
 		int num = 0;
-		foreach (BattleActorChar item in m_compActorContainer._0024oqC())
+		foreach (BattleActorChar item in m_compActorContainer._0024QUC())
 		{
-			if (item._0024oeC() && item is BattleActorGroundBuf battleActorGroundBuf && battleActorGroundBuf.Config.ID == _1)
+			if (item._0024JIC() && item is BattleActorGroundBuf battleActorGroundBuf && battleActorGroundBuf.Config.ID == _1)
 			{
 				num++;
 			}
@@ -365,17 +365,17 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		return num;
 	}
 
-	private Grid2D _0024aZA(int _1)
+	private Grid2D _0024BZA(int _1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		BattleGrid[,] array = m_compMap._0024GZc();
+		BattleGrid[,] array = m_compMap._0024ceC();
 		foreach (BattleGrid battleGrid in array)
 		{
-			BattleActorChar battleActorChar = battleGrid._0024jH();
-			if (battleActorChar == null || !battleActorChar._0024qeC())
+			BattleActorChar battleActorChar = battleGrid._0024JH();
+			if (battleActorChar == null || !battleActorChar._0024LIC())
 			{
-				BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024oH();
-				if ((battleActorGroundBuf == null || battleActorGroundBuf.Config.ID != _1) && m_compActorContainer._0024aqC(BattleDir.BattleDir_Up, battleGrid._0024dH(), _1))
+				BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024OH();
+				if ((battleActorGroundBuf == null || battleActorGroundBuf.Config.ID != _1) && m_compActorContainer._0024CUC(BattleDir.BattleDir_Up, battleGrid._0024DH(), _1))
 				{
 					list.Add(battleGrid);
 				}
@@ -385,104 +385,104 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		{
 			return Grid2D.Null;
 		}
-		int index = m_compBasicCtx._0024jzc(list.Count);
-		return list.get_Item(index)._0024dH();
+		int index = m_compBasicCtx._0024fDC(list.Count);
+		return list.get_Item(index)._0024DH();
 	}
 
-	private void _0024AZA(int _1, int _1, int _1)
+	private void _0024cZA(int _1, int _1, int _1)
 	{
-		if (_0024ZzA(_1) >= _1)
+		if (_0024bZA(_1) >= _1)
 		{
 			return;
 		}
-		_0024ew._0024nab(null, ProcessType.ProcessType_BlockBar);
-		_0024ew._0024nab(null, ProcessType.ProcessType_SummonGroupStart);
+		_0024hw._0024Oab(null, ProcessType.ProcessType_BlockBar);
+		_0024hw._0024Oab(null, ProcessType.ProcessType_SummonGroupStart);
 		for (int i = 0; i < _1; i++)
 		{
-			Grid2D grid2D = _0024aZA(_1);
-			if (Grid2D._0024ZEb(grid2D, Grid2D.Null))
+			Grid2D grid2D = _0024BZA(_1);
+			if (Grid2D._0024bfb(grid2D, Grid2D.Null))
 			{
-				DebugUtility._0024Pdb("GenerateGroundBuf failed, groundBufId:{0}, pos is null", _1);
+				DebugUtility._0024rdb("GenerateGroundBuf failed, groundBufId:{0}, pos is null", _1);
 				continue;
 			}
-			_0024ew._0024nab(null, ProcessType.ProcessType_SummonOnceStart);
-			if (m_compFight._0024cvC(_1, 7, 0, grid2D.X, grid2D.Y, 0, out var _2, out var _3, null))
+			_0024hw._0024Oab(null, ProcessType.ProcessType_SummonOnceStart);
+			if (m_compFight._0024eZC(_1, 7, 0, grid2D.X, grid2D.Y, 0, out var _2, out var _3, null))
 			{
-				_0024ew._0024Kab(null, _2);
+				_0024hw._0024mab(null, _2);
 			}
 			else
 			{
-				DebugUtility._0024Pdb("GenerateGroundBuf failed, groundBufId:{0}, errCode:{1}", _1, _3);
+				DebugUtility._0024rdb("GenerateGroundBuf failed, groundBufId:{0}, errCode:{1}", _1, _3);
 			}
-			_0024ew._0024nab(null, ProcessType.ProcessType_SummonOnceEnd);
+			_0024hw._0024Oab(null, ProcessType.ProcessType_SummonOnceEnd);
 		}
-		_0024ew._0024nab(null, ProcessType.ProcessType_SummonGroupEnd);
-		_0024ew._0024nab(null, ProcessType.ProcessType_BlockBar);
-		_0024ew._0024AZc();
+		_0024hw._0024Oab(null, ProcessType.ProcessType_SummonGroupEnd);
+		_0024hw._0024Oab(null, ProcessType.ProcessType_BlockBar);
+		_0024hw._0024WDC();
 	}
 
-	private void _0024bZA(BattleEvent _1)
+	private void _0024CZA(BattleEvent _1)
 	{
 		if (!(_1 is BattleEventOnBattleTurnStart battleEventOnBattleTurnStart))
 		{
 			return;
 		}
 		int num = battleEventOnBattleTurnStart.Turn + 1;
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(ControllerId.ControllerId_AttackPlayer0, SouShenCardCustomBufType.SouShenCardCustomBufType_ExchangeHandCard))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(ControllerId.ControllerId_AttackPlayer0, SouShenCardCustomBufType.SouShenCardCustomBufType_ExchangeHandCard))
 		{
 			int num2 = item.FuncParams.get_Item(0);
 			if (num2 == 0 || (num2 == 1 && num % 2 == 1) || (num2 == 2 && num % 2 == 0))
 			{
-				_0024BZA();
+				_0024dZA();
 			}
 		}
 	}
 
-	private void _0024BZA()
+	private void _0024dZA()
 	{
-		m_compCardGroup._0024VrC();
+		m_compCardGroup._0024yVC();
 	}
 
-	private void _0024cZA(BattleEvent _1)
+	private void _0024DZA(BattleEvent _1)
 	{
 		if (!(_1 is BattleEventOnSouShenEndTurn battleEventOnSouShenEndTurn))
 		{
 			return;
 		}
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(battleEventOnSouShenEndTurn.ControllerId, SouShenCardCustomBufType.SouShenCardCustomBufType_RemainNumCardWhenEnd))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(battleEventOnSouShenEndTurn.ControllerId, SouShenCardCustomBufType.SouShenCardCustomBufType_RemainNumCardWhenEnd))
 		{
 			int num = item.FuncParams.get_Item(0);
-			m_compCardGroup._0024XrC(battleEventOnSouShenEndTurn.ControllerId, num);
+			m_compCardGroup._0024awC(battleEventOnSouShenEndTurn.ControllerId, num);
 		}
 	}
 
-	private void _0024CZA(BattleEvent _1)
+	private void _0024eZA(BattleEvent _1)
 	{
 		if (!(_1 is BattleEventOnActorDie battleEventOnActorDie))
 		{
 			return;
 		}
-		ControllerId controllerId = battleEventOnActorDie.DeadActor._0024yfC();
-		int num = _0024dZA(controllerId);
+		ControllerId controllerId = battleEventOnActorDie.DeadActor._0024UJC();
+		int num = _0024EZA(controllerId);
 		if (num == 0)
 		{
 			return;
 		}
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = m_compActorContainer._0024BqC(controllerId);
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = m_compActorContainer._0024eUC(controllerId);
 		if (battleActorSouShenMonsterRefiner != null)
 		{
-			if (battleActorSouShenMonsterRefiner._0024QBC(num) is ActorBufTriggerable actorBufTriggerable)
+			if (battleActorSouShenMonsterRefiner._0024mgC(num) is ActorBufTriggerable actorBufTriggerable)
 			{
-				actorBufTriggerable._0024WFC();
+				actorBufTriggerable._0024tkC();
 			}
-			int num2 = _0024DZA(controllerId);
-			m_owner._0024oyC()._0024Zab(controllerId, num2);
+			int num2 = _0024fZA(controllerId);
+			m_owner._0024qCd()._0024bAb(controllerId, num2);
 		}
 	}
 
-	private int _0024dZA(ControllerId _1)
+	private int _0024EZA(ControllerId _1)
 	{
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_LossHpWhenActorDead))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_LossHpWhenActorDead))
 		{
 			if (item.FuncParams.Count > 0)
 			{
@@ -492,9 +492,9 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		return 0;
 	}
 
-	private int _0024DZA(ControllerId _1)
+	private int _0024fZA(ControllerId _1)
 	{
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_LossHpWhenActorDead))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_LossHpWhenActorDead))
 		{
 			if (item.FuncParams.Count > 1)
 			{
@@ -504,9 +504,9 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		return 0;
 	}
 
-	private IEnumerable<ConfigDataSouShenCardCustomBuf> _0024eZA(ControllerId _1, SouShenCardCustomBufType _1)
+	private IEnumerable<ConfigDataSouShenCardCustomBuf> _0024FZA(ControllerId _1, SouShenCardCustomBufType _1)
 	{
-		CustomBufEnvInfo customBufEnvInfo = _0024Dw.Find((CustomBufEnvInfo customBufEnvInfo2) => customBufEnvInfo2.ControllerId == _1);
+		CustomBufEnvInfo customBufEnvInfo = _0024Gw.Find((CustomBufEnvInfo customBufEnvInfo2) => customBufEnvInfo2.ControllerId == _1);
 		if (customBufEnvInfo == null)
 		{
 			yield break;
@@ -520,9 +520,9 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		}
 	}
 
-	private int _0024EZA(ControllerId _1)
+	private int _0024gZA(ControllerId _1)
 	{
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_FirstActorCharge))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_FirstActorCharge))
 		{
 			if (item.FuncParams.Count > 0)
 			{
@@ -532,9 +532,9 @@ public class BattleCompPlayerEnv4SouShenCard(IBattleCompOwner _1, List<PlayerEnv
 		return 0;
 	}
 
-	private int _0024fZA(ControllerId _1)
+	private int _0024GZA(ControllerId _1)
 	{
-		foreach (ConfigDataSouShenCardCustomBuf item in _0024eZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_FirstActorCharge))
+		foreach (ConfigDataSouShenCardCustomBuf item in _0024FZA(_1, SouShenCardCustomBufType.SouShenCardCustomBufType_FirstActorCharge))
 		{
 			if (item.FuncParams.Count > 1)
 			{

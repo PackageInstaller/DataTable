@@ -56,7 +56,7 @@ public sealed class ConfigDataNameForGetPathType : IMessage<ConfigDataNameForGet
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Content => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataNameForGetPathType()

@@ -87,7 +87,7 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 		}
 	}
 
-	public string CharacterName => ConfigDataUtils._0024kGb(CharacterNameStrKey);
+	public string CharacterName => ConfigDataUtils._0024MGb(CharacterNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -102,7 +102,7 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBaoQingTianCharacterInfo()

@@ -26,9 +26,9 @@ public static class DestinyUIUtility
 
 	public static void UpdateAllRedPoint()
 	{
-		Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_DESTINY);
+		Singleton<RedPointSystem>.Instance._0024Vpb(RedPointSystem.E_UIList.E_MAIN_DESTINY);
 		int  = 0;
-		if (!PlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out ))
+		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out ))
 		{
 			return;
 		}
@@ -36,7 +36,7 @@ public static class DestinyUIUtility
 		{
 			if (UpdateRedPointState(ownedCharacter.m_charId, _1: false))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DESTINY, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DESTINY, 1);
 				break;
 			}
 		}
@@ -45,11 +45,11 @@ public static class DestinyUIUtility
 	public static bool UpdateRedPointState(int _1, bool _1 = true)
 	{
 		bool flag = false;
-		if (PlayerContext.GamePlayer._0024jiD(_1, out var _))
+		if (PlayerContext.GamePlayer._0024znD(_1, out var _))
 		{
 			if (_1)
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_DESTINY_FOOTPRINT, _1), 1);
+				Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_DESTINY_FOOTPRINT, _1), 1);
 			}
 			flag = true;
 		}
@@ -57,7 +57,7 @@ public static class DestinyUIUtility
 		{
 			flag = UpdateAchieveRedPointState(_1, _1);
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DESTINY_TOASTRO, 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DESTINY_TOASTRO, 0);
 		return flag;
 	}
 
@@ -68,12 +68,12 @@ public static class DestinyUIUtility
 		{
 			return false;
 		}
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(_1);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			return false;
 		}
-		if (configDataCharacterFootprintAchievementInfo.AchieveLevel > staticActor._0024fbC())
+		if (configDataCharacterFootprintAchievementInfo.AchieveLevel > staticActor._0024bFC())
 		{
 			return false;
 		}
@@ -89,7 +89,7 @@ public static class DestinyUIUtility
 			flag = CheckAchievRedPoint(configDataFootprintAchievementGroupInfo, staticActor);
 			if (_1)
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_DESTINY_FOOTPRINT, i), flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_DESTINY_FOOTPRINT, i), flag ? 1 : 0);
 			}
 			if (flag)
 			{
@@ -102,13 +102,13 @@ public static class DestinyUIUtility
 	public static bool UpdateStarUpRedPointState(int _1)
 	{
 		bool flag = false;
-		if (!PlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CharacterStarUp, _1))
+		if (!PlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CharacterStarUp, _1))
 		{
 			flag = CheckStargazingUpgrade(_1);
 		}
 		if (!flag)
 		{
-			IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(_1);
+			IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1);
 			if (staticActor == null)
 			{
 				return false;
@@ -118,7 +118,7 @@ public static class DestinyUIUtility
 			{
 				for (int i = 0; i < configDataCharacterStargazingLevelRewardInfo.RewardInfo.Count; i++)
 				{
-					if (!staticActor._0024Ugd(configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(i).TotalLevel) && configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(i).TotalLevel <= staticActor._0024Tgd())
+					if (!staticActor._0024xKd(configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(i).TotalLevel) && configDataCharacterStargazingLevelRewardInfo.RewardInfo.get_Item(i).TotalLevel <= staticActor._0024wKd())
 					{
 						flag = true;
 						break;
@@ -126,7 +126,7 @@ public static class DestinyUIUtility
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DESTINY_TOASTRO, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DESTINY_TOASTRO, flag ? 1 : 0);
 		return flag;
 	}
 
@@ -138,8 +138,8 @@ public static class DestinyUIUtility
 		}
 		foreach (int achievement in _1.Achievements)
 		{
-			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _1._0024Hgd(achievement);
-			if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024cgd() && !iLBStaticActorProcessingAchievement._0024Cgd())
+			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _1._0024kKd(achievement);
+			if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024EKd() && !iLBStaticActorProcessingAchievement._0024fKd())
 			{
 				return true;
 			}
@@ -153,8 +153,8 @@ public static class DestinyUIUtility
 		{
 			return false;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _1._0024Hgd(_1.ID);
-		if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024cgd())
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _1._0024kKd(_1.ID);
+		if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024EKd())
 		{
 			return true;
 		}
@@ -163,18 +163,18 @@ public static class DestinyUIUtility
 
 	public static void SaveTicketTipLocalData()
 	{
-		GameStaticVar.gamePlayer?._0024OUd(GameFunctionType.GameFunctionType_CharacterStargazingUI, 1001, 1);
+		GameStaticVar.gamePlayer?._0024Yzd(GameFunctionType.GameFunctionType_CharacterStargazingUI, 1001, 1);
 	}
 
 	public static bool IsSkipTicketTip()
 	{
 		int ;
-		return GameStaticVar.gamePlayer?._0024PUd(GameFunctionType.GameFunctionType_CharacterStargazingUI, 1001, out ) ?? true;
+		return GameStaticVar.gamePlayer?._0024Zzd(GameFunctionType.GameFunctionType_CharacterStargazingUI, 1001, out ) ?? true;
 	}
 
 	private static bool CheckStargazingUpgrade(int _1)
 	{
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(_1);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			return false;
@@ -183,7 +183,7 @@ public static class DestinyUIUtility
 		{
 			return false;
 		}
-		foreach (CharacterStargazingStepInfo item in staticActor._0024hjC())
+		foreach (CharacterStargazingStepInfo item in staticActor._0024DNC())
 		{
 			ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item.StepId);
 			if (configDataCharacterStargazingStepInfo == null)
@@ -191,13 +191,13 @@ public static class DestinyUIUtility
 				continue;
 			}
 			int _2 = 0;
-			if (!staticActor._0024pgd(configDataCharacterStargazingStepInfo.ID, out _2))
+			if (!staticActor._0024RKd(configDataCharacterStargazingStepInfo.ID, out _2))
 			{
 				continue;
 			}
-			int num = staticActor._0024Rgd(configDataCharacterStargazingStepInfo.ID);
-			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = staticActor._0024rgd(configDataCharacterStargazingStepInfo.ID, num + 1);
-			if (configDataCharacterStargazingLevelInfo == null || configDataCharacterStargazingLevelInfo.Footprint > staticActor._0024jgd())
+			int num = staticActor._0024uKd(configDataCharacterStargazingStepInfo.ID);
+			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = staticActor._0024TKd(configDataCharacterStargazingStepInfo.ID, num + 1);
+			if (configDataCharacterStargazingLevelInfo == null || configDataCharacterStargazingLevelInfo.Footprint > staticActor._0024LKd())
 			{
 				continue;
 			}
@@ -205,19 +205,19 @@ public static class DestinyUIUtility
 			{
 				if (configDataCharacterStargazingLevelInfo.Materials.get_Item(i).ItemType == ItemType.ItemType_Currency)
 				{
-					if (configDataCharacterStargazingLevelInfo.Materials.get_Item(i).Count > PlayerContext.GamePlayer._0024BeD((CurrencyType)configDataCharacterStargazingLevelInfo.Materials.get_Item(i).ItemId))
+					if (configDataCharacterStargazingLevelInfo.Materials.get_Item(i).Count > PlayerContext.GamePlayer._0024ajD((CurrencyType)configDataCharacterStargazingLevelInfo.Materials.get_Item(i).ItemId))
 					{
 						return false;
 					}
 				}
-				else if (configDataCharacterStargazingLevelInfo.Materials.get_Item(i).Count > PlayerContext.GamePlayer._0024MOd(configDataCharacterStargazingLevelInfo.Materials.get_Item(i).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(i).ItemType))
+				else if (configDataCharacterStargazingLevelInfo.Materials.get_Item(i).Count > PlayerContext.GamePlayer._0024Qtd(configDataCharacterStargazingLevelInfo.Materials.get_Item(i).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(i).ItemType))
 				{
 					return false;
 				}
 			}
 			return true;
 		}
-		foreach (CharacterStargazingStepInfo item2 in staticActor._0024ijC())
+		foreach (CharacterStargazingStepInfo item2 in staticActor._0024ENC())
 		{
 			ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item2.StepId);
 			if (configDataCharacterStargazingStepInfo2 == null)
@@ -225,13 +225,13 @@ public static class DestinyUIUtility
 				continue;
 			}
 			int _3 = 0;
-			if (!staticActor._0024wgd(configDataCharacterStargazingStepInfo2.ID, out _3))
+			if (!staticActor._0024YKd(configDataCharacterStargazingStepInfo2.ID, out _3))
 			{
 				continue;
 			}
 			int level = item2.Level;
-			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo2 = staticActor._0024rgd(configDataCharacterStargazingStepInfo2.ID, level + 1);
-			if (configDataCharacterStargazingLevelInfo2 == null || configDataCharacterStargazingLevelInfo2.Footprint > staticActor._0024jgd())
+			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo2 = staticActor._0024TKd(configDataCharacterStargazingStepInfo2.ID, level + 1);
+			if (configDataCharacterStargazingLevelInfo2 == null || configDataCharacterStargazingLevelInfo2.Footprint > staticActor._0024LKd())
 			{
 				continue;
 			}
@@ -239,12 +239,12 @@ public static class DestinyUIUtility
 			{
 				if (configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).ItemType == ItemType.ItemType_Currency)
 				{
-					if (configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).Count > PlayerContext.GamePlayer._0024BeD((CurrencyType)configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).ItemId))
+					if (configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).Count > PlayerContext.GamePlayer._0024ajD((CurrencyType)configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).ItemId))
 					{
 						return false;
 					}
 				}
-				else if (configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).Count > PlayerContext.GamePlayer._0024MOd(configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).ItemId, configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).ItemType))
+				else if (configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).Count > PlayerContext.GamePlayer._0024Qtd(configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).ItemId, configDataCharacterStargazingLevelInfo2.Materials.get_Item(j).ItemType))
 				{
 					return false;
 				}

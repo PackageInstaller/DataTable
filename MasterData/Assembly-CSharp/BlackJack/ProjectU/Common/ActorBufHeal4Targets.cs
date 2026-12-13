@@ -14,75 +14,75 @@ public abstract class ActorBufHeal4Targets : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorSkillBase actorSkillBase = m_owner._0024ZeC(8051, this);
+		ActorSkillBase actorSkillBase = m_owner._0024VIC(8051, this);
 		Fix64 fix = (Formula.Fix64_10000 + new Fix64(m_confInfo.LevelPropertiesMulti * (m_level - 1))) / Formula.Fix64_10000;
-		actorSkillBase._0024jdA((int)(long)(new Fix64(_0024ihC()) * fix * _0024mhC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Attack, (int)(long)(new Fix64(_0024IhC()) * fix * _0024mhC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)(new Fix64(_0024jhC()) * fix * _0024mhC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, (int)(long)(new Fix64(_0024JhC()) * fix * _0024mhC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, (int)(long)(new Fix64(_0024khC()) * fix * _0024mhC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, (int)(long)(new Fix64(_0024KhC()) * fix * _0024mhC()));
-		actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, (int)(long)(new Fix64(_0024lhC()) * fix * _0024mhC()));
-		int num = _0024LhC();
+		actorSkillBase._0024GdA((int)(long)(new Fix64(_0024ELC()) * fix * _0024ILC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Attack, (int)(long)(new Fix64(_0024fLC()) * fix * _0024ILC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)(new Fix64(_0024FLC()) * fix * _0024ILC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, (int)(long)(new Fix64(_0024gLC()) * fix * _0024ILC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, (int)(long)(new Fix64(_0024GLC()) * fix * _0024ILC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, (int)(long)(new Fix64(_0024hLC()) * fix * _0024ILC()));
+		actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, (int)(long)(new Fix64(_0024HLC()) * fix * _0024ILC()));
+		int num = _0024iLC();
 		if (num > 0)
 		{
-			actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, (int)(long)(new Fix64(num) * fix * _0024mhC()));
+			actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, (int)(long)(new Fix64(num) * fix * _0024ILC()));
 		}
-		if (_0024MhC())
+		if (_0024jLC())
 		{
-			actorSkillBase._0024mdA(_1: true);
+			actorSkillBase._0024JdA(_1: true);
 		}
-		actorSkillBase._0024VoC(null, _0024nFC());
+		actorSkillBase._0024SSC(null, _0024JkC());
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
-	protected abstract int _0024ihC();
+	protected abstract int _0024ELC();
 
-	protected abstract int _0024IhC();
+	protected abstract int _0024fLC();
 
-	protected abstract int _0024jhC();
+	protected abstract int _0024FLC();
 
-	protected abstract int _0024JhC();
+	protected abstract int _0024gLC();
 
-	protected abstract int _0024khC();
+	protected abstract int _0024GLC();
 
-	protected abstract int _0024KhC();
+	protected abstract int _0024hLC();
 
-	protected abstract int _0024lhC();
+	protected abstract int _0024HLC();
 
-	protected virtual int _0024LhC()
+	protected virtual int _0024iLC()
 	{
 		return 0;
 	}
 
-	protected virtual Fix64 _0024mhC()
+	protected virtual Fix64 _0024ILC()
 	{
 		return Fix64.One;
 	}
 
-	protected virtual bool _0024MhC()
+	protected virtual bool _0024jLC()
 	{
 		return false;
 	}

@@ -54,14 +54,14 @@ public class RiftMapItemController : RiftMapItemBaseController
 		UpdateLevelTag();
 		UpdatePanelState();
 		ShowStarGroup(_1: false, 0);
-		m_nameText.text = ConfigDataUtils._0024kGb(m_info.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_info.NameStrKey);
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int  = 0;
-		obj.GamePlayer._0024XrD(m_info.ID, out );
+		obj.GamePlayer._0024pWD(m_info.ID, out );
 		m_lockText.text = m_nameText.text;
 		if (m_info.RiftLevelInfo != null)
 		{
-			m_stageLevelText.text = ConfigDataUtils._0024kGb(m_info.NameNumStrKey);
+			m_stageLevelText.text = ConfigDataUtils._0024MGb(m_info.NameNumStrKey);
 			RiftSectionBehavieType sectionBehavieType = m_info.SectionBehavieType;
 			m_stageLevelText.SetActiveSafely(IsMainBattle(m_info));
 			m_infoGroup.SetActiveSafely(IsMainBattle(m_info) || m_sectionBehavieInfo.m_isUnlock);

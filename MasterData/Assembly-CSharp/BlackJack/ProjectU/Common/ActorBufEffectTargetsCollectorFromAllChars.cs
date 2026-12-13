@@ -9,17 +9,17 @@ public class ActorBufEffectTargetsCollectorFromAllChars : ActorBufEffectTargetsC
 	{
 	}
 
-	public override void _0024vFC()
+	public override void _0024RkC()
 	{
 		m_srcTargets.Clear();
-		foreach (BattleActorChar item in _0024dhC())
+		foreach (BattleActorChar item in _0024ZlC())
 		{
 			m_srcTargets.Add(item);
 		}
 	}
 
-	protected virtual IEnumerable<BattleActorChar> _0024dhC()
+	protected virtual IEnumerable<BattleActorChar> _0024ZlC()
 	{
-		return m_buf._0024El()._0024NqC();
+		return m_buf._0024El()._0024qUC();
 	}
 }

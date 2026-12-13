@@ -6,187 +6,187 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompEventDispatcher : IBattleCompBase
 {
-	void _0024SxC(IBattleEventListener _1);
+	void _0024UBd(IBattleEventListener _1);
 
-	void _0024txC(IBattleEventListener _1);
+	void _0024vBd(IBattleEventListener _1);
 
-	void _0024ZwC(Action<Battle4CutScene> _1);
+	void _0024Bbd(Action<Battle4CutScene> _1);
 
-	void _0024aWC(Action<Battle4CutScene> _1);
+	void _0024cbd(Action<Battle4CutScene> _1);
 
-	void _0024AWC(Action _1);
+	void _0024Cbd(Action _1);
 
-	void _0024bWC(Action _1);
+	void _0024dbd(Action _1);
 
-	void _0024BWC(Action<Battle4CutScene> _1);
+	void _0024Dbd(Action<Battle4CutScene> _1);
 
-	void _0024cWC(Action<Battle4CutScene> _1);
+	void _0024ebd(Action<Battle4CutScene> _1);
 
-	void _0024CWC(Action _1);
+	void _0024Ebd(Action _1);
 
-	void _0024dWC(Action _1);
+	void _0024fbd(Action _1);
 
-	void _0024DWC(Action<BattleRecord> _1);
+	void _0024Fbd(Action<BattleRecord> _1);
 
-	void _0024eWC(Action<BattleRecord> _1);
+	void _0024gbd(Action<BattleRecord> _1);
 
-	void _0024EWC(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1);
+	void _0024Gbd(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1);
 
-	void _0024fWC(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1);
+	void _0024hbd(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1);
 
-	void _0024FWC(Action<BattleTeamPlayer> _1);
+	void _0024Hbd(Action<BattleTeamPlayer> _1);
 
-	void _0024gWC(Action<BattleTeamPlayer> _1);
+	void _0024ibd(Action<BattleTeamPlayer> _1);
 
-	void _0024GWC(Action _1);
+	void _0024Ibd(Action _1);
 
-	void _0024hWC(Action _1);
+	void _0024jbd(Action _1);
 
-	void _0024CxC(Action<BattleTeamPlayer> _1);
+	void _0024EBd(Action<BattleTeamPlayer> _1);
 
-	void _0024dxC(Action<BattleTeamPlayer> _1);
+	void _0024fBd(Action<BattleTeamPlayer> _1);
 
-	void _0024DxC(Action<BattleTeamPlayer> _1);
+	void _0024FBd(Action<BattleTeamPlayer> _1);
 
-	void _0024exC(Action<BattleTeamPlayer> _1);
+	void _0024gBd(Action<BattleTeamPlayer> _1);
 
-	void _0024ExC(Action<ControllerId> _1);
+	void _0024GBd(Action<ControllerId> _1);
 
-	void _0024fxC(Action<ControllerId> _1);
+	void _0024hBd(Action<ControllerId> _1);
 
-	void _0024FxC(Action<ControllerId> _1);
+	void _0024HBd(Action<ControllerId> _1);
 
-	void _0024gxC(Action<ControllerId> _1);
+	void _0024iBd(Action<ControllerId> _1);
 
-	void _0024GxC(Action<BattleTeamBase> _1);
+	void _0024IBd(Action<BattleTeamBase> _1);
 
-	void _0024hxC(Action<BattleTeamBase> _1);
+	void _0024jBd(Action<BattleTeamBase> _1);
 
-	void _0024HxC(Action<BattleTeamPlayer> _1);
+	void _0024JBd(Action<BattleTeamPlayer> _1);
 
-	void _0024ixC(Action<BattleTeamPlayer> _1);
+	void _0024kBd(Action<BattleTeamPlayer> _1);
 
-	void _0024IxC(Action _1);
+	void _0024KBd(Action _1);
 
-	void _0024jxC(Action _1);
+	void _0024lBd(Action _1);
 
-	void _0024JxC(Action<bool> _1);
+	void _0024LBd(Action<bool> _1);
 
-	void _0024kxC(Action<bool> _1);
+	void _0024mBd(Action<bool> _1);
 
-	void _0024KxC(Action<bool> _1);
+	void _0024MBd(Action<bool> _1);
 
-	void _0024lxC(Action<bool> _1);
+	void _0024nBd(Action<bool> _1);
 
-	void _0024LxC(Action<bool> _1);
+	void _0024NBd(Action<bool> _1);
 
-	void _0024mxC(Action<bool> _1);
+	void _0024oBd(Action<bool> _1);
 
-	void _0024MxC(Action<BattleTeamBase, BattleTeamType, bool> _1);
+	void _0024OBd(Action<BattleTeamBase, BattleTeamType, bool> _1);
 
-	void _0024nxC(Action<BattleTeamBase, BattleTeamType, bool> _1);
+	void _0024pBd(Action<BattleTeamBase, BattleTeamType, bool> _1);
 
-	void _0024NxC(Action<BattleTeamBase, bool> _1);
+	void _0024PBd(Action<BattleTeamBase, bool> _1);
 
-	void _0024oxC(Action<BattleTeamBase, bool> _1);
+	void _0024qBd(Action<BattleTeamBase, bool> _1);
 
-	void _0024OxC(Action<BattleRecord, bool> _1);
+	void _0024QBd(Action<BattleRecord, bool> _1);
 
-	void _0024pxC(Action<BattleRecord, bool> _1);
+	void _0024rBd(Action<BattleRecord, bool> _1);
 
-	void _0024PxC(Action<BattleRecord> _1);
+	void _0024RBd(Action<BattleRecord> _1);
 
-	void _0024qxC(Action<BattleRecord> _1);
+	void _0024sBd(Action<BattleRecord> _1);
 
-	void _0024QxC(Action<BattleActorBase, List<ActionProcess>> _1);
+	void _0024SBd(Action<BattleActorBase, List<ActionProcess>> _1);
 
-	void _0024rxC(Action<BattleActorBase, List<ActionProcess>> _1);
+	void _0024tBd(Action<BattleActorBase, List<ActionProcess>> _1);
 
-	void _0024RxC(Action<BattleActorChar> _1);
+	void _0024TBd(Action<BattleActorChar> _1);
 
-	void _0024sxC(Action<BattleActorChar> _1);
+	void _0024uBd(Action<BattleActorChar> _1);
 
-	void _0024HWC(Action<BattleActorBase, Grid2D> _1);
+	void _0024Jbd(Action<BattleActorBase, Grid2D> _1);
 
-	void _0024iWC(Action<BattleActorBase, Grid2D> _1);
+	void _0024kbd(Action<BattleActorBase, Grid2D> _1);
 
-	void _0024IWC(Action<BattleActorFaBao> _1);
+	void _0024Kbd(Action<BattleActorFaBao> _1);
 
-	void _0024jWC(Action<BattleActorFaBao> _1);
+	void _0024lbd(Action<BattleActorFaBao> _1);
 
-	void _0024JWC(Action<BattleActorFaBao> _1);
+	void _0024Lbd(Action<BattleActorFaBao> _1);
 
-	void _0024kWC(Action<BattleActorFaBao> _1);
+	void _0024mbd(Action<BattleActorFaBao> _1);
 
-	void _0024KWC(Action<ControllerId, bool> _1);
+	void _0024Mbd(Action<ControllerId, bool> _1);
 
-	void _0024lWC(Action<ControllerId, bool> _1);
+	void _0024nbd(Action<ControllerId, bool> _1);
 
-	void _0024LWC(Action<ControllerId> _1);
+	void _0024Nbd(Action<ControllerId> _1);
 
-	void _0024mWC(Action<ControllerId> _1);
+	void _0024obd(Action<ControllerId> _1);
 
-	void _0024MWC(Action<ControllerId, TeamVoteStatus> _1);
+	void _0024Obd(Action<ControllerId, TeamVoteStatus> _1);
 
-	void _0024nWC(Action<ControllerId, TeamVoteStatus> _1);
+	void _0024pbd(Action<ControllerId, TeamVoteStatus> _1);
 
-	void _0024NWC(Action<bool, TeamQuitVoteInfo> _1);
+	void _0024Pbd(Action<bool, TeamQuitVoteInfo> _1);
 
-	void _0024oWC(Action<bool, TeamQuitVoteInfo> _1);
+	void _0024qbd(Action<bool, TeamQuitVoteInfo> _1);
 
-	void _0024OWC(Action<TeamQuitVoteInfo> _1);
+	void _0024Qbd(Action<TeamQuitVoteInfo> _1);
 
-	void _0024pWC(Action<TeamQuitVoteInfo> _1);
+	void _0024rbd(Action<TeamQuitVoteInfo> _1);
 
-	void _0024PWC(Action<ControllerId, GiveUpType> _1);
+	void _0024Rbd(Action<ControllerId, GiveUpType> _1);
 
-	void _0024qWC(Action<ControllerId, GiveUpType> _1);
+	void _0024sbd(Action<ControllerId, GiveUpType> _1);
 
-	void _0024QWC(Action _1);
+	void _0024Sbd(Action _1);
 
-	void _0024rWC(Action _1);
+	void _0024tbd(Action _1);
 
-	void _0024RWC(Action<ControllerId> _1);
+	void _0024Tbd(Action<ControllerId> _1);
 
-	void _0024sWC(Action<ControllerId> _1);
+	void _0024ubd(Action<ControllerId> _1);
 
-	void _0024SWC(Action _1);
+	void _0024Ubd(Action _1);
 
-	void _0024tWC(Action _1);
+	void _0024vbd(Action _1);
 
-	void _0024TWC(Action<ControllerId, bool> _1);
+	void _0024Vbd(Action<ControllerId, bool> _1);
 
-	void _0024uWC(Action<ControllerId, bool> _1);
+	void _0024wbd(Action<ControllerId, bool> _1);
 
-	void _0024UWC(Action<ControllerId> _1);
+	void _0024Wbd(Action<ControllerId> _1);
 
-	void _0024vWC(Action<ControllerId> _1);
+	void _0024xbd(Action<ControllerId> _1);
 
-	void _0024VWC(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1);
+	void _0024Xbd(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1);
 
-	void _0024wWC(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1);
+	void _0024ybd(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1);
 
-	void _0024WWC(Action<long, uint> _1);
+	void _0024Ybd(Action<long, uint> _1);
 
-	void _0024xWC(Action<long, uint> _1);
+	void _0024zbd(Action<long, uint> _1);
 
-	void _0024XWC(Action<ControllerId, long> _1);
+	void _0024Zbd(Action<ControllerId, long> _1);
 
-	void _0024yWC(Action<ControllerId, long> _1);
+	void _0024aBd(Action<ControllerId, long> _1);
 
-	void _0024YWC(Action<ControllerId> _1);
+	void _0024ABd(Action<ControllerId> _1);
 
-	void _0024zWC(Action<ControllerId> _1);
+	void _0024bBd(Action<ControllerId> _1);
 
-	void _0024ZWC(Action _1);
+	void _0024BBd(Action _1);
 
-	void _0024axC(Action _1);
+	void _0024cBd(Action _1);
 
-	void _0024AxC(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1);
+	void _0024CBd(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1);
 
-	void _0024bxC(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1);
+	void _0024dBd(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1);
 
-	void _0024BxC(Func<ControllerId, BattleSouShenCard, bool> _1);
+	void _0024DBd(Func<ControllerId, BattleSouShenCard, bool> _1);
 
-	void _0024cxC(Func<ControllerId, BattleSouShenCard, bool> _1);
+	void _0024eBd(Func<ControllerId, BattleSouShenCard, bool> _1);
 }

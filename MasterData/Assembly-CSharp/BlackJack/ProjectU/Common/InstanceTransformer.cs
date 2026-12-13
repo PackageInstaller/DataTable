@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class InstanceTransformer
 {
-	public static CharInstanceInfo _0024GSb(CharacterInfo _1, SoulItemInfo[] _1, Dictionary<CharacterEquipType, InstanceBagItem> _1, StaticActorSourceFromType _1 = StaticActorSourceFromType.Character)
+	public static CharInstanceInfo _0024lSb(CharacterInfo _1, SoulItemInfo[] _1, Dictionary<CharacterEquipType, InstanceBagItem> _1, StaticActorSourceFromType _1 = StaticActorSourceFromType.Character)
 	{
 		CharInstanceInfo charInstanceInfo = new CharInstanceInfo();
 		charInstanceInfo.m_charId = _1.CharId;
@@ -21,10 +21,10 @@ public static class InstanceTransformer
 		charInstanceInfo.m_selectedPassiveSkillIds.AddRange(_1.SelectedPassiveSkillIds);
 		charInstanceInfo.m_reinforceIds.AddRange(_1.ReInforceIds);
 		charInstanceInfo.m_innerPowerInfo.Branch2Level = new Dictionary<InnerPowerBranch, int>(_1.InnerPowerInfo.Branch2Level, new InnerPowerBranchComparer());
-		charInstanceInfo.m_innerPowerInfo.InnerForceInfo = _0024jSb(_1.InnerPowerInfo.InnerForceInfo);
+		charInstanceInfo.m_innerPowerInfo.InnerForceInfo = _0024NSb(_1.InnerPowerInfo.InnerForceInfo);
 		if (_1.Weapon != null)
 		{
-			charInstanceInfo.m_weapon = _0024hSb(_1.Weapon, _1);
+			charInstanceInfo.m_weapon = _0024LSb(_1.Weapon, _1);
 		}
 		if (_1.EquipInfos != null)
 		{
@@ -37,20 +37,20 @@ public static class InstanceTransformer
 		}
 		if (_1.m_listStarInfo.StargazingInfos != null)
 		{
-			charInstanceInfo.m_stargazingInfos.AddRange(_1.m_listStarInfo.StargazingInfos.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo._0024ggb()));
+			charInstanceInfo.m_stargazingInfos.AddRange(_1.m_listStarInfo.StargazingInfos.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo._0024Igb()));
 		}
-		charInstanceInfo.m_bigStarStepInfos.AddRange(_1.m_listStarInfo.BigStarStepInfos.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo._0024ggb()));
+		charInstanceInfo.m_bigStarStepInfos.AddRange(_1.m_listStarInfo.BigStarStepInfos.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => characterStargazingStepInfo._0024Igb()));
 		charInstanceInfo.m_selectBigStarStepId = _1.m_listStarInfo.SelectBigStarStepId;
 		if (_1.m_fetterInfos != null)
 		{
 			foreach (CharacterFetterInfo fetterInfo in _1.m_fetterInfos)
 			{
-				charInstanceInfo.m_fettersInfos.Add(fetterInfo._0024qgb());
+				charInstanceInfo.m_fettersInfos.Add(fetterInfo._0024Sgb());
 			}
 		}
-		charInstanceInfo.m_starCrystalInfo = _0024iSb(_1.m_starCrystalInfo);
-		charInstanceInfo.m_divineWeaponUnitInfo = _0024ISb(_1.m_divineWeaponInfo);
-		charInstanceInfo.GodDemonInfo = _0024KSb(_1.GodDemonInfo);
+		charInstanceInfo.m_starCrystalInfo = _0024MSb(_1.m_starCrystalInfo);
+		charInstanceInfo.m_divineWeaponUnitInfo = _0024nSb(_1.m_divineWeaponInfo);
+		charInstanceInfo.GodDemonInfo = _0024pSb(_1.GodDemonInfo);
 		switch (_1)
 		{
 		case StaticActorSourceFromType.FriendAid:
@@ -67,7 +67,7 @@ public static class InstanceTransformer
 		return charInstanceInfo;
 	}
 
-	public static WeaponInstanceInfo _0024hSb(WeaponInfo _1, SoulItemInfo[] _1)
+	public static WeaponInstanceInfo _0024LSb(WeaponInfo _1, SoulItemInfo[] _1)
 	{
 		WeaponInstanceInfo weaponInstanceInfo = new WeaponInstanceInfo(_1.CharacterId);
 		weaponInstanceInfo.EnhanceLevel = _1.EnhanceLevel;
@@ -97,7 +97,7 @@ public static class InstanceTransformer
 		return weaponInstanceInfo;
 	}
 
-	public static WeaponOutSideEnhanceInstanceInfo _0024HSb(WeaponOutSideEnhanceInfo _1)
+	public static WeaponOutSideEnhanceInstanceInfo _0024mSb(WeaponOutSideEnhanceInfo _1)
 	{
 		WeaponOutSideEnhanceInstanceInfo weaponOutSideEnhanceInstanceInfo = new WeaponOutSideEnhanceInstanceInfo
 		{
@@ -114,7 +114,7 @@ public static class InstanceTransformer
 		return weaponOutSideEnhanceInstanceInfo;
 	}
 
-	public static CharInstanceStarCrystalInfo _0024iSb(CharacterStarCrystalInfo _1)
+	public static CharInstanceStarCrystalInfo _0024MSb(CharacterStarCrystalInfo _1)
 	{
 		CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = new CharInstanceStarCrystalInfo();
 		foreach (KeyValuePair<int, int> item in _1.StarCrystalSlot)
@@ -124,7 +124,7 @@ public static class InstanceTransformer
 		return charInstanceStarCrystalInfo;
 	}
 
-	public static CharInstanceDivineWeaponInfo _0024ISb(CharacterDivineWeaponInfo _1)
+	public static CharInstanceDivineWeaponInfo _0024nSb(CharacterDivineWeaponInfo _1)
 	{
 		CharInstanceDivineWeaponInfo charInstanceDivineWeaponInfo = new CharInstanceDivineWeaponInfo();
 		List<CharacterDivineWeaponEnhanceUnitInfo> enhancedUnitInfos = _1.GetEnhancedUnitInfos();
@@ -135,7 +135,7 @@ public static class InstanceTransformer
 		return charInstanceDivineWeaponInfo;
 	}
 
-	public static CharInstanceInnerForceInfo _0024jSb(CharacterInnerForceInfo _1)
+	public static CharInstanceInnerForceInfo _0024NSb(CharacterInnerForceInfo _1)
 	{
 		CharInstanceInnerForceInfo charInstanceInnerForceInfo = new CharInstanceInnerForceInfo();
 		foreach (KeyValuePair<PropertiesId, int> totalProperty in _1.TotalProperties)
@@ -148,19 +148,19 @@ public static class InstanceTransformer
 		return charInstanceInnerForceInfo;
 	}
 
-	public static FaBaoInstanceInfo _0024JSb(FaBaoInfo _1)
+	public static FaBaoInstanceInfo _0024oSb(FaBaoInfo _1)
 	{
 		FaBaoInstanceInfo faBaoInstanceInfo = new FaBaoInstanceInfo(_1.FaBaoId);
 		if (_1.CurLevel != null)
 		{
-			faBaoInstanceInfo.CurLevel = _1.CurLevel._0024Whb();
+			faBaoInstanceInfo.CurLevel = _1.CurLevel._0024zhb();
 		}
 		if (_1.SoulSlotInfos != null)
 		{
 			faBaoInstanceInfo.SoulSlotInfos = new Dictionary<int, FaBaoSoulSlotInfo>();
 			foreach (KeyValuePair<int, FaBaoSoulSlotInfo> soulSlotInfo in _1.SoulSlotInfos)
 			{
-				faBaoInstanceInfo.SoulSlotInfos.Add(soulSlotInfo.Key, soulSlotInfo.Value._0024yhb());
+				faBaoInstanceInfo.SoulSlotInfos.Add(soulSlotInfo.Key, soulSlotInfo.Value._0024AHb());
 			}
 		}
 		if (_1.EnchantSlotInfos != null)
@@ -168,14 +168,14 @@ public static class InstanceTransformer
 			faBaoInstanceInfo.EnchantSlotInfos = new Dictionary<int, FaBaoEnchantSlotInfo>();
 			foreach (KeyValuePair<int, FaBaoEnchantSlotInfo> enchantSlotInfo in _1.EnchantSlotInfos)
 			{
-				faBaoInstanceInfo.EnchantSlotInfos.Add(enchantSlotInfo.Key, enchantSlotInfo.Value._0024zhb());
+				faBaoInstanceInfo.EnchantSlotInfos.Add(enchantSlotInfo.Key, enchantSlotInfo.Value._0024BHb());
 			}
 		}
 		faBaoInstanceInfo.Points = _1.Points;
 		return faBaoInstanceInfo;
 	}
 
-	public static CharacterGodDemonRefInfo _0024kSb(CharInstanceGodDemonRefInfo _1)
+	public static CharacterGodDemonRefInfo _0024OSb(CharInstanceGodDemonRefInfo _1)
 	{
 		CharacterGodDemonRefInfo characterGodDemonRefInfo = new CharacterGodDemonRefInfo();
 		if (_1 == null)
@@ -187,7 +187,7 @@ public static class InstanceTransformer
 			characterGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonAttackLink in _1.GodDemonAttackLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = _0024lSb(godDemonAttackLink.Value);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = _0024PSb(godDemonAttackLink.Value);
 				if (characterGodDemonSlotInfo != null)
 				{
 					characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, characterGodDemonSlotInfo);
@@ -199,7 +199,7 @@ public static class InstanceTransformer
 			characterGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonDefendLink in _1.GodDemonDefendLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = _0024lSb(godDemonDefendLink.Value);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = _0024PSb(godDemonDefendLink.Value);
 				if (characterGodDemonSlotInfo2 != null)
 				{
 					characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, characterGodDemonSlotInfo2);
@@ -209,7 +209,7 @@ public static class InstanceTransformer
 		return characterGodDemonRefInfo;
 	}
 
-	public static CharInstanceGodDemonRefInfo _0024KSb(CharacterGodDemonRefInfo _1)
+	public static CharInstanceGodDemonRefInfo _0024pSb(CharacterGodDemonRefInfo _1)
 	{
 		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = new CharInstanceGodDemonRefInfo();
 		if (_1 == null)
@@ -221,7 +221,7 @@ public static class InstanceTransformer
 			charInstanceGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonAttackLink in _1.GodDemonAttackLinks)
 			{
-				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo = _0024LSb(godDemonAttackLink.Value);
+				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo = _0024qSb(godDemonAttackLink.Value);
 				if (charInstanceGodDemonSlotInfo != null)
 				{
 					charInstanceGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, charInstanceGodDemonSlotInfo);
@@ -233,7 +233,7 @@ public static class InstanceTransformer
 			charInstanceGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonDefendLink in _1.GodDemonDefendLinks)
 			{
-				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo2 = _0024LSb(godDemonDefendLink.Value);
+				CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo2 = _0024qSb(godDemonDefendLink.Value);
 				if (charInstanceGodDemonSlotInfo2 != null)
 				{
 					charInstanceGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, charInstanceGodDemonSlotInfo2);
@@ -243,7 +243,7 @@ public static class InstanceTransformer
 		return charInstanceGodDemonRefInfo;
 	}
 
-	public static CharacterGodDemonSlotInfo _0024lSb(CharInstanceGodDemonSlotInfo _1)
+	public static CharacterGodDemonSlotInfo _0024PSb(CharInstanceGodDemonSlotInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -257,7 +257,7 @@ public static class InstanceTransformer
 		};
 	}
 
-	public static CharInstanceGodDemonSlotInfo _0024LSb(CharacterGodDemonSlotInfo _1)
+	public static CharInstanceGodDemonSlotInfo _0024qSb(CharacterGodDemonSlotInfo _1)
 	{
 		if (_1 == null)
 		{

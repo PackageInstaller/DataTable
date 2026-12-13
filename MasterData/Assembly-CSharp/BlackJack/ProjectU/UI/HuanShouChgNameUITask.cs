@@ -133,14 +133,14 @@ public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUIT
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
 		}
-		SectHuanShouPrefabChangeNameNetTask sectHuanShouPrefabChangeNameNetTask = new SectHuanShouPrefabChangeNameNetTask(m_huanShouPrefabIns._0024YEc(), _1);
+		SectHuanShouPrefabChangeNameNetTask sectHuanShouPrefabChangeNameNetTask = new SectHuanShouPrefabChangeNameNetTask(m_huanShouPrefabIns._0024yhc(), _1);
 		sectHuanShouPrefabChangeNameNetTask.EventOnStop += (Task task) =>
 		{
 			SectHuanShouPrefabChangeNameNetTask sectHuanShouPrefabChangeNameNetTask2 = task as SectHuanShouPrefabChangeNameNetTask;
 			if (sectHuanShouPrefabChangeNameNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024RNb(EventID.HuanShou_ChgName);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HuanShou_ChgName);
 			}
 			else
 			{
@@ -164,7 +164,7 @@ public class HuanShouChgNameUITask(string _1) : UITask(typeof(HuanShouChgNameUIT
 			if (huanShouCrystalPlanChangeName2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024RNb(EventID.HuanShou_ChgPlate);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HuanShou_ChgPlate);
 			}
 			else
 			{

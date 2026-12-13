@@ -43,7 +43,7 @@ public class OperationalActivityGainRewardBatchNetTask : NetWorkTaskBase
 		bool flag = base.StartNetWorking();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			flag |= projectUPlayerContext.SendOperationalActivityGainRewardBatchReq(m_activityInfo._0024DCe());
+			flag |= projectUPlayerContext.SendOperationalActivityGainRewardBatchReq(m_activityInfo._0024PIe());
 		}
 		return flag;
 	}

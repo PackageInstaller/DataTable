@@ -109,15 +109,15 @@ public class OldWorldClassicMainUICtrl : UIControllerBase
 			m_playerCurrency.UpdateAllCountText();
 		}
 		StoreUITask.UpdateRedPoint();
-		m_storeRedPoint._0024cpb();
+		m_storeRedPoint._0024Fpb();
 	}
 
 	private void RefreshRewardState()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		bool flag = gamePlayer._0024LxD();
+		bool flag = gamePlayer._0024JCe();
 		m_rewardState.SetToUIStateExtra(flag ? "Got" : "Get");
-		gamePlayer._0024mxD(out var , out var _2, out var _);
+		gamePlayer._0024kCe(out var , out var _2, out var _);
 		if (.Count > 0)
 		{
 			m_rewardTxt1.SetTextSafely(.get_Item(0).Count);
@@ -155,7 +155,7 @@ public class OldWorldClassicMainUICtrl : UIControllerBase
 
 	private void OnItemRewardClick(GameFunctionType _1, GameObject _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024MxD(_1, out var _2);
+		bool flag = GameStaticVar.gamePlayer._0024KCe(_1, out var _2);
 		if (_2 == 2005 && _1 == GameFunctionType.GameFunctionType_Mountain)
 		{
 			flag = true;

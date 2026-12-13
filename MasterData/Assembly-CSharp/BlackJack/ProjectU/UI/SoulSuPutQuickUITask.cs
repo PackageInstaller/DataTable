@@ -134,7 +134,7 @@ public class SoulSuPutQuickUITask(string _1) : UITask(typeof(SoulSuPutQuickUITas
 		}
 		SaveQuickInputSelection();
 		List<PropertiesId> propList = m_mainCtrl.m_chooseIds.Select((int result) => (PropertiesId)result).ToList();
-		List<SoulItemInfo> allInfos = m_playerContext.GamePlayer._0024odD(m_soulId, propList, m_mainCtrl.m_isLock, m_isSlimMode);
+		List<SoulItemInfo> allInfos = m_playerContext.GamePlayer._0024MiD(m_soulId, propList, m_mainCtrl.m_isLock, m_isSlimMode);
 		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
 		{
 			if (eventOnConfirmButtonClickConfirm != null)

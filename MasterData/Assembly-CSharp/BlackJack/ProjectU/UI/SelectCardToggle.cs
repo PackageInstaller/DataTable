@@ -61,7 +61,7 @@ public class SelectCardToggle : RollScrollItem
 	{
 		Text lightnametxt = m_lightnametxt;
 		Text lightnametxt2 = m_lightnametxt2;
-		string text = (m_darknametxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey));
+		string text = (m_darknametxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey));
 		string text3 = (lightnametxt2.text = text);
 		lightnametxt.text = text3;
 		if (!string.IsNullOrEmpty(_1.ToggleClickImage))
@@ -108,7 +108,7 @@ public class SelectCardToggle : RollScrollItem
 		onSelect = _1;
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		m_timetxt.text = "";
-		m_endTime = playerContext.GamePlayer._0024HRD(_1.ID);
+		m_endTime = playerContext.GamePlayer._0024zWD(_1.ID);
 		UpdateRemainTime(_1: true);
 		Transform transform = base.transform.Find("RedMark");
 		if (transform != null)
@@ -117,7 +117,7 @@ public class SelectCardToggle : RollScrollItem
 		}
 		if (config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP)
 		{
-			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024rvd(config.ID);
+			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024baD(config.ID);
 			if (cardGuaranteeTimesInfo != null)
 			{
 				m_mustGetCountText.SetTextSafely(cardGuaranteeTimesInfo.GuaranteedTimes - cardGuaranteeTimesInfo.CurSelectedTimes);
@@ -199,7 +199,7 @@ public class SelectCardToggle : RollScrollItem
 			{
 				m_lastUpdateTime = 0f;
 			}
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Common_Remain);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain);
 			m_timetxt.text = text + UIUtility.TimeSpanToString6(timeSpan);
 		}
 		else

@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class PrayerInfo
 {
 	[CompilerGenerated]
-	private bool _0024AKA;
+	private bool _0024llA;
 
 	[CompilerGenerated]
-	private Dictionary<int, List<int>> _0024bKA;
+	private Dictionary<int, List<int>> _0024LlA;
 
 	public bool IsPrayerBoxRewarded
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024AKA;
+			return _0024llA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AKA = value;
+			_0024llA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class PrayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bKA;
+			return _0024LlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bKA = value;
+			_0024LlA = value;
 		}
 	}
 

@@ -46,7 +46,7 @@ public sealed class ComposeSoulUIControllerSlot : UIControllerBase
 		m_itemNeedCount = _1;
 		m_itemID = _1;
 		m_itemtp = _1;
-		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024MOd(_1, _1);
+		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Qtd(_1, _1);
 		if (m_state != null)
 		{
 			if (num < _1)

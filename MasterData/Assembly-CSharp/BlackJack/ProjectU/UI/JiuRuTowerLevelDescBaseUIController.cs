@@ -77,8 +77,8 @@ public class JiuRuTowerLevelDescBaseUIController : UIControllerBase
 	public void UpdatePanel(int _1, string _1, int _1, JiuruTowerType _1, List<int> _1, int _1)
 	{
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
-		m_titleText.text = ConfigDataUtils._0024kGb(_1);
-		m_victoryCondText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(_1);
+		m_victoryCondText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_miniMapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		for (int i = 0; i < m_affixTabList.Count; i++)
 		{

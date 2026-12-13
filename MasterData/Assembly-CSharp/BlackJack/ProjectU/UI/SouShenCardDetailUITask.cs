@@ -255,16 +255,16 @@ public class SouShenCardDetailUITask(string _1) : UITask(typeof(SouShenCardDetai
 				m_actor = SouShenUIUtility.GetCharacterCardStaticActor(m_cardId, m_groupId);
 				if (m_actor == null)
 				{
-					m_actor = StaticActor.Builder._0024SnB(configDataSouShenCharacterCardInfo.CharacterId, StaticActorSourceFromType.SouShenCharacterCard) as StaticActor;
+					m_actor = StaticActor.Builder._0024NoB(configDataSouShenCharacterCardInfo.CharacterId, StaticActorSourceFromType.SouShenCharacterCard) as StaticActor;
 				}
-				m_characterInfo = GameStaticVar.gamePlayer._0024bWd(m_groupId, m_cardId);
+				m_characterInfo = GameStaticVar.gamePlayer._0024lbD(m_groupId, m_cardId);
 				if (m_characterInfo == null)
 				{
-					m_characterInfo = GameStaticVar.gamePlayer._0024Ywd(m_cardId);
-					IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(configDataSouShenCharacterCardInfo.CharacterId);
+					m_characterInfo = GameStaticVar.gamePlayer._0024IbD(m_cardId);
+					IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(configDataSouShenCharacterCardInfo.CharacterId);
 					if (staticActor != null && m_characterInfo != null)
 					{
-						m_characterInfo._0024kIB(staticActor, Singleton<SouShenLocalDataManager>.Instance.GetLocalCharCardSkill(m_cardId));
+						m_characterInfo._0024wjB(staticActor, Singleton<SouShenLocalDataManager>.Instance.GetLocalCharCardSkill(m_cardId));
 					}
 				}
 				break;
@@ -290,13 +290,13 @@ public class SouShenCardDetailUITask(string _1) : UITask(typeof(SouShenCardDetai
 				}
 			}
 			int num = SouShenCardGroupEditUtil.GetSouShenCardCost(m_cardId, list, null) * 100;
-			m_actor = SouShenCharacterHelper._0024MIB(configDataSouShenCharacterCardInfo2.CharacterId, 0, num) as StaticActor;
+			m_actor = SouShenCharacterHelper._0024YjB(configDataSouShenCharacterCardInfo2.CharacterId, 0, num) as StaticActor;
 			m_characterInfo = new SouShenCharacterCard(configDataSouShenCharacterCardInfo2);
-			m_characterInfo._0024kIB(m_actor, list);
+			m_characterInfo._0024wjB(m_actor, list);
 			break;
 		}
 		case SouShenCardType.SouShenCardType_Monster:
-			m_actor = GameStaticVar.gamePlayer._0024dWd(m_cardId) as StaticActor;
+			m_actor = GameStaticVar.gamePlayer._0024nbD(m_cardId) as StaticActor;
 			break;
 		}
 	}
@@ -363,7 +363,7 @@ public class SouShenCardDetailUITask(string _1) : UITask(typeof(SouShenCardDetai
 	private void OnChangeSkillButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("SouShenCardDetailUITask.OnChangeSkillButtonClick");
-		if (!m_isNpcCard && GameStaticVar.gamePlayer._0024Ywd(m_cardId) != null)
+		if (!m_isNpcCard && GameStaticVar.gamePlayer._0024IbD(m_cardId) != null)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
 			CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_skillPanelCtrl.m_panelState, "Show"));

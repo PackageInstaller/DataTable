@@ -7,43 +7,43 @@ namespace BlackJack.ProjectU.Common;
 public class EquipSeparatorCharacterInfo
 {
 	[CompilerGenerated]
-	private int _0024YeA;
-
-	[CompilerGenerated]
-	private List<int> _0024zeA;
-
-	[CompilerGenerated]
-	private List<int> _0024ZeA;
-
-	[CompilerGenerated]
-	private Dictionary<CharacterEquipType, long> _0024aEA;
-
-	[CompilerGenerated]
-	private long[] _0024AEA;
-
-	[CompilerGenerated]
-	private int _0024bEA;
-
-	[CompilerGenerated]
 	private int _0024BEA;
 
 	[CompilerGenerated]
-	private int _0024cEA;
+	private List<int> _0024cEA;
 
 	[CompilerGenerated]
-	private CharacterGodDemonRefInfo _0024CEA;
+	private List<int> _0024CEA;
+
+	[CompilerGenerated]
+	private Dictionary<CharacterEquipType, long> _0024dEA;
+
+	[CompilerGenerated]
+	private long[] _0024DEA;
+
+	[CompilerGenerated]
+	private int _0024eEA;
+
+	[CompilerGenerated]
+	private int _0024EEA;
+
+	[CompilerGenerated]
+	private int _0024fEA;
+
+	[CompilerGenerated]
+	private CharacterGodDemonRefInfo _0024FEA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YeA;
+			return _0024BEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024YeA = value;
+			_0024BEA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zeA;
+			return _0024cEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zeA = value;
+			_0024cEA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZeA;
+			return _0024CEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZeA = value;
+			_0024CEA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aEA;
+			return _0024dEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024aEA = value;
+			_0024dEA = value;
 		}
 	}
 
@@ -94,12 +94,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AEA;
+			return _0024DEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024AEA = value;
+			_0024DEA = value;
 		}
 	}
 
@@ -108,12 +108,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bEA;
+			return _0024eEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bEA = value;
+			_0024eEA = value;
 		}
 	}
 
@@ -122,12 +122,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BEA;
+			return _0024EEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BEA = value;
+			_0024EEA = value;
 		}
 	}
 
@@ -136,12 +136,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cEA;
+			return _0024fEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cEA = value;
+			_0024fEA = value;
 		}
 	}
 
@@ -150,12 +150,12 @@ public class EquipSeparatorCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CEA;
+			return _0024FEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CEA = value;
+			_0024FEA = value;
 		}
 	}
 
@@ -172,7 +172,7 @@ public class EquipSeparatorCharacterInfo
 		GodDemonInfo = new CharacterGodDemonRefInfo();
 	}
 
-	public EquipSeparatorCharacterInfo _0024uGb()
+	public EquipSeparatorCharacterInfo _0024WGb()
 	{
 		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = new EquipSeparatorCharacterInfo(CharId);
 		equipSeparatorCharacterInfo.ActiveSkillIds.AddRange(ActiveSkillIds);
@@ -187,12 +187,12 @@ public class EquipSeparatorCharacterInfo
 		equipSeparatorCharacterInfo.BigStarStepId = BigStarStepId;
 		if (GodDemonInfo != null)
 		{
-			equipSeparatorCharacterInfo.GodDemonInfo = GodDemonInfo._0024Zgb();
+			equipSeparatorCharacterInfo.GodDemonInfo = GodDemonInfo._0024cGb();
 		}
 		return equipSeparatorCharacterInfo;
 	}
 
-	public void _0024UGb()
+	public void _0024xGb()
 	{
 		EquipInfos.Clear();
 		for (int i = 0; i < SoulInstanceIds.Length; i++)
@@ -204,12 +204,12 @@ public class EquipSeparatorCharacterInfo
 		GodDemonInfo = new CharacterGodDemonRefInfo();
 	}
 
-	public int _0024vGb()
+	public int _0024XGb()
 	{
 		return ActiveSkillIds.Count + PassiveSkillIds.Count;
 	}
 
-	public bool _0024VGb()
+	public bool _0024yGb()
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharId);
 		if (configDataCharacterInfo == null)
@@ -223,7 +223,7 @@ public class EquipSeparatorCharacterInfo
 		return true;
 	}
 
-	public IEnumerable<int> _0024wGb()
+	public IEnumerable<int> _0024YGb()
 	{
 		if (GodDemonInfo == null)
 		{
@@ -263,7 +263,7 @@ public class EquipSeparatorCharacterInfo
 		}
 	}
 
-	public bool _0024WGb(int _1, out bool _1, out CharacterGodDemonSlotInfo _1)
+	public bool _0024zGb(int _1, out bool _1, out CharacterGodDemonSlotInfo _1)
 	{
 		_1 = false;
 		_1 = null;
@@ -278,7 +278,7 @@ public class EquipSeparatorCharacterInfo
 				if (value.JoinCharId == _1)
 				{
 					_1 = true;
-					_1 = value._0024AGb();
+					_1 = value._0024dGb();
 					return true;
 				}
 			}
@@ -290,7 +290,7 @@ public class EquipSeparatorCharacterInfo
 				if (value2.JoinCharId == _1)
 				{
 					_1 = false;
-					_1 = value2._0024AGb();
+					_1 = value2._0024dGb();
 					return true;
 				}
 			}

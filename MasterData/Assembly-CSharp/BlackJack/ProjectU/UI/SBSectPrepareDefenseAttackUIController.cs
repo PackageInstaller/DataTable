@@ -290,10 +290,10 @@ public class SBSectPrepareDefenseAttackUIController : UIControllerBase
 			}
 			dictionary.get_Item(key).Deployed = true;
 		}
-		int num = ((_1.DefenderSummaryInfo == null) ? GameStaticVar.gamePlayer._0024VdD() : _1.DefenderSummaryInfo.Level);
+		int num = ((_1.DefenderSummaryInfo == null) ? GameStaticVar.gamePlayer._0024uiD() : _1.DefenderSummaryInfo.Level);
 		foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in _1.DefenderInfo.CityDefenceInfos)
 		{
-			cityDefenceInfo.Value.TotalPower = _1.DefenderInfo._0024qlb(cityDefenceInfo.Key, num);
+			cityDefenceInfo.Value.TotalPower = _1.DefenderInfo._0024Tlb(cityDefenceInfo.Key, num);
 		}
 		UpdateCommonInfo(_1.DefenderInfo.CityDefenceInfos, _1);
 	}

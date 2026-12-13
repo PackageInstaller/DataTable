@@ -39,14 +39,14 @@ public class EquipSeparatorStarSoulUI : UIControllerBase
 		try
 		{
 			m_staticActor = _1;
-			CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024hjC().LastOrDefault();
+			CharacterStargazingStepInfo characterStargazingStepInfo = m_staticActor._0024DNC().LastOrDefault();
 			if (characterStargazingStepInfo == null || characterStargazingStepInfo.Level <= 0)
 			{
 				m_mainUIState.SetToUIStateExtra("None");
 				return;
 			}
-			int num = m_staticActor._0024JjC();
-			CharacterStargazingStepInfo characterStargazingStepInfo2 = m_staticActor._0024IjC(num);
+			int num = m_staticActor._0024gNC();
+			CharacterStargazingStepInfo characterStargazingStepInfo2 = m_staticActor._0024fNC(num);
 			if (characterStargazingStepInfo2 == null)
 			{
 				m_mainUIState.SetToUIStateExtra("None");
@@ -62,13 +62,13 @@ public class EquipSeparatorStarSoulUI : UIControllerBase
 			m_topicText.text = configDataCharacterStargazingStepInfo.Name;
 			if (characterStargazingStepInfo2.Level == 0)
 			{
-				m_destext.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotUnlocked));
+				m_destext.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked));
 				return;
 			}
-			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_staticActor._0024rgd(configDataCharacterStargazingStepInfo.ID, characterStargazingStepInfo2.Level);
+			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = m_staticActor._0024TKd(configDataCharacterStargazingStepInfo.ID, characterStargazingStepInfo2.Level);
 			if (configDataCharacterStargazingLevelInfo != null)
 			{
-				m_destext.SetTextSafely(ConfigDataUtils._0024kGb(configDataCharacterStargazingLevelInfo.Descript2StrKey));
+				m_destext.SetTextSafely(ConfigDataUtils._0024MGb(configDataCharacterStargazingLevelInfo.Descript2StrKey));
 			}
 			m_changeButton.SetActiveSafely(_1: true);
 		}

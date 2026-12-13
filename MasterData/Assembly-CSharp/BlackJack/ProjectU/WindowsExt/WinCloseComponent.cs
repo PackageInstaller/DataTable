@@ -9,6 +9,13 @@ public class WinCloseComponent : MonoBehaviour
 
 	private void Start()
 	{
-		enabled = false;
+		if (m_enableConfirmMsgBox)
+		{
+			Singleton<WinClose>.Instance.Init();
+		}
+		else
+		{
+			enabled = false;
+		}
 	}
 }

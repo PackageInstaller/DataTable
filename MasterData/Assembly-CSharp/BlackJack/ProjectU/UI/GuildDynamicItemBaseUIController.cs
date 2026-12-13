@@ -89,7 +89,7 @@ public class GuildDynamicItemBaseUIController : MonoBehaviour
 			DateTime sendTime = MomentInfo.SendTime;
 			if (sendTime.Day < currServerTime.Day)
 			{
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
 				m_sendTimeTxt.text = sendTime.ToString(text);
 			}
 			else

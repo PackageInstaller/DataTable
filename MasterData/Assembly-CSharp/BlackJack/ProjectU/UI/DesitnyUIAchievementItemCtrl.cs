@@ -108,128 +108,128 @@ public class DesitnyUIAchievementItemCtrl : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			m_title.text = ConfigDataUtils._0024kGb(_1._0024agd().NameStrKey);
-			_1._0024bgd();
+			m_title.text = ConfigDataUtils._0024MGb(_1._0024CKd().NameStrKey);
+			_1._0024DKd();
 		}
-		if (_1._0024Cgd())
+		if (_1._0024fKd())
 		{
 			m_commonUIState.SetToUIStateExtra("Get");
 		}
-		else if (_1._0024cgd())
+		else if (_1._0024EKd())
 		{
 			m_commonUIState.SetToUIStateExtra("Complete");
 		}
-		else if (_1._0024agd().SkipTicketNum > 0)
+		else if (_1._0024CKd().SkipTicketNum > 0)
 		{
 			m_commonUIState.SetToUIStateExtra("Settlement");
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_StarArchTicketId);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt);
-			int num = GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType);
-			bool flag = GameStaticVar.gamePlayer._0024ZhD(_1, _1._0024ZFd(), out var _);
-			UIUtility.SetNumberTextColor(m_skipTicketItemNum, num, _1._0024agd().SkipTicketNum);
-			m_progress2.text = $"{_1._0024Agd()}/{_1._0024bgd()}";
+			int num = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType);
+			bool flag = GameStaticVar.gamePlayer._0024PMD(_1, _1._0024cKd(), out var _);
+			UIUtility.SetNumberTextColor(m_skipTicketItemNum, num, _1._0024CKd().SkipTicketNum);
+			m_progress2.text = $"{_1._0024dKd()}/{_1._0024DKd()}";
 			m_skipBtn.interactable = flag;
 			m_skipBtnCtrl.SetToUIStateExtra(flag ? "Normal" : "Grey");
 		}
 		else
 		{
 			m_commonUIState.SetToUIStateExtra("Normal");
-			m_progress.text = $"{_1._0024Agd()}/{_1._0024bgd()}";
+			m_progress.text = $"{_1._0024dKd()}/{_1._0024DKd()}";
 		}
 		m_data = _1;
 		m_description.gameObject.SetActive(value: true);
 		string arg = "";
 		string arg2 = "";
-		switch (_1._0024agd().CompleteType)
+		switch (_1._0024CKd().CompleteType)
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Fight:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Level:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_InnerPower:
-			arg = ConfigDataUtils._0024KGb((StringTableId)(114 + _1._0024agd().P1 - 1));
+			arg = ConfigDataUtils._0024nGb((StringTableId)(114 + _1._0024CKd().P1 - 1));
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WeaponEnhance:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_EquipEnhance:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Star:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Enchantment:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DelegateMission:
 		{
-			ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024agd().P1);
-			arg = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.NameStrKey) : _1._0024agd().P1.ToString());
+			ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1._0024CKd().P1);
+			arg = ((configDataDelegateMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey) : _1._0024CKd().P1.ToString());
 			break;
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Rift:
 		{
-			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1._0024agd().P1);
-			arg = ((configDataRiftSectionInfo != null) ? ConfigDataUtils._0024kGb(configDataRiftSectionInfo.NameStrKey) : _1._0024agd().P1.ToString());
+			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1._0024CKd().P1);
+			arg = ((configDataRiftSectionInfo != null) ? ConfigDataUtils._0024MGb(configDataRiftSectionInfo.NameStrKey) : _1._0024CKd().P1.ToString());
 			break;
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_RiftWithCharId:
 		{
-			ConfigDataRiftSectionInfo configDataRiftSectionInfo2 = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1._0024agd().P1);
-			arg = ((configDataRiftSectionInfo2 != null) ? ConfigDataUtils._0024kGb(configDataRiftSectionInfo2.NameStrKey) : _1._0024agd().P1.ToString());
-			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024agd().P2);
-			arg2 = ((configDataCharacterInfo2 != null) ? ConfigDataUtils._0024kGb(configDataCharacterInfo2.NameStrKey) : _1._0024agd().P2.ToString());
+			ConfigDataRiftSectionInfo configDataRiftSectionInfo2 = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1._0024CKd().P1);
+			arg = ((configDataRiftSectionInfo2 != null) ? ConfigDataUtils._0024MGb(configDataRiftSectionInfo2.NameStrKey) : _1._0024CKd().P1.ToString());
+			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024CKd().P2);
+			arg2 = ((configDataCharacterInfo2 != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo2.NameStrKey) : _1._0024CKd().P2.ToString());
 			break;
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccRiftWin:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccMysteryWin:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccArenaWin:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccWayPointEventFortuitous:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateMission:
-			arg = _1._0024agd().P1.ToString();
+			arg = _1._0024CKd().P1.ToString();
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WayPointEvent:
 		{
-			ConfigDataWayPointEventInfo configDataWayPointEventInfo2 = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1._0024agd().P1);
-			arg = ((configDataWayPointEventInfo2 != null) ? ConfigDataUtils._0024kGb(configDataWayPointEventInfo2.NameStrKey) : _1._0024agd().P1.ToString());
+			ConfigDataWayPointEventInfo configDataWayPointEventInfo2 = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1._0024CKd().P1);
+			arg = ((configDataWayPointEventInfo2 != null) ? ConfigDataUtils._0024MGb(configDataWayPointEventInfo2.NameStrKey) : _1._0024CKd().P1.ToString());
 			break;
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WayPointEventWithCharId:
 		{
-			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1._0024agd().P1);
-			arg = ((configDataWayPointEventInfo != null) ? ConfigDataUtils._0024kGb(configDataWayPointEventInfo.NameStrKey) : _1._0024agd().P1.ToString());
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024agd().P2);
-			arg2 = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey) : _1._0024agd().P2.ToString());
+			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1._0024CKd().P1);
+			arg = ((configDataWayPointEventInfo != null) ? ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey) : _1._0024CKd().P1.ToString());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024CKd().P2);
+			arg2 = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : _1._0024CKd().P2.ToString());
 			break;
 		}
 		}
 		try
 		{
-			string text = ConfigDataUtils._0024kGb(_1._0024agd().AchieveDescStrKey);
+			string text = ConfigDataUtils._0024MGb(_1._0024CKd().AchieveDescStrKey);
 			if (string.IsNullOrEmpty(text))
 			{
-				text = _1._0024agd().AchieveDescStrKey;
+				text = _1._0024CKd().AchieveDescStrKey;
 			}
 			m_description.text = string.Format(text, arg, arg2);
 		}
 		catch
 		{
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FalseDescription);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseDescription);
 			m_description.text = text2;
 		}
 		m_ItemIcon1.SetNoItemInfo();
 		m_ItemIcon2.SetNoItemInfo();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1._0024agd().DropReward, out var _3);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(_1._0024CKd().DropReward, out var _3);
 		if (_3.Count > 0)
 		{
 			m_ItemIcon1.SetItemInfo(_3.get_Item(0), _3.get_Item(0).m_count > 0);
@@ -238,7 +238,7 @@ public class DesitnyUIAchievementItemCtrl : UIControllerBase
 				m_ItemIcon2.SetItemInfo(_3.get_Item(1), _3.get_Item(1).m_count > 0);
 			}
 		}
-		m_FootPrintAchievementInfo = _1._0024agd();
+		m_FootPrintAchievementInfo = _1._0024CKd();
 	}
 
 	private void OnClickPickButton(UIControllerBase _1)

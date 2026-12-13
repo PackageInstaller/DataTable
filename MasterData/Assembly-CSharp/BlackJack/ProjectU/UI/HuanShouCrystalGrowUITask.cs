@@ -19,7 +19,7 @@ public class HuanShouCrystalGrowUITask : UITask
 
 		public void CheckValid()
 		{
-			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024wXD().GetValueSafely(plateIndex);
+			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024ude().GetValueSafely(plateIndex);
 			if (valueSafely == null || !valueSafely.SlotCrystalIdList.Contains(selectCrystalInstanceId))
 			{
 				plateIndex = -1;
@@ -123,7 +123,7 @@ public class HuanShouCrystalGrowUITask : UITask
 			{
 				return 0L;
 			}
-			return m_currCrystal._0024uFe();
+			return m_currCrystal._0024gme();
 		}
 	}
 
@@ -176,7 +176,7 @@ public class HuanShouCrystalGrowUITask : UITask
 		{
 			if (m_currCrystal != null)
 			{
-				m_currCrystal = m_playerContext.GamePlayer._0024RXD(m_currCrystal._0024uFe());
+				m_currCrystal = m_playerContext.GamePlayer._0024Pde(m_currCrystal._0024gme());
 			}
 			StartUpdatePipeLine();
 		}
@@ -198,7 +198,7 @@ public class HuanShouCrystalGrowUITask : UITask
 			}
 			else
 			{
-				m_currCrystal = m_playerContext.GamePlayer._0024RXD(structParam);
+				m_currCrystal = m_playerContext.GamePlayer._0024Pde(structParam);
 			}
 			m_showPlateInfo.selectCrystalInstanceId = structParam;
 			m_showPlateInfo.plateIndex = uIIntentCustom.GetStructParam<int>("PlateIndex");
@@ -243,16 +243,16 @@ public class HuanShouCrystalGrowUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnBagItemChange);
-		m_playerContext.GamePlayer._0024hkd(OnBagItemChange, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024hkd(OnBagItemChange, ItemType.ItemType_Currency, 0);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnBagItemChange);
+		m_playerContext.GamePlayer._0024kOd(OnBagItemChange, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024kOd(OnBagItemChange, ItemType.ItemType_Currency, 0);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnBagItemChange);
-		m_playerContext.GamePlayer._0024Hkd(OnBagItemChange, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024Hkd(OnBagItemChange, ItemType.ItemType_Currency, 0);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnBagItemChange);
+		m_playerContext.GamePlayer._0024KOd(OnBagItemChange, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024KOd(OnBagItemChange, ItemType.ItemType_Currency, 0);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -561,7 +561,7 @@ public class HuanShouCrystalGrowUITask : UITask
 		m_chooseDecomposeCrystals.Clear();
 		m_currCrystal = null;
 		UpdateShowCrystals();
-		m_currCrystal = m_showCrystals.Find((SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance) => sBSectHuanShouCrystalInstance._0024uFe() == _1);
+		m_currCrystal = m_showCrystals.Find((SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance) => sBSectHuanShouCrystalInstance._0024gme() == _1);
 		if (m_currCrystal == null && m_showCrystals.Count > 0)
 		{
 			m_currCrystal = m_showCrystals.get_Item(0);
@@ -600,7 +600,7 @@ public class HuanShouCrystalGrowUITask : UITask
 	private void UpdateShowCrystals()
 	{
 		m_showCrystals.Clear();
-		List<SBSectHuanShouCrystalInstance> list = GameStaticVar.gamePlayer._0024Cwd();
+		List<SBSectHuanShouCrystalInstance> list = GameStaticVar.gamePlayer._0024MAD();
 		if (m_filterCtrl != null)
 		{
 			foreach (SBSectHuanShouCrystalInstance item in list)
@@ -632,7 +632,7 @@ public class HuanShouCrystalGrowUITask : UITask
 	public bool CanCrystalEvolve(long _1)
 	{
 		int _2;
-		return m_playerContext.GamePlayer._0024TXD(_1, out _2);
+		return m_playerContext.GamePlayer._0024Rde(_1, out _2);
 	}
 
 	private void RefreshTabPanel(bool _1)
@@ -677,11 +677,11 @@ public class HuanShouCrystalGrowUITask : UITask
 
 	private bool CanCrystalDecompose(SBSectHuanShouCrystalInstance _1, bool _1)
 	{
-		if (_1 == null || _1._0024zFe() == null)
+		if (_1 == null || _1._0024lme() == null)
 		{
 			return false;
 		}
-		if (_1._0024zFe().IsLocked)
+		if (_1._0024lme().IsLocked)
 		{
 			if (_1)
 			{

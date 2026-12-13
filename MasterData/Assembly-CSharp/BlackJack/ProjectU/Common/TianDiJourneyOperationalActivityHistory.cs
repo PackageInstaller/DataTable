@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyOperationalActivityHistory
 {
 	[CompilerGenerated]
-	private int _0024utA;
+	private int _0024EuA;
 
 	[CompilerGenerated]
-	private DateTime _0024UtA;
+	private DateTime _0024fuA;
 
 	[CompilerGenerated]
-	private DateTime _0024vtA;
+	private DateTime _0024FuA;
 
 	public int ActivityId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024utA;
+			return _0024EuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024utA = value;
+			_0024EuA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class TianDiJourneyOperationalActivityHistory
 		[CompilerGenerated]
 		get
 		{
-			return _0024UtA;
+			return _0024fuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UtA = value;
+			_0024fuA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class TianDiJourneyOperationalActivityHistory
 		[CompilerGenerated]
 		get
 		{
-			return _0024vtA;
+			return _0024FuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vtA = value;
+			_0024FuA = value;
 		}
 	}
 }

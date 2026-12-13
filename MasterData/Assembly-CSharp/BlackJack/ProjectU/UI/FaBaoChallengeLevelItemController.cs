@@ -51,7 +51,7 @@ public class FaBaoChallengeLevelItemController : UIControllerBase
 			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)configDataCharacterInfo.ActorSign);
 			m_headImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
 			m_signImg.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 			m_detailObj.SetActiveSafely(m_skillId > 0);
 		}
 	}

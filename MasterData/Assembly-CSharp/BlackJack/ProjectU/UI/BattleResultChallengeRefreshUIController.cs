@@ -63,10 +63,10 @@ public class BattleResultChallengeRefreshUIController : UIControllerBase
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+			BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 			if (battleResultStatInfo != null && battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(BattleStaticVar.hostUserId, out value))
 			{
-				m_leftTeamCtrl.UpdateView(value, BattleHelper._0024HUb());
+				m_leftTeamCtrl.UpdateView(value, BattleHelper._0024mUb());
 			}
 		}
 	}

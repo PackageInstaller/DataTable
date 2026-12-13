@@ -9,12 +9,12 @@ public class ActorBufReplaceBufBySelfAfterCastSkill : ActorBufReplaceBuf
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024wr(), _0024Pr(), _0024qr());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Vr(), _0024pr(), _0024Pr());
 	}
 
-	protected int _0024wr()
+	protected int _0024Vr()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

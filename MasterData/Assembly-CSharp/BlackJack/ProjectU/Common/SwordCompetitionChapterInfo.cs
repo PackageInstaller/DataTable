@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common;
 public class SwordCompetitionChapterInfo
 {
 	[CompilerGenerated]
-	private int _0024MsA;
+	private int _0024xSA;
 
 	public List<int> FinishedPointIds = new List<int>();
 
@@ -17,16 +17,16 @@ public class SwordCompetitionChapterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MsA;
+			return _0024xSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MsA = value;
+			_0024xSA = value;
 		}
 	}
 
-	public bool _0024Nmb()
+	public bool _0024rmb()
 	{
 		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(ChapterId);
 		return configDataSwordCompetitionChapterInfo.SwordCompetitionPointIds.Intersect(FinishedPointIds).Count() == configDataSwordCompetitionChapterInfo.SwordCompetitionPointIds.Count;

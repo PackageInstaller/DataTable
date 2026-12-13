@@ -43,7 +43,7 @@ public class BattleResultRefinerBloodUIController : BattleResultProcessUIControl
 		this.SetActiveSafely(_1: false);
 		if (_1.battleType == BattleType.BattleType_XiyouStory || _1.battleType == BattleType.BattleType_XiyouStoryBoss)
 		{
-			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 			int mosterRefinerHpMax = xiyouGameInfo.MosterRefinerHpMax;
 			int beforeBattleRefinnerHp = _1.beforeBattleRefinnerHp;
 			int mosterRefinerCurHp = xiyouGameInfo.MosterRefinerCurHp;

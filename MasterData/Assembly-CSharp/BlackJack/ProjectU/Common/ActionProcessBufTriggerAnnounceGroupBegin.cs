@@ -10,7 +10,7 @@ public class ActionProcessBufTriggerAnnounceGroupBegin : ActionProcess
 		m_type = ProcessType.ProcessType_BufTriggerAnnounceGroupBegin;
 	}
 
-	public override bool _0024iBd()
+	public override bool _0024kgd()
 	{
 		return false;
 	}

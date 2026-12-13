@@ -72,15 +72,15 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 		string text = "";
 		if (m_btnType == MemoryBtnType.HeroId)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampDiary_Tip2);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip2);
 		}
 		else if (m_btnType == MemoryBtnType.MemoryId)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampDiary_Tip3);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip3);
 		}
 		else if (m_btnType == MemoryBtnType.PassengerId)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampDiary_Tip4);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip4);
 		}
 		else if (m_operationList.Count > 0)
 		{
@@ -89,7 +89,7 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataCharacterInCamp.CharacterID);
 			if (configDataCharacterInfo != null)
 			{
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampDiary_Tip5), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey));
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip5), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey));
 			}
 		}
 		m_titleText.text = text;

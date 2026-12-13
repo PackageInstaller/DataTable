@@ -64,19 +64,19 @@ public class StoreExchangePanel : StoreNormalPanel<StoreExchangeWareItem, StoreE
 	public void UpdateContent(StoreId _1)
 	{
 		m_storeId = _1;
-		FixedStore storeInfo = PlayerContext.GamePlayer._0024nOD((int)_1);
-		List<StoreExchangeItemData> list = (from fixedStoreItem in storeInfo._0024Hib()
-			where storeInfo._0024iib(fixedStoreItem, 1, out var _)
+		FixedStore storeInfo = PlayerContext.GamePlayer._0024duD((int)_1);
+		List<StoreExchangeItemData> list = (from fixedStoreItem in storeInfo._0024kib()
+			where storeInfo._0024Kib(fixedStoreItem, 1, out var _)
 			select new StoreExchangeItemData
 			{
-				materialItemInfos = fixedStoreItem._0024PHb(),
-				goodsItemInfo = fixedStoreItem._0024kHb(),
-				currentExchangeTimes = fixedStoreItem._0024rHb(),
-				maxLimitExchangeTimes = fixedStoreItem._0024RHb(),
+				materialItemInfos = fixedStoreItem._0024sHb(),
+				goodsItemInfo = fixedStoreItem._0024MHb(),
+				currentExchangeTimes = fixedStoreItem._0024THb(),
+				maxLimitExchangeTimes = fixedStoreItem._0024uHb(),
 				refreshType = fixedStoreItem.RefreshType,
 				lockedType = fixedStoreItem.LockType,
-				lockParam1 = fixedStoreItem._0024Aib(),
-				lockLevel = fixedStoreItem._0024bib(),
+				lockParam1 = fixedStoreItem._0024dib(),
+				lockLevel = fixedStoreItem._0024Dib(),
 				satisfy = getSatify(fixedStoreItem),
 				itemfix = fixedStoreItem
 			}).ToList();
@@ -110,16 +110,16 @@ public class StoreExchangePanel : StoreNormalPanel<StoreExchangeWareItem, StoreE
 
 	private bool getSatify(FixedStoreItem _1)
 	{
-		foreach (ItemInfo item in _1._0024PHb())
+		foreach (ItemInfo item in _1._0024sHb())
 		{
 			if (item.ItemType == ItemType.ItemType_Currency)
 			{
-				if (PlayerContext.GamePlayer._0024BeD((CurrencyType)item.ItemId) < item.Count)
+				if (PlayerContext.GamePlayer._0024ajD((CurrencyType)item.ItemId) < item.Count)
 				{
 					return false;
 				}
 			}
-			else if (PlayerContext.GamePlayer._0024MOd(item.ItemId, item.ItemType) < item.Count)
+			else if (PlayerContext.GamePlayer._0024Qtd(item.ItemId, item.ItemType) < item.Count)
 			{
 				return false;
 			}

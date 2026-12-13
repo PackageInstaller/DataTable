@@ -60,7 +60,7 @@ public sealed class ConfigDataDelegateCondTypeInfo : IMessage<ConfigDataDelegate
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc2StrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataDelegateCondTypeInfo : IMessage<ConfigDataDelegate
 		}
 	}
 
-	public string Desc2 => ConfigDataUtils._0024kGb(Desc2StrKey);
+	public string Desc2 => ConfigDataUtils._0024MGb(Desc2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDelegateCondTypeInfo()

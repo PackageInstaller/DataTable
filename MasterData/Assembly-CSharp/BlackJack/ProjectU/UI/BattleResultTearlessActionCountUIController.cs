@@ -32,7 +32,7 @@ public class BattleResultTearlessActionCountUIController : BattleResultProcessUI
 	public void UpdateView(BattleResultDataCollection _1)
 	{
 		m_canStart = true;
-		m_countText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziEndTurn), GetTurnCount());
+		m_countText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), GetTurnCount());
 	}
 
 	private int GetTurnCount()
@@ -42,7 +42,7 @@ public class BattleResultTearlessActionCountUIController : BattleResultProcessUI
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_battleTurnCount;

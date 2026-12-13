@@ -10,26 +10,26 @@ public abstract class ActorBufCreateGroundBufBetweenOwnerAndSrc : ActorBufTrigge
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (m_srcActorChar != null && !m_srcActorChar._0024QbC() && !m_srcActorChar._0024sEC())
+		if (m_srcActorChar != null && !m_srcActorChar._0024MFC() && !m_srcActorChar._0024ojC())
 		{
 			this._0024Op(_0024eM(), _0024DM(), false, false);
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 		if (m_srcActorChar != null)
 		{
-			m_srcActorChar._0024PcC(this);
+			m_srcActorChar._0024lGC(this);
 		}
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
+		base._0024HkC();
 		if (m_srcActorChar == null)
 		{
 			return;
@@ -40,7 +40,7 @@ public abstract class ActorBufCreateGroundBufBetweenOwnerAndSrc : ActorBufTrigge
 			if (m_srcActorChar == battleActorBase)
 			{
 				m_srcActorChar.EventOnActorRetreat -= _0024dM;
-				m_owner._0024JcC(this);
+				m_owner._0024fGC(this);
 			}
 		};
 	}
@@ -51,24 +51,24 @@ public abstract class ActorBufCreateGroundBufBetweenOwnerAndSrc : ActorBufTrigge
 		if (m_srcActorChar == _1)
 		{
 			m_srcActorChar.EventOnActorRetreat -= _0024dM;
-			m_owner._0024JcC(this);
+			m_owner._0024fGC(this);
 		}
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
 		if (m_srcActorChar != null)
 		{
-			m_srcActorChar._0024qcC(this);
+			m_srcActorChar._0024LGC(this);
 		}
-		base._0024pFC();
+		base._0024LkC();
 	}
 
 	protected IEnumerable<Grid2D> _0024DM()
 	{
 		HashSet<Grid2D> hashSet = new HashSet<Grid2D>();
-		Grid2D grid2D = m_owner._0024pbC();
-		Grid2D grid2D2 = m_srcActorChar._0024pbC();
+		Grid2D grid2D = m_owner._0024lFC();
+		Grid2D grid2D2 = m_srcActorChar._0024lFC();
 		int num = ((grid2D.X < grid2D2.X) ? grid2D.X : grid2D2.X);
 		int num2 = ((grid2D.X >= grid2D2.X) ? grid2D.X : grid2D2.X);
 		int num3 = ((grid2D.Y < grid2D2.Y) ? grid2D.Y : grid2D2.Y);
@@ -91,7 +91,7 @@ public abstract class ActorBufCreateGroundBufBetweenOwnerAndSrc : ActorBufTrigge
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public int _0024AGC()
+	public int _0024xKC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

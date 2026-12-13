@@ -50,7 +50,7 @@ public class AddTicketUIController : UIControllerBase
 
 	public void UpdateView(AddTicketContext _1)
 	{
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeTip);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip);
 		m_leftItemCountText.text = string.Format(format, _1.leftItemCount);
 		m_needItemCountText.text = _1.needItemCount.ToString();
 		m_ticketCountText.text = _1.changeTicketCount.ToString();

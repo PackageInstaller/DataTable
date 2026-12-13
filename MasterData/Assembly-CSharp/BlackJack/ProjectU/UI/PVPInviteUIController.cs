@@ -89,19 +89,19 @@ public class PVPInviteUIController : UIControllerBase
 			m_playerNameText.text = m_inviteInfo.m_inviterName;
 			if (m_inviteInfo.m_battleType == 22)
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaBeInvited);
 			}
 			else if (m_inviteInfo.m_battleType == 60)
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
 			}
 			else if (m_inviteInfo.m_battleType == 75)
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlusBeInvited);
 			}
 			else
 			{
-				m_pvpTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaBattleBeInvited);
+				m_pvpTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaBattleBeInvited);
 			}
 			PracticeMapUIData practiceMapInfo = BattlePracticeSelectMapUITask.GetPracticeMapInfo((BattleType)m_inviteInfo.m_battleType, m_inviteInfo.m_battleSceneId);
 			if (practiceMapInfo != null)

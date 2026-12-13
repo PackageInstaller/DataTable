@@ -10,14 +10,14 @@ public class SoulPlanDataSection : SoulPlanDataSectionBase, IClientDataSection, 
 	{
 		ClearInitedData();
 		SoulPlanDataSectionNtf soulPlanDataSectionNtf = _1 as SoulPlanDataSectionNtf;
-		_0024jcb((ushort)soulPlanDataSectionNtf.Version, (ushort)soulPlanDataSectionNtf.Version);
+		_0024Kcb((ushort)soulPlanDataSectionNtf.Version, (ushort)soulPlanDataSectionNtf.Version);
 		foreach (ProSoulPlanInfo soulPlanInfo in soulPlanDataSectionNtf.SoulPlanInfos)
 		{
-			m_soulPlanInfoList.Add(PBTransformer._0024QEB(soulPlanInfo));
+			m_soulPlanInfoList.Add(PBTransformer._0024efB(soulPlanInfo));
 		}
 		foreach (ProSoulFilterPlanInfo filterPlanInfo in soulPlanDataSectionNtf.FilterPlanInfos)
 		{
-			m_filterPlanInfos.Add(PBTransformer._0024REB(filterPlanInfo));
+			m_filterPlanInfos.Add(PBTransformer._0024ffB(filterPlanInfo));
 		}
 	}
 

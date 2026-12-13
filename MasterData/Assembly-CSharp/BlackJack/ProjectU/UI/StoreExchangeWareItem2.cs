@@ -120,7 +120,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 		bool flag = SetUnlockState(_1.sellout, _1.lockedType, _1.lockParam1, _1.lockLevel);
 		SetItemInfo(_1.goodsItemInfo);
 		SetLimitTime(_1.maxLimitExchangeTimes, _1.currentExchangeTimes, flag, _1.refreshType, _1.itemfix.ResetParam);
-		SetOtherInfo(_1.materialItemInfos, _1.sellout, flag, _1.itemfix._0024vHb(), _1.itemfix._0024VHb());
+		SetOtherInfo(_1.materialItemInfos, _1.sellout, flag, _1.itemfix._0024XHb(), _1.itemfix._0024yHb());
 		SetDiscount();
 		ShowSurplus(_1);
 		if (flag)
@@ -129,7 +129,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 		}
 		else
 		{
-			SetNew(_1.itemfix._0024JHb());
+			SetNew(_1.itemfix._0024mHb());
 		}
 	}
 
@@ -153,7 +153,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 				ConfigDataPrestigeLevelInfo configDataPrestigeLevelInfo = ConfigDataLoader.Instance.GetConfigDataPrestigeLevelInfo(_1);
 				if (configDataPrestigeLevelInfo != null)
 				{
-					m_txtunlockLvName.text = ConfigDataUtils._0024kGb(configDataPrestigeLevelInfo.NameStrKey);
+					m_txtunlockLvName.text = ConfigDataUtils._0024MGb(configDataPrestigeLevelInfo.NameStrKey);
 					ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo(_1);
 					if (configDataDistrictInfo != null)
 					{
@@ -175,7 +175,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 			{
 				m_commonUIState.SetToUIStateExtra("HomeUnlockConditon");
 				ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1);
-				m_txtLevel.text = ((configDataNumberInfo == null) ? _1.ToString() : ConfigDataUtils._0024kGb(configDataNumberInfo.ComplexStrKey));
+				m_txtLevel.text = ((configDataNumberInfo == null) ? _1.ToString() : ConfigDataUtils._0024MGb(configDataNumberInfo.ComplexStrKey));
 				result = true;
 				break;
 			}
@@ -185,24 +185,24 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 				{
 					if (_1 == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 					{
-						m_txtunlock.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditLockHint);
+						m_txtunlock.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditLockHint);
 						if (m_data.itemfix != null)
 						{
 							int storeItemUnlockParam = m_data.itemfix.Cfg.StoreItemUnlockParam1;
 							ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(storeItemUnlockParam);
 							if (configDataWayPointEventInfo != null)
 							{
-								string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_StoreWayPointLock);
+								string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StoreWayPointLock);
 								if (!string.IsNullOrEmpty(text))
 								{
-									m_txtunlock.text = string.Format(text, ConfigDataUtils._0024kGb(configDataWayPointEventInfo.NameStrKey));
+									m_txtunlock.text = string.Format(text, ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey));
 								}
 							}
 						}
 					}
 					else
 					{
-						m_txtunlock.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditLockHint);
+						m_txtunlock.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditLockHint);
 					}
 				}
 				m_txtunlockType.text = "";
@@ -252,27 +252,27 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 			switch (_1)
 			{
 			case StoreItemRefreshType.StoreItemRefreshType_WeekTime:
-				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_WeekBuyLimit), _1);
+				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_WeekBuyLimit), _1);
 				break;
 			case StoreItemRefreshType.StoreItemRefreshType_MonthTime:
-				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_MonthBuyLimit), _1);
+				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_MonthBuyLimit), _1);
 				break;
 			case StoreItemRefreshType.StoreItemRefreshType_FixedTime:
 				if (_1 == 1)
 				{
-					string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_DayBuyLimit);
+					string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_DayBuyLimit);
 					m_limitNameTxt.text = string.Format(format2, _1);
 				}
 				else
 				{
-					string arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_BuyLimit), _1);
-					string arg2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+					string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit), _1);
+					string arg2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 					m_limitNameTxt.text = $"{_1}{arg2}{arg}";
 				}
 				break;
 			default:
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_BuyLimit);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
 				m_limitNameTxt.text = string.Format(format, _1);
 				break;
 			}
@@ -289,7 +289,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 		if (_1.Count >= 1)
 		{
 			m_txtValue1.text = _1.get_Item(0).Count.ToString();
-			string text = BagItemHelper._0024lKB(_1.get_Item(0).ItemType, _1.get_Item(0).ItemId);
+			string text = BagItemHelper._0024kLB(_1.get_Item(0).ItemType, _1.get_Item(0).ItemId);
 			if (!string.IsNullOrEmpty(text))
 			{
 				m_currencyicon1.sprite = AssetUtility.GetSprite(text);
@@ -302,7 +302,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 		if (_1.Count >= 2)
 		{
 			m_txtValue2.text = _1.get_Item(1).Count.ToString();
-			string text2 = BagItemHelper._0024lKB(_1.get_Item(1).ItemType, _1.get_Item(1).ItemId);
+			string text2 = BagItemHelper._0024kLB(_1.get_Item(1).ItemType, _1.get_Item(1).ItemId);
 			if (!string.IsNullOrEmpty(text2))
 			{
 				m_currencyicon2.sprite = AssetUtility.GetSprite(text2);
@@ -323,7 +323,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 		m_fRefreshTime = 0f;
 		if (m_goDaysLater.gameObject.activeSelf)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 			m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(_1 - PlayerContext.GetCurrServerTime()));
 			m_fRefreshTime = 1f;
 		}
@@ -377,12 +377,12 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 
 	public static void ClearNew(int _1)
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024NUd(GameFunctionType.GameFunctionType_FixedStore, _1);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_FixedStore, _1);
 	}
 
 	public static bool IsNew(int _1)
 	{
-		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lUd(GameFunctionType.GameFunctionType_FixedStore, _1);
+		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzd(GameFunctionType.GameFunctionType_FixedStore, _1);
 	}
 
 	public static int StoreItemRefreshTurnID(FixedStoreItem _1)
@@ -392,7 +392,7 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 		{
 			return 0;
 		}
-		return _1._0024VHb().DayOfYear;
+		return _1._0024yHb().DayOfYear;
 	}
 
 	public void LateUpdate()
@@ -412,8 +412,8 @@ public class StoreExchangeWareItem2 : StoreItem<StoreExchangeItemData2>
 	{
 		DateTime currServerTime = PlayerContext.GetCurrServerTime();
 		m_bWaitRefresh = false;
-		m_bWaitRefresh = (m_data.itemfix._0024VHb() - PlayerContext.GetCurrServerTime()).TotalSeconds <= 1.0;
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
-		m_txtComingsoon.SetTextSafely(string.Format(format, UIUtility.TimeSpanToStringDay2(m_data.itemfix._0024VHb() - currServerTime)));
+		m_bWaitRefresh = (m_data.itemfix._0024yHb() - PlayerContext.GetCurrServerTime()).TotalSeconds <= 1.0;
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
+		m_txtComingsoon.SetTextSafely(string.Format(format, UIUtility.TimeSpanToStringDay2(m_data.itemfix._0024yHb() - currServerTime)));
 	}
 }

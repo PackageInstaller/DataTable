@@ -137,7 +137,7 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 	{
 		CommonUITask.Instance.EnterCamp(() =>
 		{
-			OperateActivityUIUtil.JumpToActivityIntegrationEntry(GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault(), CampMapTask.Instance.m_mapUITask.CurrentIntent, CampMapTask.Instance.m_mapUITask.Pause);
+			OperateActivityUIUtil.JumpToActivityIntegrationEntry(GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault(), CampMapTask.Instance.m_mapUITask.CurrentIntent, CampMapTask.Instance.m_mapUITask.Pause);
 			return true;
 		});
 	}
@@ -150,7 +150,7 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 			Debug.LogError("StrangeMazeUIController_OnShop storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeInfo is null !!!");

@@ -90,7 +90,7 @@ public sealed class ConfigDataSelfBuildSectTuDiInfo : IMessage<ConfigDataSelfBui
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectTuDiInfo()

@@ -90,7 +90,7 @@ public sealed class SummonGiftUITask(string _1) : UITask(typeof(SummonGiftUITask
 
 	protected override void UpdateView()
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(m_cardPoolId);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(m_cardPoolId);
 		List<SummonDropItem> summonDropRewards = GetSummonDropRewards(m_cardPoolId);
 		m_mainCtrl.Show(summonDropRewards, SelectCardUIUtil.GetAllSelectedCountWithShare(m_cardPoolId), cardPoolInfo.Config.PresentShareGroupId);
 	}
@@ -107,7 +107,7 @@ public sealed class SummonGiftUITask(string _1) : UITask(typeof(SummonGiftUITask
 	public static List<SummonDropItem> GetSummonDropRewards(int _1)
 	{
 		List<SummonDropItem> list = new List<SummonDropItem>();
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
 		if (cardPoolInfo == null)
 		{
 			return list;

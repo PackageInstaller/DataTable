@@ -18,7 +18,7 @@ public class WorldEventOpenStrategyStarangeMaze : WorldEventOpenStrategyNormal
 		{
 			return null;
 		}
-		IPointNode pointNode = projectUPlayerContext.GamePlayer._0024RrD(_1);
+		IPointNode pointNode = projectUPlayerContext.GamePlayer._0024jWD(_1);
 		if (pointNode == null)
 		{
 			Debug.Log("GetHappeningEventInfoOnWayPoint ,node is null");
@@ -26,25 +26,25 @@ public class WorldEventOpenStrategyStarangeMaze : WorldEventOpenStrategyNormal
 		}
 		WorldWayPointEventInfo worldWayPointEventInfo = base.GetHappeningEventInfoOnWayPoint(_1);
 		int _2 = 0;
-		if (pointNode._0024AFE() == WayPointState.Completed && worldWayPointEventInfo == null && IsActivityOpen())
+		if (pointNode._0024rME() == WayPointState.Completed && worldWayPointEventInfo == null && IsActivityOpen())
 		{
-			foreach (IPointEvent item in pointNode._0024FFE())
+			foreach (IPointEvent item in pointNode._0024wME())
 			{
-				ConfigDataWayPointEventInfo config = item._0024vfE().Config;
-				if (!projectUPlayerContext.GamePlayer._0024kkD(config.UnlockCondition, out _2))
+				ConfigDataWayPointEventInfo config = item._0024LME().Config;
+				if (!projectUPlayerContext.GamePlayer._0024aPD(config.UnlockCondition, out _2))
 				{
 					continue;
 				}
-				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024vfE().EventId);
+				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024LME().EventId);
 				if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.CompleteShow)
 				{
 					if (worldWayPointEventInfo == null)
 					{
-						worldWayPointEventInfo = item._0024vfE();
+						worldWayPointEventInfo = item._0024LME();
 					}
-					else if (worldWayPointEventInfo.EventId < item._0024vfE().EventId)
+					else if (worldWayPointEventInfo.EventId < item._0024LME().EventId)
 					{
-						worldWayPointEventInfo = item._0024vfE();
+						worldWayPointEventInfo = item._0024LME();
 					}
 				}
 			}
@@ -54,29 +54,29 @@ public class WorldEventOpenStrategyStarangeMaze : WorldEventOpenStrategyNormal
 
 	public override int GetHappeningEventCountOnWayPoint(int _1)
 	{
-		IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(_1);
+		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1);
 		if (pointNode == null)
 		{
 			Debug.Log("GetHappeningEventInfoOnWayPoint ,node is null");
 			return 0;
 		}
-		HashSet<IPointEvent> hashSet = pointNode._0024FFE();
+		HashSet<IPointEvent> hashSet = pointNode._0024wME();
 		int num = 0;
 		int _2 = 0;
 		foreach (IPointEvent item in hashSet)
 		{
-			ConfigDataWayPointEventInfo config = item._0024vfE().Config;
+			ConfigDataWayPointEventInfo config = item._0024LME().Config;
 			if (config == null)
 			{
 				continue;
 			}
-			if (item._0024SfE(out var _))
+			if (item._0024jME(out var _))
 			{
 				num++;
 			}
-			else if (m_playerContext.GamePlayer._0024kkD(config.UnlockCondition, out _2) && IsActivityOpen())
+			else if (m_playerContext.GamePlayer._0024aPD(config.UnlockCondition, out _2) && IsActivityOpen())
 			{
-				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024vfE().EventId);
+				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024LME().EventId);
 				if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.CompleteShow)
 				{
 					num++;
@@ -88,16 +88,16 @@ public class WorldEventOpenStrategyStarangeMaze : WorldEventOpenStrategyNormal
 
 	public override bool CanEventStart(IPointEvent _1)
 	{
-		ConfigDataWayPointEventInfo config = _1._0024vfE().Config;
+		ConfigDataWayPointEventInfo config = _1._0024LME().Config;
 		if (config == null)
 		{
 			return false;
 		}
 		bool flag = base.CanEventStart(_1);
 		int _2 = 0;
-		if (!flag && IsActivityOpen() && m_playerContext.GamePlayer._0024kkD(config.UnlockCondition, out _2))
+		if (!flag && IsActivityOpen() && m_playerContext.GamePlayer._0024aPD(config.UnlockCondition, out _2))
 		{
-			ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(_1._0024vfE().EventId);
+			ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(_1._0024LME().EventId);
 			if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.CompleteShow)
 			{
 				flag = true;
@@ -113,8 +113,8 @@ public class WorldEventOpenStrategyStarangeMaze : WorldEventOpenStrategyNormal
 			return false;
 		}
 		DateTime currServerTime = m_playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_StrangeMaze);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024hCe(currServerTime))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_StrangeMaze);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(currServerTime))
 		{
 			return true;
 		}

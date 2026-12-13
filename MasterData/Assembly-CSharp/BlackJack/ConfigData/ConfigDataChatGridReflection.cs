@@ -12,7 +12,7 @@ public static class ConfigDataChatGridReflection
 
 	static ConfigDataChatGridReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChhDb25maWdEYXRhQ2hhdEdyaWQucHJvdG8SFEJsYWNrSmFjay5Db25maWdE\n            YXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnBy\n            b3RvIi8KEkNvbmZpZ0RhdGFDaGF0R3JpZBIKCgJJRBgCIAEoBRINCgVJbWFn\n            ZRgDIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChhDb25maWdEYXRhQ2hhdEdyaWQucHJvdG8SFEJsYWNrSmFjay5Db25maWdE\r\n            YXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnBy\r\n            b3RvIi8KEkNvbmZpZ0RhdGFDaGF0R3JpZBIKCgJJRBgCIAEoBRINCgVJbWFn\r\n            ZRgDIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

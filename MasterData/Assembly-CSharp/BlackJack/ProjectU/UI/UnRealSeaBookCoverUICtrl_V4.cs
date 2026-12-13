@@ -65,7 +65,7 @@ public sealed class UnRealSeaBookCoverUICtrl_V4 : UIControllerBase
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
-				m_nameTxt.text = ConfigDataUtils._0024kGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
+				m_nameTxt.text = ConfigDataUtils._0024MGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
 			}
 		}
 		switch (_1)

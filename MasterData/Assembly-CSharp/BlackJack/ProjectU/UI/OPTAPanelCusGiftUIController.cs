@@ -53,7 +53,7 @@ public class OPTAPanelCusGiftUIController : OPATPanelBaseUIController
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			mActivityCfg = _1._0024ECe();
+			mActivityCfg = _1._0024QIe();
 			Refresh();
 		}
 	}
@@ -76,7 +76,7 @@ public class OPTAPanelCusGiftUIController : OPATPanelBaseUIController
 			ConfigDataCollectionParamInfo configDataCollectionParamInfo = ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(p);
 			if (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_Collection)
 			{
-				GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024TTD(p);
+				GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024lzD(p);
 				if (GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID) && StoreGiftPanel.IsValidGiftGood(ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p), giftStoreItem, currServerTime, _1: true))
 				{
 					m_giftCtrls.CreateItem().ShowItem(p, p2, configDataCollectionParamInfo.AllChoices.Count);

@@ -94,15 +94,15 @@ public class FlopGameTalentTreeNodeView : UIControllerBase
 
 	public void Refresh(bool _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024qWD(FacultyId);
-		int num2 = GameStaticVar.gamePlayer._0024BYd(FacultyCfg);
+		int num = GameStaticVar.gamePlayer._0024Hce(FacultyId);
+		int num2 = GameStaticVar.gamePlayer._0024LdD(FacultyCfg);
 		ConfigDataTearlessGateFacultyLevelInfo levelCfg = FacultyCfg.GetLevelCfg(num);
 		ConfigDataTearlessGateFacultyLevelInfo levelCfg2 = FacultyCfg.GetLevelCfg(num + 1);
 		if (FacultyCfg.LevelConfs.IsNullOrEmpty())
 		{
 			LogError($"FacultyId '{FacultyId}' Not exist level configs!");
 		}
-		bool flag = GameStaticVar.gamePlayer._0024cYd(levelCfg2);
+		bool flag = GameStaticVar.gamePlayer._0024mdD(levelCfg2);
 		bool flag2 = (num > 0) | flag;
 		SetIcon(FacultyCfg.Icon);
 		SetLevelText(num.ToString(), num2.ToString());

@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class BossChallengeExResultScoreInfo
 {
 	[CompilerGenerated]
-	private int _0024OaA;
+	private int _0024RaA;
 
 	[CompilerGenerated]
-	private int _0024paA;
+	private int _0024saA;
 
 	[JsonIgnore]
 	public int Score => (Difficulty << 16) | (65535 - (ushort)RoundCount);
@@ -19,12 +19,12 @@ public class BossChallengeExResultScoreInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OaA;
+			return _0024RaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OaA = value;
+			_0024RaA = value;
 		}
 	}
 
@@ -33,16 +33,16 @@ public class BossChallengeExResultScoreInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024paA;
+			return _0024saA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024paA = value;
+			_0024saA = value;
 		}
 	}
 
-	public static BossChallengeExResultScoreInfo _0024Ifb(int _1)
+	public static BossChallengeExResultScoreInfo _0024kfb(int _1)
 	{
 		return new BossChallengeExResultScoreInfo
 		{

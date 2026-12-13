@@ -2,37 +2,37 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class VoteDataContainerBase : IVoteDataContainerBase
 {
-	private VoteDataSectionBase _0024xPb;
+	private VoteDataSectionBase _0024TSb;
 
-	public virtual void _0024saD(VoteDataSectionBase _1)
+	public virtual void _0024QfD(VoteDataSectionBase _1)
 	{
-		_0024xPb = _1;
+		_0024TSb = _1;
 	}
 
-	public VoteEntryInfo _0024vdE(int _1, bool _1 = true)
+	public VoteEntryInfo _0024LKE(int _1, bool _1 = true)
 	{
 		VoteEntryInfo value = null;
-		if (!_0024xPb.m_entryInfos.TryGetValue(_1, out value) && _1)
+		if (!_0024TSb.m_entryInfos.TryGetValue(_1, out value) && _1)
 		{
 			value = new VoteEntryInfo
 			{
 				Id = _1
 			};
-			_0024xPb.m_entryInfos.set_Item(_1, value);
-			_0024xPb._0024scd();
+			_0024TSb.m_entryInfos.set_Item(_1, value);
+			_0024TSb._0024uGd();
 		}
 		return value;
 	}
 
-	public void _0024VdE(int _1)
+	public void _0024mKE(int _1)
 	{
-		_0024vdE(_1).HasVotePoint = true;
-		_0024xPb._0024scd();
+		_0024LKE(_1).HasVotePoint = true;
+		_0024TSb._0024uGd();
 	}
 
-	public void _0024wdE(int _1)
+	public void _0024MKE(int _1)
 	{
-		_0024vdE(_1).VoteTime++;
-		_0024xPb._0024scd();
+		_0024LKE(_1).VoteTime++;
+		_0024TSb._0024uGd();
 	}
 }

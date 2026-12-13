@@ -12,7 +12,7 @@ public class BattleEventOnActorOnHit : BattleEvent
 	{
 		m_type = BattleEventType.BattleEventType_OnActorOnHit;
 		m_params[0] = _1;
-		m_params[1] = _1?._0024iyA();
+		m_params[1] = _1?._0024JyA();
 		m_params[2] = _1;
 	}
 }

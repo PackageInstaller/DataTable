@@ -138,7 +138,7 @@ public class BattleFirstHandUICtrl : UIControllerBase
 		}
 		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, text);
 		UIPlayingEffectInfo uIPlayingEffectInfo2 = null;
-		if (_1 && !_1 && !BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024DtC(BattleStaticVar.hostTeamControllerId))
+		if (_1 && !_1 && !BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
 		{
 			uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_mainStateCtrl, "LayoutChange");
 		}
@@ -175,8 +175,8 @@ public class BattleFirstHandUICtrl : UIControllerBase
 	{
 		for (int i = 0; i < _1.Count && i < m_cardItemCtrls.Count; i++)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024yQC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1.get_Item(i));
-			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024MLA(), _1: true, 1, _1: false, _1: true, battleSouShenCard._0024NLA());
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024AVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1.get_Item(i));
+			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024rLA(), _1: true, 1, _1: false, _1: true, battleSouShenCard._0024sLA());
 			m_cardItemCtrls.get_Item(i).SetActiveSafely(_1: true);
 		}
 	}
@@ -202,8 +202,8 @@ public class BattleFirstHandUICtrl : UIControllerBase
 		m_remindGroup.SetActiveSafely(_1: true);
 		for (int i = 0; i < _1.Count && i < m_cardItemCtrls.Count; i++)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024yQC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1.get_Item(i));
-			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024MLA(), _1: true, 1, _1: false, _1: true, battleSouShenCard._0024NLA());
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024AVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1.get_Item(i));
+			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024rLA(), _1: true, 1, _1: false, _1: true, battleSouShenCard._0024sLA());
 			m_cardItemCtrls.get_Item(i).SetActiveSafely(_1: true);
 			if (_1.Contains(_1.get_Item(i)))
 			{
@@ -214,7 +214,7 @@ public class BattleFirstHandUICtrl : UIControllerBase
 				m_cardItemCtrls.get_Item(i).m_simpleItemCtrl.SetNormalState();
 			}
 		}
-		if (!BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024DtC(BattleStaticVar.hostTeamControllerId))
+		if (!BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
 		{
 			m_bottomBtnState.SetToUIStateExtra("ReadyTip");
 			m_readyTipsStateCtrl.SetToUIStateExtra("Waiting");
@@ -264,7 +264,7 @@ public class BattleFirstHandUICtrl : UIControllerBase
 
 	private void UpdateRemainTime()
 	{
-		if (BattleHelper._0024IUb())
+		if (BattleHelper._0024nUb())
 		{
 			m_remainTimeRoot.SetActiveSafely(_1: true);
 			if (m_updateRemainTimeCoroutine != null)
@@ -288,12 +288,12 @@ public class BattleFirstHandUICtrl : UIControllerBase
 			int num;
 			if (m_selectType == BattleFirstHandUITask.SelectType.CardReplace)
 			{
-				num = timeoutTime - (int)(GameStaticVar.playerContext.GetCurrServerTime() - new DateTime(BattleStaticVar.mainBattle._0024rZC())).TotalSeconds;
+				num = timeoutTime - (int)(GameStaticVar.playerContext.GetCurrServerTime() - new DateTime(BattleStaticVar.mainBattle._0024ted())).TotalSeconds;
 			}
 			else
 			{
 				BattleUITask uITask = BattleUITask.GetUITask();
-				num = ((uITask == null) ? ((int)(Singleton<BattleManager>.Instance.mainBattle._0024GuC() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds) : Mathf.CeilToInt(uITask.BattleActionTime));
+				num = ((uITask == null) ? ((int)(Singleton<BattleManager>.Instance.mainBattle._0024IYC() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds) : Mathf.CeilToInt(uITask.BattleActionTime));
 			}
 			if (num <= 0)
 			{
@@ -389,7 +389,7 @@ public class BattleFirstHandUICtrl : UIControllerBase
 
 	private void UpdateBattleTeamInfo()
 	{
-		if (BattleHelper._0024IUb())
+		if (BattleHelper._0024nUb())
 		{
 			if (m_battleTeamUIController == null)
 			{

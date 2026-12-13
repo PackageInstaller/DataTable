@@ -120,7 +120,7 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 
 	private void OnEffect1BtnClick(UIControllerBase _1)
 	{
-		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), m_effectBtn1.gameObject);
+		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), m_effectBtn1.gameObject);
 	}
 
 	private void OnEffect2BtnClick(UIControllerBase _1)
@@ -210,7 +210,7 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		}
 		int count = ConfigDataLoader.Instance.GetAllConfigDataClimbTowerDifficultyInfo().Count;
 		int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
-		int b = projectUPlayerContext.GamePlayer._0024yID(towerId);
+		int b = projectUPlayerContext.GamePlayer._0024ooD(towerId);
 		return Mathf.Min(count, b);
 	}
 
@@ -221,7 +221,7 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 			return 0;
 		}
 		int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
-		return projectUPlayerContext.GamePlayer._0024yID(towerId);
+		return projectUPlayerContext.GamePlayer._0024ooD(towerId);
 	}
 
 	private void UpdateRestrict()
@@ -284,7 +284,7 @@ public class XuanYuanSelectDifficultyUIController : UIControllerBase
 		ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(m_difficulty);
 		int num = ((configDataClimbTowerDifficultyInfo != null) ? (configDataClimbTowerDifficultyInfo.TalentPointAddition / 100) : 0);
 		int num2 = ((configDataClimbTowerDifficultyInfo != null) ? (configDataClimbTowerDifficultyInfo.CurrencyAddition / 100) : 0);
-		m_effectTxt1.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint1), num + "%");
-		m_effectTxt2.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint2), num2 + "%");
+		m_effectTxt1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint1), num + "%");
+		m_effectTxt2.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficultyAddHint2), num2 + "%");
 	}
 }

@@ -9,7 +9,7 @@ public class ActorBufDisperseSrcActorBuf : ActorBufDisperseBuf4Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		if (m_srcActorChar == null)
 		{
@@ -18,12 +18,12 @@ public class ActorBufDisperseSrcActorBuf : ActorBufDisperseBuf4Targets
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSrcActor(m_srcActorChar);
 	}
 
-	protected override int _0024oGC()
+	protected override int _0024KlC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024OGC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

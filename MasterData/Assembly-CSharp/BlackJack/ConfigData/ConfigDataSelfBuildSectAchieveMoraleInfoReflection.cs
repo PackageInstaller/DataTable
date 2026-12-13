@@ -12,7 +12,7 @@ public static class ConfigDataSelfBuildSectAchieveMoraleInfoReflection
 
 	static ConfigDataSelfBuildSectAchieveMoraleInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ci5Db25maWdEYXRhU2VsZkJ1aWxkU2VjdEFjaGlldmVNb3JhbGVJbmZvLnBy\n            b3RvEhRCbGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5w\n            cm90bxoTU3ViRGF0YURlZmluZS5wcm90byJGCihDb25maWdEYXRhU2VsZkJ1\n            aWxkU2VjdEFjaGlldmVNb3JhbGVJbmZvEgoKAklEGAIgASgFEg4KBk1vcmFs\n            ZRgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ci5Db25maWdEYXRhU2VsZkJ1aWxkU2VjdEFjaGlldmVNb3JhbGVJbmZvLnBy\r\n            b3RvEhRCbGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5w\r\n            cm90bxoTU3ViRGF0YURlZmluZS5wcm90byJGCihDb25maWdEYXRhU2VsZkJ1\r\n            aWxkU2VjdEFjaGlldmVNb3JhbGVJbmZvEgoKAklEGAIgASgFEg4KBk1vcmFs\r\n            ZRgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

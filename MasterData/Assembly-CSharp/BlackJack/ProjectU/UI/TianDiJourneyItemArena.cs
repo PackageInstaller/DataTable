@@ -36,7 +36,7 @@ public class TianDiJourneyItemArena : TianDiJourneyUIDetailItemBase
 		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
 		if (configDataTianDiJourneyMilestoneTypeInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
 		}
 		switch (_1.MilestoneItemType)
 		{
@@ -57,7 +57,7 @@ public class TianDiJourneyItemArena : TianDiJourneyUIDetailItemBase
 			{
 				m_seasonIndexText.text = tianDiJourneyMilestoneItem_ArenaRecord.SeasonId.ToString();
 				m_scoreText.text = tianDiJourneyMilestoneItem_ArenaRecord.Score.ToString();
-				m_rankingText.text = ((tianDiJourneyMilestoneItem_ArenaRecord.Rank <= 0 || tianDiJourneyMilestoneItem_ArenaRecord.Rank >= int.MaxValue) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotInRank) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaRankNum), tianDiJourneyMilestoneItem_ArenaRecord.Rank.ToString()));
+				m_rankingText.text = ((tianDiJourneyMilestoneItem_ArenaRecord.Rank <= 0 || tianDiJourneyMilestoneItem_ArenaRecord.Rank >= int.MaxValue) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), tianDiJourneyMilestoneItem_ArenaRecord.Rank.ToString()));
 			}
 			break;
 		}

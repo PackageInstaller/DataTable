@@ -25,7 +25,7 @@ public class WorldMapStepActionDialogBefore : WorldMapStepActionBase
 			int num = 0;
 			foreach (int item in option)
 			{
-				if (m_playerContext.GamePlayer._0024LrD(classParam2.m_eventConfInfo.ID, num + 1) && item - 1 >= 0)
+				if (m_playerContext.GamePlayer._0024dWD(classParam2.m_eventConfInfo.ID, num + 1) && item - 1 >= 0)
 				{
 					list.Add(num);
 				}
@@ -41,7 +41,7 @@ public class WorldMapStepActionDialogBefore : WorldMapStepActionBase
 				WorldMapUITask.Instance.ShowOrHideMazeUI(_1: false);
 			}
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.WorldMapStepDialogBeforeStart);
+		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogBeforeStart);
 	}
 
 	protected void DialogEnd(int _1)
@@ -74,7 +74,7 @@ public class WorldMapStepActionDialogBefore : WorldMapStepActionBase
 		{
 			m_happeningManager.NextHappeningStep();
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.WorldMapStepDialogBeforeEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogBeforeEnd);
 		End();
 	}
 }

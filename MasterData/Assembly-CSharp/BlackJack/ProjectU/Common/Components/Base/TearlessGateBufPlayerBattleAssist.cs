@@ -7,7 +7,7 @@ public class TearlessGateBufPlayerBattleAssist : TearlessGateBufBase
 	{
 	}
 
-	public int _0024rkc()
+	public int _0024QMc()
 	{
 		return Config.P1;
 	}

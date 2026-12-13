@@ -123,27 +123,27 @@ public class GuideManager : Singleton<GuideManager>
 	private void RegisterListener()
 	{
 		Singleton<TickManager>.Instance.RegisterGlobalTick(OnTick);
-		Singleton<EventManager>.Instance._0024MNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
-		Singleton<EventManager>.Instance._0024NNb<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GuideSendEnd, OnGuideSendEnd);
-		Singleton<EventManager>.Instance._0024NNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
-		Singleton<EventManager>.Instance._0024nNb<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024rNb<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideSendEnd, OnGuideSendEnd);
+		Singleton<EventManager>.Instance._0024rNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
+		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
 	}
 
 	private void UnregisterListener()
 	{
 		Singleton<TickManager>.Instance.UnregisterGlobalTick(OnTick);
-		Singleton<EventManager>.Instance._0024pNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
-		Singleton<EventManager>.Instance._0024qNb<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideSendEnd, OnGuideSendEnd);
-		Singleton<EventManager>.Instance._0024qNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
-		Singleton<EventManager>.Instance._0024PNb<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024TNb<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideSendEnd, OnGuideSendEnd);
+		Singleton<EventManager>.Instance._0024TNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
+		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
 	}
 
 	private void OnTick(float _1)
@@ -190,13 +190,13 @@ public class GuideManager : Singleton<GuideManager>
 		if (isGuiding && !Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
 			UIManager.Instance.GlobalUIInputEnable("GuideForAfterCutSceneEnd", _1: false);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, _1: true);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, _1: true);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, _1: true);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, _1: true);
 			Singleton<TimerManager>.Instance.Start(1.5f, () =>
 			{
 				UIManager.Instance.GlobalUIInputEnable("GuideForAfterCutSceneEnd", _1: true);
-				Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, _1: false);
-				Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, _1: false);
+				Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, _1: false);
+				Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, _1: false);
 			});
 		}
 	}
@@ -283,7 +283,7 @@ public class GuideManager : Singleton<GuideManager>
 		ResetAllState();
 		UnregisterAllGuideStepTrigger();
 		RegisterAllGroupFirstStep();
-		Singleton<EventManager>.Instance._0024sNb(EventID.GuideStepGroupFinished, _1.groupInfo.id);
+		Singleton<EventManager>.Instance._0024VNb(EventID.GuideStepGroupFinished, _1.groupInfo.id);
 		if (_1.groupInfo.needCallCampOrWorldMapOnComplete & canTriggerNextGuide)
 		{
 			TryTriggerEnterWorldMapOrCamp(_1: false);
@@ -390,7 +390,7 @@ public class GuideManager : Singleton<GuideManager>
 			int recordCount = GetRecordCount();
 			if (recordCount >= 1)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.GuideShowSkipBtn);
+				Singleton<EventManager>.Instance._0024vNb(EventID.GuideShowSkipBtn);
 			}
 			else
 			{
@@ -413,9 +413,9 @@ public class GuideManager : Singleton<GuideManager>
 		m_processerList.Clear();
 		m_canTriggerNextGuide = true;
 		SetEnableInput(EGuideEnableInputType.All, _1: true);
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideHideAll);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideHideAll);
 		BattleStaticVar.forceNextActionActorId = 0;
-		Singleton<EventManager>.Instance._0024sNb(EventID.Battle_EndWaitAfterTeamActive, MainBattleState.ETurnBlockType.Guide);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Battle_EndWaitAfterTeamActive, MainBattleState.ETurnBlockType.Guide);
 		if (Singleton<BattleManager>.HasInstance)
 		{
 			Singleton<BattleManager>.Instance.ResumeBattleStateMachine(BattleStateMachine.PauseType.Guide);
@@ -562,7 +562,7 @@ public class GuideManager : Singleton<GuideManager>
 	{
 		if (_1)
 		{
-			return GameStaticVar.gamePlayer._0024XDD(_1.id);
+			return GameStaticVar.gamePlayer._0024wID(_1.id);
 		}
 		return m_completeGroupIdList.Contains(_1.id);
 	}
@@ -620,7 +620,7 @@ public class GuideManager : Singleton<GuideManager>
 			Debug.LogError("新手引导：不能注册相同的特效id " + _1);
 			return;
 		}
-		Transform transform = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+		Transform transform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 		{
 			EfxId = _1,
 			Offset = _1
@@ -639,7 +639,7 @@ public class GuideManager : Singleton<GuideManager>
 	{
 		if (m_effectMap.TryGetValue(_1, out var value))
 		{
-			Singleton<ParticleManager>.Instance._0024zob(value.transform);
+			Singleton<ParticleManager>.Instance._0024COb(value.transform);
 		}
 		else
 		{
@@ -674,7 +674,7 @@ public class GuideManager : Singleton<GuideManager>
 			{
 				m_completeGroupIdList.Add(_1);
 			}
-			Singleton<EventManager>.Instance._0024sNb(EventID.GuideStepGroupSendComplete, _1);
+			Singleton<EventManager>.Instance._0024VNb(EventID.GuideStepGroupSendComplete, _1);
 			SetRecordId(0);
 		}
 	}
@@ -815,12 +815,12 @@ public class GuideManager : Singleton<GuideManager>
 
 	private void SetClickModelEnable(bool _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.UserGuide, !_1);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.UserGuide, !_1);
 	}
 
 	private void SetDragCameraEnable(bool _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.UserGuide, !_1);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.UserGuide, !_1);
 	}
 
 	public void LogRunningGuideId()
@@ -837,7 +837,7 @@ public class GuideManager : Singleton<GuideManager>
 
 	private string GetRecordCountPlayerPrefsKey()
 	{
-		return $"GuideRecordCount_{GameStaticVar.gamePlayer._0024PeD()}";
+		return $"GuideRecordCount_{GameStaticVar.gamePlayer._0024ojD()}";
 	}
 
 	private void SetRecordCount(int _1)
@@ -853,7 +853,7 @@ public class GuideManager : Singleton<GuideManager>
 
 	private string GetRecordIdPlayerPrefsKey()
 	{
-		return $"GuideRecordId_{GameStaticVar.gamePlayer._0024PeD()}";
+		return $"GuideRecordId_{GameStaticVar.gamePlayer._0024ojD()}";
 	}
 
 	private void SetRecordId(int _1)
@@ -883,7 +883,7 @@ public class GuideManager : Singleton<GuideManager>
 		{
 			return false;
 		}
-		if (Singleton<ProjectUGameStateMachine>.Instance._0024DOb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
+		if (Singleton<ProjectUGameStateMachine>.Instance._0024hOb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
 		{
 			return m_canTriggerCampGuideFromBattle;
 		}

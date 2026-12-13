@@ -91,7 +91,7 @@ public class GuildDynamicItemManagerUIController : ScrollItemBaseUIController
 		{
 			return string.Empty;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024PeD() == _1.UserId;
+		bool flag = projectUPlayerContext.GamePlayer._0024ojD() == _1.UserId;
 		switch (_1.MomentType)
 		{
 		case GuildMomentType.ArenaBattleShared:

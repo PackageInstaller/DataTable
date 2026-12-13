@@ -35,17 +35,17 @@ public class BattleCardHistoryRefinerSkillItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_clickArea.OnClick.AddListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, m_cardRecord);
+			Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, m_cardRecord);
 		});
 	}
 
 	public void RefreshUI(CardRecord _1)
 	{
 		m_cardRecord = _1;
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(_1.ControllerId);
-		m_nameText.text = battleActorSouShenMonsterRefiner._0024bHA().SpellEffectName;
-		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024bHA().SpellEffectDesc;
-		m_skillImage.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024bHA().SepllIcon);
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1.ControllerId);
+		m_nameText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectName;
+		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectDesc;
+		m_skillImage.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024yhA().SepllIcon);
 		m_friendOrEnemy.SetToUIStateExtra((_1.ControllerId == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) ? "Friend" : "Enemy", true);
 		m_skillDesScrollRect.ScrollToTop();
 	}

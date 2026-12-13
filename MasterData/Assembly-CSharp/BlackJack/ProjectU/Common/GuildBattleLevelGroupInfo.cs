@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleLevelGroupInfo
 {
 	[CompilerGenerated]
-	private int _0024eIA;
+	private int _0024hIA;
 
 	[CompilerGenerated]
-	private int _0024EIA;
+	private int _0024HIA;
 
 	public int LevelGroupId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024eIA;
+			return _0024hIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eIA = value;
+			_0024hIA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class GuildBattleLevelGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EIA;
+			return _0024HIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EIA = value;
+			_0024HIA = value;
 		}
 	}
 }

@@ -174,7 +174,7 @@ public class JiuRuTowerSweepUITask(string _1) : UITask(_1)
 			return;
 		}
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024NvD(m_curTowerType, num, out _2))
+		if (!m_playerContext.GamePlayer._0024fAe(m_curTowerType, num, out _2))
 		{
 			TryAddChallengeTimeOrShowErrorTip(_2);
 			return;

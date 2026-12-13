@@ -140,11 +140,11 @@ public class EnScrollDrawUITask : UITask
 	private void OnDrawOnce(UIControllerBase _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024KTD(out _2))
+		if (!m_playerContext.GamePlayer._0024czD(out _2))
 		{
 			if (_2 == 3002)
 			{
-				ConfigDataEnchantmentScrollSelectInfo configDataEnchantmentScrollSelectInfo = GameStaticVar.gamePlayer._0024fTD<ILBEnchantmentScrollSelectOperationalActivityBase>(OperationalActivityType.OperationalActivityType_EnchantmentScrollSelect)._0024Vce();
+				ConfigDataEnchantmentScrollSelectInfo configDataEnchantmentScrollSelectInfo = GameStaticVar.gamePlayer._0024WYD<ILBEnchantmentScrollSelectOperationalActivityBase>(OperationalActivityType.OperationalActivityType_EnchantmentScrollSelect)._0024HIe();
 				OnItemApproachClick(configDataEnchantmentScrollSelectInfo.NeedItems.get_Item(0).ItemType, configDataEnchantmentScrollSelectInfo.NeedItems.get_Item(0).ItemId);
 			}
 			else
@@ -190,12 +190,12 @@ public class EnScrollDrawUITask : UITask
 
 	private void AddLogicEventListener()
 	{
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	private void RemoveLogicEventListener()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	protected override void UpdateView()

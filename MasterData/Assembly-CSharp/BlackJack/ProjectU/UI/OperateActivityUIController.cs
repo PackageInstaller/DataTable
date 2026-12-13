@@ -76,21 +76,21 @@ public class OperateActivityUIController : UIControllerBase
 		m_buttonParentCtrl.SetSelectState(_1);
 		m_panelParentCtrl.OpenInfo(_1);
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_bannerImage.gameObject, 0);
-		if (_1 != null && m_bannerPrefabs.ContainsKey(_1._0024DCe()))
+		if (_1 != null && m_bannerPrefabs.ContainsKey(_1._0024PIe()))
 		{
-			m_bannerPrefabs.get_Item(_1._0024DCe()).gameObject.SetActiveSafely(_1: true);
+			m_bannerPrefabs.get_Item(_1._0024PIe()).gameObject.SetActiveSafely(_1: true);
 		}
-		else if (_1 != null && !string.IsNullOrEmpty(_1._0024ECe().Image))
+		else if (_1 != null && !string.IsNullOrEmpty(_1._0024QIe().Image))
 		{
-			GameObject asset = AssetUtility.GetAsset<GameObject>(_1._0024ECe().Image);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(_1._0024QIe().Image);
 			if (null != asset)
 			{
 				GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_bannerImage);
-				m_bannerPrefabs.set_Item(_1._0024DCe(), gameObject.transform);
+				m_bannerPrefabs.set_Item(_1._0024PIe(), gameObject.transform);
 			}
 		}
-		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(_1._0024dCe()) : null);
-		bool flag = ((configDataOperationalActivityDescription != null && _1 != null && _1._0024eCe() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin) ? true : false);
+		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(_1._0024pIe()) : null);
+		bool flag = ((configDataOperationalActivityDescription != null && _1 != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin) ? true : false);
 		m_explainBtn.SetActiveSafely(configDataOperationalActivityDescription != null && !flag);
 		m_explainBtn.transform.SetAsLastSibling();
 		m_sdExplainBtn.SetActiveSafely(flag);
@@ -98,7 +98,7 @@ public class OperateActivityUIController : UIControllerBase
 
 	public void UpdateInfo(ILBOperationalActivityBase _1)
 	{
-		_1?._0024DCe();
+		_1?._0024PIe();
 		m_buttonParentCtrl.UpdateInfo(_1);
 		m_panelParentCtrl.UpdateInfo(_1);
 	}

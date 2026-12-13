@@ -50,15 +50,15 @@ public class GuildBattlePVEUIController : GuildBattleLevelBaseUIController
 			return;
 		}
 		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(_1);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataGuildBattlePveLevelInfo.DescStrKey);
-		bool flag = gamePlayer._0024hVD(_1, out var _, out var _, out var _);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataGuildBattlePveLevelInfo.DescStrKey);
+		bool flag = gamePlayer._0024YAe(_1, out var _, out var _, out var _);
 		m_sweepButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Normal" : "Grey");
 		m_sweepCoinImage.sprite = AssetUtility.GetSprite(GuildBattleUtil.GetSweepCoinIconPath());
 		m_sweepCoinMoneyImage.sprite = m_sweepCoinImage.sprite;
 		m_sweepCoinTxt.text = configDataGuildBattlePveLevelInfo.SweepCoin.ToString();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildBattleMaxSweepStorageCount);
-		m_sweepCoinMoneyTxt.text = gamePlayer._0024MSd() + "/" + num;
-		HashSet<int> hashSet = gamePlayer._0024NSd(_1);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleMaxSweepStorageCount);
+		m_sweepCoinMoneyTxt.text = gamePlayer._0024rxd() + "/" + num;
+		HashSet<int> hashSet = gamePlayer._0024sxd(_1);
 		bool flag2 = GuildBattleMainUIUtil.isBattle();
 		foreach (GuildBattleGoalUIController goal in m_goalList)
 		{

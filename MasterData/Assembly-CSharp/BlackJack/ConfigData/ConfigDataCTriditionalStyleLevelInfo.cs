@@ -154,7 +154,7 @@ public sealed class ConfigDataCTriditionalStyleLevelInfo : IMessage<ConfigDataCT
 		}
 	}
 
-	public string LevelName => ConfigDataUtils._0024kGb(LevelNameStrKey);
+	public string LevelName => ConfigDataUtils._0024MGb(LevelNameStrKey);
 
 	public IList<int> GetInitSecretItemBufs()
 	{

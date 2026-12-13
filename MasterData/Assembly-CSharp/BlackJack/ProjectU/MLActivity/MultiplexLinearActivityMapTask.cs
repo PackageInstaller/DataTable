@@ -193,11 +193,11 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 	public void RefreshRedMark()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int dayOfYear = UnnaturalTimeCalculator._0024RMb(projectUPlayerContext.GetCurrServerTime()).DayOfYear;
-		if (!projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024vMb(projectUPlayerContext.GetCurrServerTime()).DayOfYear;
+		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			projectUPlayerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			projectUPlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
@@ -554,11 +554,11 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 	public bool IsFirstEnter(bool _1 = false)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (mSetting != null && !projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID))
+		if (mSetting != null && !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID))
 		{
 			if (_1)
 			{
-				projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID);
+				projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID);
 			}
 			return true;
 		}
@@ -568,11 +568,11 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 	public static bool IsFirstUnLockNode(int _1, bool _1 = false)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaDialog, _1))
+		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaDialog, _1))
 		{
 			if (_1)
 			{
-				projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaDialog, _1);
+				projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaDialog, _1);
 			}
 			return true;
 		}

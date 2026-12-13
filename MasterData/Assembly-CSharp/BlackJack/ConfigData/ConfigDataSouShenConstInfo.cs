@@ -708,7 +708,7 @@ public sealed class ConfigDataSouShenConstInfo : IMessage<ConfigDataSouShenConst
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -723,7 +723,7 @@ public sealed class ConfigDataSouShenConstInfo : IMessage<ConfigDataSouShenConst
 		}
 	}
 
-	public string BossChallengeName => ConfigDataUtils._0024kGb(NameStrKey);
+	public string BossChallengeName => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TimeDescStrKey
@@ -738,7 +738,7 @@ public sealed class ConfigDataSouShenConstInfo : IMessage<ConfigDataSouShenConst
 		}
 	}
 
-	public string TimeDesc => ConfigDataUtils._0024kGb(TimeDescStrKey);
+	public string TimeDesc => ConfigDataUtils._0024MGb(TimeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string RefreshDescStrKey
@@ -753,7 +753,7 @@ public sealed class ConfigDataSouShenConstInfo : IMessage<ConfigDataSouShenConst
 		}
 	}
 
-	public string RefreshDesc => ConfigDataUtils._0024kGb(RefreshDescStrKey);
+	public string RefreshDesc => ConfigDataUtils._0024MGb(RefreshDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string FuZhuanDescStrKey
@@ -768,7 +768,7 @@ public sealed class ConfigDataSouShenConstInfo : IMessage<ConfigDataSouShenConst
 		}
 	}
 
-	public string FuZhuanDesc => ConfigDataUtils._0024kGb(FuZhuanDescStrKey);
+	public string FuZhuanDesc => ConfigDataUtils._0024MGb(FuZhuanDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossDescStrKey
@@ -783,7 +783,7 @@ public sealed class ConfigDataSouShenConstInfo : IMessage<ConfigDataSouShenConst
 		}
 	}
 
-	public string BossDesc => ConfigDataUtils._0024kGb(BossDescStrKey);
+	public string BossDesc => ConfigDataUtils._0024MGb(BossDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string AchDescStrKey
@@ -798,7 +798,7 @@ public sealed class ConfigDataSouShenConstInfo : IMessage<ConfigDataSouShenConst
 		}
 	}
 
-	public string AchDesc => ConfigDataUtils._0024kGb(AchDescStrKey);
+	public string AchDesc => ConfigDataUtils._0024MGb(AchDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenConstInfo()

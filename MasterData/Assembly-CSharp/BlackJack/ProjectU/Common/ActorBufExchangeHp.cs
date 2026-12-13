@@ -13,11 +13,11 @@ public class ActorBufExchangeHp : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int hpPercent = m_owner.GetHpPercent();
 		int num = 1;
-		foreach (BattleActorBase item in _0024nFC())
+		foreach (BattleActorBase item in _0024JkC())
 		{
 			if (num < item.GetHpPercent())
 			{
@@ -26,7 +26,7 @@ public class ActorBufExchangeHp : ActorBufTriggerable
 		}
 		int num2 = m_owner.GetHpPercent() - num;
 		_0024kO(m_owner, num2);
-		foreach (BattleActorBase item2 in _0024nFC())
+		foreach (BattleActorBase item2 in _0024JkC())
 		{
 			num2 = item2.GetHpPercent() - hpPercent;
 			_0024kO(item2, num2);
@@ -35,41 +35,41 @@ public class ActorBufExchangeHp : ActorBufTriggerable
 
 	public void _0024kO(BattleActorBase _1, int _1)
 	{
-		int num = (int)(long)Fix64.Floor(new Fix64(_1._0024dBC()) * (new Fix64(_1) / new Fix64(10000)));
+		int num = (int)(long)Fix64.Floor(new Fix64(_1._0024zFC()) * (new Fix64(_1) / new Fix64(10000)));
 		if (num > 0)
 		{
 			if (_1.GetCurrHp() <= num)
 			{
 				num = _1.GetCurrHp() - 1;
 			}
-			ActorBufTriggerHelper._0024DU(_1, num);
+			ActorBufTriggerHelper._0024dU(_1, num);
 		}
 		else if (num < 0)
 		{
 			BattleActorChar battleActorChar = (BattleActorChar)_1;
-			ActorBufTriggerHelper._0024eU(battleActorChar, battleActorChar, -num);
+			ActorBufTriggerHelper._0024DU(battleActorChar, battleActorChar, -num);
 		}
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024KO(), _0024lO(), _0024LO());
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
 	private int _0024KO()

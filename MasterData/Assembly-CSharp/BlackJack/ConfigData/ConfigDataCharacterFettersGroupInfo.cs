@@ -83,7 +83,7 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -98,7 +98,7 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string GroupPoetryStrKey
@@ -113,7 +113,7 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 	}
 
-	public string GroupPoetry => ConfigDataUtils._0024kGb(GroupPoetryStrKey);
+	public string GroupPoetry => ConfigDataUtils._0024MGb(GroupPoetryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterFettersGroupInfo()

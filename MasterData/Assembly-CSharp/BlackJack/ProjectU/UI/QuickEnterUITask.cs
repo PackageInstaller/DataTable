@@ -166,7 +166,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 			m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 			m_playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivity;
 			m_playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOperationalActivity;
-			m_playerContext.GamePlayer._0024nkd(OnRemoveOperationalActivity);
+			m_playerContext.GamePlayer._0024qOd(OnRemoveOperationalActivity);
 		}
 	}
 
@@ -183,7 +183,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 			m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 			m_playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivity;
 			m_playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOperationalActivity;
-			m_playerContext.GamePlayer._0024Nkd(OnRemoveOperationalActivity);
+			m_playerContext.GamePlayer._0024QOd(OnRemoveOperationalActivity);
 		}
 	}
 
@@ -447,12 +447,12 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 		StartShowFadeOutLoadingFadeIn(() =>
 		{
 			StoreId storeId = StoreId.StoreId_OldWorldClassic;
-			FixedStore fixedStore = m_playerContext.GamePlayer._0024nOD(28);
+			FixedStore fixedStore = m_playerContext.GamePlayer._0024duD(28);
 			if (fixedStore != null)
 			{
-				foreach (FixedStoreItem item in fixedStore._0024Hib())
+				foreach (FixedStoreItem item in fixedStore._0024kib())
 				{
-					if (StoreGoldPanel.IsShouldShow(item) && !item._0024THb())
+					if (StoreGoldPanel.IsShouldShow(item) && !item._0024wHb())
 					{
 						storeId = StoreId.StoreId_SpGift;
 						break;
@@ -577,7 +577,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 
 	private void OnRiftCb(UIControllerBase _1)
 	{
-		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_Rift) || !CheckGuideComplete(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_UserGuideIDShizhixi), GameFunctionType.GameFunctionType_Rift))
+		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_Rift) || !CheckGuideComplete(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_UserGuideIDShizhixi), GameFunctionType.GameFunctionType_Rift))
 		{
 			return;
 		}
@@ -631,7 +631,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 
 	private void OnArenaCb(UIControllerBase _1)
 	{
-		if (!ArenaHelper._0024GDb() || !CheckGuideComplete(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
+		if (!ArenaHelper._0024iDb() || !CheckGuideComplete(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
 		{
 			return;
 		}
@@ -649,7 +649,7 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 
 	private void OnPeakArenaCb(UIControllerBase _1)
 	{
-		if (!PeakArenaUtils.IsFuncOpen() || !CheckGuideComplete(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
+		if (!PeakArenaUtils.IsFuncOpen() || !CheckGuideComplete(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_UserGuideIDHuanjing), GameFunctionType.GameFunctionType_Arena))
 		{
 			return;
 		}
@@ -740,9 +740,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 
 	private void OnAddNewOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null && _1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"QuickEnterUITask.OnAddNewOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"QuickEnterUITask.OnAddNewOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateAllMultiDropMarks();
@@ -752,9 +752,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 
 	private void OnUpdateOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null && _1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"QuickEnterUITask.OnUpdateOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"QuickEnterUITask.OnUpdateOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateAllMultiDropMarks();
@@ -764,9 +764,9 @@ public class QuickEnterUITask(string _1) : UITask(typeof(QuickEnterUITask).Name)
 
 	private void OnRemoveOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"QuickEnterUITask.OnRemoveOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"QuickEnterUITask.OnRemoveOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateAllMultiDropMarks();

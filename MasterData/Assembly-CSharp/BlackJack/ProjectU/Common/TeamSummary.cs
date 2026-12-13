@@ -7,31 +7,31 @@ namespace BlackJack.ProjectU.Common;
 public class TeamSummary
 {
 	[CompilerGenerated]
-	private UserSummary _0024lFA;
+	private UserSummary _0024oFA;
 
 	[CompilerGenerated]
-	private int _0024LFA;
+	private int _0024OFA;
 
 	[CompilerGenerated]
-	private int _0024mFA;
+	private int _0024pFA;
 
 	[CompilerGenerated]
-	private int _0024MFA;
+	private int _0024PFA;
 
 	[CompilerGenerated]
-	private bool _0024nFA;
+	private bool _0024qFA;
 
 	public UserSummary Sumamry
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lFA;
+			return _0024oFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lFA = value;
+			_0024oFA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class TeamSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024LFA;
+			return _0024OFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LFA = value;
+			_0024OFA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class TeamSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024mFA;
+			return _0024pFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mFA = value;
+			_0024pFA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class TeamSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024MFA;
+			return _0024PFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MFA = value;
+			_0024PFA = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class TeamSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024nFA;
+			return _0024qFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nFA = value;
+			_0024qFA = value;
 		}
 	}
 

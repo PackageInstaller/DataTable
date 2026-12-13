@@ -62,7 +62,7 @@ public abstract class UnchartedDailyUITask : UITask
 			dailyUICtrl.actionOnStartOrSweepError = OnStartOrSweepError;
 			dailyUICtrl.actionOnQuickButtonClick = OnQuickBtnClick;
 		}
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
 	protected virtual void UnregisterListener()
@@ -77,7 +77,7 @@ public abstract class UnchartedDailyUITask : UITask
 			dailyUICtrl.actionOnStartOrSweepError = null;
 			dailyUICtrl.actionOnQuickButtonClick = null;
 		}
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
 	private void OnUnchartedSweepComplete(int _1)

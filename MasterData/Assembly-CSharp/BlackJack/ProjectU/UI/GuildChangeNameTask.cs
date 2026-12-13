@@ -74,7 +74,7 @@ public class GuildChangeNameTask(string _1) : UITask(typeof(GuildChangeNameTask)
 		m_mainCtrl.m_nameTxt.text = text;
 		if (string.IsNullOrEmpty(text))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildSearchGuildNameNull));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildSearchGuildNameNull));
 		}
 		else
 		{

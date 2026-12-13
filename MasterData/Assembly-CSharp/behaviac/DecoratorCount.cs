@@ -8,27 +8,27 @@ public abstract class DecoratorCount : DecoratorNode
 	{
 		protected int m_n;
 
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 			((DecoratorCountTask)_1).m_n = m_n;
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 			CSerializationID cSerializationID = new CSerializationID("count");
-			_1._0024kuc(cSerializationID, m_n);
+			_1._0024gYc(cSerializationID, m_n);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
-			base._0024CUc(_1);
+			base._0024YYc(_1);
 			int num = _0024pe(_1);
 			if (num == 0)
 			{
@@ -40,15 +40,15 @@ public abstract class DecoratorCount : DecoratorNode
 
 		public int _0024pe(Agent _1)
 		{
-			return ((DecoratorCount)_0024rD())?._0024iUc(_1) ?? 0;
+			return ((DecoratorCount)_0024rD())?._0024ezc(_1) ?? 0;
 		}
 	}
 
 	protected IInstanceMember m_count;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -59,11 +59,11 @@ public abstract class DecoratorCount : DecoratorNode
 		}
 	}
 
-	protected virtual int _0024iUc(Agent _1)
+	protected virtual int _0024ezc(Agent _1)
 	{
 		if (m_count != null)
 		{
-			return ((CInstanceMember<int>)m_count)._0024XTc(_1);
+			return ((CInstanceMember<int>)m_count)._0024Tyc(_1);
 		}
 		return 0;
 	}

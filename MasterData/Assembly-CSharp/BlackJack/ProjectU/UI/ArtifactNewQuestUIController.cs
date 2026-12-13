@@ -49,21 +49,21 @@ public sealed class ArtifactNewQuestUIController : UIControllerBase
 
 	public void UpdateView(int _1, int _1)
 	{
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
 		{
 			return;
 		}
-		staticActor._0024qjd();
+		staticActor._0024tNd();
 		IsShowUIAniEnd = false;
 		tmpUIState = null;
 		m_nextState = null;
 		UIUtility.SetHeadIcon(m_heroImage, _1);
-		WeaponInfo weaponInfo = staticActor._0024fid();
+		WeaponInfo weaponInfo = staticActor._0024HMd();
 		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = weaponInfo.Config.GradeInfos.get_Item(4);
-		m_titleText1.text = ConfigDataUtils._0024kGb(configDataWeaponGradeInfo.NameStrKey);
+		m_titleText1.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		m_weaponCtrl.SetToUIStateExtra((weaponInfo.Grade == 4) ? "Normal" : "Gray");
-		RepeatedField<int> achievements = staticActor._0024RGd().Achievements;
+		RepeatedField<int> achievements = staticActor._0024uld().Achievements;
 		int num = achievements.FindIndex((int num3) => _1 == num3);
 		for (int num2 = 0; num2 < 7; num2++)
 		{
@@ -76,7 +76,7 @@ public sealed class ArtifactNewQuestUIController : UIControllerBase
 			{
 				ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(achievements.get_Item(num2));
 				DestinyUIUtility.IsAchComplete(configDataCharacterAchievementInfo, staticActor);
-				if (!(staticActor._0024Hgd(achievements.get_Item(num2)) is LBStaticActorProcessingAchievement))
+				if (!(staticActor._0024kKd(achievements.get_Item(num2)) is LBStaticActorProcessingAchievement))
 				{
 					component.SetToUIStateExtra("Gray", true);
 				}

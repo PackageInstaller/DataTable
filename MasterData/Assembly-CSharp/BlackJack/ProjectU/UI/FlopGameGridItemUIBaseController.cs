@@ -53,7 +53,7 @@ public abstract class FlopGameGridItemUIBaseController : UIControllerBase
 		m_gateEventInfoConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(m_gridInfo.EventId);
 		if (m_gridInfo is TearlessGateBattleGridInfo)
 		{
-			m_confBattleEvent = (m_gridInfo as TearlessGateBattleGridInfo)._0024aMb();
+			m_confBattleEvent = (m_gridInfo as TearlessGateBattleGridInfo)._0024DMb();
 		}
 		m_gateState = m_gridInfo.GridState;
 		ShowInternal();
@@ -85,7 +85,7 @@ public abstract class FlopGameGridItemUIBaseController : UIControllerBase
 	{
 		if (_1 != 0)
 		{
-			m_effTransform = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+			m_effTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 			{
 				EfxId = _1,
 				Offset = gameObject.transform.position,

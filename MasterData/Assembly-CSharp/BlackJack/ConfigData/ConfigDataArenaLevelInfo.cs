@@ -158,7 +158,7 @@ public sealed class ConfigDataArenaLevelInfo : IMessage<ConfigDataArenaLevelInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaLevelInfo()

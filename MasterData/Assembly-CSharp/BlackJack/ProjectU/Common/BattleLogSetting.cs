@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleLogSetting
 {
-	private static bool _0024fz;
+	private static bool _0024iz;
 
-	private static string _0024Fz;
+	private static string _0024Iz;
 
-	public static bool _0024Ceb()
+	public static bool _0024eeb()
 	{
 		if (BattleStaticVar.isSkippingBattlePerformance)
 		{
@@ -17,18 +17,18 @@ public static class BattleLogSetting
 		return true;
 	}
 
-	public static void _0024deb(bool _1)
+	public static void _0024Eeb(bool _1)
 	{
-		_0024fz = _1;
+		_0024iz = _1;
 	}
 
-	public static void _0024Deb(string _1)
+	public static void _0024feb(string _1)
 	{
-		_0024Fz = _1;
+		_0024Iz = _1;
 	}
 
-	public static string _0024eeb()
+	public static string _0024Feb()
 	{
-		return _0024Fz;
+		return _0024Iz;
 	}
 }

@@ -9,26 +9,26 @@ public abstract class ActorBufReplace4Self2Characters : ActorBufReplaceOnDeath
 	{
 	}
 
-	protected override int _0024NHC()
+	protected override int _0024kmC()
 	{
 		return 3;
 	}
 
-	protected override int _0024oHC()
+	protected override int _0024KmC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024OHC()
+	protected override int _0024lmC()
 	{
 		int num = m_confInfo.FuncParams.get_Item(2);
 		if (num == 0)
 		{
-			return m_owner._0024fbC();
+			return m_owner._0024bFC();
 		}
 		if (num < 0)
 		{
-			return _0024El()._0024eYC().DefaultNpcLevel;
+			return _0024El()._0024gdd().DefaultNpcLevel;
 		}
 		return num;
 	}

@@ -130,7 +130,7 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SimpleDescStrKey
@@ -145,7 +145,7 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 		}
 	}
 
-	public string SimpleDesc => ConfigDataUtils._0024kGb(SimpleDescStrKey);
+	public string SimpleDesc => ConfigDataUtils._0024MGb(SimpleDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMonthCardInfo()

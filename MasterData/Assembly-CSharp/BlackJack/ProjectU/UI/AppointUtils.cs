@@ -31,7 +31,7 @@ public static class AppointUtils
 
 	public static void EnterAppointUI(UIIntent _1)
 	{
-		if (IsAppointRunning() || GameStaticVar.gamePlayer._0024Wod().State == AppointState.Complete)
+		if (IsAppointRunning() || GameStaticVar.gamePlayer._0024Atd().State == AppointState.Complete)
 		{
 			AppointCancelUITask.StartUITask(_1);
 		}
@@ -48,7 +48,7 @@ public static class AppointUtils
 		{
 			TipWindowUITask.ShowTipWindow(appointUnitInfo.m_config.UnlockStr);
 		}
-		else if (IsAppointRunning() || GameStaticVar.gamePlayer._0024Wod().State == AppointState.Complete)
+		else if (IsAppointRunning() || GameStaticVar.gamePlayer._0024Atd().State == AppointState.Complete)
 		{
 			AppointCancelUITask.StartUITask(_1);
 		}
@@ -60,7 +60,7 @@ public static class AppointUtils
 
 	public static bool IsAppointRunning()
 	{
-		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Wod();
+		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Atd();
 		if (appointInfo != null && appointInfo.State == AppointState.Running)
 		{
 			return true;
@@ -105,8 +105,8 @@ public static class AppointUtils
 		};
 		foreach (GameFunctionType gameFunctionType in array)
 		{
-			_1 += GameStaticVar.gamePlayer._0024xbD(gameFunctionType);
-			_1 += GameStaticVar.gamePlayer._0024WbD(gameFunctionType);
+			_1 += GameStaticVar.gamePlayer._0024VgD(gameFunctionType);
+			_1 += GameStaticVar.gamePlayer._0024vgD(gameFunctionType);
 		}
 	}
 
@@ -114,16 +114,16 @@ public static class AppointUtils
 	{
 		_1 = 0;
 		_1 = 0;
-		foreach (GameFunctionType item in GameStaticVar.gamePlayer._0024yod())
+		foreach (GameFunctionType item in GameStaticVar.gamePlayer._0024ctd())
 		{
-			_1 += GameStaticVar.gamePlayer._0024xbD(item);
-			_1 += GameStaticVar.gamePlayer._0024WbD(item);
+			_1 += GameStaticVar.gamePlayer._0024VgD(item);
+			_1 += GameStaticVar.gamePlayer._0024vgD(item);
 		}
 	}
 
 	public static void GetAppointPercent(out float _1)
 	{
-		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Wod();
+		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Atd();
 		_1 = 0f;
 		if (appointInfo.State == AppointState.Complete)
 		{
@@ -146,7 +146,7 @@ public static class AppointUtils
 	public static void GetAppointImage(out string _1)
 	{
 		_1 = string.Empty;
-		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Wod();
+		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Atd();
 		if (appointInfo.State == AppointState.NotRunning || appointInfo.AppointInfoId == 0)
 		{
 			return;
@@ -191,7 +191,7 @@ public static class AppointUtils
 	public static void UpdateRedPoint()
 	{
 		bool flag = false;
-		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Wod();
+		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Atd();
 		if (appointInfo != null && appointInfo.State != AppointState.NotRunning)
 		{
 			int num = 0;
@@ -201,8 +201,8 @@ public static class AppointUtils
 				flag = true;
 			}
 		}
-		string text = Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_Appoint);
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+		string text = Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_Appoint);
+		Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 	}
 
 	public static void ResetRecordRound()
@@ -213,7 +213,7 @@ public static class AppointUtils
 
 	public static void RecordRound()
 	{
-		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Wod();
+		AppointInfo appointInfo = GameStaticVar.gamePlayer._0024Atd();
 		if (appointInfo != null)
 		{
 			if (appointInfo.State == AppointState.Complete)
@@ -235,7 +235,7 @@ public static class AppointUtils
 		{
 		case AppointActorPropertyType.AppointActorPropertyType_Career:
 		{
-			CareerType careerType = _1._0024ibC();
+			CareerType careerType = _1._0024eFC();
 			foreach (AppointDropPair item in _1)
 			{
 				if (item.Property == (int)careerType)
@@ -248,7 +248,7 @@ public static class AppointUtils
 		}
 		case AppointActorPropertyType.AppointActorPropertyType_Sign:
 		{
-			ActorSign actorSign = _1._0024gbC();
+			ActorSign actorSign = _1._0024cFC();
 			foreach (AppointDropPair item2 in _1)
 			{
 				if (item2.Property == (int)actorSign)
@@ -261,7 +261,7 @@ public static class AppointUtils
 		}
 		case AppointActorPropertyType.AppointActorPropertyType_InnerPowerType:
 		{
-			InnerPowerType innerPowerType = CharacterInnerUIUtil.GetInnerPowerType(_1._0024QeC(), CharacterInnerUIUtil.GetMainLastUnit(_1._0024QeC()));
+			InnerPowerType innerPowerType = CharacterInnerUIUtil.GetInnerPowerType(_1._0024MIC(), CharacterInnerUIUtil.GetMainLastUnit(_1._0024MIC()));
 			foreach (AppointDropPair item3 in _1)
 			{
 				if (item3.Property == (int)innerPowerType)
@@ -274,7 +274,7 @@ public static class AppointUtils
 		}
 		case AppointActorPropertyType.AppointActorPropertyType_Gender:
 		{
-			ActorGender actorGender = _1._0024HbC();
+			ActorGender actorGender = _1._0024DFC();
 			foreach (AppointDropPair item4 in _1)
 			{
 				if (item4.Property == (int)actorGender)
@@ -292,13 +292,13 @@ public static class AppointUtils
 	public static void SetAppointIds(int _1, List<int> _1)
 	{
 		string value = _1.Aggregate("", (string text, int num) => text + num + ",");
-		PlayerPrefs.SetString(GameStaticVar.gamePlayer._0024PeD() + "AppointType" + _1, value);
+		PlayerPrefs.SetString(GameStaticVar.gamePlayer._0024ojD() + "AppointType" + _1, value);
 		PlayerPrefs.Save();
 	}
 
 	public static List<int> GetAppointIds(int _1)
 	{
-		string text = PlayerPrefs.GetString(GameStaticVar.gamePlayer._0024PeD() + "AppointType" + _1);
+		string text = PlayerPrefs.GetString(GameStaticVar.gamePlayer._0024ojD() + "AppointType" + _1);
 		if (string.IsNullOrEmpty(text))
 		{
 			return null;
@@ -357,13 +357,13 @@ public static class AppointUtils
 
 	private static int HeroSortItem(StaticActor _1, StaticActor _1)
 	{
-		int num = _1._0024IbC() - _1._0024IbC();
-		int num2 = _1._0024GfC() - _1._0024GfC();
-		int result = _1._0024mGd().ID - _1._0024mGd().ID;
+		int num = _1._0024EFC() - _1._0024EFC();
+		int num2 = _1._0024dJC() - _1._0024dJC();
+		int result = _1._0024Old().ID - _1._0024Old().ID;
 		if (m_notSupportGD)
 		{
-			bool flag = GodDemonUIUtil.IsGodDemon(_1._0024QeC());
-			bool flag2 = GodDemonUIUtil.IsGodDemon(_1._0024QeC());
+			bool flag = GodDemonUIUtil.IsGodDemon(_1._0024MIC());
+			bool flag2 = GodDemonUIUtil.IsGodDemon(_1._0024MIC());
 			if (flag != flag2)
 			{
 				if (!flag)
@@ -375,8 +375,8 @@ public static class AppointUtils
 		}
 		if (m_characterSortType == AppointActorPropertyType.AppointActorPropertyType_Sign)
 		{
-			int num3 = ((_1._0024gbC() == m_sortActorSign) ? 1 : 0);
-			int num4 = ((_1._0024gbC() == m_sortActorSign) ? 1 : 0);
+			int num3 = ((_1._0024cFC() == m_sortActorSign) ? 1 : 0);
+			int num4 = ((_1._0024cFC() == m_sortActorSign) ? 1 : 0);
 			int num5 = num3 - num4;
 			if (num5 != 0)
 			{
@@ -390,8 +390,8 @@ public static class AppointUtils
 		}
 		if (m_characterSortType == AppointActorPropertyType.AppointActorPropertyType_Career)
 		{
-			int num6 = ((_1._0024ibC() == m_sortCareerType) ? 1 : 0);
-			int num7 = ((_1._0024ibC() == m_sortCareerType) ? 1 : 0);
+			int num6 = ((_1._0024eFC() == m_sortCareerType) ? 1 : 0);
+			int num7 = ((_1._0024eFC() == m_sortCareerType) ? 1 : 0);
 			int num8 = num6 - num7;
 			if (num8 != 0)
 			{
@@ -405,8 +405,8 @@ public static class AppointUtils
 		}
 		if (m_characterSortType == AppointActorPropertyType.AppointActorPropertyType_InnerPowerType)
 		{
-			int num9 = ((CharacterInnerUIUtil.GetInnerPowerType(_1._0024QeC(), CharacterInnerUIUtil.GetMainLastUnit(_1._0024QeC())) == m_sortPowerType) ? 1 : 0);
-			int num10 = ((CharacterInnerUIUtil.GetInnerPowerType(_1._0024QeC(), CharacterInnerUIUtil.GetMainLastUnit(_1._0024QeC())) == m_sortPowerType) ? 1 : 0);
+			int num9 = ((CharacterInnerUIUtil.GetInnerPowerType(_1._0024MIC(), CharacterInnerUIUtil.GetMainLastUnit(_1._0024MIC())) == m_sortPowerType) ? 1 : 0);
+			int num10 = ((CharacterInnerUIUtil.GetInnerPowerType(_1._0024MIC(), CharacterInnerUIUtil.GetMainLastUnit(_1._0024MIC())) == m_sortPowerType) ? 1 : 0);
 			int num11 = num9 - num10;
 			if (num11 != 0)
 			{
@@ -420,8 +420,8 @@ public static class AppointUtils
 		}
 		if (m_characterSortType == AppointActorPropertyType.AppointActorPropertyType_Gender)
 		{
-			int num12 = ((_1._0024HbC() == m_sortGenderType) ? 1 : 0);
-			int num13 = ((_1._0024HbC() == m_sortGenderType) ? 1 : 0);
+			int num12 = ((_1._0024DFC() == m_sortGenderType) ? 1 : 0);
+			int num13 = ((_1._0024DFC() == m_sortGenderType) ? 1 : 0);
 			int num14 = num12 - num13;
 			if (num14 != 0)
 			{

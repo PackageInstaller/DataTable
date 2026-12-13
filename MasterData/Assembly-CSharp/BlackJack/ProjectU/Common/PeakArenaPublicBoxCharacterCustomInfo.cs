@@ -6,20 +6,20 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaPublicBoxCharacterCustomInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024KLA;
+	private readonly int _0024vmA;
 
 	[CompilerGenerated]
-	private readonly List<int> _0024lLA;
+	private readonly List<int> _0024VmA;
 
 	[CompilerGenerated]
-	private readonly List<int> _0024LLA;
+	private readonly List<int> _0024wmA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KLA;
+			return _0024vmA;
 		}
 	}
 
@@ -28,7 +28,7 @@ public class PeakArenaPublicBoxCharacterCustomInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lLA;
+			return _0024VmA;
 		}
 	}
 
@@ -37,14 +37,14 @@ public class PeakArenaPublicBoxCharacterCustomInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LLA;
+			return _0024wmA;
 		}
 	}
 
 	public PeakArenaPublicBoxCharacterCustomInfo(int _1)
 	{
-		_0024KLA = _1;
-		_0024lLA = new List<int>();
-		_0024LLA = new List<int>();
+		_0024vmA = _1;
+		_0024VmA = new List<int>();
+		_0024wmA = new List<int>();
 	}
 }

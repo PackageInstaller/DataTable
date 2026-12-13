@@ -38,7 +38,7 @@ public abstract class BattleResultBase
 		{
 			if (m_needShowBattleResult)
 			{
-				if (!BattleHelper._0024iUb())
+				if (!BattleHelper._0024MUb())
 				{
 					if (m_record.m_isGiveUp)
 					{
@@ -186,7 +186,7 @@ public abstract class BattleResultBase
 			return;
 		}
 		OnFinalized();
-		Singleton<EventManager>.Instance._0024sNb(EventID.BattleMessage_BattleEnded, m_collection);
+		Singleton<EventManager>.Instance._0024VNb(EventID.BattleMessage_BattleEnded, m_collection);
 		bool needShowBattleResultWin = m_collection.needShowBattleResultWin;
 		if (needShowResult)
 		{

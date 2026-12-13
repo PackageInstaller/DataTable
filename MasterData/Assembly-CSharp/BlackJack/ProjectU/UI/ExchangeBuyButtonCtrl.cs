@@ -44,8 +44,8 @@ public class ExchangeBuyButtonCtrl : UIControllerBase
 		m_exchangeText.SetActiveSafely(_1: false);
 		m_txtPriceGrey.SetActiveSafely(!_1);
 		m_txtPrice.SetActiveSafely(_1);
-		m_txtPrice.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExchangeStoreTip2);
-		m_txtPriceGrey.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExchangeStoreTip2);
+		m_txtPrice.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExchangeStoreTip2);
+		m_txtPriceGrey.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExchangeStoreTip2);
 	}
 
 	public void ShowBuyState2(bool _1)

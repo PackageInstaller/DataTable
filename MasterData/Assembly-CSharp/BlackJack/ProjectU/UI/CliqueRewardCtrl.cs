@@ -74,9 +74,9 @@ public class CliqueRewardCtrl : UIControllerBase
 		{
 			CampBookUITask.Instance.SetBottomCtrlActive(_1: false);
 		}
-		m_titleTxt.text = ConfigDataUtils._0024kGb(Cfg.NameStrKey);
-		m_tipTxt.text = ConfigDataUtils._0024kGb(Cfg.TipsStrKey);
-		m_desTxt.text = ConfigDataUtils._0024kGb(Cfg.DesStrKey);
+		m_titleTxt.text = ConfigDataUtils._0024MGb(Cfg.NameStrKey);
+		m_tipTxt.text = ConfigDataUtils._0024MGb(Cfg.TipsStrKey);
+		m_desTxt.text = ConfigDataUtils._0024MGb(Cfg.DesStrKey);
 		for (int i = 0; i < itemDummys.Length; i++)
 		{
 			if (itemDummys[i] != null)

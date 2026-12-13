@@ -143,7 +143,7 @@ public class SweepResultUITask : UITask
 		uIIntentReturnable.SetParam("actionOnSweepSuccess", _1);
 		uIIntentReturnable.SetParam("actionOnSweepFail", _1);
 		uIIntentReturnable.SetParam("ApproachGetDataInfo", _1);
-		Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SweepResultUITask result))
 		{
 			Debug.LogError("start SweepResultUITask error! ");
@@ -160,12 +160,12 @@ public class SweepResultUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024iJd(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024IJd(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
 		base.UnregisterPlayerContextEvents();
 	}
 

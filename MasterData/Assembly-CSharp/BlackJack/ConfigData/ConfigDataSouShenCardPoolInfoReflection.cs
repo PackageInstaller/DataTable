@@ -12,7 +12,7 @@ public static class ConfigDataSouShenCardPoolInfoReflection
 
 	static ConfigDataSouShenCardPoolInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhU291U2hlbkNhcmRQb29sSW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iPAodQ29uZmlnRGF0YVNvdVNoZW5DYXJkUG9vbElu\n            Zm8SCgoCSUQYAiABKAUSDwoHQ2FyZElkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhU291U2hlbkNhcmRQb29sSW5mby5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iPAodQ29uZmlnRGF0YVNvdVNoZW5DYXJkUG9vbElu\r\n            Zm8SCgoCSUQYAiABKAUSDwoHQ2FyZElkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

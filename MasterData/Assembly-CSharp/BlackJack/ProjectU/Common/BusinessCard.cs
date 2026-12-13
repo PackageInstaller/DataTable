@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class BusinessCard
 {
 	[CompilerGenerated]
-	private UserSummary _0024YbA;
+	private UserSummary _0024BBA;
 
 	[CompilerGenerated]
-	private PlayerBusinessCardInfo _0024zbA;
+	private PlayerBusinessCardInfo _0024cBA;
 
 	public UserSummary Summary
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YbA;
+			return _0024BBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YbA = value;
+			_0024BBA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class BusinessCard
 		[CompilerGenerated]
 		get
 		{
-			return _0024zbA;
+			return _0024cBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zbA = value;
+			_0024cBA = value;
 		}
 	}
 }

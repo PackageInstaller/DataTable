@@ -9,7 +9,7 @@ public class BattleCompFormationSetupPVPSouShenCard4Replay : BattleCompFormation
 	{
 	}
 
-	public override bool _0024TSC()
+	public override bool _0024wxC()
 	{
 		return true;
 	}

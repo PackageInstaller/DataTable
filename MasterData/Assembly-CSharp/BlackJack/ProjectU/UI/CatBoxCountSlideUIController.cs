@@ -102,7 +102,7 @@ public class CatBoxCountSlideUIController : UIControllerBase
 		int num = (int)m_countSlider.value + m_drawTimesPerCostItem;
 		if (num > m_costItem.m_count * m_drawTimesPerCostItem)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_ItemNotEnough.GetString(), ConfigDataUtils._0024kGb(m_costItem.ItemConfig.ItemNameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_ItemNotEnough.GetString(), ConfigDataUtils._0024MGb(m_costItem.ItemConfig.ItemNameStrKey)));
 		}
 		else if (num - m_remainPrizeAmount >= m_drawTimesPerCostItem)
 		{

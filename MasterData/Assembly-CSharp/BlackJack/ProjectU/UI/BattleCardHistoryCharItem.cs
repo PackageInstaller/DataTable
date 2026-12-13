@@ -42,7 +42,7 @@ public class BattleCardHistoryCharItem : BattleCardHistoryItemUIBase
 	public override void RefreshUI(CardRecord _1)
 	{
 		base.RefreshUI(_1);
-		m_previewActor = BattleStaticVar.mainBattle._0024zQC(m_cardInstanceIfo.ControllerId, m_cardInstanceIfo.CardInstanceId) as BattleActorChar;
+		m_previewActor = BattleStaticVar.mainBattle._0024BVC(m_cardInstanceIfo.ControllerId, m_cardInstanceIfo.CardInstanceId) as BattleActorChar;
 		if (m_previewActor == null)
 		{
 			Debug.LogError($"m_previewActor==null ControllerId:{m_cardInstanceIfo.ControllerId} CardInstanceId:{m_cardInstanceIfo.CardInstanceId}");
@@ -57,16 +57,16 @@ public class BattleCardHistoryCharItem : BattleCardHistoryItemUIBase
 	{
 		RefreshTalentIcon(m_previewActor._0024hi().GetValueOrDefault(), m_talentPassiveSkill);
 		skillIdList.Clear();
-		foreach (ActorSkillBase item in m_previewActor._0024JCC())
+		foreach (ActorSkillBase item in m_previewActor._0024fhC())
 		{
-			if (!item._0024OoC())
+			if (!item._0024LSC())
 			{
-				skillIdList.Add(item._0024AoC());
+				skillIdList.Add(item._0024XsC());
 			}
 		}
-		foreach (ActorPassiveSkill item2 in m_previewActor._0024ydC())
+		foreach (ActorPassiveSkill item2 in m_previewActor._0024THC())
 		{
-			skillIdList.Add(item2._0024AoC());
+			skillIdList.Add(item2._0024XsC());
 		}
 		for (int i = 0; i < m_skillItemList.Count; i++)
 		{

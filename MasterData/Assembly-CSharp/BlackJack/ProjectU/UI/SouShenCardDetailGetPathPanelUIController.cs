@@ -69,7 +69,7 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 		List<GetPathData> list2 = new List<GetPathData>();
 		List<GetPathData> list3 = new List<GetPathData>();
 		List<int> list4 = new List<int>();
-		foreach (SouShenFengYaoLuInfo item in GameStaticVar.gamePlayer._0024izD())
+		foreach (SouShenFengYaoLuInfo item in GameStaticVar.gamePlayer._0024gEe())
 		{
 			ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(item.FengYaoLuConf.GuildHallMonsterRefinerId);
 			if (configDataSouShenGuildHallMonsterRefinerInfo == null)

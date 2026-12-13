@@ -32,8 +32,8 @@ public class RiftReviewMercenaryHeroUICtrl : UIControllerBase
 		m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
 		UIUtility.SetCircleRarityImgByCharId(_1, rarity, m_headBgIcon);
 		int valueSafely = configDataCharacterInfo.PropertiesTemplateGroupIds.GetValueSafely(0, 0);
-		int startLevel = CharPropertiesTemplateHelper.GetPropertiesTemplate(ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(valueSafely).Group, GameStaticVar.gamePlayer._0024VdD()).StartLevel;
-		startLevel = ((startLevel > 0) ? startLevel : GameStaticVar.gamePlayer._0024VdD());
+		int startLevel = CharPropertiesTemplateHelper.GetPropertiesTemplate(ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(valueSafely).Group, GameStaticVar.gamePlayer._0024uiD()).StartLevel;
+		startLevel = ((startLevel > 0) ? startLevel : GameStaticVar.gamePlayer._0024uiD());
 		m_levelText.text = startLevel.ToString();
 		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
 		m_yongBing.SetActiveSafely(_1: true);

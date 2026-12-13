@@ -10,10 +10,10 @@ public sealed class ProgressRewardDataSection : ProgressRewardDataSectionBase, I
 	{
 		ClearInitedData();
 		ProgressRewardDataSectionNtf progressRewardDataSectionNtf = _1 as ProgressRewardDataSectionNtf;
-		_0024jcb((ushort)progressRewardDataSectionNtf.Version, (ushort)progressRewardDataSectionNtf.Version);
+		_0024Kcb((ushort)progressRewardDataSectionNtf.Version, (ushort)progressRewardDataSectionNtf.Version);
 		foreach (ProProgressRewardInfo progressRewardInfo in progressRewardDataSectionNtf.ProgressRewardInfos)
 		{
-			m_progressRewardInfos.Add(progressRewardInfo.Id, PBTransformer._0024BdB(progressRewardInfo));
+			m_progressRewardInfos.Add(progressRewardInfo.Id, PBTransformer._0024pdB(progressRewardInfo));
 		}
 	}
 }

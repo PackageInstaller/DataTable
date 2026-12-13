@@ -9,23 +9,23 @@ public class ActorBufAttachBuf4SelfByMovePassThroughTarget : ActorBufAttachBuf
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024RFC() >= 1;
+		return _0024okC() >= 1;
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
-		return _0024El()._0024tYC().m_passThroughEnemyCount;
+		return _0024El()._0024vdd().m_passThroughEnemyCount;
 	}
 }

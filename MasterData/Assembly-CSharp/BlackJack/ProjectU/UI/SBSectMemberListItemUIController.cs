@@ -138,14 +138,14 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		else if (CharId > 0)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");
-			Actor = GameStaticVar.gamePlayer._0024ayD(CharId) as StaticActor;
+			Actor = GameStaticVar.gamePlayer._0024yde(CharId) as StaticActor;
 			if (m_characterShowInfo == null)
 			{
 				m_characterShowInfo = new CharacterShowInfo(Actor, _1: true);
 			}
 			else
 			{
-				m_characterShowInfo._0024uSb(Actor);
+				m_characterShowInfo._0024YSb(Actor);
 			}
 			m_actorCtrl.Initialize(m_characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 		}

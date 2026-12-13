@@ -46,7 +46,7 @@ public class BattleResultContinueBattleUIController : UIControllerBase
 		m_countDownRoot.SetActiveSafely(_1);
 		if (_1)
 		{
-			m_leftTime = (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ContinuousBattleCountDownDuration) / 1000f;
+			m_leftTime = (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ContinuousBattleCountDownDuration) / 1000f;
 			m_isStartCountDown = true;
 			SetLeftSecText(m_leftTime, _1: false);
 		}

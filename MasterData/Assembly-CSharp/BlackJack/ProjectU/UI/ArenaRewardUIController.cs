@@ -189,7 +189,7 @@ public class ArenaRewardUIController : UIControllerBase
 		SetTab(m_tabType, _1: false);
 		RefreshArenaReward();
 		RefreshShiLunMissions();
-		UpdateCountdown(GameStaticVar.gamePlayer._0024Jpd());
+		UpdateCountdown(GameStaticVar.gamePlayer._0024NTd());
 	}
 
 	public void CloseUI(Action _1)
@@ -205,11 +205,11 @@ public class ArenaRewardUIController : UIControllerBase
 	{
 		m_rewardItemScrollView.totalCount = m_arenaSeasonLevelInfo.Count;
 		m_rewardItemScrollView.RefillCells();
-		m_leftTimetext.text = ArenaHelper._0024FDb(m_arenaPlayerInfo.Season);
+		m_leftTimetext.text = ArenaHelper._0024hDb(m_arenaPlayerInfo.Season);
 		if (m_currentLevelInfo != null)
 		{
 			m_levelIcon.sprite = AssetUtility.GetSprite(m_currentLevelInfo.Icon);
-			m_levelText.text = ConfigDataUtils._0024kGb(m_currentLevelInfo.LevelTextStrKey);
+			m_levelText.text = ConfigDataUtils._0024MGb(m_currentLevelInfo.LevelTextStrKey);
 			m_expTextNum.text = $"{m_arenaPlayerInfo.Exp}/{m_currentLevelInfo.Exp}";
 			m_expProgressBar.fillAmount = ((m_currentLevelInfo.Exp > 0) ? ((float)m_arenaPlayerInfo.Exp * 1f / (float)m_currentLevelInfo.Exp) : 0f);
 		}
@@ -231,8 +231,8 @@ public class ArenaRewardUIController : UIControllerBase
 
 	public void UpdateCountdown(DateTime _1)
 	{
-		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024EBD() - _1;
-		if (GameStaticVar.gamePlayer._0024jBD())
+		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024dGD() - _1;
+		if (GameStaticVar.gamePlayer._0024HGD())
 		{
 			timeSpan = TimeSpan.FromHours(2.0);
 		}

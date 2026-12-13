@@ -90,7 +90,7 @@ public sealed class ConfigDataGuildMessage : IMessage<ConfigDataGuildMessage>, I
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildMessage()

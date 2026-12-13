@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class Survey
 {
 	[CompilerGenerated]
-	private int _0024jsA;
+	private int _0024TSA;
 
 	[CompilerGenerated]
-	private SurveyStatus _0024JsA;
+	private SurveyStatus _0024uSA;
 
 	[CompilerGenerated]
-	private DateTime _0024ksA;
+	private DateTime _0024USA;
 
 	[CompilerGenerated]
-	private DateTime _0024KsA;
+	private DateTime _0024vSA;
 
 	[CompilerGenerated]
-	private int _0024lsA;
+	private int _0024VSA;
 
 	[CompilerGenerated]
-	private int _0024LsA;
+	private int _0024wSA;
 
 	[CompilerGenerated]
-	private bool _0024msA;
+	private bool _0024WSA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jsA;
+			return _0024TSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jsA = value;
+			_0024TSA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024JsA;
+			return _0024uSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JsA = value;
+			_0024uSA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024ksA;
+			return _0024USA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ksA = value;
+			_0024USA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024KsA;
+			return _0024vSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KsA = value;
+			_0024vSA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024lsA;
+			return _0024VSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lsA = value;
+			_0024VSA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024LsA;
+			return _0024wSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LsA = value;
+			_0024wSA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024msA;
+			return _0024WSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024msA = value;
+			_0024WSA = value;
 		}
 	}
 

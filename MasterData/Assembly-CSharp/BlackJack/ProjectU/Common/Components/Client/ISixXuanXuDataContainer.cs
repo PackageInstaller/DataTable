@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ISixXuanXuDataContainer : ISixXuanXuDataContainerBase
 {
-	IEnumerable<SixXuanXuEntryInfo> _0024FaD();
+	IEnumerable<SixXuanXuEntryInfo> _0024dfD();
 }

@@ -89,7 +89,7 @@ public class CommandLineModuleNet : CommandLineModule
 					{
 						_1(gMCmdTask2.Result);
 					}
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				}
 			};
 			gMCmdTask.Start();
@@ -763,12 +763,12 @@ public class CommandLineModuleNet : CommandLineModule
 		{
 			if (_1 == "win")
 			{
-				Singleton<BattleManager>.Instance.mainBattle._0024uzC(_1: true);
+				Singleton<BattleManager>.Instance.mainBattle._0024wDd(_1: true);
 				CommandLineCore.Print("胜利");
 			}
 			else if (_1 == "lose")
 			{
-				Singleton<BattleManager>.Instance.mainBattle._0024uzC(_1: false);
+				Singleton<BattleManager>.Instance.mainBattle._0024wDd(_1: false);
 				CommandLineCore.Print("失败");
 			}
 			CommandLineCore.Print("指令执行完毕");
@@ -798,7 +798,7 @@ public class CommandLineModuleNet : CommandLineModule
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null && ConfigDataLoader.Instance.GetConfigDataActorBufInfo(num) != null)
 		{
-			mainBattle._0024Pzc(num, _1: true);
+			mainBattle._0024LDC(num, _1: true);
 			CommandLineCore.Print("指令执行成功");
 		}
 		else
@@ -813,7 +813,7 @@ public class CommandLineModuleNet : CommandLineModule
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null && ConfigDataLoader.Instance.GetConfigDataActorBufInfo(num) != null)
 		{
-			mainBattle._0024Pzc(num, _1: false);
+			mainBattle._0024LDC(num, _1: false);
 			CommandLineCore.Print("指令执行成功");
 		}
 		else
@@ -843,7 +843,7 @@ public class CommandLineModuleNet : CommandLineModule
 			{
 				for (int j = 0; j <= num6; j++)
 				{
-					mainBattle._0024UzC(num, num2 + j, num3 + i, num4, num5);
+					mainBattle._0024WDd(num, num2 + j, num3 + i, num4, num5);
 				}
 			}
 		}
@@ -865,8 +865,8 @@ public class CommandLineModuleNet : CommandLineModule
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			mainBattle._0024iXA(num, num2, num3, num4, num5);
-			mainBattle._0024iZC();
+			mainBattle._0024JXA(num, num2, num3, num4, num5);
+			mainBattle._0024ked();
 		}
 		CommandLineCore.Print("指令执行完毕");
 	}
@@ -883,8 +883,8 @@ public class CommandLineModuleNet : CommandLineModule
 		int num3 = int.Parse(_1[4]);
 		int num4 = ((_1.Length <= 5) ? 1 : int.Parse(_1[5]));
 		int num5 = ((_1.Length > 6) ? int.Parse(_1[6]) : 0);
-		BattleStaticVar.mainBattle._0024IXA(num, num2, num3, num4, num5);
-		BattleStaticVar.mainBattle._0024iZC();
+		BattleStaticVar.mainBattle._0024kXA(num, num2, num3, num4, num5);
+		BattleStaticVar.mainBattle._0024ked();
 		CommandLineCore.Print("指令执行完毕");
 	}
 
@@ -904,12 +904,12 @@ public class CommandLineModuleNet : CommandLineModule
 		int num2 = ((_1.Length <= 3) ? 1 : int.Parse(_1[3]));
 		int num3 = ((_1.Length > 4) ? int.Parse(_1[4]) : 0);
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		foreach (BattleGrid item in mainBattle._0024NUc())
+		foreach (BattleGrid item in mainBattle._0024Jzc())
 		{
-			Grid2D grid2D = item._0024dH();
-			mainBattle._0024IXA(num, grid2D.m_x, grid2D.m_y, num2, num3);
+			Grid2D grid2D = item._0024DH();
+			mainBattle._0024kXA(num, grid2D.m_x, grid2D.m_y, num2, num3);
 		}
-		mainBattle._0024iZC();
+		mainBattle._0024ked();
 		CommandLineCore.Print("指令执行完毕");
 	}
 
@@ -921,7 +921,7 @@ public class CommandLineModuleNet : CommandLineModule
 			return;
 		}
 		int num = int.Parse(_1[2]);
-		(BattleStaticVar.mainBattle._0024pyC() as BattleCompActorContainer)._0024JjA(num);
+		(BattleStaticVar.mainBattle._0024rCd() as BattleCompActorContainer)._0024ojA(num);
 	}
 
 	private void KillActor(string[] _1)
@@ -936,37 +936,37 @@ public class CommandLineModuleNet : CommandLineModule
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			BattleActorChar battleActorChar = mainBattle._0024nUc(num, num2)._0024jH();
+			BattleActorChar battleActorChar = mainBattle._0024jzc(num, num2)._0024JH();
 			if (battleActorChar != null)
 			{
 				int currHp = battleActorChar.GetCurrHp();
 				if (currHp > 0)
 				{
 					DamageInfo damageInfo = new DamageInfo(null, battleActorChar, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, 0, currHp, currHp, 0, _1: false, _1: false, _1: false, null, 0, null);
-					battleActorChar._0024HBC(damageInfo);
-					battleActorChar._0024sZA(battleActorChar, damageInfo, 0, 0);
-					battleActorChar._0024wbC(new LogicEventDamage(damageInfo));
+					battleActorChar._0024DgC(damageInfo);
+					battleActorChar._0024TZA(battleActorChar, damageInfo, 0, 0);
+					battleActorChar._0024sFC(new LogicEventDamage(damageInfo));
 					AttackInfo attackInfo = new AttackInfo();
 					attackInfo.m_srcActor = battleActorChar;
 					attackInfo.m_srcSkill = null;
-					attackInfo._0024uyA(battleActorChar, damageInfo, null);
-					battleActorChar._0024OBC()._0024nyA(attackInfo);
+					attackInfo._0024VyA(battleActorChar, damageInfo, null);
+					battleActorChar._0024kgC()._0024OyA(attackInfo);
 					if (battleActorChar._0024Ki())
 					{
 						battleActorChar._0024oi(_1: true);
 					}
-					if (battleActorChar._0024QbC())
+					if (battleActorChar._0024MFC())
 					{
 						battleActorChar._0024pi(battleActorChar, null);
 					}
 					else
 					{
-						battleActorChar._0024sBC();
+						battleActorChar._0024NgC();
 					}
-					battleActorChar._0024OBC().MapPassiveSkillAttackInfos.Clear();
-					((IBattleActorCompOwner)battleActorChar)._0024tNC()._0024xzC();
+					battleActorChar._0024kgC().MapPassiveSkillAttackInfos.Clear();
+					((IBattleActorCompOwner)battleActorChar)._0024qsC()._0024zDd();
 				}
-				mainBattle._0024iZC();
+				mainBattle._0024ked();
 			}
 		}
 		CommandLineCore.Print("指令执行完毕");
@@ -985,11 +985,11 @@ public class CommandLineModuleNet : CommandLineModule
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			BattleGrid battleGrid = mainBattle._0024nUc(num, num2);
-			if (battleGrid != null && battleGrid._0024NH() != null)
+			BattleGrid battleGrid = mainBattle._0024jzc(num, num2);
+			if (battleGrid != null && battleGrid._0024oH() != null)
 			{
-				battleGrid._0024NH()._0024TBA(num3);
-				mainBattle._0024iZC();
+				battleGrid._0024oH()._0024rBA(num3);
+				mainBattle._0024ked();
 			}
 		}
 		CommandLineCore.Print("指令执行完毕");
@@ -1022,10 +1022,10 @@ public class CommandLineModuleNet : CommandLineModule
 		if (_1.Length > 7)
 		{
 			int num6 = int.Parse(_1[7]);
-			battleActorChar = mainBattle._0024RYC(num6) as BattleActorChar;
+			battleActorChar = mainBattle._0024Tdd(num6) as BattleActorChar;
 		}
-		mainBattle._0024jXA(num, num2, num3, num4, num5, battleActorChar);
-		mainBattle._0024nUc(num, num2)?._0024jH()?._0024vAC();
+		mainBattle._0024KXA(num, num2, num3, num4, num5, battleActorChar);
+		mainBattle._0024jzc(num, num2)?._0024JH()?._0024rfC();
 		CommandLineCore.Print("指令执行完毕");
 	}
 
@@ -1033,10 +1033,10 @@ public class CommandLineModuleNet : CommandLineModule
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int num = int.Parse(_1[2]);
-		if (obj.GamePlayer._0024ahD(num) is StaticActor staticActor)
+		if (obj.GamePlayer._0024qmD(num) is StaticActor staticActor)
 		{
 			int num2 = int.Parse(_1[3]);
-			DebugUtility._0024Odb(staticActor._0024pnB((PropertiesId)num2));
+			DebugUtility._0024qdb(staticActor._0024koB((PropertiesId)num2));
 		}
 	}
 
@@ -1177,10 +1177,10 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		try
 		{
-			Singleton<BattleManager>.Instance.mainBattle._0024SwA(array);
+			Singleton<BattleManager>.Instance.mainBattle._0024uwA(array);
 			foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 			{
-				item._0024Ftb();
+				item._0024ktb();
 				ActorDamageParam actorDamageParam = new ActorDamageParam
 				{
 					m_actorId = item.ActorId,
@@ -1189,7 +1189,7 @@ public class CommandLineModuleNet : CommandLineModule
 					m_restraint = 0,
 					m_isCritical = false
 				};
-				Singleton<EventManager>.Instance._0024sNb(EventID.SceneBloodValueChange, actorDamageParam);
+				Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
 			}
 		}
 		catch (BattleGmProcessException ex)
@@ -1237,7 +1237,7 @@ public class CommandLineModuleNet : CommandLineModule
 		int num = int.Parse(_1[2]);
 		int num2 = int.Parse(_1[3]);
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		BattleGrid battleGrid = mainBattle._0024nUc(num, num2);
+		BattleGrid battleGrid = mainBattle._0024jzc(num, num2);
 		if (battleGrid == null)
 		{
 			CommandLineCore.Print($"grid:{num},{num2} is not valid");
@@ -1247,7 +1247,7 @@ public class CommandLineModuleNet : CommandLineModule
 		if (_1.Length > 4)
 		{
 			int num3 = int.Parse(_1[4]);
-			battleActorChar = mainBattle._0024RYC(num3) as BattleActorChar;
+			battleActorChar = mainBattle._0024Tdd(num3) as BattleActorChar;
 			if (battleActorChar == null)
 			{
 				CommandLineCore.Print($"actor is null, actorId:{num3}");
@@ -1256,7 +1256,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		else
 		{
-			battleActorChar = battleGrid._0024jH();
+			battleActorChar = battleGrid._0024JH();
 		}
 		if (battleActorChar == null)
 		{
@@ -1264,8 +1264,8 @@ public class CommandLineModuleNet : CommandLineModule
 			return;
 		}
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		mainBattle._0024fWA(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024EbC());
-		obj.ManualActionCtxMakeWait(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024EbC(), battleGrid._0024dH(), _1: false, out var _2);
+		mainBattle._0024GWA(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024AFC());
+		obj.ManualActionCtxMakeWait(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024AFC(), battleGrid._0024DH(), _1: false, out var _2);
 		CommandLineCore.Print($"Wait result:{_2}");
 	}
 
@@ -1277,7 +1277,7 @@ public class CommandLineModuleNet : CommandLineModule
 			return;
 		}
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		BattleTeamBase battleTeamBase = mainBattle._0024IqC(ControllerId.ControllerId_AttackPlayer0);
+		BattleTeamBase battleTeamBase = mainBattle._0024lUC(ControllerId.ControllerId_AttackPlayer0);
 		if (battleTeamBase == null)
 		{
 			CommandLineCore.Print("no team ControllerId_AttackPlayer0");
@@ -1290,20 +1290,20 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		int num = int.Parse(_1[2]);
 		Grid2D grid2D = new Grid2D(int.Parse(_1[3]));
-		BattleGrid battleGrid = mainBattle._0024xwA(grid2D);
+		BattleGrid battleGrid = mainBattle._0024YwA(grid2D);
 		if (battleGrid == null)
 		{
 			CommandLineCore.Print($"actorGrid P3:{grid2D.X},{grid2D.Y} is not valid");
 			return;
 		}
-		BattleActorChar battleActorChar = battleGrid._0024jH();
+		BattleActorChar battleActorChar = battleGrid._0024JH();
 		if (battleActorChar == null)
 		{
 			CommandLineCore.Print($"actor is null in grid:{grid2D.X},{grid2D.Y}");
 			return;
 		}
 		grid2D = new Grid2D(int.Parse(_1[4]));
-		BattleGrid battleGrid2 = mainBattle._0024xwA(grid2D);
+		BattleGrid battleGrid2 = mainBattle._0024YwA(grid2D);
 		if (battleGrid2 == null)
 		{
 			CommandLineCore.Print($"gridParam1:{grid2D.X},{grid2D.Y} is not valid");
@@ -1313,7 +1313,7 @@ public class CommandLineModuleNet : CommandLineModule
 		if (_1.Length > 5)
 		{
 			grid2D = new Grid2D(int.Parse(_1[5]));
-			battleGrid3 = mainBattle._0024xwA(grid2D);
+			battleGrid3 = mainBattle._0024YwA(grid2D);
 			if (battleGrid3 == null)
 			{
 				CommandLineCore.Print($"gridParam2:{grid2D.X},{grid2D.Y} is not valid");
@@ -1321,7 +1321,7 @@ public class CommandLineModuleNet : CommandLineModule
 			}
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		mainBattle._0024fWA(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024EbC());
+		mainBattle._0024GWA(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024AFC());
 		List<int> list = null;
 		if (_1.Length > 6)
 		{
@@ -1334,9 +1334,9 @@ public class CommandLineModuleNet : CommandLineModule
 		Grid2D grid2D2 = Grid2D.Null;
 		if (battleGrid3 != null)
 		{
-			grid2D2 = battleGrid3._0024dH();
+			grid2D2 = battleGrid3._0024DH();
 		}
-		projectUPlayerContext.ManualActionCtxMakeCastSkill(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024EbC(), num, battleGrid._0024dH(), battleGrid2._0024dH(), grid2D2, out var _2, list);
+		projectUPlayerContext.ManualActionCtxMakeCastSkill(ControllerId.ControllerId_AttackPlayer0, battleActorChar._0024AFC(), num, battleGrid._0024DH(), battleGrid2._0024DH(), grid2D2, out var _2, list);
 		CommandLineCore.Print($"CastSkill result:{_2}");
 	}
 
@@ -1348,7 +1348,7 @@ public class CommandLineModuleNet : CommandLineModule
 			return;
 		}
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		BattleTeamBase battleTeamBase = mainBattle._0024IqC(ControllerId.ControllerId_AttackPlayer0);
+		BattleTeamBase battleTeamBase = mainBattle._0024lUC(ControllerId.ControllerId_AttackPlayer0);
 		if (battleTeamBase == null)
 		{
 			CommandLineCore.Print("no team ControllerId_AttackPlayer0");
@@ -1359,7 +1359,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("no BattleTeamPlayer");
 			return;
 		}
-		BattleActorBase battleActorBase = battleTeamPlayer._0024MHA(_1: true).FirstOrDefault((BattleActorBase battleActorBase2) => battleActorBase2._0024ebC() == BattleActorType.FaBao);
+		BattleActorBase battleActorBase = battleTeamPlayer._0024JHA(_1: true).FirstOrDefault((BattleActorBase battleActorBase2) => battleActorBase2._0024aFC() == BattleActorType.FaBao);
 		if (battleActorBase == null)
 		{
 			CommandLineCore.Print("no magic weapon");
@@ -1368,15 +1368,15 @@ public class CommandLineModuleNet : CommandLineModule
 		int num = int.Parse(_1[2]);
 		int num2 = int.Parse(_1[3]);
 		int num3 = int.Parse(_1[4]);
-		BattleGrid battleGrid = mainBattle._0024nUc(num2, num3);
+		BattleGrid battleGrid = mainBattle._0024jzc(num2, num3);
 		if (battleGrid == null)
 		{
 			CommandLineCore.Print($"grid:{num2},{num3} is not valid");
 			return;
 		}
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		mainBattle._0024fWA(ControllerId.ControllerId_AttackPlayer0, battleActorBase._0024EbC());
-		obj.ManualActionCtxMakeCastFaBaoSkill(ControllerId.ControllerId_AttackPlayer0, battleActorBase._0024EbC(), num, battleGrid._0024dH(), Grid2D.Null, out var _2);
+		mainBattle._0024GWA(ControllerId.ControllerId_AttackPlayer0, battleActorBase._0024AFC());
+		obj.ManualActionCtxMakeCastFaBaoSkill(ControllerId.ControllerId_AttackPlayer0, battleActorBase._0024AFC(), num, battleGrid._0024DH(), Grid2D.Null, out var _2);
 		CommandLineCore.Print($"CastFaBaoSkill result:{_2}");
 	}
 
@@ -1387,7 +1387,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("请在战斗开始前使用该命令");
 			return;
 		}
-		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024IqC(ControllerId.ControllerId_AttackPlayer0);
+		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024lUC(ControllerId.ControllerId_AttackPlayer0);
 		if (battleTeamBase == null)
 		{
 			CommandLineCore.Print("no team ControllerId_AttackPlayer0");
@@ -1400,14 +1400,14 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		int num = int.Parse(_1[2]);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IFaBaoActor faBaoActor = projectUPlayerContext.GamePlayer._0024GnD(num);
+		IFaBaoActor faBaoActor = projectUPlayerContext.GamePlayer._0024WsD(num);
 		if (faBaoActor == null)
 		{
 			CommandLineCore.Print($"no FaBaoGetActor for:{num}");
 			return;
 		}
 		int num2 = int.Parse(_1[3]);
-		projectUPlayerContext.SetFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, faBaoActor._0024WKd(), num2, out var _2);
+		projectUPlayerContext.SetFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, faBaoActor._0024Zpd(), num2, out var _2);
 		CommandLineCore.Print($"SetFaBao result:{_2}");
 	}
 
@@ -1418,7 +1418,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("请在战斗开始前使用该命令");
 			return;
 		}
-		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024IqC(ControllerId.ControllerId_AttackPlayer0);
+		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024lUC(ControllerId.ControllerId_AttackPlayer0);
 		if (battleTeamBase == null)
 		{
 			CommandLineCore.Print("no team ControllerId_AttackPlayer0");
@@ -1441,7 +1441,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("请在战斗开始前使用该命令");
 			return;
 		}
-		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024IqC(ControllerId.ControllerId_AttackPlayer0);
+		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024lUC(ControllerId.ControllerId_AttackPlayer0);
 		if (battleTeamBase == null)
 		{
 			CommandLineCore.Print("no team ControllerId_AttackPlayer0");
@@ -1455,12 +1455,12 @@ public class CommandLineModuleNet : CommandLineModule
 		int num = int.Parse(_1[2]);
 		int num2 = 0;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(num);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(num);
 		if (staticActor == null)
 		{
 			return;
 		}
-		using (Dictionary<int, int>.Enumerator enumerator = staticActor._0024jCC().GetEnumerator())
+		using (Dictionary<int, int>.Enumerator enumerator = staticActor._0024EhC().GetEnumerator())
 		{
 			if (enumerator.MoveNext())
 			{
@@ -1469,7 +1469,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		if (num2 > 0)
 		{
-			projectUPlayerContext.SetReInforceActorInFormation(ControllerId.ControllerId_AttackPlayer0, num, num2, staticActor._0024ReC(), staticActor._0024FbC(), out var _2);
+			projectUPlayerContext.SetReInforceActorInFormation(ControllerId.ControllerId_AttackPlayer0, num, num2, staticActor._0024NIC(), staticActor._0024BFC(), out var _2);
 			CommandLineCore.Print($"AddReInforce charId:{num} skillId:{num2} result:{_2}");
 		}
 	}
@@ -1481,7 +1481,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("请在战斗开始前使用该命令");
 			return;
 		}
-		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024IqC(ControllerId.ControllerId_AttackPlayer0);
+		BattleTeamBase battleTeamBase = Singleton<BattleManager>.Instance.mainBattle._0024lUC(ControllerId.ControllerId_AttackPlayer0);
 		if (battleTeamBase == null)
 		{
 			CommandLineCore.Print("no team ControllerId_AttackPlayer0");
@@ -1495,12 +1495,12 @@ public class CommandLineModuleNet : CommandLineModule
 		int num = int.Parse(_1[2]);
 		int num2 = 0;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(num);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(num);
 		if (staticActor == null)
 		{
 			return;
 		}
-		using (Dictionary<int, int>.Enumerator enumerator = staticActor._0024jCC().GetEnumerator())
+		using (Dictionary<int, int>.Enumerator enumerator = staticActor._0024EhC().GetEnumerator())
 		{
 			if (enumerator.MoveNext())
 			{
@@ -1525,13 +1525,13 @@ public class CommandLineModuleNet : CommandLineModule
 		int num = int.Parse(_1[2]);
 		int num2 = int.Parse(_1[3]);
 		int num3 = int.Parse(_1[4]);
-		BattleGrid battleGrid = mainBattle._0024nUc(num2, num3);
+		BattleGrid battleGrid = mainBattle._0024jzc(num2, num3);
 		if (battleGrid == null)
 		{
 			CommandLineCore.Print($"grid:{num2},{num3} is not valid");
 			return;
 		}
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).ManualActionCtxMakeSummonHuanShou(ControllerId.ControllerId_AttackPlayer0, num, battleGrid._0024dH(), out var _2);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).ManualActionCtxMakeSummonHuanShou(ControllerId.ControllerId_AttackPlayer0, num, battleGrid._0024DH(), out var _2);
 		CommandLineCore.Print($"SummonHuanShou result:{_2}");
 	}
 
@@ -1584,7 +1584,7 @@ public class CommandLineModuleNet : CommandLineModule
 		{
 			int.TryParse(_1[6], out result5);
 		}
-		Grid2D grid2D = mainBattle._0024nUc(result3, result4)?._0024dH() ?? Grid2D.Null;
+		Grid2D grid2D = mainBattle._0024jzc(result3, result4)?._0024DH() ?? Grid2D.Null;
 		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).ManualActionCtxMakePlayCard((ControllerId)result, result2, result5, grid2D, Grid2D.Null, out var _);
 	}
 
@@ -1634,7 +1634,7 @@ public class CommandLineModuleNet : CommandLineModule
 		{
 			int.TryParse(_1[4], out result3);
 		}
-		Grid2D grid2D = mainBattle._0024nUc(result2, result3)?._0024dH() ?? Grid2D.Null;
+		Grid2D grid2D = mainBattle._0024jzc(result2, result3)?._0024DH() ?? Grid2D.Null;
 		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).ManualActionCtxMakeCastMonsterRefinerSpell((ControllerId)result, grid2D, Grid2D.Null, 0, out var _);
 	}
 
@@ -1656,7 +1656,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("参数错误");
 			return;
 		}
-		bool flag = mainBattle._0024drC((ControllerId)result, result2, out var _2);
+		bool flag = mainBattle._0024FVC((ControllerId)result, result2, out var _2);
 		CommandLineCore.Print($"PutCardIntoHand, result:{flag}, errCode:{_2}");
 	}
 
@@ -1679,7 +1679,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		else
 		{
-			mainBattle._0024DrC((ControllerId)result, result2);
+			mainBattle._0024gVC((ControllerId)result, result2);
 		}
 	}
 
@@ -1702,7 +1702,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		else
 		{
-			mainBattle._0024erC((ControllerId)result, result2);
+			mainBattle._0024GVC((ControllerId)result, result2);
 		}
 	}
 
@@ -1724,7 +1724,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("参数错误");
 			return;
 		}
-		mainBattle._0024ErC((ControllerId)result, result2);
+		mainBattle._0024hVC((ControllerId)result, result2);
 		BattleUITask.GetUITask().RefreshAllHandCardData();
 	}
 
@@ -1746,7 +1746,7 @@ public class CommandLineModuleNet : CommandLineModule
 			CommandLineCore.Print("参数错误");
 			return;
 		}
-		mainBattle._0024VZC((ControllerId)result, result2);
+		mainBattle._0024Xed((ControllerId)result, result2);
 		BattleUITask.GetUITask().RefreshAllHandCardData();
 	}
 
@@ -1763,7 +1763,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		else
 		{
-			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JzD(result);
+			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024HEe(result);
 		}
 	}
 
@@ -1781,13 +1781,13 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		int _2 = 0;
-		BattleTeamBase battleTeamBase = mainBattle._0024FzC();
+		BattleTeamBase battleTeamBase = mainBattle._0024HDd();
 		if (battleTeamBase == null)
 		{
 			CommandLineCore.Print("请稍后再试");
 			return;
 		}
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).ManualActionCtxMakeGMCmd(battleTeamBase._0024rHA(), text, out _2);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).ManualActionCtxMakeGMCmd(battleTeamBase._0024oHA(), text, out _2);
 		if (_2 != 0)
 		{
 			CommandLineCore.PrintError($"执行失败, errCode={_2}");
@@ -1811,7 +1811,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		else
 		{
-			Singleton<BattleManager>.Instance.mainBattle._0024IYC(result);
+			Singleton<BattleManager>.Instance.mainBattle._0024Kdd(result);
 		}
 	}
 
@@ -1825,10 +1825,10 @@ public class CommandLineModuleNet : CommandLineModule
 		int num = int.Parse(_1[2]);
 		int num2 = int.Parse(_1[3]);
 		BattleActorBase battleActorBase = null;
-		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024nUc(num, num2);
+		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024jzc(num, num2);
 		if (battleGrid != null)
 		{
-			battleActorBase = battleGrid._0024jH();
+			battleActorBase = battleGrid._0024JH();
 		}
 		if (battleActorBase == null)
 		{
@@ -1836,7 +1836,7 @@ public class CommandLineModuleNet : CommandLineModule
 			return;
 		}
 		int num3 = int.Parse(_1[4]);
-		battleActorBase._0024OcC(num3);
+		battleActorBase._0024kGC(num3);
 		CommandLineCore.Print("指令执行完毕");
 	}
 
@@ -1856,7 +1856,7 @@ public class CommandLineModuleNet : CommandLineModule
 		CharInstanceInfo charInstanceInfo = null;
 		if (flag)
 		{
-			charInstanceInfo = Singleton<BattleManager>.Instance.mainBattle._0024VtC(num3);
+			charInstanceInfo = Singleton<BattleManager>.Instance.mainBattle._0024yXC(num3);
 			if (charInstanceInfo == null)
 			{
 				CommandLineCore.Print($"SetPlayerActorInFormation, charInstanceInfo == null:{num3}");
@@ -1865,13 +1865,13 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		else
 		{
-			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(num3);
+			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(num3);
 			if (staticActor == null)
 			{
 				CommandLineCore.Print($"SetPlayerActorInFormation, staticActor == null:{num3}");
 				return;
 			}
-			charInstanceInfo = staticActor._0024oGD();
+			charInstanceInfo = staticActor._0024MLD();
 		}
 		projectUPlayerContext.SetPlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, charInstanceInfo, grid2D, out var _2);
 		CommandLineCore.Print($"SetPlayerActorInFormation, errCode:{_2}");
@@ -1886,7 +1886,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		int num = int.Parse(_1[2]);
 		int num2 = ((_1.Length > 3) ? int.Parse(_1[3]) : 0);
-		Singleton<BattleManager>.Instance.mainBattle._0024DXA(0, num, num2);
+		Singleton<BattleManager>.Instance.mainBattle._0024fXA(0, num, num2);
 		CommandLineCore.Print($"ConfirmChoose, chooseIndex:{num}");
 	}
 
@@ -1906,7 +1906,7 @@ public class CommandLineModuleNet : CommandLineModule
 				list.Add(result);
 			}
 		}
-		BattleCompFight4SixXuanXu._0024FpA(list);
+		BattleCompFight4SixXuanXu._0024ipA(list);
 		if (list.Count == 0)
 		{
 			CommandLineCore.Print("已清空玄机符效果GM设置");
@@ -1943,7 +1943,7 @@ public class CommandLineModuleNet : CommandLineModule
 		}
 		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024Hfd(_2, list.ToArray());
+			projectUPlayerContext.GamePlayer._0024JJd(_2, list.ToArray());
 			CommandLineCore.Print(string.Format("设置战斗进程参数成功，battleType:{0}, params:{1}", _2, string.Join(",", list.Select((int num) => num.ToString()).ToArray())));
 		}
 		else
@@ -2008,7 +2008,7 @@ public class CommandLineModuleNet : CommandLineModule
 		actorDamageParam.m_shieldRestore = int.Parse(_1[7]) > 0;
 		actorDamageParam.m_isCritical = int.Parse(_1[8]) > 0;
 		actorDamageParam.m_restraint = int.Parse(_1[9]);
-		Singleton<EventManager>.Instance._0024sNb(EventID.SceneBloodValueChange, actorDamageParam);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
 	}
 
 	private void ShowCombatDamage(string[] _1)
@@ -2049,7 +2049,7 @@ public class CommandLineModuleNet : CommandLineModule
 			return;
 		}
 		int num = int.Parse(_1[2]);
-		Singleton<BattleManager>.Instance.mainBattle._0024OyC()._0024sZc(num);
+		Singleton<BattleManager>.Instance.mainBattle._0024QCd()._0024NeC(num);
 	}
 
 	private void CompleteBattle(string[] _1)

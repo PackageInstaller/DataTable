@@ -86,22 +86,22 @@ public static class PlayerInfoUtility
 		{
 		case PlayerInfoHeadIconPanelType.HeadPortrait:
 		{
-			IEnumerable<IStaticActor> enumerable = gamePlayer._0024AhD();
+			IEnumerable<IStaticActor> enumerable = gamePlayer._0024QmD();
 			List<int> list = new List<int>();
 			foreach (IStaticActor item in enumerable)
 			{
-				list.Add(item._0024QeC());
+				list.Add(item._0024MIC());
 			}
-			gamePlayer._0024rUd(GameFunctionType.GameFunctionType_Pet, 1001);
-			gamePlayer._0024QUd(GameFunctionType.GameFunctionType_Pet, 1001, list);
+			gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Pet, 1001);
+			gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Pet, 1001, list);
 			break;
 		}
 		case PlayerInfoHeadIconPanelType.HeadPortraitCustom:
 		{
 			List<int> _2 = null;
 			GetUnlockCustomHeadIds(ref _2);
-			gamePlayer._0024rUd(GameFunctionType.GameFunctionType_Pet, 1002);
-			gamePlayer._0024QUd(GameFunctionType.GameFunctionType_Pet, 1002, _2);
+			gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Pet, 1002);
+			gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Pet, 1002, _2);
 			break;
 		}
 		}
@@ -114,11 +114,11 @@ public static class PlayerInfoUtility
 		{
 			return false;
 		}
-		if (gamePlayer._0024RUd(GameFunctionType.GameFunctionType_Pet, 1001, out var _2) && _2.Contains(_1))
+		if (gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Pet, 1001, out var _2) && _2.Contains(_1))
 		{
 			return false;
 		}
-		if (gamePlayer._0024RUd(GameFunctionType.GameFunctionType_Pet, 1002, out _2) && _2.Contains(_1))
+		if (gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Pet, 1002, out _2) && _2.Contains(_1))
 		{
 			return false;
 		}
@@ -137,7 +137,7 @@ public static class PlayerInfoUtility
 		{
 			return;
 		}
-		IEnumerable<int> enumerable = gamePlayer._0024eED();
+		IEnumerable<int> enumerable = gamePlayer._0024CJD();
 		Dictionary<int, ConfigDataCharacterBaseInfo> allConfigDataCharacterBaseInfo = ConfigDataLoader.Instance.GetAllConfigDataCharacterBaseInfo();
 		foreach (int item in enumerable)
 		{

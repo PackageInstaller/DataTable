@@ -40,6 +40,6 @@ public class YunShanRewardPreviewItemUIController : UIControllerBase
 		}
 		m_name.SetActiveSafely(_1: true);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		m_name.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+		m_name.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 	}
 }

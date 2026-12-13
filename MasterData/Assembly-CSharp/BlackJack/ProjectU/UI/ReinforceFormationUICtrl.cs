@@ -136,7 +136,7 @@ public class ReinforceFormationUICtrl : UIControllerBase
 			m_skillDescUICtrl.ShowNotLearnedGroup(_1);
 			if (_1)
 			{
-				bool flag = ReinforceHelper._0024Ivb(_1);
+				bool flag = ReinforceHelper._0024nvb(_1);
 				m_skillDescUICtrl.ShowEquipBtnGroup(flag);
 			}
 		}

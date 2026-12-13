@@ -288,7 +288,7 @@ public class LoginUIController : UIControllerBase
 
 	private void ClearButtonClick(UIControllerBase _1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MsgBox_LoginClearData), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MsgBox_LoginClearData), () =>
 		{
 			Debug.Log("[Login] ClearButtonClick DelAllLocal");
 			BattleLocalManager.Instance.DelAllLocal();

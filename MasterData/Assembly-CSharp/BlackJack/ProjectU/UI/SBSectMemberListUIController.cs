@@ -237,21 +237,21 @@ public class SBSectMemberListUIController : UIControllerBase
 
 	private void UpdateProperties(bool _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024MyD())
+		if (!GameStaticVar.gamePlayer._0024KDe())
 		{
 			m_infoStateCtrl.SetToUIStateExtra("None", false, false);
 			return;
 		}
 		m_infoStateCtrl.SetToUIStateExtra("Normal", false, false);
-		SBSectCustomizedActorInfo sBSectCustomizedActorInfo = GameStaticVar.gamePlayer._0024nyD();
+		SBSectCustomizedActorInfo sBSectCustomizedActorInfo = GameStaticVar.gamePlayer._0024lDe();
 		UIUtility.SetGameObjectChildrenActive(m_starGroup, sBSectCustomizedActorInfo.Star);
 		m_levelText.text = sBSectCustomizedActorInfo.Level.ToString();
 		m_innerLevel.text = sBSectCustomizedActorInfo.InnerMainLevel.ToString();
 		m_equipLevel.text = "+" + (sBSectCustomizedActorInfo.EquipSectionLevel - 1);
 		m_weaponLevel.text = sBSectCustomizedActorInfo.WeaponLevel.ToString();
-		m_weaponGrade.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OldRegionTip2), UIUtility.GetChineseNumbers(sBSectCustomizedActorInfo.WeaponGradeLevel + 1));
+		m_weaponGrade.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip2), UIUtility.GetChineseNumbers(sBSectCustomizedActorInfo.WeaponGradeLevel + 1));
 		m_totalStarLevel.text = sBSectCustomizedActorInfo.StargazingLevel.ToString();
-		m_godWeaponProperty.text = sBSectCustomizedActorInfo._0024elb() + "%";
+		m_godWeaponProperty.text = sBSectCustomizedActorInfo._0024Hlb() + "%";
 		int num = 0;
 		int[] starCrystal = sBSectCustomizedActorInfo.StarCrystal;
 		for (int i = 0; i < starCrystal.Length; i++)
@@ -262,9 +262,9 @@ public class SBSectMemberListUIController : UIControllerBase
 			}
 		}
 		m_godWeaponSkill.text = num.ToString();
-		m_innerForce.text = sBSectCustomizedActorInfo._0024Elb() + "%";
-		int num2 = sBSectCustomizedActorInfo._0024flb();
-		m_3cSkill.text = ConfigDataUtils._0024KGb(num2 switch
+		m_innerForce.text = sBSectCustomizedActorInfo._0024ilb() + "%";
+		int num2 = sBSectCustomizedActorInfo._0024Ilb();
+		m_3cSkill.text = ConfigDataUtils._0024nGb(num2 switch
 		{
 			1 => StringTableId.StringTableId_InnerForceSkill1, 
 			0 => StringTableId.StringTableId_InnerForceSkill0, 
@@ -275,9 +275,9 @@ public class SBSectMemberListUIController : UIControllerBase
 	private void UpdateActorList(bool _1)
 	{
 		m_actorList.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AyD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024Yde())
 		{
-			if (item is StaticActor staticActor && !m_selectedCharIdSet.Contains(staticActor._0024QeC()))
+			if (item is StaticActor staticActor && !m_selectedCharIdSet.Contains(staticActor._0024MIC()))
 			{
 				m_actorList.Add(staticActor);
 			}
@@ -287,15 +287,15 @@ public class SBSectMemberListUIController : UIControllerBase
 		{
 		case HeroSortType.Power:
 			m_actorList.Sort(SortByPower);
-			m_sortTypeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HeroSortByPower);
+			m_sortTypeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroSortByPower);
 			break;
 		case HeroSortType.Rarity:
 			m_actorList.Sort(SortByRarity);
-			m_sortTypeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HeroSortByRarity);
+			m_sortTypeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroSortByRarity);
 			break;
 		case HeroSortType.Level:
 			m_actorList.Sort(SortByLevel);
-			m_sortTypeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HeroSortByLevel);
+			m_sortTypeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroSortByLevel);
 			break;
 		}
 		m_actorLoopScrollRect.totalCount = m_actorList.Count;
@@ -317,7 +317,7 @@ public class SBSectMemberListUIController : UIControllerBase
 		m_selectedCharIdSet.Clear();
 		if (m_curMode != DisplayMode.EditShiFu)
 		{
-			GameStaticVar.gamePlayer._0024myD(ref m_shiFuSlot2CharDic);
+			GameStaticVar.gamePlayer._0024kDe(ref m_shiFuSlot2CharDic);
 		}
 		foreach (KeyValuePair<int, int> item in m_shiFuSlot2CharDic)
 		{
@@ -348,7 +348,7 @@ public class SBSectMemberListUIController : UIControllerBase
 			}
 		}
 		m_senderFullStateCtrl.SetToUIStateExtra(flag ? "FullMaster" : "Normal");
-		GameStaticVar.gamePlayer._0024lyD(ref m_tuDiSlot2CharDic);
+		GameStaticVar.gamePlayer._0024jDe(ref m_tuDiSlot2CharDic);
 		foreach (KeyValuePair<int, int> item3 in m_tuDiSlot2CharDic)
 		{
 			m_selectedCharIdSet.Add(item3.Value);
@@ -367,7 +367,7 @@ public class SBSectMemberListUIController : UIControllerBase
 				value4 = 0;
 			}
 			sBSectMemberListItemUIController2.SetParentScrollRect(m_receiverScrollRect);
-			sBSectMemberListItemUIController2.UpdateView(value3, value4, GameStaticVar.gamePlayer._0024LyD(value3.ID));
+			sBSectMemberListItemUIController2.UpdateView(value3, value4, GameStaticVar.gamePlayer._0024JDe(value3.ID));
 			sBSectMemberListItemUIController2.SetCheckBtnActive(m_curMode == DisplayMode.Normal);
 			sBSectMemberListItemUIController2.SetShinyActive(m_curMode == DisplayMode.EditTuDi);
 		}
@@ -382,7 +382,7 @@ public class SBSectMemberListUIController : UIControllerBase
 		int _2;
 		if (m_curMode == DisplayMode.EditShiFu)
 		{
-			return GameStaticVar.gamePlayer._0024NyD(_1, out _2);
+			return GameStaticVar.gamePlayer._0024LDe(_1, out _2);
 		}
 		return true;
 	}
@@ -403,12 +403,12 @@ public class SBSectMemberListUIController : UIControllerBase
 		{
 			return flag2.CompareTo(flag);
 		}
-		int num = _1._0024GfC() - _1._0024GfC();
+		int num = _1._0024dJC() - _1._0024dJC();
 		if (num != 0)
 		{
 			return num * m_orderIsAscend;
 		}
-		return (_1._0024QeC() - _1._0024QeC()) * m_orderIsAscend;
+		return (_1._0024MIC() - _1._0024MIC()) * m_orderIsAscend;
 	}
 
 	private int SortByRarity(StaticActor _1, StaticActor _1)
@@ -427,12 +427,12 @@ public class SBSectMemberListUIController : UIControllerBase
 		{
 			return flag2.CompareTo(flag);
 		}
-		int num = _1._0024IbC() - _1._0024IbC();
+		int num = _1._0024EFC() - _1._0024EFC();
 		if (num != 0)
 		{
 			return num * m_orderIsAscend;
 		}
-		return (_1._0024QeC() - _1._0024QeC()) * m_orderIsAscend;
+		return (_1._0024MIC() - _1._0024MIC()) * m_orderIsAscend;
 	}
 
 	private int SortByLevel(StaticActor _1, StaticActor _1)
@@ -451,12 +451,12 @@ public class SBSectMemberListUIController : UIControllerBase
 		{
 			return flag2.CompareTo(flag);
 		}
-		int num = _1._0024fbC() - _1._0024fbC();
+		int num = _1._0024bFC() - _1._0024bFC();
 		if (num != 0)
 		{
 			return num * m_orderIsAscend;
 		}
-		return (_1._0024QeC() - _1._0024QeC()) * m_orderIsAscend;
+		return (_1._0024MIC() - _1._0024MIC()) * m_orderIsAscend;
 	}
 
 	private void OnCreateActorObject(string _1, GameObject _1)
@@ -485,7 +485,7 @@ public class SBSectMemberListUIController : UIControllerBase
 		}
 		else if (m_curMode == DisplayMode.EditShiFu)
 		{
-			if (!GameStaticVar.gamePlayer._0024NyD(sBSectActorListItemUIController.Actor, out var _2))
+			if (!GameStaticVar.gamePlayer._0024LDe(sBSectActorListItemUIController.Actor, out var _2))
 			{
 				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			}
@@ -515,7 +515,7 @@ public class SBSectMemberListUIController : UIControllerBase
 		if (!_1.IsUnlock && !_1.IsShiFu)
 		{
 			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = SBSectHomeUIUtil.LevelToReputationCnf(_1.TuDiInfo.ReputationLevel);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMemberSlotLock), configDataSBSectReputationInfo.Name + "·" + configDataSBSectReputationInfo.LevelName));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMemberSlotLock), configDataSBSectReputationInfo.Name + "·" + configDataSBSectReputationInfo.LevelName));
 		}
 		else if (m_curMode == DisplayMode.Normal)
 		{
@@ -615,10 +615,10 @@ public class SBSectMemberListUIController : UIControllerBase
 			return;
 		}
 		m_lastDropMemberItemCtrl = _1;
-		if (m_draggedActor._0024QeC() != _1.CharId)
+		if (m_draggedActor._0024MIC() != _1.CharId)
 		{
 			m_isChangedAfterDrag = true;
-			ChangeSlotCharId(_1.SlotId, m_draggedActor._0024QeC());
+			ChangeSlotCharId(_1.SlotId, m_draggedActor._0024MIC());
 			if (m_curMode == DisplayMode.EditShiFu && m_draggedMemberItemCtrl != null)
 			{
 				ChangeSlotCharId(m_draggedMemberItemCtrl.SlotId, _1.CharId);

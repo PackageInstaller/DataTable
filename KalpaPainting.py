@@ -21,6 +21,7 @@ from KalpaCommon import (
     ROOT_DIR,
     TABLES_SUBDIR,
     TARGET_BUNDLE_NAME,
+    assets_platform_dir,
     console,
     mode_root,
 )
@@ -1088,7 +1089,7 @@ def ensure_painting_assets(
         args,
         manifest=manifest,
     )
-    assets_dir = mode_root(out_root) / "Assets" / "Android"
+    assets_dir = assets_platform_dir(out_root)
     if not (assets_dir / HERO_PAINTING_PREFAB_BUNDLE).is_file():
         raise FileNotFoundError(
             f"缺少立绘 prefab 包: {assets_dir / HERO_PAINTING_PREFAB_BUNDLE}"

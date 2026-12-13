@@ -113,7 +113,7 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 		}
 	}
 
-	public string TagName => ConfigDataUtils._0024kGb(TagNameStrKey);
+	public string TagName => ConfigDataUtils._0024MGb(TagNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TagDescStrKey
@@ -128,7 +128,7 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 		}
 	}
 
-	public string TagDesc => ConfigDataUtils._0024kGb(TagDescStrKey);
+	public string TagDesc => ConfigDataUtils._0024MGb(TagDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPVPLobbyRoomTagInfo()

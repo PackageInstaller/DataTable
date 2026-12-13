@@ -19,7 +19,7 @@ public class TValue<T> : IValue
 		return new TValue<T>(this);
 	}
 
-	public void _0024qTc(Agent _1, string _1, bool _1)
+	public void _0024myc(Agent _1, string _1, bool _1)
 	{
 	}
 }

@@ -18,16 +18,16 @@ public class ActorBufEffectTargetCollectorSpecificSelf : IActorBufEffectTargetsC
 		m_targetFilterId = _1;
 	}
 
-	public void _0024vFC()
+	public void _0024RkC()
 	{
 	}
 
-	public virtual void _0024yGC()
+	public virtual void _0024UlC()
 	{
 		m_targets.Clear();
 		if (m_targetFilterId != 0)
 		{
-			if (ActorBufTargetFilter._0024VT(m_targetSpecific, m_targetSpecific, m_targetFilterId, null))
+			if (ActorBufTargetFilter._0024vT(m_targetSpecific, m_targetSpecific, m_targetFilterId, null))
 			{
 				m_targets.Add(m_targetSpecific);
 			}
@@ -38,17 +38,17 @@ public class ActorBufEffectTargetCollectorSpecificSelf : IActorBufEffectTargetsC
 		}
 	}
 
-	public List<BattleActorBase> _0024YGC()
+	public List<BattleActorBase> _0024vlC()
 	{
 		return m_targets;
 	}
 
-	public List<Grid2D> _0024dgC()
+	public List<Grid2D> _0024ZkC()
 	{
 		m_targetGrids.Clear();
 		foreach (BattleActorBase target in m_targets)
 		{
-			m_targetGrids.Add(target._0024pbC());
+			m_targetGrids.Add(target._0024lFC());
 		}
 		return m_targetGrids;
 	}

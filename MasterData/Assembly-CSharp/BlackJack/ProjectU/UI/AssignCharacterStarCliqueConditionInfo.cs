@@ -9,9 +9,9 @@ public class AssignCharacterStarCliqueConditionInfo : AssignCharacterP2CountCliq
 
 	public override int GetCount(IStaticActor _1)
 	{
-		if (_1._0024QeC() == GetParam(0))
+		if (_1._0024MIC() == GetParam(0))
 		{
-			return _1._0024FbC();
+			return _1._0024BFC();
 		}
 		return 0;
 	}

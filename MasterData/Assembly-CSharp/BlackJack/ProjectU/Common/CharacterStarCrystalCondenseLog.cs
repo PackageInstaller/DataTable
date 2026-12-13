@@ -5,24 +5,6 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterStarCrystalCondenseLog
 {
 	[CompilerGenerated]
-	private int _0024rCA;
-
-	[CompilerGenerated]
-	private int _0024RCA;
-
-	[CompilerGenerated]
-	private int _0024sCA;
-
-	[CompilerGenerated]
-	private int _0024SCA;
-
-	[CompilerGenerated]
-	private int _0024tCA;
-
-	[CompilerGenerated]
-	private int _0024TCA;
-
-	[CompilerGenerated]
 	private int _0024uCA;
 
 	[CompilerGenerated]
@@ -37,91 +19,25 @@ public class CharacterStarCrystalCondenseLog
 	[CompilerGenerated]
 	private int _0024wCA;
 
+	[CompilerGenerated]
+	private int _0024WCA;
+
+	[CompilerGenerated]
+	private int _0024xCA;
+
+	[CompilerGenerated]
+	private int _0024XCA;
+
+	[CompilerGenerated]
+	private int _0024yCA;
+
+	[CompilerGenerated]
+	private int _0024YCA;
+
+	[CompilerGenerated]
+	private int _0024zCA;
+
 	public int SlotId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024rCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024rCA = value;
-		}
-	}
-
-	public int ConsumeItemId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024RCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024RCA = value;
-		}
-	}
-
-	public int OldStarCrystalId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024sCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024sCA = value;
-		}
-	}
-
-	public int OldLevel
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024SCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024SCA = value;
-		}
-	}
-
-	public int NewStarCrystalId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024tCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024tCA = value;
-		}
-	}
-
-	public int NewLevel
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024TCA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024TCA = value;
-		}
-	}
-
-	public int NewStarCrystalIdAfterSparkle
 	{
 		[CompilerGenerated]
 		get
@@ -135,7 +51,7 @@ public class CharacterStarCrystalCondenseLog
 		}
 	}
 
-	public int NewLevelAfterSparkle
+	public int ConsumeItemId
 	{
 		[CompilerGenerated]
 		get
@@ -149,7 +65,7 @@ public class CharacterStarCrystalCondenseLog
 		}
 	}
 
-	public int SlotType
+	public int OldStarCrystalId
 	{
 		[CompilerGenerated]
 		get
@@ -163,7 +79,7 @@ public class CharacterStarCrystalCondenseLog
 		}
 	}
 
-	public int SparkleStepOld
+	public int OldLevel
 	{
 		[CompilerGenerated]
 		get
@@ -177,7 +93,7 @@ public class CharacterStarCrystalCondenseLog
 		}
 	}
 
-	public int SparkleStepNew
+	public int NewStarCrystalId
 	{
 		[CompilerGenerated]
 		get
@@ -188,6 +104,90 @@ public class CharacterStarCrystalCondenseLog
 		set
 		{
 			_0024wCA = value;
+		}
+	}
+
+	public int NewLevel
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024WCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024WCA = value;
+		}
+	}
+
+	public int NewStarCrystalIdAfterSparkle
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024xCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024xCA = value;
+		}
+	}
+
+	public int NewLevelAfterSparkle
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024XCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024XCA = value;
+		}
+	}
+
+	public int SlotType
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024yCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024yCA = value;
+		}
+	}
+
+	public int SparkleStepOld
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024YCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024YCA = value;
+		}
+	}
+
+	public int SparkleStepNew
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024zCA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024zCA = value;
 		}
 	}
 
@@ -221,7 +221,7 @@ public class CharacterStarCrystalCondenseLog
 		SparkleStepNew = _1;
 	}
 
-	public CharacterStarCrystalCondenseLog _0024Ygb()
+	public CharacterStarCrystalCondenseLog _0024bGb()
 	{
 		return new CharacterStarCrystalCondenseLog(SlotId, ConsumeItemId, OldStarCrystalId, OldLevel, NewStarCrystalId, NewLevel, NewStarCrystalIdAfterSparkle, NewLevelAfterSparkle, SlotType, SparkleStepOld, SparkleStepNew);
 	}

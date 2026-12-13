@@ -101,7 +101,7 @@ public class SelfBuildHelper4HuanShou
 
 	public static int s_HuanShouCrystalStrengthenMaxUseItemCount = 10000;
 
-	public static SBSectHuanShouCrystalTermInfo _0024ufc(Random _1, SBSectHuanShouCrystalType _1, int _1, List<int> _1)
+	public static SBSectHuanShouCrystalTermInfo _0024THc(Random _1, SBSectHuanShouCrystalType _1, int _1, List<int> _1)
 	{
 		Dictionary<int, ConfigDataSBSectHuanShouCrystalTermInfo> allConfigDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalTermInfo();
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();

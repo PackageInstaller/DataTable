@@ -211,7 +211,7 @@ public class CloudGalleryMainUITask(string _1) : UITask(typeof(CloudGalleryMainU
 
 	private void OnEventBtnClick()
 	{
-		DialogUITask.StartDialogUITask(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CloudGalleryEventDialogId));
+		DialogUITask.StartDialogUITask(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CloudGalleryEventDialogId));
 	}
 
 	private void OnSelectDifficultyUIBackBtnClick(UIControllerBase _1)

@@ -7,11 +7,11 @@ public class BattleCompFight4MultiPlayerPVE : BattleCompFight4PVE
 	{
 	}
 
-	public override bool _0024QTC(ControllerId _1, GiveUpType _1, out int _1)
+	public override bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
 	{
 		if (m_state == BattleFightState.Inited)
 		{
-			m_battleCompReferee._0024lVC(_1, _1, _1: true);
+			m_battleCompReferee._0024nad(_1, _1, _1: true);
 			_1 = 0;
 			return true;
 		}
@@ -20,7 +20,7 @@ public class BattleCompFight4MultiPlayerPVE : BattleCompFight4PVE
 			_1 = 1047;
 			return false;
 		}
-		_0024CQA(_1, _1);
+		_0024fQA(_1, _1);
 		_1 = 0;
 		return true;
 	}

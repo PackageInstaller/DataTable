@@ -83,7 +83,7 @@ public class BotGameMissionDetailUIController : UIControllerBase
 		m_rwdCtrlPool.Deactive();
 		m_rankCtrlPool.Deactive();
 		bool value = false;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		List<BagItem> _2;
 		if (_1)
 		{

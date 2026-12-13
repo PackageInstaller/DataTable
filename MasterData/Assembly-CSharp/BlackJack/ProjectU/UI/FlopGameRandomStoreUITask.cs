@@ -38,12 +38,12 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 
 		public void UpdateInfo()
 		{
-			if (Grid2D._0024afb(Pos, Grid2D.Null))
+			if (Grid2D._0024Bfb(Pos, Grid2D.Null))
 			{
-				ItemInfo = GameStaticVar.gamePlayer._0024Iyd(Pos, ItemInfo.Id);
+				ItemInfo = GameStaticVar.gamePlayer._0024SCD(Pos, ItemInfo.Id);
 				return;
 			}
-			TearlessGateResidentShopInfo tearlessGateResidentShopInfo = GameStaticVar.gamePlayer._0024fyd()?.ResidentShopInfo;
+			TearlessGateResidentShopInfo tearlessGateResidentShopInfo = GameStaticVar.gamePlayer._0024pCD()?.ResidentShopInfo;
 			if (tearlessGateResidentShopInfo != null)
 			{
 				ItemInfo = tearlessGateResidentShopInfo.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == ItemInfo.Id);
@@ -201,7 +201,7 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 		{
 			return;
 		}
-		foreach (TearlessGateStoreItem item in GameStaticVar.gamePlayer._0024iyd(m_currGridInfo.Pos))
+		foreach (TearlessGateStoreItem item in GameStaticVar.gamePlayer._0024sCD(m_currGridInfo.Pos))
 		{
 			RandomStoreItemData randomStoreItemData = new RandomStoreItemData(m_currGridInfo.Pos, item);
 			m_dataList.Add(randomStoreItemData);
@@ -256,7 +256,7 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 				PlayUIProcess(m_panelCtrl.GetShowOrCloseUIProcess(_1: true));
 			}
 		};
-		if (GameStaticVar.gamePlayer._0024oWD(_1.m_data.Pos, _1.m_data.ItemInfo.Id, 1, out var _, out err))
+		if (GameStaticVar.gamePlayer._0024Fce(_1.m_data.Pos, _1.m_data.ItemInfo.Id, 1, out var _, out err))
 		{
 			action();
 		}
@@ -287,7 +287,7 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 	{
 		Debug.Log("FlopGameRandomStoreUITask OnBuyButtonClicked");
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024oWD(_1.m_data.Pos, _1.m_data.ItemInfo.Id, _1, out var _, out _2))
+		if (GameStaticVar.gamePlayer._0024Fce(_1.m_data.Pos, _1.m_data.ItemInfo.Id, _1, out var _, out _2))
 		{
 			TearlessGateExchangeItemNetTask tearlessGateExchangeItemNetTask = new TearlessGateExchangeItemNetTask(_1.m_data.Pos, _1.m_data.ItemInfo.Id, _1);
 			tearlessGateExchangeItemNetTask.EventOnStop += (Task task) =>
@@ -304,7 +304,7 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 					}
 					_1.m_data.UpdateInfo();
 					_1.UpdateView();
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					StartUpdatePipeLine();
 				}
 			};

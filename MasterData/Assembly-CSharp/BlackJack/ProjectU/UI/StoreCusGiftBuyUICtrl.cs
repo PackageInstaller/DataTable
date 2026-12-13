@@ -107,7 +107,7 @@ public class StoreCusGiftBuyUICtrl : UIControllerBase
 	public void ShowGift(GiftWareItemData _1, int[] _1)
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
-		m_txtTitle.SetTextSafely(ConfigDataUtils._0024kGb(_1.ItemCfg.NameStrKey));
+		m_txtTitle.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemCfg.NameStrKey));
 		mFixItemCtrl.ShowItem(_1.ItemCfg.Reward.get_Item(0).ItemType, _1.ItemCfg.Reward.get_Item(0).ItemId, _1.ItemCfg.Reward.get_Item(0).Count, OnItemClick);
 		mCfg = _1.ItemCfg;
 		ConfigDataCollectionParamInfo configDataCollectionParamInfo = ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(mCfg.ID);

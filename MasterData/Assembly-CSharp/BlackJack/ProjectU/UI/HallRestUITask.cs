@@ -117,7 +117,7 @@ public class HallRestUITask(string _1) : UITask(typeof(HallRestUITask).Name)
 	private void OnConfirmButtonClick(UIControllerBase _1)
 	{
 		SouShenDayPeriod dayPeriod = m_mainCtrl.DayPeriod;
-		if (dayPeriod != GameStaticVar.gamePlayer._0024xYD().DLCTime.DayPeriod)
+		if (dayPeriod != GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod)
 		{
 			StartRest(dayPeriod);
 		}
@@ -146,15 +146,15 @@ public class HallRestUITask(string _1) : UITask(typeof(HallRestUITask).Name)
 
 	private void StartRest(SouShenDayPeriod _1)
 	{
-		SouShenDayPeriod prePeriod = GameStaticVar.gamePlayer._0024xYD().DLCTime.DayPeriod;
-		SouShenRestNetTask souShenRestNetTask = new SouShenRestNetTask(m_playerContext.GamePlayer._0024dzD(_1));
+		SouShenDayPeriod prePeriod = GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod;
+		SouShenRestNetTask souShenRestNetTask = new SouShenRestNetTask(m_playerContext.GamePlayer._0024bEe(_1));
 		souShenRestNetTask.EventOnStop += (Task task) =>
 		{
 			if ((task as SouShenRestNetTask).Result == 0)
 			{
-				SouShenDayPeriod dayPeriod = GameStaticVar.gamePlayer._0024xYD().DLCTime.DayPeriod;
+				SouShenDayPeriod dayPeriod = GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod;
 				ShowOrHideLayer(_1: true, m_layerArray.GetValueSafely(1));
-				Singleton<EventManager>.Instance._0024RNb(EventID.Hall_Rest);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Hall_Rest);
 				m_restTipCtrl.UpdatePanel(prePeriod, dayPeriod);
 			}
 		};

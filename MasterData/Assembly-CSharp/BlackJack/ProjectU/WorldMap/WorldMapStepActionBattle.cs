@@ -116,7 +116,7 @@ public class WorldMapStepActionBattle : WorldMapStepActionBase
 		case BattleType.BattleType_YunShanReview:
 		{
 			int curActivityEntryId = YunShanBigMapUIUtil.GetCurActivityEntryId();
-			m_playerContext.GamePlayer._0024Hfd(battleType, curActivityEntryId);
+			m_playerContext.GamePlayer._0024JJd(battleType, curActivityEntryId);
 			Singleton<BattleManager>.Instance.StartBattleLocal(battleType, happening.m_battleSceneId);
 			break;
 		}

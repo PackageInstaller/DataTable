@@ -339,17 +339,17 @@ public class RotaryTableMainUIController : UIControllerBase
 		{
 			return false;
 		}
-		long num = GameStaticVar.gamePlayer._0024BeD(CurrencyType.CurrencyType_Crystal);
+		long num = GameStaticVar.gamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal);
 		if (_1)
 		{
 			long num2 = GetTenPrice();
-			if (!GameStaticVar.gamePlayer._0024reD(CurrencyType.CurrencyType_Crystal, num2))
+			if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Crystal, num2))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CatDiceCrystalNotEnough);
 				return false;
 			}
 		}
-		else if (((GameStaticVar.gamePlayer._0024llD() <= 0) ? GetOnePrice() : 0) > num)
+		else if (((GameStaticVar.gamePlayer._0024bQD() <= 0) ? GetOnePrice() : 0) > num)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CatDiceCrystalNotEnough);
 			return false;
@@ -606,7 +606,7 @@ public class RotaryTableMainUIController : UIControllerBase
 	private void RefreshPlayBtn()
 	{
 		bool flag = RotaryTableUtils.IsFuncOpen(_1: false) && RotaryTableUtils.IsActivityInOperation(_1: false);
-		bool flag2 = GameStaticVar.gamePlayer._0024llD() > 0;
+		bool flag2 = GameStaticVar.gamePlayer._0024bQD() > 0;
 		m_oneBtnCostValueTxt.text = GetOnePrice().ToString();
 		m_oneBtnCostIcon.SetActiveSafely(flag && !flag2);
 		m_oneBtnTitleObj.SetActiveSafely(flag);
@@ -982,26 +982,26 @@ public class RotaryTableMainUIController : UIControllerBase
 
 	private int GetCurrentCell()
 	{
-		return GameStaticVar.gamePlayer._0024MlD();
+		return GameStaticVar.gamePlayer._0024CQD();
 	}
 
 	private int GetCurrentLuckyValue()
 	{
-		return GameStaticVar.gamePlayer._0024LlD();
+		return GameStaticVar.gamePlayer._0024BQD();
 	}
 
 	private int GetMaxLuckyValue()
 	{
-		return ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
+		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
 	}
 
 	private int GetOnePrice()
 	{
-		return Mathf.Max(1, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DiceDrawPrice));
+		return Mathf.Max(1, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceDrawPrice));
 	}
 
 	private int GetTenPrice()
 	{
-		return Mathf.Max(1, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DiceTenDrawPrice));
+		return Mathf.Max(1, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceTenDrawPrice));
 	}
 }

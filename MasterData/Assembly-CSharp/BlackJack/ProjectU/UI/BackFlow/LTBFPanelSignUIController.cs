@@ -55,13 +55,13 @@ public class LTBFPanelSignUIController : LTBFPanelBaseUIController
 
 	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
 	{
-		string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, _1.ID);
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+		string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, _1.ID);
+		Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		foreach (ActivityParam operationalActivityParm in _1.OperationalActivityParms)
 		{
 			if (OperateBackFlowUtil.CanSignGetReward(_1, operationalActivityParm))
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, 1);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
 				break;
 			}
 		}

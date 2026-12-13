@@ -202,7 +202,7 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 		}
 	}
 
-	public string FirstHalfBufDesc => ConfigDataUtils._0024kGb(FirstHalfBufDescStrKey);
+	public string FirstHalfBufDesc => ConfigDataUtils._0024MGb(FirstHalfBufDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAbysslChallengeHalfPartInfo()

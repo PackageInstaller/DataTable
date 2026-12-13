@@ -18,20 +18,20 @@ public class HealProcessClip : ActionProcessClip
 		}
 		if (isHandledBefore)
 		{
-			Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessHeal, null);
+			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessHeal, null);
 		}
 		else if (isInstant)
 		{
-			BattleActorInfoManager.Instance.UpdateActorHp(actionProcessHeal.m_owner._0024EbC(), actionProcessHeal.m_heal, actionProcessHeal.m_shieldHeal);
-			Singleton<EventManager>.Instance._0024sNb(EventID.UpdateSceneActorBloodState, actionProcessHeal.m_owner._0024EbC());
+			BattleActorInfoManager.Instance.UpdateActorHp(actionProcessHeal.m_owner._0024AFC(), actionProcessHeal.m_heal, actionProcessHeal.m_shieldHeal);
+			Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodState, actionProcessHeal.m_owner._0024AFC());
 		}
 		else
 		{
-			BattleActorInfoManager.Instance.UpdateActorHp(actionProcessHeal.m_owner._0024EbC(), actionProcessHeal.m_heal, actionProcessHeal.m_shieldHeal);
-			Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessHeal, null);
+			BattleActorInfoManager.Instance.UpdateActorHp(actionProcessHeal.m_owner._0024AFC(), actionProcessHeal.m_heal, actionProcessHeal.m_shieldHeal);
+			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessHeal, null);
 			ActorDamageParam actorDamageParam = new ActorDamageParam
 			{
-				m_actorId = actionProcessHeal.m_owner._0024EbC(),
+				m_actorId = actionProcessHeal.m_owner._0024AFC(),
 				m_value = actionProcessHeal.m_showHeal,
 				m_isDamage = false,
 				m_restraint = 0,
@@ -42,7 +42,7 @@ public class HealProcessClip : ActionProcessClip
 				actorDamageParam.m_shieldRestore = true;
 				actorDamageParam.m_value = actionProcessHeal.m_showShieldHeal;
 			}
-			Singleton<EventManager>.Instance._0024sNb(EventID.SceneBloodValueChange, actorDamageParam);
+			Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
 		}
 		End();
 	}

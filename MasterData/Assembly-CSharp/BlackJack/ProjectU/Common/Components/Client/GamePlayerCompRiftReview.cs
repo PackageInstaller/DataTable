@@ -7,9 +7,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompRiftReview : GamePlayerCompRiftReviewBase, IGamePlayerCompRiftReview, IGamePlayerCompRiftReviewBase, IGamePlayerComp, IGamePlayerRiftReviewBase, IGamePlayerRiftReview
 {
-	private IRiftReviewDataContainer _0024HCb;
+	private IRiftReviewDataContainer _0024eEb;
 
-	private IGamePlayerCompBattle _0024iCb;
+	private IGamePlayerCompBattle _0024EEb;
 
 	public GamePlayerCompRiftReview(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -22,53 +22,53 @@ public sealed class GamePlayerCompRiftReview : GamePlayerCompRiftReviewBase, IGa
 		{
 			return false;
 		}
-		_0024HCb = _0024kPB()._0024hmd() as IRiftReviewDataContainer;
-		_0024iCb = m_compBattleBase as GamePlayerCompBattle;
+		_0024eEb = _0024fQB()._0024kQd() as IRiftReviewDataContainer;
+		_0024EEb = m_compBattleBase as GamePlayerCompBattle;
 		return true;
 	}
 
-	public void _0024Ivd(int _1)
+	public void _0024SZd(int _1)
 	{
-		int num = _0024Zcc(_1);
-		m_compBattleBase._0024Hfd(BattleType.BattleType_RiftReview, _1, num);
+		int num = _0024zEc(_1);
+		m_compBattleBase._0024JJd(BattleType.BattleType_RiftReview, _1, num);
 	}
 
-	public void _0024jvd(int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, List<RiftReviewSectionInfo> _1)
+	public void _0024tZd(int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, List<RiftReviewSectionInfo> _1)
 	{
-		BattleResultStatInfo battleResultStatInfo = _0024iCb._0024Kpd();
+		BattleResultStatInfo battleResultStatInfo = _0024EEb._0024OTd();
 		int _2 = 0;
 		if (_1)
 		{
-			string key = m_compBasicBase._0024PeD();
+			string key = m_compBasicBase._0024ojD();
 			if (!battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(key, out var value))
 			{
-				_0024mPB("OnRiftReviewBattleSectionFinished, no charIds for SectionId={0}", _1);
+				_0024hQB("OnRiftReviewBattleSectionFinished, no charIds for SectionId={0}", _1);
 			}
-			_0024aCc(_1, _1: true, _1, _1, value, null, null, null, null, out _2);
-			_0024ziB(_1);
+			_0024ZEc(_1, _1: true, _1, _1, value, null, null, null, null, out _2);
+			_0024ljB(_1);
 		}
 		else
 		{
-			_0024aCc(_1, _1: false, null, null, null, null, null, null, null, out _2);
+			_0024ZEc(_1, _1: false, null, null, null, null, null, null, null, out _2);
 		}
 		if (_1)
 		{
-			_0024iCb._0024aFd(BattleType.BattleType_RiftReview, _1, battleResultStatInfo._0024lEb());
+			_0024EEb._0024Ckd(BattleType.BattleType_RiftReview, _1, battleResultStatInfo._0024MEb());
 		}
 	}
 
-	private void _0024ziB(List<RiftReviewSectionInfo> _1)
+	private void _0024ljB(List<RiftReviewSectionInfo> _1)
 	{
 		foreach (RiftReviewSectionInfo item in _1)
 		{
 			foreach (ItemInfo getReward in item.m_getRewards)
 			{
-				m_dcBase._0024Uye(item.m_sectionId, getReward);
+				m_dcBase._0024dfE(item.m_sectionId, getReward);
 			}
 		}
 	}
 
-	public void _0024Jvd(RiftChapterDifficult _1, out ItemInfo _1, out int _1, out int _1)
+	public void _0024TZd(RiftChapterDifficult _1, out ItemInfo _1, out int _1, out int _1)
 	{
 		_1 = null;
 		_1 = 0;
@@ -76,7 +76,7 @@ public sealed class GamePlayerCompRiftReview : GamePlayerCompRiftReviewBase, IGa
 		foreach (KeyValuePair<int, ConfigDataRiftReviewInfo> item in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewInfo())
 		{
 			ConfigDataRiftReviewInfo value = item.Value;
-			if (m_compOperationalActivityBase._0024tvD(value.ActivityId, out var _, ActivtyOpenLimitFlag.InOperation))
+			if (m_compOperationalActivityBase._0024KAe(value.ActivityId, out var _, ActivtyOpenLimitFlag.InOperation))
 			{
 				if ((int)_1 < value.ShowReward.Count)
 				{
@@ -87,7 +87,7 @@ public sealed class GamePlayerCompRiftReview : GamePlayerCompRiftReviewBase, IGa
 						ItemId = riftShowReward.ItemId,
 						Count = 0
 					};
-					_1 = (int)m_compBagBase._0024FCD(_1.ItemId);
+					_1 = (int)m_compBagBase._0024eHD(_1.ItemId);
 					_1 = riftShowReward.MaxCount;
 					break;
 				}
@@ -95,7 +95,7 @@ public sealed class GamePlayerCompRiftReview : GamePlayerCompRiftReviewBase, IGa
 		}
 	}
 
-	public void _0024kvd(int _1, out ItemInfo _1, out int _1, out int _1)
+	public void _0024uZd(int _1, out ItemInfo _1, out int _1, out int _1)
 	{
 		_1 = null;
 		_1 = 0;
@@ -109,18 +109,18 @@ public sealed class GamePlayerCompRiftReview : GamePlayerCompRiftReviewBase, IGa
 				ItemId = configDataRiftReviewSectionInfo.MaxReward.get_Item(0).ItemId,
 				Count = 0
 			};
-			_1 = m_dcBase._0024Vye(_1, _1.ItemId);
+			_1 = m_dcBase._0024efE(_1, _1.ItemId);
 			_1 = configDataRiftReviewSectionInfo.MaxReward.get_Item(0).MaxCount;
 		}
 	}
 
-	public void _0024Kvd(int _1)
+	public void _0024UZd(int _1)
 	{
-		_0024ZWD(_1);
-		m_compBattleBase._0024nfd();
+		_0024rce(_1);
+		m_compBattleBase._0024pJd();
 	}
 
-	public bool _0024lvd(int _1, out int _1, out int _1)
+	public bool _0024vZd(int _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
@@ -133,9 +133,9 @@ public sealed class GamePlayerCompRiftReview : GamePlayerCompRiftReviewBase, IGa
 		_1 = configDataRiftReviewAchievementDialogue.BattleSceneId;
 		if (_1 > 0)
 		{
-			m_compBattleBase._0024Hfd(BattleType.BattleType_RiftReview, 0, _1);
-			int num = m_compBasicBase._0024yDD().Next();
-			m_compBattleBase._0024Ifd(num);
+			m_compBattleBase._0024JJd(BattleType.BattleType_RiftReview, 0, _1);
+			int num = m_compBasicBase._0024WID().Next();
+			m_compBattleBase._0024KJd(num);
 		}
 		return true;
 	}

@@ -59,7 +59,7 @@ public class BFItemSignUIController : MonoBehaviour, IBFItemMissionUIController
 			float num2 = _1.P1;
 			m_contentText.text = $"(<color=#FF0000FF>{num}</color>/{num2})";
 			string arg = $": <color=#3BF88BFF><size=38>{OperateBackFlowUtil.GetMissionIndex(_1, _1) + 1}</size></color> ";
-			m_titleLText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OperationalAccumulateDaysLoginItem), arg);
+			m_titleLText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalAccumulateDaysLoginItem), arg);
 		}
 	}
 

@@ -78,7 +78,7 @@ public class YunShanHeroHuJiaUIController : UIControllerBase
 			{
 				return 0;
 			}
-			return m_sActor._0024QeC();
+			return m_sActor._0024MIC();
 		}
 	}
 

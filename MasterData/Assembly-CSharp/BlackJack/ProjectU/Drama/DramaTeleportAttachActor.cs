@@ -15,7 +15,7 @@ public class DramaTeleportAttachActor : DramaActorAttachBase
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(keyValuePair.Key);
 			Grid2D value = keyValuePair.Value;
 			sceneActor.BattleActorInfo.RawLocation = value;
-			sceneActor.BattleActorInfo._0024jtb(value);
+			sceneActor.BattleActorInfo._0024Ntb(value);
 			sceneActor.ResumeActorNormalPosition();
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(sceneActor.ActorId);
 		}

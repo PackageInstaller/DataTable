@@ -103,7 +103,7 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 	{
 		base.UpdateDataCache();
 		m_bettedPlayerInfos = BotGameUtility.GetMyBotUserInfos();
-		m_bettedPlayerInfos = GameStaticVar.gamePlayer._0024yfD()?.BotUserInfos;
+		m_bettedPlayerInfos = GameStaticVar.gamePlayer._0024WkD()?.BotUserInfos;
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -163,8 +163,8 @@ public sealed class BotGameRankingListUITask(string _1) : UITask(typeof(BotGameR
 			}
 			return;
 		}
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_BotGameTotalScore, m_entryId);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameTotalScore, m_entryId);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_BotGameNotRankingListInfo);

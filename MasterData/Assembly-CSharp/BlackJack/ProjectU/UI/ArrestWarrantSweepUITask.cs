@@ -147,6 +147,6 @@ public class ArrestWarrantSweepUITask : UITask
 
 	private int GetLastCount()
 	{
-		return GameStaticVar.gamePlayer._0024lSD(m_info.id);
+		return GameStaticVar.gamePlayer._0024CyD(m_info.id);
 	}
 }

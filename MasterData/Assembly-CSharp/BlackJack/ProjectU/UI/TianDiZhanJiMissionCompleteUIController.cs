@@ -63,7 +63,7 @@ public class TianDiZhanJiMissionCompleteUIController : UIControllerBase
 			return;
 		}
 		m_items.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1._0024gBe(), m_items);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1._0024sHe(), m_items);
 		for (int i = 0; i < m_itemCtrls.Length; i++)
 		{
 			m_itemCtrls[i].SetActiveSafely(i < m_items.Count);

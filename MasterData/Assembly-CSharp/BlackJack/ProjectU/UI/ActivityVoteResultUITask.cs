@@ -82,7 +82,7 @@ public class ActivityVoteResultUITask : UITask
 
 	protected override void UpdateView()
 	{
-		if ((GameStaticVar.gamePlayer._0024Jpd() - m_curGetDateTime).TotalMinutes > 5.0)
+		if ((GameStaticVar.gamePlayer._0024NTd() - m_curGetDateTime).TotalMinutes > 5.0)
 		{
 			new ActivityVoteResultNetTask(m_voteId).Send(GetVoteResultEnd);
 			m_mainCtrl.SetActiveSafely(_1: false);
@@ -95,7 +95,7 @@ public class ActivityVoteResultUITask : UITask
 
 	private void GetVoteResultEnd(ActivityVoteResultNetTask _1)
 	{
-		DateTime curGetDateTime = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime curGetDateTime = GameStaticVar.gamePlayer._0024NTd();
 		m_voteInfo = _1.VoteInfo;
 		m_curGetDateTime = curGetDateTime;
 		m_mainCtrl.SetActiveSafely(_1: true);

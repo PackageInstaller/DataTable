@@ -6,75 +6,75 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BuddhaLevelAffixSelector
 {
-	private int _0024Ygb;
+	private int _0024yib;
 
-	private BuddhaUnitInfo _0024zgb;
+	private BuddhaUnitInfo _0024Yib;
 
-	private ConfigDataBuddhaAffixLevelInfo _0024Zgb;
+	private ConfigDataBuddhaAffixLevelInfo _0024zib;
 
-	private List<int> _0024aGb = new List<int>();
+	private List<int> _0024Zib = new List<int>();
 
-	private List<int> _0024AGb = new List<int>();
+	private List<int> _0024aIb = new List<int>();
 
 	public BuddhaLevelAffixSelector(int _1, BuddhaUnitInfo _1)
 	{
-		_0024Ygb = _1;
-		_0024zgb = _1;
-		_0024Zgb = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		_0024yib = _1;
+		_0024Yib = _1;
+		_0024zib = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 	}
 
-	public bool _0024umB(int _1, out int _1)
+	public bool _0024tnB(int _1, out int _1)
 	{
-		if (!_0024XmB(_1, _1: true, out _1))
+		if (!_0024WnB(_1, _1: true, out _1))
 		{
 			return false;
 		}
-		if (!_0024aGb.Contains(_1))
+		if (!_0024Zib.Contains(_1))
 		{
-			_0024aGb.Add(_1);
+			_0024Zib.Add(_1);
 		}
 		return true;
 	}
 
-	public bool _0024UmB(int _1, out int _1)
+	public bool _0024TnB(int _1, out int _1)
 	{
-		if (!_0024XmB(_1, _1: false, out _1))
+		if (!_0024WnB(_1, _1: false, out _1))
 		{
 			return false;
 		}
-		if (!_0024AGb.Contains(_1))
+		if (!_0024aIb.Contains(_1))
 		{
-			_0024AGb.Add(_1);
+			_0024aIb.Add(_1);
 		}
 		return true;
 	}
 
-	public void _0024vmB(int _1)
+	public void _0024unB(int _1)
 	{
-		_0024aGb.Remove(_1);
+		_0024Zib.Remove(_1);
 	}
 
-	public void _0024VmB(int _1)
+	public void _0024UnB(int _1)
 	{
-		_0024AGb.Remove(_1);
+		_0024aIb.Remove(_1);
 	}
 
-	public int _0024wmB()
+	public int _0024vnB()
 	{
-		return BuddhaHelper._0024SmB(_0024Ygb, _0024AGb);
+		return BuddhaHelper._0024RnB(_0024yib, _0024aIb);
 	}
 
-	public List<int> _0024WmB()
+	public List<int> _0024VnB()
 	{
-		return _0024aGb;
+		return _0024Zib;
 	}
 
-	public List<int> _0024xmB()
+	public List<int> _0024wnB()
 	{
-		return _0024AGb;
+		return _0024aIb;
 	}
 
-	public bool _0024XmB(int _1, bool _1, out int _1)
+	public bool _0024WnB(int _1, bool _1, out int _1)
 	{
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
 		if (configDataBuddhaAffixInfo == null)
@@ -84,46 +84,46 @@ public class BuddhaLevelAffixSelector
 		}
 		if (_1)
 		{
-			if (!_0024Zgb.OurAffixIds.Contains(_1))
+			if (!_0024zib.OurAffixIds.Contains(_1))
 			{
 				_1 = 8008;
 				return false;
 			}
-			if (_0024ymB() <= _0024aGb.Count)
+			if (_0024xnB() <= _0024Zib.Count)
 			{
 				_1 = 8015;
 				return false;
 			}
 		}
-		if (!_1 && !_0024Zgb.EnemyAffixIds.Contains(_1))
+		if (!_1 && !_0024zib.EnemyAffixIds.Contains(_1))
 		{
 			_1 = 8008;
 			return false;
 		}
 		if (configDataBuddhaAffixInfo.UnlockScore > 0)
 		{
-			if (_0024zgb == null)
+			if (_0024Yib == null)
 			{
 				_1 = 8011;
 				return false;
 			}
-			if (_0024Zgb.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
+			if (_0024zib.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
 			{
-				BuddhaLevelInfo buddhaLevelInfo = _0024zgb._0024aFb(_0024Zgb.Group, _0024Ygb);
+				BuddhaLevelInfo buddhaLevelInfo = _0024Yib._0024BFb(_0024zib.Group, _0024yib);
 				if (buddhaLevelInfo != null && buddhaLevelInfo.HighestDifficulty < configDataBuddhaAffixInfo.UnlockScore)
 				{
 					_1 = 8011;
 					return false;
 				}
 			}
-			else if (_0024Zgb.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge)
+			else if (_0024zib.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge)
 			{
-				if (!_0024zgb.LevelGroupId2Infos.ContainsKey(_0024Zgb.Group))
+				if (!_0024Yib.LevelGroupId2Infos.ContainsKey(_0024zib.Group))
 				{
 					_1 = 8011;
 					return false;
 				}
-				if (_0024zgb.LevelGroupId2Infos.get_Item(_0024Zgb.Group)._0024AFb() < configDataBuddhaAffixInfo.UnlockScore)
+				if (_0024Yib.LevelGroupId2Infos.get_Item(_0024zib.Group)._0024cFb() < configDataBuddhaAffixInfo.UnlockScore)
 				{
 					_1 = 8011;
 					return false;
@@ -132,23 +132,23 @@ public class BuddhaLevelAffixSelector
 		}
 		if (configDataBuddhaAffixInfo.Price > 0)
 		{
-			if (_0024zgb == null)
+			if (_0024Yib == null)
 			{
 				_1 = 8011;
 				return false;
 			}
-			if (!_0024zgb.BoughtAffixIds.Contains(_1))
+			if (!_0024Yib.BoughtAffixIds.Contains(_1))
 			{
 				_1 = 8012;
 				return false;
 			}
 		}
-		if (_0024YmB(_1))
+		if (_0024XnB(_1))
 		{
 			_1 = 8013;
 			return false;
 		}
-		if (!_0024zmB(_1))
+		if (!_0024ynB(_1))
 		{
 			_1 = 8023;
 			return false;
@@ -157,16 +157,16 @@ public class BuddhaLevelAffixSelector
 		return true;
 	}
 
-	public int _0024ymB()
+	public int _0024xnB()
 	{
-		if (_0024Zgb.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
+		if (_0024zib.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
 		{
-			return _0024Zgb.SelectSupportAffixMaxCount;
+			return _0024zib.SelectSupportAffixMaxCount;
 		}
 		int num = 0;
-		if (_0024zgb != null && _0024zgb.LevelGroupId2Infos.ContainsKey(_0024Zgb.Group))
+		if (_0024Yib != null && _0024Yib.LevelGroupId2Infos.ContainsKey(_0024zib.Group))
 		{
-			num = _0024zgb.LevelGroupId2Infos.get_Item(_0024Zgb.Group)._0024AFb();
+			num = _0024Yib.LevelGroupId2Infos.get_Item(_0024zib.Group)._0024cFb();
 		}
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataBuddhaOurAffixIdsUnlockInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBuddhaOurAffixIdsUnlockInfo())
@@ -179,11 +179,11 @@ public class BuddhaLevelAffixSelector
 		return num2;
 	}
 
-	public bool _0024YmB(int _1)
+	public bool _0024XnB(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataBuddhaAffixMutexGroupInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBuddhaAffixMutexGroupInfo())
 		{
-			if (item.Value.MutexAffixIds.Contains(_1) && (item.Value.MutexAffixIds.Any((int num) => _1 != num && _0024aGb.Contains(num)) || item.Value.MutexAffixIds.Any((int num) => _1 != num && _0024AGb.Contains(num))))
+			if (item.Value.MutexAffixIds.Contains(_1) && (item.Value.MutexAffixIds.Any((int num) => _1 != num && _0024Zib.Contains(num)) || item.Value.MutexAffixIds.Any((int num) => _1 != num && _0024aIb.Contains(num))))
 			{
 				return true;
 			}
@@ -191,7 +191,7 @@ public class BuddhaLevelAffixSelector
 		return false;
 	}
 
-	public bool _0024zmB(int _1)
+	public bool _0024ynB(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataBuddhaAffixUnlockDependGroupInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBuddhaAffixUnlockDependGroupInfo())
 		{
@@ -202,7 +202,7 @@ public class BuddhaLevelAffixSelector
 			}
 			foreach (int ownedAffixId in value.OwnedAffixIds)
 			{
-				if (!_0024aGb.Contains(ownedAffixId) && !_0024AGb.Contains(ownedAffixId))
+				if (!_0024Zib.Contains(ownedAffixId) && !_0024aIb.Contains(ownedAffixId))
 				{
 					return false;
 				}

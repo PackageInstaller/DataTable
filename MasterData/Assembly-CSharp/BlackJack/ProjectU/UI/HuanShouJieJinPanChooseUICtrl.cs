@@ -83,10 +83,10 @@ public class HuanShouJieJinPanChooseUICtrl : UIControllerBase
 		m_toggleGroup.Select(_1, _1: true);
 		ConfigDataSBSectHuanShouCrystalPlateInfo valueSafely = m_data.GetValueSafely(_1);
 		UpdateInfoView(valueSafely);
-		bool flag = GameStaticVar.gamePlayer._0024SXD(valueSafely.ID);
+		bool flag = GameStaticVar.gamePlayer._0024Qde(valueSafely.ID);
 		m_conditionButton.SetActiveSafely(!flag);
 		m_useButton.SetActiveSafely(flag);
-		GameStaticVar.gamePlayer._0024wXD().GetValueSafely(_1);
+		GameStaticVar.gamePlayer._0024ude().GetValueSafely(_1);
 		if (m_plateCtrl != null)
 		{
 			UnityEngine.Object.DestroyImmediate(m_plateCtrl.gameObject);
@@ -94,7 +94,7 @@ public class HuanShouJieJinPanChooseUICtrl : UIControllerBase
 		m_plateCtrl = HuanShouPlateUIController.CreateItemIcon(m_huanShouDummy, valueSafely);
 		m_plateCtrl.ShowView(valueSafely.ID);
 		m_plateCtrl.SetAllAddVisible(_1: false);
-		m_nameText.text = ConfigDataUtils._0024kGb(valueSafely.NameKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(valueSafely.NameKey);
 	}
 
 	private void UpdateInfoView(ConfigDataSBSectHuanShouCrystalPlateInfo _1)
@@ -104,8 +104,8 @@ public class HuanShouJieJinPanChooseUICtrl : UIControllerBase
 			Debug.LogError("in UpdateInfoView, conf error !!!!");
 			return;
 		}
-		m_activeText.text = ConfigDataUtils._0024kGb(_1.ActiveConditionStrKey);
-		m_featureText.text = ConfigDataUtils._0024kGb(_1.FeatureTermStrKey);
+		m_activeText.text = ConfigDataUtils._0024MGb(_1.ActiveConditionStrKey);
+		m_featureText.text = ConfigDataUtils._0024MGb(_1.FeatureTermStrKey);
 	}
 
 	private void OnToggleClick(int _1)

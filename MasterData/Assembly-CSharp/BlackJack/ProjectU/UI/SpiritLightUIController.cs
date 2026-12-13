@@ -137,7 +137,7 @@ public class SpiritLightUIController : UnchartedDailyUIController
 
 	public void Select(int _1)
 	{
-		List<int> list = GameStaticVar.gamePlayer._0024ESD(SecretsCopyType.SecretsCopyType_SpiritLight);
+		List<int> list = GameStaticVar.gamePlayer._0024wXD(SecretsCopyType.SecretsCopyType_SpiritLight);
 		bool flag = false;
 		UnchartedGroupInfo unchartedGroupInfo = m_groupInfoList.Find((UnchartedGroupInfo unchartedGroupInfo2) => unchartedGroupInfo2.id == _1);
 		if (unchartedGroupInfo != null)

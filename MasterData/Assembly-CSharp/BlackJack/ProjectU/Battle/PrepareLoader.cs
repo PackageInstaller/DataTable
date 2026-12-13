@@ -22,7 +22,7 @@ public class PrepareLoader : BattleStateLoader
 		Singleton<BattleSceneGridManager>.Instance.AbsolutelyShowOrHideGridEffect(_1: true);
 		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(true);
 		BattleCamp battleCamp = BattleCamp.Invalid;
-		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024iUb())
+		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024MUb())
 		{
 			battleCamp = ((BattleStaticVar.hostTeamCamp == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack);
 		}
@@ -60,26 +60,26 @@ public class PrepareLoader : BattleStateLoader
 
 	private void FormationChallengeNewHardActor()
 	{
-		if (BattleStaticVar.battleType != BattleType.BattleType_AbysslChallengeNewHard || BattleHelper._0024vUb() || !LocalUserConfig.Instance.Data.ChallengeNewHardFormationRecord.TryGetValue(BattleStaticVar.battleSceneId, out var value))
+		if (BattleStaticVar.battleType != BattleType.BattleType_AbysslChallengeNewHard || BattleHelper._0024ZUb() || !LocalUserConfig.Instance.Data.ChallengeNewHardFormationRecord.TryGetValue(BattleStaticVar.battleSceneId, out var value))
 		{
 			return;
 		}
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		ControllerId controllerId = BattleStaticVar.hostTeam._0024rHA();
-		BattleTeamBase battleTeamBase = mainBattle._0024IqC(controllerId);
-		List<BattleActorBase> list = battleTeamBase._0024MHA();
-		List<ConfActorPose> list2 = mainBattle._0024ftC(controllerId);
+		ControllerId controllerId = BattleStaticVar.hostTeam._0024oHA();
+		BattleTeamBase battleTeamBase = mainBattle._0024lUC(controllerId);
+		List<BattleActorBase> list = battleTeamBase._0024JHA();
+		List<ConfActorPose> list2 = mainBattle._0024HXC(controllerId);
 		foreach (BattleActorBase item in list)
 		{
-			if (item._0024rbC() || item._0024ebC() != BattleActorType.Player)
+			if (item._0024nFC() || item._0024aFC() != BattleActorType.Player)
 			{
 				continue;
 			}
 			BattleActorChar actorChar = item as BattleActorChar;
 			if (actorChar != null)
 			{
-				ChallengeNewHardFormationRecord challengeNewHardFormationRecord = value.Find((ChallengeNewHardFormationRecord challengeNewHardFormationRecord2) => challengeNewHardFormationRecord2.characterId == actorChar._0024QeC());
-				if (challengeNewHardFormationRecord.characterId != 0 && CheckIsFormationGrid(list2, challengeNewHardFormationRecord.pos) && !mainBattle._0024JtC(battleTeamBase, actorChar._0024EbC(), challengeNewHardFormationRecord.pos, out var ))
+				ChallengeNewHardFormationRecord challengeNewHardFormationRecord = value.Find((ChallengeNewHardFormationRecord challengeNewHardFormationRecord2) => challengeNewHardFormationRecord2.characterId == actorChar._0024MIC());
+				if (challengeNewHardFormationRecord.characterId != 0 && CheckIsFormationGrid(list2, challengeNewHardFormationRecord.pos) && !mainBattle._0024mXC(battleTeamBase, actorChar._0024AFC(), challengeNewHardFormationRecord.pos, out var ))
 				{
 					Debug.LogError($"无法自动调整位置 ${BattleStaticVar.battleSceneId} ${challengeNewHardFormationRecord.characterId} ${challengeNewHardFormationRecord.pos} 调整报错 errorCode=${}");
 					break;
@@ -100,7 +100,7 @@ public class PrepareLoader : BattleStateLoader
 		if (Singleton<SceneActorLoadTask>.HasInstance && Singleton<SceneActorLoadTask>.Instance.IsLoadingCharacter)
 		{
 			Debug.Log("[PrepareLoader] RegisterListener Formation_SceneActorLoadEnd");
-			Singleton<EventManager>.Instance._0024MNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
 		}
 		else
 		{
@@ -110,7 +110,7 @@ public class PrepareLoader : BattleStateLoader
 
 	private void TryUpdateOpponentTeamSceneActor()
 	{
-		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024iUb() && BattleStaticVar.hostTeam != null)
+		if (BattleStaticVar.isOnlineBattle && BattleHelper._0024MUb() && BattleStaticVar.hostTeam != null)
 		{
 			if (BattleStaticVar.hostTeamCamp == BattleCamp.Attack)
 			{
@@ -143,7 +143,7 @@ public class PrepareLoader : BattleStateLoader
 	private void OnUnloadEnd()
 	{
 		Debug.Log("[PrepareLoader] UnloadEnd");
-		if (DeviceInfoRatingHelper._0024INb() || !Singleton<BattleWithdrawManager>.Instance.IsInWithDrawChangeTurn)
+		if (DeviceInfoRatingHelper._0024mNb() || !Singleton<BattleWithdrawManager>.Instance.IsInWithDrawChangeTurn)
 		{
 			BattleSceneActorManager.Instance.ClearUnusedActorPool();
 		}
@@ -152,13 +152,13 @@ public class PrepareLoader : BattleStateLoader
 
 	protected override void OnUninit()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
 	}
 
 	private void OnSceneActorLoadEnd()
 	{
 		Debug.Log("[PrepareLoader] RemoveListener Formation_SceneActorLoadEnd");
-		Singleton<EventManager>.Instance._0024pNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
 		OnUnloadEnd();
 	}
 
@@ -170,7 +170,7 @@ public class PrepareLoader : BattleStateLoader
 		}
 		List<Grid2D> list = new List<Grid2D>();
 		ControllerId hostTeamControllerId = BattleStaticVar.hostTeamControllerId;
-		List<ConfActorPose> list2 = m_battleState.battleInstance._0024ftC(hostTeamControllerId);
+		List<ConfActorPose> list2 = m_battleState.battleInstance._0024HXC(hostTeamControllerId);
 		List<Grid2D>  = new List<Grid2D>();
 		BattleFogVisualFieldRuleType battleFogVisualFieldRuleType = ((BattleStaticVar.battleSceneConfig.PveWarFogConfig.Count <= 0) ? BattleFogVisualFieldRuleType.FixByCareerType : ((BattleFogVisualFieldRuleType)BattleStaticVar.battleSceneConfig.PveWarFogConfig.get_Item(0)));
 		foreach (ConfActorPose item in list2)
@@ -258,7 +258,7 @@ public class PrepareLoader : BattleStateLoader
 		{
 			m_hasShowFormationStageUI = true;
 			ShowFormationStageUI();
-			Singleton<EventManager>.Instance._0024RNb(EventID.Reset_BattleBgm);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Reset_BattleBgm);
 			if (m_battleState.battleSceneConfig != null && !Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 			{
 				AudioPlayUtility.PlayBackGroundMusic(m_battleState.battleSceneConfig.FormationBGM);

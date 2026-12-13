@@ -63,10 +63,10 @@ public class BattleResultMultiPlayer : BattleResultBase
 		{
 			GameStaticVar.playerContext.m_replay = null;
 			GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
-			GameStaticVar.gamePlayer._0024opd(m_record, m_battleStatisticsInfo);
+			GameStaticVar.gamePlayer._0024sTd(m_record, m_battleStatisticsInfo);
 			CommonUtility.SetReconnectBattleId(0);
-			BattleResultStatInfo battleResultStatInfo = BattleStaticVar.mainBattle._0024eyC();
-			GameStaticVar.gamePlayer._0024Lpd(battleResultStatInfo);
+			BattleResultStatInfo battleResultStatInfo = BattleStaticVar.mainBattle._0024gCd();
+			GameStaticVar.gamePlayer._0024PTd(battleResultStatInfo);
 			OnStartHandleResult();
 		}
 		else

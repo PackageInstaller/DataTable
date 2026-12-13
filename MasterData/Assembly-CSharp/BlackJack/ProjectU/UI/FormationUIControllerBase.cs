@@ -234,13 +234,13 @@ public class FormationUIControllerBase : UIControllerBase
 		ActorSign actorSign = ActorSign.ActorSign_None;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 			if (configDataBattleSceneInfo != null)
 			{
 				actorSign = JiuRuFetterFormationUIController.GetActorSign(configDataBattleSceneInfo.CondBufList);
 			}
 		}
-		m_dragHeroItem.Initialize(_1, _1: false, _1._0024gbC() == actorSign, _1, _1, _1);
+		m_dragHeroItem.Initialize(_1, _1: false, _1._0024cFC() == actorSign, _1, _1, _1);
 		m_dragHeroItem.SetActiveSafely(_1: true);
 	}
 
@@ -299,7 +299,7 @@ public class FormationUIControllerBase : UIControllerBase
 		ActorSign actorSign = ActorSign.ActorSign_None;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 			if (configDataBattleSceneInfo != null)
 			{
 				actorSign = JiuRuFetterFormationUIController.GetActorSign(configDataBattleSceneInfo.CondBufList);
@@ -313,7 +313,7 @@ public class FormationUIControllerBase : UIControllerBase
 				bool flag3;
 				if (m_isReinforceFormation)
 				{
-					bool flag2 = staticActor.m_staticActor._0024ICC().Any();
+					bool flag2 = staticActor.m_staticActor._0024ehC().Any();
 					flag3 = !flag2;
 					flag = flag2;
 				}
@@ -340,7 +340,7 @@ public class FormationUIControllerBase : UIControllerBase
 		{
 			return false;
 		}
-		if (m_isReinforceFormation && ReinforceHelper._0024Ivb(_1.CharacterId))
+		if (m_isReinforceFormation && ReinforceHelper._0024nvb(_1.CharacterId))
 		{
 			return false;
 		}
@@ -353,13 +353,13 @@ public class FormationUIControllerBase : UIControllerBase
 		{
 			return false;
 		}
-		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024IbC(), _1.CharacterId))
+		if (!PropertyCheck(configDataCharacterInfo.ActorSign) || !CheckCareer(configDataCharacterInfo.Career) || !CheckRarity(_1.m_staticActor._0024EFC(), _1.CharacterId))
 		{
 			return false;
 		}
 		if (m_isSupportYongBing)
 		{
-			bool flag = SourceIsFromYongBing(_1.m_staticActor._0024PGD());
+			bool flag = SourceIsFromYongBing(_1.m_staticActor._0024oLD());
 			if (m_isReinforceFormation & flag)
 			{
 				return false;
@@ -390,7 +390,7 @@ public class FormationUIControllerBase : UIControllerBase
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_MoziBoss)
 		{
-			int num = GameStaticVar.gamePlayer._0024Gfd(0);
+			int num = GameStaticVar.gamePlayer._0024IJd(0);
 			ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(num);
 			if (configDataMoziBossInfo == null)
 			{
@@ -412,7 +412,7 @@ public class FormationUIControllerBase : UIControllerBase
 		}
 		else
 		{
-			if (!ReinforceHelper._0024gvb())
+			if (!ReinforceHelper._0024Kvb())
 			{
 				return;
 			}
@@ -427,7 +427,7 @@ public class FormationUIControllerBase : UIControllerBase
 						item2.SetState(FormationStaticActor.State.FormationState, _1: true);
 					}
 				}
-				else if (ReinforceHelper._0024Ivb(item2.CharacterId))
+				else if (ReinforceHelper._0024nvb(item2.CharacterId))
 				{
 					item2.SetState(FormationStaticActor.State.ReinforceState, _1: true);
 				}
@@ -437,14 +437,14 @@ public class FormationUIControllerBase : UIControllerBase
 
 	private void UpdateAbyssReappearFormationInfo(List<FormationStaticActor> _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_AbyssReappear).FirstOrDefault();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024LCe())
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_AbyssReappear).FirstOrDefault();
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024XIe())
 		{
 			Debug.LogError("没有开启的妄执之渊活动");
 			return;
 		}
 		ConfigDataAbyssReappearContent value = null;
-		if (!ConfigDataAbyssReappearContent.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024dCe(), out value))
+		if (!ConfigDataAbyssReappearContent.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out value))
 		{
 			Debug.LogError("找不到妄执之渊活动配置");
 			return;
@@ -623,6 +623,6 @@ public class FormationUIControllerBase : UIControllerBase
 		{
 			return 0;
 		}
-		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024PeD() + "battleFormationYongBing", 1);
+		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "battleFormationYongBing", 1);
 	}
 }

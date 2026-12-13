@@ -33,15 +33,15 @@ public class SBSectFormationTacticHeroItemController : UIControllerBase
 	public void UpdateView(SBSectFormationUITask.FormationActorTacticInfo _1)
 	{
 		TacticInfo = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ayD(TacticInfo.CharId);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024yde(TacticInfo.CharId);
 		if (staticActor != null)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(TacticInfo.CharId);
-			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(staticActor._0024ReC()));
-			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(staticActor._0024gbC(), staticActor._0024QeC()));
-			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)staticActor._0024ibC());
+			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(staticActor._0024NIC()));
+			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(staticActor._0024cFC(), staticActor._0024MIC()));
+			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)staticActor._0024eFC());
 			m_jobIcon.sprite = ((configDataCareerInfo != null) ? AssetUtility.GetSprite(configDataCareerInfo.BattleIconPath) : null);
-			UIUtility.SetCircleRarityImgByCharId(staticActor.GetCharacterId(), staticActor._0024IbC(), m_rarityImage);
+			UIUtility.SetCircleRarityImgByCharId(staticActor.GetCharacterId(), staticActor._0024EFC(), m_rarityImage);
 			ColorWeaknessComp component = m_propertyIcon.GetComponent<ColorWeaknessComp>();
 			if (component != null)
 			{

@@ -133,7 +133,7 @@ public class GuideGroupProcesser
 	{
 		if (curStep != null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_NoviceGuideIsExecutingID_X_Executing_Y), curStep.id, m_action != null && m_action.isHandling));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_NoviceGuideIsExecutingID_X_Executing_Y), curStep.id, m_action != null && m_action.isHandling));
 		}
 		for (int i = 0; i < m_extraProcesserList.Count; i++)
 		{
@@ -166,7 +166,7 @@ public class GuideGroupProcesser
 		}
 		m_extraProcesserList.Clear();
 		curStep.SendEndCheckEventIdList();
-		Singleton<EventManager>.Instance._0024sNb(EventID.GuideStepFinished, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.GuideStepFinished, _1);
 		StepNext();
 		RegisterCurStepTrigger();
 	}

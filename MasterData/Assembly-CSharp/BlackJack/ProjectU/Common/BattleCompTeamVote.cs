@@ -8,16 +8,16 @@ namespace BlackJack.ProjectU.Common;
 public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCompBase, IBattleTeamVote
 {
 	[CompilerGenerated]
-	private Action<ControllerId> _0024WW;
+	private Action<ControllerId> _0024ZW;
 
 	[CompilerGenerated]
-	private Action<ControllerId, TeamVoteStatus> _0024xW;
+	private Action<ControllerId, TeamVoteStatus> _0024ax;
 
 	[CompilerGenerated]
-	private Action<bool, TeamQuitVoteInfo> _0024XW;
+	private Action<bool, TeamQuitVoteInfo> _0024Ax;
 
 	[CompilerGenerated]
-	private Action<TeamQuitVoteInfo> _0024yW;
+	private Action<TeamQuitVoteInfo> _0024bx;
 
 	protected TeamQuitVoteInfo m_quitVoteInfo;
 
@@ -25,9 +25,9 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 
 	protected readonly uint m_teamVoteCD;
 
-	private readonly IBattleBaseEnv _0024YW;
+	private readonly IBattleBaseEnv _0024Bx;
 
-	private uint _0024zW;
+	private uint _0024cx;
 
 	protected IBattleCompFormationSetupBase m_battleCompFormationSetupBase;
 
@@ -40,26 +40,26 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		[CompilerGenerated]
 		add
 		{
-			Action<ControllerId> action = _0024WW;
+			Action<ControllerId> action = _0024ZW;
 			Action<ControllerId> action2;
 			do
 			{
 				action2 = action;
 				Action<ControllerId> value2 = (Action<ControllerId>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024WW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ZW, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ControllerId> action = _0024WW;
+			Action<ControllerId> action = _0024ZW;
 			Action<ControllerId> action2;
 			do
 			{
 				action2 = action;
 				Action<ControllerId> value2 = (Action<ControllerId>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024WW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ZW, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -70,26 +70,26 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		[CompilerGenerated]
 		add
 		{
-			Action<ControllerId, TeamVoteStatus> action = _0024xW;
+			Action<ControllerId, TeamVoteStatus> action = _0024ax;
 			Action<ControllerId, TeamVoteStatus> action2;
 			do
 			{
 				action2 = action;
 				Action<ControllerId, TeamVoteStatus> value2 = (Action<ControllerId, TeamVoteStatus>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024xW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ax, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ControllerId, TeamVoteStatus> action = _0024xW;
+			Action<ControllerId, TeamVoteStatus> action = _0024ax;
 			Action<ControllerId, TeamVoteStatus> action2;
 			do
 			{
 				action2 = action;
 				Action<ControllerId, TeamVoteStatus> value2 = (Action<ControllerId, TeamVoteStatus>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024xW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ax, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -100,26 +100,26 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		[CompilerGenerated]
 		add
 		{
-			Action<bool, TeamQuitVoteInfo> action = _0024XW;
+			Action<bool, TeamQuitVoteInfo> action = _0024Ax;
 			Action<bool, TeamQuitVoteInfo> action2;
 			do
 			{
 				action2 = action;
 				Action<bool, TeamQuitVoteInfo> value2 = (Action<bool, TeamQuitVoteInfo>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024XW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Ax, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<bool, TeamQuitVoteInfo> action = _0024XW;
+			Action<bool, TeamQuitVoteInfo> action = _0024Ax;
 			Action<bool, TeamQuitVoteInfo> action2;
 			do
 			{
 				action2 = action;
 				Action<bool, TeamQuitVoteInfo> value2 = (Action<bool, TeamQuitVoteInfo>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024XW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Ax, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -130,26 +130,26 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		[CompilerGenerated]
 		add
 		{
-			Action<TeamQuitVoteInfo> action = _0024yW;
+			Action<TeamQuitVoteInfo> action = _0024bx;
 			Action<TeamQuitVoteInfo> action2;
 			do
 			{
 				action2 = action;
 				Action<TeamQuitVoteInfo> value2 = (Action<TeamQuitVoteInfo>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024yW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024bx, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<TeamQuitVoteInfo> action = _0024yW;
+			Action<TeamQuitVoteInfo> action = _0024bx;
 			Action<TeamQuitVoteInfo> action2;
 			do
 			{
 				action2 = action;
 				Action<TeamQuitVoteInfo> value2 = (Action<TeamQuitVoteInfo>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024yW, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024bx, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -160,74 +160,74 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 	{
 		m_voteTimeout = _1;
 		m_teamVoteCD = _1;
-		_0024YW = _1;
+		_0024Bx = _1;
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		m_battleCompFormationSetupBase = m_owner._0024PyC();
-		m_battleCompController = m_owner._0024NyC();
-		m_battleCompReferee = m_owner._0024SyC();
+		m_battleCompFormationSetupBase = m_owner._0024RCd();
+		m_battleCompController = m_owner._0024PCd();
+		m_battleCompReferee = m_owner._0024UCd();
 		return true;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024Gzc(uint _1)
+	public override void _0024CDC(uint _1)
 	{
-		base._0024Gzc(_1);
+		base._0024CDC(_1);
 		if (m_voteTimeout != 0 && m_quitVoteInfo != null && !m_quitVoteInfo.m_isConfirmQuit)
 		{
 			m_quitVoteInfo.m_voteStartDuration += _1;
 			if (m_quitVoteInfo.m_voteStartDuration >= m_voteTimeout)
 			{
-				DebugUtility._0024Odb("team vote timeout");
+				DebugUtility._0024qdb("team vote timeout");
 				TeamQuitVoteInfo quitVoteInfo = m_quitVoteInfo;
-				_0024vBb(quitVoteInfo);
+				_0024WBb(quitVoteInfo);
 			}
 		}
 	}
 
-	public bool _0024MZC()
+	public bool _0024Oed()
 	{
 		return m_quitVoteInfo != null;
 	}
 
-	public TeamQuitVoteInfo _0024nZC()
+	public TeamQuitVoteInfo _0024ped()
 	{
 		return m_quitVoteInfo;
 	}
 
-	public bool _0024NZC(ControllerId _1, out int _1)
+	public bool _0024Ped(ControllerId _1, out int _1)
 	{
-		if (!_0024oZC(_1, out _1))
+		if (!_0024qed(_1, out _1))
 		{
 			return false;
 		}
-		_0024sBb(_1);
 		_0024TBb(_1);
-		if (_0024tBb(out var _2))
+		_0024vBb(_1);
+		if (_0024UBb(out var _2))
 		{
-			_0024SBb(_2);
+			_0024uBb(_2);
 		}
 		return true;
 	}
 
-	public bool _0024oZC(ControllerId _1, out int _1)
+	public bool _0024qed(ControllerId _1, out int _1)
 	{
 		_1 = 0;
-		if (!m_battleCompFormationSetupBase._0024dtC())
+		if (!m_battleCompFormationSetupBase._0024FXC())
 		{
 			_1 = 1077;
 			return false;
@@ -237,12 +237,12 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 			_1 = 1074;
 			return false;
 		}
-		if (ControllerIdHelper._0024Beb(_1) != BattleCamp.Attack)
+		if (ControllerIdHelper._0024deb(_1) != BattleCamp.Attack)
 		{
 			_1 = -33;
 			return false;
 		}
-		if (m_teamVoteCD != 0 && _0024zW != 0 && _0024YW._0024yXC() <= m_teamVoteCD + _0024zW)
+		if (m_teamVoteCD != 0 && _0024cx != 0 && _0024Bx._0024aCd() <= m_teamVoteCD + _0024cx)
 		{
 			_1 = 1078;
 			return false;
@@ -250,30 +250,30 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		return true;
 	}
 
-	public bool _0024OZC(ControllerId _1, TeamVoteStatus _1, out int _1)
+	public bool _0024Qed(ControllerId _1, TeamVoteStatus _1, out int _1)
 	{
-		if (!_0024pZC(_1, out _1))
+		if (!_0024red(_1, out _1))
 		{
 			return false;
 		}
-		m_quitVoteInfo._0024rBb(_1, _1);
-		_0024uBb(_1, _1);
-		if (_0024tBb(out var _2))
+		m_quitVoteInfo._0024SBb(_1, _1);
+		_0024VBb(_1, _1);
+		if (_0024UBb(out var _2))
 		{
-			_0024SBb(_2);
+			_0024uBb(_2);
 		}
 		return true;
 	}
 
-	public bool _0024pZC(ControllerId _1, out int _1)
+	public bool _0024red(ControllerId _1, out int _1)
 	{
 		_1 = 0;
-		if (!m_battleCompFormationSetupBase._0024dtC())
+		if (!m_battleCompFormationSetupBase._0024FXC())
 		{
 			_1 = 1077;
 			return false;
 		}
-		if (ControllerIdHelper._0024Beb(_1) != BattleCamp.Attack)
+		if (ControllerIdHelper._0024deb(_1) != BattleCamp.Attack)
 		{
 			_1 = -33;
 			return false;
@@ -283,7 +283,7 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 			_1 = 1075;
 			return false;
 		}
-		if (m_quitVoteInfo._0024QBb(_1))
+		if (m_quitVoteInfo._0024sBb(_1))
 		{
 			_1 = 1076;
 			return false;
@@ -291,7 +291,7 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		return true;
 	}
 
-	public bool _0024PZC()
+	public bool _0024Red()
 	{
 		if (m_quitVoteInfo != null && m_quitVoteInfo.m_isConfirmQuit)
 		{
@@ -300,25 +300,25 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		return false;
 	}
 
-	protected void _0024RBb()
+	protected void _0024tBb()
 	{
 		m_quitVoteInfo = null;
 	}
 
-	protected void _0024sBb(ControllerId _1)
+	protected void _0024TBb(ControllerId _1)
 	{
 		m_quitVoteInfo = new TeamQuitVoteInfo();
 		m_quitVoteInfo.m_isConfirmQuit = false;
 		m_quitVoteInfo.m_voteStartDuration = 0u;
 		m_quitVoteInfo.m_voteResults.Add(new KeyValuePair<ControllerId, TeamVoteStatus>(_1, TeamVoteStatus.Favour));
-		_0024zW = _0024YW._0024yXC();
-		if (_0024zW == 0)
+		_0024cx = _0024Bx._0024aCd();
+		if (_0024cx == 0)
 		{
-			_0024zW = 500u;
+			_0024cx = 500u;
 		}
 	}
 
-	protected void _0024SBb(bool _1)
+	protected void _0024uBb(bool _1)
 	{
 		TeamQuitVoteInfo quitVoteInfo = m_quitVoteInfo;
 		if (_1)
@@ -327,13 +327,13 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		}
 		else
 		{
-			_0024RBb();
+			_0024tBb();
 		}
-		DebugUtility._0024Odb("OnVoteEnd,isQuit={0}", _1);
-		_0024UBb(_1, quitVoteInfo);
+		DebugUtility._0024qdb("OnVoteEnd,isQuit={0}", _1);
+		_0024wBb(_1, quitVoteInfo);
 	}
 
-	protected bool _0024tBb(out bool _1)
+	protected bool _0024UBb(out bool _1)
 	{
 		_1 = false;
 		if (m_quitVoteInfo == null)
@@ -349,14 +349,14 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 			}
 		}
 		int num2 = 0;
-		foreach (ControllerId controllerId in m_battleCompFormationSetupBase._0024YSC(BattleCamp.Attack))
+		foreach (ControllerId controllerId in m_battleCompFormationSetupBase._0024bXC(BattleCamp.Attack))
 		{
 			int num3 = m_quitVoteInfo.m_voteResults.FindIndex((KeyValuePair<ControllerId, TeamVoteStatus> keyValuePair) => keyValuePair.Key == controllerId);
 			if (num3 >= 0 && m_quitVoteInfo.m_voteResults.get_Item(num3).Value != TeamVoteStatus.Abstentions)
 			{
 				num2++;
 			}
-			else if (m_battleCompController._0024Uzc(controllerId) && !m_battleCompReferee._0024LVC(controllerId))
+			else if (m_battleCompController._0024QDC(controllerId) && !m_battleCompReferee._0024Nad(controllerId))
 			{
 				num2++;
 			}
@@ -374,35 +374,35 @@ public class BattleCompTeamVote : BattleCompBase, IBattleCompTeamVote, IBattleCo
 		return false;
 	}
 
-	protected void _0024TBb(ControllerId _1)
+	protected void _0024vBb(ControllerId _1)
 	{
-		if (_0024WW != null)
+		if (_0024ZW != null)
 		{
-			_0024WW(_1);
+			_0024ZW(_1);
 		}
 	}
 
-	protected void _0024uBb(ControllerId _1, TeamVoteStatus _1)
+	protected void _0024VBb(ControllerId _1, TeamVoteStatus _1)
 	{
-		if (_0024xW != null)
+		if (_0024ax != null)
 		{
-			_0024xW(_1, _1);
+			_0024ax(_1, _1);
 		}
 	}
 
-	protected void _0024UBb(bool _1, TeamQuitVoteInfo _1)
+	protected void _0024wBb(bool _1, TeamQuitVoteInfo _1)
 	{
-		if (_0024XW != null)
+		if (_0024Ax != null)
 		{
-			_0024XW(_1, _1);
+			_0024Ax(_1, _1);
 		}
 	}
 
-	protected void _0024vBb(TeamQuitVoteInfo _1)
+	protected void _0024WBb(TeamQuitVoteInfo _1)
 	{
-		if (_0024yW != null)
+		if (_0024bx != null)
 		{
-			_0024yW(_1);
+			_0024bx(_1);
 		}
 	}
 }

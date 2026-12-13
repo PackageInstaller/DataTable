@@ -117,7 +117,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		PlayerContext.EventOnSetItemPreDiscardAck += PlayerContext_OnSetItemPreDiscardAck;
 		PlayerContext.EventOnLockItemAck += PlayerContext_OnSetItemLockAck;
 		PlayerContext.EventOnSoulLabelAck += PlayerContext_OnSoulLabelAck;
@@ -126,7 +126,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnSetItemPreDiscardAck -= PlayerContext_OnSetItemPreDiscardAck;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnLockItemAck -= PlayerContext_OnSetItemLockAck;
 		PlayerContext.EventOnSoulLabelAck -= PlayerContext_OnSoulLabelAck;
@@ -157,7 +157,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -377,7 +377,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip1);
 			return;
 		}
-		if (!m_playerContext.GamePlayer._0024gCD(selIds, _1))
+		if (!m_playerContext.GamePlayer._0024EHD(selIds, _1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip7);
 			return;
@@ -423,7 +423,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip1);
 			return;
 		}
-		if (!m_playerContext.GamePlayer._0024BdD(selIds, _1))
+		if (!m_playerContext.GamePlayer._0024aiD(selIds, _1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulArrangeTip6);
 			return;
@@ -443,7 +443,7 @@ public sealed class SoulArrangeUITask(string _1) : UITask(typeof(SoulArrangeUITa
 			{
 				if (itemDiscardNetTask2.Result == 0)
 				{
-					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip2));
+					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
 					m_mainCtrl.CancelAllItem();
 					StartUpdatePipeLine();
 				}

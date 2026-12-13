@@ -163,7 +163,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 			float num2 = m_gameContext.m_gameCostUnitySecnods * 10000000f;
 			if ((double)(Math.Abs(num - num2) / num) > 0.3)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FalseData));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData));
 				ForceCloseGame();
 			}
 			else
@@ -362,7 +362,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 			m_mainController.PlayerLevelUpView(m_gameContext.m_playerCurrentLevel.Value);
 			if (m_gameContext.m_playerCurrentLevel.Value - m_gameContext.m_playerEnterGameLevel > 20)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FalseData));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData));
 				ForceCloseGame();
 			}
 		}
@@ -449,11 +449,11 @@ public class MiniGameShiLiPoGameUITask : UITask
 	private void LoadGameData()
 	{
 		m_gameContext = GameContext.CreateGameContext();
-		m_gameContext.m_playerCurrentLevel.Value = m_playerContext.GamePlayer._0024IvD();
-		m_gameContext.m_playerEnterGameLevel = m_playerContext.GamePlayer._0024IvD();
-		m_gameContext.m_playerCurrentExp.Value = m_playerContext.GamePlayer._0024jvD();
+		m_gameContext.m_playerCurrentLevel.Value = m_playerContext.GamePlayer._0024aAe();
+		m_gameContext.m_playerEnterGameLevel = m_playerContext.GamePlayer._0024aAe();
+		m_gameContext.m_playerCurrentExp.Value = m_playerContext.GamePlayer._0024AAe();
 		m_gameContext.m_generateEnemyRule = new ConfigDataXianJianGenerateEnemy();
-		m_gameContext.m_currentActivityId = m_playerContext.GamePlayer._0024KvD();
+		m_gameContext.m_currentActivityId = m_playerContext.GamePlayer._0024cAe();
 		ConfigDataXianJianGameInfo configDataXianJianGameInfo = ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(m_gameContext.m_currentActivityId);
 		m_gameContext.m_configLevelGroup = configDataXianJianGameInfo.LevelGroup;
 		m_gameContext.m_generateEnemyGroup = configDataXianJianGameInfo.GenerateEnemyGroup;
@@ -486,11 +486,11 @@ public class MiniGameShiLiPoGameUITask : UITask
 
 	private IEnumerator EndGameResultViewCoroutine()
 	{
-		int num = m_playerContext.GamePlayer._0024kvD();
+		int num = m_playerContext.GamePlayer._0024BAe();
 		m_mainController.SetGameResultUI(m_gameContext.m_currentGameKillNum.Value, num);
 		yield return PlayUIProcessCoroutine(m_mainController.CreateGameOverUIProcess());
 		Debug.Log($"本地等级：{m_gameContext.m_playerCurrentLevel.Value.ToString()} 本地经验：{m_gameContext.m_playerCurrentExp.Value.ToString()} 本地击杀数：{m_gameContext.m_currentGameKillNum.Value.ToString()}");
-		Debug.Log($"服务器等级：{m_playerContext.GamePlayer._0024IvD().ToString()} 服务器经验：{m_playerContext.GamePlayer._0024jvD().ToString()} 服务器最高击杀数：{m_playerContext.GamePlayer._0024kvD().ToString()}");
+		Debug.Log($"服务器等级：{m_playerContext.GamePlayer._0024aAe().ToString()} 服务器经验：{m_playerContext.GamePlayer._0024AAe().ToString()} 服务器最高击杀数：{m_playerContext.GamePlayer._0024BAe().ToString()}");
 	}
 
 	public MiniGameShiLiPoGameUITask(string _1)
@@ -585,14 +585,14 @@ public class MiniGameShiLiPoGameUITask : UITask
 		m_mainController.SetButtonClickListener("m_closeGameButton", OnCloseGameBtnClick);
 		m_mainController.EventOnEnemyKilled += OnEnemyKilled;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += EventOnDisconnect;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 	}
 
 	private void UnRegisterListener()
 	{
 		m_mainController.EventOnEnemyKilled -= OnEnemyKilled;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= EventOnDisconnect;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 	}
 
 	private void OnGameComplete()

@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class JiuRuProDataContainer : JiuRuProDataContainerBase, IJiuRuProDataContainer, IJiuRuProDataContainerBase
 {
-	private JiuRuProDataSection _0024Ceb;
+	private JiuRuProDataSection _0024Agb;
 
-	public override void _0024rZd(JiuRuProDataSectionBase _1)
+	public override void _0024OED(JiuRuProDataSectionBase _1)
 	{
-		base._0024rZd(_1);
-		_0024Ceb = _1 as JiuRuProDataSection;
+		base._0024OED(_1);
+		_0024Agb = _1 as JiuRuProDataSection;
 	}
 }

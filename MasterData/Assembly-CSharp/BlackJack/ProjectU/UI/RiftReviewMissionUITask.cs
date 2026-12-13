@@ -111,10 +111,10 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 	{
 		m_missionList.Clear();
 		m_waiting4ConfirmMissionCount = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024TRD(m_missionType))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(m_missionType))
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
-			MissionStateEnum missionStateEnum = ((!item._0024hBe()) ? MissionStateEnum.IsProcessing : MissionStateEnum.CompletedWaitConfirm);
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
+			MissionStateEnum missionStateEnum = ((!item._0024tHe()) ? MissionStateEnum.IsProcessing : MissionStateEnum.CompletedWaitConfirm);
 			if (missionStateEnum == MissionStateEnum.CompletedWaitConfirm)
 			{
 				m_waiting4ConfirmMissionCount++;
@@ -122,11 +122,11 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 			m_missionList.Add(new ConfigDataMissionInfo(configDataMissionInfo)
 			{
 				m_missionState = missionStateEnum,
-				m_currentProgress = item._0024HBe(),
-				m_maxProgress = item._0024iBe()
+				m_currentProgress = item._0024THe(),
+				m_maxProgress = item._0024uHe()
 			});
 		}
-		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024uRD(), m_missionType);
+		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024LxD(), m_missionType);
 		m_missionList.AddRange(receivedMissionInfosByType);
 	}
 
@@ -244,7 +244,7 @@ public class RiftReviewMissionUITask(string _1) : UITask("RiftReviewMissionUITas
 			{
 				list.Add(UIUtility.ConvertBagItemToRewardItem(reward, RewardItemWithTagUIController.ERewardState.None));
 			}
-			if (GameStaticVar.gamePlayer._0024KeD())
+			if (GameStaticVar.gamePlayer._0024jjD())
 			{
 				foreach (BagItem noviceSpeedReward in missionCompletedAllConfirmReqNetTask.NoviceSpeedRewards)
 				{

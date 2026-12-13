@@ -14,7 +14,7 @@ public class ActionProcessBattleActorPropSnapshot : ActionProcess
 
 		public List<KeyValuePair<PropertiesId, Fix64>> m_props = new List<KeyValuePair<PropertiesId, Fix64>>();
 
-		public Fix64 _0024LZA(PropertiesId _1)
+		public Fix64 _0024nZA(PropertiesId _1)
 		{
 			foreach (KeyValuePair<PropertiesId, Fix64> prop in m_props)
 			{

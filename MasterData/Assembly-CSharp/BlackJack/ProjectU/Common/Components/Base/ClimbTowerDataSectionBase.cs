@@ -12,7 +12,7 @@ public class ClimbTowerDataSectionBase : DataSection
 
 	public ClimbTowerTalentInfo m_talentInfo = new ClimbTowerTalentInfo();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_ClimbTower;
 	}
@@ -22,6 +22,6 @@ public class ClimbTowerDataSectionBase : DataSection
 		base.ClearInitedData();
 		m_climbTowerSingleGameInfos.Clear();
 		m_climbTowerGlobalGameInfo.Clear();
-		m_talentInfo._0024HGb();
+		m_talentInfo._0024kGb();
 	}
 }

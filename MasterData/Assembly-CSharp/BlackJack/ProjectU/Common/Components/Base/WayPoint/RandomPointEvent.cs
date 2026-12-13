@@ -10,25 +10,25 @@ public class RandomPointEvent : PointEventBase
 		m_randomInfo = _1;
 	}
 
-	public override bool _0024tfE()
+	public override bool _0024JME()
 	{
 		return true;
 	}
 
-	public override bool _0024TfE(byte _1 = 0)
+	public override bool _0024kME(byte _1 = 0)
 	{
 		return false;
 	}
 
-	public override void _0024UfE(int _1)
+	public override void _0024lME(int _1)
 	{
 		if (m_randomInfo != null)
 		{
-			m_owner._0024sfE()._0024RJe(m_randomInfo.WayPointId, m_randomInfo.EventId);
+			m_owner._0024IME()._0024Lqe(m_randomInfo.WayPointId, m_randomInfo.EventId);
 		}
 		else
 		{
-			DebugUtility._0024Pdb("random event is null");
+			DebugUtility._0024rdb("random event is null");
 		}
 	}
 }

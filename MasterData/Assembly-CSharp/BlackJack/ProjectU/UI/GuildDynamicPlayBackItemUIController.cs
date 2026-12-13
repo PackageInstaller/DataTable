@@ -54,7 +54,7 @@ public class GuildDynamicPlayBackItemUIController : GuildDynamicItemBaseUIContro
 			playerSimpleInfo2 = momentOfSharedArenaBattle.ReportInfo.DefenderInfo;
 			flag = momentOfSharedArenaBattle.ReportInfo.AttackerInfo.GotArenaPoints > 0;
 			flag2 = momentOfSharedArenaBattle.ReportInfo.AttackerInfo.GotArenaPoints <= 0;
-			m_titleTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg2);
+			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg2);
 		}
 		if (_1 is MomentOfSharedBattleReportCommon momentOfSharedBattleReportCommon)
 		{
@@ -81,8 +81,8 @@ public class GuildDynamicPlayBackItemUIController : GuildDynamicItemBaseUIContro
 	{
 		return _1 switch
 		{
-			BattleType.BattleType_SelfBuildSect => ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg3), 
-			BattleType.BattleType_SouShenPVPFast => ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenPvpShareReportGuildTip), 
+			BattleType.BattleType_SelfBuildSect => ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg3), 
+			BattleType.BattleType_SouShenPVPFast => ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenPvpShareReportGuildTip), 
 			_ => string.Empty, 
 		};
 	}

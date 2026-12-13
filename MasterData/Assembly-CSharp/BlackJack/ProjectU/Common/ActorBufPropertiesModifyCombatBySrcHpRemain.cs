@@ -19,17 +19,17 @@ public class ActorBufPropertiesModifyCombatBySrcHpRemain : ActorBufPropertiesMod
 		_0024XI = new Fix64(m_confInfo.FuncParams.get_Item(3));
 	}
 
-	protected override PropertiesId _0024hhC()
+	protected override PropertiesId _0024DLC()
 	{
 		PropertiesId propertiesId = (PropertiesId)m_confInfo.FuncParams.get_Item(2);
 		if (PropertiesHelper.Instance.GetPropertiesInfoById(propertiesId).Algorithm != PropertiesALG.PropertiesALG_Add)
 		{
-			DebugUtility._0024Pdb("ActorBufPropertiesModifyCombatBySrcHpRemain bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
+			DebugUtility._0024rdb("ActorBufPropertiesModifyCombatBySrcHpRemain bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
 		}
 		return (PropertiesId)m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override Fix64 _0024HhC()
+	protected override Fix64 _0024eLC()
 	{
 		if (m_srcActorChar.GetHpPercent() <= _0024WI)
 		{

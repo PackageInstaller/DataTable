@@ -9,7 +9,7 @@ public class ActorBufNoSensation : ActorBufBase, IActorBufNoSensation
 	{
 	}
 
-	public bool _0024CHC(ActorBufBase _1)
+	public bool _0024zLC(ActorBufBase _1)
 	{
 		return true;
 	}

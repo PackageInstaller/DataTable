@@ -10,20 +10,20 @@ public class ActorSkillNonNormalWithFirstTargetPerLine : ActorSkillNonNormalAtta
 	{
 	}
 
-	protected override BattleGrid _0024OOC(BattleGrid _1, BattleGrid _1)
+	protected override BattleGrid _0024ltC(BattleGrid _1, BattleGrid _1)
 	{
-		return m_owner._0024WbC();
+		return m_owner._0024SFC();
 	}
 
-	protected override void _0024woC(List<BattleGrid> _1, List<BattleActorBase> _1)
+	protected override void _0024GDA(List<BattleGrid> _1, List<BattleActorBase> _1)
 	{
-		base._0024woC(_1, _1);
-		List<BattleActorBase> collection = _0024oFA(_1, _1);
+		base._0024GDA(_1, _1);
+		List<BattleActorBase> collection = _0024AOA(_1, _1);
 		_1.Clear();
 		_1.AddRange(collection);
 	}
 
-	public override void _0024rOC(List<BattleGridInfo4Attack> _1, BattleGrid _1, BattleGrid _1)
+	public override void _0024NtC(List<BattleGridInfo4Attack> _1, BattleGrid _1, BattleGrid _1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		foreach (BattleGridInfo4Attack item in _1)
@@ -31,22 +31,22 @@ public class ActorSkillNonNormalWithFirstTargetPerLine : ActorSkillNonNormalAtta
 			list.Add(item.m_battleGrid);
 		}
 		List<BattleActorBase> list2 = new List<BattleActorBase>();
-		_0024woC(list, list2);
+		_0024GDA(list, list2);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			BattleGridInfo4Attack value = _1.get_Item(i);
-			BattleActorBase battleActorBase = value.m_battleGrid._0024SH(m_conf.CanSelectFacilitie ? 2 : 0);
+			BattleActorBase battleActorBase = value.m_battleGrid._0024tH(m_conf.CanSelectFacilitie ? 2 : 0);
 			value.m_attackable = battleActorBase != null && list2.Contains(battleActorBase);
 			_1.set_Item(i, value);
 		}
 	}
 
-	public override List<BattleActorChar> _0024POC(BattleGrid _1, BattleGrid _1, BattleGrid _1 = null)
+	public override List<BattleActorChar> _0024mtC(BattleGrid _1, BattleGrid _1, BattleGrid _1 = null)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleGridInfo4Attack item in _0024KoC(_1, _1: false, _1: false, _1))
+		foreach (BattleGridInfo4Attack item in _0024HSC(_1, _1: false, _1: false, _1))
 		{
-			BattleActorChar battleActorChar = item.m_battleGrid._0024jH();
+			BattleActorChar battleActorChar = item.m_battleGrid._0024JH();
 			if (item.m_attackable && battleActorChar != null && !list.Contains(battleActorChar))
 			{
 				list.Add(battleActorChar);
@@ -55,10 +55,10 @@ public class ActorSkillNonNormalWithFirstTargetPerLine : ActorSkillNonNormalAtta
 		return list;
 	}
 
-	private List<BattleActorBase> _0024oFA(List<BattleGrid> _1, List<BattleActorBase> _1)
+	private List<BattleActorBase> _0024AOA(List<BattleGrid> _1, List<BattleActorBase> _1)
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		Grid2D grid2D = m_owner._0024pbC();
+		Grid2D grid2D = m_owner._0024lFC();
 		int num = ((m_charOwner == null || !m_charOwner._0024LI()) ? 1 : 2);
 		for (int i = 0; i < 4; i++)
 		{
@@ -80,11 +80,11 @@ public class ActorSkillNonNormalWithFirstTargetPerLine : ActorSkillNonNormalAtta
 				int num4 = int.MaxValue;
 				foreach (BattleGrid item in _1)
 				{
-					Grid2D grid2D2 = Grid2D._0024dfb(item._0024dH(), grid2D);
+					Grid2D grid2D2 = Grid2D._0024Efb(item._0024DH(), grid2D);
 					int num5 = grid2D2.X * num2 + grid2D2.Y * num3;
 					if (grid2D2.Y * num2 - grid2D2.X * num3 == j && num5 >= num && num5 < num4)
 					{
-						BattleActorBase battleActorBase2 = item._0024SH(m_conf.CanSelectFacilitie ? 2 : 0);
+						BattleActorBase battleActorBase2 = item._0024tH(m_conf.CanSelectFacilitie ? 2 : 0);
 						if (battleActorBase2 != null && battleActorBase2 != m_owner && _1.Contains(battleActorBase2))
 						{
 							battleActorBase = battleActorBase2;

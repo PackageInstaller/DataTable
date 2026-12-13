@@ -37,7 +37,7 @@ public class PlayerCardHeroIconUICntroller : UIControllerBase
 			string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(_1.CharId, _1.SkinId);
 			m_heroImage.sprite = AssetUtility.GetSprite(playerSmallHeadIconImageName);
 			m_heroImage.SetActiveSafely(_1: true);
-			UIUtility.SetCircleRarityImgByCharId(_1.CharId, _1._0024ZFb(), m_heroBgImage);
+			UIUtility.SetCircleRarityImgByCharId(_1.CharId, _1._0024cgb(), m_heroBgImage);
 		}
 		else
 		{

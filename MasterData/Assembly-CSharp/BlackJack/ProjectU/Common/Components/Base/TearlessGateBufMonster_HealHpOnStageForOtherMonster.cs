@@ -9,14 +9,14 @@ public class TearlessGateBufMonster_HealHpOnStageForOtherMonster : TearlessGateB
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
 		List<Grid2D> list = null;
-		Grid2D grid2D = _0024akc();
-		TearlessGateGridInfo[,] array = m_env._0024oie();
+		Grid2D grid2D = _0024Zmc();
+		TearlessGateGridInfo[,] array = m_env._0024aOe();
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 		{
-			if (tearlessGateGridInfo.GridState == TearlessGateGridState.Reveal && tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024ymb() && !Grid2D._0024ZEb(tearlessGateBattleGridInfo.Pos, grid2D))
+			if (tearlessGateGridInfo.GridState == TearlessGateGridState.Reveal && tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024BMb() && !Grid2D._0024bfb(tearlessGateBattleGridInfo.Pos, grid2D))
 			{
 				if (list == null)
 				{
@@ -27,17 +27,17 @@ public class TearlessGateBufMonster_HealHpOnStageForOtherMonster : TearlessGateB
 		}
 		if (list != null)
 		{
-			int num = (_0024Mkc() ? _0024mkc() : 0);
-			m_env._0024Mie(_0024mkc(), num, list, grid2D);
+			int num = (_0024mMc() ? _0024LMc() : 0);
+			m_env._0024Yoe(_0024LMc(), num, list, grid2D);
 		}
 	}
 
-	private int _0024mkc()
+	private int _0024LMc()
 	{
 		return Config.P1;
 	}
 
-	private bool _0024Mkc()
+	private bool _0024mMc()
 	{
 		return Config.P2 != 0;
 	}

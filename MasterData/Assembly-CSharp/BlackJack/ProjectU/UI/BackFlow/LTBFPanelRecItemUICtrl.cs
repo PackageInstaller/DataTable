@@ -76,9 +76,9 @@ public class LTBFPanelRecItemUICtrl : UIControllerBase
 		}
 		m_recTypeState.SetToUIStateExtra(value, _1: false, _1: true, delegate
 		{
-			m_recItemTitle.SetTextSafely(ConfigDataUtils._0024kGb(recConfigInfo.TitleStrKey));
-			m_recItemSubTitle.SetTextSafely(ConfigDataUtils._0024kGb(recConfigInfo.SubTitleStrKey));
-			m_recItemDesc.SetTextSafely(ConfigDataUtils._0024kGb(recConfigInfo.DescriptionStrKey));
+			m_recItemTitle.SetTextSafely(ConfigDataUtils._0024MGb(recConfigInfo.TitleStrKey));
+			m_recItemSubTitle.SetTextSafely(ConfigDataUtils._0024MGb(recConfigInfo.SubTitleStrKey));
+			m_recItemDesc.SetTextSafely(ConfigDataUtils._0024MGb(recConfigInfo.DescriptionStrKey));
 		});
 		m_itemPool.Deactive();
 		if (_1 is BackFlowRecommendPowerItemInfo)

@@ -56,7 +56,7 @@ public sealed class ConfigDataNotificationTemplate : IMessage<ConfigDataNotifica
 		}
 	}
 
-	public string TemplateDesc => ConfigDataUtils._0024kGb(TemplateDescStrKey);
+	public string TemplateDesc => ConfigDataUtils._0024MGb(TemplateDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataNotificationTemplate()

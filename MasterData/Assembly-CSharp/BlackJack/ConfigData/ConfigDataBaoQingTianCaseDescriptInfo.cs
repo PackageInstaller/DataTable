@@ -138,7 +138,7 @@ public sealed class ConfigDataBaoQingTianCaseDescriptInfo : IMessage<ConfigDataB
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -153,7 +153,7 @@ public sealed class ConfigDataBaoQingTianCaseDescriptInfo : IMessage<ConfigDataB
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBaoQingTianCaseDescriptInfo()

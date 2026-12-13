@@ -123,15 +123,15 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 	{
 		try
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024QeC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024MIC());
 			if (m_staticActor != null && configDataCharacterInfo != null)
 			{
-				m_levelText.text = m_staticActor._0024fbC().ToString();
+				m_levelText.text = m_staticActor._0024bFC().ToString();
 				ActorSignCareerCtrl.SetInfo(m_staticActor, m_propertyDummy);
-				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(m_staticActor._0024ReC());
+				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(m_staticActor._0024NIC());
 				m_heroImage.sprite = AssetUtility.GetSprite(characterShowInfo.Head);
-				m_combatPowerText.text = m_staticActor._0024GfC().ToString();
-				UIUtility.SetRareImg(m_qualityImage, m_staticActor._0024IbC(), m_staticActor._0024QeC());
+				m_combatPowerText.text = m_staticActor._0024dJC().ToString();
+				UIUtility.SetRareImg(m_qualityImage, m_staticActor._0024EFC(), m_staticActor._0024MIC());
 				RefreshStarUI();
 			}
 		}
@@ -145,7 +145,7 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 	{
 		for (int i = 0; i < m_starImageList.Count; i++)
 		{
-			m_starImageList.get_Item(i).SetActiveSafely(i < m_staticActor._0024FbC() - 3);
+			m_starImageList.get_Item(i).SetActiveSafely(i < m_staticActor._0024BFC() - 3);
 		}
 	}
 
@@ -163,7 +163,7 @@ public class EquipSeparatorHeroSyncSinglePanelUI : UIControllerBase
 
 	private void RefreshHunLianGroup(CharacterDetailDataType _1)
 	{
-		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024gbC());
+		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024cFC());
 		m_hunLianPanel.SetActiveSafely(flag);
 		if (flag)
 		{

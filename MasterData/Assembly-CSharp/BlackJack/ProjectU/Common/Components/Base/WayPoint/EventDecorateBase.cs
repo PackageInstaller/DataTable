@@ -16,90 +16,90 @@ public abstract class EventDecorateBase : IPointEvent
 	protected EventDecorateBase(IPointEvent _1)
 	{
 		m_event = _1;
-		m_dc = _1._0024WfE();
-		m_eventId = _0024vfE().EventId;
+		m_dc = _1._0024nME();
+		m_eventId = _0024LME().EventId;
 		m_logicData = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(m_eventId);
 	}
 
-	public virtual bool _0024SfE(out int _1, int _1 = 0)
+	public virtual bool _0024jME(out int _1, int _1 = 0)
 	{
-		return m_event._0024SfE(out _1, _1);
+		return m_event._0024jME(out _1, _1);
 	}
 
-	public virtual bool _0024tfE()
+	public virtual bool _0024JME()
 	{
-		return m_event._0024tfE();
+		return m_event._0024JME();
 	}
 
-	public virtual bool _0024TfE(byte _1 = 0)
+	public virtual bool _0024kME(byte _1 = 0)
 	{
-		return m_event._0024TfE(_1);
+		return m_event._0024kME(_1);
 	}
 
-	public int _0024ufE()
+	public int _0024KME()
 	{
-		return m_event._0024ufE();
+		return m_event._0024KME();
 	}
 
-	public virtual void _0024UfE(int _1)
+	public virtual void _0024lME(int _1)
 	{
-		m_event._0024UfE(_1);
+		m_event._0024lME(_1);
 	}
 
-	public void _0024yfE(Action<IPointEvent> _1, EventCompleteCalBackPriority _1)
+	public void _0024OME(Action<IPointEvent> _1, EventCompleteCalBackPriority _1)
 	{
-		m_event._0024yfE(_1, _1);
+		m_event._0024OME(_1, _1);
 	}
 
-	public void _0024YfE(Action<IPointEvent> _1, EventCompleteCalBackPriority _1)
+	public void _0024pME(Action<IPointEvent> _1, EventCompleteCalBackPriority _1)
 	{
-		m_event._0024YfE(_1, _1);
+		m_event._0024pME(_1, _1);
 	}
 
-	public void _0024zfE(Action<IPointEvent> _1)
+	public void _0024PME(Action<IPointEvent> _1)
 	{
-		m_event._0024zfE(_1);
+		m_event._0024PME(_1);
 	}
 
-	public void _0024ZfE(Action<IPointEvent> _1)
+	public void _0024qME(Action<IPointEvent> _1)
 	{
-		m_event._0024ZfE(_1);
+		m_event._0024qME(_1);
 	}
 
-	public WorldWayPointEventInfo _0024vfE()
+	public WorldWayPointEventInfo _0024LME()
 	{
-		return m_event._0024vfE();
+		return m_event._0024LME();
 	}
 
-	public ConfigDataWayPointEventInfo _0024VfE()
+	public ConfigDataWayPointEventInfo _0024mME()
 	{
-		return m_event._0024VfE();
+		return m_event._0024mME();
 	}
 
-	public virtual void _0024wfE()
+	public virtual void _0024MME()
 	{
-		if (_0024SfE(out var _))
+		if (_0024jME(out var _))
 		{
-			m_event._0024wfE();
+			m_event._0024MME();
 		}
 	}
 
-	public IEventDataContainer _0024WfE()
+	public IEventDataContainer _0024nME()
 	{
-		return m_event._0024WfE();
+		return m_event._0024nME();
 	}
 
-	public IEventOwner _0024xfE()
+	public IEventOwner _0024NME()
 	{
-		return m_event._0024xfE();
+		return m_event._0024NME();
 	}
 
-	public T _0024XfE<T>() where T : class, IPointEvent
+	public T _0024oME<T>() where T : class, IPointEvent
 	{
 		if (this is T)
 		{
 			return this as T;
 		}
-		return m_event._0024XfE<T>();
+		return m_event._0024oME<T>();
 	}
 }

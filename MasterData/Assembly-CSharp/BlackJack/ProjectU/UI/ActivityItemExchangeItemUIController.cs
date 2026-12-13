@@ -66,7 +66,7 @@ public sealed class ActivityItemExchangeItemUIController : UIControllerBase
 	public void ShowItem(ExchangeStoreItem _1, StoreId _1, CustomCanBuyCheck _1 = null)
 	{
 		ExchangeStoreItem = _1;
-		ConfExchangeItemInfo = _1._0024fhb();
+		ConfExchangeItemInfo = _1._0024Hhb();
 		m_storeId = _1;
 		ShowItems();
 		ShowBtnState(_1);
@@ -119,36 +119,36 @@ public sealed class ActivityItemExchangeItemUIController : UIControllerBase
 		m_customCanBuyCheck = _1;
 		m_notice.SetActiveSafely(_1: false);
 		int playerBuyMinLevel = ConfExchangeItemInfo.PlayerBuyMinLevel;
-		int num = GameStaticVar.gamePlayer._0024VdD();
-		if (ExchangeStoreItem._0024Lhb() != StoreItemUnlockType.StoreItemUnlockType_None || num < playerBuyMinLevel)
+		int num = GameStaticVar.gamePlayer._0024uiD();
+		if (ExchangeStoreItem._0024ohb() != StoreItemUnlockType.StoreItemUnlockType_None || num < playerBuyMinLevel)
 		{
 			m_rightGroup.SetActiveSafely(_1: false);
 			ShowLockState();
 			return;
 		}
-		if (ExchangeStoreItem._0024jhb())
+		if (ExchangeStoreItem._0024Lhb())
 		{
 			m_rightGroup.SetToUIStateExtra("Exchanged");
 			return;
 		}
 		int _2 = 0;
 		ExchangeStoreItem _3 = ExchangeStoreItem;
-		bool flag = GameStaticVar.gamePlayer._0024CnD((int)m_storeId, ExchangeStoreItem._0024Ehb(), 1, out _3, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024SsD((int)m_storeId, ExchangeStoreItem._0024hhb(), 1, out _3, out _2);
 		if (_1 != null)
 		{
 			flag &= _1(ExchangeStoreItem, 1, out var _);
 		}
 		m_rightGroup.SetToUIStateExtra(flag ? "Normal" : "Disable");
-		m_amountText.text = ExchangeStoreItem._0024Ghb() + "/" + ExchangeStoreItem._0024hhb();
+		m_amountText.text = ExchangeStoreItem._0024jhb() + "/" + ExchangeStoreItem._0024Jhb();
 	}
 
 	private void ShowLockState()
 	{
 		m_notice.SetActiveSafely(_1: true);
 		int playerBuyMinLevel = ConfExchangeItemInfo.PlayerBuyMinLevel;
-		int num = GameStaticVar.gamePlayer._0024VdD();
+		int num = GameStaticVar.gamePlayer._0024uiD();
 		string empty = string.Empty;
-		empty = ((num >= playerBuyMinLevel) ? ConfExchangeItemInfo.StoreItemTip : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ExchangeStoreTip1), playerBuyMinLevel));
+		empty = ((num >= playerBuyMinLevel) ? ConfExchangeItemInfo.StoreItemTip : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExchangeStoreTip1), playerBuyMinLevel));
 		m_noticeText.text = empty;
 	}
 

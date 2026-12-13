@@ -151,7 +151,7 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 	}
 
-	public string OriginName => ConfigDataUtils._0024kGb(OriginNameStrKey);
+	public string OriginName => ConfigDataUtils._0024MGb(OriginNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string OriginDescStrKey
@@ -166,7 +166,7 @@ public sealed class ConfigDataCelebrifyStoryOriginInfo : IMessage<ConfigDataCele
 		}
 	}
 
-	public string OriginDesc => ConfigDataUtils._0024kGb(OriginDescStrKey);
+	public string OriginDesc => ConfigDataUtils._0024MGb(OriginDescStrKey);
 
 	public static void RegistInfo(ConfigDataCelebrifyStoryOriginInfo _1)
 	{

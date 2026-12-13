@@ -331,7 +331,7 @@ public sealed class CharacterSingleDetailUIController : UIControllerBase
 	private void UpdateInfo()
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_charInfo.CharId);
-		Rarity rarity = m_charInfo._0024zFb();
+		Rarity rarity = m_charInfo._0024Bgb();
 		int star = m_charInfo.Star;
 		m_heroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_charInfo.SkinId));
 		m_levelText.text = m_charInfo.CharLevel.ToString();

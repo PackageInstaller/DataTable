@@ -134,7 +134,7 @@ public class HuanShouJieJinCenterUICtrl : UIControllerBase
 		m_text.text = configDataSBSectHuanShouCrystalPlateInfo.FeatureTermStr;
 		m_plateCenterCtrl.SetIndexSel(m_index);
 		m_descriptionPanel.SetToUIStateExtra("Normal");
-		List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024wXD().FindAll((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo?._0024vlb() ?? false);
+		List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024ude().FindAll((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo?._0024Ylb() ?? false);
 		m_regroupButton.SetActiveSafely(list.Count > 1 && m_huanShouType == HuanShouListUITask.E_HuanShouType.List);
 		ShowActiveCond();
 		m_buffGroup.SetToUIStateExtra(flag ? "Normal" : "Gray");
@@ -160,7 +160,7 @@ public class HuanShouJieJinCenterUICtrl : UIControllerBase
 		long valueSafely = _1.SlotCrystalIdList.GetValueSafely(_1, 0L);
 		if (valueSafely > 0)
 		{
-			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024RXD(valueSafely);
+			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024Pde(valueSafely);
 			HuanShouCrystalTipUITask.StartUITask(m_belongTask.CurrentIntent, _1.PlanIdx, _1, sBSectHuanShouCrystalInstance, null, E_HuanShouCrystalTip.ShowBtn, m_plateCenterCtrl.gameObject);
 		}
 	}

@@ -176,7 +176,7 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 			m_isTipsShow = true;
 			int iD = m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1).ID;
 			ConfigDataFengShenStoreUIComplement configDataFengShenStoreUIComplement = ConfigDataLoader.Instance.GetConfigDataFengShenStoreUIComplement(iD);
-			string text = ConfigDataUtils._0024kGb(configDataFengShenStoreUIComplement.TipsStrKey);
+			string text = ConfigDataUtils._0024MGb(configDataFengShenStoreUIComplement.TipsStrKey);
 			float showTime = configDataFengShenStoreUIComplement.ShowTime;
 			StartCoroutine(ShowTipCoroutine(text, showTime, m_cts.Token));
 		}
@@ -234,12 +234,12 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 	{
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1);
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(configDataUnrealSeaInfo.ID);
-		m_chapterNameText.text = ConfigDataUtils._0024kGb(unrealSeaLevelInfo.DescStrKey);
+		m_chapterNameText.text = ConfigDataUtils._0024MGb(unrealSeaLevelInfo.DescStrKey);
 		m_chapterNumText.text = string.Format(StringTableId.StringTableId_FengShenChapterNum.GetString(), configDataUnrealSeaInfo.Name);
 		ConfigDataFengShenStoreUIComplement configDataFengShenStoreUIComplement = ConfigDataLoader.Instance.GetConfigDataFengShenStoreUIComplement(configDataUnrealSeaInfo.ID);
-		m_chapterDescText.text = ConfigDataUtils._0024kGb(configDataFengShenStoreUIComplement.ChapterDescStrKey);
+		m_chapterDescText.text = ConfigDataUtils._0024MGb(configDataFengShenStoreUIComplement.ChapterDescStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(unrealSeaLevelInfo.BattleSceneId);
-		m_battleWinConditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_battleWinConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		if (m_currentChapterItemCtrl.IsComplete())
 		{
 			m_hungryText.text = unrealSeaLevelInfo.EnergySuccess.ToString();
@@ -322,7 +322,7 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024dCe());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024pIe());
 		if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.OperationalActivityParms.Count == 0)
 		{
 			return;
@@ -335,11 +335,11 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 			return;
 		}
 		int  = 0;
-		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024LRD(p, out ))
+		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out ))
 		{
 			m_cardButton.SetActiveSafely(_1: true);
 		}
-		else if (GameStaticVar.gamePlayer._0024HRD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
+		else if (GameStaticVar.gamePlayer._0024zWD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
 		{
 			m_cardButton.SetActiveSafely(_1: false);
 		}

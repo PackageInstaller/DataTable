@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class MountainNodeInfo
 {
 	[CompilerGenerated]
-	private MountainNodeType _0024uJA;
+	private MountainNodeType _0024EKA;
 
 	[CompilerGenerated]
-	private int _0024UJA;
+	private int _0024fKA;
 
 	public MountainNodeType NodeType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uJA;
+			return _0024EKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uJA = value;
+			_0024EKA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class MountainNodeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UJA;
+			return _0024fKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UJA = value;
+			_0024fKA = value;
 		}
 	}
 }

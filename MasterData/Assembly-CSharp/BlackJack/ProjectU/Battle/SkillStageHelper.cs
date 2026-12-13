@@ -30,7 +30,7 @@ public static class SkillStageHelper
 				}
 				skillId = actionProcessSkillStageBegin.m_skillId;
 				currentStage = actionProcessSkillStageBegin.m_stage;
-				num = actionProcessSkillStageBegin.m_owner._0024EbC();
+				num = actionProcessSkillStageBegin.m_owner._0024AFC();
 			}
 			else
 			{
@@ -40,7 +40,7 @@ public static class SkillStageHelper
 				}
 				skillId = actionProcessSkillStageEnd.m_skillId;
 				currentStage = actionProcessSkillStageEnd.m_stage;
-				num = actionProcessSkillStageEnd.m_owner._0024EbC();
+				num = actionProcessSkillStageEnd.m_owner._0024AFC();
 			}
 			configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillId);
 			if (configDataSkillInfo == null || configDataSkillInfo.CastSkillBehaviorIds.Count == 0)
@@ -86,7 +86,7 @@ public static class SkillStageHelper
 		{
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
 			DramaTimeline dramaTimeline = null;
-			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub(_1);
+			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(_1);
 			if (dramaSequenceAnimationWrap != null)
 			{
 				dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);

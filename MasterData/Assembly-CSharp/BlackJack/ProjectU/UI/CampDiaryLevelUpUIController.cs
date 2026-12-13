@@ -40,10 +40,10 @@ public sealed class CampDiaryLevelUpUIController : UIControllerBase
 
 	public void ShowView()
 	{
-		string headIconNameByHeadIcon = UIUtility.GetHeadIconNameByHeadIcon(m_playerContext.GamePlayer._0024XdD(), 0L);
+		string headIconNameByHeadIcon = UIUtility.GetHeadIconNameByHeadIcon(m_playerContext.GamePlayer._0024wiD(), 0L);
 		m_charImage.sprite = AssetUtility.GetSprite(headIconNameByHeadIcon);
-		m_beforeText.text = (m_playerContext.GamePlayer._0024VgD() - 1).ToString();
-		m_afterText.text = m_playerContext.GamePlayer._0024VgD().ToString();
+		m_beforeText.text = (m_playerContext.GamePlayer._0024ulD() - 1).ToString();
+		m_afterText.text = m_playerContext.GamePlayer._0024ulD().ToString();
 	}
 
 	protected override void OnBindFiledsCompleted()

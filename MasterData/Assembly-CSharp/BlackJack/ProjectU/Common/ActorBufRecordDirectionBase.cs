@@ -6,23 +6,23 @@ public abstract class ActorBufRecordDirectionBase(int _1, ConfigDataActorBufInfo
 {
 	protected Grid2D m_recordDir = Grid2D.Null;
 
-	public override void _0024wFC(ActorBufBase _1)
+	public override void _0024SkC(ActorBufBase _1)
 	{
-		base._0024wFC(_1);
+		base._0024SkC(_1);
 		if (_1 is ActorBufRecordDirectionBase actorBufRecordDirectionBase)
 		{
 			m_recordDir = actorBufRecordDirectionBase.m_recordDir;
 		}
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return Grid2D._0024ZEb(m_recordDir, Grid2D.Null);
+		return Grid2D._0024bfb(m_recordDir, Grid2D.Null);
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		FightCtx fightCtx = _0024El()._0024SYC();
+		FightCtx fightCtx = _0024El()._0024Udd();
 		if (fightCtx.ActionInitiator != m_owner)
 		{
 			return;
@@ -30,7 +30,7 @@ public abstract class ActorBufRecordDirectionBase(int _1, ConfigDataActorBufInfo
 		ActorSkillBase activeSkill = fightCtx.ActiveSkill;
 		if (activeSkill != null)
 		{
-			Grid2D? grid2D = activeSkill._0024PeA();
+			Grid2D? grid2D = activeSkill._0024NeA();
 			if (grid2D.HasValue)
 			{
 				m_recordDir = grid2D.Value;
@@ -38,7 +38,7 @@ public abstract class ActorBufRecordDirectionBase(int _1, ConfigDataActorBufInfo
 		}
 	}
 
-	public Grid2D _0024nHC()
+	public Grid2D _0024JmC()
 	{
 		return m_recordDir;
 	}

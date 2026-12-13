@@ -30,7 +30,7 @@ public class BFMissionDayBtnUIController : MonoBehaviour
 
 	public void UpdateState(bool _1, bool _1)
 	{
-		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024tce();
+		OperateBackFlowUtil.GetBackFlowActivityBase()?._0024fIe();
 		bool flag = OperateBackFlowUtil.GetMissionDay() > m_index;
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;

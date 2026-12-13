@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterSkinReClaimActivityInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private bool _0024RKA;
+	private bool _0024cLA;
 
 	public bool Claimed
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RKA;
+			return _0024cLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RKA = value;
+			_0024cLA = value;
 		}
 	}
 }

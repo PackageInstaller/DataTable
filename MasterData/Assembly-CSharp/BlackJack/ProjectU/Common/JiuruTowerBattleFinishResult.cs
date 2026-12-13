@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class JiuruTowerBattleFinishResult
 {
 	[CompilerGenerated]
-	private int _0024cJA;
+	private int _0024fJA;
 
 	[CompilerGenerated]
-	private bool _0024CJA;
+	private bool _0024FJA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024dJA;
+	private BattleResultStatInfo _0024gJA;
 
 	public List<int> GainAchievements = new List<int>();
 
@@ -23,12 +23,12 @@ public class JiuruTowerBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024cJA;
+			return _0024fJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cJA = value;
+			_0024fJA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class JiuruTowerBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024CJA;
+			return _0024FJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CJA = value;
+			_0024FJA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class JiuruTowerBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024dJA;
+			return _0024gJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dJA = value;
+			_0024gJA = value;
 		}
 	}
 }

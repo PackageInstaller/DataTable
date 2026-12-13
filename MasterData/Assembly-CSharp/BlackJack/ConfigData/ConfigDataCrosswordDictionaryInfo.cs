@@ -73,7 +73,7 @@ public sealed class ConfigDataCrosswordDictionaryInfo : IMessage<ConfigDataCross
 		}
 	}
 
-	public string WordStr => ConfigDataUtils._0024kGb(WordStrStrKey);
+	public string WordStr => ConfigDataUtils._0024MGb(WordStrStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCrosswordDictionaryInfo()

@@ -150,11 +150,11 @@ public class BattleSceneActorDeadPerformance : MonoBehaviour
 			{
 				foreach (KeyValuePair<int, SceneActorBase> item in battleSceneActorOverride.rootSceneActor.actorMap)
 				{
-					Singleton<EventManager>.Instance._0024sNb(EventID.HideSceneActorBlood, item.Value.ActorId);
+					Singleton<EventManager>.Instance._0024VNb(EventID.HideSceneActorBlood, item.Value.ActorId);
 				}
 				return;
 			}
-			Singleton<EventManager>.Instance._0024sNb(EventID.HideSceneActorBlood, m_actorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.HideSceneActorBlood, m_actorId);
 		}
 	}
 

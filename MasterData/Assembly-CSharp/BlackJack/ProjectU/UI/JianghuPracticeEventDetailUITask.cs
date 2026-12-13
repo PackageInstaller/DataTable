@@ -107,7 +107,7 @@ public class JianghuPracticeEventDetailUITask(string _1) : UITask(_1)
 		if (m_state == CliqueChallengeEventState.Editing)
 		{
 			List<int> curSelectedHeroGroup = jianghuPracticeEventDetailUIController.GetCurSelectedHeroGroup();
-			if (!GameStaticVar.gamePlayer._0024rjD(m_levelId, curSelectedHeroGroup, out var _))
+			if (!GameStaticVar.gamePlayer._0024hOD(m_levelId, curSelectedHeroGroup, out var _))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_EventConditionsNotSatisfied);
 			}

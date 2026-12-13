@@ -29,7 +29,7 @@ public class OPATPanelJinDanZengliUIController : OPATPanelBaseUIController
 		foreach (KeyValuePair<int, ConfigDataJinDanZengLiInfo> item in ConfigDataLoader.Instance.GetAllConfigDataJinDanZengLiInfo())
 		{
 			ConfigDataJinDanZengLiInfo value = item.Value;
-			if (value.RelatedActivityId == iLBJinDanZengLiOperationalActivityBase._0024dCe())
+			if (value.RelatedActivityId == iLBJinDanZengLiOperationalActivityBase._0024pIe())
 			{
 				m_jinDanConfigs.Add(value);
 			}
@@ -67,10 +67,10 @@ public class OPATPanelJinDanZengliUIController : OPATPanelBaseUIController
 
 	private int JinDanSortFun(ConfigDataJinDanZengLiInfo _1, ConfigDataJinDanZengLiInfo _1)
 	{
-		int num = (GameStaticVar.gamePlayer._0024ZRD(_1.MissionId) ? 1 : 0);
-		int num2 = (GameStaticVar.gamePlayer._0024ZRD(_1.MissionId) ? 1 : 0);
-		int num3 = (GameStaticVar.gamePlayer._0024asD(_1.MissionId) ? 1 : 0);
-		int num4 = (GameStaticVar.gamePlayer._0024asD(_1.MissionId) ? 1 : 0);
+		int num = (GameStaticVar.gamePlayer._0024rxD(_1.MissionId) ? 1 : 0);
+		int num2 = (GameStaticVar.gamePlayer._0024rxD(_1.MissionId) ? 1 : 0);
+		int num3 = (GameStaticVar.gamePlayer._0024RxD(_1.MissionId) ? 1 : 0);
+		int num4 = (GameStaticVar.gamePlayer._0024RxD(_1.MissionId) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;

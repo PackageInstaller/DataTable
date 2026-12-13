@@ -85,8 +85,8 @@ public class BattleBossDamageNumUIController : UIControllerBase
 		m_abyssLevelInfo = _1;
 		if (m_abyssLevelInfo != null)
 		{
-			m_abyssConfList = m_abyssLevelInfo._0024QEE().ToList();
-			int num = _1._0024qEE(_1);
+			m_abyssConfList = m_abyssLevelInfo._0024hmE().ToList();
+			int num = _1._0024GmE(_1);
 			m_totalDamageText.text = SoulAbyssUtility.GetFormatDamageNum(_1);
 			SetCurrStage(num);
 			m_targetStageIndex = GetTargetStageIndex(num);
@@ -127,7 +127,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 			ShowBogGameDamageInfo(_1: false, _1);
 			return;
 		case BattleType.BattleType_BossChallenge:
-			if (BattleHelper._0024avb())
+			if (BattleHelper._0024Evb())
 			{
 				ShowBossChallengeTotalDamage(_1);
 			}
@@ -142,7 +142,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 		}
 		m_totalDamageRoot.gameObject.SetActiveSafely(_1: true);
 		m_totalDamageRoot.SetToUIStateExtra("Show", _1: false, _1: false, ShowEnd);
-		int num = m_abyssLevelInfo._0024qEE(_1);
+		int num = m_abyssLevelInfo._0024GmE(_1);
 		m_totalDamageText.text = SoulAbyssUtility.GetFormatDamageNum(_1);
 		SetCurrStage(num);
 		int targetStageIndex = GetTargetStageIndex(num);
@@ -192,7 +192,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 	private void ShowEnd(bool _1)
 	{
 		string text = ((BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss || BattleStaticVar.battleType == BattleType.BattleType_BotGame || BattleStaticVar.battleType == BattleType.BattleType_BotGameReward || BattleStaticVar.battleType == BattleType.BattleType_BotGameOldWorld || BattleStaticVar.battleType == BattleType.BattleType_BotGameRewardOldWorld) ? "Xiyou" : "Normal");
-		if (BattleHelper._0024avb())
+		if (BattleHelper._0024Evb())
 		{
 			text = "SanGuo";
 		}
@@ -206,7 +206,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 		{
 			return -1;
 		}
-		int num2 = m_abyssLevelInfo._0024pjB();
+		int num2 = m_abyssLevelInfo._0024okB();
 		if (num2 + 1 > _1 && num2 + 1 <= num)
 		{
 			return num2 + 1;
@@ -221,22 +221,22 @@ public class BattleBossDamageNumUIController : UIControllerBase
 			m_stageStateCtrl.SetToUIStateExtra("N");
 			return;
 		}
-		ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo = m_abyssLevelInfo._0024QEE().ToList().get_Item(_1);
+		ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo = m_abyssLevelInfo._0024hmE().ToList().get_Item(_1);
 		m_stageStateCtrl.SetToUIStateExtra(configDataAbysslChallengeDamageInfo.DamageEvaluate);
 	}
 
 	private void ShowAbyssReappearBossDamageInfo(bool _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_AbyssReappear).FirstOrDefault();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024LCe())
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_AbyssReappear).FirstOrDefault();
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024XIe())
 		{
 			Debug.LogError("没有开启的妄执之渊活动");
 			return;
 		}
-		AbyssReappearLevelInfo abyssReappearLevelInfo = GameStaticVar.gamePlayer._0024God(iLBOperationalActivityBase._0024dCe());
+		AbyssReappearLevelInfo abyssReappearLevelInfo = GameStaticVar.gamePlayer._0024KSd(iLBOperationalActivityBase._0024pIe());
 		if (abyssReappearLevelInfo == null)
 		{
-			Debug.LogError($"找不到妄执之渊levelInfo id{iLBOperationalActivityBase._0024dCe()}");
+			Debug.LogError($"找不到妄执之渊levelInfo id{iLBOperationalActivityBase._0024pIe()}");
 			return;
 		}
 		ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(abyssReappearLevelInfo.LevelId);
@@ -262,7 +262,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 		}
 		AbyssReappearDamageReward abyssReappearDamageReward = configDataAbyssReappearLevelInfo.DamageRewards.get_Item(abyssReappearDamageStageIndex);
 		SetAbyssReappearCurrStage(abyssReappearDamageReward.Rarity);
-		BattleActorChar battleActorChar = BattleHelper._0024uUb();
+		BattleActorChar battleActorChar = BattleHelper._0024YUb();
 		if (configDataAbyssReappearLevelInfo.LevelType == AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower)
 		{
 			float num = 1f - ((battleActorChar == null) ? 0f : ((float)battleActorChar.GetHpPercent() * 1f / 10000f));
@@ -270,7 +270,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 		}
 		else
 		{
-			m_totalDamageText.text = SoulAbyssUtility.GetFormatDamageNum(BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId));
+			m_totalDamageText.text = SoulAbyssUtility.GetFormatDamageNum(BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId));
 		}
 		m_targetStageIndex = ((abyssReappearDamageStageIndex < configDataAbyssReappearLevelInfo.DamageRewards.Count) ? abyssReappearDamageStageIndex : (-1));
 		if (m_targetStageIndex == -1)
@@ -301,7 +301,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 	{
 		if (_1.LevelType == AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower)
 		{
-			BattleActorChar battleActorChar = BattleHelper._0024uUb();
+			BattleActorChar battleActorChar = BattleHelper._0024YUb();
 			if (battleActorChar == null)
 			{
 				return _1.DamageRewards.Count - 1;
@@ -317,7 +317,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 			}
 			return _1.DamageRewards.Count - 1;
 		}
-		int num3 = BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId);
+		int num3 = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
 		for (int j = 0; j < _1.DamageRewards.Count; j++)
 		{
 			int evaluateValue = _1.DamageRewards.get_Item(j).EvaluateValue;
@@ -350,7 +350,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 				m_botRewardInfo = new List<BotBattleRewardInfo>();
 			}
 			m_botRewardInfo.Clear();
-			int num = GameStaticVar.gamePlayer._0024tfD();
+			int num = GameStaticVar.gamePlayer._0024RkD();
 			ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
 			if (configDataBotGameEntryInfo != null)
 			{
@@ -365,7 +365,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 		int bogGameDamageStageIndex = GetBogGameDamageStageIndex(_1);
 		SetBogGameCurrStage(bogGameDamageStageIndex);
 		m_totalDamageText.text = SoulAbyssUtility.GetFormatDamageNum(_1);
-		int num2 = GameStaticVar.gamePlayer._0024Xpd();
+		int num2 = GameStaticVar.gamePlayer._0024Bud();
 		num2 = ((num2 > _1) ? num2 : _1);
 		int bogGameDamageStageIndex2 = GetBogGameDamageStageIndex(num2);
 		m_targetStageIndex = GetBogGameTargetStageIndex(bogGameDamageStageIndex2);
@@ -420,7 +420,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 
 	private void ShowBossChallengeTotalDamage(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(num);
 		if (configDataBossChallengeLevelInfo != null)
 		{
@@ -490,7 +490,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 		int newHardDamageStageIndex = GetNewHardDamageStageIndex(_1);
 		SetNewHardCurrStage(newHardDamageStageIndex);
 		m_totalDamageText.text = SoulAbyssUtility.GetFormatDamageNum(_1);
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 		if (abyssChallengeRoundInfo != null)
 		{
 			int secondTopDamage = abyssChallengeRoundInfo.SecondTopDamage;
@@ -542,7 +542,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 
 	private void ShowSixXuanXuDamageInfo(bool _1, int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024Gfd(2);
+		int num = GameStaticVar.gamePlayer._0024IJd(2);
 		InitSixXuanXuDamageRewardConfigs(num);
 		if (m_sixXuanXuDamageRewardList.Count == 0)
 		{
@@ -554,9 +554,9 @@ public class BattleBossDamageNumUIController : UIControllerBase
 			m_totalDamageRoot.gameObject.SetActiveSafely(_1: true);
 			m_totalDamageRoot.SetToUIStateExtra("Show", _1: false, _1: false, ShowEnd);
 		}
-		int num2 = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num2 = GameStaticVar.gamePlayer._0024IJd(0);
 		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(num2);
-		_1 = ((configDataSixXuanXuLevelInfo == null || configDataSixXuanXuLevelInfo.LevelType != SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE) ? BattleStaticVar.mainBattle._0024UZC(BattleStaticVar.hostUserId) : BattleStaticVar.mainBattle._0024uZC(BattleStaticVar.hostUserId));
+		_1 = ((configDataSixXuanXuLevelInfo == null || configDataSixXuanXuLevelInfo.LevelType != SixXuanXuLevelType.SixXuanXuLevelType_ChallengeAOE) ? BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId) : BattleStaticVar.mainBattle._0024wed(BattleStaticVar.hostUserId));
 		int sixXuanXuDamageStageIndex = GetSixXuanXuDamageStageIndex(_1);
 		SetSixXuanXuCurrStage(sixXuanXuDamageStageIndex);
 		m_totalDamageText.text = SoulAbyssUtility.GetFormatDamageNum(_1);
@@ -625,7 +625,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 
 	private void InitSouShenBossDamageInfo(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024Gfd(2);
+		int num = GameStaticVar.gamePlayer._0024IJd(2);
 		ConfigDataSouShenBossChallengeInfo configDataSouShenBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(num);
 		if (configDataSouShenBossChallengeInfo == null)
 		{
@@ -654,7 +654,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 
 	private void ShowSouShenBossTotalDamage(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024Gfd(2);
+		int num = GameStaticVar.gamePlayer._0024IJd(2);
 		ConfigDataSouShenBossChallengeInfo challengeConfig = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(num);
 		if (challengeConfig == null)
 		{
@@ -725,7 +725,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 
 	private void InitXiYouBossDamageInfo(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024izd();
+		int num = GameStaticVar.gamePlayer._0024FeD();
 		ConfigDataXiyouBossChallengeInfo configDataXiyouBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBossChallengeInfo(num);
 		if (configDataXiyouBossChallengeInfo == null)
 		{
@@ -755,7 +755,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 
 	private void ShowXiYouBossTotalDamage(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024izd();
+		int num = GameStaticVar.gamePlayer._0024FeD();
 		ConfigDataXiyouBossChallengeInfo challengeConfig = ConfigDataLoader.Instance.GetConfigDataXiyouBossChallengeInfo(num);
 		if (challengeConfig == null)
 		{
@@ -792,7 +792,7 @@ public class BattleBossDamageNumUIController : UIControllerBase
 	private long CalTotalDamage(int _1)
 	{
 		long result = _1;
-		XiyouGameRecordInfo xiyouGameRecordInfo = GameStaticVar.gamePlayer._0024jzd();
+		XiyouGameRecordInfo xiyouGameRecordInfo = GameStaticVar.gamePlayer._0024GeD();
 		if (xiyouGameRecordInfo != null)
 		{
 			ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(xiyouGameRecordInfo.DifficultyConfId);

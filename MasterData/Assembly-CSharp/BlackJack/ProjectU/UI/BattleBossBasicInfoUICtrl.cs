@@ -84,21 +84,21 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_buffDetailButton.onClick.AddListener(OnBufDetailClick);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UIAttachActorBuf, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UIDetachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIAttachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIDetachActorBuf, UpdateActorUI);
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UIAttachActorBuf, UpdateActorUI);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UIDetachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UpdateSceneActorBloodState, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UpdateSceneActorBloodValue, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.ShowSceneActorBlood, ShowSceneBlood);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIAttachActorBuf, UpdateActorUI);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIDetachActorBuf, UpdateActorUI);
 		m_hpBarMgr = null;
 	}
 
@@ -131,7 +131,7 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 	private void ShowSceneBlood(int _1)
 	{
 		SceneActorBase sceneActorByType = BattleSceneActorManager.Instance.GetSceneActorByType(_1, ActorType.Actor);
-		if (sceneActorByType != null && sceneActorByType.BattleActorInfo.CharacterId == BattleStaticVar.mainBattle._0024twA())
+		if (sceneActorByType != null && sceneActorByType.BattleActorInfo.CharacterId == BattleStaticVar.mainBattle._0024UwA())
 		{
 			m_actorId = _1;
 		}
@@ -153,7 +153,7 @@ public class BattleBossBasicInfoUICtrl : UIControllerBase
 		m_levelText.text = _1.Level.ToString();
 		m_bloodBar.value = (float)_1.Hp * 1f / (float)_1.MaxHp;
 		m_bloodText.text = $"{_1.Hp}/{_1.MaxHp}";
-		m_shieldBar.SetActiveSafely(_1._0024ntb());
+		m_shieldBar.SetActiveSafely(_1._0024Rtb());
 		m_shieldBar.value = ((_1.MaxShield == 0) ? 0f : ((float)_1.Shield * 1f / (float)_1.MaxShield));
 		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, _1.Shield, _1.ShieldLifeTime);
 		m_shieldTextValue.text = $"{_1.Shield}/{_1.MaxShield}";

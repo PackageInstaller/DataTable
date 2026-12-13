@@ -31,8 +31,8 @@ public abstract class UnchartedGroupItemInfo
 	{
 		isOpened = _1?.Contains(id) ?? false;
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		isUnlocked = projectUPlayerContext.GamePlayer._0024fSD(secretsType, id);
-		isCompleted = projectUPlayerContext.GamePlayer._0024hSD(secretsType, id);
+		isUnlocked = projectUPlayerContext.GamePlayer._0024WXD(secretsType, id);
+		isCompleted = projectUPlayerContext.GamePlayer._0024YXD(secretsType, id);
 	}
 
 	public static int SortByLevel(UnchartedGroupItemInfo _1, UnchartedGroupItemInfo _1)

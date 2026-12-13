@@ -68,7 +68,7 @@ public class BattlePassLevelUpUITask(string _1) : UITask(_1)
 		switch (_2)
 		{
 		case 3001:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattlePassBagFullTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassBagFullTip));
 			return;
 		default:
 			CommonUtility.ShowErrorCodeStringInfo(_2);

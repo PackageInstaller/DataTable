@@ -13,7 +13,7 @@ public class BattleFinishedNetTask : NetWorkTaskBase
 
 	protected override void OnReLoginSuccess()
 	{
-		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024gfd() != BattleType.BattleType_None)
+		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024iJd() != BattleType.BattleType_None)
 		{
 			base.OnReLoginSuccess();
 			return;

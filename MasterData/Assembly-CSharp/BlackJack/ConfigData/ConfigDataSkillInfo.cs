@@ -1459,7 +1459,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string SkillTypeDesc => ConfigDataUtils._0024kGb(SkillTypeDescStrKey);
+	public string SkillTypeDesc => ConfigDataUtils._0024MGb(SkillTypeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -1474,7 +1474,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string AnotherNameStrKey
@@ -1489,7 +1489,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string AnotherName => ConfigDataUtils._0024kGb(AnotherNameStrKey);
+	public string AnotherName => ConfigDataUtils._0024MGb(AnotherNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillDescStrKey
@@ -1504,7 +1504,7 @@ public sealed class ConfigDataSkillInfo : IMessage<ConfigDataSkillInfo>, IMessag
 		}
 	}
 
-	public string SkillDesc => ConfigDataUtils._0024kGb(SkillDescStrKey);
+	public string SkillDesc => ConfigDataUtils._0024MGb(SkillDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSkillInfo()

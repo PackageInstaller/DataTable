@@ -84,7 +84,7 @@ public class FaBaoSoulUIController : UIControllerBase
 
 	private void InitGroup()
 	{
-		GameObject gameObject = UIUtility.FindChildGameObject(m_groupDummy, m_faBaoActor._0024AKd().GroupDummy);
+		GameObject gameObject = UIUtility.FindChildGameObject(m_groupDummy, m_faBaoActor._0024Dpd().GroupDummy);
 		GameObject gameObject2 = m_group1;
 		if (gameObject != null)
 		{
@@ -103,7 +103,7 @@ public class FaBaoSoulUIController : UIControllerBase
 		Transform parent = m_dummyArr.get_Item(0).transform;
 		m_skillIconCtrl.transform.SetParent(parent);
 		m_skillIconCtrl.transform.localPosition = Vector3.zero;
-		GameObject gameObject3 = UIUtility.FindChildGameObject(m_lineGroupDummy, m_faBaoActor._0024AKd().LineDummy);
+		GameObject gameObject3 = UIUtility.FindChildGameObject(m_lineGroupDummy, m_faBaoActor._0024Dpd().LineDummy);
 		GameObject gameObject4 = m_lineGroup1;
 		if (gameObject != null)
 		{
@@ -117,7 +117,7 @@ public class FaBaoSoulUIController : UIControllerBase
 	{
 		m_bigPool.Deactive();
 		m_littlePool.Deactive();
-		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024AKd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024Dpd();
 		int num = m_dummyArr.Count - 1;
 		for (int i = 0; i < num; i++)
 		{
@@ -146,8 +146,8 @@ public class FaBaoSoulUIController : UIControllerBase
 
 	private void OnFaBaoIcnClick(ConfigDataFaBaoInfo _1)
 	{
-		FaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024GnD(_1.ID) as FaBaoActor;
-		int num = faBaoActor?._0024VjC() ?? 1;
+		FaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024WsD(_1.ID) as FaBaoActor;
+		int num = faBaoActor?._0024sNC() ?? 1;
 		ConfigDataFaBaoLevelInfo levelInfo = _1.GetLevelInfo(num);
 		if (levelInfo == null)
 		{

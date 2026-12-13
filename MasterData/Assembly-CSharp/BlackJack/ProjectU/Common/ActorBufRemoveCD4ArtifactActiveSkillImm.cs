@@ -10,39 +10,39 @@ public class ActorBufRemoveCD4ArtifactActiveSkillImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		BattleTeamBase battleTeamBase = m_owner._0024KbC();
-		int num = battleTeamBase._0024UPC();
-		int num2 = _0024kr();
+		BattleTeamBase battleTeamBase = m_owner._0024GFC();
+		int num = battleTeamBase._0024suC();
+		int num2 = _0024Jr();
 		if (num2 == 3)
 		{
-			battleTeamBase._0024PiA(num - _0024jr());
+			battleTeamBase._0024miA(num - _0024Ir());
 			return;
 		}
 		List<ActorSkillBase> list = null;
-		foreach (ActorSkillBase item in battleTeamBase._0024yPC())
+		foreach (ActorSkillBase item in battleTeamBase._0024VuC())
 		{
-			if (!item._0024SCA(_0024Jr()))
+			if (!item._0024qCA(_0024jr()))
 			{
 				continue;
 			}
 			switch (num2)
 			{
 			case 0:
-				if (item._0024BoC() <= 0)
+				if (item._0024YsC() <= 0)
 				{
 					continue;
 				}
 				break;
 			case 1:
-				if (!item._0024ZNC())
+				if (!item._0024WsC())
 				{
 					continue;
 				}
 				break;
 			case 2:
-				if (item._0024BoC() > 0)
+				if (item._0024YsC() > 0)
 				{
 					continue;
 				}
@@ -58,24 +58,24 @@ public class ActorBufRemoveCD4ArtifactActiveSkillImm : ActorBufTriggerable
 		{
 			if (num <= 0)
 			{
-				DebugUtility._0024Odb("Buf id:{0} OnTriggerAction, no validSkills", _0024wK());
+				DebugUtility._0024qdb("Buf id:{0} OnTriggerAction, no validSkills", _0024wK());
 			}
 			else
 			{
-				battleTeamBase._0024PiA(num - _0024jr());
+				battleTeamBase._0024miA(num - _0024Ir());
 			}
 			return;
 		}
-		int num3 = _0024Kr();
+		int num3 = _0024kr();
 		if (num3 > 0 && list.Count > num3)
 		{
-			int sortType = _0024lr();
+			int sortType = _0024Kr();
 			if (sortType == 1 || sortType == 2)
 			{
 				list.Sort((ActorSkillBase actorSkillBase, ActorSkillBase actorSkillBase2) =>
 				{
-					int num4 = actorSkillBase._0024hCA();
-					int num5 = actorSkillBase2._0024hCA();
+					int num4 = actorSkillBase._0024ECA();
+					int num5 = actorSkillBase2._0024ECA();
 					return (sortType == 1) ? (num4 - num5) : (num5 - num4);
 				});
 			}
@@ -86,38 +86,38 @@ public class ActorBufRemoveCD4ArtifactActiveSkillImm : ActorBufTriggerable
 			{
 				break;
 			}
-			item2._0024CoC(_0024jr());
+			item2._0024ZsC(_0024Ir());
 			num3--;
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	private int _0024jr()
+	private int _0024Ir()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private SkillGroup _0024Jr()
+	private SkillGroup _0024jr()
 	{
 		return (SkillGroup)m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024kr()
+	private int _0024Jr()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private int _0024Kr()
+	private int _0024kr()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private int _0024lr()
+	private int _0024Kr()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

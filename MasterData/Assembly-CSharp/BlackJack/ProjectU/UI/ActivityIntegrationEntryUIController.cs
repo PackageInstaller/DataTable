@@ -96,12 +96,12 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 		m_mainJumpBtn.AddClickListener(OnMainGotoBtnClick);
 		m_gamePlotEntryBtn.AddClickListener(OnGamePlotEntryBtnClick);
-		Singleton<RedPointSystem>.Instance._0024lpb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
+		Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
 	}
 
 	public override void Clear()
 	{
-		Singleton<RedPointSystem>.Instance._0024Kpb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
+		Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
 		base.Clear();
 	}
 
@@ -125,7 +125,7 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 			else
 			{
 				m_activityTime.SetActiveSafely(_1: true);
-				string timeStr = OperateActivityUIUtil.GetTimeStr(m_entryActivity._0024FCe(), m_entryActivity._0024gCe());
+				string timeStr = OperateActivityUIUtil.GetTimeStr(m_entryActivity._0024RIe(), m_entryActivity._0024sIe());
 				m_activityTime.SetTextSafely(timeStr);
 			}
 			if (m_bottomJumpBtnRoot != null)
@@ -138,8 +138,8 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 						JumpInfo jumpInfo = m_jumpConf.BottomJump.get_Item(i);
 						ButtonEx buttonEx = m_bottomJumpBtns.get_Item(i);
 						RedPointComponent component = buttonEx.gameObject.GetComponent<RedPointComponent>();
-						component?._0024Dpb(0, jumpInfo.JumpId);
-						component?._0024cpb();
+						component?._0024hpb(0, jumpInfo.JumpId);
+						component?._0024Fpb();
 						if (!UpdateJumpActivityTime(jumpInfo, buttonEx, m_entryActivity) && (object)component != null)
 						{
 							component.mRedpoint.SetActiveSafely(_1: false);
@@ -152,13 +152,13 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 		m_gamePlotEntryIcon.SetActiveSafely(_1: false);
 		m_gamePlotReward.SetActiveSafely(_1: false);
 		UpdatePreBattleInfo(_1);
-		m_gamePlotEntryRed?._0024cpb();
+		m_gamePlotEntryRed?._0024Fpb();
 		m_shopRedPoint.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGoodByStoreId(m_jumpConf.StoreID));
-		bool flag = ArenaHelper._0024JDb();
+		bool flag = ArenaHelper._0024lDb();
 		m_shiLunButton.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_shiLunRedMark.SetActiveSafely(ArenaHelper._0024KDb(GameStaticVar.gamePlayer._0024KBD()));
+			m_shiLunRedMark.SetActiveSafely(ArenaHelper._0024mDb(GameStaticVar.gamePlayer._0024jGD()));
 		}
 	}
 
@@ -195,7 +195,7 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 			{
 				return true;
 			}
-			if (_1._0024gCe() < GameStaticVar.playerContext.GetCurrServerTime())
+			if (_1._0024sIe() < GameStaticVar.playerContext.GetCurrServerTime())
 			{
 				return true;
 			}
@@ -209,7 +209,7 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 			{
 				return true;
 			}
-			if (_1._0024gCe() > _3)
+			if (_1._0024sIe() > _3)
 			{
 				TimeSpan timeSpan = _3 - GameStaticVar.playerContext.GetCurrServerTime();
 				string arg;

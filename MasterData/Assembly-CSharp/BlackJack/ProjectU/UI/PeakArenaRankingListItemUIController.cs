@@ -90,7 +90,7 @@ public class PeakArenaRankingListItemUIController : UIControllerBase
 			if (!_1)
 			{
 				m_numState.SetToUIStateExtra("Num");
-				m_txtNum.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotInRank);
+				m_txtNum.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank);
 			}
 			else
 			{

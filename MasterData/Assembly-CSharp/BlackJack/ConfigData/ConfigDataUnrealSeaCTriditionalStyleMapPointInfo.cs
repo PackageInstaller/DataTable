@@ -128,7 +128,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 		}
 	}
 
-	public string MapPointName => ConfigDataUtils._0024kGb(MapPointNameStrKey);
+	public string MapPointName => ConfigDataUtils._0024MGb(MapPointNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string GroupNameStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 		}
 	}
 
-	public string GroupName => ConfigDataUtils._0024kGb(GroupNameStrKey);
+	public string GroupName => ConfigDataUtils._0024MGb(GroupNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaCTriditionalStyleMapPointInfo()

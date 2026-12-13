@@ -215,7 +215,7 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		{
 			DateTime levelUnlockDateTime = CrosswordUtil.GetLevelUnlockDateTime(_1);
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTimeInfo), UIUtility.TimeSpanToString(levelUnlockDateTime - currServerTime)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo), UIUtility.TimeSpanToString(levelUnlockDateTime - currServerTime)));
 			return;
 		}
 		m_selectedLevelId = _1;
@@ -228,7 +228,7 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		}
 		PlayUIProcess(m_detailPanelCtrl.GetShowOrCloseUIProcess(_1: true));
 		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_Crossword, 0, out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Crossword, 0, out _2);
 		if (_2 == null)
 		{
 			_2 = new List<int>();
@@ -237,8 +237,8 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		{
 			_2.Add(_1);
 		}
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_Crossword, 0);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_Crossword, 0, _2);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Crossword, 0);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Crossword, 0, _2);
 	}
 
 	private void OnBattleButtonClick(UIControllerBase _1)
@@ -290,8 +290,8 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 
 	private void OnBattleStart(int _1, int _1)
 	{
-		int[] array = GameStaticVar.gamePlayer._0024hfd();
+		int[] array = GameStaticVar.gamePlayer._0024jJd();
 		array[1] = ((WorldMapTask.Instance() == null && CampMapTask.Instance == null) ? 1 : 0);
-		GameStaticVar.gamePlayer._0024Hfd(BattleType.BattleType_Crossword, array);
+		GameStaticVar.gamePlayer._0024JJd(BattleType.BattleType_Crossword, array);
 	}
 }

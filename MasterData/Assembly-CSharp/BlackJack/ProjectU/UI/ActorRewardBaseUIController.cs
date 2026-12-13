@@ -42,13 +42,13 @@ public class ActorRewardBaseUIController : UIControllerBase
 
 	public void SetInfo(BattleResultDataCollection.ActorResultInfo _1)
 	{
-		IStaticActor staticActor = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ahD(_1.id);
+		IStaticActor staticActor = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024qmD(_1.id);
 		SetIconImage(_1.id);
 		SetLevelText(_1.preLevel);
 		int maxLevel = GetMaxLevel();
 		if (expCtrl != null)
 		{
-			expCtrl.Ready(_1.preLevel, _1.preExp, staticActor._0024fbC(), staticActor._0024bGd(), maxLevel);
+			expCtrl.Ready(_1.preLevel, _1.preExp, staticActor._0024bFC(), staticActor._0024Dld(), maxLevel);
 		}
 		bool flag = _1.preLevel == maxLevel;
 		m_needPlay = !flag;

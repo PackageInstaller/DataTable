@@ -133,7 +133,7 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 			Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.Timeline, _1: true);
 			if (m_playableDirector != null)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.UnityTimelineEnd);
+				Singleton<EventManager>.Instance._0024vNb(EventID.UnityTimelineEnd);
 				m_playableDirector.Stop();
 				m_playableDirector = null;
 			}
@@ -260,7 +260,7 @@ public class TimelineManager : MonoSingleton<TimelineManager>
 		}
 		m_playableDirector.extrapolationMode = _1;
 		PretreatmentTimeline(m_playableDirector);
-		Singleton<EventManager>.Instance._0024RNb(EventID.UnityTimelineBegin);
+		Singleton<EventManager>.Instance._0024vNb(EventID.UnityTimelineBegin);
 		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.Timeline, _1: false);
 		m_durationTime = m_playableDirector.duration;
 		m_playableDirector.Play();

@@ -10,10 +10,10 @@ public sealed class AbyssReappearDataSection : AbyssReappearDataSectionBase, ICl
 	{
 		ClearInitedData();
 		AbyssReappearDataSectionNtf abyssReappearDataSectionNtf = _1 as AbyssReappearDataSectionNtf;
-		_0024jcb((ushort)abyssReappearDataSectionNtf.Version, (ushort)abyssReappearDataSectionNtf.Version);
+		_0024Kcb((ushort)abyssReappearDataSectionNtf.Version, (ushort)abyssReappearDataSectionNtf.Version);
 		foreach (ProAbyssReappearLevelInfo levelInfo in abyssReappearDataSectionNtf.LevelInfos)
 		{
-			AbyssReappearLevelInfo abyssReappearLevelInfo = PBTransformer._0024Svb(levelInfo);
+			AbyssReappearLevelInfo abyssReappearLevelInfo = PBTransformer._0024xvb(levelInfo);
 			m_recordLevelInfoDict.Add(abyssReappearLevelInfo.LevelId, abyssReappearLevelInfo);
 		}
 	}

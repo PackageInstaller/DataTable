@@ -68,7 +68,7 @@ public class BagFullTipUIController : UIControllerBase
 		{
 		case BagType.BagType_Soul:
 		{
-			int num = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count((SoulItemInfo soulItemInfo) => soulItemInfo.PreDiscard);
+			int num = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count((SoulItemInfo soulItemInfo) => soulItemInfo.PreDiscard);
 			if (num > 0)
 			{
 				GoToType = 1;

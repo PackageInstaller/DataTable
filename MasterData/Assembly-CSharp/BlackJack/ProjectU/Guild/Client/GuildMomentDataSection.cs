@@ -12,8 +12,8 @@ public class GuildMomentDataSection : GuildMomentDataSectionBase, IGuildDataSect
 		ProGuildMomentDSInfo proGuildMomentDSInfo = _1 as ProGuildMomentDSInfo;
 		foreach (ProGuildMomentInfo momentInfo in proGuildMomentDSInfo.MomentInfos)
 		{
-			m_momentInfos.Add(PBTransformer._0024DAB(momentInfo));
+			m_momentInfos.Add(PBTransformer._0024jAB(momentInfo));
 		}
-		_0024jcb((ushort)proGuildMomentDSInfo.Version, (ushort)proGuildMomentDSInfo.Version);
+		_0024Kcb((ushort)proGuildMomentDSInfo.Version, (ushort)proGuildMomentDSInfo.Version);
 	}
 }

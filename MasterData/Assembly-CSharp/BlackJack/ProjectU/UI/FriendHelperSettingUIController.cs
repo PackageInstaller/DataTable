@@ -62,10 +62,10 @@ public class FriendHelperSettingUIController : UIControllerBase
 	private void ShowCharList()
 	{
 		m_charList.Clear();
-		List<int> list = GameStaticVar.gamePlayer._0024gpD();
-		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024AhD())
+		List<int> list = GameStaticVar.gamePlayer._0024wuD();
+		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024QmD())
 		{
-			if (!list.Contains(item2._0024QeC()) && item2._0024fbC() > 1)
+			if (!list.Contains(item2._0024MIC()) && item2._0024bFC() > 1)
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_charList.Add(item);

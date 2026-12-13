@@ -149,7 +149,7 @@ public class TeamSelectUITask : UITask
 		{
 			projectUPlayerContext.EventOnPlayerAutoMatchTeamSuccessNtf += OnPlayerAutoMatchTeamSuccess;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
+		Singleton<EventManager>.Instance._0024qNb(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
 	}
 
 	private void UnregisterListener()
@@ -158,7 +158,7 @@ public class TeamSelectUITask : UITask
 		{
 			projectUPlayerContext.EventOnPlayerAutoMatchTeamSuccessNtf -= OnPlayerAutoMatchTeamSuccess;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
+		Singleton<EventManager>.Instance._0024SNb(EventID.TeamSelect_AutoMatchCanceled, OnAutoMatchCanceled);
 	}
 
 	protected override void UpdateView()
@@ -251,7 +251,7 @@ public class TeamSelectUITask : UITask
 		{
 			if (netTask.Result == 0 || netTask.Result == 6002)
 			{
-				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024zXd();
+				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024jCD();
 				if (sectionTeam != null)
 				{
 					TeamReadyUITask.StartTask(m_currIntent, sectionTeam);
@@ -371,7 +371,7 @@ public class TeamSelectUITask : UITask
 		{
 			if (netTask.Result == 0 || netTask.Result == 6002)
 			{
-				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024zXd();
+				ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024jCD();
 				if (sectionTeam != null)
 				{
 					TeamReadyUITask.StartTask(m_currIntent, sectionTeam);
@@ -405,7 +405,7 @@ public class TeamSelectUITask : UITask
 				{
 					item.players[j].isEmpty = true;
 				}
-				IEnumerator<ISectionTeamMember> enumerator = sectionTeam._0024Zdd().GetEnumerator();
+				IEnumerator<ISectionTeamMember> enumerator = sectionTeam._0024Bid().GetEnumerator();
 				while (enumerator.MoveNext())
 				{
 					ISectionTeamMember current = enumerator.Current;

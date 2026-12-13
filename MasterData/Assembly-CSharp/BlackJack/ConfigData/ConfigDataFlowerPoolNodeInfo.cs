@@ -182,7 +182,7 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -197,7 +197,7 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NodeUnlockCondDescStrKey
@@ -212,7 +212,7 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 	}
 
-	public string NodeUnlockCondDesc => ConfigDataUtils._0024kGb(NodeUnlockCondDescStrKey);
+	public string NodeUnlockCondDesc => ConfigDataUtils._0024MGb(NodeUnlockCondDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFlowerPoolNodeInfo()

@@ -69,7 +69,7 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 	private void InitDataFromUIIntent(UIIntent _1)
 	{
 		_ = _1 is UIIntentCustom;
-		m_entryId = GameStaticVar.gamePlayer._0024mGD();
+		m_entryId = GameStaticVar.gamePlayer._0024KLD();
 	}
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
@@ -139,7 +139,7 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 			m_mainCtrl.EventOnBackRankClick += OnBackRankListBtnClick;
 			m_mainCtrl.EventOnRankListTypeBtnClick += OnRankListBtnClick;
 		}
-		m_entryId = GameStaticVar.gamePlayer._0024mGD();
+		m_entryId = GameStaticVar.gamePlayer._0024KLD();
 	}
 
 	protected override void UpdateView()
@@ -181,8 +181,8 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 		if (_1 > CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin)
 		{
 			m_rankType = _1;
-			int num = CelebrityStoryBattleCompletedInfo._0024IFb(m_entryId, (int)m_rankType);
-			RankingListHelper._0024vkb(RankingListType.RankingListType_CelebrityStoryScore, num);
+			int num = CelebrityStoryBattleCompletedInfo._0024kFb(m_entryId, (int)m_rankType);
+			RankingListHelper._0024Ykb(RankingListType.RankingListType_CelebrityStoryScore, num);
 			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_CelebrityStoryScore, num, OnRankTaskReturn);
 		}
 	}
@@ -194,9 +194,9 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 			Debug.LogError("OnRankListBtnClick OnRankTaskReturn Error");
 			return;
 		}
-		int num = CelebrityStoryBattleCompletedInfo._0024IFb(m_entryId, (int)m_rankType);
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_CelebrityStoryScore, num);
-		m_playerInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		int num = CelebrityStoryBattleCompletedInfo._0024kFb(m_entryId, (int)m_rankType);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CelebrityStoryScore, num);
+		m_playerInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (m_playerInfo == null || m_playerInfo.PlayerList == null || m_playerInfo.PlayerList.Count == 0)
 		{
 			Debug.LogWarning("m_playerInfo PlayerList Null");

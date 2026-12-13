@@ -10,20 +10,20 @@ public sealed class ActivityCampDataSection : ActivityCampDataSectionBase, IClie
 	{
 		ClearInitedData();
 		ActivityCampDataSectionNtf activityCampDataSectionNtf = _1 as ActivityCampDataSectionNtf;
-		_0024jcb((ushort)activityCampDataSectionNtf.Version, (ushort)activityCampDataSectionNtf.Version);
+		_0024Kcb((ushort)activityCampDataSectionNtf.Version, (ushort)activityCampDataSectionNtf.Version);
 		foreach (ProDictionary timelineId2PlayTime in activityCampDataSectionNtf.TimelineId2PlayTimes)
 		{
 			m_timelineId2PlayTimes.set_Item(timelineId2PlayTime.Key, timelineId2PlayTime.Value);
 		}
 		foreach (ProActivityOperationInfo operationInfo in activityCampDataSectionNtf.OperationInfos)
 		{
-			m_operationInCampInfos.set_Item(operationInfo.OperationId, PBTransformer._0024AVb(operationInfo));
+			m_operationInCampInfos.set_Item(operationInfo.OperationId, PBTransformer._0024fVb(operationInfo));
 		}
 		foreach (ProActivityCampInfo campInfo in activityCampDataSectionNtf.CampInfos)
 		{
-			m_campInfos.set_Item(campInfo.Id, PBTransformer._0024Zvb(campInfo));
+			m_campInfos.set_Item(campInfo.Id, PBTransformer._0024eVb(campInfo));
 		}
 		m_rewardReceivedCollection.AddRange(activityCampDataSectionNtf.RewardReceivedCollection);
-		_0024cqc();
+		_0024xuc();
 	}
 }

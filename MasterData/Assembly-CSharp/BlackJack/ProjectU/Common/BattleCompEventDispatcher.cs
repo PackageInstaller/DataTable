@@ -10,7 +10,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 
 	protected BattleCompFormationSetupBase m_compFormationSetup;
 
-	private BattleCompProcessQueue _0024dU;
+	private BattleCompProcessQueue _0024GU;
 
 	protected BattleCompFightBase m_compFight;
 
@@ -34,42 +34,42 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 
 	protected BattleCompSouShenCardGroup m_compCardGroup;
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		_0024dU = m_owner._0024oyC() as BattleCompProcessQueue;
-		m_compFormationSetup = m_owner._0024PyC() as BattleCompFormationSetupBase;
-		m_compFight = m_owner._0024RyC() as BattleCompFightBase;
-		m_compCutscene = m_owner._0024qyC() as BattleCompCutscene;
-		m_compReferee = m_owner._0024SyC() as BattleCompReferee;
-		m_compController = m_owner._0024NyC() as BattleCompController;
-		m_compSceneActionHandler = m_owner._0024TyC() as BattleCompSceneActionHandler;
-		m_compAssist = m_owner._0024yyC() as BattleCompAssist;
-		m_compTeamVote = m_owner._0024YyC() as BattleCompTeamVote;
-		m_compBanPick = m_owner._0024zyC() as BattleCompBanPick;
-		m_compPVPLobbyBanPick = m_owner._0024zyC() as BattleCompPVPLobbyBanPick;
-		m_compCardGroup = m_owner._0024ZyC() as BattleCompSouShenCardGroup;
+		_0024GU = m_owner._0024qCd() as BattleCompProcessQueue;
+		m_compFormationSetup = m_owner._0024RCd() as BattleCompFormationSetupBase;
+		m_compFight = m_owner._0024TCd() as BattleCompFightBase;
+		m_compCutscene = m_owner._0024sCd() as BattleCompCutscene;
+		m_compReferee = m_owner._0024UCd() as BattleCompReferee;
+		m_compController = m_owner._0024PCd() as BattleCompController;
+		m_compSceneActionHandler = m_owner._0024VCd() as BattleCompSceneActionHandler;
+		m_compAssist = m_owner._0024add() as BattleCompAssist;
+		m_compTeamVote = m_owner._0024Add() as BattleCompTeamVote;
+		m_compBanPick = m_owner._0024bdd() as BattleCompBanPick;
+		m_compPVPLobbyBanPick = m_owner._0024bdd() as BattleCompPVPLobbyBanPick;
+		m_compCardGroup = m_owner._0024Bdd() as BattleCompSouShenCardGroup;
 		return true;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		_0024AuA();
-		_0024huA();
-		_0024QuA();
-		_0024AUA();
+		_0024cuA();
+		_0024IuA();
+		_0024suA();
 		_0024cUA();
-		_0024dUA();
-		_0024jUA();
-		_0024eUA();
-		_0024lUA();
+		_0024DUA();
+		_0024EUA();
+		_0024KUA();
+		_0024FUA();
+		_0024MUA();
 		if (m_compReplay != null)
 		{
 			m_compReplay.EventOnSkipReplayEnd += () =>
@@ -83,197 +83,197 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		return true;
 	}
 
-	public void _0024ZwC(Action<Battle4CutScene> _1)
+	public void _0024Bbd(Action<Battle4CutScene> _1)
 	{
 		m_compBasicCtx.EventOnPreCutsceneStart += _1;
 	}
 
-	public void _0024aWC(Action<Battle4CutScene> _1)
+	public void _0024cbd(Action<Battle4CutScene> _1)
 	{
 		m_compBasicCtx.EventOnPreCutsceneStart -= _1;
 	}
 
-	public void _0024AWC(Action _1)
+	public void _0024Cbd(Action _1)
 	{
 		m_compBasicCtx.EventOnPreCutsceneEnd += _1;
 	}
 
-	public void _0024bWC(Action _1)
+	public void _0024dbd(Action _1)
 	{
 		m_compBasicCtx.EventOnPreCutsceneEnd -= _1;
 	}
 
-	public void _0024BWC(Action<Battle4CutScene> _1)
+	public void _0024Dbd(Action<Battle4CutScene> _1)
 	{
 		m_compBasicCtx.EventOnPostCutsceneStart += _1;
 	}
 
-	public void _0024cWC(Action<Battle4CutScene> _1)
+	public void _0024ebd(Action<Battle4CutScene> _1)
 	{
 		m_compBasicCtx.EventOnPostCutsceneStart -= _1;
 	}
 
-	public void _0024CWC(Action _1)
+	public void _0024Ebd(Action _1)
 	{
 		m_compBasicCtx.EventOnPostCutsceneEnd += _1;
 	}
 
-	public void _0024dWC(Action _1)
+	public void _0024fbd(Action _1)
 	{
 		m_compBasicCtx.EventOnPostCutsceneEnd -= _1;
 	}
 
-	public void _0024DWC(Action<BattleRecord> _1)
+	public void _0024Fbd(Action<BattleRecord> _1)
 	{
 		m_compBasicCtx.EventOnBattleFinalize += _1;
 	}
 
-	public void _0024eWC(Action<BattleRecord> _1)
+	public void _0024gbd(Action<BattleRecord> _1)
 	{
 		m_compBasicCtx.EventOnBattleFinalize -= _1;
 	}
 
-	public void _0024EWC(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
+	public void _0024Gbd(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
 	{
 		m_compFormationSetup.EventOnFormationSetupStart += _1;
 	}
 
-	public void _0024fWC(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
+	public void _0024hbd(Action<List<BattleCompFormationSetupBase.PlayerAndTeam>> _1)
 	{
 		m_compFormationSetup.EventOnFormationSetupStart -= _1;
 	}
 
-	public void _0024FWC(Action<BattleTeamPlayer> _1)
+	public void _0024Hbd(Action<BattleTeamPlayer> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationSetupStart += _1;
 	}
 
-	public void _0024gWC(Action<BattleTeamPlayer> _1)
+	public void _0024ibd(Action<BattleTeamPlayer> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationSetupStart -= _1;
 	}
 
-	public void _0024GWC(Action _1)
+	public void _0024Ibd(Action _1)
 	{
 		m_compReplay.EventOnSkipReplayEnd += _1;
 	}
 
-	public void _0024hWC(Action _1)
+	public void _0024jbd(Action _1)
 	{
 		m_compReplay.EventOnSkipReplayEnd -= _1;
 	}
 
-	public void _0024HWC(Action<BattleActorBase, Grid2D> _1)
+	public void _0024Jbd(Action<BattleActorBase, Grid2D> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationSetup += _1;
 	}
 
-	public void _0024iWC(Action<BattleActorBase, Grid2D> _1)
+	public void _0024kbd(Action<BattleActorBase, Grid2D> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationSetup -= _1;
 	}
 
-	public void _0024IWC(Action<BattleActorFaBao> _1)
+	public void _0024Kbd(Action<BattleActorFaBao> _1)
 	{
 		m_compFormationSetup.EventOnFaBaoActorFormationSetup += _1;
 	}
 
-	public void _0024jWC(Action<BattleActorFaBao> _1)
+	public void _0024lbd(Action<BattleActorFaBao> _1)
 	{
 		m_compFormationSetup.EventOnFaBaoActorFormationSetup -= _1;
 	}
 
-	public void _0024JWC(Action<BattleActorFaBao> _1)
+	public void _0024Lbd(Action<BattleActorFaBao> _1)
 	{
 		m_compFormationSetup.EventOnFaBaoActorFormationRemove += _1;
 	}
 
-	public void _0024kWC(Action<BattleActorFaBao> _1)
+	public void _0024mbd(Action<BattleActorFaBao> _1)
 	{
 		m_compFormationSetup.EventOnFaBaoActorFormationRemove -= _1;
 	}
 
-	public void _0024KWC(Action<ControllerId, bool> _1)
+	public void _0024Mbd(Action<ControllerId, bool> _1)
 	{
 		m_compReferee.EventOnControllerGiveUp += _1;
 	}
 
-	public void _0024lWC(Action<ControllerId, bool> _1)
+	public void _0024nbd(Action<ControllerId, bool> _1)
 	{
 		m_compReferee.EventOnControllerGiveUp -= _1;
 	}
 
-	public void _0024LWC(Action<ControllerId> _1)
+	public void _0024Nbd(Action<ControllerId> _1)
 	{
 		m_compTeamVote.EventOnStartTeamQuitVote += _1;
 	}
 
-	public void _0024mWC(Action<ControllerId> _1)
+	public void _0024obd(Action<ControllerId> _1)
 	{
 		m_compTeamVote.EventOnStartTeamQuitVote -= _1;
 	}
 
-	public void _0024MWC(Action<ControllerId, TeamVoteStatus> _1)
+	public void _0024Obd(Action<ControllerId, TeamVoteStatus> _1)
 	{
 		m_compTeamVote.EventOnJoinTeamQuitVote += _1;
 	}
 
-	public void _0024nWC(Action<ControllerId, TeamVoteStatus> _1)
+	public void _0024pbd(Action<ControllerId, TeamVoteStatus> _1)
 	{
 		m_compTeamVote.EventOnJoinTeamQuitVote -= _1;
 	}
 
-	public void _0024NWC(Action<bool, TeamQuitVoteInfo> _1)
+	public void _0024Pbd(Action<bool, TeamQuitVoteInfo> _1)
 	{
 		m_compTeamVote.EventOnNotifyTeamQuitVoteResult += _1;
 	}
 
-	public void _0024oWC(Action<bool, TeamQuitVoteInfo> _1)
+	public void _0024qbd(Action<bool, TeamQuitVoteInfo> _1)
 	{
 		m_compTeamVote.EventOnNotifyTeamQuitVoteResult -= _1;
 	}
 
-	public void _0024OWC(Action<TeamQuitVoteInfo> _1)
+	public void _0024Qbd(Action<TeamQuitVoteInfo> _1)
 	{
 		m_compTeamVote.EventOnTeamQuitVoteTimeout += _1;
 	}
 
-	public void _0024pWC(Action<TeamQuitVoteInfo> _1)
+	public void _0024rbd(Action<TeamQuitVoteInfo> _1)
 	{
 		m_compTeamVote.EventOnTeamQuitVoteTimeout -= _1;
 	}
 
-	public void _0024PWC(Action<ControllerId, GiveUpType> _1)
+	public void _0024Rbd(Action<ControllerId, GiveUpType> _1)
 	{
 		m_compReferee.EventOnRaiseControllerGiveUp += _1;
 	}
 
-	public void _0024qWC(Action<ControllerId, GiveUpType> _1)
+	public void _0024sbd(Action<ControllerId, GiveUpType> _1)
 	{
 		m_compReferee.EventOnRaiseControllerGiveUp -= _1;
 	}
 
-	public void _0024QWC(Action _1)
+	public void _0024Sbd(Action _1)
 	{
 		m_compFight.EventOnBattleCancel += _1;
 	}
 
-	public void _0024rWC(Action _1)
+	public void _0024tbd(Action _1)
 	{
 		m_compFight.EventOnBattleCancel -= _1;
 	}
 
-	public void _0024RWC(Action<ControllerId> _1)
+	public void _0024Tbd(Action<ControllerId> _1)
 	{
 		m_compFormationSetup.EventOnRaiseControllerGetReady += _1;
 	}
 
-	public void _0024sWC(Action<ControllerId> _1)
+	public void _0024ubd(Action<ControllerId> _1)
 	{
 		m_compFormationSetup.EventOnRaiseControllerGetReady -= _1;
 	}
 
-	public void _0024SWC(Action _1)
+	public void _0024Ubd(Action _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -285,7 +285,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024tWC(Action _1)
+	public void _0024vbd(Action _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -297,7 +297,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024TWC(Action<ControllerId, bool> _1)
+	public void _0024Vbd(Action<ControllerId, bool> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -309,7 +309,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024uWC(Action<ControllerId, bool> _1)
+	public void _0024wbd(Action<ControllerId, bool> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -321,7 +321,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024UWC(Action<ControllerId> _1)
+	public void _0024Wbd(Action<ControllerId> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -329,7 +329,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024vWC(Action<ControllerId> _1)
+	public void _0024xbd(Action<ControllerId> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -337,7 +337,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024VWC(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
+	public void _0024Xbd(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -345,7 +345,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024wWC(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
+	public void _0024ybd(Action<ControllerId, BattleType, List<CharInstanceInfo>, List<CharInstanceInfo>> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -353,7 +353,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024WWC(Action<long, uint> _1)
+	public void _0024Ybd(Action<long, uint> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -365,7 +365,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024xWC(Action<long, uint> _1)
+	public void _0024zbd(Action<long, uint> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -377,7 +377,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024XWC(Action<ControllerId, long> _1)
+	public void _0024Zbd(Action<ControllerId, long> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -389,7 +389,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024yWC(Action<ControllerId, long> _1)
+	public void _0024aBd(Action<ControllerId, long> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -401,7 +401,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024YWC(Action<ControllerId> _1)
+	public void _0024ABd(Action<ControllerId> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -413,7 +413,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024zWC(Action<ControllerId> _1)
+	public void _0024bBd(Action<ControllerId> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -425,7 +425,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024ZWC(Action _1)
+	public void _0024BBd(Action _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -437,7 +437,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024axC(Action _1)
+	public void _0024cBd(Action _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -449,7 +449,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024AxC(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
+	public void _0024CBd(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -461,7 +461,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024bxC(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
+	public void _0024dBd(Action<ControllerId, List<int>, List<CharInstanceInfo>> _1)
 	{
 		if (m_compBanPick != null)
 		{
@@ -473,7 +473,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024BxC(Func<ControllerId, BattleSouShenCard, bool> _1)
+	public void _0024DBd(Func<ControllerId, BattleSouShenCard, bool> _1)
 	{
 		if (m_compFight is BattleCompFight4SouShenCard battleCompFight4SouShenCard)
 		{
@@ -481,7 +481,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024cxC(Func<ControllerId, BattleSouShenCard, bool> _1)
+	public void _0024eBd(Func<ControllerId, BattleSouShenCard, bool> _1)
 	{
 		if (m_compFight is BattleCompFight4SouShenCard battleCompFight4SouShenCard)
 		{
@@ -489,223 +489,223 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024VTA(Action<BattleActorBase, Grid2D> _1)
+	public void _0024xTA(Action<BattleActorBase, Grid2D> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationMove += _1;
 	}
 
-	public void _0024wTA(Action<BattleActorBase, Grid2D> _1)
+	public void _0024XTA(Action<BattleActorBase, Grid2D> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationMove -= _1;
 	}
 
-	public void _0024WTA(Action<BattleActorBase, BattleActorBase, Grid2D, Grid2D> _1)
+	public void _0024yTA(Action<BattleActorBase, BattleActorBase, Grid2D, Grid2D> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationExchangePose += _1;
 	}
 
-	public void _0024xTA(Action<BattleActorBase, BattleActorBase, Grid2D, Grid2D> _1)
+	public void _0024YTA(Action<BattleActorBase, BattleActorBase, Grid2D, Grid2D> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationExchangePose -= _1;
 	}
 
-	public void _0024XTA(Action<BattleActorBase> _1)
+	public void _0024zTA(Action<BattleActorBase> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationRemove += _1;
 	}
 
-	public void _0024yTA(Action<BattleActorBase> _1)
+	public void _0024ZTA(Action<BattleActorBase> _1)
 	{
 		m_compFormationSetup.EventOnActorFormationRemove -= _1;
 	}
 
-	public void _0024CxC(Action<BattleTeamPlayer> _1)
+	public void _0024EBd(Action<BattleTeamPlayer> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationSetupEnd += _1;
 	}
 
-	public void _0024dxC(Action<BattleTeamPlayer> _1)
+	public void _0024fBd(Action<BattleTeamPlayer> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationSetupEnd -= _1;
 	}
 
-	public void _0024DxC(Action<BattleTeamPlayer> _1)
+	public void _0024FBd(Action<BattleTeamPlayer> _1)
 	{
 		m_compFormationSetup.EventOnTeamCancelFormationSetup += _1;
 	}
 
-	public void _0024exC(Action<BattleTeamPlayer> _1)
+	public void _0024gBd(Action<BattleTeamPlayer> _1)
 	{
 		m_compFormationSetup.EventOnTeamCancelFormationSetup -= _1;
 	}
 
-	public void _0024ExC(Action<ControllerId> _1)
+	public void _0024GBd(Action<ControllerId> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationConfirmTimeOut += _1;
 	}
 
-	public void _0024fxC(Action<ControllerId> _1)
+	public void _0024hBd(Action<ControllerId> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationConfirmTimeOut -= _1;
 	}
 
-	public void _0024FxC(Action<ControllerId> _1)
+	public void _0024HBd(Action<ControllerId> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationTimeOutGiveUp += _1;
 	}
 
-	public void _0024gxC(Action<ControllerId> _1)
+	public void _0024iBd(Action<ControllerId> _1)
 	{
 		m_compFormationSetup.EventOnTeamFormationTimeOutGiveUp -= _1;
 	}
 
-	public void _0024GxC(Action<BattleTeamBase> _1)
+	public void _0024IBd(Action<BattleTeamBase> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnWaitInput = (Action<BattleTeamBase>)Delegate.Combine(compFight.EventOnWaitInput, _1);
 	}
 
-	public void _0024hxC(Action<BattleTeamBase> _1)
+	public void _0024jBd(Action<BattleTeamBase> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnWaitInput = (Action<BattleTeamBase>)Delegate.Remove(compFight.EventOnWaitInput, _1);
 	}
 
-	public void _0024HxC(Action<BattleTeamPlayer> _1)
+	public void _0024JBd(Action<BattleTeamPlayer> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnTeamInputTimeOut = (Action<BattleTeamPlayer>)Delegate.Combine(compFight.EventOnTeamInputTimeOut, _1);
 	}
 
-	public void _0024ixC(Action<BattleTeamPlayer> _1)
+	public void _0024kBd(Action<BattleTeamPlayer> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnTeamInputTimeOut = (Action<BattleTeamPlayer>)Delegate.Remove(compFight.EventOnTeamInputTimeOut, _1);
 	}
 
-	public void _0024IxC(Action _1)
+	public void _0024KBd(Action _1)
 	{
 		m_compFormationSetup.EventOnFormationSetupEnd += _1;
 	}
 
-	public void _0024jxC(Action _1)
+	public void _0024lBd(Action _1)
 	{
 		m_compFormationSetup.EventOnFormationSetupEnd -= _1;
 	}
 
-	public void _0024YTA(Action _1)
+	public void _0024auA(Action _1)
 	{
 		m_compFormationSetup.EventOnAllPlayerGetReady += _1;
 	}
 
-	public void _0024zTA(Action _1)
+	public void _0024AuA(Action _1)
 	{
 		m_compFormationSetup.EventOnAllPlayerGetReady -= _1;
 	}
 
-	public void _0024JxC(Action<bool> _1)
+	public void _0024LBd(Action<bool> _1)
 	{
 		m_compFight.EventOnBattleStarting += _1;
 	}
 
-	public void _0024kxC(Action<bool> _1)
+	public void _0024mBd(Action<bool> _1)
 	{
 		m_compFight.EventOnBattleStarting -= _1;
 	}
 
-	public void _0024KxC(Action<bool> _1)
+	public void _0024MBd(Action<bool> _1)
 	{
 		m_compFight.EventOnBattleTurnStarting += _1;
 	}
 
-	public void _0024lxC(Action<bool> _1)
+	public void _0024nBd(Action<bool> _1)
 	{
 		m_compFight.EventOnBattleTurnStarting -= _1;
 	}
 
-	public void _0024LxC(Action<bool> _1)
+	public void _0024NBd(Action<bool> _1)
 	{
 		m_compFight.EventOnBattleTurnEnding += _1;
 	}
 
-	public void _0024mxC(Action<bool> _1)
+	public void _0024oBd(Action<bool> _1)
 	{
 		m_compFight.EventOnBattleTurnEnding -= _1;
 	}
 
-	public void _0024MxC(Action<BattleTeamBase, BattleTeamType, bool> _1)
+	public void _0024OBd(Action<BattleTeamBase, BattleTeamType, bool> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnTeamTurnStarting = (Action<BattleTeamBase, BattleTeamType, bool>)Delegate.Combine(compFight.EventOnTeamTurnStarting, _1);
 	}
 
-	public void _0024nxC(Action<BattleTeamBase, BattleTeamType, bool> _1)
+	public void _0024pBd(Action<BattleTeamBase, BattleTeamType, bool> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnTeamTurnStarting = (Action<BattleTeamBase, BattleTeamType, bool>)Delegate.Remove(compFight.EventOnTeamTurnStarting, _1);
 	}
 
-	public void _0024NxC(Action<BattleTeamBase, bool> _1)
+	public void _0024PBd(Action<BattleTeamBase, bool> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnTeamTurnEnding = (Action<BattleTeamBase, bool>)Delegate.Combine(compFight.EventOnTeamTurnEnding, _1);
 	}
 
-	public void _0024oxC(Action<BattleTeamBase, bool> _1)
+	public void _0024qBd(Action<BattleTeamBase, bool> _1)
 	{
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnTeamTurnEnding = (Action<BattleTeamBase, bool>)Delegate.Remove(compFight.EventOnTeamTurnEnding, _1);
 	}
 
-	public void _0024OxC(Action<BattleRecord, bool> _1)
+	public void _0024QBd(Action<BattleRecord, bool> _1)
 	{
 		m_compFight.EventOnBattleEnding += _1;
 	}
 
-	public void _0024pxC(Action<BattleRecord, bool> _1)
+	public void _0024rBd(Action<BattleRecord, bool> _1)
 	{
 		m_compFight.EventOnBattleEnding -= _1;
 	}
 
-	public void _0024PxC(Action<BattleRecord> _1)
+	public void _0024RBd(Action<BattleRecord> _1)
 	{
 		m_compFight.EventOnBattleEnd += _1;
 	}
 
-	public void _0024qxC(Action<BattleRecord> _1)
+	public void _0024sBd(Action<BattleRecord> _1)
 	{
 		m_compFight.EventOnBattleEnd -= _1;
 	}
 
-	public void _0024QxC(Action<BattleActorBase, List<ActionProcess>> _1)
+	public void _0024SBd(Action<BattleActorBase, List<ActionProcess>> _1)
 	{
 	}
 
-	public void _0024rxC(Action<BattleActorBase, List<ActionProcess>> _1)
+	public void _0024tBd(Action<BattleActorBase, List<ActionProcess>> _1)
 	{
 	}
 
-	public void _0024RxC(Action<BattleActorChar> _1)
+	public void _0024TBd(Action<BattleActorChar> _1)
 	{
-		(m_owner._0024xyC() as BattleCompTreasureBox).EventOnGainTreasureBoxes += _1;
+		(m_owner._0024zCd() as BattleCompTreasureBox).EventOnGainTreasureBoxes += _1;
 	}
 
-	public void _0024sxC(Action<BattleActorChar> _1)
+	public void _0024uBd(Action<BattleActorChar> _1)
 	{
-		(m_owner._0024xyC() as BattleCompTreasureBox).EventOnGainTreasureBoxes -= _1;
+		(m_owner._0024zCd() as BattleCompTreasureBox).EventOnGainTreasureBoxes -= _1;
 	}
 
-	public void _0024ZTA(Action<int> _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	public void _0024auA(Action<int> _1)
+	public void _0024buA(Action<int> _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	protected void _0024AuA()
+	public void _0024BuA(Action<int> _1)
+	{
+		throw new NotImplementedException();
+	}
+
+	protected void _0024cuA()
 	{
 		m_compBasicCtx.EventOnPreCutsceneStart += (Battle4CutScene battle4CutScene) =>
 		{
@@ -765,7 +765,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		};
 	}
 
-	protected void _0024buA(Battle4CutScene _1)
+	protected void _0024CuA(Battle4CutScene _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -773,7 +773,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024BuA()
+	protected void _0024duA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -781,7 +781,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024cuA(Battle4CutScene _1)
+	protected void _0024DuA(Battle4CutScene _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -789,7 +789,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024CuA()
+	protected void _0024euA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -797,7 +797,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024duA(BattleRecord _1)
+	protected void _0024EuA(BattleRecord _1)
 	{
 		foreach (IBattleEventListener item in new List<IBattleEventListener>(m_listenerList))
 		{
@@ -805,7 +805,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024DuA()
+	protected void _0024fuA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -813,7 +813,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024euA()
+	protected void _0024FuA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -821,7 +821,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024EuA()
+	protected void _0024guA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -829,7 +829,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024fuA(List<ActionProcess> _1)
+	protected void _0024GuA(List<ActionProcess> _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -837,7 +837,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024FuA(BattleTeamBase _1)
+	protected void _0024huA(BattleTeamBase _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -845,7 +845,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024guA(BattleTeamPlayer _1)
+	protected void _0024HuA(BattleTeamPlayer _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -853,7 +853,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024GuA(BattleTeamPlayer _1)
+	protected void _0024iuA(BattleTeamPlayer _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -861,7 +861,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024huA()
+	protected void _0024IuA()
 	{
 		m_compFormationSetup.EventOnFormationSetupStart += (List<BattleCompFormationSetupBase.PlayerAndTeam> list) =>
 		{
@@ -984,7 +984,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		};
 	}
 
-	protected void _0024HuA(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
+	protected void _0024juA(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -992,7 +992,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024iuA(BattleTeamPlayer _1)
+	protected void _0024JuA(BattleTeamPlayer _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1000,7 +1000,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024IuA()
+	protected void _0024kuA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1008,7 +1008,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024juA(BattleActorBase _1, Grid2D _1)
+	protected void _0024KuA(BattleActorBase _1, Grid2D _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1016,7 +1016,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024JuA(BattleActorBase _1, Grid2D _1)
+	protected void _0024luA(BattleActorBase _1, Grid2D _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1024,7 +1024,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024kuA(BattleActorBase _1, BattleActorBase _1, Grid2D _1, Grid2D _1)
+	protected void _0024LuA(BattleActorBase _1, BattleActorBase _1, Grid2D _1, Grid2D _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1032,7 +1032,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024KuA(BattleActorBase _1)
+	protected void _0024muA(BattleActorBase _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1040,7 +1040,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024luA(BattleActorFaBao _1)
+	protected void _0024MuA(BattleActorFaBao _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1048,7 +1048,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024LuA(BattleActorFaBao _1)
+	protected void _0024nuA(BattleActorFaBao _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1056,7 +1056,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024muA(BattleTeamPlayer _1)
+	protected void _0024NuA(BattleTeamPlayer _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1064,7 +1064,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024MuA(BattleTeamPlayer _1)
+	protected void _0024ouA(BattleTeamPlayer _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1072,7 +1072,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024nuA()
+	protected void _0024OuA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1080,7 +1080,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024NuA(ControllerId _1)
+	protected void _0024puA(ControllerId _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1088,7 +1088,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024ouA(ControllerId _1)
+	protected void _0024PuA(ControllerId _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1096,7 +1096,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024OuA()
+	protected void _0024quA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1104,7 +1104,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024puA(ControllerId _1, int _1, int _1, int _1)
+	protected void _0024QuA(ControllerId _1, int _1, int _1, int _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1112,7 +1112,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024PuA(ControllerId _1, int _1, int _1, int _1)
+	protected void _0024ruA(ControllerId _1, int _1, int _1, int _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1120,7 +1120,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024quA(ControllerId _1, int _1, int _1, int _1, int _1)
+	protected void _0024RuA(ControllerId _1, int _1, int _1, int _1, int _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1128,9 +1128,9 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024QuA()
+	protected void _0024suA()
 	{
-		_0024dU.EventOnActorAction += (List<ActionProcess> list) =>
+		_0024GU.EventOnActorAction += (List<ActionProcess> list) =>
 		{
 			foreach (IBattleEventListener listener in m_listenerList)
 			{
@@ -1227,7 +1227,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		{
 			foreach (IBattleEventListener listener13 in m_listenerList)
 			{
-				listener13.OnTeamTurnStarting(battleTeamBase, battleTeamBase._0024kHA(), flag);
+				listener13.OnTeamTurnStarting(battleTeamBase, battleTeamBase._0024hHA(), flag);
 			}
 		}));
 		BattleCompFightBase compFight10 = m_compFight;
@@ -1277,7 +1277,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		};
 	}
 
-	protected void _0024ruA(int _1, SkillTypeEnum _1, int _1, bool _1)
+	protected void _0024SuA(int _1, SkillTypeEnum _1, int _1, bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1285,7 +1285,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024RuA(int _1, CharacterEquipType _1, int _1)
+	protected void _0024tuA(int _1, CharacterEquipType _1, int _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1293,7 +1293,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024suA(int _1, CharacterEquipType _1)
+	protected void _0024TuA(int _1, CharacterEquipType _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1301,7 +1301,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024SuA(int _1)
+	protected void _0024uuA(int _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1309,7 +1309,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024tuA(BattleActorChar _1)
+	protected void _0024UuA(BattleActorChar _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1317,7 +1317,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024TuA(int _1, SkillTypeEnum _1, int _1, int _1, int _1)
+	protected void _0024vuA(int _1, SkillTypeEnum _1, int _1, int _1, int _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1325,7 +1325,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024uuA(bool _1)
+	protected void _0024VuA(bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1333,7 +1333,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024UuA(bool _1)
+	protected void _0024wuA(bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1341,7 +1341,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024vuA(BattleCamp _1, bool _1)
+	protected void _0024WuA(BattleCamp _1, bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1349,7 +1349,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024VuA(BattleTeamBase _1, bool _1)
+	protected void _0024xuA(BattleTeamBase _1, bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1357,15 +1357,15 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024wuA(BattleTeamBase _1, BattleTeamType _1, bool _1)
+	protected void _0024XuA(BattleTeamBase _1, BattleTeamType _1, bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
-			listener.OnTeamTurnStarting(_1, _1._0024kHA(), _1);
+			listener.OnTeamTurnStarting(_1, _1._0024hHA(), _1);
 		}
 	}
 
-	protected void _0024WuA(BattleTeamBase _1)
+	protected void _0024yuA(BattleTeamBase _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1373,7 +1373,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024xuA(BattleActorBase _1)
+	protected void _0024YuA(BattleActorBase _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1381,7 +1381,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024XuA(BattleTeamBase _1)
+	protected void _0024zuA(BattleTeamBase _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1389,7 +1389,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024yuA(BattleTeamBase _1, bool _1)
+	protected void _0024ZuA(BattleTeamBase _1, bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1397,7 +1397,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024YuA(BattleTeamBase _1)
+	protected void _0024aUA(BattleTeamBase _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1405,7 +1405,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024zuA(bool _1)
+	protected void _0024AUA(bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1413,7 +1413,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024ZuA(BattleRecord _1, bool _1)
+	protected void _0024bUA(BattleRecord _1, bool _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1421,7 +1421,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024aUA(BattleRecord _1)
+	protected void _0024BUA(BattleRecord _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1429,47 +1429,20 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024AUA()
+	protected void _0024cUA()
 	{
 		m_compReferee.EventOnControllerGiveUp += (ControllerId controllerId, bool flag) =>
 		{
 			foreach (IBattleEventListener listener in m_listenerList)
 			{
-				listener._0024UAd(controllerId, flag);
+				listener._0024Wfd(controllerId, flag);
 			}
 		};
 		m_compReferee.EventOnBattleCampGiveUp += (BattleCamp battleCamp, bool flag) =>
 		{
 			foreach (IBattleEventListener listener2 in m_listenerList)
 			{
-				listener2._0024vAd(battleCamp, flag);
-			}
-		};
-	}
-
-	protected void _0024bUA(ControllerId _1, bool _1)
-	{
-		foreach (IBattleEventListener listener in m_listenerList)
-		{
-			listener._0024UAd(_1, _1);
-		}
-	}
-
-	protected void _0024BUA(BattleCamp _1, bool _1)
-	{
-		foreach (IBattleEventListener listener in m_listenerList)
-		{
-			listener._0024vAd(_1, _1);
-		}
-	}
-
-	protected void _0024cUA()
-	{
-		m_compController.EventOnControllerConnectStatusUpdate += (ControllerId controllerId, bool flag) =>
-		{
-			foreach (IBattleEventListener listener in m_listenerList)
-			{
-				listener._0024VAd(controllerId, flag);
+				listener2._0024xfd(battleCamp, flag);
 			}
 		};
 	}
@@ -1478,11 +1451,38 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
-			listener._0024VAd(_1, _1);
+			listener._0024Wfd(_1, _1);
 		}
 	}
 
-	protected void _0024dUA()
+	protected void _0024dUA(BattleCamp _1, bool _1)
+	{
+		foreach (IBattleEventListener listener in m_listenerList)
+		{
+			listener._0024xfd(_1, _1);
+		}
+	}
+
+	protected void _0024DUA()
+	{
+		m_compController.EventOnControllerConnectStatusUpdate += (ControllerId controllerId, bool flag) =>
+		{
+			foreach (IBattleEventListener listener in m_listenerList)
+			{
+				listener._0024Xfd(controllerId, flag);
+			}
+		};
+	}
+
+	protected void _0024eUA(ControllerId _1, bool _1)
+	{
+		foreach (IBattleEventListener listener in m_listenerList)
+		{
+			listener._0024Xfd(_1, _1);
+		}
+	}
+
+	protected void _0024EUA()
 	{
 		m_compAssist.EventOnSetBattleAssist += (ControllerId controllerId, int num) =>
 		{
@@ -1493,7 +1493,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		};
 	}
 
-	protected void _0024DUA(ControllerId _1, int _1)
+	protected void _0024fUA(ControllerId _1, int _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1501,7 +1501,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024eUA()
+	protected void _0024FUA()
 	{
 		if (m_compBanPick != null)
 		{
@@ -1569,7 +1569,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 				}
 			};
 		}
-		if (m_owner._0024zyC() is BattleCompBanPick4Replay battleCompBanPick4Replay)
+		if (m_owner._0024bdd() is BattleCompBanPick4Replay battleCompBanPick4Replay)
 		{
 			battleCompBanPick4Replay.EventOnBanPickSetupStart += () =>
 			{
@@ -1638,7 +1638,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 				}
 			};
 		}
-		if (!(m_owner._0024zyC() is BattleCompPVPLobbyBanPick4Replay battleCompPVPLobbyBanPick4Replay))
+		if (!(m_owner._0024bdd() is BattleCompPVPLobbyBanPick4Replay battleCompPVPLobbyBanPick4Replay))
 		{
 			return;
 		}
@@ -1658,7 +1658,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		};
 	}
 
-	protected void _0024EUA(ControllerId _1, int _1, List<int> _1)
+	protected void _0024gUA(ControllerId _1, int _1, List<int> _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1666,7 +1666,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024fUA()
+	protected void _0024GUA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1674,7 +1674,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024FUA(ControllerId _1, int _1, int _1, long _1)
+	protected void _0024hUA(ControllerId _1, int _1, int _1, long _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1682,7 +1682,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024gUA(ControllerId _1, int _1, List<int> _1)
+	protected void _0024HUA(ControllerId _1, int _1, List<int> _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1690,7 +1690,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024GUA()
+	protected void _0024iUA()
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1698,7 +1698,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024hUA(ControllerId _1, long _1)
+	protected void _0024IUA(ControllerId _1, long _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1706,7 +1706,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024HUA(ControllerId _1, List<int> _1)
+	protected void _0024jUA(ControllerId _1, List<int> _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1714,7 +1714,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024iUA(long _1, uint _1)
+	protected void _0024JUA(long _1, uint _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1722,7 +1722,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024IUA(long _1)
+	protected void _0024kUA(long _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1730,7 +1730,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024jUA()
+	protected void _0024KUA()
 	{
 		m_compTeamVote.EventOnStartTeamQuitVote += (ControllerId controllerId) =>
 		{
@@ -1755,7 +1755,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		};
 	}
 
-	protected void _0024JUA(ControllerId _1)
+	protected void _0024lUA(ControllerId _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1763,7 +1763,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024kUA(ControllerId _1, TeamVoteStatus _1)
+	protected void _0024LUA(ControllerId _1, TeamVoteStatus _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1771,7 +1771,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024KUA(bool _1, TeamQuitVoteInfo _1)
+	protected void _0024mUA(bool _1, TeamQuitVoteInfo _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1779,7 +1779,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024lUA()
+	protected void _0024MUA()
 	{
 		if (m_compCardGroup == null)
 		{
@@ -1801,7 +1801,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		};
 	}
 
-	protected void _0024LUA(ControllerId _1, BattleSouShenCard _1)
+	protected void _0024nUA(ControllerId _1, BattleSouShenCard _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1809,7 +1809,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	protected void _0024mUA(ControllerId _1, BattleSouShenCard _1)
+	protected void _0024NUA(ControllerId _1, BattleSouShenCard _1)
 	{
 		foreach (IBattleEventListener listener in m_listenerList)
 		{
@@ -1817,7 +1817,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024SxC(IBattleEventListener _1)
+	public void _0024UBd(IBattleEventListener _1)
 	{
 		if (!m_listenerList.Contains(_1))
 		{
@@ -1825,7 +1825,7 @@ public class BattleCompEventDispatcher(IBattleCompOwner _1) : BattleCompBase(_1)
 		}
 	}
 
-	public void _0024txC(IBattleEventListener _1)
+	public void _0024vBd(IBattleEventListener _1)
 	{
 		m_listenerList.Remove(_1);
 	}

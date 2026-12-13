@@ -32,15 +32,15 @@ public class DramaPlayDialogue : DramaBase
 
 	protected override void OnStart()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
 		Debug.Log($"[Dialogue] Play. ID: {m_dialogueId}");
-		Singleton<EventManager>.Instance._0024sNb(EventID.Timeline_Dialog_Open, m_dialogueId);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Timeline_Dialog_Open, m_dialogueId);
 		base.OnStart();
 	}
 
 	protected override void OnEnd()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_Dialog_Resume, OnResumeDialogue);
 		base.OnEnd();
 	}
 

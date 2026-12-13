@@ -34,9 +34,9 @@ public class GuildCompActivity : GuildCompActivityBase, IGuildCompActivity, IGui
 
 	public void OnGuildMemberExpeditionNtf(string _1, ulong _1, int _1, int _1, IEnumerable<int> _1)
 	{
-		if (!_0024swc(_1, _1, _1, _1, _1, out var _2))
+		if (!_0024oAC(_1, _1, _1, _1, _1, out var _2))
 		{
-			DebugUtility._0024Pdb("OnGuildMemberExpeditionNtf Failed, errCode={0}", _2);
+			DebugUtility._0024rdb("OnGuildMemberExpeditionNtf Failed, errCode={0}", _2);
 		}
 	}
 }

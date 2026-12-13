@@ -21,22 +21,22 @@ public class BattleCompHpInherit : BattleCompBase, IBattleCompHpInherit, IBattle
 		m_charId2HpRemainValue = new Dictionary<int, int>(_1);
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		BattleRecord battleRecord = m_owner._0024tyC()._0024VwC();
+		BattleRecord battleRecord = m_owner._0024vCd()._0024XAd();
 		battleRecord.m_actorId2HpRemainPercent.Clear();
 		battleRecord.m_charId2HpRemainPercent.Clear();
 		battleRecord.m_actorId2HpRemainValue.Clear();
@@ -48,12 +48,12 @@ public class BattleCompHpInherit : BattleCompBase, IBattleCompHpInherit, IBattle
 		return true;
 	}
 
-	public Dictionary<int, int> _0024mbd()
+	public Dictionary<int, int> _0024oFd()
 	{
 		return m_actorId2HpRemainPercent;
 	}
 
-	public Dictionary<int, int> _0024Mbd()
+	public Dictionary<int, int> _0024OFd()
 	{
 		return m_actorId2HpRemainValue;
 	}

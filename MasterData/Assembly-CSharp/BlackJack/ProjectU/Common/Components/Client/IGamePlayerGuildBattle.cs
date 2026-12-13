@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerGuildBattle
 {
-	void _0024jSd(int _1, GuildBattleAttackBattleInfo _1);
+	void _0024Nxd(int _1, GuildBattleAttackBattleInfo _1);
 
-	void _0024JSd(int _1, BattleRecord _1, bool _1);
+	void _0024oxd(int _1, BattleRecord _1, bool _1);
 
-	void _0024kSd(int _1, GuildBattleAttackBattleInfo _1);
+	void _0024Oxd(int _1, GuildBattleAttackBattleInfo _1);
 
-	void _0024KSd(ulong _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, out GuildBattleAttackFormationFinishInterfaceInfo _1);
+	void _0024pxd(ulong _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, out GuildBattleAttackFormationFinishInterfaceInfo _1);
 
-	void _0024lSd(int _1, GuildBattlePVEBattleInfo _1);
+	void _0024Pxd(int _1, GuildBattlePVEBattleInfo _1);
 
-	void _0024LSd(int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, GuildBattlePVEFinishInterfaceInfo _1);
+	void _0024qxd(int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, int _1, GuildBattlePVEFinishInterfaceInfo _1);
 
-	void _0024mSd(List<BagItem> _1);
+	void _0024Qxd(List<BagItem> _1);
 
-	int _0024MSd();
+	int _0024rxd();
 
-	bool _0024nSd(int _1);
+	bool _0024Rxd(int _1);
 
-	HashSet<int> _0024NSd(int _1);
+	HashSet<int> _0024sxd(int _1);
 
-	void _0024oSd(int _1, List<BagItem> _1);
+	void _0024Sxd(int _1, List<BagItem> _1);
 }

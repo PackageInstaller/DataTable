@@ -340,7 +340,7 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 	private void OnEventEnter(ConfigDataBossChallengeLevelInfo _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024vED(_1.ID, out _2))
+		if (!m_playerContext.GamePlayer._0024TJD(_1.ID, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;
@@ -363,7 +363,7 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 					if (!XianJianChallengeUtils.IsDialogOrScenePlayed(_1.DeforeDialogueId, BossPerformanceEnum.Before_Dialog))
 					{
 						ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1.DeforeDialogueId);
-						BattleType battleType = GameStaticVar.gamePlayer._0024gfd();
+						BattleType battleType = GameStaticVar.gamePlayer._0024iJd();
 						Singleton<HappeningManager>.Instance.StartHappening(battleType, _1.BattleSceneID, configDataDialogueInfo, 0, flag, flag2);
 						XianJianChallengeUtils.SetDialogOrSceneIsPlayed(_1.DeforeDialogueId, BossPerformanceEnum.Before_Dialog);
 					}
@@ -379,7 +379,7 @@ public sealed class XianJianChallengeUITask(string _1) : UITask(typeof(XianJianC
 
 	private void OnResetCb(ConfigDataBossChallengeInfo _1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BossChallengeTip1), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BossChallengeTip1), () =>
 		{
 			StartResetNetTask(_1);
 		}, null);

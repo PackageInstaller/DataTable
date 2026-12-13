@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IPrestigeDataContainerBase
 {
-	bool _0024rXe(DistrictType _1);
+	bool _0024ZeE(DistrictType _1);
 
-	bool _0024RXe(DistrictType _1);
+	bool _0024aEE(DistrictType _1);
 
-	void _0024sXe(DistrictType _1);
+	void _0024AEE(DistrictType _1);
 
-	int _0024SXe(DistrictType _1);
+	int _0024bEE(DistrictType _1);
 
-	void _0024tXe(DistrictType _1, int _1);
+	void _0024BEE(DistrictType _1, int _1);
 
-	IEnumerable<DistrictPrestigeInfo> _0024TXe();
+	IEnumerable<DistrictPrestigeInfo> _0024cEE();
 }

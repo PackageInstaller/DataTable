@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterStarPropertiesProvider : CommonPropertiesProvider
 {
-	private int _0024EW;
+	private int _0024HW;
 
-	private int _0024fW;
+	private int _0024iW;
 
-	private int _0024FW;
+	private int _0024IW;
 
-	private ConfigDataCharPropertiesTemplate _0024gW;
+	private ConfigDataCharPropertiesTemplate _0024jW;
 
-	private readonly List<int> _0024GW = new List<int>();
+	private readonly List<int> _0024JW = new List<int>();
 
-	public void _0024Bbb(int _1, int _1, int _1)
+	public void _0024dbb(int _1, int _1, int _1)
 	{
-		_0024EW = _1;
-		_0024fW = _1;
-		_0024FW = _1;
-		_0024gW = _0024ebb(_1, _1);
-		if (_0024gW != null)
+		_0024HW = _1;
+		_0024iW = _1;
+		_0024IW = _1;
+		_0024jW = _0024Fbb(_1, _1);
+		if (_0024jW != null)
 		{
-			_0024Dbb();
+			_0024fbb();
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
@@ -31,35 +31,35 @@ public class CharacterStarPropertiesProvider : CommonPropertiesProvider
 		}
 	}
 
-	public void _0024cbb(int _1)
+	public void _0024Dbb(int _1)
 	{
-		if (_0024fW != _1)
+		if (_0024iW != _1)
 		{
-			_0024fW = _1;
-			_0024dbb();
+			_0024iW = _1;
+			_0024Ebb();
 		}
 	}
 
-	public void _0024Cbb(int _1)
+	public void _0024ebb(int _1)
 	{
-		if (_0024FW != _1)
+		if (_0024IW != _1)
 		{
-			_0024FW = _1;
-			_0024dbb();
+			_0024IW = _1;
+			_0024Ebb();
 		}
 	}
 
-	private void _0024dbb()
+	private void _0024Ebb()
 	{
-		ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = _0024ebb(_0024fW, _0024FW);
-		if (!configDataCharPropertiesTemplate.Equals(_0024gW))
+		ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = _0024Fbb(_0024iW, _0024IW);
+		if (!configDataCharPropertiesTemplate.Equals(_0024jW))
 		{
-			_0024gW = configDataCharPropertiesTemplate;
+			_0024jW = configDataCharPropertiesTemplate;
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 			}
-			_0024Dbb();
+			_0024fbb();
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
@@ -67,46 +67,46 @@ public class CharacterStarPropertiesProvider : CommonPropertiesProvider
 		}
 	}
 
-	private void _0024Dbb()
+	private void _0024fbb()
 	{
-		_0024Pbb();
-		_0024gW.PropertiesList.ForEach((CommonPropertyInfo commonPropertyInfo) =>
+		_0024rbb();
+		_0024jW.PropertiesList.ForEach((CommonPropertyInfo commonPropertyInfo) =>
 		{
-			_0024obb(new CommonPropertyInfo
+			_0024Pbb(new CommonPropertyInfo
 			{
 				Id = commonPropertyInfo.Id,
 				Value = commonPropertyInfo.Value
 			});
 		});
-		_0024Nbb();
+		_0024pbb();
 	}
 
-	private ConfigDataCharPropertiesTemplate _0024ebb(int _1, int _1)
+	private ConfigDataCharPropertiesTemplate _0024Fbb(int _1, int _1)
 	{
-		return CharPropertiesTemplateHelper.GetPropertiesTemplate(_0024Ebb(), _1);
+		return CharPropertiesTemplateHelper.GetPropertiesTemplate(_0024gbb(), _1);
 	}
 
-	private int _0024Ebb()
+	private int _0024gbb()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024EW);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024HW);
 		if (configDataCharacterInfo == null)
 		{
 			return -1;
 		}
-		if (_0024GW.Count > 0)
+		if (_0024JW.Count > 0)
 		{
-			return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(_0024GW, _0024fW);
+			return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(_0024JW, _0024iW);
 		}
-		return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(configDataCharacterInfo.PropertiesTemplateGroupIds, _0024fW);
+		return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(configDataCharacterInfo.PropertiesTemplateGroupIds, _0024iW);
 	}
 
-	public void _0024fbb(List<int> _1)
+	public void _0024Gbb(List<int> _1)
 	{
-		_0024GW.Clear();
+		_0024JW.Clear();
 		if (_1 != null && _1.Count > 0)
 		{
-			_0024GW.AddRange(_1);
+			_0024JW.AddRange(_1);
 		}
-		_0024dbb();
+		_0024Ebb();
 	}
 }

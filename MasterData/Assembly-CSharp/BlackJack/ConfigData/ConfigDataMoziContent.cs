@@ -251,7 +251,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string MoziBattleSectionUnlockDescStrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string MoziBattleSectionUnlockDesc => ConfigDataUtils._0024kGb(MoziBattleSectionUnlockDescStrKey);
+	public string MoziBattleSectionUnlockDesc => ConfigDataUtils._0024MGb(MoziBattleSectionUnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string MoziBossUnlockDescStrKey
@@ -281,7 +281,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string MoziBossUnlockDesc => ConfigDataUtils._0024kGb(MoziBossUnlockDescStrKey);
+	public string MoziBossUnlockDesc => ConfigDataUtils._0024MGb(MoziBossUnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string CoreTitleStrKey
@@ -296,7 +296,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string CoreTitle => ConfigDataUtils._0024kGb(CoreTitleStrKey);
+	public string CoreTitle => ConfigDataUtils._0024MGb(CoreTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillTitleStrKey
@@ -311,7 +311,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string SkillTitle => ConfigDataUtils._0024kGb(SkillTitleStrKey);
+	public string SkillTitle => ConfigDataUtils._0024MGb(SkillTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string MissionRewardTipStrKey
@@ -326,7 +326,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string MissionRewardTip => ConfigDataUtils._0024kGb(MissionRewardTipStrKey);
+	public string MissionRewardTip => ConfigDataUtils._0024MGb(MissionRewardTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziContent()

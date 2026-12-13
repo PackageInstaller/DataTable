@@ -33,7 +33,7 @@ public class OPATBtnParentUIController : MonoBehaviour
 
 	public void UpdateInfo(ILBOperationalActivityBase _1)
 	{
-		ulong num = _1?._0024DCe() ?? 0;
+		ulong num = _1?._0024PIe() ?? 0;
 		int childCount = m_btnItemBGParent.childCount;
 		int num2 = -1;
 		for (int i = 0; i < childCount; i++)
@@ -78,7 +78,7 @@ public class OPATBtnParentUIController : MonoBehaviour
 	public void SetSelectState(ILBOperationalActivityBase _1)
 	{
 		int childCount = m_btnItemParent.childCount;
-		_1?._0024DCe();
+		_1?._0024PIe();
 		for (int i = 0; i < childCount; i++)
 		{
 			m_btnItemParent.GetChild(i).GetComponent<OPATNewBtnUIController>().UpdateSelect(_1);

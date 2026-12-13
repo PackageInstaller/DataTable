@@ -71,13 +71,13 @@ public sealed class DreamSealItemCtrl : UIControllerBase
 			{
 				continue;
 			}
-			if (PlayerContext.GamePlayer._0024PSd().Contains(item.Value.ID))
+			if (PlayerContext.GamePlayer._0024uxd().Contains(item.Value.ID))
 			{
 				num++;
 			}
-			else if (PlayerContext.GamePlayer._0024MOd(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
+			else if (PlayerContext.GamePlayer._0024Qtd(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
 			{
-				if (!flag2 && !PlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID))
+				if (!flag2 && !PlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID))
 				{
 					flag2 = true;
 				}
@@ -86,7 +86,7 @@ public sealed class DreamSealItemCtrl : UIControllerBase
 		}
 		if (num >= 3)
 		{
-			if (PlayerContext.GamePlayer._0024qSd().Contains(_1.ID))
+			if (PlayerContext.GamePlayer._0024Uxd().Contains(_1.ID))
 			{
 				m_uiStateCtrl.SetToUIStateExtra("BurnOut");
 				m_Image1.SetActiveSafely(_1: false);

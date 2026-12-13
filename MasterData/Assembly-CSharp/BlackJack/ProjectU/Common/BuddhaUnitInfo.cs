@@ -8,13 +8,13 @@ namespace BlackJack.ProjectU.Common;
 public class BuddhaUnitInfo
 {
 	[CompilerGenerated]
-	private int _0024tbA;
+	private int _0024wbA;
 
 	[CompilerGenerated]
-	private DateTime _0024TbA;
+	private DateTime _0024WbA;
 
 	[CompilerGenerated]
-	private int _0024ubA;
+	private int _0024xbA;
 
 	public List<int> BoughtAffixIds = new List<int>();
 
@@ -22,21 +22,21 @@ public class BuddhaUnitInfo
 
 	public ConfigDataBuddhaCityInfo Config;
 
-	private readonly int _0024UbA;
+	private readonly int _0024XbA;
 
-	public int Id => _0024UbA;
+	public int Id => _0024XbA;
 
 	public int SupportPoint
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tbA;
+			return _0024wbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tbA = value;
+			_0024wbA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class BuddhaUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TbA;
+			return _0024WbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TbA = value;
+			_0024WbA = value;
 		}
 	}
 
@@ -59,23 +59,23 @@ public class BuddhaUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ubA;
+			return _0024xbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ubA = value;
+			_0024xbA = value;
 		}
 	}
 
 	public BuddhaUnitInfo(int _1)
 	{
-		_0024UbA = _1;
+		_0024XbA = _1;
 		NextRefreshTime = DateTime.MinValue;
 		Config = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1);
 	}
 
-	public BuddhaLevelInfo _0024aFb(int _1, int _1)
+	public BuddhaLevelInfo _0024BFb(int _1, int _1)
 	{
 		if (!LevelGroupId2Infos.TryGetValue(_1, out var value))
 		{

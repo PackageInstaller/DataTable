@@ -57,14 +57,14 @@ public class OperationalNoticeDummyUIController : UIControllerBase
 		}
 		m_showIndex = _1;
 		LBShareOperationalActivityBase lBShareOperationalActivityBase = m_showList.get_Item(_1);
-		m_showInstanceId = lBShareOperationalActivityBase._0024DCe();
+		m_showInstanceId = lBShareOperationalActivityBase._0024PIe();
 		if (m_showedListMap.ContainsKey(m_showInstanceId))
 		{
 			m_showedListMap.get_Item(m_showInstanceId).UpdateView(m_showInstanceId, _1, m_showedListMap.Count >= m_showList.Count, OnNoticePanelShowEnd);
 			return;
 		}
 		string text = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/AcitivtyNoticePrefab_ABS/PopUpPrefab_Template.prefab";
-		RepeatedField<ActivityParam> repeatedField = ((lBShareOperationalActivityBase != null && lBShareOperationalActivityBase._0024ECe() != null) ? lBShareOperationalActivityBase._0024ECe().OperationalActivityParms : null);
+		RepeatedField<ActivityParam> repeatedField = ((lBShareOperationalActivityBase != null && lBShareOperationalActivityBase._0024QIe() != null) ? lBShareOperationalActivityBase._0024QIe().OperationalActivityParms : null);
 		int num = ((repeatedField != null && repeatedField.Count > 0) ? repeatedField.get_Item(0).P1 : (-1));
 		ConfigDataShareActivityInfo configDataShareActivityInfo = ((num >= 0) ? ConfigDataLoader.Instance.GetConfigDataShareActivityInfo(num) : null);
 		GameObject asset = AssetUtility.GetAsset<GameObject>((configDataShareActivityInfo != null) ? configDataShareActivityInfo.StaticImage : text);

@@ -49,10 +49,10 @@ public class OnHitDodgeHandler : OnHitCombatHandler
 		m_moveLength = hitBehaviourInfo.motionUnit.m_motionDistance;
 		m_needDefToAtt = m_isLastHit && isSwitchCamp && nextBattleProcessType == ProcessType.ProcessType_NormalFightBack;
 		AnimationClip randomHitAnimationClip = GetRandomHitAnimationClip(bloodChangeWrap.IsScenePerformance);
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024Jub((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
 		if (dramaSequenceAnimationWrap == null)
 		{
-			dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024Jub(ConstDefine.m_hitAnimationClipName);
+			dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
 		}
 		if (dramaSequenceAnimationWrap == null)
 		{

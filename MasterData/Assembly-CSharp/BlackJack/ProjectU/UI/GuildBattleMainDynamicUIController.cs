@@ -69,14 +69,14 @@ public class GuildBattleMainDynamicUIController : MonoBehaviour
 		m_showStartTime = Time.realtimeSinceStartup;
 		GuildBattleReportInfo guildBattleReportInfo = battleReplayLst.get_Item(_1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(guildBattleReportInfo.BattleSceneId);
-		m_battleReplayText1.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleReplayDynamicHint), guildBattleReportInfo.AttackerInfo.Name, (configDataBattleSceneInfo != null) ? ConfigDataUtils._0024kGb(configDataBattleSceneInfo.SceneNameStrKey) : guildBattleReportInfo.DefenderGuildName);
+		m_battleReplayText1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReplayDynamicHint), guildBattleReportInfo.AttackerInfo.Name, (configDataBattleSceneInfo != null) ? ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey) : guildBattleReportInfo.DefenderGuildName);
 		m_battleReplayText2.text = guildBattleReportInfo.AttackerInfo.Score.ToString();
 		m_stateCtrl.SetToUIStateExtra("FeedInfo", _1: false, _1: true, FeedInfoStateEnd);
 	}
 
 	private List<GuildBattleReportInfo> GetBattleReplayLst()
 	{
-		return ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024HSd() : null)?.GetAllBattleReports();
+		return ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?.GetAllBattleReports();
 	}
 
 	public void UpdateView()

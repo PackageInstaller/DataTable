@@ -4,39 +4,39 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorPropertiesEntry
 {
-	Fix64 _0024akC();
+	Fix64 _0024WoC();
 
 	Fix64 GetAttack();
 
 	Fix64 GetSpirit();
 
-	Fix64 _0024VAC();
+	Fix64 _0024RfC();
 
-	Fix64 _0024wAC();
+	Fix64 _0024sfC();
 
-	Fix64 _0024WAC();
+	Fix64 _0024SfC();
 
-	Fix64 _0024xAC();
+	Fix64 _0024tfC();
 
-	Fix64 _0024XAC();
+	Fix64 _0024TfC();
 
-	Fix64 _0024yAC();
+	Fix64 _0024ufC();
 
-	Fix64 _0024YAC();
+	Fix64 _0024UfC();
 
-	Fix64 _0024zAC();
+	Fix64 _0024vfC();
 
-	Fix64 _0024ZAC();
+	Fix64 _0024VfC();
 
-	Fix64 _0024abC();
+	Fix64 _0024wfC();
 
-	Fix64 _0024AbC();
+	Fix64 _0024WfC();
 
-	Fix64 _0024bbC();
+	Fix64 _0024xfC();
 
-	int _0024BbC();
+	int _0024XfC();
 
-	int _0024cbC();
+	int _0024yfC();
 
-	int _0024CbC();
+	int _0024YfC();
 }

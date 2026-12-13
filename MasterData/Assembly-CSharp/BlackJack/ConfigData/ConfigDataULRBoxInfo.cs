@@ -225,7 +225,7 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CDTitle1StrKey
@@ -240,7 +240,7 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 	}
 
-	public string CDTitle1 => ConfigDataUtils._0024kGb(CDTitle1StrKey);
+	public string CDTitle1 => ConfigDataUtils._0024MGb(CDTitle1StrKey);
 
 	[DebuggerNonUserCode]
 	public string CDTitle2StrKey
@@ -255,7 +255,7 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 	}
 
-	public string CDTitle2 => ConfigDataUtils._0024kGb(CDTitle2StrKey);
+	public string CDTitle2 => ConfigDataUtils._0024MGb(CDTitle2StrKey);
 
 	public bool NeedListenEvent()
 	{

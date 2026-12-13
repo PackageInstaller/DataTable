@@ -67,7 +67,7 @@ public class BotGameAssistLogUITask : UITask
 
 	private void OnCloseClick(UIControllerBase _1)
 	{
-		List<BotGameAidLogInfo> list = GameStaticVar.gamePlayer._0024BFD();
+		List<BotGameAidLogInfo> list = GameStaticVar.gamePlayer._0024aKD();
 		if (!list.IsNullOrEmpty())
 		{
 			LocalUserConfigData data = LocalUserConfig.Instance.Data;

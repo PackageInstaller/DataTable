@@ -126,11 +126,11 @@ public class CaveRaidLevelInfoUIController : UIControllerBase
 		m_sweepTipTrans.SetActiveSafely(CaveRaidSweepTipUITask.IsLastBossFight());
 		m_bossObj.SetActiveSafely(_1.config.Type == MountainBattleNodeType.MountainBattleNodeType_Boss);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_battleSceneId);
-		MountainCurrentNodeState mountainCurrentNodeState = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ATd();
+		MountainCurrentNodeState mountainCurrentNodeState = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Kyd();
 		m_energyCostText.text = configDataMountainBattleInfo.EnergySuccess.ToString();
-		SetConditions(ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey));
+		SetConditions(ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey));
 		m_angryRoot.SetActiveSafely(mountainCurrentNodeState.BattleIsAngry);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelFormat);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat);
 		m_levelText.text = string.Format(format, _1.config.Level);
 		m_nameText.text = configDataMountainBattleInfo.Name;
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataMountainBattleInfo.CharacterID);
@@ -139,7 +139,7 @@ public class CaveRaidLevelInfoUIController : UIControllerBase
 			m_mapImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo().Head);
 		}
 		m_assistConfig = ConfigDataLoader.Instance.GetConfigDataMountainAssistCampInfo(_1.info.BattleAssistId);
-		m_descText.text = ConfigDataUtils._0024kGb(m_assistConfig.DescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(m_assistConfig.DescStrKey);
 		SetUseItem(null);
 		UIUtility.RefreshItemCtrlListByDropGroup(m_rewardItemCtrlList, _1.config.Reward);
 		m_isAnimating = false;
@@ -171,7 +171,7 @@ public class CaveRaidLevelInfoUIController : UIControllerBase
 			{
 				FrameworkUnityUtil.SetGameObjectActive(m_itemDescTitle, _1: true);
 				m_itemDescText.enabled = true;
-				m_itemDescText.text = ConfigDataUtils._0024kGb(configDataMountainAssistCampInfo.DescStrKey);
+				m_itemDescText.text = ConfigDataUtils._0024MGb(configDataMountainAssistCampInfo.DescStrKey);
 			}
 			else
 			{

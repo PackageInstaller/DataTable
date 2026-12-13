@@ -59,7 +59,7 @@ public abstract class BattleStateLoader
 
 	protected void LoadEnd()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.BattleStateTypeChange, m_battleState.battleStateType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.BattleStateTypeChange, m_battleState.battleStateType);
 		m_loadState = ELoadState.LoadEnd;
 		if (m_actionOnLoadEnd != null)
 		{

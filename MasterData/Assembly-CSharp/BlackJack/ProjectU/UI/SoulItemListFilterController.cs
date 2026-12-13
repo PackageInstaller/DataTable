@@ -455,7 +455,7 @@ public class SoulItemListFilterController : UIControllerBase
 	{
 		if (m_confirmedSelectedIdSet.Count > 1)
 		{
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulStoneMultipleChoose);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulStoneMultipleChoose);
 		}
 		if (m_confirmedSelectedIdSet.Count == 1)
 		{

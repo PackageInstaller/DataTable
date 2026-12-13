@@ -55,7 +55,7 @@ public class BattleResultTearlessEnergyUIController : BattleResultProcessUIContr
 	public void UpdateView(BattleResultDataCollection _1)
 	{
 		m_canStart = true;
-		int num = GameStaticVar.gamePlayer._0024fyd()?.MaxFatigueValue ?? 1;
+		int num = GameStaticVar.gamePlayer._0024pCD()?.MaxFatigueValue ?? 1;
 		int preTearlessEnergy = _1.preTearlessEnergy;
 		int a = _1.preTearlessEnergy - _1.tearlessEnergyCost;
 		a = Mathf.Max(a, 0);

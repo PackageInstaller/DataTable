@@ -143,7 +143,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Poetry1StrKey
@@ -158,7 +158,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 	}
 
-	public string Poetry1 => ConfigDataUtils._0024kGb(Poetry1StrKey);
+	public string Poetry1 => ConfigDataUtils._0024MGb(Poetry1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Poetry2StrKey
@@ -173,7 +173,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 	}
 
-	public string Poetry2 => ConfigDataUtils._0024kGb(Poetry2StrKey);
+	public string Poetry2 => ConfigDataUtils._0024MGb(Poetry2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueManual()

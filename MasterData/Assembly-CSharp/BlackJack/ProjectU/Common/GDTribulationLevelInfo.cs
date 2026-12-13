@@ -6,23 +6,23 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationLevelInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024GgA;
+	private readonly int _0024JgA;
 
 	[CompilerGenerated]
-	private bool _0024hgA;
+	private bool _0024kgA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, bool> _0024HgA;
+	private readonly Dictionary<int, bool> _0024KgA;
 
 	[CompilerGenerated]
-	private readonly List<GDTribulationBattleRecordInfo> _0024igA;
+	private readonly List<GDTribulationBattleRecordInfo> _0024lgA;
 
 	public int LevelID
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GgA;
+			return _0024JgA;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class GDTribulationLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hgA;
+			return _0024kgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hgA = value;
+			_0024kgA = value;
 		}
 	}
 
@@ -45,7 +45,7 @@ public class GDTribulationLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HgA;
+			return _0024KgA;
 		}
 	}
 
@@ -54,19 +54,19 @@ public class GDTribulationLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024igA;
+			return _0024lgA;
 		}
 	}
 
 	public GDTribulationLevelInfo(int _1)
 	{
-		_0024GgA = _1;
+		_0024JgA = _1;
 		FirstPass = false;
-		_0024HgA = new Dictionary<int, bool>();
-		_0024igA = new List<GDTribulationBattleRecordInfo>();
+		_0024KgA = new Dictionary<int, bool>();
+		_0024lgA = new List<GDTribulationBattleRecordInfo>();
 	}
 
-	public int _0024Wib()
+	public int _0024zib()
 	{
 		int num = 0;
 		foreach (GDTribulationBattleRecordInfo battleRecordInfo in BattleRecordInfos)
@@ -76,7 +76,7 @@ public class GDTribulationLevelInfo
 		return num;
 	}
 
-	public void _0024xib(HashSet<int> _1)
+	public void _0024Zib(HashSet<int> _1)
 	{
 		foreach (GDTribulationBattleRecordInfo battleRecordInfo in BattleRecordInfos)
 		{
@@ -87,7 +87,7 @@ public class GDTribulationLevelInfo
 		}
 	}
 
-	public int _0024Xib()
+	public int _0024aIb()
 	{
 		int num = 0;
 		foreach (GDTribulationBattleRecordInfo battleRecordInfo in BattleRecordInfos)
@@ -97,7 +97,7 @@ public class GDTribulationLevelInfo
 		return num;
 	}
 
-	public bool _0024yib(int _1)
+	public bool _0024AIb(int _1)
 	{
 		foreach (GDTribulationBattleRecordInfo battleRecordInfo in BattleRecordInfos)
 		{

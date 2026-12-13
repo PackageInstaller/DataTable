@@ -15,14 +15,14 @@ public class ActorBufActiveCondSelfGodDemonLinkSign : ActorBufActiveCondBase
 		_0024Eh = (ActorSign)_1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (!battleActorChar._0024BeC(_0024eh, out var _2))
+		if (!battleActorChar._0024xiC(_0024eh, out var _2))
 		{
 			return false;
 		}

@@ -147,7 +147,7 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 		}
 	}
 
-	public string ColorName => ConfigDataUtils._0024kGb(ColorNameStrKey);
+	public string ColorName => ConfigDataUtils._0024MGb(ColorNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ColorDescStrKey
@@ -162,7 +162,7 @@ public sealed class ConfigDataDunHuangMuralColorInfo : IMessage<ConfigDataDunHua
 		}
 	}
 
-	public string ColorDesc => ConfigDataUtils._0024kGb(ColorDescStrKey);
+	public string ColorDesc => ConfigDataUtils._0024MGb(ColorDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDunHuangMuralColorInfo()

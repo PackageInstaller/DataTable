@@ -27,10 +27,10 @@ public class SkillUIInfo
 
 	public SkillUIInfo(int _1, SkillTypeEnum _1)
 	{
-		_0024vSb(_1, _1);
+		_0024ZSb(_1, _1);
 	}
 
-	public void _0024vSb(int _1, SkillTypeEnum _1)
+	public void _0024ZSb(int _1, SkillTypeEnum _1)
 	{
 		m_skillId = _1;
 		m_skillType = _1;
@@ -39,7 +39,7 @@ public class SkillUIInfo
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillId);
 			if (configDataSkillInfo != null)
 			{
-				m_name = ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey);
+				m_name = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
 				m_icon = configDataSkillInfo.Icon;
 				m_skillCost = configDataSkillInfo.SkillPointsCost;
 			}
@@ -47,9 +47,9 @@ public class SkillUIInfo
 			{
 				return;
 			}
-			m_desc = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillDescStrKey);
-			m_typeValue = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillTypeDescStrKey);
-			m_cdValue = ((configDataSkillInfo.SkillCD != 0) ? (configDataSkillInfo.SkillCD + ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)) : "-");
+			m_desc = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillDescStrKey);
+			m_typeValue = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
+			m_cdValue = ((configDataSkillInfo.SkillCD != 0) ? (configDataSkillInfo.SkillCD + ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)) : "-");
 			ConfigDataSkillRangeInfo configDataSkillRangeInfo = null;
 			foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSkillRangeInfo())
 			{
@@ -61,7 +61,7 @@ public class SkillUIInfo
 			}
 			if (configDataSkillRangeInfo != null)
 			{
-				m_selectRangleValue = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.SkillSelectRangeStrKey);
+				m_selectRangleValue = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.SkillSelectRangeStrKey);
 			}
 			foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataSkillRangeInfo())
 			{
@@ -73,7 +73,7 @@ public class SkillUIInfo
 			}
 			if (configDataSkillRangeInfo != null)
 			{
-				m_rangeValue = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
+				m_rangeValue = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
 			}
 		}
 		else if (m_skillType == SkillTypeEnum.PassiveSkill)
@@ -82,10 +82,10 @@ public class SkillUIInfo
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_skillCost = configDataPassiveSkillInfo.SkillPointsCost;
-				m_name = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey);
+				m_name = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
 				m_icon = configDataPassiveSkillInfo.Icon;
-				m_desc = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey);
-				m_typeValue = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+				m_desc = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey);
+				m_typeValue = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 				m_cdValue = "-";
 				m_selectRangleValue = "-";
 				m_rangeValue = "-";
@@ -93,7 +93,7 @@ public class SkillUIInfo
 		}
 	}
 
-	public static string _0024VSb(int _1, SkillTypeEnum _1)
+	public static string _0024atb(int _1, SkillTypeEnum _1)
 	{
 		switch (_1)
 		{

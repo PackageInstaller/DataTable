@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IHalloweenDataContainerBase
 {
-	void _0024Due(HalloweenDataSectionBase _1);
+	void _0024XaE(HalloweenDataSectionBase _1);
 
-	HashSet<int> _0024eue();
+	HashSet<int> _0024yaE();
 
-	void _0024Eue(int _1);
+	void _0024YaE(int _1);
 
-	HashSet<int> _0024fue();
+	HashSet<int> _0024zaE();
 
-	void _0024Fue(int _1);
+	void _0024ZaE(int _1);
 }

@@ -89,7 +89,7 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 	protected override void UpdateDataCache()
 	{
 		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(_1: true);
-		m_gameInfo = GameStaticVar.gamePlayer._0024GYD(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
 		new SimulationGameGetExpectedIncomeNetTask(m_entryId).Send((SimulationGameGetExpectedIncomeNetTask simulationGameGetExpectedIncomeNetTask) =>
 		{
 			if (simulationGameGetExpectedIncomeNetTask.Result == 0)
@@ -165,7 +165,7 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 			PlayUIProcess(m_mainCtrl.CreatePerformanceState(_1: false));
 		}
 		SimulationGameUtility.RefreshAllRedPoint();
-		m_gameInfo = GameStaticVar.gamePlayer._0024GYD(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
 		m_mainCtrl.UpdateView(m_gameInfo, flag, m_expectIncome);
 	}
 
@@ -241,7 +241,7 @@ public sealed class SimulationGameMainUITask(string _1) : UITask(typeof(Simulati
 
 	private void OnOpenMarketCb(UIControllerBase _1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true) && SimulationGameUtility.CanOperateSimulationGame(_1: true, m_entryId) && m_gameInfo != null && !m_gameInfo._0024Vlb())
+		if (SimulationGameUtility.CanEnterSimulationGame(_1: true) && SimulationGameUtility.CanOperateSimulationGame(_1: true, m_entryId) && m_gameInfo != null && !m_gameInfo._0024zlb())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataSimulationGameFameInfo(m_gameInfo.CurFameInfo) == null)
 			{

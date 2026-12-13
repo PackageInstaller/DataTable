@@ -17,7 +17,7 @@ public class GlobalEventOfChasm : GlobalEventOfChasmBaseBase, IGlobalEventOfChas
 		foreach (ProChasmNodeInfo node in _1.Nodes)
 		{
 			DateTime dateTime = new DateTime(node.CompletedTime);
-			IChasmNodeBase item = _0024bGb(node.NodeId, node.IsCompleted, dateTime, node.BossKillerUserId);
+			IChasmNodeBase item = _0024DGb(node.NodeId, node.IsCompleted, dateTime, node.BossKillerUserId);
 			m_nodes.Add(item);
 		}
 		m_startTime = new DateTime(_1.StartTime);
@@ -45,6 +45,6 @@ public class GlobalEventOfChasm : GlobalEventOfChasmBaseBase, IGlobalEventOfChas
 
 	public bool IsShowDoubleSubmitPoint()
 	{
-		return m_currentPoint >= _0024ZCd().ShowDoublePoint;
+		return m_currentPoint >= _0024BHd().ShowDoublePoint;
 	}
 }

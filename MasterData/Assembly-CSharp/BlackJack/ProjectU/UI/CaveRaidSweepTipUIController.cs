@@ -39,7 +39,7 @@ public class CaveRaidSweepTipUIController : UIControllerBase
 			text = "Sweep";
 			m_energyTxt.SetTextSafely(CaveRaidSweepTipUITask.GetSweepEnergy(_1));
 			ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(_1);
-			empty = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SanTuChuanConfirm), configDataMountainInfo?.Level ?? 0);
+			empty = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SanTuChuanConfirm), configDataMountainInfo?.Level ?? 0);
 		}
 		else
 		{

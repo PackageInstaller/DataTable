@@ -355,26 +355,26 @@ public class SceneActorMaterialHandle
 
 	public void UnInitialize()
 	{
-		m_binder._0024FOb(this);
+		m_binder._0024jOb(this);
 		EventOnValueChange = null;
 		m_transValue = 1f;
 	}
 
 	private void Initialize()
 	{
-		m_binder._0024EOb<bool>("m_isActionEnd", EventOnActionEndValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<bool>("m_isGray", EventOnGrayValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<Switch2CombatState>("m_isSwitch2Combat", EventOnSwitch2CombatValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<TransparentStruct>("m_transparent", EventOnTransparentValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<bool>("m_isSummon", EventOnSummonValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<bool>("m_isRetreat", EventOnRetreatValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<int>("m_onHitInfo", EventOnOnHitValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<int>("m_skillSelectInfo", EventOnSkillSelectValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<bool>("m_isDead", EventOnDeadValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<bool>("m_isBlack", EventOnBlackValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<FogState>("m_inFogState", EventOnInFogValueChanged, BindingFlags.NonPublic);
-		m_binder._0024EOb<bool>("m_isStone", EventOnGrayValueChanged, BindingFlags.NonPublic);
-		m_binder._0024fOb(this);
+		m_binder._0024iOb<bool>("m_isActionEnd", EventOnActionEndValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<bool>("m_isGray", EventOnGrayValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<Switch2CombatState>("m_isSwitch2Combat", EventOnSwitch2CombatValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<TransparentStruct>("m_transparent", EventOnTransparentValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<bool>("m_isSummon", EventOnSummonValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<bool>("m_isRetreat", EventOnRetreatValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<int>("m_onHitInfo", EventOnOnHitValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<int>("m_skillSelectInfo", EventOnSkillSelectValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<bool>("m_isDead", EventOnDeadValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<bool>("m_isBlack", EventOnBlackValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<FogState>("m_inFogState", EventOnInFogValueChanged, BindingFlags.NonPublic);
+		m_binder._0024iOb<bool>("m_isStone", EventOnGrayValueChanged, BindingFlags.NonPublic);
+		m_binder._0024IOb(this);
 	}
 
 	private void EventOnActionEndValueChanged(bool _1, bool _1)
@@ -529,7 +529,7 @@ public class SceneActorMaterialHandle
 		{
 			if (m_inFogState.Value.m_isInFog)
 			{
-				if (m_isSwitch2Combat.Value.m_positive && BattleStaticVar.mainBattle._0024iYC() != BattleFogVisualFieldRuleType.ModifyByBuf)
+				if (m_isSwitch2Combat.Value.m_positive && BattleStaticVar.mainBattle._0024kdd() != BattleFogVisualFieldRuleType.ModifyByBuf)
 				{
 					EventOnValueChange(ActorMaterialType.Normal, 0f);
 				}

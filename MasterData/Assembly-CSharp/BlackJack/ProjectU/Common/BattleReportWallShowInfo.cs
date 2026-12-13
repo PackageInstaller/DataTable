@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class BattleReportWallShowInfo
 {
 	[CompilerGenerated]
-	private ulong _0024FaA;
+	private ulong _0024IaA;
 
 	public List<int> WinCharIds = new List<int>();
 
@@ -15,28 +15,28 @@ public class BattleReportWallShowInfo
 	public List<int> Tags = new List<int>();
 
 	[CompilerGenerated]
-	private long _0024gaA;
+	private long _0024jaA;
 
 	[CompilerGenerated]
-	private bool _0024GaA;
+	private bool _0024JaA;
 
 	[CompilerGenerated]
-	private long _0024haA;
+	private long _0024kaA;
 
 	[CompilerGenerated]
-	private long _0024HaA;
+	private long _0024KaA;
 
 	public ulong InstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024FaA;
+			return _0024IaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FaA = value;
+			_0024IaA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class BattleReportWallShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gaA;
+			return _0024jaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gaA = value;
+			_0024jaA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class BattleReportWallShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GaA;
+			return _0024JaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GaA = value;
+			_0024JaA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class BattleReportWallShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024haA;
+			return _0024kaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024haA = value;
+			_0024kaA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class BattleReportWallShowInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HaA;
+			return _0024KaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HaA = value;
+			_0024KaA = value;
 		}
 	}
 }

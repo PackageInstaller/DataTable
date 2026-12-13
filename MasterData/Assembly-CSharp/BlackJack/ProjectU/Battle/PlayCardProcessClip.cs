@@ -35,7 +35,7 @@ public class PlayCardProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		m_cardInstance = BattleStaticVar.mainBattle._0024YQC(actionProcessPlayCard.m_controllerId, actionProcessPlayCard.m_cardInstanceId);
+		m_cardInstance = BattleStaticVar.mainBattle._0024bVC(actionProcessPlayCard.m_controllerId, actionProcessPlayCard.m_cardInstanceId);
 		if (m_cardInstance == null)
 		{
 			Debug.LogError("PlayCardProcessClip cardInstance is null");
@@ -61,7 +61,7 @@ public class PlayCardProcessClip : ActionProcessClip
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024SNb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, m_cardInstance, OnPlayerProcessEnd);
+			Singleton<EventManager>.Instance._0024wNb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, m_cardInstance, OnPlayerProcessEnd);
 		}
 	}
 
@@ -74,7 +74,7 @@ public class PlayCardProcessClip : ActionProcessClip
 	private void EnemyProcess(ActionProcessPlayCard _1)
 	{
 		Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(_1.m_controllerId, _1.m_cardInstanceId);
-		if (BattleStaticVar.mainBattle._0024BqC(_1.m_controllerId) == null)
+		if (BattleStaticVar.mainBattle._0024eUC(_1.m_controllerId) == null)
 		{
 			Debug.LogError("activeTeamRefiner==null");
 			End();
@@ -119,15 +119,15 @@ public class PlayCardProcessClip : ActionProcessClip
 
 	private void PlayRefinerSkillAnnounceDrama(ControllerId _1)
 	{
-		if (BattleCardGameHelper.IsNormalSkillSpellCard(m_cardInstance._0024MLA(), out var _))
+		if (BattleCardGameHelper.IsNormalSkillSpellCard(m_cardInstance._0024rLA(), out var _))
 		{
 			End();
 			return;
 		}
-		int num = BattleStaticVar.mainBattle._0024BqC(_1)._0024EbC();
+		int num = BattleStaticVar.mainBattle._0024eUC(_1)._0024AFC();
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 		DramaTimeline dramaTimeline = null;
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub("SkillAnnounce");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub("SkillAnnounce");
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -171,7 +171,7 @@ public class PlayCardProcessClip : ActionProcessClip
 		}
 		dramaPlayAnimation.actor = sceneActor;
 		dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
-		dramaSkillPullScreen.Set("skillId", m_cardInstance._0024MLA());
+		dramaSkillPullScreen.Set("skillId", m_cardInstance._0024rLA());
 		dramaSkillPullScreen.Set("actorId", num);
 		dramaSkillPullScreen.Set("processType", ProcessType.ProcessType_PlayCard);
 		dramaSkillPullScreen.ParseData();

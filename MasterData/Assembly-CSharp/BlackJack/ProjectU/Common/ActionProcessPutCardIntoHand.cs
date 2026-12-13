@@ -18,6 +18,6 @@ public class ActionProcessPutCardIntoHand : ActionProcess
 
 	public override string ToString()
 	{
-		return $"{base.ToString()}, instanceId:{m_card._0024NLA()}, cardId:{m_card._0024MLA()} src:{m_src}";
+		return $"{base.ToString()}, instanceId:{m_card._0024sLA()}, cardId:{m_card._0024rLA()} src:{m_src}";
 	}
 }

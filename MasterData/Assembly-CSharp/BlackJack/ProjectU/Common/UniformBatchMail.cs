@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class UniformBatchMail
 {
 	[CompilerGenerated]
-	private LinkedList<string> _0024nJA;
+	private LinkedList<string> _0024qJA;
 
 	[CompilerGenerated]
-	private Mail _0024NJA;
+	private Mail _0024QJA;
 
 	public LinkedList<string> UserIds
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nJA;
+			return _0024qJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nJA = value;
+			_0024qJA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class UniformBatchMail
 		[CompilerGenerated]
 		get
 		{
-			return _0024NJA;
+			return _0024QJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NJA = value;
+			_0024QJA = value;
 		}
 	}
 

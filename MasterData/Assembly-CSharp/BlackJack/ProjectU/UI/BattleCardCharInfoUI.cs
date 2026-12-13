@@ -24,6 +24,6 @@ public class BattleCardCharInfoUI : BattleCardCharDetailInfoUIBase
 	public override void RefreshUI(BattleCardInstanceInfo _1, bool _1)
 	{
 		base.RefreshUI(_1, _1);
-		ActorSignCareerCtrl.SetInfo((m_previewActor == null) ? _1.CharCardConfig.CharacterId : m_previewActor._0024QeC(), m_propertyDummy);
+		ActorSignCareerCtrl.SetInfo((m_previewActor == null) ? _1.CharCardConfig.CharacterId : m_previewActor._0024MIC(), m_propertyDummy);
 	}
 }

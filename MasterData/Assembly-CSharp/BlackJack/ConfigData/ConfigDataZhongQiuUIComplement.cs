@@ -77,7 +77,7 @@ public sealed class ConfigDataZhongQiuUIComplement : IMessage<ConfigDataZhongQiu
 		}
 	}
 
-	public string BookTitle1 => ConfigDataUtils._0024kGb(BookTitle1StrKey);
+	public string BookTitle1 => ConfigDataUtils._0024MGb(BookTitle1StrKey);
 
 	[DebuggerNonUserCode]
 	public string BookTitle2StrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataZhongQiuUIComplement : IMessage<ConfigDataZhongQiu
 		}
 	}
 
-	public string BookTitle2 => ConfigDataUtils._0024kGb(BookTitle2StrKey);
+	public string BookTitle2 => ConfigDataUtils._0024MGb(BookTitle2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataZhongQiuUIComplement()

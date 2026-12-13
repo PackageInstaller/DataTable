@@ -7,11 +7,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBase, IGamePlayerCompSelfBuildSect, IGamePlayerCompSelfBuildSectBase, IGamePlayerComp, IGamePlayerSelfBuildSectBase, IGamePlayerSelfBuildSect
 {
-	private ISelfBuildSectDataContainer _0024KCb;
+	private ISelfBuildSectDataContainer _0024hEb;
 
-	private IGamePlayerCompBag _0024lCb;
+	private IGamePlayerCompBag _0024HEb;
 
-	private IGamePlayerCompBattle _0024LCb;
+	private IGamePlayerCompBattle _0024iEb;
 
 	public GamePlayerCompSelfBuildSect(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -24,40 +24,40 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 		{
 			return false;
 		}
-		_0024KCb = _0024kPB()._0024Dmd() as ISelfBuildSectDataContainer;
-		_0024lCb = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
-		_0024LCb = _0024kPB()._0024ikD<IGamePlayerCompBattle>("Battle");
+		_0024hEb = _0024fQB()._0024GQd() as ISelfBuildSectDataContainer;
+		_0024HEb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024iEb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
-		if (_0024KCb._0024JYe())
+		if (_0024hEb._0024sfE())
 		{
-			_0024wdc();
+			_0024VFc();
 		}
-		if (_0024KCb._0024AaD())
+		if (_0024hEb._0024yED())
 		{
-			_0024dVd(_0024KCb._0024Hze(), _0024KCb._0024ize(), _0024KCb._0024Ize());
+			_0024naD(_0024hEb._0024qFE(), _0024hEb._0024QFE(), _0024hEb._0024rFE());
 		}
 		return true;
 	}
 
-	public bool _0024Uvd(int _1, out int _1, out int _1, out int _1)
+	public bool _0024EaD(int _1, out int _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
 		_1 = 0;
-		SBSectCharacterInfo sBSectCharacterInfo = _0024KCb._0024cze(_1);
+		SBSectCharacterInfo sBSectCharacterInfo = _0024hEb._0024KFE(_1);
 		if (sBSectCharacterInfo == null)
 		{
 			return false;
 		}
-		_1 = sBSectCharacterInfo._0024glb();
+		_1 = sBSectCharacterInfo._0024Jlb();
 		long[] soulStoneInstanceIds = sBSectCharacterInfo.SoulStoneInstanceIds;
 		for (int i = 0; i < soulStoneInstanceIds.Length; i++)
 		{
@@ -81,220 +81,220 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 		return false;
 	}
 
-	public int _0024vvd(long _1)
+	public int _0024faD(long _1)
 	{
-		return _0024Ydc(_1);
+		return _0024yFc(_1);
 	}
 
-	public int _0024Vvd(long _1)
+	public int _0024FaD(long _1)
 	{
-		return _0024xdc(_1);
+		return _0024WFc(_1);
 	}
 
-	public int _0024wvd()
+	public int _0024gaD()
 	{
-		return _0024qdc();
+		return _0024PFc();
 	}
 
-	public void _0024Wvd(bool _1, List<SBSectCharacterInfo> _1)
+	public void _0024GaD(bool _1, List<SBSectCharacterInfo> _1)
 	{
 		m_sbsectActorCache.Clear();
-		if (!_0024KCb._0024JYe() & _1)
+		if (!_0024hEb._0024sfE() & _1)
 		{
-			_0024KCb._0024kYe();
+			_0024hEb._0024SfE();
 			foreach (SBSectCharacterInfo item in _1)
 			{
-				_0024KCb._0024Bze(item);
+				_0024hEb._0024kFE(item);
 			}
-			_0024wdc();
-			_0024Fdc();
+			_0024VFc();
+			_0024fFc();
 		}
-		else if (_0024KCb._0024JYe())
+		else if (_0024hEb._0024sfE())
 		{
-			_0024gdc();
+			_0024FFc();
 		}
 	}
 
-	public void _0024xvd()
+	public void _0024haD()
 	{
 		m_sbsectActorCache.Clear();
 	}
 
-	public void _0024Xvd()
+	public void _0024HaD()
 	{
 		m_sbsectActorCache.Clear();
 	}
 
-	public void _0024yvd(int _1)
+	public void _0024iaD(int _1)
 	{
-		_0024Gdc(_1);
+		_0024gFc(_1);
 	}
 
-	public void _0024Yvd(int _1)
+	public void _0024IaD(int _1)
 	{
-		_0024Hdc(_1);
+		_0024hFc(_1);
 	}
 
-	public void _0024zvd(Dictionary<int, int> _1)
+	public void _0024jaD(Dictionary<int, int> _1)
 	{
-		_0024Idc(_1);
+		_0024iFc(_1);
 	}
 
-	public void _0024Zvd(int _1, int _1)
+	public void _0024JaD(int _1, int _1)
 	{
-		_0024jdc(_1, _1);
+		_0024IFc(_1, _1);
 	}
 
-	public void _0024aVd(int _1, int _1, bool _1, bool _1)
+	public void _0024kaD(int _1, int _1, bool _1, bool _1)
 	{
-		if (_0024ayD(_1) != null)
+		if (_0024yde(_1) != null)
 		{
-			_0024kdc(_1, _1, _1, out var _);
+			_0024JFc(_1, _1, _1, out var _);
 		}
 	}
 
-	public void _0024AVd(int _1, int _1, bool _1, bool _1)
+	public void _0024KaD(int _1, int _1, bool _1, bool _1)
 	{
-		if (_0024ayD(_1) != null)
+		if (_0024yde(_1) != null)
 		{
-			_0024Kdc(_1, _1, _1, out var _);
+			_0024kFc(_1, _1, _1, out var _);
 		}
 	}
 
-	public void _0024bVd(int _1, long _1)
+	public void _0024laD(int _1, long _1)
 	{
-		if (_0024ayD(_1) != null && _0024hyD(_1, _1, out var _2))
+		if (_0024yde(_1) != null && _0024fDe(_1, _1, out var _2))
 		{
-			_0024ldc(_1, _1, out _2);
+			_0024KFc(_1, _1, out _2);
 		}
 	}
 
-	public void _0024BVd(int _1, CharacterEquipType _1)
+	public void _0024LaD(int _1, CharacterEquipType _1)
 	{
-		if (_0024ayD(_1) != null && _0024HyD(_1, _1, out var _))
+		if (_0024yde(_1) != null && _0024FDe(_1, _1, out var _))
 		{
-			_0024Ldc(_1, _1);
+			_0024lFc(_1, _1);
 		}
 	}
 
-	public void _0024cVd(int _1, long _1, int _1)
+	public void _0024maD(int _1, long _1, int _1)
 	{
-		if (_0024ayD(_1) != null && _0024iyD(_1, _1, _1, out var _2))
+		if (_0024yde(_1) != null && _0024gDe(_1, _1, _1, out var _2))
 		{
-			_0024ndc(_1, _1, _1, out _2);
+			_0024MFc(_1, _1, _1, out _2);
 		}
 	}
 
-	public void _0024CVd(int _1, long _1)
+	public void _0024MaD(int _1, long _1)
 	{
-		if (_0024ayD(_1) != null && _0024IyD(_1, _1, out var _2))
+		if (_0024yde(_1) != null && _0024GDe(_1, _1, out var _2))
 		{
-			_0024Ndc(_1, _1, out _2);
+			_0024nFc(_1, _1, out _2);
 		}
 	}
 
-	public void _0024dVd(int _1, SBSectSeasonStage _1, int _1)
+	public void _0024naD(int _1, SBSectSeasonStage _1, int _1)
 	{
-		_0024lPB("[SBSect] OnSelfBuildSectServerSeasonChange userId:{0} season:{1} force:{2}", m_compBasicCtxBase._0024PeD(), _1, _1);
-		_0024KCb._0024fze(_1, _1);
-		_0024BEc();
-		_0024CEc(_1);
-		_0024AEc();
-		_0024bEc();
+		_0024gQB("[SBSect] OnSelfBuildSectServerSeasonChange userId:{0} season:{1} force:{2}", m_compBasicCtxBase._0024ojD(), _1, _1);
+		_0024hEb._0024NFE(_1, _1);
+		_0024bhc();
+		_0024chc(_1);
+		_0024ahc();
+		_0024Ahc();
 	}
 
-	public void _0024DVd(int _1, SBSectSeasonStage _1, int _1)
+	public void _0024NaD(int _1, SBSectSeasonStage _1, int _1)
 	{
-		_0024cEc(_1, _1);
+		_0024Bhc(_1, _1);
 	}
 
-	public void _0024eVd(int _1, SBSectSeasonStage _1)
+	public void _0024oaD(int _1, SBSectSeasonStage _1)
 	{
-		_0024KCb._0024hze(_1, _1);
+		_0024hEb._0024PFE(_1, _1);
 	}
 
-	public void _0024EVd(int _1)
+	public void _0024OaD(int _1)
 	{
-		_0024CEc(_1);
+		_0024chc(_1);
 	}
 
-	public void _0024fVd(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1)
+	public void _0024paD(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1)
 	{
-		_0024lPB("[SBSect] OnSelfBuildSectBattleMatch instanceId:{0}", _1);
-		_0024KCb._0024GZe(_1, _1, _1, _1, _1, 0uL);
+		_0024gQB("[SBSect] OnSelfBuildSectBattleMatch instanceId:{0}", _1);
+		_0024hEb._0024pgE(_1, _1, _1, _1, _1, 0uL);
 	}
 
-	public void _0024FVd(ulong _1, bool _1)
+	public void _0024PaD(ulong _1, bool _1)
 	{
-		_0024pdc(_1, _1);
+		_0024OFc(_1, _1);
 		if (_1)
 		{
-			_0024wDc();
+			_0024Vgc();
 		}
 	}
 
-	public void _0024gVd(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1, ulong _1)
+	public void _0024qaD(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1, ulong _1)
 	{
-		_0024lPB("[SBSect] OnSelfBuildSectBattleRevenge instanceId:{0}", _1);
-		_0024KCb._0024GZe(_1, _1, _1, _1, _1, _1);
+		_0024gQB("[SBSect] OnSelfBuildSectBattleRevenge instanceId:{0}", _1);
+		_0024hEb._0024pgE(_1, _1, _1, _1, _1, _1);
 	}
 
-	public void _0024GVd(int _1, List<BagItem> _1)
+	public void _0024QaD(int _1, List<BagItem> _1)
 	{
-		_0024lCb._0024LOd(_1, GameFunctionType.GameFunctionType_SelfBuildSect);
-		_0024KCb._0024Wze(_1);
+		_0024HEb._0024Ptd(_1, GameFunctionType.GameFunctionType_SelfBuildSect);
+		_0024hEb._0024fgE(_1);
 	}
 
-	public IEnumerable<SBSectChallengeReportInfo> _0024hVd()
+	public IEnumerable<SBSectChallengeReportInfo> _0024raD()
 	{
-		foreach (KeyValuePair<ulong, SBSectChallengeReportInfo> item in _0024ofe())
+		foreach (KeyValuePair<ulong, SBSectChallengeReportInfo> item in _0024aLe())
 		{
 			yield return item.Value;
 		}
 	}
 
-	public void _0024HVd()
+	public void _0024RaD()
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024ZDe();
 		if (sBSectChallengeInfo != null && sBSectChallengeInfo.Status == SBSectChallengeStatus.Challenging)
 		{
-			_0024mDc(SetChallengeEndType.SyncFromSystem);
+			_0024Lgc(SetChallengeEndType.SyncFromSystem);
 		}
 	}
 
-	public IEnumerable<SBSectCityInfo> _0024iVd()
+	public IEnumerable<SBSectCityInfo> _0024saD()
 	{
-		return _0024KCb._0024aaD();
+		return _0024hEb._0024XED();
 	}
 
-	public bool _0024IVd()
+	public bool _0024SaD()
 	{
-		return _0024KCb._0024zze();
+		return _0024hEb._0024HgE();
 	}
 
-	public void _0024jVd(List<BagItem> _1)
+	public void _0024taD(List<BagItem> _1)
 	{
-		_0024lCb._0024LOd(_1);
-		_0024bDc();
+		_0024HEb._0024Ptd(_1);
+		_0024Agc();
 	}
 
-	public SBSectDefenceInfo _0024JVd()
+	public SBSectDefenceInfo _0024TaD()
 	{
-		return _0024KCb._0024BZe();
+		return _0024hEb._0024kgE();
 	}
 
-	public void _0024kVd(SBSectCityDefenceSimpleInfo _1)
+	public void _0024uaD(SBSectCityDefenceSimpleInfo _1)
 	{
-		_0024BDc(_1);
+		_0024bgc(_1);
 	}
 
-	public void _0024KVd(int _1, int _1)
+	public void _0024UaD(int _1, int _1)
 	{
-		_0024cDc(_1);
-		_0024LCb._0024Ifd(_1);
+		_0024Bgc(_1);
+		_0024iEb._0024KJd(_1);
 	}
 
-	public void _0024lVd(int _1, SBSectAttackCityBattleResult _1, BattleRecord _1, out List<int> _1)
+	public void _0024vaD(int _1, SBSectAttackCityBattleResult _1, BattleRecord _1, out List<int> _1)
 	{
 		bool flag = false;
 		bool flag2 = false;
@@ -304,49 +304,49 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 			flag2 = _1.IsTimeout;
 			if (_1.Rewards != null)
 			{
-				_0024lCb._0024LOd(_1.Rewards);
+				_0024HEb._0024Ptd(_1.Rewards);
 			}
 		}
 		List<int> list = null;
 		List<int> list2 = null;
 		List<int> list3 = null;
 		BattleStatisticsInfo battleStatisticsInfo = null;
-		BattleResultStatInfo battleResultStatInfo = _0024LCb._0024Kpd();
+		BattleResultStatInfo battleResultStatInfo = _0024iEb._0024OTd();
 		if (battleResultStatInfo != null)
 		{
 			list = battleResultStatInfo.m_completedAchievementIds;
 			list2 = battleResultStatInfo.m_deadAttackerCharIds;
 			list3 = battleResultStatInfo.m_attackerKillEnemyList;
-			battleStatisticsInfo = battleResultStatInfo._0024lEb();
+			battleStatisticsInfo = battleResultStatInfo._0024MEb();
 		}
-		int item = _0024oDc(flag);
-		_0024ODc(_1, list3, out var _2, out var _3);
+		int item = _0024Ngc(flag);
+		_0024ogc(_1, list3, out var _2, out var _3);
 		_1 = new List<int> { item, _2, _3 };
-		_0024CDc(_1, _1, list, list2, _1, battleStatisticsInfo, list3);
-		if (flag2 && _0024BYD() != null)
+		_0024cgc(_1, _1, list, list2, _1, battleStatisticsInfo, list3);
+		if (flag2 && _0024ZDe() != null)
 		{
-			_0024mDc(SetChallengeEndType.Timeout);
+			_0024Lgc(SetChallengeEndType.Timeout);
 		}
 	}
 
-	public void _0024LVd()
+	public void _0024VaD()
 	{
-		_0024mDc(SetChallengeEndType.Quit);
+		_0024Lgc(SetChallengeEndType.Quit);
 	}
 
-	public void _0024mVd(bool _1)
+	public void _0024waD(bool _1)
 	{
 		if (_1)
 		{
-			_0024mDc(SetChallengeEndType.Timeout);
+			_0024Lgc(SetChallengeEndType.Timeout);
 		}
 	}
 
-	public bool _0024MVd(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1)
+	public bool _0024WaD(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1)
 	{
 		_1 = null;
 		_1 = null;
-		SBSectChallengeInfo sBSectChallengeInfo = _0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024ZDe();
 		if (sBSectChallengeInfo == null)
 		{
 			return false;
@@ -374,12 +374,12 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 			_1.EquipTitleId = defenderSummaryInfo.EquipTitleId;
 			_1.BattleShowIcon = defenderSummaryInfo.BattleShowIcon;
 		}
-		int num = m_compBattleBase._0024Gfd(1);
-		_1 = _0024tDc(num);
+		int num = m_compBattleBase._0024IJd(1);
+		_1 = _0024Sgc(num);
 		return true;
 	}
 
-	public void _0024nVd(List<SBSectChallengeReportInfo> _1)
+	public void _0024xaD(List<SBSectChallengeReportInfo> _1)
 	{
 		m_reports.Clear();
 		foreach (SBSectChallengeReportInfo item in _1)
@@ -388,9 +388,9 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 		}
 	}
 
-	public bool _0024NVd()
+	public bool _0024XaD()
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024KCb._0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024hEb._0024UFE();
 		if (sBSectSeasonInfo == null)
 		{
 			return false;
@@ -409,27 +409,27 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 		return false;
 	}
 
-	public DateTime _0024oVd()
+	public DateTime _0024yaD()
 	{
-		return _0024KCb._0024mze()?.LastReportUpdateTime ?? DateTime.MinValue;
+		return _0024hEb._0024UFE()?.LastReportUpdateTime ?? DateTime.MinValue;
 	}
 
-	public void _0024OVd(int _1, int _1)
+	public void _0024YaD(int _1, int _1)
 	{
-		_0024DDc(_1);
-		_0024LCb._0024Ifd(_1);
+		_0024dgc(_1);
+		_0024iEb._0024KJd(_1);
 	}
 
-	public void _0024pVd(int _1)
+	public void _0024zaD(int _1)
 	{
-		_0024eDc(_1);
+		_0024Dgc(_1);
 	}
 
-	public bool _0024PVd(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1)
+	public bool _0024ZaD(out FormationPlayerInfo _1, out List<PlayerTeamBattleFormationInfo.Item> _1)
 	{
 		_1 = null;
 		_1 = null;
-		SBSectDefenceInfo sBSectDefenceInfo = _0024KCb._0024BZe();
+		SBSectDefenceInfo sBSectDefenceInfo = _0024hEb._0024kgE();
 		if (sBSectDefenceInfo == null)
 		{
 			return false;
@@ -443,126 +443,126 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 		{
 			UserId = playerInfo.UserId
 		};
-		int num = m_compBattleBase._0024Gfd(1);
-		_1 = _0024TDc(num);
+		int num = m_compBattleBase._0024IJd(1);
+		_1 = _0024tgc(num);
 		return true;
 	}
 
-	protected override void _0024qVd(int _1, bool _1, bool _1, int _1, int _1, int _1, ulong _1, List<int> _1, List<int> _1, List<BagItem> _1)
+	protected override void _0024aAD(int _1, bool _1, bool _1, int _1, int _1, int _1, ulong _1, List<int> _1, List<int> _1, List<BagItem> _1)
 	{
-		base._0024qVd(_1, _1, _1, _1, _1, _1, _1, _1, _1, _1);
-		if (_0024nDc())
+		base._0024aAD(_1, _1, _1, _1, _1, _1, _1, _1, _1, _1);
+		if (_0024Mgc())
 		{
-			_0024mDc(SetChallengeEndType.BattleFinish, _1);
+			_0024Lgc(SetChallengeEndType.BattleFinish, _1);
 		}
 	}
 
-	public void _0024QVd(long _1, List<ItemInfo> _1, int _1)
+	public void _0024AAD(long _1, List<ItemInfo> _1, int _1)
 	{
 		if (_1 != null)
 		{
-			_0024lCb._0024rcD(_1, GameFunctionType.GameFunctionType_None);
+			_0024HEb._0024PhD(_1, GameFunctionType.GameFunctionType_None);
 		}
-		_0024eec(_1, _1);
+		_0024DGc(_1, _1);
 	}
 
-	public void _0024rVd(long _1, List<int> _1, int _1, SBSectHuanShouCrystalTermInfo _1)
+	public void _0024bAD(long _1, List<int> _1, int _1, SBSectHuanShouCrystalTermInfo _1)
 	{
-		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = _0024RXD(_1);
+		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = _0024Pde(_1);
 		if (sBSectHuanShouCrystalInstance != null)
 		{
-			ConfigDataSBSectHuanShouCrystalEvolutionInfo evolutionDataByEvolveTimes = sBSectHuanShouCrystalInstance._0024TFe().GetEvolutionDataByEvolveTimes(_1);
+			ConfigDataSBSectHuanShouCrystalEvolutionInfo evolutionDataByEvolveTimes = sBSectHuanShouCrystalInstance._0024Fme().GetEvolutionDataByEvolveTimes(_1);
 			if (evolutionDataByEvolveTimes != null)
 			{
-				m_compBagBase._0024rcD(evolutionDataByEvolveTimes.NeedItem, GameFunctionType.GameFunctionType_None);
+				m_compBagBase._0024PhD(evolutionDataByEvolveTimes.NeedItem, GameFunctionType.GameFunctionType_None);
 			}
-			_0024Eec(_1, _1, _1, _1);
+			_0024eGc(_1, _1, _1, _1);
 		}
 	}
 
-	public void _0024RVd(long _1, int _1, SBSectHuanShouCrystalTermInfo _1)
+	public void _0024BAD(long _1, int _1, SBSectHuanShouCrystalTermInfo _1)
 	{
 		ConfigDataSBSectHuanShouCrystalTermSlotInfo configDataSBSectHuanShouCrystalTermSlotInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermSlotInfo(_1);
 		if (configDataSBSectHuanShouCrystalTermSlotInfo != null)
 		{
-			m_compBagBase._0024rcD(configDataSBSectHuanShouCrystalTermSlotInfo.ReforgeCost, GameFunctionType.GameFunctionType_None);
+			m_compBagBase._0024PhD(configDataSBSectHuanShouCrystalTermSlotInfo.ReforgeCost, GameFunctionType.GameFunctionType_None);
 		}
-		_0024fec(_1, _1, _1);
+		_0024EGc(_1, _1, _1);
 	}
 
-	public void _0024sVd(long _1, bool _1)
+	public void _0024cAD(long _1, bool _1)
 	{
-		_0024Fec(_1, _1);
+		_0024fGc(_1, _1);
 	}
 
-	public void _0024SVd(int _1, int _1, long _1)
+	public void _0024CAD(int _1, int _1, long _1)
 	{
-		_0024hec(_1, _1, _1);
+		_0024GGc(_1, _1, _1);
 	}
 
-	public void _0024tVd(int _1, int _1)
+	public void _0024dAD(int _1, int _1)
 	{
-		_0024Hec(_1, _1);
+		_0024hGc(_1, _1);
 	}
 
-	public void _0024TVd(int _1, int _1)
+	public void _0024DAD(int _1, int _1)
 	{
-		_0024KCb._0024sZe(_1, _1);
-		_0024Cec(_1);
+		_0024hEb._0024AGE(_1, _1);
+		_0024cGc(_1);
 	}
 
-	public void _0024uVd(int _1, string _1)
+	public void _0024eAD(int _1, string _1)
 	{
-		_0024KCb._0024RZe(_1, _1);
+		_0024hEb._0024aGE(_1, _1);
 	}
 
-	public void _0024UVd(int _1)
+	public void _0024EAD(int _1)
 	{
-		_0024KCb._0024TZe(_1);
-		_0024Cec(_1);
+		_0024hEb._0024cGE(_1);
+		_0024cGc(_1);
 	}
 
-	public void _0024vVd(int _1, int _1)
+	public void _0024fAD(int _1, int _1)
 	{
-		_0024KCb._0024PZe(_1, _1);
-		_0024cec(_1);
+		_0024hEb._0024ygE(_1, _1);
+		_0024BGc(_1);
 	}
 
-	public void _0024VVd(int _1, string _1)
+	public void _0024FAD(int _1, string _1)
 	{
-		_0024KCb._0024pZe(_1, _1);
+		_0024hEb._0024XgE(_1, _1);
 	}
 
-	public void _0024wVd(int _1, int _1)
+	public void _0024gAD(int _1, int _1)
 	{
-		_0024iec(_1, _1);
+		_0024HGc(_1, _1);
 	}
 
-	public void _0024WVd(int _1)
+	public void _0024GAD(int _1)
 	{
-		_0024KCb._0024rZe(_1);
-		_0024cec(_1);
+		_0024hEb._0024ZgE(_1);
+		_0024BGc(_1);
 	}
 
-	public void _0024xVd(int _1)
+	public void _0024hAD(int _1)
 	{
-		_0024gec(_1);
+		_0024FGc(_1);
 	}
 
-	public void _0024XVd(List<long> _1)
+	public void _0024HAD(List<long> _1)
 	{
 		foreach (long item in _1)
 		{
-			_0024Gec(item);
+			_0024gGc(item);
 		}
 	}
 
-	public void _0024yVd(List<KeyValuePair<int, int>> _1)
+	public void _0024iAD(List<KeyValuePair<int, int>> _1)
 	{
-		_0024Iec(_1);
+		_0024iGc(_1);
 	}
 
-	public void _0024YVd(Dictionary<int, DateTime> _1)
+	public void _0024IAD(Dictionary<int, DateTime> _1)
 	{
 		if (_1 == null)
 		{
@@ -570,25 +570,25 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 		}
 		foreach (KeyValuePair<int, DateTime> item in _1)
 		{
-			_0024KCb._0024yZe(item.Key, item.Value);
+			_0024hEb._0024GGE(item.Key, item.Value);
 		}
 	}
 
-	public void _0024zVd(int _1)
+	public void _0024jAD(int _1)
 	{
-		_0024KCb._0024zZe(_0024KCb._0024ZZe() - 1);
+		_0024hEb._0024HGE(_0024hEb._0024iGE() - 1);
 	}
 
-	public int _0024ZVd(int _1)
+	public int _0024JAD(int _1)
 	{
-		if (!_0024YXD(_1))
+		if (!_0024Wde(_1))
 		{
 			return 0;
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectHuanShouResourceProduceSeconds);
 		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(_1);
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		DateTime dateTime2 = _0024KCb._0024YZe(_1);
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		DateTime dateTime2 = _0024hEb._0024hGE(_1);
 		if (dateTime2 == DateTime.MinValue)
 		{
 			return 0;
@@ -602,74 +602,74 @@ public sealed class GamePlayerCompSelfBuildSect : GamePlayerCompSelfBuildSectBas
 		return (int)(totalSeconds / (double)configDataConfigableConstInt) * configDataConfigableConstInt + configDataConfigableConstInt - (int)totalSeconds;
 	}
 
-	public bool _0024awd(int _1)
+	public bool _0024kAD(int _1)
 	{
-		if (!_0024YXD(_1))
+		if (!_0024Wde(_1))
 		{
 			return false;
 		}
 		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(_1);
-		if (_0024FXD(_1) >= configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount)
+		if (_0024Dde(_1) >= configDataSBSectHuanShouResourcePointInfo.MaxStoreAmount)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024Awd(int _1)
+	public void _0024KAD(int _1)
 	{
-		_0024KCb._0024aaE(_1);
+		_0024hEb._0024IGE(_1);
 	}
 
-	public PlayerTeamBattleFormationInfo.HuanShouItem _0024bwd()
+	public PlayerTeamBattleFormationInfo.HuanShouItem _0024lAD()
 	{
-		int num = _0024KCb._0024AaE();
-		PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = _0024Bwd(num);
+		int num = _0024hEb._0024jGE();
+		PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = _0024LAD(num);
 		if (huanShouItem != null)
 		{
 			return huanShouItem;
 		}
 		for (num = 0; num < m_prefabInstanceSlots.Count; num++)
 		{
-			huanShouItem = _0024Bwd(num);
+			huanShouItem = _0024LAD(num);
 			if (huanShouItem != null)
 			{
-				_0024Awd(num);
+				_0024KAD(num);
 				return huanShouItem;
 			}
 		}
 		return null;
 	}
 
-	public PlayerTeamBattleFormationInfo.HuanShouItem _0024Bwd(int _1)
+	public PlayerTeamBattleFormationInfo.HuanShouItem _0024LAD(int _1)
 	{
-		if (_0024jec(_1))
+		if (_0024IGc(_1))
 		{
 			SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance = m_prefabInstanceSlots.get_Item(_1);
-			if (sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024zEc())
+			if (sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024Yhc())
 			{
 				return new PlayerTeamBattleFormationInfo.HuanShouItem
 				{
 					m_prefabIndex = _1,
-					m_huanShouInstanceInfo = sBSectHuanShouPrefabInstance._0024xEc()
+					m_huanShouInstanceInfo = sBSectHuanShouPrefabInstance._0024Whc()
 				};
 			}
 		}
 		return null;
 	}
 
-	public int _0024cwd()
+	public int _0024mAD()
 	{
-		return _0024bwd()?.m_prefabIndex ?? (-1);
+		return _0024lAD()?.m_prefabIndex ?? (-1);
 	}
 
-	public List<SBSectHuanShouCrystalInstance> _0024Cwd()
+	public List<SBSectHuanShouCrystalInstance> _0024MAD()
 	{
-		IEnumerable<BagItem> enumerable = _0024lCb._0024LcD<BagItem>(ItemType.ItemType_HuanShouCrystal);
+		IEnumerable<BagItem> enumerable = _0024HEb._0024khD<BagItem>(ItemType.ItemType_HuanShouCrystal);
 		List<SBSectHuanShouCrystalInstance> list = new List<SBSectHuanShouCrystalInstance>();
 		foreach (BagItem item in enumerable)
 		{
-			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = _0024Tfe(item.InstanceId);
+			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = _0024FLe(item.InstanceId);
 			if (sBSectHuanShouCrystalInstance != null)
 			{
 				list.Add(sBSectHuanShouCrystalInstance);

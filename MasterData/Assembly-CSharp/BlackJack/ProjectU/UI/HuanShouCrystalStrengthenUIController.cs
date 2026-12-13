@@ -175,7 +175,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 			{
 				return 0L;
 			}
-			return m_crystal._0024uFe();
+			return m_crystal._0024gme();
 		}
 	}
 
@@ -187,7 +187,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 			{
 				return 1;
 			}
-			return m_crystal._0024vFe() + 1;
+			return m_crystal._0024hme() + 1;
 		}
 	}
 
@@ -273,14 +273,14 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 			}
 			if (m_crystal != null)
 			{
-				ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024TFe();
+				ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
 				if (configDataSBSectHuanShouCrystalInfo != null)
 				{
 					m_crystalNameTxt.text = configDataSBSectHuanShouCrystalInfo.Name;
-					int num = m_crystal._0024UFe();
-					int num2 = Mathf.Max(num, configDataSBSectHuanShouCrystalInfo.GetMaxLevel(m_crystal._0024vFe()));
+					int num = m_crystal._0024Gme();
+					int num2 = Mathf.Max(num, configDataSBSectHuanShouCrystalInfo.GetMaxLevel(m_crystal._0024hme()));
 					m_crystalLevelTxt.text = $"{num}/{num2}";
-					int num3 = m_crystal._0024wFe();
+					int num3 = m_crystal._0024ime();
 					int num4 = 0;
 					ConfigDataSBSectHuanShouCrystalStrengthenInfo value = null;
 					ConfigDataSBSectHuanShouCrystalStrengthenInfo.s_Level2ConfDict.TryGetValue(num, out value);
@@ -481,7 +481,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo configDataSBSectHuanShouCrystalEvolutionCommonInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalEvolutionCommonInfo(crystalStage);
 			if (configDataSBSectHuanShouCrystalEvolutionCommonInfo != null)
 			{
-				m_evolveBtnTipTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg9), UIUtility.GetComplexChineseNumber(configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnlockSectLevel));
+				m_evolveBtnTipTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg9), UIUtility.GetComplexChineseNumber(configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnlockSectLevel));
 			}
 			else
 			{
@@ -500,20 +500,20 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 	{
 		if (m_crystal == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg8));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg8));
 		}
 		else
 		{
-			if (m_crystal._0024TFe() == null)
+			if (m_crystal._0024Fme() == null)
 			{
 				return;
 			}
-			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024TFe();
-			int num = m_crystal._0024UFe();
+			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
+			int num = m_crystal._0024Gme();
 			int num2 = ((configDataSBSectHuanShouCrystalInfo.MaxLevel.Count <= 0) ? 1 : configDataSBSectHuanShouCrystalInfo.MaxLevel.get_Item(configDataSBSectHuanShouCrystalInfo.MaxLevel.Count - 1));
 			if (num >= num2)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg13));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg13));
 			}
 			else
 			{
@@ -521,7 +521,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 				{
 					return;
 				}
-				int num3 = m_crystal._0024wFe();
+				int num3 = m_crystal._0024ime();
 				int num4 = 0;
 				ConfigDataSBSectHuanShouCrystalStrengthenInfo value = null;
 				ConfigDataSBSectHuanShouCrystalStrengthenInfo.s_Level2ConfDict.TryGetValue(num, out value);
@@ -559,20 +559,20 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 	{
 		if (m_crystal == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg8));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg8));
 		}
 		else
 		{
-			if (m_crystal._0024TFe() == null)
+			if (m_crystal._0024Fme() == null)
 			{
 				return;
 			}
-			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024TFe();
-			int num = m_crystal._0024UFe();
+			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
+			int num = m_crystal._0024Gme();
 			int num2 = ((configDataSBSectHuanShouCrystalInfo.MaxLevel.Count <= 0) ? 1 : configDataSBSectHuanShouCrystalInfo.MaxLevel.get_Item(configDataSBSectHuanShouCrystalInfo.MaxLevel.Count - 1));
 			if (num >= num2)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg13));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg13));
 			}
 			else
 			{
@@ -580,7 +580,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 				{
 					return;
 				}
-				int num3 = m_crystal._0024wFe();
+				int num3 = m_crystal._0024ime();
 				int num4 = 0;
 				int num5 = num2;
 				int num6 = crystalStage;
@@ -632,11 +632,11 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 			RefreshView(m_currUITab, m_crystal);
 			return;
 		}
-		int num = Mathf.Clamp(m_crystal._0024UFe() - _1, 0, 5);
-		int num2 = m_crystal._0024wFe();
+		int num = Mathf.Clamp(m_crystal._0024Gme() - _1, 0, 5);
+		int num2 = m_crystal._0024ime();
 		int num3 = 0;
 		ConfigDataSBSectHuanShouCrystalStrengthenInfo value = null;
-		ConfigDataSBSectHuanShouCrystalStrengthenInfo.s_Level2ConfDict.TryGetValue(m_crystal._0024UFe(), out value);
+		ConfigDataSBSectHuanShouCrystalStrengthenInfo.s_Level2ConfDict.TryGetValue(m_crystal._0024Gme(), out value);
 		if (value != null)
 		{
 			num3 = value.NeedExp;
@@ -654,13 +654,13 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 
 	private void OnStrengthenMaterialItemClick()
 	{
-		if (m_crystal != null && m_crystal._0024TFe() != null && !IsStrengthenLevelFull(_1: false) && IsStrengthenMaterialEnough(1))
+		if (m_crystal != null && m_crystal._0024Fme() != null && !IsStrengthenLevelFull(_1: false) && IsStrengthenMaterialEnough(1))
 		{
 			m_isBlockSendStrengthenReq = false;
 			SendStrengthenReq(1, (int num, float num2) =>
 			{
 				RefreshView(m_currUITab, m_crystal);
-				if (m_crystal != null && m_crystal._0024UFe() > num)
+				if (m_crystal != null && m_crystal._0024Gme() > num)
 				{
 					PlayLevelUpEffect();
 				}
@@ -703,7 +703,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 		SendStrengthenReq(1, (int num, float num2) =>
 		{
 			RefreshView(m_currUITab, m_crystal);
-			if (m_crystal != null && m_crystal._0024UFe() > num)
+			if (m_crystal != null && m_crystal._0024Gme() > num)
 			{
 				PlayLevelUpEffect();
 			}
@@ -735,11 +735,11 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 				Count = _1
 			});
 		}
-		int prevLevel = m_crystal._0024UFe();
+		int prevLevel = m_crystal._0024Gme();
 		float prevProgress = m_crystalProgressBar.fillAmount;
 		m_hasLongPressTriggered = false;
 		m_isBlockSendStrengthenReq = true;
-		new SBSectHuanShouCrystalStrengthenReqNetTask(m_crystal._0024uFe(), m_crystal._0024VFe(), list).Send((SBSectHuanShouCrystalStrengthenReqNetTask sBSectHuanShouCrystalStrengthenReqNetTask) =>
+		new SBSectHuanShouCrystalStrengthenReqNetTask(m_crystal._0024gme(), m_crystal._0024Hme(), list).Send((SBSectHuanShouCrystalStrengthenReqNetTask sBSectHuanShouCrystalStrengthenReqNetTask) =>
 		{
 			m_isBlockSendStrengthenReq = false;
 			if (sBSectHuanShouCrystalStrengthenReqNetTask.Result == 0)
@@ -862,7 +862,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 		{
 			if (chooseDecomposeCrystals.get_Item(i) != null)
 			{
-				list.Add(chooseDecomposeCrystals.get_Item(i)._0024uFe());
+				list.Add(chooseDecomposeCrystals.get_Item(i)._0024gme());
 			}
 		}
 		new SBSectHuanShouCrystalDecomposeReqNetTask(list).Send((SBSectHuanShouCrystalDecomposeReqNetTask sBSectHuanShouCrystalDecomposeReqNetTask) =>
@@ -905,7 +905,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 		{
 			return false;
 		}
-		bool flag = configDataSBSectHuanShouCrystalEvolutionCommonInfo.NeedLevel <= m_crystal._0024UFe();
+		bool flag = configDataSBSectHuanShouCrystalEvolutionCommonInfo.NeedLevel <= m_crystal._0024Gme();
 		if (!flag & _1)
 		{
 			TipWindowUITask.ShowTipWindow(13576, TipWindowUITask.TipType.Normal);
@@ -925,10 +925,10 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 		{
 			return false;
 		}
-		bool flag = configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnlockSectLevel <= GameStaticVar.gamePlayer._0024xyD();
+		bool flag = configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnlockSectLevel <= GameStaticVar.gamePlayer._0024vDe();
 		if (!flag & _1)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg9), UIUtility.GetComplexChineseNumber(configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnlockSectLevel)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg9), UIUtility.GetComplexChineseNumber(configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnlockSectLevel)));
 		}
 		return flag;
 	}
@@ -947,7 +947,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 		}
 		for (int i = 0; i < evolveInfoCfg.NeedItem.Count; i++)
 		{
-			if (GameStaticVar.gamePlayer._0024UcD(evolveInfoCfg.NeedItem.get_Item(i)))
+			if (GameStaticVar.gamePlayer._0024thD(evolveInfoCfg.NeedItem.get_Item(i)))
 			{
 				continue;
 			}
@@ -1019,16 +1019,16 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 
 	private bool IsStrengthenLevelFull(bool _1)
 	{
-		if (m_crystal != null && m_crystal._0024TFe() != null)
+		if (m_crystal != null && m_crystal._0024Fme() != null)
 		{
-			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024TFe();
-			int num = m_crystal._0024UFe();
+			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
+			int num = m_crystal._0024Gme();
 			int num2 = ((configDataSBSectHuanShouCrystalInfo.MaxLevel.Count <= 0) ? 1 : configDataSBSectHuanShouCrystalInfo.MaxLevel.get_Item(configDataSBSectHuanShouCrystalInfo.MaxLevel.Count - 1));
 			if (num >= num2)
 			{
 				if (_1)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg13));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg13));
 				}
 				return true;
 			}
@@ -1083,7 +1083,7 @@ public class HuanShouCrystalStrengthenUIController : UIControllerBase
 		{
 			if (chooseDecomposeCrystals.get_Item(i) != null)
 			{
-				ItemInfo decomposeItem = GetDecomposeItem(chooseDecomposeCrystals.get_Item(i)._0024UFe());
+				ItemInfo decomposeItem = GetDecomposeItem(chooseDecomposeCrystals.get_Item(i)._0024Gme());
 				if (decomposeItem != null)
 				{
 					num += decomposeItem.Count;

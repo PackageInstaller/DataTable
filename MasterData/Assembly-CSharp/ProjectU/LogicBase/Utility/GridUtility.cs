@@ -7,22 +7,22 @@ namespace ProjectU.LogicBase.Utility;
 
 public static class GridUtility
 {
-	public static int _0024Bf(this Grid2D _1, Grid2D _1)
+	public static int _0024cf(this Grid2D _1, Grid2D _1)
 	{
 		return Math.Abs(_1.m_x - _1.m_x) + Math.Abs(_1.m_y - _1.m_y);
 	}
 
-	public static int _0024cf(this BattleGrid _1, BattleGrid _1)
+	public static int _0024Cf(this BattleGrid _1, BattleGrid _1)
 	{
-		if (!_1._0024nH())
+		if (!_1._0024NH())
 		{
-			if (_1._0024nH())
+			if (_1._0024NH())
 			{
-				int num = _1._0024dH()._0024Bf(_1._0024dH());
+				int num = _1._0024DH()._0024cf(_1._0024DH());
 				{
-					foreach (BattleGrid item in _1._0024lH())
+					foreach (BattleGrid item in _1._0024LH())
 					{
-						int num2 = item._0024dH()._0024Bf(_1._0024dH());
+						int num2 = item._0024DH()._0024cf(_1._0024DH());
 						if (num2 < num)
 						{
 							num = num2;
@@ -31,17 +31,17 @@ public static class GridUtility
 					return num;
 				}
 			}
-			return _1._0024dH()._0024Bf(_1._0024dH());
+			return _1._0024DH()._0024cf(_1._0024DH());
 		}
-		if (_1._0024nH())
+		if (_1._0024NH())
 		{
-			int num3 = _1._0024dH()._0024Bf(_1._0024dH());
+			int num3 = _1._0024DH()._0024cf(_1._0024DH());
 			{
-				foreach (BattleGrid item2 in _1._0024lH())
+				foreach (BattleGrid item2 in _1._0024LH())
 				{
-					foreach (BattleGrid item3 in _1._0024lH())
+					foreach (BattleGrid item3 in _1._0024LH())
 					{
-						int num4 = item2._0024dH()._0024Bf(item3._0024dH());
+						int num4 = item2._0024DH()._0024cf(item3._0024DH());
 						if (num4 < num3)
 						{
 							num3 = num4;
@@ -51,10 +51,10 @@ public static class GridUtility
 				return num3;
 			}
 		}
-		int num5 = _1._0024dH()._0024Bf(_1._0024dH());
-		foreach (BattleGrid item4 in _1._0024lH())
+		int num5 = _1._0024DH()._0024cf(_1._0024DH());
+		foreach (BattleGrid item4 in _1._0024LH())
 		{
-			int num6 = item4._0024dH()._0024Bf(_1._0024dH());
+			int num6 = item4._0024DH()._0024cf(_1._0024DH());
 			if (num6 < num5)
 			{
 				num5 = num6;
@@ -63,7 +63,7 @@ public static class GridUtility
 		return num5;
 	}
 
-	public static List<BattleGrid> _0024Cf(BattleGrid[,] _1, Grid2D _1, int _1, Predicate<BattleGrid> _1)
+	public static List<BattleGrid> _0024df(BattleGrid[,] _1, Grid2D _1, int _1, Predicate<BattleGrid> _1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		int num = 0;
@@ -108,7 +108,7 @@ public static class GridUtility
 		return list;
 	}
 
-	public static bool _0024df(BattleGrid[,] _1, Grid2D _1, int _1, List<BattleGrid> _1)
+	public static bool _0024Df(BattleGrid[,] _1, Grid2D _1, int _1, List<BattleGrid> _1)
 	{
 		int length = _1.GetLength(0);
 		int length2 = _1.GetLength(1);
@@ -184,13 +184,13 @@ public static class GridUtility
 		}
 		_1.Sort((BattleGrid battleGrid, BattleGrid battleGrid2) =>
 		{
-			int num9 = Grid2D._0024YEb(battleGrid._0024dH(), _1) - Grid2D._0024YEb(battleGrid2._0024dH(), _1);
-			return (num9 != 0) ? num9 : (battleGrid._0024dH().GetHashCode() - battleGrid2._0024dH().GetHashCode());
+			int num9 = Grid2D._0024afb(battleGrid._0024DH(), _1) - Grid2D._0024afb(battleGrid2._0024DH(), _1);
+			return (num9 != 0) ? num9 : (battleGrid._0024DH().GetHashCode() - battleGrid2._0024DH().GetHashCode());
 		});
 		return result;
 	}
 
-	public static void _0024Df(BattleGrid[,] _1, Grid2D _1, int _1, Predicate<BattleGrid> _1)
+	public static void _0024ef(BattleGrid[,] _1, Grid2D _1, int _1, Predicate<BattleGrid> _1)
 	{
 		_1.GetLength(0);
 		_1.GetLength(1);
@@ -201,7 +201,7 @@ public static class GridUtility
 		{
 			bool flag = true;
 			list.Clear();
-			flag = _0024df(_1, _1, num2, list);
+			flag = _0024Df(_1, _1, num2, list);
 			if (list.Count > 0)
 			{
 				for (int i = 0; i < list.Count; i++)
@@ -225,7 +225,7 @@ public static class GridUtility
 		}
 	}
 
-	public static Grid2D? _0024ef(BattleGrid[,] _1, Grid2D _1, Predicate<BattleGrid> _1, Grid2D _1)
+	public static Grid2D? _0024Ef(BattleGrid[,] _1, Grid2D _1, Predicate<BattleGrid> _1, Grid2D _1)
 	{
 		_1.GetLength(0);
 		_1.GetLength(1);
@@ -238,14 +238,14 @@ public static class GridUtility
 			flag = true;
 			Grid2D? grid2D = null;
 			list.Clear();
-			flag = _0024df(_1, _1, num, list);
+			flag = _0024Df(_1, _1, num, list);
 			if (list.Count > 0)
 			{
 				for (int i = 0; i < list.Count; i++)
 				{
 					if (_1(list.get_Item(i)))
 					{
-						grid2D = list.get_Item(i)._0024dH();
+						grid2D = list.get_Item(i)._0024DH();
 					}
 					if (grid2D.HasValue)
 					{
@@ -253,7 +253,7 @@ public static class GridUtility
 						{
 							result = grid2D;
 						}
-						else if (_1._0024Bf(result.Value) > _1._0024Bf(grid2D.Value))
+						else if (_1._0024cf(result.Value) > _1._0024cf(grid2D.Value))
 						{
 							result = grid2D;
 						}
@@ -269,7 +269,7 @@ public static class GridUtility
 		return null;
 	}
 
-	public static void _0024Ef(BattleGrid[,] _1, List<BattleGrid> _1, int _1, List<BattleGrid> _1)
+	public static void _0024ff(BattleGrid[,] _1, List<BattleGrid> _1, int _1, List<BattleGrid> _1)
 	{
 		_1.GetLength(0);
 		_1.GetLength(1);
@@ -282,18 +282,18 @@ public static class GridUtility
 			num = _1.Count;
 			for (int i = num2; i < num; i++)
 			{
-				_0024ff(_1, _1.get_Item(i), _1);
+				_0024Ff(_1, _1.get_Item(i), _1);
 			}
 			_1--;
 		}
 	}
 
-	public static void _0024ff(BattleGrid[,] _1, BattleGrid _1, List<BattleGrid> _1)
+	public static void _0024Ff(BattleGrid[,] _1, BattleGrid _1, List<BattleGrid> _1)
 	{
 		int length = _1.GetLength(0);
 		int length2 = _1.GetLength(1);
-		int y = _1._0024dH().m_y;
-		int x = _1._0024dH().m_x;
+		int y = _1._0024DH().m_y;
+		int x = _1._0024DH().m_x;
 		if (y > 0)
 		{
 			BattleGrid battleGrid = _1[y - 1, x];
@@ -328,7 +328,7 @@ public static class GridUtility
 		}
 	}
 
-	public static Grid2D? _0024Ff(this BattleDir _1)
+	public static Grid2D? _0024gf(this BattleDir _1)
 	{
 		return _1 switch
 		{
@@ -340,7 +340,7 @@ public static class GridUtility
 		};
 	}
 
-	public static BattleDir _0024gf(Grid2D _1)
+	public static BattleDir _0024Gf(Grid2D _1)
 	{
 		if (_1.X == 0 && _1.Y > 0)
 		{
@@ -361,7 +361,7 @@ public static class GridUtility
 		return BattleDir.BattleDir_Up;
 	}
 
-	public static List<BattleGrid> _0024Gf(BattleGrid[,] _1, Grid2D _1, int _1, int _1, Predicate<BattleGrid> _1)
+	public static List<BattleGrid> _0024hf(BattleGrid[,] _1, Grid2D _1, int _1, int _1, Predicate<BattleGrid> _1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		int num = _1;
@@ -369,12 +369,12 @@ public static class GridUtility
 		do
 		{
 			list2.Clear();
-			bool flag = _0024df(_1, _1, num, list2);
+			bool flag = _0024Df(_1, _1, num, list2);
 			if (list2.Count > 0)
 			{
 				for (int i = 0; i < list2.Count; i++)
 				{
-					int num2 = Grid2D._0024YEb(list2.get_Item(i)._0024dH(), _1);
+					int num2 = Grid2D._0024afb(list2.get_Item(i)._0024DH(), _1);
 					if (num2 >= _1 && num2 <= _1 && !list.Contains(list2.get_Item(i)) && _1(list2.get_Item(i)))
 					{
 						list.Add(list2.get_Item(i));

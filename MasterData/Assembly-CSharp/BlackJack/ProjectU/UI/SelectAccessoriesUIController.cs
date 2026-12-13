@@ -196,8 +196,8 @@ public class SelectAccessoriesUIController : UIControllerBase
 			if (configDataEnchantmentScrollInfo != null && configDataEnchantmentScrollInfo.Equip == _1)
 			{
 				int num = 0;
-				EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
-				num = ((equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow) ? GamePlay._0024jrd(equipSeparatorType, accessory.InstanceId) : GamePlay._0024XcD(accessory.InstanceId));
+				EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
+				num = ((equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow) ? GamePlay._0024nVd(equipSeparatorType, accessory.InstanceId) : GamePlay._0024whD(accessory.InstanceId));
 				if (num <= 0 || num != m_charId)
 				{
 					InstanceBagItem item = new InstanceBagItem(ItemType.ItemType_EnchantmentScroll, accessory.m_itemId, accessory.InstanceId);
@@ -302,7 +302,7 @@ public class SelectAccessoriesUIController : UIControllerBase
 		{
 			InstanceBagItem instanceBagItem = m_showingAccessoryList.get_Item(itemIndex);
 			int num = 0;
-			num = ((BattleHelper._0024SUb() != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024jrd(BattleHelper._0024SUb(), instanceBagItem.InstanceId) : GamePlay._0024XcD(instanceBagItem.InstanceId));
+			num = ((BattleHelper._0024xUb() != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024nVd(BattleHelper._0024xUb(), instanceBagItem.InstanceId) : GamePlay._0024whD(instanceBagItem.InstanceId));
 			bool flag = m_formationCharIdList.Contains(num);
 			bool flag2 = m_focusItem != null && instanceBagItem.InstanceId == m_focusItem.InstanceId;
 			showingAccessoryUIController.SetItem(instanceBagItem, m_charCareer, flag, flag2);
@@ -342,7 +342,7 @@ public class SelectAccessoriesUIController : UIControllerBase
 			{
 				InstanceBagItem instanceBagItem = m_showingAccessoryList.get_Item(itemIndex);
 				int num = 0;
-				num = ((BattleHelper._0024SUb() != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024jrd(BattleHelper._0024SUb(), instanceBagItem.InstanceId) : GamePlay._0024XcD(instanceBagItem.InstanceId));
+				num = ((BattleHelper._0024xUb() != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024nVd(BattleHelper._0024xUb(), instanceBagItem.InstanceId) : GamePlay._0024whD(instanceBagItem.InstanceId));
 				bool flag = m_formationCharIdList.Contains(num);
 				bool flag2 = m_focusItem != null && instanceBagItem.InstanceId == m_focusItem.InstanceId;
 				showingAccessoryUIController.SetItem(instanceBagItem, m_charCareer, flag, flag2);
@@ -381,17 +381,17 @@ public class SelectAccessoriesUIController : UIControllerBase
 			return;
 		}
 		int num = 0;
-		EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
-		num = ((equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow) ? GamePlay._0024jrd(equipSeparatorType, _1.InstanceId) : GamePlay._0024XcD(_1.InstanceId));
+		EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
+		num = ((equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow) ? GamePlay._0024nVd(equipSeparatorType, _1.InstanceId) : GamePlay._0024whD(_1.InstanceId));
 		if (num <= 0)
 		{
 			OnConfirm(_1);
 			return;
 		}
-		string arg = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.NameStrKey);
-		IStaticActor staticActor = GamePlay._0024ahD(num);
-		string arg2 = ((staticActor != null) ? ConfigDataUtils._0024kGb(staticActor._0024mGd().NameStrKey) : "");
-		string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ScrollInLayed), arg, arg2);
+		string arg = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
+		IStaticActor staticActor = GamePlay._0024qmD(num);
+		string arg2 = ((staticActor != null) ? ConfigDataUtils._0024MGb(staticActor._0024Old().NameStrKey) : "");
+		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ScrollInLayed), arg, arg2);
 		if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ScrollInLayWarning))
 		{
 			MessageBox.Show(text, () =>
@@ -420,7 +420,7 @@ public class SelectAccessoriesUIController : UIControllerBase
 			}
 			return;
 		}
-		EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
+		EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
 		if (equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			CharacterEquipEnchanteNetTask characterEquipEnchanteNetTask = new CharacterEquipEnchanteNetTask(m_charId, _1.InstanceId);
@@ -446,7 +446,7 @@ public class SelectAccessoriesUIController : UIControllerBase
 				{
 					foreach (int effectCharId in equipSeparatorJewelryReqNetTask.m_effectCharIds)
 					{
-						Singleton<EventManager>.Instance._0024sNb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
+						Singleton<EventManager>.Instance._0024VNb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
 					}
 					if (EventOnSelectAccessoryConfirm != null)
 					{
@@ -506,7 +506,7 @@ public class SelectAccessoriesUIController : UIControllerBase
 	{
 		if (!(m_planCtrl == null))
 		{
-			List<JewelryPlanInfo> list = GameStaticVar.gamePlayer._0024AWD(m_charId);
+			List<JewelryPlanInfo> list = GameStaticVar.gamePlayer._0024sBe(m_charId);
 			m_planCtrl.UpdateView(list);
 		}
 	}
@@ -517,8 +517,8 @@ public class SelectAccessoriesUIController : UIControllerBase
 		{
 			return;
 		}
-		EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
-		CharacterDetailDataType characterDetailDataType = BattleHelper._0024QUb();
+		EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
+		CharacterDetailDataType characterDetailDataType = BattleHelper._0024vUb();
 		if (!CustomizedCharacterUIUtility.CanApplyJewelryPlanInfo(characterDetailDataType, m_charId, _1.m_index, out var _2))
 		{
 			CustomizedCharacterUIUtility.HandleApplyJewelryPlanError(_2, _1);
@@ -597,7 +597,7 @@ public class SelectAccessoriesUIController : UIControllerBase
 				EnchantmentSetApplyReq enchantmentSetApplyReq2 = task as EnchantmentSetApplyReq;
 				if (enchantmentSetApplyReq2.Result == 0)
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.JewelryPlanAppliedToChar);
+					Singleton<EventManager>.Instance._0024vNb(EventID.JewelryPlanAppliedToChar);
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_JewelryPlanApplyNoticeTip4);
 					if (EventOnApplyPlan != null)
 					{
@@ -618,9 +618,9 @@ public class SelectAccessoriesUIController : UIControllerBase
 			{
 				foreach (int effectCharId in equipSeparatorJewelryPlanApplyReqNetTask.m_effectCharIds)
 				{
-					Singleton<EventManager>.Instance._0024sNb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
+					Singleton<EventManager>.Instance._0024VNb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
 				}
-				Singleton<EventManager>.Instance._0024sNb(EventID.EquipSeparatorFormationUpdateActorData, m_charId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.EquipSeparatorFormationUpdateActorData, m_charId);
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_JewelryPlanApplyNoticeTip4);
 				if (EventOnApplyPlan != null)
 				{

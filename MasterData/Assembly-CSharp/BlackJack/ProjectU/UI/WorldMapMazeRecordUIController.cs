@@ -41,7 +41,7 @@ public class WorldMapMazeRecordUIController : UIControllerBase
 			Debug.LogError("in WorldMapMazeRecordUIController updateView, get confWorldmap error !");
 			return;
 		}
-		foreach (KeyValuePair<int, int> item in m_playerContext.GamePlayer._0024sYd(configDataWorldMapInfo.GroupId))
+		foreach (KeyValuePair<int, int> item in m_playerContext.GamePlayer._0024PDD(configDataWorldMapInfo.GroupId))
 		{
 			bool _2 = false;
 			m_descObjectPool.Allocate(out _2).ShowView(item.Key, item.Value);

@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Common;
 
 public static class SkillExtensions
 {
-	public static int _0024YGA(this ISkill _1)
+	public static int _0024VGA(this ISkill _1)
 	{
-		if (!_1._0024EoC())
+		if (!_1._0024BSC())
 		{
 			return -1;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024foC()).AngerSkillIds.IndexOf(_1._0024AoC());
+		return ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024cSC()).AngerSkillIds.IndexOf(_1._0024XsC());
 	}
 
-	public static int _0024zGA(this ISkill _1)
+	public static int _0024wGA(this ISkill _1)
 	{
-		if (!_1._0024EoC())
+		if (!_1._0024BSC())
 		{
 			return 0;
 		}
-		return Math.Max(ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024foC()).AngerSkillIds.Count - 1, 0);
+		return Math.Max(ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024cSC()).AngerSkillIds.Count - 1, 0);
 	}
 
-	public static int _0024ZGA(this ISkill _1)
+	public static int _0024WGA(this ISkill _1)
 	{
-		if (!_1._0024EoC())
+		if (!_1._0024BSC())
 		{
 			return 0;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024foC()).AngerNecessary;
+		return ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024cSC()).AngerNecessary;
 	}
 
-	public static int _0024ahA(this ISkill _1)
+	public static int _0024xGA(this ISkill _1)
 	{
-		if (_1._0024EoC())
+		if (_1._0024BSC())
 		{
-			ConfigDataSkillAngerSlotInfo configDataSkillAngerSlotInfo = ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024foC());
+			ConfigDataSkillAngerSlotInfo configDataSkillAngerSlotInfo = ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_1._0024cSC());
 			if (configDataSkillAngerSlotInfo != null && configDataSkillAngerSlotInfo.AngerSkillIds.Count > 0)
 			{
 				return configDataSkillAngerSlotInfo.AngerSkillIds.get_Item(0);
 			}
 		}
-		return _1._0024AoC();
+		return _1._0024XsC();
 	}
 }

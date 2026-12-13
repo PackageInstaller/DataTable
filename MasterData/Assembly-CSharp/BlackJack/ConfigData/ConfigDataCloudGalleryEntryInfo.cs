@@ -167,7 +167,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 	}
 
-	public string BonusTitle => ConfigDataUtils._0024kGb(BonusTitleStrKey);
+	public string BonusTitle => ConfigDataUtils._0024MGb(BonusTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string BonusDesc1StrKey
@@ -182,7 +182,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 	}
 
-	public string BonusDesc1 => ConfigDataUtils._0024kGb(BonusDesc1StrKey);
+	public string BonusDesc1 => ConfigDataUtils._0024MGb(BonusDesc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string BonusDesc2StrKey
@@ -197,7 +197,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 	}
 
-	public string BonusDesc2 => ConfigDataUtils._0024kGb(BonusDesc2StrKey);
+	public string BonusDesc2 => ConfigDataUtils._0024MGb(BonusDesc2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCloudGalleryEntryInfo()

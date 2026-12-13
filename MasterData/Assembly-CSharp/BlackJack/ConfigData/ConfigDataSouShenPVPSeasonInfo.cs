@@ -134,7 +134,7 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenPVPSeasonInfo()

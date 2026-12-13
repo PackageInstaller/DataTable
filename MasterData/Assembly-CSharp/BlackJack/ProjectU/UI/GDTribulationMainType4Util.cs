@@ -154,7 +154,7 @@ public static class GDTribulationMainType4Util
 		int num = configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.Max((GDChallengeLevelInfo gDChallengeLevelInfo) => gDChallengeLevelInfo.Diff);
 		if (gDTribulationLevelInfo != null)
 		{
-			return !gDTribulationLevelInfo._0024yib(num);
+			return !gDTribulationLevelInfo._0024AIb(num);
 		}
 		return true;
 	}

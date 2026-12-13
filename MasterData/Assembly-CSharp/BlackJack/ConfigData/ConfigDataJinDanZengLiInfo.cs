@@ -124,7 +124,7 @@ public sealed class ConfigDataJinDanZengLiInfo : IMessage<ConfigDataJinDanZengLi
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataJinDanZengLiInfo()

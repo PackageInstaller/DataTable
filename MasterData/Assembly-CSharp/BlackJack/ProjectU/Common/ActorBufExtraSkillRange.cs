@@ -12,18 +12,18 @@ public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 		if (m_srcActorChar != null)
 		{
-			m_srcActorChar._0024PcC(this);
+			m_srcActorChar._0024lGC(this);
 		}
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
+		base._0024HkC();
 		if (m_srcActorChar == null)
 		{
 			return;
@@ -34,18 +34,18 @@ public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 			if (m_srcActorChar == battleActorBase)
 			{
 				m_srcActorChar.EventOnActorRetreat -= _0024VO;
-				m_owner._0024JcC(this);
+				m_owner._0024fGC(this);
 			}
 		};
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
 		if (m_srcActorChar != null)
 		{
-			m_srcActorChar._0024qcC(this);
+			m_srcActorChar._0024LGC(this);
 		}
-		base._0024pFC();
+		base._0024LkC();
 	}
 
 	private void _0024VO(BattleActorBase _1)
@@ -54,7 +54,7 @@ public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 		if (m_srcActorChar == _1)
 		{
 			m_srcActorChar.EventOnActorRetreat -= _0024VO;
-			m_owner._0024JcC(this);
+			m_owner._0024fGC(this);
 		}
 	}
 
@@ -69,22 +69,22 @@ public class ActorBufExtraSkillRange : ActorBufBase, IActorBufWithCountLimit
 		{
 			return;
 		}
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024tNC();
-		BattleGrid battleGrid = m_owner._0024WbC();
-		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024By(battleActorEnv, battleGrid, _0024wO());
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024qsC();
+		BattleGrid battleGrid = m_owner._0024SFC();
+		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(battleActorEnv, battleGrid, _0024wO());
 		foreach (BattleGrid grid in listUsePool)
 		{
-			if ((_1 == null || _1(grid, m_owner)) && !_1.Exists((T val) => val._0024Oad() == grid))
+			if ((_1 == null || _1(grid, m_owner)) && !_1.Exists((T val) => val._0024QEd() == grid))
 			{
 				T item = new T();
-				item._0024oad(grid);
+				item._0024qEd(grid);
 				_1.Add(item);
 			}
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 	}
 
-	public int _0024AGC()
+	public int _0024xKC()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{

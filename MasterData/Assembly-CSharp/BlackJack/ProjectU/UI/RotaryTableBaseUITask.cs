@@ -94,12 +94,12 @@ public class RotaryTableBaseUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024gJd(PlayerContext_OnCurrencyChange);
+		m_playerContext.GamePlayer._0024jod(PlayerContext_OnCurrencyChange);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024GJd(PlayerContext_OnCurrencyChange);
+		m_playerContext.GamePlayer._0024Jod(PlayerContext_OnCurrencyChange);
 		base.UnregisterPlayerContextEvents();
 	}
 

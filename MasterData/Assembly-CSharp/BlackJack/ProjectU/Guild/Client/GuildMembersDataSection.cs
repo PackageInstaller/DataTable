@@ -12,9 +12,9 @@ public class GuildMembersDataSection : GuildMembersDataSectionBase, IGuildDataSe
 		ProGuildMemberDSInfo proGuildMemberDSInfo = _1 as ProGuildMemberDSInfo;
 		foreach (ProGuildMemberInfo item in proGuildMemberDSInfo.MembersInfo)
 		{
-			m_members.Add(PBTransformer._0024AAB(item));
+			m_members.Add(PBTransformer._0024gAB(item));
 		}
 		m_applyUsers.AddRange(proGuildMemberDSInfo.ApplyUsers);
-		_0024jcb((ushort)proGuildMemberDSInfo.Version, (ushort)proGuildMemberDSInfo.Version);
+		_0024Kcb((ushort)proGuildMemberDSInfo.Version, (ushort)proGuildMemberDSInfo.Version);
 	}
 }

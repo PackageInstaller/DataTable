@@ -69,6 +69,6 @@ public class ActorHeadAnnounceProcessClip : ProcessClip
 		}
 		EAnnounceType eAnnounceType = ((m_skillType == SkillTypeEnum.PositiveSkill) ? EAnnounceType.SkillChange : EAnnounceType.PassiveSkillChange);
 		int num2 = ((m_newSkillParentId != 0) ? m_newSkillParentId : m_newSkillId);
-		BattleHelper._0024Tub(sceneActor, "SkillAnnounce", null, m_isNeedSceneDark, eAnnounceType, m_skillId, num2, _1: false, ProcessType.ProcessType_None, End).Start();
+		BattleHelper._0024yub(sceneActor, "SkillAnnounce", null, m_isNeedSceneDark, eAnnounceType, m_skillId, num2, _1: false, ProcessType.ProcessType_None, End).Start();
 	}
 }

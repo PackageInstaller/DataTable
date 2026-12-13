@@ -49,7 +49,7 @@ public class FaBaoExchangeItemUICtrl : UIControllerBase
 		m_itemConf = _1;
 		m_exchangeConf = _1;
 		m_count = 0;
-		m_maxCount = GameStaticVar.gamePlayer._0024MOd(_1.ID, _1.ItemType);
+		m_maxCount = GameStaticVar.gamePlayer._0024Qtd(_1.ID, _1.ItemType);
 		ShowInternal();
 	}
 

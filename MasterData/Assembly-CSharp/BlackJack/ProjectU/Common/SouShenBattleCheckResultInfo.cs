@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenBattleCheckResultInfo
 {
 	[CompilerGenerated]
-	private int _0024aRA;
+	private int _0024KsA;
 
 	[CompilerGenerated]
-	private bool _0024ARA;
+	private bool _0024lsA;
 
 	[CompilerGenerated]
-	private List<int> _0024bRA;
+	private List<int> _0024LsA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024BRA;
+	private BattleResultStatInfo _0024msA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024aRA;
+			return _0024KsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aRA = value;
+			_0024KsA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class SouShenBattleCheckResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ARA;
+			return _0024lsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ARA = value;
+			_0024lsA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class SouShenBattleCheckResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bRA;
+			return _0024LsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bRA = value;
+			_0024LsA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class SouShenBattleCheckResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BRA;
+			return _0024msA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BRA = value;
+			_0024msA = value;
 		}
 	}
 

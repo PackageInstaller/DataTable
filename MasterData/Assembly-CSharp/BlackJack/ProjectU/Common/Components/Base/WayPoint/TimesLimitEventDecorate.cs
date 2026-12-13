@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public class TimesLimitEventDecorate : EventDecorateBase
 {
-	public static bool _0024vRc(int _1)
+	public static bool _0024rwc(int _1)
 	{
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
 		if (configDataWayPointEventInfo == null)
@@ -30,24 +30,24 @@ public class TimesLimitEventDecorate : EventDecorateBase
 	{
 	}
 
-	public override bool _0024SfE(out int _1, int _1 = 0)
+	public override bool _0024jME(out int _1, int _1 = 0)
 	{
-		if (!base._0024SfE(out _1, _1))
+		if (!base._0024jME(out _1, _1))
 		{
 			return false;
 		}
-		List<ConfigDataWayPointEventGroupInfo> groups = m_event._0024VfE().Groups;
+		List<ConfigDataWayPointEventGroupInfo> groups = m_event._0024mME().Groups;
 		if (groups != null)
 		{
 			foreach (ConfigDataWayPointEventGroupInfo item in groups)
 			{
-				int num = m_dc._0024cDE(item.ID);
+				int num = m_dc._0024SKE(item.ID);
 				if (item.TotalTimesLimit > 0 && item.TotalTimesLimit <= num)
 				{
 					_1 = 3121;
 					return false;
 				}
-				int num2 = m_dc._0024CDE(item.ID);
+				int num2 = m_dc._0024tKE(item.ID);
 				if (item.DailyTimesLimit > 0 && item.DailyTimesLimit <= num2)
 				{
 					_1 = 3122;
@@ -56,7 +56,7 @@ public class TimesLimitEventDecorate : EventDecorateBase
 			}
 		}
 		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(m_eventId);
-		if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.TimesLimit > 0 && configDataWayPointEventLogicFuncInfo.TimesLimit <= m_dc._0024YdE(m_eventId))
+		if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.TimesLimit > 0 && configDataWayPointEventLogicFuncInfo.TimesLimit <= m_dc._0024pKE(m_eventId))
 		{
 			_1 = 3121;
 			return false;
@@ -64,15 +64,15 @@ public class TimesLimitEventDecorate : EventDecorateBase
 		return true;
 	}
 
-	private int _0024VRc()
+	private int _0024Rwc()
 	{
 		int num = int.MaxValue;
-		List<ConfigDataWayPointEventGroupInfo> groups = m_event._0024VfE().Groups;
+		List<ConfigDataWayPointEventGroupInfo> groups = m_event._0024mME().Groups;
 		if (groups != null)
 		{
 			foreach (ConfigDataWayPointEventGroupInfo item in groups)
 			{
-				m_dc._0024cDE(item.ID);
+				m_dc._0024SKE(item.ID);
 				if (item.TotalTimesLimit > 0)
 				{
 					num = Math.Min(num, item.TotalTimesLimit);
@@ -87,31 +87,31 @@ public class TimesLimitEventDecorate : EventDecorateBase
 		return num;
 	}
 
-	public override bool _0024TfE(byte _1 = 0)
+	public override bool _0024kME(byte _1 = 0)
 	{
-		return m_dc._0024xdE(m_eventId, _1);
+		return m_dc._0024NKE(m_eventId, _1);
 	}
 
-	public override void _0024UfE(int _1)
+	public override void _0024lME(int _1)
 	{
-		int num = m_dc._0024YdE(m_eventId);
-		m_dc._0024ydE(m_eventId, (sbyte)(num + 1));
-		int num2 = m_dc._0024ZdE(m_eventId);
-		m_dc._0024zdE(m_eventId, (sbyte)(num2 + 1));
-		base._0024UfE(_1);
+		int num = m_dc._0024pKE(m_eventId);
+		m_dc._0024OKE(m_eventId, (sbyte)(num + 1));
+		int num2 = m_dc._0024qKE(m_eventId);
+		m_dc._0024PKE(m_eventId, (sbyte)(num2 + 1));
+		base._0024lME(_1);
 	}
 
-	public bool _0024wRc()
+	public bool _0024swc()
 	{
-		int num = _0024VRc();
-		return m_dc._0024YdE(m_eventId) >= num;
+		int num = _0024Rwc();
+		return m_dc._0024pKE(m_eventId) >= num;
 	}
 
-	public int _0024WRc()
+	public int _0024Swc()
 	{
 		int num = int.MaxValue;
 		int num2 = int.MaxValue;
-		List<ConfigDataWayPointEventGroupInfo> groups = _0024VfE().Groups;
+		List<ConfigDataWayPointEventGroupInfo> groups = _0024mME().Groups;
 		if (groups != null)
 		{
 			foreach (ConfigDataWayPointEventGroupInfo item in groups)
@@ -126,8 +126,8 @@ public class TimesLimitEventDecorate : EventDecorateBase
 				}
 			}
 		}
-		int num3 = m_dc._0024ZdE(m_eventId);
-		int num4 = m_dc._0024YdE(m_eventId);
+		int num3 = m_dc._0024qKE(m_eventId);
+		int num4 = m_dc._0024pKE(m_eventId);
 		if (m_logicData == null)
 		{
 			return num;

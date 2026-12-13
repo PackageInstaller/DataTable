@@ -36,7 +36,7 @@ public class FreshActivitySendGetMissionRewardTask : NetWorkTaskBase
 		{
 			Debug.LogError("Mission Miss");
 		}
-		if ((_1 != null && _1._0024GBe() == m_iMissionId) || _1 == m_iMissionId)
+		if ((_1 != null && _1._0024SHe() == m_iMissionId) || _1 == m_iMissionId)
 		{
 			OnTransactionComplete();
 		}

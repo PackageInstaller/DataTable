@@ -6,63 +6,63 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerMissionBase
 {
-	IEnumerable<ILBGamePlayerProcessingMissionBase> _0024tRD();
+	IEnumerable<ILBGamePlayerProcessingMissionBase> _0024KxD();
 
-	IEnumerable<ILBGamePlayerProcessingMissionBase> _0024TRD(MissionType _1);
+	IEnumerable<ILBGamePlayerProcessingMissionBase> _0024lxD(MissionType _1);
 
-	IEnumerable<int> _0024uRD();
+	IEnumerable<int> _0024LxD();
 
-	ILBGamePlayerProcessingMissionBase _0024URD(int _1);
+	ILBGamePlayerProcessingMissionBase _0024mxD(int _1);
 
-	bool _0024ZRD(int _1);
+	bool _0024rxD(int _1);
 
-	bool _0024asD(int _1);
+	bool _0024RxD(int _1);
 
-	bool _0024vsD(int _1);
+	bool _0024MXD(int _1);
 
-	bool _0024VsD(ILBGamePlayerProcessingMissionBase _1);
+	bool _0024nXD(ILBGamePlayerProcessingMissionBase _1);
 
-	int _0024wsD(int _1);
+	int _0024NXD(int _1);
 
-	NoviceStageStatus _0024WsD(int _1, int _1);
+	NoviceStageStatus _0024oXD(int _1, int _1);
 
-	List<ILBGamePlayerProcessingMissionBase> _0024xsD(int _1);
+	List<ILBGamePlayerProcessingMissionBase> _0024OXD(int _1);
 
-	List<int> _0024XsD(int _1);
+	List<int> _0024pXD(int _1);
 
-	DateTime _0024ysD();
+	DateTime _0024PXD();
 
-	bool _0024YsD();
+	bool _0024qXD();
 
-	int _0024zsD();
+	int _0024QXD();
 
-	bool _0024ZsD(int _1, int _1, out int _1);
+	bool _0024rXD(int _1, int _1, out int _1);
 
-	int _0024aSD();
+	int _0024RXD();
 
-	int _0024ASD();
+	int _0024sXD();
 
-	int _0024bSD(int _1);
+	int _0024SXD(int _1);
 
-	DateTime _0024BSD();
+	DateTime _0024tXD();
 
-	bool _0024cSD(int _1, out ILBGamePlayerProcessingMissionBase _1, out int _1, bool _1 = true, bool _1 = false);
+	bool _0024TXD(int _1, out ILBGamePlayerProcessingMissionBase _1, out int _1, bool _1 = true, bool _1 = false);
 
-	void _0024vRD(IEnumerable<GlobalMissionInfo> _1);
+	void _0024MxD(IEnumerable<GlobalMissionInfo> _1);
 
-	DateTime _0024VRD();
+	DateTime _0024nxD();
 
-	bool _0024wRD();
+	bool _0024NxD();
 
-	bool _0024WRD(int _1, bool _1, out int _1);
+	bool _0024oxD(int _1, bool _1, out int _1);
 
-	bool _0024xRD(out int _1);
+	bool _0024OxD(out int _1);
 
-	bool _0024XRD(int _1, out int _1);
+	bool _0024pxD(int _1, out int _1);
 
-	GameFunctionType _0024Qtd(MissionType _1);
+	GameFunctionType _0024Ayd(MissionType _1);
 
-	bool _0024yRD(int _1, out int _1);
+	bool _0024PxD(int _1, out int _1);
 
-	void _0024YRD(int _1);
+	void _0024qxD(int _1);
 }

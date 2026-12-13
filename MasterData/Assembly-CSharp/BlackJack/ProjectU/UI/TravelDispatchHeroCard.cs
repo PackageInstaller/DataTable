@@ -97,7 +97,7 @@ public class TravelDispatchHeroCard : UIControllerBase
 	{
 		CharId = _1;
 		ContextCity = _1;
-		string text = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).NameStrKey);
+		string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).NameStrKey);
 		HomeTravelCharacterInfo characterInfo = _1.GetCharacterInfo(_1);
 		if (characterInfo == null)
 		{

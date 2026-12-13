@@ -10,10 +10,10 @@ public sealed class VoteDataSection : VoteDataSectionBase, IClientDataSection, I
 	{
 		ClearInitedData();
 		VoteDataSectionNtf voteDataSectionNtf = _1 as VoteDataSectionNtf;
-		_0024jcb((ushort)voteDataSectionNtf.Version, (ushort)voteDataSectionNtf.Version);
+		_0024Kcb((ushort)voteDataSectionNtf.Version, (ushort)voteDataSectionNtf.Version);
 		foreach (ProVoteEntryInfo voteInfo in voteDataSectionNtf.VoteInfos)
 		{
-			VoteEntryInfo voteEntryInfo = PBTransformer._0024EgB(voteInfo);
+			VoteEntryInfo voteEntryInfo = PBTransformer._0024iGB(voteInfo);
 			if (voteEntryInfo != null)
 			{
 				m_entryInfos.set_Item(voteEntryInfo.Id, voteEntryInfo);

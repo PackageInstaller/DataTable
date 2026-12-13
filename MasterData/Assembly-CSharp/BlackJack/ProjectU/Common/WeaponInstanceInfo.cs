@@ -41,7 +41,7 @@ public class WeaponInstanceInfo
 		}
 		if (_1.OutSideEnhance != null)
 		{
-			OutSideEnhance = _1.OutSideEnhance._0024RFb();
+			OutSideEnhance = _1.OutSideEnhance._0024uFb();
 		}
 	}
 
@@ -53,33 +53,33 @@ public class WeaponInstanceInfo
 		}
 		if (CharId != weaponInstanceInfo.CharId || WeaponId != weaponInstanceInfo.WeaponId || EnhanceLevel != weaponInstanceInfo.EnhanceLevel || Grade != weaponInstanceInfo.Grade)
 		{
-			DebugUtility._0024Pdb("WeaponInstanceInfo::Equals CharId:{0} = dest.CharId:{1} || WeaponId:{2} != dest.WeaponId:{3} || EnhanceLevel:{4} != dest.EnhanceLevel:{5} || Grade:{6} != dest.Grade:{7}", CharId, weaponInstanceInfo.CharId, WeaponId, weaponInstanceInfo.WeaponId, EnhanceLevel, weaponInstanceInfo.EnhanceLevel, Grade, weaponInstanceInfo.Grade);
+			DebugUtility._0024rdb("WeaponInstanceInfo::Equals CharId:{0} = dest.CharId:{1} || WeaponId:{2} != dest.WeaponId:{3} || EnhanceLevel:{4} != dest.EnhanceLevel:{5} || Grade:{6} != dest.Grade:{7}", CharId, weaponInstanceInfo.CharId, WeaponId, weaponInstanceInfo.WeaponId, EnhanceLevel, weaponInstanceInfo.EnhanceLevel, Grade, weaponInstanceInfo.Grade);
 			return false;
 		}
-		if (!CollectionComparer._0024odb(SoulItemInfos, weaponInstanceInfo.SoulItemInfos))
+		if (!CollectionComparer._0024Pdb(SoulItemInfos, weaponInstanceInfo.SoulItemInfos))
 		{
-			DebugUtility._0024Pdb("WeaponInstanceInfo::Equals CollectionComparer.CheckEqual(SoulItemInfos, dest.SoulItemInfos)");
-			_0024sFb(SoulItemInfos, "SoulItemInfos");
-			_0024sFb(weaponInstanceInfo.SoulItemInfos, "dest.SoulItemInfos");
+			DebugUtility._0024rdb("WeaponInstanceInfo::Equals CollectionComparer.CheckEqual(SoulItemInfos, dest.SoulItemInfos)");
+			_0024UFb(SoulItemInfos, "SoulItemInfos");
+			_0024UFb(weaponInstanceInfo.SoulItemInfos, "dest.SoulItemInfos");
 			return false;
 		}
 		if (OutSideEnhance != null)
 		{
 			if (!OutSideEnhance.Equals(weaponInstanceInfo.OutSideEnhance))
 			{
-				DebugUtility._0024Pdb("WeaponInstanceInfo::Equals OutSideEnhance.Equals failed");
+				DebugUtility._0024rdb("WeaponInstanceInfo::Equals OutSideEnhance.Equals failed");
 				return false;
 			}
 		}
 		else if (weaponInstanceInfo.OutSideEnhance != null)
 		{
-			DebugUtility._0024Pdb("WeaponInstanceInfo::Equals OutSideEnhance.Equals failed");
+			DebugUtility._0024rdb("WeaponInstanceInfo::Equals OutSideEnhance.Equals failed");
 			return false;
 		}
 		return true;
 	}
 
-	private void _0024sFb(SoulItemInfo[] _1, string _1)
+	private void _0024UFb(SoulItemInfo[] _1, string _1)
 	{
 		if (SoulItemInfos == null || _1.Length == 0)
 		{
@@ -89,7 +89,7 @@ public class WeaponInstanceInfo
 		{
 			if (_1[i] != null)
 			{
-				DebugUtility._0024Pdb(_1 + ".[{0}]:{1}", i, _1[i].ToString());
+				DebugUtility._0024rdb(_1 + ".[{0}]:{1}", i, _1[i].ToString());
 			}
 		}
 	}
@@ -99,7 +99,7 @@ public class WeaponInstanceInfo
 		return base.GetHashCode();
 	}
 
-	public WeaponInstanceInfo _0024SFb()
+	public WeaponInstanceInfo _0024vFb()
 	{
 		WeaponInstanceInfo weaponInstanceInfo = new WeaponInstanceInfo();
 		weaponInstanceInfo.CharId = CharId;
@@ -110,12 +110,12 @@ public class WeaponInstanceInfo
 		{
 			if (SoulItemInfos[i] != null)
 			{
-				weaponInstanceInfo.SoulItemInfos[i] = (SoulItemInfo)SoulItemInfos[i]._0024bCd();
+				weaponInstanceInfo.SoulItemInfos[i] = (SoulItemInfo)SoulItemInfos[i]._0024dhd();
 			}
 		}
 		if (OutSideEnhance != null)
 		{
-			weaponInstanceInfo.OutSideEnhance = OutSideEnhance._0024RFb();
+			weaponInstanceInfo.OutSideEnhance = OutSideEnhance._0024uFb();
 		}
 		return weaponInstanceInfo;
 	}

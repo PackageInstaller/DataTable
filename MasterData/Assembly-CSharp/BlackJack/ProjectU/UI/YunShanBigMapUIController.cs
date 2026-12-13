@@ -336,7 +336,7 @@ public class YunShanBigMapUIController : UIControllerBase
 			YunShanMapStoryItemUIController yunShanMapStoryItemUIController = storyAreaItem as YunShanMapStoryItemUIController;
 			if (yunShanMapStoryItemUIController != null)
 			{
-				if (!GameStaticVar.gamePlayer._0024RZD(storyAreaItem.AreaId))
+				if (!GameStaticVar.gamePlayer._0024OFe(storyAreaItem.AreaId))
 				{
 					break;
 				}

@@ -60,8 +60,8 @@ public class GuildExpeditDynamicItem : MonoBehaviour
 				m_headImgs[i].sprite = AssetUtility.GetSprite(GuildUIUtil.GetCircleHeadPath(_1.Characters.get_Item(i)));
 			}
 			GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(_1.UserId);
-			string arg = ((guildMemeberInfoByUserId != null && guildMemeberInfoByUserId.Summary != null) ? guildMemeberInfoByUserId.Summary.Name : ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditNotMember));
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditFightCharacter), arg);
+			string arg = ((guildMemeberInfoByUserId != null && guildMemeberInfoByUserId.Summary != null) ? guildMemeberInfoByUserId.Summary.Name : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditNotMember));
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditFightCharacter), arg);
 		}
 	}
 }

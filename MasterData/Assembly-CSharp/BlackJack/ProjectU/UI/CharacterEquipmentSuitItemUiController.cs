@@ -22,7 +22,7 @@ public sealed class CharacterEquipmentSuitItemUiController : UIControllerBase
 	{
 		bool flag = CharacterUtil.IsCharacterSuitInfoActive(_1, _1);
 		ConfigDataCharacterEquipSuitInfo configDataCharacterEquipSuitInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEquipSuitInfo(_1);
-		m_text.text = ConfigDataUtils._0024kGb(configDataCharacterEquipSuitInfo.DescStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(configDataCharacterEquipSuitInfo.DescStrKey);
 		if (flag)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");

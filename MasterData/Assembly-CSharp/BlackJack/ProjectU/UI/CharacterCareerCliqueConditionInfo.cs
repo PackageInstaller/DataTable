@@ -14,6 +14,6 @@ public class CharacterCareerCliqueConditionInfo : CliqueSingleParamBoolCondition
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024ibC() == (CareerType)GetParam(0);
+		return _1._0024eFC() == (CareerType)GetParam(0);
 	}
 }

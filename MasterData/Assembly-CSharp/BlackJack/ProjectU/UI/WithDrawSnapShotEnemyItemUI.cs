@@ -42,7 +42,7 @@ public class WithDrawSnapShotEnemyItemUI : UIControllerBase
 		{
 			int iD = configDataCharacterInfo.GetCharacterShowInfo(_1.CharacterShowConfigId).ID;
 			string text = configDataCharacterInfo.GetCharacterCircleHeadIconPath(iD);
-			string text2 = ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_RegretSelectDefault);
+			string text2 = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_RegretSelectDefault);
 			if (string.IsNullOrEmpty(text))
 			{
 				text = text2;

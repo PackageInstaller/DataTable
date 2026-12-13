@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleGridWrapper
 {
-	void _0024oad(BattleGrid _1);
+	void _0024qEd(BattleGrid _1);
 
-	BattleGrid _0024Oad();
+	BattleGrid _0024QEd();
 }

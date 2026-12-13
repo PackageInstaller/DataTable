@@ -65,7 +65,7 @@ public class TianDiJourneyTrophyUITask : UITask
 			return false;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out _2))
 		{
 			if (_1)
 			{
@@ -98,7 +98,7 @@ public class TianDiJourneyTrophyUITask : UITask
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_TIANDIJOURNEY_TROPHY, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_TIANDIJOURNEY_TROPHY, flag ? 1 : 0);
 		return flag;
 	}
 
@@ -199,7 +199,7 @@ public class TianDiJourneyTrophyUITask : UITask
 		{
 			return;
 		}
-		BusinessCardGetNetTask netTask = new BusinessCardGetNetTask(projectUPlayerContext.GamePlayer._0024PeD());
+		BusinessCardGetNetTask netTask = new BusinessCardGetNetTask(projectUPlayerContext.GamePlayer._0024ojD());
 		netTask.EventOnStop += (Task task) =>
 		{
 			if ((task as BusinessCardGetNetTask).Result != 0)
@@ -228,9 +228,9 @@ public class TianDiJourneyTrophyUITask : UITask
 		{
 			return false;
 		}
-		foreach (ILBGamePlayerProcessingMissionBase item in projectUPlayerContext.GamePlayer._0024tRD())
+		foreach (ILBGamePlayerProcessingMissionBase item in projectUPlayerContext.GamePlayer._0024KxD())
 		{
-			if (item._0024FBe().MissionType == _1 && item._0024hBe())
+			if (item._0024RHe().MissionType == _1 && item._0024tHe())
 			{
 				return true;
 			}

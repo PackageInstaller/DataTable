@@ -144,7 +144,7 @@ public class WuDaoCupProsperityLevelUpUITask(string _1) : UITask("WuDaoCupProspe
 			if (flag)
 			{
 				Pause();
-				Singleton<EventManager>.Instance._0024RNb(EventID.WuDaoCupLevelUpEnd);
+				Singleton<EventManager>.Instance._0024vNb(EventID.WuDaoCupLevelUpEnd);
 			}
 		});
 	}

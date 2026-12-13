@@ -68,7 +68,7 @@ public class XiYouRogueRefinerInfoCommonController : UIControllerBase
 		{
 			if (null != m_refinerCtrl)
 			{
-				m_refinerCtrl.UpdateView(_1._0024nLb());
+				m_refinerCtrl.UpdateView(_1._0024QLb());
 			}
 			if (null != m_refinerPreviewCtrl)
 			{

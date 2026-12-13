@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildMissionDataContainerBase
 {
-	GuildMissionInfo _0024oYc(int _1);
+	GuildMissionInfo _0024kdC(int _1);
 
-	List<GuildMissionInfo> _0024OYc();
+	List<GuildMissionInfo> _0024KdC();
 
-	bool _0024pYc(GuildMissionInfo _1);
+	bool _0024ldC(GuildMissionInfo _1);
 
-	bool _0024PYc(int _1);
+	bool _0024LdC(int _1);
 
-	void _0024qYc(int _1, int _1, int _1);
+	void _0024mdC(int _1, int _1, int _1);
 
-	void _0024QYc(int _1);
+	void _0024MdC(int _1);
 
-	void _0024rYc(int _1, string _1);
+	void _0024ndC(int _1, string _1);
 }

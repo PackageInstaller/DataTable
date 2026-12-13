@@ -105,9 +105,9 @@ public class MazeBoxUIController : UIControllerBase
 		{
 			BagUtilty.GetItemNum(configDataMazeInfo.MirrortemId);
 			RepeatedField<int> rollEventList = configDataMazeInfo.RollEventList;
-			int count = rollEventList.FindAll((int num) => GameStaticVar.gamePlayer._0024LrD(num)).Count;
+			int count = rollEventList.FindAll((int num) => GameStaticVar.gamePlayer._0024dWD(num)).Count;
 			RepeatedField<int> stoneEventList = configDataMazeInfo.StoneEventList;
-			int count2 = stoneEventList.FindAll((int num) => GameStaticVar.gamePlayer._0024LrD(num)).Count;
+			int count2 = stoneEventList.FindAll((int num) => GameStaticVar.gamePlayer._0024dWD(num)).Count;
 			text = count + "/" + rollEventList.Count;
 			m_rollText.text = UIUtility.AddColorTag(text, (count == rollEventList.Count) ? m_greenColor : Color.white);
 			text = count2 + "/" + stoneEventList.Count;

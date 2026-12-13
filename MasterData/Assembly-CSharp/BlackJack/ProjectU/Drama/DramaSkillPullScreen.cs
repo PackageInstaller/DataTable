@@ -130,7 +130,7 @@ public class DramaSkillPullScreen : DramaBase
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillId);
 			if (configDataSkillInfo != null)
 			{
-				CheckBuffNameIcon("Skill", m_skillId, ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey), configDataSkillInfo.Icon);
+				CheckBuffNameIcon("Skill", m_skillId, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey), configDataSkillInfo.Icon);
 				if (m_useBig)
 				{
 					BattlePerformUITask.Instance.PullSkillScreen(m_actorId, EAnnounceType.Skill, m_skillId, m_processType);
@@ -146,7 +146,7 @@ public class DramaSkillPullScreen : DramaBase
 			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(m_buffId);
 			if (configDataActorBufInfo != null)
 			{
-				CheckBuffNameIcon("Buff", m_buffId, ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey), configDataActorBufInfo.Icon);
+				CheckBuffNameIcon("Buff", m_buffId, ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey), configDataActorBufInfo.Icon);
 				BattlePerformUITask.Instance.ShowAnnounce(m_actorId, EAnnounceType.Buff, m_buffId, 0);
 			}
 		}

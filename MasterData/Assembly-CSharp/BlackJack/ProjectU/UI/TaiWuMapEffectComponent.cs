@@ -53,7 +53,7 @@ public class TaiWuMapEffectComponent : TaiWuMapComponentBase
 			return false;
 		}
 		int _2;
-		return GameStaticVar.gamePlayer._0024kkD(_1, out _2);
+		return GameStaticVar.gamePlayer._0024aPD(_1, out _2);
 	}
 
 	private static void SetEffectVisible(GameObject _1, bool _1)

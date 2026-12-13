@@ -49,7 +49,7 @@ public class WishJewelryRewardPreviewPanelUIController : UIControllerBase
 
 	public void UpdatePanel(int _1)
 	{
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024cXD(_1);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(_1);
 		m_itemPool.Deactive();
 		int num = 0;
 		foreach (int poolId in configDataWishJewelryOperationalInfo.PoolIds)

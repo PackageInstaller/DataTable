@@ -41,7 +41,7 @@ public class HallCurrencyItemUICtrl : UIControllerBase
 		UIUtility.SetItemIcon(m_iconImage, ItemId, ItemType);
 		if ((bool)m_text)
 		{
-			m_text.text = (m_isShowMaxCount ? $"{BagUtilty.GetItemNum(ItemId, ItemType)}/{GameStaticVar.gamePlayer._0024iCD(ItemType, ItemId)}" : BagUtilty.GetItemNum(ItemId, ItemType).ToString());
+			m_text.text = (m_isShowMaxCount ? $"{BagUtilty.GetItemNum(ItemId, ItemType)}/{GameStaticVar.gamePlayer._0024GHD(ItemType, ItemId)}" : BagUtilty.GetItemNum(ItemId, ItemType).ToString());
 		}
 	}
 

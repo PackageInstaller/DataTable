@@ -135043,7 +135043,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (m_homologySkillChildId2ParentId.ContainsKey(funcParam))
 				{
-					DebugUtility._0024Pdb("Config SkillInfo error: skillid {0} homologySkill child skillid  {1} repeat. One Child only has One Parent", item2.Value.ID, funcParam);
+					DebugUtility._0024rdb("Config SkillInfo error: skillid {0} homologySkill child skillid  {1} repeat. One Child only has One Parent", item2.Value.ID, funcParam);
 				}
 				else
 				{
@@ -135621,26 +135621,26 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 
 	private int Check(bool _1 = true)
 	{
-		DebugUtility._0024Odb("PreCheckData Start");
+		DebugUtility._0024qdb("PreCheckData Start");
 		int num = 0;
 		PreCheckData(_1);
-		DebugUtility._0024Odb("PreCheckData End");
-		DebugUtility._0024Odb("PreInitialize Start");
+		DebugUtility._0024qdb("PreCheckData End");
+		DebugUtility._0024qdb("PreInitialize Start");
 		num = PreInitialize();
 		if (num != 0)
 		{
-			DebugUtility._0024Pdb("PreInitialize Failed");
+			DebugUtility._0024rdb("PreInitialize Failed");
 			return num;
 		}
-		DebugUtility._0024Odb("PreInitialize End");
-		DebugUtility._0024Odb("PostCheckData Start");
+		DebugUtility._0024qdb("PreInitialize End");
+		DebugUtility._0024qdb("PostCheckData Start");
 		num = PostCheckData(_1);
 		if (num != 0)
 		{
-			DebugUtility._0024Pdb("PostCheckData Failed");
+			DebugUtility._0024rdb("PostCheckData Failed");
 			return num;
 		}
-		DebugUtility._0024Odb("PostCheckData End");
+		DebugUtility._0024qdb("PostCheckData End");
 		return 0;
 	}
 
@@ -135648,7 +135648,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (!PreCheckData())
 		{
-			DebugUtility._0024Pdb("PreCheckData Failed");
+			DebugUtility._0024rdb("PreCheckData Failed");
 		}
 	}
 
@@ -135683,7 +135683,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				if (!flag)
 				{
-					DebugUtility._0024pdb($"ConfigDataBattleSceneInfo ID: {item.Value.ID}, BattleSceneActionInfo ID: {allProbablySceneActionInfo.ID} which only for perform maybe overlap other char");
+					DebugUtility._0024Qdb($"ConfigDataBattleSceneInfo ID: {item.Value.ID}, BattleSceneActionInfo ID: {allProbablySceneActionInfo.ID} which only for perform maybe overlap other char");
 					_1 = false;
 				}
 			}
@@ -135721,7 +135721,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			return true;
 		}
-		DebugUtility._0024Pdb($"AchievementStageInfo, StageParameter DelegateMission Not Found, ID={_1} DelegateMissionID={_1}");
+		DebugUtility._0024rdb($"AchievementStageInfo, StageParameter DelegateMission Not Found, ID={_1} DelegateMissionID={_1}");
 		return false;
 	}
 
@@ -135893,14 +135893,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param = _1.Param1;
 		if (param.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} DialogIdList count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} DialogIdList count is zero ");
 			result = false;
 		}
 		foreach (int item in param)
 		{
 			if (GetConfigDataDialogueInfo(item) == null)
 			{
-				DebugUtility._0024Pdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} dialogID:{item} not exist");
+				DebugUtility._0024rdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} dialogID:{item} not exist");
 				result = false;
 			}
 		}
@@ -135913,14 +135913,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param = _1.Param2;
 		if (param.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} BuffIDList count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} BuffIDList count is zero ");
 			result = false;
 		}
 		foreach (int item in param)
 		{
 			if (GetConfigDataActorBufInfo(item) == null)
 			{
-				DebugUtility._0024Pdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} bufID:{item} not exist");
+				DebugUtility._0024rdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} bufID:{item} not exist");
 				result = false;
 			}
 		}
@@ -135933,14 +135933,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param = _1.Param2;
 		if (param.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} BuffIDList count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} BuffIDList count is zero ");
 			result = false;
 		}
 		foreach (int item in param)
 		{
 			if (GetConfigDataActorBufInfo(item) == null)
 			{
-				DebugUtility._0024Pdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} bufID:{item} not exist");
+				DebugUtility._0024rdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} bufID:{item} not exist");
 				result = false;
 			}
 		}
@@ -135953,14 +135953,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param = _1.Param1;
 		if (param.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} CharIDList count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} CharIDList count is zero ");
 			result = false;
 		}
 		foreach (int item in param)
 		{
 			if (GetConfigDataCharacterInfo(item) == null)
 			{
-				DebugUtility._0024Pdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} charID:{item} not exist");
+				DebugUtility._0024rdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} charID:{item} not exist");
 				result = false;
 			}
 		}
@@ -135976,7 +135976,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int num2 = _1.Param2.get_Item(1);
 			if ((num2 == 2 || num2 == 4 || num2 == 6) && num < 10)
 			{
-				DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} npc teamType:{num2} teamId:{num} should be >= 10");
+				DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} npc teamType:{num2} teamId:{num} should be >= 10");
 				result = false;
 			}
 		}
@@ -135989,13 +135989,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param = _1.Param1;
 		if (param.Count < 5 || param.Count > 7)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} CharIDList count is invalid ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} CharIDList count is invalid ");
 			result = false;
 		}
 		int num = param.get_Item(2);
 		if (GetConfigDataCharacterInfo(num) == null)
 		{
-			DebugUtility._0024Pdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} charID:{num} not exist");
+			DebugUtility._0024rdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} charID:{num} not exist");
 			result = false;
 		}
 		return result;
@@ -136010,12 +136010,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param4 = _1.Param6;
 		if (param == null || (param2 == null && param4 == null) || param3 == null)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Actor params is null.");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Actor params is null.");
 			result = false;
 		}
 		else if (param.Count == 0 || (param.Count != param2.Count && param.Count != param4.Count) || param.Count != param3.Count)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Actor count is not equal.");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Actor count is not equal.");
 			result = false;
 		}
 		return result;
@@ -136027,14 +136027,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param = _1.Param4;
 		if (param.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} SkillIDList count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} SkillIDList count is zero ");
 			result = false;
 		}
 		foreach (int item in param)
 		{
 			if (GetConfigDataSkillInfo(item) == null)
 			{
-				DebugUtility._0024Pdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} skillID:{item} not exist");
+				DebugUtility._0024rdb($"BattleSceneActionConf params error battleSceneActionID:{_1.ID} skillID:{item} not exist");
 				result = false;
 			}
 		}
@@ -136048,20 +136048,20 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		if (count != _1.Param2.Count || count != _1.Param4.Count || count != _1.Param6.Count || count != _1.Param8.Count || count != _1.Param9.Count)
 		{
 			result = false;
-			DebugUtility._0024Pdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误, P1.Count != P2.Count || P1.Count != P4.Count || P1.Count != P6.Count|| P1.Count != P8.Count|| P1.Count != P9.Count ");
+			DebugUtility._0024rdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误, P1.Count != P2.Count || P1.Count != P4.Count || P1.Count != P6.Count|| P1.Count != P8.Count|| P1.Count != P9.Count ");
 		}
 		if (_1)
 		{
 			if (_1.Param3.Count != _1.Param7.Count)
 			{
 				result = false;
-				DebugUtility._0024Pdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误, P3.Count != P7.Count");
+				DebugUtility._0024rdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误, P3.Count != P7.Count");
 			}
 		}
 		else if (count != _1.Param3.Count || count != _1.Param7.Count)
 		{
 			result = false;
-			DebugUtility._0024Pdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误, P1.Count != P3.Count || P1.Count != P7.Count");
+			DebugUtility._0024rdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误, P1.Count != P3.Count || P1.Count != P7.Count");
 		}
 		return result;
 	}
@@ -136071,19 +136071,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.Param1.Count != 1)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} EffectIDList count is not equal one.");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} EffectIDList count is not equal one.");
 			result = false;
 		}
 		if (_1.Param2.Count != 1)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} EffectInstanceIDList count is not equal one.");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} EffectInstanceIDList count is not equal one.");
 			result = false;
 		}
 		bool flag = _1.Param3.Count == 1;
 		bool flag2 = _1.Param7.Count == 2;
 		if (!flag && !flag2)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} GridList count need legit positions. Param3.Count={_1.Param3.Count}, Param7.Count={_1.Param7.Count}");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} GridList count need legit positions. Param3.Count={_1.Param3.Count}, Param7.Count={_1.Param7.Count}");
 			result = false;
 		}
 		return result;
@@ -136096,14 +136096,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param2 = _1.Param2;
 		if (param.Count != param2.Count)
 		{
-			DebugUtility._0024Pdb($"ConfigDataBattleSceneActionInfo ExecActionChangeAI actorIds.Count != btNames.Count sceneActionId:{_1.ID}");
+			DebugUtility._0024rdb($"ConfigDataBattleSceneActionInfo ExecActionChangeAI actorIds.Count != btNames.Count sceneActionId:{_1.ID}");
 			result = false;
 		}
 		foreach (int item in param2)
 		{
 			if (!Enum.IsDefined(typeof(BtName), item))
 			{
-				DebugUtility._0024Pdb($"ConfigDataBattleSceneActionInfo ExecActionChangeAI Invalid btName:{item} null sceneActionId:{_1.ID}");
+				DebugUtility._0024rdb($"ConfigDataBattleSceneActionInfo ExecActionChangeAI Invalid btName:{item} null sceneActionId:{_1.ID}");
 				result = false;
 			}
 		}
@@ -136116,14 +136116,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = count > 0 && _1.Param3.Count == count && _1.Param7.Count == count && (_1.Param11.Count == 0 || _1.Param11.Count == count) && (_1.Param13.Count == 0 || _1.Param13.Count == count) && (_1.Param15.Count == 0 || _1.Param15.Count == count) && (_1.Param16.Count == 0 || _1.Param16.Count == count);
 		if (!flag)
 		{
-			DebugUtility._0024Pdb("battleSceneActionID:{0} SummonTemporaryActor P10 must be nonempty; P3/P7 must match P10; P11/P13/P15/P16 must be empty or match P10", _1.ID);
+			DebugUtility._0024rdb("battleSceneActionID:{0} SummonTemporaryActor P10 must be nonempty; P3/P7 must match P10; P11/P13/P15/P16 must be empty or match P10", _1.ID);
 		}
 		HashSet<int> hashSet = new HashSet<int>();
 		foreach (int item in _1.Param10)
 		{
 			if (!hashSet.Add(item))
 			{
-				DebugUtility._0024Pdb("battleSceneActionID:{0} SummonTemporaryActor P10 duplicate ActorId:{1}", _1.ID, item);
+				DebugUtility._0024rdb("battleSceneActionID:{0} SummonTemporaryActor P10 duplicate ActorId:{1}", _1.ID, item);
 				flag = false;
 			}
 		}
@@ -136131,7 +136131,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item2 < 1 || item2 > 3)
 			{
-				DebugUtility._0024Pdb("battleSceneActionID:{0} SummonTemporaryActor invalid P11:{1}, expected 1/2/3", _1.ID, item2);
+				DebugUtility._0024rdb("battleSceneActionID:{0} SummonTemporaryActor invalid P11:{1}, expected 1/2/3", _1.ID, item2);
 				flag = false;
 			}
 		}
@@ -136139,7 +136139,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (!Enum.IsDefined(typeof(BtName), item3))
 			{
-				DebugUtility._0024Pdb("battleSceneActionID:{0} SummonTemporaryActor invalid P13 BtName:{1}", _1.ID, item3);
+				DebugUtility._0024rdb("battleSceneActionID:{0} SummonTemporaryActor invalid P13 BtName:{1}", _1.ID, item3);
 				flag = false;
 			}
 		}
@@ -136147,7 +136147,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item4 != 0 && item4 != 1)
 			{
-				DebugUtility._0024Pdb("battleSceneActionID:{0} SummonTemporaryActor invalid P15:{1}, expected 0/1", _1.ID, item4);
+				DebugUtility._0024rdb("battleSceneActionID:{0} SummonTemporaryActor invalid P15:{1}, expected 0/1", _1.ID, item4);
 				flag = false;
 			}
 		}
@@ -136158,20 +136158,20 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.Param1.Count == 0)
 		{
-			DebugUtility._0024Pdb("battleSceneActionID:{0} DeleteTrigger P1 trigger ID list is empty", _1.ID);
+			DebugUtility._0024rdb("battleSceneActionID:{0} DeleteTrigger P1 trigger ID list is empty", _1.ID);
 			return false;
 		}
 		foreach (int item in _1.Param1)
 		{
 			if (GetConfigDataBattleEventTriggerInfo(item) == null)
 			{
-				DebugUtility._0024Pdb("battleSceneActionID:{0} DeleteTrigger P1 trigger ID:{1} not exist", _1.ID, item);
+				DebugUtility._0024rdb("battleSceneActionID:{0} DeleteTrigger P1 trigger ID:{1} not exist", _1.ID, item);
 				return false;
 			}
 		}
 		if (_1.Param2.Count > 1 || (_1.Param2.Count == 1 && _1.Param2.get_Item(0) != 0 && _1.Param2.get_Item(0) != 1))
 		{
-			DebugUtility._0024Pdb("battleSceneActionID:{0} DeleteTrigger P2 must be empty or single 0/1", _1.ID);
+			DebugUtility._0024rdb("battleSceneActionID:{0} DeleteTrigger P2 must be empty or single 0/1", _1.ID);
 			return false;
 		}
 		return true;
@@ -136182,13 +136182,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.Param1.Count == 0)
 		{
-			DebugUtility._0024Pdb("battleSceneActionID:{0} ActorRetreatTemporary P1 ActorId list is empty", _1.ID);
+			DebugUtility._0024rdb("battleSceneActionID:{0} ActorRetreatTemporary P1 ActorId list is empty", _1.ID);
 			result = false;
 		}
 		RepeatedField<int> param = _1.Param2;
 		if (param.Count > 1 || (param.Count == 1 && param.get_Item(0) != 0 && param.get_Item(0) != 1))
 		{
-			DebugUtility._0024Pdb("battleSceneActionID:{0} ActorRetreatTemporary P2 must be empty or single 0/1", _1.ID);
+			DebugUtility._0024rdb("battleSceneActionID:{0} ActorRetreatTemporary P2 must be empty or single 0/1", _1.ID);
 			result = false;
 		}
 		return result;
@@ -136200,12 +136200,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<GridPosition> param = _1.Param3;
 		if (param.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Grid2DList count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Grid2DList count is zero ");
 			result = false;
 		}
 		if (HasActorRetreatByPosAllMapGridFlag(param) && !IsActorRetreatByPosAllMapGridParam(param))
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Grid2DList all map flag must be single -1 param ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} Grid2DList all map flag must be single -1 param ");
 			result = false;
 		}
 		RepeatedField<int> param2 = _1.Param4;
@@ -136214,7 +136214,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int num = param2.get_Item(i);
 			if (num < 0 || num > 2)
 			{
-				DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} actor type:{num} is invalid ");
+				DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} actor type:{num} is invalid ");
 				result = false;
 			}
 		}
@@ -136252,23 +136252,23 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> param = _1.Param1;
 		if (param.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 count is zero ");
 			result = false;
 		}
 		else if (param.get_Item(0) != 0 && param.get_Item(0) != 1)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 battleCamp is invalid ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 battleCamp is invalid ");
 			result = false;
 		}
 		RepeatedField<int> param2 = _1.Param2;
 		if (param2.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param2 count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param2 count is zero ");
 			result = false;
 		}
 		else if (GetConfigDataWinCondAndDesc(param2.get_Item(0)) == null)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param2 ConfigDataWinCondAndDesc:{param2.get_Item(0)} is not exist ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param2 ConfigDataWinCondAndDesc:{param2.get_Item(0)} is not exist ");
 			result = false;
 		}
 		return result;
@@ -136279,12 +136279,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.Param1.Count == 0 || _1.Param2.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 or param2 count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 or param2 count is zero ");
 			result = false;
 		}
 		if (_1.Param1.Count > 0 && !Enum.IsDefined(typeof(BattleDir), _1.Param1.get_Item(0)))
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 BattleDir is invalid");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 BattleDir is invalid");
 			result = false;
 		}
 		return result;
@@ -136295,12 +136295,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.Param1.Count == 0 || _1.Param3.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 or param3 count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 or param3 count is zero ");
 			result = false;
 		}
 		if (_1.Param1.Count > 0 && !Enum.IsDefined(typeof(GridType), _1.Param1.get_Item(0)))
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 GridType is invalid");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param1 GridType is invalid");
 			result = false;
 		}
 		return result;
@@ -136311,7 +136311,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.Param1.Count == 0 || _1.Param2.Count == 0 || _1.Param4.Count == 0 || _1.Param6.Count == 0)
 		{
-			DebugUtility._0024Pdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param 1 or 2 or 4 or 6 count is zero ");
+			DebugUtility._0024rdb($"battleSceneActionConf params error battleSceneActionID:{_1.ID} param 1 or 2 or 4 or 6 count is zero ");
 			result = false;
 		}
 		return result;
@@ -136338,7 +136338,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (!flag)
 		{
-			DebugUtility._0024Pdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误");
+			DebugUtility._0024rdb($"SceneActionType:{_1.ActionType} BattleSceneActionInfo:{_1.ID} 配置错误");
 		}
 		return flag;
 	}
@@ -136350,7 +136350,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCardPoolInfo value = item.Value;
 			if (value != null && value.PoolType == CardPoolType.CardPoolType_CustomActive && value.CustomActiveSourcePoolConfig == null)
 			{
-				DebugUtility._0024Pdb($"CardPoolInfo ID:{value.ID} CustomActive pool。BUT Source is null");
+				DebugUtility._0024rdb($"CardPoolInfo ID:{value.ID} CustomActive pool。BUT Source is null");
 			}
 		}
 	}
@@ -136362,7 +136362,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataTeXuanFengLiGroupInfo value = item.Value;
 			if (value.CardPoolIds.Count == 0)
 			{
-				DebugUtility._0024Pdb($"抽卡.xlsx/特选奉礼分组 ID:{item.Key} CardPoolIds 必须配置");
+				DebugUtility._0024rdb($"抽卡.xlsx/特选奉礼分组 ID:{item.Key} CardPoolIds 必须配置");
 				_1 = false;
 			}
 			foreach (int cardPoolId in value.CardPoolIds)
@@ -136370,7 +136370,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCardPoolInfo configDataCardPoolInfo = GetConfigDataCardPoolInfo(cardPoolId);
 				if (configDataCardPoolInfo.TeXuanFengLiGroupId != item.Key)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/特选奉礼分组 ID:{item.Key} CardPoolIds:{cardPoolId} 在 抽卡.xlsx/卡池表 中定义的 TeXuanFengLiGroupId:{configDataCardPoolInfo.TeXuanFengLiGroupId} 必须一致");
+					DebugUtility._0024rdb($"抽卡.xlsx/特选奉礼分组 ID:{item.Key} CardPoolIds:{cardPoolId} 在 抽卡.xlsx/卡池表 中定义的 TeXuanFengLiGroupId:{configDataCardPoolInfo.TeXuanFengLiGroupId} 必须一致");
 					_1 = false;
 				}
 			}
@@ -136382,41 +136382,41 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value2.TeXuanFengLiGroupId != 0 || value2.TeXuanFengLiTriggerTimes != 0 || value2.TeXuanFengLiId != 0)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType != GuaranteeSP 类型的，TeXuanFengLiGroupId TeXuanFengLiTriggerTimes TeXuanFengLiId 不能配置");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType != GuaranteeSP 类型的，TeXuanFengLiGroupId TeXuanFengLiTriggerTimes TeXuanFengLiId 不能配置");
 					_1 = false;
 				}
 				continue;
 			}
 			if (value2.CardGuaranteeTimesId != ConfigDataCardPoolInfo.s_guaranteeSpCardGuaranteeTimesId)
 			{
-				DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，CardGuaranteeTimesId:{value2.CardGuaranteeTimesId} 必须等于 {ConfigDataCardPoolInfo.s_guaranteeSpCardGuaranteeTimesId}");
+				DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，CardGuaranteeTimesId:{value2.CardGuaranteeTimesId} 必须等于 {ConfigDataCardPoolInfo.s_guaranteeSpCardGuaranteeTimesId}");
 				_1 = false;
 			}
 			int num = 0;
 			ConfigDataCardPoolGroupInfo configDataCardPoolGroupInfo = GetConfigDataCardPoolGroupInfo(value2.GuaranteeGroupID);
 			if (configDataCardPoolGroupInfo == null || !configDataCardPoolGroupInfo.IsRare)
 			{
-				DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，GuaranteeGroupID:{value2.GuaranteeGroupID} 没有配置 切必须是IsRare");
+				DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，GuaranteeGroupID:{value2.GuaranteeGroupID} 没有配置 切必须是IsRare");
 				_1 = false;
 			}
 			else
 			{
 				if (configDataCardPoolGroupInfo.UpCardItemIds.Count > 0 || configDataCardPoolGroupInfo.ChoicenessItemIds.Count > 0 || configDataCardPoolGroupInfo.FiveTimesSelect.Count > 0 || configDataCardPoolGroupInfo.CardItems.Count > 0)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的 GuaranteeGroupID:{configDataCardPoolGroupInfo.ID}，CardItems UpCardItemIds ChoicenessItemIds FiveTimesSelect不能配置");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的 GuaranteeGroupID:{configDataCardPoolGroupInfo.ID}，CardItems UpCardItemIds ChoicenessItemIds FiveTimesSelect不能配置");
 					_1 = false;
 				}
 				if (value2.PoolType == CardPoolType.CardPoolType_CustomActive)
 				{
 					if (configDataCardPoolGroupInfo.GuaranteeSPItemIds.Count != 0)
 					{
-						DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的, 且为自选卡池, CardPoolGroupInfo:{configDataCardPoolGroupInfo.ID} GuaranteeSPItemIds 不能进行配置。");
+						DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的, 且为自选卡池, CardPoolGroupInfo:{configDataCardPoolGroupInfo.ID} GuaranteeSPItemIds 不能进行配置。");
 						_1 = false;
 					}
 				}
 				else if (configDataCardPoolGroupInfo.GuaranteeSPItemIds.Count != 1)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的, CardPoolGroupInfo:{configDataCardPoolGroupInfo.ID} GuaranteeSPItemIds 只能配置一张卡");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的, CardPoolGroupInfo:{configDataCardPoolGroupInfo.ID} GuaranteeSPItemIds 只能配置一张卡");
 					_1 = false;
 				}
 				else
@@ -136426,7 +136426,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					{
 						if (cardItem.ItemType == ItemType.ItemType_Character && GetConfigDataCharacterInfo(cardItem.ItemId).Rarity != Rarity.Rarity_SSR)
 						{
-							DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，CardPoolGroupInfo:{configDataCardPoolGroupInfo.ID} GuaranteeSPItemIds 配置的cardId:{num} 不是ssr 卡");
+							DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，CardPoolGroupInfo:{configDataCardPoolGroupInfo.ID} GuaranteeSPItemIds 配置的cardId:{num} 不是ssr 卡");
 							_1 = false;
 						}
 					}
@@ -136443,7 +136443,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 						configDataCardPoolGroupInfo2 = configDataCardPoolGroupInfo3;
 						continue;
 					}
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups 只能定义一个IsRare的分组");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups 只能定义一个IsRare的分组");
 					_1 = false;
 				}
 			}
@@ -136451,31 +136451,31 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (configDataCardPoolGroupInfo2.UpCardItemIds.Count > 0 || configDataCardPoolGroupInfo2.ChoicenessItemIds.Count > 0 || configDataCardPoolGroupInfo2.FiveTimesSelect.Count > 0 || configDataCardPoolGroupInfo2.GuaranteeSPItemIds.Count > 0)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups:{configDataCardPoolGroupInfo2.ID} UpCardItemIds ChoicenessItemIds FiveTimesSelect GuaranteeSPItemIds 不能配置");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups:{configDataCardPoolGroupInfo2.ID} UpCardItemIds ChoicenessItemIds FiveTimesSelect GuaranteeSPItemIds 不能配置");
 					_1 = false;
 				}
 				if (value2.PoolType == CardPoolType.CardPoolType_CustomActive)
 				{
 					if (configDataCardPoolGroupInfo2.CardItems.Count != 0)
 					{
-						DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的, 且为自选卡池, Groups:{configDataCardPoolGroupInfo2.ID} CardItems不能进行配置。");
+						DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的, 且为自选卡池, Groups:{configDataCardPoolGroupInfo2.ID} CardItems不能进行配置。");
 						_1 = false;
 					}
 				}
 				else if (configDataCardPoolGroupInfo2.CardItems.Count != 1)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups:{configDataCardPoolGroupInfo2.ID} CardItems 只能配置一张卡");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups:{configDataCardPoolGroupInfo2.ID} CardItems 只能配置一张卡");
 					_1 = false;
 				}
 				else if (num != configDataCardPoolGroupInfo2.CardItems.get_Item(0))
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups:{configDataCardPoolGroupInfo2.ID} CardItems:{configDataCardPoolGroupInfo2.CardItems.get_Item(0)} 配置的卡和 GuaranteeGroupID 分组中配置的不同");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType=GuaranteeSP 类型的，Groups:{configDataCardPoolGroupInfo2.ID} CardItems:{configDataCardPoolGroupInfo2.CardItems.get_Item(0)} 配置的卡和 GuaranteeGroupID 分组中配置的不同");
 					_1 = false;
 				}
 			}
 			if ((value2.TeXuanFengLiGroupId != 0 || value2.TeXuanFengLiTriggerTimes != 0 || value2.TeXuanFengLiId != 0) && (value2.TeXuanFengLiGroupId <= 0 || value2.TeXuanFengLiTriggerTimes <= 0 || value2.TeXuanFengLiId <= 0))
 			{
-				DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType == GuaranteeSP 类型的，TeXuanFengLiGroupId TeXuanFengLiTriggerTimes TeXuanFengLiId 不能只配置部分");
+				DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item2.Key} PoolUpType == GuaranteeSP 类型的，TeXuanFengLiGroupId TeXuanFengLiTriggerTimes TeXuanFengLiId 不能只配置部分");
 				_1 = false;
 			}
 		}
@@ -136491,80 +136491,80 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case ConditionType.ConditionType_Scenario:
 				if (GetConfigDataWayPointEventInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "WayPointEvent"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "WayPointEvent"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_Rift:
 				if (GetConfigDataRiftSectionInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "RiftSection"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "RiftSection"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_OwnCharacter:
 				if (GetConfigDataCharacterBaseInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "CharacterBaseInfo"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "CharacterBaseInfo"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_Mession:
 				if (GetConfigDataMissionInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "MissionInfo"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "MissionInfo"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_CampDialog:
 				if (GetConfigDataOperationInCamp(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "OperationInCamp"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "OperationInCamp"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_EventCompleteSequence:
 				if (GetConfigDataWorldMapInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "WorldMapInfo"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "WorldMapInfo"));
 					result = false;
 				}
 				if (GetConfigDataEventCompleteSequenceInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "EventCompleteSequenceInfo"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "EventCompleteSequenceInfo"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_ChasmGlobalEvent:
 				if (GetConfigDataGlobalEventEffectInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "ChasmGlobalEvent"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "ChasmGlobalEvent"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_UnrealSeaLevelComplete:
 				if (GetConfigDataUnrealSeaLevelInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "UnrealSeaLevelInfo"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "UnrealSeaLevelInfo"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_OperationalActivity:
 				if (GetConfigDataOperationalActivityInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "运营活动表"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "运营活动表"));
 					result = false;
 				}
 				break;
 			case ConditionType.ConditionType_OperationalActivityOpenDays:
 				if (GetConfigDataOperationalActivityInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "运营活动表"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "运营活动表"));
 					result = false;
 				}
 				if (item.P2 <= 0)
 				{
-					DebugUtility._0024Pdb("{0} id:{1}的解锁条件{2} P2:{3} 必须大于0", _1, _1, item.CondType, item.P2);
+					DebugUtility._0024rdb("{0} id:{1}的解锁条件{2} P2:{3} 必须大于0", _1, _1, item.CondType, item.P2);
 					result = false;
 				}
 				break;
@@ -136574,12 +136574,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				bool flag2 = item.P1 == 0 && item.P2 > 0;
 				if (!flag && !flag2)
 				{
-					DebugUtility._0024Pdb("{0} id:{1}的解锁条件{2} P1:{3} P2:{4} 必须且只能配置一个大于0的参数", _1, _1, item.CondType, item.P1, item.P2);
+					DebugUtility._0024rdb("{0} id:{1}的解锁条件{2} P1:{3} P2:{4} 必须且只能配置一个大于0的参数", _1, _1, item.CondType, item.P1, item.P2);
 					result = false;
 				}
 				else if (flag && GetConfigDataTaiWuXiShuaiMasterNodeInfo(item.P1) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "TaiWuXiShuaiMasterNodeInfo"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "TaiWuXiShuaiMasterNodeInfo"));
 					result = false;
 				}
 				break;
@@ -136587,17 +136587,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case ConditionType.ConditionType_TaiWuXiShuaiGetHandbook:
 				if (item.P1 <= 0)
 				{
-					DebugUtility._0024Pdb("{0} id:{1}的解锁条件{2} P1:{3} 图鉴促织种类数必须大于0", _1, _1, item.CondType, item.P1);
+					DebugUtility._0024rdb("{0} id:{1}的解锁条件{2} P1:{3} 图鉴促织种类数必须大于0", _1, _1, item.CondType, item.P1);
 					result = false;
 				}
 				if (item.P2 <= 0 || GetConfigDataTaiWuXiShuaiEntryInfo(item.P2) == null)
 				{
-					DebugUtility._0024Pdb(CombineCondLog(item, _1, _1, "TaiWuXiShuaiEntryInfo"));
+					DebugUtility._0024rdb(CombineCondLog(item, _1, _1, "TaiWuXiShuaiEntryInfo"));
 					result = false;
 				}
 				if (item.P3 < 0 || item.P4 < 0 || (item.P3 > 0 && item.P4 > 0 && item.P3 > item.P4))
 				{
-					DebugUtility._0024Pdb("{0} id:{1}的解锁条件{2} 等级范围非法 P3:{3} P4:{4}，0表示不限制且最低等级不能大于最高等级", _1, _1, item.CondType, item.P3, item.P4);
+					DebugUtility._0024rdb("{0} id:{1}的解锁条件{2} 等级范围非法 P3:{3} P4:{4}，0表示不限制且最低等级不能大于最高等级", _1, _1, item.CondType, item.P3, item.P4);
 					result = false;
 				}
 				break;
@@ -136619,12 +136619,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		case ItemType.ItemType_Character:
 			if (GetConfigDataCharacterBaseInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} CharId:{_1} isnt contain in CharacterBaseInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} CharId:{_1} isnt contain in CharacterBaseInfo");
 				result = false;
 			}
 			if (GetConfigDataCharacterInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} CharId:{_1} isnt contain in CharacterInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} CharId:{_1} isnt contain in CharacterInfo");
 				result = false;
 			}
 			break;
@@ -136638,12 +136638,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataItemInfo configDataItemInfo2 = GetConfigDataItemInfo(_1);
 			if (configDataItemInfo2 == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in ItemInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in ItemInfo");
 				result = false;
 			}
 			else if (configDataItemInfo2.ItemType != ItemType.ItemType_Unknow && configDataItemInfo2.ItemType != _1)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} 物品类型和物品表不匹配");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} 物品类型和物品表不匹配");
 				result = false;
 			}
 			break;
@@ -136651,63 +136651,63 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		case ItemType.ItemType_EnchantmentScroll:
 			if (GetConfigDataEnchantmentScrollInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in EnchantmentScrollInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in EnchantmentScrollInfo");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_Soul:
 			if (GetConfigDataSoulStoneInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in SoulStoneInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in SoulStoneInfo");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_Currency:
 			if (GetConfigDataCurrencyInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in CurrencyInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in CurrencyInfo");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_MountainArtifact:
 			if (GetConfigDataMountainItemInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in MountainItemInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in MountainItemInfo");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_HomeSceneCustomizeObject:
 			if (GetConfigDataHomeSceneCustsomizeObjectInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in 家园.xlsx(sheet(场景自定义物件信息))");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in 家园.xlsx(sheet(场景自定义物件信息))");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_Shenlinjindan:
 			if (GetConfigDataShenlinjindanInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in Item.xlsx(sheet(神临金丹))");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in Item.xlsx(sheet(神临金丹))");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_FabaoLinbao:
 			if (GetConfigDataFaBaoLinbaoInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in F法宝.xlsx(铸魂灵宝信息)");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in F法宝.xlsx(铸魂灵宝信息)");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_HuanShouCrystal:
 			if (GetConfigDataSBSectHuanShouCrystalInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in SBSectHuanShouCrystalInfoData");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in SBSectHuanShouCrystalInfoData");
 				result = false;
 			}
 			break;
 		case ItemType.ItemType_SouShenOriginalCard:
 			if (GetConfigDataItemInfo(_1) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in ItemInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in ItemInfo");
 				result = false;
 			}
 			break;
@@ -136716,17 +136716,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(_1);
 			if (configDataItemInfo == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in ItemInfo");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} isnt contain in ItemInfo");
 				result = false;
 			}
 			if (configDataItemInfo.FunParams.Count != 1)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} FunParams 必须配置一个参数");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} FunParams 必须配置一个参数");
 				result = false;
 			}
 			else if (GetConfigDataULRBoxInfo(configDataItemInfo.FunParams.get_Item(0)) == null)
 			{
-				DebugUtility._0024Pdb($"{_1}.ID:{_1} ItemId:{_1} FunParams[0]:{configDataItemInfo.FunParams.get_Item(0)} 没有在 D典藏.xlsx/典藏盒信息 中定义");
+				DebugUtility._0024rdb($"{_1}.ID:{_1} ItemId:{_1} FunParams[0]:{configDataItemInfo.FunParams.get_Item(0)} 没有在 D典藏.xlsx/典藏盒信息 中定义");
 				result = false;
 			}
 			break;
@@ -136788,7 +136788,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				stringBuilder.Append(item2);
 				stringBuilder.Append(" ");
 			}
-			DebugUtility._0024Pdb(stringBuilder.ToString());
+			DebugUtility._0024rdb(stringBuilder.ToString());
 		}
 		return result;
 	}
@@ -136838,7 +136838,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (GetConfigDataBattleSceneInfo(item2.Value) == null)
 				{
 					result = false;
-					DebugUtility._0024Pdb("MountainBattleInfo：" + item.Key + "Battle列，找不到战场:" + item2.Value);
+					DebugUtility._0024rdb("MountainBattleInfo：" + item.Key + "Battle列，找不到战场:" + item2.Value);
 				}
 			}
 			foreach (IntPair battleAssist in value.BattleAssists)
@@ -136846,7 +136846,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (GetConfigDataBattleAssistInfo(battleAssist.Key) == null)
 				{
 					result = false;
-					DebugUtility._0024Pdb("MountainBattleInfo：" + item.Key + "BattleAssists列，找不到战阵:" + battleAssist.Key);
+					DebugUtility._0024rdb("MountainBattleInfo：" + item.Key + "BattleAssists列，找不到战阵:" + battleAssist.Key);
 				}
 			}
 		}
@@ -136866,14 +136866,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					if (GetConfigDataMountainEventNodeInfo(node.Id) == null)
 					{
 						result = false;
-						DebugUtility._0024Pdb("MountainChapterInfo：" + item.Key + "Nodes-Event" + node.Id + "找不到战阵");
+						DebugUtility._0024rdb("MountainChapterInfo：" + item.Key + "Nodes-Event" + node.Id + "找不到战阵");
 					}
 					break;
 				case MountainNodeType.MountainNodeType_Battle:
 					if (GetConfigDataMountainBattleNodeInfo(node.Id) == null)
 					{
 						result = false;
-						DebugUtility._0024Pdb("MountainChapterInfo：" + item.Key + "Nodes-Battle" + node.Id + "找不到战阵");
+						DebugUtility._0024rdb("MountainChapterInfo：" + item.Key + "Nodes-Battle" + node.Id + "找不到战阵");
 					}
 					break;
 				}
@@ -136894,7 +136894,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (GetConfigDataItemInfo(item.Key) == null)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("MountainItemInfo id:" + item.Key + "在ItemInfo里找不到");
+				DebugUtility._0024rdb("MountainItemInfo id:" + item.Key + "在ItemInfo里找不到");
 			}
 			foreach (ItemInfo item2 in item.Value.Price)
 			{
@@ -136909,7 +136909,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case MountainItemType.MountainItemType_AssistAdd:
 				if (GetConfigDataMountainAssistCampInfo(item3.Value.FuncParam1) == null)
 				{
-					DebugUtility._0024Pdb("MountainItemInfo id:{0} FuncParam1:{1}在MountainAssistCampInfo中不存在", item3.Key, item3.Value.FuncParam1);
+					DebugUtility._0024rdb("MountainItemInfo id:{0} FuncParam1:{1}在MountainAssistCampInfo中不存在", item3.Key, item3.Value.FuncParam1);
 					flag = false;
 				}
 				break;
@@ -136918,12 +136918,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataMountainAssistCampInfo(item4.Key) == null)
 					{
-						DebugUtility._0024Pdb("MountainItemInfo id:{0} FuncParam3:{1}在MountainAssistCampInfo中不存在", item3.Key, item3.Value.FuncParam3);
+						DebugUtility._0024rdb("MountainItemInfo id:{0} FuncParam3:{1}在MountainAssistCampInfo中不存在", item3.Key, item3.Value.FuncParam3);
 						flag = false;
 					}
 					if (GetConfigDataMountainAssistCampInfo(item4.Value) == null)
 					{
-						DebugUtility._0024Pdb("MountainItemInfo id:{0} FuncParam3:{1}在MountainAssistCampInfo中不存在");
+						DebugUtility._0024rdb("MountainItemInfo id:{0} FuncParam3:{1}在MountainAssistCampInfo中不存在");
 						flag = false;
 					}
 				}
@@ -136942,7 +136942,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 1 || GetConfigDataDropGroupInfo(_1.FunParams.get_Item(0)) == null)
 			{
 				text = ((_1.FunParams.Count <= 0) ? (text + $" FunParams Count必须=1") : (text + $" FunParams Count必须=1, 对应的 DropGroupInfo:{_1.FunParams.get_Item(0)} 不存在"));
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -136951,7 +136951,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (GetConfigDataTreasureBoxItemInfo(_1.ID) == null)
 			{
 				text += $" 对应的 TreasureBoxItemInfo:{_1.ID} 不存在";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -136959,7 +136959,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 1 || GetConfigDataPetInfo(_1.FunParams.get_Item(0)) == null)
 			{
 				text = ((_1.FunParams.Count <= 0) ? (text + $" FunParams Count必须=1") : (text + $" FunParams Count必须=1, 对应的 PetInfo:{_1.FunParams.get_Item(0)} 不存在"));
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -136967,7 +136967,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 1 || GetConfigDataHeadFrameInfo(_1.FunParams.get_Item(0)) == null)
 			{
 				text = ((_1.FunParams.Count <= 0) ? (text + $" FunParams Count必须=1") : (text + $" FunParams Count必须=1, 对应的 HeadFrameInfo:{_1.FunParams.get_Item(0)} 不存在"));
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -136975,7 +136975,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 3 || !Enum.IsDefined(typeof(ItemType), _1.FunParams.get_Item(0)) || GetConfigDataItemInfo(_1.FunParams.get_Item(1)) == null || _1.FunParams.get_Item(2) <= 0)
 			{
 				text = ((_1.FunParams.Count != 3) ? (text + $" FunParams Count必须=3") : (text + $" FunParams Count必须=3, p1:{_1.FunParams.get_Item(0)} 必须是ItemType, p2:{_1.FunParams.get_Item(1)} 必须在ItemInfo中存在 p3:{_1.FunParams.get_Item(2)} 必须>0"));
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -136983,7 +136983,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 1)
 			{
 				text += $" FunParams Count必须=1";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -136991,7 +136991,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 2 || !Enum.IsDefined(typeof(SecretsCopyType), _1.FunParams.get_Item(0)))
 			{
 				text = ((_1.FunParams.Count != 2) ? (text + $" FunParams Count必须=2") : (text + $" FunParams Count必须=2, p1:{_1.FunParams.get_Item(0)} 必须是SecretsCopyType"));
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -137001,7 +137001,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (GetConfigDataBgmSongInfo(funParam) == null)
 				{
 					text += $" FunParams songId:{funParam} 在BgmSongInfo配置中不存在";
-					DebugUtility._0024Pdb(text);
+					DebugUtility._0024rdb(text);
 					return false;
 				}
 			}
@@ -137012,7 +137012,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (GetConfigDataMusicalSongInfo(funParam2) == null)
 				{
 					text += $" FunParams songId:{funParam2} 在 MusicalSongInfo 配置中不存在";
-					DebugUtility._0024Pdb(text);
+					DebugUtility._0024rdb(text);
 					return false;
 				}
 			}
@@ -137022,14 +137022,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 1)
 			{
 				text += $" FunParams Count必须=1";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = GetConfigDataDelegateMissionInfo(_1.FunParams.get_Item(0));
 			if (configDataDelegateMissionInfo == null)
 			{
 				text += $" p1:{_1.FunParams.get_Item(0)} 在 DelegateMissionInfo 中不存在";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			bool flag = false;
@@ -137045,7 +137045,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (!flag)
 			{
 				text += $" DelegateMissionInfo.UnlockConditions 条件配置中 ConditionType == DelegateUnlockType.DelegateUnlockType_UseItem 并且 P1 == 本ItemInfo.ID";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -137054,13 +137054,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 1)
 			{
 				text += $" FunParams Count必须=1";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (GetConfigDataYunShanEntryInfo(_1.FunParams.get_Item(0)) == null)
 			{
 				text += $" p1:{_1.FunParams.get_Item(0)} 在 YunShanEntryInfo 中不存在";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -137068,13 +137068,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 1)
 			{
 				text += $" FunParams Count必须=1";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (GetConfigDataCustomizedHeadInfo(_1.FunParams.get_Item(0)) == null)
 			{
 				text += $" p1:{_1.FunParams.get_Item(0)} 在 玩家头像.xlsx/玩家头像 中不存在";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -137082,25 +137082,25 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count != 2)
 			{
 				text += $" FunParams Count必须=21";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (_1.FunParams.get_Item(0) != 1 && _1.FunParams.get_Item(0) != 2)
 			{
 				text += $" FunParams[0] 必须为 1或者2";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (_1.FunParams.get_Item(0) == 1 && GetConfigDataSelfBuildSectHomeStyleInfo(_1.FunParams.get_Item(1)) == null)
 			{
 				text += $" FunParams[0] = 1, FunParams[1]:{_1.FunParams.get_Item(1)} 没有在SelfBuildSectHomeStyleInfo中定义";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (_1.FunParams.get_Item(0) == 2 && GetConfigDataSelfBuildSectPlaqueStyleInfo(_1.FunParams.get_Item(1)) == null)
 			{
 				text += $" FunParams[0] = 2, FunParams[1]:{_1.FunParams.get_Item(1)} 没有在 SelfBuildSectPlaqueStyleInfo 中定义";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -137108,25 +137108,25 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1.FunParams.Count < 1)
 			{
 				text += $" GenerateHuanShouCrystal FunParams Need at least one.";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (GetConfigDataSBSectHuanShouCrystalInfo(_1.FunParams.get_Item(0)) == null)
 			{
 				text += $" GenerateHuanShouCrystal FunParams[0] 必须为 合法幻兽结晶id";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (_1.FunParams.Count > 1 && GetConfigDataSBSectHuanShouCrystalTermInfo(_1.FunParams.get_Item(1)) == null)
 			{
 				text += $" GenerateHuanShouCrystal FunParams[1] Invalid.";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			if (_1.FunParams.Count > 2 && !Enum.IsDefined(typeof(SBSectHuanShouCrystalTermRarity), _1.FunParams.get_Item(2)))
 			{
 				text += $" GenerateHuanShouCrystal FunParams[2] Invalid.";
-				DebugUtility._0024Pdb(text);
+				DebugUtility._0024rdb(text);
 				return false;
 			}
 			break;
@@ -137138,7 +137138,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.DirectUse && _1.FunType == ItemFunType.ItemFunType_None)
 		{
-			DebugUtility._0024Pdb($"item.xlsx 道具 itemId={_1.ID} 在设置 DirectUse = true 时必须设置FunType。当前FunType:{_1.FunType}");
+			DebugUtility._0024rdb($"item.xlsx 道具 itemId={_1.ID} 在设置 DirectUse = true 时必须设置FunType。当前FunType:{_1.FunType}");
 			return false;
 		}
 		return true;
@@ -137172,7 +137172,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.IncrementalPrices.Count > 0 && item.Value.BatchSellMax != 1)
 			{
-				DebugUtility._0024Pdb($"固定商店:{item.Value.ID}-价格递增-BatchSellMax:{item.Value.BatchSellMax} 必须设置为 1");
+				DebugUtility._0024rdb($"固定商店:{item.Value.ID}-价格递增-BatchSellMax:{item.Value.BatchSellMax} 必须设置为 1");
 				result = false;
 			}
 		}
@@ -137186,17 +137186,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.SubGroup != 0 && item.Value.StoreItemRefreshType != StoreItemRefreshType.StoreItemRefreshType_DiscontinuousFixedTime)
 			{
-				DebugUtility._0024Pdb($"礼包商店 {item.Value.ID}7日礼包刷新类型错误{(int)item.Value.StoreItemRefreshType}");
+				DebugUtility._0024rdb($"礼包商店 {item.Value.ID}7日礼包刷新类型错误{(int)item.Value.StoreItemRefreshType}");
 				result = false;
 			}
 			if (item.Value.SubGroup != 0 && item.Value.Count != 1)
 			{
-				DebugUtility._0024Pdb($"礼包商店 {item.Value.ID}7日礼包只能购买一次");
+				DebugUtility._0024rdb($"礼包商店 {item.Value.ID}7日礼包只能购买一次");
 				result = false;
 			}
 			if (item.Value.Group != 0 && item.Value.SubGroup != 0)
 			{
-				DebugUtility._0024Pdb($"礼包商店 {item.Value.ID}不能自己干自己");
+				DebugUtility._0024rdb($"礼包商店 {item.Value.ID}不能自己干自己");
 				result = false;
 			}
 		}
@@ -137210,7 +137210,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.SparkleLevelUpGroupID == 0)
 			{
-				DebugUtility._0024Pdb($"PostCheckStarCrystal StarCrystalId:{item.Key} , SparkleLevelUpGroupID can not be zero");
+				DebugUtility._0024rdb($"PostCheckStarCrystal StarCrystalId:{item.Key} , SparkleLevelUpGroupID can not be zero");
 				result = false;
 			}
 		}
@@ -137229,7 +137229,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item3.Value != num)
 			{
-				DebugUtility._0024Pdb($"PostCheckStarCrystal groupId:{item3.Key} should has exactly 12 StarCrystalId ");
+				DebugUtility._0024rdb($"PostCheckStarCrystal groupId:{item3.Key} should has exactly 12 StarCrystalId ");
 				result = false;
 			}
 		}
@@ -137237,14 +137237,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (groupId2StarCrystalId.Value.Count != num)
 			{
-				DebugUtility._0024Pdb($"m_groupId2StarCrystalIds groupId:{groupId2StarCrystalId.Key} should has exactly 12 StarCrystalId ");
+				DebugUtility._0024rdb($"m_groupId2StarCrystalIds groupId:{groupId2StarCrystalId.Key} should has exactly 12 StarCrystalId ");
 				result = false;
 			}
 			for (int i = 1; i <= num2; i++)
 			{
 				if (!groupId2StarCrystalId.Value.ContainsKey(i))
 				{
-					DebugUtility._0024Pdb($"m_groupId2StarCrystalIds groupId:{groupId2StarCrystalId.Key} should has 12 levels. level {i} miss.");
+					DebugUtility._0024rdb($"m_groupId2StarCrystalIds groupId:{groupId2StarCrystalId.Key} should has 12 levels. level {i} miss.");
 					result = false;
 				}
 			}
@@ -137256,7 +137256,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item4.Value.Count != num3)
 			{
-				DebugUtility._0024Pdb($"PostCheckStarCrystal charId:{item4.Key} should has exactly 6 StarCrystalSlot ");
+				DebugUtility._0024rdb($"PostCheckStarCrystal charId:{item4.Key} should has exactly 6 StarCrystalSlot ");
 				result = false;
 			}
 		}
@@ -137273,14 +137273,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (dictionary2.Count != num4)
 			{
-				DebugUtility._0024Pdb($"PostCheckStarCrystal charId:{item5.Key} should has exactly 3 StarCrystalType ");
+				DebugUtility._0024rdb($"PostCheckStarCrystal charId:{item5.Key} should has exactly 3 StarCrystalType ");
 				result = false;
 			}
 			foreach (KeyValuePair<StarCrystalSlotType, int> item7 in dictionary2)
 			{
 				if (item7.Value != num5)
 				{
-					DebugUtility._0024Pdb($"PostCheckStarCrystal charId:{item5.Key} type:{(int)item7.Key} should has exactly 2 slot ");
+					DebugUtility._0024rdb($"PostCheckStarCrystal charId:{item5.Key} type:{(int)item7.Key} should has exactly 2 slot ");
 					result = false;
 				}
 			}
@@ -137289,7 +137289,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (starCrystalCharId2SlotType.Value.Count != num4)
 			{
-				DebugUtility._0024Pdb($"m_starCrystalCharId2SlotTypeList charId:{starCrystalCharId2SlotType.Key} should has exactly 3 StarCrystalType ");
+				DebugUtility._0024rdb($"m_starCrystalCharId2SlotTypeList charId:{starCrystalCharId2SlotType.Key} should has exactly 3 StarCrystalType ");
 				result = false;
 			}
 		}
@@ -137311,7 +137311,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			Dictionary<int, int> dictionary4 = dictionary.get_Item(item.Value.SparkleLevelUpGroupID);
 			if (dictionary4.ContainsKey(item.Value.Level))
 			{
-				DebugUtility._0024Pdb($"PreCheckStarCrystal duplicate (groupId:{item.Value.SparkleLevelUpGroupID}, level:{item.Value.Level}) at StarCrystalId:{item.Key}");
+				DebugUtility._0024rdb($"PreCheckStarCrystal duplicate (groupId:{item.Value.SparkleLevelUpGroupID}, level:{item.Value.Level}) at StarCrystalId:{item.Key}");
 				result = false;
 			}
 			else
@@ -137376,7 +137376,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item3.Value.SparkleLevelUpGroupID == 0)
 			{
-				DebugUtility._0024Pdb($"PreCheckStarCrystal StarCrystalId:{item3.Key} , SparkleLevelUpGroupID can not be zero");
+				DebugUtility._0024rdb($"PreCheckStarCrystal StarCrystalId:{item3.Key} , SparkleLevelUpGroupID can not be zero");
 				result = false;
 			}
 		}
@@ -137395,7 +137395,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item5.Value != num)
 			{
-				DebugUtility._0024Pdb($"PreCheckStarCrystal groupId:{item5.Key} should has exactly 12 StarCrystalId ");
+				DebugUtility._0024rdb($"PreCheckStarCrystal groupId:{item5.Key} should has exactly 12 StarCrystalId ");
 				result = false;
 			}
 		}
@@ -137403,14 +137403,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item6.Value.Count != num)
 			{
-				DebugUtility._0024Pdb($"PreCheckStarCrystal groupId2StarCrystalIds groupId:{item6.Key} should has exactly 12 StarCrystalId ");
+				DebugUtility._0024rdb($"PreCheckStarCrystal groupId2StarCrystalIds groupId:{item6.Key} should has exactly 12 StarCrystalId ");
 				result = false;
 			}
 			for (int i = 1; i <= num2; i++)
 			{
 				if (!item6.Value.ContainsKey(i))
 				{
-					DebugUtility._0024Pdb($"PreCheckStarCrystal groupId2StarCrystalIds groupId:{item6.Key} should has 12 levels. level {i} miss.");
+					DebugUtility._0024rdb($"PreCheckStarCrystal groupId2StarCrystalIds groupId:{item6.Key} should has 12 levels. level {i} miss.");
 					result = false;
 				}
 			}
@@ -137422,7 +137422,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item7.Value.Count != num3)
 			{
-				DebugUtility._0024Pdb($"PreCheckStarCrystal charId:{item7.Key} should has exactly 6 StarCrystalSlot ");
+				DebugUtility._0024rdb($"PreCheckStarCrystal charId:{item7.Key} should has exactly 6 StarCrystalSlot ");
 				result = false;
 			}
 		}
@@ -137439,14 +137439,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (dictionary7.Count != num4)
 			{
-				DebugUtility._0024Pdb($"PreCheckStarCrystal charId:{item8.Key} should has exactly 3 StarCrystalType ");
+				DebugUtility._0024rdb($"PreCheckStarCrystal charId:{item8.Key} should has exactly 3 StarCrystalType ");
 				result = false;
 			}
 			foreach (KeyValuePair<StarCrystalSlotType, int> item10 in dictionary7)
 			{
 				if (item10.Value != num5)
 				{
-					DebugUtility._0024Pdb($"PreCheckStarCrystal charId:{item8.Key} type:{(int)item10.Key} should has exactly 2 slot ");
+					DebugUtility._0024rdb($"PreCheckStarCrystal charId:{item8.Key} type:{(int)item10.Key} should has exactly 2 slot ");
 					result = false;
 				}
 			}
@@ -137455,7 +137455,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item11.Value.Count != num4)
 			{
-				DebugUtility._0024Pdb($"PreCheckStarCrystal charId2SlotTypeList charId:{item11.Key} should has exactly 3 StarCrystalType ");
+				DebugUtility._0024rdb($"PreCheckStarCrystal charId2SlotTypeList charId:{item11.Key} should has exactly 3 StarCrystalType ");
 				result = false;
 			}
 		}
@@ -137469,12 +137469,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.StageConfs.Count == 0)
 			{
-				DebugUtility._0024Pdb("五内内力精进模板没有阶段信息 模板:{0}", item.Key);
+				DebugUtility._0024rdb("五内内力精进模板没有阶段信息 模板:{0}", item.Key);
 				result = false;
 			}
 			if (item.Value.TotalProperties.Count != 4)
 			{
-				DebugUtility._0024Pdb("五内内力精进模板的总属性加成数量不对 模板:{0} count:{1}", item.Key, item.Value.TotalProperties.Count);
+				DebugUtility._0024rdb("五内内力精进模板的总属性加成数量不对 模板:{0} count:{1}", item.Key, item.Value.TotalProperties.Count);
 				result = false;
 			}
 		}
@@ -137675,7 +137675,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				flag &= CheckAchievementParamCount(_1, 1, 1, 0, 1);
 				break;
 			default:
-				DebugUtility._0024pdb($"BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} 未提供参数检查");
+				DebugUtility._0024Qdb($"BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} 未提供参数检查");
 				break;
 			case BattleAchievementConditionType.BattleAchievementConditionType_None:
 				break;
@@ -137683,7 +137683,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024Pdb($"BattleAchievementCondition id:{_1.ID} exception:{ex.ToString()}");
+			DebugUtility._0024rdb($"BattleAchievementCondition id:{_1.ID} exception:{ex.ToString()}");
 			flag = false;
 		}
 		return flag;
@@ -137694,22 +137694,22 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1 > 0 && _1.ConditionParam1.Count < _1)
 		{
-			DebugUtility._0024Pdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam1数量不足，需要至少{_1}个，实际{_1.ConditionParam1.Count}个");
+			DebugUtility._0024rdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam1数量不足，需要至少{_1}个，实际{_1.ConditionParam1.Count}个");
 			result = false;
 		}
 		if (_1 > 0 && _1.ConditionParam2.Count < _1)
 		{
-			DebugUtility._0024Pdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam2数量不足，需要至少{_1}个，实际{_1.ConditionParam2.Count}个");
+			DebugUtility._0024rdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam2数量不足，需要至少{_1}个，实际{_1.ConditionParam2.Count}个");
 			result = false;
 		}
 		if (_1 > 0 && _1.ConditionParam3.Count < _1)
 		{
-			DebugUtility._0024Pdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam3数量不足，需要至少{_1}个，实际{_1.ConditionParam3.Count}个");
+			DebugUtility._0024rdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam3数量不足，需要至少{_1}个，实际{_1.ConditionParam3.Count}个");
 			result = false;
 		}
 		if (_1 > 0 && _1.ConditionParam4.Count < _1)
 		{
-			DebugUtility._0024Pdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam4数量不足，需要至少{_1}个，实际{_1.ConditionParam4.Count}个");
+			DebugUtility._0024rdb($"[战斗成就][成就条件]BattleAchievementCondition id:{_1.ID} ConditionType:{_1.ConditionType} ConditionParam4数量不足，需要至少{_1}个，实际{_1.ConditionParam4.Count}个");
 			result = false;
 		}
 		return result;
@@ -137721,12 +137721,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.Param1.Count > 0 == _1.Param2.Count > 0)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] MultiActorReachPosition P1和P2必须且只能填写一个. id:{0}", iD);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] MultiActorReachPosition P1和P2必须且只能填写一个. id:{0}", iD);
 			flag = false;
 		}
 		if (_1.Param2.Count > 1)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] MultiActorReachPosition P2只能填写单个TeamType. id:{0}", iD);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] MultiActorReachPosition P2只能填写单个TeamType. id:{0}", iD);
 			flag = false;
 		}
 		flag &= CheckTriggerParamNotEmpty(iD, _1.Param3, "Param3");
@@ -137734,13 +137734,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (GetConfigDataActorBufInfo(item) == null)
 			{
-				DebugUtility._0024Pdb("[event] [战斗事件触发器] MultiActorReachPosition P4 Buf不存在:{0}. id:{1}", item, iD);
+				DebugUtility._0024rdb("[event] [战斗事件触发器] MultiActorReachPosition P4 Buf不存在:{0}. id:{1}", item, iD);
 				flag = false;
 			}
 		}
 		if (_1.Param5.Count != 2)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] MultiActorReachPosition P5需要比较符和数量阈值两个参数，实际数量:{0}. id:{1}", _1.Param5.Count, iD);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] MultiActorReachPosition P5需要比较符和数量阈值两个参数，实际数量:{0}. id:{1}", _1.Param5.Count, iD);
 			return false;
 		}
 		return flag & PreCheckTriggerParamCompareOperator(iD, _1.Param5.get_Item(0), "Param5[0]");
@@ -137756,13 +137756,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (item <= 0 || GetConfigDataActorBufInfo(item) == null)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("[event] TeamTypeGetBuffAccumu Param2 BufId:{0}不存在或无效. id:{1}", item, iD);
+				DebugUtility._0024rdb("[event] TeamTypeGetBuffAccumu Param2 BufId:{0}不存在或无效. id:{1}", item, iD);
 			}
 		}
 		if (_1.Param3.Count > 1 || (_1.Param3.Count == 1 && _1.Param3.get_Item(0).X != 0 && _1.Param3.get_Item(0).X != 1))
 		{
 			flag = false;
-			DebugUtility._0024Pdb("[event] TeamTypeGetBuffAccumu Param3只能为空或一个坐标，X为0或1. id:{0}", iD);
+			DebugUtility._0024rdb("[event] TeamTypeGetBuffAccumu Param3只能为空或一个坐标，X为0或1. id:{0}", iD);
 		}
 		if (!CheckTriggerParamCount(iD, _1.Param4, 1, "Param4(人数)"))
 		{
@@ -137771,19 +137771,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		else if (_1.Param4.get_Item(0) <= 0)
 		{
 			flag = false;
-			DebugUtility._0024Pdb("[event] TeamTypeGetBuffAccumu Param4人数必须大于0，实际:{0}. id:{1}", _1.Param4.get_Item(0), iD);
+			DebugUtility._0024rdb("[event] TeamTypeGetBuffAccumu Param4人数必须大于0，实际:{0}. id:{1}", _1.Param4.get_Item(0), iD);
 		}
 		if (_1.Param5.Count > _1.Param2.Count)
 		{
 			flag = false;
-			DebugUtility._0024Pdb("[event] TeamTypeGetBuffAccumu Param5层数数量不能多于Param2的Buf数量. id:{0}", iD);
+			DebugUtility._0024rdb("[event] TeamTypeGetBuffAccumu Param5层数数量不能多于Param2的Buf数量. id:{0}", iD);
 		}
 		foreach (int item2 in _1.Param5)
 		{
 			if (item2 <= 0)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("[event] TeamTypeGetBuffAccumu Param5层数必须大于0，实际:{0}. id:{1}", item2, iD);
+				DebugUtility._0024rdb("[event] TeamTypeGetBuffAccumu Param5层数必须大于0，实际:{0}. id:{1}", item2, iD);
 			}
 		}
 		return flag;
@@ -137793,7 +137793,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.Count < _1)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} count != {1}, actual={2}. id:{3}", _1, _1, _1.Count, _1);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} count != {1}, actual={2}. id:{3}", _1, _1, _1.Count, _1);
 			return false;
 		}
 		return true;
@@ -137803,7 +137803,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.Count == 0)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} is empty. id:{1}", _1, _1);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} is empty. id:{1}", _1, _1);
 			return false;
 		}
 		return true;
@@ -137813,7 +137813,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.Count == 0)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} is empty. id:{1}", _1, _1);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} is empty. id:{1}", _1, _1);
 			return false;
 		}
 		return true;
@@ -137831,7 +137831,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (_1 && item == 0)
 			{
 				result = false;
-				DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo P5 buf层数不能为0(获取buf时). id:{0}", _1);
+				DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo P5 buf层数不能为0(获取buf时). id:{0}", _1);
 				break;
 			}
 		}
@@ -137842,7 +137842,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1 < 0 || _1 > 5)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} 比较运算符无效:{1}, 应在[0,5]范围内. id:{2}", _1, _1, _1);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo {0} 比较运算符无效:{1}, 应在[0,5]范围内. id:{2}", _1, _1, _1);
 			return false;
 		}
 		return true;
@@ -137852,13 +137852,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.Count == 0)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo P5 目标类型不能为空(1:地形 2:机关). id:{0}", _1);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo P5 目标类型不能为空(1:地形 2:机关). id:{0}", _1);
 			return false;
 		}
 		int num = _1.get_Item(0);
 		if (num != 1 && num != 2)
 		{
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo P5 目标类型无效:{0}, 应为1(地形)或2(机关). id:{1}", num, _1);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo P5 目标类型无效:{0}, 应为1(地形)或2(机关). id:{1}", num, _1);
 			return false;
 		}
 		return true;
@@ -137872,13 +137872,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (GetConfigDataBattleSceneActionGroup(item) == null)
 			{
 				result = false;
-				DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo id:{0} 引用的SceneActionGroup:{1} 不存在", _1, item);
+				DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo id:{0} 引用的SceneActionGroup:{1} 不存在", _1, item);
 			}
 		}
 		if (_1.SceneActionGroupWtLst.Count > 0 && _1.SceneActionGroupIdLst.Count != _1.SceneActionGroupWtLst.Count)
 		{
 			result = false;
-			DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo id:{0} SceneActionGroupIdLst.Count({1}) != SceneActionGroupWtLst.Count({2})", _1, _1.SceneActionGroupIdLst.Count, _1.SceneActionGroupWtLst.Count);
+			DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo id:{0} SceneActionGroupIdLst.Count({1}) != SceneActionGroupWtLst.Count({2})", _1, _1.SceneActionGroupIdLst.Count, _1.SceneActionGroupWtLst.Count);
 		}
 		return result;
 	}
@@ -137900,7 +137900,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (!Enum.IsDefined(typeof(CareerType), _1.CondParam1))
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf生效条件 id:{0} SelfCareer P1职业:{1}不是有效的CareerType", _1.ID, _1.CondParam1);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf生效条件 id:{0} SelfCareer P1职业:{1}不是有效的CareerType", _1.ID, _1.CondParam1);
 			return false;
 		}
 		return true;
@@ -137911,12 +137911,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.CondParam1 < 0 || _1.CondParam1 > 2)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf生效条件 id:{0} AttackTargetStandOnSPLandSet P1关系值:{1}不在0~2范围内", _1.ID, _1.CondParam1);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf生效条件 id:{0} AttackTargetStandOnSPLandSet P1关系值:{1}不在0~2范围内", _1.ID, _1.CondParam1);
 			result = false;
 		}
 		if (!Enum.IsDefined(typeof(GroundBufCategory), _1.CondParam2))
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf生效条件 id:{0} AttackTargetStandOnSPLandSet P2地形分类:{1}不是有效的GroundBufCategory", _1.ID, _1.CondParam2);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf生效条件 id:{0} AttackTargetStandOnSPLandSet P2地形分类:{1}不是有效的GroundBufCategory", _1.ID, _1.CondParam2);
 			result = false;
 		}
 		return result;
@@ -137927,12 +137927,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.CondParam1 < 0 || _1.CondParam1 > 3)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf生效条件 id:{0} StandOnEnclosure P1关系值:{1}不在0~3范围内", _1.ID, _1.CondParam1);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf生效条件 id:{0} StandOnEnclosure P1关系值:{1}不在0~3范围内", _1.ID, _1.CondParam1);
 			result = false;
 		}
 		if (_1.CondParam2 < 0 || (_1.CondParam2 > 0 && GetConfigDataEnclosureBufInfo(_1.CondParam2) == null))
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf生效条件 id:{0} StandOnEnclosure P2围阵Id:{1}不存在，0表示任意围阵", _1.ID, _1.CondParam2);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf生效条件 id:{0} StandOnEnclosure P2围阵Id:{1}不存在，0表示任意围阵", _1.ID, _1.CondParam2);
 			result = false;
 		}
 		return result;
@@ -137951,20 +137951,20 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (fightLogicFlagParams.Count != 1)
 		{
-			DebugUtility._0024Pdb("Buf:{0} ImmuneEnemySelect FightLogicFlagParams count:{1}, expected 0 or 1 BufCategory", _1.ID, fightLogicFlagParams.Count);
+			DebugUtility._0024rdb("Buf:{0} ImmuneEnemySelect FightLogicFlagParams count:{1}, expected 0 or 1 BufCategory", _1.ID, fightLogicFlagParams.Count);
 			return false;
 		}
 		bool result = true;
 		if (!Enum.IsDefined(typeof(BufCategory), fightLogicFlagParams.get_Item(0)))
 		{
-			DebugUtility._0024Pdb("Buf:{0} ImmuneEnemySelect FightLogicFlagParams[0] invalid BufCategory:{1}", _1.ID, fightLogicFlagParams.get_Item(0));
+			DebugUtility._0024rdb("Buf:{0} ImmuneEnemySelect FightLogicFlagParams[0] invalid BufCategory:{1}", _1.ID, fightLogicFlagParams.get_Item(0));
 			result = false;
 		}
 		foreach (FightLogicFlag fightLogicFlag in _1._FightLogicFlags)
 		{
 			if (fightLogicFlag == FightLogicFlag.FightLogicFlag_BanSkillWithParam || fightLogicFlag == FightLogicFlag.FightLogicFlag_OnlySelectWithParam || fightLogicFlag == FightLogicFlag.FightLogicFlag_BanSkillAndReinforceWithParam)
 			{
-				DebugUtility._0024Pdb("Buf:{0} ImmuneEnemySelect FightLogicFlagParams conflict with flag:{1}; split into separate Bufs", _1.ID, fightLogicFlag);
+				DebugUtility._0024rdb("Buf:{0} ImmuneEnemySelect FightLogicFlagParams conflict with flag:{1}; split into separate Bufs", _1.ID, fightLogicFlag);
 				result = false;
 			}
 		}
@@ -137984,14 +137984,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (configDataActorBufInfo == null)
 			{
 				result = false;
-				DebugUtility._0024Pdb($"Buf:{_1.ID} 配置的 AttachChildBuffs:{attachChildBuff} 子buf 不存在");
+				DebugUtility._0024rdb($"Buf:{_1.ID} 配置的 AttachChildBuffs:{attachChildBuff} 子buf 不存在");
 				continue;
 			}
 			BufFuncType funcType = configDataActorBufInfo.FuncType;
 			if (funcType == BufFuncType.BufFuncType_ViewTag || (uint)(funcType - 6) <= 1u)
 			{
 				result = false;
-				DebugUtility._0024Pdb($"Buf:{_1.ID} 配置的 AttachChildBuffs:{configDataActorBufInfo.ID} FuncType:{configDataActorBufInfo.FuncType} 不能作为子buf来配置。子buf必须是触发类型的");
+				DebugUtility._0024rdb($"Buf:{_1.ID} 配置的 AttachChildBuffs:{configDataActorBufInfo.ID} FuncType:{configDataActorBufInfo.FuncType} 不能作为子buf来配置。子buf必须是触发类型的");
 			}
 		}
 		return result;
@@ -138889,7 +138889,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					flag &= PreCheckBufFunParamsIgnoreFacility(value2);
 					break;
 				default:
-					DebugUtility._0024pdb($"bufType:{value2.FuncType} dont provide fun params check");
+					DebugUtility._0024Qdb($"bufType:{value2.FuncType} dont provide fun params check");
 					break;
 				case BufFuncType.BufFuncType_Common:
 				case BufFuncType.BufFuncType_Pack:
@@ -138934,7 +138934,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			catch (Exception ex)
 			{
-				DebugUtility._0024Pdb($"buffId:{value2.ID} exception:{ex.ToString()}");
+				DebugUtility._0024rdb($"buffId:{value2.ID} exception:{ex.ToString()}");
 				flag = false;
 			}
 		}
@@ -138964,12 +138964,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataActorBufInfo configDataActorBufInfo = GetConfigDataActorBufInfo(num);
 				if (configDataActorBufInfo == null)
 				{
-					DebugUtility._0024Pdb($"Buf.xlsx 角色Buf 光环buf id={value.ID} 附加的buf={num} 不存在");
+					DebugUtility._0024rdb($"Buf.xlsx 角色Buf 光环buf id={value.ID} 附加的buf={num} 不存在");
 					result = false;
 				}
 				else if (configDataActorBufInfo.FuncType == BufFuncType.BufFuncType_Batch || configDataActorBufInfo.FuncType == BufFuncType.BufFuncType_BatchRandom)
 				{
-					DebugUtility._0024Pdb($"Buf.xlsx 角色Buf 光环buf id={value.ID} 附加的buf={num} 不能是batch类型");
+					DebugUtility._0024rdb($"Buf.xlsx 角色Buf 光环buf id={value.ID} 附加的buf={num} 不能是batch类型");
 					result = false;
 				}
 			}
@@ -139004,7 +139004,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			BufFuncType funcType = item2.FuncType;
 			if (funcType == BufFuncType.BufFuncType_Common || funcType == BufFuncType.BufFuncType_Aura || funcType == BufFuncType.BufFuncType_CooperateAttack || funcType == BufFuncType.BufFuncType_CooperateDefend || funcType == BufFuncType.BufFuncType_ReduceCooperateDefend || funcType == BufFuncType.BufFuncType_Pack || funcType == BufFuncType.BufFuncType_Batch || funcType == BufFuncType.BufFuncType_BatchRandom || funcType == BufFuncType.BufFuncType_Immune || funcType == BufFuncType.BufFuncType_PropertiesModifyCombat || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatConversion || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatByHpLoss || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatByMoveDistanceOnlyAttacker || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatByTargetDistance || funcType == BufFuncType.BufFuncType_SkillSignChange || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatBySrcHpLoss || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatBySrcHpRemain || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatByBufCategorySet || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatByAttackTargetHpRemain || funcType == BufFuncType.BufFuncType_CanGuardAttack || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatByOtherCharacterSkillCDNum || funcType == BufFuncType.BufFuncType_MovementLimit || funcType == BufFuncType.BufFuncType_TurnBackTime || funcType == BufFuncType.BufFuncType_BanSpecificActiveSkillBySkillGroup || funcType == BufFuncType.BufFuncType_BanSpecificPassiveSkill || funcType == BufFuncType.BufFuncType_Zoc || funcType == BufFuncType.BufFuncType_SignChange || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatConversionBySrcActor || funcType == BufFuncType.BufFuncType_PassiveGuardAttack || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatByOtherCharacterProperties || funcType == BufFuncType.BufFuncType_BanCreateFacilityAndGround || funcType == BufFuncType.BufFuncType_MoveableExtraGrid || funcType == BufFuncType.BufFuncType_NoSensationCategorySet || funcType == BufFuncType.BufFuncType_PropertiesModifyCombatBySrcMaxHp || funcType == BufFuncType.BufFuncType_CooperateAttackHitAndAttachBuf || funcType == BufFuncType.BufFuncType_AddTempSkill || funcType == BufFuncType.BufFuncType_ExtraSkillRange || funcType == BufFuncType.BufFuncType_MovementLimitBySpecialActor || funcType == BufFuncType.BufFuncType_ChangeMoveType || funcType == BufFuncType.BufFuncType_ExclusiveCooperateDefend)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf id={item2.ID} 有概率条件 不能是{funcType}类型");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf id={item2.ID} 有概率条件 不能是{funcType}类型");
 				result = false;
 			}
 		}
@@ -139033,7 +139033,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			else if (value.ReplaceRule != value2)
 			{
-				DebugUtility._0024Pdb($"buf Id:{value.ID} SubType:{value.SubType} ReplaceRule:{value.ReplaceRule} != Other ReplaceRule:{value2}");
+				DebugUtility._0024rdb($"buf Id:{value.ID} SubType:{value.SubType} ReplaceRule:{value.ReplaceRule} != Other ReplaceRule:{value2}");
 				result = false;
 			}
 			if (value.ReplaceRule == ReplaceRule.ReplaceRule_AccumulateTimeMax)
@@ -139042,9 +139042,9 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					dictionary2.Add(value.SubType, value.PropertiesList);
 				}
-				else if (!CollectionComparer._0024odb(value.PropertiesList, value3))
+				else if (!CollectionComparer._0024Pdb(value.PropertiesList, value3))
 				{
-					DebugUtility._0024Pdb($"buf Id:{value.ID} SubType:{value.SubType} PropertiesList is different");
+					DebugUtility._0024rdb($"buf Id:{value.ID} SubType:{value.SubType} PropertiesList is different");
 					result = false;
 				}
 			}
@@ -139061,7 +139061,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int num = _1.FuncParams.get_Item(0);
 			if (!Enum.IsDefined(typeof(ViewTagType), num))
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx Buf.xlsx 角色Buf  BufConf params error bufID:{_1.ID} params ViewTagType:{num} is invalid ");
+				DebugUtility._0024rdb($"Buf.xlsx Buf.xlsx 角色Buf  BufConf params error bufID:{_1.ID} params ViewTagType:{num} is invalid ");
 				flag = false;
 			}
 		}
@@ -139075,7 +139075,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(1);
 		if (GetConfigDataSkillInfo(num) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params skillId:{num} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params skillId:{num} not exist");
 			flag = false;
 		}
 		return flag;
@@ -139086,7 +139086,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.FuncParams.Count < 1 || _1.FuncParams.Count > 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild ");
 			flag = false;
 		}
 		if (_1.FuncParams.Count == 2)
@@ -139105,7 +139105,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (_1.FuncParams.get_Item(0) <= 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params reduceCooperateDefendRange:{_1.FuncParams.get_Item(0)} invaild");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params reduceCooperateDefendRange:{_1.FuncParams.get_Item(0)} invaild");
 			return false;
 		}
 		return true;
@@ -139141,12 +139141,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		ConfigDataActorBufInfo configDataActorBufInfo = GetConfigDataActorBufInfo(_1.FuncParams.get_Item(3));
 		if (configDataActorBufInfo != null && (configDataActorBufInfo.FuncType == BufFuncType.BufFuncType_Batch || configDataActorBufInfo.FuncType == BufFuncType.BufFuncType_BatchRandom || configDataActorBufInfo.FuncType == BufFuncType.BufFuncType_CreateAreaBySelfLocation))
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf bufId:{0} P4:{1} 不能为Batch、BatchRandom或区域本体", _1.ID, _1.FuncParams.get_Item(3));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf bufId:{0} P4:{1} 不能为Batch、BatchRandom或区域本体", _1.ID, _1.FuncParams.get_Item(3));
 			flag = false;
 		}
 		if (_1.FuncParams.get_Item(4) != 0 && _1.FuncParams.get_Item(4) != 1)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf bufId:{0} P5:{1} 必须为0或1", _1.ID, _1.FuncParams.get_Item(4));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf bufId:{0} P5:{1} 必须为0或1", _1.ID, _1.FuncParams.get_Item(4));
 			flag = false;
 		}
 		if (_1.FuncParams.get_Item(5) != 0)
@@ -139155,7 +139155,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (_1.FuncParams.get_Item(5) == _1.ID)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf bufId:{0} P6:{1} 不能直接引用自身，避免移除时递归创建", _1.ID, _1.FuncParams.get_Item(5));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf bufId:{0} P6:{1} 不能直接引用自身，避免移除时递归创建", _1.ID, _1.FuncParams.get_Item(5));
 			flag = false;
 		}
 		return flag;
@@ -139166,7 +139166,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FuncParams.Count == 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is zero ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is zero ");
 			result = false;
 		}
 		int lifeTime = _1.LifeTime;
@@ -139176,7 +139176,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataActorBufInfo configDataActorBufInfo = GetConfigDataActorBufInfo(funcParam);
 			if (configDataActorBufInfo == null)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params bufId:{funcParam} not exist");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params bufId:{funcParam} not exist");
 				result = false;
 				continue;
 			}
@@ -139184,12 +139184,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			configDataActorBufInfo.ParentBufId = _1.ID;
 			if (configDataActorBufInfo.Categories.Contains(BufCategory.BufCategory_Enhance) && !_1.Categories.Contains(BufCategory.BufCategory_Enhance))
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} not enhance, child:{funcParam} is enhance");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} not enhance, child:{funcParam} is enhance");
 				result = false;
 			}
 			else if (configDataActorBufInfo.Categories.Contains(BufCategory.BufCategory_Weak) && !_1.Categories.Contains(BufCategory.BufCategory_Weak))
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} not weak, child:{funcParam} is weak");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} not weak, child:{funcParam} is weak");
 				result = false;
 			}
 			else if (configDataActorBufInfo.LifeTime != -1 && configDataActorBufInfo.LifeTime != 0)
@@ -139200,7 +139200,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				if ((lifeTime != -1 && configDataActorBufInfo.LifeTime != lifeTime) || configDataActorBufInfo.LifeTime != num)
 				{
-					DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} != child:{funcParam} lifeTime ");
+					DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} != child:{funcParam} lifeTime ");
 					result = false;
 				}
 			}
@@ -139209,7 +139209,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (funcParam2 == _1.ID)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} pack params can not be myself ");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} pack params can not be myself ");
 				result = false;
 				break;
 			}
@@ -139222,19 +139222,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FuncParams.Count == 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is zero ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is zero ");
 			result = false;
 		}
 		foreach (int funcParam in _1.FuncParams)
 		{
 			if (funcParam == _1.ID)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} subBudId:{funcParam} is same");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} subBudId:{funcParam} is same");
 				result = false;
 			}
 			if (GetConfigDataActorBufInfo(funcParam) == null)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params subBudId:{funcParam} not exist");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params subBudId:{funcParam} not exist");
 				result = false;
 			}
 		}
@@ -139246,7 +139246,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.FuncParams.Count != 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invalid ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invalid ");
 			flag = false;
 		}
 		if (_1.FuncParams.Count > 0)
@@ -139262,7 +139262,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.FuncParams.Count == 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is zero ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is zero ");
 			flag = false;
 		}
 		return flag & CheckBufParamBufCategorySetId(_1.ID, _1.FuncParams.get_Item(0));
@@ -139317,12 +139317,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (GetConfigDataEnclosureBufInfo(num) == null)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} enclosureId:{1} 配置不存在", _1.ID, num);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} enclosureId:{1} 配置不存在", _1.ID, num);
 			result = false;
 		}
 		if (_1.FuncParams.Count > 1 && _1.FuncParams.get_Item(1) != 0 && _1.FuncParams.get_Item(1) != 1)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P2:{1} 必须为0或1", _1.ID, _1.FuncParams.get_Item(1));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P2:{1} 必须为0或1", _1.ID, _1.FuncParams.get_Item(1));
 			result = false;
 		}
 		return result;
@@ -139351,7 +139351,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = CheckBufParamBufId(_1.ID, _1.FuncParams.get_Item(0));
 		if (_1.FuncParams.Count > 2 && _1.FuncParams.get_Item(2) != 0 && _1.FuncParams.get_Item(2) != 1)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} P3:{_1.FuncParams.get_Item(2)} 必须为0或1");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} P3:{_1.FuncParams.get_Item(2)} 必须为0或1");
 			result = false;
 		}
 		return result;
@@ -139367,7 +139367,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (_1.FuncParams.Count > 2 && _1.FuncParams.get_Item(2) != 0 && _1.FuncParams.get_Item(2) != 1)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} P3:{_1.FuncParams.get_Item(2)} 必须为0或1");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} P3:{_1.FuncParams.get_Item(2)} 必须为0或1");
 			flag = false;
 		}
 		return flag;
@@ -139390,7 +139390,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (_1.FuncParams.Count <= 8)
 				{
-					DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P9警戒范围不能为空（P8大于0时必须配置）", _1.ID);
+					DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P9警戒范围不能为空（P8大于0时必须配置）", _1.ID);
 					flag = false;
 				}
 				else
@@ -139450,7 +139450,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (GetConfigDataCharacterInfo(num) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params charId:{num} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params charId:{num} not exist");
 			flag = false;
 		}
 		return flag;
@@ -139463,7 +139463,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (GetConfigDataCharacterInfo(num) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params charId:{num} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params charId:{num} not exist");
 			flag = false;
 		}
 		return flag;
@@ -139497,7 +139497,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int count = _1.FuncParams.Count;
 		if (count < 5 || (count > 5 && count % 2 != 0))
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is 5 or even count >= 6， but current is {count}");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is 5 or even count >= 6， but current is {count}");
 			return false;
 		}
 		bool flag = true;
@@ -139534,7 +139534,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (GetConfigDataSkillInfo(funcParam) == null)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params SpecificActiveSkillId:{funcParam} not exist");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params SpecificActiveSkillId:{funcParam} not exist");
 				result = false;
 			}
 		}
@@ -139546,7 +139546,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.FuncParams.Count == 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} MirrorSkill skillId list is empty");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} MirrorSkill skillId list is empty");
 			flag = false;
 		}
 		foreach (int funcParam in _1.FuncParams)
@@ -139631,7 +139631,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = CheckBufParamBufCategorySetId(_1.ID, _1.FuncParams.get_Item(0));
 		if (_1.FuncParams.Count > 1 && _1.FuncParams.get_Item(1) != 0 && _1.FuncParams.get_Item(1) != 1)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufID:{0} P2:{1} must be 0 or 1", _1.ID, _1.FuncParams.get_Item(1));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufID:{0} P2:{1} must be 0 or 1", _1.ID, _1.FuncParams.get_Item(1));
 			result = false;
 		}
 		return result;
@@ -139736,12 +139736,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		flag &= CheckBufParamTargetFilterId(_1.ID, _1.FuncParams.get_Item(1));
 		if (_1.FuncParams.get_Item(2) != -1 && _1.FuncParams.get_Item(2) <= 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params targetMax:{_1.FuncParams.get_Item(2)} invaild");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params targetMax:{_1.FuncParams.get_Item(2)} invaild");
 			flag = false;
 		}
 		if (_1.FuncParams.get_Item(4) <= 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params passiveMoveGrids:{_1.FuncParams.get_Item(4)} invaild");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params passiveMoveGrids:{_1.FuncParams.get_Item(4)} invaild");
 			flag = false;
 		}
 		if (_1.FuncParams.Count > 5 && _1.FuncParams.get_Item(5) != -1)
@@ -139815,7 +139815,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (GetConfigDataCharacterInfo(num) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params charId:{num} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params charId:{num} not exist");
 			flag = false;
 		}
 		return flag;
@@ -139921,12 +139921,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (_1.FuncParams.get_Item(0) != -1)
 				{
-					DebugUtility._0024Pdb($"buf.xlsx Buf:{_1.ID} FuncParam[2] != 0，FuncParam[0] 必须设置为-1");
+					DebugUtility._0024rdb($"buf.xlsx Buf:{_1.ID} FuncParam[2] != 0，FuncParam[0] 必须设置为-1");
 					flag = false;
 				}
 				if (GetConfigDataActorBufInfo(_1.FuncParams.get_Item(2)) == null)
 				{
-					DebugUtility._0024Pdb($"buf.xlsx Buf:{_1.ID} FuncParam[2] != 0，FuncParam[2]必须是有效的BufId");
+					DebugUtility._0024rdb($"buf.xlsx Buf:{_1.ID} FuncParam[2] != 0，FuncParam[2]必须是有效的BufId");
 					flag = false;
 				}
 			}
@@ -140006,7 +140006,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(3);
 		if (num < 0 || num > 10000)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} ReplaceOnMasterRevive hpPercent:{num} is invalid");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} ReplaceOnMasterRevive hpPercent:{num} is invalid");
 			flag = false;
 		}
 		return flag;
@@ -140045,7 +140045,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		flag &= CheckBufParamCount(_1, 2);
 		if (_1.FuncParams.get_Item(0) < 0 || _1.FuncParams.get_Item(0) > 3)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params p1 必须为 0-3");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params p1 必须为 0-3");
 			flag = false;
 		}
 		return flag;
@@ -140057,12 +140057,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		flag &= CheckBufParamCount(_1, 12);
 		if (_1.FuncParams.get_Item(10) < 0 || _1.FuncParams.get_Item(10) > 3)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params p11 必须为 0-3");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params p11 必须为 0-3");
 			flag = false;
 		}
 		if (_1.FuncParams.get_Item(10) == 3 && _1.FuncParams.Sum() != 3)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params[10]==3, 其他参数必须都是0");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params[10]==3, 其他参数必须都是0");
 			flag = false;
 		}
 		return flag;
@@ -140147,7 +140147,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.FuncParams.Count < 19)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invalid, expect at least 19, but current is {_1.FuncParams.Count}");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invalid, expect at least 19, but current is {_1.FuncParams.Count}");
 			return false;
 		}
 		bool flag = true;
@@ -140192,7 +140192,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num2 = GetConfigDataPropertiesInfo(num).Group;
 		if (num2 != 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
 			flag = false;
 		}
 		return flag;
@@ -140206,7 +140206,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num2 = GetConfigDataPropertiesInfo(num).Group;
 		if (num2 != 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
 			flag = false;
 		}
 		return flag;
@@ -140220,7 +140220,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num2 = GetConfigDataPropertiesInfo(num).Group;
 		if (num2 != 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
 			flag = false;
 		}
 		return flag;
@@ -140234,7 +140234,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num2 = GetConfigDataPropertiesInfo(num).Group;
 		if (num2 != 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
 			flag = false;
 		}
 		return flag;
@@ -140274,7 +140274,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num2 = GetConfigDataPropertiesInfo(num).Group;
 		if (num2 != 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
 			result = false;
 		}
 		return result;
@@ -140288,7 +140288,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num2 = GetConfigDataPropertiesInfo(num).Group;
 		if (num2 != 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} PropertiesGroup:{num2}, Id:{num} is not nocache ");
 			flag = false;
 		}
 		return flag;
@@ -140301,7 +140301,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (!Enum.IsDefined(typeof(ActorSign), num))
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} actorSign:{num} is invalid ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} actorSign:{num} is invalid ");
 			flag = false;
 		}
 		return flag;
@@ -140314,7 +140314,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (!Enum.IsDefined(typeof(ActorSign), num))
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} actorSign:{num} is invalid ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} actorSign:{num} is invalid ");
 			flag = false;
 		}
 		return flag;
@@ -140377,7 +140377,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(1);
 		if (GetConfigDataSkillInfo(num) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params skillId:{num} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params skillId:{num} not exist");
 			flag = false;
 		}
 		return flag;
@@ -140395,7 +140395,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (GetConfigDataSkillInfo(num) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params skillId:{num} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params skillId:{num} not exist");
 			flag = false;
 		}
 		return flag;
@@ -140439,7 +140439,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (num > 1)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params DetachAction is invalid. mutex not fulfill.");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params DetachAction is invalid. mutex not fulfill.");
 			result = false;
 		}
 		return result;
@@ -140488,12 +140488,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int num3 = _1.FuncParams.get_Item(3);
 			if (num2 > num)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} minValue:{num2} > defaultValue:{num}");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} minValue:{num2} > defaultValue:{num}");
 				flag = false;
 			}
 			else if (num3 < num)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} maxValue:{num3} < defaultValue:{num}");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} maxValue:{num3} < defaultValue:{num}");
 				flag = false;
 			}
 		}
@@ -140567,13 +140567,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int num2 = _1.FuncParams.get_Item(9);
 			if (num2 != 0 && num2 != 1)
 			{
-				DebugUtility._0024Pdb("BufId:{0} P10:{1} 是否共享转换上限只能配置0或1", _1.ID, num2);
+				DebugUtility._0024rdb("BufId:{0} P10:{1} 是否共享转换上限只能配置0或1", _1.ID, num2);
 				flag = false;
 			}
 			int num3 = _1.FuncParams.get_Item(8);
 			if (num2 == 1 && (num3 < 1 || num3 > 5))
 			{
-				DebugUtility._0024Pdb("BufId:{0} P9:{1} 开启P10共享转换上限时，P9必须配置1至5的属性类型", _1.ID, num3);
+				DebugUtility._0024rdb("BufId:{0} P9:{1} 开启P10共享转换上限时，P9必须配置1至5的属性类型", _1.ID, num3);
 				flag = false;
 			}
 		}
@@ -140756,18 +140756,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (num < 0 || num > 2)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P1:{1} 必须为0、1或2", _1.ID, num);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P1:{1} 必须为0、1或2", _1.ID, num);
 			result = false;
 		}
 		int num2 = _1.FuncParams.get_Item(2);
 		if (num2 < 0 || (num2 > 0 && GetConfigDataEnclosureBufInfo(num2) == null))
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P3 enclosureId:{1} 必须为0或有效的围阵主表ID", _1.ID, num2);
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P3 enclosureId:{1} 必须为0或有效的围阵主表ID", _1.ID, num2);
 			result = false;
 		}
 		if (_1.FuncParams.Count == 4 && _1.FuncParams.get_Item(3) < 0)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P4:{1} 必须为非负的持续回合上限，0表示不限", _1.ID, _1.FuncParams.get_Item(3));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P4:{1} 必须为非负的持续回合上限，0表示不限", _1.ID, _1.FuncParams.get_Item(3));
 			result = false;
 		}
 		return result;
@@ -140838,17 +140838,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (_1.FuncParams.get_Item(5) <= 0)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params cornerTerrainEffectId:{_1.FuncParams.get_Item(5)} invaild");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params cornerTerrainEffectId:{_1.FuncParams.get_Item(5)} invaild");
 				flag = false;
 			}
 			if (_1.FuncParams.get_Item(6) <= 0)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params straightTerrainEffectId:{_1.FuncParams.get_Item(6)} invaild");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params straightTerrainEffectId:{_1.FuncParams.get_Item(6)} invaild");
 				flag = false;
 			}
 			if (_1.FuncParams.get_Item(7) < 0)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params terrainEffectDelayMs:{_1.FuncParams.get_Item(7)} invaild");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} params terrainEffectDelayMs:{_1.FuncParams.get_Item(7)} invaild");
 				flag = false;
 			}
 		}
@@ -140861,7 +140861,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = ((_1.FuncParams.Count % 2 == 0) ? _1.FuncParams.Count : (_1.FuncParams.Count - 1));
 		if (_1.FuncParams.Count < 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count error");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count error");
 			flag = false;
 		}
 		else
@@ -140871,7 +140871,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!Enum.IsDefined(typeof(ActorSign), _1.FuncParams.get_Item(i)))
 				{
-					DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params:{_1.FuncParams.get_Item(i)} is not ActorSign");
+					DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params:{_1.FuncParams.get_Item(i)} is not ActorSign");
 					flag = false;
 				}
 				else
@@ -140879,7 +140879,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ActorSign actorSign = (ActorSign)_1.FuncParams.get_Item(i);
 					if (list.Contains(actorSign))
 					{
-						DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} sign:{actorSign} duplicate");
+						DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} sign:{actorSign} duplicate");
 						flag = false;
 					}
 					else
@@ -140908,7 +140908,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.FuncParams.Count == 0 || _1.FuncParams.Count % 2 != 0)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count error");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count error");
 			flag = false;
 		}
 		else
@@ -140931,7 +140931,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (!Enum.IsDefined(typeof(MoveType), num))
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params MoveType:{num} is invalid ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params MoveType:{num} is invalid ");
 			return false;
 		}
 		return flag;
@@ -141074,7 +141074,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.FuncParams.Count < 7)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild, count {_1.FuncParams.Count} ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild, count {_1.FuncParams.Count} ");
 			flag = false;
 		}
 		flag &= CheckBufParamBufRangToForm(_1.ID, _1.FuncParams.get_Item(0));
@@ -141092,7 +141092,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (_1.FuncParams.Count < 4)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild, count {_1.FuncParams.Count} ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild, count {_1.FuncParams.Count} ");
 			flag = false;
 		}
 		flag &= CheckBufParamBufId(_1.ID, _1.FuncParams.get_Item(0));
@@ -141187,7 +141187,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int num = _1.FuncParams.get_Item(0);
 		if (num < 0 || num > 2)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} P1 site:{num} 必须为0/1/2");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1.ID} P1 site:{num} 必须为0/1/2");
 			flag = false;
 		}
 		int num2 = _1.FuncParams.get_Item(1);
@@ -141223,12 +141223,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (!Enum.IsDefined(typeof(GroundBufCategory), _1.FuncParams.get_Item(0)))
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P1 GroundBufCategory:{1} is invalid", _1.ID, _1.FuncParams.get_Item(0));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P1 GroundBufCategory:{1} is invalid", _1.ID, _1.FuncParams.get_Item(0));
 			result = false;
 		}
 		if (GetConfigDataFacilitieStateInfo(_1.FuncParams.get_Item(1)) == null)
 		{
-			DebugUtility._0024Pdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P2 FacilitieStateInfo:{1} not exist", _1.ID, _1.FuncParams.get_Item(1));
+			DebugUtility._0024rdb("Buf.xlsx 角色Buf BufConf params error bufId:{0} P2 FacilitieStateInfo:{1} not exist", _1.ID, _1.FuncParams.get_Item(1));
 			result = false;
 		}
 		return result;
@@ -141238,7 +141238,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.FuncParams.Count != _1)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is {_1}， but current is {_1.FuncParams.Count}");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is {_1}， but current is {_1.FuncParams.Count}");
 			return false;
 		}
 		return true;
@@ -141249,7 +141249,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int count = _1.FuncParams.Count;
 		if (!Enumerable.Contains(_1, count))
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is {JsonConvert.SerializeObject(_1)}， but current is {count}");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is {JsonConvert.SerializeObject(_1)}， but current is {count}");
 			return false;
 		}
 		return true;
@@ -141260,7 +141260,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		int count = _1.FuncParams.Count;
 		if (count < _1 || count > _1)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is [{_1}, {_1}]， but current is {count}");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1.ID} params count is invaild expect is [{_1}, {_1}]， but current is {count}");
 			return false;
 		}
 		return true;
@@ -141270,7 +141270,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1 != 0 && GetConfigDataActorBufTargetFilterInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params filterId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params filterId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141280,7 +141280,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataBufRangeToForm(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params BufRangeToForm:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params BufRangeToForm:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141292,7 +141292,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			return true;
 		}
-		DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params damageStatId:{_1} not exist");
+		DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params damageStatId:{_1} not exist");
 		return false;
 	}
 
@@ -141300,7 +141300,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataSkillInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params skillId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params skillId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141310,7 +141310,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataPassiveSkillInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params passive skillId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params passive skillId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141320,7 +141320,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataCharacterInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params charId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params charId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141330,7 +141330,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (!Enum.IsDefined(typeof(PassiveMoveType), _1))
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1} params PassiveMoveType:{_1} is invalid ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufID:{_1} params PassiveMoveType:{_1} is invalid ");
 			return false;
 		}
 		return true;
@@ -141341,7 +141341,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		ConfigDataActorBufInfo configDataActorBufInfo = GetConfigDataActorBufInfo(_1);
 		if (configDataActorBufInfo == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params bufId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params bufId:{_1} not exist");
 			return false;
 		}
 		if (configDataActorBufInfo.IsChildBuf)
@@ -141349,7 +141349,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataActorBufInfo configDataActorBufInfo2 = GetConfigDataActorBufInfo(_1);
 			if (!IgnoreChildBufTypes.Contains(configDataActorBufInfo2.FuncType) && configDataActorBufInfo.ParentBufId != configDataActorBufInfo2.ParentBufId)
 			{
-				DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params bufId:{_1} is pack childBuf");
+				DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params bufId:{_1} is pack childBuf");
 				return false;
 			}
 		}
@@ -141360,7 +141360,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataWeatherBufInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params weatherId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params weatherId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141371,7 +141371,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		ConfigDataActorBufInfo configDataActorBufInfo = GetConfigDataActorBufInfo(_1);
 		if (configDataActorBufInfo == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params bufId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params bufId:{_1} not exist");
 			return false;
 		}
 		return configDataActorBufInfo.FuncType == _1;
@@ -141385,7 +141385,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (GetConfigDataBufCategorySetInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params categorySetId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params categorySetId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141395,7 +141395,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataGroundBufInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params groundBufId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params groundBufId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141405,7 +141405,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataFacilitieInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params facilityId:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params facilityId:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141415,7 +141415,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1 != 0 && GetConfigDataActorBufActiveCondInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params ActorBufActiveCond id:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params ActorBufActiveCond id:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141425,7 +141425,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (GetConfigDataBufRandomGroupInfo(_1) == null)
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params BufRandomGroupInfo.ID:{_1} not exist");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} params BufRandomGroupInfo.ID:{_1} not exist");
 			return false;
 		}
 		return true;
@@ -141435,7 +141435,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (!Enum.IsDefined(typeof(SkillGroup), _1))
 		{
-			DebugUtility._0024Pdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} SkillGroup:{_1} is invalid ");
+			DebugUtility._0024rdb($"Buf.xlsx 角色Buf BufConf params error bufId:{_1} SkillGroup:{_1} is invalid ");
 			return false;
 		}
 		return true;
@@ -141561,46 +141561,46 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		ConfigDataNPCCharacterGodDemonLinkSlotInfo configDataNPCCharacterGodDemonLinkSlotInfo = GetConfigDataNPCCharacterGodDemonLinkSlotInfo(_1.GodDemonSlotInfoID);
 		if (configDataNPCCharacterGodDemonLinkSlotInfo == null)
 		{
-			DebugUtility._0024Pdb("CharacterInfo Id:{0}, GodDemonSlotInfoID:{1} invalid", _1.ID, _1.GodDemonSlotInfoID);
+			DebugUtility._0024rdb("CharacterInfo Id:{0}, GodDemonSlotInfoID:{1} invalid", _1.ID, _1.GodDemonSlotInfoID);
 			return false;
 		}
 		bool result = true;
 		if (GetConfigDataCharacterBaseInfo(configDataNPCCharacterGodDemonLinkSlotInfo.ID) != null)
 		{
-			DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 不能是基础英雄", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
+			DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 不能是基础英雄", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
 			result = false;
 		}
 		if (_1.ActorSign != ActorSign.ActorSign_God && _1.ActorSign != ActorSign.ActorSign_Demon)
 		{
-			DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 不是神魔属性, characterConf.ID={1}", configDataNPCCharacterGodDemonLinkSlotInfo.ID, _1.ID);
+			DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 不是神魔属性, characterConf.ID={1}", configDataNPCCharacterGodDemonLinkSlotInfo.ID, _1.ID);
 			result = false;
 		}
 		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = GetConfigDataCharacterBaseGodDemonInfo((int)_1.ActorSign);
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
-			DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 没有神魔英雄信息扩展表, characterConf.ID={1}", configDataNPCCharacterGodDemonLinkSlotInfo.ID, _1.ID);
+			DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 没有神魔英雄信息扩展表, characterConf.ID={1}", configDataNPCCharacterGodDemonLinkSlotInfo.ID, _1.ID);
 			result = false;
 		}
 		else
 		{
 			if (configDataNPCCharacterGodDemonLinkSlotInfo.AttackSign != ActorSign.ActorSign_Unknow && configDataNPCCharacterGodDemonLinkSlotInfo.AttackSign != ActorSign.ActorSign_None && !configDataCharacterBaseGodDemonInfo.AttackSign.Contains(configDataNPCCharacterGodDemonLinkSlotInfo.AttackSign))
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 进攻插卡属性错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 进攻插卡属性错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
 				result = false;
 			}
 			if (configDataNPCCharacterGodDemonLinkSlotInfo.AttackLinkCount > configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds.Count)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 进攻插卡数量错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 进攻插卡数量错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
 				result = false;
 			}
 			if (configDataNPCCharacterGodDemonLinkSlotInfo.DefendSign != ActorSign.ActorSign_Unknow && configDataNPCCharacterGodDemonLinkSlotInfo.DefendSign != ActorSign.ActorSign_None && !configDataCharacterBaseGodDemonInfo.DefendSign.Contains(configDataNPCCharacterGodDemonLinkSlotInfo.DefendSign))
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 防守插卡属性错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 防守插卡属性错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
 				result = false;
 			}
 			if (configDataNPCCharacterGodDemonLinkSlotInfo.DefendLinkCount > configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds.Count)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 防守插卡数量错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/NPC神魔插卡信息 ID:{0} 防守插卡数量错误", configDataNPCCharacterGodDemonLinkSlotInfo.ID);
 				result = false;
 			}
 		}
@@ -141612,17 +141612,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FunType != ItemFunType.ItemFunType_UnlockKillEffectSkin)
 		{
-			DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunType 不能 = {1}", _1.ID, _1.FunType);
+			DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunType 不能 = {1}", _1.ID, _1.FunType);
 			result = false;
 		}
 		if (!_1.DirectUse)
 		{
-			DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} DirectUse 不能 = false", _1.ID);
+			DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} DirectUse 不能 = false", _1.ID);
 			result = false;
 		}
 		if (!_1.Hidden)
 		{
-			DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} Hidden 不能 = false", _1.ID);
+			DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} Hidden 不能 = false", _1.ID);
 			result = false;
 		}
 		return result;
@@ -141633,12 +141633,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FunType != ItemFunType.ItemFunType_AddCharacterSkin)
 		{
-			DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunType != AddCharacterSkin", _1.ID);
+			DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunType != AddCharacterSkin", _1.ID);
 			result = false;
 		}
 		if (_1.FunParams == null || _1.FunParams.Count != 1)
 		{
-			DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams 必须配置一个值", _1.ID);
+			DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams 必须配置一个值", _1.ID);
 			result = false;
 		}
 		else
@@ -141647,12 +141647,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = GetConfigDataCharacterShowInfo(num);
 			if (configDataCharacterShowInfo == null)
 			{
-				DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 必须在 Character3DShow.xlsx/角色显示 中配置", _1.ID, num);
+				DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 必须在 Character3DShow.xlsx/角色显示 中配置", _1.ID, num);
 				result = false;
 			}
 			else if (configDataCharacterShowInfo.OwnerCharId <= 0)
 			{
-				DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 在Character3DShow.xlsx/角色显示 ID:{1} OwnerCharId:{2} 没有配置", _1.ID, num, configDataCharacterShowInfo.OwnerCharId);
+				DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 在Character3DShow.xlsx/角色显示 ID:{1} OwnerCharId:{2} 没有配置", _1.ID, num, configDataCharacterShowInfo.OwnerCharId);
 				result = false;
 			}
 			else
@@ -141660,12 +141660,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = GetConfigDataCharacterBaseInfo(configDataCharacterShowInfo.OwnerCharId);
 				if (configDataCharacterBaseInfo == null)
 				{
-					DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 在Character3DShow.xlsx/角色显示 ID:{1} OwnerCharId:{2} 必须在 英雄基础信息表.xlsx/英雄基础信息中 定义", _1.ID, num, configDataCharacterShowInfo.OwnerCharId);
+					DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 在Character3DShow.xlsx/角色显示 ID:{1} OwnerCharId:{2} 必须在 英雄基础信息表.xlsx/英雄基础信息中 定义", _1.ID, num, configDataCharacterShowInfo.OwnerCharId);
 					result = false;
 				}
 				else if (configDataCharacterBaseInfo.DefaultShowId != num && !configDataCharacterBaseInfo.Skins.Contains(num))
 				{
-					DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 必须在 英雄基础信息表.xlsx/英雄基础信息中 ID:{2} DefaultShowId 或者 Skins 中 定义", _1.ID, num, configDataCharacterShowInfo.OwnerCharId);
+					DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 必须在 英雄基础信息表.xlsx/英雄基础信息中 ID:{2} DefaultShowId 或者 Skins 中 定义", _1.ID, num, configDataCharacterShowInfo.OwnerCharId);
 					result = false;
 				}
 			}
@@ -141678,12 +141678,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FunType != ItemFunType.ItemFunType_AddSkillEffect)
 		{
-			DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunType != AddSkillEffect", _1.ID);
+			DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunType != AddSkillEffect", _1.ID);
 			result = false;
 		}
 		if (_1.FunParams == null || _1.FunParams.Count != 1)
 		{
-			DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams 必须配置一个值", _1.ID);
+			DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams 必须配置一个值", _1.ID);
 			result = false;
 		}
 		else
@@ -141692,17 +141692,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterSkillEffectInfo configDataCharacterSkillEffectInfo = GetConfigDataCharacterSkillEffectInfo(num);
 			if (configDataCharacterSkillEffectInfo == null)
 			{
-				DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 必须在 Skill_Effect.xlsx/技能特效信息 中配置", _1.ID, num);
+				DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} 必须在 Skill_Effect.xlsx/技能特效信息 中配置", _1.ID, num);
 				result = false;
 			}
 			else if (configDataCharacterSkillEffectInfo.CharId <= 0)
 			{
-				DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} Skill_Effect.xlsx/技能特效信息 ID:{1} CharId:{2} 没有配置", _1.ID, num, configDataCharacterSkillEffectInfo.CharId);
+				DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} Skill_Effect.xlsx/技能特效信息 ID:{1} CharId:{2} 没有配置", _1.ID, num, configDataCharacterSkillEffectInfo.CharId);
 				result = false;
 			}
 			else if (GetConfigDataCharacterBaseInfo(configDataCharacterSkillEffectInfo.CharId) == null)
 			{
-				DebugUtility._0024Pdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} Skill_Effect.xlsx/技能特效信息 ID:{1} CharId:{2} 必须在 英雄基础信息表.xlsx/英雄基础信息中 定义", _1.ID, num, configDataCharacterSkillEffectInfo.CharId);
+				DebugUtility._0024rdb("Item.xlsx/道具 ID:{0} FunParams[0]:{1} Skill_Effect.xlsx/技能特效信息 ID:{1} CharId:{2} 必须在 英雄基础信息表.xlsx/英雄基础信息中 定义", _1.ID, num, configDataCharacterSkillEffectInfo.CharId);
 				result = false;
 			}
 		}
@@ -141727,28 +141727,28 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		InnerPowerSkillInfo innerPowerSkillInfo = _1.Skills.FirstOrDefault((InnerPowerSkillInfo innerPowerSkillInfo2) => innerPowerSkillInfo2.Id == _1);
 		if (innerPowerSkillInfo == null)
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} 非法", _1.ID, _1);
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} 非法", _1.ID, _1);
 			return false;
 		}
 		bool result = true;
 		if (innerPowerSkillInfo.IsActive != _1)
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} 主动技能:{2}", _1.ID, _1, innerPowerSkillInfo.IsActive);
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} 主动技能:{2}", _1.ID, _1, innerPowerSkillInfo.IsActive);
 			result = false;
 		}
 		if (innerPowerSkillInfo.Main > _1.InnerPower.get_Item(0))
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} Main:{2} > InnerPower:{3}", _1.ID, _1, innerPowerSkillInfo.Main, _1.InnerPower.get_Item(0));
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} Main:{2} > InnerPower:{3}", _1.ID, _1, innerPowerSkillInfo.Main, _1.InnerPower.get_Item(0));
 			result = false;
 		}
 		if (innerPowerSkillInfo.S1 > _1.InnerPower.get_Item(1))
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} S1:{2} > InnerPower:{3}", _1.ID, _1, innerPowerSkillInfo.S1, _1.InnerPower.get_Item(1));
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} S1:{2} > InnerPower:{3}", _1.ID, _1, innerPowerSkillInfo.S1, _1.InnerPower.get_Item(1));
 			result = false;
 		}
 		if (innerPowerSkillInfo.S2 > _1.InnerPower.get_Item(2))
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} S2:{2} > InnerPower:{3}", _1.ID, _1, innerPowerSkillInfo.S2, _1.InnerPower.get_Item(2));
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skillId:{1} S2:{2} > InnerPower:{3}", _1.ID, _1, innerPowerSkillInfo.S2, _1.InnerPower.get_Item(2));
 			result = false;
 		}
 		return result;
@@ -141759,7 +141759,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = GetConfigDataSoulStoneInfo(_1).SoulType == _1;
 		if (!flag)
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 魂石类型错误", _1, _1);
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 魂石类型错误", _1, _1);
 		}
 		return flag;
 	}
@@ -141770,12 +141770,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = GetConfigDataCharacterStargazingStepInfo(_1.StepId);
 		if (configDataCharacterStargazingStepInfo.StepType != _1)
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 占星:{1} 类型错误", _1, _1.StepId);
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 占星:{1} 类型错误", _1, _1.StepId);
 			result = false;
 		}
 		if (_1.Level > configDataCharacterStargazingStepInfo.LevelNum)
 		{
-			DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 占星:{1} level:{2}错误", _1, _1.StepId, _1.Level);
+			DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 占星:{1} level:{2}错误", _1, _1.StepId, _1.Level);
 			result = false;
 		}
 		return result;
@@ -141851,7 +141851,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			catch (Exception ex)
 			{
-				DebugUtility._0024Pdb($"skillId:{value.ID} exception:{ex.ToString()}");
+				DebugUtility._0024rdb($"skillId:{value.ID} exception:{ex.ToString()}");
 				flag = false;
 			}
 		}
@@ -141863,12 +141863,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FuncParams != null && _1.FuncParams.Count != 0)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithFirstTargetPerLine requires no FuncParams", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithFirstTargetPerLine requires no FuncParams", _1.ID);
 			result = false;
 		}
 		if (_1.SkillTargetMax > 0)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithFirstTargetPerLine requires unlimited SkillTargetMax, value:{1}", _1.ID, _1.SkillTargetMax);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithFirstTargetPerLine requires unlimited SkillTargetMax, value:{1}", _1.ID, _1.SkillTargetMax);
 			result = false;
 		}
 		return result;
@@ -141879,33 +141879,33 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> funcParams = _1.FuncParams;
 		if (funcParams == null || funcParams.Count < 6 || funcParams.Count > 7)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithOtherCharacterV2 requires 6 or 7 FuncParams", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithOtherCharacterV2 requires 6 or 7 FuncParams", _1.ID);
 			return false;
 		}
 		bool result = true;
 		if (GetConfigDataBufRangeToForm(funcParams.get_Item(0)) == null)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid P1 BufRangeToForm:{1}", _1.ID, funcParams.get_Item(0));
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid P1 BufRangeToForm:{1}", _1.ID, funcParams.get_Item(0));
 			result = false;
 		}
 		if (funcParams.get_Item(1) != 0 && GetConfigDataActorBufTargetFilterInfo(funcParams.get_Item(1)) == null)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid P2 FilterId:{1}", _1.ID, funcParams.get_Item(1));
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid P2 FilterId:{1}", _1.ID, funcParams.get_Item(1));
 			result = false;
 		}
 		if (funcParams.get_Item(2) < -1 || funcParams.get_Item(3) < 0 || funcParams.get_Item(3) > 1 || funcParams.get_Item(4) < 0 || funcParams.get_Item(4) > 3 || (funcParams.Count == 7 && (funcParams.get_Item(6) < 0 || funcParams.get_Item(6) > 1)))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid options: P3={1}, P4={2}, P5={3}, P7={4}", _1.ID, funcParams.get_Item(2), funcParams.get_Item(3), funcParams.get_Item(4), (funcParams.Count == 7) ? funcParams.get_Item(6) : 0);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid options: P3={1}, P4={2}, P5={3}, P7={4}", _1.ID, funcParams.get_Item(2), funcParams.get_Item(3), funcParams.get_Item(4), (funcParams.Count == 7) ? funcParams.get_Item(6) : 0);
 			result = false;
 		}
 		if ((funcParams.get_Item(4) == 1 && funcParams.get_Item(2) != 1) || ((funcParams.get_Item(4) == 2 || funcParams.get_Item(4) == 3) && funcParams.get_Item(2) != 2))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithOtherCharacterV2 P5={1} requires P3={2}", _1.ID, funcParams.get_Item(4), (funcParams.get_Item(4) == 1) ? 1 : 2);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithOtherCharacterV2 P5={1} requires P3={2}", _1.ID, funcParams.get_Item(4), (funcParams.get_Item(4) == 1) ? 1 : 2);
 			result = false;
 		}
 		if (funcParams.get_Item(5) < 0 || (funcParams.get_Item(5) > 0 && GetConfigDataActorBufInfo(funcParams.get_Item(5)) == null))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid P6 BufId:{1}", _1.ID, funcParams.get_Item(5));
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithOtherCharacterV2 invalid P6 BufId:{1}", _1.ID, funcParams.get_Item(5));
 			result = false;
 		}
 		return result;
@@ -141915,29 +141915,29 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	{
 		if (_1.FuncParams == null || _1.FuncParams.Count != 1)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithTridentDamageShare requires 1 FuncParam: P1 BufId (0 disables)", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithTridentDamageShare requires 1 FuncParam: P1 BufId (0 disables)", _1.ID);
 			return false;
 		}
 		bool result = true;
 		int num = _1.FuncParams.get_Item(0);
 		if (num < 0 || (num > 0 && GetConfigDataActorBufInfo(num) == null))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithTridentDamageShare invalid P1 BufId:{1}", _1.ID, num);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithTridentDamageShare invalid P1 BufId:{1}", _1.ID, num);
 			result = false;
 		}
 		if (_1.CastAreaFormType < SkillFormType.SkillFormType_Trident1 || _1.CastAreaFormType > SkillFormType.SkillFormType_Trident9)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithTridentDamageShare requires Trident1-Trident9, CastAreaFormType:{1}", _1.ID, _1.CastAreaFormType);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithTridentDamageShare requires Trident1-Trident9, CastAreaFormType:{1}", _1.ID, _1.CastAreaFormType);
 			result = false;
 		}
 		if ((_1.SkillFlag & 0x1000) == 0)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithTridentDamageShare requires SkillFlag_DamageShare", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithTridentDamageShare requires SkillFlag_DamageShare", _1.ID);
 			result = false;
 		}
 		if (!_1.GridSelectCond.Contains(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} NonNormalWithTridentDamageShare requires GridSelectCond Dir", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} NonNormalWithTridentDamageShare requires GridSelectCond Dir", _1.ID);
 			result = false;
 		}
 		return result;
@@ -141948,38 +141948,38 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> funcParams = _1.FuncParams;
 		if (funcParams == null || funcParams.Count != 8)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} TeleportAndSummonRush requires 8 FuncParams", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} TeleportAndSummonRush requires 8 FuncParams", _1.ID);
 			return false;
 		}
 		bool result = true;
 		if (GetConfigDataCharacterInfo(funcParams.get_Item(0)) == null)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} TeleportAndSummonRush P1 Character not exist:{1}", _1.ID, funcParams.get_Item(0));
+			DebugUtility._0024rdb("skill Id:{0} TeleportAndSummonRush P1 Character not exist:{1}", _1.ID, funcParams.get_Item(0));
 			result = false;
 		}
 		if (funcParams.get_Item(1) < -1 || funcParams.get_Item(2) < 0 || funcParams.get_Item(2) > 2 || funcParams.get_Item(4) < 0 || funcParams.get_Item(4) > 10000)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} TeleportAndSummonRush out of range: P2={1}, P3={2}, P5={3}", _1.ID, funcParams.get_Item(1), funcParams.get_Item(2), funcParams.get_Item(4));
+			DebugUtility._0024rdb("skill Id:{0} TeleportAndSummonRush out of range: P2={1}, P3={2}, P5={3}", _1.ID, funcParams.get_Item(1), funcParams.get_Item(2), funcParams.get_Item(4));
 			result = false;
 		}
 		if (funcParams.get_Item(3) < 0 || (funcParams.get_Item(3) > 4 && GetConfigDataCharacterEffectInfo(funcParams.get_Item(3)) == null))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} TeleportAndSummonRush P4 invalid fadeInEffectId:{1}, expected 0-4 or an existing CharacterEffect ID", _1.ID, funcParams.get_Item(3));
+			DebugUtility._0024rdb("skill Id:{0} TeleportAndSummonRush P4 invalid fadeInEffectId:{1}, expected 0-4 or an existing CharacterEffect ID", _1.ID, funcParams.get_Item(3));
 			result = false;
 		}
 		if (funcParams.get_Item(5) < -1 || (funcParams.get_Item(5) > 0 && GetConfigDataInheritPropertyGroupInfo(funcParams.get_Item(5)) == null))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} TeleportAndSummonRush P6 invalid inheritance:{1}", _1.ID, funcParams.get_Item(5));
+			DebugUtility._0024rdb("skill Id:{0} TeleportAndSummonRush P6 invalid inheritance:{1}", _1.ID, funcParams.get_Item(5));
 			result = false;
 		}
 		if (funcParams.get_Item(6) < 0 || (funcParams.get_Item(6) > 0 && (GetConfigDataActorBufInfo(funcParams.get_Item(6)) == null || funcParams.get_Item(7) <= 0)))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} TeleportAndSummonRush invalid P7 BufId:{1} or P8 level:{2}", _1.ID, funcParams.get_Item(6), funcParams.get_Item(7));
+			DebugUtility._0024rdb("skill Id:{0} TeleportAndSummonRush invalid P7 BufId:{1} or P8 level:{2}", _1.ID, funcParams.get_Item(6), funcParams.get_Item(7));
 			result = false;
 		}
 		if (_1.PositiveMove != PositveMoveType.PositveMoveType_None || _1.PositiveMoveValue != 0)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} TeleportAndSummonRush has built-in movement, PositiveMove and PositiveMoveValue must be 0", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} TeleportAndSummonRush has built-in movement, PositiveMove and PositiveMoveValue must be 0", _1.ID);
 			result = false;
 		}
 		return result;
@@ -141990,12 +141990,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		RepeatedField<int> funcParams = _1.FuncParams;
 		if (funcParams == null || funcParams.Count > 5)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} RushAndNormal requires 0-5 FuncParams, actual:{1}", _1.ID, funcParams?.Count ?? (-1));
+			DebugUtility._0024rdb("skill Id:{0} RushAndNormal requires 0-5 FuncParams, actual:{1}", _1.ID, funcParams?.Count ?? (-1));
 			return false;
 		}
 		if (funcParams.Count > 4 && (funcParams.get_Item(4) < 0 || (funcParams.get_Item(4) > 0 && GetConfigDataActorBufInfo(funcParams.get_Item(4)) == null)))
 		{
-			DebugUtility._0024Pdb("skill Id:{0} RushAndNormal invalid P5 protect BufId:{1}, expected 0 or an existing Buf ID", _1.ID, funcParams.get_Item(4));
+			DebugUtility._0024rdb("skill Id:{0} RushAndNormal invalid P5 protect BufId:{1}, expected 0 or an existing Buf ID", _1.ID, funcParams.get_Item(4));
 			return false;
 		}
 		return true;
@@ -142006,12 +142006,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FuncParams.Count != 0)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} RushAndReverseAttack FuncParams must be empty", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} RushAndReverseAttack FuncParams must be empty", _1.ID);
 			result = false;
 		}
 		if (_1.PositiveMove != PositveMoveType.PositveMoveType_None || _1.PositiveMoveValue != 0)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} RushAndReverseAttack has built-in rush, PositiveMove:{1} and PositiveMoveValue:{2} must be 0", _1.ID, _1.PositiveMove, _1.PositiveMoveValue);
+			DebugUtility._0024rdb("skill Id:{0} RushAndReverseAttack has built-in rush, PositiveMove:{1} and PositiveMoveValue:{2} must be 0", _1.ID, _1.PositiveMove, _1.PositiveMoveValue);
 			result = false;
 		}
 		return result;
@@ -142022,31 +142022,31 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FuncParams == null || _1.FuncParams.Count < 3)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} CoverGroundBuffNonNormal FuncParams count must be at least 3", _1.ID);
+			DebugUtility._0024rdb("skill Id:{0} CoverGroundBuffNonNormal FuncParams count must be at least 3", _1.ID);
 			return false;
 		}
 		int num = _1.FuncParams.get_Item(0);
 		if (num < 0 || num > 2)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} CoverGroundBuffNonNormal P1 error:{1}", _1.ID, num);
+			DebugUtility._0024rdb("skill Id:{0} CoverGroundBuffNonNormal P1 error:{1}", _1.ID, num);
 			result = false;
 		}
 		int num2 = _1.FuncParams.get_Item(1);
 		if (num2 > 0 && GetConfigDataActorBufInfo(num2) == null)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} CoverGroundBuffNonNormal P2 buf not exist:{1}", _1.ID, num2);
+			DebugUtility._0024rdb("skill Id:{0} CoverGroundBuffNonNormal P2 buf not exist:{1}", _1.ID, num2);
 			result = false;
 		}
 		int num3 = _1.FuncParams.get_Item(2);
 		ConfigDataGroundBufInfo configDataGroundBufInfo = GetConfigDataGroundBufInfo(num3);
 		if (configDataGroundBufInfo == null)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} CoverGroundBuffNonNormal P3 ground buff not exist:{1}", _1.ID, num3);
+			DebugUtility._0024rdb("skill Id:{0} CoverGroundBuffNonNormal P3 ground buff not exist:{1}", _1.ID, num3);
 			return false;
 		}
 		if (configDataGroundBufInfo.SizeX != 1 || configDataGroundBufInfo.SizeY != 1)
 		{
-			DebugUtility._0024Pdb("skill Id:{0} CoverGroundBuffNonNormal P3 ground buff must be 1x1:{1}", _1.ID, num3);
+			DebugUtility._0024rdb("skill Id:{0} CoverGroundBuffNonNormal P3 ground buff must be 1x1:{1}", _1.ID, num3);
 			result = false;
 		}
 		return result;
@@ -142057,7 +142057,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.FuncParams == null || _1.FuncParams.Count < 2)
 		{
-			DebugUtility._0024Pdb($"skill Id:{_1.ID} is HomologySkill ParentId but FuncParams(ChildId) Count < 2 ");
+			DebugUtility._0024rdb($"skill Id:{_1.ID} is HomologySkill ParentId but FuncParams(ChildId) Count < 2 ");
 			return false;
 		}
 		int num = -1;
@@ -142066,7 +142066,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSkillInfo configDataSkillInfo = GetConfigDataSkillInfo(funcParam);
 			if (configDataSkillInfo == null)
 			{
-				DebugUtility._0024Pdb($"skill Id:{_1.ID} is HomologySkill ParentId but ChildId {funcParam} not exist in config ");
+				DebugUtility._0024rdb($"skill Id:{_1.ID} is HomologySkill ParentId but ChildId {funcParam} not exist in config ");
 				result = false;
 				continue;
 			}
@@ -142076,17 +142076,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			else if (num != configDataSkillInfo.SkillCD)
 			{
-				DebugUtility._0024Pdb($"skill Id:{_1.ID} is HomologySkill ParentId but ChildId  cd not equal ");
+				DebugUtility._0024rdb($"skill Id:{_1.ID} is HomologySkill ParentId but ChildId  cd not equal ");
 				result = false;
 			}
 			if (GetConfigDataPassiveSkillInfo(funcParam) != null)
 			{
-				DebugUtility._0024Pdb($"skill Id:{funcParam} is HomologySkill ChildId can not be PassiveSkill ");
+				DebugUtility._0024rdb($"skill Id:{funcParam} is HomologySkill ChildId can not be PassiveSkill ");
 				result = false;
 			}
 			if (configDataSkillInfo.SkillFuncType == SkillFuncType.SkillFuncType_HomologySkillAsParentShow)
 			{
-				DebugUtility._0024Pdb($"skill Id:{funcParam} is HomologySkill ChildId can not be parent ");
+				DebugUtility._0024rdb($"skill Id:{funcParam} is HomologySkill ChildId can not be parent ");
 				result = false;
 			}
 		}
@@ -142101,7 +142101,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSkillInfo value = item.Value;
 			if (value.GridSelectCond.Contains(SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_OpenSpaceNearFriendly))
 			{
-				DebugUtility._0024Pdb($"skill Id:{value.ID} GridSelectCond contains OpenSpaceNearFriendly");
+				DebugUtility._0024rdb($"skill Id:{value.ID} GridSelectCond contains OpenSpaceNearFriendly");
 				result = false;
 				continue;
 			}
@@ -142109,7 +142109,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!value.GridSelectCond.SequenceEqual(value.GridSelectCond2))
 				{
-					DebugUtility._0024Pdb($"skill Id:{value.ID} GridSelectCond and GridSelectCond2 must be same");
+					DebugUtility._0024rdb($"skill Id:{value.ID} GridSelectCond and GridSelectCond2 must be same");
 					result = false;
 				}
 				continue;
@@ -142118,7 +142118,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_OpenSpace && item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_OpenSpaceNearFriendly && item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_AllTeam && item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_ExceptSky && item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_FriendlyExceptSelf && ((value.SkillFuncType != SkillFuncType.SkillFuncType_TeleportAndCastDirSkill && value.SkillFuncType != SkillFuncType.SkillFuncType_TeleportAndSummonRush) || item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir) && (value.SkillFuncType != SkillFuncType.SkillFuncType_DoubleNonNormal || item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_NotFriendly) && (value.SkillFuncType != SkillFuncType.SkillFuncType_SelectTargetAndDir || item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir) && (value.SkillFuncType != SkillFuncType.SkillFuncType_DisplaceToFacilitie || item2 != SkillTargetGridSelectCondType.SkillTargetGridSelectCondType_Dir) && value.SkillFuncType != SkillFuncType.SkillFuncType_NorNormalLine)
 				{
-					DebugUtility._0024Pdb($"skill Id:{value.ID} GridSelectCond2 error:{item2}");
+					DebugUtility._0024rdb($"skill Id:{value.ID} GridSelectCond2 error:{item2}");
 					result = false;
 				}
 			}
@@ -142131,12 +142131,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.DirectUse)
 		{
-			DebugUtility._0024Pdb("Item.xls/道具 ID:{0} DirectUse 不能 = true", _1.ID);
+			DebugUtility._0024rdb("Item.xls/道具 ID:{0} DirectUse 不能 = true", _1.ID);
 			result = false;
 		}
 		if (_1.FunParams == null || _1.FunParams.Count != 1)
 		{
-			DebugUtility._0024Pdb("Item.xls/道具 ID:{0} FunParams 必须配置一个", _1.ID);
+			DebugUtility._0024rdb("Item.xls/道具 ID:{0} FunParams 必须配置一个", _1.ID);
 			result = false;
 		}
 		else
@@ -142145,19 +142145,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = GetConfigDataSouShenCardInfo(num);
 			if (configDataSouShenCardInfo == null)
 			{
-				DebugUtility._0024Pdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 S搜神本相_卡牌.xlsx/卡牌信息 中没有找到", _1.ID, num);
+				DebugUtility._0024rdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 S搜神本相_卡牌.xlsx/卡牌信息 中没有找到", _1.ID, num);
 				result = false;
 			}
 			else
 			{
 				if (configDataSouShenCardInfo.IsDisabled || configDataSouShenCardInfo.IsNPCOnly)
 				{
-					DebugUtility._0024Pdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 S搜神本相_卡牌.xlsx/卡牌信息 中被禁用 IsDisabled = true or IsNPCOnly = true", _1.ID, num);
+					DebugUtility._0024rdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 S搜神本相_卡牌.xlsx/卡牌信息 中被禁用 IsDisabled = true or IsNPCOnly = true", _1.ID, num);
 					result = false;
 				}
 				if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
 				{
-					DebugUtility._0024Pdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 S搜神本相_卡牌.xlsx/卡牌信息 不能是 CardType:{2} 类型的卡", _1.ID, num, configDataSouShenCardInfo.CardType);
+					DebugUtility._0024rdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 S搜神本相_卡牌.xlsx/卡牌信息 不能是 CardType:{2} 类型的卡", _1.ID, num, configDataSouShenCardInfo.CardType);
 					result = false;
 				}
 			}
@@ -142602,7 +142602,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 	private void LogTaiWuXiShuaiCheckError(ref bool _1, string _1, params object[] _1)
 	{
 		_1 = false;
-		DebugUtility._0024Pdb(_1, _1);
+		DebugUtility._0024rdb(_1, _1);
 	}
 
 	protected bool PreCheckItemInfoULRBox(ConfigDataItemInfo _1)
@@ -142610,12 +142610,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool result = true;
 		if (_1.DirectUse)
 		{
-			DebugUtility._0024Pdb("Item.xls/道具 ID:{0} DirectUse 不能 = true", _1.ID);
+			DebugUtility._0024rdb("Item.xls/道具 ID:{0} DirectUse 不能 = true", _1.ID);
 			result = false;
 		}
 		if (_1.FunParams == null || _1.FunParams.Count != 1)
 		{
-			DebugUtility._0024Pdb("Item.xls/道具 ID:{0} FunParams 必须配置一个", _1.ID);
+			DebugUtility._0024rdb("Item.xls/道具 ID:{0} FunParams 必须配置一个", _1.ID);
 			result = false;
 		}
 		else
@@ -142624,12 +142624,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataULRBoxInfo configDataULRBoxInfo = GetConfigDataULRBoxInfo(num);
 			if (configDataULRBoxInfo == null)
 			{
-				DebugUtility._0024Pdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 D典藏.xlsx/典藏盒信息 中没有找到", _1.ID, num);
+				DebugUtility._0024rdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 D典藏.xlsx/典藏盒信息 中没有找到", _1.ID, num);
 				result = false;
 			}
 			else if (configDataULRBoxInfo.NormalUnlockItem != _1.ID && configDataULRBoxInfo.ULRUnlockItem != _1.ID)
 			{
-				DebugUtility._0024Pdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 D典藏.xlsx/典藏盒信息 中 = NormalUnlockItem:{2} or = ULRUnlockItem:{3}", _1.ID, num, configDataULRBoxInfo.NormalUnlockItem, configDataULRBoxInfo.ULRUnlockItem);
+				DebugUtility._0024rdb("Item.xls/道具 ID:{0} FunParams[0]:{1} 在 D典藏.xlsx/典藏盒信息 中 = NormalUnlockItem:{2} or = ULRUnlockItem:{3}", _1.ID, num, configDataULRBoxInfo.NormalUnlockItem, configDataULRBoxInfo.ULRUnlockItem);
 				result = false;
 			}
 		}
@@ -153219,7 +153219,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAbysslChallengeAchievemntEffectInfo value = item.Value;
 			if (value.AssistIds.Count == 0)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/新异化成就增益 ID:{0} AssistIds:{1} 必须配置", value.ID, value.AssistIds.Count);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/新异化成就增益 ID:{0} AssistIds:{1} 必须配置", value.ID, value.AssistIds.Count);
 				flag = false;
 			}
 		}
@@ -153235,31 +153235,31 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = GetConfigDataBattleSceneInfo(value.BattleSceneId);
 			if (configDataBattleSceneInfo == null)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleSceneId:{1} 必须配置", value.ID, value.BattleSceneId);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleSceneId:{1} 必须配置", value.ID, value.BattleSceneId);
 				flag = false;
 				continue;
 			}
 			if (new HashSet<int>(value.BattleAchIds).Count != value.BattleAchIds.Count)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleAchIds 中的成就有重复值", value.ID);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleAchIds 中的成就有重复值", value.ID);
 				flag = false;
 			}
 			if (new HashSet<int>(value.NewHardAchIds).Count != value.NewHardAchIds.Count)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} NewHardAchIds 中的成就有重复值", value.ID);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} NewHardAchIds 中的成就有重复值", value.ID);
 				flag = false;
 			}
 			foreach (int battleAchId in value.BattleAchIds)
 			{
 				if (!configDataBattleSceneInfo.BattleAchievementIds.Contains(battleAchId))
 				{
-					DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleAchIds:{1} 不是 BattleSceneId:{2} 中的成就", value.ID, battleAchId, value.BattleSceneId);
+					DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleAchIds:{1} 不是 BattleSceneId:{2} 中的成就", value.ID, battleAchId, value.BattleSceneId);
 					flag = false;
 				}
 			}
 			if (value.BattleAchIds.Count != value.NewHardAchIds.Count)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleAchIds:{1} 和 NewHardAchIds:{2} 数量不一致", value.ID, value.BattleAchIds.Count, value.NewHardAchIds.Count);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/战斗场景池 ID:{0} BattleAchIds:{1} 和 NewHardAchIds:{2} 数量不一致", value.ID, value.BattleAchIds.Count, value.NewHardAchIds.Count);
 				flag = false;
 			}
 		}
@@ -153287,7 +153287,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo = item2.Value.get_Item(num);
 				if (configDataAbysslChallengeDamageInfo.StageIndex != num)
 				{
-					DebugUtility._0024Pdb("幻海魂渊伤害信息配置错误，StageIndex非法，ID={0} DamageGroupId={1} StageIndex={2}", configDataAbysslChallengeDamageInfo.ID, configDataAbysslChallengeDamageInfo.DamageGroupId, configDataAbysslChallengeDamageInfo.StageIndex);
+					DebugUtility._0024rdb("幻海魂渊伤害信息配置错误，StageIndex非法，ID={0} DamageGroupId={1} StageIndex={2}", configDataAbysslChallengeDamageInfo.ID, configDataAbysslChallengeDamageInfo.DamageGroupId, configDataAbysslChallengeDamageInfo.StageIndex);
 					flag = false;
 				}
 				if (num != item2.Value.Count - 1)
@@ -153295,7 +153295,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2 = item2.Value.get_Item(num + 1);
 					if (configDataAbysslChallengeDamageInfo.StageDamage >= configDataAbysslChallengeDamageInfo2.StageDamage)
 					{
-						DebugUtility._0024Pdb("幻海魂渊伤害信息配置错误，StageDamage未升序排列，ID={0} DamageGroupId={1} StageIndex={2}", configDataAbysslChallengeDamageInfo.ID, configDataAbysslChallengeDamageInfo.DamageGroupId, configDataAbysslChallengeDamageInfo.StageIndex);
+						DebugUtility._0024rdb("幻海魂渊伤害信息配置错误，StageDamage未升序排列，ID={0} DamageGroupId={1} StageIndex={2}", configDataAbysslChallengeDamageInfo.ID, configDataAbysslChallengeDamageInfo.DamageGroupId, configDataAbysslChallengeDamageInfo.StageIndex);
 					}
 				}
 			}
@@ -153308,7 +153308,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (Enumerable.Count(GetAllConfigDataAbysslChallengeExtInfo()) != 1)
 		{
-			DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/入口扩展 只能有一行");
+			DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/入口扩展 只能有一行");
 			flag = false;
 		}
 		else
@@ -153316,12 +153316,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAbysslChallengeExtInfo value = GetAllConfigDataAbysslChallengeExtInfo().FirstOrDefault().Value;
 			if (!DateTime.TryParse(value.NewHardStartTime, out var _))
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardStartTime:{0} 时间格式错误", value.NewHardStartTime);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardStartTime:{0} 时间格式错误", value.NewHardStartTime);
 				flag = false;
 			}
 			if (value.NewHardFirstHalf == 0 || value.NewHardSecondHalf == 0)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardFirstHalf:{0} NewHardSecondHalf:{1} 必须配置", value.NewHardFirstHalf, value.NewHardSecondHalf);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardFirstHalf:{0} NewHardSecondHalf:{1} 必须配置", value.NewHardFirstHalf, value.NewHardSecondHalf);
 				flag = false;
 			}
 			else
@@ -153329,19 +153329,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = GetConfigDataAbysslChallengeHalfPartInfo(value.NewHardFirstHalf);
 				if (configDataAbysslChallengeHalfPartInfo == null || !configDataAbysslChallengeHalfPartInfo.IsFirstHalf)
 				{
-					DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardFirstHalf:{0} 不是上半场配置", value.NewHardFirstHalf);
+					DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardFirstHalf:{0} 不是上半场配置", value.NewHardFirstHalf);
 					flag = false;
 				}
 				configDataAbysslChallengeHalfPartInfo = GetConfigDataAbysslChallengeHalfPartInfo(value.NewHardSecondHalf);
 				if (configDataAbysslChallengeHalfPartInfo == null || configDataAbysslChallengeHalfPartInfo.IsFirstHalf)
 				{
-					DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardSecondHalf:{0} 不是下半场配置", value.NewHardSecondHalf);
+					DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardSecondHalf:{0} 不是下半场配置", value.NewHardSecondHalf);
 					flag = false;
 				}
 			}
 			if (value.NewHardES == EquipSeparatorType.EquipSeparatorType_Unknow || value.NewHardRankType == RankingListType.RankingListType_None)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardES:{0} NewHardRankType:{1} 必须配置", value.NewHardES, value.NewHardRankType);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/入口扩展 NewHardES:{0} NewHardRankType:{1} 必须配置", value.NewHardES, value.NewHardRankType);
 				flag = false;
 			}
 		}
@@ -153356,17 +153356,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAbysslChallengeFormationSetInfo value = item.Value;
 			if (value.FirstHalfSigns.Count != 2)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/参数化上阵配置 ID:{0} FirstHalfSigns:{1} != 2", value.ID, value.FirstHalfSigns.Count);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/参数化上阵配置 ID:{0} FirstHalfSigns:{1} != 2", value.ID, value.FirstHalfSigns.Count);
 				flag = false;
 			}
 			if (value.SecondHalfFormationMax == 0)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/参数化上阵配置 ID:{0} SecondHalfFormationMax:{1} 没有配置", value.ID, value.SecondHalfFormationMax);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/参数化上阵配置 ID:{0} SecondHalfFormationMax:{1} 没有配置", value.ID, value.SecondHalfFormationMax);
 				flag = false;
 			}
 			if (value.SecondHalfFormationMax != value.SecondHalfPos.Count)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/参数化上阵配置 ID:{0} SecondHalfFormationMax:{1} 和 SecondHalfPos:{2} 配置数量不一致", value.ID, value.SecondHalfFormationMax, value.SecondHalfPos.Count);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/参数化上阵配置 ID:{0} SecondHalfFormationMax:{1} 和 SecondHalfPos:{2} 配置数量不一致", value.ID, value.SecondHalfFormationMax, value.SecondHalfPos.Count);
 				flag = false;
 			}
 		}
@@ -153383,24 +153383,24 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.FirstHalfBattleGroupId == 0 || value.FirstHalfRandomEffectGroupId == 0 || value.FirstHalfPassDropId == 0)
 				{
-					DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{4} FirstHalfBattleGroupId:{0} FirstHalfRandomEffectGroupId:{1} FirstHalfPassDropId:{2} 必须配置", value.FirstHalfBattleGroupId, value.FirstHalfRandomEffectGroupId, value.FirstHalfPassDropId, value.ID);
+					DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{4} FirstHalfBattleGroupId:{0} FirstHalfRandomEffectGroupId:{1} FirstHalfPassDropId:{2} 必须配置", value.FirstHalfBattleGroupId, value.FirstHalfRandomEffectGroupId, value.FirstHalfPassDropId, value.ID);
 					flag = false;
 				}
 				continue;
 			}
 			if (value.SecondHalfBattleIds.Count == 0 || value.SecondHalfFormationMax == 0 || value.SecondHalfSignNum == 0 || value.SecondHalfCarrerNum == 0 || value.SecondHalfPosEffectId == 0)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{0} SecondHalfBattleIds:{1} SecondHalfFormationMax:{2} SecondHalfSignNum:{3} SecondHalfCarrerNum:{4} SecondHalfPosEffectId:{5} 必须配置", value.ID, value.SecondHalfBattleIds.Count, value.SecondHalfFormationMax, value.SecondHalfSignNum, value.SecondHalfCarrerNum, value.SecondHalfPosEffectId);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{0} SecondHalfBattleIds:{1} SecondHalfFormationMax:{2} SecondHalfSignNum:{3} SecondHalfCarrerNum:{4} SecondHalfPosEffectId:{5} 必须配置", value.ID, value.SecondHalfBattleIds.Count, value.SecondHalfFormationMax, value.SecondHalfSignNum, value.SecondHalfCarrerNum, value.SecondHalfPosEffectId);
 				flag = false;
 			}
 			if (value.SecondHalfSignNum > value.SecondHalfFormationMax)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{0} SecondHalfFormationMax:{1} 必须 >= SecondHalfSignNum:{2}", value.ID, value.SecondHalfFormationMax, value.SecondHalfSignNum);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{0} SecondHalfFormationMax:{1} 必须 >= SecondHalfSignNum:{2}", value.ID, value.SecondHalfFormationMax, value.SecondHalfSignNum);
 				flag = false;
 			}
 			if (value.SecondHalfCarrerNum > value.SecondHalfFormationMax)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{0} SecondHalfFormationMax:{1} 必须 >= SecondHalfCarrerNum:{2}", value.ID, value.SecondHalfFormationMax, value.SecondHalfCarrerNum);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/新异化信息 ID:{0} SecondHalfFormationMax:{1} 必须 >= SecondHalfCarrerNum:{2}", value.ID, value.SecondHalfFormationMax, value.SecondHalfCarrerNum);
 				flag = false;
 			}
 		}
@@ -153412,7 +153412,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool checkOk = true;
 		if (Enumerable.Count(GetAllConfigDataAbysslChallengeInfo()) != 1)
 		{
-			DebugUtility._0024Pdb("幻海魂渊入口信息只能有一行");
+			DebugUtility._0024rdb("幻海魂渊入口信息只能有一行");
 			checkOk = false;
 		}
 		else
@@ -153420,7 +153420,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAbysslChallengeInfo value = GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value;
 			if (!DateTime.TryParse(value.StartTime, out var _) || !DateTime.TryParse(value.EndTime, out var _) || !DateTime.TryParse(value.HardStartTime, out var _))
 			{
-				DebugUtility._0024Pdb("幻海魂渊时间信息格式错误");
+				DebugUtility._0024rdb("幻海魂渊时间信息格式错误");
 				checkOk = false;
 			}
 			value.HardOpenList.ForEach((int num) =>
@@ -153428,20 +153428,20 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = GetConfigDataAbysslChallengeLevelInfo(num);
 				if (configDataAbysslChallengeLevelInfo == null || configDataAbysslChallengeLevelInfo.ChallengeType != AbysslChallengeType.AbysslChallengeType_Hard)
 				{
-					DebugUtility._0024Pdb("幻海魂渊困难关卡开放列表中存在非困难关卡,levelid={0}", num);
+					DebugUtility._0024rdb("幻海魂渊困难关卡开放列表中存在非困难关卡,levelid={0}", num);
 					checkOk = false;
 				}
 			});
 			if (value.HardClosed && Enumerable.Count(GetAllConfigDataAbysslChallengeExtInfo()) != 1)
 			{
-				DebugUtility._0024Pdb("幻海魂渊.xlsx/入口信息 HardClosed:{0} 必须配置 幻海魂渊_新异化.xlsx/入口扩展 一行", value.HardClosed);
+				DebugUtility._0024rdb("幻海魂渊.xlsx/入口信息 HardClosed:{0} 必须配置 幻海魂渊_新异化.xlsx/入口扩展 一行", value.HardClosed);
 				checkOk = false;
 			}
 			value.RankLS.ForEach((int num) =>
 			{
 				if (GetConfigDataAbysslChallengeRankInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("幻海魂渊.xlsx/入口信息 RankLS RankIndex:{0} 没有配置", num);
+					DebugUtility._0024rdb("幻海魂渊.xlsx/入口信息 RankLS RankIndex:{0} 没有配置", num);
 					checkOk = false;
 				}
 			});
@@ -153461,7 +153461,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAbysslChallengeRandomEffectInfo value = item.Value;
 			if (value.AssistIds.Count == 0)
 			{
-				DebugUtility._0024Pdb("幻海魂渊_新异化.xlsx/新异化随机增益 ID:{0} AssistIds:{1} 必须配置", value.ID, value.AssistIds.Count);
+				DebugUtility._0024rdb("幻海魂渊_新异化.xlsx/新异化随机增益 ID:{0} AssistIds:{1} 必须配置", value.ID, value.AssistIds.Count);
 				flag = false;
 			}
 		}
@@ -153476,12 +153476,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAbyssReappearContent value = item.Value;
 			if (GetConfigDataOperationalActivityInfo(value.ActivityId) == null)
 			{
-				DebugUtility._0024Pdb("W妄执之渊.xlsx/活动配置 ActivityId:{0} 没有在 运营活动.xlsx/活动配置 中配置 ", value.ActivityId);
+				DebugUtility._0024rdb("W妄执之渊.xlsx/活动配置 ActivityId:{0} 没有在 运营活动.xlsx/活动配置 中配置 ", value.ActivityId);
 				flag = false;
 			}
 			if (value.LevelIdList.Count == 0)
 			{
-				DebugUtility._0024Pdb("W妄执之渊.xlsx/活动配置 LevelIdList 不能为空 ");
+				DebugUtility._0024rdb("W妄执之渊.xlsx/活动配置 LevelIdList 不能为空 ");
 				flag = false;
 			}
 			AbyssReappearLevelType abyssReappearLevelType = AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower;
@@ -153490,7 +153490,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = GetConfigDataAbyssReappearLevelInfo(levelId);
 				if (abyssReappearLevelType == AbyssReappearLevelType.AbyssReappearLevelType_Endless && configDataAbyssReappearLevelInfo.LevelType == AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower)
 				{
-					DebugUtility._0024Pdb("W妄执之渊.xlsx/活动配置 LevelIdList 中无尽关卡应该在爬塔关卡后面 ");
+					DebugUtility._0024rdb("W妄执之渊.xlsx/活动配置 LevelIdList 中无尽关卡应该在爬塔关卡后面 ");
 					flag = false;
 				}
 				abyssReappearLevelType = configDataAbyssReappearLevelInfo.LevelType;
@@ -153509,13 +153509,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (condition.CondType == AbyssReappearConditionType.AbyssReappearConditionType_ClaimedAllLevelReward && GetConfigDataAbyssReappearLevelInfo(condition.P1) == null)
 				{
-					DebugUtility._0024Pdb("W妄执之渊.xlsx/关卡信息 ID:{0} Conditions 中存在条件类型为 ClaimedAllLevelReward 但参数1 对应关卡ID：{1}不存在 ", value.ID, condition.P1);
+					DebugUtility._0024rdb("W妄执之渊.xlsx/关卡信息 ID:{0} Conditions 中存在条件类型为 ClaimedAllLevelReward 但参数1 对应关卡ID：{1}不存在 ", value.ID, condition.P1);
 					flag = false;
 				}
 			}
 			if (value.BattleSceneId == 0)
 			{
-				DebugUtility._0024Pdb("W妄执之渊.xlsx/关卡信息 BattleSceneId 不能为空 ");
+				DebugUtility._0024rdb("W妄执之渊.xlsx/关卡信息 BattleSceneId 不能为空 ");
 				flag = false;
 			}
 			switch (value.LevelType)
@@ -153527,12 +153527,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (damageReward.EvaluateValue < 0 || damageReward.EvaluateValue > 10000)
 					{
-						DebugUtility._0024Pdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 的范围不在配置范围内（范围：0~10000） ", value.ID, damageReward.EvaluateValue);
+						DebugUtility._0024rdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 的范围不在配置范围内（范围：0~10000） ", value.ID, damageReward.EvaluateValue);
 						flag = false;
 					}
 					if (num2 >= damageReward.EvaluateValue)
 					{
-						DebugUtility._0024Pdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 应满足数值递增配置 ", value.ID, damageReward.EvaluateValue);
+						DebugUtility._0024rdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 应满足数值递增配置 ", value.ID, damageReward.EvaluateValue);
 						flag = false;
 					}
 					num2 = damageReward.EvaluateValue;
@@ -153546,12 +153546,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (damageReward2.EvaluateValue < 0)
 					{
-						DebugUtility._0024Pdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 不能为负数 ", value.ID, damageReward2.EvaluateValue);
+						DebugUtility._0024rdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 不能为负数 ", value.ID, damageReward2.EvaluateValue);
 						flag = false;
 					}
 					if (num >= damageReward2.EvaluateValue)
 					{
-						DebugUtility._0024Pdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 应满足数值递增配置 ", value.ID, damageReward2.EvaluateValue);
+						DebugUtility._0024rdb("W妄执之渊.xlsx/关卡信息 ID:{0} DamageRewards 中 EvaluateValue:{1} 应满足数值递增配置 ", value.ID, damageReward2.EvaluateValue);
 						flag = false;
 					}
 					num = damageReward2.EvaluateValue;
@@ -153575,7 +153575,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAccumulateSelectCardActivityInfo value = item.Value;
 			if (value.StartPhaseId == 0)
 			{
-				DebugUtility._0024Pdb("L累抽活动.xlsx/活动配置 ID:{0}, StartPhaseId:{1} 不能为空 ", value.ID, value.StartPhaseId);
+				DebugUtility._0024rdb("L累抽活动.xlsx/活动配置 ID:{0}, StartPhaseId:{1} 不能为空 ", value.ID, value.StartPhaseId);
 				flag = false;
 			}
 		}
@@ -153593,14 +153593,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (num >= selectCardReward.SelectCount)
 				{
-					DebugUtility._0024Pdb("L累抽活动.xlsx/里程信息 ID:{0}, SelectCardRewards 中 SelectCount 应满足递增配置 ", value.ID);
+					DebugUtility._0024rdb("L累抽活动.xlsx/里程信息 ID:{0}, SelectCardRewards 中 SelectCount 应满足递增配置 ", value.ID);
 					flag = false;
 				}
 				num = selectCardReward.SelectCount;
 			}
 			if (value.MilestoneReward == 0)
 			{
-				DebugUtility._0024Pdb("L累抽活动.xlsx/里程信息 ID:{0}, MilestoneReward 不能为空 ", value.ID);
+				DebugUtility._0024rdb("L累抽活动.xlsx/里程信息 ID:{0}, MilestoneReward 不能为空 ", value.ID);
 				flag = false;
 			}
 		}
@@ -153615,12 +153615,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataAccumulateSelectCardPhaseInfo value = item.Value;
 			if (value.MilestoneIdList.Count == 0)
 			{
-				DebugUtility._0024Pdb("L累抽活动.xlsx/阶段信息 ID:{0}, MilestoneIdList 不能为空 ", value.ID);
+				DebugUtility._0024rdb("L累抽活动.xlsx/阶段信息 ID:{0}, MilestoneIdList 不能为空 ", value.ID);
 				flag = false;
 			}
 			if (value.PhaseReward == 0)
 			{
-				DebugUtility._0024Pdb("L累抽活动.xlsx/阶段信息 ID:{0}, PhaseReward 不能为空 ", value.ID);
+				DebugUtility._0024rdb("L累抽活动.xlsx/阶段信息 ID:{0}, PhaseReward 不能为空 ", value.ID);
 				flag = false;
 			}
 		}
@@ -153635,22 +153635,22 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataActivityEndRemindInfo value = item.Value;
 			if (GetConfigDataOperationalActivityInfo(value.ID) == null)
 			{
-				DebugUtility._0024Pdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 没有找到关联的活动配置", value.ID);
+				DebugUtility._0024rdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 没有找到关联的活动配置", value.ID);
 				flag = false;
 			}
 			if (value.BeginTime <= 0)
 			{
-				DebugUtility._0024Pdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 开始时间必须大于0", value.ID);
+				DebugUtility._0024rdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 开始时间必须大于0", value.ID);
 				flag = false;
 			}
 			if (value.EndTime >= value.BeginTime)
 			{
-				DebugUtility._0024Pdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 开始时间必须大于结束时间", value.ID);
+				DebugUtility._0024rdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 开始时间必须大于结束时间", value.ID);
 				flag = false;
 			}
 			if (GetConfigDataMailInfo(value.MailTemplateId) == null)
 			{
-				DebugUtility._0024Pdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 没有找到关联的邮件模板配置", value.ID);
+				DebugUtility._0024rdb("运营活动.xlsx/活动到期邮件提示 ID:{0} 没有找到关联的邮件模板配置", value.ID);
 				flag = false;
 			}
 		}
@@ -153702,13 +153702,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataActorSignCultivateInfo value = item.Value;
 			if (!Enum.IsDefined(typeof(ActorSign), value.ID))
 			{
-				DebugUtility._0024Pdb("星移象纬.xlsx/属相养成信息 ID:{0} 属相值不存在", value.ID);
+				DebugUtility._0024rdb("星移象纬.xlsx/属相养成信息 ID:{0} 属相值不存在", value.ID);
 				flag = false;
 				break;
 			}
 			if (value.ID == 32)
 			{
-				DebugUtility._0024Pdb("星移象纬.xlsx/属相养成信息 ID:{0} 属相值不能为None值", value.ID);
+				DebugUtility._0024rdb("星移象纬.xlsx/属相养成信息 ID:{0} 属相值不能为None值", value.ID);
 				flag = false;
 				break;
 			}
@@ -153717,13 +153717,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCharacterInfo configDataCharacterInfo = GetConfigDataCharacterInfo(exclusiveCharacter);
 				if (configDataCharacterInfo == null)
 				{
-					DebugUtility._0024Pdb("星移象纬.xlsx/属相养成信息 ID:{0} 英灵Id:{1} 不存在", value.ID, exclusiveCharacter);
+					DebugUtility._0024rdb("星移象纬.xlsx/属相养成信息 ID:{0} 英灵Id:{1} 不存在", value.ID, exclusiveCharacter);
 					flag = false;
 					break;
 				}
 				if (configDataCharacterInfo.ActorSign != (ActorSign)value.ID)
 				{
-					DebugUtility._0024Pdb("星移象纬.xlsx/属相养成信息 ID:{0} 英灵Id:{1} 属相值不匹配", value.ID, exclusiveCharacter);
+					DebugUtility._0024rdb("星移象纬.xlsx/属相养成信息 ID:{0} 英灵Id:{1} 属相值不匹配", value.ID, exclusiveCharacter);
 					flag = false;
 				}
 			}
@@ -153745,18 +153745,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (configDataMissionInfo == null)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场赛季任务不存在 赛季ID={0} 任务ID={1}", value.ID, seasonTask);
+					DebugUtility._0024rdb("竞技场赛季任务不存在 赛季ID={0} 任务ID={1}", value.ID, seasonTask);
 					continue;
 				}
 				if (configDataMissionInfo.MissionType != MissionType.MissionType_ArenaChallenge)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场普通赛季任务类型错误 赛季ID={0} 任务ID={1} 任务类型={2}", value.ID, seasonTask, configDataMissionInfo.MissionType);
+					DebugUtility._0024rdb("竞技场普通赛季任务类型错误 赛季ID={0} 任务ID={1} 任务类型={2}", value.ID, seasonTask, configDataMissionInfo.MissionType);
 				}
 				if (!hashSet.Add(seasonTask))
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场赛季任务重复配置 赛季ID={0} 任务ID={1}", value.ID, seasonTask);
+					DebugUtility._0024rdb("竞技场赛季任务重复配置 赛季ID={0} 任务ID={1}", value.ID, seasonTask);
 				}
 			}
 			foreach (ArenaSeasonInfoCopreationTaskList copreationTask in value.CopreationTaskList)
@@ -153765,28 +153765,28 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (configDataMissionInfo2 == null)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场协同任务不存在 赛季ID={0} 任务ID={1}", value.ID, copreationTask.MissionId);
+					DebugUtility._0024rdb("竞技场协同任务不存在 赛季ID={0} 任务ID={1}", value.ID, copreationTask.MissionId);
 					continue;
 				}
 				if (configDataMissionInfo2.MissionType != MissionType.MissionType_ArenaCopreation)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场协同任务类型错误 赛季ID={0} 任务ID={1} 任务类型={2}", value.ID, copreationTask.MissionId, configDataMissionInfo2.MissionType);
+					DebugUtility._0024rdb("竞技场协同任务类型错误 赛季ID={0} 任务ID={1} 任务类型={2}", value.ID, copreationTask.MissionId, configDataMissionInfo2.MissionType);
 				}
 				if (configDataMissionInfo2.IsActivate != 0)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场协同任务不能配置为激活任务 赛季ID={0} 任务ID={1} IsActivate={2}", value.ID, copreationTask.MissionId, configDataMissionInfo2.IsActivate);
+					DebugUtility._0024rdb("竞技场协同任务不能配置为激活任务 赛季ID={0} 任务ID={1} IsActivate={2}", value.ID, copreationTask.MissionId, configDataMissionInfo2.IsActivate);
 				}
 				if (copreationTask.RewardLockTime < 0)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场协同任务奖励锁定天数不能小于0 赛季ID={0} 任务ID={1} RewardLockTime={2}", value.ID, copreationTask.MissionId, copreationTask.RewardLockTime);
+					DebugUtility._0024rdb("竞技场协同任务奖励锁定天数不能小于0 赛季ID={0} 任务ID={1} RewardLockTime={2}", value.ID, copreationTask.MissionId, copreationTask.RewardLockTime);
 				}
 				if (!hashSet.Add(copreationTask.MissionId))
 				{
 					flag = false;
-					DebugUtility._0024Pdb("竞技场赛季任务重复配置 赛季ID={0} 任务ID={1}", value.ID, copreationTask.MissionId);
+					DebugUtility._0024rdb("竞技场赛季任务重复配置 赛季ID={0} 任务ID={1}", value.ID, copreationTask.MissionId);
 				}
 			}
 		}
@@ -153803,7 +153803,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item2.Value.ID == item.Value.BackFlowID && item2.Value.ActivityType != OperationalActivityType.OperationalActivityType_BackFlow)
 				{
-					DebugUtility._0024Pdb($"ConfigDataBackFlowActivityInfo BackFlow ID Is Equal to Operational Activity With ID Of {item2.Value.ID} ");
+					DebugUtility._0024rdb($"ConfigDataBackFlowActivityInfo BackFlow ID Is Equal to Operational Activity With ID Of {item2.Value.ID} ");
 					flag = false;
 				}
 			}
@@ -153814,7 +153814,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataCardPoolInfo(operationalActivityParm.P1) == null)
 					{
-						DebugUtility._0024Pdb("ConfigDataBackFlowActivityInfo card pool info not find id={0} P1={1}", value.ID, operationalActivityParm.P1);
+						DebugUtility._0024rdb("ConfigDataBackFlowActivityInfo card pool info not find id={0} P1={1}", value.ID, operationalActivityParm.P1);
 						flag = false;
 					}
 				}
@@ -153825,7 +153825,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataGiftStoreItemInfo(operationalActivityParm2.P1) == null)
 					{
-						DebugUtility._0024Pdb("ConfigDataBackFlowActivityInfo gift store info not find id={0} P1={1}", value.ID, operationalActivityParm2.P1);
+						DebugUtility._0024rdb("ConfigDataBackFlowActivityInfo gift store info not find id={0} P1={1}", value.ID, operationalActivityParm2.P1);
 						flag = false;
 					}
 				}
@@ -153840,7 +153840,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataBackFlowBlessItemInfo(operationalActivityParm3.P1) == null)
 					{
-						DebugUtility._0024Pdb("回归活动.xlsx/活动配置 ID:{0} ActivityType:Bless P1:{1} 在 回归活动_祝福.xlsx/回归祝福条目 中没有配置", value.ID, operationalActivityParm3.P1);
+						DebugUtility._0024rdb("回归活动.xlsx/活动配置 ID:{0} ActivityType:Bless P1:{1} 在 回归活动_祝福.xlsx/回归祝福条目 中没有配置", value.ID, operationalActivityParm3.P1);
 						flag = false;
 					}
 				}
@@ -153857,7 +153857,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataBackFlowBlessInfo value = item.Value;
 			if (value.AssistIds.Count == 0)
 			{
-				DebugUtility._0024Pdb("回归活动_祝福.xlsx/回归祝福功能配置 ID:{0} AssistIds 必须配置", value.ID);
+				DebugUtility._0024rdb("回归活动_祝福.xlsx/回归祝福功能配置 ID:{0} AssistIds 必须配置", value.ID);
 				flag = false;
 			}
 		}
@@ -153872,7 +153872,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataBackFlowBlessItemInfo value = item.Value;
 			if (value.FunBless.Count == 0)
 			{
-				DebugUtility._0024Pdb("回归活动_祝福.xlsx/回归祝福条目 ID:{0} FunBless 必须配置", value.ID);
+				DebugUtility._0024rdb("回归活动_祝福.xlsx/回归祝福条目 ID:{0} FunBless 必须配置", value.ID);
 				flag = false;
 			}
 		}
@@ -153927,7 +153927,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (value.Param1.Count == 0 && value.Param2.Count == 0)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo Param1和Param2不能同时为空. id:{0}", key);
+					DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo Param1和Param2不能同时为空. id:{0}", key);
 				}
 				flag &= CheckTriggerParamNotEmpty(key, value.Param3, "Param3");
 				break;
@@ -153935,7 +153935,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (value.Param1.Count == 0 && value.Param4.Count == 0)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo ActorHpLess Param1和Param4不能同时为空. id:{0}", key);
+					DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo ActorHpLess Param1和Param4不能同时为空. id:{0}", key);
 				}
 				flag &= CheckTriggerParamCount(key, value.Param2, 1, "Param2");
 				break;
@@ -153992,7 +153992,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (value.Param1.Count == 0 && value.Param2.Count == 0 && value.Param4.Count == 0)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo ActorUseSkill Param1/Param2/Param4不能同时为空. id:{0}", key);
+					DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo ActorUseSkill Param1/Param2/Param4不能同时为空. id:{0}", key);
 				}
 				break;
 			case BattleEventTriggerType.BattleEventTriggerType_ActorSkillByCamp:
@@ -154055,12 +154055,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (value.Param1.Count == 0 && value.Param2.Count == 0)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo EnterAlertRange 进入方Param1/Param2不能同时为空. id:{0}", key);
+					DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo EnterAlertRange 进入方Param1/Param2不能同时为空. id:{0}", key);
 				}
 				if (value.Param4.Count == 0 && value.Param5.Count == 0)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("[event] [战斗事件触发器] BattleEventTriggerInfo EnterAlertRange 警戒方Param4/Param5不能同时为空. id:{0}", key);
+					DebugUtility._0024rdb("[event] [战斗事件触发器] BattleEventTriggerInfo EnterAlertRange 警戒方Param4/Param5不能同时为空. id:{0}", key);
 				}
 				break;
 			case BattleEventTriggerType.BattleEventTriggerType_CharacterGetAttack:
@@ -154089,7 +154089,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				flag &= CheckTriggerParamNotEmpty(key, value.Param2, "Param2");
 				break;
 			default:
-				DebugUtility._0024pdb("[event] [战斗事件触发器] BattleEventTriggerInfo TriggerType:{0} 未提供参数检查. id:{1}", value.TriggerType, key);
+				DebugUtility._0024Qdb("[event] [战斗事件触发器] BattleEventTriggerInfo TriggerType:{0} 未提供参数检查. id:{1}", value.TriggerType, key);
 				break;
 			case BattleEventTriggerType.BattleEventTriggerType_None:
 			case BattleEventTriggerType.BattleEventTriggerType_Win:
@@ -154130,7 +154130,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataBattlePassInfo value2 = item2.Value;
 			if (!dictionary.TryGetValue(value2.ID, out var value3))
 			{
-				DebugUtility._0024Pdb("通行证缺少等级信息配置 通信证ID:{0}", value2.ID);
+				DebugUtility._0024rdb("通行证缺少等级信息配置 通信证ID:{0}", value2.ID);
 				flag = false;
 				continue;
 			}
@@ -154139,18 +154139,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!value3.Keys.Contains(i))
 				{
-					DebugUtility._0024Pdb("通行证缺少等级信息配置 通信证ID:{0} 缺少等级:{1}", value2.ID, i);
+					DebugUtility._0024rdb("通行证缺少等级信息配置 通信证ID:{0} 缺少等级:{1}", value2.ID, i);
 					flag = false;
 					continue;
 				}
 				if (i == value2.CanBuyMaxLevel && value3.get_Item(i).Price > 0)
 				{
-					DebugUtility._0024Pdb("通行证等级信息升级价格配置错误 通信证ID:{0} 等级:{1}", value2.ID, i);
+					DebugUtility._0024rdb("通行证等级信息升级价格配置错误 通信证ID:{0} 等级:{1}", value2.ID, i);
 					flag = false;
 				}
 				if (i == value2.LevelMax && value3.get_Item(i).Exp > 0)
 				{
-					DebugUtility._0024Pdb("通行证等级信息升级经验配置错误 通信证ID:{0} 等级:{1}", value2.ID, i);
+					DebugUtility._0024rdb("通行证等级信息升级经验配置错误 通信证ID:{0} 等级:{1}", value2.ID, i);
 					flag = false;
 				}
 			}
@@ -154160,13 +154160,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataBattlePassInfo value4 = item3.Value;
 			if (value4.ExtraExp <= 0)
 			{
-				DebugUtility._0024Pdb("通行证超出配置等级后的升级所需经验配置错误 通信证ID:{0}", value4.ID);
+				DebugUtility._0024rdb("通行证超出配置等级后的升级所需经验配置错误 通信证ID:{0}", value4.ID);
 				flag = false;
 			}
 			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = GetConfigDataOperationalActivityInfo(value4.ActivityId);
 			if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.ActivityType != OperationalActivityType.OperationalActivityType_BattlePass)
 			{
-				DebugUtility._0024Pdb("通行证关联的运营活动配置错误 通信证ID:{0} 活动ID:{1}", value4.ID, value4.ActivityId);
+				DebugUtility._0024rdb("通行证关联的运营活动配置错误 通信证ID:{0} 活动ID:{1}", value4.ID, value4.ActivityId);
 				flag = false;
 			}
 			foreach (int mission in value4.MissionList)
@@ -154174,12 +154174,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataMissionInfo configDataMissionInfo = GetConfigDataMissionInfo(mission);
 				if (configDataMissionInfo == null)
 				{
-					DebugUtility._0024Pdb("通行证任务配置错误 通信证ID:{0} 任务ID:{1}", value4.ID, mission);
+					DebugUtility._0024rdb("通行证任务配置错误 通信证ID:{0} 任务ID:{1}", value4.ID, mission);
 					flag = false;
 				}
 				else if (configDataMissionInfo.MissionType != MissionType.MissionType_BattlePass && configDataMissionInfo.MissionType != MissionType.MissionType_BattlePassDaily && configDataMissionInfo.MissionType != MissionType.MissionType_BattlePassWeekly)
 				{
-					DebugUtility._0024Pdb("通行证任务的任务类型配置错误 通信证ID:{0} 任务ID:{1}", value4.ID, mission);
+					DebugUtility._0024rdb("通行证任务的任务类型配置错误 通信证ID:{0} 任务ID:{1}", value4.ID, mission);
 					flag = false;
 				}
 			}
@@ -154192,7 +154192,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (list.Count != list.Distinct().Count())
 		{
-			DebugUtility._0024Pdb("通行证任务有相同的MissionInfoId");
+			DebugUtility._0024rdb("通行证任务有相同的MissionInfoId");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -154214,7 +154214,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int count = item.Value.ActionIdList.Count;
 				if (count > 0 && item.Value.ActionIdList.get_Item(0) == 999991001 && item.Value.ActionIdList.get_Item(count - 1) != 999991002)
 				{
-					DebugUtility._0024Odb($"ConfigDataBattleSceneActionGroup ID: {item.Value.ID},  ActionIdList config error, Start with 999991001 and not end with 999991002. ");
+					DebugUtility._0024qdb($"ConfigDataBattleSceneActionGroup ID: {item.Value.ID},  ActionIdList config error, Start with 999991001 and not end with 999991002. ");
 				}
 			}
 		}
@@ -154308,7 +154308,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (charActorSetup.TeamId == 0)
 				{
-					DebugUtility._0024Pdb($"ConfigDataBattleSceneInfo, actorSetupInfo teamId = 0 Id:{item3.Value.ID}");
+					DebugUtility._0024rdb($"ConfigDataBattleSceneInfo, actorSetupInfo teamId = 0 Id:{item3.Value.ID}");
 					flag = false;
 				}
 			}
@@ -154316,17 +154316,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item3.Value.OnlyForwardBackward.Count != 4)
 				{
-					DebugUtility._0024Pdb($"ConfigDataBattleSceneInfo, OnlyForwardBackward Count != 4");
+					DebugUtility._0024rdb($"ConfigDataBattleSceneInfo, OnlyForwardBackward Count != 4");
 					flag = false;
 				}
 				if (item3.Value.OnlyForwardBackward.get_Item(2) % 2 != 1)
 				{
-					DebugUtility._0024Pdb($"ConfigDataBattleSceneInfo, OnlyForwardBackward[2] must be odd");
+					DebugUtility._0024rdb($"ConfigDataBattleSceneInfo, OnlyForwardBackward[2] must be odd");
 					flag = false;
 				}
 				if (item3.Value.OnlyForwardBackward.get_Item(3) % 2 != 1)
 				{
-					DebugUtility._0024Pdb($"ConfigDataBattleSceneInfo, OnlyForwardBackward[3] must be odd");
+					DebugUtility._0024rdb($"ConfigDataBattleSceneInfo, OnlyForwardBackward[3] must be odd");
 					flag = false;
 				}
 			}
@@ -154336,7 +154336,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int item = attackTeamFormationGrid.X * 100 + attackTeamFormationGrid.Y;
 				if (list.Contains(item))
 				{
-					DebugUtility._0024Pdb($"ConfigDataBattleSceneInfo, scene:{item3.Key}, duplicate pos:{attackTeamFormationGrid.X},{attackTeamFormationGrid.Y} in AttackTeamFormationGrids");
+					DebugUtility._0024rdb($"ConfigDataBattleSceneInfo, scene:{item3.Key}, duplicate pos:{attackTeamFormationGrid.X},{attackTeamFormationGrid.Y} in AttackTeamFormationGrids");
 					flag = false;
 				}
 				else
@@ -154349,7 +154349,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int item2 = defendTeamFormationGrid.X * 100 + defendTeamFormationGrid.Y;
 				if (list.Contains(item2))
 				{
-					DebugUtility._0024Pdb($"ConfigDataBattleSceneInfo, scene:{item3.Key}, duplicate pos:{defendTeamFormationGrid.X},{defendTeamFormationGrid.Y} in DefendTeamFormationGrids");
+					DebugUtility._0024rdb($"ConfigDataBattleSceneInfo, scene:{item3.Key}, duplicate pos:{defendTeamFormationGrid.X},{defendTeamFormationGrid.Y} in DefendTeamFormationGrids");
 					flag = false;
 				}
 				else
@@ -154359,7 +154359,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (item3.Value.Maps.Count > 0 && item3.Value.Maps.Count < 2)
 			{
-				DebugUtility._0024Pdb($"ConfigDataBattleSceneInfo, scene:{item3.Key}, Maps count is:{item3.Value.Maps.Count}");
+				DebugUtility._0024rdb($"ConfigDataBattleSceneInfo, scene:{item3.Key}, Maps count is:{item3.Value.Maps.Count}");
 				flag = false;
 			}
 		}
@@ -154377,18 +154377,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataBossChallengeExEntryInfo value = item.Value;
 			if (!value.NormalLevelList.Contains(value.ChallengeUnlockLevelID) && value.ChallengeUnlockLevelID != 0)
 			{
-				DebugUtility._0024Pdb($"BossChallengeExEntryInfoData ID:{item.Key} ChallengeUnlockLevelID:{value.ChallengeUnlockLevelID} isn't normal level");
+				DebugUtility._0024rdb($"BossChallengeExEntryInfoData ID:{item.Key} ChallengeUnlockLevelID:{value.ChallengeUnlockLevelID} isn't normal level");
 				flag = false;
 			}
 			IEnumerable<int> enumerable = value.NormalLevelList.Intersect(value.LevelList);
 			if (enumerable.Any())
 			{
-				DebugUtility._0024Pdb($"BossChallengeExEntryInfoData ID:{item.Key} NormalLevelList intersect LevelList ids:{string.Concat(enumerable, ',')}  ");
+				DebugUtility._0024rdb($"BossChallengeExEntryInfoData ID:{item.Key} NormalLevelList intersect LevelList ids:{string.Concat(enumerable, ',')}  ");
 				flag = false;
 			}
 			if (value.LevelList.Count != value.LevelList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb($"BossChallengeExEntryInfoData ID:{item.Key} LevelList have duplicate info");
+				DebugUtility._0024rdb($"BossChallengeExEntryInfoData ID:{item.Key} LevelList have duplicate info");
 				flag = false;
 			}
 		}
@@ -154414,14 +154414,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			List<ConfigDataBossChallengeExRankRewardInfo> value = item2.Value;
 			if (value.get_Item(0).StartRank != 1)
 			{
-				DebugUtility._0024Pdb($"BossChallengeExRankRewardInfoData ID:{item2.Key} StartRank:{value.get_Item(0).StartRank} is not 1 begin");
+				DebugUtility._0024rdb($"BossChallengeExRankRewardInfoData ID:{item2.Key} StartRank:{value.get_Item(0).StartRank} is not 1 begin");
 				flag = false;
 			}
 			for (int num = 0; num < item2.Value.Count; num++)
 			{
 				if (value.get_Item(num).StartRank >= value.get_Item(num).EndRank)
 				{
-					DebugUtility._0024Pdb($"BossChallengeExRankRewardInfoData ID:{value.get_Item(num).ID} StartRank:{value.get_Item(num).StartRank} is greater than EndRank:{value.get_Item(num).EndRank}");
+					DebugUtility._0024rdb($"BossChallengeExRankRewardInfoData ID:{value.get_Item(num).ID} StartRank:{value.get_Item(num).StartRank} is greater than EndRank:{value.get_Item(num).EndRank}");
 					flag = false;
 				}
 			}
@@ -154445,7 +154445,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag2)
 			{
-				DebugUtility._0024Pdb($"BossChallengeLevel is unused: {item.Key}");
+				DebugUtility._0024rdb($"BossChallengeLevel is unused: {item.Key}");
 				flag = false;
 			}
 		}
@@ -154464,27 +154464,27 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (value.BattleFaBaoIds.Count > 3)
 			{
-				DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 固定战斗法宝数量不能超过3个", value.ID, value.BattleFaBaoIds.Count);
+				DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 固定战斗法宝数量不能超过3个", value.ID, value.BattleFaBaoIds.Count);
 				flag = false;
 			}
 			if (value.BattleFaBaoRuleId <= 0)
 			{
-				DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds 非空时 BattleFaBaoRuleId 必须配置", value.ID);
+				DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds 非空时 BattleFaBaoRuleId 必须配置", value.ID);
 				flag = false;
 			}
 			else if (GetConfigDataFaBaoRuleInfo(value.BattleFaBaoRuleId) == null)
 			{
-				DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoRuleId:{1} 没有配置对应的 F法宝_规则.xlsx/规则", value.ID, value.BattleFaBaoRuleId);
+				DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoRuleId:{1} 没有配置对应的 F法宝_规则.xlsx/规则", value.ID, value.BattleFaBaoRuleId);
 				flag = false;
 			}
 			if (value.BattleFaBaoCarryId <= 0)
 			{
-				DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds 非空时 BattleFaBaoCarryId 必须配置", value.ID);
+				DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds 非空时 BattleFaBaoCarryId 必须配置", value.ID);
 				flag = false;
 			}
 			else if (!IsBotGameBattleFaBaoCarryIdValid(value.BattleFaBaoCarryId))
 			{
-				DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoCarryId:{1} 没有配置对应的 F法宝.xlsx/法宝携带规则 CarryId", value.ID, value.BattleFaBaoCarryId);
+				DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoCarryId:{1} 没有配置对应的 F法宝.xlsx/法宝携带规则 CarryId", value.ID, value.BattleFaBaoCarryId);
 				flag = false;
 			}
 			HashSet<int> hashSet = new HashSet<int>();
@@ -154492,19 +154492,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(battleFaBaoId))
 				{
-					DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 固定战斗法宝不能重复配置", value.ID, battleFaBaoId);
+					DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 固定战斗法宝不能重复配置", value.ID, battleFaBaoId);
 					flag = false;
 					continue;
 				}
 				ConfigDataFaBaoInfo configDataFaBaoInfo = GetConfigDataFaBaoInfo(battleFaBaoId);
 				if (configDataFaBaoInfo == null)
 				{
-					DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 没有配置对应的 F法宝.xlsx/法宝基础信息", value.ID, battleFaBaoId);
+					DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 没有配置对应的 F法宝.xlsx/法宝基础信息", value.ID, battleFaBaoId);
 					flag = false;
 				}
 				else if (configDataFaBaoInfo.IsDevType())
 				{
-					DebugUtility._0024Pdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 不能是养成类型法宝", value.ID, battleFaBaoId);
+					DebugUtility._0024rdb("X下注玩法.xlsx/下注入口 ID:{0} BattleFaBaoIds:{1} 不能是养成类型法宝", value.ID, battleFaBaoId);
 					flag = false;
 				}
 			}
@@ -154520,7 +154520,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCampInfo value = item.Value;
 			if (value.Type == CampType.CampType_Activity && value.CanChange)
 			{
-				DebugUtility._0024Pdb("PreCheckConfigDataCampInfo id:{0} invalid with data CampType_Activity and CanChange", item.Key);
+				DebugUtility._0024rdb("PreCheckConfigDataCampInfo id:{0} invalid with data CampType_Activity and CanChange", item.Key);
 				flag = false;
 				break;
 			}
@@ -154546,7 +154546,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (num > 10)
 			{
-				DebugUtility._0024Pdb($"CardPoolInfo ID:{item.Key} sum of Groups.value is greater than 10");
+				DebugUtility._0024rdb($"CardPoolInfo ID:{item.Key} sum of Groups.value is greater than 10");
 				 = false;
 			}
 		}
@@ -154570,7 +154570,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					{
 						if (cardItem2.ItemType == ItemType.ItemType_Character && GetConfigDataCharacterInfo(cardItem2.ItemId).Rarity != Rarity.Rarity_SR)
 						{
-							DebugUtility._0024Pdb($"CardPoolInfo ID:{item2.Key} tenGuaranteedGroup GroupId:{configDataCardPoolGroupInfo.ID} Contains non SR cardId:{configDataCardItemsInfo.ID} cardItemId:{cardItem2.ItemId}");
+							DebugUtility._0024rdb($"CardPoolInfo ID:{item2.Key} tenGuaranteedGroup GroupId:{configDataCardPoolGroupInfo.ID} Contains non SR cardId:{configDataCardItemsInfo.ID} cardItemId:{cardItem2.ItemId}");
 							 = false;
 						}
 					}
@@ -154585,7 +154585,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCardPoolGroupInfo configDataCardPoolGroupInfo2 = GetConfigDataCardPoolGroupInfo(value.GuaranteeGroupID);
 				if (value.PoolUpType != CardPoolUpType.CardPoolUpType_GuaranteeSP && configDataCardPoolGroupInfo2.GuaranteeSPItemIds.Count > 0)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 CardPoolInfo ID:{item3.Key} GuaranteeGroupID GroupId:{configDataCardPoolGroupInfo2.ID} 不能配置 GuaranteeSPItemIds 项");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 CardPoolInfo ID:{item3.Key} GuaranteeGroupID GroupId:{configDataCardPoolGroupInfo2.ID} 不能配置 GuaranteeSPItemIds 项");
 					 = false;
 				}
 			}
@@ -154604,7 +154604,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag)
 			{
-				DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 CardPoolInfo ID:{item3.Key} GuaranteeRateGroupId GroupId:{value.GuaranteeRateGroupId} 没有在 抽卡.xlsx/抽卡概率分布中定义");
+				DebugUtility._0024rdb($"抽卡.xlsx/卡池表 CardPoolInfo ID:{item3.Key} GuaranteeRateGroupId GroupId:{value.GuaranteeRateGroupId} 没有在 抽卡.xlsx/抽卡概率分布中定义");
 				 = false;
 			}
 		}
@@ -154613,7 +154613,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataPresentFormShareGroupInfo value2 = item5.Value;
 			if (value2.CardPoolIds.Count == 0)
 			{
-				DebugUtility._0024Pdb($"抽卡.xlsx/礼遇召唤次数共享分组 ID:{item5.Key} CardPoolIds 必须配置");
+				DebugUtility._0024rdb($"抽卡.xlsx/礼遇召唤次数共享分组 ID:{item5.Key} CardPoolIds 必须配置");
 				 = false;
 			}
 			int num2 = 0;
@@ -154622,7 +154622,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCardPoolInfo configDataCardPoolInfo = GetConfigDataCardPoolInfo(cardPoolId);
 				if (configDataCardPoolInfo.PresentShareGroupId != item5.Key)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/礼遇召唤次数共享分组 ID:{item5.Key} CardPoolIds:{cardPoolId} 在 抽卡.xlsx/卡池表 中定义的 PresentShareGroupId:{configDataCardPoolInfo.PresentShareGroupId} 必须一致");
+					DebugUtility._0024rdb($"抽卡.xlsx/礼遇召唤次数共享分组 ID:{item5.Key} CardPoolIds:{cardPoolId} 在 抽卡.xlsx/卡池表 中定义的 PresentShareGroupId:{configDataCardPoolInfo.PresentShareGroupId} 必须一致");
 					 = false;
 				}
 				if (num2 == 0)
@@ -154631,7 +154631,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				else if (num2 != configDataCardPoolInfo.PresentDropId)
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/礼遇召唤次数共享分组 ID:{item5.Key} 中所有 CardPoolIds:{cardPoolId} 定义的 PresentDropId:{configDataCardPoolInfo.PresentDropId} 必须一样");
+					DebugUtility._0024rdb($"抽卡.xlsx/礼遇召唤次数共享分组 ID:{item5.Key} 中所有 CardPoolIds:{cardPoolId} 定义的 PresentDropId:{configDataCardPoolInfo.PresentDropId} 必须一样");
 					 = false;
 				}
 			}
@@ -154644,7 +154644,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataPresentFormShareGroupInfo configDataPresentFormShareGroupInfo = GetConfigDataPresentFormShareGroupInfo(value3.PresentShareGroupId);
 				if (configDataPresentFormShareGroupInfo != null && !configDataPresentFormShareGroupInfo.CardPoolIds.Contains(value3.ID))
 				{
-					DebugUtility._0024Pdb($"抽卡.xlsx/卡池表 ID:{item6.Key} 没有在 抽卡.xlsx/礼遇召唤次数共享分组 ID:{value3.PresentShareGroupId} 中配置");
+					DebugUtility._0024rdb($"抽卡.xlsx/卡池表 ID:{item6.Key} 没有在 抽卡.xlsx/礼遇召唤次数共享分组 ID:{value3.PresentShareGroupId} 中配置");
 					 = false;
 				}
 			}
@@ -154657,7 +154657,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!cardItems.Contains(upCardItemId))
 				{
-					DebugUtility._0024Pdb($"CardPoolGroupInfo ID:{value4.ID} CardItems not contains upCardItemId:{upCardItemId}");
+					DebugUtility._0024rdb($"CardPoolGroupInfo ID:{value4.ID} CardItems not contains upCardItemId:{upCardItemId}");
 					 = false;
 				}
 			}
@@ -154665,7 +154665,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!cardItems.Contains(choicenessItemId))
 				{
-					DebugUtility._0024Pdb($"CardPoolGroupInfo ID:{value4.ID} CardItems not contains choicenessItemId:{choicenessItemId}");
+					DebugUtility._0024rdb($"CardPoolGroupInfo ID:{value4.ID} CardItems not contains choicenessItemId:{choicenessItemId}");
 					 = false;
 				}
 			}
@@ -154673,7 +154673,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!cardItems.Contains(item8))
 				{
-					DebugUtility._0024Pdb($"CardPoolGroupInfo ID:{value4.ID} CardItems not contains fiveTimesSelect:{item8}");
+					DebugUtility._0024rdb($"CardPoolGroupInfo ID:{value4.ID} CardItems not contains fiveTimesSelect:{item8}");
 					 = false;
 				}
 			}
@@ -154697,7 +154697,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!configDataCardPoolGroupInfo3.CardItems.Contains(customCandidateCardId))
 				{
-					DebugUtility._0024Pdb($"CardPoolInfo ID:{value5.ID} RareGroup not contains CustomCandidateCardId:{customCandidateCardId}");
+					DebugUtility._0024rdb($"CardPoolInfo ID:{value5.ID} RareGroup not contains CustomCandidateCardId:{customCandidateCardId}");
 					 = false;
 				}
 			}
@@ -154714,13 +154714,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCardPoolInfo configDataCardPoolInfo2 = GetConfigDataCardPoolInfo(item11);
 				if (configDataCardPoolInfo2 == null || configDataCardPoolInfo2.PoolType != CardPoolType.CardPoolType_CustomActive)
 				{
-					DebugUtility._0024Pdb($"CardPoolInfo ID:{value6.ID} IsCustom pool。BUT CustomActivePool {item11} is not CardPoolType_CustomActive");
+					DebugUtility._0024rdb($"CardPoolInfo ID:{value6.ID} IsCustom pool。BUT CustomActivePool {item11} is not CardPoolType_CustomActive");
 					 = false;
 				}
 			}
 			if (value6.CustomSelectCountForActivePool > 0 && value6.CustomSelectCountForActivePool > value6.CustomCount)
 			{
-				DebugUtility._0024Pdb($"CardPoolInfo ID:{value6.ID} CustomSelectCountForActivePool {value6.CustomSelectCountForActivePool} must be less than CustomCount {value6.CustomCount}");
+				DebugUtility._0024rdb($"CardPoolInfo ID:{value6.ID} CustomSelectCountForActivePool {value6.CustomSelectCountForActivePool} must be less than CustomCount {value6.CustomCount}");
 				 = false;
 			}
 		}
@@ -154738,40 +154738,40 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_OriginPropModify && !Enum.IsDefined(typeof(CelebrifyStoryOriginPropType), effectInfo.P1))
 				{
-					DebugUtility._0024Pdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos.P1:{1} 定义的 属性类型(CelebrifyStoryOriginPropType)不正确", value.ID, effectInfo.P1);
+					DebugUtility._0024rdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos.P1:{1} 定义的 属性类型(CelebrifyStoryOriginPropType)不正确", value.ID, effectInfo.P1);
 					flag = false;
 				}
 				if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_OriginPropRandom)
 				{
 					if (!Enum.IsDefined(typeof(CelebrifyStoryOriginPropType), effectInfo.P1))
 					{
-						DebugUtility._0024Pdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 定义的 属性类型(CelebrifyStoryOriginPropType)不正确", value.ID, effectInfo.Etype, effectInfo.P1);
+						DebugUtility._0024rdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 定义的 属性类型(CelebrifyStoryOriginPropType)不正确", value.ID, effectInfo.Etype, effectInfo.P1);
 						flag = false;
 					}
 					if (effectInfo.P3 < effectInfo.P2)
 					{
-						DebugUtility._0024Pdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P3:{2} 必须 >= P2:{3}", value.ID, effectInfo.Etype, effectInfo.P3, effectInfo.P2);
+						DebugUtility._0024rdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P3:{2} 必须 >= P2:{3}", value.ID, effectInfo.Etype, effectInfo.P3, effectInfo.P2);
 						flag = false;
 					}
 				}
 				if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_EventGroupRateModify && GetConfigDataCelebrifyStoryEventGroupInfo(effectInfo.P1) == null)
 				{
-					DebugUtility._0024Pdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryEventGroupInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
+					DebugUtility._0024rdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryEventGroupInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
 					flag = false;
 				}
 				if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_EventRateModify && GetConfigDataCelebrifyStoryEventInfo(effectInfo.P1) == null)
 				{
-					DebugUtility._0024Pdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryEventInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
+					DebugUtility._0024rdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryEventInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
 					flag = false;
 				}
 				if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_EventForceTrigge && GetConfigDataCelebrifyStoryEventInfo(effectInfo.P1) == null)
 				{
-					DebugUtility._0024Pdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryEventInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
+					DebugUtility._0024rdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryEventInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
 					flag = false;
 				}
 				if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_SetBackgroupPic && GetConfigDataCelebrifyStoryBackGroupPicInfo(effectInfo.P1) == null)
 				{
-					DebugUtility._0024Pdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryBackGroupPicInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
+					DebugUtility._0024rdb("M名人故事.xlsx/事件效果 ID:{0} EffectInfos Etype:{1} P1:{2} 没有在 CelebrifyStoryBackGroupPicInfo 中定义", value.ID, effectInfo.Etype, effectInfo.P1);
 					flag = false;
 				}
 			}
@@ -154790,7 +154790,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p = value.P1;
 				if (GetConfigDataRiftSectionInfo(p) == null)
 				{
-					DebugUtility._0024Pdb($"AchievementStageInfo, StageParameter Rift SectionId Not Found, ID={value.ID} RiftID={p}");
+					DebugUtility._0024rdb($"AchievementStageInfo, StageParameter Rift SectionId Not Found, ID={value.ID} RiftID={p}");
 					flag = false;
 				}
 			}
@@ -154799,7 +154799,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p2 = value.P1;
 				if (GetConfigDataWayPointEventInfo(p2) == null)
 				{
-					DebugUtility._0024Pdb($"AchievementStageInfo, StageParameter WayPointEventId Not Found, ID={value.ID} WayPointID={p2}");
+					DebugUtility._0024rdb($"AchievementStageInfo, StageParameter WayPointEventId Not Found, ID={value.ID} WayPointID={p2}");
 					flag = false;
 				}
 			}
@@ -154824,7 +154824,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p3 = value.P1;
 				if (GetConfigDataCharAssociationInfo(p3) == null)
 				{
-					DebugUtility._0024Pdb($"AchievementStageInfo, StageParameter AssociationId Not Found, ID={value.ID} AssociationId={p3}");
+					DebugUtility._0024rdb($"AchievementStageInfo, StageParameter AssociationId Not Found, ID={value.ID} AssociationId={p3}");
 					flag = false;
 				}
 			}
@@ -154833,7 +154833,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p4 = value.P1;
 				if (GetConfigDataSkillInfo(p4) == null)
 				{
-					DebugUtility._0024Pdb($"AchievementStageInfo, StageParameter SkillID Not Found, ID={value.ID} SkillID={p4}");
+					DebugUtility._0024rdb($"AchievementStageInfo, StageParameter SkillID Not Found, ID={value.ID} SkillID={p4}");
 					flag = false;
 				}
 			}
@@ -154842,7 +154842,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p5 = value.P1;
 				if (GetConfigDataSkillGroupInfo(p5) == null)
 				{
-					DebugUtility._0024Pdb($"AchievementStageInfo, AccUseSkillGroup SkillGroupID Not Found, ID={value.ID} SkillGroupID={p5}");
+					DebugUtility._0024rdb($"AchievementStageInfo, AccUseSkillGroup SkillGroupID Not Found, ID={value.ID} SkillGroupID={p5}");
 					flag = false;
 				}
 			}
@@ -154864,7 +154864,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 						ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = GetConfigDataCharacterAchievementInfo(list.get_Item(i));
 						if (configDataCharacterAchievementInfo == null || configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementComplete || configDataCharacterAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementAnyComplete)
 						{
-							DebugUtility._0024Pdb("AchievementStageInfo achievementComplete condition error. ID={0} ConditionAchievementId={1}", value.ID, list.get_Item(i));
+							DebugUtility._0024rdb("AchievementStageInfo achievementComplete condition error. ID={0} ConditionAchievementId={1}", value.ID, list.get_Item(i));
 							flag = false;
 						}
 					}
@@ -154882,22 +154882,22 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterBaseGodDemonInfo value = item.Value;
 			if (value.AttackLinkSlotIds.Count != 3)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} AttackLinkSlotIds:{1} 必须配置3个", value.ID, value.AttackLinkSlotIds.Count);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} AttackLinkSlotIds:{1} 必须配置3个", value.ID, value.AttackLinkSlotIds.Count);
 				flag = false;
 			}
 			if (new HashSet<int>(value.AttackLinkSlotIds).Count != value.AttackLinkSlotIds.Count)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} AttackLinkSlotIds:{1} 配置中有重复项", value.ID, value.AttackLinkSlotIds.Count);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} AttackLinkSlotIds:{1} 配置中有重复项", value.ID, value.AttackLinkSlotIds.Count);
 				flag = false;
 			}
 			if (value.DefendLinkSlotIds.Count != 3)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} DefendLinkSlotIds:{1} 必须配置3个", value.ID, value.DefendLinkSlotIds.Count);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} DefendLinkSlotIds:{1} 必须配置3个", value.ID, value.DefendLinkSlotIds.Count);
 				flag = false;
 			}
 			if (new HashSet<int>(value.DefendLinkSlotIds).Count != value.DefendLinkSlotIds.Count)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} DefendLinkSlotIds:{1} 配置中有重复项", value.ID, value.DefendLinkSlotIds.Count);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/神魔英雄扩展信息 ID:{0} DefendLinkSlotIds:{1} 配置中有重复项", value.ID, value.DefendLinkSlotIds.Count);
 				flag = false;
 			}
 		}
@@ -154918,7 +154918,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int key = item.Key;
 			if (dictionary.ContainsKey(fragmentItem_ID))
 			{
-				DebugUtility._0024Pdb($"CharacterBaseInfo ID:{item.Key} fragmentItemId:{fragmentItem_ID} can compose more then one character org:{dictionary.get_Item(fragmentItem_ID)} cur:{key}");
+				DebugUtility._0024rdb($"CharacterBaseInfo ID:{item.Key} fragmentItemId:{fragmentItem_ID} can compose more then one character org:{dictionary.get_Item(fragmentItem_ID)} cur:{key}");
 				flag = false;
 			}
 			else
@@ -154927,17 +154927,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (key >= HeadIconTools.MaxHeadPortraitId)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表.xlsx/英雄基础信息 英雄id:{0} 不能超过最大上限值{1}", key, HeadIconTools.MaxHeadPortraitId);
+				DebugUtility._0024rdb("英雄基础信息表.xlsx/英雄基础信息 英雄id:{0} 不能超过最大上限值{1}", key, HeadIconTools.MaxHeadPortraitId);
 				flag = false;
 				if (GetConfigDataCharacterStarGrowInfo(key) == null)
 				{
-					DebugUtility._0024Pdb($"CharacterBaseInfo ID:{item.Key} 没有配置升星表数据 CharacterStarGrowInfo");
+					DebugUtility._0024rdb($"CharacterBaseInfo ID:{item.Key} 没有配置升星表数据 CharacterStarGrowInfo");
 					flag = false;
 				}
 			}
 			if (GetConfigDataInnerPowerInfo(key) == null)
 			{
-				DebugUtility._0024Pdb($"CharacterBaseInfo ID:{item.Key} 找不到英雄五内的配置 InnerPowerInfo");
+				DebugUtility._0024rdb($"CharacterBaseInfo ID:{item.Key} 找不到英雄五内的配置 InnerPowerInfo");
 				flag = false;
 			}
 			foreach (int item2 in item.Value.AllSkin)
@@ -154945,18 +154945,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCharacterShowInfo configDataCharacterShowInfo = GetConfigDataCharacterShowInfo(item2);
 				if (configDataCharacterShowInfo == null || configDataCharacterShowInfo.OwnerCharId != item.Key)
 				{
-					DebugUtility._0024Pdb($"CharacterBaseInfo ID:{item.Key} Skins字段中{item2}对应的Character3DShow.xlsx-CharacterShowInfo中OwnerCharId:{configDataCharacterShowInfo.OwnerCharId}!={item.Key}");
+					DebugUtility._0024rdb($"CharacterBaseInfo ID:{item.Key} Skins字段中{item2}对应的Character3DShow.xlsx-CharacterShowInfo中OwnerCharId:{configDataCharacterShowInfo.OwnerCharId}!={item.Key}");
 					flag = false;
 				}
 				if (GetConfigDataCharacterSkinInfo(item2) == null)
 				{
-					DebugUtility._0024Pdb(string.Format("CharacterBaseInfo ID:{0} Skins字段中:{1} 没有对应的 皮肤.xlsx/皮肤 ID:{1}", item.Key, item2));
+					DebugUtility._0024rdb(string.Format("CharacterBaseInfo ID:{0} Skins字段中:{1} 没有对应的 皮肤.xlsx/皮肤 ID:{1}", item.Key, item2));
 					flag = false;
 				}
 			}
 			if (item.Value.DefaultShowId > 0 && GetConfigDataCharacterSkinInfo(item.Value.DefaultShowId) == null)
 			{
-				DebugUtility._0024Pdb(string.Format("CharacterBaseInfo ID:{0} DefaultShowId:{1} 没有对应的 皮肤.xlsx/皮肤 ID:{1}", item.Key, item.Value.DefaultShowId));
+				DebugUtility._0024rdb(string.Format("CharacterBaseInfo ID:{0} DefaultShowId:{1} 没有对应的 皮肤.xlsx/皮肤 ID:{1}", item.Key, item.Value.DefaultShowId));
 				flag = false;
 			}
 		}
@@ -154981,7 +154981,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int iD = item.Value.ID;
 			if (GetConfigDataListStarIgnoreWhiteListInfo(iD) == null && GetConfigDataCharacterFootprintAchievementInfo(iD) == null)
 			{
-				DebugUtility._0024Pdb($"列星.xlsx 英雄足迹成就, CharId={iD} 角色没有配置对应的角色成就.");
+				DebugUtility._0024rdb($"列星.xlsx 英雄足迹成就, CharId={iD} 角色没有配置对应的角色成就.");
 				flag = false;
 			}
 		}
@@ -154996,12 +154996,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterInfo value = item.Value;
 			if (value.InitSkillIdList.Count != value.InitSkillIdList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb($"CharacterInfo has duplicate InitSkillIdList. id={item.Key}");
+				DebugUtility._0024rdb($"CharacterInfo has duplicate InitSkillIdList. id={item.Key}");
 				flag = false;
 			}
 			if (value.InitPassiveSkillIdList.Count != value.InitPassiveSkillIdList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb($"CharacterInfo has duplicate InitPassiveSkillIdList. id={item.Key}");
+				DebugUtility._0024rdb($"CharacterInfo has duplicate InitPassiveSkillIdList. id={item.Key}");
 				flag = false;
 			}
 			if (value.GodDemonSlotInfoID != 0 && !PreCheckConfigDataNPCCharacterGodDemonLinkSlotInfo(value))
@@ -155020,27 +155020,27 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterKillEffectInfo value = item.Value;
 			if (GetConfigDataCharacterEffectInfo(value.ID) == null)
 			{
-				DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} 没有在 Effect.xlsx/角色特效信息 中配置 ", value.ID);
+				DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} 没有在 Effect.xlsx/角色特效信息 中配置 ", value.ID);
 				flag = false;
 			}
 			if (value.UnlockItemId == 0)
 			{
-				DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} UnlockItemId:{1} 没有配置 ", value.ID, value.UnlockItemId);
+				DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} UnlockItemId:{1} 没有配置 ", value.ID, value.UnlockItemId);
 				flag = false;
 			}
 			if (value.MaxSlotCount <= 0)
 			{
-				DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} MaxSlotCount:{1} 必须配置，且必须大于0 ", value.ID, value.MaxSlotCount);
+				DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} MaxSlotCount:{1} 必须配置，且必须大于0 ", value.ID, value.MaxSlotCount);
 				flag = false;
 			}
 			if (value.DecomposeDropId == 0)
 			{
-				DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} DecomposeDropId:{1} 没有配置 ", value.ID, value.DecomposeDropId);
+				DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} DecomposeDropId:{1} 没有配置 ", value.ID, value.DecomposeDropId);
 				flag = false;
 			}
 			if (value.DecomposeMailId == 0)
 			{
-				DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} DecomposeMailId:{1} 没有配置 ", value.ID, value.DecomposeMailId);
+				DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} DecomposeMailId:{1} 没有配置 ", value.ID, value.DecomposeMailId);
 				flag = false;
 			}
 			switch (value.KillEffectType)
@@ -155048,21 +155048,21 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case KillEffectType.KillEffectType_Common:
 				if (value.OwnerCharIdList.Count != 0)
 				{
-					DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} OwnerCharIdList:{1} 通用击杀特效不允许配置角色ID列表 ", value.ID, value.OwnerCharIdList);
+					DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} OwnerCharIdList:{1} 通用击杀特效不允许配置角色ID列表 ", value.ID, value.OwnerCharIdList);
 					flag = false;
 				}
 				break;
 			case KillEffectType.KillEffectType_Privilege:
 				if (value.OwnerCharIdList.Count == 0)
 				{
-					DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} OwnerCharIdList:{1} 专属击杀特效需要配置角色ID列表 ", value.ID, value.OwnerCharIdList);
+					DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} OwnerCharIdList:{1} 专属击杀特效需要配置角色ID列表 ", value.ID, value.OwnerCharIdList);
 					flag = false;
 				}
 				foreach (int ownerCharId in value.OwnerCharIdList)
 				{
 					if (GetConfigDataCharacterBaseInfo(ownerCharId) == null)
 					{
-						DebugUtility._0024Pdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} OwnerCharIdList:{1} 存在不正确的角色ID ", value.ID, value.OwnerCharIdList);
+						DebugUtility._0024rdb("Effect_Kill.xlsx/角色击杀特效 ID:{0} OwnerCharIdList:{1} 存在不正确的角色ID ", value.ID, value.OwnerCharIdList);
 						flag = false;
 					}
 				}
@@ -155090,7 +155090,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p = value.AppearCondition.get_Item(0).P1;
 				if (!list.Contains(p) && !hashSet.Add(p))
 				{
-					DebugUtility._0024Pdb($"角色刷新规则 CharacterRefreshInCamp 表中，拥有英灵{p}时，会有多个对话{item2.Key}");
+					DebugUtility._0024rdb($"角色刷新规则 CharacterRefreshInCamp 表中，拥有英灵{p}时，会有多个对话{item2.Key}");
 					flag = false;
 				}
 			}
@@ -155110,7 +155110,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (dictionary.TryGetValue(charId, out var value2))
 				{
 					flag = false;
-					DebugUtility._0024Pdb($"StaticActorPool(特殊角色池).xlsx/角色对应关系 CharId:{charId} has two basic charId:{value2} and {value.ID}");
+					DebugUtility._0024rdb($"StaticActorPool(特殊角色池).xlsx/角色对应关系 CharId:{charId} has two basic charId:{value2} and {value.ID}");
 				}
 				else
 				{
@@ -155119,7 +155119,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (charId != value.ID && GetConfigDataCharacterBaseInfo(charId) != null)
 				{
 					flag = false;
-					DebugUtility._0024Pdb($"StaticActorPool(特殊角色池).xlsx/角色对应关系 ID:{value.ID} CharIds:{charId} 不能定义其他的 英雄基础信息表.xlsx/英雄基础信息 角色");
+					DebugUtility._0024rdb($"StaticActorPool(特殊角色池).xlsx/角色对应关系 ID:{value.ID} CharIds:{charId} 不能定义其他的 英雄基础信息表.xlsx/英雄基础信息 角色");
 				}
 			}
 		}
@@ -155134,12 +155134,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.SkinId >= 65535)
 			{
-				DebugUtility._0024Pdb("CharacterShowInfo skinId overflow id:" + item.Key);
+				DebugUtility._0024rdb("CharacterShowInfo skinId overflow id:" + item.Key);
 				flag = false;
 			}
 			if (dictionary.ContainsKey(item.Value.SkinId))
 			{
-				DebugUtility._0024Pdb("CharacterShowInfo skinId repetition {0}:{1}", dictionary.get_Item(item.Value.SkinId), item.Key);
+				DebugUtility._0024rdb("CharacterShowInfo skinId repetition {0}:{1}", dictionary.get_Item(item.Value.SkinId), item.Key);
 				flag = false;
 			}
 			dictionary.set_Item(item.Value.SkinId, item.Key);
@@ -155165,7 +155165,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (flag2)
 			{
-				DebugUtility._0024Pdb("Character3DShow.xlsx/角色显示 ID:{0} 的OwnerCharId:{1} 和Character.xlsx/角色信息 ID:{1} CharacterShowId:{2} 不一致", item.Key, item.Value.OwnerCharId, num);
+				DebugUtility._0024rdb("Character3DShow.xlsx/角色显示 ID:{0} 的OwnerCharId:{1} 和Character.xlsx/角色信息 ID:{1} CharacterShowId:{2} 不一致", item.Key, item.Value.OwnerCharId, num);
 				flag = false;
 			}
 		}
@@ -155180,7 +155180,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterSkinInfo value = item.Value;
 			if (!string.IsNullOrEmpty(value.OpenGMT) && (!DateTime.TryParse(value.OpenGMT, out var result) || result == DateTime.MinValue))
 			{
-				DebugUtility._0024Pdb("皮肤.xlsx 皮肤Id:{0}  配置的时间错误: {1}", value.ID, value.OpenGMT);
+				DebugUtility._0024rdb("皮肤.xlsx 皮肤Id:{0}  配置的时间错误: {1}", value.ID, value.OpenGMT);
 				flag = false;
 			}
 		}
@@ -155195,12 +155195,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharGodDemonLinkSlotInfo value = item.Value;
 			if (value.RatioInfos.Count == 0)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/神魔链槽位信息 ID:{0} RatioInfos:{1} 必须配置", value.ID, value.RatioInfos.Count);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/神魔链槽位信息 ID:{0} RatioInfos:{1} 必须配置", value.ID, value.RatioInfos.Count);
 				flag = false;
 			}
 			if (new HashSet<int>(value.RatioInfos).Count != value.RatioInfos.Count)
 			{
-				DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/神魔链槽位信息 ID:{0} RatioInfos:{1} 有重复项", value.ID, value.RatioInfos.Count);
+				DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/神魔链槽位信息 ID:{0} RatioInfos:{1} 有重复项", value.ID, value.RatioInfos.Count);
 				flag = false;
 			}
 			Dictionary<Rarity, List<ConfigDataGodDemonLinkSlotRatioInfo>> dictionary = new Dictionary<Rarity, List<ConfigDataGodDemonLinkSlotRatioInfo>>();
@@ -155226,7 +155226,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				List<ConfigDataGodDemonLinkSlotRatioInfo> value3 = item3.Value;
 				if (value3.Count != 0 && value3.get_Item(value3.Count - 1).Star != 6)
 				{
-					DebugUtility._0024Pdb("英雄基础信息表_神魔.xlsx/神魔链槽位信息 ID:{0} Rarity:{1} RationInfos关联项 最大的Star:{2} 不是 6", value.ID, item3.Key, value3.get_Item(value3.Count - 1).Star);
+					DebugUtility._0024rdb("英雄基础信息表_神魔.xlsx/神魔链槽位信息 ID:{0} Rarity:{1} RationInfos关联项 最大的Star:{2} 不是 6", value.ID, item3.Key, value3.get_Item(value3.Count - 1).Star);
 					flag = false;
 				}
 			}
@@ -155246,7 +155246,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataChasmNodeInfo(item2) == null)
 					{
-						DebugUtility._0024Pdb($"情报节点的子节点不存在:{value.ID} 子节点ID:{item2}");
+						DebugUtility._0024rdb($"情报节点的子节点不存在:{value.ID} 子节点ID:{item2}");
 						flag = false;
 					}
 				}
@@ -155259,14 +155259,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				if (value.NodeParam.Count < 1)
 				{
-					DebugUtility._0024Pdb($"Boss节点的关卡ID未配置:{value.ID} ");
+					DebugUtility._0024rdb($"Boss节点的关卡ID未配置:{value.ID} ");
 					flag = false;
 					continue;
 				}
 				int num = value.NodeParam.get_Item(0);
 				if (GetConfigDataOldRegionLevelInfo(num) == null)
 				{
-					DebugUtility._0024Pdb($"Boss节点的关卡ID 配置错误:{value.ID} 关卡ID:{num}");
+					DebugUtility._0024rdb($"Boss节点的关卡ID 配置错误:{value.ID} 关卡ID:{num}");
 					flag = false;
 				}
 			}
@@ -155282,7 +155282,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataClimbTowerChooseEffectInfo value = item.Value;
 			if (value.PreEventId != 0 && GetConfigDataClimbTowerEventInfo(value.PreEventId) == null)
 			{
-				DebugUtility._0024Pdb("ClimbTowerChooseEffectInfo ID:{0} PreEventId:{1} is not found", value.ID, value.PreEventId);
+				DebugUtility._0024rdb("ClimbTowerChooseEffectInfo ID:{0} PreEventId:{1} is not found", value.ID, value.PreEventId);
 				flag = false;
 			}
 		}
@@ -155301,7 +155301,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item2.EventId))
 				{
-					DebugUtility._0024Pdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardDropProduceCount eventId:{1} is duplicate", value.ID, item2.EventId);
+					DebugUtility._0024rdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardDropProduceCount eventId:{1} is duplicate", value.ID, item2.EventId);
 					flag = false;
 				}
 			}
@@ -155310,7 +155310,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item3.EventId))
 				{
-					DebugUtility._0024Pdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardStoreCount eventId:{1} is duplicate", value.ID, item3.EventId);
+					DebugUtility._0024rdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardStoreCount eventId:{1} is duplicate", value.ID, item3.EventId);
 					flag = false;
 				}
 			}
@@ -155319,18 +155319,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item4.EventId))
 				{
-					DebugUtility._0024Pdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardStorePrice eventId:{1} is duplicate", value.ID, item4.EventId);
+					DebugUtility._0024rdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardStorePrice eventId:{1} is duplicate", value.ID, item4.EventId);
 					flag = false;
 				}
 				if (item4.AdjustAmount <= 0)
 				{
-					DebugUtility._0024Pdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardStorePrice eventId:{1} adjustAmount:{2} must bigger than 0", value.ID, item4.EventId, item4.AdjustAmount);
+					DebugUtility._0024rdb("ClimbTowerDifficultyInfo ID:{0} TreasureCardStorePrice eventId:{1} adjustAmount:{2} must bigger than 0", value.ID, item4.EventId, item4.AdjustAmount);
 					flag = false;
 				}
 			}
 			if (value.TowerTriggerInfos.Distinct().Count() != value.TowerTriggerInfos.Count)
 			{
-				DebugUtility._0024Pdb("ClimbTowerDifficultyInfo ID:{0} TowerTriggerInfos has duplicate trigger ids", value.ID);
+				DebugUtility._0024rdb("ClimbTowerDifficultyInfo ID:{0} TowerTriggerInfos has duplicate trigger ids", value.ID);
 				flag = false;
 			}
 			hashSet.Clear();
@@ -155340,7 +155340,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (!hashSet.Add(battleLevelId))
 					{
-						DebugUtility._0024Pdb("ClimbTowerDifficultyInfo ID:{0} TowerTriggerInfos battleLevelId:{1} is duplicate", value.ID, battleLevelId);
+						DebugUtility._0024rdb("ClimbTowerDifficultyInfo ID:{0} TowerTriggerInfos battleLevelId:{1} is duplicate", value.ID, battleLevelId);
 						flag = false;
 					}
 				}
@@ -155358,48 +155358,48 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			switch (value.EventType)
 			{
 			case ClimbTowerEventType.ClimbTowerEventType_None:
-				DebugUtility._0024Pdb($"ClimbTowerEvent EventType is null,  ID:{value.ID}, EventId: {value.EventId}");
+				DebugUtility._0024rdb($"ClimbTowerEvent EventType is null,  ID:{value.ID}, EventId: {value.EventId}");
 				flag = false;
 				break;
 			case ClimbTowerEventType.ClimbTowerEventType_Battle:
 				if (GetConfigDataClimbTowerBattleEventInfo(value.EventId) == null)
 				{
-					DebugUtility._0024Pdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
+					DebugUtility._0024rdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
 					flag = false;
 				}
 				break;
 			case ClimbTowerEventType.ClimbTowerEventType_TreasureCardStore:
 				if (GetConfigDataClimbTowerTreasureCardStoreEventInfo(value.EventId) == null)
 				{
-					DebugUtility._0024Pdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
+					DebugUtility._0024rdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
 					flag = false;
 				}
 				break;
 			case ClimbTowerEventType.ClimbTowerEventType_Dialog:
 				if (GetConfigDataClimbTowerDialogEventInfo(value.EventId) == null)
 				{
-					DebugUtility._0024Pdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
+					DebugUtility._0024rdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
 					flag = false;
 				}
 				break;
 			case ClimbTowerEventType.ClimbTowerEventType_TreaureBox:
 				if (GetConfigDataClimbTowerTreaureBoxEventInfo(value.EventId) == null)
 				{
-					DebugUtility._0024Pdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
+					DebugUtility._0024rdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
 					flag = false;
 				}
 				break;
 			case ClimbTowerEventType.ClimbTowerEventType_TreasureCardDrop:
 				if (GetConfigDataClimbTowerTreasureCardDropEventInfo(value.EventId) == null)
 				{
-					DebugUtility._0024Pdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
+					DebugUtility._0024rdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
 					flag = false;
 				}
 				break;
 			case ClimbTowerEventType.ClimbTowerEventType_Choose:
 				if (GetConfigDataClimbTowerChooseEventInfo(value.EventId) == null)
 				{
-					DebugUtility._0024Pdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
+					DebugUtility._0024rdb($"ClimbTowerEvent find eventConfig Failed,  ID:{value.ID}, EventId: {value.EventId}");
 					flag = false;
 				}
 				break;
@@ -155412,17 +155412,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			RepeatedField<int> eventRatioList = item2.Value.EventRatioList;
 			if (eventList.Count > 1 && eventList.Count != eventRatioList.Count)
 			{
-				DebugUtility._0024Pdb($"ClimbTowerEvent EventList and EventRatioList count not match,  WayPoint:{item2.Key}");
+				DebugUtility._0024rdb($"ClimbTowerEvent EventList and EventRatioList count not match,  WayPoint:{item2.Key}");
 				flag = false;
 			}
 			if (linkedPoints.Distinct().Count() != linkedPoints.Count)
 			{
-				DebugUtility._0024Pdb($"ClimbTowerEvent LinkedPoints exists duplicate element,  WayPoint:{item2.Key}");
+				DebugUtility._0024rdb($"ClimbTowerEvent LinkedPoints exists duplicate element,  WayPoint:{item2.Key}");
 				flag = false;
 			}
 			if (eventList.Distinct().Count() != eventList.Count)
 			{
-				DebugUtility._0024Pdb($"ClimbTowerEvent EventList exists duplicate element,  WayPoint:{item2.Key}");
+				DebugUtility._0024rdb($"ClimbTowerEvent EventList exists duplicate element,  WayPoint:{item2.Key}");
 				flag = false;
 			}
 		}
@@ -155432,12 +155432,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			RepeatedField<int> treasureCardRatio = item3.Value.TreasureCardRatio;
 			if (treasureCardPool.Count != treasureCardRatio.Count)
 			{
-				DebugUtility._0024Pdb($"ClimbTowerTreasureCardDropEvent TreasureCardPool and TreasureCardRatio count not match,  TreasureCardDropEvent:{item3.Key}");
+				DebugUtility._0024rdb($"ClimbTowerTreasureCardDropEvent TreasureCardPool and TreasureCardRatio count not match,  TreasureCardDropEvent:{item3.Key}");
 				flag = false;
 			}
 			if (treasureCardPool.Distinct().Count() != treasureCardPool.Count)
 			{
-				DebugUtility._0024Pdb($"ClimbTowerTreasureCardDropEvent TreasureCardPool exists duplicate element,  TreasureCardDropEvent:{item3.Key}");
+				DebugUtility._0024rdb($"ClimbTowerTreasureCardDropEvent TreasureCardPool exists duplicate element,  TreasureCardDropEvent:{item3.Key}");
 				flag = false;
 			}
 		}
@@ -155447,12 +155447,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			RepeatedField<int> ratio = item4.Value.Ratio;
 			if (storeItems.Count != ratio.Count)
 			{
-				DebugUtility._0024Pdb($"ClimbTowerTreasureCardStoreEvent StoreItems and Ratio count not match,  TreasureCardStoreEventId:{item4.Key}");
+				DebugUtility._0024rdb($"ClimbTowerTreasureCardStoreEvent StoreItems and Ratio count not match,  TreasureCardStoreEventId:{item4.Key}");
 				flag = false;
 			}
 			if (storeItems.Distinct().Count() != storeItems.Count)
 			{
-				DebugUtility._0024Pdb($"ClimbTowerTreasureCardStoreEvent StoreItems exists duplicate element,  TreasureCardStoreEventId:{item4.Key}");
+				DebugUtility._0024rdb($"ClimbTowerTreasureCardStoreEvent StoreItems exists duplicate element,  TreasureCardStoreEventId:{item4.Key}");
 				flag = false;
 			}
 		}
@@ -155467,12 +155467,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataClimbTowerGameInfo value = item.Value;
 			if (value.Limitators.Distinct().Count() != value.Limitators.Count)
 			{
-				DebugUtility._0024Pdb("ClimbTowerGameInfo ID:{0} Limitators have duplicate ids", value.ID);
+				DebugUtility._0024rdb("ClimbTowerGameInfo ID:{0} Limitators have duplicate ids", value.ID);
 				flag = false;
 			}
 			if (value.TreasureCardDropFreeRefreshCount < 0)
 			{
-				DebugUtility._0024Pdb("ClimbTowerGameInfo ID:{0} TreasureCardDropFreeRefreshCount:{1} is invalid", value.ID, value.TreasureCardDropFreeRefreshCount);
+				DebugUtility._0024rdb("ClimbTowerGameInfo ID:{0} TreasureCardDropFreeRefreshCount:{1} is invalid", value.ID, value.TreasureCardDropFreeRefreshCount);
 				flag = false;
 			}
 			HashSet<CurrencyType> hashSet = new HashSet<CurrencyType>();
@@ -155480,17 +155480,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!value.Currencies.Contains((int)item2.CurrencyType))
 				{
-					DebugUtility._0024Pdb("ClimbTowerGameInfo ID:{0} TreasureCardDropRefreshCost type:{1} is not in Currencies", value.ID, item2.CurrencyType);
+					DebugUtility._0024rdb("ClimbTowerGameInfo ID:{0} TreasureCardDropRefreshCost type:{1} is not in Currencies", value.ID, item2.CurrencyType);
 					flag = false;
 				}
 				if (item2.Count <= 0)
 				{
-					DebugUtility._0024Pdb("ClimbTowerGameInfo ID:{0} TreasureCardDropRefreshCost count:{1} must bigger than 0", value.ID, item2.Count);
+					DebugUtility._0024rdb("ClimbTowerGameInfo ID:{0} TreasureCardDropRefreshCost count:{1} must bigger than 0", value.ID, item2.Count);
 					flag = false;
 				}
 				if (hashSet.Contains(item2.CurrencyType))
 				{
-					DebugUtility._0024Pdb("ClimbTowerGameInfo ID:{0} TreasureCardDropRefreshCost type:{1} is duplicate", value.ID, item2.CurrencyType);
+					DebugUtility._0024rdb("ClimbTowerGameInfo ID:{0} TreasureCardDropRefreshCost type:{1} is duplicate", value.ID, item2.CurrencyType);
 					flag = false;
 				}
 				hashSet.Add(item2.CurrencyType);
@@ -155509,12 +155509,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataClimbTowerTalentInfo value = item.Value;
 			if (value.NextID != 0 && GetConfigDataClimbTowerTalentInfo(value.NextID) == null)
 			{
-				DebugUtility._0024Pdb("ClimbTowerTalentInfo ID:{0} NextID:{1} is not found", value.ID, value.NextID);
+				DebugUtility._0024rdb("ClimbTowerTalentInfo ID:{0} NextID:{1} is not found", value.ID, value.NextID);
 				flag = false;
 			}
 			if (value.NeedTalentPoints < 0)
 			{
-				DebugUtility._0024Pdb("ClimbTowerTalentInfo ID:{0} NeedTalentPoints:{1} is invalid", value.ID, value.NeedTalentPoints);
+				DebugUtility._0024rdb("ClimbTowerTalentInfo ID:{0} NeedTalentPoints:{1} is invalid", value.ID, value.NeedTalentPoints);
 				flag = false;
 			}
 			switch (value.EffectType)
@@ -155524,13 +155524,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (item2.P2 <= 0)
 					{
-						DebugUtility._0024Pdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param:{2} is invalid", value.ID, value.EffectType, value.EffectParam);
+						DebugUtility._0024rdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param:{2} is invalid", value.ID, value.EffectType, value.EffectParam);
 						flag = false;
 					}
 				}
 				if (value.EffectParam.Count == 0)
 				{
-					DebugUtility._0024Pdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param count must bigger than 0", value.ID, value.EffectType);
+					DebugUtility._0024rdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param count must bigger than 0", value.ID, value.EffectType);
 					flag = false;
 				}
 				break;
@@ -155542,7 +155542,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					{
 						if (!hashSet.Add(battleLevelId))
 						{
-							DebugUtility._0024Pdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} BattleLevelId:{2} is duplicate", value.ID, value.EffectType, battleLevelId);
+							DebugUtility._0024rdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} BattleLevelId:{2} is duplicate", value.ID, value.EffectType, battleLevelId);
 							flag = false;
 						}
 					}
@@ -155551,12 +155551,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case ClimbTowerTalentType.ClimbTowerTalentType_AddTreasureCardDropRefreshCount:
 				if (value.EffectParam.Count != 1)
 				{
-					DebugUtility._0024Pdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param count is not equal 1", value.ID, value.EffectType);
+					DebugUtility._0024rdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param count is not equal 1", value.ID, value.EffectType);
 					flag = false;
 				}
 				else if (value.EffectParam.get_Item(0).P1 <= 0)
 				{
-					DebugUtility._0024Pdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param:{2} is invalid", value.ID, value.EffectType, value.EffectParam);
+					DebugUtility._0024rdb("ClimbTowerTalentInfo ID:{0} EffectType:{1} Param:{2} is invalid", value.ID, value.EffectType, value.EffectParam);
 					flag = false;
 				}
 				break;
@@ -155573,7 +155573,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataClimbTowerTriggerInfo value = item.Value;
 			if (value.Triggers.Count == 0)
 			{
-				DebugUtility._0024Pdb("ClimbTowerTriggerInfo ID:{0} Triggers is empty", value.ID);
+				DebugUtility._0024rdb("ClimbTowerTriggerInfo ID:{0} Triggers is empty", value.ID);
 				flag = false;
 			}
 		}
@@ -155599,7 +155599,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!list.Contains(challengeId))
 				{
-					DebugUtility._0024Pdb("门派挑战_收集材料.xlsx/收集材料活动扩展 ID:{0} ChallengeIds:{1} 定义的门派不支持", value.ID, challengeId);
+					DebugUtility._0024rdb("门派挑战_收集材料.xlsx/收集材料活动扩展 ID:{0} ChallengeIds:{1} 定义的门派不支持", value.ID, challengeId);
 					flag = false;
 				}
 			}
@@ -155626,7 +155626,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!list.Contains(challengeId))
 				{
-					DebugUtility._0024Pdb("门派挑战_收集材料.xlsx/限时开放 ID:{0} ChallengeIds:{1} 定义的门派不支持", value.ID, challengeId);
+					DebugUtility._0024rdb("门派挑战_收集材料.xlsx/限时开放 ID:{0} ChallengeIds:{1} 定义的门派不支持", value.ID, challengeId);
 					flag = false;
 				}
 			}
@@ -155645,7 +155645,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (Enumerable.Count(GetAllConfigDataCliqueChallengeLinBaoMatCollectInfo()) > 1)
 		{
-			DebugUtility._0024Pdb("门派挑战.xlsx/灵宝碎片收集 必须且只能配置一条");
+			DebugUtility._0024rdb("门派挑战.xlsx/灵宝碎片收集 必须且只能配置一条");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -155665,7 +155665,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					{
 						if (flag2)
 						{
-							DebugUtility._0024Pdb($"门派人物{item.Key}存在多个门派中");
+							DebugUtility._0024rdb($"门派人物{item.Key}存在多个门派中");
 							flag = false;
 						}
 						flag2 = true;
@@ -155674,7 +155674,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag2)
 			{
-				DebugUtility._0024Pdb($"门派图鉴人物{item.Key}无门派");
+				DebugUtility._0024rdb($"门派图鉴人物{item.Key}无门派");
 				flag = false;
 			}
 		}
@@ -155698,18 +155698,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataBattleSceneInfo configDataBattleSceneInfo = GetConfigDataBattleSceneInfo(p2);
 					if (configDataBattleSceneInfo == null)
 					{
-						DebugUtility._0024Pdb($"门派事件{item.Key}的战斗场景:{p2}不存在");
+						DebugUtility._0024rdb($"门派事件{item.Key}的战斗场景:{p2}不存在");
 						flag = false;
 						break;
 					}
 					if (configDataBattleSceneInfo.BattleAchievementIds.Count != 1)
 					{
-						DebugUtility._0024Pdb($"门派事件{item.Key}的战斗场景:{p2}只能配置单个战斗成就");
+						DebugUtility._0024rdb($"门派事件{item.Key}的战斗场景:{p2}只能配置单个战斗成就");
 						flag = false;
 					}
 					if (GetConfigDataBattleAchievementInfo(configDataBattleSceneInfo.BattleAchievementIds.First()) == null)
 					{
-						DebugUtility._0024Pdb($"门派事件{item.Key}的战斗场景:{p2}未配置战斗成就");
+						DebugUtility._0024rdb($"门派事件{item.Key}的战斗场景:{p2}未配置战斗成就");
 						flag = false;
 					}
 					break;
@@ -155720,12 +155720,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataMissionInfo configDataMissionInfo = GetConfigDataMissionInfo(p3);
 					if (configDataMissionInfo == null)
 					{
-						DebugUtility._0024Pdb($"门派事件{item.Key}的任务:{p3}任务表格中未配置");
+						DebugUtility._0024rdb($"门派事件{item.Key}的任务:{p3}任务表格中未配置");
 						flag = false;
 					}
 					else if (configDataMissionInfo.MissionType != MissionType.MissionType_CliqueManual)
 					{
-						DebugUtility._0024Pdb($"门派事件{item.Key}的任务:{p3}任务表格配置任务类型非门派图鉴");
+						DebugUtility._0024rdb($"门派事件{item.Key}的任务:{p3}任务表格配置任务类型非门派图鉴");
 						flag = false;
 					}
 					break;
@@ -155735,7 +155735,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					int p = item.Value.MissionType.First().P1;
 					if (GetConfigDataOperationInCamp(p) == null)
 					{
-						DebugUtility._0024Pdb($"门派事件{item.Key}的任务:{p}营地表格中未配置");
+						DebugUtility._0024rdb($"门派事件{item.Key}的任务:{p}营地表格中未配置");
 						flag = false;
 					}
 					break;
@@ -155754,17 +155754,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCloudGalleryDifficultyInfo value = item.Value;
 			if (value.LevelIdList.Count == 0)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/难度选择 ID:{0} LevelIdList 不能为空 ", value.ID);
+				DebugUtility._0024rdb("Y异世际会.xlsx/难度选择 ID:{0} LevelIdList 不能为空 ", value.ID);
 				flag = false;
 			}
 			if (value.RandomLevelNum <= 0)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/难度选择 ID:{0} RandomLevelNum:{1} 必须 > 0 ", value.ID, value.RandomLevelNum);
+				DebugUtility._0024rdb("Y异世际会.xlsx/难度选择 ID:{0} RandomLevelNum:{1} 必须 > 0 ", value.ID, value.RandomLevelNum);
 				flag = false;
 			}
 			if (value.LevelIdList.Count < value.RandomLevelNum)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/难度选择 ID:{0} LevelIdList:{1} >= RandomLevelNum:{2}", value.ID, value.LevelIdList.Count, value.RandomLevelNum);
+				DebugUtility._0024rdb("Y异世际会.xlsx/难度选择 ID:{0} LevelIdList:{1} >= RandomLevelNum:{2}", value.ID, value.LevelIdList.Count, value.RandomLevelNum);
 				flag = false;
 			}
 		}
@@ -155779,17 +155779,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCloudGalleryEntryInfo value = item.Value;
 			if (GetConfigDataOperationalActivityInfo(value.ActivityId) == null)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/活动入口 ActivityId:{0} 没有在 运营活动.xlsx/活动配置 中配置 ", value.ID);
+				DebugUtility._0024rdb("Y异世际会.xlsx/活动入口 ActivityId:{0} 没有在 运营活动.xlsx/活动配置 中配置 ", value.ID);
 				flag = false;
 			}
 			if (value.DifficultyIdList.Count == 0)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/活动入口 DifficultyIdList 不能为空 ");
+				DebugUtility._0024rdb("Y异世际会.xlsx/活动入口 DifficultyIdList 不能为空 ");
 				flag = false;
 			}
 			if (value.ScoreRewardIdList.Count == 0)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/活动入口 不能为空 ");
+				DebugUtility._0024rdb("Y异世际会.xlsx/活动入口 不能为空 ");
 				flag = false;
 			}
 			int num = int.MinValue;
@@ -155799,7 +155799,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = GetConfigDataCloudGalleryScoreRewardInfo(scoreRewardId);
 				if (configDataCloudGalleryScoreRewardInfo.Score <= num)
 				{
-					DebugUtility._0024Pdb("Y异世际会.xlsx/活动入口 ID:{0} 中 ScoreRewardIdList:{1} 积分数值应满足递增配置 ", value.ID, configDataCloudGalleryScoreRewardInfo.ID);
+					DebugUtility._0024rdb("Y异世际会.xlsx/活动入口 ID:{0} 中 ScoreRewardIdList:{1} 积分数值应满足递增配置 ", value.ID, configDataCloudGalleryScoreRewardInfo.ID);
 					flag = false;
 				}
 				num = configDataCloudGalleryScoreRewardInfo.Score;
@@ -155807,7 +155807,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				HashSet<string> other = new HashSet<string>(configDataCloudGalleryScoreRewardInfo.UnlockConditions.Select((CloudGalleryCondInfo cloudGalleryCondInfo) => $"{cloudGalleryCondInfo.CondType}-{cloudGalleryCondInfo.P1}-{cloudGalleryCondInfo.P2}"));
 				if (!hashSet.IsSubsetOf(other))
 				{
-					DebugUtility._0024Pdb("Y异世际会.xlsx/活动入口 ID:{0} 中 ScoreRewardIdList:{1} 奖励开放条件应满足后者的开放条件为前者的超集 ", value.ID, configDataCloudGalleryScoreRewardInfo.ID);
+					DebugUtility._0024rdb("Y异世际会.xlsx/活动入口 ID:{0} 中 ScoreRewardIdList:{1} 奖励开放条件应满足后者的开放条件为前者的超集 ", value.ID, configDataCloudGalleryScoreRewardInfo.ID);
 					flag = false;
 				}
 				source = configDataCloudGalleryScoreRewardInfo.UnlockConditions;
@@ -155823,7 +155823,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.BattleSceneId == 0)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/关卡信息 BattleSceneId 不能为空 ");
+				DebugUtility._0024rdb("Y异世际会.xlsx/关卡信息 BattleSceneId 不能为空 ");
 				flag = false;
 			}
 		}
@@ -155838,14 +155838,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCloudGalleryScoreRewardInfo value = item.Value;
 			if (value.RewardGroupId == 0)
 			{
-				DebugUtility._0024Pdb("Y异世际会.xlsx/积分奖励 RewardGroupId 不能为空 ");
+				DebugUtility._0024rdb("Y异世际会.xlsx/积分奖励 RewardGroupId 不能为空 ");
 				flag = false;
 			}
 			foreach (CloudGalleryCondInfo unlockCondition in value.UnlockConditions)
 			{
 				if (unlockCondition.CondType == CloudGalleryConditionType.CloudGalleryConditionType_CompleteDifficultyRound && GetConfigDataCloudGalleryDifficultyInfo(unlockCondition.P1) == null)
 				{
-					DebugUtility._0024Pdb("Y异世际会.xlsx/积分奖励 ID:{0} UnlockConditions 中存在条件类型为 CompleteDifficultyRound 但参数1 对应难度ID：{1}不存在 ", value.ID, unlockCondition.P1);
+					DebugUtility._0024rdb("Y异世际会.xlsx/积分奖励 ID:{0} UnlockConditions 中存在条件类型为 CompleteDifficultyRound 但参数1 对应难度ID：{1}不存在 ", value.ID, unlockCondition.P1);
 					flag = false;
 				}
 			}
@@ -155866,12 +155866,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = GetConfigDataCTriditionalStyleBufInfo(buf);
 				if (configDataCTriditionalStyleBufInfo.Level != num && (configDataCTriditionalStyleBufInfo.Level > 1 || configDataCTriditionalStyleBufInfo.PreBufList.Count > 0))
 				{
-					DebugUtility._0024Pdb("G国风玩法.xlsx/关卡buf组 ID:{0} buf:{1} level={2} index={3}", value.ID, buf, configDataCTriditionalStyleBufInfo.Level, num);
+					DebugUtility._0024rdb("G国风玩法.xlsx/关卡buf组 ID:{0} buf:{1} level={2} index={3}", value.ID, buf, configDataCTriditionalStyleBufInfo.Level, num);
 					flag = false;
 				}
 				if (dictionary.TryGetValue(buf, out var value2))
 				{
-					DebugUtility._0024Pdb("G国风玩法.xlsx/关卡buf组 ID:{0} buf:{1} duplicate in group:{2} and {3}", value.ID, buf, value2, value.ID);
+					DebugUtility._0024rdb("G国风玩法.xlsx/关卡buf组 ID:{0} buf:{1} duplicate in group:{2} and {3}", value.ID, buf, value2, value.ID);
 					flag = false;
 				}
 				else
@@ -155893,31 +155893,31 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataDailyMissionScoreRewardInfo value = item.Value;
 			if (value.ID <= 0)
 			{
-				DebugUtility._0024Pdb("任务.xlsx/每日任务积分奖励 ID:{0} 等级:{0} 必须为大于0的整数", value.ID);
+				DebugUtility._0024rdb("任务.xlsx/每日任务积分奖励 ID:{0} 等级:{0} 必须为大于0的整数", value.ID);
 				flag = false;
 			}
 			foreach (int score in value.ScoreList)
 			{
 				if (score <= 0)
 				{
-					DebugUtility._0024Pdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表中得分:{1} 必须为大于0的整数", value.ID, score);
+					DebugUtility._0024rdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表中得分:{1} 必须为大于0的整数", value.ID, score);
 					flag = false;
 				}
 				if (!hashSet.Add(score))
 				{
-					DebugUtility._0024Pdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表中得分:{1} 重复配置", value.ID, score);
+					DebugUtility._0024rdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表中得分:{1} 重复配置", value.ID, score);
 					flag = false;
 				}
 			}
 			hashSet.Clear();
 			if (value.ScoreList.Count != value.DropList.Count)
 			{
-				DebugUtility._0024Pdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表与掉落列表的数量不一致", value.ID);
+				DebugUtility._0024rdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表与掉落列表的数量不一致", value.ID);
 				flag = false;
 			}
 			if (value.NoviceSpeedDropList.Count != 0 && value.ScoreList.Count != value.NoviceSpeedDropList.Count)
 			{
-				DebugUtility._0024Pdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表与新手加速掉落列表的数量不一致", value.ID);
+				DebugUtility._0024rdb("任务.xlsx/每日任务积分奖励 ID:{0} 得分列表与新手加速掉落列表的数量不一致", value.ID);
 				flag = false;
 			}
 		}
@@ -155936,7 +155936,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			hashSet.Add(value.ID);
 			if (!ConfigDataDialogueInfoLoopCheck(value.NextID, hashSet, stringBuilder, ref ))
 			{
-				DebugUtility._0024Pdb($"DialogInfo:{value.ID}, 有循环引用. loop:{stringBuilder.ToString()}");
+				DebugUtility._0024rdb($"DialogInfo:{value.ID}, 有循环引用. loop:{stringBuilder.ToString()}");
 				flag = false;
 				break;
 			}
@@ -155945,7 +155945,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataDialogueInfo configDataDialogueInfo = GetConfigDataDialogueInfo(value.NextID);
 				if (configDataDialogueInfo.ChooseItemList.Count > 1 && GetConfigDataDialogChooseItem(configDataDialogueInfo.ChooseItemList.get_Item(1)).SceneActionIdList.Count != 0)
 				{
-					DebugUtility._0024Pdb($"DialogInfo ChooseItemList > 0, but is not the first of dialog list, dialogId={value.NextID}");
+					DebugUtility._0024rdb($"DialogInfo ChooseItemList > 0, but is not the first of dialog list, dialogId={value.NextID}");
 					flag = false;
 				}
 			}
@@ -155977,24 +155977,24 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			AffixType type = info.Type;
 			if ((uint)(type - 1) > 1u)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 类型不正确", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 类型不正确", info.ID);
 				checkOk = false;
 			}
 			AffixEffectTarget effectTarget = info.EffectTarget;
 			if ((uint)(effectTarget - 1) > 2u)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 生效目标类型不正确", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 生效目标类型不正确", info.ID);
 				checkOk = false;
 			}
 			if (info.ParamList.Count == 0)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表不能为空", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表不能为空", info.ID);
 				checkOk = false;
 				break;
 			}
 			if (info.ParamList.Count != info.ParamList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表存在重复的id", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.ParamList.ForEach((int num) =>
@@ -156003,13 +156003,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataBattleAssistInfo(num) == null)
 					{
-						DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表项:{1} 在战阵配置中没有找到", info.ID, num);
+						DebugUtility._0024rdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表项:{1} 在战阵配置中没有找到", info.ID, num);
 						checkOk = false;
 					}
 				}
 				else if (info.Type == AffixType.AffixType_EventTrigger && GetConfigDataBattleEventTriggerInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表项:{1} 在战斗事件触发器配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("临渊斗阵.xlsx/战阵Buf信息 ID:{0} 参数列表项:{1} 在战斗事件触发器配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
@@ -156025,32 +156025,32 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataEightDiagramAssistInfo info = item.Value;
 			if (GetConfigDataBattleAssistInfo(info.ID) == null)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵信息 ID:{0} 在战阵配置中没有找到", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/战阵信息 ID:{0} 在战阵配置中没有找到", info.ID);
 				checkOk = false;
 			}
 			if (info.NormalBufList.Count != info.NormalBufList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵信息 ID:{0} 普通Buf列表存在重复的id", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/战阵信息 ID:{0} 普通Buf列表存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.NormalBufList.ForEach((int num) =>
 			{
 				if (GetConfigDataEightDiagramAssistBufInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵信息 ID:{0} 普通Buf列表项:{1} 在战阵Buf配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("临渊斗阵.xlsx/战阵信息 ID:{0} 普通Buf列表项:{1} 在战阵Buf配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.HardBufList.Count != info.HardBufList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵信息 ID:{0} 困难Buf列表存在重复的id", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/战阵信息 ID:{0} 困难Buf列表存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.HardBufList.ForEach((int num) =>
 			{
 				if (GetConfigDataEightDiagramAssistBufInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("临渊斗阵.xlsx/战阵信息 ID:{0} 困难Buf列表项:{1} 在战阵Buf配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("临渊斗阵.xlsx/战阵信息 ID:{0} 困难Buf列表项:{1} 在战阵Buf配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
@@ -156070,17 +156070,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (GetConfigDataOperationalActivityInfo(info.ActivityId) == null)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 活动Id:{1} 在运营活动配置中没有找到", info.ID, info.ActivityId);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 活动Id:{1} 在运营活动配置中没有找到", info.ID, info.ActivityId);
 				checkOk = false;
 			}
 			if (info.AssistList.Count == 0)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表不能为空", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表不能为空", info.ID);
 				checkOk = false;
 			}
 			if (info.AssistList.Count != info.AssistList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表存在重复的id", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.AssistList.ForEach((int num) =>
@@ -156088,23 +156088,23 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataBattleAssistInfo configDataBattleAssistInfo = GetConfigDataBattleAssistInfo(num);
 				if (configDataBattleAssistInfo == null)
 				{
-					DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表项:{1} 在战阵配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表项:{1} 在战阵配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 				else if (configDataBattleAssistInfo.AssistType != BattleAssistType.BattleAssistType_PlayerAssist)
 				{
-					DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表项:{1} 不是玩家自选战阵", info.ID, num);
+					DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 战阵列表项:{1} 不是玩家自选战阵", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.LevelList.Count == 0)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 关卡列表不能为空", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 关卡列表不能为空", info.ID);
 				checkOk = false;
 			}
 			if (info.LevelList.Count != info.LevelList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 关卡列表存在重复的id", info.ID);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 关卡列表存在重复的id", info.ID);
 				checkOk = false;
 			}
 			int bossLevelCount = 0;
@@ -156113,7 +156113,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = GetConfigDataEightDiagramLevelInfo(num);
 				if (configDataEightDiagramLevelInfo == null)
 				{
-					DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} 关卡列表项:{1} 在关卡配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} 关卡列表项:{1} 在关卡配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 				else if (configDataEightDiagramLevelInfo.Boss)
@@ -156124,7 +156124,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			});
 			if (bossLevelCount != 1)
 			{
-				DebugUtility._0024Pdb("临渊斗阵.xlsx/入口信息 ID:{0} Boss关卡数:{1} 关卡列表Boss关卡只能有一个", info.ID, bossLevelCount);
+				DebugUtility._0024rdb("临渊斗阵.xlsx/入口信息 ID:{0} Boss关卡数:{1} 关卡列表Boss关卡只能有一个", info.ID, bossLevelCount);
 				checkOk = false;
 			}
 		}
@@ -156139,12 +156139,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataEquipSeparatorKongFuModuleInfo value = item.Value;
 			if (value.CharacterIds.Count == 0)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/英灵传功 ID:{0} CharacterIds 不能为空", value.ID);
+				DebugUtility._0024rdb("P配装分离.xlsx/英灵传功 ID:{0} CharacterIds 不能为空", value.ID);
 				flag = false;
 			}
 			if (value.KongFuGroupId <= 0)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/英灵传功 ID:{0} KongFuGroupId:{1} 必须在 P配装分离.xlsx/传功配置 中配置", value.ID, value.KongFuGroupId);
+				DebugUtility._0024rdb("P配装分离.xlsx/英灵传功 ID:{0} KongFuGroupId:{1} 必须在 P配装分离.xlsx/传功配置 中配置", value.ID, value.KongFuGroupId);
 				flag = false;
 			}
 		}
@@ -156159,50 +156159,50 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataEquipSeparatorKongFuSetupInfo value = item.Value;
 			if (value.Level < 1 || value.Level > 70)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} Level:{1} 在 [1-70] 之间", value.ID, value.Level);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} Level:{1} 在 [1-70] 之间", value.ID, value.Level);
 				flag = false;
 			}
 			if (value.InnerLevel.Count != 2)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} InnerLevel:{1} 必须配置2个", value.ID, value.InnerLevel.Count);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} InnerLevel:{1} 必须配置2个", value.ID, value.InnerLevel.Count);
 				flag = false;
 			}
 			else
 			{
 				if (value.InnerLevel.get_Item(0) < 0 || value.InnerLevel.get_Item(0) > 11)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} InnerLevel[0]:{1} 在 [0-11]之间", value.ID, value.InnerLevel.get_Item(0));
+					DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} InnerLevel[0]:{1} 在 [0-11]之间", value.ID, value.InnerLevel.get_Item(0));
 					flag = false;
 				}
 				if (value.InnerLevel.get_Item(1) < 0 || value.InnerLevel.get_Item(1) > 9)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} InnerLevel[1]:{1} 在 [0-9]之间", value.ID, value.InnerLevel.get_Item(1));
+					DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} InnerLevel[1]:{1} 在 [0-9]之间", value.ID, value.InnerLevel.get_Item(1));
 					flag = false;
 				}
 			}
 			if (value.InnerForcePoint < 5 || value.InnerForcePoint > 6)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} InnerForcePoint:{1} 在 [5-6]之间", value.ID, value.InnerForcePoint);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} InnerForcePoint:{1} 在 [5-6]之间", value.ID, value.InnerForcePoint);
 				flag = false;
 			}
 			if (value.WeaponLevel < 1 || value.InnerForcePoint > 70)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} WeaponLevel:{1} 在 [1-70]之间", value.ID, value.WeaponLevel);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} WeaponLevel:{1} 在 [1-70]之间", value.ID, value.WeaponLevel);
 				flag = false;
 			}
 			if (value.WeaponGradeLevel < 0 || value.WeaponGradeLevel > 4)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} WeaponGradeLevel:{1} 在 [0-4]之间", value.ID, value.WeaponGradeLevel);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} WeaponGradeLevel:{1} 在 [0-4]之间", value.ID, value.WeaponGradeLevel);
 				flag = false;
 			}
 			if (value.EquipSectionLevel < 1 || value.EquipSectionLevel > 17)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} EquipSectionLevel:{1} 在 [1-17]之间", value.ID, value.EquipSectionLevel);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} EquipSectionLevel:{1} 在 [1-17]之间", value.ID, value.EquipSectionLevel);
 				flag = false;
 			}
 			if (value.SStargazingLevel.Count != 7)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} SStargazingLevel:{1} 必须配置7个", value.ID, value.SStargazingLevel.Count);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} SStargazingLevel:{1} 必须配置7个", value.ID, value.SStargazingLevel.Count);
 				flag = false;
 			}
 			else
@@ -156211,19 +156211,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (value.SStargazingLevel.get_Item(i) < 0 || value.SStargazingLevel.get_Item(i) > 10)
 					{
-						DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} SStargazingLevel[{1}]:{2} 在 [0-10]之间", value.ID, i, value.SStargazingLevel.get_Item(i));
+						DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} SStargazingLevel[{1}]:{2} 在 [0-10]之间", value.ID, i, value.SStargazingLevel.get_Item(i));
 						flag = false;
 					}
 				}
 				if (value.SStargazingLevel.get_Item(6) < 0 || value.SStargazingLevel.get_Item(6) > 1)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} SStargazingLevel[{1}]:{2} 在 [0-1]之间", value.ID, 6, value.SStargazingLevel.get_Item(6));
+					DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} SStargazingLevel[{1}]:{2} 在 [0-1]之间", value.ID, 6, value.SStargazingLevel.get_Item(6));
 					flag = false;
 				}
 			}
 			if (value.BStargazingLevel.Count != 6)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} BStargazingLevel:{1} 必须配置6个", value.ID, value.BStargazingLevel.Count);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} BStargazingLevel:{1} 必须配置6个", value.ID, value.BStargazingLevel.Count);
 				flag = false;
 			}
 			else
@@ -156232,24 +156232,24 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (value.BStargazingLevel.get_Item(j) < 0 || value.BStargazingLevel.get_Item(j) > 5)
 					{
-						DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} BStargazingLevel[{1}]:{2} 在 [0-5]之间", value.ID, j, value.BStargazingLevel.get_Item(j));
+						DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} BStargazingLevel[{1}]:{2} 在 [0-5]之间", value.ID, j, value.BStargazingLevel.get_Item(j));
 						flag = false;
 					}
 				}
 			}
 			if (value.CurBigStar < -1 || value.CurBigStar > 5)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} CurBigStar:{1} 在 [-1,0-5]之间", value.ID, value.CurBigStar);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} CurBigStar:{1} 在 [-1,0-5]之间", value.ID, value.CurBigStar);
 				flag = false;
 			}
 			if (value.DivineWeaponLevel != 0 && value.DivineWeaponLevel != 1)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeaponLevel:{1} 在 [0-1]之间", value.ID, value.DivineWeaponLevel);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeaponLevel:{1} 在 [0-1]之间", value.ID, value.DivineWeaponLevel);
 				flag = false;
 			}
 			if (value.DivineWeapon.Count != 0 && value.DivineWeapon.Count != 4)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeapon:{1} 必须配置 [0,4] 个", value.ID, value.DivineWeapon.Count);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeapon:{1} 必须配置 [0,4] 个", value.ID, value.DivineWeapon.Count);
 				flag = false;
 			}
 			else if (value.DivineWeapon.Count == 4)
@@ -156264,19 +156264,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					}
 					if (divineWeaponProcessInfo.Process < 0 || divineWeaponProcessInfo.Process > 100)
 					{
-						DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeapon[{1}]:Process:{2} 在 [0-100]之间", value.ID, k, divineWeaponProcessInfo.Process);
+						DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeapon[{1}]:Process:{2} 在 [0-100]之间", value.ID, k, divineWeaponProcessInfo.Process);
 						flag = false;
 					}
 				}
 				if (dictionary.Count != 4)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeapon:{1} 必须配置 4 个不同的分支,且不包含 Skill分支。", value.ID, value.DivineWeapon.Count);
+					DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} DivineWeapon:{1} 必须配置 4 个不同的分支,且不包含 Skill分支。", value.ID, value.DivineWeapon.Count);
 					flag = false;
 				}
 			}
 			if (value.StarCrystal.Count != 6)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} StarCrystal:{1} 必须配置6个", value.ID, value.StarCrystal.Count);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} StarCrystal:{1} 必须配置6个", value.ID, value.StarCrystal.Count);
 				flag = false;
 			}
 			else
@@ -156285,19 +156285,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (value.StarCrystal.get_Item(l) < 0 || value.StarCrystal.get_Item(l) > 12)
 					{
-						DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} StarCrystal[{1}]:{2} 在 [0-12]之间", value.ID, l, value.StarCrystal.get_Item(l));
+						DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} StarCrystal[{1}]:{2} 在 [0-12]之间", value.ID, l, value.StarCrystal.get_Item(l));
 						flag = false;
 					}
 				}
 			}
 			if (value.InnerForceRefined < 0 || value.InnerForceRefined > 100)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} InnerForceRefined:{1} 在 [0-100]之间", value.ID, value.InnerForceRefined);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} InnerForceRefined:{1} 在 [0-100]之间", value.ID, value.InnerForceRefined);
 				flag = false;
 			}
 			if (value.InnerArcaneSkills < 0 || value.InnerArcaneSkills > 2)
 			{
-				DebugUtility._0024Pdb("P配装分离.xlsx/传功配置 ID:{0} InnerArcaneSkills:{1} 在 [0-2]之间", value.ID, value.InnerArcaneSkills);
+				DebugUtility._0024rdb("P配装分离.xlsx/传功配置 ID:{0} InnerArcaneSkills:{1} 在 [0-2]之间", value.ID, value.InnerArcaneSkills);
 				flag = false;
 			}
 		}
@@ -156309,12 +156309,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (GetConfigDataEquipSeparatorTypeInfo(1) == null)
 		{
-			DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} PVP配装分离没有配置", 1);
+			DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} PVP配装分离没有配置", 1);
 			flag = false;
 		}
 		if (GetConfigDataEquipSeparatorTypeInfo(89) == null)
 		{
-			DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} 旧世流火配装分离没有配置", 89);
+			DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} 旧世流火配装分离没有配置", 89);
 			flag = false;
 		}
 		new HashSet<OperationalActivityType>();
@@ -156325,12 +156325,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.ActivityType == OperationalActivityType.OperationalActivityType_None)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} SaveType=1 时 ActivityType:{1} != None", value.ID, value.ActivityType);
+					DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} SaveType=1 时 ActivityType:{1} != None", value.ID, value.ActivityType);
 					flag = false;
 				}
 				if (value.ForeverInActivity == 1)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} ActivityType:{1} SaveType=1 活动类型 不再支持 ForeverInActivity = 1", value.ID, value.ActivityType);
+					DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} ActivityType:{1} SaveType=1 活动类型 不再支持 ForeverInActivity = 1", value.ID, value.ActivityType);
 					flag = false;
 				}
 				else
@@ -156341,7 +156341,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					}
 					if (value.ActivityIds.Count != 1)
 					{
-						DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} ActivityType:{1} 活动类型 ActivityIds 只能配置一个", value.ID, value.ActivityType);
+						DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} ActivityType:{1} 活动类型 ActivityIds 只能配置一个", value.ID, value.ActivityType);
 						flag = false;
 						continue;
 					}
@@ -156349,7 +156349,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = GetConfigDataOperationalActivityInfo(num);
 					if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.ActivityType != value.ActivityType)
 					{
-						DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} ActivityId:{1} 的 ActivityType和 该条配置:{2}的不一致", value.ID, num, value.ActivityType);
+						DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} ActivityId:{1} 的 ActivityType和 该条配置:{2}的不一致", value.ID, num, value.ActivityType);
 						flag = false;
 					}
 				}
@@ -156359,12 +156359,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = GetConfigDataGDTribulationEntryInfo(value.CustomizedParam);
 				if (configDataGDTribulationEntryInfo == null)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} CustomizedFunType:{1} 配置的 CustomizedParam:{2} 在 GDTribulationEntryInfo 中不存在 ", value.ID, value.CustomizedFunType, value.CustomizedParam);
+					DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} CustomizedFunType:{1} 配置的 CustomizedParam:{2} 在 GDTribulationEntryInfo 中不存在 ", value.ID, value.CustomizedFunType, value.CustomizedParam);
 					flag = false;
 				}
 				else if (configDataGDTribulationEntryInfo.ESType != value.ESType)
 				{
-					DebugUtility._0024Pdb("P配装分离.xlsx/配装存储配置 ID:{0} CustomizedFunType:{1} 配置的 CustomizedParam:{2} != GDTribulationEntryInfo.ESType:{3}", value.ID, value.CustomizedFunType, value.CustomizedParam, configDataGDTribulationEntryInfo.ESType);
+					DebugUtility._0024rdb("P配装分离.xlsx/配装存储配置 ID:{0} CustomizedFunType:{1} 配置的 CustomizedParam:{2} != GDTribulationEntryInfo.ESType:{3}", value.ID, value.CustomizedFunType, value.CustomizedParam, configDataGDTribulationEntryInfo.ESType);
 					flag = false;
 				}
 			}
@@ -156383,12 +156383,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int iD = value.ID;
 			if (signDays > 31 || signDays <= 0)
 			{
-				DebugUtility._0024Pdb($"ID:{iD} SignDays:{signDays} is invalid");
+				DebugUtility._0024rdb($"ID:{iD} SignDays:{signDays} is invalid");
 				flag = false;
 			}
 			if (reward.Count != 1)
 			{
-				DebugUtility._0024Pdb($"ID:{iD} RewardList should be only a item");
+				DebugUtility._0024rdb($"ID:{iD} RewardList should be only a item");
 				flag = false;
 			}
 			if (!PreCheckItems(reward, "EverydaySignRewardInfo", item.Key))
@@ -156400,7 +156400,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (montyType != MonthType.MonthType_None && GetAllConfigDataEverydaySignRewardInfo().FirstOrDefault((KeyValuePair<int, ConfigDataEverydaySignRewardInfo> keyValuePair) => keyValuePair.Value.MonthType == montyType).Value == null)
 			{
-				DebugUtility._0024Pdb($"lack reward of {montyType}");
+				DebugUtility._0024rdb($"lack reward of {montyType}");
 				flag = false;
 			}
 		}
@@ -156416,7 +156416,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(value.ItemId);
 			if (configDataItemInfo != null && configDataItemInfo.ItemType != value.ItemType)
 			{
-				DebugUtility._0024Pdb("Store兑换商店.xlsx/固定商店物品表 ID:{0} 定义的 ItemType:{1} != Item.xlsx/道具 ID:{2} 定义的 ItemType:{3}", item.Key, value.ItemType, value.ItemId, configDataItemInfo.ItemType);
+				DebugUtility._0024rdb("Store兑换商店.xlsx/固定商店物品表 ID:{0} 定义的 ItemType:{1} != Item.xlsx/道具 ID:{2} 定义的 ItemType:{3}", item.Key, value.ItemType, value.ItemId, configDataItemInfo.ItemType);
 				flag = false;
 			}
 		}
@@ -156430,7 +156430,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (!CheckFaBaoActivityCondition(item.Value, out var ))
 			{
-				DebugUtility._0024Pdb($"FaBaoActivityConditionInfo:{item.Key} 配置错误 {}");
+				DebugUtility._0024rdb($"FaBaoActivityConditionInfo:{item.Key} 配置错误 {}");
 				flag = false;
 			}
 		}
@@ -156445,7 +156445,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFaBaoAttachEnergyInfo value = item.Value;
 			if (value.CarrySlotProps.Count > 0 && value.CarrySlotProps.Count != 3)
 			{
-				DebugUtility._0024Pdb("F法宝_注能.xlsx/法宝注能信息 ID:{0} CarrySlotProps:{1} 必须 [0或者3]", value.ID, value.CarrySlotProps.Count);
+				DebugUtility._0024rdb("F法宝_注能.xlsx/法宝注能信息 ID:{0} CarrySlotProps:{1} 必须 [0或者3]", value.ID, value.CarrySlotProps.Count);
 				flag = false;
 			}
 			if (value.CarrySlotProps.Count != 3)
@@ -156457,7 +156457,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (num != carrySlotProp.SlotId)
 				{
-					DebugUtility._0024Pdb("F法宝_注能.xlsx/法宝注能信息 ID:{0} CarrySlotProps.SlotId{1} 必须 [1,3]", value.ID, carrySlotProp.SlotId);
+					DebugUtility._0024rdb("F法宝_注能.xlsx/法宝注能信息 ID:{0} CarrySlotProps.SlotId{1} 必须 [1,3]", value.ID, carrySlotProp.SlotId);
 					flag = false;
 					break;
 				}
@@ -156476,7 +156476,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!CheckFaBaoConditionType(unlockCondInfo, out var ))
 				{
-					DebugUtility._0024Pdb($"FaBaoCarryInfo:{item.Key} UnlockCondInfoList 配置错误 {}");
+					DebugUtility._0024rdb($"FaBaoCarryInfo:{item.Key} UnlockCondInfoList 配置错误 {}");
 					flag = false;
 				}
 			}
@@ -156500,7 +156500,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFaBaoCarryProcessInfo value = item2.Value;
 			if (!hashSet.Contains(value.ID))
 			{
-				DebugUtility._0024Pdb($"F法宝.xlsx/法宝携带养成 ID:{item2.Key} CarryId:{value.ID} 在 F法宝.xlsx/法宝携带规则 中没有对应配置");
+				DebugUtility._0024rdb($"F法宝.xlsx/法宝携带养成 ID:{item2.Key} CarryId:{value.ID} 在 F法宝.xlsx/法宝携带规则 中没有对应配置");
 				flag = false;
 			}
 		}
@@ -156526,7 +156526,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item3.Level != num)
 				{
-					DebugUtility._0024Pdb($"FaBaoLevelInfo:{item3.ID} Level:{item3.Level} 涉及的等级配置错误 必须是 1，2，3等连续的配置");
+					DebugUtility._0024rdb($"FaBaoLevelInfo:{item3.ID} Level:{item3.Level} 涉及的等级配置错误 必须是 1，2，3等连续的配置");
 					flag = false;
 					break;
 				}
@@ -156536,7 +156536,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!CheckFaBaoConditionType(unlockCondInfo, out var ))
 				{
-					DebugUtility._0024Pdb($"FaBaoInfo:{item.Key} UnlockCondInfoList 配置错误 {}");
+					DebugUtility._0024rdb($"FaBaoInfo:{item.Key} UnlockCondInfoList 配置错误 {}");
 					flag = false;
 				}
 			}
@@ -156555,7 +156555,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (initLinbao.ItemType != ItemType.ItemType_FabaoLinbao)
 				{
 					flag = false;
-					DebugUtility._0024Pdb($"FaBaoInitLinbao:{value.ID} 配置的物品:{initLinbao.ItemType} 必须是 灵宝类型");
+					DebugUtility._0024rdb($"FaBaoInitLinbao:{value.ID} 配置的物品:{initLinbao.ItemType} 必须是 灵宝类型");
 				}
 			}
 		}
@@ -156576,17 +156576,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFaBaoLimitOpenInfo value = item.Value;
 			if (value.PlayerLevel <= 0)
 			{
-				DebugUtility._0024Pdb("F法宝_限时开放.xlsx/限时开放配置 ID:{0} PlayerLevel:{1} 必须 > 0", value.ID, value.PlayerLevel);
+				DebugUtility._0024rdb("F法宝_限时开放.xlsx/限时开放配置 ID:{0} PlayerLevel:{1} 必须 > 0", value.ID, value.PlayerLevel);
 				flag = false;
 			}
 			if (value.LimitModeIds.Count == 0)
 			{
-				DebugUtility._0024Pdb("F法宝_限时开放.xlsx/限时开放配置 ID:{0} LimitModeIds 必须 配置", value.ID);
+				DebugUtility._0024rdb("F法宝_限时开放.xlsx/限时开放配置 ID:{0} LimitModeIds 必须 配置", value.ID);
 				flag = false;
 			}
 			if (value.OpenHours <= 0)
 			{
-				DebugUtility._0024Pdb("F法宝_限时开放.xlsx/限时开放配置 ID:{0} OpenHours:{1} 必须 > 0", value.ID, value.OpenHours);
+				DebugUtility._0024rdb("F法宝_限时开放.xlsx/限时开放配置 ID:{0} OpenHours:{1} 必须 > 0", value.ID, value.OpenHours);
 				flag = false;
 			}
 		}
@@ -156601,18 +156601,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int key = item.Key;
 			if (GetConfigDataItemInfo(key) == null)
 			{
-				DebugUtility._0024Pdb($"F法宝.xlsx(铸魂灵宝信息) FaBaoLinbaoInfo ID:{key} 在 item.xlsx(道具) 表中没有定义");
+				DebugUtility._0024rdb($"F法宝.xlsx(铸魂灵宝信息) FaBaoLinbaoInfo ID:{key} 在 item.xlsx(道具) 表中没有定义");
 				flag = false;
 			}
 			ConfigDataFaBaoLinbaoHBInfo configDataFaBaoLinbaoHBInfo = GetConfigDataFaBaoLinbaoHBInfo(item.Value.LinbaoHandbookId);
 			if (configDataFaBaoLinbaoHBInfo == null)
 			{
-				DebugUtility._0024Pdb($"F法宝.xlsx(灵宝图鉴信息) FaBaoLinbaoInfo ID:{key} 的 LinbaoHandbookId:{item.Value.LinbaoHandbookId} 没有在 FaBaoLinbaoHBInfo 中定义或者未设置");
+				DebugUtility._0024rdb($"F法宝.xlsx(灵宝图鉴信息) FaBaoLinbaoInfo ID:{key} 的 LinbaoHandbookId:{item.Value.LinbaoHandbookId} 没有在 FaBaoLinbaoHBInfo 中定义或者未设置");
 				flag = false;
 			}
 			else if (!configDataFaBaoLinbaoHBInfo.LinbaoIds.Contains(key))
 			{
-				DebugUtility._0024Pdb($"F法宝.xlsx(灵宝图鉴信息) FaBaoLinbaoInfo ID:{key} 没有在 FaBaoLinbaoHBInfo:{item.Value.LinbaoHandbookId} LinbaoIds 中有对应的配置");
+				DebugUtility._0024rdb($"F法宝.xlsx(灵宝图鉴信息) FaBaoLinbaoInfo ID:{key} 没有在 FaBaoLinbaoHBInfo:{item.Value.LinbaoHandbookId} LinbaoIds 中有对应的配置");
 				flag = false;
 			}
 		}
@@ -156629,7 +156629,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.ExtSlotInfos.Count == 0)
 				{
-					DebugUtility._0024Pdb($"FaBaoSoulSlotInfo:{value.ID} SlotType:{value.SlotType} 没有配置对应的 ExtSlotInfos");
+					DebugUtility._0024rdb($"FaBaoSoulSlotInfo:{value.ID} SlotType:{value.SlotType} 没有配置对应的 ExtSlotInfos");
 					flag = false;
 				}
 			}
@@ -156637,12 +156637,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.ExtSlotInfos.Count != 1)
 				{
-					DebugUtility._0024Pdb($"FaBaoSoulSlotInfo:{value.ID} SlotType:{value.SlotType} 只能配置1个 ExtSlotInfos");
+					DebugUtility._0024rdb($"FaBaoSoulSlotInfo:{value.ID} SlotType:{value.SlotType} 只能配置1个 ExtSlotInfos");
 					flag = false;
 				}
 				else if (GetConfigDataFaBaoSoulSlotExtInfo(value.ExtSlotInfos.get_Item(0)) == null)
 				{
-					DebugUtility._0024Pdb($"FaBaoSoulSlotInfo:{value.ID} SlotType:{value.SlotType} 没有配置对应的 ExtSlotInfos:{value.ExtSlotInfos.get_Item(0)}");
+					DebugUtility._0024rdb($"FaBaoSoulSlotInfo:{value.ID} SlotType:{value.SlotType} 没有配置对应的 ExtSlotInfos:{value.ExtSlotInfos.get_Item(0)}");
 					flag = false;
 				}
 			}
@@ -156659,17 +156659,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (value.GenerateAnchorType != 0 && value.GenerateAnchorType != 1)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("FacilitieInfo GenerateAnchorType must be 0 or 1. id:{0}, GenerateAnchorType:{1}", item.Key, value.GenerateAnchorType);
+				DebugUtility._0024rdb("FacilitieInfo GenerateAnchorType must be 0 or 1. id:{0}, GenerateAnchorType:{1}", item.Key, value.GenerateAnchorType);
 			}
 			else if (value.GenerateAnchorType == 1 && (value.SizeX <= 0 || value.SizeY <= 0 || value.SizeX % 2 == 0 || value.SizeY % 2 == 0))
 			{
 				flag = false;
-				DebugUtility._0024Pdb("FacilitieInfo center anchor requires positive odd SizeX and SizeY. id:{0}, SizeX:{1}, SizeY:{2}", item.Key, value.SizeX, value.SizeY);
+				DebugUtility._0024rdb("FacilitieInfo center anchor requires positive odd SizeX and SizeY. id:{0}, SizeX:{1}, SizeY:{2}", item.Key, value.SizeX, value.SizeY);
 			}
 			if (item.Value.DeadEffect.Count != 0 && item.Value.DeadEffect.Count < 3)
 			{
 				flag = false;
-				DebugUtility._0024Pdb($"FacilitieInfo DeadEffect param count error. id:{item.Key}");
+				DebugUtility._0024rdb($"FacilitieInfo DeadEffect param count error. id:{item.Key}");
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -156683,7 +156683,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFengShenAssistInfo value = item.Value;
 			if (GetConfigDataCharacterInfo(value.ID) == null)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 在角色信息配置中没有找到", value.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 在角色信息配置中没有找到", value.ID);
 				flag = false;
 			}
 		}
@@ -156698,19 +156698,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFengShenAssistListInfo info = item.Value;
 			if (info.SelectList.Count == 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 选择列表 不能为空", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 选择列表 不能为空", info.ID);
 				checkOk = false;
 			}
 			if (info.SelectList.Count != info.SelectList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 选择列表 存在重复的id", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 选择列表 存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.SelectList.ForEach((int num) =>
 			{
 				if (GetConfigDataFengShenAssistInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 选择列表项:{1} 在副手信息配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/副手列表信息 ID:{0} 选择列表项:{1} 在副手信息配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
@@ -156726,35 +156726,35 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFengShenEntryInfo info = item.Value;
 			if (GetConfigDataFengShenRoundInfo(info.StartRoundId) == null)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 起始周目Id:{1} 在周目信息配置中没有找到", info.ID, info.StartRoundId);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 起始周目Id:{1} 在周目信息配置中没有找到", info.ID, info.StartRoundId);
 				checkOk = false;
 			}
 			if (info.OptionalChiefs.Count == 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 可选主帅 不能为空", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 可选主帅 不能为空", info.ID);
 				checkOk = false;
 			}
 			if (info.OptionalChiefs.Count != info.OptionalChiefs.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 可选主帅 存在重复的id", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 可选主帅 存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.OptionalChiefs.ForEach((int num) =>
 			{
 				if (GetConfigDataCharacterInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 可选主帅项:{1} 在角色信息配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 可选主帅项:{1} 在角色信息配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.MaxSelectFaBaoCount <= 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 最大选择法宝个数 必须大于0", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 最大选择法宝个数 必须大于0", info.ID);
 				checkOk = false;
 			}
 			if (GetConfigDataFaBaoRuleInfo(info.FaBaoRuleId) == null)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 法宝规则Id:{1} 在法宝规则配置中没有找到", info.ID, info.FaBaoRuleId);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/入口信息 ID:{0} 法宝规则Id:{1} 在法宝规则配置中没有找到", info.ID, info.FaBaoRuleId);
 				checkOk = false;
 			}
 		}
@@ -156769,32 +156769,32 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFengShenPracticeNodeInfo value = item.Value;
 			if (GetConfigDataCharacterInfo(value.ChiefId) == null)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 所属主帅:{1} 在角色信息配置中没有找到", value.ID, value.ChiefId);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 所属主帅:{1} 在角色信息配置中没有找到", value.ID, value.ChiefId);
 				flag = false;
 			}
 			if (value.UnlockAffixType == AffixType.AffixType_Buff)
 			{
 				if (GetConfigDataBattleAssistInfo(value.Param) == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 词缀参数:{1} 在战阵配置中没有找到", value.ID, value.Param);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 词缀参数:{1} 在战阵配置中没有找到", value.ID, value.Param);
 					flag = false;
 				}
 			}
 			else if (value.UnlockAffixType == AffixType.AffixType_EventTrigger && GetConfigDataBattleEventTriggerInfo(value.Param) == null)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 词缀参数:{1} 在战斗事件触发器配置中没有找到", value.ID, value.Param);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 词缀参数:{1} 在战斗事件触发器配置中没有找到", value.ID, value.Param);
 				flag = false;
 			}
 			if (value.SpecifyBuff != 0)
 			{
 				if (GetConfigDataActorBufInfo(value.SpecifyBuff) == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 指定Buff:{1} 在角色Buf配置中没有找到", value.ID, value.SpecifyBuff);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 指定Buff:{1} 在角色Buf配置中没有找到", value.ID, value.SpecifyBuff);
 					flag = false;
 				}
 				if (GetConfigDataCharacterInfo(value.SpecifyCharId) == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 指定英灵:{1} 在角色信息配置中没有找到", value.ID, value.SpecifyCharId);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/修行节点信息 ID:{0} 指定英灵:{1} 在角色信息配置中没有找到", value.ID, value.SpecifyCharId);
 					flag = false;
 				}
 			}
@@ -156811,43 +156811,43 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = GetConfigDataFengShenRoundInfo(info.RoundId);
 			if (configDataFengShenRoundInfo == null)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 周目Id:{1} 在周目信息配置中没有找到", info.ID, info.RoundId);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 周目Id:{1} 在周目信息配置中没有找到", info.ID, info.RoundId);
 				checkOk = false;
 			}
 			if (info.LoopBattleScenes.Count == 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景 不能为空", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景 不能为空", info.ID);
 				checkOk = false;
 			}
 			info.LoopBattleScenes.ForEach((int num) =>
 			{
 				if (GetConfigDataBattleSceneInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景项:{1} 在战斗场景信息配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景项:{1} 在战斗场景信息配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.LoopAssistList.Count == 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环副手列表 不能为空", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环副手列表 不能为空", info.ID);
 				checkOk = false;
 			}
 			info.LoopAssistList.ForEach((int num) =>
 			{
 				if (GetConfigDataFengShenAssistListInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环副手列表项:{1} 在副手列表信息配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环副手列表项:{1} 在副手列表信息配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.LoopBattleScenes.Count != info.LoopAssistList.Count)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景 和 循环副手列表 数量必须一致", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景 和 循环副手列表 数量必须一致", info.ID);
 				checkOk = false;
 			}
 			if (configDataFengShenRoundInfo != null && info.LoopBattleScenes.Count != configDataFengShenRoundInfo.MaxLoopCount)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景 的数量必须和 周目最大日程循环次数 一致", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目主帅关联信息 ID:{0} 循环战斗场景 的数量必须和 周目最大日程循环次数 一致", info.ID);
 				checkOk = false;
 			}
 		}
@@ -156866,17 +156866,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (info.InitTeamLevel <= 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始队伍等级 必须大于0", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始队伍等级 必须大于0", info.ID);
 				checkOk = false;
 			}
 			if (info.InitTrainingInstructions.Count == 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令 不能为空", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令 不能为空", info.ID);
 				checkOk = false;
 			}
 			if (info.InitTrainingInstructions.Count != info.InitTrainingInstructions.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令 存在重复的id", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令 存在重复的id", info.ID);
 				checkOk = false;
 			}
 			HashSet<int> property = new HashSet<int>();
@@ -156885,33 +156885,33 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = GetConfigDataFengShenTrainingInstructionInfo(num);
 				if (configDataFengShenTrainingInstructionInfo == null)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令项:{1} 在练兵指令配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令项:{1} 在练兵指令配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 				else if (configDataFengShenTrainingInstructionInfo.PropertyValueList.Count == 0)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令项:{1} 没有提供属性", info.ID, num);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令项:{1} 没有提供属性", info.ID, num);
 					checkOk = false;
 				}
 				else if (configDataFengShenTrainingInstructionInfo.PropertyValueList != null && !property.Add((int)configDataFengShenTrainingInstructionInfo.PropertyValueList.FirstOrDefault().Key))
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令项:{1} 属性类型对应的指令只能存在一个", info.ID, num);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 初始练兵指令项:{1} 属性类型对应的指令只能存在一个", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.LoopInitMorale <= 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 循环初始士气值 必须大于0", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 循环初始士气值 必须大于0", info.ID);
 				checkOk = false;
 			}
 			if (info.DailyAddGold < 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 每日增加金币数 不能小于0", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 每日增加金币数 不能小于0", info.ID);
 				checkOk = false;
 			}
 			if (info.MaxLoopCount <= 0)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 最大日程循环次数 必须大于0", info.ID);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/周目信息 ID:{0} 最大日程循环次数 必须大于0", info.ID);
 				checkOk = false;
 			}
 		}
@@ -156928,14 +156928,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFengShenScheduleInfo value = item.Value;
 			if (GetConfigDataFengShenScheduleInfo(value.NextScheduleId) == null)
 			{
-				DebugUtility._0024Pdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 下一日程Id:{1} 必须设置", value.ID, value.NextScheduleId);
+				DebugUtility._0024rdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 下一日程Id:{1} 必须设置", value.ID, value.NextScheduleId);
 				flag = false;
 			}
 			if (value.IsLoopStart)
 			{
 				if (flag2)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 是否循环开始 有且只能有一个日程设置", value.ID);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 是否循环开始 有且只能有一个日程设置", value.ID);
 					flag = false;
 				}
 				flag2 = true;
@@ -156944,12 +156944,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (flag3)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 是否循环结束 有且只能有一个日程设置", value.ID);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 是否循环结束 有且只能有一个日程设置", value.ID);
 					flag = false;
 				}
 				if (!value.IsBattleSchedule)
 				{
-					DebugUtility._0024Pdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 循环结束日程 必须为战斗日程", value.ID);
+					DebugUtility._0024rdb("F凤鸣岐山.xlsx/日程信息 ID:{0} 循环结束日程 必须为战斗日程", value.ID);
 					flag = false;
 				}
 				flag3 = true;
@@ -156957,12 +156957,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (!flag2)
 		{
-			DebugUtility._0024Pdb("F凤鸣岐山.xlsx/日程信息 是否循环开始 必须有一个日程设置");
+			DebugUtility._0024rdb("F凤鸣岐山.xlsx/日程信息 是否循环开始 必须有一个日程设置");
 			flag = false;
 		}
 		if (!flag3)
 		{
-			DebugUtility._0024Pdb("F凤鸣岐山.xlsx/日程信息 是否循环结束 必须有一个日程设置");
+			DebugUtility._0024rdb("F凤鸣岐山.xlsx/日程信息 是否循环结束 必须有一个日程设置");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -156975,19 +156975,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (!string.IsNullOrEmpty(item.Value.ShowStartTimeStr) && (!DateTime.TryParse(item.Value.ShowStartTimeStr, out var result) || result == DateTime.MinValue))
 			{
-				DebugUtility._0024Pdb($"固定商店{item.Value.ID} ShowStartTimeStr无效的DateTime类型{item.Value.ShowStartTimeStr}");
+				DebugUtility._0024rdb($"固定商店{item.Value.ID} ShowStartTimeStr无效的DateTime类型{item.Value.ShowStartTimeStr}");
 				flag = false;
 			}
 			if (!string.IsNullOrEmpty(item.Value.ShowEndTimeStr) && (!DateTime.TryParse(item.Value.ShowEndTimeStr, out var result2) || result2 == DateTime.MinValue))
 			{
-				DebugUtility._0024Pdb($"固定商店{item.Value.ID} ShowEndTimeStr无效的DateTime类型{item.Value.ShowEndTimeStr}");
+				DebugUtility._0024rdb($"固定商店{item.Value.ID} ShowEndTimeStr无效的DateTime类型{item.Value.ShowEndTimeStr}");
 				flag = false;
 			}
 			ConfigDataFixedStoreItemInfo value = item.Value;
 			ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(value.ItemId);
 			if (configDataItemInfo != null && configDataItemInfo.ItemType != value.ItemType)
 			{
-				DebugUtility._0024Pdb("Store固定商店.xlsx/固定商店物品表 ID:{0} 定义的 ItemType:{1} != Item.xlsx/道具 ID:{2} 定义的 ItemType:{3}", item.Key, value.ItemType, value.ItemId, configDataItemInfo.ItemType);
+				DebugUtility._0024rdb("Store固定商店.xlsx/固定商店物品表 ID:{0} 定义的 ItemType:{1} != Item.xlsx/道具 ID:{2} 定义的 ItemType:{3}", item.Key, value.ItemType, value.ItemId, configDataItemInfo.ItemType);
 				flag = false;
 			}
 		}
@@ -157008,7 +157008,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataCharacterAchievementInfo(achievement) == null)
 				{
-					DebugUtility._0024Pdb($"足迹成就组ID={value.ID} 成就ID={achievement}在成就表中未找到");
+					DebugUtility._0024rdb($"足迹成就组ID={value.ID} 成就ID={achievement}在成就表中未找到");
 					flag = false;
 				}
 			}
@@ -157020,7 +157020,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataFootprintAchievementGroupInfo(achievementGroup) == null)
 				{
-					DebugUtility._0024Pdb($"英雄足迹成就,英雄ID={value2.ID} 足迹成就组ID={achievementGroup}在足迹成就组表中未找到");
+					DebugUtility._0024rdb($"英雄足迹成就,英雄ID={value2.ID} 足迹成就组ID={achievementGroup}在足迹成就组表中未找到");
 					flag = false;
 				}
 			}
@@ -157036,7 +157036,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFreeTenSelectTimesInfo value = item.Value;
 			if ((value.TenSelectTimes > 0 && value.SingleSelectTimes > 0) || (value.TenSelectTimes <= 0 && value.SingleSelectTimes <= 0))
 			{
-				DebugUtility._0024Pdb("FreeTenSelectTimesInfo error. ID={0}, TenSelectTimes={1}, SingleSelectTimes={2}", value.ID, value.TenSelectTimes, value.SingleSelectTimes);
+				DebugUtility._0024rdb("FreeTenSelectTimesInfo error. ID={0}, TenSelectTimes={1}, SingleSelectTimes={2}", value.ID, value.TenSelectTimes, value.SingleSelectTimes);
 				flag = false;
 			}
 		}
@@ -157061,7 +157061,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataGDTribulationCreditRewardInfo value = item.Value;
 			if (value.ResidentCompensation.Count > 0 && value.ResidentCompensation.Count != 3)
 			{
-				DebugUtility._0024Pdb("S神魔劫起.xlsx/积分奖励 ID:{0} ResidentCompensation:{1} 只能配置3个值的数组", value.ID, value.ResidentCompensation.Count);
+				DebugUtility._0024rdb("S神魔劫起.xlsx/积分奖励 ID:{0} ResidentCompensation:{1} 只能配置3个值的数组", value.ID, value.ResidentCompensation.Count);
 				flag = false;
 			}
 		}
@@ -157076,12 +157076,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataGDTribulationEntryInfo value = item.Value;
 			if (GetConfigDataGDTribulationFaBaoSetupInfo(value.FaBaoSetup) == null)
 			{
-				DebugUtility._0024Pdb("S神魔劫起.xlsx/入口信息 ID:{0} FaBaoSetup:{1} 没有配置对应的 S神魔劫起.xlsx/法宝配置信息", value.ID, value.FaBaoSetup);
+				DebugUtility._0024rdb("S神魔劫起.xlsx/入口信息 ID:{0} FaBaoSetup:{1} 没有配置对应的 S神魔劫起.xlsx/法宝配置信息", value.ID, value.FaBaoSetup);
 				flag = false;
 			}
 			if (GetConfigDataGDTribulationSPCharSetupInfo(value.SPCharSetup) == null)
 			{
-				DebugUtility._0024Pdb("S神魔劫起.xlsx/入口信息 ID:{0} SPCharSetup:{1} 没有配置对应的 S神魔劫起.xlsx/SP英灵配置信息", value.ID, value.SPCharSetup);
+				DebugUtility._0024rdb("S神魔劫起.xlsx/入口信息 ID:{0} SPCharSetup:{1} 没有配置对应的 S神魔劫起.xlsx/SP英灵配置信息", value.ID, value.SPCharSetup);
 				flag = false;
 			}
 		}
@@ -157097,7 +157097,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFaBaoInfo configDataFaBaoInfo = GetConfigDataFaBaoInfo(value.ID);
 			if (configDataFaBaoInfo != null && configDataFaBaoInfo.IsDevType())
 			{
-				DebugUtility._0024Pdb("S神魔劫起.xlsx/法宝信息 ID:{0} Type:{1} 不能是养成类型", value.ID, configDataFaBaoInfo.Type);
+				DebugUtility._0024rdb("S神魔劫起.xlsx/法宝信息 ID:{0} Type:{1} 不能是养成类型", value.ID, configDataFaBaoInfo.Type);
 				flag = false;
 			}
 		}
@@ -157114,7 +157114,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataGDTribulationDialogInfo(value.ID) == null)
 				{
-					DebugUtility._0024Pdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/对话关卡信息", value.ID, value.LevelType);
+					DebugUtility._0024rdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/对话关卡信息", value.ID, value.LevelType);
 					flag = false;
 				}
 			}
@@ -157122,7 +157122,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataGDTribulationNormalBattleInfo(value.ID) == null)
 				{
-					DebugUtility._0024Pdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/推图关扩展信息", value.ID, value.LevelType);
+					DebugUtility._0024rdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/推图关扩展信息", value.ID, value.LevelType);
 					flag = false;
 				}
 			}
@@ -157130,18 +157130,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataGDTribulationChallengeBattleInfo(value.ID) == null)
 				{
-					DebugUtility._0024Pdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/挑战关扩展信息", value.ID, value.LevelType);
+					DebugUtility._0024rdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/挑战关扩展信息", value.ID, value.LevelType);
 					flag = false;
 				}
 			}
 			else if (value.LevelType == GDTribulationLevelType.GDTribulationLevelType_BossBattle && GetConfigDataGDTribulationBossBattleInfo(value.ID) == null)
 			{
-				DebugUtility._0024Pdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/终极挑战关扩展信息", value.ID, value.LevelType);
+				DebugUtility._0024rdb("S神魔劫起.xlsx/关卡信息 ID:{0} LevelType:{1} 没有配置对应的 S神魔劫起.xlsx/终极挑战关扩展信息", value.ID, value.LevelType);
 				flag = false;
 			}
 			if (value.ResidentCompensation.Count > 0 && value.ResidentCompensation.Count != 3)
 			{
-				DebugUtility._0024Pdb("S神魔劫起.xlsx/关卡信息 ID:{0} ResidentCompensation:{1} 只能配置3个值的数组", value.ID, value.ResidentCompensation.Count);
+				DebugUtility._0024rdb("S神魔劫起.xlsx/关卡信息 ID:{0} ResidentCompensation:{1} 只能配置3个值的数组", value.ID, value.ResidentCompensation.Count);
 				flag = false;
 			}
 		}
@@ -157156,7 +157156,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataGDTribulationSPCharSetupInfo value = item.Value;
 			if (value.SkillPointUpConsumes.Count < 4)
 			{
-				DebugUtility._0024Pdb("S神魔劫起.xlsx/SP英灵配置信息 ID:{0} SkillPointUpConsumes:{1} < 4", value.ID, value.SkillPointUpConsumes.Count);
+				DebugUtility._0024rdb("S神魔劫起.xlsx/SP英灵配置信息 ID:{0} SkillPointUpConsumes:{1} < 4", value.ID, value.SkillPointUpConsumes.Count);
 				flag = false;
 			}
 		}
@@ -157175,31 +157175,31 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case GiftType.GiftType_MonthCard:
 				if (GetConfigDataMonthCardInfo(item.Value.GiftParams1) == null)
 				{
-					DebugUtility._0024Pdb($"礼包商店{item.Key}未在月卡表中找到月卡{item.Value.GiftParams1}");
+					DebugUtility._0024rdb($"礼包商店{item.Key}未在月卡表中找到月卡{item.Value.GiftParams1}");
 					flag = false;
 				}
 				if (item.Value.GiftParams2 <= 0)
 				{
-					DebugUtility._0024Pdb($"礼包商店{item.Key}月卡无效天数{item.Value.GiftParams2}");
+					DebugUtility._0024rdb($"礼包商店{item.Key}月卡无效天数{item.Value.GiftParams2}");
 					flag = false;
 				}
 				if (item.Value.Group != 0)
 				{
-					DebugUtility._0024Pdb($"礼包商店{item.Key}月卡无Group字段{item.Value.Group}");
+					DebugUtility._0024rdb($"礼包商店{item.Key}月卡无Group字段{item.Value.Group}");
 					flag = false;
 				}
 				break;
 			case GiftType.GiftType_DailyMail:
 				if (GetConfigDataMailInfo(item.Value.GiftParams1) == null)
 				{
-					DebugUtility._0024Pdb($"礼包商店{item.Key}未在邮件表中找到邮件{item.Value.GiftParams1}");
+					DebugUtility._0024rdb($"礼包商店{item.Key}未在邮件表中找到邮件{item.Value.GiftParams1}");
 					flag = false;
 				}
 				break;
 			case GiftType.GiftType_RechargeSign:
 				if (GetConfigDataWeekRechargeSignInfo(item.Value.GiftParams1) == null)
 				{
-					DebugUtility._0024Pdb($"礼包商店{item.Key} 找不到七日付费签到信息 rechargeSign:{item.Value.GiftParams1}");
+					DebugUtility._0024rdb($"礼包商店{item.Key} 找不到七日付费签到信息 rechargeSign:{item.Value.GiftParams1}");
 					flag = false;
 				}
 				break;
@@ -157208,23 +157208,23 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item.Value.Group))
 				{
-					DebugUtility._0024Pdb($"礼包商店{item.Value.ID}重复组礼包{item.Value.Group}");
+					DebugUtility._0024rdb($"礼包商店{item.Value.ID}重复组礼包{item.Value.Group}");
 					flag = false;
 				}
 				if (GetConfigDataGiftStoreItemInfo(item.Value.Group) == null)
 				{
-					DebugUtility._0024Pdb($"礼包商店{item.Value.ID}不存在礼包{item.Value.Group}");
+					DebugUtility._0024rdb($"礼包商店{item.Value.ID}不存在礼包{item.Value.Group}");
 					flag = false;
 				}
 			}
 			if (!string.IsNullOrEmpty(item.Value.ShowStartTime) && !DateTime.TryParse(item.Value.ShowStartTime, out var _))
 			{
-				DebugUtility._0024Pdb($"礼包商店{item.Value.ID} ShowStartTime无效的DateTime类型{item.Value.ShowStartTime}");
+				DebugUtility._0024rdb($"礼包商店{item.Value.ID} ShowStartTime无效的DateTime类型{item.Value.ShowStartTime}");
 				flag = false;
 			}
 			if (!string.IsNullOrEmpty(item.Value.ShowEndTime) && !DateTime.TryParse(item.Value.ShowEndTime, out var _))
 			{
-				DebugUtility._0024Pdb($"礼包商店{item.Value.ID} ShowEndTime无效的DateTime类型{item.Value.ShowEndTime}");
+				DebugUtility._0024rdb($"礼包商店{item.Value.ID} ShowEndTime无效的DateTime类型{item.Value.ShowEndTime}");
 				flag = false;
 			}
 			if (item.Value.StoreItemShowType == StoreItemShowType.StoreItemShowType_BackFlowOfflineDays)
@@ -157232,7 +157232,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				GiftType giftType = item.Value.GiftType;
 				if (giftType != GiftType.GiftType_BackFlow && giftType != GiftType.GiftType_BackFlowCardPool)
 				{
-					DebugUtility._0024Pdb("礼包商店{0}的商品显示类型只能使用在回归礼包类型上", item.Value.ID);
+					DebugUtility._0024rdb("礼包商店{0}的商品显示类型只能使用在回归礼包类型上", item.Value.ID);
 					flag = false;
 				}
 			}
@@ -157241,12 +157241,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (!item2.Value.Choice1.Any())
 			{
-				DebugUtility._0024Pdb($"自选礼包{item2.Value.ID}Choice1为空列表");
+				DebugUtility._0024rdb($"自选礼包{item2.Value.ID}Choice1为空列表");
 				flag = false;
 			}
 			if (!item2.Value.Choice2.Any() && item2.Value.Choice3.Any())
 			{
-				DebugUtility._0024Pdb($"自选礼包{item2.Value.ID}Choice2为空列表时,Choice3不为空列表");
+				DebugUtility._0024rdb($"自选礼包{item2.Value.ID}Choice2为空列表时,Choice3不为空列表");
 				flag = false;
 			}
 		}
@@ -157274,24 +157274,24 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (num != -1 && value.ID != num + 1)
 			{
-				DebugUtility._0024Pdb($"GuildBattleInfo ID is not continuous with ID: {item.Key}");
+				DebugUtility._0024rdb($"GuildBattleInfo ID is not continuous with ID: {item.Key}");
 				flag = false;
 			}
 			num = value.ID;
 			if (value.SSFinishTime < 0)
 			{
-				DebugUtility._0024Pdb($"GuildBattleInfo SSFinishTime is negative with ID: {item.Key}");
+				DebugUtility._0024rdb($"GuildBattleInfo SSFinishTime is negative with ID: {item.Key}");
 				flag = false;
 			}
 			if (!DateTime.TryParse(value.StrStartTime, out var result))
 			{
-				DebugUtility._0024Pdb($"GuildBattleInfo StartTime format error with ID: {item.Key}");
+				DebugUtility._0024rdb($"GuildBattleInfo StartTime format error with ID: {item.Key}");
 				flag = false;
 				continue;
 			}
 			if (dateTime != DateTime.MaxValue && result < dateTime2)
 			{
-				DebugUtility._0024Pdb($"GuildBattleInfo time overlapped with ID: {item.Key}");
+				DebugUtility._0024rdb($"GuildBattleInfo time overlapped with ID: {item.Key}");
 				flag = false;
 			}
 			dateTime = result;
@@ -157302,7 +157302,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (num2 != -1 && (int)value2 != num2 + 1)
 			{
-				DebugUtility._0024Pdb($"GuildBattleGrade is not continuous with grade: {value2}");
+				DebugUtility._0024rdb($"GuildBattleGrade is not continuous with grade: {value2}");
 				flag = false;
 			}
 			num2 = (int)value2;
@@ -157355,13 +157355,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataMissionInfo(mission).MissionType != MissionType.MissionType_GuildConvene)
 				{
-					DebugUtility._0024Pdb("公会集结任务的任务类型配置错误 公会集结:{0} 任务ID:{1}", item.Value.ID, mission);
+					DebugUtility._0024rdb("公会集结任务的任务类型配置错误 公会集结:{0} 任务ID:{1}", item.Value.ID, mission);
 					flag = false;
 				}
 			}
 			if (item.Value.ContributionRewardInfos.Count > 32)
 			{
-				DebugUtility._0024Pdb("公会集结奖励超过32个 公会集结:{0}", item.Value.ID);
+				DebugUtility._0024rdb("公会集结奖励超过32个 公会集结:{0}", item.Value.ID);
 				flag = false;
 			}
 		}
@@ -157372,7 +157372,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		}
 		if (list.Count != list.Distinct().Count())
 		{
-			DebugUtility._0024Pdb("公会集结任务有相同的MissionInfoId");
+			DebugUtility._0024rdb("公会集结任务有相同的MissionInfoId");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -157392,7 +157392,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataGuildMissionGroupInfo(missionGroup) == null)
 				{
-					DebugUtility._0024Pdb($"公会任务ID={value.ID}的任务组ID={missionGroup}在公会任务组列表中未找到");
+					DebugUtility._0024rdb($"公会任务ID={value.ID}的任务组ID={missionGroup}在公会任务组列表中未找到");
 					flag = false;
 				}
 			}
@@ -157404,7 +157404,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataGuildMissionInfo(mission) == null)
 				{
-					DebugUtility._0024Pdb($"公会任务组ID={value2.ID}的任务ID={mission}在任务表中未找到");
+					DebugUtility._0024rdb($"公会任务组ID={value2.ID}的任务ID={mission}在任务表中未找到");
 					flag = false;
 				}
 			}
@@ -157419,7 +157419,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Key >= HeadIconTools.MaxHeadFrameId)
 			{
-				DebugUtility._0024Pdb("玩家头相框.xlsx/玩家头相框 头像id:{0} 不能超过最大上限值{1}", item.Key, HeadIconTools.MaxHeadFrameId);
+				DebugUtility._0024rdb("玩家头相框.xlsx/玩家头相框 头像id:{0} 不能超过最大上限值{1}", item.Key, HeadIconTools.MaxHeadFrameId);
 				flag = false;
 			}
 		}
@@ -157434,35 +157434,35 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataHotSpringGameInfo info = item.Value;
 			if (info.LevelList.Count == 0)
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡列表 不能为空", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡列表 不能为空", info.ID);
 				checkOk = false;
 			}
 			if (info.LevelList.Count != info.LevelList.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡列表 存在重复的id", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡列表 存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.LevelList.ForEach((int num) =>
 			{
 				if (GetConfigDataHotSpringLevelInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡列表项:{1} 在温泉关卡信息配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡列表项:{1} 在温泉关卡信息配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.MaxFeeling <= 0)
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 最大好感度 必须大于0", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 最大好感度 必须大于0", info.ID);
 				checkOk = false;
 			}
 			if (info.LevelScoreLimit <= 0)
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡分数上限 必须大于0", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡分数上限 必须大于0", info.ID);
 				checkOk = false;
 			}
 			if (info.LevelFeelingLimit <= 0)
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡好感度上限 必须大于0", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/游戏信息 ID:{0} 关卡好感度上限 必须大于0", info.ID);
 				checkOk = false;
 			}
 		}
@@ -157481,30 +157481,30 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (info.RandomRoleCount <= 0)
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 随机角色数 必须大于0", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 随机角色数 必须大于0", info.ID);
 				checkOk = false;
 			}
 			if (info.Roles.Count < info.RandomRoleCount)
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 角色 个数必须不小于 随机角色数", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 角色 个数必须不小于 随机角色数", info.ID);
 				checkOk = false;
 			}
 			if (info.Roles.Count != info.Roles.Distinct().Count())
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 角色 存在重复的id", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 角色 存在重复的id", info.ID);
 				checkOk = false;
 			}
 			info.Roles.ForEach((int num) =>
 			{
 				if (GetConfigDataHotSpringRoleInfo(num) == null)
 				{
-					DebugUtility._0024Pdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 角色项:{1} 在温泉角色信息配置中没有找到", info.ID, num);
+					DebugUtility._0024rdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 角色项:{1} 在温泉角色信息配置中没有找到", info.ID, num);
 					checkOk = false;
 				}
 			});
 			if (info.Weights.Count != info.Roles.Count)
 			{
-				DebugUtility._0024Pdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 权重 和 角色 数量必须一致", info.ID);
+				DebugUtility._0024rdb("W温泉小游戏.xlsx/关卡信息 ID:{0} 权重 和 角色 数量必须一致", info.ID);
 				checkOk = false;
 			}
 		}
@@ -157531,7 +157531,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.RefinedTemplateId == 0)
 			{
-				DebugUtility._0024Pdb($"五内内力精进表英灵的精进模板为空 Id:{item.Key}");
+				DebugUtility._0024rdb($"五内内力精进表英灵的精进模板为空 Id:{item.Key}");
 				flag = false;
 			}
 		}
@@ -157541,7 +157541,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item2.Value.EmptySlotList.Contains(fixPropertiesPoint.SlotId))
 				{
-					DebugUtility._0024Pdb($"内力精进模板阶段信息{item2.Key} 置空槽位与固定属性槽位冲突");
+					DebugUtility._0024rdb($"内力精进模板阶段信息{item2.Key} 置空槽位与固定属性槽位冲突");
 				}
 			}
 		}
@@ -157555,7 +157555,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (GetConfigDataInnerPowerInfo(item.Key) == null)
 			{
-				DebugUtility._0024Pdb($"五内表缺少英灵{item.Key}的数据");
+				DebugUtility._0024rdb($"五内表缺少英灵{item.Key}的数据");
 				flag = false;
 			}
 		}
@@ -157579,7 +157579,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				if (!flag2)
 				{
-					DebugUtility._0024Pdb($"InnerPowerLearnNeedItemInfo表缺少英灵:{item2.Key}的{configDataInnerPowerUnitInfo.NeedCharLevel}级所需材料");
+					DebugUtility._0024rdb($"InnerPowerLearnNeedItemInfo表缺少英灵:{item2.Key}的{configDataInnerPowerUnitInfo.NeedCharLevel}级所需材料");
 					flag = false;
 				}
 			}
@@ -157589,13 +157589,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataSkillInfo(skill.Id) == null)
 					{
-						DebugUtility._0024Pdb($"InnerPower Id:{item2.Key} Active SkillId:{skill.Id} not exist");
+						DebugUtility._0024rdb($"InnerPower Id:{item2.Key} Active SkillId:{skill.Id} not exist");
 						flag = false;
 					}
 				}
 				else if (GetConfigDataPassiveSkillInfo(skill.Id) == null)
 				{
-					DebugUtility._0024Pdb($"InnerPower Id:{item2.Key} Passive SkillId:{skill.Id} not exist");
+					DebugUtility._0024rdb($"InnerPower Id:{item2.Key} Passive SkillId:{skill.Id} not exist");
 					flag = false;
 				}
 			}
@@ -157653,12 +157653,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(value.ID);
 			if (configDataItemInfo == null || (configDataItemInfo.ItemType != ItemType.ItemType_Item && configDataItemInfo.ItemType != ItemType.ItemType_Material && configDataItemInfo.ItemType != ItemType.ItemType_Currency))
 			{
-				DebugUtility._0024Pdb("Item.xlsx 限时道具仅支持Item,Material.Currency类型. ItemId: " + configDataItemInfo.ID);
+				DebugUtility._0024rdb("Item.xlsx 限时道具仅支持Item,Material.Currency类型. ItemId: " + configDataItemInfo.ID);
 				flag = false;
 			}
 			if (!DateTime.TryParse(value.OvertimeDate, out var result) || result == DateTime.MinValue)
 			{
-				DebugUtility._0024Pdb("Item.xlsx 限时道具 ItemId:{0}  配置的过期时间错误: {1}", configDataItemInfo.ID, value.OvertimeDate);
+				DebugUtility._0024rdb("Item.xlsx 限时道具 ItemId:{0}  配置的过期时间错误: {1}", configDataItemInfo.ID, value.OvertimeDate);
 				flag = false;
 			}
 		}
@@ -157677,7 +157677,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataBattleAssistInfo(affixId) == null)
 					{
-						DebugUtility._0024Pdb("J九如塔随机.xlsx/词缀信息 ID:{0} AffixType:{1} 指向的战阵(BattleAssistInfo) AffixIds:{2} 不存在", value.ID, value.AffixType, affixId);
+						DebugUtility._0024rdb("J九如塔随机.xlsx/词缀信息 ID:{0} AffixType:{1} 指向的战阵(BattleAssistInfo) AffixIds:{2} 不存在", value.ID, value.AffixType, affixId);
 						flag = false;
 					}
 				}
@@ -157692,7 +157692,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataBattleEventTriggerInfo(affixId2) == null)
 					{
-						DebugUtility._0024Pdb("J九如塔随机.xlsx/词缀信息 ID:{0} AffixType:{1} 指向的触发器(BattleEventTriggerInfo) AffixIds:{2} 不存在", value.ID, value.AffixType, affixId2);
+						DebugUtility._0024rdb("J九如塔随机.xlsx/词缀信息 ID:{0} AffixType:{1} 指向的触发器(BattleEventTriggerInfo) AffixIds:{2} 不存在", value.ID, value.AffixType, affixId2);
 						flag = false;
 					}
 				}
@@ -157721,14 +157721,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			value3.Sort((ConfigDataJiuRuProLevelInfo configDataJiuRuProLevelInfo, ConfigDataJiuRuProLevelInfo configDataJiuRuProLevelInfo2) => configDataJiuRuProLevelInfo.LevelNum - configDataJiuRuProLevelInfo2.LevelNum);
 			if (value3.Count == 0)
 			{
-				DebugUtility._0024Pdb("J九如塔随机.xlsx/关卡 GroupId:{0} 定义的关卡数 == 0", item2.Key);
+				DebugUtility._0024rdb("J九如塔随机.xlsx/关卡 GroupId:{0} 定义的关卡数 == 0", item2.Key);
 				flag = false;
 				break;
 			}
 			int levelNum = value3.get_Item(0).LevelNum;
 			if (value3.get_Item(value3.Count - 1).LevelNum - levelNum + 1 != value3.Count)
 			{
-				DebugUtility._0024Pdb("J九如塔随机.xlsx/关卡 GroupId:{0} 定义的关卡层级和数量不一致", item2.Key);
+				DebugUtility._0024rdb("J九如塔随机.xlsx/关卡 GroupId:{0} 定义的关卡层级和数量不一致", item2.Key);
 				flag = false;
 				break;
 			}
@@ -157746,7 +157746,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (startTime <= 0 || startTime > 7)
 				{
-					DebugUtility._0024Pdb($"JiuruTowerInfo StartTimeList invalid : {item.Key}");
+					DebugUtility._0024rdb($"JiuruTowerInfo StartTimeList invalid : {item.Key}");
 					flag = false;
 				}
 			}
@@ -157754,7 +157754,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataJiuruTowerLevelInfo(level).TowerType != value.TowerType)
 				{
-					DebugUtility._0024Pdb($"JiuruTowerLevelInfo TowerType not match : {item.Key}");
+					DebugUtility._0024rdb($"JiuruTowerLevelInfo TowerType not match : {item.Key}");
 					flag = false;
 				}
 			}
@@ -157771,12 +157771,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (configDataMissionInfo == null)
 			{
 				flag = false;
-				DebugUtility._0024Pdb($"[常量表：DailyMissionList] Mission Table don't Find config DailyMissionId={item}");
+				DebugUtility._0024rdb($"[常量表：DailyMissionList] Mission Table don't Find config DailyMissionId={item}");
 			}
 			else if (configDataMissionInfo.MissionType != MissionType.MissionType_DailyMission)
 			{
 				flag = false;
-				DebugUtility._0024Pdb($"[常量表：DailyMissionList] DailyMissionList Mission is not DailyMissionType, MissionId={item} MissionType={configDataMissionInfo.MissionType}");
+				DebugUtility._0024rdb($"[常量表：DailyMissionList] DailyMissionList Mission is not DailyMissionType, MissionId={item} MissionType={configDataMissionInfo.MissionType}");
 			}
 		}
 		foreach (KeyValuePair<int, ConfigDataMissionInfo> item2 in GetAllConfigDataMissionInfo())
@@ -157789,12 +157789,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (configDataMissionLevelRewardInfo == null)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("任务等级奖励 任务ID={0} 关联ID={1} 未找到", value.ID, value.LevelReward);
+					DebugUtility._0024rdb("任务等级奖励 任务ID={0} 关联ID={1} 未找到", value.ID, value.LevelReward);
 				}
 				else if (configDataMissionLevelRewardInfo.Level.Count < 2 || configDataMissionLevelRewardInfo.DropReward.Count < 2 || configDataMissionLevelRewardInfo.Level.Count != configDataMissionLevelRewardInfo.DropReward.Count)
 				{
 					flag = false;
-					DebugUtility._0024Pdb("任务等级奖励配置错误 任务ID={0} 关联ID={1}", value.ID, value.LevelReward);
+					DebugUtility._0024rdb("任务等级奖励配置错误 任务ID={0} 关联ID={1}", value.ID, value.LevelReward);
 				}
 			}
 			foreach (MissionCompleteCondInfo completeCond in value.CompleteCondList)
@@ -157802,38 +157802,38 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (!PreCheckConfigDataMissionCompletedCondInfo(completeCond))
 				{
 					flag = false;
-					DebugUtility._0024Pdb("任务完成条件配置错误 任务ID={0} 完成条件枚举CondType={1} P1={2} P2={3} P3={4}", value.ID, completeCond.CondType, completeCond.P1, completeCond.P2, completeCond.P3);
+					DebugUtility._0024rdb("任务完成条件配置错误 任务ID={0} 完成条件枚举CondType={1} P1={2} P2={3} P3={4}", value.ID, completeCond.CondType, completeCond.P1, completeCond.P2, completeCond.P3);
 				}
 			}
 			DateTime result = DateTime.MinValue;
 			if (!string.IsNullOrEmpty(value.StartTimeStr) && !DateTime.TryParse(value.StartTimeStr, out result))
 			{
 				flag = false;
-				DebugUtility._0024Pdb("任务开始时间配置错误 任务ID={0} StartTimeStr={1}", value.ID, value.StartTimeStr);
+				DebugUtility._0024rdb("任务开始时间配置错误 任务ID={0} StartTimeStr={1}", value.ID, value.StartTimeStr);
 			}
 			DateTime result2 = DateTime.MaxValue;
 			if (!string.IsNullOrEmpty(value.EndTimeStr) && !DateTime.TryParse(value.EndTimeStr, out result2))
 			{
 				flag = false;
-				DebugUtility._0024Pdb("任务结束时间配置错误 任务ID={0} EndTimeStr={1}", value.ID, value.EndTimeStr);
+				DebugUtility._0024rdb("任务结束时间配置错误 任务ID={0} EndTimeStr={1}", value.ID, value.EndTimeStr);
 			}
 			if (result2 <= result)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("任务开始结束时间配置错误 任务ID={0} StartTimeStr={1} EndTimeStr={2}", value.ID, value.StartTimeStr, value.EndTimeStr);
+				DebugUtility._0024rdb("任务开始结束时间配置错误 任务ID={0} StartTimeStr={1} EndTimeStr={2}", value.ID, value.StartTimeStr, value.EndTimeStr);
 			}
 			foreach (MissionAcceptCondInfo acceptCond in value.AcceptCondList)
 			{
 				if (!PreCheckConfigDataMissionAcceptCondInfo(acceptCond))
 				{
 					flag = false;
-					DebugUtility._0024Pdb("任务接受条件配置错误 任务ID={0} 接受条件枚举CondType={1} P1={2} P2={3} P3={4}", value.ID, acceptCond.CondType, acceptCond.P1, acceptCond.P2, acceptCond.P3);
+					DebugUtility._0024rdb("任务接受条件配置错误 任务ID={0} 接受条件枚举CondType={1} P1={2} P2={3} P3={4}", value.ID, acceptCond.CondType, acceptCond.P1, acceptCond.P2, acceptCond.P3);
 				}
 			}
 			if (value.MissionType == MissionType.MissionType_ArenaCopreation && value.IsActivate != 0)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("幻境赛季协同任务不能配置为激活任务 任务ID={0} IsActivate={1}", value.ID, value.IsActivate);
+				DebugUtility._0024rdb("幻境赛季协同任务不能配置为激活任务 任务ID={0} IsActivate={1}", value.ID, value.IsActivate);
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -157864,13 +157864,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataNameplateInfo value = item.Value;
 			if (!string.IsNullOrEmpty(value.StartTime) && !DateTime.TryParse(value.StartTime, out var _))
 			{
-				DebugUtility._0024Pdb($"ConfigDataNameplateInfo Season StartTime Or FinishTime Format Error With Id : {item.Key}");
+				DebugUtility._0024rdb($"ConfigDataNameplateInfo Season StartTime Or FinishTime Format Error With Id : {item.Key}");
 				flag = false;
 				break;
 			}
 			if (!string.IsNullOrEmpty(value.EndTime) && !DateTime.TryParse(value.EndTime, out var _))
 			{
-				DebugUtility._0024Pdb($"ConfigDataNameplateInfo Season StartTime Or FinishTime Format Error With Id : {item.Key}");
+				DebugUtility._0024rdb($"ConfigDataNameplateInfo Season StartTime Or FinishTime Format Error With Id : {item.Key}");
 				flag = false;
 				break;
 			}
@@ -157888,7 +157888,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item2))
 				{
-					DebugUtility._0024Pdb("PreCheckConfigDataNoviceLevelMissionInfo Level:{0} MissionId:{1} is duplicate.", item.Key, item2);
+					DebugUtility._0024rdb("PreCheckConfigDataNoviceLevelMissionInfo Level:{0} MissionId:{1} is duplicate.", item.Key, item2);
 					flag = false;
 				}
 			}
@@ -157908,7 +157908,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!value.OperationalActivityParms.Any())
 				{
-					DebugUtility._0024Pdb("OperationalActivityInfo: OmenCardPool ConfInfo Not Found cardPoolConfId");
+					DebugUtility._0024rdb("OperationalActivityInfo: OmenCardPool ConfInfo Not Found cardPoolConfId");
 					flag = false;
 					break;
 				}
@@ -157916,12 +157916,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCardPoolInfo configDataCardPoolInfo = GetConfigDataCardPoolInfo(p11);
 				if (configDataCardPoolInfo == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo: OmenCardPool ConfInfo Not Found cardPoolConfId : {p11}");
+					DebugUtility._0024rdb($"OperationalActivityInfo: OmenCardPool ConfInfo Not Found cardPoolConfId : {p11}");
 					flag = false;
 				}
 				else if (configDataCardPoolInfo.PoolType != CardPoolType.CardPoolType_Omen)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo: OmenCardPool PoolType invalid : {configDataCardPoolInfo.PoolType}");
+					DebugUtility._0024rdb($"OperationalActivityInfo: OmenCardPool PoolType invalid : {configDataCardPoolInfo.PoolType}");
 					flag = false;
 				}
 				break;
@@ -157930,7 +157930,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!value.OperationalActivityParms.Any())
 				{
-					DebugUtility._0024Pdb("OperationalActivityInfo: EnchantmentScrollSelectActivity ConfInfo Not Found ScrollSelectConfId");
+					DebugUtility._0024rdb("OperationalActivityInfo: EnchantmentScrollSelectActivity ConfInfo Not Found ScrollSelectConfId");
 					flag = false;
 					break;
 				}
@@ -157938,7 +157938,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataEnchantmentScrollSelectInfo configDataEnchantmentScrollSelectInfo = GetConfigDataEnchantmentScrollSelectInfo(p16);
 				if (configDataEnchantmentScrollSelectInfo == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo: EnchantmentScrollSelectActivity ConfInfo Not Found ScrollSelectConfId : {p16}");
+					DebugUtility._0024rdb($"OperationalActivityInfo: EnchantmentScrollSelectActivity ConfInfo Not Found ScrollSelectConfId : {p16}");
 					flag = false;
 				}
 				break;
@@ -157947,7 +157947,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!value.OperationalActivityParms.Any())
 				{
-					DebugUtility._0024Pdb("OperationalActivityInfo: GuildConveneActivity ConfInfo Not Found GuildConveneConfId");
+					DebugUtility._0024rdb("OperationalActivityInfo: GuildConveneActivity ConfInfo Not Found GuildConveneConfId");
 					flag = false;
 					break;
 				}
@@ -157955,7 +157955,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataGuildConveneInfo configDataGuildConveneInfo = GetConfigDataGuildConveneInfo(p8);
 				if (configDataGuildConveneInfo == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo: GuildConveneActivity ConfInfo Not Found GuildConveneConfId : {p8}");
+					DebugUtility._0024rdb($"OperationalActivityInfo: GuildConveneActivity ConfInfo Not Found GuildConveneConfId : {p8}");
 					flag = false;
 				}
 				break;
@@ -157964,7 +157964,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb("OperationalActivityInfo: XianJianActivity ConfInfo Not Found WorldMapInfo");
+					DebugUtility._0024rdb("OperationalActivityInfo: XianJianActivity ConfInfo Not Found WorldMapInfo");
 					flag = false;
 					break;
 				}
@@ -157972,7 +157972,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataWorldMapInfo configDataWorldMapInfo = GetConfigDataWorldMapInfo(p2);
 				if (configDataWorldMapInfo == null)
 				{
-					DebugUtility._0024Pdb(string.Format("OperationalActivityInfo: {1}: XianJianActivity ConfInfo Not Found WorldMapInfo : {0}", p2, value.ID));
+					DebugUtility._0024rdb(string.Format("OperationalActivityInfo: {1}: XianJianActivity ConfInfo Not Found WorldMapInfo : {0}", p2, value.ID));
 					flag = false;
 				}
 				break;
@@ -157981,14 +157981,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p9 = value.OperationalActivityParms.get_Item(0).P1;
 				if (GetConfigDataBuddhaCityInfo(p9) == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} BuddhaCityInfo.ID:{p9} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} BuddhaCityInfo.ID:{p9} not found");
 					flag = false;
 				}
 				break;
@@ -157997,14 +157997,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p13 = value.OperationalActivityParms.get_Item(0).P1;
 				if (GetConfigDataYunShanEntryInfo(p13) == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} YunShan.ID:{p13} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} YunShan.ID:{p13} not found");
 					flag = false;
 				}
 				break;
@@ -158012,7 +158012,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case OperationalActivityType.OperationalActivityType_RechargeSign:
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
@@ -158022,13 +158022,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					{
 						if (GetConfigDataGiftStoreItemInfo(operationalActivityParm.P1) == null)
 						{
-							DebugUtility._0024Pdb($"Activity:{value.ID} GiftStoreItemInfo:{operationalActivityParm.P1} not found.");
+							DebugUtility._0024rdb($"Activity:{value.ID} GiftStoreItemInfo:{operationalActivityParm.P1} not found.");
 							flag = false;
 						}
 					}
 					else
 					{
-						DebugUtility._0024Pdb($"Activity:{value.ID} P2:StoreType:{operationalActivityParm.P2} not support.");
+						DebugUtility._0024rdb($"Activity:{value.ID} P2:StoreType:{operationalActivityParm.P2} not support.");
 						flag = false;
 					}
 				}
@@ -158037,12 +158037,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 				}
 				if (value.OperationalActivityParms.Count != value.Reward.Count)
 				{
-					DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms 配置的数量 和 Reward的数量不一致");
+					DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms 配置的数量 和 Reward的数量不一致");
 					flag = false;
 				}
 				if (value.OperationalActivityParms.Count <= 0 || value.OperationalActivityParms.Count != value.Reward.Count)
@@ -158058,7 +158058,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 						ConfigDataRechargeRebatesMultiRewardsInfo configDataRechargeRebatesMultiRewardsInfo = GetConfigDataRechargeRebatesMultiRewardsInfo(num2);
 						if (configDataRechargeRebatesMultiRewardsInfo == null || configDataRechargeRebatesMultiRewardsInfo.MultiRewards.Count == 0)
 						{
-							DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms index:{num} P2==1 dropId:{num2} 对应的 RechargeRebatesMultiRewardsInfo 配置错误");
+							DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms index:{num} P2==1 dropId:{num2} 对应的 RechargeRebatesMultiRewardsInfo 配置错误");
 							flag = false;
 						}
 					}
@@ -158072,7 +158072,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					int p5 = operationalActivityParm3.P1;
 					if (GetConfigDataGiftStoreItemInfo(p5) == null)
 					{
-						DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms for LinearGift gift not found {p5}");
+						DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms for LinearGift gift not found {p5}");
 						flag = false;
 					}
 				}
@@ -158081,7 +158081,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
@@ -158089,7 +158089,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataXianJianGameInfo configDataXianJianGameInfo = GetConfigDataXianJianGameInfo(p15);
 				if (configDataXianJianGameInfo == null)
 				{
-					DebugUtility._0024Pdb($"ShilipoGameActivity ConfInfo Not Found XianjianGameInfoId : {p15}");
+					DebugUtility._0024rdb($"ShilipoGameActivity ConfInfo Not Found XianjianGameInfoId : {p15}");
 					flag = false;
 				}
 				break;
@@ -158098,14 +158098,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p7 = value.OperationalActivityParms.get_Item(0).P1;
 				if (GetConfigDataFengShenEntryInfo(p7) == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} FengShenEntryInfo.ID:{p7} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} FengShenEntryInfo.ID:{p7} not found");
 					flag = false;
 				}
 				break;
@@ -158114,14 +158114,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p4 = value.OperationalActivityParms.get_Item(0).P2;
 				if (GetConfigDataSpringFestivalInfo(p4) == null && p4 != 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p4} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p4} not found");
 					flag = false;
 				}
 				break;
@@ -158130,14 +158130,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p12 = value.OperationalActivityParms.get_Item(0).P2;
 				if (GetConfigDataSpringFestivalInfo(p12) == null && p12 != 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p12} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p12} not found");
 					flag = false;
 				}
 				break;
@@ -158146,14 +158146,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p6 = value.OperationalActivityParms.get_Item(0).P2;
 				if (GetConfigDataSpringFestivalInfo(p6) == null && p6 != 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p6} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p6} not found");
 					flag = false;
 				}
 				break;
@@ -158162,14 +158162,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p3 = value.OperationalActivityParms.get_Item(0).P2;
 				if (GetConfigDataSpringFestivalInfo(p3) == null && p3 != 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p3} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} SpringFestivalInfo.ID:{p3} not found");
 					flag = false;
 				}
 				break;
@@ -158178,14 +158178,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p14 = value.OperationalActivityParms.get_Item(0).P1;
 				if (GetConfigDataAccumulateSelectCardActivityInfo(p14) == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} AccumulateSelectCardActivityInfo.ID:{p14} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} AccumulateSelectCardActivityInfo.ID:{p14} not found");
 					flag = false;
 				}
 				break;
@@ -158194,14 +158194,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
 				int p10 = value.OperationalActivityParms.get_Item(0).P1;
 				if (GetConfigDataHotSpringGameInfo(p10) == null)
 				{
-					DebugUtility._0024Pdb($"OperationalActivityInfo.ID:{value.ID} HotSpringGameInfo.ID:{p10} not found");
+					DebugUtility._0024rdb($"OperationalActivityInfo.ID:{value.ID} HotSpringGameInfo.ID:{p10} not found");
 					flag = false;
 				}
 				break;
@@ -158211,17 +158211,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter:
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 				}
 				if (value.OperationalActivityParms.Count != value.Reward.Count)
 				{
-					DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms 配置的数量 和 Reward的数量不一致");
+					DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms 配置的数量 和 Reward的数量不一致");
 					flag = false;
 				}
 				if (GetConfigDataAchievementActivityExtInfo(value.ID) == null)
 				{
-					DebugUtility._0024Pdb($"Activity:{value.ID} 没有配置关联的 运营活动.xlsx/成就奖励活动配置 ");
+					DebugUtility._0024rdb($"Activity:{value.ID} 没有配置关联的 运营活动.xlsx/成就奖励活动配置 ");
 					flag = false;
 				}
 				break;
@@ -158229,7 +158229,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.OperationalActivityParms.Count == 0)
 				{
-					DebugUtility._0024Pdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
+					DebugUtility._0024rdb($"Activity:{value.ID} OperationalActivityParms count must bigger than 0");
 					flag = false;
 					break;
 				}
@@ -158237,12 +158237,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(p);
 				if (configDataItemInfo == null)
 				{
-					DebugUtility._0024Pdb(string.Format("Activity:{0} OperationalActivityParms[0].P1 没有找到对应的 ItemInfo", value.ID, p));
+					DebugUtility._0024rdb(string.Format("Activity:{0} OperationalActivityParms[0].P1 没有找到对应的 ItemInfo", value.ID, p));
 					flag = false;
 				}
 				else if (configDataItemInfo.ItemType != ItemType.ItemType_CharacterSkin)
 				{
-					DebugUtility._0024Pdb(string.Format("Activity:{0} OperationalActivityParms[0].P1 对应的 ItemInfo 不是 ItemType_CharacterSkin", value.ID, p));
+					DebugUtility._0024rdb(string.Format("Activity:{0} OperationalActivityParms[0].P1 对应的 ItemInfo 不是 ItemType_CharacterSkin", value.ID, p));
 					flag = false;
 				}
 				break;
@@ -158274,7 +158274,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int currentSkin = value.CurrentSkin;
 			if (currentSkin > 0 && configDataCharacterBaseInfo.DefaultShowId != currentSkin && !configDataCharacterBaseInfo.Skins.Contains(currentSkin))
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skinId:{1} 非法", value.ID, currentSkin);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} skinId:{1} 非法", value.ID, currentSkin);
 				flag = false;
 			}
 			ConfigDataInnerPowerInfo configDataInnerPowerInfo = GetConfigDataInnerPowerInfo(value.ID);
@@ -158297,18 +158297,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = GetConfigDataEnchantmentScrollInfo(equip.ItemId);
 				if (configDataEnchantmentScrollInfo.Equip != equip.Type)
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} EnchantmentScrollInfo:{1} 部位错误", value.ID, equip.ItemId);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} EnchantmentScrollInfo:{1} 部位错误", value.ID, equip.ItemId);
 					flag = false;
 				}
 				if (configDataEnchantmentScrollInfo.Careers.Count > 0 && !configDataEnchantmentScrollInfo.Careers.Contains(configDataCharacterInfo.Career))
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} EnchantmentScrollInfo:{1} 职业错误", value.ID, equip.ItemId);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} EnchantmentScrollInfo:{1} 职业错误", value.ID, equip.ItemId);
 					flag = false;
 				}
 			}
 			if (value.WeaponSoulItemList.Count != 0 && value.WeaponSoulItemList.Count != 3)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} WeaponSoulItemList 数量必须是0或者3", value.ID);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} WeaponSoulItemList 数量必须是0或者3", value.ID);
 				flag = false;
 			}
 			else if (value.WeaponSoulItemList.Count != 0)
@@ -158338,7 +158338,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = GetConfigDataCharacterStargazingInfo(value.ID);
 			if (!configDataCharacterStargazingInfo.StepKey.Equal(list, _1: false))
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} StargazingStepInfoList 和 列星.xlsx/占星 StepKey不匹配", value.ID);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} StargazingStepInfoList 和 列星.xlsx/占星 StepKey不匹配", value.ID);
 				flag = false;
 			}
 			bool flag2 = false;
@@ -158357,18 +158357,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!configDataCharacterStargazingInfo.StarStepKey.Equal(list, _1: false))
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} BigStarStepInfoList 和 列星.xlsx/占星 StarStepKey不匹配", value.ID);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} BigStarStepInfoList 和 列星.xlsx/占星 StarStepKey不匹配", value.ID);
 				flag = false;
 			}
 			if (value.SelectBigStarStepId != 0 && !flag2)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} SelectBigStarStepId:{1} 无效", value.ID, value.SelectBigStarStepId);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} SelectBigStarStepId:{1} 无效", value.ID, value.SelectBigStarStepId);
 				flag = false;
 			}
 			ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = GetConfigDataCharacterWeaponInfo(configDataCharacterBaseInfo.WeaponId);
 			if (configDataCharacterWeaponInfo == null)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} WeaponId:{1} 无效", value.ID, configDataCharacterBaseInfo.WeaponId);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} WeaponId:{1} 无效", value.ID, configDataCharacterBaseInfo.WeaponId);
 				flag = false;
 			}
 			else
@@ -158390,7 +158390,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				if (configDataDivineWeaponInfo == null)
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 神兵 无效", value.ID);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 神兵 无效", value.ID);
 					flag = false;
 					continue;
 				}
@@ -158406,7 +158406,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (!list2.Contains(starCrystalInfo.SlotId))
 					{
-						DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} StarCrystalInfoList:{1} 无效", value.ID, starCrystalInfo.SlotId);
+						DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} StarCrystalInfoList:{1} 无效", value.ID, starCrystalInfo.SlotId);
 						flag = false;
 					}
 					ConfigDataStarCrystalInfo configDataStarCrystalInfo = GetConfigDataStarCrystalInfo(starCrystalInfo.CrystalId);
@@ -158421,7 +158421,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (!list2.Contains(divineWeaponInfo.UnitId))
 					{
-						DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} DivineWeaponInfoList:{1} 无效", value.ID, divineWeaponInfo.UnitId);
+						DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} DivineWeaponInfoList:{1} 无效", value.ID, divineWeaponInfo.UnitId);
 						flag = false;
 					}
 					if (GetConfigDataDivineWeaponEnhanceUnitInfo(divineWeaponInfo.UnitId).UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_SkillUnit)
@@ -158429,14 +158429,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 						flag3 = true;
 						if (divineWeaponInfo.Level != divineWeaponSkillLevelByCrystal)
 						{
-							DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 神兵技能:{1} 配置值:{2} 计算值:{3}", value.ID, divineWeaponInfo.UnitId, divineWeaponInfo.Level, divineWeaponSkillLevelByCrystal);
+							DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 神兵技能:{1} 配置值:{2} 计算值:{3}", value.ID, divineWeaponInfo.UnitId, divineWeaponInfo.Level, divineWeaponSkillLevelByCrystal);
 							flag = false;
 						}
 					}
 				}
 				if (divineWeaponSkillLevelByCrystal > 0 && !flag3)
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 没有配置神兵化臻单元, 计算神兵技能等级:{1}", value.ID, divineWeaponSkillLevelByCrystal);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/新英雄池选取配置 ID:{0} 没有配置神兵化臻单元, 计算神兵技能等级:{1}", value.ID, divineWeaponSkillLevelByCrystal);
 					flag = false;
 				}
 			}
@@ -158453,19 +158453,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterInfo configDataCharacterInfo = GetConfigDataCharacterInfo(value.ID);
 			if (configDataCharacterInfo.ActorSign != ActorSign.ActorSign_God && configDataCharacterInfo.ActorSign != ActorSign.ActorSign_Demon)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 不是神魔属性", value.ID);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 不是神魔属性", value.ID);
 				flag = false;
 			}
 			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = GetConfigDataCharacterBaseGodDemonInfo((int)configDataCharacterInfo.ActorSign);
 			if (configDataCharacterBaseGodDemonInfo == null)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 没有神魔英雄信息扩展表", value.ID);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 没有神魔英雄信息扩展表", value.ID);
 				flag = false;
 				continue;
 			}
 			if (value.AttackLinkSlotList.Count > configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds.Count)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 进攻插卡数量错误", value.ID);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 进攻插卡数量错误", value.ID);
 				flag = false;
 			}
 			ActorSign actorSign = ActorSign.ActorSign_None;
@@ -158474,7 +158474,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCharacterInfo configDataCharacterInfo2 = GetConfigDataCharacterInfo(attackLinkSlot.CharId);
 				if (!configDataCharacterBaseGodDemonInfo.AttackSign.Contains(configDataCharacterInfo2.ActorSign))
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}进攻插卡属性错误", value.ID, attackLinkSlot.CharId);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}进攻插卡属性错误", value.ID, attackLinkSlot.CharId);
 					flag = false;
 				}
 				else if (actorSign == ActorSign.ActorSign_None)
@@ -158483,13 +158483,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				else if (actorSign != configDataCharacterInfo2.ActorSign)
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}进攻属性不匹配", value.ID, attackLinkSlot.CharId);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}进攻属性不匹配", value.ID, attackLinkSlot.CharId);
 					flag = false;
 				}
 			}
 			if (value.DefendLinkSlotList.Count > configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds.Count)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 防守插卡数量错误", value.ID);
+				DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} 防守插卡数量错误", value.ID);
 				flag = false;
 			}
 			ActorSign actorSign2 = ActorSign.ActorSign_None;
@@ -158498,7 +158498,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCharacterInfo configDataCharacterInfo3 = GetConfigDataCharacterInfo(defendLinkSlot.CharId);
 				if (!configDataCharacterBaseGodDemonInfo.DefendSign.Contains(configDataCharacterInfo3.ActorSign))
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}防守插卡属性错误", value.ID, defendLinkSlot.CharId);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}防守插卡属性错误", value.ID, defendLinkSlot.CharId);
 					flag = false;
 				}
 				else if (actorSign2 == ActorSign.ActorSign_None)
@@ -158507,7 +158507,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				else if (actorSign2 != configDataCharacterInfo3.ActorSign)
 				{
-					DebugUtility._0024Pdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}防守属性不匹配", value.ID, defendLinkSlot.CharId);
+					DebugUtility._0024rdb("D巅峰竞技场佣兵.xlsx/佣兵神魔英雄配置 ID:{0} {1}防守属性不匹配", value.ID, defendLinkSlot.CharId);
 					flag = false;
 				}
 			}
@@ -158525,30 +158525,30 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataPeakArenaSeasonInfo value = item.Value;
 			if (!DateTime.TryParse(value.SeasonStartTime, out var result) || !DateTime.TryParse(value.SeasonFinishTime, out var result2))
 			{
-				DebugUtility._0024Pdb($"PeakArenaSeasonInfo Season StartTime Or FinishTime Format Error With SeasonId : {item.Key}");
+				DebugUtility._0024rdb($"PeakArenaSeasonInfo Season StartTime Or FinishTime Format Error With SeasonId : {item.Key}");
 				flag = false;
 				break;
 			}
 			if (dateTime > result || result >= result2)
 			{
-				DebugUtility._0024Pdb($"PeakArenaSeasonInfo Season StartTime Or FinishTime Error With SeasonId : {item.Key}");
+				DebugUtility._0024rdb($"PeakArenaSeasonInfo Season StartTime Or FinishTime Error With SeasonId : {item.Key}");
 				flag = false;
 			}
 			if (!TimeSpan.TryParse(value.MatchStartTime, out var result3))
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} MatchStartTime : {1} format error.", item.Key, value.MatchStartTime);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} MatchStartTime : {1} format error.", item.Key, value.MatchStartTime);
 				flag = false;
 				break;
 			}
 			if (!TimeSpan.TryParse(value.MatchFinishTime, out var result4))
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} MatchFinishTime : {1} format error.", item.Key, value.MatchFinishTime);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} MatchFinishTime : {1} format error.", item.Key, value.MatchFinishTime);
 				flag = false;
 				break;
 			}
 			if (result4 < result3)
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} MatchFinishTime : {1} < MatchStartTime: {2}.", item.Key, value.MatchFinishTime, value.MatchStartTime);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} MatchFinishTime : {1} < MatchStartTime: {2}.", item.Key, value.MatchFinishTime, value.MatchStartTime);
 				flag = false;
 				break;
 			}
@@ -158559,38 +158559,38 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataItemTimeLimitInfo configDataItemTimeLimitInfo = GetConfigDataItemTimeLimitInfo(skinUnlockItemId);
 				if (configDataItemTimeLimitInfo == null)
 				{
-					DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} SkinUnlockItemId : {1} 在 Item.xlsx/道具时限道具 找不到", item.Key, skinUnlockItemId);
+					DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} SkinUnlockItemId : {1} 在 Item.xlsx/道具时限道具 找不到", item.Key, skinUnlockItemId);
 					flag = false;
 					break;
 				}
 				if (configDataItemTimeLimitInfo.OvertimeDate != value.SeasonFinishTime)
 				{
-					DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} SkinUnlockItemId : {1} 和 Item.xlsx/道具时限道具 时间不匹配", item.Key, skinUnlockItemId);
+					DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} SkinUnlockItemId : {1} 和 Item.xlsx/道具时限道具 时间不匹配", item.Key, skinUnlockItemId);
 					flag = false;
 					break;
 				}
 			}
 			if (GetConfigDataPeakArenaFirstWeekWinRewardInfo(item.Key) == null)
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} 没有对应的周首胜奖励", item.Key);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} 没有对应的周首胜奖励", item.Key);
 				flag = false;
 				break;
 			}
 			if (value.PlusModeIsOpen && GetConfigDataPeakArenaPlusSeasonInfo(item.Key) == null)
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} PlusModeIsOpen=true 但没有对应的 PeakArenaPlusSeasonInfo 扩展配置", item.Key);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} PlusModeIsOpen=true 但没有对应的 PeakArenaPlusSeasonInfo 扩展配置", item.Key);
 				flag = false;
 				break;
 			}
 			if (value.OldWorldModeIsOpen && GetConfigDataPeakArenaOldWorldSeasonInfo(item.Key) == null)
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} OldWorldModeIsOpen=true 但没有对应的 PeakArenaOldWorldSeasonInfo 扩展配置", item.Key);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} OldWorldModeIsOpen=true 但没有对应的 PeakArenaOldWorldSeasonInfo 扩展配置", item.Key);
 				flag = false;
 				break;
 			}
 			if (value.PlusModeIsOpen && value.OldWorldModeIsOpen)
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} PlusModeIsOpen 和 OldWorldModeIsOpen 不能同时为 true", item.Key);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} PlusModeIsOpen 和 OldWorldModeIsOpen 不能同时为 true", item.Key);
 				flag = false;
 				break;
 			}
@@ -158603,7 +158603,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (num >= item3.WaitingTime)
 				{
-					DebugUtility._0024Pdb($"PeakArenaDanInfo WaitingTimeAdjustment Error With Id : {item2.Key}");
+					DebugUtility._0024rdb($"PeakArenaDanInfo WaitingTimeAdjustment Error With Id : {item2.Key}");
 					flag = false;
 				}
 				num = item3.WaitingTime;
@@ -158613,7 +158613,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (num2 >= item4.Count)
 				{
-					DebugUtility._0024Pdb($"PeakArenaDanInfo ConsecutiveWinsMatchmakingScoreAdjustment Error With Id : {item2.Key}");
+					DebugUtility._0024rdb($"PeakArenaDanInfo ConsecutiveWinsMatchmakingScoreAdjustment Error With Id : {item2.Key}");
 					flag = false;
 				}
 				num2 = item4.Count;
@@ -158624,12 +158624,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataFastMatchingArena value3 = item5.Value;
 			if (!TimeSpan.TryParse(value3.FastMatchingStartTime, out var _))
 			{
-				DebugUtility._0024Pdb("FastMatchingArena Id: {0} FastMatchingStartTime : {1} format error.", item5.Key, value3.FastMatchingStartTime);
+				DebugUtility._0024rdb("FastMatchingArena Id: {0} FastMatchingStartTime : {1} format error.", item5.Key, value3.FastMatchingStartTime);
 				flag = false;
 			}
 			if (!TimeSpan.TryParse(value3.FastMatchingFinishTime, out var _))
 			{
-				DebugUtility._0024Pdb("FastMatchingArena Id: {0} FastMatchingFinishTime : {1} format error.", item5.Key, value3.FastMatchingFinishTime);
+				DebugUtility._0024rdb("FastMatchingArena Id: {0} FastMatchingFinishTime : {1} format error.", item5.Key, value3.FastMatchingFinishTime);
 				flag = false;
 			}
 		}
@@ -158638,18 +158638,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		DateTime result7;
 		if (configDataConfigableConst == null)
 		{
-			DebugUtility._0024Pdb("ConfigableConstId_ArenaCirculationStartTime cannot find.");
+			DebugUtility._0024rdb("ConfigableConstId_ArenaCirculationStartTime cannot find.");
 			flag = false;
 		}
 		else if (!DateTime.TryParse(configDataConfigableConst.StringValue, out result7))
 		{
-			DebugUtility._0024Pdb("ConfigableConstId_ArenaCirculationStartTime format error, value:{0}", configDataConfigableConst.StringValue);
+			DebugUtility._0024rdb("ConfigableConstId_ArenaCirculationStartTime format error, value:{0}", configDataConfigableConst.StringValue);
 			flag = false;
 		}
 		configableConstId = ConfigableConstId.ConfigableConstId_ArenaCirculationDurationTime;
 		if (GetConfigDataConfigableConstInt(configableConstId) <= 0)
 		{
-			DebugUtility._0024Pdb("ConfigableConstId_ArenaCirculationDurationTime must bigger than 0");
+			DebugUtility._0024rdb("ConfigableConstId_ArenaCirculationDurationTime must bigger than 0");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -158674,7 +158674,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int rewardDropId = item2.RewardDropId;
 				if (GetConfigDataDropGroupInfo(rewardDropId) == null)
 				{
-					DebugUtility._0024Pdb("PresentFormInfo presentFormId:{0} dropId:{1} is valid", item.Key, rewardDropId);
+					DebugUtility._0024rdb("PresentFormInfo presentFormId:{0} dropId:{1} is valid", item.Key, rewardDropId);
 				}
 			}
 		}
@@ -158688,7 +158688,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataPVPLobbyBattleModeInfo value = item.Value;
 			if (value.BattleTeamId > 0 && GetConfigDataPVPLobbyBattleTeamInfo(value.BattleTeamId) == null)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场战斗_对战平台.xlsx/战斗模式信息 ID:{0} BattleTeamId:{1} 在 D巅峰竞技场战斗_对战平台.xlsx/战斗编队信息中 没有配置", value.ID, value.BattleTeamId);
+				DebugUtility._0024rdb("D巅峰竞技场战斗_对战平台.xlsx/战斗模式信息 ID:{0} BattleTeamId:{1} 在 D巅峰竞技场战斗_对战平台.xlsx/战斗编队信息中 没有配置", value.ID, value.BattleTeamId);
 				flag = false;
 			}
 			if (value.BanpicGroupId <= 0)
@@ -158706,7 +158706,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag2)
 			{
-				DebugUtility._0024Pdb("D巅峰竞技场战斗_对战平台.xlsx/战斗模式信息 ID:{0} BanpicGroupId:{1} 在 D巅峰竞技场战斗.xlsx/BP顺序 没有配置", value.ID, value.BattleTeamId);
+				DebugUtility._0024rdb("D巅峰竞技场战斗_对战平台.xlsx/战斗模式信息 ID:{0} BanpicGroupId:{1} 在 D巅峰竞技场战斗.xlsx/BP顺序 没有配置", value.ID, value.BattleTeamId);
 				flag = false;
 			}
 		}
@@ -158728,7 +158728,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(value.ItemId);
 			if (configDataItemInfo != null && configDataItemInfo.ItemType != value.ItemType)
 			{
-				DebugUtility._0024Pdb("Store随机商店.xlsx/随机商店物品表 ID:{0} 定义的 ItemType:{1} != Item.xlsx/道具 ID:{2} 定义的 ItemType:{3}", item.Key, value.ItemType, value.ItemId, configDataItemInfo.ItemType);
+				DebugUtility._0024rdb("Store随机商店.xlsx/随机商店物品表 ID:{0} 定义的 ItemType:{1} != Item.xlsx/道具 ID:{2} 定义的 ItemType:{3}", item.Key, value.ItemType, value.ItemId, configDataItemInfo.ItemType);
 				flag = false;
 			}
 		}
@@ -158756,12 +158756,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataRelicBattleEntryInfo value = item.Value;
 			if (!value.Difficuties.Contains(value.RankDifficulty))
 			{
-				DebugUtility._0024Pdb("L灵器战.xlsx/入口信息 ID:{0} RankDifficulty:{1} 不在 Difficuties配置的范围内", value.ID, value.RankDifficulty);
+				DebugUtility._0024rdb("L灵器战.xlsx/入口信息 ID:{0} RankDifficulty:{1} 不在 Difficuties配置的范围内", value.ID, value.RankDifficulty);
 				flag = false;
 			}
 			if (value.Difficuties.Count != value.RelicIds.Count)
 			{
-				DebugUtility._0024Pdb("L灵器战.xlsx/入口信息 ID:{0} Difficuties:{1} 和 RelicIds:{2} 配置的数量不一致", value.ID, value.Difficuties.Count, value.RelicIds.Count);
+				DebugUtility._0024rdb("L灵器战.xlsx/入口信息 ID:{0} Difficuties:{1} 和 RelicIds:{2} 配置的数量不一致", value.ID, value.Difficuties.Count, value.RelicIds.Count);
 				flag = false;
 			}
 			Dictionary<int, List<int>> dictionary = new Dictionary<int, List<int>>();
@@ -158780,7 +158780,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (value.Difficuties.Count != dictionary.Count)
 			{
-				DebugUtility._0024Pdb("L灵器战.xlsx/入口信息 ID:{0} Difficuties:{1} 配置的难度数量和 LevelIds 中配置的关卡不符", value.ID, value.Difficuties.Count);
+				DebugUtility._0024rdb("L灵器战.xlsx/入口信息 ID:{0} Difficuties:{1} 配置的难度数量和 LevelIds 中配置的关卡不符", value.ID, value.Difficuties.Count);
 				flag = false;
 			}
 			int num = -1;
@@ -158792,7 +158792,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				else if (num != item2.Value.Count)
 				{
-					DebugUtility._0024Pdb("L灵器战.xlsx/入口信息 ID:{0} LevelIds 中配置的各个难度的关卡数量不一致", value.ID, value.Difficuties.Count);
+					DebugUtility._0024rdb("L灵器战.xlsx/入口信息 ID:{0} LevelIds 中配置的各个难度的关卡数量不一致", value.ID, value.Difficuties.Count);
 					flag = false;
 				}
 			}
@@ -158801,7 +158801,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!yongCharIdsFromEntry.Contains(yongCharId))
 				{
-					DebugUtility._0024Pdb("L灵器战.xlsx/入口信息 ID:{0} yongCharIds:{1} 佣兵 没有在 StaticPoolId:{2} 中配置", value.ID, yongCharId, value.StaticPoolId);
+					DebugUtility._0024rdb("L灵器战.xlsx/入口信息 ID:{0} yongCharIds:{1} 佣兵 没有在 StaticPoolId:{2} 中配置", value.ID, yongCharId, value.StaticPoolId);
 					flag = false;
 				}
 			}
@@ -158810,7 +158810,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataMissionInfo configDataMissionInfo = GetConfigDataMissionInfo(missionId);
 				if (configDataMissionInfo != null && configDataMissionInfo.MissionType != MissionType.MissionType_RelicBattle)
 				{
-					DebugUtility._0024Pdb("L灵器战.xlsx/入口信息 ID:{0} MissionIds:{1} 任务 配置的任务类型:{2} != MissionType_RelicBattle", value.ID, missionId, configDataMissionInfo.MissionType);
+					DebugUtility._0024rdb("L灵器战.xlsx/入口信息 ID:{0} MissionIds:{1} 任务 配置的任务类型:{2} != MissionType_RelicBattle", value.ID, missionId, configDataMissionInfo.MissionType);
 					flag = false;
 				}
 			}
@@ -158826,14 +158826,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataRelicBattleLevelInfo value = item.Value;
 			if (value.BattleSceneId <= 0)
 			{
-				DebugUtility._0024Pdb("L灵器战.xlsx/关卡信息 ID:{0} BattleSceneId:{1} 没有配置", value.ID, value.BattleSceneId);
+				DebugUtility._0024rdb("L灵器战.xlsx/关卡信息 ID:{0} BattleSceneId:{1} 没有配置", value.ID, value.BattleSceneId);
 				flag = false;
 				continue;
 			}
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = GetConfigDataBattleSceneInfo(value.BattleSceneId);
 			if (configDataBattleSceneInfo != null && (value.RelicPos < 0 || value.RelicPos >= configDataBattleSceneInfo.AttackTeamFormationGrids.Count))
 			{
-				DebugUtility._0024Pdb("L灵器战.xlsx/关卡信息 ID:{0} RelicPos{1} 配置的上阵位 不在 BattleSceneId:{2}.AttackTeamFormationGrids:{3} 配置中", value.ID, value.RelicPos, value.BattleSceneId, configDataBattleSceneInfo.AttackTeamFormationGrids.Count);
+				DebugUtility._0024rdb("L灵器战.xlsx/关卡信息 ID:{0} RelicPos{1} 配置的上阵位 不在 BattleSceneId:{2}.AttackTeamFormationGrids:{3} 配置中", value.ID, value.RelicPos, value.BattleSceneId, configDataBattleSceneInfo.AttackTeamFormationGrids.Count);
 				flag = false;
 			}
 		}
@@ -158848,7 +158848,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (GetConfigDataBattleSceneInfo(item.Value.BattleSceneId) == null)
 			{
 				flag = false;
-				DebugUtility._0024Pdb($"BattleSceneInfo dont contain RiftLevelInfo.BattleSceneId:{item.Value.BattleSceneId}");
+				DebugUtility._0024rdb($"BattleSceneInfo dont contain RiftLevelInfo.BattleSceneId:{item.Value.BattleSceneId}");
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -158867,7 +158867,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = GetConfigDataRiftReviewSectionInfo(sectionId);
 				if (configDataRiftReviewSectionInfo.Difficulty != RiftChapterDifficult.RiftChapterDifficult_Normal)
 				{
-					DebugUtility._0024Pdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} SectionId:{sectionId} is not Normal");
+					DebugUtility._0024rdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} SectionId:{sectionId} is not Normal");
 					flag = false;
 				}
 				int riftReviewSectionStaticActorPool = GetRiftReviewSectionStaticActorPool(configDataRiftReviewSectionInfo);
@@ -158881,7 +158881,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo2 = GetConfigDataRiftReviewSectionInfo(hardSectionId);
 				if (configDataRiftReviewSectionInfo2.Difficulty != RiftChapterDifficult.RiftChapterDifficult_Hard)
 				{
-					DebugUtility._0024Pdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} SectionId:{hardSectionId} is not Hard");
+					DebugUtility._0024rdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} SectionId:{hardSectionId} is not Hard");
 					flag = false;
 				}
 				int riftReviewSectionStaticActorPool2 = GetRiftReviewSectionStaticActorPool(configDataRiftReviewSectionInfo2);
@@ -158895,7 +158895,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo3 = GetConfigDataRiftReviewSectionInfo(realSectionId);
 				if (configDataRiftReviewSectionInfo3.Difficulty != RiftChapterDifficult.RiftChapterDifficult_Difficult)
 				{
-					DebugUtility._0024Pdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} SectionId:{realSectionId} is not Difficult");
+					DebugUtility._0024rdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} SectionId:{realSectionId} is not Difficult");
 					flag = false;
 				}
 				int riftReviewSectionStaticActorPool3 = GetRiftReviewSectionStaticActorPool(configDataRiftReviewSectionInfo3);
@@ -158914,7 +158914,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (!list2.Contains(item3))
 					{
-						DebugUtility._0024Pdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} poolId:{item2} charId:{item3} not in rift review charIds");
+						DebugUtility._0024rdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} poolId:{item2} charId:{item3} not in rift review charIds");
 						flag = false;
 					}
 				}
@@ -158922,7 +158922,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (!staticActorPoolCharIds.Contains(item4))
 					{
-						DebugUtility._0024Pdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} charId:{item4} not in pool:{item2}");
+						DebugUtility._0024rdb($"蚀之隙回顾.xlsx RiftReviewInfo id:{value.ID} charId:{item4} not in pool:{item2}");
 						flag = false;
 					}
 				}
@@ -158942,7 +158942,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!configDataBattleSceneInfo.AttackTeamFormationGrids.Exists((ConfActorPose confActorPose) => confActorPose.X == gridConf.X && confActorPose.Y == gridConf.Y))
 				{
-					DebugUtility._0024Pdb($"蚀之隙回顾.xlsx RiftReviewLevelInfo id:{item.Key} AttackTeamBufGrids not exist in battleScene");
+					DebugUtility._0024rdb($"蚀之隙回顾.xlsx RiftReviewLevelInfo id:{item.Key} AttackTeamBufGrids not exist in battleScene");
 					flag = false;
 				}
 			}
@@ -158970,7 +158970,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataRiftSectionExtInfo(riftSectionId) == null)
 					{
-						DebugUtility._0024Pdb("蚀之隙_幻海迷城.xlsx/时轮宫幻海迷城扩展 ID:{0} 引用的 RiftChapterInfo:{1} 中定义的 RiftSectionIds:{2} 没有在 蚀之隙_幻海迷城.xlsx时轮宫节点扩展中定义", value.ID, item2, riftSectionId);
+						DebugUtility._0024rdb("蚀之隙_幻海迷城.xlsx/时轮宫幻海迷城扩展 ID:{0} 引用的 RiftChapterInfo:{1} 中定义的 RiftSectionIds:{2} 没有在 蚀之隙_幻海迷城.xlsx时轮宫节点扩展中定义", value.ID, item2, riftSectionId);
 						flag = false;
 					}
 				}
@@ -158987,7 +158987,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.InheritRate == null || item.Value.InheritRate.Count != 6)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouBaseInfo item {0} InheritRate Count Invalid", item.Key);
+				DebugUtility._0024rdb("SBSectHuanShouBaseInfo item {0} InheritRate Count Invalid", item.Key);
 				flag = false;
 				break;
 			}
@@ -158995,7 +158995,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item2 <= 0)
 				{
-					DebugUtility._0024Pdb("SBSectHuanShouBaseInfo item {0} InheritRate Value {1} Invalid", item.Key, item2);
+					DebugUtility._0024rdb("SBSectHuanShouBaseInfo item {0} InheritRate Value {1} Invalid", item.Key, item2);
 					flag = false;
 					break;
 				}
@@ -159003,7 +159003,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterInfo configDataCharacterInfo = GetConfigDataCharacterInfo(item.Value.CharId);
 			if (configDataCharacterInfo == null)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouBaseInfo item {0} CharId {1} Invalid", item.Key, item.Value.CharId);
+				DebugUtility._0024rdb("SBSectHuanShouBaseInfo item {0} CharId {1} Invalid", item.Key, item.Value.CharId);
 				flag = false;
 				break;
 			}
@@ -159011,7 +159011,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataSkillInfo(initSkillId) == null)
 				{
-					DebugUtility._0024Pdb("SBSectHuanShouBaseInfo item {0} CharId {1} Skill {2} Invalid", item.Key, configDataCharacterInfo.ID, initSkillId);
+					DebugUtility._0024rdb("SBSectHuanShouBaseInfo item {0} CharId {1} Skill {2} Invalid", item.Key, configDataCharacterInfo.ID, initSkillId);
 					flag = false;
 					break;
 				}
@@ -159028,13 +159028,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.UnLockAbilityIndex <= 0)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalEvolutionCommonInfo item {0} UnLockAbilityIndex:{1} Invalid", item.Key, item.Key, item.Value.UnLockAbilityIndex);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalEvolutionCommonInfo item {0} UnLockAbilityIndex:{1} Invalid", item.Key, item.Key, item.Value.UnLockAbilityIndex);
 				flag = false;
 				break;
 			}
 			if (item.Value.AddStatus == null || item.Value.AddStatus.Count != 6)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalEvolutionCommonInfo item {0} AddStatus Count Invalid", item.Key);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalEvolutionCommonInfo item {0} AddStatus Count Invalid", item.Key);
 				flag = false;
 				break;
 			}
@@ -159042,7 +159042,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item2 < 0)
 				{
-					DebugUtility._0024Pdb("SBSectHuanShouCrystalEvolutionCommonInfo item {0} AddStatus Value {1} Invalid", item.Key, item2);
+					DebugUtility._0024rdb("SBSectHuanShouCrystalEvolutionCommonInfo item {0} AddStatus Value {1} Invalid", item.Key, item2);
 					flag = false;
 					break;
 				}
@@ -159058,7 +159058,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.InitialStatus == null || item.Value.InitialStatus.Count != 6)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalInfo item {0} InitialStatus Count Invalid", item.Key);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalInfo item {0} InitialStatus Count Invalid", item.Key);
 				flag = false;
 				break;
 			}
@@ -159066,14 +159066,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item2 < 0)
 				{
-					DebugUtility._0024Pdb("SBSectHuanShouCrystalInfo item {0} InitialStatus Value {1} Invalid", item.Key, item2);
+					DebugUtility._0024rdb("SBSectHuanShouCrystalInfo item {0} InitialStatus Value {1} Invalid", item.Key, item2);
 					flag = false;
 					break;
 				}
 			}
 			if (item.Value.StatusGrowthRate == null || item.Value.StatusGrowthRate.Count != 6)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalInfo item {0} StatusGrowthRate Count Invalid", item.Key);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalInfo item {0} StatusGrowthRate Count Invalid", item.Key);
 				flag = false;
 				break;
 			}
@@ -159081,7 +159081,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (item3 < 0)
 				{
-					DebugUtility._0024Pdb("SBSectHuanShouCrystalInfo item {0} StatusGrowthRate Value {1} Invalid", item.Key, item3);
+					DebugUtility._0024rdb("SBSectHuanShouCrystalInfo item {0} StatusGrowthRate Value {1} Invalid", item.Key, item3);
 					flag = false;
 					break;
 				}
@@ -159097,7 +159097,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.Exp <= 0)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalStrengthenExpInfo item {0} Exp:{1} Invalid", item.Key, item.Value.Exp);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalStrengthenExpInfo item {0} Exp:{1} Invalid", item.Key, item.Value.Exp);
 				flag = false;
 				break;
 			}
@@ -159114,13 +159114,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.NeedExp <= 0)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalStrengthenInfo item {0} NeedExp:{1} Invalid", item.Key, item.Value.NeedExp);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalStrengthenInfo item {0} NeedExp:{1} Invalid", item.Key, item.Value.NeedExp);
 				flag = false;
 				break;
 			}
 			if (item.Value.Level <= 0)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalStrengthenInfo Level:{0} Invalid", item.Value.Level);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalStrengthenInfo Level:{0} Invalid", item.Value.Level);
 				flag = false;
 				break;
 			}
@@ -159136,7 +159136,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Contains(i))
 				{
-					DebugUtility._0024Pdb("SBSectHuanShouCrystalStrengthenInfo 等级配置 Not Found", i);
+					DebugUtility._0024rdb("SBSectHuanShouCrystalStrengthenInfo 等级配置 Not Found", i);
 					flag = false;
 				}
 			}
@@ -159158,13 +159158,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.RandomWeight <= 0)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalTermInfo item {0} RandomWeight:{1} Invalid", item.Key, item.Value.RandomWeight);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalTermInfo item {0} RandomWeight:{1} Invalid", item.Key, item.Value.RandomWeight);
 				flag = false;
 				break;
 			}
 			if (item.Value.LevelEffectList == null || item.Value.LevelEffectList.Count != 5)
 			{
-				DebugUtility._0024Pdb("SBSectHuanShouCrystalTermInfo item {0} LevelEffectList Count Invalid. Need 3 config", item.Key);
+				DebugUtility._0024rdb("SBSectHuanShouCrystalTermInfo item {0} LevelEffectList Count Invalid. Need 3 config", item.Key);
 				flag = false;
 				break;
 			}
@@ -159182,7 +159182,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (weight < 0)
 				{
-					DebugUtility._0024Pdb("SBSectHuanShouCrystalTermRandInfo item {0} Weight:{1} Invalid", item.Key, weight);
+					DebugUtility._0024rdb("SBSectHuanShouCrystalTermRandInfo item {0} Weight:{1} Invalid", item.Key, weight);
 					flag = false;
 					break;
 				}
@@ -159208,7 +159208,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				num = item2.ID;
 				if (num != 1)
 				{
-					DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配放弃惩罚 ID:{0} 必须从 1 开始", num);
+					DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配放弃惩罚 ID:{0} 必须从 1 开始", num);
 					flag = false;
 				}
 				continue;
@@ -159216,7 +159216,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			num++;
 			if (num != item2.ID)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配放弃惩罚 preID:{0} curID:{1} 必须连续配置", num - 1, item2.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配放弃惩罚 preID:{0} curID:{1} 必须连续配置", num - 1, item2.ID);
 				flag = false;
 			}
 		}
@@ -159235,13 +159235,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				dictionary.set_Item(item2.Level, item2.BattlePower);
 				if (item2.Level < 58 || item2.Level > 70)
 				{
-					DebugUtility._0024Pdb($"Z自建门派_赛季.xlsx/机器人城池防守 SBSectRobotCityInfo ID:{value.ID} RobotBattlePower Level:{item2.Level} Level >= 58 and Level <= 70");
+					DebugUtility._0024rdb($"Z自建门派_赛季.xlsx/机器人城池防守 SBSectRobotCityInfo ID:{value.ID} RobotBattlePower Level:{item2.Level} Level >= 58 and Level <= 70");
 					flag = false;
 				}
 			}
 			if (dictionary.Count != 13)
 			{
-				DebugUtility._0024Pdb($"Z自建门派_赛季.xlsx/机器人城池防守 SBSectRobotCityInfo ID:{value.ID} RobotBattlePower:{dictionary.Count} 必须配置 Level 58 ~ 70 共13个等级的信息");
+				DebugUtility._0024rdb($"Z自建门派_赛季.xlsx/机器人城池防守 SBSectRobotCityInfo ID:{value.ID} RobotBattlePower:{dictionary.Count} 必须配置 Level 58 ~ 70 共13个等级的信息");
 				flag = false;
 			}
 		}
@@ -159256,7 +159256,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSBSectStarCrystalFix value = item.Value;
 			if (value.CrystalIds.Count != 12)
 			{
-				DebugUtility._0024Pdb("星之晶.xlsx/师徒系统星子晶补偿 ID:{0} CrystalIds:{1} 必须配置12个等级的", value.ID, value.CrystalIds.Count);
+				DebugUtility._0024rdb("星之晶.xlsx/师徒系统星子晶补偿 ID:{0} CrystalIds:{1} 必须配置12个等级的", value.ID, value.CrystalIds.Count);
 				flag = false;
 			}
 		}
@@ -159271,7 +159271,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSelfBuildSectCityInfo value = item.Value;
 			if (GetConfigDataBattleSceneInfo(value.BattleSceneId) == null)
 			{
-				DebugUtility._0024Pdb("SelfBuildSectCityInfo CityId:{0} BattleSceneId:{1} is invalid", value.ID, value.BattleSceneId);
+				DebugUtility._0024rdb("SelfBuildSectCityInfo CityId:{0} BattleSceneId:{1} is invalid", value.ID, value.BattleSceneId);
 				flag = false;
 			}
 		}
@@ -159293,7 +159293,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!value2.Add(value.Level))
 			{
-				DebugUtility._0024Pdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} is duplicate", value.CityId, value.Level);
+				DebugUtility._0024rdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} is duplicate", value.CityId, value.Level);
 				flag = false;
 			}
 			hashSet.Clear();
@@ -159301,7 +159301,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item2.AssistId))
 				{
-					DebugUtility._0024Pdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} Strategy AssistId:{2} is duplicate", value.CityId, value.Level, item2.AssistId);
+					DebugUtility._0024rdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} Strategy AssistId:{2} is duplicate", value.CityId, value.Level, item2.AssistId);
 					flag = false;
 				}
 			}
@@ -159310,7 +159310,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item3.AssistId))
 				{
-					DebugUtility._0024Pdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} MajorCityAssist AssistId:{2} is duplicate", value.CityId, value.Level, item3.AssistId);
+					DebugUtility._0024rdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} MajorCityAssist AssistId:{2} is duplicate", value.CityId, value.Level, item3.AssistId);
 					flag = false;
 				}
 			}
@@ -159319,7 +159319,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item4))
 				{
-					DebugUtility._0024Pdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} MajorCityTrigger TriggerId:{2} is duplicate", value.CityId, value.Level, item4);
+					DebugUtility._0024rdb("SelfBuildSectCityLevelInfo CityId:{0} Level:{1} MajorCityTrigger TriggerId:{2} is duplicate", value.CityId, value.Level, item4);
 					flag = false;
 				}
 			}
@@ -159337,12 +159337,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!DateTime.TryParse(value.StartTime, out var result) || !DateTime.TryParse(value.EndTime, out var result2))
 				{
-					DebugUtility._0024Pdb("SelfBuildSectHomeStyleInfo ID:{0} 限时时间格式配置错误", value.ID);
+					DebugUtility._0024rdb("SelfBuildSectHomeStyleInfo ID:{0} 限时时间格式配置错误", value.ID);
 					flag = false;
 				}
 				else if (result >= result2)
 				{
-					DebugUtility._0024Pdb("SelfBuildSectHomeStyleInfo ID:{0} 限时时间 区间配置错误", value.ID);
+					DebugUtility._0024rdb("SelfBuildSectHomeStyleInfo ID:{0} 限时时间 区间配置错误", value.ID);
 					flag = false;
 				}
 			}
@@ -159355,7 +159355,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (Enumerable.Count(GetAllConfigDataSelfBuildSectMatchInfo()) == 0)
 		{
-			DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 至少配置一条匹配规则");
+			DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 至少配置一条匹配规则");
 			flag = false;
 		}
 		List<ConfigDataSelfBuildSectMatchInfo> list = new List<ConfigDataSelfBuildSectMatchInfo>();
@@ -159369,7 +159369,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item2.ForceRange.Count != 2 || item2.ForceRange.get_Item(1) <= item2.ForceRange.get_Item(0) || item2.ForceRange.get_Item(0) < 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 ForceRange 必须配置2个值, 并且 [1] > [0]");
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 ForceRange 必须配置2个值, 并且 [1] > [0]");
 				flag = false;
 				break;
 			}
@@ -159383,7 +159383,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				num++;
 				if (num != num2)
 				{
-					DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 ForceRange 配置不连续");
+					DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 ForceRange 配置不连续");
 					flag = false;
 					break;
 				}
@@ -159391,17 +159391,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (item2.TargetNum <= 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 TargetNum > 0");
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 TargetNum > 0");
 				flag = false;
 			}
 			if (item2.MatchForceRange.Count != 2 || item2.MatchForceRange.get_Item(0) > 0 || item2.MatchForceRange.get_Item(1) < 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 MatchForceRange != 2, [0] <= 0, [1] >= 0");
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 MatchForceRange != 2, [0] <= 0, [1] >= 0");
 				flag = false;
 			}
 			if (item2.MatchLevelRange.Count != 2 || item2.MatchLevelRange.get_Item(0) > 0 || item2.MatchLevelRange.get_Item(1) < 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 MatchLevelRange != 2, [0] <= 0, [1] >= 0");
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 MatchLevelRange != 2, [0] <= 0, [1] >= 0");
 				flag = false;
 			}
 			int num3 = 0;
@@ -159410,23 +159410,23 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (matchExtend.Type != 1 && matchExtend.Type != 2)
 				{
-					DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} Type !=1 && Type != 2", num3);
+					DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} Type !=1 && Type != 2", num3);
 					flag = false;
 				}
 				if (matchExtend.Lower > 0 && matchExtend.Upper < 0)
 				{
-					DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} Lower > 0 && Upper < 0", num3);
+					DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} Lower > 0 && Upper < 0", num3);
 					flag = false;
 				}
 				int configDataConfigableConstInt = GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectMatchLoopMax);
 				if (matchExtend.LoopNum <= 0 || matchExtend.LoopNum > configDataConfigableConstInt)
 				{
-					DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} LoopNum <= 0 || LoopNum:{1} > {2}", num3, matchExtend.LoopNum, configDataConfigableConstInt);
+					DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} LoopNum <= 0 || LoopNum:{1} > {2}", num3, matchExtend.LoopNum, configDataConfigableConstInt);
 					flag = false;
 				}
 				if (flag2 && matchExtend.LoopNum == 1)
 				{
-					DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} loop规则开始后，不能再配置非loop规则", num3);
+					DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 MatchExtends:{0} loop规则开始后，不能再配置非loop规则", num3);
 					flag = false;
 				}
 				if (matchExtend.LoopNum > 1)
@@ -159437,12 +159437,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (item2.FirstMatchRobotTimes < 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 FirstMatchRobotTimes < 0");
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 FirstMatchRobotTimes < 0");
 				flag = false;
 			}
 			if (item2.BattleFailTimes < 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/匹配规则 BattleFailTimes < 0");
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/匹配规则 BattleFailTimes < 0");
 				flag = false;
 			}
 		}
@@ -159482,7 +159482,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag2)
 			{
-				DebugUtility._0024Pdb("SelfBuildSectOrganSurgeryInfo Params count error id:{0}", value.ID);
+				DebugUtility._0024rdb("SelfBuildSectOrganSurgeryInfo Params count error id:{0}", value.ID);
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -159496,12 +159496,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSelfBuildSectRobotDefenceInfo value = item.Value;
 			if (value.ChiefInfo <= 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/机器人配置 ID:{0} ChiefInfo > 0", value.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/机器人配置 ID:{0} ChiefInfo > 0", value.ID);
 				flag = false;
 			}
 			if (value.CityList.Count == 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/机器人配置 ID:{0} CityList.Count > 0", value.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/机器人配置 ID:{0} CityList.Count > 0", value.ID);
 				flag = false;
 			}
 		}
@@ -159510,7 +159510,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSBSectRobotCityInfo value2 = item2.Value;
 			if (value2.CharInfos.Count == 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/机器人城池防守 ID:{0} CharInfos.Count > 0", value2.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/机器人城池防守 ID:{0} CharInfos.Count > 0", value2.ID);
 				flag = false;
 			}
 			int num = 0;
@@ -159518,7 +159518,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (charInfo.ActionValue <= 0)
 				{
-					DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/机器人城池防守 ID:{0} CharInfos:{1} ActionValue > 0", value2.ID, num);
+					DebugUtility._0024rdb("Z自建门派_赛季.xlsx/机器人城池防守 ID:{0} CharInfos:{1} ActionValue > 0", value2.ID, num);
 					flag = false;
 				}
 				num++;
@@ -159535,22 +159535,22 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSelfBuildSectSeasonInfo value = item.Value;
 			if (!DateTime.TryParse(value.SeasonStartTime, out var result) || !DateTime.TryParse(value.SeasonRewardTime, out var result2) || !DateTime.TryParse(value.SeasonRewardEndTime, out var result3) || !DateTime.TryParse(value.SeasonFinishTime, out var result4))
 			{
-				DebugUtility._0024Pdb($"SelfBuildSectSeasonInfo ID:{item.Key} SeasonStartTime SeasonRewardTime SeasonRewardEndTime SeasonFinishTime Format Error");
+				DebugUtility._0024rdb($"SelfBuildSectSeasonInfo ID:{item.Key} SeasonStartTime SeasonRewardTime SeasonRewardEndTime SeasonFinishTime Format Error");
 				flag = false;
 			}
 			else if (result >= result2 || result2 >= result3 || result3 >= result4)
 			{
-				DebugUtility._0024Pdb($"SelfBuildSectSeasonInfo ID:{item.Key} SeasonStartTime SeasonRewardTime SeasonRewardEndTime SeasonFinishTime 先后关系配置错误");
+				DebugUtility._0024rdb($"SelfBuildSectSeasonInfo ID:{item.Key} SeasonStartTime SeasonRewardTime SeasonRewardEndTime SeasonFinishTime 先后关系配置错误");
 				flag = false;
 			}
 			if (value.EmbattleCity.Count == 0)
 			{
-				DebugUtility._0024Pdb("SelfBuildSectSeasonInfo ID:{0} EmbattleCity is empty", value.ID);
+				DebugUtility._0024rdb("SelfBuildSectSeasonInfo ID:{0} EmbattleCity is empty", value.ID);
 				flag = false;
 			}
 			if (value.EmbattleCity.Distinct().Count() != value.EmbattleCity.Count)
 			{
-				DebugUtility._0024Pdb("SelfBuildSectSeasonInfo ID:{0} EmbattleCity has duplicate city ids", value.ID);
+				DebugUtility._0024rdb("SelfBuildSectSeasonInfo ID:{0} EmbattleCity has duplicate city ids", value.ID);
 				flag = false;
 			}
 			foreach (int weeklyMissionId in value.WeeklyMissionIds)
@@ -159558,7 +159558,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataMissionInfo configDataMissionInfo = GetConfigDataMissionInfo(weeklyMissionId);
 				if (configDataMissionInfo == null || configDataMissionInfo.MissionType != MissionType.MissionType_SBSectReputationWeekly)
 				{
-					DebugUtility._0024Pdb("SelfBuildSectSeasonInfo ID:{0} WeeklyMission:{1} error", value.ID, weeklyMissionId);
+					DebugUtility._0024rdb("SelfBuildSectSeasonInfo ID:{0} WeeklyMission:{1} error", value.ID, weeklyMissionId);
 					flag = false;
 				}
 			}
@@ -159567,7 +159567,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataMissionInfo configDataMissionInfo2 = GetConfigDataMissionInfo(seasonMissionId);
 				if (configDataMissionInfo2 == null || configDataMissionInfo2.MissionType != MissionType.MissionType_SBSectReputationSeason)
 				{
-					DebugUtility._0024Pdb("SelfBuildSectSeasonInfo ID:{0} SeasonMission:{1} error", value.ID, seasonMissionId);
+					DebugUtility._0024rdb("SelfBuildSectSeasonInfo ID:{0} SeasonMission:{1} error", value.ID, seasonMissionId);
 					flag = false;
 				}
 			}
@@ -159580,7 +159580,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (Enumerable.Count(GetAllConfigDataSelfBuildSectSeasonRankRewardInfo()) == 0)
 		{
-			DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 至少配置一条");
+			DebugUtility._0024rdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 至少配置一条");
 			flag = false;
 		}
 		List<ConfigDataSelfBuildSectSeasonRankRewardInfo> list = new List<ConfigDataSelfBuildSectSeasonRankRewardInfo>();
@@ -159595,12 +159595,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			bool flag3 = false;
 			if (item2.RankRange.Count != 1 && item2.RankRange.Count != 2)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 ID:{0} RankRange 配置1-2个值", item2.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 ID:{0} RankRange 配置1-2个值", item2.ID);
 				flag = false;
 			}
 			if (item2.RankRange.Count == 2 && item2.RankRange.get_Item(1) <= item2.RankRange.get_Item(0) && item2.RankRange.get_Item(1) != -1)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 ID:{0} RankRange [1] > [0]", item2.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 ID:{0} RankRange [1] > [0]", item2.ID);
 				flag = false;
 			}
 			if (item2.RankRange.Count == 2 && item2.RankRange.get_Item(1) == -1)
@@ -159610,13 +159610,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag3 && item2.RewardMailTemplateId <= 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 ID:{0} RewardMailTemplateId > 0", item2.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 ID:{0} RewardMailTemplateId > 0", item2.ID);
 				flag = false;
 			}
 		}
 		if (!flag2)
 		{
-			DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 最后没有配置缺省奖励 xx/-1");
+			DebugUtility._0024rdb("Z自建门派_赛季.xlsx/赛季排名结算奖励 最后没有配置缺省奖励 xx/-1");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -159630,7 +159630,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSelfBuildSectShiFuInfo value = item.Value;
 			if (value.ShiFuType != SBSectShiTuType.SBSectShiTuType_Chief && value.ShiFuType != SBSectShiTuType.SBSectShiTuType_Elder)
 			{
-				DebugUtility._0024Pdb("Z自建门派.xlsx/长老配置 SelfBuildSectShiFuInfo ID:{0} ShiFuType:{1} 类型错误", value.ID, value.ShiFuType);
+				DebugUtility._0024rdb("Z自建门派.xlsx/长老配置 SelfBuildSectShiFuInfo ID:{0} ShiFuType:{1} 类型错误", value.ID, value.ShiFuType);
 				flag = false;
 			}
 		}
@@ -159645,7 +159645,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSelfBuildSectTuDiInfo value = item.Value;
 			if (value.ShiFuType != SBSectShiTuType.SBSectShiTuType_FirstDisciple && value.ShiFuType != SBSectShiTuType.SBSectShiTuType_SecondDisciple)
 			{
-				DebugUtility._0024Pdb("Z自建门派.xlsx/弟子配置 SelfBuildSectTuDiInfo ID:{0} ShiFuType:{1} 类型错误", value.ID, value.ShiFuType);
+				DebugUtility._0024rdb("Z自建门派.xlsx/弟子配置 SelfBuildSectTuDiInfo ID:{0} ShiFuType:{1} 类型错误", value.ID, value.ShiFuType);
 				flag = false;
 			}
 		}
@@ -159657,7 +159657,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = true;
 		if (Enumerable.Count(GetAllConfigDataSelfBuildSectWeekRankRewardInfo()) == 0)
 		{
-			DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/周势力结算奖励 至少配置一条");
+			DebugUtility._0024rdb("Z自建门派_赛季.xlsx/周势力结算奖励 至少配置一条");
 			flag = false;
 		}
 		List<ConfigDataSelfBuildSectWeekRankRewardInfo> list = new List<ConfigDataSelfBuildSectWeekRankRewardInfo>();
@@ -159670,12 +159670,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item2.RewardMailTemplateId <= 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/周势力结算奖励 ID:{0} 没有配置 RewardMailTemplateId", item2.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/周势力结算奖励 ID:{0} 没有配置 RewardMailTemplateId", item2.ID);
 				flag = false;
 			}
 			if (item2.DecreaseForcePerWeek > 0)
 			{
-				DebugUtility._0024Pdb("Z自建门派_赛季.xlsx/周势力结算奖励 ID:{0} DecreaseForcePerWeek <= 0", item2.ID);
+				DebugUtility._0024rdb("Z自建门派_赛季.xlsx/周势力结算奖励 ID:{0} DecreaseForcePerWeek <= 0", item2.ID);
 				flag = false;
 			}
 		}
@@ -159689,7 +159689,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (GetConfigDataShenlinjindanTemplateInfo(item.Value.TemplateId) == null)
 			{
-				DebugUtility._0024Pdb("神临金丹的模板信息非法，ID={0} TemplateId={1}", item.Key, item.Value.TemplateId);
+				DebugUtility._0024rdb("神临金丹的模板信息非法，ID={0} TemplateId={1}", item.Key, item.Value.TemplateId);
 				flag = false;
 			}
 		}
@@ -159706,7 +159706,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (value.RewardLevel.Count != value.RewardID.Count)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("神龛在线奖励等级掉落区段和奖励掉落不对应 ID={0}", key);
+				DebugUtility._0024rdb("神龛在线奖励等级掉落区段和奖励掉落不对应 ID={0}", key);
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -159723,12 +159723,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSkillAngerSlotInfo configDataSkillAngerSlotInfo = GetConfigDataSkillAngerSlotInfo(value.AngerSlot);
 				if (configDataSkillAngerSlotInfo == null)
 				{
-					DebugUtility._0024Pdb($"skill Id:{value.ID} is angerSkill but angerSlot Id:{value.AngerSlot} conf is not exist ");
+					DebugUtility._0024rdb($"skill Id:{value.ID} is angerSkill but angerSlot Id:{value.AngerSlot} conf is not exist ");
 					flag = false;
 				}
 				else if (!configDataSkillAngerSlotInfo.AngerSkillIds.Contains(value.ID))
 				{
-					DebugUtility._0024Pdb($"skill Id:{value.ID} is angerSkill but angerSlot Id:{value.AngerSlot} conf is not contains this ");
+					DebugUtility._0024rdb($"skill Id:{value.ID} is angerSkill but angerSlot Id:{value.AngerSlot} conf is not contains this ");
 					flag = false;
 				}
 			}
@@ -159738,7 +159738,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int key = item2.Key;
 			if (GetConfigDataPassiveSkillInfo(key) != null)
 			{
-				DebugUtility._0024Pdb($"skill Id:{key} exist both in SkillInfo and PassiveSkillInfo");
+				DebugUtility._0024rdb($"skill Id:{key} exist both in SkillInfo and PassiveSkillInfo");
 				flag = false;
 			}
 		}
@@ -159756,7 +159756,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSkillRangeInfo value = item.Value;
 			if (dictionary.TryGetValue(value.SrcSkillFromType, out var value2))
 			{
-				DebugUtility._0024Pdb($"SkillRangeInfo Id {value2} and {value.ID} have same FormType:{value.SrcSkillFromType}");
+				DebugUtility._0024rdb($"SkillRangeInfo Id {value2} and {value.ID} have same FormType:{value.SrcSkillFromType}");
 				flag = false;
 			}
 			else
@@ -159775,12 +159775,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSoulExtraCapacityInfo value = item.Value;
 			if (value.ID < 0)
 			{
-				DebugUtility._0024Pdb("兽魂石.xlsx/魂石额外容量 ID:{0} 满级魂石数量{1} 必须不小于0", value.ID, value.ID);
+				DebugUtility._0024rdb("兽魂石.xlsx/魂石额外容量 ID:{0} 满级魂石数量{1} 必须不小于0", value.ID, value.ID);
 				flag = false;
 			}
 			if (value.ExtraCapacity < 0)
 			{
-				DebugUtility._0024Pdb("兽魂石.xlsx/魂石额外容量 ID:{0} 额外容量{1} 必须不小于0", value.ID, value.ExtraCapacity);
+				DebugUtility._0024rdb("兽魂石.xlsx/魂石额外容量 ID:{0} 额外容量{1} 必须不小于0", value.ID, value.ExtraCapacity);
 				flag = false;
 			}
 		}
@@ -159794,7 +159794,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.ItemType == ItemType.ItemType_Soul && GetConfigDataSoulStoneInfo(item.Key) == null)
 			{
-				DebugUtility._0024Pdb("SoulStoneInfo表找不到id:" + item.Key + "的魂魄");
+				DebugUtility._0024rdb("SoulStoneInfo表找不到id:" + item.Key + "的魂魄");
 				flag = false;
 			}
 		}
@@ -159811,28 +159811,28 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSoulSuhunConstInfo value = item.Value;
 			if (value.MinConsumeCount <= 1)
 			{
-				DebugUtility._0024Pdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 魂石最小消耗数 必须大于1", value.ID);
+				DebugUtility._0024rdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 魂石最小消耗数 必须大于1", value.ID);
 				flag = false;
 			}
 			if (value.MinConsumeCount > value.MaxConsumeCount)
 			{
-				DebugUtility._0024Pdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 魂石最小消耗数 不能大于 魂石最大消耗数", value.ID);
+				DebugUtility._0024rdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 魂石最小消耗数 不能大于 魂石最大消耗数", value.ID);
 				flag = false;
 			}
 			if (value.CanLockPropertyCount <= 0)
 			{
-				DebugUtility._0024Pdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 能锁定的最少词条数 必须大于0", value.ID);
+				DebugUtility._0024rdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 能锁定的最少词条数 必须大于0", value.ID);
 				flag = false;
 			}
 			if (value.MaxLockCount < 0 || value.MaxLockCount > 4)
 			{
-				DebugUtility._0024Pdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 词条最大锁定数 必须在[0,4]区间", value.ID);
+				DebugUtility._0024rdb("兽魂石-塑魂.xlsx/塑魂常量 ID:{0} 词条最大锁定数 必须在[0,4]区间", value.ID);
 				flag = false;
 			}
 		}
 		if (num != 1)
 		{
-			DebugUtility._0024Pdb("兽魂石-塑魂.xlsx/塑魂常量 必须且只能配置一条数据");
+			DebugUtility._0024rdb("兽魂石-塑魂.xlsx/塑魂常量 必须且只能配置一条数据");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -159846,7 +159846,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenBattlePlayerCardActionInfo value = item.Value;
 			if (value.PosSelectType != SouShenCardEffectSelectType.SouShenCardEffectSelectType_None && value.PosParam.Count > 0)
 			{
-				DebugUtility._0024Pdb("$S搜神本相_敌方Ai.xlsx/卡牌战斗action信息-固定出牌配置 ID:{0} PosParam 和 PosSelectType 冲突", value.ID);
+				DebugUtility._0024rdb("$S搜神本相_敌方Ai.xlsx/卡牌战斗action信息-固定出牌配置 ID:{0} PosParam 和 PosSelectType 冲突", value.ID);
 				flag = false;
 			}
 		}
@@ -159867,7 +159867,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenBufInfo value = item.Value;
 			if (value.BufType == SouShenBufType.SouShenBufType_PutRandomCardToHandBySamePlayCardCostAndSetCost && value.P2 == 1)
 			{
-				DebugUtility._0024Pdb("S搜神本相_效果.xlsx/卡片buf ID:{0} 该类型效果不能发现英灵卡", item.Key);
+				DebugUtility._0024rdb("S搜神本相_效果.xlsx/卡片buf ID:{0} 该类型效果不能发现英灵卡", item.Key);
 				flag = false;
 			}
 		}
@@ -159884,12 +159884,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.FuncParams.Count < 1)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 					flag = false;
 				}
 				else if (GetConfigDataSouShenBufInfo(value.FuncParams.get_Item(0)) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, value.FuncParams.get_Item(0));
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, value.FuncParams.get_Item(0));
 					flag = false;
 				}
 			}
@@ -159897,12 +159897,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.FuncParams.Count < 1)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 					flag = false;
 				}
 				else if (GetConfigDataActorBufInfo(value.FuncParams.get_Item(0)) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, value.FuncParams.get_Item(0));
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, value.FuncParams.get_Item(0));
 					flag = false;
 				}
 			}
@@ -159910,12 +159910,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.FuncParams.Count < 2)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 					flag = false;
 				}
 				else if (GetConfigDataGroundBufInfo(value.FuncParams.get_Item(0)) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, value.FuncParams.get_Item(0));
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, value.FuncParams.get_Item(0));
 					flag = false;
 				}
 			}
@@ -159923,14 +159923,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.FuncParams.Count < 1)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 					flag = false;
 					continue;
 				}
 				int num = value.FuncParams.get_Item(0);
 				if (num != 0 && num != 1 && num != 2)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, num);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, num);
 					flag = false;
 				}
 			}
@@ -159938,7 +159938,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.FuncParams.Count % 2 != 0)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 					flag = false;
 					continue;
 				}
@@ -159947,7 +159947,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					int num2 = value.FuncParams.get_Item(i);
 					if (!Enum.IsDefined(typeof(SouShenCardCustomConfigDataType), num2))
 					{
-						DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+						DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 						flag = false;
 					}
 				}
@@ -159956,14 +159956,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.FuncParams.Count < 1)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 					flag = false;
 					continue;
 				}
 				int num3 = value.FuncParams.get_Item(0);
 				if (GetConfigDataActorBufInfo(num3) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, num3);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, num3);
 					flag = false;
 				}
 			}
@@ -159975,14 +159975,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				}
 				if (value.FuncParams.Count < 2)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams 无效", item.Key);
 					flag = false;
 					continue;
 				}
 				int num4 = value.FuncParams.get_Item(1);
 				if (GetConfigDataActorBufInfo(num4) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, num4);
+					DebugUtility._0024rdb("S搜神本相_PVP.xlsx/卡牌自定义buf ID:{0} FuncParams:{1} 无效", item.Key, num4);
 					flag = false;
 				}
 			}
@@ -159995,7 +159995,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		bool flag = Enumerable.Count(GetAllConfigDataSouShenCardGameRuleInfo()) == 1;
 		if (!flag)
 		{
-			DebugUtility._0024Pdb("S搜神本相_卡牌.xlsx/卡牌游戏规则 超过1行数据");
+			DebugUtility._0024rdb("S搜神本相_卡牌.xlsx/卡牌游戏规则 超过1行数据");
 		}
 		CheckThrowConfigDataCheckException(flag);
 	}
@@ -160016,12 +160016,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenCardInfo value = item2.Value;
 			if (value.Tags.Contains(SouShenTag.SouShenTag_Weapon) && value.CardType != SouShenCardType.SouShenCardType_Spell)
 			{
-				DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} has Weapon tag but not spell", value.ID);
+				DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} has Weapon tag but not spell", value.ID);
 				flag = false;
 			}
 			if (value.CardType == SouShenCardType.SouShenCardType_None)
 			{
-				DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} == None", value.ID, value.CardType);
+				DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} == None", value.ID, value.CardType);
 				flag = false;
 			}
 			else if (value.CardType == SouShenCardType.SouShenCardType_Character)
@@ -160029,14 +160029,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = GetConfigDataSouShenCharacterCardInfo(item2.Key);
 				if (configDataSouShenCharacterCardInfo == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:Character not CharacterCardConfig", value.ID, value.CardType);
+					DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:Character not CharacterCardConfig", value.ID, value.CardType);
 					flag = false;
 				}
 				else if (configDataSouShenCharacterCardInfo.CharacterId != 199999999)
 				{
 					if (!dictionary.ContainsKey(configDataSouShenCharacterCardInfo.CharacterId))
 					{
-						DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} SouShenCharacterCardInfo:CharacterId:{1} 在 英雄基础信息表.xlsx/英雄基础信息 中不存在", value.ID, configDataSouShenCharacterCardInfo.CharacterId);
+						DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} SouShenCharacterCardInfo:CharacterId:{1} 在 英雄基础信息表.xlsx/英雄基础信息 中不存在", value.ID, configDataSouShenCharacterCardInfo.CharacterId);
 						flag = false;
 					}
 					else
@@ -160049,37 +160049,37 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataSouShenMonsterCardInfo(item2.Key) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:Monster not MonsterCardConfig", value.ID, value.CardType);
+					DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:Monster not MonsterCardConfig", value.ID, value.CardType);
 					flag = false;
 				}
 			}
 			else if (value.CardType == SouShenCardType.SouShenCardType_Spell && GetConfigDataSouShenSpellCardInfo(item2.Key) == null)
 			{
-				DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:Spell not SpellCardConfig", value.ID, value.CardType);
+				DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:Spell not SpellCardConfig", value.ID, value.CardType);
 				flag = false;
 			}
 			if (value.CanComposed)
 			{
 				if (value.CardType != SouShenCardType.SouShenCardType_Monster && value.CardType != SouShenCardType.SouShenCardType_Spell)
 				{
-					DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} CanComposed:true 只能支持 monster&spell 卡", value.ID, value.CardType);
+					DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} CanComposed:true 只能支持 monster&spell 卡", value.ID, value.CardType);
 					flag = false;
 				}
 				if (value.IsNPCOnly)
 				{
-					DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} CanComposed:true 不能同时配置 IsNPCOnly:true", value.ID, value.CardType);
+					DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} CanComposed:true 不能同时配置 IsNPCOnly:true", value.ID, value.CardType);
 					flag = false;
 				}
 				if (!value.IsSupportSouShen)
 				{
-					DebugUtility._0024Pdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} CanComposed:true 定向合成功能 只支持搜神卡片 IsSupportSouShen:{2}", value.ID, value.CardType, value.IsSupportSouShen);
+					DebugUtility._0024rdb("S搜神本相_卡牌.xls/卡牌信息 ID:{0} CardType:{1} CanComposed:true 定向合成功能 只支持搜神卡片 IsSupportSouShen:{2}", value.ID, value.CardType, value.IsSupportSouShen);
 					flag = false;
 				}
 			}
 		}
 		foreach (int key in dictionary.Keys)
 		{
-			DebugUtility._0024Pdb("英雄基础信息表.xlsx/英雄基础信息 ID:{0} 没有在 S搜神本相_卡牌.xls/角色卡信息 中定义，可能是新角色？", key);
+			DebugUtility._0024rdb("英雄基础信息表.xlsx/英雄基础信息 ID:{0} 没有在 S搜神本相_卡牌.xls/角色卡信息 中定义，可能是新角色？", key);
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -160093,17 +160093,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenConstInfo value = item.Value;
 			if (value.GuildHallRefreshTime.Count != 3)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} GuildHallRefreshTime 必须配置3个时刻", value.ID);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} GuildHallRefreshTime 必须配置3个时刻", value.ID);
 				flag = false;
 			}
 			if (value.DailyItemGrantRefresh.Count != 3)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} DailyItemGrantRefresh 必须配置3个时刻", value.ID);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} DailyItemGrantRefresh 必须配置3个时刻", value.ID);
 				flag = false;
 			}
 			if (value.OriginalCardPoolId <= 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} OriginalCardPoolId 必须配置有效的混池id", value.ID);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} OriginalCardPoolId 必须配置有效的混池id", value.ID);
 				flag = false;
 			}
 			bool flag2 = false;
@@ -160117,27 +160117,27 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag2)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} OriginalCardPoolId:{1} 必须配置有效的混池id", value.ID, value.OriginalCardPoolId);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} OriginalCardPoolId:{1} 必须配置有效的混池id", value.ID, value.OriginalCardPoolId);
 				flag = false;
 			}
 			if (value.CardSelectItemId <= 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} CardSelectItemId:{1} 没有配置.", value.ID, value.CardSelectItemId);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} CardSelectItemId:{1} 没有配置.", value.ID, value.CardSelectItemId);
 				flag = false;
 			}
 			if (value.DecomposeItemId <= 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} DecomposeItemId:{1} 没有配置.", value.ID, value.DecomposeItemId);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} DecomposeItemId:{1} 没有配置.", value.ID, value.DecomposeItemId);
 				flag = false;
 			}
 			if (value.CardSelectTimesLimit.Count == 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} CardSelectTimesLimit:{1} 没有配置.", value.ID, value.CardSelectTimesLimit.Count);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} CardSelectTimesLimit:{1} 没有配置.", value.ID, value.CardSelectTimesLimit.Count);
 				flag = false;
 			}
 			if (value.ActiveTaskItemId <= 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} ActiveTaskItemId:{1} 没有配置.", value.ID, value.ActiveTaskItemId);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} ActiveTaskItemId:{1} 没有配置.", value.ID, value.ActiveTaskItemId);
 				flag = false;
 			}
 			foreach (int activeTask in value.ActiveTaskList)
@@ -160145,14 +160145,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataMissionInfo configDataMissionInfo = GetConfigDataMissionInfo(activeTask);
 				if (configDataMissionInfo == null || configDataMissionInfo.MissionType != MissionType.MissionType_SouShenActiveTask)
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 ID:{0} ActiveTaskList:{1} 配置的任务类型不是 SouShenActiveTask", value.ID, activeTask);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 ID:{0} ActiveTaskList:{1} 配置的任务类型不是 SouShenActiveTask", value.ID, activeTask);
 					flag = false;
 				}
 			}
 		}
 		if (Enumerable.Count(GetAllConfigDataSouShenConstInfo()) != 1)
 		{
-			DebugUtility._0024Pdb("S搜神本相_会馆.xls/常量配置 必须且只能配置一条");
+			DebugUtility._0024rdb("S搜神本相_会馆.xls/常量配置 必须且只能配置一条");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -160166,7 +160166,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenEffectInfo value = item.Value;
 			if (value.EffectType == SouShenEffectType.SouShenEffectType_RandomCopyCardFromAll && value.P2 == 1)
 			{
-				DebugUtility._0024Pdb("S搜神本相_效果.xlsx/效果表 ID:{0} 不能全图鉴发现英灵卡", item.Key);
+				DebugUtility._0024rdb("S搜神本相_效果.xlsx/效果表 ID:{0} 不能全图鉴发现英灵卡", item.Key);
 				flag = false;
 			}
 		}
@@ -160181,7 +160181,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenExploreEventInfo value = item.Value;
 			if (GetConfigDataSouShenExploreAreaInfo(value.Area) == null)
 			{
-				DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 归属区域:{1} 不存在", value.ID, value.Area);
+				DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 归属区域:{1} 不存在", value.ID, value.Area);
 				flag = false;
 			}
 			foreach (SouShenExploreEventUnlockCondition unlockCondition in value.UnlockConditions)
@@ -160191,40 +160191,40 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_PreEvent:
 					if (GetConfigDataSouShenExploreEventInfo(unlockCondition.P1) == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 前置事件解锁条件参数1:{1} 不存在", value.ID, unlockCondition.P1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 前置事件解锁条件参数1:{1} 不存在", value.ID, unlockCondition.P1);
 						flag = false;
 					}
 					break;
 				case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_HaveCard:
 					if (GetConfigDataSouShenCardInfo(unlockCondition.P1) == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 拥有卡牌解锁条件参数1:{1} 不存在", value.ID, unlockCondition.P1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 拥有卡牌解锁条件参数1:{1} 不存在", value.ID, unlockCondition.P1);
 						flag = false;
 					}
 					break;
 				case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_CompleteMission:
 					if (GetConfigDataMissionInfo(unlockCondition.P1) == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 完成外部任务解锁条件参数1:{1} 不存在", value.ID, unlockCondition.P1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 完成外部任务解锁条件参数1:{1} 不存在", value.ID, unlockCondition.P1);
 						flag = false;
 					}
 					break;
 				case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_FixedTime:
 					if (unlockCondition.P1 <= 0)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 固定时间间隔解锁条件参数1:{1} 必须大于0", value.ID, unlockCondition.P1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 固定时间间隔解锁条件参数1:{1} 必须大于0", value.ID, unlockCondition.P1);
 						flag = false;
 					}
 					break;
 				case SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_DayPeriod:
 					if (unlockCondition.P1 <= 0 || unlockCondition.P1 > 15)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 时刻解锁条件参数1:{1} 必须为[1, 15]区间的整数", value.ID, unlockCondition.P1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 时刻解锁条件参数1:{1} 必须为[1, 15]区间的整数", value.ID, unlockCondition.P1);
 						flag = false;
 					}
 					break;
 				default:
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 解锁条件类型:{1} 错误", value.ID, unlockCondition.Type);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 解锁条件类型:{1} 错误", value.ID, unlockCondition.Type);
 					flag = false;
 					break;
 				}
@@ -160240,7 +160240,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					configDataBattleSceneInfo = GetConfigDataBattleSceneInfo(value.Param1);
 					if (configDataBattleSceneInfo == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数1:{1} 不存在", value.ID, value.Param1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数1:{1} 不存在", value.ID, value.Param1);
 						flag = false;
 						break;
 					}
@@ -160250,14 +160250,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					configDataBattleSceneInfo2 = GetConfigDataBattleSceneInfo(value.Param2);
 					if (configDataBattleSceneInfo2 == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数2:{1} 不存在", value.ID, value.Param2);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数2:{1} 不存在", value.ID, value.Param2);
 						flag = false;
 						break;
 					}
 				}
 				if (configDataBattleSceneInfo == null && configDataBattleSceneInfo2 == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型必须配置至少一个战斗场景", value.ID);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型必须配置至少一个战斗场景", value.ID);
 					flag = false;
 				}
 				break;
@@ -160271,7 +160271,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					configDataBattleSceneInfo5 = GetConfigDataBattleSceneInfo(value.Param1);
 					if (configDataBattleSceneInfo5 == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数1:{1} 不存在", value.ID, value.Param1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数1:{1} 不存在", value.ID, value.Param1);
 						flag = false;
 						break;
 					}
@@ -160281,24 +160281,24 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					configDataBattleSceneInfo6 = GetConfigDataBattleSceneInfo(value.Param2);
 					if (configDataBattleSceneInfo6 == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数2:{1} 不存在", value.ID, value.Param2);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数2:{1} 不存在", value.ID, value.Param2);
 						flag = false;
 						break;
 					}
 				}
 				if (configDataBattleSceneInfo5 == null && configDataBattleSceneInfo6 == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型必须配置至少一个战斗场景", value.ID);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型必须配置至少一个战斗场景", value.ID);
 					flag = false;
 				}
 				if (GetConfigDataSouShenMonsterRefinerNPCInfo(value.Param3) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 妖术师战斗参数3:{1} NPC妖术师不存在", value.ID, value.Param3);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 妖术师战斗参数3:{1} NPC妖术师不存在", value.ID, value.Param3);
 					flag = false;
 				}
 				if (value.Param4 != 0 && GetConfigDataSouShenMonsterRefinerNPCInfo(value.Param4) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 妖术师战斗参数4:{1} 我方妖术师不存在", value.ID, value.Param4);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 妖术师战斗参数4:{1} 我方妖术师不存在", value.ID, value.Param4);
 					flag = false;
 				}
 				break;
@@ -160312,7 +160312,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					configDataBattleSceneInfo3 = GetConfigDataBattleSceneInfo(value.Param1);
 					if (configDataBattleSceneInfo3 == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数1:{1} 不存在", value.ID, value.Param1);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数1:{1} 不存在", value.ID, value.Param1);
 						flag = false;
 						break;
 					}
@@ -160322,19 +160322,19 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					configDataBattleSceneInfo4 = GetConfigDataBattleSceneInfo(value.Param2);
 					if (configDataBattleSceneInfo4 == null)
 					{
-						DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数2:{1} 不存在", value.ID, value.Param2);
+						DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型参数2:{1} 不存在", value.ID, value.Param2);
 						flag = false;
 						break;
 					}
 				}
 				if (configDataBattleSceneInfo3 == null && configDataBattleSceneInfo4 == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型必须配置至少一个战斗场景", value.ID);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 战斗触发类型必须配置至少一个战斗场景", value.ID);
 					flag = false;
 				}
 				if (value.Param3 != 0 && GetConfigDataSouShenMonsterRefinerNPCInfo(value.Param3) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} Boss战斗参数3:{1} 我方妖术师不存在", value.ID, value.Param3);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} Boss战斗参数3:{1} 我方妖术师不存在", value.ID, value.Param3);
 					flag = false;
 				}
 				break;
@@ -160342,12 +160342,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_Dialogue:
 				if (GetConfigDataDialogueInfo(value.Param1) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 对话触发类型参数1:{1} 不存在", value.ID, value.Param1);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 对话触发类型参数1:{1} 不存在", value.ID, value.Param1);
 					flag = false;
 				}
 				break;
 			default:
-				DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 触发类型:{1} 错误", value.ID, value.TriggerType);
+				DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 触发类型:{1} 错误", value.ID, value.TriggerType);
 				flag = false;
 				break;
 			case SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_None:
@@ -160361,12 +160361,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = GetConfigDataSouShenExploreEventInfo(activeFixedTimeEvent);
 				if (configDataSouShenExploreEventInfo == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 激活固定时间间隔的事件:{1} 不存在", value.ID, activeFixedTimeEvent);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 激活固定时间间隔的事件:{1} 不存在", value.ID, activeFixedTimeEvent);
 					flag = false;
 				}
 				else if (configDataSouShenExploreEventInfo.UnlockConditions.Find((SouShenExploreEventUnlockCondition souShenExploreEventUnlockCondition) => souShenExploreEventUnlockCondition.Type == SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_FixedTime) == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 激活固定时间间隔的事件:{1} 不是 时间间隔事件", value.ID, activeFixedTimeEvent);
+					DebugUtility._0024rdb("S搜神本相_探索.xlsx/事件信息 ID:{0} 激活固定时间间隔的事件:{1} 不是 时间间隔事件", value.ID, activeFixedTimeEvent);
 					flag = false;
 				}
 			}
@@ -160389,7 +160389,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenGuildHallMonsterRefinerInfo value = item.Value;
 			if (value.RewardCardsInfo.Count == 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo:{1} 至少配置一个", value.ID, value.RewardCardsInfo.Count);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo:{1} 至少配置一个", value.ID, value.RewardCardsInfo.Count);
 				flag = false;
 			}
 			HashSet<int> hashSet = new HashSet<int>();
@@ -160399,39 +160399,39 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo = GetConfigDataSouShenCardInfo(item2.CardId);
 				if (configDataSouShenCardInfo == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo CardId:{1} SouShenCardInfo 没有配置或者配置不存在", value.ID, item2.CardId);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo CardId:{1} SouShenCardInfo 没有配置或者配置不存在", value.ID, item2.CardId);
 					flag = false;
 					break;
 				}
 				if (!configDataSouShenCardInfo.IsOriginalCard())
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo CardId:{1} CardType:{2} 只能是怪物卡或者法术卡", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo CardId:{1} CardType:{2} 只能是怪物卡或者法术卡", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
 					flag = false;
 					break;
 				}
 				if (configDataSouShenCardInfo.IsDisabled || configDataSouShenCardInfo.IsNPCOnly)
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo CardId:{1} CardType:{2} 卡片被禁用 or IsNPCOnly=true", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo CardId:{1} CardType:{2} 卡片被禁用 or IsNPCOnly=true", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
 					flag = false;
 					break;
 				}
 			}
 			if (hashSet.Count != value.RewardCardsInfo.Count)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo 有重复的卡", value.ID);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} RewardCardsInfo 有重复的卡", value.ID);
 				flag = false;
 				break;
 			}
 			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = GetConfigDataSouShenMonsterRefinerNPCInfo(value.ID);
 			if (configDataSouShenMonsterRefinerNPCInfo == null)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} 没有配置对应的 S搜神本相_会馆.xls/NPC妖术师配置 SouShenMonsterRefinerNPCInfo", value.ID);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} 没有配置对应的 S搜神本相_会馆.xls/NPC妖术师配置 SouShenMonsterRefinerNPCInfo", value.ID);
 				flag = false;
 				break;
 			}
 			if (list.Contains(configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner))
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} 对应的 S搜神本相_会馆.xls/NPC妖术师配置 的 MonsterRefiner:{1} 不能重复", value.ID, configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/会馆妖术师 ID:{0} 对应的 S搜神本相_会馆.xls/NPC妖术师配置 的 MonsterRefiner:{1} 不能重复", value.ID, configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner);
 				flag = false;
 				break;
 			}
@@ -160458,14 +160458,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value3 == null)
 				{
-					DebugUtility._0024Pdb("S搜神本相_炼妖师.xlsx/炼妖师 ID:{0} CharacterId:{1} 必须在 S搜神本相_卡牌.xlsx/角色卡信息中 CharacterId 定义", value2.ID, value2.CharacterId);
+					DebugUtility._0024rdb("S搜神本相_炼妖师.xlsx/炼妖师 ID:{0} CharacterId:{1} 必须在 S搜神本相_卡牌.xlsx/角色卡信息中 CharacterId 定义", value2.ID, value2.CharacterId);
 					flag = false;
 					break;
 				}
 			}
 			else if (value3 != null)
 			{
-				DebugUtility._0024Pdb("S搜神本相_炼妖师.xlsx/炼妖师 ID:{0} CharacterId:{1} 不能在 S搜神本相_卡牌.xlsx/角色卡信息中 CharacterId 定义", value2.ID, value2.CharacterId);
+				DebugUtility._0024rdb("S搜神本相_炼妖师.xlsx/炼妖师 ID:{0} CharacterId:{1} 不能在 S搜神本相_卡牌.xlsx/角色卡信息中 CharacterId 定义", value2.ID, value2.CharacterId);
 				flag = false;
 				break;
 			}
@@ -160473,7 +160473,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (list.Contains(value2.CharacterId))
 				{
-					DebugUtility._0024Pdb("S搜神本相_炼妖师.xlsx/炼妖师 ID:{0} CharacterId:{1} 兼具角色卡的炼妖师 不能重复定义", value2.ID, value2.CharacterId);
+					DebugUtility._0024rdb("S搜神本相_炼妖师.xlsx/炼妖师 ID:{0} CharacterId:{1} 兼具角色卡的炼妖师 不能重复定义", value2.ID, value2.CharacterId);
 					flag = false;
 					break;
 				}
@@ -160491,12 +160491,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenMonsterRefinerNPCInfo value = item.Value;
 			if (value.MonsterRefiner <= 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师配置 ID:{0} MonsterRefiner:{1} 必须配置", value.ID, value.MonsterRefiner);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师配置 ID:{0} MonsterRefiner:{1} 必须配置", value.ID, value.MonsterRefiner);
 				flag = false;
 			}
 			if (value.NPCCardGroupId <= 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师配置 ID:{0} NPCCardGroupId:{1} 必须配置", value.ID, value.NPCCardGroupId);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师配置 ID:{0} NPCCardGroupId:{1} 必须配置", value.ID, value.NPCCardGroupId);
 				flag = false;
 			}
 		}
@@ -160511,7 +160511,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenNPCCardGroupInfo value = item.Value;
 			if (value.OriginalCardsInfo.Count == 0 && value.CharCardsInfo.Count == 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo:{1} CharCardsInfo:{2} 至少配置一个", value.ID, value.OriginalCardsInfo.Count, value.CharCardsInfo.Count);
+				DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo:{1} CharCardsInfo:{2} 至少配置一个", value.ID, value.OriginalCardsInfo.Count, value.CharCardsInfo.Count);
 				flag = false;
 			}
 			List<int> list = null;
@@ -160525,20 +160525,20 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo = GetConfigDataSouShenCardInfo(item2.CardId);
 				if (configDataSouShenCardInfo == null || configDataSouShenCardInfo.IsDisabled)
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo CardId:{1} SouShenCardInfo 没有配置或者配置不存在", value.ID, item2.CardId);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo CardId:{1} SouShenCardInfo 没有配置或者配置不存在", value.ID, item2.CardId);
 					flag = false;
 					break;
 				}
 				if (!configDataSouShenCardInfo.IsOriginalCard())
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo CardId:{1} CardType:{2} 只能是怪物卡或者法术卡", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo CardId:{1} CardType:{2} 只能是怪物卡或者法术卡", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
 					flag = false;
 					break;
 				}
 				list?.AddUnique(configDataSouShenCardInfo.ID);
 				if (hashSet.Contains(configDataSouShenCardInfo.ID))
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo CardId:{1} CardType:{2} 怪物卡或者法术卡 卡号重复使用", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} OriginalCardsInfo CardId:{1} CardType:{2} 怪物卡或者法术卡 卡号重复使用", value.ID, item2.CardId, configDataSouShenCardInfo.CardType);
 					flag = false;
 					break;
 				}
@@ -160554,13 +160554,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo2 = GetConfigDataSouShenCardInfo(configDataSouShenNPCCardGroupCharInfo.CardId);
 				if (configDataSouShenCardInfo2 == null || configDataSouShenCardInfo2.IsDisabled)
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} CharCardsInfo CardId:{1} SouShenCardInfo 没有配置或者配置不存在", value.ID, item3);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} CharCardsInfo CardId:{1} SouShenCardInfo 没有配置或者配置不存在", value.ID, item3);
 					flag = false;
 					break;
 				}
 				if (configDataSouShenCardInfo2.IsOriginalCard())
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组英灵卡 ID:{0} CardId:{1} 只能是角色卡", item3, configDataSouShenNPCCardGroupCharInfo.CardId);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组英灵卡 ID:{0} CardId:{1} 只能是角色卡", item3, configDataSouShenNPCCardGroupCharInfo.CardId);
 					flag = false;
 					break;
 				}
@@ -160593,14 +160593,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					}
 					if (!flag2)
 					{
-						DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组英灵卡 ID:{0} CardId:{1} SkillId:{2} 不存在", item3, configDataSouShenNPCCardGroupCharInfo.CardId, item4);
+						DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组英灵卡 ID:{0} CardId:{1} SkillId:{2} 不存在", item3, configDataSouShenNPCCardGroupCharInfo.CardId, item4);
 						flag = false;
 					}
 				}
 				list?.Add(configDataSouShenCardInfo2.ID);
 				if (hashSet.Contains(configDataSouShenCardInfo2.ID))
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组 英灵卡 ID:{0} CharCardsInfo CardId:{1} CardType:{2} 卡号重复使用", value.ID, configDataSouShenCardInfo2.ID, configDataSouShenCardInfo2.CardType);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组 英灵卡 ID:{0} CharCardsInfo CardId:{1} CardType:{2} 卡号重复使用", value.ID, configDataSouShenCardInfo2.ID, configDataSouShenCardInfo2.CardType);
 					flag = false;
 					break;
 				}
@@ -160610,7 +160610,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (list == null || !list.Contains(item5))
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} FixedCardSequence CardId:{1} 不存在", item.Key, item5);
+					DebugUtility._0024rdb("S搜神本相_会馆.xls/NPC妖术师卡组 ID:{0} FixedCardSequence CardId:{1} 不存在", item.Key, item5);
 					flag = false;
 				}
 			}
@@ -160626,7 +160626,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenOriginalCardPoolInfo value = item.Value;
 			if (value.OriginalCardId <= 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_会馆.xlsx/原创卡抽卡大混池 ID:{0} 必须配置 OriginalCardId:{1}", value.ID, value.OriginalCardId);
+				DebugUtility._0024rdb("S搜神本相_会馆.xlsx/原创卡抽卡大混池 ID:{0} 必须配置 OriginalCardId:{1}", value.ID, value.OriginalCardId);
 				flag = false;
 				break;
 			}
@@ -160635,13 +160635,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!configDataSouShenCardInfo.IsOriginalCard())
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xlsx/原创卡抽卡大混池 ID:{0} OriginalCardId:{1} 只能是原创卡, cardType:{2}", value.ID, value.OriginalCardId, configDataSouShenCardInfo.CardType);
+					DebugUtility._0024rdb("S搜神本相_会馆.xlsx/原创卡抽卡大混池 ID:{0} OriginalCardId:{1} 只能是原创卡, cardType:{2}", value.ID, value.OriginalCardId, configDataSouShenCardInfo.CardType);
 					flag = false;
 					break;
 				}
 				if (configDataSouShenCardInfo.IsDisabled || configDataSouShenCardInfo.IsNPCOnly)
 				{
-					DebugUtility._0024Pdb("S搜神本相_会馆.xlsx/原创卡抽卡大混池 ID:{0} OriginalCardId:{1} IsDisabled=true or IsNPCOnly=true", value.ID, value.OriginalCardId);
+					DebugUtility._0024rdb("S搜神本相_会馆.xlsx/原创卡抽卡大混池 ID:{0} OriginalCardId:{1} IsDisabled=true or IsNPCOnly=true", value.ID, value.OriginalCardId);
 					flag = false;
 					break;
 				}
@@ -160658,42 +160658,42 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenPVPConstInfo value = item.Value;
 			if (value.battleSceneIds.Count == 0)
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} battleSceneIds:{1} 未配置", value.ID, value.battleSceneIds.Count);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} battleSceneIds:{1} 未配置", value.ID, value.battleSceneIds.Count);
 				flag = false;
 			}
 			if (!DateTime.TryParse(value.PVPStartDate, out var _))
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} PVPStartDate:{1} format error.", value.ID, value.PVPStartDate);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} PVPStartDate:{1} format error.", value.ID, value.PVPStartDate);
 				flag = false;
 			}
 			if (!DateTime.TryParse(value.PVPEndDate, out var _))
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} PVPEndDate:{1} format error.", value.ID, value.PVPEndDate);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} PVPEndDate:{1} format error.", value.ID, value.PVPEndDate);
 				flag = false;
 			}
 			foreach (MatchTimeInfo matchTime in value.MatchTimes)
 			{
 				if (matchTime.EndWeekDay < matchTime.BeginWeekDay)
 				{
-					DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} MatchTimes EndWeekDay:{1} < BeginWeekDay:{2}", value.ID, matchTime.EndWeekDay, matchTime.BeginWeekDay);
+					DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} MatchTimes EndWeekDay:{1} < BeginWeekDay:{2}", value.ID, matchTime.EndWeekDay, matchTime.BeginWeekDay);
 					flag = false;
 				}
 			}
 			if (!DateTime.TryParse(value.AlterEffectBeginTime, out var _))
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} AlterEffectBeginTime:{1} format error.", value.ID, value.AlterEffectBeginTime);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} AlterEffectBeginTime:{1} format error.", value.ID, value.AlterEffectBeginTime);
 				flag = false;
 			}
 			if (value.WeekFirstWinDate == null)
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
 				flag = false;
 				continue;
 			}
 			string[] array = value.WeekFirstWinDate.Split(':');
 			if (array.Length != 2)
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
 				flag = false;
 				continue;
 			}
@@ -160701,20 +160701,20 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int.TryParse(array[0], out result4);
 			if (result4 < 0 || result4 > 6)
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
 				flag = false;
 			}
 			int result5 = -1;
 			int.TryParse(array[1], out result5);
 			if (result5 < 0 || result5 > 23)
 			{
-				DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
+				DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 ID:{0} WeekFirstWinDate:{1} format error.", value.ID, value.WeekFirstWinDate);
 				flag = false;
 			}
 		}
 		if (Enumerable.Count(GetAllConfigDataSouShenPVPConstInfo()) != 1)
 		{
-			DebugUtility._0024Pdb("S搜神本相_PVP.xls/PVP常量配置 必须且只能配置一条");
+			DebugUtility._0024rdb("S搜神本相_PVP.xls/PVP常量配置 必须且只能配置一条");
 			flag = false;
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -160728,7 +160728,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenSelectCardPoolGroupInfo value = item.Value;
 			if (value.CardItems.Count == 0)
 			{
-				DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包概率分组 ID:{0} CardItems:{1} 没有配置", value.ID, value.CardItems.Count);
+				DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包概率分组 ID:{0} CardItems:{1} 没有配置", value.ID, value.CardItems.Count);
 				flag = false;
 			}
 		}
@@ -160743,12 +160743,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenSelectCardPoolInfo value = item.Value;
 			if (value.TicketNum < 0)
 			{
-				DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包表 ID:{0} TicketNum:{1} < 0", value.ID, value.TicketNum);
+				DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包表 ID:{0} TicketNum:{1} < 0", value.ID, value.TicketNum);
 				flag = false;
 			}
 			if (value.Groups.Count == 0)
 			{
-				DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包表 ID:{0} Groups:{1} 没有配置", value.ID, value.Groups.Count);
+				DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包表 ID:{0} Groups:{1} 没有配置", value.ID, value.Groups.Count);
 				flag = false;
 			}
 			if (value.MinimumGuarantee <= 0)
@@ -160766,7 +160766,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (!flag2)
 			{
-				DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包表 ID:{0} MinimumGuarantee:{1} >0 没有配置 rare 的组", value.ID, value.MinimumGuarantee);
+				DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包表 ID:{0} MinimumGuarantee:{1} >0 没有配置 rare 的组", value.ID, value.MinimumGuarantee);
 				flag = false;
 			}
 		}
@@ -160784,28 +160784,28 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo = GetConfigDataSouShenCardInfo(cardItem.CardId);
 				if (configDataSouShenCardInfo == null)
 				{
-					DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} 在 SouShenCardInfo 中不存在", value.ID, cardItem.CardId);
+					DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} 在 SouShenCardInfo 中不存在", value.ID, cardItem.CardId);
 					flag = false;
 					continue;
 				}
 				if (configDataSouShenCardInfo.CardType != cardItem.CardType)
 				{
-					DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} 和 SouShenCardInfo 中配置的不一致", value.ID, cardItem.CardId, cardItem.CardType);
+					DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} 和 SouShenCardInfo 中配置的不一致", value.ID, cardItem.CardId, cardItem.CardType);
 					flag = false;
 				}
 				if (cardItem.CardType != SouShenCardType.SouShenCardType_Monster && cardItem.CardType != SouShenCardType.SouShenCardType_Spell)
 				{
-					DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} 只支持 Monster和Spell", value.ID, cardItem.CardId, cardItem.CardType);
+					DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} 只支持 Monster和Spell", value.ID, cardItem.CardId, cardItem.CardType);
 					flag = false;
 				}
 				if (cardItem.Num <= 0)
 				{
-					DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} Num:{3} 必须 > 0", value.ID, cardItem.CardId, cardItem.CardType, cardItem.Num);
+					DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} Num:{3} 必须 > 0", value.ID, cardItem.CardId, cardItem.CardType, cardItem.Num);
 					flag = false;
 				}
 				if (!configDataSouShenCardInfo.IsSupportSouShen || configDataSouShenCardInfo.IsDisabled || configDataSouShenCardInfo.IsNPCOnly)
 				{
-					DebugUtility._0024Pdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} 配置的卡 IsSupportSouShen:{3} IsDisabled:{4} IsNPCOnly:{5}", value.ID, cardItem.CardId, cardItem.CardType, configDataSouShenCardInfo.IsSupportSouShen, configDataSouShenCardInfo.IsDisabled, configDataSouShenCardInfo.IsNPCOnly);
+					DebugUtility._0024rdb("$S搜神本相_抽卡.xlsx/卡包卡片信息 ID:{0} CardId:{1} CardType{2} 配置的卡 IsSupportSouShen:{3} IsDisabled:{4} IsNPCOnly:{5}", value.ID, cardItem.CardId, cardItem.CardType, configDataSouShenCardInfo.IsSupportSouShen, configDataSouShenCardInfo.IsDisabled, configDataSouShenCardInfo.IsNPCOnly);
 					flag = false;
 				}
 			}
@@ -160823,13 +160823,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataEquipSeparatorTypeInfo(value.Param1) == null)
 				{
-					DebugUtility._0024Pdb("StaticActorPool(特殊角色池).xlsx/静态角色池 ID:{0} PoolType:{1} 配置的 Param1{2} 没有在 P配装分离.xlsx/配装存储配置 中定义", value.ID, value.PoolType, value.Param1);
+					DebugUtility._0024rdb("StaticActorPool(特殊角色池).xlsx/静态角色池 ID:{0} PoolType:{1} 配置的 Param1{2} 没有在 P配装分离.xlsx/配装存储配置 中定义", value.ID, value.PoolType, value.Param1);
 					flag = false;
 				}
 			}
 			else if (value.PoolType == StaticActorPoolType.StaticActorPoolType_BotGame && GetConfigDataBotGameEntryInfo(value.Param1) == null)
 			{
-				DebugUtility._0024Pdb("StaticActorPool(特殊角色池).xlsx/静态角色池 ID:{0} PoolType:{1} 配置的 Param1{2} 没有在 X下注玩法.xlsx/下注入口 中定义", value.ID, value.PoolType, value.Param1);
+				DebugUtility._0024rdb("StaticActorPool(特殊角色池).xlsx/静态角色池 ID:{0} PoolType:{1} 配置的 Param1{2} 没有在 X下注玩法.xlsx/下注入口 中定义", value.ID, value.PoolType, value.Param1);
 				flag = false;
 			}
 		}
@@ -160846,7 +160846,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int count = value.ItemRecycleExchangeInfo.Count;
 			if (count > 1 && count != value.ItemRecycleRule.Count)
 			{
-				DebugUtility._0024Pdb("StoreInfo ID:{0} ItemRecycleExchangeInfo count:{1} error", item.Key, count);
+				DebugUtility._0024rdb("StoreInfo ID:{0} ItemRecycleExchangeInfo count:{1} error", item.Key, count);
 				flag = false;
 				break;
 			}
@@ -160866,7 +160866,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (dictionary.TryGetValue(key, out var value2) && configDataOperationalActivityInfo.ActivityType != OperationalActivityType.OperationalActivityType_BackFlow)
 					{
-						DebugUtility._0024Pdb("ActivityID:{0}, RecycleItem type:{1}, id:{2} already in ActivityID:{3}", value.ActivityID, item2.ItemType, item2.ItemId, value2);
+						DebugUtility._0024rdb("ActivityID:{0}, RecycleItem type:{1}, id:{2} already in ActivityID:{3}", value.ActivityID, item2.ItemType, item2.ItemId, value2);
 						flag = false;
 					}
 					else
@@ -160887,7 +160887,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			int battleSceneId = item.Value.BattleSceneId;
 			if (GetConfigDataBattleSceneInfo(battleSceneId) == null)
 			{
-				DebugUtility._0024Pdb("Counld not find BattleSceneInfo:{0} in SwordCompetitionBattleInfo.BattleSceneId", battleSceneId);
+				DebugUtility._0024rdb("Counld not find BattleSceneInfo:{0} in SwordCompetitionBattleInfo.BattleSceneId", battleSceneId);
 				flag = false;
 			}
 		}
@@ -160903,7 +160903,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataSwordCompetitionPointInfo(swordCompetitionPointId) == null)
 				{
-					DebugUtility._0024Pdb("Counld not find SwordCompetitionPointInfo:{0} in SwordCompetitionChapterInfo.SwordCompetitionPointIds", swordCompetitionPointId);
+					DebugUtility._0024rdb("Counld not find SwordCompetitionPointInfo:{0} in SwordCompetitionChapterInfo.SwordCompetitionPointIds", swordCompetitionPointId);
 					flag = false;
 				}
 			}
@@ -160918,14 +160918,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (GetConfigDataSwordCompetitionPointInfo(item.Value.UnlockPointIds) == null)
 			{
-				DebugUtility._0024Pdb("Counld not find SwordCompetitionPointInfo:{0} in SwordCompetitionCharacterInfo.UnlockPointIds", item.Value.UnlockPointIds);
+				DebugUtility._0024rdb("Counld not find SwordCompetitionPointInfo:{0} in SwordCompetitionCharacterInfo.UnlockPointIds", item.Value.UnlockPointIds);
 				flag = false;
 			}
 			foreach (int swordAchievement in item.Value.SwordAchievements)
 			{
 				if (GetConfigDataMissionInfo(swordAchievement) == null)
 				{
-					DebugUtility._0024Pdb("Counld not find MissionInfo:{0} in SwordCompetitionCharacterInfo.SwordAchievements", swordAchievement);
+					DebugUtility._0024rdb("Counld not find MissionInfo:{0} in SwordCompetitionCharacterInfo.SwordAchievements", swordAchievement);
 					flag = false;
 				}
 			}
@@ -160943,7 +160943,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataSwordCompetitionPointInfo(unlockPointId) == null)
 				{
-					DebugUtility._0024Pdb("Counld not find SwordCompetitionPointInfo:{0} in SwordCompetitionPointInfo.UnlockPointIds", unlockPointId);
+					DebugUtility._0024rdb("Counld not find SwordCompetitionPointInfo:{0} in SwordCompetitionPointInfo.UnlockPointIds", unlockPointId);
 					flag = false;
 				}
 			}
@@ -160951,13 +160951,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (GetConfigDataSwordCompetitionBattleInfo(value.SwordCompetitionBattleId) == null)
 				{
-					DebugUtility._0024Pdb("Counld not find SwordCompetitionBattleInfo:{0} in SwordCompetitionPointInfo.SwordCompetitionBattleId", value.SwordCompetitionBattleId);
+					DebugUtility._0024rdb("Counld not find SwordCompetitionBattleInfo:{0} in SwordCompetitionPointInfo.SwordCompetitionBattleId", value.SwordCompetitionBattleId);
 					flag = false;
 				}
 			}
 			else if (value.SwordCompetitionType == SwordCompetitionType.SwordCompetitionType_Dialog && GetConfigDataDialogueInfo(value.DialogPointId) == null)
 			{
-				DebugUtility._0024Pdb("Counld not find DialogueInfo:{0} in SwordCompetitionPointInfo.DialogPointId", value.DialogPointId);
+				DebugUtility._0024rdb("Counld not find DialogueInfo:{0} in SwordCompetitionPointInfo.DialogPointId", value.DialogPointId);
 				flag = false;
 			}
 		}
@@ -161574,14 +161574,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				if (value.P1 == 7 && value.P2 != 0 && !Enum.IsDefined(typeof(TearlessGateMonsterType), value.P2))
 				{
 					flag = false;
-					DebugUtility._0024Pdb($"TearlessGateGridFilterInfo invalid MonsterType:{value.P2} id:{item.Key}");
+					DebugUtility._0024rdb($"TearlessGateGridFilterInfo invalid MonsterType:{value.P2} id:{item.Key}");
 				}
 				break;
 			case TearlessGateGridFilterType.TearlessGateGridFilterType_SkillFormType:
 				if (!Enum.IsDefined(typeof(SkillFormType), value.P1))
 				{
 					flag = false;
-					DebugUtility._0024Pdb($"TearlessGateGridFilterInfo invalid SkillFormType:{value.P1} id:{item.Key}");
+					DebugUtility._0024rdb($"TearlessGateGridFilterInfo invalid SkillFormType:{value.P1} id:{item.Key}");
 				}
 				break;
 			}
@@ -161614,7 +161614,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (configDataTreasureBoxItemInfo.SelectCount != 1)
 			{
 				flag = false;
-				DebugUtility._0024Pdb(string.Format(" Item_手选宝箱扩展.xlsx/自动分解手选箱 ID:{0} 对应 Item.xlsx/手选宝箱 ID:{0} SelectCount:{1} 必须 == 1", value.ID, configDataTreasureBoxItemInfo.SelectCount));
+				DebugUtility._0024rdb(string.Format(" Item_手选宝箱扩展.xlsx/自动分解手选箱 ID:{0} 对应 Item.xlsx/手选宝箱 ID:{0} SelectCount:{1} 必须 == 1", value.ID, configDataTreasureBoxItemInfo.SelectCount));
 			}
 			int num = 0;
 			foreach (ItemInfo item3 in configDataTreasureBoxItemInfo.Items)
@@ -161626,7 +161626,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (num != 1)
 			{
-				DebugUtility._0024Pdb(string.Format(" Item_手选宝箱扩展.xlsx/自动分解手选箱 ID:{0} 对应 Item.xlsx/手选宝箱 ID:{0} Items 物品列表中必须包含一个万能材料, 当前万能材料数:{1}", value.ID, num));
+				DebugUtility._0024rdb(string.Format(" Item_手选宝箱扩展.xlsx/自动分解手选箱 ID:{0} 对应 Item.xlsx/手选宝箱 ID:{0} Items 物品列表中必须包含一个万能材料, 当前万能材料数:{1}", value.ID, num));
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -161643,12 +161643,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(value.NormalUnlockItem);
 				if (configDataItemInfo == null)
 				{
-					DebugUtility._0024Pdb("D典藏.xlsx/典藏盒信息 ID:{0} NormalUnlockItem:{1} 没有在 Item.xls/道具 中配置 ", item.Key, value.NormalUnlockItem);
+					DebugUtility._0024rdb("D典藏.xlsx/典藏盒信息 ID:{0} NormalUnlockItem:{1} 没有在 Item.xls/道具 中配置 ", item.Key, value.NormalUnlockItem);
 					flag = false;
 				}
 				else if (configDataItemInfo.ItemType != ItemType.ItemType_ULRBoxItem)
 				{
-					DebugUtility._0024Pdb("D典藏.xlsx/典藏盒信息 ID:{0} NormalUnlockItem:{1} 在 Item.xls/道具 ItemType:{2} != ULRBoxItem", item.Key, value.NormalUnlockItem, configDataItemInfo.ItemType);
+					DebugUtility._0024rdb("D典藏.xlsx/典藏盒信息 ID:{0} NormalUnlockItem:{1} 在 Item.xls/道具 ItemType:{2} != ULRBoxItem", item.Key, value.NormalUnlockItem, configDataItemInfo.ItemType);
 					flag = false;
 				}
 			}
@@ -161657,18 +161657,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataItemInfo configDataItemInfo2 = GetConfigDataItemInfo(value.ULRUnlockItem);
 				if (configDataItemInfo2 == null)
 				{
-					DebugUtility._0024Pdb("D典藏.xlsx/典藏盒信息 ID:{0} ULRUnlockItem:{1} 没有在 Item.xls/道具 中配置 ", item.Key, value.ULRUnlockItem);
+					DebugUtility._0024rdb("D典藏.xlsx/典藏盒信息 ID:{0} ULRUnlockItem:{1} 没有在 Item.xls/道具 中配置 ", item.Key, value.ULRUnlockItem);
 					flag = false;
 				}
 				else if (configDataItemInfo2.ItemType != ItemType.ItemType_ULRBoxItem)
 				{
-					DebugUtility._0024Pdb("D典藏.xlsx/典藏盒信息 ID:{0} ULRUnlockItem:{1} 在 Item.xls/道具 ItemType:{2} != ULRBoxItem", item.Key, value.ULRUnlockItem, configDataItemInfo2.ItemType);
+					DebugUtility._0024rdb("D典藏.xlsx/典藏盒信息 ID:{0} ULRUnlockItem:{1} 在 Item.xls/道具 ItemType:{2} != ULRBoxItem", item.Key, value.ULRUnlockItem, configDataItemInfo2.ItemType);
 					flag = false;
 				}
 			}
 			if (value.OtherIds.Count != 2)
 			{
-				DebugUtility._0024Pdb("D典藏.xlsx/典藏盒信息 ID:{0} OtherIds:{1} 必须配置 2项", item.Key, value.OtherIds.Count);
+				DebugUtility._0024rdb("D典藏.xlsx/典藏盒信息 ID:{0} OtherIds:{1} 必须配置 2项", item.Key, value.OtherIds.Count);
 				flag = false;
 			}
 		}
@@ -161683,7 +161683,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataULRBoxStoryInfo value = item.Value;
 			if (value.CharStoryId <= 0)
 			{
-				DebugUtility._0024Pdb("D典藏.xlsx/英灵传信息 ID:{0} CharStoryId:{1} 没有配置 ", item.Key, value.CharStoryId);
+				DebugUtility._0024rdb("D典藏.xlsx/英灵传信息 ID:{0} CharStoryId:{1} 没有配置 ", item.Key, value.CharStoryId);
 				flag = false;
 			}
 		}
@@ -161699,7 +161699,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (value.EnergySuccess == 0 && (value.CharExp != 0 || value.PlayerExp != 0))
 			{
 				flag = false;
-				DebugUtility._0024Pdb($"UnrealSeaLevelInfo(幻海迷城.xlsx--具体战斗关卡) 不扣除体力的关卡，不应该给玩家、英灵经验. ID={value.ID}");
+				DebugUtility._0024rdb($"UnrealSeaLevelInfo(幻海迷城.xlsx--具体战斗关卡) 不扣除体力的关卡，不应该给玩家、英灵经验. ID={value.ID}");
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -161713,7 +161713,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataUnrealSeaLineExtInfo value = item.Value;
 			if (value.LineSections.Count == 0)
 			{
-				DebugUtility._0024Pdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections 不能为空", value.ID);
+				DebugUtility._0024rdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections 不能为空", value.ID);
 				flag = false;
 				break;
 			}
@@ -161723,7 +161723,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataUnrealSeaBattleSectionInfo(lineSection.SectionId) == null)
 					{
-						DebugUtility._0024Pdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections:{1} 在 幻海迷城.xls/纯剧情节点 中未定义", value.ID, lineSection.SectionId);
+						DebugUtility._0024rdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections:{1} 在 幻海迷城.xls/纯剧情节点 中未定义", value.ID, lineSection.SectionId);
 						flag = false;
 						break;
 					}
@@ -161733,13 +161733,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataUnrealSeaDialogSectionInfo(lineSection.SectionId) == null)
 					{
-						DebugUtility._0024Pdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections:{1} 在 幻海迷城.xls/战斗节点 中未定义", value.ID, lineSection.SectionId);
+						DebugUtility._0024rdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections:{1} 在 幻海迷城.xls/战斗节点 中未定义", value.ID, lineSection.SectionId);
 						flag = false;
 						break;
 					}
 					continue;
 				}
-				DebugUtility._0024Pdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections:{1} 不支持的类型:{2}", value.ID, lineSection.SectionId, lineSection.SectionType);
+				DebugUtility._0024rdb("幻海迷城_西游.xls/线性节点控制 ID:{0} LineSections:{1} 不支持的类型:{2}", value.ID, lineSection.SectionId, lineSection.SectionType);
 				flag = false;
 				break;
 			}
@@ -161754,7 +161754,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (item.Value.ReleaseEventIds.Count > 0 && item.Value.ReleaseEventIds.Count != item.Value.EventIds.Count)
 			{
-				DebugUtility._0024Pdb($"路点事件组id:{item.Key} 的EventIds列和ReleaseEventIds列数组长度必须一致");
+				DebugUtility._0024rdb($"路点事件组id:{item.Key} 的EventIds列和ReleaseEventIds列数组长度必须一致");
 				flag = false;
 			}
 		}
@@ -161770,7 +161770,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if ((funcType == WayPointEventFuncType.WayPointEventFuncType_Battle || (uint)(funcType - 3) <= 1u) && GetConfigDataBattleSceneInfo(item.Value.FuncTypeParam) == null)
 			{
 				flag = false;
-				DebugUtility._0024Pdb("路点事件表 id：" + item.Key + " funcTypeParam:" + item.Value.FuncTypeParam + "在BattleSceneInfo表找不到");
+				DebugUtility._0024rdb("路点事件表 id：" + item.Key + " funcTypeParam:" + item.Value.FuncTypeParam + "在BattleSceneInfo表找不到");
 			}
 		}
 		CheckThrowConfigDataCheckException(flag);
@@ -161802,7 +161802,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			if (!dictionary.ContainsKey(item3.Key))
 			{
 				flag = false;
-				DebugUtility._0024Pdb($"没有路线可以到达陆点:{item3.Key}");
+				DebugUtility._0024rdb($"没有路线可以到达陆点:{item3.Key}");
 			}
 		}
 		foreach (KeyValuePair<int, ConfigDataWayPointInfo> item4 in GetAllConfigDataWayPointInfo())
@@ -161820,7 +161820,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataWishJewelryGroupInfo value = item.Value;
 			if (value.Items.Count == 0)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items 没有配置", value.ID);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items 没有配置", value.ID);
 				flag = false;
 			}
 			if (!value.IsRare)
@@ -161843,12 +161843,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					{
 						if (configDataItemInfo.Rarity != Rarity.Rarity_SSR)
 						{
-							DebugUtility._0024Pdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items:{1} 对应的 ItemInfo:{2} Rarity 不是 SSR", value.ID, item2, item3.ItemId);
+							DebugUtility._0024rdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items:{1} 对应的 ItemInfo:{2} Rarity 不是 SSR", value.ID, item2, item3.ItemId);
 							flag = false;
 						}
 						if (configDataItemInfo.ItemType != ItemType.ItemType_EnchantmentScroll)
 						{
-							DebugUtility._0024Pdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items:{1} 对应的 ItemInfo:{2} ItemType 不是 EnchantmentScroll", value.ID, item2, item3.ItemId);
+							DebugUtility._0024rdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items:{1} 对应的 ItemInfo:{2} ItemType 不是 EnchantmentScroll", value.ID, item2, item3.ItemId);
 							flag = false;
 						}
 					}
@@ -161856,7 +161856,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			}
 			if (hashSet.Count != value.Items.Count)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items 定义的卡片有重复的", value.ID);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/饰品组信息信息 ID:{0} Items 定义的卡片有重复的", value.ID);
 				flag = false;
 			}
 		}
@@ -161871,7 +161871,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataWishJewelryItemInfo value = item.Value;
 			if (value.Items.Count == 0)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/饰品信息 ID:{0} Items 没有配置", value.ID);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/饰品信息 ID:{0} Items 没有配置", value.ID);
 				flag = false;
 			}
 			foreach (ItemInfo item2 in value.Items)
@@ -161879,7 +161879,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(item2.ItemId);
 				if (configDataItemInfo != null && configDataItemInfo.ItemType != item2.ItemType)
 				{
-					DebugUtility._0024Pdb("X心愿饰品.xlsx/饰品信息 ID:{0} itemId:{1} 的ItemType:{2} 定义的不一致", value.ID, item2.ItemId, item2.ItemType);
+					DebugUtility._0024rdb("X心愿饰品.xlsx/饰品信息 ID:{0} itemId:{1} 的ItemType:{2} 定义的不一致", value.ID, item2.ItemId, item2.ItemType);
 					flag = false;
 				}
 			}
@@ -161895,7 +161895,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataWishJewelryOperationalInfo value = item.Value;
 			if (value.ExtSelectTimeMax > 0 && value.SingleExtConsumeItems.Count != 1)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/卡池运营活动配置 ID:{0} ExtSelectTimeMax:{1} SingleExtConsumeItems:{2} 配置错误", value.ID, value.ExtSelectTimeMax, value.SingleExtConsumeItems.Count);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/卡池运营活动配置 ID:{0} ExtSelectTimeMax:{1} SingleExtConsumeItems:{2} 配置错误", value.ID, value.ExtSelectTimeMax, value.SingleExtConsumeItems.Count);
 				flag = false;
 			}
 		}
@@ -161910,7 +161910,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataWishJewelryPoolInfo value = item.Value;
 			if (value.FillGroups.Count == 0)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/卡池 ID:{0} FillGroups 没有配置", value.ID);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/卡池 ID:{0} FillGroups 没有配置", value.ID);
 				flag = false;
 			}
 			else
@@ -161920,14 +161920,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataWishJewelryGroupInfo configDataWishJewelryGroupInfo = GetConfigDataWishJewelryGroupInfo(fillGroup);
 					if (configDataWishJewelryGroupInfo != null && configDataWishJewelryGroupInfo.IsRare)
 					{
-						DebugUtility._0024Pdb("X心愿饰品.xlsx/卡池 ID:{0} FillGroups:{1} 配置的 WishJewelryGroupInfo 不能是 IsRare", value.ID, fillGroup);
+						DebugUtility._0024rdb("X心愿饰品.xlsx/卡池 ID:{0} FillGroups:{1} 配置的 WishJewelryGroupInfo 不能是 IsRare", value.ID, fillGroup);
 						flag = false;
 					}
 				}
 			}
 			if (value.CoreGroupID <= 0)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/卡池 ID:{0} CoreGroupID 没有配置", value.ID);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/卡池 ID:{0} CoreGroupID 没有配置", value.ID);
 				flag = false;
 			}
 			else
@@ -161935,18 +161935,18 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataWishJewelryGroupInfo configDataWishJewelryGroupInfo2 = GetConfigDataWishJewelryGroupInfo(value.CoreGroupID);
 				if (configDataWishJewelryGroupInfo2 != null && !configDataWishJewelryGroupInfo2.IsRare)
 				{
-					DebugUtility._0024Pdb("X心愿饰品.xlsx/卡池 ID:{0} CoreGroupID:{1} 配置的 WishJewelryGroupInfo 必须是 IsRare", value.ID, value.CoreGroupID);
+					DebugUtility._0024rdb("X心愿饰品.xlsx/卡池 ID:{0} CoreGroupID:{1} 配置的 WishJewelryGroupInfo 必须是 IsRare", value.ID, value.CoreGroupID);
 					flag = false;
 				}
 			}
 			if (value.GuaranteeTimes <= 0)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/卡池 ID:{0} GuaranteeTimes 没有配置", value.ID);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/卡池 ID:{0} GuaranteeTimes 没有配置", value.ID);
 				flag = false;
 			}
 			if (value.TrackUpTimes <= 0)
 			{
-				DebugUtility._0024Pdb("X心愿饰品.xlsx/卡池 ID:{0} TrackUpTimes 没有配置", value.ID);
+				DebugUtility._0024rdb("X心愿饰品.xlsx/卡池 ID:{0} TrackUpTimes 没有配置", value.ID);
 				flag = false;
 			}
 		}
@@ -161962,7 +161962,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = GetConfigDataSouShenCardInfo(value.ID);
 			if (configDataSouShenCardInfo == null || !configDataSouShenCardInfo.IsSupportXiyou)
 			{
-				DebugUtility._0024Pdb("X西游_肉鸽.xls/[卡牌信息] ID:{0} 必须配置有效的搜神卡片，检查IsSupportXiyou字段", value.ID);
+				DebugUtility._0024rdb("X西游_肉鸽.xls/[卡牌信息] ID:{0} 必须配置有效的搜神卡片，检查IsSupportXiyou字段", value.ID);
 				flag = false;
 			}
 		}
@@ -161984,7 +161984,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					int p2 = effect.P1;
 					if (GetConfigDataXiyouEffectInfo(p2) == null)
 					{
-						DebugUtility._0024Pdb("X西游_事件.xls/[选择事件效果] ID:{0} EffectList Type:TriggerEffect P1={1} 必须配置有效的西游效果id", value.ID, p2);
+						DebugUtility._0024rdb("X西游_事件.xls/[选择事件效果] ID:{0} EffectList Type:TriggerEffect P1={1} 必须配置有效的西游效果id", value.ID, p2);
 						flag = false;
 					}
 					break;
@@ -161994,7 +161994,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					int p = effect.P1;
 					if (GetConfigDataXiyouRelicsInfo(p) == null)
 					{
-						DebugUtility._0024Pdb("X西游_事件.xls/[选择事件效果] ID:{0} EffectList Type:DropRelic P1={1} 必须配置有效的西游遗物id", value.ID, p);
+						DebugUtility._0024rdb("X西游_事件.xls/[选择事件效果] ID:{0} EffectList Type:DropRelic P1={1} 必须配置有效的西游遗物id", value.ID, p);
 						flag = false;
 					}
 					break;
@@ -162018,7 +162018,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p2 = value.P1;
 				if (GetConfigDataXiyouWayPointGroupInfo(p2) == null)
 				{
-					DebugUtility._0024Pdb("X西游_肉鸽.xls/[难度效果信息] ID:{0} Type:ExtraBoss P1={1} 必须配置有效的西游路点组id", value.ID, p2);
+					DebugUtility._0024rdb("X西游_肉鸽.xls/[难度效果信息] ID:{0} Type:ExtraBoss P1={1} 必须配置有效的西游路点组id", value.ID, p2);
 					flag = false;
 				}
 				break;
@@ -162028,7 +162028,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p = value.P1;
 				if (GetConfigDataXiyouRelicsInfo(p) == null)
 				{
-					DebugUtility._0024Pdb("X西游_肉鸽.xls/[难度效果信息] ID:{0} Type:AddRelic P1={1} 必须配置有效的西游遗物id", value.ID, p);
+					DebugUtility._0024rdb("X西游_肉鸽.xls/[难度效果信息] ID:{0} Type:AddRelic P1={1} 必须配置有效的西游遗物id", value.ID, p);
 					flag = false;
 				}
 				break;
@@ -162052,7 +162052,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataSouShenCardInfo configDataSouShenCardInfo2 = GetConfigDataSouShenCardInfo(item2);
 					if (configDataSouShenCardInfo2 == null || configDataSouShenCardInfo2.CardType == SouShenCardType.SouShenCardType_Character || !configDataSouShenCardInfo2.IsSupportXiyou)
 					{
-						DebugUtility._0024Pdb("X西游_天赋遗物.xls/[效果] ID:{0} GetCardRandom 类型 P4字段 必须配置有效的搜神卡片Id={1}, 且必须配置IsSupportXiyou", value.ID, item2);
+						DebugUtility._0024rdb("X西游_天赋遗物.xls/[效果] ID:{0} GetCardRandom 类型 P4字段 必须配置有效的搜神卡片Id={1}, 且必须配置IsSupportXiyou", value.ID, item2);
 						flag = false;
 					}
 				}
@@ -162063,7 +162063,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo = GetConfigDataSouShenCardInfo(p);
 				if (configDataSouShenCardInfo == null || configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character || !configDataSouShenCardInfo.IsSupportXiyou)
 				{
-					DebugUtility._0024Pdb("X西游_天赋遗物.xls/[效果] ID:{0} GetCardRandom 类型 P1字段 必须配置有效的搜神卡片Id={1}, 且必须配置IsSupportXiyou", value.ID, p);
+					DebugUtility._0024rdb("X西游_天赋遗物.xls/[效果] ID:{0} GetCardRandom 类型 P1字段 必须配置有效的搜神卡片Id={1}, 且必须配置IsSupportXiyou", value.ID, p);
 					flag = false;
 				}
 				break;
@@ -162081,7 +162081,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataXiyouRelicsInfo value = item.Value;
 			if (value.RelicsType == XiyouRelicsType.XiyouRelicsType_None)
 			{
-				DebugUtility._0024Pdb("X西游_天赋遗物.xls/[遗物] ID:{0} 必须配置有效的遗物类型，检查RelicsType字段", value.ID);
+				DebugUtility._0024rdb("X西游_天赋遗物.xls/[遗物] ID:{0} 必须配置有效的遗物类型，检查RelicsType字段", value.ID);
 				flag = false;
 			}
 			switch (value.FuncType)
@@ -162091,7 +162091,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p2 = value.P1;
 				if (GetConfigDataSouShenBufInfo(p2) == null)
 				{
-					DebugUtility._0024Pdb("X西游_天赋遗物.xls/[遗物] ID:{0} SouShenBuf 类型 P1字段 必须配置有效的[搜神BufId]={1}", value.ID, p2);
+					DebugUtility._0024rdb("X西游_天赋遗物.xls/[遗物] ID:{0} SouShenBuf 类型 P1字段 必须配置有效的[搜神BufId]={1}", value.ID, p2);
 					flag = false;
 				}
 				break;
@@ -162102,7 +162102,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p4 = value.P1;
 				if (GetConfigDataActorBufInfo(p4) == null)
 				{
-					DebugUtility._0024Pdb("X西游_天赋遗物.xls/[遗物] ID:{0} AttachBufToMonsterRefiner 类型 P1字段 必须配置有效的bufId={1}", value.ID, p4);
+					DebugUtility._0024rdb("X西游_天赋遗物.xls/[遗物] ID:{0} AttachBufToMonsterRefiner 类型 P1字段 必须配置有效的bufId={1}", value.ID, p4);
 					flag = false;
 				}
 				break;
@@ -162116,7 +162116,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p5 = value.P1;
 				if (GetConfigDataXiyouEffectInfo(p5) == null)
 				{
-					DebugUtility._0024Pdb("X西游_天赋遗物.xls/[遗物] ID:{0} {1} 类型 P1字段 必须配置有效的西游效果id={2}", value.ID, value.FuncType, p5);
+					DebugUtility._0024rdb("X西游_天赋遗物.xls/[遗物] ID:{0} {1} 类型 P1字段 必须配置有效的西游效果id={2}", value.ID, value.FuncType, p5);
 					flag = false;
 				}
 				break;
@@ -162126,7 +162126,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p3 = value.P1;
 				if (GetConfigDataSouShenEffectInfo(p3) == null)
 				{
-					DebugUtility._0024Pdb("X西游_天赋遗物.xls/[遗物] ID:{0} {1} 类型 P1字段 必须配置有效的搜神战斗内效果id={2}", value.ID, value.FuncType, p3);
+					DebugUtility._0024rdb("X西游_天赋遗物.xls/[遗物] ID:{0} {1} 类型 P1字段 必须配置有效的搜神战斗内效果id={2}", value.ID, value.FuncType, p3);
 					flag = false;
 				}
 				break;
@@ -162136,7 +162136,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p = value.P1;
 				if (GetConfigDataXiyouCardPackInfo(p) == null)
 				{
-					DebugUtility._0024Pdb("X西游_天赋遗物.xls/[遗物] ID:{0} UnlockStoreBuyPermissionForCardPack 类型 P1字段 必须配置有效的西游卡包id={1}", value.ID, p);
+					DebugUtility._0024rdb("X西游_天赋遗物.xls/[遗物] ID:{0} UnlockStoreBuyPermissionForCardPack 类型 P1字段 必须配置有效的西游卡包id={1}", value.ID, p);
 					flag = false;
 				}
 				break;
@@ -162159,7 +162159,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataXiyouCardPackInfo(item2) == null)
 					{
-						DebugUtility._0024Pdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:CardPack P3={1} 必须配置有效的西游卡包id", value.ID, item2);
+						DebugUtility._0024rdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:CardPack P3={1} 必须配置有效的西游卡包id", value.ID, item2);
 						flag = false;
 					}
 				}
@@ -162169,7 +162169,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (GetConfigDataXiyouRelicsInfo(item3) == null)
 					{
-						DebugUtility._0024Pdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:Relic P3={1} 必须配置有效的西游遗物id", value.ID, item3);
+						DebugUtility._0024rdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:Relic P3={1} 必须配置有效的西游遗物id", value.ID, item3);
 						flag = false;
 					}
 				}
@@ -162177,26 +162177,26 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case XiyouRewardType.XiyouRewardType_Gold:
 				if (value.P1 > value.P2)
 				{
-					DebugUtility._0024Pdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:Gold P1={1} 不能大于 P2={2}", value.ID, value.P1, value.P2);
+					DebugUtility._0024rdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:Gold P1={1} 不能大于 P2={2}", value.ID, value.P1, value.P2);
 					flag = false;
 				}
 				break;
 			case XiyouRewardType.XiyouRewardType_RelicChest:
 				if (GetConfigDataXiyouRelicChestInfo(value.P1) == null)
 				{
-					DebugUtility._0024Pdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:RelicChest P1={1} 必须配置有效的西游遗物宝箱id", value.ID, value.P1);
+					DebugUtility._0024rdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:RelicChest P1={1} 必须配置有效的西游遗物宝箱id", value.ID, value.P1);
 					flag = false;
 				}
 				break;
 			case XiyouRewardType.XiyouRewardType_PackCoin:
 				if (value.P1 > value.P2)
 				{
-					DebugUtility._0024Pdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:PackCoin P1={1} 不能大于 P2={2}", value.ID, value.P1, value.P2);
+					DebugUtility._0024rdb("X西游_事件.xls/[奖励项信息] ID:{0} Type:PackCoin P1={1} 不能大于 P2={2}", value.ID, value.P1, value.P2);
 					flag = false;
 				}
 				break;
 			default:
-				DebugUtility._0024Pdb("X西游_事件.xls/[奖励项信息] ID:{0} 奖励选项类型不能为空", value.ID);
+				DebugUtility._0024rdb("X西游_事件.xls/[奖励项信息] ID:{0} 奖励选项类型不能为空", value.ID);
 				flag = false;
 				break;
 			}
@@ -162217,7 +162217,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p2 = value.P1;
 				if (GetConfigDataXiyouCardPackInfo(p2) == null)
 				{
-					DebugUtility._0024Pdb("X西游_事件.xls/[商店物品信息] ID:{0} Type:CardPack P1={1} 必须配置有效的西游卡包id", value.ID, p2);
+					DebugUtility._0024rdb("X西游_事件.xls/[商店物品信息] ID:{0} Type:CardPack P1={1} 必须配置有效的西游卡包id", value.ID, p2);
 					flag = false;
 				}
 				break;
@@ -162227,7 +162227,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				int p = value.P1;
 				if (GetConfigDataXiyouRelicsInfo(p) == null)
 				{
-					DebugUtility._0024Pdb("X西游_事件.xls/[商店物品信息] ID:{0} EffectList Type:Relic P1={1} 必须配置有效的西游遗物id", value.ID, p);
+					DebugUtility._0024rdb("X西游_事件.xls/[商店物品信息] ID:{0} EffectList Type:Relic P1={1} 必须配置有效的西游遗物id", value.ID, p);
 					flag = false;
 				}
 				break;
@@ -162238,13 +162238,13 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataSouShenCardInfo configDataSouShenCardInfo = GetConfigDataSouShenCardInfo(item2);
 					if (configDataSouShenCardInfo == null || !configDataSouShenCardInfo.IsSupportXiyou)
 					{
-						DebugUtility._0024Pdb("X西游_事件.xls/[商店物品信息] ID:{0} EffectList Type:CustomizeCard P1={1} 必须配置有效的西游卡片id，检查是否配置了IsSupportXiyou", value.ID, item2);
+						DebugUtility._0024rdb("X西游_事件.xls/[商店物品信息] ID:{0} EffectList Type:CustomizeCard P1={1} 必须配置有效的西游卡片id，检查是否配置了IsSupportXiyou", value.ID, item2);
 						flag = false;
 					}
 				}
 				break;
 			default:
-				DebugUtility._0024Pdb("X西游_事件.xls/[商店物品信息] ID:{0} 类型不能为空", value.ID);
+				DebugUtility._0024rdb("X西游_事件.xls/[商店物品信息] ID:{0} 类型不能为空", value.ID);
 				flag = false;
 				break;
 			case XiyouShopItemType.XiyouShopItemType_RemoveCard:
@@ -162262,7 +162262,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataYunShanAreaInfo value = item.Value;
 			if (GetConfigDataYunShanEntryInfo(value.EntryId) == null)
 			{
-				DebugUtility._0024Pdb("YunShanAreaInfo ID:{0} EntryId:{1} is not found", value.ID, value.EntryId);
+				DebugUtility._0024rdb("YunShanAreaInfo ID:{0} EntryId:{1} is not found", value.ID, value.EntryId);
 				flag = false;
 			}
 		}
@@ -162279,7 +162279,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataStaticActorPoolInfo value = GetAllConfigDataStaticActorPoolInfo().FirstOrDefault((KeyValuePair<int, ConfigDataStaticActorPoolInfo> keyValuePair) => keyValuePair.Value.PoolType == StaticActorPoolType.StaticActorPoolType_YunShan && keyValuePair.Value.Param1 == info.ID).Value;
 			if (value == null)
 			{
-				DebugUtility._0024Pdb("YunShanEntryInfo ID:{0} StaticActorPool is not found", info.ID);
+				DebugUtility._0024rdb("YunShanEntryInfo ID:{0} StaticActorPool is not found", info.ID);
 				flag = false;
 			}
 			HashSet<int> hashSet = new HashSet<int>();
@@ -162287,12 +162287,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(initActor))
 				{
-					DebugUtility._0024Pdb("YunShanEntryInfo ID:{0} InitActors has duplicate ids", info.ID);
+					DebugUtility._0024rdb("YunShanEntryInfo ID:{0} InitActors has duplicate ids", info.ID);
 					flag = false;
 				}
 				else if (!value.FilterParams.Contains(initActor))
 				{
-					DebugUtility._0024Pdb("YunShanEntryInfo ID:{0} ActorId:{1} is not in ActorPool", info.ID, initActor);
+					DebugUtility._0024rdb("YunShanEntryInfo ID:{0} ActorId:{1} is not in ActorPool", info.ID, initActor);
 					flag = false;
 				}
 			}
@@ -162309,7 +162309,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataYunShanAreaInfo areaInfo = GetConfigDataYunShanAreaInfo(value.Area);
 			if (areaInfo == null)
 			{
-				DebugUtility._0024Pdb("YunShanEventInfo ID:{0} Area:{1} is not found", value.ID, value.Area);
+				DebugUtility._0024rdb("YunShanEventInfo ID:{0} Area:{1} is not found", value.ID, value.Area);
 				flag = false;
 			}
 			switch (value.TriggerType)
@@ -162317,14 +162317,14 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			case YunShanEventTriggerType.YunShanEventTriggerType_Battle:
 				if (GetConfigDataBattleSceneInfo(value.Param) == null)
 				{
-					DebugUtility._0024Pdb("YunShanEventInfo ID:{0} BattleSceneId:{1} is not found", value.ID, value.Param);
+					DebugUtility._0024rdb("YunShanEventInfo ID:{0} BattleSceneId:{1} is not found", value.ID, value.Param);
 					flag = false;
 				}
 				break;
 			case YunShanEventTriggerType.YunShanEventTriggerType_Dialogue:
 				if (GetConfigDataDialogueInfo(value.Param) == null)
 				{
-					DebugUtility._0024Pdb("YunShanEventInfo ID:{0} Dialogue:{1} is not found", value.ID, value.Param);
+					DebugUtility._0024rdb("YunShanEventInfo ID:{0} Dialogue:{1} is not found", value.ID, value.Param);
 					flag = false;
 				}
 				break;
@@ -162334,12 +162334,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (value.JoinCharId > 0 && !value2.FilterParams.Contains(value.JoinCharId))
 				{
-					DebugUtility._0024Pdb("YunShanEventInfo ID:{0} JoinCharId:{1} is not in ActorPool", value.ID, value.JoinCharId);
+					DebugUtility._0024rdb("YunShanEventInfo ID:{0} JoinCharId:{1} is not in ActorPool", value.ID, value.JoinCharId);
 					flag = false;
 				}
 				if (value.QuitCharId > 0 && !value2.FilterParams.Contains(value.QuitCharId))
 				{
-					DebugUtility._0024Pdb("YunShanEventInfo ID:{0} QuitCharId:{1} is not in ActorPool", value.ID, value.QuitCharId);
+					DebugUtility._0024rdb("YunShanEventInfo ID:{0} QuitCharId:{1} is not in ActorPool", value.ID, value.QuitCharId);
 					flag = false;
 				}
 			}
@@ -162356,12 +162356,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataItemInfo configDataItemInfo = GetConfigDataItemInfo(value.ID);
 			if (configDataItemInfo == null)
 			{
-				DebugUtility._0024Pdb("YunShanGuardInfo ID:{0} is not in ItemInfo", value.ID);
+				DebugUtility._0024rdb("YunShanGuardInfo ID:{0} is not in ItemInfo", value.ID);
 				flag = false;
 			}
 			else if (configDataItemInfo.FunType != ItemFunType.ItemFunType_AddYunShanGuard)
 			{
-				DebugUtility._0024Pdb("YunShanGuardInfo ID:{0} item FunType is not ItemFunType_AddYunShanGuard", value.ID);
+				DebugUtility._0024rdb("YunShanGuardInfo ID:{0} item FunType is not ItemFunType_AddYunShanGuard", value.ID);
 				flag = false;
 			}
 			HashSet<int> hashSet = new HashSet<int>();
@@ -162369,7 +162369,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!hashSet.Add(item2))
 				{
-					DebugUtility._0024Pdb("YunShanGuardInfo ID:{0} Buff has duplicate ids", value.ID);
+					DebugUtility._0024rdb("YunShanGuardInfo ID:{0} Buff has duplicate ids", value.ID);
 					flag = false;
 				}
 			}
@@ -162385,12 +162385,12 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataYunShanRepeatInfo value = item.Value;
 			if (GetConfigDataYunShanAreaInfo(value.Area) == null)
 			{
-				DebugUtility._0024Pdb("YunShanRepeatInfo ID:{0} Area:{1} is not found", value.ID, value.Area);
+				DebugUtility._0024rdb("YunShanRepeatInfo ID:{0} Area:{1} is not found", value.ID, value.Area);
 				flag = false;
 			}
 			if (GetConfigDataBattleSceneInfo(value.BattleSceneId) == null)
 			{
-				DebugUtility._0024Pdb("YunShanRepeatInfo ID:{0} BattleSceneId:{1} is not found", value.ID, value.BattleSceneId);
+				DebugUtility._0024rdb("YunShanRepeatInfo ID:{0} BattleSceneId:{1} is not found", value.ID, value.BattleSceneId);
 				flag = false;
 			}
 		}
@@ -162640,7 +162640,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				continue;
 			}
 			dictionary.get_Item(item3)++;
-			DebugUtility._0024Pdb("PreInitRankInfoForActorBufInfo Error buffid {0} must only in one rank up group!", item3);
+			DebugUtility._0024rdb("PreInitRankInfoForActorBufInfo Error buffid {0} must only in one rank up group!", item3);
 		}
 		foreach (List<int> item4 in list)
 		{
@@ -162857,7 +162857,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataCharacterInfo configDataCharacterInfo = GetConfigDataCharacterInfo(value.ID);
 			if (configDataCharacterInfo == null)
 			{
-				DebugUtility._0024Pdb("PreInitCharacterSkin Error CharacterBaseInfo {0} must have CharacterInfo!", value.ID);
+				DebugUtility._0024rdb("PreInitCharacterSkin Error CharacterBaseInfo {0} must have CharacterInfo!", value.ID);
 				continue;
 			}
 			value.AllSkin.Add(configDataCharacterInfo.CharacterShowId);
@@ -162957,7 +162957,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		{
 			if (m_innerForceArcaneSkill2PreSkill.TryGetValue(item6.Value.Skill1, out var value3) || m_innerForceArcaneSkill2PreSkill.TryGetValue(item6.Value.Skill2, out value3))
 			{
-				DebugUtility._0024Pdb("ConfigDataInnerForceArcaneSkillInfo error: ID={0} skill repeated.", item6.Key);
+				DebugUtility._0024rdb("ConfigDataInnerForceArcaneSkillInfo error: ID={0} skill repeated.", item6.Key);
 			}
 			int value4 = ((item6.Value.SkillId > 0) ? item6.Value.SkillId : item6.Key);
 			m_innerForceArcaneSkill2PreSkill.set_Item(item6.Value.Skill1, value4);
@@ -162979,7 +162979,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCardItemsInfo configDataCardItemsInfo = GetConfigDataCardItemsInfo(cardItem);
 				if (item.Value.CardItemInfos.ContainsKey(cardItem))
 				{
-					DebugUtility._0024Pdb("ConfigDataCardPoolGroupInfo : Id {0} CardItems cardItemId {1} repeated:", item.Value.ID, cardItem);
+					DebugUtility._0024rdb("ConfigDataCardPoolGroupInfo : Id {0} CardItems cardItemId {1} repeated:", item.Value.ID, cardItem);
 				}
 				item.Value.CardItemInfos.Add(cardItem, configDataCardItemsInfo);
 			}
@@ -163001,7 +163001,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				configDataWeaponGradeInfo = GetConfigDataWeaponGradeInfo(configDataWeaponGradeInfo.Next);
 				if (configDataWeaponGradeInfo == null)
 				{
-					DebugUtility._0024Pdb("PreInitWeapon: CharId {0} gradeInfo.next is null. {1}", charId, next);
+					DebugUtility._0024rdb("PreInitWeapon: CharId {0} gradeInfo.next is null. {1}", charId, next);
 					break;
 				}
 				num++;
@@ -163055,7 +163055,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				ConfigDataCharacterEquipRarityInfo configDataCharacterEquipRarityInfo = GetConfigDataCharacterEquipRarityInfo(rarityId);
 				if (configDataCharacterEquipRarityInfo == null)
 				{
-					DebugUtility._0024Pdb("CharacterEquipInfo RarityIds wrong. equip id", item2.Value.ID, " rarityId", rarityId, " rarityId not in CharacterEquipRarityInfo");
+					DebugUtility._0024rdb("CharacterEquipInfo RarityIds wrong. equip id", item2.Value.ID, " rarityId", rarityId, " rarityId not in CharacterEquipRarityInfo");
 				}
 				item2.Value.RarityInfos.Add(configDataCharacterEquipRarityInfo);
 				int maxSection = configDataCharacterEquipRarityInfo.MaxSection;
@@ -164334,11 +164334,11 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 		ConfigDataConfigableConst configDataConfigableConst = GetConfigDataConfigableConst(468);
 		if (configDataConfigableConst == null)
 		{
-			DebugUtility._0024Pdb("ConfigableConstId_PeakArenaPunishTime cannot find.");
+			DebugUtility._0024rdb("ConfigableConstId_PeakArenaPunishTime cannot find.");
 		}
 		else if (string.IsNullOrEmpty(configDataConfigableConst.StringValue))
 		{
-			DebugUtility._0024Pdb("ConfigableConstId_PeakArenaPunishTime value error:{0}", configDataConfigableConst.StringValue);
+			DebugUtility._0024rdb("ConfigableConstId_PeakArenaPunishTime value error:{0}", configDataConfigableConst.StringValue);
 		}
 		else
 		{
@@ -164350,7 +164350,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					m_peakArenaPunishTime.Add(result);
 					continue;
 				}
-				DebugUtility._0024Pdb("Parse punish time error:{0}", text);
+				DebugUtility._0024rdb("Parse punish time error:{0}", text);
 			}
 		}
 		foreach (KeyValuePair<int, ConfigDataPeakArenaSeasonInfo> item3 in GetAllConfigDataPeakArenaSeasonInfo())
@@ -164358,17 +164358,17 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataPeakArenaSeasonInfo value2 = item3.Value;
 			if (!DateTime.TryParse(value2.SeasonStartTime, out var result2) || !DateTime.TryParse(value2.SeasonFinishTime, out var result3))
 			{
-				DebugUtility._0024Pdb($"PeakArenaSeasonInfo Season StartTime Or FinishTime Format Error With SeasonId : {item3.Key}");
+				DebugUtility._0024rdb($"PeakArenaSeasonInfo Season StartTime Or FinishTime Format Error With SeasonId : {item3.Key}");
 				continue;
 			}
 			if (!TimeSpan.TryParse(value2.MatchStartTime, out var result4))
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} MatchStartTime : {1} format error.", item3.Key, value2.MatchStartTime);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} MatchStartTime : {1} format error.", item3.Key, value2.MatchStartTime);
 				continue;
 			}
 			if (!TimeSpan.TryParse(value2.MatchFinishTime, out var result5))
 			{
-				DebugUtility._0024Pdb("PeakArenaSeasonInfo SeasonId: {0} MatchFinishTime : {1} format error.", item3.Key, value2.MatchFinishTime);
+				DebugUtility._0024rdb("PeakArenaSeasonInfo SeasonId: {0} MatchFinishTime : {1} format error.", item3.Key, value2.MatchFinishTime);
 				continue;
 			}
 			value2.StartDate = result2;
@@ -164384,11 +164384,11 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			TimeSpan result7;
 			if (!TimeSpan.TryParse(value3.FastMatchingStartTime, out var result6))
 			{
-				DebugUtility._0024Pdb("FastMatchingArena Id: {0} FastMatchingStartTime : {1} format error.", item4.Key, value3.FastMatchingStartTime);
+				DebugUtility._0024rdb("FastMatchingArena Id: {0} FastMatchingStartTime : {1} format error.", item4.Key, value3.FastMatchingStartTime);
 			}
 			else if (!TimeSpan.TryParse(value3.FastMatchingFinishTime, out result7))
 			{
-				DebugUtility._0024Pdb("FastMatchingArena Id: {0} FastMatchingFinishTime : {1} format error.", item4.Key, value3.FastMatchingFinishTime);
+				DebugUtility._0024rdb("FastMatchingArena Id: {0} FastMatchingFinishTime : {1} format error.", item4.Key, value3.FastMatchingFinishTime);
 			}
 			else
 			{
@@ -164416,7 +164416,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			DateTime result9 = DateTime.MinValue;
 			if (!string.IsNullOrEmpty(value5.StartTime) && (!DateTime.TryParse(value5.StartTime, out result8) || !DateTime.TryParse(value5.EndTime, out result9)))
 			{
-				DebugUtility._0024Pdb($"PeakArenaAchieveInfo StartTime Or FinishTime Format Error With:{item8.Key}");
+				DebugUtility._0024rdb($"PeakArenaAchieveInfo StartTime Or FinishTime Format Error With:{item8.Key}");
 				continue;
 			}
 			value5.StartTimeDT = result8;
@@ -164721,7 +164721,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 					ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo3 = GetConfigDataDivineWeaponEnhanceUnitInfo(num2);
 					if (configDataDivineWeaponEnhanceUnitInfo3.GroupType != DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Unknow && configDataDivineWeaponEnhanceUnitInfo3.GroupType != configDataDivineWeaponEnhanceGroupInfo.GroupType)
 					{
-						DebugUtility._0024Pdb("ConfigDataPreInit.PreInitDivinWeapon groupType conflict. unitId:{0} type1:{1} type2:{2}", num2, configDataDivineWeaponEnhanceUnitInfo3.GroupType, configDataDivineWeaponEnhanceGroupInfo.GroupType);
+						DebugUtility._0024rdb("ConfigDataPreInit.PreInitDivinWeapon groupType conflict. unitId:{0} type1:{1} type2:{2}", num2, configDataDivineWeaponEnhanceUnitInfo3.GroupType, configDataDivineWeaponEnhanceGroupInfo.GroupType);
 					}
 					configDataDivineWeaponEnhanceUnitInfo3.GroupType = configDataDivineWeaponEnhanceGroupInfo.GroupType;
 					list.Add(configDataDivineWeaponEnhanceUnitInfo3);
@@ -166335,7 +166335,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = GetConfigDataDunHuangMuralPaintInfo(item.Value.BelongPaint);
 			if (configDataDunHuangMuralPaintInfo == null)
 			{
-				DebugUtility._0024Pdb("GetConfigDataDunHuangMuralPaintInfo failed, no paint id:{0}", item.Value.BelongPaint);
+				DebugUtility._0024rdb("GetConfigDataDunHuangMuralPaintInfo failed, no paint id:{0}", item.Value.BelongPaint);
 			}
 			else if (!configDataDunHuangMuralPaintInfo.RegionIds.Contains(item.Key))
 			{
@@ -166815,7 +166815,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			{
 				if (!DateTime.TryParse(value2.StartTime, out var result) || !DateTime.TryParse(value2.EndTime, out var result2))
 				{
-					DebugUtility._0024Pdb($"SelfBuildSectHomeStyleInfo StartTime Or EndTime Format Error With SeasonId : {item3.Key}");
+					DebugUtility._0024rdb($"SelfBuildSectHomeStyleInfo StartTime Or EndTime Format Error With SeasonId : {item3.Key}");
 					continue;
 				}
 				value2.LimitStartTime = result;
@@ -166831,7 +166831,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSelfBuildSectSeasonInfo value3 = item4.Value;
 			if (!DateTime.TryParse(value3.SeasonStartTime, out var result3) || !DateTime.TryParse(value3.SeasonRewardTime, out var result4) || !DateTime.TryParse(value3.SeasonRewardEndTime, out var result5) || !DateTime.TryParse(value3.SeasonFinishTime, out var result6))
 			{
-				DebugUtility._0024Pdb($"SelfBuildSectSeasonInfo Season StartTime Or FinishTime Format Error With SeasonId : {item4.Key}");
+				DebugUtility._0024rdb($"SelfBuildSectSeasonInfo Season StartTime Or FinishTime Format Error With SeasonId : {item4.Key}");
 				continue;
 			}
 			value3.StartDate = result3;
@@ -166861,11 +166861,11 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 			ConfigDataSBSectReputationSeasonInfo value6 = item6.Value;
 			if (value6.MaxLevelReputationInfo == null)
 			{
-				DebugUtility._0024Pdb($"ConfigDataSBSectReputationSeasonInfo MaxLevelReputationInfo null With SeasonId : {item6.Key}");
+				DebugUtility._0024rdb($"ConfigDataSBSectReputationSeasonInfo MaxLevelReputationInfo null With SeasonId : {item6.Key}");
 			}
 			else if (value6.MaxLevelReputationInfo.Level >= value6.ReputationLevelInfoMap.Count)
 			{
-				DebugUtility._0024Pdb($"ConfigDataSBSectReputationSeasonInfo SeasonId : {item6.Key}, MaxLevel:{value6.MaxLevelReputationInfo.Level}, LevelCount:{value6.ReputationLevelInfoMap.Count}");
+				DebugUtility._0024rdb($"ConfigDataSBSectReputationSeasonInfo SeasonId : {item6.Key}, MaxLevel:{value6.MaxLevelReputationInfo.Level}, LevelCount:{value6.ReputationLevelInfoMap.Count}");
 			}
 		}
 	}
@@ -167399,7 +167399,7 @@ public class ClientConfigDataLoader : ClientConfigDataLoaderBase, IConfigDataLoa
 				{
 					if (configDataCharacterInfo.RelationalBasicCharacterId != 0)
 					{
-						DebugUtility._0024Pdb("Character:{0} set basic id:{1} and {2}", item.Key, configDataCharacterInfo.RelationalBasicCharacterId, value.ID);
+						DebugUtility._0024rdb("Character:{0} set basic id:{1} and {2}", item.Key, configDataCharacterInfo.RelationalBasicCharacterId, value.ID);
 					}
 					configDataCharacterInfo.RelationalBasicCharacterId = value.ID;
 				}

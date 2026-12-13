@@ -76,7 +76,7 @@ public class EntrustReadyUIController : UIControllerBase
 		m_titleText.text = _1.nameStr;
 		m_descText.text = _1.descStr;
 		m_targetText.text = ((_1.targetStrList != null && _1.targetStrList.Count > 0) ? _1.targetStrList.get_Item(0) : string.Empty);
-		m_levelNameText.text = $"{_1.groupItemInfo.groupInfo.name}-{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelFormat), _1.groupItemInfo.level)}";
+		m_levelNameText.text = $"{_1.groupItemInfo.groupInfo.name}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat), _1.groupItemInfo.level)}";
 		UIUtility.RefreshItemCtrlList(m_itemCtrlList, _1.itemList, true);
 	}
 

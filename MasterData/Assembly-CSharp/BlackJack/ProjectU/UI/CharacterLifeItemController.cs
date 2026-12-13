@@ -52,7 +52,7 @@ public class CharacterLifeItemController : MonoBehaviour
 		{
 			lifeData = _1;
 			bool flag = CharacterLifeRedMarkUtil.HaveReaded(_1);
-			UpdateInfo(ConfigDataUtils._0024kGb(_1.TitleStrKey), ConfigDataUtils._0024kGb(_1.SmallTitleStrKey), flag, _1.UnlockValue);
+			UpdateInfo(ConfigDataUtils._0024MGb(_1.TitleStrKey), ConfigDataUtils._0024MGb(_1.SmallTitleStrKey), flag, _1.UnlockValue);
 		}
 	}
 
@@ -62,8 +62,8 @@ public class CharacterLifeItemController : MonoBehaviour
 		{
 			voiceData = _1;
 			bool flag = CharacterLifeRedMarkUtil.HaveReaded(_1);
-			string text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-			UpdateInfo(text, string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLifeVoiceItem), UIUtility.GetChineseNumbers(_1 + 1)), flag, voiceData.UnlockValue);
+			string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			UpdateInfo(text, string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLifeVoiceItem), UIUtility.GetChineseNumbers(_1 + 1)), flag, voiceData.UnlockValue);
 		}
 	}
 
@@ -73,14 +73,14 @@ public class CharacterLifeItemController : MonoBehaviour
 		{
 			return;
 		}
-		isUnlock = projectUPlayerContext.GamePlayer._0024kkD(_1, out var _);
+		isUnlock = projectUPlayerContext.GamePlayer._0024aPD(_1, out var _);
 		m_descStateCtrl.SetToUIStateExtra(isUnlock ? "Normal" : "Lock");
 		if (!isUnlock)
 		{
 			foreach (ConditionInfo item in _1)
 			{
 				int _3 = 0;
-				if (!projectUPlayerContext.GamePlayer._0024JkD(item, out _3))
+				if (!projectUPlayerContext.GamePlayer._0024ZpD(item, out _3))
 				{
 					string text = ((voiceData != null) ? voiceData.UnlockDesc : string.Empty);
 					if (item.CondType != ConditionType.ConditionType_UnrealSeaAnniseraryActionCompleted)

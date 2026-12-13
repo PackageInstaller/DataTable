@@ -23,7 +23,7 @@ public class WorldMapCloudController : PrefabControllerBase
 	{
 		get
 		{
-			int num = m_playerContext.GamePlayer._0024MYd();
+			int num = m_playerContext.GamePlayer._0024kDD();
 			return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
 		}
 	}
@@ -56,7 +56,7 @@ public class WorldMapCloudController : PrefabControllerBase
 			Debug.LogError("in UpdateCloudState, m_chapterInfo is null !");
 			return;
 		}
-		m_isIOpen = m_playerContext.GamePlayer._0024DGD(ChapterId);
+		m_isIOpen = m_playerContext.GamePlayer._0024cLD(ChapterId);
 		if (!m_isIOpen)
 		{
 			gameObject.SetActiveSafely(_1: true);

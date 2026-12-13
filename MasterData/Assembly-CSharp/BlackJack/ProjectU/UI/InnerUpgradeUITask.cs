@@ -300,7 +300,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		{
 			foreach (InnerPowerSkillInfo skill in configDataInnerPowerInfo.Skills)
 			{
-				hashSet.Add(SkillUIInfo._0024VSb(skill.Id, skill.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill));
+				hashSet.Add(SkillUIInfo._0024atb(skill.Id, skill.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill));
 			}
 		}
 		hashSet.Remove(string.Empty);
@@ -326,13 +326,13 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		m_charChooseUICtrl = m_uiCtrlArray[1] as CharacterChooseUIController;
 		m_charChooseUICtrl.SetButtonClickListener("m_closeButton", EventOnClickCloseChooseChar);
 		m_charChooseUICtrl.EventOnUpdateViewInListAndDetail += OnCharChange;
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.QuickChgChar, OnCharChange);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		if (null != m_UITipCtrl)
 		{
 			m_UITipCtrl.Clear();
@@ -342,8 +342,8 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
@@ -366,7 +366,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 			m_UpgradeUICtrl.EventOnItemClick -= EventClickItemCb;
 			m_UpgradeUICtrl.EventOnBranchClick -= EventClickBranchCbMove;
 		}
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.QuickChgChar, OnCharChange);
 	}
 
 	protected override void UpdateView()
@@ -434,7 +434,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 					m_currPipeLineCtx.AddUpdateMask(13);
 					StartUpdatePipeLine();
 					ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(m_charId, awakenSkillId);
-					CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024yhd();
+					CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024Amd();
 					if (configDataInnerForceArcaneSkillInfo != null && characterInnerForceInfo != null)
 					{
 						int num = configDataInnerForceArcaneSkillInfo.Skill1;
@@ -520,11 +520,11 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		{
 			return;
 		}
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		IStaticActor classParam = uIIntentCustom.GetClassParam<IStaticActor>("FakeStaticActor");
 		InnerFakeStaticActorHelper.SetActor(classParam);
-		m_charId = classParam?._0024QeC() ?? uIIntentCustom.GetStructParam<int>("CharacterId");
+		m_charId = classParam?._0024MIC() ?? uIIntentCustom.GetStructParam<int>("CharacterId");
 		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = uIIntentCustom.GetClassParam<ConfigDataInnerPowerUnitInfo>("InnerInfo");
 		InnerPowerBranch structParam = uIIntentCustom.GetStructParam<InnerPowerBranch>("CharacterBranch");
 		int structParam2 = uIIntentCustom.GetStructParam<int>(AwakenSkillInfo);
@@ -579,7 +579,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		if (configDataInnerPowerInfo != null && configDataInnerPowerInfo.Branch2Units.ContainsKey(_1))
 		{
 			CharacterInnerUIUtil.GetCurInnerLevel(m_charId, _1);
-			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = staticActor?._0024Thd(_1);
+			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = staticActor?._0024wLd(_1);
 			configDataInnerPowerUnitInfo = ((configDataInnerPowerUnitInfo != null) ? configDataInnerPowerUnitInfo : configDataInnerPowerInfo.Branch2Units.get_Item(_1).get_Item(configDataInnerPowerInfo.Branch2Units.get_Item(_1).Count - 1));
 			if (configDataInnerPowerUnitInfo != null)
 			{
@@ -607,7 +607,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 	private void EventClickRecommondBtnCb(UIControllerBase _1)
 	{
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
-		string item = ((staticActor != null) ? staticActor._0024mGd().GetCharacterShowInfo().NamePingYing : string.Empty);
+		string item = ((staticActor != null) ? staticActor._0024Old().GetCharacterShowInfo().NamePingYing : string.Empty);
 		WindowJumpIntent windowJumpIntent = new WindowJumpIntent();
 		windowJumpIntent.PushParam("userInfo");
 		windowJumpIntent.PushParam(new List<string> { "hero", "subpage" });
@@ -663,7 +663,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 
 	private void OnOneClickUpgradeBtnClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024RHD(m_charId, 1, out var ) &&  != 3002)
+		if (!GameStaticVar.gamePlayer._0024HnD(m_charId, 1, out var ) &&  != 3002)
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			return;
@@ -703,11 +703,11 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(_1);
-		if (!GameStaticVar.gamePlayer._0024ucD(configDataCharacterReInforceInfo.UnlockNeedItems))
+		if (!GameStaticVar.gamePlayer._0024ShD(configDataCharacterReInforceInfo.UnlockNeedItems))
 		{
 			foreach (ItemInfo unlockNeedItem in configDataCharacterReInforceInfo.UnlockNeedItems)
 			{
-				if (!gamePlayer._0024UcD(unlockNeedItem))
+				if (!gamePlayer._0024thD(unlockNeedItem))
 				{
 					EventClickNeedMaterialCb(unlockNeedItem);
 					return;
@@ -903,7 +903,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(m_charId, _1);
 		int _2 = 0;
-		bool flag = obj.GamePlayer._0024EhD(m_charId, innerPowerBranch, out _2);
+		bool flag = obj.GamePlayer._0024UmD(m_charId, innerPowerBranch, out _2);
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
 		IEnumerable<ItemInfo> enumerable;
 		if (staticActor == null)
@@ -913,7 +913,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		}
 		else
 		{
-			enumerable = staticActor._0024vhd(innerPowerBranch);
+			enumerable = staticActor._0024XLd(innerPowerBranch);
 		}
 		IEnumerable<ItemInfo> enumerable2 = enumerable;
 		Debug.Log("InnerUpgrade EventUnitConfirmButtonCb errCode=" + _2 + " canLearn=" + flag + " branch=" + innerPowerBranch.ToString() + " charId=" + m_charId);
@@ -928,7 +928,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		int _3 = 0;
 		List<ItemInfo> list = new List<ItemInfo>();
 		InnerUpgradeUnitInfoOneKeyUIController.GetNeedItemInfos(m_charId, _1, list, out _2);
-		bool flag = _1 != null && projectUPlayerContext.GamePlayer._0024fhD(m_charId, _1.ID, innerPowerBranch, out _3);
+		bool flag = _1 != null && projectUPlayerContext.GamePlayer._0024vmD(m_charId, _1.ID, innerPowerBranch, out _3);
 		Debug.Log("InnerUpgrade EventUnitOnekeyConfirmButtonCb errCode=" + _3 + " canLearn=" + flag + " ID=" + _1.ID + " branch=" + innerPowerBranch.ToString() + " charId=" + m_charId);
 		EventClickConfirmButtonCb(_1, flag, _3, list, _2, SendInnerUpgradeAllMsg);
 	}
@@ -941,9 +941,9 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		{
 			return;
 		}
-		ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = staticActor._0024fHd();
+		ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = staticActor._0024Hmd();
 		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024PHD(m_charId, out _2);
+		bool flag = projectUPlayerContext.GamePlayer._0024FnD(m_charId, out _2);
 		Debug.Log("InnerUpgrade EventUnitAwakenConfirmButtonCb errCode=" + _2 + " canRefine=" + flag + " charId=" + m_charId);
 		switch (_2)
 		{
@@ -955,7 +955,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		{
 			foreach (ItemInfo material in configDataInnerForceRefinedTemplateStageInfo.Materials)
 			{
-				if (!projectUPlayerContext.GamePlayer._0024UcD(material))
+				if (!projectUPlayerContext.GamePlayer._0024thD(material))
 				{
 					EventClickNeedMaterialCb(material);
 					break;
@@ -972,7 +972,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 				MessageBox.Show(string.Format(StringTableId.StringTableId_SpecificItemUseTip.GetString(), _3, exclusiveMaterialNames), SendRefineNetTask, null, (bool flag2) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ExclusiveInnerForceMaterialUse, !flag2);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else
 			{
@@ -1019,7 +1019,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		}
 		int _2 = 0;
 		RepeatedField<ItemInfo> repeatedField = ((configDataInnerForceArcaneSkillInfo.Skill1 == _1) ? configDataInnerForceArcaneSkillInfo.SkillMaterials1 : configDataInnerForceArcaneSkillInfo.SkillMaterials2);
-		bool flag = projectUPlayerContext.GamePlayer._0024sHD(m_charId, _1, out _2);
+		bool flag = projectUPlayerContext.GamePlayer._0024inD(m_charId, _1, out _2);
 		Debug.Log("InnerUpgrade EventUnitAwakenConfirmSkillButtonCb errCode=" + _2 + " canLearn=" + flag + " skillId=" + _1 + " charId=" + m_charId);
 		if (flag)
 		{
@@ -1032,7 +1032,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 				}, null, (bool flag2) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ExclusiveArcaneSkillMaterialUse, !flag2);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else
 			{
@@ -1044,7 +1044,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		{
 			foreach (ItemInfo item in repeatedField)
 			{
-				if (!projectUPlayerContext.GamePlayer._0024UcD(item))
+				if (!projectUPlayerContext.GamePlayer._0024thD(item))
 				{
 					EventClickNeedMaterialCb(item);
 					break;
@@ -1090,9 +1090,9 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		}
 		if (_1)
 		{
-			if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ConsumeCommonInner) && staticActor._0024whd() < _1)
+			if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ConsumeCommonInner) && staticActor._0024YLd() < _1)
 			{
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerUseCommonInnerPoint);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerUseCommonInnerPoint);
 				List<ItemInfo> list = new List<ItemInfo>(_1);
 				ConfigDataItemInfo innerPowerMaterialItemConfig = SpecificMaterialUtility.InnerPowerMaterialItemConfig;
 				if (innerPowerMaterialItemConfig != null)
@@ -1101,7 +1101,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 					{
 						ItemId = innerPowerMaterialItemConfig.ID,
 						ItemType = ItemType.ItemType_Item,
-						Count = _1 - staticActor._0024whd()
+						Count = _1 - staticActor._0024YLd()
 					});
 				}
 				if (SpecificMaterialUtility.NeedExclusiveInnerPowerMaterial(list) && SpecificMaterialUtility.HaveExclusiveInnerPowerMaterial(m_charId, out var _2, out var _3))
@@ -1115,7 +1115,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 				}, null, (bool flag) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ConsumeCommonInner, !flag);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else
 			{
@@ -1126,7 +1126,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		{
 			foreach (ItemInfo item in _1)
 			{
-				if (!projectUPlayerContext.GamePlayer._0024UcD(item))
+				if (!projectUPlayerContext.GamePlayer._0024thD(item))
 				{
 					EventClickNeedMaterialCb(item);
 					return;
@@ -1141,7 +1141,7 @@ public class InnerUpgradeUITask(string _1) : UITask(typeof(InnerUpgradeUITask).N
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(_1));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_1));
 		}
 	}
 

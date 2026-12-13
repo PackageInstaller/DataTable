@@ -67,7 +67,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 
 	public static NewBossChallengeUITask StartTask(UIIntent _1, Action _1 = null, int _1 = 0)
 	{
-		int num = GameStaticVar.gamePlayer._0024spd();
+		int num = GameStaticVar.gamePlayer._0024wTd();
 		if (num == 0)
 		{
 			Debug.LogError("in NewBossChallengeUITask, get error !");
@@ -200,8 +200,8 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 
 	protected override void UpdateDataCache()
 	{
-		m_entryId = GameStaticVar.gamePlayer._0024spd();
-		m_exEntryInfo = GameStaticVar.gamePlayer._0024HfD(m_entryId);
+		m_entryId = GameStaticVar.gamePlayer._0024wTd();
+		m_exEntryInfo = GameStaticVar.gamePlayer._0024gkD(m_entryId);
 		m_mfg = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(m_entryId);
 	}
 
@@ -398,7 +398,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 	private void StartEnterBattleNetTask(ConfigDataBossChallengeExLevelInfo _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024EfD(_1.ID, out _2))
+		if (!m_playerContext.GamePlayer._0024dkD(_1.ID, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;

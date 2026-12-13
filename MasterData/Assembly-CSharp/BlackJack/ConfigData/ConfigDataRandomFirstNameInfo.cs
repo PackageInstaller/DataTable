@@ -56,7 +56,7 @@ public sealed class ConfigDataRandomFirstNameInfo : IMessage<ConfigDataRandomFir
 		}
 	}
 
-	public string FirstName => ConfigDataUtils._0024kGb(RandomFirstNameInfoStrKey);
+	public string FirstName => ConfigDataUtils._0024MGb(RandomFirstNameInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRandomFirstNameInfo()

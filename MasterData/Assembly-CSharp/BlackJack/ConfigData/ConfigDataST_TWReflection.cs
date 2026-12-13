@@ -12,7 +12,7 @@ public static class ConfigDataST_TWReflection
 
 	static ConfigDataST_TWReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChVDb25maWdEYXRhU1RfVFcucHJvdG8SFEJsYWNrSmFjay5Db25maWdEYXRh\n            GhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnByb3Rv\n            IiwKD0NvbmZpZ0RhdGFTVF9UVxIKCgJJRBgCIAEoBRINCgVWYWx1ZRgDIAEo\n            CWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChVDb25maWdEYXRhU1RfVFcucHJvdG8SFEJsYWNrSmFjay5Db25maWdEYXRh\r\n            GhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnByb3Rv\r\n            IiwKD0NvbmZpZ0RhdGFTVF9UVxIKCgJJRBgCIAEoBRINCgVWYWx1ZRgDIAEo\r\n            CWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

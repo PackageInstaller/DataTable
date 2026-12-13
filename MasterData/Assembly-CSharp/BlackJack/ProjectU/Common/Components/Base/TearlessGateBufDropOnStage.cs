@@ -7,8 +7,8 @@ public class TearlessGateBufDropOnStage : TearlessGateBufTriggerable
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024RHe(Config.ID, Config.P1);
+		m_env._0024Doe(Config.ID, Config.P1);
 	}
 }

@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompBasicCtx : IBattleBasicCtx, IBattleCompBase, IBattleParamCtx
 {
-	ConfigDataBattleSceneInfo _0024hzc();
+	ConfigDataBattleSceneInfo _0024dDC();
 
-	uint _0024Hzc();
+	uint _0024DDC();
 
-	bool _0024ozc();
+	bool _0024kDC();
 
-	bool _0024izc();
+	bool _0024eDC();
 
-	uint _0024Izc();
+	uint _0024EDC();
 
-	int _0024jzc(int _1);
+	int _0024fDC(int _1);
 
-	int _0024Jzc();
+	int _0024FDC();
 
-	int _0024kzc(int _1, int _1);
+	int _0024gDC(int _1, int _1);
 
-	Func<int, int> _0024Kzc();
+	Func<int, int> _0024GDC();
 
-	string _0024lzc();
+	string _0024hDC();
 
-	int _0024Lzc();
+	int _0024HDC();
 
-	void _0024mzc(int _1);
+	void _0024iDC(int _1);
 
-	void _0024Mzc(bool _1);
+	void _0024IDC(bool _1);
 
-	bool _0024nzc();
+	bool _0024jDC();
 
-	int _0024Nzc();
+	int _0024JDC();
 
-	bool _0024pzc();
+	bool _0024lDC();
 }

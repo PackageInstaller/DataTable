@@ -79,8 +79,8 @@ public class OPATPanelJinDanZengliMissionItem : UIControllerBase
 		{
 			return;
 		}
-		bool flag = gamePlayer._0024ZRD(m_missionInfo.ID);
-		bool flag2 = gamePlayer._0024asD(m_missionInfo.ID);
+		bool flag = gamePlayer._0024rxD(m_missionInfo.ID);
+		bool flag2 = gamePlayer._0024RxD(m_missionInfo.ID);
 		CommonUIStateController getStateCtrl = m_getStateCtrl;
 		string text;
 		if (flag)
@@ -96,14 +96,14 @@ public class OPATPanelJinDanZengliMissionItem : UIControllerBase
 		{
 			m_gotoBtn.SetActiveSafely(_1: false);
 		}
-		m_titleText.text = ConfigDataUtils._0024kGb(m_missionInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(m_missionInfo.DescStrKey);
-		m_jindanText.text = ConfigDataUtils._0024kGb(m_jindanConf.ContentStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
+		m_jindanText.text = ConfigDataUtils._0024MGb(m_jindanConf.ContentStrKey);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_jindanConf.ActorSign);
 		m_jindanSign.SetActiveSafely(configDataActorSignInfo != null);
 		m_jindanSign.sprite = ((configDataActorSignInfo != null) ? AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath) : null);
 		m_jindanImage.sprite = AssetUtility.GetSprite(m_jindanConf.HeadImage);
-		int num = GameStaticVar.gamePlayer._0024bSD(m_jindanConf.MissionId);
+		int num = GameStaticVar.gamePlayer._0024SXD(m_jindanConf.MissionId);
 		int num2 = 0;
 		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var );
 		foreach (BagItem item in )

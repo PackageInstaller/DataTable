@@ -23,7 +23,7 @@ public abstract class ModeOfActionBase : ModeBase
 			m_modeHandler.SetUIState2Default();
 			return;
 		}
-		if (!m_modeHandler.ActionActor._0024fTb(m_clickGrid))
+		if (!m_modeHandler.ActionActor._0024JTb(m_clickGrid))
 		{
 			Debug.LogError("[Error] 普攻释放技能失败 CharacterId: " + m_modeHandler.ActionActor.CharacterId);
 			m_modeHandler.TryToClosePreBattleActorInfo();
@@ -52,6 +52,6 @@ public abstract class ModeOfActionBase : ModeBase
 			return false;
 		}
 		int _2;
-		return _1.NormalSkill._0024FoC(out _2);
+		return _1.NormalSkill._0024CSC(out _2);
 	}
 }

@@ -22,7 +22,7 @@ public class CrystalPropertyItemCtrl : UIControllerBase
 	{
 		PropertiesId id = _1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)id, _1.Value);
 		UIUtility.SetCharacterPropImg(m_imgIcon, id);
 	}

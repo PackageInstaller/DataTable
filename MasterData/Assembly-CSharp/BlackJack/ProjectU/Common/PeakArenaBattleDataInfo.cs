@@ -6,52 +6,52 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaBattleDataInfo
 {
 	[CompilerGenerated]
-	private ulong _0024NmA;
+	private ulong _0024yMA;
 
 	[CompilerGenerated]
-	private int _0024omA;
+	private int _0024YMA;
 
 	[CompilerGenerated]
-	private bool _0024OmA;
+	private bool _0024zMA;
 
 	[CompilerGenerated]
-	private bool _0024pmA;
+	private bool _0024ZMA;
 
 	[CompilerGenerated]
-	private int _0024PmA;
+	private int _0024anA;
 
 	[CompilerGenerated]
-	private int _0024qmA;
+	private int _0024AnA;
 
 	public List<Dictionary<PeakArenaBattleCharStatisticType, int>> CharDatas = new List<Dictionary<PeakArenaBattleCharStatisticType, int>>();
 
 	[CompilerGenerated]
-	private int _0024QmA;
+	private int _0024bnA;
 
 	[CompilerGenerated]
-	private int _0024rmA;
+	private int _0024BnA;
 
 	[CompilerGenerated]
-	private PeakArenaMvpInfo _0024RmA;
+	private PeakArenaMvpInfo _0024cnA;
 
 	public List<PeakArenaTeamCharInfo> TeamCharInfos = new List<PeakArenaTeamCharInfo>();
 
 	public List<PeakArenaSideDetailInfo> SideDetailInfos = new List<PeakArenaSideDetailInfo>();
 
 	[CompilerGenerated]
-	private PeakArenaInfo _0024smA;
+	private PeakArenaInfo _0024CnA;
 
 	public ulong ReportId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NmA;
+			return _0024yMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NmA = value;
+			_0024yMA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024omA;
+			return _0024YMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024omA = value;
+			_0024YMA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OmA;
+			return _0024zMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OmA = value;
+			_0024zMA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pmA;
+			return _0024ZMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pmA = value;
+			_0024ZMA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PmA;
+			return _0024anA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PmA = value;
+			_0024anA = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qmA;
+			return _0024AnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qmA = value;
+			_0024AnA = value;
 		}
 	}
 
@@ -130,12 +130,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QmA;
+			return _0024bnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QmA = value;
+			_0024bnA = value;
 		}
 	}
 
@@ -144,12 +144,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rmA;
+			return _0024BnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rmA = value;
+			_0024BnA = value;
 		}
 	}
 
@@ -158,12 +158,12 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RmA;
+			return _0024cnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RmA = value;
+			_0024cnA = value;
 		}
 	}
 
@@ -172,16 +172,16 @@ public class PeakArenaBattleDataInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024smA;
+			return _0024CnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024smA = value;
+			_0024CnA = value;
 		}
 	}
 
-	public int _0024uJb(PeakArenaBattleCharStatisticType _1)
+	public int _0024XJb(PeakArenaBattleCharStatisticType _1)
 	{
 		int num = 0;
 		foreach (Dictionary<PeakArenaBattleCharStatisticType, int> charData in CharDatas)
@@ -195,7 +195,7 @@ public class PeakArenaBattleDataInfo
 		return num;
 	}
 
-	public int _0024UJb(PeakArenaBattleCharStatisticType _1)
+	public int _0024yJb(PeakArenaBattleCharStatisticType _1)
 	{
 		int num = 0;
 		foreach (Dictionary<PeakArenaBattleCharStatisticType, int> charData in CharDatas)
@@ -212,7 +212,7 @@ public class PeakArenaBattleDataInfo
 		return num;
 	}
 
-	public int _0024vJb(PeakArenaBattleCharStatisticType _1)
+	public int _0024YJb(PeakArenaBattleCharStatisticType _1)
 	{
 		int num = 0;
 		foreach (Dictionary<PeakArenaBattleCharStatisticType, int> charData in CharDatas)

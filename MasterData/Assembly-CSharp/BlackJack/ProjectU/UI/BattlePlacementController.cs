@@ -128,8 +128,8 @@ public class BattlePlacementController : UIControllerBase
 	{
 		if (_1 != null && !(null == _1))
 		{
-			_1.transform.Find("InfoText").GetComponent<Text>().text = ConfigDataUtils._0024kGb(_1.DescribleStrKey);
-			_1.transform.Find("TitleGroup/TitleText").GetComponent<Text>().text = ConfigDataUtils._0024kGb(_1.TitleStrKey);
+			_1.transform.Find("InfoText").GetComponent<Text>().text = ConfigDataUtils._0024MGb(_1.DescribleStrKey);
+			_1.transform.Find("TitleGroup/TitleText").GetComponent<Text>().text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
 		}
 	}
 }

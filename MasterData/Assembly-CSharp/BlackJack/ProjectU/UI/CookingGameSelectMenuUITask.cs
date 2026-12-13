@@ -65,7 +65,7 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		m_controller.SetButtonClickListener("m_storageButton", OnStorageButtonClicked);
 		m_controller.EventOnAutoCookStart += OnAutoCookStart;
 		m_controller.EventOnItemIconClicked += OnMaterialItemIconClicked;
-		Singleton<EventManager>.Instance._0024MNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	private void OnAchievementStatusChanged()
@@ -87,7 +87,7 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 	{
 		base.ClearAllContextAndRes();
 		m_controller.EventOnAutoCookStart -= OnAutoCookStart;
-		Singleton<EventManager>.Instance._0024pNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	protected override void UpdateView()
@@ -96,7 +96,7 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		{
 			PlayUIProcess(m_controller.CreateMainUIProcess("Show"));
 		}
-		CookingHomeBuilding cookingHomeBuilding = (m_cookingInterface = GameStaticVar.gamePlayer._0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook));
+		CookingHomeBuilding cookingHomeBuilding = (m_cookingInterface = GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook));
 		List<ConfigDataFoodInfo> list = MiniGameUtility.ConvertFoodIdToCfgList(MiniGameUtility.SortIdList(cookingHomeBuilding.GetAllUnlockFoodIds()));
 		MiniGameUtility.UpdateCookingMenuRedPoint();
 		m_controller.UpdateView(list, cookingHomeBuilding);
@@ -106,7 +106,7 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 			P1 = 4,
 			P2 = 1
 		};
-		bool flag = GameStaticVar.gamePlayer._0024JkD(conditionInfo, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024ZpD(conditionInfo, out var _);
 		m_controller.UpdateStorageButton(flag);
 	}
 
@@ -216,14 +216,14 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 	{
 		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
 		ConfigDataItemInfo energyCfg = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
-		int energyValueBeforeAutoCook = GameStaticVar.gamePlayer._0024nOd(energyCfg.ItemType, energyCfg.ID);
+		int energyValueBeforeAutoCook = GameStaticVar.gamePlayer._0024rtd(energyCfg.ItemType, energyCfg.ID);
 		AutoCompleteCookingNetTask autoCompleteCookingNetTask = new AutoCompleteCookingNetTask(_1, _1);
 		autoCompleteCookingNetTask.EventOnStop += (Task task) =>
 		{
 			AutoCompleteCookingNetTask autoCompleteCookingNetTask2 = task as AutoCompleteCookingNetTask;
 			if (autoCompleteCookingNetTask2.Result == 0)
 			{
-				int num = GameStaticVar.gamePlayer._0024nOd(energyCfg.ItemType, energyCfg.ID);
+				int num = GameStaticVar.gamePlayer._0024rtd(energyCfg.ItemType, energyCfg.ID);
 				BagItem item = new BagItem(energyCfg.ItemType, energyCfg.ID, num - energyValueBeforeAutoCook);
 				autoCompleteCookingNetTask2.m_items.Add(item);
 				ShowRewardUITask.StartUITask(autoCompleteCookingNetTask2.m_items);
@@ -253,10 +253,10 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
 			int autoCookEnergyCount = MiniGameUtility.GetAutoCookEnergyCount(_1, _1);
-			return GameStaticVar.gamePlayer._0024hCD(configDataItemInfo.ItemType, configDataItemInfo.ID, autoCookEnergyCount);
+			return GameStaticVar.gamePlayer._0024FHD(configDataItemInfo.ItemType, configDataItemInfo.ID, autoCookEnergyCount);
 		}
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
-		int num = GameStaticVar.gamePlayer._0024iCD(configDataItemInfo2.ItemType, configDataItemInfo2.ID);
-		return GameStaticVar.gamePlayer._0024nOd(configDataItemInfo2.ItemType, configDataItemInfo2.ID) >= num;
+		int num = GameStaticVar.gamePlayer._0024GHD(configDataItemInfo2.ItemType, configDataItemInfo2.ID);
+		return GameStaticVar.gamePlayer._0024rtd(configDataItemInfo2.ItemType, configDataItemInfo2.ID) >= num;
 	}
 }

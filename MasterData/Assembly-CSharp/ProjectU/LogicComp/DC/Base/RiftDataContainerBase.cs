@@ -25,7 +25,7 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		if (!m_dsBase.m_completedSections.Contains(_1))
 		{
 			m_dsBase.m_completedSections.Add(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -42,7 +42,7 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 	public void AddChapterInfo(RiftChapterInfo _1)
 	{
 		m_dsBase.m_chapterInfos.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public List<RiftChapterInfo> GetChapterInfos()
@@ -59,7 +59,7 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 			{
 				m_dsBase.m_chapterInfos.set_Item(num, _1);
 			}
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -70,7 +70,7 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		{
 			m_dsBase.m_chapterInfos.get_Item(num).m_gainedRewardIndexes.Add(_1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public RiftBattleLevelInfo GetLevelInfoBySectionId(int _1)
@@ -78,16 +78,16 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		if (m_dsBase.m_battleLevelId2Index.ContainsKey(_1))
 		{
 			int num = m_dsBase.m_battleLevelId2Index.get_Item(_1);
-			return m_dsBase.m_battleLevelCache._0024Anb(num).Data;
+			return m_dsBase.m_battleLevelCache._0024enb(num).Data;
 		}
 		return null;
 	}
 
 	public void AddLevelInfo(RiftBattleLevelInfo _1)
 	{
-		int value = m_dsBase.m_battleLevelCache._0024yMb(_1);
+		int value = m_dsBase.m_battleLevelCache._0024Bnb(_1);
 		m_dsBase.m_battleLevelId2Index.Add(_1.m_sectionId, value);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void UpdateLevelInfo(RiftBattleLevelInfo _1)
@@ -95,8 +95,8 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		if (_1 != null && m_dsBase.m_battleLevelId2Index.ContainsKey(_1.m_sectionId))
 		{
 			int num = m_dsBase.m_battleLevelId2Index.get_Item(_1.m_sectionId);
-			m_dsBase.m_battleLevelCache._0024ZMb(num, _1);
-			m_dsBase._0024scd();
+			m_dsBase.m_battleLevelCache._0024dnb(num, _1);
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -105,10 +105,10 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		if (m_dsBase.m_battleLevelId2Index.ContainsKey(_1))
 		{
 			int num = m_dsBase.m_battleLevelId2Index.get_Item(_1);
-			UpdateCache<RiftBattleLevelInfo> updateCache = m_dsBase.m_battleLevelCache._0024Anb(num);
+			UpdateCache<RiftBattleLevelInfo> updateCache = m_dsBase.m_battleLevelCache._0024enb(num);
 			updateCache.Data.m_challengeNums += _1;
 			updateCache.Dirty = true;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -117,20 +117,20 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		if (m_dsBase.m_battleLevelId2Index.ContainsKey(_1))
 		{
 			int num = m_dsBase.m_battleLevelId2Index.get_Item(_1);
-			UpdateCache<RiftBattleLevelInfo> updateCache = m_dsBase.m_battleLevelCache._0024Anb(num);
+			UpdateCache<RiftBattleLevelInfo> updateCache = m_dsBase.m_battleLevelCache._0024enb(num);
 			int starCount = updateCache.Data.m_grade.GetStarCount();
 			updateCache.Data.m_grade = _1;
 			updateCache.Dirty = true;
 			int starCount2 = _1.GetStarCount();
 			m_dsBase.m_totalStarCount += starCount2 - starCount;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
 	public void ResetBattleLeveChallengeNums()
 	{
-		m_dsBase._0024yrc();
-		m_dsBase._0024scd();
+		m_dsBase._0024tVc();
+		m_dsBase._0024uGd();
 	}
 
 	public void RemoveCompletedSection(int _1)
@@ -142,25 +142,25 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		m_dsBase.m_completedSections.Remove(_1);
 		if (m_dsBase.m_battleLevelId2Index.TryGetValue(_1, out var value))
 		{
-			UpdateCache<RiftBattleLevelInfo> updateCache = m_dsBase.m_battleLevelCache._0024Anb(value);
-			if (updateCache._0024wMb())
+			UpdateCache<RiftBattleLevelInfo> updateCache = m_dsBase.m_battleLevelCache._0024enb(value);
+			if (updateCache._0024ZMb())
 			{
 				updateCache.Data.Reset();
 				updateCache.Dirty = true;
 			}
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void ClearCompleteSections()
 	{
 		m_dsBase.m_completedSections.Clear();
-		foreach (UpdateCache<RiftBattleLevelInfo> item in m_dsBase.m_battleLevelCache._0024Cnb())
+		foreach (UpdateCache<RiftBattleLevelInfo> item in m_dsBase.m_battleLevelCache._0024gnb())
 		{
 			item.Data.Reset();
 			item.Dirty = true;
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void RemoveCompleteChapter(int _1)
@@ -170,7 +170,7 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 			if (chapterInfo.m_id == _1)
 			{
 				chapterInfo.m_gainedRewardIndexes.Clear();
-				m_dsBase._0024scd();
+				m_dsBase._0024uGd();
 			}
 		}
 	}
@@ -180,7 +180,7 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 		if (m_dsBase.m_chapterInfos.Count > 0)
 		{
 			m_dsBase.m_chapterInfos.Clear();
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
@@ -197,7 +197,7 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 	public void SetLastTotalStarCountRank(int _1)
 	{
 		m_dsBase.m_lastTotalStarCountRank = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public int GetTotalAchievementCount()
@@ -213,18 +213,18 @@ public class RiftDataContainerBase : IRiftDataContainerBase
 	public void SetLastTotalAchievementCountRank(int _1)
 	{
 		m_dsBase.m_lastTotalAchievementCountRank = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void AddTotalAchievementCount(int _1)
 	{
 		m_dsBase.m_totalAchievementCount += _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
 	public void SetTotalAchievementCount(int _1)
 	{
 		m_dsBase.m_totalAchievementCount = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 }

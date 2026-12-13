@@ -47,9 +47,9 @@ public class JiuRuTowerAddChallengeTimeUIController : UIControllerBase
 			{
 				num = funParams.get_Item(1);
 			}
-			m_addCountText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeTip), num.ToString());
+			m_addCountText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), num.ToString());
 			StringTableId stringTableId = ((funParams.Count > 0 && funParams.get_Item(0) == 1) ? StringTableId.StringTableId_JiuRuTowerMainTowerTip : StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
-			m_towerTypeText.text = $"{ConfigDataUtils._0024KGb(stringTableId)}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_SweepTip)}";
+			m_towerTypeText.text = $"{ConfigDataUtils._0024nGb(stringTableId)}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_SweepTip)}";
 			UIUtility.SetItemIcon(m_itemImage, _1.ID, _1.ItemType);
 		}
 	}

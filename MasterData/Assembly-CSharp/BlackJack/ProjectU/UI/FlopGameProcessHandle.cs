@@ -193,7 +193,7 @@ public class FlopGameProcessHandle
 
 	private void StartEventActionInternal(Grid2D _1, TearlessGateGridType _1, int _1, List<TearlessGateResultInfo> _1, int _1)
 	{
-		m_curGridInfo = GameStaticVar.gamePlayer._0024iWD(_1);
+		m_curGridInfo = GameStaticVar.gamePlayer._0024ZBe(_1);
 		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
 		int num = 0;
 		m_cachedProcessList.Clear();
@@ -231,7 +231,7 @@ public class FlopGameProcessHandle
 			Debug.LogError("in OnEventCompleteAction, gridType is " + TearlessGateGridType.Battle);
 			return;
 		}
-		m_curGridInfo = GameStaticVar.gamePlayer._0024iWD(_1);
+		m_curGridInfo = GameStaticVar.gamePlayer._0024ZBe(_1);
 		flopGameAction.SetParam("TearlessGateGridInfo", m_curGridInfo);
 		flopGameAction.SetParam("ItemIds", _1);
 		flopGameAction.SetParam("Index", m_initParameter);

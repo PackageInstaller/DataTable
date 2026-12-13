@@ -25,11 +25,11 @@ public class OnHitProcessClip : ActionProcessClip
 		if (!isHandledBefore)
 		{
 			DamageInfo damageInfo = actionProcessOnHit.m_damageInfo;
-			int num = actionProcessOnHit.m_owner._0024EbC();
+			int num = actionProcessOnHit.m_owner._0024AFC();
 			BattleActorInfoManager.Instance.UpdateActorHp(num, -damageInfo.m_damage, -damageInfo.m_shieldDamage);
 			if (damageInfo.m_damage != 0 || damageInfo.m_shieldDamage != 0)
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.UpdateSceneActorBloodValue, num);
+				Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, num);
 			}
 			if (!isInstant)
 			{
@@ -46,13 +46,13 @@ public class OnHitProcessClip : ActionProcessClip
 		}
 		if (isInstant)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.UpdateSceneActorBloodState, actionProcessOnHit.m_owner._0024EbC());
+			Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodState, actionProcessOnHit.m_owner._0024AFC());
 			End();
 			return;
 		}
 		if (skillId <= 0 || !isHandledBefore)
 		{
-			int actorId = actionProcessOnHit.m_owner._0024EbC();
+			int actorId = actionProcessOnHit.m_owner._0024AFC();
 			int value = -actionProcessOnHit.m_damageInfo.m_showDamage;
 			bool isCritical = (actionProcessOnHit.m_damageInfo.m_damageFlag & 1) != 0;
 			ActorDamageParam actorDamageParam = new ActorDamageParam
@@ -63,16 +63,16 @@ public class OnHitProcessClip : ActionProcessClip
 				m_restraint = ((actionProcessOnHit.m_damageInfo.m_damgeType != DamageInfo.DamageType.Absolute) ? actionProcessOnHit.m_damageInfo.m_signRestraint : 0),
 				m_isCritical = isCritical
 			};
-			Singleton<EventManager>.Instance._0024sNb(EventID.SceneBloodValueChange, actorDamageParam);
+			Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
 		}
 		if (skipWaitPerformance)
 		{
-			Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, null);
+			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, null);
 			End();
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, End);
+			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, End);
 		}
 	}
 

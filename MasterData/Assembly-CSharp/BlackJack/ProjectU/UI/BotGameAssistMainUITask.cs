@@ -259,9 +259,9 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_BotGameAssistance, 0);
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_BotGameAssistance, 0);
 		ILBOperationalActivityBase activityInfo = BotGameAssistUIUtil.GetActivityInfo();
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_BotGameAssistance, 0, activityInfo?._0024dCe() ?? 0);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BotGameAssistance, 0, activityInfo?._0024pIe() ?? 0);
 		BotGameAssistUIUtil.UpdateRedPoint();
 	}
 
@@ -322,7 +322,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 	private void OnDescButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnDescButtonClick");
-		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024dCe());
+		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024pIe());
 		if (configDataOperationalActivityDescription != null)
 		{
 			FunctionDescUITask.StartTask(configDataOperationalActivityDescription);
@@ -373,7 +373,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 	private void OnUserItemClick(string _1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnUserItemClick");
-		BotGameAssistUserInfo botGameAssistUserInfo = m_userList.Find((BotGameAssistUserInfo botGameAssistUserInfo2) => botGameAssistUserInfo2._0024Wfb() == _1);
+		BotGameAssistUserInfo botGameAssistUserInfo = m_userList.Find((BotGameAssistUserInfo botGameAssistUserInfo2) => botGameAssistUserInfo2._0024yfb() == _1);
 		if (botGameAssistUserInfo != null)
 		{
 			m_selectUserInfo = botGameAssistUserInfo;

@@ -9,14 +9,14 @@ public class ActorBufTransformToCharacterNewImm : ActorBufBase
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		int num = _0024Ou();
-		ActorBufTriggerHelper._0024yu(_1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+		base._0024IkC(_1);
+		int num = _0024ou();
+		ActorBufTriggerHelper._0024Xu(_1, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 	}
 
-	protected int _0024Ou()
+	protected int _0024ou()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

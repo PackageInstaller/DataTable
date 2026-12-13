@@ -17,7 +17,7 @@ public class GuideActionChapterShow : GuideAction
 	protected override void OnHandle()
 	{
 		WorldMapUITask.Instance?.SetMapUIActive(WorldMapUITask.MapUIActiveType.EnterScenario, _1: false);
-		Singleton<EventManager>.Instance._0024sNb(EventID.EnterScenario_Show, _1: false);
+		Singleton<EventManager>.Instance._0024VNb(EventID.EnterScenario_Show, _1: false);
 		WorldMapEnterScenarioUITask.StartTask(GetParam<int>(0), End);
 	}
 

@@ -128,10 +128,10 @@ public class SweepResultUIController : UIControllerBase
 		m_energyRoot.SetActiveSafely(_1: false);
 		SetBtnsState(_1: false);
 		GamePlayer gamePlayer = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
-		m_levelText.text = gamePlayer._0024VdD().ToString();
-		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024VdD(), gamePlayer._0024WdD(), _1.prePlayerLevel, _1.prePlayerExp).ToString();
-		m_moneyText.SetTextSafely((gamePlayer._0024BeD(CurrencyType.CurrencyType_Gold) - _1.preMoneyCount).ToString());
-		m_fillImage.fillAmount = (float)gamePlayer._0024WdD() / (float)gamePlayer._0024xdD();
+		m_levelText.text = gamePlayer._0024uiD().ToString();
+		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024uiD(), gamePlayer._0024viD(), _1.prePlayerLevel, _1.prePlayerExp).ToString();
+		m_moneyText.SetTextSafely((gamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) - _1.preMoneyCount).ToString());
+		m_fillImage.fillAmount = (float)gamePlayer._0024viD() / (float)gamePlayer._0024ViD();
 		m_pool.ReleaseAll();
 		m_poolSweep.ReleaseAll();
 		m_itemList.Clear();
@@ -189,7 +189,7 @@ public class SweepResultUIController : UIControllerBase
 	public void UpdateEnergyCost(int _1)
 	{
 		NeedEnergy = _1;
-		int num = GameStaticVar.gamePlayer._0024aDD();
+		int num = GameStaticVar.gamePlayer._0024YiD();
 		if (num >= _1)
 		{
 			m_energyText.SetTextSafely($"{num}/{_1}");
@@ -298,7 +298,7 @@ public class SweepResultUIController : UIControllerBase
 
 	private void OnEnergyRootClick()
 	{
-		int num = GameStaticVar.gamePlayer._0024aDD();
+		int num = GameStaticVar.gamePlayer._0024YiD();
 		BuyEnergyUITask.StartUITask(Math.Max(1, NeedEnergy - num), _1: true);
 	}
 }

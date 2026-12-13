@@ -12,7 +12,7 @@ public static class ConfigDataYunShanPuzzleOptionInfoReflection
 
 	static ConfigDataYunShanPuzzleOptionInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CidDb25maWdEYXRhWXVuU2hhblB1enpsZU9wdGlvbkluZm8ucHJvdG8SFEJs\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\n            dWJEYXRhRGVmaW5lLnByb3RvIkQKIUNvbmZpZ0RhdGFZdW5TaGFuUHV6emxl\n            T3B0aW9uSW5mbxIKCgJJRBgCIAEoBRITCgtXb3Jkc1N0cktleRgDIAEoCWIG\n            cHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CidDb25maWdEYXRhWXVuU2hhblB1enpsZU9wdGlvbkluZm8ucHJvdG8SFEJs\r\n            YWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNT\r\n            dWJEYXRhRGVmaW5lLnByb3RvIkQKIUNvbmZpZ0RhdGFZdW5TaGFuUHV6emxl\r\n            T3B0aW9uSW5mbxIKCgJJRBgCIAEoBRITCgtXb3Jkc1N0cktleRgDIAEoCWIG\r\n            cHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompEventDispatcher : GamePlayerCompEventDispatcherBase, IGamePlayerCompEventDispatcher, IGamePlayerEventDispatcher, IGamePlayerEventDispatcherBase, IGamePlayerCompEventDispatcherBase, IGamePlayerComp
 {
-	private GamePlayerCompCampsite _0024ubb;
+	private GamePlayerCompCampsite _0024Pdb;
 
-	private GamePlayerCompMessageNotification _0024Ubb;
+	private GamePlayerCompMessageNotification _0024qdb;
 
 	public GamePlayerCompEventDispatcher(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -20,23 +20,23 @@ public class GamePlayerCompEventDispatcher : GamePlayerCompEventDispatcherBase, 
 		{
 			return false;
 		}
-		_0024ubb = _0024kPB()._0024ikD<GamePlayerCompCampsite>("Campsite");
-		_0024Ubb = _0024kPB()._0024ikD<GamePlayerCompMessageNotification>("MessageNotification");
+		_0024Pdb = _0024fQB()._0024ypD<GamePlayerCompCampsite>("Campsite");
+		_0024qdb = _0024fQB()._0024ypD<GamePlayerCompMessageNotification>("MessageNotification");
 		return true;
 	}
 
-	public void _0024rrd(Action<int> _1)
+	public void _0024vVd(Action<int> _1)
 	{
-		_0024ubb.EventOnOperationInCampUnlock += _1;
+		_0024Pdb.EventOnOperationInCampUnlock += _1;
 	}
 
-	public void _0024Rrd(Action<int> _1)
+	public void _0024VVd(Action<int> _1)
 	{
-		_0024ubb.EventOnOperationInCampUnlock -= _1;
+		_0024Pdb.EventOnOperationInCampUnlock -= _1;
 	}
 
-	public void _0024srd(Action<NotificationMessage> _1)
+	public void _0024wVd(Action<NotificationMessage> _1)
 	{
-		_0024Ubb.EventOnMessageNotify += _1;
+		_0024qdb.EventOnMessageNotify += _1;
 	}
 }

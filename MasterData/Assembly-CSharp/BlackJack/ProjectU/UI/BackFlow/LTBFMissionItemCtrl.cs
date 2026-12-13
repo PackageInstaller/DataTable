@@ -62,7 +62,7 @@ public class LTBFMissionItemCtrl : UIControllerBase
 		m_missionId = _1;
 		bool isComplete = OperateBackFlowUtil.CanGetMissionReward(_1);
 		bool isGet = OperateBackFlowUtil.IsMissionComplete(_1);
-		int num = configDataMissionInfo._0024Pjb(0);
+		int num = configDataMissionInfo._0024tjb(0);
 		bool canGoto = configDataMissionInfo.CompleteCondList.Count > 0 && !IsNotGotoMission(configDataMissionInfo.CompleteCondList.get_Item(0));
 		m_getRewardBtnState.SetToUIStateExtra("Normal");
 		CommonUIStateController btnStateCtrl = m_btnStateCtrl;
@@ -87,12 +87,12 @@ public class LTBFMissionItemCtrl : UIControllerBase
 				}
 			}
 		});
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(_1);
-		m_missionTitle.SetTextSafely(ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
+		m_missionTitle.SetTextSafely(ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey));
 		string arg;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			arg = iLBGamePlayerProcessingMissionBase._0024HBe().ToString();
+			arg = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
 		}
 		else
 		{

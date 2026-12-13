@@ -11,14 +11,14 @@ public class SouShenBufAccumCardCostFix : SouShenBufBase, INumericalCalcUnit
 		m_triggerCount = 1;
 	}
 
-	public NumericalId _0024UQC()
+	public NumericalId _0024xvC()
 	{
 		return NumericalId.NumericalId_CardCost;
 	}
 
-	public bool _0024vQC(NumericalCalcParam _1 = null)
+	public bool _0024XvC(NumericalCalcParam _1 = null)
 	{
-		if (!_0024JJA())
+		if (!_0024oJA())
 		{
 			return false;
 		}
@@ -26,7 +26,7 @@ public class SouShenBufAccumCardCostFix : SouShenBufBase, INumericalCalcUnit
 		{
 			return false;
 		}
-		BattleSouShenCard battleSouShenCard = _1._0024fmA<BattleSouShenCard>(0);
+		BattleSouShenCard battleSouShenCard = _1._0024JmA<BattleSouShenCard>(0);
 		if (battleSouShenCard == null || battleSouShenCard != m_owner)
 		{
 			return false;
@@ -34,58 +34,58 @@ public class SouShenBufAccumCardCostFix : SouShenBufBase, INumericalCalcUnit
 		return true;
 	}
 
-	public NumericalALG _0024VQC()
+	public NumericalALG _0024yvC()
 	{
 		return NumericalALG.NumericalALG_Add;
 	}
 
-	public Fix64 _0024wQC()
+	public Fix64 _0024YvC()
 	{
-		return new Fix64(_0024hJA().P1 * m_triggerCount);
+		return new Fix64(_0024LJA().P1 * m_triggerCount);
 	}
 
-	public NumericalCalcUnitLifetime _0024WQC()
+	public NumericalCalcUnitLifetime _0024zvC()
 	{
 		return NumericalCalcUnitLifetime.Continuous;
 	}
 
-	public void _0024xQC(NumericalCalcUnitLifetime _1)
+	public void _0024ZvC(NumericalCalcUnitLifetime _1)
 	{
 	}
 
-	private void _0024mJA()
+	private void _0024QJA()
 	{
-		if (m_env._0024ysC() && m_owner is BattleSouShenCard battleSouShenCard && m_env._0024bsC().Contains(battleSouShenCard))
+		if (m_env._0024AxC() && m_owner is BattleSouShenCard battleSouShenCard && m_env._0024DWC().Contains(battleSouShenCard))
 		{
-			ControllerId controllerId = m_env._0024FsC();
-			int num = (int)(long)_0024wQC();
-			m_env._0024CsC()._0024Vab(controllerId, battleSouShenCard, num);
+			ControllerId controllerId = m_env._0024iWC();
+			int num = (int)(long)_0024YvC();
+			m_env._0024fWC()._0024xab(controllerId, battleSouShenCard, num);
 		}
 	}
 
-	protected override void _0024tQC(BattleEvent _1)
+	protected override void _0024VvC(BattleEvent _1)
 	{
-		base._0024tQC(_1);
-		_0024mJA();
+		base._0024VvC(_1);
+		_0024QJA();
 	}
 
-	public override void _0024TQC()
+	public override void _0024wvC()
 	{
-		base._0024TQC();
+		base._0024wvC();
 		if (m_owner is BattleSouShenCard battleSouShenCard)
 		{
-			battleSouShenCard._0024pLA(SouShenTag.SouShenTag_TempReduceCost);
-			_0024mJA();
+			battleSouShenCard._0024TLA(SouShenTag.SouShenTag_TempReduceCost);
+			_0024QJA();
 		}
 	}
 
-	public override void _0024uQC()
+	public override void _0024WvC()
 	{
 		if (m_owner is BattleSouShenCard battleSouShenCard)
 		{
-			battleSouShenCard._0024PLA(SouShenTag.SouShenTag_TempReduceCost);
-			base._0024uQC();
-			_0024mJA();
+			battleSouShenCard._0024uLA(SouShenTag.SouShenTag_TempReduceCost);
+			base._0024WvC();
+			_0024QJA();
 		}
 	}
 }

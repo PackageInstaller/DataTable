@@ -11,20 +11,20 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024SYC().ActionInitiatorActiveSkill;
+		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024Udd().ActionInitiatorActiveSkill;
 		if (actionInitiatorActiveSkill == null)
 		{
 			return;
 		}
-		int num = _0024vu();
+		int num = _0024Uu();
 		List<BattleActorFacilitie> list = new List<BattleActorFacilitie>();
-		int num2 = _0024Vu();
-		int num3 = _0024Wu();
-		foreach (BattleActorChar item in _0024El()._0024oqC())
+		int num2 = _0024vu();
+		int num3 = _0024wu();
+		foreach (BattleActorChar item in _0024El()._0024QUC())
 		{
-			if (item._0024oeC() && item is BattleActorFacilitie battleActorFacilitie && (num2 != 1 || BattleTeamTypeRelationship._0024FyA(m_owner, battleActorFacilitie)) && (num2 != 2 || !BattleTeamTypeRelationship._0024FyA(m_owner, battleActorFacilitie)) && (num3 <= 0 || battleActorFacilitie.CurrentState == null || battleActorFacilitie.CurrentState.Config.ID == num3) && (num == 0 || battleActorFacilitie.FacilitieId == num))
+			if (item._0024JIC() && item is BattleActorFacilitie battleActorFacilitie && (num2 != 1 || BattleTeamTypeRelationship._0024hyA(m_owner, battleActorFacilitie)) && (num2 != 2 || !BattleTeamTypeRelationship._0024hyA(m_owner, battleActorFacilitie)) && (num3 <= 0 || battleActorFacilitie.CurrentState == null || battleActorFacilitie.CurrentState.Config.ID == num3) && (num == 0 || battleActorFacilitie.FacilitieId == num))
 			{
 				list.Add(battleActorFacilitie);
 			}
@@ -33,11 +33,11 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 		{
 			return;
 		}
-		bool flag = _0024wu();
-		List<BattleGrid>  = actionInitiatorActiveSkill._0024cEA();
-		if (_0024xu())
+		bool flag = _0024Vu();
+		List<BattleGrid>  = actionInitiatorActiveSkill._0024aEA();
+		if (_0024Wu())
 		{
-			_0024Uu(ref );
+			_0024uu(ref );
 		}
 		foreach (BattleActorFacilitie item2 in list)
 		{
@@ -45,23 +45,23 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 			{
 				if (flag)
 				{
-					item2.CurrentState._0024ucA(null, _1: true);
+					item2.CurrentState._0024RcA(null, _1: true);
 				}
 				else
 				{
-					item2.CurrentState._0024UcA(_1: true);
+					item2.CurrentState._0024scA(_1: true);
 				}
 			}
 		}
 	}
 
-	private void _0024Uu(ref List<BattleGrid> _1)
+	private void _0024uu(ref List<BattleGrid> _1)
 	{
 		List<BattleActorChar> list = null;
 		List<BattleGrid> list2 = null;
 		foreach (BattleGrid item in _1)
 		{
-			BattleActorChar battleActorChar = item._0024jH();
+			BattleActorChar battleActorChar = item._0024JH();
 			if (battleActorChar == null || !battleActorChar._0024LI())
 			{
 				continue;
@@ -79,7 +79,7 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 			{
 				list2 = new List<BattleGrid>();
 			}
-			foreach (BattleGrid item2 in battleActorChar._0024WbC()._0024lH())
+			foreach (BattleGrid item2 in battleActorChar._0024SFC()._0024LH())
 			{
 				if (!_1.Contains(item2) && !list2.Contains(item2))
 				{
@@ -93,12 +93,12 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 		}
 	}
 
-	private int _0024vu()
+	private int _0024Uu()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024Vu()
+	private int _0024vu()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -107,7 +107,7 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 		return 0;
 	}
 
-	private bool _0024wu()
+	private bool _0024Vu()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{
@@ -116,7 +116,7 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 		return false;
 	}
 
-	private int _0024Wu()
+	private int _0024wu()
 	{
 		if (m_confInfo.FuncParams.Count > 3)
 		{
@@ -125,7 +125,7 @@ public abstract class ActorBufTriggerFacilitieInTargetRangeBase : ActorBufTrigge
 		return 0;
 	}
 
-	private bool _0024xu()
+	private bool _0024Wu()
 	{
 		if (m_confInfo.FuncParams.Count > 4)
 		{

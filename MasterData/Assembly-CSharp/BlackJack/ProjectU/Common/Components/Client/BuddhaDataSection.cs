@@ -10,14 +10,14 @@ public sealed class BuddhaDataSection : BuddhaDataSectionBase, IClientDataSectio
 	{
 		ClearInitedData();
 		BuddhaDataSectionNtf buddhaDataSectionNtf = _1 as BuddhaDataSectionNtf;
-		_0024jcb((ushort)buddhaDataSectionNtf.Version, (ushort)buddhaDataSectionNtf.Version);
+		_0024Kcb((ushort)buddhaDataSectionNtf.Version, (ushort)buddhaDataSectionNtf.Version);
 		foreach (ProBuddhaUnitInfo unitInfo in buddhaDataSectionNtf.UnitInfos)
 		{
-			m_buddhaId2Infos.set_Item(unitInfo.Id, PBTransformer._0024wxb(unitInfo));
+			m_buddhaId2Infos.set_Item(unitInfo.Id, PBTransformer._0024BXb(unitInfo));
 		}
 		foreach (ProBuddhaHighestInfo highestInfo in buddhaDataSectionNtf.HighestInfos)
 		{
-			m_buddhaHighestInfos.Add(PBTransformer._0024xxb(highestInfo));
+			m_buddhaHighestInfos.Add(PBTransformer._0024CXb(highestInfo));
 		}
 		m_isHighestInfosInit = buddhaDataSectionNtf.IsHighestInfosInit;
 	}

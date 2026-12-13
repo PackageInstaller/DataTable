@@ -121,7 +121,7 @@ public class OPATJianghuChallengePanelRewardItemUIController : UIControllerBase
 	protected virtual bool CanGetReward()
 	{
 		int  = 0;
-		bool result = GameStaticVar.gamePlayer._0024bJD(m_challengeId, m_index + 1, out );
+		bool result = GameStaticVar.gamePlayer._0024rOD(m_challengeId, m_index + 1, out );
 		m_isGot =  == 12240;
 		return result;
 	}

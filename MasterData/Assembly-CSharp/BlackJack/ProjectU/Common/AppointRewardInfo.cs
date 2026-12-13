@@ -8,19 +8,19 @@ public class AppointRewardInfo
 	public List<BagItem> Rewards = new List<BagItem>();
 
 	[CompilerGenerated]
-	private bool _0024gy;
+	private bool _0024jy;
 
 	public bool IsDailyReward
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024gy;
+			return _0024jy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gy = value;
+			_0024jy = value;
 		}
 	}
 }

@@ -71,7 +71,7 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 		try
 		{
 			m_staticActor = _1;
-			CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = _1._0024QnB();
+			CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = _1._0024LoB();
 			bool flag = charDivineWeaponSimpleInfo == null || charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Count <= 0;
 			m_godWeaponStateCtrl.SetToUIStateExtra(flag ? "None" : "Normal", true, false);
 			if (flag)
@@ -94,7 +94,7 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 			}
 			m_godWeaponIcon.sprite = sprite;
 			m_godWeaponGrayIcon.sprite = sprite;
-			CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = _1._0024rnB();
+			CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = _1._0024moB();
 			int num2 = 0;
 			foreach (KeyValuePair<int, int> item in charInstanceStarCrystalInfo.StarCrystalSlot)
 			{
@@ -105,7 +105,7 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 					{
 						break;
 					}
-					m_starCrystalCtrlArr[num2++].RefreshView(m_staticActor._0024QeC(), item.Key, item.Value, charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Contains(item.Key));
+					m_starCrystalCtrlArr[num2++].RefreshView(m_staticActor._0024MIC(), item.Key, item.Value, charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Contains(item.Key));
 				}
 			}
 			for (int i = num2; i < m_starCrystalCtrlArr.Length; i++)
@@ -140,7 +140,7 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 		{
 			return;
 		}
-		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_staticActor._0024QnB();
+		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_staticActor._0024LoB();
 		if (charDivineWeaponSimpleInfo != null && charDivineWeaponSimpleInfo.SkillUnitId > 0)
 		{
 			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(charDivineWeaponSimpleInfo.SkillUnitId);

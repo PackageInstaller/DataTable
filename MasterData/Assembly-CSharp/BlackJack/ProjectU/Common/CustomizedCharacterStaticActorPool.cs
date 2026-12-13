@@ -6,26 +6,26 @@ namespace BlackJack.ProjectU.Common;
 
 public class CustomizedCharacterStaticActorPool : StaticActorPoolBase
 {
-	private readonly IGamePlayerCompCustomizedCharacterBase _0024VXA;
+	private readonly IGamePlayerCompCustomizedCharacterBase _0024MZA;
 
-	private readonly IGamePlayerCharacterBase _0024wXA;
+	private readonly IGamePlayerCharacterBase _0024nZA;
 
 	public CustomizedCharacterStaticActorPool(IGamePlayerCompCustomizedCharacterBase _1, IGamePlayerCharacterBase _1)
 	{
-		_0024VXA = _1;
-		_0024wXA = _1;
+		_0024MZA = _1;
+		_0024nZA = _1;
 	}
 
-	public override IEnumerable<IStaticActor> _0024Lld()
+	public override IEnumerable<IStaticActor> _0024OPd()
 	{
-		if (_0024VXA._0024okD())
+		if (_0024MZA._0024ePD())
 		{
-			return _0024VXA._0024TkD();
+			return _0024MZA._0024JPD();
 		}
-		return _0024wXA._0024AhD();
+		return _0024nZA._0024QmD();
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
 		return _1 == StaticActorPoolType.StaticActorPoolType_CustomizedCharacter;
 	}

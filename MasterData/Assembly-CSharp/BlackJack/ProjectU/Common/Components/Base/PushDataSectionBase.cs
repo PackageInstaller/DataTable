@@ -11,7 +11,7 @@ public class PushDataSectionBase : DataSection
 
 	public bool m_isAlreadyGotReward;
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Push;
 	}

@@ -59,7 +59,7 @@ public class GuildBattleReportPastSubItemController : MonoBehaviour
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (_1 != null && _1.Chairman != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			IGuild guild = projectUPlayerContext.GamePlayer._0024HSd();
+			IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
 			UIUtility.SetPlayerHeadIcon(_1.Chairman.HeadIcon, m_head, m_rarity, m_headFrame);
 			m_leveTxt.text = _1.Chairman.Level.ToString();
 			m_playerNameTxt.text = _1.GuildName;
@@ -79,7 +79,7 @@ public class GuildBattleReportPastSubItemController : MonoBehaviour
 			}
 			m_numberState.SetToUIStateExtra(text);
 			m_stateCtrl.SetToUIStateExtra((transform.GetSiblingIndex() % 2 == 1) ? "White" : "Normal");
-			if (guild != null && guild._0024aWc() == _1.GuildId)
+			if (guild != null && guild._0024wAC() == _1.GuildId)
 			{
 				m_stateCtrl.SetToUIStateExtra("Orange");
 			}

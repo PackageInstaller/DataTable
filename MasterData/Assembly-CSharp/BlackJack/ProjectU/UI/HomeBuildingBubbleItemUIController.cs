@@ -104,7 +104,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 			return;
 		}
 		Vector3 vector = m_bindObj.transform.position + new Vector3(0f, 1.2f, 0f);
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(m_buildingType);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
 		if (homeBuilding != null)
 		{
 			HomeBuildingState state = homeBuilding.GetState(GameStaticVar.playerContext.GetCurrServerTime());
@@ -182,7 +182,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 
 	private void OnPointBubble()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_Click, m_buildingType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Click, m_buildingType);
 	}
 
 	private void ShowInternal()

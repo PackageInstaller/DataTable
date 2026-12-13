@@ -260,7 +260,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 		m_staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_CharId);
 		if (m_staticActor != null)
 		{
-			m_weaponInfo = m_staticActor._0024fid();
+			m_weaponInfo = m_staticActor._0024HMd();
 		}
 	}
 
@@ -304,7 +304,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 		m_buttonGroupRoot.SetActiveSafely(m_charDataType == CharacterDetailDataType.Normal);
 		m_arrangeButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulArrage, _1: false));
 		StringTableId stringTableId = (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, _1: false) ? StringTableId.StringTableId_Duanhun : StringTableId.StringTableId_HeHun);
-		m_mergeButtonTxt.SetTextSafely(ConfigDataUtils._0024KGb(stringTableId));
+		m_mergeButtonTxt.SetTextSafely(ConfigDataUtils._0024nGb(stringTableId));
 		ShowSoullist(_1: true);
 		ShowCharInfo();
 		ShowInsertInfo();
@@ -415,14 +415,14 @@ public sealed class SoulInsertUIController : UIControllerBase
 	{
 		if (m_iTotalSoulCount >= s_iSoulGetPathCount)
 		{
-			return m_playerContext.GamePlayer._0024VdD() <= s_iSoulGetPathPlayerLv;
+			return m_playerContext.GamePlayer._0024uiD() <= s_iSoulGetPathPlayerLv;
 		}
 		return true;
 	}
 
 	private void ShowSoullist(bool _1 = false)
 	{
-		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024NOd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_iTotalSoulCount = enumerable.Count();
 		m_bagItems.Clear();
 		ClearSoulTip();
@@ -441,7 +441,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 				}
 			}
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = m_staticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = m_staticActor._0024gMd();
 		listSouls = source.Select((KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair) => keyValuePair.Value).ToList();
 		m_nofilterbagItems.AddRange(listSouls);
 		if (m_bagItems.Count > 0)
@@ -486,8 +486,8 @@ public sealed class SoulInsertUIController : UIControllerBase
 	{
 		_ = GameManager.Instance.PlayerContext;
 		IStaticActor staticActor = m_staticActor;
-		CareerType item = staticActor._0024ibC();
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = staticActor._0024Did();
+		CareerType item = staticActor._0024eFC();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = staticActor._0024gMd();
 		for (int i = 0; i < m_bagItems.Count; i++)
 		{
 			SoulItemInfo soulItemInfo = m_bagItems.get_Item(i);
@@ -716,9 +716,9 @@ public sealed class SoulInsertUIController : UIControllerBase
 	{
 		m_CharId = m_weaponInfo.CharacterId;
 		IStaticActor staticActor = m_staticActor;
-		m_txtChrName.text = ConfigDataUtils._0024kGb(staticActor._0024mGd().NameStrKey);
-		UIUtility.SetRareImg(m_qualityImgChr, staticActor._0024IbC(), staticActor._0024QeC());
-		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024mGd().GetCharacterHeadIconPath(staticActor._0024ReC()));
+		m_txtChrName.text = ConfigDataUtils._0024MGb(staticActor._0024Old().NameStrKey);
+		UIUtility.SetRareImg(m_qualityImgChr, staticActor._0024EFC(), staticActor._0024MIC());
+		m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
 	}
 
 	private void ShowInsertInfo(bool _1 = false)
@@ -726,7 +726,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 		GameObject[] array = new GameObject[3] { m_slot1Obj, m_slot2Obj, m_slot3Obj };
 		long[] soulStoneInstanceIds = m_weaponInfo.SoulStoneInstanceIds;
 		IStaticActor staticActor = m_staticActor;
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = staticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] source = staticActor._0024gMd();
 		int _2 = 0;
 		List<SoulItemInfo> list = source.Select((KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair) => keyValuePair.Value).ToList();
 		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, null, ref _2);
@@ -776,7 +776,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 
 	private void ShowProp()
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_staticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_staticActor._0024gMd();
 		m_PropItems.ClearItem();
 		m_curPropMap.Clear();
 		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array2 = array;
@@ -853,10 +853,10 @@ public sealed class SoulInsertUIController : UIControllerBase
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulSuitProp);
 			if (configDataSoulSuitInfo != null)
 			{
-				string text = ConfigDataUtils._0024kGb(configDataSoulSuitInfo.NameStrKey);
+				string text = ConfigDataUtils._0024MGb(configDataSoulSuitInfo.NameStrKey);
 				m_nameText.text = text;
-				SoulUIUtil.ShowSuitText(m_suit2state, m_suit2Text, ConfigDataUtils._0024kGb(configDataSoulSuitInfo.TweDesStrKey), m_curSuitCount >= 2);
-				SoulUIUtil.ShowSuitText(m_suit4state, m_suit4Text, ConfigDataUtils._0024kGb(configDataSoulSuitInfo.ThreeDesStrKey), m_curSuitCount >= 3);
+				SoulUIUtil.ShowSuitText(m_suit2state, m_suit2Text, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.TweDesStrKey), m_curSuitCount >= 2);
+				SoulUIUtil.ShowSuitText(m_suit4state, m_suit4Text, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey), m_curSuitCount >= 3);
 			}
 		}
 		else
@@ -878,23 +878,23 @@ public sealed class SoulInsertUIController : UIControllerBase
 		{
 			if (item.Key == PropertiesId.PropertiesId_AttackMult_S)
 			{
-				zero += staticActor._0024dJC() * item.Value / new Fix64(10000);
+				zero += staticActor._0024ZNC() * item.Value / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_SpiritMult_S)
 			{
-				zero2 += staticActor._0024eJC() * item.Value / new Fix64(10000);
+				zero2 += staticActor._0024AoC() * item.Value / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_PhysicDefendMult_S)
 			{
-				zero3 += staticActor._0024DJC() * item.Value / new Fix64(10000);
+				zero3 += staticActor._0024aoC() * item.Value / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_MagicDefendMult_S)
 			{
-				zero4 += staticActor._0024EJC() * item.Value / new Fix64(10000);
+				zero4 += staticActor._0024boC() * item.Value / new Fix64(10000);
 			}
 			else if (item.Key == PropertiesId.PropertiesId_HpMaxMult_S)
 			{
-				zero5 += staticActor._0024CJC() * item.Value / new Fix64(10000);
+				zero5 += staticActor._0024zNC() * item.Value / new Fix64(10000);
 			}
 		}
 		if (m_curPropMap.ContainsKey(PropertiesId.PropertiesId_AttackAdditional_S))
@@ -946,7 +946,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 
 	public SoulItemInfo GetCurSoulItem()
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = m_staticActor._0024Did()[m_slotIndex];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = m_staticActor._0024gMd()[m_slotIndex];
 		return keyValuePair.Value;
 	}
 
@@ -1012,7 +1012,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 		if (mChrList != null)
 		{
 			m_curChrIdx = (m_curChrIdx - 1 + mChrList.Count) % mChrList.Count;
-			WeaponInfo weaponInfo = mChrList.get_Item(m_curChrIdx).m_info._0024fid();
+			WeaponInfo weaponInfo = mChrList.get_Item(m_curChrIdx).m_info._0024HMd();
 			if (weaponInfo != null)
 			{
 				UpdateProp(weaponInfo, m_slotIndex);
@@ -1027,7 +1027,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 		{
 			m_curChrIdx++;
 			m_curChrIdx %= mChrList.Count;
-			WeaponInfo weaponInfo = mChrList.get_Item(m_curChrIdx).m_info._0024fid();
+			WeaponInfo weaponInfo = mChrList.get_Item(m_curChrIdx).m_info._0024HMd();
 			if (weaponInfo != null)
 			{
 				UpdateProp(weaponInfo, m_slotIndex);
@@ -1042,7 +1042,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 		{
 			return;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_staticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = m_staticActor._0024gMd();
 		for (int i = 0; i < array.Length; i++)
 		{
 			if (array[i].Key == WeaponSlotStatus.CantUnlock || array[i].Key == WeaponSlotStatus.CanUnlock)
@@ -1089,7 +1089,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 
 	private void OnInstallSoulCb()
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = m_staticActor._0024Did()[m_slotIndex];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = m_staticActor._0024gMd()[m_slotIndex];
 		if (keyValuePair.Key == WeaponSlotStatus.Inlayed)
 		{
 			OnChangeBtnCb();
@@ -1115,7 +1115,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 			}
 			if (CustomizedCharacterUIUtility.IsSoulInlaid2Char(m_charDataType, m_curListSoulItem.InstanceId) && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.SoulInLayWarning))
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulInLay), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulInLay), () =>
 				{
 					if (EventOnChangeCb != null)
 					{
@@ -1163,7 +1163,7 @@ public sealed class SoulInsertUIController : UIControllerBase
 			}
 			if (CustomizedCharacterUIUtility.IsSoulInlaid2Char(m_charDataType, m_curListSoulItem.InstanceId) && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.SoulInLayWarning))
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulInLay), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulInLay), () =>
 				{
 					if (EventOnInsertCb != null)
 					{

@@ -110,7 +110,7 @@ public class BattleResultRewardUIController : BattleResultProcessUIController
 			Debug.Log("[ResultReward]OnStartProcess m_canClick = true");
 			m_canClick = true;
 		});
-		m_continueCtrl.SetActiveSafely(BattleHelper._0024hUb());
+		m_continueCtrl.SetActiveSafely(BattleHelper._0024LUb());
 	}
 
 	public void UpdateView(BattleResultDataCollection _1)

@@ -9,7 +9,7 @@ public class SBSectAttackMatchLocalDataManager : SingletonLocalDataManager<SBSec
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return $"{arg}_SBSectAttackMatch";
 	}
 

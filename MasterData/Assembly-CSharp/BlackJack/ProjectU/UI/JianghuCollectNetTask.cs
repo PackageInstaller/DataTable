@@ -21,7 +21,7 @@ public class JianghuCollectNetTask : NetWorkTaskBase
 		{
 			bool result = false;
 			List<ItemInfo> list = new List<ItemInfo>();
-			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardDropId), list);
+			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardDropId), list);
 			foreach (ItemInfo item in list)
 			{
 				int num = 0;

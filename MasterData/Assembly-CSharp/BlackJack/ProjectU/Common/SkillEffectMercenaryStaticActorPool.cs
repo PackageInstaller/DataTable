@@ -6,30 +6,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class SkillEffectMercenaryStaticActorPool : StaticActorPoolBase
 {
-	private readonly IGamePlayerCompOwner _0024eyA;
+	private readonly IGamePlayerCompOwner _0024xZA;
 
 	public SkillEffectMercenaryStaticActorPool(IGamePlayerCompOwner _1, int _1, IEnumerable<int> _1)
 	{
 		foreach (int item in _1)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item);
-			IStaticActor staticActor = StaticActor.Builder._0024VnB(item, _1, configDataCharacterInfo.RelationalBasicCharacterId);
+			IStaticActor staticActor = StaticActor.Builder._0024QoB(item, _1, configDataCharacterInfo.RelationalBasicCharacterId);
 			if (staticActor != null)
 			{
-				_0024bRb(staticActor);
+				_0024eRb(staticActor);
 				continue;
 			}
-			DebugUtility._0024Pdb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
+			DebugUtility._0024rdb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
 		}
-		_0024eyA = _1;
-		_0024cRb();
+		_0024xZA = _1;
+		_0024FRb();
 	}
 
-	protected void _0024cRb()
+	protected void _0024FRb()
 	{
-		IGamePlayerCompBattleBase gamePlayerCompBattleBase = _0024eyA._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		int charId = gamePlayerCompBattleBase._0024Gfd(1);
-		int num = m_staticActors.FindIndex((IStaticActor staticActor) => staticActor._0024QeC() == charId);
+		IGamePlayerCompBattleBase gamePlayerCompBattleBase = _0024xZA._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		int charId = gamePlayerCompBattleBase._0024IJd(1);
+		int num = m_staticActors.FindIndex((IStaticActor staticActor) => staticActor._0024MIC() == charId);
 		if (num > 0)
 		{
 			IStaticActor value = m_staticActors.get_Item(num);
@@ -38,7 +38,7 @@ public class SkillEffectMercenaryStaticActorPool : StaticActorPoolBase
 		}
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
 		return _1 == StaticActorPoolType.StaticActorPoolType_SkillEffectMercenary;
 	}

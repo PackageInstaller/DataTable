@@ -100,8 +100,8 @@ public class YiJianLuBookAchievementCard : UIControllerBase
 	public void Inflate(ILBGamePlayerProcessingMissionBase _1)
 	{
 		MissionBO = _1;
-		MissionConfig = _1._0024FBe();
-		MissionConfigId = _1._0024FBe().ID;
+		MissionConfig = _1._0024RHe();
+		MissionConfigId = _1._0024RHe().ID;
 		InflateCommon();
 	}
 
@@ -115,19 +115,19 @@ public class YiJianLuBookAchievementCard : UIControllerBase
 
 	private void InflateCommon()
 	{
-		SetTitle(ConfigDataUtils._0024kGb(MissionConfig.TitleStrKey));
-		SetDescription(ConfigDataUtils._0024kGb(MissionConfig.DescStrKey));
-		int num = MissionConfig._0024Pjb(0);
-		int num2 = ((MissionBO != null) ? MissionBO._0024HBe() : num);
+		SetTitle(ConfigDataUtils._0024MGb(MissionConfig.TitleStrKey));
+		SetDescription(ConfigDataUtils._0024MGb(MissionConfig.DescStrKey));
+		int num = MissionConfig._0024tjb(0);
+		int num2 = ((MissionBO != null) ? MissionBO._0024THe() : num);
 		SetProgressBar(1f * (float)num2 / (float)num);
 		SetNumber(num2, num);
 		GetRewardState getRewardButtonState = GetRewardState.AlreadyGot;
 		if (MissionBO != null)
 		{
-			getRewardButtonState = (MissionBO._0024hBe() ? GetRewardState.EnableGet : GetRewardState.DisableGet);
+			getRewardButtonState = (MissionBO._0024tHe() ? GetRewardState.EnableGet : GetRewardState.DisableGet);
 		}
 		SetGetRewardButtonState(getRewardButtonState);
-		FillRewardItems(GameStaticVar.gamePlayer._0024bSD(MissionConfigId));
+		FillRewardItems(GameStaticVar.gamePlayer._0024SXD(MissionConfigId));
 	}
 
 	public void SetActive(bool _1)

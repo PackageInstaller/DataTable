@@ -71,7 +71,7 @@ public class OPATPanelCollectionItemUICtrl : UIControllerBase
 		{
 		case SpecialCollectionItemType.SpecialCollectionItemType_HeadFrame:
 		{
-			flag = GameStaticVar.gamePlayer._0024DED().Contains(_1);
+			flag = GameStaticVar.gamePlayer._0024cJD().Contains(_1);
 			ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(_1);
 			GameObject asset2 = AssetUtility.GetAsset<GameObject>(configDataHeadFrameInfo.ResourcePath);
 			if (asset2 != null)
@@ -88,7 +88,7 @@ public class OPATPanelCollectionItemUICtrl : UIControllerBase
 		}
 		case SpecialCollectionItemType.SpecialCollectionItemType_Nameplate:
 		{
-			flag = GameStaticVar.gamePlayer._0024ReD().Contains(_1);
+			flag = GameStaticVar.gamePlayer._0024qjD().Contains(_1);
 			ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(_1);
 			GameObject asset = AssetUtility.GetAsset<GameObject>(configDataNameplateInfo.ResourcePath);
 			if (asset != null)
@@ -120,7 +120,7 @@ public class OPATPanelCollectionItemUICtrl : UIControllerBase
 			m_iconPath = configDataPetInfo.Icon;
 			m_icon.sprite = AssetUtility.GetSprite(configDataPetInfo.Icon);
 			m_icon.enabled = true;
-			flag = GameStaticVar.gamePlayer._0024EED().Contains(_1);
+			flag = GameStaticVar.gamePlayer._0024dJD().Contains(_1);
 			m_name = configDataPetInfo.Name;
 			m_desc = configDataPetInfo.Desc;
 			m_count = (flag ? 1 : 0);
@@ -135,7 +135,7 @@ public class OPATPanelCollectionItemUICtrl : UIControllerBase
 			m_icon.enabled = true;
 			m_name = configDataEnchantmentScrollInfo.Name;
 			m_desc = configDataEnchantmentScrollInfo.Desc;
-			m_count = GameStaticVar.gamePlayer._0024MOd(_1, ItemType.ItemType_EnchantmentScroll);
+			m_count = GameStaticVar.gamePlayer._0024Qtd(_1, ItemType.ItemType_EnchantmentScroll);
 			flag = m_count > 0;
 			text = StringTableId.StringTableId_SpecialCollectionEnchantmentScroll.GetString();
 			break;

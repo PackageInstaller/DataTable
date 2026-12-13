@@ -144,7 +144,7 @@ public class TravelSetCityInfoUICtrl : UIControllerBase
 		}
 		m_foodIds.Clear();
 		m_foodIds.Add(_1);
-		double num3 = GameStaticVar.gamePlayer._0024UwD(_1.CityId, _1.CharacterIds, m_foodIds);
+		double num3 = GameStaticVar.gamePlayer._0024mBe(_1.CityId, _1.CharacterIds, m_foodIds);
 		int num4 = TravelUIUtility.CalcSpecialtyHourRateByIntervalTimeAndFixValue(num2, num, num3);
 		TravelUIUtility.SetSpecialtyHourRateTextAndIcon(m_speedText, num4, m_speedIcon, text);
 	}

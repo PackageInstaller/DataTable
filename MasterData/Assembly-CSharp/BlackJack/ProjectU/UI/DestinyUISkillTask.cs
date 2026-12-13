@@ -70,8 +70,8 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
 	{
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
@@ -81,8 +81,8 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 
 	protected override bool OnResume(UIIntent _1, Action<bool> _1)
 	{
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
@@ -142,9 +142,9 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 		m_charChooseUICtrl = m_uiCtrlArray[1] as CharacterChooseUIController;
 		m_charChooseUICtrl.SetButtonClickListener("m_closeButton", EventOnClickCloseChooseChar);
 		m_charChooseUICtrl.EventOnUpdateViewInListAndDetail += OnCharChange;
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.QuickChgChar, OnCharChange);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnBagItemChange);
 	}
 
 	protected override void OnStop()
@@ -153,24 +153,24 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		_ = PlayerContext;
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.QuickChgChar, OnCharChange);
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CharacterOneClickDestinyOneGrade, OnDestinyGrade);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnBagItemChange);
 		base.ClearAllContextAndRes();
 	}
 
@@ -327,9 +327,9 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 
 	private void OnOneGradeCb(UIControllerBase _1)
 	{
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(m_ChrID);
-		IEnumerable<CharacterStargazingStepInfo> source = staticActor._0024hjC();
-		IEnumerable<CharacterStargazingStepInfo> source2 = staticActor._0024ijC();
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_ChrID);
+		IEnumerable<CharacterStargazingStepInfo> source = staticActor._0024DNC();
+		IEnumerable<CharacterStargazingStepInfo> source2 = staticActor._0024ENC();
 		CharacterStargazingStepInfo characterStargazingStepInfo = source.FirstOrDefault((CharacterStargazingStepInfo characterStargazingStepInfo2) => characterStargazingStepInfo2.StepId == m_mainCtrl.m_stepCfg.ID);
 		if (characterStargazingStepInfo == null)
 		{
@@ -373,7 +373,7 @@ public sealed class DestinyUISkillTask(string _1) : UITask(_1)
 	public static void StartUITask(UIIntent _1, StaticActor _1, EquipSeparatorType _1, Action<bool> _1 = null)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DestinyUISkillTask).Name);
-		uIIntentReturnable.SetParam("CharID", _1._0024QeC());
+		uIIntentReturnable.SetParam("CharID", _1._0024MIC());
 		uIIntentReturnable.SetParam("StaticActor", _1);
 		uIIntentReturnable.SetParam("EquipSeparatorType", _1);
 		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);

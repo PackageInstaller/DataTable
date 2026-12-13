@@ -113,7 +113,7 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 	{
 		if (m_eventInfo != null)
 		{
-			m_xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+			m_xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 			m_shopItemList = m_eventInfo.ShopItems;
 		}
 	}
@@ -173,7 +173,7 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 	private void HandleNetReqAck(int _1, List<int> _1 = null)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024rUD(_1, _1, out _2))
+		if (!GameStaticVar.gamePlayer._0024Iae(_1, _1, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -205,7 +205,7 @@ public sealed class XiYouRogueStoreUITask(string _1) : UITask(typeof(XiYouRogueS
 						{
 							Stop();
 							ReturnPrevUITask();
-							Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+							Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 						});
 					}
 				});

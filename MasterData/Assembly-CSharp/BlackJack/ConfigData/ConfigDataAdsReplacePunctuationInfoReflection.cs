@@ -12,7 +12,7 @@ public static class ConfigDataAdsReplacePunctuationInfoReflection
 
 	static ConfigDataAdsReplacePunctuationInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CilDb25maWdEYXRhQWRzUmVwbGFjZVB1bmN0dWF0aW9uSW5mby5wcm90bxIU\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iTAojQ29uZmlnRGF0YUFkc1JlcGxhY2VQ\n            dW5jdHVhdGlvbkluZm8SCgoCSUQYAiABKAUSCwoDU3JjGAMgASgJEgwKBERl\n            c3QYBCABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CilDb25maWdEYXRhQWRzUmVwbGFjZVB1bmN0dWF0aW9uSW5mby5wcm90bxIU\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\r\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iTAojQ29uZmlnRGF0YUFkc1JlcGxhY2VQ\r\n            dW5jdHVhdGlvbkluZm8SCgoCSUQYAiABKAUSCwoDU3JjGAMgASgJEgwKBERl\r\n            c3QYBCABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

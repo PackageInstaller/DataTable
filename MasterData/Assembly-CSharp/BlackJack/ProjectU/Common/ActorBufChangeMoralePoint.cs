@@ -9,9 +9,9 @@ public class ActorBufChangeMoralePoint : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		((IBattleActorCompOwner)m_owner)._0024tNC()._0024ZZC(_0024Nm());
+		((IBattleActorCompOwner)m_owner)._0024qsC()._0024BEd(_0024Nm());
 	}
 
 	protected int _0024Nm()

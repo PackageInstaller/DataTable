@@ -8,30 +8,30 @@ namespace BlackJack.ProjectU.Common;
 public class SectionTeam : TeamBase, ISectionTeam, ITeam
 {
 	[CompilerGenerated]
-	private GameFunctionType _0024YsA;
+	private GameFunctionType _0024jtA;
 
 	[CompilerGenerated]
-	private int _0024zsA;
+	private int _0024JtA;
 
 	[CompilerGenerated]
-	private DateTime _0024ZsA;
+	private DateTime _0024ktA;
 
 	[CompilerGenerated]
-	private TeamSetting _0024aSA;
+	private TeamSetting _0024KtA;
 
-	private string _0024ASA;
+	private string _0024ltA;
 
 	public GameFunctionType FunctionType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YsA;
+			return _0024jtA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024YsA = value;
+			_0024jtA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024zsA;
+			return _0024JtA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zsA = value;
+			_0024JtA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZsA;
+			return _0024ktA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZsA = value;
+			_0024ktA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024aSA;
+			return _0024KtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aSA = value;
+			_0024KtA = value;
 		}
 	}
 
@@ -85,43 +85,43 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		LeaderKickOutTime = DateTime.MinValue;
 	}
 
-	public override bool _0024xdd(ITeamMember _1)
+	public override bool _0024zHd(ITeamMember _1)
 	{
-		if (_0024BDd())
+		if (_0024Did())
 		{
 			return false;
 		}
 		if (_1.Position < 0)
 		{
-			_1.Position = _0024Smb();
+			_1.Position = _0024wmb();
 		}
 		else
 		{
-			foreach (ISectionTeamMember item in _0024Zdd())
+			foreach (ISectionTeamMember item in _0024Bid())
 			{
 				if (item.Position == _1.Position)
 				{
-					DebugUtility._0024Pdb("SectionTeam::AddMember position duplicate, userId:{0} instanceId:{1} position:{2}", _1.UserId, InstanceId, _1.Position);
+					DebugUtility._0024rdb("SectionTeam::AddMember position duplicate, userId:{0} instanceId:{1} position:{2}", _1.UserId, InstanceId, _1.Position);
 					return false;
 				}
 			}
 		}
-		return base._0024xdd(_1);
+		return base._0024zHd(_1);
 	}
 
-	public override bool _0024Xdd(string _1)
+	public override bool _0024ZHd(string _1)
 	{
-		bool flag = base._0024Xdd(_1);
-		if (flag && _0024ASA == _1)
+		bool flag = base._0024ZHd(_1);
+		if (flag && _0024ltA == _1)
 		{
-			_0024ASA = string.Empty;
+			_0024ltA = string.Empty;
 		}
 		return flag;
 	}
 
-	public override bool _0024CDd(JoinTeamInfo _1, bool _1)
+	public override bool _0024Eid(JoinTeamInfo _1, bool _1)
 	{
-		if (!base._0024CDd(_1, _1))
+		if (!base._0024Eid(_1, _1))
 		{
 			return false;
 		}
@@ -139,7 +139,7 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		case TeamAuthority.AllPublic:
 			return true;
 		case TeamAuthority.FriendAndGuild:
-			if (_1.FriendList != null && _1.FriendList.Contains(_0024ASA))
+			if (_1.FriendList != null && _1.FriendList.Contains(_0024ltA))
 			{
 				return true;
 			}
@@ -153,60 +153,60 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		}
 	}
 
-	public override BattleType _0024DDd()
+	public override BattleType _0024Fid()
 	{
-		return TeamHelper._0024Omb(FunctionType);
+		return TeamHelper._0024smb(FunctionType);
 	}
 
-	public override int _0024EDd()
+	public override int _0024Gid()
 	{
-		return TeamHelper._0024omb(FunctionType, SectionId);
+		return TeamHelper._0024Rmb(FunctionType, SectionId);
 	}
 
-	protected override void _0024FDd(int _1, out BattleCamp _1, out ControllerId _1)
+	protected override void _0024Hid(int _1, out BattleCamp _1, out ControllerId _1)
 	{
 		_1 = BattleCamp.Attack;
 		int num = m_members.FindIndex((ITeamMember teamMember) => teamMember.Position == _1);
-		_1 = BattleTeamControllerHelper._0024aeb(_1, num);
+		_1 = BattleTeamControllerHelper._0024Beb(_1, num);
 	}
 
-	public ISectionTeamMember _0024gDd(string _1)
+	public ISectionTeamMember _0024iid(string _1)
 	{
-		return _0024Ydd(_1) as ISectionTeamMember;
+		return _0024Aid(_1) as ISectionTeamMember;
 	}
 
-	public new IEnumerable<ISectionTeamMember> _0024Zdd()
+	public new IEnumerable<ISectionTeamMember> _0024Bid()
 	{
-		foreach (ITeamMember item in base._0024Zdd())
+		foreach (ITeamMember item in base._0024Bid())
 		{
 			yield return item as ISectionTeamMember;
 		}
 	}
 
-	public bool _0024GDd(string _1)
+	public bool _0024Iid(string _1)
 	{
-		return _0024ASA == _1;
+		return _0024ltA == _1;
 	}
 
-	public void _0024hDd(string _1, bool _1)
+	public void _0024jid(string _1, bool _1)
 	{
-		_0024ASA = _1;
+		_0024ltA = _1;
 		if (_1)
 		{
-			LeaderKickOutTime = DateTime.Now.AddSeconds(_0024IDd());
+			LeaderKickOutTime = DateTime.Now.AddSeconds(_0024Kid());
 		}
 	}
 
-	public ISectionTeamMember _0024HDd()
+	public ISectionTeamMember _0024Jid()
 	{
-		return _0024gDd(_0024ASA);
+		return _0024iid(_0024ltA);
 	}
 
-	public bool _0024iDd()
+	public bool _0024kid()
 	{
-		foreach (ISectionTeamMember item in _0024Zdd())
+		foreach (ISectionTeamMember item in _0024Bid())
 		{
-			if (!(item.UserId == _0024ASA) && !item.IsReady)
+			if (!(item.UserId == _0024ltA) && !item.IsReady)
 			{
 				return false;
 			}
@@ -214,21 +214,21 @@ public class SectionTeam : TeamBase, ISectionTeam, ITeam
 		return true;
 	}
 
-	public int _0024IDd()
+	public int _0024Kid()
 	{
 		ConfigableConstId configableConstId = ((Setting.Authority != TeamAuthority.NonPublic) ? ConfigableConstId.ConfigableConstId_TeamPublicLeaderKickOutTimeSeconds : ConfigableConstId.ConfigableConstId_TeamNonPublicLeaderKickOutTimeSeconds);
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
 	}
 
-	public void _0024jDd(TeamAuthority _1)
+	public void _0024lid(TeamAuthority _1)
 	{
 		Setting.Authority = _1;
 	}
 
-	private int _0024Smb()
+	private int _0024wmb()
 	{
 		int num = 0;
-		foreach (ISectionTeamMember item in _0024Zdd())
+		foreach (ISectionTeamMember item in _0024Bid())
 		{
 			if (num < item.Position)
 			{

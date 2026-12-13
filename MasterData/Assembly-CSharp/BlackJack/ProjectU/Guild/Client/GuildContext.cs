@@ -36,7 +36,7 @@ public class GuildContext : IGuildContextEnv, IGuildContextEnvBase
 	{
 		foreach (IGuildDataSection dataSection in m_dataSections)
 		{
-			if (dataSection._0024Azc() == _1)
+			if (dataSection._0024WdC() == _1)
 			{
 				return dataSection;
 			}
@@ -55,59 +55,59 @@ public class GuildContext : IGuildContextEnv, IGuildContextEnvBase
 		GuildBasicDataSection guildBasicDataSection = CreateDS<GuildBasicDataSection>();
 		guildBasicDataSection.InitFromPB(_1.BasicInfo);
 		GuildBasicDataContainer guildBasicDataContainer = new GuildBasicDataContainer();
-		guildBasicDataContainer._0024Wyc(guildBasicDataSection);
-		guildDataContainerProvider._0024rG(guildBasicDataContainer);
+		guildBasicDataContainer._0024SCC(guildBasicDataSection);
+		guildDataContainerProvider._0024RG(guildBasicDataContainer);
 		GuildMembersDataSection guildMembersDataSection = CreateDS<GuildMembersDataSection>();
 		guildMembersDataSection.InitFromPB(_1.MembersInfo);
 		GuildMembersDataContainer guildMembersDataContainer = new GuildMembersDataContainer();
-		guildMembersDataContainer._0024NYc(guildMembersDataSection);
-		guildDataContainerProvider._0024RG(guildMembersDataContainer);
+		guildMembersDataContainer._0024JdC(guildMembersDataSection);
+		guildDataContainerProvider._0024sG(guildMembersDataContainer);
 		GuildMomentDataSection guildMomentDataSection = CreateDS<GuildMomentDataSection>();
 		guildMomentDataSection.InitFromPB(_1.MomentDSInfo);
 		GuildMomentDataContainer guildMomentDataContainer = new GuildMomentDataContainer();
-		guildMomentDataContainer._0024VYc(guildMomentDataSection);
-		guildDataContainerProvider._0024sG(guildMomentDataContainer);
+		guildMomentDataContainer._0024RdC(guildMomentDataSection);
+		guildDataContainerProvider._0024SG(guildMomentDataContainer);
 		GuildMissionDataSection guildMissionDataSection = CreateDS<GuildMissionDataSection>();
 		guildMissionDataSection.InitFromPB(_1.MissionDSInfo);
 		GuildMissionDataContainer guildMissionDataContainer = new GuildMissionDataContainer();
-		guildMissionDataContainer._0024RYc(guildMissionDataSection);
-		guildDataContainerProvider._0024SG(guildMissionDataContainer);
+		guildMissionDataContainer._0024NdC(guildMissionDataSection);
+		guildDataContainerProvider._0024tG(guildMissionDataContainer);
 		GuildLogDataSection guildLogDataSection = CreateDS<GuildLogDataSection>();
 		guildLogDataSection.InitFromPB(_1.LogDSInfo);
 		GuildLogDataContainer guildLogDataContainer = new GuildLogDataContainer();
-		guildLogDataContainer._0024WG(guildLogDataSection);
-		guildDataContainerProvider._0024tG(guildLogDataContainer);
+		guildLogDataContainer._0024xG(guildLogDataSection);
+		guildDataContainerProvider._0024TG(guildLogDataContainer);
 		GuildActivityDataSection guildActivityDataSection = CreateDS<GuildActivityDataSection>();
 		guildActivityDataSection.InitFromPB(_1.ActivityDSInfo);
 		GuildActivityDataContainer guildActivityDataContainer = new GuildActivityDataContainer();
-		guildActivityDataContainer._0024YXc(guildActivityDataSection);
-		guildDataContainerProvider._0024TG(guildActivityDataContainer);
+		guildActivityDataContainer._0024UcC(guildActivityDataSection);
+		guildDataContainerProvider._0024uG(guildActivityDataContainer);
 		GuildOperationalActivityDataSection guildOperationalActivityDataSection = CreateDS<GuildOperationalActivityDataSection>();
 		guildOperationalActivityDataSection.InitFromPB(_1.OperationalActivityDSInfo);
 		GuildOperationalActivityDataContainer guildOperationalActivityDataContainer = new GuildOperationalActivityDataContainer();
-		guildOperationalActivityDataContainer._0024XYc(guildOperationalActivityDataSection);
-		guildDataContainerProvider._0024uG(guildOperationalActivityDataContainer);
+		guildOperationalActivityDataContainer._0024TdC(guildOperationalActivityDataSection);
+		guildDataContainerProvider._0024UG(guildOperationalActivityDataContainer);
 		GuildTalentDataSection guildTalentDataSection = CreateDS<GuildTalentDataSection>();
 		guildTalentDataSection.InitFromPB(_1.GuildTalentDSInfo);
 		GuildTalentDataContainer guildTalentDataContainer = new GuildTalentDataContainer();
 		guildTalentDataContainer.Init(guildTalentDataSection);
-		guildDataContainerProvider._0024UG(guildTalentDataContainer);
+		guildDataContainerProvider._0024vG(guildTalentDataContainer);
 		GuildExpeditionTeamDataSection guildExpeditionTeamDataSection = CreateDS<GuildExpeditionTeamDataSection>();
 		guildExpeditionTeamDataSection.InitFromPB(_1.ExpeditionTeamDSInfo);
 		GuildExpeditionTeamDataContainer guildExpeditionTeamDataContainer = new GuildExpeditionTeamDataContainer();
 		guildExpeditionTeamDataContainer.Init(guildExpeditionTeamDataSection);
-		guildDataContainerProvider._0024vG(guildExpeditionTeamDataContainer);
+		guildDataContainerProvider._0024VG(guildExpeditionTeamDataContainer);
 		GuildBattlePveDataSection guildBattlePveDataSection = CreateDS<GuildBattlePveDataSection>();
 		GuildBattlePveDataContainer guildBattlePveDataContainer = new GuildBattlePveDataContainer();
 		guildBattlePveDataContainer.Init(guildBattlePveDataSection);
-		guildDataContainerProvider._0024VG(guildBattlePveDataContainer);
+		guildDataContainerProvider._0024wG(guildBattlePveDataContainer);
 		GuildGuildBattleDataSection guildGuildBattleDataSection = CreateDS<GuildGuildBattleDataSection>();
 		guildGuildBattleDataSection.InitFromPB(_1.BattleDSInfo);
 		GuildGuildBattleDataContainer guildGuildBattleDataContainer = new GuildGuildBattleDataContainer();
 		guildGuildBattleDataContainer.Init(guildGuildBattleDataSection);
-		guildDataContainerProvider._0024wG(guildGuildBattleDataContainer);
+		guildDataContainerProvider._0024WG(guildGuildBattleDataContainer);
 		m_guild = new Guild(guildDataContainerProvider, this);
-		m_guild._0024jXc();
+		m_guild._0024fcC();
 		return m_guild;
 	}
 
@@ -163,7 +163,7 @@ public class GuildContext : IGuildContextEnv, IGuildContextEnvBase
 		{
 			GetDS(GuildDataSectionId.GuildBattleDS).InitFromPB(_1.BattleDSInfo);
 		}
-		m_guild._0024jXc();
+		m_guild._0024fcC();
 	}
 
 	public DateTime GetCurrDateTime()

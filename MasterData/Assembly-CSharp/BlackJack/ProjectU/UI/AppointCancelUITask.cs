@@ -116,7 +116,7 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 
 	protected override void UpdateDataCache()
 	{
-		m_appointInfo = GameStaticVar.gamePlayer._0024Wod();
+		m_appointInfo = GameStaticVar.gamePlayer._0024Atd();
 	}
 
 	protected override void UpdateView()
@@ -144,13 +144,13 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 		if (m_appointInfo.State == AppointState.Running)
 		{
 			int _2 = 0;
-			if (!GameStaticVar.gamePlayer._0024TbD(out _2))
+			if (!GameStaticVar.gamePlayer._0024sgD(out _2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 			}
 			else
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AppointTip3), StartCancel, () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip3), StartCancel, () =>
 				{
 				});
 			}
@@ -174,7 +174,7 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 				});
 			});
 		};
-		Singleton<EventManager>.Instance._0024RNb(EventID.Appoint_StateChg);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_StateChg);
 		AppointUtils.ResetRecordRound();
 		AppointUtils.UpdateRedPoint();
 		int num = m_mainCtrl.ShowAddProgress(_1, _1);
@@ -195,8 +195,8 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 
 	private void Reset()
 	{
-		int preLv = GameStaticVar.gamePlayer._0024VdD();
-		int preExp = GameStaticVar.gamePlayer._0024WdD();
+		int preLv = GameStaticVar.gamePlayer._0024uiD();
+		int preExp = GameStaticVar.gamePlayer._0024viD();
 		AppointResetNetTask appointResetNetTask = new AppointResetNetTask();
 		appointResetNetTask.EventOnStop += (Task task) =>
 		{
@@ -221,7 +221,7 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 			AppointCancelNetTask appointCancelNetTask2 = task as AppointCancelNetTask;
 			if (appointCancelNetTask2.Result == 0)
 			{
-				ReturnMain(GameStaticVar.gamePlayer._0024VdD(), GameStaticVar.gamePlayer._0024WdD());
+				ReturnMain(GameStaticVar.gamePlayer._0024uiD(), GameStaticVar.gamePlayer._0024viD());
 			}
 			else
 			{

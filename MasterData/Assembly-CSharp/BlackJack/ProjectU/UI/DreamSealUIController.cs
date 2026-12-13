@@ -98,12 +98,12 @@ public sealed class DreamSealUIController : UIControllerBase
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataHalloweenLevel> item2 in allConfigDataHalloweenLevel)
 		{
-			if (PlayerContext.GamePlayer._0024PSd().Contains(item2.Value.ID))
+			if (PlayerContext.GamePlayer._0024uxd().Contains(item2.Value.ID))
 			{
 				num++;
 				num2++;
 			}
-			else if (PlayerContext.GamePlayer._0024MOd(item2.Value.NeedItemId, ItemType.ItemType_Material) > 0)
+			else if (PlayerContext.GamePlayer._0024Qtd(item2.Value.NeedItemId, ItemType.ItemType_Material) > 0)
 			{
 				num2++;
 			}
@@ -130,17 +130,17 @@ public sealed class DreamSealUIController : UIControllerBase
 		{
 			if (item.Value.GroupId == _1.ID)
 			{
-				if (PlayerContext.GamePlayer._0024PSd().Contains(item.Value.ID))
+				if (PlayerContext.GamePlayer._0024uxd().Contains(item.Value.ID))
 				{
 					num++;
 				}
-				else if (PlayerContext.GamePlayer._0024MOd(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
+				else if (PlayerContext.GamePlayer._0024Qtd(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
 				{
-					PlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID);
+					PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID);
 				}
 			}
 		}
-		if (num >= 3 && !PlayerContext.GamePlayer._0024qSd().Contains(_1.ID))
+		if (num >= 3 && !PlayerContext.GamePlayer._0024Uxd().Contains(_1.ID))
 		{
 			PlayerContext.SendReceiveHalloweenGroupReward(_1.ID);
 			return;

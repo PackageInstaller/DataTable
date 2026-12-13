@@ -274,7 +274,7 @@ public class WorldMapStageController : PrefabControllerBase
 		{
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024lDD();
+		int num = m_playerContext.GamePlayer._0024JID();
 		ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(num);
 		if (num > 0 && configDataPetInfo != null && !string.IsNullOrEmpty(configDataPetInfo.Mode))
 		{

@@ -46,7 +46,7 @@ public class CTriditionalStyleRankingListItemController : RankingListItemControl
 	public override void ShowSelfInfo(RankingListType _1, RankingListInfo _1)
 	{
 		base.ShowSelfInfo(_1, _1);
-		m_userSummary = GameStaticVar.gamePlayer._0024OSD();
+		m_userSummary = GameStaticVar.gamePlayer._0024gyD();
 		if (_1 != null)
 		{
 			Text resultTextSelf = ResultTextSelf;

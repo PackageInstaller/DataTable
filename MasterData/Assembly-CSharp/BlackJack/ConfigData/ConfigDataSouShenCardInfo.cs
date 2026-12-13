@@ -297,7 +297,7 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -312,7 +312,7 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardPoolNameStrKey
@@ -327,7 +327,7 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 	}
 
-	public string CardPoolName => ConfigDataUtils._0024kGb(CardPoolNameStrKey);
+	public string CardPoolName => ConfigDataUtils._0024MGb(CardPoolNameStrKey);
 
 	public static bool IsOriginalCard(SouShenCardType _1)
 	{

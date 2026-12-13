@@ -9,30 +9,30 @@ public class RedPointNode
 	public delegate void OnPointNumChangeCB(RedPointNode _1);
 
 	[CompilerGenerated]
-	private string _0024owA;
+	private string _0024fyA;
 
 	[CompilerGenerated]
-	private int _0024OwA;
+	private int _0024FyA;
 
 	public bool Recursive = true;
 
 	[CompilerGenerated]
-	private OnPointNumChangeCB _0024pwA;
+	private OnPointNumChangeCB _0024gyA;
 
 	[CompilerGenerated]
-	private TreeNode<RedPointNode> _0024PwA;
+	private TreeNode<RedPointNode> _0024GyA;
 
 	public string Name
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024owA;
+			return _0024fyA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024owA = value;
+			_0024fyA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class RedPointNode
 		[CompilerGenerated]
 		get
 		{
-			return _0024OwA;
+			return _0024FyA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OwA = value;
+			_0024FyA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class RedPointNode
 		[CompilerGenerated]
 		get
 		{
-			return _0024PwA;
+			return _0024GyA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PwA = value;
+			_0024GyA = value;
 		}
 	}
 
@@ -69,32 +69,32 @@ public class RedPointNode
 		[CompilerGenerated]
 		add
 		{
-			OnPointNumChangeCB onPointNumChangeCB = _0024pwA;
+			OnPointNumChangeCB onPointNumChangeCB = _0024gyA;
 			OnPointNumChangeCB onPointNumChangeCB2;
 			do
 			{
 				onPointNumChangeCB2 = onPointNumChangeCB;
 				OnPointNumChangeCB value2 = (OnPointNumChangeCB)Delegate.Combine(onPointNumChangeCB2, value);
-				onPointNumChangeCB = Interlocked.CompareExchange(ref _0024pwA, value2, onPointNumChangeCB2);
+				onPointNumChangeCB = Interlocked.CompareExchange(ref _0024gyA, value2, onPointNumChangeCB2);
 			}
 			while ((object)onPointNumChangeCB != onPointNumChangeCB2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			OnPointNumChangeCB onPointNumChangeCB = _0024pwA;
+			OnPointNumChangeCB onPointNumChangeCB = _0024gyA;
 			OnPointNumChangeCB onPointNumChangeCB2;
 			do
 			{
 				onPointNumChangeCB2 = onPointNumChangeCB;
 				OnPointNumChangeCB value2 = (OnPointNumChangeCB)Delegate.Remove(onPointNumChangeCB2, value);
-				onPointNumChangeCB = Interlocked.CompareExchange(ref _0024pwA, value2, onPointNumChangeCB2);
+				onPointNumChangeCB = Interlocked.CompareExchange(ref _0024gyA, value2, onPointNumChangeCB2);
 			}
 			while ((object)onPointNumChangeCB != onPointNumChangeCB2);
 		}
 	}
 
-	public RedPointNode _0024Fpb(string _1)
+	public RedPointNode _0024jpb(string _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
@@ -110,13 +110,13 @@ public class RedPointNode
 		return null;
 	}
 
-	public RedPointNode _0024gpb(RedPointNode _1)
+	public RedPointNode _0024Jpb(RedPointNode _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
-		Tree._0024tPb(_1.Tree);
+		Tree._0024WPb(_1.Tree);
 		return _1;
 	}
 
@@ -126,15 +126,15 @@ public class RedPointNode
 		Tree = new TreeNode<RedPointNode>(this);
 	}
 
-	public void _0024Gpb()
+	public void _0024kpb()
 	{
-		if (_0024pwA != null)
+		if (_0024gyA != null)
 		{
-			_0024pwA(this);
+			_0024gyA(this);
 		}
 	}
 
-	public void _0024hpb(int _1, int _1 = int.MaxValue)
+	public void _0024Kpb(int _1, int _1 = int.MaxValue)
 	{
 		if (PointNum == _1)
 		{
@@ -142,7 +142,7 @@ public class RedPointNode
 		}
 		PointNum = _1;
 		Recursive = _1 > 0;
-		_0024Gpb();
+		_0024kpb();
 		if (Tree.Parent == null)
 		{
 			return;
@@ -157,18 +157,18 @@ public class RedPointNode
 		}
 		if (num != Tree.Parent.Data.PointNum)
 		{
-			Tree.Parent.Data._0024hpb(num, (_1 <= 0) ? int.MaxValue : (--_1));
+			Tree.Parent.Data._0024Kpb(num, (_1 <= 0) ? int.MaxValue : (--_1));
 		}
 	}
 
-	public void _0024Hpb()
+	public void _0024lpb()
 	{
 		if (PointNum == 0)
 		{
 			return;
 		}
 		PointNum = 0;
-		_0024Gpb();
+		_0024kpb();
 		if (Tree.Parent != null)
 		{
 			int num = 0;
@@ -178,26 +178,26 @@ public class RedPointNode
 			}
 			if (num != Tree.Parent.Data.PointNum)
 			{
-				Tree.Parent.Data._0024hpb(num);
+				Tree.Parent.Data._0024Kpb(num);
 			}
 		}
 		foreach (TreeNode<RedPointNode> child2 in Tree.Children)
 		{
-			_0024ipb(child2.Data);
+			_0024Lpb(child2.Data);
 		}
 	}
 
-	public void _0024ipb(RedPointNode _1)
+	public void _0024Lpb(RedPointNode _1)
 	{
 		if (_1.PointNum == 0)
 		{
 			return;
 		}
 		_1.PointNum = 0;
-		_0024Gpb();
+		_0024kpb();
 		foreach (TreeNode<RedPointNode> child in _1.Tree.Children)
 		{
-			_0024ipb(child.Data);
+			_0024Lpb(child.Data);
 		}
 	}
 }

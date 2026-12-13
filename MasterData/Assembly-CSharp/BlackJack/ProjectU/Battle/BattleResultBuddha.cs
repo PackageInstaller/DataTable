@@ -17,9 +17,9 @@ public class BattleResultBuddha : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_ourAffixIds = GameStaticVar.gamePlayer._0024VFD(m_levelId);
-		m_enemyAffixIds = GameStaticVar.gamePlayer._0024wFD(m_levelId);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_ourAffixIds = GameStaticVar.gamePlayer._0024uKD(m_levelId);
+		m_enemyAffixIds = GameStaticVar.gamePlayer._0024UKD(m_levelId);
 	}
 
 	protected override bool IsLevelCompleted()

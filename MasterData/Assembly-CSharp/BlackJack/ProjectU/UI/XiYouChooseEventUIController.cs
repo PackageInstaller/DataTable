@@ -66,7 +66,7 @@ public class XiYouChooseEventUIController : UIControllerBase
 
 	public void UpdateView(XiyouChooseEventInfo _1)
 	{
-		UpdateCurrencyInfo(GameStaticVar.gamePlayer._0024TUD());
+		UpdateCurrencyInfo(GameStaticVar.gamePlayer._0024lae());
 		if (_1 == null || _1.EventType != XiyouEventType.XiyouEventType_Choose)
 		{
 			return;
@@ -94,7 +94,7 @@ public class XiYouChooseEventUIController : UIControllerBase
 			if (configDataXiyouChooseEffectInfo != null)
 			{
 				XiYouChooseEventChooseItemUIController xiYouChooseEventChooseItemUIController = m_chooseItemPool.Allocate(out var _2);
-				bool flag = GameStaticVar.gamePlayer._0024Lzd(_1.EventId, i, out var _3);
+				bool flag = GameStaticVar.gamePlayer._0024jeD(_1.EventId, i, out var _3);
 				xiYouChooseEventChooseItemUIController.UpdateView(configDataXiyouChooseEffectInfo, flag, _3);
 				xiYouChooseEventChooseItemUIController.SetSelected(m_currentSelectedId == num, _1: true);
 				if (_2)

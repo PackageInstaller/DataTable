@@ -7,7 +7,7 @@ public class SemiTransparentClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
-		int num = m_actionProcess.m_owner._0024EbC();
+		int num = m_actionProcess.m_owner._0024AFC();
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 		if (sceneActor == null)
 		{

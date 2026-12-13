@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class FundInfo
 {
 	[CompilerGenerated]
-	private int _0024xFA;
+	private int _0024agA;
 
 	[CompilerGenerated]
-	private bool _0024XFA;
+	private bool _0024AgA;
 
 	[CompilerGenerated]
-	private int _0024yFA;
+	private int _0024bgA;
 
 	public HashSet<int> AlreadyGotRewardIds = new HashSet<int>();
 
@@ -21,12 +21,12 @@ public class FundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xFA;
+			return _0024agA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xFA = value;
+			_0024agA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class FundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XFA;
+			return _0024AgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XFA = value;
+			_0024AgA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class FundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yFA;
+			return _0024bgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yFA = value;
+			_0024bgA = value;
 		}
 	}
 }

@@ -62,7 +62,7 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 
 	public override void LoadAllData()
 	{
-		m_cookingInterface = GameStaticVar.gamePlayer._0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		m_cookingInterface = GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		m_cookingGameContext.m_dishCfg = ConfigDataLoader.Instance.GetConfigDataFoodInfo(m_dishId);
 		m_cookingGameContext.m_recipeIngredients = MiniGameUtility.GetIngredientInfosByDishId(m_cookingGameContext.m_dishCfg.Materials);
 		m_cookingGameContext.m_jammingIngredients = MiniGameUtility.GetIngredientInfosByDishId(m_cookingGameContext.m_dishCfg.JammingIngredients);
@@ -102,7 +102,7 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		PlayUIProcess(uIProcess, _1: true, delegate
 		{
 			m_state = GameState.Running;
-			m_commonCtx.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024Jpd();
+			m_commonCtx.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024NTd();
 			m_commonCtx.m_gameCostUnitySeconds = 0f;
 		});
 	}
@@ -359,7 +359,7 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		CompleteCookingGameNetTask completeCookingGameNetTask = new CompleteCookingGameNetTask(m_dishId, m_cookingGameContext.m_dishProgress.Value, m_cookingGameContext.m_chosenSeasoning);
 		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(m_dishId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
-		m_energyValueBeforeGameCommit = GameStaticVar.gamePlayer._0024nOd(configDataItemInfo.ItemType, configDataItemInfo.ID);
+		m_energyValueBeforeGameCommit = GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, configDataItemInfo.ID);
 		completeCookingGameNetTask.EventOnStop += (Task task) =>
 		{
 			CompleteCookingGameNetTask completeCookingGameNetTask2 = task as CompleteCookingGameNetTask;
@@ -409,14 +409,14 @@ public class CookingMiniGameUITask : MiniGameCommonLogic
 		m_controller.SetButtonClickListener("m_closeButton", OnCloseGameButtonClosed);
 		m_controller.EventOnIngredientCollected += OnCollectIngredient;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += OnNetDisconnect;
-		Singleton<EventManager>.Instance._0024MNb(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
 	}
 
 	private void UnRegisterListener()
 	{
 		m_controller.EventOnIngredientCollected -= OnCollectIngredient;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= OnNetDisconnect;
-		Singleton<EventManager>.Instance._0024pNb(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HomeCooking_ResultPopupCloses, OnResultPanelClose);
 	}
 
 	private void GetParams(UIIntent _1)

@@ -25,12 +25,12 @@ public class SBSectHeroListUIController : UIControllerBase
 			{
 				return 1;
 			}
-			int num = _1.m_info._0024GfC() - _1.m_info._0024GfC();
+			int num = _1.m_info._0024dJC() - _1.m_info._0024dJC();
 			if (num != 0)
 			{
 				return num;
 			}
-			return _1.m_info._0024QeC() - _1.m_info._0024QeC();
+			return _1.m_info._0024MIC() - _1.m_info._0024MIC();
 		}
 	}
 
@@ -76,24 +76,24 @@ public class SBSectHeroListUIController : UIControllerBase
 	public void UpdateView(bool _1)
 	{
 		m_selectedCharIdSet.Clear();
-		GameStaticVar.gamePlayer._0024myD(ref m_slot2CharDic);
+		GameStaticVar.gamePlayer._0024kDe(ref m_slot2CharDic);
 		foreach (KeyValuePair<int, int> item in m_slot2CharDic)
 		{
 			m_selectedCharIdSet.Add(item.Value);
 		}
-		GameStaticVar.gamePlayer._0024lyD(ref m_slot2CharDic);
+		GameStaticVar.gamePlayer._0024jDe(ref m_slot2CharDic);
 		foreach (KeyValuePair<int, int> item2 in m_slot2CharDic)
 		{
 			m_selectedCharIdSet.Add(item2.Value);
 		}
 		int num = 0;
-		foreach (IStaticActor item3 in GameStaticVar.gamePlayer._0024AyD())
+		foreach (IStaticActor item3 in GameStaticVar.gamePlayer._0024Yde())
 		{
-			if (item3 is StaticActor staticActor && !m_selectedCharIdSet.Contains(staticActor._0024QeC()))
+			if (item3 is StaticActor staticActor && !m_selectedCharIdSet.Contains(staticActor._0024MIC()))
 			{
 				if (num < m_showInfoList.Count)
 				{
-					m_showInfoList.get_Item(num)._0024uSb(staticActor);
+					m_showInfoList.get_Item(num)._0024YSb(staticActor);
 				}
 				else
 				{
@@ -143,7 +143,7 @@ public class SBSectHeroListUIController : UIControllerBase
 
 	private void OnClickHeroCheckBtn(CharacterListItemUIController _1)
 	{
-		int num = _1.ShowInfo.m_info._0024QeC();
+		int num = _1.ShowInfo.m_info._0024MIC();
 		if (EventOnShowCharacterDetail != null && num > 0)
 		{
 			EventOnShowCharacterDetail(num);

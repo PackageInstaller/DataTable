@@ -27,15 +27,15 @@ public class BattleResultTearlessGate : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_posX = GameStaticVar.gamePlayer._0024Gfd(1);
-		m_posY = GameStaticVar.gamePlayer._0024Gfd(2);
-		m_index = GameStaticVar.gamePlayer._0024Gfd(3);
-		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024Myd();
+		m_posX = GameStaticVar.gamePlayer._0024IJd(1);
+		m_posY = GameStaticVar.gamePlayer._0024IJd(2);
+		m_index = GameStaticVar.gamePlayer._0024IJd(3);
+		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024WCD();
 		if (enumerable != null)
 		{
 			itemIdList.AddRange(enumerable);
 		}
-		TearlessGateGridInfo tearlessGateGridInfo = GameStaticVar.gamePlayer._0024iWD(new Grid2D(m_posX, m_posY));
+		TearlessGateGridInfo tearlessGateGridInfo = GameStaticVar.gamePlayer._0024ZBe(new Grid2D(m_posX, m_posY));
 		if (tearlessGateGridInfo == null)
 		{
 			return;

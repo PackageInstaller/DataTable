@@ -124,19 +124,19 @@ public class GDChallengeBattleUITask : UITask
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void AnalyzeIntent(UIIntentCustom _1)
 	{
 		int structParam = _1.GetStructParam<int>(m_levelIdParam);
 		m_levelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(structParam);
-		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024Usd(m_levelInfo.EntryId, structParam);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024YWd(m_levelInfo.EntryId, structParam);
 		int index = ((gDTribulationLevelInfo != null) ? ((gDTribulationLevelInfo.BattleRecordInfos.Count < m_levelInfo.ChallengeBattleInfo.BattleSceneIDS.Count) ? gDTribulationLevelInfo.BattleRecordInfos.Count : (m_levelInfo.ChallengeBattleInfo.BattleSceneIDS.Count - 1)) : 0);
 		GDChallengeLevelInfo gDChallengeLevelInfo = m_levelInfo.ChallengeBattleInfo.BattleSceneIDS.get_Item(index);
 		m_battleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId);
@@ -150,7 +150,7 @@ public class GDChallengeBattleUITask : UITask
 			if (flag)
 			{
 				Pause();
-				Singleton<EventManager>.Instance._0024SNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
+				Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
 			}
 		});
 	}
@@ -174,7 +174,7 @@ public class GDChallengeBattleUITask : UITask
 		List<GDTribulationBattleRecordInfo> list = GDTribulationMainUtil.GetGDTribulationLevelInfo(m_levelInfo.ID)?.BattleRecordInfos;
 		if (list != null && list.Count >= m_levelInfo.ChallengeBattleInfo.BattleRecordNum)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDBattleTip0));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDBattleTip0));
 			return;
 		}
 		_ = GameStaticVar.gamePlayer;
@@ -256,7 +256,7 @@ public class GDChallengeBattleUITask : UITask
 			};
 			gDBattleRecordResetNetTask.Send(action2);
 		};
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTBattleRecordResetTip), action, null);
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTBattleRecordResetTip), action, null);
 	}
 
 	private void OnTeamClick()

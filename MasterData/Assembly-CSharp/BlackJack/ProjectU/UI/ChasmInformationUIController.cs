@@ -42,8 +42,8 @@ public class ChasmInformationUIController : ChasmNodeBaseUIController
 			IChasmNodeBase nodeInfo2 = ChasmUIUtil.GetNodeInfo(nodeParam.get_Item(i));
 			if (nodeInfo2 != null)
 			{
-				num += (nodeInfo2._0024QCd() ? 1 : 0);
-				num2 = ((num2 <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024qCd(), out )) ? nodeInfo2._0024qCd() : num2);
+				num += (nodeInfo2._0024Shd() ? 1 : 0);
+				num2 = ((num2 <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024shd(), out )) ? nodeInfo2._0024shd() : num2);
 			}
 		}
 		m_taskNumTxt.text = $"（{num}/{nodeParam.Count}）";
@@ -55,7 +55,7 @@ public class ChasmInformationUIController : ChasmNodeBaseUIController
 		}
 		else
 		{
-			text = (nodeInfo._0024QCd() ? "Open" : "NotOpen");
+			text = (nodeInfo._0024Shd() ? "Open" : "NotOpen");
 		}
 		ctrlState.SetToUIStateExtra(text);
 		ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(num2);

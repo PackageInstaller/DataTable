@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCompEquipSeparator : IGamePlayerCompEquipSeparatorBase, IGamePlayerComp, IGamePlayerEquipSeparatorBase, IGamePlayerEquipSeparator
 {
-	void _0024Nrd(EquipSeparatorType _1, int _1, int _1, int _1);
+	void _0024RVd(EquipSeparatorType _1, int _1, int _1, int _1);
 }

@@ -45,15 +45,15 @@ public class DivineWeaponItemUIController : MonoBehaviour
 		{
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo configDataDivineWeaponEnhanceUnitLevelInfo = m_unitInfo.UnitLevelInfos.get_Item(0);
 			UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBgImage, _1);
-			m_heroNameTxt.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
-			m_skillNameTxt.text = ConfigDataUtils._0024kGb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey);
+			m_heroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+			m_skillNameTxt.text = ConfigDataUtils._0024MGb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey);
 			m_divineImage.sprite = AssetUtility.GetSprite(configDataDivineWeaponEnhanceUnitLevelInfo.Icon);
 		}
 	}
 
 	private void OnTipBtnClick()
 	{
-		if (GameStaticVar.gamePlayer._0024ahD(m_charId) != null)
+		if (GameStaticVar.gamePlayer._0024qmD(m_charId) != null)
 		{
 			ArtifactSkillUITask.StartUITask(null, m_charId, m_unitInfo);
 		}

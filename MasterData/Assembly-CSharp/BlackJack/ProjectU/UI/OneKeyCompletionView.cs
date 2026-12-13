@@ -107,7 +107,7 @@ public class OneKeyCompletionView : UIControllerBase
 		{
 			if (_1 == null || _1(itemInfo))
 			{
-				int num = GameStaticVar.gamePlayer._0024nOd(itemInfo.ItemType, itemInfo.ItemId);
+				int num = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
 				int count = itemInfo.Count;
 				if (num < count)
 				{
@@ -253,8 +253,8 @@ public class OneKeyCompletionView : UIControllerBase
 		{
 			NeedItemType = configDataItemInfo.ItemType;
 			icon = configDataItemInfo.ItemIcon;
-			num = PlayerContext.GamePlayer._0024nOd(configDataItemInfo.ItemType, _1);
-			Log($"Show: {_1} {ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)}, {num} / {_1}");
+			num = PlayerContext.GamePlayer._0024rtd(configDataItemInfo.ItemType, _1);
+			Log($"Show: {_1} {ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)}, {num} / {_1}");
 		}
 		else
 		{
@@ -304,7 +304,7 @@ public class OneKeyCompletionView : UIControllerBase
 		if (playerContext != null)
 		{
 			playerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
-			playerContext.GamePlayer?._0024hkd(OnEventGetBagItem, NeedItemType, NeedItemId);
+			playerContext.GamePlayer?._0024kOd(OnEventGetBagItem, NeedItemType, NeedItemId);
 		}
 	}
 
@@ -314,7 +314,7 @@ public class OneKeyCompletionView : UIControllerBase
 		if (playerContext != null)
 		{
 			playerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
-			playerContext.GamePlayer?._0024Hkd(OnEventGetBagItem, NeedItemType, NeedItemId);
+			playerContext.GamePlayer?._0024KOd(OnEventGetBagItem, NeedItemType, NeedItemId);
 		}
 	}
 
@@ -390,7 +390,7 @@ public class OneKeyCompletionView : UIControllerBase
 			LogWarning("Default BtnItem Clicked: invalid");
 			return;
 		}
-		int num = PlayerContext.GamePlayer._0024nOd(NeedItemType, NeedItemId);
+		int num = PlayerContext.GamePlayer._0024rtd(NeedItemType, NeedItemId);
 		Log($"Default BtnItem Clicked: {num} / {NeedItemCount}");
 		if (num < NeedItemCount)
 		{
@@ -410,7 +410,7 @@ public class OneKeyCompletionView : UIControllerBase
 			LogWarning("Default BtnOneKeyCompletion Clicked: invalid");
 			return;
 		}
-		int num = PlayerContext.GamePlayer._0024nOd(NeedItemType, NeedItemId);
+		int num = PlayerContext.GamePlayer._0024rtd(NeedItemType, NeedItemId);
 		Log($"Default BtnOneKeyCompletion Clicked: {num} / {NeedItemCount}");
 		if (num < NeedItemCount)
 		{
@@ -431,7 +431,7 @@ public class OneKeyCompletionView : UIControllerBase
 			return;
 		}
 		StoreId storeId = StoreId.StoreId_UniversalMaterialStore;
-		if (!PlayerContext.GamePlayer._0024dnD((int)storeId, _1, out var _, out var _, out var _4))
+		if (!PlayerContext.GamePlayer._0024tsD((int)storeId, _1, out var _, out var _, out var _4))
 		{
 			Log("RequestOneKeyCompletion: can't buy errCode " + _4);
 			CommonUtility.ShowErrorCodeStringInfo(_4);
@@ -457,7 +457,7 @@ public class OneKeyCompletionView : UIControllerBase
 				{
 					EventOneKeyCompletionDone(this, result);
 				}
-				Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 			}
 			else
 			{
@@ -483,8 +483,8 @@ public class OneKeyCompletionView : UIControllerBase
 			IGamePlayer gamePlayer = playerContext.GamePlayer;
 			if (gamePlayer != null)
 			{
-				gamePlayer._0024Hkd(OnEventGetBagItem, NeedItemType, NeedItemId);
-				gamePlayer._0024hkd(OnEventGetBagItem, NeedItemType, NeedItemId);
+				gamePlayer._0024KOd(OnEventGetBagItem, NeedItemType, NeedItemId);
+				gamePlayer._0024kOd(OnEventGetBagItem, NeedItemType, NeedItemId);
 			}
 		}
 	}

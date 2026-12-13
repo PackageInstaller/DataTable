@@ -118,15 +118,15 @@ public abstract class OnHitBaseHandler
 				m_shieldRestore = _1.ShieldRestoreFlag,
 				m_grid = _1.TargetGrid
 			};
-			Singleton<EventManager>.Instance._0024sNb(EventID.SceneBloodValueChange, actorDamageParam);
+			Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
 		}
 		else if (BattleStaticVar.isInMainBattleState)
 		{
 			if (_1.BloodChange != 0 || _1.ShieldChange != 0)
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.UpdateSceneActorBloodValue, _1.ActorId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, _1.ActorId);
 			}
-			Singleton<EventManager>.Instance._0024SNb(EventID.CombatMultipleBloodChange, _1, disableDamage);
+			Singleton<EventManager>.Instance._0024wNb(EventID.CombatMultipleBloodChange, _1, disableDamage);
 		}
 	}
 }

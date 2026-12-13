@@ -41,35 +41,35 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		{
 			return false;
 		}
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_dcBase = _0024kPB()._0024OLd();
-		m_compChasmBase = _0024kPB()._0024ikD<IGamePlayerCompChasmBase>("Chasm");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
-		_0024iAc();
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024fQB()._0024Rqd();
+		m_compChasmBase = _0024fQB()._0024ypD<IGamePlayerCompChasmBase>("Chasm");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
+		_0024Hdc();
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024gFd(this);
+		m_compBattleBase._0024Ikd(this);
 		return true;
 	}
 
-	public bool _0024wUD(int _1)
+	public bool _0024Nae(int _1)
 	{
-		return m_dcBase._0024owe(_1);
+		return m_dcBase._0024WCE(_1);
 	}
 
-	public bool _0024WUD(int _1, bool _1, out int _1)
+	public bool _0024oae(int _1, bool _1, out int _1)
 	{
 		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
 		if (configDataOldRegionLevelInfo == null)
@@ -77,7 +77,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 			_1 = 7900;
 			return false;
 		}
-		if (configDataOldRegionLevelInfo.PreLevel != 0 && !_0024wUD(configDataOldRegionLevelInfo.PreLevel))
+		if (configDataOldRegionLevelInfo.PreLevel != 0 && !_0024Nae(configDataOldRegionLevelInfo.PreLevel))
 		{
 			_1 = 7901;
 			return false;
@@ -88,7 +88,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 			_1 = 7902;
 			return false;
 		}
-		if (!_0024hce(copyId.Value, out _1))
+		if (!_0024tie(copyId.Value, out _1))
 		{
 			return false;
 		}
@@ -100,7 +100,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	public bool _0024hce(int _1, out int _1)
+	public bool _0024tie(int _1, out int _1)
 	{
 		ConfigDataOldRegionCopyInfo configDataOldRegionCopyInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionCopyInfo(_1);
 		if (configDataOldRegionCopyInfo == null)
@@ -113,11 +113,11 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 			_1 = 7905;
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(configDataOldRegionCopyInfo.OpenCondition, out _1))
+		if (!m_compConditionBase._0024aPD(configDataOldRegionCopyInfo.OpenCondition, out _1))
 		{
 			return false;
 		}
-		if (!configDataOldRegionCopyInfo.IsInOpenTimeRange(m_compBasicCtxBase._0024Jpd()) && !m_compChasmBase._0024vPd())
+		if (!configDataOldRegionCopyInfo.IsInOpenTimeRange(m_compBasicCtxBase._0024NTd()) && !m_compChasmBase._0024zud())
 		{
 			_1 = 7906;
 			return false;
@@ -126,21 +126,21 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	public bool _0024xUD(int _1, bool _1, out int _1)
+	public bool _0024Oae(int _1, bool _1, out int _1)
 	{
-		if (!_0024WUD(_1, _1, out _1))
+		if (!_0024oae(_1, _1, out _1))
 		{
 			return false;
 		}
 		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
-		int num = (_0024wUD(_1) ? configDataOldRegionLevelInfo.EnergySuccess : configDataOldRegionLevelInfo.FirstEnergySuccess);
-		if (!m_compBasicCtxBase._0024bDD(num))
+		int num = (_0024Nae(_1) ? configDataOldRegionLevelInfo.EnergySuccess : configDataOldRegionLevelInfo.FirstEnergySuccess);
+		if (!m_compBasicCtxBase._0024ZiD(num))
 		{
 			_1 = 2005;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024IUD())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
 		{
 			_1 = 8946;
 			return false;
@@ -149,32 +149,32 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	public void _0024XUD(int _1)
+	public void _0024pae(int _1)
 	{
 		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
-		m_compBattleBase._0024Hfd(BattleType.BattleType_OldRegion, _1, configDataOldRegionLevelInfo.BattleSceneId);
+		m_compBattleBase._0024JJd(BattleType.BattleType_OldRegion, _1, configDataOldRegionLevelInfo.BattleSceneId);
 	}
 
-	public void _0024yUD(bool _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024Pae(bool _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
 	{
 		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
 		ConfigDataLoader.Instance.GetConfigDataOldRegionCopyInfo(_1);
-		_1.m_userId2FormationCharIds.TryGetValue(m_compBasicCtxBase._0024PeD(), out var value);
-		bool flag = !_0024wUD(_1);
+		_1.m_userId2FormationCharIds.TryGetValue(m_compBasicCtxBase._0024ojD(), out var value);
+		bool flag = !_0024Nae(_1);
 		if (_1)
 		{
-			_0024HAc(_1, _1);
+			_0024hdc(_1, _1);
 		}
-		_0024eAc(configDataOldRegionLevelInfo, OldRegionCopyType.OldRegionCopyType_Single, GameFunctionType.GameFunctionType_OldRegionBattle, _1, flag, value);
+		_0024Ddc(configDataOldRegionLevelInfo, OldRegionCopyType.OldRegionCopyType_Single, GameFunctionType.GameFunctionType_OldRegionBattle, _1, flag, value);
 		if (_1)
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.OldRegionLevelScore, _1, m_dcBase._0024Owe(_1)));
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.OldRegionCopyScore, _1, m_dcBase._0024qwe(_1)));
-			m_compBattleBase._0024aFd(BattleType.BattleType_OldRegion, _1, _1._0024lEb());
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.OldRegionLevelScore, _1, m_dcBase._0024xCE(_1)));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.OldRegionCopyScore, _1, m_dcBase._0024YCE(_1)));
+			m_compBattleBase._0024Ckd(BattleType.BattleType_OldRegion, _1, _1._0024MEb());
 		}
 	}
 
-	protected void _0024eAc(ConfigDataOldRegionLevelInfo _1, OldRegionCopyType _1, GameFunctionType _1, bool _1, bool _1, List<int> _1)
+	protected void _0024Ddc(ConfigDataOldRegionLevelInfo _1, OldRegionCopyType _1, GameFunctionType _1, bool _1, bool _1, List<int> _1)
 	{
 		int iD = _1.ID;
 		if (_1)
@@ -198,24 +198,24 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 			{
 				foreach (int item in _1)
 				{
-					m_compCharacterBase._0024chD(item, num, _1);
+					m_compCharacterBase._0024smD(item, num, _1);
 				}
 			}
-			m_compBasicCtxBase._0024CeD(num2, _1, iD.ToString());
-			m_compBasicCtxBase._0024deD(num3, _1, _1: true, iD.ToString());
-			_0024FAc(iD, m_dcBase._0024Owe(iD));
+			m_compBasicCtxBase._0024bjD(num2, _1, iD.ToString());
+			m_compBasicCtxBase._0024BjD(num3, _1, _1: true, iD.ToString());
+			_0024fdc(iD, m_dcBase._0024xCE(iD));
 		}
 		else
 		{
-			m_compBasicCtxBase._0024deD(-_1.EnergyFail, _1, _1: true, iD.ToString());
+			m_compBasicCtxBase._0024BjD(-_1.EnergyFail, _1, _1: true, iD.ToString());
 		}
-		m_compBattleBase._0024nfd();
-		_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new EnumableGameEvent(GameEventIdDefine.OldRegionBattle, _1 ? 1 : 0, (int)_1, iD, 0, 0, 0, _1));
+		m_compBattleBase._0024pJd();
+		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new EnumableGameEvent(GameEventIdDefine.OldRegionBattle, _1 ? 1 : 0, (int)_1, iD, 0, 0, 0, _1));
 	}
 
-	public bool _0024YUD(int _1, out int _1)
+	public bool _0024qae(int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_OldRegionSweep, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_OldRegionSweep, out _1))
 		{
 			return false;
 		}
@@ -225,24 +225,24 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 			_1 = 7900;
 			return false;
 		}
-		OldRegionCopyBattleType oldRegionCopyBattleType = _0024fAc(_1);
+		OldRegionCopyBattleType oldRegionCopyBattleType = _0024Edc(_1);
 		if (oldRegionCopyBattleType == OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 		{
 			_1 = 7907;
 			return false;
 		}
-		if (!_0024xUD(_1, _1: false, out _1))
+		if (!_0024Oae(_1, _1: false, out _1))
 		{
 			return false;
 		}
-		OldRegionHighestInfo oldRegionHighestInfo = m_dcBase._0024Rwe(oldRegionCopyBattleType);
+		OldRegionHighestInfo oldRegionHighestInfo = m_dcBase._0024adE(oldRegionCopyBattleType);
 		if (oldRegionHighestInfo == null)
 		{
 			_1 = 7908;
 			return false;
 		}
-		bool flag = _0024wUD(_1);
-		bool flag2 = _0024hAc(_1, oldRegionHighestInfo.BattleAchievementIndexes);
+		bool flag = _0024Nae(_1);
+		bool flag2 = _0024Gdc(_1, oldRegionHighestInfo.BattleAchievementIndexes);
 		if ((flag && (configDataOldRegionLevelInfo.EnergySuccess == 0 || configDataOldRegionLevelInfo.DropId == 0)) & flag2)
 		{
 			_1 = 7909;
@@ -252,10 +252,10 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	protected void _0024EAc(int _1, bool _1, int _1)
+	protected void _0024edc(int _1, bool _1, int _1)
 	{
 		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
-		_0024HAc(_1, 0);
+		_0024hdc(_1, 0);
 		int num;
 		int num2;
 		if (_1)
@@ -268,40 +268,40 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 			num = configDataOldRegionLevelInfo.PlayerExp;
 			num2 = -configDataOldRegionLevelInfo.EnergySuccess;
 		}
-		m_compBasicCtxBase._0024CeD(num, GameFunctionType.GameFunctionType_OldRegionSweep, _1.ToString());
-		m_compBasicCtxBase._0024deD(num2, GameFunctionType.GameFunctionType_OldRegionSweep, _1: false, _1.ToString());
+		m_compBasicCtxBase._0024bjD(num, GameFunctionType.GameFunctionType_OldRegionSweep, _1.ToString());
+		m_compBasicCtxBase._0024BjD(num2, GameFunctionType.GameFunctionType_OldRegionSweep, _1: false, _1.ToString());
 		int? copyId = ConfigDataOldRegionHelper.GetCopyId(_1);
 		if (copyId.HasValue)
 		{
 			ConfigDataLoader.Instance.GetConfigDataOldRegionCopyInfo(copyId.Value);
-			_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new EnumableGameEvent(GameEventIdDefine.OldRegionBattle, 1, 1, _1));
+			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new EnumableGameEvent(GameEventIdDefine.OldRegionBattle, 1, 1, _1));
 		}
 	}
 
-	protected OldRegionCopyBattleType _0024fAc(int _1)
+	protected OldRegionCopyBattleType _0024Edc(int _1)
 	{
 		return ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1)?.CopyBattleType ?? OldRegionCopyBattleType.OldRegionCopyBattleType_None;
 	}
 
-	protected void _0024FAc(int _1, int _1)
+	protected void _0024fdc(int _1, int _1)
 	{
-		OldRegionCopyBattleType oldRegionCopyBattleType = _0024fAc(_1);
+		OldRegionCopyBattleType oldRegionCopyBattleType = _0024Edc(_1);
 		if (oldRegionCopyBattleType != OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 		{
-			OldRegionHighestInfo oldRegionHighestInfo = m_dcBase._0024Rwe(oldRegionCopyBattleType);
+			OldRegionHighestInfo oldRegionHighestInfo = m_dcBase._0024adE(oldRegionCopyBattleType);
 			if (oldRegionHighestInfo == null || _1 > oldRegionHighestInfo.Score)
 			{
-				m_dcBase._0024swe(oldRegionCopyBattleType, _1);
+				m_dcBase._0024AdE(oldRegionCopyBattleType, _1);
 			}
-			List<int> list = _0024gAc(_1);
+			List<int> list = _0024Fdc(_1);
 			if (list.Count > 0)
 			{
-				m_dcBase._0024Swe(oldRegionCopyBattleType, list);
+				m_dcBase._0024bdE(oldRegionCopyBattleType, list);
 			}
 		}
 	}
 
-	protected List<int> _0024gAc(int _1)
+	protected List<int> _0024Fdc(int _1)
 	{
 		ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(_1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataOldRegionLevelInfo.BattleSceneId);
@@ -313,7 +313,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		for (int i = 0; i < configDataBattleSceneInfo.BattleAchievementIds.Count; i++)
 		{
 			int num = configDataBattleSceneInfo.BattleAchievementIds.get_Item(i);
-			if (m_compBattleBase._0024ufd(num))
+			if (m_compBattleBase._0024wJd(num))
 			{
 				list.Add(i);
 			}
@@ -321,7 +321,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return list;
 	}
 
-	protected List<int> _0024GAc(int _1, IEnumerable<int> _1)
+	protected List<int> _0024gdc(int _1, IEnumerable<int> _1)
 	{
 		if (!_1.Any())
 		{
@@ -341,11 +341,11 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return list;
 	}
 
-	protected bool _0024hAc(int _1, IEnumerable<int> _1)
+	protected bool _0024Gdc(int _1, IEnumerable<int> _1)
 	{
-		foreach (int item in _0024GAc(_1, _1))
+		foreach (int item in _0024gdc(_1, _1))
 		{
-			if (!m_compBattleBase._0024ufd(item))
+			if (!m_compBattleBase._0024wJd(item))
 			{
 				return false;
 			}
@@ -353,7 +353,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	public bool _0024zUD(int _1, out int _1, out int _1)
+	public bool _0024Qae(int _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
@@ -374,7 +374,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 				foreach (int level in configDataOldRegionCopyInfo.LevelList)
 				{
 					_1++;
-					if (m_dcBase._0024owe(level))
+					if (m_dcBase._0024WCE(level))
 					{
 						_1++;
 					}
@@ -393,7 +393,7 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 			foreach (int buddhaTask in configDataBuddhaCityInfo.BuddhaTaskList)
 			{
 				_1++;
-				if (m_compMissionBase._0024ZRD(buddhaTask))
+				if (m_compMissionBase._0024rxD(buddhaTask))
 				{
 					_1++;
 				}
@@ -402,38 +402,38 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		return true;
 	}
 
-	protected void _0024HAc(int _1, int _1)
+	protected void _0024hdc(int _1, int _1)
 	{
-		int num = m_dcBase._0024Owe(_1);
-		m_dcBase._0024Pwe(_1, _1);
+		int num = m_dcBase._0024xCE(_1);
+		m_dcBase._0024yCE(_1, _1);
 		int? copyId = ConfigDataOldRegionHelper.GetCopyId(_1);
 		if (copyId.HasValue && _1 > num)
 		{
 			ConfigDataOldRegionCopyInfo configDataOldRegionCopyInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionCopyInfo(copyId.Value);
-			int num2 = m_dcBase._0024qwe(copyId.Value);
-			int num3 = m_dcBase._0024pwe(configDataOldRegionCopyInfo.LevelList);
+			int num2 = m_dcBase._0024YCE(copyId.Value);
+			int num3 = m_dcBase._0024XCE(configDataOldRegionCopyInfo.LevelList);
 			if (num3 > num2)
 			{
-				m_dcBase._0024Qwe(copyId.Value, num3);
+				m_dcBase._0024zCE(copyId.Value, num3);
 			}
 		}
 	}
 
-	protected void _0024iAc()
+	protected void _0024Hdc()
 	{
-		if (m_dcBase._0024twe())
+		if (m_dcBase._0024BdE())
 		{
 			return;
 		}
-		m_dcBase._0024rwe();
-		foreach (OldRegionLevelInfo item in m_dcBase._0024uwe())
+		m_dcBase._0024ZCE();
+		foreach (OldRegionLevelInfo item in m_dcBase._0024CdE())
 		{
-			_0024FAc(item.Id, item.Score);
+			_0024fdc(item.Id, item.Score);
 		}
-		m_dcBase._0024Twe(_1: true);
+		m_dcBase._0024cdE(_1: true);
 	}
 
-	private IEnumerable<BattleType> _0024Hce()
+	private IEnumerable<BattleType> _0024Tie()
 	{
 		return new List<BattleType>
 		{
@@ -442,62 +442,62 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		};
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024nFd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Hce
-		return this._0024Hce();
+		//ILSpy generated this explicit interface implementation from .override directive in $Tie
+		return this._0024Tie();
 	}
 
-	private bool _0024ice(BattleType _1, out int _1)
+	private bool _0024uie(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ice
-		return this._0024ice(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $uie
+		return this._0024uie(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024Ice(BattleType _1)
+	private IEnumerable<int> _0024Uie(BattleType _1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ice
-		return this._0024Ice(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Uie
+		return this._0024Uie(_1);
 	}
 
-	private BattleBase _0024jce(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024vie(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jce
-		return this._0024jce(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $vie
+		return this._0024vie(_1, _1);
 	}
 
-	private void _0024Jce(BattleType _1)
+	private void _0024Vie(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Jce
-		this._0024Jce(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Vie
+		this._0024Vie(_1);
 	}
 
-	private void _0024kce(BattleType _1, out int _1)
+	private void _0024wie(BattleType _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == BattleType.BattleType_OldRegionTeam)
 		{
-			int num = m_compBattleBase._0024Gfd(0);
+			int num = m_compBattleBase._0024IJd(0);
 			ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(num);
 			if (configDataOldRegionLevelInfo != null)
 			{
@@ -506,73 +506,73 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kce
-		this._0024kce(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wie
+		this._0024wie(_1, out _1);
 	}
 
-	private BattleCamp _0024Kce(BattleType _1)
+	private BattleCamp _0024Wie(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Kce
-		return this._0024Kce(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Wie
+		return this._0024Wie(_1);
 	}
 
-	private bool _0024lce(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lce
-		return this._0024lce(_1);
-	}
-
-	private bool _0024Lce(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Lce
-		return this._0024Lce(_1, _1, out _1);
-	}
-
-	public bool _0024uEd(BattleType _1)
+	private bool _0024xie(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $xie
+		return this._0024xie(_1);
+	}
+
+	private bool _0024Xie(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024mce(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Xie
+		return this._0024Xie(_1, _1, out _1);
+	}
+
+	public bool _0024wjd(BattleType _1)
+	{
+		return false;
+	}
+
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024yie(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mce
-		this._0024mce(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yie
+		this._0024yie(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024Mce(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024Yie(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 		if (_1 == BattleType.BattleType_OldRegion)
 		{
-			int[] array = m_compBattleBase._0024hfd();
+			int[] array = m_compBattleBase._0024jJd();
 			if (array.Length < 2)
 			{
-				_0024mPB("BattleType_OldRegion param count invalid");
+				_0024hQB("BattleType_OldRegion param count invalid");
 			}
 			else
 			{
@@ -581,40 +581,40 @@ public abstract class GamePlayerCompOldRegionBase : GamePlayerCompBase, IGamePla
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Mce
-		this._0024Mce(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Yie
+		this._0024Yie(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024nce(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nce
-		this._0024nce(_1, _1, ref _1, ref _1);
-	}
-
-	private void _0024Nce(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024zie(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Nce
-		this._0024Nce(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zie
+		this._0024zie(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024oce(BattleType _1)
+	private void _0024Zie(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $Zie
+		this._0024Zie(_1, _1, ref _1, ref _1);
+	}
+
+	private IEnumerable<int> _0024aIe(BattleType _1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $oce
-		return this._0024oce(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $aIe
+		return this._0024aIe(_1);
 	}
 }

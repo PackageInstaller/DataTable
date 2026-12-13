@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class GuildBattleConst
 {
-	public static int DefaultGrade = GuildBattleHelper._0024qIb(GuildBattleGrade.GuildBattleGrade_Bronze, 0);
+	public static int DefaultGrade = GuildBattleHelper._0024SIb(GuildBattleGrade.GuildBattleGrade_Bronze, 0);
 
 	public const int InvalidSeasonId = -1;
 

@@ -221,7 +221,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ScenarioStrKey
@@ -236,7 +236,7 @@ public sealed class ConfigDataUnrealSeaInfo : IMessage<ConfigDataUnrealSeaInfo>,
 		}
 	}
 
-	public string Scenario => ConfigDataUtils._0024kGb(ScenarioStrKey);
+	public string Scenario => ConfigDataUtils._0024MGb(ScenarioStrKey);
 
 	public bool IsLineModeSupport()
 	{

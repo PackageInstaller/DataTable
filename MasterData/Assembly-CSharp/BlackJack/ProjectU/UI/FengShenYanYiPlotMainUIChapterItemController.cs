@@ -44,11 +44,11 @@ public class FengShenYanYiPlotMainUIChapterItemController : UIControllerBase
 		m_owner = _1;
 		m_chapterNum = _1;
 		m_unrealSeaInfo = _1;
-		SetChapterText(ConfigDataUtils._0024kGb(_1.NameStrKey));
+		SetChapterText(ConfigDataUtils._0024MGb(_1.NameStrKey));
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(_1.ID);
-		m_isCompleted = GameStaticVar.gamePlayer._0024WTD(unrealSeaLevelInfo.ID);
+		m_isCompleted = GameStaticVar.gamePlayer._0024ozD(unrealSeaLevelInfo.ID);
 		ILBOperationalActivityBase iLBOperationalActivityBase = (m_activityInfo = FengShenYanYiPlotUtil.GetActivityInfo());
-		if (GameStaticVar.gamePlayer._0024yTD(iLBOperationalActivityBase._0024dCe(), _1.ID, out var _))
+		if (GameStaticVar.gamePlayer._0024PzD(iLBOperationalActivityBase._0024pIe(), _1.ID, out var _))
 		{
 			SetChapterUIState("Common");
 		}
@@ -66,17 +66,17 @@ public class FengShenYanYiPlotMainUIChapterItemController : UIControllerBase
 
 	public bool IsUnlock(bool _1 = false)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024yTD(m_activityInfo._0024dCe(), m_unrealSeaInfo.ID, out var _2);
+		bool flag = GameStaticVar.gamePlayer._0024PzD(m_activityInfo._0024pIe(), m_unrealSeaInfo.ID, out var _2);
 		if (!flag & _1)
 		{
 			if (_2 == 7310)
 			{
 				DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-				DateTime dateTime = m_activityInfo._0024FCe();
+				DateTime dateTime = m_activityInfo._0024RIe();
 				if (m_unrealSeaInfo.DaysSinceFuncOpen > 0)
 				{
 					DateTime dateTime2 = dateTime.AddDays(m_unrealSeaInfo.DaysSinceFuncOpen);
-					TipWindowUITask.ShowTipWindow(string.Format(arg0: (int)Math.Ceiling(GameStaticVar.gamePlayer._0024fDD(dateTime2).Subtract(currServerTime).TotalDays), format: ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays)));
+					TipWindowUITask.ShowTipWindow(string.Format(arg0: (int)Math.Ceiling(GameStaticVar.gamePlayer._0024DID(dateTime2).Subtract(currServerTime).TotalDays), format: ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays)));
 					return flag;
 				}
 			}

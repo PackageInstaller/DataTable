@@ -246,7 +246,7 @@ public class WishBannerSelectUICtrl : UIControllerBase
 	{
 		if (!IsConfirmWishButtonEnable(mCfg))
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardWishWarning1), iMaxCount - mWishChar.Count));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishWarning1), iMaxCount - mWishChar.Count));
 		}
 		else
 		{
@@ -265,23 +265,23 @@ public class WishBannerSelectUICtrl : UIControllerBase
 				{
 					if (i != 0)
 					{
-						arg2 = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+						arg2 = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 						break;
 					}
-					arg = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+					arg = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 				}
 			}
 			if (!IsWishForCustomActivePool(mCfg))
 			{
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardWishSelect), arg, arg2);
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishSelect), arg, arg2);
 			}
 			else if (mWishChar.Count == 1)
 			{
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool1), arg);
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool1), arg);
 			}
 			else if (mWishChar.Count == 2)
 			{
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool2), arg, arg2);
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishSelectForCustomActivePool2), arg, arg2);
 			}
 			MessageBox.Show(text, () =>
 			{

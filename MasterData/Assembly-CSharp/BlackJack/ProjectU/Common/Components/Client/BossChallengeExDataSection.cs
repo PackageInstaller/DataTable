@@ -14,14 +14,14 @@ public sealed class BossChallengeExDataSection : BossChallengeExDataSectionBase,
 		{
 			ClearInitedData();
 		}
-		_0024jcb((ushort)bossChallengeExDataSectionNtf.Version, (ushort)bossChallengeExDataSectionNtf.Version);
+		_0024Kcb((ushort)bossChallengeExDataSectionNtf.Version, (ushort)bossChallengeExDataSectionNtf.Version);
 		foreach (ProBossChallengeExEntryInfo entryInfo in bossChallengeExDataSectionNtf.EntryInfos)
 		{
-			m_entryInfos.Add(entryInfo.Id, PBTransformer._0024WWb(entryInfo));
+			m_entryInfos.Add(entryInfo.Id, PBTransformer._0024cxb(entryInfo));
 		}
 		foreach (ProBossChallengeExtSignFormationsInfo signFormationInfo in bossChallengeExDataSectionNtf.SignFormationInfos)
 		{
-			BossChallengeExSignFormationInfo bossChallengeExSignFormationInfo = PBTransformer._0024XWb(signFormationInfo);
+			BossChallengeExSignFormationInfo bossChallengeExSignFormationInfo = PBTransformer._0024dxb(signFormationInfo);
 			if (bossChallengeExSignFormationInfo != null)
 			{
 				SignFormationInfos.set_Item((ActorSign)signFormationInfo.Sign, bossChallengeExSignFormationInfo);

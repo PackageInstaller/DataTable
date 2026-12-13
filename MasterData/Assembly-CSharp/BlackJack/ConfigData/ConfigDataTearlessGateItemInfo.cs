@@ -308,7 +308,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string FieldStrKey
@@ -323,7 +323,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 	}
 
-	public string Field => ConfigDataUtils._0024kGb(FieldStrKey);
+	public string Field => ConfigDataUtils._0024MGb(FieldStrKey);
 
 	[DebuggerNonUserCode]
 	public string FieldTipStrKey
@@ -338,7 +338,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 	}
 
-	public string FieldTip => ConfigDataUtils._0024kGb(FieldTipStrKey);
+	public string FieldTip => ConfigDataUtils._0024MGb(FieldTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateItemInfo()

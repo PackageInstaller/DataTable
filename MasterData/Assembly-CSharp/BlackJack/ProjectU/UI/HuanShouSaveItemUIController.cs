@@ -76,8 +76,8 @@ public class HuanShouSaveItemUIController : UIControllerBase
 			string characterCircleHeadIconPath = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId).GetCharacterCircleHeadIconPath();
 			m_monsterImage.sprite = AssetUtility.GetSprite(characterCircleHeadIconPath);
 		}
-		m_availableGroup.SetActiveSafely(GameStaticVar.gamePlayer._0024yXD(_1, out var _2) && SBSectHomeUIUtil.IsInReward());
-		m_replaceButton.SetActiveSafely(GameStaticVar.gamePlayer._0024yXD(_1, out _2) && SBSectHomeUIUtil.IsInReward());
+		m_availableGroup.SetActiveSafely(GameStaticVar.gamePlayer._0024wde(_1, out var _2) && SBSectHomeUIUtil.IsInReward());
+		m_replaceButton.SetActiveSafely(GameStaticVar.gamePlayer._0024wde(_1, out _2) && SBSectHomeUIUtil.IsInReward());
 	}
 
 	protected override void OnBindFiledsCompleted()

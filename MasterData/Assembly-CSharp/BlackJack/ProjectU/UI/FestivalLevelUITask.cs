@@ -157,9 +157,9 @@ public sealed class FestivalLevelUITask(string _1) : UITask(typeof(FestivalLevel
 	public bool IsFirstEnter()
 	{
 		ILBOperationalActivityBase festivalLevelInfo = FestivalUtility.GetFestivalLevelInfo();
-		if (festivalLevelInfo != null && !m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024dCe()))
+		if (festivalLevelInfo != null && !m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024pIe()))
 		{
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024dCe());
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024pIe());
 			return true;
 		}
 		return false;
@@ -209,11 +209,11 @@ public sealed class FestivalLevelUITask(string _1) : UITask(typeof(FestivalLevel
 	public void ShowUI()
 	{
 		m_mainCtrl.ShowView();
-		int dayOfYear = UnnaturalTimeCalculator._0024RMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
@@ -226,7 +226,7 @@ public sealed class FestivalLevelUITask(string _1) : UITask(typeof(FestivalLevel
 		{
 			return false;
 		}
-		if (!activityInfo._0024JCe(currServerTime) || activityInfo._0024iCe(currServerTime))
+		if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
 		{
 			return false;
 		}
@@ -234,7 +234,7 @@ public sealed class FestivalLevelUITask(string _1) : UITask(typeof(FestivalLevel
 		int _2 = 0;
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaInfo> item in allConfigDataUnrealSeaInfo)
 		{
-			if (!playerContext.GamePlayer._0024yTD(_1, item.Key, out _2))
+			if (!playerContext.GamePlayer._0024PzD(_1, item.Key, out _2))
 			{
 				continue;
 			}
@@ -242,7 +242,7 @@ public sealed class FestivalLevelUITask(string _1) : UITask(typeof(FestivalLevel
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-				if (configDataUnrealSeaLevelInfo != null && !playerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID))
+				if (configDataUnrealSeaLevelInfo != null && !playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
 				{
 					return true;
 				}

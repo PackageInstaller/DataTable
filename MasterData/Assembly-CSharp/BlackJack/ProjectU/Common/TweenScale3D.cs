@@ -12,17 +12,17 @@ public class TweenScale3D : MonoBehaviour
 
 	public float m_duration = 1f;
 
-	private bool _0024dab;
+	private bool _0024YBb;
 
-	private float _0024Dab;
+	private float _0024zBb;
 
 	private void Update()
 	{
-		if (_0024dab)
+		if (_0024YBb)
 		{
-			_0024Dab += Time.deltaTime;
-			float num = _0024Dab % m_duration;
-			if ((int)(_0024Dab / m_duration) % 2 == 0)
+			_0024zBb += Time.deltaTime;
+			float num = _0024zBb % m_duration;
+			if ((int)(_0024zBb / m_duration) % 2 == 0)
 			{
 				transform.localScale = Vector3.Lerp(m_from, m_to, num / m_duration);
 			}
@@ -33,7 +33,7 @@ public class TweenScale3D : MonoBehaviour
 		}
 	}
 
-	public void _0024pub()
+	public void _0024Tub()
 	{
 		m_from = new Vector3(0.85f, 0.85f, 0.85f);
 		m_to = new Vector3(1f, 1f, 1f);
@@ -41,8 +41,8 @@ public class TweenScale3D : MonoBehaviour
 		Keyframe keyframe2 = new Keyframe(0.3f, 0.9f, -1f / 3f, 0.5f);
 		Keyframe keyframe3 = new Keyframe(0.5f, 1f, 0.5f, 0f);
 		m_animationCurve = new AnimationCurve(keyframe, keyframe2, keyframe3);
-		_0024Dab = 0f;
+		_0024zBb = 0f;
 		m_duration = 1f;
-		_0024dab = true;
+		_0024YBb = true;
 	}
 }

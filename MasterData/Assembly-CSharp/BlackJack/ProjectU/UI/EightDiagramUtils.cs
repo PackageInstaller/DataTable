@@ -37,7 +37,7 @@ public static class EightDiagramUtils
 			}
 			return false;
 		}
-		if (!activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -51,7 +51,7 @@ public static class EightDiagramUtils
 	public static void GetAllUsedAssistLst(ref List<int> _1)
 	{
 		_1.Clear();
-		IEnumerable<int> collection = GameStaticVar.gamePlayer._0024XQd(0);
+		IEnumerable<int> collection = GameStaticVar.gamePlayer._0024BVd(0);
 		_1.AddRange(collection);
 	}
 
@@ -65,7 +65,7 @@ public static class EightDiagramUtils
 		foreach (int level in _1.LevelList)
 		{
 			ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level);
-			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024xQd(level);
+			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(level);
 			if (!configDataEightDiagramLevelInfo.Boss && (eightDiagramRewardInfo == null || !eightDiagramRewardInfo.GotHardReward || !eightDiagramRewardInfo.GotNormalReward))
 			{
 				result = false;
@@ -83,7 +83,7 @@ public static class EightDiagramUtils
 		}
 		foreach (KeyValuePair<int, ConfigDataEightDiagramEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataEightDiagramEntryInfo())
 		{
-			if (item.Value.ActivityId == activityInfo._0024dCe())
+			if (item.Value.ActivityId == activityInfo._0024pIe())
 			{
 				return item.Value;
 			}
@@ -115,8 +115,8 @@ public static class EightDiagramUtils
 
 	public static bool IsLevelPass(int _1, ref int _1)
 	{
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024xQd(_1);
-		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024WQd(_1);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(_1);
+		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(_1);
 		_1 = 0;
 		if (eightDiagramFightRecord == null)
 		{
@@ -143,14 +143,14 @@ public static class EightDiagramUtils
 		foreach (int level in _1.LevelList)
 		{
 			ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level);
-			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024xQd(level);
+			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(level);
 			if (eightDiagramRewardInfo != null && eightDiagramRewardInfo.GotNormalReward)
 			{
 				return true;
 			}
 		}
 		ConfigDataEightDiagramEntryInfo curEntryInfo = GetCurEntryInfo();
-		if (GameStaticVar.gamePlayer._0024VdD() >= curEntryInfo.HardLevel)
+		if (GameStaticVar.gamePlayer._0024uiD() >= curEntryInfo.HardLevel)
 		{
 			return true;
 		}
@@ -178,7 +178,7 @@ public static class EightDiagramUtils
 			return;
 		}
 		_1.Clear();
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		ConfigDataEightDiagramEntryInfo curEntryInfo = GetCurEntryInfo();
 		_1.AddRange(curEntryInfo.AssistList);
 		foreach (int level in curEntryInfo.LevelList)
@@ -188,7 +188,7 @@ public static class EightDiagramUtils
 				_ = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level).Boss;
 			}
 		}
-		foreach (int item in GameStaticVar.gamePlayer._0024XQd(num))
+		foreach (int item in GameStaticVar.gamePlayer._0024BVd(num))
 		{
 			if (_1.Contains(item))
 			{
@@ -213,12 +213,12 @@ public static class EightDiagramUtils
 	public static bool HasAssistLockedInBattle()
 	{
 		ConfigDataEightDiagramEntryInfo curEntryInfo = GetCurEntryInfo();
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		for (int i = 0; i < 3; i++)
 		{
 			if (curEntryInfo.LevelList.get_Item(i) != num)
 			{
-				EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024WQd(curEntryInfo.LevelList.get_Item(i));
+				EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(curEntryInfo.LevelList.get_Item(i));
 				if (eightDiagramFightRecord != null && eightDiagramFightRecord.UsedAssistId != 0)
 				{
 					return true;

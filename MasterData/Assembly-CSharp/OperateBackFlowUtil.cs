@@ -52,7 +52,7 @@ public class OperateBackFlowUtil
 		}
 		foreach (KeyValuePair<int, ConfigDataBackFlowActivity> item in ConfigDataLoader.Instance.GetAllConfigDataBackFlowActivity())
 		{
-			if (item.Value.BackFlowID == activityInfo._0024ECe().ID && _1 != null)
+			if (item.Value.BackFlowID == activityInfo._0024QIe().ID && _1 != null)
 			{
 				_1.Add(item.Value);
 			}
@@ -85,7 +85,7 @@ public class OperateBackFlowUtil
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (KeyValuePair<int, ConfigDataBackFlowActivity> item in ConfigDataLoader.Instance.GetAllConfigDataBackFlowActivity())
 		{
-			if (item.Value.BackFlowID == backFlowActivityBase._0024ECe().ID && item.Value.ActivityClientType == BackFlowClientType.BackFlowClientType_Gift)
+			if (item.Value.BackFlowID == backFlowActivityBase._0024QIe().ID && item.Value.ActivityClientType == BackFlowClientType.BackFlowClientType_Gift)
 			{
 				for (int i = 0; i < item.Value.OperationalActivityParms.Count; i++)
 				{
@@ -104,7 +104,7 @@ public class OperateBackFlowUtil
 		{
 			return true;
 		}
-		return projectUPlayerContext.GamePlayer._0024ITD();
+		return projectUPlayerContext.GamePlayer._0024azD();
 	}
 
 	public static bool CheckGMTClose(bool _1 = true)
@@ -114,8 +114,8 @@ public class OperateBackFlowUtil
 			LBBackFlowOperationalActivityBase backFlowActivityBase = GetBackFlowActivityBase();
 			if (backFlowActivityBase != null)
 			{
-				Debug.Log($"Backflow GMT Close activiyId={backFlowActivityBase._0024dCe()}");
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BackFlowInfo));
+				Debug.Log($"Backflow GMT Close activiyId={backFlowActivityBase._0024pIe()}");
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BackFlowInfo));
 			}
 		}
 		return IsBackFlowActivityClosed();
@@ -178,7 +178,7 @@ public class OperateBackFlowUtil
 		{
 			return false;
 		}
-		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024tce();
+		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024fIe();
 		int missionIndex = GetMissionIndex(_1, _1);
 		if (_1.ActivityType == BackFlowType.BackFlowType_Sign)
 		{
@@ -198,7 +198,7 @@ public class OperateBackFlowUtil
 		{
 			return false;
 		}
-		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024tce();
+		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024fIe();
 		int missionIndex = GetMissionIndex(_1, _1);
 		if (_1.ActivityType == BackFlowType.BackFlowType_Sign)
 		{
@@ -238,7 +238,7 @@ public class OperateBackFlowUtil
 		{
 			return false;
 		}
-		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024tce();
+		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024fIe();
 		int missionIndex = GetMissionIndex(_1, _1);
 		if (_1.ActivityType == BackFlowType.BackFlowType_Sign)
 		{
@@ -253,7 +253,7 @@ public class OperateBackFlowUtil
 
 	public static bool IsSignMonthCardValid()
 	{
-		return GameStaticVar.gamePlayer._0024juD(SignMonthCardId);
+		return GameStaticVar.gamePlayer._0024AZD(SignMonthCardId);
 	}
 
 	public static int GetSignProgress(ConfigDataBackFlowActivity _1, ActivityParam _1)
@@ -263,7 +263,7 @@ public class OperateBackFlowUtil
 		{
 			return 0;
 		}
-		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024tce();
+		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase._0024fIe();
 		GetMissionIndex(_1, _1);
 		if (_1.ActivityType == BackFlowType.BackFlowType_Sign)
 		{
@@ -279,12 +279,12 @@ public class OperateBackFlowUtil
 		{
 			return string.Empty;
 		}
-		DateTime dateTime = backFlowActivityBase._0024FCe();
-		DateTime dateTime2 = backFlowActivityBase._0024gCe();
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		DateTime dateTime = backFlowActivityBase._0024RIe();
+		DateTime dateTime2 = backFlowActivityBase._0024sIe();
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 		string arg = string.Format(text, dateTime.Month, dateTime.Day);
 		string arg2 = string.Format(text + " {2:D2}:{3:D2}", dateTime2.Month, dateTime2.Day, dateTime2.TimeOfDay.Hours, dateTime2.TimeOfDay.Minutes);
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTime), arg, arg2);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2);
 	}
 
 	public static bool IsMissionComplete(int _1)
@@ -293,7 +293,7 @@ public class OperateBackFlowUtil
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024ZRD(_1);
+		return projectUPlayerContext.GamePlayer._0024rxD(_1);
 	}
 
 	public static bool CanGetMissionReward(int _1)
@@ -302,7 +302,7 @@ public class OperateBackFlowUtil
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024URD(_1)?._0024hBe() ?? false;
+		return projectUPlayerContext.GamePlayer._0024mxD(_1)?._0024tHe() ?? false;
 	}
 
 	public static List<int> SortMissions(List<int> _1)
@@ -342,7 +342,7 @@ public class OperateBackFlowUtil
 	public static int GetMissionMaxScore()
 	{
 		LBBackFlowOperationalActivityBase backFlowActivityBase = GetBackFlowActivityBase();
-		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase?._0024tce();
+		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase?._0024fIe();
 		if (backFlowActivityBase == null || backFlowActivityInfo == null)
 		{
 			return 0;
@@ -353,12 +353,12 @@ public class OperateBackFlowUtil
 	public static bool CanGetScoreReward(int _1, ConfigDataBackFlowMissionRewardInfo _1 = null)
 	{
 		LBBackFlowOperationalActivityBase backFlowActivityBase = GetBackFlowActivityBase();
-		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase?._0024tce();
+		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase?._0024fIe();
 		if (backFlowActivityBase == null || backFlowActivityInfo == null)
 		{
 			return false;
 		}
-		_1 = ((_1 == null) ? GetRewardInfo(backFlowActivityBase._0024dCe()) : _1);
+		_1 = ((_1 == null) ? GetRewardInfo(backFlowActivityBase._0024pIe()) : _1);
 		if (_1 == null)
 		{
 			return false;
@@ -375,12 +375,12 @@ public class OperateBackFlowUtil
 	public static bool HaveGotScoreReward(int _1, ConfigDataBackFlowMissionRewardInfo _1 = null)
 	{
 		LBBackFlowOperationalActivityBase backFlowActivityBase = GetBackFlowActivityBase();
-		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase?._0024tce();
+		BackFlowActivityInfo backFlowActivityInfo = backFlowActivityBase?._0024fIe();
 		if (backFlowActivityBase == null || backFlowActivityInfo == null)
 		{
 			return false;
 		}
-		_1 = ((_1 == null) ? GetRewardInfo(backFlowActivityBase._0024dCe()) : _1);
+		_1 = ((_1 == null) ? GetRewardInfo(backFlowActivityBase._0024pIe()) : _1);
 		if (_1 == null)
 		{
 			return false;
@@ -413,17 +413,17 @@ public class OperateBackFlowUtil
 		{
 			return 0;
 		}
-		DateTime dateTime = backFlowActivityBase._0024FCe();
-		DateTime dateTime2 = projectUPlayerContext.GamePlayer._0024Jpd();
-		DateTime dateTime3 = projectUPlayerContext.GamePlayer._0024fDD(dateTime);
-		return (projectUPlayerContext.GamePlayer._0024fDD(dateTime2) - dateTime3).Days + 1;
+		DateTime dateTime = backFlowActivityBase._0024RIe();
+		DateTime dateTime2 = projectUPlayerContext.GamePlayer._0024NTd();
+		DateTime dateTime3 = projectUPlayerContext.GamePlayer._0024DID(dateTime);
+		return (projectUPlayerContext.GamePlayer._0024DID(dateTime2) - dateTime3).Days + 1;
 	}
 
 	public static void SetRedPoint(ConfigDataBackFlowActivity _1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null)
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_BackFlowActivity, _1.ID);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_BackFlowActivity, _1.ID);
 		}
 	}
 
@@ -437,7 +437,7 @@ public class OperateBackFlowUtil
 		{
 			return false;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_BackFlowActivity, _1.ID);
+		bool flag = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_BackFlowActivity, _1.ID);
 		switch (_1.ActivityClientType)
 		{
 		case BackFlowClientType.BackFlowClientType_Sign:
@@ -496,12 +496,12 @@ public class OperateBackFlowUtil
 		}
 		foreach (KeyValuePair<int, ConfigDataBackFlowActivity> item in ConfigDataLoader.Instance.GetAllConfigDataBackFlowActivity())
 		{
-			if (item.Value.BackFlowID == activityInfo._0024ECe().ID && HaveRedPoint(item.Value))
+			if (item.Value.BackFlowID == activityInfo._0024QIe().ID && HaveRedPoint(item.Value))
 			{
 				flag = true;
 				break;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_BACKFLOWACTIVITY, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BACKFLOWACTIVITY, flag ? 1 : 0);
 	}
 }

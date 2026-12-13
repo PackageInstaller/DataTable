@@ -16,56 +16,56 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		m_readOnly = _1;
 	}
 
-	public bool _0024Pce()
+	public bool _0024BIe()
 	{
-		bool flag = _0024pAc();
-		bool flag2 = _0024sce() == 0 && _0024PAc();
+		bool flag = _0024Odc();
+		bool flag2 = _0024eIe() == 0 && _0024pdc();
 		return flag | flag2;
 	}
 
-	public bool _0024qce(int _1, AccumulateSelectCardReceiveRewardType _1, out int _1)
+	public bool _0024cIe(int _1, AccumulateSelectCardReceiveRewardType _1, out int _1)
 	{
 		switch (_1)
 		{
 		case AccumulateSelectCardReceiveRewardType.PhaseReward:
-			return _0024MAc(_1, out _1);
+			return _0024mdc(_1, out _1);
 		case AccumulateSelectCardReceiveRewardType.MilestoneReward:
-			return _0024nAc(_1, out _1);
+			return _0024Mdc(_1, out _1);
 		case AccumulateSelectCardReceiveRewardType.MilestoneNodeReward:
-			return _0024NAc(_1, out _1);
+			return _0024ndc(_1, out _1);
 		default:
 			_1 = 15038;
 			return false;
 		}
 	}
 
-	public List<AccumulateSelectCardPhaseInfo> _0024Qce()
+	public List<AccumulateSelectCardPhaseInfo> _0024CIe()
 	{
 		return m_readOnly.PhaseInfos;
 	}
 
-	public AccumulateSelectCardPhaseInfo _0024rce(int _1)
+	public AccumulateSelectCardPhaseInfo _0024dIe(int _1)
 	{
-		return m_readOnly._0024Ujb(_1);
+		return m_readOnly._0024yjb(_1);
 	}
 
-	public AccumulateSelectCardMilestoneInfo _0024Rce(int _1)
+	public AccumulateSelectCardMilestoneInfo _0024DIe(int _1)
 	{
-		return m_readOnly._0024vjb(_1);
+		return m_readOnly._0024Yjb(_1);
 	}
 
-	public int _0024sce()
+	public int _0024eIe()
 	{
 		int result = 0;
-		if (_0024LCe())
+		if (_0024XIe())
 		{
 			int num = 0;
 			foreach (AccumulateSelectCardPhaseInfo phaseInfo in m_readOnly.PhaseInfos)
 			{
 				num += phaseInfo.ConfigData.Duration;
-				if (!_0024oAc(phaseInfo.PhaseId))
+				if (!_0024Ndc(phaseInfo.PhaseId))
 				{
-					result = ((m_env._0024oDe() < m_env._0024tde().AddDays(num)) ? phaseInfo.PhaseId : 0);
+					result = ((m_env._0024ake() < m_env._0024fJe().AddDays(num)) ? phaseInfo.PhaseId : 0);
 					break;
 				}
 			}
@@ -73,9 +73,9 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return result;
 	}
 
-	public DateTime _0024Sce(int _1)
+	public DateTime _0024EIe(int _1)
 	{
-		DateTime result = m_env._0024tde();
+		DateTime result = m_env._0024fJe();
 		foreach (AccumulateSelectCardPhaseInfo phaseInfo in m_readOnly.PhaseInfos)
 		{
 			if (phaseInfo.ConfigData != null)
@@ -92,14 +92,14 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public void OnEvent(GameEvent _1)
 	{
 		if (m_interestEventIds.Contains(_1.m_eventId) && _1.m_eventId == GameEventIdDefine.SelectCard)
 		{
-			_0024mAc(_1 as EnumableGameEvent);
+			_0024Ldc(_1 as EnumableGameEvent);
 		}
 	}
 
@@ -108,18 +108,18 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return m_interestEventIds.ToList();
 	}
 
-	protected void _0024mAc(EnumableGameEvent _1)
+	protected void _0024Ldc(EnumableGameEvent _1)
 	{
-		int num = _0024sce();
+		int num = _0024eIe();
 		if (num == 0)
 		{
 			return;
 		}
 		int num2 = _1.m_p3;
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024Ujb(num);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024yjb(num);
 		if (accumulateSelectCardPhaseInfo == null || accumulateSelectCardPhaseInfo.ConfigData == null)
 		{
-			DebugUtility._0024Pdb("AccumulateSelectCardPhaseInfo ID:{0} data is null", num);
+			DebugUtility._0024rdb("AccumulateSelectCardPhaseInfo ID:{0} data is null", num);
 			return;
 		}
 		do
@@ -129,11 +129,11 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 			{
 				break;
 			}
-			m_env._0024yde(this, accumulateSelectCardPhaseInfo.PhaseId, num3);
-			m_env._0024Yde(this, accumulateSelectCardPhaseInfo.PhaseId, m_env._0024oDe());
-			if (_0024oAc(accumulateSelectCardPhaseInfo.PhaseId))
+			m_env._0024kJe(this, accumulateSelectCardPhaseInfo.PhaseId, num3);
+			m_env._0024KJe(this, accumulateSelectCardPhaseInfo.PhaseId, m_env._0024ake());
+			if (_0024Ndc(accumulateSelectCardPhaseInfo.PhaseId))
 			{
-				DebugUtility._0024Odb("LBAccumulateSelectCardOperationalActivityBase::OnSelectCard Phase End at {0}", m_env._0024oDe());
+				DebugUtility._0024qdb("LBAccumulateSelectCardOperationalActivityBase::OnSelectCard Phase End at {0}", m_env._0024ake());
 			}
 			num2 -= num3;
 			int nextPhaseId = accumulateSelectCardPhaseInfo.ConfigData.NextPhaseId;
@@ -143,10 +143,10 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 			}
 			if (num2 > 0)
 			{
-				accumulateSelectCardPhaseInfo = _0024rce(nextPhaseId);
+				accumulateSelectCardPhaseInfo = _0024dIe(nextPhaseId);
 				if (accumulateSelectCardPhaseInfo == null || accumulateSelectCardPhaseInfo.ConfigData == null)
 				{
-					DebugUtility._0024Pdb("AccumulateSelectCardPhaseInfo ID:{0} data is null", nextPhaseId);
+					DebugUtility._0024rdb("AccumulateSelectCardPhaseInfo ID:{0} data is null", nextPhaseId);
 					break;
 				}
 			}
@@ -154,9 +154,9 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		while (num2 > 0);
 	}
 
-	protected bool _0024MAc(int _1, out int _1)
+	protected bool _0024mdc(int _1, out int _1)
 	{
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024Ujb(_1);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024yjb(_1);
 		if (accumulateSelectCardPhaseInfo == null || accumulateSelectCardPhaseInfo.ConfigData == null)
 		{
 			_1 = 15036;
@@ -167,7 +167,7 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 			_1 = 15034;
 			return false;
 		}
-		if (!_0024oAc(_1))
+		if (!_0024Ndc(_1))
 		{
 			_1 = 15031;
 			return false;
@@ -184,9 +184,9 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return true;
 	}
 
-	protected bool _0024nAc(int _1, out int _1)
+	protected bool _0024Mdc(int _1, out int _1)
 	{
-		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = m_readOnly._0024vjb(_1);
+		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = m_readOnly._0024Yjb(_1);
 		if (accumulateSelectCardMilestoneInfo == null || accumulateSelectCardMilestoneInfo.ConfigData == null)
 		{
 			_1 = 15037;
@@ -197,7 +197,7 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 			_1 = 15034;
 			return false;
 		}
-		if (!_0024OAc(_1))
+		if (!_0024odc(_1))
 		{
 			_1 = 15031;
 			return false;
@@ -211,15 +211,15 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return true;
 	}
 
-	protected bool _0024NAc(int _1, out int _1)
+	protected bool _0024ndc(int _1, out int _1)
 	{
-		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = m_readOnly._0024vjb(_1);
+		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = m_readOnly._0024Yjb(_1);
 		if (accumulateSelectCardMilestoneInfo == null || accumulateSelectCardMilestoneInfo.ConfigData == null)
 		{
 			_1 = 15037;
 			return false;
 		}
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024Ujb(accumulateSelectCardMilestoneInfo.ConfigData.RelatedPhaseIdGet());
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024yjb(accumulateSelectCardMilestoneInfo.ConfigData.RelatedPhaseIdGet());
 		if (accumulateSelectCardPhaseInfo == null)
 		{
 			_1 = 15036;
@@ -240,9 +240,9 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return false;
 	}
 
-	protected bool _0024oAc(int _1)
+	protected bool _0024Ndc(int _1)
 	{
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024Ujb(_1);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024yjb(_1);
 		if (accumulateSelectCardPhaseInfo == null || accumulateSelectCardPhaseInfo.ConfigData == null)
 		{
 			return false;
@@ -255,14 +255,14 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return false;
 	}
 
-	protected bool _0024OAc(int _1)
+	protected bool _0024odc(int _1)
 	{
-		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = m_readOnly._0024vjb(_1);
+		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = m_readOnly._0024Yjb(_1);
 		if (accumulateSelectCardMilestoneInfo == null || accumulateSelectCardMilestoneInfo.ConfigData == null)
 		{
 			return false;
 		}
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024Ujb(accumulateSelectCardMilestoneInfo.ConfigData.RelatedPhaseIdGet());
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = m_readOnly._0024yjb(accumulateSelectCardMilestoneInfo.ConfigData.RelatedPhaseIdGet());
 		if (accumulateSelectCardPhaseInfo == null)
 		{
 			return false;
@@ -270,7 +270,7 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return accumulateSelectCardPhaseInfo.PhaseSelectCardCount >= accumulateSelectCardMilestoneInfo.ConfigData.MilestoneMaxSelectCardCountGet();
 	}
 
-	protected bool _0024pAc()
+	protected bool _0024Odc()
 	{
 		foreach (AccumulateSelectCardPhaseInfo phaseInfo in m_readOnly.PhaseInfos)
 		{
@@ -282,20 +282,20 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 		return true;
 	}
 
-	protected bool _0024PAc()
+	protected bool _0024pdc()
 	{
 		foreach (AccumulateSelectCardPhaseInfo phaseInfo in m_readOnly.PhaseInfos)
 		{
 			if (phaseInfo.ConfigData == null)
 			{
-				DebugUtility._0024Pdb("ConfigDataAccumulateSelectCardPhaseInfo ID:{0} is null", phaseInfo.PhaseId);
+				DebugUtility._0024rdb("ConfigDataAccumulateSelectCardPhaseInfo ID:{0} is null", phaseInfo.PhaseId);
 				return false;
 			}
 			foreach (AccumulateSelectCardMilestoneInfo milestoneInfo in phaseInfo.MilestoneInfos)
 			{
 				if (milestoneInfo.ConfigData == null)
 				{
-					DebugUtility._0024Pdb("ConfigDataAccumulateSelectCardMilestoneInfo ID:{0} is null", milestoneInfo.MilestoneId);
+					DebugUtility._0024rdb("ConfigDataAccumulateSelectCardMilestoneInfo ID:{0} is null", milestoneInfo.MilestoneId);
 					return false;
 				}
 				int ;
@@ -306,7 +306,7 @@ public class LBAccumulateSelectCardOperationalActivityBase : LBOperationalActivi
 						return false;
 					}
 				}
-				else if (_0024qce(milestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out ))
+				else if (_0024cIe(milestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out ))
 				{
 					return false;
 				}

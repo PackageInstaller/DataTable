@@ -154,9 +154,9 @@ public class MessageBoxUIController : UIControllerBase
 			_1 = _1.Replace("\\n", "\n");
 		}
 		text.text = _1;
-		m_ToggleText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024KGb(StringTableId.StringTableId_DontShowThisLogin));
-		m_yesBtnText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxSure));
-		m_noBtnText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxCancel));
+		m_ToggleText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024nGb(StringTableId.StringTableId_DontShowThisLogin));
+		m_yesBtnText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxSure));
+		m_noBtnText.text = ((!string.IsNullOrEmpty(_1)) ? _1 : ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel));
 		m_Toggle.isOn = false;
 		m_cancelClickable = (_1 == MessageBoxShowingBtn.None) | _1;
 		m_yesBtn.SetActiveSafely((_1 & MessageBoxShowingBtn.Ensure) == MessageBoxShowingBtn.Ensure);

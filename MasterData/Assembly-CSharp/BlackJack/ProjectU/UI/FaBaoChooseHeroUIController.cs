@@ -243,7 +243,7 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 		{
 			if (m_chooseHeros.Count >= m_usedByHeroMaxNum)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoFuMoCantUsedByMoreHero));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoCantUsedByMoreHero));
 				return;
 			}
 			data.isSelect = true;
@@ -313,12 +313,12 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 			m_cacheHeroDatas.AddRange(m_showHeroDatas);
 			m_showHeroDatas.Clear();
 		}
-		foreach (IStaticActor item in playerContext.GamePlayer._0024AhD())
+		foreach (IStaticActor item in playerContext.GamePlayer._0024QmD())
 		{
 			if (item is StaticActor staticActor)
 			{
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(staticActor._0024QeC());
-				if (configDataCharacterInfo != null && IsFilterSelect(staticActor._0024ibC()))
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(staticActor._0024MIC());
+				if (configDataCharacterInfo != null && IsFilterSelect(staticActor._0024eFC()))
 				{
 					HeroUIData orCreateHeroData = GetOrCreateHeroData();
 					orCreateHeroData.sActor = staticActor;

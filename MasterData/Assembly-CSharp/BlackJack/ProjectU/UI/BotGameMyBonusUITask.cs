@@ -58,7 +58,7 @@ public sealed class BotGameMyBonusUITask(string _1) : UITask(typeof(BotGameMyBon
 			return;
 		}
 		m_curIndex = 0;
-		m_entryInfo = GameStaticVar.gamePlayer._0024wfD();
+		m_entryInfo = GameStaticVar.gamePlayer._0024UkD();
 		BotGamePreviewBotNetTask botGamePreviewBotNetTask = new BotGamePreviewBotNetTask();
 		Action<BotGamePreviewBotNetTask> action = (BotGamePreviewBotNetTask botGamePreviewBotNetTask2) =>
 		{

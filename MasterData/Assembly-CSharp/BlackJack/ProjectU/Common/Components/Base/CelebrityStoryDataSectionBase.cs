@@ -6,7 +6,7 @@ public abstract class CelebrityStoryDataSectionBase : DataSection
 {
 	public Dictionary<int, CelebrityStoryEntryInfo> m_entryInfos = new Dictionary<int, CelebrityStoryEntryInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_CelebrityStory;
 	}

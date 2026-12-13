@@ -169,7 +169,7 @@ public class TaiWuUnrealSeaNodeViewData
 			int ;
 			if (GameStaticVar.gamePlayer != null)
 			{
-				return GameStaticVar.gamePlayer._0024yTD(ActivityId, UnrealSeaInfoId, out );
+				return GameStaticVar.gamePlayer._0024PzD(ActivityId, UnrealSeaInfoId, out );
 			}
 			return false;
 		}
@@ -181,7 +181,7 @@ public class TaiWuUnrealSeaNodeViewData
 		{
 			if (GameStaticVar.gamePlayer != null)
 			{
-				return GameStaticVar.gamePlayer._0024xTD(UnrealSeaInfoId);
+				return GameStaticVar.gamePlayer._0024OzD(UnrealSeaInfoId);
 			}
 			return false;
 		}
@@ -301,7 +301,7 @@ public class TaiWuUnrealSeaNodeViewData
 		List<int> levelIdList = LevelIdList;
 		for (int i = 0; i < levelIdList.Count; i++)
 		{
-			if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024WTD(levelIdList.get_Item(i)))
+			if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024ozD(levelIdList.get_Item(i)))
 			{
 				return levelIdList.get_Item(i);
 			}
@@ -330,7 +330,7 @@ public class TaiWuUnrealSeaNodeViewData
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024WTD(levelIdList.get_Item(0));
+		return GameStaticVar.gamePlayer._0024ozD(levelIdList.get_Item(0));
 	}
 
 	public bool TryBuildMovePassGrids(Vector2Int _1, List<Vector2Int> _1)

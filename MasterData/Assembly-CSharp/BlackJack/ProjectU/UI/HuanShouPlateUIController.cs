@@ -208,8 +208,8 @@ public class HuanShouPlateUIController : UIControllerBase
 		}
 		m_centerSlotCtrl.SetToUIStateExtra("OnlyIcon", true);
 		m_numGroup.SetActiveSafely(_1: true);
-		m_numText.text = _1._0024UFe().ToString();
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024tFe());
+		m_numText.text = _1._0024Gme().ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024fme());
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 	}
 
@@ -237,7 +237,7 @@ public class HuanShouPlateUIController : UIControllerBase
 	{
 		m_plateConf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(m_plateInfo.PlateId);
 		long num = ((m_plateInfo.SlotCrystalIdList.Count > 0) ? m_plateInfo.SlotCrystalIdList.get_Item(0) : 0);
-		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024RXD(num);
+		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024Pde(num);
 		ShowCenter(sBSectHuanShouCrystalInstance);
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
@@ -246,7 +246,7 @@ public class HuanShouPlateUIController : UIControllerBase
 			{
 				huanShouPlateItemUIController.SetActiveSafely(_1: true);
 				long num2 = m_plateInfo.SlotCrystalIdList.get_Item(i + 1);
-				SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance2 = GameStaticVar.gamePlayer._0024RXD(num2);
+				SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance2 = GameStaticVar.gamePlayer._0024Pde(num2);
 				huanShouPlateItemUIController.ShowView(sBSectHuanShouCrystalInstance2, i + 1);
 			}
 			else

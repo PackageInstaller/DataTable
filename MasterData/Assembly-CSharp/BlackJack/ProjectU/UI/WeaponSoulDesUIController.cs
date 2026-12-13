@@ -118,7 +118,7 @@ public sealed class WeaponSoulDesUIController : UIControllerBase
 
 	private void UpdateForgeBtnState()
 	{
-		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SoulStarUp, out var _))
+		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SoulStarUp, out var _))
 		{
 			CommonUIStateController component = m_forgeButton.GetComponent<CommonUIStateController>();
 			if (component != null)
@@ -178,7 +178,7 @@ public sealed class WeaponSoulDesUIController : UIControllerBase
 					{
 						UpdateLockState(m_curItemInfo);
 					}
-					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip2));
+					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
 				}
 				else
 				{
@@ -201,7 +201,7 @@ public sealed class WeaponSoulDesUIController : UIControllerBase
 			return;
 		}
 		m_locstate.SetToUIStateExtra(_1.IsLocked ? "Lock" : "Unlock");
-		bool flag = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZCD(_1.InstanceId) > 0;
+		bool flag = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024yHD(_1.InstanceId) > 0;
 		bool flag2 = !_1.IsLocked && !flag;
 		m_refusestate.gameObject.SetActiveSafely(flag2);
 		if (flag2)
@@ -221,7 +221,7 @@ public sealed class WeaponSoulDesUIController : UIControllerBase
 		m_curItemInfo = _1;
 		_ = _1.Config;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 		m_itemLevel.text = _1.Level.ToString();
 		switch (configDataItemInfo.Rarity)
 		{
@@ -264,7 +264,7 @@ public sealed class WeaponSoulDesUIController : UIControllerBase
 		{
 			PropertyItemCtrl propertyItemCtrl2 = m_PropItems.CreateItem();
 			CommonPropertyInfo commonPropertyInfo = _1.AdvanceProperties.get_Item(j);
-			int num = GameStaticVar.gamePlayer._0024ddD(_1, (int)commonPropertyInfo.Id);
+			int num = GameStaticVar.gamePlayer._0024BiD(_1, (int)commonPropertyInfo.Id);
 			KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = allConfigDataSoulLevelInfo.OrderBy((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Key).First((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Value.UnlockCount > j);
 			if (keyValuePair.Value != null)
 			{
@@ -279,7 +279,7 @@ public sealed class WeaponSoulDesUIController : UIControllerBase
 
 	public void ShowSuitProp(WeaponInfo _1, int _1, SoulItemInfo _1 = null)
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ahD(_1.CharacterId)._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024qmD(_1.CharacterId)._0024gMd();
 		SoulItemInfo soulItemInfo = ((_1 != null) ? _1 : array[_1].Value);
 		int _2 = 0;
 		m_suitRoot.SetActiveSafely(_1: false);
@@ -312,12 +312,12 @@ public sealed class WeaponSoulDesUIController : UIControllerBase
 				m_suitActiveText.SetActiveSafely(_1: true);
 				m_suitActiveText.text = "";
 			}
-			SoulUIUtil.ShowSuitText(m_suitItem1State, m_suitText1, ConfigDataUtils._0024kGb(configDataSoulSuitInfo.TweDesStrKey), _2 >= 2);
-			SoulUIUtil.ShowSuitText(m_suitItem2State, m_suitText2, ConfigDataUtils._0024kGb(configDataSoulSuitInfo.ThreeDesStrKey), _2 >= 3);
+			SoulUIUtil.ShowSuitText(m_suitItem1State, m_suitText1, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.TweDesStrKey), _2 >= 2);
+			SoulUIUtil.ShowSuitText(m_suitItem2State, m_suitText2, ConfigDataUtils._0024MGb(configDataSoulSuitInfo.ThreeDesStrKey), _2 >= 3);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DidNotFillIn);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DidNotFillIn);
 			Text suitText = m_suitText1;
 			string text2 = (m_suitText2.text = text + " " + soulSuitProp);
 			suitText.text = text2;

@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCountlessTies
 {
-	List<UTuple<BattleActorChar, BattleActorChar>> _0024HfC();
+	List<UTuple<BattleActorChar, BattleActorChar>> _0024eJC();
 
-	List<BattleGrid> _0024ifC();
+	List<BattleGrid> _0024EJC();
 
-	List<BattleActorChar> _0024IfC(BattleGrid _1);
+	List<BattleActorChar> _0024fJC(BattleGrid _1);
 
-	bool _0024jfC();
+	bool _0024FJC();
 
-	bool _0024JfC();
+	bool _0024gJC();
 
-	List<BattleActorChar> _0024kfC();
+	List<BattleActorChar> _0024GJC();
 }

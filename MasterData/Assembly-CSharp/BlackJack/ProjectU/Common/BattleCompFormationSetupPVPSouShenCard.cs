@@ -7,21 +7,21 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFormationSetupPVPSouShenCard(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, uint _1) : BattleCompFormationSetupSouShenCard(_1, _1, _1), IBattleCompFormationSetupBase, IBattleCompBase, IBattleFormationSetupBase
 {
-	private List<ControllerId> _0024os = new List<ControllerId>();
+	private List<ControllerId> _0024ss = new List<ControllerId>();
 
-	private DateTime _0024Os = DateTime.MinValue;
+	private DateTime _0024Ss = DateTime.MinValue;
 
-	private DateTime _0024ps = DateTime.MinValue;
+	private DateTime _0024ts = DateTime.MinValue;
 
-	private int _0024Ps;
+	private int _0024Ts;
 
-	private bool _0024qs;
+	private bool _0024us;
 
-	private IBattleCompFightBase _0024Qs;
+	private IBattleCompFightBase _0024Us;
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
@@ -29,129 +29,129 @@ public class BattleCompFormationSetupPVPSouShenCard(IBattleCompOwner _1, List<Pl
 		return true;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		_0024os.AddRange(m_controllerId2UserId.Keys);
-		_0024Qs = m_owner._0024RyC();
+		_0024ss.AddRange(m_controllerId2UserId.Keys);
+		_0024Us = m_owner._0024TCd();
 		return true;
 	}
 
-	public override void _0024Gzc(uint _1)
+	public override void _0024CDC(uint _1)
 	{
-		if (m_compBasicCtx._0024izc())
+		if (m_compBasicCtx._0024eDC())
 		{
 			return;
 		}
-		if (_0024qs)
+		if (_0024us)
 		{
-			_0024qs = false;
+			_0024us = false;
 			foreach (PlayerTeamBattleFormationInfo playerInitFormation in m_playerInitFormations)
 			{
 				if (!playerInitFormation.IsRealPlayer)
 				{
-					_0024rnA(playerInitFormation.m_controllerId);
+					_0024VnA(playerInitFormation.m_controllerId);
 				}
 			}
 		}
-		if (_0024Ps > 0)
+		if (_0024Ts > 0)
 		{
-			_0024Ps -= (int)_1;
-			if (_0024Ps <= 0)
+			_0024Ts -= (int)_1;
+			if (_0024Ts <= 0)
 			{
-				switch (_0024os.Count)
+				switch (_0024ss.Count)
 				{
 				case 2:
-					_0024Qs._0024hvC(6026);
+					_0024Us._0024jZC(6026);
 					break;
 				case 1:
 				{
-					ControllerId controllerId = _0024os.get_Item(0);
-					_0024rnA(controllerId);
+					ControllerId controllerId = _0024ss.get_Item(0);
+					_0024VnA(controllerId);
 					break;
 				}
 				}
 			}
 		}
-		if (_0024TSC())
+		if (_0024wxC())
 		{
-			base._0024Gzc(_1);
+			base._0024CDC(_1);
 		}
 	}
 
-	private void _0024rnA(ControllerId _1)
+	private void _0024VnA(ControllerId _1)
 	{
-		_0024MMA(_1);
+		_0024rMA(_1);
 	}
 
-	protected override void _0024oSC(BattleTeamPlayer _1)
+	protected override void _0024QxC(BattleTeamPlayer _1)
 	{
-		_0024fMA(_1);
+		_0024JMA(_1);
 	}
 
-	public new bool _0024tSC(ControllerId _1, long _1, out int _1)
+	public new bool _0024VxC(ControllerId _1, long _1, out int _1)
 	{
 		_1 = 0;
-		int num = _0024os.IndexOf(_1);
+		int num = _0024ss.IndexOf(_1);
 		if (num != -1)
 		{
-			_0024os.RemoveAt(num);
+			_0024ss.RemoveAt(num);
 			if (_1 > 0)
 			{
-				_0024Os = new DateTime(_1);
+				_0024Ss = new DateTime(_1);
 			}
 			else
 			{
-				_0024Os = DateTime.Now;
+				_0024Ss = DateTime.Now;
 			}
 		}
-		if (_0024TSC())
+		if (_0024wxC())
 		{
-			_0024LMA();
+			_0024qMA();
 		}
 		return true;
 	}
 
-	public override bool _0024TSC()
+	public override bool _0024wxC()
 	{
-		return !_0024os.Any();
+		return !_0024ss.Any();
 	}
 
-	public new long _0024XSC()
+	public new long _0024aXC()
 	{
-		if (m_owner is BattleBase && _0024Os != DateTime.MinValue)
+		if (m_owner is BattleBase && _0024Ss != DateTime.MinValue)
 		{
-			return _0024Os.Ticks;
+			return _0024Ss.Ticks;
 		}
 		return DateTime.Now.Ticks;
 	}
 
-	public override DateTime _0024ySC()
+	public override DateTime _0024AXC()
 	{
-		return _0024ps;
+		return _0024ts;
 	}
 
-	public new List<ControllerId> _0024uSC()
+	public new List<ControllerId> _0024WxC()
 	{
-		return _0024os;
+		return _0024ss;
 	}
 
-	public override bool _0024btC(ControllerId _1, List<int> _1, long _1, out int _1)
+	public override bool _0024DXC(ControllerId _1, List<int> _1, long _1, out int _1)
 	{
-		if (!base._0024btC(_1, _1, _1, out _1))
+		if (!base._0024DXC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
 		if (_1 > 0)
 		{
-			_0024ps = new DateTime(_1);
+			_0024ts = new DateTime(_1);
 		}
 		else
 		{
-			_0024ps = DateTime.Now;
+			_0024ts = DateTime.Now;
 		}
 		return true;
 	}

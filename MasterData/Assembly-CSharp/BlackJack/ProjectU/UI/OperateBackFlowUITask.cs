@@ -86,7 +86,7 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		{
 			projectUPlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContex_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
@@ -96,7 +96,7 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		{
 			projectUPlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContex_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnStop();
 	}
 
@@ -144,7 +144,7 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 	{
 		UITaskPipeLineCtx pipeLineCtx = GetPipeLineCtx();
 		ConfigDataBackFlowActivity configDataBackFlowActivity = ((_1 is UIIntentCustom uIIntentCustom) ? uIIntentCustom.GetClassParam<ConfigDataBackFlowActivity>(m_clickActivityInfoKey) : null);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		GameDoPay.PDSDKRequestGoodsEX();
 		OperateBackFlowUtil.CheckActvityValid();
 		if (configDataBackFlowActivity == null)

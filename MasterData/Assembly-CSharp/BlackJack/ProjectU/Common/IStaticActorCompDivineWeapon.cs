@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorCompDivineWeapon : ICommonActorComp, IStaticActorDivineWeapon
 {
-	Dictionary<int, bool> _0024YGd();
+	Dictionary<int, bool> _0024bLd();
 }

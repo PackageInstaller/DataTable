@@ -18,14 +18,14 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024oN(), _0024ON(), _0024pN());
 	}
 
-	public int _0024nGC(int _1)
+	public int _0024JlC(int _1)
 	{
-		m_cachedMaxHp = m_owner._0024dBC();
+		m_cachedMaxHp = m_owner._0024zFC();
 		if (!m_cachedDamageValue.HasValue)
 		{
 			m_cachedDamageValue = _1;
@@ -42,7 +42,7 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 		return (int)(long)fix;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num;
 		if (m_cachedDamageValue.HasValue)
@@ -64,40 +64,40 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 			int num2 = (int)(long)fix;
 			if (m_cachedMaxHp == 0)
 			{
-				m_cachedMaxHp = m_owner._0024dBC();
+				m_cachedMaxHp = m_owner._0024zFC();
 			}
 			if (num2 > m_cachedMaxHp)
 			{
 				num2 = m_cachedMaxHp;
 			}
 			m_cachedMaxHp = 0;
-			ActorBufTriggerHelper._0024CU(m_owner, _0024nFC(), m_srcSkill, num2);
+			ActorBufTriggerHelper._0024cU(m_owner, _0024JkC(), m_srcSkill, num2);
 		}
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024nFC().Count > 0)
+		if (_0024JkC().Count > 0)
 		{
 			return _0024nN() > 0;
 		}
 		return false;
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
 	private int _0024MN()
@@ -107,7 +107,7 @@ public class ActorBufDamageShareByOtherAfterCastSkill : ActorBufTriggerable, IAc
 
 	private int _0024nN()
 	{
-		return ActorBufTriggerHelper._0024EU(m_owner);
+		return ActorBufTriggerHelper._0024eU(m_owner);
 	}
 
 	private int _0024NN()

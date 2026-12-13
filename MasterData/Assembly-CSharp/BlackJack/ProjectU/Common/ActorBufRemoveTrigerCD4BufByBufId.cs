@@ -11,20 +11,20 @@ public class ActorBufRemoveTrigerCD4BufByBufId : ActorBufTriggerable
 	{
 	}
 
-	public override bool _0024UFC()
+	public override bool _0024rkC()
 	{
-		if (!base._0024UFC())
+		if (!base._0024rkC())
 		{
 			return false;
 		}
-		int num = _0024nr();
+		int num = _0024Mr();
 		if (num == 0)
 		{
 			return false;
 		}
-		foreach (ActorBufBase item in m_owner._0024uBC())
+		foreach (ActorBufBase item in m_owner._0024PgC())
 		{
-			if (_0024Nr() != item._0024wK())
+			if (_0024nr() != item._0024wK())
 			{
 				continue;
 			}
@@ -57,9 +57,9 @@ public class ActorBufRemoveTrigerCD4BufByBufId : ActorBufTriggerable
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		foreach (ActorBufBase item in m_owner._0024uBC())
+		foreach (ActorBufBase item in m_owner._0024PgC())
 		{
 			if (Mode == 0)
 			{
@@ -72,20 +72,20 @@ public class ActorBufRemoveTrigerCD4BufByBufId : ActorBufTriggerable
 			{
 				continue;
 			}
-			if (_0024Nr() == item._0024wK())
+			if (_0024nr() == item._0024wK())
 			{
-				item._0024ll(_0024nr());
+				item._0024ll(_0024Mr());
 				break;
 			}
 		}
 	}
 
-	protected int _0024nr()
+	protected int _0024Mr()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024Nr()
+	protected int _0024nr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

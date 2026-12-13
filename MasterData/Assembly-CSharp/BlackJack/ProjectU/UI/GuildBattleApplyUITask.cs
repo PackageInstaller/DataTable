@@ -93,7 +93,7 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024HSd() : null);
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && guild != null)
 		{
 			if (!guild.GetGuildBattleEntityStaticInfo().ApplyInfo.IsApply)
@@ -102,7 +102,7 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 			}
 			else
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleApplyCancelHint), OnCancelApplyConfirm, null);
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleApplyCancelHint), OnCancelApplyConfirm, null);
 			}
 		}
 	}
@@ -119,7 +119,7 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 			return;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024HSd().CanGuildBattleApply(projectUPlayerContext.GamePlayer._0024PeD(), _1, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024mxd().CanGuildBattleApply(projectUPlayerContext.GamePlayer._0024ojD(), _1, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -149,17 +149,17 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 
 	private void OnAutoApplyValueChange(UIControllerBase _1, bool _1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !GuildBattleMainUIUtil.IsInGuild() || _1 == projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityStaticInfo().ApplyInfo.IsAutoApply)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !GuildBattleMainUIUtil.IsInGuild() || _1 == projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().ApplyInfo.IsAutoApply)
 		{
 			return;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024HSd().CanGuildBattleSetAutoApply(projectUPlayerContext.GamePlayer._0024PeD(), _1, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024mxd().CanGuildBattleSetAutoApply(projectUPlayerContext.GamePlayer._0024ojD(), _1, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
 		}
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityStaticInfo();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
 		bool isApply = guildBattleEntityStaticInfo.ApplyInfo.IsApply;
 		GuildBattleApplyAutoReqNetTask guildBattleApplyAutoReqNetTask = new GuildBattleApplyAutoReqNetTask(_1, GuildBattleMainUIUtil.GetSeverSeasonId());
 		guildBattleApplyAutoReqNetTask.EventOnStop += (Task task) =>
@@ -187,7 +187,7 @@ public class GuildBattleApplyUITask(string _1) : UITask(typeof(GuildBattleApplyU
 	{
 		if (GuildBattleMainUIUtil.IsInGuild(_1: false) && GuildBattleMainUIUtil.GetSeverSeasonId() <= 0)
 		{
-			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024HSd() : null)?.GetGuildBattleEntityStaticInfo();
+			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?.GetGuildBattleEntityStaticInfo();
 			if (guildBattleEntityStaticInfo != null && (guildBattleEntityStaticInfo.ApplyInfo.IsApply || guildBattleEntityStaticInfo.ApplyInfo.IsAutoApply))
 			{
 				GuildBattleMainUIUtil.SendGetGuildBattleInfoReq(null);

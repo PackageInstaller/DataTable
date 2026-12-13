@@ -46,7 +46,7 @@ public class CTriditionalStyleType2CharBufExplainItemUIController : UIController
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 			if (configDataCharacterInfo != null)
 			{
-				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CTriditionalStyleCharBufUnlockTip), configDataCharacterInfo.Name));
+				m_unlockText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CTriditionalStyleCharBufUnlockTip), configDataCharacterInfo.Name));
 			}
 			else
 			{

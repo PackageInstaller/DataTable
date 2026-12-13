@@ -37,7 +37,7 @@ public class BFBtnUIController : MonoBehaviour
 	{
 		ActivityInfo = _1;
 		m_redMark.SetActiveSafely(OperateBackFlowUtil.HaveRedPoint(_1));
-		m_titleTxt.text = ((_1 != null) ? ConfigDataUtils._0024kGb(_1.TitleStrKey) : "loc is null");
+		m_titleTxt.text = ((_1 != null) ? ConfigDataUtils._0024MGb(_1.TitleStrKey) : "loc is null");
 		m_titleTxt2.text = m_titleTxt.text;
 	}
 

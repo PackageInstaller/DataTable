@@ -58,13 +58,13 @@ public class BattleFaBaoItemUIController : UIControllerBase
 		gameObject.SetActiveSafely(_1: true);
 		FaBaoActor = _1;
 		EventOnClickCallBack = _1;
-		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024AKd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024Dpd();
 		if (configDataFaBaoInfo != null)
 		{
-			int num = FaBaoActor._0024VjC();
+			int num = FaBaoActor._0024sNC();
 			ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(num);
 			m_levelText.text = ((configDataNumberInfo != null) ? configDataNumberInfo.Complex : num.ToString());
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataFaBaoInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
 			if (configDataFaBaoInfo.ActorSign == ActorSign.ActorSign_None || configDataFaBaoInfo.ActorSign == ActorSign.ActorSign_Unknow)
 			{
 				m_signImage.enabled = false;
@@ -83,7 +83,7 @@ public class BattleFaBaoItemUIController : UIControllerBase
 				}
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataFaBaoInfo.BattleIcon);
-			_1._0024XjC(out var _2, out var _3);
+			_1._0024uNC(out var _2, out var _3);
 			if (_2 != null)
 			{
 				m_skillIconImage.sprite = AssetUtility.GetSprite(_2.Icon);

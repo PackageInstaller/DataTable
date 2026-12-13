@@ -26,7 +26,7 @@ public class InBattleAffixItemUIController : UIControllerBase
 
 	public void Show(int _1, int _1, bool _1, bool _1 = true)
 	{
-		m_valueText.text = BuddhaHelper._0024tmB(_1, _1).ToString();
+		m_valueText.text = BuddhaHelper._0024snB(_1, _1).ToString();
 		string text = (_1 ? "Help" : "Hard");
 		if (!m_stateCtrl.CheckCurrentUIState(text))
 		{
@@ -38,7 +38,7 @@ public class InBattleAffixItemUIController : UIControllerBase
 			if (configDataBuddhaAffixInfo != null)
 			{
 				m_affixId = _1;
-				m_descText.text = ConfigDataUtils._0024kGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
+				m_descText.text = ConfigDataUtils._0024MGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataBuddhaAffixInfo.Icon);
 			}
 		}

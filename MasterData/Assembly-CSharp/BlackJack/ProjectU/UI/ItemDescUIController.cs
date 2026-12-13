@@ -240,7 +240,7 @@ public sealed class ItemDescUIController : UIControllerBase
 		if (num && !configDataItemInfo.DirectUse)
 		{
 			m_countGroup.SetActive(value: true);
-			m_countText.text = projectUPlayerContext.GamePlayer._0024MOd(_1, _1).ToString();
+			m_countText.text = projectUPlayerContext.GamePlayer._0024Qtd(_1, _1).ToString();
 		}
 		else
 		{
@@ -284,7 +284,7 @@ public sealed class ItemDescUIController : UIControllerBase
 			}
 			else
 			{
-				Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemUseSuccess, m_showItemId, m_showItemType);
+				Singleton<EventManager>.Instance._0024wNb(EventID.Bag_ItemUseSuccess, m_showItemId, m_showItemType);
 				gameObject.SetActiveSafely(_1: false);
 			}
 		};

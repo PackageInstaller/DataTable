@@ -49,7 +49,7 @@ public class OPATDiscountPurchaseUIController : OPATPanelBaseUIController
 	public override void UpdateInfo(ILBOperationalActivityBase _1)
 	{
 		base.UpdateInfo(_1);
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024ECe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024QIe();
 		GenerateShelves(configDataOperationalActivityInfo.OperationalActivityParms.Count);
 		UpdateAllGifts(configDataOperationalActivityInfo);
 	}
@@ -78,8 +78,8 @@ public class OPATDiscountPurchaseUIController : OPATPanelBaseUIController
 		{
 			int p = operationalActivityParm.P1;
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p);
-			DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
-			if (!(configDataGiftStoreItemInfo.ShowStartDateTime > dateTime) && !(configDataGiftStoreItemInfo.ShowEndDateTime <= dateTime) && configDataGiftStoreItemInfo.PlayerBuyMinLevel <= GameStaticVar.gamePlayer._0024VdD())
+			DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+			if (!(configDataGiftStoreItemInfo.ShowStartDateTime > dateTime) && !(configDataGiftStoreItemInfo.ShowEndDateTime <= dateTime) && configDataGiftStoreItemInfo.PlayerBuyMinLevel <= GameStaticVar.gamePlayer._0024uiD())
 			{
 				OPATGiftShowUIController oPATGiftShowUIController = m_giftPackagePool.Allocate(out var _2);
 				oPATGiftShowUIController.UpdateView(configDataGiftStoreItemInfo, ActivityInstanceId);
@@ -96,7 +96,7 @@ public class OPATDiscountPurchaseUIController : OPATPanelBaseUIController
 		GiftWareItemData giftWareItemData = new GiftWareItemData
 		{
 			ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1),
-			StoreItem = GameStaticVar.gamePlayer._0024TTD(_1)
+			StoreItem = GameStaticVar.gamePlayer._0024lzD(_1)
 		};
 		if (giftWareItemData.CanBuy)
 		{
@@ -117,8 +117,8 @@ public class OPATDiscountPurchaseUIController : OPATPanelBaseUIController
 		bool result = GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, _1);
 		if (m_onPanelItemClickCb != null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024DTD(ActivityInstanceId);
-			ActivityParam arg = iLBOperationalActivityBase._0024ECe().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId);
+			ActivityParam arg = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
 			m_onPanelItemClickCb(iLBOperationalActivityBase, arg);
 		}
 		return result;
@@ -145,8 +145,8 @@ public class OPATDiscountPurchaseUIController : OPATPanelBaseUIController
 		result = GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, 1, text);
 		if (m_onPanelItemClickCb != null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024DTD(ActivityInstanceId);
-			ActivityParam arg = iLBOperationalActivityBase._0024ECe().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId);
+			ActivityParam arg = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
 			m_onPanelItemClickCb(iLBOperationalActivityBase, arg);
 		}
 		return result;
@@ -155,7 +155,7 @@ public class OPATDiscountPurchaseUIController : OPATPanelBaseUIController
 	private void OnPlayerBoughtGift(string _1)
 	{
 		GameDoPay.CheckOrderReward();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024DTD(ActivityInstanceId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId);
 		UpdateInfo(iLBOperationalActivityBase);
 	}
 }

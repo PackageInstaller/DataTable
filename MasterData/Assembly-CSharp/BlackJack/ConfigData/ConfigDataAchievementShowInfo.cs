@@ -60,7 +60,7 @@ public sealed class ConfigDataAchievementShowInfo : IMessage<ConfigDataAchieveme
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataAchievementShowInfo : IMessage<ConfigDataAchieveme
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAchievementShowInfo()

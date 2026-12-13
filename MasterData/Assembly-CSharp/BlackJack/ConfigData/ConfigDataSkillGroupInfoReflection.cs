@@ -12,7 +12,7 @@ public static class ConfigDataSkillGroupInfoReflection
 
 	static ConfigDataSkillGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch5Db25maWdEYXRhU2tpbGxHcm91cEluZm8ucHJvdG8SFEJsYWNrSmFjay5D\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\n            aW5lLnByb3RvIjgKGENvbmZpZ0RhdGFTa2lsbEdyb3VwSW5mbxIKCgJJRBgC\n            IAEoBRIQCghTa2lsbElkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch5Db25maWdEYXRhU2tpbGxHcm91cEluZm8ucHJvdG8SFEJsYWNrSmFjay5D\r\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\r\n            aW5lLnByb3RvIjgKGENvbmZpZ0RhdGFTa2lsbEdyb3VwSW5mbxIKCgJJRBgC\r\n            IAEoBRIQCghTa2lsbElkcxgDIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

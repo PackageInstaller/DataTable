@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class PlayerBasicInfoDataContainer : PlayerBasicInfoDataContainerBase, IPlayerBasicInfoDataContainer, IPlayerBasicInfoDataContainerBase
 {
-	private PlayerBasicInfoDataSection _0024Eeb;
+	private PlayerBasicInfoDataSection _0024Cgb;
 
-	public override void _0024hMd(PlayerBasicInfoDataSectionBase _1)
+	public override void _0024lrd(PlayerBasicInfoDataSectionBase _1)
 	{
-		base._0024hMd(_1);
-		_0024Eeb = _1 as PlayerBasicInfoDataSection;
+		base._0024lrd(_1);
+		_0024Cgb = _1 as PlayerBasicInfoDataSection;
 	}
 }

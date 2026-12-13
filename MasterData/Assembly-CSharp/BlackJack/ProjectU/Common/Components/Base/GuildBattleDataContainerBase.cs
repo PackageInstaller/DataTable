@@ -6,68 +6,68 @@ public class GuildBattleDataContainerBase : IGuildBattleDataContainerBase
 {
 	protected GuildBattleDataSectionBase m_dsBase;
 
-	public virtual void _0024TTe(GuildBattleDataSectionBase _1)
+	public virtual void _0024NaE(GuildBattleDataSectionBase _1)
 	{
 		m_dsBase = _1;
 	}
 
-	public void _0024nTe(GuildBattleAttackBattleInfo _1)
+	public void _0024haE(GuildBattleAttackBattleInfo _1)
 	{
-		m_dsBase._0024YQc(_1);
+		m_dsBase._0024Tvc(_1);
 	}
 
-	public GuildBattleAttackBattleInfo _0024NTe()
+	public GuildBattleAttackBattleInfo _0024HaE()
 	{
-		return m_dsBase._0024zQc();
+		return m_dsBase._0024uvc();
 	}
 
-	public void _0024oTe()
+	public void _0024iaE()
 	{
-		m_dsBase._0024ZQc();
+		m_dsBase._0024Uvc();
 	}
 
-	public void _0024OTe(GuildBattlePVEBattleInfo _1)
+	public void _0024IaE(GuildBattlePVEBattleInfo _1)
 	{
-		m_dsBase._0024arc(_1);
+		m_dsBase._0024vvc(_1);
 	}
 
-	public GuildBattlePVEBattleInfo _0024pTe()
+	public GuildBattlePVEBattleInfo _0024jaE()
 	{
-		return m_dsBase._0024Arc();
+		return m_dsBase._0024Vvc();
 	}
 
-	public void _0024PTe()
+	public void _0024JaE()
 	{
-		m_dsBase._0024brc();
+		m_dsBase._0024wvc();
 	}
 
-	public void _0024qTe(GuildBattleSetDefFormationInfo _1)
+	public void _0024kaE(GuildBattleSetDefFormationInfo _1)
 	{
-		m_dsBase._0024Brc(_1);
+		m_dsBase._0024Wvc(_1);
 	}
 
-	public GuildBattleSetDefFormationInfo _0024QTe()
+	public GuildBattleSetDefFormationInfo _0024KaE()
 	{
-		return m_dsBase._0024crc();
+		return m_dsBase._0024xvc();
 	}
 
-	public int _0024rTe()
+	public int _0024laE()
 	{
 		return m_dsBase.m_sweepStorageCount;
 	}
 
-	public void _0024RTe(int _1)
+	public void _0024LaE(int _1)
 	{
 		m_dsBase.m_sweepStorageCount += _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public bool _0024sTe(int _1)
+	public bool _0024maE(int _1)
 	{
 		return m_dsBase.m_finishPveLevelInfos.ContainsKey(_1);
 	}
 
-	public IEnumerable<int> _0024STe(int _1)
+	public IEnumerable<int> _0024MaE(int _1)
 	{
 		if (!m_dsBase.m_finishPveLevelInfos.TryGetValue(_1, out var value) || value == null)
 		{
@@ -79,7 +79,7 @@ public class GuildBattleDataContainerBase : IGuildBattleDataContainerBase
 		}
 	}
 
-	public void _0024tTe(int _1, List<int> _1)
+	public void _0024naE(int _1, List<int> _1)
 	{
 		bool flag = false;
 		if (!m_dsBase.m_finishPveLevelInfos.TryGetValue(_1, out var value))
@@ -100,7 +100,7 @@ public class GuildBattleDataContainerBase : IGuildBattleDataContainerBase
 		}
 		if (flag)
 		{
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 }

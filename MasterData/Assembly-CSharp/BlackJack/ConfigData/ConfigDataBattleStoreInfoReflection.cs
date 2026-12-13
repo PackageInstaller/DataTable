@@ -12,7 +12,7 @@ public static class ConfigDataBattleStoreInfoReflection
 
 	static ConfigDataBattleStoreInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch9Db25maWdEYXRhQmF0dGxlU3RvcmVJbmZvLnByb3RvEhRCbGFja0phY2su\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\n            ZmluZS5wcm90byI5ChlDb25maWdEYXRhQmF0dGxlU3RvcmVJbmZvEgoKAklE\n            GAIgASgFEhAKCEl0ZW1MaXN0GAMgAygFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch9Db25maWdEYXRhQmF0dGxlU3RvcmVJbmZvLnByb3RvEhRCbGFja0phY2su\r\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\r\n            ZmluZS5wcm90byI5ChlDb25maWdEYXRhQmF0dGxlU3RvcmVJbmZvEgoKAklE\r\n            GAIgASgFEhAKCEl0ZW1MaXN0GAMgAygFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

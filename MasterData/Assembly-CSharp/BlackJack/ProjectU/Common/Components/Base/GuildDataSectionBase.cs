@@ -4,7 +4,7 @@ public class GuildDataSectionBase : DataSection
 {
 	public PlayerGuildInfo m_guildInfo = new PlayerGuildInfo();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Guild;
 	}

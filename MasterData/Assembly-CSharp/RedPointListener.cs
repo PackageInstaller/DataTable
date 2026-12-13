@@ -38,36 +38,36 @@ public class RedPointListener : Singleton<RedPointListener>
 	{
 		Singleton<TickManager>.Instance.RegisterGlobalTick(OnTick);
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024pJd(OnDelegateMissionSlotUpdate);
-		obj.GamePlayer._0024oJd(OnAddNewUnlockDelegateMission);
-		obj.GamePlayer._0024kJd(OnEventDistrictOpenChange);
-		obj.GamePlayer._0024lJd(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024sod(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024rod(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024nod(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024ood(OnEventDistrictOpenChange);
 		obj.EventOnProcessingDelegateMissionCompleted += OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate += OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnAcceptDelegateMissionAck += OnAcceptDelegateMissionAck;
 		obj.EventOnCancelDelegateMissionAck += OnCancelDelegateMissionAck;
 		obj.EventOnGetCompletedDelegateMissionRewardAck += OnGetCompletedDelegateMissionReward;
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
-		Singleton<EventManager>.Instance._0024nNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_UpdateRedPoint, OnWorldMapUpdateRedPoint);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
+		Singleton<EventManager>.Instance._0024QNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_UpdateRedPoint, OnWorldMapUpdateRedPoint);
 	}
 
 	private void UnregisterListener()
 	{
 		Singleton<TickManager>.Instance.UnregisterGlobalTick(OnTick);
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024PJd(OnDelegateMissionSlotUpdate);
-		obj.GamePlayer._0024OJd(OnAddNewUnlockDelegateMission);
-		obj.GamePlayer._0024KJd(OnEventDistrictOpenChange);
-		obj.GamePlayer._0024LJd(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024Sod(OnDelegateMissionSlotUpdate);
+		obj.GamePlayer._0024Rod(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024Nod(OnEventDistrictOpenChange);
+		obj.GamePlayer._0024Ood(OnEventDistrictOpenChange);
 		obj.EventOnProcessingDelegateMissionCompleted -= OnProcessingDelegateMissionCompleted;
 		obj.EventOnProcessingDelegateMissionEndTimeUpdate -= OnProcessingDelegateMissionEndTimeUpdate;
 		obj.EventOnAcceptDelegateMissionAck -= OnAcceptDelegateMissionAck;
 		obj.EventOnCancelDelegateMissionAck -= OnCancelDelegateMissionAck;
 		obj.EventOnGetCompletedDelegateMissionRewardAck -= OnGetCompletedDelegateMissionReward;
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
-		Singleton<EventManager>.Instance._0024PNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_UpdateRedPoint, OnWorldMapUpdateRedPoint);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.LocalRedPointUpdate, OnLocalRedPointUpdate);
+		Singleton<EventManager>.Instance._0024tNb<GameFunctionType>(EventID.FuncOpenShowEnd, OnFuncOpenShowEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_UpdateRedPoint, OnWorldMapUpdateRedPoint);
 	}
 
 	private void OnTick(float _1)
@@ -143,25 +143,25 @@ public class RedPointListener : Singleton<RedPointListener>
 	private void RefreshDelegateRedPoint()
 	{
 		IGamePlayer gamePlayer = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer;
-		DateTime dateTime = UnnaturalTimeCalculator._0024RMb(GameStaticVar.gamePlayer._0024Jpd());
+		DateTime dateTime = UnnaturalTimeCalculator._0024vMb(GameStaticVar.gamePlayer._0024NTd());
 		GetDelegateLocalSlotYearAndDay(out var , out var _2);
 		bool num =  != dateTime.Year || _2 != dateTime.DayOfYear;
 		int _3 = 0;
-		int num2 = (num ? gamePlayer._0024EKD() : 0);
+		int num2 = (num ? gamePlayer._0024UPD() : 0);
 		int num3 = (num ? 1 : 0);
 		m_tempUlongList.Clear();
-		if (!gamePlayer._0024lpD(GameFunctionType.GameFunctionType_DelegateMission, out _3))
+		if (!gamePlayer._0024bUD(GameFunctionType.GameFunctionType_DelegateMission, out _3))
 		{
 			return;
 		}
-		foreach (ILBProcessingDelegateMissionBase item in gamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item in gamePlayer._0024wPD())
 		{
-			if (item._0024HlD())
+			if (item._0024XqD())
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 1);
 				return;
 			}
-			if (DelegateUIUtility.IsMissionAssist(item._0024ElD()))
+			if (DelegateUIUtility.IsMissionAssist(item._0024UqD()))
 			{
 				num3--;
 			}
@@ -169,37 +169,37 @@ public class RedPointListener : Singleton<RedPointListener>
 			{
 				num2--;
 			}
-			m_tempUlongList.Add(item._0024elD());
+			m_tempUlongList.Add(item._0024uqD());
 		}
-		foreach (WaitCooperateDelegateMissionInfo item2 in gamePlayer._0024PKD())
+		foreach (WaitCooperateDelegateMissionInfo item2 in gamePlayer._0024FqD())
 		{
 			num3--;
 			m_tempUlongList.Add(item2.m_id);
 		}
 		foreach (ConfigDataDelegateMissionInfo value in ConfigDataLoader.Instance.GetAllConfigDataDelegateMissionInfo().Values)
 		{
-			if (!m_tempUlongList.Contains(value.ID) && (!value.IsDisposable || !gamePlayer._0024JKD(value.ID)) && gamePlayer._0024RRD(value.District) && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MountainRiverMission, value.ID, false) && gamePlayer._0024nKD(value.ID, out _3) && gamePlayer._0024KKD(value.ID))
+			if (!m_tempUlongList.Contains(value.ID) && (!value.IsDisposable || !gamePlayer._0024ZPD(value.ID)) && gamePlayer._0024jxD(value.District) && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MountainRiverMission, value.ID, false) && gamePlayer._0024dqD(value.ID, out _3) && gamePlayer._0024AqD(value.ID))
 			{
 				if ((DelegateUIUtility.IsMissionAssist(value) && num3 > 0) || num2 > 0)
 				{
-					Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 1);
+					Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 1);
 					return;
 				}
-				if (gamePlayer._0024lUd(GameFunctionType.GameFunctionType_DelegateMission, (int)value.District, value.ID))
+				if (gamePlayer._0024vzd(GameFunctionType.GameFunctionType_DelegateMission, (int)value.District, value.ID))
 				{
-					Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 1);
+					Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 1);
 					return;
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DELEGATE, 0);
 	}
 
 	private static void GetDelegateLocalSlotYearAndDay(out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex, out var _2))
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex, out var _2))
 		{
 			_1 = _2 / 1000;
 			_1 = _2 % 1000;
@@ -208,10 +208,10 @@ public class RedPointListener : Singleton<RedPointListener>
 
 	public static void SaveDelegateLocalSlotYearAndDay()
 	{
-		DateTime dateTime = UnnaturalTimeCalculator._0024RMb(GameStaticVar.gamePlayer._0024Jpd());
+		DateTime dateTime = UnnaturalTimeCalculator._0024vMb(GameStaticVar.gamePlayer._0024NTd());
 		int year = dateTime.Year;
 		int dayOfYear = dateTime.DayOfYear;
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex, out var ))
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex, out var ))
 		{
 			int num =  / 1000;
 			int num2 =  % 1000;
@@ -221,7 +221,7 @@ public class RedPointListener : Singleton<RedPointListener>
 			}
 		}
 		int num3 = year * 1000 + dayOfYear;
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex, num3);
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_DelegateMission, LocalSlotIndex, num3);
 	}
 }

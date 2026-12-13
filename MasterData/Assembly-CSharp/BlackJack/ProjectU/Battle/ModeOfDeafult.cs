@@ -16,19 +16,19 @@ public class ModeOfDeafult : ModeBase
 		}
 		if (actor != null && actor.IsVisible)
 		{
-			int num = BattleStaticVar.activeTeam._0024JHA();
-			if (actor.TeamId == num && actor._0024rtb() && ControllerUtility.HasControllerPermission(actor))
+			int num = BattleStaticVar.activeTeam._0024GHA();
+			if (actor.TeamId == num && actor._0024Vtb() && ControllerUtility.HasControllerPermission(actor))
 			{
-				if (_1.IsForceActorAction && !actor.BattleActor._0024QEC())
+				if (_1.IsForceActorAction && !actor.BattleActor._0024MjC())
 				{
-					string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectForceMoveActorTip);
+					string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
 					BattleActorInfo highestPriorityForceMoveActorInfo = _1.GetHighestPriorityForceMoveActorInfo();
 					TipWindowUITask.ShowTipWindow(string.Format(format, (highestPriorityForceMoveActorInfo != null) ? highestPriorityForceMoveActorInfo.Name : ""));
 					_1.SetUIState2SelectNormalActor(actor);
 				}
-				else if (_1.IsForceActorAction && actor.BattleActor._0024QEC() && actor.BattleActor._0024KbC()._0024NHA() != null && actor.BattleActor._0024KbC()._0024NHA() != actor.BattleActor)
+				else if (_1.IsForceActorAction && actor.BattleActor._0024MjC() && actor.BattleActor._0024GFC()._0024KHA() != null && actor.BattleActor._0024GFC()._0024KHA() != actor.BattleActor)
 				{
-					string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectForceMoveActorTip);
+					string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
 					BattleActorInfo highestPriorityForceMoveActorInfo2 = _1.GetHighestPriorityForceMoveActorInfo();
 					TipWindowUITask.ShowTipWindow(string.Format(format2, (highestPriorityForceMoveActorInfo2 != null) ? highestPriorityForceMoveActorInfo2.Name : ""));
 					_1.SetUIState2SelectNormalActor(actor);
@@ -38,7 +38,7 @@ public class ModeOfDeafult : ModeBase
 					_1.SetUIState2MoveActor(actor, _1: true, _1: true, 5);
 				}
 			}
-			else if (ControllerUtility.HasControllerPermission(actor) && actor._0024Vtb())
+			else if (ControllerUtility.HasControllerPermission(actor) && actor._0024aTb())
 			{
 				_1.SwitchUIStateBetweenShouShenHandCardAndActorDetail(actor);
 			}

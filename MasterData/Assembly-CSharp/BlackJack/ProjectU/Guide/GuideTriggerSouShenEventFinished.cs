@@ -8,12 +8,12 @@ public class GuideTriggerSouShenEventFinished : GuideTrigger
 {
 	protected override void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.SouShenEventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SouShenEventEnd, OnCampEventEnd);
 	}
 
 	protected override void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.SouShenEventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SouShenEventEnd, OnCampEventEnd);
 	}
 
 	private void OnCampEventEnd()

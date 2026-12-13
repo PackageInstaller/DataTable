@@ -130,7 +130,7 @@ public class PVPLobbyReportPanelUITask(string _1) : UITask(typeof(PVPLobbyReport
 			Debug.LogError("PVPLobbyReportPanelUITask UpdateView m_mainCtrl = null");
 			return;
 		}
-		m_reportList = GameStaticVar.gamePlayer._0024wxD();
+		m_reportList = GameStaticVar.gamePlayer._0024uCe();
 		bool flag = m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine;
 		if (flag)
 		{

@@ -68,7 +68,7 @@ public class DefenseStrategyItemUICtrl : UIControllerBase
 			m_mainUIState.SetToUIStateExtra(IsUnlock ? "Normal" : "Lock");
 			if (!IsUnlock)
 			{
-				m_unlockConditionText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectStrategyUnlockTip), _1.m_unlockLevel);
+				m_unlockConditionText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectStrategyUnlockTip), _1.m_unlockLevel);
 			}
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(StrategyInfo.m_strategyId);
 			m_strategyDesc.text = configDataBattleAssistInfo?.AssistDesc;

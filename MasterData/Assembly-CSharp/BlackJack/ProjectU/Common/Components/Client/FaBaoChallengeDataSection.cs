@@ -10,10 +10,10 @@ public sealed class FaBaoChallengeDataSection : FaBaoChallengeDataSectionBase, I
 	{
 		ClearInitedData();
 		FaBaoChallengeDataSectionNtf faBaoChallengeDataSectionNtf = _1 as FaBaoChallengeDataSectionNtf;
-		_0024jcb((ushort)faBaoChallengeDataSectionNtf.Version, (ushort)faBaoChallengeDataSectionNtf.Version);
+		_0024Kcb((ushort)faBaoChallengeDataSectionNtf.Version, (ushort)faBaoChallengeDataSectionNtf.Version);
 		foreach (ProFaBaoChallengeDifficultyInfo difficultyInfo in faBaoChallengeDataSectionNtf.DifficultyInfos)
 		{
-			DifficultyInfos.Add(PBTransformer._0024kzb(difficultyInfo));
+			DifficultyInfos.Add(PBTransformer._0024Pzb(difficultyInfo));
 		}
 	}
 }

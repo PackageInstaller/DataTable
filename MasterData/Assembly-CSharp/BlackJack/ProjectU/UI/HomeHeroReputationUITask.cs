@@ -82,20 +82,20 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 
 	protected override void UpdateDataCache()
 	{
-		m_staticActors = GameStaticVar.gamePlayer._0024AhD().ToList();
+		m_staticActors = GameStaticVar.gamePlayer._0024QmD().ToList();
 		m_staticActors.Sort(SortChar);
 	}
 
 	private int SortChar(IStaticActor _1, IStaticActor _1)
 	{
-		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
-		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(_1._0024QeC());
-		HomeTravelCharacterInfo characterInfo2 = travelHomeBuilding.GetCharacterInfo(_1._0024QeC());
+		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		HomeTravelCharacterInfo characterInfo = travelHomeBuilding.GetCharacterInfo(_1._0024MIC());
+		HomeTravelCharacterInfo characterInfo2 = travelHomeBuilding.GetCharacterInfo(_1._0024MIC());
 		int count = ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCharacterLevelInfo().Count;
 		int num = characterInfo2.Level - characterInfo.Level;
 		int num2 = characterInfo2.Exp - characterInfo.Exp;
-		int num3 = _1._0024GfC() - _1._0024GfC();
-		int result = _1._0024QeC() - _1._0024QeC();
+		int num3 = _1._0024dJC() - _1._0024dJC();
+		int result = _1._0024MIC() - _1._0024MIC();
 		int num4 = ((characterInfo.Level == count) ? 1 : 0);
 		int num5 = ((characterInfo2.Level == count) ? 1 : 0);
 		int num6 = num4 - num5;
@@ -164,7 +164,7 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 	private void OnOnHeroClick(HomeHeroReputationItemUIController _1)
 	{
 		Pause();
-		HomeDailyUITask.StartTask(m_currIntent, _1.Actor._0024QeC(), m_staticActors);
+		HomeDailyUITask.StartTask(m_currIntent, _1.Actor._0024MIC(), m_staticActors);
 	}
 
 	protected override void UpdateView()
@@ -184,6 +184,6 @@ public sealed class HomeHeroReputationUITask(string _1) : UITask(typeof(HomeHero
 	{
 		Pause();
 		ReturnPrevUITask();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Home_Enter);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Home_Enter);
 	}
 }

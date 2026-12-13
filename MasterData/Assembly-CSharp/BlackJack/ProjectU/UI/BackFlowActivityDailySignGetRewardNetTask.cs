@@ -48,7 +48,7 @@ public class BackFlowActivityDailySignGetRewardNetTask : NetWorkTaskBase
 		LBBackFlowOperationalActivityBase backFlowActivityBase = OperateBackFlowUtil.GetBackFlowActivityBase();
 		if (projectUPlayerContext != null && missionIndex >= 0 && backFlowActivityBase != null)
 		{
-			flag |= projectUPlayerContext.SendBackFlowActivityDailySignReq(backFlowActivityBase._0024DCe(), missionIndex + 1);
+			flag |= projectUPlayerContext.SendBackFlowActivityDailySignReq(backFlowActivityBase._0024PIe(), missionIndex + 1);
 		}
 		return flag;
 	}

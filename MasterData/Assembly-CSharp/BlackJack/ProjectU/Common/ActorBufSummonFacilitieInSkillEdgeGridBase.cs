@@ -9,66 +9,66 @@ public abstract class ActorBufSummonFacilitieInSkillEdgeGridBase(int _1, ConfigD
 {
 	protected Grid2D m_centerGrid = Grid2D.Null;
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorSkillBase actionInitiatorActiveSkill = m_owner._0024OBC().ActionInitiatorActiveSkill;
+		ActorSkillBase actionInitiatorActiveSkill = m_owner._0024kgC().ActionInitiatorActiveSkill;
 		if (actionInitiatorActiveSkill == null)
 		{
 			return;
 		}
-		List<BattleGrid> list = _0024jiC(actionInitiatorActiveSkill._0024cEA(), actionInitiatorActiveSkill._0024aEA());
+		List<BattleGrid> list = _0024FMC(actionInitiatorActiveSkill._0024aEA(), actionInitiatorActiveSkill._0024yeA());
 		if (list.Count == 0)
 		{
 			return;
 		}
-		m_owner._0024bab();
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupStart);
-		bool flag = _0024kiC();
+		m_owner._0024Cab();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
+		bool flag = _0024GMC();
 		Dictionary<PropertiesId, Fix64>  = null;
-		PropertyUtil._0024rf(out , m_owner, _0024KiC());
+		PropertyUtil._0024Rf(out , m_owner, _0024hMC());
 		foreach (BattleGrid item in list)
 		{
-			if (_0024gt() || item._0024jH() == null)
+			if (_0024Ft() || item._0024JH() == null)
 			{
-				Grid2D grid2D = item._0024dH();
-				m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-				if (_0024El()._0024cAd(_0024ft(), 0, 10000, 7, m_owner._0024JbC(), grid2D.m_x, grid2D.m_y, 0, out var _2, out var _, m_owner, flag, ))
+				Grid2D grid2D = item._0024DH();
+				m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+				if (_0024El()._0024efd(_0024Et(), 0, 10000, 7, m_owner._0024FFC(), grid2D.m_x, grid2D.m_y, 0, out var _2, out var _, m_owner, flag, ))
 				{
 					BattleActorFacilitie battleActorFacilitie = _2 as BattleActorFacilitie;
-					battleActorFacilitie._0024rBA(m_owner);
-					m_owner._0024Kab(m_owner, battleActorFacilitie, 0, 0, _0024JiC(item));
+					battleActorFacilitie._0024OBA(m_owner);
+					m_owner._0024mab(m_owner, battleActorFacilitie, 0, 0, _0024gMC(item));
 				}
-				m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+				m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
 			}
 		}
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-		m_owner._0024bab();
-		_0024El()._0024JAd();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+		m_owner._0024Cab();
+		_0024El()._0024Lfd();
 	}
 
-	protected abstract List<BattleGrid> _0024jiC(List<BattleGrid> _1, BattleGrid _1);
+	protected abstract List<BattleGrid> _0024FMC(List<BattleGrid> _1, BattleGrid _1);
 
-	protected virtual Grid2D _0024JiC(BattleGrid _1)
+	protected virtual Grid2D _0024gMC(BattleGrid _1)
 	{
-		if (_0024Ft() && Grid2D._0024afb(m_centerGrid, Grid2D.Null))
+		if (_0024ft() && Grid2D._0024Bfb(m_centerGrid, Grid2D.Null))
 		{
 			return m_centerGrid;
 		}
-		return m_owner._0024pbC();
+		return m_owner._0024lFC();
 	}
 
-	protected int _0024ft()
+	protected int _0024Et()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected bool _0024Ft()
+	protected bool _0024ft()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -77,7 +77,7 @@ public abstract class ActorBufSummonFacilitieInSkillEdgeGridBase(int _1, ConfigD
 		return false;
 	}
 
-	protected bool _0024gt()
+	protected bool _0024Ft()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{
@@ -86,12 +86,12 @@ public abstract class ActorBufSummonFacilitieInSkillEdgeGridBase(int _1, ConfigD
 		return false;
 	}
 
-	protected virtual bool _0024kiC()
+	protected virtual bool _0024GMC()
 	{
 		return false;
 	}
 
-	protected virtual int _0024KiC()
+	protected virtual int _0024hMC()
 	{
 		return 0;
 	}

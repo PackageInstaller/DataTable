@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class MissionHelper
 {
-	public static bool _0024njb(MissionType _1)
+	public static bool _0024Qjb(MissionType _1)
 	{
 		if (_1 != MissionType.MissionType_DailyMission && _1 != MissionType.MissionType_Camp && _1 != MissionType.MissionType_StrangeMazeDaily && _1 != MissionType.MissionType_MoziDaily && _1 != MissionType.MissionType_BuddhaDaily && _1 != MissionType.MissionType_BattlePassDaily && _1 != MissionType.MissionType_CliqueChallengeDaily && _1 != MissionType.MissionType_ActivityDaily && _1 != MissionType.MissionType_FishDaily && _1 != MissionType.MissionType_HiddenDaily)
 		{
@@ -14,12 +14,12 @@ public static class MissionHelper
 		return true;
 	}
 
-	public static bool _0024Njb(MissionType _1)
+	public static bool _0024rjb(MissionType _1)
 	{
 		return _1 == MissionType.MissionType_TearlessGateWeekly;
 	}
 
-	public static bool _0024ojb(MissionType _1)
+	public static bool _0024Rjb(MissionType _1)
 	{
 		if (_1 != MissionType.MissionType_Achievements)
 		{
@@ -28,7 +28,7 @@ public static class MissionHelper
 		return true;
 	}
 
-	public static bool _0024Ojb(MissionType _1)
+	public static bool _0024sjb(MissionType _1)
 	{
 		if (_1 != MissionType.MissionType_ArenaChallenge)
 		{
@@ -37,7 +37,7 @@ public static class MissionHelper
 		return true;
 	}
 
-	public static bool _0024pjb(MissionType _1)
+	public static bool _0024Sjb(MissionType _1)
 	{
 		if (_1 != MissionType.MissionType_Hide && _1 != MissionType.MissionType_CliqueManual && _1 != MissionType.MissionType_TearlessGateFaBao)
 		{
@@ -46,11 +46,11 @@ public static class MissionHelper
 		return true;
 	}
 
-	public static int _0024Pjb(this ConfigDataMissionInfo _1, int _1)
+	public static int _0024tjb(this ConfigDataMissionInfo _1, int _1)
 	{
 		if (_1 >= _1.CompleteCondList.Count || _1 < 0)
 		{
-			DebugUtility._0024Pdb("GetCompleteCondMaxProgress condIndex overflow, id={0} condIndex={1}", _1.ID, _1);
+			DebugUtility._0024rdb("GetCompleteCondMaxProgress condIndex overflow, id={0} condIndex={1}", _1.ID, _1);
 			return int.MaxValue;
 		}
 		MissionCompleteCondInfo missionCompleteCondInfo = _1.CompleteCondList.get_Item(_1);
@@ -506,7 +506,7 @@ public static class MissionHelper
 		case MissionCompleteCondType.MissionCompleteCondType_SimulationGameShowTunes:
 			return missionCompleteCondInfo.P1;
 		default:
-			DebugUtility._0024Pdb("GetCompleteCondMaxProgress Not Set, type={0}", missionCompleteCondInfo.CondType);
+			DebugUtility._0024rdb("GetCompleteCondMaxProgress Not Set, type={0}", missionCompleteCondInfo.CondType);
 			break;
 		case MissionCompleteCondType.MissionCompleteCondType_SeasonAccArenaWinTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_SeasonAccArenaTimes:
@@ -515,7 +515,7 @@ public static class MissionHelper
 		return int.MaxValue;
 	}
 
-	public static bool _0024qjb(this ConfigDataMissionInfo _1)
+	public static bool _0024Tjb(this ConfigDataMissionInfo _1)
 	{
 		return _1.IsGlobalMission();
 	}

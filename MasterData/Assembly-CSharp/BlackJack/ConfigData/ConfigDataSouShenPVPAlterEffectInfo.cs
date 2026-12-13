@@ -168,7 +168,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -183,7 +183,7 @@ public sealed class ConfigDataSouShenPVPAlterEffectInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	public static List<ConfigDataSouShenPVPAlterEffectInfo> GetAlterEffectOfGroupId(int _1)
 	{

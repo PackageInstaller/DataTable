@@ -139,7 +139,7 @@ public class XiYouRoundResultUICtrl : UIControllerBase
 		}
 		m_difficultyConditionText.text = empty;
 		SouShenCardGroupInfo cardGroupInfo = _1.CardGroupInfo;
-		int num = cardGroupInfo._0024nLb();
+		int num = cardGroupInfo._0024QLb();
 		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(num);
 		m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(configDataSouShenMonsterRefinerInfo.GetCharacterId(), _1: false);
 		m_skillImage.sprite = AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon);
@@ -182,7 +182,7 @@ public class XiYouRoundResultUICtrl : UIControllerBase
 		{
 			int num4 = 26;
 			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo(num4);
-			long num5 = GameStaticVar.gamePlayer._0024WkD(StatisticalDataType.CurrencyGot, num4);
+			long num5 = GameStaticVar.gamePlayer._0024MPD(StatisticalDataType.CurrencyGot, num4);
 			num3 = (int)Math.Min(val2: configDataXiyouGameInfo.CompleteFacultyPoint.get_Item(_1.Level - 1), val1: configDataCurrencyInfo.AccumulateGotMax - num5);
 			num3 = Math.Max(num3, 0);
 		}

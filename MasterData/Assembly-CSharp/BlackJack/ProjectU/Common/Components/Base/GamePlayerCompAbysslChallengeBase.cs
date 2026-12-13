@@ -29,7 +29,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 
 	protected IOperateLog m_operateLog;
 
-	private IEnumerable<BattleType> _0024LAD()
+	private IEnumerable<BattleType> _0024kFD()
 	{
 		return new List<BattleType>
 		{
@@ -38,84 +38,84 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		};
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024nFd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LAD
-		return this._0024LAD();
+		//ILSpy generated this explicit interface implementation from .override directive in $kFD
+		return this._0024kFD();
 	}
 
-	private bool _0024mAD(BattleType _1, out int _1)
+	private bool _0024KFD(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mAD
-		return this._0024mAD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $KFD
+		return this._0024KFD(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024MAD(BattleType _1)
+	private IEnumerable<int> _0024lFD(BattleType _1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MAD
-		return this._0024MAD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $lFD
+		return this._0024lFD(_1);
 	}
 
-	private BattleBase _0024nAD(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024LFD(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nAD
-		return this._0024nAD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $LFD
+		return this._0024LFD(_1, _1);
 	}
 
-	private void _0024NAD(BattleType _1)
+	private void _0024mFD(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NAD
-		this._0024NAD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $mFD
+		this._0024mFD(_1);
 	}
 
-	private void _0024oAD(BattleType _1, out int _1)
+	private void _0024MFD(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $oAD
-		this._0024oAD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $MFD
+		this._0024MFD(_1, out _1);
 	}
 
-	private BattleCamp _0024OAD(BattleType _1)
+	private BattleCamp _0024nFD(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $OAD
-		return this._0024OAD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $nFD
+		return this._0024nFD(_1);
 	}
 
-	private bool _0024pAD(BattleType _1)
+	private bool _0024NFD(BattleType _1)
 	{
 		if (_1 == BattleType.BattleType_AbysslChallengeNewHard)
 		{
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
-			bool flag = _0024PJB();
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
+			bool flag = _0024OKB();
 			if ((abyssChallengeRoundInfo == null) | flag)
 			{
 				return false;
@@ -125,22 +125,22 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pAD
-		return this._0024pAD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $NFD
+		return this._0024NFD(_1);
 	}
 
-	private bool _0024PAD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024oFD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		if (_1 == BattleType.BattleType_AbysslChallengeNewHard)
 		{
 			_1 = 0;
-			if (_0024PJB())
+			if (_0024OKB())
 			{
 				return true;
 			}
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 			if (abyssChallengeRoundInfo == null)
 			{
 				_1 = 15104;
@@ -150,7 +150,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			{
 				if (charId > 0)
 				{
-					IStaticActor staticActor = _0024SJB(charId);
+					IStaticActor staticActor = _0024RKB(charId);
 					if (staticActor == null)
 					{
 						_1 = 15105;
@@ -163,7 +163,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 						return false;
 					}
 					PlayerTeamBattleFormationInfo.Item item = _1.get_Item(num);
-					if (!staticActor._0024oGD().Equals(item.m_charIntanceInfo))
+					if (!staticActor._0024MLD().Equals(item.m_charIntanceInfo))
 					{
 						_1 = 15105;
 						return false;
@@ -175,55 +175,55 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $PAD
-		return this._0024PAD(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $oFD
+		return this._0024oFD(_1, _1, out _1);
 	}
 
-	public bool _0024uEd(BattleType _1)
+	public bool _0024wjd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024qAD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024OFD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qAD
-		this._0024qAD(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $OFD
+		this._0024OFD(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024QAD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024pFD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $QAD
-		this._0024QAD(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $pFD
+		this._0024pFD(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024rAD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024PFD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 		if (_1 != BattleType.BattleType_AbysslChallengeNewHard)
 		{
 			return;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return;
 		}
-		ConfigDataAbysslChallengeBattlePosEffectInfo configDataAbysslChallengeBattlePosEffectInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePosEffectInfo(abyssChallengeRoundInfo._0024Zdb().SecondHalfPosEffectId);
-		if (configDataAbysslChallengeBattlePosEffectInfo == null || _0024PJB())
+		ConfigDataAbysslChallengeBattlePosEffectInfo configDataAbysslChallengeBattlePosEffectInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePosEffectInfo(abyssChallengeRoundInfo._0024bDb().SecondHalfPosEffectId);
+		if (configDataAbysslChallengeBattlePosEffectInfo == null || _0024OKB())
 		{
 			return;
 		}
@@ -231,15 +231,15 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		{
 			AbyssChallengePosEffectInfo abyssChallengePosEffectInfo = abyssChallengeRoundInfo.SecondPosEffects.get_Item(i);
 			int num = abyssChallengeRoundInfo.SecondFormationCharIds.get_Item(i);
-			IStaticActor staticActor = _0024SJB(num);
+			IStaticActor staticActor = _0024RKB(num);
 			if (staticActor != null)
 			{
 				int num2 = 0;
-				if (abyssChallengePosEffectInfo.Sign == staticActor._0024gbC())
+				if (abyssChallengePosEffectInfo.Sign == staticActor._0024cFC())
 				{
 					num2++;
 				}
-				if (abyssChallengePosEffectInfo.Career == staticActor._0024ibC())
+				if (abyssChallengePosEffectInfo.Career == staticActor._0024eFC())
 				{
 					num2++;
 				}
@@ -267,34 +267,34 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rAD
-		this._0024rAD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $PFD
+		this._0024PFD(_1, _1, ref _1, ref _1);
 	}
 
-	private void _0024RAD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024qFD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
 		switch (_1)
 		{
 		case BattleType.BattleType_AbysslChallenge:
 		{
-			int num = m_compBattleBase._0024Gfd(0);
-			IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<IAbysslChallengeLevelBase>(num);
+			int num = m_compBattleBase._0024IJd(0);
+			IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<IAbysslChallengeLevelBase>(num);
 			if (abysslChallengeLevelBase != null)
 			{
-				_0024kJB(abysslChallengeLevelBase._0024sEE(), _1, _1);
+				_0024jKB(abysslChallengeLevelBase._0024ImE(), _1, _1);
 			}
 			break;
 		}
 		case BattleType.BattleType_AbysslChallengeNewHard:
 		{
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 			if (abyssChallengeRoundInfo == null)
 			{
 				break;
 			}
-			if (_0024PJB())
+			if (_0024OKB())
 			{
 				foreach (int firstRandomEffectId in abyssChallengeRoundInfo.FirstRandomEffectIds)
 				{
@@ -306,7 +306,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 				break;
 			}
 			{
-				foreach (int item in _0024HbD())
+				foreach (int item in _0024ggD())
 				{
 					if (!_1.Contains(item) && item > 0)
 					{
@@ -319,13 +319,13 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $RAD
-		this._0024RAD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $qFD
+		this._0024qFD(_1, _1, ref _1, ref _1);
 	}
 
-	private void _0024kJB(IEnumerable<int> _1, List<int> _1, List<int> _1)
+	private void _0024jKB(IEnumerable<int> _1, List<int> _1, List<int> _1)
 	{
 		foreach (int item in _1)
 		{
@@ -349,33 +349,33 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		}
 	}
 
-	private IEnumerable<int> _0024sAD(BattleType _1)
+	private IEnumerable<int> _0024QFD(BattleType _1)
 	{
 		if (_1 == BattleType.BattleType_AbysslChallenge)
 		{
-			int[] array = m_compBattleBase._0024hfd();
+			int[] array = m_compBattleBase._0024jJd();
 			if (array.Length < 1)
 			{
 				return EnumerableEmptyRefs.EmptyInts;
 			}
 			int num = array[0];
-			IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<IAbysslChallengeLevelBase>(num);
+			IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<IAbysslChallengeLevelBase>(num);
 			if (abysslChallengeLevelBase == null)
 			{
 				return EnumerableEmptyRefs.EmptyInts;
 			}
-			return _0024KJB(abysslChallengeLevelBase._0024sEE());
+			return _0024JKB(abysslChallengeLevelBase._0024ImE());
 		}
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sAD
-		return this._0024sAD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $QFD
+		return this._0024QFD(_1);
 	}
 
-	private IEnumerable<int> _0024KJB(IEnumerable<int> _1)
+	private IEnumerable<int> _0024JKB(IEnumerable<int> _1)
 	{
 		List<int> _2 = null;
 		foreach (int item in _1)
@@ -383,7 +383,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(item);
 			if (configDataAffixInfo.Type == AffixType.AffixType_EventTrigger)
 			{
-				LogicTools._0024MGb(ref _2);
+				LogicTools._0024pGb(ref _2);
 				_2.AddRange(configDataAffixInfo.ParamList);
 			}
 		}
@@ -404,17 +404,17 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return "AbysslChallenge";
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 		if (m_compBasicCtxBase != null)
 		{
 			m_compBasicCtxBase.EventOnDailyRefresh -= () =>
 			{
-				if (m_compFuncOpenBase._0024LpD(GameFunctionType.GameFunctionType_AbysslChallenge))
+				if (m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_AbysslChallenge))
 				{
-					int num = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepAddNum + m_compResourceBase._0024JuD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes);
-					_0024vAD(num);
+					int num = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepAddNum + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes);
+					_0024TFD(num);
 				}
 			};
 		}
@@ -425,7 +425,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 				if (gameFunctionType == GameFunctionType.GameFunctionType_AbysslChallenge)
 				{
 					int sweepInitialNum = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepInitialNum;
-					_0024vAD(sweepInitialNum);
+					_0024TFD(sweepInitialNum);
 				}
 			};
 		}
@@ -437,10 +437,10 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		{
 			if (!flag)
 			{
-				int num = m_compResourceBase._0024AEe(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes, num2);
+				int num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes, num2);
 				if (num != 0)
 				{
-					_0024vAD(num, _1: true);
+					_0024TFD(num, _1: true);
 				}
 			}
 		};
@@ -452,22 +452,22 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024WLd();
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compEquipSeparatorBase = _0024kPB()._0024ikD<IGamePlayerCompEquipSeparatorBase>("EquipSeparator");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
-		m_compResourceBase = _0024kPB()._0024ikD<IGamePlayerCompResourceBase>("Resource");
+		m_dcBase = _0024fQB()._0024Zqd();
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compEquipSeparatorBase = _0024fQB()._0024ypD<IGamePlayerCompEquipSeparatorBase>("EquipSeparator");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_compResourceBase = _0024fQB()._0024ypD<IGamePlayerCompResourceBase>("Resource");
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			if (m_compFuncOpenBase._0024LpD(GameFunctionType.GameFunctionType_AbysslChallenge))
+			if (m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_AbysslChallenge))
 			{
-				int num = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepAddNum + m_compResourceBase._0024JuD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes);
-				_0024vAD(num);
+				int num = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepAddNum + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes);
+				_0024TFD(num);
 			}
 		};
 		m_compFuncOpenBase.EventGameFuncOpen += (GameFunctionType gameFunctionType) =>
@@ -475,86 +475,86 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			if (gameFunctionType == GameFunctionType.GameFunctionType_AbysslChallenge)
 			{
 				int sweepInitialNum = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepInitialNum;
-				_0024vAD(sweepInitialNum);
+				_0024TFD(sweepInitialNum);
 			}
 		};
 		m_compResourceBase.MonthCardValidEvent += (int num2, bool flag) =>
 		{
 			if (!flag)
 			{
-				int num = m_compResourceBase._0024AEe(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes, num2);
+				int num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes, num2);
 				if (num != 0)
 				{
-					_0024vAD(num, _1: true);
+					_0024TFD(num, _1: true);
 				}
 			}
 		};
-		_0024lJB((AbysslChallengeLevelBase abysslChallengeLevelBase) =>
+		_0024kKB((AbysslChallengeLevelBase abysslChallengeLevelBase) =>
 		{
-			abysslChallengeLevelBase._0024VPc(this);
+			abysslChallengeLevelBase._0024Quc(this);
 		});
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024gFd(this);
+		m_compBattleBase._0024Ikd(this);
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
-		_0024LJB();
+		base._0024DUd(_1);
+		_0024KKB();
 	}
 
-	public bool _0024SAD()
+	public bool _0024rFD()
 	{
 		return ConfigDataAbysslChallengeInfo.Default.IsNewHard();
 	}
 
-	public T _0024tAD<T>(int _1) where T : IAbysslChallengeLevelBase
+	public T _0024RFD<T>(int _1) where T : IAbysslChallengeLevelBase
 	{
-		return m_dcBase._0024tle<T>(_1);
+		return m_dcBase._0024nRe<T>(_1);
 	}
 
-	public IEnumerable<T> _0024TAD<T>() where T : IAbysslChallengeLevelBase
+	public IEnumerable<T> _0024sFD<T>() where T : IAbysslChallengeLevelBase
 	{
-		return m_dcBase._0024Tle<T>();
+		return m_dcBase._0024NRe<T>();
 	}
 
-	public int _0024uAD()
+	public int _0024SFD()
 	{
-		return ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepLimitNum + m_compResourceBase._0024JuD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepMaxTimes);
+		return ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepLimitNum + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepMaxTimes);
 	}
 
-	public int _0024UAD()
+	public int _0024tFD()
 	{
-		return m_dcBase._0024ule();
+		return m_dcBase._0024oRe();
 	}
 
-	public void _0024vAD(int _1, bool _1 = false)
+	public void _0024TFD(int _1, bool _1 = false)
 	{
-		int num = _0024UAD();
+		int num = _0024tFD();
 		if (_1 > 0)
 		{
-			int num2 = _0024uAD();
+			int num2 = _0024SFD();
 			if (!_1 && _1 + num > num2)
 			{
-				_0024lPB("AddSweepAvailableCount ExceedLimit, limitCount={0} addValue={1} old={2}", num2, _1, num);
+				_0024gQB("AddSweepAvailableCount ExceedLimit, limitCount={0} addValue={1} old={2}", num2, _1, num);
 				_1 = num2 - num;
 				if (_1 <= 0)
 				{
@@ -563,35 +563,35 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			}
 		}
 		int num3 = _1 + num;
-		m_dcBase._0024Ule(num3);
-		_0024lPB("AddSweepAvailableCount, old={0} addValue={1} new={2} canExceedLimit={3}", num, _1, num3, _1);
+		m_dcBase._0024ORe(num3);
+		_0024gQB("AddSweepAvailableCount, old={0} addValue={1} new={2} canExceedLimit={3}", num, _1, num3, _1);
 	}
 
-	public bool _0024VAD(int _1, int _1, out int _1)
+	public bool _0024uFD(int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		AbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<AbysslChallengeLevelBase>(_1);
+		AbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<AbysslChallengeLevelBase>(_1);
 		if (abysslChallengeLevelBase == null || _1 < 0)
 		{
 			_1 = 4002;
 			return false;
 		}
-		abysslChallengeLevelBase._0024xPc(_1);
+		abysslChallengeLevelBase._0024suc(_1);
 		return true;
 	}
 
-	public void _0024wAD()
+	public void _0024UFD()
 	{
-		_0024lJB((AbysslChallengeLevelBase abysslChallengeLevelBase) =>
+		_0024kKB((AbysslChallengeLevelBase abysslChallengeLevelBase) =>
 		{
-			abysslChallengeLevelBase._0024IEE();
+			abysslChallengeLevelBase._0024zLE();
 		});
 	}
 
-	public bool _0024WAD(List<int> _1, out int _1)
+	public bool _0024vFD(List<int> _1, out int _1)
 	{
 		_1 = 0;
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo == null)
 		{
 			_1 = 15104;
@@ -611,20 +611,20 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 				list.Add(item);
 			}
 		}
-		m_dcBase._0024Xle(list);
+		m_dcBase._0024RRe(list);
 		return true;
 	}
 
-	public bool _0024xAD(int _1, out int _1)
+	public bool _0024VFD(int _1, out int _1)
 	{
 		_1 = 0;
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo == null)
 		{
 			_1 = 15104;
 			return false;
 		}
-		if (_1 > m_dcBase._0024Zle())
+		if (_1 > m_dcBase._0024TRe())
 		{
 			List<CharSimpleInfo> list = new List<CharSimpleInfo>();
 			List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = new List<PlayerTeamBattleFormationInfo.ReInforceItem>();
@@ -633,28 +633,28 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 				list.AddRange(abyssChallengeRoundInfo.SecondCompetedInfo.CharSimpleInfos);
 				list2.AddRange(abyssChallengeRoundInfo.SecondCompetedInfo.ReInforceSkills);
 			}
-			m_dcBase._0024aLe(_1, list, list2);
-			_0024GbD();
+			m_dcBase._0024uRe(_1, list, list2);
+			_0024fgD();
 			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.AbysslChallengeNewTopDamage, abyssChallengeRoundInfo.Round, _1, abyssChallengeRoundInfo.RankTypeP1);
-			m_compEventPipeBase._0024AnD(gameEventDefault);
+			m_compEventPipeBase._0024QsD(gameEventDefault);
 		}
-		int num = _0024hbD(_1);
-		m_dcBase._0024bLe(num, _1: false);
+		int num = _0024FgD(_1);
+		m_dcBase._0024vRe(num, _1: false);
 		return true;
 	}
 
-	public void _0024XAD(AbysslChallengeOpenLevelInfo _1)
+	public void _0024wFD(AbysslChallengeOpenLevelInfo _1)
 	{
-		_0024lJB((AbysslChallengeLevelBase abysslChallengeLevelBase) =>
+		_0024kKB((AbysslChallengeLevelBase abysslChallengeLevelBase) =>
 		{
-			abysslChallengeLevelBase._0024XPc(_1);
+			abysslChallengeLevelBase._0024Suc(_1);
 		});
 	}
 
-	public bool _0024yAD(int _1, out int _1)
+	public bool _0024WFD(int _1, out int _1)
 	{
 		_1 = 0;
-		if (_0024UAD() + _1 > _0024uAD())
+		if (_0024tFD() + _1 > _0024SFD())
 		{
 			_1 = 12304;
 			return false;
@@ -662,7 +662,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	public bool _0024YAD(int _1, out int _1)
+	public bool _0024xFD(int _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(_1);
@@ -671,27 +671,27 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			_1 = -33;
 			return false;
 		}
-		if (_0024SAD() && configDataAbysslChallengeLevelInfo.ChallengeType == AbysslChallengeType.AbysslChallengeType_Hard)
+		if (_0024rFD() && configDataAbysslChallengeLevelInfo.ChallengeType == AbysslChallengeType.AbysslChallengeType_Hard)
 		{
 			_1 = -33;
 			return false;
 		}
-		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<IAbysslChallengeLevelBase>(_1);
+		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<IAbysslChallengeLevelBase>(_1);
 		if (abysslChallengeLevelBase == null)
 		{
 			_1 = -33;
 			return false;
 		}
-		if (!abysslChallengeLevelBase._0024tEE())
+		if (!abysslChallengeLevelBase._0024JmE())
 		{
 			_1 = 12300;
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(configDataAbysslChallengeLevelInfo.Conditions, out _1))
+		if (!m_compConditionBase._0024aPD(configDataAbysslChallengeLevelInfo.Conditions, out _1))
 		{
 			return false;
 		}
-		if (configDataAbysslChallengeLevelInfo.Energy > 0 && !m_compBasicCtxBase._0024bDD(configDataAbysslChallengeLevelInfo.Energy))
+		if (configDataAbysslChallengeLevelInfo.Energy > 0 && !m_compBasicCtxBase._0024ZiD(configDataAbysslChallengeLevelInfo.Energy))
 		{
 			_1 = 2005;
 			return false;
@@ -699,66 +699,66 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	public void _0024zAD(int _1)
+	public void _0024XFD(int _1)
 	{
-		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<IAbysslChallengeLevelBase>(_1);
-		m_compBattleBase._0024Hfd(BattleType.BattleType_AbysslChallenge, _1, abysslChallengeLevelBase._0024rEE().BattleSceneId);
+		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<IAbysslChallengeLevelBase>(_1);
+		m_compBattleBase._0024JJd(BattleType.BattleType_AbysslChallenge, _1, abysslChallengeLevelBase._0024HmE().BattleSceneId);
 		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_AbysslChallenge, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	public void _0024ZAD(int _1, BattleRecord _1, BattleResultStatInfo _1)
+	public void _0024yFD(int _1, BattleRecord _1, BattleResultStatInfo _1)
 	{
-		bool flag = _1._0024Zeb(m_compBasicCtxBase._0024PeD());
-		int num = _1._0024mEb(m_compBasicCtxBase._0024PeD());
-		AbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<AbysslChallengeLevelBase>(_1);
-		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = abysslChallengeLevelBase._0024rEE();
-		BattleStatisticsInfo battleStatisticsInfo = _1._0024lEb();
+		bool flag = _1._0024bEb(m_compBasicCtxBase._0024ojD());
+		int num = _1._0024NEb(m_compBasicCtxBase._0024ojD());
+		AbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<AbysslChallengeLevelBase>(_1);
+		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = abysslChallengeLevelBase._0024HmE();
+		BattleStatisticsInfo battleStatisticsInfo = _1._0024MEb();
 		if (flag)
 		{
-			if (num > abysslChallengeLevelBase._0024KEE())
+			if (num > abysslChallengeLevelBase._0024bmE())
 			{
-				IEnumerable<CharSimpleInfo> enumerable = _1._0024kEb(m_compBasicCtxBase._0024PeD()).Select((int num5, int num6) => m_compCharacterBase._0024ahD(num5)._0024OGD());
-				List<PlayerTeamBattleFormationInfo.ReInforceItem> list = m_compBattleBase._0024fFd(_1);
-				abysslChallengeLevelBase._0024vEE(num, enumerable, list);
-				_0024lPB("OnAbysslChallengeBattleFinish::SetTopDamage, levelId={0} damage={1}", _1, num);
-				int num2 = abysslChallengeLevelBase._0024jEE();
+				IEnumerable<CharSimpleInfo> enumerable = _1._0024LEb(m_compBasicCtxBase._0024ojD()).Select((int num5, int num6) => m_compCharacterBase._0024qmD(num5)._0024nLD());
+				List<PlayerTeamBattleFormationInfo.ReInforceItem> list = m_compBattleBase._0024Hkd(_1);
+				abysslChallengeLevelBase._0024LmE(num, enumerable, list);
+				_0024gQB("OnAbysslChallengeBattleFinish::SetTopDamage, levelId={0} damage={1}", _1, num);
+				int num2 = abysslChallengeLevelBase._0024ZLE();
 				if (num2 < num)
 				{
 					num2 = num;
 				}
 				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.AbysslChallengeTopDamage, _1, num, num2);
-				m_compEventPipeBase._0024AnD(gameEventDefault);
+				m_compEventPipeBase._0024QsD(gameEventDefault);
 			}
 			int num3 = num;
-			if (abysslChallengeLevelBase._0024jEE() > num3)
+			if (abysslChallengeLevelBase._0024ZLE() > num3)
 			{
-				num3 = abysslChallengeLevelBase._0024jEE();
+				num3 = abysslChallengeLevelBase._0024ZLE();
 			}
-			int num4 = abysslChallengeLevelBase._0024qEE(num3);
-			if (num4 > abysslChallengeLevelBase._0024pEE())
+			int num4 = abysslChallengeLevelBase._0024GmE(num3);
+			if (num4 > abysslChallengeLevelBase._0024FmE())
 			{
-				abysslChallengeLevelBase._0024WPc(num4);
+				abysslChallengeLevelBase._0024Ruc(num4);
 			}
 			if (configDataAbysslChallengeLevelInfo.PlayerExp > 0)
 			{
-				m_compBasicCtxBase._0024CeD(configDataAbysslChallengeLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_AbysslChallenge, _1.ToString());
+				m_compBasicCtxBase._0024bjD(configDataAbysslChallengeLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_AbysslChallenge, _1.ToString());
 			}
 			if (configDataAbysslChallengeLevelInfo.CharExp > 0)
 			{
-				foreach (int item in _1._0024kEb(m_compBasicCtxBase._0024PeD()))
+				foreach (int item in _1._0024LEb(m_compBasicCtxBase._0024ojD()))
 				{
-					m_compCharacterBase._0024chD(item, configDataAbysslChallengeLevelInfo.CharExp, GameFunctionType.GameFunctionType_AbysslChallenge);
+					m_compCharacterBase._0024smD(item, configDataAbysslChallengeLevelInfo.CharExp, GameFunctionType.GameFunctionType_AbysslChallenge);
 				}
 			}
 			if (configDataAbysslChallengeLevelInfo.Energy > 0)
 			{
-				m_compBasicCtxBase._0024deD(-configDataAbysslChallengeLevelInfo.Energy, GameFunctionType.GameFunctionType_AbysslChallenge, _1: true, _1.ToString());
+				m_compBasicCtxBase._0024BjD(-configDataAbysslChallengeLevelInfo.Energy, GameFunctionType.GameFunctionType_AbysslChallenge, _1: true, _1.ToString());
 			}
-			m_compBattleBase._0024aFd(BattleType.BattleType_AbysslChallenge, _1, battleStatisticsInfo);
+			m_compBattleBase._0024Ckd(BattleType.BattleType_AbysslChallenge, _1, battleStatisticsInfo);
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.AbysslChallengeBattleFinish, _1));
-		m_compBattleBase._0024nfd();
-		Dictionary<string, object> dictionary = _1._0024BEb();
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AbysslChallengeBattleFinish, _1));
+		m_compBattleBase._0024pJd();
+		Dictionary<string, object> dictionary = _1._0024dEb();
 		string text;
 		if (dictionary == null)
 		{
@@ -769,13 +769,13 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			dictionary.Add("damage", num);
 			text = JsonConvert.SerializeObject(dictionary);
 		}
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_AbysslChallenge, _1.m_controlTypes.get_Item(0), flag ? BattleResult.Win : BattleResult.Fail, _1, battleStatisticsInfo, abysslChallengeLevelBase._0024qEE(num), null, text);
+		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_AbysslChallenge, _1.m_controlTypes.get_Item(0), flag ? BattleResult.Win : BattleResult.Fail, _1, battleStatisticsInfo, abysslChallengeLevelBase._0024GmE(num), null, text);
 	}
 
-	public bool _0024abD(int _1, int _1, out int _1)
+	public bool _0024YFD(int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<IAbysslChallengeLevelBase>(_1);
+		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<IAbysslChallengeLevelBase>(_1);
 		if (abysslChallengeLevelBase == null)
 		{
 			_1 = -33;
@@ -786,17 +786,17 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			_1 = -33;
 			return false;
 		}
-		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = abysslChallengeLevelBase._0024rEE();
-		if (_0024SAD() && configDataAbysslChallengeLevelInfo.ChallengeType == AbysslChallengeType.AbysslChallengeType_Hard)
+		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = abysslChallengeLevelBase._0024HmE();
+		if (_0024rFD() && configDataAbysslChallengeLevelInfo.ChallengeType == AbysslChallengeType.AbysslChallengeType_Hard)
 		{
 			_1 = -33;
 			return false;
 		}
-		if (!abysslChallengeLevelBase._0024SEE(out _1))
+		if (!abysslChallengeLevelBase._0024jmE(out _1))
 		{
 			return false;
 		}
-		if (configDataAbysslChallengeLevelInfo.SweepEnergy > 0 && !m_compBasicCtxBase._0024bDD(configDataAbysslChallengeLevelInfo.SweepEnergy * _1))
+		if (configDataAbysslChallengeLevelInfo.SweepEnergy > 0 && !m_compBasicCtxBase._0024ZiD(configDataAbysslChallengeLevelInfo.SweepEnergy * _1))
 		{
 			_1 = 2005;
 			return false;
@@ -804,117 +804,117 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	public void _0024AbD(int _1, int _1)
+	public void _0024zFD(int _1, int _1)
 	{
-		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024tAD<IAbysslChallengeLevelBase>(_1);
-		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = abysslChallengeLevelBase._0024rEE();
+		IAbysslChallengeLevelBase abysslChallengeLevelBase = _0024RFD<IAbysslChallengeLevelBase>(_1);
+		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = abysslChallengeLevelBase._0024HmE();
 		if (configDataAbysslChallengeLevelInfo.SweepPlayerExp > 0)
 		{
-			m_compBasicCtxBase._0024CeD(configDataAbysslChallengeLevelInfo.SweepPlayerExp * _1, GameFunctionType.GameFunctionType_AbysslChallenge, _1.ToString());
+			m_compBasicCtxBase._0024bjD(configDataAbysslChallengeLevelInfo.SweepPlayerExp * _1, GameFunctionType.GameFunctionType_AbysslChallenge, _1.ToString());
 		}
 		if (configDataAbysslChallengeLevelInfo.SweepEnergy > 0)
 		{
-			m_compBasicCtxBase._0024deD(-configDataAbysslChallengeLevelInfo.SweepEnergy * _1, GameFunctionType.GameFunctionType_AbysslChallenge, _1: false, abysslChallengeLevelBase._0024iEE().ToString());
+			m_compBasicCtxBase._0024BjD(-configDataAbysslChallengeLevelInfo.SweepEnergy * _1, GameFunctionType.GameFunctionType_AbysslChallenge, _1: false, abysslChallengeLevelBase._0024YLE().ToString());
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.AbysslChallengeSweepFinish, _1));
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AbysslChallengeSweepFinish, _1));
 		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_AbysslChallenge, BattleControlType.BattleControlType_Raid, BattleResult.Win);
 	}
 
-	public DateTime _0024bbD()
+	public DateTime _0024ZFD()
 	{
-		return m_compBasicCtxBase._0024Jpd();
+		return m_compBasicCtxBase._0024NTd();
 	}
 
-	public string _0024BbD()
+	public string _0024agD()
 	{
-		return m_compBasicCtxBase._0024PeD();
+		return m_compBasicCtxBase._0024ojD();
 	}
 
-	private void _0024cbD(string _1, params object[] _1)
+	private void _0024AgD(string _1, params object[] _1)
 	{
-		_0024lPB(_1, _1);
+		_0024gQB(_1, _1);
 	}
 
-	void IAbysslChallengeLevelEnvBase._0024nbD(string _1, params object[] _1)
+	void IAbysslChallengeLevelEnvBase._0024LgD(string _1, params object[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $cbD
-		this._0024cbD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $AgD
+		this._0024AgD(_1, _1);
 	}
 
-	private void _0024CbD(string _1, params object[] _1)
+	private void _0024bgD(string _1, params object[] _1)
 	{
-		_0024mPB(_1, _1);
+		_0024hQB(_1, _1);
 	}
 
-	void IAbysslChallengeLevelEnvBase._0024NbD(string _1, params object[] _1)
+	void IAbysslChallengeLevelEnvBase._0024mgD(string _1, params object[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $CbD
-		this._0024CbD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $bgD
+		this._0024bgD(_1, _1);
 	}
 
-	protected void _0024lJB<T>(Action<T> _1) where T : IAbysslChallengeLevelBase
+	protected void _0024kKB<T>(Action<T> _1) where T : IAbysslChallengeLevelBase
 	{
-		foreach (T item in _0024TAD<T>())
+		foreach (T item in _0024sFD<T>())
 		{
 			_1(item);
 		}
 	}
 
-	protected virtual void _0024dbD()
+	protected virtual void _0024BgD()
 	{
-		if (m_compFuncOpenBase._0024LpD(GameFunctionType.GameFunctionType_AbysslChallenge))
+		if (m_compFuncOpenBase._0024BUD(GameFunctionType.GameFunctionType_AbysslChallenge))
 		{
-			int num = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepAddNum + m_compResourceBase._0024JuD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes);
-			_0024vAD(num);
+			int num = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepAddNum + m_compResourceBase._0024bZD(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes);
+			_0024TFD(num);
 		}
 	}
 
-	protected void _0024LJB()
+	protected void _0024KKB()
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo != null)
 		{
-			DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+			DateTime dateTime = m_compBasicCtxBase._0024NTd();
 			if (dateTime >= abyssChallengeRoundInfo.NextWeeklyRefreshTime)
 			{
-				_0024RJB();
-				DateTime dateTime2 = UnnaturalTimeCalculator._0024tMb(dateTime, abyssChallengeRoundInfo.StartTime.DayOfWeek, abyssChallengeRoundInfo.StartTime.Hour);
-				m_dcBase._0024dLe(dateTime2);
+				_0024QKB();
+				DateTime dateTime2 = UnnaturalTimeCalculator._0024WMb(dateTime, abyssChallengeRoundInfo.StartTime.DayOfWeek, abyssChallengeRoundInfo.StartTime.Hour);
+				m_dcBase._0024xRe(dateTime2);
 			}
 		}
 	}
 
-	protected void _0024mJB(GameFunctionType _1)
+	protected void _0024lKB(GameFunctionType _1)
 	{
 		if (_1 == GameFunctionType.GameFunctionType_AbysslChallenge)
 		{
 			int sweepInitialNum = ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value.SweepInitialNum;
-			_0024vAD(sweepInitialNum);
+			_0024TFD(sweepInitialNum);
 		}
 	}
 
-	protected void _0024MJB(int _1, bool _1)
+	protected void _0024LKB(int _1, bool _1)
 	{
 		if (!_1)
 		{
-			int num = m_compResourceBase._0024AEe(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes, _1);
+			int num = m_compResourceBase._0024MKe(MonthCardEffectType.MonthCardEffectType_AbyssChallengeSweepDailyRecoverTimes, _1);
 			if (num != 0)
 			{
-				_0024vAD(num, _1: true);
+				_0024TFD(num, _1: true);
 			}
 		}
 	}
 
-	public void _0024DbD(AbyssChallengeRoundGlobalInfo _1)
+	public void _0024cgD(AbyssChallengeRoundGlobalInfo _1)
 	{
-		_0024lPB("[NewHard] - SyncAbysslChallengeCurRoundInfo Round:{0}", _1?.Round ?? 0);
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		_0024gQB("[NewHard] - SyncAbysslChallengeCurRoundInfo Round:{0}", _1?.Round ?? 0);
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo != null && _1 != null && abyssChallengeRoundInfo.Round == _1.Round)
 		{
 			if (abyssChallengeRoundInfo.NextWeeklyRefreshTime == DateTime.MinValue)
 			{
-				DateTime dateTime = UnnaturalTimeCalculator._0024tMb(m_compBasicCtxBase._0024Jpd(), abyssChallengeRoundInfo.StartTime.DayOfWeek, abyssChallengeRoundInfo.StartTime.Hour);
-				m_dcBase._0024dLe(dateTime);
+				DateTime dateTime = UnnaturalTimeCalculator._0024WMb(m_compBasicCtxBase._0024NTd(), abyssChallengeRoundInfo.StartTime.DayOfWeek, abyssChallengeRoundInfo.StartTime.Hour);
+				m_dcBase._0024xRe(dateTime);
 			}
 			return;
 		}
@@ -925,30 +925,30 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		}
 		if (_1 == null)
 		{
-			m_dcBase._0024Vle(null);
+			m_dcBase._0024PRe(null);
 			return;
 		}
 		AbyssChallengeRoundInfo roundInfo = new AbyssChallengeRoundInfo();
-		roundInfo._0024Xdb(_1);
+		roundInfo._0024zdb(_1);
 		roundInfo.SecondPosEffects.FindAll(delegate
 		{
 			roundInfo.SecondFormationCharIds.Add(0);
 			return false;
 		});
-		m_dcBase._0024Vle(roundInfo);
-		DateTime dateTime2 = UnnaturalTimeCalculator._0024tMb(m_compBasicCtxBase._0024Jpd(), roundInfo.StartTime.DayOfWeek, roundInfo.StartTime.Hour);
-		m_dcBase._0024dLe(dateTime2);
-		int num2 = m_dcBase._0024ALe();
+		m_dcBase._0024PRe(roundInfo);
+		DateTime dateTime2 = UnnaturalTimeCalculator._0024WMb(m_compBasicCtxBase._0024NTd(), roundInfo.StartTime.DayOfWeek, roundInfo.StartTime.Hour);
+		m_dcBase._0024xRe(dateTime2);
+		int num2 = m_dcBase._0024URe();
 		int num3 = num2;
-		_0024lPB("[NewHard] - SyncAbysslChallengeCurRoundInfo Enter New Round:{0} oldRound:{1} oldSweepId:{2} newSweepId:{3}", roundInfo.Round, num, num2, num3);
+		_0024gQB("[NewHard] - SyncAbysslChallengeCurRoundInfo Enter New Round:{0} oldRound:{1} oldSweepId:{2} newSweepId:{3}", roundInfo.Round, num, num2, num3);
 	}
 
-	public AbyssChallengeRoundInfo _0024ebD()
+	public AbyssChallengeRoundInfo _0024CgD()
 	{
-		return m_dcBase._0024vle();
+		return m_dcBase._0024pRe();
 	}
 
-	protected bool _0024nJB(int _1, out int _1)
+	protected bool _0024mKB(int _1, out int _1)
 	{
 		_1 = 0;
 		if (ConfigDataAbysslChallengeExtInfo.Default == null)
@@ -956,52 +956,52 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			_1 = 3101;
 			return false;
 		}
-		if (!_0024SAD())
+		if (!_0024rFD())
 		{
 			_1 = 15101;
 			return false;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo == null || abyssChallengeRoundInfo.Round != _1)
 		{
 			_1 = -33;
 			return false;
 		}
-		if (abyssChallengeRoundInfo._0024zdb() == null || abyssChallengeRoundInfo._0024Zdb() == null)
+		if (abyssChallengeRoundInfo._0024ADb() == null || abyssChallengeRoundInfo._0024bDb() == null)
 		{
 			_1 = 3101;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		if (dateTime < abyssChallengeRoundInfo.StartTime || dateTime > abyssChallengeRoundInfo.EndTime)
 		{
 			_1 = 15102;
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(ConfigDataAbysslChallengeExtInfo.Default.NewHardOpenConds, out _1))
+		if (!m_compConditionBase._0024aPD(ConfigDataAbysslChallengeExtInfo.Default.NewHardOpenConds, out _1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024EbD(int _1, bool _1, out int _1)
+	public bool _0024dgD(int _1, bool _1, out int _1)
 	{
-		if (!_0024nJB(_1, out _1))
+		if (!_0024mKB(_1, out _1))
 		{
 			return false;
 		}
-		m_dcBase._0024vle();
+		m_dcBase._0024pRe();
 		return true;
 	}
 
-	public bool _0024fbD(int _1, int _1, int _1, out int _1)
+	public bool _0024DgD(int _1, int _1, int _1, out int _1)
 	{
-		if (!_0024nJB(_1, out _1))
+		if (!_0024mKB(_1, out _1))
 		{
 			return false;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (_1 < 0 || _1 >= abyssChallengeRoundInfo.SecondFormationCharIds.Count || _1 >= abyssChallengeRoundInfo.SecondPosEffects.Count)
 		{
 			_1 = -33;
@@ -1011,7 +1011,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			_1 = 3101;
 			return false;
 		}
-		if (_1 > 0 && _0024SJB(_1) == null)
+		if (_1 > 0 && _0024RKB(_1) == null)
 		{
 			_1 = 1026;
 			return false;
@@ -1019,19 +1019,19 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	protected void _0024NJB(int _1, int _1)
+	protected void _0024MKB(int _1, int _1)
 	{
-		m_dcBase._0024zle(_1, _1);
+		m_dcBase._0024tRe(_1, _1);
 	}
 
-	public int _0024FbD()
+	public int _0024egD()
 	{
-		return m_dcBase._0024vle()?.Round ?? 0;
+		return m_dcBase._0024pRe()?.Round ?? 0;
 	}
 
-	public int _0024gbD(bool _1)
+	public int _0024EgD(bool _1)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return 0;
@@ -1044,72 +1044,72 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return result;
 	}
 
-	protected void _0024oJB(int _1, bool _1)
+	protected void _0024nKB(int _1, bool _1)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo != null)
 		{
-			int num = _0024gbD(_1);
-			m_compBattleBase._0024Hfd(BattleType.BattleType_AbysslChallengeNewHard, _1, num, _1 ? 1 : 0);
+			int num = _0024EgD(_1);
+			m_compBattleBase._0024JJd(BattleType.BattleType_AbysslChallengeNewHard, _1, num, _1 ? 1 : 0);
 			string text = $"{{\"round\":{abyssChallengeRoundInfo.Round}}}";
 			m_operateLog.OutputFightOperateLog(num, BattleType.BattleType_AbysslChallengeNewHard, BattleControlType.BattleControlType_Mone, BattleResult.Start, null, null, null, null, text);
 		}
 	}
 
-	protected int _0024OJB()
+	protected int _0024NKB()
 	{
-		return m_compBattleBase._0024Gfd(0);
+		return m_compBattleBase._0024IJd(0);
 	}
 
-	protected int _0024pJB()
+	protected int _0024oKB()
 	{
-		return m_compBattleBase._0024Gfd(1);
+		return m_compBattleBase._0024IJd(1);
 	}
 
-	protected bool _0024PJB()
+	protected bool _0024OKB()
 	{
-		return m_compBattleBase._0024Gfd(2) == 1;
+		return m_compBattleBase._0024IJd(2) == 1;
 	}
 
-	protected void _0024qJB(BattleRecord _1, BattleResultStatInfo _1)
+	protected void _0024pKB(BattleRecord _1, BattleResultStatInfo _1)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return;
 		}
-		bool flag = _0024PJB();
-		bool flag2 = _1._0024Zeb(m_compBasicCtxBase._0024PeD());
+		bool flag = _0024OKB();
+		bool flag2 = _1._0024bEb(m_compBasicCtxBase._0024ojD());
 		int num = 0;
 		if (flag2)
 		{
 			if (flag)
 			{
-				IEnumerable<CharSimpleInfo> enumerable = _1._0024kEb(m_compBasicCtxBase._0024PeD()).Select((int num4, int num5) => _0024SJB(num4)._0024OGD());
-				m_dcBase._0024Yle(enumerable);
-				m_dcBase._0024Xle(_1.m_completedAchievementIds);
-				m_dcBase._0024Wle();
+				IEnumerable<CharSimpleInfo> enumerable = _1._0024LEb(m_compBasicCtxBase._0024ojD()).Select((int num4, int num5) => _0024RKB(num4)._0024nLD());
+				m_dcBase._0024SRe(enumerable);
+				m_dcBase._0024RRe(_1.m_completedAchievementIds);
+				m_dcBase._0024QRe();
 			}
 			else
 			{
-				num = _1._0024mEb(m_compBasicCtxBase._0024PeD());
-				if (num > m_dcBase._0024Zle())
+				num = _1._0024NEb(m_compBasicCtxBase._0024ojD());
+				if (num > m_dcBase._0024TRe())
 				{
-					IEnumerable<CharSimpleInfo> enumerable2 = _1._0024kEb(m_compBasicCtxBase._0024PeD()).Select((int num4, int num5) => _0024SJB(num4)._0024OGD());
-					List<PlayerTeamBattleFormationInfo.ReInforceItem> list = m_compBattleBase._0024fFd(_1);
-					m_dcBase._0024aLe(num, enumerable2, list);
-					_0024GbD();
+					IEnumerable<CharSimpleInfo> enumerable2 = _1._0024LEb(m_compBasicCtxBase._0024ojD()).Select((int num4, int num5) => _0024RKB(num4)._0024nLD());
+					List<PlayerTeamBattleFormationInfo.ReInforceItem> list = m_compBattleBase._0024Hkd(_1);
+					m_dcBase._0024uRe(num, enumerable2, list);
+					_0024fgD();
 					GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.AbysslChallengeNewTopDamage, abyssChallengeRoundInfo.Round, num, abyssChallengeRoundInfo.RankTypeP1);
-					m_compEventPipeBase._0024AnD(gameEventDefault);
+					m_compEventPipeBase._0024QsD(gameEventDefault);
 				}
-				int num2 = _0024hbD(num);
-				m_dcBase._0024bLe(num2, _1: false);
+				int num2 = _0024FgD(num);
+				m_dcBase._0024vRe(num2, _1: false);
 			}
-			m_compBattleBase._0024aFd(BattleType.BattleType_AbysslChallengeNewHard, _1, _1._0024lEb());
+			m_compBattleBase._0024Ckd(BattleType.BattleType_AbysslChallengeNewHard, _1, _1._0024MEb());
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.AbysslChallengeNewBattleFinish, abyssChallengeRoundInfo.Round, flag ? 1 : 0));
-		int num3 = _0024gbD(flag);
-		Dictionary<string, object> dictionary = _1._0024BEb();
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AbysslChallengeNewBattleFinish, abyssChallengeRoundInfo.Round, flag ? 1 : 0));
+		int num3 = _0024EgD(flag);
+		Dictionary<string, object> dictionary = _1._0024dEb();
 		if (dictionary == null)
 		{
 			dictionary = new Dictionary<string, object>();
@@ -1117,15 +1117,15 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		dictionary.Add("damage", num);
 		dictionary.Add("round", abyssChallengeRoundInfo.Round);
 		string text = JsonConvert.SerializeObject(dictionary);
-		m_operateLog.OutputFightOperateLog(num3, BattleType.BattleType_AbysslChallengeNewHard, _1.m_controlTypes.get_Item(0), flag2 ? BattleResult.Win : BattleResult.Fail, _1, _1._0024lEb(), num, null, text);
-		m_compBattleBase._0024nfd();
+		m_operateLog.OutputFightOperateLog(num3, BattleType.BattleType_AbysslChallengeNewHard, _1.m_controlTypes.get_Item(0), flag2 ? BattleResult.Win : BattleResult.Fail, _1, _1._0024MEb(), num, null, text);
+		m_compBattleBase._0024pJd();
 	}
 
-	protected virtual void _0024GbD()
+	protected virtual void _0024fgD()
 	{
 	}
 
-	public int _0024hbD(int _1)
+	public int _0024FgD(int _1)
 	{
 		List<ConfigDataAbysslChallengeSweepInfo> sweepGroupInfo = ConfigDataAbysslChallengeExtInfo.Default.GetSweepGroupInfo();
 		int result = 0;
@@ -1141,9 +1141,9 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return result;
 	}
 
-	public IEnumerable<int> _0024HbD()
+	public IEnumerable<int> _0024ggD()
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo == null)
 		{
 			yield break;
@@ -1153,7 +1153,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		{
 			yield break;
 		}
-		foreach (int aid in m_dcBase._0024yle())
+		foreach (int aid in m_dcBase._0024sRe())
 		{
 			int num = configDataAbysslChallengeBattlePoolInfo.BattleAchIds.FindIndex((int num2) => num2 == aid);
 			if (num >= 0 && num < configDataAbysslChallengeBattlePoolInfo.NewHardAchIds.Count)
@@ -1167,20 +1167,20 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		}
 	}
 
-	public bool _0024ibD(int _1, out int _1)
+	public bool _0024GgD(int _1, out int _1)
 	{
-		if (!_0024nJB(_1, out _1))
+		if (!_0024mKB(_1, out _1))
 		{
 			return false;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
-		ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(m_dcBase._0024ALe());
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
+		ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(m_dcBase._0024URe());
 		if (configDataAbysslChallengeSweepInfo == null)
 		{
 			_1 = 15107;
 			return false;
 		}
-		if (_0024IbD(configDataAbysslChallengeSweepInfo, abyssChallengeRoundInfo.StartTime) == null)
+		if (_0024hgD(configDataAbysslChallengeSweepInfo, abyssChallengeRoundInfo.StartTime) == null)
 		{
 			_1 = 15108;
 			return false;
@@ -1190,7 +1190,7 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 			_1 = 15106;
 			return false;
 		}
-		if (configDataAbysslChallengeSweepInfo.SweepEnergy > 0 && !m_compBasicCtxBase._0024bDD(configDataAbysslChallengeSweepInfo.SweepEnergy))
+		if (configDataAbysslChallengeSweepInfo.SweepEnergy > 0 && !m_compBasicCtxBase._0024ZiD(configDataAbysslChallengeSweepInfo.SweepEnergy))
 		{
 			_1 = 2005;
 			return false;
@@ -1198,9 +1198,9 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	public WeekDropInfo _0024IbD(ConfigDataAbysslChallengeSweepInfo _1, DateTime _1)
+	public WeekDropInfo _0024hgD(ConfigDataAbysslChallengeSweepInfo _1, DateTime _1)
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		foreach (WeekDropInfo weekDropInfo in _1.WeekDropInfos)
 		{
 			DateTime dateTime2 = _1.AddDays(weekDropInfo.StartWeek * 7);
@@ -1212,9 +1212,9 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return null;
 	}
 
-	protected MCardWeekExtDropInfo _0024QJB(ConfigDataAbysslChallengeSweepInfo _1, DateTime _1)
+	protected MCardWeekExtDropInfo _0024PKB(ConfigDataAbysslChallengeSweepInfo _1, DateTime _1)
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		foreach (MCardWeekExtDropInfo item in _1.MCardWeekExtDropInfo)
 		{
 			DateTime dateTime2 = _1.AddDays(item.StartWeek * 7);
@@ -1226,51 +1226,51 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return null;
 	}
 
-	protected void _0024rJB(int _1)
+	protected void _0024qKB(int _1)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo != null)
 		{
-			m_dcBase._0024BLe(1);
-			ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(m_dcBase._0024ALe());
+			m_dcBase._0024VRe(1);
+			ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(m_dcBase._0024URe());
 			if (configDataAbysslChallengeSweepInfo.SweepExp > 0)
 			{
-				m_compBasicCtxBase._0024CeD(configDataAbysslChallengeSweepInfo.SweepExp, GameFunctionType.GameFunctionType_AbysslChallengeNewHard, _1.ToString());
+				m_compBasicCtxBase._0024bjD(configDataAbysslChallengeSweepInfo.SweepExp, GameFunctionType.GameFunctionType_AbysslChallengeNewHard, _1.ToString());
 			}
 			if (configDataAbysslChallengeSweepInfo.SweepEnergy > 0)
 			{
-				m_compBasicCtxBase._0024deD(-configDataAbysslChallengeSweepInfo.SweepEnergy, GameFunctionType.GameFunctionType_AbysslChallengeNewHard, _1: false, _1.ToString());
+				m_compBasicCtxBase._0024BjD(-configDataAbysslChallengeSweepInfo.SweepEnergy, GameFunctionType.GameFunctionType_AbysslChallengeNewHard, _1: false, _1.ToString());
 			}
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.AbysslChallengeNewSweepFinish, m_dcBase._0024ALe()));
-			int num = _0024gbD(_1: false);
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AbysslChallengeNewSweepFinish, m_dcBase._0024URe()));
+			int num = _0024EgD(_1: false);
 			string text = $"{{\"round\":{abyssChallengeRoundInfo.Round}}}";
 			m_operateLog.OutputFightOperateLog(num, BattleType.BattleType_AbysslChallengeNewHard, BattleControlType.BattleControlType_Raid, BattleResult.Win, null, null, null, null, text);
 		}
 	}
 
-	public int _0024jbD()
+	public int _0024HgD()
 	{
-		return m_dcBase._0024ALe();
+		return m_dcBase._0024URe();
 	}
 
-	protected void _0024RJB()
+	protected void _0024QKB()
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo != null)
 		{
 			int weekSweepTimes = abyssChallengeRoundInfo.WeekSweepTimes;
-			m_dcBase._0024cLe();
-			_0024lPB("[NewHard] NewHardWeeklySweepReset round:{0} oldTimes:{1} totleTimes:{2}", abyssChallengeRoundInfo.Round, weekSweepTimes, abyssChallengeRoundInfo.TotalSweepTimes);
+			m_dcBase._0024wRe();
+			_0024gQB("[NewHard] NewHardWeeklySweepReset round:{0} oldTimes:{1} totleTimes:{2}", abyssChallengeRoundInfo.Round, weekSweepTimes, abyssChallengeRoundInfo.TotalSweepTimes);
 		}
 	}
 
-	public bool _0024JbD(int _1, int _1, out int _1)
+	public bool _0024igD(int _1, int _1, out int _1)
 	{
-		if (!_0024nJB(_1, out _1))
+		if (!_0024mKB(_1, out _1))
 		{
 			return false;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (ConfigDataAbysslChallengeExtInfo.Default.SweepRewards.FindIndex((SweepRewardInfo sweepRewardInfo) => sweepRewardInfo.Num == _1) == -1)
 		{
 			_1 = -33;
@@ -1289,21 +1289,21 @@ public abstract class GamePlayerCompAbysslChallengeBase : GamePlayerCompBase, IG
 		return true;
 	}
 
-	protected void _0024sJB(int _1, int _1)
+	protected void _0024rKB(int _1, int _1)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024vle();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = m_dcBase._0024pRe();
 		if (abyssChallengeRoundInfo != null)
 		{
-			m_dcBase._0024CLe(_1);
-			ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(m_dcBase._0024ALe());
-			int num = _0024gbD(_1: false);
+			m_dcBase._0024WRe(_1);
+			ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(m_dcBase._0024URe());
+			int num = _0024EgD(_1: false);
 			string text = $"{{\"round\":{abyssChallengeRoundInfo.Round}}}";
 			m_operateLog.OutputFightOperateLog(num, BattleType.BattleType_AbysslChallengeNewHard, BattleControlType.BattleControlType_Raid, BattleResult.Win, null, null, null, null, text);
 		}
 	}
 
-	protected IStaticActor _0024SJB(int _1)
+	protected IStaticActor _0024RKB(int _1)
 	{
-		return m_compEquipSeparatorBase._0024QMD(ConfigDataAbysslChallengeExtInfo.Default.NewHardES, _1);
+		return m_compEquipSeparatorBase._0024GsD(ConfigDataAbysslChallengeExtInfo.Default.NewHardES, _1);
 	}
 }

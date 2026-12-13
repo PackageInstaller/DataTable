@@ -2,13 +2,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IFaBaoActorCompOwner : ICommonActorCompOwner
 {
-	IFaBaoActorCompBasic _0024Hld();
+	IFaBaoActorCompBasic _0024KPd();
 
-	IFaBaoActorCompForge _0024ild();
+	IFaBaoActorCompForge _0024lPd();
 
-	IFaBaoActorCompSoul _0024Ild();
+	IFaBaoActorCompSoul _0024LPd();
 
-	IFaBaoActorCompEnchant _0024jld();
+	IFaBaoActorCompEnchant _0024mPd();
 
-	IFaBaoActorEnv _0024Jld();
+	IFaBaoActorEnv _0024MPd();
 }

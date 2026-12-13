@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BTNameExtensions
 {
-	private static Dictionary<BtName, string> _0024Xv = new Dictionary<BtName, string>();
+	private static Dictionary<BtName, string> _0024bV = new Dictionary<BtName, string>();
 
-	public static string _0024aYA(this BtName _1)
+	public static string _0024BYA(this BtName _1)
 	{
-		if (!_0024Xv.ContainsKey(_1))
+		if (!_0024bV.ContainsKey(_1))
 		{
-			_0024Xv.Add(_1, _1.ToString().Split('_')[1]);
+			_0024bV.Add(_1, _1.ToString().Split('_')[1]);
 		}
-		return _0024Xv.get_Item(_1);
+		return _0024bV.get_Item(_1);
 	}
 
-	public static BtName _0024AYA(string _1)
+	public static BtName _0024cYA(string _1)
 	{
-		foreach (KeyValuePair<BtName, string> item in _0024Xv)
+		foreach (KeyValuePair<BtName, string> item in _0024bV)
 		{
 			if (item.Value == _1)
 			{

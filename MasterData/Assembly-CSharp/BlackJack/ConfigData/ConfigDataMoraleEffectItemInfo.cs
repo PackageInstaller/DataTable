@@ -145,7 +145,7 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 		}
 	}
 
-	public string DisplayInfo => ConfigDataUtils._0024kGb(DisplayInfoStrKey);
+	public string DisplayInfo => ConfigDataUtils._0024MGb(DisplayInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleStrKey
@@ -160,7 +160,7 @@ public sealed class ConfigDataMoraleEffectItemInfo : IMessage<ConfigDataMoraleEf
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoraleEffectItemInfo()

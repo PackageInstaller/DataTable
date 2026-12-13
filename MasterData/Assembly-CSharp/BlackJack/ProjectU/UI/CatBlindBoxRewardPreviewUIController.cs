@@ -95,7 +95,7 @@ public class CatBlindBoxRewardPreviewUIController : UIControllerBase
 		m_rewardGroupPools.Allocate().FillItems(enumerable2, StringTableId.StringTableId_CatBoxSecondPrize.GetString());
 		IEnumerable<CatBoxRewardItem> enumerable3 = _1.RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => !catBoxRewardItem.IsGrandPrize && !catBoxRewardItem.IsSecondPrize);
 		m_rewardGroupPools.Allocate().FillItems(enumerable3, StringTableId.StringTableId_CatBoxSmallPrize.GetString());
-		m_poolTitleText.SetTextSafely(ConfigDataUtils._0024kGb(_1.ConfigDataPrizePoolInfo.RemarkStrKey));
+		m_poolTitleText.SetTextSafely(ConfigDataUtils._0024MGb(_1.ConfigDataPrizePoolInfo.RemarkStrKey));
 		m_prevBtn.SetActiveSafely(_1.Prev != null);
 		m_nextBtn.SetActiveSafely(_1.Next != null);
 	}

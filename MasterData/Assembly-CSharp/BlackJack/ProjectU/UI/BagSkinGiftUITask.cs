@@ -212,7 +212,7 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 				{
 					BagSkinGift_EventOnClose();
 					ShowRewardUITask.StartUITask(itemUseNetTask2.Items);
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				}
 				else
 				{

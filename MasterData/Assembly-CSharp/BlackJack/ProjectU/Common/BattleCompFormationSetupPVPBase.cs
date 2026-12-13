@@ -9,15 +9,15 @@ public abstract class BattleCompFormationSetupPVPBase : BattleCompFormationSetup
 	{
 	}
 
-	public override bool _0024mSC(BattleTeamPlayer _1)
+	public override bool _0024OxC(BattleTeamPlayer _1)
 	{
-		if (_1._0024kHA()._0024GyA())
+		if (_1._0024hHA()._0024iyA())
 		{
-			return _0024YmA(_1) >= _0024WtC();
+			return _0024dMA(_1) >= _0024zXC();
 		}
-		if (_1._0024kHA()._0024hyA())
+		if (_1._0024hHA()._0024IyA())
 		{
-			return _0024YmA(_1) >= _0024xtC();
+			return _0024dMA(_1) >= _0024ZXC();
 		}
 		return false;
 	}

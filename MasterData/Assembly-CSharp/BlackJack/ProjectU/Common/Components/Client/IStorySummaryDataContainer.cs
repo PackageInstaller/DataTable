@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IStorySummaryDataContainer : IStorySummaryDataContainerBase
 {
-	StorySummaryEntryOfClientInfo _0024KaD();
+	StorySummaryEntryOfClientInfo _0024ifD();
 }

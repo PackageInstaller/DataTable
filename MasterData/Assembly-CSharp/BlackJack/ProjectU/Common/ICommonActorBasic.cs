@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorBasic
 {
-	int _0024QeC();
+	int _0024MIC();
 
-	int _0024fbC();
+	int _0024bFC();
 
-	int _0024FbC();
+	int _0024BFC();
 
-	ActorSign _0024gbC();
+	ActorSign _0024cFC();
 
-	EthnicType _0024GbC();
+	EthnicType _0024CFC();
 
-	List<CliqueType> _0024hbC();
+	List<CliqueType> _0024dFC();
 
-	ActorGender _0024HbC();
+	ActorGender _0024DFC();
 
-	CareerType _0024ibC();
+	CareerType _0024eFC();
 
-	Rarity _0024IbC();
+	Rarity _0024EFC();
 
-	Rarity _0024reC();
+	Rarity _0024nIC();
 
-	int _0024ReC();
+	int _0024NIC();
 
-	int _0024seC();
+	int _0024oIC();
 
-	int _0024SeC();
+	int _0024OIC();
 
-	int _0024teC();
+	int _0024pIC();
 }

@@ -76,8 +76,8 @@ public class BattleExtraHpBarManager
 		{
 			return;
 		}
-		int num = _1.BattleActor._0024fFC();
-		int num2 = ((_1 >= 0) ? _1 : _1.BattleActor._0024FFC());
+		int num = _1.BattleActor._0024BkC();
+		int num2 = ((_1 >= 0) ? _1 : _1.BattleActor._0024ckC());
 		if ((num == 0 || num2 < 0) && m_hpBarConfig != null)
 		{
 			num = ((num == 0) ? m_hpBarConfig.ExtraHpBarList.Count : num);
@@ -125,7 +125,7 @@ public class BattleExtraHpBarManager
 		{
 			return;
 		}
-		int num = ((_1 >= 0) ? _1 : _1.BattleActor._0024FFC());
+		int num = ((_1 >= 0) ? _1 : _1.BattleActor._0024ckC());
 		if (num >= 0 && num < m_hpBarConfig.ExtraHpBarList.Count)
 		{
 			int num2 = m_hpBarConfig.ExtraHpBarList.get_Item(num);

@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024tGA;
+	private int _0024wGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024TGA;
+	private Grid2D _0024WGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024uGA;
+	private Grid2D _0024xGA;
 
 	[CompilerGenerated]
-	private int _0024UGA;
+	private int _0024XGA;
 
 	public int FightStep
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tGA;
+			return _0024wGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024tGA = value;
+			_0024wGA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleComm
 		[CompilerGenerated]
 		get
 		{
-			return _0024TGA;
+			return _0024WGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TGA = value;
+			_0024WGA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleComm
 		[CompilerGenerated]
 		get
 		{
-			return _0024uGA;
+			return _0024xGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uGA = value;
+			_0024xGA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleComm
 		[CompilerGenerated]
 		get
 		{
-			return _0024UGA;
+			return _0024XGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UGA = value;
+			_0024XGA = value;
 		}
 	}
 
@@ -83,6 +83,6 @@ public class RawBattleCommandCardCastMonsterRefinerSpell : AbstractRawBattleComm
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()} ExtraIntParam={ExtraIntParam}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} Pos1:{Pos1.ToString()} Pos2:{Pos2.ToString()} ExtraIntParam={ExtraIntParam}";
 	}
 }

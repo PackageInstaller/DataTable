@@ -9,7 +9,7 @@ public abstract class ActorBufTriggerBuffCommon : ActorBufTriggerBuff
 	{
 	}
 
-	protected override bool _0024uiC()
+	protected override bool _0024QMC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{

@@ -84,7 +84,7 @@ public class CommonActivityAchievementUIController : UIControllerBase
 		bool flag = false;
 		foreach (ILBGamePlayerProcessingMissionBase item in _1)
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				flag = true;
 				break;

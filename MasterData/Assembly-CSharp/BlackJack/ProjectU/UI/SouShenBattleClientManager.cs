@@ -16,7 +16,7 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		m_cardDic = new Dictionary<int, BattleSouShenCard>();
 		m_allTeamHandCard = new Dictionary<ControllerId, List<int>>();
-		Singleton<EventManager>.Instance._0024nNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
+		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
 		ActiveHandCardControllerId = ControllerId.ControllerId_AttackPlayer0;
 	}
 
@@ -24,13 +24,13 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		m_cardDic = null;
 		m_allTeamHandCard = null;
-		Singleton<EventManager>.Instance._0024PNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
+		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
 		ActiveHandCardControllerId = ControllerId.ControllerId_AttackPlayer0;
 	}
 
 	public void AddCardToHand(ControllerId _1, int _1)
 	{
-		BattleSouShenCard value = BattleStaticVar.mainBattle._0024YQC(_1, _1);
+		BattleSouShenCard value = BattleStaticVar.mainBattle._0024bVC(_1, _1);
 		m_cardDic.set_Item(_1, value);
 		if (!m_allTeamHandCard.ContainsKey(_1))
 		{
@@ -58,7 +58,7 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		foreach (BattleSouShenCard item in _1)
 		{
-			AddCardToHand(_1, item._0024NLA());
+			AddCardToHand(_1, item._0024sLA());
 		}
 	}
 
@@ -90,7 +90,7 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		foreach (BattleSouShenCard item in _1)
 		{
-			RemoveCardFromHand(_1, item._0024NLA());
+			RemoveCardFromHand(_1, item._0024sLA());
 		}
 	}
 
@@ -116,13 +116,13 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		m_cardDic.Clear();
 		m_allTeamHandCard.Clear();
-		foreach (BattleSouShenCard item in BattleStaticVar.mainBattle._0024XQC(ControllerId.ControllerId_AttackPlayer0))
+		foreach (BattleSouShenCard item in BattleStaticVar.mainBattle._0024aVC(ControllerId.ControllerId_AttackPlayer0))
 		{
-			AddCardToHand(ControllerId.ControllerId_AttackPlayer0, item._0024NLA());
+			AddCardToHand(ControllerId.ControllerId_AttackPlayer0, item._0024sLA());
 		}
-		foreach (BattleSouShenCard item2 in BattleStaticVar.mainBattle._0024XQC(ControllerId.ControllerId_DefendPlayer0))
+		foreach (BattleSouShenCard item2 in BattleStaticVar.mainBattle._0024aVC(ControllerId.ControllerId_DefendPlayer0))
 		{
-			AddCardToHand(ControllerId.ControllerId_DefendPlayer0, item2._0024NLA());
+			AddCardToHand(ControllerId.ControllerId_DefendPlayer0, item2._0024sLA());
 		}
 	}
 
@@ -135,11 +135,11 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		foreach (BattleSouShenCard item in _1)
 		{
-			RemoveCardFromHand(_1, item._0024NLA());
+			RemoveCardFromHand(_1, item._0024sLA());
 		}
 		foreach (BattleSouShenCard item2 in _1)
 		{
-			AddCardToHand(_1, item2._0024NLA());
+			AddCardToHand(_1, item2._0024sLA());
 		}
 	}
 }

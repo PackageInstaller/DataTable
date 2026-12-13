@@ -74,7 +74,7 @@ public class YunShanRepeatChallengeItemUIController : UIControllerBase
 	public void UpdateItem(int _1)
 	{
 		m_levelId = _1;
-		bool flag = GameStaticVar.gamePlayer._0024xZD(m_levelId, out var _2);
+		bool flag = GameStaticVar.gamePlayer._0024uFe(m_levelId, out var _2);
 		if (!flag && (_2 == 12909 || _2 == 12910 || _2 == 2005))
 		{
 			flag = true;
@@ -96,8 +96,8 @@ public class YunShanRepeatChallengeItemUIController : UIControllerBase
 				m_rewardList.get_Item(num).SetItemInfo(item);
 			}
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataYunShanRepeatInfo.NameStrKey);
-		m_levelText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip1), configDataYunShanRepeatInfo.Level);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataYunShanRepeatInfo.NameStrKey);
+		m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip1), configDataYunShanRepeatInfo.Level);
 		m_energyText.text = (flag ? configDataYunShanRepeatInfo.UseEnergy.ToString() : configDataYunShanRepeatInfo.FirstUseEnergy.ToString());
 		m_titleStateCtrl.SetToUIStateExtra("Repeat");
 	}

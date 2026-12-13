@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class CliqueMissionInfo
 {
 	[CompilerGenerated]
-	private int _0024rDA;
+	private int _0024uDA;
 
 	[CompilerGenerated]
-	private CliqueMissionState _0024RDA;
+	private CliqueMissionState _0024UDA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024rDA;
+			return _0024uDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rDA = value;
+			_0024uDA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class CliqueMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RDA;
+			return _0024UDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RDA = value;
+			_0024UDA = value;
 		}
 	}
 

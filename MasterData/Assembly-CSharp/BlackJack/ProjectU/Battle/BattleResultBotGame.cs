@@ -31,20 +31,20 @@ public class BattleResultBotGame : BattleResultLocal
 	protected override void OnStartResult()
 	{
 		m_levelId = 0;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		if (botGameGSEntryInfo != null)
 		{
 			m_collection.preTotalBossDamage = botGameGSEntryInfo.HisBattleScore;
 			if (BattleStaticVar.battleType == BattleType.BattleType_BotGame || BattleStaticVar.battleType == BattleType.BattleType_BotGameOldWorld)
 			{
-				m_collection.botGameBattleResultContext = BotGameBattleResultContext.CreateSnapshot(botGameGSEntryInfo.EntryId, GameStaticVar.gamePlayer._0024OSD(), (botGameGSEntryInfo.DisplayInfo != null) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos : null, m_collection.isWin);
+				m_collection.botGameBattleResultContext = BotGameBattleResultContext.CreateSnapshot(botGameGSEntryInfo.EntryId, GameStaticVar.gamePlayer._0024gyD(), (botGameGSEntryInfo.DisplayInfo != null) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos : null, m_collection.isWin);
 				if (m_collection.botGameBattleResultContext != null)
 				{
 					foreach (CharSimplestInfo formationInfo in m_collection.botGameBattleResultContext.FormationInfos)
 					{
-						if (GameStaticVar.gamePlayer._0024QMD(BotGameUtility.GetCurEquipSeparatorType(), formationInfo.CharId) is StaticActor staticActor)
+						if (GameStaticVar.gamePlayer._0024GsD(BotGameUtility.GetCurEquipSeparatorType(), formationInfo.CharId) is StaticActor staticActor)
 						{
-							formationInfo.SkinId = staticActor._0024ReC();
+							formationInfo.SkinId = staticActor._0024NIC();
 						}
 					}
 				}

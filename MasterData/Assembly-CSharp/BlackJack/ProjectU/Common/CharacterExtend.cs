@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class CharacterExtend
 {
-	public static CharacterStargazingStepInfo _0024ggb(this CharacterStargazingStepInfo _1)
+	public static CharacterStargazingStepInfo _0024Igb(this CharacterStargazingStepInfo _1)
 	{
 		return new CharacterStargazingStepInfo
 		{
@@ -13,7 +13,7 @@ public static class CharacterExtend
 		};
 	}
 
-	public static ConfigDataInnerForceRefinedTemplateStageInfo _0024Ggb(ConfigDataInnerForceRefinedTemplateInfo _1, int _1, double _1)
+	public static ConfigDataInnerForceRefinedTemplateStageInfo _0024jgb(ConfigDataInnerForceRefinedTemplateInfo _1, int _1, double _1)
 	{
 		for (int num = _1.StageConfs.Count - 1; num >= 0; num--)
 		{

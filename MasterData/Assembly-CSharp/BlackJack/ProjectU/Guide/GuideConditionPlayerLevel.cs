@@ -7,6 +7,6 @@ public class GuideConditionPlayerLevel : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		return gamePlayer._0024VdD() >= GetParam<int>(0);
+		return gamePlayer._0024uiD() >= GetParam<int>(0);
 	}
 }

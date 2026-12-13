@@ -101,7 +101,7 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 		}
 	}
 
-	public string BuildingDesc => ConfigDataUtils._0024kGb(BuildingDescStrKey);
+	public string BuildingDesc => ConfigDataUtils._0024MGb(BuildingDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuildingNameStrKey
@@ -116,7 +116,7 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 		}
 	}
 
-	public string BuildingName => ConfigDataUtils._0024kGb(BuildingNameStrKey);
+	public string BuildingName => ConfigDataUtils._0024MGb(BuildingNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string FunctionNameStrKey
@@ -131,7 +131,7 @@ public sealed class ConfigDataHomeBuildingInfo : IMessage<ConfigDataHomeBuilding
 		}
 	}
 
-	public string FunctionName => ConfigDataUtils._0024kGb(FunctionNameStrKey);
+	public string FunctionName => ConfigDataUtils._0024MGb(FunctionNameStrKey);
 
 	public ConfigDataHomeBuildingLevelInfo GetLevelConfInfo(int _1)
 	{

@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class SummaryExtention
 {
-	public static UserSummary _0024pib(this UserSummary _1)
+	public static UserSummary _0024Rib(this UserSummary _1)
 	{
 		UserSummary userSummary = new UserSummary
 		{

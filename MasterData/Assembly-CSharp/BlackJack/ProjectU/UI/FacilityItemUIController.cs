@@ -44,7 +44,7 @@ public class FacilityItemUIController : UIControllerBase
 				configDataFacilitieStateInfo = ((battleActorFacilitie.CurrentState != null) ? battleActorFacilitie.CurrentState.Config : ConfigDataLoader.Instance.GetConfigDataFacilitieStateInfo(battleActorFacilitie.Config.States.get_Item(0)));
 				if (configDataFacilitieStateInfo != null)
 				{
-					string text = ConfigDataUtils._0024kGb(configDataFacilitieStateInfo.BuffDescStrKey);
+					string text = ConfigDataUtils._0024MGb(configDataFacilitieStateInfo.BuffDescStrKey);
 					if (string.IsNullOrEmpty(text))
 					{
 						HideFacilityInfo();
@@ -55,36 +55,36 @@ public class FacilityItemUIController : UIControllerBase
 						BattleActorChar stashedActor = battleActorFacilitie.StashedActor;
 						if (stashedActor != null)
 						{
-							ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(stashedActor._0024UbC());
+							ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(stashedActor._0024QFC());
 							string text2 = string.Format(configDataFacilitieStateInfo.DescDynamic, configDataCharacterInfo.Name);
 							text = text + "\n" + text2;
 						}
 					}
 					m_facilityDesc.text = text;
-					m_facilityName.text = ConfigDataUtils._0024kGb(configDataFacilitieStateInfo.NameDescStrKey);
+					m_facilityName.text = ConfigDataUtils._0024MGb(configDataFacilitieStateInfo.NameDescStrKey);
 				}
 			}
 			if (battleActorFacilitie.ElapseTurn >= 0)
 			{
-				m_facilityTurns.text = $"{battleActorFacilitie.ElapseTurn.ToString()}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+				m_facilityTurns.text = $"{battleActorFacilitie.ElapseTurn.ToString()}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 			}
 			else
 			{
-				m_facilityTurns.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Forever);
+				m_facilityTurns.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever);
 			}
 		}
 		else if (_1 is BattleActorGroundBuf)
 		{
 			BattleActorGroundBuf battleActorGroundBuf = _1 as BattleActorGroundBuf;
-			m_facilityDesc.text = ConfigDataUtils._0024kGb(battleActorGroundBuf.Config.BuffDescStrKey);
-			m_facilityName.text = ConfigDataUtils._0024kGb(battleActorGroundBuf.Config.NameDescStrKey);
+			m_facilityDesc.text = ConfigDataUtils._0024MGb(battleActorGroundBuf.Config.BuffDescStrKey);
+			m_facilityName.text = ConfigDataUtils._0024MGb(battleActorGroundBuf.Config.NameDescStrKey);
 			if (battleActorGroundBuf.ElapseTurn >= 0)
 			{
-				m_facilityTurns.text = $"{battleActorGroundBuf.ElapseTurn}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+				m_facilityTurns.text = $"{battleActorGroundBuf.ElapseTurn}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 			}
 			else
 			{
-				m_facilityTurns.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Forever);
+				m_facilityTurns.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever);
 			}
 		}
 		else if (_1 is BattleActorWeatherBuf)
@@ -93,16 +93,16 @@ public class FacilityItemUIController : UIControllerBase
 			ConfigDataWeatherBufLevelInfo configDataWeatherBufLevelInfo = ConfigDataLoader.Instance.GetConfigDataWeatherBufLevelInfo(battleActorWeatherBuf.WeatherBufLevelInfoId);
 			if (configDataWeatherBufLevelInfo != null)
 			{
-				m_facilityName.text = ConfigDataUtils._0024kGb(configDataWeatherBufLevelInfo.NameDescStrKey);
-				m_facilityDesc.text = ConfigDataUtils._0024kGb(configDataWeatherBufLevelInfo.BuffDescStrKey);
+				m_facilityName.text = ConfigDataUtils._0024MGb(configDataWeatherBufLevelInfo.NameDescStrKey);
+				m_facilityDesc.text = ConfigDataUtils._0024MGb(configDataWeatherBufLevelInfo.BuffDescStrKey);
 			}
 			if (battleActorWeatherBuf.ElapseTurn >= 0)
 			{
-				m_facilityTurns.text = $"{battleActorWeatherBuf.ElapseTurn}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+				m_facilityTurns.text = $"{battleActorWeatherBuf.ElapseTurn}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 			}
 			else
 			{
-				m_facilityTurns.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Forever);
+				m_facilityTurns.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever);
 			}
 		}
 		else if (_1 is BattleActorEnclosureBuf)
@@ -122,9 +122,9 @@ public class FacilityItemUIController : UIControllerBase
 			return;
 		}
 		UpdateEnemySign(_1);
-		m_facilityName.text = ConfigDataUtils._0024kGb(_1.NameDescStrKey);
-		m_facilityDesc.text = ConfigDataUtils._0024kGb(_1.BuffDescStrKey);
-		m_facilityTurns.text = ((_1 < 0) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_Forever) : $"{_1}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}");
+		m_facilityName.text = ConfigDataUtils._0024MGb(_1.NameDescStrKey);
+		m_facilityDesc.text = ConfigDataUtils._0024MGb(_1.BuffDescStrKey);
+		m_facilityTurns.text = ((_1 < 0) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever) : $"{_1}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}");
 		m_facilityUIState.SetToUIStateExtra("On");
 	}
 
@@ -138,7 +138,7 @@ public class FacilityItemUIController : UIControllerBase
 		}
 		m_facilityName.text = _1;
 		m_facilityDesc.text = _1;
-		m_facilityTurns.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Forever);
+		m_facilityTurns.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever);
 		m_facilityUIState.SetToUIStateExtra("On");
 	}
 
@@ -149,7 +149,7 @@ public class FacilityItemUIController : UIControllerBase
 
 	private void UpdateEnemySign(BattleActorChar _1)
 	{
-		bool flag = _1 != null && (_1 is BattleActorFacilitie || _1 is BattleActorGroundBuf || _1 is BattleActorEnclosureBuf) && BattleCampHelper._0024zDb(_1._0024kbC()) != BattleCamp.Neutral && !TeamUtility.IsFriendTeamType(_1._0024kbC());
+		bool flag = _1 != null && (_1 is BattleActorFacilitie || _1 is BattleActorGroundBuf || _1 is BattleActorEnclosureBuf) && BattleCampHelper._0024Aeb(_1._0024gFC()) != BattleCamp.Neutral && !TeamUtility.IsFriendTeamType(_1._0024gFC());
 		m_enemySign.SetActiveSafely(flag);
 	}
 }

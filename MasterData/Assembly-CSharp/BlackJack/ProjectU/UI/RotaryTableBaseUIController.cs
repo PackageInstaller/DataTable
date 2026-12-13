@@ -166,8 +166,8 @@ public class RotaryTableBaseUIController : UIControllerBase
 		ItemInfo curDiceConsumeItem = RotaryTableUtils.GetCurDiceConsumeItem();
 		if (curDiceConsumeItem != null)
 		{
-			m_costItemNumText.SetTextSafely((curDiceConsumeItem.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)curDiceConsumeItem.ItemId).ToString() : GameStaticVar.gamePlayer._0024MOd(curDiceConsumeItem.ItemId, curDiceConsumeItem.ItemType).ToString());
-			m_catDiceItemNumText.text = GameStaticVar.gamePlayer._0024MOd(RotaryTableUtils.ExchangeTicketId, ItemType.ItemType_Item).ToString();
+			m_costItemNumText.SetTextSafely((curDiceConsumeItem.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)curDiceConsumeItem.ItemId).ToString() : GameStaticVar.gamePlayer._0024Qtd(curDiceConsumeItem.ItemId, curDiceConsumeItem.ItemType).ToString());
+			m_catDiceItemNumText.text = GameStaticVar.gamePlayer._0024Qtd(RotaryTableUtils.ExchangeTicketId, ItemType.ItemType_Item).ToString();
 		}
 	}
 
@@ -189,7 +189,7 @@ public class RotaryTableBaseUIController : UIControllerBase
 		if (curDiceConsumeItem != null)
 		{
 			UIUtility.SetItemIcon(m_costItemImage, curDiceConsumeItem.ItemId, curDiceConsumeItem.ItemType);
-			m_catDiceItemImage.sprite = AssetUtility.GetSprite(BagItemHelper._0024lKB(ItemType.ItemType_Item, RotaryTableUtils.ExchangeTicketId));
+			m_catDiceItemImage.sprite = AssetUtility.GetSprite(BagItemHelper._0024kLB(ItemType.ItemType_Item, RotaryTableUtils.ExchangeTicketId));
 		}
 	}
 
@@ -208,7 +208,7 @@ public class RotaryTableBaseUIController : UIControllerBase
 	protected virtual void RefreshPlayBtn()
 	{
 		bool flag = RotaryTableUtils.IsFuncOpen(_1: false) && RotaryTableUtils.IsActivityInOperation(_1: false);
-		bool flag2 = GameStaticVar.gamePlayer._0024llD() > 0;
+		bool flag2 = GameStaticVar.gamePlayer._0024bQD() > 0;
 		m_oneBtnCostValueTxt.text = RotaryTableUtils.GetOnePrice().ToString();
 		m_oneBtnCostIcon.SetActiveSafely(flag && !flag2);
 		m_oneBtnCostValueTxt.SetActiveSafely(flag && !flag2);
@@ -249,11 +249,11 @@ public class RotaryTableBaseUIController : UIControllerBase
 
 	protected int GetCurrentLuckyValue()
 	{
-		return GameStaticVar.gamePlayer._0024LlD();
+		return GameStaticVar.gamePlayer._0024BQD();
 	}
 
 	protected int GetMaxLuckyValue()
 	{
-		return ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
+		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
 	}
 }

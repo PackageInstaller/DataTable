@@ -25,27 +25,27 @@ public class ToggleStateBtnUIController : UIControllerBase
 	[SerializeField]
 	private string m_offName;
 
-	public void _0024QSb()
+	public void _0024vSb()
 	{
 		base.Initlize(typeof(ToggleStateBtnUIController).Name, _1: true);
 	}
 
-	public void _0024rSb(StateToggleGroup _1)
+	public void _0024VSb(StateToggleGroup _1)
 	{
 		m_toggleGroup = _1;
 	}
 
-	public void _0024RSb(bool _1)
+	public void _0024wSb(bool _1)
 	{
 		m_isOn = _1;
 		if (_1 && m_toggleGroup != null)
 		{
-			m_toggleGroup._0024pSb(this);
+			m_toggleGroup._0024TSb(this);
 		}
-		_0024TNd();
+		_0024Xsd();
 	}
 
-	protected virtual void _0024TNd()
+	protected virtual void _0024Xsd()
 	{
 		if (m_stateCtrl != null)
 		{
@@ -62,11 +62,11 @@ public class ToggleStateBtnUIController : UIControllerBase
 		{
 			if (m_toggleGroup != null)
 			{
-				m_toggleGroup._0024NSb(this);
+				m_toggleGroup._0024sSb(this);
 			}
 			else
 			{
-				_0024RSb(!m_isOn);
+				_0024wSb(!m_isOn);
 				if (actionOnToggleChanged != null)
 				{
 					actionOnToggleChanged(m_isOn);
@@ -75,26 +75,26 @@ public class ToggleStateBtnUIController : UIControllerBase
 		});
 	}
 
-	protected void _0024sSb()
+	protected void _0024WSb()
 	{
 		if (m_toggleGroup != null)
 		{
-			m_toggleGroup._0024NSb(this);
+			m_toggleGroup._0024sSb(this);
 			return;
 		}
-		_0024RSb(!m_isOn);
+		_0024wSb(!m_isOn);
 		if (actionOnToggleChanged != null)
 		{
 			actionOnToggleChanged(m_isOn);
 		}
 	}
 
-	public void _0024SSb(object _1)
+	public void _0024xSb(object _1)
 	{
 		Data = _1;
 	}
 
-	public object _0024tSb()
+	public object _0024XSb()
 	{
 		return Data;
 	}

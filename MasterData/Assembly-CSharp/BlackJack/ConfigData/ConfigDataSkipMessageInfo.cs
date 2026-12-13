@@ -60,7 +60,7 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataSkipMessageInfo : IMessage<ConfigDataSkipMessageIn
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSkipMessageInfo()

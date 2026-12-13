@@ -13,36 +13,36 @@ public class BattleActorCompBufProviderPostiveSkill : BattleActorCompBase, IBatt
 		_0024aL = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		m_owner._0024pcd()._0024gjC(this);
+		m_owner._0024rGd()._0024CNC(this);
 		return true;
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.SkillSelf;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
 		List<int> list = new List<int>();
-		foreach (ActorSkillBase item in _0024aL._0024JCC())
+		foreach (ActorSkillBase item in _0024aL._0024fhC())
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item._0024AoC());
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item._0024XsC());
 			if (configDataSkillInfo != null && configDataSkillInfo.BufIds.Count > 0)
 			{
 				list.AddRange(configDataSkillInfo.BufIds);
@@ -51,8 +51,8 @@ public class BattleActorCompBufProviderPostiveSkill : BattleActorCompBase, IBatt
 		return list;
 	}
 
-	public IEnumerable<ActorSkillBase> _0024uLC()
+	public IEnumerable<ActorSkillBase> _0024QqC()
 	{
-		return _0024aL._0024JCC();
+		return _0024aL._0024fhC();
 	}
 }

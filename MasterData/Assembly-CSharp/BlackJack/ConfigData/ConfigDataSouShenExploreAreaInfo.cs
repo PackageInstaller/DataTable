@@ -196,7 +196,7 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TimeTipStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string TimeTip => ConfigDataUtils._0024kGb(TimeTipStrKey);
+	public string TimeTip => ConfigDataUtils._0024MGb(TimeTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenExploreAreaInfo()

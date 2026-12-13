@@ -4,7 +4,7 @@ namespace ProjectU.LogicBase.Utility;
 
 public static class CommonHelper
 {
-	public static bool _0024ZE(List<int> _1, List<int> _1)
+	public static bool _0024af(List<int> _1, List<int> _1)
 	{
 		if (_1.Count != _1.Count)
 		{
@@ -20,7 +20,7 @@ public static class CommonHelper
 		return true;
 	}
 
-	public static bool _0024af(this List<int> _1, List<int> _1)
+	public static bool _0024Af(this List<int> _1, List<int> _1)
 	{
 		if (_1 == null || _1 == null)
 		{
@@ -36,7 +36,7 @@ public static class CommonHelper
 		return true;
 	}
 
-	public static bool _0024Af(this List<int> _1, List<int> _1)
+	public static bool _0024bf(this List<int> _1, List<int> _1)
 	{
 		if (_1 == null || _1 == null)
 		{

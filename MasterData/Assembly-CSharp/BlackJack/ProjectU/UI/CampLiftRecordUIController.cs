@@ -127,8 +127,8 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 				if (_1 && num == 0)
 				{
 					num2++;
-					string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item.ID);
-					num = ((Singleton<RedPointSystem>.Instance._0024mpb(text) != 0) ? num2 : 0);
+					string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item.ID);
+					num = ((Singleton<RedPointSystem>.Instance._0024Ppb(text) != 0) ? num2 : 0);
 				}
 			}
 		}
@@ -140,8 +140,8 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 				if (_1 && num == 0)
 				{
 					num2++;
-					string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item2.PictureAlbumOpenInfo.ID);
-					num = ((Singleton<RedPointSystem>.Instance._0024mpb(text2) != 0) ? num2 : 0);
+					string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item2.PictureAlbumOpenInfo.ID);
+					num = ((Singleton<RedPointSystem>.Instance._0024Ppb(text2) != 0) ? num2 : 0);
 				}
 			}
 		}
@@ -171,7 +171,7 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 		foreach (KeyValuePair<int, ConfigDataPictureAlbumOpenInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPictureAlbumOpenInfo())
 		{
 			ConfigDataPictureAlbumOpenInfo value = item.Value;
-			if (m_playerContext.GamePlayer._0024Gwd(value.ID) != PictureAlbumState.Lock)
+			if (m_playerContext.GamePlayer._0024QAD(value.ID) != PictureAlbumState.Lock)
 			{
 				m_unLockInfo.Add(value);
 			}
@@ -213,7 +213,7 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 
 	public void UpdateShareReward()
 	{
-		if (CampDiaryUtils.CanShare(m_playerContext.GamePlayer._0024Gwd(m_albumOpenInfo.ID)))
+		if (CampDiaryUtils.CanShare(m_playerContext.GamePlayer._0024QAD(m_albumOpenInfo.ID)))
 		{
 			m_firstShareReward.SetActiveSafely(_1: true);
 			ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(m_albumOpenInfo.ShareMail);
@@ -223,12 +223,13 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 				m_rewardNum.text = itemInfo.Count.ToString();
 				UIUtility.SetItemIcon(m_rewardIconImage, itemInfo.ItemId, itemInfo.ItemType);
 			}
-			m_shareCount.SetTextSafely(GameStaticVar.gamePlayer._0024sTD(m_albumOpenInfo.ID).ToString());
+			m_shareCount.SetTextSafely(GameStaticVar.gamePlayer._0024JzD(m_albumOpenInfo.ID).ToString());
 		}
 		else
 		{
 			m_firstShareReward.SetActiveSafely(_1: false);
 		}
+		m_firstShareReward.SetActiveSafely(_1: false);
 	}
 
 	public void SetShareBtnActive(bool _1)
@@ -240,7 +241,7 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 		m_firstShareReward.SetActiveSafely(_1);
 		if (_1 && m_shareButtonState != null)
 		{
-			m_shareButtonState.SetToUIStateExtra("fenxiang");
+			m_shareButtonState.SetToUIStateExtra("baocun");
 		}
 	}
 

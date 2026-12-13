@@ -11,7 +11,7 @@ public class CampsiteDataSection : CampsiteDataSectionBase, IClientDataSection, 
 	{
 		ClearInitedData();
 		CampDataSectionNtf campDataSectionNtf = _1 as CampDataSectionNtf;
-		_0024kcb((ushort)campDataSectionNtf.Version);
+		_0024Lcb((ushort)campDataSectionNtf.Version);
 		m_playerExp = campDataSectionNtf.PlayerExp;
 		m_playerLevel = campDataSectionNtf.PlayerLevel;
 		m_rewardReceivedCampGroup.AddRange(campDataSectionNtf.RewardReceivedCampGroup);

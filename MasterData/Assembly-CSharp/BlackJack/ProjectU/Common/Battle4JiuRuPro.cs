@@ -7,7 +7,7 @@ public class Battle4JiuRuPro : Battle4SinglePlayer
 	{
 	}
 
-	protected override BattleCompActorContainer _0024HyC()
+	protected override BattleCompActorContainer _0024JCd()
 	{
 		return new BattleCompActorContainer4JiuRuPro(this);
 	}

@@ -36,7 +36,7 @@ public class DianCangGiftUIController : UIControllerBase
 	public void UpdateItem(int _1)
 	{
 		m_cardPoolId = _1;
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
 		if (cardPoolInfo.Config.TeXuanFengLiTriggerTimes == 0 || cardPoolInfo.Config.TeXuanFengLiId == 0)
 		{
 			gameObject.SetActiveSafely(_1: false);
@@ -56,15 +56,15 @@ public class DianCangGiftUIController : UIControllerBase
 		int num = 0;
 		foreach (int cardPoolId in configDataTeXuanFengLiGroupInfo.CardPoolIds)
 		{
-			CardPoolInfo cardPoolInfo2 = GameStaticVar.gamePlayer._0024IRD(cardPoolId);
-			num += cardPoolInfo2._0024lKb();
+			CardPoolInfo cardPoolInfo2 = GameStaticVar.gamePlayer._0024axD(cardPoolId);
+			num += cardPoolInfo2._0024OKb();
 		}
-		m_leftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SummonGiftDrawTimes), cardPoolInfo.Config.TeXuanFengLiTriggerTimes - num % cardPoolInfo.Config.TeXuanFengLiTriggerTimes));
+		m_leftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SummonGiftDrawTimes), cardPoolInfo.Config.TeXuanFengLiTriggerTimes - num % cardPoolInfo.Config.TeXuanFengLiTriggerTimes));
 	}
 
 	private void OnButtonClick(UIControllerBase _1)
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(m_cardPoolId);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(m_cardPoolId);
 		if (cardPoolInfo != null)
 		{
 			List<ItemInfo> list = new List<ItemInfo>();

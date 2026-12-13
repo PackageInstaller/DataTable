@@ -42,7 +42,7 @@ public class CharacterBoneBinder : MonoBehaviour
 	[SerializeField]
 	protected Transform m_special04;
 
-	private ActorBase _0024rZA;
+	private ActorBase _0024MBb;
 
 	public Transform Head
 	{
@@ -156,12 +156,12 @@ public class CharacterBoneBinder : MonoBehaviour
 	{
 		get
 		{
-			if (_0024rZA == null || _0024rZA.PrimaryWeaponBinder == null)
+			if (_0024MBb == null || _0024MBb.PrimaryWeaponBinder == null)
 			{
 				Debug.LogError("角色对象或武器Binder未初始化");
 				return null;
 			}
-			return _0024rZA.PrimaryWeaponBinder.Weapon01;
+			return _0024MBb.PrimaryWeaponBinder.Weapon01;
 		}
 	}
 
@@ -169,12 +169,12 @@ public class CharacterBoneBinder : MonoBehaviour
 	{
 		get
 		{
-			if (_0024rZA == null || _0024rZA.PrimaryWeaponBinder == null)
+			if (_0024MBb == null || _0024MBb.PrimaryWeaponBinder == null)
 			{
 				Debug.LogError("角色对象或武器Binder未初始化");
 				return null;
 			}
-			return _0024rZA.PrimaryWeaponBinder.Weapon02;
+			return _0024MBb.PrimaryWeaponBinder.Weapon02;
 		}
 	}
 
@@ -182,12 +182,12 @@ public class CharacterBoneBinder : MonoBehaviour
 	{
 		get
 		{
-			if (_0024rZA == null || _0024rZA.SecondaryWeaponBinder == null)
+			if (_0024MBb == null || _0024MBb.SecondaryWeaponBinder == null)
 			{
 				Debug.LogError("角色对象或武器Binder未初始化");
 				return null;
 			}
-			return _0024rZA.SecondaryWeaponBinder.Weapon01;
+			return _0024MBb.SecondaryWeaponBinder.Weapon01;
 		}
 	}
 
@@ -195,72 +195,72 @@ public class CharacterBoneBinder : MonoBehaviour
 	{
 		get
 		{
-			if (_0024rZA == null || _0024rZA.SecondaryWeaponBinder == null)
+			if (_0024MBb == null || _0024MBb.SecondaryWeaponBinder == null)
 			{
 				Debug.LogError("角色对象或武器Binder未初始化");
 				return null;
 			}
-			return _0024rZA.SecondaryWeaponBinder.Weapon02;
+			return _0024MBb.SecondaryWeaponBinder.Weapon02;
 		}
 	}
 
-	public void _0024Dub(ActorBase _1)
+	public void _0024iub(ActorBase _1)
 	{
-		_0024rZA = _1;
+		_0024MBb = _1;
 	}
 
-	public void _0024eub()
+	public void _0024Iub()
 	{
-		_0024rZA = null;
+		_0024MBb = null;
 	}
 
-	public void _0024Eub(CharacterSocketType _1, GameObject _1)
+	public void _0024jub(CharacterSocketType _1, GameObject _1)
 	{
 		switch (_1)
 		{
 		case CharacterSocketType.CharacterSocketType_Head:
-			_0024Fub(m_head, _1);
+			_0024kub(m_head, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_Chest:
-			_0024Fub(m_chest, _1);
+			_0024kub(m_chest, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_Foot:
-			_0024Fub(m_foot, _1);
+			_0024kub(m_foot, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_LeftHand:
-			_0024Fub(m_leftHand, _1);
+			_0024kub(m_leftHand, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_RightHand:
-			_0024Fub(m_rightHand, _1);
+			_0024kub(m_rightHand, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_Special01:
-			_0024Fub(m_special01, _1);
+			_0024kub(m_special01, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_Special02:
-			_0024Fub(m_special02, _1);
+			_0024kub(m_special02, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_Special03:
-			_0024Fub(m_special03, _1);
+			_0024kub(m_special03, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_Special04:
-			_0024Fub(m_special04, _1);
+			_0024kub(m_special04, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_PrimaryWeapon01:
-			_0024Fub(PrimaryWeapon01, _1);
+			_0024kub(PrimaryWeapon01, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_PrimaryWeapon02:
-			_0024Fub(PrimaryWeapon02, _1);
+			_0024kub(PrimaryWeapon02, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_SecondaryWeapon01:
-			_0024Fub(SecondaryWeapon01, _1);
+			_0024kub(SecondaryWeapon01, _1);
 			break;
 		case CharacterSocketType.CharacterSocketType_SecondaryWeapon02:
-			_0024Fub(SecondaryWeapon02, _1);
+			_0024kub(SecondaryWeapon02, _1);
 			break;
 		}
 	}
 
-	public Transform _0024fub(CharacterSocketType _1)
+	public Transform _0024Jub(CharacterSocketType _1)
 	{
 		Transform transform = null;
 		switch (_1)
@@ -305,9 +305,9 @@ public class CharacterBoneBinder : MonoBehaviour
 			transform = SecondaryWeapon02;
 			break;
 		case CharacterSocketType.CharacterSocketType_HudRoot:
-			if (_0024rZA != null)
+			if (_0024MBb != null)
 			{
-				transform = _0024rZA.HudRoot;
+				transform = _0024MBb.HudRoot;
 			}
 			break;
 		default:
@@ -321,7 +321,7 @@ public class CharacterBoneBinder : MonoBehaviour
 		return transform;
 	}
 
-	private void _0024Fub(Transform _1, GameObject _1)
+	private void _0024kub(Transform _1, GameObject _1)
 	{
 		if (_1 != null)
 		{
@@ -336,23 +336,23 @@ public class CharacterBoneBinder : MonoBehaviour
 		}
 	}
 
-	public void _0024gub(string _1)
+	public void _0024Kub(string _1)
 	{
 	}
 
-	public void _0024Gub(int _1)
+	public void _0024lub(int _1)
 	{
 	}
 
-	public void _0024hub(int _1)
+	public void _0024Lub(int _1)
 	{
 	}
 
-	public void _0024Hub(AnimationEvent _1)
+	public void _0024mub(AnimationEvent _1)
 	{
 	}
 
-	public void _0024iub(AnimationEvent _1)
+	public void _0024Mub(AnimationEvent _1)
 	{
 	}
 }

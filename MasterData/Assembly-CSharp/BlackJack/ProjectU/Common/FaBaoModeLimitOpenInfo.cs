@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoModeLimitOpenInfo
 {
 	[CompilerGenerated]
-	private int _0024WEA;
+	private int _0024ZEA;
 
 	[CompilerGenerated]
-	private DateTime _0024xEA;
+	private DateTime _0024afA;
 
 	[CompilerGenerated]
-	private DateTime _0024XEA;
+	private DateTime _0024AfA;
 
 	[CompilerGenerated]
-	private ConfigDataFaBaoLimitModeInfo _0024yEA;
+	private ConfigDataFaBaoLimitModeInfo _0024bfA;
 
 	[CompilerGenerated]
-	private int _0024YEA;
+	private int _0024BfA;
 
 	public FaBaoActivityModeType ModeType => LimitModeConf.ActivityMode;
 
@@ -28,12 +28,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WEA;
+			return _0024ZEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WEA = value;
+			_0024ZEA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xEA;
+			return _0024afA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024xEA = value;
+			_0024afA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XEA;
+			return _0024AfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024XEA = value;
+			_0024AfA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yEA;
+			return _0024bfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024yEA = value;
+			_0024bfA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YEA;
+			return _0024BfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024YEA = value;
+			_0024BfA = value;
 		}
 	}
 
@@ -102,7 +102,7 @@ public class FaBaoModeLimitOpenInfo
 		LimitModeConf = ConfigDataLoader.Instance.GetConfigDataFaBaoLimitModeInfo(LimitModeId);
 	}
 
-	public bool _0024Zhb(DateTime _1)
+	public bool _0024cHb(DateTime _1)
 	{
 		if (_1 >= StartDate)
 		{

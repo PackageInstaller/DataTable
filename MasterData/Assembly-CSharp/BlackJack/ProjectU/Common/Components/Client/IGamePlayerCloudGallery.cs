@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCloudGallery : IGamePlayerCloudGalleryBase
 {
-	void _0024Xqd(int _1);
+	void _0024Bvd(int _1);
 
-	void _0024yqd(int _1, List<int> _1);
+	void _0024cvd(int _1, List<int> _1);
 
-	void _0024Yqd(int _1, int _1);
+	void _0024Cvd(int _1, int _1);
 
-	void _0024zqd(int _1, BattleRecord _1, BattleStatisticsInfo _1, List<int> _1);
+	void _0024dvd(int _1, BattleRecord _1, BattleStatisticsInfo _1, List<int> _1);
 
-	void _0024Zqd(int _1, List<BagItem> _1);
+	void _0024Dvd(int _1, List<BagItem> _1);
 
-	int _0024aQd(int _1);
+	int _0024evd(int _1);
 
-	bool _0024AQd(int _1, out int _1);
+	bool _0024Evd(int _1, out int _1);
 
-	IEnumerable<CloudGalleryLevelInfo> _0024bQd(int _1);
+	IEnumerable<CloudGalleryLevelInfo> _0024fvd(int _1);
 
-	bool _0024BQd(int _1, out int _1);
+	bool _0024Fvd(int _1, out int _1);
 
-	int _0024cQd(int _1);
+	int _0024gvd(int _1);
 
-	bool _0024CQd(int _1, int _1);
+	bool _0024Gvd(int _1, int _1);
 
-	int _0024dQd(int _1, int _1);
+	int _0024hvd(int _1, int _1);
 }

@@ -108,7 +108,7 @@ public class GMAddItemView : MonoBehaviour
 	{
 		if (_1 == 0)
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 		}
 		if (m_onSendGMCmdEnd != null)
 		{

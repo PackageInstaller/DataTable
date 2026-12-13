@@ -12,12 +12,12 @@ public class ActorBufActiveCondActiveSkillTargetsContainsEthnic : ActorBufActive
 		_0024Pg = (EthnicType)_1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
-		return _0024tj().ActiveSkill?._0024ZeA().Exists((BattleActorBase battleActorBase) => battleActorBase._0024GbC() == _0024Pg) ?? false;
+		return _0024tj().ActiveSkill?._0024XeA().Exists((BattleActorBase battleActorBase) => battleActorBase._0024CFC() == _0024Pg) ?? false;
 	}
 }

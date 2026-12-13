@@ -224,7 +224,7 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameDescStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescDescStrKey
@@ -239,7 +239,7 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescDescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string LockDesStrKey
@@ -254,7 +254,7 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string LockDes => ConfigDataUtils._0024kGb(LockDesStrKey);
+	public string LockDes => ConfigDataUtils._0024MGb(LockDesStrKey);
 
 	[DebuggerNonUserCode]
 	public string OpenTimeDescStrKey
@@ -269,7 +269,7 @@ public sealed class ConfigDataOldRegionCopyInfo : IMessage<ConfigDataOldRegionCo
 		}
 	}
 
-	public string OpenTimeDesc => ConfigDataUtils._0024kGb(OpenTimeDescStrKey);
+	public string OpenTimeDesc => ConfigDataUtils._0024MGb(OpenTimeDescStrKey);
 
 	public bool IsInOpenTimeRange(DateTime _1)
 	{

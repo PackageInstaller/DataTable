@@ -238,7 +238,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 			ShowFilterPlansTogglePlanel(_1);
 		}
 		UpdateButtonGroupState();
-		bool flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SoulFilter, out var _);
+		bool flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SoulFilter, out var _);
 		flag &= UIUtility.CheckFunOtherCond(GameFunctionType.GameFunctionType_SoulFilter);
 		m_filterSuitButton.SetActiveSafely(flag && m_panelToggleType == 1);
 	}
@@ -316,7 +316,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		ClearSoulTip();
 		m_itemCtrlList.Clear();
 		m_nofilterbagItems.Clear();
-		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024McD<SoulItemInfo>();
+		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024lhD<SoulItemInfo>();
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{
@@ -338,7 +338,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		{
 			m_bagItems.Clear();
 			byte b = 1;
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024jXd();
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
 			int num = source.Count();
 			for (int num2 = m_selectFilterPlans.Count - 1; num2 >= 0; num2--)
 			{
@@ -421,7 +421,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 		m_panelToggleType = 2;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int num = projectUPlayerContext.GamePlayer._0024jXd().Count();
+			int num = projectUPlayerContext.GamePlayer._0024tcD().Count();
 			CloseHelperPanel();
 			CancelAllItem();
 			m_panelStateCtrl.SetToUIStateExtra((num > 0) ? "PlanButton" : "None");
@@ -433,7 +433,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 	{
 		if (m_panelToggleType == 2 && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int totalCount = projectUPlayerContext.GamePlayer._0024jXd().Count();
+			int totalCount = projectUPlayerContext.GamePlayer._0024tcD().Count();
 			m_planScrollView.totalCount = totalCount;
 			if (_1)
 			{
@@ -479,7 +479,7 @@ public sealed class SoulArrangeUIController : UIControllerBase
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024jXd();
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
 			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
 			soulFilterPlanSimpleItemUIController.UpdateView(source.ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex));
 			soulFilterPlanSimpleItemUIController.UpdateMSelectState(m_selectFilterPlans.Contains(soulFilterPlanSimpleItemUIController.ItemIndex));

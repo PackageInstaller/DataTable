@@ -10,7 +10,7 @@ public class DelegateMissionDataSection : DelegateMissionDataSectionBase, IClien
 	public void InitFromPB(object _1)
 	{
 		DelegateMissionDataSectionNtf delegateMissionDataSectionNtf = _1 as DelegateMissionDataSectionNtf;
-		_0024jcb((ushort)delegateMissionDataSectionNtf.Version, (ushort)delegateMissionDataSectionNtf.Version);
+		_0024Kcb((ushort)delegateMissionDataSectionNtf.Version, (ushort)delegateMissionDataSectionNtf.Version);
 		ClearInitedData();
 		foreach (int unlockMission in delegateMissionDataSectionNtf.UnlockMissions)
 		{
@@ -18,11 +18,11 @@ public class DelegateMissionDataSection : DelegateMissionDataSectionBase, IClien
 		}
 		foreach (ProPendingDelegateMissionInfo pendingMission in delegateMissionDataSectionNtf.PendingMissions)
 		{
-			m_pendingDelegateMissions.Add(PBTransformer._0024xYb(pendingMission));
+			m_pendingDelegateMissions.Add(PBTransformer._0024Czb(pendingMission));
 		}
 		foreach (ProProcessingDelegateMissionInfo processingMission in delegateMissionDataSectionNtf.ProcessingMissions)
 		{
-			m_processingDelegateMissions.Add(PBTransformer._0024yYb(processingMission));
+			m_processingDelegateMissions.Add(PBTransformer._0024Dzb(processingMission));
 		}
 		foreach (int completedMission in delegateMissionDataSectionNtf.CompletedMissions)
 		{
@@ -38,7 +38,7 @@ public class DelegateMissionDataSection : DelegateMissionDataSectionBase, IClien
 		}
 		foreach (ProWaitCooperateDelegateMissionInfo waitCooperateInfo in delegateMissionDataSectionNtf.WaitCooperateInfos)
 		{
-			m_waitCooperateMissions.Add(PBTransformer._0024zYb(waitCooperateInfo));
+			m_waitCooperateMissions.Add(PBTransformer._0024Ezb(waitCooperateInfo));
 		}
 		m_dailyFregmentCharacters.AddRange(delegateMissionDataSectionNtf.DailyFregmentCharacters);
 		foreach (ProDictionary dailyAccpetTime in delegateMissionDataSectionNtf.DailyAccpetTimes)
@@ -49,7 +49,7 @@ public class DelegateMissionDataSection : DelegateMissionDataSectionBase, IClien
 		m_dailyPushlishCooperateTimes = delegateMissionDataSectionNtf.DailyPushlishCooperateTimes;
 		foreach (KeyValuePair<int, ProInt32List> delegateId2LastSetCharId in delegateMissionDataSectionNtf.DelegateId2LastSetCharIds)
 		{
-			m_delegateId2LastSetCharIds.Add(delegateId2LastSetCharId.Key, PBTransformer._0024LYb(delegateId2LastSetCharId.Value));
+			m_delegateId2LastSetCharIds.Add(delegateId2LastSetCharId.Key, PBTransformer._0024rYb(delegateId2LastSetCharId.Value));
 		}
 	}
 }

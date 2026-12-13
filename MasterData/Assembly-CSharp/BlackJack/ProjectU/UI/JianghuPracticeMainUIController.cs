@@ -200,15 +200,15 @@ public class JianghuPracticeMainUIController : UIControllerBase
 	public void UpdateSMatchActivity(bool _1)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(currServerTime) || iLBOperationalActivityBase._0024gCe() <= currServerTime)
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(currServerTime) || iLBOperationalActivityBase._0024sIe() <= currServerTime)
 		{
 			m_sMatchActivityStateCtrl.SetToUIStateExtra("Close", _1: false, _1);
 			m_sMatchActivityRedPoint.SetActiveSafely(_1: false);
 			return;
 		}
 		m_sMatchActivityStateCtrl.SetToUIStateExtra("Show", _1: false, _1);
-		m_sMatchActivityTimeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Common_Remain) + UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024gCe() - currServerTime));
+		m_sMatchActivityTimeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024sIe() - currServerTime));
 		if (_1)
 		{
 			m_sMatchActivityRedPoint.SetActiveSafely(_1: false);
@@ -237,11 +237,11 @@ public class JianghuPracticeMainUIController : UIControllerBase
 	public void UpdateFaBaoEnergyInfo(int _1)
 	{
 		m_faBaoEnergyActivityRoot.SetActiveSafely(_1: false);
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(currServerTime))
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(currServerTime))
 		{
-			TimeSpan timeSpan = iLBOperationalActivityBase._0024gCe() - currServerTime;
+			TimeSpan timeSpan = iLBOperationalActivityBase._0024sIe() - currServerTime;
 			for (int i = 0; i < m_storyItemList.Count; i++)
 			{
 				m_storyItemList.get_Item(i).UpdateFaBaoEnergyTime(timeSpan);

@@ -56,10 +56,10 @@ public class BattleResultPlayerExpUIController : BattleResultProcessUIController
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		int prePlayerLevel = _1.prePlayerLevel;
 		int prePlayerExp = _1.prePlayerExp;
-		int num = projectUPlayerContext.GamePlayer._0024VdD();
-		int num2 = projectUPlayerContext.GamePlayer._0024WdD();
+		int num = projectUPlayerContext.GamePlayer._0024uiD();
+		int num2 = projectUPlayerContext.GamePlayer._0024viD();
 		m_canStart = prePlayerLevel != num || prePlayerExp != num2;
-		m_expCtrl.Ready(_1.prePlayerLevel, _1.prePlayerExp, projectUPlayerContext.GamePlayer._0024VdD(), projectUPlayerContext.GamePlayer._0024WdD(), LevelExpUtility.GetPlayerMaxLevel());
+		m_expCtrl.Ready(_1.prePlayerLevel, _1.prePlayerExp, projectUPlayerContext.GamePlayer._0024uiD(), projectUPlayerContext.GamePlayer._0024viD(), LevelExpUtility.GetPlayerMaxLevel());
 	}
 
 	private void OnLevelChanged(bool _1)
@@ -75,7 +75,7 @@ public class BattleResultPlayerExpUIController : BattleResultProcessUIController
 		if (m_needShowLevelUp)
 		{
 			ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-			CommonUITask.Instance.HandlePlayerLevelUp(projectUPlayerContext.GamePlayer._0024VdD(), OnPlayerLevelUpEnd);
+			CommonUITask.Instance.HandlePlayerLevelUp(projectUPlayerContext.GamePlayer._0024uiD(), OnPlayerLevelUpEnd);
 		}
 		TryEnd();
 	}

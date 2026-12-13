@@ -7,26 +7,26 @@ public class LBXiyouRelicTriggerEffectOnEnterWayPointWithCardPackCoinLimit : LBX
 	{
 	}
 
-	public void _0024jdd(XiyouEvent _1)
+	public void _0024lHd(XiyouEvent _1)
 	{
-		if (_1 is XiyouEventSelectWayPoint && m_env._0024rke() < _0024xnc())
+		if (_1 is XiyouEventSelectWayPoint && m_env._0024lQe() < _0024prc())
 		{
-			_0024wnc();
+			_0024orc();
 		}
 	}
 
-	private void _0024wnc()
+	private void _0024orc()
 	{
-		m_env._0024qke(_0024Wnc());
+		m_env._0024kQe(_0024Orc());
 	}
 
-	private int _0024Wnc()
+	private int _0024Orc()
 	{
-		return _0024Qnc().P1;
+		return _0024Irc().P1;
 	}
 
-	private int _0024xnc()
+	private int _0024prc()
 	{
-		return _0024Qnc().P2;
+		return _0024Irc().P2;
 	}
 }

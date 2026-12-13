@@ -213,7 +213,7 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 		}
 	}
 
-	public string MutationDes => ConfigDataUtils._0024kGb(MutationDesStrKey);
+	public string MutationDes => ConfigDataUtils._0024MGb(MutationDesStrKey);
 
 	[DebuggerNonUserCode]
 	public string LayerNameStrKey
@@ -228,7 +228,7 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 		}
 	}
 
-	public string LayerName => ConfigDataUtils._0024kGb(LayerNameStrKey);
+	public string LayerName => ConfigDataUtils._0024MGb(LayerNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuLevelInfo()

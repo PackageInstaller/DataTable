@@ -46,7 +46,7 @@ public class HomeCustomizeSlotSetting : MonoBehaviour, IPointerClickHandler, IEv
 	{
 		if (m_praticleTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024zob(m_praticleTransform);
+			Singleton<ParticleManager>.Instance._0024COb(m_praticleTransform);
 			m_praticleTransform = null;
 		}
 	}
@@ -55,7 +55,7 @@ public class HomeCustomizeSlotSetting : MonoBehaviour, IPointerClickHandler, IEv
 	{
 		if (m_praticleTransform == null && m_posInfo != null && m_posInfo.EffectId != 0)
 		{
-			m_praticleTransform = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+			m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 			{
 				EfxId = m_posInfo.EffectId,
 				Offset = new Vector3(0f, 0f, 0f),
@@ -93,7 +93,7 @@ public class HomeCustomizeSlotSetting : MonoBehaviour, IPointerClickHandler, IEv
 	{
 		if (m_posInfo != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_CustomizeSlotClick, this);
+			Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_CustomizeSlotClick, this);
 		}
 	}
 }

@@ -46,7 +46,7 @@ public class BattleActorAIUIController : UIControllerBase
 			aIDescItemUIController.SetActiveSafely(_1: false);
 		});
 		List<string> list = _1.BattleActor._0024cj();
-		list.AddRange(_1.BattleActor._0024KbC()._0024piA());
+		list.AddRange(_1.BattleActor._0024GFC()._0024LiA());
 		for (int num = 0; num < list.Count; num++)
 		{
 			if (m_descItems.Count <= num)

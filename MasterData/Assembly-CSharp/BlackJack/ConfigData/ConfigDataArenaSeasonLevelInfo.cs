@@ -162,7 +162,7 @@ public sealed class ConfigDataArenaSeasonLevelInfo : IMessage<ConfigDataArenaSea
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string LevelTextStrKey
@@ -177,7 +177,7 @@ public sealed class ConfigDataArenaSeasonLevelInfo : IMessage<ConfigDataArenaSea
 		}
 	}
 
-	public string LevelText => ConfigDataUtils._0024kGb(LevelTextStrKey);
+	public string LevelText => ConfigDataUtils._0024MGb(LevelTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaSeasonLevelInfo()

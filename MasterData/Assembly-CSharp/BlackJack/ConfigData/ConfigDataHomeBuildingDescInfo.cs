@@ -60,7 +60,7 @@ public sealed class ConfigDataHomeBuildingDescInfo : IMessage<ConfigDataHomeBuil
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataHomeBuildingDescInfo : IMessage<ConfigDataHomeBuil
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeBuildingDescInfo()

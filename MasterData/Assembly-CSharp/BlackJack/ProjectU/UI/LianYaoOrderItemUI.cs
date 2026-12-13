@@ -127,7 +127,7 @@ public class LianYaoOrderItemUI : UIControllerBase
 		m_progressObj.SetActiveSafely(_1: false);
 		m_dubleText.SetActiveSafely(_1: false);
 		m_specialText.SetActiveSafely(_1: false);
-		bool flag = m_furnace._0024Foc();
+		bool flag = m_furnace._0024XRc();
 		m_bGImage.SetActiveSafely(!flag);
 		m_weaponImage.SetActiveSafely(m_furnace.m_weaponId != 0);
 		if (m_furnace.m_weaponId != 0)
@@ -161,8 +161,8 @@ public class LianYaoOrderItemUI : UIControllerBase
 			return;
 		}
 		m_progressObj.SetActiveSafely(_1: true);
-		m_progressBar.fillAmount = Mathf.Clamp01(m_order._0024Zoc());
-		switch (m_order._0024AOc())
+		m_progressBar.fillAmount = Mathf.Clamp01(m_order._0024Rsc());
+		switch (m_order._0024Ssc())
 		{
 		case 1:
 			m_mainUiState.SetToUIStateExtra("Green", false, false);

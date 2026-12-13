@@ -38,7 +38,7 @@ public class JianghuPracticeEventAdditionalBuffUICtrl : UIControllerBase
 		if (eventLevelBonusBattleAssistIdForDisplay != 0)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(eventLevelBonusBattleAssistIdForDisplay);
-			m_conditionsText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_conditionsText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 	}
 }

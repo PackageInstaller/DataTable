@@ -98,7 +98,7 @@ public static class RotaryTableUtils
 		foreach (KeyValuePair<int, ConfigDataDiceTableSetting> item in ConfigDataLoader.Instance.GetAllConfigDataDiceTableSetting())
 		{
 			int _2 = 0;
-			if (GameStaticVar.gamePlayer != null && item.Value != null && GameStaticVar.gamePlayer._0024KlD(item.Value.ActivityID, out _2))
+			if (GameStaticVar.gamePlayer != null && item.Value != null && GameStaticVar.gamePlayer._0024AQD(item.Value.ActivityID, out _2))
 			{
 				return item.Value.ActivityID;
 			}
@@ -116,7 +116,7 @@ public static class RotaryTableUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CatDiceTable, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CatDiceTable, out var _))
 		{
 			if (_1)
 			{
@@ -138,7 +138,7 @@ public static class RotaryTableUtils
 			}
 			return false;
 		}
-		if (!activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -160,7 +160,7 @@ public static class RotaryTableUtils
 			}
 			return true;
 		}
-		if (activityInfo._0024ICe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo._0024UIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -173,17 +173,17 @@ public static class RotaryTableUtils
 
 	public static int GetHasExchangeTicketNum()
 	{
-		return GameStaticVar.gamePlayer._0024MOd(ExchangeTicketId, ItemType.ItemType_Item);
+		return GameStaticVar.gamePlayer._0024Qtd(ExchangeTicketId, ItemType.ItemType_Item);
 	}
 
 	public static int GetCurrentCycle()
 	{
-		return GameStaticVar.gamePlayer._0024NlD();
+		return GameStaticVar.gamePlayer._0024DQD();
 	}
 
 	public static bool HasGotCycleReward(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024PlD()?.Contains(_1) ?? false;
+		return GameStaticVar.gamePlayer._0024FQD()?.Contains(_1) ?? false;
 	}
 
 	public static bool IsCycleRewardCanGet()
@@ -250,14 +250,14 @@ public static class RotaryTableUtils
 		}
 		if (itemConfig.GetPathList.Count > 0)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotEnoughToPay), ConfigDataUtils._0024kGb(itemConfig.ItemNameStrKey)), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnoughToPay), ConfigDataUtils._0024MGb(itemConfig.ItemNameStrKey)), () =>
 			{
 				ItemApproachExtension.StartUITaskByItemApproachData(itemConfig.GetPathList.get_Item(0), _1);
 			}, null, MessageBoxType.Normal, _1: true);
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024kGb(itemConfig.ItemNameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(itemConfig.ItemNameStrKey)));
 		}
 	}
 
@@ -278,7 +278,7 @@ public static class RotaryTableUtils
 
 	public static int GetCurrentCell()
 	{
-		return GameStaticVar.gamePlayer._0024MlD();
+		return GameStaticVar.gamePlayer._0024CQD();
 	}
 
 	public static ItemInfo GetItemInfoByDropGroup(int _1)
@@ -338,7 +338,7 @@ public static class RotaryTableUtils
 			_1 = 0;
 			return list;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			Debug.LogErrorFormat("DiceTable exchange storeInfo is null , storeId = {0}", recycleStoreInstanceId.Value);
@@ -346,10 +346,10 @@ public static class RotaryTableUtils
 			return list;
 		}
 		_1 = recycleStoreInstanceId.Value;
-		foreach (ExchangeStoreItem item in exchangeStore._0024Shb())
+		foreach (ExchangeStoreItem item in exchangeStore._0024vhb())
 		{
-			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = item._0024fhb();
-			if (configDataExchangeStoreItemInfo != null && (configDataExchangeStoreItemInfo.SoldOutShow || !item._0024jhb()))
+			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = item._0024Hhb();
+			if (configDataExchangeStoreItemInfo != null && (configDataExchangeStoreItemInfo.SoldOutShow || !item._0024Lhb()))
 			{
 				list.Add(item);
 			}
@@ -363,11 +363,11 @@ public static class RotaryTableUtils
 		int hasExchangeTicketNum = GetHasExchangeTicketNum();
 		foreach (ExchangeStoreItem item in storeItemList)
 		{
-			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = item._0024fhb();
+			ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = item._0024Hhb();
 			if (configDataExchangeStoreItemInfo != null)
 			{
 				int _2 = 0;
-				bool flag = item._0024rhb(GameStaticVar.gamePlayer._0024VgD(), 1, out _2);
+				bool flag = item._0024Thb(GameStaticVar.gamePlayer._0024ulD(), 1, out _2);
 				bool flag2 = configDataExchangeStoreItemInfo.NeedItems.Count <= 0 || configDataExchangeStoreItemInfo.NeedItems.get_Item(0).Count <= hasExchangeTicketNum;
 				if (flag & flag2)
 				{

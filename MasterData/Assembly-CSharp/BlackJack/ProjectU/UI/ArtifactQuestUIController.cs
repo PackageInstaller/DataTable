@@ -89,9 +89,9 @@ public class ArtifactQuestUIController : UIControllerBase
 	[AutoBind("./Detail/LeftUpGroup/ScrollGroup/Scroll/ViewPort/Content/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_skillDesc;
 
-	public StaticActor StaticActor => GameStaticVar.gamePlayer._0024ahD(m_charId) as StaticActor;
+	public StaticActor StaticActor => GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor;
 
-	public WeaponInfo WeaponInfo => StaticActor._0024fid();
+	public WeaponInfo WeaponInfo => StaticActor._0024HMd();
 
 	public event Action<LBStaticActorProcessingAchievement> EventOnItemClick;
 
@@ -127,14 +127,14 @@ public class ArtifactQuestUIController : UIControllerBase
 	private void UpdateWeaponInfo()
 	{
 		WeaponInfo weaponInfo = WeaponInfo;
-		int num = StaticActor._0024wDC();
+		int num = StaticActor._0024RiC();
 		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = weaponInfo.Config.GradeInfos.get_Item(weaponInfo.Config.GradeInfos.Count - 1);
 		ConfigDataDivineWeaponInfo divineWeaponInfo = weaponInfo.Config.DivineWeaponInfo;
 		bool flag = num == 4;
 		m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		m_weaponImageGray.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		m_weaponImageState.SetToUIStateExtra(flag ? "Normal" : "Gray");
-		m_weaponNameText.text = ConfigDataUtils._0024kGb(configDataWeaponGradeInfo.NameStrKey);
+		m_weaponNameText.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
 		UpdateProp(configDataWeaponGradeInfo, flag ? num : (num + 1), weaponInfo);
 		UpdateSkillGroup(divineWeaponInfo);
 	}
@@ -148,12 +148,12 @@ public class ArtifactQuestUIController : UIControllerBase
 			return;
 		}
 		List<ConfigDataDivineWeaponEnhanceUnitLevelInfo> unitLevelInfos = configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos;
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = StaticActor._0024rGd(configDataDivineWeaponEnhanceUnitInfo.ID);
-		int index = (StaticActor._0024tGd(characterDivineWeaponEnhanceUnitInfo) ? (unitLevelInfos.Count - 1) : 0);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = StaticActor._0024Tld(configDataDivineWeaponEnhanceUnitInfo.ID);
+		int index = (StaticActor._0024Vld(characterDivineWeaponEnhanceUnitInfo) ? (unitLevelInfos.Count - 1) : 0);
 		ConfigDataDivineWeaponEnhanceUnitLevelInfo configDataDivineWeaponEnhanceUnitLevelInfo = unitLevelInfos.get_Item(index);
 		m_skillImage.sprite = AssetUtility.GetSprite(configDataDivineWeaponEnhanceUnitLevelInfo.Icon);
-		m_skillName.text = ConfigDataUtils._0024kGb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey);
-		m_skillDesc.text = ConfigDataUtils._0024kGb(configDataDivineWeaponEnhanceUnitLevelInfo.DescStrKey);
+		m_skillName.text = ConfigDataUtils._0024MGb(configDataDivineWeaponEnhanceUnitLevelInfo.NameStrKey);
+		m_skillDesc.text = ConfigDataUtils._0024MGb(configDataDivineWeaponEnhanceUnitLevelInfo.DescStrKey);
 	}
 
 	private void UpdateProp(ConfigDataWeaponGradeInfo _1, int _1, WeaponInfo _1)
@@ -163,7 +163,7 @@ public class ArtifactQuestUIController : UIControllerBase
 		ConfigDataWeaponEnhanceInfo configDataWeaponEnhanceInfo = ConfigDataLoader.Instance.GetConfigDataWeaponEnhanceInfo(enhanceLevel);
 		int num = ((configDataWeaponEnhanceInfo.Properties.Count > 0) ? configDataWeaponEnhanceInfo.Properties.get_Item(0).Value : 0);
 		bool flag = _1 != _1.Grade;
-		m_infoText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterWeaponTip1), enhanceLevel);
+		m_infoText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterWeaponTip1), enhanceLevel);
 		int weaponHpMax = WeaponUtils.GetWeaponHpMax(_1.Porperties, num);
 		int weaponHpMax2 = WeaponUtils.GetWeaponHpMax(configDataWeaponGradeInfo.Porperties, num);
 		m_propCtrlList.get_Item(0).ShowProp(weaponHpMax != 0 && weaponHpMax2 != 0, PropertiesId.PropertiesId_HpBaseMax, weaponHpMax, weaponHpMax2, flag);
@@ -205,10 +205,10 @@ public class ArtifactQuestUIController : UIControllerBase
 				artifactQuestItemUIController.EventOnItemClick += OnItemClick;
 				artifactQuestItemUIController.EventOnReward += OnReward;
 			}
-			LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = StaticActor._0024Hgd(achievement) as LBStaticActorProcessingAchievement;
+			LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = StaticActor._0024kKd(achievement) as LBStaticActorProcessingAchievement;
 			ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(achievement);
 			artifactQuestItemUIController.ShowItem(configDataCharacterAchievementInfo, lBStaticActorProcessingAchievement, num == 0);
-			if (lBStaticActorProcessingAchievement != null && !lBStaticActorProcessingAchievement._0024cgd())
+			if (lBStaticActorProcessingAchievement != null && !lBStaticActorProcessingAchievement._0024EKd())
 			{
 				num2 = num;
 			}

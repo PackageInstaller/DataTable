@@ -1184,7 +1184,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 	}
 
-	public string SceneName => ConfigDataUtils._0024kGb(SceneNameStrKey);
+	public string SceneName => ConfigDataUtils._0024MGb(SceneNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string AttackWinDescStrKey
@@ -1199,7 +1199,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 	}
 
-	public string AttackWinDesc => ConfigDataUtils._0024kGb(AttackWinDescStrKey);
+	public string AttackWinDesc => ConfigDataUtils._0024MGb(AttackWinDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DefendLoseDescStrKey
@@ -1214,7 +1214,7 @@ public sealed class ConfigDataBattleSceneInfo : IMessage<ConfigDataBattleSceneIn
 		}
 	}
 
-	public string DefendWinDesc => ConfigDataUtils._0024kGb(DefendLoseDescStrKey);
+	public string DefendWinDesc => ConfigDataUtils._0024MGb(DefendLoseDescStrKey);
 
 	private void GetAttackWinCondGroupsClient()
 	{

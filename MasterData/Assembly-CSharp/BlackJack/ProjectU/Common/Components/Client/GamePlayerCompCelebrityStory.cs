@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompCelebrityStory : GamePlayerCompCelebrityStoryBase, IGamePlayerCompCelebrityStory, IGamePlayerCompCelebrityStoryBase, IGamePlayerComp, IGamePlayerCelebrityStoryBase, IGamePlayerCelebrityStory
 {
-	private ICelebrityStoryDataContainer _0024yAb;
+	private ICelebrityStoryDataContainer _0024TCb;
 
 	public static List<CelebrifyStoryOriginPropType> m_propIds = new List<CelebrifyStoryOriginPropType>
 	{
@@ -29,36 +29,36 @@ public sealed class GamePlayerCompCelebrityStory : GamePlayerCompCelebrityStoryB
 		{
 			return false;
 		}
-		_0024yAb = _0024kPB()._0024Pmd() as ICelebrityStoryDataContainer;
+		_0024TCb = _0024fQB()._0024SQd() as ICelebrityStoryDataContainer;
 		return true;
 	}
 
-	public void _0024ePd(int _1, List<int> _1, Dictionary<int, int> _1, CelebrityStoryEventInfo _1)
+	public void _0024iud(int _1, List<int> _1, Dictionary<int, int> _1, CelebrityStoryEventInfo _1)
 	{
 		if (_1 != null && _1 != null && _1 != null)
 		{
-			_0024AnB(_1, _1, _1, ref _1, _1: false);
+			_0024ZNB(_1, _1, _1, ref _1, _1: false);
 		}
 	}
 
-	public void _0024EPd(int _1)
+	public void _0024Iud(int _1)
 	{
-		_0024yAb._0024Roe(_1);
+		_0024TCb._0024LUe(_1);
 	}
 
-	public void _0024fPd(int _1, CelebrityStoryEventInfo _1)
+	public void _0024jud(int _1, CelebrityStoryEventInfo _1)
 	{
-		_0024enB(_1, ref _1);
+		_0024doB(_1, ref _1);
 	}
 
-	public Dictionary<int, int> _0024FPd(int _1)
+	public Dictionary<int, int> _0024Jud(int _1)
 	{
 		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1);
 		if (configDataCelebrifyStoryEntryInfo == null)
 		{
 			return null;
 		}
-		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + _0024LGD(_1);
+		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + _0024kLD(_1);
 		Random random = new Random();
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (CelebrifyStoryOriginPropType propId in m_propIds)

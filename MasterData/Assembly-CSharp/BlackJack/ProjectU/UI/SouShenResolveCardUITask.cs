@@ -107,7 +107,7 @@ public class SouShenResolveCardUITask(string _1) : UITask(typeof(SouShenResolveC
 					actionOnFinish();
 				}
 			}
-			Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 			if (_1 != null)
 			{
 				_1(souShenResloveCardNetTask2.Result == 0);

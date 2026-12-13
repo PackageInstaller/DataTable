@@ -22,7 +22,7 @@ public class LoopEffectProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessLoopEffect.m_srcActor._0024EbC();
+		int num = actionProcessLoopEffect.m_srcActor._0024AFC();
 		if (actionProcessLoopEffect.m_isAdd)
 		{
 			if (actionProcessLoopEffect.m_tgtActor == null)
@@ -31,7 +31,7 @@ public class LoopEffectProcessClip : ActionProcessClip
 				End();
 				return;
 			}
-			int num2 = actionProcessLoopEffect.m_tgtActor._0024EbC();
+			int num2 = actionProcessLoopEffect.m_tgtActor._0024AFC();
 			BattleSceneActor sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(num);
 			SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<SceneActorBase>(num2);
 			if (sceneActor == null || sceneActor2 == null)
@@ -53,11 +53,11 @@ public class LoopEffectProcessClip : ActionProcessClip
 				End();
 				return;
 			}
-			Vector3 to = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform.position : sceneActor2.BoneBinder._0024fub(configDataCharacterEffectInfo.CharacterSocketType).position);
+			Vector3 to = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform.position : sceneActor2.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType).position);
 			BattleLineData battleLineData = new BattleLineData
 			{
 				m_fromId = sceneActor.ActorId,
-				m_from = sceneActor.BoneBinder._0024fub(configDataCharacterEffectInfo.CharacterSocketType).position,
+				m_from = sceneActor.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType).position,
 				m_toId = sceneActor2.ActorId,
 				m_to = to,
 				m_effectId = ChainId

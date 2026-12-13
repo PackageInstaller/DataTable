@@ -12,7 +12,7 @@ public static class ConfigDataUnrealSeaCTriditionalStyleMapFxInfoReflection
 
 	static ConfigDataUnrealSeaCTriditionalStyleMapFxInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CjNDb25maWdEYXRhVW5yZWFsU2VhQ1RyaWRpdGlvbmFsU3R5bGVNYXBGeElu\n            Zm8ucHJvdG8SFEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVm\n            aW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnByb3RvItgBCi1Db25maWdEYXRh\n            VW5yZWFsU2VhQ1RyaWRpdGlvbmFsU3R5bGVNYXBGeEluZm8SCgoCSUQYAiAB\n            KAUSDAoETmFtZRgDIAEoCRIRCglTZXR0aW5nSWQYBCABKAUSDAoEVHlwZRgF\n            IAEoBRI1CghTaG93Q29uZBgGIAMoCzIjLkJsYWNrSmFjay5Db25maWdEYXRh\n            LkNvbmRpdGlvbkluZm8SNQoISGlkZUNvbmQYByADKAsyIy5CbGFja0phY2su\n            Q29uZmlnRGF0YS5Db25kaXRpb25JbmZvYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CjNDb25maWdEYXRhVW5yZWFsU2VhQ1RyaWRpdGlvbmFsU3R5bGVNYXBGeElu\r\n            Zm8ucHJvdG8SFEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVm\r\n            aW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnByb3RvItgBCi1Db25maWdEYXRh\r\n            VW5yZWFsU2VhQ1RyaWRpdGlvbmFsU3R5bGVNYXBGeEluZm8SCgoCSUQYAiAB\r\n            KAUSDAoETmFtZRgDIAEoCRIRCglTZXR0aW5nSWQYBCABKAUSDAoEVHlwZRgF\r\n            IAEoBRI1CghTaG93Q29uZBgGIAMoCzIjLkJsYWNrSmFjay5Db25maWdEYXRh\r\n            LkNvbmRpdGlvbkluZm8SNQoISGlkZUNvbmQYByADKAsyIy5CbGFja0phY2su\r\n            Q29uZmlnRGF0YS5Db25kaXRpb25JbmZvYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -149,7 +149,7 @@ public sealed class ConfigDataSouShenFengYaoLuInfo : IMessage<ConfigDataSouShenF
 		}
 	}
 
-	public string AppearPlace => ConfigDataUtils._0024kGb(AppearPlaceStrKey);
+	public string AppearPlace => ConfigDataUtils._0024MGb(AppearPlaceStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockTipStrKey
@@ -164,7 +164,7 @@ public sealed class ConfigDataSouShenFengYaoLuInfo : IMessage<ConfigDataSouShenF
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024kGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenFengYaoLuInfo()

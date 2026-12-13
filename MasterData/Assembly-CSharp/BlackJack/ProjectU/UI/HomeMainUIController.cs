@@ -82,17 +82,17 @@ public sealed class HomeMainUIController : UIControllerBase
 	public void UpdateView()
 	{
 		UpdateCampTip();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024VVD();
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024nbe();
 		m_valueText.text = UIUtility.GetComplexChineseNumber(num);
 		m_valueText.SetActiveSafely(num != 0);
 		m_patternImage.enabled = num != 0;
-		int num2 = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_Home);
+		int num2 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_Home);
 		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeAuto, _1: false);
-		m_xianLingEntryButton.SetActiveSafely(flag && GameStaticVar.gamePlayer._0024UVD());
+		m_xianLingEntryButton.SetActiveSafely(flag && GameStaticVar.gamePlayer._0024mbe());
 		CommonUIStateController component = m_xianLingEntryButton.GetComponent<CommonUIStateController>();
 		if (flag)
 		{
-			bool flag2 = GameStaticVar.gamePlayer._0024TVD().IsAutoDataFull();
+			bool flag2 = GameStaticVar.gamePlayer._0024lbe().IsAutoDataFull();
 			m_redMark.SetActiveSafely(num2 > 0 && !flag2);
 			component.SetToUIStateExtra(flag2 ? "Full" : "Normal");
 		}
@@ -158,7 +158,7 @@ public sealed class HomeMainUIController : UIControllerBase
 	{
 		if (m_campButton != null)
 		{
-			m_campButton.GetComponent<RedPointComponent>()._0024cpb();
+			m_campButton.GetComponent<RedPointComponent>()._0024Fpb();
 		}
 		if (!(m_campTipObj != null))
 		{
@@ -208,7 +208,7 @@ public sealed class HomeMainUIController : UIControllerBase
 
 	private void OnEventOnItemClick(HomeBuildingType _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_Click, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Click, _1);
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -148,7 +148,7 @@ public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepe
 	{
 		Debug.Log("YunShanRepeatChallengeUITask.OnBattleButtonClick");
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024WZD(_1, out _2))
+		if (!GameStaticVar.gamePlayer._0024TFe(_1, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;
@@ -176,7 +176,7 @@ public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepe
 	{
 		Debug.Log("YunShanRepeatChallengeUITask.OnSweepButtonClick");
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024xZD(_1, out _2))
+		if (!GameStaticVar.gamePlayer._0024uFe(_1, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;

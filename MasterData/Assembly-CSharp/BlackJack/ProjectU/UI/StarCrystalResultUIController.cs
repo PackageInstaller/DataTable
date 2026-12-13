@@ -161,7 +161,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			m_imgOriSlot.SetSpriteSafely(sprite);
 		}
 		m_crystalRandomLst.ClearItem();
-		List<int> list = ((_1 > 0) ? PlayerContext.GamePlayer._0024FiD(_1, _1, _1) : new List<int>());
+		List<int> list = ((_1 > 0) ? PlayerContext.GamePlayer._0024VnD(_1, _1, _1) : new List<int>());
 		int num = list.IndexOf(_1);
 		if (num >= 0)
 		{
@@ -199,11 +199,11 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			}
 		}
 		m_resScroll.horizontalNormalizedPosition = 0f;
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(_1);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1);
 		if (staticActor != null)
 		{
-			m_iResID = staticActor._0024uHd(_1);
-			m_iProgress = staticActor._0024vHd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType);
+			m_iResID = staticActor._0024Wmd(_1);
+			m_iProgress = staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType);
 			if (m_iProgress == 0)
 			{
 				m_valueProgressBar.fillAmount = 1f;
@@ -214,7 +214,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 				m_valueProgressBar.fillAmount = (float)m_iProgress / 100f;
 				m_valueText.text = $"{m_iProgress}%";
 			}
-			int num3 = staticActor._0024HkC(_1);
+			int num3 = staticActor._0024eOC(_1);
 			m_OldItem.ShowInfo(num3);
 			if (m_OldItem.m_CrystalCfg != null)
 			{
@@ -237,7 +237,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 			m_starCrystalGroup.SetActiveSafely(_1: true);
 			m_condensationAgainButton.gameObject.SetActiveSafely(_1: true);
 			m_cancelButton.SetActiveSafely(_1: false);
-			ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024giD(_1, configDataDivineWeaponEnhanceUnitInfo.SlotType, _1);
+			ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(_1, configDataDivineWeaponEnhanceUnitInfo.SlotType, _1);
 			if (configDataStarCrystalCondense != null)
 			{
 				for (int j = 0; j < configDataStarCrystalCondense.NeedItems.Count; j++)
@@ -245,7 +245,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 					if (configDataStarCrystalCondense.NeedItems.get_Item(j).ItemType == ItemType.ItemType_Currency)
 					{
 						int count = configDataStarCrystalCondense.NeedItems.get_Item(j).Count;
-						long num4 = PlayerContext.GamePlayer._0024BeD((CurrencyType)configDataStarCrystalCondense.NeedItems.get_Item(j).ItemId);
+						long num4 = PlayerContext.GamePlayer._0024ajD((CurrencyType)configDataStarCrystalCondense.NeedItems.get_Item(j).ItemId);
 						if (count <= num4)
 						{
 							m_moneyValueText1.text = count.ToString();
@@ -259,7 +259,7 @@ public sealed class StarCrystalResultUIController : UIControllerBase
 				}
 			}
 			m_moneyIconImage2.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
-			int num5 = PlayerContext.GamePlayer._0024MOd(_1, ItemType.ItemType_Material);
+			int num5 = PlayerContext.GamePlayer._0024Qtd(_1, ItemType.ItemType_Material);
 			if (num5 > 0)
 			{
 				m_moneyValueText2.text = $"{num5}/1";

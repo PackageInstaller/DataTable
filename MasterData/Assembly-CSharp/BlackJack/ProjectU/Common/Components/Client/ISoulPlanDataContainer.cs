@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ISoulPlanDataContainer : ISoulPlanDataContainerBase
 {
-	IEnumerable<SoulFilterPlanInfo> _0024jaD();
+	IEnumerable<SoulFilterPlanInfo> _0024GfD();
 }

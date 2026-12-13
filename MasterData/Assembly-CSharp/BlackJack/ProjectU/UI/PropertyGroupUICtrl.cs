@@ -79,7 +79,7 @@ public class PropertyGroupUICtrl : UIControllerBase
 	{
 		mSuitButton.SetActiveSafely(_1: false);
 		propCtrlPool.ClearItem();
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<InstanceBagItem>(_1.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -130,10 +130,10 @@ public class PropertyGroupUICtrl : UIControllerBase
 	{
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ID);
 		UIUtility.SetRareImg(mQualityImg, configDataItemInfo.Rarity);
-		mTxtName.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		mTxtName.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		if (mTxtDes != null)
 		{
-			string text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+			string text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 			if ((object)mTxtDes != null)
 			{
 				mTxtDes.SetContentText(text);
@@ -179,7 +179,7 @@ public class PropertyGroupUICtrl : UIControllerBase
 					}
 				}
 			}
-			if (_1.Careers.Contains(_1._0024ibC()))
+			if (_1.Careers.Contains(_1._0024eFC()))
 			{
 				mEquipState.SetToUIStateExtra("Yellow");
 			}

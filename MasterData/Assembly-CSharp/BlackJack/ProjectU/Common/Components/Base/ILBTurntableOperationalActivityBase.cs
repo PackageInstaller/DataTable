@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBTurntableOperationalActivityBase : ILBOperationalActivityBase
 {
-	int _0024oCe();
+	int _0024aje();
 
-	IEnumerable<int> _0024OCe();
+	IEnumerable<int> _0024Aje();
 
-	int _0024pCe();
+	int _0024bje();
 }

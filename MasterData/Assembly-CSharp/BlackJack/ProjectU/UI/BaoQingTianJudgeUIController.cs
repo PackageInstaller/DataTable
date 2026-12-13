@@ -256,7 +256,7 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		m_processTips.gameObject.SetActiveSafely(_1: false);
 		m_openCountTips.gameObject.SetActiveSafely(_1: false);
 		SetYIYIExpression(YIYIPlayState.Normal);
-		BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024pdD(_1.m_config.CaseId);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024NiD(_1.m_config.CaseId);
 		if (baoQingTianCaseInfo != null && baoQingTianCaseInfo.IsCompletedCourtBattle && baoQingTianCaseInfo.Config.BattleSceneId != 0)
 		{
 			m_reviewGroup.gameObject.SetActiveSafely(_1: true);
@@ -290,7 +290,7 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		else if (_1.m_clue.Count < _1.m_config.AnswerList.Count)
 		{
 			m_processTips.gameObject.SetActiveSafely(_1: true);
-			m_processTips.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BaoQingTianJudgeTip), UIUtility.GetChineseNumbers(_1.AnswerNum)) + $" {_1.m_clue.Count}/{_1.AnswerNum}";
+			m_processTips.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BaoQingTianJudgeTip), UIUtility.GetChineseNumbers(_1.AnswerNum)) + $" {_1.m_clue.Count}/{_1.AnswerNum}";
 			m_yiyiController.SetYIYIState(YIYIPlayState.Normal);
 		}
 		else
@@ -307,7 +307,7 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		}
 		foreach (BaoQingTianQuestionUIController questionController in m_questionControllerList)
 		{
-			BaoQingTianQuestionInfo baoQingTianQuestionInfo = _1._0024vDb(questionController.m_config.ID);
+			BaoQingTianQuestionInfo baoQingTianQuestionInfo = _1._0024WDb(questionController.m_config.ID);
 			if (baoQingTianQuestionInfo == null || !baoQingTianQuestionInfo.IsCompleted)
 			{
 				return false;

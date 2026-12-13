@@ -123,7 +123,7 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 		m_sharebtn.onClick.AddListener(OnShare);
 		if (m_sharebtnState != null)
 		{
-			m_sharebtnState.SetToUIStateExtra("fenxiang");
+			m_sharebtnState.SetToUIStateExtra("baocun");
 		}
 		m_heroWrap.Init(m_staticHeroWrap);
 		m_videoCtrl = GameObjectUtility.AddControllerToGameObject<VideoCtrl>(m_videoGo);
@@ -184,7 +184,7 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 			{
 				m_heroWrap.Play(configDataCharacterPerformanceInfo.Animation, 0.2f);
 				AudioPlayUtility.PlaySpeechSound(configDataCharacterPerformanceInfo.Voice);
-				m_txtDlg.text = ConfigDataUtils._0024kGb(configDataCharacterPerformanceInfo.WordStrKey);
+				m_txtDlg.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
 				Debug.Log("Playperfromance");
 			}
 		}
@@ -241,7 +241,7 @@ public sealed class SelectCardUIShowEffectCtrl : UIControllerBase, IPointerClick
 			m_spriteOp.SetSprite((int)(configDataCharacterInfo.Rarity - 1));
 			m_showNextTimer = 0f;
 			m_commonUIState.SetToUIStateExtra(text);
-			m_txtName.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			m_txtName.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 			ActorSignCareerCtrl.SetInfo(configDataCharacterInfo.ID, m_propertyDummy);
 			UIUtility.SetRareImg(m_imgQuality, configDataCharacterInfo.Rarity, configDataCharacterInfo.ID);
 			m_imgQualityAdd.sprite = m_imgQuality.sprite;

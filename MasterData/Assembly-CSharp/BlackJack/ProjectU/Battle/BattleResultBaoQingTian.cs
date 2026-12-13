@@ -14,13 +14,13 @@ public class BattleResultBaoQingTian : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_caseId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(1);
+		m_caseId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
 	}
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024RdD(m_caseId);
+		return GameStaticVar.gamePlayer._0024qiD(m_caseId);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

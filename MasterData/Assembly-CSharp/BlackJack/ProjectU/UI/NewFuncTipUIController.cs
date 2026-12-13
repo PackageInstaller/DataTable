@@ -38,7 +38,7 @@ public class NewFuncTipUIController : UIControllerBase
 		{
 			if (item.Value.GameFunctionType == _1)
 			{
-				return ConfigDataUtils._0024kGb(item.Value.NameStrKey);
+				return ConfigDataUtils._0024MGb(item.Value.NameStrKey);
 			}
 		}
 		return string.Empty;

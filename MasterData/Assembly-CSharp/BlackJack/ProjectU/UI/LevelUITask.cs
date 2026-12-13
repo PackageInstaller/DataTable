@@ -176,11 +176,11 @@ public class LevelUITask(string _1) : UITask(_1)
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024nNb<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
+		Singleton<EventManager>.Instance._0024QNb<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
 	}
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024PNb<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
+		Singleton<EventManager>.Instance._0024tNb<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
 	}
 }

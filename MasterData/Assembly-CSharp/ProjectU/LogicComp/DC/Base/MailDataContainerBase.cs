@@ -18,15 +18,15 @@ public class MailDataContainerBase : IMailDataContainerBase
 
 	public void ClearInitedData()
 	{
-		m_ds.m_mailCache._0024bnb();
+		m_ds.m_mailCache._0024Enb();
 		m_ds.m_instanceId2CacheIndex.Clear();
 	}
 
 	public Mail AddMail(Mail _1)
 	{
-		int value = m_ds.m_mailCache._0024yMb(_1);
+		int value = m_ds.m_mailCache._0024Bnb(_1);
 		m_ds.m_instanceId2CacheIndex.Add(_1.InstanceId, value);
-		m_ds._0024scd();
+		m_ds._0024uGd();
 		return _1;
 	}
 
@@ -35,23 +35,23 @@ public class MailDataContainerBase : IMailDataContainerBase
 		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
 		{
 			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			m_ds.m_mailCache._0024zMb(num);
-			m_ds._0024scd();
+			m_ds.m_mailCache._0024Cnb(num);
+			m_ds._0024uGd();
 		}
 	}
 
 	public void ClearMailBox()
 	{
-		m_ds.m_mailCache._0024bnb();
+		m_ds.m_mailCache._0024Enb();
 		m_ds.m_instanceId2CacheIndex.Clear();
-		m_ds._0024scd();
+		m_ds._0024uGd();
 	}
 
 	public Mail FindMailByTemplateId(int _1)
 	{
-		foreach (Mail item in m_ds.m_mailCache._0024cnb())
+		foreach (Mail item in m_ds.m_mailCache._0024Fnb())
 		{
-			if (item._0024Rdd() == _1)
+			if (item._0024THd() == _1)
 			{
 				return item;
 			}
@@ -64,7 +64,7 @@ public class MailDataContainerBase : IMailDataContainerBase
 		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
 		{
 			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			return m_ds.m_mailCache._0024Anb(num).Data;
+			return m_ds.m_mailCache._0024enb(num).Data;
 		}
 		return null;
 	}
@@ -74,11 +74,11 @@ public class MailDataContainerBase : IMailDataContainerBase
 		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
 		{
 			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024Anb(num);
-			updateCache.Data._0024kjb();
+			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024enb(num);
+			updateCache.Data._0024Mjb();
 			updateCache.Data.ReadTime = _1;
 			updateCache.Dirty = true;
-			m_ds._0024scd();
+			m_ds._0024uGd();
 		}
 	}
 
@@ -87,17 +87,17 @@ public class MailDataContainerBase : IMailDataContainerBase
 		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
 		{
 			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024Anb(num);
-			updateCache.Data._0024jjb();
+			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024enb(num);
+			updateCache.Data._0024Ljb();
 			updateCache.Dirty = true;
-			m_ds._0024scd();
+			m_ds._0024uGd();
 		}
 	}
 
 	public void SetGlobalMailId(int _1)
 	{
 		m_ds.m_globalMailId = _1;
-		m_ds._0024scd();
+		m_ds._0024uGd();
 	}
 
 	public int GlobalMailId()
@@ -108,7 +108,7 @@ public class MailDataContainerBase : IMailDataContainerBase
 	public Mail GetFirstMail()
 	{
 		Mail mail = null;
-		foreach (Mail item in m_ds.m_mailCache._0024cnb())
+		foreach (Mail item in m_ds.m_mailCache._0024Fnb())
 		{
 			if (mail == null)
 			{
@@ -129,6 +129,6 @@ public class MailDataContainerBase : IMailDataContainerBase
 
 	public List<Mail> GetMails()
 	{
-		return m_ds.m_mailCache._0024Bnb();
+		return m_ds.m_mailCache._0024fnb();
 	}
 }

@@ -166,7 +166,7 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 	private void OnEnterSection(ConfigDataRiftReviewSectionInfo _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024VWD(_1.ID, out _2))
+		if (!GameStaticVar.gamePlayer._0024nce(_1.ID, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;
@@ -208,13 +208,13 @@ public class RiftReviewUITask(string _1) : UITask(typeof(RiftReviewUITask).Name)
 
 	private void ShowHard()
 	{
-		string value = PlayerPrefs.GetString(GameStaticVar.gamePlayer._0024PeD() + "RiftChapterDifficult");
+		string value = PlayerPrefs.GetString(GameStaticVar.gamePlayer._0024ojD() + "RiftChapterDifficult");
 		RiftChapterDifficult difficult = m_difficult;
 		if (string.IsNullOrEmpty(value))
 		{
 			ConfigDataRiftReviewDifficultyInfo difficultConf = RiftReviewUtils.GetDifficultConf(RiftChapterDifficult.RiftChapterDifficult_Difficult);
-			difficult = ((GameStaticVar.gamePlayer._0024VdD() < difficultConf.RecommendLevel) ? RiftChapterDifficult.RiftChapterDifficult_Hard : RiftChapterDifficult.RiftChapterDifficult_Difficult);
-			PlayerPrefs.SetString(GameStaticVar.gamePlayer._0024PeD() + "RiftChapterDifficult", "1");
+			difficult = ((GameStaticVar.gamePlayer._0024uiD() < difficultConf.RecommendLevel) ? RiftChapterDifficult.RiftChapterDifficult_Hard : RiftChapterDifficult.RiftChapterDifficult_Difficult);
+			PlayerPrefs.SetString(GameStaticVar.gamePlayer._0024ojD() + "RiftChapterDifficult", "1");
 			PlayerPrefs.Save();
 			RiftReviewDifficultySelectionUITask.StartUITask(m_difficult, difficult, OnDifficultyChange);
 		}

@@ -149,7 +149,7 @@ public class CaveRaidScrollUIController : UIControllerBase
 	public void RefreshItemList()
 	{
 		m_itemPool.ReleaseAll();
-		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024NOd<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
+		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
 		m_bagItemList.Sort((BagItem bagItem2, BagItem bagItem3) => bagItem2.m_itemId.CompareTo(bagItem3.m_itemId));
 		for (int num = 0; num < m_bagItemList.Count; num++)
 		{
@@ -300,7 +300,7 @@ public class CaveRaidScrollUIController : UIControllerBase
 			return;
 		}
 		List<int> deadActorList = new List<int>();
-		deadActorList.AddRange(GameStaticVar.gamePlayer._0024StD());
+		deadActorList.AddRange(GameStaticVar.gamePlayer._0024kYD());
 		CommonUITask.Instance.SetItemDescUseBtn(_1: true, ItemDescUIController.EUseBtnState.Use, () =>
 		{
 			ItemUseNetTask task = new ItemUseNetTask(itemId, itemType, 1);
@@ -312,12 +312,12 @@ public class CaveRaidScrollUIController : UIControllerBase
 				}
 				else
 				{
-					Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemUseSuccess, itemId, itemType);
+					Singleton<EventManager>.Instance._0024wNb(EventID.Bag_ItemUseSuccess, itemId, itemType);
 					CommonUITask.Instance.HideItemDescView();
 					int num = -1;
 					foreach (int item in deadActorList)
 					{
-						if (!GameStaticVar.gamePlayer._0024StD().Contains(item))
+						if (!GameStaticVar.gamePlayer._0024kYD().Contains(item))
 						{
 							num = item;
 							break;
@@ -326,7 +326,7 @@ public class CaveRaidScrollUIController : UIControllerBase
 					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 					if (configDataCharacterInfo != null)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidReviveActor), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidReviveActor), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 					}
 				}
 			};
@@ -431,7 +431,7 @@ public class CaveRaidScrollUIController : UIControllerBase
 
 	private bool CheckHaveAssistItem()
 	{
-		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024NOd<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
+		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
 		bool result = false;
 		for (int i = 0; i < m_bagItemList.Count; i++)
 		{

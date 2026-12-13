@@ -126,7 +126,7 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 				m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone += OnEventOneKeyCompletionDone;
 			}
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -135,7 +135,7 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 		{
 			m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone -= OnEventOneKeyCompletionDone;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -156,7 +156,7 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 	{
 		int curLevel = m_mainCtrl.m_curLevel;
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024piD(m_charId, m_stepInfo.StepId, curLevel, out _2))
+		if (GameStaticVar.gamePlayer._0024fND(m_charId, m_stepInfo.StepId, curLevel, out _2))
 		{
 			StartOneGrade(m_mainCtrl.m_curLevel);
 		}
@@ -180,7 +180,7 @@ public sealed class DestinyOneGradeUITask(string _1) : UITask(typeof(DestinyOneG
 				if (destinyOneGradeNetTask2.Result == 0)
 				{
 					Stop();
-					Singleton<EventManager>.Instance._0024SNb(EventID.CharacterOneClickDestinyOneGrade, m_charId, m_stepInfo.StepId);
+					Singleton<EventManager>.Instance._0024wNb(EventID.CharacterOneClickDestinyOneGrade, m_charId, m_stepInfo.StepId);
 				}
 				else
 				{

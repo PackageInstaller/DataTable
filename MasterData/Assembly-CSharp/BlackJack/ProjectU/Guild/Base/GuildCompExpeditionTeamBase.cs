@@ -19,19 +19,19 @@ public abstract class GuildCompExpeditionTeamBase : GuildCompBase, IGuildCompExp
 		{
 			return false;
 		}
-		m_compTalentBase = m_owner._0024qXc();
-		m_compMembersBase = m_owner._0024LXc();
+		m_compTalentBase = m_owner._0024mcC();
+		m_compMembersBase = m_owner._0024HcC();
 		return true;
 	}
 
-	public int _0024VWc()
+	public int _0024RbC()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMaxTeam) + m_compTalentBase._0024exc(GuildTalentTreeEffectType.GuildTalentTreeEffectType_MaxTeam);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMaxTeam) + m_compTalentBase._0024aBC(GuildTalentTreeEffectType.GuildTalentTreeEffectType_MaxTeam);
 	}
 
-	public int _0024wWc()
+	public int _0024sbC()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMaxTeamMember) + m_compTalentBase._0024exc(GuildTalentTreeEffectType.GuildTalentTreeEffectType_MaxTeamMember);
+		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMaxTeamMember) + m_compTalentBase._0024aBC(GuildTalentTreeEffectType.GuildTalentTreeEffectType_MaxTeamMember);
 	}
 
 	public virtual void GmResetExpeditionTeamCD(string _1)

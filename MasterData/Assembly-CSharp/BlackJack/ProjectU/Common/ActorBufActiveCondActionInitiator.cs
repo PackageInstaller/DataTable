@@ -9,8 +9,8 @@ public class ActorBufActiveCondActionInitiator : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		return _1._0024El()._0024gzC() == _1._0024al();
+		return _1._0024El()._0024iDd() == _1._0024al();
 	}
 }

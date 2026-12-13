@@ -140,7 +140,7 @@ public class SpiritLightUITask : UnchartedDailyUITask
 	{
 		if (GetCurGroupInfo() is SpiritLightGroupInfo spiritLightGroupInfo)
 		{
-			if (GameStaticVar.gamePlayer._0024aDD() < spiritLightGroupInfo.config.SweepEnergy)
+			if (GameStaticVar.gamePlayer._0024YiD() < spiritLightGroupInfo.config.SweepEnergy)
 			{
 				BuyEnergyUITask.StartUITask();
 			}

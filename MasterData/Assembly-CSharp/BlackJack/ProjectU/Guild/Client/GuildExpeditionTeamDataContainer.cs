@@ -20,13 +20,13 @@ public class GuildExpeditionTeamDataContainer : GuildExpeditionTeamDataContainer
 
 	public void SetUserTeam(int _1, List<int> _1)
 	{
-		m_ds.m_userTeamInfo._0024bh(_1, _1);
-		m_ds._0024scd();
+		m_ds.m_userTeamInfo._0024Bh(_1, _1);
+		m_ds._0024uGd();
 	}
 
 	public void SetTeamCD(int _1)
 	{
-		m_ds.m_userTeamInfo._0024Bh(_1, _1: true);
-		m_ds._0024scd();
+		m_ds.m_userTeamInfo._0024ch(_1, _1: true);
+		m_ds._0024uGd();
 	}
 }

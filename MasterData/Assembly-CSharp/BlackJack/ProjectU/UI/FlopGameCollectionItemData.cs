@@ -58,7 +58,7 @@ public class FlopGameCollectionItemData
 			{
 				return id.ToString();
 			}
-			return ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey);
+			return ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
 		}
 	}
 
@@ -71,7 +71,7 @@ public class FlopGameCollectionItemData
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey);
+			return ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
 		}
 	}
 
@@ -83,7 +83,7 @@ public class FlopGameCollectionItemData
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024kGb(collectionCfg.DescStrKey);
+			return ConfigDataUtils._0024MGb(collectionCfg.DescStrKey);
 		}
 	}
 

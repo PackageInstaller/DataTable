@@ -103,7 +103,7 @@ public class HomeXianLinDishUIController : UIControllerBase
 			}
 		}
 		UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, num, _1.Count);
-		List<int> list = GameStaticVar.gamePlayer._0024uVD();
+		List<int> list = GameStaticVar.gamePlayer._0024Lbe();
 		if (list.Count > 0)
 		{
 			HomeUtility.SetHomeAutoDishIds(list);
@@ -139,7 +139,7 @@ public class HomeXianLinDishUIController : UIControllerBase
 			m_currChooseDishCtrl = homeXianLinDishItemController;
 			break;
 		case HomeXianLinDishItemController.UIState.LockState:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeXianLinAutoFoodLock));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeXianLinAutoFoodLock));
 			break;
 		case HomeXianLinDishItemController.UIState.InuseState:
 			break;

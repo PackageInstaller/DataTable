@@ -163,18 +163,18 @@ public class AppointBorrowUIController : UIControllerBase
 	private void ShowTitle()
 	{
 		m_currencyUICtrl.ShowTitle();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
-		int num2 = GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Item);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
+		int num2 = GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Item);
 		m_hasCountText.text = num2.ToString();
-		m_FishText.text = GameStaticVar.gamePlayer._0024xod().ToString();
-		m_foodBoxEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024ADD());
-		m_foodBox2AppointEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024Xod());
+		m_FishText.text = GameStaticVar.gamePlayer._0024btd().ToString();
+		m_foodBoxEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024ziD());
+		m_foodBox2AppointEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024Btd());
 		int  = 0;
 		AppointUtils.GetAppointTotalCount(out var _2, out );
 		m_curTDailyRemainText.text = _2 + "/" + ;
 		AppointUtils.GetTotalCount(out _2, out );
 		m_highText.text = _2 + "/" + ;
-		MonthCard monthCard = GameStaticVar.gamePlayer._0024IuD(2);
+		MonthCard monthCard = GameStaticVar.gamePlayer._0024aZD(2);
 		if (monthCard != null)
 		{
 			m_borrowText.SetActiveSafely(monthCard.ExpiredTime >= GameStaticVar.playerContext.GetCurrServerTime());

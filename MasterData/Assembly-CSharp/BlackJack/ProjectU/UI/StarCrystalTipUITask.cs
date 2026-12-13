@@ -146,8 +146,8 @@ public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalT
 		if (m_artifactShowType == ArtifactShowType.My)
 		{
 			UIIntentReturnable obj = m_currIntent as UIIntentReturnable;
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(m_charId);
-			if (obj != null && staticActor != null && staticActor._0024HkC(m_unitId) == m_starCryId && StarCrystalReforgeUITask.StartUITask(m_charId, m_unitId) != null)
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_charId);
+			if (obj != null && staticActor != null && staticActor._0024eOC(m_unitId) == m_starCryId && StarCrystalReforgeUITask.StartUITask(m_charId, m_unitId) != null)
 			{
 				Stop();
 			}
@@ -156,7 +156,7 @@ public sealed class StarCrystalTipUITask(string _1) : UITask(typeof(StarCrystalT
 
 	public void OnIntensifyCb(UIControllerBase _1)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_charId) as StaticActor;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor;
 		if (m_currIntent is UIIntentReturnable uIIntentReturnable && staticActor != null)
 		{
 			StarCrystalUITask.StartUITask(uIIntentReturnable.PrevTaskIntent, m_charId, m_unitId);

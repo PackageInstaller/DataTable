@@ -125,33 +125,33 @@ public sealed class MailDetailUIController : UIControllerBase
 		if ((m_currentMailInfo != null) & _1)
 		{
 			m_titleText.SetActiveSafely(_1: true);
-			m_titleText.text = _1._0024pdd();
-			bool flag = _1._0024Ijb();
-			if (_1._0024Odd())
+			m_titleText.text = _1._0024rHd();
+			bool flag = _1._0024ljb();
+			if (_1._0024QHd())
 			{
 				m_rewardInfoPanel.SetActiveSafely(_1: true);
 				m_rewardInfoReadImage.SetActiveSafely(flag);
 				ShowAttachmentsUI(_1);
-				m_rewardInfoTimeText.text = UIUtility.TimeSpanToString(_1._0024Pdd(m_playerContext.GetCurrServerTime()));
-				if (_1._0024Kjb(m_playerContext.GetCurrServerTime()))
+				m_rewardInfoTimeText.text = UIUtility.TimeSpanToString(_1._0024RHd(m_playerContext.GetCurrServerTime()));
+				if (_1._0024njb(m_playerContext.GetCurrServerTime()))
 				{
-					m_rewardInfoTimeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendTip1);
+					m_rewardInfoTimeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip1);
 				}
 				m_rewardInfoGetBtn.SetActiveSafely(!flag);
-				m_rewardInfDescText.text = _1._0024Qdd();
-				m_rewardGoToButton.SetActiveSafely(flag && _1._0024sdd() != GameFunctionType.GameFunctionType_None);
+				m_rewardInfDescText.text = _1._0024SHd();
+				m_rewardGoToButton.SetActiveSafely(flag && _1._0024uHd() != GameFunctionType.GameFunctionType_None);
 			}
 			else
 			{
 				m_norInfoPanel.SetActiveSafely(_1: true);
-				m_norInfReadImage.SetActiveSafely(_1._0024Jjb());
-				m_noRewardInfoTimeText.text = UIUtility.TimeSpanToString(_1._0024Pdd(m_playerContext.GetCurrServerTime()));
-				if (_1._0024Kjb(m_playerContext.GetCurrServerTime()))
+				m_norInfReadImage.SetActiveSafely(_1._0024mjb());
+				m_noRewardInfoTimeText.text = UIUtility.TimeSpanToString(_1._0024RHd(m_playerContext.GetCurrServerTime()));
+				if (_1._0024njb(m_playerContext.GetCurrServerTime()))
 				{
-					m_noRewardInfoTimeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendTip3);
+					m_noRewardInfoTimeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip3);
 				}
-				m_norInfDescText.text = _1._0024Qdd();
-				m_norToToButton.SetActiveSafely(_1._0024sdd() != GameFunctionType.GameFunctionType_None);
+				m_norInfDescText.text = _1._0024SHd();
+				m_norToToButton.SetActiveSafely(_1._0024uHd() != GameFunctionType.GameFunctionType_None);
 			}
 			ShowAttachmentsUI(m_currentMailInfo);
 		}
@@ -167,7 +167,7 @@ public sealed class MailDetailUIController : UIControllerBase
 
 	private void ShowAttachmentsUI(Mail _1)
 	{
-		List<ItemInfo> list = _1._0024qdd();
+		List<ItemInfo> list = _1._0024sHd();
 		m_attachmentUICtrlPool.Deactive();
 		if (list == null)
 		{

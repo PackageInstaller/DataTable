@@ -38,7 +38,7 @@ public static class SelectCardUIUtil
 		{
 			if (_1 != null)
 			{
-				string arg = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+				string arg = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 				int num = (_1 ? 1 : 10);
 				_1.SetTextSafely($"{arg}x{num}");
 			}
@@ -48,20 +48,20 @@ public static class SelectCardUIUtil
 
 	public static int GetAllSelectedCountWithShare(int _1)
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
 		if (cardPoolInfo == null)
 		{
 			return 0;
 		}
-		int num = cardPoolInfo._0024lKb();
+		int num = cardPoolInfo._0024OKb();
 		if (cardPoolInfo.Config.PresentShareGroupId != 0)
 		{
 			foreach (int cardPoolId in ConfigDataLoader.Instance.GetConfigDataPresentFormShareGroupInfo(cardPoolInfo.Config.PresentShareGroupId).CardPoolIds)
 			{
 				if (cardPoolId != _1)
 				{
-					CardPoolInfo cardPoolInfo2 = GameStaticVar.gamePlayer._0024IRD(cardPoolId);
-					num += cardPoolInfo2._0024lKb();
+					CardPoolInfo cardPoolInfo2 = GameStaticVar.gamePlayer._0024axD(cardPoolId);
+					num += cardPoolInfo2._0024OKb();
 				}
 			}
 		}

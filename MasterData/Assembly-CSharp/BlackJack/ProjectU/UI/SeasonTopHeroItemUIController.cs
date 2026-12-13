@@ -36,14 +36,14 @@ public class SeasonTopHeroItemUIController : UIControllerBase
 			m_mainState.SetToUIStateExtra("None");
 			return;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1.CharId);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1.CharId);
 		if (staticActor == null)
 		{
 			staticActor = PeakArenaSeasonDataUtils.GetPeakArenaPublicBoxStaticActorWithPast(_1.CharId) as StaticActor;
 		}
 		m_heroItemCtrl.Initialize(new CharacterShowInfo(staticActor as StaticActor), -1, CharacterListItemUIController.CharacterListItemType.PVPSeasonData);
 		m_heroItemCtrl.EventOnHeroItemClick = OnHeroItemClick;
-		int num = _1._0024wJb(_1);
+		int num = _1._0024ZJb(_1);
 		m_staticValue.SetTextSafely(num);
 		m_mainState.SetToUIStateExtra((num > 0) ? "Common" : "None");
 	}

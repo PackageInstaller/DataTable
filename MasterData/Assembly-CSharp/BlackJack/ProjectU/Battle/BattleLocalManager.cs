@@ -66,7 +66,7 @@ public sealed class BattleLocalManager
 
 	public void UpdateUserId()
 	{
-		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024PeD();
+		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024ojD();
 	}
 
 	public bool Save2Local(BattleLocal _1, bool _1 = true)
@@ -81,7 +81,7 @@ public sealed class BattleLocalManager
 		{
 			return false;
 		}
-		ProBattleLocal message = PBTransformer._0024WVb(_1);
+		ProBattleLocal message = PBTransformer._0024bwb(_1);
 		return FileUtility.WriteBytes(_1, message.ToByteArray());
 	}
 
@@ -101,7 +101,7 @@ public sealed class BattleLocalManager
 		}
 		try
 		{
-			BattleRecord battleRecord = _1._0024mwA();
+			BattleRecord battleRecord = _1._0024NwA();
 			if (battleRecord == null)
 			{
 				_1 = "当前战斗记录尚未初始化";
@@ -143,12 +143,12 @@ public sealed class BattleLocalManager
 				_1 = "诊断战报不能覆盖当前账号的续战文件";
 				return false;
 			}
-			BattleLocal battleLocal = BattleLocal._0024ceb(battleType, battleRecord);
+			BattleLocal battleLocal = BattleLocal._0024Deb(battleType, battleRecord);
 			if (_1 is Battle4PVEArena battle4PVEArena)
 			{
 				battleLocal.m_arenaLocalParams = new BattlePVE4ArenaLocalParams();
-				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024uYA();
-				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024gyC();
+				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024VYA();
+				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024iCd();
 			}
 			if (!Save2Local(battleLocal, _1))
 			{
@@ -156,7 +156,7 @@ public sealed class BattleLocalManager
 				return false;
 			}
 			BattleLogManager.Instance.FlushLogToStream();
-			Debug.Log($"[BattleDiagnosticSave] path={_1}, randomSeed={battleRecord.m_randomSeed}, fightStep={_1._0024GUC()}, commandCount={battleRecord._0024Yeb()}");
+			Debug.Log($"[BattleDiagnosticSave] path={_1}, randomSeed={battleRecord.m_randomSeed}, fightStep={_1._0024IzC()}, commandCount={battleRecord._0024aEb()}");
 			return true;
 		}
 		catch (Exception ex)
@@ -188,20 +188,20 @@ public sealed class BattleLocalManager
 				return;
 			}
 			BattleType battleType = BattleStaticVar.battleType;
-			BattleRecord battleRecord = mainBattle._0024mwA();
+			BattleRecord battleRecord = mainBattle._0024NwA();
 			BattleReplayContext replayContext = Singleton<BattleManager>.Instance.replayContext;
 			if (replayContext != null && replayContext.isReplayReport && replayContext.battleRecord != null)
 			{
 				battleType = replayContext.battleType;
 				battleRecord = replayContext.battleRecord;
 			}
-			battleLocal = BattleLocal._0024ceb(battleType, battleRecord);
+			battleLocal = BattleLocal._0024Deb(battleType, battleRecord);
 			if (mainBattle is Battle4PVEArena)
 			{
 				Battle4PVEArena battle4PVEArena = mainBattle as Battle4PVEArena;
 				battleLocal.m_arenaLocalParams = new BattlePVE4ArenaLocalParams();
-				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024uYA();
-				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024gyC();
+				battleLocal.m_arenaLocalParams.m_arenaBattleId = battle4PVEArena._0024VYA();
+				battleLocal.m_arenaLocalParams.m_isAutoBattle = battle4PVEArena._0024iCd();
 			}
 		}
 		if (battleLocal != null)
@@ -248,7 +248,7 @@ public sealed class BattleLocalManager
 
 	private BattleLocal LoadLocalByPath(string _1)
 	{
-		DebugUtility._0024Odb("[BattleLocalManager] BattleLocalData load start " + _1);
+		DebugUtility._0024qdb("[BattleLocalManager] BattleLocalData load start " + _1);
 		if (string.IsNullOrEmpty(_1))
 		{
 			return null;
@@ -257,7 +257,7 @@ public sealed class BattleLocalManager
 		{
 			if (_1.EndsWith(".bin"))
 			{
-				return PBTransformer._0024wVb(ProtobufGoogleHelper.DeserializeObject<ProBattleLocal>(FileUtility.ReadBytes(_1)));
+				return PBTransformer._0024Awb(ProtobufGoogleHelper.DeserializeObject<ProBattleLocal>(FileUtility.ReadBytes(_1)));
 			}
 			if (_1.EndsWith(".json"))
 			{
@@ -271,7 +271,7 @@ public sealed class BattleLocalManager
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024Odb("[BattleLocalManager] BattleLocalData load fail " + ex);
+			DebugUtility._0024qdb("[BattleLocalManager] BattleLocalData load fail " + ex);
 		}
 		return null;
 	}
@@ -285,7 +285,7 @@ public sealed class BattleLocalManager
 		{
 			return JsonConvert.DeserializeObject<BattleRecord>(text);
 		}
-		DebugUtility._0024Odb("[BattleLocalManager] load DBCollectionBattleRecord json");
+		DebugUtility._0024qdb("[BattleLocalManager] load DBCollectionBattleRecord json");
 		return ConvertDBBattleRecord(jObject);
 	}
 
@@ -355,7 +355,7 @@ public sealed class BattleLocalManager
 		JToken jToken2 = _1.get_Item("ExtraInfo");
 		if (jToken2 != null && jToken2.Type != JTokenType.Null)
 		{
-			DebugUtility._0024pdb("[BattleLocalManager] DBCollectionBattleRecord ExtraInfo is not supported");
+			DebugUtility._0024Qdb("[BattleLocalManager] DBCollectionBattleRecord ExtraInfo is not supported");
 		}
 		return battleRecord;
 	}
@@ -386,7 +386,7 @@ public sealed class BattleLocalManager
 				fightCmd.m_extraInfo.m_battleTeamType = (BattleTeamType)GetDBValue(jObject2, "TeamType", 0);
 				fightCmd.m_extraInfo.m_isForce = GetDBValue(jObject2, "IsForce", _1: false);
 			}
-			_1._0024xeb(fightCmd);
+			_1._0024Yeb(fightCmd);
 		}
 	}
 

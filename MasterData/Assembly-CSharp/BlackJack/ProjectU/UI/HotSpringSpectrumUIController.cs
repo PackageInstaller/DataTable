@@ -61,7 +61,7 @@ public class HotSpringSpectrumUIController : UIControllerBase
 		m_confs = _1;
 		m_maxPage = _1.Count / 5 - 1;
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
-		m_page = (festivalInfo._0024gde() - 1) / 5;
+		m_page = (festivalInfo._0024sje() - 1) / 5;
 		ShowList();
 		ShowTitle();
 	}
@@ -97,7 +97,7 @@ public class HotSpringSpectrumUIController : UIControllerBase
 	private void ShowTitle()
 	{
 		ShowRewardListInfo valueSafely = m_confs.GetValueSafely(5 * m_page);
-		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(FestivalUtility.GetFestivalInfo()._0024fde(), valueSafely.m_level);
+		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(FestivalUtility.GetFestivalInfo()._0024rje(), valueSafely.m_level);
 		m_titleText.text = config.PageTitle;
 	}
 

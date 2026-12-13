@@ -10,27 +10,27 @@ public class CommonActorCompStarCrystalFake : CommonActorCompBase, ICommonActorC
 	{
 	}
 
-	public Dictionary<int, int> _0024hkC()
+	public Dictionary<int, int> _0024DOC()
 	{
 		return new Dictionary<int, int>();
 	}
 
-	public int _0024HkC(int _1)
+	public int _0024eOC(int _1)
 	{
 		return 0;
 	}
 
-	public int _0024ikC()
+	public int _0024EOC()
 	{
 		return 0;
 	}
 
-	public int _0024IkC(int _1, int _1)
+	public int _0024fOC(int _1, int _1)
 	{
 		return 0;
 	}
 
-	public void _0024jkC(Action _1)
+	public void _0024FOC(Action _1)
 	{
 	}
 }

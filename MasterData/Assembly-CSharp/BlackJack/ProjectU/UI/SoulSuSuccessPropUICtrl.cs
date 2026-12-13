@@ -29,7 +29,7 @@ public class SoulSuSuccessPropUICtrl : UIControllerBase
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
 		UIUtility.SetCharacterPropImg(m_iconImage, _1);
 		m_titleText.text = configDataPropertiesInfo.Name;
-		m_text.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+		m_text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
 		m_stateCtrl.SetToUIStateExtra(_1 ? "Locked" : "UnLocked");
 	}
 

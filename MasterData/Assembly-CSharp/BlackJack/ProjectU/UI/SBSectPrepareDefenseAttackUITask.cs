@@ -89,9 +89,9 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 	{
 		get
 		{
-			SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024JVd();
+			SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024TaD();
 			Dictionary<int, ConfigDataSelfBuildSectCityInfo> allConfigDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectCityInfo();
-			foreach (SBSectCityInfo item in GameStaticVar.gamePlayer._0024iVd())
+			foreach (SBSectCityInfo item in GameStaticVar.gamePlayer._0024saD())
 			{
 				if (!m_unlockCityDefenseInfos.ContainsKey(item.Id) && ConfigDataSelfBuildSectCityLevelInfo.GetCityLevelInfo(item.Id, item.Level) != null)
 				{
@@ -127,8 +127,8 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 			}
 			if (sBSectDefenceInfo != null)
 			{
-				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
-				int num = ((sBSectChallengeInfo == null || sBSectChallengeInfo.DefenderSummaryInfo == null) ? GameStaticVar.gamePlayer._0024VdD() : sBSectChallengeInfo.DefenderSummaryInfo.Level);
+				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+				int num = ((sBSectChallengeInfo == null || sBSectChallengeInfo.DefenderSummaryInfo == null) ? GameStaticVar.gamePlayer._0024uiD() : sBSectChallengeInfo.DefenderSummaryInfo.Level);
 				foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in sBSectDefenceInfo.CityDefenceInfos)
 				{
 					if (m_unlockCityDefenseInfos.ContainsKey(cityDefenceInfo.Key))
@@ -141,7 +141,7 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 						m_unlockCityDefenseInfos.get_Item(cityDefenceInfo.Key).Unlocked = true;
 						m_unlockCityDefenseInfos.get_Item(cityDefenceInfo.Key).Deployed = cityDefenceInfo.Value.CharInfos.Count > 0;
 						m_unlockCityDefenseInfos.get_Item(cityDefenceInfo.Key).Captured = false;
-						m_unlockCityDefenseInfos.get_Item(cityDefenceInfo.Key).TotalPower = sBSectDefenceInfo._0024qlb(cityDefenceInfo.Key, num);
+						m_unlockCityDefenseInfos.get_Item(cityDefenceInfo.Key).TotalPower = sBSectDefenceInfo._0024Tlb(cityDefenceInfo.Key, num);
 					}
 				}
 			}
@@ -249,7 +249,7 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 		{
 			return;
 		}
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 		if (m_challengeInfo != null)
 		{
 			MatchedUserSummary = new SBSectMatchUserSummary(sBSectChallengeInfo.DefenderInfo.PlayerInfo, sBSectChallengeInfo.DefenderSummaryInfo);
@@ -287,7 +287,7 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -440,8 +440,8 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 					}
 					else
 					{
-						Singleton<EventManager>.Instance._0024pNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
-						Singleton<EventManager>.Instance._0024MNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
+						Singleton<EventManager>.Instance._0024SNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
+						Singleton<EventManager>.Instance._0024qNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
 					}
 					ShowOrHideLayer(_1: false, m_layerArray[0]);
 				});
@@ -451,9 +451,9 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 
 	private void OnChallengeTimeOut()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SBSect_ChallengeEnd, OnChallengeTimeOut);
 		AttackResultData result = Singleton<SBSectAttackResultLocalDataManager>.Instance.GetResult();
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 		if (result != null && sBSectChallengeInfo != null && result.ChallengeInstanceId == sBSectChallengeInfo.InstanceId)
 		{
 			ShowAttackResultUI(result);
@@ -516,7 +516,7 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 
 	private void OnGiveUpClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024CYD(out var ))
+		if (!GameStaticVar.gamePlayer._0024Aee(out var ))
 		{
 			AttackResultData result = Singleton<SBSectAttackResultLocalDataManager>.Instance.GetResult();
 			if (result != null && result.ChallengeInstanceId == m_challengeInfo.InstanceId)
@@ -532,7 +532,7 @@ public sealed class SBSectPrepareDefenseAttackUITask(string _1) : UITask(typeof(
 			return;
 		}
 		string format = StringTableId.StringTableId_SBSectGiveUpConfirm.GetString().Replace("\\n", "\n");
-		SBSectBattleSettlementRuleHelper._0024rlb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, m_challengeInfo.GetTotalMorale, out var _, out var _3);
+		SBSectBattleSettlementRuleHelper._0024Ulb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, m_challengeInfo.GetTotalMorale, out var _, out var _3);
 		MessageBox.Show(string.Format(format, $"{_3:+#;-#;0}"), () =>
 		{
 			SBSectAttackGiveUpNetTask sBSectAttackGiveUpNetTask = new SBSectAttackGiveUpNetTask();

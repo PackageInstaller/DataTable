@@ -65,7 +65,7 @@ public sealed class WorldMapEventListUIController : UIControllerBase
 		PointNode = _1 as PointNode;
 		m_sweepItemId = 0;
 		m_itemPool.Deactive();
-		foreach (IPointEvent item in _1._0024FFE())
+		foreach (IPointEvent item in _1._0024wME())
 		{
 			if (WorldMapUtil.CanEventStart(item))
 			{
@@ -78,7 +78,7 @@ public sealed class WorldMapEventListUIController : UIControllerBase
 					worldMapEventItemUIController.EventOnBless += OnBlessCb;
 					worldMapEventItemUIController.EventOnSweepCb += OnEventSweepCb;
 				}
-				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024vfE().EventId);
+				ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024LME().EventId);
 				if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.IsSweep && configDataWayPointEventLogicFuncInfo.ItemId != 0)
 				{
 					m_sweepItemId = configDataWayPointEventLogicFuncInfo.ItemId;
@@ -95,7 +95,7 @@ public sealed class WorldMapEventListUIController : UIControllerBase
 			m_borderImage.SetActiveSafely(_1: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_sweepItemId);
 			m_sweepIconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_sweepTextNum.text = m_playerContext.GamePlayer._0024MOd(m_sweepItemId, configDataItemInfo.ItemType).ToString();
+			m_sweepTextNum.text = m_playerContext.GamePlayer._0024Qtd(m_sweepItemId, configDataItemInfo.ItemType).ToString();
 		}
 		else
 		{

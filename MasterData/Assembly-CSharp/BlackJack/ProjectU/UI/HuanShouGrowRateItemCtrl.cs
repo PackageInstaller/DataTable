@@ -27,7 +27,7 @@ public class HuanShouGrowRateItemCtrl : UIControllerBase
 		if (configDataPropertiesInfo != null)
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataPropertiesInfo.SmallIconImage);
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		}
 	}
 }

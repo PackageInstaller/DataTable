@@ -164,7 +164,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameKey);
+	public string Name => ConfigDataUtils._0024MGb(NameKey);
 
 	[DebuggerNonUserCode]
 	public string ActiveConditionStrKey
@@ -179,7 +179,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string ActiveConditionStr => ConfigDataUtils._0024kGb(ActiveConditionStrKey);
+	public string ActiveConditionStr => ConfigDataUtils._0024MGb(ActiveConditionStrKey);
 
 	[DebuggerNonUserCode]
 	public string FeatureTermStrKey
@@ -194,7 +194,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalPlateInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string FeatureTermStr => ConfigDataUtils._0024kGb(FeatureTermStrKey);
+	public string FeatureTermStr => ConfigDataUtils._0024MGb(FeatureTermStrKey);
 
 	public static List<ConfigDataSBSectHuanShouCrystalPlateInfo> GetSeasonAllHuanShouCrystalPlate(int _1)
 	{

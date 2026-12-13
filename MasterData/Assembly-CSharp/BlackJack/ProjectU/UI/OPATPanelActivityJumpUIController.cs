@@ -165,27 +165,27 @@ public class OPATPanelActivityJumpUIController : OPATPanelBaseUIController
 
 	private bool GetItemId(ref int _1, ref ItemType _1)
 	{
-		if (ActivityInfo == null || ActivityInfo._0024ECe() == null || ActivityInfo._0024ECe().OperationalActivityParms.Count < 1)
+		if (ActivityInfo == null || ActivityInfo._0024QIe() == null || ActivityInfo._0024QIe().OperationalActivityParms.Count < 1)
 		{
 			return false;
 		}
-		if (ActivityInfo._0024ECe().ActivityType == OperationalActivityType.OperationalActivityType_WindowJump)
+		if (ActivityInfo._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_WindowJump)
 		{
 			_1 = ItemType.ItemType_Character;
-			if (Enum.IsDefined(typeof(ItemType), ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0).P3))
+			if (Enum.IsDefined(typeof(ItemType), ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P3))
 			{
-				_1 = (ItemType)ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0).P3;
+				_1 = (ItemType)ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P3;
 			}
-			_1 = ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0).P2;
+			_1 = ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2;
 		}
 		else
 		{
 			_1 = ItemType.ItemType_Character;
-			if (Enum.IsDefined(typeof(ItemType), ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0).P2))
+			if (Enum.IsDefined(typeof(ItemType), ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2))
 			{
-				_1 = (ItemType)ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0).P2;
+				_1 = (ItemType)ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2;
 			}
-			_1 = ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1;
+			_1 = ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		}
 		return true;
 	}

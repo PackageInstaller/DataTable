@@ -98,7 +98,7 @@ public class BotGameAssistUserItemUIController : UIControllerBase
 	{
 		if (EventOnButtonClick != null && m_userInfo != null)
 		{
-			EventOnButtonClick(m_userInfo._0024Wfb());
+			EventOnButtonClick(m_userInfo._0024yfb());
 		}
 	}
 }

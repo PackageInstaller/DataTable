@@ -141,7 +141,7 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 		{
 		case SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup:
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024czD(_1);
+			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024aEe(_1);
 			m_groupName = SouShenCardGroupEditUtil.GetGroupName(souShenCardGroupInfo);
 			m_monsterRefinerId = souShenCardGroupInfo.MonsterRefinerId;
 			m_cardCount = SouShenCardGroupEditUtil.GetGroupCardCount(souShenCardGroupInfo);
@@ -152,10 +152,10 @@ public class SouShenPvpSelectCardGroupDetailPanelUIController : UIControllerBase
 			{
 				m_cardDic.Add(value.Id, 1);
 				m_charCardCount++;
-				SouShenCharacterCard souShenCharacterCard = GameStaticVar.gamePlayer._0024bWd(m_param, value.Id);
+				SouShenCharacterCard souShenCharacterCard = GameStaticVar.gamePlayer._0024lbD(m_param, value.Id);
 				if (souShenCharacterCard != null)
 				{
-					m_cardCostDic.Add(value.Id, souShenCharacterCard._0024GXd() / 100);
+					m_cardCostDic.Add(value.Id, souShenCharacterCard._0024QcD() / 100);
 					continue;
 				}
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo3 = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(value.Id);

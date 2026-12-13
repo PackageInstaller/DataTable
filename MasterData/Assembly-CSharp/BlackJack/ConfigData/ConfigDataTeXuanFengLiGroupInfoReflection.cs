@@ -12,7 +12,7 @@ public static class ConfigDataTeXuanFengLiGroupInfoReflection
 
 	static ConfigDataTeXuanFengLiGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhVGVYdWFuRmVuZ0xpR3JvdXBJbmZvLnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byJCCh9Db25maWdEYXRhVGVYdWFuRmVuZ0xpR3Jv\n            dXBJbmZvEgoKAklEGAIgASgFEhMKC0NhcmRQb29sSWRzGAMgAygFYgZwcm90\n            bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhVGVYdWFuRmVuZ0xpR3JvdXBJbmZvLnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byJCCh9Db25maWdEYXRhVGVYdWFuRmVuZ0xpR3Jv\r\n            dXBJbmZvEgoKAklEGAIgASgFEhMKC0NhcmRQb29sSWRzGAMgAygFYgZwcm90\r\n            bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

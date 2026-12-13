@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024wGA;
+	private int _0024zGA;
 
 	[CompilerGenerated]
-	private int _0024WGA;
+	private int _0024ZGA;
 
 	[CompilerGenerated]
-	private int _0024xGA;
+	private int _0024ahA;
 
 	[CompilerGenerated]
-	private int _0024XGA;
+	private int _0024AhA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024wGA;
+			return _0024zGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024wGA = value;
+			_0024zGA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCom
 		[CompilerGenerated]
 		get
 		{
-			return _0024WGA;
+			return _0024ZGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WGA = value;
+			_0024ZGA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCom
 		[CompilerGenerated]
 		get
 		{
-			return _0024xGA;
+			return _0024ahA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024xGA = value;
+			_0024ahA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCom
 		[CompilerGenerated]
 		get
 		{
-			return _0024XGA;
+			return _0024AhA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024XGA = value;
+			_0024AhA = value;
 		}
 	}
 
@@ -83,6 +83,6 @@ public class RawBattleCommandSetReInforceActorInFormation : AbstractRawBattleCom
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} CharId:{CharId} SkillId:{SkillId} SkinId:{SkinId} Star:{Star}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} CharId:{CharId} SkillId:{SkillId} SkinId:{SkinId} Star:{Star}";
 	}
 }

@@ -29,7 +29,7 @@ public static class YunShanUIUtility
 		ILBOperationalActivityBase activityInfo = YunShanBigMapUIUtil.GetActivityInfo();
 		if (activityInfo != null)
 		{
-			RepeatedField<ActivityParam> operationalActivityParms = activityInfo._0024ECe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = activityInfo._0024QIe().OperationalActivityParms;
 			if (operationalActivityParms.Count > 0)
 			{
 				return operationalActivityParms.get_Item(0).P1;
@@ -93,7 +93,7 @@ public static class YunShanUIUtility
 	{
 		if (_1 != 0)
 		{
-			return GameStaticVar.gamePlayer._0024fAD(_1, _1);
+			return GameStaticVar.gamePlayer._0024DFD(_1, _1);
 		}
 		return true;
 	}
@@ -101,13 +101,13 @@ public static class YunShanUIUtility
 	public static bool CanGetAreaReward(int _1)
 	{
 		int _2 = 0;
-		return GameStaticVar.gamePlayer._0024sZD(_1, out _2);
+		return GameStaticVar.gamePlayer._0024pFe(_1, out _2);
 	}
 
 	public static bool HasGetAreaReward(int _1)
 	{
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024sZD(_1, out _2);
+		GameStaticVar.gamePlayer._0024pFe(_1, out _2);
 		return _2 == 12896;
 	}
 
@@ -148,7 +148,7 @@ public static class YunShanUIUtility
 	public static bool IsGuardUnlock(int _1, bool _1)
 	{
 		ConfigDataYunShanEntryInfo configDataYunShanEntryInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(_1);
-		if (configDataYunShanEntryInfo != null && GameStaticVar.gamePlayer._0024fAD(_1, configDataYunShanEntryInfo.UnlockGuardEventId))
+		if (configDataYunShanEntryInfo != null && GameStaticVar.gamePlayer._0024DFD(_1, configDataYunShanEntryInfo.UnlockGuardEventId))
 		{
 			return true;
 		}
@@ -162,15 +162,15 @@ public static class YunShanUIUtility
 	public static void GetGuardInfo(int _1, int _1, out YunShanGuardInfo _1, out YunShanGuardInfo _1)
 	{
 		_1 = (_1 = null);
-		YunShanActorInfo yunShanActorInfo = GameStaticVar.gamePlayer._0024ozd(_1, _1);
+		YunShanActorInfo yunShanActorInfo = GameStaticVar.gamePlayer._0024LeD(_1, _1);
 		if (yunShanActorInfo == null)
 		{
 			return;
 		}
 		ushort num = 0;
-		foreach (int item in yunShanActorInfo._0024snb())
+		foreach (int item in yunShanActorInfo._0024Vnb())
 		{
-			YunShanGuardInfo yunShanGuardInfo = GameStaticVar.gamePlayer._0024Qzd(_1, item);
+			YunShanGuardInfo yunShanGuardInfo = GameStaticVar.gamePlayer._0024oeD(_1, item);
 			if (yunShanGuardInfo != null)
 			{
 				switch (num)
@@ -194,9 +194,9 @@ public static class YunShanUIUtility
 			return false;
 		}
 		bool flag = false;
-		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024Ozd(_1))
+		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024meD(_1))
 		{
-			if (item._0024Snb(0) <= 0 || item._0024Snb(1) <= 0)
+			if (item._0024wnb(0) <= 0 || item._0024wnb(1) <= 0)
 			{
 				flag = true;
 				break;
@@ -211,7 +211,7 @@ public static class YunShanUIUtility
 
 	public static bool HasFreeEscort(int _1)
 	{
-		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024qzd(_1))
+		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024NeD(_1))
 		{
 			if (item.CharId <= 0)
 			{
@@ -223,7 +223,7 @@ public static class YunShanUIUtility
 
 	public static bool CheckGuardIsUnlock(int _1, int _1)
 	{
-		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024qzd(_1))
+		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024NeD(_1))
 		{
 			if (item.ItemId == _1)
 			{

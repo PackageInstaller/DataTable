@@ -58,7 +58,7 @@ public class CaveRaidLotteryUIController : UIControllerBase
 		{
 			ItemInfo itemInfo = configDataMountainLotteryEventInfo.Price.get_Item(0);
 			UIUtility.SetItemRarityIcon(m_iconImage, itemInfo.ItemId, itemInfo.ItemType);
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidLotteryText);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidLotteryText);
 			m_confirmText.text = string.Format(format, UIUtility.GetItemName(itemInfo.ItemId, itemInfo.ItemType), itemInfo.Count);
 		}
 		PlayShow();

@@ -10,10 +10,10 @@ public sealed class CelebrityStoryDataSection : CelebrityStoryDataSectionBase, I
 	{
 		ClearInitedData();
 		CelebrityStoryDataSectionNtf celebrityStoryDataSectionNtf = _1 as CelebrityStoryDataSectionNtf;
-		_0024jcb((ushort)celebrityStoryDataSectionNtf.Version, (ushort)celebrityStoryDataSectionNtf.Version);
+		_0024Kcb((ushort)celebrityStoryDataSectionNtf.Version, (ushort)celebrityStoryDataSectionNtf.Version);
 		foreach (ProCelebrityStoryEntryInfo entryInfo in celebrityStoryDataSectionNtf.EntryInfos)
 		{
-			CelebrityStoryEntryInfo celebrityStoryEntryInfo = PBTransformer._0024DXb(entryInfo);
+			CelebrityStoryEntryInfo celebrityStoryEntryInfo = PBTransformer._0024jXb(entryInfo);
 			if (celebrityStoryEntryInfo != null)
 			{
 				m_entryInfos.set_Item(celebrityStoryEntryInfo.EntryId, celebrityStoryEntryInfo);

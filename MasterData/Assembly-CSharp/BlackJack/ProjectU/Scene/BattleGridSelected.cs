@@ -13,7 +13,7 @@ public class BattleGridSelected : BattleGridPrefab
 	{
 		m_gameObject.transform.localScale = Vector3.one;
 		m_gameObject.transform.rotation = Quaternion.identity;
-		m_gameObject.GetOrAddComponent<TweenScale3D>()._0024pub();
+		m_gameObject.GetOrAddComponent<TweenScale3D>()._0024Tub();
 		m_decalMeshFilter = m_gameObject.GetOrAddComponent<MeshFilter>();
 		m_decalMeshRenderer = m_gameObject.GetOrAddComponent<MeshRenderer>();
 		m_decalMeshRenderer.lightProbeUsage = LightProbeUsage.Off;

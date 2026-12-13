@@ -33,7 +33,7 @@ public class ShowCombatUIPanelProcessClip : ProcessClip
 				skillId = skillId,
 				onEnd = End
 			};
-			Singleton<EventManager>.Instance._0024sNb(EventID.CombatFlow_OnShowCombatUIPanel, combatActorWrap);
+			Singleton<EventManager>.Instance._0024VNb(EventID.CombatFlow_OnShowCombatUIPanel, combatActorWrap);
 		}
 		else
 		{

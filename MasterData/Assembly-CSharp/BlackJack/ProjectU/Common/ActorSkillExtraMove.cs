@@ -10,13 +10,13 @@ public class ActorSkillExtraMove : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		_0024NeA()._0024rI(m_conf.FuncParams.get_Item(0));
-		m_owner._0024bab();
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
-		actionProcessAttackBase._0024KZA(m_owner._0024EbC());
-		m_owner._0024WZA(m_owner, actionProcessAttackBase?.m_id ?? 0, 0);
-		m_owner._0024bab();
+		_0024LeA()._0024rI(m_conf.FuncParams.get_Item(0));
+		m_owner._0024Cab();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		actionProcessAttackBase._0024mZA(m_owner._0024AFC());
+		m_owner._0024yZA(m_owner, actionProcessAttackBase?.m_id ?? 0, 0);
+		m_owner._0024Cab();
 	}
 }

@@ -11,13 +11,13 @@ public class ActorSkillPurchaseItem : ActorSkillBase
 	{
 	}
 
-	public override bool _0024FoC(out int _1, List<int> _1 = null)
+	public override bool _0024CSC(out int _1, List<int> _1 = null)
 	{
-		if (!base._0024FoC(out _1, _1))
+		if (!base._0024CSC(out _1, _1))
 		{
 			return false;
 		}
-		if (_1 != null && _1.Count > 0 && !m_env._0024JmC()._0024rAd(m_owner, _1, out _1))
+		if (_1 != null && _1.Count > 0 && !m_env._0024gQC()._0024tfd(m_owner, _1, out _1))
 		{
 			return false;
 		}
@@ -25,15 +25,15 @@ public class ActorSkillPurchaseItem : ActorSkillBase
 		return true;
 	}
 
-	protected override void _0024UoC()
+	protected override void _0024RSC()
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		if (!m_env._0024JmC()._0024RAd(m_owner, _1, out var _2))
+		if (!m_env._0024gQC()._0024Tfd(m_owner, _1, out var _2))
 		{
-			DebugUtility._0024Pdb("DoPurchaseItemsInBattle failed, actor:{0}, skill:{1}, errCode:{2}, param:{3}", m_owner._0024EbC(), _0024AoC(), _2, _1.ToString(','));
+			DebugUtility._0024rdb("DoPurchaseItemsInBattle failed, actor:{0}, skill:{1}, errCode:{2}, param:{3}", m_owner._0024AFC(), _0024XsC(), _2, _1.ToString(','));
 		}
 	}
 }

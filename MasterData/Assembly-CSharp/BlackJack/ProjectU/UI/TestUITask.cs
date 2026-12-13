@@ -101,7 +101,7 @@ public class TestUITask(string _1) : UITask(_1)
 			MessageBox.Show($"是否进入场景:{sceneId}", () =>
 			{
 				StopUITask();
-				m_playerContext.GamePlayer._0024Hfd(BattleType.BattleType_GMTest);
+				m_playerContext.GamePlayer._0024JJd(BattleType.BattleType_GMTest);
 				Singleton<BattleManager>.Instance.StartBattle(sceneId, _1: true);
 			}, null);
 		}
@@ -196,8 +196,8 @@ public class TestUITask(string _1) : UITask(_1)
 		{
 			StopUITask();
 			IGamePlayer gamePlayer = m_playerContext.GamePlayer;
-			gamePlayer._0024RWd(m_attackCardId);
-			gamePlayer._0024Hfd(BattleType.BattleType_SouShenMonsterRefiner, m_soushenBattleID, 0, 0, 3, m_defendCardId, 0);
+			gamePlayer._0024BBD(m_attackCardId);
+			gamePlayer._0024JJd(BattleType.BattleType_SouShenMonsterRefiner, m_soushenBattleID, 0, 0, 3, m_defendCardId, 0);
 			Singleton<BattleManager>.Instance.StartBattle(m_soushenBattleID, _1: true);
 		}, null);
 	}

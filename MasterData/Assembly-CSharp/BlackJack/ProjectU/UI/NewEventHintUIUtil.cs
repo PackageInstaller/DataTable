@@ -75,7 +75,7 @@ public static class NewEventHintUIUtil
 		{
 			return m_tmpStrList;
 		}
-		RiftChapterBehavieInfo riftChapterBehavieInfo = projectUPlayerContext.GamePlayer._0024Hvd(_1.ID);
+		RiftChapterBehavieInfo riftChapterBehavieInfo = projectUPlayerContext.GamePlayer._0024RZd(_1.ID);
 		if (riftChapterBehavieInfo == null || riftChapterBehavieInfo.m_sectionInfos == null)
 		{
 			return m_tmpStrList;
@@ -83,11 +83,11 @@ public static class NewEventHintUIUtil
 		foreach (RiftSectionBehavieInfo sectionInfo in riftChapterBehavieInfo.m_sectionInfos)
 		{
 			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(sectionInfo.m_sectionId);
-			bool flag = projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_RiftChapter, configDataRiftSectionInfo.ID);
+			bool flag = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_RiftChapter, configDataRiftSectionInfo.ID);
 			if (configDataRiftSectionInfo.SectionBehavieType == RiftSectionBehavieType.RiftSectionBehavieType_Hide && sectionInfo.m_isUnlock && !sectionInfo.m_isCompleted && !flag)
 			{
-				m_tmpStrList.Add(ConfigDataUtils._0024kGb(configDataRiftSectionInfo.NameStrKey));
-				projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_RiftChapter, configDataRiftSectionInfo.ID);
+				m_tmpStrList.Add(ConfigDataUtils._0024MGb(configDataRiftSectionInfo.NameStrKey));
+				projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_RiftChapter, configDataRiftSectionInfo.ID);
 			}
 		}
 		return m_tmpStrList;
@@ -100,7 +100,7 @@ public static class NewEventHintUIUtil
 		{
 			return false;
 		}
-		RiftChapterBehavieInfo riftChapterBehavieInfo = projectUPlayerContext.GamePlayer._0024Hvd(_1.ID);
+		RiftChapterBehavieInfo riftChapterBehavieInfo = projectUPlayerContext.GamePlayer._0024RZd(_1.ID);
 		if (riftChapterBehavieInfo == null || riftChapterBehavieInfo.m_sectionInfos == null)
 		{
 			return false;

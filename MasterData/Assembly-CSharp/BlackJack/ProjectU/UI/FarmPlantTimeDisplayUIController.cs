@@ -42,10 +42,10 @@ public class FarmPlantTimeDisplayUIController : UIControllerBase
 
 	private void Update()
 	{
-		if (m_curSelectedPlantInfo != null && !m_curSelectedPlantInfo.IsRipe(GameStaticVar.gamePlayer._0024Jpd()))
+		if (m_curSelectedPlantInfo != null && !m_curSelectedPlantInfo.IsRipe(GameStaticVar.gamePlayer._0024NTd()))
 		{
 			Debug.Log("FarmPlantTimeDisplayUIController :: Update is ticking");
-			TimeSpan timeSpan = m_curSelectedPlantInfo.GetRipenTime() - GameStaticVar.gamePlayer._0024Jpd();
+			TimeSpan timeSpan = m_curSelectedPlantInfo.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd();
 			m_remainTime.text = UIUtility.TimeSpanToStringHMS(timeSpan);
 		}
 	}
@@ -85,15 +85,15 @@ public class FarmPlantTimeDisplayUIController : UIControllerBase
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
 				m_iconCtrl.SetItemInfo(configDataItemInfo.ItemIcon, configDataItemInfo.Rarity, 0, _1: false);
 				m_textNum.text = itemInfo.Count.ToString();
-				m_titleText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+				m_titleText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 			}
 			else
 			{
 				ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataHomeSeedInfo.Produce.get_Item(0).ItemId);
 				m_iconCtrl.SetItemInfo(configDataItemInfo2.ItemIcon, configDataItemInfo2.Rarity, 0, _1: false);
-				List<ItemInfo> list = GameStaticVar.gamePlayer._0024JwD(_1.Index, _1.SeedId);
+				List<ItemInfo> list = GameStaticVar.gamePlayer._0024bBe(_1.Index, _1.SeedId);
 				m_textNum.text = list.get_Item(0).Count.ToString();
-				m_titleText.text = ConfigDataUtils._0024kGb(configDataItemInfo2.ItemNameStrKey);
+				m_titleText.text = ConfigDataUtils._0024MGb(configDataItemInfo2.ItemNameStrKey);
 			}
 		}
 	}

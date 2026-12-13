@@ -77,7 +77,7 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 		}
 	}
 
-	public string CharacterStoryName => ConfigDataUtils._0024kGb(CharacterStoryNameStrKey);
+	public string CharacterStoryName => ConfigDataUtils._0024MGb(CharacterStoryNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CompChapterTitleStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 		}
 	}
 
-	public string CompChapterTitle => ConfigDataUtils._0024kGb(CompChapterTitleStrKey);
+	public string CompChapterTitle => ConfigDataUtils._0024MGb(CompChapterTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataULRCollectUIComplement()

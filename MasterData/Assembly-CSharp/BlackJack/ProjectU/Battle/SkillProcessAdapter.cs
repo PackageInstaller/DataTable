@@ -92,7 +92,7 @@ public class SkillProcessAdapter : WrapProcessAdapter
 	protected override void OnClose()
 	{
 		m_skillHead = openProcess as ActionProcessSkillHead;
-		m_attackerId = m_skillHead.m_owner._0024EbC();
+		m_attackerId = m_skillHead.m_owner._0024AFC();
 		m_attacker = BattleSceneActorManager.Instance.GetSceneActor(m_attackerId);
 		m_skillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillHead.m_skillId);
 		if (m_attacker != null)
@@ -159,10 +159,10 @@ public class SkillProcessAdapter : WrapProcessAdapter
 		{
 			return null;
 		}
-		foreach (int item in m_mainAttackAdapter.attackProcess._0024kZA())
+		foreach (int item in m_mainAttackAdapter.attackProcess._0024LZA())
 		{
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(item);
-			if (sceneActor != null && sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo._0024utb(SceneActorType.Character))
+			if (sceneActor != null && sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo._0024Ytb(SceneActorType.Character))
 			{
 				return sceneActor;
 			}
@@ -199,7 +199,7 @@ public class SkillProcessAdapter : WrapProcessAdapter
 				{
 					WaitPreBattleProcessClip waitPreBattleProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<WaitPreBattleProcessClip>();
 					waitPreBattleProcessClip.isBreak = m_skillHead.m_isBreak;
-					waitPreBattleProcessClip.attackerId = m_skillHead.m_owner._0024EbC();
+					waitPreBattleProcessClip.attackerId = m_skillHead.m_owner._0024AFC();
 					waitPreBattleProcessClip.hitterId = ((realHitter != null) ? realHitter.ActorId : 0);
 					waitPreBattleProcessClip.skillId = m_skillHead.m_skillId;
 					waitPreBattleProcessClip.skillAdapter = this;
@@ -208,13 +208,13 @@ public class SkillProcessAdapter : WrapProcessAdapter
 				else
 				{
 					ShowCombatUIPanelProcessClip showCombatUIPanelProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ShowCombatUIPanelProcessClip>();
-					showCombatUIPanelProcessClip.srcId = m_skillHead.m_owner._0024EbC();
+					showCombatUIPanelProcessClip.srcId = m_skillHead.m_owner._0024AFC();
 					showCombatUIPanelProcessClip.skillId = m_skillHead.m_skillId;
 					showCombatUIPanelProcessClip.realHitterId = realHitter.ActorId;
 					showCombatUIPanelProcessClip.destLocation = m_skillHead.m_destLocation;
 					if (m_cooperateAdapter != null && m_cooperateAdapter.attackProcess != null && m_cooperateAdapter.attackProcess.m_owner != null)
 					{
-						showCombatUIPanelProcessClip.cooperateActorId = m_cooperateAdapter.attackProcess.m_owner._0024EbC();
+						showCombatUIPanelProcessClip.cooperateActorId = m_cooperateAdapter.attackProcess.m_owner._0024AFC();
 					}
 					m_sequenceClip.Add(showCombatUIPanelProcessClip);
 				}
@@ -230,7 +230,7 @@ public class SkillProcessAdapter : WrapProcessAdapter
 						{
 							if (attackProcessAdapter.childList.get_Item(i) is AttackBaseProcessAdapter attackBaseProcessAdapter)
 							{
-								list.AddRange(attackBaseProcessAdapter.attackProcess._0024kZA());
+								list.AddRange(attackBaseProcessAdapter.attackProcess._0024LZA());
 							}
 						}
 					}
@@ -240,14 +240,14 @@ public class SkillProcessAdapter : WrapProcessAdapter
 					ActionProcessAttackBase actionProcessAttackBase = FindActionProcess<ActionProcessAttackBase>();
 					if (actionProcessAttackBase != null)
 					{
-						list.AddRange(actionProcessAttackBase._0024kZA());
+						list.AddRange(actionProcessAttackBase._0024LZA());
 					}
 				}
 				foreach (CastSkillProcessAdapter item in m_attackProcessAdapterList.OfType<CastSkillProcessAdapter>())
 				{
 					if (item.overrideCastBuffId > 0 && item.GetParentOf(ProcessType.ProcessType_SkillHead) == this)
 					{
-						list.AddRange(item.attackProcess._0024kZA());
+						list.AddRange(item.attackProcess._0024LZA());
 					}
 				}
 				if (skillHead != null)
@@ -368,7 +368,7 @@ public class SkillProcessAdapter : WrapProcessAdapter
 					{
 						if (attackProcessAdapter2.childList.get_Item(num2) is AttackBaseProcessAdapter attackBaseProcessAdapter2)
 						{
-							list3.AddRange(attackBaseProcessAdapter2.attackProcess._0024kZA());
+							list3.AddRange(attackBaseProcessAdapter2.attackProcess._0024LZA());
 						}
 					}
 				}
@@ -378,14 +378,14 @@ public class SkillProcessAdapter : WrapProcessAdapter
 				ActionProcessAttackBase actionProcessAttackBase2 = FindActionProcess<ActionProcessAttackBase>();
 				if (actionProcessAttackBase2 != null)
 				{
-					list3.AddRange(actionProcessAttackBase2._0024kZA());
+					list3.AddRange(actionProcessAttackBase2._0024LZA());
 				}
 			}
 			foreach (CastSkillProcessAdapter item2 in m_attackProcessAdapterList.OfType<CastSkillProcessAdapter>())
 			{
 				if (item2.overrideCastBuffId > 0 && item2.GetParentOf(ProcessType.ProcessType_SkillHead) == this)
 				{
-					list3.AddRange(item2.attackProcess._0024kZA());
+					list3.AddRange(item2.attackProcess._0024LZA());
 				}
 			}
 			if (skillHead != null)
@@ -427,7 +427,7 @@ public class SkillProcessAdapter : WrapProcessAdapter
 
 	private void OnSkipRootClip()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.CombatFlow_OnCombatEndByTargetDead);
+		Singleton<EventManager>.Instance._0024vNb(EventID.CombatFlow_OnCombatEndByTargetDead);
 	}
 
 	private bool CheckHitterHp()
@@ -480,7 +480,7 @@ public class SkillProcessAdapter : WrapProcessAdapter
 
 	private void OnCombatStart()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.CombatFlow_OnCombatBegin, isFadeCamera);
+		Singleton<EventManager>.Instance._0024VNb(EventID.CombatFlow_OnCombatBegin, isFadeCamera);
 	}
 
 	private ProcessClip GetTalismanShowProcessClip()

@@ -9,19 +9,19 @@ public class LBXiyouRelicGrowAndFixHpMax : LBXiyouRelicGrowWithBattleWinBase, IE
 	{
 	}
 
-	protected override void _0024sKe()
+	protected override void _0024mre()
 	{
-		int num = _0024ANc();
-		int num2 = _0024BNc();
+		int num = _0024Src();
+		int num2 = _0024Trc();
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(num2);
 		if (configDataActorBufInfo != null && configDataActorBufInfo.LevelMax >= num)
 		{
-			m_env._0024Rke(_0024Qnc().P1);
+			m_env._0024LQe(_0024Irc().P1);
 		}
 	}
 
-	private int _0024BNc()
+	private int _0024Trc()
 	{
-		return _0024Qnc().P2;
+		return _0024Irc().P2;
 	}
 }

@@ -304,7 +304,7 @@ public class JiuRuTowerUIController : UIControllerBase
 		m_buffButton.SetActiveSafely(_1 != JiuruTowerType.JiuruTowerType_Main);
 		m_buttonStateCtrl.SetToUIStateExtra((_1 != JiuruTowerType.JiuruTowerType_Main) ? "FetterButtonShow" : "FetterButtonClose");
 		m_buffLevelText.text = _1.ToString();
-		m_buffNameText.text = ConfigDataUtils._0024kGb(JiuRuTowerUtil.GetTowerInfoByTowerType(_1).BuffNameStrKey);
+		m_buffNameText.text = ConfigDataUtils._0024MGb(JiuRuTowerUtil.GetTowerInfoByTowerType(_1).BuffNameStrKey);
 		m_buffPanelCtrl.UpdatePanel(_1, _1, _1, _1);
 	}
 

@@ -134,7 +134,7 @@ public class UnRealSeaBookCoverUICtrl_OB39 : UIControllerBase
 	{
 		if (m_isLock && m_Cfg != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024yTD(m_activityId, m_Cfg.ID, out var _);
+			bool flag = GameStaticVar.gamePlayer._0024PzD(m_activityId, m_Cfg.ID, out var _);
 			m_isLock = !flag;
 			if (m_isLock)
 			{
@@ -150,15 +150,15 @@ public class UnRealSeaBookCoverUICtrl_OB39 : UIControllerBase
 			}
 			if (!flag && m_Cfg.DaysSinceFuncOpen > 0)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(m_activityId);
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_activityId);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-					int days = (iLBOperationalActivityBase._0024FCe().AddDays(m_Cfg.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
+					int days = (iLBOperationalActivityBase._0024RIe().AddDays(m_Cfg.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
 					if (days > 0)
 					{
 						SetLockTipGroupActive(_1: true);
-						m_lockTipTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
+						m_lockTipTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
 						return;
 					}
 				}

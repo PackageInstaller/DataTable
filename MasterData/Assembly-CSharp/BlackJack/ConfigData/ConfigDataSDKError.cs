@@ -73,7 +73,7 @@ public sealed class ConfigDataSDKError : IMessage<ConfigDataSDKError>, IMessage,
 		}
 	}
 
-	public string VoucherError => ConfigDataUtils._0024kGb(VoucherErrorStrKey);
+	public string VoucherError => ConfigDataUtils._0024MGb(VoucherErrorStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSDKError()

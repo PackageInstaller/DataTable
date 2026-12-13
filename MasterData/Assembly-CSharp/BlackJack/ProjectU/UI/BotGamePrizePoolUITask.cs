@@ -53,17 +53,17 @@ public class BotGamePrizePoolUITask : UITask
 	public static bool UpdateRedPoint()
 	{
 		int num = 0;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		if (botGameGSEntryInfo?.Conf.BattleRewardInfo != null)
 		{
-			int currMaxScore = GameStaticVar.gamePlayer._0024Xpd();
+			int currMaxScore = GameStaticVar.gamePlayer._0024Bud();
 			int num2 = botGameGSEntryInfo.Conf.BattleRewardInfo.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).FirstOrDefault((BotBattleRewardInfo botBattleRewardInfo) => currMaxScore >= botBattleRewardInfo.Score)?.Score ?? 0;
-			if (GameStaticVar.gamePlayer._0024ZfD(num2, out var _))
+			if (GameStaticVar.gamePlayer._0024ykD(num2, out var _))
 			{
 				num = 1;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, num);
 		return num > 0;
 	}
 
@@ -193,7 +193,7 @@ public class BotGamePrizePoolUITask : UITask
 
 	private void OnZhangBenClick(UIControllerBase _1)
 	{
-		BotGameBetRankUITask.StartUITask(m_currIntent, GameStaticVar.gamePlayer._0024tfD(), null, (bool flag) =>
+		BotGameBetRankUITask.StartUITask(m_currIntent, GameStaticVar.gamePlayer._0024RkD(), null, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -204,13 +204,13 @@ public class BotGamePrizePoolUITask : UITask
 
 	private void OnShopClick(UIControllerBase _1)
 	{
-		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
+		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
 		if (list.Count == 0)
 		{
 			Debug.LogError("in OnShopCb,, OperationalActivityType_BaoQingTian isnull ");
 			return;
 		}
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024dCe());
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024pIe());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
@@ -237,9 +237,9 @@ public class BotGamePrizePoolUITask : UITask
 
 	private void OnRewardUIOpenEnd(bool _1)
 	{
-		int currMaxScore = GameStaticVar.gamePlayer._0024Xpd();
-		int num = GameStaticVar.gamePlayer._0024wfD().Conf.BattleRewardInfo.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).FirstOrDefault((BotBattleRewardInfo botBattleRewardInfo) => currMaxScore >= botBattleRewardInfo.Score)?.Score ?? 0;
-		if (!GameStaticVar.gamePlayer._0024ZfD(num, out var _))
+		int currMaxScore = GameStaticVar.gamePlayer._0024Bud();
+		int num = GameStaticVar.gamePlayer._0024UkD().Conf.BattleRewardInfo.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).FirstOrDefault((BotBattleRewardInfo botBattleRewardInfo) => currMaxScore >= botBattleRewardInfo.Score)?.Score ?? 0;
+		if (!GameStaticVar.gamePlayer._0024ykD(num, out var _))
 		{
 			return;
 		}
@@ -248,7 +248,7 @@ public class BotGamePrizePoolUITask : UITask
 			if (botGameBattleRewardNetTask.Result == 0)
 			{
 				ShowRewardUITask.StartUITask(botGameBattleRewardNetTask.BattleRewards);
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, 0);
 			}
 		});
 	}

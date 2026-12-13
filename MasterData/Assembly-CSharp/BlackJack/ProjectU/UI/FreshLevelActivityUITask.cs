@@ -53,7 +53,7 @@ public class FreshLevelActivityUITask : UITask
 			return false;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_NoviceLevelMission, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_NoviceLevelMission, out _2))
 		{
 			if (_1)
 			{
@@ -61,7 +61,7 @@ public class FreshLevelActivityUITask : UITask
 			}
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024wRD())
+		if (!projectUPlayerContext.GamePlayer._0024NxD())
 		{
 			if (_1)
 			{
@@ -92,7 +92,7 @@ public class FreshLevelActivityUITask : UITask
 			return false;
 		}
 		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024xRD(out _2);
+		bool flag = projectUPlayerContext.GamePlayer._0024OxD(out _2);
 		bool flag2 = IsFreshLevelOpen(_1);
 		if (flag & flag2)
 		{
@@ -116,7 +116,7 @@ public class FreshLevelActivityUITask : UITask
 			}
 			foreach (int item2 in configDataNoviceLevelMissionInfo.AcceptQuest)
 			{
-				if (!projectUPlayerContext.GamePlayer._0024ZRD(item2))
+				if (!projectUPlayerContext.GamePlayer._0024rxD(item2))
 				{
 					return false;
 				}
@@ -124,11 +124,11 @@ public class FreshLevelActivityUITask : UITask
 		}
 		Dictionary<int, ConfigDataNoviceLevelMissionRewardInfo> allConfigDataNoviceLevelMissionRewardInfo = ConfigDataLoader.Instance.GetAllConfigDataNoviceLevelMissionRewardInfo();
 		int  = 0;
-		projectUPlayerContext.GamePlayer._0024xRD(out );
+		projectUPlayerContext.GamePlayer._0024OxD(out );
 		bool flag =  == 7122;
 		foreach (KeyValuePair<int, ConfigDataNoviceLevelMissionRewardInfo> item3 in allConfigDataNoviceLevelMissionRewardInfo)
 		{
-			if (projectUPlayerContext.GamePlayer._0024WRD(item3.Key, _1: true, out ))
+			if (projectUPlayerContext.GamePlayer._0024oxD(item3.Key, _1: true, out ))
 			{
 				return false;
 			}
@@ -138,7 +138,7 @@ public class FreshLevelActivityUITask : UITask
 			}
 			if (flag)
 			{
-				if (projectUPlayerContext.GamePlayer._0024WRD(item3.Key, _1: false, out ))
+				if (projectUPlayerContext.GamePlayer._0024oxD(item3.Key, _1: false, out ))
 				{
 					return false;
 				}
@@ -165,11 +165,11 @@ public class FreshLevelActivityUITask : UITask
 		int  = 0;
 		foreach (KeyValuePair<int, ConfigDataNoviceLevelMissionRewardInfo> item in allConfigDataNoviceLevelMissionRewardInfo)
 		{
-			if (projectUPlayerContext.GamePlayer._0024WRD(item.Key, _1: true, out ))
+			if (projectUPlayerContext.GamePlayer._0024oxD(item.Key, _1: true, out ))
 			{
 				return true;
 			}
-			if (projectUPlayerContext.GamePlayer._0024WRD(item.Key, _1: false, out ))
+			if (projectUPlayerContext.GamePlayer._0024oxD(item.Key, _1: false, out ))
 			{
 				return true;
 			}
@@ -202,8 +202,8 @@ public class FreshLevelActivityUITask : UITask
 		}
 		foreach (int item in configDataNoviceLevelMissionInfo.AcceptQuest)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(item);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(item);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return true;
 			}
@@ -244,7 +244,7 @@ public class FreshLevelActivityUITask : UITask
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(num2);
 			if (configDataGiftStoreItemInfo != null)
 			{
-				if (projectUPlayerContext.GamePlayer._0024uTD(configDataGiftStoreItemInfo.ID, out _2) && GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
+				if (projectUPlayerContext.GamePlayer._0024LzD(configDataGiftStoreItemInfo.ID, out _2) && GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
 				{
 					return num2;
 				}
@@ -373,7 +373,7 @@ public class FreshLevelActivityUITask : UITask
 			return;
 		}
 		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024WRD(_1, _1, out _2))
+		if (!projectUPlayerContext.GamePlayer._0024oxD(_1, _1, out _2))
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
 			return;
@@ -428,7 +428,7 @@ public class FreshLevelActivityUITask : UITask
 		if (configDataGiftStoreItemInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
 			int _2 = 0;
-			if (!projectUPlayerContext.GamePlayer._0024uTD(configDataGiftStoreItemInfo.ID, out _2))
+			if (!projectUPlayerContext.GamePlayer._0024LzD(configDataGiftStoreItemInfo.ID, out _2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 			}
@@ -449,13 +449,13 @@ public class FreshLevelActivityUITask : UITask
 		projectUPlayerContext.GetCurrServerTime();
 		if (GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
 		{
-			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024uTD(configDataGiftStoreItemInfo.ID, out var _2);
+			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(configDataGiftStoreItemInfo.ID, out var _2);
 			if (_2 != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 				return;
 			}
-			GiftStoreItem storeItem = projectUPlayerContext.GamePlayer._0024TTD(configDataGiftStoreItemInfo.ID);
+			GiftStoreItem storeItem = projectUPlayerContext.GamePlayer._0024lzD(configDataGiftStoreItemInfo.ID);
 			GiftWareItemData giftWareItemData = new GiftWareItemData
 			{
 				ItemCfg = configDataGiftStoreItemInfo,
@@ -481,16 +481,16 @@ public class FreshLevelActivityUITask : UITask
 		{
 			return;
 		}
-		FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024nOD((int)configDataFixedStoreItemInfo.StoreID);
+		FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD((int)configDataFixedStoreItemInfo.StoreID);
 		if (fixedStore == null)
 		{
 			return;
 		}
-		FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+		FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 		if (fixedStoreItem != null)
 		{
 			int _2 = int.MinValue;
-			projectUPlayerContext.GamePlayer._0024uRd(fixedStore, fixedStoreItem, 1, out _2);
+			projectUPlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, 1, out _2);
 			if (_2 != 0)
 			{
 				StoreUITask.HandleNetError(fixedStoreItem, _2);
@@ -498,21 +498,21 @@ public class FreshLevelActivityUITask : UITask
 			}
 			GoldWareItemData goldWareItemData = new GoldWareItemData
 			{
-				currencyType = fixedStoreItem._0024KHb(),
-				info = fixedStoreItem._0024kHb(),
-				price = fixedStoreItem._0024lHb(currServerTime),
-				storeitemId = fixedStoreItem._0024JHb(),
-				showrefresh = fixedStoreItem._0024vHb(),
-				refreshTime = fixedStoreItem._0024VHb(),
-				limittimes = fixedStoreItem._0024rHb(),
-				maxtimes = fixedStoreItem._0024RHb(),
+				currencyType = fixedStoreItem._0024nHb(),
+				info = fixedStoreItem._0024MHb(),
+				price = fixedStoreItem._0024NHb(currServerTime),
+				storeitemId = fixedStoreItem._0024mHb(),
+				showrefresh = fixedStoreItem._0024XHb(),
+				refreshTime = fixedStoreItem._0024yHb(),
+				limittimes = fixedStoreItem._0024THb(),
+				maxtimes = fixedStoreItem._0024uHb(),
 				refreshType = fixedStoreItem.RefreshType,
 				resetParam = fixedStoreItem.ResetParam,
 				lockedType = fixedStoreItem.LockType,
-				lockParam1 = fixedStoreItem._0024Aib(),
-				lockLevel = fixedStoreItem._0024bib(),
-				normalprice = fixedStoreItem._0024QHb(),
-				hasdiscount = fixedStoreItem._0024nHb(currServerTime),
+				lockParam1 = fixedStoreItem._0024dib(),
+				lockLevel = fixedStoreItem._0024Dib(),
+				normalprice = fixedStoreItem._0024tHb(),
+				hasdiscount = fixedStoreItem._0024PHb(currServerTime),
 				itemrandom = null,
 				itemfix = fixedStoreItem
 			};
@@ -543,7 +543,7 @@ public class FreshLevelActivityUITask : UITask
 			{
 				if (_1 > 1)
 				{
-					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024uTD(giftWareItemData.ItemCfg.ID, out var _2);
+					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(giftWareItemData.ItemCfg.ID, out var _2);
 					if (_2 != 0)
 					{
 						CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -582,18 +582,18 @@ public class FreshLevelActivityUITask : UITask
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024nOD(_1);
+			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD(_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
 			int _2 = int.MinValue;
-			if (projectUPlayerContext.GamePlayer._0024uRd(fixedStore, fixedStoreItem, _1, out _2))
+			if (projectUPlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, _1, out _2))
 			{
 				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(_1, _1, _1, _1);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;

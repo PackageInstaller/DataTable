@@ -153,7 +153,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 
 	public void RefreshEffectListUI4SkillEffect()
 	{
-		int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024QeC() : 0);
+		int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024MIC() : 0);
 		foreach (KillEffectItemUIController skillEffectItemUI in m_skillEffectItemUIList)
 		{
 			skillEffectItemUI.RefreshSkillEffectUI(skillEffectItemUI.m_killEffectId, num);
@@ -169,7 +169,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 		}
 		else if (_1)
 		{
-			int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024SeC() : 0);
+			int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024OIC() : 0);
 			SetSelectEffect4SkillEffect((num != 0) ? num : m_totalSkillEffectIdList.FirstOrDefault().ConfigId, _1: true);
 		}
 		else if (m_selectedSkillEffectData.HasValue && m_totalSkillEffectIdList.Any((CharacterSkinUITask.SkillEffectData skillEffectData) => skillEffectData.ConfigId == m_selectedSkillEffectData.Value.ConfigId))
@@ -178,7 +178,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 		}
 		else
 		{
-			int num2 = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024SeC() : 0);
+			int num2 = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024OIC() : 0);
 			SetSelectEffect4SkillEffect((num2 != 0) ? num2 : m_totalSkillEffectIdList.First().ConfigId, _1: true);
 		}
 	}
@@ -224,7 +224,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 		{
 			if (m_characterShowInfo.m_info != null)
 			{
-				int num = m_characterShowInfo.m_info._0024SeC();
+				int num = m_characterShowInfo.m_info._0024OIC();
 				m_skillEquipBtnUIState.SetToUIStateExtra((m_selectedSkillEffectData.Value.ConfigId == num) ? "Uninstall" : "Wear");
 			}
 			if (m_characterShowInfo.m_confInfo != null)
@@ -297,7 +297,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 					}
 				});
 			}
-			int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024QeC() : 0);
+			int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024MIC() : 0);
 			itemUI.RefreshUI(totalKillEffectId, num);
 			m_killEffectItemUIList.Add(itemUI);
 		}
@@ -309,7 +309,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 
 	public void RefreshEffectListUI()
 	{
-		int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024QeC() : 0);
+		int num = ((m_characterShowInfo != null) ? m_characterShowInfo.m_info._0024MIC() : 0);
 		foreach (KillEffectItemUIController killEffectItemUI in m_killEffectItemUIList)
 		{
 			killEffectItemUI.RefreshUI(killEffectItemUI.m_killEffectId, num);
@@ -321,7 +321,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 		m_characterShowInfo = _1;
 		if (_1)
 		{
-			int num = m_characterShowInfo.m_info._0024seC();
+			int num = m_characterShowInfo.m_info._0024oIC();
 			if (num != 0)
 			{
 				SetSelectEffect(num, _1: true);
@@ -400,10 +400,10 @@ public class CharacterKillEffectUIController : UIControllerBase
 	{
 		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(m_selectedKillEffectId);
 		bool flag = configDataCharacterKillEffectInfo.IsStoreOpen();
-		m_characterShowInfo.m_info._0024seC();
-		bool flag2 = GameStaticVar.gamePlayer._0024PPd(m_characterShowInfo.m_info._0024QeC(), m_selectedKillEffectId);
-		bool flag3 = GameStaticVar.gamePlayer._0024qPd(m_selectedKillEffectId);
-		int num = (flag3 ? GameStaticVar.gamePlayer._0024yHD(m_selectedKillEffectId).KillCount : 0);
+		m_characterShowInfo.m_info._0024oIC();
+		bool flag2 = GameStaticVar.gamePlayer._0024Tud(m_characterShowInfo.m_info._0024MIC(), m_selectedKillEffectId);
+		bool flag3 = GameStaticVar.gamePlayer._0024uud(m_selectedKillEffectId);
+		int num = (flag3 ? GameStaticVar.gamePlayer._0024onD(m_selectedKillEffectId).KillCount : 0);
 		if (!flag3)
 		{
 			m_stateGroup.SetToUIStateExtra("Get Buy", true);
@@ -423,7 +423,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 		m_stateGroup.SetToUIStateExtra("Equipment", true);
 		m_killValueText.text = num.ToString();
 		m_killValueObj.SetActiveSafely(num > 0);
-		if (m_slotList.Contains(m_characterShowInfo.m_info._0024QeC()))
+		if (m_slotList.Contains(m_characterShowInfo.m_info._0024MIC()))
 		{
 			m_equipBtnUIState.SetToUIStateExtra("Disboard", true);
 		}
@@ -499,11 +499,11 @@ public class CharacterKillEffectUIController : UIControllerBase
 			ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(num2);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCharacterKillEffectInfo.UnlockItemId);
 			ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCharacterKillEffectInfo2.UnlockItemId);
-			int num3 = Mathf.Clamp(((!GameStaticVar.gamePlayer._0024qPd(num)) ? 1 : 0) - ((!GameStaticVar.gamePlayer._0024qPd(num2)) ? 1 : 0), -1, 1);
+			int num3 = Mathf.Clamp(((!GameStaticVar.gamePlayer._0024uud(num)) ? 1 : 0) - ((!GameStaticVar.gamePlayer._0024uud(num2)) ? 1 : 0), -1, 1);
 			int num4 = Mathf.Clamp(((configDataCharacterKillEffectInfo.OwnerCharIdList.Count <= 0) ? 1 : 0) - ((configDataCharacterKillEffectInfo2.OwnerCharIdList.Count <= 0) ? 1 : 0), -1, 1);
 			int num5 = Mathf.Clamp(configDataItemInfo2.Rarity - configDataItemInfo.Rarity, -1, 1);
 			int num6 = Mathf.Clamp(num - num2, -1, 1);
-			int num7 = Mathf.Clamp(((GameStaticVar.gamePlayer._0024rPd(num) == null || !GameStaticVar.gamePlayer._0024rPd(num).Contains(m_characterShowInfo.m_info._0024QeC())) ? 1 : 0) - ((GameStaticVar.gamePlayer._0024rPd(num2) == null || !GameStaticVar.gamePlayer._0024rPd(num2).Contains(m_characterShowInfo.m_info._0024QeC())) ? 1 : 0), -1, 1);
+			int num7 = Mathf.Clamp(((GameStaticVar.gamePlayer._0024vud(num) == null || !GameStaticVar.gamePlayer._0024vud(num).Contains(m_characterShowInfo.m_info._0024MIC())) ? 1 : 0) - ((GameStaticVar.gamePlayer._0024vud(num2) == null || !GameStaticVar.gamePlayer._0024vud(num2).Contains(m_characterShowInfo.m_info._0024MIC())) ? 1 : 0), -1, 1);
 			num7 <<= 5;
 			num3 <<= 4;
 			num4 <<= 3;
@@ -515,12 +515,12 @@ public class CharacterKillEffectUIController : UIControllerBase
 	private void RefreshBottomSlotUI(bool _1)
 	{
 		m_slotPool.Deactive();
-		if (!GameStaticVar.gamePlayer._0024qPd(m_selectedKillEffectId))
+		if (!GameStaticVar.gamePlayer._0024uud(m_selectedKillEffectId))
 		{
 			return;
 		}
-		int slotCount = GameStaticVar.gamePlayer._0024yHD(m_selectedKillEffectId).SlotCount;
-		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024rPd(m_selectedKillEffectId);
+		int slotCount = GameStaticVar.gamePlayer._0024onD(m_selectedKillEffectId).SlotCount;
+		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024vud(m_selectedKillEffectId);
 		m_slotList.Clear();
 		if (hashSet != null)
 		{
@@ -531,7 +531,7 @@ public class CharacterKillEffectUIController : UIControllerBase
 		{
 			m_slotList.Add(0);
 		}
-		m_charEquipedSlotIndex = m_slotList.IndexOf(m_characterShowInfo.m_info._0024QeC());
+		m_charEquipedSlotIndex = m_slotList.IndexOf(m_characterShowInfo.m_info._0024MIC());
 		m_selectedSlotIndex = (_1 ? GetInitSelectedSlotIndex() : m_selectedSlotIndex);
 		bool _2 = false;
 		for (int j = 0; j < m_slotList.Count; j++)
@@ -552,9 +552,9 @@ public class CharacterKillEffectUIController : UIControllerBase
 
 	private int GetInitSelectedSlotIndex()
 	{
-		if (m_slotList.Contains(m_characterShowInfo.m_info._0024QeC()))
+		if (m_slotList.Contains(m_characterShowInfo.m_info._0024MIC()))
 		{
-			return m_slotList.IndexOf(m_characterShowInfo.m_info._0024QeC());
+			return m_slotList.IndexOf(m_characterShowInfo.m_info._0024MIC());
 		}
 		for (int i = 0; i < m_slotList.Count; i++)
 		{

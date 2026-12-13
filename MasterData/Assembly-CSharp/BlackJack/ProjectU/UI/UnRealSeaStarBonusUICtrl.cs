@@ -53,7 +53,7 @@ public sealed class UnRealSeaStarBonusUICtrl : UIControllerBase
 			m_txtTotalStarCount.SetTextSafely(string.Empty);
 			return;
 		}
-		int num = playerContext.GamePlayer._0024duD(_1.ActivityID);
+		int num = playerContext.GamePlayer._0024UzD(_1.ActivityID);
 		int i = 0;
 		m_RwdInfos.Clear();
 		for (int j = _1.RewardStartID; j <= _1.RewardEndID; j++)
@@ -79,7 +79,7 @@ public sealed class UnRealSeaStarBonusUICtrl : UIControllerBase
 				{
 					Transform child = m_goItemRoot.transform.GetChild(i);
 					child.SetActiveSafely(_1: true);
-					child.GetComponent<UnRealSeaStarItemUICtrl>().Show(rwdInfo, _1.ActivityID, num, num2, num >= rwdInfo.StarCount, playerContext.GamePlayer._0024cuD(rwdInfo.ID));
+					child.GetComponent<UnRealSeaStarItemUICtrl>().Show(rwdInfo, _1.ActivityID, num, num2, num >= rwdInfo.StarCount, playerContext.GamePlayer._0024TzD(rwdInfo.ID));
 				}
 				num2 = rwdInfo.StarCount;
 				i++;

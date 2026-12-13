@@ -24,9 +24,9 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 
 	protected int m_effectInstanceId;
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		List<BattleActorBase> list = _0024nFC();
+		List<BattleActorBase> list = _0024JkC();
 		List<BattleActorBase> list2 = new List<BattleActorBase>();
 		List<BattleActorBase> list3 = new List<BattleActorBase>();
 		foreach (BattleActorBase item2 in list)
@@ -49,48 +49,48 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 		}
 		if (list3.Count > 0)
 		{
-			m_owner._0024Uab(_1: true);
+			m_owner._0024wab(_1: true);
 			foreach (BattleGrid occupiedGrid in m_occupiedGridList)
 			{
-				BattleActorChar item = occupiedGrid._0024jH();
+				BattleActorChar item = occupiedGrid._0024JH();
 				if (list3.Contains(item))
 				{
 					list2.Clear();
 					list2.Add(item);
-					m_centerGridForSeveralAoeSkill = occupiedGrid._0024dH();
+					m_centerGridForSeveralAoeSkill = occupiedGrid._0024DH();
 					_0024qM(list2, _1: false);
 				}
 			}
-			m_owner._0024Uab(_1: false);
+			m_owner._0024wab(_1: false);
 		}
-		m_owner._0024Uab(_1: true);
+		m_owner._0024wab(_1: true);
 		foreach (BattleActorBase item3 in list)
 		{
 			_0024dN(item3);
 		}
-		m_owner._0024Uab(_1: false);
+		m_owner._0024wab(_1: false);
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		if (m_fixedGrid == null)
 		{
 			return false;
 		}
-		return base._0024MFC();
+		return base._0024jkC();
 	}
 
-	protected override SkillFormType? _0024HGC()
+	protected override SkillFormType? _0024elC()
 	{
 		return m_targetRangeFormType;
 	}
 
-	protected override BattleGrid _0024iGC()
+	protected override BattleGrid _0024ElC()
 	{
 		return m_fixedGrid;
 	}
 
-	protected override bool _0024IGC(BattleActorBase _1, SkillFormType _1)
+	protected override bool _0024flC(BattleActorBase _1, SkillFormType _1)
 	{
 		foreach (BattleGrid occupiedGrid in m_occupiedGridList)
 		{
@@ -102,17 +102,17 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 		return false;
 	}
 
-	protected override bool _0024jGC()
+	protected override bool _0024FlC()
 	{
 		return false;
 	}
 
-	public override bool _0024JGC()
+	public override bool _0024glC()
 	{
 		return true;
 	}
 
-	protected override void _0024kGC(BattleActorBase _1, BattleActorBase _1)
+	protected override void _0024GlC(BattleActorBase _1, BattleActorBase _1)
 	{
 		if (m_bufEffectTargetsCollector == null)
 		{
@@ -124,43 +124,43 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024SYC().ActionInitiatorActiveSkill;
+		base._0024IkC(_1);
+		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024Udd().ActionInitiatorActiveSkill;
 		if (actionInitiatorActiveSkill == null)
 		{
 			return;
 		}
-		m_fixedGrid = actionInitiatorActiveSkill._0024aEA();
+		m_fixedGrid = actionInitiatorActiveSkill._0024yeA();
 		m_lastTurn = _0024SM();
 		_0024vM();
 		_0024VM();
 		_0024wM();
-		_0024El()._0024sad(this);
+		_0024El()._0024uEd(this);
 		m_owner.EventOnActorRetreat += (BattleActorBase battleActorBase) =>
 		{
 			if (battleActorBase == m_owner && m_effectInstanceId != 0)
 			{
-				_0024El()._0024jAb(m_fixedGrid._0024dH(), 0, m_effectInstanceId);
+				_0024El()._0024KAb(m_fixedGrid._0024DH(), 0, m_effectInstanceId);
 			}
 		};
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
-		base._0024pFC();
-		_0024El()._0024Sad(this);
+		base._0024LkC();
+		_0024El()._0024UEd(this);
 		m_owner.EventOnActorRetreat -= (BattleActorBase battleActorBase) =>
 		{
 			if (battleActorBase == m_owner && m_effectInstanceId != 0)
 			{
-				_0024El()._0024jAb(m_fixedGrid._0024dH(), 0, m_effectInstanceId);
+				_0024El()._0024KAb(m_fixedGrid._0024DH(), 0, m_effectInstanceId);
 			}
 		};
 		if (m_effectInstanceId != 0)
 		{
-			_0024El()._0024jAb(m_fixedGrid._0024dH(), 0, m_effectInstanceId);
+			_0024El()._0024KAb(m_fixedGrid._0024DH(), 0, m_effectInstanceId);
 		}
 	}
 
@@ -168,7 +168,7 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 	{
 		if (_1 == m_owner && m_effectInstanceId != 0)
 		{
-			_0024El()._0024jAb(m_fixedGrid._0024dH(), 0, m_effectInstanceId);
+			_0024El()._0024KAb(m_fixedGrid._0024DH(), 0, m_effectInstanceId);
 		}
 	}
 
@@ -214,7 +214,7 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 		}
 		if (m_lastTurn == 0)
 		{
-			m_owner._0024JcC(this);
+			m_owner._0024fGC(this);
 			return false;
 		}
 		return true;
@@ -287,7 +287,7 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 			return;
 		}
 		m_occupiedGridList.Clear();
-		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_owner)._0024qNC()._0024EPC(m_fixedGrid, m_targetRangeFormType.Value, null);
+		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_owner)._0024nsC()._0024buC(m_fixedGrid, m_targetRangeFormType.Value, null);
 		foreach (BattleGrid item in listUsePool)
 		{
 			if (item != null)
@@ -295,14 +295,14 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 				m_occupiedGridList.Add(item);
 			}
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 		if (m_effectId > 0)
 		{
 			if (m_effectInstanceId == 0)
 			{
-				m_effectInstanceId = (m_effectId << 16) | m_owner._0024EbC();
+				m_effectInstanceId = (m_effectId << 16) | m_owner._0024AFC();
 			}
-			_0024El()._0024jAb(m_fixedGrid._0024dH(), m_effectId, m_effectInstanceId);
+			_0024El()._0024KAb(m_fixedGrid._0024DH(), m_effectId, m_effectInstanceId);
 		}
 	}
 
@@ -333,7 +333,7 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 		{
 			foreach (BattleGrid occupiedGrid2 in m_occupiedGridList)
 			{
-				BattleActorChar battleActorChar = occupiedGrid2._0024jH();
+				BattleActorChar battleActorChar = occupiedGrid2._0024JH();
 				if (battleActorChar != null && _0024cN(battleActorChar, _1))
 				{
 					return battleActorChar;
@@ -343,23 +343,23 @@ public class ActorBufDamageByFixedLocationAfterOtherCastSkill(int _1, ConfigData
 		return null;
 	}
 
-	public void _0024HaC(int _1)
+	public void _0024dEC(int _1)
 	{
-		m_owner._0024JcC(this);
+		m_owner._0024fGC(this);
 	}
 
-	public void _0024KGC()
+	public void _0024hlC()
 	{
 		if (m_effectId > 0 && m_effectInstanceId != 0)
 		{
-			_0024El()._0024jAb(m_fixedGrid._0024dH(), m_effectId, m_effectInstanceId);
+			_0024El()._0024KAb(m_fixedGrid._0024DH(), m_effectId, m_effectInstanceId);
 		}
 	}
 
-	public bool _0024lGC(ActorSkillBase _1)
+	public bool _0024HlC(ActorSkillBase _1)
 	{
-		BattleActorChar battleActorChar = _0024xM(_1._0024cEA(), _1._0024SCA(SkillGroup.SkillGroup_Show));
-		if (battleActorChar != null && _0024CN(battleActorChar, battleActorChar, _1._0024boC()))
+		BattleActorChar battleActorChar = _0024xM(_1._0024aEA(), _1._0024qCA(SkillGroup.SkillGroup_Show));
+		if (battleActorChar != null && _0024CN(battleActorChar, battleActorChar, _1._0024ysC()))
 		{
 			return true;
 		}

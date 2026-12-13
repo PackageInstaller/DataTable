@@ -154,7 +154,7 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 			m_costIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		}
 		m_faBaoActors.Clear();
-		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Wsd(_1, out var _2, out var _3, out var _4))
+		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Axd(_1, out var _2, out var _3, out var _4))
 		{
 			m_fabaoId = _2;
 			m_currentFaBaoLevel = _3;
@@ -167,13 +167,13 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 			m_currentSlotLevel = _4.FirstOrDefault().Value;
 			if (!m_faBaoActors.ContainsKey(_3))
 			{
-				IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024DRd(_2, _3, _4);
+				IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(_2, _3, _4);
 				m_faBaoActors.Add(m_currentSlotLevel, value);
 			}
 		}
 		int valueOrDefault = (m_fabaoStrengthConf.LevelInfos?.LastOrDefault()?.EffectNum).GetValueOrDefault();
 		m_isMaxLevel = m_currentSlotLevel >= valueOrDefault;
-		m_costItemCountInBag = GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType);
+		m_costItemCountInBag = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType);
 		m_maxSlideLevelLimit = m_currentSlotLevel;
 		for (int num = m_currentSlotLevel; num < m_costRrefixSum.Length && m_costRrefixSum[num] - m_costRrefixSum[m_currentSlotLevel] <= m_costItemCountInBag; num++)
 		{
@@ -224,12 +224,12 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 	{
 		if (!m_faBaoActors.ContainsKey(_1))
 		{
-			IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024DRd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, _1 } });
+			IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, _1 } });
 			m_faBaoActors.Add(_1, value);
 		}
 		if (!m_faBaoActors.ContainsKey(0))
 		{
-			IFaBaoActor value2 = ((GamePlayer)GameStaticVar.gamePlayer)._0024DRd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, 0 } });
+			IFaBaoActor value2 = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, 0 } });
 			m_faBaoActors.Add(0, value2);
 		}
 		PropertiesId[] array = new PropertiesId[5]
@@ -244,8 +244,8 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		{
 			PropertiesId propertiesId = array[i];
 			Text text = m_propList.get_Item(i);
-			Fix64 fix = m_faBaoActors.get_Item(_1)._0024ubC(propertiesId);
-			Fix64 fix2 = m_faBaoActors.get_Item(0)._0024ubC(propertiesId);
+			Fix64 fix = m_faBaoActors.get_Item(_1)._0024qFC(propertiesId);
+			Fix64 fix2 = m_faBaoActors.get_Item(0)._0024qFC(propertiesId);
 			string propertyValueById = CharacterUtil.GetPropertyValueById((int)propertiesId, (int)(long)(fix - fix2));
 			text.text = propertyValueById;
 		}

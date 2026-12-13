@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class ChatContentGuildHelpDelegateMission : ChatInfo
 {
 	[CompilerGenerated]
-	private int _0024pdA;
+	private int _0024sdA;
 
 	[CompilerGenerated]
-	private string _0024PdA;
+	private string _0024SdA;
 
 	public int DelegateMissionId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024pdA;
+			return _0024sdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pdA = value;
+			_0024sdA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class ChatContentGuildHelpDelegateMission : ChatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PdA;
+			return _0024SdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PdA = value;
+			_0024SdA = value;
 		}
 	}
 }

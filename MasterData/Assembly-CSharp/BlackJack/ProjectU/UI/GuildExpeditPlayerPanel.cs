@@ -43,7 +43,7 @@ public class GuildExpeditPlayerPanel : MonoBehaviour
 
 	private void OnPlayerItemClick(GuildMemberInfo _1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(projectUPlayerContext.GamePlayer._0024PeD() == _1.UserId) && EventOnItemClick != null)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(projectUPlayerContext.GamePlayer._0024ojD() == _1.UserId) && EventOnItemClick != null)
 		{
 			EventOnItemClick(_1);
 		}

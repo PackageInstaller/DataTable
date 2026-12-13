@@ -165,7 +165,7 @@ public class CookingGameFastTrackUIController : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(curFoodInfo.ID);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_valueInputField.text = "1";
-		m_iconTitleText.text = ConfigDataUtils._0024kGb(curFoodInfo.DishNameStrKey);
+		m_iconTitleText.text = ConfigDataUtils._0024MGb(curFoodInfo.DishNameStrKey);
 		if (m_cookingInterface.IsPreciousUnlockedDelicious(m_foodCfg.ID))
 		{
 			m_toggleState.SetToUIStateExtra((m_fastTrackState == FastTrackState.Normal) ? "Tra" : "Sce");

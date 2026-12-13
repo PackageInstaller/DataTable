@@ -73,7 +73,7 @@ public sealed class ConfigDataPVPLobbyBattleSceneInfo : IMessage<ConfigDataPVPLo
 		}
 	}
 
-	public string MapName => ConfigDataUtils._0024kGb(MapNameStrKey);
+	public string MapName => ConfigDataUtils._0024MGb(MapNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPVPLobbyBattleSceneInfo()

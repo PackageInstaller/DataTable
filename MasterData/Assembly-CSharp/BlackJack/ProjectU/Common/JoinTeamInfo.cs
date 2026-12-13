@@ -6,24 +6,24 @@ namespace BlackJack.ProjectU.Common;
 public class JoinTeamInfo
 {
 	[CompilerGenerated]
-	private ulong _0024osA;
+	private ulong _0024YSA;
 
 	public List<string> FriendList = new List<string>();
 
 	[CompilerGenerated]
-	private int _0024OsA;
+	private int _0024zSA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024osA;
+			return _0024YSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024osA = value;
+			_0024YSA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class JoinTeamInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OsA;
+			return _0024zSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OsA = value;
+			_0024zSA = value;
 		}
 	}
 }

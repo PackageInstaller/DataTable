@@ -10,6 +10,6 @@ public class BattleEventOnActorOnHeal : BattleEvent
 	{
 		m_type = BattleEventType.BattleEventType_OnActorOnHeal;
 		m_params[0] = _1;
-		m_params[1] = _1._0024jyA();
+		m_params[1] = _1._0024KyA();
 	}
 }

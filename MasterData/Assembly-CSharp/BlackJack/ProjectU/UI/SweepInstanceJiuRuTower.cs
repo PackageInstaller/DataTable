@@ -23,7 +23,7 @@ public class SweepInstanceJiuRuTower : SweepInstanceBase
 	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024NvD(m_towerType, m_materialIndex, out _2))
+		if (!GameStaticVar.gamePlayer._0024fAe(m_towerType, m_materialIndex, out _2))
 		{
 			if (_1 != null)
 			{
@@ -76,7 +76,7 @@ public class SweepInstanceJiuRuTower : SweepInstanceBase
 			}
 			if (itemUseNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemUseSuccess, itemInfo.ID, itemInfo.ItemType);
+				Singleton<EventManager>.Instance._0024wNb(EventID.Bag_ItemUseSuccess, itemInfo.ID, itemInfo.ItemType);
 			}
 		};
 		itemUseNetTask.Start();
@@ -94,6 +94,6 @@ public class SweepInstanceJiuRuTower : SweepInstanceBase
 		{
 			base.GetSweepSupplementItemName();
 		}
-		return ConfigDataUtils._0024kGb(addChallengeTimeItem.ItemNameStrKey);
+		return ConfigDataUtils._0024MGb(addChallengeTimeItem.ItemNameStrKey);
 	}
 }

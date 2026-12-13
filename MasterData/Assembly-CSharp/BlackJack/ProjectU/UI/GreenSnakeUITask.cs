@@ -114,20 +114,20 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 			m_currencyUICtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 			m_currencyUICtrl.m_belongTask = this;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
 		m_mainCtrl.EventOnClick -= OnEnterSection;
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogBeforeStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogAfterStart, OnDialogShow);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogAfterEnd, OnDialogAfterEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMap_OnLoadStateEnd, OnLoadStateEnd);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -270,7 +270,7 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		}
 		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID))
+		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
 		{
 			GreenSnakeEventListUITask.StartTask(configDataUnrealSeaBattleSectionInfo, OperationalActivityType.OperationalActivityType_GreenSnake);
 			return;
@@ -281,7 +281,7 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 
 	public void OnDlgEnd(int _1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024dCe(), _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024pIe(), _1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
@@ -343,21 +343,21 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(_1.EnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.EnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
 			}
 			else
 			{
-				new UnRealSeaBattleReqNetTask(m_activityInfo._0024dCe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(m_activityInfo._0024pIe(), _1).Start();
 			}
 		}
 	}
 
 	public void OnSweep(ConfigDataUnrealSeaLevelInfo _1)
 	{
-		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024dCe()))
+		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024pIe()))
 		{
 			return;
 		}
@@ -366,7 +366,7 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
-		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024DuD(m_activityInfo._0024dCe(), _1.ID, out _2))
+		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzD(m_activityInfo._0024pIe(), _1.ID, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			if (_2 == 2005)
@@ -376,7 +376,7 @@ public class GreenSnakeUITask(string _1) : UITask(typeof(GreenSnakeUITask).Name)
 		}
 		else
 		{
-			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024dCe(), _1);
+			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024pIe(), _1);
 			unRealSeaBattleSweepReqNetTask.EventOnUnrealSeaDlgRecRewardAck = OnRecSweepAck;
 			unRealSeaBattleSweepReqNetTask.Start();
 		}

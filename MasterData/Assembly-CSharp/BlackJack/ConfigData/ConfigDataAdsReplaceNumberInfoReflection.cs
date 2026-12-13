@@ -12,7 +12,7 @@ public static class ConfigDataAdsReplaceNumberInfoReflection
 
 	static ConfigDataAdsReplaceNumberInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiRDb25maWdEYXRhQWRzUmVwbGFjZU51bWJlckluZm8ucHJvdG8SFEJsYWNr\n            SmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJE\n            YXRhRGVmaW5lLnByb3RvIkcKHkNvbmZpZ0RhdGFBZHNSZXBsYWNlTnVtYmVy\n            SW5mbxIKCgJJRBgCIAEoBRILCgNTcmMYAyABKAkSDAoERGVzdBgEIAEoCWIG\n            cHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiRDb25maWdEYXRhQWRzUmVwbGFjZU51bWJlckluZm8ucHJvdG8SFEJsYWNr\r\n            SmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJE\r\n            YXRhRGVmaW5lLnByb3RvIkcKHkNvbmZpZ0RhdGFBZHNSZXBsYWNlTnVtYmVy\r\n            SW5mbxIKCgJJRBgCIAEoBRILCgNTcmMYAyABKAkSDAoERGVzdBgEIAEoCWIG\r\n            cHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

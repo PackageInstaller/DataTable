@@ -120,10 +120,10 @@ public class BotGameAssistMainUIController : UIControllerBase
 	{
 		m_entryId = _1;
 		m_userList = _1;
-		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStrWithoutPrefix(_1._0024FCe(), _1._0024gCe()));
-		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(m_entryId)));
-		string selfUseId = GameStaticVar.gamePlayer._0024PeD();
-		int num = m_userList.FindIndex((BotGameAssistUserInfo botGameAssistUserInfo) => botGameAssistUserInfo._0024Wfb() == selfUseId);
+		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStrWithoutPrefix(_1._0024RIe(), _1._0024sIe()));
+		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(m_entryId)));
+		string selfUseId = GameStaticVar.gamePlayer._0024ojD();
+		int num = m_userList.FindIndex((BotGameAssistUserInfo botGameAssistUserInfo) => botGameAssistUserInfo._0024yfb() == selfUseId);
 		m_bubbleButton.SetActiveSafely(num >= 0);
 	}
 
@@ -161,7 +161,7 @@ public class BotGameAssistMainUIController : UIControllerBase
 			BotGameAssistUserInfo valueSafely = m_userList.GetValueSafely(botGameAssistUserItemUIController.GetItemIndex());
 			if (valueSafely != null)
 			{
-				botGameAssistUserItemUIController.UpdateItem(valueSafely, m_selectUserInfo != null && m_selectUserInfo._0024Wfb() == valueSafely._0024Wfb());
+				botGameAssistUserItemUIController.UpdateItem(valueSafely, m_selectUserInfo != null && m_selectUserInfo._0024yfb() == valueSafely._0024yfb());
 			}
 		}
 	}

@@ -102,7 +102,7 @@ public class XuanYuanSwordTalentLayerUIController : UIControllerBase
 				flag = false;
 			}
 		}
-		int num = GameStaticVar.gamePlayer._0024nqd();
+		int num = GameStaticVar.gamePlayer._0024rUd();
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;
 		if (num < _1)
@@ -114,7 +114,7 @@ public class XuanYuanSwordTalentLayerUIController : UIControllerBase
 			text = (flag ? "Light" : "Gray");
 		}
 		stateCtrl.SetToUIStateExtra(text);
-		m_lockTipText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordTalentUnlockTip), _1);
+		m_lockTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordTalentUnlockTip), _1);
 	}
 
 	public void ShowLevelUpAni(int _1)

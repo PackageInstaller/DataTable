@@ -103,10 +103,10 @@ public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(Character
 		List<string> list = new List<string>();
 		foreach (int item in (m_currIntent as UIIntentCustom).GetClassParam<List<int>>("CharIds"))
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(item);
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(item);
 			if (staticActor != null)
 			{
-				ConfigDataCharacterShowInfo characterShowInfo = staticActor._0024mGd().GetCharacterShowInfo(staticActor._0024ReC());
+				ConfigDataCharacterShowInfo characterShowInfo = staticActor._0024Old().GetCharacterShowInfo(staticActor._0024NIC());
 				list.Add(characterShowInfo.EyesImage);
 			}
 		}

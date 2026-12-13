@@ -102,9 +102,9 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 		CharacterUtil.ShowPropertyGroup(PropertyGroup, m_propLst);
 		PassiveInfo.SetActiveSafely(m_weaponLevel > 0 || m_propExLevel > 0);
 		m_weapenTxt.SetActiveSafely(m_weaponLevel > 0);
-		m_weapenTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VarstrInfo_3), m_weaponLevel);
+		m_weapenTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VarstrInfo_3), m_weaponLevel);
 		m_propexTxt.SetActiveSafely(m_propExLevel > 0);
-		string input = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerPropertyExt);
+		string input = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPropertyExt);
 		string pattern = "\\d";
 		string text = Regex.Replace(input, pattern, m_propExLevel.ToString());
 		m_propexTxt.text = text;
@@ -123,7 +123,7 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 			{
 				m_assitIcon.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
 			}
-			m_assistName.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_assistName.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
 			bool _2 = false;
 			m_assistCondPool.Allocate(out _2).UpdateInfo(configDataBattleAssistInfo.EyeCharacter);
 			ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(configDataBattleAssistInfo.AssistActiveCondGroup);
@@ -197,7 +197,7 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 			for (int j = 0; j < list.Count; j++)
 			{
 				InnerPowerSkillInfo innerPowerSkillInfo = list.get_Item(j);
-				if ((innerPowerSkillInfo.Main <= 0 || staticActor._0024Shd(InnerPowerBranch.InnerPowerBranch_Main) >= innerPowerSkillInfo.Main) && (innerPowerSkillInfo.S1 <= 0 || staticActor._0024Shd(InnerPowerBranch.InnerPowerBranch_Support1) >= innerPowerSkillInfo.S1) && (innerPowerSkillInfo.S2 <= 0 || staticActor._0024Shd(InnerPowerBranch.InnerPowerBranch_Support2) >= innerPowerSkillInfo.S2))
+				if ((innerPowerSkillInfo.Main <= 0 || staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Main) >= innerPowerSkillInfo.Main) && (innerPowerSkillInfo.S1 <= 0 || staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Support1) >= innerPowerSkillInfo.S1) && (innerPowerSkillInfo.S2 <= 0 || staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Support2) >= innerPowerSkillInfo.S2))
 				{
 					m_skillLst.Add(innerPowerSkillInfo);
 				}

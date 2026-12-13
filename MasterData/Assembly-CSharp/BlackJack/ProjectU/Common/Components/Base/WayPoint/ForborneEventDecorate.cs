@@ -7,17 +7,17 @@ public class ForborneEventDecorate : EventDecorateBase
 	{
 	}
 
-	public override bool _0024SfE(out int _1, int _1 = 0)
+	public override bool _0024jME(out int _1, int _1 = 0)
 	{
-		if (!base._0024SfE(out _1, _1))
+		if (!base._0024jME(out _1, _1))
 		{
 			return false;
 		}
-		IPointEvent pointEvent = _0024xfE()._0024sfE()._0024OJe(m_logicData.ForborneEvent);
+		IPointEvent pointEvent = _0024NME()._0024IME()._0024Iqe(m_logicData.ForborneEvent);
 		if (pointEvent == null)
 		{
 			return true;
 		}
-		return !pointEvent._0024SfE(out _1, _1);
+		return !pointEvent._0024jME(out _1, _1);
 	}
 }

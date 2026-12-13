@@ -116,7 +116,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -131,7 +131,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChooseString1StrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string ChooseString1 => ConfigDataUtils._0024kGb(ChooseString1StrKey);
+	public string ChooseString1 => ConfigDataUtils._0024MGb(ChooseString1StrKey);
 
 	[DebuggerNonUserCode]
 	public string ChooseString2StrKey
@@ -161,7 +161,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string ChooseString2 => ConfigDataUtils._0024kGb(ChooseString2StrKey);
+	public string ChooseString2 => ConfigDataUtils._0024MGb(ChooseString2StrKey);
 
 	[DebuggerNonUserCode]
 	public string ChooseString3StrKey
@@ -176,7 +176,7 @@ public sealed class ConfigDataClimbTowerChooseEventInfo : IMessage<ConfigDataCli
 		}
 	}
 
-	public string ChooseString3 => ConfigDataUtils._0024kGb(ChooseString3StrKey);
+	public string ChooseString3 => ConfigDataUtils._0024MGb(ChooseString3StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerChooseEventInfo()

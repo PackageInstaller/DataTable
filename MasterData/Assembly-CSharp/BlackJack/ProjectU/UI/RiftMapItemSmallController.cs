@@ -38,7 +38,7 @@ public class RiftMapItemSmallController : RiftMapItemBaseController
 		m_itemUIState.SetToUIStateExtra("Normal", true);
 		SetSelectActive(_1: false);
 		m_levelText.text = "";
-		m_nameText.text = ConfigDataUtils._0024kGb(m_info.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_info.NameStrKey);
 		m_nameText.gameObject.SetActive(value: true);
 		if (m_sectionBehavieInfo != null)
 		{

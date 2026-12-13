@@ -154,18 +154,18 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		{
 			m_rankKeyList.Clear();
 			m_rankInfoDic.Clear();
-			IAbysslChallengeLevel[] array = (from abysslChallengeLevel2 in GameStaticVar.gamePlayer._0024TAD<IAbysslChallengeLevel>()
-				where abysslChallengeLevel2._0024HEE() == AbysslChallengeType.AbysslChallengeType_Normal
+			IAbysslChallengeLevel[] array = (from abysslChallengeLevel2 in GameStaticVar.gamePlayer._0024sFD<IAbysslChallengeLevel>()
+				where abysslChallengeLevel2._0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal
 				select abysslChallengeLevel2).ToArray();
 			foreach (IAbysslChallengeLevel abysslChallengeLevel in array)
 			{
-				m_rankKeyList.Add(abysslChallengeLevel._0024iEE());
-				m_rankInfoDic.set_Item(abysslChallengeLevel._0024iEE(), new List<RankingListType>());
+				m_rankKeyList.Add(abysslChallengeLevel._0024YLE());
+				m_rankInfoDic.set_Item(abysslChallengeLevel._0024YLE(), new List<RankingListType>());
 				for (int num2 = ConfigDataAbysslChallengeInfo.Default.RankLS.Count - 1; num2 >= 0; num2--)
 				{
 					int num3 = ConfigDataAbysslChallengeInfo.Default.RankLS.get_Item(num2);
 					ConfigDataAbysslChallengeRankInfo configDataAbysslChallengeRankInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeRankInfo(num3);
-					m_rankInfoDic.get_Item(abysslChallengeLevel._0024iEE()).Add(configDataAbysslChallengeRankInfo.NewRankType);
+					m_rankInfoDic.get_Item(abysslChallengeLevel._0024YLE()).Add(configDataAbysslChallengeRankInfo.NewRankType);
 				}
 			}
 			m_index = 0;
@@ -179,8 +179,8 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 				m_rankingListType = m_rankInfoDic.get_Item(m_levelId).get_Item(0);
 			}
 		}
-		string text = RankingListHelper._0024vkb(m_rankingListType, m_levelId);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(m_rankingListType, m_levelId);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 	}
 
 	protected override void UpdateView()
@@ -303,7 +303,7 @@ public class SoulAbyssRankUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024PeD())
+			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD())
 			{
 				return;
 			}

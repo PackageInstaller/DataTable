@@ -68,7 +68,7 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_battleTurnCount;
@@ -85,7 +85,7 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_actionCount;
@@ -102,7 +102,7 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_deadAttackerCharIds.Count;
@@ -119,10 +119,10 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
-					return battleResultStatInfo._0024KEb(BattleStaticVar.hostUserId);
+					return battleResultStatInfo._0024mEb(BattleStaticVar.hostUserId);
 				}
 			}
 		}
@@ -137,14 +137,14 @@ public class BattleResultOldRegionScoreUIController : BattleResultProcessUIContr
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					if (!m_collection.GetIntParam("entryId", out var ))
 					{
 						return num;
 					}
-					foreach (int item in battleResultStatInfo._0024kEb(BattleStaticVar.hostUserId))
+					foreach (int item in battleResultStatInfo._0024LEb(BattleStaticVar.hostUserId))
 					{
 						if (GDTribulationMainUtil.IsSPCharacter(, item))
 						{

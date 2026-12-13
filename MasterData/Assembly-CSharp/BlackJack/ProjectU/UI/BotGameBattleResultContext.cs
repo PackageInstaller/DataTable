@@ -63,7 +63,7 @@ public sealed class BotGameBattleResultContext
 			{
 				return null;
 			}
-			list.Add(item._0024agb());
+			list.Add(item._0024Cgb());
 		}
 		return new BotGameBattleResultContext
 		{
@@ -93,7 +93,7 @@ public sealed class BotGameBattleResultContext
 		m_sceneRows.Clear();
 		m_sceneShowSlotIndexes.Clear();
 		BattleDisplayInfo = null;
-		if (_1 == null || !_1._0024Pfb())
+		if (_1 == null || !_1._0024rfb())
 		{
 			return false;
 		}
@@ -114,7 +114,7 @@ public sealed class BotGameBattleResultContext
 			m_sortedRows.Add(new BotGameBattleResultRow
 			{
 				CharInfo = value,
-				DisplayInfo = botGameBattleDisplayCharInfo._0024Ofb(),
+				DisplayInfo = botGameBattleDisplayCharInfo._0024qfb(),
 				OriginalIndex = i
 			});
 		}
@@ -135,7 +135,7 @@ public sealed class BotGameBattleResultContext
 			m_sortedRows.get_Item(num).DamageRank = num;
 		}
 		BuildSceneFormationInfos();
-		BattleDisplayInfo = _1._0024qfb();
+		BattleDisplayInfo = _1._0024Rfb();
 		return true;
 	}
 

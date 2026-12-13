@@ -11,12 +11,12 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiuRuProBase, IGamePlayerComp, IGamePlayerJiuRuProBase, ICustomizedProviderForBattle
 {
 	[CompilerGenerated]
-	private int _0024Vkb;
+	private int _0024xmb;
 
 	[CompilerGenerated]
-	private int _0024wkb;
+	private int _0024Xmb;
 
-	private IJiuRuProDataContainerBase _0024Wkb;
+	private IJiuRuProDataContainerBase _0024ymb;
 
 	protected IGamePlayerCompOperationalActivityBase m_compOperationalActivityBase;
 
@@ -45,12 +45,12 @@ public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiu
 		[CompilerGenerated]
 		get
 		{
-			return _0024Vkb;
+			return _0024xmb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Vkb = value;
+			_0024xmb = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiu
 		[CompilerGenerated]
 		get
 		{
-			return _0024wkb;
+			return _0024Xmb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wkb = value;
+			_0024Xmb = value;
 		}
 	}
 
@@ -84,153 +84,153 @@ public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiu
 		{
 			return false;
 		}
-		_0024Wkb = _0024kPB()._0024pmd();
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compEquipSeparatorBase = _0024kPB()._0024ikD<IGamePlayerCompEquipSeparatorBase>("EquipSeparator");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
+		_0024ymb = _0024fQB()._0024sQd();
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compEquipSeparatorBase = _0024fQB()._0024ypD<IGamePlayerCompEquipSeparatorBase>("EquipSeparator");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
 		return true;
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 		if (m_compOperationalActivityBase == null)
 		{
 			return;
 		}
 		m_compOperationalActivityBase.EventOnOperationalActivityStarted -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_JiuRuPro)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_JiuRuPro)
 			{
-				JiuRuProEntryInfo jiuRuProEntryInfo = _0024lXB();
+				JiuRuProEntryInfo jiuRuProEntryInfo = _0024lYB();
 				if (jiuRuProEntryInfo != null)
 				{
-					_0024lPB("JiuRuPro:{0} activited", jiuRuProEntryInfo.EntryId);
+					_0024gQB("JiuRuPro:{0} activited", jiuRuProEntryInfo.EntryId);
 				}
 				else
 				{
-					_0024lPB("JiuRuPro activity:{0} activited", iLBOperationalActivityBase._0024dCe());
+					_0024gQB("JiuRuPro activity:{0} activited", iLBOperationalActivityBase._0024pIe());
 				}
 			}
 		};
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024gFd(this);
+		m_compBattleBase._0024Ikd(this);
 		m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_JiuRuPro)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_JiuRuPro)
 			{
-				JiuRuProEntryInfo jiuRuProEntryInfo = _0024lXB();
+				JiuRuProEntryInfo jiuRuProEntryInfo = _0024lYB();
 				if (jiuRuProEntryInfo != null)
 				{
-					_0024lPB("JiuRuPro:{0} activited", jiuRuProEntryInfo.EntryId);
+					_0024gQB("JiuRuPro:{0} activited", jiuRuProEntryInfo.EntryId);
 				}
 				else
 				{
-					_0024lPB("JiuRuPro activity:{0} activited", iLBOperationalActivityBase._0024dCe());
+					_0024gQB("JiuRuPro activity:{0} activited", iLBOperationalActivityBase._0024pIe());
 				}
 			}
 		};
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
-		_0024EAe();
+		base._0024DUd(_1);
+		_0024cGe();
 	}
 
-	protected void _0024KXB(ILBOperationalActivityBase _1)
+	protected void _0024KYB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_JiuRuPro)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_JiuRuPro)
 		{
-			JiuRuProEntryInfo jiuRuProEntryInfo = _0024lXB();
+			JiuRuProEntryInfo jiuRuProEntryInfo = _0024lYB();
 			if (jiuRuProEntryInfo != null)
 			{
-				_0024lPB("JiuRuPro:{0} activited", jiuRuProEntryInfo.EntryId);
+				_0024gQB("JiuRuPro:{0} activited", jiuRuProEntryInfo.EntryId);
 			}
 			else
 			{
-				_0024lPB("JiuRuPro activity:{0} activited", _1._0024dCe());
+				_0024gQB("JiuRuPro activity:{0} activited", _1._0024pIe());
 			}
 		}
 	}
 
-	protected virtual void _0024EAe()
+	protected virtual void _0024cGe()
 	{
-		foreach (JiuRuProEntryInfo item in _0024Wkb._0024XUe(m_compBasicCtxBase._0024Jpd()))
+		foreach (JiuRuProEntryInfo item in _0024ymb._0024RbE(m_compBasicCtxBase._0024NTd()))
 		{
-			_0024Wkb._0024yUe(item.EntryId);
+			_0024ymb._0024sbE(item.EntryId);
 		}
 	}
 
-	public ConfigDataJiuRuProEntryInfo _0024IxD()
+	public ConfigDataJiuRuProEntryInfo _0024aCe()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024CTD(OperationalActivityType.OperationalActivityType_JiuRuPro, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024uYD(OperationalActivityType.OperationalActivityType_JiuRuPro, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		if (iLBOperationalActivityBase._0024ECe().OperationalActivityParms.Count == 0)
+		if (iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Count == 0)
 		{
 			return null;
 		}
-		int p = iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		int p = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		return ConfigDataLoader.Instance.GetConfigDataJiuRuProEntryInfo(p);
 	}
 
-	public JiuRuProEntryInfo _0024AxD()
+	public JiuRuProEntryInfo _0024sce()
 	{
-		return _0024lXB();
+		return _0024lYB();
 	}
 
-	public int _0024bxD()
+	public int _0024Sce()
 	{
-		return _0024NXB();
+		return _0024NYB();
 	}
 
-	protected JiuRuProEntryInfo _0024lXB()
+	protected JiuRuProEntryInfo _0024lYB()
 	{
-		ConfigDataJiuRuProEntryInfo configDataJiuRuProEntryInfo = _0024IxD();
+		ConfigDataJiuRuProEntryInfo configDataJiuRuProEntryInfo = _0024aCe();
 		if (configDataJiuRuProEntryInfo == null)
 		{
 			return null;
 		}
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024Wkb._0024VUe(configDataJiuRuProEntryInfo.ID);
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024ymb._0024PbE(configDataJiuRuProEntryInfo.ID);
 		if (jiuRuProEntryInfo == null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024CTD(OperationalActivityType.OperationalActivityType_JiuRuPro, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
-			jiuRuProEntryInfo = _0024Wkb._0024wUe(configDataJiuRuProEntryInfo.ID, iLBOperationalActivityBase._0024FCe(), iLBOperationalActivityBase._0024gCe());
+			ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024uYD(OperationalActivityType.OperationalActivityType_JiuRuPro, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
+			jiuRuProEntryInfo = _0024ymb._0024qbE(configDataJiuRuProEntryInfo.ID, iLBOperationalActivityBase._0024RIe(), iLBOperationalActivityBase._0024sIe());
 		}
-		if (m_compBasicCtxBase._0024Jpd() > jiuRuProEntryInfo.EndTime)
+		if (m_compBasicCtxBase._0024NTd() > jiuRuProEntryInfo.EndTime)
 		{
 			return null;
 		}
 		return jiuRuProEntryInfo;
 	}
 
-	public bool _0024jxD(int _1, int _1, List<int> _1, out int _1)
+	public bool _0024ACe(int _1, int _1, List<int> _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == null)
 		{
 			_1 = new List<int>();
 		}
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024lXB();
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024lYB();
 		if (jiuRuProEntryInfo == null)
 		{
 			_1 = 15501;
@@ -284,20 +284,20 @@ public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiu
 		return true;
 	}
 
-	protected void _0024LXB(int _1, int _1, List<int> _1, int _1)
+	protected void _0024LYB(int _1, int _1, List<int> _1, int _1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024lXB();
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024lYB();
 		if (jiuRuProEntryInfo != null && jiuRuProEntryInfo.Config != null)
 		{
-			m_compBattleBase._0024Hfd(BattleType.BattleType_JiuRuPro, jiuRuProEntryInfo.EntryId, _1, _1);
-			_0024Wkb._0024WUe(jiuRuProEntryInfo.EntryId, _1);
+			m_compBattleBase._0024JJd(BattleType.BattleType_JiuRuPro, jiuRuProEntryInfo.EntryId, _1, _1);
+			_0024ymb._0024QbE(jiuRuProEntryInfo.EntryId, _1);
 			m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_JiuRuPro, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 		}
 	}
 
-	protected void _0024mXB(int _1, int _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
+	protected void _0024mYB(int _1, int _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024Wkb._0024VUe(_1);
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024ymb._0024PbE(_1);
 		if (jiuRuProEntryInfo == null || jiuRuProEntryInfo.Config == null)
 		{
 			return;
@@ -328,227 +328,227 @@ public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiu
 		{
 			num2 = jiuRuProEntryInfo.Config.NormalLevelMax;
 		}
-		_0024Wkb._0024xUe(jiuRuProEntryInfo.EntryId, _1, _1, num2);
-		m_compBattleBase._0024aFd(BattleType.BattleType_JiuRuPro, _1, _1._0024lEb());
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.JiuRuProBattleFinished, _1, _1));
-		Dictionary<string, object> dictionary = _1._0024BEb();
+		_0024ymb._0024rbE(jiuRuProEntryInfo.EntryId, _1, _1, num2);
+		m_compBattleBase._0024Ckd(BattleType.BattleType_JiuRuPro, _1, _1._0024MEb());
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.JiuRuProBattleFinished, _1, _1));
+		Dictionary<string, object> dictionary = _1._0024dEb();
 		if (dictionary == null)
 		{
 			dictionary = new Dictionary<string, object>();
 		}
 		string text = JsonConvert.SerializeObject(dictionary);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_JiuRuPro, _1.m_controlTypes.get_Item(0), BattleResult.Win, _1, _1._0024lEb(), null, null, text);
-		m_compBattleBase._0024nfd();
+		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_JiuRuPro, _1.m_controlTypes.get_Item(0), BattleResult.Win, _1, _1._0024MEb(), null, null, text);
+		m_compBattleBase._0024pJd();
 	}
 
-	public void _0024fAe(int _1, int _1)
+	public void _0024CGe(int _1, int _1)
 	{
 		GMTurnRound = _1;
 		GMCharDied = _1;
 	}
 
-	public void _0024FAe(int _1)
+	public void _0024dGe(int _1)
 	{
-		_0024Wkb._0024UUe(_1);
+		_0024ymb._0024ObE(_1);
 	}
 
-	public void _0024gAe(int _1, int _1)
+	public void _0024DGe(int _1, int _1)
 	{
-		_0024Wkb._0024vUe(_1, _1);
+		_0024ymb._0024pbE(_1, _1);
 	}
 
-	protected IStaticActor _0024MXB(EquipSeparatorType _1, int _1)
+	protected IStaticActor _0024MYB(EquipSeparatorType _1, int _1)
 	{
-		return m_compEquipSeparatorBase._0024QMD(_1, _1);
+		return m_compEquipSeparatorBase._0024GsD(_1, _1);
 	}
 
-	protected int _0024nXB()
+	protected int _0024nYB()
 	{
-		return m_compBattleBase._0024Gfd(0);
+		return m_compBattleBase._0024IJd(0);
 	}
 
-	protected int _0024NXB()
+	protected int _0024NYB()
 	{
-		return m_compBattleBase._0024Gfd(1);
+		return m_compBattleBase._0024IJd(1);
 	}
 
-	protected ConfigDataBattleSceneInfo _0024oXB()
+	protected ConfigDataBattleSceneInfo _0024oYB()
 	{
-		int num = m_compBattleBase._0024Gfd(2);
+		int num = m_compBattleBase._0024IJd(2);
 		return ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(num);
 	}
 
-	public IEnumerable<BattleType> _0024nFd()
+	public IEnumerable<BattleType> _0024Pkd()
 	{
 		yield return BattleType.BattleType_JiuRuPro;
 	}
 
-	private bool _0024GAe(BattleType _1, out int _1)
+	private bool _0024eGe(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GAe
-		return this._0024GAe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $eGe
+		return this._0024eGe(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024hAe(BattleType _1)
+	private IEnumerable<int> _0024EGe(BattleType _1)
 	{
 		if (_1 != BattleType.BattleType_JiuRuPro)
 		{
 			yield break;
 		}
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024Wkb._0024VUe(_0024nXB());
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = _0024oXB();
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024ymb._0024PbE(_0024nYB());
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = _0024oYB();
 		if (jiuRuProEntryInfo == null || jiuRuProEntryInfo.Config == null || configDataBattleSceneInfo == null || (jiuRuProEntryInfo.Config.LimitedCareers.Count == 0 && jiuRuProEntryInfo.Config.LimitedSigns.Count == 0))
 		{
 			yield break;
 		}
-		int num = m_compBattleBase._0024eFd(configDataBattleSceneInfo.ID);
-		IStaticActorPool staticActorPool = m_compCharacterBase._0024OhD(configDataBattleSceneInfo.AttackStaticActorPoolId, num);
+		int num = m_compBattleBase._0024Gkd(configDataBattleSceneInfo.ID);
+		IStaticActorPool staticActorPool = m_compCharacterBase._0024EMD(configDataBattleSceneInfo.AttackStaticActorPoolId, num);
 		if (staticActorPool == null)
 		{
 			yield break;
 		}
-		foreach (IStaticActor item in staticActorPool._0024Lld())
+		foreach (IStaticActor item in staticActorPool._0024OPd())
 		{
-			if (jiuRuProEntryInfo.Config.LimitedCareers.Contains(item._0024ibC()) || jiuRuProEntryInfo.Config.LimitedSigns.Contains(item._0024gbC()))
+			if (jiuRuProEntryInfo.Config.LimitedCareers.Contains(item._0024eFC()) || jiuRuProEntryInfo.Config.LimitedSigns.Contains(item._0024cFC()))
 			{
-				yield return item._0024QeC();
+				yield return item._0024MIC();
 			}
 		}
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hAe
-		return this._0024hAe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $EGe
+		return this._0024EGe(_1);
 	}
 
-	private BattleBase _0024HAe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024fGe(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4JiuRuPro(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HAe
-		return this._0024HAe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $fGe
+		return this._0024fGe(_1, _1);
 	}
 
-	private void _0024iAe(BattleType _1)
+	private void _0024FGe(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $iAe
-		this._0024iAe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $FGe
+		this._0024FGe(_1);
 	}
 
-	private void _0024IAe(BattleType _1, out int _1)
+	private void _0024gGe(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IAe
-		this._0024IAe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gGe
+		this._0024gGe(_1, out _1);
 	}
 
-	private BattleCamp _0024jAe(BattleType _1)
+	private BattleCamp _0024GGe(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jAe
-		return this._0024jAe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $GGe
+		return this._0024GGe(_1);
 	}
 
-	private bool _0024JAe(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JAe
-		return this._0024JAe(_1);
-	}
-
-	private bool _0024kAe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kAe
-		return this._0024kAe(_1, _1, out _1);
-	}
-
-	public bool _0024uEd(BattleType _1)
+	private bool _0024hGe(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $hGe
+		return this._0024hGe(_1);
+	}
+
+	private bool _0024HGe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024KAe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $HGe
+		return this._0024HGe(_1, _1, out _1);
+	}
+
+	public bool _0024wjd(BattleType _1)
+	{
+		return false;
+	}
+
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024iGe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KAe
-		this._0024KAe(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $iGe
+		this._0024iGe(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024lAe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024IGe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 		if (_1 == BattleType.BattleType_JiuRuPro)
 		{
-			_1.ExtParams.set_Item(PlayerEnvExtType.JiuRuPro_Level, _0024NXB());
+			_1.ExtParams.set_Item(PlayerEnvExtType.JiuRuPro_Level, _0024NYB());
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lAe
-		this._0024lAe(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $IGe
+		this._0024IGe(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024LAe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024jGe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LAe
-		this._0024LAe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $jGe
+		this._0024jGe(_1, _1, ref _1, ref _1);
 	}
 
-	private void _0024mAe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024JGe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
 		if (_1 != BattleType.BattleType_JiuRuPro)
 		{
 			return;
 		}
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024Wkb._0024VUe(_0024nXB());
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024ymb._0024PbE(_0024nYB());
 		if (jiuRuProEntryInfo == null || jiuRuProEntryInfo.Config == null)
 		{
 			return;
 		}
-		foreach (ConfigDataJiuRuProAffixInfo item in _0024OXB(jiuRuProEntryInfo))
+		foreach (ConfigDataJiuRuProAffixInfo item in _0024OYB(jiuRuProEntryInfo))
 		{
 			if (item.AffixType == JiuRuProAffixType.JiuRuProAffixType_Assist)
 			{
@@ -569,24 +569,24 @@ public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiu
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mAe
-		this._0024mAe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $JGe
+		this._0024JGe(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024MAe(BattleType _1)
+	private IEnumerable<int> _0024kGe(BattleType _1)
 	{
 		if (_1 != BattleType.BattleType_JiuRuPro)
 		{
 			yield break;
 		}
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024Wkb._0024VUe(_0024nXB());
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024ymb._0024PbE(_0024nYB());
 		if (jiuRuProEntryInfo == null || jiuRuProEntryInfo.Config == null)
 		{
 			yield break;
 		}
-		List<ConfigDataJiuRuProAffixInfo> list = _0024OXB(jiuRuProEntryInfo);
+		List<ConfigDataJiuRuProAffixInfo> list = _0024OYB(jiuRuProEntryInfo);
 		foreach (ConfigDataJiuRuProAffixInfo item in list)
 		{
 			if (item.AffixType != JiuRuProAffixType.JiuRuProAffixType_Trigger)
@@ -600,20 +600,20 @@ public class GamePlayerCompJiuRuProBase : GamePlayerCompBase, IGamePlayerCompJiu
 		}
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MAe
-		return this._0024MAe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $kGe
+		return this._0024kGe(_1);
 	}
 
-	private List<ConfigDataJiuRuProAffixInfo> _0024OXB(JiuRuProEntryInfo _1)
+	private List<ConfigDataJiuRuProAffixInfo> _0024OYB(JiuRuProEntryInfo _1)
 	{
 		List<ConfigDataJiuRuProAffixInfo> list = new List<ConfigDataJiuRuProAffixInfo>();
 		if (_1.Config.GlobalAffixGroup != null)
 		{
 			list.AddRange(_1.Config.GlobalAffixGroup.AffixInfos);
 		}
-		ConfigDataJiuRuProLevelInfo levelInfo = _1.Config.GetLevelInfo(_0024NXB());
+		ConfigDataJiuRuProLevelInfo levelInfo = _1.Config.GetLevelInfo(_0024NYB());
 		if (levelInfo != null && levelInfo.LevelAffixGroup != null)
 		{
 			list.AddRange(levelInfo.LevelAffixGroup.AffixInfos);

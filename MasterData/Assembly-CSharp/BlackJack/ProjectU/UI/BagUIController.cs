@@ -601,7 +601,7 @@ public sealed class BagUIController : UIControllerBase
 			m_suitTextGroup.SetActiveSafely(_1: true);
 			ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.m_itemId);
 			string format = "『<link type=item>{0}</link>』";
-			m_suitInfoNameText.text = string.Format(format, ConfigDataUtils._0024kGb(configDataJewelrySuitInfo.NameStrKey));
+			m_suitInfoNameText.text = string.Format(format, ConfigDataUtils._0024MGb(configDataJewelrySuitInfo.NameStrKey));
 		}
 	}
 
@@ -658,16 +658,16 @@ public sealed class BagUIController : UIControllerBase
 		bool flag5 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, _1: false);
 		m_soulSuHunButton.SetActiveSafely((m_displayType == BagType.BagType_Soul) & flag3 & flag5);
 		m_recommendButton.SetActiveSafely(m_displayType == BagType.BagType_EnchantmentScroll);
-		m_autoDecomposedBtn.SetActiveSafely(m_displayType == BagType.BagType_Item && GameStaticVar.gamePlayer._0024LpD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) && TreasureBoxAutoDecomposeUITask.HaveDecomposeTreasureBox());
+		m_autoDecomposedBtn.SetActiveSafely(m_displayType == BagType.BagType_Item && GameStaticVar.gamePlayer._0024BUD(GameFunctionType.GameFunctionType_TreasureBoxAutoDecompose) && TreasureBoxAutoDecomposeUITask.HaveDecomposeTreasureBox());
 	}
 
 	private int GetSelectableMaxCount()
 	{
 		int num = 0;
-		num = m_playerContext.GamePlayer._0024MOd(m_curbagItem.m_itemId, m_curbagItem.m_type);
-		if (ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
+		num = m_playerContext.GamePlayer._0024Qtd(m_curbagItem.m_itemId, m_curbagItem.m_type);
+		if (ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
 		{
-			num = Mathf.Min(num, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick));
+			num = Mathf.Min(num, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick));
 		}
 		else if (m_curbagItem.ItemConfig.FunType == ItemFunType.ItemFunType_SoulParticle)
 		{
@@ -912,14 +912,14 @@ public sealed class BagUIController : UIControllerBase
 
 	private void ShowEnchantmentTipUI()
 	{
-		int num = GameStaticVar.gamePlayer._0024XcD(m_curbagItem.InstanceId);
-		StaticActor staticActor = ((num > 0) ? (GameStaticVar.gamePlayer._0024ahD(num) as StaticActor) : null);
+		int num = GameStaticVar.gamePlayer._0024whD(m_curbagItem.InstanceId);
+		StaticActor staticActor = ((num > 0) ? (GameStaticVar.gamePlayer._0024qmD(num) as StaticActor) : null);
 		EnchantmentTipUITask.StartUITask(m_curbagItem, staticActor);
 	}
 
 	private string GetUsePanelMaxButtonStateName()
 	{
-		if (ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
+		if (ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId) == m_curbagItem.m_itemId)
 		{
 			return "Food";
 		}

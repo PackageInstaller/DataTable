@@ -75,6 +75,15 @@ public class CameraPostEffectHandler : MonoBehaviour
 		if (componentInChildren != null)
 		{
 			m_depthOfFieldEffect = componentInChildren.profile.GetSetting<DepthOfField>();
+			if (m_depthOfFieldEffect == null)
+			{
+				m_depthOfFieldEffect = componentInChildren.profile.AddSettings<DepthOfField>();
+				m_depthOfFieldEffect.focusDistance.value = 5f;
+				m_depthOfFieldEffect.aperture.value = 10.5f;
+				m_depthOfFieldEffect.focalLength.value = 85f;
+				m_depthOfFieldEffect.kernelSize.value = KernelSize.Medium;
+				m_depthOfFieldEffect.SetAllOverridesTo(state: true);
+			}
 			if (m_depthOfFieldEffect != null)
 			{
 				m_depthOfFieldEffect.enabled.value = false;
@@ -165,5 +174,9 @@ public class CameraPostEffectHandler : MonoBehaviour
 
 	public void EnableDepthOfFieldEffect(bool _1)
 	{
+		if (m_depthOfFieldEffect != null)
+		{
+			m_depthOfFieldEffect.enabled.value = _1;
+		}
 	}
 }

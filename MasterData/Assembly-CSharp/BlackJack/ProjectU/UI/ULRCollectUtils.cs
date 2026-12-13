@@ -19,13 +19,13 @@ public class ULRCollectUtils
 
 	public static ULRBoxInfo GetBoxInfoById(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024gYd().FirstOrDefault((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1);
+		return GameStaticVar.gamePlayer._0024DDD().FirstOrDefault((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1);
 	}
 
 	public static ULRBoxInfo GetBoxInfoDefault()
 	{
 		int boxId = LocalUserConfig.Instance.Data.m_ulrDefaultId;
-		List<ULRBoxInfo> list = GameStaticVar.gamePlayer._0024gYd().ToList();
+		List<ULRBoxInfo> list = GameStaticVar.gamePlayer._0024DDD().ToList();
 		if (list.Count == 0)
 		{
 			return null;
@@ -44,12 +44,12 @@ public class ULRCollectUtils
 
 	public static void RegisterEvent()
 	{
-		GameStaticVar.gamePlayer._0024Ykd(OnBoxUpgradeEvent);
+		GameStaticVar.gamePlayer._0024Bpd(OnBoxUpgradeEvent);
 	}
 
 	public static void UnRegisterEvent()
 	{
-		GameStaticVar.gamePlayer._0024zkd(OnBoxUpgradeEvent);
+		GameStaticVar.gamePlayer._0024cpd(OnBoxUpgradeEvent);
 	}
 
 	public static void OnBoxUpgradeEvent(int _1, bool _1)
@@ -68,7 +68,7 @@ public class ULRCollectUtils
 
 	private static void ShowUnLockTask(int _1, Action _1 = null)
 	{
-		ULRBoxInfo uLRBoxInfo = GameStaticVar.gamePlayer._0024gYd().FirstOrDefault((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == _1);
+		ULRBoxInfo uLRBoxInfo = GameStaticVar.gamePlayer._0024DDD().FirstOrDefault((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == _1);
 		if (uLRBoxInfo == null)
 		{
 			_1?.Invoke();
@@ -191,18 +191,18 @@ public class ULRCollectUtils
 
 	public static void UpdateRedPoint()
 	{
-		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024gYd())
+		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024DDD())
 		{
-			int num = PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024PeD() + "URLBoxLv" + item.BoxId);
+			int num = PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "URLBoxLv" + item.BoxId);
 			Debug.LogWarning("boxInfo id is " + item.BoxId + "  ret is " + num);
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), item.BoxId);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, (num == 0) ? 1 : 0);
+			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), item.BoxId);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, (num == 0) ? 1 : 0);
 		}
 	}
 
 	public static bool IsFrameUnlock(ULRBoxInfo _1)
 	{
-		int unlockHeadFrame = _1._0024QMb().UnlockHeadFrame;
+		int unlockHeadFrame = _1._0024uMb().UnlockHeadFrame;
 		if (unlockHeadFrame == 0)
 		{
 			int num = _1.BoxConf.OtherIds.get_Item((!_1.ULRVersion) ? 1 : 0);
@@ -212,27 +212,27 @@ public class ULRCollectUtils
 				return false;
 			}
 		}
-		return GameStaticVar.gamePlayer._0024DED().Contains(unlockHeadFrame);
+		return GameStaticVar.gamePlayer._0024cJD().Contains(unlockHeadFrame);
 	}
 
 	public static void RecordBox()
 	{
-		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024gYd())
+		foreach (ULRBoxInfo item in GameStaticVar.gamePlayer._0024DDD())
 		{
-			PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024PeD() + "URLBoxLv" + item.BoxId, 1);
+			PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "URLBoxLv" + item.BoxId, 1);
 		}
 		PlayerPrefs.Save();
 	}
 
 	public static void RecordBox(int _1)
 	{
-		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024PeD() + "URLBoxLv" + _1, 1);
+		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "URLBoxLv" + _1, 1);
 		PlayerPrefs.Save();
 	}
 
 	public static bool IsBoxRed(int _1)
 	{
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), _1);
-		return Singleton<RedPointSystem>.Instance._0024mpb(text) > 0;
+		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ULR_Card_ID), _1);
+		return Singleton<RedPointSystem>.Instance._0024Ppb(text) > 0;
 	}
 }

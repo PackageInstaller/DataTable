@@ -9,30 +9,30 @@ public class TearlessGateBufPropertiesByMonsterCount : TearlessGateBufProperties
 	{
 	}
 
-	protected override bool _0024TIe(PropertiesId _1, out int _1)
+	protected override bool _0024Fpe(PropertiesId _1, out int _1)
 	{
 		_1 = 0;
-		if (_0024dje() != _1)
+		if (_0024ppe() != _1)
 		{
 			return false;
 		}
-		int num = _0024skc() / Config.P1;
+		int num = _0024RMc() / Config.P1;
 		_1 = num * Config.P3;
 		return true;
 	}
 
-	protected override PropertiesId _0024dje()
+	protected override PropertiesId _0024ppe()
 	{
 		return (PropertiesId)Config.P2;
 	}
 
-	private int _0024skc()
+	private int _0024RMc()
 	{
 		int num = 0;
-		TearlessGateGridInfo[,] array = m_env._0024oie();
+		TearlessGateGridInfo[,] array = m_env._0024aOe();
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 		{
-			if (tearlessGateGridInfo.GridState == TearlessGateGridState.Reveal && tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024ymb())
+			if (tearlessGateGridInfo.GridState == TearlessGateGridState.Reveal && tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024BMb())
 			{
 				num++;
 			}

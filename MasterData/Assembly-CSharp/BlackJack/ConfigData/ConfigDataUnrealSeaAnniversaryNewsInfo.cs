@@ -130,7 +130,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -145,7 +145,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Descprition => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Descprition => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaAnniversaryNewsInfo()

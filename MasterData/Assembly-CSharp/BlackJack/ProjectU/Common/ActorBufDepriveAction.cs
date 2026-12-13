@@ -9,13 +9,13 @@ public abstract class ActorBufDepriveAction : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (m_owner._0024LbC())
+		if (m_owner._0024HFC())
 		{
-			m_owner._0024tbC();
-			m_owner._0024pEC(_1: true);
-			m_owner._0024YZA(m_owner);
+			m_owner._0024pFC();
+			m_owner._0024ljC(_1: true);
+			m_owner._0024aab(m_owner);
 		}
 	}
 }

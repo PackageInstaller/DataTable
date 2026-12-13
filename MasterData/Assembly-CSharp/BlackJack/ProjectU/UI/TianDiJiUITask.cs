@@ -40,7 +40,7 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 	public static bool IsOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_TianDiCollect, out var _))
 		{
 			if (_1)
 			{
@@ -213,7 +213,7 @@ public class TianDiJiUITask(string _1) : UITask(typeof(TianDiJiUITask).Name)
 			return false;
 		}
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024kkD(configDataTianDiCollectInfo.UnLockCondition, out _2))
+		if (GameStaticVar.gamePlayer._0024aPD(configDataTianDiCollectInfo.UnLockCondition, out _2))
 		{
 			return true;
 		}

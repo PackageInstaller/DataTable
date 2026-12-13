@@ -241,33 +241,33 @@ public class LoginUITask : LoginUITaskBase
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.SDK_INIT_SUCCESS, OnInitSuccess);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.SDK_INIT_FAIL, OnInitFail);
-		Singleton<EventManager>.Instance._0024nNb<List<string>>(EventID.SDK_LOGIN_SUCCESS, OnLoginSuccess);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.SDK_LOGIN_FAIL, OnLoginFail);
-		Singleton<EventManager>.Instance._0024MNb(EventID.LOGINAGENT_SUCCESS, OnLoginAgentSuccess);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.LOGINAGENT_FAIL, OnLoginAgentFail);
-		Singleton<EventManager>.Instance._0024MNb(EventID.SDK_QRCODE_SUCCESS, OnLoginQRSuccess);
-		Singleton<EventManager>.Instance._0024MNb(EventID.SDK_QRCODE_FAIL, OnLoginQRFail);
-		GetHeartBeatTask()._0024gob();
+		Singleton<EventManager>.Instance._0024qNb(EventID.SDK_INIT_SUCCESS, OnInitSuccess);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_INIT_FAIL, OnInitFail);
+		Singleton<EventManager>.Instance._0024QNb<List<string>>(EventID.SDK_LOGIN_SUCCESS, OnLoginSuccess);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_LOGIN_FAIL, OnLoginFail);
+		Singleton<EventManager>.Instance._0024qNb(EventID.LOGINAGENT_SUCCESS, OnLoginAgentSuccess);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.LOGINAGENT_FAIL, OnLoginAgentFail);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SDK_QRCODE_SUCCESS, OnLoginQRSuccess);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SDK_QRCODE_FAIL, OnLoginQRFail);
+		GetHeartBeatTask()._0024Job();
 		Singleton<OpenSceneCreator>.Instance.StopOpScene();
 		MessageBox.Close();
 		ResourceManager.Instance.EventOnBundleDataVersionMisMatch = OnBundleDataVersionMisMatch;
-		Singleton<ProjectUGameStateMachine>.Instance._0024COb(ProjectUGameStateMachine.E_GAMESTATE.E_LOGIN);
+		Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_LOGIN);
 		LockUITask.StartTask();
 		return base.OnStart(_1, _1);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.SDK_INIT_SUCCESS, OnInitSuccess);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_INIT_FAIL, OnInitFail);
-		Singleton<EventManager>.Instance._0024PNb<List<string>>(EventID.SDK_LOGIN_SUCCESS, OnLoginSuccess);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_LOGIN_FAIL, OnLoginFail);
-		Singleton<EventManager>.Instance._0024pNb(EventID.LOGINAGENT_SUCCESS, OnLoginAgentSuccess);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.LOGINAGENT_FAIL, OnLoginAgentFail);
-		Singleton<EventManager>.Instance._0024pNb(EventID.SDK_QRCODE_SUCCESS, OnLoginQRSuccess);
-		Singleton<EventManager>.Instance._0024pNb(EventID.SDK_QRCODE_FAIL, OnLoginQRFail);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SDK_INIT_SUCCESS, OnInitSuccess);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_INIT_FAIL, OnInitFail);
+		Singleton<EventManager>.Instance._0024tNb<List<string>>(EventID.SDK_LOGIN_SUCCESS, OnLoginSuccess);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_LOGIN_FAIL, OnLoginFail);
+		Singleton<EventManager>.Instance._0024SNb(EventID.LOGINAGENT_SUCCESS, OnLoginAgentSuccess);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.LOGINAGENT_FAIL, OnLoginAgentFail);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SDK_QRCODE_SUCCESS, OnLoginQRSuccess);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SDK_QRCODE_FAIL, OnLoginQRFail);
 		base.OnStop();
 	}
 
@@ -303,7 +303,7 @@ public class LoginUITask : LoginUITaskBase
 		BattleLocalManager.Instance.SetSaveFolderPathFormat(text);
 		BattleLogManager.Instance.Init(text);
 		BattleLogManager.Instance.CleanOldLogs();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_LoginVideoForceChangeFlag);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_LoginVideoForceChangeFlag);
 		if (LocalConfig.Instance.Data.LoginVideoForceChangeFlag != num)
 		{
 			bool flag = num % 2 == 1;
@@ -438,7 +438,7 @@ public class LoginUITask : LoginUITaskBase
 		LocalConfig.Instance.ApplyVolume(BlackJack.BJFramework.Runtime.AudioType.BGMusic);
 		LocalConfig.Instance.ApplyVolume(BlackJack.BJFramework.Runtime.AudioType.Sound);
 		LocalConfig.Instance.ApplyVolume(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
-		AudioPlayUtility.PlayBackGroundMusic(UseMovieOp() ? ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_LoginBGM) : "BGM_Theme_General");
+		AudioPlayUtility.PlayBackGroundMusic(UseMovieOp() ? ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_LoginBGM) : "BGM_Theme_General");
 		BattleSceneEclipse.ClearEclipseShader();
 		BattleSceneOverlay.ClearSceneColorShader();
 		if (UseMovieOp())
@@ -591,10 +591,10 @@ public class LoginUITask : LoginUITaskBase
 	{
 		m_downloadServerListCB = _1;
 		string serverListUrlKey = Singleton<ServerSettingManager>.Instance.ServerListUrlKey;
-		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024Mob(Singleton<ServerSettingManager>.Instance.GetServerSettingInfoValue(serverListUrlKey), 5, _1: true);
+		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024qob(Singleton<ServerSettingManager>.Instance.GetServerSettingInfoValue(serverListUrlKey), 5, _1: true);
 		if (httpRequest != null)
 		{
-			MonoSingleton<HttpManager>.Instance._0024Nob(httpRequest, OnDownloadServerListSuccess, OnDownloadServerListFail);
+			MonoSingleton<HttpManager>.Instance._0024rob(httpRequest, OnDownloadServerListSuccess, OnDownloadServerListFail);
 		}
 		else if (m_downloadServerListCB != null)
 		{
@@ -707,10 +707,10 @@ public class LoginUITask : LoginUITaskBase
 		}
 		string text = string.Format("{0}?{1}={2}&{3}={4}", areaInfo.m_roleListServerUrl, "platformUserId", WWW.EscapeURL(_1), "platformName", WWW.EscapeURL(_1));
 		Debug.Log("FecthUserInfo Start: " + text);
-		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024Mob(text, 2);
+		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024qob(text, 2);
 		EnableUIInput(_1: false);
 		LockUITask.ShowLockUI();
-		MonoSingleton<HttpManager>.Instance._0024Nob(httpRequest, (UnityWebRequest unityWebRequest) =>
+		MonoSingleton<HttpManager>.Instance._0024rob(httpRequest, (UnityWebRequest unityWebRequest) =>
 		{
 			EnableUIInput(_1: true);
 			LockUITask.HideLockUI();
@@ -748,9 +748,9 @@ public class LoginUITask : LoginUITaskBase
 			}
 			string text = string.Format("{0}?{1}={2}&{3}={4}", areaInfo.m_roleListServerUrl, "platformUserId", WWW.EscapeURL(_1), "platformName", WWW.EscapeURL(_1));
 			Debug.Log("FecthUserInfo Start: " + text);
-			HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024Mob(text, 2);
+			HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024qob(text, 2);
 			EnableUIInput(_1: false);
-			MonoSingleton<HttpManager>.Instance._0024Nob(httpRequest, (UnityWebRequest unityWebRequest) =>
+			MonoSingleton<HttpManager>.Instance._0024rob(httpRequest, (UnityWebRequest unityWebRequest) =>
 			{
 				m_loginUIServerInfo.ParseRoleList(areaId, unityWebRequest.downloadHandler.text);
 				int num = iCount;
@@ -870,7 +870,7 @@ public class LoginUITask : LoginUITaskBase
 
 	private void OnLoginQRFail()
 	{
-		string arg = ConfigDataUtils._0024lGb(-39);
+		string arg = ConfigDataUtils._0024NGb(-39);
 		MessageBox.Show($"{arg} {PDSDK.GetLastErrorMsg()}", null);
 		Debug.LogError("QR Login Error." + PDSDK.GetLastErrorMsg());
 	}
@@ -1000,7 +1000,7 @@ public class LoginUITask : LoginUITaskBase
 			}
 			LocalConfig.Instance.AddRecentLoginServerId(m_serverId);
 			SaveLoginInfo();
-			GetHeartBeatTask()._0024Fob();
+			GetHeartBeatTask()._0024job();
 		}
 		else
 		{
@@ -1071,7 +1071,7 @@ public class LoginUITask : LoginUITaskBase
 			Singleton<SDKProxy>.Instance.StartGame(Singleton<SDKProxy>.Instance.GetStartGameOrCreateRoleJsonString(GetCurrentPlayerServerInfo(), 0));
 			ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 			projectUPlayerContext.SendPushInfoInitReq(Singleton<SDKProxy>.Instance.SDKDeviceType(), Singleton<SDKProxy>.Instance.GetChannelID(), Singleton<SDKProxy>.Instance.GetPushToken());
-			Singleton<SDKProxy>.Instance.DoBindPushAccount(projectUPlayerContext.GamePlayer._0024PeD());
+			Singleton<SDKProxy>.Instance.DoBindPushAccount(projectUPlayerContext.GamePlayer._0024ojD());
 			GameDoPay.PDSDKRequestGoods();
 		}
 		LauncheMainUI();
@@ -1124,9 +1124,9 @@ public class LoginUITask : LoginUITaskBase
 		}
 		else
 		{
-			Singleton<TimeScaleManager>.Instance.SetStaticTimeScale(ETimeScaleId.Global, (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayerSettingGlobalSpeedUp) / 1000f);
+			Singleton<TimeScaleManager>.Instance.SetStaticTimeScale(ETimeScaleId.Global, (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerSettingGlobalSpeedUp) / 1000f);
 		}
-		yield return WaitUITask._0024atb(commonUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(commonUITask, WaitUITaskNtfType.LoadComplete);
 		LockUITask.HideLockUI();
 		Stop();
 		new TeamInfoGetNetTask().Start(EnterMap);
@@ -1134,7 +1134,7 @@ public class LoginUITask : LoginUITaskBase
 
 	public void PreEnterMap()
 	{
-		Singleton<QualityManager>.Instance._0024YOb(Singleton<QualityManager>.Instance.CurrentQuality);
+		Singleton<QualityManager>.Instance._0024cpb(Singleton<QualityManager>.Instance.CurrentQuality);
 	}
 
 	private void EnterMap()
@@ -1142,10 +1142,10 @@ public class LoginUITask : LoginUITaskBase
 		PreEnterMap();
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		projectUPlayerContext.SendPeakArenaPlayOffInfoGetReq();
-		Debug.Log("[Login] BattleType: " + projectUPlayerContext.GamePlayer._0024gfd());
-		if (!projectUPlayerContext.GamePlayer._0024LrD(WorldMapUtil.GetFirstWayPointEventId()))
+		Debug.Log("[Login] BattleType: " + projectUPlayerContext.GamePlayer._0024iJd());
+		if (!projectUPlayerContext.GamePlayer._0024dWD(WorldMapUtil.GetFirstWayPointEventId()))
 		{
-			if (PlayerPrefs.GetInt($"NeedPlayOpening_{projectUPlayerContext.GamePlayer._0024PeD()}", 0) > 0)
+			if (PlayerPrefs.GetInt($"NeedPlayOpening_{projectUPlayerContext.GamePlayer._0024ojD()}", 0) > 0)
 			{
 				Debug.Log("[Login]EnterOpenScene");
 				Singleton<OpenSceneCreator>.Instance.EnterOpenScene(20100100);
@@ -1156,21 +1156,21 @@ public class LoginUITask : LoginUITaskBase
 				CommonUITask.Instance.StartFirstWayPointEvent();
 			}
 		}
-		else if (projectUPlayerContext.GamePlayer._0024Sfd())
+		else if (projectUPlayerContext.GamePlayer._0024UJd())
 		{
 			CheckPVPReconnect();
 		}
-		else if (projectUPlayerContext.GamePlayer._0024gfd() != BattleType.BattleType_None)
+		else if (projectUPlayerContext.GamePlayer._0024iJd() != BattleType.BattleType_None)
 		{
 			bool flag = false;
 			if (BattleLocalManager.Instance.NeedReconnectBattle())
 			{
 				BattleLocal battleLocal = BattleLocalManager.Instance.LoadFromLocal();
-				if (projectUPlayerContext.GamePlayer._0024gfd() != battleLocal.m_battleType)
+				if (projectUPlayerContext.GamePlayer._0024iJd() != battleLocal.m_battleType)
 				{
 					Debug.Log("[Login]Reconnect Battle Failed: Wrong BattleType");
 				}
-				else if (projectUPlayerContext.GamePlayer._0024ifd() != battleLocal.m_battleRecord.m_randomSeed)
+				else if (projectUPlayerContext.GamePlayer._0024kJd() != battleLocal.m_battleRecord.m_randomSeed)
 				{
 					Debug.Log("[Login]Reconnect Battle Failed: Wrong RandomSeed");
 				}
@@ -1185,7 +1185,7 @@ public class LoginUITask : LoginUITaskBase
 			}
 			if (flag)
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AskReconnectBattle), OnReconnect, OnCancleReconnect);
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AskReconnectBattle), OnReconnect, OnCancleReconnect);
 			}
 			else
 			{
@@ -1201,13 +1201,13 @@ public class LoginUITask : LoginUITaskBase
 	private void EnterCamp()
 	{
 		BattleStaticVar.achievementBattleSceneId = 0;
-		if (GameStaticVar.gamePlayer._0024zXd() != null)
+		if (GameStaticVar.gamePlayer._0024jCD() != null)
 		{
 			CommonUITask.Instance.EnterWorldMap(0, 0, _1: false, () =>
 			{
 				UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(new UIIntentReturnable(null, typeof(WorldMapUITask).Name), typeof(UnchartedUITask).Name);
 				uIIntentReturnable.SetParam("topType", SecretsTopType.SecretsTopType_Daily);
-				TeamReadyUITask.StartTask(uIIntentReturnable, GameStaticVar.gamePlayer._0024zXd());
+				TeamReadyUITask.StartTask(uIIntentReturnable, GameStaticVar.gamePlayer._0024jCD());
 			});
 		}
 		else
@@ -1219,11 +1219,11 @@ public class LoginUITask : LoginUITaskBase
 	private void CheckPVPReconnect()
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		if (!projectUPlayerContext.GamePlayer._0024Sfd())
+		if (!projectUPlayerContext.GamePlayer._0024UJd())
 		{
 			return;
 		}
-		ulong num = projectUPlayerContext.GamePlayer._0024Rfd();
+		ulong num = projectUPlayerContext.GamePlayer._0024TJd();
 		Debug.Log("[Login] CheckPVPReconnect IsPVPFighting GameSessionId:" + num);
 		SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(num);
 		sendGameSessionInitInfoGetReqNetTask.EventOnStop += (Task task) =>
@@ -1290,7 +1290,7 @@ public class LoginUITask : LoginUITaskBase
 		HappeningManager.SetOncePerformanceEnable(_1: false);
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		obj.SendBattleCancelReq();
-		if (obj.GamePlayer._0024LrD(WorldMapUtil.GetFirstWayPointEventId()))
+		if (obj.GamePlayer._0024dWD(WorldMapUtil.GetFirstWayPointEventId()))
 		{
 			EnterCamp();
 		}
@@ -1304,15 +1304,15 @@ public class LoginUITask : LoginUITaskBase
 	private void HandleReconnect(BattleReplayContext _1)
 	{
 		int reconnectBattleId = CommonUtility.GetReconnectBattleId();
-		bool isNoneBefore = GameStaticVar.gamePlayer._0024gfd() == BattleType.BattleType_None;
+		bool isNoneBefore = GameStaticVar.gamePlayer._0024iJd() == BattleType.BattleType_None;
 		if (reconnectBattleId == _1.battleSceneId)
 		{
 			int reconnectBattleCount = CommonUtility.GetReconnectBattleCount();
 			if (reconnectBattleCount >= 2)
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_QTryAgainReconnectAfterMultipleFailures), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_QTryAgainReconnectAfterMultipleFailures), () =>
 				{
-					if (isNoneBefore || GameStaticVar.gamePlayer._0024gfd() != BattleType.BattleType_None)
+					if (isNoneBefore || GameStaticVar.gamePlayer._0024iJd() != BattleType.BattleType_None)
 					{
 						Debug.Log("[Login] StartBattle HandleReconnect 1");
 						StartBattleByReplayContext(_1, _1: true);
@@ -1606,7 +1606,7 @@ public class LoginUITask : LoginUITaskBase
 
 	public static void ReturnToLoginAndSwitchUser()
 	{
-		TaskManager.Instance.FindTaskByName<HeartBeatTask>("HeartBeatTask")._0024gob();
+		TaskManager.Instance.FindTaskByName<HeartBeatTask>("HeartBeatTask")._0024Job();
 		m_isReturnToLoginAndSwitchUser = true;
 		GameManager.Instance.Return2Login(_1: true);
 	}
@@ -1618,7 +1618,7 @@ public class LoginUITask : LoginUITaskBase
 
 	private void OnLoginImmediateButtonClick(UIControllerBase _1)
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LoginTip1));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LoginTip1));
 	}
 
 	private void OnServerListConfirmButtonClick(int _1, int _1)
@@ -1627,12 +1627,12 @@ public class LoginUITask : LoginUITaskBase
 		m_areaId = _1;
 		m_currentServerInfo = m_loginUIServerInfo.GetServerInfo(_1);
 		m_mainCtrl.SetServerInfo(m_currentServerInfo, m_loginUIServerInfo.GetServerOpen(), m_loginUIServerInfo.GetServerOpenMsg1());
-		LoginQueueTask._0024Jvb()._0024pvb(m_currentServerInfo.m_channelId.ToString());
+		LoginQueueTask._0024ovb()._0024Tvb(m_currentServerInfo.m_channelId.ToString());
 	}
 
 	private void OnLoginQueueCancelClick()
 	{
-		LoginQueueTask._0024Jvb()._0024Ovb();
+		LoginQueueTask._0024ovb()._0024tvb();
 	}
 
 	private void OnLoginQueueServerClick()
@@ -1658,9 +1658,9 @@ public class LoginUITask : LoginUITaskBase
 			return;
 		}
 		LoginUIServerInfo.AreaInfo areaInfo = m_loginUIServerInfo.GetAreaInfo(m_currentServerInfo);
-		if (LoginQueueTask._0024Jvb()._0024Nvb(areaInfo, m_currentServerInfo.GetServerId()))
+		if (LoginQueueTask._0024ovb()._0024svb(areaInfo, m_currentServerInfo.GetServerId()))
 		{
-			LoginQueueTask._0024Jvb()._0024ovb(areaInfo.m_loginQueueServerUrl, m_currentServerInfo.m_channelId.ToString(), SDKHelper.IsUseSdk() ? Singleton<SDKProxy>.Instance.PlatformName : "Self", SDKHelper.IsUseSdk() ? Singleton<SDKProxy>.Instance.UserId : m_mainCtrl.GetUserName(), EnterGameInternal);
+			LoginQueueTask._0024ovb()._0024Svb(areaInfo.m_loginQueueServerUrl, m_currentServerInfo.m_channelId.ToString(), SDKHelper.IsUseSdk() ? Singleton<SDKProxy>.Instance.PlatformName : "Self", SDKHelper.IsUseSdk() ? Singleton<SDKProxy>.Instance.UserId : m_mainCtrl.GetUserName(), EnterGameInternal);
 		}
 		else
 		{
@@ -1710,9 +1710,9 @@ public class LoginUITask : LoginUITaskBase
 		}
 		string fullUrl = areaInfo.m_dynamicServerFetchUrl + _1.m_dynamicServerName;
 		Debug.Log($"LoginUITask.TryFetchDynamicServerInfo start, url={fullUrl}");
-		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024Mob(fullUrl, 10);
+		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024qob(fullUrl, 10);
 		EnableUIInput(false, false);
-		MonoSingleton<HttpManager>.Instance._0024Nob(httpRequest, (UnityWebRequest unityWebRequest) =>
+		MonoSingleton<HttpManager>.Instance._0024rob(httpRequest, (UnityWebRequest unityWebRequest) =>
 		{
 			Debug.Log($"TryFetchDynamicServerInfo text={unityWebRequest.downloadHandler.text}");
 			LoginUIServerInfo.DynamicServerInfo dynamicServerInfo = JsonConvert.DeserializeObject<LoginUIServerInfo.DynamicServerInfo>(unityWebRequest.downloadHandler.text);
@@ -1926,7 +1926,7 @@ public class LoginUITask : LoginUITaskBase
 					if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext)
 					{
 						projectUPlayerContext.SendPushInfoInitReq(Singleton<SDKProxy>.Instance.SDKDeviceType(), Singleton<SDKProxy>.Instance.GetChannelID(), Singleton<SDKProxy>.Instance.GetPushToken());
-						Singleton<SDKProxy>.Instance.DoBindPushAccount(projectUPlayerContext.GamePlayer._0024PeD());
+						Singleton<SDKProxy>.Instance.DoBindPushAccount(projectUPlayerContext.GamePlayer._0024ojD());
 					}
 					GameDoPay.PDSDKRequestGoods();
 				}
@@ -1936,7 +1936,7 @@ public class LoginUITask : LoginUITaskBase
 				Singleton<RedPointSystem>.CreateInstance();
 				Singleton<RedPointListener>.CreateInstance();
 				GuideUITask.StartTask(null);
-				PlayerPrefs.SetInt($"NeedPlayOpening_{(PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024PeD()}", 1);
+				PlayerPrefs.SetInt($"NeedPlayOpening_{(PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024ojD()}", 1);
 				PlayerPrefs.Save();
 				Singleton<OpenSceneCreator>.Instance.EnterOpenScene(20100100);
 			}
@@ -2143,9 +2143,9 @@ public class LoginUITask : LoginUITaskBase
 
 	private void ShowBanMessageBox()
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ThisAccountHasBeenBanned);
-		string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_Reason_X);
-		string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_YFormat_RemainingTime_Y_Minutes);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ThisAccountHasBeenBanned);
+		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_Reason_X);
+		string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_YFormat_RemainingTime_Y_Minutes);
 		string format = text + Environment.NewLine + text2 + Environment.NewLine + text3;
 		LoginUIServerInfo.ServerInfo serverInfo = m_loginUIServerInfo.GetServerInfo(m_serverId);
 		if (serverInfo != null)
@@ -2196,7 +2196,7 @@ public class LoginUITask : LoginUITaskBase
 			CaveRaidSceneTask.StopTask();
 			XuanYuanSwordMainSceneTask.StopTask();
 			WorldMapStrangeMapTask.StopTask();
-			TaskManager.Instance.FindTaskByName<HeartBeatTask>("HeartBeatTask")._0024gob();
+			TaskManager.Instance.FindTaskByName<HeartBeatTask>("HeartBeatTask")._0024Job();
 			GameManager.Instance.Return2Login(_1: true);
 			DialogUITask.IsAutoPlayDialog = false;
 			CommonUITask.CleanCacheSwitchUser();

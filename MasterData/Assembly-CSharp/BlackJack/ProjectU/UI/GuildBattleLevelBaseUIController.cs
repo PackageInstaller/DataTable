@@ -65,7 +65,7 @@ public class GuildBattleLevelBaseUIController : UIControllerBase
 	{
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
 		m_image.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.SceneNameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
 		List<ConfigDataBattleAchievementInfo> battleAchievementInfos = configDataBattleSceneInfo.BattleAchievementInfos;
 		for (int i = 0; i < m_goalList.Count; i++)
 		{

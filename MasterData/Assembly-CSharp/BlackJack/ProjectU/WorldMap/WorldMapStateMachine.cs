@@ -187,7 +187,7 @@ public class WorldMapStateMachine : EasyStateMachine
 		m_monsterShowState.SetWayPointInfo(m_wayPointInfo, m_preWayPointInfo);
 		m_happenedState.SetWayPointInfo(m_wayPointInfo, m_preWayPointInfo);
 		m_mirrorState.SetWayPointInfo(_1, m_preWayPointInfo);
-		IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(_1.m_id);
+		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1.m_id);
 		WorldMapUtil.GetHappeningEventCountOnWayPoint(_1.m_id);
 		Singleton<HappeningManager>.Instance.Happening.m_preWayPointInfo = _1;
 		if (_1.Config.WayPointType == WayPointType.WayPointType_Mirror && CurWayPointEventConf != null)
@@ -196,7 +196,7 @@ public class WorldMapStateMachine : EasyStateMachine
 		}
 		else if (CanShowEventList(_1))
 		{
-			IPointNode pointNode2 = m_playerContext.GamePlayer._0024RrD(_1.m_id);
+			IPointNode pointNode2 = m_playerContext.GamePlayer._0024jWD(_1.m_id);
 			UpdateToDefault();
 			WorldMapEventListUITask.StartTask(pointNode, pointNode2);
 		}
@@ -216,15 +216,15 @@ public class WorldMapStateMachine : EasyStateMachine
 		{
 			return true;
 		}
-		IPointNode pointNode = m_playerContext.GamePlayer._0024RrD(_1.m_id);
+		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1.m_id);
 		if (pointNode == null)
 		{
 			return false;
 		}
-		foreach (IPointEvent item in pointNode._0024FFE())
+		foreach (IPointEvent item in pointNode._0024wME())
 		{
-			ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024vfE().EventId);
-			if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.IsSweep && item._0024SfE(out var _))
+			ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024LME().EventId);
+			if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.IsSweep && item._0024jME(out var _))
 			{
 				return true;
 			}

@@ -108,7 +108,7 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 		}
 	}
 
-	public string SkillName => ConfigDataUtils._0024kGb(SkillNameStrKey);
+	public string SkillName => ConfigDataUtils._0024MGb(SkillNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillDescStrKey
@@ -123,7 +123,7 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 		}
 	}
 
-	public string SkillDesc => ConfigDataUtils._0024kGb(SkillDescStrKey);
+	public string SkillDesc => ConfigDataUtils._0024MGb(SkillDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -138,7 +138,7 @@ public sealed class ConfigDataGDTribulationLeaderSkillInfo : IMessage<ConfigData
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationLeaderSkillInfo()

@@ -86,10 +86,10 @@ public sealed class CliqueSecretUICtrl : UIControllerBase
 	{
 		m_uiState.SetToUIStateExtra("Show");
 		ClearItem();
-		string text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		if (string.IsNullOrEmpty(text))
 		{
-			text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		}
 		m_txtTitle.text = text;
 		foreach (int secretID in _1.SecretIDs)

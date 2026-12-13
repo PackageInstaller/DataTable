@@ -30,7 +30,7 @@ public static class WuDaoCupUtility
 
 	public static bool IsFuncOpen(bool _1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_WuDaoCup, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_WuDaoCup, out var _))
 		{
 			if (_1)
 			{
@@ -58,10 +58,10 @@ public static class WuDaoCupUtility
 		}
 		else
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_WuDaoCup);
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_WuDaoCup);
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 			{
-				configDataWuDaoCupEntryInfo = gamePlayer._0024lWB(iLBOperationalActivityBase._0024dCe());
+				configDataWuDaoCupEntryInfo = gamePlayer._0024lXB(iLBOperationalActivityBase._0024pIe());
 			}
 		}
 		if (configDataWuDaoCupEntryInfo == null)
@@ -72,7 +72,7 @@ public static class WuDaoCupUtility
 				foreach (KeyValuePair<int, ConfigDataWuDaoCupEntryInfo> item in allConfigDataWuDaoCupEntryInfo)
 				{
 					ConfigDataWuDaoCupEntryInfo value = item.Value;
-					if (value != null && gamePlayer._0024HWB(value.ID, out var _))
+					if (value != null && gamePlayer._0024HXB(value.ID, out var _))
 					{
 						configDataWuDaoCupEntryInfo = value;
 						break;
@@ -88,7 +88,7 @@ public static class WuDaoCupUtility
 			}
 			return null;
 		}
-		if (!gamePlayer._0024HWB(configDataWuDaoCupEntryInfo.ID, out var _3))
+		if (!gamePlayer._0024HXB(configDataWuDaoCupEntryInfo.ID, out var _3))
 		{
 			if (_1)
 			{
@@ -105,7 +105,7 @@ public static class WuDaoCupUtility
 		{
 			return null;
 		}
-		IEnumerable<WuDaoCupEntryInfo> enumerable = gamePlayer._0024EJB();
+		IEnumerable<WuDaoCupEntryInfo> enumerable = gamePlayer._0024DKB();
 		if (enumerable == null)
 		{
 			return null;
@@ -127,12 +127,12 @@ public static class WuDaoCupUtility
 
 	public static int GetProsperityLevel(int _1)
 	{
-		return (GameStaticVar.gamePlayer as GamePlayer)?._0024DJB(_1) ?? 1;
+		return (GameStaticVar.gamePlayer as GamePlayer)?._0024CKB(_1) ?? 1;
 	}
 
 	public static bool HasAnyProgress(int _1)
 	{
-		return GetPlayerEntryInfo(_1)?._0024Hnb() ?? false;
+		return GetPlayerEntryInfo(_1)?._0024lnb() ?? false;
 	}
 
 	public static int GetDefaultDifficulty(ConfigDataWuDaoCupEntryInfo _1)
@@ -141,7 +141,7 @@ public static class WuDaoCupUtility
 		{
 			return 0;
 		}
-		int num = GameStaticVar.gamePlayer._0024VdD();
+		int num = GameStaticVar.gamePlayer._0024uiD();
 		int num2 = _1.Difficulties.get_Item(0);
 		foreach (int difficulty in _1.Difficulties)
 		{
@@ -165,7 +165,7 @@ public static class WuDaoCupUtility
 		foreach (int item in repeatedField)
 		{
 			ConfigDataWuDaoCupSectInfo configDataWuDaoCupSectInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(item);
-			if (configDataWuDaoCupSectInfo != null && !configDataWuDaoCupSectInfo.IsChallenge && !gamePlayer._0024KWB(_1, item, currentDifficulty))
+			if (configDataWuDaoCupSectInfo != null && !configDataWuDaoCupSectInfo.IsChallenge && !gamePlayer._0024KXB(_1, item, currentDifficulty))
 			{
 				return false;
 			}
@@ -179,10 +179,10 @@ public static class WuDaoCupUtility
 		WuDaoCupSectItemData wuDaoCupSectItemData = new WuDaoCupSectItemData();
 		wuDaoCupSectItemData.EntryId = _1;
 		wuDaoCupSectItemData.SectConfig = _1;
-		wuDaoCupSectItemData.LevelConfig = gamePlayer._0024cJB(_1, _1.ID);
+		wuDaoCupSectItemData.LevelConfig = gamePlayer._0024bKB(_1, _1.ID);
 		wuDaoCupSectItemData.IsChallenge = _1.IsChallenge;
-		wuDaoCupSectItemData.ChampionCharId = gamePlayer._0024CJB(_1, _1.ID);
-		wuDaoCupSectItemData.IsFinished = wuDaoCupSectItemData.LevelConfig == null || !gamePlayer._0024iWB(_1, wuDaoCupSectItemData.LevelConfig.ID, out var _);
+		wuDaoCupSectItemData.ChampionCharId = gamePlayer._0024BKB(_1, _1.ID);
+		wuDaoCupSectItemData.IsFinished = wuDaoCupSectItemData.LevelConfig == null || !gamePlayer._0024iXB(_1, wuDaoCupSectItemData.LevelConfig.ID, out var _);
 		wuDaoCupSectItemData.IsLocked = _1.IsChallenge && !IsChallengeUnlocked(_1, _1, _1);
 		ref WuDaoCupSectStatus status = ref wuDaoCupSectItemData.Status;
 		WuDaoCupSectStatus wuDaoCupSectStatus;
@@ -195,7 +195,7 @@ public static class WuDaoCupUtility
 			wuDaoCupSectStatus = ((wuDaoCupSectItemData.ChampionCharId > 0) ? WuDaoCupSectStatus.ChampionSet : (wuDaoCupSectItemData.IsFinished ? WuDaoCupSectStatus.Finished : WuDaoCupSectStatus.NotStarted));
 		}
 		status = wuDaoCupSectStatus;
-		wuDaoCupSectItemData.CanSweep = wuDaoCupSectItemData.LevelConfig != null && !_1.IsChallenge && gamePlayer._0024IWB(_1, wuDaoCupSectItemData.LevelConfig.ID, out var _);
+		wuDaoCupSectItemData.CanSweep = wuDaoCupSectItemData.LevelConfig != null && !_1.IsChallenge && gamePlayer._0024IXB(_1, wuDaoCupSectItemData.LevelConfig.ID, out var _);
 		return wuDaoCupSectItemData;
 	}
 

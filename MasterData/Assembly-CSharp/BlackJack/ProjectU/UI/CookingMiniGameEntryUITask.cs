@@ -61,15 +61,15 @@ public class CookingMiniGameEntryUITask(string _1) : UITask(_1)
 		m_controller.SetButtonClickListener("m_startButton", OnGotoMenuBtnClicked);
 		m_controller.SetButtonClickListener("m_explainButton", OnExplainButtonClicked);
 		m_upgradebtnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_controller.m_commonUpgradeDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_Cook, null);
-		Singleton<EventManager>.Instance._0024nNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
-		Singleton<EventManager>.Instance._0024MNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024PNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
-		Singleton<EventManager>.Instance._0024pNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgradeStateChanged);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	protected override void UpdateView()
@@ -86,7 +86,7 @@ public class CookingMiniGameEntryUITask(string _1) : UITask(_1)
 			P1 = 4,
 			P2 = 1
 		};
-		bool flag = GameStaticVar.gamePlayer._0024JkD(conditionInfo, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024ZpD(conditionInfo, out var _);
 		m_controller.UpdateWareHouseButton(flag);
 	}
 

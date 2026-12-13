@@ -115,13 +115,13 @@ public class GuildBattleStageSettleUIController : UIControllerBase
 		m_stageNumText.text = UIUtility.GetSingleChineseNumber(num);
 		if (!_1)
 		{
-			m_rankText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(_1));
+			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(_1));
 			m_distanceScore = _1;
 			m_defendAddText.text = $"+{_1}";
 		}
 		else
 		{
-			m_finalRankText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(_1));
+			m_finalRankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), UIUtility.GetSingleChineseNumber(_1));
 		}
 	}
 

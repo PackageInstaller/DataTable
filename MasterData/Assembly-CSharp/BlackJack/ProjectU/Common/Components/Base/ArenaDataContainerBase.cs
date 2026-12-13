@@ -16,38 +16,38 @@ public class ArenaDataContainerBase : IArenaDataContainerBase
 		set
 		{
 			m_dsBase.m_nextBattleReportIndex = value;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024ULe(ArenaDataSectionBase _1)
+	public void _0024Ose(ArenaDataSectionBase _1)
 	{
 		m_dsBase = _1;
 	}
 
-	public bool _0024vLe()
+	public bool _0024pse()
 	{
 		return m_dsBase.m_arenaPlayerInfo.IsInitialized;
 	}
 
-	public bool _0024VLe()
+	public bool _0024Pse()
 	{
 		return m_dsBase.m_arenaPlayerInfo.IsFirstRobotCompleted;
 	}
 
-	public void _0024wLe(bool _1)
+	public void _0024qse(bool _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.IsFirstRobotCompleted = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024WLe(bool _1)
+	public void _0024Qse(bool _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.IsInitialized = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024eMe(int _1)
+	public int _0024ySe(int _1)
 	{
 		if (m_dsBase.m_arenaPlayerInfo.DefendMapId2SuccessTimes.ContainsKey(_1))
 		{
@@ -56,103 +56,103 @@ public class ArenaDataContainerBase : IArenaDataContainerBase
 		return 0;
 	}
 
-	public bool _0024FMe(int _1)
+	public bool _0024ZSe(int _1)
 	{
 		return m_dsBase.m_arenaPlayerInfo.DefendAchievementReceivedIds.Contains(_1);
 	}
 
-	public ArenaPlayerInfo _0024uLe()
+	public ArenaPlayerInfo _0024ose()
 	{
 		return m_dsBase.m_arenaPlayerInfo;
 	}
 
-	public void _0024xLe(ArenaDefensiveInfo _1)
+	public void _0024rse(ArenaDefensiveInfo _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.BattleMap2Defensive.set_Item(_1.ArenaBattleId, _1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024XLe(int _1)
+	public void _0024Rse(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.VictoryPoints += _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024yLe()
+	public int _0024sse()
 	{
 		return m_dsBase.m_arenaPlayerInfo.VictoryPoints;
 	}
 
-	public void _0024YLe()
+	public void _0024Sse()
 	{
 		m_dsBase.m_arenaPlayerInfo.VictoryPoints = 0;
 		m_dsBase.m_arenaPlayerInfo.ReceivedVictoryPointsRewardIndexes.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024zLe()
+	public void _0024tse()
 	{
 		m_dsBase.m_arenaPlayerInfo.ReceivedVictoryPointsRewardIndexes.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public bool _0024ZLe(int _1)
+	public bool _0024Tse(int _1)
 	{
 		return m_dsBase.m_arenaPlayerInfo.ReceivedVictoryPointsRewardIndexes.Contains(_1);
 	}
 
-	public void _0024Cme(int _1)
+	public void _0024Wse(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.ReceivedVictoryPointsRewardIndexes.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024dme()
+	public int _0024xse()
 	{
 		return m_dsBase.m_arenaPlayerInfo.LevelId;
 	}
 
-	public void _0024ame(bool _1)
+	public void _0024use(bool _1)
 	{
 		m_dsBase.m_curBattleInfo.IsAutoBattle = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public bool _0024Ame()
+	public bool _0024Use()
 	{
 		return m_dsBase.m_curBattleInfo.IsAutoBattle;
 	}
 
-	public void _0024bme(List<ArenaPlayerSimpleInfo> _1)
+	public void _0024vse(List<ArenaPlayerSimpleInfo> _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.Opponents = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Bme(ArenaBattleInfo _1)
+	public void _0024Vse(ArenaBattleInfo _1)
 	{
 		m_dsBase.m_curBattleInfo = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public ArenaBattleInfo _0024cme()
+	public ArenaBattleInfo _0024wse()
 	{
 		return m_dsBase.m_curBattleInfo;
 	}
 
-	public void _0024Dme(int _1)
+	public void _0024Xse(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.LevelId = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024eme(ushort _1)
+	public void _0024yse(ushort _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.Points = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024Eme()
+	public int _0024Yse()
 	{
 		if (m_dsBase.m_arenaPlayerInfo == null)
 		{
@@ -161,157 +161,157 @@ public class ArenaDataContainerBase : IArenaDataContainerBase
 		return m_dsBase.m_arenaPlayerInfo.Points;
 	}
 
-	public bool _0024COc()
+	public bool _0024Usc()
 	{
 		return m_dsBase.m_arenaPlayerInfo.Opponents.Count == 0;
 	}
 
-	public void _0024fme()
+	public void _0024zse()
 	{
 		m_dsBase.m_arenaPlayerInfo.ConsecutiveVictoryTimes = 0;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Fme()
+	public void _0024Zse()
 	{
 		m_dsBase.m_arenaPlayerInfo.ConsecutiveVictoryTimes++;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024gme()
+	public int _0024aSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.ConsecutiveVictoryTimes;
 	}
 
-	public void _0024Gme()
+	public void _0024ASe()
 	{
 		m_dsBase.m_arenaPlayerInfo.ThisWeekTotalBattleTimes++;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024hme()
+	public void _0024bSe()
 	{
 		m_dsBase.m_arenaPlayerInfo.ThisWeekVictoryTimes++;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Hme()
+	public void _0024BSe()
 	{
 		m_dsBase.m_arenaPlayerInfo.ThisWeekVictoryTimes = 0;
 		m_dsBase.m_arenaPlayerInfo.ThisWeekTotalBattleTimes = 0;
 		m_dsBase.m_arenaPlayerInfo.ConsecutiveVictoryTimes = 0;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024ime()
+	public int _0024cSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.ReceivedVictoryPointsRewardIndexes.Count;
 	}
 
-	public void _0024Ime(DateTime _1)
+	public void _0024CSe(DateTime _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.NextFlushOpponentTime = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public DateTime _0024jme()
+	public DateTime _0024dSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.NextFlushOpponentTime;
 	}
 
-	public void _0024Jme(int _1)
+	public void _0024DSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.TodaySweepCount = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024kme()
+	public int _0024eSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.TodaySweepCount;
 	}
 
-	public int _0024Kme()
+	public int _0024ESe()
 	{
 		return m_dsBase.m_instanceId2CacheIndex.Count;
 	}
 
-	public ArenaBattleReportInfo _0024lme(ulong _1)
+	public ArenaBattleReportInfo _0024fSe(ulong _1)
 	{
 		if (!m_dsBase.m_instanceId2CacheIndex.ContainsKey(_1))
 		{
 			return null;
 		}
-		return m_dsBase.m_report._0024Anb(m_dsBase.m_instanceId2CacheIndex.get_Item(_1))?.Data;
+		return m_dsBase.m_report._0024enb(m_dsBase.m_instanceId2CacheIndex.get_Item(_1))?.Data;
 	}
 
-	public void _0024Lme()
+	public void _0024FSe()
 	{
 		m_dsBase.m_report = new UpdateCacheList<ArenaBattleReportInfo>();
 		m_dsBase.m_instanceId2CacheIndex.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024mme(int _1, ArenaBattleReportInfo _1)
+	public void _0024gSe(int _1, ArenaBattleReportInfo _1)
 	{
-		UpdateCache<ArenaBattleReportInfo> updateCache = m_dsBase.m_report._0024Anb(_1);
+		UpdateCache<ArenaBattleReportInfo> updateCache = m_dsBase.m_report._0024enb(_1);
 		m_dsBase.m_instanceId2CacheIndex.Remove(updateCache.Data.InstanceId);
-		m_dsBase.m_report._0024ZMb(_1, _1);
+		m_dsBase.m_report._0024dnb(_1, _1);
 		m_dsBase.m_instanceId2CacheIndex.Add(_1.InstanceId, _1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Mme(ArenaBattleReportInfo _1)
+	public void _0024GSe(ArenaBattleReportInfo _1)
 	{
-		int value = m_dsBase.m_report._0024yMb(_1);
+		int value = m_dsBase.m_report._0024Bnb(_1);
 		m_dsBase.m_instanceId2CacheIndex.Add(_1.InstanceId, value);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024nme(ulong _1)
+	public void _0024hSe(ulong _1)
 	{
-		m_dsBase.m_report._0024Anb(m_dsBase.m_instanceId2CacheIndex.get_Item(_1)).Dirty = true;
-		m_dsBase._0024scd();
+		m_dsBase.m_report._0024enb(m_dsBase.m_instanceId2CacheIndex.get_Item(_1)).Dirty = true;
+		m_dsBase._0024uGd();
 	}
 
-	public List<ArenaBattleReportInfo> _0024Nme()
+	public List<ArenaBattleReportInfo> _0024HSe()
 	{
-		return m_dsBase.m_report._0024Bnb();
+		return m_dsBase.m_report._0024fnb();
 	}
 
-	public void _0024ome(int _1)
+	public void _0024iSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.MineRank = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024Ome()
+	public int _0024ISe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.MineRank;
 	}
 
-	public void _0024pme(ulong _1)
+	public void _0024jSe(ulong _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.RevengeBattleReportInstanceId = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public ulong _0024Pme()
+	public ulong _0024JSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.RevengeBattleReportInstanceId;
 	}
 
-	public void _0024qme(ArenaPlayerSimpleInfo _1)
+	public void _0024kSe(ArenaPlayerSimpleInfo _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.RevengeOpponent = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public ArenaPlayerSimpleInfo _0024Qme()
+	public ArenaPlayerSimpleInfo _0024KSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.RevengeOpponent;
 	}
 
-	public List<ArenaPlayerCharActionInfo> _0024rme()
+	public List<ArenaPlayerCharActionInfo> _0024lSe()
 	{
 		int curDefensiveBattleMapId = m_dsBase.m_arenaPlayerInfo.CurDefensiveBattleMapId;
 		if (m_dsBase.m_arenaPlayerInfo.BattleMap2Defensive.ContainsKey(curDefensiveBattleMapId))
@@ -321,35 +321,35 @@ public class ArenaDataContainerBase : IArenaDataContainerBase
 		return null;
 	}
 
-	public int _0024Rme()
+	public int _0024LSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.TicketCount;
 	}
 
-	public void _0024sme(int _1)
+	public void _0024mSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.TicketCount += _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Sme(int _1)
+	public void _0024MSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.TicketCount = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024tme()
+	public int _0024nSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.ManualFlushOpponentTimes;
 	}
 
-	public void _0024Tme(int _1)
+	public void _0024NSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.ManualFlushOpponentTimes = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public ArenaPlayerSimpleInfo _0024ume(int _1)
+	public ArenaPlayerSimpleInfo _0024oSe(int _1)
 	{
 		List<ArenaPlayerSimpleInfo> opponents = m_dsBase.m_arenaPlayerInfo.Opponents;
 		if (_1 < 0 || _1 >= opponents.Count)
@@ -359,42 +359,42 @@ public class ArenaDataContainerBase : IArenaDataContainerBase
 		return m_dsBase.m_arenaPlayerInfo.Opponents.get_Item(_1);
 	}
 
-	public void _0024Ume(ulong _1)
+	public void _0024OSe(ulong _1)
 	{
-		ArenaBattleReportInfo arenaBattleReportInfo = _0024lme(_1);
+		ArenaBattleReportInfo arenaBattleReportInfo = _0024fSe(_1);
 		if (arenaBattleReportInfo != null)
 		{
 			arenaBattleReportInfo.Status = ArenaBattleReportStatus.Revenged;
-			_0024nme(_1);
+			_0024hSe(_1);
 		}
 	}
 
-	public int _0024vme()
+	public int _0024pSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.BoughtTicketTimes;
 	}
 
-	public void _0024Vme(int _1)
+	public void _0024PSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.BoughtTicketTimes = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public List<int> _0024wme()
+	public List<int> _0024qSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.OwnBattleMapIds;
 	}
 
-	public void _0024Wme(int _1)
+	public void _0024QSe(int _1)
 	{
 		if (_1 > 0 && !m_dsBase.m_arenaPlayerInfo.OwnBattleMapIds.Contains(_1))
 		{
 			m_dsBase.m_arenaPlayerInfo.OwnBattleMapIds.Add(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024xme()
+	public void _0024rSe()
 	{
 		m_dsBase.m_arenaPlayerInfo.OwnBattleMapIds.Clear();
 		m_dsBase.m_arenaPlayerInfo.DefendMapId2SuccessTimes.Clear();
@@ -404,149 +404,149 @@ public class ArenaDataContainerBase : IArenaDataContainerBase
 		m_dsBase.m_arenaPlayerInfo.Level = 1;
 		m_dsBase.m_arenaPlayerInfo.RewardReceivedLevel.Clear();
 		m_dsBase.m_arenaPlayerInfo.DefendExp = 0;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024Xme()
+	public int _0024RSe()
 	{
 		if (m_dsBase.m_arenaPlayerInfo == null)
 		{
-			DebugUtility._0024Pdb("arena player info is null!");
+			DebugUtility._0024rdb("arena player info is null!");
 			return 0;
 		}
 		return m_dsBase.m_arenaPlayerInfo.Season;
 	}
 
-	public void _0024yme(int _1, bool _1, int _1)
+	public void _0024sSe(int _1, bool _1, int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.Season = _1;
 		m_dsBase.m_arenaPlayerInfo.IsRoundRobin = _1;
 		m_dsBase.m_arenaPlayerInfo.Round = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public bool _0024Yme()
+	public bool _0024SSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.IsRoundRobin;
 	}
 
-	public int _0024zme()
+	public int _0024tSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.Round;
 	}
 
-	public int _0024Zme()
+	public int _0024TSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.Level;
 	}
 
-	public void _0024aMe(int _1)
+	public void _0024uSe(int _1)
 	{
 		if (m_dsBase.m_arenaPlayerInfo.Level != _1)
 		{
 			m_dsBase.m_arenaPlayerInfo.Level = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public int _0024AMe()
+	public int _0024USe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.Exp;
 	}
 
-	public void _0024bMe(int _1)
+	public void _0024vSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.Exp = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public List<int> _0024BMe()
+	public List<int> _0024VSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.RewardReceivedLevel;
 	}
 
-	public void _0024cMe(int _1)
+	public void _0024wSe(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.RewardReceivedLevel.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public List<int> _0024CMe()
+	public List<int> _0024WSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.NextLevelRewardBattleMapIds;
 	}
 
-	public void _0024dMe(List<int> _1)
+	public void _0024xSe(List<int> _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.NextLevelRewardBattleMapIds.Clear();
 		m_dsBase.m_arenaPlayerInfo.NextLevelRewardBattleMapIds.AddRange(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public IEnumerable<int> _0024dOc()
+	public IEnumerable<int> _0024vsc()
 	{
 		return m_dsBase.m_arenaPlayerInfo.CompletedAchievementIds;
 	}
 
-	public void _0024DOc(int _1)
+	public void _0024Vsc(int _1)
 	{
 		if (!m_dsBase.m_arenaPlayerInfo.CompletedAchievementIds.Contains(_1))
 		{
 			m_dsBase.m_arenaPlayerInfo.CompletedAchievementIds.Add(_1);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024eOc()
+	public void _0024wsc()
 	{
 		if (m_dsBase.m_arenaPlayerInfo.CompletedAchievementIds.Count > 0)
 		{
 			m_dsBase.m_arenaPlayerInfo.CompletedAchievementIds.Clear();
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public Dictionary<int, int> _0024DMe()
+	public Dictionary<int, int> _0024XSe()
 	{
 		return m_dsBase.m_arenaPlayerInfo.DefendMapId2SuccessTimes;
 	}
 
-	public void _0024EMe(int _1, int _1)
+	public void _0024YSe(int _1, int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.DefendMapId2SuccessTimes.set_Item(_1, _1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024fMe()
+	public void _0024zSe()
 	{
 		m_dsBase.m_arenaPlayerInfo.DefendMapId2SuccessTimes.Clear();
 		m_dsBase.m_arenaPlayerInfo.DefendAchievementReceivedIds.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public List<int> _0024EOc()
+	public List<int> _0024Wsc()
 	{
 		return m_dsBase.m_arenaPlayerInfo.DefendAchievementReceivedIds;
 	}
 
-	public void _0024gMe(int _1)
+	public void _0024ate(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.DefendAchievementReceivedIds.Add(_1);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024GMe()
+	public int _0024Ate()
 	{
 		return m_dsBase.m_arenaPlayerInfo.CurDefensiveBattleMapId;
 	}
 
-	public void _0024hMe(int _1)
+	public void _0024bte(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.CurDefensiveBattleMapId = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public ArenaDefensiveInfo _0024HMe(int _1)
+	public ArenaDefensiveInfo _0024Bte(int _1)
 	{
 		if (m_dsBase.m_arenaPlayerInfo.BattleMap2Defensive.ContainsKey(_1))
 		{
@@ -555,25 +555,25 @@ public class ArenaDataContainerBase : IArenaDataContainerBase
 		return null;
 	}
 
-	public int _0024iMe()
+	public int _0024cte()
 	{
 		return m_dsBase.m_arenaPlayerInfo.SharedBattleRecordTimes;
 	}
 
-	public void _0024IMe(int _1)
+	public void _0024Cte(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.SharedBattleRecordTimes = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public int _0024jMe()
+	public int _0024dte()
 	{
 		return m_dsBase.m_arenaPlayerInfo.DefendExp;
 	}
 
-	public void _0024JMe(int _1)
+	public void _0024Dte(int _1)
 	{
 		m_dsBase.m_arenaPlayerInfo.DefendExp = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 }

@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanGuardInfo
 {
 	[CompilerGenerated]
-	private int _0024LvA;
+	private int _0024CxA;
 
 	[CompilerGenerated]
-	private int _0024mvA;
+	private int _0024dxA;
 
 	[CompilerGenerated]
-	private int _0024MvA;
+	private int _0024DxA;
 
 	public int InstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LvA;
+			return _0024CxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LvA = value;
+			_0024CxA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class YunShanGuardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mvA;
+			return _0024dxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mvA = value;
+			_0024dxA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class YunShanGuardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MvA;
+			return _0024DxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MvA = value;
+			_0024DxA = value;
 		}
 	}
 }

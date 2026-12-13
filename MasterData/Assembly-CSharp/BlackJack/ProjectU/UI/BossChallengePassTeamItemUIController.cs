@@ -63,16 +63,16 @@ public class BossChallengePassTeamItemUIController : UIControllerBase
 	private void UpdateBossChallengeExItem(BossChallengeExResultLevelInfo _1)
 	{
 		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1.Id);
-		m_levelText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), configDataBossChallengeExLevelInfo?.LevelDifficulty ?? 0);
-		m_roundText.text = $"{_1.RoundCount}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+		m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), configDataBossChallengeExLevelInfo?.LevelDifficulty ?? 0);
+		m_roundText.text = $"{_1.RoundCount}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 		UpdateHeroList(_1.UsedCharSimpleInfos);
 	}
 
 	private void UpdateCliqueChallengeItem(CliqueChallengeLevelInfo _1)
 	{
 		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1.Id);
-		m_levelText.text = ConfigDataUtils._0024kGb(configDataCliqueChallengeLevelInfo.NameStrKey);
-		m_roundText.text = $"{_1.RoundNum}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+		m_levelText.text = ConfigDataUtils._0024MGb(configDataCliqueChallengeLevelInfo.NameStrKey);
+		m_roundText.text = $"{_1.RoundNum}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 		UpdateHeroList(_1.UsedCharSimpleInfos);
 	}
 

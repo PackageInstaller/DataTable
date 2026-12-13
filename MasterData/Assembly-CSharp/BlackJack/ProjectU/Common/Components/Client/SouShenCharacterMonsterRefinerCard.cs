@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 public class SouShenCharacterMonsterRefinerCard : SouShenCharacterCard
 {
 	[CompilerGenerated]
-	private ConfigDataSouShenMonsterRefinerInfo _0024udb;
+	private ConfigDataSouShenMonsterRefinerInfo _0024Qfb;
 
 	public ConfigDataSouShenMonsterRefinerInfo MonsterRefinerConf
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024udb;
+			return _0024Qfb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024udb = value;
+			_0024Qfb = value;
 		}
 	}
 
@@ -28,7 +28,7 @@ public class SouShenCharacterMonsterRefinerCard : SouShenCharacterCard
 		MonsterRefinerConf = ConfigDataSouShenMonsterRefinerInfo.GetCharRefinerByCharId(_1.CharacterId);
 	}
 
-	public override int _0024GXd()
+	public override int _0024QcD()
 	{
 		return MonsterRefinerConf.MonsterRefinerSpellCost;
 	}

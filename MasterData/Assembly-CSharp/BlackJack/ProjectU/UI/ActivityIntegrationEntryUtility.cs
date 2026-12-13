@@ -16,12 +16,12 @@ public class ActivityIntegrationEntryUtility
 	{
 		if (_1 < 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
 			if (iLBOperationalActivityBase == null)
 			{
 				return;
 			}
-			_1 = iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P2;
+			_1 = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P2;
 		}
 		ConfigDataIntegrationActivityJump configDataIntegrationActivityJump = ConfigDataLoader.Instance.GetConfigDataIntegrationActivityJump(_1);
 		if (configDataIntegrationActivityJump == null)
@@ -30,7 +30,7 @@ public class ActivityIntegrationEntryUtility
 		}
 		foreach (JumpInfo item in configDataIntegrationActivityJump.BottomJump)
 		{
-			string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_SubEntry, item.JumpId);
+			string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_SubEntry, item.JumpId);
 			switch (item.IntegrationActivityJumpType)
 			{
 			case IntegrationActivityJumpType.IntegrationActivityJumpType_Activity:
@@ -59,7 +59,7 @@ public class ActivityIntegrationEntryUtility
 				case OperationalActivityType.OperationalActivityType_FaBaoChallenge:
 				{
 					bool flag8 = FaBaoChallengeUtil.HaveRedMark();
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag8 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag8 ? 1 : 0);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_AbyssReappear:
@@ -67,7 +67,7 @@ public class ActivityIntegrationEntryUtility
 					WangZhiYuanUITask.UpdateRedPoint(configDataOperationalActivityInfo.ID);
 					break;
 				case OperationalActivityType.OperationalActivityType_TaiWuXiShuai:
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, TaiWuUnrealSeaUITask.HaveRedMark(configDataOperationalActivityInfo.ID) ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, TaiWuUnrealSeaUITask.HaveRedMark(configDataOperationalActivityInfo.ID) ? 1 : 0);
 					break;
 				case OperationalActivityType.OperationalActivityType_UnrealSea:
 				{
@@ -77,7 +77,7 @@ public class ActivityIntegrationEntryUtility
 					if (configDataUnrealSeaSetting != null && configDataUnrealSeaSetting.UI == UnrealSeaUI.UnrealSeaUI_CTriditionalStyle)
 					{
 						flag6 = CTriditionalStyleStoryUITask.UpdateRedPoint(configDataOperationalActivityInfo.ID);
-						Singleton<RedPointSystem>.Instance._0024Lpb(text, flag6 ? 1 : 0);
+						Singleton<RedPointSystem>.Instance._0024ppb(text, flag6 ? 1 : 0);
 					}
 					else if (configDataUnrealSeaSetting != null && configDataUnrealSeaSetting.UI == UnrealSeaUI.UnrealSeaUI_OB39)
 					{
@@ -87,19 +87,19 @@ public class ActivityIntegrationEntryUtility
 					else if (configDataUnrealSeaSetting != null && configDataUnrealSeaSetting.UI == UnrealSeaUI.UnrealSeaUI_TaiWu)
 					{
 						flag6 = TaiWuUnrealSeaUITask.HaveRedMark(configDataOperationalActivityInfo.ID);
-						Singleton<RedPointSystem>.Instance._0024Lpb(text, flag6 ? 1 : 0);
+						Singleton<RedPointSystem>.Instance._0024ppb(text, flag6 ? 1 : 0);
 					}
 					else
 					{
 						flag6 = UnRealSeaManualUITask.HasCanStartLevel(configDataOperationalActivityInfo.ID);
-						Singleton<RedPointSystem>.Instance._0024Lpb(text, flag6 ? 1 : 0);
+						Singleton<RedPointSystem>.Instance._0024ppb(text, flag6 ? 1 : 0);
 					}
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_Crossword:
 				{
 					bool flag5 = CrosswordUtil.UpdateRedPoint();
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag5 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag5 ? 1 : 0);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_RiftReview:
@@ -109,16 +109,16 @@ public class ActivityIntegrationEntryUtility
 				case OperationalActivityType.OperationalActivityType_StrangeMaze:
 				{
 					bool flag3 = StrangeMazeUtil.IsStrgangeMazeHasRedPoint();
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag3 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag3 ? 1 : 0);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_AccumulateDaysLogin:
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, OPATPanelSevenDayUIController_V2.HasRedPoint(GameStaticVar.gamePlayer._0024eTD(configDataOperationalActivityInfo.ID)) ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, OPATPanelSevenDayUIController_V2.HasRedPoint(GameStaticVar.gamePlayer._0024VYD(configDataOperationalActivityInfo.ID)) ? 1 : 0);
 					break;
 				case OperationalActivityType.OperationalActivityType_Buddha:
 				{
 					bool flag2 = BuddhaUIUtil.IsActivityShowRedPoint(_1: true);
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_BossChallengeEx:
@@ -128,7 +128,7 @@ public class ActivityIntegrationEntryUtility
 				case OperationalActivityType.OperationalActivityType_GDTribulation:
 				{
 					bool flag9 = GDTribulationMainUtil.UpdateRedPoint();
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag9 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag9 ? 1 : 0);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_XiyouStory:
@@ -147,7 +147,7 @@ public class ActivityIntegrationEntryUtility
 				case OperationalActivityType.OperationalActivityType_CloudGallery:
 				{
 					int num = (CloudGalleryHelper.HasAnyRewardCanReceive() ? 1 : 0);
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, num);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, num);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_CTriditionalStyle:
@@ -155,24 +155,24 @@ public class ActivityIntegrationEntryUtility
 					CTriditionalStyleUtil.UpdateRedPoint();
 					break;
 				case OperationalActivityType.OperationalActivityType_RiftNewChapter:
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, RiftUnrealSeaUtil.HasRedPoint() ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, RiftUnrealSeaUtil.HasRedPoint() ? 1 : 0);
 					break;
 				case OperationalActivityType.OperationalActivityType_LibaiStory:
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, UnRealSeaLiBaiUITask.HaveStoreRedPoint(item.JumpId) ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, UnRealSeaLiBaiUITask.HaveStoreRedPoint(item.JumpId) ? 1 : 0);
 					break;
 				case OperationalActivityType.OperationalActivityType_UnrealSeaSanGuo:
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, UnRealSeaSanGuoXHCMUITask.HaveRedMark(item.JumpId) ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, UnRealSeaSanGuoXHCMUITask.HaveRedMark(item.JumpId) ? 1 : 0);
 					break;
 				case OperationalActivityType.OperationalActivityType_FengShen:
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, FengShenGameUtil.HaveMissionRedMark() ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, FengShenGameUtil.HaveMissionRedMark() ? 1 : 0);
 					break;
 				case OperationalActivityType.OperationalActivityType_BotGame:
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, BotGameUtility.HasRedPoint() ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, BotGameUtility.HasRedPoint() ? 1 : 0);
 					break;
 				case OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter:
 				{
 					bool flag7 = YiJianLuHelper.HasYiJianLuBookAchievementRedPoint();
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag7 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag7 ? 1 : 0);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_JiuRuPro:
@@ -190,7 +190,7 @@ public class ActivityIntegrationEntryUtility
 				case OperationalActivityType.OperationalActivityType_UnrealSeaAnniversary:
 				{
 					bool flag4 = UnRealSea3DBLZCUtil.HaveRedMark(configDataOperationalActivityInfo.ID);
-					Singleton<RedPointSystem>.Instance._0024Lpb(text, flag4 ? 1 : 0);
+					Singleton<RedPointSystem>.Instance._0024ppb(text, flag4 ? 1 : 0);
 					break;
 				}
 				case OperationalActivityType.OperationalActivityType_SimulationGame:
@@ -202,7 +202,7 @@ public class ActivityIntegrationEntryUtility
 					{
 						ActivityParam activityParam = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0);
 						bool flag = SixXuanXuUtil.HasMissionRedPoint(ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(activityParam.P1));
-						Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+						Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 					}
 					break;
 				}
@@ -215,8 +215,8 @@ public class ActivityIntegrationEntryUtility
 			}
 		}
 		UpdateStorySummaryRedPoint();
-		ArenaHelper._0024kDb(GameStaticVar.gamePlayer._0024KBD());
-		TrySetCallBack(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_SHILUN, Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun));
+		ArenaHelper._0024LDb(GameStaticVar.gamePlayer._0024jGD());
+		TrySetCallBack(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_SHILUN, Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun));
 	}
 
 	private static void TrySetCallBack(RedPointSystem.E_UIList _1, string _1, int _1 = int.MaxValue)
@@ -225,11 +225,11 @@ public class ActivityIntegrationEntryUtility
 		{
 			RedPointCallBackMapping.Add(_1, (RedPointNode redPointNode) =>
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(_1, redPointNode.PointNum, _1);
+				Singleton<RedPointSystem>.Instance._0024ppb(_1, redPointNode.PointNum, _1);
 			});
 		}
-		Singleton<RedPointSystem>.Instance._0024lpb(_1, RedPointCallBackMapping.get_Item(_1));
-		Singleton<RedPointSystem>.Instance._0024Lpb(_1, Singleton<RedPointSystem>.Instance._0024Mpb(_1));
+		Singleton<RedPointSystem>.Instance._0024Opb(_1, RedPointCallBackMapping.get_Item(_1));
+		Singleton<RedPointSystem>.Instance._0024ppb(_1, Singleton<RedPointSystem>.Instance._0024qpb(_1));
 	}
 
 	public static bool IsJumpActivityUnlock(JumpInfo _1, out DateTime _1, out DateTime _1)
@@ -243,13 +243,13 @@ public class ActivityIntegrationEntryUtility
 			{
 				return false;
 			}
-			_1 = activityInfo._0024FCe();
-			_1 = activityInfo._0024GCe();
-			if (!GameStaticVar.gamePlayer._0024SvD(activityInfo._0024eCe(), out var _, ActivtyOpenLimitFlag.RewardEnd))
+			_1 = activityInfo._0024RIe();
+			_1 = activityInfo._0024SIe();
+			if (!GameStaticVar.gamePlayer._0024kAe(activityInfo._0024qIe(), out var _, ActivtyOpenLimitFlag.RewardEnd))
 			{
 				return false;
 			}
-			switch (activityInfo._0024eCe())
+			switch (activityInfo._0024qIe())
 			{
 			case OperationalActivityType.OperationalActivityType_FaBaoChallenge:
 				if (!FaBaoChallengeUtil.CanOpen(_1: false))
@@ -270,7 +270,7 @@ public class ActivityIntegrationEntryUtility
 				}
 				break;
 			}
-			if (GameStaticVar.gamePlayer._0024VdD() < activityInfo._0024ECe().ShowPlayerLevel && activityInfo._0024ECe().ShowPlayerLevel <= GameStaticVar.gamePlayer._0024wdD())
+			if (GameStaticVar.gamePlayer._0024uiD() < activityInfo._0024QIe().ShowPlayerLevel && activityInfo._0024QIe().ShowPlayerLevel <= GameStaticVar.gamePlayer._0024UiD())
 			{
 				return false;
 			}
@@ -319,21 +319,21 @@ public class ActivityIntegrationEntryUtility
 				{
 					if (ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(childId).IsNewCollection)
 					{
-						flag = !gamePlayer._0024lUd(gameFunctionType, childId);
-						string text = instance._0024ppb(RedPointSystem.E_UIList.E_MAIN_StorySummary_Tab_Entry, item.Key, childId);
-						instance._0024Lpb(text, flag ? 1 : 0);
+						flag = !gamePlayer._0024vzd(gameFunctionType, childId);
+						string text = instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_StorySummary_Tab_Entry, item.Key, childId);
+						instance._0024ppb(text, flag ? 1 : 0);
 					}
 				}
 				if ((dirId == 40100 || dirId == 40200 || dirId == 40300 || dirId == 10300) && configDataStorySumCatalogInfo.ChildIds.Count > 0)
 				{
-					string text2 = instance._0024ppb(RedPointSystem.E_UIList.E_MAIN_StorySummary_Tab_Entry, item.Key, dirId);
-					instance._0024Lpb(text2, flag ? 1 : 0);
+					string text2 = instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_StorySummary_Tab_Entry, item.Key, dirId);
+					instance._0024ppb(text2, flag ? 1 : 0);
 				}
 			}
 		}
 		int num = 1;
-		string text3 = instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_SubEntry, num);
-		int num2 = instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_StorySummary);
-		instance._0024Lpb(text3, (num2 > 0) ? 1 : 0);
+		string text3 = instance._0024spb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_SubEntry, num);
+		int num2 = instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_StorySummary);
+		instance._0024ppb(text3, (num2 > 0) ? 1 : 0);
 	}
 }

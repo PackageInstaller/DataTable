@@ -13,7 +13,7 @@ public class JewelryPlanInfo
 
 	public int[] m_jewelryIds = new int[4];
 
-	public JewelryPlanInfo _0024Djb()
+	public JewelryPlanInfo _0024gjb()
 	{
 		JewelryPlanInfo jewelryPlanInfo = new JewelryPlanInfo();
 		jewelryPlanInfo.m_charId = m_charId;

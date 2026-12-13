@@ -62,13 +62,13 @@ public class InnerAwaken3CItemUIController : MonoBehaviour
 			m_orgSkillId = _1;
 			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
 			ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_charId);
-			staticActor?._0024yhd();
+			staticActor?._0024Amd();
 			CharacterInnerUIUtil.HaveLearnedInnerSkill(_1, _1);
 			bool flag = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill1);
 			bool flag2 = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill2);
 			int _2 = 0;
-			bool flag3 = staticActor != null && configDataInnerForceArcaneSkillInfo != null && projectUPlayerContext.GamePlayer._0024sHD(m_charId, configDataInnerForceArcaneSkillInfo.Skill1, out _2);
-			bool flag4 = staticActor != null && configDataInnerForceArcaneSkillInfo != null && projectUPlayerContext.GamePlayer._0024sHD(m_charId, configDataInnerForceArcaneSkillInfo.Skill2, out _2);
+			bool flag3 = staticActor != null && configDataInnerForceArcaneSkillInfo != null && projectUPlayerContext.GamePlayer._0024inD(m_charId, configDataInnerForceArcaneSkillInfo.Skill1, out _2);
+			bool flag4 = staticActor != null && configDataInnerForceArcaneSkillInfo != null && projectUPlayerContext.GamePlayer._0024inD(m_charId, configDataInnerForceArcaneSkillInfo.Skill2, out _2);
 			if (_1 != InnerPowerType.InnerPowerType_Unknow)
 			{
 				m_powerTypeCtrl.SetToUIStateExtra(CharacterInnerUIUtil.TypeStateNames[(int)(_1 - 1)]);
@@ -78,12 +78,12 @@ public class InnerAwaken3CItemUIController : MonoBehaviour
 			if (flag)
 			{
 				skillTypeEnum = (configDataInnerForceArcaneSkillInfo.IsActive2 ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-				empty = SkillUIInfo._0024VSb(configDataInnerForceArcaneSkillInfo.Skill2, skillTypeEnum);
+				empty = SkillUIInfo._0024atb(configDataInnerForceArcaneSkillInfo.Skill2, skillTypeEnum);
 			}
 			else
 			{
 				skillTypeEnum = (configDataInnerForceArcaneSkillInfo.IsActive1 ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-				empty = SkillUIInfo._0024VSb(configDataInnerForceArcaneSkillInfo.Skill1, skillTypeEnum);
+				empty = SkillUIInfo._0024atb(configDataInnerForceArcaneSkillInfo.Skill1, skillTypeEnum);
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, empty));
 			m_iconImageGrey.sprite = m_iconImage.sprite;

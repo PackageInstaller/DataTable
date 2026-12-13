@@ -42,7 +42,7 @@ public class PropertyItemCtrl : UIControllerBase
 		}
 		if (_1 > 0)
 		{
-			m_unlocktxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+			m_unlocktxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
 		}
 		PropertiesId id = _1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
@@ -91,14 +91,14 @@ public class PropertyItemCtrl : UIControllerBase
 	public void ShowUnKnownProp(int _1 = 0)
 	{
 		m_stateCtrl.SetToUIStateExtra("Unknow");
-		m_unlocktxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+		m_unlocktxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
 	}
 
 	public void ShowProp(PropertiesId _1, int _1, Fix64 _1, bool _1, bool _1 = false)
 	{
 		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Grey");
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		if (_1)
 		{
 			m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, (int)(long)((Fix64)_1 * _1));

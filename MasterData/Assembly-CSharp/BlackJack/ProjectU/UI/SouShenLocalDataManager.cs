@@ -45,7 +45,7 @@ internal class SouShenLocalDataManager : SingletonLocalDataManager<SouShenLocalD
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return $"SouShen_{arg}";
 	}
 

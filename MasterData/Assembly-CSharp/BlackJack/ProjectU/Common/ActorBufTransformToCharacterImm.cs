@@ -9,14 +9,14 @@ public class ActorBufTransformToCharacterImm : ActorBufTransformToCharacterBase
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		_0024du();
+		_0024Cu();
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 }

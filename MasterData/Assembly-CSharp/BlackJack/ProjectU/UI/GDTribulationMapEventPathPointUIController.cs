@@ -63,11 +63,11 @@ public class GDTribulationMapEventPathPointUIController : GDTribulationMapPathPo
 			return false;
 		}
 		int  = 0;
-		if (IsUnlock && GameStaticVar.gamePlayer._0024kkD(configDataGDTribulationDialogInfo.ShowCond, out ))
+		if (IsUnlock && GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.ShowCond, out ))
 		{
 			if (configDataGDTribulationDialogInfo.HideCond != null && configDataGDTribulationDialogInfo.HideCond.Count != 0)
 			{
-				return !GameStaticVar.gamePlayer._0024kkD(configDataGDTribulationDialogInfo.HideCond, out );
+				return !GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.HideCond, out );
 			}
 			return true;
 		}

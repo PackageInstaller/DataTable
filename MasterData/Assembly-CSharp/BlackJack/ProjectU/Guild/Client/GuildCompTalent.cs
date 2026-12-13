@@ -15,18 +15,18 @@ public class GuildCompTalent : GuildCompTalentBase, IGuildCompTalent, IGuildComp
 
 	public bool CheckTalentLevelFull(int _1)
 	{
-		return _0024fG(_1);
+		return _0024FG(_1);
 	}
 
 	public bool CheckTalentPrerequestsFilled(int _1)
 	{
-		return _0024EG(_1);
+		return _0024fG(_1);
 	}
 
 	public void UpdateTalentLevelExp(int _1, int _1, int _1, string _1, bool _1)
 	{
-		_0024eG(_1, _1, _1);
-		m_compMembersBase._0024rxc(_1, _1);
+		_0024EG(_1, _1, _1);
+		m_compMembersBase._0024nBC(_1, _1);
 	}
 
 	public int GetTalentTodayItem()

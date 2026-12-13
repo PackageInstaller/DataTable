@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024bTA;
+	private int _0024LuA;
 
 	[CompilerGenerated]
-	private int _0024BTA;
+	private int _0024muA;
 
 	[CompilerGenerated]
-	private int _0024cTA;
+	private int _0024MuA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024bTA;
+			return _0024LuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bTA = value;
+			_0024LuA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMiles
 		[CompilerGenerated]
 		get
 		{
-			return _0024BTA;
+			return _0024muA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BTA = value;
+			_0024muA = value;
 		}
 	}
 
@@ -46,18 +46,18 @@ public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMiles
 		[CompilerGenerated]
 		get
 		{
-			return _0024cTA;
+			return _0024MuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cTA = value;
+			_0024MuA = value;
 		}
 	}
 
-	public override bool _0024PDd(TianDiJourneyMilestoneItem _1)
+	public override bool _0024Rid(TianDiJourneyMilestoneItem _1)
 	{
-		if (!base._0024PDd(_1))
+		if (!base._0024Rid(_1))
 		{
 			return false;
 		}
@@ -73,9 +73,9 @@ public class TianDiJourneyMilestoneItem_SelfBuildSectRecord : TianDiJourneyMiles
 		return true;
 	}
 
-	public override void _0024pDd(TianDiJourneyMilestoneItem _1)
+	public override void _0024rid(TianDiJourneyMilestoneItem _1)
 	{
-		base._0024pDd(_1);
+		base._0024rid(_1);
 		if (_1 is TianDiJourneyMilestoneItem_SelfBuildSectRecord tianDiJourneyMilestoneItem_SelfBuildSectRecord)
 		{
 			SeasonId = tianDiJourneyMilestoneItem_SelfBuildSectRecord.SeasonId;

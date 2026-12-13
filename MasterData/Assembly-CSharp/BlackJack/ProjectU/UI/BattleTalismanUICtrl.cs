@@ -41,7 +41,7 @@ public class BattleTalismanUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_clickBtn.OnClick.AddListener(OnBtnClick);
-		int count = BattleStaticVar.mainBattle._0024LuC().Count;
+		int count = BattleStaticVar.mainBattle._0024NYC().Count;
 		int childCount = m_itemContent.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
@@ -60,19 +60,19 @@ public class BattleTalismanUICtrl : UIControllerBase
 				m_talismanItemCtrls.Add(GameObjectUtility.AddControllerToGameObject<BattleTalismanItemUICtrl>(gameObject));
 			}
 		}
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
 	public void UpdateView(int _1)
 	{
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		List<int> list = mainBattle._0024LuC();
+		List<int> list = mainBattle._0024NYC();
 		bool flag = !list.IsNullOrEmpty();
 		gameObject.SetActiveSafely(flag);
 		if (flag)
@@ -82,7 +82,7 @@ public class BattleTalismanUICtrl : UIControllerBase
 				ConfigDataSixXuanXuTalismanInfo configDataSixXuanXuTalismanInfo = ((i < list.Count) ? ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(list.get_Item(i)) : null);
 				BattleTalismanItemUICtrl battleTalismanItemUICtrl = m_talismanItemCtrls.get_Item(i);
 				bool _2 = false;
-				int num = ((configDataSixXuanXuTalismanInfo != null) ? mainBattle._0024puC(configDataSixXuanXuTalismanInfo.ID, out _2) : 0);
+				int num = ((configDataSixXuanXuTalismanInfo != null) ? mainBattle._0024rYC(configDataSixXuanXuTalismanInfo.ID, out _2) : 0);
 				battleTalismanItemUICtrl.UpdateView(configDataSixXuanXuTalismanInfo, num, _2);
 			}
 		}
@@ -95,7 +95,7 @@ public class BattleTalismanUICtrl : UIControllerBase
 			BattleBase mainBattle = BattleStaticVar.mainBattle;
 			if (!_1)
 			{
-				m_curRateValue = (float)mainBattle._0024IuC(_1) / 10000f;
+				m_curRateValue = (float)mainBattle._0024KYC(_1) / 10000f;
 			}
 			m_noticeValueText.SetTextSafely($"X{m_curRateValue:F1}");
 			m_noticeState.SetToUIStateExtra("Show", false, false);
@@ -110,7 +110,7 @@ public class BattleTalismanUICtrl : UIControllerBase
 
 	public void ShowNotice(SixXuanXuTalismanRateInfo _1, Action<bool> _1)
 	{
-		int num = BattleStaticVar.mainBattle._0024LuC().IndexOf(_1.m_talismanId);
+		int num = BattleStaticVar.mainBattle._0024NYC().IndexOf(_1.m_talismanId);
 		m_talismanItemCtrls.GetValueSafely(num)?.ShowNotice(_1.m_modifyDamageRate, _1);
 		m_noticeFxState.SetToUIStateExtra((num + 1).ToString());
 		SetNoticeFinalDamageRate(_1.m_finalDamageRate);
@@ -204,10 +204,10 @@ public class BattleTalismanUICtrl : UIControllerBase
 		if (Singleton<BattleModeHandler>.Instance != null)
 		{
 			actorSkillBase = Singleton<BattleModeHandler>.Instance.CastSkillInfo;
-			battleGrid = mainBattle._0024xwA(Singleton<BattleModeHandler>.Instance.SkillTarget);
-			battleGrid2 = mainBattle._0024xwA(Singleton<BattleModeHandler>.Instance.TargetGrid);
+			battleGrid = mainBattle._0024YwA(Singleton<BattleModeHandler>.Instance.SkillTarget);
+			battleGrid2 = mainBattle._0024YwA(Singleton<BattleModeHandler>.Instance.TargetGrid);
 		}
-		mainBattle._0024kuC(battleActor, actorSkillBase, battleGrid, battleGrid2, out m_talismanIds);
+		mainBattle._0024mYC(battleActor, actorSkillBase, battleGrid, battleGrid2, out m_talismanIds);
 		foreach (int configId in m_talismanIds)
 		{
 			m_talismanItemCtrls.Find((BattleTalismanItemUICtrl battleTalismanItemUICtrl) => battleTalismanItemUICtrl.IsThisTalisman(configId))?.ShowPredictHighLight(_1: true);
@@ -216,7 +216,7 @@ public class BattleTalismanUICtrl : UIControllerBase
 
 	private void OnBtnClick()
 	{
-		List<int> list = BattleStaticVar.mainBattle._0024LuC();
+		List<int> list = BattleStaticVar.mainBattle._0024NYC();
 		SixXuanXuTalismanPopUpUITask.ShowCarryTalismanList(null, list);
 	}
 }

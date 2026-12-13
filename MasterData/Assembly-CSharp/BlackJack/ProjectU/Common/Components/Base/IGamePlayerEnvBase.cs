@@ -7,189 +7,189 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerEnvBase
 {
-	void _0024irD(IGameEventPipeListener _1);
+	void _0024ZwD(IGameEventPipeListener _1);
 
-	void _0024IrD(IGameEventPipeListener _1);
+	void _0024aWD(IGameEventPipeListener _1);
 
-	void _0024jrD(GameEvent _1);
+	void _0024AWD(GameEvent _1);
 
-	int _0024VdD();
+	int _0024uiD();
 
-	DateTime _0024Jpd();
+	DateTime _0024NTd();
 
-	string _0024PeD();
+	string _0024ojD();
 
-	int _0024ErD(int _1);
+	int _0024wwD(int _1);
 
-	int _0024frD(Predicate<IStaticActor> _1 = null);
+	int _0024WwD(Predicate<IStaticActor> _1 = null);
 
-	IStaticActor _0024ahD(int _1);
+	IStaticActor _0024qmD(int _1);
 
-	IEnumerable<IStaticActor> _0024AhD();
+	IEnumerable<IStaticActor> _0024QmD();
 
-	int _0024FrD(int _1, int _1);
+	int _0024xwD(int _1, int _1);
 
-	int _0024grD(int _1);
+	int _0024XwD(int _1);
 
-	bool _0024MhD(int _1);
+	bool _0024CMD(int _1);
 
-	bool _0024nhD(int _1);
+	bool _0024dMD(int _1);
 
-	int _0024mRD(int _1);
+	int _0024DxD(int _1);
 
-	int _0024MRD(int _1);
+	int _0024exD(int _1);
 
-	long _0024wkD(StatisticalDataType _1);
+	long _0024mPD(StatisticalDataType _1);
 
-	long _0024WkD(StatisticalDataType _1, int _1);
+	long _0024MPD(StatisticalDataType _1, int _1);
 
-	long _0024zkD(int _1, CharStatisticalDataType _1);
+	long _0024pPD(int _1, CharStatisticalDataType _1);
 
-	long _0024ZkD(int _1, CharStatisticalDataType _1, int _1);
+	long _0024PPD(int _1, CharStatisticalDataType _1, int _1);
 
-	int _0024BAD();
+	int _0024aFD();
 
-	int _0024zRD(PrestigeLevel _1);
+	int _0024QxD(PrestigeLevel _1);
 
-	PrestigeLevel _0024rRD(DistrictType _1);
+	PrestigeLevel _0024IxD(DistrictType _1);
 
-	bool _0024ZRD(int _1);
+	bool _0024rxD(int _1);
 
-	bool _0024AsD(int _1);
+	bool _0024sxD(int _1);
 
-	bool _0024bsD(int _1, out int _1);
+	bool _0024SxD(int _1, out int _1);
 
-	bool _0024BsD(int _1, int _1);
+	bool _0024txD(int _1, int _1);
 
-	int _0024csD(Rarity _1, int _1);
+	int _0024TxD(Rarity _1, int _1);
 
-	IEnumerable<BagItem> _0024CsD(Predicate<BagItem> _1);
+	IEnumerable<BagItem> _0024uxD(Predicate<BagItem> _1);
 
-	int _0024dsD(int _1);
+	int _0024UxD(int _1);
 
-	long _0024dAe(int _1);
+	long _0024AGe(int _1);
 
-	bool _0024usD(SecretsCopyType _1, int _1);
+	bool _0024LXD(SecretsCopyType _1, int _1);
 
-	bool _0024hSD(SecretsCopyType _1, int _1);
+	bool _0024YXD(SecretsCopyType _1, int _1);
 
-	int _0024UsD();
+	int _0024mXD();
 
-	bool _0024ufd(int _1);
+	bool _0024wJd(int _1);
 
-	int _0024SBD();
+	int _0024rGD();
 
-	int _0024zrD(int _1);
+	int _0024QWD(int _1);
 
-	bool _0024YrD(int _1);
+	bool _0024qWD(int _1);
 
-	bool _0024aRD(int _1);
+	bool _0024RWD(int _1);
 
-	bool _0024YSD();
+	bool _0024qyD();
 
-	bool _0024LrD(int _1, int _1 = 0);
+	bool _0024dWD(int _1, int _1 = 0);
 
-	bool _0024juD(int _1);
+	bool _0024AZD(int _1);
 
-	bool _0024kuD(OperationalActivityType _1);
+	bool _0024BZD(OperationalActivityType _1);
 
-	bool _0024KuD(int _1);
+	bool _0024cZD(int _1);
 
-	ILBOperationalActivityBase _0024fTD(OperationalActivityType _1);
+	ILBOperationalActivityBase _0024WYD(OperationalActivityType _1);
 
-	bool _0024luD();
+	bool _0024CZD();
 
-	bool _0024GrD(JiuruTowerType _1, int _1);
+	bool _0024ywD(JiuruTowerType _1, int _1);
 
-	int _0024hrD(JiuruTowerType _1);
+	int _0024YwD(JiuruTowerType _1);
 
-	int _0024xuD();
+	int _0024OZD();
 
-	PeakArenaPlayerInfo _0024cAD();
+	PeakArenaPlayerInfo _0024AFD();
 
-	int _0024KUD(int _1);
+	int _0024cae(int _1);
 
-	IEnumerable<HomeTravelCharacterInfo> _0024xwD();
+	IEnumerable<HomeTravelCharacterInfo> _0024OBe();
 
-	int _0024lOD();
+	int _0024buD();
 
-	IEnumerable<WayPointChapterInfo> _0024DsD(Predicate<WayPointChapterInfo> _1);
+	IEnumerable<WayPointChapterInfo> _0024vxD(Predicate<WayPointChapterInfo> _1);
 
-	int _0024esD(int _1);
+	int _0024VxD(int _1);
 
-	int _0024EsD();
+	int _0024wxD();
 
-	int _0024fsD();
+	int _0024WxD();
 
-	IEnumerable<IStaticActor> _0024FsD(Predicate<IStaticActor> _1);
+	IEnumerable<IStaticActor> _0024xxD(Predicate<IStaticActor> _1);
 
-	int _0024gsD();
+	int _0024XxD();
 
-	int _0024RsD(int _1);
+	int _0024jXD(int _1);
 
-	int _0024ssD();
+	int _0024JXD();
 
-	int _0024SsD();
+	int _0024kXD();
 
-	int _0024tsD(int _1, int _1);
+	int _0024KXD(int _1, int _1);
 
-	int _0024TsD(MissionType _1);
+	int _0024lXD(MissionType _1);
 
-	bool _0024XZD(int _1, int _1);
+	bool _0024UFe(int _1, int _1);
 
-	bool _0024Aae(int _1, int _1);
+	bool _0024XFe(int _1, int _1);
 
-	bool _0024bae(int _1);
+	bool _0024yFe(int _1);
 
-	int _0024LXD(Predicate<SBSectOrganInfo> _1);
+	int _0024Jde(Predicate<SBSectOrganInfo> _1);
 
-	int _0024DAe(Predicate<SBSectHuanShouCrystalItemInfo> _1);
+	int _0024bGe(Predicate<SBSectHuanShouCrystalItemInfo> _1);
 
-	int _0024eAe();
+	int _0024BGe();
 
-	int _0024nXD(int _1, Predicate<SBSectDefenceOrganInfo> _1);
+	int _0024lde(int _1, Predicate<SBSectDefenceOrganInfo> _1);
 
-	int _0024NXD();
+	int _0024Lde();
 
-	int _0024oXD();
+	int _0024mde();
 
-	bool _0024szD(int _1);
+	bool _0024qEe(int _1);
 
-	IEnumerable<SouShenCardGroupInfo> _0024SzD();
+	IEnumerable<SouShenCardGroupInfo> _0024QEe();
 
-	int _0024tzD();
+	int _0024rEe();
 
-	int _0024CND(int _1);
+	int _0024SSD(int _1);
 
-	int _0024mYD();
+	int _0024kee();
 
-	int _0024MYD();
+	int _0024Kee();
 
-	int _0024nYD();
+	int _0024lee();
 
-	int _0024NYD();
+	int _0024Lee();
 
-	IEnumerable<FengShenTrainingPropertyType> _0024XND(int _1);
+	IEnumerable<FengShenTrainingPropertyType> _0024NtD(int _1);
 
-	IEnumerable<int> _0024yND(int _1);
+	IEnumerable<int> _0024otD(int _1);
 
-	int _0024fxD(int _1);
+	int _0024Wce(int _1);
 
-	int _0024FxD(int _1);
+	int _0024xce(int _1);
 
-	int _0024gxD(int _1, int _1, int _1);
+	int _0024Xce(int _1, int _1, int _1);
 
-	bool _0024GxD(int _1, int _1, int _1, int _1);
+	bool _0024yce(int _1, int _1, int _1, int _1);
 
-	bool _0024HxD(int _1, int _1);
+	bool _0024zce(int _1, int _1);
 
-	int _0024hxD(int _1, int _1);
+	int _0024Yce(int _1, int _1);
 
-	int _0024eZD(int _1, int _1, int _1);
+	int _0024cfe(int _1, int _1, int _1);
 
-	int _0024EZD(int _1);
+	int _0024Cfe(int _1);
 
-	int _0024ixD(int _1, bool _1);
+	int _0024Zce(int _1, bool _1);
 
-	bool _0024TYD(int _1, int _1);
+	bool _0024Ree(int _1, int _1);
 }

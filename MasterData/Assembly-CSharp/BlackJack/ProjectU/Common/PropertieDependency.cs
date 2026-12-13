@@ -18,17 +18,17 @@ public class PropertieDependency
 
 	public bool TraceDetail;
 
-	public void _0024qYA()
+	public void _0024rYA()
 	{
 		for (int i = 0; i < DependProperties.Count; i++)
 		{
-			DependProperties.get_Item(i)._0024qYA();
+			DependProperties.get_Item(i)._0024rYA();
 		}
 		DependProperties.Clear();
 		Properties.Clear();
 	}
 
-	public PropertieDependency _0024QYA(PropertiesId _1)
+	public PropertieDependency _0024RYA(PropertiesId _1)
 	{
 		PropertieDependency propertieDependency = new PropertieDependency();
 		propertieDependency.MainProperty = _1;
@@ -37,7 +37,7 @@ public class PropertieDependency
 		return propertieDependency;
 	}
 
-	public void _0024rYA(Fix64 _1, IPropertiesProvider _1)
+	public void _0024sYA(Fix64 _1, IPropertiesProvider _1)
 	{
 		Properties.Add(new PropertieResult
 		{

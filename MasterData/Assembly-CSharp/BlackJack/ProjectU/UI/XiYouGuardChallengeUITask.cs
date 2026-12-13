@@ -67,7 +67,7 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	public static bool IsOpen(bool _1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var _2))
 		{
 			if (_1)
 			{
@@ -75,7 +75,7 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 			}
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024MZD())
+		if (!GameStaticVar.gamePlayer._0024JFe())
 		{
 			if (_1)
 			{
@@ -125,8 +125,8 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	protected override void UpdateDataCache()
 	{
-		m_bassBattleInfos = GameStaticVar.gamePlayer._0024NZD().ToList();
-		m_recordInfos = GameStaticVar.gamePlayer._0024LZD().ToList();
+		m_bassBattleInfos = GameStaticVar.gamePlayer._0024KFe().ToList();
+		m_recordInfos = GameStaticVar.gamePlayer._0024IFe().ToList();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -217,7 +217,7 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	private void OnRankBtnClick()
 	{
-		XiyouBossBattleInfo xiyouBossBattleInfo = GameStaticVar.gamePlayer._0024NZD().FirstOrDefault((XiyouBossBattleInfo xiyouBossBattleInfo2) => GameStaticVar.gamePlayer._0024nZD(xiyouBossBattleInfo2.Id));
+		XiyouBossBattleInfo xiyouBossBattleInfo = GameStaticVar.gamePlayer._0024KFe().FirstOrDefault((XiyouBossBattleInfo xiyouBossBattleInfo2) => GameStaticVar.gamePlayer._0024kFe(xiyouBossBattleInfo2.Id));
 		if (xiyouBossBattleInfo == null)
 		{
 			Debug.LogError("No Unlock BossBattleInfo");
@@ -235,10 +235,10 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 
 	private void UpdateRankingList(int _1, bool _1 = true)
 	{
-		string key = RankingListHelper._0024vkb(m_rankingListType, _1);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(key);
-		List<int> unlockBossBattleIDs = (from xiyouBossBattleInfo in GameStaticVar.gamePlayer._0024NZD()
-			where GameStaticVar.gamePlayer._0024nZD(xiyouBossBattleInfo.Id)
+		string key = RankingListHelper._0024Ykb(m_rankingListType, _1);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
+		List<int> unlockBossBattleIDs = (from xiyouBossBattleInfo in GameStaticVar.gamePlayer._0024KFe()
+			where GameStaticVar.gamePlayer._0024kFe(xiyouBossBattleInfo.Id)
 			select xiyouBossBattleInfo.Id).ToList();
 		if (m_rankingListInfo != null)
 		{
@@ -255,7 +255,7 @@ public sealed class XiYouGuardChallengeUITask(string _1) : UITask(typeof(XiYouGu
 			}
 			else
 			{
-				m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(key);
+				m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
 				m_rankCtrl.ShowRankingList(m_rankingListInfo, _1, unlockBossBattleIDs, m_rankingListType, _1);
 			}
 		};

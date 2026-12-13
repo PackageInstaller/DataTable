@@ -9,7 +9,7 @@ public class CharacterTotalFightConditionInfo : DelegateConditionInfo
 
 	public override int GetCount(IStaticActor _1)
 	{
-		return _1._0024GfC();
+		return _1._0024dJC();
 	}
 
 	public override int GetMaxCount(DelegateAcceptCondInfo _1)

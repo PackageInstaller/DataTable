@@ -97,7 +97,7 @@ public class SouShenPvPUIController : UIControllerBase
 		ConfigDataSouShenPVPConstInfo configDataSouShenPVPConstInfo = ConfigDataLoader.Instance.GetConfigDataSouShenPVPConstInfo(_1);
 		DateTime dateTime = Convert.ToDateTime(configDataSouShenPVPConstInfo.PVPStartDate);
 		DateTime dateTime2 = Convert.ToDateTime(configDataSouShenPVPConstInfo.PVPEndDate);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PlayerCardNameTip1);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PlayerCardNameTip1);
 		m_timeText.text = string.Format(format, dateTime.Month, dateTime.Day, dateTime.Hour, dateTime.Minute, dateTime2.Month, dateTime2.Day, dateTime2.Hour, dateTime2.Minute);
 		m_matchTimeText.text = configDataSouShenPVPConstInfo.MatchDesc;
 		ConfigDataSouShenPVPAlterEffectInfo configDataSouShenPVPAlterEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenPVPAlterEffectInfo(_1.EffectId);
@@ -109,8 +109,8 @@ public class SouShenPvPUIController : UIControllerBase
 		}
 		UpdateAlterEffectTime();
 		m_cardEditButton.SetActiveSafely(_1.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup);
-		int weekFirstWinState = GameStaticVar.gamePlayer._0024xYD().PVPInfo.WeekFirstWinState;
-		DateTime weekFirstWinDate = GameStaticVar.gamePlayer._0024xYD().PVPInfo.WeekFirstWinDate;
+		int weekFirstWinState = GameStaticVar.gamePlayer._0024vee().PVPInfo.WeekFirstWinState;
+		DateTime weekFirstWinDate = GameStaticVar.gamePlayer._0024vee().PVPInfo.WeekFirstWinDate;
 		bool flag = SouShenUIUtility.IsCrossWeek(weekFirstWinDate, GameStaticVar.playerContext.GetCurrServerTime());
 		CommonUIStateController rewardButtonStateCtrl = m_rewardButtonStateCtrl;
 		string text;

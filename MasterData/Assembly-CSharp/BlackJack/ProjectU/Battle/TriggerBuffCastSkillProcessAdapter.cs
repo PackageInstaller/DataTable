@@ -24,7 +24,7 @@ public class TriggerBuffCastSkillProcessAdapter : CastSkillProcessAdapter
 
 	protected override void OnPrepareGetClip()
 	{
-		if (m_attacker != null && !BattleHelper._0024LUb(m_attacker.ActorId))
+		if (m_attacker != null && !BattleHelper._0024qUb(m_attacker.ActorId))
 		{
 			GetRootParent().needForceInstant = true;
 		}

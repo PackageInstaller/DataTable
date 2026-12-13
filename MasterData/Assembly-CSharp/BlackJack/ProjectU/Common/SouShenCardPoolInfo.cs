@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenCardPoolInfo
 {
 	[CompilerGenerated]
-	private int _0024RRA;
+	private int _0024cSA;
 
 	[CompilerGenerated]
-	private bool _0024sRA;
+	private bool _0024CSA;
 
 	[CompilerGenerated]
-	private DateTime _0024SRA;
+	private DateTime _0024dSA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenSelectCardPoolInfo _0024tRA;
+	private ConfigDataSouShenSelectCardPoolInfo _0024DSA;
 
 	public int Id => Conf.ID;
 
@@ -25,12 +25,12 @@ public class SouShenCardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RRA;
+			return _0024cSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RRA = value;
+			_0024cSA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class SouShenCardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sRA;
+			return _0024CSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sRA = value;
+			_0024CSA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class SouShenCardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SRA;
+			return _0024dSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SRA = value;
+			_0024dSA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class SouShenCardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tRA;
+			return _0024DSA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024tRA = value;
+			_0024DSA = value;
 		}
 	}
 

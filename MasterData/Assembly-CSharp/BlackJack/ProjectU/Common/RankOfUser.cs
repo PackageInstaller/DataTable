@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RankOfUser
 {
 	[CompilerGenerated]
-	private int _0024iNA;
+	private int _0024SoA;
 
 	[CompilerGenerated]
-	private int _0024INA;
+	private int _0024toA;
 
 	public int Rank
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iNA;
+			return _0024SoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iNA = value;
+			_0024SoA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class RankOfUser
 		[CompilerGenerated]
 		get
 		{
-			return _0024INA;
+			return _0024toA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024INA = value;
+			_0024toA = value;
 		}
 	}
 }

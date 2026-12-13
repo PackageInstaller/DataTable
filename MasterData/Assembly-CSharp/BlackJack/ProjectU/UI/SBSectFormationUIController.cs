@@ -156,7 +156,7 @@ public class SBSectFormationUIController : FormationUIControllerBase
 			{
 				continue;
 			}
-			int num = GameStaticVar.gamePlayer._0024kXD(item.Key);
+			int num = GameStaticVar.gamePlayer._0024ide(item.Key);
 			if (num > 0)
 			{
 				int value = 0;

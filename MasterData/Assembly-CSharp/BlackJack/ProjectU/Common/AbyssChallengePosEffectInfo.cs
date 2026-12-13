@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class AbyssChallengePosEffectInfo
 {
 	[CompilerGenerated]
-	private ActorSign _0024PX;
+	private ActorSign _0024SX;
 
 	[CompilerGenerated]
-	private CareerType _0024qX;
+	private CareerType _0024tX;
 
 	public ActorSign Sign
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PX;
+			return _0024SX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PX = value;
+			_0024SX = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class AbyssChallengePosEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qX;
+			return _0024tX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qX = value;
+			_0024tX = value;
 		}
 	}
 }

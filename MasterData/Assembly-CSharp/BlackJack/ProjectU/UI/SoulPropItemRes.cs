@@ -27,7 +27,7 @@ public class SoulPropItemRes : UIControllerBase
 	public void ShowProp(PropertiesId _1, int _1, int _1)
 	{
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_title.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_title.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		UIUtility.SetCharacterPropImg(m_imgProp, _1);
 		m_sucValuePre.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
 		m_sucValueNext.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
@@ -44,13 +44,13 @@ public class SoulPropItemRes : UIControllerBase
 	public void ShowRandomProp(PropertiesId _1, int _1, int _1, bool _1, int _1 = -1, int _1 = -1)
 	{
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_title.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_title.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		UIUtility.SetCharacterPropImg(m_imgProp, _1);
 		if (_1)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock);
 			m_sucValuePre.text = string.Format(format, _1);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnLock);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLock);
 			if (_1 > 0)
 			{
 				m_sucValueNext.text = $"[{_1 / 100}-{_1 / 100}]%";
@@ -63,7 +63,7 @@ public class SoulPropItemRes : UIControllerBase
 		}
 		else if (_1 >= 0)
 		{
-			string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock);
+			string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock);
 			m_sucValuePre.text = string.Format(format2, _1);
 			m_uiState.SetToUIStateExtra("Lock");
 		}

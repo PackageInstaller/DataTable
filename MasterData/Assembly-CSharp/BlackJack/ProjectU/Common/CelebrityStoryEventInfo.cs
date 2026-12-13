@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 public class CelebrityStoryEventInfo
 {
 	[CompilerGenerated]
-	private int _0024nBA;
+	private int _0024qBA;
 
 	[CompilerGenerated]
-	private int _0024NBA;
+	private int _0024QBA;
 
 	[CompilerGenerated]
-	private int _0024oBA;
+	private int _0024rBA;
 
 	[CompilerGenerated]
-	private int _0024OBA;
+	private int _0024RBA;
 
 	[CompilerGenerated]
-	private int _0024pBA;
+	private int _0024sBA;
 
 	public List<int> DoneEffectIds = new List<int>();
 
@@ -27,12 +27,12 @@ public class CelebrityStoryEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nBA;
+			return _0024qBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nBA = value;
+			_0024qBA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class CelebrityStoryEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NBA;
+			return _0024QBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NBA = value;
+			_0024QBA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class CelebrityStoryEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oBA;
+			return _0024rBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oBA = value;
+			_0024rBA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class CelebrityStoryEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OBA;
+			return _0024RBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OBA = value;
+			_0024RBA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class CelebrityStoryEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pBA;
+			return _0024sBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pBA = value;
+			_0024sBA = value;
 		}
 	}
 }

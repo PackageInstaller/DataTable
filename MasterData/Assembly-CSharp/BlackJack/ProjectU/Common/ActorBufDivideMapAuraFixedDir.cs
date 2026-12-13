@@ -9,7 +9,7 @@ public class ActorBufDivideMapAuraFixedDir : ActorBufDivideMapAura
 	{
 	}
 
-	protected override void _0024VGC()
+	protected override void _0024slC()
 	{
 		int num = _0024xo();
 		m_fixedDir = new Grid2D(num);

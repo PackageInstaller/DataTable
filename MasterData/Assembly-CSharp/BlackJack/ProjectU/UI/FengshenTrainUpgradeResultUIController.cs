@@ -39,14 +39,14 @@ public class FengshenTrainUpgradeResultUIController : UIControllerBase
 	public void UpdatePanel(int _1, int _1)
 	{
 		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
-		string text = ConfigDataUtils._0024kGb(configDataFengShenTrainingInstructionInfo.NameStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.NameStrKey);
 		m_prevTitleTxt.text = text;
-		string text2 = ConfigDataUtils._0024kGb(configDataFengShenTrainingInstructionInfo.DescStrKey);
+		string text2 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.DescStrKey);
 		m_prevDescTxt.text = text2;
 		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo2 = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
-		string text3 = ConfigDataUtils._0024kGb(configDataFengShenTrainingInstructionInfo2.NameStrKey);
+		string text3 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo2.NameStrKey);
 		m_titleTxt.text = text3;
-		string text4 = ConfigDataUtils._0024kGb(configDataFengShenTrainingInstructionInfo2.DescStrKey);
+		string text4 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo2.DescStrKey);
 		m_descTxt.text = text4;
 	}
 }

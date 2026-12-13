@@ -10,10 +10,10 @@ public sealed class JiuRuProDataSection : JiuRuProDataSectionBase, IClientDataSe
 	{
 		ClearInitedData();
 		JiuRuProDataSectionNtf jiuRuProDataSectionNtf = _1 as JiuRuProDataSectionNtf;
-		_0024jcb((ushort)jiuRuProDataSectionNtf.Version, (ushort)jiuRuProDataSectionNtf.Version);
+		_0024Kcb((ushort)jiuRuProDataSectionNtf.Version, (ushort)jiuRuProDataSectionNtf.Version);
 		foreach (ProJiuRuProEntryInfo entryInfo in jiuRuProDataSectionNtf.EntryInfos)
 		{
-			JiuRuProEntryInfo jiuRuProEntryInfo = PBTransformer._0024xbB(entryInfo);
+			JiuRuProEntryInfo jiuRuProEntryInfo = PBTransformer._0024CBB(entryInfo);
 			if (jiuRuProEntryInfo != null)
 			{
 				m_entryInfos.set_Item(jiuRuProEntryInfo.EntryId, jiuRuProEntryInfo);

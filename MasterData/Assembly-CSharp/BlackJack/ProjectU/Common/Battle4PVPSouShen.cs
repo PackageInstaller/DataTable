@@ -9,27 +9,27 @@ public class Battle4PVPSouShen : Battle4SouShenCard
 	{
 	}
 
-	protected override BattleCompFormationSetupBase _0024VXC()
+	protected override BattleCompFormationSetupBase _0024Xcd()
 	{
 		return new BattleCompFormationSetupPVPSouShenCard(this, m_playerTeamInitFormations, m_formationConfirmTimeout);
 	}
 
-	protected override BattleCompFightBase _0024wXC()
+	protected override BattleCompFightBase _0024ycd()
 	{
 		return new BattleCompFight4PVPSouShenCard(this, m_playerTeamInputTimeout);
 	}
 
-	protected override BattleCompReferee _0024jyC()
+	protected override BattleCompReferee _0024lCd()
 	{
 		return new BattleCompReferee4PVPSouShenCard(this);
 	}
 
-	public override long _0024rZC()
+	public override long _0024ted()
 	{
-		return m_compFormationSetup._0024XSC();
+		return m_compFormationSetup._0024aXC();
 	}
 
-	public override bool _0024XXC()
+	public override bool _0024Zcd()
 	{
 		return false;
 	}

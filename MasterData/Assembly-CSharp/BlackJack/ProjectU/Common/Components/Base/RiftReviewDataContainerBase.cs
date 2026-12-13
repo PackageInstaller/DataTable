@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class RiftReviewDataContainerBase : IRiftReviewDataContainerBase
 {
-	private RiftReviewDataSectionBase _0024IPb;
+	private RiftReviewDataSectionBase _0024fSb;
 
-	public virtual void _0024YZd(RiftReviewDataSectionBase _1)
+	public virtual void _0024wED(RiftReviewDataSectionBase _1)
 	{
-		_0024IPb = _1;
+		_0024fSb = _1;
 	}
 
-	public bool _0024uye(int _1)
+	public bool _0024CfE(int _1)
 	{
-		return _0024IPb.m_sectionInfos.FindIndex((RiftReviewSectionInfo riftReviewSectionInfo) => riftReviewSectionInfo.m_sectionId == _1) >= 0;
+		return _0024fSb.m_sectionInfos.FindIndex((RiftReviewSectionInfo riftReviewSectionInfo) => riftReviewSectionInfo.m_sectionId == _1) >= 0;
 	}
 
-	public void _0024Uye(int _1, ItemInfo _1)
+	public void _0024dfE(int _1, ItemInfo _1)
 	{
-		int num = _0024IPb.m_sectionInfos.FindIndex((RiftReviewSectionInfo riftReviewSectionInfo2) => riftReviewSectionInfo2.m_sectionId == _1);
+		int num = _0024fSb.m_sectionInfos.FindIndex((RiftReviewSectionInfo riftReviewSectionInfo2) => riftReviewSectionInfo2.m_sectionId == _1);
 		RiftReviewSectionInfo riftReviewSectionInfo;
 		if (num >= 0)
 		{
-			riftReviewSectionInfo = _0024IPb.m_sectionInfos.get_Item(num);
+			riftReviewSectionInfo = _0024fSb.m_sectionInfos.get_Item(num);
 		}
 		else
 		{
@@ -32,7 +32,7 @@ public class RiftReviewDataContainerBase : IRiftReviewDataContainerBase
 			{
 				m_sectionId = _1
 			};
-			_0024IPb.m_sectionInfos.Add(riftReviewSectionInfo);
+			_0024fSb.m_sectionInfos.Add(riftReviewSectionInfo);
 		}
 		if (_1 != null)
 		{
@@ -51,20 +51,20 @@ public class RiftReviewDataContainerBase : IRiftReviewDataContainerBase
 				});
 			}
 		}
-		_0024IPb._0024scd();
+		_0024fSb._0024uGd();
 	}
 
-	public IEnumerable<int> _0024vye()
+	public IEnumerable<int> _0024DfE()
 	{
-		foreach (RiftReviewSectionInfo sectionInfo in _0024IPb.m_sectionInfos)
+		foreach (RiftReviewSectionInfo sectionInfo in _0024fSb.m_sectionInfos)
 		{
 			yield return sectionInfo.m_sectionId;
 		}
 	}
 
-	public int _0024Vye(int _1, int _1)
+	public int _0024efE(int _1, int _1)
 	{
-		RiftReviewSectionInfo riftReviewSectionInfo = _0024IPb.m_sectionInfos.FirstOrDefault((RiftReviewSectionInfo riftReviewSectionInfo2) => riftReviewSectionInfo2.m_sectionId == _1);
+		RiftReviewSectionInfo riftReviewSectionInfo = _0024fSb.m_sectionInfos.FirstOrDefault((RiftReviewSectionInfo riftReviewSectionInfo2) => riftReviewSectionInfo2.m_sectionId == _1);
 		if (riftReviewSectionInfo != null)
 		{
 			ItemInfo itemInfo = riftReviewSectionInfo.m_getRewards.FirstOrDefault((ItemInfo itemInfo2) => itemInfo2.ItemId == _1);
@@ -76,16 +76,16 @@ public class RiftReviewDataContainerBase : IRiftReviewDataContainerBase
 		return 0;
 	}
 
-	public void _0024wye()
+	public void _0024EfE()
 	{
-		_0024IPb.m_sectionInfos.Clear();
-		_0024IPb.m_achievementDialogInfos.Clear();
-		_0024IPb._0024scd();
+		_0024fSb.m_sectionInfos.Clear();
+		_0024fSb.m_achievementDialogInfos.Clear();
+		_0024fSb._0024uGd();
 	}
 
-	public IEnumerable<int> _0024Wye(int _1)
+	public IEnumerable<int> _0024ffE(int _1)
 	{
-		RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo = _0024IPb.m_achievementDialogInfos.FirstOrDefault((RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo2) => riftReviewAchievementDialogueInfo2.m_riftReviewInfoId == _1);
+		RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo = _0024fSb.m_achievementDialogInfos.FirstOrDefault((RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo2) => riftReviewAchievementDialogueInfo2.m_riftReviewInfoId == _1);
 		if (riftReviewAchievementDialogueInfo != null)
 		{
 			return riftReviewAchievementDialogueInfo.m_achievementDialogueIds;
@@ -93,21 +93,21 @@ public class RiftReviewDataContainerBase : IRiftReviewDataContainerBase
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public void _0024xye(int _1, int _1)
+	public void _0024FfE(int _1, int _1)
 	{
-		RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo = _0024IPb.m_achievementDialogInfos.FirstOrDefault((RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo2) => riftReviewAchievementDialogueInfo2.m_riftReviewInfoId == _1);
+		RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo = _0024fSb.m_achievementDialogInfos.FirstOrDefault((RiftReviewAchievementDialogueInfo riftReviewAchievementDialogueInfo2) => riftReviewAchievementDialogueInfo2.m_riftReviewInfoId == _1);
 		if (riftReviewAchievementDialogueInfo == null)
 		{
 			riftReviewAchievementDialogueInfo = new RiftReviewAchievementDialogueInfo
 			{
 				m_riftReviewInfoId = _1
 			};
-			_0024IPb.m_achievementDialogInfos.Add(riftReviewAchievementDialogueInfo);
+			_0024fSb.m_achievementDialogInfos.Add(riftReviewAchievementDialogueInfo);
 		}
 		if (!riftReviewAchievementDialogueInfo.m_achievementDialogueIds.Contains(_1))
 		{
 			riftReviewAchievementDialogueInfo.m_achievementDialogueIds.Add(_1);
-			_0024IPb._0024scd();
+			_0024fSb._0024uGd();
 		}
 	}
 }

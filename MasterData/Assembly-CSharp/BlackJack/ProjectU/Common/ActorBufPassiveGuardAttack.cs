@@ -10,28 +10,28 @@ public class ActorBufPassiveGuardAttack(int _1, ConfigDataActorBufInfo _1, int _
 
 	protected readonly List<BattleActorBase> m_targets = new List<BattleActorBase>();
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificActionInitActor(this);
 		m_hitCount = 0;
 	}
 
-	public override List<BattleGrid> _0024vgC()
+	public override List<BattleGrid> _0024RKC()
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		BattleGrid battleGrid = _0024al()._0024WbC();
-		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024By(_0024El(), battleGrid, _0024SL());
+		BattleGrid battleGrid = _0024al()._0024SFC();
+		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(_0024El(), battleGrid, _0024SL());
 		list.AddRange(listUsePool);
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 		return list;
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
 		m_targets.Clear();
-		foreach (BattleActorBase item in base._0024nFC())
+		foreach (BattleActorBase item in base._0024JkC())
 		{
-			if (!item._0024MbC())
+			if (!item._0024IFC())
 			{
 				m_targets.Add(item);
 			}
@@ -44,11 +44,11 @@ public class ActorBufPassiveGuardAttack(int _1, ConfigDataActorBufInfo _1, int _
 		return ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(m_confInfo.FuncParams.get_Item(4))?.FormType ?? SkillFormType.SkillFormType_None;
 	}
 
-	public override void _0024VgC()
+	public override void _0024sKC()
 	{
 	}
 
-	protected override int _0024wgC()
+	protected override int _0024SKC()
 	{
 		if (_0024fl() != _0024oH)
 		{

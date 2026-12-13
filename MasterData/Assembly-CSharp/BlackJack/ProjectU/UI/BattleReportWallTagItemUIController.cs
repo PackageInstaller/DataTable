@@ -12,6 +12,6 @@ public class BattleReportWallTagItemUIController : UIControllerBase
 
 	public void UpdateTag(string _1)
 	{
-		m_tagNameText.text = ConfigDataUtils._0024kGb(_1);
+		m_tagNameText.text = ConfigDataUtils._0024MGb(_1);
 	}
 }

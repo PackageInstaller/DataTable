@@ -68,7 +68,7 @@ public class FlopGameItemBuffUIController : UIControllerBase
 			Debug.LogError("in UpdateBufItem, desText error !!!");
 			return;
 		}
-		text.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		text.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		image.sprite = AssetUtility.GetSprite(_1.Icon);
 		if (!string.IsNullOrEmpty(_1.IconBg))
 		{

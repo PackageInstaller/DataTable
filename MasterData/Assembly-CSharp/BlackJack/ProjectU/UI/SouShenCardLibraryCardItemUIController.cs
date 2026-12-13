@@ -77,7 +77,7 @@ public class SouShenCardLibraryCardItemUIController : UIControllerBase
 		ENSouShenCardGroupCardType eNCardType = SouShenUIUtility.GetENCardType(configDataSouShenCardInfo.CardType);
 		m_cardCtrl.UpdateItem(m_cardId, _1: false, _1: false, SouShenCardGroupEditUtil.HaveCard(_1, eNCardType), _1: true);
 		int _2 = 0;
-		m_composeObj.SetActiveSafely(GameStaticVar.gamePlayer._0024rzD(m_cardId, out _2));
+		m_composeObj.SetActiveSafely(GameStaticVar.gamePlayer._0024pEe(m_cardId, out _2));
 		m_selectedObj.SetActiveSafely(m_cardId == _1);
 		m_nameText.SetTextSafely(configDataSouShenCardInfo.Name);
 		int cardNum = SouShenCardGroupEditUtil.GetCardNum(_1, eNCardType);

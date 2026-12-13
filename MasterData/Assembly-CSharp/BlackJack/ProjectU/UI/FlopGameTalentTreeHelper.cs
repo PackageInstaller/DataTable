@@ -83,20 +83,20 @@ public static class FlopGameTalentTreeHelper
 		{
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024rWD(iD))
+		if (GameStaticVar.gamePlayer._0024Ice(iD))
 		{
 			return false;
 		}
-		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = GameStaticVar.gamePlayer._0024AYd(iD, out var _);
+		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = GameStaticVar.gamePlayer._0024KdD(iD, out var _);
 		if (configDataTearlessGateFacultyLevelInfo == null)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024cYd(configDataTearlessGateFacultyLevelInfo))
+		if (!GameStaticVar.gamePlayer._0024mdD(configDataTearlessGateFacultyLevelInfo))
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024ucD(configDataTearlessGateFacultyLevelInfo.NeedItems))
+		if (!GameStaticVar.gamePlayer._0024ShD(configDataTearlessGateFacultyLevelInfo.NeedItems))
 		{
 			return false;
 		}
@@ -107,7 +107,7 @@ public static class FlopGameTalentTreeHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameStrKey);
+			return ConfigDataUtils._0024MGb(_1.NameStrKey);
 		}
 		return _1;
 	}
@@ -116,18 +116,18 @@ public static class FlopGameTalentTreeHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DescStrKey);
+			return ConfigDataUtils._0024MGb(_1.DescStrKey);
 		}
 		return string.Empty;
 	}
 
 	public static string GetUnlockTips1(int _1)
 	{
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateTalentTree1), _1);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTalentTree1), _1);
 	}
 
 	public static string GetUnlockTips2(string _1, int _1)
 	{
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateTalentTree2), _1, _1);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTalentTree2), _1, _1);
 	}
 }

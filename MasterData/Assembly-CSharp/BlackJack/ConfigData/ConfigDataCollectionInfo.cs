@@ -111,7 +111,7 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 		}
 	}
 
-	public string ItemDesc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string ItemDesc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string GetPathStrKey
@@ -126,7 +126,7 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 		}
 	}
 
-	public string GetPathText => ConfigDataUtils._0024kGb(GetPathStrKey);
+	public string GetPathText => ConfigDataUtils._0024MGb(GetPathStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCollectionInfo()

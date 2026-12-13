@@ -34,7 +34,7 @@ public class EntrustTipUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 		EntrustInfo entrustInfoById = Singleton<UnchartedManager>.Instance.GetEntrustInfoById(_1);
 		ConfigDataCliqueMission configDataCliqueMission = ConfigDataLoader.Instance.GetConfigDataCliqueMission(_1);
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataCliqueMission.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey);
 		m_targetText.text = entrustInfoById.targetStrList.GetValueSafely(0);
 	}
 

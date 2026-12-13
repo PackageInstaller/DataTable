@@ -297,7 +297,7 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 			list.Add(item.ID);
 		}
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024PdD(m_currCaseId, m_currQuestion.m_config.ID, list, out _2))
+		if (!GameStaticVar.gamePlayer._0024oiD(m_currCaseId, m_currQuestion.m_config.ID, list, out _2))
 		{
 			PlayJudgeResult(_1: false);
 			return;
@@ -444,7 +444,7 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024bDD(m_currCaseInfo.EnergySuccess))
+		if (!GameStaticVar.gamePlayer._0024ZiD(m_currCaseInfo.EnergySuccess))
 		{
 			TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 			BuyEnergyUITask.StartUITask();
@@ -485,16 +485,16 @@ public class BaoQingTianJudgeUITask(string _1) : UITask(typeof(BaoQingTianJudgeU
 
 	private void SaveFailedTime(int _1, int _1)
 	{
-		PlayerPrefs.SetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024PeD()}_{_1}", _1);
+		PlayerPrefs.SetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024ojD()}_{_1}", _1);
 	}
 
 	private int GetFailedTime(int _1)
 	{
-		return PlayerPrefs.GetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024PeD()}_{_1}");
+		return PlayerPrefs.GetInt($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024ojD()}_{_1}");
 	}
 
 	private void DeleteFailedTime(int _1)
 	{
-		PlayerPrefs.DeleteKey($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024PeD()}_{_1}");
+		PlayerPrefs.DeleteKey($"Player:BaoQIngTianJudgeAnswerFailedTimes_Question_{GameStaticVar.gamePlayer._0024ojD()}_{_1}");
 	}
 }

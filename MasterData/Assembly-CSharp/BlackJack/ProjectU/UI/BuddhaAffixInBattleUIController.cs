@@ -114,23 +114,23 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 	{
 		m_isOpenUI = false;
 		m_isShowOurAffix = false;
-		m_currentLevelId = GameStaticVar.gamePlayer._0024Gfd(0);
+		m_currentLevelId = GameStaticVar.gamePlayer._0024IJd(0);
 		if (m_currentLevelId != 0)
 		{
-			m_buddhaLevelInfo = GameStaticVar.gamePlayer._0024qFD(m_currentLevelId);
+			m_buddhaLevelInfo = GameStaticVar.gamePlayer._0024OKD(m_currentLevelId);
 			m_isdefaultSort = true;
 			m_sortedOutAffixs = m_buddhaLevelInfo.CurSelectedOurAffixIds.ToList();
 			m_sortedEnemyAffixs = m_buddhaLevelInfo.CurSelectedEnemyAffixIds.ToList();
 			m_sortedEnemyAffixs.Sort((int num3, int num5) =>
 			{
-				int num2 = BuddhaHelper._0024tmB(m_currentLevelId, num3);
-				int num4 = BuddhaHelper._0024tmB(m_currentLevelId, num5);
+				int num2 = BuddhaHelper._0024snB(m_currentLevelId, num3);
+				int num4 = BuddhaHelper._0024snB(m_currentLevelId, num5);
 				return Mathf.Clamp(num2 - num4, -1, 1);
 			});
 			ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(m_currentLevelId);
 			ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group);
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataBuddhaLevelGroupInfo.NameStrKey);
-			int num = BuddhaHelper._0024SmB(m_currentLevelId, m_sortedEnemyAffixs);
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.NameStrKey);
+			int num = BuddhaHelper._0024RnB(m_currentLevelId, m_sortedEnemyAffixs);
 			m_difficultyText.text = num.ToString();
 			m_listObj.SetActiveSafely(_1: false);
 		}
@@ -211,7 +211,7 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 	{
 		m_isdefaultSort = _1;
 		SwitchAffixTypeAndRefreshUI(m_isShowOurAffix);
-		m_sortBtnText.text = (_1 ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_FuTuChengTipsSortBtnDefault) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_FuTuChengTipsSortBtnDifficulty));
+		m_sortBtnText.text = (_1 ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_FuTuChengTipsSortBtnDefault) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_FuTuChengTipsSortBtnDifficulty));
 	}
 
 	private void OnOpenBtnClick()

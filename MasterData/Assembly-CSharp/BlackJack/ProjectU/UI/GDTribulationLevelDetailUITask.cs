@@ -129,12 +129,12 @@ public class GDTribulationLevelDetailUITask : UITask
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void AnalyzeIntent(UIIntentCustom _1)

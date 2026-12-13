@@ -7,9 +7,9 @@ public class FormationActor
 {
 	public StaticActor m_staticActor;
 
-	public int CharId => m_staticActor._0024QeC();
+	public int CharId => m_staticActor._0024MIC();
 
-	public int Level => m_staticActor._0024fbC();
+	public int Level => m_staticActor._0024bFC();
 
 	public int Compare(FormationActor _1)
 	{

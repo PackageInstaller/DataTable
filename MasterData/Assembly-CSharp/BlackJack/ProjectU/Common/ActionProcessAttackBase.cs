@@ -10,7 +10,7 @@ public abstract class ActionProcessAttackBase(int _1) : ActionProcess(_1)
 
 	public ActorSign? m_changeedSign;
 
-	private List<int> _0024Rw;
+	private List<int> _0024Uw;
 
 	public Grid2D m_centerGridForSeveralAoeSkill = Grid2D.Null;
 
@@ -18,32 +18,32 @@ public abstract class ActionProcessAttackBase(int _1) : ActionProcess(_1)
 
 	public Grid2D m_lookAtTargetGrid = Grid2D.Null;
 
-	public IEnumerable<int> _0024kZA()
+	public IEnumerable<int> _0024LZA()
 	{
-		if (_0024Rw == null || !_0024Rw.Any())
+		if (_0024Uw == null || !_0024Uw.Any())
 		{
 			return EnumerableEmptyRefs.EmptyInts;
 		}
-		return _0024Rw;
+		return _0024Uw;
 	}
 
-	public void _0024KZA(int _1)
+	public void _0024mZA(int _1)
 	{
-		if (_0024Rw == null)
+		if (_0024Uw == null)
 		{
-			_0024Rw = new List<int>();
+			_0024Uw = new List<int>();
 		}
-		if (!_0024Rw.Contains(_1))
+		if (!_0024Uw.Contains(_1))
 		{
-			_0024Rw.Add(_1);
+			_0024Uw.Add(_1);
 		}
 	}
 
-	public void _0024lZA(IEnumerable<int> _1)
+	public void _0024MZA(IEnumerable<int> _1)
 	{
 		foreach (int item in _1)
 		{
-			_0024KZA(item);
+			_0024mZA(item);
 		}
 	}
 

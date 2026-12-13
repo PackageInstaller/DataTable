@@ -53,8 +53,8 @@ public class TalentSkillDescItemBaseUIController : SKillDescItemBase
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
 		if (configDataPassiveSkillInfo != null)
 		{
-			UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey));
-			UpdateSkillDesc(m_skillDesc, ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey));
+			UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
+			UpdateSkillDesc(m_skillDesc, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
 			UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon);
 		}
 		m_talentSkillCdRoot.SetActiveSafely(_1 > 0);

@@ -10,7 +10,7 @@ public struct SpaTimeStateData
 
 	public bool m_isInSpaTimeState;
 
-	public Fix64 _0024bsc()
+	public Fix64 _0024xwc()
 	{
 		return m_leftSpaTimeFrames / m_totalSpaTimeFrames;
 	}

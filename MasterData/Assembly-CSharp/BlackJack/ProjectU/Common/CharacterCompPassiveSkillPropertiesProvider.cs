@@ -11,74 +11,74 @@ public class CharacterCompPassiveSkillPropertiesProvider(ICommonActorCompOwner _
 
 	public Action<int> EventOnPropertiesGroupDirty;
 
-	private readonly Dictionary<int, CharacterPassiveSkillPropertiesProvider> _0024Rn = new Dictionary<int, CharacterPassiveSkillPropertiesProvider>();
+	private readonly Dictionary<int, CharacterPassiveSkillPropertiesProvider> _0024nn = new Dictionary<int, CharacterPassiveSkillPropertiesProvider>();
 
-	public void _0024Yy(IEnumerable<int> _1)
+	public void _0024xy(IEnumerable<int> _1)
 	{
 		foreach (int item in _1)
 		{
 			CharacterPassiveSkillPropertiesProvider characterPassiveSkillPropertiesProvider = new CharacterPassiveSkillPropertiesProvider(item);
-			_0024PV(characterPassiveSkillPropertiesProvider);
-			_0024Rn.Add(item, characterPassiveSkillPropertiesProvider);
+			_0024pV(characterPassiveSkillPropertiesProvider);
+			_0024nn.Add(item, characterPassiveSkillPropertiesProvider);
 		}
+		_0024NV();
 		_0024oV();
-		_0024OV();
 		if (EventOnPropertiesGroupDirty != null)
 		{
-			EventOnPropertiesGroupDirty(_0024pV());
+			EventOnPropertiesGroupDirty(_0024OV());
 		}
 	}
 
-	public void _0024zy(int _1)
+	public void _0024Xy(int _1)
 	{
-		if (!_0024Rn.ContainsKey(_1))
+		if (!_0024nn.ContainsKey(_1))
 		{
 			CharacterPassiveSkillPropertiesProvider characterPassiveSkillPropertiesProvider = new CharacterPassiveSkillPropertiesProvider(_1);
-			_0024PV(characterPassiveSkillPropertiesProvider);
-			_0024Rn.Add(_1, characterPassiveSkillPropertiesProvider);
+			_0024pV(characterPassiveSkillPropertiesProvider);
+			_0024nn.Add(_1, characterPassiveSkillPropertiesProvider);
+			_0024NV();
 			_0024oV();
-			_0024OV();
 			if (EventOnPropertiesGroupDirty != null)
 			{
-				EventOnPropertiesGroupDirty(_0024pV());
+				EventOnPropertiesGroupDirty(_0024OV());
 			}
 		}
 	}
 
-	public void _0024Zy(int _1)
+	public void _0024yy(int _1)
 	{
-		if (_0024Rn.TryGetValue(_1, out var _))
+		if (_0024nn.TryGetValue(_1, out var _))
 		{
-			CharacterPassiveSkillPropertiesProvider characterPassiveSkillPropertiesProvider = _0024Rn.get_Item(_1);
-			_0024qV(characterPassiveSkillPropertiesProvider);
-			_0024Rn.Remove(_1);
+			CharacterPassiveSkillPropertiesProvider characterPassiveSkillPropertiesProvider = _0024nn.get_Item(_1);
+			_0024PV(characterPassiveSkillPropertiesProvider);
+			_0024nn.Remove(_1);
 			if (EventOnPropertiesGroupDirty != null)
 			{
-				EventOnPropertiesGroupDirty(_0024pV());
+				EventOnPropertiesGroupDirty(_0024OV());
 			}
 		}
 	}
 
-	public void _0024aY()
+	public void _0024Yy()
 	{
-		foreach (KeyValuePair<int, CharacterPassiveSkillPropertiesProvider> item in _0024Rn)
+		foreach (KeyValuePair<int, CharacterPassiveSkillPropertiesProvider> item in _0024nn)
 		{
-			CharacterPassiveSkillPropertiesProvider characterPassiveSkillPropertiesProvider = _0024Rn.get_Item(item.Key);
-			_0024qV(characterPassiveSkillPropertiesProvider);
+			CharacterPassiveSkillPropertiesProvider characterPassiveSkillPropertiesProvider = _0024nn.get_Item(item.Key);
+			_0024PV(characterPassiveSkillPropertiesProvider);
 		}
-		_0024Rn.Clear();
+		_0024nn.Clear();
 		if (EventOnPropertiesGroupDirty != null)
 		{
-			EventOnPropertiesGroupDirty(_0024pV());
+			EventOnPropertiesGroupDirty(_0024OV());
 		}
 	}
 
-	public override void _0024LIC(Action<int> _1)
+	public override void _0024inC(Action<int> _1)
 	{
 		EventOnPropertiesGroupDirty = (Action<int>)Delegate.Combine(EventOnPropertiesGroupDirty, _1);
 	}
 
-	public override void _0024mIC(Action<int> _1)
+	public override void _0024InC(Action<int> _1)
 	{
 		EventOnPropertiesGroupDirty = (Action<int>)Delegate.Remove(EventOnPropertiesGroupDirty, _1);
 	}

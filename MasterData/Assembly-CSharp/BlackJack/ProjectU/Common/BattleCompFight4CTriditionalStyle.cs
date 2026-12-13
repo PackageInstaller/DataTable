@@ -7,35 +7,35 @@ public class BattleCompFight4CTriditionalStyle : BattleCompFight4PVE
 	{
 	}
 
-	public override bool _0024QTC(ControllerId _1, GiveUpType _1, out int _1)
+	public override bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
 	{
-		if (_0024BOA())
+		if (_0024eOA())
 		{
 			_1 = 1116;
 			return false;
 		}
-		return base._0024QTC(_1, _1, out _1);
+		return base._0024SyC(_1, _1, out _1);
 	}
 
-	protected bool _0024BOA()
+	protected bool _0024eOA()
 	{
 		if (m_isWaitForViewProcessEnd)
 		{
 			return true;
 		}
-		if (m_compCutscene._0024JTC())
+		if (m_compCutscene._0024myC())
 		{
 			return true;
 		}
-		if (m_compProcessQueue._0024BZc())
+		if (m_compProcessQueue._0024XDC())
 		{
 			return true;
 		}
-		if (m_compSceneActionHandler._0024SwC())
+		if (m_compSceneActionHandler._0024UAd())
 		{
 			return true;
 		}
-		if (m_compEventPipe._0024lTC())
+		if (m_compEventPipe._0024NyC())
 		{
 			return true;
 		}

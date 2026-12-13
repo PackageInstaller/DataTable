@@ -27,18 +27,18 @@ public class BotGameMainSceneTaskItemUIController : UIControllerBase, IPointerCl
 	public void UpdateView(int _1, BotGameSeasonStage _1)
 	{
 		m_taskId = _1;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		bool flag = false;
 		bool value = false;
 		int _2;
 		if (_1 < BotGameSeasonStage.BattleStage)
 		{
-			flag = GameStaticVar.gamePlayer._0024YfD(_1, out _2);
+			flag = GameStaticVar.gamePlayer._0024xkD(_1, out _2);
 			botGameGSEntryInfo?.MissionRewardGet.TryGetValue(_1, out value);
 		}
 		else
 		{
-			flag = GameStaticVar.gamePlayer._0024aFD(_1, out _2);
+			flag = GameStaticVar.gamePlayer._0024YkD(_1, out _2);
 			botGameGSEntryInfo?.BattleMissionRewardGet.TryGetValue(_1, out value);
 		}
 		m_HongDian.SetActiveSafely(flag);

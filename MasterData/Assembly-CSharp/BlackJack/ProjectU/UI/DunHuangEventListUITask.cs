@@ -178,7 +178,7 @@ public class DunHuangEventListUITask(string _1) : UITask(typeof(DunHuangEventLis
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(GameStaticVar.gamePlayer._0024WTD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(GameStaticVar.gamePlayer._0024ozD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -186,7 +186,7 @@ public class DunHuangEventListUITask(string _1) : UITask(typeof(DunHuangEventLis
 			else
 			{
 				Stop();
-				new UnRealSeaBattleReqNetTask(m_activityInfo._0024dCe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(m_activityInfo._0024pIe(), _1).Start();
 			}
 		}
 	}
@@ -216,12 +216,12 @@ public class DunHuangEventListUITask(string _1) : UITask(typeof(DunHuangEventLis
 	private void OnSweepCb()
 	{
 		UpdateView();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 	}
 
 	public void StartSweepNetTask(ConfigDataUnrealSeaLevelInfo _1)
 	{
-		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024dCe()))
+		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024pIe()))
 		{
 			return;
 		}
@@ -230,7 +230,7 @@ public class DunHuangEventListUITask(string _1) : UITask(typeof(DunHuangEventLis
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
-		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024DuD(m_activityInfo._0024dCe(), _1.ID, out var _2))
+		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzD(m_activityInfo._0024pIe(), _1.ID, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			if (_2 == 2005)
@@ -242,15 +242,15 @@ public class DunHuangEventListUITask(string _1) : UITask(typeof(DunHuangEventLis
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		UnRealSeaBattleSweepReqNetTask netTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024dCe(), _1);
+		UnRealSeaBattleSweepReqNetTask netTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024pIe(), _1);
 		netTask.EventOnUnrealSeaDlgRecRewardAck = (int num, int num2, List<BagItem> list) =>
 		{
 			if (num == 0)
 			{
 				collection.CollectFromTaskAfterReceive(netTask);
-				SweepResultUITask.StartTaskUnRealSea(m_activityInfo._0024dCe(), num2, collection, null, delegate
+				SweepResultUITask.StartTaskUnRealSea(m_activityInfo._0024pIe(), num2, collection, null, delegate
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				});
 			}
 			else
@@ -267,7 +267,7 @@ public class DunHuangEventListUITask(string _1) : UITask(typeof(DunHuangEventLis
 		{
 			ShowRewardUITask.StartUITask(_1);
 			UpdateView();
-			Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 		}
 		else
 		{

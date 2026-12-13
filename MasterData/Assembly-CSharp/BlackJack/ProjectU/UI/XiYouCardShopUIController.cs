@@ -123,7 +123,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess(bool _1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		bool flag = xiyouGameInfo != null && xiyouGameInfo.CardShopInfo.OpenedPackInfo != null;
 		if (((xiyouGameInfo != null && xiyouGameInfo.CardShopInfo != null) & flag) && xiyouGameInfo.CardShopInfo.OpenedPackInfo.IsLucky)
 		{
@@ -193,7 +193,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	public void UpdateView(bool _1 = false)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		m_playerInfoCtrl.UpdatePlayerInfo(xiyouGameInfo, _1);
 		if (xiyouGameInfo != null && xiyouGameInfo.CardShopInfo != null)
 		{
@@ -241,7 +241,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private void UpdatePackList(bool _1 = false)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null)
 		{
 			return;
@@ -256,7 +256,7 @@ public class XiYouCardShopUIController : UIControllerBase
 			m_currentSelectedPackId = cardShopInfo.OpenedPackInfo.PackId;
 		}
 		m_curSelectedPackCtrl = null;
-		List<int> list = GameStaticVar.gamePlayer._0024UUD(xiyouGameInfo.GameConfId).ToList();
+		List<int> list = GameStaticVar.gamePlayer._0024mae(xiyouGameInfo.GameConfId).ToList();
 		m_packItemPool.Deactive();
 		foreach (KeyValuePair<int, int> item in cardShopInfo.PackId2Count)
 		{
@@ -359,7 +359,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private IEnumerator PackOpenCoroutine()
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null || xiyouGameInfo.CardShopInfo.OpenedPackInfo == null)
 		{
 			yield break;
@@ -544,7 +544,7 @@ public class XiYouCardShopUIController : UIControllerBase
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024SUD(m_currentSelectedPackId, out var ))
+		if (!GameStaticVar.gamePlayer._0024kae(m_currentSelectedPackId, out var ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			return;
@@ -566,7 +566,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private void OnClickCardItem(int _1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null || xiyouGameInfo.CardShopInfo.OpenedPackInfo == null)
 		{
 			return;
@@ -631,7 +631,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private void SendChooseCardNetReq()
 	{
-		if (!GameStaticVar.gamePlayer._0024tUD(m_chooseCardIndexList, out var ))
+		if (!GameStaticVar.gamePlayer._0024Kae(m_chooseCardIndexList, out var ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			return;
@@ -652,7 +652,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private XiyouOpenedCardPackInfo GetOpenedPackInfo()
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null)
 		{
 			return null;

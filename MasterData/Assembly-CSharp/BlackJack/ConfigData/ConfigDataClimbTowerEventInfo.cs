@@ -222,7 +222,7 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 		}
 	}
 
-	public string WayPointTitle => ConfigDataUtils._0024kGb(WayPointTitleStrKey);
+	public string WayPointTitle => ConfigDataUtils._0024MGb(WayPointTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string WayPointTextStrKey
@@ -237,7 +237,7 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 		}
 	}
 
-	public string WayPointText => ConfigDataUtils._0024kGb(WayPointTextStrKey);
+	public string WayPointText => ConfigDataUtils._0024MGb(WayPointTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerEventInfo()

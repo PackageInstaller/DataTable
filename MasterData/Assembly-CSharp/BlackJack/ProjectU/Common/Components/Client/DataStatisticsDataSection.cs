@@ -9,7 +9,7 @@ public class DataStatisticsDataSection : DataStatisticsDataSectionBase, IClientD
 	public void InitFromPB(object _1)
 	{
 		DataStatisticsDataSectionNtf dataStatisticsDataSectionNtf = _1 as DataStatisticsDataSectionNtf;
-		_0024jcb((ushort)dataStatisticsDataSectionNtf.Version, (ushort)dataStatisticsDataSectionNtf.Version);
+		_0024Kcb((ushort)dataStatisticsDataSectionNtf.Version, (ushort)dataStatisticsDataSectionNtf.Version);
 		ClearInitedData();
 		foreach (ProStatisticalData data in dataStatisticsDataSectionNtf.Datas)
 		{

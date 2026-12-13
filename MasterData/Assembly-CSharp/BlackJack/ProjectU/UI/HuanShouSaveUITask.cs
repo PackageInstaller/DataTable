@@ -87,7 +87,7 @@ public class HuanShouSaveUITask(string _1) : UITask(typeof(HuanShouSaveUITask).N
 			m_mainCtrl.EventOnClick += MainCtrlOnEventOnClick;
 			m_mainCtrl.EventOnReplace += MainCtrlOnEventOnRepalce;
 		}
-		Singleton<EventManager>.Instance._0024nNb<SBSectHuanShouPrefabInstance>(EventID.HuanShou_SaveChoose, OnChooseCbEnd);
+		Singleton<EventManager>.Instance._0024QNb<SBSectHuanShouPrefabInstance>(EventID.HuanShou_SaveChoose, OnChooseCbEnd);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -97,7 +97,7 @@ public class HuanShouSaveUITask(string _1) : UITask(typeof(HuanShouSaveUITask).N
 			m_mainCtrl.EventOnClick -= MainCtrlOnEventOnClick;
 			m_mainCtrl.EventOnReplace -= MainCtrlOnEventOnRepalce;
 		}
-		Singleton<EventManager>.Instance._0024PNb<SBSectHuanShouPrefabInstance>(EventID.HuanShou_SaveChoose, OnChooseCbEnd);
+		Singleton<EventManager>.Instance._0024tNb<SBSectHuanShouPrefabInstance>(EventID.HuanShou_SaveChoose, OnChooseCbEnd);
 		base.ClearAllContextAndRes();
 	}
 
@@ -114,7 +114,7 @@ public class HuanShouSaveUITask(string _1) : UITask(typeof(HuanShouSaveUITask).N
 
 	private void MainCtrlOnEventOnRepalce(HuanShouSaveItemUIController _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024yXD(_1.Index, out var _) || !SBSectHomeUIUtil.IsInReward())
+		if (!GameStaticVar.gamePlayer._0024wde(_1.Index, out var _) || !SBSectHomeUIUtil.IsInReward())
 		{
 			Debug.LogError("In MainCtrlOnEventOnRepalce, on state is not ");
 			return;
@@ -130,7 +130,7 @@ public class HuanShouSaveUITask(string _1) : UITask(typeof(HuanShouSaveUITask).N
 
 	private void OnChooseCbEnd(SBSectHuanShouPrefabInstance _1)
 	{
-		int num = m_tuplesInfo.FindIndex((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024YEc() == _1._0024YEc());
+		int num = m_tuplesInfo.FindIndex((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024yhc() == _1._0024yhc());
 		if (num >= 0)
 		{
 			m_tuplesInfo.set_Item(num, (SBSectHuanShouPrefabInstance)null);
@@ -149,7 +149,7 @@ public class HuanShouSaveUITask(string _1) : UITask(typeof(HuanShouSaveUITask).N
 		m_snapshotInfos = new List<SBSectHuanShouSnapshotInfo> { null, null, null };
 		for (int i = 0; i < 3; i++)
 		{
-			SBSectHuanShouSnapshotInfo sBSectHuanShouSnapshotInfo = m_playerContext.GamePlayer._0024gXD(i);
+			SBSectHuanShouSnapshotInfo sBSectHuanShouSnapshotInfo = m_playerContext.GamePlayer._0024ede(i);
 			if (sBSectHuanShouSnapshotInfo != null)
 			{
 				m_snapshotInfos.set_Item(i, sBSectHuanShouSnapshotInfo);
@@ -160,7 +160,7 @@ public class HuanShouSaveUITask(string _1) : UITask(typeof(HuanShouSaveUITask).N
 			SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance = m_tuplesInfo.get_Item(j);
 			if (sBSectHuanShouPrefabInstance != null)
 			{
-				m_snapshotInfos.set_Item(j, sBSectHuanShouPrefabInstance._0024ZEc());
+				m_snapshotInfos.set_Item(j, sBSectHuanShouPrefabInstance._0024zhc());
 			}
 		}
 	}
@@ -218,7 +218,7 @@ public class HuanShouSaveUITask(string _1) : UITask(typeof(HuanShouSaveUITask).N
 		{
 			if (m_tuplesInfo.get_Item(i) != null)
 			{
-				KeyValuePair<int, int> item = new KeyValuePair<int, int>(i, m_tuplesInfo.get_Item(i)._0024YEc());
+				KeyValuePair<int, int> item = new KeyValuePair<int, int>(i, m_tuplesInfo.get_Item(i)._0024yhc());
 				list.Add(item);
 			}
 			else

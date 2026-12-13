@@ -96,13 +96,13 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = _1.CardGroupInfo._0024nLb();
+		int num = _1.CardGroupInfo._0024QLb();
 		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(num);
 		m_refinerImage.sprite = UIUtility.GetHeadIconWithSkin((configDataSouShenMonsterRefinerInfo.CharacterId != 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId, _1: false);
 		m_refinerSkillImage.sprite = AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon);
 		m_refinerSkillCost.text = configDataSouShenMonsterRefinerInfo.MonsterRefinerSpellCost.ToString();
 		m_skillTagStetCtrl.SetToUIStateExtra(configDataSouShenMonsterRefinerInfo.SpellEffects.IsNullOrEmpty() ? "Passive" : "Cost");
-		m_cardCountText.text = _1.CardGroupInfo._0024fLb().ToString();
+		m_cardCountText.text = _1.CardGroupInfo._0024ILb().ToString();
 		m_hpText.text = $"{_1.MosterRefinerCurHp}/{_1.MosterRefinerHpMax}";
 		m_hpImage.fillAmount = Mathf.Clamp01(1f * (float)_1.MosterRefinerCurHp / (float)_1.MosterRefinerHpMax);
 		m_relicItemPool.Deactive();
@@ -164,7 +164,7 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 				SplineEffectPlayer splineEffectPlayer = m_cardSplinePlayerList.get_Item(item + (_1 ? 3 : 0));
 				if (splineEffectPlayer != null)
 				{
-					splineEffectPlayer._0024LPb(() =>
+					splineEffectPlayer._0024pPb(() =>
 					{
 						CardDisappearSplineEndFx(waitEndAction);
 					});
@@ -247,17 +247,17 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 	private void OnCardGroupClick()
 	{
 		Debug.Log("XiYouRoguePlayerInfoUIController.OnRefinerSkillButtonClick");
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer?._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer?._0024lae();
 		XiYouRogueGroupInfoUITask.StartUITask(null, xiyouGameInfo);
 	}
 
 	private void OnRefinerSkillButtonClick()
 	{
 		Debug.Log("XiYouRoguePlayerInfoUIController.OnRefinerSkillButtonClick");
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo != null)
 		{
-			SouShenCardSpellTipUITask.StartRefinerUITask(xiyouGameInfo.CardGroupInfo._0024nLb(), _1: false);
+			SouShenCardSpellTipUITask.StartRefinerUITask(xiyouGameInfo.CardGroupInfo._0024QLb(), _1: false);
 		}
 	}
 }

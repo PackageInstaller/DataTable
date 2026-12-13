@@ -90,7 +90,7 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 	{
 		m_gridInfo = _1;
 		m_eventConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(m_gridInfo.EventId);
-		m_battleEventInfo = _1._0024aMb();
+		m_battleEventInfo = _1._0024DMb();
 		if (m_battleEventInfo == null)
 		{
 			Debug.LogError("in FlopGameEnterLevelUIController, get conf error !!! " + m_gridInfo.EventId);
@@ -153,14 +153,14 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_titleText.text = ConfigDataUtils._0024kGb(m_battleEventInfo.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(m_battleEventInfo.NameStrKey);
 		m_liftNumText.text = $"{m_gridInfo.Hp}/{m_gridInfo.MaxHp}";
-		m_attributeText.text = ConfigDataUtils._0024kGb(m_battleEventInfo.DescStrKey);
+		m_attributeText.text = ConfigDataUtils._0024MGb(m_battleEventInfo.DescStrKey);
 		m_expProgressBar.fillAmount = (float)m_gridInfo.Hp / (float)m_gridInfo.MaxHp;
 		m_costNum.text = FlopGameUtils.GetFatigueCost().ToString();
 		m_attackButtonCtrl.SetToUIStateExtra("normal");
-		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024RWD(m_gridInfo.Pos);
-		if (tearlessGateMonster != null && tearlessGateMonster._0024GKc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattle))
+		TearlessGateMonster tearlessGateMonster = GameStaticVar.gamePlayer._0024jce(m_gridInfo.Pos);
+		if (tearlessGateMonster != null && tearlessGateMonster._0024gnc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattle))
 		{
 			m_attackButtonCtrl.SetToUIStateExtra("Gray");
 		}
@@ -178,7 +178,7 @@ public sealed class FlopGameEnterLevelUIController : UIControllerBase
 
 	private void ShowArtifact()
 	{
-		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024LcD<BagItem>(ItemType.ItemType_TearlessGateSecret);
+		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret);
 		List<BagItem> list = new List<BagItem>();
 		foreach (BagItem item in enumerable)
 		{

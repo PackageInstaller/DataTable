@@ -354,14 +354,14 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 
 	private void AddLogicEventListener()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.MoziRoad_LevelComplete, OnStoryLevelComplete);
-		Singleton<EventManager>.Instance._0024MNb(EventID.MoziRoad_RefreshRedPoint, OnRefreshRedPoint);
+		Singleton<EventManager>.Instance._0024qNb(EventID.MoziRoad_LevelComplete, OnStoryLevelComplete);
+		Singleton<EventManager>.Instance._0024qNb(EventID.MoziRoad_RefreshRedPoint, OnRefreshRedPoint);
 	}
 
 	private void RemoveLogicEventListener()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.MoziRoad_LevelComplete, OnStoryLevelComplete);
-		Singleton<EventManager>.Instance._0024pNb(EventID.MoziRoad_RefreshRedPoint, OnRefreshRedPoint);
+		Singleton<EventManager>.Instance._0024SNb(EventID.MoziRoad_LevelComplete, OnStoryLevelComplete);
+		Singleton<EventManager>.Instance._0024SNb(EventID.MoziRoad_RefreshRedPoint, OnRefreshRedPoint);
 	}
 
 	private void AddUIEventListener()
@@ -514,7 +514,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 	private void OnRankBtnClick(UIControllerBase _1)
 	{
 		Debug.Log("MoziRoadUITask.OnRankBtnClick");
-		if (OperateActivityUIUtil.GetActivityInfo(s_moziActivityId)._0024ECe().IsResident)
+		if (OperateActivityUIUtil.GetActivityInfo(s_moziActivityId)._0024QIe().IsResident)
 		{
 			return;
 		}
@@ -576,7 +576,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 				PlayUIProcess(m_levelInfoCtrl.GetUIProcess(_1: true));
 				m_levelInfoCtrl.Refresh(_1);
 			}
-			else if (!_1.isCompleted && !m_playerContext.GamePlayer._0024bDD(_1.levelConfig.FirstEnergySuccess))
+			else if (!_1.isCompleted && !m_playerContext.GamePlayer._0024ZiD(_1.levelConfig.FirstEnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -672,7 +672,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 	{
 		if (_1 != null && _1.levelConfig != null && MoziRoadUtils.IsActivityOngoing(s_moziActivityId) && _1.isUnlock)
 		{
-			if (!_1.isCompleted && !m_playerContext.GamePlayer._0024bDD(_1.levelConfig.FirstEnergySuccess))
+			if (!_1.isCompleted && !m_playerContext.GamePlayer._0024ZiD(_1.levelConfig.FirstEnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -691,7 +691,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		{
 			if (_1 > 0)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziSkillUnlockInfo), ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(s_moziContentId).CoreTitleStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziSkillUnlockInfo), ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(s_moziContentId).CoreTitleStrKey)));
 			}
 			return;
 		}
@@ -808,12 +808,12 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		}
 		if (MoziRoadUtils.IsNeedTicket(s_moziContentId) && MoziRoadUtils.GetUsedTicket(s_moziContentId) >= MoziRoadUtils.GetMaxTicket(s_moziContentId))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziChallengeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziChallengeLimit));
 			return;
 		}
 		if (selectCore <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziNoCore), ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(s_moziContentId).CoreTitleStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziNoCore), ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(s_moziContentId).CoreTitleStrKey)));
 			return;
 		}
 		m_bossInfoId = MoziRoadSkillTree.ResolveMapid(s_moziContentId, selectCore, m_selectSkills, m_optionalSkills);
@@ -821,7 +821,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		if (bossInfoConfig != null)
 		{
 			Debug.Log("可进入：" + m_bossInfoId);
-			if (!m_playerContext.GamePlayer._0024bDD(bossInfoConfig.EnergySuccess))
+			if (!m_playerContext.GamePlayer._0024ZiD(bossInfoConfig.EnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -844,7 +844,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziNoSkillEnum));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziNoSkillEnum));
 		}
 	}
 
@@ -908,7 +908,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 
 	private void UpdateDatas()
 	{
-		int num = m_playerContext.GamePlayer._0024MuD(s_moziContentId);
+		int num = m_playerContext.GamePlayer._0024eZD(s_moziContentId);
 		int num2 = Mathf.Max(ConfigDataLoader.Instance.GetConfigDataMoziBattleSectionInfo(num)?.Next ?? MoziRoadUtils.GetFirstLevelId(s_moziContentId), num);
 		if (m_levelDatas.Count <= 0)
 		{
@@ -936,7 +936,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		}
 		m_unlockedSkills.Clear();
 		m_optionalCores.Clear();
-		List<MoziBossUnitUnlockInfo> list = m_playerContext.GamePlayer._0024NuD(s_moziContentId);
+		List<MoziBossUnitUnlockInfo> list = m_playerContext.GamePlayer._0024fZD(s_moziContentId);
 		if (list != null)
 		{
 			for (int j = 0; j < list.Count; j++)
@@ -1014,7 +1014,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 
 	private void CheckAndShowGotUnit()
 	{
-		int num = m_playerContext.GamePlayer._0024MuD(s_moziContentId);
+		int num = m_playerContext.GamePlayer._0024eZD(s_moziContentId);
 		if (num <= 0)
 		{
 			return;
@@ -1075,12 +1075,12 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 
 	private string GetSlotIDSaveKey()
 	{
-		return string.Format(MoziRoadUtils.s_playerPrefsMoziRoadSlotIDArr, m_playerContext.GamePlayer._0024PeD(), s_moziContentId);
+		return string.Format(MoziRoadUtils.s_playerPrefsMoziRoadSlotIDArr, m_playerContext.GamePlayer._0024ojD(), s_moziContentId);
 	}
 
 	private string GetPassLevelSaveKey()
 	{
-		return string.Format(MoziRoadUtils.s_playerPrefsMoziRoadPassLevel, m_playerContext.GamePlayer._0024PeD(), s_moziContentId);
+		return string.Format(MoziRoadUtils.s_playerPrefsMoziRoadPassLevel, m_playerContext.GamePlayer._0024ojD(), s_moziContentId);
 	}
 
 	private string GetTimeUnlockTip(DateTime _1)
@@ -1088,13 +1088,13 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		TimeSpan timeSpan = _1 - m_playerContext.GetCurrServerTime();
 		if (timeSpan.Days > 0)
 		{
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTimeInfo1), timeSpan.Days, timeSpan.Hours);
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo1), timeSpan.Days, timeSpan.Hours);
 		}
 		if (timeSpan.Hours > 0)
 		{
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTimeInfo2), timeSpan.Hours, timeSpan.Minutes);
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo2), timeSpan.Hours, timeSpan.Minutes);
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTimeInfo3), Mathf.Max(1, timeSpan.Minutes));
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo3), Mathf.Max(1, timeSpan.Minutes));
 	}
 
 	private string GetLevelUnlockTip(int _1)
@@ -1108,7 +1108,7 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		{
 			if (m_levelDatas.get_Item(i).levelConfig.Next == _1)
 			{
-				return string.Format(ConfigDataUtils._0024kGb(configDataMoziContent.MoziBattleSectionUnlockDescStrKey), ConfigDataUtils._0024kGb(m_levelDatas.get_Item(i).levelConfig.NameStrKey));
+				return string.Format(ConfigDataUtils._0024MGb(configDataMoziContent.MoziBattleSectionUnlockDescStrKey), ConfigDataUtils._0024MGb(m_levelDatas.get_Item(i).levelConfig.NameStrKey));
 			}
 		}
 		return string.Empty;
@@ -1124,8 +1124,8 @@ public class MoziRoadUITask(string _1) : UITask(_1)
 		ConfigDataMoziBattleSectionInfo configDataMoziBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataMoziBattleSectionInfo(configDataMoziContent.BossUnlock);
 		if (configDataMoziBattleSectionInfo == null)
 		{
-			return string.Format(ConfigDataUtils._0024kGb(configDataMoziContent.MoziBossUnlockDescStrKey), configDataMoziContent.BossUnlock);
+			return string.Format(ConfigDataUtils._0024MGb(configDataMoziContent.MoziBossUnlockDescStrKey), configDataMoziContent.BossUnlock);
 		}
-		return string.Format(ConfigDataUtils._0024kGb(configDataMoziContent.MoziBossUnlockDescStrKey), ConfigDataUtils._0024kGb(configDataMoziBattleSectionInfo.NameStrKey));
+		return string.Format(ConfigDataUtils._0024MGb(configDataMoziContent.MoziBossUnlockDescStrKey), ConfigDataUtils._0024MGb(configDataMoziBattleSectionInfo.NameStrKey));
 	}
 }

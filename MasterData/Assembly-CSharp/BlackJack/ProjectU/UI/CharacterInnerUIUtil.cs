@@ -74,11 +74,11 @@ public static class CharacterInnerUIUtil
 			if (s_typeStrs == null)
 			{
 				s_typeStrs = new string[5];
-				s_typeStrs[0] = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerTypeShen);
-				s_typeStrs[1] = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerTypeMo);
-				s_typeStrs[2] = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerTypeXun);
-				s_typeStrs[3] = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerTypeLie);
-				s_typeStrs[4] = ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerTypeHun);
+				s_typeStrs[0] = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerTypeShen);
+				s_typeStrs[1] = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerTypeMo);
+				s_typeStrs[2] = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerTypeXun);
+				s_typeStrs[3] = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerTypeLie);
+				s_typeStrs[4] = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerTypeHun);
 			}
 			return s_typeStrs;
 		}
@@ -145,7 +145,7 @@ public static class CharacterInnerUIUtil
 		{
 			return configDataInnerPowerInfo.Branch2Units.get_Item(_1).Count;
 		}
-		int curLevel = staticActor._0024Shd(_1);
+		int curLevel = staticActor._0024vLd(_1);
 		return configDataInnerPowerInfo.Branch2Units.get_Item(_1).FindIndex((ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo) => configDataInnerPowerUnitInfo.NeedCharLevel == curLevel) + 1;
 	}
 
@@ -230,7 +230,7 @@ public static class CharacterInnerUIUtil
 		{
 			return null;
 		}
-		int num = staticActor._0024Shd(_1);
+		int num = staticActor._0024vLd(_1);
 		List<ConfigDataInnerPowerUnitInfo> list = configDataInnerPowerInfo.Branch2Units.get_Item(_1);
 		for (int i = 0; i < list.Count; i++)
 		{
@@ -307,11 +307,11 @@ public static class CharacterInnerUIUtil
 		{
 			return false;
 		}
-		int num = staticActor._0024Shd(_1);
+		int num = staticActor._0024vLd(_1);
 		int _2 = 0;
 		if (num < configDataInnerPowerInfo.Branch2Units.get_Item(_1).get_Item(0).NeedCharLevel)
 		{
-			return !staticActor._0024uhd(_1, out _2);
+			return !staticActor._0024WLd(_1, out _2);
 		}
 		return false;
 	}
@@ -400,7 +400,7 @@ public static class CharacterInnerUIUtil
 		{
 			return false;
 		}
-		if ((innerSkill.Main > 0 && staticActor._0024Shd(InnerPowerBranch.InnerPowerBranch_Main) < innerSkill.Main) || (innerSkill.S1 > 0 && staticActor._0024Shd(InnerPowerBranch.InnerPowerBranch_Support1) < innerSkill.S1) || (innerSkill.S2 > 0 && staticActor._0024Shd(InnerPowerBranch.InnerPowerBranch_Support2) < innerSkill.S2))
+		if ((innerSkill.Main > 0 && staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Main) < innerSkill.Main) || (innerSkill.S1 > 0 && staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Support1) < innerSkill.S1) || (innerSkill.S2 > 0 && staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Support2) < innerSkill.S2))
 		{
 			return false;
 		}
@@ -501,8 +501,8 @@ public static class CharacterInnerUIUtil
 		bool flag2 = true;
 		foreach (InnerDSkillInfo item in innerDSkillInfos)
 		{
-			flag = staticActor == null || item.InnerInfo == null || staticActor._0024Shd(item.InnerBranch) >= item.InnerInfo.NeedCharLevel;
-			flag2 = staticActor == null || (staticActor._0024uhd(item.InnerBranch, out var _) && IsNextInnerUnit(_1, item.InnerBranch, item.InnerInfo));
+			flag = staticActor == null || item.InnerInfo == null || staticActor._0024vLd(item.InnerBranch) >= item.InnerInfo.NeedCharLevel;
+			flag2 = staticActor == null || (staticActor._0024WLd(item.InnerBranch, out var _) && IsNextInnerUnit(_1, item.InnerBranch, item.InnerInfo));
 			flag2 = flag | flag2;
 			_1 &= flag;
 			_1 &= flag2;
@@ -516,7 +516,7 @@ public static class CharacterInnerUIUtil
 		{
 			return false;
 		}
-		return staticActor._0024whd() < _1.CostPointCount;
+		return staticActor._0024YLd() < _1.CostPointCount;
 	}
 
 	public static string InnerLevel2Str(int _1, ConfigDataInnerPowerUnitInfo _1)
@@ -528,10 +528,10 @@ public static class CharacterInnerUIUtil
 	public static void UpdateBuffTool(int _1, Text _1, Text _1)
 	{
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
-		string text = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey) : string.Empty);
-		text = (string.IsNullOrEmpty(text) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNoConfig) : text);
-		string text2 = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey) : string.Empty);
-		text2 = (string.IsNullOrEmpty(text2) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNoConfig) : text2);
+		string text = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey) : string.Empty);
+		text = (string.IsNullOrEmpty(text) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNoConfig) : text);
+		string text2 = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey) : string.Empty);
+		text2 = (string.IsNullOrEmpty(text2) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNoConfig) : text2);
 		if (null != _1)
 		{
 			_1.text = text;
@@ -545,10 +545,10 @@ public static class CharacterInnerUIUtil
 	public static void UpdateBattleAssitTool(int _1, Text _1, Text _1)
 	{
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
-		string text = ((configDataBattleAssistInfo != null) ? ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey) : string.Empty);
-		text = (string.IsNullOrEmpty(text) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNoConfig) : text);
-		string text2 = ((configDataBattleAssistInfo != null) ? ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey) : string.Empty);
-		text2 = (string.IsNullOrEmpty(text2) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNoConfig) : text2);
+		string text = ((configDataBattleAssistInfo != null) ? ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey) : string.Empty);
+		text = (string.IsNullOrEmpty(text) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNoConfig) : text);
+		string text2 = ((configDataBattleAssistInfo != null) ? ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey) : string.Empty);
+		text2 = (string.IsNullOrEmpty(text2) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNoConfig) : text2);
 		if (null != _1)
 		{
 			_1.text = text;
@@ -636,7 +636,7 @@ public static class CharacterInnerUIUtil
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterInnerPowerOneClickUpgrade, out var _))
+		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterInnerPowerOneClickUpgrade, out var _))
 		{
 			return false;
 		}
@@ -647,7 +647,7 @@ public static class CharacterInnerUIUtil
 			return false;
 		}
 		InnerPowerBranch innerPowerBranch = GetInnerPowerBranch(_1, _1);
-		if (_1.NeedCharLevel > staticActor._0024fbC())
+		if (_1.NeedCharLevel > staticActor._0024bFC())
 		{
 			return false;
 		}
@@ -676,7 +676,7 @@ public static class CharacterInnerUIUtil
 
 	public static bool HaveLearnedArcaneSkillIdByActor(IStaticActor _1, int _1)
 	{
-		CharacterInnerForceInfo characterInnerForceInfo = _1?._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = _1?._0024Amd();
 		if (_1 == null || characterInnerForceInfo == null)
 		{
 			return true;
@@ -694,7 +694,7 @@ public static class CharacterInnerUIUtil
 
 	public static InnerForceRefinedUnitInfo GetInnerForceUnitInfoBySlotId(int _1, int _1)
 	{
-		InnerForceRefinedInfo innerForceRefinedInfo = InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024Yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024bmd();
 		if (innerForceRefinedInfo == null)
 		{
 			return null;
@@ -717,7 +717,7 @@ public static class CharacterInnerUIUtil
 	{
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ((configDataInnerForceCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId) : null);
-		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024Amd();
 		if (configDataInnerForceRefinedTemplateInfo == null || characterInnerForceInfo == null)
 		{
 			return true;

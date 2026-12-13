@@ -26,7 +26,7 @@ internal class OPATCharacterSkinReClaimUIController : OPATPanelBaseUIController
 		ItemType _3 = ItemType.ItemType_Item;
 		if (GetItemId(ref _2, ref _3))
 		{
-			bool flag = GameStaticVar.gamePlayer._0024ivD(_1._0024DCe(), out var _);
+			bool flag = GameStaticVar.gamePlayer._0024Zae(_1._0024PIe(), out var _);
 			m_autoBindCtrl.m_goBtn.SetActiveSafely(flag);
 			m_autoBindCtrl.m_goBtnState.SetToUIStateExtra(flag ? "Normal" : "Gray");
 			m_autoBindCtrl.m_timeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(_1));
@@ -53,7 +53,7 @@ internal class OPATCharacterSkinReClaimUIController : OPATPanelBaseUIController
 		}
 		else if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
 		}
 	}
 
@@ -88,11 +88,11 @@ internal class OPATCharacterSkinReClaimUIController : OPATPanelBaseUIController
 
 	private bool GetItemId(ref int _1, ref ItemType _1)
 	{
-		if (ActivityInfo == null || ActivityInfo._0024ECe() == null)
+		if (ActivityInfo == null || ActivityInfo._0024QIe() == null)
 		{
 			return false;
 		}
-		_1 = ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		_1 = ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		if (configDataItemInfo == null)
 		{

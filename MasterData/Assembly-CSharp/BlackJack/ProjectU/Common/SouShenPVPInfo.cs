@@ -7,25 +7,25 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenPVPInfo
 {
 	[CompilerGenerated]
-	private int _0024GRA;
+	private int _0024rsA;
 
 	[CompilerGenerated]
-	private DateTime _0024hRA;
+	private DateTime _0024RsA;
 
 	[CompilerGenerated]
-	private List<SouShenPVPBattleReportInfo> _0024HRA;
+	private List<SouShenPVPBattleReportInfo> _0024ssA;
 
 	public int WeekFirstWinState
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GRA;
+			return _0024rsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GRA = value;
+			_0024rsA = value;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class SouShenPVPInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hRA;
+			return _0024RsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hRA = value;
+			_0024RsA = value;
 		}
 	}
 
@@ -48,12 +48,12 @@ public class SouShenPVPInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HRA;
+			return _0024ssA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HRA = value;
+			_0024ssA = value;
 		}
 	}
 

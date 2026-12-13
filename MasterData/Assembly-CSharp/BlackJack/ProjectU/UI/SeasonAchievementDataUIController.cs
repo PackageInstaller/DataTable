@@ -65,7 +65,7 @@ public class SeasonAchievementDataUIController : UIControllerBase
 	[AutoBind("./FrameAndHeadPanel/ChangeButton", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_saveBtnState;
 
-	public List<int> InitUnlockAchIds => GameStaticVar.gamePlayer._0024rsD()?.AchieveTagIds ?? new List<int>();
+	public List<int> InitUnlockAchIds => GameStaticVar.gamePlayer._0024IXD()?.AchieveTagIds ?? new List<int>();
 
 	public List<int> CurrentSelectedTagIds => (from seasonDataAchievementTagGroupUIController in m_tagGroupCtrls
 		where seasonDataAchievementTagGroupUIController.TagId >= 0
@@ -140,7 +140,7 @@ public class SeasonAchievementDataUIController : UIControllerBase
 	private void UpdateTabContent()
 	{
 		m_tabContentState.SetToUIStateExtra(m_isSettingMode ? "Common" : "List");
-		PeakArenaAchieveInfo peakArenaAchieveInfo = GameStaticVar.gamePlayer._0024rsD();
+		PeakArenaAchieveInfo peakArenaAchieveInfo = GameStaticVar.gamePlayer._0024IXD();
 		m_tagPool.Deactive();
 		m_progressPool.Deactive();
 		if (m_isSettingMode)
@@ -172,7 +172,7 @@ public class SeasonAchievementDataUIController : UIControllerBase
 			m_saveBtn.SetActiveSafely(_1: false);
 			m_defaultToggleBtnState.SetToUIStateExtra("Select");
 			m_settingToggleBtnState.SetToUIStateExtra("Unselect");
-			foreach (ConfigDataPeakArenaAchieveInfo item2 in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaAchieveInfo().Values.OrderBy((ConfigDataPeakArenaAchieveInfo configDataPeakArenaAchieveInfo) => GameStaticVar.gamePlayer._0024asD(configDataPeakArenaAchieveInfo.RelatedMissionId)).ToList())
+			foreach (ConfigDataPeakArenaAchieveInfo item2 in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaAchieveInfo().Values.OrderBy((ConfigDataPeakArenaAchieveInfo configDataPeakArenaAchieveInfo) => GameStaticVar.gamePlayer._0024RxD(configDataPeakArenaAchieveInfo.RelatedMissionId)).ToList())
 			{
 				m_progressPool.Allocate().UpdateInfo(item2);
 			}

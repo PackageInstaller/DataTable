@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SimulationGameDataContainer : SimulationGameDataContainerBase, ISimulationGameDataContainer, ISimulationGameDataContainerBase
 {
-	private SimulationGameDataSection _0024Leb;
+	private SimulationGameDataSection _0024Jgb;
 
-	public override void _0024faD(SimulationGameDataSectionBase _1)
+	public override void _0024CfD(SimulationGameDataSectionBase _1)
 	{
-		base._0024faD(_1);
-		_0024Leb = _1 as SimulationGameDataSection;
+		base._0024CfD(_1);
+		_0024Jgb = _1 as SimulationGameDataSection;
 	}
 }

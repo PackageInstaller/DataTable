@@ -271,7 +271,7 @@ public sealed class ConfigDataWayPointEventLogicFuncInfo : IMessage<ConfigDataWa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWayPointEventLogicFuncInfo()

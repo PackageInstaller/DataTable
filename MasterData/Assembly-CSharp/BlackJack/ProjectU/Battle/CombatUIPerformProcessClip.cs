@@ -22,6 +22,6 @@ public class CombatUIPerformProcessClip : ProcessClip
 
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcess, End);
+		Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcess, End);
 	}
 }

@@ -10,10 +10,10 @@ public sealed class SelectWishJewelryDataSection : SelectWishJewelryDataSectionB
 	{
 		ClearInitedData();
 		SelectWishJewelryDataSectionNtf selectWishJewelryDataSectionNtf = _1 as SelectWishJewelryDataSectionNtf;
-		_0024jcb((ushort)selectWishJewelryDataSectionNtf.Version, (ushort)selectWishJewelryDataSectionNtf.Version);
+		_0024Kcb((ushort)selectWishJewelryDataSectionNtf.Version, (ushort)selectWishJewelryDataSectionNtf.Version);
 		foreach (ProWishJewelryPoolInfo poolInfo in selectWishJewelryDataSectionNtf.PoolInfos)
 		{
-			WishJewelryPoolInfo wishJewelryPoolInfo = PBTransformer._0024IDB(poolInfo);
+			WishJewelryPoolInfo wishJewelryPoolInfo = PBTransformer._0024wDB(poolInfo);
 			if (wishJewelryPoolInfo != null)
 			{
 				PoolInfos.set_Item(wishJewelryPoolInfo.Id, wishJewelryPoolInfo);

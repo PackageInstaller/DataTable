@@ -15,9 +15,9 @@ public class ChasmDataSection : ChasmDataSectionBase, IClientDataSection, IDataS
 		ClearInitedData();
 		foreach (KeyValuePair<int, ProSelfChasmInfo> chasmInfo in chasmDataSectionNtf.ChasmInfos)
 		{
-			SelfChasmInfo value = PBTransformer._0024Byb(chasmInfo.Value);
+			SelfChasmInfo value = PBTransformer._0024hyb(chasmInfo.Value);
 			m_chasm.Add(chasmInfo.Key, value);
 		}
-		_0024jcb((ushort)chasmDataSectionNtf.Version, (ushort)chasmDataSectionNtf.Version);
+		_0024Kcb((ushort)chasmDataSectionNtf.Version, (ushort)chasmDataSectionNtf.Version);
 	}
 }

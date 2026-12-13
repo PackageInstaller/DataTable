@@ -200,7 +200,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string PartName => ConfigDataUtils._0024kGb(PartNameStrKey);
+	public string PartName => ConfigDataUtils._0024MGb(PartNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PoemTextStrKey
@@ -215,7 +215,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string PoemText => ConfigDataUtils._0024kGb(PoemTextStrKey);
+	public string PoemText => ConfigDataUtils._0024MGb(PoemTextStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameAtSecondStrKey
@@ -230,7 +230,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string NameAtSecond => ConfigDataUtils._0024kGb(NameAtSecondStrKey);
+	public string NameAtSecond => ConfigDataUtils._0024MGb(NameAtSecondStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiCricketPartInfo()

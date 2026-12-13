@@ -186,12 +186,12 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 
 	private void RefreshHeroImage()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024QeC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024MIC());
 		if (m_currSelectedActor == null || configDataCharacterInfo == null)
 		{
 			return;
 		}
-		m_heroWrap.SetActor(m_currSelectedActor._0024ReC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
+		m_heroWrap.SetActor(m_currSelectedActor._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
 		if (m_heroNameObj != null)
 		{
@@ -208,16 +208,16 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 				m_heroNameObj = GameObjectInstanteUtil.Instantiate(asset, m_heroNameDummy);
 			}
 		}
-		m_heroNameTxt.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.GetCharacterShowInfo().NamePingYingStrKey);
-		UIUtility.SetRareImg(m_heroQualityImg, m_currSelectedActor._0024IbC(), m_currSelectedActor._0024QeC());
-		UIUtility.SetGameObjectChildrenActive(m_heroStarRoot, m_currSelectedActor._0024FbC());
+		m_heroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.GetCharacterShowInfo().NamePingYingStrKey);
+		UIUtility.SetRareImg(m_heroQualityImg, m_currSelectedActor._0024EFC(), m_currSelectedActor._0024MIC());
+		UIUtility.SetGameObjectChildrenActive(m_heroStarRoot, m_currSelectedActor._0024BFC());
 	}
 
 	private void RefreshPower(bool _1 = false)
 	{
 		if (m_currSelectedActor != null)
 		{
-			int num = m_currSelectedActor._0024GfC();
+			int num = m_currSelectedActor._0024dJC();
 			if (_1 && m_lastHeroPower != num)
 			{
 				m_heroPowerTxt.PlayNumberChgByTimes(m_lastHeroPower, num);
@@ -232,22 +232,22 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 
 	private void RefreshProfession()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024QeC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024MIC());
 		if (m_currSelectedActor != null && configDataCharacterInfo != null)
 		{
-			m_levelValueText.text = m_currSelectedActor._0024fbC().ToString();
+			m_levelValueText.text = m_currSelectedActor._0024bFC().ToString();
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 			if (configDataCareerInfo != null)
 			{
-				m_jobText.text = ConfigDataUtils._0024kGb(configDataCareerInfo.NameStrKey);
+				m_jobText.text = ConfigDataUtils._0024MGb(configDataCareerInfo.NameStrKey);
 			}
 			ActorSignCareerCtrl.SetInfo(m_currSelectedActor, m_properyDummy);
-			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_currSelectedActor._0024qHd();
+			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_currSelectedActor._0024Smd();
 			if (configDataSkillRangeInfo != null)
 			{
-				m_attackTypeText.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-				m_rangeValueText.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-				m_moveValueText.text = ((int)(long)m_currSelectedActor._0024AbC() / 1000).ToString();
+				m_attackTypeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+				m_rangeValueText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+				m_moveValueText.text = ((int)(long)m_currSelectedActor._0024WfC() / 1000).ToString();
 			}
 		}
 	}
@@ -290,7 +290,7 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 	{
 		if (m_currSelectedActor != null)
 		{
-			int num = m_currSelectedActor._0024ckC();
+			int num = m_currSelectedActor._0024YoC();
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
 			if (configDataPassiveSkillInfo != null)
 			{
@@ -303,8 +303,8 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 	{
 		if (m_currSelectedActor != null)
 		{
-			m_weaponLevelText.text = m_currSelectedActor._0024vDC().ToString();
-			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_currSelectedActor._0024WDC();
+			m_weaponLevelText.text = m_currSelectedActor._0024QiC().ToString();
+			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_currSelectedActor._0024siC();
 			if (configDataWeaponGradeInfo != null)
 			{
 				m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
@@ -326,7 +326,7 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 		{
 			return;
 		}
-		IEnumerable<CharacterEquipInfo> enumerable = m_currSelectedActor._0024Bhd();
+		IEnumerable<CharacterEquipInfo> enumerable = m_currSelectedActor._0024eLd();
 		if (enumerable == null)
 		{
 			Debug.LogError("PeakArenaHeroDetailsUIController, equiptInfos is null ! ");

@@ -95,8 +95,8 @@ public class GDTribulationBossChallengeMissionItemUIController : UIControllerBas
 	public void UpdateItem(ILBGamePlayerProcessingMissionBase _1)
 	{
 		m_mission = _1;
-		m_missionConfigId = m_mission._0024GBe();
-		m_missionInfo = m_mission._0024FBe();
+		m_missionConfigId = m_mission._0024SHe();
+		m_missionInfo = m_mission._0024RHe();
 		UpdateInfo();
 	}
 
@@ -110,13 +110,13 @@ public class GDTribulationBossChallengeMissionItemUIController : UIControllerBas
 
 	private void UpdateInfo()
 	{
-		m_titleText.text = ConfigDataUtils._0024kGb(m_missionInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(m_missionInfo.DescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
 		m_everyday.SetActiveSafely(IsEveryDayMissionType());
-		FillDropItemInfo(GameStaticVar.gamePlayer._0024bSD(m_missionConfigId));
-		float num = (float)m_missionInfo._0024Pjb(0) * 1f;
-		float num2 = ((m_mission != null) ? ((float)m_mission._0024HBe() * 1f) : num);
-		bool flag = m_mission != null && m_mission._0024hBe();
+		FillDropItemInfo(GameStaticVar.gamePlayer._0024SXD(m_missionConfigId));
+		float num = (float)m_missionInfo._0024tjb(0) * 1f;
+		float num2 = ((m_mission != null) ? ((float)m_mission._0024THe() * 1f) : num);
+		bool flag = m_mission != null && m_mission._0024tHe();
 		FillProgressInfo(num2, num, flag, m_mission == null);
 	}
 

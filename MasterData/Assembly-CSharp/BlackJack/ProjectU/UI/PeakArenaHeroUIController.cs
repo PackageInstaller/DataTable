@@ -197,12 +197,12 @@ public class PeakArenaHeroUIController : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			SetRarity(_1._0024IbC(), _1._0024QeC());
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024QeC());
+			SetRarity(_1._0024EFC(), _1._0024MIC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024MIC());
 			if (configDataCharacterInfo != null)
 			{
 				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
-				m_levelTxt.text = _1._0024fbC().ToString();
+				m_levelTxt.text = _1._0024bFC().ToString();
 				ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 				ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
 			}

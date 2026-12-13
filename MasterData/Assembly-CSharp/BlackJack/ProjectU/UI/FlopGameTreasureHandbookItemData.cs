@@ -36,7 +36,7 @@ public class FlopGameTreasureHandbookItemData
 			{
 				return id.ToString();
 			}
-			return ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+			return ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 		}
 	}
 

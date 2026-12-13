@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class PVPLobbyPlayerSimpleInfo : PlayerSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024rMA;
+	private int _0024BNA;
 
 	[CompilerGenerated]
-	private int _0024RMA;
+	private int _0024cNA;
 
 	[CompilerGenerated]
-	private int _0024sMA;
+	private int _0024CNA;
 
 	public List<int> AchieveTagIds = new List<int>();
 
@@ -21,12 +21,12 @@ public class PVPLobbyPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rMA;
+			return _0024BNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rMA = value;
+			_0024BNA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class PVPLobbyPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RMA;
+			return _0024cNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RMA = value;
+			_0024cNA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class PVPLobbyPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sMA;
+			return _0024CNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sMA = value;
+			_0024CNA = value;
 		}
 	}
 }

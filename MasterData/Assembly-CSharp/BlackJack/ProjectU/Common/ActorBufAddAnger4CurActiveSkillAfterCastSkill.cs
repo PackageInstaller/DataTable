@@ -10,19 +10,19 @@ public sealed class ActorBufAddAnger4CurActiveSkillAfterCastSkill : ActorBufDama
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (base._0024MFC())
+		if (base._0024jkC())
 		{
-			return m_activeSkill._0024EoC();
+			return m_activeSkill._0024BSC();
 		}
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = Math.Min(m_count, _0024IJ());
-		m_owner._0024ddC(m_activeSkill._0024foC(), num, true, true);
+		m_owner._0024YhC(m_activeSkill._0024cSC(), num, true, true);
 	}
 
 	private int _0024IJ()

@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class HotSpringGameStatisticInfo
 {
 	[CompilerGenerated]
-	private int _0024IjA;
+	private int _0024LjA;
 
 	public List<HotSpringRoleInteractInfo> RoleInfos = new List<HotSpringRoleInteractInfo>();
 
@@ -15,12 +15,12 @@ public class HotSpringGameStatisticInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IjA;
+			return _0024LjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IjA = value;
+			_0024LjA = value;
 		}
 	}
 }

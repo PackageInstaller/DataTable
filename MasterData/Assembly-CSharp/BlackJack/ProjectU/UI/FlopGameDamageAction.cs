@@ -35,7 +35,7 @@ public class FlopGameDamageAction : FlopGameCommonAction
 		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = null;
 		if (classParam2 != null)
 		{
-			int num = GameStaticVar.gamePlayer._0024SWD(classParam2.ID);
+			int num = GameStaticVar.gamePlayer._0024kce(classParam2.ID);
 			configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
 		}
 		else if (structParam != 0)
@@ -89,7 +89,7 @@ public class FlopGameDamageAction : FlopGameCommonAction
 			{
 				return;
 			}
-			foreach (Grid2D item in GameStaticVar.gamePlayer._0024Vyd(_1.DamageFormType, _1.Pos))
+			foreach (Grid2D item in GameStaticVar.gamePlayer._0024FdD(_1.DamageFormType, _1.Pos))
 			{
 				FlopGameGridItemUIBaseController itemCtrlByGrid2 = GameTask.GetCurGridCtrl().GetItemCtrlByGrid(item);
 				if (itemCtrlByGrid2 != null && m_clientInfo.Efxld != 0)

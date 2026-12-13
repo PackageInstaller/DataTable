@@ -55,7 +55,7 @@ public class GDTribulationChallengeDescPanelUIController : UIControllerBase
 		{
 			return;
 		}
-		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024Usd(_1, _1);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024YWd(_1, _1);
 		int index = ((gDTribulationLevelInfo != null) ? ((gDTribulationLevelInfo.BattleRecordInfos.Count < configDataGDTribulationChallengeBattleInfo.BattleSceneIDS.Count) ? gDTribulationLevelInfo.BattleRecordInfos.Count : (configDataGDTribulationChallengeBattleInfo.BattleSceneIDS.Count - 1)) : 0);
 		GDChallengeLevelInfo gDChallengeLevelInfo = configDataGDTribulationChallengeBattleInfo.BattleSceneIDS.get_Item(index);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId);
@@ -77,7 +77,7 @@ public class GDTribulationChallengeDescPanelUIController : UIControllerBase
 		m_limitRewardRoot.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_limitRewardTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_InvalidTip), UIUtility.TimeSpanToString(dateTime - currServerTime)));
+			m_limitRewardTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InvalidTip), UIUtility.TimeSpanToString(dateTime - currServerTime)));
 		}
 		m_image.sprite = AssetUtility.GetSprite(configDataGDTribulationChallengeBattleInfo.MapDescResPath);
 	}

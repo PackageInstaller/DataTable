@@ -12,7 +12,7 @@ public static class ConfigDataBuddhaScoreRewardInfoReflection
 
 	static ConfigDataBuddhaScoreRewardInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhQnVkZGhhU2NvcmVSZXdhcmRJbmZvLnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byJMCh9Db25maWdEYXRhQnVkZGhhU2NvcmVSZXdh\n            cmRJbmZvEgoKAklEGAIgASgFEg0KBVNjb3JlGAMgASgFEg4KBlJld2FyZBgE\n            IAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhQnVkZGhhU2NvcmVSZXdhcmRJbmZvLnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byJMCh9Db25maWdEYXRhQnVkZGhhU2NvcmVSZXdh\r\n            cmRJbmZvEgoKAklEGAIgASgFEg0KBVNjb3JlGAMgASgFEg4KBlJld2FyZBgE\r\n            IAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

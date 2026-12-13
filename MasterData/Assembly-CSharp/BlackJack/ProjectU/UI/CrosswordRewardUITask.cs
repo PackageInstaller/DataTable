@@ -112,7 +112,7 @@ public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUIT
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_compCount = GameStaticVar.gamePlayer._0024gQd();
+			m_compCount = GameStaticVar.gamePlayer._0024kvd();
 			m_progressRewardInfo = CrosswordUtil.GetProgressRewardInfo();
 		}
 	}
@@ -147,7 +147,7 @@ public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUIT
 		Debug.Log("CrosswordRewardUITask.OnRewardItemClick");
 		int num = m_progressRewardInfo.Progress.get_Item(_1);
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024TWD(m_progressRewardInfo.ID, num, out _2))
+		if (!GameStaticVar.gamePlayer._0024lce(m_progressRewardInfo.ID, num, out _2))
 		{
 			int num2 = ((m_progressRewardInfo.Rewards.Count > _1) ? m_progressRewardInfo.Rewards.get_Item(_1) : 0);
 			List<ItemInfo> list = new List<ItemInfo>();

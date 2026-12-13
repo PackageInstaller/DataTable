@@ -54,7 +54,7 @@ public class DamageSourceInfo
 		m_srcParam1 = _1;
 	}
 
-	public DamageSourceInfo _0024VEb()
+	public DamageSourceInfo _0024xEb()
 	{
 		return new DamageSourceInfo(m_srcType, m_srcParam1);
 	}

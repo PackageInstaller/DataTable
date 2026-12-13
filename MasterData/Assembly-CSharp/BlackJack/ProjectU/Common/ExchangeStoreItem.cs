@@ -5,189 +5,189 @@ namespace BlackJack.ProjectU.Common;
 
 public class ExchangeStoreItem
 {
-	private readonly ConfigDataExchangeStoreItemInfo _0024hEA;
+	private readonly ConfigDataExchangeStoreItemInfo _0024kEA;
 
-	private readonly int _0024HEA;
+	private readonly int _0024KEA;
 
-	private int _0024iEA;
+	private int _0024lEA;
 
-	private StoreItemUnlockType _0024IEA;
+	private StoreItemUnlockType _0024LEA;
 
-	private bool _0024jEA = true;
+	private bool _0024mEA = true;
 
 	public ExchangeStoreItem(int _1, int _1)
 	{
-		_0024HEA = _1;
-		_0024iEA = _1;
-		_0024IEA = StoreItemUnlockType.StoreItemUnlockType_None;
-		_0024hEA = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(_1);
-	}
-
-	public int _0024Ehb()
-	{
-		return _0024HEA;
-	}
-
-	public ConfigDataExchangeStoreItemInfo _0024fhb()
-	{
-		return _0024hEA;
-	}
-
-	public ItemInfo _0024Fhb()
-	{
-		return _0024hEA.ItemInfo;
-	}
-
-	public IEnumerable<ItemInfo> _0024ghb()
-	{
-		return _0024hEA.NeedItems;
-	}
-
-	public int _0024Ghb()
-	{
-		return _0024iEA;
+		_0024KEA = _1;
+		_0024lEA = _1;
+		_0024LEA = StoreItemUnlockType.StoreItemUnlockType_None;
+		_0024kEA = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(_1);
 	}
 
 	public int _0024hhb()
 	{
-		return _0024hEA.SellNumMax;
+		return _0024KEA;
 	}
 
-	public int _0024Hhb()
+	public ConfigDataExchangeStoreItemInfo _0024Hhb()
 	{
-		return _0024hEA.BatchSellMax;
+		return _0024kEA;
 	}
 
-	public void _0024ihb()
+	public ItemInfo _0024ihb()
 	{
-		_0024iEA = 0;
+		return _0024kEA.ItemInfo;
 	}
 
-	private bool _0024Ihb()
+	public IEnumerable<ItemInfo> _0024Ihb()
 	{
-		return _0024hEA.SellNumMax != 0;
+		return _0024kEA.NeedItems;
 	}
 
-	public bool _0024jhb()
+	public int _0024jhb()
 	{
-		if (!_0024Ihb())
+		return _0024lEA;
+	}
+
+	public int _0024Jhb()
+	{
+		return _0024kEA.SellNumMax;
+	}
+
+	public int _0024khb()
+	{
+		return _0024kEA.BatchSellMax;
+	}
+
+	public void _0024Khb()
+	{
+		_0024lEA = 0;
+	}
+
+	private bool _0024lhb()
+	{
+		return _0024kEA.SellNumMax != 0;
+	}
+
+	public bool _0024Lhb()
+	{
+		if (!_0024lhb())
 		{
 			return false;
 		}
-		return _0024Ghb() >= _0024hhb();
+		return _0024jhb() >= _0024Jhb();
 	}
 
-	private bool _0024Jhb(int _1)
+	private bool _0024mhb(int _1)
 	{
-		if (!_0024Ihb())
+		if (!_0024lhb())
 		{
 			return true;
 		}
-		return _0024Ghb() + _1 <= _0024hhb();
+		return _0024jhb() + _1 <= _0024Jhb();
 	}
 
-	public void _0024khb(int _1 = 1)
+	public void _0024Mhb(int _1 = 1)
 	{
-		_0024iEA += _1;
+		_0024lEA += _1;
 	}
 
-	public StoreItemUnlockType _0024Khb()
+	public StoreItemUnlockType _0024nhb()
 	{
-		return _0024hEA.StoreItemUnlockType;
+		return _0024kEA.StoreItemUnlockType;
 	}
 
-	public int _0024lhb()
+	public int _0024Nhb()
 	{
-		return _0024hEA.StoreItemUnlockParam1;
+		return _0024kEA.StoreItemUnlockParam1;
 	}
 
-	public StoreItemUnlockType _0024Lhb()
+	public StoreItemUnlockType _0024ohb()
 	{
-		return _0024IEA;
-	}
-
-	public int _0024mhb()
-	{
-		return _0024hEA.StoreItemUnlockParam2;
-	}
-
-	public void _0024Mhb()
-	{
-		_0024IEA = StoreItemUnlockType.StoreItemUnlockType_None;
-	}
-
-	public void _0024nhb(StoreItemUnlockType _1)
-	{
-		_0024IEA = _1;
-	}
-
-	private bool _0024Nhb()
-	{
-		return _0024IEA != StoreItemUnlockType.StoreItemUnlockType_None;
-	}
-
-	public StoreItemShowType _0024ohb()
-	{
-		return _0024hEA.StoreItemShowType;
+		return _0024LEA;
 	}
 
 	public int _0024Ohb()
 	{
-		return _0024hEA.StoreItemShowParam1;
+		return _0024kEA.StoreItemUnlockParam2;
 	}
 
-	public int _0024phb()
+	public void _0024phb()
 	{
-		return _0024hEA.StoreItemShowParam2;
+		_0024LEA = StoreItemUnlockType.StoreItemUnlockType_None;
 	}
 
-	public bool _0024Phb()
+	public void _0024Phb(StoreItemUnlockType _1)
 	{
-		if (_0024jhb() && !_0024hEA.SoldOutShow)
+		_0024LEA = _1;
+	}
+
+	private bool _0024qhb()
+	{
+		return _0024LEA != StoreItemUnlockType.StoreItemUnlockType_None;
+	}
+
+	public StoreItemShowType _0024Qhb()
+	{
+		return _0024kEA.StoreItemShowType;
+	}
+
+	public int _0024rhb()
+	{
+		return _0024kEA.StoreItemShowParam1;
+	}
+
+	public int _0024Rhb()
+	{
+		return _0024kEA.StoreItemShowParam2;
+	}
+
+	public bool _0024shb()
+	{
+		if (_0024Lhb() && !_0024kEA.SoldOutShow)
 		{
 			return false;
 		}
-		return _0024jEA;
+		return _0024mEA;
 	}
 
-	public void _0024qhb()
+	public void _0024Shb()
 	{
-		_0024jEA = false;
+		_0024mEA = false;
 	}
 
-	public void _0024Qhb()
+	public void _0024thb()
 	{
-		_0024jEA = true;
+		_0024mEA = true;
 	}
 
-	public bool _0024rhb(int _1, int _1, out int _1)
+	public bool _0024Thb(int _1, int _1, out int _1)
 	{
-		if (_1 < _0024hEA.PlayerBuyMinLevel)
+		if (_1 < _0024kEA.PlayerBuyMinLevel)
 		{
 			_1 = 2006;
 			return false;
 		}
-		if (_1 < 1 || (_0024Hhb() == 0 && _1 != 1) || (_0024Hhb() > 0 && _1 > _0024Hhb()))
+		if (_1 < 1 || (_0024khb() == 0 && _1 != 1) || (_0024khb() > 0 && _1 > _0024khb()))
 		{
 			_1 = 5006;
 			return false;
 		}
-		if (_0024jhb())
+		if (_0024Lhb())
 		{
 			_1 = 5003;
 			return false;
 		}
-		if (!_0024Jhb(_1))
+		if (!_0024mhb(_1))
 		{
 			_1 = 5007;
 			return false;
 		}
-		if (_0024Nhb())
+		if (_0024qhb())
 		{
 			_1 = 5005;
 			return false;
 		}
-		if (!_0024Phb())
+		if (!_0024shb())
 		{
 			_1 = 5001;
 			return false;

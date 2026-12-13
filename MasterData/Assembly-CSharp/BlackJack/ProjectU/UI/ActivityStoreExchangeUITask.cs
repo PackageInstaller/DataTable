@@ -46,7 +46,7 @@ public sealed class ActivityStoreExchangeUITask : UITask
 
 	public static ActivityStoreExchangeUITask StartTask(int _1, UIIntent _1, Action _1 = null, Action<bool> _1 = null)
 	{
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(_1);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(_1);
 		if (exchangeStore == null)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeInfo is null !!!" + _1);
@@ -113,10 +113,10 @@ public sealed class ActivityStoreExchangeUITask : UITask
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		foreach (ExchangeStoreItem item in m_curStoreInfo._0024Shb())
+		foreach (ExchangeStoreItem item in m_curStoreInfo._0024vhb())
 		{
-			CollectSprite(m_assets, UIUtility.GetItemIcon(item._0024Fhb().ItemId, item._0024Fhb().ItemType));
-			foreach (ItemInfo item2 in item._0024ghb())
+			CollectSprite(m_assets, UIUtility.GetItemIcon(item._0024ihb().ItemId, item._0024ihb().ItemType));
+			foreach (ItemInfo item2 in item._0024Ihb())
 			{
 				CollectSprite(m_assets, UIUtility.GetItemIcon(item2.ItemId, item2.ItemType));
 			}
@@ -137,7 +137,7 @@ public sealed class ActivityStoreExchangeUITask : UITask
 
 	protected override void OnReconnectInitEnd()
 	{
-		m_curStoreInfo = GameStaticVar.gamePlayer._0024Urd(m_curStoreInfo._0024shb());
+		m_curStoreInfo = GameStaticVar.gamePlayer._0024YVd(m_curStoreInfo._0024Uhb());
 		UpdateView();
 		base.OnReconnectInitEnd();
 	}
@@ -145,12 +145,12 @@ public sealed class ActivityStoreExchangeUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnBagItemChange);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnBagItemChange);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -200,7 +200,7 @@ public sealed class ActivityStoreExchangeUITask : UITask
 
 	private void OnSweepBtnCb(UIControllerBase _1)
 	{
-		StoreSweepUITask.StartUITask(CurrentIntent, m_curStoreInfo._0024shb());
+		StoreSweepUITask.StartUITask(CurrentIntent, m_curStoreInfo._0024Uhb());
 	}
 
 	private void OnBagItemChange()
@@ -218,19 +218,19 @@ public sealed class ActivityStoreExchangeUITask : UITask
 			return false;
 		}
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024CnD(_1, _1._0024Ehb(), _1, out _1, out _2);
-		if (_1 != null && _1._0024Lhb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel)
+		bool flag = GameStaticVar.gamePlayer._0024SsD(_1, _1._0024hhb(), _1, out _1, out _2);
+		if (_1 != null && _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PrestigeLevelNoReach);
 			return false;
 		}
-		if (_1 != null && _1._0024Lhb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
+		if (_1 != null && _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 		{
-			int storeItemUnlockParam = _1._0024fhb().StoreItemUnlockParam1;
+			int storeItemUnlockParam = _1._0024Hhb().StoreItemUnlockParam1;
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(storeItemUnlockParam);
 			if (configDataWayPointEventInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_WayPointLock), ConfigDataUtils._0024kGb(configDataWayPointEventInfo.NameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WayPointLock), ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey)));
 			}
 			else
 			{
@@ -248,7 +248,7 @@ public sealed class ActivityStoreExchangeUITask : UITask
 	private int GetMaxCount(ExchangeStoreItem _1)
 	{
 		int num = -1;
-		IEnumerable<ItemInfo> enumerable = _1._0024ghb();
+		IEnumerable<ItemInfo> enumerable = _1._0024Ihb();
 		if (enumerable == null)
 		{
 			return 0;
@@ -259,13 +259,13 @@ public sealed class ActivityStoreExchangeUITask : UITask
 			num = ((num == -1) ? num2 : num);
 			num = ((num2 < num) ? num2 : num);
 		}
-		return Math.Min(_1._0024hhb(), num);
+		return Math.Min(_1._0024Jhb(), num);
 	}
 
 	private void OnEventOnExchange(ActivityItemExchangeItemUIController _1)
 	{
 		ExchangeStoreItem exchangeStoreItem = _1.ExchangeStoreItem;
-		if (CanBuyStoreItem(1, m_curStoreInfo._0024shb(), exchangeStoreItem))
+		if (CanBuyStoreItem(1, m_curStoreInfo._0024Uhb(), exchangeStoreItem))
 		{
 			BuyFuncParam.Clear();
 			BuyFuncParam.Add(exchangeStoreItem);
@@ -283,11 +283,11 @@ public sealed class ActivityStoreExchangeUITask : UITask
 				Debug.LogError("StartItemExchangeNet error !");
 				return false;
 			}
-			if (!CanBuyStoreItem(1, m_curStoreInfo._0024shb(), exchangeStoreItem))
+			if (!CanBuyStoreItem(1, m_curStoreInfo._0024Uhb(), exchangeStoreItem))
 			{
 				return false;
 			}
-			ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(m_curStoreInfo._0024shb(), exchangeStoreItem._0024Ehb(), _1);
+			ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(m_curStoreInfo._0024Uhb(), exchangeStoreItem._0024hhb(), _1);
 			activityItemExchangeNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is ActivityItemExchangeNetTask { IsNetworkError: false } activityItemExchangeNetTask2)

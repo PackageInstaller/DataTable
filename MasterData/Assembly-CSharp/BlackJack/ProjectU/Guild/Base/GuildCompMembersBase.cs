@@ -128,34 +128,34 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		{
 			return false;
 		}
-		m_compEventPipeBase = m_owner._0024NXc();
-		_0024Of = m_owner._0024lXc();
+		m_compEventPipeBase = m_owner._0024JcC();
+		_0024Of = m_owner._0024hcC();
 		return true;
 	}
 
-	public IEnumerable<GuildMemberInfo> _0024Fxc()
+	public IEnumerable<GuildMemberInfo> _0024BBC()
 	{
-		return m_dcBase._0024fYc();
+		return m_dcBase._0024bdC();
 	}
 
-	public bool _0024gxc()
+	public bool _0024cBC()
 	{
-		return m_dcBase._0024fYc().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMemeberMax);
+		return m_dcBase._0024bdC().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMemeberMax);
 	}
 
-	public IEnumerable<string> _0024Gxc()
+	public IEnumerable<string> _0024CBC()
 	{
-		return m_dcBase._0024gYc();
+		return m_dcBase._0024cdC();
 	}
 
-	public bool _0024hxc()
+	public bool _0024dBC()
 	{
-		return m_dcBase._0024gYc().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildApplyMax);
+		return m_dcBase._0024cdC().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildApplyMax);
 	}
 
-	public GuildMemberInfo _0024Hxc()
+	public GuildMemberInfo _0024DBC()
 	{
-		foreach (GuildMemberInfo item in m_dcBase._0024fYc())
+		foreach (GuildMemberInfo item in m_dcBase._0024bdC())
 		{
 			if (item.Title == GuildTitle.Chairman)
 			{
@@ -165,10 +165,10 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		return null;
 	}
 
-	public List<GuildMemberInfo> _0024ixc()
+	public List<GuildMemberInfo> _0024eBC()
 	{
 		List<GuildMemberInfo> list = new List<GuildMemberInfo>();
-		foreach (GuildMemberInfo item in m_dcBase._0024fYc())
+		foreach (GuildMemberInfo item in m_dcBase._0024bdC())
 		{
 			if (item.Title == GuildTitle.ViceChairman)
 			{
@@ -178,10 +178,10 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		return list;
 	}
 
-	public List<GuildMemberInfo> _0024Ixc()
+	public List<GuildMemberInfo> _0024EBC()
 	{
 		List<GuildMemberInfo> list = new List<GuildMemberInfo>();
-		foreach (GuildMemberInfo item in m_dcBase._0024fYc())
+		foreach (GuildMemberInfo item in m_dcBase._0024bdC())
 		{
 			if (item.Title == GuildTitle.Elite)
 			{
@@ -191,10 +191,10 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		return list;
 	}
 
-	public List<GuildMemberInfo> _0024jxc()
+	public List<GuildMemberInfo> _0024fBC()
 	{
 		List<GuildMemberInfo> list = new List<GuildMemberInfo>();
-		foreach (GuildMemberInfo item in m_dcBase._0024fYc())
+		foreach (GuildMemberInfo item in m_dcBase._0024bdC())
 		{
 			if (item.Title == GuildTitle.Oridinary)
 			{
@@ -204,9 +204,9 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		return list;
 	}
 
-	public GuildMemberInfo _0024Jxc(string _1)
+	public GuildMemberInfo _0024FBC(string _1)
 	{
-		foreach (GuildMemberInfo item in m_dcBase._0024fYc())
+		foreach (GuildMemberInfo item in m_dcBase._0024bdC())
 		{
 			if (item.UserId == _1)
 			{
@@ -216,31 +216,31 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		return null;
 	}
 
-	public bool _0024kxc(string _1)
+	public bool _0024gBC(string _1)
 	{
-		return _0024Jxc(_1) != null;
+		return _0024FBC(_1) != null;
 	}
 
-	public void _0024Kxc(string _1)
+	public void _0024GBC(string _1)
 	{
-		if (m_dcBase._0024gYc().Contains(_1))
+		if (m_dcBase._0024cdC().Contains(_1))
 		{
-			m_dcBase._0024hYc(_1);
+			m_dcBase._0024ddC(_1);
 		}
 	}
 
-	public void _0024lxc()
+	public void _0024hBC()
 	{
-		if (m_dcBase._0024gYc().Count > 0)
+		if (m_dcBase._0024cdC().Count > 0)
 		{
-			m_dcBase._0024HYc();
+			m_dcBase._0024DdC();
 		}
 	}
 
-	public bool _0024Lxc(string _1, string _1, out int _1)
+	public bool _0024HBC(string _1, string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = _0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -251,7 +251,7 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 			_1 = 6111;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo2 = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo2 = _0024FBC(_1);
 		if (guildMemberInfo2 == null)
 		{
 			_1 = 6110;
@@ -262,14 +262,14 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 			_1 = 6119;
 			return false;
 		}
-		_0024Pxc(_1, GuildMemberQuitReasonType.KickOut);
+		_0024LBC(_1, GuildMemberQuitReasonType.KickOut);
 		return true;
 	}
 
-	public bool _0024mxc(string _1, string _1, out int _1)
+	public bool _0024iBC(string _1, string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = _0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -280,7 +280,7 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 			_1 = 6111;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo2 = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo2 = _0024FBC(_1);
 		if (guildMemberInfo2 == null)
 		{
 			_1 = 6110;
@@ -291,22 +291,22 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 			_1 = 6120;
 			return false;
 		}
-		if (_0024hG())
+		if (_0024HG())
 		{
 			_1 = 6122;
 			return false;
 		}
-		m_dcBase._0024IYc(_1, GuildTitle.ViceChairman);
+		m_dcBase._0024EdC(_1, GuildTitle.ViceChairman);
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.GuildAppoint, 1);
-		objectGameEvent._0024ZGb(0, guildMemberInfo2);
-		m_compEventPipeBase._0024vWc(objectGameEvent);
+		objectGameEvent._0024chb(0, guildMemberInfo2);
+		m_compEventPipeBase._0024rbC(objectGameEvent);
 		return true;
 	}
 
-	public virtual bool _0024Mxc(string _1, string _1, out int _1)
+	public virtual bool _0024IBC(string _1, string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = _0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -317,7 +317,7 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 			_1 = 6111;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo2 = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo2 = _0024FBC(_1);
 		if (guildMemberInfo2 == null)
 		{
 			_1 = 6110;
@@ -328,16 +328,16 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 			_1 = 6121;
 			return false;
 		}
-		m_dcBase._0024IYc(_1, GuildTitle.Oridinary);
+		m_dcBase._0024EdC(_1, GuildTitle.Oridinary);
 		return true;
 	}
 
-	public void _0024nxc(string _1, UserSummary _1)
+	public void _0024jBC(string _1, UserSummary _1)
 	{
-		GuildMemberInfo guildMemberInfo = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = _0024FBC(_1);
 		if (guildMemberInfo != null)
 		{
-			m_dcBase._0024jYc(_1, _1);
+			m_dcBase._0024fdC(_1, _1);
 			if (_0024qf != null)
 			{
 				_0024qf(guildMemberInfo);
@@ -345,20 +345,20 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		}
 	}
 
-	public int _0024Nxc()
+	public int _0024JBC()
 	{
 		int num = 0;
-		foreach (GuildMemberInfo item in _0024Fxc())
+		foreach (GuildMemberInfo item in _0024BBC())
 		{
 			num += item.ActivityPoint;
 		}
 		return num;
 	}
 
-	public int _0024oxc()
+	public int _0024kBC()
 	{
 		int num = 0;
-		foreach (GuildMemberInfo item in _0024Fxc())
+		foreach (GuildMemberInfo item in _0024BBC())
 		{
 			if (item.Summary != null)
 			{
@@ -372,19 +372,19 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		return num;
 	}
 
-	public bool _0024Oxc(string _1)
+	public bool _0024KBC(string _1)
 	{
-		return m_dcBase._0024gYc().Contains(_1);
+		return m_dcBase._0024cdC().Contains(_1);
 	}
 
-	public void _0024pxc(GuildMemberInfo _1)
+	public void _0024lBC(GuildMemberInfo _1)
 	{
-		if (m_dcBase._0024FYc(_1.UserId) == null)
+		if (m_dcBase._0024BdC(_1.UserId) == null)
 		{
-			m_dcBase._0024eYc(_1);
+			m_dcBase._0024adC(_1);
 			ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.JoinGuild, 1);
-			objectGameEvent._0024ZGb(0, _1);
-			m_compEventPipeBase._0024vWc(objectGameEvent);
+			objectGameEvent._0024chb(0, _1);
+			m_compEventPipeBase._0024rbC(objectGameEvent);
 			if (_0024pf != null)
 			{
 				_0024pf(_1);
@@ -392,17 +392,17 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		}
 	}
 
-	public void _0024Pxc(string _1, GuildMemberQuitReasonType _1)
+	public void _0024LBC(string _1, GuildMemberQuitReasonType _1)
 	{
-		GuildMemberInfo guildMemberInfo = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = _0024FBC(_1);
 		if (guildMemberInfo != null)
 		{
-			m_dcBase._0024EYc(_1);
-			_0024Of._0024HWc();
+			m_dcBase._0024AdC(_1);
+			_0024Of._0024DbC();
 			ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.QuitGuild, 2);
-			objectGameEvent._0024ZGb(0, guildMemberInfo);
-			objectGameEvent._0024ZGb(1, _1);
-			m_compEventPipeBase._0024vWc(objectGameEvent);
+			objectGameEvent._0024chb(0, guildMemberInfo);
+			objectGameEvent._0024chb(1, _1);
+			m_compEventPipeBase._0024rbC(objectGameEvent);
 			if (_0024Pf != null)
 			{
 				_0024Pf(guildMemberInfo, _1);
@@ -410,16 +410,16 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		}
 	}
 
-	public bool _0024qxc(string _1, string _1, out int _1)
+	public bool _0024mBC(string _1, string _1, out int _1)
 	{
 		_1 = 0;
-		GuildMemberInfo guildMemberInfo = _0024Jxc(_1);
+		GuildMemberInfo guildMemberInfo = _0024FBC(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6110;
 			return false;
 		}
-		if (_0024kxc(_1))
+		if (_0024gBC(_1))
 		{
 			_1 = 6174;
 			return false;
@@ -429,7 +429,7 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 			_1 = 6111;
 			return false;
 		}
-		if (_0024gxc())
+		if (_0024cBC())
 		{
 			_1 = 6113;
 			return false;
@@ -437,38 +437,38 @@ public abstract class GuildCompMembersBase : GuildCompBase, IGuildCompMembersBas
 		return true;
 	}
 
-	public void _0024Qxc(string _1, int _1)
+	public void _0024MBC(string _1, int _1)
 	{
-		m_dcBase._0024kYc(_1, _1);
+		m_dcBase._0024gdC(_1, _1);
 	}
 
-	public void _0024rxc(string _1, bool _1)
+	public void _0024nBC(string _1, bool _1)
 	{
-		m_dcBase._0024JYc(_1, _1);
+		m_dcBase._0024FdC(_1, _1);
 	}
 
-	public void _0024Rxc(string _1)
+	public void _0024NBC(string _1)
 	{
-		m_dcBase._0024KYc(_1);
+		m_dcBase._0024GdC(_1);
 	}
 
-	public void _0024sxc()
+	public void _0024oBC()
 	{
-		m_dcBase._0024lYc();
+		m_dcBase._0024hdC();
 	}
 
-	public void _0024Sxc(string _1)
+	public void _0024OBC(string _1)
 	{
-		m_dcBase._0024nYc(_1);
+		m_dcBase._0024jdC(_1);
 	}
 
-	public virtual void _0024txc(int _1)
+	public virtual void _0024pBC(int _1)
 	{
 		_0024Qf = _1;
 	}
 
-	public bool _0024hG()
+	public bool _0024HG()
 	{
-		return _0024ixc().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildViceChairmanCountMax);
+		return _0024eBC().Count >= ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildViceChairmanCountMax);
 	}
 }

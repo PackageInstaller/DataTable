@@ -32,24 +32,24 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return "WuDaoCup";
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
 		if (m_compOperationalActivityBase != null)
 		{
 			m_compOperationalActivityBase.EventOnOperationalActivityStarted -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 			{
-				if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_WuDaoCup)
+				if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_WuDaoCup)
 				{
-					ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = _0024WJe(iLBOperationalActivityBase._0024dCe());
-					if (configDataWuDaoCupEntryInfo != null && m_dcBase._0024EDE(configDataWuDaoCupEntryInfo.ID) == null)
+					ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = _0024Qqe(iLBOperationalActivityBase._0024pIe());
+					if (configDataWuDaoCupEntryInfo != null && m_dcBase._0024vKE(configDataWuDaoCupEntryInfo.ID) == null)
 					{
-						m_dcBase._0024LDE(configDataWuDaoCupEntryInfo.ID);
-						_0024EMc(configDataWuDaoCupEntryInfo.ID);
+						m_dcBase._0024clE(configDataWuDaoCupEntryInfo.ID);
+						_0024Wqc(configDataWuDaoCupEntryInfo.ID);
 					}
 				}
 			};
 		}
-		base._0024Vrd();
+		base._0024ZVd();
 	}
 
 	public override bool Init()
@@ -58,32 +58,32 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024smd();
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
-		m_compBattleBase._0024gFd(this);
+		m_dcBase = _0024fQB()._0024vQd();
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_compBattleBase._0024Ikd(this);
 		m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_WuDaoCup)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_WuDaoCup)
 			{
-				ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = _0024WJe(iLBOperationalActivityBase._0024dCe());
-				if (configDataWuDaoCupEntryInfo != null && m_dcBase._0024EDE(configDataWuDaoCupEntryInfo.ID) == null)
+				ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = _0024Qqe(iLBOperationalActivityBase._0024pIe());
+				if (configDataWuDaoCupEntryInfo != null && m_dcBase._0024vKE(configDataWuDaoCupEntryInfo.ID) == null)
 				{
-					m_dcBase._0024LDE(configDataWuDaoCupEntryInfo.ID);
-					_0024EMc(configDataWuDaoCupEntryInfo.ID);
+					m_dcBase._0024clE(configDataWuDaoCupEntryInfo.ID);
+					_0024Wqc(configDataWuDaoCupEntryInfo.ID);
 				}
 			}
 		};
 		return true;
 	}
 
-	public bool _0024tJe(int _1, out int _1)
+	public bool _0024nqe(int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_WuDaoCup, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_WuDaoCup, out _1))
 		{
 			return false;
 		}
@@ -93,17 +93,17 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			_1 = 15751;
 			return false;
 		}
-		if (!m_compOperationalActivityBase._0024tvD(configDataWuDaoCupEntryInfo.ActivityId, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compOperationalActivityBase._0024KAe(configDataWuDaoCupEntryInfo.ActivityId, out _1, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
-		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo2 = _0024WJe(configDataWuDaoCupEntryInfo.ActivityId);
+		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo2 = _0024Qqe(configDataWuDaoCupEntryInfo.ActivityId);
 		if (configDataWuDaoCupEntryInfo2 == null || configDataWuDaoCupEntryInfo2.ID != _1)
 		{
 			_1 = 15770;
 			return false;
 		}
-		if (m_dcBase._0024EDE(_1) == null)
+		if (m_dcBase._0024vKE(_1) == null)
 		{
 			_1 = 15752;
 			return false;
@@ -112,9 +112,9 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public bool _0024TJe(int _1, int _1, out int _1)
+	public bool _0024Nqe(int _1, int _1, out int _1)
 	{
-		if (!_0024tJe(_1, out _1))
+		if (!_0024nqe(_1, out _1))
 		{
 			return false;
 		}
@@ -130,7 +130,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			_1 = 15756;
 			return false;
 		}
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
 		int num = wuDaoCupEntryInfo?.CurrentDifficulty ?? 0;
 		int num2 = wuDaoCupEntryInfo?.ProsperityLevel ?? 1;
 		if (configDataWuDaoCupLevelInfo.Difficulty != num)
@@ -151,7 +151,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 				_1 = 15758;
 				return false;
 			}
-			if (_0024fMc(wuDaoCupEntryInfo, configDataWuDaoCupLevelInfo.SectId, configDataWuDaoCupLevelInfo.Difficulty))
+			if (_0024xqc(wuDaoCupEntryInfo, configDataWuDaoCupLevelInfo.SectId, configDataWuDaoCupLevelInfo.Difficulty))
 			{
 				_1 = 15771;
 				return false;
@@ -168,7 +168,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		}
 		else
 		{
-			if (num3 != _0024dMc(configDataWuDaoCupEntryInfo.ProsperityIds))
+			if (num3 != _0024vqc(configDataWuDaoCupEntryInfo.ProsperityIds))
 			{
 				_1 = 15759;
 				return false;
@@ -177,7 +177,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			{
 				foreach (int preSectId in configDataWuDaoCupSectInfo.PreSectIds)
 				{
-					if (!_0024fMc(wuDaoCupEntryInfo, preSectId, num))
+					if (!_0024xqc(wuDaoCupEntryInfo, preSectId, num))
 					{
 						_1 = 15760;
 						return false;
@@ -185,8 +185,8 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 				}
 			}
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024IUD())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
 		{
 			_1 = 8946;
 			return false;
@@ -195,7 +195,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	private int _0024dMc(List<int> _1)
+	private int _0024vqc(List<int> _1)
 	{
 		int num = 0;
 		foreach (int item in _1)
@@ -209,9 +209,9 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return num;
 	}
 
-	protected bool _0024DMc(int _1, ConfigDataWuDaoCupLevelInfo _1, ConfigDataWuDaoCupEntryInfo _1, ConfigDataWuDaoCupSectInfo _1, out int _1)
+	protected bool _0024Vqc(int _1, ConfigDataWuDaoCupLevelInfo _1, ConfigDataWuDaoCupEntryInfo _1, ConfigDataWuDaoCupSectInfo _1, out int _1)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
 		int num = wuDaoCupEntryInfo?.CurrentDifficulty ?? 0;
 		int num2 = wuDaoCupEntryInfo?.ProsperityLevel ?? 1;
 		if (_1.Difficulty != num)
@@ -226,7 +226,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 				_1 = 15758;
 				return false;
 			}
-			if (_0024fMc(wuDaoCupEntryInfo, _1.SectId, _1.Difficulty))
+			if (_0024xqc(wuDaoCupEntryInfo, _1.SectId, _1.Difficulty))
 			{
 				_1 = 15771;
 				return false;
@@ -243,7 +243,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		}
 		else
 		{
-			if (num3 != _0024dMc(_1.ProsperityIds))
+			if (num3 != _0024vqc(_1.ProsperityIds))
 			{
 				_1 = 15759;
 				return false;
@@ -252,7 +252,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			{
 				foreach (int preSectId in _1.PreSectIds)
 				{
-					if (!_0024fMc(wuDaoCupEntryInfo, preSectId, num))
+					if (!_0024xqc(wuDaoCupEntryInfo, preSectId, num))
 					{
 						_1 = 15760;
 						return false;
@@ -264,9 +264,9 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public bool _0024uJe(int _1, int _1, out int _1)
+	public bool _0024oqe(int _1, int _1, out int _1)
 	{
-		if (!_0024tJe(_1, out _1))
+		if (!_0024nqe(_1, out _1))
 		{
 			return false;
 		}
@@ -287,7 +287,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			_1 = 15763;
 			return false;
 		}
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
 		int num = wuDaoCupEntryInfo?.CurrentDifficulty ?? 0;
 		if (configDataWuDaoCupLevelInfo.Difficulty != num)
 		{
@@ -299,7 +299,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			_1 = 15758;
 			return false;
 		}
-		if (_0024fMc(wuDaoCupEntryInfo, configDataWuDaoCupLevelInfo.SectId, configDataWuDaoCupLevelInfo.Difficulty))
+		if (_0024xqc(wuDaoCupEntryInfo, configDataWuDaoCupLevelInfo.SectId, configDataWuDaoCupLevelInfo.Difficulty))
 		{
 			_1 = 15771;
 			return false;
@@ -310,7 +310,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			_1 = 15759;
 			return false;
 		}
-		WuDaoCupSectPassRecord wuDaoCupSectPassRecord = m_dcBase._0024FDE(_1, configDataWuDaoCupLevelInfo.SectId);
+		WuDaoCupSectPassRecord wuDaoCupSectPassRecord = m_dcBase._0024wKE(_1, configDataWuDaoCupLevelInfo.SectId);
 		WuDaoCupSectPassRecord wuDaoCupSectPassRecord2 = new WuDaoCupSectPassRecord
 		{
 			SectId = configDataWuDaoCupLevelInfo.SectId,
@@ -326,9 +326,9 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public bool _0024UJe(int _1, out int _1)
+	public bool _0024Oqe(int _1, out int _1)
 	{
-		if (!_0024tJe(_1, out _1))
+		if (!_0024nqe(_1, out _1))
 		{
 			return false;
 		}
@@ -336,10 +336,10 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public bool _0024vJe(int _1, int _1, int _1, out int _1)
+	public bool _0024pqe(int _1, int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024tJe(_1, out _1))
+		if (!_0024nqe(_1, out _1))
 		{
 			return false;
 		}
@@ -354,8 +354,8 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			_1 = 15764;
 			return false;
 		}
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
-		if (wuDaoCupEntryInfo == null || !_0024fMc(wuDaoCupEntryInfo, _1, wuDaoCupEntryInfo.CurrentDifficulty))
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
+		if (wuDaoCupEntryInfo == null || !_0024xqc(wuDaoCupEntryInfo, _1, wuDaoCupEntryInfo.CurrentDifficulty))
 		{
 			_1 = 15764;
 			return false;
@@ -364,7 +364,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		{
 			return true;
 		}
-		IStaticActor staticActor = m_compCharacterBase._0024ahD(_1);
+		IStaticActor staticActor = m_compCharacterBase._0024qmD(_1);
 		if (staticActor == null)
 		{
 			_1 = 15765;
@@ -376,7 +376,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			foreach (int championBuffId in configDataWuDaoCupSectInfo.ChampionBuffIds)
 			{
 				ConfigDataWuDaoCupChampionBuffInfo configDataWuDaoCupChampionBuffInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupChampionBuffInfo(championBuffId);
-				if (configDataWuDaoCupChampionBuffInfo != null && configDataWuDaoCupChampionBuffInfo.Career != staticActor._0024ibC())
+				if (configDataWuDaoCupChampionBuffInfo != null && configDataWuDaoCupChampionBuffInfo.Career != staticActor._0024eFC())
 				{
 					_1 = 15767;
 					return false;
@@ -392,10 +392,10 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public List<int> _0024VJe(int _1)
+	public List<int> _0024Pqe(int _1)
 	{
 		List<int> list = new List<int>();
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
 		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(_1);
 		if (wuDaoCupEntryInfo == null || configDataWuDaoCupEntryInfo == null)
 		{
@@ -405,7 +405,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(sectId) != null)
 			{
-				int num = m_dcBase._0024GDE(_1, sectId);
+				int num = m_dcBase._0024xKE(_1, sectId);
 				if (num > 0 && !list.Contains(num))
 				{
 					list.Add(num);
@@ -415,13 +415,13 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return list;
 	}
 
-	public bool _0024wJe(int _1, int _1, int _1)
+	public bool _0024qqe(int _1, int _1, int _1)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
-		return _0024fMc(wuDaoCupEntryInfo, _1, _1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
+		return _0024xqc(wuDaoCupEntryInfo, _1, _1);
 	}
 
-	public ConfigDataWuDaoCupEntryInfo _0024WJe(int _1)
+	public ConfigDataWuDaoCupEntryInfo _0024Qqe(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataWuDaoCupEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataWuDaoCupEntryInfo())
 		{
@@ -433,14 +433,14 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return null;
 	}
 
-	public void _0024xJe(int _1)
+	public void _0024rqe(int _1)
 	{
-		m_dcBase._0024KDE(_1);
-		m_dcBase._0024LDE(_1);
-		_0024EMc(_1);
+		m_dcBase._0024blE(_1);
+		m_dcBase._0024clE(_1);
+		_0024Wqc(_1);
 	}
 
-	public void _0024XJe(int _1, int _1)
+	public void _0024Rqe(int _1, int _1)
 	{
 		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(_1);
 		if (configDataWuDaoCupEntryInfo == null || !configDataWuDaoCupEntryInfo.HasDifficulty(_1))
@@ -456,36 +456,36 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			}
 			foreach (ConfigDataWuDaoCupLevelInfo allLevel in configDataWuDaoCupSectInfo.GetAllLevels())
 			{
-				if (allLevel.Difficulty == _1 && !m_dcBase._0024fDE(_1, allLevel.ID))
+				if (allLevel.Difficulty == _1 && !m_dcBase._0024VKE(_1, allLevel.ID))
 				{
 					int num = ConfigDataLoader.Instance.GetConfigDataWuDaoCupProsperityInfo(allLevel.Prosperity)?.Level ?? 0;
-					m_dcBase._0024jDE(_1, allLevel.ID, sectId, _1, num, num, null);
+					m_dcBase._0024ZKE(_1, allLevel.ID, sectId, _1, num, num, null);
 				}
 			}
 		}
 	}
 
-	private void _0024eMc(ILBOperationalActivityBase _1)
+	private void _0024wqc(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_WuDaoCup)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_WuDaoCup)
 		{
-			ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = _0024WJe(_1._0024dCe());
-			if (configDataWuDaoCupEntryInfo != null && m_dcBase._0024EDE(configDataWuDaoCupEntryInfo.ID) == null)
+			ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = _0024Qqe(_1._0024pIe());
+			if (configDataWuDaoCupEntryInfo != null && m_dcBase._0024vKE(configDataWuDaoCupEntryInfo.ID) == null)
 			{
-				m_dcBase._0024LDE(configDataWuDaoCupEntryInfo.ID);
-				_0024EMc(configDataWuDaoCupEntryInfo.ID);
+				m_dcBase._0024clE(configDataWuDaoCupEntryInfo.ID);
+				_0024Wqc(configDataWuDaoCupEntryInfo.ID);
 			}
 		}
 	}
 
-	private void _0024EMc(int _1)
+	private void _0024Wqc(int _1)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
 		if (wuDaoCupEntryInfo == null || wuDaoCupEntryInfo.CurrentDifficulty > 0)
 		{
 			return;
 		}
-		int num = m_compBasicCtxBase._0024VdD();
+		int num = m_compBasicCtxBase._0024uiD();
 		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(_1);
 		if (configDataWuDaoCupEntryInfo?.Difficulties == null || configDataWuDaoCupEntryInfo.Difficulties.Count == 0)
 		{
@@ -501,11 +501,11 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		}
 		if (num2 > 0)
 		{
-			m_dcBase._0024iDE(_1, num2);
+			m_dcBase._0024YKE(_1, num2);
 		}
 	}
 
-	protected bool _0024fMc(WuDaoCupEntryInfo _1, int _1, int _1)
+	protected bool _0024xqc(WuDaoCupEntryInfo _1, int _1, int _1)
 	{
 		if (_1 == null)
 		{
@@ -522,33 +522,33 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return false;
 	}
 
-	protected void _0024FMc(int _1, int _1)
+	protected void _0024Xqc(int _1, int _1)
 	{
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(_1);
-		m_compBattleBase._0024Hfd(BattleType.BattleType_WuDaoCup, _1, configDataWuDaoCupLevelInfo.BattleSceneId, _1);
+		m_compBattleBase._0024JJd(BattleType.BattleType_WuDaoCup, _1, configDataWuDaoCupLevelInfo.BattleSceneId, _1);
 		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_WuDaoCup, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	protected void _0024gMc(int _1, int _1, ConfigDataWuDaoCupLevelInfo _1, ConfigDataWuDaoCupSectInfo _1, bool _1, List<RewardSlotKey> _1, BattleRecord _1, BattleStatisticsInfo _1)
+	protected void _0024yqc(int _1, int _1, ConfigDataWuDaoCupLevelInfo _1, ConfigDataWuDaoCupSectInfo _1, bool _1, List<RewardSlotKey> _1, BattleRecord _1, BattleStatisticsInfo _1)
 	{
 		if (_1)
 		{
-			int num = m_dcBase._0024HDE(_1);
+			int num = m_dcBase._0024yKE(_1);
 			int num2 = (_1.IsChallenge ? num : (num + 1));
 			int num3 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupProsperityInfo(_1.Prosperity)?.Level ?? 1;
-			m_dcBase._0024jDE(_1, _1, _1.SectId, _1.Difficulty, num3, num2, _1);
+			m_dcBase._0024ZKE(_1, _1, _1.SectId, _1.Difficulty, num3, num2, _1);
 		}
-		m_compBattleBase._0024nfd();
+		m_compBattleBase._0024pJd();
 		if (_1)
 		{
-			m_compBattleBase._0024aFd(BattleType.BattleType_WuDaoCup, _1, _1);
+			m_compBattleBase._0024Ckd(BattleType.BattleType_WuDaoCup, _1, _1);
 		}
 		Dictionary<object, object> dictionary = new Dictionary<object, object>();
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
 		if (_1 != null && _1.m_playerFormationList != null)
 		{
-			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = _1.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == m_compBasicCtxBase._0024PeD());
+			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = _1.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == m_compBasicCtxBase._0024ojD());
 			if (playerTeamBattleFormationInfo != null)
 			{
 				foreach (PlayerTeamBattleFormationInfo.Item member in playerTeamBattleFormationInfo.m_members)
@@ -565,7 +565,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 				ConfigDataWuDaoCupSectInfo configDataWuDaoCupSectInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(sectId);
 				if (configDataWuDaoCupSectInfo != null && !configDataWuDaoCupSectInfo.IsChallenge)
 				{
-					int num4 = m_dcBase._0024GDE(_1, sectId);
+					int num4 = m_dcBase._0024xKE(_1, sectId);
 					if (num4 > 0 && list2.Contains(num4))
 					{
 						list.Add(num4);
@@ -575,24 +575,24 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		}
 		dictionary.set_Item((object)"champion", (object)list);
 		string text = JsonConvert.SerializeObject(dictionary);
-		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_WuDaoCup, _0024HMc(_1), _1 ? BattleResult.Win : BattleResult.Fail, _1, _1, null, null, text);
+		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_WuDaoCup, _0024Zqc(_1), _1 ? BattleResult.Win : BattleResult.Fail, _1, _1, null, null, text);
 	}
 
-	protected void _0024GMc(int _1, int _1, ConfigDataWuDaoCupLevelInfo _1, ConfigDataWuDaoCupSectInfo _1, List<RewardSlotKey> _1)
+	protected void _0024Yqc(int _1, int _1, ConfigDataWuDaoCupLevelInfo _1, ConfigDataWuDaoCupSectInfo _1, List<RewardSlotKey> _1)
 	{
-		int num = m_dcBase._0024HDE(_1);
+		int num = m_dcBase._0024yKE(_1);
 		int num2 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupProsperityInfo(_1.Prosperity)?.Level ?? 1;
 		int num3 = (_1.IsChallenge ? num : (num + 1));
-		m_dcBase._0024jDE(_1, _1, _1.SectId, _1.Difficulty, num2, num3, _1);
+		m_dcBase._0024ZKE(_1, _1, _1.SectId, _1.Difficulty, num2, num3, _1);
 		m_operateLog.OutputFightOperateLog(_1, BattleType.BattleType_WuDaoCup, BattleControlType.BattleControlType_Raid, BattleResult.Win);
 	}
 
-	protected void _0024hMc(int _1)
+	protected void _0024zqc(int _1)
 	{
-		m_dcBase._0024IDE(_1);
+		m_dcBase._0024zKE(_1);
 	}
 
-	private BattleControlType _0024HMc(BattleRecord _1)
+	private BattleControlType _0024Zqc(BattleRecord _1)
 	{
 		if (_1 != null && _1.m_controlTypes != null && _1.m_controlTypes.Count > 0)
 		{
@@ -601,18 +601,18 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return BattleControlType.BattleControlType_Manual;
 	}
 
-	protected bool _0024iMc(int _1, int _1)
+	protected bool _0024aQc(int _1, int _1)
 	{
 		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupEntryInfo(_1);
 		if (configDataWuDaoCupEntryInfo == null)
 		{
 			return false;
 		}
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = m_dcBase._0024vKE(_1);
 		foreach (int sectId in configDataWuDaoCupEntryInfo.SectIds)
 		{
 			ConfigDataWuDaoCupSectInfo configDataWuDaoCupSectInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(sectId);
-			if (configDataWuDaoCupSectInfo != null && !configDataWuDaoCupSectInfo.IsChallenge && !_0024fMc(wuDaoCupEntryInfo, sectId, _1))
+			if (configDataWuDaoCupSectInfo != null && !configDataWuDaoCupSectInfo.IsChallenge && !_0024xqc(wuDaoCupEntryInfo, sectId, _1))
 			{
 				return false;
 			}
@@ -620,20 +620,20 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public IEnumerable<BattleType> _0024nFd()
+	public IEnumerable<BattleType> _0024Pkd()
 	{
 		yield return BattleType.BattleType_WuDaoCup;
 	}
 
-	public bool _0024NFd(BattleType _1, out int _1)
+	public bool _0024qkd(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	public IEnumerable<int> _0024oFd(BattleType _1)
+	public IEnumerable<int> _0024Qkd(BattleType _1)
 	{
-		int num = m_compBattleBase._0024Gfd(0);
+		int num = m_compBattleBase._0024IJd(0);
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(num);
 		if (configDataWuDaoCupLevelInfo == null)
 		{
@@ -644,10 +644,10 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		{
 			yield break;
 		}
-		foreach (IStaticActor item2 in m_compCharacterBase._0024AhD())
+		foreach (IStaticActor item2 in m_compCharacterBase._0024QmD())
 		{
-			int num2 = item2._0024QeC();
-			CareerType item = _0024IMc(num2);
+			int num2 = item2._0024MIC();
+			CareerType item = _0024AQc(num2);
 			if (configDataWuDaoCupSectInfo.BannedCareers.Contains((int)item))
 			{
 				yield return num2;
@@ -655,33 +655,33 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		}
 	}
 
-	public BattleBase _0024OFd(BattleType _1, IPropertiesCalculaterPool _1 = null)
+	public BattleBase _0024rkd(BattleType _1, IPropertiesCalculaterPool _1 = null)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	public void _0024pFd(BattleType _1)
+	public void _0024Rkd(BattleType _1)
 	{
 	}
 
-	public void _0024PFd(BattleType _1, out int _1)
+	public void _0024skd(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	public BattleCamp _0024qFd(BattleType _1)
+	public BattleCamp _0024Skd(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	public bool _0024QFd(BattleType _1)
+	public bool _0024tkd(BattleType _1)
 	{
 		return true;
 	}
 
-	public bool _0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	public bool _0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
-		int num = m_compBattleBase._0024Gfd(0);
+		int num = m_compBattleBase._0024IJd(0);
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(num);
 		if (configDataWuDaoCupLevelInfo == null)
 		{
@@ -698,7 +698,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		{
 			foreach (PlayerTeamBattleFormationInfo.Item item2 in _1)
 			{
-				CareerType item = _0024IMc(item2.m_charIntanceInfo.m_charId);
+				CareerType item = _0024AQc(item2.m_charIntanceInfo.m_charId);
 				if (configDataWuDaoCupSectInfo.BannedCareers.Contains((int)item))
 				{
 					_1 = 15768;
@@ -711,7 +711,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			Dictionary<int, int> dictionary = new Dictionary<int, int>();
 			foreach (PlayerTeamBattleFormationInfo.Item item3 in _1)
 			{
-				int key = (int)_0024IMc(item3.m_charIntanceInfo.m_charId);
+				int key = (int)_0024AQc(item3.m_charIntanceInfo.m_charId);
 				dictionary.TryGetValue(key, out var value);
 				dictionary.set_Item(key, value + 1);
 				if (dictionary.get_Item(key) > configDataWuDaoCupSectInfo.CareerActorMax)
@@ -725,28 +725,28 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return true;
 	}
 
-	public bool _0024uEd(BattleType _1)
+	public bool _0024wjd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	public void _0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	public void _0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	public void _0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
 	}
 
-	public void _0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	public void _0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		int num = m_compBattleBase._0024Gfd(0);
-		int num2 = m_compBattleBase._0024Gfd(2);
+		int num = m_compBattleBase._0024IJd(0);
+		int num2 = m_compBattleBase._0024IJd(2);
 		if (ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(num) == null)
 		{
 			return;
@@ -763,7 +763,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 			{
 				continue;
 			}
-			int num3 = m_dcBase._0024GDE(num2, sectId);
+			int num3 = m_dcBase._0024xKE(num2, sectId);
 			if (num3 <= 0)
 			{
 				continue;
@@ -788,9 +788,9 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		}
 	}
 
-	public void _0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	public void _0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		int num = m_compBattleBase._0024Gfd(0);
+		int num = m_compBattleBase._0024IJd(0);
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(num);
 		if (configDataWuDaoCupLevelInfo == null)
 		{
@@ -826,9 +826,9 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		}
 	}
 
-	public IEnumerable<int> _0024TFd(BattleType _1)
+	public IEnumerable<int> _0024wkd(BattleType _1)
 	{
-		int num = m_compBattleBase._0024Gfd(0);
+		int num = m_compBattleBase._0024IJd(0);
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(num);
 		if (configDataWuDaoCupLevelInfo == null || configDataWuDaoCupLevelInfo.AffixList == null)
 		{
@@ -846,7 +846,7 @@ public abstract class GamePlayerCompWuDaoCupBase : GamePlayerCompBase, IGamePlay
 		return list;
 	}
 
-	protected CareerType _0024IMc(int _1)
+	protected CareerType _0024AQc(int _1)
 	{
 		return ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1)?.Career ?? ((CareerType)(-1));
 	}

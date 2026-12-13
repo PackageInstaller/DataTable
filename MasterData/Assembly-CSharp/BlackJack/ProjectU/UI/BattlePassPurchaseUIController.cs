@@ -103,7 +103,7 @@ public class BattlePassPurchaseUIController : UIControllerBase
 
 	private void UpdateMiddlePanel(ConfigDataBattlePassInfo _1)
 	{
-		ConfigDataUtils._0024kGb(_1.RewardNameStrKey);
+		ConfigDataUtils._0024MGb(_1.RewardNameStrKey);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.RewardItemId);
 		m_noSkinItemCtrl.SetItemInfo(configDataItemInfo);
 		m_noSkinItemCount.SetTextSafely("X" + _1.RewardQuantShow);

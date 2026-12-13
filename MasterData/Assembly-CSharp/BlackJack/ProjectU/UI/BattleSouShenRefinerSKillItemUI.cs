@@ -13,7 +13,7 @@ public class BattleSouShenRefinerSKillItemUI : UIControllerBase, IDragHandler, I
 		if (CanUse())
 		{
 			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleRefinerSKillOnDrag, this, vector);
+			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleRefinerSKillOnDrag, this, vector);
 		}
 	}
 
@@ -22,7 +22,7 @@ public class BattleSouShenRefinerSKillItemUI : UIControllerBase, IDragHandler, I
 		if (CanUse())
 		{
 			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleRefinerSKillDragBegin, this, vector);
+			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleRefinerSKillDragBegin, this, vector);
 		}
 	}
 
@@ -31,7 +31,7 @@ public class BattleSouShenRefinerSKillItemUI : UIControllerBase, IDragHandler, I
 		if (CanUse())
 		{
 			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleRefinerSKillDragEnd, this, vector);
+			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleRefinerSKillDragEnd, this, vector);
 		}
 	}
 
@@ -45,7 +45,7 @@ public class BattleSouShenRefinerSKillItemUI : UIControllerBase, IDragHandler, I
 		{
 			return false;
 		}
-		if (!BattleCardGameHelper.GetPlayerRefiner()._0024zhA(out var _))
+		if (!BattleCardGameHelper.GetPlayerRefiner()._0024whA(out var _))
 		{
 			return false;
 		}

@@ -452,7 +452,7 @@ public sealed class ConfigDataOldRegionLevelInfo : IMessage<ConfigDataOldRegionL
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string AttributeDescStrKey
@@ -467,7 +467,7 @@ public sealed class ConfigDataOldRegionLevelInfo : IMessage<ConfigDataOldRegionL
 		}
 	}
 
-	public string Attribute => ConfigDataUtils._0024kGb(AttributeDescStrKey);
+	public string Attribute => ConfigDataUtils._0024MGb(AttributeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataOldRegionLevelInfo()

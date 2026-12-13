@@ -74,7 +74,7 @@ public class FlopGameFaBaoMissionItemUIController : UIControllerBase
 			ConfigDataMissionInfo missionCfg = _1.missionCfg;
 			if (missionCfg != null)
 			{
-				m_conditionTxt.text = ConfigDataUtils._0024kGb(missionCfg.DescStrKey);
+				m_conditionTxt.text = ConfigDataUtils._0024MGb(missionCfg.DescStrKey);
 			}
 			else
 			{
@@ -104,10 +104,10 @@ public class FlopGameFaBaoMissionItemUIController : UIControllerBase
 		if (_1 != null)
 		{
 			ILBGamePlayerProcessingMissionBase mission = _1.mission;
-			bool flag = mission?._0024hBe() ?? false;
+			bool flag = mission?._0024tHe() ?? false;
 			bool flag2 = mission == null;
-			int num = ((_1.missionCfg == null) ? 1 : Mathf.Max(1, _1.missionCfg._0024Pjb(0)));
-			int num2 = mission?._0024HBe() ?? num;
+			int num = ((_1.missionCfg == null) ? 1 : Mathf.Max(1, _1.missionCfg._0024tjb(0)));
+			int num2 = mission?._0024THe() ?? num;
 			if (flag2 | flag)
 			{
 				m_progressImg.fillAmount = 1f;

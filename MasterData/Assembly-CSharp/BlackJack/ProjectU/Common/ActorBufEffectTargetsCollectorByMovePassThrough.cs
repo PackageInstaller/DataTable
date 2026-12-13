@@ -12,9 +12,9 @@ public class ActorBufEffectTargetsCollectorByMovePassThrough : ActorBufEffectTar
 		_0024mi = _1;
 	}
 
-	public override void _0024vFC()
+	public override void _0024RkC()
 	{
-		MovePassThroughInfo movePassThroughInfo = m_buf._0024El()._0024tYC();
+		MovePassThroughInfo movePassThroughInfo = m_buf._0024El()._0024vdd();
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		if (_0024mi == 0)
 		{
@@ -28,11 +28,11 @@ public class ActorBufEffectTargetsCollectorByMovePassThrough : ActorBufEffectTar
 				{
 					break;
 				}
-				if (_0024mi == 2 && BattleTeamTypeRelationship._0024FyA(m_buf._0024al(), passThroughActor))
+				if (_0024mi == 2 && BattleTeamTypeRelationship._0024hyA(m_buf._0024al(), passThroughActor))
 				{
 					list.Add(passThroughActor);
 				}
-				if (_0024mi == 1 && !BattleTeamTypeRelationship._0024FyA(m_buf._0024al(), passThroughActor))
+				if (_0024mi == 1 && !BattleTeamTypeRelationship._0024hyA(m_buf._0024al(), passThroughActor))
 				{
 					list.Add(passThroughActor);
 				}

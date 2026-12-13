@@ -19,21 +19,21 @@ public class PutCardIntoHandProcessClip : ActionProcessClip
 		}
 		else if (actionProcessPutCardIntoHand.m_controllerId != Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId)
 		{
-			Singleton<SouShenBattleClientManager>.Instance.AddCardToHand(actionProcessPutCardIntoHand.m_controllerId, actionProcessPutCardIntoHand.m_card._0024NLA());
-			Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattlePlayerInfoChange);
+			Singleton<SouShenBattleClientManager>.Instance.AddCardToHand(actionProcessPutCardIntoHand.m_controllerId, actionProcessPutCardIntoHand.m_card._0024sLA());
+			Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
 			End();
 		}
 		else
 		{
 			Debug.Log("PutCardIntoHandProcessClip start");
 			bool flag = actionProcessPutCardIntoHand.m_src != SouShenCardSrcType.Get;
-			Singleton<EventManager>.Instance._0024tNb<BattleSouShenCard, bool, Action>(EventID.SouShenBattlePutCardIntoHand, actionProcessPutCardIntoHand.m_card, flag, OnPlayEnd);
+			Singleton<EventManager>.Instance._0024WNb<BattleSouShenCard, bool, Action>(EventID.SouShenBattlePutCardIntoHand, actionProcessPutCardIntoHand.m_card, flag, OnPlayEnd);
 		}
 	}
 
 	private void OnPlayEnd()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattlePlayerInfoChange);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
 		End();
 	}
 }

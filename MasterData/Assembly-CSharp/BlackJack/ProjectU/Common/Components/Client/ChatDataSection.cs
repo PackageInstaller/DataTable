@@ -16,9 +16,9 @@ public class ChatDataSection : ChatDataSectionBase, IClientDataSection, IDataSec
 		m_bannedType = chatDataSectionNtf.BannedType;
 		foreach (ProChatReportEntry chatReportEntry in chatDataSectionNtf.ChatReportEntries)
 		{
-			m_chatReportEntries.Add(PBTransformer._0024dyb(chatReportEntry));
+			m_chatReportEntries.Add(PBTransformer._0024Iyb(chatReportEntry));
 		}
 		m_recentChatPlayerList.AddRange(chatDataSectionNtf.RecentChatPlayerList);
-		_0024jcb((ushort)chatDataSectionNtf.Version, (ushort)chatDataSectionNtf.Version);
+		_0024Kcb((ushort)chatDataSectionNtf.Version, (ushort)chatDataSectionNtf.Version);
 	}
 }

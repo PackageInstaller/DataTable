@@ -79,7 +79,7 @@ public class BattleVoteRetreatUIController : UIControllerBase
 				commonUIStateController.SetToUIStateExtra("Wait");
 			}
 		}
-		if (!_1._0024QBb(BattleStaticVar.hostTeamControllerId))
+		if (!_1._0024sBb(BattleStaticVar.hostTeamControllerId))
 		{
 			m_bottomUIState.SetToUIStateExtra("ShowButtons");
 		}
@@ -95,7 +95,7 @@ public class BattleVoteRetreatUIController : UIControllerBase
 		{
 			_1 = 0;
 		}
-		m_refuseTimeText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleVoteOfRefuseText), _1);
+		m_refuseTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleVoteOfRefuseText), _1);
 	}
 
 	public void UpdateVoteResult(bool _1)

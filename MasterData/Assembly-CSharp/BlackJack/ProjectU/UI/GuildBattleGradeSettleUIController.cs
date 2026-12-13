@@ -189,19 +189,19 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 		m_protectRemainTimeText.text = (_1 + 1).ToString();
 		if (m_preGrade == GuildBattleGrade.GuildBattleGrade_Bronze && m_preStarCount <= 0 && m_starShouldChangeCount < 0)
 		{
-			m_starCanNotChangeTip.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleGradeCanNotDownTip);
+			m_starCanNotChangeTip.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleGradeCanNotDownTip);
 		}
 		else if (m_preGrade == GuildBattleGrade.GuildBattleGrade_Peak && m_preStarCount >= 5 && m_starShouldChangeCount > 0)
 		{
-			m_starCanNotChangeTip.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleGradeCanNotUpTip);
+			m_starCanNotChangeTip.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleGradeCanNotUpTip);
 		}
 		m_plusStarText.text = string.Format((m_starShouldChangeCount >= 0) ? "+{0}" : "{0}", m_starShouldChangeCount);
 		m_plusStarCtrl.SetToUIStateExtra("Show", true);
 		m_clickTip.text = _1 switch
 		{
-			GuildBattleGetRewardState.AlreadyGet => ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleGottenSeasonRewardTip), 
-			GuildBattleGetRewardState.CanGet => ConfigDataUtils._0024KGb(StringTableId.StringTableId_ClickAndGetRewardTip), 
-			_ => ConfigDataUtils._0024KGb(StringTableId.StringTableId_ClickAndContinueTip), 
+			GuildBattleGetRewardState.AlreadyGet => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleGottenSeasonRewardTip), 
+			GuildBattleGetRewardState.CanGet => ConfigDataUtils._0024nGb(StringTableId.StringTableId_ClickAndGetRewardTip), 
+			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_ClickAndContinueTip), 
 		};
 	}
 

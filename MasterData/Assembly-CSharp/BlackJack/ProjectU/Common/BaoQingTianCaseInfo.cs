@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class BaoQingTianCaseInfo
 {
 	[CompilerGenerated]
-	private int _0024zY;
+	private int _0024cz;
 
 	public List<int> CaseDescriptIds = new List<int>();
 
@@ -18,19 +18,19 @@ public class BaoQingTianCaseInfo
 	public List<BaoQingTianQuestionInfo> QuestionInfos = new List<BaoQingTianQuestionInfo>();
 
 	[CompilerGenerated]
-	private bool _0024ZY;
+	private bool _0024Cz;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zY;
+			return _0024cz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zY = value;
+			_0024cz = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class BaoQingTianCaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZY;
+			return _0024Cz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZY = value;
+			_0024Cz = value;
 		}
 	}
 
@@ -60,7 +60,7 @@ public class BaoQingTianCaseInfo
 		IsCompletedCourtBattle = false;
 	}
 
-	public BaoQingTianQuestionInfo _0024vDb(int _1)
+	public BaoQingTianQuestionInfo _0024WDb(int _1)
 	{
 		return QuestionInfos.Find((BaoQingTianQuestionInfo baoQingTianQuestionInfo) => baoQingTianQuestionInfo.Id == _1);
 	}

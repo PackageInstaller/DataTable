@@ -70,7 +70,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		StoreUtil.QueryVoucherNum();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		InitParam(_1);
 		RegisterEvent();
 		return base.OnStart(_1, _1);
@@ -82,7 +82,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		StoreUtil.QueryVoucherNum();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		InitParam(_1);
 		RegisterEvent();
 		return base.OnResume(_1, _1);
@@ -100,7 +100,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		}
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		InitParam(_1);
 		return base.OnNewIntent(_1, _1);
 	}
@@ -164,16 +164,16 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 			{
 				continue;
 			}
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD((int)storeId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)storeId);
 			if (fixedStore == null)
 			{
 				continue;
 			}
-			foreach (FixedStoreItem item in fixedStore._0024Hib())
+			foreach (FixedStoreItem item in fixedStore._0024kib())
 			{
-				if (item != null && item._0024kHb() != null)
+				if (item != null && item._0024MHb() != null)
 				{
-					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024kHb().ItemId);
+					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024MHb().ItemId);
 					if (configDataItemInfo != null)
 					{
 						list.Add(configDataItemInfo.ItemIcon);
@@ -359,11 +359,11 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 	{
 		if (HasNewGood(StoreId.StoreId_Privilege))
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI, 1);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI, 1);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI, 0);
 		}
 	}
 
@@ -371,11 +371,11 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 	{
 		if (HasNewGood(StoreId.StoreId_LevelGift))
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_LEVEL, 1);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_LEVEL, 1);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_LEVEL, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_LEVEL, 0);
 		}
 	}
 
@@ -383,86 +383,86 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 	{
 		int num = (HasNewGood(StoreId.StoreId_NewPlayerLimitGift) ? 1 : 0);
 		int num2 = (HasNewGood(StoreId.StoreId_NewPlayerLimitGiftFree) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NEWPLAYERLIMITGIFT, Math.Min(1, num + num2));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NEWPLAYERLIMITGIFT, Math.Min(1, num + num2));
 	}
 
 	public static void UpdateRedPoint()
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		int  = 0;
-		if (playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_FixedStore, out ))
+		if (playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_FixedStore, out ))
 		{
 			if (HasNewGood(StoreId.StoreId_Crystal))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_CRYSTAL, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_CRYSTAL, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_CRYSTAL, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_CRYSTAL, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_PrestigeShop))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_PRESTIGE, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_PRESTIGE, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_PRESTIGE, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_PRESTIGE, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_Memory))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_MEMORY, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_MEMORY, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_MEMORY, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_MEMORY, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_Equipment))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_EQUIP, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_EQUIP, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_EQUIP, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_EQUIP, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_Gift))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NORMAL, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NORMAL, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NORMAL, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_NORMAL, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_SpGift))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_BackGift))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_BACK, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_BACK, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_BACK, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_BACK, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_GateShop))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_GATE, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_GATE, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_GATE, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_GATE, 0);
 			}
 			if (HasNewGood(StoreId.StoreId_OldWorldClassic))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_OldWORLDCLASSIC, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_OldWORLDCLASSIC, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_OldWORLDCLASSIC, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_STORE_GOLDSTORE_OldWORLDCLASSIC, 0);
 			}
 			UpdatePrivilegeRedPoint();
 			UpdateLevelGiftRedPoint();
@@ -489,7 +489,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 			}
 			if (configDataGiftStoreItemInfo.StoreId == _1 && (configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_Item || configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_BackFlow || configDataGiftStoreItemInfo.GiftType == GiftType.GiftType_Collection) && GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = playerContext.GamePlayer._0024TTD(configDataGiftStoreItemInfo.ID);
+				GiftStoreItem giftStoreItem = playerContext.GamePlayer._0024lzD(configDataGiftStoreItemInfo.ID);
 				return StoreGiftPanel.IsValidGiftGood(configDataGiftStoreItemInfo, giftStoreItem, currServerTime);
 			}
 			return false;
@@ -500,12 +500,12 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 			return false;
 		default:
 		{
-			FixedStore fixedStore = playerContext.GamePlayer._0024nOD((int)_1);
+			FixedStore fixedStore = playerContext.GamePlayer._0024duD((int)_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 			if (fixedStoreItem == null)
 			{
 				return false;
@@ -523,7 +523,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		}
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		DateTime currServerTime = playerContext.GetCurrServerTime();
-		int num = playerContext.GamePlayer._0024VdD();
+		int num = playerContext.GamePlayer._0024uiD();
 		switch (_1)
 		{
 		case StoreId.StoreId_Gift:
@@ -534,11 +534,11 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		{
 			foreach (KeyValuePair<int, ConfigDataGiftStoreItemInfo> item in ConfigDataLoader.Instance.GetAllConfigDataGiftStoreItemInfo())
 			{
-				if (item.Value.StoreId != _1 || (item.Value.GiftType != GiftType.GiftType_Item && item.Value.GiftType != GiftType.GiftType_BackFlow && item.Value.GiftType != GiftType.GiftType_Collection) || !GameStaticVar.gamePlayer._0024GSd(item.Value) || !GameDoPay.CheckGoods(item.Value.CommodityID))
+				if (item.Value.StoreId != _1 || (item.Value.GiftType != GiftType.GiftType_Item && item.Value.GiftType != GiftType.GiftType_BackFlow && item.Value.GiftType != GiftType.GiftType_Collection) || !GameStaticVar.gamePlayer._0024lxd(item.Value) || !GameDoPay.CheckGoods(item.Value.CommodityID))
 				{
 					continue;
 				}
-				GiftStoreItem giftStoreItem = playerContext.GamePlayer._0024TTD(item.Value.ID);
+				GiftStoreItem giftStoreItem = playerContext.GamePlayer._0024lzD(item.Value.ID);
 				if (!StoreGiftPanel.IsValidGiftGood(item.Value, giftStoreItem, currServerTime) || item.Value.ShowStartDateTime > currServerTime || item.Value.ShowEndDateTime <= currServerTime)
 				{
 					continue;
@@ -557,20 +557,20 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 			StoreId fixedStoreIdByGift = StoreGiftUtility.GetFixedStoreIdByGift(_1);
 			if (fixedStoreIdByGift != StoreId.StoreId_None)
 			{
-				FixedStore fixedStore2 = playerContext.GamePlayer._0024nOD((int)fixedStoreIdByGift);
+				FixedStore fixedStore2 = playerContext.GamePlayer._0024duD((int)fixedStoreIdByGift);
 				if (fixedStore2 == null)
 				{
 					return false;
 				}
-				foreach (FixedStoreItem item2 in fixedStore2._0024Hib())
+				foreach (FixedStoreItem item2 in fixedStore2._0024kib())
 				{
-					if (StoreGoldPanel.IsShouldShow(item2) && !item2._0024THb())
+					if (StoreGoldPanel.IsShouldShow(item2) && !item2._0024wHb())
 					{
-						if (item2.LockType == StoreItemUnlockType.StoreItemUnlockType_None && StoreGiftWareItem.IsNew(item2._0024JHb(), StoreGoldWareItem.StoreItemRefreshTurnID(item2), _1: false, GameFunctionType.GameFunctionType_FixedStore))
+						if (item2.LockType == StoreItemUnlockType.StoreItemUnlockType_None && StoreGiftWareItem.IsNew(item2._0024mHb(), StoreGoldWareItem.StoreItemRefreshTurnID(item2), _1: false, GameFunctionType.GameFunctionType_FixedStore))
 						{
 							return true;
 						}
-						if (fixedStoreIdByGift == StoreId.StoreId_LevelGiftFree && num >= item2.Cfg.PlayerBuyMinLevel && item2._0024lHb(currServerTime) <= 0)
+						if (fixedStoreIdByGift == StoreId.StoreId_LevelGiftFree && num >= item2.Cfg.PlayerBuyMinLevel && item2._0024NHb(currServerTime) <= 0)
 						{
 							return true;
 						}
@@ -582,15 +582,15 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		case StoreId.StoreId_Privilege:
 		{
 			List<int> _4 = new List<int>();
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_MonthCard, 0, out _4);
-			bool flag2 = playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_MonthCard, currServerTime.DayOfYear);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_MonthCard, 0, out _4);
+			bool flag2 = playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_MonthCard, currServerTime.DayOfYear);
 			foreach (KeyValuePair<int, ConfigDataGiftStoreItemInfo> item3 in ConfigDataLoader.Instance.GetAllConfigDataGiftStoreItemInfo())
 			{
 				if (item3.Value.StoreId != StoreId.StoreId_Privilege)
 				{
 					continue;
 				}
-				MonthCard monthCard = playerContext.GamePlayer._0024IuD(item3.Value.GiftParams1);
+				MonthCard monthCard = playerContext.GamePlayer._0024aZD(item3.Value.GiftParams1);
 				if (monthCard != null)
 				{
 					TimeSpan timeSpan = monthCard.ExpiredTime - currServerTime;
@@ -608,12 +608,12 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		}
 		default:
 		{
-			FixedStore fixedStore = playerContext.GamePlayer._0024nOD((int)_1);
+			FixedStore fixedStore = playerContext.GamePlayer._0024duD((int)_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			foreach (FixedStoreItem item4 in fixedStore._0024Hib())
+			foreach (FixedStoreItem item4 in fixedStore._0024kib())
 			{
 				if (!StoreGoldPanel.IsShouldShow(item4) || item4.LockType != StoreItemUnlockType.StoreItemUnlockType_None || (_1 == StoreId.StoreId_SkinHero && !StoreSkinPanel.IsValidSkinGood(item4)))
 				{
@@ -621,12 +621,12 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 				}
 				if (_1 == StoreId.StoreId_OldWorldClassic)
 				{
-					if (StoreGiftWareItem.IsNew(item4._0024JHb(), StoreGoldWareItem.StoreItemRefreshTurnID(item4), _1: false, GameFunctionType.GameFunctionType_OldWorldClassicShop))
+					if (StoreGiftWareItem.IsNew(item4._0024mHb(), StoreGoldWareItem.StoreItemRefreshTurnID(item4), _1: false, GameFunctionType.GameFunctionType_OldWorldClassicShop))
 					{
 						return true;
 					}
 				}
-				else if (StoreGoldWareItem.IsNew(item4._0024JHb()))
+				else if (StoreGoldWareItem.IsNew(item4._0024mHb()))
 				{
 					return true;
 				}
@@ -656,7 +656,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 				{
 					continue;
 				}
-				GiftStoreItem giftStoreItem = playerContext.GamePlayer._0024TTD(item.Value.ID);
+				GiftStoreItem giftStoreItem = playerContext.GamePlayer._0024lzD(item.Value.ID);
 				if (!StoreGiftPanel.IsValidGiftGood(item.Value, giftStoreItem, currServerTime) || item.Value.ShowStartDateTime > currServerTime || item.Value.ShowEndDateTime <= currServerTime)
 				{
 					continue;
@@ -674,22 +674,22 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 			}
 			if (_1 == StoreId.StoreId_SpGift)
 			{
-				FixedStore fixedStore2 = playerContext.GamePlayer._0024nOD(28);
+				FixedStore fixedStore2 = playerContext.GamePlayer._0024duD(28);
 				if (fixedStore2 == null)
 				{
 					return 0;
 				}
-				foreach (FixedStoreItem item2 in fixedStore2._0024Hib())
+				foreach (FixedStoreItem item2 in fixedStore2._0024kib())
 				{
-					if (StoreGoldPanel.IsShouldShow(item2) && !item2._0024THb() && item2.LockType == StoreItemUnlockType.StoreItemUnlockType_None && StoreGiftWareItem.IsNew(item2._0024JHb(), StoreGoldWareItem.StoreItemRefreshTurnID(item2), _1: false, GameFunctionType.GameFunctionType_FixedStore))
+					if (StoreGoldPanel.IsShouldShow(item2) && !item2._0024wHb() && item2.LockType == StoreItemUnlockType.StoreItemUnlockType_None && StoreGiftWareItem.IsNew(item2._0024mHb(), StoreGoldWareItem.StoreItemRefreshTurnID(item2), _1: false, GameFunctionType.GameFunctionType_FixedStore))
 					{
-						return item2._0024JHb();
+						return item2._0024mHb();
 					}
 				}
 			}
 			return 0;
 		case StoreId.StoreId_Privilege:
-			if (playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_MonthCard, currServerTime.DayOfYear))
+			if (playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_MonthCard, currServerTime.DayOfYear))
 			{
 				return 0;
 			}
@@ -699,7 +699,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 				{
 					continue;
 				}
-				MonthCard monthCard = playerContext.GamePlayer._0024IuD(item3.Value.GiftParams1);
+				MonthCard monthCard = playerContext.GamePlayer._0024aZD(item3.Value.GiftParams1);
 				if (monthCard != null)
 				{
 					TimeSpan timeSpan = monthCard.ExpiredTime - currServerTime;
@@ -712,16 +712,16 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 			return 0;
 		default:
 		{
-			FixedStore fixedStore = playerContext.GamePlayer._0024nOD((int)_1);
+			FixedStore fixedStore = playerContext.GamePlayer._0024duD((int)_1);
 			if (fixedStore == null)
 			{
 				return 0;
 			}
-			foreach (FixedStoreItem item4 in fixedStore._0024Hib())
+			foreach (FixedStoreItem item4 in fixedStore._0024kib())
 			{
-				if (StoreGoldPanel.IsShouldShow(item4) && item4.LockType == StoreItemUnlockType.StoreItemUnlockType_None && (_1 != StoreId.StoreId_SkinHero || StoreSkinPanel.IsValidSkinGood(item4)) && StoreGoldWareItem.IsNew(item4._0024JHb()))
+				if (StoreGoldPanel.IsShouldShow(item4) && item4.LockType == StoreItemUnlockType.StoreItemUnlockType_None && (_1 != StoreId.StoreId_SkinHero || StoreSkinPanel.IsValidSkinGood(item4)) && StoreGoldWareItem.IsNew(item4._0024mHb()))
 				{
-					return item4._0024JHb();
+					return item4._0024mHb();
 				}
 			}
 			return 0;
@@ -772,7 +772,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		}
 		if (gameFunctionType != GameFunctionType.GameFunctionType_None)
 		{
-			flag = playerContext.GamePlayer._0024lpD(gameFunctionType, out _2);
+			flag = playerContext.GamePlayer._0024bUD(gameFunctionType, out _2);
 			if (_1 && !flag)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(gameFunctionType);
@@ -782,19 +782,19 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 		{
 		case StoreId.StoreId_Union:
 		{
-			bool flag2 = playerContext.GamePlayer._0024HSd() != null;
+			bool flag2 = playerContext.GamePlayer._0024mxd() != null;
 			if ((_1 & flag) && !flag2)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NeedJoinGuild));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NeedJoinGuild));
 			}
 			flag &= flag2;
 			break;
 		}
 		case StoreId.StoreId_Memory:
 			flag = false;
-			foreach (IStaticActor item in playerContext.GamePlayer._0024AhD())
+			foreach (IStaticActor item in playerContext.GamePlayer._0024QmD())
 			{
-				if (item._0024dGd())
+				if (item._0024Fld())
 				{
 					flag = true;
 					break;
@@ -802,7 +802,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 			}
 			if (_1 && !flag)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterFullLevelTip1));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterFullLevelTip1));
 			}
 			break;
 		case StoreId.StoreId_RechargeActivity:
@@ -822,7 +822,7 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 	{
 		if (_1 == 5009 && _1 != null)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal, _1._0024pHb());
+			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal, _1._0024RHb());
 		}
 		else
 		{
@@ -834,13 +834,13 @@ public sealed class StoreUITask(string _1) : UITask(_1)
 	{
 		if (_1 == 5009)
 		{
-			FixedStore fixedStore = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024nOD(_1);
+			FixedStore fixedStore = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024duD(_1);
 			if (fixedStore != null)
 			{
-				FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+				FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 				if (fixedStoreItem != null)
 				{
-					TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal, fixedStoreItem._0024pHb());
+					TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal, fixedStoreItem._0024RHb());
 					return;
 				}
 			}

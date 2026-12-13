@@ -79,7 +79,7 @@ public sealed class CharacterSoulIconUIController : UIControllerBase
 		num = config.OpenSlotEnhanceLevels.get_Item(_1);
 		m_levelTxt.text = num.ToString();
 		_ = _1.EnhanceLevel;
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = _1._0024Did()[_1];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = _1._0024gMd()[_1];
 		WeaponSlotStatus key = keyValuePair.Key;
 		SoulItemInfo value = keyValuePair.Value;
 		m_propstateCtrl.SetActiveSafely(_1: false);
@@ -133,9 +133,9 @@ public sealed class CharacterSoulIconUIController : UIControllerBase
 
 	public void UpdateRedPoint()
 	{
-		m_redPointComponent._0024Dpb(0, WeaponInfo.CharacterId, _1: false);
-		m_redPointComponent._0024Dpb(1, SlotIndex);
-		m_redPointComponent._0024cpb();
+		m_redPointComponent._0024hpb(0, WeaponInfo.CharacterId, _1: false);
+		m_redPointComponent._0024hpb(1, SlotIndex);
+		m_redPointComponent._0024Fpb();
 	}
 
 	public void ShowSlotOpening()

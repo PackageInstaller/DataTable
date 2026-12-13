@@ -173,7 +173,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_canTriggerEvent = true;
-			m_gameInfo = GameStaticVar.gamePlayer._0024TUD();
+			m_gameInfo = GameStaticVar.gamePlayer._0024lae();
 			m_playVoiceLevelList.Clear();
 			System.Random random = new System.Random(m_gameInfo.RandomSeed);
 			int num = -1;
@@ -329,7 +329,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 	private void OnGameEnd(UIControllerBase _1)
 	{
 		Debug.Log("XiYouRogueUITask.OnGameEnd");
-		if (GameStaticVar.gamePlayer._0024TUD() != null)
+		if (GameStaticVar.gamePlayer._0024lae() != null)
 		{
 			return;
 		}
@@ -406,10 +406,10 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 			{
 				if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.XiYouSkipEvent))
 				{
-					MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XiYouRogueSkipEventTip), CompleteCurEvent, null, (bool flag) =>
+					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiYouRogueSkipEventTip), CompleteCurEvent, null, (bool flag) =>
 					{
 						MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.XiYouSkipEvent, !flag);
-					}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+					}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 				}
 				else
 				{
@@ -447,7 +447,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 				}
 				else if (xiYouWayPointEventCompleteNetTask2.Result == 0)
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+					Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 				}
 			}
 		};
@@ -553,15 +553,15 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024qNb(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnBagItemChange);
 		GameStaticVar.playerContext.EventOnXiyouWayPointGetRewardAck += OnGetRewardAck;
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnBagItemChange);
 		GameStaticVar.playerContext.EventOnXiyouWayPointGetRewardAck -= OnGetRewardAck;
 	}
 

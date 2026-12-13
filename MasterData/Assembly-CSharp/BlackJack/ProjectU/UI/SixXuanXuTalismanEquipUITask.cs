@@ -192,7 +192,7 @@ public class SixXuanXuTalismanEquipUITask : UITask
 	private void OnEquipChanged(List<int> _1)
 	{
 		int _2 = int.MinValue;
-		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024OYD(m_entryId, _1, out _2))
+		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024Mee(m_entryId, _1, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			StartUpdatePipeLine();

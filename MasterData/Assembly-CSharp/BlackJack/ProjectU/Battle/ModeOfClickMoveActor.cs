@@ -18,34 +18,34 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 		BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(_1, _1: true);
 		if (actorWithRawLocation != null && actorWithRawLocation.IsVisible)
 		{
-			ControllerId controllerId = BattleStaticVar.activeTeam._0024rHA();
-			int num = BattleStaticVar.activeTeam._0024JHA();
+			ControllerId controllerId = BattleStaticVar.activeTeam._0024oHA();
+			int num = BattleStaticVar.activeTeam._0024GHA();
 			if (actorWithRawLocation.ControllerId == controllerId && actorWithRawLocation.TeamId == num)
 			{
 				if (_1.ActionActor.ActorId == actorWithRawLocation.ActorId)
 				{
-					if (Grid2D._0024ZEb(_1.ActionActor.Location, _1.ActionActor.RawLocation))
+					if (Grid2D._0024bfb(_1.ActionActor.Location, _1.ActionActor.RawLocation))
 					{
 						_1.SwitchToShowOrHideActorDetailInfo();
 					}
 					return;
 				}
-				if (Singleton<BattleManager>.Instance.mainBattle._0024gWA(_1.ActionActor.ControllerId, _1.ActionActor.ActorId))
+				if (Singleton<BattleManager>.Instance.mainBattle._0024HWA(_1.ActionActor.ControllerId, _1.ActionActor.ActorId))
 				{
-					BattleHelper._0024bUb(_1.ActionActor.ActorId, _1.ActionActor.Location);
+					BattleHelper._0024FUb(_1.ActionActor.ActorId, _1.ActionActor.Location);
 				}
-				if (actorWithRawLocation._0024rtb() && ControllerUtility.HasControllerPermission(actorWithRawLocation))
+				if (actorWithRawLocation._0024Vtb() && ControllerUtility.HasControllerPermission(actorWithRawLocation))
 				{
-					if (_1.IsForceActorAction && !actorWithRawLocation.BattleActor._0024QEC())
+					if (_1.IsForceActorAction && !actorWithRawLocation.BattleActor._0024MjC())
 					{
-						string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectForceMoveActorTip);
+						string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
 						BattleActorInfo highestPriorityForceMoveActorInfo = _1.GetHighestPriorityForceMoveActorInfo();
 						TipWindowUITask.ShowTipWindow(string.Format(format, (highestPriorityForceMoveActorInfo != null) ? highestPriorityForceMoveActorInfo.Name : ""));
 						_1.SetUIState2SelectNormalActor(actorWithRawLocation);
 					}
-					else if (_1.IsForceActorAction && actorWithRawLocation.BattleActor._0024QEC() && actorWithRawLocation.BattleActor._0024KbC()._0024NHA() != null && actorWithRawLocation.BattleActor._0024KbC()._0024NHA() != actorWithRawLocation.BattleActor)
+					else if (_1.IsForceActorAction && actorWithRawLocation.BattleActor._0024MjC() && actorWithRawLocation.BattleActor._0024GFC()._0024KHA() != null && actorWithRawLocation.BattleActor._0024GFC()._0024KHA() != actorWithRawLocation.BattleActor)
 					{
-						string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectForceMoveActorTip);
+						string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
 						BattleActorInfo highestPriorityForceMoveActorInfo2 = _1.GetHighestPriorityForceMoveActorInfo();
 						TipWindowUITask.ShowTipWindow(string.Format(format2, (highestPriorityForceMoveActorInfo2 != null) ? highestPriorityForceMoveActorInfo2.Name : ""));
 						_1.SetUIState2SelectNormalActor(actorWithRawLocation);
@@ -55,7 +55,7 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 						_1.SetUIState2MoveActor(actorWithRawLocation, _1: true, _1: true, 5);
 					}
 				}
-				else if (ControllerUtility.HasControllerPermission(actorWithRawLocation) && actorWithRawLocation._0024Vtb())
+				else if (ControllerUtility.HasControllerPermission(actorWithRawLocation) && actorWithRawLocation._0024aTb())
 				{
 					_1.SwitchUIStateBetweenShouShenHandCardAndActorDetail(actorWithRawLocation);
 				}
@@ -68,28 +68,28 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 			if (!IsCanAttack(_1, actorWithRawLocation, ref _1) || _1.ActionActor.IsNeedExtraMove)
 			{
 				Singleton<BattleSceneGridManager>.Instance.ShowOrHideClickGrid(_1: true, _1);
-				if (Singleton<BattleManager>.Instance.mainBattle._0024gWA(_1.ActionActor.ControllerId, _1.ActionActor.ActorId))
+				if (Singleton<BattleManager>.Instance.mainBattle._0024HWA(_1.ActionActor.ControllerId, _1.ActionActor.ActorId))
 				{
-					BattleHelper._0024bUb(_1.ActionActor.ActorId, _1.ActionActor.Location);
+					BattleHelper._0024FUb(_1.ActionActor.ActorId, _1.ActionActor.Location);
 				}
 				_1.SetUIState2SelectNormalActor(actorWithRawLocation);
 				return;
 			}
-			if (!_1.ActionActor._0024Ytb(actorWithRawLocation))
+			if (!_1.ActionActor._0024dTb(actorWithRawLocation))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ImmuneEnemySelectTip);
 				return;
 			}
 			m_modeHandler = _1;
 			m_clickGrid = _1;
-			BattleGrid battleGrid = _1.ActionActor._0024KTb();
-			if (_1.ActionActor.NormalSkill._0024MOC(battleGrid).FindIndex((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024ZEb(battleGridInfo4Select.m_battleGrid._0024dH(), _1)) == -1)
+			BattleGrid battleGrid = _1.ActionActor._0024pTb();
+			if (_1.ActionActor.NormalSkill._0024jtC(battleGrid).FindIndex((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024bfb(battleGridInfo4Select.m_battleGrid._0024DH(), _1)) == -1)
 			{
-				BattleGrid battleGrid2 = Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1);
-				BattleGrid battleGrid3 = _1.ActionActor._0024QTb(battleGrid2, _1.ActionActor.RawLocation);
-				if (_1.ActionActor._0024HTb(battleGrid3._0024dH()))
+				BattleGrid battleGrid2 = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1);
+				BattleGrid battleGrid3 = _1.ActionActor._0024vTb(battleGrid2, _1.ActionActor.RawLocation);
+				if (_1.ActionActor._0024mTb(battleGrid3._0024DH()))
 				{
-					m_modeHandler.MoveEndShowPreBattleActorInfo(_1.ActionActor, actorWithRawLocation, FuncOfConfirm, FuncOfCancel, battleGrid3._0024dH());
+					m_modeHandler.MoveEndShowPreBattleActorInfo(_1.ActionActor, actorWithRawLocation, FuncOfConfirm, FuncOfCancel, battleGrid3._0024DH());
 				}
 			}
 			else
@@ -99,9 +99,9 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 			return;
 		}
 		bool flag = false;
-		foreach (BattleGridInfo4Move item in _1.ActionActor._0024pTb())
+		foreach (BattleGridInfo4Move item in _1.ActionActor._0024TTb())
 		{
-			if (item.m_stayable && !Grid2D._0024afb(item.m_battleGrid._0024dH(), _1))
+			if (item.m_stayable && !Grid2D._0024Bfb(item.m_battleGrid._0024DH(), _1))
 			{
 				flag = true;
 				break;
@@ -109,7 +109,7 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 		}
 		if (flag)
 		{
-			_1.ActionActor._0024HTb(_1);
+			_1.ActionActor._0024mTb(_1);
 			BattleUILayoutEnum commonButtonState = BattleUILayoutEnum.Actor_Skill;
 			if (_1.ActionActor.IsNeedExtraMove)
 			{
@@ -135,20 +135,20 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 		{
 			return false;
 		}
-		if (!_1.ActionActor._0024ztb(_1))
+		if (!_1.ActionActor._0024DTb(_1))
 		{
 			return false;
 		}
-		if (_1.ActionActor._0024Ntb(_1))
+		if (_1.ActionActor._0024stb(_1))
 		{
 			return false;
 		}
-		BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024xwA(_1);
+		BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024YwA(_1);
 		if (battleGrid == null)
 		{
 			return false;
 		}
-		List<BattleGridInfo4Attack> list = _1.ActionActor._0024PTb();
+		List<BattleGridInfo4Attack> list = _1.ActionActor._0024uTb();
 		foreach (BattleGridInfo4Attack item in list)
 		{
 			if (item.m_attackable)
@@ -157,7 +157,7 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 				{
 					return false;
 				}
-				if (Grid2D._0024ZEb(item.m_battleGrid._0024dH(), _1))
+				if (Grid2D._0024bfb(item.m_battleGrid._0024DH(), _1))
 				{
 					return true;
 				}
@@ -167,25 +167,25 @@ public class ModeOfClickMoveActor : ModeOfActionBase
 		if (_1.CharacterInfo.IsGiantism)
 		{
 			List<BattleGrid> list2 = new List<BattleGrid>();
-			if (battleGrid._0024nH())
+			if (battleGrid._0024NH())
 			{
 				list2.Add(battleGrid);
-				list2.AddRange(battleGrid._0024lH());
+				list2.AddRange(battleGrid._0024LH());
 			}
-			if (battleGrid._0024JH())
+			if (battleGrid._0024kH())
 			{
-				BattleGrid battleGrid2 = battleGrid._0024kH();
+				BattleGrid battleGrid2 = battleGrid._0024KH();
 				list2.Add(battleGrid2);
-				list2.AddRange(battleGrid2._0024lH());
+				list2.AddRange(battleGrid2._0024LH());
 			}
 			Grid2D rawLocation = _1.ActionActor.RawLocation;
 			int num = int.MaxValue;
 			foreach (BattleGrid item2 in list2)
 			{
-				Grid2D gridLocation = item2._0024dH();
-				if (list.Exists((BattleGridInfo4Attack battleGridInfo4Attack) => battleGridInfo4Attack.m_attackable && battleGridInfo4Attack.m_battleGrid != null && Grid2D._0024ZEb(battleGridInfo4Attack.m_battleGrid._0024dH(), gridLocation)))
+				Grid2D gridLocation = item2._0024DH();
+				if (list.Exists((BattleGridInfo4Attack battleGridInfo4Attack) => battleGridInfo4Attack.m_attackable && battleGridInfo4Attack.m_battleGrid != null && Grid2D._0024bfb(battleGridInfo4Attack.m_battleGrid._0024DH(), gridLocation)))
 				{
-					int num2 = Grid2D._0024YEb(gridLocation, rawLocation);
+					int num2 = Grid2D._0024afb(gridLocation, rawLocation);
 					if (num2 < num)
 					{
 						num = num2;

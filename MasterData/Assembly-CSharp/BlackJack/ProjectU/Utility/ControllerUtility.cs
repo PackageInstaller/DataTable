@@ -42,7 +42,7 @@ public class ControllerUtility
 
 	public static bool HasControllerPermission(BattleTeamBase _1)
 	{
-		ControllerId controllerId = _1._0024rHA();
+		ControllerId controllerId = _1._0024oHA();
 		if (!CheckIsActiveTeam(controllerId))
 		{
 			return false;
@@ -56,7 +56,7 @@ public class ControllerUtility
 		{
 			return false;
 		}
-		return BattleStaticVar.activeTeam._0024rHA() == _1;
+		return BattleStaticVar.activeTeam._0024oHA() == _1;
 	}
 
 	private static bool CheckPermission(ControllerId _1)
@@ -65,6 +65,6 @@ public class ControllerUtility
 		{
 			return true;
 		}
-		return PlayerContext.GamePlayer._0024Jfd(_1);
+		return PlayerContext.GamePlayer._0024LJd(_1);
 	}
 }

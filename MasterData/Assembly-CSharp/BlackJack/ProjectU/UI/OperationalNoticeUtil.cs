@@ -27,7 +27,7 @@ public class OperationalNoticeUtil
 		}
 		foreach (LBShareOperationalActivityBase item in allNotices)
 		{
-			if (item != null && !item._0024NCe())
+			if (item != null && !item._0024ZIe())
 			{
 				return false;
 			}
@@ -40,14 +40,14 @@ public class OperationalNoticeUtil
 		LBShareOperationalActivityBase notice = GetNotice(_1);
 		if (notice != null)
 		{
-			return !notice._0024NCe();
+			return !notice._0024ZIe();
 		}
 		return false;
 	}
 
 	public static bool NeedShowNoticeReward(ILBShareOperationalActivityBase _1)
 	{
-		if (_1 != null && !_1._0024NCe())
+		if (_1 != null && !_1._0024ZIe())
 		{
 			return Application.platform != RuntimePlatform.WindowsPlayer;
 		}
@@ -60,7 +60,7 @@ public class OperationalNoticeUtil
 		for (int num = notices.Count - 1; num >= 0; num--)
 		{
 			LBShareOperationalActivityBase lBShareOperationalActivityBase = notices.get_Item(num);
-			if (lBShareOperationalActivityBase == null || lBShareOperationalActivityBase._0024NCe())
+			if (lBShareOperationalActivityBase == null || lBShareOperationalActivityBase._0024ZIe())
 			{
 				notices.RemoveAt(num);
 			}
@@ -76,12 +76,12 @@ public class OperationalNoticeUtil
 		List<int> list = new List<int>();
 		foreach (LBShareOperationalActivityBase item in notices)
 		{
-			ConfigDataShareActivityInfo noticeConfig = GetNoticeConfig(item._0024DCe());
+			ConfigDataShareActivityInfo noticeConfig = GetNoticeConfig(item._0024PIe());
 			int num2 = noticeConfig?.ID ?? (-1);
-			bool flag = GameStaticVar.gamePlayer._0024lUd(GameFunctionType.GameFunctionType_ShareActivity, num2);
+			bool flag = GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_ShareActivity, num2);
 			if (noticeConfig != null && noticeConfig.VedioId > 0 && !flag)
 			{
-				GameStaticVar.gamePlayer._0024NUd(GameFunctionType.GameFunctionType_ShareActivity, num2);
+				GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_ShareActivity, num2);
 				list.Add(noticeConfig.VedioId);
 			}
 		}
@@ -137,9 +137,9 @@ public class OperationalNoticeUtil
 		{
 			return null;
 		}
-		foreach (ILBOperationalActivityBase item in projectUPlayerContext.GamePlayer._0024BTD())
+		foreach (ILBOperationalActivityBase item in projectUPlayerContext.GamePlayer._0024tYD())
 		{
-			if (item != null && item._0024ECe() != null && item._0024ECe().ShowPlayerLevel <= projectUPlayerContext.GamePlayer._0024VdD() && item._0024jCe(projectUPlayerContext.GetCurrServerTime()) && !item._0024ICe(projectUPlayerContext.GetCurrServerTime()) && item._0024ECe().ActivityType == OperationalActivityType.OperationalActivityType_ShareActivity && (_1 == 0L || _1 == item._0024DCe()))
+			if (item != null && item._0024QIe() != null && item._0024QIe().ShowPlayerLevel <= projectUPlayerContext.GamePlayer._0024uiD() && item._0024vIe(projectUPlayerContext.GetCurrServerTime()) && !item._0024UIe(projectUPlayerContext.GetCurrServerTime()) && item._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_ShareActivity && (_1 == 0L || _1 == item._0024PIe()))
 			{
 				return item as LBShareOperationalActivityBase;
 			}
@@ -154,7 +154,7 @@ public class OperationalNoticeUtil
 		{
 			return null;
 		}
-		int num = ((notice._0024ECe().OperationalActivityParms != null && notice._0024ECe().OperationalActivityParms.Count > 0) ? notice._0024ECe().OperationalActivityParms.get_Item(0).P1 : (-1));
+		int num = ((notice._0024QIe().OperationalActivityParms != null && notice._0024QIe().OperationalActivityParms.Count > 0) ? notice._0024QIe().OperationalActivityParms.get_Item(0).P1 : (-1));
 		if (num < 0)
 		{
 			return null;
@@ -169,9 +169,9 @@ public class OperationalNoticeUtil
 		{
 			return m_tmpList;
 		}
-		foreach (ILBOperationalActivityBase item2 in projectUPlayerContext.GamePlayer._0024BTD())
+		foreach (ILBOperationalActivityBase item2 in projectUPlayerContext.GamePlayer._0024tYD())
 		{
-			if (item2 != null && item2._0024ECe() != null && item2._0024ECe().ShowPlayerLevel <= projectUPlayerContext.GamePlayer._0024VdD() && item2._0024jCe(projectUPlayerContext.GetCurrServerTime()) && !item2._0024ICe(projectUPlayerContext.GetCurrServerTime()) && item2._0024ECe().ActivityType == OperationalActivityType.OperationalActivityType_ShareActivity && item2 is LBShareOperationalActivityBase item)
+			if (item2 != null && item2._0024QIe() != null && item2._0024QIe().ShowPlayerLevel <= projectUPlayerContext.GamePlayer._0024uiD() && item2._0024vIe(projectUPlayerContext.GetCurrServerTime()) && !item2._0024UIe(projectUPlayerContext.GetCurrServerTime()) && item2._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_ShareActivity && item2 is LBShareOperationalActivityBase item)
 			{
 				m_tmpList.Add(item);
 			}
@@ -186,17 +186,17 @@ public class OperationalNoticeUtil
 		{
 			return 0;
 		}
-		int num = (_1._0024NCe() ? 1 : 0);
-		int num2 = (_1._0024NCe() ? 1 : 0);
+		int num = (_1._0024ZIe() ? 1 : 0);
+		int num2 = (_1._0024ZIe() ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		if (_1._0024FCe() == _1._0024FCe())
+		if (_1._0024RIe() == _1._0024RIe())
 		{
-			return _1._0024dCe() - _1._0024dCe();
+			return _1._0024pIe() - _1._0024pIe();
 		}
-		if (!(_1._0024FCe() > _1._0024FCe()))
+		if (!(_1._0024RIe() > _1._0024RIe()))
 		{
 			return 1;
 		}

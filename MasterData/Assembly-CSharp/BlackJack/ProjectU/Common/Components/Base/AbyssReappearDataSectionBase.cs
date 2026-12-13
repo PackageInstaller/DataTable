@@ -6,7 +6,7 @@ public abstract class AbyssReappearDataSectionBase : DataSection
 {
 	protected readonly Dictionary<int, AbyssReappearLevelInfo> m_recordLevelInfoDict = new Dictionary<int, AbyssReappearLevelInfo>();
 
-	public AbyssReappearLevelInfo _0024qPc(int _1)
+	public AbyssReappearLevelInfo _0024luc(int _1)
 	{
 		if (m_recordLevelInfoDict.ContainsKey(_1))
 		{
@@ -15,7 +15,7 @@ public abstract class AbyssReappearDataSectionBase : DataSection
 		return null;
 	}
 
-	public void _0024QPc(int _1)
+	public void _0024Luc(int _1)
 	{
 		if (m_recordLevelInfoDict.ContainsKey(_1))
 		{
@@ -23,19 +23,19 @@ public abstract class AbyssReappearDataSectionBase : DataSection
 		}
 	}
 
-	public void _0024rPc(int _1, int _1)
+	public void _0024muc(int _1, int _1)
 	{
-		_0024SPc(_1).TopDamage = _1;
+		_0024Nuc(_1).TopDamage = _1;
 	}
 
-	public void _0024RPc(int _1, int _1)
+	public void _0024Muc(int _1, int _1)
 	{
-		_0024SPc(_1).RewardRelatedValue = _1;
+		_0024Nuc(_1).RewardRelatedValue = _1;
 	}
 
-	public void _0024sPc(int _1, int _1)
+	public void _0024nuc(int _1, int _1)
 	{
-		_0024SPc(_1).ClaimedTopRewardIndex = _1;
+		_0024Nuc(_1).ClaimedTopRewardIndex = _1;
 	}
 
 	public override void ClearInitedData()
@@ -44,12 +44,12 @@ public abstract class AbyssReappearDataSectionBase : DataSection
 		m_recordLevelInfoDict.Clear();
 	}
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_AbyssReappear;
 	}
 
-	protected AbyssReappearLevelInfo _0024SPc(int _1)
+	protected AbyssReappearLevelInfo _0024Nuc(int _1)
 	{
 		if (!m_recordLevelInfoDict.ContainsKey(_1))
 		{

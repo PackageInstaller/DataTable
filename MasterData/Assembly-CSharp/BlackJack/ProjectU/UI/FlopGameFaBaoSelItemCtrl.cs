@@ -48,8 +48,8 @@ public class FlopGameFaBaoSelItemCtrl : UIControllerBase
 	public void ShowView(ConfigDataTearlessGateFaBaoFacultyInfo _1)
 	{
 		m_faBaoInfo = _1;
-		m_faBaoActor = GameStaticVar.gamePlayer._0024GnD(m_faBaoInfo.ID) as FaBaoActor;
-		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024wjC();
+		m_faBaoActor = GameStaticVar.gamePlayer._0024WsD(m_faBaoInfo.ID) as FaBaoActor;
+		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024SNC();
 		ShowInternal();
 	}
 
@@ -76,7 +76,7 @@ public class FlopGameFaBaoSelItemCtrl : UIControllerBase
 		int num = 0;
 		foreach (int missionId in m_faBaoInfo.MissionIds)
 		{
-			if (GameStaticVar.gamePlayer._0024ZRD(missionId))
+			if (GameStaticVar.gamePlayer._0024rxD(missionId))
 			{
 				num++;
 			}

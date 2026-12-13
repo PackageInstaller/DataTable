@@ -202,7 +202,7 @@ public sealed class ConfigDataPassiveSkillInfo : IMessage<ConfigDataPassiveSkill
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -217,7 +217,7 @@ public sealed class ConfigDataPassiveSkillInfo : IMessage<ConfigDataPassiveSkill
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillTypeDescStrKey
@@ -232,7 +232,7 @@ public sealed class ConfigDataPassiveSkillInfo : IMessage<ConfigDataPassiveSkill
 		}
 	}
 
-	public string SkillTypeDesc => ConfigDataUtils._0024kGb(SkillTypeDescStrKey);
+	public string SkillTypeDesc => ConfigDataUtils._0024MGb(SkillTypeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPassiveSkillInfo()

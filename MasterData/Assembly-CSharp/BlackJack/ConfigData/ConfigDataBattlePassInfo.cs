@@ -425,7 +425,7 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 	}
 
-	public string FreeActivationName => ConfigDataUtils._0024kGb(NameStrKey);
+	public string FreeActivationName => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string RewardNameStrKey
@@ -440,7 +440,7 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 	}
 
-	public string RewardName => ConfigDataUtils._0024kGb(RewardNameStrKey);
+	public string RewardName => ConfigDataUtils._0024MGb(RewardNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattlePassInfo()

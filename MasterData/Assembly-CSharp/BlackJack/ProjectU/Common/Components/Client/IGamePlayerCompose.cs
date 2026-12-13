@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCompose : IGamePlayerComposeBase
 {
-	bool _0024EQd(List<BagItem> _1, List<BagItem> _1, out int _1);
+	bool _0024Ivd(List<BagItem> _1, List<BagItem> _1, out int _1);
 
-	void _0024fQd(int _1, bool _1);
+	void _0024jvd(int _1, bool _1);
 }

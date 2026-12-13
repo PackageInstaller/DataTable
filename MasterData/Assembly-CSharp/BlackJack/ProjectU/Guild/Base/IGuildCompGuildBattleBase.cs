@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildCompGuildBattleBase : IGuildCompBase, IGuildGuildBattleBase
 {
-	int _0024axc();
+	int _0024wbC();
 }

@@ -88,10 +88,10 @@ public class CharacterSearchFilterUIController : UIControllerBase
 			}
 			return list;
 		}
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024AhD();
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024QmD();
 		foreach (IStaticActor item in enumerable)
 		{
-			if (AccurateMatch(item._0024QeC(), _1))
+			if (AccurateMatch(item._0024MIC(), _1))
 			{
 				list.Add(item as StaticActor);
 			}
@@ -101,7 +101,7 @@ public class CharacterSearchFilterUIController : UIControllerBase
 			List<string> vagueMatchKeyList = GetVagueMatchKeyList(_1);
 			foreach (IStaticActor item2 in enumerable)
 			{
-				if (VagueMatch(item2._0024QeC(), vagueMatchKeyList))
+				if (VagueMatch(item2._0024MIC(), vagueMatchKeyList))
 				{
 					list.Add(item2 as StaticActor);
 				}
@@ -166,10 +166,10 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		_1.Clear();
 		_1.Clear();
 		string curSearchKey = m_curSearchKey;
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024AhD();
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024QmD();
 		foreach (IStaticActor item7 in enumerable)
 		{
-			if (AccurateMatch(item7._0024QeC(), curSearchKey))
+			if (AccurateMatch(item7._0024MIC(), curSearchKey))
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item7 as StaticActor);
 				_1.Add(item);
@@ -178,10 +178,10 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		Dictionary<int, ConfigDataCharacterStarGrowInfo> allConfigDataCharacterStarGrowInfo = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataCharacterStarGrowInfo();
 		foreach (KeyValuePair<int, ConfigDataCharacterStarGrowInfo> item2 in allConfigDataCharacterStarGrowInfo)
 		{
-			if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024mGd().ID == item2.Key))
+			if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024Old().ID == item2.Key))
 			{
 				ConfigDataCharacterStarGrowInfo value = item2.Value;
-				BagItem bagItem = GameStaticVar.gamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, value.ComposeAndUpStarItemId);
+				BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, value.ComposeAndUpStarItemId);
 				if (bagItem != null && bagItem.m_count > 0 && AccurateMatch(item2.Value.ID, curSearchKey))
 				{
 					CharacterShowInfo item3 = new CharacterShowInfo(item2.Value);
@@ -194,7 +194,7 @@ public class CharacterSearchFilterUIController : UIControllerBase
 			List<string> vagueMatchKeyList = GetVagueMatchKeyList(curSearchKey);
 			foreach (IStaticActor item8 in enumerable)
 			{
-				if (VagueMatch(item8._0024QeC(), vagueMatchKeyList))
+				if (VagueMatch(item8._0024MIC(), vagueMatchKeyList))
 				{
 					CharacterShowInfo item4 = new CharacterShowInfo(item8 as StaticActor);
 					_1.Add(item4);
@@ -202,10 +202,10 @@ public class CharacterSearchFilterUIController : UIControllerBase
 			}
 			foreach (KeyValuePair<int, ConfigDataCharacterStarGrowInfo> item5 in allConfigDataCharacterStarGrowInfo)
 			{
-				if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024mGd().ID == item5.Key))
+				if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024Old().ID == item5.Key))
 				{
 					ConfigDataCharacterStarGrowInfo value2 = item5.Value;
-					BagItem bagItem2 = GameStaticVar.gamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, value2.ComposeAndUpStarItemId);
+					BagItem bagItem2 = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, value2.ComposeAndUpStarItemId);
 					if (bagItem2 != null && bagItem2.m_count > 0 && VagueMatch(item5.Value.ID, vagueMatchKeyList))
 					{
 						CharacterShowInfo item6 = new CharacterShowInfo(item5.Value);

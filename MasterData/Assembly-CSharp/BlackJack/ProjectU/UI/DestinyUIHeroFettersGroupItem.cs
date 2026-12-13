@@ -38,7 +38,7 @@ public class DestinyUIHeroFettersGroupItem : UIControllerBase
 	public void Show(ConfigDataCharacterFettersGroupInfo _1)
 	{
 		m_Cfg = _1;
-		m_txtName.text = ConfigDataUtils._0024kGb(m_Cfg.NameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(m_Cfg.NameStrKey);
 		UpdateView();
 	}
 
@@ -52,7 +52,7 @@ public class DestinyUIHeroFettersGroupItem : UIControllerBase
 		int num = 0;
 		for (int i = 0; i < m_Cfg.Characters.Count; i++)
 		{
-			if (PlayerContext.GamePlayer._0024ahD(m_Cfg.Characters.get_Item(i)) != null)
+			if (PlayerContext.GamePlayer._0024qmD(m_Cfg.Characters.get_Item(i)) != null)
 			{
 				num++;
 			}

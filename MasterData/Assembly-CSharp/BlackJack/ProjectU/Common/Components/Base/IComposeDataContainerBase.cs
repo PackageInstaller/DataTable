@@ -2,11 +2,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IComposeDataContainerBase
 {
-	int _0024YPe();
+	int _0024Swe();
 
-	void _0024zPe(int _1);
+	void _0024twe(int _1);
 
-	int _0024ZPe();
+	int _0024Twe();
 
-	void _0024aqe(int _1);
+	void _0024uwe(int _1);
 }

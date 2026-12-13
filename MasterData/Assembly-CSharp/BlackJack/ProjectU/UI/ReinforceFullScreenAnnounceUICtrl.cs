@@ -60,7 +60,7 @@ public class ReinforceFullScreenAnnounceUICtrl : UIControllerBase
 			ConfigDataCharacterShowInfo characterShowInfo = UIUtility.GetCharacterShowInfo(reinforceItem.m_charId, reinforceItem.m_skinId);
 			m_reinforceHeroEyesImg.sprite = AssetUtility.GetSprite(characterShowInfo.EyesImage);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(reinforceItem.m_charId);
-			m_reinforceHeroBgImg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024jvb(configDataCharacterInfo.ActorSign, 3, "NoTag/"));
+			m_reinforceHeroBgImg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 3, "NoTag/"));
 			m_skillText.SetTextSafely(_1.Name);
 		}
 	}

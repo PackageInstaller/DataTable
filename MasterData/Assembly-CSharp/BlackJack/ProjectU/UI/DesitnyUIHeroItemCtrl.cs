@@ -69,13 +69,13 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		UIUtility.SetSmallHeadIcon(m_icon, m_imgQuality, _1.ID);
 		m_heroInfo = _1;
 		EventOnClickButton = null;
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(_1.ID);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1.ID);
 		UnLockLevel = _1.AchieveLevel;
-		if (staticActor != null && _1.AchieveLevel > staticActor._0024fbC())
+		if (staticActor != null && _1.AchieveLevel > staticActor._0024bFC())
 		{
 			Locked = true;
 		}
-		if (PlayerContext.GamePlayer._0024jiD(_1.ID, out var _))
+		if (PlayerContext.GamePlayer._0024znD(_1.ID, out var _))
 		{
 			PlayItemState("CanOpen" + HeroRarity(), true);
 			CanOpen = true;
@@ -96,7 +96,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 				PlayItemState("RedMark", true);
 			}
 		}
-		m_txtLvLocked.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnLockChrAchieve), _1.AchieveLevel);
+		m_txtLvLocked.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockChrAchieve), _1.AchieveLevel);
 	}
 
 	public bool UpdateRedPoint()
@@ -104,7 +104,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		RedPointComponent componentInChildren = GetComponentInChildren<RedPointComponent>();
 		if (componentInChildren != null)
 		{
-			componentInChildren._0024Dpb(0, m_heroInfo.ID);
+			componentInChildren._0024hpb(0, m_heroInfo.ID);
 		}
 		if (CanOpen || Locked)
 		{
@@ -116,13 +116,13 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		}
 		else if (componentInChildren != null)
 		{
-			componentInChildren._0024cpb();
+			componentInChildren._0024Fpb();
 			if (DestinyUIUtility.UpdateRedPointState(m_heroInfo.ID))
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(componentInChildren.msTreeNodeName, 1);
+				Singleton<RedPointSystem>.Instance._0024ppb(componentInChildren.msTreeNodeName, 1);
 				return true;
 			}
-			Singleton<RedPointSystem>.Instance._0024Lpb(componentInChildren.msTreeNodeName, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(componentInChildren.msTreeNodeName, 0);
 			return false;
 		}
 		return false;
@@ -134,7 +134,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		{
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024jiD(m_heroInfo.ID, out var _))
+		if (PlayerContext.GamePlayer._0024znD(m_heroInfo.ID, out var _))
 		{
 			DestinyCharacterCollectionNetTask destinyCharacterCollectionNetTask = new DestinyCharacterCollectionNetTask(m_heroInfo.ID);
 			destinyCharacterCollectionNetTask.EventOnGetCharacterCollectionRewardAck += (int num, int num2, List<BagItem> list) =>
@@ -152,7 +152,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 		}
 		else if (Locked)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnLockChrAchieveLvLimit), UnLockLevel));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockChrAchieveLvLimit), UnLockLevel));
 		}
 		else
 		{
@@ -173,7 +173,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 	public void OnUnLock(List<BagItem> _1)
 	{
 		bUnLocking = true;
-		CanOpen = PlayerContext.GamePlayer._0024jiD(m_heroInfo.ID, out var _);
+		CanOpen = PlayerContext.GamePlayer._0024znD(m_heroInfo.ID, out var _);
 		bool showredmark = UpdateRedPoint();
 		PlayItemState("Ani" + HeroRarity(), _1: false, _1: true, delegate
 		{
@@ -199,7 +199,7 @@ public class DesitnyUIHeroItemCtrl : UIControllerBase
 
 	public void TryUnLock()
 	{
-		if (PlayerContext.GamePlayer._0024jiD(m_heroInfo.ID, out var _))
+		if (PlayerContext.GamePlayer._0024znD(m_heroInfo.ID, out var _))
 		{
 			return;
 		}

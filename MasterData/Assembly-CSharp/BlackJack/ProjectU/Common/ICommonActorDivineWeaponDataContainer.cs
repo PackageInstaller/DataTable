@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorDivineWeaponDataContainer
 {
-	List<CharacterDivineWeaponEnhanceUnitInfo> _0024GnC();
+	List<CharacterDivineWeaponEnhanceUnitInfo> _0024DRC();
 
-	int _0024hnC();
+	int _0024eRC();
 }

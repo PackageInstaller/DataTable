@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class TearlessGateHelper
 {
-	private static List<Func<int, int, IEnumerable<int>>> _0024ftA = new List<Func<int, int, IEnumerable<int>>>
+	private static List<Func<int, int, IEnumerable<int>>> _0024PTA = new List<Func<int, int, IEnumerable<int>>>
 	{
 		(int num, int count) => Enumerable.Range(0, count),
 		(int num, int num2) => Enumerable.Range((num - 1) * num2, num2),
@@ -15,10 +15,10 @@ public static class TearlessGateHelper
 			select num2 * num,
 		(int count, int num) => from num2 in Enumerable.Range(0, count)
 			select num2 * num + num - 1,
-		(int num, int num2) => _0024EMb(num, num2).Concat(_0024fMb(num, num2)).Concat(_0024FMb(num, num2)).Concat(_0024gMb(num, num2))
+		(int num, int num2) => _0024iMb(num, num2).Concat(_0024IMb(num, num2)).Concat(_0024jMb(num, num2)).Concat(_0024JMb(num, num2))
 	};
 
-	private static Dictionary<TearlessGateEventType, TearlessGateGridType> _0024FtA = new Dictionary<TearlessGateEventType, TearlessGateGridType>
+	private static Dictionary<TearlessGateEventType, TearlessGateGridType> _0024qTA = new Dictionary<TearlessGateEventType, TearlessGateGridType>
 	{
 		{
 			TearlessGateEventType.TearlessGateEventType_Invalid,
@@ -114,7 +114,7 @@ public static class TearlessGateHelper
 		}
 	};
 
-	public static int _0024AMb(int _1, int _1)
+	public static int _0024eMb(int _1, int _1)
 	{
 		ConfigDataTearlessGateGameInfo configDataTearlessGateGameInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(_1);
 		if (configDataTearlessGateGameInfo == null || configDataTearlessGateGameInfo.EnergyCostList.Count == 0 || _1 < 0)
@@ -125,7 +125,7 @@ public static class TearlessGateHelper
 		return configDataTearlessGateGameInfo.EnergyCostList.get_Item(_1);
 	}
 
-	public static int _0024bMb(int _1)
+	public static int _0024EMb(int _1)
 	{
 		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
 		if (configDataTearlessGateEventInfo == null)
@@ -140,7 +140,7 @@ public static class TearlessGateHelper
 		return configDataTearlessGateEventInfo2.ID;
 	}
 
-	public static int _0024BMb(int _1)
+	public static int _0024fMb(int _1)
 	{
 		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
 		if (configDataTearlessGateEventInfo == null)
@@ -155,7 +155,7 @@ public static class TearlessGateHelper
 		return configDataTearlessGateEventInfo?.ID ?? (-1);
 	}
 
-	public static bool _0024cMb(TearlessGateGridType _1)
+	public static bool _0024FMb(TearlessGateGridType _1)
 	{
 		if (_1 != TearlessGateGridType.Invalid && _1 != TearlessGateGridType.Empty && _1 != TearlessGateGridType.Block && _1 != TearlessGateGridType.StartPoint && _1 != TearlessGateGridType.Shop && _1 != TearlessGateGridType.EnterHiddenLevel)
 		{
@@ -164,17 +164,17 @@ public static class TearlessGateHelper
 		return false;
 	}
 
-	public static Grid2D _0024CMb(int _1, int _1)
+	public static Grid2D _0024gMb(int _1, int _1)
 	{
 		return new Grid2D(_1 / _1, _1 % _1);
 	}
 
-	public static int _0024dMb(Grid2D _1, int _1)
+	public static int _0024GMb(Grid2D _1, int _1)
 	{
 		return _1.X * _1 + _1.Y;
 	}
 
-	public static TearlessGateGridInfo _0024DMb(Grid2D _1)
+	public static TearlessGateGridInfo _0024hMb(Grid2D _1)
 	{
 		return new TearlessGateGridInfo
 		{
@@ -184,54 +184,54 @@ public static class TearlessGateHelper
 		};
 	}
 
-	public static Func<int, int, IEnumerable<int>> _0024eMb(int _1)
+	public static Func<int, int, IEnumerable<int>> _0024HMb(int _1)
 	{
-		return _0024ftA.get_Item(_1 - 1);
+		return _0024PTA.get_Item(_1 - 1);
 	}
 
-	private static IEnumerable<int> _0024EMb(int _1, int _1)
+	private static IEnumerable<int> _0024iMb(int _1, int _1)
 	{
 		return Enumerable.Range(0, _1);
 	}
 
-	private static IEnumerable<int> _0024fMb(int _1, int _1)
+	private static IEnumerable<int> _0024IMb(int _1, int _1)
 	{
 		return Enumerable.Range((_1 - 1) * _1, _1);
 	}
 
-	private static IEnumerable<int> _0024FMb(int _1, int _1)
+	private static IEnumerable<int> _0024jMb(int _1, int _1)
 	{
 		return from num in Enumerable.Range(0, _1)
 			select num * _1;
 	}
 
-	private static IEnumerable<int> _0024gMb(int _1, int _1)
+	private static IEnumerable<int> _0024JMb(int _1, int _1)
 	{
 		return from num in Enumerable.Range(0, _1)
 			select num * _1 + _1 - 1;
 	}
 
-	private static IEnumerable<int> _0024GMb(int _1, int _1)
+	private static IEnumerable<int> _0024kMb(int _1, int _1)
 	{
-		return _0024EMb(_1, _1).Concat(_0024fMb(_1, _1)).Concat(_0024FMb(_1, _1)).Concat(_0024gMb(_1, _1));
+		return _0024iMb(_1, _1).Concat(_0024IMb(_1, _1)).Concat(_0024jMb(_1, _1)).Concat(_0024JMb(_1, _1));
 	}
 
-	public static TearlessGateGridType _0024hMb(TearlessGateEventType _1)
+	public static TearlessGateGridType _0024KMb(TearlessGateEventType _1)
 	{
-		if (!_0024FtA.TryGetValue(_1, out var value))
+		if (!_0024qTA.TryGetValue(_1, out var value))
 		{
-			DebugUtility._0024Pdb("TearlessGateConst.GetGridType invalid eventType={0}", _1);
+			DebugUtility._0024rdb("TearlessGateConst.GetGridType invalid eventType={0}", _1);
 			return TearlessGateGridType.Empty;
 		}
 		return value;
 	}
 
-	public static bool _0024HMb(int _1, TearlessGateDamageResultFlag _1)
+	public static bool _0024lMb(int _1, TearlessGateDamageResultFlag _1)
 	{
 		return ((uint)_1 & (uint)_1) != 0;
 	}
 
-	public static TearlessGateDamageViewInfo _0024iMb(TearlessGateDamageInfo _1, TearlessGateBattleGridInfo _1)
+	public static TearlessGateDamageViewInfo _0024LMb(TearlessGateDamageInfo _1, TearlessGateBattleGridInfo _1)
 	{
 		return new TearlessGateDamageViewInfo
 		{
@@ -241,7 +241,7 @@ public static class TearlessGateHelper
 		};
 	}
 
-	public static TearlessGateHealViewInfo _0024IMb(TearlessGateHealInfo _1, TearlessGateBattleGridInfo _1)
+	public static TearlessGateHealViewInfo _0024mMb(TearlessGateHealInfo _1, TearlessGateBattleGridInfo _1)
 	{
 		return new TearlessGateHealViewInfo
 		{
@@ -251,7 +251,7 @@ public static class TearlessGateHelper
 		};
 	}
 
-	public static Dictionary<int, int> _0024jMb(int _1)
+	public static Dictionary<int, int> _0024MMb(int _1)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		ConfigDataTearlessGateEventGroupInfo configDataTearlessGateEventGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventGroupInfo(_1);

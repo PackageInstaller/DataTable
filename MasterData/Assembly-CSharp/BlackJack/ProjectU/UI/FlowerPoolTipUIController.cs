@@ -97,7 +97,7 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 	{
 		m_nodeId = _1;
 		m_poolNodeConf = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(_1);
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		if (m_poolNodeConf == null || m_homeBuilding == null)
 		{
 			Debug.LogError("in FlowerPoolTipUIController, get conf error !!!");
@@ -139,8 +139,8 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_titleText.text = ConfigDataUtils._0024kGb(m_poolNodeConf.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(m_poolNodeConf.DescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(m_poolNodeConf.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(m_poolNodeConf.DescStrKey);
 		if (!string.IsNullOrEmpty(m_poolNodeConf.Icon))
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(m_poolNodeConf.Icon);
@@ -158,11 +158,11 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 			m_resultGroupNew.SetToUIStateExtra("Blossoming");
 			ShowTick();
 		}
-		else if (GameStaticVar.gamePlayer._0024kkD(m_poolNodeConf.ConditionInfos, out ))
+		else if (GameStaticVar.gamePlayer._0024aPD(m_poolNodeConf.ConditionInfos, out ))
 		{
 			m_resultGroupNew.SetToUIStateExtra("CanBlossomy");
 			ShowMat();
-			if (GameStaticVar.gamePlayer._0024awD(m_poolNodeConf.ID, out ) && GameStaticVar.gamePlayer._0024ucD(m_poolNodeConf.Materials))
+			if (GameStaticVar.gamePlayer._0024Rbe(m_poolNodeConf.ID, out ) && GameStaticVar.gamePlayer._0024ShD(m_poolNodeConf.Materials))
 			{
 				m_redMark.SetActiveSafely(_1: true);
 			}
@@ -177,7 +177,7 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 	private void ShowUnlockTips()
 	{
 		m_unlockPool.Deactive();
-		string[] array = ConfigDataUtils._0024kGb(m_poolNodeConf.NodeUnlockCondDescStrKey).Split('|');
+		string[] array = ConfigDataUtils._0024MGb(m_poolNodeConf.NodeUnlockCondDescStrKey).Split('|');
 		List<ConditionInfo> conditionInfos = m_poolNodeConf.ConditionInfos;
 		for (int i = 0; i < array.Length && i < conditionInfos.Count; i++)
 		{
@@ -203,7 +203,7 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 		}
 		int needTime = m_poolNodeConf.NeedTime;
 		string arg = UIUtility.TimeSpanToString(new TimeSpan(0, 0, needTime));
-		m_completeTimeText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip5), arg);
+		m_completeTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip5), arg);
 	}
 
 	private void OnMatClick(ItemInfo _1)

@@ -103,8 +103,8 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 
 	private void OnGotoSweepBtnClick()
 	{
-		int roundId = GameStaticVar.gamePlayer._0024FbD();
-		if (!GameStaticVar.gamePlayer._0024ibD(roundId, out var ))
+		int roundId = GameStaticVar.gamePlayer._0024egD();
+		if (!GameStaticVar.gamePlayer._0024GgD(roundId, out var ))
 		{
 			if ( == 2005)
 			{
@@ -116,7 +116,7 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		int prevBagSoulCount = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count();
+		int prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
 		AbyssChallengeNewHardSweepNetTask netTask = new AbyssChallengeNewHardSweepNetTask(roundId);
 		netTask.Send((AbyssChallengeNewHardSweepNetTask abyssChallengeNewHardSweepNetTask) =>
 		{
@@ -125,9 +125,9 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 				collection.CollectFromTaskAfterReceive(netTask);
 				SweepResultUITask.StartSweepTask(SweepResultUITask.ESweepType.SoulAbyssNewHard, roundId, collection, null, (bool flag) =>
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					m_mainCtrl.ShowUI(m_newHardSweepGroupId, _1: false);
-					if (flag && GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count() > prevBagSoulCount)
+					if (flag && GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count() > prevBagSoulCount)
 					{
 						BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 					}
@@ -142,8 +142,8 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 
 	private void OnSweepAccumulateRewardClick(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024FbD();
-		if (!GameStaticVar.gamePlayer._0024JbD(num, _1, out var _2))
+		int num = GameStaticVar.gamePlayer._0024egD();
+		if (!GameStaticVar.gamePlayer._0024igD(num, _1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;

@@ -149,7 +149,7 @@ public class RechargeRebateSelectUIController : UIControllerBase
 			if (configDataCharacterSkinInfo != null)
 			{
 				num++;
-				if (GameStaticVar.gamePlayer._0024MhD(configDataCharacterSkinInfo.ID))
+				if (GameStaticVar.gamePlayer._0024CMD(configDataCharacterSkinInfo.ID))
 				{
 					num2++;
 				}

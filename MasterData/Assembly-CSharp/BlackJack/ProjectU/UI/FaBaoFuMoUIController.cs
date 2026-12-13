@@ -90,7 +90,7 @@ public class FaBaoFuMoUIController : UIControllerBase
 			{
 				return 0;
 			}
-			return m_fabaoActor._0024VjC();
+			return m_fabaoActor._0024sNC();
 		}
 	}
 
@@ -154,7 +154,7 @@ public class FaBaoFuMoUIController : UIControllerBase
 		{
 			m_activeStateCtrl.SetActiveSafely(_1: true);
 			m_activeStateCtrl.SetToUIStateExtra("Lock", true, false);
-			m_unlockTipTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoFuMoBuffNeedLevel), UIUtility.GetComplexChineseNumber(fabaoBufUIData.needFabaoLevel));
+			m_unlockTipTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoBuffNeedLevel), UIUtility.GetComplexChineseNumber(fabaoBufUIData.needFabaoLevel));
 		}
 		else if (fabaoBufUIData != null && GetPropertyArrayIndex(num) == m_currShowFaBaoBuf)
 		{
@@ -195,9 +195,9 @@ public class FaBaoFuMoUIController : UIControllerBase
 	private void RefreshCareerGroup()
 	{
 		List<CareerType> list = null;
-		if (m_fabaoActor != null && m_fabaoActor._0024AKd() != null)
+		if (m_fabaoActor != null && m_fabaoActor._0024Dpd() != null)
 		{
-			list = m_fabaoActor._0024AKd().CareerTypes;
+			list = m_fabaoActor._0024Dpd().CareerTypes;
 		}
 		int i = 0;
 		if (list != null)
@@ -230,12 +230,12 @@ public class FaBaoFuMoUIController : UIControllerBase
 		{
 			if (_1.data.state == FaBaoFuMoSlotState.UnlockAndEmpty)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoFuMoNeedGotoWeaponUI));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoNeedGotoWeaponUI));
 			}
 			else if (_1.data.state == FaBaoFuMoSlotState.Locked)
 			{
 				int num = ((_1.data.slotCfg != null) ? _1.data.slotCfg.FaBaoLevel : 0);
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoFuMoSlotNeedLevel), UIUtility.GetComplexChineseNumber(num)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoSlotNeedLevel), UIUtility.GetComplexChineseNumber(num)));
 			}
 		}
 	}
@@ -306,13 +306,13 @@ public class FaBaoFuMoUIController : UIControllerBase
 
 	private void UpdateSlotData()
 	{
-		if (m_fabaoActor == null || m_fabaoActor._0024AKd() == null)
+		if (m_fabaoActor == null || m_fabaoActor._0024Dpd() == null)
 		{
 			m_slotDatas.Clear();
 		}
 		else
 		{
-			FaBaoUtility.GetFaBaoFuMoSlotDatas(m_fabaoActor._0024vjC(), m_slotDatas);
+			FaBaoUtility.GetFaBaoFuMoSlotDatas(m_fabaoActor._0024RNC(), m_slotDatas);
 		}
 	}
 
@@ -323,10 +323,10 @@ public class FaBaoFuMoUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = m_fabaoActor._0024vjC();
+		int num = m_fabaoActor._0024RNC();
 		foreach (KeyValuePair<int, ConfigDataFaBaoLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFaBaoLevelInfo())
 		{
-			if (item.Value.FaBaoId != num || string.IsNullOrEmpty(ConfigDataUtils._0024kGb(item.Value.EnchantBufDescsStrKey)))
+			if (item.Value.FaBaoId != num || string.IsNullOrEmpty(ConfigDataUtils._0024MGb(item.Value.EnchantBufDescsStrKey)))
 			{
 				continue;
 			}
@@ -337,7 +337,7 @@ public class FaBaoFuMoUIController : UIControllerBase
 				{
 					m_fabaoBufDatas.get_Item(num2).needFabaoLevel = item.Value.Level;
 					m_fabaoBufDatas.get_Item(num2).buffIds = item.Value.EnchantBufIds;
-					m_fabaoBufDatas.get_Item(num2).buffDescs = ConfigDataUtils._0024kGb(item.Value.EnchantBufDescsStrKey);
+					m_fabaoBufDatas.get_Item(num2).buffDescs = ConfigDataUtils._0024MGb(item.Value.EnchantBufDescsStrKey);
 				}
 			}
 			else
@@ -347,7 +347,7 @@ public class FaBaoFuMoUIController : UIControllerBase
 				fabaoBufUIData.needFabaoLevel = item.Value.Level;
 				fabaoBufUIData.enchantGroup = item.Value.EnchantGroup;
 				fabaoBufUIData.buffIds = item.Value.EnchantBufIds;
-				fabaoBufUIData.buffDescs = ConfigDataUtils._0024kGb(item.Value.EnchantBufDescsStrKey);
+				fabaoBufUIData.buffDescs = ConfigDataUtils._0024MGb(item.Value.EnchantBufDescsStrKey);
 			}
 		}
 		m_fabaoBufDatas.Sort(BuffDataSorter);

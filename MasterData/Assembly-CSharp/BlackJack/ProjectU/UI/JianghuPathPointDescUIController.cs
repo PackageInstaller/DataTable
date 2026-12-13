@@ -64,14 +64,14 @@ public class JianghuPathPointDescUIController : UIControllerBase
 		gameObject.transform.localPosition = _1;
 		m_stateCtrl.SetToUIStateExtra("Show");
 		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataCliqueChallengeLevelInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataCliqueChallengeLevelInfo.DescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataCliqueChallengeLevelInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataCliqueChallengeLevelInfo.DescStrKey);
 		Sprite sprite = AssetUtility.GetSprite(configDataCliqueChallengeLevelInfo.BgResPath);
 		if (sprite != null)
 		{
 			m_imageRoot.sprite = sprite;
 		}
-		List<ItemInfo> list = DropHelper._0024SGb(configDataCliqueChallengeLevelInfo.FirstPassDropId);
+		List<ItemInfo> list = DropHelper._0024vGb(configDataCliqueChallengeLevelInfo.FirstPassDropId);
 		for (int i = 0; i < m_itemList.Count; i++)
 		{
 			if (i < list.Count)
@@ -90,7 +90,7 @@ public class JianghuPathPointDescUIController : UIControllerBase
 			int num = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (GameStaticVar.gamePlayer._0024ufd(battleAchievementId))
+				if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
 				{
 					num++;
 				}

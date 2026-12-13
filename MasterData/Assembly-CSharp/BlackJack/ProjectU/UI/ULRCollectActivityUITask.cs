@@ -72,8 +72,8 @@ public class ULRCollectActivityUITask : UITask
 
 	public static void UpdateRedPoint()
 	{
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ULRACTIVITY), 0);
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_UnrealSea, out var _))
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ULRACTIVITY), 0);
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_UnrealSea, out var _))
 		{
 			return;
 		}
@@ -97,7 +97,7 @@ public class ULRCollectActivityUITask : UITask
 				break;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ULRACTIVITY), flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ULRACTIVITY), flag ? 1 : 0);
 	}
 
 	public static int GetCurActivityId()
@@ -109,8 +109,8 @@ public class ULRCollectActivityUITask : UITask
 			if (configDataUnrealSeaSetting != null)
 			{
 				int activityID = configDataUnrealSeaSetting.ActivityID;
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(activityID);
-				if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(activityID);
+				if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 				{
 					return activityID;
 				}
@@ -126,10 +126,10 @@ public class ULRCollectActivityUITask : UITask
 
 	public static ULRCollectActivityUITask StartUITaskByActivityId(int _1, UIIntent _1, Action _1 = null, Action<bool> _1 = null)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
 		int boxIdByUnrealSeaSettingId = ULRCollectLevelUtils.GetBoxIdByUnrealSeaSettingId(unrealSeaSettingIdByActivityId);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) && unrealSeaSettingIdByActivityId != 0 && boxIdByUnrealSeaSettingId != 0)
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) && unrealSeaSettingIdByActivityId != 0 && boxIdByUnrealSeaSettingId != 0)
 		{
 			return StartUITask(boxIdByUnrealSeaSettingId, unrealSeaSettingIdByActivityId, iLBOperationalActivityBase, _1, _1, _1);
 		}
@@ -233,7 +233,7 @@ public class ULRCollectActivityUITask : UITask
 		for (ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(configDataUnrealSeaSetting.StartID); configDataUnrealSeaInfo != null; configDataUnrealSeaInfo = configDataUnrealSeaInfo.Next)
 		{
 			m_charCount++;
-			if (GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaInfo.ID))
+			if (GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaInfo.ID))
 			{
 				m_compCharCount++;
 				if (configDataUnrealSeaInfo.Next != null)
@@ -283,11 +283,11 @@ public class ULRCollectActivityUITask : UITask
 				m_sceneCtrl.InitScene(m_efxPath);
 				m_sceneCtrl.UpdateView(m_curUnrealSeaId);
 			}
-			if (LocalUserConfig.Instance.Data.ULRActivityPVPlayId != m_activityInfo._0024dCe())
+			if (LocalUserConfig.Instance.Data.ULRActivityPVPlayId != m_activityInfo._0024pIe())
 			{
 				PlayPv(() =>
 				{
-					LocalUserConfig.Instance.Data.ULRActivityPVPlayId = m_activityInfo._0024dCe();
+					LocalUserConfig.Instance.Data.ULRActivityPVPlayId = m_activityInfo._0024pIe();
 					LocalUserConfig.Instance.Save();
 					PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
 					if (m_sceneCtrl != null)
@@ -306,7 +306,7 @@ public class ULRCollectActivityUITask : UITask
 			}
 		}
 		m_mainCtrl.UpdatePanel(m_settingId);
-		m_mainCtrl.UpdateRedPoint(m_activityInfo._0024dCe(), m_settingId, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
+		m_mainCtrl.UpdateRedPoint(m_activityInfo._0024pIe(), m_settingId, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		UpdateRedPoint();
 		if (m_charCount == m_compCharCount)
 		{
@@ -338,13 +338,13 @@ public class ULRCollectActivityUITask : UITask
 		{
 			return;
 		}
-		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_DianCang).ToList();
+		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_DianCang).ToList();
 		if (list.Count == 0)
 		{
 			Debug.LogError("in OnShopCb,, OperationalActivityType_BaoQingTian isnull ");
 			return;
 		}
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024dCe());
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024pIe());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
@@ -377,7 +377,7 @@ public class ULRCollectActivityUITask : UITask
 		Debug.Log("ULRCollectActivityUITask.OnReadButtonClick");
 		if (CheckActivityCanShow())
 		{
-			ULRCollectLevelUITask.StartUITaskByActivityId(m_activityInfo._0024dCe(), m_currIntent);
+			ULRCollectLevelUITask.StartUITaskByActivityId(m_activityInfo._0024pIe(), m_currIntent);
 		}
 	}
 
@@ -426,11 +426,11 @@ public class ULRCollectActivityUITask : UITask
 
 	private bool CheckActivityCanShow()
 	{
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(m_activityInfo._0024dCe());
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(m_activityInfo._0024pIe());
 		int num;
 		if (activityInfo != null)
 		{
-			num = (activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
+			num = (activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
 			if (num != 0)
 			{
 				goto IL_0035;

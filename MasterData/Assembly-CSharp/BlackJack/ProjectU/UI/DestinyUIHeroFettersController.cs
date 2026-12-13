@@ -79,7 +79,7 @@ public class DestinyUIHeroFettersController : UIControllerBase
 		m_PropCtrl = GameObjectUtility.AddControllerToGameObject<DestinyUIHeroFettersPropPanel>(m_popInfo);
 		m_starBtn.OnClick.AddListener(OpenStarProp);
 		m_shareBtn.OnClick.AddListener(OpenShare);
-		m_shareBtnState.SetToUIStateExtra("fenxiang");
+		m_shareBtnState.SetToUIStateExtra("baocun");
 	}
 
 	public void Show()
@@ -141,7 +141,7 @@ public class DestinyUIHeroFettersController : UIControllerBase
 				if (value != null)
 				{
 					value.ShowChr(num);
-					value.SetDark(PlayerContext.GamePlayer._0024ahD(num) == null);
+					value.SetDark(PlayerContext.GamePlayer._0024qmD(num) == null);
 					m_curShowHero.Add(value);
 				}
 			}
@@ -155,7 +155,7 @@ public class DestinyUIHeroFettersController : UIControllerBase
 		m_grpCfg = _1;
 		m_txtPropLevel.text = UIUtility.GetSingleChineseNumber(m_PropCtrl.m_iActiveLevel);
 		m_txtPropStar.text = m_PropCtrl.m_iTotalStarCount.ToString();
-		m_txtPoetry.text = ConfigDataUtils._0024kGb(_1.GroupPoetryStrKey);
+		m_txtPoetry.text = ConfigDataUtils._0024MGb(_1.GroupPoetryStrKey);
 	}
 
 	private Transform FindHeroRoot(string _1, ref GameObject _1)

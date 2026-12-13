@@ -37,15 +37,15 @@ public abstract class BattleCardHistoryItemUIBase : UIControllerBase
 		cardHistoryCardIconItemRoot = BattleSouShenHandItemRootUI.Create(m_cardItemDummy.transform);
 		m_clickArea.OnClick.AddListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattleCardHistoryCardItemClick, m_cardInstanceIfo);
+			Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleCardHistoryCardItemClick, m_cardInstanceIfo);
 		});
 	}
 
 	public virtual void RefreshUI(CardRecord _1)
 	{
 		m_cardRecord = _1;
-		m_cardInstanceIfo = new BattleCardInstanceInfo(m_cardRecord.Card._0024NLA(), m_cardRecord.Card._0024MLA(), m_cardRecord.ControllerId, _1);
-		cardHistoryCardIconItemRoot.SetData(_1.ControllerId, _1.Card._0024NLA(), _1: true, _1: false, _1);
+		m_cardInstanceIfo = new BattleCardInstanceInfo(m_cardRecord.Card._0024sLA(), m_cardRecord.Card._0024rLA(), m_cardRecord.ControllerId, _1);
+		cardHistoryCardIconItemRoot.SetData(_1.ControllerId, _1.Card._0024sLA(), _1: true, _1: false, _1);
 		m_friendOrEnemyUIState.SetToUIStateExtra((_1.ControllerId == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) ? "Friend" : "Enemy", true);
 		m_cardNameText.text = m_cardInstanceIfo.CardName;
 		m_friendImageColorWeakness.ChangeSprite();

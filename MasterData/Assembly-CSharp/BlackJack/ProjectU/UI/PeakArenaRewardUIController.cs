@@ -59,7 +59,7 @@ public class PeakArenaRewardUIController : UIControllerBase
 
 	public void UpdateContent()
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AFD();
 		if (m_RwdItemList.m_ItemList.Count == 0)
 		{
 			List<KeyValuePair<int, ConfigDataPeakArenaDanInfo>> list = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaDanInfo().ToList();

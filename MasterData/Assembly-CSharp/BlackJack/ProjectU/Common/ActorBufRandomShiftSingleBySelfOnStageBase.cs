@@ -9,17 +9,17 @@ public abstract class ActorBufRandomShiftSingleBySelfOnStageBase : ActorBufRando
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024UQ(), _0024TQ(), 1);
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024uQ(), _0024tQ(), 1);
 	}
 
-	private int _0024UQ()
+	private int _0024uQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public override bool _0024SgC()
+	public override bool _0024pKC()
 	{
 		if (m_confInfo.ActiveBattleStageType == BattleStageType.BattleStageType_AfterActionExec)
 		{

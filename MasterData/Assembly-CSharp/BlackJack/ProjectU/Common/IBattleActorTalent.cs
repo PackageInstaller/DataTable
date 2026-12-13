@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorTalent
 {
-	ActorPassiveSkill _0024JeC();
+	ActorPassiveSkill _0024fIC();
 }

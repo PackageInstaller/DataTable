@@ -59,7 +59,7 @@ public class FlopGameTalentTree2LevelItemUIController : RollScrollItem
 
 	public void UpdateItem(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024tWD();
+		int num = GameStaticVar.gamePlayer._0024Kce();
 		m_levelId = _1;
 		ConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo(m_levelId);
 		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo.EffectIds.Any() ? configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo.EffectIds.get_Item(0) : 0);
@@ -67,13 +67,13 @@ public class FlopGameTalentTree2LevelItemUIController : RollScrollItem
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataTearlessGateFacultyEffectInfo.Icon);
 			m_image.SetNativeSize();
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
-			m_descText.text = ConfigDataUtils._0024kGb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
 		}
 		m_levelText.text = configDataTearlessGateFaBaoFacultyTotalLevelEffectInfo.ID.ToString();
 		m_stateCtrl.SetToUIStateExtra((num >= m_levelId) ? "Normal" : "Grey");
 		int totalLevelProgressRewardId = FlopGameTalentTree2Util.GetTotalLevelProgressRewardId(_1);
-		bool flag = GameStaticVar.gamePlayer._0024uWD(totalLevelProgressRewardId, _1);
+		bool flag = GameStaticVar.gamePlayer._0024Lce(totalLevelProgressRewardId, _1);
 		int totalLevelRewardDropId = FlopGameTalentTree2Util.GetTotalLevelRewardDropId(_1);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(totalLevelRewardDropId, list);

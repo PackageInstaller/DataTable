@@ -143,20 +143,20 @@ public class GodDemonChangeJoinUITask(string _1) : UITask(_1)
 		if (_1 > 0)
 		{
 			num = CustomizedCharacterUIUtility.GetCharJoinedToGodDemonId(m_charDataType, _1);
-			if (num > 0 && num == m_actor._0024QeC())
+			if (num > 0 && num == m_actor._0024MIC())
 			{
 				_1 = GodDemonUIUtil.GetSlotCharSlotId(m_actor, _1);
 				_1 = 0;
 			}
 		}
 		m_slotId = _1;
-		bool flag2 = GodDemonUIUtil.IsAttackSlot(m_actor._0024gbC(), _1);
+		bool flag2 = GodDemonUIUtil.IsAttackSlot(m_actor._0024cFC(), _1);
 		if (_1 > 0 && GodDemonUIUtil.IsSlotFull(m_actor, flag2))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GodDemonFull.GetString());
 			return;
 		}
-		if (_1 > 0 && num > 0 && num != m_actor._0024QeC())
+		if (_1 > 0 && num > 0 && num != m_actor._0024MIC())
 		{
 			flag = true;
 			string name = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).Name;
@@ -176,16 +176,16 @@ public class GodDemonChangeJoinUITask(string _1) : UITask(_1)
 	{
 		if (m_charDataType == CharacterDetailDataType.Normal)
 		{
-			bool flag = GodDemonUIUtil.IsAttackSlot(m_actor._0024gbC(), _1);
-			new GodDemonCharJoinReqNetTask(m_actor._0024QeC(), _1, _1, flag).Send((GodDemonCharJoinReqNetTask godDemonCharJoinReqNetTask) =>
+			bool flag = GodDemonUIUtil.IsAttackSlot(m_actor._0024cFC(), _1);
+			new GodDemonCharJoinReqNetTask(m_actor._0024MIC(), _1, _1, flag).Send((GodDemonCharJoinReqNetTask godDemonCharJoinReqNetTask) =>
 			{
 				if (godDemonCharJoinReqNetTask.Result == 0)
 				{
-					m_actor = GameStaticVar.gamePlayer._0024ahD(m_actor._0024QeC()) as StaticActor;
+					m_actor = GameStaticVar.gamePlayer._0024qmD(m_actor._0024MIC()) as StaticActor;
 					FormulationGodDemonConflictTip(godDemonCharJoinReqNetTask.m_slotCharId);
 					if (m_onJoinChange != null)
 					{
-						m_onJoinChange(m_actor._0024QeC(), godDemonCharJoinReqNetTask.m_slot, godDemonCharJoinReqNetTask.m_slotCharId, godDemonCharJoinReqNetTask.OldGodDemonId);
+						m_onJoinChange(m_actor._0024MIC(), godDemonCharJoinReqNetTask.m_slot, godDemonCharJoinReqNetTask.m_slotCharId, godDemonCharJoinReqNetTask.OldGodDemonId);
 					}
 					m_mainCtrl.PlaySlotAni(godDemonCharJoinReqNetTask.m_slotCharId);
 					StartUpdatePipeLine();
@@ -197,15 +197,15 @@ public class GodDemonChangeJoinUITask(string _1) : UITask(_1)
 			});
 			return;
 		}
-		EquipSeparatorWrapper.SendEquipSeparatorEquipGodDemonReq(m_actor._0024QeC(), _1, _1, (bool flag2, int num2, int arg, int num, int arg2) =>
+		EquipSeparatorWrapper.SendEquipSeparatorEquipGodDemonReq(m_actor._0024MIC(), _1, _1, (bool flag2, int num2, int arg, int num, int arg2) =>
 		{
 			if (flag2)
 			{
-				m_actor = EquipSeparatorWrapper.GetStaticActor(m_actor._0024QeC());
+				m_actor = EquipSeparatorWrapper.GetStaticActor(m_actor._0024MIC());
 				FormulationGodDemonConflictTip(num);
 				if (m_onJoinChange != null)
 				{
-					m_onJoinChange(m_actor._0024QeC(), arg, num, arg2);
+					m_onJoinChange(m_actor._0024MIC(), arg, num, arg2);
 				}
 				StartUpdatePipeLine();
 			}
@@ -217,7 +217,7 @@ public class GodDemonChangeJoinUITask(string _1) : UITask(_1)
 		if (m_formationList != null && m_formationList.Count >= 1 && _1 > 0 && m_formationList.Contains(_1))
 		{
 			string name = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).Name;
-			string name2 = m_actor._0024mGd().Name;
+			string name2 = m_actor._0024Old().Name;
 			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_GodDemonConflict.GetString(), name, name2), TipWindowUITask.TipType.Loop);
 		}
 	}

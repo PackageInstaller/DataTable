@@ -53,7 +53,7 @@ public class CloudGalleryBattleReportUIController : UIControllerBase
 		m_totalScoreText.text = CloudGalleryHelper.CurrentLevelListTotalScore().ToString();
 		m_scrollView.ScrollToTop();
 		m_reportItemPool.Deactive();
-		List<CloudGalleryLevelInfo> list = GameStaticVar.gamePlayer._0024bQd(CloudGalleryHelper.CurrentEntryId().Value).ToList();
+		List<CloudGalleryLevelInfo> list = GameStaticVar.gamePlayer._0024fvd(CloudGalleryHelper.CurrentEntryId().Value).ToList();
 		for (int i = 0; i < list.Count; i++)
 		{
 			CloudGalleryLevelInfo cloudGalleryLevelInfo = list.get_Item(i);

@@ -210,16 +210,16 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 			m_needDefToAtt = false;
 			randomHitAnimationClip = GetRandomHitAnimationClip();
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024Jub((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
 		if (dramaSequenceAnimationWrap == null)
 		{
 			if (restraint < 0)
 			{
-				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024Jub(ConstDefine.m_hitBlockAnimationClipName);
+				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub(ConstDefine.m_hitBlockAnimationClipName);
 			}
 			if (dramaSequenceAnimationWrap == null)
 			{
-				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024Jub(ConstDefine.m_hitAnimationClipName);
+				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
 			}
 		}
 		if (dramaSequenceAnimationWrap == null)
@@ -258,7 +258,7 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 				}
 				else
 				{
-					BattleHelper._0024wub(item, hitBehaviourInfo.hitEffect);
+					BattleHelper._0024AUb(item, hitBehaviourInfo.hitEffect);
 				}
 			}
 			item.AddActorId(targetId);

@@ -7,41 +7,41 @@ namespace BlackJack.ProjectU.Common;
 
 public class PlayerStaticActorPool : StaticActorPoolBase
 {
-	private readonly IGamePlayerCharacterBase _0024byA;
+	private readonly IGamePlayerCharacterBase _0024uZA;
 
-	private readonly IEnumerable<int> _0024ByA;
+	private readonly IEnumerable<int> _0024UZA;
 
-	private readonly IEnumerable<int> _0024cyA;
+	private readonly IEnumerable<int> _0024vZA;
 
 	public PlayerStaticActorPool(IGamePlayerCharacterBase _1, IEnumerable<int> _1, IEnumerable<int> _1)
 	{
-		_0024byA = _1;
-		_0024ByA = _1;
-		_0024cyA = _1;
+		_0024uZA = _1;
+		_0024UZA = _1;
+		_0024vZA = _1;
 	}
 
-	public override IEnumerable<IStaticActor> _0024Lld()
+	public override IEnumerable<IStaticActor> _0024OPd()
 	{
-		if (_0024ByA == null && _0024cyA == null)
+		if (_0024UZA == null && _0024vZA == null)
 		{
-			return _0024byA._0024AhD();
+			return _0024uZA._0024QmD();
 		}
 		List<IStaticActor> list = new List<IStaticActor>();
-		if (_0024ByA != null)
+		if (_0024UZA != null)
 		{
-			foreach (IStaticActor item in _0024byA._0024AhD())
+			foreach (IStaticActor item in _0024uZA._0024QmD())
 			{
-				if (!_0024ByA.Contains(item._0024QeC()) && !list.Contains(item))
+				if (!_0024UZA.Contains(item._0024MIC()) && !list.Contains(item))
 				{
 					list.Add(item);
 				}
 			}
 		}
-		if (_0024cyA != null)
+		if (_0024vZA != null)
 		{
-			foreach (IStaticActor item2 in _0024byA._0024AhD())
+			foreach (IStaticActor item2 in _0024uZA._0024QmD())
 			{
-				if (_0024cyA.Contains(item2._0024QeC()) && !list.Contains(item2))
+				if (_0024vZA.Contains(item2._0024MIC()) && !list.Contains(item2))
 				{
 					list.Add(item2);
 				}
@@ -50,7 +50,7 @@ public class PlayerStaticActorPool : StaticActorPoolBase
 		return list;
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
 		return _1 == StaticActorPoolType.StaticActorPoolType_Player;
 	}

@@ -23,7 +23,7 @@ public static class ULRCollectLevelUtils
 		{
 			return false;
 		}
-		if (!activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -61,7 +61,7 @@ public static class ULRCollectLevelUtils
 	public static bool HasRedPoint(int _1, int _1, bool _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024yTD(_1, _1, out _2))
+		if (!GameStaticVar.gamePlayer._0024PzD(_1, _1, out _2))
 		{
 			return false;
 		}
@@ -72,7 +72,7 @@ public static class ULRCollectLevelUtils
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId);
 			for (ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel); configDataUnrealSeaLevelInfo != null; configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next))
 			{
-				bool flag = GameStaticVar.gamePlayer._0024xTD(_1);
+				bool flag = GameStaticVar.gamePlayer._0024OzD(_1);
 				if ((configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario && !flag) || (_1 && !flag))
 				{
 					result = true;
@@ -80,6 +80,6 @@ public static class ULRCollectLevelUtils
 			}
 			return result;
 		}
-		return GameStaticVar.gamePlayer._0024xTD(_1);
+		return GameStaticVar.gamePlayer._0024OzD(_1);
 	}
 }

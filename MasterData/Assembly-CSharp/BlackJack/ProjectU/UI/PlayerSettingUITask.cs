@@ -95,9 +95,9 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		{
 			m_toggleType = uIIntentCustom.GetStructParam<PlayerSettingUIController.SettingPanelType>("SettingPanelType");
 		}
-		if (GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024weD() != null && GameStaticVar.gamePlayer._0024weD().Inited)
+		if (GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024UjD() != null && GameStaticVar.gamePlayer._0024UjD().Inited)
 		{
-			m_playerRedPointInfo = new PlayerBasicRedPointInfo(GameStaticVar.gamePlayer._0024weD());
+			m_playerRedPointInfo = new PlayerBasicRedPointInfo(GameStaticVar.gamePlayer._0024UjD());
 		}
 		m_isRedPointSet = false;
 	}
@@ -110,9 +110,9 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 
 	protected override void OnStop()
 	{
-		Singleton<QualityManager>.Instance._0024ROb();
-		Singleton<QualityManager>.Instance._0024sOb();
-		Singleton<QualityManager>.Instance._0024SOb();
+		Singleton<QualityManager>.Instance._0024vOb();
+		Singleton<QualityManager>.Instance._0024VOb();
+		Singleton<QualityManager>.Instance._0024wOb();
 		base.OnStop();
 	}
 
@@ -506,7 +506,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		PlayerPushSettingUITask.StartTask();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_Push, 1);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Push, 1);
 		}
 	}
 
@@ -588,7 +588,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SettingQualityChangeErrorTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SettingQualityChangeErrorTip));
 		}
 		else if (!BattleStaticVar.isOnlineBattle && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_PlayerSettingGlobalSpeedUp))
 		{
@@ -607,7 +607,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		}
 		else
 		{
-			Singleton<TimeScaleManager>.Instance.SetStaticTimeScale(ETimeScaleId.Global, (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayerSettingGlobalSpeedUp) / 1000f);
+			Singleton<TimeScaleManager>.Instance.SetStaticTimeScale(ETimeScaleId.Global, (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerSettingGlobalSpeedUp) / 1000f);
 		}
 	}
 
@@ -856,9 +856,9 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 
 	private void OnFpsHigh()
 	{
-		if (DeviceInfoRatingHelper._0024iNb() != DeviceRatingLevel.DeviceRatingLevel_Perfect)
+		if (DeviceInfoRatingHelper._0024LNb() != DeviceRatingLevel.DeviceRatingLevel_Perfect)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SettingQualityTip2), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SettingQualityTip2), () =>
 			{
 				SetFps(QualityManager.EFps.EHigh);
 			}, null);
@@ -871,9 +871,9 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 
 	private void OnFpsBattleHigh()
 	{
-		if (DeviceInfoRatingHelper._0024iNb() != DeviceRatingLevel.DeviceRatingLevel_Perfect)
+		if (DeviceInfoRatingHelper._0024LNb() != DeviceRatingLevel.DeviceRatingLevel_Perfect)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SettingQualityTip2), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SettingQualityTip2), () =>
 			{
 				SetFps(QualityManager.EFps.EBattleHigh);
 			}, null);
@@ -891,6 +891,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 
 	private void SetFps(QualityManager.EFps _1)
 	{
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DefaultIsMaxAndCannotModify));
 		Singleton<QualityManager>.Instance.CurrentFps = _1;
 		m_mainCtrl.UpdateView();
 	}
@@ -909,6 +910,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 	{
 		Singleton<QualityManager>.Instance.CurrentResolution = _1;
 		m_mainCtrl.UpdateView();
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DefaultIsMaxAndCannotModify));
 	}
 
 	private void OnOneSpeed()
@@ -934,7 +936,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PushLogSuccess), null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PushLogSuccess), null);
 		}
 	}
 
@@ -970,7 +972,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		miGmCount++;
 		if (miGmCount == 10)
 		{
-			GMManager.Instance._0024Aob();
+			GMManager.Instance._0024eob();
 			mfGmTick = 0f;
 			miGmCount = 0;
 		}
@@ -1002,7 +1004,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		{
 			LocalUserConfig.Instance.Data.CombatAniMode = (int)_1;
 			LocalUserConfig.Instance.Save();
-			Singleton<EventManager>.Instance._0024RNb(EventID.SET_BATTLE_CHANGE);
+			Singleton<EventManager>.Instance._0024vNb(EventID.SET_BATTLE_CHANGE);
 			m_mainCtrl.UpdateView();
 		}
 	}
@@ -1013,7 +1015,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		{
 			LocalUserConfig.Instance.Data.CombatSpecialAniMode = (int)_1;
 			LocalUserConfig.Instance.Save();
-			Singleton<EventManager>.Instance._0024RNb(EventID.SET_BATTLE_CHANGE);
+			Singleton<EventManager>.Instance._0024vNb(EventID.SET_BATTLE_CHANGE);
 			m_mainCtrl.UpdateView();
 		}
 	}
@@ -1024,7 +1026,7 @@ public sealed class PlayerSettingUITask(string _1) : UITask(typeof(PlayerSetting
 		{
 			LocalUserConfig.Instance.Data.CombatSpeed = _1;
 			LocalUserConfig.Instance.Save();
-			Singleton<EventManager>.Instance._0024RNb(EventID.SET_BATTLE_CHANGE);
+			Singleton<EventManager>.Instance._0024vNb(EventID.SET_BATTLE_CHANGE);
 			m_mainCtrl.UpdateView();
 		}
 	}

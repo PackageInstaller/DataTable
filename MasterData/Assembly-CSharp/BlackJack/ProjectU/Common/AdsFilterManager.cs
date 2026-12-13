@@ -6,35 +6,35 @@ namespace BlackJack.ProjectU.Common;
 
 public static class AdsFilterManager
 {
-	private static AdsKeyWordsInfo _0024Kx = new AdsKeyWordsInfo();
+	private static AdsKeyWordsInfo _0024Nx = new AdsKeyWordsInfo();
 
-	public static bool _0024Ncb(string _1)
+	public static bool _0024pcb(string _1)
 	{
 		return false;
 	}
 
-	public static string _0024ocb(string _1)
+	public static string _0024Pcb(string _1)
 	{
-		return _0024pcb(_0024qcb(_0024Pcb(_0024Qcb(_0024rcb(_1)))));
+		return _0024Qcb(_0024Rcb(_0024rcb(_0024scb(_0024Scb(_1)))));
 	}
 
-	public static void _0024Ocb(List<string> _1)
+	public static void _0024qcb(List<string> _1)
 	{
 	}
 
-	private static string _0024pcb(string _1)
+	private static string _0024Qcb(string _1)
 	{
 		string replacement = "";
 		return new Regex("[^\\u4e00-\\u9fa5^a-z^0-9]").Replace(_1, replacement);
 	}
 
-	private static string _0024Pcb(string _1)
+	private static string _0024rcb(string _1)
 	{
 		string replacement = "";
 		return new Regex("^\\d+_").Replace(_1, replacement);
 	}
 
-	private static string _0024qcb(string _1)
+	private static string _0024Rcb(string _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataAdsReplaceNumberInfo> item in ConfigDataLoader.Instance.GetAllConfigDataAdsReplaceNumberInfo())
 		{
@@ -59,7 +59,7 @@ public static class AdsFilterManager
 		return _1.ToLower();
 	}
 
-	private static string _0024Qcb(string _1)
+	private static string _0024scb(string _1)
 	{
 		char[] array = _1.ToCharArray();
 		for (int i = 0; i < array.Length; i++)
@@ -76,7 +76,7 @@ public static class AdsFilterManager
 		return new string(array);
 	}
 
-	private static string _0024rcb(string _1)
+	private static string _0024Scb(string _1)
 	{
 		return "";
 	}

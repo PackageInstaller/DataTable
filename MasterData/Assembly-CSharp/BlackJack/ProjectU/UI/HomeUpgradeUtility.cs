@@ -11,7 +11,7 @@ public static class HomeUpgradeUtility
 	{
 		foreach (ItemInfo item in _1)
 		{
-			if (GameStaticVar.gamePlayer._0024hCD(item.ItemType, item.ItemId, item.Count))
+			if (GameStaticVar.gamePlayer._0024FHD(item.ItemType, item.ItemId, item.Count))
 			{
 				return true;
 			}
@@ -24,7 +24,7 @@ public static class HomeUpgradeUtility
 		_1 = null;
 		foreach (ItemInfo item in _1)
 		{
-			if (GameStaticVar.gamePlayer._0024nOd(item.ItemType, item.ItemId) < item.Count)
+			if (GameStaticVar.gamePlayer._0024rtd(item.ItemType, item.ItemId) < item.Count)
 			{
 				_1 = item;
 				return false;

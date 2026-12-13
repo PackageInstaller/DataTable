@@ -81,12 +81,12 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			m_voteTimeout = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_TeamVoteTimeOut);
+			m_voteTimeout = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TeamVoteTimeOut);
 			m_currentVoteTime = 0f;
 			m_oneSecond = 0f;
 			m_mainCtrl.UpdateCountDownText(m_voteTimeout);
-			m_playerCount = mainBattle._0024YSC(BattleStaticVar.hostTeamCamp).Count();
-			m_teamVoteInfo = mainBattle._0024nZC();
+			m_playerCount = mainBattle._0024bXC(BattleStaticVar.hostTeamCamp).Count();
+			m_teamVoteInfo = mainBattle._0024ped();
 			UpdateVoteInfo();
 			if (m_teamVoteInfo != null && m_teamVoteInfo.m_isConfirmQuit)
 			{
@@ -99,15 +99,15 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024NNb<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
-		Singleton<EventManager>.Instance._0024NNb<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
+		Singleton<EventManager>.Instance._0024rNb<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
+		Singleton<EventManager>.Instance._0024rNb<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		base.UnregisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024qNb<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
-		Singleton<EventManager>.Instance._0024qNb<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
+		Singleton<EventManager>.Instance._0024TNb<ControllerId, TeamVoteStatus>(EventID.BattleMessage_OnJoinTeamQuitVote, EventOnJoinTeamQuitVote);
+		Singleton<EventManager>.Instance._0024TNb<bool, TeamQuitVoteInfo>(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, EventOnNotifyTeamQuitVoteResult);
 	}
 
 	protected override void OnTick()
@@ -122,7 +122,7 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 		{
 			m_oneSecond--;
 			m_currentVoteTime++;
-			if (!m_teamVoteInfo._0024QBb(BattleStaticVar.hostTeamControllerId))
+			if (!m_teamVoteInfo._0024sBb(BattleStaticVar.hostTeamControllerId))
 			{
 				m_mainCtrl.UpdateCountDownText(m_voteTimeout - Mathf.FloorToInt(m_currentVoteTime));
 			}
@@ -162,7 +162,7 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 	private void OnCloseButtonClick(UIControllerBase _1)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		if (mainBattle != null && !mainBattle._0024MZC() && m_currentVoteTime >= (float)m_voteTimeout + m_extraTimeDuration)
+		if (mainBattle != null && !mainBattle._0024Oed() && m_currentVoteTime >= (float)m_voteTimeout + m_extraTimeDuration)
 		{
 			Debug.LogError("Error 手动关闭投票框 m_currentVoteTime：" + m_currentVoteTime);
 			Stop();
@@ -174,7 +174,7 @@ public class BattleVoteRetreatUITask(string _1) : UITask(_1)
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		if (mainBattle != null)
 		{
-			m_teamVoteInfo = mainBattle._0024nZC();
+			m_teamVoteInfo = mainBattle._0024ped();
 			UpdateVoteInfo();
 		}
 	}

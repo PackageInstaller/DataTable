@@ -12,7 +12,7 @@ public static class ConfigDataDreamSealItemReflection
 
 	static ConfigDataDreamSealItemReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch1Db25maWdEYXRhRHJlYW1TZWFsSXRlbS5wcm90bxIUQmxhY2tKYWNrLkNv\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\n            bmUucHJvdG8iRwoXQ29uZmlnRGF0YURyZWFtU2VhbEl0ZW0SCgoCSUQYAiAB\n            KAUSDAoESWNvbhgDIAEoCRISCgpOYW1lU3RyS2V5GAQgASgJYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch1Db25maWdEYXRhRHJlYW1TZWFsSXRlbS5wcm90bxIUQmxhY2tKYWNrLkNv\r\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\r\n            bmUucHJvdG8iRwoXQ29uZmlnRGF0YURyZWFtU2VhbEl0ZW0SCgoCSUQYAiAB\r\n            KAUSDAoESWNvbhgDIAEoCRISCgpOYW1lU3RyS2V5GAQgASgJYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -13,10 +13,10 @@ public class OpenSceneCreator : Singleton<OpenSceneCreator>
 		Action action = () =>
 		{
 			m_opScnTask = new TimelineSceneTask("OpSceneTask");
-			m_opScnTask._0024nPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene01_ABS/OpenScene01.unity");
-			m_opScnTask._0024nPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene02_ABS/OpenScene02.unity");
-			m_opScnTask._0024nPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene03_ABS/OpenScene03.unity");
-			m_opScnTask._0024nPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene04_ABS/OpenScene04.unity");
+			m_opScnTask._0024QPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene01_ABS/OpenScene01.unity");
+			m_opScnTask._0024QPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene02_ABS/OpenScene02.unity");
+			m_opScnTask._0024QPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene03_ABS/OpenScene03.unity");
+			m_opScnTask._0024QPb("Assets/GameProject/RuntimeAssets/Scenes/ShiLunSeries/Maps/OpenScene04_ABS/OpenScene04.unity");
 			m_opScnTask.NextSceneId = _1;
 			m_opScnTask.mActionOnTimelineStart = ActionOnTimelineStart;
 			m_opScnTask.Start();
@@ -62,7 +62,7 @@ public class OpenSceneCreator : Singleton<OpenSceneCreator>
 		string arg = string.Empty;
 		if (GameStaticVar.gamePlayer != null)
 		{
-			arg = GameStaticVar.gamePlayer._0024PeD();
+			arg = GameStaticVar.gamePlayer._0024ojD();
 		}
 		PlayerPrefs.SetInt($"NeedPlayOpening_{arg}", 0);
 		PlayerPrefs.Save();

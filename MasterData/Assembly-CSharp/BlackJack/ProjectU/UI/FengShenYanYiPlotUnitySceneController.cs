@@ -211,7 +211,7 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = allUnrealSeaInfos.get_Item(i - 1);
 			bool flag = FengShenYanYiPlotUtil.IsUnlockedSectionVisited(configDataUnrealSeaInfo.ID);
 			ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(configDataUnrealSeaInfo.ID);
-			bool flag2 = GameStaticVar.gamePlayer._0024WTD(unrealSeaLevelInfo.ID);
+			bool flag2 = GameStaticVar.gamePlayer._0024ozD(unrealSeaLevelInfo.ID);
 			if (flag | flag2)
 			{
 				PlayDingFx(i, _1: true);
@@ -223,7 +223,7 @@ public class FengShenYanYiPlotUnitySceneController : UIControllerBase
 	{
 		ClearFx();
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(m_unrealSeaInfo.ID);
-		bool flag = GameStaticVar.gamePlayer._0024WTD(unrealSeaLevelInfo.ID);
+		bool flag = GameStaticVar.gamePlayer._0024ozD(unrealSeaLevelInfo.ID);
 		bool flag2 = FengShenYanYiPlotUtil.IsUnlockedSectionVisited(m_unrealSeaInfo.ID);
 		switch (m_currentChapterNum)
 		{

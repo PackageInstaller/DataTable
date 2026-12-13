@@ -166,7 +166,7 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -181,7 +181,7 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlcokDescStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 		}
 	}
 
-	public string UnlcokDesc => ConfigDataUtils._0024kGb(UnlcokDescStrKey);
+	public string UnlcokDesc => ConfigDataUtils._0024MGb(UnlcokDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouDifficultyEffectInfo()

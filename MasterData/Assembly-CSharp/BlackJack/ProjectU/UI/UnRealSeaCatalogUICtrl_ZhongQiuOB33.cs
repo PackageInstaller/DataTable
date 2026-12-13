@@ -151,7 +151,7 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 		}
 		foreach (ConfigDataUnrealSeaInfo item in _1)
 		{
-			if (PlayerContext.GamePlayer._0024yTD(_1, item.ID, out var _))
+			if (PlayerContext.GamePlayer._0024PzD(_1, item.ID, out var _))
 			{
 				result = item.ID;
 				continue;
@@ -178,12 +178,12 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 			int iD = configDataUnrealSeaInfo.ID;
 			UnRealSeaItemContainer_ZhongQiuOB33 unRealSeaItemContainer_ZhongQiuOB2 = CreateItem();
 			bool flag = iD != _1;
-			bool flag2 = PlayerContext.GamePlayer._0024yTD(activityID, iD, out var _);
+			bool flag2 = PlayerContext.GamePlayer._0024PzD(activityID, iD, out var _);
 			bool flag3 = false;
 			bool flag4 = true;
 			if (configDataUnrealSeaInfo.DialogSectionId > 0)
 			{
-				flag4 = PlayerContext.GamePlayer._0024xTD(iD);
+				flag4 = PlayerContext.GamePlayer._0024OzD(iD);
 				flag3 = flag4;
 			}
 			else
@@ -202,7 +202,7 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 						{
 							break;
 						}
-						bool flag5 = PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID);
+						bool flag5 = PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
 						bool flag6 = configDataBattleSceneInfo.BattleAchievementIds.Count == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
 						bool flag7 = configDataBattleSceneInfo.BattleAchievementIds.Count > 0 && !configDataUnrealSeaLevelInfo.LoopStage;
 						if (num4 == 0)
@@ -226,7 +226,7 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 							num5 += configDataBattleSceneInfo.BattleAchievementIds.Count;
 							if (flag5)
 							{
-								int[] array = PlayerContext.GamePlayer._0024ZTD(configDataUnrealSeaLevelInfo.ID).ToArray();
+								int[] array = PlayerContext.GamePlayer._0024rzD(configDataUnrealSeaLevelInfo.ID).ToArray();
 								num6 += array.Length;
 							}
 						}
@@ -287,18 +287,18 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 	public bool CheckWhenItemSelect(ConfigDataUnrealSeaInfo _1)
 	{
 		int activityID = m_RootCtrl.m_belongTask.m_SettingCfg.ActivityID;
-		if (!PlayerContext.GamePlayer._0024yTD(activityID, _1.ID, out var _2))
+		if (!PlayerContext.GamePlayer._0024PzD(activityID, _1.ID, out var _2))
 		{
 			if (_2 == 7310 && _1.DaysSinceFuncOpen > 0)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024eTD(activityID);
+				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(activityID);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = PlayerContext.GetCurrServerTime();
-					int days = (iLBOperationalActivityBase._0024FCe().AddDays(_1.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
+					int days = (iLBOperationalActivityBase._0024RIe().AddDays(_1.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
 					if (days > 0)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
 						return false;
 					}
 				}

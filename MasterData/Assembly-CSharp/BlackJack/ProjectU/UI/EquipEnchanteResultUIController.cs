@@ -124,7 +124,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 
 	private void ShowCurInfo()
 	{
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -151,7 +151,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 			if (i < properties.Count)
 			{
 				ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)properties.get_Item(i).Id);
-				component2.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+				component2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 				component3.text = CharacterUtil.GetPropertyValueById((int)properties.get_Item(i).Id, properties.get_Item(i).Value);
 				float fillAmount = CalcPropertyPercent(properties.get_Item(i).Id, properties.get_Item(i).Value);
 				component4.fillAmount = fillAmount;
@@ -159,7 +159,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 			else
 			{
 				component.SetToUIStateExtra("Grey");
-				component2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_None);
+				component2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_None);
 				component3.text = "";
 				component4.fillAmount = 0f;
 			}
@@ -208,7 +208,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		for (int j = 0; j < list.Count; j++)
 		{
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)list.get_Item(j));
-			propNameStringList.Add(ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey));
+			propNameStringList.Add(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
 		}
 		float deltaTime = 0f;
 		int count = 0;
@@ -234,7 +234,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		if (_1.Count > _1)
 		{
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.get_Item(_1).Id);
-			component.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+			component.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 			component2.text = CharacterUtil.GetPropertyValueById((int)_1.get_Item(_1).Id, _1.get_Item(_1).Value);
 			_1.SetToUIStateExtra("Normal");
 			StartCoroutine(Co_DynamicSetPropertyValue(component2, component3, _1.get_Item(_1)));
@@ -242,7 +242,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		else
 		{
 			_1.SetToUIStateExtra("Grey");
-			component.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_None);
+			component.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_None);
 			component2.text = "";
 			component3.fillAmount = 0f;
 		}
@@ -276,9 +276,9 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 			m_itemIcon.Init();
 		}
 		m_itemIcon.SetItemInfo(ItemType.ItemType_EnchantmentScroll, m_itemScrollId, "", _1: false);
-		m_valueText.text = m_playerContext.GamePlayer._0024MOd(m_itemScrollId, ItemType.ItemType_EnchantmentScroll).ToString();
+		m_valueText.text = m_playerContext.GamePlayer._0024Qtd(m_itemScrollId, ItemType.ItemType_EnchantmentScroll).ToString();
 		string text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), Color.white);
-		if (!GameStaticVar.gamePlayer._0024reD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
+		if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
 		{
 			text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), UIUtility.ColorYellow);
 		}
@@ -305,7 +305,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_QQuitWillLoseStonePrintResultConfirm), ClosePanel, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_QQuitWillLoseStonePrintResultConfirm), ClosePanel, null);
 		}
 	}
 

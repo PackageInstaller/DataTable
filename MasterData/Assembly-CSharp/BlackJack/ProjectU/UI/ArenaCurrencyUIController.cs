@@ -56,7 +56,7 @@ public class ArenaCurrencyUIController : UIControllerBase
 
 	public void UpdateArenaTicket(int _1)
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaGivenTicketMaxNums);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaGivenTicketMaxNums);
 		m_ticket.text = $"{_1}/{num}";
 	}
 

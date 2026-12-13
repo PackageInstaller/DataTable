@@ -33,16 +33,16 @@ public class SelectBuffProcessClip : ActionProcessClip
 
 	protected void OnSelectBufEnd(int _1)
 	{
-		Singleton<BattleManager>.Instance.mainBattle._0024DXA(0, _1, 1);
+		Singleton<BattleManager>.Instance.mainBattle._0024fXA(0, _1, 1);
 		End();
 	}
 
 	private BattleRecord GetReplayRecord()
 	{
 		BattleBase curBattle = Singleton<BattleManager>.Instance.curBattle;
-		if (curBattle != null && curBattle._0024vyC() != null)
+		if (curBattle != null && curBattle._0024xCd() != null)
 		{
-			return curBattle._0024vyC()._0024xxC();
+			return curBattle._0024xCd()._0024zBd();
 		}
 		return null;
 	}

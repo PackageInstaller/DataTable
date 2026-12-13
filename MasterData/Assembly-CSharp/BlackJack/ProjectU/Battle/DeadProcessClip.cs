@@ -29,8 +29,8 @@ public class DeadProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
-		int num = m_actionProcess.m_owner._0024EbC();
+		Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
+		int num = m_actionProcess.m_owner._0024AFC();
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 		ActionProcessDead actionProcessDead = m_actionProcess as ActionProcessDead;
 		m_isFinal = actionProcessDead.m_finalDead;
@@ -40,7 +40,7 @@ public class DeadProcessClip : ActionProcessClip
 			{
 				BattleSceneActorManager.Instance.AppendToDeathList(new DeadActorEffectData
 				{
-					DeadActorId = actionProcessDead.m_owner._0024EbC(),
+					DeadActorId = actionProcessDead.m_owner._0024AFC(),
 					KillerActorId = actionProcessDead.m_killerActorId,
 					KillEffectId = actionProcessDead.m_killEffectId
 				});
@@ -82,7 +82,7 @@ public class DeadProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub(animationClip.name);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(animationClip.name);
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -151,7 +151,7 @@ public class DeadProcessClip : ActionProcessClip
 
 	private void OnAnimStart()
 	{
-		int num = m_actionProcess.m_owner._0024EbC();
+		int num = m_actionProcess.m_owner._0024AFC();
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 		if (sceneActor != null && sceneActor.CharacterMotionParams != null)
 		{
@@ -173,7 +173,7 @@ public class DeadProcessClip : ActionProcessClip
 	{
 		if (m_isFinal)
 		{
-			int num = m_actionProcess.m_owner._0024EbC();
+			int num = m_actionProcess.m_owner._0024AFC();
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 			if (sceneActor != null && sceneActor.ActorType != ActorType.Actor)
 			{

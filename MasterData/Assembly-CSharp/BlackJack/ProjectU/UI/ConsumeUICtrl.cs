@@ -57,7 +57,7 @@ public class ConsumeUICtrl : UIControllerBase
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.m_itemId);
 		_ = GameManager.Instance.PlayerContext;
 		string text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), Color.white);
-		if (!_1 || !GameStaticVar.gamePlayer._0024reD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
+		if (!_1 || !GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
 		{
 			text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), UIUtility.ColorYellow);
 			muiBtnStateCtrl.SetToUIStateExtra("Grey");

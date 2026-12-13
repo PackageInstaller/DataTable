@@ -208,7 +208,7 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 	private void RefreshActorList()
 	{
 		m_playerActorList.Clear();
-		int num = Mathf.Min(m_actorCtrlList.Count, GameStaticVar.gamePlayer._0024AhD().Count());
+		int num = Mathf.Min(m_actorCtrlList.Count, GameStaticVar.gamePlayer._0024QmD().Count());
 		int num2 = CloudGalleryHelper.CurrentCanStartLevelIndex();
 		if (num2 == 0)
 		{
@@ -217,16 +217,16 @@ public class CloudGalleryLevelSceneTask : MapSceneTaskBase, ICaveRaidScene
 			{
 				EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorTypeInfoByActivity.ESType, true);
 				List<IStaticActor> list = EquipSeparatorWrapper.GetStaticActors().ToList();
-				list.Sort((IStaticActor staticActor2, IStaticActor staticActor) => Mathf.Clamp(staticActor._0024GfC() - staticActor2._0024GfC(), -1, 1));
+				list.Sort((IStaticActor staticActor2, IStaticActor staticActor) => Mathf.Clamp(staticActor._0024dJC() - staticActor2._0024dJC(), -1, 1));
 				for (int num3 = 0; num3 < num; num3++)
 				{
-					m_playerActorList.Add(list.get_Item(num3)._0024QeC());
+					m_playerActorList.Add(list.get_Item(num3)._0024MIC());
 				}
 			}
 		}
 		else
 		{
-			CloudGalleryLevelInfo cloudGalleryLevelInfo = GameStaticVar.gamePlayer._0024bQd(CloudGalleryHelper.CurrentEntryId().Value).ToList().get_Item(num2 - 1);
+			CloudGalleryLevelInfo cloudGalleryLevelInfo = GameStaticVar.gamePlayer._0024fvd(CloudGalleryHelper.CurrentEntryId().Value).ToList().get_Item(num2 - 1);
 			m_playerActorList.AddRange(cloudGalleryLevelInfo.CompleteCharIdList);
 		}
 	}

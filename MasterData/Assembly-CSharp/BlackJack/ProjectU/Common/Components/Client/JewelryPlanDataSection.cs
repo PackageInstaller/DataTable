@@ -10,10 +10,10 @@ public class JewelryPlanDataSection : JewelryPlanDataSectionBase, IClientDataSec
 	{
 		ClearInitedData();
 		JewelryPlanDataSectionNtf jewelryPlanDataSectionNtf = _1 as JewelryPlanDataSectionNtf;
-		_0024jcb((ushort)jewelryPlanDataSectionNtf.Version, (ushort)jewelryPlanDataSectionNtf.Version);
+		_0024Kcb((ushort)jewelryPlanDataSectionNtf.Version, (ushort)jewelryPlanDataSectionNtf.Version);
 		foreach (ProJewelryPlanInfo jewelryPlanInfo in jewelryPlanDataSectionNtf.JewelryPlanInfos)
 		{
-			m_jewelryPlanInfoList.Add(PBTransformer._0024VbB(jewelryPlanInfo));
+			m_jewelryPlanInfoList.Add(PBTransformer._0024bBB(jewelryPlanInfo));
 		}
 	}
 

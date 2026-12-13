@@ -189,7 +189,7 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 		}
 	}
 
-	public string MajorCityEffectDesc => ConfigDataUtils._0024kGb(MajorCityEffectDescStrKey);
+	public string MajorCityEffectDesc => ConfigDataUtils._0024MGb(MajorCityEffectDescStrKey);
 
 	public void AddStrategyInfo(AssistTargetInfo _1)
 	{

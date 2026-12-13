@@ -109,7 +109,7 @@ public sealed class ConfigDataCTriditionalStyleExtCharsInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024kGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCTriditionalStyleExtCharsInfo()

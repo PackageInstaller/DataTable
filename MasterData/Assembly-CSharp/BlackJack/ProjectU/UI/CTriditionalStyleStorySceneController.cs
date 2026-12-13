@@ -229,7 +229,7 @@ public class CTriditionalStyleStorySceneController : MonoBehaviour
 				{
 					dictionary.set_Item(key, false);
 				}
-				dictionary.get_Item(key) |= GameStaticVar.gamePlayer._0024kkD(value.ShowCond, out ) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024kkD(value.HideCond, out ));
+				dictionary.get_Item(key) |= GameStaticVar.gamePlayer._0024aPD(value.ShowCond, out ) && (value.HideCond == null || value.HideCond.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(value.HideCond, out ));
 			}
 		}
 		foreach (GameObject key2 in dictionary.Keys)

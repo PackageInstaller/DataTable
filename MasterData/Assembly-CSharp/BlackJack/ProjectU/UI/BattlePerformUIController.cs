@@ -37,13 +37,13 @@ public class BattlePerformUIController : UIControllerBase
 		m_battleSceneBloodUIController = GameObjectUtility.AddControllerToGameObject<BattleSceneBloodUIController>(m_sceneBloodRoot);
 		m_announceUIController = GameObjectUtility.AddControllerToGameObject<BattleSceneSkillAnnounceUIController>(m_headAnnounceRoot);
 		m_sceneDamageUIController = GameObjectUtility.AddControllerToGameObject<BattleSceneBloodDamageUIController>(m_sceneDamageRoot);
-		Singleton<EventManager>.Instance._0024nNb<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
+		Singleton<EventManager>.Instance._0024QNb<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024PNb<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
+		Singleton<EventManager>.Instance._0024tNb<ActorDamageParam>(EventID.SceneBloodValueChange, EventOnSceneBloodChange);
 		if (m_battleSceneBloodUIController != null)
 		{
 			m_battleSceneBloodUIController.Clear();
@@ -95,12 +95,12 @@ public class BattlePerformUIController : UIControllerBase
 		{
 			foreach (Transform screenEffect in m_screenEffectList)
 			{
-				Singleton<ParticleManager>.Instance._0024zob(screenEffect);
+				Singleton<ParticleManager>.Instance._0024COb(screenEffect);
 			}
 			m_screenEffectList.Clear();
 			return;
 		}
-		Transform item = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+		Transform item = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 		{
 			EfxId = _1,
 			Offset = Vector3.zero,

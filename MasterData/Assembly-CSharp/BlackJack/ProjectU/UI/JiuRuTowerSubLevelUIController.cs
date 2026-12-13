@@ -109,7 +109,7 @@ public class JiuRuTowerSubLevelUIController : JiuRuTowerLevelDescBaseUIControlle
 				m_recommendHeroIconPool.Allocate(out var _).UpdateEmptyIcon();
 			}
 		}
-		m_recommendSingleHeroCapacity.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RecommendSingleCharCapacity), configDataJiuruSubLevelInfo.TeamCapacity);
+		m_recommendSingleHeroCapacity.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RecommendSingleCharCapacity), configDataJiuruSubLevelInfo.TeamCapacity);
 		bool flag2 = _1 != null && _1.Count > 0;
 		m_resetButtonStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Gray");
 		m_resetButton.SetActiveSafely(!flag);

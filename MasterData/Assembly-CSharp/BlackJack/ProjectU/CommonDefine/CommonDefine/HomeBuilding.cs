@@ -199,7 +199,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 		IEnumerable<HomeBuildingFunctionInfo> homeBuildingFunctionInfosByLevel = ConfigDataLoader.Instance.GetHomeBuildingFunctionInfosByLevel(GetBuildingType(), level);
 		if (homeBuildingFunctionInfosByLevel == null)
 		{
-			DebugUtility._0024Pdb("GetConfigDataBuildingLevelFuncInfo failed, ID={0}", Id);
+			DebugUtility._0024rdb("GetConfigDataBuildingLevelFuncInfo failed, ID={0}", Id);
 			return ComponentConstDefine.Home.EmptyRectificationParams;
 		}
 		List<RectificationParam>  = null;
@@ -208,7 +208,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 			switch (item.FuncType)
 			{
 			case HomeBuildingFuncType.HomeBuildingFuncType_Regret:
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddRegretChess,
@@ -216,7 +216,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_DelegateMission:
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddDelegateSlotCount,
@@ -224,7 +224,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_SecretsDailySweep:
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddSecretsSweepCount,
@@ -232,7 +232,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_Prestige:
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddCurrencyDailyLimit,
@@ -241,7 +241,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_Mountain:
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddMountainBossFree,
@@ -249,7 +249,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_OldWorldCoin2:
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddCurrencyDailyLimit,
@@ -258,7 +258,7 @@ public abstract class HomeBuilding : IHomeBuilding, IRectificationFuncParamProvi
 				});
 				break;
 			case HomeBuildingFuncType.HomeBuildingFuncType_EnergyBoxIncMaxLimit:
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				.Add(new RectificationParam
 				{
 					Type = RectificationFunctionType.AddEnergyBoxLimit,

@@ -56,7 +56,7 @@ public class TerrainEffectProcessClip : ActionProcessClip
 		foreach (GridPosition item in _1)
 		{
 			GridPosition valueSafely = _1.GetValueSafely(num, GridPosition.Zero);
-			Grid2D grid2D = item._0024yH();
+			Grid2D grid2D = item._0024YH();
 			Vector3 physicsPosition = SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(grid2D));
 			bool flag = valueSafely.X != 0 || valueSafely.Y != 0;
 			long num2 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
@@ -85,7 +85,7 @@ public class TerrainEffectProcessClip : ActionProcessClip
 			LockRotation component = effect.GetComponent<LockRotation>();
 			if (!(component == null))
 			{
-				component.rotation = Quaternion.LookRotation((SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1._0024yH())) - effect.localPosition).normalized);
+				component.rotation = Quaternion.LookRotation((SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1._0024YH())) - effect.localPosition).normalized);
 			}
 		}
 	}

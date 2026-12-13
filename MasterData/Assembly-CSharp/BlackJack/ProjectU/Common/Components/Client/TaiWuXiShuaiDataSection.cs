@@ -18,11 +18,11 @@ public sealed class TaiWuXiShuaiDataSection : TaiWuXiShuaiDataSectionBase, IClie
 	{
 		ClearInitedData();
 		TaiWuXiShuaiDataSectionNtf taiWuXiShuaiDataSectionNtf = _1 as TaiWuXiShuaiDataSectionNtf;
-		_0024jcb((ushort)taiWuXiShuaiDataSectionNtf.Version, (ushort)taiWuXiShuaiDataSectionNtf.Version);
+		_0024Kcb((ushort)taiWuXiShuaiDataSectionNtf.Version, (ushort)taiWuXiShuaiDataSectionNtf.Version);
 		m_serverUtcOffsetHours = taiWuXiShuaiDataSectionNtf.ServerUtcOffsetHours;
 		foreach (ProTaiWuXiShuaiEntryInfo entry in taiWuXiShuaiDataSectionNtf.Entries)
 		{
-			TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = PBTransformer._0024yEB(entry);
+			TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = PBTransformer._0024LfB(entry);
 			if (taiWuXiShuaiEntryInfo != null)
 			{
 				m_entryInfos.set_Item(taiWuXiShuaiEntryInfo.EntryId, taiWuXiShuaiEntryInfo);

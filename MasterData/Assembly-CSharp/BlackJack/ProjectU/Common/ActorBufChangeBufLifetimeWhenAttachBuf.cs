@@ -10,21 +10,21 @@ public class ActorBufChangeBufLifetimeWhenAttachBuf : ActorBufChangeBufLifetime,
 	{
 	}
 
-	public void _0024xFC(ActorBufBase _1)
+	public void _0024TkC(ActorBufBase _1)
 	{
 		List<BufCategory> list = new List<BufCategory>();
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024XFC());
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024ukC());
 		if (configDataBufCategorySetInfo != null)
 		{
 			list = configDataBufCategorySetInfo.Categories;
 		}
 		if (_1._0024Dl(list))
 		{
-			_0024WFC();
+			_0024tkC();
 		}
 	}
 
-	public int _0024XFC()
+	public int _0024ukC()
 	{
 		return m_confInfo.FuncParams.get_Item(7);
 	}

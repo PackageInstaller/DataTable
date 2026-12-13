@@ -21,7 +21,7 @@ public class GuideActionXianJianChapterShow : GuideAction
 		{
 			xianJianMapUITask.SetMapUIActive(XianJianMapUITask.XianJianUIActiveType.ShowPeotry, _1: false);
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.EnterScenario_Show, _1: false);
+		Singleton<EventManager>.Instance._0024VNb(EventID.EnterScenario_Show, _1: false);
 		XianJianPeotryUITask.StartUITask(GetParam<string>(0), End);
 	}
 

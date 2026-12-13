@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class LockCliqueMission
 {
 	[CompilerGenerated]
-	private int _0024tDA;
+	private int _0024wDA;
 
 	[CompilerGenerated]
-	private ConfigDataCliqueMission _0024TDA;
+	private ConfigDataCliqueMission _0024WDA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tDA;
+			return _0024wDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tDA = value;
+			_0024wDA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class LockCliqueMission
 		[CompilerGenerated]
 		get
 		{
-			return _0024TDA;
+			return _0024WDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TDA = value;
+			_0024WDA = value;
 		}
 	}
 

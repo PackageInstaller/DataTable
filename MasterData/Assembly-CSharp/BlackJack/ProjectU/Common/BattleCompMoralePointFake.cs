@@ -7,49 +7,49 @@ public class BattleCompMoralePointFake : BattleCompBase, IBattleCompMoralePoint,
 	{
 	}
 
-	public int _0024yZC()
+	public int _0024aEd()
 	{
 		return 0;
 	}
 
-	public int _0024YZC()
+	public int _0024AEd()
 	{
 		return 0;
 	}
 
-	public int _0024zZC()
+	public int _0024bEd()
 	{
 		return 0;
 	}
 
-	public void _0024ZZC(int _1)
+	public void _0024BEd(int _1)
 	{
 	}
 
-	public void _0024aad(int _1)
+	public void _0024cEd(int _1)
 	{
 	}
 
-	public bool _0024bad()
+	public bool _0024dEd()
 	{
 		return false;
 	}
 
-	public int _0024Bad()
+	public int _0024DEd()
 	{
 		return 0;
 	}
 
-	public void _0024iqC(BattleEvent _1)
+	public void _0024KUC(BattleEvent _1)
 	{
 	}
 
-	public bool _0024nbd()
+	public bool _0024pFd()
 	{
-		return _0024bad();
+		return _0024dEd();
 	}
 
-	public void _0024Nbd(int _1, bool _1)
+	public void _0024PFd(int _1, bool _1)
 	{
 	}
 }

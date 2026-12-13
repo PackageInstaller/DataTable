@@ -57,7 +57,7 @@ public sealed class StarCrystalResultItemInfoUIController : UIControllerBase
 			m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(m_CrystalCfg.Icon));
 			m_iconImageBk.SetSpriteSafely(AssetUtility.GetSprite(m_CrystalCfg.RarityBg));
 			m_levelValueText.SetTextSafely(m_CrystalCfg.Level.ToString());
-			m_iconNameText.SetTextSafely(ConfigDataUtils._0024kGb(m_CrystalCfg.NameStrKey));
+			m_iconNameText.SetTextSafely(ConfigDataUtils._0024MGb(m_CrystalCfg.NameStrKey));
 			UIUtility.SetRareImg(m_qualityImage, m_CrystalCfg.Rarity);
 			for (int i = 0; i < m_CrystalCfg.PropertiesList.Count; i++)
 			{

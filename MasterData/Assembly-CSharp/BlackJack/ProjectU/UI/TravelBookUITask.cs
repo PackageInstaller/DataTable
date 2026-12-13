@@ -126,13 +126,13 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 		{
 			m_uiCtrl.SetButtonClickListener("m_btnClose", OnCloseButtonClick);
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.HomeTravel_RefreshRedPoint, RefreshView);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HomeTravel_RefreshRedPoint, RefreshView);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024pNb(EventID.HomeTravel_RefreshRedPoint, RefreshView);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HomeTravel_RefreshRedPoint, RefreshView);
 	}
 
 	protected override void UpdateView()
@@ -157,7 +157,7 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 	{
 		m_noteVOs.Clear();
 		m_noteVOs.AddRange(ConfigDataHelper.ConfigDataLoader.GetAllConfigDataHomeTravelNoteInfo().Values);
-		m_travelBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 	}
 
 	public int SortNoteVOsImpl(ConfigDataHomeTravelNoteInfo _1, ConfigDataHomeTravelNoteInfo _1)

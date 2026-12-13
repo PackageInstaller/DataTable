@@ -83,11 +83,11 @@ public class GDTribulationMainType4SceneController : UIControllerBase
 	{
 		int num = 0;
 		int num2 = 0;
-		IStaticActor staticActor = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024ahD(_1) : null);
+		IStaticActor staticActor = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024qmD(_1) : null);
 		if (staticActor != null)
 		{
-			num = staticActor._0024wDC();
-			num2 = staticActor._0024ReC();
+			num = staticActor._0024RiC();
+			num2 = staticActor._0024NIC();
 		}
 		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, num, num2, _1);
 		normalSceneActor.gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));

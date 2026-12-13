@@ -12,13 +12,13 @@ public class GuideTriggerBattleActorSelected : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.BattleActorSelect, OnActorSelected);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.BattleActorSelect, OnActorSelected);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.BattleActorSelect, OnActorSelected);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.BattleActorSelect, OnActorSelected);
 	}
 
 	protected override void OnSetTrigger()

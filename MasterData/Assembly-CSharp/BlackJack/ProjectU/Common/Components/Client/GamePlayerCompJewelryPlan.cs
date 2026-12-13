@@ -10,20 +10,20 @@ public class GamePlayerCompJewelryPlan : GamePlayerCompJewelryPlanBase, IGamePla
 	{
 	}
 
-	public bool _0024ftd(JewelryPlanInfo _1)
+	public bool _0024JXd(JewelryPlanInfo _1)
 	{
-		_0024kXB(_1);
+		_0024kYB(_1);
 		return true;
 	}
 
-	public bool _0024Ftd(int _1, int _1)
+	public bool _0024kXd(int _1, int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024gtd(int _1, int _1)
+	public bool _0024KXd(int _1, int _1)
 	{
 		int _2;
-		return _0024JXB(_1, _1, out _2);
+		return _0024JYB(_1, _1, out _2);
 	}
 }

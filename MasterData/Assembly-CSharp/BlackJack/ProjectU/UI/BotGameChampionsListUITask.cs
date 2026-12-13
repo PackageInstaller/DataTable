@@ -54,7 +54,7 @@ public sealed class BotGameChampionsListUITask(string _1) : UITask(typeof(BotGam
 			return;
 		}
 		int num = 0;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		if (botGameGSEntryInfo != null)
 		{
 			num = (int)(botGameGSEntryInfo.Conf?.GameModeType ?? BotGameGameModeType.BotGameGameModeType_Normal);

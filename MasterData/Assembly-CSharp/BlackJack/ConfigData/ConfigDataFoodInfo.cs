@@ -244,7 +244,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 	}
 
-	public string DishName => ConfigDataUtils._0024kGb(DishNameStrKey);
+	public string DishName => ConfigDataUtils._0024MGb(DishNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SecretDishDescriptionStrKey
@@ -259,7 +259,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 	}
 
-	public string SecretDishDescription => ConfigDataUtils._0024kGb(SecretDishDescriptionStrKey);
+	public string SecretDishDescription => ConfigDataUtils._0024MGb(SecretDishDescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFoodInfo()

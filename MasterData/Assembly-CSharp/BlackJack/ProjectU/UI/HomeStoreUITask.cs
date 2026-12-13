@@ -56,7 +56,7 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 		GameDoPay.PDSDKRequestGoodsEX();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		InitParam(_1);
 		RegisterEvent();
 		return base.OnStart(_1, _1);
@@ -67,7 +67,7 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 		GameDoPay.PDSDKRequestGoodsEX();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		InitParam(_1);
 		RegisterEvent();
 		return base.OnResume(_1, _1);
@@ -85,7 +85,7 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 		}
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		InitParam(_1);
 		return base.OnNewIntent(_1, _1);
 	}
@@ -130,16 +130,16 @@ public sealed class HomeStoreUITask(string _1) : UITask(_1)
 			{
 				continue;
 			}
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD((int)storeId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)storeId);
 			if (fixedStore == null)
 			{
 				continue;
 			}
-			foreach (FixedStoreItem item in fixedStore._0024Hib())
+			foreach (FixedStoreItem item in fixedStore._0024kib())
 			{
-				if (item != null && item._0024kHb() != null)
+				if (item != null && item._0024MHb() != null)
 				{
-					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024kHb().ItemId);
+					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024MHb().ItemId);
 					if (configDataItemInfo != null)
 					{
 						list.Add(configDataItemInfo.ItemIcon);

@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class ChatContentGuildRecruit : ChatInfo
 {
 	[CompilerGenerated]
-	private ulong _0024sdA;
+	private ulong _0024vdA;
 
 	[CompilerGenerated]
-	private string _0024SdA;
+	private string _0024VdA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024sdA;
+			return _0024vdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sdA = value;
+			_0024vdA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class ChatContentGuildRecruit : ChatInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SdA;
+			return _0024VdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SdA = value;
+			_0024VdA = value;
 		}
 	}
 }

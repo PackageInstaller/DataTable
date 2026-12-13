@@ -46,9 +46,9 @@ public class DialogProcessClip : ProcessClip
 	private BattleRecord GetReplayRecord()
 	{
 		BattleBase curBattle = Singleton<BattleManager>.Instance.curBattle;
-		if (curBattle != null && curBattle._0024vyC() != null)
+		if (curBattle != null && curBattle._0024xCd() != null)
 		{
-			return curBattle._0024vyC()._0024xxC();
+			return curBattle._0024xCd()._0024zBd();
 		}
 		return null;
 	}

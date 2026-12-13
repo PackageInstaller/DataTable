@@ -25,11 +25,11 @@ public class ActorBufActiveCondNearTargetCountCompare : ActorBufActiveCondBase
 		_0024XG = _1.CondParam5;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		int num = ActorBufTargetFilter._0024TT(_1._0024El(), battleActorChar, _0024WG, _0024xG, _1);
-		int num2 = ActorBufTargetFilter._0024TT(_1._0024El(), battleActorChar, _0024WG, _0024XG, _1);
-		return PropertyCompare._0024Lf(_0024wG, num, num2 + _0024yG);
+		int num = ActorBufTargetFilter._0024tT(_1._0024El(), battleActorChar, _0024WG, _0024xG, _1);
+		int num2 = ActorBufTargetFilter._0024tT(_1._0024El(), battleActorChar, _0024WG, _0024XG, _1);
+		return PropertyCompare._0024mf(_0024wG, num, num2 + _0024yG);
 	}
 }

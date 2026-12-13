@@ -13,24 +13,24 @@ public abstract class ActorBufDamageStatAfterCastSkill : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
 		m_count = 0;
-		m_activeSkill = m_owner._0024OBC().ActiveSkill;
+		m_activeSkill = m_owner._0024kgC().ActiveSkill;
 		if (m_activeSkill != null)
 		{
 			_0024PN();
 		}
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		return m_count > 0;
 	}
 
 	private void _0024PN()
 	{
-		AttackInfo attackInfo = m_activeSkill._0024tDA();
+		AttackInfo attackInfo = m_activeSkill._0024rDA();
 		switch (_0024QN())
 		{
 		case 1:
@@ -48,7 +48,7 @@ public abstract class ActorBufDamageStatAfterCastSkill : ActorBufTriggerable
 	private int _0024qN(AttackInfo _1, DamageFlag _1)
 	{
 		int num = 0;
-		foreach (AttackEffectInfo item in _1._0024UyA())
+		foreach (AttackEffectInfo item in _1._0024wyA())
 		{
 			if (((uint)item.m_damageInfo.m_damageFlag & (uint)_1) == (uint)_1)
 			{

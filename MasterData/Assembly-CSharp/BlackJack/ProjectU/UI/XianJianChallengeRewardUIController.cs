@@ -73,12 +73,12 @@ public class XianJianChallengeRewardUIController : UIControllerBase
 
 	private void ShowHeadPanel()
 	{
-		string text = GameStaticVar.gamePlayer._0024VdD().ToString();
+		string text = GameStaticVar.gamePlayer._0024uiD().ToString();
 		m_levelText.text = text;
 		m_scoreValueText.text = m_maxScore.ToString();
-		int headPortrait = HeadIconTools.GetHeadPortrait(GameStaticVar.gamePlayer._0024XdD());
+		int headPortrait = HeadIconTools.GetHeadPortrait(GameStaticVar.gamePlayer._0024wiD());
 		UIUtility.SetSmallHeadIcon(m_charImage, m_rarityImage, headPortrait);
-		UIUtility.SetSelfPlayerHeadFrame(m_headFrameDummy.transform, GameStaticVar.gamePlayer._0024YdD());
+		UIUtility.SetSelfPlayerHeadFrame(m_headFrameDummy.transform, GameStaticVar.gamePlayer._0024xiD());
 	}
 
 	private void ShowList()

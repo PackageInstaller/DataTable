@@ -74,7 +74,7 @@ public class TianDiJourneyItemGDTribulationBoss : TianDiJourneyUIDetailItemBase
 			m_icon.sprite = AssetUtility.GetSprite(configDataGDTribulationEntryInfo.TianDiJourneyIcon2);
 			m_seasonTxt.text = configDataGDTribulationEntryInfo.ID.ToString();
 		}
-		m_completeRankText.text = ((tianDiJourneyMilestoneItem_GDTribulationBoss != null && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != int.MaxValue && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != 0) ? tianDiJourneyMilestoneItem_GDTribulationBoss.Rank.ToString() : ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeNoCondition));
+		m_completeRankText.text = ((tianDiJourneyMilestoneItem_GDTribulationBoss != null && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != int.MaxValue && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != 0) ? tianDiJourneyMilestoneItem_GDTribulationBoss.Rank.ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeNoCondition));
 		m_completeScoreText.text = ((tianDiJourneyMilestoneItem_GDTribulationBoss != null) ? tianDiJourneyMilestoneItem_GDTribulationBoss.Score.ToString() : "0");
 	}
 

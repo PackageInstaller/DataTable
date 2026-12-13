@@ -28,7 +28,7 @@ public class PostLevelDanmakuReqNetTask : NetWorkTaskBase
 		return new DanmakuEntry
 		{
 			Content = m_content,
-			UserId = m_playerContext.GamePlayer._0024PeD()
+			UserId = m_playerContext.GamePlayer._0024ojD()
 		};
 	}
 

@@ -18,10 +18,10 @@ public static class FarmUtility
 
 	public static bool FarmAnyLandSatisfyFilter(LandStateType _1)
 	{
-		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		for (int i = 0; i < (s_maxPageIndex + 1) * s_numberPerPage; i++)
 		{
-			if (plantHomeBuilding.GetLandState(i, GameStaticVar.gamePlayer._0024Jpd()) == _1)
+			if (plantHomeBuilding.GetLandState(i, GameStaticVar.gamePlayer._0024NTd()) == _1)
 			{
 				return true;
 			}
@@ -31,13 +31,13 @@ public static class FarmUtility
 
 	public static void UpdateFarmRedPoint()
 	{
-		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
-		bool flag = GameStaticVar.gamePlayer._0024TVD() != null && GameStaticVar.gamePlayer._0024TVD().IsAuto;
+		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		bool flag = GameStaticVar.gamePlayer._0024lbe() != null && GameStaticVar.gamePlayer._0024lbe().IsAuto;
 		bool flag2 = false;
 		bool flag3 = false;
 		for (int i = 0; i < (s_maxPageIndex + 1) * s_numberPerPage; i++)
 		{
-			switch (plantHomeBuilding.GetLandState(i, GameStaticVar.gamePlayer._0024Jpd()))
+			switch (plantHomeBuilding.GetLandState(i, GameStaticVar.gamePlayer._0024NTd()))
 			{
 			case LandStateType.Unlock:
 				flag2 = true;
@@ -47,8 +47,8 @@ public static class FarmUtility
 				break;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_HOME_PLANTING_HARVEST), (flag2 && !flag) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_HOME_PLANTING_SLOTAVAILABLE), flag3 ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_HOME_PLANTING_HARVEST), (flag2 && !flag) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_HOME_PLANTING_SLOTAVAILABLE), flag3 ? 1 : 0);
 	}
 
 	public static ItemInfo FindFlowerFirstDropItem(int _1)
@@ -71,7 +71,7 @@ public static class FarmUtility
 	{
 		HomeBuildingBubbleInfo homeBuildingBubbleInfo = HomeBuildingBubbleInfo.Empty;
 		homeBuildingBubbleInfo.m_buildingType = HomeBuildingType.HomeBuildingType_Plant;
-		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		if (plantHomeBuilding == null)
 		{
 			Debug.LogError("plant building is null at FarmUtility");
@@ -118,20 +118,20 @@ public static class FarmUtility
 
 	public static HomeBuildingBubbleInfo GetPlantBubbleState(PlantInfo _1)
 	{
-		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024HVD<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		PlantHomeBuilding plantHomeBuilding = GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		HomeBuildingBubbleInfo empty = HomeBuildingBubbleInfo.Empty;
 		empty.m_buildingType = HomeBuildingType.HomeBuildingType_Plant;
 		if (_1 == null)
 		{
 			return empty;
 		}
-		bool flag = _1.IsRipe(GameStaticVar.gamePlayer._0024Jpd());
-		PlantSeedEventInfo currTimeSeedEvent = plantHomeBuilding.GetCurrTimeSeedEvent(_1.Index, GameStaticVar.gamePlayer._0024Jpd());
+		bool flag = _1.IsRipe(GameStaticVar.gamePlayer._0024NTd());
+		PlantSeedEventInfo currTimeSeedEvent = plantHomeBuilding.GetCurrTimeSeedEvent(_1.Index, GameStaticVar.gamePlayer._0024NTd());
 		if (flag)
 		{
 			empty.m_status = HomeBubbleStatus.Completed;
 			empty.m_endTime = _1.GetRipenTime();
-			empty.m_totalTime = (float)(_1.GetRipenTime() - GameStaticVar.gamePlayer._0024Jpd()).TotalSeconds;
+			empty.m_totalTime = (float)(_1.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
 			empty.m_id = _1.SeedId;
 			return empty;
 		}
@@ -139,7 +139,7 @@ public static class FarmUtility
 		{
 			empty.m_status = HomeBubbleStatus.InSeedEvent;
 			empty.m_endTime = _1.GetRipenTime();
-			empty.m_totalTime = (float)(_1.GetRipenTime() - GameStaticVar.gamePlayer._0024Jpd()).TotalSeconds;
+			empty.m_totalTime = (float)(_1.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
 			empty.m_id = currTimeSeedEvent.EventId;
 			return empty;
 		}

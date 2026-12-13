@@ -15,27 +15,27 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
 		if (m_srcBuf != null && m_srcBuf is IActorBufWithSpecialTarget actorBufWithSpecialTarget)
 		{
-			m_cachedTarget = actorBufWithSpecialTarget._0024MGC();
+			m_cachedTarget = actorBufWithSpecialTarget._0024jlC();
 		}
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 	}
 
-	public override void _0024ggC(BattleActorChar _1)
+	public override void _0024CKC(BattleActorChar _1)
 	{
 		_0024mP(_1: true);
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
-		base._0024pFC();
+		base._0024LkC();
 		_0024mP(_1: false);
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		if (_0024lP())
 		{
@@ -48,13 +48,13 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 		_0024MP();
 	}
 
-	public bool _0024cHC(BattleGrid _1)
+	public bool _0024YLC(BattleGrid _1)
 	{
 		if (_0024KP())
 		{
 			return true;
 		}
-		if (!_0024CgC())
+		if (!_0024zkC())
 		{
 			return true;
 		}
@@ -63,8 +63,8 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 		{
 			return true;
 		}
-		Grid2D grid2D = m_owner._0024xbC()._0024dH();
-		Grid2D grid2D2 = battleActorChar._0024pbC();
+		Grid2D grid2D = m_owner._0024tFC()._0024DH();
+		Grid2D grid2D2 = battleActorChar._0024lFC();
 		int x;
 		int x2;
 		if (grid2D.X >= grid2D2.X)
@@ -89,7 +89,7 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 			y2 = grid2D.Y;
 			y = grid2D2.Y;
 		}
-		Grid2D grid2D3 = _1._0024dH();
+		Grid2D grid2D3 = _1._0024DH();
 		if (grid2D3.X >= x2 && grid2D3.X <= x && grid2D3.Y >= y2)
 		{
 			return grid2D3.Y <= y;
@@ -135,9 +135,9 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 		{
 			return m_cachedTarget;
 		}
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
-		List<BattleActorBase> list = m_bufEffectTargetsCollector._0024YGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
+		List<BattleActorBase> list = m_bufEffectTargetsCollector._0024vlC();
 		if (list.Count > 0)
 		{
 			m_cachedTarget = list.First() as BattleActorChar;
@@ -150,7 +150,7 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 		BattleActorChar battleActorChar = _0024LP();
 		if (battleActorChar != null && _0024kP())
 		{
-			m_owner._0024Rab(m_owner, battleActorChar, _1, this);
+			m_owner._0024tab(m_owner, battleActorChar, _1, this);
 		}
 		if (_1)
 		{
@@ -170,7 +170,7 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 			if (flag)
 			{
 				_0024mP(_1: false);
-				m_owner._0024JcC(this);
+				m_owner._0024fGC(this);
 			}
 		};
 		if (battleActorChar == null)
@@ -191,7 +191,7 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 			if (flag)
 			{
 				_0024mP(_1: false);
-				m_owner._0024JcC(this);
+				m_owner._0024fGC(this);
 			}
 		};
 	}
@@ -212,7 +212,7 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 			if (flag)
 			{
 				_0024mP(_1: false);
-				m_owner._0024JcC(this);
+				m_owner._0024fGC(this);
 			}
 		};
 		BattleActorChar battleActorChar = _0024LP();
@@ -234,7 +234,7 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 			if (flag)
 			{
 				_0024mP(_1: false);
-				m_owner._0024JcC(this);
+				m_owner._0024fGC(this);
 			}
 		};
 	}
@@ -253,7 +253,7 @@ public class ActorBufMovementLimitToSpecialActor : ActorBufBase, IActorBufMoveme
 		if (flag)
 		{
 			_0024mP(_1: false);
-			m_owner._0024JcC(this);
+			m_owner._0024fGC(this);
 		}
 	}
 }

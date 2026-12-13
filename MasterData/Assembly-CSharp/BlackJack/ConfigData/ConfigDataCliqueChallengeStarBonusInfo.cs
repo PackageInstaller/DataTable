@@ -107,7 +107,7 @@ public sealed class ConfigDataCliqueChallengeStarBonusInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueChallengeStarBonusInfo()

@@ -34,7 +34,7 @@ public class CTriditionalStyleType2CharListItemBuffUIController : UIControllerBa
 
 	public void UpdateBuf(int _1, string _1)
 	{
-		m_titleText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpecialTreasureTip));
+		m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpecialTreasureTip));
 		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(_1);
 		if (configDataCTriditionalStyleBufInfo != null)
 		{
@@ -50,7 +50,7 @@ public class CTriditionalStyleType2CharListItemBuffUIController : UIControllerBa
 
 	public void UpdateBattleAssist(int _1)
 	{
-		m_titleText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HeroStrengtheningTip));
+		m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroStrengtheningTip));
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
 		if (configDataBattleAssistInfo != null)
 		{

@@ -104,7 +104,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && _1 != null)
 		{
-			projectUPlayerContext.GamePlayer._0024Dqd(_1);
+			projectUPlayerContext.GamePlayer._0024HUd(_1);
 		}
 		return StartTask(ChatChannelType.Wisper);
 	}
@@ -237,8 +237,8 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 		{
 			m_curChatChannel = ChatChannelType.World;
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024fqd(ChatChannelType.Guild));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
 		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
 		m_chatItemInfos.Clear();
 		switch (m_curChatChannel)
@@ -249,14 +249,14 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 		case ChatChannelType.System:
 		case ChatChannelType.Recruit:
 			m_chatItemInfos.AddRange(m_netHandler.GetLocalChatInfo(m_curChatChannel));
-			m_playerContext.GamePlayer._0024Fqd(m_curChatChannel);
+			m_playerContext.GamePlayer._0024JUd(m_curChatChannel);
 			break;
 		case ChatChannelType.Wisper:
-			m_curWisperChatPlayer = m_playerContext.GamePlayer._0024eqd();
+			m_curWisperChatPlayer = m_playerContext.GamePlayer._0024iUd();
 			if (m_curWisperChatPlayer != null)
 			{
 				m_chatItemInfos.AddRange(m_netHandler.GetLocalChatInfo(m_curChatChannel));
-				m_playerContext.GamePlayer._0024Fqd(ChatChannelType.Wisper, m_curWisperChatPlayer.UserId);
+				m_playerContext.GamePlayer._0024JUd(ChatChannelType.Wisper, m_curWisperChatPlayer.UserId);
 			}
 			m_mainCtrl.UpdateRedPointState(m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
 			break;
@@ -264,16 +264,16 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateChatChannel(m_curChatChannel, m_curWisperChatPlayer);
 		m_mainCtrl.UpdateInfo(m_chatItemInfos, 0, _1: true);
 		m_mainCtrl.SetTalkGroupVisible(m_netHandler.IsVoiceEnable());
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024fqd(ChatChannelType.Guild));
-		MonoSingleton<GVoiceProxy>.Instance.InitGVoice(m_playerContext.GamePlayer._0024PeD());
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
+		MonoSingleton<GVoiceProxy>.Instance.InitGVoice(m_playerContext.GamePlayer._0024ojD());
 	}
 
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		m_voiceMessageMinTime = (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_VoiceMessageTimeMinDuration) / 1000f;
-		m_voiceMessageMaxTime = (float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_VoiceMessageTimeMaxDuration) / 1000f;
+		m_voiceMessageMinTime = (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_VoiceMessageTimeMinDuration) / 1000f;
+		m_voiceMessageMaxTime = (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_VoiceMessageTimeMaxDuration) / 1000f;
 	}
 
 	protected override void RegisterPlayerContextEvents()
@@ -298,7 +298,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 		MonoSingleton<GVoiceProxy>.Instance.OnDownloadRecordFileCompleteEvent += DownloadRecordFileCompleteEventHandler;
 		MonoSingleton<GVoiceProxy>.Instance.OnPlayRecordFileCompleteEvent += PlayRecordFileCompleteEventHandler;
 		MonoSingleton<GVoiceProxy>.Instance.OnStreamSpeechToTextEvent += StreamSpeechToTextEventHandler;
-		Singleton<EventManager>.Instance._0024nNb<UserSummary>(EventID.PlayerSimpleUI_PrivateChat, OnChangeWisperChatPlayer);
+		Singleton<EventManager>.Instance._0024QNb<UserSummary>(EventID.PlayerSimpleUI_PrivateChat, OnChangeWisperChatPlayer);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
@@ -323,7 +323,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 		MonoSingleton<GVoiceProxy>.Instance.OnDownloadRecordFileCompleteEvent -= DownloadRecordFileCompleteEventHandler;
 		MonoSingleton<GVoiceProxy>.Instance.OnPlayRecordFileCompleteEvent -= PlayRecordFileCompleteEventHandler;
 		MonoSingleton<GVoiceProxy>.Instance.OnStreamSpeechToTextEvent -= StreamSpeechToTextEventHandler;
-		Singleton<EventManager>.Instance._0024PNb<UserSummary>(EventID.PlayerSimpleUI_PrivateChat, OnChangeWisperChatPlayer);
+		Singleton<EventManager>.Instance._0024tNb<UserSummary>(EventID.PlayerSimpleUI_PrivateChat, OnChangeWisperChatPlayer);
 	}
 
 	protected override void OnTick()
@@ -381,8 +381,8 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 			}
 			if (_1 == ChatChannelType.Guild)
 			{
-				m_playerContext.GamePlayer._0024Fqd(ChatChannelType.Guild);
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, 0);
+				m_playerContext.GamePlayer._0024JUd(ChatChannelType.Guild);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, 0);
 			}
 		}
 		else
@@ -398,7 +398,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 		{
 			m_curWisperChatPlayer = _1;
 			m_curChatChannel = ChatChannelType.Wisper;
-			m_playerContext.GamePlayer._0024Dqd(m_curWisperChatPlayer);
+			m_playerContext.GamePlayer._0024HUd(m_curWisperChatPlayer);
 			StartUpdatePipeLine(null, true);
 		}
 	}
@@ -410,11 +410,6 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 			if (m_curChatChannel == ChatChannelType.Wisper && m_curWisperChatPlayer != null && !m_curWisperChatPlayer.Online)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChatWisperOfflineVoiceTip);
-				return;
-			}
-			if (!PDSDK.Instance.checkPermission("record", string.Empty))
-			{
-				PDSDK.Instance.requestPermission("record", string.Empty);
 				return;
 			}
 			m_realStartRecording = false;
@@ -508,7 +503,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 				m_mainCtrl.SetTalkGroupState(ChatTalkGroupTipType.StartRecord);
 				break;
 			case 12291:
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChatTip1));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChatTip1));
 				MonoSingleton<GVoiceProxy>.Instance.Record(_1: false);
 				AudioPlayUtility.SetMuteState(false, false, false, false);
 				break;
@@ -553,14 +548,14 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(_1.ToString());
 		}
 		MonoSingleton<GVoiceProxy>.Instance.Play(false);
-		Singleton<EventManager>.Instance._0024sNb(EventID.VoiceChatMessagePlay, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.VoiceChatMessagePlay, _1);
 		MonoSingleton<GVoiceProxy>.Instance.Play(_1: true, (int)m_curChatChannel);
 		AudioPlayUtility.SetMuteState(true, true, true, true);
 	}
 
 	private void PlayRecordFileCompleteEventHandler(GCloudVoiceCompleteCode _1, string _1)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.VoiceChatMessageStop);
+		Singleton<EventManager>.Instance._0024vNb(EventID.VoiceChatMessageStop);
 		AudioPlayUtility.SetMuteState(false, false, false, false);
 		MonoSingleton<GVoiceProxy>.Instance.Play(false);
 	}
@@ -601,16 +596,16 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 			if (!(task is ArenaBattleReportPlayBackDataReqNetTask arenaBattleReportPlayBackDataReqNetTask2))
 			{
 				Debug.LogError("ArenaBattleReportPlayBackDataReqNetTask == null");
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildNetworkTypeError));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
 			}
 			else if (arenaBattleReportPlayBackDataReqNetTask2.IsNetworkError)
 			{
 				Debug.LogError("ArenaBattleReportPlayBackDataReqNetTask.IsNetworkError");
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(arenaBattleReportPlayBackDataReqNetTask2.Result));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(arenaBattleReportPlayBackDataReqNetTask2.Result));
 			}
 			else if (arenaBattleReportPlayBackDataReqNetTask2.Result == 0)
 			{
-				ArenaHelper._0024dDb(arenaBattleReportPlayBackDataReqNetTask2.Report, _1: false);
+				ArenaHelper._0024EDb(arenaBattleReportPlayBackDataReqNetTask2.Report, _1: false);
 			}
 		};
 		arenaBattleReportPlayBackDataReqNetTask.Start();
@@ -638,13 +633,13 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 		case ChatChannelType.Wisper:
 			if (m_curWisperChatPlayer == null)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Chat_SelectPrivatePlayer));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Chat_SelectPrivatePlayer));
 				return;
 			}
 			break;
 		case ChatChannelType.System:
 		case ChatChannelType.Recruit:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Chat_UnavailableChannel));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Chat_UnavailableChannel));
 			return;
 		}
 		string text = ((m_curChatChannel == ChatChannelType.Wisper && m_curWisperChatPlayer != null) ? m_curWisperChatPlayer.UserId : string.Empty);
@@ -710,7 +705,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 	{
 		if (_1 != null)
 		{
-			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024PeD();
+			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD();
 			if (m_curChatChannel == ChatChannelType.World)
 			{
 				m_chatItemInfos.Add(_1);
@@ -721,13 +716,13 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 
 	private void OnWisperChatMessageNtf(ChatInfo _1)
 	{
-		if (m_curChatChannel == ChatChannelType.Wisper && (_1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024PeD() || (m_curWisperChatPlayer != null && _1.m_playerInfo.UserId == m_curWisperChatPlayer.UserId)))
+		if (m_curChatChannel == ChatChannelType.Wisper && (_1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD() || (m_curWisperChatPlayer != null && _1.m_playerInfo.UserId == m_curWisperChatPlayer.UserId)))
 		{
 			m_chatItemInfos.Add(_1);
 			m_mainCtrl.UpdateInfo(m_chatItemInfos, 1);
-			m_playerContext.GamePlayer._0024Fqd(ChatChannelType.Wisper, m_curWisperChatPlayer.UserId);
+			m_playerContext.GamePlayer._0024JUd(ChatChannelType.Wisper, m_curWisperChatPlayer.UserId);
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
 		m_mainCtrl.UpdateRedPointState(m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
 	}
 
@@ -735,7 +730,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 	{
 		if (_1 != null)
 		{
-			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024PeD();
+			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD();
 			if (m_curChatChannel == ChatChannelType.System)
 			{
 				m_chatItemInfos.Add(_1);
@@ -757,14 +752,14 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 	{
 		if (_1 != null)
 		{
-			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024PeD();
+			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD();
 			if (m_curChatChannel == ChatChannelType.Guild)
 			{
 				m_chatItemInfos.Add(_1);
 				m_mainCtrl.UpdateInfo(m_chatItemInfos, 1, flag);
-				m_playerContext.GamePlayer._0024Fqd(ChatChannelType.Guild);
+				m_playerContext.GamePlayer._0024JUd(ChatChannelType.Guild);
 			}
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024fqd(ChatChannelType.Guild));
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
 		}
 	}
 
@@ -772,7 +767,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 	{
 		if (_1 != null)
 		{
-			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024PeD();
+			bool flag = _1.m_playerInfo != null && _1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD();
 			if (m_curChatChannel == ChatChannelType.Team)
 			{
 				m_chatItemInfos.Add(_1);
@@ -783,7 +778,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 
 	private void OnShowPlayerDetailInfo(UserSummary _1)
 	{
-		if (_1.UserId == m_playerContext.GamePlayer._0024PeD() || !(m_playerContext.GamePlayer._0024PeD() != _1.UserId))
+		if (_1.UserId == m_playerContext.GamePlayer._0024ojD() || !(m_playerContext.GamePlayer._0024ojD() != _1.UserId))
 		{
 			return;
 		}
@@ -813,7 +808,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 
 	private void OnLinkTextClick(LinkTextType _1, object _1)
 	{
-		if (m_playerContext.GamePlayer._0024VSD() || (Singleton<BattleSceneManager>.HasInstance && Singleton<BattleSceneManager>.Instance.Valid))
+		if (m_playerContext.GamePlayer._0024nyD() || (Singleton<BattleSceneManager>.HasInstance && Singleton<BattleSceneManager>.Instance.Valid))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_Chat_PlayerMutedTip2);
 			return;
@@ -832,7 +827,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 			}
 			break;
 		case LinkTextType.ArenaReport:
-			if (ArenaHelper._0024GDb())
+			if (ArenaHelper._0024iDb())
 			{
 				MessageBox.Show(StringTableId.StringTableId_GuildArenaBattleShared, () =>
 				{
@@ -868,8 +863,8 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 			if (GuildUITask.CanOpenGuildPage())
 			{
 				ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-				bool num = projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024YSD();
-				ulong num2 = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024zSD() : 0);
+				bool num = projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024qyD();
+				ulong num2 = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024QyD() : 0);
 				ulong result = 0uL;
 				ulong.TryParse(_1.ToString(), out result);
 				if (!num || num2 == result)
@@ -878,7 +873,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildInviteJumpHint));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildInviteJumpHint));
 				}
 			}
 			break;
@@ -923,7 +918,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 	{
 		if (m_curChatChannel == ChatChannelType.World)
 		{
-			int num = m_playerContext.GamePlayer._0024VdD();
+			int num = m_playerContext.GamePlayer._0024uiD();
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldAllowChatPlayerLevel);
 			if (num < configDataConfigableConstInt)
 			{
@@ -945,7 +940,7 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 			{
 				if (_1)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_WorldChannelChatCDTip), Mathf.CeilToInt(num2 - Time.realtimeSinceStartup + m_lastSendWorldChangeMessage)));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WorldChannelChatCDTip), Mathf.CeilToInt(num2 - Time.realtimeSinceStartup + m_lastSendWorldChangeMessage)));
 				}
 				return false;
 			}
@@ -957,9 +952,9 @@ public sealed class ChatUITask(string _1) : UITask(_1)
 				if (_2 == 3900)
 				{
 					DateTime currServerTime = m_playerContext.GetCurrServerTime();
-					DateTime dateTime = m_playerContext.GamePlayer._0024IID();
-					string arg = m_playerContext.GamePlayer._0024jID();
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Chat_PlayerMutedTip), arg, UIUtility.TimeSpanToString(dateTime - currServerTime)));
+					DateTime dateTime = m_playerContext.GamePlayer._0024YND();
+					string arg = m_playerContext.GamePlayer._0024zND();
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Chat_PlayerMutedTip), arg, UIUtility.TimeSpanToString(dateTime - currServerTime)));
 				}
 				else
 				{

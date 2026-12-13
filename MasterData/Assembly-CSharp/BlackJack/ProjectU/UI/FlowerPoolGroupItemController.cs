@@ -33,7 +33,7 @@ public class FlowerPoolGroupItemController : UIControllerBase
 	{
 		GroupConf = _1;
 		IsSelect = _1;
-		m_isUnLock = GameStaticVar.gamePlayer._0024kkD(_1.ConditionInfos, out var _);
+		m_isUnLock = GameStaticVar.gamePlayer._0024aPD(_1.ConditionInfos, out var _);
 		m_text.text = _1.GroupName;
 		m_textGray.text = _1.GroupName;
 		UpdateStatus();

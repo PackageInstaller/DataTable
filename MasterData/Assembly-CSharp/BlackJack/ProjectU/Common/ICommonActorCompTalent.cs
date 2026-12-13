@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompTalent : ICommonActorComp, ICommonActorTalent
 {
-	void _0024NkC();
+	void _0024kOC();
 }

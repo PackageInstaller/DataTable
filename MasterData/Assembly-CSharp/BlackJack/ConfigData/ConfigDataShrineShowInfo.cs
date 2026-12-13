@@ -109,7 +109,7 @@ public sealed class ConfigDataShrineShowInfo : IMessage<ConfigDataShrineShowInfo
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataShrineShowInfo()

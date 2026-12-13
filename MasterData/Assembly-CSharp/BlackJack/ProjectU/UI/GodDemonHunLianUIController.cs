@@ -107,10 +107,10 @@ public class GodDemonHunLianUIController : UIControllerBase
 		if (_1 != null)
 		{
 			m_charType = _1;
-			m_charId = _1._0024QeC();
+			m_charId = _1._0024MIC();
 			m_slotRatioCtrl.UpdateView(_1, _1);
-			List<int> list = _1._0024deC(_1: true);
-			List<int> list2 = _1._0024deC(_1: false);
+			List<int> list = _1._0024YiC(_1: true);
+			List<int> list2 = _1._0024YiC(_1: false);
 			UpdateSlotInfo(_1, list, list2);
 		}
 	}
@@ -138,7 +138,7 @@ public class GodDemonHunLianUIController : UIControllerBase
 		{
 			GodDemonHunLianSlotCharUIController godDemonHunLianSlotCharUIController = m_attackCharList.get_Item(i);
 			int num = _1.get_Item(i);
-			int num2 = _1?._0024AeC(_1: true, num) ?? 0;
+			int num2 = _1?._0024wiC(_1: true, num) ?? 0;
 			StaticActor staticActor = ((num2 == 0) ? null : (CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num2) as StaticActor));
 			godDemonHunLianSlotCharUIController.UpdateView(_1, num, staticActor);
 		}
@@ -146,7 +146,7 @@ public class GodDemonHunLianUIController : UIControllerBase
 		{
 			GodDemonHunLianSlotCharUIController godDemonHunLianSlotCharUIController2 = m_defendCharList.get_Item(j);
 			int num3 = _1.get_Item(j);
-			int num4 = _1?._0024AeC(_1: false, num3) ?? 0;
+			int num4 = _1?._0024wiC(_1: false, num3) ?? 0;
 			StaticActor staticActor2 = ((num4 == 0) ? null : (CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num4) as StaticActor));
 			godDemonHunLianSlotCharUIController2.UpdateView(_1, num3, staticActor2);
 		}

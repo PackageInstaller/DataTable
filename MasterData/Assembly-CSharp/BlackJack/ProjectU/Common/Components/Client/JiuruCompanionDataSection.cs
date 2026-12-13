@@ -10,7 +10,7 @@ public sealed class JiuruCompanionDataSection : JiuruCompanionDataSectionBase, I
 	{
 		ClearInitedData();
 		JiuruCompanionDataSectionNtf jiuruCompanionDataSectionNtf = _1 as JiuruCompanionDataSectionNtf;
-		_0024jcb((ushort)jiuruCompanionDataSectionNtf.Version, (ushort)jiuruCompanionDataSectionNtf.Version);
+		_0024Kcb((ushort)jiuruCompanionDataSectionNtf.Version, (ushort)jiuruCompanionDataSectionNtf.Version);
 		m_lastDifficultyLevel = jiuruCompanionDataSectionNtf.LastDifficultyLevel;
 		foreach (int finishedGrade in jiuruCompanionDataSectionNtf.FinishedGrades)
 		{
@@ -18,7 +18,7 @@ public sealed class JiuruCompanionDataSection : JiuruCompanionDataSectionBase, I
 		}
 		foreach (ProJiuruCompanionEnterInfo usedEnterInfo in jiuruCompanionDataSectionNtf.UsedEnterInfos)
 		{
-			JiuruCompanionEnterInfo jiuruCompanionEnterInfo = PBTransformer._0024YbB(usedEnterInfo);
+			JiuruCompanionEnterInfo jiuruCompanionEnterInfo = PBTransformer._0024eBB(usedEnterInfo);
 			m_usedEnterInfos.Add(jiuruCompanionEnterInfo.EnterType, jiuruCompanionEnterInfo);
 		}
 		foreach (int rewardedDifficulty in jiuruCompanionDataSectionNtf.RewardedDifficulties)
@@ -27,7 +27,7 @@ public sealed class JiuruCompanionDataSection : JiuruCompanionDataSectionBase, I
 		}
 		foreach (ProJiuruCompanionEnterInfo passedEnterInfo in jiuruCompanionDataSectionNtf.PassedEnterInfos)
 		{
-			JiuruCompanionEnterInfo jiuruCompanionEnterInfo2 = PBTransformer._0024YbB(passedEnterInfo);
+			JiuruCompanionEnterInfo jiuruCompanionEnterInfo2 = PBTransformer._0024eBB(passedEnterInfo);
 			m_passedEnterInfos.Add(jiuruCompanionEnterInfo2.EnterType, jiuruCompanionEnterInfo2);
 		}
 	}

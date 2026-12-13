@@ -232,7 +232,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnGameServerDisconnected += OnGameSetverDisconnected;
 		m_playerContext.EventOnApplicationNotFocusNtf += OnApplicationNotFocus;
 		m_playerContext.EventOnApplicationFocusNtf += OnApplicationFocus;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -241,7 +241,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnGameServerDisconnected -= OnGameSetverDisconnected;
 		m_playerContext.EventOnApplicationNotFocusNtf -= OnApplicationNotFocus;
 		m_playerContext.EventOnApplicationFocusNtf -= OnApplicationFocus;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
 		if ((bool)m_uiCtrl)
 		{
 			m_scoreMgr.OnComboChanged -= m_uiCtrl.TryShowComboTips;
@@ -782,7 +782,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_gameState = eMusicGameState.Ready;
 		AudioPlayUtility.StopMusicGameMusic();
 		m_uiCtrl.FitSpawnPoint();
-		m_uiCtrl.m_txtSongName.SetTextSafely(ConfigDataUtils._0024kGb(m_curGameSong.NameLocKey));
+		m_uiCtrl.m_txtSongName.SetTextSafely(ConfigDataUtils._0024MGb(m_curGameSong.NameLocKey));
 		m_uiCtrl.m_difficultyStateGroup.SetToUIStateExtra((m_curGameSong.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? "Easy" : "Hard");
 		m_uiCtrl.HideComboTips();
 		m_uiCtrl.ResetAllSerialEffects();
@@ -1432,7 +1432,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		MusicalNoteType musicalNoteType = _1.noteInfo.GetMusicalNoteType();
 		if (MusicGameHelper.IsHitMusicalNote(musicalNoteType))
 		{
-			int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount);
+			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount);
 			if (num <= 0)
 			{
 				Debug.LogError("请策划检查 '常量.xlsx - 常量枚举' 的字段 'MusicalHitMaxClickCount' 值！");

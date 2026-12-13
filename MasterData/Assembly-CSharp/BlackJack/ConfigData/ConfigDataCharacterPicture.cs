@@ -124,7 +124,7 @@ public sealed class ConfigDataCharacterPicture : IMessage<ConfigDataCharacterPic
 		}
 	}
 
-	public string CharName => ConfigDataUtils._0024kGb(CharNameStrKey);
+	public string CharName => ConfigDataUtils._0024MGb(CharNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterPicture()

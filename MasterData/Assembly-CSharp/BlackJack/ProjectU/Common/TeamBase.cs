@@ -9,41 +9,41 @@ namespace BlackJack.ProjectU.Common;
 public abstract class TeamBase : ITeam
 {
 	[CompilerGenerated]
-	private GameSessionInitInfo _0024tsA;
+	private GameSessionInitInfo _0024DtA;
 
 	[CompilerGenerated]
-	private DateTime _0024TsA;
+	private DateTime _0024etA;
 
 	[CompilerGenerated]
-	private int _0024usA;
+	private int _0024EtA;
 
 	[CompilerGenerated]
-	private int _0024UsA;
+	private int _0024ftA;
 
 	[CompilerGenerated]
-	private TeamStatus _0024vsA;
+	private TeamStatus _0024FtA;
 
-	private static int _0024VsA = 1;
+	private static int _0024gtA = 1;
 
 	protected readonly List<ITeamMember> m_members = new List<ITeamMember>();
 
 	[CompilerGenerated]
-	private Action<ITeamMember, ITeam> _0024wsA;
+	private Action<ITeamMember, ITeam> _0024GtA;
 
 	[CompilerGenerated]
-	private Action<ITeamMember, ITeam> _0024WsA;
+	private Action<ITeamMember, ITeam> _0024htA;
 
 	public GameSessionInitInfo GameSession
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tsA;
+			return _0024DtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tsA = value;
+			_0024DtA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public abstract class TeamBase : ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024TsA;
+			return _0024etA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TsA = value;
+			_0024etA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public abstract class TeamBase : ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024usA;
+			return _0024EtA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024usA = value;
+			_0024EtA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public abstract class TeamBase : ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024UsA;
+			return _0024ftA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024UsA = value;
+			_0024ftA = value;
 		}
 	}
 
@@ -94,12 +94,12 @@ public abstract class TeamBase : ITeam
 		[CompilerGenerated]
 		get
 		{
-			return _0024vsA;
+			return _0024FtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vsA = value;
+			_0024FtA = value;
 		}
 	}
 
@@ -108,26 +108,26 @@ public abstract class TeamBase : ITeam
 		[CompilerGenerated]
 		add
 		{
-			Action<ITeamMember, ITeam> action = _0024wsA;
+			Action<ITeamMember, ITeam> action = _0024GtA;
 			Action<ITeamMember, ITeam> action2;
 			do
 			{
 				action2 = action;
 				Action<ITeamMember, ITeam> value2 = (Action<ITeamMember, ITeam>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024wsA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024GtA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ITeamMember, ITeam> action = _0024wsA;
+			Action<ITeamMember, ITeam> action = _0024GtA;
 			Action<ITeamMember, ITeam> action2;
 			do
 			{
 				action2 = action;
 				Action<ITeamMember, ITeam> value2 = (Action<ITeamMember, ITeam>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024wsA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024GtA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -138,26 +138,26 @@ public abstract class TeamBase : ITeam
 		[CompilerGenerated]
 		add
 		{
-			Action<ITeamMember, ITeam> action = _0024WsA;
+			Action<ITeamMember, ITeam> action = _0024htA;
 			Action<ITeamMember, ITeam> action2;
 			do
 			{
 				action2 = action;
 				Action<ITeamMember, ITeam> value2 = (Action<ITeamMember, ITeam>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024WsA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024htA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<ITeamMember, ITeam> action = _0024WsA;
+			Action<ITeamMember, ITeam> action = _0024htA;
 			Action<ITeamMember, ITeam> action2;
 			do
 			{
 				action2 = action;
 				Action<ITeamMember, ITeam> value2 = (Action<ITeamMember, ITeam>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024WsA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024htA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -170,66 +170,66 @@ public abstract class TeamBase : ITeam
 		Status = TeamStatus.Teaming;
 	}
 
-	public virtual bool _0024xdd(ITeamMember _1)
+	public virtual bool _0024zHd(ITeamMember _1)
 	{
-		if (_0024ydd(_1.UserId))
+		if (_0024aid(_1.UserId))
 		{
 			return false;
 		}
 		m_members.Add(_1);
 		m_members.Sort((ITeamMember teamMember, ITeamMember teamMember2) => teamMember.Position.CompareTo(teamMember2.Position));
-		if (_0024wsA != null)
+		if (_0024GtA != null)
 		{
-			_0024wsA(_1, this);
+			_0024GtA(_1, this);
 		}
 		return true;
 	}
 
-	public virtual bool _0024Xdd(string _1)
+	public virtual bool _0024ZHd(string _1)
 	{
-		ITeamMember teamMember = _0024Ydd(_1);
+		ITeamMember teamMember = _0024Aid(_1);
 		if (teamMember == null)
 		{
 			return false;
 		}
 		m_members.Remove(teamMember);
-		if (_0024WsA != null)
+		if (_0024htA != null)
 		{
-			_0024WsA(teamMember, this);
+			_0024htA(teamMember, this);
 		}
 		return true;
 	}
 
-	public bool _0024ydd(string _1)
+	public bool _0024aid(string _1)
 	{
 		return m_members.Exists((ITeamMember teamMember) => teamMember.UserId == _1);
 	}
 
-	public ITeamMember _0024Ydd(string _1)
+	public ITeamMember _0024Aid(string _1)
 	{
 		return m_members.Find((ITeamMember teamMember) => teamMember.UserId == _1);
 	}
 
-	public ITeamMember _0024zdd()
+	public ITeamMember _0024bid()
 	{
-		if (_0024cDd())
+		if (_0024eid())
 		{
 			return null;
 		}
 		return m_members.get_Item(0);
 	}
 
-	public IEnumerable<ITeamMember> _0024Zdd()
+	public IEnumerable<ITeamMember> _0024Bid()
 	{
 		return m_members;
 	}
 
-	public int _0024aDd()
+	public int _0024cid()
 	{
 		return m_members.Count;
 	}
 
-	public bool _0024ADd(List<TeamMemberPositionInfo> _1, out int _1)
+	public bool _0024Cid(List<TeamMemberPositionInfo> _1, out int _1)
 	{
 		_1 = 0;
 		if (_1.Count != m_members.Count)
@@ -241,7 +241,7 @@ public abstract class TeamBase : ITeam
 		HashSet<int> hashSet2 = new HashSet<int>();
 		foreach (TeamMemberPositionInfo item in _1)
 		{
-			if (!_0024ydd(item.UserId))
+			if (!_0024aid(item.UserId))
 			{
 				_1 = 6014;
 				return false;
@@ -261,13 +261,13 @@ public abstract class TeamBase : ITeam
 		}
 		foreach (TeamMemberPositionInfo item2 in _1)
 		{
-			_0024Ydd(item2.UserId).Position = item2.Position;
+			_0024Aid(item2.UserId).Position = item2.Position;
 		}
 		m_members.Sort((ITeamMember teamMember, ITeamMember teamMember2) => teamMember.Position.CompareTo(teamMember2.Position));
 		return true;
 	}
 
-	public List<TeamMemberPositionInfo> _0024bDd()
+	public List<TeamMemberPositionInfo> _0024did()
 	{
 		List<TeamMemberPositionInfo> list = new List<TeamMemberPositionInfo>();
 		foreach (ITeamMember member in m_members)
@@ -281,19 +281,19 @@ public abstract class TeamBase : ITeam
 		return list;
 	}
 
-	public bool _0024BDd()
+	public bool _0024Did()
 	{
 		return Capacity <= m_members.Count;
 	}
 
-	public bool _0024cDd()
+	public bool _0024eid()
 	{
 		return m_members.Count == 0;
 	}
 
-	public virtual bool _0024CDd(JoinTeamInfo _1, bool _1)
+	public virtual bool _0024Eid(JoinTeamInfo _1, bool _1)
 	{
-		if (_0024BDd())
+		if (_0024Did())
 		{
 			return false;
 		}
@@ -304,7 +304,7 @@ public abstract class TeamBase : ITeam
 		return true;
 	}
 
-	public void _0024dDd(Action<ITeamMember> _1)
+	public void _0024fid(Action<ITeamMember> _1)
 	{
 		foreach (ITeamMember member in m_members)
 		{
@@ -312,25 +312,25 @@ public abstract class TeamBase : ITeam
 		}
 	}
 
-	public abstract BattleType _0024DDd();
+	public abstract BattleType _0024Fid();
 
-	public virtual int _0024eDd()
+	public virtual int _0024gid()
 	{
 		return 0;
 	}
 
-	public abstract int _0024EDd();
+	public abstract int _0024Gid();
 
-	public void _0024fDd(FormationPlayerInfo _1, List<PlayerTeamBattleFormationInfo.Item> _1, PlayerEnvironmentInfo _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void _0024hid(FormationPlayerInfo _1, List<PlayerTeamBattleFormationInfo.Item> _1, PlayerEnvironmentInfo _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
 	{
 		string userId = _1.UserId;
-		ITeamMember teamMember = _0024Ydd(userId);
+		ITeamMember teamMember = _0024Aid(userId);
 		if (teamMember == null)
 		{
-			DebugUtility._0024Pdb("Invalid userId: {0}", userId);
+			DebugUtility._0024rdb("Invalid userId: {0}", userId);
 			return;
 		}
-		_0024FDd(teamMember.Position, out var _2, out var _3);
+		_0024Hid(teamMember.Position, out var _2, out var _3);
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = new PlayerTeamBattleFormationInfo
 		{
 			m_battleCamp = _2,
@@ -338,7 +338,7 @@ public abstract class TeamBase : ITeam
 			m_controllerId = _3,
 			m_playerInfo = _1
 		};
-		if (_0024DDd() != BattleType.BattleType_PeakArena || !_0024eDd()._0024ieb())
+		if (_0024Fid() != BattleType.BattleType_PeakArena || !_0024gid()._0024Jeb())
 		{
 			playerTeamBattleFormationInfo.m_members.AddRange(_1);
 		}
@@ -364,14 +364,14 @@ public abstract class TeamBase : ITeam
 		GameSession.PlayerEnvInfos.Add(_1);
 	}
 
-	public static int _0024qmb()
+	public static int _0024Tmb()
 	{
-		if (_0024VsA == int.MaxValue)
+		if (_0024gtA == int.MaxValue)
 		{
-			_0024VsA = 1;
+			_0024gtA = 1;
 		}
-		return _0024VsA++;
+		return _0024gtA++;
 	}
 
-	protected abstract void _0024FDd(int _1, out BattleCamp _1, out ControllerId _1);
+	protected abstract void _0024Hid(int _1, out BattleCamp _1, out ControllerId _1);
 }

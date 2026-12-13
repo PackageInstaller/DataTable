@@ -28,7 +28,7 @@ public class OPATPanelTurnTableUIController : OPATPanelBaseUIController
 		{
 			return;
 		}
-		int num = ((_1 is LBTurntableOperationalActivityBase lBTurntableOperationalActivityBase) ? lBTurntableOperationalActivityBase._0024pCe() : 0);
+		int num = ((_1 is LBTurntableOperationalActivityBase lBTurntableOperationalActivityBase) ? lBTurntableOperationalActivityBase._0024bje() : 0);
 		ConfigDataFateTurntablePool configDataFateTurntablePool = ConfigDataLoader.Instance.GetConfigDataFateTurntablePool(num);
 		if (configDataFateTurntablePool == null)
 		{

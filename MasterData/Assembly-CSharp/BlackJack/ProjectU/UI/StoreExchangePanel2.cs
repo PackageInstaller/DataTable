@@ -177,7 +177,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		for (int i = 0; i < m_itemdt.Count; i++)
 		{
 			StoreExchangeItemData2 arg = m_itemdt.get_Item(i);
-			if (arg.itemfix._0024JHb() == _1 && !arg.sellout && arg.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
+			if (arg.itemfix._0024mHb() == _1 && !arg.sellout && arg.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
 			{
 				BuyOperation((int)m_showStoreId, arg);
 				break;
@@ -187,7 +187,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 
 	public static bool IsShouldShow(FixedStoreItem _1)
 	{
-		if (!_1._0024eib() || !IsItemCanShow(_1.LockType, _1._0024Aib()))
+		if (!_1._0024Gib() || !IsItemCanShow(_1.LockType, _1._0024dib()))
 		{
 			return false;
 		}
@@ -210,27 +210,27 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024Jpd();
+		PlayerContext.GamePlayer._0024NTd();
 		List<StoreExchangeItemData2> list = new List<StoreExchangeItemData2>(0);
 		if (configDataStoreInfo.Type != StoreType.StoreType_Random)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD((int)m_showStoreId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)m_showStoreId);
 			if (fixedStore != null)
 			{
 				int idx = 0;
-				list = (from fixedStoreItem in fixedStore._0024Hib()
+				list = (from fixedStoreItem in fixedStore._0024kib()
 					where IsShouldShow(fixedStoreItem)
 					select new StoreExchangeItemData2
 					{
 						materialItemInfos = GetExchangeItemNeedItem(fixedStoreItem),
-						useItem = (fixedStoreItem._0024PHb() != null && fixedStoreItem._0024PHb().Count > 0),
-						goodsItemInfo = fixedStoreItem._0024kHb(),
-						currentExchangeTimes = fixedStoreItem._0024rHb(),
-						maxLimitExchangeTimes = fixedStoreItem._0024RHb(),
+						useItem = (fixedStoreItem._0024sHb() != null && fixedStoreItem._0024sHb().Count > 0),
+						goodsItemInfo = fixedStoreItem._0024MHb(),
+						currentExchangeTimes = fixedStoreItem._0024THb(),
+						maxLimitExchangeTimes = fixedStoreItem._0024uHb(),
 						refreshType = fixedStoreItem.RefreshType,
 						lockedType = fixedStoreItem.LockType,
-						lockParam1 = fixedStoreItem._0024Aib(),
-						lockLevel = fixedStoreItem._0024bib(),
+						lockParam1 = fixedStoreItem._0024dib(),
+						lockLevel = fixedStoreItem._0024Dib(),
 						satisfy = getSatify(fixedStoreItem),
 						itemfix = fixedStoreItem,
 						index = idx++
@@ -262,7 +262,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 			}
 			if (storeExchangeItemData.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
 			{
-				return storeExchangeItemData.itemfix._0024JHb() - storeExchangeItemData2.itemfix._0024JHb();
+				return storeExchangeItemData.itemfix._0024mHb() - storeExchangeItemData2.itemfix._0024mHb();
 			}
 			int num5 = storeExchangeItemData.lockParam1 - storeExchangeItemData2.lockParam1;
 			if (num5 != 0)
@@ -270,7 +270,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 				return num5;
 			}
 			num5 = storeExchangeItemData.lockLevel - storeExchangeItemData2.lockLevel;
-			return (num5 != 0) ? num5 : (storeExchangeItemData.itemfix._0024JHb() - storeExchangeItemData2.itemfix._0024JHb());
+			return (num5 != 0) ? num5 : (storeExchangeItemData.itemfix._0024mHb() - storeExchangeItemData2.itemfix._0024mHb());
 		});
 		int count = list.Count;
 		m_itemdt = list;
@@ -309,20 +309,20 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 
 	private List<ItemInfo> GetExchangeItemNeedItem(FixedStoreItem _1)
 	{
-		List<ItemInfo> list = _1._0024PHb();
+		List<ItemInfo> list = _1._0024sHb();
 		if (list != null && list.Count > 0)
 		{
 			return list;
 		}
-		if (_1._0024KHb() != CurrencyType.CurrencyType_Unknow)
+		if (_1._0024nHb() != CurrencyType.CurrencyType_Unknow)
 		{
 			return new List<ItemInfo>
 			{
 				new ItemInfo
 				{
-					ItemId = (int)_1._0024KHb(),
+					ItemId = (int)_1._0024nHb(),
 					ItemType = ItemType.ItemType_Currency,
-					Count = _1._0024lHb(GameStaticVar.gamePlayer._0024Jpd())
+					Count = _1._0024NHb(GameStaticVar.gamePlayer._0024NTd())
 				}
 			};
 		}
@@ -331,16 +331,16 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 
 	private bool getSatify(FixedStoreItem _1)
 	{
-		foreach (ItemInfo item in _1._0024PHb())
+		foreach (ItemInfo item in _1._0024sHb())
 		{
 			if (item.ItemType == ItemType.ItemType_Currency)
 			{
-				if (PlayerContext.GamePlayer._0024BeD((CurrencyType)item.ItemId) < item.Count)
+				if (PlayerContext.GamePlayer._0024ajD((CurrencyType)item.ItemId) < item.Count)
 				{
 					return false;
 				}
 			}
-			else if (PlayerContext.GamePlayer._0024MOd(item.ItemId, item.ItemType) < item.Count)
+			else if (PlayerContext.GamePlayer._0024Qtd(item.ItemId, item.ItemType) < item.Count)
 			{
 				return false;
 			}
@@ -376,7 +376,7 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 
 	private static bool IsItemCanShow(StoreItemUnlockType _1, int _1)
 	{
-		if (_1 == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && !GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024RRD((DistrictType)_1))
+		if (_1 == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel && !GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024jxD((DistrictType)_1))
 		{
 			return false;
 		}
@@ -394,17 +394,17 @@ public class StoreExchangePanel2 : StoreNormalPanel<StoreExchangeWareItem2, Stor
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024Jpd();
+		PlayerContext.GamePlayer._0024NTd();
 		if (configDataStoreInfo.Type != StoreType.StoreType_Random)
 		{
 			return;
 		}
-		PlayerContext.GamePlayer._0024aUd((int)m_showStoreId, out var , out var _2);
+		PlayerContext.GamePlayer._0024kzd((int)m_showStoreId, out var , out var _2);
 		if ( == null)
 		{
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024CSD(, out _2))
+		if (PlayerContext.GamePlayer._0024uXD(, out _2))
 		{
 			StoreSendRefreshNetTask storeSendRefreshNetTask = new StoreSendRefreshNetTask(m_showStoreId);
 			storeSendRefreshNetTask.EventOnStop += (Task task) =>

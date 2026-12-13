@@ -193,7 +193,7 @@ public sealed class ConfigDataEquipSeparatorTypeInfo : IMessage<ConfigDataEquipS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public int GetBindActivityIdOfNoForeverSave()
 	{

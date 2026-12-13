@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompULRBox : GamePlayerCompULRBoxBase, IGamePlayerCompULRBox, IGamePlayerCompULRBoxBase, IGamePlayerComp, IGamePlayerULRBoxBase, IGamePlayerULRBox
 {
-	private IULRBoxDataContainer _0024GDb;
+	private IULRBoxDataContainer _0024EFb;
 
 	public GamePlayerCompULRBox(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -20,28 +20,28 @@ public sealed class GamePlayerCompULRBox : GamePlayerCompULRBoxBase, IGamePlayer
 		{
 			return false;
 		}
-		_0024GDb = _0024kPB()._0024imd() as IULRBoxDataContainer;
+		_0024EFb = _0024fQB()._0024lQd() as IULRBoxDataContainer;
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
-		_0024Vlc();
+		_0024mpc();
 		return true;
 	}
 
-	public IEnumerable<ULRBoxInfo> _0024gYd()
+	public IEnumerable<ULRBoxInfo> _0024DDD()
 	{
-		return _0024GDb._0024mdE();
+		return _0024EFb._0024CKE();
 	}
 
-	public bool _0024GYd(int _1, int _1)
+	public bool _0024eDD(int _1, int _1)
 	{
-		ULRBoxInfo uLRBoxInfo = _0024GDb._0024MdE(_1);
+		ULRBoxInfo uLRBoxInfo = _0024EFb._0024dKE(_1);
 		if (uLRBoxInfo == null)
 		{
 			return false;
@@ -58,27 +58,27 @@ public sealed class GamePlayerCompULRBox : GamePlayerCompULRBoxBase, IGamePlayer
 		int _2;
 		if (configDataULRBoxCardInfo.UnlockConds.Count > 0)
 		{
-			return m_compConditionBase._0024kkD(configDataULRBoxCardInfo.UnlockConds, out _2);
+			return m_compConditionBase._0024aPD(configDataULRBoxCardInfo.UnlockConds, out _2);
 		}
 		return true;
 	}
 
-	public bool _0024hYd(int _1)
+	public bool _0024EDD(int _1)
 	{
-		ULRBoxInfo uLRBoxInfo = _0024GDb._0024MdE(_1);
+		ULRBoxInfo uLRBoxInfo = _0024EFb._0024dKE(_1);
 		if (uLRBoxInfo == null)
 		{
 			return false;
 		}
-		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = uLRBoxInfo._0024QMb();
+		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = uLRBoxInfo._0024uMb();
 		if (configDataULRBoxOtherInfo == null || configDataULRBoxOtherInfo.UnlockHeadFrame <= 0)
 		{
 			return false;
 		}
-		return m_compBasicCtxBase._0024DED().Contains(configDataULRBoxOtherInfo.UnlockHeadFrame);
+		return m_compBasicCtxBase._0024cJD().Contains(configDataULRBoxOtherInfo.UnlockHeadFrame);
 	}
 
-	public int _0024HYd(int _1)
+	public int _0024fDD(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataULRBoxInfo> item in ConfigDataLoader.Instance.GetAllConfigDataULRBoxInfo())
 		{

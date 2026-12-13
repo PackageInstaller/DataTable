@@ -9,7 +9,7 @@ public class ActorBufPassiveMoveBySelfOnStage : ActorBufPassiveMoveBySelfBase
 	{
 	}
 
-	public override bool _0024SgC()
+	public override bool _0024pKC()
 	{
 		if (m_confInfo.ActiveBattleStageType == BattleStageType.BattleStageType_AfterActionExec)
 		{

@@ -52,7 +52,7 @@ public sealed class GuildCallAccRwdItemUIController : UIControllerBase
 			m_curItemInfo.Count = _1.m_count;
 			m_curStage = _1;
 			m_curState = _1;
-			m_txtDay.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TheDayth), _1);
+			m_txtDay.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TheDayth), _1);
 			m_txtValue.text = _1.ToString();
 			switch (_1)
 			{

@@ -136,12 +136,12 @@ public class CaveRaidPrayUITask : UITask
 
 	private void OnPrayBtnClicked(int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024bTd().TryGetValue(_1, out var value))
+		if (GameStaticVar.gamePlayer._0024lyd().TryGetValue(_1, out var value))
 		{
 			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(value);
 			if (configDataActorBufInfo != null)
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveraidOverridePray), ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey)), () =>
+				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveraidOverridePray), ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey)), () =>
 				{
 					HandlePray(_1);
 				}, null);
@@ -162,7 +162,7 @@ public class CaveRaidPrayUITask : UITask
 		new MountainPrayNetTask(_1).Start(() =>
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidEnhanceSuccess), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidEnhanceSuccess), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 			m_mainCtrl.PlayClose(() =>
 			{
 				Pause();

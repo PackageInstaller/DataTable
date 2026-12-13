@@ -5,12 +5,12 @@ namespace BlackJack.ProjectU.Common;
 
 public static class UnnaturalTimeCalculator
 {
-	public static DateTime _0024rMb(DateTime _1)
+	public static DateTime _0024UMb(DateTime _1)
 	{
 		return TimeCaculate.GetInitialTimeInOneDay(_1).AddHours(5.0);
 	}
 
-	public static DateTime _0024RMb(DateTime _1)
+	public static DateTime _0024vMb(DateTime _1)
 	{
 		int num = 0;
 		if (_1.Hour < 5)
@@ -20,7 +20,7 @@ public static class UnnaturalTimeCalculator
 		return TimeCaculate.GetInitialTimeInOneDay(_1).AddHours(5.0).AddDays(num);
 	}
 
-	public static DateTime _0024sMb(DateTime _1, int _1, int _1)
+	public static DateTime _0024VMb(DateTime _1, int _1, int _1)
 	{
 		if (_1 < 1)
 		{
@@ -37,13 +37,13 @@ public static class UnnaturalTimeCalculator
 		return new DateTime(_1.Year, _1.Month, _1.Day, _1, 0, 0).AddDays(_1);
 	}
 
-	public static int _0024SMb(DateTime _1)
+	public static int _0024wMb(DateTime _1)
 	{
-		DateTime dateTime = _0024RMb(_1);
+		DateTime dateTime = _0024vMb(_1);
 		return (int)(_1 - dateTime).TotalSeconds;
 	}
 
-	public static DateTime _0024tMb(DateTime _1, DayOfWeek _1, int _1)
+	public static DateTime _0024WMb(DateTime _1, DayOfWeek _1, int _1)
 	{
 		int num = 7 - (_1.DayOfWeek - _1);
 		if ((_1.DayOfWeek == _1 && _1.Hour < _1) || _1.DayOfWeek < _1)
@@ -53,7 +53,7 @@ public static class UnnaturalTimeCalculator
 		return _1.Date.AddDays(num).AddHours(_1);
 	}
 
-	public static DateTime _0024TMb(DateTime _1)
+	public static DateTime _0024xMb(DateTime _1)
 	{
 		DayOfWeek dayOfWeek = DayOfWeek.Monday;
 		int num = 5;
@@ -65,7 +65,7 @@ public static class UnnaturalTimeCalculator
 		return _1.Date.AddDays(num2).AddHours(num);
 	}
 
-	public static DateTime _0024uMb(DateTime _1)
+	public static DateTime _0024XMb(DateTime _1)
 	{
 		int num = 5;
 		if (_1.Hour < num && _1.Day == 1)
@@ -75,7 +75,7 @@ public static class UnnaturalTimeCalculator
 		return new DateTime(_1.Year, _1.Month, 1, num, 0, 0).AddMonths(1);
 	}
 
-	public static DateTime _0024UMb(DateTime _1, int _1)
+	public static DateTime _0024yMb(DateTime _1, int _1)
 	{
 		int num = 0;
 		if (_1.Hour < 5)
@@ -86,7 +86,7 @@ public static class UnnaturalTimeCalculator
 			.AddDays(num);
 	}
 
-	public static DateTime _0024vMb(DateTime _1)
+	public static DateTime _0024YMb(DateTime _1)
 	{
 		if (_1.Hour >= 5)
 		{
@@ -95,7 +95,7 @@ public static class UnnaturalTimeCalculator
 		return _1.Date.AddHours(5.0);
 	}
 
-	public static DateTime _0024VMb(DateTime _1)
+	public static DateTime _0024zMb(DateTime _1)
 	{
 		DayOfWeek dayOfWeek = DayOfWeek.Wednesday;
 		int num = 5;

@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public abstract class GuildMomentInfo
 {
 	[CompilerGenerated]
-	private string _0024iHA;
+	private string _0024lHA;
 
 	[CompilerGenerated]
-	private DateTime _0024IHA;
+	private DateTime _0024LHA;
 
 	[CompilerGenerated]
-	private ulong _0024jHA;
+	private ulong _0024mHA;
 
 	[CompilerGenerated]
-	private GuildMomentType _0024JHA;
+	private GuildMomentType _0024MHA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iHA;
+			return _0024lHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iHA = value;
+			_0024lHA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public abstract class GuildMomentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IHA;
+			return _0024LHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IHA = value;
+			_0024LHA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public abstract class GuildMomentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jHA;
+			return _0024mHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jHA = value;
+			_0024mHA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public abstract class GuildMomentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JHA;
+			return _0024MHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JHA = value;
+			_0024MHA = value;
 		}
 	}
 }

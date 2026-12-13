@@ -11,7 +11,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 public class GamePlayerCompCampsite(IGamePlayerCompOwner _1) : GamePlayerCompCampsiteBase(_1), IGamePlayerCompCampsite, IGamePlayerCompCampsiteBase, IGamePlayerComp, IGamePlayerCampsiteBase, IGamePlayerCampsite
 {
 	[CompilerGenerated]
-	private Action<int> _0024XAb;
+	private Action<int> _0024tCb;
 
 	protected List<ConfigDataOperationInCamp> m_lockedOperations = new List<ConfigDataOperationInCamp>();
 
@@ -20,40 +20,40 @@ public class GamePlayerCompCampsite(IGamePlayerCompOwner _1) : GamePlayerCompCam
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024XAb;
+			Action<int> action = _0024tCb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024XAb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024tCb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024XAb;
+			Action<int> action = _0024tCb;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024XAb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024tCb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		foreach (KeyValuePair<int, ConfigDataOperationInCamp> item in ConfigDataLoader.Instance.GetAllConfigDataOperationInCamp())
 		{
-			if (!m_compConditionBase._0024kkD(item.Value.AppearCondition, out var _))
+			if (!m_compConditionBase._0024aPD(item.Value.AppearCondition, out var _))
 			{
 				m_lockedOperations.Add(item.Value);
 			}
@@ -61,25 +61,25 @@ public class GamePlayerCompCampsite(IGamePlayerCompOwner _1) : GamePlayerCompCam
 		return true;
 	}
 
-	public void _0024cPd(int _1, int _1, int _1, sbyte _1)
+	public void _0024gud(int _1, int _1, int _1, sbyte _1)
 	{
-		_0024jGD(_1, _1, _1);
+		_0024HLD(_1, _1, _1);
 	}
 
-	public void _0024CPd(int _1, int _1, int _1, sbyte _1)
+	public void _0024Gud(int _1, int _1, int _1, sbyte _1)
 	{
-		if (_0024zMB(_1, _1) && !_0024cGD(_1))
+		if (_0024yNB(_1, _1) && !_0024ALD(_1))
 		{
-			_0024jGD(_1, _1, _1);
+			_0024HLD(_1, _1, _1);
 		}
 	}
 
-	public void _0024dPd(int _1)
+	public void _0024hud(int _1)
 	{
 		m_dcBase.SetSelectedCampId(_1);
 	}
 
-	public void _0024DPd(int _1)
+	public void _0024Hud(int _1)
 	{
 		m_dcBase.SetCurrentMusicId(_1);
 	}
@@ -116,11 +116,11 @@ public class GamePlayerCompCampsite(IGamePlayerCompOwner _1) : GamePlayerCompCam
 			}
 			for (int num = m_lockedOperations.Count - 1; num >= 0; num--)
 			{
-				if (m_compConditionBase._0024kkD(m_lockedOperations.get_Item(num).AppearCondition, out var _))
+				if (m_compConditionBase._0024aPD(m_lockedOperations.get_Item(num).AppearCondition, out var _))
 				{
-					if (_0024XAb != null)
+					if (_0024tCb != null)
 					{
-						_0024XAb(m_lockedOperations.get_Item(num).ID);
+						_0024tCb(m_lockedOperations.get_Item(num).ID);
 					}
 					m_lockedOperations.RemoveAt(num);
 				}

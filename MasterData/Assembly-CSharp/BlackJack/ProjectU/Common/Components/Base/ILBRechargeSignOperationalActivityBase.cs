@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBRechargeSignOperationalActivityBase : ILBOperationalActivityBase
 {
-	bool _0024SCe(int _1);
+	bool _0024Eje(int _1);
 
-	int _0024tCe();
+	int _0024fje();
 
-	bool _0024TCe(int _1, int _1);
+	bool _0024Fje(int _1, int _1);
 
-	RechargeSignActivityInfo _0024uCe(int _1);
+	RechargeSignActivityInfo _0024gje(int _1);
 
-	List<RechargeSignActivityInfo> _0024UCe();
+	List<RechargeSignActivityInfo> _0024Gje();
 
-	bool _0024vCe(int _1, int _1);
+	bool _0024hje(int _1, int _1);
 }

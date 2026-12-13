@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoSoulSlotInfo
 {
 	[CompilerGenerated]
-	private int _0024qEA;
+	private int _0024tEA;
 
 	[CompilerGenerated]
-	private bool _0024QEA;
+	private bool _0024TEA;
 
 	[CompilerGenerated]
-	private int _0024rEA;
+	private int _0024uEA;
 
 	[CompilerGenerated]
-	private int _0024REA;
+	private int _0024UEA;
 
 	[CompilerGenerated]
-	private int _0024sEA;
+	private int _0024vEA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024qEA;
+			return _0024tEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qEA = value;
+			_0024tEA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QEA;
+			return _0024TEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QEA = value;
+			_0024TEA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rEA;
+			return _0024uEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rEA = value;
+			_0024uEA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024REA;
+			return _0024UEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024REA = value;
+			_0024UEA = value;
 		}
 	}
 
@@ -80,16 +80,16 @@ public class FaBaoSoulSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sEA;
+			return _0024vEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sEA = value;
+			_0024vEA = value;
 		}
 	}
 
-	public FaBaoSoulSlotInfo _0024yhb()
+	public FaBaoSoulSlotInfo _0024AHb()
 	{
 		return new FaBaoSoulSlotInfo
 		{
@@ -101,7 +101,7 @@ public class FaBaoSoulSlotInfo
 		};
 	}
 
-	public static FaBaoSoulSlotInfo _0024Yhb(int _1)
+	public static FaBaoSoulSlotInfo _0024bHb(int _1)
 	{
 		return new FaBaoSoulSlotInfo
 		{

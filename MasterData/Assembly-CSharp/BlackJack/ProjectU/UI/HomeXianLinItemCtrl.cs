@@ -35,14 +35,14 @@ public class HomeXianLinItemCtrl : HomeXianLinItemBaseCtrl
 		{
 			m_buildingImage1.sprite = AssetUtility.GetSprite(buildingIconPath);
 		}
-		bool flag2 = GameStaticVar.gamePlayer._0024TVD().IsAutoDataFull();
+		bool flag2 = GameStaticVar.gamePlayer._0024lbe().IsAutoDataFull();
 		if (!flag)
 		{
 			m_arrowState.SetToUIStateExtra(flag2 ? "Gray" : "Normal");
 		}
 		else
 		{
-			m_arrowState.SetToUIStateExtra((!flag2 && GameStaticVar.gamePlayer._0024TVD().TravelDatas.Count > 0 && !HomeUtility.IsAutoTravalEnd()) ? "Normal" : "Gray");
+			m_arrowState.SetToUIStateExtra((!flag2 && GameStaticVar.gamePlayer._0024lbe().TravelDatas.Count > 0 && !HomeUtility.IsAutoTravalEnd()) ? "Normal" : "Gray");
 		}
 	}
 }

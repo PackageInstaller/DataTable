@@ -915,7 +915,7 @@ public sealed class ConfigDataActorBufInfo : IMessage<ConfigDataActorBufInfo>, I
 		}
 	}
 
-	public string NameDesc => ConfigDataUtils._0024kGb(NameDescStrKey);
+	public string NameDesc => ConfigDataUtils._0024MGb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDescStrKey
@@ -930,7 +930,7 @@ public sealed class ConfigDataActorBufInfo : IMessage<ConfigDataActorBufInfo>, I
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024kGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDynamicDescStrKey
@@ -945,7 +945,7 @@ public sealed class ConfigDataActorBufInfo : IMessage<ConfigDataActorBufInfo>, I
 		}
 	}
 
-	public string BuffDynamicDesc => ConfigDataUtils._0024kGb(BuffDynamicDescStrKey);
+	public string BuffDynamicDesc => ConfigDataUtils._0024MGb(BuffDynamicDescStrKey);
 
 	public bool HasFightLogicFlag(FightLogicFlag _1)
 	{

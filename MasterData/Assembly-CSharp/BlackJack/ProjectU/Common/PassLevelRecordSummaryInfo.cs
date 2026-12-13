@@ -7,30 +7,30 @@ namespace BlackJack.ProjectU.Common;
 public class PassLevelRecordSummaryInfo
 {
 	[CompilerGenerated]
-	private int _0024uKA;
+	private int _0024ELA;
 
 	[CompilerGenerated]
-	private int _0024UKA;
+	private int _0024fLA;
 
 	public List<PassLevelRecordCharInfo> CharInfoList = new List<PassLevelRecordCharInfo>();
 
 	[CompilerGenerated]
-	private ulong _0024vKA;
+	private ulong _0024FLA;
 
 	[CompilerGenerated]
-	private string _0024VKA;
+	private string _0024gLA;
 
 	public int TurnCount
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uKA;
+			return _0024ELA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uKA = value;
+			_0024ELA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class PassLevelRecordSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UKA;
+			return _0024fLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UKA = value;
+			_0024fLA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class PassLevelRecordSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vKA;
+			return _0024FLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vKA = value;
+			_0024FLA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class PassLevelRecordSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VKA;
+			return _0024gLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VKA = value;
+			_0024gLA = value;
 		}
 	}
 }

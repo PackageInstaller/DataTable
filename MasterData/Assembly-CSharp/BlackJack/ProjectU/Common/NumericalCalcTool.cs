@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class NumericalCalcTool
 {
-	public static void _0024dmA(Fix64 _1, NumericalALG _1, Fix64 _1, out Fix64 _1)
+	public static void _0024HmA(Fix64 _1, NumericalALG _1, Fix64 _1, out Fix64 _1)
 	{
 		switch (_1)
 		{
@@ -24,9 +24,9 @@ public static class NumericalCalcTool
 		}
 	}
 
-	public static void _0024DmA(Fix64 _1, NumericalALG _1, Fix64 _1, out Fix64 _1)
+	public static void _0024imA(Fix64 _1, NumericalALG _1, Fix64 _1, out Fix64 _1)
 	{
-		_0024dmA(_1, _1, _1, out _1);
+		_0024HmA(_1, _1, _1, out _1);
 		_1 = Fix64.Max(_1, Fix64.Zero);
 	}
 }

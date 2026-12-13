@@ -64,9 +64,9 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 		if (configDataNoviceLevelMissionRewardInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
 			int _2 = 0;
-			bool flag = projectUPlayerContext.GamePlayer._0024WRD(_1, _1: true, out _2);
+			bool flag = projectUPlayerContext.GamePlayer._0024oxD(_1, _1: true, out _2);
 			bool flag2 = _2 == 4617;
-			bool flag3 = projectUPlayerContext.GamePlayer._0024WRD(_1, _1: false, out _2);
+			bool flag3 = projectUPlayerContext.GamePlayer._0024oxD(_1, _1: false, out _2);
 			bool flag4 = _2 == 4617;
 			bool flag5 = _2 == 4615;
 			m_txtScore.text = _1.ToString() ?? "";
@@ -75,7 +75,7 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 			m_lineRight.SetToUIStateExtra((flag | flag2) ? "Light" : "Normal");
 			m_centerCtrl.SetToUIStateExtra((flag | flag2) ? "Light" : "Normal");
 			float num = _1 - _1;
-			float num2 = projectUPlayerContext.GamePlayer._0024Utd() - _1;
+			float num2 = projectUPlayerContext.GamePlayer._0024Eyd() - _1;
 			m_lineDown.SetToUIStateExtra((num2 > 0f) ? "Light" : "Normal");
 			m_lineDown.transform.Find("ImageLight").GetComponent<Image>().fillAmount = num2 / num;
 			CommonUIStateController leftCtrl = m_leftCtrl;
@@ -118,7 +118,7 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 			return;
 		}
 		int _2 = 0;
-		if (projectUPlayerContext.GamePlayer._0024WRD(m_score, _1: true, out _2) && EventOnClick != null)
+		if (projectUPlayerContext.GamePlayer._0024oxD(m_score, _1: true, out _2) && EventOnClick != null)
 		{
 			EventOnClick(m_score, arg2: true);
 			return;
@@ -140,7 +140,7 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 			return;
 		}
 		int _2 = 0;
-		if (projectUPlayerContext.GamePlayer._0024WRD(m_score, _1: false, out _2) && EventOnClick != null)
+		if (projectUPlayerContext.GamePlayer._0024oxD(m_score, _1: false, out _2) && EventOnClick != null)
 		{
 			EventOnClick(m_score, arg2: false);
 			return;

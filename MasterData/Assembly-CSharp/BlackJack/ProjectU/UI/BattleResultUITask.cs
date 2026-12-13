@@ -412,7 +412,7 @@ public class BattleResultUITask : UITask
 		{
 			m_ctrlInfoList.Add(m_peakArenaDrawCtrlInfo);
 		}
-		if (m_collection.battleType == BattleType.BattleType_ArenaBattle || (m_collection.battleType == BattleType.BattleType_PeakArena && m_collection.battleMode._0024Ieb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaPlus && m_collection.battleMode._0024Ieb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaOldWorld && m_collection.battleMode._0024Ieb()) || m_collection.battleType == BattleType.BattleType_PeakArenaLobby || m_collection.arenaReport != null || m_collection.peakArenaReport != null)
+		if (m_collection.battleType == BattleType.BattleType_ArenaBattle || (m_collection.battleType == BattleType.BattleType_PeakArena && m_collection.battleMode._0024keb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaPlus && m_collection.battleMode._0024keb()) || (m_collection.battleType == BattleType.BattleType_PeakArenaOldWorld && m_collection.battleMode._0024keb()) || m_collection.battleType == BattleType.BattleType_PeakArenaLobby || m_collection.arenaReport != null || m_collection.peakArenaReport != null)
 		{
 			m_ctrlInfoList.Add(m_simpleResultCtrlInfo);
 			return;
@@ -620,13 +620,13 @@ public class BattleResultUITask : UITask
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_showCharId);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_showCharId);
 		if (staticActor != null)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_showCharId);
 			if (configDataCharacterInfo != null)
 			{
-				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024ReC());
+				ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024NIC());
 				if (characterShowInfo != null)
 				{
 					CollectSprite(list, characterShowInfo.Spine);
@@ -636,7 +636,7 @@ public class BattleResultUITask : UITask
 		for (int i = 0; i < m_collection.actorInfoList.Count; i++)
 		{
 			int id = m_collection.actorInfoList.get_Item(i).id;
-			staticActor = GameStaticVar.gamePlayer._0024ahD(id);
+			staticActor = GameStaticVar.gamePlayer._0024qmD(id);
 			if (staticActor == null)
 			{
 				continue;
@@ -644,7 +644,7 @@ public class BattleResultUITask : UITask
 			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(id);
 			if (configDataCharacterInfo2 != null)
 			{
-				ConfigDataCharacterShowInfo characterShowInfo2 = configDataCharacterInfo2.GetCharacterShowInfo(staticActor._0024ReC());
+				ConfigDataCharacterShowInfo characterShowInfo2 = configDataCharacterInfo2.GetCharacterShowInfo(staticActor._0024NIC());
 				if (characterShowInfo2 != null)
 				{
 					CollectSprite(list, characterShowInfo2.Head);

@@ -59,13 +59,13 @@ public class ChasmIntelligenceItemUIController : MonoBehaviour, ChasmBossPanelIt
 		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo(_1?.ID ?? 0);
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
 		_ = GameManager.Instance.PlayerContext;
-		m_stateCtrl.SetToUIStateExtra((nodeInfo != null && nodeInfo._0024QCd()) ? "Normal" : "Locked");
+		m_stateCtrl.SetToUIStateExtra((nodeInfo != null && nodeInfo._0024Shd()) ? "Normal" : "Locked");
 		if (_1 != null && nodeInfo != null && chasm != null)
 		{
 			int _2 = 0;
-			m_confirmBtnStateCtrl.SetToUIStateExtra(ChasmUIUtil.CanNodeGetReward(nodeInfo._0024qCd(), out _2) ? "Normal" : "Collect");
-			m_descTxt.text = $"<color=#FFFFFF00>jayw</color>{ConfigDataUtils._0024kGb(_1.DescStrKey)}";
-			m_titleTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			m_confirmBtnStateCtrl.SetToUIStateExtra(ChasmUIUtil.CanNodeGetReward(nodeInfo._0024shd(), out _2) ? "Normal" : "Collect");
+			m_descTxt.text = $"<color=#FFFFFF00>jayw</color>{ConfigDataUtils._0024MGb(_1.DescStrKey)}";
+			m_titleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 			if (null != m_lockTitleTxt)
 			{
 				m_lockTitleTxt.text = m_titleTxt.text;

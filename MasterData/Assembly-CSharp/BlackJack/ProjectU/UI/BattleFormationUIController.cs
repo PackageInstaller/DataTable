@@ -233,7 +233,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 		m_countDownTip.SetToUIStateExtra("Close", true, false);
 		if (BattleStaticVar.battleType != BattleType.BattleType_SkillEffectPreview)
 		{
-			m_chatUIState.SetToUIStateExtra(BattleHelper._0024jUb(_1: false) ? "Expression" : "Chat");
+			m_chatUIState.SetToUIStateExtra(BattleHelper._0024NUb(_1: false) ? "Expression" : "Chat");
 		}
 		else
 		{
@@ -242,14 +242,14 @@ public class BattleFormationUIController : FormationUIControllerBase
 			AssistUICtrl.SetActiveSafely(_1: false);
 		}
 		m_xunZiButton.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_Crossword);
-		m_couponButton.SetActiveSafely(BattleHelper._0024zUb());
+		m_couponButton.SetActiveSafely(BattleHelper._0024Dvb());
 		m_couponButtonTxt.SetTextSafely(BagUtilty.GetWorldRiftBattleTicketNum());
 		m_yongBingBtn.SetActiveSafely(_1: false);
 		if (BattleStaticVar.battleType == BattleType.BattleType_GuildBattleAttack)
 		{
 			GameObject assetInContainer = GetAssetInContainer<GameObject>("GuildBattleFetterUIPrefab");
 			m_guildBattleFetterUIController = GameObjectUtility.AddControllerToGameObject<GuildBattleFetterUIController>(GameObjectInstanteUtil.Instantiate(assetInContainer, m_margin));
-			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleEnemyFetter));
+			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleEnemyFetter));
 			m_guildBattleFetterUIController.UpdateFetterButtonUIState(_1: true);
 			m_guildBattleFetterUIController.Show();
 		}
@@ -258,7 +258,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 		InitRiftBufUI();
 		InitReinforceUI();
 		InitCtriditionalStyleEveInfo();
-		switch (Singleton<BattleManager>.Instance.mainBattle._0024eYC().BattleRule)
+		switch (Singleton<BattleManager>.Instance.mainBattle._0024gdd().BattleRule)
 		{
 		case BattleRuleType.BattleRuleType_NormalTeamBNpcFirst:
 			m_battleTipUIState.SetToUIStateExtra("enemy");
@@ -357,13 +357,13 @@ public class BattleFormationUIController : FormationUIControllerBase
 
 	public void UpdateView()
 	{
-		m_strategyButton.SetActiveSafely(BattleHelper._0024eUb());
+		m_strategyButton.SetActiveSafely(BattleHelper._0024IUb());
 		UpdateRelicUI();
 	}
 
 	public void UpdateLingHangSkillInfo(int _1)
 	{
-		if (!BattleHelper._0024PUb() || _1 <= 0)
+		if (!BattleHelper._0024uUb() || _1 <= 0)
 		{
 			if (m_lingHangSkillUICtrl != null)
 			{
@@ -380,7 +380,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 
 	private void UpdateMountainBuffUI()
 	{
-		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024stD();
+		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024JYD();
 		int num = 0;
 		if (enumerable != null && enumerable.Any())
 		{
@@ -389,19 +389,19 @@ public class BattleFormationUIController : FormationUIControllerBase
 		ConfigDataMountainAssistCampInfo configDataMountainAssistCampInfo = ConfigDataLoader.Instance.GetConfigDataMountainAssistCampInfo(num);
 		if (configDataMountainAssistCampInfo != null)
 		{
-			m_assistBuffName.text = ConfigDataUtils._0024kGb(configDataMountainAssistCampInfo.NameStrKey);
-			m_assistBuffDesc.text = ConfigDataUtils._0024kGb(configDataMountainAssistCampInfo.DescStrKey);
+			m_assistBuffName.text = ConfigDataUtils._0024MGb(configDataMountainAssistCampInfo.NameStrKey);
+			m_assistBuffDesc.text = ConfigDataUtils._0024MGb(configDataMountainAssistCampInfo.DescStrKey);
 			m_assistBuffGroup.SetActiveSafely(_1: true);
 		}
 	}
 
 	private void UpdateArenaBuffUI()
 	{
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(Singleton<BattleManager>.Instance.mainBattle._0024eYC().AttackBatteAssistId);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(Singleton<BattleManager>.Instance.mainBattle._0024gdd().AttackBatteAssistId);
 		if (configDataBattleAssistInfo != null)
 		{
-			m_assistBuffName.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
-			m_assistBuffDesc.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_assistBuffName.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_assistBuffDesc.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 			m_assistBuffGroup.SetActiveSafely(_1: true);
 		}
 	}
@@ -409,7 +409,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 	private void UpdateSbSectStrategyUI()
 	{
 		Debug.Log("UpdateSbSectStrategyUI");
-		int num = GameStaticVar.gamePlayer._0024Gfd(3);
+		int num = GameStaticVar.gamePlayer._0024IJd(3);
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num);
 		if (configDataBattleAssistInfo == null)
 		{
@@ -424,7 +424,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 	private void UpdateJiuRuTowerAffixBuffInfo()
 	{
 		string text = string.Empty;
-		int num = GameStaticVar.playerContext.GamePlayer._0024Gfd(1);
+		int num = GameStaticVar.playerContext.GamePlayer._0024IJd(1);
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(num);
 		if (configDataJiuruTowerLevelInfo == null)
 		{
@@ -433,7 +433,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 		List<int> list = new List<int>();
 		if (configDataJiuruTowerLevelInfo.SubLevelList != null && configDataJiuruTowerLevelInfo.SubLevelList.Count > 0)
 		{
-			int num2 = GameStaticVar.playerContext.GamePlayer._0024Gfd(2);
+			int num2 = GameStaticVar.playerContext.GamePlayer._0024IJd(2);
 			ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(num2);
 			if (configDataJiuruSubLevelInfo != null)
 			{
@@ -444,7 +444,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 		{
 			list.AddRange(configDataJiuruTowerLevelInfo.AffixIdList);
 		}
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerAffixTitlePattern);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerAffixTitlePattern);
 		bool flag = true;
 		foreach (int item in list)
 		{
@@ -456,7 +456,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 				flag = false;
 			}
 		}
-		m_assistBuffName.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerAffixTitleValue);
+		m_assistBuffName.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerAffixTitleValue);
 		m_assistBuffDesc.text = text;
 		m_assistBuffGroup.SetActiveSafely(_1: true);
 	}
@@ -464,7 +464,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 	private void UpdateJiuRuCompanionBuffInfo()
 	{
 		string text = string.Empty;
-		int num = GameStaticVar.playerContext.GamePlayer._0024Gfd(0);
+		int num = GameStaticVar.playerContext.GamePlayer._0024IJd(0);
 		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(num);
 		if (configDataJiuruCompanionLevelInfo == null)
 		{
@@ -472,7 +472,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 		}
 		List<int> list = new List<int>();
 		list.AddRange(configDataJiuruCompanionLevelInfo.AffixList);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerAffixTitlePattern);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerAffixTitlePattern);
 		bool flag = true;
 		foreach (int item in list)
 		{
@@ -484,7 +484,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 				flag = false;
 			}
 		}
-		m_assistBuffName.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuCompanionAffixTitle);
+		m_assistBuffName.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuCompanionAffixTitle);
 		m_assistBuffDesc.text = text;
 		m_assistBuffGroup.SetActiveSafely(!string.IsNullOrEmpty(text));
 	}
@@ -492,7 +492,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 	private void UpdateWuDaoCupBuffInfo()
 	{
 		string text = string.Empty;
-		int num = GameStaticVar.playerContext.GamePlayer._0024Gfd(0);
+		int num = GameStaticVar.playerContext.GamePlayer._0024IJd(0);
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(num);
 		if (configDataWuDaoCupLevelInfo == null)
 		{
@@ -517,7 +517,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 
 	private void UpdateSixXuanXuBuffInfo()
 	{
-		int num = GameStaticVar.playerContext.GamePlayer._0024Gfd(0);
+		int num = GameStaticVar.playerContext.GamePlayer._0024IJd(0);
 		ConfigDataSixXuanXuLevelInfo configDataSixXuanXuLevelInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(num);
 		if (configDataSixXuanXuLevelInfo != null && configDataSixXuanXuLevelInfo.MutationId > 0)
 		{
@@ -535,7 +535,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 	{
 		m_startButtonUIState.SetToUIStateExtra(_1 ? "Cancel" : "Confirm", _1);
 		m_teamReadyTipUIState.SetToUIStateExtra(_1 ? "Waiting" : "QuitWaiting", _1);
-		if (ReinforceHelper._0024gvb())
+		if (ReinforceHelper._0024Kvb())
 		{
 			m_reinforceButton.SetActiveSafely(!_1);
 		}
@@ -564,18 +564,18 @@ public class BattleFormationUIController : FormationUIControllerBase
 	public void UpdateContinueBattleState(bool _1)
 	{
 		m_continueUIState.SetToUIStateExtra(_1 ? "Select" : "Unselect");
-		int num = GameStaticVar.playerContext.GamePlayer._0024aDD();
+		int num = GameStaticVar.playerContext.GamePlayer._0024YiD();
 		if (num < 0)
 		{
 			num = 0;
 		}
-		int num2 = GameStaticVar.playerContext.GamePlayer._0024BDD();
+		int num2 = GameStaticVar.playerContext.GamePlayer._0024aID();
 		m_energyValueText.text = $"{num}/{num2}";
 	}
 
 	public void UpdateContinueCountDownText(int _1)
 	{
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ContinuousBattleCountDownTip);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ContinuousBattleCountDownTip);
 		m_countDownText.text = string.Format(format, _1);
 	}
 
@@ -741,7 +741,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 
 	private void InitBattleAssistModeUI()
 	{
-		if (BattleHelper._0024tUb())
+		if (BattleHelper._0024XUb())
 		{
 			m_friendHelperBtn.SetActiveSafely(_1: false);
 			m_faBaoGroup.SetActiveSafely(_1: false);
@@ -788,7 +788,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 		{
 			return;
 		}
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewSectionInfo(num);
 		if (configDataRiftReviewSectionInfo == null)
 		{
@@ -811,16 +811,16 @@ public class BattleFormationUIController : FormationUIControllerBase
 		m_relic.SetActiveSafely(_1: false);
 		if (BattleStaticVar.battleType == BattleType.BattleType_RelicBattle)
 		{
-			int num = GameStaticVar.gamePlayer._0024WUd();
+			int num = GameStaticVar.gamePlayer._0024GZd();
 			ConfigDataRelicBattleRelicInfo configDataRelicBattleRelicInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleRelicInfo(num);
 			if (configDataRelicBattleRelicInfo != null)
 			{
 				m_relic.SetActiveSafely(_1: true);
 				m_relicIcon.sprite = AssetUtility.GetSprite(configDataRelicBattleRelicInfo.ResPath);
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_RelicBattleFormationTip);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleFormationTip);
 				format = string.Format(format, configDataRelicBattleRelicInfo.Name);
 				m_relicDescText.SetTextSafely(format);
-				int num2 = GameStaticVar.gamePlayer._0024wUd();
+				int num2 = GameStaticVar.gamePlayer._0024gZd();
 				ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(num2);
 				m_relicMissionText.SetTextSafely($"0/{configDataRelicBattleLevelInfo.BattleAchievement.Count}");
 			}
@@ -829,7 +829,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 
 	private void InitReinforceUI()
 	{
-		if (ReinforceHelper._0024gvb())
+		if (ReinforceHelper._0024Kvb())
 		{
 			m_reinforceButton.SetActiveSafely(_1: true);
 			m_reinforceHeroIcons = new List<Image>(3) { reinforceHeroIcon0, reinforceHeroIcon1, reinforceHeroIcon2 };
@@ -839,11 +839,11 @@ public class BattleFormationUIController : FormationUIControllerBase
 
 	public void UpdateReinforceItemInfo()
 	{
-		if (!ReinforceHelper._0024gvb() || !m_reinforceButton.gameObject.activeSelf)
+		if (!ReinforceHelper._0024Kvb() || !m_reinforceButton.gameObject.activeSelf)
 		{
 			return;
 		}
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = BattleStaticVar.mainBattle._0024rPC(BattleStaticVar.hostTeamControllerId);
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = BattleStaticVar.mainBattle._0024OuC(BattleStaticVar.hostTeamControllerId);
 		int num = 0;
 		foreach (Image reinforceHeroIcon in m_reinforceHeroIcons)
 		{
@@ -870,7 +870,7 @@ public class BattleFormationUIController : FormationUIControllerBase
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_CTriditionalStyle)
 		{
-			ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024DgD();
+			ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024clD();
 			if (configDataCTriditionalStyleEntryInfo != null && configDataCTriditionalStyleEntryInfo.IsExtMode())
 			{
 				m_battlefieldGroup.SetActiveSafely(_1: true);

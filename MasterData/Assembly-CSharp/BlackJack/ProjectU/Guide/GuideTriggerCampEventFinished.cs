@@ -10,12 +10,12 @@ public class GuideTriggerCampEventFinished : GuideTrigger
 
 	protected override void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Camp_EventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Camp_EventEnd, OnCampEventEnd);
 	}
 
 	protected override void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Camp_EventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Camp_EventEnd, OnCampEventEnd);
 	}
 
 	private void OnCampEventEnd(int _1)

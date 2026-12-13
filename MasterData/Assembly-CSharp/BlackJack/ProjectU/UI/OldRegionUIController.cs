@@ -246,7 +246,7 @@ public class OldRegionUIController : UIControllerBase
 				m_goLvDetail.SetActiveSafely(_1: false);
 				m_uiStateLocked.SetToUIStateExtra("Locked");
 			}
-			m_txtLockDes.text = ConfigDataUtils._0024kGb(_1.mCfg.LockDesStrKey);
+			m_txtLockDes.text = ConfigDataUtils._0024MGb(_1.mCfg.LockDesStrKey);
 			m_enterButton.interactable = false;
 			return;
 		}
@@ -258,10 +258,10 @@ public class OldRegionUIController : UIControllerBase
 		}
 		m_enterButton.interactable = true;
 		m_txtLevel1.text = "";
-		m_txtLevel2.text = ConfigDataUtils._0024kGb(_1.mCfg.NameDescStrKey);
-		m_txtLevel3.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OldRegionTip2), _1.mCfg.Level);
+		m_txtLevel2.text = ConfigDataUtils._0024MGb(_1.mCfg.NameDescStrKey);
+		m_txtLevel3.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip2), _1.mCfg.Level);
 		m_scrollRc.verticalNormalizedPosition = 1f;
-		m_txtDes.text = ConfigDataUtils._0024kGb(_1.mCfg.DescDescStrKey);
+		m_txtDes.text = ConfigDataUtils._0024MGb(_1.mCfg.DescDescStrKey);
 		m_txtTime.text = _1.mCfg.OpenTimeDesc;
 		m_goSingleTag.SetActiveSafely(_1: false);
 		m_imgSingleTag.SetActiveSafely(_1: false);

@@ -149,7 +149,7 @@ public class HotSpringRecordUIController : UIControllerBase
 		m_wishCompleteTimesText.text = m_roleInfo.FinishWishCount.ToString();
 		m_heartCollectCountText.text = m_roleInfo.HeartCount.ToString();
 		m_limitWishCompleteTimesText.text = m_roleInfo.FinishTimeLimitWishCount.ToString();
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024BxD();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
 		if (configDataHotSpringGameInfo != null)
 		{
 			int maxFeeling = configDataHotSpringGameInfo.MaxFeeling;
@@ -180,7 +180,7 @@ public class HotSpringRecordUIController : UIControllerBase
 			m_box3UIStateCtrl.SetToUIStateExtra("Normal", true);
 		}
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (gamePlayer._0024DxD(roleId, 0, out var ))
+		if (gamePlayer._0024vce(roleId, 0, out var ))
 		{
 			m_box1RedMarkGO.SetActiveSafely(_1: true);
 		}
@@ -192,7 +192,7 @@ public class HotSpringRecordUIController : UIControllerBase
 			}
 			m_box1RedMarkGO.SetActiveSafely(_1: false);
 		}
-		if (gamePlayer._0024DxD(roleId, 1, out ))
+		if (gamePlayer._0024vce(roleId, 1, out ))
 		{
 			m_box2RedMarkGO.SetActiveSafely(_1: true);
 		}
@@ -204,7 +204,7 @@ public class HotSpringRecordUIController : UIControllerBase
 			}
 			m_box2RedMarkGO.SetActiveSafely(_1: false);
 		}
-		if (gamePlayer._0024DxD(roleId, 2, out ))
+		if (gamePlayer._0024vce(roleId, 2, out ))
 		{
 			m_box3RedMarkGO.SetActiveSafely(_1: true);
 			return;
@@ -237,7 +237,7 @@ public class HotSpringRecordUIController : UIControllerBase
 
 	private bool CanGetReward(int _1)
 	{
-		bool result = GameStaticVar.gamePlayer._0024DxD(m_roleInfo.RoleId, _1, out var _2);
+		bool result = GameStaticVar.gamePlayer._0024vce(m_roleInfo.RoleId, _1, out var _2);
 		if (_2 == 15050)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);

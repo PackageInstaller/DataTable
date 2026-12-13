@@ -25,6 +25,6 @@ public class LogicEventHeal : LogicEvent
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_Heal;
-		HealInfo = _1._0024jyA();
+		HealInfo = _1._0024KyA();
 	}
 }

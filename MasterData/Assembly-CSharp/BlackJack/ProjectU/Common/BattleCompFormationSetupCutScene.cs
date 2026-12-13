@@ -9,27 +9,27 @@ public class BattleCompFormationSetupCutScene : BattleCompFormationSetupBase
 	{
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
 		return true;
 	}
 
-	public override bool _0024mSC(BattleTeamPlayer _1)
+	public override bool _0024OxC(BattleTeamPlayer _1)
 	{
 		return true;
 	}
 
-	public override bool _0024MSC(BattleTeamPlayer _1)
+	public override bool _0024pxC(BattleTeamPlayer _1)
 	{
 		return true;
 	}
 
-	protected override List<BattleTeamPlayer> _0024nSC()
+	protected override List<BattleTeamPlayer> _0024PxC()
 	{
 		return null;
 	}
 
-	protected override bool _0024NSC(BattleTeamPlayer _1)
+	protected override bool _0024qxC(BattleTeamPlayer _1)
 	{
 		return true;
 	}

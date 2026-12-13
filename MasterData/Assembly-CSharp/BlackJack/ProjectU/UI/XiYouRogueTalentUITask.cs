@@ -59,7 +59,7 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 		int  = 0;
 		foreach (ConfigDataXiyouFacultyInfo value in ConfigDataLoader.Instance.GetAllConfigDataXiyouFacultyInfo().Values)
 		{
-			if (GameStaticVar.gamePlayer._0024PZD(value.ID, out ))
+			if (GameStaticVar.gamePlayer._0024MFe(value.ID, out ))
 			{
 				return true;
 			}
@@ -191,7 +191,7 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 			return;
 		}
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024PZD(m_selectedTalentId, out _2);
+		GameStaticVar.gamePlayer._0024MFe(m_selectedTalentId, out _2);
 		if (_2 != 0)
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
@@ -229,16 +229,16 @@ public class XiYouRogueTalentUITask(string _1) : UITask(typeof(XiYouRogueTalentU
 	private bool CheckTalentUnlock(int _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024QZD(_1, out _2))
+		if (!GameStaticVar.gamePlayer._0024NFe(_1, out _2))
 		{
 			ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
 			if (_2 == 14582)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel));
 			}
 			else
 			{
-				TipWindowUITask.ShowTipWindow((configDataXiyouFacultyInfo == null) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_FalseData) : configDataXiyouFacultyInfo.UnlockTip);
+				TipWindowUITask.ShowTipWindow((configDataXiyouFacultyInfo == null) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData) : configDataXiyouFacultyInfo.UnlockTip);
 			}
 			return false;
 		}

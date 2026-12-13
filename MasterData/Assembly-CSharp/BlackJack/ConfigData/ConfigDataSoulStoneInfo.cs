@@ -227,7 +227,7 @@ public sealed class ConfigDataSoulStoneInfo : IMessage<ConfigDataSoulStoneInfo>,
 		}
 	}
 
-	public string SoulStoneDesc => ConfigDataUtils._0024kGb(ItemDescStrKey);
+	public string SoulStoneDesc => ConfigDataUtils._0024MGb(ItemDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSoulStoneInfo()

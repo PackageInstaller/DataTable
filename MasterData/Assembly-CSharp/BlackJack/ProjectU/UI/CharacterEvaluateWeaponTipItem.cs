@@ -37,15 +37,15 @@ public class CharacterEvaluateWeaponTipItem : UIControllerBase
 		int num = _1;
 		if (_1 != null && _1.WeaponQuality.Count > 0)
 		{
-			num = ((_1._0024IbC() != Rarity.Rarity_R) ? _1.WeaponQuality.get_Item(0) : _1.WeaponQualityR.get_Item(0));
+			num = ((_1._0024EFC() != Rarity.Rarity_R) ? _1.WeaponQuality.get_Item(0) : _1.WeaponQualityR.get_Item(0));
 			evaluateLv = CharacterUtil.EvaluateLv.A;
 		}
-		string text = ConfigDataUtils._0024kGb(_1._0024WDC().NameStrKey);
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024xDC(num);
+		string text = ConfigDataUtils._0024MGb(_1._0024siC().NameStrKey);
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024SiC(num);
 		string text2 = text;
 		if (configDataWeaponGradeInfo != null)
 		{
-			text2 = ConfigDataUtils._0024kGb(configDataWeaponGradeInfo.NameStrKey);
+			text2 = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
 		}
 		UIUtility.SetRareImg(m_imgQualityCur, _1);
 		Text txtCur = m_txtCur;

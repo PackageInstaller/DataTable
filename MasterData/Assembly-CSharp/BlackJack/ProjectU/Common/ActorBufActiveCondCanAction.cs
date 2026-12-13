@@ -12,12 +12,12 @@ public class ActorBufActiveCondCanAction : ActorBufActiveCondWithActionCtx
 		_0024yg = _1.CondParam1 > 0;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
-		return !_1._0024al()._0024gcC(!_0024yg);
+		return !_1._0024al()._0024BGC(!_0024yg);
 	}
 }

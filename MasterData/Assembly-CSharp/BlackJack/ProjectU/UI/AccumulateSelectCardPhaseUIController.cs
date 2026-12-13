@@ -62,7 +62,7 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 	[AutoBind("./TipText/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_bottomTipText;
 
-	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024DTD(m_activityInstanceId) : null) as ILBAccumulateSelectCardOperationalActivityBase;
+	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024vYD(m_activityInstanceId) : null) as ILBAccumulateSelectCardOperationalActivityBase;
 
 	protected override void OnBindFiledsCompleted()
 	{
@@ -77,7 +77,7 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 		m_activityInstanceId = _1;
 		m_param.P1 = 1;
 		m_param.P2 = _1;
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024rce(_1);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024dIe(_1);
 		if (accumulateSelectCardPhaseInfo == null)
 		{
 			return;
@@ -99,10 +99,10 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 				m_bannerPrefabDict.set_Item(_1, gameObject.transform);
 			}
 		}
-		string[] value = (from c in ConfigDataUtils._0024kGb(accumulateSelectCardPhaseInfo.ConfigData.DescStrKey)
+		string[] value = (from c in ConfigDataUtils._0024MGb(accumulateSelectCardPhaseInfo.ConfigData.DescStrKey)
 			select c.ToString()).ToArray();
 		m_titleText.text = string.Join(" ", value);
-		List<AccumulateSelectCardPhaseInfo> list = ActivityInfo._0024Qce();
+		List<AccumulateSelectCardPhaseInfo> list = ActivityInfo._0024CIe();
 		int num = list.IndexOf(accumulateSelectCardPhaseInfo);
 		bool flag;
 		if (num <= 0)
@@ -124,23 +124,23 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 			else
 			{
 				m_bottomTipRoot.SetActiveSafely(_1: true);
-				m_bottomTipText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip2);
+				m_bottomTipText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip2);
 			}
 		}
 		else
 		{
 			m_notOpenImage.SetActiveSafely(_1: true);
 			m_bottomTipRoot.SetActiveSafely(_1: true);
-			m_bottomTipText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip1);
+			m_bottomTipText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip1);
 		}
 		DateTime dateTime = DateTime.MaxValue;
 		if (list.Count > 0)
 		{
-			dateTime = ActivityInfo._0024Sce(list.get_Item(list.Count - 1).PhaseId);
+			dateTime = ActivityInfo._0024EIe(list.get_Item(list.Count - 1).PhaseId);
 		}
 		if (GameStaticVar.playerContext.GetCurrServerTime() < dateTime)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip3);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip3);
 			m_timeText.text = string.Format(format, PhaseEndTimeStrGet());
 		}
 		else
@@ -153,7 +153,7 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 			UIUtility.SetItemIcon(m_phaseRewardIcon, _2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
 			m_phaseRewardCountText.text = _2.get_Item(0).m_count.ToString();
 		}
-		if (ActivityInfo._0024qce(m_param.P2, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _3))
+		if (ActivityInfo._0024cIe(m_param.P2, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _3))
 		{
 			m_phaseRewardStateCtrl.SetToUIStateExtra("Receive");
 		}
@@ -182,7 +182,7 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 		{
 			return;
 		}
-		if (ActivityInfo._0024qce(m_param.P2, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _))
+		if (ActivityInfo._0024cIe(m_param.P2, (AccumulateSelectCardReceiveRewardType)m_param.P1, out var _))
 		{
 			if (ActionOnItemClick != null)
 			{
@@ -190,7 +190,7 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 			}
 			return;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(ActivityInfo._0024rce(m_param.P2).ConfigData.PhaseReward, out var _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(ActivityInfo._0024dIe(m_param.P2).ConfigData.PhaseReward, out var _2);
 		if (_2.Count > 0)
 		{
 			CommonUITask.Instance.ShowItemDescView(_2.get_Item(0).m_type, _2.get_Item(0).m_itemId, m_phaseRewardButton.gameObject);
@@ -199,7 +199,7 @@ public class AccumulateSelectCardPhaseUIController : UIControllerBase
 
 	private string PhaseEndTimeStrGet()
 	{
-		DateTime dateTime = ActivityInfo._0024Sce(m_param.P2);
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day) + " {2:D2}:{3:D2}:{4:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes, dateTime.TimeOfDay.Seconds);
+		DateTime dateTime = ActivityInfo._0024EIe(m_param.P2);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day) + " {2:D2}:{3:D2}:{4:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes, dateTime.TimeOfDay.Seconds);
 	}
 }

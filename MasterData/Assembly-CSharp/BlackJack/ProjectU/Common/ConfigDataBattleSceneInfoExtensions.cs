@@ -5,12 +5,12 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ConfigDataBattleSceneInfoExtensions
 {
-	public static int _0024EnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
+	public static int _0024jnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
 	{
 		return _1.AttackTeamFormationGrids.Count;
 	}
 
-	public static Dictionary<int, Grid2D> _0024fnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
+	public static Dictionary<int, Grid2D> _0024JnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
 	{
 		Dictionary<int, Grid2D> dictionary = null;
 		new List<int>();
@@ -28,7 +28,7 @@ public static class ConfigDataBattleSceneInfoExtensions
 		return dictionary;
 	}
 
-	public static IEnumerable<int> _0024FnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
+	public static IEnumerable<int> _0024knA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1)
 	{
 		List<int> list = new List<int>();
 		foreach (BattleSceneActorSetupInfo item in _1.CharActorSetups.FindAll((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)_1))
@@ -41,7 +41,7 @@ public static class ConfigDataBattleSceneInfoExtensions
 		return list;
 	}
 
-	public static bool _0024gnA(this ConfigDataBattleSceneInfo _1, int _1)
+	public static bool _0024KnA(this ConfigDataBattleSceneInfo _1, int _1)
 	{
 		if (_1 == 0)
 		{
@@ -50,12 +50,12 @@ public static class ConfigDataBattleSceneInfoExtensions
 		return _1.CharActorSetups.Exists((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.ActorId == _1 && (battleSceneActorSetupInfo.SetupFlags & 1) != 0);
 	}
 
-	public static int _0024GnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1, int _1)
+	public static int _0024lnA(this ConfigDataBattleSceneInfo _1, BattleTeamType _1, int _1)
 	{
 		return _1.CharActorSetups.Find((BattleSceneActorSetupInfo battleSceneActorSetupInfo) => battleSceneActorSetupInfo.TeamType == (int)_1 && battleSceneActorSetupInfo.CharacterId == _1)?.ActorId ?? 0;
 	}
 
-	public static Grid2D _0024hnA(this ConfigDataBattleSceneInfo _1, Grid2D _1)
+	public static Grid2D _0024LnA(this ConfigDataBattleSceneInfo _1, Grid2D _1)
 	{
 		foreach (ConfActorPose attackTeamFormationGrid in _1.AttackTeamFormationGrids)
 		{

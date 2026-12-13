@@ -12,7 +12,7 @@ public static class ConfigDataChasmRandPointInfoReflection
 
 	static ConfigDataChasmRandPointInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiJDb25maWdEYXRhQ2hhc21SYW5kUG9pbnRJbmZvLnByb3RvEhRCbGFja0ph\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\n            YURlZmluZS5wcm90byI+ChxDb25maWdEYXRhQ2hhc21SYW5kUG9pbnRJbmZv\n            EgoKAklEGAIgASgFEhIKClBvaW50UmF0aW8YAyADKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiJDb25maWdEYXRhQ2hhc21SYW5kUG9pbnRJbmZvLnByb3RvEhRCbGFja0ph\r\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\r\n            YURlZmluZS5wcm90byI+ChxDb25maWdEYXRhQ2hhc21SYW5kUG9pbnRJbmZv\r\n            EgoKAklEGAIgASgFEhIKClBvaW50UmF0aW8YAyADKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

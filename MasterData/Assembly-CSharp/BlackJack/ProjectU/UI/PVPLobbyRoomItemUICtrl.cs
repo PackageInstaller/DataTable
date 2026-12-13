@@ -106,7 +106,7 @@ public class PVPLobbyRoomItemUICtrl : UIControllerBase
 		m_rankNameText.SetTextSafely(configDataPeakArenaDanInfo.Name);
 		m_roomNameText.SetTextSafely(_1.InitInfo.RoomName);
 		m_mapNameText.SetTextSafely(configDataPVPLobbyBattleSceneInfo.MapName);
-		if (_1.InitInfo._0024Ekb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
+		if (_1.InitInfo._0024ikb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
 		{
 			m_roomTypeState.SetToUIStateExtra("QunXiong");
 		}
@@ -145,7 +145,7 @@ public class PVPLobbyRoomItemUICtrl : UIControllerBase
 			{
 				foreach (PVPLobbyBattleModeType battleMode in configDataPVPLobbyRoomTagInfo.BattleModes)
 				{
-					if (battleMode == m_roomInfo._0024lkb())
+					if (battleMode == m_roomInfo._0024Okb())
 					{
 						flag = true;
 						break;

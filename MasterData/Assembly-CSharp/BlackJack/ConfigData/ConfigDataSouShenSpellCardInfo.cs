@@ -139,7 +139,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string EffectTypeName => ConfigDataUtils._0024kGb(EffectTypeNameStrKey);
+	public string EffectTypeName => ConfigDataUtils._0024MGb(EffectTypeNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectNameStrKey
@@ -154,7 +154,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string EffectName => ConfigDataUtils._0024kGb(EffectNameStrKey);
+	public string EffectName => ConfigDataUtils._0024MGb(EffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -169,7 +169,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024kGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string RangeDescStrKey
@@ -184,7 +184,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string RangeDesc => ConfigDataUtils._0024kGb(RangeDescStrKey);
+	public string RangeDesc => ConfigDataUtils._0024MGb(RangeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenSpellCardInfo()

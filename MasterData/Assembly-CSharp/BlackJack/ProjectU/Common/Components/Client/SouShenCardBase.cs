@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 public abstract class SouShenCardBase
 {
 	[CompilerGenerated]
-	private ConfigDataSouShenCardInfo _0024Pdb;
+	private ConfigDataSouShenCardInfo _0024mfb;
 
 	public int ID => CardBaseConf.ID;
 
@@ -15,12 +15,12 @@ public abstract class SouShenCardBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024Pdb;
+			return _0024mfb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Pdb = value;
+			_0024mfb = value;
 		}
 	}
 
@@ -29,24 +29,24 @@ public abstract class SouShenCardBase
 		CardBaseConf = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
 	}
 
-	public SouShenCardType _0024IIB()
+	public SouShenCardType _0024UjB()
 	{
 		return CardBaseConf.CardType;
 	}
 
-	public abstract int _0024FXd();
+	public abstract int _0024PcD();
 
-	public virtual int _0024gXd()
+	public virtual int _0024qcD()
 	{
 		return 1;
 	}
 
-	public virtual int _0024GXd()
+	public virtual int _0024QcD()
 	{
 		return CardBaseConf.InitCost;
 	}
 
-	public Rarity _0024jIB()
+	public Rarity _0024vjB()
 	{
 		return CardBaseConf.Rarity;
 	}

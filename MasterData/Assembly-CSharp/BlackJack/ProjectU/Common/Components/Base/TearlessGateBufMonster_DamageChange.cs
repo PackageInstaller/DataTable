@@ -9,18 +9,18 @@ public class TearlessGateBufMonster_DamageChange : TearlessGateBufBase
 	{
 	}
 
-	public bool _0024jkc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
+	public bool _0024IMc(TearlessGateDamageInfo _1, TearlessGateMonster _1)
 	{
-		if (!_0024sIe())
+		if (!_0024epe())
 		{
 			return false;
 		}
-		_1.Damage = Math.Max(0, _1.Damage + _0024Jkc());
-		_0024bkc();
+		_1.Damage = Math.Max(0, _1.Damage + _0024jMc());
+		_0024AMc();
 		return true;
 	}
 
-	private int _0024Jkc()
+	private int _0024jMc()
 	{
 		return Config.P1;
 	}

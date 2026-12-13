@@ -74,7 +74,7 @@ public class RiftMapItemBaseController : RollScrollItem
 				return null;
 			}
 			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(m_msectionBehavieInfo.m_sectionId);
-			RiftChapterBehavieInfo riftChapterBehavieInfo = projectUPlayerContext.GamePlayer._0024Hvd(configDataRiftSectionInfo.ChapterInfo.ID);
+			RiftChapterBehavieInfo riftChapterBehavieInfo = projectUPlayerContext.GamePlayer._0024RZd(configDataRiftSectionInfo.ChapterInfo.ID);
 			return RiftUtils.GetRiftSectionInfo(m_msectionBehavieInfo.m_sectionId, riftChapterBehavieInfo);
 		}
 		set

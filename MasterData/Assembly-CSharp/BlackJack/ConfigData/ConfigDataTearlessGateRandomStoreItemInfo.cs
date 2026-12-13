@@ -153,7 +153,7 @@ public sealed class ConfigDataTearlessGateRandomStoreItemInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateRandomStoreItemInfo()

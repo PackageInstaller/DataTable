@@ -102,7 +102,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DamageTypeStrKey
@@ -117,7 +117,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string DamageType => ConfigDataUtils._0024kGb(DamageTypeStrKey);
+	public string DamageType => ConfigDataUtils._0024MGb(DamageTypeStrKey);
 
 	[DebuggerNonUserCode]
 	public string FeatureNameStrKey
@@ -132,7 +132,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string FeatureName => ConfigDataUtils._0024kGb(FeatureNameStrKey);
+	public string FeatureName => ConfigDataUtils._0024MGb(FeatureNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string FeatureDescStrKey
@@ -147,7 +147,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string FeatureDesc => ConfigDataUtils._0024kGb(FeatureDescStrKey);
+	public string FeatureDesc => ConfigDataUtils._0024MGb(FeatureDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziContentBossFeatureInfo()

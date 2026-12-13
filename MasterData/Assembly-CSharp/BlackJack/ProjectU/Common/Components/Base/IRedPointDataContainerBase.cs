@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IRedPointDataContainerBase
 {
-	bool _0024eye();
+	bool _0024MEE();
 
-	RedPointCharSetUpInfo _0024Eye();
+	RedPointCharSetUpInfo _0024nEE();
 
-	void _0024fye(RedPointCharSetUpInfo _1);
+	void _0024NEE(RedPointCharSetUpInfo _1);
 }

@@ -76,10 +76,10 @@ public class AppointInfoItemHeroCtrl : UIControllerBase
 
 	private void UpdateHeroIcon()
 	{
-		m_heroIcon.sprite = AssetUtility.GetSprite(m_actor._0024mGd().GetCharacterCircleHeadIconPath(m_actor._0024ReC()));
-		UIUtility.SetCircleRarityImgByCharId(m_actor._0024QeC(), m_actor._0024IbC(), m_heroImageBg);
-		m_nameText.text = ConfigDataUtils._0024kGb(m_actor._0024mGd().NameStrKey);
-		m_levelText.text = m_actor._0024fbC().ToString();
+		m_heroIcon.sprite = AssetUtility.GetSprite(m_actor._0024Old().GetCharacterCircleHeadIconPath(m_actor._0024NIC()));
+		UIUtility.SetCircleRarityImgByCharId(m_actor._0024MIC(), m_actor._0024EFC(), m_heroImageBg);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_actor._0024Old().NameStrKey);
+		m_levelText.text = m_actor._0024bFC().ToString();
 	}
 
 	private void InitHeroPro()

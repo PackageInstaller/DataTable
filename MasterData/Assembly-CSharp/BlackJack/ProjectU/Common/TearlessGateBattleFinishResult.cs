@@ -6,29 +6,29 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateBattleFinishResult
 {
 	[CompilerGenerated]
-	private int _0024OSA;
+	private int _0024ztA;
 
 	[CompilerGenerated]
-	private bool _0024pSA;
+	private bool _0024ZtA;
 
 	public List<int> AchievementIds = new List<int>();
 
 	public List<BagItem> RewardItems = new List<BagItem>();
 
 	[CompilerGenerated]
-	private int _0024PSA;
+	private int _0024aTA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OSA;
+			return _0024ztA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OSA = value;
+			_0024ztA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class TearlessGateBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024pSA;
+			return _0024ZtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pSA = value;
+			_0024ZtA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class TearlessGateBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024PSA;
+			return _0024aTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PSA = value;
+			_0024aTA = value;
 		}
 	}
 }

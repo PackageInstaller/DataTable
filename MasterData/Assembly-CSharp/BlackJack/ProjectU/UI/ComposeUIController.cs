@@ -49,7 +49,7 @@ public sealed class ComposeUIController : UIControllerBase
 
 	private ComposeQualityChooseUIController m_qualityChooseCtrl;
 
-	private int m_deComposeMaxCount = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DeComposeMaxNum);
+	private int m_deComposeMaxCount = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DeComposeMaxNum);
 
 	private GameObjectPool<CommonItemIconUIController> m_decomposeRewardItemPool = new GameObjectPool<CommonItemIconUIController>();
 
@@ -687,7 +687,7 @@ public sealed class ComposeUIController : UIControllerBase
 		m_titleObj2.SetActiveSafely(_1: false);
 		m_composeChooseButton.SetActiveSafely(_1: false);
 		m_composeSortButton.SetActiveSafely(_1: false);
-		m_titleObj2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip1);
+		m_titleObj2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip1);
 		if (m_curMode == ComposeUIMode.DeCompose)
 		{
 			m_titleObj1.SetActiveSafely(_1: true);
@@ -697,19 +697,19 @@ public sealed class ComposeUIController : UIControllerBase
 			m_titleObj2.SetActiveSafely(_1: true);
 			if (m_displayType == ComposeDisplayType.Enchant)
 			{
-				m_titleObj2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip2);
+				m_titleObj2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip2);
 			}
 			else if (m_displayType == ComposeDisplayType.Soul)
 			{
-				m_titleObj2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip4);
+				m_titleObj2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip4);
 			}
 			else if (m_displayType == ComposeDisplayType.Weapon)
 			{
-				m_titleObj2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip5);
+				m_titleObj2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip5);
 			}
 			else if (m_displayType == ComposeDisplayType.Special)
 			{
-				m_titleObj2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip6);
+				m_titleObj2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip6);
 			}
 		}
 	}
@@ -1021,7 +1021,7 @@ public sealed class ComposeUIController : UIControllerBase
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip9));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip9));
 		}
 	}
 
@@ -1037,7 +1037,7 @@ public sealed class ComposeUIController : UIControllerBase
 		}
 		if (GetSelectItemCount() >= 2)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip10), _1, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip10), _1, null);
 			return false;
 		}
 		if ((_1 != null) & _1)
@@ -1228,7 +1228,7 @@ public sealed class ComposeUIController : UIControllerBase
 		{
 			int _2 = 0;
 			ConfigDataWeaponGradeInfo weaponGradeInfoByItemId = CharacterUtil.GetWeaponGradeInfoByItemId(_1.m_itemId);
-			if (weaponGradeInfoByItemId != null && m_playerContext.GamePlayer._0024siD(weaponGradeInfoByItemId.CharId, out _2))
+			if (weaponGradeInfoByItemId != null && m_playerContext.GamePlayer._0024iND(weaponGradeInfoByItemId.CharId, out _2))
 			{
 				LocalUserConfig.Instance.AddComposeWeaponGradeId(weaponGradeInfoByItemId.ID);
 			}
@@ -1346,7 +1346,7 @@ public sealed class ComposeUIController : UIControllerBase
 		RepeatedField<ItemInfo> needItems = weaponGradeInfoByItemId.NeedItems;
 		UpdateComposeSlotItem(needItems, m_itemChooseCount);
 		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024siD(weaponGradeInfoByItemId.CharId, out );
+		bool flag = m_playerContext.GamePlayer._0024iND(weaponGradeInfoByItemId.CharId, out );
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(weaponGradeInfoByItemId.CharId);
 		ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(configDataCharacterBaseInfo.WeaponId);
 		int index = ((weaponGradeInfoByItemId.Grade + 1 <= configDataCharacterWeaponInfo.GradeMax) ? (weaponGradeInfoByItemId.Grade + 1) : configDataCharacterWeaponInfo.GradeMax);
@@ -1408,7 +1408,7 @@ public sealed class ComposeUIController : UIControllerBase
 			{
 				UIUtility.SetItemRarityIcon(transform.GetComponent<Image>(), _1, _1);
 			}
-			int num = m_playerContext.GamePlayer._0024nOd(_1, _1);
+			int num = m_playerContext.GamePlayer._0024rtd(_1, _1);
 			string text = $"<color>{num}</color>/{_1}";
 			if (_1 > num)
 			{
@@ -1477,7 +1477,7 @@ public sealed class ComposeUIController : UIControllerBase
 	{
 		m_lianHuaCostGroup.SetActiveSafely(_1 > 0);
 		string text = UIUtility.AddColorTag(_1.ToString(), Color.white);
-		if (!GameStaticVar.gamePlayer._0024reD(_1, _1))
+		if (!GameStaticVar.gamePlayer._0024PjD(_1, _1))
 		{
 			text = UIUtility.AddColorTag(_1.ToString(), UIUtility.ColorYellow);
 		}
@@ -1492,7 +1492,7 @@ public sealed class ComposeUIController : UIControllerBase
 
 	public void ShowWeaponSuccess(int _1)
 	{
-		StaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1) as StaticActor;
+		StaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1) as StaticActor;
 		if (staticActor != null)
 		{
 			m_lianhuaSuccessCtrl.ShowWeaponSuccess(staticActor, () =>
@@ -1517,11 +1517,11 @@ public sealed class ComposeUIController : UIControllerBase
 	public void UpdateRedPoint()
 	{
 		ComposeUtils.UpdateRedPoint();
-		m_selectCardRedPointCmp._0024cpb();
-		m_composeToggleRedpointCmp._0024cpb();
-		m_soulToggleRedPointCmp._0024cpb();
-		m_enchantToggleRedPointCmp._0024cpb();
-		m_soecialToggleRedPointCmp._0024cpb();
+		m_selectCardRedPointCmp._0024Fpb();
+		m_composeToggleRedpointCmp._0024Fpb();
+		m_soulToggleRedPointCmp._0024Fpb();
+		m_enchantToggleRedPointCmp._0024Fpb();
+		m_soecialToggleRedPointCmp._0024Fpb();
 	}
 
 	private void OnShowItemToggleCb(bool _1, ComposeDisplayType _1)
@@ -1645,13 +1645,13 @@ public sealed class ComposeUIController : UIControllerBase
 				text += text2;
 			}
 			string arg = $"{UIUtility.GetItemName(m_curRecipeItem.m_itemId, m_curRecipeItem.m_type)}*[{m_itemChooseCount}]";
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeEnchantTip1), text, arg), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeEnchantTip1), text, arg), () =>
 			{
 				if (EventOnCompose != null)
 				{
 					EventOnCompose(m_curRecipeItem.m_itemId, m_itemChooseCount);
 				}
-			}, null, ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeEnchantTip2), "");
+			}, null, ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeEnchantTip2), "");
 			break;
 		}
 		}
@@ -1705,7 +1705,7 @@ public sealed class ComposeUIController : UIControllerBase
 		for (int i = 0; i < list.Count; i++)
 		{
 			int count = m_selectBagItems.get_Item(list.get_Item(i));
-			BagItem bagItem = list.get_Item(i)._0024bCd();
+			BagItem bagItem = list.get_Item(i)._0024dhd();
 			bagItem.m_count = count;
 			_1.Add(bagItem);
 		}

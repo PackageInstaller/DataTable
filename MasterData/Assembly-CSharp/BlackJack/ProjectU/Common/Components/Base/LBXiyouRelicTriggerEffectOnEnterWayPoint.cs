@@ -7,21 +7,21 @@ public class LBXiyouRelicTriggerEffectOnEnterWayPoint : LBXiyouRelic, IEventList
 	{
 	}
 
-	public void _0024jdd(XiyouEvent _1)
+	public void _0024lHd(XiyouEvent _1)
 	{
 		if (_1 is XiyouEventSelectWayPoint)
 		{
-			_0024Ync();
+			_0024Qrc();
 		}
 	}
 
-	private void _0024Ync()
+	private void _0024Qrc()
 	{
-		m_env._0024qke(_0024znc());
+		m_env._0024kQe(_0024rrc());
 	}
 
-	private int _0024znc()
+	private int _0024rrc()
 	{
-		return _0024Qnc().P1;
+		return _0024Irc().P1;
 	}
 }

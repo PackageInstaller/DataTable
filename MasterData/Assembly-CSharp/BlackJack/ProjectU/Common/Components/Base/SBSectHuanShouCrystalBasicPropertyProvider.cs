@@ -16,40 +16,40 @@ public class SBSectHuanShouCrystalBasicPropertyProvider : CommonPropertiesProvid
 		m_crystalId = _1;
 	}
 
-	public void _0024vEc(int _1)
+	public void _0024Uhc(int _1)
 	{
 		if (m_level != _1)
 		{
 			m_level = _1;
-			_0024wEc();
+			_0024Vhc();
 		}
 	}
 
-	public void _0024VEc(int _1)
+	public void _0024vhc(int _1)
 	{
 		if (m_evolveTimes != _1)
 		{
 			m_evolveTimes = _1;
-			_0024wEc();
+			_0024Vhc();
 		}
 	}
 
-	private void _0024wEc()
+	private void _0024Vhc()
 	{
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
-		_0024WEc();
+		_0024whc();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	private void _0024WEc()
+	private void _0024whc()
 	{
-		_0024Pbb();
+		_0024rbb();
 		ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalInfo(m_crystalId);
 		if (configDataSBSectHuanShouCrystalInfo == null)
 		{
@@ -58,7 +58,7 @@ public class SBSectHuanShouCrystalBasicPropertyProvider : CommonPropertiesProvid
 		int count = SelfBuildHelper4HuanShou.s_HuanShouStatus2PropertyIdBase.Count;
 		for (int i = 0; i < configDataSBSectHuanShouCrystalInfo.InitialStatus.Count && i < count; i++)
 		{
-			_0024obb(new CommonPropertyInfo
+			_0024Pbb(new CommonPropertyInfo
 			{
 				Id = SelfBuildHelper4HuanShou.s_HuanShouStatus2PropertyIdBase.get_Item(i),
 				Value = configDataSBSectHuanShouCrystalInfo.InitialStatus.get_Item(i)
@@ -66,7 +66,7 @@ public class SBSectHuanShouCrystalBasicPropertyProvider : CommonPropertiesProvid
 		}
 		for (int j = 0; j < configDataSBSectHuanShouCrystalInfo.StatusGrowthRate.Count && j < count; j++)
 		{
-			_0024obb(new CommonPropertyInfo
+			_0024Pbb(new CommonPropertyInfo
 			{
 				Id = SelfBuildHelper4HuanShou.s_HuanShouStatus2PropertyIdBase.get_Item(j),
 				Value = configDataSBSectHuanShouCrystalInfo.StatusGrowthRate.get_Item(j) * m_level / 100
@@ -80,7 +80,7 @@ public class SBSectHuanShouCrystalBasicPropertyProvider : CommonPropertiesProvid
 				RepeatedField<int> addStatus = commonConfByEvolveTimes.AddStatus;
 				for (int l = 0; l < addStatus.Count && l < count; l++)
 				{
-					_0024obb(new CommonPropertyInfo
+					_0024Pbb(new CommonPropertyInfo
 					{
 						Id = SelfBuildHelper4HuanShou.s_HuanShouStatus2PropertyIdBase.get_Item(l),
 						Value = addStatus.get_Item(l)
@@ -88,6 +88,6 @@ public class SBSectHuanShouCrystalBasicPropertyProvider : CommonPropertiesProvid
 				}
 			}
 		}
-		_0024Nbb();
+		_0024pbb();
 	}
 }

@@ -65,23 +65,23 @@ public class XiYouRogueTalentItemUIController : UIControllerBase
 		m_grayImage.sprite = AssetUtility.GetSprite(configDataXiyouFacultyInfo.IconGray);
 		ItemInfo itemInfo = ((configDataXiyouFacultyInfo.NeedItems.Count > 0) ? configDataXiyouFacultyInfo.NeedItems.get_Item(0) : null);
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024PZD(m_talentId, out _2);
+		GameStaticVar.gamePlayer._0024MFe(m_talentId, out _2);
 		bool flag = _2 == 14580;
-		bool flag2 = GameStaticVar.gamePlayer._0024QZD(m_talentId, out _2);
-		bool flag3 = GameStaticVar.gamePlayer._0024PZD(m_talentId, out _2);
+		bool flag2 = GameStaticVar.gamePlayer._0024NFe(m_talentId, out _2);
+		bool flag3 = GameStaticVar.gamePlayer._0024MFe(m_talentId, out _2);
 		if (itemInfo != null && !flag)
 		{
 			m_valueRoot.SetActiveSafely(_1: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
 			m_currencyImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType));
+			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType));
 			m_currencyText.text = $"{num}/{itemInfo.Count.ToString()}";
 		}
 		else
 		{
 			m_valueRoot.SetActiveSafely(_1: false);
 		}
-		m_lockText.text = ((_2 == 14582) ? string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel) : configDataXiyouFacultyInfo.UnlockTip);
+		m_lockText.text = ((_2 == 14582) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel) : configDataXiyouFacultyInfo.UnlockTip);
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;
 		if (flag2)

@@ -117,8 +117,8 @@ public class HuanShouHangUpUIController : UIControllerBase
 			m_crystalFragmentButton.SetActiveSafely(_1: true);
 			m_composeProgressStateCtrl.gameObject.SetActiveSafely(_1: true);
 			int fragmentCount = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(_1.Last()).FragmentCount;
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
-			int num2 = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
+			int num2 = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
 			m_composeProgressImage.fillAmount = Mathf.Clamp((float)num2 * 1f / (float)fragmentCount, 0f, 1f);
 			for (int i = 0; i < m_composeRewardList.Count; i++)
 			{

@@ -24,10 +24,10 @@ public class CharacterRankUIController : UIControllerBase
 		int num = m_lastSkinId;
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(_1);
+			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1);
 			if (staticActor != null)
 			{
-				num = staticActor._0024ReC();
+				num = staticActor._0024NIC();
 			}
 		}
 		if (num != m_lastSkinId)

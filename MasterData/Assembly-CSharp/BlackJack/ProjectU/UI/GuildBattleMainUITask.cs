@@ -185,7 +185,7 @@ public class GuildBattleMainUITask(string _1) : UITask(m_taskName)
 		}
 		if (m_updateMask == ENGuildBattleMainPipe.LastStageRank)
 		{
-			GuildBattleEntityScoreInfo guildBattleEntityScoreInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024HSd() : null)?.GetGuildBattleEntityDynamicInfo().ScoreInfo;
+			GuildBattleEntityScoreInfo guildBattleEntityScoreInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?.GetGuildBattleEntityDynamicInfo().ScoreInfo;
 			int num2 = guildBattleEntityScoreInfo?.LastBattleStageDistanceAddByFormation ?? 0;
 			int num3 = guildBattleEntityScoreInfo?.LastBattleStageRank ?? 0;
 			if (IsShowMyStageRank() && num3 > 0)
@@ -312,17 +312,17 @@ public class GuildBattleMainUITask(string _1) : UITask(m_taskName)
 		GuildBattleMainUIUtil.UpdateLastGuildBattleOpenUIDayOfYear(GuildBattleMainUIUtil.GetServerDayOfYear());
 		if (GuildBattleMainUIUtil.GetLastApplyHintSeasonId() != GuildBattleMainUIUtil.GetSeasonId() && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.GuildBattleApplyHint))
 		{
-			string text = string.Format(flag ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleApplyHint) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleApplyHint_Person), UIUtility.TimeSpanToString3(GuildBattleMainUIUtil.GetNextSeasonStartTime() - currServerTime));
+			string text = string.Format(flag ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleApplyHint) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleApplyHint_Person), UIUtility.TimeSpanToString3(GuildBattleMainUIUtil.GetNextSeasonStartTime() - currServerTime));
 			if (flag)
 			{
 				MessageBox.Show(text, () =>
 				{
 					OnApplyBtnClick(null);
-				}, OnApplyHintMessageBoxCancel, OnApplyHintMessageBoxToggleChange, ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleApplyNotHint), ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleApplyGo), ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxCancel));
+				}, OnApplyHintMessageBoxCancel, OnApplyHintMessageBoxToggleChange, ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleApplyNotHint), ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleApplyGo), ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel));
 			}
 			else
 			{
-				MessageBox.Show(text, OnApplyHintMessageBoxCancel, OnApplyHintMessageBoxCancel, OnApplyHintMessageBoxToggleChange, ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleApplyNotHint), ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxSure), ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxCancel));
+				MessageBox.Show(text, OnApplyHintMessageBoxCancel, OnApplyHintMessageBoxCancel, OnApplyHintMessageBoxToggleChange, ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleApplyNotHint), ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxSure), ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel));
 			}
 		}
 		else
@@ -436,7 +436,7 @@ public class GuildBattleMainUITask(string _1) : UITask(m_taskName)
 	{
 		if (GuildBattleMainUIUtil.IsInGuild())
 		{
-			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024HSd().GetExpeditionTeam(_1) != null && projectUPlayerContext.GamePlayer._0024HSd().GetExpeditionTeam(_1).ColdState)
+			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd().GetExpeditionTeam(_1) != null && projectUPlayerContext.GamePlayer._0024mxd().GetExpeditionTeam(_1).ColdState)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(8104);
 			}
@@ -455,7 +455,7 @@ public class GuildBattleMainUITask(string _1) : UITask(m_taskName)
 		}
 		if (GuildBattleMainUIUtil.isBattleFinish())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleBalance));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBalance));
 		}
 		else if (_1)
 		{
@@ -472,11 +472,11 @@ public class GuildBattleMainUITask(string _1) : UITask(m_taskName)
 		}
 		else if (GuildBattleMainUIUtil.isDeployFinish())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMiddleBalance));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMiddleBalance));
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainGuildDefendHint));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainGuildDefendHint));
 		}
 	}
 
@@ -488,11 +488,11 @@ public class GuildBattleMainUITask(string _1) : UITask(m_taskName)
 		}
 		if (GuildBattleMainUIUtil.isBattleFinish())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleBalance));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBalance));
 		}
 		else if (!GuildBattleMainUIUtil.isInvalidStage() && !GuildBattleMainUIUtil.isMatch())
 		{
-			int curPveLevelGroupId = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024HSd().GetCurPveLevelGroupId(_1);
+			int curPveLevelGroupId = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd().GetCurPveLevelGroupId(_1);
 			if (curPveLevelGroupId > 0)
 			{
 				Debug.Log($"GuildBattle OnPVEItemClick libId={_1},groupId={curPveLevelGroupId},itemName={_1}");
@@ -500,7 +500,7 @@ public class GuildBattleMainUITask(string _1) : UITask(m_taskName)
 			}
 			else
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattlePVEMaxTimeHint));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattlePVEMaxTimeHint));
 			}
 		}
 	}

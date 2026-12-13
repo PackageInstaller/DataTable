@@ -10,7 +10,7 @@ public class PeakArenaVersusUIController : PeakArenaBattleLoadingUIController
 	public void ShowView(PeakArenaPlayerSimpleInfo _1, PeakArenaPlayerSimpleInfo _1, string _1, Action<bool> _1)
 	{
 		m_isLeftFirst = _1 != null && _1.UserId == _1;
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		if (_1 != null && _1.UserId == text)
 		{
 			PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo = _1;

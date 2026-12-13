@@ -94,7 +94,7 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 		}
 	}
 
-	public string Buf1Desc => ConfigDataUtils._0024kGb(Buf1DescStrKey);
+	public string Buf1Desc => ConfigDataUtils._0024MGb(Buf1DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string Buf2DescStrKey
@@ -109,7 +109,7 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 		}
 	}
 
-	public string Buf2Desc => ConfigDataUtils._0024kGb(Buf2DescStrKey);
+	public string Buf2Desc => ConfigDataUtils._0024MGb(Buf2DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAbysslChallengeBattlePosEffectInfo()

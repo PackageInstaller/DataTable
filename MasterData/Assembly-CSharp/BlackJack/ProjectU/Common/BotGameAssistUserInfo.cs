@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameAssistUserInfo
 {
 	[CompilerGenerated]
-	private BotGameDisplayInfo _0024KbA;
+	private BotGameDisplayInfo _0024NbA;
 
 	[CompilerGenerated]
-	private int _0024lbA;
+	private int _0024obA;
 
 	[CompilerGenerated]
-	private UserSummary _0024LbA;
+	private UserSummary _0024ObA;
 
 	public BotGameDisplayInfo DisplayInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024KbA;
+			return _0024NbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KbA = value;
+			_0024NbA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class BotGameAssistUserInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lbA;
+			return _0024obA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lbA = value;
+			_0024obA = value;
 		}
 	}
 
@@ -46,16 +46,16 @@ public class BotGameAssistUserInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LbA;
+			return _0024ObA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LbA = value;
+			_0024ObA = value;
 		}
 	}
 
-	public string _0024Wfb()
+	public string _0024yfb()
 	{
 		if (DisplayInfo != null)
 		{

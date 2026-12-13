@@ -228,7 +228,7 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -243,7 +243,7 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleStrKey
@@ -258,7 +258,7 @@ public sealed class ConfigDataFengShenRoundInfo : IMessage<ConfigDataFengShenRou
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenRoundInfo()

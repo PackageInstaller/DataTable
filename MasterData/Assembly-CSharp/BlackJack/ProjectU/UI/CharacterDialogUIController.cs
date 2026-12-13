@@ -383,7 +383,7 @@ public sealed class CharacterDialogUIController : UIControllerBase
 
 	private float ShowWord(string _1)
 	{
-		string text = ConfigDataUtils._0024kGb(_1);
+		string text = ConfigDataUtils._0024MGb(_1);
 		m_text.text = text;
 		return Math.Max(4f, (float)m_text.text.Length * 0.2f);
 	}

@@ -66,9 +66,9 @@ public class SeasonDataHistoryItemUIController : UIControllerBase
 	{
 		Debug.Log("SeasonDataHistoryItemUIController fillInfo " + _1);
 		m_seasonId = _1;
-		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024PsD(_1);
+		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024hXD(_1);
 		List<PeakArenaCharacterSeasonInfo> source = (from peakArenaCharacterSeasonInfo2 in peakArenaPlayerSeasonInfo.CharInfos.Values
-			orderby peakArenaCharacterSeasonInfo2._0024wJb(PeakArenaStaticsQueryType.Statistic_BattleTotal), peakArenaCharacterSeasonInfo2._0024wJb(PeakArenaStaticsQueryType.Statistic_WinTotal), peakArenaCharacterSeasonInfo2.CharId descending
+			orderby peakArenaCharacterSeasonInfo2._0024ZJb(PeakArenaStaticsQueryType.Statistic_BattleTotal), peakArenaCharacterSeasonInfo2._0024ZJb(PeakArenaStaticsQueryType.Statistic_WinTotal), peakArenaCharacterSeasonInfo2.CharId descending
 			select peakArenaCharacterSeasonInfo2).ToList();
 		PeakArenaCharacterSeasonInfo seed = new PeakArenaCharacterSeasonInfo();
 		for (int num = 0; num < m_topStaticType.Length; num++)
@@ -78,9 +78,9 @@ public class SeasonDataHistoryItemUIController : UIControllerBase
 				break;
 			}
 			PeakArenaStaticsQueryType staticType = m_topStaticType[num];
-			PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo = source.Aggregate(seed, (PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo2, PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo3) => (peakArenaCharacterSeasonInfo2._0024wJb(staticType) <= peakArenaCharacterSeasonInfo3._0024wJb(staticType)) ? peakArenaCharacterSeasonInfo3 : peakArenaCharacterSeasonInfo2);
+			PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo = source.Aggregate(seed, (PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo2, PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo3) => (peakArenaCharacterSeasonInfo2._0024ZJb(staticType) <= peakArenaCharacterSeasonInfo3._0024ZJb(staticType)) ? peakArenaCharacterSeasonInfo3 : peakArenaCharacterSeasonInfo2);
 			SeasonDataHistoryBestHeroUIController seasonDataHistoryBestHeroUIController = m_bestHeroesCtrls.get_Item(num);
-			int num2 = ((peakArenaCharacterSeasonInfo._0024wJb(staticType) > 0) ? peakArenaCharacterSeasonInfo.CharId : 0);
+			int num2 = ((peakArenaCharacterSeasonInfo._0024ZJb(staticType) > 0) ? peakArenaCharacterSeasonInfo.CharId : 0);
 			seasonDataHistoryBestHeroUIController.FillInfo(num2);
 		}
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1);

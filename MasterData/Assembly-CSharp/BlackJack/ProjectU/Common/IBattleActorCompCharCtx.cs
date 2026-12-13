@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompCharCtx : IBattleActorComp, ICommonActorComp
 {
-	MoveType _0024AKC();
+	MoveType _0024xOC();
 
-	void _0024DKC(MoveType? _1);
+	void _0024apC(MoveType? _1);
 
-	bool _0024BKC();
+	bool _0024yOC();
 
-	bool _0024cKC();
+	bool _0024YOC();
 
-	bool _0024CKC();
+	bool _0024zOC();
 
-	bool _0024dKC();
+	bool _0024ZOC();
 }

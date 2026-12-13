@@ -126,9 +126,9 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 			m_pieceItemId = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ResonanceMaterialItemId);
 			m_itemList.Clear();
 			m_selectItemList.Clear();
-			foreach (BagItem item in m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_Item))
+			foreach (BagItem item in m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_Item))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024kKB(item), out var );
+				CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024jLB(item), out var );
 				foreach (BagItem item2 in )
 				{
 					if (item2.m_itemId == m_pieceItemId)
@@ -143,7 +143,7 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 		m_pieceCount = 0;
 		foreach (BagItem selectItem in m_selectItemList)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024kKB(selectItem), out var _2);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024jLB(selectItem), out var _2);
 			foreach (BagItem item3 in _2)
 			{
 				if (item3.m_itemId == m_pieceItemId)

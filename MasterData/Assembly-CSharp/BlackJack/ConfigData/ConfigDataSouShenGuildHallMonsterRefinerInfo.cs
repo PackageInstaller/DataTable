@@ -163,7 +163,7 @@ public sealed class ConfigDataSouShenGuildHallMonsterRefinerInfo : IMessage<Conf
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public static void RegistGuildHallRefiner(ConfigDataSouShenMonsterRefinerInfo _1)
 	{

@@ -8,33 +8,33 @@ namespace BlackJack.ProjectU.Common;
 public class AccumulateSelectCardPhaseInfo
 {
 	[CompilerGenerated]
-	private int _0024LKA;
+	private int _0024wlA;
 
 	[CompilerGenerated]
-	private DateTime _0024mKA;
+	private DateTime _0024WlA;
 
 	[CompilerGenerated]
-	private List<AccumulateSelectCardMilestoneInfo> _0024MKA;
+	private List<AccumulateSelectCardMilestoneInfo> _0024xlA;
 
 	[CompilerGenerated]
-	private int _0024nKA;
+	private int _0024XlA;
 
 	[CompilerGenerated]
-	private bool _0024NKA;
+	private bool _0024ylA;
 
-	private ConfigDataAccumulateSelectCardPhaseInfo _0024oKA;
+	private ConfigDataAccumulateSelectCardPhaseInfo _0024YlA;
 
 	public int PhaseId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LKA;
+			return _0024wlA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024LKA = value;
+			_0024wlA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class AccumulateSelectCardPhaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mKA;
+			return _0024WlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mKA = value;
+			_0024WlA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class AccumulateSelectCardPhaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MKA;
+			return _0024xlA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024MKA = value;
+			_0024xlA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class AccumulateSelectCardPhaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nKA;
+			return _0024XlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nKA = value;
+			_0024XlA = value;
 		}
 	}
 
@@ -85,12 +85,12 @@ public class AccumulateSelectCardPhaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NKA;
+			return _0024ylA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NKA = value;
+			_0024ylA = value;
 		}
 	}
 
@@ -98,15 +98,15 @@ public class AccumulateSelectCardPhaseInfo
 	{
 		get
 		{
-			if (_0024oKA == null)
+			if (_0024YlA == null)
 			{
-				_0024oKA = ConfigDataLoader.Instance.GetConfigDataAccumulateSelectCardPhaseInfo(PhaseId);
+				_0024YlA = ConfigDataLoader.Instance.GetConfigDataAccumulateSelectCardPhaseInfo(PhaseId);
 			}
-			return _0024oKA;
+			return _0024YlA;
 		}
 		private set
 		{
-			_0024oKA = value;
+			_0024YlA = value;
 		}
 	}
 

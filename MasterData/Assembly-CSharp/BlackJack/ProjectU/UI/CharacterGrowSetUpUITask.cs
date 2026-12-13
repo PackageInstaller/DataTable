@@ -155,7 +155,7 @@ public sealed class CharacterGrowSetUpUITask : UITask
 
 	private void OnIgnoreBtnCb(UIControllerBase _1)
 	{
-		int num = m_staticActor._0024QeC();
+		int num = m_staticActor._0024MIC();
 		bool flag = CharacterUtil.IsCharRedPointCloseByAllBtn(num);
 		CharacterUtil.ChangeCharacterRedPointAllBtnIgnoreId(num, flag);
 		CharacterUtil.UpdateShowRedPoint(m_staticActor);
@@ -168,6 +168,6 @@ public sealed class CharacterGrowSetUpUITask : UITask
 		{
 			m_staticActor = uIIntentCustom.GetClassParam<StaticActor>("StaticActor");
 		}
-		m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
+		m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
 	}
 }

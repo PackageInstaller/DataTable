@@ -61,11 +61,11 @@ public class BackFlowStoreExchangeWareItem : StoreItem<ExchangeStoreItem>
 	private void FillGoods(ExchangeStoreItem _1)
 	{
 		m_exchangeItem = _1;
-		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024fhb();
+		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024Hhb();
 		UIUtility.SetItemIcon(m_goodsItemIconImage, configDataExchangeStoreItemInfo.ItemId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataExchangeStoreItemInfo.ItemId);
 		UIUtility.SetRareImg(m_goodsItemQulity, configDataItemInfo.Rarity);
-		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey));
+		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey));
 		if (configDataExchangeStoreItemInfo.NeedItems.Count > 0)
 		{
 			m_itemPrice.SetTextSafely(configDataExchangeStoreItemInfo.NeedItems.get_Item(0).Count);
@@ -75,23 +75,23 @@ public class BackFlowStoreExchangeWareItem : StoreItem<ExchangeStoreItem>
 			m_itemPrice.SetTextSafely(string.Empty);
 		}
 		m_goodsNum.SetTextSafely(configDataExchangeStoreItemInfo.Count);
-		m_stateCtrl.SetToUIStateExtra(_1._0024jhb() ? "Seldout" : "Normal");
+		m_stateCtrl.SetToUIStateExtra(_1._0024Lhb() ? "Seldout" : "Normal");
 	}
 
 	private void FillLimit(ExchangeStoreItem _1)
 	{
-		m_limitGroup.SetActiveSafely(_1._0024hhb() > 0);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_BuyLimit);
+		m_limitGroup.SetActiveSafely(_1._0024Jhb() > 0);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
 		if (!string.IsNullOrEmpty(text))
 		{
-			m_limitTitleText.SetTextSafely(string.Format(text, _1._0024hhb()));
-			m_limitValueText.SetTextSafely($"({_1._0024Ghb()}/{_1._0024hhb()})");
+			m_limitTitleText.SetTextSafely(string.Format(text, _1._0024Jhb()));
+			m_limitValueText.SetTextSafely($"({_1._0024jhb()}/{_1._0024Jhb()})");
 		}
 	}
 
 	private void OnBuyBtnClick()
 	{
-		if (!m_exchangeItem._0024jhb() && ActionOnItemClick != null)
+		if (!m_exchangeItem._0024Lhb() && ActionOnItemClick != null)
 		{
 			ActionOnItemClick(m_data);
 		}

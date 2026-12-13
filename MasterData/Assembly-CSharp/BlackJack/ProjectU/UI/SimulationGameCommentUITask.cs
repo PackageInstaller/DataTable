@@ -70,7 +70,7 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 			return;
 		}
 		m_commentList.Clear();
-		IEnumerable<KeyValuePair<int, bool>> enumerable = GameStaticVar.gamePlayer._0024Owd(m_entryId);
+		IEnumerable<KeyValuePair<int, bool>> enumerable = GameStaticVar.gamePlayer._0024YAD(m_entryId);
 		if (enumerable == null)
 		{
 			return;
@@ -139,7 +139,7 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 
 	private void OnLikeClick(int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024gYD(m_entryId, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024eee(m_entryId, _1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

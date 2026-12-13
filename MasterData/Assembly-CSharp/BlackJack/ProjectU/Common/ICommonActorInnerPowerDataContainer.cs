@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorInnerPowerDataContainer
 {
-	Dictionary<InnerPowerBranch, int> _0024RnC();
+	Dictionary<InnerPowerBranch, int> _0024ORC();
 
-	Dictionary<PropertiesId, int> _0024snC();
+	Dictionary<PropertiesId, int> _0024pRC();
 
-	IEnumerable<int> _0024SnC(bool _1);
+	IEnumerable<int> _0024PRC(bool _1);
 
-	int _0024tnC();
+	int _0024qRC();
 }

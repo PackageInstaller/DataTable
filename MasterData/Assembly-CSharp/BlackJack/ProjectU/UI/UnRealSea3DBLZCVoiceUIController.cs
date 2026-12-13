@@ -71,7 +71,7 @@ public class UnRealSea3DBLZCVoiceUIController : UIControllerBase
 
 	private void UpdateSpine(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024ahD(_1)?._0024ReC() ?? 0;
+		int num = GameStaticVar.gamePlayer._0024qmD(_1)?._0024NIC() ?? 0;
 		num = UIUtility.GetCharacterShowInfo(_1, num)?.ID ?? 0;
 		m_heroWrap.SetActor(num, EFlatActorRootType.ActorSkin, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
@@ -79,7 +79,7 @@ public class UnRealSea3DBLZCVoiceUIController : UIControllerBase
 
 	private void OnVoiceItemClick(ConfigDataUnrealSeaAnniversaryVoiceInfo _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024iuD(_1.ID))
+		if (!GameStaticVar.gamePlayer._0024ZzD(_1.ID))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_LockedTip);
 			return;

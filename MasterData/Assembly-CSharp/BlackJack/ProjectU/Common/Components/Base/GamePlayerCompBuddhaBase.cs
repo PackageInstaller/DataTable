@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompBuddhaBase, IGamePlayerComp, IGamePlayerBuddhaBase, ICustomizedProviderForBattle
 {
-	private IBuddhaDataContainerBase _0024bGb;
+	private IBuddhaDataContainerBase _0024AIb;
 
 	protected IGamePlayerCompOperationalActivityBase m_compOperationalActivityBase;
 
@@ -26,9 +26,9 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 
 	protected IGamePlayerCompFuncOpenBase m_compFuncOpenBase;
 
-	private readonly List<ConfigDataOldRegionCopyInfo> _0024BGb = new List<ConfigDataOldRegionCopyInfo>();
+	private readonly List<ConfigDataOldRegionCopyInfo> _0024bIb = new List<ConfigDataOldRegionCopyInfo>();
 
-	private readonly List<ConfigDataOldRegionCopyInfo> _0024cGb = new List<ConfigDataOldRegionCopyInfo>();
+	private readonly List<ConfigDataOldRegionCopyInfo> _0024BIb = new List<ConfigDataOldRegionCopyInfo>();
 
 	protected const int BuddhaQuickChallengeDifficultyMax = 30;
 
@@ -43,118 +43,118 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		{
 			return false;
 		}
-		_0024bGb = _0024kPB()._0024pLd();
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compCharacterBase = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compOldRegionBase = _0024kPB()._0024ikD<IGamePlayerCompOldRegionBase>("OldRegion");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024AIb = _0024fQB()._0024sqd();
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compOldRegionBase = _0024fQB()._0024ypD<IGamePlayerCompOldRegionBase>("OldRegion");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_Buddha)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_Buddha)
 			{
-				RepeatedField<ActivityParam> operationalActivityParms = iLBOperationalActivityBase._0024ECe().OperationalActivityParms;
+				RepeatedField<ActivityParam> operationalActivityParms = iLBOperationalActivityBase._0024QIe().OperationalActivityParms;
 				if (operationalActivityParms.Count != 0)
 				{
 					int p = operationalActivityParms.get_Item(0).P1;
-					DateTime dateTime = m_compBasicBase._0024Jpd();
-					if (_0024lMB(p, dateTime))
+					DateTime dateTime = m_compBasicBase._0024NTd();
+					if (_0024kNB(p, dateTime))
 					{
-						_0024LMB(p, iLBOperationalActivityBase._0024FCe(), dateTime);
+						_0024KNB(p, iLBOperationalActivityBase._0024RIe(), dateTime);
 					}
-					_0024pMB(p);
+					_0024oNB(p);
 				}
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024ECe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
 			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_Buddha)
 			{
 				RepeatedField<ActivityParam> operationalActivityParms = configDataOperationalActivityInfo.OperationalActivityParms;
 				if (operationalActivityParms.Count != 0)
 				{
-					_0024PMB(operationalActivityParms.get_Item(0).P1);
+					_0024ONB(operationalActivityParms.get_Item(0).P1);
 				}
 			}
 		};
 		m_compBasicBase.EventOnDailyRefresh += () =>
 		{
-			_0024KMB();
+			_0024JNB();
 		};
-		_0024kMB();
+		_0024jNB();
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		_0024NMB();
-		m_compBattleBase._0024gFd(this);
+		_0024MNB();
+		m_compBattleBase._0024Ikd(this);
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
-		_0024nMB();
+		_0024mNB();
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
-		_0024oMB();
-		_0024OMB();
+		base._0024DUd(_1);
+		_0024nNB();
+		_0024NNB();
 	}
 
-	protected void _0024AMB()
+	protected void _0024ZnB()
 	{
-		_0024KMB();
+		_0024JNB();
 	}
 
-	protected void _0024bMB(ILBOperationalActivityBase _1)
+	protected void _0024aNB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() != OperationalActivityType.OperationalActivityType_Buddha)
+		if (_1._0024qIe() != OperationalActivityType.OperationalActivityType_Buddha)
 		{
 			return;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
 		if (operationalActivityParms.Count != 0)
 		{
 			int p = operationalActivityParms.get_Item(0).P1;
-			DateTime dateTime = m_compBasicBase._0024Jpd();
-			if (_0024lMB(p, dateTime))
+			DateTime dateTime = m_compBasicBase._0024NTd();
+			if (_0024kNB(p, dateTime))
 			{
-				_0024LMB(p, _1._0024FCe(), dateTime);
+				_0024KNB(p, _1._0024RIe(), dateTime);
 			}
-			_0024pMB(p);
+			_0024oNB(p);
 		}
 	}
 
-	protected void _0024BMB(ILBOperationalActivityBase _1)
+	protected void _0024ANB(ILBOperationalActivityBase _1)
 	{
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024ECe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024QIe();
 		if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_Buddha)
 		{
 			RepeatedField<ActivityParam> operationalActivityParms = configDataOperationalActivityInfo.OperationalActivityParms;
 			if (operationalActivityParms.Count != 0)
 			{
-				_0024PMB(operationalActivityParms.get_Item(0).P1);
+				_0024ONB(operationalActivityParms.get_Item(0).P1);
 			}
 		}
 	}
 
-	public bool _0024lFD(int _1, int _1, out int _1)
+	public bool _0024JKD(int _1, int _1, out int _1)
 	{
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
 		if (configDataBuddhaAffixInfo == null)
@@ -162,9 +162,9 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 			_1 = 3101;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024Jpd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024TFD(_1);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(dateTime))
+		DateTime dateTime = m_compBasicBase._0024NTd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024sKD(_1);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(dateTime))
 		{
 			_1 = 8001;
 			return false;
@@ -174,13 +174,13 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 			_1 = 8003;
 			return false;
 		}
-		List<int> list = _0024bGb._0024boe(_1);
+		List<int> list = _0024AIb._0024vue(_1);
 		if (list != null && list.Contains(_1))
 		{
 			_1 = 8004;
 			return false;
 		}
-		if (_0024bGb._0024Boe(_1) < configDataBuddhaAffixInfo.Price)
+		if (_0024AIb._0024Vue(_1) < configDataBuddhaAffixInfo.Price)
 		{
 			_1 = 8002;
 			return false;
@@ -189,16 +189,16 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return true;
 	}
 
-	public void _0024LFD(int _1, int _1)
+	public void _0024kKD(int _1, int _1)
 	{
-		int num = _0024bGb._0024Boe(_1);
+		int num = _0024AIb._0024Vue(_1);
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
 		int num2 = num - configDataBuddhaAffixInfo.Price;
-		_0024bGb._0024coe(_1, num2);
-		_0024bGb._0024Aoe(_1, _1);
+		_0024AIb._0024wue(_1, num2);
+		_0024AIb._0024Uue(_1, _1);
 	}
 
-	public bool _0024mFD(int _1, List<int> _1, List<int> _1, out int _1)
+	public bool _0024KKD(int _1, List<int> _1, List<int> _1, out int _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		if (configDataBuddhaAffixLevelInfo == null)
@@ -216,9 +216,9 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		{
 		case BuddhaType.BuddhaType_Activity:
 		{
-			DateTime dateTime = m_compBasicBase._0024Jpd();
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024TFD(configDataBuddhaAffixLevelInfo.BuddhaId);
-			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(dateTime))
+			DateTime dateTime = m_compBasicBase._0024NTd();
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024sKD(configDataBuddhaAffixLevelInfo.BuddhaId);
+			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(dateTime))
 			{
 				_1 = 8001;
 				return false;
@@ -236,14 +236,14 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 					break;
 				}
 			}
-			if (!m_compOldRegionBase._0024hce(num, out _1))
+			if (!m_compOldRegionBase._0024tie(num, out _1))
 			{
 				return false;
 			}
 			break;
 		}
 		}
-		if (!m_compBasicBase._0024bDD(configDataBuddhaAffixLevelInfo.Energy))
+		if (!m_compBasicBase._0024ZiD(configDataBuddhaAffixLevelInfo.Energy))
 		{
 			_1 = 2005;
 			return false;
@@ -251,7 +251,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		switch (ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group).Type)
 		{
 		case BuddhaLevelType.BuddhaLevelType_Daily:
-			if (_0024uFD(configDataBuddhaAffixLevelInfo.BuddhaId) != _1)
+			if (_0024SKD(configDataBuddhaAffixLevelInfo.BuddhaId) != _1)
 			{
 				_1 = 8007;
 				return false;
@@ -259,8 +259,8 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 			break;
 		case BuddhaLevelType.BuddhaLevelType_Challenge:
 		{
-			int num2 = m_compBasicBase._0024VdD();
-			int num3 = _0024QFD(configDataBuddhaAffixLevelInfo.Group);
+			int num2 = m_compBasicBase._0024uiD();
+			int num3 = _0024pKD(configDataBuddhaAffixLevelInfo.Group);
 			if (configDataBuddhaAffixLevelInfo.MinLevel > num2 && configDataBuddhaAffixLevelInfo.UnlockMaxScore > num3)
 			{
 				_1 = 8017;
@@ -269,23 +269,23 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 			break;
 		}
 		}
-		BuddhaLevelAffixSelector buddhaLevelAffixSelector = new BuddhaLevelAffixSelector(_1, _0024bGb._0024foe(configDataBuddhaAffixLevelInfo.BuddhaId));
+		BuddhaLevelAffixSelector buddhaLevelAffixSelector = new BuddhaLevelAffixSelector(_1, _0024AIb._0024zue(configDataBuddhaAffixLevelInfo.BuddhaId));
 		foreach (int item2 in _1)
 		{
-			if (!buddhaLevelAffixSelector._0024umB(item2, out _1))
+			if (!buddhaLevelAffixSelector._0024tnB(item2, out _1))
 			{
 				return false;
 			}
 		}
 		foreach (int item3 in _1)
 		{
-			if (!buddhaLevelAffixSelector._0024UmB(item3, out _1))
+			if (!buddhaLevelAffixSelector._0024TnB(item3, out _1))
 			{
 				return false;
 			}
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024IUD())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
 		{
 			_1 = 8946;
 			return false;
@@ -294,38 +294,38 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return true;
 	}
 
-	public void _0024MFD(int _1, List<int> _1, List<int> _1)
+	public void _0024lKD(int _1, List<int> _1, List<int> _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
-		m_compBattleBase._0024Hfd(configDataBuddhaAffixLevelInfo.BattleType, _1);
-		_0024bGb._0024zNe(_1, _1);
-		_0024bGb._0024aoe(_1, _1);
+		m_compBattleBase._0024JJd(configDataBuddhaAffixLevelInfo.BattleType, _1);
+		_0024AIb._0024tue(_1, _1);
+		_0024AIb._0024uue(_1, _1);
 	}
 
-	public void _0024nFD(int _1, bool _1, BattleResultStatInfo _1, int _1)
+	public void _0024LKD(int _1, bool _1, BattleResultStatInfo _1, int _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		if (_1)
 		{
-			m_compBasicBase._0024deD(-configDataBuddhaAffixLevelInfo.Energy, GameFunctionType.GameFunctionType_Buddha, _1: true, _1.ToString());
-			m_compBasicBase._0024CeD(configDataBuddhaAffixLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_Buddha, _1.ToString());
-			string text = m_compBasicBase._0024PeD();
+			m_compBasicBase._0024BjD(-configDataBuddhaAffixLevelInfo.Energy, GameFunctionType.GameFunctionType_Buddha, _1: true, _1.ToString());
+			m_compBasicBase._0024bjD(configDataBuddhaAffixLevelInfo.PlayerExp, GameFunctionType.GameFunctionType_Buddha, _1.ToString());
+			string text = m_compBasicBase._0024ojD();
 			List<int> value = null;
 			if (!_1.m_userId2FormationCharIds.TryGetValue(text, out value))
 			{
-				_0024MPB("Player:{0} LevelId:{1} OnBuddhaBattleFinish get formation character id list filed!", text, _1);
+				_0024HQB("Player:{0} LevelId:{1} OnBuddhaBattleFinish get formation character id list filed!", text, _1);
 			}
 			if (value != null && value.Count > 0)
 			{
 				foreach (int item in value)
 				{
-					m_compCharacterBase._0024chD(item, configDataBuddhaAffixLevelInfo.CharacterExp, GameFunctionType.GameFunctionType_Buddha);
+					m_compCharacterBase._0024smD(item, configDataBuddhaAffixLevelInfo.CharacterExp, GameFunctionType.GameFunctionType_Buddha);
 				}
 			}
 			List<int> list = new List<int>();
 			List<int> list2 = new List<int>();
-			List<int> list3 = _0024bGb._0024YNe(_1);
-			List<int> list4 = _0024bGb._0024ZNe(_1);
+			List<int> list3 = _0024AIb._0024Sue(_1);
+			List<int> list4 = _0024AIb._0024Tue(_1);
 			if (list3 != null)
 			{
 				list.AddRange(list3);
@@ -335,58 +335,58 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 				list2.AddRange(list4);
 			}
 			ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.BuddhaChallengeComplete, 7);
-			objectGameEvent._0024ZGb(0, _1);
-			objectGameEvent._0024ZGb(1, list);
-			objectGameEvent._0024ZGb(2, list2);
-			objectGameEvent._0024ZGb(3, _1.m_battleTurnCount);
-			objectGameEvent._0024ZGb(4, _1._0024JEb(m_compBasicBase._0024PeD()).Count);
-			objectGameEvent._0024ZGb(5, _1);
-			objectGameEvent._0024ZGb(6, configDataBuddhaAffixLevelInfo.BuddhaId);
-			m_compEventPipeBase._0024AnD(objectGameEvent);
-			_0024CMB(_1, _1);
+			objectGameEvent._0024chb(0, _1);
+			objectGameEvent._0024chb(1, list);
+			objectGameEvent._0024chb(2, list2);
+			objectGameEvent._0024chb(3, _1.m_battleTurnCount);
+			objectGameEvent._0024chb(4, _1._0024lEb(m_compBasicBase._0024ojD()).Count);
+			objectGameEvent._0024chb(5, _1);
+			objectGameEvent._0024chb(6, configDataBuddhaAffixLevelInfo.BuddhaId);
+			m_compEventPipeBase._0024QsD(objectGameEvent);
+			_0024BNB(_1, _1);
 		}
-		m_compBattleBase._0024nfd();
+		m_compBattleBase._0024pJd();
 	}
 
-	public void _0024NFD(int _1, int _1)
+	public void _0024mKD(int _1, int _1)
 	{
-		int num = _0024bGb._0024Boe(_1);
-		_0024bGb._0024coe(_1, num + _1);
+		int num = _0024AIb._0024Vue(_1);
+		_0024AIb._0024wue(_1, num + _1);
 	}
 
-	public void _0024oFD(int _1, int _1)
+	public void _0024MKD(int _1, int _1)
 	{
-		_0024bGb._0024coe(_1, _1);
+		_0024AIb._0024wue(_1, _1);
 	}
 
-	public void _0024OFD(int _1, int _1)
+	public void _0024nKD(int _1, int _1)
 	{
-		_0024bGb._0024WNe(_1, _1);
+		_0024AIb._0024Que(_1, _1);
 	}
 
-	public int _0024pFD(int _1)
+	public int _0024NKD(int _1)
 	{
-		return _0024bGb._0024Boe(_1);
+		return _0024AIb._0024Vue(_1);
 	}
 
-	public BuddhaUnitInfo _0024PFD(int _1)
+	public BuddhaUnitInfo _0024oKD(int _1)
 	{
-		return _0024bGb._0024foe(_1);
+		return _0024AIb._0024zue(_1);
 	}
 
-	public BuddhaLevelInfo _0024qFD(int _1)
+	public BuddhaLevelInfo _0024OKD(int _1)
 	{
-		return _0024bGb._0024Eoe(_1);
+		return _0024AIb._0024Yue(_1);
 	}
 
-	public int _0024QFD(int _1)
+	public int _0024pKD(int _1)
 	{
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(_1);
 		if (configDataBuddhaLevelGroupInfo == null)
 		{
 			return 0;
 		}
-		BuddhaUnitInfo buddhaUnitInfo = _0024bGb._0024foe(configDataBuddhaLevelGroupInfo.BuddhaId);
+		BuddhaUnitInfo buddhaUnitInfo = _0024AIb._0024zue(configDataBuddhaLevelGroupInfo.BuddhaId);
 		if (buddhaUnitInfo == null)
 		{
 			return 0;
@@ -395,17 +395,17 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		{
 			return 0;
 		}
-		return buddhaUnitInfo.LevelGroupId2Infos.get_Item(_1)._0024AFb();
+		return buddhaUnitInfo.LevelGroupId2Infos.get_Item(_1)._0024cFb();
 	}
 
-	public int _0024rFD(int _1)
+	public int _0024PKD(int _1)
 	{
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(_1);
 		if (configDataBuddhaLevelGroupInfo == null)
 		{
 			return 0;
 		}
-		BuddhaUnitInfo buddhaUnitInfo = _0024bGb._0024foe(configDataBuddhaLevelGroupInfo.BuddhaId);
+		BuddhaUnitInfo buddhaUnitInfo = _0024AIb._0024zue(configDataBuddhaLevelGroupInfo.BuddhaId);
 		if (buddhaUnitInfo == null)
 		{
 			return 0;
@@ -414,20 +414,20 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		{
 			return 0;
 		}
-		return buddhaUnitInfo.LevelGroupId2Infos.get_Item(_1)._0024bFb();
+		return buddhaUnitInfo.LevelGroupId2Infos.get_Item(_1)._0024CFb();
 	}
 
-	public int _0024RFD(int _1)
+	public int _0024qKD(int _1)
 	{
-		return _0024bGb._0024xNe(_1);
+		return _0024AIb._0024rue(_1);
 	}
 
-	public void _0024sFD(int _1, int _1)
+	public void _0024QKD(int _1, int _1)
 	{
-		_0024bGb._0024eoe(_1, _1);
+		_0024AIb._0024yue(_1, _1);
 	}
 
-	protected OldRegionCopyBattleType _0024cMB(int _1)
+	protected OldRegionCopyBattleType _0024bNB(int _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		if (configDataBuddhaAffixLevelInfo == null || configDataBuddhaAffixLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
@@ -437,41 +437,41 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return configDataBuddhaAffixLevelInfo.CopyBattleType;
 	}
 
-	public bool _0024SFD(int _1, out int _1)
+	public bool _0024rKD(int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_BuddhaQuickChallenge, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_BuddhaQuickChallenge, out _1))
 		{
 			return false;
 		}
-		OldRegionCopyBattleType oldRegionCopyBattleType = _0024cMB(_1);
+		OldRegionCopyBattleType oldRegionCopyBattleType = _0024bNB(_1);
 		if (oldRegionCopyBattleType == OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 		{
 			_1 = 8019;
 			return false;
 		}
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
-		if (!_0024MMB(configDataBuddhaAffixLevelInfo.BuddhaId))
+		if (!_0024LNB(configDataBuddhaAffixLevelInfo.BuddhaId))
 		{
 			_1 = 8022;
 			return false;
 		}
-		BuddhaHighestInfo buddhaHighestInfo = _0024bGb._0024Goe(oldRegionCopyBattleType);
+		BuddhaHighestInfo buddhaHighestInfo = _0024AIb._0024AUe(oldRegionCopyBattleType);
 		if (buddhaHighestInfo == null)
 		{
 			_1 = 8020;
 			return false;
 		}
 		bool flag = false;
-		int num = _0024QFD(configDataBuddhaAffixLevelInfo.Group);
+		int num = _0024pKD(configDataBuddhaAffixLevelInfo.Group);
 		if (num < buddhaHighestInfo.Difficulty && num < 30)
 		{
 			flag = true;
 		}
-		if (!_0024fMB(_1, buddhaHighestInfo.BattleAchievementIndexes))
+		if (!_0024eNB(_1, buddhaHighestInfo.BattleAchievementIndexes))
 		{
 			flag = true;
 		}
-		if (!_0024FMB(_1, buddhaHighestInfo.MissionIndexes))
+		if (!_0024ENB(_1, buddhaHighestInfo.MissionIndexes))
 		{
 			flag = true;
 		}
@@ -484,35 +484,35 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return true;
 	}
 
-	public BuddhaHighestInfo _0024tFD(OldRegionCopyBattleType _1)
+	public BuddhaHighestInfo _0024RKD(OldRegionCopyBattleType _1)
 	{
-		return _0024bGb._0024Goe(_1);
+		return _0024AIb._0024AUe(_1);
 	}
 
-	protected void _0024CMB(int _1, int _1)
+	protected void _0024BNB(int _1, int _1)
 	{
-		OldRegionCopyBattleType oldRegionCopyBattleType = _0024cMB(_1);
+		OldRegionCopyBattleType oldRegionCopyBattleType = _0024bNB(_1);
 		if (oldRegionCopyBattleType != OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 		{
-			BuddhaHighestInfo buddhaHighestInfo = _0024bGb._0024Goe(oldRegionCopyBattleType);
+			BuddhaHighestInfo buddhaHighestInfo = _0024AIb._0024AUe(oldRegionCopyBattleType);
 			if (buddhaHighestInfo == null || _1 > buddhaHighestInfo.Difficulty)
 			{
-				_0024bGb._0024hoe(oldRegionCopyBattleType, _1);
+				_0024AIb._0024bUe(oldRegionCopyBattleType, _1);
 			}
-			List<int> list = _0024dMB(_1);
+			List<int> list = _0024cNB(_1);
 			if (list.Count > 0)
 			{
-				_0024bGb._0024Hoe(oldRegionCopyBattleType, list);
+				_0024AIb._0024BUe(oldRegionCopyBattleType, list);
 			}
-			List<int> list2 = _0024DMB(_1);
+			List<int> list2 = _0024CNB(_1);
 			if (list2.Count > 0)
 			{
-				_0024bGb._0024ioe(oldRegionCopyBattleType, list2);
+				_0024AIb._0024cUe(oldRegionCopyBattleType, list2);
 			}
 		}
 	}
 
-	protected List<int> _0024dMB(int _1)
+	protected List<int> _0024cNB(int _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataBuddhaAffixLevelInfo.BattleSceneId);
@@ -524,7 +524,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		for (int i = 0; i < configDataBattleSceneInfo.BattleAchievementIds.Count; i++)
 		{
 			int num = configDataBattleSceneInfo.BattleAchievementIds.get_Item(i);
-			if (m_compBattleBase._0024ufd(num))
+			if (m_compBattleBase._0024wJd(num))
 			{
 				list.Add(i);
 			}
@@ -532,7 +532,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return list;
 	}
 
-	protected List<int> _0024DMB(int _1)
+	protected List<int> _0024CNB(int _1)
 	{
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(configDataBuddhaAffixLevelInfo.BuddhaId);
@@ -544,7 +544,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		for (int i = 0; i < configDataBuddhaCityInfo.BuddhaTaskList.Count; i++)
 		{
 			int num = configDataBuddhaCityInfo.BuddhaTaskList.get_Item(i);
-			if (m_compMissionBase._0024asD(num))
+			if (m_compMissionBase._0024RxD(num))
 			{
 				list.Add(i);
 			}
@@ -552,7 +552,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return list;
 	}
 
-	protected List<int> _0024eMB(int _1, IEnumerable<int> _1)
+	protected List<int> _0024dNB(int _1, IEnumerable<int> _1)
 	{
 		if (!_1.Any())
 		{
@@ -572,7 +572,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return list;
 	}
 
-	protected List<int> _0024EMB(int _1, IEnumerable<int> _1)
+	protected List<int> _0024DNB(int _1, IEnumerable<int> _1)
 	{
 		if (!_1.Any())
 		{
@@ -592,11 +592,11 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return list;
 	}
 
-	protected bool _0024fMB(int _1, IEnumerable<int> _1)
+	protected bool _0024eNB(int _1, IEnumerable<int> _1)
 	{
-		foreach (int item in _0024eMB(_1, _1))
+		foreach (int item in _0024dNB(_1, _1))
 		{
-			if (!m_compBattleBase._0024ufd(item))
+			if (!m_compBattleBase._0024wJd(item))
 			{
 				return false;
 			}
@@ -604,11 +604,11 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return true;
 	}
 
-	protected bool _0024FMB(int _1, IEnumerable<int> _1)
+	protected bool _0024ENB(int _1, IEnumerable<int> _1)
 	{
-		foreach (int item in _0024EMB(_1, _1))
+		foreach (int item in _0024DNB(_1, _1))
 		{
-			if (!m_compMissionBase._0024asD(item))
+			if (!m_compMissionBase._0024RxD(item))
 			{
 				return false;
 			}
@@ -616,21 +616,21 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return true;
 	}
 
-	public ILBOperationalActivityBase _0024TFD(int _1)
+	public ILBOperationalActivityBase _0024sKD(int _1)
 	{
-		return m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_Buddha, (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		return m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_Buddha, (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			RepeatedField<ActivityParam> operationalActivityParms = iLBOperationalActivityBase._0024ECe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = iLBOperationalActivityBase._0024QIe().OperationalActivityParms;
 			return operationalActivityParms != null && operationalActivityParms.Count > 0 && operationalActivityParms.get_Item(0).P1 == _1;
 		});
 	}
 
-	public int _0024uFD(int _1)
+	public int _0024SKD(int _1)
 	{
-		return _0024bGb._0024Doe(_1);
+		return _0024AIb._0024Xue(_1);
 	}
 
-	public int _0024UFD(int _1)
+	public int _0024tKD(int _1)
 	{
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1);
 		if (configDataBuddhaCityInfo == null)
@@ -644,34 +644,34 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return 0;
 	}
 
-	public int _0024vFD(int _1)
+	public int _0024TKD(int _1)
 	{
-		return _0024bGb._0024Eoe(_1)?.Score ?? 0;
+		return _0024AIb._0024Yue(_1)?.Score ?? 0;
 	}
 
-	protected int _0024gMB(int _1, List<int> _1, List<int> _1)
+	protected int _0024fNB(int _1, List<int> _1, List<int> _1)
 	{
 		int num = 0;
 		foreach (int item in _1)
 		{
-			num += BuddhaHelper._0024tmB(_1, item);
+			num += BuddhaHelper._0024snB(_1, item);
 		}
 		return num;
 	}
 
-	public List<int> _0024VFD(int _1)
+	public List<int> _0024uKD(int _1)
 	{
-		return _0024bGb._0024YNe(_1);
+		return _0024AIb._0024Sue(_1);
 	}
 
-	public List<int> _0024wFD(int _1)
+	public List<int> _0024UKD(int _1)
 	{
-		return _0024bGb._0024ZNe(_1);
+		return _0024AIb._0024Tue(_1);
 	}
 
-	private IEnumerable<int> _0024GMB(int _1)
+	private IEnumerable<int> _0024FNB(int _1)
 	{
-		BuddhaLevelInfo buddhaLevelInfo = _0024bGb._0024Eoe(_1);
+		BuddhaLevelInfo buddhaLevelInfo = _0024AIb._0024Yue(_1);
 		if (buddhaLevelInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
@@ -679,7 +679,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		List<int> list = new List<int>();
 		foreach (int curSelectedOurAffixId in buddhaLevelInfo.CurSelectedOurAffixIds)
 		{
-			if (_0024iMB(curSelectedOurAffixId))
+			if (_0024hNB(curSelectedOurAffixId))
 			{
 				ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(curSelectedOurAffixId);
 				if (configDataBuddhaAffixInfo.Type == BuddhaAffixType.BuddhaAffixType_Buff)
@@ -690,7 +690,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		}
 		foreach (int curSelectedEnemyAffixId in buddhaLevelInfo.CurSelectedEnemyAffixIds)
 		{
-			if (_0024iMB(curSelectedEnemyAffixId))
+			if (_0024hNB(curSelectedEnemyAffixId))
 			{
 				ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo2 = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(curSelectedEnemyAffixId);
 				if (configDataBuddhaAffixInfo2.Type == BuddhaAffixType.BuddhaAffixType_Buff)
@@ -702,9 +702,9 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return list;
 	}
 
-	private IEnumerable<int> _0024hMB(int _1)
+	private IEnumerable<int> _0024gNB(int _1)
 	{
-		BuddhaLevelInfo buddhaLevelInfo = _0024bGb._0024Eoe(_1);
+		BuddhaLevelInfo buddhaLevelInfo = _0024AIb._0024Yue(_1);
 		if (buddhaLevelInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
@@ -712,7 +712,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		List<int> list = new List<int>();
 		foreach (int curSelectedOurAffixId in buddhaLevelInfo.CurSelectedOurAffixIds)
 		{
-			if (_0024IMB(curSelectedOurAffixId))
+			if (_0024HNB(curSelectedOurAffixId))
 			{
 				ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(curSelectedOurAffixId);
 				if (configDataBuddhaAffixInfo.Type == BuddhaAffixType.BuddhaAffixType_Buff)
@@ -723,7 +723,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		}
 		foreach (int curSelectedEnemyAffixId in buddhaLevelInfo.CurSelectedEnemyAffixIds)
 		{
-			if (_0024IMB(curSelectedEnemyAffixId))
+			if (_0024HNB(curSelectedEnemyAffixId))
 			{
 				ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo2 = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(curSelectedEnemyAffixId);
 				if (configDataBuddhaAffixInfo2.Type == BuddhaAffixType.BuddhaAffixType_Buff)
@@ -732,7 +732,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 				}
 			}
 		}
-		int num = _0024gMB(_1, buddhaLevelInfo.CurSelectedOurAffixIds, buddhaLevelInfo.CurSelectedEnemyAffixIds) - 1;
+		int num = _0024fNB(_1, buddhaLevelInfo.CurSelectedOurAffixIds, buddhaLevelInfo.CurSelectedEnemyAffixIds) - 1;
 		RepeatedField<int> difficultyScoreBattleAssistIds = buddhaLevelInfo.Config.DifficultyScoreBattleAssistIds;
 		if (difficultyScoreBattleAssistIds.Count > 0 && difficultyScoreBattleAssistIds.Count > num && num >= 0)
 		{
@@ -741,9 +741,9 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return list;
 	}
 
-	private IEnumerable<int> _0024HMB(int _1)
+	private IEnumerable<int> _0024GNB(int _1)
 	{
-		BuddhaLevelInfo buddhaLevelInfo = _0024bGb._0024Eoe(_1);
+		BuddhaLevelInfo buddhaLevelInfo = _0024AIb._0024Yue(_1);
 		if (buddhaLevelInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
@@ -768,7 +768,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return list;
 	}
 
-	protected bool _0024iMB(int _1)
+	protected bool _0024hNB(int _1)
 	{
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
 		if (configDataBuddhaAffixInfo == null)
@@ -782,7 +782,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return true;
 	}
 
-	protected bool _0024IMB(int _1)
+	protected bool _0024HNB(int _1)
 	{
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
 		if (configDataBuddhaAffixInfo == null)
@@ -796,9 +796,9 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return true;
 	}
 
-	protected ConfigDataBuddhaLevelGroupInfo _0024jMB(ConfigDataBuddhaCityInfo _1, DateTime _1, DateTime _1)
+	protected ConfigDataBuddhaLevelGroupInfo _0024iNB(ConfigDataBuddhaCityInfo _1, DateTime _1, DateTime _1)
 	{
-		DateTime dateTime = UnnaturalTimeCalculator._0024RMb(_1);
+		DateTime dateTime = UnnaturalTimeCalculator._0024vMb(_1);
 		foreach (ConfigDataBuddhaLevelGroupInfo dailyGroup in _1.DailyGroups)
 		{
 			DateTime dateTime2 = dateTime.AddDays(dailyGroup.DelayDaysFromStart - 1);
@@ -811,29 +811,29 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return null;
 	}
 
-	protected void _0024JMB(int _1, int _1)
+	protected void _0024INB(int _1, int _1)
 	{
-		int num = _0024bGb._0024yNe(_1);
-		_0024lPB("UpdateLevelHighestScoreIfGreater user:{0} level:{1} oldScore:{2} newScore:{3}", m_compBasicBase._0024PeD(), _1, num, _1);
+		int num = _0024AIb._0024sue(_1);
+		_0024gQB("UpdateLevelHighestScoreIfGreater user:{0} level:{1} oldScore:{2} newScore:{3}", m_compBasicBase._0024ojD(), _1, num, _1);
 		if (num < _1)
 		{
-			_0024bGb._0024XNe(_1, _1);
+			_0024AIb._0024Rue(_1, _1);
 			ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 			if (configDataBuddhaAffixLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge)
 			{
-				m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.BuddhaChallengeLevelGroupHighestScoreUp, configDataBuddhaAffixLevelInfo.Group, _0024rFD(configDataBuddhaAffixLevelInfo.Group)));
+				m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.BuddhaChallengeLevelGroupHighestScoreUp, configDataBuddhaAffixLevelInfo.Group, _0024PKD(configDataBuddhaAffixLevelInfo.Group)));
 			}
 		}
 	}
 
-	protected void _0024kMB()
+	protected void _0024jNB()
 	{
-		if (_0024bGb._0024Ioe())
+		if (_0024AIb._0024CUe())
 		{
 			return;
 		}
-		_0024bGb._0024goe();
-		foreach (KeyValuePair<int, BuddhaUnitInfo> item in _0024bGb._0024Foe())
+		_0024AIb._0024aUe();
+		foreach (KeyValuePair<int, BuddhaUnitInfo> item in _0024AIb._0024Zue())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(item.Key) == null)
 			{
@@ -843,68 +843,68 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 			{
 				foreach (KeyValuePair<int, BuddhaLevelInfo> levelId2Info in levelGroupId2Info.Value.LevelId2Infos)
 				{
-					_0024bGb._0024XNe(levelId2Info.Key, levelId2Info.Value.HighestDifficulty);
-					if (_0024cMB(levelId2Info.Key) != OldRegionCopyBattleType.OldRegionCopyBattleType_None)
+					_0024AIb._0024Rue(levelId2Info.Key, levelId2Info.Value.HighestDifficulty);
+					if (_0024bNB(levelId2Info.Key) != OldRegionCopyBattleType.OldRegionCopyBattleType_None)
 					{
-						_0024CMB(levelId2Info.Key, levelId2Info.Value.HighestDifficulty);
+						_0024BNB(levelId2Info.Key, levelId2Info.Value.HighestDifficulty);
 					}
 				}
 			}
 		}
-		_0024bGb._0024joe(_1: true);
+		_0024AIb._0024dUe(_1: true);
 	}
 
-	private void _0024KMB()
+	private void _0024JNB()
 	{
-		IEnumerable<ILBOperationalActivityBase> enumerable = m_compOperationalActivityBase._0024cTD(OperationalActivityType.OperationalActivityType_Buddha);
-		DateTime dateTime = m_compBasicBase._0024Jpd();
+		IEnumerable<ILBOperationalActivityBase> enumerable = m_compOperationalActivityBase._0024TYD(OperationalActivityType.OperationalActivityType_Buddha);
+		DateTime dateTime = m_compBasicBase._0024NTd();
 		foreach (ILBOperationalActivityBase item in enumerable)
 		{
-			if (!item._0024hCe(dateTime))
+			if (!item._0024tIe(dateTime))
 			{
 				continue;
 			}
-			RepeatedField<ActivityParam> operationalActivityParms = item._0024ECe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = item._0024QIe().OperationalActivityParms;
 			if (operationalActivityParms.Count != 0)
 			{
 				int p = operationalActivityParms.get_Item(0).P1;
-				if (_0024lMB(p, dateTime))
+				if (_0024kNB(p, dateTime))
 				{
-					_0024LMB(p, item._0024FCe(), dateTime);
+					_0024KNB(p, item._0024RIe(), dateTime);
 				}
 			}
 		}
 	}
 
-	private bool _0024lMB(int _1, DateTime _1)
+	private bool _0024kNB(int _1, DateTime _1)
 	{
-		DateTime dateTime = _0024bGb._0024Coe(_1);
+		DateTime dateTime = _0024AIb._0024Wue(_1);
 		return _1 >= dateTime;
 	}
 
-	private void _0024LMB(int _1, DateTime _1, DateTime _1)
+	private void _0024KNB(int _1, DateTime _1, DateTime _1)
 	{
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1);
 		if (configDataBuddhaCityInfo != null)
 		{
-			ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = _0024jMB(configDataBuddhaCityInfo, _1, _1);
-			int num = _0024mMB(configDataBuddhaLevelGroupInfo);
+			ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = _0024iNB(configDataBuddhaCityInfo, _1, _1);
+			int num = _0024lNB(configDataBuddhaLevelGroupInfo);
 			if (num > 0)
 			{
-				DateTime dateTime = UnnaturalTimeCalculator._0024RMb(_1).AddDays(1.0);
-				_0024bGb._0024doe(_1, dateTime);
-				_0024bGb._0024eoe(_1, num);
+				DateTime dateTime = UnnaturalTimeCalculator._0024vMb(_1).AddDays(1.0);
+				_0024AIb._0024xue(_1, dateTime);
+				_0024AIb._0024yue(_1, num);
 			}
 		}
 	}
 
-	private int _0024mMB(ConfigDataBuddhaLevelGroupInfo _1)
+	private int _0024lNB(ConfigDataBuddhaLevelGroupInfo _1)
 	{
 		if (_1 == null)
 		{
 			return -1;
 		}
-		int num = m_compBasicBase._0024VdD();
+		int num = m_compBasicBase._0024uiD();
 		foreach (ConfigDataBuddhaAffixLevelInfo value in _1.LevelId2Infos.Values)
 		{
 			if (value.MinLevel <= num && num <= value.MaxLevel)
@@ -915,7 +915,7 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return -1;
 	}
 
-	private bool _0024MMB(int _1)
+	private bool _0024LNB(int _1)
 	{
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1);
 		if (configDataBuddhaCityInfo == null)
@@ -926,16 +926,16 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		{
 		case BuddhaType.BuddhaType_Activity:
 		{
-			DateTime dateTime = m_compBasicBase._0024Jpd();
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024TFD(_1);
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024hCe(dateTime))
+			DateTime dateTime = m_compBasicBase._0024NTd();
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024sKD(_1);
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(dateTime))
 			{
 				return true;
 			}
 			break;
 		}
 		case BuddhaType.BuddhaType_Normal:
-			foreach (ConfigDataOldRegionCopyInfo item in _0024BGb)
+			foreach (ConfigDataOldRegionCopyInfo item in _0024bIb)
 			{
 				if (item.TypeParam == _1)
 				{
@@ -947,9 +947,9 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		return false;
 	}
 
-	private void _0024nMB()
+	private void _0024mNB()
 	{
-		DateTime dateTime = m_compBasicBase._0024Jpd();
+		DateTime dateTime = m_compBasicBase._0024NTd();
 		foreach (KeyValuePair<int, ConfigDataOldRegionCopyInfo> item in ConfigDataLoader.Instance.GetAllConfigDataOldRegionCopyInfo())
 		{
 			ConfigDataOldRegionCopyInfo value = item.Value;
@@ -958,72 +958,72 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 				int ;
 				if (!value.IsOpen || value.EndTime <= dateTime)
 				{
-					_0024PMB(value.TypeParam);
+					_0024ONB(value.TypeParam);
 				}
-				else if (m_compOldRegionBase._0024hce(value.ID, out ))
+				else if (m_compOldRegionBase._0024tie(value.ID, out ))
 				{
-					_0024BGb.Add(value);
-					_0024pMB(value.TypeParam);
+					_0024bIb.Add(value);
+					_0024oNB(value.TypeParam);
 				}
 				else
 				{
-					_0024cGb.Add(value);
+					_0024BIb.Add(value);
 				}
 			}
 		}
 	}
 
-	private void _0024NMB()
+	private void _0024MNB()
 	{
-		m_compBasicBase._0024Jpd();
+		m_compBasicBase._0024NTd();
 		foreach (KeyValuePair<int, ConfigDataBuddhaCityInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBuddhaCityInfo())
 		{
 			ConfigDataBuddhaCityInfo value = item.Value;
-			if (value.Type == BuddhaType.BuddhaType_Activity && _0024TFD(value.ID) == null)
+			if (value.Type == BuddhaType.BuddhaType_Activity && _0024sKD(value.ID) == null)
 			{
-				_0024PMB(value.ID);
+				_0024ONB(value.ID);
 			}
 		}
 	}
 
-	private void _0024oMB()
+	private void _0024nNB()
 	{
-		DateTime dateTime = m_compBasicBase._0024Jpd();
+		DateTime dateTime = m_compBasicBase._0024NTd();
 		List<ConfigDataOldRegionCopyInfo> list = new List<ConfigDataOldRegionCopyInfo>();
-		foreach (ConfigDataOldRegionCopyInfo item in _0024BGb)
+		foreach (ConfigDataOldRegionCopyInfo item in _0024bIb)
 		{
 			if (item.EndTime <= dateTime)
 			{
-				_0024PMB(item.TypeParam);
+				_0024ONB(item.TypeParam);
 				list.Add(item);
 			}
 		}
 		foreach (ConfigDataOldRegionCopyInfo item2 in list)
 		{
-			_0024BGb.Remove(item2);
+			_0024bIb.Remove(item2);
 		}
 	}
 
-	private void _0024OMB()
+	private void _0024NNB()
 	{
-		m_compBasicBase._0024Jpd();
+		m_compBasicBase._0024NTd();
 		List<ConfigDataOldRegionCopyInfo> list = new List<ConfigDataOldRegionCopyInfo>();
-		foreach (ConfigDataOldRegionCopyInfo item in _0024cGb)
+		foreach (ConfigDataOldRegionCopyInfo item in _0024BIb)
 		{
-			if (m_compOldRegionBase._0024hce(item.ID, out var _))
+			if (m_compOldRegionBase._0024tie(item.ID, out var _))
 			{
-				_0024BGb.Add(item);
+				_0024bIb.Add(item);
 				list.Add(item);
-				_0024pMB(item.TypeParam);
+				_0024oNB(item.TypeParam);
 			}
 		}
 		foreach (ConfigDataOldRegionCopyInfo item2 in list)
 		{
-			_0024cGb.Remove(item2);
+			_0024BIb.Remove(item2);
 		}
 	}
 
-	private void _0024pMB(int _1)
+	private void _0024oNB(int _1)
 	{
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1);
 		if (configDataBuddhaCityInfo == null)
@@ -1032,11 +1032,11 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		}
 		foreach (int buddhaTask in configDataBuddhaCityInfo.BuddhaTaskList)
 		{
-			m_compMissionBase._0024cSD(buddhaTask, out var _, out var _);
+			m_compMissionBase._0024TXD(buddhaTask, out var _, out var _);
 		}
 	}
 
-	private void _0024PMB(int _1)
+	private void _0024ONB(int _1)
 	{
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1);
 		if (configDataBuddhaCityInfo == null)
@@ -1045,11 +1045,11 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		}
 		foreach (int buddhaTask in configDataBuddhaCityInfo.BuddhaTaskList)
 		{
-			m_compMissionBase._0024ibe(buddhaTask);
+			m_compMissionBase._0024uhe(buddhaTask);
 		}
 	}
 
-	private IEnumerable<BattleType> _0024WFD()
+	private IEnumerable<BattleType> _0024vKD()
 	{
 		return new List<BattleType>
 		{
@@ -1058,123 +1058,123 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		};
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024nFd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WFD
-		return this._0024WFD();
+		//ILSpy generated this explicit interface implementation from .override directive in $vKD
+		return this._0024vKD();
 	}
 
-	private bool _0024xFD(BattleType _1, out int _1)
+	private bool _0024VKD(BattleType _1, out int _1)
 	{
 		_1 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $xFD
-		return this._0024xFD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $VKD
+		return this._0024VKD(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024XFD(BattleType _1)
+	private IEnumerable<int> _0024wKD(BattleType _1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XFD
-		return this._0024XFD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wKD
+		return this._0024wKD(_1);
 	}
 
-	private BattleBase _0024yFD(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024WKD(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yFD
-		return this._0024yFD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $WKD
+		return this._0024WKD(_1, _1);
 	}
 
-	private void _0024YFD(BattleType _1)
+	private void _0024xKD(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $YFD
-		this._0024YFD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xKD
+		this._0024xKD(_1);
 	}
 
-	private void _0024zFD(BattleType _1, out int _1)
+	private void _0024XKD(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $zFD
-		this._0024zFD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $XKD
+		this._0024XKD(_1, out _1);
 	}
 
-	private BattleCamp _0024ZFD(BattleType _1)
+	private BattleCamp _0024yKD(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ZFD
-		return this._0024ZFD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yKD
+		return this._0024yKD(_1);
 	}
 
-	private bool _0024agD(BattleType _1)
+	private bool _0024YKD(BattleType _1)
 	{
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $agD
-		return this._0024agD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $YKD
+		return this._0024YKD(_1);
 	}
 
-	private bool _0024AgD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024zKD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $AgD
-		return this._0024AgD(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zKD
+		return this._0024zKD(_1, _1, out _1);
 	}
 
-	public bool _0024uEd(BattleType _1)
+	public bool _0024wjd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024bgD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024ZKD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $bgD
-		this._0024bgD(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ZKD
+		this._0024ZKD(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024BgD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024alD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		int[] array = m_compBattleBase._0024hfd();
+		int[] array = m_compBattleBase._0024jJd();
 		if (array.Length != 0)
 		{
 			int num = array[0];
@@ -1186,50 +1186,50 @@ public abstract class GamePlayerCompBuddhaBase(IGamePlayerCompOwner _1) : GamePl
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $BgD
-		this._0024BgD(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $alD
+		this._0024alD(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024cgD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024AlD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $cgD
-		this._0024cgD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $AlD
+		this._0024AlD(_1, _1, ref _1, ref _1);
 	}
 
-	private void _0024CgD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024blD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		int num = m_compBattleBase._0024Gfd(0);
-		_1.AddRange(_0024GMB(num));
-		_1.AddRange(_0024hMB(num));
+		int num = m_compBattleBase._0024IJd(0);
+		_1.AddRange(_0024FNB(num));
+		_1.AddRange(_0024gNB(num));
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $CgD
-		this._0024CgD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $blD
+		this._0024blD(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024dgD(BattleType _1)
+	private IEnumerable<int> _0024BlD(BattleType _1)
 	{
-		int[] array = m_compBattleBase._0024hfd();
+		int[] array = m_compBattleBase._0024jJd();
 		if (array == null || array.Length == 0)
 		{
-			_0024MPB("BattleType:{0} Params Error!", _1);
+			_0024HQB("BattleType:{0} Params Error!", _1);
 			return EnumerableEmptyRefs.EmptyInts;
 		}
 		int num = array[0];
-		return _0024HMB(num);
+		return _0024GNB(num);
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $dgD
-		return this._0024dgD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $BlD
+		return this._0024BlD(_1);
 	}
 }

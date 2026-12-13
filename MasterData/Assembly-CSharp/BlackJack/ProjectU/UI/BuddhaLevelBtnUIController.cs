@@ -32,7 +32,7 @@ public class BuddhaLevelBtnUIController : MonoBehaviour
 		m_levelInfo = _1;
 		if (null != m_levelTxt)
 		{
-			m_levelTxt.text = ((_1 != null) ? string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip), _1.Level) : "0");
+			m_levelTxt.text = ((_1 != null) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1.Level) : "0");
 		}
 		m_levelBgTxt = _1;
 		if (null != m_levelBgTxt && null != m_levelTxt)

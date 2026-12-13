@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class BossChallengeExLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024QaA;
+	private int _0024TaA;
 
 	[CompilerGenerated]
-	private int _0024raA;
+	private int _0024uaA;
 
 	[CompilerGenerated]
-	private BossChallengeExLevelSate _0024RaA;
+	private BossChallengeExLevelSate _0024UaA;
 
 	public List<CharSimpleInfo> UsedCharSimpleInfos = new List<CharSimpleInfo>();
 
@@ -22,12 +22,12 @@ public class BossChallengeExLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QaA;
+			return _0024TaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QaA = value;
+			_0024TaA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class BossChallengeExLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024raA;
+			return _0024uaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024raA = value;
+			_0024uaA = value;
 		}
 	}
 
@@ -50,18 +50,18 @@ public class BossChallengeExLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RaA;
+			return _0024UaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RaA = value;
+			_0024UaA = value;
 		}
 	}
 
 	public ConfigDataBossChallengeExLevelInfo ConfExLevelInfo => ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(Id);
 
-	public void _0024jfb()
+	public void _0024Kfb()
 	{
 		RoundNum = 0;
 		State = BossChallengeExLevelSate.Reset;

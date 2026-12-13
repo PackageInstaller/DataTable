@@ -117,12 +117,12 @@ public class BattleReportWallUIController : UIControllerBase
 		}
 		m_tabStateController.SetToUIStateExtra(text);
 		DateTime currServerTime = PlayerContext.GetCurrServerTime();
-		int num = PeakArenaHelper._0024yjb(currServerTime);
-		num = ((num > 0) ? num : PeakArenaHelper._0024zjb(currServerTime));
+		int num = PeakArenaHelper._0024BJb(currServerTime);
+		num = ((num > 0) ? num : PeakArenaHelper._0024CJb(currServerTime));
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num);
 		int num2 = ((configDataPeakArenaSeasonInfo != null && configDataPeakArenaSeasonInfo.PlayOffSeasonNum > 0) ? configDataPeakArenaSeasonInfo.PlayOffSeasonNum : num);
 		m_seasonText.text = num2.ToString();
-		m_weeklyReportUpdateTimeText.text = _1.ToString(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
+		m_weeklyReportUpdateTimeText.text = _1.ToString(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), "MM", "dd"));
 		m_reportList = _1;
 		m_scrollRect.totalCount = m_reportList.Count;
 		m_scrollRect.RefillCells();

@@ -9,19 +9,19 @@ public class ActorCompStarCrystalPropertiesProvider : ActorCompPropertiesProvide
 	public ActorCompStarCrystalPropertiesProvider(ICommonActorCompOwner _1, Dictionary<int, int> _1)
 		: base(_1)
 	{
-		int num = _1._0024Qcd()._0024QeC();
+		int num = _1._0024SGd()._0024MIC();
 		_0024CK = new CharacterStarCrystalPropertiesProvider(num, _1);
-		_0024PV(_0024CK);
+		_0024pV(_0024CK);
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		_0024CK._0024Abb();
+		_0024CK._0024cbb();
 		return true;
 	}
 
-	public void _0024ZV()
+	public void _0024zV()
 	{
-		_0024CK._0024bbb();
+		_0024CK._0024Cbb();
 	}
 }

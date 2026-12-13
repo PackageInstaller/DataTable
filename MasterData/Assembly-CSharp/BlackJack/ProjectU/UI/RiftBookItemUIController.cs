@@ -57,7 +57,7 @@ public class RiftBookItemUIController : UIControllerBase
 			return false;
 		}
 		int  = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024yrD(configDataRiftBookInfo.Chapters.get_Item(0), out );
+		bool flag = projectUPlayerContext.GamePlayer._0024PWD(configDataRiftBookInfo.Chapters.get_Item(0), out );
 		if (!flag)
 		{
 			UnLockHintUITask.StartByRiftChapter(configDataRiftBookInfo.Chapters.get_Item(0));

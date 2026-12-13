@@ -9,7 +9,7 @@ public class GuideConditionXiYouRogueGameLevel : GuideCondition
 	protected override bool OnCheck()
 	{
 		int param = GetParam<int>(0);
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo != null && xiyouGameInfo.Level == param)
 		{
 			return true;

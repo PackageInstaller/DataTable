@@ -109,7 +109,7 @@ public class ChangeCampUIController : UIControllerBase
 			{
 				changeCampUIItemController.EventOnClick += OnItemClick;
 			}
-			bool flag = gamePlayer._0024ZgD(item.ID, out var _);
+			bool flag = gamePlayer._0024ylD(item.ID, out var _);
 			changeCampUIItemController.ShowView(item, flag);
 			if (m_itemCtrl == null && item.ID == curCampId)
 			{

@@ -59,7 +59,7 @@ public abstract class FaBaoSlotBaseUIController : UIControllerBase
 		m_slotId = _1;
 		m_faBaoActor = _1;
 		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024ZjC(_1, out m_soulType);
+		m_slotInfo = _1._0024wNC(_1, out m_soulType);
 		ShowInternal();
 	}
 
@@ -97,9 +97,9 @@ public abstract class FaBaoSlotBaseUIController : UIControllerBase
 	{
 		if (m_redCmp != null)
 		{
-			m_redCmp._0024dpb(0, m_faBaoActor._0024AKd().ID.ToString(), _1: false);
-			m_redCmp._0024dpb(1, m_slotId.ToString());
-			m_redCmp._0024cpb();
+			m_redCmp._0024Gpb(0, m_faBaoActor._0024Dpd().ID.ToString(), _1: false);
+			m_redCmp._0024Gpb(1, m_slotId.ToString());
+			m_redCmp._0024Fpb();
 		}
 	}
 }

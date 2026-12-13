@@ -81,7 +81,7 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 		}
 	}
 
-	public string Desc1 => ConfigDataUtils._0024kGb(Desc1StrKey);
+	public string Desc1 => ConfigDataUtils._0024MGb(Desc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc2StrKey
@@ -96,7 +96,7 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 		}
 	}
 
-	public string Desc2 => ConfigDataUtils._0024kGb(Desc2StrKey);
+	public string Desc2 => ConfigDataUtils._0024MGb(Desc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc3StrKey
@@ -111,7 +111,7 @@ public sealed class ConfigDataBattleCharacterPopupInfo : IMessage<ConfigDataBatt
 		}
 	}
 
-	public string Desc3 => ConfigDataUtils._0024kGb(Desc3StrKey);
+	public string Desc3 => ConfigDataUtils._0024MGb(Desc3StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleCharacterPopupInfo()

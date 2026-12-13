@@ -9,16 +9,16 @@ public class ActorBufMovementLimit : ActorBufBase, IActorBufMovementLimit
 	{
 	}
 
-	public bool _0024cHC(BattleGrid _1)
+	public bool _0024YLC(BattleGrid _1)
 	{
-		if (!_0024CgC())
+		if (!_0024zkC())
 		{
 			return true;
 		}
 		if (_0024hP() == 1)
 		{
-			Grid2D grid2D = m_owner._0024xbC()._0024dH();
-			Grid2D grid2D2 = _1._0024dH();
+			Grid2D grid2D = m_owner._0024tFC()._0024DH();
+			Grid2D grid2D2 = _1._0024DH();
 			if (grid2D.m_x != grid2D2.m_x)
 			{
 				return grid2D.m_y == grid2D2.m_y;

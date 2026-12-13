@@ -88,7 +88,7 @@ public class FlopGameBagUITask(string _1) : UITask(typeof(FlopGameBagUITask).Nam
 	protected override void UpdateDataCache()
 	{
 		m_items.Clear();
-		List<BagItem> list = GameStaticVar.gamePlayer._0024LcD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem bagItem) =>
+		List<BagItem> list = GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem bagItem) =>
 		{
 			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(bagItem.m_itemId);
 			return configDataTearlessGateItemInfo != null && configDataTearlessGateItemInfo.ItemType != TearlessGateItemType.TearlessGateItemType_Active && configDataTearlessGateItemInfo.ItemType != TearlessGateItemType.TearlessGateItemType_MissionActive && configDataTearlessGateItemInfo.ItemType != TearlessGateItemType.TearlessGateItemType_FaBaoActive;

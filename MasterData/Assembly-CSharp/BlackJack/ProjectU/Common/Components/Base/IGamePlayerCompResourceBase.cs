@@ -7,11 +7,11 @@ public interface IGamePlayerCompResourceBase : IGamePlayerComp, IGamePlayerResou
 {
 	event Action<int, bool> MonthCardValidEvent;
 
-	void _0024Zee(int _1, DateTime _1);
+	void _0024LKe(int _1, DateTime _1);
 
-	void _0024aEe(int _1);
+	void _0024mKe(int _1);
 
-	int _0024AEe(MonthCardEffectType _1, int _1);
+	int _0024MKe(MonthCardEffectType _1, int _1);
 
-	int _0024bEe(int _1);
+	int _0024nKe(int _1);
 }

@@ -69,7 +69,7 @@ public static class TravelUIUtility
 		string text = string.Empty;
 		if (_1 == HomeTravelCharacterTagType.HomeTravelCharacterTagType_None)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc12);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc12);
 		}
 		else
 		{
@@ -84,7 +84,7 @@ public static class TravelUIUtility
 
 	public static void SetSpecialtyHourRateText(Text _1, int _1)
 	{
-		string text = _1 + "/" + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
+		string text = _1 + "/" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
 		_1.SetTextSafely(text);
 		_1.SetActiveSafely(_1: true);
 	}
@@ -145,7 +145,7 @@ public static class TravelUIUtility
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item2);
 			if (configDataItemInfo != null)
 			{
-				string item = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+				string item = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 				if (!list.Contains(item))
 				{
 					list.Add(item);
@@ -157,7 +157,7 @@ public static class TravelUIUtility
 			return;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc14);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc14);
 		for (int i = 0; i < list.Count; i++)
 		{
 			stringBuilder.AppendFormat(format, list.get_Item(i));
@@ -181,12 +181,12 @@ public static class TravelUIUtility
 			return false;
 		}
 		int _2;
-		return GameStaticVar.gamePlayer._0024kkD(_1.Conditions, out _2);
+		return GameStaticVar.gamePlayer._0024aPD(_1.Conditions, out _2);
 	}
 
 	public static ConfigDataHomeTravelCityDailyEventInfo GetTodayCityDailyEventVO(int _1)
 	{
-		DayOfWeek dayOfWeek = GameStaticVar.gamePlayer._0024EDD();
+		DayOfWeek dayOfWeek = GameStaticVar.gamePlayer._0024dID();
 		foreach (KeyValuePair<int, ConfigDataHomeTravelCityDailyEventInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCityDailyEventInfo())
 		{
 			if (item.Value.CityId == _1 && item.Value.Week == (int)dayOfWeek)
@@ -298,8 +298,8 @@ public static class TravelUIUtility
 		list.Sort((ConfigDataHomeTravelFoodFixInfo configDataHomeTravelFoodFixInfo, ConfigDataHomeTravelFoodFixInfo configDataHomeTravelFoodFixInfo2) =>
 		{
 			IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-			int num = gamePlayer._0024MOd(configDataHomeTravelFoodFixInfo.ID, ItemType.ItemType_HomeFood);
-			int num2 = gamePlayer._0024MOd(configDataHomeTravelFoodFixInfo2.ID, ItemType.ItemType_HomeFood);
+			int num = gamePlayer._0024Qtd(configDataHomeTravelFoodFixInfo.ID, ItemType.ItemType_HomeFood);
+			int num2 = gamePlayer._0024Qtd(configDataHomeTravelFoodFixInfo2.ID, ItemType.ItemType_HomeFood);
 			return (num != num2) ? (-num.CompareTo(num2)) : configDataHomeTravelFoodFixInfo.ID.CompareTo(configDataHomeTravelFoodFixInfo2.ID);
 		});
 		return list;
@@ -308,7 +308,7 @@ public static class TravelUIUtility
 	private static List<int> GetUnlockCookingFoodIds()
 	{
 		List<int> list = new List<int>();
-		CookingHomeBuilding cookingHomeBuilding = GameStaticVar.gamePlayer._0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		CookingHomeBuilding cookingHomeBuilding = GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		if (cookingHomeBuilding != null)
 		{
 			list.AddRange(cookingHomeBuilding.GetAllUnlockFoodIds());
@@ -446,7 +446,7 @@ public static class TravelUIUtility
 
 	public static bool HasCharWishLable(int _1, int _1, TravelHomeBuilding _1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			return false;
@@ -461,17 +461,17 @@ public static class TravelUIUtility
 		{
 			return false;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024Hgd(configDataHomeCharacterDailyMissionInfo.ID);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024kKd(configDataHomeCharacterDailyMissionInfo.ID);
 		if (iLBStaticActorProcessingAchievement == null)
 		{
 			return false;
 		}
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = iLBStaticActorProcessingAchievement._0024agd();
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = iLBStaticActorProcessingAchievement._0024CKd();
 		if (configDataCharacterAchievementInfo == null || configDataCharacterAchievementInfo.CompleteType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_HomeTravel || configDataCharacterAchievementInfo.P1 != _1)
 		{
 			return false;
 		}
-		return !iLBStaticActorProcessingAchievement._0024cgd();
+		return !iLBStaticActorProcessingAchievement._0024EKd();
 	}
 
 	public static bool HasRedPointForTravelNote(TravelHomeBuilding _1, int _1)
@@ -561,7 +561,7 @@ public static class TravelUIUtility
 		HomeBuildingBubbleInfo result = HomeBuildingBubbleInfo.Empty;
 		result.m_status = HomeBubbleStatus.None;
 		result.m_buildingType = HomeBuildingType.HomeBuildingType_Travel;
-		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		if (travelHomeBuilding == null)
 		{
 			return result;
@@ -594,7 +594,7 @@ public static class TravelUIUtility
 		{
 			return empty;
 		}
-		if (GameStaticVar.gamePlayer._0024pwD(iD, out var _2))
+		if (GameStaticVar.gamePlayer._0024GBe(iD, out var _2))
 		{
 			HomeTravelInfo travelInfo = _1.GetTravelInfo(iD);
 			float totalTime = Mathf.Max(0f, (float)(travelInfo.EndTime - travelInfo.StartTime).TotalSeconds);
@@ -621,7 +621,7 @@ public static class TravelUIUtility
 			case 10845:
 			{
 				int currTravelCharacterCount = _1.GetCurrTravelCharacterCount();
-				int num = GameStaticVar.gamePlayer._0024TwD();
+				int num = GameStaticVar.gamePlayer._0024lBe();
 				if (currTravelCharacterCount >= num)
 				{
 					break;
@@ -632,7 +632,7 @@ public static class TravelUIUtility
 				{
 					list.Clear();
 					list.Add(characterInfo.CharacterId);
-					if (GameStaticVar.gamePlayer._0024OwD(iD, list, list2, out var _))
+					if (GameStaticVar.gamePlayer._0024gBe(iD, list, list2, out var _))
 					{
 						empty.m_status = HomeBubbleStatus.CanUp;
 						break;
@@ -679,7 +679,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameLoc);
+			return ConfigDataUtils._0024MGb(_1.NameLoc);
 		}
 		return string.Empty;
 	}
@@ -688,7 +688,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.UnlockDescLoc);
+			return ConfigDataUtils._0024MGb(_1.UnlockDescLoc);
 		}
 		return string.Empty;
 	}
@@ -697,7 +697,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.TextLoc);
+			return ConfigDataUtils._0024MGb(_1.TextLoc);
 		}
 		return string.Empty;
 	}
@@ -706,7 +706,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameLoc);
+			return ConfigDataUtils._0024MGb(_1.NameLoc);
 		}
 		return string.Empty;
 	}
@@ -715,7 +715,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameLoc);
+			return ConfigDataUtils._0024MGb(_1.NameLoc);
 		}
 		return string.Empty;
 	}
@@ -724,7 +724,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DescTitleLoc);
+			return ConfigDataUtils._0024MGb(_1.DescTitleLoc);
 		}
 		return string.Empty;
 	}
@@ -733,7 +733,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DescContentLoc);
+			return ConfigDataUtils._0024MGb(_1.DescContentLoc);
 		}
 		return string.Empty;
 	}
@@ -742,7 +742,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.TextLoc);
+			return ConfigDataUtils._0024MGb(_1.TextLoc);
 		}
 		return string.Empty;
 	}
@@ -751,7 +751,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.TitleLoc);
+			return ConfigDataUtils._0024MGb(_1.TitleLoc);
 		}
 		return string.Empty;
 	}
@@ -760,7 +760,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DescLoc);
+			return ConfigDataUtils._0024MGb(_1.DescLoc);
 		}
 		return string.Empty;
 	}
@@ -769,7 +769,7 @@ public static class TravelUIUtility
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DescLoc);
+			return ConfigDataUtils._0024MGb(_1.DescLoc);
 		}
 		return string.Empty;
 	}

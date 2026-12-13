@@ -15,7 +15,7 @@ public class ModeOfSouShenCardTargetConfirm : ModeBase
 			Debug.LogError("modeHandler.SouShenCardTargetData==null");
 			_1.SetUIState2Default();
 		}
-		else if (!BattleStaticVar.mainBattle._0024RuC(BattleStaticVar.hostTeamControllerId, _1.SouShenCardTargetData.CardInstanceId, out _2, out _3))
+		else if (!BattleStaticVar.mainBattle._0024TYC(BattleStaticVar.hostTeamControllerId, _1.SouShenCardTargetData.CardInstanceId, out _2, out _3))
 		{
 			Debug.LogError("GetSouShenCardPlaceableGrids error");
 			_1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
@@ -28,14 +28,14 @@ public class ModeOfSouShenCardTargetConfirm : ModeBase
 			}
 			if (BattleCardGameHelper.IsSingleTargetCard(BattleStaticVar.hostTeamControllerId, _1.SouShenCardTargetData.CardInstanceId))
 			{
-				if (Grid2D._0024ZEb(_1, _1.SouShenCardTargetData.FirstTarget))
+				if (Grid2D._0024bfb(_1, _1.SouShenCardTargetData.FirstTarget))
 				{
-					Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattlePlayerStartPlayCard, _1.SouShenCardTargetData);
+					Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattlePlayerStartPlayCard, _1.SouShenCardTargetData);
 				}
 			}
-			else if (Grid2D._0024ZEb(_1, _1.SouShenCardTargetData.SecondTarget))
+			else if (Grid2D._0024bfb(_1, _1.SouShenCardTargetData.SecondTarget))
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattlePlayerStartPlayCard, _1.SouShenCardTargetData);
+				Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattlePlayerStartPlayCard, _1.SouShenCardTargetData);
 			}
 		}
 	}

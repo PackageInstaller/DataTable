@@ -210,7 +210,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string WordStrKey
@@ -225,7 +225,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Word => ConfigDataUtils._0024kGb(WordStrKey);
+	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
 
 	[DebuggerNonUserCode]
 	public string ShowCond1MsgStrKey
@@ -240,7 +240,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string ShowCond1Msg => ConfigDataUtils._0024kGb(ShowCond1MsgStrKey);
+	public string ShowCond1Msg => ConfigDataUtils._0024MGb(ShowCond1MsgStrKey);
 
 	[DebuggerNonUserCode]
 	public string ShowCond2MsgStrKey
@@ -255,7 +255,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string ShowCond2Msg => ConfigDataUtils._0024kGb(ShowCond2MsgStrKey);
+	public string ShowCond2Msg => ConfigDataUtils._0024MGb(ShowCond2MsgStrKey);
 
 	[DebuggerNonUserCode]
 	public string IntroductionStrKey
@@ -270,7 +270,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Introduction => ConfigDataUtils._0024kGb(IntroductionStrKey);
+	public string Introduction => ConfigDataUtils._0024MGb(IntroductionStrKey);
 
 	public int SlotCount()
 	{

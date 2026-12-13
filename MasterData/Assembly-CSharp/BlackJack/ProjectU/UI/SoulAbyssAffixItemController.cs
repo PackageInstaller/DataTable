@@ -29,7 +29,7 @@ internal class SoulAbyssAffixItemController : UIControllerBase
 	{
 		m_affixId = _1;
 		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(_1);
-		m_affixName.SetTextSafely(ConfigDataUtils._0024kGb(configDataAffixInfo.NameStrKey));
+		m_affixName.SetTextSafely(ConfigDataUtils._0024MGb(configDataAffixInfo.NameStrKey));
 	}
 
 	private void OnAffixBtnClick()

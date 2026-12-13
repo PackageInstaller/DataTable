@@ -189,7 +189,7 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 		}
 	}
 
-	public string AssistName => ConfigDataUtils._0024kGb(SceneNameStrKey);
+	public string AssistName => ConfigDataUtils._0024MGb(SceneNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string AssistDescStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 		}
 	}
 
-	public string AssistDesc => ConfigDataUtils._0024kGb(AssistDescStrKey);
+	public string AssistDesc => ConfigDataUtils._0024MGb(AssistDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleAssistInfo()

@@ -107,7 +107,7 @@ public sealed class ConfigDataHomeTravelCityDailyEventInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameLoc);
+	public string Name => ConfigDataUtils._0024MGb(NameLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelCityDailyEventInfo()

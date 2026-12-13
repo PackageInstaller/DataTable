@@ -59,7 +59,7 @@ public class SoulAbyssNewHardBattleFinishNetTask : NetWorkTaskBase
 		{
 			m_completedRewards.AddRange(_1);
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 		m_achievementIds.Clear();
 		if (abyssChallengeRoundInfo != null)
 		{

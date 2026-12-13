@@ -143,7 +143,7 @@ public class InnerUpgradeItemUIController : MonoBehaviour, IInnerUpgradeItemUICo
 		{
 		case InnerPowerUnitTypeWrap.SSKILL:
 		{
-			empty = ((InnerSkillInfo != null) ? SkillUIInfo._0024VSb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
+			empty = ((InnerSkillInfo != null) ? SkillUIInfo._0024atb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
 			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
 			m_iconImage.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, empty));
 			num = 1f;
@@ -187,7 +187,7 @@ public class InnerUpgradeItemUIController : MonoBehaviour, IInnerUpgradeItemUICo
 			bool flag = false;
 			InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(m_charId, InnerInfo);
 			bool flag2 = CharacterInnerUIUtil.GetCurInnerLevel(m_charId, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(m_charId, InnerInfo);
-			flag = staticActor != null && staticActor._0024uhd(innerPowerBranch, out ) && CharacterInnerUIUtil.IsNextInnerUnit(m_charId, innerPowerBranch, InnerInfo);
+			flag = staticActor != null && staticActor._0024WLd(innerPowerBranch, out ) && CharacterInnerUIUtil.IsNextInnerUnit(m_charId, innerPowerBranch, InnerInfo);
 			if (flag2)
 			{
 				m_stateCtrl.SetToUIStateExtra("Open");

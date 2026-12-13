@@ -73,7 +73,7 @@ public sealed class ConfigDataHomeTravelCharacterTagTextInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string Text => ConfigDataUtils._0024kGb(TextLoc);
+	public string Text => ConfigDataUtils._0024MGb(TextLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelCharacterTagTextInfo()

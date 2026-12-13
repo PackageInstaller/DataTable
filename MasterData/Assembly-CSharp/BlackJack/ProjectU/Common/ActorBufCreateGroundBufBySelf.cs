@@ -20,22 +20,22 @@ public class ActorBufCreateGroundBufBySelf : ActorBufTriggerable
 		}
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		if (_0024al() != null)
 		{
-			this._0024Op(_0024FM(), _0024NFC(), _0024fM(), _0024fM());
+			this._0024Op(_0024FM(), _0024kkC(), _0024fM(), _0024fM());
 		}
 	}
 

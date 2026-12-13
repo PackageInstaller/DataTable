@@ -63,9 +63,9 @@ public sealed class BaoQTMapUIController : UIControllerBase
 		foreach (KeyValuePair<int, ConfigDataBaoQingTianMapTitle> item in ConfigDataLoader.Instance.GetAllConfigDataBaoQingTianMapTitle())
 		{
 			_ = item.Key;
-			if (WorldMapUtil.GetCurMapId() == item.Value.WorldMapId && !GameStaticVar.gamePlayer._0024kkD(item.Value.UnlockCond, out var _))
+			if (WorldMapUtil.GetCurMapId() == item.Value.WorldMapId && !GameStaticVar.gamePlayer._0024aPD(item.Value.UnlockCond, out var _))
 			{
-				text = ConfigDataUtils._0024kGb(item.Value.TitleStrKey);
+				text = ConfigDataUtils._0024MGb(item.Value.TitleStrKey);
 				break;
 			}
 		}

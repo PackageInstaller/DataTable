@@ -65,7 +65,7 @@ public class HomeBuildingItemUIController : UIControllerBase
 	{
 		BuildingType = _1.BuildType;
 		SlotSetting = _1;
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(BuildingType);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(BuildingType);
 		if (m_homeBuilding != null)
 		{
 			m_homeBuildingCfg = m_homeBuilding.GetConfig();
@@ -165,12 +165,12 @@ public class HomeBuildingItemUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_numText.text = string.Empty;
-		m_nameText.text = ConfigDataUtils._0024kGb(m_homeBuildingCfg.BuildingNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_homeBuildingCfg.BuildingNameStrKey);
 		m_bubbleGroup.SetActiveSafely(_1: false);
 		m_newImage.SetActiveSafely(_1: false);
 		bool flag = HomeUtility.IsEntryBuildingType(BuildingType);
 		string text = "Normal";
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
 		if (m_homeBuilding == null)
 		{
 			m_uiStateCtrl.SetToUIStateExtra(text);
@@ -195,7 +195,7 @@ public class HomeBuildingItemUIController : UIControllerBase
 			default:
 			{
 				text = "Normal";
-				if (level != m_homeBuilding.GetMaxLevel() && levelConfInfo != null && GameStaticVar.gamePlayer._0024IVD(m_homeBuilding.GetId(), out var _))
+				if (level != m_homeBuilding.GetMaxLevel() && levelConfInfo != null && GameStaticVar.gamePlayer._0024abe(m_homeBuilding.GetId(), out var _))
 				{
 					text = "Update";
 				}
@@ -203,10 +203,10 @@ public class HomeBuildingItemUIController : UIControllerBase
 			}
 			}
 			m_preState = state;
-			if (m_homeBuilding.GetLevel() == 0 && levelConfInfo != null && m_homeBuilding.GetState(dateTime) != HomeBuildingState.LevelUpTimeEnd && GameStaticVar.gamePlayer._0024kkD(levelConfInfo.Conditions, out ))
+			if (m_homeBuilding.GetLevel() == 0 && levelConfInfo != null && m_homeBuilding.GetState(dateTime) != HomeBuildingState.LevelUpTimeEnd && GameStaticVar.gamePlayer._0024aPD(levelConfInfo.Conditions, out ))
 			{
 				m_bubbleGroup.SetToUIStateExtra("Point");
-				m_imageIcon.sprite = AssetUtility.GetSprite(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
+				m_imageIcon.sprite = AssetUtility.GetSprite(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
 				m_numText.text = "";
 			}
 		}

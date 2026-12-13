@@ -11,19 +11,19 @@ public class TeamSetting
 	public TeamAuthority Authority;
 
 	[CompilerGenerated]
-	private ulong _0024NsA;
+	private ulong _0024ySA;
 
 	public ulong GuildId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NsA;
+			return _0024ySA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NsA = value;
+			_0024ySA = value;
 		}
 	}
 }

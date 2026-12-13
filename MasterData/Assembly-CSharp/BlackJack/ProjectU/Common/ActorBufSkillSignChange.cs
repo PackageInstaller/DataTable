@@ -14,33 +14,33 @@ public class ActorBufSkillSignChange : ActorBufBase
 		_0024gj = (ActorSign)_1.FuncParams.get_Item(0);
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		if (!_0024Es())
+		base._0024IkC(_1);
+		if (!_0024es())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			item._0024IdA(_0024gj);
+			item._0024gdA(_0024gj);
 		}
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
-		base._0024pFC();
-		if (!_0024Es())
+		base._0024LkC();
+		if (!_0024es())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			item._0024IdA(null);
+			item._0024gdA(null);
 		}
 	}
 
-	protected bool _0024Es()
+	protected bool _0024es()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -49,7 +49,7 @@ public class ActorBufSkillSignChange : ActorBufBase
 		return false;
 	}
 
-	public bool _0024fs()
+	public bool _0024Es()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{

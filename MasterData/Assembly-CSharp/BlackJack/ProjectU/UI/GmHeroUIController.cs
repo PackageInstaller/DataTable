@@ -61,7 +61,7 @@ public class GmHeroUIController : UIControllerBase
 
 	private void RegEvent()
 	{
-		Singleton<EventManager>.Instance._0024nNb(EventID.Gm_CharSelected, (int selectedCharId) =>
+		Singleton<EventManager>.Instance._0024QNb(EventID.Gm_CharSelected, (int selectedCharId) =>
 		{
 			m_selectedCharId = selectedCharId;
 			m_charInputField.text = selectedCharId.ToString();
@@ -90,16 +90,16 @@ public class GmHeroUIController : UIControllerBase
 		{
 			yield break;
 		}
-		IStaticActor staticActor = gamePlayer._0024ahD(m_selectedCharId);
+		IStaticActor staticActor = gamePlayer._0024qmD(m_selectedCharId);
 		int playerLevelMax = ConfigDataPlayerLevelInfo.GetPlayerLevelMax();
-		if (gamePlayer._0024VdD() < playerLevelMax)
+		if (gamePlayer._0024uiD() < playerLevelMax)
 		{
 			CommandLineModuleNet.GMCmd.SendGMCmdReq($"SetPlayerLevel {playerLevelMax}", delegate
 			{
 			});
 		}
 		int charLevelMax = ConfigDataCharacterLevelInfo.CharLevelMax;
-		if (gamePlayer._0024ahD(m_selectedCharId)._0024fbC() < charLevelMax)
+		if (gamePlayer._0024qmD(m_selectedCharId)._0024bFC() < charLevelMax)
 		{
 			CommandLineModuleNet.GMCmd.SendGMCmdReq($"CharacterLevelUp {m_selectedCharId} {charLevelMax}", delegate
 			{
@@ -113,7 +113,7 @@ public class GmHeroUIController : UIControllerBase
 			{
 			});
 		}
-		BlackJack.ProjectU.Common.CharacterInfo characterInfo = gamePlayer._0024yGD(m_selectedCharId);
+		BlackJack.ProjectU.Common.CharacterInfo characterInfo = gamePlayer._0024omD(m_selectedCharId);
 		if (characterInfo == null)
 		{
 			yield break;
@@ -133,7 +133,7 @@ public class GmHeroUIController : UIControllerBase
 		{
 		});
 		int weaponEnhanceMaxLv = ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv;
-		if (gamePlayer._0024ahD(m_selectedCharId)._0024vDC() < weaponEnhanceMaxLv)
+		if (gamePlayer._0024qmD(m_selectedCharId)._0024QiC() < weaponEnhanceMaxLv)
 		{
 			CommandLineModuleNet.GMCmd.SendGMCmdReq($"WeaponEnhance {m_selectedCharId} {weaponEnhanceMaxLv}", delegate
 			{
@@ -146,7 +146,7 @@ public class GmHeroUIController : UIControllerBase
 		CommandLineModuleNet.GMCmd.SendGMCmdReq($"EquipEnhance {m_selectedCharId} {num2}", delegate
 		{
 		});
-		foreach (CharacterStargazingStepInfo item in staticActor._0024hjC())
+		foreach (CharacterStargazingStepInfo item in staticActor._0024DNC())
 		{
 			ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item.StepId);
 			if (item.Level < configDataCharacterStargazingStepInfo.LevelNum)
@@ -156,7 +156,7 @@ public class GmHeroUIController : UIControllerBase
 				});
 			}
 		}
-		foreach (CharacterStargazingStepInfo item2 in staticActor._0024ijC())
+		foreach (CharacterStargazingStepInfo item2 in staticActor._0024ENC())
 		{
 			ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(item2.StepId);
 			if (item2.Level < configDataCharacterStargazingStepInfo2.LevelNum)
@@ -166,7 +166,7 @@ public class GmHeroUIController : UIControllerBase
 				});
 			}
 		}
-		if (staticActor._0024TGd())
+		if (staticActor._0024wld())
 		{
 			CommandLineModuleNet.GMCmd.SendGMCmdReq($"unlockdivineweapon {1} {m_selectedCharId}", delegate
 			{

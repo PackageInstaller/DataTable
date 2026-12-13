@@ -11,11 +11,11 @@ public class BaoQingTianDataSection : BaoQingTianDataSectionBase, IClientDataSec
 	{
 		ClearInitedData();
 		BaoQingTianDataSectionNtf baoQingTianDataSectionNtf = _1 as BaoQingTianDataSectionNtf;
-		_0024jcb((ushort)baoQingTianDataSectionNtf.Version, (ushort)baoQingTianDataSectionNtf.Version);
+		_0024Kcb((ushort)baoQingTianDataSectionNtf.Version, (ushort)baoQingTianDataSectionNtf.Version);
 		ActivityId = baoQingTianDataSectionNtf.ActivityId;
 		foreach (ProBaoQingTianCaseInfo caseInfo in baoQingTianDataSectionNtf.CaseInfos)
 		{
-			CaseInfos.Add(PBTransformer._0024sVb(caseInfo));
+			CaseInfos.Add(PBTransformer._0024WVb(caseInfo));
 		}
 		BookDialogueIds.AddRange(baoQingTianDataSectionNtf.BookDialogueIds);
 	}

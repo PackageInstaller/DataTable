@@ -7,57 +7,57 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BusinessCardDataContainerBase : IBusinessCardDataContainerBase
 {
-	private BusinessCardDataSectionBase _0024rpb;
+	private BusinessCardDataSectionBase _0024Nsb;
 
-	public virtual void _0024zte(BusinessCardDataSectionBase _1)
+	public virtual void _0024tZe(BusinessCardDataSectionBase _1)
 	{
-		_0024rpb = _1;
+		_0024Nsb = _1;
 	}
 
-	public PlayerBusinessCardInfo _0024vte()
+	public PlayerBusinessCardInfo _0024pZe()
 	{
-		return _0024rpb.m_businessCardInfo;
+		return _0024Nsb.m_businessCardInfo;
 	}
 
-	public void _0024Vte(PlayerBusinessCardInfo _1)
+	public void _0024PZe(PlayerBusinessCardInfo _1)
 	{
-		_0024rpb.m_businessCardInfo = _1;
-		_0024rpb._0024scd();
+		_0024Nsb.m_businessCardInfo = _1;
+		_0024Nsb._0024uGd();
 	}
 
-	public void _0024wte(IList<KeyValuePair<int, DateTime>> _1)
+	public void _0024qZe(IList<KeyValuePair<int, DateTime>> _1)
 	{
-		_0024rpb.m_businessCardInfo.EquipBadges.Clear();
-		_0024rpb.m_businessCardInfo.EquipBadges.AddRange(_1);
-		_0024rpb._0024scd();
+		_0024Nsb.m_businessCardInfo.EquipBadges.Clear();
+		_0024Nsb.m_businessCardInfo.EquipBadges.AddRange(_1);
+		_0024Nsb._0024uGd();
 	}
 
-	public void _0024Wte(int _1)
+	public void _0024QZe(int _1)
 	{
-		_0024rpb.m_businessCardInfo.UnlockBadgeCount = _1;
-		_0024rpb._0024scd();
+		_0024Nsb.m_businessCardInfo.UnlockBadgeCount = _1;
+		_0024Nsb._0024uGd();
 	}
 
-	public IList<KeyValuePair<int, DateTime>> _0024xte()
+	public IList<KeyValuePair<int, DateTime>> _0024rZe()
 	{
-		return _0024rpb.m_businessCardInfo.EquipBadges;
+		return _0024Nsb.m_businessCardInfo.EquipBadges;
 	}
 
-	public IDictionary<Rarity, int> _0024Xte()
+	public IDictionary<Rarity, int> _0024RZe()
 	{
-		return _0024rpb.m_businessCardInfo.UnlockTrophiesRarityAndCount;
+		return _0024Nsb.m_businessCardInfo.UnlockTrophiesRarityAndCount;
 	}
 
-	public void _0024yte(IDictionary<Rarity, int> _1)
+	public void _0024sZe(IDictionary<Rarity, int> _1)
 	{
-		_0024rpb.m_businessCardInfo.UnlockTrophiesRarityAndCount.Clear();
-		_0024rpb.m_businessCardInfo.UnlockTrophiesRarityAndCount = _1.ToDictionary((KeyValuePair<Rarity, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<Rarity, int> keyValuePair) => keyValuePair.Value);
-		_0024rpb._0024scd();
+		_0024Nsb.m_businessCardInfo.UnlockTrophiesRarityAndCount.Clear();
+		_0024Nsb.m_businessCardInfo.UnlockTrophiesRarityAndCount = _1.ToDictionary((KeyValuePair<Rarity, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<Rarity, int> keyValuePair) => keyValuePair.Value);
+		_0024Nsb._0024uGd();
 	}
 
-	public void _0024Yte(PlayerBusinessCardInfo _1)
+	public void _0024SZe(PlayerBusinessCardInfo _1)
 	{
-		_0024rpb.m_businessCardInfo = _1;
-		_0024rpb._0024scd();
+		_0024Nsb.m_businessCardInfo = _1;
+		_0024Nsb._0024uGd();
 	}
 }

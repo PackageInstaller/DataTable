@@ -210,13 +210,13 @@ public class CaveRaidSceneTask : MapSceneTaskBase, ICaveRaidScene
 			m_actorCtrlList.Add(orAddComponent);
 		}
 		List<int> list = new List<int> { 100100000, 100100700, 100100200 };
-		IStaticActor[] array = GameStaticVar.gamePlayer._0024AhD().ToArray();
+		IStaticActor[] array = GameStaticVar.gamePlayer._0024QmD().ToArray();
 		int num = Mathf.Min(m_actorCtrlList.Count, array.Length);
 		while (list.Count < num)
 		{
 			int num2 = UnityEngine.Random.Range(0, array.Length);
-			int num3 = array[num2]._0024QeC();
-			if (!list.Contains(num3) && GameStaticVar.gamePlayer._0024ahD(num3) != null)
+			int num3 = array[num2]._0024MIC();
+			if (!list.Contains(num3) && GameStaticVar.gamePlayer._0024qmD(num3) != null)
 			{
 				list.Add(num3);
 			}

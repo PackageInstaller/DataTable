@@ -111,7 +111,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Name1 => ConfigDataUtils._0024kGb(Name1StrKey);
+	public string Name1 => ConfigDataUtils._0024MGb(Name1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc1StrKey
@@ -126,7 +126,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Desc1 => ConfigDataUtils._0024kGb(Desc1StrKey);
+	public string Desc1 => ConfigDataUtils._0024MGb(Desc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Name2StrKey
@@ -141,7 +141,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Name2 => ConfigDataUtils._0024kGb(Name2StrKey);
+	public string Name2 => ConfigDataUtils._0024MGb(Name2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc2StrKey
@@ -156,7 +156,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Desc2 => ConfigDataUtils._0024kGb(Desc2StrKey);
+	public string Desc2 => ConfigDataUtils._0024MGb(Desc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Name3StrKey
@@ -171,7 +171,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Name3 => ConfigDataUtils._0024kGb(Name3StrKey);
+	public string Name3 => ConfigDataUtils._0024MGb(Name3StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc3StrKey
@@ -186,7 +186,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Desc3 => ConfigDataUtils._0024kGb(Desc3StrKey);
+	public string Desc3 => ConfigDataUtils._0024MGb(Desc3StrKey);
 
 	[DebuggerNonUserCode]
 	public string Name4StrKey
@@ -201,7 +201,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Name4 => ConfigDataUtils._0024kGb(Name4StrKey);
+	public string Name4 => ConfigDataUtils._0024MGb(Name4StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc4StrKey
@@ -216,7 +216,7 @@ public sealed class ConfigDataExplainDescription : IMessage<ConfigDataExplainDes
 		}
 	}
 
-	public string Desc4 => ConfigDataUtils._0024kGb(Desc4StrKey);
+	public string Desc4 => ConfigDataUtils._0024MGb(Desc4StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataExplainDescription()

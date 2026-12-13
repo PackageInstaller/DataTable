@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IDunHuangMuralDataContainerBase
 {
-	List<int> _0024gre();
+	List<int> _0024aXe();
 
-	bool _0024Gre(int _1);
+	bool _0024AXe(int _1);
 
-	void _0024hre(int _1);
+	void _0024bXe(int _1);
 
-	DunHuangMuralRegionInfo _0024Hre(int _1);
+	DunHuangMuralRegionInfo _0024BXe(int _1);
 
-	void _0024ire(List<DunHuangMuralRegionInfo> _1);
+	void _0024cXe(List<DunHuangMuralRegionInfo> _1);
 
-	void _0024Ire(List<int> _1);
+	void _0024CXe(List<int> _1);
 
-	bool _0024jre(IEnumerable<int> _1);
+	bool _0024dXe(IEnumerable<int> _1);
 
-	void _0024Jre(int _1);
+	void _0024DXe(int _1);
 }

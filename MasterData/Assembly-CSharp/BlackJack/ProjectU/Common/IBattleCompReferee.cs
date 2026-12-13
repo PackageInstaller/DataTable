@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompReferee : IBattleCompBase, IBattleEventProcessor
 {
-	bool _0024jVC();
+	bool _0024lad();
 
-	BattleTeamType? _0024JVC();
+	BattleTeamType? _0024Lad();
 
-	void _0024kVC(BattleTeamType _1);
+	void _0024mad(BattleTeamType _1);
 
-	void _0024KVC(bool _1);
+	void _0024Mad(bool _1);
 
-	void _0024lVC(ControllerId _1, GiveUpType _1, bool _1);
+	void _0024nad(ControllerId _1, GiveUpType _1, bool _1);
 
-	bool _0024LVC(ControllerId _1);
+	bool _0024Nad(ControllerId _1);
 
-	bool _0024mVC();
+	bool _0024oad();
 
-	bool _0024MVC(BattleCamp _1);
+	bool _0024Oad(BattleCamp _1);
 
-	bool _0024nVC();
+	bool _0024pad();
 
-	string _0024NVC();
+	string _0024Pad();
 
-	List<ConfigDataBattleWinConditionInfo> _0024oVC();
+	List<ConfigDataBattleWinConditionInfo> _0024qad();
 
-	string _0024OVC();
+	string _0024Qad();
 
-	List<ConfigDataBattleWinConditionInfo> _0024pVC();
+	List<ConfigDataBattleWinConditionInfo> _0024rad();
 
-	void _0024PVC(BattleCamp _1, ConfigDataWinCondAndDesc _1);
+	void _0024Rad(BattleCamp _1, ConfigDataWinCondAndDesc _1);
 
-	int _0024HVC();
+	int _0024Jad();
 }

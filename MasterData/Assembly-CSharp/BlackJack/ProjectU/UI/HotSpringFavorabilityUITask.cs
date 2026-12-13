@@ -38,7 +38,7 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 		}
 	};
 
-	private List<int> CharIdList => GameStaticVar.gamePlayer._0024BxD().TotalRoleList;
+	private List<int> CharIdList => GameStaticVar.gamePlayer._0024tce().TotalRoleList;
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
@@ -65,13 +65,13 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.GlobalFingerClick, OnFingerClick);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GlobalFingerClick, OnFingerClick);
 		base.OnPause();
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.GlobalFingerClick, OnFingerClick);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GlobalFingerClick, OnFingerClick);
 		HotSpringGameSceneTask.HideScene(_1: true);
 		base.OnStop();
 	}
@@ -85,13 +85,13 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 			m_mainCtrl.SetButtonClickListener("m_backButton", OnBackBtnClick);
 		}
 		UIUtility.SetLayerProperty(MainLayer, 100);
-		Singleton<EventManager>.Instance._0024MNb(EventID.HotSpringGameRewardUpgrade, RefreshActorRewardUI);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HotSpringGameRewardUpgrade, RefreshActorRewardUI);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024pNb(EventID.HotSpringGameRewardUpgrade, RefreshActorRewardUI);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HotSpringGameRewardUpgrade, RefreshActorRewardUI);
 	}
 
 	protected override void UpdateView()
@@ -107,7 +107,7 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 		_ = _1 is UIIntentCustom;
 		m_isBlockInput = false;
 		m_isLoadedScene = false;
-		Singleton<EventManager>.Instance._0024MNb(EventID.GlobalFingerClick, OnFingerClick);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GlobalFingerClick, OnFingerClick);
 	}
 
 	protected override void OnTick()
@@ -196,7 +196,7 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 			return;
 		}
 		int num = 0;
-		num = GameStaticVar.gamePlayer._0024ZSd(_1)?.Feeling ?? 0;
+		num = GameStaticVar.gamePlayer._0024eXd(_1)?.Feeling ?? 0;
 		bool _2 = false;
 		HotSpringFavorabilityHeartUI hotSpringFavorabilityHeartUI = m_mainCtrl.m_heartPool.Allocate(out _2);
 		if (_2 && (bool)hotSpringFavorabilityHeartUI.m_btn)
@@ -220,7 +220,7 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 		m_mainCtrl.m_rewardPool.Deactive();
 		foreach (int charId in CharIdList)
 		{
-			if (!GameStaticVar.gamePlayer._0024DxD(charId, 0, out var ) && !GameStaticVar.gamePlayer._0024DxD(charId, 1, out ) && !GameStaticVar.gamePlayer._0024DxD(charId, 2, out ))
+			if (!GameStaticVar.gamePlayer._0024vce(charId, 0, out var ) && !GameStaticVar.gamePlayer._0024vce(charId, 1, out ) && !GameStaticVar.gamePlayer._0024vce(charId, 2, out ))
 			{
 				continue;
 			}
@@ -247,9 +247,9 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 
 	private void OnRewardBtnClick(int _1, List<BagItem> _1)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024DxD(_1, 0, out var _2);
-		bool flag2 = GameStaticVar.gamePlayer._0024DxD(_1, 1, out _2);
-		bool flag3 = GameStaticVar.gamePlayer._0024DxD(_1, 2, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024vce(_1, 0, out var _2);
+		bool flag2 = GameStaticVar.gamePlayer._0024vce(_1, 1, out _2);
+		bool flag3 = GameStaticVar.gamePlayer._0024vce(_1, 2, out _2);
 		if (flag)
 		{
 			OnGetRewardNetTask(_1, 0, _1);
@@ -304,6 +304,6 @@ public class HotSpringFavorabilityUITask(string _1) : UITask(typeof(HotSpringFav
 
 	public static Vector3 GetCurrentTouchPosition()
 	{
-		return Input.GetTouch(0).position;
+		return Input.mousePosition;
 	}
 }

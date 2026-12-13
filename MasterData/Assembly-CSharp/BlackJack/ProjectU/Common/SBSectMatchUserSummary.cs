@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectMatchUserSummary
 {
 	[CompilerGenerated]
-	private int _0024qPA;
+	private int _0024AQA;
 
 	[CompilerGenerated]
-	private SBSectDefencePlayerInfo _0024QPA;
+	private SBSectDefencePlayerInfo _0024bQA;
 
 	[CompilerGenerated]
-	private SBSectDefencePlayerSummaryInfo _0024rPA;
+	private SBSectDefencePlayerSummaryInfo _0024BQA;
 
 	public int CurRank
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024qPA;
+			return _0024AQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qPA = value;
+			_0024AQA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class SBSectMatchUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024QPA;
+			return _0024bQA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024QPA = value;
+			_0024bQA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class SBSectMatchUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024rPA;
+			return _0024BQA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024rPA = value;
+			_0024BQA = value;
 		}
 	}
 

@@ -10,7 +10,7 @@ public class ActorSkillAttachBufToFacilitie : ActorSkillAttachBuf
 	{
 	}
 
-	private int _0024ycA()
+	private int _0024VcA()
 	{
 		if (m_conf.FuncParams.Count > 0)
 		{
@@ -19,7 +19,7 @@ public class ActorSkillAttachBufToFacilitie : ActorSkillAttachBuf
 		return 0;
 	}
 
-	protected override List<int> _0024joC()
+	protected override List<int> _0024gSC()
 	{
 		int count = m_conf.FuncParams.Count;
 		if (count > 1)
@@ -29,9 +29,9 @@ public class ActorSkillAttachBufToFacilitie : ActorSkillAttachBuf
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	protected override bool _0024moC(BattleActorBase _1)
+	protected override bool _0024jSC(BattleActorBase _1)
 	{
-		if (_1._0024ebC() != BattleActorType.Facilitie)
+		if (_1._0024aFC() != BattleActorType.Facilitie)
 		{
 			return false;
 		}
@@ -39,7 +39,7 @@ public class ActorSkillAttachBufToFacilitie : ActorSkillAttachBuf
 		{
 			return false;
 		}
-		int num = _0024ycA();
+		int num = _0024VcA();
 		if (num > 0 && battleActorFacilitie.CurrentState != null && battleActorFacilitie.CurrentState.Config.ID != num)
 		{
 			return false;

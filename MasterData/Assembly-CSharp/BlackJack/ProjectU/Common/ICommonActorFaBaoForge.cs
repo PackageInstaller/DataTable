@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorFaBaoForge
 {
-	bool _0024WjC(int _1);
+	bool _0024tNC(int _1);
 
-	FaBaoForgeSlotInfo _0024xjC(int _1);
+	FaBaoForgeSlotInfo _0024TNC(int _1);
 
-	bool _0024XjC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1);
+	bool _0024uNC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1);
 
-	int _0024yjC();
+	int _0024UNC();
 }

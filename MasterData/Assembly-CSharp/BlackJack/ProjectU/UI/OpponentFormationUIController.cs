@@ -107,8 +107,8 @@ public class OpponentFormationUIController : UIControllerBase
 		{
 			return;
 		}
-		m_mapName.text = ConfigDataUtils._0024kGb(configDataArenaBattleInfo.NameStrKey);
-		m_mapNameText.text = ConfigDataUtils._0024kGb(configDataArenaBattleInfo.NameStrKey);
+		m_mapName.text = ConfigDataUtils._0024MGb(configDataArenaBattleInfo.NameStrKey);
+		m_mapNameText.text = ConfigDataUtils._0024MGb(configDataArenaBattleInfo.NameStrKey);
 		m_mapImage.sprite = AssetUtility.GetSprite(configDataArenaBattleInfo.Image);
 		m_mapWinConditionDescText.text = configDataArenaBattleInfo.DefendWinCond;
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataArenaBattleInfo.BattleSceneId);
@@ -117,7 +117,7 @@ public class OpponentFormationUIController : UIControllerBase
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataBattleSceneInfo.DefendBatteAssistId);
 			if (configDataBattleAssistInfo != null)
 			{
-				m_mapPropertyDescText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+				m_mapPropertyDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 			}
 		}
 	}

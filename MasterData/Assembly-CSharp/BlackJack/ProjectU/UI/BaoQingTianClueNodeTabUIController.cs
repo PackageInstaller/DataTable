@@ -26,7 +26,7 @@ public class BaoQingTianClueNodeTabUIController : UIControllerBase
 				return false;
 			}
 			int ;
-			return GameStaticVar.gamePlayer._0024kkD(configDataBaoQingTianCaseInfo.UnlockCond, out );
+			return GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCaseInfo.UnlockCond, out );
 		}
 	}
 

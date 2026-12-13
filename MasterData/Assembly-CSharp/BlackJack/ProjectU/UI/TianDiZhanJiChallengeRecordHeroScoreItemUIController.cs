@@ -22,7 +22,7 @@ public class TianDiZhanJiChallengeRecordHeroScoreItemUIController : UIController
 
 	public void RefreshView(int _1, int _1)
 	{
-		m_roundText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn), UIUtility.GetSingleChineseNumber(_1 + 1));
+		m_roundText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn), UIUtility.GetSingleChineseNumber(_1 + 1));
 		m_scoreText.text = _1.ToString();
 	}
 }

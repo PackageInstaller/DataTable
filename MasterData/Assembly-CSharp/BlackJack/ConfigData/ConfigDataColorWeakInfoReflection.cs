@@ -12,7 +12,7 @@ public static class ConfigDataColorWeakInfoReflection
 
 	static ConfigDataColorWeakInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch1Db25maWdEYXRhQ29sb3JXZWFrSW5mby5wcm90bxIUQmxhY2tKYWNrLkNv\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\n            bmUucHJvdG8iSgoXQ29uZmlnRGF0YUNvbG9yV2Vha0luZm8SCgoCSUQYAiAB\n            KAUSEAoISWNvbk5hbWUYAyABKAkSEQoJU3VwZXJQYXRoGAQgASgJYgZwcm90\n            bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch1Db25maWdEYXRhQ29sb3JXZWFrSW5mby5wcm90bxIUQmxhY2tKYWNrLkNv\r\n            bmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZp\r\n            bmUucHJvdG8iSgoXQ29uZmlnRGF0YUNvbG9yV2Vha0luZm8SCgoCSUQYAiAB\r\n            KAUSEAoISWNvbk5hbWUYAyABKAkSEQoJU3VwZXJQYXRoGAQgASgJYgZwcm90\r\n            bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

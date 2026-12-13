@@ -226,7 +226,7 @@ public sealed class ConfigDataMusicalSongInfo : IMessage<ConfigDataMusicalSongIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameLocKey);
+	public string Name => ConfigDataUtils._0024MGb(NameLocKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMusicalSongInfo()

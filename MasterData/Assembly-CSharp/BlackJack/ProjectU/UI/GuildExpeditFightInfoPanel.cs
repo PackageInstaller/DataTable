@@ -60,17 +60,17 @@ public class GuildExpeditFightInfoPanel : MonoBehaviour
 	private List<GuildExpeditionFightInfo> GetFightInfoList()
 	{
 		m_tempFightInfoList.Clear();
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024HSd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
 		{
 			return m_tempFightInfoList;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024HSd()._0024vwc();
-		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024Ewc((m_bossInfo != null) ? m_bossInfo.ID : 0);
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
+		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024AAC((m_bossInfo != null) ? m_bossInfo.ID : 0);
 		if (iLBGuildExpeditionActivityBase == null || iLBExpeditionBossBase == null)
 		{
 			return m_tempFightInfoList;
 		}
-		List<GuildExpeditionFightInfo> list = iLBExpeditionBossBase._0024cwc();
+		List<GuildExpeditionFightInfo> list = iLBExpeditionBossBase._0024yaC();
 		int count = list.Count;
 		for (int i = 0; i < count; i++)
 		{

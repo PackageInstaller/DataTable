@@ -18,7 +18,7 @@ public static class StarCrystalUtils
 		{
 			if (_1 == StarCrystalSlotType.StarCrystalSlotType_None || _1 == item.Value.SlotType)
 			{
-				BagItem bagItem = projectUPlayerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_Material, item.Value.ConsumeItemID);
+				BagItem bagItem = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, item.Value.ConsumeItemID);
 				if (bagItem != null)
 				{
 					_1.Add(bagItem);
@@ -35,7 +35,7 @@ public static class StarCrystalUtils
 		{
 			if (cfg.Value.SlotType == _1 && !_1.Exists((BagItem bagItem4) => bagItem4.m_itemId == cfg.Value.ConsumeItemID))
 			{
-				BagItem bagItem = projectUPlayerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_Material, cfg.Value.ConsumeItemID);
+				BagItem bagItem = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, cfg.Value.ConsumeItemID);
 				BagItem item = ((bagItem != null) ? bagItem : new BagItem(ItemType.ItemType_Material, cfg.Value.ConsumeItemID, 0));
 				_1.Add(item);
 			}
@@ -54,7 +54,7 @@ public static class StarCrystalUtils
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item3);
 			if (configDataItemInfo != null)
 			{
-				BagItem bagItem2 = projectUPlayerContext.GamePlayer._0024KcD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+				BagItem bagItem2 = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 				if (bagItem2 != null)
 				{
 					nonefavoritems.Add(bagItem2);
@@ -68,7 +68,7 @@ public static class StarCrystalUtils
 		{
 			if (cfg2.Value.SlotType != _1 && !nonefavoritems.Exists((BagItem bagItem4) => bagItem4.m_itemId == cfg2.Value.ConsumeItemID) && !_1.Exists((BagItem bagItem4) => bagItem4.m_itemId == cfg2.Value.ConsumeItemID))
 			{
-				BagItem bagItem3 = projectUPlayerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_Material, cfg2.Value.ConsumeItemID);
+				BagItem bagItem3 = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, cfg2.Value.ConsumeItemID);
 				BagItem item2 = ((bagItem3 != null) ? bagItem3 : new BagItem(ItemType.ItemType_Material, cfg2.Value.ConsumeItemID, 0));
 				nonefavoritems.Add(item2);
 			}

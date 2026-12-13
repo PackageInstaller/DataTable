@@ -186,12 +186,12 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		{
 			OnToggleClick(TreasureToggleType.UnOwnTreasure, flag);
 		});
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnRegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -265,7 +265,7 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 			{
 				if (CheckIsThisActivityTreasureCard(value.ID))
 				{
-					bool flag = m_playerContext.GamePlayer._0024oID(value.ID);
+					bool flag = m_playerContext.GamePlayer._0024eoD(value.ID);
 					m_showTreasureItemList.Add(new XYSTreasureItem(value.ID, flag));
 				}
 			}
@@ -273,7 +273,7 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		}
 		case TreasureToggleType.OwnedTreasure:
 		{
-			foreach (int item in m_playerContext.GamePlayer._0024NID())
+			foreach (int item in m_playerContext.GamePlayer._0024DoD())
 			{
 				if (CheckIsThisActivityTreasureCard(item))
 				{
@@ -286,7 +286,7 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		{
 			foreach (int key in allConfigDataClimbTowerTreasureCardInfo.Keys)
 			{
-				if (CheckIsThisActivityTreasureCard(key) && !m_playerContext.GamePlayer._0024oID(key))
+				if (CheckIsThisActivityTreasureCard(key) && !m_playerContext.GamePlayer._0024eoD(key))
 				{
 					m_showTreasureItemList.Add(new XYSTreasureItem(key, false));
 				}

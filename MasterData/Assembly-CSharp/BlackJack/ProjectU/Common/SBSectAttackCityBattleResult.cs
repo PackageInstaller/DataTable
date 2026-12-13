@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectAttackCityBattleResult
 {
 	[CompilerGenerated]
-	private bool _0024HPA;
+	private bool _0024sqA;
 
 	[CompilerGenerated]
-	private bool _0024iPA;
+	private bool _0024SqA;
 
 	[CompilerGenerated]
-	private int _0024IPA;
+	private int _0024tqA;
 
 	[CompilerGenerated]
-	private int _0024jPA;
+	private int _0024TqA;
 
 	[CompilerGenerated]
-	private int _0024JPA;
+	private int _0024uqA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024kPA;
+	private List<BagItem> _0024UqA;
 
 	[CompilerGenerated]
-	private ulong _0024KPA;
+	private ulong _0024vqA;
 
 	public bool IsWin
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HPA;
+			return _0024sqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HPA = value;
+			_0024sqA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class SBSectAttackCityBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024iPA;
+			return _0024SqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iPA = value;
+			_0024SqA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class SBSectAttackCityBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024IPA;
+			return _0024tqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IPA = value;
+			_0024tqA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class SBSectAttackCityBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024jPA;
+			return _0024TqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jPA = value;
+			_0024TqA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class SBSectAttackCityBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024JPA;
+			return _0024uqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JPA = value;
+			_0024uqA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class SBSectAttackCityBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024kPA;
+			return _0024UqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kPA = value;
+			_0024UqA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class SBSectAttackCityBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024KPA;
+			return _0024vqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KPA = value;
+			_0024vqA = value;
 		}
 	}
 }

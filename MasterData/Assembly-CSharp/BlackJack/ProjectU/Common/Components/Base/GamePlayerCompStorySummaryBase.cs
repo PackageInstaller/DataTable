@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompStorySummaryBase : GamePlayerCompBase, IGamePlayerCompStorySummaryBase, IGamePlayerComp, IGamePlayerStorySummaryBase
 {
-	private IStorySummaryDataContainerBase _0024TMb;
+	private IStorySummaryDataContainerBase _0024upb;
 
 	protected GamePlayerCompStorySummaryBase(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -20,17 +20,17 @@ public abstract class GamePlayerCompStorySummaryBase : GamePlayerCompBase, IGame
 		{
 			return false;
 		}
-		_0024TMb = _0024kPB()._0024qmd();
+		_0024upb = _0024fQB()._0024tQd();
 		return true;
 	}
 
-	public int _0024NXd(int _1)
+	public int _0024XcD(int _1)
 	{
-		return _0024TMb._0024kBE(_1);
+		return _0024upb._0024SiE(_1);
 	}
 
-	protected void _0024mGc(int _1, int _1)
+	protected void _0024Ljc(int _1, int _1)
 	{
-		_0024TMb._0024KBE(_1, _1);
+		_0024upb._0024tiE(_1, _1);
 	}
 }

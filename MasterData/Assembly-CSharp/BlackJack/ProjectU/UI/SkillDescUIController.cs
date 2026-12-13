@@ -174,10 +174,10 @@ public class SkillDescUIController : UIControllerBase
 			list2.Add(passiveSkill.SkillId);
 		}
 		int num = 0;
-		ActorPassiveSkill actorPassiveSkill = _1.BattleActor._0024JeC();
+		ActorPassiveSkill actorPassiveSkill = _1.BattleActor._0024fIC();
 		if (actorPassiveSkill != null)
 		{
-			num = actorPassiveSkill._0024BoC();
+			num = actorPassiveSkill._0024YsC();
 		}
 		UpdateTalentSkillInfo(_1.TalentPassiveSkillId, num);
 		UpdateSkillInfo(list, list2, _1, m_isGiant, _1);
@@ -191,12 +191,12 @@ public class SkillDescUIController : UIControllerBase
 		if (_1 != null)
 		{
 			m_actorInfo = null;
-			m_isGiant = _1._0024mGd().IsGiantism;
+			m_isGiant = _1._0024Old().IsGiantism;
 			m_isListPosRight = _1;
 			m_isDivineWeaponSkill = false;
-			UpdateTalentSkillInfo(_1._0024ckC(), 0);
-			IEnumerable<int> enumerable = _1._0024OCC();
-			IEnumerable<int> enumerable2 = _1._0024sCC();
+			UpdateTalentSkillInfo(_1._0024YoC(), 0);
+			IEnumerable<int> enumerable = _1._0024khC();
+			IEnumerable<int> enumerable2 = _1._0024NhC();
 			UpdateSkillInfo(enumerable, enumerable2, null, m_isGiant, _1);
 			gameObject.SetActiveSafely(_1: true);
 			m_positionUIState.SetToUIStateExtra(_1 ? "Right" : "Left");
@@ -225,7 +225,7 @@ public class SkillDescUIController : UIControllerBase
 			m_isListPosRight = true;
 			m_isDivineWeaponSkill = true;
 			int skillUnitId = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterBaseInfo(_1.CharacterId).Weapon.DivineWeaponInfo.SkillUnitId;
-			int num = _1.BattleActor._0024mI().m_divineWeaponUnitInfo._0024VFb();
+			int num = _1.BattleActor._0024mI().m_divineWeaponUnitInfo._0024yFb();
 			if (m_divineWeaponSkillDescUIController != null)
 			{
 				m_divineWeaponSkillDescUIController.UpdateDivineWeaponSkillInfo(skillUnitId, num);
@@ -288,7 +288,7 @@ public class SkillDescUIController : UIControllerBase
 		m_isListPosRight = _1;
 		try
 		{
-			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024ege());
+			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1._0024qme());
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSBSectHuanShouBaseInfo.CharId);
 			UpdateTalentSkillInfo(configDataCharacterInfo.StarSkillIdList.FirstOrDefault(), 0);
 			UpdateSkillInfo(configDataCharacterInfo.InitSkillIdList, configDataCharacterInfo.InitPassiveSkillIdList, null, m_isGiant, _1: false);
@@ -311,18 +311,18 @@ public class SkillDescUIController : UIControllerBase
 		}
 		m_actorInfo = null;
 		m_isListPosRight = _1;
-		if (BattleStaticVar.mainBattle._0024zQC(_1.ControllerId, _1.CardInstanceId) is BattleActorChar battleActorChar)
+		if (BattleStaticVar.mainBattle._0024BVC(_1.ControllerId, _1.CardInstanceId) is BattleActorChar battleActorChar)
 		{
 			int? num = battleActorChar._0024hi();
 			m_positiveSkillList.Clear();
 			m_passiveSkillList.Clear();
-			foreach (ActorSkillBase item in battleActorChar._0024JCC())
+			foreach (ActorSkillBase item in battleActorChar._0024fhC())
 			{
-				if (item._0024OoC())
+				if (item._0024LSC())
 				{
 					continue;
 				}
-				int num2 = item._0024AoC();
+				int num2 = item._0024XsC();
 				if (ConfigDataLoader.Instance.IsHomologySkill(num2))
 				{
 					int homologySkillParentIdByChildId = ConfigDataLoader.Instance.GetHomologySkillParentIdByChildId(num2);
@@ -333,12 +333,12 @@ public class SkillDescUIController : UIControllerBase
 				}
 				else
 				{
-					m_positiveSkillList.Add(item._0024AoC());
+					m_positiveSkillList.Add(item._0024XsC());
 				}
 			}
-			foreach (ActorPassiveSkill item2 in battleActorChar._0024ydC())
+			foreach (ActorPassiveSkill item2 in battleActorChar._0024THC())
 			{
-				m_passiveSkillList.Add(item2._0024AoC());
+				m_passiveSkillList.Add(item2._0024XsC());
 			}
 			UpdateTalentSkillInfo(num.GetValueOrDefault(), 0);
 			UpdateSkillInfo(m_positiveSkillList, m_passiveSkillList, null, false, false);
@@ -346,10 +346,10 @@ public class SkillDescUIController : UIControllerBase
 		else
 		{
 			IStaticActor staticActor = null;
-			staticActor = ((_1.CardType != SouShenCardType.SouShenCardType_Character) ? GameStaticVar.gamePlayer._0024Xwd(_1.CardConfigId) : GameStaticVar.gamePlayer._0024xwd(_1.CardConfigId));
+			staticActor = ((_1.CardType != SouShenCardType.SouShenCardType_Character) ? GameStaticVar.gamePlayer._0024HbD(_1.CardConfigId) : GameStaticVar.gamePlayer._0024hbD(_1.CardConfigId));
 			if (staticActor != null)
 			{
-				int? num3 = staticActor._0024ckC();
+				int? num3 = staticActor._0024YoC();
 				m_positiveSkillList.Clear();
 				m_passiveSkillList.Clear();
 				ConfigDataCharacterInfo characterInfoConfig = _1.CharacterInfoConfig;
@@ -439,8 +439,8 @@ public class SkillDescUIController : UIControllerBase
 			}
 			if (_1 != null)
 			{
-				ActorSkillBase actorSkillBase = _1._0024lTb(item);
-				int num2 = _1._0024MTb(item);
+				ActorSkillBase actorSkillBase = _1._0024PTb(item);
+				int num2 = _1._0024rTb(item);
 				if (actorSkillBase != null)
 				{
 					m_skillItems.get_Item(num).UpdatePositiveSkillInfo(actorSkillBase, num2, _1, _1, _1);
@@ -468,10 +468,10 @@ public class SkillDescUIController : UIControllerBase
 			}
 			if (_1 != null)
 			{
-				ActorPassiveSkill actorPassiveSkill = _1._0024nTb(item2);
+				ActorPassiveSkill actorPassiveSkill = _1._0024RTb(item2);
 				if (actorPassiveSkill != null)
 				{
-					m_skillItems.get_Item(num).UpdatePassiveSkillInfo(actorPassiveSkill, actorPassiveSkill._0024BoC(), _1, _1, _1);
+					m_skillItems.get_Item(num).UpdatePassiveSkillInfo(actorPassiveSkill, actorPassiveSkill._0024YsC(), _1, _1, _1);
 				}
 				else
 				{
@@ -520,7 +520,7 @@ public class SkillDescUIController : UIControllerBase
 				ISkill skill = null;
 				if (m_actorInfo != null)
 				{
-					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024nTb(_1)) : ((ISkill)m_actorInfo._0024lTb(_1)));
+					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024RTb(_1)) : ((ISkill)m_actorInfo._0024PTb(_1)));
 				}
 				if (skill != null)
 				{

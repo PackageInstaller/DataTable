@@ -1,3 +1,5 @@
+using BlackJack.ProjectU;
+using BlackJack.ProjectU.Common;
 using UnityEngine;
 
 public class CursorComp : MonoBehaviour
@@ -8,7 +10,7 @@ public class CursorComp : MonoBehaviour
 
 	private void Start()
 	{
-		Object.Destroy(gameObject);
+		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.SDK_WEBVIEW, OpenWebview);
 	}
 
 	private void OpenWebview(bool _1)

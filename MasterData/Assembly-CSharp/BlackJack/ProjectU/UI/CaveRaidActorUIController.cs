@@ -48,7 +48,7 @@ public class CaveRaidActorUIController : ScrollItemBaseUIController
 	public void UpdateView(int _1)
 	{
 		m_actorId = _1;
-		CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor);
+		CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor);
 		m_actorCtrl.Initialize(characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 	}
 

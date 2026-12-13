@@ -165,9 +165,9 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 	public bool IsFirstEnter()
 	{
 		ILBOperationalActivityBase snakeActivityInfo = GreenSnakeUtils.GetSnakeActivityInfo();
-		if (snakeActivityInfo != null && !m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024dCe()))
+		if (snakeActivityInfo != null && !m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024pIe()))
 		{
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024dCe());
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_GreenSnake, snakeActivityInfo._0024pIe());
 			return true;
 		}
 		return false;
@@ -217,7 +217,7 @@ public class GreenSnakeEntryUITask(string _1) : UITask(typeof(GreenSnakeEntryUIT
 
 	private void StartStore()
 	{
-		int num = GreenSnakeUtils.GetSnakeActivityInfo()?._0024dCe() ?? 0;
+		int num = GreenSnakeUtils.GetSnakeActivityInfo()?._0024pIe() ?? 0;
 		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(num);
 		if (!storeId.HasValue)
 		{

@@ -111,7 +111,7 @@ public sealed class ConfigDataTianDiCollectXunTianJiInfo : IMessage<ConfigDataTi
 		}
 	}
 
-	public string SectionName => ConfigDataUtils._0024kGb(SectionNameKey);
+	public string SectionName => ConfigDataUtils._0024MGb(SectionNameKey);
 
 	[DebuggerNonUserCode]
 	public string ChapterNameKey
@@ -126,7 +126,7 @@ public sealed class ConfigDataTianDiCollectXunTianJiInfo : IMessage<ConfigDataTi
 		}
 	}
 
-	public string ChapterName => ConfigDataUtils._0024kGb(ChapterNameKey);
+	public string ChapterName => ConfigDataUtils._0024MGb(ChapterNameKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTianDiCollectXunTianJiInfo()

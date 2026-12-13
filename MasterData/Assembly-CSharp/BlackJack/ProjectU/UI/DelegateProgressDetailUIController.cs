@@ -66,23 +66,23 @@ public class DelegateProgressDetailUIController : UIControllerBase
 	{
 		ClearMissionTime();
 		List<int> list = new List<int>();
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
 		{
-			if (list.Contains(item._0024elD()) || DelegateUIUtility.IsMissionAssist(item._0024elD()))
+			if (list.Contains(item._0024uqD()) || DelegateUIUtility.IsMissionAssist(item._0024uqD()))
 			{
 				continue;
 			}
-			list.Add(item._0024elD());
-			if (!item._0024HlD())
+			list.Add(item._0024uqD());
+			if (!item._0024XqD())
 			{
-				int num = (int)(item._0024FlD() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds;
+				int num = (int)(item._0024VqD() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds;
 				if (num > 0)
 				{
 					AddMissionTime(num);
 				}
 			}
 		}
-		foreach (PendingDelegateMissionInfo item2 in GameStaticVar.gamePlayer._0024ClD())
+		foreach (PendingDelegateMissionInfo item2 in GameStaticVar.gamePlayer._0024SqD())
 		{
 			ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item2.Id);
 			if (configDataDelegateMissionInfo != null)
@@ -107,7 +107,7 @@ public class DelegateProgressDetailUIController : UIControllerBase
 
 	private void AddMissionTime(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024EKD();
+		int num = GameStaticVar.gamePlayer._0024UPD();
 		int num2 = int.MaxValue;
 		int num3 = -1;
 		for (int i = 0; i < num; i++)
@@ -126,7 +126,7 @@ public class DelegateProgressDetailUIController : UIControllerBase
 
 	private int GetMaxMissionTime()
 	{
-		int num = GameStaticVar.gamePlayer._0024EKD();
+		int num = GameStaticVar.gamePlayer._0024UPD();
 		int num2 = int.MinValue;
 		for (int i = 0; i < num; i++)
 		{

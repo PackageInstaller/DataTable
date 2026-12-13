@@ -12,7 +12,7 @@ public static class ConfigDataCopySkillDeleteBufInfoReflection
 
 	static ConfigDataCopySkillDeleteBufInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiZDb25maWdEYXRhQ29weVNraWxsRGVsZXRlQnVmSW5mby5wcm90bxIUQmxh\n            Y2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1\n            YkRhdGFEZWZpbmUucHJvdG8iZQogQ29uZmlnRGF0YUNvcHlTa2lsbERlbGV0\n            ZUJ1ZkluZm8SCgoCSUQYAiABKAUSNQoKQ2F0ZWdvcmllcxgDIAMoDjIhLkJs\n            YWNrSmFjay5Db25maWdEYXRhLkJ1ZkNhdGVnb3J5YgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiZDb25maWdEYXRhQ29weVNraWxsRGVsZXRlQnVmSW5mby5wcm90bxIUQmxh\r\n            Y2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1\r\n            YkRhdGFEZWZpbmUucHJvdG8iZQogQ29uZmlnRGF0YUNvcHlTa2lsbERlbGV0\r\n            ZUJ1ZkluZm8SCgoCSUQYAiABKAUSNQoKQ2F0ZWdvcmllcxgDIAMoDjIhLkJs\r\n            YWNrSmFjay5Db25maWdEYXRhLkJ1ZkNhdGVnb3J5YgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

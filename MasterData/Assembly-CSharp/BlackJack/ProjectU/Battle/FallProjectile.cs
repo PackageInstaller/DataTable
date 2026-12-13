@@ -43,7 +43,7 @@ public class FallProjectile : ProjectileBase
 		SceneActorBase component = _1.GetComponent<SceneActorBase>();
 		if (component != null && component.BoneBinder != null)
 		{
-			m_targetTransform = component.BoneBinder._0024fub(_1);
+			m_targetTransform = component.BoneBinder._0024Jub(_1);
 		}
 		m_projectileTrans.SetActiveSafely(_1: false);
 		m_trailEffectHelper = m_projectileTrans.GetComponent<TrailEffectHelper>();

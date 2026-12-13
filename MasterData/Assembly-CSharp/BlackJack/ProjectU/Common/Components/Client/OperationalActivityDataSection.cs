@@ -12,13 +12,13 @@ public class OperationalActivityDataSection : OperationalActivityDataSectionBase
 		OperationalActivityDataSectionNtf operationalActivityDataSectionNtf = _1 as OperationalActivityDataSectionNtf;
 		foreach (ProOperationalActivityInfo info in operationalActivityDataSectionNtf.Infos)
 		{
-			OperationalActivityInfoBase operationalActivityInfoBase = PBTransformer._0024TBB(info);
+			OperationalActivityInfoBase operationalActivityInfoBase = PBTransformer._0024hcB(info);
 			if (operationalActivityInfoBase != null)
 			{
 				m_operationalActivityInfos.Add(operationalActivityInfoBase);
 			}
 		}
 		m_isBackFlowClosed = operationalActivityDataSectionNtf.IsBackFlowClosed;
-		_0024jcb((ushort)operationalActivityDataSectionNtf.Version, (ushort)operationalActivityDataSectionNtf.Version);
+		_0024Kcb((ushort)operationalActivityDataSectionNtf.Version, (ushort)operationalActivityDataSectionNtf.Version);
 	}
 }

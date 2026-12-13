@@ -14,16 +14,16 @@ public class LightProbeBaker : MonoBehaviour
 
 	public int miCount;
 
-	public void _0024pob()
+	public void _0024Sob()
 	{
 		if (LightmapSettings.lightProbes != mLightProbes)
 		{
 			LightmapSettings.lightProbes = mLightProbes;
 		}
-		_0024Pob(LightmapSettings.lightProbes != null);
+		_0024tob(LightmapSettings.lightProbes != null);
 	}
 
-	public static void _0024Pob(bool _1)
+	public static void _0024tob(bool _1)
 	{
 		if (_1)
 		{
@@ -40,7 +40,7 @@ public class LightProbeBaker : MonoBehaviour
 	{
 		if (mbAutoActive && mLightProbes != null)
 		{
-			_0024pob();
+			_0024Sob();
 		}
 	}
 
@@ -48,13 +48,13 @@ public class LightProbeBaker : MonoBehaviour
 	{
 		if (mbAutoActive && mLightProbes != null)
 		{
-			_0024qob();
+			_0024Tob();
 		}
 	}
 
-	public static void _0024qob()
+	public static void _0024Tob()
 	{
 		LightmapSettings.lightProbes = null;
-		_0024Pob(_1: false);
+		_0024tob(_1: false);
 	}
 }

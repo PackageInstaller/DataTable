@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class QualityMaterial : MonoBehaviour, IQualityInterface
 {
-	private Renderer _0024JwA;
+	private Renderer _0024AyA;
 
 	public Material[] mMaterials = new Material[3];
 
@@ -12,24 +12,24 @@ public class QualityMaterial : MonoBehaviour, IQualityInterface
 	{
 		if (mMaterials != null && _1 < mMaterials.Length && mMaterials[_1] != null)
 		{
-			_0024JwA.material = mMaterials[_1];
+			_0024AyA.material = mMaterials[_1];
 		}
 	}
 
 	public void RegisterQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, ChangeQuality);
 	}
 
 	public void RemoveQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, ChangeQuality);
 	}
 
 	private void Awake()
 	{
-		_0024JwA = GetComponent<Renderer>();
-		if (_0024JwA != null)
+		_0024AyA = GetComponent<Renderer>();
+		if (_0024AyA != null)
 		{
 			RegisterQualityChange();
 			ChangeQuality((int)Singleton<QualityManager>.Instance.CurrentQuality);
@@ -38,7 +38,7 @@ public class QualityMaterial : MonoBehaviour, IQualityInterface
 
 	private void OnDestroy()
 	{
-		if (_0024JwA != null)
+		if (_0024AyA != null)
 		{
 			RemoveQualityChange();
 		}

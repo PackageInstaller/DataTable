@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class CatmullRom
 {
-	public static Vector3 _0024Hqb(Vector2[] _1, float _1)
+	public static Vector3 _0024lqb(Vector2[] _1, float _1)
 	{
 		Vector2[] array = new Vector2[_1.Length + 2];
 		array[0] = _1[0];
@@ -13,10 +13,10 @@ public class CatmullRom
 		{
 			array[i + 1] = _1[i];
 		}
-		return _0024Iqb(array, _1);
+		return _0024mqb(array, _1);
 	}
 
-	public static Vector3 _0024iqb(Vector3[] _1, float _1)
+	public static Vector3 _0024Lqb(Vector3[] _1, float _1)
 	{
 		Vector3[] array = new Vector3[_1.Length + 2];
 		array[0] = _1[0];
@@ -25,10 +25,10 @@ public class CatmullRom
 		{
 			array[i + 1] = _1[i];
 		}
-		return _0024jqb(array, _1);
+		return _0024Mqb(array, _1);
 	}
 
-	public static Vector3 _0024Iqb(Vector2[] _1, float _1)
+	public static Vector3 _0024mqb(Vector2[] _1, float _1)
 	{
 		int num = _1.Length - 3;
 		int num2 = Mathf.Min(Mathf.FloorToInt(_1 * (float)num), num - 1);
@@ -40,7 +40,7 @@ public class CatmullRom
 		return 0.5f * ((-vector + 3f * vector2 - 3f * vector3 + vector4) * (num3 * num3 * num3) + (2f * vector - 5f * vector2 + 4f * vector3 - vector4) * (num3 * num3) + (-vector + vector3) * num3 + 2f * vector2);
 	}
 
-	public static Vector3 _0024jqb(Vector3[] _1, float _1)
+	public static Vector3 _0024Mqb(Vector3[] _1, float _1)
 	{
 		int num = _1.Length - 3;
 		int num2 = Mathf.Min(Mathf.FloorToInt(_1 * (float)num), num - 1);

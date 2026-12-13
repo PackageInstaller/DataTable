@@ -162,7 +162,7 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string LevelNameStrKey
@@ -177,7 +177,7 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 		}
 	}
 
-	public string LevelName => ConfigDataUtils._0024kGb(LevelNameStrKey);
+	public string LevelName => ConfigDataUtils._0024MGb(LevelNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -192,7 +192,7 @@ public sealed class ConfigDataSBSectReputationInfo : IMessage<ConfigDataSBSectRe
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	public static ConfigDataSBSectReputationSeasonInfo GetSBSectReputationSeasonInfo(int _1)
 	{

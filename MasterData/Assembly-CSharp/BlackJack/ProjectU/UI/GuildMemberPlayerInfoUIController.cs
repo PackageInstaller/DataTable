@@ -70,10 +70,10 @@ public class GuildMemberPlayerInfoUIController : MonoBehaviour
 		m_vp.GetComponent<CommonUIStateController>().SetToUIStateExtra((titleByUserId == GuildTitle.ViceChairman) ? "RevokeVp" : "SetVp");
 		m_vp.SetActiveSafely(flag);
 		m_transfer.SetActiveSafely(flag && titleByUserId == GuildTitle.ViceChairman);
-		m_transfer.transform.Find("Text").GetComponent<Text>().text = ((_1 == GuildUIUtil.GetDemiseTargetId()) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildCancelTransfer) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildTransfer));
+		m_transfer.transform.Find("Text").GetComponent<Text>().text = ((_1 == GuildUIUtil.GetDemiseTargetId()) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildCancelTransfer) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildTransfer));
 		m_impeach.SetActiveSafely((flag2 | flag3) && titleByUserId == GuildTitle.Chairman);
-		m_pvpButton.SetActiveSafely(_1 != GameStaticVar.gamePlayer._0024PeD());
-		m_pvpAreaButton.SetActiveSafely(_1 != GameStaticVar.gamePlayer._0024PeD());
+		m_pvpButton.SetActiveSafely(_1 != GameStaticVar.gamePlayer._0024ojD());
+		m_pvpAreaButton.SetActiveSafely(_1 != GameStaticVar.gamePlayer._0024ojD());
 	}
 
 	private void OnKickOutBtnClick()

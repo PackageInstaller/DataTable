@@ -138,7 +138,7 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.UpdatePanel);
 			m_guildInfoList = GuildBattleUtil.GetGuildBattleRankList();
-			int gradeScore = m_playerContext.GamePlayer._0024HSd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore;
+			int gradeScore = m_playerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore;
 			int  = 0;
 			GuildBattleUtil.ParseGradeScore(gradeScore, out m_curGrade, out );
 			if (!m_isShowTab)
@@ -254,7 +254,7 @@ public class GuildBattleRewardUITask(string _1) : UITask(_1)
 			{
 				if (_1 is UIIntentCustom uIIntentCustom2)
 				{
-					uIIntentCustom2.SetParam(ParamKey_ShowTab, m_playerContext.GamePlayer._0024HSd().InBattle());
+					uIIntentCustom2.SetParam(ParamKey_ShowTab, m_playerContext.GamePlayer._0024mxd().InBattle());
 				}
 				_1(obj: true);
 			}

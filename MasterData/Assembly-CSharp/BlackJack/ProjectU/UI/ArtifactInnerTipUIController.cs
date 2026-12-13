@@ -131,9 +131,9 @@ public class ArtifactInnerTipUIController : UIControllerBase
 
 	public StaticActor StaticActor { get; set; }
 
-	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024rGd(UnitInfoConf.ID);
+	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024Tld(UnitInfoConf.ID);
 
-	public bool IsLock => !StaticActor._0024tGd(DivineWeaponEnhanceUnitInfo);
+	public bool IsLock => !StaticActor._0024Vld(DivineWeaponEnhanceUnitInfo);
 
 	public ConfigDataDivineWeaponEnhanceUnitInfo UnitInfoConf { get; protected set; }
 
@@ -148,7 +148,7 @@ public class ArtifactInnerTipUIController : UIControllerBase
 	public void UpdateView(StaticActor _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, GameObject _1, CharacterMode _1)
 	{
 		StaticActor = _1;
-		m_charId = _1._0024QeC();
+		m_charId = _1._0024MIC();
 		UnitInfoConf = _1;
 		m_mode = _1;
 		ShowInternal(_1);
@@ -187,8 +187,8 @@ public class ArtifactInnerTipUIController : UIControllerBase
 
 	private void ShowInternal(ConfigDataDivineWeaponEnhanceUnitInfo _1)
 	{
-		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = StaticActor._0024qjd();
-		staticActorCompDivineWeapon._0024RGd();
+		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = StaticActor._0024tNd();
+		staticActorCompDivineWeapon._0024uld();
 		int num = ((DivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : DivineWeaponEnhanceUnitInfo.Level);
 		ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = DivineWeaponEnhanceUnitInfo.GetLevelConf(num);
 		if (levelConf == null)
@@ -196,7 +196,7 @@ public class ArtifactInnerTipUIController : UIControllerBase
 			Debug.LogError("in ShowInternal, levelConf error!，UnitId is " + _1.ID + "   level is " + num);
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(levelConf.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(levelConf.NameStrKey);
 		m_scrollRect.normalizedPosition = Vector2.one;
 		m_slotSmall.SetActiveSafely(_1: false);
 		m_slotCenter.SetActiveSafely(_1: false);
@@ -238,7 +238,7 @@ public class ArtifactInnerTipUIController : UIControllerBase
 			CommonUIStateController component3 = m_slotCenter.GetComponent<CommonUIStateController>();
 			if ((bool)component3)
 			{
-				component3.SetToUIStateExtra((StaticActor._0024FJC() == 0) ? "Gray" : "Normal");
+				component3.SetToUIStateExtra((StaticActor._0024coC() == 0) ? "Gray" : "Normal");
 			}
 		}
 		m_quenchGroup.SetActiveSafely(_1: false);
@@ -252,7 +252,7 @@ public class ArtifactInnerTipUIController : UIControllerBase
 			m_text_Locked.SetActiveSafely(_1: false);
 			ShowUnLock(_1);
 		}
-		else if (StaticActor._0024uGd(staticActorCompDivineWeapon._0024rGd(_1.ID)))
+		else if (StaticActor._0024Wld(staticActorCompDivineWeapon._0024Tld(_1.ID)))
 		{
 			string text = ((_1.UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_StarCrystalUnit) ? "Done" : "Finish");
 			m_rsualtGroupNew.SetToUIStateExtra(text, true);
@@ -291,7 +291,7 @@ public class ArtifactInnerTipUIController : UIControllerBase
 		int _2 = 0;
 		ArtifactUtils.GetEnhanceGroupTypAndIndex(StaticActor, UnitInfoConf, ref , ref _2);
 		int _3 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024bHD(m_charId, , _2, out _3);
+		bool flag = GameStaticVar.gamePlayer._0024rMD(m_charId, , _2, out _3);
 		CommonUIStateController component = m_confirmButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
@@ -315,7 +315,7 @@ public class ArtifactInnerTipUIController : UIControllerBase
 		foreach (DivineWeaponEnhanceUnitUnlockCond unlockCondition in _1.UnlockConditions)
 		{
 			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(unlockCondition.UnitId);
-			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = StaticActor._0024rGd(unlockCondition.UnitId);
+			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = StaticActor._0024Tld(unlockCondition.UnitId);
 			bool flag = false;
 			if (characterDivineWeaponEnhanceUnitInfo != null && characterDivineWeaponEnhanceUnitInfo.Level >= unlockCondition.Level)
 			{
@@ -347,18 +347,18 @@ public class ArtifactInnerTipUIController : UIControllerBase
 		}
 		else if (_1.UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_SkillUnit)
 		{
-			int num = (IsLock ? 1 : StaticActor._0024FJC());
+			int num = (IsLock ? 1 : StaticActor._0024coC());
 			num = ((num <= 0) ? 1 : num);
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf3 = DivineWeaponEnhanceUnitInfo.GetLevelConf(num);
 			m_descText1.SetActiveSafely(_1: true);
-			m_descText1.text = ConfigDataUtils._0024kGb(levelConf3.DescStrKey);
+			m_descText1.text = ConfigDataUtils._0024MGb(levelConf3.DescStrKey);
 		}
 		else
 		{
 			int num2 = ((DivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : DivineWeaponEnhanceUnitInfo.Level);
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf4 = DivineWeaponEnhanceUnitInfo.GetLevelConf(num2);
 			m_descText1.SetActiveSafely(_1: true);
-			m_descText1.text = ConfigDataUtils._0024kGb(levelConf4.DescStrKey);
+			m_descText1.text = ConfigDataUtils._0024MGb(levelConf4.DescStrKey);
 		}
 	}
 

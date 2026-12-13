@@ -139,7 +139,7 @@ public class MissionUIController : UIControllerBase
 		m_missions.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase item2 in _1)
 		{
-			int item = item2._0024GBe();
+			int item = item2._0024SHe();
 			if (m_missions.Contains(item))
 			{
 				Debug.LogError("[DailyMisisonError] 任务列表中任务重复, MissionID: " + item);
@@ -156,13 +156,13 @@ public class MissionUIController : UIControllerBase
 		m_allCompletedMissions = _1;
 		UpdateInfo(m_missionType, 0, _1: true, _1);
 		int dailyMissionCanGetRewardCount = MissionUITask.GetDailyMissionCanGetRewardCount();
-		int count = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024FBe().MissionType == MissionType.MissionType_Achievements && iLBGamePlayerProcessingMissionBase._0024hBe()).Count;
-		int count2 = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024FBe().MissionType == MissionType.MissionType_Challenge && iLBGamePlayerProcessingMissionBase._0024hBe()).Count;
+		int count = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024RHe().MissionType == MissionType.MissionType_Achievements && iLBGamePlayerProcessingMissionBase._0024tHe()).Count;
+		int count2 = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024RHe().MissionType == MissionType.MissionType_Challenge && iLBGamePlayerProcessingMissionBase._0024tHe()).Count;
 		int scoreMissionCanGetRewardCount = GetScoreMissionCanGetRewardCount();
 		dailyMissionCanGetRewardCount += scoreMissionCanGetRewardCount;
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MISSION_DAILY, dailyMissionCanGetRewardCount);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MISSION_ACHIEVEMENT, count);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MISSION_CHALLENGE, count2);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MISSION_DAILY, dailyMissionCanGetRewardCount);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MISSION_ACHIEVEMENT, count);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MISSION_CHALLENGE, count2);
 	}
 
 	public UIProcess CreateShowUIProcess()
@@ -191,19 +191,19 @@ public class MissionUIController : UIControllerBase
 		m_processeMissionsDic.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase allProcessingMission in m_allProcessingMissions)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024FBe();
-			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != _1 || (!allProcessingMission._0024hBe() && configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024RHe();
+			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != _1 || (!allProcessingMission._0024tHe() && configDataMissionInfo.IsClientHide))
 			{
 				continue;
 			}
-			if (allProcessingMission._0024hBe())
+			if (allProcessingMission._0024tHe())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (m_completeMissionsDic.ContainsKey(groupId))
 					{
-						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024GBe() > configDataMissionInfo.ID)
+						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024SHe() > configDataMissionInfo.ID)
 						{
 							m_completeMissionsDic.set_Item(groupId, allProcessingMission);
 						}
@@ -224,7 +224,7 @@ public class MissionUIController : UIControllerBase
 			{
 				if (m_processeMissionsDic.ContainsKey(groupId2))
 				{
-					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024GBe() > configDataMissionInfo.ID)
+					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024SHe() > configDataMissionInfo.ID)
 					{
 						m_processeMissionsDic.set_Item(groupId2, allProcessingMission);
 					}
@@ -294,8 +294,8 @@ public class MissionUIController : UIControllerBase
 		{
 			return false;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024Wtd(_1);
-		bool flag2 = projectUPlayerContext.GamePlayer._0024wtd() >= _1;
+		bool flag = projectUPlayerContext.GamePlayer._0024Gyd(_1);
+		bool flag2 = projectUPlayerContext.GamePlayer._0024gyd() >= _1;
 		return !flag & flag2;
 	}
 
@@ -305,12 +305,12 @@ public class MissionUIController : UIControllerBase
 		{
 			return null;
 		}
-		return ConfigDataDailyMissionScoreRewardInfo.GetRewardInfo(projectUPlayerContext.GamePlayer._0024ASD());
+		return ConfigDataDailyMissionScoreRewardInfo.GetRewardInfo(projectUPlayerContext.GamePlayer._0024sXD());
 	}
 
 	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		return _1._0024FBe().SortId - _1._0024FBe().SortId;
+		return _1._0024RHe().SortId - _1._0024RHe().SortId;
 	}
 
 	private void OnPoolObjectCreated(string _1, GameObject _1)

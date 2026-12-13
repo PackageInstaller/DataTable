@@ -9,7 +9,7 @@ namespace BlackJack.ProjectU.Common;
 public class BagItem
 {
 	[CompilerGenerated]
-	private long _0024UY;
+	private long _0024XY;
 
 	public ItemType m_type;
 
@@ -18,7 +18,7 @@ public class BagItem
 	public int m_count;
 
 	[CompilerGenerated]
-	private bool _0024vY;
+	private bool _0024yY;
 
 	[JsonIgnore]
 	public ConfigDataItemInfo m_cfg;
@@ -28,12 +28,12 @@ public class BagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024UY;
+			return _0024XY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UY = value;
+			_0024XY = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class BagItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024vY;
+			return _0024yY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vY = value;
+			_0024yY = value;
 		}
 	}
 
@@ -74,7 +74,7 @@ public class BagItem
 		m_type = _1;
 		m_itemId = _1;
 		m_count = 1;
-		_0024sDb();
+		_0024TDb();
 	}
 
 	public BagItem(ItemType _1, int _1, int _1)
@@ -82,7 +82,7 @@ public class BagItem
 		m_type = _1;
 		m_itemId = _1;
 		m_count = _1;
-		_0024sDb();
+		_0024TDb();
 	}
 
 	public BagItem(BagItem _1)
@@ -90,15 +90,15 @@ public class BagItem
 		m_type = _1.m_type;
 		m_itemId = _1.m_itemId;
 		m_count = _1.m_count;
-		_0024sDb();
+		_0024TDb();
 	}
 
-	private void _0024sDb()
+	private void _0024TDb()
 	{
-		InstanceId = _0024TDb(m_type, m_itemId);
+		InstanceId = _0024vDb(m_type, m_itemId);
 	}
 
-	public bool _0024SDb()
+	public bool _0024uDb()
 	{
 		return this is InstanceBagItem;
 	}
@@ -108,12 +108,12 @@ public class BagItem
 		return "Type:" + m_type.ToString() + " Id:" + m_itemId + " Count:" + m_count + " instanceId:" + InstanceId + " IsLock:" + IsLocked;
 	}
 
-	public static int _0024tDb(BagItem _1, BagItem _1)
+	public static int _0024UDb(BagItem _1, BagItem _1)
 	{
 		return _1.m_itemId.CompareTo(_1.m_itemId);
 	}
 
-	public virtual BagItem _0024bCd()
+	public virtual BagItem _0024dhd()
 	{
 		return new BagItem(m_type, m_itemId, m_count)
 		{
@@ -121,7 +121,7 @@ public class BagItem
 		};
 	}
 
-	public static long _0024TDb(ItemType _1, int _1)
+	public static long _0024vDb(ItemType _1, int _1)
 	{
 		return ((long)_1 << 32) | (uint)_1;
 	}

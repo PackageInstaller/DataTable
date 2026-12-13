@@ -9,7 +9,7 @@ public static class AtlasUtils
 {
 	public static bool IsAtlasItemOpen(int _1)
 	{
-		return ControllerUtility.PlayerContext.GamePlayer._0024TOd().FirstOrDefault((int num) => num == _1) != 0;
+		return ControllerUtility.PlayerContext.GamePlayer._0024Xtd().FirstOrDefault((int num) => num == _1) != 0;
 	}
 
 	public static void SetAtlasEnchantmentRareBg(Image _1, Rarity _1)

@@ -7,30 +7,30 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefenceOrganInfo
 {
 	[CompilerGenerated]
-	private int _0024RpA;
+	private int _0024cqA;
 
 	[CompilerGenerated]
-	private int _0024spA;
+	private int _0024CqA;
 
 	[CompilerGenerated]
-	private Grid2D _0024SpA;
+	private Grid2D _0024dqA;
 
 	public List<int> Bufs = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024tpA;
+	private int _0024DqA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RpA;
+			return _0024cqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RpA = value;
+			_0024cqA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class SBSectDefenceOrganInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024spA;
+			return _0024CqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024spA = value;
+			_0024CqA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class SBSectDefenceOrganInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SpA;
+			return _0024dqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SpA = value;
+			_0024dqA = value;
 		}
 	}
 
@@ -67,16 +67,16 @@ public class SBSectDefenceOrganInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tpA;
+			return _0024DqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tpA = value;
+			_0024DqA = value;
 		}
 	}
 
-	public SBSectDefenceOrganInfo _0024mlb()
+	public SBSectDefenceOrganInfo _0024Plb()
 	{
 		SBSectDefenceOrganInfo sBSectDefenceOrganInfo = new SBSectDefenceOrganInfo();
 		sBSectDefenceOrganInfo.Id = Id;
@@ -87,16 +87,16 @@ public class SBSectDefenceOrganInfo
 		return sBSectDefenceOrganInfo;
 	}
 
-	public ConfigDataSelfBuildSectOrganInfo _0024Mlb()
+	public ConfigDataSelfBuildSectOrganInfo _0024qlb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(Id);
 	}
 
-	public static bool _0024nlb(SBSectDefenceOrganInfo _1, SBSectDefenceOrganInfo _1)
+	public static bool _0024Qlb(SBSectDefenceOrganInfo _1, SBSectDefenceOrganInfo _1)
 	{
-		if (_1.Id == _1.Id && _1.Level == _1.Level && Grid2D._0024ZEb(_1.Position, _1.Position))
+		if (_1.Id == _1.Id && _1.Level == _1.Level && Grid2D._0024bfb(_1.Position, _1.Position))
 		{
-			return BattleHepler._0024Neb(_1.Bufs, _1.Bufs);
+			return BattleHepler._0024peb(_1.Bufs, _1.Bufs);
 		}
 		return false;
 	}
@@ -109,7 +109,7 @@ public class SBSectDefenceOrganInfo
 		}
 		if (ActorId == sBSectDefenceOrganInfo.ActorId)
 		{
-			return _0024nlb(this, sBSectDefenceOrganInfo);
+			return _0024Qlb(this, sBSectDefenceOrganInfo);
 		}
 		return false;
 	}

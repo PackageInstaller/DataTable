@@ -55,7 +55,7 @@ public class CaveRaidDialogUIController : UIControllerBase
 	{
 		m_canClick = true;
 		ConfigDataMountainDialogEventInfo configDataMountainDialogEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainDialogEventInfo(_1.EventId);
-		if (string.IsNullOrEmpty(ConfigDataUtils._0024kGb(configDataMountainDialogEventInfo.TextStrKey)))
+		if (string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataMountainDialogEventInfo.TextStrKey)))
 		{
 			m_boxStateCtrl.SetActiveSafely(_1: false);
 		}
@@ -63,7 +63,7 @@ public class CaveRaidDialogUIController : UIControllerBase
 		{
 			m_boxStateCtrl.SetActiveSafely(_1: true);
 			m_boxStateCtrl.SetToUIStateExtra("Show");
-			m_text.text = ConfigDataUtils._0024kGb(configDataMountainDialogEventInfo.TextStrKey);
+			m_text.text = ConfigDataUtils._0024MGb(configDataMountainDialogEventInfo.TextStrKey);
 		}
 		m_itemStateCtrl.SetToUIStateExtra("Show");
 		m_itemPool.ReleaseAll();
@@ -119,7 +119,7 @@ public class CaveRaidDialogUIController : UIControllerBase
 	{
 		if (_1.MountainItemId > 0)
 		{
-			return (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024KcD<BagItem>(ItemType.ItemType_MountainArtifact, _1.MountainItemId) != null;
+			return (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024jhD<BagItem>(ItemType.ItemType_MountainArtifact, _1.MountainItemId) != null;
 		}
 		return true;
 	}

@@ -55,17 +55,17 @@ public class BattleFormationFaBaoGroupUIController : UIControllerBase
 
 	public void UpdateInfo()
 	{
-		int num = GameStaticVar.gamePlayer._0024cRd();
+		int num = GameStaticVar.gamePlayer._0024gwd();
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(num).CarrySlots)
 		{
 			int slotId = carrySlot.SlotId;
 			if (m_items.TryGetValue(slotId, out var value))
 			{
-				bool flag = GameStaticVar.gamePlayer._0024NnD(slotId);
+				bool flag = GameStaticVar.gamePlayer._0024DSD(slotId);
 				int num2 = -1;
 				if (flag)
 				{
-					num2 = GameStaticVar.gamePlayer._0024onD(slotId);
+					num2 = GameStaticVar.gamePlayer._0024eSD(slotId);
 				}
 				value.UpdateInfo(flag, num2, slotId);
 			}
@@ -94,7 +94,7 @@ public class BattleFormationFaBaoGroupUIController : UIControllerBase
 		m_mainUIState.SetToUIStateExtra("MagicTreasureSingle");
 		m_fabaoChallengeFabaoItem = transform.Find("SingleGroup/MagicTreasureButton1");
 		m_fabaoChallengeFabaoItemUI = GameObjectUtility.AddControllerToGameObject<BattleFormationFaBaoGroupItemUIController>(m_fabaoChallengeFabaoItem.gameObject);
-		m_fabaoChallengeFabaoItemUI.UpdateInfoForFaBaoChallenge(BattleHelper._0024TUb());
+		m_fabaoChallengeFabaoItemUI.UpdateInfoForFaBaoChallenge(BattleHelper._0024yUb());
 	}
 
 	private void SwitchModeBtnClick()
@@ -119,7 +119,7 @@ public class BattleFormationFaBaoGroupUIController : UIControllerBase
 		try
 		{
 			Transform transform = base.transform.Find("FaBaoEnergy");
-			if (!GameStaticVar.gamePlayer._0024PnD(BattleStaticVar.battleSceneId, out var _))
+			if (!GameStaticVar.gamePlayer._0024FSD(BattleStaticVar.battleSceneId, out var _))
 			{
 				transform.SetActiveSafely(_1: false);
 				return;
@@ -153,7 +153,7 @@ public class BattleFormationFaBaoGroupUIController : UIControllerBase
 		if (!m_attachEnergyEffectUI.m_closeSelfUI.m_isOpen)
 		{
 			m_attachEnergyEffectUI.ShowOrHideUI(_1: true);
-			GameStaticVar.gamePlayer._0024PnD(BattleStaticVar.battleSceneId, out var );
+			GameStaticVar.gamePlayer._0024FSD(BattleStaticVar.battleSceneId, out var );
 			m_attachEnergyEffectUI.RefreshUI();
 		}
 	}

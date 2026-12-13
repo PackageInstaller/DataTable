@@ -8,7 +8,7 @@ public class DemonRefineServerAgent
 
 	public List<RefineDemonOrder> m_refiningOrders;
 
-	public static DemonRefineServerAgent _0024ZNc(RefineDemonGameInstance _1)
+	public static DemonRefineServerAgent _0024RRc(RefineDemonGameInstance _1)
 	{
 		return new DemonRefineServerAgent
 		{
@@ -17,24 +17,24 @@ public class DemonRefineServerAgent
 		};
 	}
 
-	public void _0024aoc()
+	public void _0024sRc()
 	{
-		_0024Aoc();
-		_0024boc();
+		_0024SRc();
+		_0024tRc();
 	}
 
-	public void _0024Aoc()
+	public void _0024SRc()
 	{
 		foreach (DemonRefiningFurnace furnace in m_gameInstance.m_context.m_furnaces)
 		{
 			if (furnace.m_state == DemonRefiningFurnace.State.Complete)
 			{
-				m_gameInstance._0024moc(furnace.m_index);
+				m_gameInstance._0024esc(furnace.m_index);
 			}
 		}
 	}
 
-	public void _0024boc()
+	public void _0024tRc()
 	{
 	}
 }

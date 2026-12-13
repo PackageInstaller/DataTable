@@ -23,9 +23,9 @@ public class SkillCastPreview : PooledObject
 
 	public BattleGrid m_selectGrid2;
 
-	public void _0024mbA(BattleActorChar _1, BattleGrid _1, int _1, BattleGrid _1, int _1, PreviewEffectableInfo _1, bool _1)
+	public void _0024KbA(BattleActorChar _1, BattleGrid _1, int _1, BattleGrid _1, int _1, PreviewEffectableInfo _1, bool _1)
 	{
-		m_key = _0024nbA(_1, _1, _1);
+		m_key = _0024LbA(_1, _1, _1);
 		m_owner = _1;
 		m_skillId = _1;
 		m_stayGrid = _1;
@@ -36,9 +36,9 @@ public class SkillCastPreview : PooledObject
 		m_effectableInfo = _1;
 	}
 
-	public void _0024MbA(BattleActorChar _1, BattleGrid _1, int _1, BattleGrid _1, BattleGrid _1, int _1, PreviewEffectableInfo _1, bool _1)
+	public void _0024lbA(BattleActorChar _1, BattleGrid _1, int _1, BattleGrid _1, BattleGrid _1, int _1, PreviewEffectableInfo _1, bool _1)
 	{
-		m_key = _0024NbA(_1, _1, _1, _1);
+		m_key = _0024mbA(_1, _1, _1, _1);
 		m_owner = _1;
 		m_skillId = _1;
 		m_stayGrid = _1;
@@ -49,7 +49,7 @@ public class SkillCastPreview : PooledObject
 		m_effectableInfo = _1;
 	}
 
-	public void _0024RMC()
+	public void _0024orC()
 	{
 		m_key = 0L;
 		m_owner = null;
@@ -62,21 +62,21 @@ public class SkillCastPreview : PooledObject
 		m_effectableInfo = null;
 	}
 
-	public static long _0024nbA(BattleGrid _1, BattleGrid _1, int _1)
+	public static long _0024LbA(BattleGrid _1, BattleGrid _1, int _1)
 	{
-		return ((long)_1._0024dH()._0024WEb() << 48) | ((long)_1._0024dH()._0024WEb() << 32) | (uint)_1;
+		return ((long)_1._0024DH()._0024yEb() << 48) | ((long)_1._0024DH()._0024yEb() << 32) | (uint)_1;
 	}
 
-	public static long _0024NbA(BattleGrid _1, BattleGrid _1, BattleGrid _1, int _1)
+	public static long _0024mbA(BattleGrid _1, BattleGrid _1, BattleGrid _1, int _1)
 	{
-		return ((long)_1._0024dH()._0024WEb() << 48) | ((long)_1._0024dH()._0024WEb() << 32) | ((long)_1._0024dH()._0024WEb() << 16) | (uint)_1;
+		return ((long)_1._0024DH()._0024yEb() << 48) | ((long)_1._0024DH()._0024yEb() << 32) | ((long)_1._0024DH()._0024yEb() << 16) | (uint)_1;
 	}
 
-	public bool _0024obA()
+	public bool _0024MbA()
 	{
 		foreach (BattleActorChar effectableActor in m_effectableInfo.m_effectableActors)
 		{
-			if ((from battleGridInfo4Select in effectableActor._0024veC(effectableActor._0024WbC()._0024dH())
+			if ((from battleGridInfo4Select in effectableActor._0024rIC(effectableActor._0024SFC()._0024DH())
 				select battleGridInfo4Select.m_battleGrid).Contains(m_stayGrid))
 			{
 				return true;
@@ -85,7 +85,7 @@ public class SkillCastPreview : PooledObject
 		return false;
 	}
 
-	public int _0024ObA(Func<BattleActorChar, bool> _1 = null)
+	public int _0024nbA(Func<BattleActorChar, bool> _1 = null)
 	{
 		int num = 0;
 		if (_1 == null)
@@ -105,7 +105,7 @@ public class SkillCastPreview : PooledObject
 		return num;
 	}
 
-	public bool _0024pbA(BattleActorChar _1)
+	public bool _0024NbA(BattleActorChar _1)
 	{
 		if (_1 == null)
 		{

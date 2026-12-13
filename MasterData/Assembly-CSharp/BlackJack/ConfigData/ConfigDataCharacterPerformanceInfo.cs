@@ -108,7 +108,7 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -123,7 +123,7 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string WordStrKey
@@ -138,7 +138,7 @@ public sealed class ConfigDataCharacterPerformanceInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string Word => ConfigDataUtils._0024kGb(WordStrKey);
+	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterPerformanceInfo()

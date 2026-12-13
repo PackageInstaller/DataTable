@@ -18,7 +18,7 @@ public class CaveRaidTrainItemUIController : UnchartedTrainItemUIController
 
 	public void UpdateState()
 	{
-		MountainSeasonState mountainSeasonState = GameStaticVar.gamePlayer._0024CTd();
+		MountainSeasonState mountainSeasonState = GameStaticVar.gamePlayer._0024Myd();
 		string text = string.Empty;
 		switch (mountainSeasonState)
 		{

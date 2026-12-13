@@ -70,7 +70,7 @@ public sealed class ConfigDataStorySumEntryInfo : IMessage<ConfigDataStorySumEnt
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TabNameStrKey
@@ -85,7 +85,7 @@ public sealed class ConfigDataStorySumEntryInfo : IMessage<ConfigDataStorySumEnt
 		}
 	}
 
-	public string TabName => ConfigDataUtils._0024kGb(TabNameStrKey);
+	public string TabName => ConfigDataUtils._0024MGb(TabNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStorySumEntryInfo()

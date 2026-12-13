@@ -83,7 +83,7 @@ public class DramaPlayEfxOutBattle : DramaPlayEfx
 
 	private void PlayActorEfxById(int _1)
 	{
-		m_efx = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+		m_efx = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 		{
 			EfxId = _1,
 			Offset = Vector3.zero,
@@ -93,7 +93,7 @@ public class DramaPlayEfxOutBattle : DramaPlayEfx
 
 	private void PlayActorEfxByPath(string _1)
 	{
-		m_efx = Singleton<ParticleManager>.Instance._0024Yob(new EfxOptions
+		m_efx = Singleton<ParticleManager>.Instance._0024cOb(new EfxOptions
 		{
 			EfxPath = _1,
 			Offset = Vector3.zero,

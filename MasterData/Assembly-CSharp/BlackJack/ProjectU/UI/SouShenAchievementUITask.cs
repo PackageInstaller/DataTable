@@ -72,7 +72,7 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		{
 			dictionary.set_Item(value.ID, 0);
 			int  = 0;
-			if (GameStaticVar.gamePlayer._0024kzD((SouShenAchieveType)value.ID, out ))
+			if (GameStaticVar.gamePlayer._0024iEe((SouShenAchieveType)value.ID, out ))
 			{
 				dictionary.get_Item(value.ID)++;
 				result = true;
@@ -80,8 +80,8 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		}
 		foreach (ConfigDataSouShenAchieveInfo value2 in ConfigDataLoader.Instance.GetAllConfigDataSouShenAchieveInfo().Values)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(value2.RelateMission);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(value2.RelateMission);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				dictionary.get_Item((int)value2.AchieveType)++;
 				result = true;
@@ -89,15 +89,15 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 		}
 		foreach (int key in dictionary.Keys)
 		{
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_ACHIEVEMENT_TAB), key.ToString());
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, dictionary.get_Item(key));
+			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_ACHIEVEMENT_TAB), key.ToString());
+			Singleton<RedPointSystem>.Instance._0024ppb(text, dictionary.get_Item(key));
 		}
 		return result;
 	}
 
 	public static SouShenAchievementUITask StartUITask(UIIntent _1, SouShenAchieveType _1 = SouShenAchieveType.SouShenAchieveType_ExploreEvent, int _1 = 0)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SouShenAchievement, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenAchievement, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenAchievement);
 			return null;
@@ -213,7 +213,7 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 			{
 				m_missionCountDic.set_Item((int)value2.AchieveType, 1);
 			}
-			if (GameStaticVar.gamePlayer._0024ZRD(value2.RelateMission))
+			if (GameStaticVar.gamePlayer._0024rxD(value2.RelateMission))
 			{
 				if (m_compMissionCountDic.ContainsKey((int)value2.AchieveType))
 				{
@@ -270,7 +270,7 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 			if (flag)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 			}
 		});
 	}
@@ -279,7 +279,7 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 	{
 		Debug.Log("SouShenAchievementUITask.OnGetAchievementButtonClick");
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024kzD((SouShenAchieveType)_1, out _2))
+		if (!GameStaticVar.gamePlayer._0024iEe((SouShenAchieveType)_1, out _2))
 		{
 			return;
 		}
@@ -298,7 +298,7 @@ public class SouShenAchievementUITask(string _1) : UITask(typeof(SouShenAchievem
 					List<int> list = new List<int> { configDataSouShenAchieveTypeRewardInfo.RewardCardID };
 					SouShenLotteryUITask.StartTask(list, list, false);
 					StartUpdatePipeLine();
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				}
 			}
 		};

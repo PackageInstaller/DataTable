@@ -70,19 +70,19 @@ public class OPATRechargeSignGiftUIController : MonoBehaviour
 		ConfigDataWeekRechargeSignInfo configDataWeekRechargeSignInfo = ConfigDataLoader.Instance.GetConfigDataWeekRechargeSignInfo(_1);
 		if (configDataGiftStoreItemInfo != null && configDataWeekRechargeSignInfo != null && lBRechargeSignOperationalActivityBase != null)
 		{
-			m_nameTxt.text = ConfigDataUtils._0024kGb(configDataGiftStoreItemInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataGiftStoreItemInfo.NameStrKey);
 			double num = (configDataWeekRechargeSignInfo.IsDefaultActive ? 0.0 : configDataGiftStoreItemInfo.Discount);
-			m_discountTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Discount), num.ToString("F1") + "<size=30>") + "</size>";
+			m_discountTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Discount), num.ToString("F1") + "<size=30>") + "</size>";
 			m_discountTxt.transform.parent.SetActiveSafely(num > 0.0010000000474974513);
-			m_buyStateCtrl.SetToUIStateExtra((!configDataWeekRechargeSignInfo.IsDefaultActive && lBRechargeSignOperationalActivityBase._0024SCe(configDataWeekRechargeSignInfo.ID)) ? "BoughtButton" : "FreeButton");
+			m_buyStateCtrl.SetToUIStateExtra((!configDataWeekRechargeSignInfo.IsDefaultActive && lBRechargeSignOperationalActivityBase._0024Eje(configDataWeekRechargeSignInfo.ID)) ? "BoughtButton" : "FreeButton");
 			if (!m_buyStateCtrl.CheckCurrentUIState("BoughtButton"))
 			{
 				m_priceCtrl.SetToUIStateExtra(configDataWeekRechargeSignInfo.IsDefaultActive ? "Free" : "Price");
 			}
-			m_buyCountTxt.text = (lBRechargeSignOperationalActivityBase._0024SCe(configDataWeekRechargeSignInfo.ID) ? "(1/1)" : "(0/1)");
+			m_buyCountTxt.text = (lBRechargeSignOperationalActivityBase._0024Eje(configDataWeekRechargeSignInfo.ID) ? "(1/1)" : "(0/1)");
 			double price = configDataGiftStoreItemInfo.Price;
 			string text = "¥";
-			m_priceTxt.text = (IsGiftExpired() ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_Mail_Expired) : (text + " " + price));
+			m_priceTxt.text = (IsGiftExpired() ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_Mail_Expired) : (text + " " + price));
 			double num2 = ((configDataGiftStoreItemInfo.Discount > 0.0) ? (price * 10.0 / configDataGiftStoreItemInfo.Discount) : price);
 			m_originPriceTxt.text = text + " " + Mathf.CeilToInt((float)num2);
 			for (int i = 0; i < m_dayCtrls.Count; i++)

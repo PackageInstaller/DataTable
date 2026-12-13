@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class SimulationGameTuneTitleInfo
 {
 	[CompilerGenerated]
-	private HashSet<int> _0024aQA;
+	private HashSet<int> _0024KrA;
 
 	[CompilerGenerated]
-	private int _0024AQA;
+	private int _0024lrA;
 
 	[CompilerGenerated]
-	private ConfigDataSimulationGameTuneTitleInfo _0024bQA;
+	private ConfigDataSimulationGameTuneTitleInfo _0024LrA;
 
 	public int TuneTitleId => Conf.ID;
 
@@ -22,12 +22,12 @@ public class SimulationGameTuneTitleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aQA;
+			return _0024KrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024aQA = value;
+			_0024KrA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class SimulationGameTuneTitleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AQA;
+			return _0024lrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AQA = value;
+			_0024lrA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class SimulationGameTuneTitleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bQA;
+			return _0024LrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024bQA = value;
+			_0024LrA = value;
 		}
 	}
 

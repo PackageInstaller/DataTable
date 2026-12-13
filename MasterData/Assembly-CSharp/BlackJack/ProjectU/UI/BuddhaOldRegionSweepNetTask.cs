@@ -69,7 +69,7 @@ public class BuddhaOldRegionSweepNetTask : NetWorkTaskBase
 		if (list.Count > 0)
 		{
 			list.RemoveAll((BagItem bagItem) => bagItem.m_count <= 0);
-			return BagItemHelper._0024NKB(list);
+			return BagItemHelper._0024MLB(list);
 		}
 		return list;
 	}

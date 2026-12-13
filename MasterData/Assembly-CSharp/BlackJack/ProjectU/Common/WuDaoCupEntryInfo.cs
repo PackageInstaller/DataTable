@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class WuDaoCupEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024PuA;
+	private int _0024GwA;
 
 	[CompilerGenerated]
-	private int _0024quA;
+	private int _0024hwA;
 
 	[CompilerGenerated]
-	private int _0024QuA;
+	private int _0024HwA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024ruA = new HashSet<int>();
+	private HashSet<int> _0024iwA = new HashSet<int>();
 
 	[CompilerGenerated]
-	private Dictionary<int, WuDaoCupSectPassRecord> _0024RuA = new Dictionary<int, WuDaoCupSectPassRecord>();
+	private Dictionary<int, WuDaoCupSectPassRecord> _0024IwA = new Dictionary<int, WuDaoCupSectPassRecord>();
 
 	[CompilerGenerated]
-	private HashSet<RewardSlotKey> _0024suA = new HashSet<RewardSlotKey>();
+	private HashSet<RewardSlotKey> _0024jwA = new HashSet<RewardSlotKey>();
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024SuA = new Dictionary<int, int>();
+	private Dictionary<int, int> _0024JwA = new Dictionary<int, int>();
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PuA;
+			return _0024GwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PuA = value;
+			_0024GwA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class WuDaoCupEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024quA;
+			return _0024hwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024quA = value;
+			_0024hwA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class WuDaoCupEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QuA;
+			return _0024HwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QuA = value;
+			_0024HwA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class WuDaoCupEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ruA;
+			return _0024iwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ruA = value;
+			_0024iwA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class WuDaoCupEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RuA;
+			return _0024IwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RuA = value;
+			_0024IwA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class WuDaoCupEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024suA;
+			return _0024jwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024suA = value;
+			_0024jwA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class WuDaoCupEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SuA;
+			return _0024JwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SuA = value;
+			_0024JwA = value;
 		}
 	}
 
@@ -129,14 +129,14 @@ public class WuDaoCupEntryInfo
 		ProsperityLevel = 1;
 	}
 
-	public void _0024hnb()
+	public void _0024Knb()
 	{
 		ProsperityLevel = 1;
 		FinishedLevels.Clear();
 		ChampionBySect.Clear();
 	}
 
-	public bool _0024Hnb()
+	public bool _0024lnb()
 	{
 		return FinishedLevels.Count > 0;
 	}

@@ -111,7 +111,7 @@ public class SummonGiftUIController : UIControllerBase
 			ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(cardPoolId);
 			stringBuilder.AppendFormat("[{0}]", configDataCardPoolInfo.Name);
 		}
-		m_shareTipText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardPresentShareTip), stringBuilder.ToString()));
+		m_shareTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardPresentShareTip), stringBuilder.ToString()));
 	}
 
 	public void Close(Action _1)

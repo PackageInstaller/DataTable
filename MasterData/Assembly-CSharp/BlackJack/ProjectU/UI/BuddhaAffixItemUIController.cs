@@ -53,7 +53,7 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 		bool flag = BuddhaUIUtil.isEnemyAffix(m_levelId, m_affixId);
 		if (flag)
 		{
-			m_diffcultScoreTxt.text = BuddhaHelper._0024tmB(_1, _1).ToString();
+			m_diffcultScoreTxt.text = BuddhaHelper._0024snB(_1, _1).ToString();
 		}
 		if (BuddhaUIUtil.IsNewUI(m_levelId))
 		{
@@ -121,7 +121,7 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 		bool flag = BuddhaUIUtil.IsAffixUnLock(m_levelId, m_affixId);
 		if (BuddhaUIUtil.isEnemyAffix(m_levelId, m_affixId))
 		{
-			m_diffcultScoreTxt.text = BuddhaHelper._0024tmB(_1, _1).ToString();
+			m_diffcultScoreTxt.text = BuddhaHelper._0024snB(_1, _1).ToString();
 		}
 		if (!flag)
 		{
@@ -131,7 +131,7 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 			}
 			else
 			{
-				m_difficultLockTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuddhaTips5), configDataBuddhaAffixInfo.UnlockScore);
+				m_difficultLockTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuddhaTips5), configDataBuddhaAffixInfo.UnlockScore);
 			}
 		}
 	}

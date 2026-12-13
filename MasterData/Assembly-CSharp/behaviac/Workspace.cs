@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
 using System.Security;
 using System.Text;
 using System.Threading;
@@ -58,14 +59,14 @@ public class Workspace : IDisposable
 
 	private int m__0024XE = -1;
 
-	private bool _0024yE;
+	private bool m__0024yE;
 
-	private double m__0024YE = -1.0;
+	private double _0024YE = -1.0;
 
 	private long m__0024zE = -1L;
 
 	[CompilerGenerated]
-	private BehaviorNodeLoader _0024ZE;
+	private BehaviorNodeLoader m__0024ZE;
 
 	[CompilerGenerated]
 	private DRespondToBreakHandler _0024af;
@@ -162,11 +163,11 @@ public class Workspace : IDisposable
 	{
 		get
 		{
-			return _0024yE;
+			return this.m__0024yE;
 		}
 		set
 		{
-			_0024yE = value;
+			this.m__0024yE = value;
 		}
 	}
 
@@ -174,15 +175,15 @@ public class Workspace : IDisposable
 	{
 		get
 		{
-			if (this.m__0024YE >= 0.0)
+			if (_0024YE >= 0.0)
 			{
-				return this.m__0024YE * 0.001;
+				return _0024YE * 0.001;
 			}
 			return Time.realtimeSinceStartup;
 		}
 		set
 		{
-			this.m__0024YE = value * 1000.0;
+			_0024YE = value * 1000.0;
 		}
 	}
 
@@ -190,15 +191,15 @@ public class Workspace : IDisposable
 	{
 		get
 		{
-			if (this.m__0024YE >= 0.0)
+			if (_0024YE >= 0.0)
 			{
-				return this.m__0024YE;
+				return _0024YE;
 			}
 			return Time.realtimeSinceStartup * 1000f;
 		}
 		set
 		{
-			this.m__0024YE = value;
+			_0024YE = value;
 		}
 	}
 
@@ -273,26 +274,26 @@ public class Workspace : IDisposable
 		[CompilerGenerated]
 		add
 		{
-			BehaviorNodeLoader behaviorNodeLoader = _0024ZE;
+			BehaviorNodeLoader behaviorNodeLoader = this.m__0024ZE;
 			BehaviorNodeLoader behaviorNodeLoader2;
 			do
 			{
 				behaviorNodeLoader2 = behaviorNodeLoader;
 				BehaviorNodeLoader value2 = (BehaviorNodeLoader)Delegate.Combine(behaviorNodeLoader2, value);
-				behaviorNodeLoader = Interlocked.CompareExchange(ref _0024ZE, value2, behaviorNodeLoader2);
+				behaviorNodeLoader = Interlocked.CompareExchange(ref this.m__0024ZE, value2, behaviorNodeLoader2);
 			}
 			while ((object)behaviorNodeLoader != behaviorNodeLoader2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			BehaviorNodeLoader behaviorNodeLoader = _0024ZE;
+			BehaviorNodeLoader behaviorNodeLoader = this.m__0024ZE;
 			BehaviorNodeLoader behaviorNodeLoader2;
 			do
 			{
 				behaviorNodeLoader2 = behaviorNodeLoader;
 				BehaviorNodeLoader value2 = (BehaviorNodeLoader)Delegate.Remove(behaviorNodeLoader2, value);
-				behaviorNodeLoader = Interlocked.CompareExchange(ref _0024ZE, value2, behaviorNodeLoader2);
+				behaviorNodeLoader = Interlocked.CompareExchange(ref this.m__0024ZE, value2, behaviorNodeLoader2);
 			}
 			while ((object)behaviorNodeLoader != behaviorNodeLoader2);
 		}
@@ -355,24 +356,27 @@ public class Workspace : IDisposable
 
 	public void _0024CE(string _1, List<property_t> _1)
 	{
-		if (_0024ZE != null)
+		if (this.m__0024ZE != null)
 		{
-			_0024ZE(_1, _1);
+			this.m__0024ZE(_1, _1);
 		}
 	}
 
-	public void _0024dE(string _1, string _1)
+	[DllImport("user32.dll", CharSet = CharSet.Auto, EntryPoint = "MessageBox")]
+	private static extern int _0024dE(int _1, string _1, string _1, int _1);
+
+	public void _0024DE(string _1, string _1)
 	{
 		if (_0024af != null)
 		{
 			_0024af(_1, _1);
 			return;
 		}
-		_0024KE();
+		_0024lE();
 		Thread.Sleep(500);
 	}
 
-	public bool _0024DE()
+	public bool _0024eE()
 	{
 		if (_0024bf)
 		{
@@ -381,7 +385,7 @@ public class Workspace : IDisposable
 		_0024bf = true;
 		ComparerRegister._0024gc();
 		ComputerRegister._0024jc();
-		Instance._0024EE();
+		Instance._0024fE();
 		Config._0024AE();
 		if (string.IsNullOrEmpty(FilePath))
 		{
@@ -398,22 +402,22 @@ public class Workspace : IDisposable
 		return true;
 	}
 
-	public void _0024eE()
+	public void _0024EE()
 	{
 		if (Config.IsSocketing)
 		{
 			SocketUtils._0024Cd();
 		}
-		_0024rE();
+		_0024RE();
 		ComparerRegister._0024Gc();
 		ComputerRegister._0024Jc();
-		_0024fE();
+		_0024FE();
 		Context._0024ib(-1);
 		LogManager.Instance._0024aB();
 		_0024bf = false;
 	}
 
-	internal void _0024EE()
+	internal void _0024fE()
 	{
 		if (!_0024Af)
 		{
@@ -422,14 +426,14 @@ public class Workspace : IDisposable
 		}
 	}
 
-	private void _0024fE()
+	private void _0024FE()
 	{
-		_0024xE();
+		_0024XE();
 		AgentMeta._0024fB();
 		_0024Af = false;
 	}
 
-	public void _0024FE()
+	public void _0024gE()
 	{
 		string arg = Environment.OSVersion.Platform.ToString();
 		string text = $"[platform] {arg}\n";
@@ -443,11 +447,11 @@ public class Workspace : IDisposable
 		LogManager.Instance._0024Xb(text);
 	}
 
-	private bool _0024gE(string _1, string _1, ref string _1)
+	private bool _0024GE(string _1, string _1, ref string _1)
 	{
 		try
 		{
-			byte[] array = _0024RE(_1, _1);
+			byte[] array = _0024sE(_1, _1);
 			if (array != null)
 			{
 				string text = Encoding.UTF8.GetString(array);
@@ -468,20 +472,20 @@ public class Workspace : IDisposable
 		return false;
 	}
 
-	public void _0024GE(bool _1)
+	public void _0024hE(bool _1)
 	{
 	}
 
-	public bool _0024hE()
+	public bool _0024HE()
 	{
 		return false;
 	}
 
-	public void _0024HE()
+	public void _0024iE()
 	{
 	}
 
-	private void _0024iE(string[] _1)
+	private void _0024IE(string[] _1)
 	{
 		BreakpointInfo_t breakpointInfo_t = new BreakpointInfo_t();
 		bool flag = false;
@@ -527,7 +531,7 @@ public class Workspace : IDisposable
 		}
 	}
 
-	private void _0024IE(string[] _1)
+	private void _0024jE(string[] _1)
 	{
 		if (_1[1] == "true")
 		{
@@ -539,15 +543,11 @@ public class Workspace : IDisposable
 		}
 	}
 
-	private void _0024jE(string[] _1)
-	{
-	}
-
 	private void _0024JE(string[] _1)
 	{
 	}
 
-	protected void _0024kE()
+	private void _0024kE(string[] _1)
 	{
 	}
 
@@ -555,46 +555,50 @@ public class Workspace : IDisposable
 	{
 	}
 
-	protected bool _0024lE()
+	protected void _0024lE()
+	{
+	}
+
+	protected bool _0024LE()
 	{
 		return false;
 	}
 
-	public void _0024LE()
+	public void _0024mE()
 	{
-		_0024kE();
-		_0024lE();
+		_0024KE();
+		_0024LE();
 		if (Config.IsHotReload)
 		{
-			_0024HE();
+			_0024iE();
 		}
 	}
 
-	public void _0024mE()
+	public void _0024ME()
 	{
-		_0024LE();
+		_0024mE();
 		if (_0024Cf)
 		{
 			Context._0024lb(-1);
 		}
 	}
 
-	public void _0024ME()
+	public void _0024nE()
 	{
 		Context._0024Mb(-1);
 	}
 
-	public bool _0024nE(Agent _1, BehaviorNode _1, string _1, EActionResult _1)
+	public bool _0024NE(Agent _1, BehaviorNode _1, string _1, EActionResult _1)
 	{
 		return false;
 	}
 
-	public bool _0024NE(string _1)
+	public bool _0024oE(string _1)
 	{
 		return false;
 	}
 
-	public int _0024oE(string _1)
+	public int _0024OE(string _1)
 	{
 		lock (_0024cf)
 		{
@@ -614,7 +618,7 @@ public class Workspace : IDisposable
 		}
 	}
 
-	public int _0024OE(string _1)
+	public int _0024pE(string _1)
 	{
 		lock (_0024cf)
 		{
@@ -628,11 +632,11 @@ public class Workspace : IDisposable
 		}
 	}
 
-	public void _0024qE(string _1, Agent _1)
+	public void _0024QE(string _1, Agent _1)
 	{
 	}
 
-	public void _0024QE(string _1)
+	public void _0024rE(string _1)
 	{
 		if (_0024a.ContainsKey(_1))
 		{
@@ -640,32 +644,32 @@ public class Workspace : IDisposable
 		}
 	}
 
-	public void _0024rE()
+	public void _0024RE()
 	{
 		_0024a.Clear();
 		_0024A.Clear();
 	}
 
-	public byte[] _0024RE(string _1, string _1)
+	public byte[] _0024sE(string _1, string _1)
 	{
-		return FileManager.Instance._0024NTc(_1, _1);
+		return FileManager.Instance._0024Jyc(_1, _1);
 	}
 
-	public void _0024sE(string _1, string _1, byte[] _1)
+	public void _0024SE(string _1, string _1, byte[] _1)
 	{
-		FileManager.Instance._0024oTc(_1, _1, _1);
+		FileManager.Instance._0024kyc(_1, _1, _1);
 	}
 
-	private string _0024SE(string _1)
+	private string _0024tE(string _1)
 	{
 		_1 = _1.Replace("/", "_");
 		_1 = _1.Replace("-", "_");
 		return _1;
 	}
 
-	public bool _0024tE(string _1, bool _1)
+	public bool _0024TE(string _1, bool _1)
 	{
-		_0024DE();
+		_0024eE();
 		BehaviorTree behaviorTree = null;
 		if (_0024a.ContainsKey(_1))
 		{
@@ -679,7 +683,7 @@ public class Workspace : IDisposable
 		text = text.Replace('\\', '/');
 		string _2 = "";
 		EFileFormat _3 = FileFormat;
-		_0024TE(text, ref _2, ref _3);
+		_0024uE(text, ref _2, ref _3);
 		bool flag = false;
 		bool flag2 = false;
 		bool flag3 = false;
@@ -694,7 +698,7 @@ public class Workspace : IDisposable
 		case EFileFormat.EFF_xml:
 		case EFileFormat.EFF_bson:
 		{
-			byte[] array = _0024RE(text, _2);
+			byte[] array = _0024sE(text, _2);
 			if (array != null)
 			{
 				if (!flag3)
@@ -703,7 +707,7 @@ public class Workspace : IDisposable
 					behaviorTree._0024sd();
 				}
 				flag = ((_3 != EFileFormat.EFF_xml) ? behaviorTree._0024HD(array) : behaviorTree._0024hD(array));
-				_0024sE(text, _2, array);
+				_0024SE(text, _2, array);
 			}
 			else
 			{
@@ -726,7 +730,7 @@ public class Workspace : IDisposable
 				}
 				else
 				{
-					Type type = Utils._0024hC("behaviac.bt_" + _0024SE(_1));
+					Type type = Utils._0024hC("behaviac.bt_" + _0024tE(_1));
 					if (type != null)
 					{
 						methodInfo = type.GetMethod("build_behavior_tree", BindingFlags.Static | BindingFlags.Public);
@@ -773,18 +777,18 @@ public class Workspace : IDisposable
 		return flag;
 	}
 
-	public void _0024TE(string _1, ref string _1, ref EFileFormat _1)
+	public void _0024uE(string _1, ref string _1, ref EFileFormat _1)
 	{
 		if (_1 == EFileFormat.EFF_default)
 		{
 			_1 = ".xml";
-			if (FileManager.Instance._0024pTc(_1, _1))
+			if (FileManager.Instance._0024lyc(_1, _1))
 			{
 				_1 = EFileFormat.EFF_xml;
 				return;
 			}
 			_1 = ".bson";
-			if (FileManager.Instance._0024pTc(_1, _1))
+			if (FileManager.Instance._0024lyc(_1, _1))
 			{
 				_1 = EFileFormat.EFF_bson;
 			}
@@ -803,25 +807,25 @@ public class Workspace : IDisposable
 		}
 	}
 
-	public bool _0024uE(string _1)
+	public bool _0024UE(string _1)
 	{
-		return _0024tE(_1, _1: false);
+		return _0024TE(_1, _1: false);
 	}
 
-	public BehaviorTree _0024UE(string _1)
+	public BehaviorTree _0024vE(string _1)
 	{
 		if (_0024a.ContainsKey(_1))
 		{
 			return _0024a.get_Item(_1);
 		}
-		if (_0024tE(_1, _1: true))
+		if (_0024TE(_1, _1: true))
 		{
 			return _0024a.get_Item(_1);
 		}
 		return null;
 	}
 
-	public bool _0024vE(string _1)
+	public bool _0024VE(string _1)
 	{
 		if (_1.get_Chars(0) == '.' && (_1.get_Chars(1) == '/' || _1.get_Chars(1) == '\\'))
 		{
@@ -834,14 +838,14 @@ public class Workspace : IDisposable
 		return true;
 	}
 
-	public BehaviorTreeTask _0024VE(string _1)
+	public BehaviorTreeTask _0024wE(string _1)
 	{
 		BehaviorTree behaviorTree = null;
 		if (_0024a.ContainsKey(_1))
 		{
 			behaviorTree = _0024a.get_Item(_1);
 		}
-		else if (_0024uE(_1))
+		else if (_0024UE(_1))
 		{
 			behaviorTree = _0024a.get_Item(_1);
 		}
@@ -852,7 +856,7 @@ public class Workspace : IDisposable
 		return null;
 	}
 
-	public void _0024wE(BehaviorTreeTask _1, Agent _1)
+	public void _0024WE(BehaviorTreeTask _1, Agent _1)
 	{
 		if (_1 != null)
 		{
@@ -860,17 +864,17 @@ public class Workspace : IDisposable
 		}
 	}
 
-	public Dictionary<string, BehaviorTree> _0024WE()
+	public Dictionary<string, BehaviorTree> _0024xE()
 	{
 		return _0024df;
 	}
 
-	private void _0024xE()
+	private void _0024XE()
 	{
 		_0024Ef.Clear();
 	}
 
-	public BehaviorNode _0024XE(string _1)
+	public BehaviorNode _0024yE(string _1)
 	{
 		Type type = null;
 		if (_0024Ef.ContainsKey(_1))
@@ -897,14 +901,14 @@ public class Workspace : IDisposable
 		return null;
 	}
 
-	public bool _0024YE(string _1, bool _1)
+	public bool _0024zE(string _1, bool _1)
 	{
 		Debug._0024tC("deprecated, please remove calling of ExportMetas");
 		return false;
 	}
 
-	public bool _0024zE(string _1)
+	public bool _0024ZE(string _1)
 	{
-		return _0024YE(_1, _1: false);
+		return _0024zE(_1, _1: false);
 	}
 }

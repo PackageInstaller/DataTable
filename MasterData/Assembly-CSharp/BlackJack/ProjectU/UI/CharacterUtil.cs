@@ -66,7 +66,7 @@ public static class CharacterUtil
 			ResetWeaponLevelRedPoint(_1);
 			ResetSoulStoneRedPoint(_1);
 			ResetInnerRedPoint(_1);
-			Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_SETUP), 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_SETUP), 0);
 			ArtifactUtils.UpdateOtherArtifactRedPoint(_1);
 		}
 	}
@@ -75,10 +75,10 @@ public static class CharacterUtil
 	{
 		if (_1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			string text = "";
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_UPGRADE, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		}
 	}
 
@@ -86,12 +86,12 @@ public static class CharacterUtil
 	{
 		if (_1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			string text = "";
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_INNER, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_YELLOWPOOL_HEROID_DETAIL_INNER, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		}
 	}
 
@@ -99,13 +99,13 @@ public static class CharacterUtil
 	{
 		if (_1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			string text = "";
-			KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+			KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 			for (int i = 0; i < array.Length; i++)
 			{
-				text = Singleton<RedPointSystem>.Instance._0024ppb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_STONEID, num, i);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+				text = Singleton<RedPointSystem>.Instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_STONEID, num, i);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 			}
 		}
 	}
@@ -114,16 +114,16 @@ public static class CharacterUtil
 	{
 		if (_1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			string text = "";
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_HELMET, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_ARMOUR, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_BELT, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_JEWELRY, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		}
 	}
 
@@ -131,10 +131,10 @@ public static class CharacterUtil
 	{
 		if (_1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			string text = "";
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_Receipt, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		}
 	}
 
@@ -142,23 +142,23 @@ public static class CharacterUtil
 	{
 		if (_1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			string text = "";
 			text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_LEVEUP, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
-			List<ConfigDataWeaponGradeInfo> gradeInfos = _1._0024fid().Config.GradeInfos;
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
+			List<ConfigDataWeaponGradeInfo> gradeInfos = _1._0024HMd().Config.GradeInfos;
 			for (int i = 0; i < gradeInfos.Count; i++)
 			{
 				int needRecipeId = gradeInfos.get_Item(i).NeedRecipeId;
-				text = Singleton<RedPointSystem>.Instance._0024ppb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE_ID, num, needRecipeId);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+				text = Singleton<RedPointSystem>.Instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE_ID, num, needRecipeId);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 			}
 		}
 	}
 
 	public static void UpdateRedPointOfAllChars()
 	{
-		foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AhD())
+		foreach (IStaticActor item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
 		{
 			UpdateShowRedPoint(item as StaticActor);
 		}
@@ -260,45 +260,45 @@ public static class CharacterUtil
 		}
 		if (ArtifactUtils.UseNewDivineWeapon(_1))
 		{
-			int num = _1._0024QeC();
-			string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE, num);
-			string text2 = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON, num);
-			int num2 = Singleton<RedPointSystem>.Instance._0024mpb(text);
-			int num3 = Singleton<RedPointSystem>.Instance._0024mpb(text2);
+			int num = _1._0024MIC();
+			string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE, num);
+			string text2 = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON, num);
+			int num2 = Singleton<RedPointSystem>.Instance._0024Ppb(text);
+			int num3 = Singleton<RedPointSystem>.Instance._0024Ppb(text2);
 			bool flag4 = num2 == num3;
 			if (!flag3 & flag4)
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(text2, 0);
+				Singleton<RedPointSystem>.Instance._0024ppb(text2, 0);
 			}
 		}
 	}
 
 	private static string GetRedPointName(RedPointSystem.E_UIList _1, int _1)
 	{
-		return Singleton<RedPointSystem>.Instance._0024Opb(_1, _1);
+		return Singleton<RedPointSystem>.Instance._0024spb(_1, _1);
 	}
 
 	public static void UpdateEquiptRedPoint(StaticActor _1)
 	{
 		if (_1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			bool flag = false;
 			string text = "";
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance, _1: false))
 			{
 				text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_HELMET, num);
 				flag = IsEquipHasRedPoint(_1, CharacterEquipType.CharacterEquipType_Cuirass);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 				text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_ARMOUR, num);
 				flag = IsEquipHasRedPoint(_1, CharacterEquipType.CharacterEquipType_Helmet);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 				text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_BELT, num);
 				flag = IsEquipHasRedPoint(_1, CharacterEquipType.CharacterEquipType_Hangings);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 				text = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_JEWELRY, num);
 				flag = IsEquipHasRedPoint(_1, CharacterEquipType.CharacterEquipType_Utensil);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 			}
 		}
 	}
@@ -306,20 +306,20 @@ public static class CharacterUtil
 	public static bool IsEquipHasRedPoint(StaticActor _1, CharacterEquipType _1)
 	{
 		int _2 = 0;
-		return GameStaticVar.gamePlayer._0024GHD(_1._0024QeC(), _1, out _2);
+		return GameStaticVar.gamePlayer._0024WMD(_1._0024MIC(), _1, out _2);
 	}
 
 	public static void UpdateEquipEnhanceRedPoint(StaticActor _1)
 	{
-		string redPointName = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_Receipt, _1._0024QeC());
+		string redPointName = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_EQUIP_Receipt, _1._0024MIC());
 		bool flag = IsEquipReceipHasRedPoint(_1);
-		Singleton<RedPointSystem>.Instance._0024Lpb(redPointName, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(redPointName, flag ? 1 : 0);
 	}
 
 	private static bool IsEquipReceipHasRedPoint(StaticActor _1)
 	{
 		bool result = false;
-		foreach (CharacterEquipInfo item in _1._0024Bhd())
+		foreach (CharacterEquipInfo item in _1._0024eLd())
 		{
 			if (HasAvailableEnchantItem(item, item.EquipType))
 			{
@@ -340,8 +340,8 @@ public static class CharacterUtil
 		{
 			return false;
 		}
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HeroRedDotShowLvDifference);
-		if (_1._0024fbC() >= 2 && projectUPlayerContext.GamePlayer._0024VdD() - _1._0024fbC() <= num)
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HeroRedDotShowLvDifference);
+		if (_1._0024bFC() >= 2 && projectUPlayerContext.GamePlayer._0024uiD() - _1._0024bFC() <= num)
 		{
 			return true;
 		}
@@ -354,21 +354,21 @@ public static class CharacterUtil
 		{
 			return;
 		}
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		ConfigDataCharacterStarGrowInfo configDataCharacterStarGrowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(num);
 		if (configDataCharacterStarGrowInfo != null)
 		{
 			int composeAndUpStarItemId = configDataCharacterStarGrowInfo.ComposeAndUpStarItemId;
 			int num2 = 0;
-			BagItem bagItem = projectUPlayerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
+			BagItem bagItem = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
 			if (bagItem != null)
 			{
 				num2 = bagItem.m_count;
 			}
-			int num3 = ((_1._0024FbC() >= 1 && _1._0024FbC() <= configDataCharacterStarGrowInfo.UpStarCounts.Count) ? configDataCharacterStarGrowInfo.UpStarCounts.get_Item(_1._0024FbC() - 1) : int.MaxValue);
+			int num3 = ((_1._0024BFC() >= 1 && _1._0024BFC() <= configDataCharacterStarGrowInfo.UpStarCounts.Count) ? configDataCharacterStarGrowInfo.UpStarCounts.get_Item(_1._0024BFC() - 1) : int.MaxValue);
 			string redPointName = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_UPGRADE, num);
-			int num4 = ((num2 >= num3 && _1._0024FbC() <= configDataCharacterStarGrowInfo.UpStarCounts.Count) ? 1 : 0);
-			Singleton<RedPointSystem>.Instance._0024Lpb(redPointName, num4);
+			int num4 = ((num2 >= num3 && _1._0024BFC() <= configDataCharacterStarGrowInfo.UpStarCounts.Count) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(redPointName, num4);
 		}
 	}
 
@@ -377,12 +377,12 @@ public static class CharacterUtil
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (projectUPlayerContext.GamePlayer != null && _1 != null)
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			int _2 = 0;
-			int num2 = _1._0024fid().EnhanceLevel + 1;
-			bool flag = projectUPlayerContext.GamePlayer._0024riD(num, num2, out _2);
+			int num2 = _1._0024HMd().EnhanceLevel + 1;
+			bool flag = projectUPlayerContext.GamePlayer._0024hND(num, num2, out _2);
 			string redPointName = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_LEVEUP, num);
-			Singleton<RedPointSystem>.Instance._0024Lpb(redPointName, flag ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(redPointName, flag ? 1 : 0);
 		}
 	}
 
@@ -393,17 +393,17 @@ public static class CharacterUtil
 		{
 			return;
 		}
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		int _2 = 0;
 		int _3 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _3);
+		bool flag = projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _3);
 		string redPointName = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_INNER, num);
 		string redPointName2 = GetRedPointName(RedPointSystem.E_UIList.E_MAIN_CHARACTER_YELLOWPOOL_HEROID_DETAIL_INNER, num);
 		m_innerBranchs.Clear();
 		m_innerBranchs.Add(InnerPowerBranch.InnerPowerBranch_Main);
 		m_innerBranchs.Add(InnerPowerBranch.InnerPowerBranch_Support1);
 		m_innerBranchs.Add(InnerPowerBranch.InnerPowerBranch_Support2);
-		m_innerBranchs.Sort((InnerPowerBranch innerPowerBranch, InnerPowerBranch innerPowerBranch2) => (innerPowerBranch != innerPowerBranch2) ? (_1._0024thd(innerPowerBranch2) - _1._0024thd(innerPowerBranch)) : 0);
+		m_innerBranchs.Sort((InnerPowerBranch innerPowerBranch, InnerPowerBranch innerPowerBranch2) => (innerPowerBranch != innerPowerBranch2) ? (_1._0024VLd(innerPowerBranch2) - _1._0024VLd(innerPowerBranch)) : 0);
 		int num2 = 2;
 		int num3 = 0;
 		int num4 = 0;
@@ -411,11 +411,11 @@ public static class CharacterUtil
 		bool flag3 = false;
 		if (flag)
 		{
-			bool flag4 = projectUPlayerContext.GamePlayer._0024PHD(num, out _3);
-			bool flag5 = _1._0024zhd(out _3);
-			InnerForceRefinedInfo innerForceRefinedInfo = _1._0024Yhd();
-			flag2 |= flag4 || (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024Bjb());
-			flag3 |= flag5 || (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024Bjb());
+			bool flag4 = projectUPlayerContext.GamePlayer._0024FnD(num, out _3);
+			bool flag5 = _1._0024Bmd(out _3);
+			InnerForceRefinedInfo innerForceRefinedInfo = _1._0024bmd();
+			flag2 |= flag4 || (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024ejb());
+			flag3 |= flag5 || (innerForceRefinedInfo != null && !innerForceRefinedInfo._0024ejb());
 			ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(num);
 			if (configDataInnerForceCharacterInfo != null)
 			{
@@ -424,10 +424,10 @@ public static class CharacterUtil
 					ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(num, arcaneSkill);
 					if (configDataInnerForceArcaneSkillInfo != null)
 					{
-						bool flag6 = projectUPlayerContext.GamePlayer._0024sHD(num, configDataInnerForceArcaneSkillInfo.Skill1, out _3);
-						bool flag7 = projectUPlayerContext.GamePlayer._0024sHD(num, configDataInnerForceArcaneSkillInfo.Skill2, out _3);
-						bool flag8 = _1._0024DHd(configDataInnerForceArcaneSkillInfo.Skill1, out _3);
-						bool flag9 = _1._0024DHd(configDataInnerForceArcaneSkillInfo.Skill2, out _3);
+						bool flag6 = projectUPlayerContext.GamePlayer._0024inD(num, configDataInnerForceArcaneSkillInfo.Skill1, out _3);
+						bool flag7 = projectUPlayerContext.GamePlayer._0024inD(num, configDataInnerForceArcaneSkillInfo.Skill2, out _3);
+						bool flag8 = _1._0024gmd(configDataInnerForceArcaneSkillInfo.Skill1, out _3);
+						bool flag9 = _1._0024gmd(configDataInnerForceArcaneSkillInfo.Skill2, out _3);
 						flag2 |= flag6 | flag7;
 						flag3 |= flag8 | flag9;
 					}
@@ -435,26 +435,26 @@ public static class CharacterUtil
 			}
 			for (int num5 = 0; num5 < m_innerBranchs.Count; num5++)
 			{
-				num3 = _1._0024thd(m_innerBranchs.get_Item(num5));
-				num4 = ((num5 > 0) ? _1._0024thd(m_innerBranchs.get_Item(num5 - 1)) : (-1));
+				num3 = _1._0024VLd(m_innerBranchs.get_Item(num5));
+				num4 = ((num5 > 0) ? _1._0024VLd(m_innerBranchs.get_Item(num5 - 1)) : (-1));
 				if ((num5 == num2 && num4 > num3) || (flag2 & flag3))
 				{
 					break;
 				}
-				bool flag10 = _1._0024uhd(m_innerBranchs.get_Item(num5), out _2);
-				bool flag11 = _1._0024whd() >= _1._0024Vhd(m_innerBranchs.get_Item(num5));
-				IEnumerable<ItemInfo> enumerable = _1._0024vhd(m_innerBranchs.get_Item(num5));
-				bool flag12 = GameStaticVar.gamePlayer._0024ucD(enumerable);
+				bool flag10 = _1._0024WLd(m_innerBranchs.get_Item(num5), out _2);
+				bool flag11 = _1._0024YLd() >= _1._0024yLd(m_innerBranchs.get_Item(num5));
+				IEnumerable<ItemInfo> enumerable = _1._0024XLd(m_innerBranchs.get_Item(num5));
+				bool flag12 = GameStaticVar.gamePlayer._0024ShD(enumerable);
 				if (!flag2 & flag12 & flag10 & flag11)
 				{
-					bool flag13 = projectUPlayerContext.GamePlayer._0024EhD(num, m_innerBranchs.get_Item(num5), out _2);
+					bool flag13 = projectUPlayerContext.GamePlayer._0024UmD(num, m_innerBranchs.get_Item(num5), out _2);
 					flag2 |= flag13;
 				}
 				flag3 |= flag10 & flag11;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Lpb(redPointName, flag2 ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024Lpb(redPointName2, flag3 ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(redPointName, flag2 ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(redPointName2, flag3 ? 1 : 0);
 	}
 
 	public static void UpdateWeaponUpgrade(StaticActor _1)
@@ -463,14 +463,14 @@ public static class CharacterUtil
 		{
 			return;
 		}
-		int num = _1._0024QeC();
-		WeaponInfo weaponInfo = _1._0024fid();
+		int num = _1._0024MIC();
+		WeaponInfo weaponInfo = _1._0024HMd();
 		if (ArtifactUtils.UseNewDivineWeapon(_1))
 		{
-			string text = Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE, num);
-			bool flag = _1._0024fbC() >= weaponInfo.Config.GradeInfos.get_Item(weaponInfo.Grade).NeedCharLevel;
+			string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE, num);
+			bool flag = _1._0024bFC() >= weaponInfo.Config.GradeInfos.get_Item(weaponInfo.Grade).NeedCharLevel;
 			bool flag2 = (IsNewDivineWeaponItemEnough(_1) & flag) && !ArtifactUtils.IsNewDivineWeaponDivineUnlock(_1);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0, 2);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0, 2);
 			return;
 		}
 		List<ConfigDataWeaponGradeInfo> gradeInfos = weaponInfo.Config.GradeInfos;
@@ -478,19 +478,19 @@ public static class CharacterUtil
 		{
 			int needRecipeId = gradeInfos.get_Item(i).NeedRecipeId;
 			bool flag3 = Singleton<FunctionAchTipManager>.Instance.GetWeaponReciptGainById(needRecipeId) != null;
-			string text2 = Singleton<RedPointSystem>.Instance._0024ppb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE_ID, num, needRecipeId);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text2, flag3 ? 1 : 0);
+			string text2 = Singleton<RedPointSystem>.Instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_UPGRADE_ID, num, needRecipeId);
+			Singleton<RedPointSystem>.Instance._0024ppb(text2, flag3 ? 1 : 0);
 		}
 	}
 
 	private static bool IsNewDivineWeaponItemEnough(StaticActor _1)
 	{
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024WDC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
 		if (configDataWeaponGradeInfo == null)
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024ucD(configDataWeaponGradeInfo.NeedItems);
+		return GameStaticVar.gamePlayer._0024ShD(configDataWeaponGradeInfo.NeedItems);
 	}
 
 	public static bool HasAvailableEnchantItem(CharacterEquipInfo _1, CharacterEquipType _1)
@@ -500,16 +500,16 @@ public static class CharacterUtil
 			return false;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (projectUPlayerContext.GamePlayer._0024lcD<InstanceBagItem>(_1.ScrollInstanceId) != null)
+		if (projectUPlayerContext.GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId) != null)
 		{
 			return false;
 		}
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(_1.CharId);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1.CharId);
 		if (staticActor == null)
 		{
 			return false;
 		}
-		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024oOd<BagItem>(ItemType.ItemType_EnchantmentScroll);
+		IEnumerable<BagItem> enumerable = projectUPlayerContext.GamePlayer._0024std<BagItem>(ItemType.ItemType_EnchantmentScroll);
 		if (enumerable != null)
 		{
 			foreach (BagItem item in enumerable)
@@ -519,7 +519,7 @@ public static class CharacterUtil
 				{
 					Debug.LogError("Missing EnchantInfo:" + item.m_itemId);
 				}
-				else if (configDataEnchantmentScrollInfo.Equip == _1 && projectUPlayerContext.GamePlayer._0024XcD(item.InstanceId) <= 0 && configDataEnchantmentScrollInfo.Careers.ContainsForCareerType(staticActor._0024ibC()))
+				else if (configDataEnchantmentScrollInfo.Equip == _1 && projectUPlayerContext.GamePlayer._0024whD(item.InstanceId) <= 0 && configDataEnchantmentScrollInfo.Careers.ContainsForCareerType(staticActor._0024eFC()))
 				{
 					return true;
 				}
@@ -530,7 +530,7 @@ public static class CharacterUtil
 
 	public static bool HasEnoughEnchantmentItemToEquip(CharacterDetailDataType _1, int _1)
 	{
-		foreach (InstanceBagItem item in GameStaticVar.gamePlayer._0024OOd<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, _1))
+		foreach (InstanceBagItem item in GameStaticVar.gamePlayer._0024Std<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, _1))
 		{
 			if (CustomizedCharacterUIUtility.GetScrollInlaidCharId(_1, item.InstanceId) <= 0)
 			{
@@ -542,7 +542,7 @@ public static class CharacterUtil
 
 	public static bool IsEnchantmentItemOnCharater(CharacterDetailDataType _1, int _1, int _1)
 	{
-		foreach (InstanceBagItem item in GameStaticVar.gamePlayer._0024OOd<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, _1))
+		foreach (InstanceBagItem item in GameStaticVar.gamePlayer._0024Std<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, _1))
 		{
 			if (CustomizedCharacterUIUtility.GetScrollInlaidCharId(_1, item.InstanceId) == _1)
 			{
@@ -558,7 +558,7 @@ public static class CharacterUtil
 		{
 			return;
 		}
-		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024AhD())
+		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024QmD())
 		{
 			UpdateWeaponUpgrade(item as StaticActor);
 		}
@@ -571,17 +571,17 @@ public static class CharacterUtil
 		{
 			return;
 		}
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		string text = "";
-		_1._0024fid();
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
-		IEnumerable<BagItem> source = ctx.GamePlayer._0024oOd<BagItem>(ItemType.ItemType_Soul);
+		_1._0024HMd();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
+		IEnumerable<BagItem> source = ctx.GamePlayer._0024std<BagItem>(ItemType.ItemType_Soul);
 		int i = 0;
 		int errorCode;
 		while (i < array.Length)
 		{
 			KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[i];
-			text = Singleton<RedPointSystem>.Instance._0024ppb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_STONEID, num, i);
+			text = Singleton<RedPointSystem>.Instance._0024Spb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_HEROID_DETAIL_WEAPON_STONEID, num, i);
 			BagItem bagItem = null;
 			if (keyValuePair.Key == WeaponSlotStatus.CanUnlock || keyValuePair.Key == WeaponSlotStatus.Unlocked)
 			{
@@ -592,7 +592,7 @@ public static class CharacterUtil
 					{
 						return false;
 					}
-					return (_1._0024bid(soulItemInfo, i, out errorCode) && !ctx.GamePlayer._0024zCD(soulItemInfo.InstanceId)) ? true : false;
+					return (_1._0024DMd(soulItemInfo, i, out errorCode) && !ctx.GamePlayer._0024XHD(soulItemInfo.InstanceId)) ? true : false;
 				});
 			}
 			else
@@ -600,7 +600,7 @@ public static class CharacterUtil
 				_ = keyValuePair.Key;
 				_ = 3;
 			}
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, (bagItem != null) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, (bagItem != null) ? 1 : 0);
 			int num2 = i + 1;
 			i = num2;
 		}
@@ -611,8 +611,8 @@ public static class CharacterUtil
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterGrowSetUp, _1: false);
-			bool flag2 = projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
-			Singleton<RedPointSystem>.Instance._0024Lpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_SETUP), (flag && !flag2) ? 1 : 0);
+			bool flag2 = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
+			Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_CHARACTER_POOL_SETUP), (flag && !flag2) ? 1 : 0);
 		}
 	}
 
@@ -623,12 +623,12 @@ public static class CharacterUtil
 			return;
 		}
 		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterGrowSetUp, _1: false);
-		bool flag2 = projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CharacterGrowSetUp, 1);
+		bool flag2 = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CharacterGrowSetUp, 1);
 		if (!flag | flag2)
 		{
 			return;
 		}
-		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024AhD())
+		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024QmD())
 		{
 			StaticActor staticActor = item as StaticActor;
 			bool flag3 = CanShowCharacterRedPoint(item as StaticActor);
@@ -650,7 +650,7 @@ public static class CharacterUtil
 				SetCharGameFuncSel(staticActor, GameFunctionType.GameFunctionType_EquipEnhantment, _1: false);
 			}
 		}
-		projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CharacterGrowSetUp, 1);
+		projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterGrowSetUp, 1);
 	}
 
 	public static bool IsMainChar(int _1)
@@ -683,7 +683,7 @@ public static class CharacterUtil
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024gYd().FirstOrDefault((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) != null;
+		return GameStaticVar.gamePlayer._0024DDD().FirstOrDefault((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) != null;
 	}
 
 	public static int IndexURLCollectionInBagItems(List<BagItem> _1)
@@ -710,7 +710,7 @@ public static class CharacterUtil
 
 	public static bool CanUserCommonFrag(StaticActor _1)
 	{
-		if (_1 != null && _1._0024IbC() == Rarity.Rarity_SSR && !IsMainChar(_1._0024QeC()))
+		if (_1 != null && _1._0024EFC() == Rarity.Rarity_SSR && !IsMainChar(_1._0024MIC()))
 		{
 			return true;
 		}
@@ -808,10 +808,10 @@ public static class CharacterUtil
 	{
 		return _1 switch
 		{
-			CharPropertyQuality.CharPropertyQuality_A => ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterPropQuaA), 
-			CharPropertyQuality.CharPropertyQuality_B => ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterPropQuaB), 
-			CharPropertyQuality.CharPropertyQuality_C => ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterPropQuaC), 
-			_ => ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterPropQuaD), 
+			CharPropertyQuality.CharPropertyQuality_A => ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterPropQuaA), 
+			CharPropertyQuality.CharPropertyQuality_B => ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterPropQuaB), 
+			CharPropertyQuality.CharPropertyQuality_C => ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterPropQuaC), 
+			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterPropQuaD), 
 		};
 	}
 
@@ -823,7 +823,7 @@ public static class CharacterUtil
 		}
 		int equiptMinSection = GetEquiptMinSection(_1);
 		ConfigDataCharacterEquipSuitInfo result = null;
-		foreach (int equipSuitId in ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1._0024QeC()).EquipSuitIds)
+		foreach (int equipSuitId in ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1._0024MIC()).EquipSuitIds)
 		{
 			ConfigDataCharacterEquipSuitInfo configDataCharacterEquipSuitInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEquipSuitInfo(equipSuitId);
 			if (equiptMinSection >= configDataCharacterEquipSuitInfo.Section)
@@ -840,7 +840,7 @@ public static class CharacterUtil
 		{
 			return 0;
 		}
-		IEnumerable<CharacterEquipInfo> enumerable = _1._0024Bhd();
+		IEnumerable<CharacterEquipInfo> enumerable = _1._0024eLd();
 		if (enumerable == null)
 		{
 			Debug.LogError("in ConfigDataCharacterEquipSuitInfo, equiptInfos is null ! ");
@@ -993,15 +993,15 @@ public static class CharacterUtil
 
 	public static int GetActorMaxSection(StaticActor _1, CharacterEquipType _1)
 	{
-		CharacterEquipInfo characterEquipInfo = _1._0024bhd(_1);
+		CharacterEquipInfo characterEquipInfo = _1._0024DLd(_1);
 		int i = characterEquipInfo.Section;
-		if (_1._0024ehd(_1))
+		if (_1._0024GLd(_1))
 		{
 			return characterEquipInfo.Section;
 		}
-		int num = _1._0024fbC();
-		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1._0024QeC());
-		for (int num2 = _1._0024Ehd(_1); i < num2; i++)
+		int num = _1._0024bFC();
+		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1._0024MIC());
+		for (int num2 = _1._0024hLd(_1); i < num2; i++)
 		{
 			ConfigDataCharacterEquipEnhanceInfo equipEnhanceInfo = configDataCharacterBaseInfo.GetEquipEnhanceInfo(_1, i);
 			if (equipEnhanceInfo == null || num < equipEnhanceInfo.CharacterLevelLimit)
@@ -1018,43 +1018,43 @@ public static class CharacterUtil
 		PropertyShow item = new PropertyShow
 		{
 			m_propertyId = PropertiesId.PropertiesId_HpBaseMax,
-			m_propertyValue = _1._0024CJC(),
-			m_propertyValyeMax = _1._0024akC()
+			m_propertyValue = _1._0024zNC(),
+			m_propertyValyeMax = _1._0024WoC()
 		};
 		_1.Add(item);
 		item = new PropertyShow
 		{
 			m_propertyId = PropertiesId.PropertiesId_Attack_F,
-			m_propertyValue = _1._0024dJC(),
+			m_propertyValue = _1._0024ZNC(),
 			m_propertyValyeMax = _1.GetAttack()
 		};
 		_1.Add(item);
 		item = new PropertyShow
 		{
 			m_propertyId = PropertiesId.PropertiesId_PhysicDefend_F,
-			m_propertyValue = _1._0024DJC(),
-			m_propertyValyeMax = _1._0024WAC()
+			m_propertyValue = _1._0024aoC(),
+			m_propertyValyeMax = _1._0024SfC()
 		};
 		_1.Add(item);
 		item = new PropertyShow
 		{
 			m_propertyId = PropertiesId.PropertiesId_Spirit_F,
-			m_propertyValue = _1._0024eJC(),
+			m_propertyValue = _1._0024AoC(),
 			m_propertyValyeMax = _1.GetSpirit()
 		};
 		_1.Add(item);
 		item = new PropertyShow
 		{
 			m_propertyId = PropertiesId.PropertiesId_MagicDefend_F,
-			m_propertyValue = _1._0024EJC(),
-			m_propertyValyeMax = _1._0024XAC()
+			m_propertyValue = _1._0024boC(),
+			m_propertyValyeMax = _1._0024TfC()
 		};
 		_1.Add(item);
 		item = new PropertyShow
 		{
 			m_propertyId = PropertiesId.PropertiesId_CriticalRate_F,
-			m_propertyValue = _1._0024fJC(),
-			m_propertyValyeMax = _1._0024ZAC()
+			m_propertyValue = _1._0024BoC(),
+			m_propertyValyeMax = _1._0024VfC()
 		};
 		_1.Add(item);
 	}
@@ -1063,7 +1063,7 @@ public static class CharacterUtil
 	{
 		_1.Clear();
 		_1.Clear();
-		IEnumerable<BagItem> enumerable = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oOd<BagItem>(ItemType.ItemType_EnchantmentScroll);
+		IEnumerable<BagItem> enumerable = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024std<BagItem>(ItemType.ItemType_EnchantmentScroll);
 		if (enumerable == null)
 		{
 			return;
@@ -1105,7 +1105,7 @@ public static class CharacterUtil
 
 	public static bool HasBetterEnchantmentScrollInfosByEquipType(CharacterEquipType _1, Rarity _1)
 	{
-		IEnumerable<BagItem> enumerable = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oOd<BagItem>(ItemType.ItemType_EnchantmentScroll);
+		IEnumerable<BagItem> enumerable = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024std<BagItem>(ItemType.ItemType_EnchantmentScroll);
 		if (enumerable != null)
 		{
 			foreach (BagItem item in enumerable)
@@ -1179,8 +1179,8 @@ public static class CharacterUtil
 			int charId = value.CharId;
 			if (_1 == value.NeedRecipeId)
 			{
-				IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(charId);
-				if (staticActor != null && staticActor._0024wDC() == value.Grade)
+				IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(charId);
+				if (staticActor != null && staticActor._0024RiC() == value.Grade)
 				{
 					return value;
 				}
@@ -1246,7 +1246,7 @@ public static class CharacterUtil
 				Image component = gameObject.transform.Find("IconImage").GetComponent<Image>();
 				Text component2 = gameObject.transform.Find("TitleText").GetComponent<Text>();
 				Text component3 = gameObject.transform.Find("AddValueText").GetComponent<Text>();
-				component2.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+				component2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 				if (_1)
 				{
 					component3.text = "+" + GetPropertyValueById((int)id, commonPropertyInfo.Value);
@@ -1301,9 +1301,9 @@ public static class CharacterUtil
 		_1 = 0;
 		if (_1 != null)
 		{
-			ConfigDataCharacterStarGrowInfo configDataCharacterStarGrowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(_1._0024QeC());
+			ConfigDataCharacterStarGrowInfo configDataCharacterStarGrowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(_1._0024MIC());
 			int composeAndUpStarItemId = configDataCharacterStarGrowInfo.ComposeAndUpStarItemId;
-			BagItem bagItem = GameStaticVar.gamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
 			if (bagItem != null)
 			{
 				_1 = bagItem.m_count;
@@ -1313,7 +1313,7 @@ public static class CharacterUtil
 			{
 				_1 += commonFragBagItem.m_count;
 			}
-			_1 = configDataCharacterStarGrowInfo.UpStarCounts.get_Item(_1._0024FbC() - 1);
+			_1 = configDataCharacterStarGrowInfo.UpStarCounts.get_Item(_1._0024BFC() - 1);
 		}
 	}
 
@@ -1364,7 +1364,7 @@ public static class CharacterUtil
 				{
 					PropertiesId id2 = commonPropertyInfo.Id;
 					ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)commonPropertyInfo.Id);
-					component2.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+					component2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 					component3.text = GetPropertyValueById((int)id2, commonPropertyInfo.Value);
 					if (commonPropertyInfo2 != null)
 					{
@@ -1401,7 +1401,7 @@ public static class CharacterUtil
 				{
 					PropertiesId id3 = commonPropertyInfo2.Id;
 					ConfigDataPropertiesInfo configDataPropertiesInfo2 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)commonPropertyInfo2.Id);
-					component2.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo2.NameStrKey);
+					component2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo2.NameStrKey);
 					component4.text = GetPropertyValueById((int)id3, commonPropertyInfo2.Value);
 					UIUtility.SetCharacterPropImg(component, id3);
 					if (component5 != null)
@@ -1502,7 +1502,7 @@ public static class CharacterUtil
 		Image component = _1.transform.Find("IconImage").GetComponent<Image>();
 		Text component2 = _1.transform.Find("TitleText").GetComponent<Text>();
 		Text component3 = _1.transform.Find("AddValueText").GetComponent<Text>();
-		component2.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		component2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		if (_1)
 		{
 			component3.text = "+" + GetPropertyValueById(_1, _1);
@@ -1529,12 +1529,12 @@ public static class CharacterUtil
 		{
 			return null;
 		}
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(_1.CharacterId);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1.CharacterId);
 		if (staticActor == null)
 		{
 			return null;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024Did()[_1];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
 		return keyValuePair.Value;
 	}
 
@@ -1549,7 +1549,7 @@ public static class CharacterUtil
 		{
 			return null;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = staticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = staticActor._0024gMd();
 		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[_1];
 		_1 = array[_1].Key;
 		return keyValuePair.Value;
@@ -1561,12 +1561,12 @@ public static class CharacterUtil
 		{
 			return false;
 		}
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(_1.CharacterId);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1.CharacterId);
 		if (staticActor == null)
 		{
 			return false;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = staticActor._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = staticActor._0024gMd();
 		foreach (KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair in array)
 		{
 			SoulItemInfo value = keyValuePair.Value;
@@ -1617,19 +1617,19 @@ public static class CharacterUtil
 		{
 			return false;
 		}
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024Jpd();
-		FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024nOD(5);
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024NTd();
+		FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD(5);
 		if (fixedStore == null)
 		{
 			return false;
 		}
-		foreach (FixedStoreItem item in fixedStore._0024Hib())
+		foreach (FixedStoreItem item in fixedStore._0024kib())
 		{
-			if (!item._0024eib())
+			if (!item._0024Gib())
 			{
 				continue;
 			}
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024kHb().ItemId);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024MHb().ItemId);
 			if (configDataItemInfo == null || configDataItemInfo.FunType != ItemFunType.ItemFunType_AddCharacterSkin || configDataItemInfo.FunParams.Count <= 0)
 			{
 				continue;
@@ -1637,8 +1637,8 @@ public static class CharacterUtil
 			int num = configDataItemInfo.FunParams.get_Item(0);
 			if (ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(num) == _1)
 			{
-				_1 = item._0024lHb(dateTime);
-				_1 = item._0024KHb();
+				_1 = item._0024NHb(dateTime);
+				_1 = item._0024nHb();
 				if (item.ShowEndTime >= GameStaticVar.playerContext.GetCurrServerTime() && item.ShowStartTime <= GameStaticVar.playerContext.GetCurrServerTime())
 				{
 					return true;
@@ -1655,17 +1655,17 @@ public static class CharacterUtil
 		{
 			return;
 		}
-		projectUPlayerContext.GamePlayer._0024Jpd();
-		FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024nOD(5);
+		projectUPlayerContext.GamePlayer._0024NTd();
+		FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD(5);
 		if (fixedStore != null)
 		{
-			foreach (FixedStoreItem item2 in fixedStore._0024Hib())
+			foreach (FixedStoreItem item2 in fixedStore._0024kib())
 			{
-				if (!item2._0024eib())
+				if (!item2._0024Gib())
 				{
 					continue;
 				}
-				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item2._0024kHb().ItemId);
+				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item2._0024MHb().ItemId);
 				if (configDataItemInfo != null && configDataItemInfo.FunType == ItemFunType.ItemFunType_AddCharacterSkin && configDataItemInfo.FunParams.Count > 0)
 				{
 					int item = configDataItemInfo.FunParams.get_Item(0);
@@ -1676,23 +1676,23 @@ public static class CharacterUtil
 				}
 			}
 		}
-		IEnumerable<ILBOperationalActivityBase> enumerable = projectUPlayerContext.GamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_RechargeRebates);
+		IEnumerable<ILBOperationalActivityBase> enumerable = projectUPlayerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_RechargeRebates);
 		if (enumerable != null && enumerable.Count() != 0)
 		{
 			foreach (ILBOperationalActivityBase item3 in enumerable)
 			{
-				foreach (int item4 in item3._0024ECe().Reward)
+				foreach (int item4 in item3._0024QIe().Reward)
 				{
 					GetSkinIdsByDropId(item4, _1);
 				}
 			}
 		}
-		enumerable = projectUPlayerContext.GamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_FateTurntableActivity);
+		enumerable = projectUPlayerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_FateTurntableActivity);
 		if (enumerable != null && enumerable.Count() != 0)
 		{
 			foreach (ILBOperationalActivityBase item5 in enumerable)
 			{
-				RepeatedField<ActivityParam> operationalActivityParms = item5._0024ECe().OperationalActivityParms;
+				RepeatedField<ActivityParam> operationalActivityParms = item5._0024QIe().OperationalActivityParms;
 				if (operationalActivityParms.Count == 0)
 				{
 					continue;
@@ -1721,12 +1721,12 @@ public static class CharacterUtil
 			{
 				_1.Add(item8.Value.ID);
 			}
-			if (item8.Value.ForceShowCond.Count != 0 && GameStaticVar.gamePlayer._0024kkD(item8.Value.ForceShowCond, out var _))
+			if (item8.Value.ForceShowCond.Count != 0 && GameStaticVar.gamePlayer._0024aPD(item8.Value.ForceShowCond, out var _))
 			{
 				_1.Add(item8.Value.ID);
 			}
 		}
-		IEnumerable<BagItem> enumerable2 = GameStaticVar.gamePlayer._0024oOd<BagItem>(ItemType.ItemType_CharacterSkin);
+		IEnumerable<BagItem> enumerable2 = GameStaticVar.gamePlayer._0024std<BagItem>(ItemType.ItemType_CharacterSkin);
 		if (enumerable2 == null)
 		{
 			return;
@@ -1825,7 +1825,7 @@ public static class CharacterUtil
 
 	public static ConfigDataCharacterEvaluateInfo GetCharacterEvaluateInfoById(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024VdD();
+		int num = GameStaticVar.gamePlayer._0024uiD();
 		foreach (KeyValuePair<int, ConfigDataCharacterEvaluateInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterEvaluateInfo())
 		{
 			ConfigDataCharacterEvaluateInfo value = item.Value;
@@ -1843,13 +1843,13 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
-		_1 = staticActor._0024vDC();
+		_1 = staticActor._0024QiC();
 		for (int i = 0; i < _1.WeaponEnhanceList.Count; i++)
 		{
 			if (_1 >= _1.WeaponEnhanceList.get_Item(i))
@@ -1866,13 +1866,13 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
-		_1 = staticActor._0024thd(InnerPowerBranch.InnerPowerBranch_Main);
+		_1 = staticActor._0024VLd(InnerPowerBranch.InnerPowerBranch_Main);
 		for (int i = 0; i < _1.InnerMainBranch.Count; i++)
 		{
 			if (_1 >= _1.InnerMainBranch.get_Item(i))
@@ -1889,21 +1889,21 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
 		_1 = 0;
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = staticActor._0024WDC();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = staticActor._0024siC();
 		if (configDataWeaponGradeInfo == null)
 		{
 			return EvaluateLv.D;
 		}
 		_1 = configDataWeaponGradeInfo.Grade;
 		_1 = configDataWeaponGradeInfo.Rarity;
-		if (staticActor._0024IbC() >= Rarity.Rarity_SR)
+		if (staticActor._0024EFC() >= Rarity.Rarity_SR)
 		{
 			for (int i = 0; i < _1.WeaponQuality.Count; i++)
 			{
@@ -1932,20 +1932,20 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
 		_1 = 0;
-		CharacterEquipInfo characterEquipInfo = staticActor._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass);
+		CharacterEquipInfo characterEquipInfo = staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass);
 		_1 += characterEquipInfo.Section;
-		characterEquipInfo = staticActor._0024bhd(CharacterEquipType.CharacterEquipType_Hangings);
+		characterEquipInfo = staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Hangings);
 		_1 += characterEquipInfo.Section;
-		characterEquipInfo = staticActor._0024bhd(CharacterEquipType.CharacterEquipType_Helmet);
+		characterEquipInfo = staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Helmet);
 		_1 += characterEquipInfo.Section;
-		characterEquipInfo = staticActor._0024bhd(CharacterEquipType.CharacterEquipType_Utensil);
+		characterEquipInfo = staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Utensil);
 		_1 += characterEquipInfo.Section;
 		for (int i = 0; i < _1.EquipLevel.Count; i++)
 		{
@@ -1963,14 +1963,14 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
 		_1 = 0;
-		SoulItemInfo[] array = staticActor._0024VDC();
+		SoulItemInfo[] array = staticActor._0024riC();
 		foreach (SoulItemInfo soulItemInfo in array)
 		{
 			if (soulItemInfo != null)
@@ -1994,13 +1994,13 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
-		IEnumerable<CharacterStargazingStepInfo> enumerable = staticActor._0024hjC();
+		IEnumerable<CharacterStargazingStepInfo> enumerable = staticActor._0024DNC();
 		_1 = 0;
 		foreach (CharacterStargazingStepInfo item in enumerable)
 		{
@@ -2025,13 +2025,13 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
-		_1 = staticActor._0024FbC();
+		_1 = staticActor._0024BFC();
 		for (int i = 0; i < _1.Star.Count; i++)
 		{
 			if (_1 >= _1.Star.get_Item(i))
@@ -2048,14 +2048,14 @@ public static class CharacterUtil
 		{
 			return EvaluateLv.D;
 		}
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (staticActor == null)
 		{
 			Debug.LogError("in GetCharacterEvaluateInfoById , get staticActor is null !");
 			return EvaluateLv.D;
 		}
-		Rarity rarity = staticActor._0024IbC();
-		_1 = (_1 = staticActor._0024GfC());
+		Rarity rarity = staticActor._0024EFC();
+		_1 = (_1 = staticActor._0024dJC());
 		switch (rarity)
 		{
 		case Rarity.Rarity_SSR:
@@ -2128,20 +2128,20 @@ public static class CharacterUtil
 		{
 			return false;
 		}
-		ConfigDataCharacterFootprintAchievementInfo configDataCharacterFootprintAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(_1._0024QeC());
+		ConfigDataCharacterFootprintAchievementInfo configDataCharacterFootprintAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFootprintAchievementInfo(_1._0024MIC());
 		if (configDataCharacterFootprintAchievementInfo == null)
 		{
 			return false;
 		}
-		if (_1._0024fbC() < configDataCharacterFootprintAchievementInfo.AchieveLevel)
+		if (_1._0024bFC() < configDataCharacterFootprintAchievementInfo.AchieveLevel)
 		{
 			if (_1)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnLockChrAchieveLvLimit), configDataCharacterFootprintAchievementInfo.AchieveLevel));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockChrAchieveLvLimit), configDataCharacterFootprintAchievementInfo.AchieveLevel));
 			}
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024jiD(_1._0024QeC(), out var _))
+		if (GameStaticVar.gamePlayer._0024znD(_1._0024MIC(), out var _))
 		{
 			return false;
 		}
@@ -2154,7 +2154,7 @@ public static class CharacterUtil
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024mhD().Contains(_1))
+		if (!GameStaticVar.gamePlayer._0024cMD().Contains(_1))
 		{
 			return true;
 		}
@@ -2168,7 +2168,7 @@ public static class CharacterUtil
 		{
 			return null;
 		}
-		return GameStaticVar.gamePlayer._0024KcD<BagItem>(value.ItemType, value.ID);
+		return GameStaticVar.gamePlayer._0024jhD<BagItem>(value.ItemType, value.ID);
 	}
 
 	public static void HeroSort(List<CharacterShowInfo> _1, CharacterSortType _1)
@@ -2179,24 +2179,24 @@ public static class CharacterUtil
 
 	private static int HeroSortItem(CharacterShowInfo _1, CharacterShowInfo _1)
 	{
-		int num = _1.m_info._0024fbC() - _1.m_info._0024fbC();
-		int num2 = _1.m_info._0024FbC() - _1.m_info._0024FbC();
-		int num3 = _1.m_info._0024GfC() - _1.m_info._0024GfC();
-		int num4 = GetProessionSort(_1.m_info._0024mGd().Career) - GetProessionSort(_1.m_info._0024mGd().Career);
-		int num5 = GetPropertySort(_1.m_info._0024mGd().ActorSign) - GetPropertySort(_1.m_info._0024mGd().ActorSign);
-		int num6 = _1.m_info._0024IbC() - _1.m_info._0024IbC();
-		int num7 = (int)_1.m_info._0024IbC();
-		int num8 = (int)_1.m_info._0024IbC();
-		if (IsURLCollectionChr(_1.m_info._0024QeC()))
+		int num = _1.m_info._0024bFC() - _1.m_info._0024bFC();
+		int num2 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
+		int num3 = _1.m_info._0024dJC() - _1.m_info._0024dJC();
+		int num4 = GetProessionSort(_1.m_info._0024Old().Career) - GetProessionSort(_1.m_info._0024Old().Career);
+		int num5 = GetPropertySort(_1.m_info._0024Old().ActorSign) - GetPropertySort(_1.m_info._0024Old().ActorSign);
+		int num6 = _1.m_info._0024EFC() - _1.m_info._0024EFC();
+		int num7 = (int)_1.m_info._0024EFC();
+		int num8 = (int)_1.m_info._0024EFC();
+		if (IsURLCollectionChr(_1.m_info._0024MIC()))
 		{
 			num7++;
 		}
-		if (IsURLCollectionChr(_1.m_info._0024QeC()))
+		if (IsURLCollectionChr(_1.m_info._0024MIC()))
 		{
 			num8++;
 		}
 		num6 = num8 - num7;
-		int num9 = _1.m_info._0024mGd().ID - _1.m_info._0024mGd().ID;
+		int num9 = _1.m_info._0024Old().ID - _1.m_info._0024Old().ID;
 		switch (m_characterSortType)
 		{
 		case CharacterSortType.Lv:
@@ -2360,7 +2360,7 @@ public static class CharacterUtil
 		{
 			return num6;
 		}
-		return _1.m_info._0024mGd().ID - _1.m_info._0024mGd().ID;
+		return _1.m_info._0024Old().ID - _1.m_info._0024Old().ID;
 	}
 
 	public static int GetRarityId(StaticActor _1)
@@ -2369,8 +2369,8 @@ public static class CharacterUtil
 		{
 			return 0;
 		}
-		int num = (int)_1._0024IbC();
-		if (!IsURLCollectionChr(_1._0024QeC()))
+		int num = (int)_1._0024EFC();
+		if (!IsURLCollectionChr(_1._0024MIC()))
 		{
 			return num;
 		}
@@ -2385,20 +2385,20 @@ public static class CharacterUtil
 
 	private static int HeroSortItem(IStaticActor _1, IStaticActor _1)
 	{
-		int num = _1._0024fbC() - _1._0024fbC();
-		int num2 = _1._0024FbC() - _1._0024FbC();
-		int num3 = _1._0024GfC() - _1._0024GfC();
-		int num4 = GetProessionSort(_1._0024mGd().Career) - GetProessionSort(_1._0024mGd().Career);
-		int num5 = GetPropertySort(_1._0024mGd().ActorSign) - GetPropertySort(_1._0024mGd().ActorSign);
-		int num6 = _1._0024mGd().ID - _1._0024mGd().ID;
-		int num7 = _1._0024IbC() - _1._0024IbC();
-		int num8 = (int)_1._0024IbC();
-		int num9 = (int)_1._0024IbC();
-		if (IsURLCollectionChr(_1._0024QeC()))
+		int num = _1._0024bFC() - _1._0024bFC();
+		int num2 = _1._0024BFC() - _1._0024BFC();
+		int num3 = _1._0024dJC() - _1._0024dJC();
+		int num4 = GetProessionSort(_1._0024Old().Career) - GetProessionSort(_1._0024Old().Career);
+		int num5 = GetPropertySort(_1._0024Old().ActorSign) - GetPropertySort(_1._0024Old().ActorSign);
+		int num6 = _1._0024Old().ID - _1._0024Old().ID;
+		int num7 = _1._0024EFC() - _1._0024EFC();
+		int num8 = (int)_1._0024EFC();
+		int num9 = (int)_1._0024EFC();
+		if (IsURLCollectionChr(_1._0024MIC()))
 		{
 			num8++;
 		}
-		if (IsURLCollectionChr(_1._0024QeC()))
+		if (IsURLCollectionChr(_1._0024MIC()))
 		{
 			num9++;
 		}
@@ -2558,19 +2558,19 @@ public static class CharacterUtil
 		{
 			return num7;
 		}
-		return _1._0024mGd().ID - _1._0024mGd().ID;
+		return _1._0024Old().ID - _1._0024Old().ID;
 	}
 
 	public static string GetSortTypeName(CharacterSortType _1)
 	{
 		return _1 switch
 		{
-			CharacterSortType.Power => ConfigDataUtils._0024KGb(StringTableId.StringTableId_HeroSortByPower), 
-			CharacterSortType.Rarity => ConfigDataUtils._0024KGb(StringTableId.StringTableId_HeroSortByRarity), 
-			CharacterSortType.Lv => ConfigDataUtils._0024KGb(StringTableId.StringTableId_HeroSortByLevel), 
-			CharacterSortType.Professsion => ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeCareer), 
-			CharacterSortType.Property => ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Property), 
-			CharacterSortType.StarLv => ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_StarLv), 
+			CharacterSortType.Power => ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroSortByPower), 
+			CharacterSortType.Rarity => ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroSortByRarity), 
+			CharacterSortType.Lv => ConfigDataUtils._0024nGb(StringTableId.StringTableId_HeroSortByLevel), 
+			CharacterSortType.Professsion => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCareer), 
+			CharacterSortType.Property => ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Property), 
+			CharacterSortType.StarLv => ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_StarLv), 
 			_ => string.Empty, 
 		};
 	}
@@ -2581,22 +2581,22 @@ public static class CharacterUtil
 		switch (_1)
 		{
 		case CharacterSortType.Lv:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Level);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Level);
 			break;
 		case CharacterSortType.StarLv:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_StarLv);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_StarLv);
 			break;
 		case CharacterSortType.Rarity:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Rarity);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Rarity);
 			break;
 		case CharacterSortType.Power:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Power);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Power);
 			break;
 		case CharacterSortType.Professsion:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
 			break;
 		case CharacterSortType.Property:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Property);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Property);
 			break;
 		}
 		return result;
@@ -2605,62 +2605,62 @@ public static class CharacterUtil
 	public static void GetCharWeaponShowProp(List<PropertyShow> _1, StaticActor _1)
 	{
 		_1.Clear();
-		if (_1._0024JkC() > Fix64.Zero)
+		if (_1._0024gOC() > Fix64.Zero)
 		{
 			PropertyShow item = new PropertyShow
 			{
 				m_propertyId = PropertiesId.PropertiesId_HpMaxWeapon_F,
-				m_propertyValue = _1._0024JkC(),
+				m_propertyValue = _1._0024gOC(),
 				m_propertyValyeMax = Fix64.Zero
 			};
 			_1.Add(item);
 		}
-		if (_1._0024kkC() > Fix64.Zero)
+		if (_1._0024GOC() > Fix64.Zero)
 		{
 			PropertyShow item2 = new PropertyShow
 			{
 				m_propertyId = PropertiesId.PropertiesId_PhysicDefendWeapon_F,
-				m_propertyValue = _1._0024kkC(),
+				m_propertyValue = _1._0024GOC(),
 				m_propertyValyeMax = Fix64.Zero
 			};
 			_1.Add(item2);
 		}
-		if (_1._0024KkC() > Fix64.Zero)
+		if (_1._0024hOC() > Fix64.Zero)
 		{
 			PropertyShow item3 = new PropertyShow
 			{
 				m_propertyId = PropertiesId.PropertiesId_MagicDefendWeapon_F,
-				m_propertyValue = _1._0024KkC(),
+				m_propertyValue = _1._0024hOC(),
 				m_propertyValyeMax = Fix64.Zero
 			};
 			_1.Add(item3);
 		}
-		if (_1._0024lkC() > Fix64.Zero)
+		if (_1._0024HOC() > Fix64.Zero)
 		{
 			PropertyShow item4 = new PropertyShow
 			{
 				m_propertyId = PropertiesId.PropertiesId_AttackWeapon_F,
-				m_propertyValue = _1._0024lkC(),
+				m_propertyValue = _1._0024HOC(),
 				m_propertyValyeMax = Fix64.Zero
 			};
 			_1.Add(item4);
 		}
-		if (_1._0024LkC() > Fix64.Zero)
+		if (_1._0024iOC() > Fix64.Zero)
 		{
 			PropertyShow item5 = new PropertyShow
 			{
 				m_propertyId = PropertiesId.PropertiesId_SpiritWeapon_F,
-				m_propertyValue = _1._0024LkC(),
+				m_propertyValue = _1._0024iOC(),
 				m_propertyValyeMax = Fix64.Zero
 			};
 			_1.Add(item5);
 		}
-		if (_1._0024mkC() > Fix64.Zero)
+		if (_1._0024IOC() > Fix64.Zero)
 		{
 			PropertyShow item6 = new PropertyShow
 			{
 				m_propertyId = PropertiesId.PropertiesId_CriticalRateWeapon_F,
-				m_propertyValue = _1._0024mkC(),
+				m_propertyValue = _1._0024IOC(),
 				m_propertyValyeMax = Fix64.Zero
 			};
 			_1.Add(item6);
@@ -2669,25 +2669,25 @@ public static class CharacterUtil
 
 	public static bool CanEquipEnhanceTarget(int _1, CharacterEquipType _1, int _1)
 	{
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
 		{
 			return false;
 		}
-		CharacterEquipInfo characterEquipInfo = staticActor._0024bhd(_1);
+		CharacterEquipInfo characterEquipInfo = staticActor._0024DLd(_1);
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).GetEquipEnhanceInfo(_1, _1) == null)
 		{
 			return false;
 		}
-		if (staticActor._0024ehd(_1))
+		if (staticActor._0024GLd(_1))
 		{
 			return false;
 		}
-		ConfigDataCharacterEquipEnhanceInfo configDataCharacterEquipEnhanceInfo = staticActor._0024Dhd(_1 - 1, _1);
+		ConfigDataCharacterEquipEnhanceInfo configDataCharacterEquipEnhanceInfo = staticActor._0024gLd(_1 - 1, _1);
 		if (configDataCharacterEquipEnhanceInfo == null)
 		{
 			return false;
 		}
-		if (staticActor._0024fbC() < configDataCharacterEquipEnhanceInfo.CharacterLevelLimit)
+		if (staticActor._0024bFC() < configDataCharacterEquipEnhanceInfo.CharacterLevelLimit)
 		{
 			return false;
 		}
@@ -2695,18 +2695,18 @@ public static class CharacterUtil
 		List<ItemInfo> list = new List<ItemInfo>();
 		for (int i = characterEquipInfo.Section; i < _1; i++)
 		{
-			ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfoByIdAndType = GetConfEquipEnhanceInfoByIdAndType(staticActor._0024QeC(), _1, i);
+			ConfigDataCharacterEquipEnhanceInfo confEquipEnhanceInfoByIdAndType = GetConfEquipEnhanceInfoByIdAndType(staticActor._0024MIC(), _1, i);
 			foreach (ItemInfo needItem in confEquipEnhanceInfoByIdAndType.NeedItems)
 			{
 				AddItem(needItem, list);
 			}
 			num += confEquipEnhanceInfoByIdAndType.MoneyCost;
 		}
-		if (!GameStaticVar.gamePlayer._0024ucD(list))
+		if (!GameStaticVar.gamePlayer._0024ShD(list))
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024reD(CurrencyType.CurrencyType_Gold, num))
+		if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, num))
 		{
 			return false;
 		}
@@ -2739,10 +2739,10 @@ public static class CharacterUtil
 			InitCharGameFuncDictionary(ref CharacterArtifactIds, LocalUserConfig.Instance.Data.CharacterArtifactIds);
 			UpdateAllCharacterSetUpRedPoint();
 			m_redPointInfo.CloseAllCharsRedPoint = LocalUserConfig.Instance.Data.CharacterRedPointAllBtnClose;
-			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 			{
 				StaticActor staticActor = item as StaticActor;
-				int num = staticActor._0024QeC();
+				int num = staticActor._0024MIC();
 				m_redPointInfo.SpecialCharsRedPoint.set_Item(num, !IsCharRedPointCloseByAllBtnLocalData(num));
 				Dictionary<int, bool> dictionary = new Dictionary<int, bool>();
 				m_redPointInfo.CharSetupInfo.set_Item(num, dictionary);
@@ -2756,7 +2756,7 @@ public static class CharacterUtil
 		}
 		else
 		{
-			m_redPointInfo = GameStaticVar.gamePlayer._0024XxD()._0024eKb();
+			m_redPointInfo = GameStaticVar.gamePlayer._0024VCe()._0024HKb();
 		}
 	}
 
@@ -2773,14 +2773,14 @@ public static class CharacterUtil
 
 	private static bool IsServerDataValid()
 	{
-		return GameStaticVar.gamePlayer._0024xxD();
+		return GameStaticVar.gamePlayer._0024vCe();
 	}
 
 	private static RedPointCharSetUpInfo GetRedPointCharSetUpInfoOfCharId(int _1)
 	{
 		RedPointCharSetUpInfo redPointCharSetUpInfo = new RedPointCharSetUpInfo();
 		redPointCharSetUpInfo.CloseAllCharsRedPoint = m_redPointInfo.CloseAllCharsRedPoint;
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
 		{
 			return redPointCharSetUpInfo;
 		}
@@ -2839,7 +2839,7 @@ public static class CharacterUtil
 
 	public static void SetCharGameFuncSel(StaticActor _1, GameFunctionType _1, bool _1)
 	{
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		if (!IsServerDataValid())
 		{
 			switch (_1)
@@ -2890,8 +2890,8 @@ public static class CharacterUtil
 	{
 		bool flag = false;
 		int num = -1;
-		int num2 = _1._0024QeC();
-		Rarity rarity = _1._0024IbC();
+		int num2 = _1._0024MIC();
+		Rarity rarity = _1._0024EFC();
 		bool flag2 = _1 == GameFunctionType.GameFunctionType_CharacterCompose;
 		if (!IsServerDataValid())
 		{
@@ -2994,7 +2994,7 @@ public static class CharacterUtil
 		if (!IsServerDataValid())
 		{
 			LocalUserConfig.Instance.ChangeCharacterRedPointAllBtnIgnoreId(_1, _1);
-			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024WhD();
+			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024MMD();
 			if (enumerable != null && enumerable.Contains(_1))
 			{
 				LocalUserConfig.Instance.ChangeCharacterRedPointCollectNoRedId(_1, !_1);
@@ -3022,7 +3022,7 @@ public static class CharacterUtil
 	{
 		if (!IsServerDataValid())
 		{
-			bool num = GameStaticVar.gamePlayer._0024WhD()?.Contains(_1) ?? false;
+			bool num = GameStaticVar.gamePlayer._0024MMD()?.Contains(_1) ?? false;
 			bool flag = LocalUserConfig.Instance.Data.CharacterRedPointAllBtnIgnoreIds?.Contains(_1) ?? false;
 			bool result = LocalUserConfig.Instance.Data.CharacterRedPointCollectNoRedIds?.Contains(_1) ?? false;
 			if (!num)

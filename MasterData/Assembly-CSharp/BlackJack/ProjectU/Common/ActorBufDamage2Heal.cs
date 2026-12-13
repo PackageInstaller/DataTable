@@ -26,7 +26,7 @@ public class ActorBufDamage2Heal : ActorBufBase
 
 	public bool _0024nM(DamageInfo _1)
 	{
-		if (_0024CgC())
+		if (_0024zkC())
 		{
 			if (_1 == null)
 			{

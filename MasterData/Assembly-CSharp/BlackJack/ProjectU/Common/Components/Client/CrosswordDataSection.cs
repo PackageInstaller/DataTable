@@ -9,7 +9,7 @@ public sealed class CrosswordDataSection : CrosswordDataSectionBase, IClientData
 	{
 		ClearInitedData();
 		CrosswordDataSectionNtf crosswordDataSectionNtf = _1 as CrosswordDataSectionNtf;
-		_0024jcb((ushort)crosswordDataSectionNtf.Version, (ushort)crosswordDataSectionNtf.Version);
+		_0024Kcb((ushort)crosswordDataSectionNtf.Version, (ushort)crosswordDataSectionNtf.Version);
 		foreach (int crosswordAnswerId in crosswordDataSectionNtf.CrosswordAnswerIds)
 		{
 			m_answerIds.Add(crosswordAnswerId);

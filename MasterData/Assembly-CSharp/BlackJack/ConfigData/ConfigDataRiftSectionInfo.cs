@@ -389,7 +389,7 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameNumStrKey
@@ -404,7 +404,7 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 		}
 	}
 
-	public string NameNum => ConfigDataUtils._0024kGb(NameNumStrKey);
+	public string NameNum => ConfigDataUtils._0024MGb(NameNumStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -419,7 +419,7 @@ public sealed class ConfigDataRiftSectionInfo : IMessage<ConfigDataRiftSectionIn
 		}
 	}
 
-	public string SectionDesc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string SectionDesc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public bool IsSupportMercenary()
 	{

@@ -59,8 +59,8 @@ public class AppointInfoHeroSelItemCtrl : UIControllerBase
 			return;
 		}
 		m_ctrl.SetToUIStateExtra("Head");
-		m_heroImage.sprite = AssetUtility.GetSprite(m_actor._0024mGd().GetCharacterCircleHeadIconPath(m_actor._0024ReC()));
-		UIUtility.SetCircleRarityImgByCharId(m_actor._0024QeC(), m_actor._0024IbC(), m_bgImage);
+		m_heroImage.sprite = AssetUtility.GetSprite(m_actor._0024Old().GetCharacterCircleHeadIconPath(m_actor._0024NIC()));
+		UIUtility.SetCircleRarityImgByCharId(m_actor._0024MIC(), m_actor._0024EFC(), m_bgImage);
 		ActorSignCareerCtrl.SetInfo(m_actor, m_proDummy);
 	}
 }

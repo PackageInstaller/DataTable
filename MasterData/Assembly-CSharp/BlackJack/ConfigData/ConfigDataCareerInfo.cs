@@ -128,7 +128,7 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescribleStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataCareerInfo : IMessage<ConfigDataCareerInfo>, IMess
 		}
 	}
 
-	public string Describle => ConfigDataUtils._0024kGb(DescribleStrKey);
+	public string Describle => ConfigDataUtils._0024MGb(DescribleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCareerInfo()

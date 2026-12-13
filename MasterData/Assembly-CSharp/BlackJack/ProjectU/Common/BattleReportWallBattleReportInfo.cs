@@ -10,7 +10,7 @@ public class BattleReportWallBattleReportInfo
 
 	public ulong Id => PeakArenaReport.ReportInfo.InstanceId;
 
-	public BattleReportWallDataCacheInfo _0024hfb()
+	public BattleReportWallDataCacheInfo _0024Ifb()
 	{
 		BattleReportWallDataCacheInfo battleReportWallDataCacheInfo = new BattleReportWallDataCacheInfo();
 		battleReportWallDataCacheInfo.InstanceId = Id;

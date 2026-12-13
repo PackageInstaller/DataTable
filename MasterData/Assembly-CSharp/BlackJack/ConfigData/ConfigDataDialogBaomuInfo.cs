@@ -77,7 +77,7 @@ public sealed class ConfigDataDialogBaomuInfo : IMessage<ConfigDataDialogBaomuIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PlaceNameStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataDialogBaomuInfo : IMessage<ConfigDataDialogBaomuIn
 		}
 	}
 
-	public string PlaceName => ConfigDataUtils._0024kGb(PlaceNameStrKey);
+	public string PlaceName => ConfigDataUtils._0024MGb(PlaceNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDialogBaomuInfo()

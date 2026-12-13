@@ -12,7 +12,7 @@ public static class ConfigDataRankingListScoreLimitReflection
 
 	static ConfigDataRankingListScoreLimitReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhUmFua2luZ0xpc3RTY29yZUxpbWl0LnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byKCAQofQ29uZmlnRGF0YVJhbmtpbmdMaXN0U2Nv\n            cmVMaW1pdBIKCgJJRBgCIAEoBRI+Cg9SYW5raW5nTGlzdFR5cGUYAyABKA4y\n            JS5CbGFja0phY2suQ29uZmlnRGF0YS5SYW5raW5nTGlzdFR5cGUSEwoLTG93\n            ZXN0U2NvcmUYBCABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhUmFua2luZ0xpc3RTY29yZUxpbWl0LnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byKCAQofQ29uZmlnRGF0YVJhbmtpbmdMaXN0U2Nv\r\n            cmVMaW1pdBIKCgJJRBgCIAEoBRI+Cg9SYW5raW5nTGlzdFR5cGUYAyABKA4y\r\n            JS5CbGFja0phY2suQ29uZmlnRGF0YS5SYW5raW5nTGlzdFR5cGUSEwoLTG93\r\n            ZXN0U2NvcmUYBCABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

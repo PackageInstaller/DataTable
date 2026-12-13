@@ -13,32 +13,32 @@ public class BattleCompBasicCtx4CutScene : BattleCompBasicCtx
 		_0024kF = _1;
 	}
 
-	public override void _0024Gzc(uint _1)
+	public override void _0024CDC(uint _1)
 	{
 	}
 
-	public override void _0024szc(int _1, int _1)
+	public override void _0024oDC(int _1, int _1)
 	{
-		_0024kF._0024szc(_1, _1);
+		_0024kF._0024oDC(_1, _1);
 	}
 
-	public override int _0024Szc(int _1)
+	public override int _0024ODC(int _1)
 	{
-		return _0024kF._0024Szc(_1);
+		return _0024kF._0024ODC(_1);
 	}
 
-	public override void _0024tzc(int _1, int _1)
+	public override void _0024pDC(int _1, int _1)
 	{
-		_0024kF._0024tzc(_1, _1);
+		_0024kF._0024pDC(_1, _1);
 	}
 
-	public override int _0024Tzc(int _1)
+	public override int _0024PDC(int _1)
 	{
-		return _0024kF._0024Tzc(_1);
+		return _0024kF._0024PDC(_1);
 	}
 
-	public override void _0024uzc(int _1, int _1)
+	public override void _0024qDC(int _1, int _1)
 	{
-		_0024kF._0024uzc(_1, _1);
+		_0024kF._0024qDC(_1, _1);
 	}
 }

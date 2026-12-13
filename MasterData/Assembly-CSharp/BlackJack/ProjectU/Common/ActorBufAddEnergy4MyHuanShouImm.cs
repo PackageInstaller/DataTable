@@ -9,13 +9,13 @@ public class ActorBufAddEnergy4MyHuanShouImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		BattleTeamBase battleTeamBase = m_owner._0024KbC();
+		BattleTeamBase battleTeamBase = m_owner._0024GFC();
 		BattleActorHuanShou battleActorHuanShou = null;
-		foreach (BattleActorBase item in battleTeamBase._0024MHA())
+		foreach (BattleActorBase item in battleTeamBase._0024JHA())
 		{
-			if (item._0024ebC() == BattleActorType.HuanShou)
+			if (item._0024aFC() == BattleActorType.HuanShou)
 			{
 				battleActorHuanShou = item as BattleActorHuanShou;
 				break;
@@ -23,7 +23,7 @@ public class ActorBufAddEnergy4MyHuanShouImm : ActorBufTriggerable
 		}
 		if (battleActorHuanShou == null)
 		{
-			DebugUtility._0024Odb("no huan shou in team");
+			DebugUtility._0024qdb("no huan shou in team");
 			return;
 		}
 		int num = _0024KJ();
@@ -37,10 +37,10 @@ public class ActorBufAddEnergy4MyHuanShouImm : ActorBufTriggerable
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
 	private int _0024KJ()

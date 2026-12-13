@@ -11,7 +11,7 @@ public class ChangeSceneBehaviour : PlayableBehaviour
 	public override void OnBehaviourPlay(Playable _1, FrameData _1)
 	{
 		Debug.Log("[ChangeScene] Play.");
-		Singleton<EventManager>.Instance._0024sNb(EventID.Timeline_Change_Scene, sceneId);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Timeline_Change_Scene, sceneId);
 		base.OnBehaviourPlay(_1, _1);
 	}
 }

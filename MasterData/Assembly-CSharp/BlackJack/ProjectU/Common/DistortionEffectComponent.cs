@@ -6,7 +6,7 @@ public class DistortionEffectComponent : MonoBehaviour
 {
 	protected void OnEnable()
 	{
-		DistortionRender distortionRender = _0024nSb();
+		DistortionRender distortionRender = _0024RSb();
 		if (distortionRender != null)
 		{
 			distortionRender.AddDistortionEffect(gameObject);
@@ -15,14 +15,14 @@ public class DistortionEffectComponent : MonoBehaviour
 
 	protected void OnDisable()
 	{
-		DistortionRender distortionRender = _0024nSb();
+		DistortionRender distortionRender = _0024RSb();
 		if (distortionRender != null)
 		{
 			distortionRender.RemoveDistortionEffect(gameObject);
 		}
 	}
 
-	private DistortionRender _0024nSb()
+	private DistortionRender _0024RSb()
 	{
 		GameObject gameObject = GameObject.FindGameObjectWithTag("MainCamera");
 		if (gameObject != null && gameObject.GetComponent<Camera>() == null)

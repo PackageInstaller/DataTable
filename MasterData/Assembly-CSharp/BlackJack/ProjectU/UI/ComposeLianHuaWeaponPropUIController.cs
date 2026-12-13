@@ -33,7 +33,7 @@ public class ComposeLianHuaWeaponPropUIController : UIControllerBase
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
 			m_addValueText1.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
 			m_addValueText2.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 			UIUtility.SetCharacterPropImg(m_iconImage, _1);
 		}
 		else

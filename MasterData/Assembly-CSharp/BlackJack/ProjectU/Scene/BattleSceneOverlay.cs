@@ -166,7 +166,7 @@ public class BattleSceneOverlay : MonoBehaviour
 		InitShaderID();
 		mReserveShadowMode = QualitySettings.shadowmaskMode;
 		QualitySettings.shadowmaskMode = mShadowMode;
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Quality_Change, OnQualityChange);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, OnQualityChange);
 		if (mLightTrm != null)
 		{
 			mPreLightDir = mLightTrm.localEulerAngles;
@@ -214,8 +214,8 @@ public class BattleSceneOverlay : MonoBehaviour
 	{
 		if (Application.isPlaying)
 		{
-			Singleton<EventManager>.Instance._0024PNb<MapType>(EventID.Change_BattleScene, OnChangeScene);
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.Quality_Change, OnQualityChange);
+			Singleton<EventManager>.Instance._0024tNb<MapType>(EventID.Change_BattleScene, OnChangeScene);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, OnQualityChange);
 			QualitySettings.shadowmaskMode = mReserveShadowMode;
 		}
 	}
@@ -227,7 +227,7 @@ public class BattleSceneOverlay : MonoBehaviour
 	public void Init()
 	{
 		mFogReserveColor = RenderSettings.fogColor;
-		Singleton<EventManager>.Instance._0024nNb<MapType>(EventID.Change_BattleScene, OnChangeScene);
+		Singleton<EventManager>.Instance._0024QNb<MapType>(EventID.Change_BattleScene, OnChangeScene);
 	}
 
 	public void FadeIn()

@@ -76,7 +76,7 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 
 	private void ShowEquiptList()
 	{
-		IEnumerable<CharacterEquipInfo> enumerable = m_characterShowInfo.m_info._0024Bhd();
+		IEnumerable<CharacterEquipInfo> enumerable = m_characterShowInfo.m_info._0024eLd();
 		if (enumerable == null)
 		{
 			Debug.LogError("in ShowEquiptList, equiptInfos is null ! ");
@@ -110,7 +110,7 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 
 	private void UpdateSuitInfo()
 	{
-		int num = m_characterShowInfo.m_info._0024QeC();
+		int num = m_characterShowInfo.m_info._0024MIC();
 		m_suitIetmPool.Deactive();
 		foreach (int equipSuitId in ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(num).EquipSuitIds)
 		{

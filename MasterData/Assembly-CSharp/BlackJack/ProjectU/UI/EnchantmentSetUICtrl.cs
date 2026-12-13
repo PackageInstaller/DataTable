@@ -170,7 +170,7 @@ public class EnchantmentSetUICtrl : UIControllerBase
 		if (info.ScrollId != 0)
 		{
 			int charId = info.CharId;
-			StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(charId) as StaticActor;
+			StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(charId) as StaticActor;
 			EnchantmentTipUITask.StartUITask(info, EnchantmentTipMode.TipMode, _1.gameObject, null, null, staticActor);
 			UpdateCharEnchantmentFrame(info);
 		}

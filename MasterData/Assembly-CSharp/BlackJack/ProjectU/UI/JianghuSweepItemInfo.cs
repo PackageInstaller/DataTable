@@ -29,7 +29,7 @@ public class JianghuSweepItemInfo
 			{
 				return 0;
 			}
-			return GameStaticVar.gamePlayer._0024wjD()?.GetSweepNormalLevelNeedEnergy(m_storyList.get_Item(0)) ?? 0;
+			return GameStaticVar.gamePlayer._0024mOD()?.GetSweepNormalLevelNeedEnergy(m_storyList.get_Item(0)) ?? 0;
 		}
 	}
 

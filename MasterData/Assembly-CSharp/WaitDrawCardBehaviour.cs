@@ -32,14 +32,14 @@ public class WaitDrawCardBehaviour : PlayableBehaviour
 		director = _1.GetGraph().GetResolver() as PlayableDirector;
 		if (!end)
 		{
-			Singleton<EventManager>.Instance._0024oNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
+			Singleton<EventManager>.Instance._0024RNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
 		}
 	}
 
 	public override void OnBehaviourPlay(Playable _1, FrameData _1)
 	{
 		Debug.Log("[WaitDrawCard] Play.");
-		Singleton<EventManager>.Instance._0024sNb(EventID.DrawCard_Wait, end);
+		Singleton<EventManager>.Instance._0024VNb(EventID.DrawCard_Wait, end);
 		if (!end)
 		{
 			PauseTimeline();
@@ -49,13 +49,13 @@ public class WaitDrawCardBehaviour : PlayableBehaviour
 
 	public override void OnGraphStop(Playable _1)
 	{
-		Singleton<EventManager>.Instance._0024QNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
+		Singleton<EventManager>.Instance._0024uNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
 		base.OnGraphStop(_1);
 	}
 
 	public override void OnPlayableDestroy(Playable _1)
 	{
-		Singleton<EventManager>.Instance._0024QNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
+		Singleton<EventManager>.Instance._0024uNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
 		base.OnPlayableDestroy(_1);
 	}
 

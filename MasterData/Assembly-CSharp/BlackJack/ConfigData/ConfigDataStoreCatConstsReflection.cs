@@ -12,7 +12,7 @@ public static class ConfigDataStoreCatConstsReflection
 
 	static ConfigDataStoreCatConstsReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch5Db25maWdEYXRhU3RvcmVDYXRDb25zdHMucHJvdG8SFEJsYWNrSmFjay5D\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\n            aW5lLnByb3RvIjUKGENvbmZpZ0RhdGFTdG9yZUNhdENvbnN0cxIKCgJJRBgC\n            IAEoBRINCgVWYWx1ZRgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch5Db25maWdEYXRhU3RvcmVDYXRDb25zdHMucHJvdG8SFEJsYWNrSmFjay5D\r\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\r\n            aW5lLnByb3RvIjUKGENvbmZpZ0RhdGFTdG9yZUNhdENvbnN0cxIKCgJJRBgC\r\n            IAEoBRINCgVWYWx1ZRgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

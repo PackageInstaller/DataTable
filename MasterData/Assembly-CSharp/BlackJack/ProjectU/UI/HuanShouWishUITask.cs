@@ -46,7 +46,7 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 	public static HuanShouWishUITask StartUITask(UIIntent _1, Action _1 = null)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou);
 			return null;
@@ -155,7 +155,7 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 	private void OnRrayItemClick(int _1)
 	{
 		Debug.Log("HuanShouWishUITask.OnRrayItemClick");
-		if (GameStaticVar.gamePlayer._0024zXD(_1))
+		if (GameStaticVar.gamePlayer._0024xde(_1))
 		{
 			if (m_selectPrayId != _1)
 			{
@@ -166,7 +166,7 @@ public class HuanShouWishUITask(string _1) : UITask(typeof(HuanShouWishUITask).N
 		else
 		{
 			ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(_1);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanShouPrayPointLockTip), configDataSBSectHuanShouPrayPointInfo.UnlockSectLevel));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouPrayPointLockTip), configDataSBSectHuanShouPrayPointInfo.UnlockSectLevel));
 		}
 	}
 

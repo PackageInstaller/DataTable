@@ -114,9 +114,9 @@ public class SkillUIController : UIControllerBase
 	{
 		m_clickInvokeFlag = true;
 		m_skillWrap = _1;
-		if (_1.Skill is ActorSkillBase actorSkillBase && actorSkillBase._0024aDA())
+		if (_1.Skill is ActorSkillBase actorSkillBase && actorSkillBase._0024XdA())
 		{
-			actorSkillBase._0024ToC(_1);
+			actorSkillBase._0024QSC(_1);
 		}
 		if (_1.SkillType == SkillTypeEnum.PositiveSkill)
 		{
@@ -139,7 +139,7 @@ public class SkillUIController : UIControllerBase
 		UpdateSkillEnergyState();
 		UnityEngine.Object resource = Singleton<LoaderManager>.Instance.GetResource(CommonUtility.GetEffectSkinSkillIcon(_1, configDataSkillInfo.Icon));
 		m_icon.sprite = resource as Sprite;
-		if (m_skillWrap._0024Bub(out var _2))
+		if (m_skillWrap._0024gub(out var _2))
 		{
 			m_skillState.SetToUIStateExtra("Normal");
 		}
@@ -159,7 +159,7 @@ public class SkillUIController : UIControllerBase
 				break;
 			case 1127:
 			{
-				int num = BattleStaticVar.mainBattle._0024IqC(BattleStaticVar.hostTeamControllerId)._0024aIA();
+				int num = BattleStaticVar.mainBattle._0024lUC(BattleStaticVar.hostTeamControllerId)._0024WiA();
 				m_positiveCdText.text = num.ToString();
 				m_skillState.SetToUIStateExtra("InCD");
 				break;
@@ -187,7 +187,7 @@ public class SkillUIController : UIControllerBase
 			m_passiveCdText.text = m_skillWrap.SkillCd.ToString();
 			m_skillState.SetToUIStateExtra("LimitTime");
 		}
-		else if (!m_skillWrap._0024Bub(out _2))
+		else if (!m_skillWrap._0024gub(out _2))
 		{
 			m_skillState.SetToUIStateExtra("Locked");
 		}
@@ -200,8 +200,8 @@ public class SkillUIController : UIControllerBase
 
 	private void UpdatePracticeTag(BattleActorBase _1, bool _1)
 	{
-		int num = ((_1 && _1 != null && m_skillWrap.SkillType == SkillTypeEnum.PositiveSkill && CanShowPracticeTag()) ? _1._0024xBC() : 0);
-		int num2 = ((m_skillWrap.Skill != null) ? m_skillWrap.Skill._0024ahA() : m_skillWrap.SkillId);
+		int num = ((_1 && _1 != null && m_skillWrap.SkillType == SkillTypeEnum.PositiveSkill && CanShowPracticeTag()) ? _1._0024SgC() : 0);
+		int num2 = ((m_skillWrap.Skill != null) ? m_skillWrap.Skill._0024xGA() : m_skillWrap.SkillId);
 		m_niTag.SetActiveSafely(num != 0 && num == num2);
 		m_zhengTag.SetActiveSafely(num != 0 && num != num2);
 	}
@@ -238,7 +238,7 @@ public class SkillUIController : UIControllerBase
 
 	private void UpdateSkillEnergyState()
 	{
-		if (m_skillWrap != null && m_skillWrap._0024dub())
+		if (m_skillWrap != null && m_skillWrap._0024Hub())
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillWrap.SkillId);
 			if (configDataSkillInfo == null || !configDataSkillInfo.HideAngrySlot)
@@ -309,7 +309,7 @@ public class SkillUIController : UIControllerBase
 			}
 			return;
 		}
-		if (m_skillWrap._0024cub(out var _2))
+		if (m_skillWrap._0024Gub(out var _2))
 		{
 			if (EventOnSkillButtonClick != null)
 			{

@@ -17,12 +17,12 @@ public class CStaticMemberProperty<T> : CProperty<T>
 		_0024kb = _1;
 	}
 
-	public override T _0024YTc(Agent _1)
+	public override T _0024Uyc(Agent _1)
 	{
 		return _0024kb();
 	}
 
-	public override void _0024UTc(Agent _1, T _1)
+	public override void _0024Qyc(Agent _1, T _1)
 	{
 		_0024Jb(_1);
 	}

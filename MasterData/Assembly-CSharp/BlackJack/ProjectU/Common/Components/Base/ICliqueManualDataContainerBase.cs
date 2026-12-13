@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ICliqueManualDataContainerBase
 {
-	bool _0024EPe(int _1);
+	bool _0024YVe(int _1);
 
-	void _0024fPe(int _1);
+	void _0024zVe(int _1);
 
-	bool _0024FPe(int _1);
+	bool _0024ZVe(int _1);
 
-	void _0024gPe(int _1);
+	void _0024awe(int _1);
 
-	bool _0024GPe(int _1);
+	bool _0024Awe(int _1);
 
-	void _0024hPe(int _1, bool _1);
+	void _0024bwe(int _1, bool _1);
 
-	void _0024HPe(int _1);
+	void _0024Bwe(int _1);
 
-	void _0024iPe(int _1);
+	void _0024cwe(int _1);
 
-	bool _0024IPe(int _1);
+	bool _0024Cwe(int _1);
 
-	CliqueMissionInfo _0024jPe(int _1);
+	CliqueMissionInfo _0024dwe(int _1);
 
-	IEnumerable<int> _0024JPe();
+	IEnumerable<int> _0024Dwe();
 }

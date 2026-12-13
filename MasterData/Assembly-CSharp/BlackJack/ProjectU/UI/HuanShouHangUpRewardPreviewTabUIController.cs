@@ -34,7 +34,7 @@ public class HuanShouHangUpRewardPreviewTabUIController : UIControllerBase
 	{
 		m_resourcePointId = _1;
 		ConfigDataSBSectHuanShouResourcePointInfo configDataSBSectHuanShouResourcePointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointInfo(_1);
-		m_text.text = ConfigDataUtils._0024kGb(configDataSBSectHuanShouResourcePointInfo.NameStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(configDataSBSectHuanShouResourcePointInfo.NameStrKey);
 		m_selectStateCtrl.SetToUIStateExtra((_1 == _1) ? "Selected" : "Common");
 	}
 

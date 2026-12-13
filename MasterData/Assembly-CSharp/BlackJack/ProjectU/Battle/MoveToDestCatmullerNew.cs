@@ -194,7 +194,7 @@ public class MoveToDestCatmullerNew
 					Singleton<BattleSceneGridManager>.Instance.ShowGuidePath(valueSafely.showPath);
 					m_sceneActor.BattleActorInfo.RawLocation = valueSafely.grid;
 					BattleSceneActorManager.Instance.UpdateSceneActorInFogState(m_sceneActor.ActorId);
-					Singleton<EventManager>.Instance._0024SNb(EventID.PreviewSceneActorRideShiChange, m_sceneActor.ActorId, (valueSafely.showPath != null) ? valueSafely.showPath.Count : 0);
+					Singleton<EventManager>.Instance._0024wNb(EventID.PreviewSceneActorRideShiChange, m_sceneActor.ActorId, (valueSafely.showPath != null) ? valueSafely.showPath.Count : 0);
 				}
 			}
 		}

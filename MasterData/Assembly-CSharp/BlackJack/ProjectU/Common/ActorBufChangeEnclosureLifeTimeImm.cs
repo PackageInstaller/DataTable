@@ -10,15 +10,15 @@ public class ActorBufChangeEnclosureLifeTimeImm : ActorBufTriggerable
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024UYC();
+		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024Wdd();
 		if (battleActorEnclosureBuf == null)
 		{
 			return;
@@ -29,7 +29,7 @@ public class ActorBufChangeEnclosureLifeTimeImm : ActorBufTriggerable
 			return;
 		}
 		int num2 = m_confInfo.FuncParams.get_Item(0);
-		bool flag = BattleTeamTypeRelationship._0024FyA(m_owner, battleActorEnclosureBuf);
+		bool flag = BattleTeamTypeRelationship._0024hyA(m_owner, battleActorEnclosureBuf);
 		if (num2 != 2 && !((num2 == 1) & flag) && (num2 != 0 || flag))
 		{
 			return;
@@ -51,6 +51,6 @@ public class ActorBufChangeEnclosureLifeTimeImm : ActorBufTriggerable
 				}
 			}
 		}
-		battleActorEnclosureBuf._0024pBA(num3, _1: true);
+		battleActorEnclosureBuf._0024MBA(num3, _1: true);
 	}
 }

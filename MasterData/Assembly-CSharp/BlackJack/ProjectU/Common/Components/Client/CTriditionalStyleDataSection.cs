@@ -10,10 +10,10 @@ public sealed class CTriditionalStyleDataSection : CTriditionalStyleDataSectionB
 	{
 		ClearInitedData();
 		CTriditionalStyleDataSectionNtf cTriditionalStyleDataSectionNtf = _1 as CTriditionalStyleDataSectionNtf;
-		_0024jcb((ushort)cTriditionalStyleDataSectionNtf.Version, (ushort)cTriditionalStyleDataSectionNtf.Version);
+		_0024Kcb((ushort)cTriditionalStyleDataSectionNtf.Version, (ushort)cTriditionalStyleDataSectionNtf.Version);
 		foreach (ProCTriditionalStyleEntryInfo entryInfo in cTriditionalStyleDataSectionNtf.EntryInfos)
 		{
-			CTriditionalStyleEntryInfo cTriditionalStyleEntryInfo = PBTransformer._0024Yxb(entryInfo);
+			CTriditionalStyleEntryInfo cTriditionalStyleEntryInfo = PBTransformer._0024eXb(entryInfo);
 			if (cTriditionalStyleEntryInfo != null)
 			{
 				m_entryInfos.set_Item(cTriditionalStyleEntryInfo.Id, cTriditionalStyleEntryInfo);

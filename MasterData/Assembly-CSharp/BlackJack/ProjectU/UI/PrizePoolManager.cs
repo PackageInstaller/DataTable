@@ -39,7 +39,7 @@ public class PrizePoolManager
 	{
 		get
 		{
-			BagItem bagItem = GameStaticVar.gamePlayer._0024KcD<BagItem>(m_costItemInfo.ItemType, m_costItemInfo.ItemId);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(m_costItemInfo.ItemType, m_costItemInfo.ItemId);
 			if (bagItem == null)
 			{
 				return m_emptyCostItem;

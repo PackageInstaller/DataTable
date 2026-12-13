@@ -12,7 +12,7 @@ public static class ConfigDataTaiWuUnrealSeaClientInfoReflection
 
 	static ConfigDataTaiWuUnrealSeaClientInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CihDb25maWdEYXRhVGFpV3VVbnJlYWxTZWFDbGllbnRJbmZvLnByb3RvEhRC\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\n            U3ViRGF0YURlZmluZS5wcm90byJnCiJDb25maWdEYXRhVGFpV3VVbnJlYWxT\n            ZWFDbGllbnRJbmZvEgoKAklEGAIgASgFEg4KBk1hcElkcxgDIAMoBRIUCgxN\n            YXBOb2RlUGF0aHMYBCADKAkSDwoHTm9kZUlkcxgFIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CihDb25maWdEYXRhVGFpV3VVbnJlYWxTZWFDbGllbnRJbmZvLnByb3RvEhRC\r\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\r\n            U3ViRGF0YURlZmluZS5wcm90byJnCiJDb25maWdEYXRhVGFpV3VVbnJlYWxT\r\n            ZWFDbGllbnRJbmZvEgoKAklEGAIgASgFEg4KBk1hcElkcxgDIAMoBRIUCgxN\r\n            YXBOb2RlUGF0aHMYBCADKAkSDwoHTm9kZUlkcxgFIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

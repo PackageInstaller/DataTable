@@ -47,12 +47,12 @@ public class MLMovePathNode : MonoBehaviour
 
 	public bool IsUnlock(ref int _1)
 	{
-		return PlayerContext.GamePlayer._0024yTD(MLCharSlotSetting.mTask.mSetting.ActivityID, Cfg.ID, out _1);
+		return PlayerContext.GamePlayer._0024PzD(MLCharSlotSetting.mTask.mSetting.ActivityID, Cfg.ID, out _1);
 	}
 
 	public bool IsComplete()
 	{
-		return PlayerContext.GamePlayer._0024xTD(Cfg.ID);
+		return PlayerContext.GamePlayer._0024OzD(Cfg.ID);
 	}
 
 	public bool IsPerfectComplete()
@@ -64,18 +64,18 @@ public class MLMovePathNode : MonoBehaviour
 		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(Cfg.BattleSectionId);
 		if (configDataUnrealSeaBattleSectionInfo != null)
 		{
-			if (!PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaBattleSectionInfo.StartLevel))
+			if (!PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaBattleSectionInfo.StartLevel))
 			{
 				return false;
 			}
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
 			if (configDataUnrealSeaLevelInfo != null)
 			{
-				if (!PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.Next))
+				if (!PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.Next))
 				{
 					return false;
 				}
-				IEnumerable<int> source = PlayerContext.GamePlayer._0024ZTD(configDataUnrealSeaLevelInfo.Next);
+				IEnumerable<int> source = PlayerContext.GamePlayer._0024rzD(configDataUnrealSeaLevelInfo.Next);
 				int num = 0;
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next);
 				if (configDataUnrealSeaLevelInfo2 != null)

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandSetPlayerActorInFormation : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private CharInstanceInfo _0024wgA;
+	private CharInstanceInfo _0024zgA;
 
 	[CompilerGenerated]
-	private Grid2D _0024WgA;
+	private Grid2D _0024ZgA;
 
 	public CharInstanceInfo CharInstanceInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024wgA;
+			return _0024zgA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024wgA = value;
+			_0024zgA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class RawBattleCommandSetPlayerActorInFormation : AbstractRawBattleComman
 		[CompilerGenerated]
 		get
 		{
-			return _0024WgA;
+			return _0024ZgA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WgA = value;
+			_0024ZgA = value;
 		}
 	}
 
@@ -47,6 +47,6 @@ public class RawBattleCommandSetPlayerActorInFormation : AbstractRawBattleComman
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} CharId:{CharInstanceInfo.m_charId} Location:{Location}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} CharId:{CharInstanceInfo.m_charId} Location:{Location}";
 	}
 }

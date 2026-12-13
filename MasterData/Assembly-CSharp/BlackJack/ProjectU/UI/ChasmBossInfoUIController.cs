@@ -40,7 +40,7 @@ public class ChasmBossInfoUIController : ChasmNodeBaseUIController
 			return;
 		}
 		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo((m_nodeConfig != null) ? m_nodeConfig.ID : 0);
-		if (nodeInfo == null || !nodeInfo._0024QCd())
+		if (nodeInfo == null || !nodeInfo._0024Shd())
 		{
 			m_tickTime = -3600f;
 			return;
@@ -71,7 +71,7 @@ public class ChasmBossInfoUIController : ChasmNodeBaseUIController
 	{
 		m_tickTime = 0f;
 		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo((m_nodeConfig != null) ? m_nodeConfig.ID : 0);
-		bool flag = nodeInfo?._0024QCd() ?? false;
+		bool flag = nodeInfo?._0024Shd() ?? false;
 		bool flag2 = ChasmUIUtil.IsOldRegionOpen();
 		string text;
 		if (flag2)
@@ -97,11 +97,11 @@ public class ChasmBossInfoUIController : ChasmNodeBaseUIController
 			IChasmNodeBase nodeInfo2 = ChasmUIUtil.GetNodeInfo(nodeParam.get_Item(i));
 			if (nodeInfo2 != null)
 			{
-				num = ((num <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024qCd(), out )) ? nodeInfo2._0024qCd() : num);
+				num = ((num <= 0 && ChasmUIUtil.CanNodeGetReward(nodeInfo2._0024shd(), out )) ? nodeInfo2._0024shd() : num);
 			}
 		}
 		m_ctrlState.SetToUIStateExtra((flag2 && num > 0) ? "CanGet" : text);
-		m_timeText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), UIUtility.TimeSpanToString3(dateTime - dateTime2, "00:00:00"));
+		m_timeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), UIUtility.TimeSpanToString3(dateTime - dateTime2, "00:00:00"));
 		ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(num);
 		if (configDataChasmNodeInfo != null)
 		{

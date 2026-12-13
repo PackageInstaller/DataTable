@@ -26,7 +26,7 @@ public static class CampMusicHelper
 				{
 					for (int num = configDataCampInfo.WPBGMSetting.Count - 1; num >= 0; num--)
 					{
-						if (GameStaticVar.gamePlayer._0024LrD(configDataCampInfo.WPBGMSetting.get_Item(num).WPID) && !string.IsNullOrEmpty(configDataCampInfo.WPBGMSetting.get_Item(num).BGM))
+						if (GameStaticVar.gamePlayer._0024dWD(configDataCampInfo.WPBGMSetting.get_Item(num).WPID) && !string.IsNullOrEmpty(configDataCampInfo.WPBGMSetting.get_Item(num).BGM))
 						{
 							AudioPlayUtility.PlayBackGroundMusic(configDataCampInfo.WPBGMSetting.get_Item(num).BGM);
 							return true;
@@ -50,14 +50,14 @@ public static class CampMusicHelper
 
 	public static bool IsCampMusicUnlock(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024bGD(_1);
+		return GameStaticVar.gamePlayer._0024ZlD(_1);
 	}
 
 	public static string GetLocName(this ConfigDataCampMusicInfo _1)
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameStrKey);
+			return ConfigDataUtils._0024MGb(_1.NameStrKey);
 		}
 		return string.Empty;
 	}
@@ -67,13 +67,13 @@ public static class CampMusicHelper
 		ConfigDataCampMusicCategoryInfo configDataCampMusicCategoryInfo = ConfigDataLoader.Instance.GetConfigDataCampMusicCategoryInfo((int)_1);
 		if (configDataCampMusicCategoryInfo != null)
 		{
-			return ConfigDataUtils._0024kGb(configDataCampMusicCategoryInfo.NameStrKey);
+			return ConfigDataUtils._0024MGb(configDataCampMusicCategoryInfo.NameStrKey);
 		}
 		return string.Empty;
 	}
 
 	public static int GetCurrentCampMusicId()
 	{
-		return GameStaticVar.gamePlayer._0024BGD();
+		return GameStaticVar.gamePlayer._0024aLD();
 	}
 }

@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerDiceInfo
 {
 	[CompilerGenerated]
-	private int _0024peA;
+	private int _0024seA;
 
 	[CompilerGenerated]
-	private int _0024PeA;
+	private int _0024SeA;
 
 	[CompilerGenerated]
-	private int _0024qeA;
+	private int _0024teA;
 
 	[CompilerGenerated]
-	private int _0024QeA;
+	private int _0024TeA;
 
 	[CompilerGenerated]
-	private int _0024reA;
+	private int _0024ueA;
 
 	[CompilerGenerated]
-	private int _0024ReA;
+	private int _0024UeA;
 
 	public List<int> ClaimedRoundList = new List<int>();
 
@@ -32,12 +32,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024peA;
+			return _0024seA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024peA = value;
+			_0024seA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PeA;
+			return _0024SeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PeA = value;
+			_0024SeA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qeA;
+			return _0024teA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qeA = value;
+			_0024teA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QeA;
+			return _0024TeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QeA = value;
+			_0024TeA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024reA;
+			return _0024ueA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024reA = value;
+			_0024ueA = value;
 		}
 	}
 
@@ -102,16 +102,16 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ReA;
+			return _0024UeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ReA = value;
+			_0024UeA = value;
 		}
 	}
 
-	public void _0024sGb(int _1)
+	public void _0024UGb(int _1)
 	{
 		ActivityId = _1;
 		FreeCount = 0;

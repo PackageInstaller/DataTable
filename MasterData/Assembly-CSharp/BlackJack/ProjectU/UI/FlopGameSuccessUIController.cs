@@ -118,7 +118,7 @@ public class FlopGameSuccessUIController : UIControllerBase
 		}
 		Dictionary<int, ConfigDataTearlessGateWeeklyRewardRuleInfo> allConfigDataTearlessGateWeeklyRewardRuleInfo = ConfigDataLoader.Instance.GetAllConfigDataTearlessGateWeeklyRewardRuleInfo();
 		int num = 0;
-		m_numText.text = GameStaticVar.gamePlayer._0024nWD().ToString();
+		m_numText.text = GameStaticVar.gamePlayer._0024Ece().ToString();
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateWeeklyRewardRuleInfo> item in allConfigDataTearlessGateWeeklyRewardRuleInfo)
 		{
@@ -128,7 +128,7 @@ public class FlopGameSuccessUIController : UIControllerBase
 			num = item.Value.MinScore;
 			num2++;
 		}
-		float num3 = (float)GameStaticVar.gamePlayer._0024nWD() / (float)num;
+		float num3 = (float)GameStaticVar.gamePlayer._0024Ece() / (float)num;
 		num3 = ((num3 > 1f) ? 1f : num3);
 		m_progessBar.fillAmount = num3;
 	}

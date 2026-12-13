@@ -103,10 +103,10 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 		m_charId = _1;
 		m_mapTaskBase = _1;
 		m_normalSceneActor = gameObject.GetOrAddComponent<NormalSceneActor>();
-		StaticActor staticActor = m_playerContext.GamePlayer._0024ahD(m_charId) as StaticActor;
+		StaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_charId) as StaticActor;
 		if ((staticActor != null) & _1)
 		{
-			m_normalSceneActor.Initialize(m_charId, staticActor._0024wDC(), staticActor._0024ReC());
+			m_normalSceneActor.Initialize(m_charId, staticActor._0024RiC(), staticActor._0024NIC());
 		}
 		else
 		{
@@ -124,7 +124,7 @@ public class WorldMapStageActorCharacterController : WorldMapStageActorBaseContr
 		int num = 0;
 		if ((_1 != null) & _1)
 		{
-			num = _1._0024ReC();
+			num = _1._0024NIC();
 		}
 		else
 		{

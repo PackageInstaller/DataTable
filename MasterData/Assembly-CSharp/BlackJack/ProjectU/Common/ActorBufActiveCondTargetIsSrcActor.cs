@@ -13,9 +13,9 @@ public class ActorBufActiveCondTargetIsSrcActor : ActorBufActiveCondWithActionCt
 		_0024xh = _1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -24,12 +24,12 @@ public class ActorBufActiveCondTargetIsSrcActor : ActorBufActiveCondWithActionCt
 		{
 			return false;
 		}
-		bool flag = _1._0024al() == actorSkillBase._0024boC();
-		if (actorSkillBase._0024ZeA().Count == 0)
+		bool flag = _1._0024al() == actorSkillBase._0024ysC();
+		if (actorSkillBase._0024XeA().Count == 0)
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = (flag ? actorSkillBase._0024ZeA().First() : actorSkillBase._0024boC());
+		BattleActorBase battleActorBase = (flag ? actorSkillBase._0024XeA().First() : actorSkillBase._0024ysC());
 		if (battleActorBase != null)
 		{
 			if (_0024xh == 1)

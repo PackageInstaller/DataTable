@@ -8,22 +8,22 @@ public class GiftStoreCollectionItemCustomParams
 	public List<int> SelectIndexes = new List<int>();
 
 	[CompilerGenerated]
-	private long _0024RhA;
+	private long _0024UhA;
 
 	[CompilerGenerated]
-	private string _0024shA;
+	private string _0024vhA;
 
 	public long InstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RhA;
+			return _0024UhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RhA = value;
+			_0024UhA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class GiftStoreCollectionItemCustomParams
 		[CompilerGenerated]
 		get
 		{
-			return _0024shA;
+			return _0024vhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024shA = value;
+			_0024vhA = value;
 		}
 	}
 }

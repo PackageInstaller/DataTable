@@ -41,7 +41,7 @@ public class PlayCardPeakAreaUIController : UIControllerBase
 	public void UpdateView(BusinessCard _1)
 	{
 		m_businessCard = _1;
-		m_isMyself = m_businessCard.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024PeD());
+		m_isMyself = m_businessCard.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD());
 		ShowInternal();
 	}
 
@@ -78,7 +78,7 @@ public class PlayCardPeakAreaUIController : UIControllerBase
 		else
 		{
 			m_topGroup.SetToUIStateExtra("Rank");
-			m_rankText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade), playOffRank);
+			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), playOffRank);
 		}
 	}
 }

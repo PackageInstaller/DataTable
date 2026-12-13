@@ -284,7 +284,7 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 
 	private void OnClaimRewardBtnClick(int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024zJD(_1, out var _))
+		if (!GameStaticVar.gamePlayer._0024ppD(_1, out var _))
 		{
 			return;
 		}
@@ -349,11 +349,11 @@ public class CloudGalleryLevelListUITask(string _1) : UITask(typeof(CloudGallery
 	private void ScoreRewardPanelRefresh()
 	{
 		int valueOrDefault = CloudGalleryHelper.CurrentEntryId().GetValueOrDefault();
-		int num = GameStaticVar.gamePlayer._0024cQd(valueOrDefault);
-		GameStaticVar.gamePlayer._0024BQd(valueOrDefault, out var );
+		int num = GameStaticVar.gamePlayer._0024gvd(valueOrDefault);
+		GameStaticVar.gamePlayer._0024Fvd(valueOrDefault, out var );
 		ConfigDataCloudGalleryEntryInfo configDataCloudGalleryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(valueOrDefault);
 		ConfigDataCloudGalleryDifficultyInfo currentActivityDifficultyInfo = CloudGalleryHelper.GetCurrentActivityDifficultyInfo(CloudGalleryDifficultyType.CloudGalleryDifficultyType_Hard);
-		bool flag = GameStaticVar.gamePlayer._0024CQd(valueOrDefault, currentActivityDifficultyInfo.ID);
+		bool flag = GameStaticVar.gamePlayer._0024Gvd(valueOrDefault, currentActivityDifficultyInfo.ID);
 		m_scoreRewardCtrl.UpdatePanel(num, flag, , configDataCloudGalleryEntryInfo.ScoreRewardIdList);
 		m_mainCtrl.RefreshRewardBtnRedPoint();
 	}

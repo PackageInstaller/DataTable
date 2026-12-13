@@ -8,19 +8,19 @@ public class GuildActivityDSInfo
 	public List<GuildActivityInfo> ActivityInfos = new List<GuildActivityInfo>();
 
 	[CompilerGenerated]
-	private int _0024EiA;
+	private int _0024HiA;
 
 	public int LastExpeditionActivityId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024EiA;
+			return _0024HiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EiA = value;
+			_0024HiA = value;
 		}
 	}
 }

@@ -5,44 +5,44 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompTalent : BattleActorCompBase, IBattleActorCompTalent, IBattleActorComp, ICommonActorComp, IBattleActorTalent, IBufProvider
 {
-	private ICommonActorCompBufContainer _0024Nn;
+	private ICommonActorCompBufContainer _0024jn;
 
-	private ActorPassiveSkill _0024on;
+	private ActorPassiveSkill _0024Jn;
 
 	public BattleActorCompTalent(IBattleActorCompOwner _1)
 		: base(_1)
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024Nn = m_owner._0024pcd();
+		_0024jn = m_owner._0024rGd();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		_0024Nn._0024gjC(this);
-		_0024umC();
+		_0024jn._0024CNC(this);
+		_0024QQC();
 		return true;
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.TalentPassiveSkill;
 	}
 
-	public virtual IEnumerable<int> _0024OIC()
+	public virtual IEnumerable<int> _0024lnC()
 	{
-		int num = _0024UmC();
+		int num = _0024rQC();
 		if (num == 0)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
@@ -55,23 +55,23 @@ public class BattleActorCompTalent : BattleActorCompBase, IBattleActorCompTalent
 		return configDataPassiveSkillInfo.BufIds;
 	}
 
-	public ActorPassiveSkill _0024JeC()
+	public ActorPassiveSkill _0024fIC()
 	{
-		return _0024on;
+		return _0024Jn;
 	}
 
-	public virtual void _0024TmC(IEnumerable<int> _1)
+	public virtual void _0024qQC(IEnumerable<int> _1)
 	{
 	}
 
-	public void _0024umC()
+	public void _0024QQC()
 	{
-		int num = _0024UmC();
-		_0024on = ((num == 0) ? null : ActorSkillFactory._0024ZfA(num, m_owner._0024xNC()));
+		int num = _0024rQC();
+		_0024Jn = ((num == 0) ? null : ActorSkillFactory._0024XfA(num, m_owner._0024usC()));
 	}
 
-	protected virtual int _0024UmC()
+	protected virtual int _0024rQC()
 	{
-		return m_owner._0024gAC()._0024nkC();
+		return m_owner._0024cfC()._0024JOC();
 	}
 }

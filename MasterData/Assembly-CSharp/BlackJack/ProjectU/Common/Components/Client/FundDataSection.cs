@@ -10,7 +10,7 @@ public sealed class FundDataSection : FundDataSectionBase, IClientDataSection, I
 	{
 		ClearInitedData();
 		FundDataSectionNtf fundDataSectionNtf = _1 as FundDataSectionNtf;
-		_0024jcb((ushort)fundDataSectionNtf.Version, (ushort)fundDataSectionNtf.Version);
-		FundInfo = PBTransformer._0024uZb(fundDataSectionNtf.FundInfo);
+		_0024Kcb((ushort)fundDataSectionNtf.Version, (ushort)fundDataSectionNtf.Version);
+		FundInfo = PBTransformer._0024ZZb(fundDataSectionNtf.FundInfo);
 	}
 }

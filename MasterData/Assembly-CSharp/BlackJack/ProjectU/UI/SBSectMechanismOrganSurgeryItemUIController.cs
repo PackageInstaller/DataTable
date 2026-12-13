@@ -44,7 +44,7 @@ public class SBSectMechanismOrganSurgeryItemUIController : UIControllerBase
 	public void UpdateItem(int _1)
 	{
 		m_id = _1;
-		SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024KXD(m_id);
+		SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024Ide(m_id);
 		bool flag = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Confidential;
 		bool flag2 = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Lock;
 		bool flag3 = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Grasp;
@@ -65,7 +65,7 @@ public class SBSectMechanismOrganSurgeryItemUIController : UIControllerBase
 		mainStateCtrl.SetToUIStateExtra(text);
 		ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(m_id);
 		m_image.sprite = AssetUtility.GetSprite(flag ? SBSectMechanismUIUtil.GetSecretOrganSurgeryIconPath : configDataSelfBuildSectOrganSurgeryInfo.IconPath);
-		m_nameText.text = ConfigDataUtils._0024kGb(flag ? configDataSelfBuildSectOrganSurgeryInfo.SecretNameStrKey : configDataSelfBuildSectOrganSurgeryInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(flag ? configDataSelfBuildSectOrganSurgeryInfo.SecretNameStrKey : configDataSelfBuildSectOrganSurgeryInfo.NameStrKey);
 		m_rarityImage.sprite = AssetUtility.GetSprite(ConstDefine.StoreItemRarityBg[(int)(configDataSelfBuildSectOrganSurgeryInfo.Rarity - 1)]);
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
@@ -79,7 +79,7 @@ public class SBSectMechanismOrganSurgeryItemUIController : UIControllerBase
 				component.mDynamicParams.Clear();
 			}
 			component.mDynamicParams.Add(m_id.ToString());
-			component._0024cpb();
+			component._0024Fpb();
 		}
 	}
 

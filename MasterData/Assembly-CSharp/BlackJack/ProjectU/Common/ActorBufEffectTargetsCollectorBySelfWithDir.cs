@@ -11,23 +11,23 @@ public class ActorBufEffectTargetsCollectorBySelfWithDir : ActorBufEffectTargets
 	{
 	}
 
-	public override void _0024vFC()
+	public override void _0024RkC()
 	{
 		m_battleDir = null;
 		BattleActorChar battleActorChar = m_buf._0024al();
-		ActorSkillBase currentContextSkill = battleActorChar._0024OBC().CurrentContextSkill;
+		ActorSkillBase currentContextSkill = battleActorChar._0024kgC().CurrentContextSkill;
 		if (currentContextSkill != null)
 		{
-			BattleGrid battleGrid = currentContextSkill._0024aEA();
-			if (battleGrid != null && Grid2D._0024Afb(battleGrid._0024dH(), battleActorChar._0024pbC()))
+			BattleGrid battleGrid = currentContextSkill._0024yeA();
+			if (battleGrid != null && Grid2D._0024cfb(battleGrid._0024DH(), battleActorChar._0024lFC()))
 			{
-				m_battleDir = battleActorChar._0024pbC()._0024Gfb(battleGrid._0024dH());
-				base._0024vFC();
+				m_battleDir = battleActorChar._0024lFC()._0024ifb(battleGrid._0024DH());
+				base._0024RkC();
 			}
 		}
 	}
 
-	public override void _0024yGC()
+	public override void _0024UlC()
 	{
 		if (!m_battleDir.HasValue)
 		{
@@ -35,11 +35,11 @@ public class ActorBufEffectTargetsCollectorBySelfWithDir : ActorBufEffectTargets
 		}
 		else
 		{
-			base._0024yGC();
+			base._0024UlC();
 		}
 	}
 
-	protected override BattleDir _0024ahC()
+	protected override BattleDir _0024WlC()
 	{
 		if (m_battleDir.HasValue)
 		{

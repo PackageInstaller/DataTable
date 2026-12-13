@@ -22,7 +22,7 @@ public class BattleEventListener : IBattleEventListener
 	{
 		m_battle = _1;
 		m_logTitle = _1;
-		m_battle._0024uWA(this);
+		m_battle._0024VWA(this);
 	}
 
 	public void Uninit()
@@ -30,7 +30,7 @@ public class BattleEventListener : IBattleEventListener
 		m_actionListMap.Clear();
 		if (m_battle != null)
 		{
-			m_battle._0024UWA(this);
+			m_battle._0024wWA(this);
 		}
 		m_playerContext = null;
 		m_battle = null;
@@ -314,7 +314,7 @@ public class BattleEventListener : IBattleEventListener
 		if (BattleActorInfoManager.Instance != null)
 		{
 			BattleActorInfoManager.Instance.UpdateActorHp(_1);
-			Singleton<EventManager>.Instance._0024sNb(EventID.UpdateSceneActorBloodValue, _1._0024EbC());
+			Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, _1._0024AFC());
 		}
 	}
 
@@ -393,80 +393,80 @@ public class BattleEventListener : IBattleEventListener
 
 	public void OnWaitInput(BattleTeamBase _1)
 	{
-		if (!m_battle._0024JzC() || m_battle._0024cWA() || m_battle._0024szC())
+		if (!m_battle._0024LDd() || m_battle._0024DWA() || m_battle._0024uDd())
 		{
 			return;
 		}
 		if (_1 is BattleTeamPlayer battleTeamPlayer)
 		{
-			if (GetPlayerContext().m_replay != null && GetPlayerContext().m_replay._0024wnb())
+			if (GetPlayerContext().m_replay != null && GetPlayerContext().m_replay._0024Znb())
 			{
-				IEnumerable<IBattleCommand> source = GetPlayerContext().m_replay._0024bNb();
-				Debug.Log($"[OnWaitInput] HasPendingCommands {_1._0024rHA()} {source.First()}");
+				IEnumerable<IBattleCommand> source = GetPlayerContext().m_replay._0024ENb();
+				Debug.Log($"[OnWaitInput] HasPendingCommands {_1._0024oHA()} {source.First()}");
 			}
 			else
 			{
-				if (_1._0024rHA() != BattleStaticVar.hostTeamControllerId && !m_battle._0024XXC())
+				if (_1._0024oHA() != BattleStaticVar.hostTeamControllerId && !m_battle._0024Zcd())
 				{
 					return;
 				}
-				if (battleTeamPlayer._0024SPC())
+				if (battleTeamPlayer._0024quC())
 				{
 					ExecAIAction(battleTeamPlayer);
 					return;
 				}
-				BattleActorChar battleActorChar = _1._0024nHA() as BattleActorChar;
+				BattleActorChar battleActorChar = _1._0024kHA() as BattleActorChar;
 				if (battleActorChar != null)
 				{
-					Debug.Log($"[OnWaitInput] ManualActionCtxOpen, ActorId: {battleActorChar._0024EbC()}, IsCanAction: {battleActorChar._0024DCC()}");
+					Debug.Log($"[OnWaitInput] ManualActionCtxOpen, ActorId: {battleActorChar._0024AFC()}, IsCanAction: {battleActorChar._0024zGC()}");
 				}
-				if (battleActorChar != null && !battleActorChar._0024qeC())
+				if (battleActorChar != null && !battleActorChar._0024LIC())
 				{
 					TryHandleCannotActionActor(battleActorChar);
 				}
 			}
 			return;
 		}
-		if (m_battle._0024szC())
+		if (m_battle._0024uDd())
 		{
-			DebugUtility._0024Pdb("m_battle.IsAnyCommandPending");
+			DebugUtility._0024rdb("m_battle.IsAnyCommandPending");
 		}
-		if (_1._0024PHA())
+		if (_1._0024MHA())
 		{
-			if (_1._0024nHA() is BattleActorChar battleActorChar2)
+			if (_1._0024kHA() is BattleActorChar battleActorChar2)
 			{
 				TryHandleCannotActionActor(battleActorChar2);
 			}
 			return;
 		}
-		BattleActorChar battleActorChar3 = _1._0024nHA() as BattleActorChar;
-		FightCmd fightCmd = m_battle._0024wuC(_1._0024rHA(), battleActorChar3);
+		BattleActorChar battleActorChar3 = _1._0024kHA() as BattleActorChar;
+		FightCmd fightCmd = m_battle._0024yYC(_1._0024oHA(), battleActorChar3);
 		if (fightCmd != null)
 		{
-			fightCmd.m_extraInfo.m_battleTeamType = _1._0024kHA();
-			fightCmd.m_extraInfo.m_curTurn = m_battle._0024gUC();
-			m_battle._0024SzC(_1._0024JHA(), fightCmd);
+			fightCmd.m_extraInfo.m_battleTeamType = _1._0024hHA();
+			fightCmd.m_extraInfo.m_curTurn = m_battle._0024izC();
+			m_battle._0024UDd(_1._0024GHA(), fightCmd);
 		}
 	}
 
 	private void TryHandleCannotActionActor(BattleActorChar _1)
 	{
 		ProjectUPlayerContext playerContext = GetPlayerContext();
-		if (!_1._0024DCC(_1: false))
+		if (!_1._0024zGC(_1: false))
 		{
-			if (m_battle._0024fWA(_1._0024yfC(), _1._0024EbC()))
+			if (m_battle._0024GWA(_1._0024UJC(), _1._0024AFC()))
 			{
-				playerContext.ManualActionCtxMakeWait(_1._0024yfC(), _1._0024EbC(), _1._0024pbC(), _1: true, out var _);
+				playerContext.ManualActionCtxMakeWait(_1._0024UJC(), _1._0024AFC(), _1._0024lFC(), _1: true, out var _);
 			}
 		}
 		else
 		{
-			if (_1._0024DCC())
+			if (_1._0024zGC())
 			{
 				return;
 			}
-			BattleTeamBase battleTeamBase = _1._0024KbC();
-			FightCmd fightCmd = _1._0024DDC();
+			BattleTeamBase battleTeamBase = _1._0024GFC();
+			FightCmd fightCmd = _1._0024zHC();
 			if (fightCmd == null)
 			{
 				return;
@@ -474,30 +474,30 @@ public class BattleEventListener : IBattleEventListener
 			int _3;
 			if (fightCmd.m_cmdType == FightCmdType.Wait)
 			{
-				if (m_battle._0024fWA(_1._0024yfC(), _1._0024EbC()))
+				if (m_battle._0024GWA(_1._0024UJC(), _1._0024AFC()))
 				{
-					playerContext.ManualActionCtxMakeWait(_1._0024yfC(), fightCmd.m_actorId, fightCmd.m_moveTo, _1: true, out _3);
+					playerContext.ManualActionCtxMakeWait(_1._0024UJC(), fightCmd.m_actorId, fightCmd.m_moveTo, _1: true, out _3);
 				}
 			}
 			else if (fightCmd.m_cmdType == FightCmdType.CastSkill)
 			{
-				if (m_battle._0024fWA(_1._0024yfC(), _1._0024EbC()))
+				if (m_battle._0024GWA(_1._0024UJC(), _1._0024AFC()))
 				{
-					playerContext.ManualActionCtxMakeCastSkill(_1._0024yfC(), fightCmd.m_actorId, fightCmd.m_param3, fightCmd.m_moveTo, new Grid2D(fightCmd.m_param1), new Grid2D(fightCmd.m_param2), out _3, null, _1: true);
+					playerContext.ManualActionCtxMakeCastSkill(_1._0024UJC(), fightCmd.m_actorId, fightCmd.m_param3, fightCmd.m_moveTo, new Grid2D(fightCmd.m_param1), new Grid2D(fightCmd.m_param2), out _3, null, _1: true);
 				}
 			}
 			else
 			{
-				fightCmd.m_extraInfo.m_battleTeamType = battleTeamBase._0024kHA();
-				fightCmd.m_extraInfo.m_curTurn = m_battle._0024gUC();
-				m_battle._0024SzC(battleTeamBase._0024JHA(), fightCmd);
+				fightCmd.m_extraInfo.m_battleTeamType = battleTeamBase._0024hHA();
+				fightCmd.m_extraInfo.m_curTurn = m_battle._0024izC();
+				m_battle._0024UDd(battleTeamBase._0024GHA(), fightCmd);
 			}
 		}
 	}
 
 	private bool IsCardGame(BattleBase _1)
 	{
-		BattleType battleType = _1._0024Qzc();
+		BattleType battleType = _1._0024MDC();
 		if (battleType != BattleType.BattleType_SouShenMonsterRefiner && battleType != BattleType.BattleType_SouShenBoss && battleType != BattleType.BattleType_XiyouBoss && battleType != BattleType.BattleType_XiyouStory)
 		{
 			return battleType == BattleType.BattleType_XiyouStoryBoss;
@@ -511,10 +511,10 @@ public class BattleEventListener : IBattleEventListener
 
 	public void OnTeamTrusteeshipStatusChange(BattleTeamPlayer _1)
 	{
-		Broadcast(EBattleEventID.BattleTeamTrusteeshipStatusChange, _1._0024rHA(), _1._0024NIA());
-		if (_1._0024NIA() && (GetPlayerContext().m_replay == null || !GetPlayerContext().m_replay._0024wnb()) && m_battle._0024FzC() == _1 && m_battle._0024BWA() && (_1._0024rHA() == BattleStaticVar.hostTeamControllerId || m_battle._0024XXC()))
+		Broadcast(EBattleEventID.BattleTeamTrusteeshipStatusChange, _1._0024oHA(), _1._0024JIA());
+		if (_1._0024JIA() && (GetPlayerContext().m_replay == null || !GetPlayerContext().m_replay._0024Znb()) && m_battle._0024HDd() == _1 && m_battle._0024dWA() && (_1._0024oHA() == BattleStaticVar.hostTeamControllerId || m_battle._0024Zcd()))
 		{
-			_1._0024BiA();
+			_1._0024YHA();
 			ExecAIAction(_1);
 		}
 	}
@@ -669,51 +669,51 @@ public class BattleEventListener : IBattleEventListener
 
 	private void ExecAIAction(BattleTeamPlayer _1)
 	{
-		bool flag = _1._0024oHA();
+		bool flag = _1._0024lHA();
 		if (!flag && ExecFaBaoAIAction(_1))
 		{
 			return;
 		}
 		ProjectUPlayerContext playerContext = GetPlayerContext();
-		BattleActorChar battleActorChar = _1._0024nHA() as BattleActorChar;
-		FightCmd fightCmd = m_battle._0024wuC(_1._0024rHA(), battleActorChar);
+		BattleActorChar battleActorChar = _1._0024kHA() as BattleActorChar;
+		FightCmd fightCmd = m_battle._0024yYC(_1._0024oHA(), battleActorChar);
 		if (fightCmd == null || (fightCmd.m_cmdType == FightCmdType.SummonHuanShou && !flag && ExecSummonHuanShouAIAction(battleActorChar, fightCmd)))
 		{
 			return;
 		}
-		fightCmd.m_extraInfo.m_battleTeamType = _1._0024kHA();
-		fightCmd.m_extraInfo.m_curTurn = m_battle._0024gUC();
+		fightCmd.m_extraInfo.m_battleTeamType = _1._0024hHA();
+		fightCmd.m_extraInfo.m_curTurn = m_battle._0024izC();
 		int _2 = int.MinValue;
 		if (fightCmd.m_cmdType == FightCmdType.CastSkill)
 		{
-			if (battleActorChar != null && m_battle._0024fWA(battleActorChar._0024yfC(), battleActorChar._0024EbC()))
+			if (battleActorChar != null && m_battle._0024GWA(battleActorChar._0024UJC(), battleActorChar._0024AFC()))
 			{
-				playerContext.ManualActionCtxMakeCastSkill(battleActorChar._0024yfC(), battleActorChar._0024EbC(), fightCmd.m_param3, fightCmd.m_moveTo, new Grid2D(fightCmd.m_param1), new Grid2D(fightCmd.m_param2), out _2, null, fightCmd.m_extraInfo.m_isForce);
+				playerContext.ManualActionCtxMakeCastSkill(battleActorChar._0024UJC(), battleActorChar._0024AFC(), fightCmd.m_param3, fightCmd.m_moveTo, new Grid2D(fightCmd.m_param1), new Grid2D(fightCmd.m_param2), out _2, null, fightCmd.m_extraInfo.m_isForce);
 			}
 		}
 		else if (fightCmd.m_cmdType == FightCmdType.Wait)
 		{
-			if (battleActorChar != null && m_battle._0024fWA(battleActorChar._0024yfC(), battleActorChar._0024EbC()))
+			if (battleActorChar != null && m_battle._0024GWA(battleActorChar._0024UJC(), battleActorChar._0024AFC()))
 			{
-				playerContext.ManualActionCtxMakeWait(battleActorChar._0024yfC(), battleActorChar._0024EbC(), fightCmd.m_moveTo, !battleActorChar._0024DCC(), out _2);
+				playerContext.ManualActionCtxMakeWait(battleActorChar._0024UJC(), battleActorChar._0024AFC(), fightCmd.m_moveTo, !battleActorChar._0024zGC(), out _2);
 			}
 		}
 		else
 		{
-			m_battle._0024SzC(_1._0024JHA(), fightCmd);
+			m_battle._0024UDd(_1._0024GHA(), fightCmd);
 		}
 	}
 
 	private bool ExecFaBaoAIAction(BattleTeamPlayer _1)
 	{
 		ProjectUPlayerContext playerContext = GetPlayerContext();
-		foreach (BattleActorFaBao item in _1._0024lIA())
+		foreach (BattleActorFaBao item in _1._0024hIA())
 		{
-			FightCmd fightCmd = item._0024DDC();
+			FightCmd fightCmd = item._0024zHC();
 			int _2;
-			if (fightCmd.m_cmdType == FightCmdType.CastFaBaoSkill && m_battle._0024fWA(item._0024yfC(), item._0024EbC()))
+			if (fightCmd.m_cmdType == FightCmdType.CastFaBaoSkill && m_battle._0024GWA(item._0024UJC(), item._0024AFC()))
 			{
-				return playerContext.ManualActionCtxMakeCastFaBaoSkill(item._0024yfC(), item._0024EbC(), fightCmd.m_param3, new Grid2D(fightCmd.m_param1), new Grid2D(fightCmd.m_param2), out _2);
+				return playerContext.ManualActionCtxMakeCastFaBaoSkill(item._0024UJC(), item._0024AFC(), fightCmd.m_param3, new Grid2D(fightCmd.m_param1), new Grid2D(fightCmd.m_param2), out _2);
 			}
 		}
 		return false;
@@ -727,14 +727,14 @@ public class BattleEventListener : IBattleEventListener
 			int param = _1.m_param2;
 			Grid2D grid2D = new Grid2D(_1.m_param3);
 			int _2;
-			return playerContext.ManualActionCtxMakeSummonHuanShou(_1._0024yfC(), param, grid2D, out _2);
+			return playerContext.ManualActionCtxMakeSummonHuanShou(_1._0024UJC(), param, grid2D, out _2);
 		}
 		return false;
 	}
 
 	private bool PreExecCardAction(BattleActorChar _1)
 	{
-		if (!_1._0024qeC())
+		if (!_1._0024LIC())
 		{
 			return false;
 		}
@@ -742,32 +742,32 @@ public class BattleEventListener : IBattleEventListener
 		{
 			return false;
 		}
-		ControllerId controllerId = _1._0024yfC();
+		ControllerId controllerId = _1._0024UJC();
 		Grid2D grid2D = Grid2D.Null;
 		Grid2D grid2D2 = Grid2D.Null;
-		if (battleActorSouShenMonsterRefiner._0024zhA(out var _2))
+		if (battleActorSouShenMonsterRefiner._0024whA(out var _2))
 		{
-			if (m_battle._0024tuC(controllerId, out _2, out var _3) && _3 != null && _3.Any())
+			if (m_battle._0024vYC(controllerId, out _2, out var _3) && _3 != null && _3.Any())
 			{
 				grid2D = _3.First();
 			}
-			if (m_battle._0024SWA(controllerId, grid2D, grid2D2, 0, out _2))
+			if (m_battle._0024uWA(controllerId, grid2D, grid2D2, 0, out _2))
 			{
 				return true;
 			}
 		}
-		foreach (BattleSouShenCard item in m_battle._0024XQC(controllerId))
+		foreach (BattleSouShenCard item in m_battle._0024aVC(controllerId))
 		{
-			int num = item._0024NLA();
-			if (m_battle._0024rWA(controllerId, num, out _2))
+			int num = item._0024sLA();
+			if (m_battle._0024SWA(controllerId, num, out _2))
 			{
 				grid2D = Grid2D.Null;
 				grid2D2 = Grid2D.Null;
-				if (m_battle._0024RuC(controllerId, num, out _2, out var _4) && _4 != null && _4.Any())
+				if (m_battle._0024TYC(controllerId, num, out _2, out var _4) && _4 != null && _4.Any())
 				{
 					grid2D = _4.First();
 				}
-				if (m_battle._0024QWA(controllerId, num, 0, grid2D, grid2D2, out _2))
+				if (m_battle._0024sWA(controllerId, num, 0, grid2D, grid2D2, out _2))
 				{
 					return true;
 				}
@@ -778,8 +778,8 @@ public class BattleEventListener : IBattleEventListener
 
 	private void PostExecCardAction(BattleActorChar _1)
 	{
-		BattleTeamBase battleTeamBase = _1._0024KbC();
-		m_battle._0024sWA(battleTeamBase._0024rHA(), battleTeamBase._0024JHA(), out var _);
+		BattleTeamBase battleTeamBase = _1._0024GFC();
+		m_battle._0024TWA(battleTeamBase._0024oHA(), battleTeamBase._0024GHA(), out var _);
 	}
 
 	private ProjectUPlayerContext GetPlayerContext()
@@ -795,7 +795,7 @@ public class BattleEventListener : IBattleEventListener
 	{
 		if (GameStaticVar.playerContext != null && GameStaticVar.playerContext.m_replay != null && BattleStaticVar.isSkippingBattlePerformance && _1)
 		{
-			m_battle._0024CWA(_1);
+			m_battle._0024eWA(_1);
 		}
 	}
 }

@@ -5,41 +5,41 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class JiuRuProDataContainerBase : IJiuRuProDataContainerBase
 {
-	private JiuRuProDataSectionBase _0024xpb;
+	private JiuRuProDataSectionBase _0024Tsb;
 
-	public virtual void _0024rZd(JiuRuProDataSectionBase _1)
+	public virtual void _0024OED(JiuRuProDataSectionBase _1)
 	{
-		_0024xpb = _1;
+		_0024Tsb = _1;
 	}
 
-	public void _0024UUe(int _1)
+	public void _0024ObE(int _1)
 	{
-		_0024xpb.m_entryInfos.Remove(_1);
-		_0024xpb._0024scd();
+		_0024Tsb.m_entryInfos.Remove(_1);
+		_0024Tsb._0024uGd();
 	}
 
-	public void _0024vUe(int _1, int _1)
+	public void _0024pbE(int _1, int _1)
 	{
 		if (_1 >= 0)
 		{
-			JiuRuProEntryInfo jiuRuProEntryInfo = _0024VUe(_1);
+			JiuRuProEntryInfo jiuRuProEntryInfo = _0024PbE(_1);
 			if (jiuRuProEntryInfo != null)
 			{
 				jiuRuProEntryInfo.TopLevel = _1;
-				_0024xpb._0024scd();
+				_0024Tsb._0024uGd();
 			}
 		}
 	}
 
-	public JiuRuProEntryInfo _0024VUe(int _1)
+	public JiuRuProEntryInfo _0024PbE(int _1)
 	{
-		_0024xpb.m_entryInfos.TryGetValue(_1, out var value);
+		_0024Tsb.m_entryInfos.TryGetValue(_1, out var value);
 		return value;
 	}
 
-	public JiuRuProEntryInfo _0024wUe(int _1, DateTime _1, DateTime _1)
+	public JiuRuProEntryInfo _0024qbE(int _1, DateTime _1, DateTime _1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024VUe(_1);
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024PbE(_1);
 		if (jiuRuProEntryInfo != null)
 		{
 			return jiuRuProEntryInfo;
@@ -50,14 +50,14 @@ public class JiuRuProDataContainerBase : IJiuRuProDataContainerBase
 			StartTime = _1,
 			EndTime = _1
 		};
-		_0024xpb.m_entryInfos.set_Item(_1, jiuRuProEntryInfo);
-		_0024xpb._0024scd();
+		_0024Tsb.m_entryInfos.set_Item(_1, jiuRuProEntryInfo);
+		_0024Tsb._0024uGd();
 		return jiuRuProEntryInfo;
 	}
 
-	public void _0024WUe(int _1, List<int> _1)
+	public void _0024QbE(int _1, List<int> _1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024VUe(_1);
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024PbE(_1);
 		if (jiuRuProEntryInfo != null)
 		{
 			jiuRuProEntryInfo.SelectAffixIds.Clear();
@@ -65,13 +65,13 @@ public class JiuRuProDataContainerBase : IJiuRuProDataContainerBase
 			{
 				jiuRuProEntryInfo.SelectAffixIds.AddRange(_1);
 			}
-			_0024xpb._0024scd();
+			_0024Tsb._0024uGd();
 		}
 	}
 
-	public void _0024xUe(int _1, int _1, int _1, int _1)
+	public void _0024rbE(int _1, int _1, int _1, int _1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024VUe(_1);
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024PbE(_1);
 		if (jiuRuProEntryInfo != null)
 		{
 			jiuRuProEntryInfo.TotalBattleNum++;
@@ -88,13 +88,13 @@ public class JiuRuProDataContainerBase : IJiuRuProDataContainerBase
 			{
 				jiuRuProEntryInfo.TopLevel = _1;
 			}
-			_0024xpb._0024scd();
+			_0024Tsb._0024uGd();
 		}
 	}
 
-	public IEnumerable<JiuRuProEntryInfo> _0024XUe(DateTime _1)
+	public IEnumerable<JiuRuProEntryInfo> _0024RbE(DateTime _1)
 	{
-		foreach (KeyValuePair<int, JiuRuProEntryInfo> entryInfo in _0024xpb.m_entryInfos)
+		foreach (KeyValuePair<int, JiuRuProEntryInfo> entryInfo in _0024Tsb.m_entryInfos)
 		{
 			JiuRuProEntryInfo value = entryInfo.Value;
 			if (_1 > value.EndTime && !value.GetRankReward)
@@ -104,13 +104,13 @@ public class JiuRuProDataContainerBase : IJiuRuProDataContainerBase
 		}
 	}
 
-	public void _0024yUe(int _1)
+	public void _0024sbE(int _1)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = _0024VUe(_1);
+		JiuRuProEntryInfo jiuRuProEntryInfo = _0024PbE(_1);
 		if (jiuRuProEntryInfo != null && !jiuRuProEntryInfo.GetRankReward)
 		{
 			jiuRuProEntryInfo.GetRankReward = true;
-			_0024xpb._0024scd();
+			_0024Tsb._0024uGd();
 		}
 	}
 }

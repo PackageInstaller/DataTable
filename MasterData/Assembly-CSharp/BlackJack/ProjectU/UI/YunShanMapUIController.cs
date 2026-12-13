@@ -278,7 +278,7 @@ public class YunShanMapUIController : UIControllerBase
 			m_progressRoot.SetActiveSafely(_1: true);
 			m_progressImage.fillAmount = (float) / (float)_2;
 			m_progressText.text =  + "/" + _2;
-			bool flag = GameStaticVar.gamePlayer._0024sZD(m_areaId, out var _3);
+			bool flag = GameStaticVar.gamePlayer._0024pFe(m_areaId, out var _3);
 			CommonUIStateController rewardStateCtrl = m_rewardStateCtrl;
 			string text;
 			if (flag)
@@ -335,7 +335,7 @@ public class YunShanMapUIController : UIControllerBase
 		bool flag = YunShanUIUtility.IsGuardUnlock(EntryId, _1: false);
 		bool flag2 = YunShanUIUtility.HasFreeEscort(EntryId);
 		m_charItemPool.Deactive();
-		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024Ozd(EntryId))
+		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024meD(EntryId))
 		{
 			YunShanMapCharItemUIController yunShanMapCharItemUIController = m_charItemPool.Allocate(out var );
 			if ()
@@ -354,7 +354,7 @@ public class YunShanMapUIController : UIControllerBase
 			m_runningExpUpCoroutine = null;
 		}
 		m_expProgressStateCtrl.SetToUIStateExtra("Normal");
-		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024Tzd(EntryId);
+		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024reD(EntryId);
 		SetLevelAndExp(yunShanClientData.TeamLevel, yunShanClientData.TeamExp);
 	}
 

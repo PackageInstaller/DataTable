@@ -21,26 +21,26 @@ public class ActorBufPropertiesModifyCombatByAttackTargetHpRemain : ActorBufProp
 		_0024SI = new Fix64(m_confInfo.FuncParams.get_Item(3));
 	}
 
-	protected override PropertiesId _0024hhC()
+	protected override PropertiesId _0024DLC()
 	{
 		PropertiesId propertiesId = (PropertiesId)m_confInfo.FuncParams.get_Item(2);
 		if (PropertiesHelper.Instance.GetPropertiesInfoById(propertiesId).Algorithm != PropertiesALG.PropertiesALG_Add)
 		{
-			DebugUtility._0024Pdb("ActorBufPropertiesModifyCombatByAttackTargetHpRemain bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
+			DebugUtility._0024rdb("ActorBufPropertiesModifyCombatByAttackTargetHpRemain bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
 		}
 		return (PropertiesId)m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override Fix64 _0024HhC()
+	protected override Fix64 _0024eLC()
 	{
-		ActorSkillBase activeSkill = _0024El()._0024SYC().ActiveSkill;
+		ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
 		if (activeSkill == null)
 		{
 			return Fix64.Zero;
 		}
-		if (activeSkill._0024boC() == m_owner)
+		if (activeSkill._0024ysC() == m_owner)
 		{
-			List<BattleActorBase> list = activeSkill._0024ZeA();
+			List<BattleActorBase> list = activeSkill._0024XeA();
 			if (list.Count == 0)
 			{
 				return Fix64.Zero;

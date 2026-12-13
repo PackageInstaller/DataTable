@@ -54,7 +54,7 @@ public class XuanYuanSwordTalentItemUIController : UIControllerBase
 		}
 		m_icon.sprite = AssetUtility.GetSprite(configDataClimbTowerTalentTreeNodeInfo.ImagePath);
 		Level = XuanYuanSwordTalentTreeUIUtil.GetTalentNodeLevel(_1);
-		bool flag = configDataClimbTowerTalentTreeNodeInfo.UsedTalentPoints > GameStaticVar.gamePlayer._0024nqd();
+		bool flag = configDataClimbTowerTalentTreeNodeInfo.UsedTalentPoints > GameStaticVar.gamePlayer._0024rUd();
 		bool flag2 = Level > 0;
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;

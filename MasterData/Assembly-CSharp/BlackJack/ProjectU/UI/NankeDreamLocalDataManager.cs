@@ -10,7 +10,7 @@ internal class NankeDreamLocalDataManager : SingletonLocalDataManager<NankeDream
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return $"NankeDream_{arg}";
 	}
 

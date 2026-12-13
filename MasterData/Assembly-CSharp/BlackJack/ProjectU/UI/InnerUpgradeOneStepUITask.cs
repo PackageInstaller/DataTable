@@ -64,12 +64,12 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		GameStaticVar.gamePlayer._0024hkd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
+		GameStaticVar.gamePlayer._0024kOd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		GameStaticVar.gamePlayer._0024Hkd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
+		GameStaticVar.gamePlayer._0024KOd(OnMaterialCountChange, ItemType.ItemType_Material, 0);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -183,7 +183,7 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 				_1.AddRange(activityItemExchangeNetTask.m_bagItems);
 				if (_1.Count == 0)
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 					ShowRewardUITask.StartUITask(_1, _1: false, () =>
 					{
 						m_oneStepUpgradeUICtrl.ShowUI(m_charId);
@@ -199,7 +199,7 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 
 	private void OnStartUpgrade(int _1, int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024RHD(_1, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024HnD(_1, _1, out var _2))
 		{
 			if (_2 == 3002)
 			{
@@ -236,7 +236,7 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 	private void SendReq(int _1, int _1)
 	{
 		IStaticActor actor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		CharacterInnerForceInfo characterInnerForceInfo = actor._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = actor._0024Amd();
 		List<CommonPropertyInfo> propertiesSnap = characterInnerForceInfo.TotalProperties.Select((KeyValuePair<PropertiesId, int> keyValuePair) => new CommonPropertyInfo(keyValuePair.Key, keyValuePair.Value)).ToList();
 		int pointSnap = characterInnerForceInfo.Point;
 		new CharacterInnerForceRefinedOneClickStartNetTask(_1, _1).Send((CharacterInnerForceRefinedOneClickStartNetTask characterInnerForceRefinedOneClickStartNetTask) =>
@@ -245,7 +245,7 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 			{
 				InnerUpgradeForceCompleteUITask.StartTask(m_charId, propertiesSnap, pointSnap, m_currIntent, () =>
 				{
-					if (!actor._0024BHd(1, out var _2) && _2 == 11119)
+					if (!actor._0024emd(1, out var _2) && _2 == 11119)
 					{
 						Stop();
 					}
@@ -264,19 +264,19 @@ public sealed class InnerUpgradeOneStepUITask(string _1) : UITask(typeof(InnerUp
 
 	private ItemInfo GetFirstLackMaterial(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024gpd();
-		foreach (ItemInfo item in InnerFakeStaticActorHelper.GetStaticActor(m_charId)._0024cHd(_1))
+		int num = GameStaticVar.gamePlayer._0024kTd();
+		foreach (ItemInfo item in InnerFakeStaticActorHelper.GetStaticActor(m_charId)._0024Emd(_1))
 		{
 			if (item.ItemId != num)
 			{
-				if (!GameStaticVar.gamePlayer._0024UcD(item))
+				if (!GameStaticVar.gamePlayer._0024thD(item))
 				{
 					return item;
 				}
 				continue;
 			}
-			int num2 = GameStaticVar.gamePlayer._0024Gpd(m_charId);
-			BagItem bagItem = GameStaticVar.gamePlayer._0024KcD<BagItem>(item.ItemType, item.ItemId);
+			int num2 = GameStaticVar.gamePlayer._0024KTd(m_charId);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(item.ItemType, item.ItemId);
 			int num3 = bagItem?.m_count ?? 0;
 			if (num2 + num3 < item.Count)
 			{

@@ -141,7 +141,7 @@ public class MazeBoxUITask(string _1) : UITask(_1)
 
 	private void CancelCb(UIControllerBase _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 		Pause();
 	}
 }

@@ -12,7 +12,7 @@ public static class ConfigDataFengShenMapEventRandomInfoReflection
 
 	static ConfigDataFengShenMapEventRandomInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CipDb25maWdEYXRhRmVuZ1NoZW5NYXBFdmVudFJhbmRvbUluZm8ucHJvdG8S\n            FEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3Rv\n            GhNTdWJEYXRhRGVmaW5lLnByb3RvIjIKJENvbmZpZ0RhdGFGZW5nU2hlbk1h\n            cEV2ZW50UmFuZG9tSW5mbxIKCgJJRBgCIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CipDb25maWdEYXRhRmVuZ1NoZW5NYXBFdmVudFJhbmRvbUluZm8ucHJvdG8S\r\n            FEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3Rv\r\n            GhNTdWJEYXRhRGVmaW5lLnByb3RvIjIKJENvbmZpZ0RhdGFGZW5nU2hlbk1h\r\n            cEV2ZW50UmFuZG9tSW5mbxIKCgJJRBgCIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

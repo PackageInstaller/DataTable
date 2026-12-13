@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ICliqueManualDataContainer : ICliqueManualDataContainerBase
 {
-	IEnumerable<int> _0024DZd();
+	IEnumerable<int> _0024bED();
 
-	IEnumerable<CliqueMissionInfo> _0024eZd();
+	IEnumerable<CliqueMissionInfo> _0024BED();
 
-	IEnumerable<int> _0024EZd();
+	IEnumerable<int> _0024cED();
 }

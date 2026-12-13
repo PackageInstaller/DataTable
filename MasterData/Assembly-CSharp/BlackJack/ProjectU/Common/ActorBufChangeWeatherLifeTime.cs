@@ -9,18 +9,18 @@ public class ActorBufChangeWeatherLifeTime : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		BattleActorWeatherBuf battleActorWeatherBuf = ((IBattleActorCompOwner)m_owner)._0024tNC()._0024TYC();
+		BattleActorWeatherBuf battleActorWeatherBuf = ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Vdd();
 		if (battleActorWeatherBuf == null)
 		{
-			DebugUtility._0024Odb("ActorBufChangeWeatherLifeTime, no weather");
+			DebugUtility._0024qdb("ActorBufChangeWeatherLifeTime, no weather");
 			return;
 		}
-		bool flag = BattleTeamTypeRelationship._0024FyA(m_owner, battleActorWeatherBuf);
+		bool flag = BattleTeamTypeRelationship._0024hyA(m_owner, battleActorWeatherBuf);
 		if (!(_0024Pm() ^ flag))
 		{
-			battleActorWeatherBuf._0024LcA(_0024qm(), _1: true);
+			battleActorWeatherBuf._0024jcA(_0024qm(), _1: true);
 		}
 	}
 

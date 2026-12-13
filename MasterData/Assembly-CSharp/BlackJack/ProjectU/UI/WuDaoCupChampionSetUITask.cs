@@ -133,9 +133,9 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		{
 			return wuDaoCupChampionSetViewData;
 		}
-		wuDaoCupChampionSetViewData.ChampionCharId = gamePlayer._0024CJB(_1, _1);
+		wuDaoCupChampionSetViewData.ChampionCharId = gamePlayer._0024BKB(_1, _1);
 		wuDaoCupChampionSetViewData.ChampionBuffDesc = GetChampionBuffDesc(wuDaoCupChampionSetViewData.SectConfig, wuDaoCupChampionSetViewData.ChampionCharId);
-		IEnumerable<IStaticActor> enumerable = gamePlayer._0024AhD();
+		IEnumerable<IStaticActor> enumerable = gamePlayer._0024QmD();
 		if (enumerable == null)
 		{
 			return wuDaoCupChampionSetViewData;
@@ -144,8 +144,8 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		{
 			if (item != null)
 			{
-				int num = item._0024QeC();
-				if (num == wuDaoCupChampionSetViewData.ChampionCharId || gamePlayer._0024JWB(_1, _1, num, out var _))
+				int num = item._0024MIC();
+				if (num == wuDaoCupChampionSetViewData.ChampionCharId || gamePlayer._0024JXB(_1, _1, num, out var _))
 				{
 					WuDaoCupChampionCandidateData wuDaoCupChampionCandidateData = new WuDaoCupChampionCandidateData();
 					wuDaoCupChampionCandidateData.CharId = num;
@@ -164,11 +164,11 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		{
 			return string.Empty;
 		}
-		IStaticActor staticActor = ((_1 > 0 && GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024ahD(_1) : null);
+		IStaticActor staticActor = ((_1 > 0 && GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024qmD(_1) : null);
 		foreach (int championBuffId in _1.ChampionBuffIds)
 		{
 			ConfigDataWuDaoCupChampionBuffInfo configDataWuDaoCupChampionBuffInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupChampionBuffInfo(championBuffId);
-			if (configDataWuDaoCupChampionBuffInfo != null && (staticActor == null || configDataWuDaoCupChampionBuffInfo.Career == staticActor._0024ibC()))
+			if (configDataWuDaoCupChampionBuffInfo != null && (staticActor == null || configDataWuDaoCupChampionBuffInfo.Career == staticActor._0024eFC()))
 			{
 				return configDataWuDaoCupChampionBuffInfo.Desc;
 			}
@@ -204,10 +204,10 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 			return -1;
 		}
 		GamePlayer obj = GameStaticVar.gamePlayer as GamePlayer;
-		IStaticActor staticActor = obj._0024ahD(_1.CharId);
-		IStaticActor staticActor2 = obj._0024ahD(_1.CharId);
-		int num = staticActor?._0024GfC() ?? 0;
-		int num2 = staticActor2?._0024GfC() ?? 0;
+		IStaticActor staticActor = obj._0024qmD(_1.CharId);
+		IStaticActor staticActor2 = obj._0024qmD(_1.CharId);
+		int num = staticActor?._0024dJC() ?? 0;
+		int num2 = staticActor2?._0024dJC() ?? 0;
 		if (num != num2)
 		{
 			return num2.CompareTo(num);
@@ -236,8 +236,8 @@ public class WuDaoCupChampionSetUITask(string _1) : UITask("WuDaoCupChampionSetU
 		{
 			return;
 		}
-		int num = ((gamePlayer._0024CJB(m_entryId, m_sectId) != _1) ? _1 : 0);
-		if (num != 0 && !gamePlayer._0024JWB(m_entryId, m_sectId, num, out var _2))
+		int num = ((gamePlayer._0024BKB(m_entryId, m_sectId) != _1) ? _1 : 0);
+		if (num != 0 && !gamePlayer._0024JXB(m_entryId, m_sectId, num, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

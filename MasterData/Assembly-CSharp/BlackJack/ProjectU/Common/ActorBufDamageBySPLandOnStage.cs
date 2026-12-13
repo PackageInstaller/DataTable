@@ -15,7 +15,7 @@ public class ActorBufDamageBySPLandOnStage : ActorBufDamageBySelf
 			_0024Ai = _1;
 		}
 
-		public override void _0024vFC()
+		public override void _0024RkC()
 		{
 			List<BattleActorBase> list = new List<BattleActorBase>();
 			BattleActorChar battleActorChar = _0024Ai._0024al();
@@ -24,20 +24,20 @@ public class ActorBufDamageBySPLandOnStage : ActorBufDamageBySelf
 				_0024zo(list);
 				return;
 			}
-			BattleGrid battleGrid = battleActorChar._0024WbC();
-			if (battleGrid == null || !_0024Ai._0024XM(battleGrid._0024oH()))
+			BattleGrid battleGrid = battleActorChar._0024SFC();
+			if (battleGrid == null || !_0024Ai._0024XM(battleGrid._0024OH()))
 			{
 				_0024zo(list);
 				return;
 			}
 			HashSet<int> hashSet = new HashSet<int>();
 			Queue<BattleGrid> queue = new Queue<BattleGrid>();
-			hashSet.Add(battleGrid._0024dH()._0024WEb());
+			hashSet.Add(battleGrid._0024DH()._0024yEb());
 			queue.Enqueue(battleGrid);
 			while (queue.Count > 0)
 			{
 				BattleGrid battleGrid2 = queue.Dequeue();
-				BattleActorChar battleActorChar2 = battleGrid2._0024jH();
+				BattleActorChar battleActorChar2 = battleGrid2._0024JH();
 				if (battleActorChar2 != null && !list.Contains(battleActorChar2))
 				{
 					list.Add(battleActorChar2);
@@ -52,11 +52,11 @@ public class ActorBufDamageBySPLandOnStage : ActorBufDamageBySelf
 
 		private void _0024yM(BattleGrid _1, int _1, int _1, HashSet<int> _1, Queue<BattleGrid> _1)
 		{
-			Grid2D grid2D = _1._0024dH();
-			BattleGrid battleGrid = _0024Ai._0024El()._0024rad(new Grid2D(grid2D.m_x + _1, grid2D.m_y + _1));
-			if (battleGrid != null && _0024Ai._0024XM(battleGrid._0024oH()))
+			Grid2D grid2D = _1._0024DH();
+			BattleGrid battleGrid = _0024Ai._0024El()._0024tEd(new Grid2D(grid2D.m_x + _1, grid2D.m_y + _1));
+			if (battleGrid != null && _0024Ai._0024XM(battleGrid._0024OH()))
 			{
-				int item = battleGrid._0024dH()._0024WEb();
+				int item = battleGrid._0024DH()._0024yEb();
 				if (_1.Add(item))
 				{
 					_1.Enqueue(battleGrid);
@@ -80,14 +80,14 @@ public class ActorBufDamageBySPLandOnStage : ActorBufDamageBySelf
 		}
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySPLand(this);
 	}
 
 	private bool _0024XM(BattleActorGroundBuf _1)
 	{
-		if (_1 == null || _1._0024sEC() || !_0024ai.Contains(_1.Config.ID))
+		if (_1 == null || _1._0024ojC() || !_0024ai.Contains(_1.Config.ID))
 		{
 			return false;
 		}
@@ -96,7 +96,7 @@ public class ActorBufDamageBySPLandOnStage : ActorBufDamageBySelf
 		{
 			return true;
 		}
-		bool flag = BattleTeamTypeRelationship._0024FyA(m_owner, _1);
+		bool flag = BattleTeamTypeRelationship._0024hyA(m_owner, _1);
 		return num switch
 		{
 			1 => flag, 

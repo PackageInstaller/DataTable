@@ -36,7 +36,7 @@ public class FormationStaticActor
 		{
 			if (m_staticActor != null)
 			{
-				return m_staticActor._0024QeC();
+				return m_staticActor._0024MIC();
 			}
 			return 0;
 		}
@@ -48,7 +48,7 @@ public class FormationStaticActor
 		{
 			if (m_staticActor != null)
 			{
-				return m_staticActor._0024GfC();
+				return m_staticActor._0024dJC();
 			}
 			return 0;
 		}
@@ -60,7 +60,7 @@ public class FormationStaticActor
 		{
 			if (m_staticActor != null)
 			{
-				return m_staticActor._0024gbC();
+				return m_staticActor._0024cFC();
 			}
 			return ActorSign.ActorSign_Unknow;
 		}
@@ -74,7 +74,7 @@ public class FormationStaticActor
 			{
 				return StaticActorSourceFromType.Character;
 			}
-			return m_staticActor._0024PGD();
+			return m_staticActor._0024oLD();
 		}
 	}
 
@@ -86,7 +86,7 @@ public class FormationStaticActor
 		}
 		if (_1.CharacterId == CharacterId && _1.m_userId == m_userId)
 		{
-			return _1.m_staticActor._0024PGD() == m_staticActor._0024PGD();
+			return _1.m_staticActor._0024oLD() == m_staticActor._0024oLD();
 		}
 		return false;
 	}

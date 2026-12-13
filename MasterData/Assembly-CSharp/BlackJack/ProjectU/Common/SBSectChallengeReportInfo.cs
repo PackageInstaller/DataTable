@@ -7,55 +7,55 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectChallengeReportInfo
 {
 	[CompilerGenerated]
-	private ulong _0024aqA;
+	private ulong _0024KQA;
 
 	[CompilerGenerated]
-	private ulong _0024AqA;
+	private ulong _0024lQA;
 
 	[CompilerGenerated]
-	private int _0024bqA;
+	private int _0024LQA;
 
 	[CompilerGenerated]
-	private SBSectPlayerSimpleInfo _0024BqA;
+	private SBSectPlayerSimpleInfo _0024mQA;
 
 	[CompilerGenerated]
-	private SBSectPlayerSimpleInfo _0024cqA;
+	private SBSectPlayerSimpleInfo _0024MQA;
 
 	[CompilerGenerated]
-	private bool _0024CqA;
+	private bool _0024nQA;
 
 	[CompilerGenerated]
-	private DateTime _0024dqA;
+	private DateTime _0024NQA;
 
 	[CompilerGenerated]
-	private DateTime _0024DqA;
+	private DateTime _0024oQA;
 
 	[CompilerGenerated]
-	private bool _0024eqA;
+	private bool _0024OQA;
 
 	[CompilerGenerated]
-	private int _0024EqA;
+	private int _0024pQA;
 
 	[CompilerGenerated]
-	private bool _0024fqA;
+	private bool _0024PQA;
 
 	[CompilerGenerated]
-	private ulong _0024FqA;
+	private ulong _0024qQA;
 
 	[CompilerGenerated]
-	private List<SBSectChallengeReportCityInfo> _0024gqA;
+	private List<SBSectChallengeReportCityInfo> _0024QQA;
 
 	public ulong Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024aqA;
+			return _0024KQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aqA = value;
+			_0024KQA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AqA;
+			return _0024lQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AqA = value;
+			_0024lQA = value;
 		}
 	}
 
@@ -78,12 +78,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bqA;
+			return _0024LQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bqA = value;
+			_0024LQA = value;
 		}
 	}
 
@@ -92,12 +92,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BqA;
+			return _0024mQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BqA = value;
+			_0024mQA = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cqA;
+			return _0024MQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cqA = value;
+			_0024MQA = value;
 		}
 	}
 
@@ -120,12 +120,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CqA;
+			return _0024nQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CqA = value;
+			_0024nQA = value;
 		}
 	}
 
@@ -134,12 +134,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dqA;
+			return _0024NQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dqA = value;
+			_0024NQA = value;
 		}
 	}
 
@@ -148,12 +148,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DqA;
+			return _0024oQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DqA = value;
+			_0024oQA = value;
 		}
 	}
 
@@ -162,12 +162,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eqA;
+			return _0024OQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eqA = value;
+			_0024OQA = value;
 		}
 	}
 
@@ -176,12 +176,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EqA;
+			return _0024pQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EqA = value;
+			_0024pQA = value;
 		}
 	}
 
@@ -190,12 +190,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fqA;
+			return _0024PQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fqA = value;
+			_0024PQA = value;
 		}
 	}
 
@@ -204,12 +204,12 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FqA;
+			return _0024qQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FqA = value;
+			_0024qQA = value;
 		}
 	}
 
@@ -218,16 +218,16 @@ public class SBSectChallengeReportInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gqA;
+			return _0024QQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gqA = value;
+			_0024QQA = value;
 		}
 	}
 
-	public bool _0024Rlb(string _1)
+	public bool _0024vlb(string _1)
 	{
 		if (IsRobot)
 		{
@@ -252,7 +252,7 @@ public class SBSectChallengeReportInfo
 		return true;
 	}
 
-	public string _0024slb(ulong _1, string _1)
+	public string _0024Vlb(ulong _1, string _1)
 	{
 		SBSectChallengeReportCityInfo sBSectChallengeReportCityInfo = CityReports.Find((SBSectChallengeReportCityInfo sBSectChallengeReportCityInfo2) => sBSectChallengeReportCityInfo2.BattleReportId == _1);
 		if (sBSectChallengeReportCityInfo == null)
@@ -266,13 +266,13 @@ public class SBSectChallengeReportInfo
 		return AttackPlayer.UserId;
 	}
 
-	public SBSectChallengeReportRevengeState _0024Slb(string _1)
+	public SBSectChallengeReportRevengeState _0024wlb(string _1)
 	{
 		if (IsRobot)
 		{
 			return SBSectChallengeReportRevengeState.None;
 		}
-		if (_0024Rlb(_1))
+		if (_0024vlb(_1))
 		{
 			return SBSectChallengeReportRevengeState.CanRevenge;
 		}

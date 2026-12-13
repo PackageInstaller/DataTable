@@ -39,7 +39,7 @@ public class ItemGetApproachData
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			return projectUPlayerContext.GamePlayer._0024MOd(itemId, itemType);
+			return projectUPlayerContext.GamePlayer._0024Qtd(itemId, itemType);
 		}
 		return 0;
 	}

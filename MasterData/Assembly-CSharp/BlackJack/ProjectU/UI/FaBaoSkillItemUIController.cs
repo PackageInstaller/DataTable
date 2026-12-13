@@ -75,12 +75,12 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			int val = 0;
 			if (FaBaoSkill != null)
 			{
-				val = FaBaoSkill._0024BoC();
+				val = FaBaoSkill._0024YsC();
 			}
 			int val2 = 0;
 			if (BattleStaticVar.hostTeam != null)
 			{
-				val2 = BattleStaticVar.hostTeam._0024UPC();
+				val2 = BattleStaticVar.hostTeam._0024suC();
 			}
 			return Math.Max(val, val2);
 		}
@@ -133,16 +133,16 @@ public class FaBaoSkillItemUIController : UIControllerBase
 		if (FaBaoActor != null)
 		{
 			m_isEmpty = false;
-			ActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(FaBaoActor._0024vjC());
+			ActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(FaBaoActor._0024RNC());
 			if (ActorInfo != null && ActorInfo.PositiveSkills.Count > 0)
 			{
 				FaBaoSkill = ActorInfo.PositiveSkills.get_Item(0).Skill;
 			}
-			_1._0024XjC(out var _2, out var _3);
+			_1._0024uNC(out var _2, out var _3);
 			if (_3 != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(_2.Icon);
-				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024ZUb(_3, _2, FaBaoCustomizeType.SkillConsume));
+				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume));
 				m_powerCastText.text = num.ToString();
 			}
 		}
@@ -171,11 +171,11 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			{
 				FaBaoSkill = ActorInfo.PositiveSkills.get_Item(0).Skill;
 			}
-			BattleActorFaBao._0024tAC()._0024XjC(out var _2, out var _3);
+			BattleActorFaBao._0024pfC()._0024uNC(out var _2, out var _3);
 			if (_3 != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(_2.Icon);
-				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024ZUb(_3, _2, FaBaoCustomizeType.SkillConsume));
+				int num = (m_currentFaBaoSkillEnergyCost = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume));
 				m_powerCastText.text = num.ToString();
 			}
 		}
@@ -252,7 +252,7 @@ public class FaBaoSkillItemUIController : UIControllerBase
 	private bool CanUseSkill(ISkill _1, out int _1)
 	{
 		bool result = false;
-		if (BattleStaticVar.hostTeam._0024UPC() > 0)
+		if (BattleStaticVar.hostTeam._0024suC() > 0)
 		{
 			_1 = 1027;
 		}
@@ -261,7 +261,7 @@ public class FaBaoSkillItemUIController : UIControllerBase
 			Debug.LogError("FaBaoSkillItemUIController.CanUseSkill  skill == null");
 			_1 = int.MinValue;
 		}
-		else if (ActorInfo._0024iTb(_1._0024AoC(), out _1))
+		else if (ActorInfo._0024MTb(_1._0024XsC(), out _1))
 		{
 			result = true;
 		}

@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenFengYaoLuInfo
 {
 	[CompilerGenerated]
-	private bool _0024HrA;
+	private bool _0024sRA;
 
 	[CompilerGenerated]
-	private bool _0024irA;
+	private bool _0024SRA;
 
 	[CompilerGenerated]
-	private bool _0024IrA;
+	private bool _0024tRA;
 
 	[CompilerGenerated]
-	private bool _0024jrA;
+	private bool _0024TRA;
 
 	[CompilerGenerated]
-	private bool _0024JrA;
+	private bool _0024uRA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenFengYaoLuInfo _0024krA;
+	private ConfigDataSouShenFengYaoLuInfo _0024URA;
 
 	public int ID => FengYaoLuConf.ID;
 
@@ -30,12 +30,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HrA;
+			return _0024sRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HrA = value;
+			_0024sRA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024irA;
+			return _0024SRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024irA = value;
+			_0024SRA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IrA;
+			return _0024tRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IrA = value;
+			_0024tRA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jrA;
+			return _0024TRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jrA = value;
+			_0024TRA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JrA;
+			return _0024uRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JrA = value;
+			_0024uRA = value;
 		}
 	}
 
@@ -124,12 +124,12 @@ public class SouShenFengYaoLuInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024krA;
+			return _0024URA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024krA = value;
+			_0024URA = value;
 		}
 	}
 

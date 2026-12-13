@@ -154,12 +154,12 @@ public class QuShuiCupView : UIControllerBase
 			m_itemCtrl.SetActiveSafely(_1: false);
 		}
 		GetRewardState getRewardStyle = GetRewardState.DisableGet;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(m_missionId);
-		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(m_missionId);
+		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			getRewardStyle = GetRewardState.EnableGet;
 		}
-		else if (GameStaticVar.gamePlayer._0024ZRD(m_missionId))
+		else if (GameStaticVar.gamePlayer._0024rxD(m_missionId))
 		{
 			getRewardStyle = GetRewardState.AlreadyGot;
 		}

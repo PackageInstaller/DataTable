@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoEnchantSlotInfo
 {
 	[CompilerGenerated]
-	private int _0024SEA;
+	private int _0024VEA;
 
 	[CompilerGenerated]
-	private int _0024tEA;
+	private int _0024wEA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SEA;
+			return _0024VEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SEA = value;
+			_0024VEA = value;
 		}
 	}
 
@@ -29,16 +29,16 @@ public class FaBaoEnchantSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tEA;
+			return _0024wEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tEA = value;
+			_0024wEA = value;
 		}
 	}
 
-	public FaBaoEnchantSlotInfo _0024zhb()
+	public FaBaoEnchantSlotInfo _0024BHb()
 	{
 		return new FaBaoEnchantSlotInfo
 		{

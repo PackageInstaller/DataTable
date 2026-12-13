@@ -12,7 +12,7 @@ public static class ConfigDataCliqueInfoReflection
 
 	static ConfigDataCliqueInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChpDb25maWdEYXRhQ2xpcXVlSW5mby5wcm90bxIUQmxhY2tKYWNrLkNvbmZp\n            Z0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZpbmUu\n            cHJvdG8iNgoUQ29uZmlnRGF0YUNsaXF1ZUluZm8SCgoCSUQYAiABKAUSEgoK\n            TmFtZVN0cktleRgDIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChpDb25maWdEYXRhQ2xpcXVlSW5mby5wcm90bxIUQmxhY2tKYWNrLkNvbmZp\r\n            Z0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZpbmUu\r\n            cHJvdG8iNgoUQ29uZmlnRGF0YUNsaXF1ZUluZm8SCgoCSUQYAiABKAUSEgoK\r\n            TmFtZVN0cktleRgDIAEoCWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

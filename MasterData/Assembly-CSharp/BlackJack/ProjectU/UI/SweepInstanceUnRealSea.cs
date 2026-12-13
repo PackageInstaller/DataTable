@@ -21,7 +21,7 @@ public class SweepInstanceUnRealSea : SweepInstanceBase
 
 	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024DuD(m_activityId, m_levelId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024vzD(m_activityId, m_levelId, out var _2))
 		{
 			if (_1 != null)
 			{
@@ -52,7 +52,7 @@ public class SweepInstanceUnRealSea : SweepInstanceBase
 		{
 			return base.GetSweepDailyLimitLeft();
 		}
-		return GameStaticVar.gamePlayer._0024MOd(configDataUnrealSeaLevelInfo.ItemId, ItemType.ItemType_Item);
+		return GameStaticVar.gamePlayer._0024Qtd(configDataUnrealSeaLevelInfo.ItemId, ItemType.ItemType_Item);
 	}
 
 	public override int GetTotalEnergyNeeded(int _1)

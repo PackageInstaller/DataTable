@@ -5,37 +5,37 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefencePlayerInfo
 {
 	[CompilerGenerated]
-	private string _0024HpA;
+	private string _0024sPA;
 
 	[CompilerGenerated]
-	private bool _0024ipA;
+	private bool _0024SPA;
 
 	[CompilerGenerated]
-	private int _0024IpA;
+	private int _0024tPA;
 
 	[CompilerGenerated]
-	private int _0024jpA;
+	private int _0024TPA;
 
 	[CompilerGenerated]
-	private int _0024JpA;
+	private int _0024uPA;
 
 	[CompilerGenerated]
-	private int _0024kpA;
+	private int _0024UPA;
 
 	[CompilerGenerated]
-	private int _0024KpA;
+	private int _0024vPA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HpA;
+			return _0024sPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HpA = value;
+			_0024sPA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class SBSectDefencePlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ipA;
+			return _0024SPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ipA = value;
+			_0024SPA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class SBSectDefencePlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IpA;
+			return _0024tPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IpA = value;
+			_0024tPA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class SBSectDefencePlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jpA;
+			return _0024TPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jpA = value;
+			_0024TPA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class SBSectDefencePlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JpA;
+			return _0024uPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JpA = value;
+			_0024uPA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class SBSectDefencePlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kpA;
+			return _0024UPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kpA = value;
+			_0024UPA = value;
 		}
 	}
 
@@ -114,16 +114,16 @@ public class SBSectDefencePlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KpA;
+			return _0024vPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KpA = value;
+			_0024vPA = value;
 		}
 	}
 
-	public SBSectDefencePlayerInfo _0024llb()
+	public SBSectDefencePlayerInfo _0024Olb()
 	{
 		return new SBSectDefencePlayerInfo
 		{

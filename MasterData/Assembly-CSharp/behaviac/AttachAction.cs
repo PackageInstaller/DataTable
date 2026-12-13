@@ -18,7 +18,7 @@ public class AttachAction : BehaviorNode
 		{
 		}
 
-		public virtual bool _0024ruc(List<property_t> _1)
+		public virtual bool _0024nYc(List<property_t> _1)
 		{
 			for (int i = 0; i < _1.Count; i++)
 			{
@@ -77,7 +77,7 @@ public class AttachAction : BehaviorNode
 			{
 				if (m_opl != null && m_opl is IMethod method)
 				{
-					method._0024MTc(_1);
+					method._0024Iyc(_1);
 					result = true;
 				}
 			}
@@ -85,7 +85,7 @@ public class AttachAction : BehaviorNode
 			{
 				if (m_opl != null)
 				{
-					m_opl._0024STc(_1, m_opr2);
+					m_opl._0024Oyc(_1, m_opr2);
 					result = true;
 				}
 			}
@@ -93,13 +93,13 @@ public class AttachAction : BehaviorNode
 			{
 				if (m_opl != null)
 				{
-					m_opl._0024uTc(_1, m_opr1, m_opr2, m_operator);
+					m_opl._0024qyc(_1, m_opr1, m_opr2, m_operator);
 					result = true;
 				}
 			}
 			else if (m_operator >= EOperatorType.E_EQUAL && m_operator <= EOperatorType.E_LESSEQUAL && m_opl != null)
 			{
-				result = m_opl._0024TTc(_1, m_opr2, m_operator);
+				result = m_opl._0024Pyc(_1, m_opr2, m_operator);
 			}
 			return result;
 		}
@@ -107,35 +107,35 @@ public class AttachAction : BehaviorNode
 
 	protected ActionConfig m_ActionConfig;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
-		m_ActionConfig._0024ruc(_1);
+		base._0024lYc(_1, _1, _1);
+		m_ActionConfig._0024nYc(_1);
 	}
 
-	public override bool _0024Puc(Agent _1)
-	{
-		bool flag = m_ActionConfig._0024hd(_1);
-		if (!flag)
-		{
-			EBTStatus eBTStatus = EBTStatus.BT_INVALID;
-			flag = EBTStatus.BT_SUCCESS == _0024Uuc(_1, eBTStatus);
-		}
-		return flag;
-	}
-
-	public virtual bool _0024quc(Agent _1, EBTStatus _1)
+	public override bool _0024LYc(Agent _1)
 	{
 		bool flag = m_ActionConfig._0024hd(_1);
 		if (!flag)
 		{
 			EBTStatus eBTStatus = EBTStatus.BT_INVALID;
-			flag = EBTStatus.BT_SUCCESS == _0024Uuc(_1, eBTStatus);
+			flag = EBTStatus.BT_SUCCESS == _0024QYc(_1, eBTStatus);
 		}
 		return flag;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	public virtual bool _0024mYc(Agent _1, EBTStatus _1)
+	{
+		bool flag = m_ActionConfig._0024hd(_1);
+		if (!flag)
+		{
+			EBTStatus eBTStatus = EBTStatus.BT_INVALID;
+			flag = EBTStatus.BT_SUCCESS == _0024QYc(_1, eBTStatus);
+		}
+		return flag;
+	}
+
+	protected override BehaviorTask _0024MYc()
 	{
 		return null;
 	}

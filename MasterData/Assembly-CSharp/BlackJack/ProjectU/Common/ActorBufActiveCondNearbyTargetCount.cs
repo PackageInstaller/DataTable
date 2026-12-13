@@ -25,10 +25,10 @@ public class ActorBufActiveCondNearbyTargetCount : ActorBufActiveCondBase
 		_0024Ah = _1.CondParam5 > 0;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		int num = ActorBufTargetFilter._0024TT(_1._0024El(), battleActorChar, _0024zG, _0024ZG, _1, _0024Ah);
-		return PropertyCompare._0024Lf(_0024YG, num, _0024ah);
+		int num = ActorBufTargetFilter._0024tT(_1._0024El(), battleActorChar, _0024zG, _0024ZG, _1, _0024Ah);
+		return PropertyCompare._0024mf(_0024YG, num, _0024ah);
 	}
 }

@@ -22,7 +22,7 @@ public class GameObjectHideBehaviour : TimelineBehaviourEx
 			GameObjectHideClip gameObjectHideClip = m_clip as GameObjectHideClip;
 			if (gameObjectHideClip != null)
 			{
-				Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, _1: false);
+				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, _1: false);
 			}
 		}
 	}
@@ -35,7 +35,7 @@ public class GameObjectHideBehaviour : TimelineBehaviourEx
 			GameObjectHideClip gameObjectHideClip = m_clip as GameObjectHideClip;
 			if (gameObjectHideClip != null)
 			{
-				Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, _1: true);
+				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, _1: true);
 			}
 			m_isPlayed = true;
 		}

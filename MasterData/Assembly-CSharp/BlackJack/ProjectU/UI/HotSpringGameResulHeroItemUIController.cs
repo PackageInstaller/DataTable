@@ -51,7 +51,7 @@ public class HotSpringGameResulHeroItemUIController : UIControllerBase
 	public void PlayShowAnim()
 	{
 		m_showUIStateCtrl.SetToUIStateExtra("1stShow");
-		int feeling = GameStaticVar.gamePlayer._0024ZSd(m_roleInteractInfo.RoleId).Feeling;
+		int feeling = GameStaticVar.gamePlayer._0024eXd(m_roleInteractInfo.RoleId).Feeling;
 		StartCoroutine(IncreaseHeartFill(0f, feeling));
 		StartCoroutine(IncreaseFeelingNumber(0f, m_roleInteractInfo.Feeling));
 	}
@@ -77,7 +77,7 @@ public class HotSpringGameResulHeroItemUIController : UIControllerBase
 
 	private IEnumerator IncreaseHeartFill(float _1, float _1)
 	{
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024BxD();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
 		int maxFeeling = configDataHotSpringGameInfo.MaxFeeling;
 		float num = 1f;
 		float increasePerSecond = (_1 - _1) / num;

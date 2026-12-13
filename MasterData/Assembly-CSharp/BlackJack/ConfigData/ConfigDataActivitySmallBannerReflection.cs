@@ -12,7 +12,7 @@ public static class ConfigDataActivitySmallBannerReflection
 
 	static ConfigDataActivitySmallBannerReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhQWN0aXZpdHlTbWFsbEJhbm5lci5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iTgodQ29uZmlnRGF0YUFjdGl2aXR5U21hbGxCYW5u\n            ZXISCgoCSUQYAiABKAUSDQoFSW1hZ2UYAyABKAkSEgoKQWN0aXZpdHlJZBgE\n            IAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhQWN0aXZpdHlTbWFsbEJhbm5lci5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iTgodQ29uZmlnRGF0YUFjdGl2aXR5U21hbGxCYW5u\r\n            ZXISCgoCSUQYAiABKAUSDQoFSW1hZ2UYAyABKAkSEgoKQWN0aXZpdHlJZBgE\r\n            IAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

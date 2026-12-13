@@ -63,8 +63,8 @@ public class NormalBannerUICtrl : BaseBannerUICtrl
 		if (m_txtTime != null)
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			DateTime dateTime = playerContext.GamePlayer._0024HRD(_1.ID);
-			DateTime dateTime2 = playerContext.GamePlayer._0024hRD(_1.ID);
+			DateTime dateTime = playerContext.GamePlayer._0024zWD(_1.ID);
+			DateTime dateTime2 = playerContext.GamePlayer._0024YWD(_1.ID);
 			if (dateTime != DateTime.MinValue && dateTime2 != DateTime.MinValue && dateTime != DateTime.MaxValue && dateTime2 != DateTime.MaxValue)
 			{
 				m_txtTime.text = $"{UIUtility.DateTimeToStringNoYear(dateTime2)}-{UIUtility.DateTimeToStringNoYear(dateTime)}";
@@ -78,8 +78,8 @@ public class NormalBannerUICtrl : BaseBannerUICtrl
 		m_descButton.SetActiveSafely(_1: false);
 		if (m_poolCardCfg.PoolType == CardPoolType.CardPoolType_Activity)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024hvD(m_poolCardCfg.ID);
-			if (iLBOperationalActivityBase != null && ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024dCe()) != null)
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024Yae(m_poolCardCfg.ID);
+			if (iLBOperationalActivityBase != null && ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024pIe()) != null)
 			{
 				m_descButton.SetActiveSafely(_1: true);
 			}
@@ -109,8 +109,8 @@ public class NormalBannerUICtrl : BaseBannerUICtrl
 
 	private void OnDescButtonClick(UIControllerBase _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024hvD(m_poolCardCfg.ID);
-		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase?._0024dCe() ?? 0);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024Yae(m_poolCardCfg.ID);
+		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase?._0024pIe() ?? 0);
 		if (configDataOperationalActivityDescription != null)
 		{
 			FunctionDescUITask.StartTask(configDataOperationalActivityDescription);

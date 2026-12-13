@@ -74,12 +74,12 @@ public class GodDemonChangeJoinSlotCharUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra(text);
 		if (_1 != null)
 		{
-			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1._0024gbC()));
+			m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1._0024cFC()));
 			m_propertyWeak.ChangeSprite();
-			int num = _1?._0024ReC() ?? 0;
-			m_heroImg.sprite = AssetUtility.GetSprite(_1._0024mGd().GetCharacterCircleHeadIconPath(num));
-			UIUtility.SetCircleRarityImgByCharId(_1._0024QeC(), _1._0024IbC(), m_qualityImg);
-			GameObjectUtility.SetGameObjectChildrenActiveCount(m_starGroup, _1._0024FbC());
+			int num = _1?._0024NIC() ?? 0;
+			m_heroImg.sprite = AssetUtility.GetSprite(_1._0024Old().GetCharacterCircleHeadIconPath(num));
+			UIUtility.SetCircleRarityImgByCharId(_1._0024MIC(), _1._0024EFC(), m_qualityImg);
+			GameObjectUtility.SetGameObjectChildrenActiveCount(m_starGroup, _1._0024BFC());
 		}
 	}
 

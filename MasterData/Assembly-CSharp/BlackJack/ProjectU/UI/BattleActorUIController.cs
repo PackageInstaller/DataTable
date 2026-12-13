@@ -92,7 +92,7 @@ public class BattleActorUIController : UIControllerBase
 
 	public void UpdateAndShowActorBaseUI(BattleActorInfo _1)
 	{
-		if (BattleStaticVar.mainBattle._0024twA() <= 0)
+		if (BattleStaticVar.mainBattle._0024UwA() <= 0)
 		{
 			m_actorInfo = _1;
 			if (m_actorInfo == null)
@@ -108,7 +108,7 @@ public class BattleActorUIController : UIControllerBase
 
 	private void SetCommonUIState(CommonUIStateController _1, bool _1, bool _1, bool _1)
 	{
-		if (!((BattleStaticVar.mainBattle._0024twA() > 0) & _1))
+		if (!((BattleStaticVar.mainBattle._0024UwA() > 0) & _1))
 		{
 			m_actorHeadButton.interactable = _1;
 			_1.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1, delegate
@@ -139,7 +139,7 @@ public class BattleActorUIController : UIControllerBase
 		m_headGroupState.SetToUIStateExtra(text);
 		m_bloodBar.value = (float)_1.Hp * 1f / (float)_1.MaxHp;
 		m_bloodText.text = $"{_1.Hp}/{_1.MaxHp}";
-		m_shieldBar.SetActiveSafely(_1._0024ntb());
+		m_shieldBar.SetActiveSafely(_1._0024Rtb());
 		m_shieldBar.value = ((_1.MaxShield == 0) ? 0f : ((float)_1.Shield * 1f / (float)_1.MaxShield));
 		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, _1.Shield, _1.ShieldLifeTime);
 		m_shieldTextValue.text = $"{_1.Shield}/{_1.MaxShield}";
@@ -152,14 +152,14 @@ public class BattleActorUIController : UIControllerBase
 				m_shiBar.value = (float)_1.RiderShi * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(_1.CharacterId);
 			}
 		}
-		if (!_1._0024vtb())
+		if (!_1._0024Ztb())
 		{
 			m_beastActionPointBar.SetActiveSafely(_1: false);
 			return;
 		}
 		m_beastActionPointBar.SetActiveSafely(_1: true);
-		m_beastActionPointBar.value = (float)_1._0024UTb() * 1f / (float)_1._0024vTb();
-		m_beastActionPointText.text = $"{_1._0024UTb()}/{_1._0024vTb()}";
+		m_beastActionPointBar.value = (float)_1._0024zTb() * 1f / (float)_1._0024ZTb();
+		m_beastActionPointText.text = $"{_1._0024zTb()}/{_1._0024ZTb()}";
 	}
 
 	private void OnBufDetailClick()

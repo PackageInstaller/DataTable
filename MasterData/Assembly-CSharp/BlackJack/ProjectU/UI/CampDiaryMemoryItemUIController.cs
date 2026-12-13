@@ -39,8 +39,8 @@ public class CampDiaryMemoryItemUIController : UIControllerBase
 	public void ShowView(ConfigDataOperationInCamp _1)
 	{
 		m_campConf = _1;
-		bool flag = m_playerContext.GamePlayer._0024cGD(_1.ID);
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.Title2StrKey);
+		bool flag = m_playerContext.GamePlayer._0024ALD(_1.ID);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.Title2StrKey);
 		m_panelState.SetToUIStateExtra("Plot");
 		CommonUIStateController component = m_clickButton.GetComponent<CommonUIStateController>();
 		if (flag)
@@ -55,8 +55,8 @@ public class CampDiaryMemoryItemUIController : UIControllerBase
 		m_nameText.text = "----------";
 		m_nameText.color = m_color2;
 		int _2 = 0;
-		bool flag2 = m_playerContext.GamePlayer._0024kkD(_1.DisappearCondition, out _2);
-		m_playerContext.GamePlayer._0024kkD(_1.AppearCondition, out _2);
+		bool flag2 = m_playerContext.GamePlayer._0024aPD(_1.DisappearCondition, out _2);
+		m_playerContext.GamePlayer._0024aPD(_1.AppearCondition, out _2);
 		if (flag2)
 		{
 			m_labelImage.SetToUIStateExtra("MutuallyExclusive");

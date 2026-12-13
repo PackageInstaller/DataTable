@@ -210,12 +210,12 @@ public sealed class BagGiftUITask(string _1) : UITask(typeof(BagGiftUITask).Name
 		}
 		else if (m_userType == ItemUseType.Store && m_item.ItemConfig.FunType == ItemFunType.ItemFunType_SelfSelectedBox && m_fixStoreItem != null)
 		{
-			Debug.Log($"BagGiftUITask OnItemClick Store itemId:{num} index:{index}, boxItemId:{m_item.m_itemId}, storeItemId:{m_fixStoreItem._0024JHb()}");
-			DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024Jpd() : DateTime.Now);
+			Debug.Log($"BagGiftUITask OnItemClick Store itemId:{num} index:{index}, boxItemId:{m_item.m_itemId}, storeItemId:{m_fixStoreItem._0024mHb()}");
+			DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024NTd() : DateTime.Now);
 			List<int> list = new List<int>();
-			list.Add(m_fixStoreItem._0024JHb());
-			list.Add(m_fixStoreItem._0024lHb(dateTime));
-			list.Add((int)m_fixStoreItem._0024KHb());
+			list.Add(m_fixStoreItem._0024mHb());
+			list.Add(m_fixStoreItem._0024NHb(dateTime));
+			list.Add((int)m_fixStoreItem._0024nHb());
 			BagUseDescUITask.StartUITask(_1, m_item, ItemUseType.Store, () =>
 			{
 				OnBuyTreasureItem(index);

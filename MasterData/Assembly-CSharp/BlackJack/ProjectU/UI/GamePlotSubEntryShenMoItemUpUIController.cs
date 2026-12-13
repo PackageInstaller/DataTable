@@ -68,9 +68,9 @@ internal class GamePlotSubEntryShenMoItemUpUIController : GamePlotSubEntryShenMo
 	{
 		if (m_redPoint != null)
 		{
-			m_redPoint._0024Dpb(0, _1, _1: false);
-			m_redPoint._0024Dpb(1, ItemInfoId, _1: false);
-			m_redPoint._0024cpb();
+			m_redPoint._0024hpb(0, _1, _1: false);
+			m_redPoint._0024hpb(1, ItemInfoId, _1: false);
+			m_redPoint._0024Fpb();
 		}
 	}
 }

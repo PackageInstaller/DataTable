@@ -312,7 +312,7 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 	private void UpdateForgeBtnState(CharacterDetailDataType _1)
 	{
 		SoulIntensifyUITask.UpdateSoulLvLimit();
-		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SoulStarUp, out var _) || _1 != CharacterDetailDataType.Normal)
+		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SoulStarUp, out var _) || _1 != CharacterDetailDataType.Normal)
 		{
 			CommonUIStateController component = m_forgeButton.GetComponent<CommonUIStateController>();
 			if (component != null)
@@ -480,7 +480,7 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		}
 		m_lockstate.SetActiveSafely(_1: true);
 		m_lockstate.SetToUIStateExtra(_1.IsLocked ? "Lock" : "Unlock");
-		bool flag = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZCD(_1.InstanceId) > 0;
+		bool flag = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024yHD(_1.InstanceId) > 0;
 		bool flag2 = !_1.IsLocked && !flag;
 		m_refusestate.gameObject.SetActiveSafely(flag2);
 		if (flag2)
@@ -534,7 +534,7 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 					PropertyItemCtrl propertyItemCtrl2 = m_PropItems.CreateItem();
 					CommonPropertyInfo commonPropertyInfo = _1.AdvanceProperties.get_Item(i2);
 					KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = source.FirstOrDefault((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair4) => keyValuePair4.Value.UnlockCount > i2);
-					int num = GameStaticVar.gamePlayer._0024ddD(_1, (int)commonPropertyInfo.Id);
+					int num = GameStaticVar.gamePlayer._0024BiD(_1, (int)commonPropertyInfo.Id);
 					if (keyValuePair.Value != null)
 					{
 						propertyItemCtrl2.ShowProp(commonPropertyInfo, Fix64.One, i2 < configDataSoulLevelInfo.UnlockCount, _1: true, keyValuePair.Value.ID, 0, num);
@@ -576,16 +576,16 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		ConfigDataItemInfo itemConfig = _1.ItemConfig;
 		m_soulstoneItemCtrl.ShowInfo(_1);
 		m_curItemInfo = _1;
-		m_nameText.text = ConfigDataUtils._0024kGb(itemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(itemConfig.ItemNameStrKey);
 		m_equipText.SetActiveSafely(_1 == eBottomState.Equip);
 		m_planText.SetActiveSafely(_1 == eBottomState.Merge || _1 == eBottomState.Plan);
 		if (m_equipText.activeSelf)
 		{
-			m_equipTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulInEquip);
+			m_equipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulInEquip);
 		}
 		else if (_1)
 		{
-			m_equipTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPreviewMaxLv);
+			m_equipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPreviewMaxLv);
 		}
 		else
 		{
@@ -594,10 +594,10 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		switch (_1)
 		{
 		case eBottomState.Plan:
-			m_txtPlan.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPlanUI1);
+			m_txtPlan.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPlanUI1);
 			break;
 		case eBottomState.Merge:
-			m_txtPlan.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulMergeUI1);
+			m_txtPlan.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulMergeUI1);
 			break;
 		}
 		UpdateJobBar(_1);
@@ -636,7 +636,7 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 	public void ShowSuitProp(WeaponInfo _1, int _1, CharacterDetailDataType _1, SoulItemInfo _1 = null)
 	{
 		_ = GameManager.Instance.PlayerContext;
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(_1, _1.CharacterId)._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(_1, _1.CharacterId)._0024gMd();
 		SoulItemInfo soulItemInfo = ((_1 != null) ? _1 : array[_1].Value);
 		int _2 = 0;
 		m_suitRoot.SetActiveSafely(_1: false);
@@ -715,12 +715,12 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 				m_suitStateActiveObj.SetActiveSafely(_1: true);
 				m_suitActiveText.gameObject.SetActiveSafely(_1: false);
 			}
-			SoulUIUtil.ShowSuitText(m_suitItem1State, m_suitText1, ConfigDataUtils._0024kGb(_1.TweDesStrKey), _1 >= 2);
-			SoulUIUtil.ShowSuitText(m_suitItem2State, m_suitText2, ConfigDataUtils._0024kGb(_1.ThreeDesStrKey), _1 >= 3);
+			SoulUIUtil.ShowSuitText(m_suitItem1State, m_suitText1, ConfigDataUtils._0024MGb(_1.TweDesStrKey), _1 >= 2);
+			SoulUIUtil.ShowSuitText(m_suitItem2State, m_suitText2, ConfigDataUtils._0024MGb(_1.ThreeDesStrKey), _1 >= 3);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DidNotFillIn);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DidNotFillIn);
 			Text suitText = m_suitText1;
 			string text2 = (m_suitText2.text = text + " ");
 			suitText.text = text2;
@@ -900,16 +900,16 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 					bool flag = false;
 					if (itemDiscardNetTask2.m_isDiscard)
 					{
-						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bvD(m_curItemInfo.InstanceId);
+						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Sae(m_curItemInfo.InstanceId);
 						if (list != null && list.Count > 0)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 							flag = true;
 						}
 					}
 					if (!flag)
 					{
-						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip2));
+						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
 					}
 				}
 				else

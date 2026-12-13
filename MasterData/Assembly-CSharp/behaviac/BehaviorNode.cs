@@ -55,8 +55,8 @@ public abstract class BehaviorNode
 
 	public BehaviorTask _0024pd()
 	{
-		BehaviorTask behaviorTask = _0024Quc();
-		behaviorTask._0024Wuc(this);
+		BehaviorTask behaviorTask = _0024MYc();
+		behaviorTask._0024SYc(this);
 		return behaviorTask;
 	}
 
@@ -128,28 +128,28 @@ public abstract class BehaviorNode
 		}
 	}
 
-	public virtual bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public virtual bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		return true;
 	}
 
-	public virtual bool _0024suc()
+	public virtual bool _0024oYc()
 	{
 		return false;
 	}
 
 	protected static BehaviorNode _0024Sd(string _1)
 	{
-		return Workspace.Instance._0024XE(_1);
+		return Workspace.Instance._0024yE(_1);
 	}
 
-	protected virtual void _0024puc(int _1, string _1, List<property_t> _1)
+	protected virtual void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
 		string text = _0024AD().Replace(".", "::");
 		Workspace.Instance._0024CE(text, _1);
 	}
 
-	protected virtual void _0024Suc(int _1, string _1, SecurityElement _1)
+	protected virtual void _0024OYc(int _1, string _1, SecurityElement _1)
 	{
 	}
 
@@ -181,7 +181,7 @@ public abstract class BehaviorNode
 					{
 						BehaviorNode behaviorNode = _0024vd(_1, child, _1);
 						flag |= behaviorNode.m_bHasEvents;
-						_0024uuc(behaviorNode);
+						_0024qYc(behaviorNode);
 					}
 				}
 				else if (child.Tag == "attachment")
@@ -191,7 +191,7 @@ public abstract class BehaviorNode
 			}
 			if (_2.Count > 0)
 			{
-				_0024puc(_1, _1, _2);
+				_0024lYc(_1, _1, _2);
 			}
 		}
 		m_bHasEvents |= flag;
@@ -236,7 +236,7 @@ public abstract class BehaviorNode
 					break;
 				}
 				behaviorNode._0024td(_1: false, _1, _1, _1);
-				_0024Tuc(behaviorNode, flag, flag2, flag3);
+				_0024PYc(behaviorNode, flag, flag2, flag3);
 				_1 |= behaviorNode is Event;
 			}
 			return _1;
@@ -284,7 +284,7 @@ public abstract class BehaviorNode
 					{
 						if (child.Tag == "par")
 						{
-							_0024Suc(_1, _1, child);
+							_0024OYc(_1, _1, child);
 						}
 					}
 				}
@@ -323,7 +323,7 @@ public abstract class BehaviorNode
 		}
 		if (list.Count > 0)
 		{
-			_0024puc(_1, _1, list);
+			_0024lYc(_1, _1, list);
 		}
 		_1._0024ld(_1: false);
 	}
@@ -333,7 +333,7 @@ public abstract class BehaviorNode
 		_1._0024Kd();
 		for (BsonDeserizer.BsonTypes bsonTypes = _1._0024Ld(); bsonTypes == BsonDeserizer.BsonTypes.BT_ParElement; bsonTypes = _1._0024Ld())
 		{
-			_0024tuc(_1, _1, _1);
+			_0024pYc(_1, _1, _1);
 		}
 		_1._0024ld(_1: false);
 	}
@@ -343,7 +343,7 @@ public abstract class BehaviorNode
 		_1._0024Kd();
 		BehaviorNode behaviorNode = _0024yd(_1, _1, _1);
 		bool bHasEvents = behaviorNode.m_bHasEvents;
-		_0024uuc(behaviorNode);
+		_0024qYc(behaviorNode);
 		m_bHasEvents |= bHasEvents;
 		_1._0024ld(_1: false);
 	}
@@ -410,7 +410,7 @@ public abstract class BehaviorNode
 		return behaviorNode;
 	}
 
-	protected virtual void _0024tuc(int _1, string _1, BsonDeserizer _1)
+	protected virtual void _0024pYc(int _1, string _1, BsonDeserizer _1)
 	{
 	}
 
@@ -440,7 +440,7 @@ public abstract class BehaviorNode
 					bool flag2 = _1._0024Nd();
 					bool flag3 = _1._0024Nd();
 					behaviorNode._0024Xd(_1, _1, _1, flag3);
-					_0024Tuc(behaviorNode, flag, flag2, flag3);
+					_0024PYc(behaviorNode, flag, flag2, flag3);
 					m_bHasEvents |= behaviorNode is Event;
 				}
 			}
@@ -477,10 +477,10 @@ public abstract class BehaviorNode
 
 	public void _0024Zd(BehaviorNode _1, bool _1, bool _1)
 	{
-		_0024Tuc(_1, _1, _1, _1: false);
+		_0024PYc(_1, _1, _1, _1: false);
 	}
 
-	public virtual void _0024Tuc(BehaviorNode _1, bool _1, bool _1, bool _1)
+	public virtual void _0024PYc(BehaviorNode _1, bool _1, bool _1, bool _1)
 	{
 		if (_1)
 		{
@@ -534,7 +534,7 @@ public abstract class BehaviorNode
 		}
 	}
 
-	public virtual void _0024uuc(BehaviorNode _1)
+	public virtual void _0024qYc(BehaviorNode _1)
 	{
 		_1.m_parent = this;
 		if (m_children == null)
@@ -544,7 +544,7 @@ public abstract class BehaviorNode
 		m_children.Add(_1);
 	}
 
-	protected virtual EBTStatus _0024Uuc(Agent _1, EBTStatus _1)
+	protected virtual EBTStatus _0024QYc(Agent _1, EBTStatus _1)
 	{
 		return EBTStatus.BT_FAILURE;
 	}
@@ -602,7 +602,7 @@ public abstract class BehaviorNode
 				Precondition.EPhase phase = precondition.Phase;
 				if (ePhase == Precondition.EPhase.E_BOTH || phase == Precondition.EPhase.E_BOTH || phase == ePhase)
 				{
-					bool flag = precondition._0024Puc(_1);
+					bool flag = precondition._0024LYc(_1);
 					_0024dD(ref _2, ref _3, precondition, flag);
 				}
 			}
@@ -627,7 +627,7 @@ public abstract class BehaviorNode
 		}
 	}
 
-	public virtual void _0024vuc(Agent _1, Effector.EPhase _1)
+	public virtual void _0024rYc(Agent _1, Effector.EPhase _1)
 	{
 		if (_0024Ve == null || _0024Ve.Count == 0 || (_0024Ye == 0 && ((_1 == Effector.EPhase.E_SUCCESS && _0024Xe == 0) || (_1 == Effector.EPhase.E_FAILURE && _0024ye == 0))))
 		{
@@ -641,7 +641,7 @@ public abstract class BehaviorNode
 				Effector.EPhase phase = effector.Phase;
 				if (_1 == Effector.EPhase.E_BOTH || phase == Effector.EPhase.E_BOTH || phase == _1)
 				{
-					effector._0024Puc(_1);
+					effector._0024LYc(_1);
 				}
 			}
 		}
@@ -671,7 +671,7 @@ public abstract class BehaviorNode
 		return true;
 	}
 
-	public virtual bool _0024Puc(Agent _1)
+	public virtual bool _0024LYc(Agent _1)
 	{
 		return false;
 	}
@@ -680,7 +680,7 @@ public abstract class BehaviorNode
 	{
 		if (m_customCondition != null)
 		{
-			return m_customCondition._0024Puc(_1);
+			return m_customCondition._0024LYc(_1);
 		}
 		return false;
 	}
@@ -690,14 +690,14 @@ public abstract class BehaviorNode
 		m_customCondition = _1;
 	}
 
-	protected abstract BehaviorTask _0024Quc();
+	protected abstract BehaviorTask _0024MYc();
 
-	public virtual bool _0024Vuc(Agent _1)
+	public virtual bool _0024RYc(Agent _1)
 	{
 		return false;
 	}
 
-	public virtual bool _0024wuc(Agent _1)
+	public virtual bool _0024sYc(Agent _1)
 	{
 		return false;
 	}

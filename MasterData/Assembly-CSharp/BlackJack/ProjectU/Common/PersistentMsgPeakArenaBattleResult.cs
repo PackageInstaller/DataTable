@@ -6,48 +6,48 @@ namespace BlackJack.ProjectU.Common;
 public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 {
 	[CompilerGenerated]
-	private int _0024DnA;
+	private int _0024oNA;
 
 	[CompilerGenerated]
-	private int _0024enA;
+	private int _0024ONA;
 
 	[CompilerGenerated]
-	private bool _0024EnA;
+	private bool _0024pNA;
 
 	[CompilerGenerated]
-	private int _0024fnA;
+	private int _0024PNA;
 
 	[CompilerGenerated]
-	private int _0024FnA;
+	private int _0024qNA;
 
 	[CompilerGenerated]
-	private int _0024gnA;
+	private int _0024QNA;
 
 	[CompilerGenerated]
-	private BattleRecord _0024GnA;
+	private BattleRecord _0024rNA;
 
 	[CompilerGenerated]
-	private PeakArenaBattleReportInfo _0024hnA;
+	private PeakArenaBattleReportInfo _0024RNA;
 
 	[CompilerGenerated]
-	private BattleStatisticsInfo _0024HnA;
+	private BattleStatisticsInfo _0024sNA;
 
 	public List<BanPickInfo> BanPickInfos = new List<BanPickInfo>();
 
 	[CompilerGenerated]
-	private PeakArenaPlayerPlayOffInfo _0024inA;
+	private PeakArenaPlayerPlayOffInfo _0024SNA;
 
 	public int BattleTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024DnA;
+			return _0024oNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DnA = value;
+			_0024oNA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024enA;
+			return _0024ONA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024enA = value;
+			_0024ONA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024EnA;
+			return _0024pNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EnA = value;
+			_0024pNA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024fnA;
+			return _0024PNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fnA = value;
+			_0024PNA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024FnA;
+			return _0024qNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FnA = value;
+			_0024qNA = value;
 		}
 	}
 
@@ -112,12 +112,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024gnA;
+			return _0024QNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gnA = value;
+			_0024QNA = value;
 		}
 	}
 
@@ -126,12 +126,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024GnA;
+			return _0024rNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GnA = value;
+			_0024rNA = value;
 		}
 	}
 
@@ -140,12 +140,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024hnA;
+			return _0024RNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hnA = value;
+			_0024RNA = value;
 		}
 	}
 
@@ -154,12 +154,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024HnA;
+			return _0024sNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HnA = value;
+			_0024sNA = value;
 		}
 	}
 
@@ -168,12 +168,12 @@ public class PersistentMsgPeakArenaBattleResult : PersistentMsgBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024inA;
+			return _0024SNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024inA = value;
+			_0024SNA = value;
 		}
 	}
 

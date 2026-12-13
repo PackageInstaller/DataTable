@@ -28,21 +28,21 @@ public class ArenaEntryRedPointComponent : MonoBehaviour
 	public void UpdateRedPoint()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_ARENA, ArenaHelper._0024nDb(projectUPlayerContext.GamePlayer._0024KBD()) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA, PeakArenaUtils.IsPeakArenaShowRedPoint() ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ARENA, ArenaHelper._0024ODb(projectUPlayerContext.GamePlayer._0024jGD()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA, PeakArenaUtils.IsPeakArenaShowRedPoint() ? 1 : 0);
 		RefreshUI();
 	}
 
 	private void RegisteRedPointNotify()
 	{
-		Singleton<RedPointSystem>.Instance._0024lpb(RedPointSystem.E_UIList.E_MAIN_ARENA, OnRedPointChange);
-		Singleton<RedPointSystem>.Instance._0024lpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA, OnRedPointChange);
+		Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_ARENA, OnRedPointChange);
+		Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA, OnRedPointChange);
 	}
 
 	private void RemoveRedPointNotify()
 	{
-		Singleton<RedPointSystem>.Instance._0024Kpb(RedPointSystem.E_UIList.E_MAIN_ARENA, OnRedPointChange);
-		Singleton<RedPointSystem>.Instance._0024Kpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA, OnRedPointChange);
+		Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ARENA, OnRedPointChange);
+		Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA, OnRedPointChange);
 	}
 
 	private void OnRedPointChange(RedPointNode _1)
@@ -52,8 +52,8 @@ public class ArenaEntryRedPointComponent : MonoBehaviour
 
 	private void RefreshUI()
 	{
-		int num = Singleton<RedPointSystem>.Instance._0024mpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ARENA));
-		int num2 = Singleton<RedPointSystem>.Instance._0024mpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA));
+		int num = Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_ARENA));
+		int num2 = Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA));
 		int num3 = num + num2;
 		m_redPointImg.SetActiveSafely(num3 > 0);
 		if (m_redPointNumTxt != null && m_isShowPointNum)

@@ -78,7 +78,7 @@ public class CTriditionalStyleStoryUITask(string _1) : UITask(typeof(CTriditiona
 	{
 		bool flag = UnRealSeaManualUITask.HasCanStartLevel(_1);
 		CTriditionalStyleUtil.UpdateRedPoint();
-		int num = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_CTriditionalStyle);
+		int num = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_CTriditionalStyle);
 		if (!flag)
 		{
 			return num > 0;
@@ -88,7 +88,7 @@ public class CTriditionalStyleStoryUITask(string _1) : UITask(typeof(CTriditiona
 
 	public static CTriditionalStyleStoryUITask StartUITaskByActivityId(UIIntent _1, int _1, int _1 = 0, Action _1 = null, Action<bool> _1 = null)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
 		if (unrealSeaSettingIdByActivityId != 0)
 		{
@@ -194,7 +194,7 @@ public class CTriditionalStyleStoryUITask(string _1) : UITask(typeof(CTriditiona
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(m_selectLevelId);
 			ConfigDataUnrealSeaCTriditionalStyleLevelUIComplement configDataUnrealSeaCTriditionalStyleLevelUIComplement = ConfigDataLoader.Instance.GetConfigDataUnrealSeaCTriditionalStyleLevelUIComplement(m_selectLevelId);
-			bool flag = GameStaticVar.gamePlayer._0024WTD(m_selectLevelId);
+			bool flag = GameStaticVar.gamePlayer._0024ozD(m_selectLevelId);
 			bool flag2 = false;
 			if (flag)
 			{
@@ -250,11 +250,11 @@ public class CTriditionalStyleStoryUITask(string _1) : UITask(typeof(CTriditiona
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		int dayOfYear = UnnaturalTimeCalculator._0024RMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
@@ -366,7 +366,7 @@ public class CTriditionalStyleStoryUITask(string _1) : UITask(typeof(CTriditiona
 		Debug.Log("CTriditionalStyleStoryUITask.OnChallengeButtonClick");
 		if (CTriditionalStyleUtil.IsFuncOpen(_1: true))
 		{
-			CTriditionalStyleMainUITask.StartUITask(m_currIntent, GameStaticVar.gamePlayer._0024DgD().ID, () =>
+			CTriditionalStyleMainUITask.StartUITask(m_currIntent, GameStaticVar.gamePlayer._0024clD().ID, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(CTriditionalStyleMainUITask));
 				Stop();
@@ -412,7 +412,7 @@ public class CTriditionalStyleStoryUITask(string _1) : UITask(typeof(CTriditiona
 					configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next);
 					continue;
 				}
-				if (!GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID))
+				if (!GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
 				{
 					return configDataUnrealSeaLevelInfo.ID;
 				}
@@ -460,7 +460,7 @@ public class CTriditionalStyleStoryUITask(string _1) : UITask(typeof(CTriditiona
 		int num;
 		if (activityInfo != null)
 		{
-			num = (activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
+			num = (activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
 			if (num != 0)
 			{
 				goto IL_0030;

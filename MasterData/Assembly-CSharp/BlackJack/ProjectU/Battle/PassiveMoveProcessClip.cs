@@ -31,7 +31,7 @@ public class PassiveMoveProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		m_actor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessPassiveMove.m_owner._0024EbC());
+		m_actor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessPassiveMove.m_owner._0024AFC());
 		if (m_actor == null)
 		{
 			End();
@@ -43,7 +43,7 @@ public class PassiveMoveProcessClip : ActionProcessClip
 		{
 			m_actor.transform.position = posFollowGrid2D;
 			m_actor.BattleActorInfo.RawLocation = m_targetLocation;
-			m_actor.BattleActorInfo._0024jtb(m_targetLocation);
+			m_actor.BattleActorInfo._0024Ntb(m_targetLocation);
 			End();
 		}
 		else
@@ -52,7 +52,7 @@ public class PassiveMoveProcessClip : ActionProcessClip
 			m_actor.SetHorizontalMotionRootRatio(0f);
 			m_actor.SetVerticalMotionRootRatio(0f);
 			BattleActorInfoManager.Instance.UpdateBattleActorVisibleState();
-			Singleton<EventManager>.Instance._0024sNb(EventID.BattleSceneFogOfWarUpdate, isInstant);
+			Singleton<EventManager>.Instance._0024VNb(EventID.BattleSceneFogOfWarUpdate, isInstant);
 			BeforeStartTween();
 			DOTween.To(GetActorPos, SetActorPos, posFollowGrid2D, BattlePipelineTimeSetting.Instance.m_protectedForwardTime).OnUpdate(OnUpdateTween).OnComplete(OnEndTween);
 		}
@@ -72,14 +72,14 @@ public class PassiveMoveProcessClip : ActionProcessClip
 
 	protected override void OnEndClip()
 	{
-		Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(m_actionProcess.m_owner._0024EbC());
+		Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(m_actionProcess.m_owner._0024AFC());
 		base.OnEndClip();
 	}
 
 	private void OnEndTween()
 	{
 		m_actor.BattleActorInfo.RawLocation = m_targetLocation;
-		m_actor.BattleActorInfo._0024jtb(m_targetLocation);
+		m_actor.BattleActorInfo._0024Ntb(m_targetLocation);
 		if (isNeedHideActor)
 		{
 			BattleSceneActor battleSceneActor = m_actor as BattleSceneActor;

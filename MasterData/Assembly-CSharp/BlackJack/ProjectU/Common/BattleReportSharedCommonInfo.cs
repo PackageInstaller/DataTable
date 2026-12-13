@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class BattleReportSharedCommonInfo : BattleReportInfoBase
 {
 	[CompilerGenerated]
-	private PlayerSimpleInfo _0024qz;
+	private PlayerSimpleInfo _0024tz;
 
 	[CompilerGenerated]
-	private PlayerSimpleInfo _0024Qz;
+	private PlayerSimpleInfo _0024Tz;
 
 	[CompilerGenerated]
-	private BattleType _0024rz;
+	private BattleType _0024uz;
 
 	[CompilerGenerated]
-	private string _0024Rz;
+	private string _0024Uz;
 
 	public PlayerSimpleInfo DefenderInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024qz;
+			return _0024tz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qz = value;
+			_0024tz = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class BattleReportSharedCommonInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024Qz;
+			return _0024Tz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Qz = value;
+			_0024Tz = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class BattleReportSharedCommonInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024rz;
+			return _0024uz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rz = value;
+			_0024uz = value;
 		}
 	}
 
@@ -64,18 +64,18 @@ public class BattleReportSharedCommonInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024Rz;
+			return _0024Uz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Rz = value;
+			_0024Uz = value;
 		}
 	}
 
 	public override BattleRecordType BattleRecordType => BattleRecordType.Common;
 
-	public override string _0024ACd(string _1)
+	public override string _0024Chd(string _1)
 	{
 		if (_1 == AttackerInfo.UserId)
 		{
@@ -84,7 +84,7 @@ public class BattleReportSharedCommonInfo : BattleReportInfoBase
 		return AttackerInfo.Name;
 	}
 
-	public bool _0024iEb(string _1)
+	public bool _0024JEb(string _1)
 	{
 		return WinnerUserId == _1;
 	}

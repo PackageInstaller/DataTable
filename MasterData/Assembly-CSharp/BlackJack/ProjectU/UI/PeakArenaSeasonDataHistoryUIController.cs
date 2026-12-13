@@ -38,8 +38,8 @@ public class PeakArenaSeasonDataHistoryUIController : UIControllerBase
 
 	public void ShowUI()
 	{
-		int currentSeasonId = GameStaticVar.gamePlayer._0024xuD();
-		List<PeakArenaPlayerSeasonInfo> list = (from peakArenaPlayerSeasonInfo in GameStaticVar.gamePlayer._0024psD()
+		int currentSeasonId = GameStaticVar.gamePlayer._0024OZD();
+		List<PeakArenaPlayerSeasonInfo> list = (from peakArenaPlayerSeasonInfo in GameStaticVar.gamePlayer._0024GXD()
 			where peakArenaPlayerSeasonInfo.SeasonId != currentSeasonId
 			orderby peakArenaPlayerSeasonInfo.SeasonId descending
 			select peakArenaPlayerSeasonInfo).ToList();

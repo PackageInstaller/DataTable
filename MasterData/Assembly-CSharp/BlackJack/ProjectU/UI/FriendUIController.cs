@@ -306,8 +306,8 @@ public sealed class FriendUIController : UIControllerBase
 	public void SetFriendPanel(List<UserSummary> _1)
 	{
 		m_friendTypeObj.SetActiveSafely(_1: true);
-		m_friendTypeCount.text = _1.Count + "/" + ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
-		m_friendTypeTitle.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendTip1);
+		m_friendTypeCount.text = _1.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
+		m_friendTypeTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip1);
 		_1.Sort(FriendUIController_Sort);
 		SetBasicBigFriendInfo(m_friendScrollViewContent, _1, FriendInfoType.Friend);
 		if (FriendUITask.IsFriendshipGivingFunctionOpen())
@@ -327,8 +327,8 @@ public sealed class FriendUIController : UIControllerBase
 	public void SetAcrossServerFriendPanel(List<UserSummary> _1)
 	{
 		m_friendTypeObj.SetActiveSafely(_1: true);
-		m_friendTypeTitle.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendTip2);
-		m_friendTypeCount.text = _1.Count + "/" + ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
+		m_friendTypeTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendTip2);
+		m_friendTypeCount.text = _1.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFriendsCount);
 		_1.Sort(FriendUIController_Sort);
 		SetBasicBigFriendInfo(m_friendScrollViewContent, _1, FriendInfoType.AcrossServerFriend);
 		SetFriendshipPointButtonsVisible(_1: false);
@@ -350,7 +350,7 @@ public sealed class FriendUIController : UIControllerBase
 	{
 		m_addFriendPanelInputText.text = string.Empty;
 		ProjectUPlayerContext projectUPlayerContext = ((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext;
-		m_currentChannelID = projectUPlayerContext.GetBornChannelIdFromUserId(projectUPlayerContext.GamePlayer._0024PeD());
+		m_currentChannelID = projectUPlayerContext.GetBornChannelIdFromUserId(projectUPlayerContext.GamePlayer._0024ojD());
 		m_addFriendPanelServerNameText.text = LoginUITask.GetCurrentSelectServerInfo().m_serverName;
 		m_addFriendPanelServerNameText2.text = LoginUITask.GetCurrentSelectServerInfo().m_serverName;
 	}
@@ -362,7 +362,7 @@ public sealed class FriendUIController : UIControllerBase
 
 	public void SetShieldPanel(List<UserSummary> _1)
 	{
-		m_shieldPanelShieldCount.text = _1.Count + "/" + ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxBlacklist);
+		m_shieldPanelShieldCount.text = _1.Count + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxBlacklist);
 		SetBasicSmallFriendInfo(m_shieldPanelScrollViewContent, _1, FriendInfoType.Shield);
 		m_shieldPanelScrollView.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
 		m_shieldEmptyDesc.SetActiveSafely(_1.Count == 0);
@@ -589,14 +589,14 @@ public sealed class FriendUIController : UIControllerBase
 
 	private void SetSendAllFriendshipPointButtonState()
 	{
-		bool sendAllFriendshipPointButtonInteractable = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024jsd(out var );
+		bool sendAllFriendshipPointButtonInteractable = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024nWd(out var );
 		Debug.Log("设置‘全部赠送按钮’状态，CanGiveReputationAll " + );
 		SetSendAllFriendshipPointButtonInteractable(sendAllFriendshipPointButtonInteractable);
 	}
 
 	private void SetGetAllFriendshipPointButtonState()
 	{
-		bool flag = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024wOD(out var );
+		bool flag = (((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext).GamePlayer._0024muD(out var );
 		Debug.Log("设置‘全部领取按钮’状态，CanReceiveReputationAll " + );
 		bool flag2 = flag;
 		bool flag3 = flag;

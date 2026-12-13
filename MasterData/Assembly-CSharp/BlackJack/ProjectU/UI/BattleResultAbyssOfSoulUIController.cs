@@ -37,7 +37,7 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 
 	public void UpdateView(BattleResultDataCollection _1)
 	{
-		int num = _1.statInfo._0024mEb(GameStaticVar.gamePlayer._0024PeD());
+		int num = _1.statInfo._0024NEb(GameStaticVar.gamePlayer._0024ojD());
 		m_recordText.text = SoulAbyssUtility.GetFormatDamageNum(num);
 		int _2 = _1.preTotalBossDamage;
 		string _3 = string.Empty;
@@ -65,10 +65,10 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 			{
 				_3 = UIUtility.GetRarityStateName((Rarity)configDataSouShenBossChallengeInfo.DamageRewards.get_Item(count - 1).Rarity);
 			}
-			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024xYD();
+			SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
 			if (souShenGuildHallInfo != null)
 			{
-				_2 = souShenGuildHallInfo._0024SLb(abyssLevelId2)?.DamageMax ?? 0;
+				_2 = souShenGuildHallInfo._0024wLb(abyssLevelId2)?.DamageMax ?? 0;
 			}
 			break;
 		}
@@ -200,7 +200,7 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 		{
 			_1 = UIUtility.GetRarityStateName((Rarity)configDataXiyouBossChallengeInfo.DamageRewards.get_Item(count - 1).Rarity);
 		}
-		foreach (XiyouBossBattleInfo item in GameStaticVar.gamePlayer._0024NZD())
+		foreach (XiyouBossBattleInfo item in GameStaticVar.gamePlayer._0024KFe())
 		{
 			if (item.Id == abyssLevelId)
 			{
@@ -215,7 +215,7 @@ public class BattleResultAbyssOfSoulUIController : BattleResultProcessUIControll
 		_1 = string.Empty;
 		long num = _1;
 		m_recordText.text = SoulAbyssUtility.GetFormatDamageNum(num);
-		int num2 = GameStaticVar.gamePlayer._0024tfD();
+		int num2 = GameStaticVar.gamePlayer._0024RkD();
 		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num2);
 		int count = configDataBotGameEntryInfo.BattleRewardInfo.Count;
 		for (int i = 0; i < count; i++)

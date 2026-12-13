@@ -97,7 +97,7 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 		{
 			if (string.IsNullOrEmpty(m_saveKey))
 			{
-				string text = GameStaticVar.gamePlayer._0024PeD();
+				string text = GameStaticVar.gamePlayer._0024ojD();
 				m_saveKey = text + "_actBannerKey";
 			}
 			return m_saveKey;
@@ -243,8 +243,8 @@ public class ActivityBannerUIController : UIControllerBase, LoopScrollPrefabSour
 
 	private void LoadPlayConfig()
 	{
-		Interval = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SmallBannerInterval);
-		Duration = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SmallBannerDuration);
+		Interval = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SmallBannerInterval);
+		Duration = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SmallBannerDuration);
 		Total = Interval + Duration;
 	}
 

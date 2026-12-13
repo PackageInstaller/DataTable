@@ -12,7 +12,7 @@ public static class ConfigDataCharGodDemonLinkSlotInfoReflection
 
 	static ConfigDataCharGodDemonLinkSlotInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CihDb25maWdEYXRhQ2hhckdvZERlbW9uTGlua1Nsb3RJbmZvLnByb3RvEhRC\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\n            U3ViRGF0YURlZmluZS5wcm90byJYCiJDb25maWdEYXRhQ2hhckdvZERlbW9u\n            TGlua1Nsb3RJbmZvEgoKAklEGAIgASgFEhIKClVuTG9ja1N0YXIYAyABKAUS\n            EgoKUmF0aW9JbmZvcxgEIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CihDb25maWdEYXRhQ2hhckdvZERlbW9uTGlua1Nsb3RJbmZvLnByb3RvEhRC\r\n            bGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoT\r\n            U3ViRGF0YURlZmluZS5wcm90byJYCiJDb25maWdEYXRhQ2hhckdvZERlbW9u\r\n            TGlua1Nsb3RJbmZvEgoKAklEGAIgASgFEhIKClVuTG9ja1N0YXIYAyABKAUS\r\n            EgoKUmF0aW9JbmZvcxgEIAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

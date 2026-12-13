@@ -35,7 +35,7 @@ public struct SkinWareItemData
 	{
 		get
 		{
-			if (GameStaticVar.gamePlayer._0024MhD(ItemCfg.ID))
+			if (GameStaticVar.gamePlayer._0024CMD(ItemCfg.ID))
 			{
 				return false;
 			}

@@ -10,9 +10,9 @@ public class ActorBufClearFogInRange : ActorBufBase
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 		_0024sm();
 	}
 
@@ -40,27 +40,27 @@ public class ActorBufClearFogInRange : ActorBufBase
 		List<BattleGrid> list = null;
 		if (_0024Qm())
 		{
-			ActorSkillBase activeSkill = battleBase._0024SYC().ActiveSkill;
+			ActorSkillBase activeSkill = battleBase._0024Udd().ActiveSkill;
 			if (activeSkill != null)
 			{
-				list = activeSkill._0024cEA();
+				list = activeSkill._0024aEA();
 			}
 		}
 		else
 		{
-			BattleGrid battleGrid = m_owner._0024WbC();
+			BattleGrid battleGrid = m_owner._0024SFC();
 			SkillFormType skillFormType = _0024rm();
-			list = SkillFormHelper._0024By(battleBase, battleGrid, skillFormType);
+			list = SkillFormHelper._0024by(battleBase, battleGrid, skillFormType);
 		}
 		if (list == null || list.Count == 0)
 		{
 			return;
 		}
-		int num = battleBase._0024gUC() + _0024Rm();
-		IBattleCompMap battleCompMap = battleBase._0024OyC();
+		int num = battleBase._0024izC() + _0024Rm();
+		IBattleCompMap battleCompMap = battleBase._0024QCd();
 		foreach (BattleGrid item in list)
 		{
-			battleCompMap._0024qZc(item, num);
+			battleCompMap._0024LeC(item, num);
 		}
 	}
 }

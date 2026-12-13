@@ -73,7 +73,7 @@ public sealed class ConfigDataCharacterLocationData : IMessage<ConfigDataCharact
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterLocationData()

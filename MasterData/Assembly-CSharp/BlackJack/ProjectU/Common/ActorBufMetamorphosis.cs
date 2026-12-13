@@ -9,10 +9,10 @@ public class ActorBufMetamorphosis : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024sbC(_0024bP());
-		_0024El()._0024Oab(m_owner, _0024bP());
+		m_owner._0024oFC(_0024bP());
+		_0024El()._0024qab(m_owner, _0024bP());
 	}
 
 	protected int _0024bP()

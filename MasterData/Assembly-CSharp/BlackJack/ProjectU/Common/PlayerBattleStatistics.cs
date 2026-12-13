@@ -15,14 +15,14 @@ public class PlayerBattleStatistics
 		}
 		if (ChacterBattleStatisticsInfos.Count != playerBattleStatistics.ChacterBattleStatisticsInfos.Count)
 		{
-			DebugUtility._0024Pdb("PlayerBattleStatistics length not match, src:{0} dest:{1}", ChacterBattleStatisticsInfos.Count, playerBattleStatistics.ChacterBattleStatisticsInfos.Count);
+			DebugUtility._0024rdb("PlayerBattleStatistics length not match, src:{0} dest:{1}", ChacterBattleStatisticsInfos.Count, playerBattleStatistics.ChacterBattleStatisticsInfos.Count);
 			foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in ChacterBattleStatisticsInfos)
 			{
-				DebugUtility._0024Pdb("src char info:{0}", JsonConvert.SerializeObject(chacterBattleStatisticsInfo));
+				DebugUtility._0024rdb("src char info:{0}", JsonConvert.SerializeObject(chacterBattleStatisticsInfo));
 			}
 			foreach (CharacterBattleStatistics chacterBattleStatisticsInfo2 in playerBattleStatistics.ChacterBattleStatisticsInfos)
 			{
-				DebugUtility._0024Pdb("dest char info:{0}", JsonConvert.SerializeObject(chacterBattleStatisticsInfo2));
+				DebugUtility._0024rdb("dest char info:{0}", JsonConvert.SerializeObject(chacterBattleStatisticsInfo2));
 			}
 			return false;
 		}
@@ -33,13 +33,13 @@ public class PlayerBattleStatistics
 			CharacterBattleStatistics characterBattleStatistics = playerBattleStatistics.ChacterBattleStatisticsInfos.Find((CharacterBattleStatistics characterBattleStatistics2) => characterBattleStatistics2.CharId == charId && characterBattleStatistics2.MasterCharId == masterCharId);
 			if (characterBattleStatistics == null)
 			{
-				DebugUtility._0024Pdb("PlayerBattleStatistics not contain charId, charId={0}, masterCharId={1}", charId, masterCharId);
+				DebugUtility._0024rdb("PlayerBattleStatistics not contain charId, charId={0}, masterCharId={1}", charId, masterCharId);
 				return false;
 			}
 			if (!chacterBattleStatisticsInfo3.Equals(characterBattleStatistics))
 			{
-				DebugUtility._0024Pdb("src char info:{0}", JsonConvert.SerializeObject(chacterBattleStatisticsInfo3));
-				DebugUtility._0024Pdb("dest char info:{0}", JsonConvert.SerializeObject(characterBattleStatistics));
+				DebugUtility._0024rdb("src char info:{0}", JsonConvert.SerializeObject(chacterBattleStatisticsInfo3));
+				DebugUtility._0024rdb("dest char info:{0}", JsonConvert.SerializeObject(characterBattleStatistics));
 				return false;
 			}
 		}

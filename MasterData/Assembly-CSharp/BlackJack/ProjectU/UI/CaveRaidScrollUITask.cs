@@ -312,26 +312,26 @@ public class CaveRaidScrollUITask : UITask
 
 	private void RegisterListener()
 	{
-		GameStaticVar.gamePlayer._0024jkd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024nNb<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
-		Singleton<EventManager>.Instance._0024MNb(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
-		Singleton<EventManager>.Instance._0024NNb<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024mOd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024QNb<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
+		Singleton<EventManager>.Instance._0024qNb(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
+		Singleton<EventManager>.Instance._0024rNb<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		GameStaticVar.gamePlayer._0024Jkd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024PNb<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
-		Singleton<EventManager>.Instance._0024pNb(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
-		Singleton<EventManager>.Instance._0024qNb<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024MOd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024tNb<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
+		Singleton<EventManager>.Instance._0024SNb(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
+		Singleton<EventManager>.Instance._0024TNb<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	protected override void UpdateView()
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_info = Singleton<UnchartedManager>.Instance.GetGroupItem(GameFunctionType.GameFunctionType_Mountain, projectUPlayerContext.GamePlayer._0024Ytd()) as CaveRaidInfo;
+		m_info = Singleton<UnchartedManager>.Instance.GetGroupItem(GameFunctionType.GameFunctionType_Mountain, projectUPlayerContext.GamePlayer._0024Iyd()) as CaveRaidInfo;
 		m_processerContext.uiTask = this;
 		m_processerContext.isSkipping = m_needJump;
 		m_processerContext.collection = m_collection;
@@ -549,7 +549,7 @@ public class CaveRaidScrollUITask : UITask
 
 	private void OnReconnectPlayerInfoInitEnd()
 	{
-		if (State == TaskState.Running && GameStaticVar.gamePlayer._0024CTd() == MountainSeasonState.NotStart)
+		if (State == TaskState.Running && GameStaticVar.gamePlayer._0024Myd() == MountainSeasonState.NotStart)
 		{
 			HandleReturn();
 		}
@@ -741,7 +741,7 @@ public class CaveRaidScrollUITask : UITask
 
 	private void OnActorListItemClicked(CaveRaidActorUIController _1)
 	{
-		if (GameStaticVar.gamePlayer._0024bTd().TryGetValue(_1.actorId, out var value) && ConfigDataLoader.Instance.GetConfigDataActorBufInfo(value) != null)
+		if (GameStaticVar.gamePlayer._0024lyd().TryGetValue(_1.actorId, out var value) && ConfigDataLoader.Instance.GetConfigDataActorBufInfo(value) != null)
 		{
 			m_buffTipCtrl.UpdateView(value, _1.transform as RectTransform);
 		}
@@ -814,7 +814,7 @@ public class CaveRaidScrollUITask : UITask
 	private void StartProcesser()
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_info.UpdateState(projectUPlayerContext.GamePlayer._0024cTd());
+		m_info.UpdateState(projectUPlayerContext.GamePlayer._0024myd());
 		m_groupProcesser = new CaveRaidProcesserChapterGroup();
 		m_groupProcesser.info = m_info;
 		m_groupProcesser.Start(m_processerContext, OnProcessEnd);

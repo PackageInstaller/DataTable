@@ -24,19 +24,19 @@ public class CharInstanceInnerPowerInfo
 		}
 		if (charInstanceInnerPowerInfo.Branch2Level.Count != Branch2Level.Count)
 		{
-			DebugUtility._0024Pdb("CharInstanceInnerPowerInfo::Equals Branch2Level.Count:{0} other.Branch2Level.Count:{1}", Branch2Level.Count, charInstanceInnerPowerInfo.Branch2Level.Count);
+			DebugUtility._0024rdb("CharInstanceInnerPowerInfo::Equals Branch2Level.Count:{0} other.Branch2Level.Count:{1}", Branch2Level.Count, charInstanceInnerPowerInfo.Branch2Level.Count);
 			return false;
 		}
 		foreach (KeyValuePair<InnerPowerBranch, int> item in Branch2Level)
 		{
 			if (!charInstanceInnerPowerInfo.Branch2Level.ContainsKey(item.Key))
 			{
-				DebugUtility._0024Pdb("CharInstanceInnerPowerInfo::Equals !other.Branch2Level.ContainsKey(branch.Key)");
+				DebugUtility._0024rdb("CharInstanceInnerPowerInfo::Equals !other.Branch2Level.ContainsKey(branch.Key)");
 				return false;
 			}
 			if (charInstanceInnerPowerInfo.Branch2Level.get_Item(item.Key) != item.Value)
 			{
-				DebugUtility._0024Pdb("CharInstanceInnerPowerInfo::Equals breach{0} this:{1} other:{2}", item.Key, item.Value, charInstanceInnerPowerInfo.Branch2Level.get_Item(item.Key));
+				DebugUtility._0024rdb("CharInstanceInnerPowerInfo::Equals breach{0} this:{1} other:{2}", item.Key, item.Value, charInstanceInnerPowerInfo.Branch2Level.get_Item(item.Key));
 				return false;
 			}
 		}
@@ -52,14 +52,14 @@ public class CharInstanceInnerPowerInfo
 		return base.GetHashCode();
 	}
 
-	public CharInstanceInnerPowerInfo _0024TFb()
+	public CharInstanceInnerPowerInfo _0024wFb()
 	{
 		CharInstanceInnerPowerInfo charInstanceInnerPowerInfo = new CharInstanceInnerPowerInfo();
 		foreach (KeyValuePair<InnerPowerBranch, int> item in Branch2Level)
 		{
 			charInstanceInnerPowerInfo.Branch2Level.set_Item(item.Key, item.Value);
 		}
-		charInstanceInnerPowerInfo.InnerForceInfo = InnerForceInfo._0024uFb();
+		charInstanceInnerPowerInfo.InnerForceInfo = InnerForceInfo._0024WFb();
 		return charInstanceInnerPowerInfo;
 	}
 }

@@ -79,11 +79,11 @@ public class UnRealSeaBookCoverUICtrl_ZhongQiuOB33 : UIControllerBase
 		string text2 = string.Empty;
 		if (_1 != null)
 		{
-			text2 = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			text2 = ConfigDataUtils._0024MGb(_1.NameStrKey);
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
-				text = ConfigDataUtils._0024kGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
+				text = ConfigDataUtils._0024MGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
 			}
 		}
 		m_txtTitle.text = text;

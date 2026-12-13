@@ -17,7 +17,7 @@ public abstract class JiuruTowerDataSectionBase : DataSection
 
 	public Dictionary<int, JiuruTowerFormationInfo> m_formations = new Dictionary<int, JiuruTowerFormationInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_JiuruTower;
 	}

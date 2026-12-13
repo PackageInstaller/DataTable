@@ -175,9 +175,9 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			{
 				return false;
 			}
-			foreach (ILBGamePlayerProcessingMissionBase item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024tRD())
+			foreach (ILBGamePlayerProcessingMissionBase item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024KxD())
 			{
-				if (item != null && (item._0024GBe() == 1001 || item._0024GBe() == 1002 || item._0024GBe() == 1003) && item._0024hBe())
+				if (item != null && (item._0024SHe() == 1001 || item._0024SHe() == 1002 || item._0024SHe() == 1003) && item._0024tHe())
 				{
 					return true;
 				}
@@ -258,7 +258,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			mInstance.Resume();
 		}
 		mInstance.OnEnterEnd = _1;
-		Singleton<ProjectUGameStateMachine>.Instance._0024COb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
+		Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
 		return mInstance;
 	}
 
@@ -277,7 +277,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			mInstance.Resume();
 			mInstance.OnEnterEnd = _1;
-			Singleton<ProjectUGameStateMachine>.Instance._0024COb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
+			Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
 		}
 		return mInstance;
 	}
@@ -312,7 +312,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			for (int j = 0; j < configDataCharacterInCamp.OperationIDs.Count; j++)
 			{
-				if (!playerContext.GamePlayer._0024ygD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out var _))
+				if (!playerContext.GamePlayer._0024WlD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out var _))
 				{
 					continue;
 				}
@@ -363,7 +363,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		_1 = false;
 		foreach (KeyValuePair<int, ConfigDataCharacterRefreshInCamp> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterRefreshInCamp())
 		{
-			if (!playerContext.GamePlayer._0024YgD(item.Key, out var _2))
+			if (!playerContext.GamePlayer._0024xlD(item.Key, out var _2))
 			{
 				continue;
 			}
@@ -385,7 +385,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				}
 				for (int j = 0; j < configDataCharacterInCamp.OperationIDs.Count; j++)
 				{
-					if (!playerContext.GamePlayer._0024ygD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out _2))
+					if (!playerContext.GamePlayer._0024WlD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out _2))
 					{
 						continue;
 					}
@@ -564,7 +564,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			Singleton<GuideManager>.Instance.LogRegisteredGuideId();
 			if (WorldMapUITask.Instance != null && WorldMapUITask.Instance.State == TaskState.Running && Singleton<GuideManager>.Instance.CheckCanTriggerCampGuideOnEnter())
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnEnterCompleted);
+				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnEnterCompleted);
 			}
 		}
 	}
@@ -713,7 +713,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 
 	public void PlayCampMusic()
 	{
-		int num = GameStaticVar.gamePlayer._0024BGD();
+		int num = GameStaticVar.gamePlayer._0024aLD();
 		if (num > 0)
 		{
 			ConfigDataCampMusicInfo configDataCampMusicInfo = ConfigDataLoader.Instance.GetConfigDataCampMusicInfo(num);
@@ -731,7 +731,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		{
 			for (int num2 = mCampConfig.WPBGMSetting.Count - 1; num2 >= 0; num2--)
 			{
-				if (PlayerContext.GamePlayer._0024LrD(mCampConfig.WPBGMSetting.get_Item(num2).WPID) && !string.IsNullOrEmpty(mCampConfig.WPBGMSetting.get_Item(num2).BGM))
+				if (PlayerContext.GamePlayer._0024dWD(mCampConfig.WPBGMSetting.get_Item(num2).WPID) && !string.IsNullOrEmpty(mCampConfig.WPBGMSetting.get_Item(num2).BGM))
 				{
 					AudioPlayUtility.PlayBackGroundMusic(mCampConfig.WPBGMSetting.get_Item(num2).BGM);
 					return;
@@ -1019,7 +1019,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		HasTaskStep();
 		RefreshAllSlot(mRemainRefreshCamp.Select((KeyValuePair<ConfigDataCharacterRefreshInCamp, bool> keyValuePair) => keyValuePair.Key));
 		FillUseRandomStep();
-		if (mCampConfig.StartTimeLine > 0 && !PlayerContext.GamePlayer._0024CGD(mCampConfig.StartTimeLine))
+		if (mCampConfig.StartTimeLine > 0 && !PlayerContext.GamePlayer._0024bLD(mCampConfig.StartTimeLine))
 		{
 			mStartTimeline = ConfigDataLoader.Instance.GetConfigDataCampTimeLine(mCampConfig.StartTimeLine);
 			mStartOperationChrRefreshID = 0;
@@ -1209,7 +1209,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 	protected void OnCampsiteDialogRes(int _1, int _1, int _1, int _1, int _1, List<BagItem> _1)
 	{
 		Debug.Log($"[Guide] OnCampsiteDialogRes {_1}");
-		Debug.Log($"[FuncOpen] GotoWolrd Func CampEvent Is Complete? {PlayerContext.GamePlayer._0024cGD(10020021)}");
+		Debug.Log($"[FuncOpen] GotoWolrd Func CampEvent Is Complete? {PlayerContext.GamePlayer._0024ALD(10020021)}");
 		Instance.LockInteraction(_1: false);
 		if (_1 != 0)
 		{
@@ -1235,7 +1235,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			{
 				int p2 = campOperationFuncInfo.P1;
 				int wayPointId2 = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p2).GetWayPointId();
-				WayPointInfo wayPointInfo2 = PlayerContext.GamePlayer._0024KrD(wayPointId2);
+				WayPointInfo wayPointInfo2 = PlayerContext.GamePlayer._0024cWD(wayPointId2);
 				WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(p2, wayPointInfo2);
 				Singleton<HappeningManager>.Instance.Happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, wayPointEventInfo, wayPointInfo2, null, wayPointEventInfo.m_battleSceneId);
 				Singleton<HappeningManager>.Instance.StartHappening(BattleType.BattleType_WayPointEvent, wayPointEventInfo.m_battleSceneId, wayPointEventInfo.m_dialogInfoBefore);
@@ -1249,7 +1249,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				if (configDataWayPointEventInfo != null)
 				{
 					int wayPointId = configDataWayPointEventInfo.GetWayPointId();
-					WayPointInfo wayPointInfo = PlayerContext.GamePlayer._0024KrD(wayPointId);
+					WayPointInfo wayPointInfo = PlayerContext.GamePlayer._0024cWD(wayPointId);
 					Singleton<HappeningManager>.Instance.StartWaypointEvent(configDataWayPointEventInfo.ID, wayPointInfo, null);
 				}
 				break;
@@ -1285,7 +1285,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				ChangePlayerNameTask.StartTask(() =>
 				{
 					Debug.Log("[Guide] Broadcast Camp Event End : ReName End");
-					Singleton<EventManager>.Instance._0024sNb(EventID.Camp_EventEnd, _1);
+					Singleton<EventManager>.Instance._0024VNb(EventID.Camp_EventEnd, _1);
 				});
 				break;
 			case DialogueFuncEnum.DialogueFuncEnum_PlayAction:
@@ -1305,7 +1305,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				{
 					Debug.Log("[Guide] Broadcast Camp Event End");
 					Singleton<GuideManager>.Instance.LogRegisteredGuideId();
-					Singleton<EventManager>.Instance._0024sNb(EventID.Camp_EventEnd, _1);
+					Singleton<EventManager>.Instance._0024VNb(EventID.Camp_EventEnd, _1);
 				});
 			}
 			IEnumerable<BagItem> source2 = _1.Where((BagItem bagItem) => bagItem.m_itemId == 402011300);
@@ -1326,12 +1326,12 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				RefreshOpe();
 			}
 		}
-		if (!flag && PlayerContext.GamePlayer._0024cGD(_1))
+		if (!flag && PlayerContext.GamePlayer._0024ALD(_1))
 		{
 			flag = true;
 			Debug.Log("[Guide] Broadcast Camp Event End");
 			Singleton<GuideManager>.Instance.LogRegisteredGuideId();
-			Singleton<EventManager>.Instance._0024sNb(EventID.Camp_EventEnd, _1);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Camp_EventEnd, _1);
 		}
 		Debug.Log("[Guide] OnCampsiteDialogRes End");
 	}
@@ -1481,13 +1481,13 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		{
 			if (_1)
 			{
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampToWorldBlock);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampToWorldBlock);
 				if (text != null)
 				{
 					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(mainTaskCharID);
 					if (configDataCharacterInfo != null)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(text, ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+						TipWindowUITask.ShowTipWindow(string.Format(text, ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 					}
 					else
 					{
@@ -1632,7 +1632,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				Singleton<GuideManager>.Instance.LogRegisteredGuideId();
 				if (Singleton<GuideManager>.Instance.CheckCanTriggerCampGuideOnEnter())
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnEnterCompleted);
+					Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnEnterCompleted);
 				}
 			}
 		}
@@ -1670,7 +1670,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 	public void ResetTipTimer(bool _1 = true)
 	{
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(269).Value;
-		if (!PlayerContext.GamePlayer._0024LrD(value))
+		if (!PlayerContext.GamePlayer._0024dWD(value))
 		{
 			mGoTipCheckTimer = (float)ConfigDataLoader.Instance.GetConfigDataConfigableConst(268).Value / 1000f;
 		}
@@ -1933,12 +1933,12 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		PlayerContext.EventOnCampsiteDialog += OnCampsiteDialogRes;
 		PlayerContext.EventOnPlayCampStage += OnCampTimelineRes;
 		PlayerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024NNb<int, string>(EventID.PlayAnimation, PlayActorAnimation);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.RestoreAnimation, RestoreActorAnimation);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.CampInteraction, PlayInteraction);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.CampMovePath, CampMovePath);
-		Singleton<EventManager>.Instance._0024MNb(EventID.SelectCard_Close, OnSelectCardClose);
-		Singleton<EventManager>.Instance._0024nNb<Transform>(EventID.CampCameraClick, OnClick);
+		Singleton<EventManager>.Instance._0024rNb<int, string>(EventID.PlayAnimation, PlayActorAnimation);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.RestoreAnimation, RestoreActorAnimation);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CampInteraction, PlayInteraction);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CampMovePath, CampMovePath);
+		Singleton<EventManager>.Instance._0024qNb(EventID.SelectCard_Close, OnSelectCardClose);
+		Singleton<EventManager>.Instance._0024QNb<Transform>(EventID.CampCameraClick, OnClick);
 		mCameraCtrl.RegisterEvent();
 	}
 
@@ -1947,12 +1947,12 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		PlayerContext.EventOnCampsiteDialog -= OnCampsiteDialogRes;
 		PlayerContext.EventOnPlayCampStage -= OnCampTimelineRes;
 		PlayerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024qNb<int, string>(EventID.PlayAnimation, PlayActorAnimation);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.RestoreAnimation, RestoreActorAnimation);
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.CampInteraction, PlayInteraction);
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.CampMovePath, CampMovePath);
-		Singleton<EventManager>.Instance._0024pNb(EventID.SelectCard_Close, OnSelectCardClose);
-		Singleton<EventManager>.Instance._0024PNb<Transform>(EventID.CampCameraClick, OnClick);
+		Singleton<EventManager>.Instance._0024TNb<int, string>(EventID.PlayAnimation, PlayActorAnimation);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.RestoreAnimation, RestoreActorAnimation);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CampInteraction, PlayInteraction);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CampMovePath, CampMovePath);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SelectCard_Close, OnSelectCardClose);
+		Singleton<EventManager>.Instance._0024tNb<Transform>(EventID.CampCameraClick, OnClick);
 		if (mCameraCtrl != null)
 		{
 			mCameraCtrl.UnRegisterEvent();
@@ -2017,7 +2017,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 	{
 		foreach (KeyValuePair<int, ConfigDataCharacterRefreshInCamp> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterRefreshInCamp())
 		{
-			if (item.Value.CharacterID.Count == 0 || !PlayerContext.GamePlayer._0024YgD(item.Key, out var _))
+			if (item.Value.CharacterID.Count == 0 || !PlayerContext.GamePlayer._0024xlD(item.Key, out var _))
 			{
 				continue;
 			}
@@ -2087,7 +2087,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 
 	public static List<int> GetCustomCharIds()
 	{
-		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer._0024oSD().CardInfo.DisplayCharacterDic?.Select((KeyValuePair<BusinessCardDisPlayCharacterSite, CharSimplestInfo> keyValuePair) => keyValuePair.Value.CharId).ToList();
+		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer._0024FyD().CardInfo.DisplayCharacterDic?.Select((KeyValuePair<BusinessCardDisPlayCharacterSite, CharSimplestInfo> keyValuePair) => keyValuePair.Value.CharId).ToList();
 	}
 
 	public void FillUseRandomStep()
@@ -2124,13 +2124,13 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			if (mRandomCharacters.Count < 3)
 			{
-				List<IStaticActor> list = PlayerContext.GamePlayer._0024AhD().ToList();
+				List<IStaticActor> list = PlayerContext.GamePlayer._0024QmD().ToList();
 				list.Shuffle();
 				foreach (IStaticActor item in list)
 				{
-					if ((customCharIds == null || !customCharIds.Contains(item._0024QeC())) && !usedCharacter.ContainsKey(item._0024QeC()))
+					if ((customCharIds == null || !customCharIds.Contains(item._0024MIC())) && !usedCharacter.ContainsKey(item._0024MIC()))
 					{
-						mRandomCharacters.Add(item._0024QeC());
+						mRandomCharacters.Add(item._0024MIC());
 						if (mRandomCharacters.Count >= 3)
 						{
 							break;

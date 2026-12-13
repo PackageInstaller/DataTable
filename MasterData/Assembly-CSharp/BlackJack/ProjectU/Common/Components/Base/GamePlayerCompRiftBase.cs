@@ -27,15 +27,15 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 
 	protected IGamePlayerCompMissionBase m_compMissionBase;
 
-	private IGamePlayerCompConditionBase _0024iLb;
+	private IGamePlayerCompConditionBase _0024Iob;
 
-	private IGamePlayerCompOperationalActivityBase _0024ILb;
+	private IGamePlayerCompOperationalActivityBase _0024job;
 
-	private IGamePlayerCompFuncOpenBase _0024jLb;
+	private IGamePlayerCompFuncOpenBase _0024Job;
 
-	private IOperateLog _0024JLb;
+	private IOperateLog _0024kob;
 
-	private readonly HashSet<ConfigDataRiftChapterInfo> _0024kLb = new HashSet<ConfigDataRiftChapterInfo>();
+	private readonly HashSet<ConfigDataRiftChapterInfo> _0024Kob = new HashSet<ConfigDataRiftChapterInfo>();
 
 	public GamePlayerCompRiftBase(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -47,9 +47,9 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return "Rift";
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 		if (m_compBasicBase != null)
 		{
 			m_compBasicBase.EventOnDailyRefresh -= () =>
@@ -65,52 +65,52 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024Tld();
-		m_compBagBase = _0024kPB()._0024ikD<GamePlayerCompBagBase>("Bag");
-		m_compBasicBase = _0024kPB()._0024ikD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = _0024kPB()._0024ikD<GamePlayerCompBattleBase>("Battle");
-		m_compCharacterBase = _0024kPB()._0024ikD<GamePlayerCompCharacterBase>("Character");
-		m_compWorldMapBase = _0024kPB()._0024ikD<GamePlayerCompWorldMapBase>("WorldMap");
-		m_compEventPipeBase = _0024kPB()._0024ikD<GamePlayerCompEventPipeBase>("EventPipe");
-		m_compMissionBase = _0024kPB()._0024ikD<GamePlayerCompMissionBase>("Mission");
-		_0024iLb = _0024kPB()._0024ikD<GamePlayerCompConditionBase>("Condition");
-		_0024jLb = _0024kPB()._0024ikD<GamePlayerCompFuncOpenBase>("FuncOpen");
-		_0024JLb = _0024kPB()._0024jkD().GetOperateLog();
-		_0024ILb = _0024kPB()._0024ikD<GamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_dcBase = _0024fQB()._0024WPd();
+		m_compBagBase = _0024fQB()._0024ypD<GamePlayerCompBagBase>("Bag");
+		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = _0024fQB()._0024ypD<GamePlayerCompBattleBase>("Battle");
+		m_compCharacterBase = _0024fQB()._0024ypD<GamePlayerCompCharacterBase>("Character");
+		m_compWorldMapBase = _0024fQB()._0024ypD<GamePlayerCompWorldMapBase>("WorldMap");
+		m_compEventPipeBase = _0024fQB()._0024ypD<GamePlayerCompEventPipeBase>("EventPipe");
+		m_compMissionBase = _0024fQB()._0024ypD<GamePlayerCompMissionBase>("Mission");
+		_0024Iob = _0024fQB()._0024ypD<GamePlayerCompConditionBase>("Condition");
+		_0024Job = _0024fQB()._0024ypD<GamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024kob = _0024fQB()._0024zpD().GetOperateLog();
+		_0024job = _0024fQB()._0024ypD<GamePlayerCompOperationalActivityBase>("OperationalActivity");
 		m_compBasicBase.EventOnDailyRefresh += () =>
 		{
 			m_dcBase.ResetBattleLeveChallengeNums();
 		};
-		m_compEventPipeBase._0024ZMD(this);
+		m_compEventPipeBase._0024PsD(this);
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024gFd(this);
+		m_compBattleBase._0024Ikd(this);
 		foreach (KeyValuePair<int, ConfigDataRiftChapterInfo> item in ConfigDataLoader.Instance.GetAllConfigDataRiftChapterInfo())
 		{
-			if (!_0024yrD(item.Key, out var _))
+			if (!_0024PWD(item.Key, out var _))
 			{
-				_0024kLb.Add(item.Value);
+				_0024Kob.Add(item.Value);
 			}
 		}
-		int num = _0024mcc();
+		int num = _0024LEc();
 		if (m_dcBase.GetTotalAchievementCount() != num)
 		{
 			m_dcBase.SetTotalAchievementCount(num);
 			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.RiftTotalAchievementCountUp);
-			m_compEventPipeBase._0024AnD(gameEventDefault);
+			m_compEventPipeBase._0024QsD(gameEventDefault);
 		}
-		_0024Mcc();
+		_0024mEc();
 		return true;
 	}
 
-	private int _0024mcc()
+	private int _0024LEc()
 	{
 		int num = 0;
 		foreach (int completeSectionId in m_dcBase.GetCompleteSectionIds())
@@ -122,7 +122,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			}
 			foreach (int battleAchievementId in configDataRiftSectionInfo.RiftLevelInfo.BattleSceneInfo.BattleAchievementIds)
 			{
-				if (m_compBattleBase._0024ufd(battleAchievementId))
+				if (m_compBattleBase._0024wJd(battleAchievementId))
 				{
 					num++;
 				}
@@ -131,27 +131,27 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return num;
 	}
 
-	private void _0024Mcc()
+	private void _0024mEc()
 	{
-		foreach (KeyValuePair<int, List<int>> item in _0024Tcc(-1, _1: false))
+		foreach (KeyValuePair<int, List<int>> item in _0024tEc(-1, _1: false))
 		{
 			foreach (int item2 in item.Value)
 			{
-				if (_0024vrD(item2) == null)
+				if (_0024MWD(item2) == null)
 				{
 					m_dcBase.AddLevelInfo(new RiftBattleLevelInfo(item2));
-					_0024lPB("GetCompletedRiftStarNumByHardType inert sectionId={0}", item2);
+					_0024gQB("GetCompletedRiftStarNumByHardType inert sectionId={0}", item2);
 				}
 			}
 		}
 	}
 
-	public RiftBattleLevelInfo _0024vrD(int _1)
+	public RiftBattleLevelInfo _0024MWD(int _1)
 	{
 		return m_dcBase.GetLevelInfoBySectionId(_1);
 	}
 
-	public bool _0024VrD(int _1, out int _1)
+	public bool _0024nWD(int _1, out int _1)
 	{
 		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
 		if (configDataRiftSectionInfo == null)
@@ -159,20 +159,20 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		if (_0024dRD(_1))
+		if (_0024UWD(_1))
 		{
-			if (!_0024DRD(_1, out _1))
+			if (!_0024vWD(_1, out _1))
 			{
 				return false;
 			}
 		}
 		else
 		{
-			if (!_0024jLb._0024lpD(GameFunctionType.GameFunctionType_Rift, out _1))
+			if (!_0024Job._0024bUD(GameFunctionType.GameFunctionType_Rift, out _1))
 			{
 				return false;
 			}
-			if (!_0024XrD(_1, out _1))
+			if (!_0024pWD(_1, out _1))
 			{
 				return false;
 			}
@@ -180,24 +180,24 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				ConfigDataRiftLevelInfo configDataRiftLevelInfo = ConfigDataLoader.Instance.GetConfigDataRiftLevelInfo(configDataRiftSectionInfo.RiftLevelId);
 				int num = configDataRiftLevelInfo.FirstEnergySuccess;
-				if (_0024aRD(_1))
+				if (_0024RWD(_1))
 				{
 					num = Math.Max(configDataRiftLevelInfo.EnergySuccess, configDataRiftLevelInfo.EnergyFail);
 				}
-				if (!m_compBasicBase._0024bDD(num))
+				if (!m_compBasicBase._0024ZiD(num))
 				{
 					_1 = 2005;
 					return false;
 				}
 			}
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024IUD())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
 		{
 			_1 = 8946;
 			return false;
@@ -206,7 +206,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024wrD(int _1, int _1, out int _1)
+	public bool _0024NWD(int _1, int _1, out int _1)
 	{
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		if (configDataRiftChapterInfo == null)
@@ -225,14 +225,14 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3305;
 			return false;
 		}
-		int num = _0024zrD(_1);
+		int num = _0024QWD(_1);
 		int num2 = configDataRiftChapterInfo.RewardNeedStarCounts.get_Item(_1);
 		if (num < num2)
 		{
 			_1 = 3302;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
@@ -241,12 +241,12 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024WrD(int _1, int _1)
+	public bool _0024oWD(int _1, int _1)
 	{
 		return m_dcBase.GetChapterInfo(_1)?.m_gainedRewardIndexes.Contains(_1) ?? false;
 	}
 
-	public bool _0024xrD(int _1, int _1, out int _1)
+	public bool _0024OWD(int _1, int _1, out int _1)
 	{
 		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
 		if (configDataRiftSectionInfo == null || configDataRiftSectionInfo.RiftLevelInfo == null)
@@ -254,7 +254,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		if (!_0024XrD(_1, out _1))
+		if (!_0024pWD(_1, out _1))
 		{
 			return false;
 		}
@@ -279,12 +279,12 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3307;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		if (!m_compBasicBase._0024bDD(configDataRiftSectionInfo.RiftLevelInfo.EnergySuccess * _1))
+		if (!m_compBasicBase._0024ZiD(configDataRiftSectionInfo.RiftLevelInfo.EnergySuccess * _1))
 		{
 			_1 = 2005;
 			return false;
@@ -293,7 +293,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024YrD(int _1)
+	public bool _0024qWD(int _1)
 	{
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		if (configDataRiftChapterInfo == null)
@@ -302,7 +302,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		foreach (int riftSectionId in configDataRiftChapterInfo.RiftSectionIds)
 		{
-			if (!_0024aRD(riftSectionId))
+			if (!_0024RWD(riftSectionId))
 			{
 				return false;
 			}
@@ -310,7 +310,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public int _0024zrD(int _1)
+	public int _0024QWD(int _1)
 	{
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		if (configDataRiftChapterInfo == null)
@@ -329,7 +329,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return num;
 	}
 
-	public bool _0024XrD(int _1, out int _1)
+	public bool _0024pWD(int _1, out int _1)
 	{
 		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
 		if (configDataRiftSectionInfo == null)
@@ -337,7 +337,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		if (configDataRiftSectionInfo.ChapterInfo != null && !_0024yrD(configDataRiftSectionInfo.ChapterInfo.ID, out _1))
+		if (configDataRiftSectionInfo.ChapterInfo != null && !_0024PWD(configDataRiftSectionInfo.ChapterInfo.ID, out _1))
 		{
 			return false;
 		}
@@ -346,15 +346,15 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3311;
 			return false;
 		}
-		if (_0024aRD(_1))
+		if (_0024RWD(_1))
 		{
 			_1 = 0;
 			return true;
 		}
-		return _0024iLb._0024kkD(configDataRiftSectionInfo.UnlockConditions, out _1);
+		return _0024Iob._0024aPD(configDataRiftSectionInfo.UnlockConditions, out _1);
 	}
 
-	public bool _0024ncc(int _1, out int _1)
+	public bool _0024MEc(int _1, out int _1)
 	{
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		if (configDataRiftChapterInfo == null)
@@ -362,7 +362,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		if (configDataRiftChapterInfo.ProgressOpenPoint != DateTime.MinValue && configDataRiftChapterInfo.ProgressOpenPoint > m_compBasicBase._0024QDD())
+		if (configDataRiftChapterInfo.ProgressOpenPoint != DateTime.MinValue && configDataRiftChapterInfo.ProgressOpenPoint > m_compBasicBase._0024pID())
 		{
 			_1 = 3313;
 			return false;
@@ -371,9 +371,9 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024yrD(int _1, out int _1)
+	public bool _0024PWD(int _1, out int _1)
 	{
-		if (!_0024ncc(_1, out _1))
+		if (!_0024MEc(_1, out _1))
 		{
 			return false;
 		}
@@ -383,10 +383,10 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		return _0024iLb._0024kkD(configDataRiftChapterInfo.UnlockConditions, out _1);
+		return _0024Iob._0024aPD(configDataRiftChapterInfo.UnlockConditions, out _1);
 	}
 
-	public bool _0024BEe(int _1, RiftSectionGradeType _1, out int _1)
+	public bool _0024NKe(int _1, RiftSectionGradeType _1, out int _1)
 	{
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		if (configDataRiftChapterInfo == null)
@@ -418,10 +418,10 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 						m_dcBase.UpdateBattleLevelGrade(riftSectionInfo.ID, riftSectionGradeType);
 					}
 					GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.RiftTotalStarCountUp);
-					m_compEventPipeBase._0024AnD(gameEventDefault);
+					m_compEventPipeBase._0024QsD(gameEventDefault);
 				}
 			}
-			m_compEventPipeBase._0024AnD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, riftSectionInfo.ID));
+			m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, riftSectionInfo.ID));
 		}
 		RiftChapterInfo chapterInfo = m_dcBase.GetChapterInfo(_1);
 		if (chapterInfo == null)
@@ -434,44 +434,44 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024aRD(int _1)
+	public bool _0024RWD(int _1)
 	{
 		return m_dcBase.IsSectionCompleted(_1);
 	}
 
-	public int _0024ARD()
+	public int _0024sWD()
 	{
 		return m_dcBase.GetTotalStarCount();
 	}
 
-	public int _0024bRD()
+	public int _0024SWD()
 	{
 		return m_dcBase.GetLastTotalStarCountRank();
 	}
 
-	public int _0024BRD()
+	public int _0024tWD()
 	{
 		return m_dcBase.GetTotalAchievementCount();
 	}
 
-	public int _0024cRD()
+	public int _0024TWD()
 	{
 		return m_dcBase.GetLastTotalAchievementCountRank();
 	}
 
-	public ConfigDataRiftUnrealSeaInfo _0024CRD()
+	public ConfigDataRiftUnrealSeaInfo _0024uWD()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024ILb._0024FTD(OperationalActivityType.OperationalActivityType_RiftNewChapter);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(m_compBasicBase._0024Jpd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024job._0024xYD(OperationalActivityType.OperationalActivityType_RiftNewChapter);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(m_compBasicBase._0024NTd()))
 		{
 			return null;
 		}
-		return ConfigDataRiftUnrealSeaInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024dCe());
+		return ConfigDataRiftUnrealSeaInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024pIe());
 	}
 
-	public bool _0024dRD(int _1)
+	public bool _0024UWD(int _1)
 	{
-		ConfigDataRiftUnrealSeaInfo configDataRiftUnrealSeaInfo = _0024CRD();
+		ConfigDataRiftUnrealSeaInfo configDataRiftUnrealSeaInfo = _0024uWD();
 		if (configDataRiftUnrealSeaInfo == null)
 		{
 			return false;
@@ -492,27 +492,27 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024DRD(int _1, out int _1)
+	public bool _0024vWD(int _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024jLb._0024lpD(GameFunctionType.GameFunctionType_UnrealSea, out _1))
+		if (!_0024Job._0024bUD(GameFunctionType.GameFunctionType_UnrealSea, out _1))
 		{
 			return false;
 		}
 		ConfigDataRiftSectionExtInfo configDataRiftSectionExtInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionExtInfo(_1);
-		if (configDataRiftSectionExtInfo.PreSection > 0 && !_0024aRD(configDataRiftSectionExtInfo.PreSection))
+		if (configDataRiftSectionExtInfo.PreSection > 0 && !_0024RWD(configDataRiftSectionExtInfo.PreSection))
 		{
 			_1 = 3311;
 			return false;
 		}
-		if (!_0024iLb._0024kkD(configDataRiftSectionExtInfo.UnlockCond, out _1))
+		if (!_0024Iob._0024aPD(configDataRiftSectionExtInfo.UnlockCond, out _1))
 		{
 			return false;
 		}
 		if (configDataRiftSectionExtInfo.DaysSinceActivity > 0)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024ILb._0024FTD(OperationalActivityType.OperationalActivityType_RiftNewChapter);
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024FCe().AddDays(configDataRiftSectionExtInfo.DaysSinceActivity) > m_compBasicBase._0024Jpd())
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024job._0024xYD(OperationalActivityType.OperationalActivityType_RiftNewChapter);
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024RIe().AddDays(configDataRiftSectionExtInfo.DaysSinceActivity) > m_compBasicBase._0024NTd())
 			{
 				_1 = 3318;
 				return false;
@@ -522,7 +522,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		if (configDataRiftSectionInfo.SectionContentType == RiftSectionContentType.RiftSectionContentType_Battle)
 		{
 			ConfigDataRiftLevelInfo configDataRiftLevelInfo = ConfigDataLoader.Instance.GetConfigDataRiftLevelInfo(configDataRiftSectionInfo.RiftLevelId);
-			if (!_0024aRD(_1) && !m_compBasicBase._0024bDD(configDataRiftLevelInfo.FirstEnergySuccess))
+			if (!_0024RWD(_1) && !m_compBasicBase._0024ZiD(configDataRiftLevelInfo.FirstEnergySuccess))
 			{
 				_1 = 2005;
 				return false;
@@ -531,12 +531,12 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	protected virtual void _0024cEe()
+	protected virtual void _0024oKe()
 	{
 		m_dcBase.ResetBattleLeveChallengeNums();
 	}
 
-	protected int _0024Ncc(int _1, RiftSectionGradeType _1)
+	protected int _0024nEc(int _1, RiftSectionGradeType _1)
 	{
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		if (configDataRiftChapterInfo == null)
@@ -555,9 +555,9 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return num;
 	}
 
-	public bool _0024ZrD(int _1, List<BagItem> _1, out int _1)
+	public bool _0024rWD(int _1, List<BagItem> _1, out int _1)
 	{
-		if (!_0024VrD(_1, out _1))
+		if (!_0024nWD(_1, out _1))
 		{
 			return false;
 		}
@@ -567,35 +567,35 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		case RiftSectionContentType.RiftSectionContentType_Dialog:
 			if (!m_dcBase.IsSectionCompleted(_1))
 			{
-				if (!_0024Qcc(configDataRiftSectionInfo, null, _1, out _1, _1))
+				if (!_0024qEc(configDataRiftSectionInfo, null, _1, out _1, _1))
 				{
 					return false;
 				}
-				_0024JLb.OutputFightOperateLog(_1, BattleType.BattleType_Rift, BattleControlType.BattleControlType_Mone, BattleResult.Win);
+				_0024kob.OutputFightOperateLog(_1, BattleType.BattleType_Rift, BattleControlType.BattleControlType_Mone, BattleResult.Win);
 			}
 			break;
 		case RiftSectionContentType.RiftSectionContentType_Battle:
-			m_compBattleBase._0024Hfd(BattleType.BattleType_Rift, _1, configDataRiftSectionInfo.RiftLevelInfo.BattleSceneId, configDataRiftSectionInfo.RiftLevelId);
-			_0024JLb.OutputFightOperateLog(_1, BattleType.BattleType_Rift, BattleControlType.BattleControlType_Mone, BattleResult.Start);
+			m_compBattleBase._0024JJd(BattleType.BattleType_Rift, _1, configDataRiftSectionInfo.RiftLevelInfo.BattleSceneId, configDataRiftSectionInfo.RiftLevelId);
+			_0024kob.OutputFightOperateLog(_1, BattleType.BattleType_Rift, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 			break;
 		}
 		return true;
 	}
 
-	public bool _0024CEe(int _1, RiftSectionGradeType _1, List<int> _1, List<int> _1, List<BagItem> _1, int _1, out int _1)
+	public bool _0024OKe(int _1, RiftSectionGradeType _1, List<int> _1, List<int> _1, List<BagItem> _1, int _1, out int _1)
 	{
-		return _0024qcc(_1, (int)_1, _1: true, _1, _1, null, _1, _1, _1, _1, _1, out _1);
+		return _0024PEc(_1, (int)_1, _1: true, _1, _1, null, _1, _1, _1, _1, _1, out _1);
 	}
 
-	public bool _0024dEe(int _1, out int _1)
+	public bool _0024pKe(int _1, out int _1)
 	{
-		_0024occ(_1, out _1);
+		_0024NEc(_1, out _1);
 		m_dcBase.RemoveCompletedSection(_1);
 		_1 = 0;
 		return true;
 	}
 
-	private bool _0024occ(int _1, out int _1)
+	private bool _0024NEc(int _1, out int _1)
 	{
 		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
 		if (configDataRiftSectionInfo == null)
@@ -608,12 +608,12 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 0;
 			return true;
 		}
-		m_compBattleBase._0024Vfd(configDataRiftSectionInfo.RiftLevelInfo.BattleSceneId, _1: true);
+		m_compBattleBase._0024XJd(configDataRiftSectionInfo.RiftLevelInfo.BattleSceneId, _1: true);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024DEe(int _1, out int _1)
+	public bool _0024PKe(int _1, out int _1)
 	{
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		if (configDataRiftChapterInfo == null)
@@ -623,14 +623,14 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		foreach (int riftSectionId in configDataRiftChapterInfo.RiftSectionIds)
 		{
-			_0024dEe(riftSectionId, out _1);
+			_0024pKe(riftSectionId, out _1);
 		}
 		m_dcBase.RemoveCompleteChapter(_1);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024Occ(List<int> _1)
+	public bool _0024oEc(List<int> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -638,7 +638,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		foreach (int item in _1)
 		{
-			if (!_0024aRD(item))
+			if (!_0024RWD(item))
 			{
 				return false;
 			}
@@ -646,11 +646,11 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024eEe(out int _1)
+	public bool _0024qKe(out int _1)
 	{
 		foreach (int completeSectionId in m_dcBase.GetCompleteSectionIds())
 		{
-			_0024occ(completeSectionId, out _1);
+			_0024NEc(completeSectionId, out _1);
 		}
 		m_dcBase.ClearCompleteSections();
 		m_dcBase.ClearChapters();
@@ -658,36 +658,36 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024EEe()
+	public void _0024QKe()
 	{
 		m_dcBase.ResetBattleLeveChallengeNums();
 	}
 
-	public int _0024fEe(int _1)
+	public int _0024rKe(int _1)
 	{
-		return _0024Tcc(_1, _1: true).Keys.Count;
+		return _0024tEc(_1, _1: true).Keys.Count;
 	}
 
-	public int _0024FEe(int _1)
+	public int _0024RKe(int _1)
 	{
-		return _0024Tcc(_1, _1: false).SelectMany((KeyValuePair<int, List<int>> keyValuePair) => keyValuePair.Value).Sum((int num) => _0024vrD(num)?.m_grade.GetStarCount() ?? 0);
+		return _0024tEc(_1, _1: false).SelectMany((KeyValuePair<int, List<int>> keyValuePair) => keyValuePair.Value).Sum((int num) => _0024MWD(num)?.m_grade.GetStarCount() ?? 0);
 	}
 
-	public int _0024gEe()
+	public int _0024sKe()
 	{
 		return m_dcBase.GetTotalAchievementCount();
 	}
 
-	public void _0024pcc(int _1, int _1)
+	public void _0024OEc(int _1, int _1)
 	{
 		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
 		m_dcBase.CostBattleLevelChallengeNums(_1, _1);
-		m_compBasicBase._0024deD(-configDataRiftSectionInfo.RiftLevelInfo.EnergySuccess * _1, GameFunctionType.GameFunctionType_RiftRaid, _1: true, _1.ToString());
-		m_compBasicBase._0024CeD(configDataRiftSectionInfo.PlayerExpReward * _1, GameFunctionType.GameFunctionType_RiftRaid, _1.ToString());
-		m_compEventPipeBase._0024AnD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, _1));
+		m_compBasicBase._0024BjD(-configDataRiftSectionInfo.RiftLevelInfo.EnergySuccess * _1, GameFunctionType.GameFunctionType_RiftRaid, _1: true, _1.ToString());
+		m_compBasicBase._0024bjD(configDataRiftSectionInfo.PlayerExpReward * _1, GameFunctionType.GameFunctionType_RiftRaid, _1.ToString());
+		m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, _1));
 	}
 
-	protected void _0024Pcc(int _1, int _1)
+	protected void _0024pEc(int _1, int _1)
 	{
 		ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
 		RiftChapterInfo chapterInfo = m_dcBase.GetChapterInfo(_1);
@@ -700,7 +700,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		m_dcBase.AddGainedRewardIndex(_1, _1);
 	}
 
-	protected bool _0024qcc(int _1, int _1, bool _1, List<int> _1, List<int> _1, List<int> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, int _1, out int _1)
+	protected bool _0024PEc(int _1, int _1, bool _1, List<int> _1, List<int> _1, List<int> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, int _1, out int _1)
 	{
 		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
 		if (configDataRiftSectionInfo == null)
@@ -708,7 +708,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		bool flag = _0024dRD(_1);
+		bool flag = _0024UWD(_1);
 		RiftBattleLevelInfo riftBattleLevelInfo = m_dcBase.GetLevelInfoBySectionId(_1);
 		if (_1 == null)
 		{
@@ -729,13 +729,13 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				m_dcBase.UpdateBattleLevelGrade(_1, (RiftSectionGradeType)_1);
 				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.RiftTotalStarCountUp);
-				m_compEventPipeBase._0024AnD(gameEventDefault);
+				m_compEventPipeBase._0024QsD(gameEventDefault);
 			}
 			if (_1 != null)
 			{
 				foreach (int item in _1)
 				{
-					if (!m_compBattleBase._0024ufd(item) && !_0024Scc(item, _1, out _1))
+					if (!m_compBattleBase._0024wJd(item) && !_0024sEc(item, _1, out _1))
 					{
 						return false;
 					}
@@ -745,7 +745,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				foreach (int item2 in _1)
 				{
-					if (!m_compBattleBase._0024Wfd(item2) && !_0024tcc(item2, _1, out _1))
+					if (!m_compBattleBase._0024YJd(item2) && !_0024SEc(item2, _1, out _1))
 					{
 						return false;
 					}
@@ -755,30 +755,30 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				if (!m_dcBase.IsSectionCompleted(configDataRiftSectionInfo.ID))
 				{
-					if (!_0024Qcc(configDataRiftSectionInfo, _1, _1, out _1, _1))
+					if (!_0024qEc(configDataRiftSectionInfo, _1, _1, out _1, _1))
 					{
 						return false;
 					}
 				}
 				else
 				{
-					m_compEventPipeBase._0024AnD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, _1, 0, 0, 0, 0, 0, _1));
+					m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, _1, 0, 0, 0, 0, 0, _1));
 				}
 			}
 			else
 			{
-				if (_1 != null && configDataRiftSectionInfo.RiftLevelInfo != null && configDataRiftSectionInfo.RiftLevelInfo.NoviceSpeedReward > 0 && m_compBasicBase._0024KeD())
+				if (_1 != null && configDataRiftSectionInfo.RiftLevelInfo != null && configDataRiftSectionInfo.RiftLevelInfo.NoviceSpeedReward > 0 && m_compBasicBase._0024jjD())
 				{
-					_0024evd(configDataRiftSectionInfo.RiftLevelInfo.NoviceSpeedReward, _1, out _1, GameFunctionType.GameFunctionType_Rift, configDataRiftSectionInfo.ID);
+					_0024oZd(configDataRiftSectionInfo.RiftLevelInfo.NoviceSpeedReward, _1, out _1, GameFunctionType.GameFunctionType_Rift, configDataRiftSectionInfo.ID);
 				}
 				if (m_dcBase.IsSectionCompleted(configDataRiftSectionInfo.ID))
 				{
-					if (!_0024scc(configDataRiftSectionInfo, _1, _1, out _1))
+					if (!_0024REc(configDataRiftSectionInfo, _1, _1, out _1))
 					{
 						return false;
 					}
 				}
-				else if (!_0024Qcc(configDataRiftSectionInfo, _1, _1, out _1, _1))
+				else if (!_0024qEc(configDataRiftSectionInfo, _1, _1, out _1, _1))
 				{
 					return false;
 				}
@@ -786,44 +786,44 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		else if (!flag && configDataRiftSectionInfo.RiftLevelInfo != null)
 		{
-			m_compBasicBase._0024deD(-configDataRiftSectionInfo.RiftLevelInfo.EnergyFail, GameFunctionType.GameFunctionType_Rift, _1: true, _1.ToString());
+			m_compBasicBase._0024BjD(-configDataRiftSectionInfo.RiftLevelInfo.EnergyFail, GameFunctionType.GameFunctionType_Rift, _1: true, _1.ToString());
 		}
-		m_compBattleBase._0024nfd();
+		m_compBattleBase._0024pJd();
 		_1 = 0;
 		return true;
 	}
 
-	protected bool _0024Qcc(ConfigDataRiftSectionInfo _1, List<int> _1, List<BagItem> _1, out int _1, int _1)
+	protected bool _0024qEc(ConfigDataRiftSectionInfo _1, List<int> _1, List<BagItem> _1, out int _1, int _1)
 	{
 		if (_1 != null && _1.Count > 0)
 		{
 			foreach (int item in _1)
 			{
-				m_compCharacterBase._0024chD(item, _1.RiftLevelInfo.FirstCharacterExpReward, GameFunctionType.GameFunctionType_Rift);
+				m_compCharacterBase._0024smD(item, _1.RiftLevelInfo.FirstCharacterExpReward, GameFunctionType.GameFunctionType_Rift);
 			}
 		}
 		if (_1.RiftLevelInfo != null)
 		{
-			m_compBasicBase._0024deD(-_1.RiftLevelInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_Rift, _1: true, _1.ToString());
+			m_compBasicBase._0024BjD(-_1.RiftLevelInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_Rift, _1: true, _1.ToString());
 		}
-		if (!_0024evd(_1.FirstRewardDropId, _1, out _1, GameFunctionType.GameFunctionType_Rift, _1.ID))
+		if (!_0024oZd(_1.FirstRewardDropId, _1, out _1, GameFunctionType.GameFunctionType_Rift, _1.ID))
 		{
 			return false;
 		}
 		m_dcBase.AddCompletedSection(_1.ID);
-		m_compBasicBase._0024CeD(_1.FirstPlayerExpReward, GameFunctionType.GameFunctionType_Rift, _1.ToString());
-		m_compEventPipeBase._0024AnD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, _1, 0, 0, 0, 0, 0, _1));
+		m_compBasicBase._0024bjD(_1.FirstPlayerExpReward, GameFunctionType.GameFunctionType_Rift, _1.ToString());
+		m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, _1, 0, 0, 0, 0, 0, _1));
 		Dictionary<string, string> dictionary = new Dictionary<string, string> { 
 		{
 			"stagetypeid",
 			_1.ToString()
 		} };
-		_0024JLb.OutputWebActivityOperateLog("fight", WebActivityEventId.WebActivityEventId_FinishRiftSection, dictionary);
+		_0024kob.OutputWebActivityOperateLog("fight", WebActivityEventId.WebActivityEventId_FinishRiftSection, dictionary);
 		_1 = 0;
 		return true;
 	}
 
-	private MultiDropFuncType _0024rcc(ConfigDataRiftSectionInfo _1)
+	private MultiDropFuncType _0024QEc(ConfigDataRiftSectionInfo _1)
 	{
 		return _1.ChapterInfo.Hard switch
 		{
@@ -833,11 +833,11 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		};
 	}
 
-	protected int _0024Rcc(ConfigDataRiftSectionInfo _1)
+	protected int _0024rEc(ConfigDataRiftSectionInfo _1)
 	{
 		UTuple<bool, int> uTuple = new UTuple<bool, int>(_1: false, 0);
-		MultiDropFuncType multiDropFuncType = _0024rcc(_1);
-		uTuple = _0024ILb._0024VvD(multiDropFuncType);
+		MultiDropFuncType multiDropFuncType = _0024QEc(_1);
+		uTuple = _0024job._0024nAe(multiDropFuncType);
 		if (!uTuple.Item1)
 		{
 			return 1;
@@ -845,32 +845,32 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return uTuple.Item2;
 	}
 
-	protected bool _0024scc(ConfigDataRiftSectionInfo _1, List<int> _1, List<BagItem> _1, out int _1)
+	protected bool _0024REc(ConfigDataRiftSectionInfo _1, List<int> _1, List<BagItem> _1, out int _1)
 	{
 		int iD = _1.ID;
-		m_compBasicBase._0024CeD(_1.PlayerExpReward, GameFunctionType.GameFunctionType_Rift, iD.ToString());
+		m_compBasicBase._0024bjD(_1.PlayerExpReward, GameFunctionType.GameFunctionType_Rift, iD.ToString());
 		if (_1 != null && _1.Count > 0)
 		{
 			foreach (int item in _1)
 			{
-				m_compCharacterBase._0024chD(item, _1.RiftLevelInfo.CharacterExpReward, GameFunctionType.GameFunctionType_Rift);
+				m_compCharacterBase._0024smD(item, _1.RiftLevelInfo.CharacterExpReward, GameFunctionType.GameFunctionType_Rift);
 			}
 		}
 		if (_1.RiftLevelInfo != null)
 		{
-			m_compBasicBase._0024deD(-_1.RiftLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_Rift, _1: true, iD.ToString());
-			if (!_0024evd(_1.RiftLevelInfo.DropId, _1, out _1, GameFunctionType.GameFunctionType_Rift, _1.ID))
+			m_compBasicBase._0024BjD(-_1.RiftLevelInfo.EnergySuccess, GameFunctionType.GameFunctionType_Rift, _1: true, iD.ToString());
+			if (!_0024oZd(_1.RiftLevelInfo.DropId, _1, out _1, GameFunctionType.GameFunctionType_Rift, _1.ID))
 			{
 				return false;
 			}
-			int multiRate = _0024Rcc(_1);
+			int multiRate = _0024rEc(_1);
 			if (multiRate > 1 && _1 != null)
 			{
 				for (int i = 1; i < multiRate; i++)
 				{
 					_1.ForEach((BagItem bagItem) =>
 					{
-						m_compBagBase._0024pcD(bagItem, GameFunctionType.GameFunctionType_RiftRaid);
+						m_compBagBase._0024NhD(bagItem, GameFunctionType.GameFunctionType_RiftRaid);
 					});
 				}
 				_1.ForEach((BagItem bagItem) =>
@@ -879,23 +879,23 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 				});
 			}
 		}
-		m_compEventPipeBase._0024AnD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, iD, 0, 0, 0, 0, 0, _1));
+		m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.RiftSectionPass, iD, 0, 0, 0, 0, 0, _1));
 		_1 = 0;
 		return true;
 	}
 
-	protected bool _0024Scc(int _1, List<BagItem> _1, out int _1)
+	protected bool _0024sEc(int _1, List<BagItem> _1, out int _1)
 	{
-		m_compBattleBase._0024Ufd(_1);
+		m_compBattleBase._0024WJd(_1);
 		if (ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1) != null)
 		{
 			m_dcBase.AddTotalAchievementCount(1);
 		}
 		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.RiftTotalAchievementCountUp);
-		m_compEventPipeBase._0024AnD(gameEventDefault);
-		_0024JLb.OutputAchievementOperateLog(AchievementType.AchievementType_Rift, _1);
+		m_compEventPipeBase._0024QsD(gameEventDefault);
+		_0024kob.OutputAchievementOperateLog(AchievementType.AchievementType_Rift, _1);
 		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1);
-		if (!_0024evd(configDataBattleAchievementInfo.Reward, _1, out _1, GameFunctionType.GameFunctionType_BattleAchievement, _1))
+		if (!_0024oZd(configDataBattleAchievementInfo.Reward, _1, out _1, GameFunctionType.GameFunctionType_BattleAchievement, _1))
 		{
 			return false;
 		}
@@ -904,26 +904,26 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			"achievementid",
 			_1.ToString()
 		} };
-		_0024JLb.OutputWebActivityOperateLog("finishtask", WebActivityEventId.WebActivityEventId_CompleteRiftAchievement, dictionary);
+		_0024kob.OutputWebActivityOperateLog("finishtask", WebActivityEventId.WebActivityEventId_CompleteRiftAchievement, dictionary);
 		return true;
 	}
 
-	protected bool _0024tcc(int _1, List<BagItem> _1, out int _1)
+	protected bool _0024SEc(int _1, List<BagItem> _1, out int _1)
 	{
-		m_compBattleBase._0024xfd(_1);
+		m_compBattleBase._0024zJd(_1);
 		ConfigDataBattleTreasureBoxInfo configDataBattleTreasureBoxInfo = ConfigDataLoader.Instance.GetConfigDataBattleTreasureBoxInfo(_1);
-		if (!_0024evd(configDataBattleTreasureBoxInfo.DropId, _1, out _1, GameFunctionType.GameFunctionType_TreasureBox, _1))
+		if (!_0024oZd(configDataBattleTreasureBoxInfo.DropId, _1, out _1, GameFunctionType.GameFunctionType_TreasureBox, _1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected abstract bool _0024evd(int _1, List<BagItem> _1, out int _1, GameFunctionType _1, int _1);
+	protected abstract bool _0024oZd(int _1, List<BagItem> _1, out int _1, GameFunctionType _1, int _1);
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -949,9 +949,9 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		case GameEventIdDefine.CampDialogComplete:
 		{
 			ConfigDataRiftChapterInfo configDataRiftChapterInfo = null;
-			foreach (ConfigDataRiftChapterInfo item in _0024kLb)
+			foreach (ConfigDataRiftChapterInfo item in _0024Kob)
 			{
-				if (_0024yrD(item.ID, out var _))
+				if (_0024PWD(item.ID, out var _))
 				{
 					configDataRiftChapterInfo = item;
 					break;
@@ -959,18 +959,18 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			}
 			if (configDataRiftChapterInfo != null)
 			{
-				_0024kLb.Remove(configDataRiftChapterInfo);
-				m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.RiftChapterUnlock, configDataRiftChapterInfo.ID));
+				_0024Kob.Remove(configDataRiftChapterInfo);
+				m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.RiftChapterUnlock, configDataRiftChapterInfo.ID));
 			}
 			break;
 		}
 		}
 	}
 
-	private IDictionary<int, List<int>> _0024Tcc(int _1, bool _1)
+	private IDictionary<int, List<int>> _0024tEc(int _1, bool _1)
 	{
 		List<int> completedSectionIds = m_dcBase.GetCompleteSectionIds();
-		IList<int> list = _0024ucc();
+		IList<int> list = _0024TEc();
 		Dictionary<int, List<int>> chapterIdAndCompletedSections = new Dictionary<int, List<int>>();
 		if (_1)
 		{
@@ -1055,7 +1055,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return chapterIdAndCompletedSections;
 	}
 
-	private IList<int> _0024ucc()
+	private IList<int> _0024TEc()
 	{
 		List<int> list = new List<int>();
 		foreach (int completeSectionId in m_dcBase.GetCompleteSectionIds())
@@ -1069,7 +1069,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return list;
 	}
 
-	protected void _0024Ucc(int _1, bool _1, out List<int> _1, out List<int> _1, out int _1)
+	protected void _0024uEc(int _1, bool _1, out List<int> _1, out List<int> _1, out int _1)
 	{
 		_1 = new List<int>();
 		_1 = new List<int>();
@@ -1089,7 +1089,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 				{
-					if (!m_compBattleBase._0024ufd(battleAchievementId))
+					if (!m_compBattleBase._0024wJd(battleAchievementId))
 					{
 						_1.Add(battleAchievementId);
 					}
@@ -1106,7 +1106,7 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 			{
 				foreach (int battleTreasureBoxId in configDataBattleSceneInfo.BattleTreasureBoxIds)
 				{
-					if (!m_compBattleBase._0024Wfd(battleTreasureBoxId))
+					if (!m_compBattleBase._0024YJd(battleTreasureBoxId))
 					{
 						_1.Add(battleTreasureBoxId);
 					}
@@ -1119,28 +1119,28 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	private IEnumerable<BattleType> _0024GEe()
+	private IEnumerable<BattleType> _0024SKe()
 	{
 		return new List<BattleType> { BattleType.BattleType_Rift };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024nFd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GEe
-		return this._0024GEe();
+		//ILSpy generated this explicit interface implementation from .override directive in $SKe
+		return this._0024SKe();
 	}
 
-	private bool _0024hEe(BattleType _1, out int _1)
+	private bool _0024tKe(BattleType _1, out int _1)
 	{
-		int num = m_compBattleBase._0024Gfd(0);
-		if (_0024dRD(num))
+		int num = m_compBattleBase._0024IJd(0);
+		if (_0024UWD(num))
 		{
 			_1 = 4181;
 			return false;
 		}
-		int num2 = m_compBattleBase._0024Gfd(1);
+		int num2 = m_compBattleBase._0024IJd(1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(num2);
-		if (configDataBattleSceneInfo != null && m_compCharacterBase._0024phD(configDataBattleSceneInfo.AttackStaticActorPoolId))
+		if (configDataBattleSceneInfo != null && m_compCharacterBase._0024fMD(configDataBattleSceneInfo.AttackStaticActorPoolId))
 		{
 			_1 = 4181;
 			return false;
@@ -1149,114 +1149,114 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	bool ICustomizedProviderForBattle._0024NFd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hEe
-		return this._0024hEe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $tKe
+		return this._0024tKe(_1, out _1);
 	}
 
-	private IEnumerable<int> _0024HEe(BattleType _1)
+	private IEnumerable<int> _0024TKe(BattleType _1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024oFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HEe
-		return this._0024HEe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $TKe
+		return this._0024TKe(_1);
 	}
 
-	private BattleBase _0024iEe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024uKe(BattleType _1, IPropertiesCalculaterPool _1)
 	{
 		return new Battle4SinglePlayer(_1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024OFd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $iEe
-		return this._0024iEe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $uKe
+		return this._0024uKe(_1, _1);
 	}
 
-	private void _0024IEe(BattleType _1)
+	private void _0024UKe(BattleType _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024pFd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IEe
-		this._0024IEe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $UKe
+		this._0024UKe(_1);
 	}
 
-	private void _0024jEe(BattleType _1, out int _1)
+	private void _0024vKe(BattleType _1, out int _1)
 	{
 		_1 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024PFd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jEe
-		this._0024jEe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $vKe
+		this._0024vKe(_1, out _1);
 	}
 
-	private BattleCamp _0024JEe(BattleType _1)
+	private BattleCamp _0024VKe(BattleType _1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024qFd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JEe
-		return this._0024JEe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $VKe
+		return this._0024VKe(_1);
 	}
 
-	private bool _0024kEe(BattleType _1)
+	private bool _0024wKe(BattleType _1)
 	{
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024QFd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kEe
-		return this._0024kEe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wKe
+		return this._0024wKe(_1);
 	}
 
-	private bool _0024KEe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024WKe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024rFd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KEe
-		return this._0024KEe(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $WKe
+		return this._0024WKe(_1, _1, out _1);
 	}
 
-	public bool _0024uEd(BattleType _1)
+	public bool _0024wjd(BattleType _1)
 	{
 		return false;
 	}
 
-	public bool _0024UEd(BattleType _1, int _1, out int _1)
+	public bool _0024Wjd(BattleType _1, int _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024lEe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024xKe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024RFd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lEe
-		this._0024lEe(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xKe
+		this._0024xKe(_1, ref _1, ref _1, ref _1, ref _1);
 	}
 
-	private void _0024LEe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024XKe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		int[] array = m_compBattleBase._0024hfd();
+		int[] array = m_compBattleBase._0024jJd();
 		if (array.Length < 2)
 		{
-			_0024mPB("BattleType_Rift param count invalid");
+			_0024hQB("BattleType_Rift param count invalid");
 		}
 		else
 		{
@@ -1264,40 +1264,40 @@ public abstract class GamePlayerCompRiftBase : GamePlayerCompBase, IGamePlayerCo
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024sFd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LEe
-		this._0024LEe(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $XKe
+		this._0024XKe(_1, ref _1, ref _1, _1);
 	}
 
-	private void _0024mEe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024SFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mEe
-		this._0024mEe(_1, _1, ref _1, ref _1);
-	}
-
-	private void _0024MEe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024yKe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024tFd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MEe
-		this._0024MEe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yKe
+		this._0024yKe(_1, _1, ref _1, ref _1);
 	}
 
-	private IEnumerable<int> _0024nEe(BattleType _1)
+	private void _0024YKe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $YKe
+		this._0024YKe(_1, _1, ref _1, ref _1);
+	}
+
+	private IEnumerable<int> _0024zKe(BattleType _1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024TFd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nEe
-		return this._0024nEe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zKe
+		return this._0024zKe(_1);
 	}
 }

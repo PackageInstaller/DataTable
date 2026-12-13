@@ -108,11 +108,11 @@ public sealed class BuyEnegryUIController : UIControllerBase
 
 	public void UpdateBuyInfo()
 	{
-		int num = m_playerContext.GamePlayer._0024xDD();
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyCount);
-		int num3 = Math.Max(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyMaxTimes) - m_playerContext.GamePlayer._0024VDD(), 0);
+		int num = m_playerContext.GamePlayer._0024VID();
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyCount);
+		int num3 = Math.Max(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CurrencyBuyEnergyMaxTimes) - m_playerContext.GamePlayer._0024uID(), 0);
 		SetEnergy(num2, num, num3 <= 0);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuyEnergyTip1);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyEnergyTip1);
 		BuyEnergyTime.text = string.Format(format, num3);
 	}
 
@@ -123,7 +123,7 @@ public sealed class BuyEnegryUIController : UIControllerBase
 		CommonUIStateController componentInChildren = m_useCrystalText.GetComponentInChildren<CommonUIStateController>();
 		if ((bool)componentInChildren)
 		{
-			long num = m_playerContext.GamePlayer._0024BeD(CurrencyType.CurrencyType_Crystal);
+			long num = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal);
 			componentInChildren.SetToUIStateExtra((num >= _1) ? "Enough" : "NotEnough");
 		}
 		m_useCrystalButton.interactable = !_1;
@@ -131,12 +131,12 @@ public sealed class BuyEnegryUIController : UIControllerBase
 
 	private void UpdateItemInfo(int _1 = 0)
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
 		ConfigDataItemInfo configDataItemInfo = null;
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 		foreach (KeyValuePair<int, ConfigDataItemInfo> item in ConfigDataLoader.Instance.GetAllConfigDataItemInfo())
 		{
-			if (item.Value.FunType == ItemFunType.ItemFunType_AddEnergy && item.Value.ItemType == ItemType.ItemType_Item && m_playerContext.GamePlayer._0024MOd(item.Value.ID, ItemType.ItemType_Item) > 0)
+			if (item.Value.FunType == ItemFunType.ItemFunType_AddEnergy && item.Value.ItemType == ItemType.ItemType_Item && m_playerContext.GamePlayer._0024Qtd(item.Value.ID, ItemType.ItemType_Item) > 0)
 			{
 				configDataItemInfo = item.Value;
 				break;
@@ -150,7 +150,7 @@ public sealed class BuyEnegryUIController : UIControllerBase
 		{
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 			{
-				projectUPlayerContext.GamePlayer._0024MOd(configDataItemInfo.ID, ItemType.ItemType_Item);
+				projectUPlayerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, ItemType.ItemType_Item);
 			}
 			float num2 = ((configDataItemInfo.FunParams.Count <= 0) ? 1 : configDataItemInfo.FunParams.get_Item(0));
 			int num3 = ((_1 <= 0 || configDataItemInfo.ID != num) ? 1 : Mathf.CeilToInt((float)_1 / num2));
@@ -168,11 +168,11 @@ public sealed class BuyEnegryUIController : UIControllerBase
 		m_energyMedicineItemId = _1;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		int num = ((configDataItemInfo == null || configDataItemInfo.FunParams.Count <= 0) ? 1 : configDataItemInfo.FunParams.get_Item(0));
-		int num2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024MOd(_1, ItemType.ItemType_Item) : 0);
-		int num3 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
+		int num2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024Qtd(_1, ItemType.ItemType_Item) : 0);
+		int num3 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
 		if (_1 == num3)
 		{
-			_1 = Mathf.Min(_1, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick));
+			_1 = Mathf.Min(_1, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick));
 		}
 		m_useItemCount = (_1 = ((num2 <= 0) ? 1 : Mathf.Min(num2, _1)));
 		m_userItemEnegryValueText.text = (_1 * num).ToString();
@@ -191,7 +191,7 @@ public sealed class BuyEnegryUIController : UIControllerBase
 			CommonUIStateController component2 = m_reduceButton.GetComponent<CommonUIStateController>();
 			CommonUIStateController component3 = m_addButton.GetComponent<CommonUIStateController>();
 			CommonUIStateController component4 = m_maxButton.GetComponent<CommonUIStateController>();
-			int a = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick);
+			int a = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick);
 			a = Mathf.Min(a, num2);
 			component2.SetToUIStateExtra((_1 > 1) ? "Normal" : "Grey");
 			component3.SetToUIStateExtra((_1 < a) ? "Normal" : "Grey");
@@ -246,8 +246,8 @@ public sealed class BuyEnegryUIController : UIControllerBase
 
 	private void OnAddButtonCb()
 	{
-		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024MOd(m_energyMedicineItemId, ItemType.ItemType_Item) : 0);
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick);
+		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024Qtd(m_energyMedicineItemId, ItemType.ItemType_Item) : 0);
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick);
 		if (m_useItemCount < num && m_useItemCount < num2)
 		{
 			SetMedicine(m_energyMedicineItemId, m_useItemCount + 1);
@@ -256,10 +256,10 @@ public sealed class BuyEnegryUIController : UIControllerBase
 
 	private void OnMaxButtonCb()
 	{
-		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024MOd(m_energyMedicineItemId, ItemType.ItemType_Item) : 0);
+		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024Qtd(m_energyMedicineItemId, ItemType.ItemType_Item) : 0);
 		if (m_useItemCount < num)
 		{
-			int num2 = Mathf.Min(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick), num);
+			int num2 = Mathf.Min(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxFishPerClick), num);
 			SetMedicine(m_energyMedicineItemId, num2);
 		}
 	}

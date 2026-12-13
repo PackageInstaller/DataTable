@@ -10,23 +10,23 @@ public class BattleActorCompSpecialShield : BattleActorCompShieldBase
 	{
 	}
 
-	public override int _0024dfC()
+	public override int _0024zjC()
 	{
 		return m_shieldConfInfo.HpMax;
 	}
 
-	public override int _0024efC(HealInfo _1)
+	public override int _0024aJC(HealInfo _1)
 	{
 		_1.m_shieldHeal = 0;
 		_1.m_showShieldHeal = 0;
 		return 0;
 	}
 
-	public override void _0024UMC(DamageInfo _1)
+	public override void _0024rrC(DamageInfo _1)
 	{
 		if (m_curHp != 0)
 		{
-			if (_0024gBA(_1))
+			if (_0024EBA(_1))
 			{
 				_1.m_damage = 0;
 				_1.m_shieldDamage = 0;
@@ -35,14 +35,14 @@ public class BattleActorCompSpecialShield : BattleActorCompShieldBase
 			}
 			else
 			{
-				_0024ABA(_1, _1.m_showDamage = Math.Min(_1.m_damage, m_shieldConfInfo.FixedDamage));
+				_0024zbA(_1, _1.m_showDamage = Math.Min(_1.m_damage, m_shieldConfInfo.FixedDamage));
 			}
 		}
 	}
 
-	public override void _0024vMC(DamageInfo _1)
+	public override void _0024RrC(DamageInfo _1)
 	{
-		if (_0024gBA(_1))
+		if (_0024EBA(_1))
 		{
 			_1.m_damage = 0;
 		}
@@ -52,12 +52,12 @@ public class BattleActorCompSpecialShield : BattleActorCompShieldBase
 		}
 	}
 
-	public override void _0024VMC(bool _1, int _1)
+	public override void _0024srC(bool _1, int _1)
 	{
 		if (_1)
 		{
 			m_curHp += _1;
-			_0024aBA();
+			_0024YbA();
 		}
 		else
 		{
@@ -67,17 +67,17 @@ public class BattleActorCompSpecialShield : BattleActorCompShieldBase
 				m_curHp = 0;
 			}
 		}
-		if (_0024afC())
+		if (_0024wjC())
 		{
-			_0024eBA(false);
+			_0024CBA(false);
 		}
 		else
 		{
-			_0024fBA();
+			_0024DBA();
 		}
 	}
 
-	private bool _0024gBA(DamageInfo _1)
+	private bool _0024EBA(DamageInfo _1)
 	{
 		if ((_1.m_damageFlag & 4) != 0)
 		{
@@ -89,8 +89,8 @@ public class BattleActorCompSpecialShield : BattleActorCompShieldBase
 		}
 		if (m_shieldConfInfo.ImmuneAbsoluteDamage == 1 && _1.m_damgeType == DamageInfo.DamageType.Absolute)
 		{
-			FightCtx fightCtx = m_env._0024SYC();
-			if (fightCtx.CurrentContextSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase && actorSkillNormalAttackBase._0024oPC() == SkillDamageType.SkillDamageType_SpecialAbsolute)
+			FightCtx fightCtx = m_env._0024Udd();
+			if (fightCtx.CurrentContextSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase && actorSkillNormalAttackBase._0024LuC() == SkillDamageType.SkillDamageType_SpecialAbsolute)
 			{
 				return false;
 			}

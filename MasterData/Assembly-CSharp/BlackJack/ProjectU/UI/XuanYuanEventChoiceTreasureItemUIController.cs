@@ -90,10 +90,10 @@ public class XuanYuanEventChoiceTreasureItemUIController : UIControllerBase
 			}
 			m_itemQualityCtrl.SetToUIStateExtra(text, false, false);
 		}
-		m_itemName.text = ConfigDataUtils._0024kGb(configDataClimbTowerTreasureCardInfo.NameStrKey);
+		m_itemName.text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardInfo.NameStrKey);
 		m_itemIcon.sprite = AssetUtility.GetSprite(configDataClimbTowerTreasureCardInfo.Icon);
-		m_detailName.text = ConfigDataUtils._0024kGb(configDataClimbTowerTreasureCardInfo.ItemDescriptTitleStrKey);
-		string input = ConfigDataUtils._0024kGb(configDataClimbTowerTreasureCardInfo.ItemDescriptDetailStrKey);
+		m_detailName.text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardInfo.ItemDescriptTitleStrKey);
+		string input = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardInfo.ItemDescriptDetailStrKey);
 		string pattern = "[+-]?\\d+%?";
 		string text2 = Regex.Replace(input, pattern, "<color=#1F8128FF>$0</color>");
 		Text skillDesc = m_skillDesc;
@@ -115,11 +115,11 @@ public class XuanYuanEventChoiceTreasureItemUIController : UIControllerBase
 		}
 		else if (configDataClimbTowerTreasureCardInfo.TreasureCardType == ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_StarUp)
 		{
-			IStaticActor staticActor = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null)?.GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0));
+			IStaticActor staticActor = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null)?.GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0));
 			if (staticActor != null)
 			{
-				int num = staticActor._0024FbC();
-				RepeatedField<int> starSkillIdList = staticActor._0024mGd().StarSkillIdList;
+				int num = staticActor._0024BFC();
+				RepeatedField<int> starSkillIdList = staticActor._0024Old().StarSkillIdList;
 				if (starSkillIdList != null && num < starSkillIdList.Count)
 				{
 					m_skillId = starSkillIdList.get_Item(num);
@@ -134,7 +134,7 @@ public class XuanYuanEventChoiceTreasureItemUIController : UIControllerBase
 		if (configDataSkillInfo != null)
 		{
 			m_skillIcon.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
-			m_skillName.text = ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey);
+			m_skillName.text = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
 		}
 		else
 		{
@@ -142,7 +142,7 @@ public class XuanYuanEventChoiceTreasureItemUIController : UIControllerBase
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_skillIcon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
-				m_skillName.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey);
+				m_skillName.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
 			}
 		}
 		m_skillDesc.transform.parent.SetActiveSafely(m_skillId != 0);

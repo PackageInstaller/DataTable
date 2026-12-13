@@ -40,19 +40,19 @@ public sealed class GrowingFastUIController : UIControllerBase
 
 	public void UpdateInfoAndShow()
 	{
-		NoviceSpeedBuffInfo noviceSpeedBuffInfo = GameStaticVar.gamePlayer._0024keD();
+		NoviceSpeedBuffInfo noviceSpeedBuffInfo = GameStaticVar.gamePlayer._0024IjD();
 		if (noviceSpeedBuffInfo != null)
 		{
 			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(noviceSpeedBuffInfo.SrcActivityId);
 			if (configDataOperationalActivityInfo != null)
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NoviceSpeedLevel);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedLevel);
 				m_growingFastLevelText.text = string.Format(format, configDataOperationalActivityInfo.OperationalActivityParms.GetValueSafely(0).P1);
 			}
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NoviceSpeedDetail);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedDetail);
 			m_growingFastDescText.text = text.Replace("\\n", "\n");
-			m_growingBuffLevelText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NoviceSpeedBuffLevelText);
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NoviceSpeedBuffDescText);
+			m_growingBuffLevelText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedBuffLevelText);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoviceSpeedBuffDescText);
 			m_growingBuffDescText.text = text2.Replace("\\n", "\n");
 			m_commonUIState.SetToUIStateExtra("Show");
 		}

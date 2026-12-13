@@ -17,7 +17,7 @@ public sealed class FlowerPoolTipUnlockUIController : UIControllerBase
 	public void ShowView(string _1, ConditionInfo _1)
 	{
 		m_text.text = _1;
-		bool flag = GameStaticVar.gamePlayer._0024JkD(_1, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024ZpD(_1, out var _);
 		m_lvNum.SetToUIStateExtra(flag ? "Normal" : "Red");
 	}
 }

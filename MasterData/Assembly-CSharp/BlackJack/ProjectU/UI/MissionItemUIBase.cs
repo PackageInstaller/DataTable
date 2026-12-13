@@ -98,8 +98,8 @@ public class MissionItemUIBase : UIControllerBase
 	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
 	{
 		m_mission = _1;
-		m_missionConfigId = m_mission._0024GBe();
-		m_missionInfo = m_mission._0024FBe();
+		m_missionConfigId = m_mission._0024SHe();
+		m_missionInfo = m_mission._0024RHe();
 		UpdateInfo();
 	}
 
@@ -127,23 +127,23 @@ public class MissionItemUIBase : UIControllerBase
 	{
 		if (null != m_titleText)
 		{
-			m_titleText.text = ConfigDataUtils._0024kGb(m_missionInfo.TitleStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
 		}
-		m_descText.text = ConfigDataUtils._0024kGb(m_missionInfo.DescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
 		int num = -1;
 		int num2 = -1;
 		if (GameStaticVar.gamePlayer != null)
 		{
-			num = GameStaticVar.gamePlayer._0024bSD(m_missionConfigId);
-			if (GameStaticVar.gamePlayer._0024KeD())
+			num = GameStaticVar.gamePlayer._0024SXD(m_missionConfigId);
+			if (GameStaticVar.gamePlayer._0024jjD())
 			{
 				num2 = m_missionInfo.NoviceSpeedReward;
 			}
 		}
 		FillDropItemInfo(num, num2);
-		float num3 = (float)m_missionInfo._0024Pjb(0) * 1f;
-		float num4 = ((m_mission != null) ? ((float)m_mission._0024HBe() * 1f) : num3);
-		bool flag = m_mission != null && m_mission._0024hBe();
+		float num3 = (float)m_missionInfo._0024tjb(0) * 1f;
+		float num4 = ((m_mission != null) ? ((float)m_mission._0024THe() * 1f) : num3);
+		bool flag = m_mission != null && m_mission._0024tHe();
 		FillProgressInfo(num4, num3, flag, m_mission == null);
 	}
 

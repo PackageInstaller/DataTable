@@ -11,7 +11,7 @@ public class LBJinDanZengLiOperationalActivity : LBOperationalActivityBase, ILBJ
 	{
 	}
 
-	public override bool _0024mCe(int _1, out int _1)
+	public override bool _0024yIe(int _1, out int _1)
 	{
 		_1 = 0;
 		int activityId = m_readOnlyBase.ActivityId;
@@ -29,12 +29,12 @@ public class LBJinDanZengLiOperationalActivity : LBOperationalActivityBase, ILBJ
 		return true;
 	}
 
-	public bool _0024QCe()
+	public bool _0024Cje()
 	{
 		foreach (KeyValuePair<int, ConfigDataJinDanZengLiInfo> item in ConfigDataLoader.Instance.GetAllConfigDataJinDanZengLiInfo())
 		{
 			ConfigDataJinDanZengLiInfo value = item.Value;
-			if (value.RelatedActivityId == m_readOnlyBase.ActivityId && !m_env._0024ODe(value.MissionId))
+			if (value.RelatedActivityId == m_readOnlyBase.ActivityId && !m_env._0024Ake(value.MissionId))
 			{
 				return false;
 			}

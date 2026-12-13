@@ -4,110 +4,110 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompFaBaoFake : ICommonActorCompFaBao, ICommonActorComp, ICommonActorFaBao, ICommonActorFaBaoBasic, ICommonActorFaBaoForge, ICommonActorFaBaoSoul
 {
-	public bool _0024GIC()
+	public bool _0024dnC()
 	{
 		return true;
 	}
 
-	public bool _0024hIC()
+	public bool _0024DnC()
 	{
 		return true;
 	}
 
-	public ConfigDataFaBaoInfo _0024QjC()
+	public ConfigDataFaBaoInfo _0024nNC()
 	{
 		return null;
 	}
 
-	public void _0024rjC()
+	public void _0024NNC()
 	{
 	}
 
-	public void _0024RjC(int _1)
+	public void _0024oNC(int _1)
 	{
 	}
 
-	public void _0024sjC(int _1)
+	public void _0024ONC(int _1)
 	{
 	}
 
-	public void _0024SjC(int _1)
+	public void _0024pNC(int _1)
 	{
 	}
 
-	public void _0024tjC(int _1, int _1)
+	public void _0024PNC(int _1, int _1)
 	{
 	}
 
-	public void _0024TjC(int _1, int _1, int _1)
+	public void _0024qNC(int _1, int _1, int _1)
 	{
 	}
 
-	public void _0024UjC()
+	public void _0024rNC()
 	{
 	}
 
-	public int _0024vjC()
-	{
-		return 0;
-	}
-
-	public int _0024VjC()
+	public int _0024RNC()
 	{
 		return 0;
 	}
 
-	public bool _0024wjC()
+	public int _0024sNC()
+	{
+		return 0;
+	}
+
+	public bool _0024SNC()
 	{
 		return false;
 	}
 
-	public bool _0024WjC(int _1)
+	public bool _0024tNC(int _1)
 	{
 		return false;
 	}
 
-	public FaBaoForgeSlotInfo _0024xjC(int _1)
+	public FaBaoForgeSlotInfo _0024TNC(int _1)
 	{
 		return null;
 	}
 
-	public bool _0024XjC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1)
+	public bool _0024uNC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1)
 	{
 		_1 = null;
 		_1 = null;
 		return false;
 	}
 
-	public int _0024yjC()
+	public int _0024UNC()
 	{
 		return 0;
 	}
 
-	public bool _0024YjC(int _1)
+	public bool _0024vNC(int _1)
 	{
 		return false;
 	}
 
-	public bool _0024zjC(int _1, out FaBaoSoulType _1)
+	public bool _0024VNC(int _1, out FaBaoSoulType _1)
 	{
 		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
 		return false;
 	}
 
-	public FaBaoSoulSlotInfo _0024ZjC(int _1, out FaBaoSoulType _1)
+	public FaBaoSoulSlotInfo _0024wNC(int _1, out FaBaoSoulType _1)
 	{
 		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
 		return null;
 	}
 
-	public bool _0024aJC(int _1, out int _1)
+	public bool _0024WNC(int _1, out int _1)
 	{
 		_1 = 0;
 		return false;
 	}
 
-	public void _0024ujC(int _1, int _1, int _1)
+	public void _0024QNC(int _1, int _1, int _1)
 	{
 	}
 }

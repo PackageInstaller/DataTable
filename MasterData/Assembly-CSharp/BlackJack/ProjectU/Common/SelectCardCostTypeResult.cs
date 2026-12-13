@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class SelectCardCostTypeResult
 {
 	[CompilerGenerated]
-	private bool _0024ToA;
+	private bool _0024epA;
 
 	[CompilerGenerated]
-	private SelectCardCostType _0024uoA;
+	private SelectCardCostType _0024EpA;
 
 	[CompilerGenerated]
-	private int _0024UoA;
+	private int _0024fpA;
 
 	[CompilerGenerated]
-	private int _0024voA;
+	private int _0024FpA;
 
 	[CompilerGenerated]
-	private int _0024VoA;
+	private int _0024gpA;
 
 	[CompilerGenerated]
-	private bool _0024woA;
+	private bool _0024GpA;
 
 	public bool CanSelect
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ToA;
+			return _0024epA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ToA = value;
+			_0024epA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class SelectCardCostTypeResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024uoA;
+			return _0024EpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uoA = value;
+			_0024EpA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class SelectCardCostTypeResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024UoA;
+			return _0024fpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UoA = value;
+			_0024fpA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class SelectCardCostTypeResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024voA;
+			return _0024FpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024voA = value;
+			_0024FpA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class SelectCardCostTypeResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024VoA;
+			return _0024gpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VoA = value;
+			_0024gpA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class SelectCardCostTypeResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024woA;
+			return _0024GpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024woA = value;
+			_0024GpA = value;
 		}
 	}
 }

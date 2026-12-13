@@ -33,7 +33,7 @@ public class FestivalUIItemController : FestivalUIItemBaseController
 		{
 			if (m_isUnlock)
 			{
-				component._0024cpb();
+				component._0024Fpb();
 			}
 			component.SetActiveSafely(m_isUnlock);
 		}

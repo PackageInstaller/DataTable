@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class VoteCSSVoteEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024FuA;
+	private int _0024WVA;
 
 	[CompilerGenerated]
-	private DateTime _0024guA;
+	private DateTime _0024xVA;
 
 	public HashSet<int> GMTFreezeItems = new HashSet<int>();
 
@@ -25,12 +25,12 @@ public class VoteCSSVoteEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FuA;
+			return _0024WVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FuA = value;
+			_0024WVA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class VoteCSSVoteEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024guA;
+			return _0024xVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024guA = value;
+			_0024xVA = value;
 		}
 	}
 }

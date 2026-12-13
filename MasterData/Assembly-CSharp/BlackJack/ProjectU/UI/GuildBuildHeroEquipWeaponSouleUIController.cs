@@ -49,7 +49,7 @@ public class GuildBuildHeroEquipWeaponSouleUIController : UIControllerBase
 		{
 			return;
 		}
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 		if (_1 < array.Length)
 		{
 			WeaponSlotStatus key = array[_1].Key;
@@ -67,19 +67,19 @@ public class GuildBuildHeroEquipWeaponSouleUIController : UIControllerBase
 				return;
 			}
 			m_rootStateCtrl.SetToUIStateExtra("Lock", true, false);
-			ConfigDataCharacterWeaponInfo config = _1._0024fid().Config;
+			ConfigDataCharacterWeaponInfo config = _1._0024HMd().Config;
 			if (_1 < config.OpenSlotEnhanceLevels.Count)
 			{
 				int num = config.OpenSlotEnhanceLevels.get_Item(_1);
 				m_slotLockLevelTxt.text = num.ToString();
 				return;
 			}
-			Debug.LogErrorFormat("{0}的武器槽索引{1}超过了总的槽位数B{2}", _1._0024QeC(), _1, config.OpenSlotEnhanceLevels.Count);
+			Debug.LogErrorFormat("{0}的武器槽索引{1}超过了总的槽位数B{2}", _1._0024MIC(), _1, config.OpenSlotEnhanceLevels.Count);
 			m_slotLockLevelTxt.text = string.Empty;
 		}
 		else
 		{
-			Debug.LogErrorFormat("{0}的武器槽索引{1}超过了总的槽位数A{2}", _1._0024QeC(), _1, array.Length);
+			Debug.LogErrorFormat("{0}的武器槽索引{1}超过了总的槽位数A{2}", _1._0024MIC(), _1, array.Length);
 			m_rootStateCtrl.SetToUIStateExtra("Empty", true, false);
 		}
 	}

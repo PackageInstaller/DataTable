@@ -94,13 +94,13 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -136,7 +136,7 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -151,7 +151,7 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 			return;
 		}
 		WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024gMd();
 		foreach (KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair in array)
 		{
 			SoulItemInfo value = keyValuePair.Value;
@@ -211,7 +211,7 @@ public sealed class SoulPackSetUITask(string _1) : UITask(typeof(SoulPackSetUITa
 			{
 				PlayUIProcess(m_mainCtrl.CreateShowPanelState());
 				WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
-				WeaponInfo weaponInfo = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024fid();
+				WeaponInfo weaponInfo = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024HMd();
 				m_mainCtrl.UpdateProp(weaponInfo, m_charDataType, m_equipType);
 			}
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)

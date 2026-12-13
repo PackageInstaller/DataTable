@@ -17,7 +17,7 @@ public static class BattlePassUtil
 	public static bool IsBattlePassOpen()
 	{
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
-		if (PlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_BattlePass, out var _) && activityInfo != null && activityInfo._0024jCe(PlayerContext.GetCurrServerTime()) && !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BattlePass, _1: false))
+		if (PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_BattlePass, out var _) && activityInfo != null && activityInfo._0024vIe(PlayerContext.GetCurrServerTime()) && !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BattlePass, _1: false))
 		{
 			return IsBattlePassStatueLegal();
 		}
@@ -62,7 +62,7 @@ public static class BattlePassUtil
 
 	public static string GetRealMoneySymbol(int _1)
 	{
-		string result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RealMoneySymbol), string.Empty);
+		string result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RealMoneySymbol), string.Empty);
 		ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
 		return result;
 	}
@@ -84,7 +84,7 @@ public static class BattlePassUtil
 
 	public static bool IsBattlePassStatueLegal()
 	{
-		if (PlayerContext.GamePlayer._0024PED() < 0)
+		if (PlayerContext.GamePlayer._0024oJD() < 0)
 		{
 			Debug.LogError("BattlePassUtil.IsBattlePassStatueLegal BattlePass Level error");
 		}
@@ -93,12 +93,12 @@ public static class BattlePassUtil
 
 	public static bool IsBattlePassEnd()
 	{
-		return GetActivityInfo()?._0024iCe(PlayerContext.GetCurrServerTime()) ?? true;
+		return GetActivityInfo()?._0024uIe(PlayerContext.GetCurrServerTime()) ?? true;
 	}
 
 	public static bool CanGetRewardButtonShow(out int _1)
 	{
-		if (!PlayerContext.GamePlayer._0024OED(out var _, out _1))
+		if (!PlayerContext.GamePlayer._0024nJD(out var _, out _1))
 		{
 			return _1 == 3001;
 		}
@@ -117,9 +117,9 @@ public static class BattlePassUtil
 
 	public static string TimeSpanToString(TimeSpan _1)
 	{
-		string value = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Minute);
+		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
 		StringBuilder stringBuilder = new StringBuilder();
 		if (_1.Days > 0)
 		{
@@ -185,7 +185,7 @@ public static class BattlePassUtil
 	{
 		if (!IsNormalActivationBought(_1) && !IsAdvanceActivationBought(_1))
 		{
-			return PlayerContext.GamePlayer._0024RED();
+			return PlayerContext.GamePlayer._0024qJD();
 		}
 		return true;
 	}
@@ -228,7 +228,7 @@ public static class BattlePassUtil
 
 	public static bool IsActivationBought(int _1)
 	{
-		GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024TTD(_1);
+		GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024lzD(_1);
 		if (giftStoreItem != null && giftStoreItem.BoughtNum > 0)
 		{
 			return true;
@@ -243,7 +243,7 @@ public static class BattlePassUtil
 
 	public static int GetCurBattlePassId()
 	{
-		return PlayerContext.GamePlayer._0024pED();
+		return PlayerContext.GamePlayer._0024NJD();
 	}
 
 	public static int GetBattlePassMissionComCount(MissionType _1)
@@ -252,15 +252,15 @@ public static class BattlePassUtil
 		if (_1 != MissionType.MissionType_BattlePass)
 		{
 			int totalWeeklyExp = GetTotalWeeklyExp();
-			int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
+			int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
 			if (totalWeeklyExp >= num2)
 			{
 				return num;
 			}
 		}
-		foreach (ILBGamePlayerProcessingMissionBase item in PlayerContext.GamePlayer._0024TRD(_1))
+		foreach (ILBGamePlayerProcessingMissionBase item in PlayerContext.GamePlayer._0024lxD(_1))
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				num++;
 			}
@@ -308,13 +308,13 @@ public static class BattlePassUtil
 		{
 			return DateTime.MaxValue;
 		}
-		DateTime dateTime = activityInfo._0024gCe();
+		DateTime dateTime = activityInfo._0024sIe();
 		switch (_1)
 		{
 		case MissionType.MissionType_BattlePassWeekly:
 		{
 			PlayerContext.GetCurrServerTime();
-			DateTime dateTime2 = PlayerContext.GamePlayer._0024BSD();
+			DateTime dateTime2 = PlayerContext.GamePlayer._0024tXD();
 			if (!(dateTime2 > dateTime))
 			{
 				return dateTime2;
@@ -335,7 +335,7 @@ public static class BattlePassUtil
 
 	public static int GetTotalWeeklyExp()
 	{
-		return ((GamePlayerBase)GameStaticVar.gamePlayer)._0024RLd()._0024Wne();
+		return ((GamePlayerBase)GameStaticVar.gamePlayer)._0024Uqd()._0024QTe();
 	}
 
 	public static bool CanShowBugLevelTip()
@@ -349,7 +349,7 @@ public static class BattlePassUtil
 		{
 			return false;
 		}
-		return (GetActivityInfo()._0024gCe() - PlayerContext.GetCurrServerTime()).Days <= 7;
+		return (GetActivityInfo()._0024sIe() - PlayerContext.GetCurrServerTime()).Days <= 7;
 	}
 
 	public static string GetBattlePassWeekExpGetProgressStr()

@@ -167,7 +167,7 @@ public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).N
 			if (sBSectHuanShouPrefabChangeBaseNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024sNb(EventID.HuanShou_PrefabChangeBase, m_index);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HuanShou_PrefabChangeBase, m_index);
 			}
 			else
 			{
@@ -179,7 +179,7 @@ public class HuanShouInfoUITask(string _1) : UITask(typeof(HuanShouInfoUITask).N
 
 	private void OnConditionCb(UIControllerBase _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024sXD(m_mainCtrl.ConfHuanShouInfo.ID))
+		if (!GameStaticVar.gamePlayer._0024qde(m_mainCtrl.ConfHuanShouInfo.ID))
 		{
 			m_unLockCtrl.UpdateInfo(m_mainCtrl.ConfHuanShouInfo);
 			m_unLockCtrl.Show(_1: true);

@@ -97,7 +97,7 @@ public class SouShenDrawCardUICtrl : UIControllerBase
 
 	private void InnerUpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024ezD() * ConfigDataSouShenConstInfo.ConstValue.RollOnceNeedYaoChen;
+		int num = GameStaticVar.gamePlayer._0024cEe() * ConfigDataSouShenConstInfo.ConstValue.RollOnceNeedYaoChen;
 		m_valueText.text = num.ToString();
 		m_continueBtnState.SetToUIStateExtra((num > 0) ? "Normal" : "Grey");
 	}
@@ -116,7 +116,7 @@ public class SouShenDrawCardUICtrl : UIControllerBase
 
 	private bool IsCardNew(int _1, List<int> _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024aWd(_1);
+		int num = GameStaticVar.gamePlayer._0024kbD(_1);
 		int num2 = Enumerable.Count(_1, (int num3) => num3 == _1);
 		return num == num2;
 	}

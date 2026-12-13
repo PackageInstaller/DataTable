@@ -99,12 +99,12 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 			return;
 		}
 		m_formationPosDic.Clear();
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		for (int i = 0; i < 8; i++)
 		{
 			m_formationPosDic.set_Item(i, (botGameGSEntryInfo.DisplayInfo.FormationPosInfos.Count > i) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos.get_Item(i).CharId : 0);
 		}
-		UserSummary showUserSummaryInfo = GameStaticVar.gamePlayer._0024OSD();
+		UserSummary showUserSummaryInfo = GameStaticVar.gamePlayer._0024gyD();
 		new BotGameRankQueryNetTask(botGameGSEntryInfo.EntryId, new List<string> { showUserSummaryInfo.UserId }).Send((BotGameRankQueryNetTask botGameRankQueryNetTask) =>
 		{
 			new BotGameGetCompeteUserNetTask().Send((BotGameGetCompeteUserNetTask botGameGetCompeteUserNetTask) =>
@@ -207,7 +207,7 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 
 	private void OnRecorderBtnClick(string _1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
 		{
 			GetReportId(_1, (ulong num) =>
 			{
@@ -225,8 +225,8 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 
 	private void GetReportId(string _1, Action<ulong> _1)
 	{
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
-		if (_1 == GameStaticVar.gamePlayer._0024PeD())
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		if (_1 == GameStaticVar.gamePlayer._0024ojD())
 		{
 			_1?.Invoke(botGameGSEntryInfo.HisReportId);
 			return;
@@ -261,7 +261,7 @@ public class BotGameChallengeSummaryUITask(string _1) : UITask(typeof(BotGameCha
 			{
 				if (botGameReBattleStartNetTask.Result == 0)
 				{
-					int num = GameStaticVar.gamePlayer._0024tfD();
+					int num = GameStaticVar.gamePlayer._0024RkD();
 					ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
 					Singleton<BattleManager>.Instance.StartBattle(configDataBotGameEntryInfo.RewardBattleSceneId);
 					BattleStaticVar.PreIntent = CurrentIntent;

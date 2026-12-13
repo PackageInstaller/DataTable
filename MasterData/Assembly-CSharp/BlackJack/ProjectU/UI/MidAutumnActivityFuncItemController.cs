@@ -29,7 +29,7 @@ public class MidAutumnActivityFuncItemController : ActivitySceneIFuncBaseItemCon
 		int num = 0;
 		if (m_redCmp != null)
 		{
-			num = Singleton<RedPointSystem>.Instance._0024mpb(m_redCmp.msTreeNodeName);
+			num = Singleton<RedPointSystem>.Instance._0024Ppb(m_redCmp.msTreeNodeName);
 		}
 		if ((bool)m_panelState)
 		{

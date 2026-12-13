@@ -19,9 +19,9 @@ public class BattleResultGDTribulation : BattleResultLocal
 	protected override void OnInit()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		m_entryId = gamePlayer._0024vsd();
-		m_levelId = gamePlayer._0024Vsd();
-		m_difficulty = gamePlayer._0024wsd();
+		m_entryId = gamePlayer._0024zWd();
+		m_levelId = gamePlayer._0024ZWd();
+		m_difficulty = gamePlayer._0024axd();
 	}
 
 	protected override void OnBattleFinishNetTaskStop(Task _1)

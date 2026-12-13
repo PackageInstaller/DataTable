@@ -53,14 +53,14 @@ public class TravelSetHeroUICtrl : ScrollItemBaseUIController
 		if (m_state != State.Blank)
 		{
 			UIUtility.SetHeadIcon(m_charImage, _1);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 			if (staticActor == null)
 			{
 				UIUtility.SetCircleRarityImg((int)ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).Rarity, m_rarityImage);
 			}
 			else
 			{
-				staticActor._0024IbC();
+				staticActor._0024EFC();
 			}
 			HomeTravelCharacterInfo characterInfo = _1.GetCharacterInfo(_1);
 			m_lvlText.text = characterInfo.Level.ToString();

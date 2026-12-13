@@ -20,8 +20,8 @@ public class TurnTableOB1UIController : UIControllerBase
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024DTD(_1);
-		ActivityParam activityParam = ((iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ECe() != null && iLBOperationalActivityBase._0024ECe().OperationalActivityParms != null && iLBOperationalActivityBase._0024ECe().OperationalActivityParms.Count > 0) ? iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0) : null);
+		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024vYD(_1);
+		ActivityParam activityParam = ((iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024QIe() != null && iLBOperationalActivityBase._0024QIe().OperationalActivityParms != null && iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Count > 0) ? iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0) : null);
 		if (activityParam != null && activityParam.P3 > 0)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(activityParam.P3);
@@ -32,7 +32,7 @@ public class TurnTableOB1UIController : UIControllerBase
 		}
 		else
 		{
-			m_heroImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(projectUPlayerContext.GamePlayer._0024XdD(), 0L));
+			m_heroImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(projectUPlayerContext.GamePlayer._0024wiD(), 0L));
 		}
 	}
 }

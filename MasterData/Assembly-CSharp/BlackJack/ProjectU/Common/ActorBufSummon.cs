@@ -36,9 +36,9 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		}
 	}
 
-	public override void _0024wFC(ActorBufBase _1)
+	public override void _0024SkC(ActorBufBase _1)
 	{
-		base._0024wFC(_1);
+		base._0024SkC(_1);
 		if (_1 is ActorBufSummon actorBufSummon)
 		{
 			_0024kj.Clear();
@@ -46,24 +46,24 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		}
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
-		_0024vS();
+		base._0024HkC();
+		_0024US();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024TS() == 1)
+		if (_0024tS() == 1)
 		{
-			_0024kj.RemoveAll((BattleActorChar battleActorChar) => battleActorChar._0024QbC() || battleActorChar._0024sEC());
+			_0024kj.RemoveAll((BattleActorChar battleActorChar) => battleActorChar._0024MFC() || battleActorChar._0024ojC());
 			return _0024kj.Count == 0;
 		}
-		if (_0024TS() == 2)
+		if (_0024tS() == 2)
 		{
 			foreach (BattleActorChar item in _0024kj)
 			{
-				if (item._0024Ci())
+				if (item._0024di())
 				{
 					return false;
 				}
@@ -72,30 +72,30 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		return true;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanSummon))
+		if (m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanSummon))
 		{
 			return;
 		}
-		if (_0024TS() == 2)
+		if (_0024tS() == 2)
 		{
+			_0024rS();
+		}
+		else if (_0024tS() == 3)
+		{
+			_0024rS();
 			_0024RS();
 		}
-		else if (_0024TS() == 3)
-		{
-			_0024RS();
-			_0024sS();
-		}
-		BattleGrid[,] array = _0024El()._0024gYC();
-		Grid2D grid2D = _0024FiC();
+		BattleGrid[,] array = _0024El()._0024idd();
+		Grid2D grid2D = _0024cMC();
 		int charId = _0024Kj.get_Item(0).CharId;
 		ConfigDataCharacterInfo charInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId);
 		List<BattleGrid> destGrids = new List<BattleGrid>();
-		int num = _0024VS();
-		GridUtility._0024Df(array, grid2D, num, (BattleGrid battleGrid) =>
+		int num = _0024vS();
+		GridUtility._0024ef(array, grid2D, num, (BattleGrid battleGrid) =>
 		{
-			if (battleGrid != null && battleGrid._0024jH() == null && battleGrid._0024FH(charInfo.MoveType))
+			if (battleGrid != null && battleGrid._0024JH() == null && battleGrid._0024gH(charInfo.MoveType))
 			{
 				destGrids.Add(battleGrid);
 				return true;
@@ -103,77 +103,77 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 			return false;
 		});
 		Dictionary<PropertiesId, Fix64>  = null;
-		PropertyUtil._0024rf(out , m_owner, InheritProperty);
+		PropertyUtil._0024Rf(out , m_owner, InheritProperty);
 		IBattleActorEnv battleActorEnv = _0024El();
 		bool flag = false;
 		try
 		{
-			battleActorEnv._0024uad(_1: false);
+			battleActorEnv._0024wEd(_1: false);
 			flag = true;
-			m_owner._0024bab();
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupStart);
-			BattleActorChar battleActorChar = _0024giC();
+			m_owner._0024Cab();
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
+			BattleActorChar battleActorChar = _0024CMC();
 			int num2 = 0;
 			foreach (BattleGrid item in destGrids)
 			{
-				m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-				SummonConfig summonConfig = _0024wS(num2);
+				m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+				SummonConfig summonConfig = _0024VS(num2);
 				if (summonConfig == null)
 				{
-					DebugUtility._0024Pdb("bufSummon error bufId:{0}, summon config is null", _0024wK());
+					DebugUtility._0024rdb("bufSummon error bufId:{0}, summon config is null", _0024wK());
 					break;
 				}
-				battleActorEnv._0024bAd(summonConfig.CharId, _0024tS(), _0024US(), summonConfig.TeamType, summonConfig.TeamId, item._0024dH().m_x, item._0024dH().m_y, , out var _2, out var _3, battleActorChar, m_inheritGodDemon);
+				battleActorEnv._0024dfd(summonConfig.CharId, _0024SS(), _0024uS(), summonConfig.TeamType, summonConfig.TeamId, item._0024DH().m_x, item._0024DH().m_y, , out var _2, out var _3, battleActorChar, m_inheritGodDemon);
 				if (_3 == 0)
 				{
 					_0024kj.Add(_2 as BattleActorChar);
-					m_owner._0024Kab(m_owner, _2, 0, 0, null, _0024uS());
-					m_owner._0024nDC(_2 as BattleActorChar);
+					m_owner._0024mab(m_owner, _2, 0, 0, null, _0024TS());
+					m_owner._0024IiC(_2 as BattleActorChar);
 				}
 				else
 				{
-					DebugUtility._0024Pdb("bufSummon error bufId:{0}", _0024wK());
+					DebugUtility._0024rdb("bufSummon error bufId:{0}", _0024wK());
 				}
-				m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+				m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
 				num2++;
 			}
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-			m_owner._0024bab();
-			battleActorEnv._0024uad(_1: true);
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+			m_owner._0024Cab();
+			battleActorEnv._0024wEd(_1: true);
 			flag = false;
-			battleActorEnv._0024vad();
+			battleActorEnv._0024xEd();
 		}
 		finally
 		{
 			if (flag)
 			{
-				battleActorEnv._0024uad(_1: true);
+				battleActorEnv._0024wEd(_1: true);
 			}
 		}
-		_0024El()._0024JAd();
-		((IBattleActorCompOwner)m_owner)._0024tNC()._0024iZC();
+		_0024El()._0024Lfd();
+		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
 	}
 
-	private void _0024RS()
+	private void _0024rS()
 	{
 		for (int i = 0; i < _0024kj.Count; i++)
 		{
-			if (_0024kj.get_Item(i) != null && (!_0024kj.get_Item(i)._0024QbC() || !_0024kj.get_Item(i)._0024sEC()))
+			if (_0024kj.get_Item(i) != null && (!_0024kj.get_Item(i)._0024MFC() || !_0024kj.get_Item(i)._0024ojC()))
 			{
-				_0024kj.get_Item(i)._0024SEC();
-				_0024kj.get_Item(i)._0024oab(_0024kj.get_Item(i), true);
+				_0024kj.get_Item(i)._0024OjC();
+				_0024kj.get_Item(i)._0024Pab(_0024kj.get_Item(i), true);
 			}
 		}
 		_0024kj.Clear();
 	}
 
-	private void _0024sS()
+	private void _0024RS()
 	{
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024tNC();
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)m_owner)._0024qsC();
 		List<BattleActorChar> list = null;
-		foreach (BattleActorChar item in battleActorEnv._0024nqC())
+		foreach (BattleActorChar item in battleActorEnv._0024PUC())
 		{
-			if (_0024SS(item))
+			if (_0024sS(item))
 			{
 				if (list == null)
 				{
@@ -188,16 +188,16 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		}
 		foreach (BattleActorChar item2 in list)
 		{
-			item2._0024SEC();
-			item2._0024oab(item2, true);
+			item2._0024OjC();
+			item2._0024Pab(item2, true);
 		}
 	}
 
-	private bool _0024SS(BattleActorChar _1)
+	private bool _0024sS(BattleActorChar _1)
 	{
 		foreach (SummonConfig item in _0024Kj)
 		{
-			if (_1._0024QeC() == item.CharId && _1._0024kbC() == (BattleTeamType)item.TeamType && _1._0024JbC() == item.TeamId)
+			if (_1._0024MIC() == item.CharId && _1._0024gFC() == (BattleTeamType)item.TeamType && _1._0024FFC() == item.TeamId)
 			{
 				return true;
 			}
@@ -205,31 +205,31 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		return false;
 	}
 
-	protected virtual Grid2D _0024FiC()
+	protected virtual Grid2D _0024cMC()
 	{
-		return m_owner._0024pbC();
+		return m_owner._0024lFC();
 	}
 
-	protected virtual BattleActorChar _0024giC()
+	protected virtual BattleActorChar _0024CMC()
 	{
 		return m_owner;
 	}
 
-	protected int _0024tS()
+	protected int _0024SS()
 	{
 		if (m_confInfo.FuncParams.get_Item(2) != 0)
 		{
 			return m_confInfo.FuncParams.get_Item(2);
 		}
-		return m_owner._0024fbC();
+		return m_owner._0024bFC();
 	}
 
-	protected int _0024TS()
+	protected int _0024tS()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected int? _0024uS()
+	protected int? _0024TS()
 	{
 		if (m_confInfo.FuncParams.get_Item(6) > 1)
 		{
@@ -238,7 +238,7 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		return null;
 	}
 
-	protected int _0024US()
+	protected int _0024uS()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -254,20 +254,20 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		return 10000;
 	}
 
-	private void _0024vS()
+	private void _0024US()
 	{
 		SummonConfig item = new SummonConfig
 		{
 			CharId = m_confInfo.FuncParams.get_Item(0),
 			Count = m_confInfo.FuncParams.get_Item(1),
-			TeamType = ((m_confInfo.FuncParams.get_Item(4) <= 0) ? ((int)m_owner._0024kbC()) : m_confInfo.FuncParams.get_Item(4)),
-			TeamId = ((m_confInfo.FuncParams.get_Item(5) <= 0) ? m_owner._0024JbC() : m_confInfo.FuncParams.get_Item(5))
+			TeamType = ((m_confInfo.FuncParams.get_Item(4) <= 0) ? ((int)m_owner._0024gFC()) : m_confInfo.FuncParams.get_Item(4)),
+			TeamId = ((m_confInfo.FuncParams.get_Item(5) <= 0) ? m_owner._0024FFC() : m_confInfo.FuncParams.get_Item(5))
 		};
 		_0024Kj.Add(item);
 		int num = 9;
-		if (!_0024hiC())
+		if (!_0024DMC())
 		{
-			_0024GiC(num);
+			_0024dMC(num);
 			return;
 		}
 		for (int i = 9; i < m_confInfo.FuncParams.Count; i += 4)
@@ -276,16 +276,16 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 			{
 				CharId = m_confInfo.FuncParams.get_Item(i),
 				Count = m_confInfo.FuncParams.get_Item(i + 1),
-				TeamType = ((m_confInfo.FuncParams.get_Item(i + 2) <= 0) ? ((int)m_owner._0024kbC()) : m_confInfo.FuncParams.get_Item(i + 2)),
-				TeamId = ((m_confInfo.FuncParams.get_Item(i + 3) <= 0) ? m_owner._0024JbC() : m_confInfo.FuncParams.get_Item(i + 3))
+				TeamType = ((m_confInfo.FuncParams.get_Item(i + 2) <= 0) ? ((int)m_owner._0024gFC()) : m_confInfo.FuncParams.get_Item(i + 2)),
+				TeamId = ((m_confInfo.FuncParams.get_Item(i + 3) <= 0) ? m_owner._0024FFC() : m_confInfo.FuncParams.get_Item(i + 3))
 			};
 			_0024Kj.Add(item);
 			num += 4;
 		}
-		_0024GiC(num);
+		_0024dMC(num);
 	}
 
-	protected virtual void _0024GiC(int _1)
+	protected virtual void _0024dMC(int _1)
 	{
 		if (m_confInfo.FuncParams.Count > _1)
 		{
@@ -293,12 +293,12 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		}
 	}
 
-	protected virtual bool _0024hiC()
+	protected virtual bool _0024DMC()
 	{
 		return true;
 	}
 
-	private int _0024VS()
+	private int _0024vS()
 	{
 		int num = 0;
 		foreach (SummonConfig item in _0024Kj)
@@ -308,7 +308,7 @@ public class ActorBufSummon(int _1, ConfigDataActorBufInfo _1, int _1, int _1) :
 		return num;
 	}
 
-	private SummonConfig _0024wS(int _1)
+	private SummonConfig _0024VS(int _1)
 	{
 		foreach (SummonConfig item in _0024Kj)
 		{

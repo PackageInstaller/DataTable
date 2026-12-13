@@ -46,7 +46,7 @@ public class SBSectMechanismUIController : UIControllerBase
 			}
 			gameObject.SetActiveSafely(_1: true);
 			m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_text.text = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)configDataItemInfo.ID).ToString() : GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
+			m_text.text = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID).ToString() : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
 		}
 
 		private void OnButtonClick()

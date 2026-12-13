@@ -114,8 +114,8 @@ public class PVPLobbyRoomUIController : UIControllerBase
 		PVPLobbyRoomPlayerBaseInfo hostPlayerInfo = PVPLobbyRoomUtil.GetHostPlayerInfo();
 		PVPLobbyRoomPlayerBaseInfo guestPlayerInfo = PVPLobbyRoomUtil.GetGuestPlayerInfo();
 		PVPLobbyRoomBaseInfo roomInfo = PVPLobbyRoomUtil.GetRoomInfo();
-		bool flag = hostPlayerInfo != null && hostPlayerInfo._0024Lkb() == GameStaticVar.gamePlayer._0024PeD();
-		bool flag2 = guestPlayerInfo != null && roomInfo != null && roomInfo.PlayerState.get_Item(guestPlayerInfo._0024Lkb());
+		bool flag = hostPlayerInfo != null && hostPlayerInfo._0024pkb() == GameStaticVar.gamePlayer._0024ojD();
+		bool flag2 = guestPlayerInfo != null && roomInfo != null && roomInfo.PlayerState.get_Item(guestPlayerInfo._0024pkb());
 		if (roomInfo == null)
 		{
 			return;
@@ -123,7 +123,7 @@ public class PVPLobbyRoomUIController : UIControllerBase
 		m_hostPlayerCtrl.UpdateInfo(hostPlayerInfo, _1: false);
 		m_gusetPlayerCtrl.UpdateInfo(guestPlayerInfo, flag2);
 		m_roomNum.SetTextSafely(roomInfo.RoomId);
-		m_forbidTxt.SetTextSafely(roomInfo._0024Hkb().Count + "/" + PVPLobbyRoomUtil.SetUpCnf.IgnoreCharMax);
+		m_forbidTxt.SetTextSafely(roomInfo._0024lkb().Count + "/" + PVPLobbyRoomUtil.SetUpCnf.IgnoreCharMax);
 		string text;
 		if (PVPLobbyRoomUtil.CheckTeamOk())
 		{
@@ -138,8 +138,8 @@ public class PVPLobbyRoomUIController : UIControllerBase
 		ConfigDataPVPLobbyBattleSceneInfo configDataPVPLobbyBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleSceneInfo(battleSceneId);
 		m_sceneImg.sprite = AssetUtility.GetSprite((configDataPVPLobbyBattleSceneInfo != null) ? configDataPVPLobbyBattleSceneInfo.MapImage : string.Empty);
 		m_sceneName.text = ((configDataPVPLobbyBattleSceneInfo != null) ? configDataPVPLobbyBattleSceneInfo.MapName : string.Empty);
-		m_modelCtrl.SetToUIStateExtra((roomInfo.InitInfo._0024Ekb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus) ? "QunXiong" : "ZhuLu");
-		m_banCtrl.SetToUIStateExtra((roomInfo.InitInfo._0024Ekb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal) ? "NoBanPick" : "BanPick");
+		m_modelCtrl.SetToUIStateExtra((roomInfo.InitInfo._0024ikb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus) ? "QunXiong" : "ZhuLu");
+		m_banCtrl.SetToUIStateExtra((roomInfo.InitInfo._0024ikb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal) ? "NoBanPick" : "BanPick");
 		m_formationNum.SetTextSafely(string.Format(StringTableId.StringTableId_MoziEndSurvive.GetString(), roomInfo.InitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_FormationCharNum)));
 		m_roundNum.SetTextSafely(roomInfo.InitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_RoundNumMax));
 		m_roundTime.SetTextSafely(string.Format(StringTableId.StringTableId_PVPLobbyRoundSecondSetting.GetString(), roomInfo.InitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_RoundTime)));

@@ -5,48 +5,48 @@ namespace BlackJack.ProjectU.Common;
 
 public class FaBaoActorCompEnchant : FaBaoActorCompBase, IFaBaoActorCompEnchant, ICommonActorComp, IFaBaoActorEnchant
 {
-	private readonly IFaBaoActorEnchantDataContainer _0024lXA;
+	private readonly IFaBaoActorEnchantDataContainer _0024cZA;
 
-	private IFaBaoActorCompBasic _0024LXA;
+	private IFaBaoActorCompBasic _0024CZA;
 
-	private ICommonActorCompFaBao _0024mXA;
+	private ICommonActorCompFaBao _0024dZA;
 
 	public FaBaoActorCompEnchant(IFaBaoActorCompOwner _1, IFaBaoActorEnchantDataContainer _1)
 		: base(_1)
 	{
-		_0024lXA = _1;
+		_0024cZA = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024mXA = m_owner._0024tAC();
-		_0024LXA = m_owner._0024Hld();
+		_0024dZA = m_owner._0024pfC();
+		_0024CZA = m_owner._0024KPd();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024DKd(int _1, out int _1)
+	public bool _0024Gpd(int _1, out int _1)
 	{
 		_1 = 0;
-		ConfigDataFaBaoEnchantSlotInfo enchantSlotInfoById = _0024mXA._0024QjC().GetEnchantSlotInfoById(_1);
+		ConfigDataFaBaoEnchantSlotInfo enchantSlotInfoById = _0024dZA._0024nNC().GetEnchantSlotInfoById(_1);
 		if (enchantSlotInfoById == null)
 		{
 			_1 = 13028;
 			return false;
 		}
-		if (_0024mXA._0024VjC() < enchantSlotInfoById.FaBaoLevel)
+		if (_0024dZA._0024sNC() < enchantSlotInfoById.FaBaoLevel)
 		{
 			_1 = 13029;
 			return false;
@@ -54,19 +54,19 @@ public class FaBaoActorCompEnchant : FaBaoActorCompBase, IFaBaoActorCompEnchant,
 		return true;
 	}
 
-	public int _0024eKd(int _1)
+	public int _0024hpd(int _1)
 	{
-		return _0024lXA._0024SKd(_1)?.CharacterId ?? 0;
+		return _0024cZA._0024Vpd(_1)?.CharacterId ?? 0;
 	}
 
-	public bool _0024EKd(int _1, int _1, out int _1)
+	public bool _0024Hpd(int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024DKd(_1, out _1))
+		if (!_0024Gpd(_1, out _1))
 		{
 			return false;
 		}
-		FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024lXA._0024SKd(_1);
+		FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024cZA._0024Vpd(_1);
 		if (faBaoEnchantSlotInfo == null)
 		{
 			_1 = 13028;
@@ -88,19 +88,19 @@ public class FaBaoActorCompEnchant : FaBaoActorCompBase, IFaBaoActorCompEnchant,
 		return true;
 	}
 
-	public bool _0024fKd(int _1, int _1, out int _1)
+	public bool _0024ipd(int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		_0024lXA._0024tKd(_1, _1);
+		_0024cZA._0024wpd(_1, _1);
 		return true;
 	}
 
-	public IEnumerable<int> _0024FKd()
+	public IEnumerable<int> _0024Ipd()
 	{
 		List<int> list = new List<int>();
-		foreach (ConfigDataFaBaoEnchantSlotInfo enchantSlotInfo in _0024mXA._0024QjC().EnchantSlotInfos)
+		foreach (ConfigDataFaBaoEnchantSlotInfo enchantSlotInfo in _0024dZA._0024nNC().EnchantSlotInfos)
 		{
-			int num = _0024eKd(enchantSlotInfo.ID);
+			int num = _0024hpd(enchantSlotInfo.ID);
 			if (num > 0)
 			{
 				list.Add(num);
@@ -109,12 +109,12 @@ public class FaBaoActorCompEnchant : FaBaoActorCompBase, IFaBaoActorCompEnchant,
 		return list;
 	}
 
-	public Dictionary<int, int> _0024gKd()
+	public Dictionary<int, int> _0024jpd()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (ConfigDataFaBaoEnchantSlotInfo enchantSlotInfo in _0024mXA._0024QjC().EnchantSlotInfos)
+		foreach (ConfigDataFaBaoEnchantSlotInfo enchantSlotInfo in _0024dZA._0024nNC().EnchantSlotInfos)
 		{
-			int value = _0024eKd(enchantSlotInfo.ID);
+			int value = _0024hpd(enchantSlotInfo.ID);
 			dictionary.set_Item(enchantSlotInfo.ID, value);
 		}
 		return dictionary;

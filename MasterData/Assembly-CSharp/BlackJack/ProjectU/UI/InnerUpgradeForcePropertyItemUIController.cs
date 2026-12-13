@@ -30,7 +30,7 @@ public class InnerUpgradeForcePropertyItemUIController : MonoBehaviour
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
 			if (configDataPropertiesInfo != null)
 			{
-				m_nameTxt.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+				m_nameTxt.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataPropertiesInfo.SmallIconImage);
 			}
 		}

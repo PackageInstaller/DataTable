@@ -139,7 +139,7 @@ public class JianghuPracticeCollectUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_playerCurrencyRoot);
 		m_currencyCtrl.Init(0, null);
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardShowDropId), list);
+		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardShowDropId), list);
 		ItemInfo itemInfo = ((list.Count > 0) ? list.get_Item(0) : null);
 		if (itemInfo != null)
 		{

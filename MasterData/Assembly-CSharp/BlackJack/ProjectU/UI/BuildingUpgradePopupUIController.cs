@@ -69,17 +69,17 @@ public class BuildingUpgradePopupUIController : UIControllerBase
 
 	public void RefreshTime(HomeBuildingType _1)
 	{
-		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1).LevelUpEndTime - GameStaticVar.gamePlayer._0024Jpd();
+		TimeSpan timeSpan = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1).LevelUpEndTime - GameStaticVar.gamePlayer._0024NTd();
 		m_remainingTimeText.text = UIUtility.TimeSpanToStringHMS(timeSpan);
 	}
 
 	public void UpdateView(ConfigDataHomeBuildingInfo _1, ConfigDataHomeBuildingLevelInfo _1, HomeBuildingType _1, UIIntent _1)
 	{
 		m_titleText.text = _1.BuildingName;
-		m_buildingDesc.text = ConfigDataUtils._0024kGb(_1.BuildingDescStrKey);
-		m_buildingLevelDesc.text = ConfigDataUtils._0024kGb(_1.BuildingLevelFuncDescStrKey);
+		m_buildingDesc.text = ConfigDataUtils._0024MGb(_1.BuildingDescStrKey);
+		m_buildingLevelDesc.text = ConfigDataUtils._0024MGb(_1.BuildingLevelFuncDescStrKey);
 		m_bgImage.sprite = AssetUtility.GetSprite(_1.MainPageBuildingIconPath);
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
 		ChangeState(homeBuilding, _1);
 	}
 
@@ -88,12 +88,12 @@ public class BuildingUpgradePopupUIController : UIControllerBase
 		m_buildingInterface = _1;
 		string text;
 		string text2;
-		if (m_buildingInterface.IsInLevelUp() && !m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024Jpd()))
+		if (m_buildingInterface.IsInLevelUp() && !m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd()))
 		{
 			text = "Upgrading";
 			text2 = "TimeRemain";
 		}
-		else if (m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024Jpd()))
+		else if (m_buildingInterface.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd()))
 		{
 			Debug.Log("BuildingUpgradePopUpUIController :: UpgradeCompleted");
 			text = "None";

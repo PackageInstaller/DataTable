@@ -16,35 +16,35 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase, IBattleCompBase, IBattleFightBase, IBattleEventProcessor, IBattleActorEventListener
 {
-	private readonly List<ActorBufCreateAreaBySelfLocation> _0024iT = new List<ActorBufCreateAreaBySelfLocation>();
+	private readonly List<ActorBufCreateAreaBySelfLocation> _0024mT = new List<ActorBufCreateAreaBySelfLocation>();
 
-	private bool _0024IT;
-
-	[CompilerGenerated]
-	private Action<bool> _0024jT;
+	private bool _0024MT;
 
 	[CompilerGenerated]
-	private Action<bool> _0024JT;
+	private Action<bool> _0024nT;
+
+	[CompilerGenerated]
+	private Action<bool> _0024NT;
 
 	public Action<BattleCamp, bool> EventOnBattleCampActionStarting;
 
 	public Action<BattleTeamBase, bool> EventOnBattleTeamActiving;
 
 	[CompilerGenerated]
-	private Action<bool> _0024kT;
+	private Action<bool> _0024oT;
 
 	public Action<BattleTeamBase, BattleTeamType, bool> EventOnTeamTurnStarting;
 
 	public Action<BattleTeamBase, bool> EventOnTeamTurnEnding;
 
 	[CompilerGenerated]
-	private Action<BattleRecord, bool> _0024KT;
+	private Action<BattleRecord, bool> _0024OT;
 
 	[CompilerGenerated]
-	private Action<BattleRecord> _0024lT;
+	private Action<BattleRecord> _0024pT;
 
 	[CompilerGenerated]
-	private Action _0024LT;
+	private Action _0024PT;
 
 	public Action<BattleTeamBase> EventOnWaitInput;
 
@@ -130,11 +130,11 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 
 	protected int m_starGainedMask;
 
-	private bool _0024mT;
+	private bool _0024qT;
 
-	private StringBuilder _0024MT = new StringBuilder();
+	private StringBuilder _0024QT = new StringBuilder();
 
-	private ObjectPool<SkillCastPreview> _0024nT = new ObjectPool<SkillCastPreview>(400);
+	private ObjectPool<SkillCastPreview> _0024rT = new ObjectPool<SkillCastPreview>(400);
 
 	protected int m_fightStep;
 
@@ -150,14 +150,14 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 
 	protected Dictionary<ControllerId, int> m_summonHuanShouCoolDown = new Dictionary<ControllerId, int>();
 
-	private readonly ListPool<BattleTeamBase> _0024NT = new ListPool<BattleTeamBase>();
+	private readonly ListPool<BattleTeamBase> _0024RT = new ListPool<BattleTeamBase>();
 
-	private Func<BattleActorChar, bool> _0024oT = (BattleActorChar battleActorChar) => battleActorChar != null && battleActorChar._0024DbC() == BattleActorSourceType.Formation;
+	private Func<BattleActorChar, bool> _0024sT = (BattleActorChar battleActorChar) => battleActorChar != null && battleActorChar._0024ZfC() == BattleActorSourceType.Formation;
 
 	[CompilerGenerated]
-	private Action<int> _0024OT;
+	private Action<int> _0024ST;
 
-	private int _0024pT;
+	private int _0024tT;
 
 	protected string m_command;
 
@@ -168,26 +168,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		[CompilerGenerated]
 		add
 		{
-			Action<bool> action = _0024jT;
+			Action<bool> action = _0024nT;
 			Action<bool> action2;
 			do
 			{
 				action2 = action;
 				Action<bool> value2 = (Action<bool>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024jT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024nT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<bool> action = _0024jT;
+			Action<bool> action = _0024nT;
 			Action<bool> action2;
 			do
 			{
 				action2 = action;
 				Action<bool> value2 = (Action<bool>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024jT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024nT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -198,26 +198,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		[CompilerGenerated]
 		add
 		{
-			Action<bool> action = _0024JT;
+			Action<bool> action = _0024NT;
 			Action<bool> action2;
 			do
 			{
 				action2 = action;
 				Action<bool> value2 = (Action<bool>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024JT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024NT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<bool> action = _0024JT;
+			Action<bool> action = _0024NT;
 			Action<bool> action2;
 			do
 			{
 				action2 = action;
 				Action<bool> value2 = (Action<bool>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024JT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024NT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -228,26 +228,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		[CompilerGenerated]
 		add
 		{
-			Action<bool> action = _0024kT;
+			Action<bool> action = _0024oT;
 			Action<bool> action2;
 			do
 			{
 				action2 = action;
 				Action<bool> value2 = (Action<bool>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024kT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024oT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<bool> action = _0024kT;
+			Action<bool> action = _0024oT;
 			Action<bool> action2;
 			do
 			{
 				action2 = action;
 				Action<bool> value2 = (Action<bool>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024kT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024oT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -258,26 +258,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		[CompilerGenerated]
 		add
 		{
-			Action<BattleRecord, bool> action = _0024KT;
+			Action<BattleRecord, bool> action = _0024OT;
 			Action<BattleRecord, bool> action2;
 			do
 			{
 				action2 = action;
 				Action<BattleRecord, bool> value2 = (Action<BattleRecord, bool>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024KT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024OT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<BattleRecord, bool> action = _0024KT;
+			Action<BattleRecord, bool> action = _0024OT;
 			Action<BattleRecord, bool> action2;
 			do
 			{
 				action2 = action;
 				Action<BattleRecord, bool> value2 = (Action<BattleRecord, bool>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024KT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024OT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -288,26 +288,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		[CompilerGenerated]
 		add
 		{
-			Action<BattleRecord> action = _0024lT;
+			Action<BattleRecord> action = _0024pT;
 			Action<BattleRecord> action2;
 			do
 			{
 				action2 = action;
 				Action<BattleRecord> value2 = (Action<BattleRecord>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024lT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024pT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<BattleRecord> action = _0024lT;
+			Action<BattleRecord> action = _0024pT;
 			Action<BattleRecord> action2;
 			do
 			{
 				action2 = action;
 				Action<BattleRecord> value2 = (Action<BattleRecord>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024lT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024pT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -318,26 +318,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024LT;
+			Action action = _0024PT;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024LT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024PT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024LT;
+			Action action = _0024PT;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024LT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024PT, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -348,26 +348,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024OT;
+			Action<int> action = _0024ST;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ST, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024OT;
+			Action<int> action = _0024ST;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OT, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ST, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -379,76 +379,76 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		m_playerTeamInputTimeout = _1;
 		if (m_owner is BattleBase battleBase)
 		{
-			m_battleMode = battleBase._0024QZC();
+			m_battleMode = battleBase._0024Sed();
 		}
 	}
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		m_compProcessQueue = m_owner._0024oyC();
-		m_compMap = m_owner._0024OyC();
-		m_compActorContainer = m_owner._0024pyC();
-		m_compCutscene = m_owner._0024qyC();
-		m_compRecord = m_owner._0024tyC();
-		m_compEventTrigger = m_owner._0024QyC();
-		m_compEventPipe = m_owner._0024ryC();
-		m_battleCompReferee = m_owner._0024SyC();
-		m_compFormationSetup = m_owner._0024PyC();
-		m_compRule = m_owner._0024syC();
-		m_compSceneActionHandler = m_owner._0024TyC();
+		m_compProcessQueue = m_owner._0024qCd();
+		m_compMap = m_owner._0024QCd();
+		m_compActorContainer = m_owner._0024rCd();
+		m_compCutscene = m_owner._0024sCd();
+		m_compRecord = m_owner._0024vCd();
+		m_compEventTrigger = m_owner._0024SCd();
+		m_compEventPipe = m_owner._0024tCd();
+		m_battleCompReferee = m_owner._0024UCd();
+		m_compFormationSetup = m_owner._0024RCd();
+		m_compRule = m_owner._0024uCd();
+		m_compSceneActionHandler = m_owner._0024VCd();
 		return true;
 	}
 
-	public override bool _0024FqC()
+	public override bool _0024iUC()
 	{
-		if (!base._0024FqC())
+		if (!base._0024iUC())
 		{
 			return false;
 		}
-		m_compEventPipe._0024LTC(() =>
+		m_compEventPipe._0024oyC(() =>
 		{
-			foreach (BattleActorChar item in m_compActorContainer._0024NqC())
+			foreach (BattleActorChar item in m_compActorContainer._0024qUC())
 			{
-				item._0024CDC();
+				item._0024yHC();
 			}
 		});
 		return true;
 	}
 
-	public virtual bool _0024QTC(ControllerId _1, GiveUpType _1, out int _1)
+	public virtual bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024eUC()
+	public void _0024gzC()
 	{
 		if (m_state == BattleFightState.Inited)
 		{
-			m_compRecord._0024VwC().m_battleState = 5;
+			m_compRecord._0024XAd().m_battleState = 5;
 			m_state = BattleFightState.Starting;
 			m_isWaitForViewProcessEnd = true;
-			m_compMap._0024DZc();
-			_0024mQA((BattleTeamBase battleTeamBase) =>
+			m_compMap._0024zDC();
+			_0024OQA((BattleTeamBase battleTeamBase) =>
 			{
-				battleTeamBase._0024tPC(this);
+				battleTeamBase._0024QuC(this);
 			});
-			if (_0024jT != null)
+			if (_0024nT != null)
 			{
-				_0024jT(m_isWaitForViewProcessEnd);
+				_0024nT(m_isWaitForViewProcessEnd);
 			}
 		}
 	}
 
-	public bool _0024EUC()
+	public bool _0024GzC()
 	{
 		return m_state == BattleFightState.BattleEnd;
 	}
 
-	public bool _0024fUC()
+	public bool _0024hzC()
 	{
 		if (m_state >= BattleFightState.Starting)
 		{
@@ -457,90 +457,90 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return false;
 	}
 
-	public bool _0024FUC()
+	public bool _0024HzC()
 	{
 		return m_isWaitInput;
 	}
 
-	public void _0024tqA(bool _1)
+	public void _0024VqA(bool _1)
 	{
 		m_isWaitInput = _1;
 	}
 
-	public int _0024gUC()
+	public int _0024izC()
 	{
 		return m_battleTurnCount;
 	}
 
-	public int _0024GUC()
+	public int _0024IzC()
 	{
 		return m_fightStep;
 	}
 
-	public int _0024hUC()
+	public int _0024jzC()
 	{
 		return m_starCount;
 	}
 
-	public int _0024HUC()
+	public int _0024JzC()
 	{
 		return m_starGainedMask;
 	}
 
-	public virtual int _0024IuC(BattleActorChar _1)
+	public virtual int _0024KYC(BattleActorChar _1)
 	{
 		return 10000;
 	}
 
-	public virtual int _0024juC(BattleActorChar _1)
+	public virtual int _0024lYC(BattleActorChar _1)
 	{
 		return 10000;
 	}
 
-	public virtual int _0024JuC(BattleActorChar _1, out List<int> _1)
+	public virtual int _0024LYC(BattleActorChar _1, out List<int> _1)
 	{
 		_1 = new List<int>();
-		return _0024juC(_1);
+		return _0024lYC(_1);
 	}
 
-	public virtual int _0024kuC(BattleActorChar _1, ActorSkillBase _1, BattleGrid _1, BattleGrid _1, out List<int> _1)
+	public virtual int _0024mYC(BattleActorChar _1, ActorSkillBase _1, BattleGrid _1, BattleGrid _1, out List<int> _1)
 	{
-		return _0024JuC(_1, out _1);
+		return _0024LYC(_1, out _1);
 	}
 
-	public virtual bool _0024nuC(BattleActorChar _1)
+	public virtual bool _0024pYC(BattleActorChar _1)
 	{
 		return false;
 	}
 
-	public virtual int _0024KuC()
+	public virtual int _0024MYC()
 	{
 		return 0;
 	}
 
-	public virtual List<LingMaiDamageRateInfo> _0024luC()
+	public virtual List<LingMaiDamageRateInfo> _0024nYC()
 	{
 		return EnumerableEmptyRefs.EmptyLingMaiDamageRateInfoList;
 	}
 
-	public virtual List<int> _0024LuC()
+	public virtual List<int> _0024NYC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public virtual int _0024OuC(int _1)
+	public virtual int _0024QYC(int _1)
 	{
 		bool _2;
-		return _0024puC(_1, out _2);
+		return _0024rYC(_1, out _2);
 	}
 
-	public virtual int _0024puC(int _1, out bool _1)
+	public virtual int _0024rYC(int _1, out bool _1)
 	{
 		_1 = false;
 		return 0;
 	}
 
-	public bool _0024iUC(ControllerId _1, int _1, out int _1)
+	public bool _0024kzC(ControllerId _1, int _1, out int _1)
 	{
 		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1);
 		if (configDataSBSectHuanShouBaseInfo == null)
@@ -553,17 +553,17 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			_1 = -111;
 			return false;
 		}
-		if (!m_compFormationSetup._0024ZtC(_1, _1))
+		if (!m_compFormationSetup._0024cyC(_1, _1))
 		{
 			_1 = 13652;
 			return false;
 		}
-		if (_0024JUC(_1) > 0)
+		if (_0024LzC(_1) > 0)
 		{
 			_1 = 13654;
 			return false;
 		}
-		if (m_compActorContainer._0024wqC(_1))
+		if (m_compActorContainer._0024YUC(_1))
 		{
 			_1 = 13653;
 			return false;
@@ -572,16 +572,16 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public bool _0024IUC(ControllerId _1, int _1, Grid2D _1, out int _1)
+	public bool _0024KzC(ControllerId _1, int _1, Grid2D _1, out int _1)
 	{
-		if (!_0024iUC(_1, _1, out _1))
+		if (!_0024kzC(_1, _1, out _1))
 		{
 			return false;
 		}
 		bool flag = false;
-		foreach (BattleGrid item in _0024jUC(_1, _1))
+		foreach (BattleGrid item in _0024lzC(_1, _1))
 		{
-			if (Grid2D._0024ZEb(item._0024dH(), _1))
+			if (Grid2D._0024bfb(item._0024DH(), _1))
 			{
 				flag = true;
 			}
@@ -595,7 +595,7 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public IEnumerable<BattleGrid> _0024jUC(ControllerId _1, int _1)
+	public IEnumerable<BattleGrid> _0024lzC(ControllerId _1, int _1)
 	{
 		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1);
 		if (configDataSBSectHuanShouBaseInfo == null)
@@ -638,30 +638,30 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			skillFormType = SkillFormType.SkillFormType_Rhombus9;
 			break;
 		default:
-			DebugUtility._0024pdb("GetHuanShouValidSummonGrids, huanShouId:{0} summon range:{1} error", _1, configDataSBSectHuanShouBaseInfo.SummonRange);
+			DebugUtility._0024Qdb("GetHuanShouValidSummonGrids, huanShouId:{0} summon range:{1} error", _1, configDataSBSectHuanShouBaseInfo.SummonRange);
 			yield break;
 		}
-		BattleTeamBase battleTeamBase = m_compActorContainer._0024IqC(_1);
+		BattleTeamBase battleTeamBase = m_compActorContainer._0024lUC(_1);
 		if (battleTeamBase == null)
 		{
 			yield break;
 		}
 		BattleBase battleBase = m_owner as BattleBase;
-		foreach (BattleActorChar item in m_compActorContainer._0024MqC(battleTeamBase._0024kHA()))
+		foreach (BattleActorChar item in m_compActorContainer._0024pUC(battleTeamBase._0024hHA()))
 		{
-			ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024By(battleBase, item._0024xbC(), skillFormType);
+			ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(battleBase, item._0024tFC(), skillFormType);
 			foreach (BattleGrid item2 in listUsePool)
 			{
-				if (item2 != null && item2._0024jH() == null && item2._0024FH(configDataCharacterInfo.MoveType))
+				if (item2 != null && item2._0024JH() == null && item2._0024gH(configDataCharacterInfo.MoveType))
 				{
 					yield return item2;
 				}
 			}
-			listUsePool._0024Hf();
+			listUsePool._0024if();
 		}
 	}
 
-	public int _0024JUC(ControllerId _1)
+	public int _0024LzC(ControllerId _1)
 	{
 		if (m_summonHuanShouCoolDown.TryGetValue(_1, out var value))
 		{
@@ -670,82 +670,82 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return 0;
 	}
 
-	public virtual bool _0024RuC(ControllerId _1, int _1, out int _1, out List<Grid2D> _1)
+	public virtual bool _0024TYC(ControllerId _1, int _1, out int _1, out List<Grid2D> _1)
 	{
 		_1 = 13851;
 		_1 = EnumerableEmptyRefs.EmptyGrid2DList;
 		return false;
 	}
 
-	public virtual bool _0024suC(ControllerId _1, int _1, Grid2D _1, out int _1, out List<Grid2D> _1)
+	public virtual bool _0024uYC(ControllerId _1, int _1, Grid2D _1, out int _1, out List<Grid2D> _1)
 	{
 		_1 = 13851;
 		_1 = EnumerableEmptyRefs.EmptyGrid2DList;
 		return false;
 	}
 
-	public virtual IEnumerable<Grid2D> _0024SuC(ControllerId _1, int _1, Grid2D _1)
+	public virtual IEnumerable<Grid2D> _0024UYC(ControllerId _1, int _1, Grid2D _1)
 	{
 		return EnumerableEmptyRefs.EmptyGrid2DList;
 	}
 
-	public virtual bool _0024tuC(ControllerId _1, out int _1, out List<Grid2D> _1)
+	public virtual bool _0024vYC(ControllerId _1, out int _1, out List<Grid2D> _1)
 	{
 		_1 = 13851;
 		_1 = EnumerableEmptyRefs.EmptyGrid2DList;
 		return false;
 	}
 
-	public virtual bool _0024TuC(ControllerId _1, Grid2D _1, out int _1, out List<Grid2D> _1)
+	public virtual bool _0024VYC(ControllerId _1, Grid2D _1, out int _1, out List<Grid2D> _1)
 	{
 		_1 = 13851;
 		_1 = EnumerableEmptyRefs.EmptyGrid2DList;
 		return false;
 	}
 
-	public virtual IEnumerable<Grid2D> _0024uuC(ControllerId _1, Grid2D _1)
+	public virtual IEnumerable<Grid2D> _0024wYC(ControllerId _1, Grid2D _1)
 	{
 		return EnumerableEmptyRefs.EmptyGrid2DList;
 	}
 
-	public virtual bool _0024UuC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
+	public virtual bool _0024WYC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public virtual int _0024vuC(ControllerId _1, int _1)
+	public virtual int _0024xYC(ControllerId _1, int _1)
 	{
 		return 0;
 	}
 
-	public virtual int _0024VuC(ControllerId _1)
+	public virtual int _0024XYC(ControllerId _1)
 	{
 		return 0;
 	}
 
-	public virtual FightCmd _0024wuC(ControllerId _1, BattleActorChar _1)
+	public virtual FightCmd _0024yYC(ControllerId _1, BattleActorChar _1)
 	{
-		return _1?._0024DDC();
+		return _1?._0024zHC();
 	}
 
-	public virtual bool _0024ZuC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
+	public virtual bool _0024BzC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public virtual DateTime _0024GuC()
+	public virtual DateTime _0024IYC()
 	{
 		return DateTime.MinValue;
 	}
 
-	public int _0024kUC()
+	public int _0024mzC()
 	{
-		return _0024pT;
+		return _0024tT;
 	}
 
-	private void _0024TqA()
+	private void _0024wqA()
 	{
 		if (m_summonHuanShouCoolDown.Count == 0)
 		{
@@ -761,189 +761,189 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 	}
 
-	private void _0024uqA(ControllerId _1, int _1)
+	private void _0024WqA(ControllerId _1, int _1)
 	{
 		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(_1);
 		m_summonHuanShouCoolDown.set_Item(_1, configDataSBSectHuanShouBaseInfo.SummonCoolDown);
 	}
 
-	public BattleTeamBase _0024KUC()
+	public BattleTeamBase _0024MzC()
 	{
 		return m_currInTurnTeam;
 	}
 
-	private ulong _0024UqA()
+	private ulong _0024xqA()
 	{
 		if (!(m_owner is BattleBase battleBase))
 		{
 			return 0uL;
 		}
-		return battleBase._0024FZC();
+		return battleBase._0024Hed();
 	}
 
-	public BattleActorBase _0024lUC()
+	public BattleActorBase _0024nzC()
 	{
 		return m_curActionActor;
 	}
 
-	public void _0024LUC(BattleActorChar _1)
+	public void _0024NzC(BattleActorChar _1)
 	{
 		m_curActionActor = _1;
 	}
 
-	public virtual void _0024iuC(BattleActorChar _1, ActorSkillBase _1, DamageInfo _1, bool _1, bool _1)
+	public virtual void _0024kYC(BattleActorChar _1, ActorSkillBase _1, DamageInfo _1, bool _1, bool _1)
 	{
 	}
 
-	private BattleActorChar _0024mUC()
+	private BattleActorChar _0024ozC()
 	{
 		return m_curCooperateAttacker;
 	}
 
-	BattleActorChar IBattleCompFightBase._0024pwC()
+	BattleActorChar IBattleCompFightBase._0024rAd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mUC
-		return this._0024mUC();
+		//ILSpy generated this explicit interface implementation from .override directive in $ozC
+		return this._0024ozC();
 	}
 
-	private void _0024MUC(BattleActorChar _1)
+	private void _0024OzC(BattleActorChar _1)
 	{
 		m_curCooperateAttacker = _1;
 	}
 
-	void IBattleCompFightBase._0024PwC(BattleActorChar _1)
+	void IBattleCompFightBase._0024RAd(BattleActorChar _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MUC
-		this._0024MUC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $OzC
+		this._0024OzC(_1);
 	}
 
-	private BattleActorChar _0024nUC()
+	private BattleActorChar _0024pzC()
 	{
 		return m_curCooperateDefender;
 	}
 
-	BattleActorChar IBattleCompFightBase._0024qwC()
+	BattleActorChar IBattleCompFightBase._0024sAd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nUC
-		return this._0024nUC();
+		//ILSpy generated this explicit interface implementation from .override directive in $pzC
+		return this._0024pzC();
 	}
 
-	private void _0024NUC(BattleActorChar _1)
+	private void _0024PzC(BattleActorChar _1)
 	{
 		m_curCooperateDefender = _1;
 	}
 
-	void IBattleCompFightBase._0024QwC(BattleActorChar _1)
+	void IBattleCompFightBase._0024SAd(BattleActorChar _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NUC
-		this._0024NUC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $PzC
+		this._0024PzC(_1);
 	}
 
-	public FightCtx _0024oUC()
+	public FightCtx _0024qzC()
 	{
 		return m_actionCtx;
 	}
 
-	public MovePassThroughInfo _0024OUC()
+	public MovePassThroughInfo _0024QzC()
 	{
 		return m_movePassThroughInfo;
 	}
 
-	public BattleActorWeatherBuf _0024pUC()
+	public BattleActorWeatherBuf _0024rzC()
 	{
 		return m_curBattleActorWeatherBuf;
 	}
 
-	public void _0024PUC(BattleActorWeatherBuf _1)
+	public void _0024RzC(BattleActorWeatherBuf _1)
 	{
 		m_curBattleActorWeatherBuf = _1;
 	}
 
-	public BattleActorEnclosureBuf _0024qUC()
+	public BattleActorEnclosureBuf _0024szC()
 	{
 		return m_curBattleActorEnclosureBuf;
 	}
 
-	public void _0024QUC(BattleActorEnclosureBuf _1)
+	public void _0024SzC(BattleActorEnclosureBuf _1)
 	{
 		m_curBattleActorEnclosureBuf = _1;
 	}
 
-	public void _0024rUC(BattleActorChar _1)
+	public void _0024tzC(BattleActorChar _1)
 	{
-		if (m_battleCompReferee._0024nVC())
+		if (m_battleCompReferee._0024pad())
 		{
 			return;
 		}
-		_0024VUC();
-		_0024xUC();
-		m_compMap._0024mZc(_1, _1._0024WbC());
-		_0024qQA(_1);
-		m_compActorContainer._0024OqC(_1: true, (BattleActorChar battleActorChar) =>
+		_0024XzC();
+		_0024zzC();
+		m_compMap._0024HeC(_1, _1._0024SFC());
+		_0024SQA(_1);
+		m_compActorContainer._0024rUC(_1: true, (BattleActorChar battleActorChar) =>
 		{
 			if (battleActorChar != _1)
 			{
-				battleActorChar._0024TeC();
+				battleActorChar._0024PIC();
 			}
 		});
 	}
 
-	public void _0024RUC(BattleActorChar _1)
+	public void _0024TzC(BattleActorChar _1)
 	{
-		_0024QQA(_1);
-		_0024bQA();
+		_0024tQA(_1);
+		_0024DQA();
 	}
 
-	public void _0024sUC(BattleActorBase _1, SkillTypeEnum _1, int _1, bool _1)
+	public void _0024uzC(BattleActorBase _1, SkillTypeEnum _1, int _1, bool _1)
 	{
 		if (EventOnActorSkillChange != null)
 		{
-			EventOnActorSkillChange(_1._0024EbC(), _1, _1, _1);
+			EventOnActorSkillChange(_1._0024AFC(), _1, _1, _1);
 		}
 	}
 
-	public void _0024SUC(BattleActorBase _1, CharacterEquipType _1, int _1)
+	public void _0024UzC(BattleActorBase _1, CharacterEquipType _1, int _1)
 	{
 		if (EventOnActorTakeOnJewelry != null)
 		{
-			EventOnActorTakeOnJewelry(_1._0024EbC(), _1, _1);
+			EventOnActorTakeOnJewelry(_1._0024AFC(), _1, _1);
 		}
 	}
 
-	public void _0024tUC(BattleActorBase _1, CharacterEquipType _1)
+	public void _0024vzC(BattleActorBase _1, CharacterEquipType _1)
 	{
 		if (EventOnActorTakeDownJewelry != null)
 		{
-			EventOnActorTakeDownJewelry(_1._0024EbC(), _1);
+			EventOnActorTakeDownJewelry(_1._0024AFC(), _1);
 		}
 	}
 
-	public void _0024TUC(BattleActorBase _1)
+	public void _0024VzC(BattleActorBase _1)
 	{
 		if (EventOnActorWeaponSoulUpdate != null)
 		{
-			EventOnActorWeaponSoulUpdate(_1._0024EbC());
+			EventOnActorWeaponSoulUpdate(_1._0024AFC());
 		}
 	}
 
-	public void _0024uUC(BattleActorChar _1)
+	public void _0024wzC(BattleActorChar _1)
 	{
-		_1._0024KbC()?._0024lHA(_1);
-		m_compActorContainer._0024bQC(_1);
-		_0024YqA();
-		if (_1._0024ECC())
+		_1._0024GFC()?._0024iHA(_1);
+		m_compActorContainer._0024DvC(_1);
+		_0024bQA();
+		if (_1._0024ahC())
 		{
-			_0024VUC();
+			_0024XzC();
 		}
 		_1._0024VI(null, null);
 	}
 
-	public virtual void _0024iqC(BattleEvent _1)
+	public virtual void _0024KUC(BattleEvent _1)
 	{
-		switch (_1._0024FYA())
+		switch (_1._0024GYA())
 		{
 		case BattleEventType.BattleEventType_OnBattleStart:
-			_0024FQA();
+			_0024iQA();
 			break;
 		case BattleEventType.BattleEventType_OnBattleCampStart:
 		{
@@ -956,57 +956,57 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			{
 				m_actionCtx.CurStage = BattleActionStage.DefendCampStart;
 			}
-			_0024VqA(battleEventOnBattleCampStart.Camp);
-			_0024aUC(battleEventOnBattleCampStart.Camp);
+			_0024yqA(battleEventOnBattleCampStart.Camp);
+			_0024czC(battleEventOnBattleCampStart.Camp);
 			break;
 		}
 		case BattleEventType.BattleEventType_TeamActive:
 		{
 			BattleEventTeamActive battleEventTeamActive = _1 as BattleEventTeamActive;
-			_0024wqA(battleEventTeamActive.Team);
+			_0024YqA(battleEventTeamActive.Team);
 			break;
 		}
 		case BattleEventType.BattleEventType_DefaultActorActive:
 		{
 			BattleEventDefaultActorActive battleEventDefaultActorActive = _1 as BattleEventDefaultActorActive;
-			_0024WqA(battleEventDefaultActorActive.Actor);
+			_0024zqA(battleEventDefaultActorActive.Actor);
 			break;
 		}
 		case BattleEventType.BattleEventType_AllActorActionEnd:
-			_0024xqA();
+			_0024ZqA();
 			break;
 		case BattleEventType.BattleEventType_ActorSwapSkill:
 		{
 			BattleEventActorSwapSkill battleEventActorSwapSkill = _1 as BattleEventActorSwapSkill;
-			_0024XqA(battleEventActorSwapSkill.ActorId, battleEventActorSwapSkill.SkillType, battleEventActorSwapSkill.SrcSkillId, battleEventActorSwapSkill.SwapSkillId);
+			_0024aQA(battleEventActorSwapSkill.ActorId, battleEventActorSwapSkill.SkillType, battleEventActorSwapSkill.SrcSkillId, battleEventActorSwapSkill.SwapSkillId);
 			break;
 		}
 		case BattleEventType.BattleEventType_OnActorOnEnterBattle:
 		{
 			BattleEventOnActorEnterBattle battleEventOnActorEnterBattle = _1 as BattleEventOnActorEnterBattle;
-			_0024PuC(battleEventOnActorEnterBattle.Actor);
+			_0024RYC(battleEventOnActorEnterBattle.Actor);
 			break;
 		}
 		}
 	}
 
-	public void _0024vqA()
+	public void _0024XqA()
 	{
-		foreach (BattleActorChar item in m_compActorContainer._0024NqC())
+		foreach (BattleActorChar item in m_compActorContainer._0024qUC())
 		{
-			item._0024CDC();
+			item._0024yHC();
 		}
 	}
 
-	private void _0024VqA(BattleCamp _1)
+	private void _0024yqA(BattleCamp _1)
 	{
-		m_compProcessQueue._0024bab();
-		m_compProcessQueue._0024lab(_1);
-		m_compProcessQueue._0024bab();
-		m_compProcessQueue._0024AZc();
+		m_compProcessQueue._0024Cab();
+		m_compProcessQueue._0024Mab(_1);
+		m_compProcessQueue._0024Cab();
+		m_compProcessQueue._0024WDC();
 	}
 
-	private void _0024wqA(BattleTeamBase _1)
+	private void _0024YqA(BattleTeamBase _1)
 	{
 		bool flag = false;
 		if (m_currInTurnTeam != _1)
@@ -1014,44 +1014,44 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			flag = true;
 			string text = ((m_currInTurnTeam == null) ? ControllerId.ControllerId_None.ToString() : m_currInTurnTeam.ToString());
 			string text2 = ((_1 == null) ? ControllerId.ControllerId_None.ToString() : _1.ToString());
-			DebugUtility._0024Odb("OnTeamActive Active team change from: {0} to: {1}, sessionId:{2}, randomSeed:{3}, lastResult:{4}", text, text2, _0024UqA(), m_compBasicCtx._0024Lzc(), m_compBasicCtx._0024Jzc());
+			DebugUtility._0024qdb("OnTeamActive Active team change from: {0} to: {1}, sessionId:{2}, randomSeed:{3}, lastResult:{4}", text, text2, _0024xqA(), m_compBasicCtx._0024HDC(), m_compBasicCtx._0024FDC());
 			m_currInTurnTeam = _1;
 		}
-		_0024tqA(_1: true);
+		_0024VqA(_1: true);
 		if (EventOnWaitInput != null)
 		{
 			EventOnWaitInput(m_currInTurnTeam);
 			if (m_currInTurnTeam is BattleTeamPlayer)
 			{
-				_0024euC();
+				_0024gYC();
 			}
 		}
 		if (flag)
 		{
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024Lab(_1);
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024AZc();
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024nab(_1);
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024WDC();
 		}
 		m_activeTeamIndex++;
 	}
 
-	private void _0024WqA(BattleActorChar _1)
+	private void _0024zqA(BattleActorChar _1)
 	{
-		m_compProcessQueue._0024bab();
-		m_compProcessQueue._0024mab(_1);
-		m_compProcessQueue._0024bab();
-		m_compProcessQueue._0024AZc();
-		_0024AQA(_1);
-		m_compProcessQueue._0024AZc();
+		m_compProcessQueue._0024Cab();
+		m_compProcessQueue._0024Nab(_1);
+		m_compProcessQueue._0024Cab();
+		m_compProcessQueue._0024WDC();
+		_0024dQA(_1);
+		m_compProcessQueue._0024WDC();
 	}
 
-	private void _0024xqA()
+	private void _0024ZqA()
 	{
-		_0024rvC();
+		_0024tZC();
 	}
 
-	private void _0024XqA(int _1, SkillTypeEnum _1, int _1, int _1)
+	private void _0024aQA(int _1, SkillTypeEnum _1, int _1, int _1)
 	{
 		if (EventOnActorSwapSkill != null)
 		{
@@ -1060,7 +1060,7 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 	}
 
-	protected virtual void _0024PuC(BattleActorChar _1)
+	protected virtual void _0024RYC(BattleActorChar _1)
 	{
 		if (EventOnActorEnterBattle != null)
 		{
@@ -1068,125 +1068,125 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 	}
 
-	public void _0024UUC()
+	public void _0024WzC()
 	{
-		foreach (BattleActorChar item in m_compActorContainer._0024oqC())
+		foreach (BattleActorChar item in m_compActorContainer._0024QUC())
 		{
-			if (item._0024CCC())
+			if (item._0024yGC())
 			{
-				item._0024eCC();
+				item._0024ZGC();
 			}
 		}
 	}
 
-	public void _0024vUC()
+	public void _0024xzC()
 	{
-		foreach (BattleGrid item in m_compMap._0024hZc())
+		foreach (BattleGrid item in m_compMap._0024CeC())
 		{
-			item?._0024UH();
+			item?._0024vH();
 		}
-		foreach (BattleActorChar item2 in m_compActorContainer._0024oqC())
+		foreach (BattleActorChar item2 in m_compActorContainer._0024QUC())
 		{
-			if (item2 != null && item2._0024DcC())
+			if (item2 != null && item2._0024zgC())
 			{
-				item2._0024ecC(_1: false);
+				item2._0024ZgC(_1: false);
 			}
 		}
 	}
 
-	private void _0024yqA()
+	private void _0024AQA()
 	{
 		IBattleActorEnv battleActorEnv = m_owner as IBattleActorEnv;
 		try
 		{
-			foreach (BattleActorChar item in m_compActorContainer._0024nqC())
+			foreach (BattleActorChar item in m_compActorContainer._0024PUC())
 			{
-				battleActorEnv._0024wad(item);
+				battleActorEnv._0024yEd(item);
 			}
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024Odb(ex.ToString());
+			DebugUtility._0024qdb(ex.ToString());
 		}
 	}
 
-	public void _0024VUC()
+	public void _0024XzC()
 	{
-		_0024YqA();
-		_0024UUC();
-		_0024vUC();
-		_0024yqA();
+		_0024bQA();
+		_0024WzC();
+		_0024xzC();
+		_0024AQA();
 	}
 
-	public void _0024wUC(ActorBufCreateAreaBySelfLocation _1)
+	public void _0024yzC(ActorBufCreateAreaBySelfLocation _1)
 	{
-		if (!_0024iT.Contains(_1))
+		if (!_0024mT.Contains(_1))
 		{
-			_0024iT.Add(_1);
+			_0024mT.Add(_1);
 		}
 	}
 
-	public void _0024WUC(ActorBufCreateAreaBySelfLocation _1)
+	public void _0024YzC(ActorBufCreateAreaBySelfLocation _1)
 	{
-		_0024iT.Remove(_1);
+		_0024mT.Remove(_1);
 	}
 
-	public void _0024YqA()
+	public void _0024bQA()
 	{
-		if (_0024IT || _0024iT.Count == 0)
+		if (_0024MT || _0024mT.Count == 0)
 		{
 			return;
 		}
-		_0024IT = true;
+		_0024MT = true;
 		try
 		{
-			foreach (ActorBufCreateAreaBySelfLocation item in new List<ActorBufCreateAreaBySelfLocation>(_0024iT))
+			foreach (ActorBufCreateAreaBySelfLocation item in new List<ActorBufCreateAreaBySelfLocation>(_0024mT))
 			{
 				item._0024CM();
 			}
 		}
 		finally
 		{
-			_0024IT = false;
+			_0024MT = false;
 		}
 	}
 
-	public void _0024xUC()
+	public void _0024zzC()
 	{
-		foreach (BattleActorChar item in m_compActorContainer._0024nqC())
+		foreach (BattleActorChar item in m_compActorContainer._0024PUC())
 		{
-			item._0024GCC();
+			item._0024chC();
 		}
 	}
 
-	public void _0024XUC(BattleGrid _1, BattleGrid _1)
+	public void _0024ZzC(BattleGrid _1, BattleGrid _1)
 	{
-		List<BattleActorChar> list = m_compActorContainer._0024oqC();
+		List<BattleActorChar> list = m_compActorContainer._0024QUC();
 		IBattleCompMap compMap = m_compMap;
-		List<BattleGrid> list2 = (list2 = compMap._0024OZc().ToList());
-		compMap._0024QZc(list, _0024gUC());
-		List<BattleGrid> list3 = compMap._0024OZc();
-		m_compProcessQueue._0024qab(list2, list3, (List<BattleGrid>)compMap._0024hZc(), _1: true, _1, _1);
-		m_compProcessQueue._0024bab();
+		List<BattleGrid> list2 = (list2 = compMap._0024keC().ToList());
+		compMap._0024meC(list, _0024izC());
+		List<BattleGrid> list3 = compMap._0024keC();
+		m_compProcessQueue._0024Rab(list2, list3, (List<BattleGrid>)compMap._0024CeC(), _1: true, _1, _1);
+		m_compProcessQueue._0024Cab();
 	}
 
-	public void _0024yUC(int _1)
+	public void _0024aZC(int _1)
 	{
 		if (_1 == 1)
 		{
-			_0024XUC(null, null);
+			_0024ZzC(null, null);
 			return;
 		}
-		List<BattleGrid> list = (List<BattleGrid>)m_compMap._0024hZc();
-		m_compProcessQueue._0024qab(EnumerableEmptyRefs.EmptyGridLst, list, list, _1: true, null, null);
-		m_compProcessQueue._0024bab();
+		List<BattleGrid> list = (List<BattleGrid>)m_compMap._0024CeC();
+		m_compProcessQueue._0024Rab(EnumerableEmptyRefs.EmptyGridLst, list, list, _1: true, null, null);
+		m_compProcessQueue._0024Cab();
 	}
 
-	private bool _0024zqA(int _1, int _1, int _1, int _1)
+	private bool _0024BQA(int _1, int _1, int _1, int _1)
 	{
-		foreach (BattleActorChar item in m_compActorContainer._0024NqC())
+		foreach (BattleActorChar item in m_compActorContainer._0024qUC())
 		{
-			if (item._0024OaC() && item._0024KbC() != null && item._0024kbC()._0024GyA() && !item._0024QbC() && (item._0024pbC().m_y > _1 || item._0024pbC().m_y < _1 || item._0024pbC().m_x > _1 || item._0024pbC().m_x < _1))
+			if (item._0024kEC() && item._0024GFC() != null && item._0024gFC()._0024iyA() && !item._0024MFC() && (item._0024lFC().m_y > _1 || item._0024lFC().m_y < _1 || item._0024lFC().m_x > _1 || item._0024lFC().m_x < _1))
 			{
 				return true;
 			}
@@ -1194,12 +1194,12 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return false;
 	}
 
-	private void _0024ZqA(int _1, int _1, int _1, int _1)
+	private void _0024cQA(int _1, int _1, int _1, int _1)
 	{
 		List<BattleActorChar> list = null;
-		foreach (BattleActorChar item in m_compActorContainer._0024NqC())
+		foreach (BattleActorChar item in m_compActorContainer._0024qUC())
 		{
-			if (item._0024OaC() && item._0024KbC() != null && item._0024kbC()._0024GyA() && !item._0024QbC() && (item._0024pbC().m_y > _1 || item._0024pbC().m_y < _1 || item._0024pbC().m_x > _1 || item._0024pbC().m_x < _1))
+			if (item._0024kEC() && item._0024GFC() != null && item._0024gFC()._0024iyA() && !item._0024MFC() && (item._0024lFC().m_y > _1 || item._0024lFC().m_y < _1 || item._0024lFC().m_x > _1 || item._0024lFC().m_x < _1))
 			{
 				if (list == null)
 				{
@@ -1214,79 +1214,79 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 		foreach (BattleActorChar item2 in list)
 		{
-			item2._0024tEC();
+			item2._0024pjC();
 		}
 	}
 
-	private int _0024aQA()
+	private int _0024CQA()
 	{
-		List<BattleActorChar> list = m_compActorContainer._0024NqC();
+		List<BattleActorChar> list = m_compActorContainer._0024qUC();
 		int num = int.MaxValue;
 		foreach (BattleActorChar item in list)
 		{
-			if (item._0024OaC() && item._0024KbC() != null && item._0024kbC()._0024GyA() && item._0024pbC().m_y < num)
+			if (item._0024kEC() && item._0024GFC() != null && item._0024gFC()._0024iyA() && item._0024lFC().m_y < num)
 			{
-				num = item._0024pbC().m_y;
+				num = item._0024lFC().m_y;
 			}
 		}
 		return num;
 	}
 
-	public void _0024YUC()
+	public void _0024AZC()
 	{
-		if (m_compBasicCtx._0024hzc().OnlyForwardBackward.Count != 0 && m_compBasicCtx._0024hzc().OnlyForwardBackward.get_Item(0) != 0)
+		if (m_compBasicCtx._0024dDC().OnlyForwardBackward.Count != 0 && m_compBasicCtx._0024dDC().OnlyForwardBackward.get_Item(0) != 0)
 		{
-			int num = _0024aQA();
-			int num2 = m_compBasicCtx._0024hzc().OnlyForwardBackward.get_Item(1);
-			int num3 = m_compBasicCtx._0024hzc().OnlyForwardBackward.get_Item(2);
-			int num4 = m_compBasicCtx._0024hzc().OnlyForwardBackward.get_Item(3);
+			int num = _0024CQA();
+			int num2 = m_compBasicCtx._0024dDC().OnlyForwardBackward.get_Item(1);
+			int num3 = m_compBasicCtx._0024dDC().OnlyForwardBackward.get_Item(2);
+			int num4 = m_compBasicCtx._0024dDC().OnlyForwardBackward.get_Item(3);
 			int num5 = num - (num3 - 1) / 2;
 			int num6 = num + (num3 - 1) / 2;
 			int num7 = num2 - (num4 - 1) / 2;
 			int num8 = num2 + (num4 - 1) / 2;
-			m_compProcessQueue._0024Qab(num2, num);
-			while (_0024zqA(num5, num6, num7, num8))
+			m_compProcessQueue._0024sab(num2, num);
+			while (_0024BQA(num5, num6, num7, num8))
 			{
-				_0024ZqA(num5, num6, num7, num8);
+				_0024cQA(num5, num6, num7, num8);
 			}
 		}
 	}
 
-	public void _0024AQA(BattleActorChar _1)
+	public void _0024dQA(BattleActorChar _1)
 	{
-		foreach (BattleActorChar item in m_compActorContainer._0024nqC())
+		foreach (BattleActorChar item in m_compActorContainer._0024PUC())
 		{
-			foreach (ActorBufAttachBuf4SelfOnDefaultActorActive item2 in item._0024wBC<ActorBufAttachBuf4SelfOnDefaultActorActive>(BufFuncType.BufFuncType_AttachBuf4SelfOnDefaultActorActive))
+			foreach (ActorBufAttachBuf4SelfOnDefaultActorActive item2 in item._0024RgC<ActorBufAttachBuf4SelfOnDefaultActorActive>(BufFuncType.BufFuncType_AttachBuf4SelfOnDefaultActorActive))
 			{
-				if (item2._0024Ak() == 1 && BattleTeamTypeRelationship._0024FyA(item, _1))
+				if (item2._0024Ak() == 1 && BattleTeamTypeRelationship._0024hyA(item, _1))
 				{
-					item2._0024WFC();
+					item2._0024tkC();
 				}
-				else if (item2._0024Ak() == 0 && !BattleTeamTypeRelationship._0024FyA(item, _1))
+				else if (item2._0024Ak() == 0 && !BattleTeamTypeRelationship._0024hyA(item, _1))
 				{
-					item2._0024WFC();
+					item2._0024tkC();
 				}
 			}
 		}
 	}
 
-	public string _0024zUC()
+	public string _0024bZC()
 	{
 		return "";
 	}
 
-	public void _0024ZUC(string _1)
+	public void _0024BZC(string _1)
 	{
-		if (BattleLogSetting._0024Ceb())
+		if (BattleLogSetting._0024eeb())
 		{
-			(m_owner as IBattleActorEnv)._0024jZC(_1);
+			(m_owner as IBattleActorEnv)._0024led(_1);
 		}
 	}
 
-	public bool _0024avC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, Dictionary<PropertiesId, Fix64> _1, out BattleActorBase _1, out int _1, BattleActorBase _1 = null, bool _1 = false, int _1 = 0)
+	public bool _0024cZC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, Dictionary<PropertiesId, Fix64> _1, out BattleActorBase _1, out int _1, BattleActorBase _1 = null, bool _1 = false, int _1 = 0)
 	{
-		BattleTeamBase battleTeamBase = m_compActorContainer._0024DQC(_1, (BattleTeamType)_1);
-		if (!_0024quC(battleTeamBase, 1, out _1))
+		BattleTeamBase battleTeamBase = m_compActorContainer._0024gvC(_1, (BattleTeamType)_1);
+		if (!_0024sYC(battleTeamBase, 1, out _1))
 		{
 			_1 = null;
 			return false;
@@ -1297,64 +1297,64 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			return false;
 		}
 		_1 = 0;
-		_1 = m_compActorContainer._0024YqC(BattleActorSourceType.Summon, (BattleTeamType)_1, _1, _1, _1, _1, _1, new Grid2D(_1, _1), _1);
+		_1 = m_compActorContainer._0024bvC(BattleActorSourceType.Summon, (BattleTeamType)_1, _1, _1, _1, _1, _1, new Grid2D(_1, _1), _1);
 		if (_1 == null)
 		{
 			return false;
 		}
 		if (_1 != null)
 		{
-			_0024bvC(_1, _1, _1);
+			_0024dZC(_1, _1, _1);
 			BattleActorChar battleActorChar = _1 as BattleActorChar;
 			BattleActorChar battleActorChar2 = _1 as BattleActorChar;
-			if (battleActorChar != null && battleActorChar2 != null && !battleActorChar2._0024sEC())
+			if (battleActorChar != null && battleActorChar2 != null && !battleActorChar2._0024ojC())
 			{
 				battleActorChar._0024PI(battleActorChar2._0024OI());
 			}
 		}
-		_1._0024IaC();
+		_1._0024eEC();
 		return true;
 	}
 
-	public bool _0024AvC(CharInstanceInfo _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1 = null, Dictionary<PropertiesId, Fix64> _1 = null, bool _1 = false)
+	public bool _0024CZC(CharInstanceInfo _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1 = null, Dictionary<PropertiesId, Fix64> _1 = null, bool _1 = false)
 	{
-		BattleTeamBase battleTeamBase = m_compActorContainer._0024DQC(_1, (BattleTeamType)_1);
-		if (!_0024quC(battleTeamBase, 1, out _1))
+		BattleTeamBase battleTeamBase = m_compActorContainer._0024gvC(_1, (BattleTeamType)_1);
+		if (!_0024sYC(battleTeamBase, 1, out _1))
 		{
 			_1 = null;
 			return false;
 		}
 		_1 = 0;
-		_1 = m_compActorContainer._0024zqC(BattleActorSourceType.Summon, (BattleTeamType)_1, _1, _1, _1, new Grid2D(_1, _1), 0, _1);
+		_1 = m_compActorContainer._0024BvC(BattleActorSourceType.Summon, (BattleTeamType)_1, _1, _1, _1, new Grid2D(_1, _1), 0, _1);
 		if (_1 == null)
 		{
 			return false;
 		}
 		if (_1 != null)
 		{
-			_0024bvC(_1, _1, _1);
+			_0024dZC(_1, _1, _1);
 			BattleActorChar battleActorChar = _1 as BattleActorChar;
 			BattleActorChar battleActorChar2 = _1 as BattleActorChar;
-			if (battleActorChar != null && battleActorChar2 != null && !battleActorChar2._0024sEC())
+			if (battleActorChar != null && battleActorChar2 != null && !battleActorChar2._0024ojC())
 			{
 				battleActorChar._0024PI(battleActorChar2._0024OI());
 			}
 		}
-		_1._0024IaC();
+		_1._0024eEC();
 		return true;
 	}
 
-	protected virtual void _0024bvC(BattleActorBase _1, BattleActorBase _1, bool _1)
+	protected virtual void _0024dZC(BattleActorBase _1, BattleActorBase _1, bool _1)
 	{
 		if (_1 is BattleActorChar battleActorChar)
 		{
-			if (!battleActorChar._0024sEC())
+			if (!battleActorChar._0024ojC())
 			{
-				_1.MasterID = _1._0024EbC();
+				_1.MasterID = _1._0024AFC();
 				_1.m_masterActor = battleActorChar;
 			}
-			_1._0024BI(battleActorChar._0024seC());
-			_1._0024cI(battleActorChar._0024SeC());
+			_1._0024BI(battleActorChar._0024oIC());
+			_1._0024cI(battleActorChar._0024OIC());
 			if (_1)
 			{
 				_1._0024DI(battleActorChar);
@@ -1362,124 +1362,124 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 	}
 
-	public bool _0024BvC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorChar _1, bool _1 = false, Dictionary<PropertiesId, Fix64> _1 = null)
+	public bool _0024DZC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorChar _1, bool _1 = false, Dictionary<PropertiesId, Fix64> _1 = null)
 	{
 		_1 = 0;
 		_1 = null;
-		if (m_compMap._0024EZc(_1, _1) == null)
+		if (m_compMap._0024aeC(_1, _1) == null)
 		{
 			_1 = int.MinValue;
 			return false;
 		}
-		_1 = m_compActorContainer._0024zPC(BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), BattleDir.BattleDir_Up, _1, _1, _1, _1, _1);
+		_1 = m_compActorContainer._0024BUC(BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), BattleDir.BattleDir_Up, _1, _1, _1, _1, _1);
 		if (_1 == null)
 		{
 			return false;
 		}
-		_1._0024IaC();
+		_1._0024eEC();
 		return true;
 	}
 
-	public bool _0024cvC(int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1)
+	public bool _0024eZC(int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1)
 	{
 		_1 = 0;
-		_1 = m_compActorContainer._0024ZPC(BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), _1, -1, _1);
+		_1 = m_compActorContainer._0024cUC(BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), _1, -1, _1);
 		if (_1 == null)
 		{
 			return false;
 		}
-		_1._0024IaC();
+		_1._0024eEC();
 		return true;
 	}
 
-	public bool _0024CvC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
+	public bool _0024EZC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
 	{
 		_1 = 0;
-		_1 = m_compActorContainer._0024YPC(_1, BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), _1);
+		_1 = m_compActorContainer._0024bUC(_1, BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), _1);
 		if (_1 == null)
 		{
 			return false;
 		}
-		_1._0024IaC();
+		_1._0024eEC();
 		return true;
 	}
 
-	public bool _0024dvC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
+	public bool _0024fZC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1)
 	{
 		_1 = 0;
-		_1 = m_compActorContainer._0024fqC(_1, BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), _1);
+		_1 = m_compActorContainer._0024HUC(_1, BattleActorSourceType.Summon, _1, _1, _1, new Grid2D(_1, _1), _1);
 		if (_1 == null)
 		{
 			return false;
 		}
-		_1._0024IaC();
+		_1._0024eEC();
 		return true;
 	}
 
-	public bool _0024DvC(int _1, BattleTeamBase _1, Grid2D _1, out BattleActorBase _1, out int _1)
+	public bool _0024FZC(int _1, BattleTeamBase _1, Grid2D _1, out BattleActorBase _1, out int _1)
 	{
-		_1 = m_compActorContainer._0024aQC(BattleActorSourceType.Summon, _1, _1, _1);
+		_1 = m_compActorContainer._0024CvC(BattleActorSourceType.Summon, _1, _1, _1);
 		if (_1 == null)
 		{
 			_1 = 13656;
 			return false;
 		}
-		_1._0024IaC();
-		_0024uqA(_1._0024rHA(), _1);
+		_1._0024eEC();
+		_0024WqA(_1._0024oHA(), _1);
 		_1 = 0;
 		return true;
 	}
 
-	public virtual bool _0024quC(BattleTeamBase _1, int _1, out int _1)
+	public virtual bool _0024sYC(BattleTeamBase _1, int _1, out int _1)
 	{
 		_1 = 0;
 		return true;
 	}
 
-	public SkillCastPreview _0024evC()
+	public SkillCastPreview _0024gZC()
 	{
-		return _0024nT._0024Rdb();
+		return _0024rT._0024tdb();
 	}
 
-	public void _0024EvC(SkillCastPreview _1)
+	public void _0024GZC(SkillCastPreview _1)
 	{
-		_0024nT._0024sdb(_1);
+		_0024rT._0024Tdb(_1);
 	}
 
-	public bool _0024fvC()
+	public bool _0024hZC()
 	{
-		return _0024BQA();
+		return _0024eQA();
 	}
 
-	public virtual bool _0024fuC()
+	public virtual bool _0024hYC()
 	{
 		return false;
 	}
 
-	public virtual bool _0024YuC()
+	public virtual bool _0024AzC()
 	{
 		return m_fightCmdQueue.Count > 0;
 	}
 
-	public ActorSkillBase _0024FvC()
+	public ActorSkillBase _0024HZC()
 	{
-		ActorSkillBase actorSkillBase = _0024oUC().ActiveSkill;
+		ActorSkillBase actorSkillBase = _0024qzC().ActiveSkill;
 		if (actorSkillBase == null)
 		{
 			return null;
 		}
-		if (_0024oUC().CurStage != BattleActionStage.BeforeCastSkill && _0024oUC().CooperateAttackStage == CooperateAttackStage.CooperateAttackStart)
+		if (_0024qzC().CurStage != BattleActionStage.BeforeCastSkill && _0024qzC().CooperateAttackStage == CooperateAttackStage.CooperateAttackStart)
 		{
-			ActorSkillBase actorSkillBase2 = actorSkillBase._0024reA();
+			ActorSkillBase actorSkillBase2 = actorSkillBase._0024peA();
 			if (actorSkillBase2 == null)
 			{
 				return null;
 			}
 			actorSkillBase = actorSkillBase2;
 		}
-		if (_0024oUC().CooperateAttackStage == CooperateAttackStage.DamageByTargetLocation)
+		if (_0024qzC().CooperateAttackStage == CooperateAttackStage.DamageByTargetLocation)
 		{
-			ActorSkillBase actorSkillBase3 = actorSkillBase._0024ReA();
+			ActorSkillBase actorSkillBase3 = actorSkillBase._0024PeA();
 			if (actorSkillBase3 != null)
 			{
 				actorSkillBase = actorSkillBase3;
@@ -1488,55 +1488,55 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return actorSkillBase;
 	}
 
-	public virtual Grid2D _0024QuC(BattleActorSouShenMonsterRefiner _1, BattleSouShenCard _1, List<Grid2D> _1)
+	public virtual Grid2D _0024SYC(BattleActorSouShenMonsterRefiner _1, BattleSouShenCard _1, List<Grid2D> _1)
 	{
 		return Grid2D.Null;
 	}
 
-	public virtual Grid2D _0024ruC(BattleActorSouShenMonsterRefiner _1, IEnumerable<int> _1, List<Grid2D> _1)
+	public virtual Grid2D _0024tYC(BattleActorSouShenMonsterRefiner _1, IEnumerable<int> _1, List<Grid2D> _1)
 	{
 		return Grid2D.Null;
 	}
 
-	protected void _0024bQA()
+	protected void _0024DQA()
 	{
 		m_curCooperateAttacker = null;
 		m_curCooperateDefender = null;
 	}
 
-	public void _0024gvC(BattleViewProcessType _1)
+	public void _0024iZC(BattleViewProcessType _1)
 	{
 		m_isWaitForViewProcessEnd = false;
 	}
 
-	public override void _0024Gzc(uint _1)
+	public override void _0024CDC(uint _1)
 	{
 		m_currTime += _1;
-		if (!m_battleCompReferee._0024mVC() && m_state != BattleFightState.Inited && !_0024BQA() && !_0024gQA())
+		if (!m_battleCompReferee._0024oad() && m_state != BattleFightState.Inited && !_0024eQA() && !_0024IQA())
 		{
-			_0024rTC(_1);
+			_0024tyC(_1);
 		}
 	}
 
-	protected bool _0024BQA()
+	protected bool _0024eQA()
 	{
 		if (m_isWaitForViewProcessEnd)
 		{
 			return true;
 		}
-		if (m_compCutscene._0024JTC())
+		if (m_compCutscene._0024myC())
 		{
 			return true;
 		}
-		if (m_compProcessQueue._0024BZc())
+		if (m_compProcessQueue._0024XDC())
 		{
 			return true;
 		}
-		if (m_owner._0024TyC()._0024twC())
+		if (m_owner._0024VCd()._0024vAd())
 		{
 			return true;
 		}
-		if (m_compEventPipe._0024KTC())
+		if (m_compEventPipe._0024nyC())
 		{
 			return true;
 		}
@@ -1544,37 +1544,37 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		{
 			return true;
 		}
-		if (m_delayExecHelper._0024sRA())
+		if (m_delayExecHelper._0024URA())
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected virtual void _0024rTC(uint _1)
+	protected virtual void _0024tyC(uint _1)
 	{
 	}
 
-	public void _0024GvC(FightCmd _1)
+	public void _0024IZC(FightCmd _1)
 	{
 		m_fightCmdQueue.Enqueue(_1);
 	}
 
-	public void _0024hvC(int _1)
+	public void _0024jZC(int _1)
 	{
-		if (!m_compBasicCtx._0024izc())
+		if (!m_compBasicCtx._0024eDC())
 		{
-			DebugUtility._0024Odb("OnBattleCancel, code:{0}", _1);
+			DebugUtility._0024qdb("OnBattleCancel, code:{0}", _1);
 			m_state = BattleFightState.BattleEnd;
-			m_compBasicCtx._0024qh();
-			if (_0024LT != null)
+			m_compBasicCtx._0024Qh();
+			if (_0024PT != null)
 			{
-				_0024LT();
+				_0024PT();
 			}
 		}
 	}
 
-	private FightCmd _0024cQA(ControllerId _1, GiveUpType _1)
+	private FightCmd _0024EQA(ControllerId _1, GiveUpType _1)
 	{
 		return new FightCmd
 		{
@@ -1583,80 +1583,80 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			m_param2 = (int)_1,
 			m_extraInfo = 
 			{
-				m_battleTeamType = ControllerIdHelper._0024Aeb(_1),
-				m_curTurn = _0024gUC()
+				m_battleTeamType = ControllerIdHelper._0024ceb(_1),
+				m_curTurn = _0024izC()
 			}
 		};
 	}
 
-	protected void _0024CQA(ControllerId _1, GiveUpType _1)
+	protected void _0024fQA(ControllerId _1, GiveUpType _1)
 	{
-		FightCmd fightCmd = _0024cQA(_1, _1);
-		_0024GvC(fightCmd);
+		FightCmd fightCmd = _0024EQA(_1, _1);
+		_0024IZC(fightCmd);
 	}
 
-	public void _0024dQA(ControllerId _1, GiveUpType _1)
+	public void _0024FQA(ControllerId _1, GiveUpType _1)
 	{
-		FightCmd fightCmd = _0024cQA(_1, _1);
-		m_compRecord._0024wwC(fightCmd);
+		FightCmd fightCmd = _0024EQA(_1, _1);
+		m_compRecord._0024yAd(fightCmd);
 	}
 
-	public virtual void _0024FuC(int _1)
+	public virtual void _0024HYC(int _1)
 	{
 	}
 
-	public virtual int _0024guC(ControllerId _1)
+	public virtual int _0024iYC(ControllerId _1)
 	{
 		return 0;
 	}
 
-	public BattleActorChar _0024HvC()
+	public BattleActorChar _0024JZC()
 	{
 		return m_currManualActionCtxActor;
 	}
 
-	public bool _0024ivC(ControllerId _1, int _1, out int _1)
+	public bool _0024kZC(ControllerId _1, int _1, out int _1)
 	{
 		if (m_state != BattleFightState.InCampAction)
 		{
-			DebugUtility._0024Odb("CheckManualActionCtxOpen state:{0}", m_state);
+			DebugUtility._0024qdb("CheckManualActionCtxOpen state:{0}", m_state);
 			_1 = 1009;
 			return false;
 		}
 		if (m_currInTurnTeam == null)
 		{
-			DebugUtility._0024Odb("CheckManualActionCtxOpen cur team is null");
+			DebugUtility._0024qdb("CheckManualActionCtxOpen cur team is null");
 			_1 = 1009;
 			return false;
 		}
-		if (m_currInTurnTeam._0024rHA() != _1)
+		if (m_currInTurnTeam._0024oHA() != _1)
 		{
-			DebugUtility._0024Odb("CheckManualActionCtxOpen error cur team:{0}, req controller:{1}", m_currInTurnTeam.ToString(), _1);
+			DebugUtility._0024qdb("CheckManualActionCtxOpen error cur team:{0}, req controller:{1}", m_currInTurnTeam.ToString(), _1);
 			_1 = 1009;
 			return false;
 		}
-		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024LqC(_1);
+		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024oUC(_1);
 		if (battleActorChar == null)
 		{
-			DebugUtility._0024Odb("CheckManualActionCtxOpen no actor for actorId:{0}", _1);
+			DebugUtility._0024qdb("CheckManualActionCtxOpen no actor for actorId:{0}", _1);
 			_1 = 1009;
 			return false;
 		}
-		if (m_currInTurnTeam._0024JHA() != battleActorChar._0024JbC())
+		if (m_currInTurnTeam._0024GHA() != battleActorChar._0024FFC())
 		{
-			DebugUtility._0024Odb("CheckManualActionCtxOpen error cur team:{0}, actor:{1}, teamId:{2}", m_currInTurnTeam._0024JHA(), _1, battleActorChar._0024JbC());
+			DebugUtility._0024qdb("CheckManualActionCtxOpen error cur team:{0}, actor:{1}, teamId:{2}", m_currInTurnTeam._0024GHA(), _1, battleActorChar._0024FFC());
 			_1 = 1009;
 			return false;
 		}
-		if (battleActorChar._0024KbC()._0024oHA() && !battleActorChar._0024QEC())
+		if (battleActorChar._0024GFC()._0024lHA() && !battleActorChar._0024MjC())
 		{
-			DebugUtility._0024Odb("CheckManualActionCtxOpen actorId:{0} is not force action", _1);
+			DebugUtility._0024qdb("CheckManualActionCtxOpen actorId:{0} is not force action", _1);
 			_1 = 1009;
 			return false;
 		}
-		if (!battleActorChar._0024ufC())
+		if (!battleActorChar._0024QJC())
 		{
-			DebugUtility._0024Odb("CheckManualActionCtxOpen actorId:{0} ManualActionCtxOpen failed", _1);
+			DebugUtility._0024qdb("CheckManualActionCtxOpen actorId:{0} ManualActionCtxOpen failed", _1);
 			_1 = 1009;
 			return false;
 		}
@@ -1664,38 +1664,38 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public bool _0024IvC(ControllerId _1, int _1)
+	public bool _0024KZC(ControllerId _1, int _1)
 	{
-		if (!_0024ivC(_1, _1, out var _2))
+		if (!_0024kZC(_1, _1, out var _2))
 		{
-			DebugUtility._0024Odb("ManualActionCtxOpen error: {0}", _2);
+			DebugUtility._0024qdb("ManualActionCtxOpen error: {0}", _2);
 			return false;
 		}
-		if (m_currManualActionCtxActor != null && m_currManualActionCtxActor._0024EbC() != _1)
+		if (m_currManualActionCtxActor != null && m_currManualActionCtxActor._0024AFC() != _1)
 		{
-			DebugUtility._0024Odb("ManualActionCtxOpen switch actor, cancel old context. controllerId:{0} oldActorId:{1} oldCurrGrid:{2} oldOrgGrid:{3} newActorId:{4}", _1, m_currManualActionCtxActor._0024EbC(), m_currManualActionCtxActor._0024WbC(), m_currManualActionCtxActor._0024xbC(), _1);
-			if (!m_currManualActionCtxActor._0024UfC())
+			DebugUtility._0024qdb("ManualActionCtxOpen switch actor, cancel old context. controllerId:{0} oldActorId:{1} oldCurrGrid:{2} oldOrgGrid:{3} newActorId:{4}", _1, m_currManualActionCtxActor._0024AFC(), m_currManualActionCtxActor._0024SFC(), m_currManualActionCtxActor._0024tFC(), _1);
+			if (!m_currManualActionCtxActor._0024rJC())
 			{
-				DebugUtility._0024Pdb("ManualActionCtxOpen cancel old context failed. controllerId:{0} oldActorId:{1} newActorId:{2}", _1, m_currManualActionCtxActor._0024EbC(), _1);
+				DebugUtility._0024rdb("ManualActionCtxOpen cancel old context failed. controllerId:{0} oldActorId:{1} newActorId:{2}", _1, m_currManualActionCtxActor._0024AFC(), _1);
 			}
 			m_currManualActionCtxActor = null;
 		}
-		BattleActorChar currManualActionCtxActor = (BattleActorChar)m_compActorContainer._0024LqC(_1);
+		BattleActorChar currManualActionCtxActor = (BattleActorChar)m_compActorContainer._0024oUC(_1);
 		m_currManualActionCtxActor = currManualActionCtxActor;
 		return true;
 	}
 
-	public bool _0024jvC(ControllerId _1, int _1)
+	public bool _0024lZC(ControllerId _1, int _1)
 	{
-		if (!(m_compActorContainer._0024LqC(_1) is BattleActorChar battleActorChar))
+		if (!(m_compActorContainer._0024oUC(_1) is BattleActorChar battleActorChar))
 		{
 			return false;
 		}
-		if (!_0024LQA(_1, battleActorChar))
+		if (!_0024oQA(_1, battleActorChar))
 		{
 			return false;
 		}
-		if (!battleActorChar._0024UfC())
+		if (!battleActorChar._0024rJC())
 		{
 			return false;
 		}
@@ -1703,18 +1703,18 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public bool _0024JvC(ControllerId _1, int _1, Grid2D _1)
+	public bool _0024LZC(ControllerId _1, int _1, Grid2D _1)
 	{
-		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024LqC(_1);
+		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024oUC(_1);
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (!_0024LQA(_1, battleActorChar))
+		if (!_0024oQA(_1, battleActorChar))
 		{
 			return false;
 		}
-		if (!battleActorChar._0024vfC(_1))
+		if (!battleActorChar._0024RJC(_1))
 		{
 			return false;
 		}
@@ -1722,20 +1722,20 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public bool _0024kvC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, Grid2D _1, out int _1, List<int> _1 = null, bool _1 = false)
+	public bool _0024mZC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, Grid2D _1, out int _1, List<int> _1 = null, bool _1 = false)
 	{
-		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024LqC(_1);
+		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024oUC(_1);
 		if (battleActorChar == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (!_0024LQA(_1, battleActorChar))
+		if (!_0024oQA(_1, battleActorChar))
 		{
 			_1 = 1009;
 			return false;
 		}
-		if (!battleActorChar._0024VfC(_1, _1, _1, _1, out _1, _1, _1))
+		if (!battleActorChar._0024sJC(_1, _1, _1, _1, out _1, _1, _1))
 		{
 			return false;
 		}
@@ -1743,25 +1743,25 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public bool _0024KvC(ControllerId _1, int _1, Grid2D _1, out int _1)
+	public bool _0024MZC(ControllerId _1, int _1, Grid2D _1, out int _1)
 	{
-		return _0024lvC(_1, _1, _1, _1: false, out _1);
+		return _0024nZC(_1, _1, _1, _1: false, out _1);
 	}
 
-	public bool _0024lvC(ControllerId _1, int _1, Grid2D _1, bool _1, out int _1)
+	public bool _0024nZC(ControllerId _1, int _1, Grid2D _1, bool _1, out int _1)
 	{
-		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024LqC(_1);
+		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024oUC(_1);
 		if (battleActorChar == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (!_0024LQA(_1, battleActorChar))
+		if (!_0024oQA(_1, battleActorChar))
 		{
 			_1 = 1009;
 			return false;
 		}
-		if (!battleActorChar._0024wfC(_1, _1, out _1))
+		if (!battleActorChar._0024SJC(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -1770,29 +1770,29 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public bool _0024LvC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
+	public bool _0024NZC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
 	{
-		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024LqC(_1);
+		BattleActorChar battleActorChar = (BattleActorChar)m_compActorContainer._0024oUC(_1);
 		if (battleActorChar == null)
 		{
 			_1 = 1026;
 			return false;
 		}
-		if (!_0024LQA(_1, battleActorChar))
+		if (!_0024oQA(_1, battleActorChar))
 		{
 			_1 = 1009;
 			return false;
 		}
-		if (!battleActorChar._0024OeC())
+		if (!battleActorChar._0024kIC())
 		{
 			_1 = 1090;
 			return false;
 		}
 		if (m_currInTurnTeam != null)
 		{
-			m_currInTurnTeam._0024BiA();
+			m_currInTurnTeam._0024YHA();
 		}
-		if (!battleActorChar._0024WfC(_1, _1, _1, out _1))
+		if (!battleActorChar._0024tJC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -1800,75 +1800,75 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	public bool _0024mvC(ControllerId _1, out int _1)
+	public bool _0024oZC(ControllerId _1, out int _1)
 	{
-		foreach (BattleActorBase item in m_compActorContainer._0024kqC(_1)._0024MHA())
+		foreach (BattleActorBase item in m_compActorContainer._0024MUC(_1)._0024JHA())
 		{
-			if (item is BattleActorChar battleActorChar && !battleActorChar._0024qeC() && battleActorChar._0024LbC() && !battleActorChar._0024XfC(battleActorChar._0024pbC(), out _1))
+			if (item is BattleActorChar battleActorChar && !battleActorChar._0024LIC() && battleActorChar._0024HFC() && !battleActorChar._0024uJC(battleActorChar._0024lFC(), out _1))
 			{
-				DebugUtility._0024pdb("ManualActionCtxMakeCompleteTeamTurn controllerId:{0} failed to wait actor:{1}, code:{2}", _1, battleActorChar._0024EbC(), _1);
+				DebugUtility._0024Qdb("ManualActionCtxMakeCompleteTeamTurn controllerId:{0} failed to wait actor:{1}, code:{2}", _1, battleActorChar._0024AFC(), _1);
 			}
 		}
 		_1 = 0;
 		return true;
 	}
 
-	public void _0024MvC(ControllerId _1, bool _1)
+	public void _0024OZC(ControllerId _1, bool _1)
 	{
-		foreach (BattleTeamBase item in m_compActorContainer._0024KqC(_1))
+		foreach (BattleTeamBase item in m_compActorContainer._0024nUC(_1))
 		{
 			if (item is BattleTeamPlayer battleTeamPlayer)
 			{
-				_0024EQA(battleTeamPlayer, _1);
+				_0024hQA(battleTeamPlayer, _1);
 			}
 		}
 	}
 
-	public bool _0024nvC(ControllerId _1, int _1, Grid2D _1, out int _1)
+	public bool _0024pZC(ControllerId _1, int _1, Grid2D _1, out int _1)
 	{
-		if (!_0024LQA(_1, null))
+		if (!_0024oQA(_1, null))
 		{
 			_1 = 1009;
 			return false;
 		}
-		if (!_0024DQA(_1, _1, _1, out _1))
+		if (!_0024gQA(_1, _1, _1, out _1))
 		{
-			DebugUtility._0024Pdb("CheckManualActionCtxMakeSummonHuanShou fail, code:{0}", _1);
+			DebugUtility._0024rdb("CheckManualActionCtxMakeSummonHuanShou fail, code:{0}", _1);
 			return false;
 		}
-		_0024eQA(_1, _1, _1);
+		_0024GQA(_1, _1, _1);
 		return true;
 	}
 
-	private bool _0024DQA(ControllerId _1, int _1, Grid2D _1, out int _1)
+	private bool _0024gQA(ControllerId _1, int _1, Grid2D _1, out int _1)
 	{
-		DebugUtility._0024Odb("CheckManualActionCtxMakeSummonHuanShou controllerId={0} huanShouId={1} pos={2}", _1, _1, _1);
+		DebugUtility._0024qdb("CheckManualActionCtxMakeSummonHuanShou controllerId={0} huanShouId={1} pos={2}", _1, _1, _1);
 		if (m_state != BattleFightState.InCampAction)
 		{
 			_1 = 1106;
 			return false;
 		}
-		if (m_currManualActionCtxActor != null && !_0024jvC(_1, m_currManualActionCtxActor._0024EbC()))
+		if (m_currManualActionCtxActor != null && !_0024lZC(_1, m_currManualActionCtxActor._0024AFC()))
 		{
 			_1 = 1107;
 			return false;
 		}
-		if (m_currInTurnTeam._0024oHA())
+		if (m_currInTurnTeam._0024lHA())
 		{
 			_1 = 1108;
 			return false;
 		}
-		if (_0024YuC())
+		if (_0024AzC())
 		{
 			_1 = 1056;
 			return false;
 		}
-		if (!m_currInTurnTeam._0024ciA())
+		if (!m_currInTurnTeam._0024zHA())
 		{
 			_1 = 1021;
 			return false;
 		}
-		if (!_0024IUC(_1, _1, _1, out _1))
+		if (!_0024KzC(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -1876,63 +1876,63 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	private void _0024eQA(ControllerId _1, int _1, Grid2D _1)
+	private void _0024GQA(ControllerId _1, int _1, Grid2D _1)
 	{
-		BattleTeamBase battleTeamBase = m_compActorContainer._0024kqC(_1);
+		BattleTeamBase battleTeamBase = m_compActorContainer._0024MUC(_1);
 		FightCmd fightCmd = new FightCmd
 		{
 			m_cmdType = FightCmdType.SummonHuanShou,
-			m_param1 = battleTeamBase._0024JHA(),
+			m_param1 = battleTeamBase._0024GHA(),
 			m_param2 = _1,
-			m_param3 = _1._0024WEb()
+			m_param3 = _1._0024yEb()
 		};
 		IBattleActorEnv battleActorEnv = m_owner as IBattleActorEnv;
-		fightCmd.m_extraInfo.m_curTurn = battleActorEnv._0024gUC();
-		fightCmd.m_extraInfo.m_battleTeamType = battleTeamBase._0024kHA();
-		battleActorEnv._0024SzC(battleTeamBase._0024JHA(), fightCmd);
+		fightCmd.m_extraInfo.m_curTurn = battleActorEnv._0024izC();
+		fightCmd.m_extraInfo.m_battleTeamType = battleTeamBase._0024hHA();
+		battleActorEnv._0024UDd(battleTeamBase._0024GHA(), fightCmd);
 	}
 
-	public virtual bool _0024WuC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
+	public virtual bool _0024YYC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public virtual bool _0024xuC(ControllerId _1, int _1, out int _1)
+	public virtual bool _0024zYC(ControllerId _1, int _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public virtual bool _0024XuC(ControllerId _1, int _1, Grid2D _1, Grid2D _1, out int _1)
+	public virtual bool _0024ZYC(ControllerId _1, int _1, Grid2D _1, Grid2D _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public virtual bool _0024yuC(ControllerId _1, int _1, out int _1)
+	public virtual bool _0024azC(ControllerId _1, int _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public virtual bool _0024zuC(ControllerId _1, Grid2D _1, Grid2D _1, int _1, out int _1)
+	public virtual bool _0024bzC(ControllerId _1, Grid2D _1, Grid2D _1, int _1, out int _1)
 	{
 		_1 = 13851;
 		return false;
 	}
 
-	public void _0024EQA(BattleTeamPlayer _1, bool _1)
+	public void _0024hQA(BattleTeamPlayer _1, bool _1)
 	{
 		if (_1)
 		{
-			_1._0024oIA();
-			m_compRecord._0024VwC().m_controlTypes.set_Item((int)_1._0024rHA(), BattleControlType.BattleControlType_Trusteeship);
+			_1._0024kIA();
+			m_compRecord._0024XAd().m_controlTypes.set_Item((int)_1._0024oHA(), BattleControlType.BattleControlType_Trusteeship);
 		}
 		else
 		{
-			_1._0024OIA();
-			m_compRecord._0024VwC().m_controlTypes.set_Item((int)_1._0024rHA(), BattleControlType.BattleControlType_Manual);
+			_1._0024KIA();
+			m_compRecord._0024XAd().m_controlTypes.set_Item((int)_1._0024oHA(), BattleControlType.BattleControlType_Manual);
 		}
 		if (EventOnTeamTrusteeshipStatusChange != null)
 		{
@@ -1940,18 +1940,18 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 	}
 
-	private bool _0024NvC(int _1)
+	private bool _0024PZC(int _1)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_compBasicCtx._0024hzc();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_compBasicCtx._0024dDC();
 		if (configDataBattleSceneInfo.Maps == null || _1 < 0 || _1 >= configDataBattleSceneInfo.Maps.Count)
 		{
 			return false;
 		}
-		if (_1 == _0024pT)
+		if (_1 == _0024tT)
 		{
 			return false;
 		}
-		_0024pT = _1;
+		_0024tT = _1;
 		int num = configDataBattleSceneInfo.Maps.get_Item(_1);
 		ConfigDataBattleMapResInfo configDataBattleMapResInfo = ConfigDataLoader.Instance.GetConfigDataBattleMapResInfo(num);
 		if (configDataBattleMapResInfo == null)
@@ -1959,64 +1959,64 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			return false;
 		}
 		int battleMapId = configDataBattleMapResInfo.BattleMapId;
-		m_compActorContainer._0024QqC(num);
-		m_compMap._0024CaC(battleMapId);
-		m_compActorContainer._0024rqC(num);
-		_0024fQA(battleMapId);
-		_0024VUC();
-		_0024xUC();
-		_0024YUC();
-		m_compProcessQueue._0024cAb(_1, num);
+		m_compActorContainer._0024tUC(num);
+		m_compMap._0024yeC(battleMapId);
+		m_compActorContainer._0024TUC(num);
+		_0024HQA(battleMapId);
+		_0024XzC();
+		_0024zzC();
+		_0024AZC();
+		m_compProcessQueue._0024DAb(_1, num);
 		return true;
 	}
 
-	bool IBattleCompFightBase._0024rwC(int _1)
+	bool IBattleCompFightBase._0024tAd(int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NvC
-		return this._0024NvC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $PZC
+		return this._0024PZC(_1);
 	}
 
-	private void _0024fQA(int _1)
+	private void _0024HQA(int _1)
 	{
-		if (_0024OT != null)
+		if (_0024ST != null)
 		{
-			_0024OT(_1);
+			_0024ST(_1);
 		}
 	}
 
-	private void _0024ovC(IBattleMapChangeObserver _1)
+	private void _0024qZC(IBattleMapChangeObserver _1)
 	{
-		_0024a += _1._0024HaC;
+		_0024a += _1._0024dEC;
 	}
 
-	void IBattleCompFightBase._0024RwC(IBattleMapChangeObserver _1)
+	void IBattleCompFightBase._0024TAd(IBattleMapChangeObserver _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ovC
-		this._0024ovC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $qZC
+		this._0024qZC(_1);
 	}
 
-	private void _0024OvC(IBattleMapChangeObserver _1)
+	private void _0024QZC(IBattleMapChangeObserver _1)
 	{
-		_0024a -= _1._0024HaC;
+		_0024a -= _1._0024dEC;
 	}
 
-	void IBattleCompFightBase._0024swC(IBattleMapChangeObserver _1)
+	void IBattleCompFightBase._0024uAd(IBattleMapChangeObserver _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $OvC
-		this._0024OvC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $QZC
+		this._0024QZC(_1);
 	}
 
-	protected virtual IEnumerator _0024pvC()
+	protected virtual IEnumerator _0024rZC()
 	{
-		_0024qvC();
-		_0024NQA();
+		_0024sZC();
+		_0024qQA();
 		yield return null;
-		yield return _0024PvC(_1: true);
+		yield return _0024RZC(_1: true);
 	}
 
-	protected virtual IEnumerator _0024PvC(bool _1 = false)
+	protected virtual IEnumerator _0024RZC(bool _1 = false)
 	{
-		_0024huC();
+		_0024jYC();
 		m_state = BattleFightState.BattleTurnStarting;
 		m_isWaitForViewProcessEnd = true;
 		m_battleTurnStartTime = m_currTime;
@@ -2024,81 +2024,81 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		{
 			m_battleTurnCount++;
 		}
-		_0024TqA();
-		if (_0024JT != null)
+		_0024wqA();
+		if (_0024NT != null)
 		{
-			_0024JT(m_isWaitForViewProcessEnd);
+			_0024NT(m_isWaitForViewProcessEnd);
 		}
 		yield return null;
 	}
 
-	protected virtual void _0024qvC()
+	protected virtual void _0024sZC()
 	{
-		m_compProcessQueue._0024Fab();
-		_0024mQA((BattleTeamBase battleTeamBase) =>
+		m_compProcessQueue._0024hab();
+		_0024OQA((BattleTeamBase battleTeamBase) =>
 		{
-			battleTeamBase._0024zHA();
+			battleTeamBase._0024wHA();
 		});
-		m_compProcessQueue._0024gab();
-		m_compProcessQueue._0024AZc();
-		_0024VUC();
-		_0024XUC(null, null);
-		_0024YUC();
-		DebugUtility._0024Odb("Init4BattleStart, turn count:{0}", _0024gUC());
+		m_compProcessQueue._0024Hab();
+		m_compProcessQueue._0024WDC();
+		_0024XzC();
+		_0024ZzC(null, null);
+		_0024AZC();
+		DebugUtility._0024qdb("Init4BattleStart, turn count:{0}", _0024izC());
 	}
 
-	protected virtual void _0024aUC(BattleCamp _1)
+	protected virtual void _0024czC(BattleCamp _1)
 	{
-		_0024mQA((BattleTeamBase battleTeamBase) =>
+		_0024OQA((BattleTeamBase battleTeamBase) =>
 		{
-			if (battleTeamBase._0024QHA() == _1)
+			if (battleTeamBase._0024NHA() == _1)
 			{
-				_0024tTC(battleTeamBase);
+				_0024vyC(battleTeamBase);
 			}
 		});
 	}
 
-	protected void _0024FQA()
+	protected void _0024iQA()
 	{
-		_0024mQA((BattleTeamBase battleTeamBase) =>
+		_0024OQA((BattleTeamBase battleTeamBase) =>
 		{
-			battleTeamBase._0024uPC();
+			battleTeamBase._0024RuC();
 		});
 	}
 
-	protected virtual void _0024huC()
+	protected virtual void _0024jYC()
 	{
-		_0024oUC().CurStage = BattleActionStage.BattleTurnStart;
-		_0024mQA((BattleTeamBase battleTeamBase) =>
+		_0024qzC().CurStage = BattleActionStage.BattleTurnStart;
+		_0024OQA((BattleTeamBase battleTeamBase) =>
 		{
-			battleTeamBase._0024aiA();
+			battleTeamBase._0024xHA();
 		});
-		foreach (BattleActorBase item in m_compActorContainer._0024qqC())
+		foreach (BattleActorBase item in m_compActorContainer._0024SUC())
 		{
-			item._0024LaC();
+			item._0024hEC();
 		}
-		_0024qUC()?._0024oBA();
-		_0024mQA((BattleTeamBase battleTeamBase) =>
+		_0024szC()?._0024MeA();
+		_0024OQA((BattleTeamBase battleTeamBase) =>
 		{
-			battleTeamBase._0024AiA();
+			battleTeamBase._0024XHA();
 		});
-		_0024VUC();
+		_0024XzC();
 		m_currInTurnTeam = null;
-		DebugUtility._0024Odb("OnBattleTurnStart, turn count:{0}, sessionId:{1}, randomSeed:{2}, lastResult:{3}", _0024gUC(), _0024UqA(), m_compBasicCtx._0024Lzc(), m_compBasicCtx._0024Jzc());
-		if (BattleLogSetting._0024Ceb())
+		DebugUtility._0024qdb("OnBattleTurnStart, turn count:{0}, sessionId:{1}, randomSeed:{2}, lastResult:{3}", _0024izC(), _0024xqA(), m_compBasicCtx._0024HDC(), m_compBasicCtx._0024FDC());
+		if (BattleLogSetting._0024eeb())
 		{
-			_0024ZUC(this._0024MYA());
+			_0024BZC(this._0024NYA());
 		}
-		_0024bQA();
+		_0024DQA();
 	}
 
-	protected virtual IEnumerator _0024RTC()
+	protected virtual IEnumerator _0024TyC()
 	{
-		_0024oQA(m_battleTurnCount);
+		_0024QQA(m_battleTurnCount);
 		yield return null;
 	}
 
-	protected virtual void _0024QvC(BattleTeamBase _1)
+	protected virtual void _0024SZC(BattleTeamBase _1)
 	{
 		m_state = BattleFightState.TeamTurnStarting;
 		m_isWaitForViewProcessEnd = true;
@@ -2109,112 +2109,112 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 	}
 
-	protected virtual void _0024rvC()
+	protected virtual void _0024tZC()
 	{
 		m_state = BattleFightState.BattleTurnEnding;
 		m_isWaitForViewProcessEnd = true;
-		m_compActorContainer._0024OqC(_1: true, (BattleActorChar battleActorChar) =>
+		m_compActorContainer._0024rUC(_1: true, (BattleActorChar battleActorChar) =>
 		{
-			battleActorChar._0024heC();
+			battleActorChar._0024CIC();
 		});
-		if (_0024kT != null)
+		if (_0024oT != null)
 		{
-			_0024kT(m_isWaitForViewProcessEnd);
+			_0024oT(m_isWaitForViewProcessEnd);
 		}
 	}
 
-	protected virtual IEnumerator _0024RvC()
+	protected virtual IEnumerator _0024TZC()
 	{
-		_0024oUC().CurStage = BattleActionStage.BattleTurnEnd;
-		_0024mQA((BattleTeamBase battleTeamBase) =>
+		_0024qzC().CurStage = BattleActionStage.BattleTurnEnd;
+		_0024OQA((BattleTeamBase battleTeamBase) =>
 		{
-			battleTeamBase._0024biA();
+			battleTeamBase._0024yHA();
 		});
 		yield return null;
-		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024qUC();
+		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024szC();
 		if (battleActorEnclosureBuf != null)
 		{
-			battleActorEnclosureBuf._0024OBA();
+			battleActorEnclosureBuf._0024AFA();
 			yield return null;
 		}
-		DebugUtility._0024Odb("OnBattleTurnEndingEnd, turn count:{0}, sessionId:{1}, randomSeed:{2}, lastResult:{3}", _0024gUC(), _0024UqA(), m_compBasicCtx._0024Lzc(), m_compBasicCtx._0024Jzc());
-		_0024OQA(m_battleTurnCount);
+		DebugUtility._0024qdb("OnBattleTurnEndingEnd, turn count:{0}, sessionId:{1}, randomSeed:{2}, lastResult:{3}", _0024izC(), _0024xqA(), m_compBasicCtx._0024HDC(), m_compBasicCtx._0024FDC());
+		_0024rQA(m_battleTurnCount);
 		yield return null;
-		if (m_battleCompReferee._0024jVC())
+		if (m_battleCompReferee._0024lad())
 		{
 			m_state = BattleFightState.BattleEnding;
 		}
 		else
 		{
-			yield return _0024PvC();
+			yield return _0024RZC();
 		}
 	}
 
-	public bool _0024gQA()
+	public bool _0024IQA()
 	{
 		if (m_state == BattleFightState.Inited)
 		{
 			return false;
 		}
-		if (m_battleCompReferee._0024jVC() && !_0024mT)
+		if (m_battleCompReferee._0024lad() && !_0024qT)
 		{
-			_0024mT = true;
-			_0024TTC();
+			_0024qT = true;
+			_0024VyC();
 			return true;
 		}
 		return false;
 	}
 
-	public virtual void _0024TTC()
+	public virtual void _0024VyC()
 	{
-		if (m_battleCompReferee._0024JVC() == BattleTeamType.TeamA)
+		if (m_battleCompReferee._0024Lad() == BattleTeamType.TeamA)
 		{
-			_0024pQA();
+			_0024RQA();
 		}
 		else
 		{
-			_0024PQA();
+			_0024sQA();
 		}
 	}
 
-	protected IEnumerator _0024GQA()
+	protected IEnumerator _0024jQA()
 	{
 		m_isWaitForViewProcessEnd = true;
-		BattleRecord battleRecord = m_compRecord._0024VwC();
-		battleRecord.m_winTeam = m_battleCompReferee._0024JVC();
-		_0024hQA();
+		BattleRecord battleRecord = m_compRecord._0024XAd();
+		battleRecord.m_winTeam = m_battleCompReferee._0024Lad();
+		_0024JQA();
 		battleRecord.m_star = m_starCount;
 		battleRecord.m_battleTurnCount = m_battleTurnCount;
-		if (_0024KT != null)
+		if (_0024OT != null)
 		{
-			_0024KT(m_compRecord._0024VwC(), m_isWaitForViewProcessEnd);
+			_0024OT(m_compRecord._0024XAd(), m_isWaitForViewProcessEnd);
 		}
 		yield return null;
-		_0024EuC(m_battleCompReferee._0024JVC());
+		_0024GYC(m_battleCompReferee._0024Lad());
 		yield return null;
 	}
 
-	protected virtual void _0024EuC(BattleTeamType? _1)
+	protected virtual void _0024GYC(BattleTeamType? _1)
 	{
 		m_state = BattleFightState.BattleEnd;
-		if (_0024lT != null)
+		if (_0024pT != null)
 		{
-			_0024lT(m_compRecord._0024VwC());
+			_0024pT(m_compRecord._0024XAd());
 		}
 	}
 
-	protected void _0024hQA()
+	protected void _0024JQA()
 	{
-		if (m_compBasicCtx._0024hzc().IsNeedStarStat && m_battleCompReferee._0024JVC() == BattleTeamType.TeamA)
+		if (m_compBasicCtx._0024dDC().IsNeedStarStat && m_battleCompReferee._0024Lad() == BattleTeamType.TeamA)
 		{
 			m_starCount++;
 			m_starGainedMask |= 1;
-			if (m_battleTurnCount < m_compBasicCtx._0024hzc().StarTurnMax)
+			if (m_battleTurnCount < m_compBasicCtx._0024dDC().StarTurnMax)
 			{
 				m_starCount++;
 				m_starGainedMask |= 2;
 			}
-			if (m_owner._0024XyC()._0024pBd(BattleTeamType.TeamA, false, false) <= m_compBasicCtx._0024hzc().StarDeadMax)
+			if (m_owner._0024ZCd()._0024rgd(BattleTeamType.TeamA, false, false) <= m_compBasicCtx._0024dDC().StarDeadMax)
 			{
 				m_starCount++;
 				m_starGainedMask |= 4;
@@ -2222,17 +2222,17 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 	}
 
-	protected virtual void _0024tTC(BattleTeamBase _1)
+	protected virtual void _0024vyC(BattleTeamBase _1)
 	{
-		_1._0024TPC();
+		_1._0024ruC();
 	}
 
-	protected virtual void _0024svC(BattleTeamBase _1)
+	protected virtual void _0024uZC(BattleTeamBase _1)
 	{
-		_1._0024uPC();
+		_1._0024RuC();
 	}
 
-	protected bool _0024HQA()
+	protected bool _0024kQA()
 	{
 		if (m_fightCmdQueue.Count == 0)
 		{
@@ -2242,226 +2242,226 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		switch (fightCmd.m_cmdType)
 		{
 		case FightCmdType.GiveUp:
-			return _0024JQA(fightCmd);
+			return _0024mQA(fightCmd);
 		case FightCmdType.SummonHuanShou:
-			return _0024KQA(fightCmd);
+			return _0024nQA(fightCmd);
 		case FightCmdType.EndTurn:
-			return _0024AUC(fightCmd);
+			return _0024CzC(fightCmd);
 		case FightCmdType.PlayCard:
-			return _0024bUC(fightCmd);
+			return _0024dzC(fightCmd);
 		case FightCmdType.CastMonsterRefinerSpell:
-			return _0024BUC(fightCmd);
+			return _0024DzC(fightCmd);
 		case FightCmdType.GMCmd:
-			return _0024rQA(fightCmd);
+			return _0024TQA(fightCmd);
 		default:
 		{
-			BattleActorChar battleActorChar = _0024IQA(fightCmd);
-			DebugUtility._0024Odb($"TickFightCmd ExecFightCmd cmd={fightCmd}, m_fightStep:{m_fightStep}");
-			bool flag = battleActorChar._0024nEC(fightCmd);
+			BattleActorChar battleActorChar = _0024lQA(fightCmd);
+			DebugUtility._0024qdb($"TickFightCmd ExecFightCmd cmd={fightCmd}, m_fightStep:{m_fightStep}");
+			bool flag = battleActorChar._0024jjC(fightCmd);
 			if (!flag)
 			{
 				string message = $"TickFightCmd Error cmd:{fightCmd}";
-				DebugUtility._0024Pdb("TickFightCmd Error cmd:{0}", fightCmd);
+				DebugUtility._0024rdb("TickFightCmd Error cmd:{0}", fightCmd);
 				if (!BattleAutoCastSkillManager.IsInAutoPlaying())
 				{
 					throw new Exception(message);
 				}
 			}
-			_0024jQA(fightCmd);
-			if (battleActorChar._0024KbC() is BattleTeamPlayer)
+			_0024LQA(fightCmd);
+			if (battleActorChar._0024GFC() is BattleTeamPlayer)
 			{
-				_0024euC();
-				m_playerTeamInputDelayTime = _0024HuC();
+				_0024gYC();
+				m_playerTeamInputDelayTime = _0024JYC();
 			}
 			else
 			{
-				m_playerTeamInputDelayTime += _0024HuC();
+				m_playerTeamInputDelayTime += _0024JYC();
 			}
 			return flag;
 		}
 		}
 	}
 
-	protected virtual uint _0024HuC()
+	protected virtual uint _0024JYC()
 	{
 		return (uint)(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_MockActorActionTimeOut) * 1000);
 	}
 
-	protected void _0024iQA(FightCmd _1)
+	protected void _0024KQA(FightCmd _1)
 	{
-		BattleActorChar obj = m_compActorContainer._0024LqC(_1.m_actorId) as BattleActorChar;
+		BattleActorChar obj = m_compActorContainer._0024oUC(_1.m_actorId) as BattleActorChar;
 		if (obj == null)
 		{
-			string text = $"Cmd Exec Actor is null actorId:{_1.m_actorId} battleSceneId:{m_compBasicCtx._0024hzc().ID} cmd:{_1}";
-			DebugUtility._0024Pdb(text);
+			string text = $"Cmd Exec Actor is null actorId:{_1.m_actorId} battleSceneId:{m_compBasicCtx._0024dDC().ID} cmd:{_1}";
+			DebugUtility._0024rdb(text);
 			throw new Exception(text);
 		}
-		BattleTeamBase battleTeamBase = obj._0024KbC();
-		if (battleTeamBase._0024JHA() != m_currInTurnTeam._0024JHA())
+		BattleTeamBase battleTeamBase = obj._0024GFC();
+		if (battleTeamBase._0024GHA() != m_currInTurnTeam._0024GHA())
 		{
-			string text2 = $"Cmd Exec inputSrcTeam:{battleTeamBase} != curInTurnTeam:{m_currInTurnTeam._0024JHA()} cmd:{_1}";
-			DebugUtility._0024Pdb(text2);
+			string text2 = $"Cmd Exec inputSrcTeam:{battleTeamBase} != curInTurnTeam:{m_currInTurnTeam._0024GHA()} cmd:{_1}";
+			DebugUtility._0024rdb(text2);
 			throw new Exception(text2);
 		}
 	}
 
-	protected BattleActorChar _0024IQA(FightCmd _1)
+	protected BattleActorChar _0024lQA(FightCmd _1)
 	{
-		_0024iQA(_1);
+		_0024KQA(_1);
 		m_fightCmdQueue.Dequeue();
-		BattleActorChar battleActorChar = (m_curActionActor = m_compActorContainer._0024LqC(_1.m_actorId) as BattleActorChar);
+		BattleActorChar battleActorChar = (m_curActionActor = m_compActorContainer._0024oUC(_1.m_actorId) as BattleActorChar);
 		if (battleActorChar != null)
 		{
-			battleActorChar._0024ndC();
-			if (battleActorChar._0024MdC())
+			battleActorChar._0024IHC();
+			if (battleActorChar._0024iHC())
 			{
-				BattleActorBase battleActorBase = battleActorChar._0024KbC()._0024nHA();
-				if (battleActorBase != null && battleActorBase != battleActorChar && battleActorBase._0024DCC())
+				BattleActorBase battleActorBase = battleActorChar._0024GFC()._0024kHA();
+				if (battleActorBase != null && battleActorBase != battleActorChar && battleActorBase._0024zGC())
 				{
-					DebugUtility._0024pdb("PreExecFightCmd wrong actor, actor:{0} IsInForceWeakAction, actor:{1} IsCanAction", battleActorChar._0024EbC(), battleActorBase._0024EbC());
+					DebugUtility._0024Qdb("PreExecFightCmd wrong actor, actor:{0} IsInForceWeakAction, actor:{1} IsCanAction", battleActorChar._0024AFC(), battleActorBase._0024AFC());
 				}
 			}
 		}
 		return battleActorChar;
 	}
 
-	protected void _0024jQA(FightCmd _1)
+	protected void _0024LQA(FightCmd _1)
 	{
-		m_compRecord._0024wwC(_1);
+		m_compRecord._0024yAd(_1);
 		m_fightStep++;
-		_0024tqA(_1: false);
+		_0024VqA(_1: false);
 	}
 
-	private bool _0024JQA(FightCmd _1)
+	private bool _0024mQA(FightCmd _1)
 	{
 		m_fightCmdQueue.Dequeue();
-		_0024kQA(_1);
-		m_compRecord._0024wwC(_1);
+		_0024MQA(_1);
+		m_compRecord._0024yAd(_1);
 		return true;
 	}
 
-	public void _0024kQA(FightCmd _1)
+	public void _0024MQA(FightCmd _1)
 	{
 		ControllerId param = (ControllerId)_1.m_param1;
-		m_battleCompReferee._0024lVC(param, (GiveUpType)_1.m_param2, _1: false);
+		m_battleCompReferee._0024nad(param, (GiveUpType)_1.m_param2, _1: false);
 	}
 
-	private bool _0024KQA(FightCmd _1)
+	private bool _0024nQA(FightCmd _1)
 	{
 		int param = _1.m_param1;
-		if (param != m_currInTurnTeam._0024JHA())
+		if (param != m_currInTurnTeam._0024GHA())
 		{
-			string text = $"ProcessCmdSummonHuanShou inputSrcTeamId:{param} != curInTurnTeam:{m_currInTurnTeam._0024JHA()} cmd:{_1}";
-			DebugUtility._0024Pdb(text);
+			string text = $"ProcessCmdSummonHuanShou inputSrcTeamId:{param} != curInTurnTeam:{m_currInTurnTeam._0024GHA()} cmd:{_1}";
+			DebugUtility._0024rdb(text);
 			throw new Exception(text);
 		}
 		m_fightCmdQueue.Dequeue();
-		bool result = _0024lQA(_1, out var _2);
-		_0024jQA(_1);
+		bool result = _0024NQA(_1, out var _2);
+		_0024LQA(_1);
 		if (_2 != null)
 		{
-			m_compProcessQueue._0024xZA(_2, 0, 0);
+			m_compProcessQueue._0024YZA(_2, 0, 0);
 		}
 		return result;
 	}
 
-	private bool _0024lQA(FightCmd _1, out BattleActorBase _1)
+	private bool _0024NQA(FightCmd _1, out BattleActorBase _1)
 	{
 		_1 = null;
 		IBattleActorEnv battleActorEnv = m_owner as IBattleActorEnv;
-		if (BattleLogSetting._0024Ceb())
+		if (BattleLogSetting._0024eeb())
 		{
-			battleActorEnv._0024jZC(battleActorEnv._0024NqC()._0024jYA(_1: true));
-			battleActorEnv._0024jZC(battleActorEnv._0024GZC(), _1: true);
-			battleActorEnv._0024jZC(_1._0024lYA());
+			battleActorEnv._0024led(battleActorEnv._0024qUC()._0024kYA(_1: true));
+			battleActorEnv._0024led(battleActorEnv._0024Ied(), _1: true);
+			battleActorEnv._0024led(_1._0024mYA());
 		}
-		BattleTeamBase battleTeamBase = m_compActorContainer._0024JqC(_1.m_param1);
+		BattleTeamBase battleTeamBase = m_compActorContainer._0024mUC(_1.m_param1);
 		int param = _1.m_param2;
 		Grid2D grid2D = new Grid2D(_1.m_param3);
-		if (!_0024IUC(battleTeamBase._0024rHA(), param, grid2D, out var _2))
+		if (!_0024KzC(battleTeamBase._0024oHA(), param, grid2D, out var _2))
 		{
-			DebugUtility._0024Pdb("ExecSummonHuanShouCmd error:{0}", _2);
+			DebugUtility._0024rdb("ExecSummonHuanShouCmd error:{0}", _2);
 			return false;
 		}
-		battleActorEnv._0024bab();
-		battleActorEnv._0024nab(null, ProcessType.ProcessType_SummonOnceStart);
-		bool flag = _0024DvC(param, battleTeamBase, grid2D, out _1, out _2);
+		battleActorEnv._0024Cab();
+		battleActorEnv._0024Oab(null, ProcessType.ProcessType_SummonOnceStart);
+		bool flag = _0024FZC(param, battleTeamBase, grid2D, out _1, out _2);
 		if (flag)
 		{
-			battleActorEnv._0024Kab(null, _1);
-			_1._0024nDC(_1 as BattleActorChar);
+			battleActorEnv._0024mab(null, _1);
+			_1._0024IiC(_1 as BattleActorChar);
 		}
 		else
 		{
-			DebugUtility._0024Pdb("SummonHuanShou error:{0}", _2);
+			DebugUtility._0024rdb("SummonHuanShou error:{0}", _2);
 		}
-		battleActorEnv._0024nab(null, ProcessType.ProcessType_SummonOnceEnd);
-		battleActorEnv._0024bab();
-		battleActorEnv._0024JAd();
-		battleActorEnv._0024iZC();
-		if (BattleLogSetting._0024Ceb())
+		battleActorEnv._0024Oab(null, ProcessType.ProcessType_SummonOnceEnd);
+		battleActorEnv._0024Cab();
+		battleActorEnv._0024Lfd();
+		battleActorEnv._0024ked();
+		if (BattleLogSetting._0024eeb())
 		{
-			battleActorEnv._0024jZC(battleActorEnv._0024NqC()._0024jYA(_1: false));
+			battleActorEnv._0024led(battleActorEnv._0024qUC()._0024kYA(_1: false));
 		}
 		return flag;
 	}
 
-	protected virtual bool _0024AUC(FightCmd _1)
+	protected virtual bool _0024CzC(FightCmd _1)
 	{
-		DebugUtility._0024Pdb("not support PlayCard cmd");
+		DebugUtility._0024rdb("not support PlayCard cmd");
 		return false;
 	}
 
-	protected virtual bool _0024bUC(FightCmd _1)
+	protected virtual bool _0024dzC(FightCmd _1)
 	{
-		DebugUtility._0024Pdb("not support PlayCard cmd");
+		DebugUtility._0024rdb("not support PlayCard cmd");
 		return false;
 	}
 
-	protected virtual bool _0024BUC(FightCmd _1)
+	protected virtual bool _0024DzC(FightCmd _1)
 	{
-		DebugUtility._0024Pdb("not support CastMonsterRefinerSpell cmd");
+		DebugUtility._0024rdb("not support CastMonsterRefinerSpell cmd");
 		return false;
 	}
 
-	protected virtual void _0024euC()
+	protected virtual void _0024gYC()
 	{
 		m_playerTeamInputDuration = 0u;
 	}
 
-	public void _0024sMC(BattleActorBase _1, List<ActionProcess> _1)
+	public void _0024OrC(BattleActorBase _1, List<ActionProcess> _1)
 	{
-		m_compProcessQueue._0024aZc(_1);
+		m_compProcessQueue._0024wDC(_1);
 	}
 
-	private void _0024SvC(IEnumerator _1)
+	private void _0024UZC(IEnumerator _1)
 	{
 		m_corutineHelper.StartCorutine(_1);
 	}
 
-	void IBattleCompFightBase._0024OwC(IEnumerator _1)
+	void IBattleCompFightBase._0024QAd(IEnumerator _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $SvC
-		this._0024SvC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $UZC
+		this._0024UZC(_1);
 	}
 
-	protected bool _0024LQA(ControllerId _1, BattleActorBase _1)
+	protected bool _0024oQA(ControllerId _1, BattleActorBase _1)
 	{
-		if (m_currInTurnTeam == null || m_currInTurnTeam._0024rHA() != _1)
+		if (m_currInTurnTeam == null || m_currInTurnTeam._0024oHA() != _1)
 		{
 			return false;
 		}
-		if (_1 != null && _1._0024KbC() != m_currInTurnTeam)
+		if (_1 != null && _1._0024GFC() != m_currInTurnTeam)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024mQA(Action<BattleTeamBase> _1)
+	protected void _0024OQA(Action<BattleTeamBase> _1)
 	{
-		List<BattleTeamBase> list = m_compActorContainer._0024hqC();
-		ListUsePool<BattleTeamBase> listUsePool = _0024NT._0024jf(list.Count);
+		List<BattleTeamBase> list = m_compActorContainer._0024JUC();
+		ListUsePool<BattleTeamBase> listUsePool = _0024RT._0024Jf(list.Count);
 		if (listUsePool == null)
 		{
 			return;
@@ -2471,66 +2471,66 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		{
 			_1(item);
 		}
-		listUsePool._0024Hf();
+		listUsePool._0024if();
 	}
 
-	public virtual void _0024cUC(BattleEvent _1)
+	public virtual void _0024ezC(BattleEvent _1)
 	{
 	}
 
-	public void _0024tvC(BattleEvent _1)
+	public void _0024vZC(BattleEvent _1)
 	{
 		if (m_compEventPipe != null)
 		{
-			_0024EyA(_1);
+			_0024gyA(_1);
 		}
 	}
 
-	private void _0024NQA()
+	private void _0024qQA()
 	{
 		BattleEventOnBattleStart battleEventOnBattleStart = new BattleEventOnBattleStart();
-		_0024EyA(battleEventOnBattleStart);
+		_0024gyA(battleEventOnBattleStart);
 	}
 
-	protected void _0024oQA(int _1)
+	protected void _0024QQA(int _1)
 	{
 		BattleEventOnBattleTurnStart battleEventOnBattleTurnStart = new BattleEventOnBattleTurnStart(_1);
-		_0024EyA(battleEventOnBattleTurnStart);
+		_0024gyA(battleEventOnBattleTurnStart);
 	}
 
-	protected void _0024OQA(int _1)
+	protected void _0024rQA(int _1)
 	{
 		BattleEventOnBattleTurnEnd battleEventOnBattleTurnEnd = new BattleEventOnBattleTurnEnd(_1);
-		_0024EyA(battleEventOnBattleTurnEnd);
+		_0024gyA(battleEventOnBattleTurnEnd);
 	}
 
-	protected void _0024pQA()
+	protected void _0024RQA()
 	{
 		BattleEventOnWin battleEventOnWin = new BattleEventOnWin();
-		_0024EyA(battleEventOnWin);
+		_0024gyA(battleEventOnWin);
 	}
 
-	protected void _0024PQA()
+	protected void _0024sQA()
 	{
 		BattleEventOnLose battleEventOnLose = new BattleEventOnLose();
-		_0024EyA(battleEventOnLose);
+		_0024gyA(battleEventOnLose);
 	}
 
-	private void _0024qQA(BattleActorChar _1)
+	private void _0024SQA(BattleActorChar _1)
 	{
 		BattleEventOnActorActionExec battleEventOnActorActionExec = new BattleEventOnActorActionExec(_1);
-		_0024EyA(battleEventOnActorActionExec);
+		_0024gyA(battleEventOnActorActionExec);
 	}
 
-	private void _0024QQA(BattleActorChar _1)
+	private void _0024tQA(BattleActorChar _1)
 	{
 		BattleEventOnActorActionEnd battleEventOnActorActionEnd = new BattleEventOnActorActionEnd(_1);
-		_0024EyA(battleEventOnActorActionEnd);
+		_0024gyA(battleEventOnActorActionEnd);
 	}
 
-	public bool _0024TvC(ControllerId _1, string _1, out int _1)
+	public bool _0024VZC(ControllerId _1, string _1, out int _1)
 	{
-		BattleTeamBase battleTeamBase = m_compActorContainer._0024IqC(_1);
+		BattleTeamBase battleTeamBase = m_compActorContainer._0024lUC(_1);
 		if (m_currInTurnTeam == null || m_currInTurnTeam != battleTeamBase)
 		{
 			_1 = 1009;
@@ -2541,168 +2541,168 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			_1 = 1106;
 			return false;
 		}
-		if (!_0024zQA(_1))
+		if (!_0024BrA(_1))
 		{
 			_1 = 4000;
 			return false;
 		}
-		if (_0024YuC())
+		if (_0024AzC())
 		{
 			_1 = 1056;
 			return false;
 		}
-		if (m_owner._0024wyC()._0024ebd())
+		if (m_owner._0024yCd()._0024gFd())
 		{
 			_1 = 1009;
 			return false;
 		}
-		FightCmd fightCmd = FightCmdGenerator._0024jHb(_1, battleTeamBase._0024kHA(), _0024gUC());
-		_0024GvC(fightCmd);
+		FightCmd fightCmd = FightCmdGenerator._0024LHb(_1, battleTeamBase._0024hHA(), _0024izC());
+		_0024IZC(fightCmd);
 		_1 = 0;
 		return true;
 	}
 
-	private bool _0024rQA(FightCmd _1)
+	private bool _0024TQA(FightCmd _1)
 	{
-		DebugUtility._0024Odb("ProcessGmCmd, cmd:{0}, m_fightStep:{1}", _1, m_fightStep);
+		DebugUtility._0024qdb("ProcessGmCmd, cmd:{0}, m_fightStep:{1}", _1, m_fightStep);
 		m_fightCmdQueue.Dequeue();
 		IBattleActorEnv battleActorEnv = m_owner as IBattleActorEnv;
-		if (BattleLogSetting._0024Ceb())
+		if (BattleLogSetting._0024eeb())
 		{
-			battleActorEnv._0024jZC(battleActorEnv._0024NqC()._0024jYA(_1: true));
-			battleActorEnv._0024jZC(battleActorEnv._0024GZC(), _1: true);
-			battleActorEnv._0024jZC(_1._0024lYA());
+			battleActorEnv._0024led(battleActorEnv._0024qUC()._0024kYA(_1: true));
+			battleActorEnv._0024led(battleActorEnv._0024Ied(), _1: true);
+			battleActorEnv._0024led(_1._0024mYA());
 		}
-		_0024RQA(_1.m_strParam);
-		if (BattleLogSetting._0024Ceb())
+		_0024uQA(_1.m_strParam);
+		if (BattleLogSetting._0024eeb())
 		{
-			battleActorEnv._0024jZC(battleActorEnv._0024NqC()._0024jYA(_1: false));
+			battleActorEnv._0024led(battleActorEnv._0024qUC()._0024kYA(_1: false));
 		}
-		_0024jQA(_1);
-		m_owner._0024oyC()._0024AZc();
+		_0024LQA(_1);
+		m_owner._0024qCd()._0024WDC();
 		return true;
 	}
 
-	private void _0024RQA(string _1)
+	private void _0024uQA(string _1)
 	{
-		if (!_0024zQA(_1))
+		if (!_0024BrA(_1))
 		{
-			DebugUtility._0024Pdb("DoProcessGmCmd parse error, cmd:{0}", _1);
+			DebugUtility._0024rdb("DoProcessGmCmd parse error, cmd:{0}", _1);
 			return;
 		}
 		int _2 = 0;
 		switch (m_command)
 		{
 		case "summon":
-			_0024sQA(out _2);
-			break;
-		case "summonfacilitie":
-			_0024SQA(out _2);
-			break;
-		case "summongroundbuf":
-			_0024tQA(out _2);
-			break;
-		case "summongroundbufall":
-			_0024TQA(out _2);
-			break;
-		case "kill":
-			_0024uQA(out _2);
-			break;
-		case "attachbuf":
 			_0024UQA(out _2);
 			break;
-		case "attachbufbycamp":
+		case "summonfacilitie":
 			_0024vQA(out _2);
 			break;
-		case "setactorhp":
+		case "summongroundbuf":
 			_0024VQA(out _2);
 			break;
-		case "setactorhppercent":
+		case "summongroundbufall":
 			_0024wQA(out _2);
 			break;
-		case "setactorshieldhp":
+		case "kill":
 			_0024WQA(out _2);
 			break;
-		case "putcardintohand":
-			_0024CUC(out _2);
+		case "attachbuf":
+			_0024xQA(out _2);
 			break;
-		case "setmaxmana":
-			_0024dUC(out _2);
-			break;
-		case "setcurmana":
-			_0024DUC(out _2);
-			break;
-		case "changemaralepoint":
+		case "attachbufbycamp":
 			_0024XQA(out _2);
 			break;
-		case "ctriditionalstyleselectbuf":
+		case "setactorhp":
 			_0024yQA(out _2);
 			break;
-		case "setextraactiontimesofeachturnforeachactor":
+		case "setactorhppercent":
 			_0024YQA(out _2);
 			break;
+		case "setactorshieldhp":
+			_0024zQA(out _2);
+			break;
+		case "putcardintohand":
+			_0024EzC(out _2);
+			break;
+		case "setmaxmana":
+			_0024fzC(out _2);
+			break;
+		case "setcurmana":
+			_0024FzC(out _2);
+			break;
+		case "changemaralepoint":
+			_0024arA(out _2);
+			break;
+		case "ctriditionalstyleselectbuf":
+			_0024ArA(out _2);
+			break;
+		case "setextraactiontimesofeachturnforeachactor":
+			_0024brA(out _2);
+			break;
 		default:
-			DebugUtility._0024Pdb("DoProcessGmCmd not support cmd error, cmd:{0}", m_command);
+			DebugUtility._0024rdb("DoProcessGmCmd not support cmd error, cmd:{0}", m_command);
 			break;
 		}
 		if (_2 != 0)
 		{
-			DebugUtility._0024Pdb("DoProcessGmCmd exec error, cmd:{0}, errCode={1}", _1, _2);
+			DebugUtility._0024rdb("DoProcessGmCmd exec error, cmd:{0}, errCode={1}", _1, _2);
 		}
 	}
 
-	private void _0024sQA(out int _1)
+	private void _0024UQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		int num3 = _0024ZQA(2);
-		int num4 = _0024ZQA(3, 1);
-		int num5 = _0024ZQA(4, 0);
-		if (_0024avC(num, (num5 > 0) ? num5 : m_compBasicCtx._0024hzc().DefaultNpcLevel, 0, num4, 0, num2, num3, null, out var _2, out _1))
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		int num3 = _0024crA(2);
+		int num4 = _0024crA(3, 1);
+		int num5 = _0024crA(4, 0);
+		if (_0024cZC(num, (num5 > 0) ? num5 : m_compBasicCtx._0024dDC().DefaultNpcLevel, 0, num4, 0, num2, num3, null, out var _2, out _1))
 		{
-			_0024VUC();
-			_0024xUC();
-			m_compProcessQueue._0024Kab(null, _2);
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024AZc();
+			_0024XzC();
+			_0024zzC();
+			m_compProcessQueue._0024mab(null, _2);
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024WDC();
 		}
 	}
 
-	private void _0024SQA(out int _1)
+	private void _0024vQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		int num3 = _0024ZQA(2);
-		int num4 = _0024ZQA(3, 1);
-		int num5 = _0024ZQA(4, 0);
-		if (_0024BvC(num, 0, 10000, 7, num4, num2, num3, num5, out var _2, out _1, null))
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		int num3 = _0024crA(2);
+		int num4 = _0024crA(3, 1);
+		int num5 = _0024crA(4, 0);
+		if (_0024DZC(num, 0, 10000, 7, num4, num2, num3, num5, out var _2, out _1, null))
 		{
-			_0024VUC();
-			_0024xUC();
-			m_compProcessQueue._0024Kab(null, _2);
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024AZc();
+			_0024XzC();
+			_0024zzC();
+			m_compProcessQueue._0024mab(null, _2);
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024WDC();
 		}
 	}
 
-	private void _0024tQA(out int _1)
+	private void _0024VQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		int num3 = _0024ZQA(2);
-		int num4 = _0024ZQA(3, 1);
-		int num5 = _0024ZQA(4, 0);
-		if (_0024cvC(num, 7, num4, num2, num3, num5, out var _2, out _1, null))
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		int num3 = _0024crA(2);
+		int num4 = _0024crA(3, 1);
+		int num5 = _0024crA(4, 0);
+		if (_0024eZC(num, 7, num4, num2, num3, num5, out var _2, out _1, null))
 		{
-			_0024VUC();
-			_0024xUC();
-			m_compProcessQueue._0024Kab(null, _2);
-			m_compProcessQueue._0024bab();
-			m_compProcessQueue._0024AZc();
+			_0024XzC();
+			_0024zzC();
+			m_compProcessQueue._0024mab(null, _2);
+			m_compProcessQueue._0024Cab();
+			m_compProcessQueue._0024WDC();
 		}
 	}
 
-	private void _0024TQA(out int _1)
+	private void _0024wQA(out int _1)
 	{
 		_1 = 4000;
 		m_paramList.RemoveAll(string.IsNullOrWhiteSpace);
@@ -2717,9 +2717,9 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 				return;
 			}
 		}
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1, 1);
-		int num3 = _0024ZQA(2, 0);
+		int num = _0024crA(0);
+		int num2 = _0024crA(1, 1);
+		int num3 = _0024crA(2, 0);
 		ConfigDataGroundBufInfo configDataGroundBufInfo = ConfigDataLoader.Instance.GetConfigDataGroundBufInfo(num);
 		if (configDataGroundBufInfo == null || ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataGroundBufInfo.CharacterID) == null)
 		{
@@ -2727,119 +2727,119 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		}
 		int num4 = 0;
 		int num5 = 0;
-		foreach (BattleGrid item in m_compMap._0024hZc())
+		foreach (BattleGrid item in m_compMap._0024CeC())
 		{
-			Grid2D grid2D = item._0024dH();
-			if (!_0024cvC(num, 7, num2, grid2D.m_x, grid2D.m_y, num3, out var _2, out _1, null))
+			Grid2D grid2D = item._0024DH();
+			if (!_0024eZC(num, 7, num2, grid2D.m_x, grid2D.m_y, num3, out var _2, out _1, null))
 			{
 				num5++;
 				continue;
 			}
-			m_compProcessQueue._0024Kab(null, _2);
-			m_compProcessQueue._0024bab();
+			m_compProcessQueue._0024mab(null, _2);
+			m_compProcessQueue._0024Cab();
 			num4++;
 		}
 		if (num4 > 0)
 		{
-			_0024VUC();
-			_0024xUC();
-			m_compProcessQueue._0024AZc();
+			_0024XzC();
+			_0024zzC();
+			m_compProcessQueue._0024WDC();
 		}
-		DebugUtility._0024Odb("GMSummonGroundBufAll groundBufId:{0}, summoned:{1}, skipped:{2}", num, num4, num5);
+		DebugUtility._0024qdb("GMSummonGroundBufAll groundBufId:{0}, summoned:{1}, skipped:{2}", num, num4, num5);
 		_1 = 0;
 	}
 
-	private void _0024uQA(out int _1)
+	private void _0024WQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		BattleGrid battleGrid = m_compMap._0024EZc(num, num2);
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		BattleGrid battleGrid = m_compMap._0024aeC(num, num2);
 		if (battleGrid == null)
 		{
 			_1 = 1031;
 			return;
 		}
-		BattleActorChar battleActorChar = battleGrid._0024jH();
+		BattleActorChar battleActorChar = battleGrid._0024JH();
 		if (battleActorChar == null)
 		{
 			_1 = 1031;
 			return;
 		}
-		battleActorChar._0024tEC();
-		_0024VUC();
-		_0024xUC();
+		battleActorChar._0024pjC();
+		_0024XzC();
+		_0024zzC();
 		_1 = 0;
 	}
 
-	private void _0024UQA(out int _1)
+	private void _0024xQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		int num3 = _0024ZQA(2);
-		int num4 = _0024ZQA(3, -1);
-		int num5 = _0024ZQA(4, 1);
-		BattleGrid battleGrid = m_compMap._0024EZc(num, num2);
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		int num3 = _0024crA(2);
+		int num4 = _0024crA(3, -1);
+		int num5 = _0024crA(4, 1);
+		BattleGrid battleGrid = m_compMap._0024aeC(num, num2);
 		if (battleGrid == null)
 		{
 			_1 = 1031;
 			return;
 		}
-		BattleActorChar battleActorChar = battleGrid._0024jH();
+		BattleActorChar battleActorChar = battleGrid._0024JH();
 		if (battleActorChar == null)
 		{
-			battleActorChar = battleGrid._0024NH();
+			battleActorChar = battleGrid._0024oH();
 			if (battleActorChar == null)
 			{
 				_1 = 1031;
 				return;
 			}
 		}
-		battleActorChar._0024jcC(num3, num5, num4, BufSrcType.GM, battleActorChar, null, null, null);
+		battleActorChar._0024EGC(num3, num5, num4, BufSrcType.GM, battleActorChar, null, null, null);
 		_1 = 0;
-		m_compProcessQueue._0024bab();
+		m_compProcessQueue._0024Cab();
 	}
 
-	private void _0024vQA(out int _1)
+	private void _0024XQA(out int _1)
 	{
-		BattleCamp battleCamp = (BattleCamp)_0024ZQA(0);
-		int num = _0024ZQA(1);
-		int num2 = _0024ZQA(2, -1);
-		int num3 = _0024ZQA(3, 1);
+		BattleCamp battleCamp = (BattleCamp)_0024crA(0);
+		int num = _0024crA(1);
+		int num2 = _0024crA(2, -1);
+		int num3 = _0024crA(3, 1);
 		if (!Enum.IsDefined(typeof(BattleCamp), battleCamp) || battleCamp == BattleCamp.Invalid)
 		{
 			_1 = 1031;
 			return;
 		}
-		foreach (BattleTeamBase item in m_compActorContainer._0024hqC())
+		foreach (BattleTeamBase item in m_compActorContainer._0024JUC())
 		{
-			if (battleCamp != BattleCamp.All && item._0024QHA() != battleCamp)
+			if (battleCamp != BattleCamp.All && item._0024NHA() != battleCamp)
 			{
 				continue;
 			}
-			foreach (BattleActorBase item2 in new List<BattleActorBase>(item._0024MHA()))
+			foreach (BattleActorBase item2 in new List<BattleActorBase>(item._0024JHA()))
 			{
 				if (item2 is BattleActorChar battleActorChar)
 				{
-					battleActorChar._0024jcC(num, num3, num2, BufSrcType.GM, battleActorChar, null, null, null);
+					battleActorChar._0024EGC(num, num3, num2, BufSrcType.GM, battleActorChar, null, null, null);
 				}
 			}
 		}
 		_1 = 0;
-		m_compProcessQueue._0024bab();
+		m_compProcessQueue._0024Cab();
 	}
 
-	private void _0024VQA(out int _1)
+	private void _0024yQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		int num3 = _0024ZQA(2);
-		BattleGrid battleGrid = m_compMap._0024EZc(num, num2);
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		int num3 = _0024crA(2);
+		BattleGrid battleGrid = m_compMap._0024aeC(num, num2);
 		if (battleGrid == null)
 		{
 			_1 = 1031;
 			return;
 		}
-		BattleActorChar battleActorChar = battleGrid._0024jH();
+		BattleActorChar battleActorChar = battleGrid._0024JH();
 		if (battleActorChar == null)
 		{
 			_1 = 1031;
@@ -2850,26 +2850,26 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		{
 			num3 = 1;
 		}
-		else if (num3 > battleActorChar._0024dBC())
+		else if (num3 > battleActorChar._0024zFC())
 		{
-			num3 = battleActorChar._0024dBC();
+			num3 = battleActorChar._0024zFC();
 		}
-		_0024xQA(num3, currHp, battleActorChar);
+		_0024ZQA(num3, currHp, battleActorChar);
 		_1 = 0;
 	}
 
-	private void _0024wQA(out int _1)
+	private void _0024YQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		int num3 = _0024ZQA(2);
-		BattleGrid battleGrid = m_compMap._0024EZc(num, num2);
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		int num3 = _0024crA(2);
+		BattleGrid battleGrid = m_compMap._0024aeC(num, num2);
 		if (battleGrid == null)
 		{
 			_1 = 1031;
 			return;
 		}
-		BattleActorChar battleActorChar = battleGrid._0024jH();
+		BattleActorChar battleActorChar = battleGrid._0024JH();
 		if (battleActorChar == null)
 		{
 			_1 = 1031;
@@ -2884,38 +2884,38 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		{
 			num3 = 100;
 		}
-		int num4 = (int)(long)Fix64.Floor(new Fix64(battleActorChar._0024dBC()) * new Fix64(num3) / Formula.Fix64_100);
-		_0024xQA(num4, currHp, battleActorChar);
+		int num4 = (int)(long)Fix64.Floor(new Fix64(battleActorChar._0024zFC()) * new Fix64(num3) / Formula.Fix64_100);
+		_0024ZQA(num4, currHp, battleActorChar);
 		_1 = 0;
 	}
 
-	private void _0024WQA(out int _1)
+	private void _0024zQA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		int num2 = _0024ZQA(1);
-		int num3 = _0024ZQA(2);
-		BattleGrid battleGrid = m_compMap._0024EZc(num, num2);
+		int num = _0024crA(0);
+		int num2 = _0024crA(1);
+		int num3 = _0024crA(2);
+		BattleGrid battleGrid = m_compMap._0024aeC(num, num2);
 		if (battleGrid == null)
 		{
 			_1 = 1031;
 			return;
 		}
-		BattleActorChar battleActorChar = battleGrid._0024jH();
+		BattleActorChar battleActorChar = battleGrid._0024JH();
 		if (battleActorChar == null)
 		{
 			_1 = 1031;
 			return;
 		}
-		int num4 = battleActorChar._0024EBC();
+		int num4 = battleActorChar._0024AgC();
 		if (num3 <= 0)
 		{
 			num3 = 1;
 		}
-		else if (num3 > battleActorChar._0024dfC())
+		else if (num3 > battleActorChar._0024zjC())
 		{
-			num3 = battleActorChar._0024dfC();
+			num3 = battleActorChar._0024zjC();
 		}
-		battleActorChar._0024CfC(num3);
+		battleActorChar._0024YjC(num3);
 		if (num3 > num4)
 		{
 			HealInfo healInfo = new HealInfo();
@@ -2924,20 +2924,20 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			healInfo.m_shieldHeal = num3 - num4;
 			healInfo.m_showShieldHeal = num3 - num4;
 			healInfo.m_isHealSelf = true;
-			m_compProcessQueue._0024VZA(battleActorChar, healInfo, 0, 0);
+			m_compProcessQueue._0024xZA(battleActorChar, healInfo, 0, 0);
 		}
 		else
 		{
 			int num5 = num4 - num3;
 			DamageInfo damageInfo = new DamageInfo(null, battleActorChar, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, 0, num5, 0, num5, _1: false, _1: false, _1: false, null, 0, DamageSourceInfo.None);
-			m_compProcessQueue._0024sZA(battleActorChar, damageInfo, 0, 0);
+			m_compProcessQueue._0024TZA(battleActorChar, damageInfo, 0, 0);
 		}
 		_1 = 0;
 	}
 
-	private void _0024xQA(int _1, int _1, BattleActorChar _1)
+	private void _0024ZQA(int _1, int _1, BattleActorChar _1)
 	{
-		((IBattleActorUnsfae)_1)._0024NNC(_1);
+		((IBattleActorUnsfae)_1)._0024KsC(_1);
 		if (_1 > _1)
 		{
 			HealInfo healInfo = new HealInfo();
@@ -2946,56 +2946,56 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 			healInfo.m_heal = _1 - _1;
 			healInfo.m_showHeal = _1 - _1;
 			healInfo.m_isHealSelf = true;
-			m_compProcessQueue._0024VZA(_1, healInfo, 0, 0);
+			m_compProcessQueue._0024xZA(_1, healInfo, 0, 0);
 		}
 		else
 		{
 			int num = _1 - _1;
 			DamageInfo damageInfo = new DamageInfo(null, _1, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, 0, num, num, 0, false, false, false, null, 0, DamageSourceInfo.None, true);
-			m_compProcessQueue._0024sZA(_1, damageInfo, 0, 0);
+			m_compProcessQueue._0024TZA(_1, damageInfo, 0, 0);
 		}
 	}
 
-	protected virtual void _0024CUC(out int _1)
+	protected virtual void _0024EzC(out int _1)
 	{
 		_1 = 1031;
-		DebugUtility._0024Pdb("GMPutCardIntoHand not support, cmd:{0}", m_command);
+		DebugUtility._0024rdb("GMPutCardIntoHand not support, cmd:{0}", m_command);
 	}
 
-	protected virtual void _0024dUC(out int _1)
+	protected virtual void _0024fzC(out int _1)
 	{
 		_1 = 1031;
-		DebugUtility._0024Pdb("GMSetMaxMana not support, cmd:{0}", m_command);
+		DebugUtility._0024rdb("GMSetMaxMana not support, cmd:{0}", m_command);
 	}
 
-	protected virtual void _0024DUC(out int _1)
+	protected virtual void _0024FzC(out int _1)
 	{
 		_1 = 1031;
-		DebugUtility._0024Pdb("GMSetCurMana not support, cmd:{0}", m_command);
+		DebugUtility._0024rdb("GMSetCurMana not support, cmd:{0}", m_command);
 	}
 
-	protected void _0024XQA(out int _1)
+	protected void _0024arA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		m_owner._0024CYC()._0024ZZC(num);
+		int num = _0024crA(0);
+		m_owner._0024Edd()._0024BEd(num);
 		_1 = 0;
 	}
 
-	protected void _0024yQA(out int _1)
+	protected void _0024ArA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		m_owner._0024DYC()?._0024Mcd(num);
+		int num = _0024crA(0);
+		m_owner._0024Fdd()?._0024OGd(num);
 		_1 = 0;
 	}
 
-	protected void _0024YQA(out int _1)
+	protected void _0024brA(out int _1)
 	{
-		int num = _0024ZQA(0);
-		m_owner._0024OyC()._0024sZc(num);
+		int num = _0024crA(0);
+		m_owner._0024QCd()._0024NeC(num);
 		_1 = 0;
 	}
 
-	private bool _0024zQA(string _1)
+	private bool _0024BrA(string _1)
 	{
 		m_paramList.Clear();
 		if (string.IsNullOrEmpty(_1))
@@ -3015,7 +3015,7 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return true;
 	}
 
-	protected int _0024ZQA(int _1, int _1 = int.MinValue)
+	protected int _0024crA(int _1, int _1 = int.MinValue)
 	{
 		if (m_paramList.Count <= _1)
 		{
@@ -3028,7 +3028,7 @@ public abstract class BattleCompFightBase : BattleCompBase, IBattleCompFightBase
 		return _1;
 	}
 
-	protected string _0024arA(int _1)
+	protected string _0024CrA(int _1)
 	{
 		if (m_paramList.Count > _1)
 		{

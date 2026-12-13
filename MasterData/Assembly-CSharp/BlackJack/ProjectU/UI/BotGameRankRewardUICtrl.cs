@@ -42,7 +42,7 @@ public class BotGameRankRewardUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		BotGameGSEntryInfo entryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo entryInfo = GameStaticVar.gamePlayer._0024UkD();
 		if (entryInfo == null)
 		{
 			return;

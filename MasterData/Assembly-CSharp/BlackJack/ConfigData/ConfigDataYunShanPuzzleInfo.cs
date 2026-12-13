@@ -168,7 +168,7 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 		}
 	}
 
-	public string PuzzleWords => ConfigDataUtils._0024kGb(PuzzleWordsStrKey);
+	public string PuzzleWords => ConfigDataUtils._0024MGb(PuzzleWordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataYunShanPuzzleInfo()

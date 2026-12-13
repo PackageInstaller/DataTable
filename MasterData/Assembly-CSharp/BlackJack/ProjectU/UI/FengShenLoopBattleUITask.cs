@@ -209,7 +209,7 @@ public class FengShenLoopBattleUITask(string _1) : UITask(_1)
 		{
 			list.Remove(_1);
 		}
-		if (GameStaticVar.gamePlayer._0024WND(list, out var _2))
+		if (GameStaticVar.gamePlayer._0024MtD(list, out var _2))
 		{
 			FengShenSelectFaBaoNetTask fengShenSelectFaBaoNetTask = new FengShenSelectFaBaoNetTask(list);
 			fengShenSelectFaBaoNetTask.EventOnStop += (Task task) =>

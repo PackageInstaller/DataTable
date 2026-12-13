@@ -12,7 +12,7 @@ public static class ConfigDataSmallExpressionInfoReflection
 
 	static ConfigDataSmallExpressionInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhU21hbGxFeHByZXNzaW9uSW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iPQodQ29uZmlnRGF0YVNtYWxsRXhwcmVzc2lvbklu\n            Zm8SCgoCSUQYAiABKAUSEAoISWNvblBhdGgYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhU21hbGxFeHByZXNzaW9uSW5mby5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iPQodQ29uZmlnRGF0YVNtYWxsRXhwcmVzc2lvbklu\r\n            Zm8SCgoCSUQYAiABKAUSEAoISWNvblBhdGgYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

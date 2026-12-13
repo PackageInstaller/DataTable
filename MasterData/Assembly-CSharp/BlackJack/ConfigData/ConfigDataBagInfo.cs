@@ -95,7 +95,7 @@ public sealed class ConfigDataBagInfo : IMessage<ConfigDataBagInfo>, IMessage, I
 		}
 	}
 
-	public string BagName => ConfigDataUtils._0024kGb(BagNameStrKey);
+	public string BagName => ConfigDataUtils._0024MGb(BagNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBagInfo()

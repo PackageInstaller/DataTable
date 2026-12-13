@@ -6,22 +6,22 @@ public class Parallel : BehaviorNode
 {
 	private class ParallelTask : CompositeTask
 	{
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
 			return true;
 		}
 
-		protected override void _0024dUc(Agent _1, EBTStatus _1)
+		protected override void _0024zYc(Agent _1, EBTStatus _1)
 		{
-			base._0024dUc(_1, _1);
+			base._0024zYc(_1, _1);
 		}
 
-		protected override EBTStatus _0024BUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024XYc(Agent _1, EBTStatus _1)
 		{
-			return _0024cUc(_1, _1);
+			return _0024yYc(_1, _1);
 		}
 
-		protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 		{
 			return ((Parallel)_0024rD())._0024le(_1, m_children);
 		}
@@ -43,9 +43,9 @@ public class Parallel : BehaviorNode
 		m_childFinishPolicy = CHILDFINISH_POLICY.CHILDFINISH_LOOP;
 	}
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -96,16 +96,16 @@ public class Parallel : BehaviorNode
 		}
 	}
 
-	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public override bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		if (!(_1._0024rD() is Parallel))
 		{
 			return false;
 		}
-		return base._0024Ruc(_1, _1);
+		return base._0024NYc(_1, _1);
 	}
 
-	public override bool _0024suc()
+	public override bool _0024oYc()
 	{
 		return true;
 	}
@@ -117,7 +117,7 @@ public class Parallel : BehaviorNode
 		m_exitPolicy = _1;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new ParallelTask();
 	}

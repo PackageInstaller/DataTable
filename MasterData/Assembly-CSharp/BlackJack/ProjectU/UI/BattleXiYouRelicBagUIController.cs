@@ -88,7 +88,7 @@ public class BattleXiYouRelicBagUIController : UIControllerBase
 		m_dummyPool.Deactive();
 		foreach (KeyValuePair<int, List<XiyouRelicInfo>> item in m_relicDic)
 		{
-			if (item.Value.Count == 0 || item.Value.get_Item(0)._0024onb().RelicsType != XiyouRelicsType.XiyouRelicsType_Normal)
+			if (item.Value.Count == 0 || item.Value.get_Item(0)._0024Rnb().RelicsType != XiyouRelicsType.XiyouRelicsType_Normal)
 			{
 				continue;
 			}
@@ -129,7 +129,7 @@ public class BattleXiYouRelicBagUIController : UIControllerBase
 	private void RefreshRelicData()
 	{
 		m_relicDic.Clear();
-		foreach (XiyouRelicInfo item in BattleStaticVar.mainBattle._0024HrC())
+		foreach (XiyouRelicInfo item in BattleStaticVar.mainBattle._0024kVC())
 		{
 			if (m_relicDic.ContainsKey(item.m_id))
 			{

@@ -73,7 +73,7 @@ public class SBSectMountainMapUIController : UIControllerBase
 		{
 			UnityEngine.Object.Destroy(m_sectGateDummy.transform.GetChild(0).gameObject);
 		}
-		int num = _1?.DefencePlayerInfo.HomeStyleId ?? GameStaticVar.gamePlayer._0024jyD();
+		int num = _1?.DefencePlayerInfo.HomeStyleId ?? GameStaticVar.gamePlayer._0024hDe();
 		ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(num);
 		if (configDataSelfBuildSectHomeStyleInfo != null)
 		{
@@ -87,7 +87,7 @@ public class SBSectMountainMapUIController : UIControllerBase
 		{
 			UnityEngine.Object.Destroy(m_sectPlaqueDummy.transform.GetChild(0).gameObject);
 		}
-		int num2 = _1?.DefencePlayerInfo.PlaqueStyleId ?? GameStaticVar.gamePlayer._0024kyD();
+		int num2 = _1?.DefencePlayerInfo.PlaqueStyleId ?? GameStaticVar.gamePlayer._0024iDe();
 		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(num2);
 		if (configDataSelfBuildSectPlaqueStyleInfo != null)
 		{

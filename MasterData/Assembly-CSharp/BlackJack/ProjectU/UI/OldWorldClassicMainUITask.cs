@@ -132,14 +132,14 @@ public class OldWorldClassicMainUITask : UITask
 	private void OnRewardClick(UIControllerBase _1)
 	{
 		IGamePlayer gamePlayer = m_playerContext.GamePlayer;
-		gamePlayer._0024mxD(out var _, out var _3, out var _);
-		int num = gamePlayer._0024aDD();
+		gamePlayer._0024kCe(out var _, out var _3, out var _);
+		int num = gamePlayer._0024YiD();
 		int _5;
 		if (_3 > num)
 		{
 			BuyEnergyUITask.StartUITask(_3 - num);
 		}
-		else if (gamePlayer._0024nxD(out _5))
+		else if (gamePlayer._0024lCe(out _5))
 		{
 			new OldWorldClassicWeeklyCurrencyGetNetTask().Send(GetWeeklyCurrencyEnd);
 		}

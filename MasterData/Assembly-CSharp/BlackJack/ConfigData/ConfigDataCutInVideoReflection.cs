@@ -12,7 +12,7 @@ public static class ConfigDataCutInVideoReflection
 
 	static ConfigDataCutInVideoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChpDb25maWdEYXRhQ3V0SW5WaWRlby5wcm90bxIUQmxhY2tKYWNrLkNvbmZp\n            Z0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZpbmUu\n            cHJvdG8iWwoUQ29uZmlnRGF0YUN1dEluVmlkZW8SCgoCSUQYAiABKAUSEgoK\n            VmlkZW9BZnRlchgDIAEoCRISCgpBdWRpb0FmdGVyGAQgASgJEg8KB1ByZXZp\n            ZXcYBSABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChpDb25maWdEYXRhQ3V0SW5WaWRlby5wcm90bxIUQmxhY2tKYWNrLkNvbmZp\r\n            Z0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRhdGFEZWZpbmUu\r\n            cHJvdG8iWwoUQ29uZmlnRGF0YUN1dEluVmlkZW8SCgoCSUQYAiABKAUSEgoK\r\n            VmlkZW9BZnRlchgDIAEoCRISCgpBdWRpb0FmdGVyGAQgASgJEg8KB1ByZXZp\r\n            ZXcYBSABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

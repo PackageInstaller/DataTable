@@ -12,7 +12,7 @@ public static class ConfigDataXiyouWayPointTypeInfoReflection
 
 	static ConfigDataXiyouWayPointTypeInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiVDb25maWdEYXRhWGl5b3VXYXlQb2ludFR5cGVJbmZvLnByb3RvEhRCbGFj\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\n            RGF0YURlZmluZS5wcm90byJjCh9Db25maWdEYXRhWGl5b3VXYXlQb2ludFR5\n            cGVJbmZvEgoKAklEGAIgASgFEgwKBEljb24YAyABKAkSEgoKTmFtZVN0cktl\n            eRgEIAEoCRISCgpEZXNjU3RyS2V5GAUgASgJYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiVDb25maWdEYXRhWGl5b3VXYXlQb2ludFR5cGVJbmZvLnByb3RvEhRCbGFj\r\n            a0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3Vi\r\n            RGF0YURlZmluZS5wcm90byJjCh9Db25maWdEYXRhWGl5b3VXYXlQb2ludFR5\r\n            cGVJbmZvEgoKAklEGAIgASgFEgwKBEljb24YAyABKAkSEgoKTmFtZVN0cktl\r\n            eRgEIAEoCRISCgpEZXNjU3RyS2V5GAUgASgJYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -43,33 +43,33 @@ public class HuanShouPropItemUIController : UIControllerBase
 		int num = 0;
 		if (m_propId == PropertiesId.PropertiesId_HpMax_F)
 		{
-			text = ((int)(long)m_info._0024Ige()).ToString();
-			num = (int)(long)(m_info._0024jge() - m_info._0024Ige());
+			text = ((int)(long)m_info._0024Ume()).ToString();
+			num = (int)(long)(m_info._0024vme() - m_info._0024Ume());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_Attack_F)
 		{
-			text = ((int)(long)m_info._0024Jge()).ToString();
-			num = (int)(long)(m_info._0024kge() - m_info._0024Jge());
+			text = ((int)(long)m_info._0024Vme()).ToString();
+			num = (int)(long)(m_info._0024wme() - m_info._0024Vme());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_PhysicDefend_F)
 		{
-			text = ((int)(long)m_info._0024Kge()).ToString();
-			num = (int)(long)(m_info._0024lge() - m_info._0024Kge());
+			text = ((int)(long)m_info._0024Wme()).ToString();
+			num = (int)(long)(m_info._0024xme() - m_info._0024Wme());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_Spirit_F)
 		{
-			text = ((int)(long)m_info._0024Lge()).ToString();
-			num = (int)(long)(m_info._0024mge() - m_info._0024Lge());
+			text = ((int)(long)m_info._0024Xme()).ToString();
+			num = (int)(long)(m_info._0024yme() - m_info._0024Xme());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_MagicDefend_F)
 		{
-			text = ((int)(long)m_info._0024Mge()).ToString();
-			num = (int)(long)(m_info._0024nge() - m_info._0024Mge());
+			text = ((int)(long)m_info._0024Yme()).ToString();
+			num = (int)(long)(m_info._0024zme() - m_info._0024Yme());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_CriticalRate_F)
 		{
-			int num2 = Mathf.RoundToInt((float)m_info._0024Nge() / 10f);
-			int num3 = Mathf.RoundToInt((float)(m_info._0024oge() - m_info._0024Nge()) / 10f);
+			int num2 = Mathf.RoundToInt((float)m_info._0024Zme() / 10f);
+			int num3 = Mathf.RoundToInt((float)(m_info._0024aMe() - m_info._0024Zme()) / 10f);
 			text = $"{num2}";
 			num = num3;
 		}

@@ -162,7 +162,7 @@ public class TravelMissionUIController : UIControllerBase
 		else
 		{
 			m_timeTip.SetActiveSafely(_1: false);
-			m_remainTime.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityEnded));
+			m_remainTime.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
 		}
 	}
 
@@ -182,7 +182,7 @@ public class TravelMissionUIController : UIControllerBase
 		{
 			travelMissionItemUIController.PlayGetEffect(m_activeGroup, _1);
 		}
-		StartCoroutine(PlayProgressGrowEffect((_1 < 0) ? m_curActiveNum : _1, (_1 < 0) ? GameStaticVar.gamePlayer._0024XWd() : _1));
+		StartCoroutine(PlayProgressGrowEffect((_1 < 0) ? m_curActiveNum : _1, (_1 < 0) ? GameStaticVar.gamePlayer._0024HBD() : _1));
 	}
 
 	private IEnumerator PlayProgressGrowEffect(int _1, int _1)

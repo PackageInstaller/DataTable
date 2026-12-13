@@ -61,7 +61,7 @@ public class RelicBattleSeasonsController : UIControllerBase
 		bool flag = true;
 		int curEntryId = RelicBattleMainUtil.GetCurEntryId();
 		bool _2;
-		foreach (RelicBattleEntryInfo item in GameStaticVar.gamePlayer._0024UUd())
+		foreach (RelicBattleEntryInfo item in GameStaticVar.gamePlayer._0024EZd())
 		{
 			if (item.Id == curEntryId)
 			{

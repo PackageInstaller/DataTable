@@ -9,7 +9,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGamePlayerCompCelebrityStoryBase, IGamePlayerComp, IGamePlayerCelebrityStoryBase
 {
-	private ICelebrityStoryDataContainerBase _0024HGb;
+	private ICelebrityStoryDataContainerBase _0024hIb;
 
 	protected IGamePlayerCompOperationalActivityBase m_compOperationalActivityBase;
 
@@ -35,32 +35,32 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		{
 			return false;
 		}
-		_0024HGb = _0024kPB()._0024Pmd();
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
+		_0024hIb = _0024fQB()._0024SQd();
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
 		return true;
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024JGD(int _1, List<int> _1, Dictionary<int, int> _1, out int _1)
+	public bool _0024iLD(int _1, List<int> _1, Dictionary<int, int> _1, out int _1)
 	{
 		_1 = 0;
-		if (_1 != _0024fnB())
+		if (_1 != _0024eoB())
 		{
 			_1 = 15551;
 			return false;
@@ -107,8 +107,8 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 			_1 = -33;
 			return false;
 		}
-		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024HGb._0024soe(_1);
-		if (celebrityStoryEntryInfo != null && !celebrityStoryEntryInfo._0024dFb())
+		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024hIb._0024mUe(_1);
+		if (celebrityStoryEntryInfo != null && !celebrityStoryEntryInfo._0024EFb())
 		{
 			_1 = 15552;
 			return false;
@@ -118,7 +118,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 			_1 = 15553;
 			return false;
 		}
-		List<ConfigDataCelebrifyStoryOriginInfo> list2 = _0024lGD(_1);
+		List<ConfigDataCelebrifyStoryOriginInfo> list2 = _0024JLD(_1);
 		HashSet<int> hashSet2 = new HashSet<int>();
 		foreach (int oid in _1)
 		{
@@ -151,7 +151,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 			}
 			num += value;
 		}
-		if (num != configDataCelebrifyStoryEntryInfo.InitOrginPoints + _0024LGD(_1))
+		if (num != configDataCelebrifyStoryEntryInfo.InitOrginPoints + _0024kLD(_1))
 		{
 			_1 = -33;
 			return false;
@@ -159,7 +159,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		return true;
 	}
 
-	protected void _0024AnB(int _1, List<int> _1, Dictionary<int, int> _1, ref CelebrityStoryEventInfo _1, bool _1)
+	protected void _0024ZNB(int _1, List<int> _1, Dictionary<int, int> _1, ref CelebrityStoryEventInfo _1, bool _1)
 	{
 		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1);
 		if (configDataCelebrifyStoryEntryInfo == null)
@@ -174,16 +174,16 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 			_2.OriginProps.set_Item(item.Key, item.Value);
 			_2.CelebrityProps.set_Item(item.Key, item.Value);
 		}
-		int value = _2._0024FFb(configDataCelebrifyStoryEntryInfo.DefaultSouMin, random);
+		int value = _2._0024hFb(configDataCelebrifyStoryEntryInfo.DefaultSouMin, random);
 		_2.OriginProps.set_Item(6, value);
 		_2.CelebrityProps.set_Item(6, value);
 		_2.CurAge = -1;
 		_2.BackgroupPic = configDataCelebrifyStoryEntryInfo.BackGroupPicId;
 		int _3 = 0;
-		_2.SpineId = _0024bnB(_1, _2.SpineGroupId, 0, random, out _3);
+		_2.SpineId = _0024aoB(_1, _2.SpineGroupId, 0, random, out _3);
 		_2.SpineGroupId = _3;
-		_0024HGb._0024Toe(_1, _2);
-		CelebrityStoryEventInfo celebrityStoryEventInfo = _0024BnB(_1, random);
+		_0024hIb._0024NUe(_1, _2);
+		CelebrityStoryEventInfo celebrityStoryEventInfo = _0024AoB(_1, random);
 		if (_1 && celebrityStoryEventInfo != null)
 		{
 			_1.EventId = celebrityStoryEventInfo.EventId;
@@ -195,10 +195,10 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 				}
 			}
 		}
-		_0024CnB(_1, ref _2, ref _1, random, _1: true);
+		_0024BoB(_1, ref _2, ref _1, random, _1: true);
 	}
 
-	private int _0024bnB(int _1, int _1, int _1, Random _1, out int _1)
+	private int _0024aoB(int _1, int _1, int _1, Random _1, out int _1)
 	{
 		_1 = _1;
 		List<ConfigDataCelebrifyStorySpineGroupInfo> allByGroup = ConfigDataCelebrifyStorySpineGroupInfo.GetAllByGroup(ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1).SpineGroupId, _1);
@@ -218,10 +218,10 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		return 0;
 	}
 
-	protected CelebrityStoryEventInfo _0024BnB(int _1, Random _1)
+	protected CelebrityStoryEventInfo _0024AoB(int _1, Random _1)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024HGb._0024toe(_1);
-		CelebrityStoryEventInfo celebrityStoryEventInfo = celebrityStoryGameInfo._0024hFb();
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024hIb._0024nUe(_1);
+		CelebrityStoryEventInfo celebrityStoryEventInfo = celebrityStoryGameInfo._0024IFb();
 		if (celebrityStoryEventInfo != null && celebrityStoryEventInfo.EndAge > celebrityStoryEventInfo.RealEndAge)
 		{
 			for (int i = celebrityStoryGameInfo.CurAge + 1; i <= celebrityStoryEventInfo.EndAge; i++)
@@ -233,7 +233,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 					ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(value);
 					if (configDataCelebrifyStoryEventInfo != null)
 					{
-						return _0024cnB(configDataCelebrifyStoryEventInfo, i);
+						return _0024boB(configDataCelebrifyStoryEventInfo, i);
 					}
 				}
 			}
@@ -247,7 +247,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 			ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo2 = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(value2);
 			if (configDataCelebrifyStoryEventInfo2 != null)
 			{
-				return _0024cnB(configDataCelebrifyStoryEventInfo2, num);
+				return _0024boB(configDataCelebrifyStoryEventInfo2, num);
 			}
 		}
 		List<ConfigDataCelebrifyStoryEventInfo> list = new List<ConfigDataCelebrifyStoryEventInfo>();
@@ -262,7 +262,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 					break;
 				}
 			}
-			if (flag && _0024DnB(_1, celebrityStoryGameInfo, item.PreConditionIds) && (!item.TriggeOnce || !celebrityStoryGameInfo._0024GFb(item.ID)))
+			if (flag && _0024CoB(_1, celebrityStoryGameInfo, item.PreConditionIds) && (!item.TriggeOnce || !celebrityStoryGameInfo._0024iFb(item.ID)))
 			{
 				list.Add(item);
 			}
@@ -274,7 +274,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (ConfigDataCelebrifyStoryEventInfo item2 in list)
 		{
-			int num2 = item2.EventRateBase + celebrityStoryGameInfo._0024HFb(item2.ID, item2.RateGroupIds);
+			int num2 = item2.EventRateBase + celebrityStoryGameInfo._0024jFb(item2.ID, item2.RateGroupIds);
 			if (num2 < 0)
 			{
 				num2 = 0;
@@ -287,10 +287,10 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		{
 			return null;
 		}
-		return _0024cnB(configDataCelebrifyStoryEventInfo3, num);
+		return _0024boB(configDataCelebrifyStoryEventInfo3, num);
 	}
 
-	private CelebrityStoryEventInfo _0024cnB(ConfigDataCelebrifyStoryEventInfo _1, int _1)
+	private CelebrityStoryEventInfo _0024boB(ConfigDataCelebrifyStoryEventInfo _1, int _1)
 	{
 		CelebrityStoryEventInfo celebrityStoryEventInfo = new CelebrityStoryEventInfo
 		{
@@ -307,16 +307,16 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		return celebrityStoryEventInfo;
 	}
 
-	protected void _0024CnB(int _1, ref CelebrityStoryGameInfo _1, ref CelebrityStoryEventInfo _1, Random _1, bool _1 = false)
+	protected void _0024BoB(int _1, ref CelebrityStoryGameInfo _1, ref CelebrityStoryEventInfo _1, Random _1, bool _1 = false)
 	{
 		List<int> list = new List<int>(_1.DoneEffectIds);
 		_1.DoneEffectIds.Clear();
-		_0024HGb._0024yoe(_1, _1.StartAge);
+		_0024hIb._0024sUe(_1, _1.StartAge);
 		List<ConfigDataCelebrifyStoryEffectInfo> list2 = new List<ConfigDataCelebrifyStoryEffectInfo>();
 		foreach (int item in list)
 		{
 			ConfigDataCelebrifyStoryEffectInfo configDataCelebrifyStoryEffectInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEffectInfo(item);
-			if (configDataCelebrifyStoryEffectInfo != null && _0024DnB(_1, _1, configDataCelebrifyStoryEffectInfo.Conditons))
+			if (configDataCelebrifyStoryEffectInfo != null && _0024CoB(_1, _1, configDataCelebrifyStoryEffectInfo.Conditons))
 			{
 				list2.Add(configDataCelebrifyStoryEffectInfo);
 			}
@@ -338,10 +338,10 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 					num += item2.Rate;
 					foreach (CSEffectExtRateInfo item3 in item2.ExtRateInfo)
 					{
-						if (_0024DnB(_1, _1, new List<int> { item3.CondID }))
+						if (_0024CoB(_1, _1, new List<int> { item3.CondID }))
 						{
 							num += item3.P1;
-							num += _1._0024EFb(item3.Prop) * item3.P2;
+							num += _1._0024gFb(item3.Prop) * item3.P2;
 						}
 					}
 					if (num < 0)
@@ -364,7 +364,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		}
 		foreach (ConfigDataCelebrifyStoryEffectInfo item4 in list3)
 		{
-			_0024dnB(_1, ref _1, item4, _1);
+			_0024coB(_1, ref _1, item4, _1);
 			_1.DoneEffectIds.Add(item4.ID);
 		}
 		if (_1.EndAge > _1.StartAge)
@@ -380,18 +380,18 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 				}
 			}
 			curAge = ((num2 <= 0) ? _1.EndAge : (num2 - 1));
-			int num4 = _1._0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
+			int num4 = _1._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
 			if (curAge > num4)
 			{
 				curAge = num4;
 			}
 			_1.RealEndAge = curAge;
-			_0024HGb._0024yoe(_1, curAge);
+			_0024hIb._0024sUe(_1, curAge);
 		}
-		_0024HGb._0024uoe(_1, _1);
+		_0024hIb._0024oUe(_1, _1);
 	}
 
-	private void _0024dnB(int _1, ref CelebrityStoryGameInfo _1, ConfigDataCelebrifyStoryEffectInfo _1, Random _1)
+	private void _0024coB(int _1, ref CelebrityStoryGameInfo _1, ConfigDataCelebrifyStoryEffectInfo _1, Random _1)
 	{
 		if (_1 == null || _1 == null)
 		{
@@ -401,46 +401,46 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		{
 			if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_OriginPropModify)
 			{
-				_0024HGb._0024Uoe(_1, (CelebrifyStoryOriginPropType)effectInfo.P1, effectInfo.P2);
+				_0024hIb._0024OUe(_1, (CelebrifyStoryOriginPropType)effectInfo.P1, effectInfo.P2);
 			}
 			else if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_OriginPropRandom)
 			{
 				int num = _1.Next(effectInfo.P2, effectInfo.P3);
-				_0024HGb._0024Uoe(_1, (CelebrifyStoryOriginPropType)effectInfo.P1, num);
+				_0024hIb._0024OUe(_1, (CelebrifyStoryOriginPropType)effectInfo.P1, num);
 			}
 			else if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_EventGroupRateModify)
 			{
-				_0024HGb._0024voe(_1, effectInfo.P1, effectInfo.P2);
+				_0024hIb._0024pUe(_1, effectInfo.P1, effectInfo.P2);
 			}
 			else if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_EventRateModify)
 			{
-				_0024HGb._0024Voe(_1, effectInfo.P1, effectInfo.P2);
+				_0024hIb._0024PUe(_1, effectInfo.P1, effectInfo.P2);
 			}
 			else if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_EventForceTrigge)
 			{
-				_0024HGb._0024woe(_1, effectInfo.P2, effectInfo.P1);
+				_0024hIb._0024qUe(_1, effectInfo.P2, effectInfo.P1);
 			}
 			else if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_SetBackgroupPic)
 			{
-				_0024HGb._0024Woe(_1, effectInfo.P1);
+				_0024hIb._0024QUe(_1, effectInfo.P1);
 			}
 			else if (effectInfo.Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_DiredAfterYear)
 			{
-				int num2 = _1._0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
+				int num2 = _1._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
 				int num3 = -1 * (num2 - (_1.CurAge + effectInfo.P1));
-				_0024HGb._0024Uoe(_1, CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin, num3);
+				_0024hIb._0024OUe(_1, CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin, num3);
 			}
 		}
-		_0024HGb._0024Xoe(_1, _1.TriggeEnd);
+		_0024hIb._0024RUe(_1, _1.TriggeEnd);
 	}
 
-	protected bool _0024DnB(int _1, CelebrityStoryGameInfo _1, List<int> _1)
+	protected bool _0024CoB(int _1, CelebrityStoryGameInfo _1, List<int> _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024HGb._0024soe(_1);
+		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024hIb._0024mUe(_1);
 		if (celebrityStoryEntryInfo == null)
 		{
 			return false;
@@ -463,7 +463,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 				foreach (CSPropCondInfo propCond in configDataCelebrifyStoryConditionInfo.PropConds)
 				{
 					bool value = true;
-					int num = _1._0024EFb(propCond.Prop);
+					int num = _1._0024gFb(propCond.Prop);
 					if (propCond.MinVal > 0 && num < propCond.MinVal)
 					{
 						value = false;
@@ -511,7 +511,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 				Dictionary<int, bool> dictionary4 = new Dictionary<int, bool>();
 				foreach (CSEventCondInfo eventCond in configDataCelebrifyStoryConditionInfo.EventConds)
 				{
-					bool flag2 = _1._0024GFb(eventCond.EventId);
+					bool flag2 = _1._0024iFb(eventCond.EventId);
 					if (eventCond.IsOr)
 					{
 						dictionary3.set_Item(eventCond.EventId, eventCond.IsTrigged == flag2);
@@ -572,15 +572,15 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		return true;
 	}
 
-	public bool _0024kGD(int _1, out int _1)
+	public bool _0024ILD(int _1, out int _1)
 	{
 		_1 = 0;
-		if (_1 != _0024fnB())
+		if (_1 != _0024eoB())
 		{
 			_1 = 15551;
 			return false;
 		}
-		if (_0024HGb._0024toe(_1).IsGameOver)
+		if (_0024hIb._0024nUe(_1).IsGameOver)
 		{
 			_1 = 15555;
 			return false;
@@ -588,49 +588,49 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		return true;
 	}
 
-	protected void _0024enB(int _1, ref CelebrityStoryEventInfo _1)
+	protected void _0024doB(int _1, ref CelebrityStoryEventInfo _1)
 	{
-		CelebrityStoryGameInfo _2 = _0024HGb._0024toe(_1);
+		CelebrityStoryGameInfo _2 = _0024hIb._0024nUe(_1);
 		if (_2 != null && !_2.IsGameOver)
 		{
 			Random random = null;
 			if (_1 == null)
 			{
-				random = new Random(_2._0024hFb().RandomSeed);
+				random = new Random(_2._0024IFb().RandomSeed);
 				int num = _2.CurAge + 1;
-				_0024HGb._0024yoe(_1, num);
+				_0024hIb._0024sUe(_1, num);
 			}
 			else
 			{
 				random = new Random(_1.RandomSeed);
-				_0024CnB(_1, ref _2, ref _1, random);
+				_0024BoB(_1, ref _2, ref _1, random);
 			}
 			int _3 = 0;
-			int num2 = _0024bnB(_1, _2.SpineGroupId, _2.CurAge, random, out _3);
+			int num2 = _0024aoB(_1, _2.SpineGroupId, _2.CurAge, random, out _3);
 			if (num2 > 0)
 			{
-				_0024HGb._0024xoe(_1, _3, num2);
+				_0024hIb._0024rUe(_1, _3, num2);
 			}
-			int num3 = _2._0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
+			int num3 = _2._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
 			if (_2.CurAge >= num3)
 			{
-				_0024EnB(_1);
+				_0024DoB(_1);
 			}
 		}
 	}
 
-	protected void _0024EnB(int _1)
+	protected void _0024DoB(int _1)
 	{
-		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024HGb._0024toe(_1);
+		CelebrityStoryGameInfo celebrityStoryGameInfo = _0024hIb._0024nUe(_1);
 		if (celebrityStoryGameInfo == null)
 		{
 			return;
 		}
 		foreach (ConfigDataCelebrifyStoryOriginInfo item in ConfigDataCelebrifyStoryOriginInfo.GetAllByGroup(ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1).OriginGroupId))
 		{
-			if (item.UnlockConditions.Count != 0 && !_0024HGb._0024Zoe(_1, item.ID) && _0024DnB(_1, celebrityStoryGameInfo, item.UnlockConditions))
+			if (item.UnlockConditions.Count != 0 && !_0024hIb._0024TUe(_1, item.ID) && _0024CoB(_1, celebrityStoryGameInfo, item.UnlockConditions))
 			{
-				_0024HGb._0024aOe(_1, item.ID);
+				_0024hIb._0024uUe(_1, item.ID);
 			}
 		}
 		if (celebrityStoryGameInfo.LastEndId > 0)
@@ -638,7 +638,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 			ConfigDataCelebrifyStoryEndInfo configDataCelebrifyStoryEndInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEndInfo(celebrityStoryGameInfo.LastEndId);
 			if (configDataCelebrifyStoryEndInfo != null && configDataCelebrifyStoryEndInfo.PicId > 0)
 			{
-				_0024HGb._0024Woe(_1, configDataCelebrifyStoryEndInfo.PicId);
+				_0024hIb._0024QUe(_1, configDataCelebrifyStoryEndInfo.PicId);
 			}
 		}
 		List<CelebrifyStoryOriginPropType> list = new List<CelebrifyStoryOriginPropType>
@@ -652,27 +652,27 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		Dictionary<CelebrifyStoryOriginPropType, int> dictionary = new Dictionary<CelebrifyStoryOriginPropType, int>();
 		foreach (CelebrifyStoryOriginPropType item2 in list)
 		{
-			int num = celebrityStoryGameInfo._0024EFb(item2);
-			if (_0024HGb._0024Yoe(_1, item2, num))
+			int num = celebrityStoryGameInfo._0024gFb(item2);
+			if (_0024hIb._0024SUe(_1, item2, num))
 			{
 				dictionary.set_Item(item2, num);
 			}
 		}
-		_0024HGb._0024zoe(_1);
+		_0024hIb._0024tUe(_1);
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.CelebrityGameFinish, 1);
-		objectGameEvent._0024ZGb(0, _0024HGb._0024soe(_1));
-		m_compEventPipeBase._0024AnD(objectGameEvent);
+		objectGameEvent._0024chb(0, _0024hIb._0024mUe(_1));
+		m_compEventPipeBase._0024QsD(objectGameEvent);
 		if (dictionary.Count > 0)
 		{
-			_0024KGD(_1, dictionary);
+			_0024jLD(_1, dictionary);
 		}
 	}
 
-	protected virtual void _0024KGD(int _1, Dictionary<CelebrifyStoryOriginPropType, int> _1)
+	protected virtual void _0024jLD(int _1, Dictionary<CelebrifyStoryOriginPropType, int> _1)
 	{
 	}
 
-	public List<ConfigDataCelebrifyStoryOriginInfo> _0024lGD(int _1)
+	public List<ConfigDataCelebrifyStoryOriginInfo> _0024JLD(int _1)
 	{
 		List<ConfigDataCelebrifyStoryOriginInfo> list = new List<ConfigDataCelebrifyStoryOriginInfo>();
 		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1);
@@ -687,7 +687,7 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 				list.Add(item);
 			}
 		}
-		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024HGb._0024soe(_1);
+		CelebrityStoryEntryInfo celebrityStoryEntryInfo = _0024hIb._0024mUe(_1);
 		if (celebrityStoryEntryInfo != null)
 		{
 			foreach (int unlockOriginId in celebrityStoryEntryInfo.UnlockOriginIds)
@@ -703,48 +703,48 @@ public abstract class GamePlayerCompCelebrityStoryBase : GamePlayerCompBase, IGa
 		return list;
 	}
 
-	public int _0024LGD(int _1)
+	public int _0024kLD(int _1)
 	{
 		int num = 0;
-		foreach (ConfigDataCelebrifyStoryOriginInfo item in _0024lGD(_1))
+		foreach (ConfigDataCelebrifyStoryOriginInfo item in _0024JLD(_1))
 		{
 			num += item.OrginPoints;
 		}
 		return num;
 	}
 
-	protected int _0024fnB()
+	protected int _0024eoB()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024CTD(OperationalActivityType.OperationalActivityType_CelebrityStory, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024uYD(OperationalActivityType.OperationalActivityType_CelebrityStory, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
 		if (iLBOperationalActivityBase == null)
 		{
 			return 0;
 		}
-		if (iLBOperationalActivityBase._0024ECe().OperationalActivityParms.Count == 0)
+		if (iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Count == 0)
 		{
 			return 0;
 		}
-		return iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		return iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P1;
 	}
 
-	public int _0024mGD()
+	public int _0024KLD()
 	{
-		return _0024fnB();
+		return _0024eoB();
 	}
 
-	public CelebrityStoryEntryInfo _0024MGD()
+	public CelebrityStoryEntryInfo _0024lLD()
 	{
-		int num = _0024fnB();
-		return _0024HGb._0024soe(num);
+		int num = _0024eoB();
+		return _0024hIb._0024mUe(num);
 	}
 
-	public void _0024nGD(int _1, int _1, int _1)
+	public void _0024LLD(int _1, int _1, int _1)
 	{
-		_0024HGb._0024woe(_1, _1, _1);
+		_0024hIb._0024qUe(_1, _1, _1);
 	}
 
-	public void _0024NGD(int _1)
+	public void _0024mLD(int _1)
 	{
-		_0024HGb._0024Soe(_1);
+		_0024hIb._0024MUe(_1);
 	}
 }

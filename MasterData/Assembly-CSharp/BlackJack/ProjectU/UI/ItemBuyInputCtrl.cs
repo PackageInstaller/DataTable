@@ -157,8 +157,8 @@ public class ItemBuyInputCtrl : UIControllerBase
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = m_curItemDt._0024LHb(mInputCount, projectUPlayerContext.GetCurrServerTime());
-		m_buyState.ShowBuyPrice(m_curItemDt._0024KHb(), num);
+		int num = m_curItemDt._0024oHb(mInputCount, projectUPlayerContext.GetCurrServerTime());
+		m_buyState.ShowBuyPrice(m_curItemDt._0024nHb(), num);
 		UpdateNextPrice(m_curItemDt);
 	}
 
@@ -169,26 +169,26 @@ public class ItemBuyInputCtrl : UIControllerBase
 			return 0;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = m_curItemDt._0024sHb();
-		int val = ((m_curItemDt._0024RHb() > 0) ? (m_curItemDt._0024RHb() - m_curItemDt._0024rHb()) : int.MaxValue);
-		int num2 = m_curItemDt._0024LHb(1, projectUPlayerContext.GetCurrServerTime());
+		int num = m_curItemDt._0024UHb();
+		int val = ((m_curItemDt._0024uHb() > 0) ? (m_curItemDt._0024uHb() - m_curItemDt._0024THb()) : int.MaxValue);
+		int num2 = m_curItemDt._0024oHb(1, projectUPlayerContext.GetCurrServerTime());
 		if (num2 > 0)
 		{
-			num = (int)Math.Min(projectUPlayerContext.GamePlayer._0024BeD(m_curItemDt._0024KHb()) / num2, num);
+			num = (int)Math.Min(projectUPlayerContext.GamePlayer._0024ajD(m_curItemDt._0024nHb()) / num2, num);
 		}
 		return Math.Min(val, Math.Max(1, Math.Min(num, _1)));
 	}
 
 	private void UpdateNextPrice(FixedStoreItem _1)
 	{
-		if (_1 != null && m_remindGroup != null && _1._0024mHb())
+		if (_1 != null && m_remindGroup != null && _1._0024OHb())
 		{
-			int num = _1._0024RHb();
-			if (num <= 0 || num - _1._0024rHb() > 1)
+			int num = _1._0024uHb();
+			if (num <= 0 || num - _1._0024THb() > 1)
 			{
 				m_remindGroup.SetActiveSafely(_1: true);
-				m_nextPrice.SetTextSafely(_1._0024MHb());
-				string text = BagItemHelper._0024lKB(ItemType.ItemType_Currency, (int)_1._0024KHb());
+				m_nextPrice.SetTextSafely(_1._0024pHb());
+				string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024nHb());
 				m_nextCurrency.SetSpriteSafely(AssetUtility.GetSprite(text));
 			}
 		}

@@ -10,7 +10,7 @@ public class GuideActionHideHint : GuideAction
 	{
 		int param = GetParam<int>(0);
 		Debug.Log($"StartGuide: HideGuideHint {param}");
-		Singleton<EventManager>.Instance._0024sNb(EventID.GuideHintHide, param);
+		Singleton<EventManager>.Instance._0024VNb(EventID.GuideHintHide, param);
 		End();
 	}
 }

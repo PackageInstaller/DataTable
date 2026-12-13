@@ -96,7 +96,7 @@ public class ComposeRecipeItemUIController : UIControllerBase
 				int num = _1.m_count;
 				if (DisPlayType == ComposeDisplayType.Enchant && configDataRecipeInfo != null)
 				{
-					m_levelText.text = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataRecipeInfo(BagItem.m_itemId).ItemDescStrKey);
+					m_levelText.text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataRecipeInfo(BagItem.m_itemId).ItemDescStrKey);
 					m_itemCtrl.SetItemInfo(_1);
 					if (!configDataRecipeInfo.IsComsumed)
 					{
@@ -105,7 +105,7 @@ public class ComposeRecipeItemUIController : UIControllerBase
 				}
 				else
 				{
-					num = m_playerContext.GamePlayer._0024MOd(recipeItemByItemId.m_itemId, recipeItemByItemId.m_type);
+					num = m_playerContext.GamePlayer._0024Qtd(recipeItemByItemId.m_itemId, recipeItemByItemId.m_type);
 					m_itemCtrl.SetItemInfo(recipeItemByItemId);
 				}
 				if (_1)
@@ -190,8 +190,8 @@ public class ComposeRecipeItemUIController : UIControllerBase
 		RedPointComponent componentInChildren = _1.GetComponentInChildren<RedPointComponent>(includeInactive: true);
 		if ((bool)componentInChildren)
 		{
-			componentInChildren._0024dpb(0, BagItem.m_itemId.ToString());
-			componentInChildren._0024cpb();
+			componentInChildren._0024Gpb(0, BagItem.m_itemId.ToString());
+			componentInChildren._0024Fpb();
 		}
 	}
 

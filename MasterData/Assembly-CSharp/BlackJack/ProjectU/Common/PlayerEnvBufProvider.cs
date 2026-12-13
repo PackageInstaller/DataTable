@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common;
 
 public class PlayerEnvBufProvider : IBufProvider
 {
-	private readonly BufSrcType _0024ZV;
+	private readonly BufSrcType _0024Cw;
 
-	private readonly List<int> _0024aw = new List<int>();
+	private readonly List<int> _0024dw = new List<int>();
 
 	public PlayerEnvBufProvider(BufSrcType _1, int _1)
 	{
-		_0024ZV = _1;
-		_0024aw.Add(_1);
+		_0024Cw = _1;
+		_0024dw.Add(_1);
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
-		return _0024ZV;
+		return _0024Cw;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
-		return _0024aw;
+		return _0024dw;
 	}
 }

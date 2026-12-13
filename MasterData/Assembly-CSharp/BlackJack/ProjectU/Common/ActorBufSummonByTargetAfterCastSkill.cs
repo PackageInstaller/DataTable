@@ -10,29 +10,29 @@ public class ActorBufSummonByTargetAfterCastSkill : ActorBufSummon
 	{
 	}
 
-	protected override Grid2D _0024FiC()
+	protected override Grid2D _0024cMC()
 	{
-		ActorSkillBase activeSkill = _0024El()._0024SYC().ActiveSkill;
+		ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
 		if (activeSkill != null)
 		{
 			if (m_confInfo.FuncParams.get_Item(9) == 0)
 			{
-				return activeSkill._0024aEA()._0024dH();
+				return activeSkill._0024yeA()._0024DH();
 			}
 			if (m_confInfo.FuncParams.get_Item(9) == 1)
 			{
-				List<BattleActorBase> list = activeSkill._0024ZeA();
+				List<BattleActorBase> list = activeSkill._0024XeA();
 				if (list != null && list.Count > 0)
 				{
-					int index = ((IBattleActorCompOwner)m_owner)._0024tNC()._0024NAd(list.Count);
-					return list.get_Item(index)._0024pbC();
+					int index = ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(list.Count);
+					return list.get_Item(index)._0024lFC();
 				}
 			}
 		}
-		return m_owner._0024pbC();
+		return m_owner._0024lFC();
 	}
 
-	protected override void _0024GiC(int _1)
+	protected override void _0024dMC(int _1)
 	{
 		if (m_confInfo.FuncParams.Count > 10)
 		{
@@ -40,7 +40,7 @@ public class ActorBufSummonByTargetAfterCastSkill : ActorBufSummon
 		}
 	}
 
-	protected override bool _0024hiC()
+	protected override bool _0024DMC()
 	{
 		return false;
 	}

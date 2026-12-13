@@ -17,10 +17,10 @@ public class GuildTalentDataSection : GuildTalentDataSectionBase, IGuildDataSect
 		ProGuildTalentDSInfo proGuildTalentDSInfo = _1 as ProGuildTalentDSInfo;
 		foreach (ProGuildTalentStatusInfo item in proGuildTalentDSInfo.GuildTalentInfo)
 		{
-			m_talentId2Exp.Add(item.TalentID, PBTransformer._0024OAB(item));
+			m_talentId2Exp.Add(item.TalentID, PBTransformer._0024uAB(item));
 		}
 		m_recommendedTalentId = proGuildTalentDSInfo.RecommendedTalentID;
-		_0024jcb((ushort)proGuildTalentDSInfo.Version, (ushort)proGuildTalentDSInfo.Version);
+		_0024Kcb((ushort)proGuildTalentDSInfo.Version, (ushort)proGuildTalentDSInfo.Version);
 	}
 
 	public override void ClearInitedData()

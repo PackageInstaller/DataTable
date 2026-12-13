@@ -119,7 +119,7 @@ public class FlopGameFaBaoSelUITask(string _1) : UITask(typeof(FlopGameFaBaoSelU
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFaBaoFacultyInfo> item in allConfigDataTearlessGateFaBaoFacultyInfo)
 		{
-			if (GameStaticVar.gamePlayer._0024GnD(item.Value.ID) is FaBaoActor faBaoActor && faBaoActor._0024wjC())
+			if (GameStaticVar.gamePlayer._0024WsD(item.Value.ID) is FaBaoActor faBaoActor && faBaoActor._0024SNC())
 			{
 				num++;
 			}

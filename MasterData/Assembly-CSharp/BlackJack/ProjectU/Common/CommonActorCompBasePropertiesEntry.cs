@@ -12,43 +12,43 @@ public class CommonActorCompBasePropertiesEntry : CommonActorCompBase, ICommonAc
 	{
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		_0024IJ = m_owner._0024Ocd();
+		_0024IJ = m_owner._0024QGd();
 		return true;
 	}
 
-	public Fix64 _0024CJC()
+	public Fix64 _0024zNC()
 	{
-		return _0024IJ._0024ubC(PropertiesId.PropertiesId_HpMaxWhite_F);
+		return _0024IJ._0024qFC(PropertiesId.PropertiesId_HpMaxWhite_F);
 	}
 
-	public Fix64 _0024dJC()
+	public Fix64 _0024ZNC()
 	{
-		return _0024IJ._0024ubC(PropertiesId.PropertiesId_AttackWhite_F);
+		return _0024IJ._0024qFC(PropertiesId.PropertiesId_AttackWhite_F);
 	}
 
-	public Fix64 _0024DJC()
+	public Fix64 _0024aoC()
 	{
-		return _0024IJ._0024ubC(PropertiesId.PropertiesId_PhysicDefendWhite_F);
+		return _0024IJ._0024qFC(PropertiesId.PropertiesId_PhysicDefendWhite_F);
 	}
 
-	public Fix64 _0024eJC()
+	public Fix64 _0024AoC()
 	{
-		return _0024IJ._0024ubC(PropertiesId.PropertiesId_SpiritWhite_F);
+		return _0024IJ._0024qFC(PropertiesId.PropertiesId_SpiritWhite_F);
 	}
 
-	public Fix64 _0024EJC()
+	public Fix64 _0024boC()
 	{
-		return _0024IJ._0024ubC(PropertiesId.PropertiesId_MagicDefendWhite_F);
+		return _0024IJ._0024qFC(PropertiesId.PropertiesId_MagicDefendWhite_F);
 	}
 
-	public Fix64 _0024fJC()
+	public Fix64 _0024BoC()
 	{
-		return _0024IJ._0024ubC(PropertiesId.PropertiesId_CriticalRateWhite_F);
+		return _0024IJ._0024qFC(PropertiesId.PropertiesId_CriticalRateWhite_F);
 	}
 }

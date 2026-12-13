@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleInitInfoHelper
 {
-	public static BattleInitInfo _0024iYA(BattleRecord _1, ConfigDataBattleSceneInfo _1, List<int> _1, List<int> _1, BattleBeginInfo _1, bool _1 = true, bool _1 = true)
+	public static BattleInitInfo _0024jYA(BattleRecord _1, ConfigDataBattleSceneInfo _1, List<int> _1, List<int> _1, BattleBeginInfo _1, bool _1 = true, bool _1 = true)
 	{
 		BattleInitInfo battleInitInfo = new BattleInitInfo
 		{
@@ -32,18 +32,18 @@ public static class BattleInitInfoHelper
 		}
 		foreach (PlayerEnvironmentInfo playerEnvironmentInfo in _1.m_playerEnvironmentInfos)
 		{
-			battleInitInfo.m_playerEnvironmentInfos.Add(playerEnvironmentInfo._0024Leb());
+			battleInitInfo.m_playerEnvironmentInfos.Add(playerEnvironmentInfo._0024neb());
 		}
-		battleInitInfo._0024GYA(_1.m_actorId2HpRemainPercent, _1.m_charId2HpRemainPercent, _1.m_actorId2HpRemainValue, _1.m_charId2HpRemainValue);
+		battleInitInfo._0024HYA(_1.m_actorId2HpRemainPercent, _1.m_charId2HpRemainPercent, _1.m_actorId2HpRemainValue, _1.m_charId2HpRemainValue);
 		return battleInitInfo;
 	}
 
-	public static BattleInitInfo _0024IYA(ConfigDataBattleSceneInfo _1, List<PlayerTeamBattleFormationInfo> _1, BattleBeginInfo _1, List<int> _1, List<int> _1, List<PlayerEnvironmentInfo> _1, List<ParticularBufInfo> _1, List<ParticularBufInfo> _1, List<int> _1, List<int> _1, IEnumerable<int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, bool _1 = true, bool _1 = true)
+	public static BattleInitInfo _0024JYA(ConfigDataBattleSceneInfo _1, List<PlayerTeamBattleFormationInfo> _1, BattleBeginInfo _1, List<int> _1, List<int> _1, List<PlayerEnvironmentInfo> _1, List<ParticularBufInfo> _1, List<ParticularBufInfo> _1, List<int> _1, List<int> _1, IEnumerable<int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, bool _1 = true, bool _1 = true)
 	{
 		BattleInitInfo battleInitInfo = new BattleInitInfo
 		{
 			m_battleSceneInfo = _1,
-			m_beginInfo = _1._0024YDb(),
+			m_beginInfo = _1._0024aeb(),
 			m_skipPreCutScene = _1,
 			m_skipPostCutScene = _1
 		};
@@ -90,14 +90,14 @@ public static class BattleInitInfoHelper
 		{
 			foreach (PlayerEnvironmentInfo item2 in _1)
 			{
-				battleInitInfo.m_playerEnvironmentInfos.Add(item2._0024Leb());
+				battleInitInfo.m_playerEnvironmentInfos.Add(item2._0024neb());
 			}
 		}
 		if (_1 != null)
 		{
 			battleInitInfo.m_eventTriggerIds.AddRange(_1);
 		}
-		battleInitInfo._0024GYA(_1, _1, _1, _1);
+		battleInitInfo._0024HYA(_1, _1, _1, _1);
 		return battleInitInfo;
 	}
 }

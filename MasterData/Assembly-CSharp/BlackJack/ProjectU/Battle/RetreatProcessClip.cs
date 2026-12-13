@@ -21,12 +21,12 @@ public class RetreatProcessClip : ActionProcessClip
 		{
 			if (!isInstant)
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.BattleEvent_EnclosureSkillRetreat, battleActorEnclosureBuf);
+				Singleton<EventManager>.Instance._0024VNb(EventID.BattleEvent_EnclosureSkillRetreat, battleActorEnclosureBuf);
 			}
 			End();
 			return;
 		}
-		int actorId = actionProcessRetreat.m_owner._0024EbC();
+		int actorId = actionProcessRetreat.m_owner._0024AFC();
 		if (isInstant)
 		{
 			RemoveSceneActor(actorId);
@@ -47,7 +47,7 @@ public class RetreatProcessClip : ActionProcessClip
 			if (actionProcessRetreat.m_isHaveEffect)
 			{
 				sceneActor.SceneActorMaterialHandle.IsRetreat = true;
-				int efxId = ((actionProcessRetreat.m_effectId != 0) ? actionProcessRetreat.m_effectId : ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CommonRetreatEffectId));
+				int efxId = ((actionProcessRetreat.m_effectId != 0) ? actionProcessRetreat.m_effectId : ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CommonRetreatEffectId));
 				if (sceneActor.ActorType == ActorType.Actor)
 				{
 					EfxOptions efxOptions = new EfxOptions
@@ -57,7 +57,7 @@ public class RetreatProcessClip : ActionProcessClip
 						Offset = Vector3.zero,
 						AddActorContainer = true
 					};
-					Singleton<ParticleManager>.Instance._0024Uob(efxOptions);
+					Singleton<ParticleManager>.Instance._0024yob(efxOptions);
 				}
 				Singleton<TimerManager>.Instance.Start(0.6f, () =>
 				{
@@ -82,7 +82,7 @@ public class RetreatProcessClip : ActionProcessClip
 	private bool PlayDrama(SceneActorBase _1)
 	{
 		DramaTimeline dramaTimeline = null;
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024Jub("Retreat");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub("Retreat");
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(_1);
@@ -125,7 +125,7 @@ public class RetreatProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessRetreat actionProcessRetreat)
 		{
-			int num = actionProcessRetreat.m_owner._0024EbC();
+			int num = actionProcessRetreat.m_owner._0024AFC();
 			RemoveSceneActor(num);
 		}
 		End();

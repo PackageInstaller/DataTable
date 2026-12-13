@@ -96,7 +96,7 @@ public class SouShenPVPBattleReportUITask(string _1) : UITask(typeof(SouShenPVPB
 	protected override void UpdateDataCache()
 	{
 		m_reportList.Clear();
-		List<SouShenPVPBattleReportInfo> list = GameStaticVar.gamePlayer._0024UWd().ToList();
+		List<SouShenPVPBattleReportInfo> list = GameStaticVar.gamePlayer._0024EBD().ToList();
 		if (list == null)
 		{
 			return;
@@ -128,7 +128,7 @@ public class SouShenPVPBattleReportUITask(string _1) : UITask(typeof(SouShenPVPB
 	protected override void UpdateView()
 	{
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_mainCtrl.UpdateListView(GameStaticVar.gamePlayer._0024UWd().ToList(), flag);
+		m_mainCtrl.UpdateListView(GameStaticVar.gamePlayer._0024EBD().ToList(), flag);
 		if (flag)
 		{
 			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_reportList.Count == 0));

@@ -131,7 +131,7 @@ public class SoulFilterPlanManagerDataUIController : UIControllerBase
 		{
 			return false;
 		}
-		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024NOd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = projectUPlayerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{

@@ -178,9 +178,9 @@ public sealed class GamePlotEntranceUITask(string _1) : UITask(typeof(GamePlotEn
 		{
 			IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_StorySummaryEntrance;
-			if (!gamePlayer._0024lUd(gameFunctionType, num))
+			if (!gamePlayer._0024vzd(gameFunctionType, num))
 			{
-				gamePlayer._0024NUd(gameFunctionType, num);
+				gamePlayer._0024Xzd(gameFunctionType, num);
 				ActivityIntegrationEntryUtility.UpdateStorySummaryRedPoint();
 			}
 		}

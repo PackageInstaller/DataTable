@@ -32,7 +32,7 @@ public class OPATItemQuestionUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024DTD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
 		}
 	}
 
@@ -47,7 +47,7 @@ public class OPATItemQuestionUIController : MonoBehaviour
 	public void SetInfo(ILBOperationalActivityBase _1, ActivityParam _1, Action<ILBOperationalActivityBase, ActivityParam> _1)
 	{
 		m_itemMissionInfo = _1;
-		ActivityInstanceId = _1?._0024DCe() ?? 0;
+		ActivityInstanceId = _1?._0024PIe() ?? 0;
 		m_onPanelItemClickCb = _1;
 		if (_1 != null && _1 != null)
 		{

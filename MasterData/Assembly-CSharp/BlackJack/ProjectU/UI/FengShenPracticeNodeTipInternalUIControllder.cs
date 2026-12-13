@@ -50,7 +50,7 @@ public class FengShenPracticeNodeTipInternalUIControllder : UIControllerBase
 		if (configDataFengShenPracticeNodeInfo != null)
 		{
 			m_nameText.SetTextSafely(configDataFengShenPracticeNodeInfo.Name);
-			string text = ConfigDataUtils._0024kGb(configDataFengShenPracticeNodeInfo.DescStrKey);
+			string text = ConfigDataUtils._0024MGb(configDataFengShenPracticeNodeInfo.DescStrKey);
 			m_skillDesc.text = text;
 			if (configDataFengShenPracticeNodeInfo.UnlockFaBaoId != 0)
 			{
@@ -64,7 +64,7 @@ public class FengShenPracticeNodeTipInternalUIControllder : UIControllerBase
 			}
 			else
 			{
-				string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenPassiveSkillTip);
+				string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenPassiveSkillTip);
 				m_typeText.text = text2;
 				string text3 = "-";
 				m_cdText.text = text3;

@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleBasicCtx
 {
-	void _0024Ozc(bool _1);
+	void _0024KDC(bool _1);
 
-	void _0024Pzc(int _1, bool _1);
+	void _0024LDC(int _1, bool _1);
 
-	bool _0024qzc(int _1);
+	bool _0024mDC(int _1);
 
-	BattleType _0024Qzc();
+	BattleType _0024MDC();
 
-	int _0024rzc(GameInitParamType _1);
+	int _0024nDC(GameInitParamType _1);
 
-	Dictionary<GameInitParamType, int> _0024Rzc();
+	Dictionary<GameInitParamType, int> _0024NDC();
 }

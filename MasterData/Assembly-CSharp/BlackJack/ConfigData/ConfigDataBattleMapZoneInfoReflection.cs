@@ -12,7 +12,7 @@ public static class ConfigDataBattleMapZoneInfoReflection
 
 	static ConfigDataBattleMapZoneInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiFDb25maWdEYXRhQmF0dGxlTWFwWm9uZUluZm8ucHJvdG8SFEJsYWNrSmFj\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\n            RGVmaW5lLnByb3RvImAKG0NvbmZpZ0RhdGFCYXR0bGVNYXBab25lSW5mbxIK\n            CgJJRBgCIAEoBRI1CglMb2NhdGlvbnMYAyADKAsyIi5CbGFja0phY2suQ29u\n            ZmlnRGF0YS5HcmlkUG9zaXRpb25iBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiFDb25maWdEYXRhQmF0dGxlTWFwWm9uZUluZm8ucHJvdG8SFEJsYWNrSmFj\r\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\r\n            RGVmaW5lLnByb3RvImAKG0NvbmZpZ0RhdGFCYXR0bGVNYXBab25lSW5mbxIK\r\n            CgJJRBgCIAEoBRI1CglMb2NhdGlvbnMYAyADKAsyIi5CbGFja0phY2suQ29u\r\n            ZmlnRGF0YS5HcmlkUG9zaXRpb25iBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

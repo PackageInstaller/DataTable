@@ -6,21 +6,21 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public interface IWayPointEnv
 {
-	bool _0024nJe(List<ConditionInfo> _1, out int _1);
+	bool _0024hqe(List<ConditionInfo> _1, out int _1);
 
-	DateTime _0024NJe();
+	DateTime _0024Hqe();
 
-	DateTime _0024oJe(DateTime _1);
+	DateTime _0024iqe(DateTime _1);
 
-	IEventDataContainer _0024pJe();
+	IEventDataContainer _0024jqe();
 
-	IPointEvent _0024OJe(int _1);
+	IPointEvent _0024Iqe(int _1);
 
-	ILBOperationalActivityBase _0024PJe(int _1);
+	ILBOperationalActivityBase _0024Jqe(int _1);
 
-	bool _0024qJe(List<ItemInfo> _1);
+	bool _0024kqe(List<ItemInfo> _1);
 
-	void _0024QJe(int _1, List<ItemInfo> _1);
+	void _0024Kqe(int _1, List<ItemInfo> _1);
 
-	void _0024RJe(int _1, int _1, bool _1 = false);
+	void _0024Lqe(int _1, int _1, bool _1 = false);
 }

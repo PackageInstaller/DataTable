@@ -7,127 +7,43 @@ namespace BlackJack.ProjectU.Common;
 public class GameSessionInitInfo
 {
 	[CompilerGenerated]
-	private BattleType _0024ahA;
+	private BattleType _0024dhA;
 
 	public Dictionary<GameInitParamType, int> BattleParamExts = new Dictionary<GameInitParamType, int>();
 
 	public List<int> BattleParams = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024AhA;
+	private int _0024DhA;
 
 	[CompilerGenerated]
-	private int _0024bhA;
+	private int _0024ehA;
 
 	[CompilerGenerated]
-	private List<PlayerTeamBattleFormationInfo> _0024BhA;
+	private List<PlayerTeamBattleFormationInfo> _0024EhA;
 
 	[CompilerGenerated]
-	private List<GameSessionControllerInfo> _0024chA;
+	private List<GameSessionControllerInfo> _0024fhA;
 
 	[CompilerGenerated]
-	private List<PlayerEnvironmentInfo> _0024ChA;
+	private List<PlayerEnvironmentInfo> _0024FhA;
 
 	[CompilerGenerated]
-	private List<int> _0024dhA;
+	private List<int> _0024ghA;
 
 	[CompilerGenerated]
-	private List<int> _0024DhA;
+	private List<int> _0024GhA;
 
 	[CompilerGenerated]
-	private TeamType _0024ehA;
+	private TeamType _0024hhA;
 
 	[CompilerGenerated]
-	private int _0024EhA;
+	private int _0024HhA;
 
 	[CompilerGenerated]
-	private int _0024fhA;
+	private int _0024ihA;
 
 	public BattleType BattleType
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024ahA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024ahA = value;
-		}
-	}
-
-	public int BattleSceneId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024AhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024AhA = value;
-		}
-	}
-
-	public int BattleRandomSeed
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024bhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024bhA = value;
-		}
-	}
-
-	public List<PlayerTeamBattleFormationInfo> Formations
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024BhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024BhA = value;
-		}
-	}
-
-	public List<GameSessionControllerInfo> ControllerInfos
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024chA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024chA = value;
-		}
-	}
-
-	public List<PlayerEnvironmentInfo> PlayerEnvInfos
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024ChA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024ChA = value;
-		}
-	}
-
-	public List<int> AttackBattleAssistIds
 	{
 		[CompilerGenerated]
 		get
@@ -141,7 +57,7 @@ public class GameSessionInitInfo
 		}
 	}
 
-	public List<int> DefendBattleAssistIds
+	public int BattleSceneId
 	{
 		[CompilerGenerated]
 		get
@@ -155,7 +71,7 @@ public class GameSessionInitInfo
 		}
 	}
 
-	public TeamType TeamType
+	public int BattleRandomSeed
 	{
 		[CompilerGenerated]
 		get
@@ -169,7 +85,7 @@ public class GameSessionInitInfo
 		}
 	}
 
-	public int TeamId
+	public List<PlayerTeamBattleFormationInfo> Formations
 	{
 		[CompilerGenerated]
 		get
@@ -183,7 +99,7 @@ public class GameSessionInitInfo
 		}
 	}
 
-	public int PublicBoxPlayerCount
+	public List<GameSessionControllerInfo> ControllerInfos
 	{
 		[CompilerGenerated]
 		get
@@ -197,7 +113,91 @@ public class GameSessionInitInfo
 		}
 	}
 
-	public int _0024bIb(GameInitParamType _1)
+	public List<PlayerEnvironmentInfo> PlayerEnvInfos
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024FhA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024FhA = value;
+		}
+	}
+
+	public List<int> AttackBattleAssistIds
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ghA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ghA = value;
+		}
+	}
+
+	public List<int> DefendBattleAssistIds
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024GhA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024GhA = value;
+		}
+	}
+
+	public TeamType TeamType
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024hhA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024hhA = value;
+		}
+	}
+
+	public int TeamId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024HhA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024HhA = value;
+		}
+	}
+
+	public int PublicBoxPlayerCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ihA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ihA = value;
+		}
+	}
+
+	public int _0024DIb(GameInitParamType _1)
 	{
 		int value = 0;
 		BattleParamExts.TryGetValue(_1, out value);

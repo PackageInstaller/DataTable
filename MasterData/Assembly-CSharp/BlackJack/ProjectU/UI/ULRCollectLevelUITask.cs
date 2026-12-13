@@ -61,7 +61,7 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 
 	public static ULRCollectLevelUITask StartUITaskByActivityId(int _1, UIIntent _1, int _1 = 0, Action _1 = null)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
 		int boxIdByUnrealSeaSettingId = ULRCollectLevelUtils.GetBoxIdByUnrealSeaSettingId(unrealSeaSettingIdByActivityId);
 		if (iLBOperationalActivityBase != null && unrealSeaSettingIdByActivityId != 0 && boxIdByUnrealSeaSettingId != 0)
@@ -79,7 +79,7 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 			return null;
 		}
 		int activityID = configDataUnrealSeaSetting.ActivityID;
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(activityID);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(activityID);
 		int boxIdByUnrealSeaSettingId = ULRCollectLevelUtils.GetBoxIdByUnrealSeaSettingId(_1);
 		if (iLBOperationalActivityBase != null && boxIdByUnrealSeaSettingId != 0)
 		{
@@ -101,7 +101,7 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 		{
 			return null;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(configDataUnrealSeaSetting.ActivityID);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
 		if (iLBOperationalActivityBase != null)
 		{
 			return StartUITask(_1, relatedUnrealSeaSetting, iLBOperationalActivityBase, _1, _1, _1);
@@ -211,11 +211,11 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		int dayOfYear = UnnaturalTimeCalculator._0024RMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
@@ -245,7 +245,7 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 			PlayUIProcess(m_mainCtrl.GetCatalogueItemShowOrCloseUIProcess(m_selectCatalogueId));
 			m_selectCatalogueId = 0;
 		}
-		else if (UnRealSeaUtil.CheckSectionOpen(m_activityInfo._0024dCe(), _1, _1: true))
+		else if (UnRealSeaUtil.CheckSectionOpen(m_activityInfo._0024pIe(), _1, _1: true))
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.SelectCatalogue);
 			m_selectCatalogueId = _1;
@@ -256,8 +256,8 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 	private void OnFightButtonClick(bool _1, int _1, int _1, int _1)
 	{
 		Debug.Log("ULRCollectLevelUITask.OnFightButtonClick");
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(m_activityInfo._0024dCe());
-		if (activityInfo == null || !activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(m_activityInfo._0024pIe());
+		if (activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
@@ -271,7 +271,7 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 		}
 		else
 		{
-			int num = m_activityInfo._0024dCe();
+			int num = m_activityInfo._0024pIe();
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
 			new UnRealSeaBattleReqNetTask(num, configDataUnrealSeaLevelInfo).Start();
 		}
@@ -289,14 +289,14 @@ public class ULRCollectLevelUITask(string _1) : UITask(typeof(ULRCollectLevelUIT
 
 	private void OnBattleStart(int _1, int _1, int _1)
 	{
-		int[] array = GameStaticVar.gamePlayer._0024hfd();
+		int[] array = GameStaticVar.gamePlayer._0024jJd();
 		array[3] = 1;
-		GameStaticVar.gamePlayer._0024Hfd(BattleType.BattleType_UnrealSea, array);
+		GameStaticVar.gamePlayer._0024JJd(BattleType.BattleType_UnrealSea, array);
 	}
 
 	public void OnDlgEnd(int _1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024dCe(), _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024pIe(), _1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}

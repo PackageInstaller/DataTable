@@ -14,17 +14,17 @@ public abstract class SouShenBufActiveCondBase : IComparable<SouShenBufActiveCon
 
 	public int CompareTo(SouShenBufActiveCondBase _1)
 	{
-		return _0024EJA() - _1._0024EJA();
+		return _0024jJA() - _1._0024jJA();
 	}
 
-	public abstract bool _0024RQC(SouShenBufBase _1);
+	public abstract bool _0024uvC(SouShenBufBase _1);
 
-	public SouShenActiveCondType _0024EJA()
+	public SouShenActiveCondType _0024jJA()
 	{
 		return m_conf.ActiveCondType;
 	}
 
-	public int _0024fJA()
+	public int _0024JJA()
 	{
 		return m_conf.ID;
 	}

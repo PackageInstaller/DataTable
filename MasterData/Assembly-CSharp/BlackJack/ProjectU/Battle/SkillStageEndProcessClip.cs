@@ -14,7 +14,7 @@ public class SkillStageEndProcessClip : ActionProcessClip
 		{
 			if (num == num2)
 			{
-				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024EbC());
+				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024AFC());
 				if ((bool)sceneActor)
 				{
 					sceneActor.PlayAnimation("Idle.NormalIdle");

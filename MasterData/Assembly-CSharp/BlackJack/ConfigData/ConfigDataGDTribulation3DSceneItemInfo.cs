@@ -131,7 +131,7 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc1StrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc1 => ConfigDataUtils._0024kGb(Desc1StrKey);
+	public string Desc1 => ConfigDataUtils._0024MGb(Desc1StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulation3DSceneItemInfo()

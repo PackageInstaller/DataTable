@@ -2,20 +2,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class ScenarioBattleProcessInfo
 {
-	private BattleProcessInfo _0024AV;
+	private BattleProcessInfo _0024dV;
 
 	public ScenarioBattleProcessInfo(BattleProcessInfo _1)
 	{
-		_0024AV = _1;
+		_0024dV = _1;
 	}
 
-	public int _0024nYA()
+	public int _0024oYA()
 	{
-		return _0024AV.m_params[0];
+		return _0024dV.m_params[0];
 	}
 
-	public void _0024NYA(int _1)
+	public void _0024OYA(int _1)
 	{
-		_0024AV.m_params[0] = _1;
+		_0024dV.m_params[0] = _1;
 	}
 }

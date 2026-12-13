@@ -25,22 +25,22 @@ public static class PVPLobbyBuildTeamUtils
 
 	public static bool IsForbiddenChar(int _1)
 	{
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024OxD();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null)
 		{
 			return false;
 		}
-		return gSPVPLobbyInfo.CurRoomInfo._0024hkb(_1);
+		return gSPVPLobbyInfo.CurRoomInfo._0024Kkb(_1);
 	}
 
 	public static List<int> ForbiddenChars()
 	{
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024OxD();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null)
 		{
 			return null;
 		}
-		return gSPVPLobbyInfo.CurRoomInfo._0024Hkb();
+		return gSPVPLobbyInfo.CurRoomInfo._0024lkb();
 	}
 
 	public static EquipSeparatorType ESType()

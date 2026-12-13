@@ -128,7 +128,7 @@ public class WuDaoCupRewardDetailUITask(string _1) : UITask("WuDaoCupRewardDetai
 			{
 				continue;
 			}
-			HashSet<int> hashSet = gamePlayer._0024dJB(_1, prosperityId);
+			HashSet<int> hashSet = gamePlayer._0024cKB(_1, prosperityId);
 			foreach (int difficulty in configDataWuDaoCupEntryInfo.Difficulties)
 			{
 				WuDaoCupRewardSlotData wuDaoCupRewardSlotData = new WuDaoCupRewardSlotData();

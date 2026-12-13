@@ -123,7 +123,7 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 
 	public void ShowAndUpdatePlayerBeastUI(bool _1)
 	{
-		SBSectHuanShouPrefabInstance playerHuanShouPrefabInstance = SBVBeastHelper.GetPlayerHuanShouPrefabInstance(Singleton<BattleManager>.Instance.mainBattle._0024ATC(BattleStaticVar.hostTeamControllerId).m_prefabIndex);
+		SBSectHuanShouPrefabInstance playerHuanShouPrefabInstance = SBVBeastHelper.GetPlayerHuanShouPrefabInstance(Singleton<BattleManager>.Instance.mainBattle._0024dyC(BattleStaticVar.hostTeamControllerId).m_prefabIndex);
 		SetBeastData(playerHuanShouPrefabInstance);
 		RefreshBeastInfoUI();
 		ShowUI(_1: true, _1);
@@ -168,7 +168,7 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 		}
 		try
 		{
-			m_huanshouConfig = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024ege());
+			m_huanshouConfig = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024qme());
 			m_characterConfig = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_huanshouConfig.CharId);
 			RefreshBasicUI();
 			RefreshPropertyUI();
@@ -186,9 +186,9 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_huanshouConfig.CharId);
 		m_beastIconImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
 		m_nameText.text = m_characterConfig.Name;
-		m_levelText.text = m_huanShouPrefabInstance._0024Gge().ToString();
+		m_levelText.text = m_huanShouPrefabInstance._0024Sme().ToString();
 		m_hPValueProgress.fillAmount = 1f;
-		m_hpValueText.text = $"{m_huanShouPrefabInstance._0024jge().ToString()}/{m_huanShouPrefabInstance._0024jge().ToString()}";
+		m_hpValueText.text = $"{m_huanShouPrefabInstance._0024vme().ToString()}/{m_huanShouPrefabInstance._0024vme().ToString()}";
 		m_attackRangeText.text = m_huanShouPrefabInstance.HuanShouAttackRangeStr();
 		m_moveNumText.text = m_huanShouPrefabInstance.HuanShouMoveRange().ToString();
 		m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign));
@@ -196,11 +196,11 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 
 	private void RefreshPropertyUI()
 	{
-		m_atValueText.text = m_huanShouPrefabInstance._0024kge().ToString();
-		m_mgVlueText.text = m_huanShouPrefabInstance._0024mge().ToString();
-		m_dfValueText.text = m_huanShouPrefabInstance._0024lge().ToString();
-		m_mdValueText.text = m_huanShouPrefabInstance._0024nge().ToString();
-		m_crValueText.text = ((int)((float)(int)(long)m_huanShouPrefabInstance._0024oge() / 10f)).ToString(CultureInfo.CurrentCulture);
+		m_atValueText.text = m_huanShouPrefabInstance._0024wme().ToString();
+		m_mgVlueText.text = m_huanShouPrefabInstance._0024yme().ToString();
+		m_dfValueText.text = m_huanShouPrefabInstance._0024xme().ToString();
+		m_mdValueText.text = m_huanShouPrefabInstance._0024zme().ToString();
+		m_crValueText.text = ((int)((float)(int)(long)m_huanShouPrefabInstance._0024aMe() / 10f)).ToString(CultureInfo.CurrentCulture);
 	}
 
 	private void RefreshSkillUI()

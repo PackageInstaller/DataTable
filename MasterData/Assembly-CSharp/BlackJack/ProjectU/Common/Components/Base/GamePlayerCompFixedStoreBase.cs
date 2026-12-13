@@ -12,19 +12,19 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 
 	protected IGamePlayerCompEventPipeBase m_compEventPipe;
 
-	private IGamePlayerCompBasicCtxBase _0024cIb;
+	private IGamePlayerCompBasicCtxBase _0024cKb;
 
-	private IGamePlayerCompBagBase _0024CIb;
+	private IGamePlayerCompBagBase _0024CKb;
 
-	private IGamePlayerCompWorldMapBase _0024dIb;
+	private IGamePlayerCompWorldMapBase _0024dKb;
 
-	private IGamePlayerCompPeakArenaBase _0024DIb;
+	private IGamePlayerCompPeakArenaBase _0024DKb;
 
-	private IGamePlayerPrestigeBase _0024eIb;
+	private IGamePlayerPrestigeBase _0024eKb;
 
-	private IGamePlayerHomeBase _0024EIb;
+	private IGamePlayerHomeBase _0024EKb;
 
-	private IGamePlayerCompCharacterBase _0024fIb;
+	private IGamePlayerCompCharacterBase _0024fKb;
 
 	protected GamePlayerCompFixedStoreBase(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -37,33 +37,33 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		{
 			return false;
 		}
-		m_fixedStoresDcBase = _0024kPB()._0024ALd();
-		m_compEventPipe = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024cIb = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024CIb = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		_0024eIb = _0024kPB()._0024ikD<IGamePlayerCompPrestigeBase>("Prestige");
-		_0024dIb = _0024kPB()._0024ikD<IGamePlayerCompWorldMapBase>("WorldMap");
-		_0024DIb = _0024kPB()._0024ikD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		_0024EIb = _0024kPB()._0024ikD<IGamePlayerCompHomeBase>("Home");
-		_0024fIb = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		_0024cIb.EventOnDailyRefresh += () =>
+		m_fixedStoresDcBase = _0024fQB()._0024Dqd();
+		m_compEventPipe = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024cKb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024CKb = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		_0024eKb = _0024fQB()._0024ypD<IGamePlayerCompPrestigeBase>("Prestige");
+		_0024dKb = _0024fQB()._0024ypD<IGamePlayerCompWorldMapBase>("WorldMap");
+		_0024DKb = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		_0024EKb = _0024fQB()._0024ypD<IGamePlayerCompHomeBase>("Home");
+		_0024fKb = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		_0024cKb.EventOnDailyRefresh += () =>
 		{
-			_0024PSB();
-			_0024rSB();
+			_0024KTB();
+			_0024mTB();
 		};
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compEventPipe._0024ZMD(this);
-		_0024PSB();
-		_0024rSB();
-		_0024QSB();
+		m_compEventPipe._0024PsD(this);
+		_0024KTB();
+		_0024mTB();
+		_0024LTB();
 		return true;
 	}
 
@@ -72,25 +72,25 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		return "FixedStore";
 	}
 
-	public FixedStore _0024nOD(int _1)
+	public FixedStore _0024duD(int _1)
 	{
-		FixedStore fixedStore = m_fixedStoresDcBase._0024Xse(_1);
+		FixedStore fixedStore = m_fixedStoresDcBase._0024RYe(_1);
 		if (fixedStore == null)
 		{
 			return null;
 		}
-		fixedStore._0024kib(_0024cIb._0024Jpd());
+		fixedStore._0024Mib(_0024cKb._0024NTd());
 		return fixedStore;
 	}
 
-	public bool _0024NOD(FixedStore _1, FixedStoreItem _1, int _1, DateTime _1, out int _1)
+	public bool _0024DuD(FixedStore _1, FixedStoreItem _1, int _1, DateTime _1, out int _1)
 	{
-		if (_0024CIb._0024tcD())
+		if (_0024CKb._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		if (_1 < 1 || (_1._0024sHb() == 0 && _1 != 1) || (_1._0024sHb() > 0 && _1 > _1._0024sHb()))
+		if (_1 < 1 || (_1._0024UHb() == 0 && _1 != 1) || (_1._0024UHb() > 0 && _1 > _1._0024UHb()))
 		{
 			_1 = 5006;
 			return false;
@@ -100,14 +100,14 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 			_1 = 5005;
 			return false;
 		}
-		if (!_1._0024eib())
+		if (!_1._0024Gib())
 		{
 			_1 = 5001;
 			return false;
 		}
-		if (_1._0024PHb().Any())
+		if (_1._0024sHb().Any())
 		{
-			if (!_0024CIb._0024ucD(_1._0024qHb(_1)))
+			if (!_0024CKb._0024ShD(_1._0024SHb(_1)))
 			{
 				_1 = 3002;
 				return false;
@@ -115,18 +115,18 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		}
 		else
 		{
-			int num = _1._0024LHb(_1, _1);
-			if (!_0024cIb._0024reD(_1._0024KHb(), num))
+			int num = _1._0024oHb(_1, _1);
+			if (!_0024cKb._0024PjD(_1._0024nHb(), num))
 			{
 				_1 = 5002;
 				return false;
 			}
 		}
-		if (!_1._0024iib(_1, _1, out _1))
+		if (!_1._0024Kib(_1, _1, out _1))
 		{
 			return false;
 		}
-		DateTime dateTime = _0024cIb._0024Jpd();
+		DateTime dateTime = _0024cKb._0024NTd();
 		if (dateTime < _1.Cfg.ShowStartTime)
 		{
 			_1 = 2014;
@@ -137,25 +137,25 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 			_1 = 2015;
 			return false;
 		}
-		if (_0024cIb._0024VdD() < _1._0024pHb())
+		if (_0024cKb._0024uiD() < _1._0024RHb())
 		{
 			_1 = 5009;
 			return false;
 		}
-		if (_1.Cfg.ItemType == ItemType.ItemType_CharacterSkin && !_0024OSB(_1.Cfg.ItemId, out _1))
+		if (_1.Cfg.ItemType == ItemType.ItemType_CharacterSkin && !_0024JTB(_1.Cfg.ItemId, out _1))
 		{
 			return false;
 		}
-		if (_1.Cfg.ItemType == ItemType.ItemType_SkillEffect && !_0024pSB(_1.Cfg.ItemId, out _1))
+		if (_1.Cfg.ItemType == ItemType.ItemType_SkillEffect && !_0024kTB(_1.Cfg.ItemId, out _1))
 		{
 			return false;
 		}
-		if (_1._0024hib() == 140 && _1.Cfg.ItemType == ItemType.ItemType_CharacterFragment)
+		if (_1._0024Jib() == 140 && _1.Cfg.ItemType == ItemType.ItemType_CharacterFragment)
 		{
-			int num2 = _0024CIb._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, _1.Cfg.ItemId)?.m_count ?? 0;
+			int num2 = _0024CKb._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, _1.Cfg.ItemId)?.m_count ?? 0;
 			int num3 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(_1.Cfg.ItemId);
-			IStaticActor staticActor = _0024fIb._0024ahD(num3);
-			if (staticActor != null && (staticActor._0024dGd() || staticActor._0024fGd().Count <= num2))
+			IStaticActor staticActor = _0024fKb._0024qmD(num3);
+			if (staticActor != null && (staticActor._0024Fld() || staticActor._0024Hld().Count <= num2))
 			{
 				_1 = 3032;
 				return false;
@@ -165,7 +165,7 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		return true;
 	}
 
-	private bool _0024OSB(int _1, out int _1)
+	private bool _0024JTB(int _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
@@ -178,14 +178,14 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(num);
 		if (configDataCharacterShowInfo == null)
 		{
-			_0024MPB("ProductCharacterSkin failed itemId:{0}", _1);
+			_0024HQB("ProductCharacterSkin failed itemId:{0}", _1);
 			_1 = 3004;
 			return false;
 		}
-		IStaticActor staticActor = _0024fIb._0024ahD(configDataCharacterShowInfo.OwnerCharId);
+		IStaticActor staticActor = _0024fKb._0024qmD(configDataCharacterShowInfo.OwnerCharId);
 		if (staticActor != null)
 		{
-			if (staticActor._0024jGd().Contains(num))
+			if (staticActor._0024Lld().Contains(num))
 			{
 				_1 = 3237;
 				return false;
@@ -193,7 +193,7 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		}
 		else
 		{
-			IEnumerable<BagItem> enumerable = _0024CIb._0024LcD<BagItem>(ItemType.ItemType_CharacterSkin);
+			IEnumerable<BagItem> enumerable = _0024CKb._0024khD<BagItem>(ItemType.ItemType_CharacterSkin);
 			if (enumerable != null)
 			{
 				foreach (BagItem item in enumerable)
@@ -209,7 +209,7 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		return true;
 	}
 
-	private bool _0024pSB(int _1, out int _1)
+	private bool _0024kTB(int _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
@@ -222,14 +222,14 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		ConfigDataCharacterSkillEffectInfo configDataCharacterSkillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkillEffectInfo(num);
 		if (configDataCharacterSkillEffectInfo == null)
 		{
-			_0024MPB("ProductCharacterSkillEffect failed itemId:{0}", _1);
+			_0024HQB("ProductCharacterSkillEffect failed itemId:{0}", _1);
 			_1 = 3004;
 			return false;
 		}
-		IStaticActor staticActor = _0024fIb._0024ahD(configDataCharacterSkillEffectInfo.CharId);
+		IStaticActor staticActor = _0024fKb._0024qmD(configDataCharacterSkillEffectInfo.CharId);
 		if (staticActor != null)
 		{
-			if (staticActor._0024KGd().Contains(num))
+			if (staticActor._0024nld().Contains(num))
 			{
 				_1 = 3247;
 				return false;
@@ -237,7 +237,7 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		}
 		else
 		{
-			IEnumerable<BagItem> enumerable = _0024CIb._0024LcD<BagItem>(ItemType.ItemType_SkillEffect);
+			IEnumerable<BagItem> enumerable = _0024CKb._0024khD<BagItem>(ItemType.ItemType_SkillEffect);
 			if (enumerable != null)
 			{
 				foreach (BagItem item in enumerable)
@@ -253,143 +253,143 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		return true;
 	}
 
-	public void _0024oOD()
+	public void _0024euD()
 	{
-		foreach (FixedStore item in m_fixedStoresDcBase._0024xse())
+		foreach (FixedStore item in m_fixedStoresDcBase._0024rYe())
 		{
-			item._0024Jib();
+			item._0024mib();
 		}
 	}
 
-	protected void _0024PSB()
+	protected void _0024KTB()
 	{
-		foreach (FixedStore item in m_fixedStoresDcBase._0024xse())
+		foreach (FixedStore item in m_fixedStoresDcBase._0024rYe())
 		{
-			_0024qSB(item);
+			_0024lTB(item);
 		}
 	}
 
-	protected void _0024qSB(FixedStore _1)
+	protected void _0024lTB(FixedStore _1)
 	{
-		foreach (FixedStoreItem item in _1._0024Hib())
+		foreach (FixedStoreItem item in _1._0024kib())
 		{
 			bool flag = false;
-			switch (item._0024aib())
+			switch (item._0024Cib())
 			{
 			case StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel:
-				flag = (int)_0024eIb._0024rRD((DistrictType)item._0024Aib()) < item._0024bib();
+				flag = (int)_0024eKb._0024IxD((DistrictType)item._0024dib()) < item._0024Dib();
 				break;
 			case StoreItemUnlockType.StoreItemUnlockType_PlayerLevel:
-				flag = _0024cIb._0024VdD() < item._0024Aib();
+				flag = _0024cKb._0024uiD() < item._0024dib();
 				break;
 			case StoreItemUnlockType.StoreItemUnlockType_WayPointEvent:
-				flag = !_0024dIb._0024LrD(item._0024Aib());
+				flag = !_0024dKb._0024dWD(item._0024dib());
 				break;
 			case StoreItemUnlockType.StoreItemUnlockType_BuildingLevel:
 			{
-				IHomeBuilding homeBuilding = _0024EIb._0024iVD<IHomeBuilding>(item._0024Aib());
+				IHomeBuilding homeBuilding = _0024EKb._0024ZAe<IHomeBuilding>(item._0024dib());
 				if (homeBuilding != null)
 				{
-					flag = homeBuilding.GetLevel() < item._0024bib();
+					flag = homeBuilding.GetLevel() < item._0024Dib();
 				}
 				break;
 			}
 			case StoreItemUnlockType.StoreItemUnlockType_NewPlayer:
 			{
-				int num = item._0024Aib();
-				DateTime dateTime = _0024cIb._0024fDD(_0024cIb._0024DDD()).AddDays(num);
-				flag = _0024cIb._0024Jpd() >= dateTime;
+				int num = item._0024dib();
+				DateTime dateTime = _0024cKb._0024DID(_0024cKb._0024cID()).AddDays(num);
+				flag = _0024cKb._0024NTd() >= dateTime;
 				break;
 			}
 			}
 			if (flag)
 			{
-				item._0024cib(item._0024aib());
+				item._0024Eib(item._0024Cib());
 			}
 			else
 			{
-				item._0024Bib();
+				item._0024eib();
 			}
 		}
 	}
 
-	protected void _0024QSB()
+	protected void _0024LTB()
 	{
-		foreach (FixedStore item in m_fixedStoresDcBase._0024xse())
+		foreach (FixedStore item in m_fixedStoresDcBase._0024rYe())
 		{
-			int num = item._0024hib();
-			foreach (FixedStoreItem item2 in item._0024Hib())
+			int num = item._0024Jib();
+			foreach (FixedStoreItem item2 in item._0024kib())
 			{
-				int num2 = _0024kPB()._0024HkD(RectificationFunctionType.AddLimitedResourcesQuantity, num, item2.Cfg.ItemId);
-				item2._0024Fib(num2);
+				int num2 = _0024fQB()._0024XpD(RectificationFunctionType.AddLimitedResourcesQuantity, num, item2.Cfg.ItemId);
+				item2._0024iib(num2);
 			}
 		}
 	}
 
-	protected void _0024rSB()
+	protected void _0024mTB()
 	{
-		foreach (FixedStore item in m_fixedStoresDcBase._0024xse())
+		foreach (FixedStore item in m_fixedStoresDcBase._0024rYe())
 		{
-			_0024RSB(item);
+			_0024MTB(item);
 		}
 	}
 
-	protected void _0024RSB(FixedStore _1)
+	protected void _0024MTB(FixedStore _1)
 	{
-		foreach (FixedStoreItem item in _1._0024Hib())
+		foreach (FixedStoreItem item in _1._0024kib())
 		{
 			bool flag = false;
-			switch (item._0024Cib())
+			switch (item._0024fib())
 			{
 			case StoreItemShowType.StoreItemShowType_None:
 				flag = true;
 				break;
 			case StoreItemShowType.StoreItemShowType_PrestigeLevel:
-				flag = (int)_0024eIb._0024rRD((DistrictType)item._0024dib()) >= item._0024Dib();
+				flag = (int)_0024eKb._0024IxD((DistrictType)item._0024Fib()) >= item._0024gib();
 				break;
 			case StoreItemShowType.StoreItemShowType_PlayerLevel:
-				flag = _0024cIb._0024VdD() >= item._0024dib();
+				flag = _0024cKb._0024uiD() >= item._0024Fib();
 				break;
 			case StoreItemShowType.StoreItemShowType_WayPointEvent:
-				flag = _0024dIb._0024LrD(item._0024dib());
+				flag = _0024dKb._0024dWD(item._0024Fib());
 				break;
 			case StoreItemShowType.StoreItemShowType_BuildingLevel:
 			{
-				IHomeBuilding homeBuilding = _0024EIb._0024iVD<IHomeBuilding>(item._0024dib());
+				IHomeBuilding homeBuilding = _0024EKb._0024ZAe<IHomeBuilding>(item._0024Fib());
 				if (homeBuilding != null)
 				{
-					flag = homeBuilding.GetLevel() >= item._0024Dib();
+					flag = homeBuilding.GetLevel() >= item._0024gib();
 				}
 				break;
 			}
 			case StoreItemShowType.StoreItemShowType_NewPlayer:
 			{
-				int num = item._0024dib();
-				DateTime dateTime = _0024cIb._0024fDD(_0024cIb._0024DDD()).AddDays(num);
-				flag = _0024cIb._0024Jpd() < dateTime;
+				int num = item._0024Fib();
+				DateTime dateTime = _0024cKb._0024DID(_0024cKb._0024cID()).AddDays(num);
+				flag = _0024cKb._0024NTd() < dateTime;
 				break;
 			}
 			}
 			if (flag)
 			{
-				item._0024fib();
+				item._0024Hib();
 			}
 			else
 			{
-				item._0024Eib();
+				item._0024hib();
 			}
 		}
 	}
 
-	private void _0024sSB()
+	private void _0024nTB()
 	{
-		_0024PSB();
-		_0024rSB();
+		_0024KTB();
+		_0024mTB();
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -414,8 +414,8 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 		case GameEventIdDefine.CompleteWayPointEvent:
 		case GameEventIdDefine.PeakArenaGradeUp:
 		case GameEventIdDefine.HomeStoreLevelUpgrade:
-			_0024PSB();
-			_0024rSB();
+			_0024KTB();
+			_0024mTB();
 			break;
 		case GameEventIdDefine.HomeFlowerPoolNodeUnlock:
 		{
@@ -431,7 +431,7 @@ public abstract class GamePlayerCompFixedStoreBase : GamePlayerCompBase, IGamePl
 			}
 			if (flag)
 			{
-				_0024QSB();
+				_0024LTB();
 			}
 			break;
 		}

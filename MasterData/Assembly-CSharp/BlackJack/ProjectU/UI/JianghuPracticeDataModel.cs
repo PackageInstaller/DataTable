@@ -14,23 +14,23 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 
 	protected override void Init()
 	{
-		m_cliqueChallenge = GameStaticVar.gamePlayer._0024wjD() as CliqueChallenge;
+		m_cliqueChallenge = GameStaticVar.gamePlayer._0024mOD() as CliqueChallenge;
 	}
 
 	public void RefreshCliqueChallengeReference()
 	{
-		m_cliqueChallenge = GameStaticVar.gamePlayer._0024wjD() as CliqueChallenge;
-		GameStaticVar.gamePlayer._0024vjD();
+		m_cliqueChallenge = GameStaticVar.gamePlayer._0024mOD() as CliqueChallenge;
+		GameStaticVar.gamePlayer._0024lOD();
 	}
 
 	public List<int> ProvideAllSelectableActorsByType(CliqueChallengeCliqueType _1)
 	{
 		m_cliqueChallenge.GetCliqueChallengeBannedCharIds(_1);
-		IEnumerable<CharacterInfo> enumerable = GameStaticVar.gamePlayer._0024ChD();
+		IEnumerable<CharacterInfo> enumerable = GameStaticVar.gamePlayer._0024SmD();
 		List<int> list = new List<int>();
 		foreach (CharacterInfo item in enumerable)
 		{
-			if (GameStaticVar.gamePlayer._0024ahD(item.CharId) != null)
+			if (GameStaticVar.gamePlayer._0024qmD(item.CharId) != null)
 			{
 				list.Add(item.CharId);
 			}
@@ -88,12 +88,12 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 
 	public bool CanEventComplete(int _1, List<int> _1, out int _1)
 	{
-		return GameStaticVar.gamePlayer._0024rjD(_1, _1, out _1);
+		return GameStaticVar.gamePlayer._0024hOD(_1, _1, out _1);
 	}
 
 	public bool CanCondComplete(int _1, List<int> _1, out int _1)
 	{
-		return GameStaticVar.gamePlayer._0024RjD(_1, _1, out _1);
+		return GameStaticVar.gamePlayer._0024HOD(_1, _1, out _1);
 	}
 
 	public CliqueChallengeEventInfo GetEventInfo(int _1)
@@ -106,8 +106,8 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		bool result = false;
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(item);
-			if (staticActor != null && staticActor._0024IbC() == Rarity.Rarity_SSR)
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(item);
+			if (staticActor != null && staticActor._0024EFC() == Rarity.Rarity_SSR)
 			{
 				result = true;
 				break;
@@ -121,10 +121,10 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		int num = 0;
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(item);
-			if (staticActor != null && staticActor._0024IbC() == Rarity.Rarity_SSR)
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(item);
+			if (staticActor != null && staticActor._0024EFC() == Rarity.Rarity_SSR)
 			{
-				num += staticActor._0024FbC();
+				num += staticActor._0024BFC();
 			}
 		}
 		return num;
@@ -152,7 +152,7 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		List<IStaticActor> list = new List<IStaticActor>();
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(item);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(item);
 			if (staticActor == null)
 			{
 				_1 = 4145;
@@ -163,9 +163,9 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		int num = 0;
 		foreach (IStaticActor item2 in list)
 		{
-			if (item2._0024IbC() == Rarity.Rarity_SSR)
+			if (item2._0024EFC() == Rarity.Rarity_SSR)
 			{
-				num += item2._0024FbC();
+				num += item2._0024BFC();
 			}
 		}
 		if (num < starCount)
@@ -173,7 +173,7 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 			_1 = 12221;
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024rjD(_1, _1, out _1))
+		if (!GameStaticVar.gamePlayer._0024hOD(_1, _1, out _1))
 		{
 			_1 = 12220;
 			return false;
@@ -184,12 +184,12 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 
 	public bool CanEventHasBonus(int _1, List<int> _1, out int _1)
 	{
-		return GameStaticVar.gamePlayer._0024ujD(_1, _1, out _1);
+		return GameStaticVar.gamePlayer._0024kOD(_1, _1, out _1);
 	}
 
 	public int GetEventBonusAssistId(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024TjD(_1);
+		return GameStaticVar.gamePlayer._0024JOD(_1);
 	}
 
 	public bool CheckEventCompletedConditions(int _1, int _1, out int _1)
@@ -227,12 +227,12 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 	{
 		RepeatedField<int> paramList = _1.ParamList;
 		Debug.Assert(paramList.Count == 3, "completedConf.ParamList.Count != 3, 配置错误, 配置 id：" + _1);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		int num = paramList.get_Item(1);
 		int num2 = paramList.Last();
 		bool flag = true;
-		ConfigDataCharacterInfo configDataCharacterInfo = staticActor._0024mGd();
-		if (staticActor._0024IbC() != Rarity.Rarity_SSR)
+		ConfigDataCharacterInfo configDataCharacterInfo = staticActor._0024Old();
+		if (staticActor._0024EFC() != Rarity.Rarity_SSR)
 		{
 			flag = false;
 		}
@@ -259,7 +259,7 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 	{
 		RepeatedField<int> paramList = _1.ParamList;
 		Debug.Assert(paramList.Count == 3, "completedConf.ParamList.Count != 3, 配置错误, 配置 id：" + _1);
-		ConfigDataCharacterInfo configDataCharacterInfo = GameStaticVar.gamePlayer._0024ahD(_1)._0024mGd();
+		ConfigDataCharacterInfo configDataCharacterInfo = GameStaticVar.gamePlayer._0024qmD(_1)._0024Old();
 		bool flag = paramList.First() == -1 || configDataCharacterInfo.Gender != (ActorGender)paramList.First();
 		bool flag2 = paramList.get_Item(1) == -1 || configDataCharacterInfo.ActorSign != (ActorSign)paramList.get_Item(1);
 		bool flag3 = paramList.Last() == -1 || configDataCharacterInfo.Career != (CareerType)paramList.Last();
@@ -278,7 +278,7 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		Debug.Assert(paramList.Count == 2, "completedConf.ParamList.Count != 2, 配置错误, 配置 id：" + _1);
 		paramList.First();
 		Rarity rarity = (Rarity)paramList.Last();
-		if (GameStaticVar.gamePlayer._0024ahD(_1)._0024IbC() != rarity)
+		if (GameStaticVar.gamePlayer._0024qmD(_1)._0024EFC() != rarity)
 		{
 			_1 = 12218;
 			return false;
@@ -293,7 +293,7 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		Debug.Assert(paramList.Count == 2, "completedConf.ParamList.Count != 2, 配置错误, 配置 id：" + _1);
 		paramList.First();
 		ActorSign actorSign = (ActorSign)paramList.Last();
-		if (GameStaticVar.gamePlayer._0024ahD(_1)._0024mGd().ActorSign != actorSign)
+		if (GameStaticVar.gamePlayer._0024qmD(_1)._0024Old().ActorSign != actorSign)
 		{
 			_1 = 12217;
 			return false;
@@ -306,12 +306,12 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 	{
 		RepeatedField<int> paramList = _1.ParamList;
 		Debug.Assert(paramList.Count == 3, "completedConf.ParamList.Count != 3, 配置错误, 配置 id：" + _1);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		paramList.First();
 		CareerType careerType = (CareerType)paramList.get_Item(1);
 		CareerType careerType2 = (CareerType)paramList.Last();
-		bool flag = staticActor._0024mGd().Career == careerType;
-		bool flag2 = staticActor._0024mGd().Career == careerType2;
+		bool flag = staticActor._0024Old().Career == careerType;
+		bool flag2 = staticActor._0024Old().Career == careerType2;
 		if (flag | flag2)
 		{
 			_1 = 0;
@@ -327,7 +327,7 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		Debug.Assert(paramList.Count == 2, "completedConf.ParamList.Count != 2, 配置错误, 配置 id：" + _1);
 		paramList.First();
 		ActorGender actorGender = (ActorGender)paramList.Last();
-		if (GameStaticVar.gamePlayer._0024ahD(_1)._0024mGd().Gender != actorGender)
+		if (GameStaticVar.gamePlayer._0024qmD(_1)._0024Old().Gender != actorGender)
 		{
 			_1 = 12229;
 			return false;
@@ -339,12 +339,12 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 	private bool CheckSsrCareer1OrCareer2(int _1, int _1, out int _1, ConfigDataCliqueChallengeEventCompleteInfo _1)
 	{
 		RepeatedField<int> paramList = _1.ParamList;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		CareerType careerType = (CareerType)paramList.get_Item(1);
 		CareerType careerType2 = (CareerType)paramList.Last();
-		bool flag = staticActor._0024mGd().Career == careerType;
-		bool flag2 = staticActor._0024mGd().Career == careerType2;
-		bool flag3 = staticActor._0024IbC() == Rarity.Rarity_SSR;
+		bool flag = staticActor._0024Old().Career == careerType;
+		bool flag2 = staticActor._0024Old().Career == careerType2;
+		bool flag3 = staticActor._0024EFC() == Rarity.Rarity_SSR;
 		if (!((flag | flag2) & flag3))
 		{
 			_1 = 12216;
@@ -364,10 +364,10 @@ public class JianghuPracticeDataModel : Singleton<JianghuPracticeDataModel>
 		int num = 0;
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(item);
-			if (staticActor._0024IbC() == Rarity.Rarity_SSR)
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(item);
+			if (staticActor._0024EFC() == Rarity.Rarity_SSR)
 			{
-				num += staticActor._0024FbC();
+				num += staticActor._0024BFC();
 			}
 		}
 		ConfigDataCliqueChallengeEventInfo configDataCliqueChallengeEventInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(configDataCliqueChallengeLevelInfo.EventId);

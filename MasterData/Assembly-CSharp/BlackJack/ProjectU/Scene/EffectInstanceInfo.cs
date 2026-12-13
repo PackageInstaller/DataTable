@@ -64,7 +64,7 @@ public class EffectInstanceInfo : ClassPoolObj
 		m_isShow = false;
 		if (Effect != null)
 		{
-			Singleton<ParticleManager>.Instance._0024zob(Effect);
+			Singleton<ParticleManager>.Instance._0024COb(Effect);
 			Effect = null;
 		}
 	}

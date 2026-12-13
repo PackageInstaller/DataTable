@@ -87,7 +87,7 @@ public class CommandLineModuleSetting : CommandLineModule
 		QualityManager.EQuality currentQuality = (QualityManager.EQuality)int.Parse(_1[2]);
 		QualityManager.EQuality currentQuality2 = Singleton<QualityManager>.Instance.CurrentQuality;
 		Singleton<QualityManager>.Instance.CurrentQuality = currentQuality;
-		Singleton<QualityManager>.Instance._0024ROb();
+		Singleton<QualityManager>.Instance._0024vOb();
 		CommandLineCore.Print($"QualitySetting: From {currentQuality2} To {Singleton<QualityManager>.Instance.CurrentQuality}");
 	}
 
@@ -117,7 +117,7 @@ public class CommandLineModuleSetting : CommandLineModule
 			if (!Singleton<BattleManager>.HasInstance && BattleLocalManager.Instance != null)
 			{
 				BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-				BattleLocal battleLocal = BattleLocal._0024ceb((((ProjectUPlayerContext)PlayerContextBase.GetInstance()).GamePlayer as GamePlayer)._0024gfd(), mainBattle._0024mwA());
+				BattleLocal battleLocal = BattleLocal._0024Deb((((ProjectUPlayerContext)PlayerContextBase.GetInstance()).GamePlayer as GamePlayer)._0024iJd(), mainBattle._0024NwA());
 				BattleLocalManager.Instance.Save2Local(battleLocal);
 			}
 		}
@@ -130,7 +130,7 @@ public class CommandLineModuleSetting : CommandLineModule
 	private void TestSensitiveWord(string[] _1)
 	{
 		string text = _1[2];
-		HashSet<string> hashSet = Singleton<SensitiveWordManager>.Instance._0024mdb(null, text);
+		HashSet<string> hashSet = Singleton<SensitiveWordManager>.Instance._0024Ndb(null, text);
 		string text2 = "";
 		foreach (string item in hashSet)
 		{
@@ -151,14 +151,14 @@ public class CommandLineModuleSetting : CommandLineModule
 		string s2 = _1[3];
 		int num = int.Parse(s);
 		int num2 = int.Parse(s2);
-		Singleton<RedPointSystem>.Instance._0024npb((RedPointSystem.E_UIList)num, num2);
+		Singleton<RedPointSystem>.Instance._0024Qpb((RedPointSystem.E_UIList)num, num2);
 	}
 
 	private void Redpoint_Full(string[] _1)
 	{
 		int num = int.Parse(_1[2]);
 		int num2 = int.Parse(_1[_1.Length - 1]);
-		string format = Singleton<RedPointSystem>.Instance._0024opb((RedPointSystem.E_UIList)num);
+		string format = Singleton<RedPointSystem>.Instance._0024Rpb((RedPointSystem.E_UIList)num);
 		List<string> list = new List<string>();
 		if (_1.Length > 4)
 		{
@@ -169,7 +169,7 @@ public class CommandLineModuleSetting : CommandLineModule
 		}
 		object[] args = list.ToArray();
 		string text = string.Format(format, args);
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, num2);
+		Singleton<RedPointSystem>.Instance._0024ppb(text, num2);
 	}
 
 	private void UploadCB(bool _1)
@@ -200,11 +200,11 @@ public class CommandLineModuleSetting : CommandLineModule
 		int num = int.Parse(_1[2]);
 		if (num == 0)
 		{
-			Singleton<QualityManager>.Instance._0024uOb(_1: false);
+			Singleton<QualityManager>.Instance._0024XOb(_1: false);
 		}
 		else
 		{
-			Singleton<QualityManager>.Instance._0024uOb(_1: true);
+			Singleton<QualityManager>.Instance._0024XOb(_1: true);
 		}
 		CommandLineCore.Print($"EHF:  To {num}");
 	}
@@ -212,56 +212,20 @@ public class CommandLineModuleSetting : CommandLineModule
 	private void ChangeQualityResolution(string[] _1)
 	{
 		int num = int.Parse(_1[2]);
-		Singleton<QualityManager>.Instance._0024wOb((QualityManager.EResolution)num);
+		Singleton<QualityManager>.Instance._0024ZOb((QualityManager.EResolution)num);
 		CommandLineCore.Print($"Resolution:  To {num}");
 	}
 
 	private void EnableFSR(string[] _1)
 	{
-		int num = int.Parse(_1[2]);
-		Singleton<QualityManager>.Instance.FSR = num == 1;
-		Singleton<QualityManager>.Instance._0024wOb(Singleton<QualityManager>.Instance.CurrentResolution, _1: true);
-		CommandLineCore.Print($"FSR:  To {num}");
+		int.Parse(_1[2]);
+		CommandLineCore.Print($"PC端禁止启用FSR。");
 	}
 
 	private void ChangeFSRQuality(string[] _1)
 	{
-		int num = int.Parse(_1[2]);
-		if (num > -2 && num < 5)
-		{
-			switch (num)
-			{
-			case 0:
-				FsrRender.m_gmTestGrade = FSRGrade.None;
-				CommandLineCore.Print($"FSRQaulity:  To None");
-				break;
-			case 1:
-				FsrRender.m_gmTestGrade = FSRGrade.Ultra_Quality;
-				CommandLineCore.Print($"FSRQaulity:  To Ultra_Quality");
-				break;
-			case 2:
-				FsrRender.m_gmTestGrade = FSRGrade.Quality;
-				CommandLineCore.Print($"FSRQaulity:  To Quality");
-				break;
-			case 3:
-				FsrRender.m_gmTestGrade = FSRGrade.Balanced;
-				CommandLineCore.Print($"FSRQaulity:  To Balanced");
-				break;
-			case 4:
-				FsrRender.m_gmTestGrade = FSRGrade.Performance;
-				CommandLineCore.Print($"FSRQaulity:  To Performance");
-				break;
-			default:
-				FsrRender.m_gmTestGrade = FSRGrade.None;
-				CommandLineCore.Print($"FSRQaulity:  To 客户端逻辑中设置的值");
-				break;
-			}
-			Singleton<QualityManager>.Instance._0024wOb(Singleton<QualityManager>.Instance.CurrentResolution, _1: true);
-		}
-		else
-		{
-			CommandLineCore.Print($"命令参数不对，只能输入0，1，2，3，4。");
-		}
+		int.Parse(_1[2]);
+		CommandLineCore.Print($"PC端禁止启用FSR。");
 	}
 
 	private void ChangeAA(string[] _1)
@@ -272,8 +236,8 @@ public class CommandLineModuleSetting : CommandLineModule
 		{
 			if (num == 1)
 			{
-				component.antialiasingMode = PostProcessLayer.Antialiasing.SubpixelMorphologicalAntialiasing;
-				CommandLineCore.Print($"AAType:  To SMAA");
+				component.antialiasingMode = PostProcessLayer.Antialiasing.TemporalAntialiasing;
+				CommandLineCore.Print($"AAType:  To TAA");
 			}
 			else
 			{
@@ -286,7 +250,7 @@ public class CommandLineModuleSetting : CommandLineModule
 	private void ChangeQualityGameObjectAndMaterial(string[] _1)
 	{
 		int num = int.Parse(_1[2]);
-		Singleton<EventManager>.Instance._0024sNb(EventID.Quality_Change, num);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Quality_Change, num);
 		CommandLineCore.Print($"GameObjectAndMaterial:  To {num}");
 	}
 
@@ -297,7 +261,7 @@ public class CommandLineModuleSetting : CommandLineModule
 		CommandLineCore.Print($"Android CPU Count:  {SystemInfo.processorCount}");
 		CommandLineCore.Print($"Android CPU Freq:  {SystemInfo.processorFrequency}");
 		CommandLineCore.Print($"Android Memory:  {SystemInfo.systemMemorySize}");
-		CommandLineCore.Print($"Device Rating:  {DeviceInfoRatingHelper._0024iNb()}");
+		CommandLineCore.Print($"Device Rating:  {DeviceInfoRatingHelper._0024LNb()}");
 	}
 
 	private void SetSH(string[] _1)

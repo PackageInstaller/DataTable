@@ -48,25 +48,25 @@ public class SBSectReputationSummaryItemUIController : ScrollItemBaseUIControlle
 
 	public void UpdateItem(ILBGamePlayerProcessingMissionBase _1)
 	{
-		m_missionConfigId = _1._0024GBe();
-		int num = _1._0024iBe();
-		int num2 = _1._0024HBe();
-		bool flag = _1._0024hBe();
-		UpdateInfo(_1._0024FBe(), num2, num, _1: false, flag);
+		m_missionConfigId = _1._0024SHe();
+		int num = _1._0024uHe();
+		int num2 = _1._0024THe();
+		bool flag = _1._0024tHe();
+		UpdateInfo(_1._0024RHe(), num2, num, _1: false, flag);
 	}
 
 	public void UpdateItem(ConfigDataMissionInfo _1)
 	{
 		m_missionConfigId = _1.ID;
-		int num = _1._0024Pjb(0);
+		int num = _1._0024tjb(0);
 		UpdateInfo(_1, num, num, true, false);
 	}
 
 	private void UpdateInfo(ConfigDataMissionInfo _1, int _1, int _1, bool _1, bool _1)
 	{
-		m_descText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		m_tag.SetActiveSafely(_1.MissionType == MissionType.MissionType_SBSectReputationWeekly);
-		int num = GameStaticVar.gamePlayer._0024bSD(_1.ID);
+		int num = GameStaticVar.gamePlayer._0024SXD(_1.ID);
 		m_tempList.Clear();
 		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(num, m_tempList);
 		m_rewardParent.SetActiveSafely(m_tempList.Count > 0);

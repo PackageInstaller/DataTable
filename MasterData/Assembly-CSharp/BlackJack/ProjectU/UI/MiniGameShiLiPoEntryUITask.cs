@@ -175,10 +175,10 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 	{
 		if (!m_activityIsOpen)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024JvD();
+		int num = m_playerContext.GamePlayer._0024bAe();
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 		if (num < value)
 		{
@@ -187,7 +187,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NewYearChallgeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NewYearChallgeLimit));
 		}
 	}
 
@@ -214,7 +214,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		GetXianJianActivityState();
 		if (m_activityIsOpen)
 		{
-			int num = m_playerContext.GamePlayer._0024JvD();
+			int num = m_playerContext.GamePlayer._0024bAe();
 			int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 			m_mainController.UpdateGameNumTxt(value - num, value);
 		}
@@ -247,15 +247,15 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 
 	private void UpdateAchievementViewData()
 	{
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024TRD(MissionType.MissionType_ShilipoGame).ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_ShilipoGame).ToList();
 		foreach (ILBGamePlayerProcessingMissionBase item in list)
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
-				Debug.Log($"可领取成就： {ConfigDataUtils._0024kGb(item._0024FBe().TitleStrKey)}");
+				Debug.Log($"可领取成就： {ConfigDataUtils._0024MGb(item._0024RHe().TitleStrKey)}");
 			}
 		}
-		List<int> list2 = m_playerContext.GamePlayer._0024uRD().ToList();
+		List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
 		Debug.Log(list.Count.ToString());
 		m_mainController.UpdateAchievementView(list, list2);
 		Debug.Log(list.Count.ToString());
@@ -271,7 +271,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 
 	private void GetXianJianActivityState()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_ShilipoGame);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_ShilipoGame);
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.Log("仙剑活动 is null");
@@ -279,7 +279,7 @@ public class MiniGameShiLiPoEntryUITask(string _1) : UITask(typeof(MiniGameShiLi
 		}
 		else
 		{
-			m_activityIsOpen = iLBOperationalActivityBase._0024JCe(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024iCe(m_playerContext.GetCurrServerTime());
+			m_activityIsOpen = iLBOperationalActivityBase._0024VIe(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024uIe(m_playerContext.GetCurrServerTime());
 		}
 	}
 }

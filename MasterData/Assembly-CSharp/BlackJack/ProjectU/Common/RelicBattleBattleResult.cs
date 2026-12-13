@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class RelicBattleBattleResult
 {
 	[CompilerGenerated]
-	private int _0024coA;
+	private int _0024MOA;
 
 	[CompilerGenerated]
-	private bool _0024CoA;
+	private bool _0024nOA;
 
 	[CompilerGenerated]
-	private readonly List<BagItem> _0024doA;
+	private readonly List<BagItem> _0024NOA;
 
 	[CompilerGenerated]
-	private List<int> _0024DoA;
+	private List<int> _0024oOA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024eoA;
+	private BattleResultStatInfo _0024OOA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024coA;
+			return _0024MOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024coA = value;
+			_0024MOA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class RelicBattleBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024CoA;
+			return _0024nOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CoA = value;
+			_0024nOA = value;
 		}
 	}
 
@@ -53,7 +53,7 @@ public class RelicBattleBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024doA;
+			return _0024NOA;
 		}
 	}
 
@@ -62,12 +62,12 @@ public class RelicBattleBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024DoA;
+			return _0024oOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DoA = value;
+			_0024oOA = value;
 		}
 	}
 
@@ -76,18 +76,18 @@ public class RelicBattleBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024eoA;
+			return _0024OOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eoA = value;
+			_0024OOA = value;
 		}
 	}
 
 	public RelicBattleBattleResult()
 	{
 		AchievementIds = new List<int>();
-		_0024doA = new List<BagItem>();
+		_0024NOA = new List<BagItem>();
 	}
 }

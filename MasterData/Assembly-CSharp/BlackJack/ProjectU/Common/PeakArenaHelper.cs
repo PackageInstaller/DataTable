@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class PeakArenaHelper
 {
-	private static readonly Dictionary<int, int> _0024mLA = new Dictionary<int, int>
+	private static readonly Dictionary<int, int> _0024WmA = new Dictionary<int, int>
 	{
 		{ 256, 1 },
 		{ 128, 2 },
@@ -20,7 +20,7 @@ public static class PeakArenaHelper
 		{ 2, 8 }
 	};
 
-	private static readonly int[] _0024MLA = new int[128]
+	private static readonly int[] _0024xmA = new int[128]
 	{
 		7, 8, 9, 10, 13, 14, 15, 16, 21, 22,
 		23, 24, 27, 28, 29, 30, 37, 38, 39, 40,
@@ -37,7 +37,7 @@ public static class PeakArenaHelper
 		239, 240, 241, 242, 245, 246, 247, 248
 	};
 
-	private static readonly int[] _0024nLA = new int[64]
+	private static readonly int[] _0024XmA = new int[64]
 	{
 		6, 11, 12, 17, 20, 25, 26, 31, 36, 41,
 		42, 47, 50, 55, 56, 61, 68, 73, 74, 79,
@@ -48,7 +48,7 @@ public static class PeakArenaHelper
 		238, 243, 244, 249
 	};
 
-	private static readonly int[] _0024NLA = new int[32]
+	private static readonly int[] _0024ymA = new int[32]
 	{
 		5, 18, 19, 32, 35, 48, 49, 62, 67, 80,
 		81, 94, 97, 110, 111, 124, 131, 144, 145, 158,
@@ -56,33 +56,33 @@ public static class PeakArenaHelper
 		237, 250
 	};
 
-	private static readonly int[] _0024oLA = new int[16]
+	private static readonly int[] _0024YmA = new int[16]
 	{
 		4, 33, 34, 63, 66, 95, 96, 125, 130, 159,
 		160, 189, 192, 221, 222, 251
 	};
 
-	private static readonly int[] _0024OLA = new int[8] { 3, 64, 65, 126, 129, 190, 191, 252 };
+	private static readonly int[] _0024zmA = new int[8] { 3, 64, 65, 126, 129, 190, 191, 252 };
 
-	private static readonly int[] _0024pLA = new int[4] { 2, 127, 128, 253 };
+	private static readonly int[] _0024ZmA = new int[4] { 2, 127, 128, 253 };
 
-	private static readonly int[] _0024PLA = new int[2] { 1, 254 };
+	private static readonly int[] _0024aMA = new int[2] { 1, 254 };
 
-	private static readonly int[] _0024qLA = new int[1];
+	private static readonly int[] _0024AMA = new int[1];
 
-	private static readonly Dictionary<int, int[]> _0024QLA = new Dictionary<int, int[]>
+	private static readonly Dictionary<int, int[]> _0024bMA = new Dictionary<int, int[]>
 	{
-		{ 1, _0024MLA },
-		{ 2, _0024nLA },
-		{ 3, _0024NLA },
-		{ 4, _0024oLA },
-		{ 5, _0024OLA },
-		{ 6, _0024pLA },
-		{ 7, _0024PLA },
-		{ 8, _0024qLA }
+		{ 1, _0024xmA },
+		{ 2, _0024XmA },
+		{ 3, _0024ymA },
+		{ 4, _0024YmA },
+		{ 5, _0024zmA },
+		{ 6, _0024ZmA },
+		{ 7, _0024aMA },
+		{ 8, _0024AMA }
 	};
 
-	public static int _0024yjb(DateTime _1)
+	public static int _0024BJb(DateTime _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataPeakArenaSeasonInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaSeasonInfo())
 		{
@@ -95,7 +95,7 @@ public static class PeakArenaHelper
 		return -1;
 	}
 
-	public static int _0024Yjb(DateTime _1)
+	public static int _0024cJb(DateTime _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataPeakArenaSeasonInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaSeasonInfo())
 		{
@@ -108,7 +108,7 @@ public static class PeakArenaHelper
 		return -1;
 	}
 
-	public static int _0024zjb(DateTime _1)
+	public static int _0024CJb(DateTime _1)
 	{
 		int result = -1;
 		DateTime dateTime = DateTime.MinValue;
@@ -125,12 +125,12 @@ public static class PeakArenaHelper
 		return result;
 	}
 
-	public static bool _0024Zjb(DateTime _1, DateTime _1)
+	public static bool _0024dJb(DateTime _1, DateTime _1)
 	{
 		return _1.StartOfWeek(DayOfWeek.Monday) != _1.StartOfWeek(DayOfWeek.Monday);
 	}
 
-	public static ConfigDataPeakArenaSeasonInfo _0024aJb(DateTime _1)
+	public static ConfigDataPeakArenaSeasonInfo _0024DJb(DateTime _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataPeakArenaSeasonInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaSeasonInfo())
 		{
@@ -143,9 +143,9 @@ public static class PeakArenaHelper
 		return null;
 	}
 
-	public static bool _0024AJb(DateTime _1)
+	public static bool _0024eJb(DateTime _1)
 	{
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024aJb(_1);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024DJb(_1);
 		if (configDataPeakArenaSeasonInfo == null)
 		{
 			return true;
@@ -153,9 +153,9 @@ public static class PeakArenaHelper
 		return configDataPeakArenaSeasonInfo.StartDate.AddDays(configDataPeakArenaSeasonInfo.PointRaceWeeks * 7) <= _1;
 	}
 
-	public static int _0024bJb(DateTime _1)
+	public static int _0024EJb(DateTime _1)
 	{
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024aJb(_1);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024DJb(_1);
 		if (configDataPeakArenaSeasonInfo == null)
 		{
 			return -1;
@@ -195,9 +195,9 @@ public static class PeakArenaHelper
 		return 0;
 	}
 
-	public static DateTime _0024BJb(DateTime _1, int _1)
+	public static DateTime _0024fJb(DateTime _1, int _1)
 	{
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024aJb(_1);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024DJb(_1);
 		if (configDataPeakArenaSeasonInfo == null)
 		{
 			return DateTime.MaxValue;
@@ -216,12 +216,12 @@ public static class PeakArenaHelper
 		};
 	}
 
-	public static bool _0024cJb(this string _1)
+	public static bool _0024FJb(this string _1)
 	{
 		return !string.IsNullOrEmpty(_1);
 	}
 
-	public static bool _0024CJb(this string _1)
+	public static bool _0024gJb(this string _1)
 	{
 		if (!string.IsNullOrEmpty(_1))
 		{
@@ -230,7 +230,7 @@ public static class PeakArenaHelper
 		return false;
 	}
 
-	public static int _0024dJb(int _1, bool _1)
+	public static int _0024GJb(int _1, bool _1)
 	{
 		if (_1)
 		{
@@ -247,7 +247,7 @@ public static class PeakArenaHelper
 		return MiscExtensions.Pow(2, 8 - _1 + 1);
 	}
 
-	public static ConfigDataPeakArenaSeasonInfo _0024DJb(DateTime _1)
+	public static ConfigDataPeakArenaSeasonInfo _0024hJb(DateTime _1)
 	{
 		TimeSpan timeSpan = TimeSpan.MaxValue;
 		ConfigDataPeakArenaSeasonInfo result = null;
@@ -266,7 +266,7 @@ public static class PeakArenaHelper
 		return result;
 	}
 
-	public static ConfigDataPeakArenaSeasonInfo _0024eJb(DateTime _1)
+	public static ConfigDataPeakArenaSeasonInfo _0024HJb(DateTime _1)
 	{
 		TimeSpan timeSpan = TimeSpan.MaxValue;
 		ConfigDataPeakArenaSeasonInfo result = null;
@@ -285,9 +285,9 @@ public static class PeakArenaHelper
 		return result;
 	}
 
-	public static bool _0024EJb(this ConfigDataPeakArenaSeasonInfo _1, int _1, DateTime _1)
+	public static bool _0024iJb(this ConfigDataPeakArenaSeasonInfo _1, int _1, DateTime _1)
 	{
-		DebugUtility._0024Odb("SetCurrentPlayOffStartTime, stage:{0}, time:{1}", _1, _1);
+		DebugUtility._0024qdb("SetCurrentPlayOffStartTime, stage:{0}, time:{1}", _1, _1);
 		switch (_1)
 		{
 		case 256:
@@ -353,30 +353,30 @@ public static class PeakArenaHelper
 		return true;
 	}
 
-	public static int _0024fJb(int _1)
+	public static int _0024IJb(int _1)
 	{
-		if (_0024mLA.TryGetValue(_1, out var value))
+		if (_0024WmA.TryGetValue(_1, out var value))
 		{
 			return value;
 		}
-		DebugUtility._0024Pdb("GetPlayOffRoundByStage, Invalid stage {0}", _1);
+		DebugUtility._0024rdb("GetPlayOffRoundByStage, Invalid stage {0}", _1);
 		return -1;
 	}
 
-	public static int _0024FJb(int _1)
+	public static int _0024jJb(int _1)
 	{
-		foreach (KeyValuePair<int, int> item in _0024mLA)
+		foreach (KeyValuePair<int, int> item in _0024WmA)
 		{
 			if (item.Value == _1)
 			{
 				return item.Key;
 			}
 		}
-		DebugUtility._0024Pdb("GetRankByRound, Invalid round {0}", _1);
+		DebugUtility._0024rdb("GetRankByRound, Invalid round {0}", _1);
 		return -1;
 	}
 
-	public static int _0024gJb(PeakArenaGlobalSeasonInfo _1, string _1)
+	public static int _0024JJb(PeakArenaGlobalSeasonInfo _1, string _1)
 	{
 		PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo = _1.MatchupInfos.FirstOrDefault((PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo2) =>
 		{
@@ -390,14 +390,14 @@ public static class PeakArenaHelper
 		{
 			return 0;
 		}
-		return _0024GJb(peakArenaPlayOffMatchupInfo, _1, _1);
+		return _0024kJb(peakArenaPlayOffMatchupInfo, _1, _1);
 	}
 
-	private static int _0024GJb(PeakArenaPlayOffMatchupInfo _1, PeakArenaGlobalSeasonInfo _1, string _1)
+	private static int _0024kJb(PeakArenaPlayOffMatchupInfo _1, PeakArenaGlobalSeasonInfo _1, string _1)
 	{
-		if (!_1.WinnerId._0024cJb())
+		if (!_1.WinnerId._0024FJb())
 		{
-			return _0024FJb(_1.Round);
+			return _0024jJb(_1.Round);
 		}
 		if (_1.Round == 8 && _1.WinnerId == _1)
 		{
@@ -405,24 +405,24 @@ public static class PeakArenaHelper
 		}
 		if (_1.WinnerId == _1)
 		{
-			return _0024GJb(_1.MatchupInfos.get_Item(_1.NextMatchupId), _1, _1);
+			return _0024kJb(_1.MatchupInfos.get_Item(_1.NextMatchupId), _1, _1);
 		}
-		return _0024FJb(_1.Round);
+		return _0024jJb(_1.Round);
 	}
 
-	public static int _0024hJb(int _1)
+	public static int _0024KJb(int _1)
 	{
-		int num = _0024HJb(_1);
+		int num = _0024lJb(_1);
 		if (num > 0)
 		{
-			return _0024FJb(num);
+			return _0024jJb(num);
 		}
 		return 0;
 	}
 
-	public static int _0024HJb(int _1)
+	public static int _0024lJb(int _1)
 	{
-		foreach (KeyValuePair<int, int[]> item in _0024QLA)
+		foreach (KeyValuePair<int, int[]> item in _0024bMA)
 		{
 			if (Array.IndexOf(item.Value, _1) >= 0)
 			{
@@ -432,7 +432,7 @@ public static class PeakArenaHelper
 		return 0;
 	}
 
-	private static DateTime _0024iJb(ConfigDataPeakArenaSeasonInfo _1, int _1)
+	private static DateTime _0024LJb(ConfigDataPeakArenaSeasonInfo _1, int _1)
 	{
 		DateTime result = DateTime.MinValue;
 		switch (_1)
@@ -465,19 +465,19 @@ public static class PeakArenaHelper
 		return result;
 	}
 
-	public static bool _0024IJb(DateTime _1, int _1)
+	public static bool _0024mJb(DateTime _1, int _1)
 	{
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024aJb(_1);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024DJb(_1);
 		if (configDataPeakArenaSeasonInfo == null)
 		{
 			return false;
 		}
-		int num = _0024fJb(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaStakeStartRound));
+		int num = _0024IJb(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaStakeStartRound));
 		if (_1 < num)
 		{
 			return false;
 		}
-		DateTime dateTime = _0024iJb(configDataPeakArenaSeasonInfo, _1);
+		DateTime dateTime = _0024LJb(configDataPeakArenaSeasonInfo, _1);
 		if (dateTime == DateTime.MinValue)
 		{
 			return false;
@@ -494,19 +494,19 @@ public static class PeakArenaHelper
 		return false;
 	}
 
-	public static bool _0024jJb(DateTime _1)
+	public static bool _0024MJb(DateTime _1)
 	{
-		int num = _0024JJb(_1);
+		int num = _0024nJb(_1);
 		if (num <= 0)
 		{
 			return false;
 		}
-		return _0024IJb(_1, num);
+		return _0024mJb(_1, num);
 	}
 
-	public static int _0024JJb(DateTime _1)
+	public static int _0024nJb(DateTime _1)
 	{
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024aJb(_1);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = _0024DJb(_1);
 		if (configDataPeakArenaSeasonInfo == null)
 		{
 			return -1;
@@ -547,7 +547,7 @@ public static class PeakArenaHelper
 		return 0;
 	}
 
-	public static ArenaKnockoutsGroupType _0024kJb(PeakArenaGlobalSeasonInfo _1, PeakArenaPlayOffMatchupInfo _1)
+	public static ArenaKnockoutsGroupType _0024NJb(PeakArenaGlobalSeasonInfo _1, PeakArenaPlayOffMatchupInfo _1)
 	{
 		if (_1.Round >= 5)
 		{
@@ -590,13 +590,13 @@ public static class PeakArenaHelper
 		return ArenaKnockoutsGroupType.GroupNone;
 	}
 
-	public static string _0024KJb(ArenaKnockoutsGroupType _1)
+	public static string _0024oJb(ArenaKnockoutsGroupType _1)
 	{
 		string result = "";
 		switch (_1)
 		{
 		case ArenaKnockoutsGroupType.Finals:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOff2);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOff2);
 			break;
 		case ArenaKnockoutsGroupType.GroupA:
 			result = "A";
@@ -650,7 +650,7 @@ public static class PeakArenaHelper
 		return result;
 	}
 
-	public static bool _0024lJb(this PeakArenaGlobalSeasonInfo _1, int _1, string _1)
+	public static bool _0024OJb(this PeakArenaGlobalSeasonInfo _1, int _1, string _1)
 	{
 		foreach (PeakArenaPlayOffMatchupInfo item in _1.MatchupInfos.FindAll((PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo) => peakArenaPlayOffMatchupInfo.Round == _1))
 		{
@@ -662,7 +662,7 @@ public static class PeakArenaHelper
 		return false;
 	}
 
-	public static bool _0024LJb(this PeakArenaGlobalSeasonInfo _1, int _1, string _1, string _1, out int _1)
+	public static bool _0024pJb(this PeakArenaGlobalSeasonInfo _1, int _1, string _1, string _1, out int _1)
 	{
 		PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo = _1.MatchupInfos.Find((PeakArenaPlayOffMatchupInfo peakArenaPlayOffMatchupInfo2) => peakArenaPlayOffMatchupInfo2.MatchupId == _1);
 		if (peakArenaPlayOffMatchupInfo == null)
@@ -685,7 +685,7 @@ public static class PeakArenaHelper
 			_1 = 8953;
 			return false;
 		}
-		if (_1._0024lJb(peakArenaPlayOffMatchupInfo.Round, _1))
+		if (_1._0024OJb(peakArenaPlayOffMatchupInfo.Round, _1))
 		{
 			_1 = 8955;
 			return false;
@@ -694,7 +694,7 @@ public static class PeakArenaHelper
 		return true;
 	}
 
-	public static bool _0024mJb(this PeakArenaPlayOffMatchupInfo _1)
+	public static bool _0024PJb(this PeakArenaPlayOffMatchupInfo _1)
 	{
 		if (_1.BattleInfos.Count > 0)
 		{

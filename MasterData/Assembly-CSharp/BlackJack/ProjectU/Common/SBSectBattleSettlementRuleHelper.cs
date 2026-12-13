@@ -7,7 +7,7 @@ public class SBSectBattleSettlementRuleHelper
 {
 	public const int MainCityId = 1;
 
-	public static void _0024rlb(int _1, int _1, int _1, out bool _1, out int _1)
+	public static void _0024Ulb(int _1, int _1, int _1, out bool _1, out int _1)
 	{
 		_1 = false;
 		_1 = 0;

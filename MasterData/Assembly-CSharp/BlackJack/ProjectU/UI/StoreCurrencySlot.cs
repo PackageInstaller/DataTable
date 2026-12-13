@@ -35,7 +35,7 @@ public class StoreCurrencySlot : UIControllerBase, IPointerClickHandler, IEventS
 	public void ShowCurrency(CurrencyType _1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		m_txtValue.text = playerContext.GamePlayer._0024BeD(_1).ToString();
+		m_txtValue.text = playerContext.GamePlayer._0024ajD(_1).ToString();
 		ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataCurrencyInfo.Type2Data.get_Item(_1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCurrencyInfo.ID);
 		if (configDataItemInfo != null)
@@ -63,7 +63,7 @@ public class StoreCurrencySlot : UIControllerBase, IPointerClickHandler, IEventS
 				ShowCurrency((CurrencyType)_1);
 				return;
 			}
-			int num = GameStaticVar.gamePlayer._0024MOd(_1, configDataItemInfo.ItemType);
+			int num = GameStaticVar.gamePlayer._0024Qtd(_1, configDataItemInfo.ItemType);
 			m_txtValue.text = num.ToString();
 			m_imgIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 			m_btnAdd.SetActiveSafely(_1: false);
@@ -77,7 +77,7 @@ public class StoreCurrencySlot : UIControllerBase, IPointerClickHandler, IEventS
 		if (_1 == m_curCurrencytp)
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			m_txtValue.text = playerContext.GamePlayer._0024BeD(m_curCurrencytp).ToString();
+			m_txtValue.text = playerContext.GamePlayer._0024ajD(m_curCurrencytp).ToString();
 		}
 	}
 

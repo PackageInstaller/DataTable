@@ -63,7 +63,7 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_bt.onClick.AddListener(OnClickCb);
-		Singleton<EventManager>.Instance._0024nNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
 		GameStaticVar.playerContext.EventOnHomeBuildingUpgradeCancelAck += PlayerContextOnEventOnHomeBuildingUpgradeCancelAck;
 	}
 
@@ -84,7 +84,7 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 		{
 			GameStaticVar.playerContext.EventOnHomeBuildingUpgradeCancelAck -= PlayerContextOnEventOnHomeBuildingUpgradeCancelAck;
 		}
-		Singleton<EventManager>.Instance._0024PNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
 		GoAction = null;
 	}
 
@@ -102,7 +102,7 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 
 	public void UpdateStatus()
 	{
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(HomeBuildingType);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(HomeBuildingType);
 		if (m_homeBuilding == null)
 		{
 			Debug.LogWarning("HomeUpgradeBtnUIController type: " + HomeBuildingType.ToString() + " is null !!!");
@@ -132,7 +132,7 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 		{
 			text = "Normal";
 			int  = 0;
-			if (GameStaticVar.gamePlayer._0024IVD(m_homeBuilding.GetId(), out ))
+			if (GameStaticVar.gamePlayer._0024abe(m_homeBuilding.GetId(), out ))
 			{
 				text = "Upgrade";
 			}
@@ -149,7 +149,7 @@ public class HomeUpgradeBtnUIController : UIControllerBase
 	private void UpdateRedPoint()
 	{
 		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024IVD(m_homeBuilding.GetId(), out );
+		bool flag = GameStaticVar.gamePlayer._0024abe(m_homeBuilding.GetId(), out );
 		m_redMark.SetActiveSafely(flag);
 	}
 

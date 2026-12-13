@@ -93,7 +93,7 @@ public class UnchartedTrainItemUIController : UIControllerBase
 			}
 			else
 			{
-				m_isUnlocked = GameStaticVar.gamePlayer._0024lpD(UnchartedUIUtility.AdaptGameFunctionType(_1.CopyType), out m_errorCode);
+				m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(UnchartedUIUtility.AdaptGameFunctionType(_1.CopyType), out m_errorCode);
 			}
 		}
 		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", true);
@@ -184,12 +184,12 @@ public class UnchartedTrainItemUIController : UIControllerBase
 				break;
 			case SecretsCopyType.SecretsCopyType_AbyssChallengeNewHard:
 			{
-				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 				text = Math.Max((abyssChallengeRoundInfo != null) ? (ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - abyssChallengeRoundInfo.WeekSweepTimes) : 0, 0).ToString();
 				break;
 			}
 			default:
-				text = Math.Max(GameStaticVar.gamePlayer._0024iSD(m_info.CopyType), 0).ToString();
+				text = Math.Max(GameStaticVar.gamePlayer._0024ZXD(m_info.CopyType), 0).ToString();
 				break;
 			}
 		}

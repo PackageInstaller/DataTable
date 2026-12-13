@@ -54,7 +54,7 @@ public class EightDiagramInBattleTipUIController : UIControllerBase
 	{
 		RefreshAssistLockEffectText();
 		ConfigDataEightDiagramEntryInfo curEntryInfo = EightDiagramUtils.GetCurEntryInfo();
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		for (int i = 0; i < 3; i++)
 		{
 			if (curEntryInfo.LevelList.get_Item(i) == num)
@@ -62,7 +62,7 @@ public class EightDiagramInBattleTipUIController : UIControllerBase
 				m_assistItemList.get_Item(i).RefreshUI(0);
 				continue;
 			}
-			EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024WQd(curEntryInfo.LevelList.get_Item(i));
+			EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(curEntryInfo.LevelList.get_Item(i));
 			if (eightDiagramFightRecord == null)
 			{
 				m_assistItemList.get_Item(i).RefreshUI(0);
@@ -79,8 +79,8 @@ public class EightDiagramInBattleTipUIController : UIControllerBase
 		try
 		{
 			ConfigDataEightDiagramEntryInfo curEntryInfo = EightDiagramUtils.GetCurEntryInfo();
-			int num = GameStaticVar.gamePlayer._0024Gfd(0);
-			int num2 = GameStaticVar.gamePlayer._0024XQd(num).Count((int num4) => num4 != 0);
+			int num = GameStaticVar.gamePlayer._0024IJd(0);
+			int num2 = GameStaticVar.gamePlayer._0024BVd(num).Count((int num4) => num4 != 0);
 			if (num2 == 0)
 			{
 				m_effectText.text = string.Empty;

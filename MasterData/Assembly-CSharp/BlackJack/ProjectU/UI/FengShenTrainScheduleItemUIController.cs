@@ -49,7 +49,7 @@ public class FengShenTrainScheduleItemUIController : UIControllerBase
 			m_image.sprite = AssetUtility.GetSprite(configDataFengShenTrainingInstructionInfo.Icon);
 			string[] array = configDataFengShenTrainingInstructionInfo.Name.Split('·');
 			m_titleText.SetTextSafely((array.Length != 0) ? array[0] : configDataFengShenTrainingInstructionInfo.Name);
-			m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip), UIUtility.GetComplexChineseNumber(configDataFengShenTrainingInstructionInfo.Level)));
+			m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), UIUtility.GetComplexChineseNumber(configDataFengShenTrainingInstructionInfo.Level)));
 		}
 	}
 

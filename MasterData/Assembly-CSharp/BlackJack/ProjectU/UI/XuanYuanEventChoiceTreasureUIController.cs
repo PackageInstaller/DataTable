@@ -94,7 +94,7 @@ public class XuanYuanEventChoiceTreasureUIController : UIControllerBase
 		{
 			return;
 		}
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		ConfigDataClimbTowerGameInfo configDataClimbTowerGameInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(_1);
 		if (climbTowerGame != null && configDataClimbTowerGameInfo != null)
 		{
@@ -104,7 +104,7 @@ public class XuanYuanEventChoiceTreasureUIController : UIControllerBase
 			int num2 = currencyCost?.Count ?? 0;
 			if (null != m_refreshCountTxt)
 			{
-				m_refreshCountTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordCardRefreshTimes), " : " + treasureCardDropRefreshCount);
+				m_refreshCountTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordCardRefreshTimes), " : " + treasureCardDropRefreshCount);
 			}
 			if (null != m_refreshCurrTxt)
 			{

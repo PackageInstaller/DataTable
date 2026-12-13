@@ -143,16 +143,16 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 
 	private void UpdateFaBaoSkillInfo(BattleActorFaBao _1, ISkill _1)
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024tAC()._0024QjC();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024pfC()._0024nNC();
 		if (configDataFaBaoInfo != null)
 		{
-			m_skillName.text = ConfigDataUtils._0024kGb(configDataFaBaoInfo.NameStrKey);
-			m_skillDesc.text = BattleFaBaoHelper.GetFaBaoDescription(_1._0024tAC());
+			m_skillName.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
+			m_skillDesc.text = BattleFaBaoHelper.GetFaBaoDescription(_1._0024pfC());
 		}
-		_1._0024ofC()._0024XjC(out var _2, out var _3);
+		_1._0024KJC()._0024uNC(out var _2, out var _3);
 		if (_3 != null)
 		{
-			m_powerCastText.text = BattleHelper._0024ZUb(_3, _2, FaBaoCustomizeType.SkillConsume).ToString();
+			m_powerCastText.text = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume).ToString();
 		}
 		if (_2 != null)
 		{
@@ -160,9 +160,9 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 			SkillFormType skillFormType2 = _2.CastAreaFormType;
 			Color color = m_skillSelectRangeValue.color;
 			Color color2 = m_skillRangeValue.color;
-			if (_1 is ActorSkillBase actorSkillBase && !actorSkillBase._0024dCA())
+			if (_1 is ActorSkillBase actorSkillBase && !actorSkillBase._0024ACA())
 			{
-				int num = (int)(long)actorSkillBase._0024sdA();
+				int num = (int)(long)actorSkillBase._0024PdA();
 				SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType, num);
 				if (skillFormType != effectFormByAdditionalRange)
 				{
@@ -176,7 +176,7 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 					}
 					skillFormType = effectFormByAdditionalRange;
 				}
-				int num2 = (int)(long)actorSkillBase._0024SdA();
+				int num2 = (int)(long)actorSkillBase._0024qdA();
 				SkillFormType effectFormByAdditionalRange2 = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num2);
 				if (skillFormType2 != effectFormByAdditionalRange2)
 				{
@@ -192,25 +192,25 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 				}
 			}
 			UpdateFaBaoSkillRangeInfo(skillFormType, color, skillFormType2, color2);
-			m_skillTypeValue.text = ConfigDataUtils._0024kGb(_2.SkillTypeDescStrKey);
-			int num3 = BattleHelper._0024ZUb(_3, _2, FaBaoCustomizeType.CoolDown);
-			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+			m_skillTypeValue.text = ConfigDataUtils._0024MGb(_2.SkillTypeDescStrKey);
+			int num3 = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.CoolDown);
+			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 		}
 		UpdateFaBaoSkillProperty(_1);
 	}
 
 	private void UpdateFaBaoSkillInfo(IFaBaoActor _1, ISkill _1)
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024AKd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
 		if (configDataFaBaoInfo != null)
 		{
-			m_skillName.text = ConfigDataUtils._0024kGb(configDataFaBaoInfo.NameStrKey);
+			m_skillName.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
 			m_skillDesc.text = BattleFaBaoHelper.GetFaBaoDescription(_1);
 		}
-		_1._0024XjC(out var _2, out var _3);
+		_1._0024uNC(out var _2, out var _3);
 		if (_3 != null)
 		{
-			m_powerCastText.text = BattleHelper._0024ZUb(_3, _2, FaBaoCustomizeType.SkillConsume).ToString();
+			m_powerCastText.text = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.SkillConsume).ToString();
 		}
 		if (_2 != null)
 		{
@@ -218,9 +218,9 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 			SkillFormType skillFormType2 = _2.CastAreaFormType;
 			Color color = m_skillSelectRangeValue.color;
 			Color color2 = m_skillRangeValue.color;
-			if (_1 is ActorSkillBase actorSkillBase && !actorSkillBase._0024dCA())
+			if (_1 is ActorSkillBase actorSkillBase && !actorSkillBase._0024ACA())
 			{
-				int num = (int)(long)actorSkillBase._0024sdA();
+				int num = (int)(long)actorSkillBase._0024PdA();
 				SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType, num);
 				if (skillFormType != effectFormByAdditionalRange)
 				{
@@ -234,7 +234,7 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 					}
 					skillFormType = effectFormByAdditionalRange;
 				}
-				int num2 = (int)(long)actorSkillBase._0024SdA();
+				int num2 = (int)(long)actorSkillBase._0024qdA();
 				SkillFormType effectFormByAdditionalRange2 = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num2);
 				if (skillFormType2 != effectFormByAdditionalRange2)
 				{
@@ -250,9 +250,9 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 				}
 			}
 			UpdateFaBaoSkillRangeInfo(skillFormType, color, skillFormType2, color2);
-			m_skillTypeValue.text = ConfigDataUtils._0024kGb(_2.SkillTypeDescStrKey);
-			int num3 = BattleHelper._0024ZUb(_3, _2, FaBaoCustomizeType.CoolDown);
-			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+			m_skillTypeValue.text = ConfigDataUtils._0024MGb(_2.SkillTypeDescStrKey);
+			int num3 = BattleHelper._0024evb(_3, _2, FaBaoCustomizeType.CoolDown);
+			m_skillCdValue.text = $"{num3}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 		}
 		UpdateFaBaoSkillProperty(_1);
 	}
@@ -270,7 +270,7 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 			{
 				flag = true;
 				string skillSelectRangeStrKey = item.Value.SkillSelectRangeStrKey;
-				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(skillSelectRangeStrKey), _1);
+				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(skillSelectRangeStrKey), _1);
 				if (flag2)
 				{
 					break;
@@ -280,7 +280,7 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 			{
 				flag2 = true;
 				string skillEffectRangeStrKey = item.Value.SkillEffectRangeStrKey;
-				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(skillEffectRangeStrKey), _1);
+				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(skillEffectRangeStrKey), _1);
 				if (flag)
 				{
 					break;
@@ -291,11 +291,11 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 
 	private void UpdateFaBaoSkillProperty(IPropertiesCalculater _1)
 	{
-		m_hpValueText.text = _1._0024ubC(PropertiesId.PropertiesId_HpMax_F).ToString();
-		m_atValueText.text = _1._0024ubC(PropertiesId.PropertiesId_Attack_F).ToString();
-		m_dfValueText.text = _1._0024ubC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
-		m_mgValueText.text = _1._0024ubC(PropertiesId.PropertiesId_Spirit_F).ToString();
-		m_mdValueText.text = _1._0024ubC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
+		m_hpValueText.text = _1._0024qFC(PropertiesId.PropertiesId_HpMax_F).ToString();
+		m_atValueText.text = _1._0024qFC(PropertiesId.PropertiesId_Attack_F).ToString();
+		m_dfValueText.text = _1._0024qFC(PropertiesId.PropertiesId_PhysicDefend_F).ToString();
+		m_mgValueText.text = _1._0024qFC(PropertiesId.PropertiesId_Spirit_F).ToString();
+		m_mdValueText.text = _1._0024qFC(PropertiesId.PropertiesId_MagicDefend_F).ToString();
 	}
 
 	private void UpdateModuleDesc(ISkill _1)
@@ -304,13 +304,13 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = GameStaticVar.gamePlayer._0024fgD();
+		int num = GameStaticVar.gamePlayer._0024DlD();
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(num);
 		if (configDataGDTribulationEntryInfo == null)
 		{
 			return;
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(configDataGDTribulationEntryInfo.ID);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(configDataGDTribulationEntryInfo.ID);
 		if (gDTribulationEntryInfo == null)
 		{
 			return;
@@ -322,8 +322,8 @@ public class BattleFaBaoSkillDescItemUIController : UIControllerBase
 		}
 		m_moduleDesc.SetActiveSafely(_1: false);
 		StringBuilder stringBuilder = new StringBuilder();
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
-		stringBuilder.Append(ConfigDataUtils._0024kGb(configDataSkillInfo.SkillDescStrKey));
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
+		stringBuilder.Append(ConfigDataUtils._0024MGb(configDataSkillInfo.SkillDescStrKey));
 		stringBuilder.Append("\n");
 		int count = unlockFaBaoSlotIds.Count;
 		int num2 = 0;

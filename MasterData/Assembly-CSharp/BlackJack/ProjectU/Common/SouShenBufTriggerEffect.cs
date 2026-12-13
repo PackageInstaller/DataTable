@@ -7,8 +7,8 @@ public class SouShenBufTriggerEffect : SouShenBufBase
 	{
 	}
 
-	protected override void _0024tQC(BattleEvent _1)
+	protected override void _0024VvC(BattleEvent _1)
 	{
-		m_env._0024HsC(m_conf.P5, m_owner as BattleSouShenCard);
+		m_env._0024kWC(m_conf.P5, m_owner as BattleSouShenCard);
 	}
 }

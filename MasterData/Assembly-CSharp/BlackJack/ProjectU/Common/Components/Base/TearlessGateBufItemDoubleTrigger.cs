@@ -7,12 +7,12 @@ public class TearlessGateBufItemDoubleTrigger : TearlessGateBufBase
 	{
 	}
 
-	public override bool _0024sIe()
+	public override bool _0024epe()
 	{
-		if (!base._0024sIe())
+		if (!base._0024epe())
 		{
 			return false;
 		}
-		return m_env._0024SHe().Next(10000) < Config.P1;
+		return m_env._0024Eoe().Next(10000) < Config.P1;
 	}
 }

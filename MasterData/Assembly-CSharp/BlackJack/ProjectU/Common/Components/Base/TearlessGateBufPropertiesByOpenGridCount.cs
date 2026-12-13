@@ -10,19 +10,19 @@ public class TearlessGateBufPropertiesByOpenGridCount : TearlessGateBufPropertie
 	{
 	}
 
-	protected override bool _0024TIe(PropertiesId _1, out int _1)
+	protected override bool _0024Fpe(PropertiesId _1, out int _1)
 	{
 		_1 = 0;
-		if (_0024dje() != _1)
+		if (_0024ppe() != _1)
 		{
 			return false;
 		}
-		int num = m_env._0024nHe() / Config.P1;
+		int num = m_env._0024zNe() / Config.P1;
 		_1 = Math.Min(num * Config.P3, Config.P4);
 		return true;
 	}
 
-	protected override PropertiesId _0024dje()
+	protected override PropertiesId _0024ppe()
 	{
 		return (PropertiesId)Config.P2;
 	}

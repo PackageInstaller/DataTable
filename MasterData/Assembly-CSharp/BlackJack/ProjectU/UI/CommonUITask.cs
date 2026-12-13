@@ -330,7 +330,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	protected override void UpdateDataCache()
 	{
-		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count();
+		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -449,7 +449,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		if (_1 != null)
 		{
 			UIUtility.FindUITaskWithType<WorldMapUITask>()?.ShowChatContent(_1, _1);
-			Singleton<EventManager>.Instance._0024SNb(EventID.ChatChannelMessage, _1, _1);
+			Singleton<EventManager>.Instance._0024wNb(EventID.ChatChannelMessage, _1, _1);
 		}
 	}
 
@@ -741,7 +741,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		Debug.Log("[Timeline] Event On Open Dialog： " + _1);
 		DialogUITask.StartDialogUITask(_1, DialogCallType.Guide, delegate
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.Timeline_Dialog_Resume);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Timeline_Dialog_Resume);
 		});
 	}
 
@@ -759,12 +759,12 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	{
 		if (PlayerContext != null && PlayerContext.GamePlayer != null)
 		{
-			PlayerContext.GamePlayer._0024eJd(OnPlayerLevelUp);
+			PlayerContext.GamePlayer._0024hod(OnPlayerLevelUp);
 			PlayerContext.EventOnNewMarqueeNtf += PlayerContext_OnNewMarqueeNtf;
 			m_playerContext.EventOnReceiveChatMsg += OnChatInWorldChannelMessageNtf;
 			m_playerContext.EventOnServerDisconnectNtf += OnServerDisconnectNtf;
 			m_playerContext.EventOnTeamInviteNtf += OnTeamInvite;
-			PlayerContext.GamePlayer._0024zJd(OnGameFuncOpen);
+			PlayerContext.GamePlayer._0024cOd(OnGameFuncOpen);
 			PlayerContext.EventOnGameSessionEnterNtf += OnGameSessionEnter;
 			PlayerContext.EventOnArenaBattleInvitedNtf += OnPVPInvite;
 			PlayerContext.EventOnArenaBattleTimeoutNtf += OnArenaBattleTimeoutNtf;
@@ -775,21 +775,21 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			PlayerContext.EventOnPVPLobbyGameStart += OnPVPLobbyGameStartNtf;
 			PlayerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivityNtf;
 			PlayerContext.EventOnSBSectChallengeEndNtf += OnSBSectChallengeEndNtf;
-			PlayerContext.GamePlayer._0024hkd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024hkd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024kOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024kOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
 			PlayerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
-			m_playerContext.GamePlayer._0024iJd(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
 		}
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
-		Singleton<EventManager>.Instance._0024nNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
-		Singleton<EventManager>.Instance._0024nNb<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
-		Singleton<EventManager>.Instance._0024MNb(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
+		Singleton<EventManager>.Instance._0024QNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
+		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024qNb(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		ULRCollectUtils.RegisterEvent();
 	}
 
@@ -797,13 +797,13 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	{
 		if (PlayerContext != null && PlayerContext.GamePlayer != null)
 		{
-			m_playerContext.GamePlayer._0024IJd(PlayerContext_OnEnergyChange);
-			PlayerContext.GamePlayer._0024EJd(OnPlayerLevelUp);
+			m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+			PlayerContext.GamePlayer._0024Hod(OnPlayerLevelUp);
 			PlayerContext.EventOnNewMarqueeNtf -= PlayerContext_OnNewMarqueeNtf;
 			m_playerContext.EventOnReceiveChatMsg -= OnChatInWorldChannelMessageNtf;
 			m_playerContext.EventOnServerDisconnectNtf -= OnServerDisconnectNtf;
 			m_playerContext.EventOnTeamInviteNtf -= OnTeamInvite;
-			PlayerContext.GamePlayer._0024ZJd(OnGameFuncOpen);
+			PlayerContext.GamePlayer._0024COd(OnGameFuncOpen);
 			PlayerContext.EventOnGameSessionEnterNtf -= OnGameSessionEnter;
 			PlayerContext.EventOnArenaBattleInvitedNtf -= OnPVPInvite;
 			PlayerContext.EventOnArenaBattleTimeoutNtf -= OnArenaBattleTimeoutNtf;
@@ -814,19 +814,19 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			PlayerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivityNtf;
 			PlayerContext.EventOnSBSectChallengeEndNtf -= OnSBSectChallengeEndNtf;
 			PlayerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
-			PlayerContext.GamePlayer._0024Hkd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024Hkd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024KOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024KOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024pNb(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
-		Singleton<EventManager>.Instance._0024PNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
-		Singleton<EventManager>.Instance._0024PNb<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024SNb(EventID.StopOutOfBattleUITaskBeforeEntryBattle, BeforeStopOutOfBattleUITask);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Timeline_Dialog_Open, EventOnOpenDialog);
+		Singleton<EventManager>.Instance._0024tNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_NOTIFY_REDPOINT_SUCCESS, NotifyRedPointSuccess);
+		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.SDK_WEBFAQ_CB, OnSdkWebView);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnInitOrResumeUpdateView, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_WEBACTION_SUCCESS, OnWebActionCB);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.SDK_WEBACTION_FAIL, OnWebActionCB);
 		ULRCollectUtils.UnRegisterEvent();
 	}
 
@@ -835,10 +835,10 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		ProjectUPlayerContext playerContext = PlayerContext;
 		if (playerContext != null && playerContext.GamePlayer != null)
 		{
-			PlayerContext.GamePlayer._0024Hkd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024Hkd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024hkd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
-			PlayerContext.GamePlayer._0024hkd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024KOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024KOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024kOd(OnSoulItemChangeCb_AutoMark, ItemType.ItemType_Soul, 0);
+			PlayerContext.GamePlayer._0024kOd(OnSoulItemFullWaring, ItemType.ItemType_Soul, 0);
 		}
 	}
 
@@ -881,10 +881,10 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	public void HandlePlayerLevelUp(int _1, Action _1)
 	{
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024WdD();
+		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024viD();
 		m_mainCtrl.ShowLevelUp(_1);
 		Debug.Log($"当前等级{_1}，当前经验{num}");
-		Singleton<EventManager>.Instance._0024RNb(EventID.Player_OnLevelUp);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Player_OnLevelUp);
 	}
 
 	private void PreLoadAsset(List<string> _1)
@@ -1013,7 +1013,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	private void OnTeamInvite(TeamInviteInfo _1)
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_TeamQuitVoteCD);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TeamQuitVoteCD);
 		_1.TimeOut = GameStaticVar.playerContext.GetCurrServerTime().AddSeconds(num);
 		for (int i = 0; i < m_teamInviteList.Count; i++)
 		{
@@ -1074,13 +1074,13 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 					m_teamInviteList.RemoveAt(0);
 				}
 				m_teamInviteCtrl.SetActiveSafely(_1: false);
-				ISectionTeam sectionTeam = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024zXd();
+				ISectionTeam sectionTeam = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024jCD();
 				if (sectionTeam != null)
 				{
 					TeamReadyUITask.StartTask(null, sectionTeam);
 				}
 				DialogUITask.PauseUITask();
-				Singleton<EventManager>.Instance._0024RNb(EventID.TeamCamp_Enter);
+				Singleton<EventManager>.Instance._0024vNb(EventID.TeamCamp_Enter);
 			}
 			else
 			{
@@ -1125,7 +1125,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	{
 		if (_1 != 0)
 		{
-			Debug.Log($"[OnEventArenaBattleCancelNtf]ErrorCode{_1}:{ConfigDataUtils._0024lGb(_1)}");
+			Debug.Log($"[OnEventArenaBattleCancelNtf]ErrorCode{_1}:{ConfigDataUtils._0024NGb(_1)}");
 		}
 	}
 
@@ -1198,22 +1198,22 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			if (!(task is SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask2))
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask == null");
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.IsNetworkError)
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask.IsNetworkError");
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.Result == 0)
 			{
 				EnterPvpBattle();
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
 			}
 			else
 			{
 				CommonUtility.ShowErrorCodeStringInfo(sendGameSessionInitInfoGetReqNetTask2.Result);
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
 			}
 		};
 		sendGameSessionInitInfoGetReqNetTask.Start();
@@ -1227,22 +1227,22 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			if (!(task is SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask2))
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask == null");
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.IsNetworkError)
 			{
 				Debug.LogError("SendGameSessionInitInfoGetReqNetTask.IsNetworkError");
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, -1, "NetworkError");
 			}
 			else if (sendGameSessionInitInfoGetReqNetTask2.Result == 0)
 			{
 				EnterPvpBattle();
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, 0, string.Empty);
 			}
 			else
 			{
 				CommonUtility.ShowErrorCodeStringInfo(sendGameSessionInitInfoGetReqNetTask2.Result);
-				Singleton<EventManager>.Instance._0024SNb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
+				Singleton<EventManager>.Instance._0024wNb(EventID.PeakArena_OnEnterBattleMsgResult, sendGameSessionInitInfoGetReqNetTask2.Result, "requestGameSessionInfoFail");
 			}
 		};
 		sendGameSessionInitInfoGetReqNetTask.Start();
@@ -1250,18 +1250,18 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	public void OnAddNewOperationalActivityNtf(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() != OperationalActivityType.OperationalActivityType_XianJian)
+		if (_1._0024qIe() != OperationalActivityType.OperationalActivityType_XianJian)
 		{
 			return;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
 		if (operationalActivityParms.Count >= 1)
 		{
 			int p = operationalActivityParms.get_Item(0).P3;
 			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p);
 			if (configDataWorldMapInfo != null)
 			{
-				m_playerContext.GamePlayer._0024krD(p, configDataWorldMapInfo);
+				m_playerContext.GamePlayer._0024BWD(p, configDataWorldMapInfo);
 			}
 		}
 	}
@@ -1269,9 +1269,9 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	protected override void OnReconnectInitEnd()
 	{
 		bool hasInstance = Singleton<BattleManager>.HasInstance;
-		if (m_playerContext.GamePlayer._0024Sfd() && !hasInstance)
+		if (m_playerContext.GamePlayer._0024UJd() && !hasInstance)
 		{
-			ulong num = m_playerContext.GamePlayer._0024Rfd();
+			ulong num = m_playerContext.GamePlayer._0024TJd();
 			Debug.Log("CheckPVPReconnect StarGameSessionInfo GameSessionId:" + num);
 			StarGameSessionInfo(num);
 		}
@@ -1280,7 +1280,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 	private void OnSBSectChallengeEndNtf(bool _1, bool _1, int _1, ulong _1)
 	{
 		Singleton<SBSectAttackResultLocalDataManager>.Instance.Save(_1, _1, _1, _1);
-		Singleton<EventManager>.Instance._0024RNb(EventID.SBSect_ChallengeEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SBSect_ChallengeEnd);
 	}
 
 	public void EnterWorldMap()
@@ -1345,14 +1345,14 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 			Debug.LogError("in OnShowCampActivity, conf Error !");
 			return false;
 		}
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(configDataWorldMapInfo.StartWayPoint);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(configDataWorldMapInfo.StartWayPoint);
 		int firstXianJianEventId = WorldMapUtil.GetFirstXianJianEventId();
 		bool flag = false;
-		if (!m_playerContext.GamePlayer._0024LrD(firstXianJianEventId) && wayPointInfo != null)
+		if (!m_playerContext.GamePlayer._0024dWD(firstXianJianEventId) && wayPointInfo != null)
 		{
 			flag = true;
-			OperationalActivityType operationalActivityType = configDataWorldMapInfo.Type._0024Fnb();
-			if (operationalActivityType != OperationalActivityType.OperationalActivityType_None && m_playerContext.GamePlayer is GamePlayerBase gamePlayerBase && !gamePlayerBase._0024kuD(operationalActivityType))
+			OperationalActivityType operationalActivityType = configDataWorldMapInfo.Type._0024jnb();
+			if (operationalActivityType != OperationalActivityType.OperationalActivityType_None && m_playerContext.GamePlayer is GamePlayerBase gamePlayerBase && !gamePlayerBase._0024BZD(operationalActivityType))
 			{
 				flag = false;
 			}
@@ -1388,7 +1388,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
 					ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-					if (configDataUnrealSeaLevelInfo != null && !PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID) && !OperateActivityUIUtil.IsActivityRunning(OperateActivityUIUtil.GetActivityInfo(_1)))
+					if (configDataUnrealSeaLevelInfo != null && !PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID) && !OperateActivityUIUtil.IsActivityRunning(OperateActivityUIUtil.GetActivityInfo(_1)))
 					{
 						TipWindowUITask.ShowTipWindow(7311, TipWindowUITask.TipType.Normal);
 						return false;
@@ -1415,7 +1415,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	protected override void OnMemoryWarning()
 	{
-		if (!DeviceInfoRatingHelper._0024INb() || Singleton<BattleManager>.HasInstance)
+		if (!DeviceInfoRatingHelper._0024mNb() || Singleton<BattleManager>.HasInstance)
 		{
 			return;
 		}
@@ -1423,7 +1423,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		if (!(realtimeSinceStartup - m_lastLowMemoryUnloadTime < 180f))
 		{
 			m_lastLowMemoryUnloadTime = realtimeSinceStartup;
-			MonoSingleton<UITaskPoolManager>.Instance._0024Aqb();
+			MonoSingleton<UITaskPoolManager>.Instance._0024eqb();
 			if (Singleton<EZ_PoolManager>.HasInstance)
 			{
 				Singleton<EZ_PoolManager>.Instance.ClearUnusedPool();
@@ -1475,10 +1475,10 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 
 	public void EnterBaoQT(UIIntent _1)
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BaoQingTianFirstWayPointId);
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(num);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BaoQingTianFirstWayPointId);
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(num);
 		int firstWayPointEvent = WorldMapUtil.GetHappeningEventIdOnWayPoint(num);
-		if (firstWayPointEvent != 0 && wayPointInfo != null && !m_playerContext.GamePlayer._0024LrD(firstWayPointEvent))
+		if (firstWayPointEvent != 0 && wayPointInfo != null && !m_playerContext.GamePlayer._0024dWD(firstWayPointEvent))
 		{
 			EnterBaoQTMap(_1: true, () =>
 			{
@@ -1525,7 +1525,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(_1, null);
 		Happening happening = Singleton<HappeningManager>.Instance.Happening;
 		happening.Clear();
-		WayPointInfo wayPointInfo = PlayerContext.GamePlayer._0024KrD(_1);
+		WayPointInfo wayPointInfo = PlayerContext.GamePlayer._0024cWD(_1);
 		happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, wayPointEventInfo, wayPointInfo, null, wayPointEventInfo.m_battleSceneId);
 		happening.SetBattleAfter(BattleType.BattleType_WayPointEvent, wayPointEventInfo.m_battleSceneId, wayPointEventInfo.m_dialogInfoAfter, wayPointEventInfo.m_videoAfter);
 		WayPointEventStartNetTask wayPointEventStartNetTask = new WayPointEventStartNetTask(_1, _1);
@@ -1800,7 +1800,7 @@ public class CommonUITask(string _1) : UITask(typeof(CommonUITask).Name)
 		{
 			return;
 		}
-		IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024jXd() : null);
+		IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024tcD() : null);
 		if (enumerable == null || enumerable.Count() < 1)
 		{
 			return;

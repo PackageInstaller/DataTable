@@ -119,7 +119,7 @@ public class XiYouRogueDifficultUITask(string _1) : UITask(typeof(XiYouRogueDiff
 		_ = _1 is UIIntentCustom;
 		if (GameStaticVar.gamePlayer != null)
 		{
-			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 			m_isInterable = xiyouGameInfo == null;
 		}
 	}

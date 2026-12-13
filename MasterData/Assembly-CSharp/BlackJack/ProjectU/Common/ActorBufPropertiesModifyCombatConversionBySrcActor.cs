@@ -10,69 +10,69 @@ public class ActorBufPropertiesModifyCombatConversionBySrcActor : ActorBufProper
 	{
 	}
 
-	protected override bool _0024MgC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (!_0024sgC())
+		if (!_0024OKC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024CgC())
+		if (!_0024zkC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (_1 == _0024hhC())
+		if (_1 == _0024DLC())
 		{
-			_1 = _0024rQ() * (Fix64)_0024RQ() / new Fix64(10000);
+			_1 = _0024QQ() * (Fix64)_0024rQ() / new Fix64(10000);
 			return true;
 		}
 		_1 = Fix64.Zero;
 		return false;
 	}
 
-	protected int _0024QQ()
+	protected int _0024qQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected Fix64 _0024rQ()
+	protected Fix64 _0024QQ()
 	{
 		Fix64 result = Fix64.Zero;
 		if (m_srcActorChar == null)
 		{
 			return result;
 		}
-		if (_0024QQ() == 1)
+		if (_0024qQ() == 1)
 		{
-			result = m_srcActorChar._0024WAC();
+			result = m_srcActorChar._0024SfC();
 		}
-		else if (_0024QQ() == 2)
+		else if (_0024qQ() == 2)
 		{
-			result = m_srcActorChar._0024XAC();
+			result = m_srcActorChar._0024TfC();
 		}
-		else if (_0024QQ() == 3)
+		else if (_0024qQ() == 3)
 		{
-			result = m_srcActorChar._0024ubC(PropertiesId.PropertiesId_Attack_F);
+			result = m_srcActorChar._0024qFC(PropertiesId.PropertiesId_Attack_F);
 		}
-		else if (_0024QQ() == 4)
+		else if (_0024qQ() == 4)
 		{
-			result = m_srcActorChar._0024ubC(PropertiesId.PropertiesId_Spirit_F);
+			result = m_srcActorChar._0024qFC(PropertiesId.PropertiesId_Spirit_F);
 		}
 		return result;
 	}
 
-	protected override PropertiesId _0024hhC()
+	protected override PropertiesId _0024DLC()
 	{
 		PropertiesId propertiesId = (PropertiesId)m_confInfo.FuncParams.get_Item(1);
 		if (PropertiesHelper.Instance.GetPropertiesInfoById(propertiesId).Algorithm != PropertiesALG.PropertiesALG_Add)
 		{
-			DebugUtility._0024Pdb("ActorBufPropertiesModifyCombat bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
+			DebugUtility._0024rdb("ActorBufPropertiesModifyCombat bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
 		}
 		return propertiesId;
 	}
 
-	protected int _0024RQ()
+	protected int _0024rQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

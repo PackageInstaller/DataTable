@@ -4,45 +4,45 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompOwner
 {
-	IActorCompPropertiesCalc _0024Ocd();
+	IActorCompPropertiesCalc _0024QGd();
 
-	IActorCompPropertiesCalc _0024lAC();
+	IActorCompPropertiesCalc _0024hfC();
 
-	ICommonActorCompBufContainer _0024pcd();
+	ICommonActorCompBufContainer _0024rGd();
 
-	ICommonActorCompEquip _0024Pcd();
+	ICommonActorCompEquip _0024RGd();
 
-	ICommonActorCompWeapon _0024qcd();
+	ICommonActorCompWeapon _0024sGd();
 
-	ICommonActorCompBasic _0024Qcd();
+	ICommonActorCompBasic _0024SGd();
 
-	ICommonActorCompPropertiesEntry _0024rcd();
+	ICommonActorCompPropertiesEntry _0024tGd();
 
-	ICommonActorTalent _0024gAC();
+	ICommonActorTalent _0024cfC();
 
-	ICommonActorCompSkill _0024Rcd();
+	ICommonActorCompSkill _0024TGd();
 
-	ICommonActorCompPassiveSkill _0024hAC();
+	ICommonActorCompPassiveSkill _0024dfC();
 
-	ICommonActorCompStargazing _0024HAC();
+	ICommonActorCompStargazing _0024DfC();
 
-	ICommonActorCompBattlePower _0024iAC();
+	ICommonActorCompBattlePower _0024efC();
 
-	ICommonActorCompInnerPower _0024IAC();
+	ICommonActorCompInnerPower _0024EfC();
 
-	ICommonActorCompFetterGroup _0024jAC();
+	ICommonActorCompFetterGroup _0024ffC();
 
-	IPropertiesCalculaterPool _0024JAC();
+	IPropertiesCalculaterPool _0024FfC();
 
-	ICommonActorCompDivineWeapon _0024kAC();
+	ICommonActorCompDivineWeapon _0024gfC();
 
-	ICommonActorCompStarCrystal _0024sAC();
+	ICommonActorCompStarCrystal _0024ofC();
 
-	ICommonActorCompShield _0024SAC();
+	ICommonActorCompShield _0024OfC();
 
-	ICommonActorCompFaBao _0024tAC();
+	ICommonActorCompFaBao _0024pfC();
 
-	ICommonActorCompExtraProperties _0024TAC();
+	ICommonActorCompExtraProperties _0024PfC();
 
-	ICommonActorCompGodDemon _0024uAC();
+	ICommonActorCompGodDemon _0024qfC();
 }

@@ -132,7 +132,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 
 	public override string ToString()
 	{
-		return string.Format("[{5}] id:{0}, insId={1} lifeTime={2} name={3} desc={4}", (m_confInfo != null) ? m_confInfo.ID : 0, _0024jH, _0024JH, ConfigDataUtils._0024kGb((m_confInfo != null) ? m_confInfo.NameDescStrKey : ""), ConfigDataUtils._0024kGb((m_confInfo != null) ? m_confInfo.BuffDescStrKey : ""), m_srcType);
+		return string.Format("[{5}] id:{0}, insId={1} lifeTime={2} name={3} desc={4}", (m_confInfo != null) ? m_confInfo.ID : 0, _0024jH, _0024JH, ConfigDataUtils._0024MGb((m_confInfo != null) ? m_confInfo.NameDescStrKey : ""), ConfigDataUtils._0024MGb((m_confInfo != null) ? m_confInfo.BuffDescStrKey : ""), m_srcType);
 	}
 
 	protected ActorBufBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
@@ -155,12 +155,12 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		{
 			m_level = _1;
 		}
-		_0024EgC();
-		_0024fgC();
-		_0024FgC();
+		_0024bKC();
+		_0024BKC();
+		_0024cKC();
 	}
 
-	public virtual void _0024wFC(ActorBufBase _1)
+	public virtual void _0024SkC(ActorBufBase _1)
 	{
 	}
 
@@ -179,15 +179,15 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		if (num != 0)
 		{
 			_0024JH += num;
-			_0024DgC(num);
+			_0024aKC(num);
 		}
 	}
 
-	protected virtual void _0024DgC(int _1)
+	protected virtual void _0024aKC(int _1)
 	{
 	}
 
-	public virtual void _0024egC(int _1)
+	public virtual void _0024AKC(int _1)
 	{
 		if (_0024JH < 0)
 		{
@@ -206,7 +206,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			}
 			_0024JH = ((_0024JH >= 0) ? _0024JH : 0);
 		}
-		_0024El()._0024Jab(m_owner, this);
+		_0024El()._0024lab(m_owner, this);
 	}
 
 	public int _0024vK(ConfigDataActorBufInfo _1, BattleActorChar _1)
@@ -216,9 +216,9 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		{
 			return num;
 		}
-		foreach (ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe item in _1._0024WBC<ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe>(BufFuncType.BufFuncType_AddBuffLifeTimeWhenAttachingBuffToTargetByMe))
+		foreach (ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe item in _1._0024sgC<ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe>(BufFuncType.BufFuncType_AddBuffLifeTimeWhenAttachingBuffToTargetByMe))
 		{
-			if (item._0024CgC() && _1.Categories.ContainsForBufCategory((BufCategory)item._0024jJ()))
+			if (item._0024zkC() && _1.Categories.ContainsForBufCategory((BufCategory)item._0024jJ()))
 			{
 				num += item._0024JJ();
 			}
@@ -226,7 +226,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		return num;
 	}
 
-	protected virtual void _0024EgC()
+	protected virtual void _0024bKC()
 	{
 		foreach (int activeCondId in m_confInfo.ActiveCondIds)
 		{
@@ -236,20 +236,20 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		m_activeConds.Sort();
 	}
 
-	protected virtual void _0024fgC()
+	protected virtual void _0024BKC()
 	{
 		foreach (CommonPropertyInfo properties in m_confInfo.PropertiesList)
 		{
-			m_propertiesGroupMask |= PropertiesCalculater._0024qw(properties.Id);
+			m_propertiesGroupMask |= PropertiesCalculater._0024Pw(properties.Id);
 		}
 	}
 
-	protected virtual void _0024FgC()
+	protected virtual void _0024cKC()
 	{
 		m_propertiesGroupIdMin = int.MaxValue;
 		foreach (CommonPropertyInfo properties in m_confInfo.PropertiesList)
 		{
-			int num = PropertiesCalculater._0024Qw(properties.Id);
+			int num = PropertiesCalculater._0024qw(properties.Id);
 			if (num < m_propertiesGroupIdMin)
 			{
 				m_propertiesGroupIdMin = num;
@@ -353,36 +353,36 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 
 	public ActorSkillBase _0024el()
 	{
-		return m_owner._0024qBC();
+		return m_owner._0024LgC();
 	}
 
-	public virtual void _0024mFC(BattleActorChar _1)
+	public virtual void _0024IkC(BattleActorChar _1)
 	{
 		m_owner = _1;
 		m_cd = 0;
 		m_triggerNextTurn = Config.TriggerNextTurn;
-		_0024lFC();
+		_0024HkC();
 	}
 
-	public virtual void _0024ggC(BattleActorChar _1)
+	public virtual void _0024CKC(BattleActorChar _1)
 	{
 	}
 
 	public IBattleActorEnv _0024El()
 	{
-		return ((IBattleActorCompOwner)m_owner)._0024tNC();
+		return ((IBattleActorCompOwner)m_owner)._0024qsC();
 	}
 
 	protected int _0024fl()
 	{
-		return _0024El()._0024gUC();
+		return _0024El()._0024izC();
 	}
 
-	protected virtual void _0024lFC()
+	protected virtual void _0024HkC()
 	{
 	}
 
-	public virtual void _0024pFC()
+	public virtual void _0024LkC()
 	{
 	}
 
@@ -417,7 +417,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		{
 			_0024JH -= _1;
 			_0024JH = ((_0024JH >= 0) ? _0024JH : 0);
-			_0024El()._0024Jab(m_owner, this);
+			_0024El()._0024lab(m_owner, this);
 		}
 	}
 
@@ -467,7 +467,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		return _0024JH == 0;
 	}
 
-	public virtual bool _0024GgC()
+	public virtual bool _0024dKC()
 	{
 		if (!_0024kl())
 		{
@@ -500,7 +500,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 	{
 		if (m_confInfo.TrigerCD != 0)
 		{
-			if (_0024El()._0024gzC() == m_owner)
+			if (_0024El()._0024iDd() == m_owner)
 			{
 				m_isNotDecreaseCdStartCoolDownAtSelfActionExec = true;
 			}
@@ -518,16 +518,16 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		m_cd = _1;
 	}
 
-	public virtual bool _0024hgC()
+	public virtual bool _0024DKC()
 	{
-		return _0024CgC();
+		return _0024zkC();
 	}
 
-	public virtual bool _0024CgC()
+	public virtual bool _0024zkC()
 	{
 		if (_0024LH)
 		{
-			DebugUtility._0024Pdb("ActorBufBase::IsActive reEnter: bufFuncType:{0} bufId:{1}", m_confInfo.FuncType, _0024wK());
+			DebugUtility._0024rdb("ActorBufBase::IsActive reEnter: bufFuncType:{0} bufId:{1}", m_confInfo.FuncType, _0024wK());
 			return false;
 		}
 		_0024LH = true;
@@ -538,19 +538,19 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 
 	protected bool _0024nl()
 	{
-		if ((m_srcType == BufSrcType.PassiveSkill || m_srcType == BufSrcType.SkillSelf) && m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanPassiveSkill))
+		if ((m_srcType == BufSrcType.PassiveSkill || m_srcType == BufSrcType.SkillSelf) && m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanPassiveSkill))
 		{
 			return false;
 		}
-		if (m_srcType == BufSrcType.DivineWeapon && m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanDivineWeaponSkill))
+		if (m_srcType == BufSrcType.DivineWeapon && m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanDivineWeaponSkill))
 		{
 			return false;
 		}
-		if (m_srcType == BufSrcType.AuraApply && m_srcActorChar != null && (m_srcActorChar._0024QbC() || m_srcActorChar._0024sEC()) && (m_srcBuf == null || !m_srcBuf._0024CgC()))
+		if (m_srcType == BufSrcType.AuraApply && m_srcActorChar != null && (m_srcActorChar._0024MFC() || m_srcActorChar._0024ojC()) && (m_srcBuf == null || !m_srcBuf._0024zkC()))
 		{
 			return false;
 		}
-		if (m_srcType == BufSrcType.AreaApply && (m_srcBuf == null || !m_srcBuf._0024CgC()))
+		if (m_srcType == BufSrcType.AreaApply && (m_srcBuf == null || !m_srcBuf._0024zkC()))
 		{
 			return false;
 		}
@@ -558,7 +558,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		{
 			return false;
 		}
-		if (!m_isForceActive && !_0024UFC())
+		if (!m_isForceActive && !_0024rkC())
 		{
 			return false;
 		}
@@ -576,9 +576,9 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		{
 			return false;
 		}
-		foreach (ActorBufBase item in m_owner._0024UBC())
+		foreach (ActorBufBase item in m_owner._0024qgC())
 		{
-			if (this != item && item._0024CgC() && item is IActorBufNoSensation actorBufNoSensation && actorBufNoSensation._0024CHC(actorBufBase))
+			if (this != item && item._0024zkC() && item is IActorBufNoSensation actorBufNoSensation && actorBufNoSensation._0024zLC(actorBufBase))
 			{
 				return true;
 			}
@@ -586,7 +586,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		return false;
 	}
 
-	public virtual bool _0024UFC()
+	public virtual bool _0024rkC()
 	{
 		foreach (ActorBufActiveCondBase activeCond in m_activeConds)
 		{
@@ -596,15 +596,15 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 				{
 					if (_0024wK() == 743105432 || _0024wK() == 743000530)
 					{
-						DebugUtility._0024Pdb("CheckActiveConds Buf:743105432 CondsId={0} {1}", activeCond._0024wj(), _0024ol());
-						activeCond._0024jFC(this);
+						DebugUtility._0024rdb("CheckActiveConds Buf:743105432 CondsId={0} {1}", activeCond._0024wj(), _0024ol());
+						activeCond._0024FkC(this);
 					}
 					return false;
 				}
 			}
 			catch (Exception ex)
 			{
-				DebugUtility._0024Pdb("ActorBufBase::CheckActiveConds exception:{0} bufFuncType:{1} bufId:{2}", ex, m_confInfo.FuncType, _0024wK());
+				DebugUtility._0024rdb("ActorBufBase::CheckActiveConds exception:{0} bufFuncType:{1} bufId:{2}", ex, m_confInfo.FuncType, _0024wK());
 				return false;
 			}
 		}
@@ -613,7 +613,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 
 	private string _0024ol()
 	{
-		FightCtx fightCtx = m_owner._0024OBC();
+		FightCtx fightCtx = m_owner._0024kgC();
 		if (fightCtx == null)
 		{
 			return "actionCtx null";
@@ -623,32 +623,32 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		{
 			return "skill null";
 		}
-		if (!(activeSkill._0024boC() is BattleActorChar battleActorChar))
+		if (!(activeSkill._0024ysC() is BattleActorChar battleActorChar))
 		{
 			return "attacker null";
 		}
-		if (activeSkill._0024ZeA().Count == 0)
+		if (activeSkill._0024XeA().Count == 0)
 		{
 			return "target null";
 		}
-		BattleActorChar battleActorChar2 = activeSkill._0024NeA();
+		BattleActorChar battleActorChar2 = activeSkill._0024LeA();
 		if (battleActorChar2 == null)
 		{
 			return "firstTarget null";
 		}
 		int hpPercent = m_owner.GetHpPercent();
 		int hpPercent2 = battleActorChar.GetHpPercent();
-		return $"stage={fightCtx.CurStage} targetId={battleActorChar2._0024EbC()} attacker={battleActorChar._0024EbC()} ownerHpPercent={hpPercent}<attackerHpPercent={hpPercent2} ownerId={m_owner._0024EbC()}";
+		return $"stage={fightCtx.CurStage} targetId={battleActorChar2._0024AFC()} attacker={battleActorChar._0024AFC()} ownerHpPercent={hpPercent}<attackerHpPercent={hpPercent2} ownerId={m_owner._0024AFC()}";
 	}
 
-	public virtual int _0024HgC()
+	public virtual int _0024eKC()
 	{
 		return Config.TriggerTimes;
 	}
 
 	public bool _0024Ol()
 	{
-		if (_0024HgC() > 0 && m_triggeredTimes >= _0024HgC())
+		if (_0024eKC() > 0 && m_triggeredTimes >= _0024eKC())
 		{
 			return true;
 		}
@@ -673,7 +673,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		return false;
 	}
 
-	public virtual void _0024igC()
+	public virtual void _0024EKC()
 	{
 		m_triggeredTimes++;
 		_0024ql();
@@ -751,7 +751,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		}
 		if (_1 && _0024ul(_1))
 		{
-			return _0024CgC();
+			return _0024zkC();
 		}
 		return true;
 	}
@@ -765,7 +765,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 				return true;
 			}
 		}
-		if (_1 && !m_owner._0024MdC())
+		if (_1 && !m_owner._0024iHC())
 		{
 			foreach (FightLogicFlag item2 in _0024MH)
 			{
@@ -803,7 +803,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		_0024kH = _1;
 	}
 
-	public virtual bool _0024BgC()
+	public virtual bool _0024ykC()
 	{
 		return m_usePropertiesCache;
 	}
@@ -839,11 +839,11 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		{
 			_0024KH = _1;
 		}
-		_0024KH._0024lw(_1);
-		_0024KH._0024lw(_1);
+		_0024KH._0024Kw(_1);
+		_0024KH._0024Kw(_1);
 	}
 
-	public virtual bool _0024cgC()
+	public virtual bool _0024YkC()
 	{
 		return false;
 	}
@@ -853,34 +853,34 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		return _0024KH;
 	}
 
-	private bool _0024IgC(int _1)
+	private bool _0024fKC(int _1)
 	{
-		return _0024jgC(_1);
+		return _0024FKC(_1);
 	}
 
-	bool IPropertiesProvider._0024HIC(int _1)
+	bool IPropertiesProvider._0024enC(int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IgC
-		return this._0024IgC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $fKC
+		return this._0024fKC(_1);
 	}
 
-	protected virtual bool _0024jgC(int _1)
+	protected virtual bool _0024FKC(int _1)
 	{
-		return (_0024lgC() & (1 << _1)) != 0;
+		return (_0024HKC() & (1 << _1)) != 0;
 	}
 
-	private bool _0024JgC(PropertiesId _1)
+	private bool _0024gKC(PropertiesId _1)
 	{
-		return _0024kgC(_1);
+		return _0024GKC(_1);
 	}
 
-	bool IPropertiesProvider._0024iIC(PropertiesId _1)
+	bool IPropertiesProvider._0024EnC(PropertiesId _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JgC
-		return this._0024JgC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gKC
+		return this._0024gKC(_1);
 	}
 
-	protected virtual bool _0024kgC(PropertiesId _1)
+	protected virtual bool _0024GKC(PropertiesId _1)
 	{
 		if (m_confInfo.PropIdFlags == null)
 		{
@@ -893,51 +893,51 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		return m_confInfo.PropIdFlags.Get((int)_1);
 	}
 
-	private int _0024KgC()
+	private int _0024hKC()
 	{
-		return _0024lgC();
+		return _0024HKC();
 	}
 
-	int IPropertiesProvider._0024IIC()
+	int IPropertiesProvider._0024fnC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KgC
-		return this._0024KgC();
+		//ILSpy generated this explicit interface implementation from .override directive in $hKC
+		return this._0024hKC();
 	}
 
-	protected virtual int _0024lgC()
+	protected virtual int _0024HKC()
 	{
 		return m_propertiesGroupMask;
 	}
 
-	private bool _0024LgC(PropertiesId _1, out Fix64 _1)
+	private bool _0024iKC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024MgC(_1, out _1);
+		return _0024jKC(_1, out _1);
 	}
 
-	bool IPropertiesProvider._0024jIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024FnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LgC
-		return this._0024LgC(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $iKC
+		return this._0024iKC(_1, out _1);
 	}
 
-	protected virtual Fix64 _0024mgC(int _1)
+	protected virtual Fix64 _0024IKC(int _1)
 	{
 		return (Formula.Fix64_10000 + new Fix64(m_confInfo.LevelPropertiesMulti * _1)) / Formula.Fix64_10000;
 	}
 
-	protected virtual bool _0024MgC(PropertiesId _1, out Fix64 _1)
+	protected virtual bool _0024jKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (!_0024sgC())
+		if (!_0024OKC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024kgC(_1))
+		if (!_0024GKC(_1))
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (_0024CgC())
+		if (_0024zkC())
 		{
 			Fix64 zero = Fix64.Zero;
 			bool flag = false;
@@ -945,7 +945,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			{
 				if (properties.Id == _1)
 				{
-					zero += new Fix64(properties.Value) * _0024mgC(m_level - 1);
+					zero += new Fix64(properties.Value) * _0024IKC(m_level - 1);
 					flag = true;
 				}
 			}
@@ -953,33 +953,33 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			return flag;
 		}
 		_1 = Fix64.Zero;
-		return _0024kgC(_1);
+		return _0024GKC(_1);
 	}
 
-	private bool _0024ngC(PropertiesId _1, out Fix64 _1)
+	private bool _0024JKC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024NgC(_1, out _1);
+		return _0024kKC(_1, out _1);
 	}
 
-	bool IPropertiesProvider._0024JIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024gnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ngC
-		return this._0024ngC(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $JKC
+		return this._0024JKC(_1, out _1);
 	}
 
-	protected virtual bool _0024NgC(PropertiesId _1, out Fix64 _1)
+	protected virtual bool _0024kKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (!_0024sgC())
+		if (!_0024OKC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024kgC(_1))
+		if (!_0024GKC(_1))
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (_0024CgC())
+		if (_0024zkC())
 		{
 			Fix64 fix = Fix64.MaxValue;
 			bool flag = false;
@@ -987,7 +987,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			{
 				if (properties.Id == _1)
 				{
-					fix = Formula._0024qF(new Fix64(properties.Value) * _0024mgC(m_level), fix);
+					fix = Formula._0024QF(new Fix64(properties.Value) * _0024IKC(m_level), fix);
 					flag = true;
 				}
 			}
@@ -995,33 +995,33 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			return flag;
 		}
 		_1 = Fix64.Zero;
-		return _0024kgC(_1);
+		return _0024GKC(_1);
 	}
 
-	private bool _0024ogC(PropertiesId _1, out Fix64 _1)
+	private bool _0024KKC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024OgC(_1, out _1);
+		return _0024lKC(_1, out _1);
 	}
 
-	bool IPropertiesProvider._0024kIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024GnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ogC
-		return this._0024ogC(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $KKC
+		return this._0024KKC(_1, out _1);
 	}
 
-	protected virtual bool _0024OgC(PropertiesId _1, out Fix64 _1)
+	protected virtual bool _0024lKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (!_0024sgC())
+		if (!_0024OKC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024kgC(_1))
+		if (!_0024GKC(_1))
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (_0024CgC())
+		if (_0024zkC())
 		{
 			Fix64 fix = Fix64.MinValue;
 			bool flag = false;
@@ -1029,7 +1029,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			{
 				if (properties.Id == _1)
 				{
-					fix = Formula._0024PF(new Fix64(properties.Value) * _0024mgC(m_level), fix);
+					fix = Formula._0024qF(new Fix64(properties.Value) * _0024IKC(m_level), fix);
 					flag = true;
 				}
 			}
@@ -1037,33 +1037,33 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			return flag;
 		}
 		_1 = Fix64.Zero;
-		return _0024kgC(_1);
+		return _0024GKC(_1);
 	}
 
-	private bool _0024pgC(PropertiesId _1, out Fix64 _1)
+	private bool _0024LKC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024PgC(_1, out _1);
+		return _0024mKC(_1, out _1);
 	}
 
-	bool IPropertiesProvider._0024KIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024hnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pgC
-		return this._0024pgC(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $LKC
+		return this._0024LKC(_1, out _1);
 	}
 
-	protected virtual bool _0024PgC(PropertiesId _1, out Fix64 _1)
+	protected virtual bool _0024mKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (!_0024sgC())
+		if (!_0024OKC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024kgC(_1))
+		if (!_0024GKC(_1))
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (_0024CgC())
+		if (_0024zkC())
 		{
 			_1 = Fix64.One;
 			bool result = false;
@@ -1072,7 +1072,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 				{
 					if (properties.Id == _1)
 					{
-						_1 *= Fix64.One + new Fix64(properties.Value) * _0024mgC(m_level);
+						_1 *= Fix64.One + new Fix64(properties.Value) * _0024IKC(m_level);
 						result = true;
 					}
 				}
@@ -1080,33 +1080,33 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			}
 		}
 		_1 = Fix64.Zero;
-		return _0024kgC(_1);
+		return _0024GKC(_1);
 	}
 
-	private bool _0024qgC(PropertiesId _1, out Fix64 _1)
+	private bool _0024MKC(PropertiesId _1, out Fix64 _1)
 	{
-		return _0024QgC(_1, out _1);
+		return _0024nKC(_1, out _1);
 	}
 
-	bool IPropertiesProvider._0024lIC(PropertiesId _1, out Fix64 _1)
+	bool IPropertiesProvider._0024HnC(PropertiesId _1, out Fix64 _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qgC
-		return this._0024qgC(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $MKC
+		return this._0024MKC(_1, out _1);
 	}
 
-	protected virtual bool _0024QgC(PropertiesId _1, out Fix64 _1)
+	protected virtual bool _0024nKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (!_0024sgC())
+		if (!_0024OKC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024kgC(_1))
+		if (!_0024GKC(_1))
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (_0024CgC())
+		if (_0024zkC())
 		{
 			_1 = Fix64.One;
 			bool result = false;
@@ -1115,7 +1115,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 				{
 					if (properties.Id == _1)
 					{
-						_1 *= Fix64.One - new Fix64(properties.Value) * _0024mgC(m_level);
+						_1 *= Fix64.One - new Fix64(properties.Value) * _0024IKC(m_level);
 						result = true;
 					}
 				}
@@ -1123,30 +1123,30 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 			}
 		}
 		_1 = Fix64.Zero;
-		return _0024kgC(_1);
+		return _0024GKC(_1);
 	}
 
-	private void _0024rgC(Action<int> _1)
+	private void _0024NKC(Action<int> _1)
 	{
 	}
 
-	void IPropertiesProvider._0024LIC(Action<int> _1)
+	void IPropertiesProvider._0024inC(Action<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rgC
-		this._0024rgC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $NKC
+		this._0024NKC(_1);
 	}
 
-	private void _0024RgC(Action<int> _1)
+	private void _0024oKC(Action<int> _1)
 	{
 	}
 
-	void IPropertiesProvider._0024mIC(Action<int> _1)
+	void IPropertiesProvider._0024InC(Action<int> _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $RgC
-		this._0024RgC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $oKC
+		this._0024oKC(_1);
 	}
 
-	public virtual bool _0024sgC()
+	public virtual bool _0024OKC()
 	{
 		return false;
 	}
@@ -1156,7 +1156,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		return m_propertiesGroupIdMin;
 	}
 
-	public virtual bool _0024SgC()
+	public virtual bool _0024pKC()
 	{
 		return false;
 	}
@@ -1190,7 +1190,7 @@ public abstract class ActorBufBase : IPropertiesProvider, IEquatable<ActorBufBas
 		_0024Ml(_1._0024ml());
 		_0024Tl(_1._0024sl(), _1._0024Sl(), _1._0024tl());
 		_0024XK(_1._0024xK());
-		_0024wFC(_1);
+		_0024SkC(_1);
 		if (_1)
 		{
 			m_isNotDecreaseCdStartCoolDownAtSelfActionExec = true;

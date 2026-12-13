@@ -10,7 +10,7 @@ public class MissionDataSection : MissionDataSectionBase, IClientDataSection, ID
 	public void InitFromPB(object _1)
 	{
 		MissionDataSectionNtf missionDataSectionNtf = _1 as MissionDataSectionNtf;
-		_0024jcb((ushort)missionDataSectionNtf.Version, (ushort)missionDataSectionNtf.Version);
+		_0024Kcb((ushort)missionDataSectionNtf.Version, (ushort)missionDataSectionNtf.Version);
 		ClearInitedData();
 		foreach (int completedMission in missionDataSectionNtf.CompletedMissions)
 		{
@@ -18,12 +18,12 @@ public class MissionDataSection : MissionDataSectionBase, IClientDataSection, ID
 		}
 		foreach (ProProcessingMissionInfo processingMission in missionDataSectionNtf.ProcessingMissions)
 		{
-			m_processingMissions.Add(PBTransformer._0024EBB(processingMission));
+			m_processingMissions.Add(PBTransformer._0024sBB(processingMission));
 		}
 		m_instanceIdSeed = missionDataSectionNtf.InstanceSeed;
 		foreach (ProNoviceMissionInfo noviceMissionInfo in missionDataSectionNtf.NoviceMissionInfos)
 		{
-			m_noviceInfo.Add(PBTransformer._0024FBB(noviceMissionInfo));
+			m_noviceInfo.Add(PBTransformer._0024tBB(noviceMissionInfo));
 		}
 		m_achievementCompletedCount = missionDataSectionNtf.AchievementCompleteCount;
 		m_playerLevelForLvReward = missionDataSectionNtf.PlayerLevelForLvReward;
@@ -32,7 +32,7 @@ public class MissionDataSection : MissionDataSectionBase, IClientDataSection, ID
 		m_sbSectWeeklyMissionNextRefreshTime = new DateTime(missionDataSectionNtf.SBSectWeeklyMissionNextRefreshTime);
 		if (missionDataSectionNtf.NoviceLevelMission != null)
 		{
-			m_noviceLevelMission = PBTransformer._0024GBB(missionDataSectionNtf.NoviceLevelMission);
+			m_noviceLevelMission = PBTransformer._0024uBB(missionDataSectionNtf.NoviceLevelMission);
 		}
 		m_dailyMissionScore = missionDataSectionNtf.DailyMissionScore;
 		foreach (int dailyMissionScoreReward in missionDataSectionNtf.DailyMissionScoreRewards)

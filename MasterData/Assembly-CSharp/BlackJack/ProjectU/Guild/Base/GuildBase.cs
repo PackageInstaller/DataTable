@@ -50,29 +50,29 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 		m_dcProvider = _1;
 	}
 
-	public virtual bool _0024jXc()
+	public virtual bool _0024fcC()
 	{
 		if (!m_isCompCreated)
 		{
-			_0024pG();
+			_0024PG();
 			AfterCreateComps();
 			m_isCompCreated = true;
 		}
-		if (!_0024JXc())
+		if (!_0024FcC())
 		{
-			DebugUtility._0024Pdb("GuildBase::Initialize InitComps Failed");
+			DebugUtility._0024rdb("GuildBase::Initialize InitComps Failed");
 			return false;
 		}
-		if (!_0024kXc())
+		if (!_0024gcC())
 		{
-			DebugUtility._0024Pdb("GuildBase::Initialize PostInitComps Failed");
+			DebugUtility._0024rdb("GuildBase::Initialize PostInitComps Failed");
 			return false;
 		}
-		_0024KXc();
+		_0024GcC();
 		return true;
 	}
 
-	protected void _0024pG()
+	protected void _0024PG()
 	{
 		m_compBasicBase = CreateCompBasic();
 		m_compList.Add(m_compBasicBase);
@@ -112,7 +112,7 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 	{
 	}
 
-	protected virtual bool _0024JXc()
+	protected virtual bool _0024FcC()
 	{
 		foreach (IGuildCompBase comp in m_compList)
 		{
@@ -124,7 +124,7 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 		return true;
 	}
 
-	protected virtual bool _0024kXc()
+	protected virtual bool _0024gcC()
 	{
 		foreach (IGuildCompBase comp in m_compList)
 		{
@@ -136,7 +136,7 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 		return true;
 	}
 
-	protected virtual bool _0024KXc()
+	protected virtual bool _0024GcC()
 	{
 		return true;
 	}
@@ -150,72 +150,72 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 		return 0;
 	}
 
-	public IGuildCompBasicBase _0024lXc()
+	public IGuildCompBasicBase _0024hcC()
 	{
 		return m_compBasicBase;
 	}
 
-	public IGuildCompMembersBase _0024LXc()
+	public IGuildCompMembersBase _0024HcC()
 	{
 		return m_compMembersBase;
 	}
 
-	public IGuildCompSummaryBase _0024mXc()
+	public IGuildCompSummaryBase _0024icC()
 	{
 		return m_compSummaryBase;
 	}
 
-	public IGuildCompMomentBase _0024MXc()
+	public IGuildCompMomentBase _0024IcC()
 	{
 		return m_compMomentBase;
 	}
 
-	public IGuildCompMissionBase _0024nXc()
+	public IGuildCompMissionBase _0024jcC()
 	{
 		return m_compMissionBase;
 	}
 
-	public IGuildCompEventPipeBase _0024NXc()
+	public IGuildCompEventPipeBase _0024JcC()
 	{
 		return m_compEventPipeBase;
 	}
 
-	public IGuildCompEventDispatcherBase _0024oXc()
+	public IGuildCompEventDispatcherBase _0024kcC()
 	{
 		return m_compEventDispatcherBase;
 	}
 
-	public IGuildCompActivityBase _0024OXc()
+	public IGuildCompActivityBase _0024KcC()
 	{
 		return m_compActivityBase;
 	}
 
-	public IGuildCompGMCmdBase _0024pXc()
+	public IGuildCompGMCmdBase _0024lcC()
 	{
 		return m_compGMCmdBase;
 	}
 
-	public IGuildCompOperationalActivityBase _0024PXc()
+	public IGuildCompOperationalActivityBase _0024LcC()
 	{
 		return m_compOperationalActivityBase;
 	}
 
-	public IGuildCompTalentBase _0024qXc()
+	public IGuildCompTalentBase _0024mcC()
 	{
 		return m_compTalentBase;
 	}
 
-	public IGuildCompExpeditionTeamBase _0024QXc()
+	public IGuildCompExpeditionTeamBase _0024McC()
 	{
 		return m_compExpeditionTeamBase;
 	}
 
-	public IGuildCompBattlePveBase _0024rXc()
+	public IGuildCompBattlePveBase _0024ncC()
 	{
 		return m_compBattlePveBase;
 	}
 
-	public IGuildCompGuildBattleBase _0024RXc()
+	public IGuildCompGuildBattleBase _0024NcC()
 	{
 		return m_compGuildBattleBase;
 	}
@@ -252,119 +252,119 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 
 	protected abstract IGuildCompBattlePveBase CreateCompBattlePve();
 
-	public ulong _0024aWc()
+	public ulong _0024wAC()
 	{
-		return m_compBasicBase._0024aWc();
+		return m_compBasicBase._0024wAC();
 	}
 
-	public string _0024AWc()
+	public string _0024WAC()
 	{
-		return m_compBasicBase._0024AWc();
+		return m_compBasicBase._0024WAC();
 	}
 
-	public string _0024bWc()
+	public string _0024xAC()
 	{
-		return m_compBasicBase._0024bWc();
+		return m_compBasicBase._0024xAC();
 	}
 
-	public string _0024BWc()
+	public string _0024XAC()
 	{
-		return m_compBasicBase._0024BWc();
+		return m_compBasicBase._0024XAC();
 	}
 
-	public bool _0024cWc()
+	public bool _0024yAC()
 	{
-		return m_compBasicBase._0024cWc();
+		return m_compBasicBase._0024yAC();
 	}
 
-	public bool _0024CWc()
+	public bool _0024YAC()
 	{
-		return m_compBasicBase._0024CWc();
+		return m_compBasicBase._0024YAC();
 	}
 
-	public bool _0024dWc(string _1, string _1, string _1, out int _1)
+	public bool _0024zAC(string _1, string _1, string _1, out int _1)
 	{
-		return m_compBasicBase._0024dWc(_1, _1, _1, out _1);
+		return m_compBasicBase._0024zAC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024DWc(string _1, string _1, string _1, out int _1)
+	public bool _0024ZAC(string _1, string _1, string _1, out int _1)
 	{
-		return m_compBasicBase._0024DWc(_1, _1, _1, out _1);
+		return m_compBasicBase._0024ZAC(_1, _1, _1, out _1);
 	}
 
-	public void _0024eWc(string _1, bool _1, out int _1)
+	public void _0024abC(string _1, bool _1, out int _1)
 	{
-		m_compBasicBase._0024eWc(_1, _1, out _1);
+		m_compBasicBase._0024abC(_1, _1, out _1);
 	}
 
-	public bool _0024EWc(string _1, string _1, out int _1)
+	public bool _0024AbC(string _1, string _1, out int _1)
 	{
-		return m_compBasicBase._0024EWc(_1, _1, out _1);
+		return m_compBasicBase._0024AbC(_1, _1, out _1);
 	}
 
-	public bool _0024fWc(string _1, out int _1)
+	public bool _0024bbC(string _1, out int _1)
 	{
-		return m_compBasicBase._0024fWc(_1, out _1);
+		return m_compBasicBase._0024bbC(_1, out _1);
 	}
 
-	public bool _0024FWc(string _1)
+	public bool _0024BbC(string _1)
 	{
-		return m_compBasicBase._0024FWc(_1);
+		return m_compBasicBase._0024BbC(_1);
 	}
 
-	public void _0024IWc(DateTime _1)
+	public void _0024EbC(DateTime _1)
 	{
-		m_compBasicBase._0024IWc(_1);
+		m_compBasicBase._0024EbC(_1);
 	}
 
-	public DateTime _0024jWc()
+	public DateTime _0024fbC()
 	{
-		return m_compBasicBase._0024jWc();
+		return m_compBasicBase._0024fbC();
 	}
 
-	public void _0024JWc(DateTime _1)
+	public void _0024FbC(DateTime _1)
 	{
-		m_compBasicBase._0024JWc(_1);
+		m_compBasicBase._0024FbC(_1);
 	}
 
-	public void _0024kWc()
+	public void _0024gbC()
 	{
-		m_compBasicBase._0024kWc();
+		m_compBasicBase._0024gbC();
 	}
 
-	public void _0024KWc()
+	public void _0024GbC()
 	{
-		m_compBasicBase._0024KWc();
+		m_compBasicBase._0024GbC();
 	}
 
-	public bool _0024lWc(string _1, out int _1)
+	public bool _0024hbC(string _1, out int _1)
 	{
-		return m_compBasicBase._0024lWc(_1, out _1);
+		return m_compBasicBase._0024hbC(_1, out _1);
 	}
 
-	public bool _0024LWc(string _1, out int _1)
+	public bool _0024HbC(string _1, out int _1)
 	{
-		return m_compBasicBase._0024LWc(_1, out _1);
+		return m_compBasicBase._0024HbC(_1, out _1);
 	}
 
-	public void _0024mWc(string _1)
+	public void _0024ibC(string _1)
 	{
-		m_compBasicBase._0024mWc(_1);
+		m_compBasicBase._0024ibC(_1);
 	}
 
-	public int _0024MWc()
+	public int _0024IbC()
 	{
-		return m_compBasicBase._0024MWc();
+		return m_compBasicBase._0024IbC();
 	}
 
-	public DateTime _0024nWc()
+	public DateTime _0024jbC()
 	{
-		return m_compBasicBase._0024nWc();
+		return m_compBasicBase._0024jbC();
 	}
 
-	public void _0024NWc(DateTime _1)
+	public void _0024JbC(DateTime _1)
 	{
-		m_compBasicBase._0024NWc(_1);
+		m_compBasicBase._0024JbC(_1);
 	}
 
 	public void OnGuildNameModify(string _1)
@@ -372,334 +372,334 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 		m_compBasicBase.OnGuildNameModify(_1);
 	}
 
-	public long _0024oWc()
+	public long _0024kbC()
 	{
-		return m_compBasicBase._0024oWc();
+		return m_compBasicBase._0024kbC();
 	}
 
-	public DateTime _0024OWc()
+	public DateTime _0024KbC()
 	{
-		return m_compBasicBase._0024OWc();
+		return m_compBasicBase._0024KbC();
 	}
 
-	public IEnumerable<GuildMemberInfo> _0024Fxc()
+	public IEnumerable<GuildMemberInfo> _0024BBC()
 	{
-		return m_compMembersBase._0024Fxc();
+		return m_compMembersBase._0024BBC();
 	}
 
-	public bool _0024gxc()
+	public bool _0024cBC()
 	{
-		return m_compMembersBase._0024gxc();
+		return m_compMembersBase._0024cBC();
 	}
 
-	public IEnumerable<string> _0024Gxc()
+	public IEnumerable<string> _0024CBC()
 	{
-		return m_compMembersBase._0024Gxc();
+		return m_compMembersBase._0024CBC();
 	}
 
-	public bool _0024hxc()
+	public bool _0024dBC()
 	{
-		return m_compMembersBase._0024hxc();
+		return m_compMembersBase._0024dBC();
 	}
 
-	public GuildMemberInfo _0024Hxc()
+	public GuildMemberInfo _0024DBC()
 	{
-		return m_compMembersBase._0024Hxc();
+		return m_compMembersBase._0024DBC();
 	}
 
-	public List<GuildMemberInfo> _0024ixc()
+	public List<GuildMemberInfo> _0024eBC()
 	{
-		return m_compMembersBase._0024ixc();
+		return m_compMembersBase._0024eBC();
 	}
 
-	public GuildMemberInfo _0024Jxc(string _1)
+	public GuildMemberInfo _0024FBC(string _1)
 	{
-		return m_compMembersBase._0024Jxc(_1);
+		return m_compMembersBase._0024FBC(_1);
 	}
 
-	public bool _0024kxc(string _1)
+	public bool _0024gBC(string _1)
 	{
-		return m_compMembersBase._0024kxc(_1);
+		return m_compMembersBase._0024gBC(_1);
 	}
 
-	public void _0024Kxc(string _1)
+	public void _0024GBC(string _1)
 	{
-		m_compMembersBase._0024Kxc(_1);
+		m_compMembersBase._0024GBC(_1);
 	}
 
-	public void _0024lxc()
+	public void _0024hBC()
 	{
-		m_compMembersBase._0024lxc();
+		m_compMembersBase._0024hBC();
 	}
 
-	public List<GuildMemberInfo> _0024Ixc()
+	public List<GuildMemberInfo> _0024EBC()
 	{
-		return m_compMembersBase._0024Ixc();
+		return m_compMembersBase._0024EBC();
 	}
 
-	public List<GuildMemberInfo> _0024jxc()
+	public List<GuildMemberInfo> _0024fBC()
 	{
-		return m_compMembersBase._0024jxc();
+		return m_compMembersBase._0024fBC();
 	}
 
-	public bool _0024Lxc(string _1, string _1, out int _1)
+	public bool _0024HBC(string _1, string _1, out int _1)
 	{
-		return m_compMembersBase._0024Lxc(_1, _1, out _1);
+		return m_compMembersBase._0024HBC(_1, _1, out _1);
 	}
 
-	public bool _0024mxc(string _1, string _1, out int _1)
+	public bool _0024iBC(string _1, string _1, out int _1)
 	{
-		return m_compMembersBase._0024mxc(_1, _1, out _1);
+		return m_compMembersBase._0024iBC(_1, _1, out _1);
 	}
 
-	public bool _0024Mxc(string _1, string _1, out int _1)
+	public bool _0024IBC(string _1, string _1, out int _1)
 	{
-		return m_compMembersBase._0024Mxc(_1, _1, out _1);
+		return m_compMembersBase._0024IBC(_1, _1, out _1);
 	}
 
-	public void _0024nxc(string _1, UserSummary _1)
+	public void _0024jBC(string _1, UserSummary _1)
 	{
-		m_compMembersBase._0024nxc(_1, _1);
+		m_compMembersBase._0024jBC(_1, _1);
 	}
 
-	public int _0024Nxc()
+	public int _0024JBC()
 	{
-		return m_compMembersBase._0024Nxc();
+		return m_compMembersBase._0024JBC();
 	}
 
-	public int _0024oxc()
+	public int _0024kBC()
 	{
-		return m_compMembersBase._0024oxc();
+		return m_compMembersBase._0024kBC();
 	}
 
-	public bool _0024Oxc(string _1)
+	public bool _0024KBC(string _1)
 	{
-		return m_compMembersBase._0024Oxc(_1);
+		return m_compMembersBase._0024KBC(_1);
 	}
 
-	public void _0024pxc(GuildMemberInfo _1)
+	public void _0024lBC(GuildMemberInfo _1)
 	{
-		m_compMembersBase._0024pxc(_1);
+		m_compMembersBase._0024lBC(_1);
 	}
 
-	public void _0024Pxc(string _1, GuildMemberQuitReasonType _1)
+	public void _0024LBC(string _1, GuildMemberQuitReasonType _1)
 	{
-		m_compMembersBase._0024Pxc(_1, _1);
+		m_compMembersBase._0024LBC(_1, _1);
 	}
 
-	public bool _0024qxc(string _1, string _1, out int _1)
+	public bool _0024mBC(string _1, string _1, out int _1)
 	{
-		return m_compMembersBase._0024qxc(_1, _1, out _1);
+		return m_compMembersBase._0024mBC(_1, _1, out _1);
 	}
 
-	public void _0024Qxc(string _1, int _1)
+	public void _0024MBC(string _1, int _1)
 	{
-		m_compMembersBase._0024Qxc(_1, _1);
+		m_compMembersBase._0024MBC(_1, _1);
 	}
 
-	public void _0024txc(int _1)
+	public void _0024pBC(int _1)
 	{
-		m_compMembersBase._0024txc(_1);
+		m_compMembersBase._0024pBC(_1);
 	}
 
-	public GuildSummaryInfo _0024IXc()
+	public GuildSummaryInfo _0024EcC()
 	{
-		return m_compSummaryBase._0024IXc();
+		return m_compSummaryBase._0024EcC();
 	}
 
-	public IEnumerable<GuildMomentInfo> _0024dXc()
+	public IEnumerable<GuildMomentInfo> _0024zBC()
 	{
-		return m_compMomentBase._0024dXc();
+		return m_compMomentBase._0024zBC();
 	}
 
-	public GuildMomentInfo _0024DXc(ulong _1)
+	public GuildMomentInfo _0024ZBC(ulong _1)
 	{
-		return m_compMomentBase._0024DXc(_1);
+		return m_compMomentBase._0024ZBC(_1);
 	}
 
-	public MomentOfAssistDelegateMission _0024eXc(string _1, int _1)
+	public MomentOfAssistDelegateMission _0024acC(string _1, int _1)
 	{
-		return m_compMomentBase._0024eXc(_1, _1);
+		return m_compMomentBase._0024acC(_1, _1);
 	}
 
-	public MomentOfCooperateDelegateMission _0024EXc(string _1, int _1)
+	public MomentOfCooperateDelegateMission _0024AcC(string _1, int _1)
 	{
-		return m_compMomentBase._0024EXc(_1, _1);
+		return m_compMomentBase._0024AcC(_1, _1);
 	}
 
-	public int _0024fXc()
+	public int _0024bcC()
 	{
-		return m_compMomentBase._0024fXc();
+		return m_compMomentBase._0024bcC();
 	}
 
-	public bool _0024FXc(MomentOfAssistDelegateMission _1)
+	public bool _0024BcC(MomentOfAssistDelegateMission _1)
 	{
-		return m_compMomentBase._0024FXc(_1);
+		return m_compMomentBase._0024BcC(_1);
 	}
 
-	public bool _0024gXc(string _1, ulong _1, out int _1)
+	public bool _0024ccC(string _1, ulong _1, out int _1)
 	{
-		return m_compMomentBase._0024gXc(_1, _1, out _1);
+		return m_compMomentBase._0024ccC(_1, _1, out _1);
 	}
 
-	public bool _0024GXc(string _1, ulong _1, int _1, out int _1)
+	public bool _0024CcC(string _1, ulong _1, int _1, out int _1)
 	{
-		return m_compMomentBase._0024GXc(_1, _1, _1, out _1);
+		return m_compMomentBase._0024CcC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024hXc(GuildMomentInfo _1)
+	public bool _0024dcC(GuildMomentInfo _1)
 	{
-		return m_compMomentBase._0024hXc(_1);
+		return m_compMomentBase._0024dcC(_1);
 	}
 
-	public List<ILBGuildProcessingMissionBase> _0024Txc()
+	public List<ILBGuildProcessingMissionBase> _0024PBC()
 	{
-		return m_compMissionBase._0024Txc();
+		return m_compMissionBase._0024PBC();
 	}
 
-	public bool _0024uxc(string _1, int _1, bool _1, out int _1)
+	public bool _0024qBC(string _1, int _1, bool _1, out int _1)
 	{
-		return m_compMissionBase._0024uxc(_1, _1, _1, out _1);
+		return m_compMissionBase._0024qBC(_1, _1, _1, out _1);
 	}
 
-	public void _0024Uxc(int _1, string _1)
+	public void _0024QBC(int _1, string _1)
 	{
-		m_compMissionBase._0024Uxc(_1, _1);
+		m_compMissionBase._0024QBC(_1, _1);
 	}
 
-	public bool _0024vxc(int _1, DateTime _1, int _1, int _1, out int _1, out ILBGuildProcessingMissionBase _1)
+	public bool _0024rBC(int _1, DateTime _1, int _1, int _1, out int _1, out ILBGuildProcessingMissionBase _1)
 	{
-		return m_compMissionBase._0024vxc(_1, _1, _1, _1, out _1, out _1);
+		return m_compMissionBase._0024rBC(_1, _1, _1, _1, out _1, out _1);
 	}
 
-	public bool _0024Vxc(int _1, out int _1)
+	public bool _0024RBC(int _1, out int _1)
 	{
-		return m_compMissionBase._0024Vxc(_1, out _1);
+		return m_compMissionBase._0024RBC(_1, out _1);
 	}
 
-	public void _0024vWc(GameEvent _1)
+	public void _0024rbC(GameEvent _1)
 	{
-		m_compEventPipeBase._0024vWc(_1);
+		m_compEventPipeBase._0024rbC(_1);
 	}
 
-	public void _0024pWc(Action _1)
+	public void _0024lbC(Action _1)
 	{
-		m_compEventDispatcherBase._0024pWc(_1);
+		m_compEventDispatcherBase._0024lbC(_1);
 	}
 
-	public void _0024PWc(Action _1)
+	public void _0024LbC(Action _1)
 	{
-		m_compEventDispatcherBase._0024PWc(_1);
+		m_compEventDispatcherBase._0024LbC(_1);
 	}
 
-	public void _0024qWc(Action<GuildMemberInfo> _1)
+	public void _0024mbC(Action<GuildMemberInfo> _1)
 	{
-		m_compEventDispatcherBase._0024qWc(_1);
+		m_compEventDispatcherBase._0024mbC(_1);
 	}
 
-	public void _0024QWc(Action<GuildMemberInfo, GuildMemberQuitReasonType> _1)
+	public void _0024MbC(Action<GuildMemberInfo, GuildMemberQuitReasonType> _1)
 	{
-		m_compEventDispatcherBase._0024QWc(_1);
+		m_compEventDispatcherBase._0024MbC(_1);
 	}
 
-	public void _0024rWc(Action _1)
+	public void _0024nbC(Action _1)
 	{
-		m_compEventDispatcherBase._0024rWc(_1);
+		m_compEventDispatcherBase._0024nbC(_1);
 	}
 
-	public void _0024RWc(Action _1)
+	public void _0024NbC(Action _1)
 	{
-		m_compEventDispatcherBase._0024RWc(_1);
+		m_compEventDispatcherBase._0024NbC(_1);
 	}
 
-	public void _0024sWc(Action<string, MomentOfAssistDelegateMission> _1)
+	public void _0024obC(Action<string, MomentOfAssistDelegateMission> _1)
 	{
-		m_compEventDispatcherBase._0024sWc(_1);
+		m_compEventDispatcherBase._0024obC(_1);
 	}
 
-	public void _0024SWc(Action<string, MomentOfCooperateDelegateMission> _1)
+	public void _0024ObC(Action<string, MomentOfCooperateDelegateMission> _1)
 	{
-		m_compEventDispatcherBase._0024SWc(_1);
+		m_compEventDispatcherBase._0024ObC(_1);
 	}
 
-	public void _0024tWc(Action<GuildMemberInfo> _1)
+	public void _0024pbC(Action<GuildMemberInfo> _1)
 	{
-		m_compEventDispatcherBase._0024tWc(_1);
+		m_compEventDispatcherBase._0024pbC(_1);
 	}
 
-	public void _0024TWc(Action<string> _1)
+	public void _0024PbC(Action<string> _1)
 	{
-		m_compEventDispatcherBase._0024TWc(_1);
+		m_compEventDispatcherBase._0024PbC(_1);
 	}
 
-	public IEnumerable<GuildLogInfo> _0024fxc()
+	public IEnumerable<GuildLogInfo> _0024bBC()
 	{
-		return m_compLogBase._0024fxc();
+		return m_compLogBase._0024bBC();
 	}
 
-	public ILBGuildActivityBase _0024Uwc(GuildActivityType _1)
+	public ILBGuildActivityBase _0024QAC(GuildActivityType _1)
 	{
-		return m_compActivityBase._0024Uwc(_1);
+		return m_compActivityBase._0024QAC(_1);
 	}
 
-	public ILBGuildExpeditionActivityBase _0024vwc()
+	public ILBGuildExpeditionActivityBase _0024rAC()
 	{
-		return m_compActivityBase._0024vwc();
+		return m_compActivityBase._0024rAC();
 	}
 
-	public bool _0024Vwc(GuildActivityType _1)
+	public bool _0024RAC(GuildActivityType _1)
 	{
-		return m_compActivityBase._0024Vwc(_1);
+		return m_compActivityBase._0024RAC(_1);
 	}
 
-	public bool _0024wwc(ulong _1)
+	public bool _0024sAC(ulong _1)
 	{
-		return m_compActivityBase._0024wwc(_1);
+		return m_compActivityBase._0024sAC(_1);
 	}
 
-	public ILBGuildActivityBase _0024Wwc(ulong _1)
+	public ILBGuildActivityBase _0024SAC(ulong _1)
 	{
-		return m_compActivityBase._0024Wwc(_1);
+		return m_compActivityBase._0024SAC(_1);
 	}
 
-	public bool _0024xwc(string _1, ulong _1, int _1, out int _1)
+	public bool _0024tAC(string _1, ulong _1, int _1, out int _1)
 	{
-		return m_compActivityBase._0024xwc(_1, _1, _1, out _1);
+		return m_compActivityBase._0024tAC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024swc(string _1, ulong _1, int _1, int _1, IEnumerable<int> _1, out int _1)
+	public bool _0024oAC(string _1, ulong _1, int _1, int _1, IEnumerable<int> _1, out int _1)
 	{
-		return m_compActivityBase._0024swc(_1, _1, _1, _1, _1, out _1);
+		return m_compActivityBase._0024oAC(_1, _1, _1, _1, _1, out _1);
 	}
 
-	public bool _0024Swc(string _1, ulong _1, int _1, out int _1)
+	public bool _0024OAC(string _1, ulong _1, int _1, out int _1)
 	{
-		return m_compActivityBase._0024Swc(_1, _1, _1, out _1);
+		return m_compActivityBase._0024OAC(_1, _1, _1, out _1);
 	}
 
-	public bool _0024twc(string _1, ulong _1, int _1)
+	public bool _0024pAC(string _1, ulong _1, int _1)
 	{
-		return m_compActivityBase._0024twc(_1, _1, _1);
+		return m_compActivityBase._0024pAC(_1, _1, _1);
 	}
 
-	public void _0024Twc(int _1)
+	public void _0024PAC(int _1)
 	{
-		m_compActivityBase._0024Twc(_1);
+		m_compActivityBase._0024PAC(_1);
 	}
 
-	public int _0024uwc()
+	public int _0024qAC()
 	{
-		return m_compActivityBase._0024uwc();
+		return m_compActivityBase._0024qAC();
 	}
 
-	public int _0024iXc(ulong _1)
+	public int _0024ecC(ulong _1)
 	{
-		return m_compOperationalActivityBase._0024iXc(_1);
+		return m_compOperationalActivityBase._0024ecC(_1);
 	}
 
-	public bool _0024WWc(string _1, string _1, List<string> _1, Dictionary<string, string> _1, out int _1)
+	public bool _0024SbC(string _1, string _1, List<string> _1, Dictionary<string, string> _1, out int _1)
 	{
-		return m_compGMCmdBase._0024WWc(_1, _1, _1, _1, out _1);
+		return m_compGMCmdBase._0024SbC(_1, _1, _1, _1, out _1);
 	}
 
 	public bool CanGuildBattleApply(string _1, bool _1, out int _1)
@@ -712,73 +712,73 @@ public abstract class GuildBase : IGuildCompOwner, IGuildBase, IGuildBasicBase, 
 		return m_compGuildBattleBase.CanGuildBattleSetAutoApply(_1, _1, out _1);
 	}
 
-	public bool _0024yWc(string _1, out int _1)
+	public bool _0024ubC(string _1, out int _1)
 	{
-		return m_compGuildBattleBase._0024yWc(_1, out _1);
+		return m_compGuildBattleBase._0024ubC(_1, out _1);
 	}
 
-	public bool _0024YWc(string _1, string _1, out int _1)
+	public bool _0024UbC(string _1, string _1, out int _1)
 	{
-		return m_compGuildBattleBase._0024YWc(_1, _1, out _1);
+		return m_compGuildBattleBase._0024UbC(_1, _1, out _1);
 	}
 
-	public bool _0024zWc(string _1, out int _1)
+	public bool _0024vbC(string _1, out int _1)
 	{
-		return m_compGuildBattleBase._0024zWc(_1, out _1);
+		return m_compGuildBattleBase._0024vbC(_1, out _1);
 	}
 
-	public bool _0024ZWc(string _1, ulong _1, int _1, out int _1)
+	public bool _0024VbC(string _1, ulong _1, int _1, out int _1)
 	{
-		return m_compGuildBattleBase._0024ZWc(_1, _1, _1, out _1);
+		return m_compGuildBattleBase._0024VbC(_1, _1, _1, out _1);
 	}
 
-	public GuildTalentStatusInfo _0024Axc(int _1)
+	public GuildTalentStatusInfo _0024WbC(int _1)
 	{
-		return m_compTalentBase._0024Axc(_1);
+		return m_compTalentBase._0024WbC(_1);
 	}
 
-	public bool _0024bxc(string _1, int _1, bool _1, out int _1)
+	public bool _0024xbC(string _1, int _1, bool _1, out int _1)
 	{
-		return m_compTalentBase._0024bxc(_1, _1, _1, out _1);
+		return m_compTalentBase._0024xbC(_1, _1, _1, out _1);
 	}
 
-	public int _0024Bxc()
+	public int _0024XbC()
 	{
-		return m_compTalentBase._0024Bxc();
+		return m_compTalentBase._0024XbC();
 	}
 
-	public bool _0024cxc(string _1, int _1, out int _1)
+	public bool _0024ybC(string _1, int _1, out int _1)
 	{
-		return m_compTalentBase._0024cxc(_1, _1, out _1);
+		return m_compTalentBase._0024ybC(_1, _1, out _1);
 	}
 
-	public void _0024dxc(int _1)
+	public void _0024zbC(int _1)
 	{
-		m_compTalentBase._0024dxc(_1);
+		m_compTalentBase._0024zbC(_1);
 	}
 
-	public bool _0024Cxc(string _1, out int _1)
+	public bool _0024YbC(string _1, out int _1)
 	{
-		return m_compTalentBase._0024Cxc(_1, out _1);
+		return m_compTalentBase._0024YbC(_1, out _1);
 	}
 
-	public void _0024Dxc()
+	public void _0024ZbC()
 	{
-		m_compTalentBase._0024Dxc();
+		m_compTalentBase._0024ZbC();
 	}
 
-	public int _0024exc(GuildTalentTreeEffectType _1)
+	public int _0024aBC(GuildTalentTreeEffectType _1)
 	{
-		return m_compTalentBase._0024exc(_1);
+		return m_compTalentBase._0024aBC(_1);
 	}
 
-	public int _0024VWc()
+	public int _0024RbC()
 	{
-		return m_compExpeditionTeamBase._0024VWc();
+		return m_compExpeditionTeamBase._0024RbC();
 	}
 
-	public int _0024wWc()
+	public int _0024sbC()
 	{
-		return m_compExpeditionTeamBase._0024wWc();
+		return m_compExpeditionTeamBase._0024sbC();
 	}
 }

@@ -9,15 +9,15 @@ public class ActorBufAttachBufBySelf : ActorBufAttachBuf2Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		if (!m_owner._0024oeC() && _0024Kk() == 0 && _0024lk() == 1)
+		if (!m_owner._0024JIC() && _0024Kk() == 0 && _0024lk() == 1)
 		{
 			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner, _0024lk());
 		}
 		else
 		{
-			m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Kk(), _0024lk(), _0024Lk(), _0024VFC());
+			m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Kk(), _0024lk(), _0024Lk(), _0024skC());
 		}
 	}
 
@@ -36,17 +36,17 @@ public class ActorBufAttachBufBySelf : ActorBufAttachBuf2Targets
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected virtual bool _0024VFC()
+	protected virtual bool _0024skC()
 	{
 		return false;
 	}

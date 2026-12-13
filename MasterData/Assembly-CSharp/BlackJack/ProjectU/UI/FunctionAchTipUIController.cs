@@ -99,7 +99,7 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 	{
 		NotificationMessageType messageType = _1.MessageType;
 		int messageType2 = (int)_1.MessageType;
-		string text = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType2).TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType2).TemplateDescStrKey);
 		switch (messageType)
 		{
 		case NotificationMessageType.NotificationMessageType_AchievementMissionComplete:
@@ -110,7 +110,7 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(num4);
 			if (configDataMissionInfo != null)
 			{
-				text = string.Format(text, ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey));
+				text = string.Format(text, ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey));
 			}
 			break;
 		}
@@ -121,7 +121,7 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 			if (configDataCliqueMission != null)
 			{
 				ConfigDataCliqueManual configDataCliqueManual = ConfigDataLoader.Instance.GetConfigDataCliqueManual(configDataCliqueMission.CliqueId);
-				text = string.Format(text, ConfigDataUtils._0024kGb(configDataCliqueManual.NameStrKey), ConfigDataUtils._0024kGb(configDataCliqueMission.NameStrKey));
+				text = string.Format(text, ConfigDataUtils._0024MGb(configDataCliqueManual.NameStrKey), ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey));
 			}
 			break;
 		}
@@ -131,7 +131,7 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 			ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(num3);
 			if (configDataRiftChapterInfo != null)
 			{
-				text = string.Format(text, ConfigDataUtils._0024kGb(configDataRiftChapterInfo.NameStrKey));
+				text = string.Format(text, ConfigDataUtils._0024MGb(configDataRiftChapterInfo.NameStrKey));
 			}
 			break;
 		}
@@ -141,7 +141,7 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 			if (configDataItemInfo != null)
 			{
-				text = string.Format(text, ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey));
+				text = string.Format(text, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey));
 			}
 			break;
 		}
@@ -182,7 +182,7 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 		if (configDataItemInfo != null)
@@ -200,9 +200,9 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 			string arg = "";
 			if (num2 != 0)
 			{
-				arg = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2).NameStrKey);
+				arg = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2).NameStrKey);
 			}
-			return string.Format(text, arg, ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey));
+			return string.Format(text, arg, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey));
 		}
 		return text;
 	}
@@ -215,12 +215,12 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		ConfigDataPictureAlbumOpenInfo configDataPictureAlbumOpenInfo = ConfigDataLoader.Instance.GetConfigDataPictureAlbumOpenInfo(num);
 		if (configDataPictureAlbumOpenInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024kGb(configDataPictureAlbumOpenInfo.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024MGb(configDataPictureAlbumOpenInfo.NameStrKey));
 		}
 		return text;
 	}
@@ -233,12 +233,12 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(num);
 		if (configDataCampDiaryScenarioGroup != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024kGb(configDataCampDiaryScenarioGroup.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCampDiaryScenarioGroup.NameStrKey));
 		}
 		return text;
 	}
@@ -251,12 +251,12 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(num);
 		if (configDataRiftChapterInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024kGb(configDataRiftChapterInfo.ChapterIndexStrKey) + ConfigDataUtils._0024kGb(configDataRiftChapterInfo.NameStrKey), "");
+			text = string.Format(text, ConfigDataUtils._0024MGb(configDataRiftChapterInfo.ChapterIndexStrKey) + ConfigDataUtils._0024MGb(configDataRiftChapterInfo.NameStrKey), "");
 		}
 		return text;
 	}
@@ -269,14 +269,14 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		int num2 = (int)_1.MessageParams.get_Item(1);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(num2);
 		if (configDataCharacterAchievementInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey), ConfigDataUtils._0024kGb(configDataCharacterAchievementInfo.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey), ConfigDataUtils._0024MGb(configDataCharacterAchievementInfo.NameStrKey));
 		}
 		return text;
 	}
@@ -289,13 +289,13 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		int num2 = (int)_1.MessageParams.get_Item(1) + 1;
 		ConfigDataCharacterFettersGroupInfo configDataCharacterFettersGroupInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFettersGroupInfo(num);
 		if (configDataCharacterFettersGroupInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024kGb(configDataCharacterFettersGroupInfo.NameStrKey), num2);
+			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCharacterFettersGroupInfo.NameStrKey), num2);
 		}
 		return text;
 	}
@@ -308,12 +308,12 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(num);
 		if (configDataCardPoolInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024kGb(configDataCardPoolInfo.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCardPoolInfo.NameStrKey));
 		}
 		return text;
 	}
@@ -331,12 +331,12 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024kGb(configDataNotificationTemplate.TemplateDescStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
 		int num = (int)_1.MessageParams.get_Item(0);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(num);
 		if (configDataMissionInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey));
+			text = string.Format(text, ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey));
 		}
 		return text;
 	}

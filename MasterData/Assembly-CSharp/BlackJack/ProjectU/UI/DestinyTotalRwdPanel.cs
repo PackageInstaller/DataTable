@@ -67,8 +67,8 @@ public class DestinyTotalRwdPanel : UIControllerBase
 	public void UpdateView()
 	{
 		m_goodsItems.ClearItem();
-		m_txtValue.text = m_curActor._0024Tgd().ToString();
-		ConfigDataCharacterStargazingLevelRewardInfo configDataCharacterStargazingLevelRewardInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingLevelRewardInfo(m_curActor._0024QeC());
+		m_txtValue.text = m_curActor._0024wKd().ToString();
+		ConfigDataCharacterStargazingLevelRewardInfo configDataCharacterStargazingLevelRewardInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingLevelRewardInfo(m_curActor._0024MIC());
 		if (configDataCharacterStargazingLevelRewardInfo == null)
 		{
 			return;
@@ -76,8 +76,8 @@ public class DestinyTotalRwdPanel : UIControllerBase
 		List<StargazingLevelRewardInfo> list = configDataCharacterStargazingLevelRewardInfo.RewardInfo.ToList();
 		list.Sort((StargazingLevelRewardInfo stargazingLevelRewardInfo, StargazingLevelRewardInfo stargazingLevelRewardInfo2) =>
 		{
-			bool flag = m_curActor._0024Ugd(stargazingLevelRewardInfo.TotalLevel);
-			bool flag2 = m_curActor._0024Ugd(stargazingLevelRewardInfo2.TotalLevel);
+			bool flag = m_curActor._0024xKd(stargazingLevelRewardInfo.TotalLevel);
+			bool flag2 = m_curActor._0024xKd(stargazingLevelRewardInfo2.TotalLevel);
 			if (flag == flag2)
 			{
 				return stargazingLevelRewardInfo.TotalLevel - stargazingLevelRewardInfo2.TotalLevel;

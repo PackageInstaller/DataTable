@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaBattleReport
 {
 	[CompilerGenerated]
-	private PeakArenaBattleReportInfo _0024dLA;
+	private PeakArenaBattleReportInfo _0024NmA;
 
 	[CompilerGenerated]
-	private BattleRecord _0024DLA;
+	private BattleRecord _0024omA;
 
 	public PeakArenaBattleReportInfo ReportInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dLA;
+			return _0024NmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dLA = value;
+			_0024NmA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class PeakArenaBattleReport
 		[CompilerGenerated]
 		get
 		{
-			return _0024DLA;
+			return _0024omA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DLA = value;
+			_0024omA = value;
 		}
 	}
 }

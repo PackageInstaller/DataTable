@@ -70,7 +70,7 @@ public class AdventureEventItemUICtrl : UIControllerBase
 
 	public static bool IsCliqueDelegateEvent(ConfigDataWayPointEventInfo _1)
 	{
-		foreach (CliqueMissionInfo item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024xqd())
+		foreach (CliqueMissionInfo item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024bvd())
 		{
 			if (item.State != CliqueMissionState.Accept)
 			{
@@ -113,7 +113,7 @@ public class AdventureEventItemUICtrl : UIControllerBase
 		m_config = _1;
 		m_bTimeExpire = false;
 		m_staminacostTxt.text = _1.EnergySuccess.ToString();
-		m_titleTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_titleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.FuncTypeParam);
 		if (configDataBattleSceneInfo == null)
 		{
@@ -168,7 +168,7 @@ public class AdventureEventItemUICtrl : UIControllerBase
 		if (m_randEvt != null && m_timeTxt != null)
 		{
 			ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			TimeSpan timeSpan = new DateTime(m_randEvt.ExpiredTime) - projectUPlayerContext.GamePlayer._0024Jpd();
+			TimeSpan timeSpan = new DateTime(m_randEvt.ExpiredTime) - projectUPlayerContext.GamePlayer._0024NTd();
 			m_timeTxt.text = UIUtility.TimeSpanToStringDay2(timeSpan);
 			m_bTimeExpire = timeSpan.Ticks <= 0;
 			if (IsExipre)

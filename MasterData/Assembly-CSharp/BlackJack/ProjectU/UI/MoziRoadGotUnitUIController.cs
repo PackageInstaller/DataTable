@@ -55,8 +55,8 @@ public class MoziRoadGotUnitUIController : UIControllerBase
 			if (configDataMoziCoreUnit != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziCoreUnit.Icon);
-				m_nameText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024kGb(configDataMoziCoreUnit.NameStrKey));
-				m_descText.text = ConfigDataUtils._0024kGb(configDataMoziCoreUnit.CoreTipsInfoStrKey);
+				m_nameText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024MGb(configDataMoziCoreUnit.NameStrKey));
+				m_descText.text = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.CoreTipsInfoStrKey);
 			}
 			break;
 		}
@@ -66,8 +66,8 @@ public class MoziRoadGotUnitUIController : UIControllerBase
 			if (configDataMoziSkillUnit != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziSkillUnit.Icon);
-				m_nameText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024kGb(configDataMoziSkillUnit.NameStrKey));
-				m_descText.text = ConfigDataUtils._0024kGb(configDataMoziSkillUnit.SkillTipsInfoStrKey);
+				m_nameText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTipsInfo), ConfigDataUtils._0024MGb(configDataMoziSkillUnit.NameStrKey));
+				m_descText.text = ConfigDataUtils._0024MGb(configDataMoziSkillUnit.SkillTipsInfoStrKey);
 			}
 			break;
 		}

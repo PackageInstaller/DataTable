@@ -7,18 +7,18 @@ public class NormalPointEvent : PointEventBase
 	{
 	}
 
-	public override bool _0024tfE()
+	public override bool _0024JME()
 	{
-		if (_0024TfE(0))
+		if (_0024kME(0))
 		{
 			return false;
 		}
 		int ;
-		return _0024SfE(out );
+		return _0024jME(out );
 	}
 
-	public override bool _0024TfE(byte _1 = 0)
+	public override bool _0024kME(byte _1 = 0)
 	{
-		return m_dc._0024xdE(m_config.ID, _1);
+		return m_dc._0024NKE(m_config.ID, _1);
 	}
 }

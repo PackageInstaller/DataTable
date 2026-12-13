@@ -104,7 +104,7 @@ public class GuildBattleAttackInstructionUIController : UIControllerBase
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
-			List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
+			List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
 			for (int i = 0; i < clientEntityList.Count && i < m_itemCtrlLst.Count; i++)
 			{
 				m_itemCtrlLst.get_Item(i).UpdateView(clientEntityList.get_Item(i));
@@ -119,7 +119,7 @@ public class GuildBattleAttackInstructionUIController : UIControllerBase
 		{
 			return;
 		}
-		List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
+		List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = gamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
 		for (int i = 0; i < clientEntityList.Count && i < m_itemCtrlLst.Count; i++)
 		{
 			if (m_itemCtrlLst.get_Item(i).GuildId == _1)

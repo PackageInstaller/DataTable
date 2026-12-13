@@ -132,7 +132,7 @@ public class SoulSuUIController : UIControllerBase
 		{
 			Debug.LogError("soulsu lock prop num error ", num5);
 		}
-		List<ItemInfo> list = GameStaticVar.gamePlayer._0024DdD(num5, _1.SoulTemplateId, _1.IsSlimMode, out var _);
+		List<ItemInfo> list = GameStaticVar.gamePlayer._0024ciD(num5, _1.SoulTemplateId, _1.IsSlimMode, out var _);
 		if (list == null)
 		{
 			list = new List<ItemInfo>(1);
@@ -141,7 +141,7 @@ public class SoulSuUIController : UIControllerBase
 		{
 			list.Add(_1.IsSlimMode ? configDataSoulSuhunSlimModeInfo.Material.get_Item(0) : configDataSoulSuhunLockMaterialInfo.Material.get_Item(0));
 		}
-		List<ItemInfo> list2 = ((list.Count <= 1) ? list : BagItemHelper._0024qKB(list));
+		List<ItemInfo> list2 = ((list.Count <= 1) ? list : BagItemHelper._0024pLB(list));
 		_1.SetUseMaterialList(list2);
 		ItemInfo itemInfo = list2.get_Item(0);
 		int num6 = 0;
@@ -156,7 +156,7 @@ public class SoulSuUIController : UIControllerBase
 		int num7 = 0;
 		foreach (ItemInfo item3 in list2)
 		{
-			num7 += GameStaticVar.gamePlayer._0024MOd(item3.ItemId, item3.ItemType);
+			num7 += GameStaticVar.gamePlayer._0024Qtd(item3.ItemId, item3.ItemType);
 		}
 		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(itemInfo.ItemId, itemInfo.ItemType));
 		string arg;
@@ -193,7 +193,7 @@ public class SoulSuUIController : UIControllerBase
 				soulSuItemCtrl.EventOnItemTipClick = OnItemTipBtnClick;
 				soulSuItemCtrl.EventOnDeleteBtnClick = OnItemDeleteBtnClick;
 			}
-			SoulItemInfo soulItemInfo = ((i < num) ? GameStaticVar.gamePlayer._0024lcD<SoulItemInfo>(_1.MaterialList.get_Item(i)) : null);
+			SoulItemInfo soulItemInfo = ((i < num) ? GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1.MaterialList.get_Item(i)) : null);
 			soulSuItemCtrl.ShowView(soulItemInfo, _1.MarkPropList, m_keepList);
 		}
 		m_itemPool.DeactiveFrom(maxConsumeCount);

@@ -137,7 +137,7 @@ public class BattleCTriditionalStyleBufBagUITask(string _1) : UITask(typeof(Batt
 	protected override void UpdateDataCache()
 	{
 		m_bufIds.Clear();
-		List<ConfigDataCTriditionalStyleBufInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024Fad();
+		List<ConfigDataCTriditionalStyleBufInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024HEd();
 		if (list != null && list.Count > 0)
 		{
 			foreach (ConfigDataCTriditionalStyleBufInfo item in list)

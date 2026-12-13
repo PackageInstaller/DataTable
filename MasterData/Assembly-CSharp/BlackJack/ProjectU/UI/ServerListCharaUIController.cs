@@ -65,13 +65,13 @@ public class ServerListCharaUIController : UIControllerBase
 	{
 		if (_1 < 24)
 		{
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Hour), _1);
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Hour), _1);
 		}
 		if (_1 < 720)
 		{
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Day), _1 / 24);
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Day), _1 / 24);
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Month), _1 / 24 / 30);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Month), _1 / 24 / 30);
 	}
 
 	private void OnConfirm(UIControllerBase _1)

@@ -76,7 +76,7 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 			m_mainCtrl.EventGoToAction = null;
 			m_mainCtrl.EventGoChgAction = null;
 		}
-		m_playerContext.GamePlayer._0024IJd(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
 		base.OnStop();
 	}
 
@@ -95,7 +95,7 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 			m_mainCtrl.EventGoToAction = EventGoToAction;
 			m_mainCtrl.EventGoChgAction = EventGoChgAction;
 		}
-		m_playerContext.GamePlayer._0024iJd(PlayerContext_OnEnergyChange);
+		m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
 	}
 
 	private void PlayerContext_OnEnergyChange(int _1, int _1)
@@ -176,13 +176,13 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 		List<int> chrIds = new List<int>();
 		foreach (StaticActor selActor in m_mainCtrl.m_selActors)
 		{
-			chrIds.Add(selActor._0024QeC());
+			chrIds.Add(selActor._0024MIC());
 		}
 		AppointUnitInfo curAppointInfo = m_mainCtrl.m_curAppointInfo;
 		Action action = () =>
 		{
 			int _2 = 0;
-			if (!GameStaticVar.gamePlayer._0024tbD(curAppointInfo.m_config.ID, m_mainCtrl.m_round, chrIds, out _2))
+			if (!GameStaticVar.gamePlayer._0024RgD(curAppointInfo.m_config.ID, m_mainCtrl.m_round, chrIds, out _2))
 			{
 				WorldMapUtil.HanleEnterLevelError(_2);
 			}
@@ -250,7 +250,7 @@ public class AppointInfoTask(string _1) : UITask(typeof(AppointInfoTask).Name)
 			AppointStartNetTask appointStartNetTask2 = task as AppointStartNetTask;
 			if (appointStartNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.Appoint_StateChg);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_StateChg);
 				UIIntent uIIntent = ((m_currIntent is UIIntentReturnable) ? (m_currIntent as UIIntentReturnable).PrevTaskIntent : null);
 				if (uIIntent.TargetTaskName == typeof(AppointMainUITask).Name)
 				{

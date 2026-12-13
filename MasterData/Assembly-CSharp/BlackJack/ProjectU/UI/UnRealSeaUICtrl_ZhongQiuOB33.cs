@@ -134,7 +134,7 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 			}
 			else
 			{
-				int num = PlayerContext.GamePlayer._0024MOd(sweepItem, ItemType.ItemType_Item);
+				int num = PlayerContext.GamePlayer._0024Qtd(sweepItem, ItemType.ItemType_Item);
 				m_txtSweepTickets.SetTextSafely(num);
 			}
 		}
@@ -153,14 +153,14 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(settingCfg.ActivityID);
 			if (activityInfo != null)
 			{
-				if (activityInfo._0024ECe().IsResident)
+				if (activityInfo._0024QIe().IsResident)
 				{
 					m_timeGroup.SetActiveSafely(_1: false);
 				}
 				else
 				{
 					m_timeGroup.SetActiveSafely(_1: true);
-					text = GetFormatDateTime(activityInfo._0024FCe(), activityInfo._0024gCe());
+					text = GetFormatDateTime(activityInfo._0024RIe(), activityInfo._0024sIe());
 				}
 			}
 		}
@@ -170,7 +170,7 @@ public sealed class UnRealSeaUICtrl_ZhongQiuOB33 : UIControllerBase
 
 	private string GetFormatDateTime(DateTime _1, DateTime _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
 		return _1.ToString(text) + "-" + _1.ToString(text);
 	}
 

@@ -211,7 +211,7 @@ public class WuDaoCupLevelDetailUIController : UIControllerBase
 
 	private int UpdateBattleAchievements(ConfigDataBattleSceneInfo _1)
 	{
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024VUb(_1, BattleType.BattleType_WuDaoCup);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, BattleType.BattleType_WuDaoCup);
 		if (list == null || list.Count == 0)
 		{
 			return 0;

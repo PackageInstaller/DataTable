@@ -9,7 +9,7 @@ public class BattleCompRuleFake : BattleCompRuleBase
 	{
 	}
 
-	public override IEnumerator _0024QVC()
+	public override IEnumerator _0024Sad()
 	{
 		yield return null;
 	}

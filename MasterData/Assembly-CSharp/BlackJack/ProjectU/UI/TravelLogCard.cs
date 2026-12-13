@@ -55,7 +55,7 @@ public class TravelLogCard : UIControllerBase
 		if (text.Contains("{NAME}"))
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-			string newValue = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey) : string.Empty);
+			string newValue = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : string.Empty);
 			text = text.Replace("{NAME}", newValue);
 		}
 		m_txt.SetTextSafely(text);

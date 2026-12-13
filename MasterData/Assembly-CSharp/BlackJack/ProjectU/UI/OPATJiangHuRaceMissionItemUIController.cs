@@ -52,7 +52,7 @@ public class OPATJiangHuRaceMissionItemUIController : UIControllerBase
 	public void UpdateItem(int _1)
 	{
 		m_missionId = _1;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(_1);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(_1);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(m_missionId);
 		if (configDataMissionInfo == null)
 		{
@@ -62,7 +62,7 @@ public class OPATJiangHuRaceMissionItemUIController : UIControllerBase
 		m_dropId = configDataMissionInfo.DropReward;
 		gameObject.SetActiveSafely(_1: true);
 		bool flag = iLBGamePlayerProcessingMissionBase == null;
-		bool flag2 = iLBGamePlayerProcessingMissionBase?._0024hBe() ?? false;
+		bool flag2 = iLBGamePlayerProcessingMissionBase?._0024tHe() ?? false;
 		if (m_stateCtrl != null)
 		{
 			CommonUIStateController stateCtrl = m_stateCtrl;
@@ -91,8 +91,8 @@ public class OPATJiangHuRaceMissionItemUIController : UIControllerBase
 
 	private void OnButtonClick()
 	{
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(m_missionId);
-		if (iLBGamePlayerProcessingMissionBase == null || !iLBGamePlayerProcessingMissionBase._0024hBe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(m_missionId);
+		if (iLBGamePlayerProcessingMissionBase == null || !iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			List<ItemInfo> list = new List<ItemInfo>();
 			UIUtility.AddItemInfoToListByDropGroup(m_dropId, list);

@@ -11,35 +11,35 @@ public class BattleActorNpc : BattleActorChar, IBattleActorNpc, IBattleActorChar
 	{
 	}
 
-	protected override IBattleActorCompBasicCtx _0024SaC()
+	protected override IBattleActorCompBasicCtx _0024oEC()
 	{
 		return new BattleActorCompBasicCtx(this, m_sourceType, BattleActorType.Npc, m_actorId);
 	}
 
-	public override bool _0024KfC()
+	public override bool _0024hJC()
 	{
 		return _0024UI();
 	}
 
-	public override IEnumerable<BattleGrid> _0024lfC(Grid2D? _1 = null)
+	public override IEnumerable<BattleGrid> _0024HJC(Grid2D? _1 = null)
 	{
-		if (!_0024KfC())
+		if (!_0024hJC())
 		{
 			return EnumerableEmptyRefs.EmptyGrids;
 		}
-		if (_0024kbC()._0024GyA())
+		if (_0024gFC()._0024iyA())
 		{
-			return m_compMoveable._0024zKC(_1);
+			return m_compMoveable._0024VpC(_1);
 		}
-		BattleTeamBase battleTeamBase = _0024KbC();
-		if (battleTeamBase != null && battleTeamBase._0024PHA())
+		BattleTeamBase battleTeamBase = _0024GFC();
+		if (battleTeamBase != null && battleTeamBase._0024MHA())
 		{
-			return m_compMoveable._0024zKC(_1);
+			return m_compMoveable._0024VpC(_1);
 		}
-		return m_compBufContainer._0024SLC();
+		return m_compBufContainer._0024pqC();
 	}
 
-	public override bool _0024hFC(FightCmdType _1, out int _1)
+	public override bool _0024DkC(FightCmdType _1, out int _1)
 	{
 		switch (_1)
 		{
@@ -56,9 +56,9 @@ public class BattleActorNpc : BattleActorChar, IBattleActorNpc, IBattleActorChar
 		}
 	}
 
-	public override void _0024LaC()
+	public override void _0024hEC()
 	{
-		base._0024LaC();
-		_0024MaC();
+		base._0024hEC();
+		_0024iEC();
 	}
 }

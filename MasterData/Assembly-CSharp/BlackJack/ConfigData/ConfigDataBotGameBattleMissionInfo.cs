@@ -121,7 +121,7 @@ public sealed class ConfigDataBotGameBattleMissionInfo : IMessage<ConfigDataBotG
 		}
 	}
 
-	public string MissionDesc => ConfigDataUtils._0024kGb(MissionDescStrKey);
+	public string MissionDesc => ConfigDataUtils._0024MGb(MissionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string MissionTitleStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataBotGameBattleMissionInfo : IMessage<ConfigDataBotG
 		}
 	}
 
-	public string MissionTitle => ConfigDataUtils._0024kGb(MissionTitleStrKey);
+	public string MissionTitle => ConfigDataUtils._0024MGb(MissionTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBotGameBattleMissionInfo()

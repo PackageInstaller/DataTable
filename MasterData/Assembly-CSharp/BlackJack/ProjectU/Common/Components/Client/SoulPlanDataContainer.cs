@@ -5,16 +5,16 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class SoulPlanDataContainer : SoulPlanDataContainerBase, ISoulPlanDataContainer, ISoulPlanDataContainerBase
 {
-	private SoulPlanDataSection _0024neb;
+	private SoulPlanDataSection _0024lgb;
 
-	public override void _0024JaD(SoulPlanDataSectionBase _1)
+	public override void _0024hfD(SoulPlanDataSectionBase _1)
 	{
-		base._0024JaD(_1);
-		_0024neb = (SoulPlanDataSection)_1;
+		base._0024hfD(_1);
+		_0024lgb = (SoulPlanDataSection)_1;
 	}
 
-	public IEnumerable<SoulFilterPlanInfo> _0024jaD()
+	public IEnumerable<SoulFilterPlanInfo> _0024GfD()
 	{
-		return _0024neb.m_filterPlanInfos;
+		return _0024lgb.m_filterPlanInfos;
 	}
 }

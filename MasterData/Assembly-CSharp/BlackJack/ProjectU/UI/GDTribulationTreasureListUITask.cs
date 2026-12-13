@@ -151,14 +151,14 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 			}, null, MessageBoxType.Normal, _1: true);
 			return;
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
 		GDTribulationSPCharInfo spCharacterInfo = GDTribulationSpUtil.GetSpCharacterInfo(m_entryId, m_selectCharId);
-		int num = gDTribulationEntryInfo._0024uib(_1);
+		int num = gDTribulationEntryInfo._0024Wib(_1);
 		int num2 = spCharacterInfo?.TreasureIdEquiped ?? 0;
 		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo2 = ((num2 == 0) ? null : ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(num2));
 		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(_1);
 		bool isEquip = num2 != _1;
-		if (!GameStaticVar.gamePlayer._0024UpD(m_entryId, m_selectCharId, _1, isEquip, out var _2, out var _3))
+		if (!GameStaticVar.gamePlayer._0024KUD(m_entryId, m_selectCharId, _1, isEquip, out var _2, out var _3))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_3);
 			return;
@@ -249,7 +249,7 @@ public class GDTribulationTreasureListUITask(string _1) : UITask(_1)
 			uITaskBase = ((configDataGDTribulationEntryInfo.Type != 2) ? UIManager.Instance.FindUITaskWithName(typeof(GDTribulationMainUITask).Name) : UIManager.Instance.FindUITaskWithName(typeof(GDTribulationMainType3UITask).Name));
 		}
 		GDTribulationMainUtil.StartMainUITask((uITaskBase != null) ? (uITaskBase.CurrentIntent as UIIntentReturnable).PrevTaskIntent : null, m_entryId);
-		Singleton<EventManager>.Instance._0024sNb(EventID.GDTribulation_MoveToLevelAndCheckAchievement, configDataGDTribulationTreasureInfo.LimitLevelId);
+		Singleton<EventManager>.Instance._0024VNb(EventID.GDTribulation_MoveToLevelAndCheckAchievement, configDataGDTribulationTreasureInfo.LimitLevelId);
 		Pause();
 	}
 

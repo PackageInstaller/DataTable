@@ -120,13 +120,13 @@ public class BuddhaOldRegionUITask(string _1) : UITask(typeof(BuddhaOldRegionUIT
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnStop();
 	}
 
@@ -200,7 +200,7 @@ public class BuddhaOldRegionUITask(string _1) : UITask(typeof(BuddhaOldRegionUIT
 	private void InitPipeline(UIIntent _1)
 	{
 		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		m_oldRegionCopyInfo = uIIntentCustom.GetClassParam<ConfigDataOldRegionCopyInfo>("OldRegionCopyInfo");
 		int structParam = uIIntentCustom.GetStructParam<int>("level");
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(structParam);
@@ -265,7 +265,7 @@ public class BuddhaOldRegionUITask(string _1) : UITask(typeof(BuddhaOldRegionUIT
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			if (!projectUPlayerContext.GamePlayer._0024bDD(m_curLevelInfo.Energy))
+			if (!projectUPlayerContext.GamePlayer._0024ZiD(m_curLevelInfo.Energy))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(2005);
 				return;
@@ -387,7 +387,7 @@ public class BuddhaOldRegionUITask(string _1) : UITask(typeof(BuddhaOldRegionUIT
 		List<int> list = ((configDataBuddhaCityInfo != null) ? configDataBuddhaCityInfo.BuddhaTaskList : new List<int>());
 		int count = list.Count;
 		OldRegionCopyBattleType copyBattleType = GetCopyBattleType(m_curLevelInfo);
-		BuddhaHighestInfo buddhaHighestInfo = m_playerContext.GamePlayer._0024tFD(copyBattleType);
+		BuddhaHighestInfo buddhaHighestInfo = m_playerContext.GamePlayer._0024RKD(copyBattleType);
 		int num = buddhaHighestInfo?.Difficulty ?? 0;
 		int num2 = 0;
 		if (buddhaHighestInfo != null)
@@ -419,12 +419,12 @@ public class BuddhaOldRegionUITask(string _1) : UITask(typeof(BuddhaOldRegionUIT
 		if (m_curLevelInfo != null)
 		{
 			int num = curLevelId;
-			if (!m_playerContext.GamePlayer._0024SFD(num, out var ))
+			if (!m_playerContext.GamePlayer._0024rKD(num, out var ))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial();
 				return;
 			}
-			if (!m_playerContext.GamePlayer._0024bDD(m_curLevelInfo.Energy))
+			if (!m_playerContext.GamePlayer._0024ZiD(m_curLevelInfo.Energy))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(2005);
 				return;

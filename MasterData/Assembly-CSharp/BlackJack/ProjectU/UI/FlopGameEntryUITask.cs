@@ -114,13 +114,13 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 			});
 			m_mainCtrl.EventOnReward += OnWeekRewardCb;
 		}
-		m_playerContext.GamePlayer._0024iJd(OnRegUpdateView);
+		m_playerContext.GamePlayer._0024lod(OnRegUpdateView);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		m_mainCtrl.EventOnReward -= OnWeekRewardCb;
-		m_playerContext.GamePlayer._0024IJd(OnRegUpdateView);
+		m_playerContext.GamePlayer._0024Lod(OnRegUpdateView);
 		base.ClearAllContextAndRes();
 	}
 
@@ -183,11 +183,11 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 	private void OnEnterGame(UIControllerBase _1)
 	{
 		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024fyd() != null && GameStaticVar.gamePlayer._0024fyd().GameConfId == m_curSelConfId)
+		if (GameStaticVar.gamePlayer._0024pCD() != null && GameStaticVar.gamePlayer._0024pCD().GameConfId == m_curSelConfId)
 		{
 			EnterGame();
 		}
-		else if (!GameStaticVar.gamePlayer._0024IWD(m_curSelConfId, FlopGameFaBaoSelUITask.GetConfIds(), out _2))
+		else if (!GameStaticVar.gamePlayer._0024ace(m_curSelConfId, FlopGameFaBaoSelUITask.GetConfIds(), out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 		}
@@ -199,7 +199,7 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 
 	private void EnterGame()
 	{
-		if (m_curSelConfId == 1 || GameStaticVar.gamePlayer._0024fyd() != null)
+		if (m_curSelConfId == 1 || GameStaticVar.gamePlayer._0024pCD() != null)
 		{
 			FlopGameUITask.CheckStartUITask(m_curSelConfId, new List<int>(), m_currIntent, Pause);
 		}
@@ -301,12 +301,12 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 
 	private void OnWeekRewardCb(ConfigDataTearlessGateWeeklyRewardRuleInfo _1)
 	{
-		if (GameStaticVar.gamePlayer._0024nWD() < _1.MinScore)
+		if (GameStaticVar.gamePlayer._0024Ece() < _1.MinScore)
 		{
 			CommonLogicUtil.ConvertDropIdToBagItemBase(_1.RewardId, out var _2);
 			PreviewRewardUITask.StartUITask(null, _2);
 		}
-		else if (!GameStaticVar.gamePlayer._0024Gyd().Contains(_1.ID))
+		else if (!GameStaticVar.gamePlayer._0024QCD().Contains(_1.ID))
 		{
 			StartRewardTask(_1);
 		}
@@ -354,9 +354,9 @@ public class FlopGameEntryUITask(string _1) : UITask(typeof(FlopGameEntryUITask)
 			{
 				m_curSelConfId = structParam;
 			}
-			else if (GameStaticVar.gamePlayer._0024fyd() != null)
+			else if (GameStaticVar.gamePlayer._0024pCD() != null)
 			{
-				m_curSelConfId = GameStaticVar.gamePlayer._0024fyd().GameConfId;
+				m_curSelConfId = GameStaticVar.gamePlayer._0024pCD().GameConfId;
 			}
 			else
 			{

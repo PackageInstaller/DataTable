@@ -34,7 +34,7 @@ public class SouShenPVPBattleReportItemUIController : ScrollItemBaseUIController
 		if (m_data != null)
 		{
 			m_itemCtrl.RefreshUI(m_data.InstanceId, m_data.AttackerInfo, m_data.DefenderInfo, m_data.CreateTime, m_data.WinUserId);
-			m_itemCtrl.SetModeText(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenPvpBattleReportModeName));
+			m_itemCtrl.SetModeText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenPvpBattleReportModeName));
 			m_itemCtrl.SetIDActive(_1: false);
 		}
 	}

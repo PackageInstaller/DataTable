@@ -11,18 +11,18 @@ public class ActorBufConPassiveMoveAfterCastSkill : ActorBufPassiveMoveOnStageBa
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (m_owner._0024QbC() && IsBreakWhenOwnerIsDead)
+		if (m_owner._0024MFC() && IsBreakWhenOwnerIsDead)
 		{
 			return;
 		}
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleActorBase item in _0024nFC())
+		foreach (BattleActorBase item in _0024JkC())
 		{
 			if (item is BattleActorChar battleActorChar)
 			{
-				BattleGrid battleGrid = battleActorChar._0024WbC();
+				BattleGrid battleGrid = battleActorChar._0024SFC();
 				if (_0024vm(battleGrid))
 				{
 					list.Add(battleActorChar);
@@ -33,7 +33,7 @@ public class ActorBufConPassiveMoveAfterCastSkill : ActorBufPassiveMoveOnStageBa
 		{
 			return;
 		}
-		BattlePassiveMoveHelper._0024NCb(list, m_owner._0024pbC());
+		BattlePassiveMoveHelper._0024pCb(list, m_owner._0024lFC());
 		IBattleActorEnv battleActorEnv = _0024El();
 		int num = _0024Sm();
 		int val = _0024tm();
@@ -43,25 +43,25 @@ public class ActorBufConPassiveMoveAfterCastSkill : ActorBufPassiveMoveOnStageBa
 			int num2 = _0024um(m_owner, item2);
 			if (num2 != 0)
 			{
-				Grid2D grid2D = item2._0024pbC();
-				BattlePassiveMoveHelper._0024pCb(battleActorEnv, m_owner, list2, _0024XgC(), num2, _0024ygC(), null, null, this, _1: true, 0);
-				Grid2D grid2D2 = item2._0024pbC();
-				int num3 = Grid2D._0024YEb(grid2D, grid2D2);
+				Grid2D grid2D = item2._0024lFC();
+				BattlePassiveMoveHelper._0024QCb(battleActorEnv, m_owner, list2, _0024uKC(), num2, _0024UKC(), null, null, this, _1: true, 0);
+				Grid2D grid2D2 = item2._0024lFC();
+				int num3 = Grid2D._0024afb(grid2D, grid2D2);
 				if (num3 > 0)
 				{
 					int num4 = Math.Min(num3, val);
-					item2._0024jcC(num, num4, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+					item2._0024EGC(num, num4, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 				}
 			}
 		}
 	}
 
-	protected override PassiveMoveType _0024XgC()
+	protected override PassiveMoveType _0024uKC()
 	{
 		return PassiveMoveType.PassiveMoveType_Push;
 	}
 
-	protected override int? _0024ygC()
+	protected override int? _0024UKC()
 	{
 		return _0024Eq(0);
 	}
@@ -90,17 +90,17 @@ public class ActorBufConPassiveMoveAfterCastSkill : ActorBufPassiveMoveOnStageBa
 
 	protected int _0024um(BattleActorBase _1, BattleActorBase _1)
 	{
-		Grid2D grid2D = _1._0024pbC();
-		if (grid2D.m_x != _1._0024pbC().m_x && grid2D.m_y != _1._0024pbC().m_y)
+		Grid2D grid2D = _1._0024lFC();
+		if (grid2D.m_x != _1._0024lFC().m_x && grid2D.m_y != _1._0024lFC().m_y)
 		{
 			return 0;
 		}
 		int num = 1;
 		IBattleActorEnv battleActorEnv = _0024El();
-		Grid2D grid2D2 = _1._0024pbC();
-		if (grid2D.m_x == _1._0024pbC().m_x)
+		Grid2D grid2D2 = _1._0024lFC();
+		if (grid2D.m_x == _1._0024lFC().m_x)
 		{
-			bool flag = ((grid2D.m_y <= _1._0024pbC().m_y) ? true : false);
+			bool flag = ((grid2D.m_y <= _1._0024lFC().m_y) ? true : false);
 			int num2 = 1;
 			while (true)
 			{
@@ -115,7 +115,7 @@ public class ActorBufConPassiveMoveAfterCastSkill : ActorBufPassiveMoveOnStageBa
 		}
 		else
 		{
-			bool flag = ((grid2D.m_x <= _1._0024pbC().m_x) ? true : false);
+			bool flag = ((grid2D.m_x <= _1._0024lFC().m_x) ? true : false);
 			int num3 = 1;
 			while (true)
 			{
@@ -133,7 +133,7 @@ public class ActorBufConPassiveMoveAfterCastSkill : ActorBufPassiveMoveOnStageBa
 
 	protected bool _0024Um(IBattleActorEnv _1, Grid2D _1)
 	{
-		BattleGrid battleGrid = _1._0024rad(_1);
+		BattleGrid battleGrid = _1._0024tEd(_1);
 		if (battleGrid == null)
 		{
 			return false;
@@ -143,7 +143,7 @@ public class ActorBufConPassiveMoveAfterCastSkill : ActorBufPassiveMoveOnStageBa
 
 	protected bool _0024vm(BattleGrid _1)
 	{
-		BattleActorGroundBuf battleActorGroundBuf = _1._0024oH();
+		BattleActorGroundBuf battleActorGroundBuf = _1._0024OH();
 		if (battleActorGroundBuf != null)
 		{
 			return _0024Tm(battleActorGroundBuf.Config.ID);

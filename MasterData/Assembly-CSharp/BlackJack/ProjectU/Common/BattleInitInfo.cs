@@ -57,14 +57,14 @@ public class BattleInitInfo
 
 	public Dictionary<int, int> m_charId2HpRemainValue = new Dictionary<int, int>();
 
-	public int _0024gYA(GameInitParamType _1)
+	public int _0024hYA(GameInitParamType _1)
 	{
 		int value = 0;
 		m_battleParamExts.TryGetValue(_1, out value);
 		return value;
 	}
 
-	public void _0024GYA(Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1)
+	public void _0024HYA(Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1)
 	{
 		if (_1 != null)
 		{
@@ -84,7 +84,7 @@ public class BattleInitInfo
 		}
 	}
 
-	public bool _0024hYA(string _1, BufSrcType _1, int _1)
+	public bool _0024iYA(string _1, BufSrcType _1, int _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{

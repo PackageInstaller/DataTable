@@ -12,7 +12,7 @@ public static class ConfigDataInteractActionReflection
 
 	static ConfigDataInteractActionReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch5Db25maWdEYXRhSW50ZXJhY3RBY3Rpb24ucHJvdG8SFEJsYWNrSmFjay5D\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\n            aW5lLnByb3RvIm0KGENvbmZpZ0RhdGFJbnRlcmFjdEFjdGlvbhIKCgJJRBgC\n            IAEoBRIMCgROYW1lGAMgASgJEg0KBVNvdW5kGAQgASgJEgwKBFRpbWUYBSAB\n            KAISGgoSVmFsaWRTdGF5QW5pbWF0aW9uGAYgAygJYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch5Db25maWdEYXRhSW50ZXJhY3RBY3Rpb24ucHJvdG8SFEJsYWNrSmFjay5D\r\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\r\n            aW5lLnByb3RvIm0KGENvbmZpZ0RhdGFJbnRlcmFjdEFjdGlvbhIKCgJJRBgC\r\n            IAEoBRIMCgROYW1lGAMgASgJEg0KBVNvdW5kGAQgASgJEgwKBFRpbWUYBSAB\r\n            KAISGgoSVmFsaWRTdGF5QW5pbWF0aW9uGAYgAygJYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

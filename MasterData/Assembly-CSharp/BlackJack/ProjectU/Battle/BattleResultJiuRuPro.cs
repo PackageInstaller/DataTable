@@ -23,12 +23,12 @@ public class BattleResultJiuRuPro : BattleResultLocal
 	{
 		base.OnInit();
 		m_activityId = 0;
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024AxD();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
 		if (jiuRuProEntryInfo != null)
 		{
 			m_lastBattleHighLevel = jiuRuProEntryInfo.BattleHeighLevel;
 			m_affixIds = jiuRuProEntryInfo.SelectAffixIds;
-			m_levelId = GameStaticVar.gamePlayer._0024bxD();
+			m_levelId = GameStaticVar.gamePlayer._0024Sce();
 		}
 	}
 
@@ -58,7 +58,7 @@ public class BattleResultJiuRuPro : BattleResultLocal
 
 	protected override void CollectBattleEndStepParam()
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024AxD();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
 		m_battleEndStepParamMap.Add("Level", m_levelId);
 		m_battleEndStepParamMap.Add("FromLastBattle", jiuRuProEntryInfo != null && m_lastBattleHighLevel != jiuRuProEntryInfo.BattleHeighLevel);
 	}

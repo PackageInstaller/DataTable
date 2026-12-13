@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompAchievement : IBattleCompBase, IBattleEventProcessor
 {
-	IEnumerable<int> _0024fXC();
+	IEnumerable<int> _0024hcd();
 
-	List<int> _0024FXC();
+	List<int> _0024Hcd();
 
-	bool _0024gXC(int _1);
+	bool _0024icd(int _1);
 
-	int _0024GXC(IEnumerable<int> _1);
+	int _0024Icd(IEnumerable<int> _1);
 }

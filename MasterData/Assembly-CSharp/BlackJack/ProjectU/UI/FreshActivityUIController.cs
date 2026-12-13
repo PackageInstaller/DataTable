@@ -175,7 +175,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 			{
 				m_iGroupId = _1;
 			}
-			else if (PlayerContext.GamePlayer._0024zsD() < 7)
+			else if (PlayerContext.GamePlayer._0024QXD() < 7)
 			{
 				m_iGroupId = 1;
 			}
@@ -186,7 +186,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 		}
 		UpdateToggleState();
 		m_baseDayIdx = (m_iGroupId - 1) * 7;
-		m_txtCurPoints.text = PlayerContext.GamePlayer._0024wsD(m_iGroupId).ToString();
+		m_txtCurPoints.text = PlayerContext.GamePlayer._0024NXD(m_iGroupId).ToString();
 		ConfigDataNoviceMissionRewardInfo configDataNoviceMissionRewardInfo = ConfigDataLoader.Instance.GetConfigDataNoviceMissionRewardInfo(m_iGroupId);
 		if (configDataNoviceMissionRewardInfo.NovicePoints.Count >= 5)
 		{
@@ -214,7 +214,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 		{
 			for (int i = 0; i < item.Value.DropReward.Count; i++)
 			{
-				if (PlayerContext.GamePlayer._0024WsD(item.Key, i) == NoviceStageStatus.Reached)
+				if (PlayerContext.GamePlayer._0024oXD(item.Key, i) == NoviceStageStatus.Reached)
 				{
 					if (num == 0)
 					{
@@ -232,7 +232,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 			}
 			num++;
 		}
-		int num2 = PlayerContext.GamePlayer._0024zsD() + 1;
+		int num2 = PlayerContext.GamePlayer._0024QXD() + 1;
 		for (int j = 1; j <= 14; j++)
 		{
 			if (flag & flag2)
@@ -243,14 +243,14 @@ public sealed class FreshActivityUIController : UIControllerBase
 			{
 				break;
 			}
-			List<ILBGamePlayerProcessingMissionBase> list = PlayerContext.GamePlayer._0024xsD(j);
+			List<ILBGamePlayerProcessingMissionBase> list = PlayerContext.GamePlayer._0024OXD(j);
 			if (list == null)
 			{
 				continue;
 			}
 			foreach (ILBGamePlayerProcessingMissionBase item2 in list)
 			{
-				if (item2._0024hBe())
+				if (item2._0024tHe())
 				{
 					if (j <= 7)
 					{
@@ -283,7 +283,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 		}
 		else
 		{
-			int num = PlayerContext.GamePlayer._0024zsD() - m_baseDayIdx;
+			int num = PlayerContext.GamePlayer._0024QXD() - m_baseDayIdx;
 			if (num < 0)
 			{
 				num = 0;
@@ -327,10 +327,10 @@ public sealed class FreshActivityUIController : UIControllerBase
 		for (int i = 0; i < m_taskRewardList.Count; i++)
 		{
 			int num = i;
-			NoviceStageStatus noviceStageStatus = PlayerContext.GamePlayer._0024WsD(m_iGroupId, num);
+			NoviceStageStatus noviceStageStatus = PlayerContext.GamePlayer._0024oXD(m_iGroupId, num);
 			m_taskRewardList.get_Item(i).Show(configDataNoviceMissionRewardInfo, noviceStageStatus, num, m_iGroupId);
 		}
-		m_txtCurPoints.text = PlayerContext.GamePlayer._0024wsD(m_iGroupId).ToString();
+		m_txtCurPoints.text = PlayerContext.GamePlayer._0024NXD(m_iGroupId).ToString();
 	}
 
 	public void UpdateExtraReward()
@@ -345,7 +345,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 		int num = configDataNoviceMissionRewardInfo.ExtraPoints.Count - 1;
 		for (int i = 0; i < configDataNoviceMissionRewardInfo.ExtraPoints.Count; i++)
 		{
-			if (!GameStaticVar.gamePlayer._0024Std(m_iGroupId, configDataNoviceMissionRewardInfo.ExtraPoints.get_Item(i)))
+			if (!GameStaticVar.gamePlayer._0024Cyd(m_iGroupId, configDataNoviceMissionRewardInfo.ExtraPoints.get_Item(i)))
 			{
 				num = i;
 				break;
@@ -365,7 +365,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 	{
 		if (m_txtRemainTime != null)
 		{
-			TimeSpan timeSpan = PlayerContext.GamePlayer._0024ysD() - PlayerContext.GetCurrServerTime();
+			TimeSpan timeSpan = PlayerContext.GamePlayer._0024PXD() - PlayerContext.GetCurrServerTime();
 			m_txtRemainTime.text = UIUtility.TimeSpanToString(timeSpan);
 		}
 	}
@@ -467,15 +467,15 @@ public sealed class FreshActivityUIController : UIControllerBase
 			return;
 		}
 		_1 = true;
-		List<ILBGamePlayerProcessingMissionBase> list = PlayerContext.GamePlayer._0024xsD(_1);
-		List<int> list2 = PlayerContext.GamePlayer._0024XsD(_1);
+		List<ILBGamePlayerProcessingMissionBase> list = PlayerContext.GamePlayer._0024OXD(_1);
+		List<int> list2 = PlayerContext.GamePlayer._0024pXD(_1);
 		int j = 0;
 		while (j < config.AcceptQuest.Count)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = list.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024GBe() == config.AcceptQuest.get_Item(j));
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = list.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024SHe() == config.AcceptQuest.get_Item(j));
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
-				if (iLBGamePlayerProcessingMissionBase._0024hBe())
+				if (iLBGamePlayerProcessingMissionBase._0024tHe())
 				{
 					_1 = true;
 				}
@@ -496,7 +496,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 
 	private void UpdateAllBtnState()
 	{
-		int num = PlayerContext.GamePlayer._0024zsD();
+		int num = PlayerContext.GamePlayer._0024QXD();
 		if (num < 7)
 		{
 			m_btn1.SetActiveSafely(_1: false);
@@ -580,7 +580,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 
 	private void ChangeToActivityDay(int _1, bool _1 = false)
 	{
-		int num = PlayerContext.GamePlayer._0024zsD();
+		int num = PlayerContext.GamePlayer._0024QXD();
 		bool flag = num < _1;
 		if (flag)
 		{
@@ -621,17 +621,17 @@ public sealed class FreshActivityUIController : UIControllerBase
 		m_gettedItemList.Clear();
 		m_normaltasktemList.Clear();
 		bool flag3 = false;
-		List<ILBGamePlayerProcessingMissionBase> list = PlayerContext.GamePlayer._0024xsD(_1 + 1);
-		List<int> list2 = PlayerContext.GamePlayer._0024XsD(_1 + 1);
+		List<ILBGamePlayerProcessingMissionBase> list = PlayerContext.GamePlayer._0024OXD(_1 + 1);
+		List<int> list2 = PlayerContext.GamePlayer._0024pXD(_1 + 1);
 		int i = 0;
 		while (i < config.AcceptQuest.Count)
 		{
 			FreshActivityTaskItemUIController freshActivityTaskItemUIController = GameObjectUtility.AddControllerToGameObject<FreshActivityTaskItemUIController>(m_itemPool.GetObjectFromPool("taskitem"));
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = list.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024GBe() == config.AcceptQuest.get_Item(i));
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = list.Find((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2) => iLBGamePlayerProcessingMissionBase2._0024SHe() == config.AcceptQuest.get_Item(i));
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
 				freshActivityTaskItemUIController.ShowProcessingTask(iLBGamePlayerProcessingMissionBase, OnGotoTask);
-				if (iLBGamePlayerProcessingMissionBase._0024hBe())
+				if (iLBGamePlayerProcessingMissionBase._0024tHe())
 				{
 					m_waittoconfirmtaskItemList.Add(freshActivityTaskItemUIController);
 					flag3 = true;
@@ -686,7 +686,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 
 	private void UpdateRedPoint(int _1)
 	{
-		if (PlayerContext.GamePlayer._0024zsD() >= _1)
+		if (PlayerContext.GamePlayer._0024QXD() >= _1)
 		{
 			bool _2 = true;
 			bool _3 = false;
@@ -725,7 +725,7 @@ public sealed class FreshActivityUIController : UIControllerBase
 
 	private void SetDayButtonText(ButtonEx _1, int _1)
 	{
-		string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TheDayth), UIUtility.GetChineseNumbers(_1));
+		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TheDayth), UIUtility.GetChineseNumbers(_1));
 		Transform transform = _1.transform.Find("Text");
 		if (transform != null)
 		{

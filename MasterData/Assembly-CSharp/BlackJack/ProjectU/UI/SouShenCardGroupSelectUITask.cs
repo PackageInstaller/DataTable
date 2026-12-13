@@ -178,16 +178,16 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 		}
 		if (m_sourceType == ENSouShenCardGroupSelectSourceType.Battle)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024czD(_1);
-			if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024ELb())
+			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024aEe(_1);
+			if (souShenCardGroupInfo == null || !souShenCardGroupInfo._0024iLb())
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip8), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip8), () =>
 				{
 					OpenEditGroupUITask(_1);
-				}, null, ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip9), ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxCancel), MessageBoxType.Normal, _1: true);
+				}, null, ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip9), ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel), MessageBoxType.Normal, _1: true);
 				return;
 			}
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip10), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip10), () =>
 			{
 				if (m_selectGroupCallBack != null)
 				{
@@ -197,7 +197,7 @@ public class SouShenCardGroupSelectUITask(string _1) : UITask(typeof(SouShenCard
 			}, () =>
 			{
 				OpenEditGroupUITask(_1);
-			}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxSure), ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip9), MessageBoxType.Normal, _1: true);
+			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxSure), ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip9), MessageBoxType.Normal, _1: true);
 		}
 		else
 		{

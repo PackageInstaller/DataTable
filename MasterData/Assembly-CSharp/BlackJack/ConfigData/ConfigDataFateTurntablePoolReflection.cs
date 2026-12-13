@@ -12,7 +12,7 @@ public static class ConfigDataFateTurntablePoolReflection
 
 	static ConfigDataFateTurntablePoolReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiFDb25maWdEYXRhRmF0ZVR1cm50YWJsZVBvb2wucHJvdG8SFEJsYWNrSmFj\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\n            RGVmaW5lLnByb3RvIlAKG0NvbmZpZ0RhdGFGYXRlVHVybnRhYmxlUG9vbBIK\n            CgJJRBgCIAEoBRITCgtMb3R0ZXJ5VGltZRgDIAEoBRIQCghQb29sQ29uZhgE\n            IAMoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiFDb25maWdEYXRhRmF0ZVR1cm50YWJsZVBvb2wucHJvdG8SFEJsYWNrSmFj\r\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\r\n            RGVmaW5lLnByb3RvIlAKG0NvbmZpZ0RhdGFGYXRlVHVybnRhYmxlUG9vbBIK\r\n            CgJJRBgCIAEoBRITCgtMb3R0ZXJ5VGltZRgDIAEoBRIQCghQb29sQ29uZhgE\r\n            IAMoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

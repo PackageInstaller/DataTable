@@ -76,8 +76,8 @@ public class DunHuangEventItemUIController : UIControllerBase
 	public void ShowItem(ConfigDataUnrealSeaLevelInfo _1)
 	{
 		ConfUnrealSeaLevelInfo = _1;
-		IsComplete = GameStaticVar.gamePlayer._0024WTD(_1.ID);
-		m_titleText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		IsComplete = GameStaticVar.gamePlayer._0024ozD(_1.ID);
+		m_titleText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
 		if (configDataBattleSceneInfo == null)
 		{
@@ -85,14 +85,14 @@ public class DunHuangEventItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_levelText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
+			m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
 		}
 		m_tipImage.SetActiveSafely(_1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown);
 		if (_1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
 		{
 			string text = ((_1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario) ? "Green" : "Purple");
 			m_tipImage.SetToUIStateExtra(text);
-			m_textChallenge.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChallengeTip);
+			m_textChallenge.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeTip);
 		}
 		int num = (IsComplete ? _1.EnergySuccess : _1.FirstEnergySuccess);
 		m_textNum.text = num.ToString();

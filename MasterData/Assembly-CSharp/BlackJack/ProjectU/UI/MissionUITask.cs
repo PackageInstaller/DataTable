@@ -73,7 +73,7 @@ public class MissionUITask(string _1) : UITask(_1)
 		AnalyzeIntent(_1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		Singleton<EventManager>.Instance._0024MNb(EventID.Common_Change_Camp, OnMapChange);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Common_Change_Camp, OnMapChange);
 		if (CampMapTask.IsActive)
 		{
 			CampMapTask.Instance.PlayCampMusic();
@@ -91,7 +91,7 @@ public class MissionUITask(string _1) : UITask(_1)
 		AnalyzeIntent(_1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		Singleton<EventManager>.Instance._0024MNb(EventID.Common_Change_Camp, OnMapChange);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Common_Change_Camp, OnMapChange);
 		if (CampMapTask.IsActive)
 		{
 			CampMapTask.Instance.PlayCampMusic();
@@ -106,13 +106,13 @@ public class MissionUITask(string _1) : UITask(_1)
 	protected override void OnPause()
 	{
 		base.OnPause();
-		Singleton<EventManager>.Instance._0024pNb(EventID.Common_Change_Camp, OnMapChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Common_Change_Camp, OnMapChange);
 	}
 
 	protected override void OnStop()
 	{
 		base.OnStop();
-		Singleton<EventManager>.Instance._0024pNb(EventID.Common_Change_Camp, OnMapChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Common_Change_Camp, OnMapChange);
 	}
 
 	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
@@ -144,9 +144,9 @@ public class MissionUITask(string _1) : UITask(_1)
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		foreach (ILBGamePlayerProcessingMissionBase item in m_playerContext.GamePlayer._0024tRD())
+		foreach (ILBGamePlayerProcessingMissionBase item in m_playerContext.GamePlayer._0024KxD())
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024FBe();
+			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
 			if (configDataMissionInfo != null)
 			{
 				if (m_validMissionTypes.Contains(configDataMissionInfo.MissionType))
@@ -161,10 +161,10 @@ public class MissionUITask(string _1) : UITask(_1)
 			else
 			{
 				TipWindowUITask.ShowTipWindow("Processing Mission Error");
-				Debug.LogErrorFormat("[Mission] Processing Mission Error, Cannot Find Config Info, MissionId: {0}", item._0024GBe());
+				Debug.LogErrorFormat("[Mission] Processing Mission Error, Cannot Find Config Info, MissionId: {0}", item._0024SHe());
 			}
 		}
-		foreach (int item2 in m_playerContext.GamePlayer._0024uRD())
+		foreach (int item2 in m_playerContext.GamePlayer._0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
 			if (configDataMissionInfo2 != null)
@@ -230,8 +230,8 @@ public class MissionUITask(string _1) : UITask(_1)
 				m_playerCurrencyUIController.InitDefaultCurrencyInfo();
 			}
 		}
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024tRD().ToList();
-		List<int> list2 = m_playerContext.GamePlayer._0024uRD().ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024KxD().ToList();
+		List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
 		m_mainCtrl.UpdateView(list, list2, IsNeedUpdatePipeLine(PipeLineUpdateMode.Init));
 	}
 
@@ -245,7 +245,7 @@ public class MissionUITask(string _1) : UITask(_1)
 			m_mainCtrl.EventOnToggleClick += EventOnToggleClick;
 			m_mainCtrl.EventOnGetDailyScoreMissionReward += DailyScoreMissionCompletedConfirmReq;
 		}
-		m_playerContext.GamePlayer._0024uJd(EventOnMissionCompleteWait);
+		m_playerContext.GamePlayer._0024xod(EventOnMissionCompleteWait);
 		m_playerContext.EventOnDailyRefreshNtf += EventOnDailyRefreshNtf;
 		m_playerContext.EventOnPlayerInfoInitEnd += EventOnDailyRefreshNtf;
 	}
@@ -260,7 +260,7 @@ public class MissionUITask(string _1) : UITask(_1)
 			m_mainCtrl.EventOnToggleClick -= EventOnToggleClick;
 			m_mainCtrl.EventOnGetDailyScoreMissionReward -= DailyScoreMissionCompletedConfirmReq;
 		}
-		m_playerContext.GamePlayer._0024UJd(EventOnMissionCompleteWait);
+		m_playerContext.GamePlayer._0024Xod(EventOnMissionCompleteWait);
 		m_playerContext.EventOnDailyRefreshNtf -= EventOnDailyRefreshNtf;
 		m_playerContext.EventOnPlayerInfoInitEnd -= EventOnDailyRefreshNtf;
 	}
@@ -286,12 +286,12 @@ public class MissionUITask(string _1) : UITask(_1)
 	public static void UpdateRedPoint()
 	{
 		int num = 0;
-		if (GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_DailyMission, out var ))
+		if (GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_DailyMission, out var ))
 		{
 			num += GetDailyMissionCanGetRewardCount();
-			foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024tRD())
+			foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024KxD())
 			{
-				if (item._0024hBe() && (item._0024FBe().MissionType == MissionType.MissionType_Achievements || item._0024FBe().MissionType == MissionType.MissionType_Challenge) && item._0024FBe().DropReward != 0)
+				if (item._0024tHe() && (item._0024RHe().MissionType == MissionType.MissionType_Achievements || item._0024RHe().MissionType == MissionType.MissionType_Challenge) && item._0024RHe().DropReward != 0)
 				{
 					num++;
 				}
@@ -301,29 +301,29 @@ public class MissionUITask(string _1) : UITask(_1)
 			{
 				foreach (int score in dailyMissionScoreCnf.ScoreList)
 				{
-					if (GameStaticVar.gamePlayer._0024yRD(score, out ))
+					if (GameStaticVar.gamePlayer._0024PxD(score, out ))
 					{
 						num++;
 					}
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_MISSION, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MISSION, num);
 	}
 
 	public static int GetDailyMissionCanGetRewardCount()
 	{
 		int num = 0;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_DailyMission, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_DailyMission, out var _))
 		{
 			return 0;
 		}
 		ConfigDataDailyMissionScoreRewardInfo dailyMissionScoreCnf = MissionUIController.GetDailyMissionScoreCnf();
 		int num2 = dailyMissionScoreCnf?.ScoreList.get_Item(dailyMissionScoreCnf.ScoreList.Count - 1) ?? 0;
-		int num3 = GameStaticVar.gamePlayer._0024wtd();
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024tRD())
+		int num3 = GameStaticVar.gamePlayer._0024gyd();
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024KxD())
 		{
-			if (item._0024hBe() && item._0024FBe().MissionType == MissionType.MissionType_DailyMission && (item._0024FBe().DropReward != 0 || num2 > num3))
+			if (item._0024tHe() && item._0024RHe().MissionType == MissionType.MissionType_DailyMission && (item._0024RHe().DropReward != 0 || num2 > num3))
 			{
 				num++;
 			}
@@ -386,10 +386,10 @@ public class MissionUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(_1);
-		if (GameStaticVar.gamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
+		if (GameStaticVar.gamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
 				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(_1);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
@@ -423,9 +423,9 @@ public class MissionUITask(string _1) : UITask(_1)
 					{
 						ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 					}
-					else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask2.MissionInfo))
+					else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask2.MissionInfo))
 					{
-						CommonLogicUtil.ConvertDropIdToBagItemBase(GameStaticVar.gamePlayer._0024bSD(missionCompletedConfirmReqNetTask2.MissionInfo._0024GBe()), out var _2);
+						CommonLogicUtil.ConvertDropIdToBagItemBase(GameStaticVar.gamePlayer._0024SXD(missionCompletedConfirmReqNetTask2.MissionInfo._0024SHe()), out var _2);
 						ShowRewardUITask.StartUITask(_2);
 					}
 				}
@@ -440,10 +440,10 @@ public class MissionUITask(string _1) : UITask(_1)
 			};
 			missionCompletedConfirmReqNetTask.Start();
 		};
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(_1);
-		if (GameStaticVar.gamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(_1);
+		if (GameStaticVar.gamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), action, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), action, null);
 		}
 		else
 		{
@@ -458,7 +458,7 @@ public class MissionUITask(string _1) : UITask(_1)
 
 	private void SendDailyScoreMissionCompletedConfirmReq(int _1, Action<bool, List<BagItem>> _1 = null)
 	{
-		if (GameStaticVar.gamePlayer._0024tcD())
+		if (GameStaticVar.gamePlayer._0024RhD())
 		{
 			TipWindowUITask.ShowTipWindow(3001, TipWindowUITask.TipType.Normal);
 			if (_1 != null)
@@ -484,7 +484,7 @@ public class MissionUITask(string _1) : UITask(_1)
 		}
 		for (int num2 = list.Count - 1; num2 >= 0; num2--)
 		{
-			GameStaticVar.gamePlayer._0024yRD(list.get_Item(num2), out _2);
+			GameStaticVar.gamePlayer._0024PxD(list.get_Item(num2), out _2);
 			if (_2 == 4618 || _2 == 4619)
 			{
 				list.RemoveAt(num2);
@@ -557,15 +557,15 @@ public class MissionUITask(string _1) : UITask(_1)
 					list.Add(UIUtility.ConvertBagItemToRewardItem(reward, RewardItemWithTagUIController.ERewardState.None));
 				}
 			}
-			else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024bSD(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe()), out var _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
 				foreach (BagItem item in _2)
 				{
 					list.Add(UIUtility.ConvertBagItemToRewardItem(item, RewardItemWithTagUIController.ERewardState.None));
 				}
 			}
-			if (GameStaticVar.gamePlayer._0024KeD())
+			if (GameStaticVar.gamePlayer._0024jjD())
 			{
 				foreach (BagItem noviceSpeedReward in missionCompletedConfirmReqNetTask.NoviceSpeedRewards)
 				{
@@ -598,7 +598,7 @@ public class MissionUITask(string _1) : UITask(_1)
 			{
 				rewardItems.Add(UIUtility.ConvertBagItemToRewardItem(reward, RewardItemWithTagUIController.ERewardState.None));
 			}
-			if (GameStaticVar.gamePlayer._0024KeD())
+			if (GameStaticVar.gamePlayer._0024jjD())
 			{
 				foreach (BagItem noviceSpeedReward in missionCompletedAllConfirmReqNetTask.NoviceSpeedRewards)
 				{
@@ -623,7 +623,7 @@ public class MissionUITask(string _1) : UITask(_1)
 			}
 			AddUpdateMask(PipeLineUpdateMode.Update);
 			StartUpdatePipeLine();
-			List<BagItem> list2 = ((num != 0) ? BagItemHelper._0024NKB(rewardItems) : rewardItems);
+			List<BagItem> list2 = ((num != 0) ? BagItemHelper._0024MLB(rewardItems) : rewardItems);
 			if (list2.Count > 0)
 			{
 				ShowRewardUITask.StartUITask(list2);

@@ -56,7 +56,7 @@ public sealed class ConfigDataSBSReputationUnlockFuncInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSBSReputationUnlockFuncInfo()

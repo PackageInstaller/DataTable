@@ -161,7 +161,7 @@ public class GDTribulationLeaderUITask : UITask
 
 	private void OnChangeClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024OpD(m_entryId, m_selectedLeaderId, out var ))
+		if (!GameStaticVar.gamePlayer._0024EUD(m_entryId, m_selectedLeaderId, out var ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			return;
@@ -196,7 +196,7 @@ public class GDTribulationLeaderUITask : UITask
 
 	private int GetCurrentLeaderId()
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
 		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.LeaderCharId > 0)
 		{
 			return gDTribulationEntryInfo.LeaderCharId;

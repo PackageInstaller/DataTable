@@ -7,105 +7,105 @@ namespace BlackJack.ProjectU.Common;
 
 public class TimelineVideoPlayer : MonoBehaviour
 {
-	private CriManaMovieControllerForUI _0024NWA;
+	private CriManaMovieControllerForUI _0024EYA;
 
 	public string mFileName;
 
 	private void Awake()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Timeline_Video_Play, () =>
+		Singleton<EventManager>.Instance._0024qNb(EventID.Timeline_Video_Play, () =>
 		{
-			if (_0024NWA != null)
+			if (_0024EYA != null)
 			{
-				_0024NWA.Play();
+				_0024EYA.Play();
 			}
 		});
-		Singleton<EventManager>.Instance._0024MNb(EventID.Timeline_Video_Pause, () =>
+		Singleton<EventManager>.Instance._0024qNb(EventID.Timeline_Video_Pause, () =>
 		{
-			if (_0024NWA != null && _0024NWA.player.status == Player.Status.Playing)
+			if (_0024EYA != null && _0024EYA.player.status == Player.Status.Playing)
 			{
-				_0024NWA.Pause(sw: true);
+				_0024EYA.Pause(sw: true);
 			}
 		});
-		Singleton<EventManager>.Instance._0024MNb(EventID.Timeline_Video_Stop, () =>
+		Singleton<EventManager>.Instance._0024qNb(EventID.Timeline_Video_Stop, () =>
 		{
-			if (_0024NWA != null)
+			if (_0024EYA != null)
 			{
-				_0024NWA.Stop();
+				_0024EYA.Stop();
 			}
 		});
 	}
 
 	private void Start()
 	{
-		_0024sPb();
+		_0024VPb();
 	}
 
 	private void OnDestroy()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Timeline_Video_Play, () =>
+		Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_Video_Play, () =>
 		{
-			if (_0024NWA != null)
+			if (_0024EYA != null)
 			{
-				_0024NWA.Play();
+				_0024EYA.Play();
 			}
 		});
-		Singleton<EventManager>.Instance._0024pNb(EventID.Timeline_Video_Pause, () =>
+		Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_Video_Pause, () =>
 		{
-			if (_0024NWA != null && _0024NWA.player.status == Player.Status.Playing)
+			if (_0024EYA != null && _0024EYA.player.status == Player.Status.Playing)
 			{
-				_0024NWA.Pause(sw: true);
+				_0024EYA.Pause(sw: true);
 			}
 		});
-		Singleton<EventManager>.Instance._0024pNb(EventID.Timeline_Video_Stop, () =>
+		Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_Video_Stop, () =>
 		{
-			if (_0024NWA != null)
+			if (_0024EYA != null)
 			{
-				_0024NWA.Stop();
+				_0024EYA.Stop();
 			}
 		});
 	}
 
-	public void _0024QPb()
+	public void _0024uPb()
 	{
-		if (_0024NWA != null)
+		if (_0024EYA != null)
 		{
-			_0024NWA.Play();
+			_0024EYA.Play();
 		}
 	}
 
-	public void _0024rPb()
+	public void _0024UPb()
 	{
-		if (_0024NWA != null && _0024NWA.player.status == Player.Status.Playing)
+		if (_0024EYA != null && _0024EYA.player.status == Player.Status.Playing)
 		{
-			_0024NWA.Pause(sw: true);
+			_0024EYA.Pause(sw: true);
 		}
 	}
 
-	public void _0024RPb()
+	public void _0024vPb()
 	{
-		if (_0024NWA != null)
+		if (_0024EYA != null)
 		{
-			_0024NWA.Stop();
+			_0024EYA.Stop();
 		}
 	}
 
 	private void Update()
 	{
-		if (_0024NWA != null)
+		if (_0024EYA != null)
 		{
-			_0024NWA.player.Update();
+			_0024EYA.player.Update();
 		}
 	}
 
-	private void _0024sPb()
+	private void _0024VPb()
 	{
 		if (ResourceManager.Instance != null && ResourceManager.Instance.CollectResourceLogOpen)
 		{
 			Debug.Log($"collection usm path = {mFileName}");
 		}
-		_0024NWA = gameObject.GetOrAddComponent<CriManaMovieControllerForUI>();
-		CommonUtility.ConfigureVideoPlayback(_0024NWA);
-		_0024NWA.player.SetFile(null, $"{Application.streamingAssetsPath}/{mFileName}.usm");
+		_0024EYA = gameObject.GetOrAddComponent<CriManaMovieControllerForUI>();
+		CommonUtility.ConfigureVideoPlayback(_0024EYA);
+		_0024EYA.player.SetFile(null, $"{Application.streamingAssetsPath}/{mFileName}.usm");
 	}
 }

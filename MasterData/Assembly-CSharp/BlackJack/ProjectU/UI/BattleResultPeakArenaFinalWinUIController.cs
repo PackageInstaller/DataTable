@@ -42,13 +42,13 @@ public class BattleResultPeakArenaFinalWinUIController : BattleResultProcessUICo
 		int num = _1.peakArenaResultFeatureData.curPeakArenaRank / 2;
 		if (num == 1)
 		{
-			m_rankText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOChampion);
-			m_descText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaRankWinCongrate_1);
+			m_rankText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOChampion);
+			m_descText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankWinCongrate_1);
 		}
 		else
 		{
-			m_rankText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade), num);
-			m_descText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaRankWinCongrate);
+			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), num);
+			m_descText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankWinCongrate);
 		}
 	}
 

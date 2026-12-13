@@ -55,38 +55,38 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 
 	public static void UpdateRedPoint()
 	{
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+		int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
 		int num = 0;
-		if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, -1, out var ) ||  != dayOfYear)
+		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, -1, out var ) ||  != dayOfYear)
 		{
 			ILBOperationalActivityBase missionInfo = NewPlayerGiftUtility.GetNewPlayerGiftActivityInfo();
-			if (missionInfo != null && missionInfo._0024ECe().OperationalActivityParms.Any((ActivityParam activityParam) => OperateActivityUIUtil.GetMissionStatus(missionInfo, activityParam) == OperationalActivityMissionStatus.Completed))
+			if (missionInfo != null && missionInfo._0024QIe().OperationalActivityParms.Any((ActivityParam activityParam) => OperateActivityUIUtil.GetMissionStatus(missionInfo, activityParam) == OperationalActivityMissionStatus.Completed))
 			{
 				num = 1;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_LEVELMISSION, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_LEVELMISSION, num);
 		foreach (GiftWareItemData giftItem in GetGiftItems())
 		{
 			int num2 = 0;
 			if (giftItem.IsFixStoreItem)
 			{
-				num2 = ((!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, giftItem.ItemGold.itemfix.Cfg.ID, out var _)) ? 1 : 0);
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, num2, giftItem.ItemGold.itemfix.Cfg.ID.ToString(), "free");
+				num2 = ((!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, giftItem.ItemGold.itemfix.Cfg.ID, out var _)) ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, num2, giftItem.ItemGold.itemfix.Cfg.ID.ToString(), "free");
 			}
 			else
 			{
-				num2 = ((!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftItem.ItemCfg.ID, out var _) && !giftItem.SellOut) ? 1 : 0);
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, num2, giftItem.ItemCfg.ID.ToString(), "pay");
+				num2 = ((!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, giftItem.ItemCfg.ID, out var _) && !giftItem.SellOut) ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift_NEWPLAYER_ITEM, num2, giftItem.ItemCfg.ID.ToString(), "pay");
 			}
 		}
 		int num3 = 0;
-		if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_ShenQueGift, 0, out var _4) || _4 != dayOfYear)
+		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_ShenQueGift, 0, out var _4) || _4 != dayOfYear)
 		{
 			num3 = 1;
 		}
-		int num4 = Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift, Math.Min(1, num4 + num3));
+		int num4 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift, Math.Min(1, num4 + num3));
 	}
 
 	public static bool NeedShowForCurrentUser()
@@ -146,10 +146,10 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 	{
 		List<GiftWareItemData> list = new List<GiftWareItemData>();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD(118);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(118);
 		if (fixedStore != null)
 		{
-			foreach (FixedStoreItem item in fixedStore._0024Hib().Where(StoreGoldPanel.IsShouldShow))
+			foreach (FixedStoreItem item in fixedStore._0024kib().Where(StoreGoldPanel.IsShouldShow))
 			{
 				list.Add(new GiftWareItemData
 				{
@@ -157,22 +157,22 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 					StoreItem = null,
 					ItemGold = new GoldWareItemData
 					{
-						currencyType = item._0024KHb(),
-						info = item._0024kHb(),
-						price = item._0024lHb(currServerTime),
-						storeitemId = item._0024JHb(),
+						currencyType = item._0024nHb(),
+						info = item._0024MHb(),
+						price = item._0024NHb(currServerTime),
+						storeitemId = item._0024mHb(),
 						storeitemIdx = list.Count,
-						showrefresh = item._0024vHb(),
-						refreshTime = item._0024VHb(),
-						limittimes = item._0024rHb(),
-						maxtimes = item._0024RHb(),
+						showrefresh = item._0024XHb(),
+						refreshTime = item._0024yHb(),
+						limittimes = item._0024THb(),
+						maxtimes = item._0024uHb(),
 						refreshType = item.RefreshType,
 						resetParam = item.ResetParam,
 						lockedType = item.LockType,
-						lockParam1 = item._0024Aib(),
-						lockLevel = item._0024bib(),
-						normalprice = item._0024QHb(),
-						hasdiscount = item._0024nHb(currServerTime),
+						lockParam1 = item._0024dib(),
+						lockLevel = item._0024Dib(),
+						normalprice = item._0024tHb(),
+						hasdiscount = item._0024PHb(currServerTime),
 						itemrandom = null,
 						itemfix = item
 					}
@@ -186,7 +186,7 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 			ConfigDataGiftStoreItemInfo value = item2.Value;
 			if (GameDoPay.CheckGoods(value.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024TTD(value.ID);
+				GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024lzD(value.ID);
 				if (StoreGiftPanel.IsValidGiftGood(value, giftStoreItem, currServerTime, _1: true))
 				{
 					list.Add(new GiftWareItemData
@@ -202,8 +202,8 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 
 	public static bool AnyGift()
 	{
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD(118);
-		if (fixedStore != null && fixedStore._0024Hib().Where(StoreGoldPanel.IsShouldShow).Any())
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(118);
+		if (fixedStore != null && fixedStore._0024kib().Where(StoreGoldPanel.IsShouldShow).Any())
 		{
 			return true;
 		}
@@ -214,7 +214,7 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 			where keyValuePair.Value.StoreId == StoreId.StoreId_NewPlayerLimitGift && keyValuePair.Value.GiftType == GiftType.GiftType_Item && GameDoPay.CheckGoods(keyValuePair.Value.CommodityID)
 			select keyValuePair).Where((KeyValuePair<int, ConfigDataGiftStoreItemInfo> keyValuePair) =>
 		{
-			GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024TTD(keyValuePair.Value.ID);
+			GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024lzD(keyValuePair.Value.ID);
 			return StoreGiftPanel.IsValidGiftGood(keyValuePair.Value, giftStoreItem, datetime) && !StoreGiftWareItem.IsGiftItemSellOut(giftStoreItem, keyValuePair.Value, ref selloutcfg, ref selloutitem);
 		}).Any();
 	}
@@ -226,7 +226,7 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 		{
 			return false;
 		}
-		return missionInfo._0024ECe().OperationalActivityParms.Any((ActivityParam activityParam) => OperateActivityUIUtil.GetMissionStatus(missionInfo, activityParam) != OperationalActivityMissionStatus.GetReward);
+		return missionInfo._0024QIe().OperationalActivityParms.Any((ActivityParam activityParam) => OperateActivityUIUtil.GetMissionStatus(missionInfo, activityParam) != OperationalActivityMissionStatus.GetReward);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -270,10 +270,10 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_ShenQueGift, 0);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_ShenQueGift, 0, dayOfYear);
-		Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift);
+		int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_ShenQueGift, 0);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_ShenQueGift, 0, dayOfYear);
+		Singleton<RedPointSystem>.Instance._0024Vpb(RedPointSystem.E_UIList.E_MAIN_ShenQueGift);
 	}
 
 	private void OnGiftItemClick(StoreGiftWareItem _1)
@@ -286,7 +286,7 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 		GiftWareItemData data = _1.m_data;
 		if (_1.m_data.IsFixStoreItem)
 		{
-			FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD((int)_1.m_data.ItemGold.itemfix.Cfg.StoreID);
+			FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)_1.m_data.ItemGold.itemfix.Cfg.StoreID);
 			ShowGoldItemBuyUI(fixedStore, _1.m_data.ItemGold.itemfix, _1.m_data.ItemGold);
 		}
 		else
@@ -302,7 +302,7 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 			bool result;
 			if (num > 1)
 			{
-				GameStaticVar.gamePlayer._0024uTD(_1.ItemCfg.ID, out var _2);
+				GameStaticVar.gamePlayer._0024LzD(_1.ItemCfg.ID, out var _2);
 				if (_2 != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -334,9 +334,9 @@ public sealed class NewPlayerGiftUITask(string _1) : UITask(typeof(NewPlayerGift
 	{
 		StoreItemBuyUITask.StartTask(_1, null, (int num) =>
 		{
-			if (GameStaticVar.gamePlayer._0024uRd(_1, _1, num, out var _2))
+			if (GameStaticVar.gamePlayer._0024ywd(_1, _1, num, out var _2))
 			{
-				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(_1._0024hib(), _1._0024JHb(), -1, num);
+				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(_1._0024Jib(), _1._0024mHb(), -1, num);
 				storeBuyFixItemNetTask.OnAck = (int num2, int num3, int num4, List<BagItem> list) =>
 				{
 					if (num2 != 0)

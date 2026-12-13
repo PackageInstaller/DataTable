@@ -16,7 +16,7 @@ public class ActorBufActiveCondLingMaiGuanZhuCompare : ActorBufActiveCondBase
 		_0024QG = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		if (_1 == null)
 		{
@@ -27,7 +27,7 @@ public class ActorBufActiveCondLingMaiGuanZhuCompare : ActorBufActiveCondBase
 		{
 			return false;
 		}
-		int num = _1._0024El()._0024juC(battleActorChar);
-		return PropertyCompare._0024Lf(_0024qG, num, _0024QG);
+		int num = _1._0024El()._0024lYC(battleActorChar);
+		return PropertyCompare._0024mf(_0024qG, num, _0024QG);
 	}
 }

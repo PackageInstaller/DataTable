@@ -68,7 +68,7 @@ public class SummonGiftItem : UIControllerBase
 		m_giftIcon.SetSpriteSafely(sprite);
 		m_giftCount.SetTextSafely(summonDropItem.bagItem.m_count);
 		string format = StringTableId.StringTableId_SummonGiftDrawTimes.GetString();
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
 		int num = Math.Max(0, summonDropItem.TargetDrawTimes - SelectCardUIUtil.GetAllSelectedCountWithShare(_1));
 		m_timesText.SetTextSafely(string.Format(format, num));
 		m_locationStateCtrl.SetToUIStateExtra((cardPoolInfo.Config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP) ? "Collection" : "Normal");

@@ -12,9 +12,9 @@ public class CommonActorCompInnerPowerFakeForSixSkillPoint : CommonActorCompInne
 		_0024ck = _1;
 	}
 
-	public override bool _0024bFC()
+	public override bool _0024XJC()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_InnerForcePointMax);
-		return _0024ck._0024tnC() >= configDataConfigableConstInt;
+		return _0024ck._0024qRC() >= configDataConfigableConstInt;
 	}
 }

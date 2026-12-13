@@ -8,12 +8,12 @@ public class HpMaxUpdateProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessHpMaxUpdate actionProcessHpMaxUpdate)
 		{
-			int num = actionProcessHpMaxUpdate.m_owner._0024EbC();
+			int num = actionProcessHpMaxUpdate.m_owner._0024AFC();
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
 			if (actor != null)
 			{
-				actor._0024htb(actionProcessHpMaxUpdate.m_hpCur, actionProcessHpMaxUpdate.m_hpMax, actionProcessHpMaxUpdate.m_hpShieldCur, actionProcessHpMaxUpdate.m_hpShieldMax);
-				Singleton<EventManager>.Instance._0024sNb(EventID.UpdateSceneActorBloodValue, num);
+				actor._0024Ltb(actionProcessHpMaxUpdate.m_hpCur, actionProcessHpMaxUpdate.m_hpMax, actionProcessHpMaxUpdate.m_hpShieldCur, actionProcessHpMaxUpdate.m_hpShieldMax);
+				Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, num);
 			}
 		}
 		End();

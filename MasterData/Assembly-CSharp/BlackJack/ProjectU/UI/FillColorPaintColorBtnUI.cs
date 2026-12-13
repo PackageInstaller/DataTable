@@ -33,7 +33,7 @@ public class FillColorPaintColorBtnUI : UIControllerBase
 		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(_1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataDunHuangMuralColorInfo.UnlockItem);
 		UIUtility.SetItemIcon(m_iconImage, configDataItemInfo.ID, configDataItemInfo.ItemType);
-		m_isUnlock = GameStaticVar.gamePlayer._0024UlD(_1);
+		m_isUnlock = GameStaticVar.gamePlayer._0024KQD(_1);
 		if (!m_isUnlock)
 		{
 			SetLock();

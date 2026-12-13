@@ -73,7 +73,7 @@ public class RotaryTableRewardRecordUIController : UIControllerBase
 
 	private void UpdateRecord()
 	{
-		List<DiceHistoryInfo> collection = GameStaticVar.gamePlayer._0024QlD();
+		List<DiceHistoryInfo> collection = GameStaticVar.gamePlayer._0024GQD();
 		m_recordList.Clear();
 		m_recordList.AddRange(collection);
 		m_recordList.Sort(recordSortor);

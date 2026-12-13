@@ -99,7 +99,7 @@ public class GuildDynamicUIController : UIControllerBase
 	private void OnItemHeadClick(GuildMomentInfo _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(_1.UserId);
 			if (guildMemeberInfoByUserId != null && EventOnItemHeadClick != null)

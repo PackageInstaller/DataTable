@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RedPointSystemInfo
 {
 	[CompilerGenerated]
-	private RedPointCharSetUpInfo _0024NNA;
+	private RedPointCharSetUpInfo _0024yoA;
 
 	[CompilerGenerated]
-	private bool _0024oNA;
+	private bool _0024YoA;
 
 	public RedPointCharSetUpInfo CharsSetUpInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NNA;
+			return _0024yoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NNA = value;
+			_0024yoA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class RedPointSystemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oNA;
+			return _0024YoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oNA = value;
+			_0024YoA = value;
 		}
 	}
 

@@ -2,33 +2,33 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCharCompOwner : IBattleActorCompOwner, ICommonActorCompOwner
 {
-	IBattleActorCompCharCtx _0024oNC();
+	IBattleActorCompCharCtx _0024lsC();
 
-	IBattleActorCompAttackableTarget _0024ONC();
+	IBattleActorCompAttackableTarget _0024LsC();
 
-	IBattleActorCompMoveable _0024pNC();
+	IBattleActorCompMoveable _0024msC();
 
-	IBattleActorCompShield _0024nfC();
+	IBattleActorCompShield _0024JJC();
 
-	IBattleActorCompSkill4Char _0024PNC();
+	IBattleActorCompSkill4Char _0024MsC();
 
-	IBattleActorCompSkillEnv4Char _0024qNC();
+	IBattleActorCompSkillEnv4Char _0024nsC();
 
-	IBattleActorCompBufTriggerProcess _0024qfC();
+	IBattleActorCompBufTriggerProcess _0024MJC();
 
-	IBattleActorCompCmdExec _0024QNC();
+	IBattleActorCompCmdExec _0024NsC();
 
-	IBattleActorCompAI4Char _0024rNC();
+	IBattleActorCompAI4Char _0024osC();
 
-	IBattleActorCompAction _0024RNC();
+	IBattleActorCompAction _0024OsC();
 
-	ICommonActorCompFaBao _0024ofC();
+	ICommonActorCompFaBao _0024KJC();
 
-	IBattleActorCompFaBaoEquip _0024sNC();
+	IBattleActorCompFaBaoEquip _0024psC();
 
-	IBattleActorCompSBSectOrgan _0024SNC();
+	IBattleActorCompSBSectOrgan _0024PsC();
 
-	IBattleActorCompExtraHpBar _0024SfC();
+	IBattleActorCompExtraHpBar _0024pJC();
 
-	IBattleActorCompRider _0024tfC();
+	IBattleActorCompRider _0024PJC();
 }

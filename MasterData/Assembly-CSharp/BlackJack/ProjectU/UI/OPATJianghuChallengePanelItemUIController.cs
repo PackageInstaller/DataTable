@@ -118,7 +118,7 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		int num = 0;
 		foreach (int challengeAchievementId in _1.ChallengeAchievementIds)
 		{
-			if (GameStaticVar.gamePlayer._0024ufd(challengeAchievementId))
+			if (GameStaticVar.gamePlayer._0024wJd(challengeAchievementId))
 			{
 				num++;
 			}
@@ -137,19 +137,19 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		{
 			if (m_sMatchInfo.StartHours > 0)
 			{
-				m_startTime = m_activityInfo._0024FCe().AddHours(m_sMatchInfo.StartHours);
+				m_startTime = m_activityInfo._0024RIe().AddHours(m_sMatchInfo.StartHours);
 			}
 			else
 			{
-				m_startTime = m_activityInfo._0024FCe();
+				m_startTime = m_activityInfo._0024RIe();
 			}
 			if (m_sMatchInfo.EndHours > 0)
 			{
-				m_endTime = m_activityInfo._0024FCe().AddHours(m_sMatchInfo.EndHours);
+				m_endTime = m_activityInfo._0024RIe().AddHours(m_sMatchInfo.EndHours);
 			}
 			else
 			{
-				m_endTime = m_activityInfo._0024FCe();
+				m_endTime = m_activityInfo._0024RIe();
 			}
 		}
 	}
@@ -193,7 +193,7 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		{
 			m_stateController.SetToUIStateExtra("Open");
 			m_rewardInfoGroup.SetActiveSafely(_1: false);
-			m_unlockTipText.SetTextSafely(m_startTime.ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm)));
+			m_unlockTipText.SetTextSafely(m_startTime.ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm)));
 			return;
 		}
 		if (m_endTime != DateTime.MinValue && currServerTime > m_endTime)
@@ -205,7 +205,7 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		m_stateController.SetToUIStateExtra("Normal");
 		m_rewardInfoGroup.SetActiveSafely(_1: true);
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RewardGetRemainTip));
+		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RewardGetRemainTip));
 		stringBuilder.Append(UIUtility.TimeSpanToString(m_endTime - currServerTime));
 		m_timeText.SetTextSafely(stringBuilder.ToString());
 	}

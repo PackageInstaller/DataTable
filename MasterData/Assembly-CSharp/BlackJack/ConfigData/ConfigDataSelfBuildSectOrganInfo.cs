@@ -219,7 +219,7 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 		}
 	}
 
-	public string InvokeRangeText => ConfigDataUtils._0024kGb(InvokeRangeTextStrKey);
+	public string InvokeRangeText => ConfigDataUtils._0024MGb(InvokeRangeTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectOrganInfo()

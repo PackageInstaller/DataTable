@@ -90,12 +90,12 @@ public class BotGameAssistSelectUIController : UIControllerBase
 					botGameAssistSelectItemUIController.EventOnInspectBtnClick += OnActorDetailShow;
 				}
 				botGameAssistSelectItemUIController.UpdateHelperSelectItem(_1, charInfo, _1.get_Item(charInfo.UserId));
-				bool selectState = _1.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024Zfb() == charInfo._0024yfb() && botGameAidBattleInfo.UserId == charInfo.UserId) != null;
+				bool selectState = _1.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024bFb() == charInfo._0024Zfb() && botGameAidBattleInfo.UserId == charInfo.UserId) != null;
 				botGameAssistSelectItemUIController.SetSelectState(selectState);
 			}
 			m_scrollRect.ScrollToTop();
 			ILBOperationalActivityBase activityInfo = BotGameAssistUIUtil.GetActivityInfo();
-			m_activityTimeText.SetTextSafely((activityInfo == null || !activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime())) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityEnded) : OperateActivityUIUtil.GetTimeEndStr(activityInfo));
+			m_activityTimeText.SetTextSafely((activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded) : OperateActivityUIUtil.GetTimeEndStr(activityInfo));
 			m_confirmBtnStateCtrl.SetToUIStateExtra("close", true);
 		}
 		else
@@ -104,7 +104,7 @@ public class BotGameAssistSelectUIController : UIControllerBase
 			{
 				if (ctrl.gameObject.activeSelf)
 				{
-					bool selectState2 = _1.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024Zfb() == ctrl.CharId && botGameAidBattleInfo.UserId == ctrl.UserId) != null;
+					bool selectState2 = _1.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo._0024bFb() == ctrl.CharId && botGameAidBattleInfo.UserId == ctrl.UserId) != null;
 					ctrl.SetSelectState(selectState2);
 				}
 			}

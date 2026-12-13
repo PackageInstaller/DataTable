@@ -45,7 +45,7 @@ public class YunShanMapNewSkillUIController : UIControllerBase
 	public void UpdateView(int _1, int _1, bool _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		m_charNewSkillText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_YunShanNewSkill), configDataCharacterInfo?.Name);
+		m_charNewSkillText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_YunShanNewSkill), configDataCharacterInfo?.Name);
 		if (_1)
 		{
 			m_skillDescCtrl.UpdatePassiveSkillInfoWithId(_1, 0, configDataCharacterInfo?.IsGiantism ?? false, _1: true, null);

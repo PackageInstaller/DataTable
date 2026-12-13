@@ -19,7 +19,7 @@ public class CaveRaidProcesserChapterGroup : CaveRaidProcesser
 		m_chapterProcesser = null;
 		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext)
 		{
-			int num = projectUPlayerContext.GamePlayer._0024aTd();
+			int num = projectUPlayerContext.GamePlayer._0024kyd();
 			bool flag = m_context.collection != null && m_context.collection.isWin;
 			if (info.TryGetChapterByIndex(num, flag, out var , out var _2, out m_context.needShowBattleReward))
 			{

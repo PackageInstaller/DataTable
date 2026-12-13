@@ -178,7 +178,7 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 		{
 			InitComposeRecipe();
 		}
-		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count();
+		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -273,7 +273,7 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 			m_playerResourceCtrl.InitCurrencyInfo(new ShowCurrencyType[1]);
 			m_playerResourceCtrl.m_belongTask = this;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void ComposeFliter_EventOnConfrim(EnchantmentResonanceInfoFliter _1)
@@ -298,7 +298,7 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 			m_mainCtrl.EventOnUseItem -= ComposeUIController_OnUseItem;
 			m_mainCtrl.EventOnShowEnchantSort -= Compose_OnEventOnShowEnchantSort;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void ComposeUIController_OnUseItem(ItemType _1, int _1, int _1)
@@ -480,30 +480,30 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 		IEnumerable<BagItem> enumerable = null;
 		if (m_displayType == ComposeDisplayType.Item)
 		{
-			enumerable = m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_Item);
+			enumerable = m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_Item);
 		}
 		else if (m_displayType == ComposeDisplayType.EnchantmentScroll)
 		{
-			enumerable = m_playerContext.GamePlayer._0024kOd<BagItem>(BagType.BagType_EnchantmentScroll);
+			enumerable = m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_EnchantmentScroll);
 		}
 		if (enumerable != null)
 		{
 			foreach (BagItem item in enumerable)
 			{
 				int decomposeItemCurrencyCount = ComposeUtils.GetDecomposeItemCurrencyCount(item, CurrencyType.CurrencyType_HeavenDust);
-				int num = BagItemHelper._0024kKB(item);
+				int num = BagItemHelper._0024jLB(item);
 				if ((decomposeItemCurrencyCount == 0 && num == 0) || UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_ItemLock, item.m_itemId, false))
 				{
 					continue;
 				}
 				if (item.m_type == ItemType.ItemType_Soul)
 				{
-					if (!(item is SoulItemInfo soulItemInfo) || m_playerContext.GamePlayer._0024zCD(soulItemInfo.InstanceId))
+					if (!(item is SoulItemInfo soulItemInfo) || m_playerContext.GamePlayer._0024XHD(soulItemInfo.InstanceId))
 					{
 						continue;
 					}
 				}
-				else if (item.m_type == ItemType.ItemType_EnchantmentScroll && m_playerContext.GamePlayer._0024XcD(item.InstanceId) > 0)
+				else if (item.m_type == ItemType.ItemType_EnchantmentScroll && m_playerContext.GamePlayer._0024whD(item.InstanceId) > 0)
 				{
 					continue;
 				}
@@ -535,7 +535,7 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 		m_bagRecipeInfoNoGetCache.Clear();
 		if (m_displayType == ComposeDisplayType.Weapon)
 		{
-			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_WeaponRecipe);
+			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_WeaponRecipe);
 			if (enumerable != null)
 			{
 				m_bagRecipeInfoCache.AddRange(enumerable);
@@ -547,7 +547,7 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 		}
 		else
 		{
-			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Recipe);
+			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Recipe);
 			if (enumerable != null)
 			{
 				foreach (BagItem item in enumerable)
@@ -672,12 +672,12 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 		int poolId = configDataCardPoolInfo.ID;
 		int _2 = 0;
 		bool isSingle = _1 == 1;
-		DateTime dateTime = m_playerContext.GamePlayer._0024Jpd();
-		m_playerContext.GamePlayer._0024eRD(poolId, isSingle, dateTime, out var _3, out _2);
+		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
+		m_playerContext.GamePlayer._0024VWD(poolId, isSingle, dateTime, out var _3, out _2);
 		switch (_2)
 		{
 		case 3602:
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
 			{
 			});
 			break;
@@ -687,18 +687,18 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 		case 0:
 			if (!_3.CanSelect)
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
 				{
 				});
 			}
 			else if (_3.CostType == SelectCardCostType.NormalTicketAndCrystal)
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SmeltBuyTicket);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SmeltBuyTicket);
 				int num = (isSingle ? 1 : 10);
-				int num2 = m_playerContext.GamePlayer._0024MOd(configDataCardPoolInfo.Ticket, ItemType.ItemType_Item);
+				int num2 = m_playerContext.GamePlayer._0024Qtd(configDataCardPoolInfo.Ticket, ItemType.ItemType_Item);
 				int num3 = num - num2;
 				int ticketPrice = configDataCardPoolInfo.TicketPrice;
-				MessageBox.Show(string.Format(format, num3 * ticketPrice, num3, m_playerContext.GamePlayer._0024BeD(CurrencyType.CurrencyType_Crystal)), () =>
+				MessageBox.Show(string.Format(format, num3 * ticketPrice, num3, m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal)), () =>
 				{
 					ComposeUIController_SelectCardNetTask(poolId, isSingle);
 				}, () =>
@@ -912,26 +912,26 @@ public class ComposeUITask(string _1) : UITask(typeof(ComposeUITask).Name)
 		}
 		int _2 = 0;
 		int charId = _1.CharId;
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(charId);
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(charId);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId);
 		if (configDataCharacterInfo == null)
 		{
 			Debug.LogError("in ComposeUIController_ComposeWeaponGradeNetTask, conf Charcater error !");
 			return;
 		}
-		string arg = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		string arg = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		if (staticActor == null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip7), arg));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip7), arg));
 			return;
 		}
-		int grade = staticActor._0024fid().Grade;
+		int grade = staticActor._0024HMd().Grade;
 		if (_1.Grade != grade)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip8), ConfigDataUtils._0024kGb(_1.NameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip8), ConfigDataUtils._0024MGb(_1.NameStrKey)));
 			return;
 		}
-		m_playerContext.GamePlayer._0024siD(charId, out _2);
+		m_playerContext.GamePlayer._0024iND(charId, out _2);
 		if (_2 != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);

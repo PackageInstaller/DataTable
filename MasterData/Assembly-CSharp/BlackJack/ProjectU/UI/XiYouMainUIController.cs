@@ -437,7 +437,7 @@ public class XiYouMainUIController : UIControllerBase
 		{
 			m_onlyDialogue.SetActiveSafely(_1: true);
 			m_dialogueTitleText.text = configDataUnrealSeaXiYouShowDialogue.Title;
-			m_wenBenText.PlaySpeed(configDataUnrealSeaXiYouShowDialogue.Content, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DialogTextPlaySpeed));
+			m_wenBenText.PlaySpeed(configDataUnrealSeaXiYouShowDialogue.Content, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DialogTextPlaySpeed));
 			AudioPlayUtility.PlaySpeechSound(configDataUnrealSeaXiYouShowDialogue.SpeechAudio);
 		}
 		else

@@ -109,7 +109,7 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 				m_itemInfo.Add(travelData);
 			}
 		}
-		List<ItemInfo> list = GameStaticVar.gamePlayer._0024WSd(m_itemInfo, m_ownerTask.FoodId);
+		List<ItemInfo> list = GameStaticVar.gamePlayer._0024bXd(m_itemInfo, m_ownerTask.FoodId);
 		m_currencyCtrl.RefreshAddItems(list);
 	}
 
@@ -218,9 +218,9 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 	{
 		m_fullLevelActors.Clear();
 		m_unFullLevelActors.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 		{
-			int num = item._0024QeC();
+			int num = item._0024MIC();
 			if (!m_heroInTravel.Contains(num))
 			{
 				if (m_ownerTask.TravelBuilding.IsCharacterLevelMax(num))
@@ -244,8 +244,8 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 
 	public int SortHeroes(IStaticActor _1, IStaticActor _1)
 	{
-		int num = _1._0024QeC();
-		int num2 = _1._0024QeC();
+		int num = _1._0024MIC();
+		int num2 = _1._0024MIC();
 		HomeTravelCharacterInfo characterInfo = m_ownerTask.TravelBuilding.GetCharacterInfo(num);
 		if (characterInfo == null)
 		{
@@ -264,8 +264,8 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		{
 			return -level.CompareTo(level2);
 		}
-		int num3 = (int)_1._0024IbC();
-		int num4 = (int)_1._0024IbC();
+		int num3 = (int)_1._0024EFC();
+		int num4 = (int)_1._0024EFC();
 		if (num3 != num4)
 		{
 			return -num3.CompareTo(num4);
@@ -287,7 +287,7 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		if (!(travelSetHeroUICtrl == null))
 		{
 			int itemIndex = _1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
-			int num = m_allActors.get_Item(itemIndex)._0024QeC();
+			int num = m_allActors.get_Item(itemIndex)._0024MIC();
 			travelSetHeroUICtrl.UpdateView(m_ownerTask.TravelBuilding, num, TravelSetHeroUICtrl.State.Normal);
 		}
 	}
@@ -338,7 +338,7 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 	private void UpdatePeopleNumInfo()
 	{
 		int curTravelHeroNum = GetCurTravelHeroNum();
-		int num = GameStaticVar.gamePlayer._0024TwD();
+		int num = GameStaticVar.gamePlayer._0024lBe();
 		string format = "<color=#ffffff>{0}</color>/{1}";
 		if (curTravelHeroNum >= num)
 		{
@@ -350,7 +350,7 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 	private bool IsPeopleFull()
 	{
 		int curTravelHeroNum = GetCurTravelHeroNum();
-		int num = GameStaticVar.gamePlayer._0024TwD();
+		int num = GameStaticVar.gamePlayer._0024lBe();
 		return curTravelHeroNum >= num;
 	}
 

@@ -37,14 +37,14 @@ public class WorldMapStepActionMoveToWaypoint : WorldMapStepActionBase
 						ShowTreaxBox(wayPointEventStartNetTask.Reward, wayPointId, () =>
 						{
 							MoveToEnd();
-							Singleton<EventManager>.Instance._0024sNb(EventID.WprldMap_OnTreasureBoxOrEvent, eventId);
+							Singleton<EventManager>.Instance._0024VNb(EventID.WprldMap_OnTreasureBoxOrEvent, eventId);
 							CommonUtility.FireWorldMapEnterEnd();
 						});
 					}
 					else
 					{
 						MoveToEnd();
-						Singleton<EventManager>.Instance._0024sNb(EventID.WprldMap_OnTreasureBoxOrEvent, eventId);
+						Singleton<EventManager>.Instance._0024VNb(EventID.WprldMap_OnTreasureBoxOrEvent, eventId);
 						CommonUtility.FireWorldMapEnterEnd();
 					}
 					UpdateWayPoint(eventId);
@@ -65,7 +65,7 @@ public class WorldMapStepActionMoveToWaypoint : WorldMapStepActionBase
 	private void MoveToEnd()
 	{
 		m_happeningManager.CheckBattleEnd();
-		Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnMoveToWayPointEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnMoveToWayPointEnd);
 		m_happeningManager.NextHappeningStep();
 		End();
 	}
@@ -80,7 +80,7 @@ public class WorldMapStepActionMoveToWaypoint : WorldMapStepActionBase
 
 	private void UpdateWayPoint(int _1 = 0)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnWayPointAndEventUpdate);
+		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnWayPointAndEventUpdate);
 		if (WorldMapUtil.GetCurMapInfo() == null || WorldMapUtil.GetCurMapInfo().Type != WorldMapType.WorldMapType_StrangeMaze)
 		{
 			return;

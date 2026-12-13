@@ -100,7 +100,7 @@ public class GuildBattleMainStageTimerUIController : MonoBehaviour
 			empty = UIUtility.TimeSpanToString4(timeSpan);
 			if (string.IsNullOrEmpty(empty))
 			{
-				empty = "0" + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Second);
+				empty = "0" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
 			}
 		}
 		if (null != m_timeTxt)

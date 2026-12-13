@@ -20,7 +20,7 @@ public class RandNameHelper
 		}
 	}
 
-	public string _0024Rf()
+	public string _0024sf()
 	{
 		Dictionary<int, ConfigDataRandomFirstNameInfo> allConfigDataRandomFirstNameInfo = ConfigDataLoader.Instance.GetAllConfigDataRandomFirstNameInfo();
 		Dictionary<int, ConfigDataRandomSecondNameInfo> allConfigDataRandomSecondNameInfo = ConfigDataLoader.Instance.GetAllConfigDataRandomSecondNameInfo();

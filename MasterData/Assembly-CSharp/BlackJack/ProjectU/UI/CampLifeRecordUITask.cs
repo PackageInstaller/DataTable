@@ -248,7 +248,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 
 	private void CampLiftRecordUIController_OnShowShareInfoCb(ConfigDataPictureAlbumOpenInfo _1, bool _1)
 	{
-		PlayerPrefs.SetInt(m_playerContext.GamePlayer._0024PeD() + "ConfigDataPictureAlbumOpenInfo" + _1.ID, 1);
+		PlayerPrefs.SetInt(m_playerContext.GamePlayer._0024ojD() + "ConfigDataPictureAlbumOpenInfo" + _1.ID, 1);
 		CampDiaryUtils.UpdateCampRecordRedPoint();
 		m_albumOpenInfo = _1;
 		if (_1)

@@ -9,15 +9,15 @@ public class ActorBufActiveCondAllSkillInCD : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (_1._0024al() == null || _1._0024al()._0024JCC() == null)
+		if (_1._0024al() == null || _1._0024al()._0024fhC() == null)
 		{
 			return false;
 		}
-		int num = _1._0024al()._0024KCC();
-		int num2 = _1._0024al()._0024lCC(0);
-		if (_1._0024al()._0024NCC() != 0)
+		int num = _1._0024al()._0024ghC();
+		int num2 = _1._0024al()._0024GhC(0);
+		if (_1._0024al()._0024jhC() != 0)
 		{
 			if (num2 == 1)
 			{

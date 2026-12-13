@@ -11,31 +11,31 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 {
 	protected IShareBookDataContainerBase m_dcBase;
 
-	private IGamePlayerCompConditionBase _0024smb;
+	private IGamePlayerCompConditionBase _0024SOb;
 
-	private IGamePlayerCompEventPipeBase _0024Smb;
+	private IGamePlayerCompEventPipeBase _0024tOb;
 
-	private IGamePlayerCompBuddhaBase _0024tmb;
+	private IGamePlayerCompBuddhaBase _0024TOb;
 
-	private IGamePlayerCompOperationalActivityBase _0024Tmb;
+	private IGamePlayerCompOperationalActivityBase _0024uOb;
 
-	private IGamePlayerCompUnrealSeaBase _0024umb;
+	private IGamePlayerCompUnrealSeaBase _0024UOb;
 
-	private IGamePlayerCompMotseTheoryBase _0024Umb;
+	private IGamePlayerCompMotseTheoryBase _0024vOb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
-	private IGamePlayerCompClimbTowerBase _0024vmb;
+	private IGamePlayerCompClimbTowerBase _0024VOb;
 
-	private IGamePlayerCompSwordCompetitionBase _0024Vmb;
+	private IGamePlayerCompSwordCompetitionBase _0024wOb;
 
-	private IGamePlayerCompFundBase _0024wmb;
+	private IGamePlayerCompFundBase _0024WOb;
 
-	private IGamePlayerCompYunShanBase _0024Wmb;
+	private IGamePlayerCompYunShanBase _0024xOb;
 
-	private IOperateLog _0024xmb;
+	private IOperateLog _0024XOb;
 
-	private static readonly HashSet<GameEventIdDefine> _0024Xmb = new HashSet<GameEventIdDefine>
+	private static readonly HashSet<GameEventIdDefine> _0024yOb = new HashSet<GameEventIdDefine>
 	{
 		GameEventIdDefine.CompleteWayPointEvent,
 		GameEventIdDefine.RiftSectionPass,
@@ -65,98 +65,98 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024JLd();
-		_0024Tmb = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		_0024smb = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		_0024umb = _0024kPB()._0024ikD<IGamePlayerCompUnrealSeaBase>("UnrealSea");
-		_0024Umb = _0024kPB()._0024ikD<IGamePlayerCompMotseTheoryBase>("MotseTheory");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024vmb = _0024kPB()._0024ikD<IGamePlayerCompClimbTowerBase>("ClimbTower");
-		_0024wmb = _0024kPB()._0024ikD<IGamePlayerCompFundBase>("Fund");
-		_0024xmb = _0024kPB()._0024jkD().GetOperateLog();
-		_0024Smb = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024tmb = _0024kPB()._0024ikD<IGamePlayerCompBuddhaBase>("Buddha");
-		_0024Vmb = _0024kPB()._0024ikD<IGamePlayerCompSwordCompetitionBase>("SwordCompetition");
-		_0024Wmb = _0024kPB()._0024ikD<IGamePlayerCompYunShanBase>("YunShan");
-		_0024Smb._0024ZMD(this);
+		m_dcBase = _0024fQB()._0024Mqd();
+		_0024uOb = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		_0024SOb = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		_0024UOb = _0024fQB()._0024ypD<IGamePlayerCompUnrealSeaBase>("UnrealSea");
+		_0024vOb = _0024fQB()._0024ypD<IGamePlayerCompMotseTheoryBase>("MotseTheory");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024VOb = _0024fQB()._0024ypD<IGamePlayerCompClimbTowerBase>("ClimbTower");
+		_0024WOb = _0024fQB()._0024ypD<IGamePlayerCompFundBase>("Fund");
+		_0024XOb = _0024fQB()._0024zpD().GetOperateLog();
+		_0024tOb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024TOb = _0024fQB()._0024ypD<IGamePlayerCompBuddhaBase>("Buddha");
+		_0024wOb = _0024fQB()._0024ypD<IGamePlayerCompSwordCompetitionBase>("SwordCompetition");
+		_0024xOb = _0024fQB()._0024ypD<IGamePlayerCompYunShanBase>("YunShan");
+		_0024tOb._0024PsD(this);
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
-		_0024wfc();
+		_0024VHc();
 		return true;
 	}
 
-	public IEnumerable<int> _0024QTD()
+	public IEnumerable<int> _0024izD()
 	{
-		return m_dcBase._0024CaE();
+		return m_dcBase._0024lGE();
 	}
 
-	public IEnumerable<int> _0024rTD()
+	public IEnumerable<int> _0024IzD()
 	{
-		return m_dcBase._0024EaE();
+		return m_dcBase._0024nGE();
 	}
 
-	public bool _0024RTD(int _1)
+	public bool _0024jzD(int _1)
 	{
-		return m_dcBase._0024caE(_1);
+		return m_dcBase._0024KGE(_1);
 	}
 
-	public int _0024sTD(int _1)
+	public int _0024JzD(int _1)
 	{
 		int _2;
-		return m_dcBase._0024eaE(_1, out _2);
+		return m_dcBase._0024MGE(_1, out _2);
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024Xmb.ToList();
+		return _0024yOb.ToList();
 	}
 
 	public void OnEvent(GameEvent _1)
 	{
-		if (_0024Ufc(_1.m_eventId))
+		if (_0024uHc(_1.m_eventId))
 		{
-			_0024wfc();
+			_0024VHc();
 		}
 	}
 
-	private bool _0024Ufc(GameEventIdDefine _1)
+	private bool _0024uHc(GameEventIdDefine _1)
 	{
-		return _0024Xmb.Contains(_1);
+		return _0024yOb.Contains(_1);
 	}
 
-	private IEnumerable<int> _0024vfc()
+	private IEnumerable<int> _0024UHc()
 	{
 		foreach (KeyValuePair<int, ConfigDataPictureAlbumOpenInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPictureAlbumOpenInfo())
 		{
-			if (item.Value.OperationalActivity.Count <= 0 && !m_dcBase._0024caE(item.Key))
+			if (item.Value.OperationalActivity.Count <= 0 && !m_dcBase._0024KGE(item.Key))
 			{
 				yield return item.Key;
 			}
 		}
 	}
 
-	private IEnumerable<int> _0024Vfc()
+	private IEnumerable<int> _0024vHc()
 	{
 		foreach (KeyValuePair<int, ConfigDataPictureAlbumOpenInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPictureAlbumOpenInfo())
 		{
@@ -167,37 +167,37 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		}
 	}
 
-	private void _0024wfc()
+	private void _0024VHc()
 	{
-		foreach (int item in _0024vfc())
+		foreach (int item in _0024UHc())
 		{
-			if (_0024Wfc(item, out var , out var _2, out var _))
+			if (_0024wHc(item, out var , out var _2, out var _))
 			{
-				m_dcBase._0024baE(item, , _2);
+				m_dcBase._0024JGE(item, , _2);
 				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.PictureAlbumUnLock);
 				gameEventDefault.m_p1 = item;
-				_0024Smb._0024AnD(gameEventDefault);
-				_0024xmb.OutputAchievementOperateLog(AchievementType.AchievementType_PictureAlbum, item);
+				_0024tOb._0024QsD(gameEventDefault);
+				_0024XOb.OutputAchievementOperateLog(AchievementType.AchievementType_PictureAlbum, item);
 			}
 		}
-		foreach (int item2 in _0024Vfc())
+		foreach (int item2 in _0024vHc())
 		{
-			bool flag = m_dcBase._0024caE(item2);
-			if (_0024Wfc(item2, out var _4, out var _5, out var _))
+			bool flag = m_dcBase._0024KGE(item2);
+			if (_0024wHc(item2, out var _4, out var _5, out var _))
 			{
-				m_dcBase._0024baE(item2, _4, _5);
+				m_dcBase._0024JGE(item2, _4, _5);
 				if (!flag)
 				{
 					GameEventDefault gameEventDefault2 = new GameEventDefault(GameEventIdDefine.PictureAlbumUnLock);
 					gameEventDefault2.m_p1 = item2;
-					_0024Smb._0024AnD(gameEventDefault2);
-					_0024xmb.OutputAchievementOperateLog(AchievementType.AchievementType_PictureAlbum, item2);
+					_0024tOb._0024QsD(gameEventDefault2);
+					_0024XOb.OutputAchievementOperateLog(AchievementType.AchievementType_PictureAlbum, item2);
 				}
 			}
 		}
 	}
 
-	protected bool _0024Wfc(int _1, out bool _1, out List<int> _1, out int _1)
+	protected bool _0024wHc(int _1, out bool _1, out List<int> _1, out int _1)
 	{
 		_1 = 0;
 		_1 = false;
@@ -211,7 +211,7 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		bool flag = false;
 		if (configDataPictureAlbumOpenInfo.OpenCondition.Count > 0)
 		{
-			if (!_0024smb._0024kkD(configDataPictureAlbumOpenInfo.OpenCondition, out _1))
+			if (!_0024SOb._0024aPD(configDataPictureAlbumOpenInfo.OpenCondition, out _1))
 			{
 				return false;
 			}
@@ -220,7 +220,7 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		}
 		if (configDataPictureAlbumOpenInfo.OperationalActivity.Count > 0)
 		{
-			if (!_0024xfc(configDataPictureAlbumOpenInfo.OperationalActivity, ref _1, ref _1))
+			if (!_0024WHc(configDataPictureAlbumOpenInfo.OperationalActivity, ref _1, ref _1))
 			{
 				_1 = int.MinValue;
 				return false;
@@ -234,12 +234,12 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		return flag;
 	}
 
-	private bool _0024xfc(List<OperationalActivityInfo> _1, ref bool _1, ref List<int> _1)
+	private bool _0024WHc(List<OperationalActivityInfo> _1, ref bool _1, ref List<int> _1)
 	{
 		bool result = false;
 		foreach (OperationalActivityInfo item in _1)
 		{
-			if (_0024Xfc(item))
+			if (_0024xHc(item))
 			{
 				result = true;
 				if (item.P3 > 0 && _1 != null)
@@ -255,7 +255,7 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		return result;
 	}
 
-	private bool _0024Xfc(OperationalActivityInfo _1)
+	private bool _0024xHc(OperationalActivityInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -279,32 +279,32 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		case OperationalActivityType.OperationalActivityType_TaiWuXiShuai:
 		case OperationalActivityType.OperationalActivityType_KongShanLaiKe:
 		case OperationalActivityType.OperationalActivityType_NoNameBook:
-			if (_0024umb._0024xTD(_1.P1))
+			if (_0024UOb._0024OzD(_1.P1))
 			{
 				return true;
 			}
 			break;
 		case OperationalActivityType.OperationalActivityType_XiyouStory:
-			if (_0024umb._0024xTD(_1.P1))
+			if (_0024UOb._0024OzD(_1.P1))
 			{
 				return true;
 			}
 			break;
 		case OperationalActivityType.OperationalActivityType_MotseTheroy:
-			if (_0024Umb._0024puD(_1.P1))
+			if (_0024vOb._0024GZD(_1.P1))
 			{
 				return true;
 			}
 			break;
 		case OperationalActivityType.OperationalActivityType_Buddha:
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = _0024Tmb._0024eTD(_1.ActivityId);
-			DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024hCe(dateTime) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0)
+			ILBOperationalActivityBase iLBOperationalActivityBase = _0024uOb._0024VYD(_1.ActivityId);
+			DateTime dateTime = m_compBasicCtxBase._0024NTd();
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(dateTime) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0)
 			{
 				int p = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1;
-				int num = _0024tmb._0024UFD(p);
-				if (_0024tmb._0024QFD(num) >= _1.P1)
+				int num = _0024TOb._0024tKD(p);
+				if (_0024TOb._0024pKD(num) >= _1.P1)
 				{
 					return true;
 				}
@@ -312,7 +312,7 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 			break;
 		}
 		case OperationalActivityType.OperationalActivityType_ClimbTower:
-			if (_0024vmb._0024wID(_1.P1, _1.P2))
+			if (_0024VOb._0024moD(_1.P1, _1.P2))
 			{
 				return true;
 			}
@@ -321,20 +321,20 @@ public abstract class GamePlayerCompShareBookBase : GamePlayerCompBase, IGamePla
 		{
 			int value = 0;
 			ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(_1.ActivityId, out value);
-			if (_0024wmb._0024MpD(value))
+			if (_0024WOb._0024CUD(value))
 			{
 				return true;
 			}
 			break;
 		}
 		case OperationalActivityType.OperationalActivityType_SwordCompetition:
-			if (_0024Vmb._0024zwD(_1.P2))
+			if (_0024wOb._0024QBe(_1.P2))
 			{
 				return true;
 			}
 			break;
 		case OperationalActivityType.OperationalActivityType_YunShan:
-			if (_0024Wmb._0024fAD(_1.P1, _1.P2))
+			if (_0024xOb._0024DFD(_1.P1, _1.P2))
 			{
 				return true;
 			}

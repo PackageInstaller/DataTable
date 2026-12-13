@@ -52,8 +52,8 @@ public class GreenSnakeLevelItemUIController : UIControllerBase
 		Index = _1;
 		m_error = 0;
 		ILBOperationalActivityBase snakeActivityInfo = GreenSnakeUtils.GetSnakeActivityInfo();
-		IsUnLock = GameStaticVar.gamePlayer._0024yTD(snakeActivityInfo._0024dCe(), _1.ID, out m_error);
-		IsComplete = GameStaticVar.gamePlayer._0024xTD(_1.ID);
+		IsUnLock = GameStaticVar.gamePlayer._0024PzD(snakeActivityInfo._0024pIe(), _1.ID, out m_error);
+		IsComplete = GameStaticVar.gamePlayer._0024OzD(_1.ID);
 		ShowInternal();
 	}
 

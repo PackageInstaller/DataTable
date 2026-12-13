@@ -34,7 +34,7 @@ public class OPATPanelReinfroceSkillUICtrl : OPATPanelBaseUIController
 		base.UpdateInfo(_1);
 		if (_1 != null)
 		{
-			RepeatedField<ActivityParam> operationalActivityParms = _1._0024ECe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
 			StringBuilder stringBuilder = new StringBuilder();
 			if (!operationalActivityParms.IsNullOrEmpty())
 			{

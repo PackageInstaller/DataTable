@@ -44,27 +44,27 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		m_compBasicCtx = _0024kPB()._0024ikD<IGamePlayerCompBasicCtx>("BasicCtx");
+		m_compBasicCtx = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
 		return true;
 	}
 
-	public List<UserSummary> _0024vRd()
+	public List<UserSummary> _0024zwd()
 	{
 		return m_friends;
 	}
 
-	public List<UserSummary> _0024VRd()
+	public List<UserSummary> _0024Zwd()
 	{
 		List<UserSummary> list = new List<UserSummary>();
 		foreach (UserSummary friend in m_friends)
 		{
-			if (_0024tSB(friend))
+			if (_0024oTB(friend))
 			{
 				list.Add(friend);
 			}
@@ -72,12 +72,12 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return list;
 	}
 
-	public List<UserSummary> _0024wRd()
+	public List<UserSummary> _0024aWd()
 	{
 		List<UserSummary> list = new List<UserSummary>();
 		foreach (UserSummary friend in m_friends)
 		{
-			if (!_0024tSB(friend))
+			if (!_0024oTB(friend))
 			{
 				list.Add(friend);
 			}
@@ -85,17 +85,17 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return list;
 	}
 
-	public List<UserSummary> _0024WRd()
+	public List<UserSummary> _0024AWd()
 	{
 		return m_blocks;
 	}
 
-	public List<UserSummary> _0024xRd()
+	public List<UserSummary> _0024bWd()
 	{
 		return m_inviteds;
 	}
 
-	public void _0024XRd(UserSocialRelationInfo _1)
+	public void _0024BWd(UserSocialRelationInfo _1)
 	{
 		int flag = (int)_1.Flag;
 		if ((flag & 1) != 0)
@@ -105,7 +105,7 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 			{
 				m_friends.Add(friend);
 			}
-			_0024MHB(m_friends);
+			_0024yiB(m_friends);
 		}
 		if ((flag & 2) != 0)
 		{
@@ -114,7 +114,7 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 			{
 				m_blocks.Add(block);
 			}
-			_0024MHB(m_blocks);
+			_0024yiB(m_blocks);
 		}
 		if ((flag & 4) == 0)
 		{
@@ -125,10 +125,10 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		{
 			m_inviteds.Add(invited);
 		}
-		_0024MHB(m_inviteds);
+		_0024yiB(m_inviteds);
 	}
 
-	public void _0024yRd(FriendSocialRelationFlag _1, bool _1, List<UserSummary> _1)
+	public void _0024cWd(FriendSocialRelationFlag _1, bool _1, List<UserSummary> _1)
 	{
 		List<UserSummary> list = null;
 		switch (_1)
@@ -165,105 +165,105 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 				if (userSummary != null)
 				{
 					list.Remove(userSummary);
-					m_dcBase._0024GSe(userSummary.UserId);
+					m_dcBase._0024Aze(userSummary.UserId);
 				}
 			}
 		}
 		if (_1 == FriendSocialRelationFlag.Friend)
 		{
-			_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")?._0024AnD(new GameEventDefault(GameEventIdDefine.FriendChange, _1 ? 1 : 0, _1.Count));
+			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")?._0024QsD(new GameEventDefault(GameEventIdDefine.FriendChange, _1 ? 1 : 0, _1.Count));
 		}
 	}
 
-	public List<UserSummary> _0024YRd()
+	public List<UserSummary> _0024CWd()
 	{
 		return m_lastFindPlayersList;
 	}
 
-	public List<UserSummary> _0024zRd()
+	public List<UserSummary> _0024dWd()
 	{
 		return m_lastRecommentPlayersList;
 	}
 
-	public void _0024ZRd(List<UserSummary> _1)
+	public void _0024DWd(List<UserSummary> _1)
 	{
 		m_lastFindPlayersList = _1;
 	}
 
-	public void _0024asd(List<UserSummary> _1)
+	public void _0024eWd(List<UserSummary> _1)
 	{
 		m_lastRecommentPlayersList = _1;
 	}
 
-	public override bool _0024Asd(string _1)
+	public override bool _0024EWd(string _1)
 	{
 		return m_friends.Exists((UserSummary userSummary) => userSummary.UserId == _1);
 	}
 
-	public bool _0024bsd(string _1)
+	public bool _0024fWd(string _1)
 	{
 		return m_blocks.Exists((UserSummary userSummary) => userSummary.UserId == _1);
 	}
 
-	public void _0024Bsd(Dictionary<BusinessCardDisPlayCharacterSite, int> _1)
+	public void _0024FWd(Dictionary<BusinessCardDisPlayCharacterSite, int> _1)
 	{
-		m_dcBase._0024cSe(_1);
-		_0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe")._0024AnD(new GameEventDefault(GameEventIdDefine.BusinessCardSet));
+		m_dcBase._0024wYe(_1);
+		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.BusinessCardSet));
 	}
 
-	public void _0024csd(List<string> _1)
+	public void _0024gWd(List<string> _1)
 	{
-		_0024vSB(_1);
+		_0024qTB(_1);
 	}
 
-	public void _0024Csd(CoupletsScrollType _1, int _1, int _1)
+	public void _0024GWd(CoupletsScrollType _1, int _1, int _1)
 	{
-		_0024WSB(_1, _1, _1);
+		_0024RTB(_1, _1, _1);
 	}
 
-	public void _0024dsd()
+	public void _0024hWd()
 	{
-		_0024xSB();
+		_0024sTB();
 	}
 
-	public void _0024Dsd(string _1, int _1, int _1)
+	public void _0024HWd(string _1, int _1, int _1)
 	{
-		_0024XSB(_1, _1);
-		_0024jpD(_1, 1);
+		_0024STB(_1, _1);
+		_0024zuD(_1, 1);
 	}
 
-	public void _0024esd(List<int> _1)
+	public void _0024iWd(List<int> _1)
 	{
-		_0024ySB(_1);
+		_0024tTB(_1);
 	}
 
-	public void _0024Esd(List<int> _1)
+	public void _0024IWd(List<int> _1)
 	{
-		_0024JpD(_1);
+		_0024ZuD(_1);
 	}
 
-	public void _0024fsd()
+	public void _0024jWd()
 	{
-		m_compBattleBase._0024Lfd();
+		m_compBattleBase._0024NJd();
 	}
 
-	public void _0024Fsd()
+	public void _0024JWd()
 	{
-		m_compBattleBase._0024mfd();
+		m_compBattleBase._0024oJd();
 	}
 
-	public void _0024gsd(List<FriendAidCharSimpleInfo> _1)
+	public void _0024kWd(List<FriendAidCharSimpleInfo> _1)
 	{
 		m_cachedFriendAidList.Clear();
 		m_cachedFriendAidList.AddRange(_1);
 	}
 
-	public List<FriendAidCharSimpleInfo> _0024Gsd()
+	public List<FriendAidCharSimpleInfo> _0024KWd()
 	{
 		return m_cachedFriendAidList;
 	}
 
-	public void _0024hsd(string _1, CharInstanceInfo _1)
+	public void _0024lWd(string _1, CharInstanceInfo _1)
 	{
 		m_friendAidCacheInfo = new FriendAidCharacterCacheInfo
 		{
@@ -272,7 +272,7 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		};
 	}
 
-	public CharInstanceInfo _0024Hsd(string _1, int _1)
+	public CharInstanceInfo _0024LWd(string _1, int _1)
 	{
 		if (m_friendAidCacheInfo == null || m_friendAidCacheInfo.m_charInfo == null || m_friendAidCacheInfo.m_charInfo.m_charId != _1)
 		{
@@ -281,7 +281,7 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return m_friendAidCacheInfo.m_charInfo;
 	}
 
-	public IStaticActor _0024isd(string _1, int _1)
+	public IStaticActor _0024mWd(string _1, int _1)
 	{
 		if (m_friendAidCacheInfo == null || m_friendAidCacheInfo.m_charInfo == null || m_friendAidCacheInfo.m_charInfo.m_charId != _1)
 		{
@@ -289,22 +289,22 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		}
 		if (m_friendAidCacheInfo.m_actor == null)
 		{
-			m_friendAidCacheInfo.m_actor = StaticActor.Builder._0024UnB(m_friendAidCacheInfo.m_charInfo, null, StaticActorSourceFromType.FriendAid);
+			m_friendAidCacheInfo.m_actor = StaticActor.Builder._0024PoB(m_friendAidCacheInfo.m_charInfo, null, StaticActorSourceFromType.FriendAid);
 		}
 		return m_friendAidCacheInfo.m_actor;
 	}
 
-	public long _0024Isd(long _1, bool _1)
+	public long _0024MWd(long _1, bool _1)
 	{
-		long result = _0024ipD(_1);
+		long result = _0024yuD(_1);
 		if (_1)
 		{
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.FriendAidUseComplete));
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FriendAidUseComplete));
 		}
 		return result;
 	}
 
-	public bool _0024jsd(out int _1)
+	public bool _0024nWd(out int _1)
 	{
 		_1 = 0;
 		if (m_friends.Count == 0)
@@ -312,10 +312,10 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 			_1 = 4154;
 			return false;
 		}
-		HashSet<string> hashSet = m_dcBase._0024CSe();
+		HashSet<string> hashSet = m_dcBase._0024WYe();
 		foreach (UserSummary friend in m_friends)
 		{
-			if (_0024tSB(friend) && !hashSet.Contains(friend.UserId))
+			if (_0024oTB(friend) && !hashSet.Contains(friend.UserId))
 			{
 				return true;
 			}
@@ -324,13 +324,13 @@ public class GamePlayerCompFriend(IGamePlayerCompOwner _1) : GamePlayerCompFrien
 		return false;
 	}
 
-	public override void _0024Jsd(int _1)
+	public override void _0024NWd(int _1)
 	{
-		base._0024Jsd(_1);
-		m_dcBase._0024eSe(_0024VRd());
+		base._0024NWd(_1);
+		m_dcBase._0024yYe(_0024Zwd());
 	}
 
-	public void _0024MHB(List<UserSummary> _1)
+	public void _0024yiB(List<UserSummary> _1)
 	{
 		_1.Reverse();
 		_1.Sort(new ListExtensions.ComparisonComparer<UserSummary>((UserSummary userSummary, UserSummary userSummary2) =>

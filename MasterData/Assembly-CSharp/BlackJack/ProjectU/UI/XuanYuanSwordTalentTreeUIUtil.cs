@@ -17,7 +17,7 @@ public static class XuanYuanSwordTalentTreeUIUtil
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_XuanYuanSwordCanNotEnterTalentTreeTip);
 			result = false;
 		}
-		if (!PlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ClimbTowerTalent, out var _))
+		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ClimbTowerTalent, out var _))
 		{
 			result = false;
 		}
@@ -52,7 +52,7 @@ public static class XuanYuanSwordTalentTreeUIUtil
 					num = 0;
 					break;
 				}
-				if (PlayerContext.GamePlayer._0024Nqd(num))
+				if (PlayerContext.GamePlayer._0024RUd(num))
 				{
 					break;
 				}

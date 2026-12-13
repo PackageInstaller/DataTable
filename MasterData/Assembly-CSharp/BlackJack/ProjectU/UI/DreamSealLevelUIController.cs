@@ -72,7 +72,7 @@ public sealed class DreamSealLevelUIController : UIControllerBase
 			}
 		}
 		GroupCfg = _1;
-		m_txtTitle.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DreamSealTitle) + _1.Name;
+		m_txtTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DreamSealTitle) + _1.Name;
 		LevelStarting = false;
 	}
 
@@ -82,9 +82,9 @@ public sealed class DreamSealLevelUIController : UIControllerBase
 		{
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024PSd().Contains(_1.ID))
+		if (PlayerContext.GamePlayer._0024uxd().Contains(_1.ID))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DreamSealReplay), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DreamSealReplay), () =>
 			{
 				new DreamSealStartBattleNetTask(_1.ID).Start();
 			}, () =>
@@ -92,9 +92,9 @@ public sealed class DreamSealLevelUIController : UIControllerBase
 			});
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024MOd(_1.NeedItemId, ItemType.ItemType_Material) <= 0)
+		if (PlayerContext.GamePlayer._0024Qtd(_1.NeedItemId, ItemType.ItemType_Material) <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HalloweenTicket));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HalloweenTicket));
 			return;
 		}
 		LevelStarting = true;

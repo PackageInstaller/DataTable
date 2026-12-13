@@ -95,9 +95,9 @@ public class XiYouRogueGroupInfoUIController : UIControllerBase
 	public void UpdatePanelInfo(bool _1, SouShenCardGroupInfo _1, List<XiyouRelicInfo> _1)
 	{
 		m_refinerCommonCtrl.UpdatePanelInfo(_1, _1);
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1._0024nLb()));
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1._0024QLb()));
 		m_nameTxt.text = ((configDataSouShenMonsterRefinerInfo != null) ? configDataSouShenMonsterRefinerInfo.Name : "?");
-		m_cardNum.text = ((_1 != null) ? _1._0024fLb().ToString() : "0");
+		m_cardNum.text = ((_1 != null) ? _1._0024ILb().ToString() : "0");
 		m_relicRawList = _1;
 		if (_1)
 		{

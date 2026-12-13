@@ -12,9 +12,9 @@ public class ActorBufActiveCondAttackSkillSign : ActorBufActiveCondWithActionCtx
 		_0024rg = (ActorSign)_1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -23,6 +23,6 @@ public class ActorBufActiveCondAttackSkillSign : ActorBufActiveCondWithActionCtx
 		{
 			return false;
 		}
-		return actorSkillBase._0024kCA() == _0024rg;
+		return actorSkillBase._0024HCA() == _0024rg;
 	}
 }

@@ -12,7 +12,7 @@ public static class ConfigDataFengShenLevelInfoReflection
 
 	static ConfigDataFengShenLevelInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiFDb25maWdEYXRhRmVuZ1NoZW5MZXZlbEluZm8ucHJvdG8SFEJsYWNrSmFj\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\n            RGVmaW5lLnByb3RvIjYKG0NvbmZpZ0RhdGFGZW5nU2hlbkxldmVsSW5mbxIK\n            CgJJRBgCIAEoBRILCgNFeHAYAyABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiFDb25maWdEYXRhRmVuZ1NoZW5MZXZlbEluZm8ucHJvdG8SFEJsYWNrSmFj\r\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\r\n            RGVmaW5lLnByb3RvIjYKG0NvbmZpZ0RhdGFGZW5nU2hlbkxldmVsSW5mbxIK\r\n            CgJJRBgCIAEoBRILCgNFeHAYAyABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

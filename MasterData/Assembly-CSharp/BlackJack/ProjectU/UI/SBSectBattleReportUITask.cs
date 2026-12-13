@@ -48,7 +48,7 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			if (!projectUPlayerContext.GamePlayer._0024NVd())
+			if (!projectUPlayerContext.GamePlayer._0024XaD())
 			{
 				if (_1 != null)
 				{
@@ -191,7 +191,7 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (_1 != null && _1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			string text = projectUPlayerContext.GamePlayer._0024PeD();
+			string text = projectUPlayerContext.GamePlayer._0024ojD();
 			if (_1.BattleReportId == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchIdError);
@@ -202,7 +202,7 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 				InstanceId = _1.BattleReportId,
 				AttackerInfo = _1.AttackPlayer,
 				DefenderInfo = _1.DefencePlayer,
-				WinnerUserId = _1._0024slb(_1.BattleReportId, text),
+				WinnerUserId = _1._0024Vlb(_1.BattleReportId, text),
 				BattleType = BattleType.BattleType_SelfBuildSect
 			}, PeakArenaBattleReportPlaybackSource.None);
 		}

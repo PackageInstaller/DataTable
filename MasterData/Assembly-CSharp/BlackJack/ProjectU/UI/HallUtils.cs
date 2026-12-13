@@ -17,7 +17,7 @@ public static class HallUtils
 	public static void UpdateRedPoint()
 	{
 		int  = 0;
-		if (GameStaticVar.gamePlayer._0024UYD(out ))
+		if (GameStaticVar.gamePlayer._0024See(out ))
 		{
 			SouShenAchievementUITask.UpdateRedPoint();
 			UpdateRefinePoint();
@@ -30,7 +30,7 @@ public static class HallUtils
 		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(GetConstConf().StoreId);
 		if (configDataStoreInfo != null)
 		{
-			return GameStaticVar.gamePlayer._0024tvD(configDataStoreInfo.ActivityID, out , ActivtyOpenLimitFlag.InOperation);
+			return GameStaticVar.gamePlayer._0024KAe(configDataStoreInfo.ActivityID, out , ActivtyOpenLimitFlag.InOperation);
 		}
 		return false;
 	}
@@ -39,7 +39,7 @@ public static class HallUtils
 	{
 		int num = ConfigDataLoader.Instance.GetConfigDataStoreInfo(GetConstConf().StoreId)?.ActivityID ?? 0;
 		int  = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0, out );
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0, out );
 		if (num != 0)
 		{
 			return  != num;
@@ -50,15 +50,15 @@ public static class HallUtils
 	private static void UpdateRefinePoint()
 	{
 		int  = 0;
-		if (!GameStaticVar.gamePlayer._0024UYD(out ) || GameStaticVar.gamePlayer._0024xYD().OnlinedMonsterRefiners.Count == 0)
+		if (!GameStaticVar.gamePlayer._0024See(out ) || GameStaticVar.gamePlayer._0024vee().OnlinedMonsterRefiners.Count == 0)
 		{
 			return;
 		}
 		string hallTime = LocalUserConfig.Instance.Data.m_hallTime;
-		string text = Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_Refine);
+		string text = Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_Refine);
 		if (string.IsNullOrEmpty(hallTime))
 		{
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, 1);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
 			return;
 		}
 		ConfigDataSouShenConstInfo constConf = GetConstConf();
@@ -90,13 +90,13 @@ public static class HallUtils
 		{
 			flag = true;
 		}
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 	}
 
 	public static bool IsHallOpen(bool _1 = true)
 	{
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024UYD(out _2);
+		bool flag = GameStaticVar.gamePlayer._0024See(out _2);
 		if (_1 && !flag)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -106,7 +106,7 @@ public static class HallUtils
 
 	public static bool IsDrawCardOpen(bool _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024VYD(out var _2))
+		if (!GameStaticVar.gamePlayer._0024Tee(out var _2))
 		{
 			if (_1)
 			{
@@ -114,7 +114,7 @@ public static class HallUtils
 			}
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024ezD() <= 0)
+		if (GameStaticVar.gamePlayer._0024cEe() <= 0)
 		{
 			if (_1)
 			{
@@ -127,9 +127,9 @@ public static class HallUtils
 
 	public static bool CanFormationCardGroup()
 	{
-		foreach (SouShenCardGroupInfo item in GameStaticVar.gamePlayer._0024CzD())
+		foreach (SouShenCardGroupInfo item in GameStaticVar.gamePlayer._0024AEe())
 		{
-			if (item._0024ELb())
+			if (item._0024iLb())
 			{
 				return true;
 			}

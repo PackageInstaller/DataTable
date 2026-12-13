@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompTianDiJourney : GamePlayerCompTianDiJourneyBase, IGamePlayerCompTianDiJourney, IGamePlayerCompTianDiJourneyBase, IGamePlayerComp, IGamePlayerTianDiJourneyBase, IGamePlayerTianDiJourney
 {
-	private ITianDiJourneyDataContainer _0024EDb;
+	private ITianDiJourneyDataContainer _0024bFb;
 
 	public GamePlayerCompTianDiJourney(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -19,33 +19,33 @@ public sealed class GamePlayerCompTianDiJourney : GamePlayerCompTianDiJourneyBas
 		{
 			return false;
 		}
-		_0024EDb = _0024kPB()._0024zLd() as ITianDiJourneyDataContainer;
+		_0024bFb = _0024fQB()._0024cQd() as ITianDiJourneyDataContainer;
 		return true;
 	}
 
-	public void _0024CYd(List<TianDiJourneyMilestoneRankQueryItem> _1)
+	public void _0024MdD(List<TianDiJourneyMilestoneRankQueryItem> _1)
 	{
 		foreach (TianDiJourneyMilestoneRankQueryItem item in _1)
 		{
-			_0024EDb._0024AdE((RankingListType)item.RankingListType, item.KeyList, item.RetList);
+			_0024bFb._0024jJE((RankingListType)item.RankingListType, item.KeyList, item.RetList);
 		}
 		for (int i = 0; i < m_referenceMilestoneItems.Count; i++)
 		{
 			if (m_referenceMilestoneItems.get_Item(i).MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Join && m_referenceMilestoneItems.get_Item(i) is TianDiJourneyMilestoneItem_ActivityBase tianDiJourneyMilestoneItem_ActivityBase)
 			{
-				TianDiJourneyMilestoneItem_ActivityBase tianDiJourneyMilestoneItem_ActivityBase2 = _0024alc(tianDiJourneyMilestoneItem_ActivityBase.KeyId);
+				TianDiJourneyMilestoneItem_ActivityBase tianDiJourneyMilestoneItem_ActivityBase2 = _0024Znc(tianDiJourneyMilestoneItem_ActivityBase.KeyId);
 				tianDiJourneyMilestoneItem_ActivityBase.Rank = tianDiJourneyMilestoneItem_ActivityBase2.Rank;
 			}
 		}
 	}
 
-	public void _0024dYd(List<TianDiJourneyAbyssChallengeHardItem> _1)
+	public void _0024ndD(List<TianDiJourneyAbyssChallengeHardItem> _1)
 	{
 		foreach (TianDiJourneyAbyssChallengeHardItem item in _1)
 		{
-			_0024EDb._0024FdE(item);
+			_0024bFb._0024oJE(item);
 		}
-		foreach (TianDiJourneyAbyssChallengeHardItem item2 in _0024EDb._0024fdE())
+		foreach (TianDiJourneyAbyssChallengeHardItem item2 in _0024bFb._0024NJE())
 		{
 			TianDiJourneyMilestoneItem_AbysslChallenge tianDiJourneyMilestoneItem_AbysslChallenge = new TianDiJourneyMilestoneItem_AbysslChallenge();
 			tianDiJourneyMilestoneItem_AbysslChallenge.KeyId = item2.LevelId;

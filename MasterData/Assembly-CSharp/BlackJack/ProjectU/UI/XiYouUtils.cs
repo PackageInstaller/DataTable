@@ -28,18 +28,18 @@ public static class XiYouUtils
 			return;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (activityInfo._0024JCe(currServerTime) && !activityInfo._0024iCe(currServerTime))
+		if (activityInfo._0024VIe(currServerTime) && !activityInfo._0024uIe(currServerTime))
 		{
 			XiYouUnitShowInfo curXiYOuUnitInfo = GetCurXiYOuUnitInfo();
-			if (curXiYOuUnitInfo != null && !GameStaticVar.gamePlayer._0024lUd(GameFunctionType.GameFunctionType_Xiyou, curXiYOuUnitInfo.m_lineSectionId))
+			if (curXiYOuUnitInfo != null && !GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_Xiyou, curXiYOuUnitInfo.m_lineSectionId))
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_XIYOU_story, 1);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_XIYOU_story, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_XIYOU_story, 0);
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_XIYOU_story, 0);
 			}
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_XIYOU_MISSION, XiYouRogueEnterUIUtil.IsMissionComplete() ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_XIYOU_MISSION, XiYouRogueEnterUIUtil.IsMissionComplete() ? 1 : 0);
 			XianJianChallengeUtils.UpdateChallengeRedPoint();
 		}
 	}
@@ -47,21 +47,21 @@ public static class XiYouUtils
 	public static void RecordStoryRedPoint()
 	{
 		XiYouUnitShowInfo curXiYOuUnitInfo = GetCurXiYOuUnitInfo();
-		if (curXiYOuUnitInfo != null && !GameStaticVar.gamePlayer._0024lUd(GameFunctionType.GameFunctionType_Xiyou, curXiYOuUnitInfo.m_lineSectionId))
+		if (curXiYOuUnitInfo != null && !GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_Xiyou, curXiYOuUnitInfo.m_lineSectionId))
 		{
-			GameStaticVar.gamePlayer._0024mUd(GameFunctionType.GameFunctionType_Xiyou);
-			GameStaticVar.gamePlayer._0024NUd(GameFunctionType.GameFunctionType_Xiyou, curXiYOuUnitInfo.m_lineSectionId);
+			GameStaticVar.gamePlayer._0024wzd(GameFunctionType.GameFunctionType_Xiyou);
+			GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Xiyou, curXiYOuUnitInfo.m_lineSectionId);
 		}
 	}
 
 	public static void EnterXiYouEntry(UIIntent _1, Action _1)
 	{
-		GetActivityInfo()._0024dCe();
+		GetActivityInfo()._0024pIe();
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Xiyou))
 		{
 			return;
 		}
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_XiYouShowPv);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_XiYouShowPv);
 		bool xiYouFirstEnter = LocalUserConfig.Instance.Data.XiYouFirstEnter;
 		Action closeDelegate = () =>
 		{
@@ -102,7 +102,7 @@ public static class XiYouUtils
 		{
 			return false;
 		}
-		if (!activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -137,7 +137,7 @@ public static class XiYouUtils
 			return true;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (!activityInfo._0024JCe(currServerTime) || activityInfo._0024ICe(currServerTime))
+		if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024UIe(currServerTime))
 		{
 			if (_1)
 			{
@@ -154,16 +154,16 @@ public static class XiYouUtils
 		{
 			return DateTime.Now;
 		}
-		DateTime dateTime = GetActivityInfo()._0024FCe();
-		GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GetActivityInfo()._0024RIe();
+		GameStaticVar.gamePlayer._0024NTd();
 		DateTime dateTime2 = dateTime.AddDays(_1.DaysSinceFuncOpen);
-		GameStaticVar.gamePlayer._0024fDD(dateTime2);
+		GameStaticVar.gamePlayer._0024DID(dateTime2);
 		return dateTime2;
 	}
 
 	public static string GetFormatDateTime(DateTime _1, DateTime _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
 		return _1.ToString(text) + "-" + _1.ToString(text);
 	}
 
@@ -179,7 +179,7 @@ public static class XiYouUtils
 	{
 		m_curUnrealSeaConf = null;
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
-		if (activityInfo == null || !ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(activityInfo._0024dCe(), out m_configDataUnrealSea))
+		if (activityInfo == null || !ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(activityInfo._0024pIe(), out m_configDataUnrealSea))
 		{
 			return;
 		}
@@ -192,8 +192,8 @@ public static class XiYouUtils
 			if (configDataUnrealSeaInfo != null)
 			{
 				m_confList.Add(configDataUnrealSeaInfo);
-				bool flag = GameStaticVar.gamePlayer._0024yTD(activityInfo._0024dCe(), configDataUnrealSeaInfo.ID, out );
-				bool flag2 = GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaInfo.ID);
+				bool flag = GameStaticVar.gamePlayer._0024PzD(activityInfo._0024pIe(), configDataUnrealSeaInfo.ID, out );
+				bool flag2 = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaInfo.ID);
 				if (flag && (!flag2 || i == endID))
 				{
 					m_curUnrealSeaConf = configDataUnrealSeaInfo;
@@ -234,7 +234,7 @@ public static class XiYouUtils
 	{
 		XiYouUnitShowInfo xiYouUnitShowInfo = new XiYouUnitShowInfo
 		{
-			m_isComplete = GameStaticVar.gamePlayer._0024GuD(_1.SectionType, _1.SectionId)
+			m_isComplete = GameStaticVar.gamePlayer._0024yzD(_1.SectionType, _1.SectionId)
 		};
 		ConfigDataLoader.Instance.GetConfigDataUnrealSeaLineExtInfo(_1.ID);
 		xiYouUnitShowInfo.m_belongSeaInfo = _1;
@@ -251,23 +251,23 @@ public static class XiYouUtils
 			return null;
 		}
 		XiYouUnitShowInfo xiYouUnitShowInfo = new XiYouUnitShowInfo();
-		xiYouUnitShowInfo.m_isComplete = GameStaticVar.gamePlayer._0024xTD(getCurSeaInfo.ID);
+		xiYouUnitShowInfo.m_isComplete = GameStaticVar.gamePlayer._0024OzD(getCurSeaInfo.ID);
 		ConfigDataUnrealSeaLineExtInfo configDataUnrealSeaLineExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLineExtInfo(getCurSeaInfo.ID);
 		xiYouUnitShowInfo.m_belongSeaInfo = getCurSeaInfo;
 		foreach (LineSectionInfo lineSection in configDataUnrealSeaLineExtInfo.LineSections)
 		{
 			InitUnitIfo(xiYouUnitShowInfo, lineSection);
-			if (!GameStaticVar.gamePlayer._0024GuD(lineSection.SectionType, lineSection.SectionId))
+			if (!GameStaticVar.gamePlayer._0024yzD(lineSection.SectionType, lineSection.SectionId))
 			{
 				break;
 			}
 		}
-		if (GameStaticVar.gamePlayer._0024xTD(m_lastUnrealseaConf.ID))
+		if (GameStaticVar.gamePlayer._0024OzD(m_lastUnrealseaConf.ID))
 		{
-			int sectionId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_XiYouShowCloseId);
+			int sectionId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_XiYouShowCloseId);
 			if (LocalUserConfig.Instance.Data.XiYouEnter > 0)
 			{
-				sectionId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_XiYouShowCloseSpId);
+				sectionId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_XiYouShowCloseSpId);
 			}
 			Debug.LogError("LocalUserConfig.Instance.Data.XiYouEnter is " + LocalUserConfig.Instance.Data.XiYouEnter);
 			LineSectionInfo lineSectionInfo = new LineSectionInfo();
@@ -318,8 +318,8 @@ public static class XiYouUtils
 		int  = 0;
 		foreach (ConfigDataUnrealSeaInfo item in confSeaInfos)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024yTD(activityInfo._0024dCe(), item.ID, out );
-			bool flag2 = GameStaticVar.gamePlayer._0024xTD(item.ID);
+			bool flag = GameStaticVar.gamePlayer._0024PzD(activityInfo._0024pIe(), item.ID, out );
+			bool flag2 = GameStaticVar.gamePlayer._0024OzD(item.ID);
 			if (!flag && !flag2)
 			{
 				result = item.ID;

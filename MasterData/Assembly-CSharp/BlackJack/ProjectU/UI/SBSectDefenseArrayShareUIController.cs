@@ -64,7 +64,7 @@ public class SBSectDefenseArrayShareUIController : UIControllerBase
 	public void ShowUI(bool _1, string _1, string _1)
 	{
 		m_pureShareCode = _1;
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024OSD();
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
 		if (userSummary != null)
 		{
 			_1 = string.Format(StringTableId.StringTableId_SBSectShareCode.GetString().Replace("\\n", "\n"), userSummary.Name, _1, _1);

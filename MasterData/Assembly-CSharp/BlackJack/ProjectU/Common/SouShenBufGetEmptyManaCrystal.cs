@@ -9,17 +9,17 @@ public class SouShenBufGetEmptyManaCrystal : SouShenBufTriggerEffect
 	{
 	}
 
-	protected override void _0024tQC(BattleEvent _1)
+	protected override void _0024VvC(BattleEvent _1)
 	{
-		if (_0024iJA() is BattlePlayerCardGroup battlePlayerCardGroup)
+		if (_0024MJA() is BattlePlayerCardGroup battlePlayerCardGroup)
 		{
 			if (ManaCrystalNum <= 0)
 			{
-				DebugUtility._0024Pdb("SouShenBufGetEmptyManaCrystal buff, P1 <= 0");
+				DebugUtility._0024rdb("SouShenBufGetEmptyManaCrystal buff, P1 <= 0");
 			}
 			else
 			{
-				battlePlayerCardGroup._0024BsC(ManaCrystalNum);
+				battlePlayerCardGroup._0024eWC(ManaCrystalNum);
 			}
 		}
 	}

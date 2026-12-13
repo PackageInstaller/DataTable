@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandRemovePlayerActorInFormation : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024xgA;
+	private int _0024aGA;
 
 	public int ActorId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xgA;
+			return _0024aGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024xgA = value;
+			_0024aGA = value;
 		}
 	}
 
@@ -29,6 +29,6 @@ public class RawBattleCommandRemovePlayerActorInFormation : AbstractRawBattleCom
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} ActorId:{ActorId}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} ActorId:{ActorId}";
 	}
 }

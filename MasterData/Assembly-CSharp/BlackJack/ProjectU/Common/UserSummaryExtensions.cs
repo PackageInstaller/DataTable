@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class UserSummaryExtensions
 {
-	public static FormationPlayerInfo _0024leb(this UserSummary _1)
+	public static FormationPlayerInfo _0024Meb(this UserSummary _1)
 	{
 		return new FormationPlayerInfo
 		{

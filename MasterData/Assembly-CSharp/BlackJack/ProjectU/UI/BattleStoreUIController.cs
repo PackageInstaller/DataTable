@@ -151,7 +151,7 @@ public class BattleStoreUIController : UIControllerBase
 		bool flag = false;
 		foreach (int item in _1)
 		{
-			int num = BattleStaticVar.mainBattle._0024xZC(item);
+			int num = BattleStaticVar.mainBattle._0024zed(item);
 			ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(item);
 			if (num != configDataBattleStoreItemInfo.SellNumMax && leftStorePoint >= configDataBattleStoreItemInfo.NeedBufLevel)
 			{

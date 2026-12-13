@@ -49,10 +49,10 @@ public class StarCrystalBoxItemTipUIController : UIControllerBase
 			{
 				commonItemIconUIController.SetItemInfo(configDataItemInfo);
 			}
-			int num = projectUPlayerContext.GamePlayer._0024KcD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
+			int num = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
 			m_bagCountText.text = num.ToString();
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
-			m_descText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
 		}
 	}
 }

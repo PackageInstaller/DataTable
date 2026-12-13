@@ -6,41 +6,41 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 {
-	private bool _0024LPb;
+	private bool _0024iSb;
 
-	private SelfBuildSectDataSectionBase _0024mPb;
+	private SelfBuildSectDataSectionBase _0024ISb;
 
-	public virtual void _0024baD(SelfBuildSectDataSectionBase _1)
+	public virtual void _0024YED(SelfBuildSectDataSectionBase _1)
 	{
-		_0024mPb = _1;
+		_0024ISb = _1;
 	}
 
-	public bool _0024JYe()
+	public bool _0024sfE()
 	{
-		return _0024mPb.SBSectInited;
+		return _0024ISb.SBSectInited;
 	}
 
-	public void _0024kYe()
+	public void _0024SfE()
 	{
-		_0024mPb.SBSectInited = true;
-		_0024mPb._0024scd();
+		_0024ISb.SBSectInited = true;
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024KYe()
+	public void _0024tfE()
 	{
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public int _0024lYe(int _1)
+	public int _0024TfE(int _1)
 	{
 		int value = 0;
-		_0024mPb.TuDiInfos.TryGetValue(_1, out value);
+		_0024ISb.TuDiInfos.TryGetValue(_1, out value);
 		return value;
 	}
 
-	public int _0024LYe(int _1)
+	public int _0024ufE(int _1)
 	{
-		foreach (KeyValuePair<int, int> tuDiInfo in _0024mPb.TuDiInfos)
+		foreach (KeyValuePair<int, int> tuDiInfo in _0024ISb.TuDiInfos)
 		{
 			if (tuDiInfo.Value == _1)
 			{
@@ -50,9 +50,9 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return 0;
 	}
 
-	public int _0024mYe(int _1)
+	public int _0024UfE(int _1)
 	{
-		foreach (KeyValuePair<int, int> shiFuInfo in _0024mPb.ShiFuInfos)
+		foreach (KeyValuePair<int, int> shiFuInfo in _0024ISb.ShiFuInfos)
 		{
 			if (shiFuInfo.Value == _1)
 			{
@@ -62,40 +62,40 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return 0;
 	}
 
-	public void _0024MYe(int _1)
+	public void _0024vfE(int _1)
 	{
-		int key = _0024LYe(_1);
-		_0024mPb.TuDiInfos.Remove(key);
-		_0024mPb._0024scd();
+		int key = _0024ufE(_1);
+		_0024ISb.TuDiInfos.Remove(key);
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024nYe(int _1, int _1)
+	public void _0024VfE(int _1, int _1)
 	{
-		_0024mPb.TuDiInfos.set_Item(_1, _1);
-		_0024mPb._0024scd();
+		_0024ISb.TuDiInfos.set_Item(_1, _1);
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024NYe(ref Dictionary<int, int> _1)
+	public void _0024wfE(ref Dictionary<int, int> _1)
 	{
 		_1.Clear();
-		foreach (KeyValuePair<int, int> tuDiInfo in _0024mPb.TuDiInfos)
+		foreach (KeyValuePair<int, int> tuDiInfo in _0024ISb.TuDiInfos)
 		{
 			_1.Add(tuDiInfo.Key, tuDiInfo.Value);
 		}
 	}
 
-	public void _0024oYe(ref Dictionary<int, int> _1)
+	public void _0024WfE(ref Dictionary<int, int> _1)
 	{
 		_1.Clear();
-		foreach (KeyValuePair<int, int> shiFuInfo in _0024mPb.ShiFuInfos)
+		foreach (KeyValuePair<int, int> shiFuInfo in _0024ISb.ShiFuInfos)
 		{
 			_1.Add(shiFuInfo.Key, shiFuInfo.Value);
 		}
 	}
 
-	public int _0024OYe(int _1)
+	public int _0024xfE(int _1)
 	{
-		foreach (KeyValuePair<int, int> shiFuInfo in _0024mPb.ShiFuInfos)
+		foreach (KeyValuePair<int, int> shiFuInfo in _0024ISb.ShiFuInfos)
 		{
 			if (shiFuInfo.Key == _1)
 			{
@@ -105,22 +105,22 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return 0;
 	}
 
-	public bool _0024qYe(int _1)
+	public bool _0024YfE(int _1)
 	{
-		if (!_0024bze(_1))
+		if (!_0024JFE(_1))
 		{
 			return false;
 		}
-		if (!_0024QYe(_1))
+		if (!_0024zfE(_1))
 		{
-			return !_0024rYe(_1);
+			return !_0024ZfE(_1);
 		}
 		return false;
 	}
 
-	public bool _0024QYe(int _1)
+	public bool _0024zfE(int _1)
 	{
-		foreach (KeyValuePair<int, int> shiFuInfo in _0024mPb.ShiFuInfos)
+		foreach (KeyValuePair<int, int> shiFuInfo in _0024ISb.ShiFuInfos)
 		{
 			if (shiFuInfo.Value == _1)
 			{
@@ -130,9 +130,9 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return false;
 	}
 
-	public bool _0024rYe(int _1)
+	public bool _0024ZfE(int _1)
 	{
-		foreach (KeyValuePair<int, int> tuDiInfo in _0024mPb.TuDiInfos)
+		foreach (KeyValuePair<int, int> tuDiInfo in _0024ISb.TuDiInfos)
 		{
 			if (tuDiInfo.Value == _1)
 			{
@@ -142,181 +142,181 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return false;
 	}
 
-	public SBSectShiTuType _0024RYe(int _1)
+	public SBSectShiTuType _0024aFE(int _1)
 	{
-		int num = _0024LYe(_1);
+		int num = _0024ufE(_1);
 		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectTuDiInfo(num)?.ShiFuType ?? SBSectShiTuType.SBSectShiTuType_SecondDisciple;
 	}
 
-	public SBSectShiTuType _0024pYe(int _1)
+	public SBSectShiTuType _0024XfE(int _1)
 	{
-		int num = _0024mYe(_1);
+		int num = _0024UfE(_1);
 		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectShiFuInfo(num)?.ShiFuType ?? SBSectShiTuType.SBSectShiTuType_Elder;
 	}
 
-	public bool _0024PYe()
+	public bool _0024yfE()
 	{
-		return _0024mPb.ShiTuRelationIsReady;
+		return _0024ISb.ShiTuRelationIsReady;
 	}
 
-	public void _0024sYe(SBSectCustomizedActorInfo _1, Dictionary<int, int> _1)
+	public void _0024AFE(SBSectCustomizedActorInfo _1, Dictionary<int, int> _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		_0024mPb.ShiTuRelationIsReady = true;
-		_0024mPb.CustomizedActorInfo = _1;
-		_0024mPb.ShiFuInfos.Clear();
+		_0024ISb.ShiTuRelationIsReady = true;
+		_0024ISb.CustomizedActorInfo = _1;
+		_0024ISb.ShiFuInfos.Clear();
 		foreach (KeyValuePair<int, int> item in _1)
 		{
-			_0024mPb.ShiFuInfos.Add(item.Key, item.Value);
+			_0024ISb.ShiFuInfos.Add(item.Key, item.Value);
 		}
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024SYe(SBSectCustomizedActorInfo _1)
+	public void _0024bFE(SBSectCustomizedActorInfo _1)
 	{
-		if (_0024PYe() && _1 != null)
+		if (_0024yfE() && _1 != null)
 		{
-			_0024mPb.CustomizedActorInfo = _1;
-			_0024mPb._0024scd();
-		}
-	}
-
-	public SBSectCustomizedActorInfo _0024tYe()
-	{
-		return _0024mPb.CustomizedActorInfo;
-	}
-
-	public int _0024TYe()
-	{
-		return _0024mPb.HomeStyleId;
-	}
-
-	public IEnumerable<int> _0024uYe()
-	{
-		return _0024mPb.HomeStyleIds;
-	}
-
-	public bool _0024UYe(int _1)
-	{
-		return _0024mPb.HomeStyleIds.Contains(_1);
-	}
-
-	public void _0024vYe(int _1)
-	{
-		if (!_0024UYe(_1))
-		{
-			_0024mPb.HomeStyleIds.Add(_1);
-			_0024mPb._0024scd();
+			_0024ISb.CustomizedActorInfo = _1;
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024VYe(int _1)
+	public SBSectCustomizedActorInfo _0024BFE()
 	{
-		if (_0024mPb.HomeStyleIds.Remove(_1))
+		return _0024ISb.CustomizedActorInfo;
+	}
+
+	public int _0024cFE()
+	{
+		return _0024ISb.HomeStyleId;
+	}
+
+	public IEnumerable<int> _0024CFE()
+	{
+		return _0024ISb.HomeStyleIds;
+	}
+
+	public bool _0024dFE(int _1)
+	{
+		return _0024ISb.HomeStyleIds.Contains(_1);
+	}
+
+	public void _0024DFE(int _1)
+	{
+		if (!_0024dFE(_1))
 		{
-			if (_0024mPb.HomeStyleId == _1)
+			_0024ISb.HomeStyleIds.Add(_1);
+			_0024ISb._0024uGd();
+		}
+	}
+
+	public void _0024eFE(int _1)
+	{
+		if (_0024ISb.HomeStyleIds.Remove(_1))
+		{
+			if (_0024ISb.HomeStyleId == _1)
 			{
-				_0024mPb.HomeStyleId = 0;
+				_0024ISb.HomeStyleId = 0;
 			}
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024wYe(int _1)
+	public void _0024EFE(int _1)
 	{
-		_0024mPb.HomeStyleId = _1;
-		_0024mPb._0024scd();
+		_0024ISb.HomeStyleId = _1;
+		_0024ISb._0024uGd();
 	}
 
-	public int _0024WYe()
+	public int _0024fFE()
 	{
-		return _0024mPb.PlaqueStyleId;
+		return _0024ISb.PlaqueStyleId;
 	}
 
-	public IEnumerable<int> _0024zYe()
+	public IEnumerable<int> _0024HFE()
 	{
-		return _0024mPb.PlaqueStyleIds;
+		return _0024ISb.PlaqueStyleIds;
 	}
 
-	public bool _0024xYe(int _1)
+	public bool _0024FFE(int _1)
 	{
-		return _0024mPb.PlaqueStyleIds.Contains(_1);
+		return _0024ISb.PlaqueStyleIds.Contains(_1);
 	}
 
-	public void _0024XYe(int _1)
+	public void _0024gFE(int _1)
 	{
-		if (!_0024xYe(_1))
+		if (!_0024FFE(_1))
 		{
-			_0024mPb.PlaqueStyleIds.Add(_1);
-			_0024mPb._0024scd();
+			_0024ISb.PlaqueStyleIds.Add(_1);
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024yYe(int _1)
+	public void _0024GFE(int _1)
 	{
-		if (_0024mPb.PlaqueStyleIds.Remove(_1))
+		if (_0024ISb.PlaqueStyleIds.Remove(_1))
 		{
-			if (_0024mPb.PlaqueStyleId == _1)
+			if (_0024ISb.PlaqueStyleId == _1)
 			{
-				_0024mPb.PlaqueStyleId = 0;
+				_0024ISb.PlaqueStyleId = 0;
 			}
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024YYe(int _1)
+	public void _0024hFE(int _1)
 	{
-		_0024mPb.PlaqueStyleId = _1;
-		_0024mPb._0024scd();
+		_0024ISb.PlaqueStyleId = _1;
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024ZYe()
+	public void _0024iFE()
 	{
-		_0024mPb._0024Yrc();
+		_0024ISb._0024TVc();
 	}
 
-	public int _0024aze()
+	public int _0024IFE()
 	{
-		return _0024mPb._0024zrc();
+		return _0024ISb._0024uVc();
 	}
 
-	public IEnumerable<SBSectCharacterInfo> _0024Aze()
+	public IEnumerable<SBSectCharacterInfo> _0024jFE()
 	{
-		return _0024mPb._0024Zrc();
+		return _0024ISb._0024UVc();
 	}
 
-	public bool _0024bze(int _1)
+	public bool _0024JFE(int _1)
 	{
-		return _0024mPb._0024aRc(_1);
+		return _0024ISb._0024vVc(_1);
 	}
 
-	public void _0024Bze(SBSectCharacterInfo _1)
+	public void _0024kFE(SBSectCharacterInfo _1)
 	{
 		if (_1 != null)
 		{
-			_0024mPb._0024BRc(_1);
+			_0024ISb._0024WVc(_1);
 		}
 	}
 
-	public SBSectCharacterInfo _0024cze(int _1)
+	public SBSectCharacterInfo _0024KFE(int _1)
 	{
-		return _0024mPb._0024ARc(_1);
+		return _0024ISb._0024VVc(_1);
 	}
 
-	public void _0024Cze(SBSectCharacterInfo _1)
+	public void _0024lFE(SBSectCharacterInfo _1)
 	{
 		if (_1 != null)
 		{
-			_0024mPb._0024cRc(_1);
+			_0024ISb._0024xVc(_1);
 		}
 	}
 
-	public void _0024dze(int _1, long _1)
+	public void _0024LFE(int _1, long _1)
 	{
-		SBSectCharacterInfo sBSectCharacterInfo = _0024cze(_1);
+		SBSectCharacterInfo sBSectCharacterInfo = _0024KFE(_1);
 		if (sBSectCharacterInfo == null)
 		{
 			return;
@@ -329,12 +329,12 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 				break;
 			}
 		}
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024Dze(int _1, long _1)
+	public void _0024mFE(int _1, long _1)
 	{
-		SBSectCharacterInfo sBSectCharacterInfo = _0024cze(_1);
+		SBSectCharacterInfo sBSectCharacterInfo = _0024KFE(_1);
 		if (sBSectCharacterInfo == null)
 		{
 			return;
@@ -347,148 +347,148 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 				break;
 			}
 		}
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024eze(int _1, long _1, int _1)
+	public void _0024MFE(int _1, long _1, int _1)
 	{
-		SBSectCharacterInfo sBSectCharacterInfo = _0024cze(_1);
+		SBSectCharacterInfo sBSectCharacterInfo = _0024KFE(_1);
 		if (sBSectCharacterInfo != null && _1 >= 0 && _1 < sBSectCharacterInfo.SoulStoneInstanceIds.Length)
 		{
 			sBSectCharacterInfo.SoulStoneInstanceIds[_1] = _1;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024Eze(int _1, CharacterEquipType _1, long _1)
+	public void _0024nFE(int _1, CharacterEquipType _1, long _1)
 	{
-		SBSectCharacterInfo sBSectCharacterInfo = _0024cze(_1);
+		SBSectCharacterInfo sBSectCharacterInfo = _0024KFE(_1);
 		if (sBSectCharacterInfo != null)
 		{
 			sBSectCharacterInfo.EquipInfos.set_Item(_1, _1);
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024fze(int _1, SBSectSeasonStage _1)
+	public void _0024NFE(int _1, SBSectSeasonStage _1)
 	{
-		_0024mPb.ServerSeasonId = _1;
-		_0024mPb.ServerSeasonStage = _1;
-		_0024mPb.IsServerInited = true;
-		_0024LPb = true;
+		_0024ISb.ServerSeasonId = _1;
+		_0024ISb.ServerSeasonStage = _1;
+		_0024ISb.IsServerInited = true;
+		_0024iSb = true;
 	}
 
-	public bool _0024Fze()
+	public bool _0024oFE()
 	{
-		return _0024LPb;
+		return _0024iSb;
 	}
 
-	public bool _0024gze()
+	public bool _0024OFE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return false;
 		}
-		if (_0024mPb.SeasonInfo.SeasonId != _0024mPb.ServerSeasonId)
+		if (_0024ISb.SeasonInfo.SeasonId != _0024ISb.ServerSeasonId)
 		{
 			return false;
 		}
-		return _0024mPb.SeasonInfo.IsJoinSeason;
+		return _0024ISb.SeasonInfo.IsJoinSeason;
 	}
 
-	public bool _0024Gze()
+	public bool _0024pFE()
 	{
-		return _0024mPb.ServerSeasonId > 0;
+		return _0024ISb.ServerSeasonId > 0;
 	}
 
-	public void _0024hze(int _1, SBSectSeasonStage _1)
+	public void _0024PFE(int _1, SBSectSeasonStage _1)
 	{
-		_0024mPb.ServerSeasonId = _1;
-		_0024mPb.ServerSeasonStage = _1;
+		_0024ISb.ServerSeasonId = _1;
+		_0024ISb.ServerSeasonStage = _1;
 	}
 
-	public int _0024Hze()
+	public int _0024qFE()
 	{
-		return _0024mPb.ServerSeasonId;
+		return _0024ISb.ServerSeasonId;
 	}
 
-	public SBSectSeasonStage _0024ize()
+	public SBSectSeasonStage _0024QFE()
 	{
-		return _0024mPb.ServerSeasonStage;
+		return _0024ISb.ServerSeasonStage;
 	}
 
-	public int _0024Ize()
+	public int _0024rFE()
 	{
-		return _0024mPb.Force;
+		return _0024ISb.Force;
 	}
 
-	public void _0024jze(int _1)
+	public void _0024RFE(int _1)
 	{
-		_0024mPb.Force = _1;
-		_0024KYe();
+		_0024ISb.Force = _1;
+		_0024tfE();
 	}
 
-	public bool _0024Jze()
+	public bool _0024sFE()
 	{
-		return _0024mPb.SeasonInfo != null;
+		return _0024ISb.SeasonInfo != null;
 	}
 
-	public int _0024kze()
+	public int _0024SFE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return -1;
 		}
-		return _0024mPb.SeasonInfo.SeasonId;
+		return _0024ISb.SeasonInfo.SeasonId;
 	}
 
-	public SBSectSeasonInfo _0024Kze(int _1)
+	public SBSectSeasonInfo _0024tFE(int _1)
 	{
-		_0024mPb.SeasonInfo = SBSectSeasonInfo._0024hlb(_1);
-		_0024jze(0);
-		return _0024mPb.SeasonInfo;
+		_0024ISb.SeasonInfo = SBSectSeasonInfo._0024Klb(_1);
+		_0024RFE(0);
+		return _0024ISb.SeasonInfo;
 	}
 
-	public void _0024lze(int _1, DateTime _1)
+	public void _0024TFE(int _1, DateTime _1)
 	{
-		if (_0024mPb.SeasonInfo != null && _0024mPb.SeasonInfo.SeasonId == _1 && !_0024mPb.SeasonInfo.IsJoinSeason)
+		if (_0024ISb.SeasonInfo != null && _0024ISb.SeasonInfo.SeasonId == _1 && !_0024ISb.SeasonInfo.IsJoinSeason)
 		{
-			_0024mPb.SeasonInfo.IsJoinSeason = true;
-			_0024mPb.SeasonInfo.JoinSeasonDate = _1;
-			_0024mPb.SeasonInfo.CurChallengeNum = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectChallengeInit);
-			_0024mPb.SeasonInfo.ChallengeRestoreDay = _0024oze(_1);
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.IsJoinSeason = true;
+			_0024ISb.SeasonInfo.JoinSeasonDate = _1;
+			_0024ISb.SeasonInfo.CurChallengeNum = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectChallengeInit);
+			_0024ISb.SeasonInfo.ChallengeRestoreDay = _0024WFE(_1);
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public SBSectSeasonInfo _0024mze()
+	public SBSectSeasonInfo _0024UFE()
 	{
-		return _0024mPb.SeasonInfo;
+		return _0024ISb.SeasonInfo;
 	}
 
-	public void _0024Lze()
+	public void _0024uFE()
 	{
-		_0024mPb.SeasonInfo = null;
-		_0024mPb._0024scd();
+		_0024ISb.SeasonInfo = null;
+		_0024ISb._0024uGd();
 	}
 
-	public int _0024Mze()
+	public int _0024vFE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return 0;
 		}
-		return _0024mPb.SeasonInfo.CurChallengeNum;
+		return _0024ISb.SeasonInfo.CurChallengeNum;
 	}
 
-	public int _0024nze(int _1)
+	public int _0024VFE(int _1)
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return 0;
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
-		int curChallengeNum = _0024mPb.SeasonInfo.CurChallengeNum;
+		int curChallengeNum = _0024ISb.SeasonInfo.CurChallengeNum;
 		curChallengeNum += _1;
 		if (curChallengeNum < 0)
 		{
@@ -498,31 +498,31 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		{
 			curChallengeNum = configDataConfigableConstInt;
 		}
-		_0024mPb.SeasonInfo.CurChallengeNum = curChallengeNum;
-		_0024mPb._0024scd();
+		_0024ISb.SeasonInfo.CurChallengeNum = curChallengeNum;
+		_0024ISb._0024uGd();
 		return curChallengeNum;
 	}
 
-	public DateTime _0024Nze()
+	public DateTime _0024wFE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return DateTime.MinValue;
 		}
-		return _0024mPb.SeasonInfo.ChallengeRestoreDay;
+		return _0024ISb.SeasonInfo.ChallengeRestoreDay;
 	}
 
-	public void _0024Oze(DateTime _1, int _1)
+	public void _0024xFE(DateTime _1, int _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			_0024mPb.SeasonInfo.ChallengeRestoreDay = _1;
-			_0024mPb.SeasonInfo.CurChallengeNum = _1;
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.ChallengeRestoreDay = _1;
+			_0024ISb.SeasonInfo.CurChallengeNum = _1;
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public DateTime _0024oze(DateTime _1)
+	public DateTime _0024WFE(DateTime _1)
 	{
 		string s = ((_1.Hour < 5) ? _1.AddDays(-1.0).ToString("yyyy/MM/dd 05:00:00") : _1.ToString("yyyy/MM/dd 05:00:00"));
 		if (!DateTime.TryParse(s, out var result))
@@ -532,47 +532,47 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return result;
 	}
 
-	public DateTime _0024pze()
+	public DateTime _0024XFE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return DateTime.MinValue;
 		}
-		return _0024mPb.SeasonInfo.ChallengeCoolDownEnd;
+		return _0024ISb.SeasonInfo.ChallengeCoolDownEnd;
 	}
 
-	public int _0024Pze()
+	public int _0024yFE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return 0;
 		}
-		return _0024mPb.SeasonInfo.GiveUpChallengeNum;
+		return _0024ISb.SeasonInfo.GiveUpChallengeNum;
 	}
 
-	public void _0024qze(int _1, DateTime _1)
+	public void _0024YFE(int _1, DateTime _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			_0024mPb.SeasonInfo.GiveUpChallengeNum = _1;
-			_0024mPb.SeasonInfo.ChallengeCoolDownEnd = _1;
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.GiveUpChallengeNum = _1;
+			_0024ISb.SeasonInfo.ChallengeCoolDownEnd = _1;
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024Qze()
+	public void _0024zFE()
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			sBSectSeasonInfo.FirstMatch = false;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024rze()
+	public void _0024ZFE()
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			if (sBSectSeasonInfo.ForceReachMatchRobotNum > 0)
@@ -583,13 +583,13 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 			{
 				sBSectSeasonInfo.ForceBattleFailRobotNum--;
 			}
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024Rze(string _1)
+	public void _0024agE(string _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo == null)
 		{
 			return;
@@ -608,88 +608,88 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectRepeatBattleIgnoreTimes);
 		dictionary.set_Item(_1, configDataConfigableConstInt);
 		sBSectSeasonInfo.RepeatBattleIgnore = dictionary;
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public IEnumerable<SBSectOrganSurgeryInfo> _0024sze()
+	public IEnumerable<SBSectOrganSurgeryInfo> _0024AgE()
 	{
-		return _0024mPb.m_organSurgeryInfos;
+		return _0024ISb.m_organSurgeryInfos;
 	}
 
-	public SBSectOrganSurgeryInfo _0024Sze(int _1)
+	public SBSectOrganSurgeryInfo _0024bgE(int _1)
 	{
-		return _0024mPb.m_organSurgeryInfos.Find((SBSectOrganSurgeryInfo sBSectOrganSurgeryInfo) => sBSectOrganSurgeryInfo.Id == _1);
+		return _0024ISb.m_organSurgeryInfos.Find((SBSectOrganSurgeryInfo sBSectOrganSurgeryInfo) => sBSectOrganSurgeryInfo.Id == _1);
 	}
 
-	public void _0024tze(int _1, SBSectOrganSurgeryState _1)
+	public void _0024BgE(int _1, SBSectOrganSurgeryState _1)
 	{
-		SBSectOrganSurgeryInfo sBSectOrganSurgeryInfo = _0024Sze(_1);
+		SBSectOrganSurgeryInfo sBSectOrganSurgeryInfo = _0024bgE(_1);
 		if (sBSectOrganSurgeryInfo == null)
 		{
 			sBSectOrganSurgeryInfo = new SBSectOrganSurgeryInfo
 			{
 				Id = _1
 			};
-			_0024mPb.m_organSurgeryInfos.Add(sBSectOrganSurgeryInfo);
+			_0024ISb.m_organSurgeryInfos.Add(sBSectOrganSurgeryInfo);
 		}
 		sBSectOrganSurgeryInfo.State = _1;
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024Tze()
+	public void _0024cgE()
 	{
-		_0024mPb.m_organSurgeryInfos.Clear();
-		_0024mPb._0024scd();
+		_0024ISb.m_organSurgeryInfos.Clear();
+		_0024ISb._0024uGd();
 	}
 
-	public IEnumerable<SBSectOrganInfo> _0024uze()
+	public IEnumerable<SBSectOrganInfo> _0024CgE()
 	{
-		return _0024mPb.m_organInfos;
+		return _0024ISb.m_organInfos;
 	}
 
-	public SBSectOrganInfo _0024Uze(int _1)
+	public SBSectOrganInfo _0024dgE(int _1)
 	{
-		return _0024mPb.m_organInfos.Find((SBSectOrganInfo sBSectOrganInfo) => sBSectOrganInfo.Id == _1);
+		return _0024ISb.m_organInfos.Find((SBSectOrganInfo sBSectOrganInfo) => sBSectOrganInfo.Id == _1);
 	}
 
-	public void _0024vze(int _1, int _1)
+	public void _0024DgE(int _1, int _1)
 	{
-		SBSectOrganInfo sBSectOrganInfo = _0024Uze(_1);
+		SBSectOrganInfo sBSectOrganInfo = _0024dgE(_1);
 		if (sBSectOrganInfo == null)
 		{
 			sBSectOrganInfo = new SBSectOrganInfo
 			{
 				Id = _1
 			};
-			_0024mPb.m_organInfos.Add(sBSectOrganInfo);
+			_0024ISb.m_organInfos.Add(sBSectOrganInfo);
 		}
 		sBSectOrganInfo.Level = _1;
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024Vze()
+	public void _0024egE()
 	{
-		_0024mPb.m_organInfos.Clear();
-		_0024mPb._0024scd();
+		_0024ISb.m_organInfos.Clear();
+		_0024ISb._0024uGd();
 	}
 
-	public int _0024wze()
+	public int _0024EgE()
 	{
-		return _0024mPb.ReputationClaimedLevel;
+		return _0024ISb.ReputationClaimedLevel;
 	}
 
-	public void _0024Wze(int _1)
+	public void _0024fgE(int _1)
 	{
-		if (_0024mPb.ReputationClaimedLevel != _1)
+		if (_0024ISb.ReputationClaimedLevel != _1)
 		{
-			_0024mPb.ReputationClaimedLevel = _1;
-			_0024mPb._0024scd();
+			_0024ISb.ReputationClaimedLevel = _1;
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public bool _0024xze(int _1)
+	public bool _0024FgE(int _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo == null)
 		{
 			return false;
@@ -702,53 +702,53 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		sBSectCityInfo.Id = _1;
 		sBSectCityInfo.Level = 1;
 		sBSectSeasonInfo.CityInfos.Add(_1, sBSectCityInfo);
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 		return true;
 	}
 
-	public void _0024Xze(int _1)
+	public void _0024ggE(int _1)
 	{
-		SBSectCityInfo sBSectCityInfo = _0024BPc(_1);
+		SBSectCityInfo sBSectCityInfo = _0024Vtc(_1);
 		if (sBSectCityInfo != null)
 		{
 			sBSectCityInfo.Level++;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024yze(int _1, int _1)
+	public void _0024GgE(int _1, int _1)
 	{
-		SBSectCityInfo sBSectCityInfo = _0024BPc(_1);
+		SBSectCityInfo sBSectCityInfo = _0024Vtc(_1);
 		if (sBSectCityInfo != null)
 		{
 			sBSectCityInfo.Level = _1;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public int _0024Yze(int _1)
+	public int _0024hgE(int _1)
 	{
-		return _0024BPc(_1)?.Level ?? (-1);
+		return _0024Vtc(_1)?.Level ?? (-1);
 	}
 
-	public bool _0024zze()
+	public bool _0024HgE()
 	{
-		return _0024mze()?.HasGotDefenceReward ?? false;
+		return _0024UFE()?.HasGotDefenceReward ?? false;
 	}
 
-	public void _0024Zze()
+	public void _0024igE()
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			sBSectSeasonInfo.HasGotDefenceReward = true;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public int _0024aZe(int _1)
+	public int _0024IgE(int _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo == null)
 		{
 			return -1;
@@ -760,46 +760,46 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return value;
 	}
 
-	public void _0024AZe(int _1, int _1)
+	public void _0024jgE(int _1, int _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			sBSectSeasonInfo.FormationCharacters.set_Item(_1, _1);
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024bZe(int _1)
+	public void _0024JgE(int _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null && sBSectSeasonInfo.FormationCharacters.Remove(_1))
 		{
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public SBSectDefenceInfo _0024BZe()
+	public SBSectDefenceInfo _0024kgE()
 	{
-		return _0024mze()?.DefenceInfo;
+		return _0024UFE()?.DefenceInfo;
 	}
 
-	public void _0024cZe(SBSectDefencePlayerInfo _1)
+	public void _0024KgE(SBSectDefencePlayerInfo _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null && sBSectSeasonInfo.DefenceInfo == null)
 		{
 			sBSectSeasonInfo.DefenceInfo = new SBSectDefenceInfo
 			{
 				PlayerInfo = _1
 			};
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public SBSectCityDefenceInfo _0024CZe(int _1)
+	public SBSectCityDefenceInfo _0024lgE(int _1)
 	{
-		SBSectDefenceInfo sBSectDefenceInfo = _0024BZe();
+		SBSectDefenceInfo sBSectDefenceInfo = _0024kgE();
 		if (sBSectDefenceInfo == null)
 		{
 			return null;
@@ -808,9 +808,9 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return value;
 	}
 
-	public void _0024dZe(SBSectCityDefenceInfo _1)
+	public void _0024LgE(SBSectCityDefenceInfo _1)
 	{
-		SBSectDefenceInfo sBSectDefenceInfo = _0024BZe();
+		SBSectDefenceInfo sBSectDefenceInfo = _0024kgE();
 		if (sBSectDefenceInfo != null)
 		{
 			if (sBSectDefenceInfo.CityDefenceInfos.ContainsKey(_1.Id))
@@ -821,13 +821,13 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 			{
 				sBSectDefenceInfo.CityDefenceInfos.Add(_1.Id, _1);
 			}
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public bool _0024DZe(int _1, int _1, bool _1)
+	public bool _0024mgE(int _1, int _1, bool _1)
 	{
-		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024CZe(_1);
+		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024lgE(_1);
 		if (sBSectCityDefenceInfo == null)
 		{
 			return false;
@@ -837,27 +837,27 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 			return false;
 		}
 		sBSectCityDefenceInfo.Level = _1;
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 		return true;
 	}
 
-	public void _0024eZe(int _1, CharInstanceInfo _1)
+	public void _0024MgE(int _1, CharInstanceInfo _1)
 	{
-		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024CZe(_1);
+		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024lgE(_1);
 		if (sBSectCityDefenceInfo != null)
 		{
 			SBSectDefenceCharInfo sBSectDefenceCharInfo = sBSectCityDefenceInfo.CharInfos.Find((SBSectDefenceCharInfo sBSectDefenceCharInfo2) => sBSectDefenceCharInfo2.InstanceInfo != null && sBSectDefenceCharInfo2.InstanceInfo.m_charId == _1.m_charId);
 			if (sBSectDefenceCharInfo != null)
 			{
 				sBSectDefenceCharInfo.InstanceInfo = _1;
-				_0024mPb._0024scd();
+				_0024ISb._0024uGd();
 			}
 		}
 	}
 
-	public void _0024EZe(int _1, int _1)
+	public void _0024ngE(int _1, int _1)
 	{
-		SBSectDefenceInfo sBSectDefenceInfo = _0024BZe();
+		SBSectDefenceInfo sBSectDefenceInfo = _0024kgE();
 		if (sBSectDefenceInfo == null)
 		{
 			return;
@@ -876,40 +876,40 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		}
 		if (flag)
 		{
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024fZe(int _1, int _1)
+	public void _0024NgE(int _1, int _1)
 	{
-		SBSectDefenceInfo sBSectDefenceInfo = _0024BZe();
+		SBSectDefenceInfo sBSectDefenceInfo = _0024kgE();
 		if (sBSectDefenceInfo != null)
 		{
 			sBSectDefenceInfo.PlayerInfo.HomeStyleId = _1;
 			sBSectDefenceInfo.PlayerInfo.PlaqueStyleId = _1;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024FZe(IStaticActor _1)
+	public void _0024ogE(IStaticActor _1)
 	{
-		SBSectDefenceInfo sBSectDefenceInfo = _0024BZe();
+		SBSectDefenceInfo sBSectDefenceInfo = _0024kgE();
 		if (sBSectDefenceInfo != null && _1 != null)
 		{
-			sBSectDefenceInfo.PlayerInfo.ChiefId = _1._0024QeC();
-			sBSectDefenceInfo.PlayerInfo.ChiefSkinId = _1._0024ReC();
-			_0024mPb._0024scd();
+			sBSectDefenceInfo.PlayerInfo.ChiefId = _1._0024MIC();
+			sBSectDefenceInfo.PlayerInfo.ChiefSkinId = _1._0024NIC();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public SBSectChallengeInfo _0024gZe()
+	public SBSectChallengeInfo _0024OgE()
 	{
-		return _0024mze()?.ChallengeInfo;
+		return _0024UFE()?.ChallengeInfo;
 	}
 
-	public void _0024GZe(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1, ulong _1)
+	public void _0024pgE(ulong _1, SBSectDefenceInfo _1, SBSectDefencePlayerSummaryInfo _1, DateTime _1, int _1, ulong _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			sBSectSeasonInfo.ChallengeInfo = new SBSectChallengeInfo
@@ -922,46 +922,46 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 				OtherForce = _1,
 				FromRevengeId = _1
 			};
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024hZe()
+	public void _0024PgE()
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			sBSectSeasonInfo.ChallengeInfo = null;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024HZe()
+	public void _0024qgE()
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024gZe();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024OgE();
 		if (sBSectChallengeInfo != null)
 		{
 			sBSectChallengeInfo.Status = SBSectChallengeStatus.End;
 			sBSectChallengeInfo.StatusTimeoutTime = DateTime.MinValue;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024iZe(DateTime _1, int _1)
+	public void _0024QgE(DateTime _1, int _1)
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024gZe();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024OgE();
 		if (sBSectChallengeInfo != null)
 		{
 			sBSectChallengeInfo.Status = SBSectChallengeStatus.Challenging;
 			sBSectChallengeInfo.StatusTimeoutTime = _1;
 			sBSectChallengeInfo.MyForce = _1;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public bool _0024IZe(int _1, int _1)
+	public bool _0024rgE(int _1, int _1)
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024gZe();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024OgE();
 		if (sBSectChallengeInfo == null)
 		{
 			return false;
@@ -973,19 +973,19 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return value.GainAchievements.Contains(_1);
 	}
 
-	public void _0024jZe(int _1, SBSectCityChallengeStatus _1)
+	public void _0024RgE(int _1, SBSectCityChallengeStatus _1)
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024gZe();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024OgE();
 		if (sBSectChallengeInfo != null && sBSectChallengeInfo.CityChallengeInfos.TryGetValue(_1, out var value))
 		{
 			value.Status = _1;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024JZe(int _1, int _1, List<int> _1)
+	public void _0024sgE(int _1, int _1, List<int> _1)
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024gZe();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024OgE();
 		if (sBSectChallengeInfo == null)
 		{
 			return;
@@ -1008,12 +1008,12 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 				value.GainAchievements.Add(item);
 			}
 		}
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024kZe(int _1, int _1, List<int> _1, List<BagItem> _1)
+	public void _0024SgE(int _1, int _1, List<int> _1, List<BagItem> _1)
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024gZe();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024OgE();
 		if (sBSectChallengeInfo == null)
 		{
 			return;
@@ -1038,25 +1038,25 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		{
 			foreach (BagItem item2 in _1)
 			{
-				BagItemHelper._0024oKB(sBSectChallengeInfo.RewardRecords, item2);
+				BagItemHelper._0024nLB(sBSectChallengeInfo.RewardRecords, item2);
 			}
 		}
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024KZe(int _1)
+	public void _0024tgE(int _1)
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = _0024gZe();
+		SBSectChallengeInfo sBSectChallengeInfo = _0024OgE();
 		if (sBSectChallengeInfo != null)
 		{
 			sBSectChallengeInfo.BattleTimes = _1;
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024lZe(int _1, int _1, bool _1 = false)
+	public void _0024TgE(int _1, int _1, bool _1 = false)
 	{
-		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024CZe(_1);
+		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024lgE(_1);
 		if (sBSectCityDefenceInfo != null)
 		{
 			if (_1)
@@ -1067,70 +1067,70 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 			{
 				sBSectCityDefenceInfo.DefenceAssistsByOrganSurgery.Add(_1);
 			}
-			_0024mPb._0024scd();
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024LZe(int _1, Grid2D _1, int _1)
+	public void _0024ugE(int _1, Grid2D _1, int _1)
 	{
-		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024CZe(_1);
+		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024lgE(_1);
 		if (sBSectCityDefenceInfo == null)
 		{
 			return;
 		}
 		foreach (SBSectDefenceOrganInfo organInfo in sBSectCityDefenceInfo.OrganInfos)
 		{
-			if (Grid2D._0024ZEb(organInfo.Position, _1))
+			if (Grid2D._0024bfb(organInfo.Position, _1))
 			{
 				organInfo.Bufs.Add(_1);
-				_0024mPb._0024scd();
+				_0024ISb._0024uGd();
 				break;
 			}
 		}
 	}
 
-	public void _0024mZe(int _1, Grid2D _1, int _1)
+	public void _0024UgE(int _1, Grid2D _1, int _1)
 	{
-		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024CZe(_1);
+		SBSectCityDefenceInfo sBSectCityDefenceInfo = _0024lgE(_1);
 		if (sBSectCityDefenceInfo == null)
 		{
 			return;
 		}
 		foreach (SBSectDefenceCharInfo charInfo in sBSectCityDefenceInfo.CharInfos)
 		{
-			if (Grid2D._0024ZEb(charInfo.Position, _1))
+			if (Grid2D._0024bfb(charInfo.Position, _1))
 			{
 				charInfo.Bufs.Add(_1);
-				_0024mPb._0024scd();
+				_0024ISb._0024uGd();
 				break;
 			}
 		}
 	}
 
-	public void _0024MZe(ulong _1, DateTime _1)
+	public void _0024vgE(ulong _1, DateTime _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			sBSectSeasonInfo.ReportIds.Add(_1);
 			sBSectSeasonInfo.LastReportUpdateTime = _1;
-			_0024KYe();
+			_0024tfE();
 		}
 	}
 
-	public void _0024nZe(int _1)
+	public void _0024VgE(int _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo != null)
 		{
 			sBSectSeasonInfo.ReportTodaySharedNum = _1;
-			_0024KYe();
+			_0024tfE();
 		}
 	}
 
-	private SBSectCityInfo _0024BPc(int _1)
+	private SBSectCityInfo _0024Vtc(int _1)
 	{
-		SBSectSeasonInfo sBSectSeasonInfo = _0024mze();
+		SBSectSeasonInfo sBSectSeasonInfo = _0024UFE();
 		if (sBSectSeasonInfo == null)
 		{
 			return null;
@@ -1139,140 +1139,140 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 		return value;
 	}
 
-	public Dictionary<int, SBSectHuanShouPrefabInfo> _0024NZe()
+	public Dictionary<int, SBSectHuanShouPrefabInfo> _0024wgE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return null;
 		}
-		return _0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots;
+		return _0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots;
 	}
 
-	public SBSectHuanShouPrefabInfo _0024oZe(int _1)
+	public SBSectHuanShouPrefabInfo _0024WgE(int _1)
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return null;
 		}
-		if (_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
+		if (_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
 		{
-			return _0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1);
+			return _0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1);
 		}
 		return null;
 	}
 
-	public SBSectHuanShouCrystalPlanInfo _0024OZe(int _1)
+	public SBSectHuanShouCrystalPlanInfo _0024xgE(int _1)
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return null;
 		}
-		if (!_0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.ContainsKey(_1))
+		if (!_0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.ContainsKey(_1))
 		{
 			return null;
 		}
-		return _0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.get_Item(_1);
+		return _0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.get_Item(_1);
 	}
 
-	public void _0024pZe(int _1, string _1)
+	public void _0024XgE(int _1, string _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			if (!_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
+			if (!_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
 			{
-				_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1, new SBSectHuanShouPrefabInfo(_1));
+				_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1, new SBSectHuanShouPrefabInfo(_1));
 			}
-			if (!(_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).PrefabName == _1))
+			if (!(_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).PrefabName == _1))
 			{
-				_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).PrefabName = _1;
-				_0024mPb._0024scd();
-			}
-		}
-	}
-
-	public void _0024PZe(int _1, int _1)
-	{
-		if (_0024mPb.SeasonInfo != null)
-		{
-			if (!_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
-			{
-				_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1, new SBSectHuanShouPrefabInfo(_1));
-			}
-			if (_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).HuanShouId != _1)
-			{
-				_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).HuanShouId = _1;
-				_0024mPb._0024scd();
+				_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).PrefabName = _1;
+				_0024ISb._0024uGd();
 			}
 		}
 	}
 
-	public void _0024qZe(int _1)
+	public void _0024ygE(int _1, int _1)
 	{
-		if (_0024mPb.SeasonInfo != null && _0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
+		if (_0024ISb.SeasonInfo != null)
 		{
-			_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).IsSavedAsPrefab = true;
-			_0024mPb._0024scd();
-		}
-	}
-
-	public void _0024QZe(int _1, int _1)
-	{
-		if (_0024mPb.SeasonInfo != null)
-		{
-			if (!_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
+			if (!_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
 			{
-				_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1, new SBSectHuanShouPrefabInfo(_1));
+				_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1, new SBSectHuanShouPrefabInfo(_1));
 			}
-			if (_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).CrystalPlanIdx != _1)
+			if (_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).HuanShouId != _1)
 			{
-				_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).CrystalPlanIdx = _1;
-				_0024mPb._0024scd();
+				_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).HuanShouId = _1;
+				_0024ISb._0024uGd();
 			}
 		}
 	}
 
-	public void _0024rZe(int _1)
+	public void _0024YgE(int _1)
 	{
-		if (_0024mPb.SeasonInfo != null && _0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
+		if (_0024ISb.SeasonInfo != null && _0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
 		{
-			_0024mPb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.Remove(_1);
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).IsSavedAsPrefab = true;
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024RZe(int _1, string _1)
+	public void _0024zgE(int _1, int _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024cPc(_1);
+			if (!_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
+			{
+				_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.set_Item(_1, new SBSectHuanShouPrefabInfo(_1));
+			}
+			if (_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).CrystalPlanIdx != _1)
+			{
+				_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.get_Item(_1).CrystalPlanIdx = _1;
+				_0024ISb._0024uGd();
+			}
+		}
+	}
+
+	public void _0024ZgE(int _1)
+	{
+		if (_0024ISb.SeasonInfo != null && _0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.ContainsKey(_1))
+		{
+			_0024ISb.SeasonInfo.HuanShouSeasonInfo.HuanShouPrefabInfoSlots.Remove(_1);
+			_0024ISb._0024uGd();
+		}
+	}
+
+	public void _0024aGE(int _1, string _1)
+	{
+		if (_0024ISb.SeasonInfo != null)
+		{
+			SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024wtc(_1);
 			if (!(sBSectHuanShouCrystalPlanInfo.Name == _1))
 			{
 				sBSectHuanShouCrystalPlanInfo.Name = _1;
-				_0024mPb._0024scd();
+				_0024ISb._0024uGd();
 			}
 		}
 	}
 
-	public void _0024sZe(int _1, int _1)
+	public void _0024AGE(int _1, int _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024cPc(_1);
+			SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024wtc(_1);
 			if (sBSectHuanShouCrystalPlanInfo.PlateId != _1)
 			{
 				sBSectHuanShouCrystalPlanInfo.PlateId = _1;
-				_0024mPb._0024scd();
+				_0024ISb._0024uGd();
 			}
 		}
 	}
 
-	public void _0024SZe(int _1, int _1, long _1)
+	public void _0024bGE(int _1, int _1, long _1)
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return;
 		}
-		SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024cPc(_1);
+		SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024wtc(_1);
 		if (_1 >= sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.Count)
 		{
 			int num = _1 - sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.Count + 1;
@@ -1289,38 +1289,38 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 			}
 		}
 		sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.set_Item(_1, _1);
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024tZe(int _1, int _1)
+	public void _0024BGE(int _1, int _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024cPc(_1);
+			SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024wtc(_1);
 			if (_1 < sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.Count)
 			{
 				sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.set_Item(_1, 0L);
-				_0024mPb._0024scd();
+				_0024ISb._0024uGd();
 			}
 		}
 	}
 
-	public void _0024TZe(int _1)
+	public void _0024cGE(int _1)
 	{
-		if (_0024mPb.SeasonInfo != null && _0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.ContainsKey(_1))
+		if (_0024ISb.SeasonInfo != null && _0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.ContainsKey(_1))
 		{
-			_0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.Remove(_1);
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.Remove(_1);
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024uZe(int _1, long _1)
+	public void _0024CGE(int _1, long _1)
 	{
-		if (_0024mPb.SeasonInfo == null || _1 >= _0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.Count)
+		if (_0024ISb.SeasonInfo == null || _1 >= _0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.Count)
 		{
 			return;
 		}
-		SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.get_Item(_1);
+		SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = _0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.get_Item(_1);
 		for (int i = 0; i < sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.Count; i++)
 		{
 			if (sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.get_Item(i) == _1)
@@ -1328,134 +1328,134 @@ public class SelfBuildSectDataContainerBase : ISelfBuildSectDataContainerBase
 				sBSectHuanShouCrystalPlanInfo.SlotCrystalIdList.set_Item(i, 0L);
 			}
 		}
-		_0024mPb._0024scd();
+		_0024ISb._0024uGd();
 	}
 
-	public bool _0024UZe(int _1)
+	public bool _0024dGE(int _1)
 	{
-		return _0024mPb.HuanShouCommonInfo.GainedFragRewardList.Contains(_1);
+		return _0024ISb.HuanShouCommonInfo.GainedFragRewardList.Contains(_1);
 	}
 
-	public void _0024vZe(int _1, bool _1)
+	public void _0024DGE(int _1, bool _1)
 	{
-		if (!_0024mPb.HuanShouCommonInfo.GainedFragRewardList.Contains(_1))
+		if (!_0024ISb.HuanShouCommonInfo.GainedFragRewardList.Contains(_1))
 		{
-			_0024mPb.HuanShouCommonInfo.GainedFragRewardList.Add(_1);
-			_0024mPb._0024scd();
+			_0024ISb.HuanShouCommonInfo.GainedFragRewardList.Add(_1);
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public void _0024VZe()
+	public void _0024eGE()
 	{
-		_0024mPb.HuanShouCommonInfo.GainedFragRewardList.Clear();
-		_0024mPb._0024scd();
+		_0024ISb.HuanShouCommonInfo.GainedFragRewardList.Clear();
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024wZe(int _1)
+	public void _0024EGE(int _1)
 	{
-		_0024mPb.HuanShouCommonInfo.InitFlag = _1;
-		_0024mPb._0024scd();
+		_0024ISb.HuanShouCommonInfo.InitFlag = _1;
+		_0024ISb._0024uGd();
 	}
 
-	public int _0024WZe()
+	public int _0024fGE()
 	{
-		return _0024mPb.HuanShouCommonInfo.InitFlag;
+		return _0024ISb.HuanShouCommonInfo.InitFlag;
 	}
 
-	public SBSectHuanShouSnapshotInfo _0024xZe(int _1)
+	public SBSectHuanShouSnapshotInfo _0024FGE(int _1)
 	{
-		if (_1 >= _0024mPb.HuanShouCommonInfo.SnapshotList.Count)
+		if (_1 >= _0024ISb.HuanShouCommonInfo.SnapshotList.Count)
 		{
 			return null;
 		}
-		return _0024mPb.HuanShouCommonInfo.SnapshotList.get_Item(_1);
+		return _0024ISb.HuanShouCommonInfo.SnapshotList.get_Item(_1);
 	}
 
-	public void _0024XZe(SBSectHuanShouSnapshotInfo _1, int _1)
+	public void _0024gGE(SBSectHuanShouSnapshotInfo _1, int _1)
 	{
-		if (_1 >= _0024mPb.HuanShouCommonInfo.SnapshotList.Count)
+		if (_1 >= _0024ISb.HuanShouCommonInfo.SnapshotList.Count)
 		{
-			int num = _1 - _0024mPb.HuanShouCommonInfo.SnapshotList.Count + 1;
+			int num = _1 - _0024ISb.HuanShouCommonInfo.SnapshotList.Count + 1;
 			for (int i = 0; i < num; i++)
 			{
-				_0024mPb.HuanShouCommonInfo.SnapshotList.Add(null);
+				_0024ISb.HuanShouCommonInfo.SnapshotList.Add(null);
 			}
 		}
-		_0024mPb.HuanShouCommonInfo.SnapshotList.set_Item(_1, _1);
-		_0024mPb._0024scd();
+		_0024ISb.HuanShouCommonInfo.SnapshotList.set_Item(_1, _1);
+		_0024ISb._0024uGd();
 	}
 
-	public void _0024yZe(int _1, DateTime _1)
+	public void _0024GGE(int _1, DateTime _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			_0024mPb.SeasonInfo.HuanShouSeasonInfo.ResourcePointProduceStartTs.set_Item(_1, _1);
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.HuanShouSeasonInfo.ResourcePointProduceStartTs.set_Item(_1, _1);
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public DateTime _0024YZe(int _1)
+	public DateTime _0024hGE(int _1)
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return DateTime.MinValue;
 		}
-		if (_0024mPb.SeasonInfo.HuanShouSeasonInfo.ResourcePointProduceStartTs.ContainsKey(_1))
+		if (_0024ISb.SeasonInfo.HuanShouSeasonInfo.ResourcePointProduceStartTs.ContainsKey(_1))
 		{
-			return _0024mPb.SeasonInfo.HuanShouSeasonInfo.ResourcePointProduceStartTs.get_Item(_1);
+			return _0024ISb.SeasonInfo.HuanShouSeasonInfo.ResourcePointProduceStartTs.get_Item(_1);
 		}
 		return DateTime.MinValue;
 	}
 
-	public void _0024zZe(int _1)
+	public void _0024HGE(int _1)
 	{
-		if (_0024mPb.SeasonInfo != null)
+		if (_0024ISb.SeasonInfo != null)
 		{
-			_0024mPb.SeasonInfo.HuanShouSeasonInfo.DailyPrayTime = _1;
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.HuanShouSeasonInfo.DailyPrayTime = _1;
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public int _0024ZZe()
+	public int _0024iGE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return 0;
 		}
-		return _0024mPb.SeasonInfo.HuanShouSeasonInfo.DailyPrayTime;
+		return _0024ISb.SeasonInfo.HuanShouSeasonInfo.DailyPrayTime;
 	}
 
-	public void _0024aaE(int _1)
+	public void _0024IGE(int _1)
 	{
-		if (_0024mPb.SeasonInfo != null && _0024mPb.SeasonInfo.HuanShouSeasonInfo.FormationPrefabIndex != _1)
+		if (_0024ISb.SeasonInfo != null && _0024ISb.SeasonInfo.HuanShouSeasonInfo.FormationPrefabIndex != _1)
 		{
-			_0024mPb.SeasonInfo.HuanShouSeasonInfo.FormationPrefabIndex = _1;
-			_0024mPb._0024scd();
+			_0024ISb.SeasonInfo.HuanShouSeasonInfo.FormationPrefabIndex = _1;
+			_0024ISb._0024uGd();
 		}
 	}
 
-	public int _0024AaE()
+	public int _0024jGE()
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return -1;
 		}
-		return _0024mPb.SeasonInfo.HuanShouSeasonInfo.FormationPrefabIndex;
+		return _0024ISb.SeasonInfo.HuanShouSeasonInfo.FormationPrefabIndex;
 	}
 
-	private SBSectHuanShouCrystalPlanInfo _0024cPc(int _1)
+	private SBSectHuanShouCrystalPlanInfo _0024wtc(int _1)
 	{
-		if (_0024mPb.SeasonInfo == null)
+		if (_0024ISb.SeasonInfo == null)
 		{
 			return null;
 		}
-		if (!_0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.ContainsKey(_1))
+		if (!_0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.ContainsKey(_1))
 		{
-			_0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.set_Item(_1, new SBSectHuanShouCrystalPlanInfo
+			_0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.set_Item(_1, new SBSectHuanShouCrystalPlanInfo
 			{
 				PlanIdx = _1
 			});
 		}
-		return _0024mPb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.get_Item(_1);
+		return _0024ISb.SeasonInfo.HuanShouSeasonInfo.CrystalPlanInfoSlots.get_Item(_1);
 	}
 }

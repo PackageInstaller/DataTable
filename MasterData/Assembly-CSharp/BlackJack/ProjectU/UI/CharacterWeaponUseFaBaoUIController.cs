@@ -195,7 +195,7 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		m_fabaoIconGroupStateCtrl.SetToUIStateExtra(flag ? "Icon" : "NoneIcon", true, false);
 		if (flag)
 		{
-			FaBaoUtility.SetFaBaoSmallIcon(m_fabaoImg, m_currCharUsingFaBaoActor._0024vjC());
+			FaBaoUtility.SetFaBaoSmallIcon(m_fabaoImg, m_currCharUsingFaBaoActor._0024RNC());
 		}
 		if (flag)
 		{
@@ -255,7 +255,7 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			OnEventUnuseFaBao(m_sActor._0024QeC(), m_currCharUsingFaBaoActor, m_currCharUsingFaBaoSlotId);
+			OnEventUnuseFaBao(m_sActor._0024MIC(), m_currCharUsingFaBaoActor, m_currCharUsingFaBaoSlotId);
 		}
 	}
 
@@ -277,9 +277,9 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			return;
 		}
 		StaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charType, _1) as StaticActor;
-		if (!FaBaoUtility.IsFaBaoFuMoForCareerOk(_1._0024vjC(), staticActor))
+		if (!FaBaoUtility.IsFaBaoFuMoForCareerOk(_1._0024RNC(), staticActor))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoFuMoWrongCareer));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoWrongCareer));
 			return;
 		}
 		Action<bool> netOK = (bool flag) =>
@@ -288,19 +288,19 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			{
 				CloseFaBaoTip();
 				RefreshView(m_sActor, _1: false, m_charType);
-				Singleton<EventManager>.Instance._0024RNb(EventID.FaBao_WeaponFuMoChanged);
+				Singleton<EventManager>.Instance._0024vNb(EventID.FaBao_WeaponFuMoChanged);
 			}
 		};
 		if (m_charType != CharacterDetailDataType.EquipSeparator)
 		{
-			new FaBaoEnchantCharNetTask(_1._0024vjC(), _1, _1).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
+			new FaBaoEnchantCharNetTask(_1._0024RNC(), _1, _1).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
 			{
 				netOK(faBaoEnchantCharNetTask.Result == 0);
 			});
 		}
 		else
 		{
-			EquipSeparatorWrapper.SendEquipFabaoMsg(_1, _1._0024vjC(), _1, _1: true, netOK);
+			EquipSeparatorWrapper.SendEquipFabaoMsg(_1, _1._0024RNC(), _1, _1: true, netOK);
 		}
 	}
 
@@ -316,29 +316,29 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			{
 				CloseFaBaoTip();
 				RefreshView(m_sActor, _1: false, m_charType);
-				Singleton<EventManager>.Instance._0024RNb(EventID.FaBao_WeaponFuMoChanged);
+				Singleton<EventManager>.Instance._0024vNb(EventID.FaBao_WeaponFuMoChanged);
 			}
 		};
 		Action action = () =>
 		{
 			if (m_charType != CharacterDetailDataType.EquipSeparator)
 			{
-				new FaBaoEnchantCharNetTask(_1._0024vjC(), _1, 0).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
+				new FaBaoEnchantCharNetTask(_1._0024RNC(), _1, 0).Send((FaBaoEnchantCharNetTask faBaoEnchantCharNetTask) =>
 				{
 					netOK(faBaoEnchantCharNetTask.Result == 0);
 				});
 			}
 			else
 			{
-				EquipSeparatorWrapper.SendEquipFabaoMsg(GameStaticVar.gamePlayer._0024Jrd(Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType(), _1._0024vjC(), _1), _1._0024vjC(), _1, _1: false, netOK);
+				EquipSeparatorWrapper.SendEquipFabaoMsg(GameStaticVar.gamePlayer._0024NVd(Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType(), _1._0024RNC(), _1), _1._0024RNC(), _1, _1: false, netOK);
 			}
 		};
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoFuMoConfirmUnuseFaBao), action, null);
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoConfirmUnuseFaBao), action, null);
 	}
 
 	private void OnEventShowFaBaoTip(FaBaoActor _1, int _1)
 	{
-		ShowFaBaoTip(_1, (m_sActor != null) ? m_sActor._0024QeC() : 0, _1);
+		ShowFaBaoTip(_1, (m_sActor != null) ? m_sActor._0024MIC() : 0, _1);
 	}
 
 	private void OnRightBgBtnClick(UIControllerBase _1)
@@ -379,10 +379,10 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 			m_currBuffDesc.Clear();
 			return;
 		}
-		int charWeaponUsingFaBao = CustomizedCharacterUIUtility.GetCharWeaponUsingFaBao(m_charType, m_sActor._0024QeC(), out m_currCharUsingFaBaoSlotId);
+		int charWeaponUsingFaBao = CustomizedCharacterUIUtility.GetCharWeaponUsingFaBao(m_charType, m_sActor._0024MIC(), out m_currCharUsingFaBaoSlotId);
 		if (charWeaponUsingFaBao > 0)
 		{
-			m_currCharUsingFaBaoActor = GameStaticVar.gamePlayer._0024GnD(charWeaponUsingFaBao) as FaBaoActor;
+			m_currCharUsingFaBaoActor = GameStaticVar.gamePlayer._0024WsD(charWeaponUsingFaBao) as FaBaoActor;
 			FaBaoUtility.GetFaBaoFuMoCharWeaponBuffDatas(charWeaponUsingFaBao, m_currBuffDesc);
 		}
 		else
@@ -398,7 +398,7 @@ public class CharacterWeaponUseFaBaoUIController : UIControllerBase
 		m_fabaoDatas.Clear();
 		foreach (KeyValuePair<int, ConfigDataFaBaoInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFaBaoInfo())
 		{
-			FaBaoActor faBaoActor = gamePlayer._0024GnD(item.Key) as FaBaoActor;
+			FaBaoActor faBaoActor = gamePlayer._0024WsD(item.Key) as FaBaoActor;
 			if (!FaBaoUtility.IsFaBaoFuMoSlotsAllLocked(faBaoActor))
 			{
 				FaBaoUIData faBaoUIData = new FaBaoUIData();

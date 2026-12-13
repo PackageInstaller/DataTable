@@ -16,6 +16,6 @@ public class ActionProcessPlayCardEnd : ActionProcess
 
 	public override string ToString()
 	{
-		return $"{base.ToString()}, instanceId:{m_card._0024NLA()}, cardId:{m_card._0024MLA()}";
+		return $"{base.ToString()}, instanceId:{m_card._0024sLA()}, cardId:{m_card._0024rLA()}";
 	}
 }

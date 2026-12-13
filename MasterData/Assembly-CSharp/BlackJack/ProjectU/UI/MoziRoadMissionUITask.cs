@@ -182,13 +182,13 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 
 	private void AddLogicEventListener()
 	{
-		m_playerContext.GamePlayer._0024uJd(OnMissionUpdate);
+		m_playerContext.GamePlayer._0024xod(OnMissionUpdate);
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyMissionRefreshNtf;
 	}
 
 	private void RemoveLogicEventListener()
 	{
-		m_playerContext.GamePlayer._0024UJd(OnMissionUpdate);
+		m_playerContext.GamePlayer._0024Xod(OnMissionUpdate);
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyMissionRefreshNtf;
 	}
 
@@ -319,7 +319,7 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 					ShowRewardUITask.StartUITask(moziRoadMissionCompleteConfirmReqNetTask.Rewards);
 				}
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024RNb(EventID.MoziRoad_RefreshRedPoint);
+				Singleton<EventManager>.Instance._0024vNb(EventID.MoziRoad_RefreshRedPoint);
 			}
 		});
 	}
@@ -332,7 +332,7 @@ public class MoziRoadMissionUITask(string _1) : UITask(_1)
 			{
 				ShowRewardUITask.StartUITask(moziRoadReceiveMissionScoreRewardNetTask.Rewards);
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024RNb(EventID.MoziRoad_RefreshRedPoint);
+				Singleton<EventManager>.Instance._0024vNb(EventID.MoziRoad_RefreshRedPoint);
 			}
 		});
 	}

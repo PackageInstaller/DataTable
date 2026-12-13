@@ -213,7 +213,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 		}
 	}
 
-	public string ColorName => ConfigDataUtils._0024kGb(ColorNameStrKey);
+	public string ColorName => ConfigDataUtils._0024MGb(ColorNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameAtSecondStrKey
@@ -228,7 +228,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 		}
 	}
 
-	public string NameAtSecond => ConfigDataUtils._0024kGb(NameAtSecondStrKey);
+	public string NameAtSecond => ConfigDataUtils._0024MGb(NameAtSecondStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiCricketNormalColorInfo()

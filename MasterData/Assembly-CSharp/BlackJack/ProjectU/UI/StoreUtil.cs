@@ -18,7 +18,7 @@ public class StoreUtil
 		{
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_None, 3, out var ) &&  / 10 == configDataVersionInfo.Value / 10)
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_None, 3, out var ) &&  / 10 == configDataVersionInfo.Value / 10)
 		{
 			return false;
 		}
@@ -30,7 +30,7 @@ public class StoreUtil
 		ConfigDataVersionInfo configDataVersionInfo = ConfigDataLoader.Instance.GetConfigDataVersionInfo(3);
 		if (configDataVersionInfo != null)
 		{
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_None, 3, configDataVersionInfo.Value);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_None, 3, configDataVersionInfo.Value);
 		}
 	}
 
@@ -96,13 +96,13 @@ public class StoreUtil
 			_1(obj: false);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024qPd(_2))
+		if (!GameStaticVar.gamePlayer._0024uud(_2))
 		{
 			_1(obj: true);
 			return;
 		}
-		GameStaticVar.gamePlayer._0024yHD(_2);
-		if (GameStaticVar.gamePlayer._0024vHD(_2, out var _))
+		GameStaticVar.gamePlayer._0024onD(_2);
+		if (GameStaticVar.gamePlayer._0024lnD(_2, out var _))
 		{
 			_1(obj: true);
 			return;

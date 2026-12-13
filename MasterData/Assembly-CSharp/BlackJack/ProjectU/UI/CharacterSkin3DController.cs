@@ -42,7 +42,7 @@ public class CharacterSkin3DController : UIControllerBase
 		int num = 0;
 		if (_1 != null)
 		{
-			num = _1._0024wDC();
+			num = _1._0024RiC();
 		}
 		m_actorIns = AddActor(_1.OwnCharShowInfo.OwnerCharId, _1.ID, num, m_actorDummy);
 		m_sceneOverlay.UpdateSceneGlobalParam();

@@ -107,7 +107,7 @@ public sealed class ConfigDataOptionalSkinTreasuresTag : IMessage<ConfigDataOpti
 		}
 	}
 
-	public string TagName => ConfigDataUtils._0024kGb(TagNameStrKey);
+	public string TagName => ConfigDataUtils._0024MGb(TagNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataOptionalSkinTreasuresTag()

@@ -296,7 +296,7 @@ public class HomeSceneController : UIControllerBase
 			Debug.LogError("In AddActor, setting is null !!!");
 			return;
 		}
-		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = GameStaticVar.gamePlayer._0024lVD(_1.PosType);
+		HomeSceneCustsomizeObjectInfo homeSceneCustsomizeObjectInfo = GameStaticVar.gamePlayer._0024Cbe(_1.PosType);
 		if (homeSceneCustsomizeObjectInfo == null)
 		{
 			return;
@@ -312,7 +312,7 @@ public class HomeSceneController : UIControllerBase
 		}
 		else if (_1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Animal || _1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Fish || _1.ObjectType == HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Decorate)
 		{
-			BagItem bagItem = GameStaticVar.gamePlayer._0024lcD<BagItem>(homeSceneCustsomizeObjectInfo.CustomizeObjectId);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024JhD<BagItem>(homeSceneCustsomizeObjectInfo.CustomizeObjectId);
 			if (bagItem != null)
 			{
 				HomeDecorateActor homeDecorateActor = HomeDecorateActor.Create(bagItem, _1);

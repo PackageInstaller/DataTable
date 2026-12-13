@@ -51,7 +51,7 @@ public class EquipSeparatorHeroSyncUI : UIControllerBase
 	{
 		m_separatorStaticActor = _1;
 		m_equipSeparatorType = _1;
-		m_outSideStaticActor = GameStaticVar.gamePlayer._0024ahD(m_separatorStaticActor._0024QeC()) as StaticActor;
+		m_outSideStaticActor = GameStaticVar.gamePlayer._0024qmD(m_separatorStaticActor._0024MIC()) as StaticActor;
 		m_panelLeft.RefreshUI(m_outSideStaticActor, m_skillDummyL, CharacterDetailDataType.Normal);
 		m_panelRight.RefreshUI(m_separatorStaticActor, m_skillDummyR, CharacterDetailDataType.EquipSeparator);
 	}

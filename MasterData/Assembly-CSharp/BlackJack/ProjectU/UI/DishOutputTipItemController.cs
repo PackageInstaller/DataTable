@@ -49,20 +49,20 @@ public class DishOutputTipItemController : UIControllerBase
 			return;
 		}
 		int cookLevel = configDataHomeAutoProductFoodRate.CookLevel;
-		string buildingIconPath = GameStaticVar.gamePlayer._0024HVD<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetConfig().GetLevelConfInfo(_1)
+		string buildingIconPath = GameStaticVar.gamePlayer._0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetConfig().GetLevelConfInfo(_1)
 			.BuildingIconPath;
 		m_plantBuildingImage.sprite = AssetUtility.GetSprite(buildingIconPath);
-		string buildingIconPath2 = GameStaticVar.gamePlayer._0024HVD<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetConfig().GetLevelConfInfo(cookLevel)
+		string buildingIconPath2 = GameStaticVar.gamePlayer._0024zAe<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetConfig().GetLevelConfInfo(cookLevel)
 			.BuildingIconPath;
 		m_cookingBuildingImage.sprite = AssetUtility.GetSprite(buildingIconPath2);
 		ItemInfo itemInfo = configDataHomeAutoProductFoodRate.RateProduct.get_Item(0);
 		Sprite sprite = AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId).ItemIcon);
 		int num = itemInfo.Count * 3600 / configDataHomeAutoProductFoodRate.ProductIntervalTime;
-		string text = ((_1 > 10) ? (ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerPower11) + ConfigDataUtils._0024KGb((StringTableId)(114 + _1 - 10))) : ConfigDataUtils._0024KGb((StringTableId)(114 + _1)));
-		string text2 = ConfigDataUtils._0024KGb((StringTableId)(114 + cookLevel));
+		string text = ((_1 > 10) ? (ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPower11) + ConfigDataUtils._0024nGb((StringTableId)(114 + _1 - 10))) : ConfigDataUtils._0024nGb((StringTableId)(114 + _1)));
+		string text2 = ConfigDataUtils._0024nGb((StringTableId)(114 + cookLevel));
 		m_plantLevelText.SetTextSafely(text);
 		m_cookingLevelText.SetTextSafely(text2);
 		m_outputIcon.sprite = sprite;
-		m_outputText.SetTextSafely("+" + num + "/" + ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Hour));
+		m_outputText.SetTextSafely("+" + num + "/" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour));
 	}
 }

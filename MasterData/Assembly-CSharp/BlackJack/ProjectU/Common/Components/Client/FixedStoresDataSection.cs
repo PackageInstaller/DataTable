@@ -10,11 +10,11 @@ public class FixedStoresDataSection : FixedStoresDataSectionBase, IClientDataSec
 	{
 		ClearInitedData();
 		FixedStoresDataSectionNtf fixedStoresDataSectionNtf = _1 as FixedStoresDataSectionNtf;
-		_0024jcb((ushort)fixedStoresDataSectionNtf.Version, (ushort)fixedStoresDataSectionNtf.Version);
+		_0024Kcb((ushort)fixedStoresDataSectionNtf.Version, (ushort)fixedStoresDataSectionNtf.Version);
 		foreach (ProFixedStoreInfo fixedStore2 in fixedStoresDataSectionNtf.FixedStores)
 		{
-			FixedStore fixedStore = PBTransformer._0024fZb(fixedStore2);
-			_0024PQc(fixedStore);
+			FixedStore fixedStore = PBTransformer._0024KZb(fixedStore2);
+			_0024Kvc(fixedStore);
 		}
 	}
 }

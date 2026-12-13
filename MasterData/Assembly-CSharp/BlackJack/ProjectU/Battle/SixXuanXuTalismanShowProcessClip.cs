@@ -62,7 +62,7 @@ public class SixXuanXuTalismanShowProcessClip : ActionProcessClip
 			return;
 		}
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		List<int> talismanIds = mainBattle._0024LuC();
+		List<int> talismanIds = mainBattle._0024NYC();
 		if (!talismanIds.IsNullOrEmpty())
 		{
 			m_talismanShowProcess.m_talismanRateInfoList.Sort((SixXuanXuTalismanRateInfo sixXuanXuTalismanRateInfo, SixXuanXuTalismanRateInfo sixXuanXuTalismanRateInfo2) => talismanIds.IndexOf(sixXuanXuTalismanRateInfo.m_talismanId).CompareTo(talismanIds.IndexOf(sixXuanXuTalismanRateInfo2.m_talismanId)));

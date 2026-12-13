@@ -10,7 +10,7 @@ public class TearlessGateStatInfo
 
 	public Dictionary<TearlessGateStatType, Dictionary<int, int>> KeyValueData = new Dictionary<TearlessGateStatType, Dictionary<int, int>>();
 
-	public void _0024KMb(TearlessGateStatType _1, int _1 = 1)
+	public void _0024oMb(TearlessGateStatType _1, int _1 = 1)
 	{
 		if (!SingleData.ContainsKey(_1))
 		{
@@ -22,7 +22,7 @@ public class TearlessGateStatInfo
 		}
 	}
 
-	public void _0024lMb(TearlessGateStatType _1, int _1, int _1 = 1)
+	public void _0024OMb(TearlessGateStatType _1, int _1, int _1 = 1)
 	{
 		if (!KeyValueData.TryGetValue(_1, out var value))
 		{
@@ -39,7 +39,7 @@ public class TearlessGateStatInfo
 		}
 	}
 
-	public void _0024LMb(TearlessGateStatType _1, int _1)
+	public void _0024pMb(TearlessGateStatType _1, int _1)
 	{
 		if (!SingleData.ContainsKey(_1))
 		{
@@ -51,7 +51,7 @@ public class TearlessGateStatInfo
 		}
 	}
 
-	public void _0024mMb(TearlessGateStatType _1, int _1, int _1)
+	public void _0024PMb(TearlessGateStatType _1, int _1, int _1)
 	{
 		if (!KeyValueData.TryGetValue(_1, out var value))
 		{
@@ -68,7 +68,7 @@ public class TearlessGateStatInfo
 		}
 	}
 
-	public int _0024MMb(TearlessGateStatType _1)
+	public int _0024qMb(TearlessGateStatType _1)
 	{
 		if (SingleData.TryGetValue(_1, out var value))
 		{
@@ -77,7 +77,7 @@ public class TearlessGateStatInfo
 		return 0;
 	}
 
-	public int _0024nMb(TearlessGateStatType _1, int _1)
+	public int _0024QMb(TearlessGateStatType _1, int _1)
 	{
 		if (KeyValueData.TryGetValue(_1, out var value) && value.TryGetValue(_1, out var value2))
 		{
@@ -86,7 +86,7 @@ public class TearlessGateStatInfo
 		return 0;
 	}
 
-	public Dictionary<int, int> _0024NMb(TearlessGateStatType _1)
+	public Dictionary<int, int> _0024rMb(TearlessGateStatType _1)
 	{
 		if (KeyValueData.TryGetValue(_1, out var value))
 		{
@@ -95,12 +95,12 @@ public class TearlessGateStatInfo
 		return EmptyDict;
 	}
 
-	public void _0024oMb(TearlessGateStatType _1)
+	public void _0024RMb(TearlessGateStatType _1)
 	{
 		KeyValueData.Remove(_1);
 	}
 
-	public void _0024OMb()
+	public void _0024sMb()
 	{
 		SingleData.Clear();
 		KeyValueData.Clear();

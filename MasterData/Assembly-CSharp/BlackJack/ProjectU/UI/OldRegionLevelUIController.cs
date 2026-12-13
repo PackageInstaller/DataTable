@@ -50,9 +50,9 @@ public sealed class OldRegionLevelUIController : UIControllerBase
 	{
 		mCfg = _1;
 		m_uiState.SetToUIStateExtra("Normal");
-		IGamePlayerCompConditionBase gamePlayerCompConditionBase = ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer as IGamePlayerCompOwner)._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		mbLocked = !gamePlayerCompConditionBase._0024kkD(_1.OpenCondition, out var _);
-		m_txtName.text = ConfigDataUtils._0024kGb(_1.NameDescStrKey);
+		IGamePlayerCompConditionBase gamePlayerCompConditionBase = ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer as IGamePlayerCompOwner)._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		mbLocked = !gamePlayerCompConditionBase._0024aPD(_1.OpenCondition, out var _);
+		m_txtName.text = ConfigDataUtils._0024MGb(_1.NameDescStrKey);
 	}
 
 	public void OnSelect()

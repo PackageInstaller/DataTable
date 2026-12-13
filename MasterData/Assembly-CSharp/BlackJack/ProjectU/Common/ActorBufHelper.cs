@@ -15,8 +15,8 @@ public static class ActorBufHelper
 		}
 		BattleActorBase _2 = null;
 		BattleActorChar battleActorChar = _1._0024al();
-		battleActorChar._0024bab();
-		battleActorChar._0024nab(battleActorChar, ProcessType.ProcessType_SummonGroupStart);
+		battleActorChar._0024Cab();
+		battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonGroupStart);
 		BattleActorChar battleActorChar2 = battleActorChar;
 		if (_1 && _1._0024bl() != null)
 		{
@@ -26,20 +26,20 @@ public static class ActorBufHelper
 		battleActorChar3 = ((!_1 || _1._0024bl() == null) ? battleActorChar : _1._0024bl());
 		foreach (Grid2D item in _1)
 		{
-			battleActorChar._0024nab(battleActorChar, ProcessType.ProcessType_SummonOnceStart);
-			if (_1._0024El()._0024CAd(_1, (int)battleActorChar2._0024kbC(), battleActorChar2._0024JbC(), item.m_x, item.m_y, 0, out _2, out var _, battleActorChar3))
+			battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonOnceStart);
+			if (_1._0024El()._0024Efd(_1, (int)battleActorChar2._0024gFC(), battleActorChar2._0024FFC(), item.m_x, item.m_y, 0, out _2, out var _, battleActorChar3))
 			{
 				if (_2 is BattleActorGroundBuf battleActorGroundBuf)
 				{
-					battleActorGroundBuf._0024FcA(battleActorChar3._0024EbC());
+					battleActorGroundBuf._0024dcA(battleActorChar3._0024AFC());
 				}
-				battleActorChar._0024Kab(battleActorChar, _2, 0, 0, battleActorChar._0024pbC());
+				battleActorChar._0024mab(battleActorChar, _2, 0, 0, battleActorChar._0024lFC());
 			}
-			battleActorChar._0024nab(battleActorChar, ProcessType.ProcessType_SummonOnceEnd);
+			battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonOnceEnd);
 		}
-		battleActorChar._0024nab(battleActorChar, ProcessType.ProcessType_SummonGroupEnd);
-		battleActorChar._0024bab();
-		_1._0024El()._0024JAd();
+		battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonGroupEnd);
+		battleActorChar._0024Cab();
+		_1._0024El()._0024Lfd();
 	}
 
 	public static void _0024pp(this ActorBufBase _1, int _1, IEnumerable<Grid2D> _1, bool _1)
@@ -63,7 +63,7 @@ public static class ActorBufHelper
 	{
 		foreach (BattleActorBase item in _1)
 		{
-			yield return item._0024pbC();
+			yield return item._0024lFC();
 		}
 	}
 
@@ -71,7 +71,7 @@ public static class ActorBufHelper
 	{
 		foreach (BattleGrid item in _1)
 		{
-			yield return item._0024dH();
+			yield return item._0024DH();
 		}
 	}
 
@@ -87,7 +87,7 @@ public static class ActorBufHelper
 		{
 			if (item != null)
 			{
-				int key = item._0024dH()._0024WEb();
+				int key = item._0024DH()._0024yEb();
 				if (!dictionary.ContainsKey(key))
 				{
 					dictionary.Add(key, item);
@@ -109,9 +109,9 @@ public static class ActorBufHelper
 			{
 				BattleGrid battleGrid = queue.Dequeue();
 				list2.Add(battleGrid);
-				foreach (Grid2D item3 in _0024sp(battleGrid._0024dH()))
+				foreach (Grid2D item3 in _0024sp(battleGrid._0024DH()))
 				{
-					int num = item3._0024WEb();
+					int num = item3._0024yEb();
 					if (dictionary.TryGetValue(num, out var value) && !hashSet.Contains(num))
 					{
 						hashSet.Add(num);
@@ -181,15 +181,15 @@ public static class ActorBufHelper
 		int num2 = 0;
 		foreach (BattleGrid item in _1)
 		{
-			Grid2D grid2D = item._0024dH();
-			if (Grid2D._0024gfb(_1, grid2D) == _1)
+			Grid2D grid2D = item._0024DH();
+			if (Grid2D._0024Hfb(_1, grid2D) == _1)
 			{
-				if (_1._0024HEC(item) == int.MaxValue)
+				if (_1._0024DjC(item) == int.MaxValue)
 				{
 					yield break;
 				}
 				num2++;
-				int num3 = Grid2D._0024YEb(_1, grid2D);
+				int num3 = Grid2D._0024afb(_1, grid2D);
 				if (num3 > num)
 				{
 					num = num3;
@@ -201,7 +201,7 @@ public static class ActorBufHelper
 			yield break;
 		}
 		int num4 = _1;
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)_1)._0024tNC();
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)_1)._0024qsC();
 		int num5 = 1;
 		while (num4 > 0)
 		{
@@ -222,18 +222,18 @@ public static class ActorBufHelper
 				grid2D2 = new Grid2D(_1.X + num6, _1.Y);
 				break;
 			}
-			BattleGrid battleGrid = battleActorEnv._0024rad(grid2D2);
+			BattleGrid battleGrid = battleActorEnv._0024tEd(grid2D2);
 			if (battleGrid == null)
 			{
 				break;
 			}
-			int num7 = _1._0024HEC(battleGrid);
+			int num7 = _1._0024DjC(battleGrid);
 			if (num7 == int.MaxValue || num7 > num4)
 			{
 				break;
 			}
-			BattleActorChar battleActorChar = battleGrid._0024jH();
-			if (battleActorChar != null && !BattleTeamTypeRelationship._0024FyA(_1, battleActorChar) && !_1._0024JI())
+			BattleActorChar battleActorChar = battleGrid._0024JH();
+			if (battleActorChar != null && !BattleTeamTypeRelationship._0024hyA(_1, battleActorChar) && !_1._0024JI())
 			{
 				break;
 			}

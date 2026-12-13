@@ -14,17 +14,17 @@ public class XYSHeroInfo : IHeroItemInfo, IHeroDetailInfo
 
 	public int TowerId { get; private set; }
 
-	public int CharId => m_staticActor._0024QeC();
+	public int CharId => m_staticActor._0024MIC();
 
-	public Rarity HeroRarity => m_staticActor._0024IbC();
+	public Rarity HeroRarity => m_staticActor._0024EFC();
 
-	public ActorSign HeroProperty => m_staticActor._0024gbC();
+	public ActorSign HeroProperty => m_staticActor._0024cFC();
 
 	public Sprite HeroPropertyIcon => ResourceManager.Instance.LoadAssetSync<Sprite>(CommonUtility.GetPropertyPath(HeroProperty));
 
 	public string HpLevel => CharacterUtil.GetCharQualityStr(CharacterUtil.GetCharQualityInfo(ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId), 123));
 
-	public int HpBaseValue => (int)(long)m_staticActor._0024CJC();
+	public int HpBaseValue => (int)(long)m_staticActor._0024zNC();
 
 	public int HpAddValue
 	{
@@ -38,31 +38,31 @@ public class XYSHeroInfo : IHeroItemInfo, IHeroDetailInfo
 
 	public string MgLevel => CharacterUtil.GetCharQualityStr(CharacterUtil.GetCharQualityInfo(ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId), 127));
 
-	public int MgBaseValue => (int)(long)m_staticActor._0024eJC();
+	public int MgBaseValue => (int)(long)m_staticActor._0024AoC();
 
 	public int MgAddValue => XYSTeamDetailHelper.GetHeroPropertyValueFromTreasure(TowerId, CharId, PropertiesId.PropertiesId_SpiritAdditional_D);
 
 	public string AtLevel => CharacterUtil.GetCharQualityStr(CharacterUtil.GetCharQualityInfo(ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId), 126));
 
-	public int AtBaseValue => (int)(long)m_staticActor._0024dJC();
+	public int AtBaseValue => (int)(long)m_staticActor._0024ZNC();
 
 	public int AtAddValue => XYSTeamDetailHelper.GetHeroPropertyValueFromTreasure(TowerId, CharId, PropertiesId.PropertiesId_AttackAdditional_D);
 
 	public string MdLevel => CharacterUtil.GetCharQualityStr(CharacterUtil.GetCharQualityInfo(ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId), 125));
 
-	public int MdBaseValue => (int)(long)m_staticActor._0024EJC();
+	public int MdBaseValue => (int)(long)m_staticActor._0024boC();
 
 	public int MdAddValue => XYSTeamDetailHelper.GetHeroPropertyValueFromTreasure(TowerId, CharId, PropertiesId.PropertiesId_MagicDefendAdditional_D);
 
 	public string DfLevel => CharacterUtil.GetCharQualityStr(CharacterUtil.GetCharQualityInfo(ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId), 124));
 
-	public int DfBaseValue => (int)(long)m_staticActor._0024DJC();
+	public int DfBaseValue => (int)(long)m_staticActor._0024aoC();
 
 	public int DfAddValue => XYSTeamDetailHelper.GetHeroPropertyValueFromTreasure(TowerId, CharId, PropertiesId.PropertiesId_PhysicDefendAdditional_D);
 
 	public string CrLevel => CharacterUtil.GetCharQualityStr(CharacterUtil.GetCharQualityInfo(ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId), 143));
 
-	public int CrBaseValue => (int)(long)m_staticActor._0024fJC() / 10;
+	public int CrBaseValue => (int)(long)m_staticActor._0024BoC() / 10;
 
 	public int CrAddValue => XYSTeamDetailHelper.GetHeroPropertyValueFromTreasure(TowerId, CharId, PropertiesId.PropertiesId_CriticalRateAdditional_D) / 10;
 
@@ -78,7 +78,7 @@ public class XYSHeroInfo : IHeroItemInfo, IHeroDetailInfo
 		}
 	}
 
-	public int TalentSkillId => m_staticActor._0024ckC();
+	public int TalentSkillId => m_staticActor._0024YoC();
 
 	public string TalentName
 	{
@@ -88,7 +88,7 @@ public class XYSHeroInfo : IHeroItemInfo, IHeroDetailInfo
 			{
 				return null;
 			}
-			return ConfigDataUtils._0024kGb(ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(TalentSkillId).NameStrKey);
+			return ConfigDataUtils._0024MGb(ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(TalentSkillId).NameStrKey);
 		}
 	}
 
@@ -100,19 +100,19 @@ public class XYSHeroInfo : IHeroItemInfo, IHeroDetailInfo
 			{
 				return null;
 			}
-			return ConfigDataUtils._0024kGb(ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(TalentSkillId).DescStrKey);
+			return ConfigDataUtils._0024MGb(ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(TalentSkillId).DescStrKey);
 		}
 	}
 
-	public string AttackType => ConfigDataUtils._0024kGb(m_staticActor._0024qHd().AttackTypeNameStrKey);
+	public string AttackType => ConfigDataUtils._0024MGb(m_staticActor._0024Smd().AttackTypeNameStrKey);
 
-	public string AttackRangeValue => ConfigDataUtils._0024kGb(m_staticActor._0024qHd().CommonSkillSelectRangeStrKey);
+	public string AttackRangeValue => ConfigDataUtils._0024MGb(m_staticActor._0024Smd().CommonSkillSelectRangeStrKey);
 
-	public int MoveValue => ((int)(long)m_staticActor._0024AbC() + XYSTeamDetailHelper.GetHeroPropertyValueFromTreasure(TowerId, CharId, PropertiesId.PropertiesId_MovePointAddMax_D)) / 1000;
+	public int MoveValue => ((int)(long)m_staticActor._0024WfC() + XYSTeamDetailHelper.GetHeroPropertyValueFromTreasure(TowerId, CharId, PropertiesId.PropertiesId_MovePointAddMax_D)) / 1000;
 
-	public int BaseMoveValue => (int)(long)m_staticActor._0024AbC() / 1000;
+	public int BaseMoveValue => (int)(long)m_staticActor._0024WfC() / 1000;
 
-	public string Job => ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetCareerShowInfo(heroCareerType).NameStrKey);
+	public string Job => ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetCareerShowInfo(heroCareerType).NameStrKey);
 
 	public Sprite JobIcon => ResourceManager.Instance.LoadAssetSync<Sprite>(ConfigDataLoader.Instance.GetCareerShowInfo(heroCareerType).CareerImg);
 
@@ -125,19 +125,19 @@ public class XYSHeroInfo : IHeroItemInfo, IHeroDetailInfo
 		}
 	}
 
-	public IEnumerable<int> SelectedSkillIds => m_staticActor._0024OCC();
+	public IEnumerable<int> SelectedSkillIds => m_staticActor._0024khC();
 
-	public IEnumerable<int> SelectedPassiveSkillIds => m_staticActor._0024sCC();
+	public IEnumerable<int> SelectedPassiveSkillIds => m_staticActor._0024NhC();
 
-	public Sprite HeroIcon => ResourceManager.Instance.LoadAssetSync<Sprite>(m_staticActor._0024mGd().GetCharacterHeadIconPath());
+	public Sprite HeroIcon => ResourceManager.Instance.LoadAssetSync<Sprite>(m_staticActor._0024Old().GetCharacterHeadIconPath());
 
-	public string HeroName => ConfigDataUtils._0024kGb(m_staticActor._0024mGd().NameStrKey);
+	public string HeroName => ConfigDataUtils._0024MGb(m_staticActor._0024Old().NameStrKey);
 
-	public int HeroStar => m_staticActor._0024FbC();
+	public int HeroStar => m_staticActor._0024BFC();
 
 	public HeroItemState HeroItemState { get; private set; }
 
-	public CareerType heroCareerType => m_staticActor._0024ibC();
+	public CareerType heroCareerType => m_staticActor._0024eFC();
 
 	public XYSHeroInfo()
 	{

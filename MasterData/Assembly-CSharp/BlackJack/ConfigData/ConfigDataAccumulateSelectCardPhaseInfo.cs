@@ -140,7 +140,7 @@ public sealed class ConfigDataAccumulateSelectCardPhaseInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public void PhaseMaxSelectCardCountSet(int _1)
 	{

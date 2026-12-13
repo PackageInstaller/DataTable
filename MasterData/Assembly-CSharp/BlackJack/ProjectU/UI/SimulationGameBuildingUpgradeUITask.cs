@@ -63,7 +63,7 @@ public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("Sim
 	protected override void UpdateDataCache()
 	{
 		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(_1: true);
-		m_gameInfo = GameStaticVar.gamePlayer._0024GYD(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
 	}
 
 	protected override void InitAllUIControllers()
@@ -100,7 +100,7 @@ public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("Sim
 		{
 			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
 		}
-		m_gameInfo = GameStaticVar.gamePlayer._0024GYD(m_entryId);
+		m_gameInfo = GameStaticVar.gamePlayer._0024Eee(m_entryId);
 		m_mainCtrl.UpdateView(m_gameInfo, m_entryId);
 	}
 
@@ -127,7 +127,7 @@ public sealed class SimulationGameBuildingUpgradeUITask(string _1) : UITask("Sim
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024FYD(m_entryId, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Dee(m_entryId, _1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

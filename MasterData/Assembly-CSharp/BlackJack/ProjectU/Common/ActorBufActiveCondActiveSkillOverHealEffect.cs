@@ -9,13 +9,13 @@ public class ActorBufActiveCondActiveSkillOverHealEffect : ActorBufActiveCondBas
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		if (_1 == null || _1._0024al() == null)
 		{
 			return false;
 		}
-		FightCtx fightCtx = _1._0024al()._0024OBC();
+		FightCtx fightCtx = _1._0024al()._0024kgC();
 		if (fightCtx == null)
 		{
 			return false;
@@ -24,13 +24,13 @@ public class ActorBufActiveCondActiveSkillOverHealEffect : ActorBufActiveCondBas
 		{
 			return false;
 		}
-		if (!(fightCtx.ActiveSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase) || actorSkillNormalAttackBase._0024oPC() != SkillDamageType.SkillDamageType_Heal || !actorSkillNormalAttackBase._0024ZNC())
+		if (!(fightCtx.ActiveSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase) || actorSkillNormalAttackBase._0024LuC() != SkillDamageType.SkillDamageType_Heal || !actorSkillNormalAttackBase._0024WsC())
 		{
 			return false;
 		}
 		if (m_conf.CondParam1 == 0)
 		{
-			if (_1._0024al() != actorSkillNormalAttackBase._0024boC())
+			if (_1._0024al() != actorSkillNormalAttackBase._0024ysC())
 			{
 				return false;
 			}
@@ -40,9 +40,9 @@ public class ActorBufActiveCondActiveSkillOverHealEffect : ActorBufActiveCondBas
 				{
 					continue;
 				}
-				foreach (AttackEffectInfo item in activeSkillAttackInfo._0024UyA())
+				foreach (AttackEffectInfo item in activeSkillAttackInfo._0024wyA())
 				{
-					if (item.m_healInfo != null && item.m_healInfo.m_isFromActiveSkill && item.m_healInfo._0024JyA())
+					if (item.m_healInfo != null && item.m_healInfo.m_isFromActiveSkill && item.m_healInfo._0024lyA())
 					{
 						return true;
 					}
@@ -52,7 +52,7 @@ public class ActorBufActiveCondActiveSkillOverHealEffect : ActorBufActiveCondBas
 		}
 		if (m_conf.CondParam1 == 1)
 		{
-			if (!actorSkillNormalAttackBase._0024ZeA().Contains(_1._0024al()))
+			if (!actorSkillNormalAttackBase._0024XeA().Contains(_1._0024al()))
 			{
 				return false;
 			}
@@ -62,9 +62,9 @@ public class ActorBufActiveCondActiveSkillOverHealEffect : ActorBufActiveCondBas
 				{
 					continue;
 				}
-				foreach (AttackEffectInfo item2 in activeSkillAttackInfo2._0024UyA())
+				foreach (AttackEffectInfo item2 in activeSkillAttackInfo2._0024wyA())
 				{
-					if (item2.m_healInfo != null && item2.m_healInfo.m_isFromActiveSkill && item2.m_destActor == _1._0024al() && item2.m_healInfo._0024JyA())
+					if (item2.m_healInfo != null && item2.m_healInfo.m_isFromActiveSkill && item2.m_destActor == _1._0024al() && item2.m_healInfo._0024lyA())
 					{
 						return true;
 					}

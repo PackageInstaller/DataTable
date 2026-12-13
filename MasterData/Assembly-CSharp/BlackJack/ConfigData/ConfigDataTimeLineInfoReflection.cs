@@ -12,7 +12,7 @@ public static class ConfigDataTimeLineInfoReflection
 
 	static ConfigDataTimeLineInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChxDb25maWdEYXRhVGltZUxpbmVJbmZvLnByb3RvEhRCbGFja0phY2suQ29u\n            ZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURlZmlu\n            ZS5wcm90byI1ChZDb25maWdEYXRhVGltZUxpbmVJbmZvEgoKAklEGAIgASgF\n            Eg8KB1Jlc1BhdGgYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChxDb25maWdEYXRhVGltZUxpbmVJbmZvLnByb3RvEhRCbGFja0phY2suQ29u\r\n            ZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURlZmlu\r\n            ZS5wcm90byI1ChZDb25maWdEYXRhVGltZUxpbmVJbmZvEgoKAklEGAIgASgF\r\n            Eg8KB1Jlc1BhdGgYAyABKAliBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

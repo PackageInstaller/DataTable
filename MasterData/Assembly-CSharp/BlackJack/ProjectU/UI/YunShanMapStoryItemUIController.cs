@@ -53,7 +53,7 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 		if (component != null)
 		{
 			component.mDynamicParams = new List<string> { m_areaId.ToString() };
-			component._0024cpb();
+			component._0024Fpb();
 		}
 	}
 
@@ -75,9 +75,9 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 		{
 			m_stateCtrl.SetToUIStateExtra("NewLocation");
 		}
-		bool flag = GameStaticVar.gamePlayer._0024RZD(m_areaId);
-		DateTime dateTime = YunShanBigMapUIUtil.GetActivityInfo()._0024FCe().AddDays(configDataYunShanAreaInfo.DelayDays);
-		dateTime = GameStaticVar.gamePlayer._0024fDD(dateTime);
+		bool flag = GameStaticVar.gamePlayer._0024OFe(m_areaId);
+		DateTime dateTime = YunShanBigMapUIUtil.GetActivityInfo()._0024RIe().AddDays(configDataYunShanAreaInfo.DelayDays);
+		dateTime = GameStaticVar.gamePlayer._0024DID(dateTime);
 		m_isTimeLock = dateTime > GameStaticVar.playerContext.GetCurrServerTime();
 		if (!flag && m_isTimeLock)
 		{
@@ -96,7 +96,7 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 				if (ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(item) != null)
 				{
 					num++;
-					if (GameStaticVar.gamePlayer._0024fAD(curActivityEntryId, item))
+					if (GameStaticVar.gamePlayer._0024DFD(curActivityEntryId, item))
 					{
 						num2++;
 					}
@@ -104,7 +104,7 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 			}
 			m_processText.text = $"{num2}/{num}";
 			m_processBar.fillAmount = (float)num2 * 1f / (float)num;
-			bool flag3 = GameStaticVar.gamePlayer._0024sZD(m_areaId, out var _2);
+			bool flag3 = GameStaticVar.gamePlayer._0024pFe(m_areaId, out var _2);
 			CommonUIStateController rewardStateCtrl = m_rewardStateCtrl;
 			string text;
 			if (flag3)
@@ -120,7 +120,7 @@ public class YunShanMapStoryItemUIController : YunShanMapItemUIController
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			Singleton<RedPointSystem>.Instance._0024Lpb(component.msTreeNodeName, IsNewUnlock ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024ppb(component.msTreeNodeName, IsNewUnlock ? 1 : 0);
 		}
 	}
 

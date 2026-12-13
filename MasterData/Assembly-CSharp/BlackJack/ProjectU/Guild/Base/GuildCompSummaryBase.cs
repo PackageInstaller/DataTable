@@ -21,11 +21,11 @@ public abstract class GuildCompSummaryBase(IGuildCompOwner _1) : GuildCompBase(_
 		{
 			return false;
 		}
-		m_compBasicBase = _0024DG()._0024lXc();
-		m_compMembersBase = _0024DG()._0024LXc();
-		m_compActivityBase = _0024DG()._0024OXc();
-		m_compGuildBattleBase = _0024DG()._0024RXc();
-		_0024OG();
+		m_compBasicBase = _0024eG()._0024hcC();
+		m_compMembersBase = _0024eG()._0024HcC();
+		m_compActivityBase = _0024eG()._0024KcC();
+		m_compGuildBattleBase = _0024eG()._0024NcC();
+		_0024pG();
 		return true;
 	}
 
@@ -38,26 +38,26 @@ public abstract class GuildCompSummaryBase(IGuildCompOwner _1) : GuildCompBase(_
 		return true;
 	}
 
-	public GuildSummaryInfo _0024IXc()
+	public GuildSummaryInfo _0024EcC()
 	{
-		_0024OG();
+		_0024pG();
 		return m_guildSummaryInfo;
 	}
 
-	protected void _0024OG()
+	protected void _0024pG()
 	{
-		m_guildSummaryInfo.GuildId = m_compBasicBase._0024aWc();
-		m_guildSummaryInfo.Announcement = m_compBasicBase._0024bWc();
-		m_guildSummaryInfo.MemberCount = m_compMembersBase._0024Fxc().Count();
-		m_guildSummaryInfo.Chairman = m_compMembersBase._0024Hxc();
-		m_guildSummaryInfo.GuildName = m_compBasicBase._0024AWc();
-		m_guildSummaryInfo.AutoJoin = m_compBasicBase._0024CWc();
-		m_guildSummaryInfo.LastWeekActivities = m_compMembersBase._0024Nxc();
-		m_guildSummaryInfo.Fight = m_compMembersBase._0024oxc();
-		m_guildSummaryInfo.IsMemberFlowFrequently = m_compBasicBase._0024iWc();
-		m_guildSummaryInfo.LastWeekMemberActivity = m_compBasicBase._0024oWc();
-		m_guildSummaryInfo.LastRecruitTime = m_compBasicBase._0024OWc();
-		m_guildSummaryInfo.CompleteExpeditionCount = m_compActivityBase._0024uwc();
-		m_guildSummaryInfo.GuildBattleGradeScore = m_compGuildBattleBase._0024axc();
+		m_guildSummaryInfo.GuildId = m_compBasicBase._0024wAC();
+		m_guildSummaryInfo.Announcement = m_compBasicBase._0024xAC();
+		m_guildSummaryInfo.MemberCount = m_compMembersBase._0024BBC().Count();
+		m_guildSummaryInfo.Chairman = m_compMembersBase._0024DBC();
+		m_guildSummaryInfo.GuildName = m_compBasicBase._0024WAC();
+		m_guildSummaryInfo.AutoJoin = m_compBasicBase._0024YAC();
+		m_guildSummaryInfo.LastWeekActivities = m_compMembersBase._0024JBC();
+		m_guildSummaryInfo.Fight = m_compMembersBase._0024kBC();
+		m_guildSummaryInfo.IsMemberFlowFrequently = m_compBasicBase._0024ebC();
+		m_guildSummaryInfo.LastWeekMemberActivity = m_compBasicBase._0024kbC();
+		m_guildSummaryInfo.LastRecruitTime = m_compBasicBase._0024KbC();
+		m_guildSummaryInfo.CompleteExpeditionCount = m_compActivityBase._0024qAC();
+		m_guildSummaryInfo.GuildBattleGradeScore = m_compGuildBattleBase._0024wbC();
 	}
 }

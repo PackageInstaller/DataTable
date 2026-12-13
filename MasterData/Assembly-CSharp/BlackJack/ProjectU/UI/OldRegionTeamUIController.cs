@@ -197,7 +197,7 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 			return false;
 		}
 		int iD = m_curOldLevelInfo.ID;
-		bool flag = m_playerContext.GamePlayer._0024GTd(iD, out var _, out var _2);
+		bool flag = m_playerContext.GamePlayer._0024Qyd(iD, out var _, out var _2);
 		Debug.Log($"[OldRegionTeamUICtrl] CanShowSweep {flag}, {_2}");
 		return flag;
 	}
@@ -227,11 +227,11 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 
 	private void UpdateLeft()
 	{
-		m_bossNameText.text = ConfigDataUtils._0024kGb(m_curOldLevelInfo.NameStrKey);
+		m_bossNameText.text = ConfigDataUtils._0024MGb(m_curOldLevelInfo.NameStrKey);
 		m_levelText.text = m_curOldLevelInfo.MonsterLevel.ToString();
-		m_partText.text = ConfigDataUtils._0024kGb(CurMonsterInfo.NameStrKey);
+		m_partText.text = ConfigDataUtils._0024MGb(CurMonsterInfo.NameStrKey);
 		int num = ((CurMonsterInfo.StarSkillIdList.Count > 0) ? CurMonsterInfo.StarSkillIdList.get_Item(0) : 0);
-		m_featureText.text = ConfigDataUtils._0024kGb(m_curOldLevelInfo.AttributeDescStrKey);
+		m_featureText.text = ConfigDataUtils._0024MGb(m_curOldLevelInfo.AttributeDescStrKey);
 		if (num != 0)
 		{
 			UpdateSkillIcon(m_button1, num, SkillTypeEnum.PassiveSkill);
@@ -301,7 +301,7 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 
 	private void UpdateTeamGroup()
 	{
-		bool flag = m_playerContext.GamePlayer._0024wUD(m_curOldLevelInfo.ID);
+		bool flag = m_playerContext.GamePlayer._0024Nae(m_curOldLevelInfo.ID);
 		m_costValueText.text = (flag ? m_curOldLevelInfo.EnergySuccess.ToString() : m_curOldLevelInfo.FirstEnergySuccess.ToString());
 	}
 
@@ -309,7 +309,7 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 	{
 		m_itemListPool.Deactive();
 		m_itemdotIns.Deactive();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024wUD(m_curOldLevelInfo.ID) ? m_curOldLevelInfo.DropId : m_curOldLevelInfo.FirstRewardDropId, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024Nae(m_curOldLevelInfo.ID) ? m_curOldLevelInfo.DropId : m_curOldLevelInfo.FirstRewardDropId, out var );
 		for (int i = 0; i < .Count; i++)
 		{
 			bool _2 = false;

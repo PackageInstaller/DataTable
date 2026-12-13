@@ -9,31 +9,31 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterEquipInfo
 {
 	[CompilerGenerated]
-	private int _0024iCA;
+	private int _0024lCA;
 
 	[CompilerGenerated]
-	private CharacterEquipType _0024ICA;
+	private CharacterEquipType _0024LCA;
 
 	[CompilerGenerated]
-	private int _0024jCA;
+	private int _0024mCA;
 
 	[CompilerGenerated]
-	private long _0024JCA;
+	private long _0024MCA;
 
 	[CompilerGenerated]
-	private int _0024kCA;
+	private int _0024nCA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iCA;
+			return _0024lCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iCA = value;
+			_0024lCA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ICA;
+			return _0024LCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ICA = value;
+			_0024LCA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jCA;
+			return _0024mCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jCA = value;
+			_0024mCA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JCA;
+			return _0024MCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JCA = value;
+			_0024MCA = value;
 		}
 	}
 
@@ -84,22 +84,22 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kCA;
+			return _0024nCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kCA = value;
+			_0024nCA = value;
 		}
 	}
 
-	public static CharacterEquipInfo _0024Mgb(int _1, CharacterEquipType _1)
+	public static CharacterEquipInfo _0024pgb(int _1, CharacterEquipType _1)
 	{
 		int equipSectionMax = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).EquipType2Infos.get_Item(_1).GetEquipSectionMax();
 		return new CharacterEquipInfo(_1, _1, equipSectionMax);
 	}
 
-	public static CharacterEquipInfo _0024ngb(CharacterEquipInstanceInfo _1)
+	public static CharacterEquipInfo _0024Pgb(CharacterEquipInstanceInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -127,7 +127,7 @@ public class CharacterEquipInfo
 	{
 	}
 
-	public CharacterEquipInfo _0024Ngb()
+	public CharacterEquipInfo _0024qgb()
 	{
 		return new CharacterEquipInfo(CharId, EquipType)
 		{
@@ -137,7 +137,7 @@ public class CharacterEquipInfo
 		};
 	}
 
-	public Rarity _0024ogb(out int _1)
+	public Rarity _0024Qgb(out int _1)
 	{
 		ConfigDataCharacterEquipInfo configDataCharacterEquipInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId).EquipType2Infos.get_Item(EquipType);
 		Rarity result = Rarity.Rarity_None;

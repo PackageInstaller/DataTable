@@ -9,43 +9,43 @@ public sealed class ActorBufAddAnger4MyAngerSkillImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = _0024iJ();
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			if (item._0024EoC())
+			if (item._0024BSC())
 			{
 				if (num > 0)
 				{
-					m_owner._0024ddC(item._0024foC(), num, false, true);
+					m_owner._0024YhC(item._0024cSC(), num, false, true);
 				}
 				else if (num < 0)
 				{
-					m_owner._0024DdC(item._0024foC(), -num);
+					m_owner._0024zhC(item._0024cSC(), -num);
 				}
 			}
 		}
-		foreach (ActorPassiveSkill item2 in m_owner._0024ydC())
+		foreach (ActorPassiveSkill item2 in m_owner._0024THC())
 		{
-			if (item2._0024EoC())
+			if (item2._0024BSC())
 			{
 				if (num > 0)
 				{
-					m_owner._0024ddC(item2._0024foC(), num, false, true);
+					m_owner._0024YhC(item2._0024cSC(), num, false, true);
 				}
 				else if (num < 0)
 				{
-					m_owner._0024DdC(item2._0024foC(), -num);
+					m_owner._0024zhC(item2._0024cSC(), -num);
 				}
 			}
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
 	private int _0024iJ()

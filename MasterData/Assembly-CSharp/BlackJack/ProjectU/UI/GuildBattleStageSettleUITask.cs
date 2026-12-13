@@ -177,7 +177,7 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_isFinalRank = false;
-		IGuild guild = m_playerContext.GamePlayer._0024HSd();
+		IGuild guild = m_playerContext.GamePlayer._0024mxd();
 		GuildBattleEntityScoreInfo guildBattleEntityScoreInfo = guild?.GetGuildBattleEntityDynamicInfo().ScoreInfo;
 		int defendDistance = guildBattleEntityScoreInfo?.LastBattleStageDistanceAddByFormation ?? 0;
 		int num = guildBattleEntityScoreInfo?.LastBattleStageRank ?? 0;
@@ -186,7 +186,7 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 			m_isFinalRank = true;
 			num = 1;
 			using List<GuildBattleEntityGroupInfo.EntitySummary>.Enumerator enumerator = GuildBattleUtil.GetGuildBattleRankList(_1: true).GetEnumerator();
-			while (enumerator.MoveNext() && enumerator.Current.GuildId != guild._0024aWc())
+			while (enumerator.MoveNext() && enumerator.Current.GuildId != guild._0024wAC())
 			{
 				num++;
 			}

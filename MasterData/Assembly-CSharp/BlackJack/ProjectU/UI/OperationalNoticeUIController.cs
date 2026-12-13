@@ -82,11 +82,11 @@ public class OperationalNoticeUIController : UIControllerBase
 		m_descText.SetActiveSafely(_1);
 		LBShareOperationalActivityBase notice = OperationalNoticeUtil.GetNotice(_1);
 		string timeStr = OperateActivityUIUtil.GetTimeStr(notice);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 		string text = timeStr;
 		if (notice != null)
 		{
-			DateTime dateTime = notice._0024FCe();
+			DateTime dateTime = notice._0024RIe();
 			text = string.Format(format, dateTime.Month, dateTime.Day);
 		}
 		if (null != m_timeText)

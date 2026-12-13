@@ -191,7 +191,7 @@ public class BattlePassUIController : UIControllerBase
 
 	private void UpdateRemainTime()
 	{
-		TimeSpan timeSpan = PlayerContext.GamePlayer._0024eTD(m_battlePassInfo.ActivityId)._0024gCe() - PlayerContext.GetCurrServerTime();
+		TimeSpan timeSpan = PlayerContext.GamePlayer._0024VYD(m_battlePassInfo.ActivityId)._0024sIe() - PlayerContext.GetCurrServerTime();
 		m_remainTimeText.text = BattlePassUtil.TimeSpanToString(timeSpan);
 	}
 
@@ -213,7 +213,7 @@ public class BattlePassUIController : UIControllerBase
 		m_normalRewardIconCtrl.UpdateIcon(m_battlePassInfo.NameStrKey, m_battlePassInfo.FreeActivationIcon);
 		if (configDataBattlePassActivationShowInfo != null)
 		{
-			m_premiumRewardIconCtrl.UpdateIcon(configDataBattlePassActivationShowInfo.NameStrKey, configDataBattlePassActivationShowInfo.Icon, !PlayerContext.GamePlayer._0024RED());
+			m_premiumRewardIconCtrl.UpdateIcon(configDataBattlePassActivationShowInfo.NameStrKey, configDataBattlePassActivationShowInfo.Icon, !PlayerContext.GamePlayer._0024qJD());
 		}
 		int num = (_1 ? Math.Min(Math.Max(0, _1 - 2), m_levelInfoList.Count - 5) : m_scrollRect.StartItemIndex);
 		m_scrollRect.totalCount = m_levelInfoList.Count - 1;

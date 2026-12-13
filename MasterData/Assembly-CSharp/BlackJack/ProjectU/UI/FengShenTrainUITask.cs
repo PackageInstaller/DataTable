@@ -165,9 +165,9 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_roundInfo = GameStaticVar.gamePlayer._0024fRd();
+			m_roundInfo = GameStaticVar.gamePlayer._0024jwd();
 			m_trainInfo = FengShenEventUtil.GetTrainingInfo();
-			m_scheduleTrainInfo = m_trainInfo._0024BHb();
+			m_scheduleTrainInfo = m_trainInfo._0024eHb();
 			m_trainCommandInfoList.Clear();
 			m_rewardCommandInfoList.Clear();
 			foreach (FengShenTrainingInstructionInfo instructionInfo in m_trainInfo.InstructionInfos)
@@ -246,7 +246,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		{
 			for (int num = 0; num < m_scheduleTrainInfo.ExecInstructionInfos.Count; num++)
 			{
-				FengShenTrainingEffectMultipleResultInfo fengShenTrainingEffectMultipleResultInfo = GameStaticVar.gamePlayer._0024MRd(m_scheduleTrainInfo, m_scheduleTrainInfo.ExecInstructionInfos.get_Item(num));
+				FengShenTrainingEffectMultipleResultInfo fengShenTrainingEffectMultipleResultInfo = GameStaticVar.gamePlayer._0024Qwd(m_scheduleTrainInfo, m_scheduleTrainInfo.ExecInstructionInfos.get_Item(num));
 				foreach (FengShenTrainingPropertyInfo propertyValue in ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(m_scheduleTrainInfo.ExecInstructionInfos.get_Item(num).Id).PropertyValueList)
 				{
 					int num2 = ((fengShenTrainingEffectMultipleResultInfo != null && fengShenTrainingEffectMultipleResultInfo.FixedPropertyValue.ContainsKey(propertyValue.Key)) ? fengShenTrainingEffectMultipleResultInfo.FixedPropertyValue.get_Item(propertyValue.Key) : 0);
@@ -290,7 +290,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 			FengShenTrainingEffectMultipleResultInfo fengShenTrainingEffectMultipleResultInfo2 = null;
 			foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in m_scheduleTrainInfo.ExecInstructionInfos)
 			{
-				fengShenTrainingEffectMultipleResultInfo2 = GameStaticVar.gamePlayer._0024MRd(m_scheduleTrainInfo, execInstructionInfo);
+				fengShenTrainingEffectMultipleResultInfo2 = GameStaticVar.gamePlayer._0024Qwd(m_scheduleTrainInfo, execInstructionInfo);
 			}
 			foreach (FengShenTrainingPropertyInfo propertyValue2 in ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(trainCommandInfo.Id).PropertyValueList)
 			{
@@ -412,7 +412,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTrainScheduleFillTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTrainScheduleFillTip));
 		}
 	}
 

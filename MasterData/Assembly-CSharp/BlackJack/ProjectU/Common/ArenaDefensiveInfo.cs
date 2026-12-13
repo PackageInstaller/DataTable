@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaDefensiveInfo
 {
 	[CompilerGenerated]
-	private int _0024bY;
+	private int _0024eY;
 
 	[CompilerGenerated]
-	private int _0024BY;
+	private int _0024EY;
 
 	public List<ArenaPlayerCharActionInfo> CharActionInfos = new List<ArenaPlayerCharActionInfo>();
 
@@ -19,12 +19,12 @@ public class ArenaDefensiveInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bY;
+			return _0024eY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bY = value;
+			_0024eY = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class ArenaDefensiveInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BY;
+			return _0024EY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BY = value;
+			_0024EY = value;
 		}
 	}
 

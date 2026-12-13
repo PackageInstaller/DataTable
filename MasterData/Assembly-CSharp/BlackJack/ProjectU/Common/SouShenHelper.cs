@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class SouShenHelper
 {
-	public static int _0024vLb(int _1)
+	public static int _0024YLb(int _1)
 	{
 		ConfigDataSouShenEffectInfo configDataSouShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenEffectInfo(_1);
 		if (configDataSouShenEffectInfo == null)
@@ -20,17 +20,17 @@ public static class SouShenHelper
 		return 0;
 	}
 
-	public static bool _0024VLb(int _1)
+	public static bool _0024zLb(int _1)
 	{
 		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(_1);
 		if (configDataSouShenSpellCardInfo == null || configDataSouShenSpellCardInfo.UseCardSelectCond)
 		{
 			return false;
 		}
-		return _0024wLb(configDataSouShenSpellCardInfo.CardEffects);
+		return _0024ZLb(configDataSouShenSpellCardInfo.CardEffects);
 	}
 
-	public static bool _0024wLb(IEnumerable<int> _1)
+	public static bool _0024ZLb(IEnumerable<int> _1)
 	{
 		foreach (int item in _1)
 		{
@@ -47,7 +47,7 @@ public static class SouShenHelper
 		return false;
 	}
 
-	public static List<ConfigDataSouShenCardInfo> _0024WLb(Predicate<ConfigDataSouShenCardInfo> _1)
+	public static List<ConfigDataSouShenCardInfo> _0024amb(Predicate<ConfigDataSouShenCardInfo> _1)
 	{
 		List<ConfigDataSouShenCardInfo> list = new List<ConfigDataSouShenCardInfo>();
 		foreach (KeyValuePair<int, ConfigDataSouShenCardInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSouShenCardInfo())

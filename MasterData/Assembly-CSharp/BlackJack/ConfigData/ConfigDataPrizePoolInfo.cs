@@ -158,7 +158,7 @@ public sealed class ConfigDataPrizePoolInfo : IMessage<ConfigDataPrizePoolInfo>,
 		}
 	}
 
-	public string Remark => ConfigDataUtils._0024kGb(RemarkStrKey);
+	public string Remark => ConfigDataUtils._0024MGb(RemarkStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPrizePoolInfo()

@@ -26,13 +26,13 @@ public class GuideTriggerCharacterListDetailPanelChanged : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024nNb<CharacterListMode>(EventID.CharacterListPanelChangeMode, OnChangeMode);
+		Singleton<EventManager>.Instance._0024QNb<CharacterListMode>(EventID.CharacterListPanelChangeMode, OnChangeMode);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024PNb<CharacterListMode>(EventID.CharacterListPanelChangeMode, OnChangeMode);
+		Singleton<EventManager>.Instance._0024tNb<CharacterListMode>(EventID.CharacterListPanelChangeMode, OnChangeMode);
 	}
 
 	private void OnChangeMode(CharacterListMode _1)

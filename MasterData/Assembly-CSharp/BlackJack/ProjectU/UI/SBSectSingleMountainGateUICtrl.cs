@@ -162,7 +162,7 @@ public class SBSectSingleMountainGateUICtrl : UIControllerBase
 		if (_1.Id == 1)
 		{
 			m_singleFlagStateObj.SetActiveSafely(_1: true);
-			SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+			SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 			HashSet<int> hashSet = (sBSectChallengeInfo.CityChallengeInfos.ContainsKey(_1.Id) ? sBSectChallengeInfo.CityChallengeInfos.get_Item(_1.Id).GainAchievements : new HashSet<int>());
 			if (m_flagStates != null)
 			{
@@ -190,8 +190,8 @@ public class SBSectSingleMountainGateUICtrl : UIControllerBase
 	{
 		if (m_rdComp != null)
 		{
-			m_rdComp._0024dpb(0, _1.Id.ToString());
-			m_rdComp._0024cpb();
+			m_rdComp._0024Gpb(0, _1.Id.ToString());
+			m_rdComp._0024Fpb();
 		}
 	}
 

@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufTriggerableWhenDetachBuf
 {
-	void _0024yFC(ActorBufBase _1);
+	void _0024UkC(ActorBufBase _1);
 }

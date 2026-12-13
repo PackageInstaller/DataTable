@@ -57,8 +57,8 @@ public class RiftReviewMissionItemUIController : UIControllerBase
 
 	public void UpdateView(ConfigDataMissionInfo _1)
 	{
-		m_achievementTitleText.text = ConfigDataUtils._0024kGb(_1.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_achievementTitleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		m_missionInfo = _1;
 		m_missionID = _1.ID;
 		UpdateUIState(_1);
@@ -91,7 +91,7 @@ public class RiftReviewMissionItemUIController : UIControllerBase
 	{
 		if (_1.m_missionState == MissionStateEnum.IsCompleted)
 		{
-			int num = _1._0024Pjb(0);
+			int num = _1._0024tjb(0);
 			ShowProgress(num, num);
 			m_uiStateController.SetToUIStateExtra("Done", true);
 			return;

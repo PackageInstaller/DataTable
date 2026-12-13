@@ -10,45 +10,60 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (_0024aT() == 2)
+		if (_0024Zt() == 2)
 		{
-			_0024Ut();
+			_0024ut();
 		}
-		m_owner._0024bab();
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupStart);
-		_0024CT();
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-		m_owner._0024bab();
-		((IBattleActorCompOwner)m_owner)._0024tNC()._0024iZC();
+		m_owner._0024Cab();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
+		_0024cT();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+		m_owner._0024Cab();
+		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
 	}
 
-	private int _0024CT()
+	private int _0024cT()
 	{
 		int num = 0;
-		int num2 = _0024OiC();
-		if (_0024TiC() != 0)
+		int num2 = _0024lMC();
+		if (_0024qMC() != 0)
 		{
-			int num3 = _0024DT(_0024TiC());
+			int num3 = _0024dT(_0024qMC());
 			num += num3;
 			num2 -= num3;
 		}
 		if (num2 > 0)
 		{
-			int num4 = _0024dT(num2);
+			int num4 = _0024CT(num2);
 			num += num4;
+		}
+		return num;
+	}
+
+	private int _0024CT(int _1)
+	{
+		List<BattleGrid> list = _0024PMC();
+		int num = 0;
+		for (int i = 1; i <= _1; i++)
+		{
+			if (!_0024kMC(list))
+			{
+				break;
+			}
+			num++;
 		}
 		return num;
 	}
 
 	private int _0024dT(int _1)
 	{
-		List<BattleGrid> list = _0024tiC();
+		List<BattleGrid> list = _0024DT();
 		int num = 0;
 		for (int i = 1; i <= _1; i++)
 		{
-			if (!_0024NiC(list))
+			if (!_0024kMC(list))
 			{
 				break;
 			}
@@ -57,30 +72,15 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 		return num;
 	}
 
-	private int _0024DT(int _1)
+	protected virtual List<BattleGrid> _0024PMC()
 	{
-		List<BattleGrid> list = _0024eT();
-		int num = 0;
-		for (int i = 1; i <= _1; i++)
-		{
-			if (!_0024NiC(list))
-			{
-				break;
-			}
-			num++;
-		}
-		return num;
+		return SkillFormHelper._0024ay(_0024El(), m_owner._0024SFC(), m_owner._0024LFC(), _0024ET()) as List<BattleGrid>;
 	}
 
-	protected virtual List<BattleGrid> _0024tiC()
+	private List<BattleGrid> _0024DT()
 	{
-		return SkillFormHelper._0024Ay(_0024El(), m_owner._0024WbC(), m_owner._0024PbC(), _0024fT()) as List<BattleGrid>;
-	}
-
-	private List<BattleGrid> _0024eT()
-	{
-		List<BattleGrid> list = SkillFormHelper._0024Ay(_0024El(), m_owner._0024WbC(), m_owner._0024PbC(), _0024fT()) as List<BattleGrid>;
-		List<BattleGrid> list2 = _0024ET();
+		List<BattleGrid> list = SkillFormHelper._0024ay(_0024El(), m_owner._0024SFC(), m_owner._0024LFC(), _0024ET()) as List<BattleGrid>;
+		List<BattleGrid> list2 = _0024eT();
 		List<BattleGrid> list3 = new List<BattleGrid>();
 		if (list != null)
 		{
@@ -95,13 +95,13 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 		return list3;
 	}
 
-	private List<BattleGrid> _0024ET()
+	private List<BattleGrid> _0024eT()
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		List<BattleGrid> list2 = new List<BattleGrid>();
-		foreach (BattleActorChar item in _0024El()._0024NqC())
+		foreach (BattleActorChar item in _0024El()._0024qUC())
 		{
-			if (!BattleTeamTypeRelationship._0024FyA(m_owner, item) && SkillFormHelper._0024Ay(_0024El(), item._0024WbC(), null, 2) is List<BattleGrid> { Count: >0 } list3)
+			if (!BattleTeamTypeRelationship._0024hyA(m_owner, item) && SkillFormHelper._0024ay(_0024El(), item._0024SFC(), null, 2) is List<BattleGrid> { Count: >0 } list3)
 			{
 				list2.AddRange(list3);
 			}
@@ -116,12 +116,12 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 		return list;
 	}
 
-	protected int _0024fT()
+	protected int _0024ET()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected virtual int _0024TiC()
+	protected virtual int _0024qMC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}

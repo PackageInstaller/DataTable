@@ -112,7 +112,7 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 				list.Add(item.Value);
 			}
 		}
-		IDictionary<int, DateTime> unlockedList = GameStaticVar.gamePlayer._0024seD();
+		IDictionary<int, DateTime> unlockedList = GameStaticVar.gamePlayer._0024QjD();
 		list.Sort((ConfigDataBadgeInfo configDataBadgeInfo, ConfigDataBadgeInfo configDataBadgeInfo2) =>
 		{
 			if (unlockedList.ContainsKey(configDataBadgeInfo.ID) == unlockedList.ContainsKey(configDataBadgeInfo2.ID))
@@ -146,20 +146,20 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 		if (_1 != null)
 		{
 			m_rightGroup.SetToUIStateExtra("Normal");
-			m_badgeTitleText.text = ConfigDataUtils._0024kGb(_1.BadgeInfo.NameStrKey);
-			m_badgeDescriptionText.text = ConfigDataUtils._0024kGb(_1.BadgeInfo.DescStrKey);
-			m_badgeAccessText.text = ConfigDataUtils._0024kGb(_1.BadgeInfo.SourceStrKey);
+			m_badgeTitleText.text = ConfigDataUtils._0024MGb(_1.BadgeInfo.NameStrKey);
+			m_badgeDescriptionText.text = ConfigDataUtils._0024MGb(_1.BadgeInfo.DescStrKey);
+			m_badgeAccessText.text = ConfigDataUtils._0024MGb(_1.BadgeInfo.SourceStrKey);
 			UIUtility.SetPlayerBadge(m_badgeIconImage, _1.BadgeInfo.ID);
-			if (GameStaticVar.gamePlayer._0024seD().ContainsKey(_1.BadgeInfo.ID))
+			if (GameStaticVar.gamePlayer._0024QjD().ContainsKey(_1.BadgeInfo.ID))
 			{
 				m_badgeNotGotObj.SetActiveSafely(_1: false);
 				m_badgeGotObj.SetActiveSafely(_1: true);
-				m_badgeGotDateText.text = UIUtility.DateTimeToString(GameStaticVar.gamePlayer._0024seD().get_Item(_1.BadgeInfo.ID));
-				if (GameStaticVar.gamePlayer._0024pSD().EquipBadges.get_Item(_1).Key == _1.BadgeInfo.ID)
+				m_badgeGotDateText.text = UIUtility.DateTimeToString(GameStaticVar.gamePlayer._0024QjD().get_Item(_1.BadgeInfo.ID));
+				if (GameStaticVar.gamePlayer._0024GyD().EquipBadges.get_Item(_1).Key == _1.BadgeInfo.ID)
 				{
 					UpdateButton(ButtonType.TakeOff);
 				}
-				else if (!GameStaticVar.gamePlayer._0024pSD().EquipBadges.Exists((KeyValuePair<int, DateTime> keyValuePair) => keyValuePair.Key == _1.BadgeInfo.ID))
+				else if (!GameStaticVar.gamePlayer._0024GyD().EquipBadges.Exists((KeyValuePair<int, DateTime> keyValuePair) => keyValuePair.Key == _1.BadgeInfo.ID))
 				{
 					UpdateButton(ButtonType.Equip);
 				}

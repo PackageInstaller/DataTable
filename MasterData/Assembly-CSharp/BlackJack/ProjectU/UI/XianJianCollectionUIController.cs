@@ -108,14 +108,14 @@ public class XianJianCollectionUIController : UIControllerBase
 		ResetScrollRectPos();
 		if (configDataItemInfo != null)
 		{
-			m_detailItemNameText.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
-			m_detailItemDesText.text = ConfigDataUtils._0024kGb(configDataCollectionInfo.DescStrKey);
+			m_detailItemNameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+			m_detailItemDesText.text = ConfigDataUtils._0024MGb(configDataCollectionInfo.DescStrKey);
 			m_detailItemImage.SetActiveSafely(_1: true);
 			m_detailItemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_detailItemGetPathInfoText.text = ConfigDataUtils._0024kGb(configDataCollectionInfo.GetPathStrKey);
+			m_detailItemGetPathInfoText.text = ConfigDataUtils._0024MGb(configDataCollectionInfo.GetPathStrKey);
 			ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(configDataCollectionInfo.Reward);
 			int _2 = 0;
-			if (PlayerContext.GamePlayer._0024rbD(_1, out _2) && configDataDropGroupInfo != null)
+			if (PlayerContext.GamePlayer._0024PgD(_1, out _2) && configDataDropGroupInfo != null)
 			{
 				ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(configDataDropGroupInfo.ConstantDropIds.get_Item(0)).DropRewards.get_Item(0);
 				ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);

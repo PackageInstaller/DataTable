@@ -58,9 +58,9 @@ public class GuildBattleReportBattleItemController : ScrollItemBaseUIController
 			}
 			if (m_reportInfo.BattleType == GuildBattleReportBattleType.GuildAttack)
 			{
-				return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleReplayGuildName), m_reportInfo.DefenderGuildName);
+				return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReplayGuildName), m_reportInfo.DefenderGuildName);
 			}
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleReplayPVEName);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReplayPVEName);
 		}
 	}
 
@@ -81,7 +81,7 @@ public class GuildBattleReportBattleItemController : ScrollItemBaseUIController
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024kGb(configDataBattleSceneInfo.SceneNameStrKey);
+			return ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
 		}
 	}
 

@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, IGamePlayerCompSelectWishJewelryBase, IGamePlayerComp, IGamePlayerSelectWishJewelryBase
 {
-	private ISelectWishJewelryDataContainerBase _0024oLb;
+	private ISelectWishJewelryDataContainerBase _0024Oob;
 
 	protected GamePlayerCompBagBase m_compBagBase;
 
@@ -34,22 +34,22 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		{
 			return false;
 		}
-		_0024oLb = _0024kPB()._0024mmd();
-		m_compBagBase = _0024kPB()._0024ikD<GamePlayerCompBagBase>("Bag");
-		m_compBasicBase = _0024kPB()._0024ikD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024Oob = _0024fQB()._0024pQd();
+		m_compBagBase = _0024fQB()._0024ypD<GamePlayerCompBagBase>("Bag");
+		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
 		return true;
 	}
 
-	public ConfigDataWishJewelryOperationalInfo _0024cXD(int _1)
+	public ConfigDataWishJewelryOperationalInfo _0024ade(int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compActivityBase._0024ETD(_1, ActivtyOpenLimitFlag.InOperation);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compActivityBase._0024wYD(_1, ActivtyOpenLimitFlag.InOperation);
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024ECe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
 		if (configDataOperationalActivityInfo.OperationalActivityParms.Count != 1)
 		{
 			return null;
@@ -58,9 +58,9 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		return ConfigDataLoader.Instance.GetConfigDataWishJewelryOperationalInfo(p);
 	}
 
-	public bool _0024CXD(int _1, int _1)
+	public bool _0024Ade(int _1, int _1)
 	{
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = _0024cXD(_1);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = _0024ade(_1);
 		if (configDataWishJewelryOperationalInfo == null)
 		{
 			return false;
@@ -76,7 +76,7 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		}
 		foreach (PoolUnlockInfo unlockCondition in configDataWishJewelryPoolInfo.UnlockConditions)
 		{
-			WishJewelryPoolInfo wishJewelryPoolInfo = _0024oLb._0024iYe(unlockCondition.PoolId);
+			WishJewelryPoolInfo wishJewelryPoolInfo = _0024Oob._0024QfE(unlockCondition.PoolId);
 			if (wishJewelryPoolInfo == null)
 			{
 				return false;
@@ -89,13 +89,13 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		return true;
 	}
 
-	public bool _0024dXD(int _1)
+	public bool _0024bde(int _1)
 	{
-		if (!_0024bdc(_1))
+		if (!_0024AFc(_1))
 		{
 			return false;
 		}
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024oLb._0024iYe(_1);
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024Oob._0024QfE(_1);
 		if (wishJewelryPoolInfo == null || wishJewelryPoolInfo.Config == null)
 		{
 			return true;
@@ -103,9 +103,9 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		return wishJewelryPoolInfo.CurTrackItemId <= 0;
 	}
 
-	private bool _0024bdc(int _1)
+	private bool _0024AFc(int _1)
 	{
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024oLb._0024iYe(_1);
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024Oob._0024QfE(_1);
 		if (wishJewelryPoolInfo == null || wishJewelryPoolInfo.Config == null)
 		{
 			return true;
@@ -121,26 +121,26 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		return false;
 	}
 
-	public WishJewelryPoolInfo _0024DXD(int _1)
+	public WishJewelryPoolInfo _0024Bde(int _1)
 	{
-		return _0024oLb._0024iYe(_1);
+		return _0024Oob._0024QfE(_1);
 	}
 
-	public bool _0024eXD(int _1, int _1, bool _1, out int _1)
+	public bool _0024cde(int _1, int _1, bool _1, out int _1)
 	{
 		_1 = 0;
-		if (!(m_compActivityBase._0024ETD(_1, ActivtyOpenLimitFlag.InOperation) is ILBSelectWishJewelryOperationalActivityBase iLBSelectWishJewelryOperationalActivityBase))
+		if (!(m_compActivityBase._0024wYD(_1, ActivtyOpenLimitFlag.InOperation) is ILBSelectWishJewelryOperationalActivityBase iLBSelectWishJewelryOperationalActivityBase))
 		{
 			_1 = 6907;
 			return false;
 		}
-		if (!_0024CXD(_1, _1))
+		if (!_0024Ade(_1, _1))
 		{
 			_1 = 15201;
 			return false;
 		}
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024oLb._0024iYe(_1, _1: true);
-		if (_0024dXD(_1))
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024Oob._0024QfE(_1, _1: true);
+		if (_0024bde(_1))
 		{
 			_1 = 15204;
 			return false;
@@ -150,19 +150,19 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 			_1 = 15203;
 			return false;
 		}
-		_0024Bdc(iLBSelectWishJewelryOperationalActivityBase, _1, _1, out var _2, out var _);
+		_0024bFc(iLBSelectWishJewelryOperationalActivityBase, _1, _1, out var _2, out var _);
 		int num = (_1 ? 1 : 5);
 		if (_2 < num)
 		{
 			_1 = 15202;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		if (m_compBagBase._0024scD(BagType.BagType_EnchantmentScroll))
+		if (m_compBagBase._0024QhD(BagType.BagType_EnchantmentScroll))
 		{
 			_1 = 3018;
 			return false;
@@ -170,12 +170,12 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		return true;
 	}
 
-	protected List<ItemInfo> _0024Bdc(ILBSelectWishJewelryOperationalActivityBase _1, int _1, bool _1, out int _1, out int _1)
+	protected List<ItemInfo> _0024bFc(ILBSelectWishJewelryOperationalActivityBase _1, int _1, bool _1, out int _1, out int _1)
 	{
 		_1 = 0;
 		_1 = 0;
 		List<ItemInfo> list = new List<ItemInfo>();
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024oLb._0024iYe(_1);
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024Oob._0024QfE(_1);
 		if (wishJewelryPoolInfo == null || wishJewelryPoolInfo.Config == null || _1 == null)
 		{
 			return list;
@@ -186,7 +186,7 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(singleConsumeItem.ItemId);
 			if (configDataItemInfo != null && singleConsumeItem.Count > 0)
 			{
-				int num2 = (int)m_compBagBase._0024FCD(configDataItemInfo.ID);
+				int num2 = (int)m_compBagBase._0024eHD(configDataItemInfo.ID);
 				num = ((num != -1) ? Math.Min(num, num2 / singleConsumeItem.Count) : (num2 / singleConsumeItem.Count));
 			}
 		}
@@ -220,8 +220,8 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		int num4 = num3 - num;
 		if (num4 > 0)
 		{
-			ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = _0024cXD(_1._0024dCe());
-			int val = configDataWishJewelryOperationalInfo.ExtSelectTimeMax - _1._0024VCe();
+			ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = _0024ade(_1._0024pIe());
+			int val = configDataWishJewelryOperationalInfo.ExtSelectTimeMax - _1._0024Hje();
 			num4 = Math.Min(num4, val);
 			if (num4 > 0)
 			{
@@ -230,7 +230,7 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 					ConfigDataItemInfo configDataItemInfo3 = ConfigDataLoader.Instance.GetConfigDataItemInfo(singleExtConsumeItem.ItemId);
 					if (configDataItemInfo3 != null && singleExtConsumeItem.Count > 0)
 					{
-						int num5 = (int)m_compBagBase._0024FCD(configDataItemInfo3.ID);
+						int num5 = (int)m_compBagBase._0024eHD(configDataItemInfo3.ID);
 						num4 = Math.Min(num4, num5 / singleExtConsumeItem.Count);
 					}
 				}
@@ -258,21 +258,21 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		return list;
 	}
 
-	public bool _0024EXD(int _1, int _1, int _1, out int _1)
+	public bool _0024Cde(int _1, int _1, int _1, out int _1)
 	{
 		_1 = 0;
-		if (m_compActivityBase._0024ETD(_1, ActivtyOpenLimitFlag.InOperation) == null)
+		if (m_compActivityBase._0024wYD(_1, ActivtyOpenLimitFlag.InOperation) == null)
 		{
 			_1 = 6907;
 			return false;
 		}
-		if (!_0024CXD(_1, _1))
+		if (!_0024Ade(_1, _1))
 		{
 			_1 = 15201;
 			return false;
 		}
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024oLb._0024iYe(_1, _1: true);
-		if (!_0024bdc(_1))
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024Oob._0024QfE(_1, _1: true);
+		if (!_0024AFc(_1))
 		{
 			_1 = 15205;
 			return false;
@@ -301,8 +301,8 @@ public abstract class GamePlayerCompSelectWishJewelryBase : GamePlayerCompBase, 
 		return true;
 	}
 
-	protected void _0024cdc(int _1, int _1)
+	protected void _0024BFc(int _1, int _1)
 	{
-		_0024oLb._0024IYe(_1, _1);
+		_0024Oob._0024rfE(_1, _1);
 	}
 }

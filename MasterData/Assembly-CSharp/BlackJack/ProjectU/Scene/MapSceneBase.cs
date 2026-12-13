@@ -223,13 +223,13 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		}
 		if (LightProbes[(uint)_1] != null)
 		{
-			LightProbes[(uint)_1]._0024pob();
+			LightProbes[(uint)_1]._0024Sob();
 		}
 		else
 		{
-			LightProbeBaker._0024qob();
+			LightProbeBaker._0024Tob();
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.Change_BattleScene, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Change_BattleScene, _1);
 		m_currentScene = _1;
 	}
 
@@ -461,7 +461,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 			SceneFogOfWarHandler.ShowOrHideFogOfWar(BattleStaticVar.HasPveWarFog);
 			if (BattleStaticVar.HasPveWarFog)
 			{
-				SceneFogOfWarHandler.UpdateFogOfWar(Singleton<BattleManager>.Instance.mainBattle._0024HYC(), _1: true);
+				SceneFogOfWarHandler.UpdateFogOfWar(Singleton<BattleManager>.Instance.mainBattle._0024Jdd(), _1: true);
 			}
 		}
 		if (m_newCharacterManager == null)

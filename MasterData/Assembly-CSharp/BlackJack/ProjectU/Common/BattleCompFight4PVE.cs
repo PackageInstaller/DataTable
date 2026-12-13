@@ -12,9 +12,9 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 	[CompilerGenerated]
 	private sealed class _003COnBattleCampActionStartingEnd_003Ed__4 : IEnumerator<object>, IEnumerator, IDisposable
 	{
-		private int _0024vS;
+		private int _0024zS;
 
-		private object _0024VS;
+		private object _0024ZS;
 
 		public BattleCompFight4PVE _003C_003E4__this;
 
@@ -23,7 +23,7 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 			[DebuggerHidden]
 			get
 			{
-				return _0024VS;
+				return _0024ZS;
 			}
 		}
 
@@ -32,43 +32,43 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 			[DebuggerHidden]
 			get
 			{
-				return _0024VS;
+				return _0024ZS;
 			}
 		}
 
 		[DebuggerHidden]
 		public _003COnBattleCampActionStartingEnd_003Ed__4(int _1)
 		{
-			_0024vS = _1;
+			_0024zS = _1;
 		}
 
 		[DebuggerHidden]
-		private void _0024yTC()
+		private void _0024aYC()
 		{
 		}
 
 		void IDisposable.Dispose()
 		{
-			//ILSpy generated this explicit interface implementation from .override directive in $yTC
-			this._0024yTC();
+			//ILSpy generated this explicit interface implementation from .override directive in $aYC
+			this._0024aYC();
 		}
 
 		private bool MoveNext()
 		{
-			int num = _0024vS;
+			int num = _0024zS;
 			BattleCompFight4PVE battleCompFight4PVE = _003C_003E4__this;
 			switch (num)
 			{
 			default:
 				return false;
 			case 0:
-				_0024vS = -1;
+				_0024zS = -1;
 				battleCompFight4PVE.m_state = BattleFightState.InCampAction;
-				_0024VS = null;
-				_0024vS = 1;
+				_0024ZS = null;
+				_0024zS = 1;
 				return true;
 			case 1:
-				_0024vS = -1;
+				_0024zS = -1;
 				return false;
 			}
 		}
@@ -80,15 +80,15 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 		}
 
 		[DebuggerHidden]
-		private void _0024zTC()
+		private void _0024bYC()
 		{
 			throw new NotSupportedException();
 		}
 
 		void IEnumerator.Reset()
 		{
-			//ILSpy generated this explicit interface implementation from .override directive in $zTC
-			this._0024zTC();
+			//ILSpy generated this explicit interface implementation from .override directive in $bYC
+			this._0024bYC();
 		}
 	}
 
@@ -97,23 +97,23 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 	{
 	}
 
-	protected override void _0024rTC(uint _1)
+	protected override void _0024tyC(uint _1)
 	{
 		switch (m_state)
 		{
 		case BattleFightState.Starting:
 			m_corutineHelper.StartCorutine([IteratorStateMachine(typeof(BattleCompFightBase._003COnBattleStartingEnd_003Ed__144))] () =>
 			{
-				_0024qvC();
-				_0024NQA();
+				_0024sZC();
+				_0024qQA();
 				yield return null;
-				yield return _0024PvC(_1: true);
+				yield return _0024RZC(_1: true);
 			});
 			break;
 		case BattleFightState.BattleTurnStarting:
 			m_corutineHelper.StartCorutine([IteratorStateMachine(typeof(BattleCompFightBase._003COnBattleTurnStartingEnd_003Ed__150))] () =>
 			{
-				_0024oQA(m_battleTurnCount);
+				_0024QQA(m_battleTurnCount);
 				yield return null;
 			});
 			break;
@@ -125,58 +125,58 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 			});
 			break;
 		case BattleFightState.InCampAction:
-			if (m_battleCompReferee._0024jVC())
+			if (m_battleCompReferee._0024lad())
 			{
 				m_state = BattleFightState.BattleEnding;
 			}
-			else if (_0024FUC())
+			else if (_0024HzC())
 			{
 				if (m_fightCmdQueue.Count > 0)
 				{
-					if (!_0024HQA())
+					if (!_0024kQA())
 					{
-						DebugUtility._0024Pdb("BattleCompFight4PVE::TickFightCmd fail");
+						DebugUtility._0024rdb("BattleCompFight4PVE::TickFightCmd fail");
 					}
 				}
 				else if (m_currInTurnTeam != null && m_currInTurnTeam is BattleTeamPlayer)
 				{
 					m_playerTeamInputDuration += _1;
-					if (_0024eOA())
+					if (_0024GOA())
 					{
-						_0024sTC(_1);
+						_0024uyC(_1);
 					}
 				}
 			}
 			else
 			{
-				m_corutineHelper.StartCorutine(_0024DOA(_1));
+				m_corutineHelper.StartCorutine(_0024gOA(_1));
 			}
 			break;
 		case BattleFightState.BattleTurnEnding:
 			m_corutineHelper.StartCorutine([IteratorStateMachine(typeof(BattleCompFightBase._003COnBattleTurnEndingEnd_003Ed__153))] () =>
 			{
-				_0024oUC().CurStage = BattleActionStage.BattleTurnEnd;
-				_0024mQA((BattleTeamBase battleTeamBase) =>
+				_0024qzC().CurStage = BattleActionStage.BattleTurnEnd;
+				_0024OQA((BattleTeamBase battleTeamBase) =>
 				{
-					battleTeamBase._0024biA();
+					battleTeamBase._0024yHA();
 				});
 				yield return null;
-				BattleActorEnclosureBuf battleActorEnclosureBuf = _0024qUC();
+				BattleActorEnclosureBuf battleActorEnclosureBuf = _0024szC();
 				if (battleActorEnclosureBuf != null)
 				{
-					battleActorEnclosureBuf._0024OBA();
+					battleActorEnclosureBuf._0024AFA();
 					yield return null;
 				}
-				DebugUtility._0024Odb("OnBattleTurnEndingEnd, turn count:{0}, sessionId:{1}, randomSeed:{2}, lastResult:{3}", _0024gUC(), _0024UqA(), m_compBasicCtx._0024Lzc(), m_compBasicCtx._0024Jzc());
-				_0024OQA(m_battleTurnCount);
+				DebugUtility._0024qdb("OnBattleTurnEndingEnd, turn count:{0}, sessionId:{1}, randomSeed:{2}, lastResult:{3}", _0024izC(), _0024xqA(), m_compBasicCtx._0024HDC(), m_compBasicCtx._0024FDC());
+				_0024rQA(m_battleTurnCount);
 				yield return null;
-				if (m_battleCompReferee._0024jVC())
+				if (m_battleCompReferee._0024lad())
 				{
 					m_state = BattleFightState.BattleEnding;
 				}
 				else
 				{
-					yield return _0024PvC();
+					yield return _0024RZC();
 				}
 			});
 			break;
@@ -184,17 +184,17 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 			m_corutineHelper.StartCorutine([IteratorStateMachine(typeof(BattleCompFightBase._003COnBattleEndingEnd_003Ed__156))] () =>
 			{
 				m_isWaitForViewProcessEnd = true;
-				BattleRecord battleRecord = m_compRecord._0024VwC();
-				battleRecord.m_winTeam = m_battleCompReferee._0024JVC();
-				_0024hQA();
+				BattleRecord battleRecord = m_compRecord._0024XAd();
+				battleRecord.m_winTeam = m_battleCompReferee._0024Lad();
+				_0024JQA();
 				battleRecord.m_star = m_starCount;
 				battleRecord.m_battleTurnCount = m_battleTurnCount;
-				if (base._0024KT != null)
+				if (base._0024OT != null)
 				{
-					base._0024KT(m_compRecord._0024VwC(), m_isWaitForViewProcessEnd);
+					base._0024OT(m_compRecord._0024XAd(), m_isWaitForViewProcessEnd);
 				}
 				yield return null;
-				_0024EuC(m_battleCompReferee._0024JVC());
+				_0024GYC(m_battleCompReferee._0024Lad());
 				yield return null;
 			});
 			break;
@@ -209,36 +209,36 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 		}
 	}
 
-	protected override IEnumerator _0024RTC()
+	protected override IEnumerator _0024TyC()
 	{
-		_0024oQA(m_battleTurnCount);
-		yield return _0024COA();
+		_0024QQA(m_battleTurnCount);
+		yield return _0024fOA();
 	}
 
-	private IEnumerator _0024COA()
+	private IEnumerator _0024fOA()
 	{
 		m_state = BattleFightState.CampActionStarting;
 		yield return null;
 	}
 
-	private IEnumerator _0024dOA()
+	private IEnumerator _0024FOA()
 	{
 		m_state = BattleFightState.InCampAction;
 		yield return null;
 	}
 
-	private IEnumerator _0024DOA(uint _1)
+	private IEnumerator _0024gOA(uint _1)
 	{
 		BattleActorChar curActionActor = m_curActionActor;
-		if (curActionActor != null && curActionActor._0024PEC())
+		if (curActionActor != null && curActionActor._0024LjC())
 		{
-			yield return _0024EOA(curActionActor);
+			yield return _0024hOA(curActionActor);
 			m_curActionActor = null;
 		}
-		yield return m_compRule._0024QVC();
+		yield return m_compRule._0024Sad();
 	}
 
-	protected bool _0024eOA()
+	protected bool _0024GOA()
 	{
 		if (m_playerTeamInputTimeout == 0)
 		{
@@ -247,59 +247,59 @@ public class BattleCompFight4PVE : BattleCompFightBase, IBattleCompFight4PVE, IB
 		return true;
 	}
 
-	protected virtual void _0024sTC(uint _1)
+	protected virtual void _0024uyC(uint _1)
 	{
-		if (m_playerTeamInputDuration > _0024STC() && EventOnTeamInputTimeOut != null)
+		if (m_playerTeamInputDuration > _0024UyC() && EventOnTeamInputTimeOut != null)
 		{
 			EventOnTeamInputTimeOut(m_currInTurnTeam as BattleTeamPlayer);
 		}
 	}
 
-	protected virtual uint _0024STC()
+	protected virtual uint _0024UyC()
 	{
 		return m_playerTeamInputTimeout + m_playerTeamInputDelayTime;
 	}
 
-	private IEnumerator _0024EOA(BattleActorChar _1)
+	private IEnumerator _0024hOA(BattleActorChar _1)
 	{
-		_0024fOA(_1);
+		_0024HOA(_1);
 		yield break;
 	}
 
-	protected void _0024fOA(BattleActorChar _1)
+	protected void _0024HOA(BattleActorChar _1)
 	{
-		m_compProcessQueue._0024bab();
-		m_compProcessQueue._0024YZA(_1);
-		m_compProcessQueue._0024bab();
-		m_compProcessQueue._0024AZc();
+		m_compProcessQueue._0024Cab();
+		m_compProcessQueue._0024aab(_1);
+		m_compProcessQueue._0024Cab();
+		m_compProcessQueue._0024WDC();
 	}
 
-	protected override void _0024tTC(BattleTeamBase _1)
+	protected override void _0024vyC(BattleTeamBase _1)
 	{
-		_1._0024TPC(_1._0024LHA());
+		_1._0024ruC(_1._0024IHA());
 	}
 
-	public override void _0024TTC()
+	public override void _0024VyC()
 	{
-		if (m_battleCompReferee._0024JVC() == BattleTeamType.TeamA)
+		if (m_battleCompReferee._0024Lad() == BattleTeamType.TeamA)
 		{
-			_0024pQA();
+			_0024RQA();
 		}
 		else
 		{
-			_0024PQA();
+			_0024sQA();
 		}
 	}
 
-	public override bool _0024QTC(ControllerId _1, GiveUpType _1, out int _1)
+	public override bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
 	{
-		if (!ControllerIdHelper._0024beb(BattleCamp.Attack).Contains(_1))
+		if (!ControllerIdHelper._0024Ceb(BattleCamp.Attack).Contains(_1))
 		{
 			_1 = 1047;
 			return false;
 		}
 		bool flag = m_state == BattleFightState.Inited;
-		m_battleCompReferee._0024lVC(_1, _1, flag);
+		m_battleCompReferee._0024nad(_1, _1, flag);
 		_1 = 0;
 		return true;
 	}

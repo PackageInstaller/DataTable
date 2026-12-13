@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IFaBaoActorBasic
 {
-	ConfigDataFaBaoInfo _0024AKd();
+	ConfigDataFaBaoInfo _0024Dpd();
 
-	bool _0024bKd();
+	bool _0024epd();
 
-	bool _0024BKd();
+	bool _0024Epd();
 
-	int _0024cKd();
+	int _0024fpd();
 }

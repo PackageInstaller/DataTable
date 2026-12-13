@@ -12,7 +12,7 @@ public class GuildCompBasic : GuildCompBasicBase, IGuildCompBasic, IGuildCompBas
 
 	public override void OnGuildNameModify(string _1)
 	{
-		m_dcBase._0024Ayc(_1);
-		_0024NWc(DateTime.MinValue);
+		m_dcBase._0024WcC(_1);
+		_0024JbC(DateTime.MinValue);
 	}
 }

@@ -145,10 +145,6 @@ public class XiYouDummyUIItemController : UIControllerBase, IPointerDownHandler,
 
 	public static Vector3 GetCurrentTouchPosition()
 	{
-		if (Input.touchCount >= 1)
-		{
-			return Input.GetTouch(0).position;
-		}
-		return Vector3.zero;
+		return Input.mousePosition;
 	}
 }

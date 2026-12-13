@@ -35,7 +35,7 @@ public class BattleResultBossChallengeChinaStyleUICtrl : BattleResultProcessUICo
 	public void UpdateView(BattleResultDataCollection _1)
 	{
 		m_canStart = true;
-		int num = _1.statInfo._0024mEb(GameStaticVar.gamePlayer._0024PeD());
+		int num = _1.statInfo._0024NEb(GameStaticVar.gamePlayer._0024ojD());
 		m_damageText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(num));
 		_1.GetIntParam("levelId", out var _2);
 		ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(_2);

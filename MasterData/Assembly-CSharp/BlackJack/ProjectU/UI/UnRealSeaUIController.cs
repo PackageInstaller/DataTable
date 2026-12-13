@@ -142,10 +142,10 @@ public sealed class UnRealSeaUIController : UIControllerBase
 					m_starCtrl.Show(cfg);
 				}
 				m_goGMGroup.SetActiveSafely(_1: true);
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-				m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(activityInfo._0024dCe()));
-				m_txtTimePeriold.SetTextSafely(activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024gCe().ToString(text));
-				m_txtTimeEndGetRwd.SetTextSafely(activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024GCe().ToString(text));
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+				m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(activityInfo._0024pIe()));
+				m_txtTimePeriold.SetTextSafely(activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text));
+				m_txtTimeEndGetRwd.SetTextSafely(activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024SIe().ToString(text));
 			}
 		}
 		if (m_bossChallengeButtonCtrl != null)
@@ -190,7 +190,7 @@ public sealed class UnRealSeaUIController : UIControllerBase
 		m_sweepTicketRoot.SetActiveSafely(configDataItemInfo != null);
 		if (configDataItemInfo != null)
 		{
-			m_txtSweepTickets.SetTextSafely(m_playerContext.GamePlayer._0024MOd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString());
+			m_txtSweepTickets.SetTextSafely(m_playerContext.GamePlayer._0024Qtd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString());
 		}
 	}
 

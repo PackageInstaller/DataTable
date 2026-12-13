@@ -130,19 +130,19 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 	public static bool IsValidGiftGood(ConfigDataGiftStoreItemInfo _1, GiftStoreItem _1, DateTime _1, bool _1 = false)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		if (playerContext.GamePlayer._0024VdD() < _1.PlayerBuyMinLevel)
+		if (playerContext.GamePlayer._0024uiD() < _1.PlayerBuyMinLevel)
 		{
 			return false;
 		}
 		DateTime currServerTime = playerContext.GetCurrServerTime();
 		if (_1.GiftType == GiftType.GiftType_BackFlow)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_BackFlow);
+			ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
 			if (iLBOperationalActivityBase == null)
 			{
 				return false;
 			}
-			if (iLBOperationalActivityBase._0024gCe() < currServerTime || iLBOperationalActivityBase._0024FCe() > currServerTime)
+			if (iLBOperationalActivityBase._0024sIe() < currServerTime || iLBOperationalActivityBase._0024RIe() > currServerTime)
 			{
 				return false;
 			}
@@ -151,7 +151,7 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 			{
 				return false;
 			}
-			if (backFlowActivityBase._0024tce() == null)
+			if (backFlowActivityBase._0024fIe() == null)
 			{
 				return false;
 			}
@@ -172,17 +172,17 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		switch (_1.StoreItemUnlockType)
 		{
 		case StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel:
-			flag = (int)playerContext.GamePlayer._0024rRD((DistrictType)_1.StoreItemUnlockParam1) < _1.StoreItemUnlockParam2;
+			flag = (int)playerContext.GamePlayer._0024IxD((DistrictType)_1.StoreItemUnlockParam1) < _1.StoreItemUnlockParam2;
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_PlayerLevel:
-			flag = playerContext.GamePlayer._0024VdD() < _1.StoreItemUnlockParam1;
+			flag = playerContext.GamePlayer._0024uiD() < _1.StoreItemUnlockParam1;
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_WayPointEvent:
-			flag = !playerContext.GamePlayer._0024LrD(_1.StoreItemUnlockParam1);
+			flag = !playerContext.GamePlayer._0024dWD(_1.StoreItemUnlockParam1);
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_BuildingLevel:
 		{
-			IHomeBuilding homeBuilding = playerContext.GamePlayer._0024iVD<IHomeBuilding>(_1.StoreItemUnlockParam1);
+			IHomeBuilding homeBuilding = playerContext.GamePlayer._0024ZAe<IHomeBuilding>(_1.StoreItemUnlockParam1);
 			if (homeBuilding != null)
 			{
 				flag = homeBuilding.GetLevel() < _1.StoreItemUnlockParam2;
@@ -192,8 +192,8 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		case StoreItemUnlockType.StoreItemUnlockType_NewPlayer:
 		{
 			int storeItemUnlockParam = _1.StoreItemUnlockParam1;
-			DateTime dateTime = playerContext.GamePlayer._0024fDD(playerContext.GamePlayer._0024DDD()).AddDays(storeItemUnlockParam);
-			flag = playerContext.GamePlayer._0024Jpd() > dateTime;
+			DateTime dateTime = playerContext.GamePlayer._0024DID(playerContext.GamePlayer._0024cID()).AddDays(storeItemUnlockParam);
+			flag = playerContext.GamePlayer._0024NTd() > dateTime;
 			break;
 		}
 		}

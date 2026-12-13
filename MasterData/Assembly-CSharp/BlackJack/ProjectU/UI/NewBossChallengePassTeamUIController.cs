@@ -177,15 +177,15 @@ public class NewBossChallengePassTeamUIController : UIControllerBase
 			m_levelText.SetActiveSafely(_1: true);
 			m_levelText.text = ResultLevelString;
 			m_centerLevelTipText.SetActiveSafely(_1: true);
-			m_centerLevelTipText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
-			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
+			m_centerLevelTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
+			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
 		}
 		if (m_resultInfo is CliqueChallengeScoreInfoFacade || JianghuPracticeUtil.SwitchRankTypeToCliqueChallengeType(m_rankType) != 0)
 		{
 			m_levelText.SetActiveSafely(_1: false);
 			m_centerLevelTipText.SetActiveSafely(_1: true);
 			m_centerLevelTipText.text = ResultLevelString;
-			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JianghuRankPassTeamLevelTip));
+			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuRankPassTeamLevelTip));
 		}
 	}
 

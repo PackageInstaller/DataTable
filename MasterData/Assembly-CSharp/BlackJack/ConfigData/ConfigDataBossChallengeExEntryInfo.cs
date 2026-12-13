@@ -341,7 +341,7 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChallengeUnlockDescStrKey
@@ -356,7 +356,7 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 		}
 	}
 
-	public string ChallengeUnlockDesc => ConfigDataUtils._0024kGb(ChallengeUnlockDescStrKey);
+	public string ChallengeUnlockDesc => ConfigDataUtils._0024MGb(ChallengeUnlockDescStrKey);
 
 	public int LevelId2Index(int _1)
 	{

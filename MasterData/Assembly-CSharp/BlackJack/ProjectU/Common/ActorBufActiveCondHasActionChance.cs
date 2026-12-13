@@ -9,14 +9,14 @@ public class ActorBufActiveCondHasActionChance : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		if (battleActorChar._0024LbC())
+		if (battleActorChar._0024HFC())
 		{
 			return true;
 		}
-		FightCtx fightCtx = battleActorChar._0024OBC();
+		FightCtx fightCtx = battleActorChar._0024kgC();
 		if (fightCtx == null)
 		{
 			return false;
@@ -26,6 +26,6 @@ public class ActorBufActiveCondHasActionChance : ActorBufActiveCondBase
 		{
 			return false;
 		}
-		return battleActorChar._0024EbC() == actionInitiator._0024EbC();
+		return battleActorChar._0024AFC() == actionInitiator._0024AFC();
 	}
 }

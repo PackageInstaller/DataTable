@@ -10,7 +10,7 @@ public class TeamQuitVoteInfo
 
 	public List<KeyValuePair<ControllerId, TeamVoteStatus>> m_voteResults = new List<KeyValuePair<ControllerId, TeamVoteStatus>>();
 
-	public bool _0024QBb(ControllerId _1)
+	public bool _0024sBb(ControllerId _1)
 	{
 		foreach (KeyValuePair<ControllerId, TeamVoteStatus> voteResult in m_voteResults)
 		{
@@ -22,7 +22,7 @@ public class TeamQuitVoteInfo
 		return false;
 	}
 
-	public void _0024rBb(ControllerId _1, TeamVoteStatus _1)
+	public void _0024SBb(ControllerId _1, TeamVoteStatus _1)
 	{
 		m_voteResults.Add(new KeyValuePair<ControllerId, TeamVoteStatus>(_1, _1));
 	}

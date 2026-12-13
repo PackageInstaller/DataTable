@@ -26,7 +26,7 @@ public class GuildBattleGoalUIController : UIControllerBase
 	{
 		AchievementId = _1;
 		BattleSceneId = _1;
-		m_descText.text = ConfigDataUtils._0024kGb(_1);
+		m_descText.text = ConfigDataUtils._0024MGb(_1);
 		ConfigDataGuildBattlePveAchieveInfo configDataGuildBattlePveAchieveInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveAchieveInfo(_1);
 		m_scoreText.text = ((configDataGuildBattlePveAchieveInfo != null) ? configDataGuildBattlePveAchieveInfo.Score.ToString() : "0");
 	}

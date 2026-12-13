@@ -131,7 +131,7 @@ public class HuanShouJieJinPanChooseUITask : UITask
 				m_data.Add(item.Value);
 			}
 		}
-		List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024wXD();
+		List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024ude();
 		m_crystalPlanInfo = list.GetValueSafely(m_crystalPlanId);
 	}
 
@@ -174,7 +174,7 @@ public class HuanShouJieJinPanChooseUITask : UITask
 	private void OnUnLockConditionClick(UIControllerBase _1)
 	{
 		ConfigDataSBSectHuanShouCrystalPlateInfo valueSafely = m_data.GetValueSafely(m_selectIndex);
-		if (valueSafely != null && !GameStaticVar.gamePlayer._0024SXD(valueSafely.ID))
+		if (valueSafely != null && !GameStaticVar.gamePlayer._0024Qde(valueSafely.ID))
 		{
 			m_unLockCtrl.UpdateInfo(valueSafely);
 			m_unLockCtrl.Show(_1: true);
@@ -184,7 +184,7 @@ public class HuanShouJieJinPanChooseUITask : UITask
 	private void OnSelectClick(UIControllerBase _1)
 	{
 		ConfigDataSBSectHuanShouCrystalPlateInfo plateConfig = m_data.GetValueSafely(m_selectIndex);
-		if (plateConfig == null || !GameStaticVar.gamePlayer._0024SXD(plateConfig.ID))
+		if (plateConfig == null || !GameStaticVar.gamePlayer._0024Qde(plateConfig.ID))
 		{
 			return;
 		}
@@ -202,7 +202,7 @@ public class HuanShouJieJinPanChooseUITask : UITask
 				{
 					Pause();
 					ReturnPrevUITask();
-					Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_PlateChooseChg, m_crystalPlanId, plateConfig.ID);
+					Singleton<EventManager>.Instance._0024wNb(EventID.HuanShou_PlateChooseChg, m_crystalPlanId, plateConfig.ID);
 				});
 			}
 		};

@@ -107,7 +107,7 @@ public sealed class ConfigDataULRBoxCDVoiceInfo : IMessage<ConfigDataULRBoxCDVoi
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataULRBoxCDVoiceInfo()

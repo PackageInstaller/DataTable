@@ -7,16 +7,16 @@ public class CommonActorCompBattlePowerFake : CommonActorCompBase, ICommonActorC
 	{
 	}
 
-	public int _0024GfC()
+	public int _0024dJC()
 	{
 		return 0;
 	}
 
-	public void _0024hfC()
+	public void _0024DJC()
 	{
 	}
 
-	public void _0024KFE()
+	public void _0024bnE()
 	{
 	}
 }

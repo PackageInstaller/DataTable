@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerTreasureCardDropEventResult
 {
 	[CompilerGenerated]
-	private int _0024LDA;
+	private int _0024ODA;
 
 	public int TreasureCardId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LDA;
+			return _0024ODA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LDA = value;
+			_0024ODA = value;
 		}
 	}
 }

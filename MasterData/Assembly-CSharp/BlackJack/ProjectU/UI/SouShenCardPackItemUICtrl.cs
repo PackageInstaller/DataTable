@@ -70,7 +70,7 @@ public class SouShenCardPackItemUICtrl : UIControllerBase
 		m_timeGroup.SetActiveSafely(_1 != null);
 		if (_1 != null)
 		{
-			DateTime dateTime = _1._0024gCe();
+			DateTime dateTime = _1._0024sIe();
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 			int num = (int)(dateTime - currServerTime).TotalDays;
 			m_remainTime.SetTextSafely(num);

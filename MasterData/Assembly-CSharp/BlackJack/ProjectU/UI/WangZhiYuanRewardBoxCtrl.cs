@@ -66,7 +66,7 @@ public class WangZhiYuanRewardBoxCtrl : UIControllerBase
 		m_redPoint.mDynamicParams.Clear();
 		m_redPoint.mDynamicParams.Add(_1.ToString());
 		m_redPoint.mDynamicParams.Add(_1.EvaluateValue.ToString());
-		m_redPoint._0024cpb();
+		m_redPoint._0024Fpb();
 	}
 
 	public void FillInfo(AbyssReappearDamageReward _1, RewardState _1, int _1, int _1)
@@ -78,7 +78,7 @@ public class WangZhiYuanRewardBoxCtrl : UIControllerBase
 		m_redPoint.mDynamicParams.Clear();
 		m_redPoint.mDynamicParams.Add(_1.ToString());
 		m_redPoint.mDynamicParams.Add(_1.EvaluateValue.ToString());
-		m_redPoint._0024cpb();
+		m_redPoint._0024Fpb();
 	}
 
 	private void SetRewardIcon(AbyssReappearDamageReward _1)

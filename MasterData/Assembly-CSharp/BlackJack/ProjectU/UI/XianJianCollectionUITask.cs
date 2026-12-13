@@ -70,7 +70,7 @@ public class XianJianCollectionUITask(string _1) : UITask(_1)
 		}
 		foreach (KeyValuePair<int, ConfigDataCollectionUnlockInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCollectionUnlockInfo())
 		{
-			if (item.Value.ActivityId == activityInfo._0024dCe() && GameStaticVar.gamePlayer._0024LrD(item.Value.LevelId))
+			if (item.Value.ActivityId == activityInfo._0024pIe() && GameStaticVar.gamePlayer._0024dWD(item.Value.LevelId))
 			{
 				return true;
 			}
@@ -112,7 +112,7 @@ public class XianJianCollectionUITask(string _1) : UITask(_1)
 		foreach (KeyValuePair<int, ConfigDataCollectionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCollectionInfo())
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Value.ItemId);
-			if (item.Value.ActivityId == activityInfo._0024dCe() && projectUPlayerContext.GamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0 && !projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CollectionItem, item.Value.ID))
+			if (item.Value.ActivityId == activityInfo._0024pIe() && projectUPlayerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0 && !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CollectionItem, item.Value.ID))
 			{
 				return true;
 			}
@@ -206,7 +206,7 @@ public class XianJianCollectionUITask(string _1) : UITask(_1)
 
 	protected override void UpdateDataCache()
 	{
-		m_activityId = OperateActivityUIUtil.GetActivityInfo(m_activityType)._0024dCe();
+		m_activityId = OperateActivityUIUtil.GetActivityInfo(m_activityType)._0024pIe();
 		m_collectionItemList.Clear();
 		foreach (KeyValuePair<int, ConfigDataCollectionInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCollectionInfo())
 		{
@@ -219,7 +219,7 @@ public class XianJianCollectionUITask(string _1) : UITask(_1)
 		foreach (ConfigDataCollectionInfo collectionItem in m_collectionItemList)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(collectionItem.ItemId);
-			if (m_playerContext.GamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0)
+			if (m_playerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0)
 			{
 				m_unlockItemIdSet.Add(collectionItem.ID);
 			}

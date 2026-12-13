@@ -11,5 +11,5 @@ public interface IGamePlayerCompPrestigeBase : IGamePlayerComp, IGamePlayerPrest
 
 	event Action<DistrictType> EventOnDistrictClosed;
 
-	bool _0024Jee(DistrictType _1, int _1, GameFunctionType _1, string _1 = null);
+	bool _0024Vke(DistrictType _1, int _1, GameFunctionType _1, string _1 = null);
 }

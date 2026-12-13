@@ -66,7 +66,7 @@ public abstract class BattleResultLocal : BattleResultBase
 		Debug.Log($"HandleRestartBattleNetTask, isNetworkError: {_1}, result: {_1}");
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			Debug.Log("BattleResultLocal Restart RandomSeed Log:  " + Singleton<BattleManager>.Instance.mainBattle._0024GZC());
+			Debug.Log("BattleResultLocal Restart RandomSeed Log:  " + Singleton<BattleManager>.Instance.mainBattle._0024Ied());
 		}
 		if (_1)
 		{
@@ -75,7 +75,7 @@ public abstract class BattleResultLocal : BattleResultBase
 		}
 		if (_1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(_1));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_1));
 			if (_1 == 2005 || _1 == 5105)
 			{
 				BuyEnergyUITask.StartUITask();
@@ -86,9 +86,9 @@ public abstract class BattleResultLocal : BattleResultBase
 
 	protected override void OnStartResult()
 	{
-		BattleResultStatInfo battleResultStatInfo = BattleStaticVar.mainBattle._0024eyC();
-		m_battleStatisticsInfo = battleResultStatInfo._0024lEb();
-		GameStaticVar.gamePlayer._0024Lpd(battleResultStatInfo);
+		BattleResultStatInfo battleResultStatInfo = BattleStaticVar.mainBattle._0024gCd();
+		m_battleStatisticsInfo = battleResultStatInfo._0024MEb();
+		GameStaticVar.gamePlayer._0024PTd(battleResultStatInfo);
 		bool flag = m_collection.isWin || (needSendNetTaskOnLose && ((m_collection.record != null && m_collection.record.m_battleState != 4) || (needSendNetTaskOnFormation ? true : false)));
 		NetWorkTransactionTask netWorkTransactionTask = CreateFinishNetTask();
 		if (netWorkTransactionTask != null)

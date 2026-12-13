@@ -107,7 +107,7 @@ public sealed class BotGameChallengeLevelUITask(string _1) : UITask(typeof(BotGa
 			}
 		});
 		m_formationPosDic.Clear();
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		for (int num = 0; num < 8; num++)
 		{
 			m_formationPosDic.set_Item(num, (botGameGSEntryInfo.DisplayInfo.FormationPosInfos.Count > num) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos.get_Item(num).CharId : 0);
@@ -202,7 +202,7 @@ public sealed class BotGameChallengeLevelUITask(string _1) : UITask(typeof(BotGa
 		{
 			if (botGameBattleStartNetTask.Result == 0)
 			{
-				int num = GameStaticVar.gamePlayer._0024tfD();
+				int num = GameStaticVar.gamePlayer._0024RkD();
 				ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
 				Singleton<BattleManager>.Instance.StartBattle(configDataBotGameEntryInfo.BattleSceneId);
 				BattleStaticVar.PreIntent = CurrentIntent;

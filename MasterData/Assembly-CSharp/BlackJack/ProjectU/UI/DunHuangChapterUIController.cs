@@ -127,7 +127,7 @@ public class DunHuangChapterUIController : UIControllerBase
 				int _2 = 0;
 				int _3 = 0;
 				DunHuangHelper.GetFirstStageIndexByChapterIndex(j + 1, out _2);
-				bool flag = activityInfo != null && GameStaticVar.gamePlayer._0024yTD(activityInfo._0024dCe(), _2, out _3);
+				bool flag = activityInfo != null && GameStaticVar.gamePlayer._0024PzD(activityInfo._0024pIe(), _2, out _3);
 				m_chapterBtnList[j].GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Unselected" : "Lock", true);
 			}
 		}

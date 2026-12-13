@@ -123,7 +123,7 @@ public class HomeBubbleController : UIControllerBase
 			{
 				continue;
 			}
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024iVD<HomeBuilding>(value.ID);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(value.ID);
 			if (homeBuilding == null)
 			{
 				continue;
@@ -132,7 +132,7 @@ public class HomeBubbleController : UIControllerBase
 			if (levelConfInfo != null)
 			{
 				int _2 = 0;
-				if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024kkD(levelConfInfo.Conditions, out _2))
+				if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024aPD(levelConfInfo.Conditions, out _2))
 				{
 					BuildingSlotSetting buildingSlot2 = belongTask.GetBuildingSlot(value.BuildingType);
 					GetBubbleTipCtrl(num).ShowView(value.BuildingType, buildingSlot2.gameObject, belongTask);
@@ -145,7 +145,7 @@ public class HomeBubbleController : UIControllerBase
 	private void ShowGiftBubble()
 	{
 		m_giftPool.Deactive();
-		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024LVD().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
+		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024dbe().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
 		{
 			if (item.Value.HasGift)
 			{
@@ -176,7 +176,7 @@ public class HomeBubbleController : UIControllerBase
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item2 in allConfigDataHomeBuildingInfo)
 		{
 			ConfigDataHomeBuildingInfo value = item2.Value;
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024iVD<HomeBuilding>(value.ID);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(value.ID);
 			if (homeBuilding != null && HomeUtility.CanFirstUpgrade(homeBuilding))
 			{
 				HomeBuildingUpgradeItemUIController upgradeTipCtrl = GetUpgradeTipCtrl(num);

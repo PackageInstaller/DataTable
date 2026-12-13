@@ -139,12 +139,12 @@ public sealed class CharacterBreakUITask(string _1) : UITask(typeof(CharacterBre
 			Debug.LogError("in CharacterBreakUITask, Character is null ");
 			return;
 		}
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(classParam.CharId);
-		Rarity rarity = staticActor._0024IbC();
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(classParam.CharId);
+		Rarity rarity = staticActor._0024EFC();
 		List<PropertyShow> classParam2 = uIIntentCustom.GetClassParam<List<PropertyShow>>("PropertyShow");
 		int structParam = uIIntentCustom.GetStructParam<int>("Rarity");
 		int structParam2 = uIIntentCustom.GetStructParam<int>("PreTalentSkillId");
-		int num = ((staticActor._0024FbC() > 1) ? staticActor._0024FbC() : 2);
+		int num = ((staticActor._0024BFC() > 1) ? staticActor._0024BFC() : 2);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			UIUtility.SetGameObjectChildrenActive(m_mainCtrl.m_qualityGroup, 0);

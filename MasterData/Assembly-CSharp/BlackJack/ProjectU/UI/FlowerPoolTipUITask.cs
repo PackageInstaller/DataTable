@@ -151,7 +151,7 @@ public sealed class FlowerPoolTipUITask(string _1) : UITask(typeof(FlowerPoolTip
 
 	private void OnConfirmCb(UIControllerBase _1)
 	{
-		if (!m_playerContext.GamePlayer._0024awD(m_nodeId, out var _2))
+		if (!m_playerContext.GamePlayer._0024Rbe(m_nodeId, out var _2))
 		{
 			if (_2 == 10721)
 			{
@@ -174,7 +174,7 @@ public sealed class FlowerPoolTipUITask(string _1) : UITask(typeof(FlowerPoolTip
 			else
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024sNb(EventID.HomeFlower_NodeStateChg, m_nodeId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HomeFlower_NodeStateChg, m_nodeId);
 			}
 		};
 		flowerPoolNodeUnlockNetTask.Start();
@@ -182,10 +182,10 @@ public sealed class FlowerPoolTipUITask(string _1) : UITask(typeof(FlowerPoolTip
 
 	private void OnGiveUpCb(UIControllerBase _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip13);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip13);
 		if (IsReturnToLimit())
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip12);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip12);
 		}
 		MessageBox.Show(text, StartGiveUpFlowerPoolNodeNetTask, null);
 	}
@@ -196,8 +196,8 @@ public sealed class FlowerPoolTipUITask(string _1) : UITask(typeof(FlowerPoolTip
 		bool isTolimit = false;
 		configDataFlowerPoolNodeInfo.Materials.ForEach((ItemInfo itemInfo) =>
 		{
-			BagItem bagItem = m_playerContext.GamePlayer._0024KcD<BagItem>(itemInfo.ItemType, itemInfo.ItemId);
-			int num = m_playerContext.GamePlayer._0024iCD(itemInfo.ItemType, itemInfo.ItemId);
+			BagItem bagItem = m_playerContext.GamePlayer._0024jhD<BagItem>(itemInfo.ItemType, itemInfo.ItemId);
+			int num = m_playerContext.GamePlayer._0024GHD(itemInfo.ItemType, itemInfo.ItemId);
 			if (bagItem != null && num - (bagItem.m_count + itemInfo.Count) < 0)
 			{
 				isTolimit = true;
@@ -220,7 +220,7 @@ public sealed class FlowerPoolTipUITask(string _1) : UITask(typeof(FlowerPoolTip
 			{
 				StartUpdatePipeLine();
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip3);
-				Singleton<EventManager>.Instance._0024sNb(EventID.HomeFlower_NodeStateChg, m_nodeId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.HomeFlower_NodeStateChg, m_nodeId);
 			}
 		};
 		sendCancelUnlockFlowerPoolNodeReq.Start();
@@ -252,7 +252,7 @@ public sealed class FlowerPoolTipUITask(string _1) : UITask(typeof(FlowerPoolTip
 		}
 		foreach (ItemInfo material in configDataFlowerPoolNodeInfo.Materials)
 		{
-			if (m_playerContext.GamePlayer._0024MOd(material.ItemId, material.ItemType) < material.Count)
+			if (m_playerContext.GamePlayer._0024Qtd(material.ItemId, material.ItemType) < material.Count)
 			{
 				ItemOnPathCb(material.ItemType, material.ItemId, material.Count);
 				return true;

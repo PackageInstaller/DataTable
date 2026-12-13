@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGuildDataContainerBase
 {
-	ulong _0024xTe();
+	ulong _0024raE();
 
-	void _0024XTe(ulong _1);
+	void _0024RaE(ulong _1);
 
-	DateTime _0024yTe();
+	DateTime _0024saE();
 
-	void _0024YTe(DateTime _1);
+	void _0024SaE(DateTime _1);
 
-	void _0024zTe();
+	void _0024taE();
 
-	void _0024ZTe();
+	void _0024TaE();
 
-	bool _0024aue();
+	bool _0024uaE();
 
-	List<GuildInviteInfo> _0024Aue();
+	List<GuildInviteInfo> _0024UaE();
 
-	GuildInviteInfo _0024bue(ulong _1);
+	GuildInviteInfo _0024vaE(ulong _1);
 
-	void _0024Bue(GuildInviteInfo _1);
+	void _0024VaE(GuildInviteInfo _1);
 
-	void _0024cue(ulong _1);
+	void _0024waE(ulong _1);
 
-	void _0024Cue();
+	void _0024WaE();
 }

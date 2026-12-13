@@ -149,10 +149,10 @@ public sealed class RecCombineUITask(string _1) : UITask(typeof(RecCombineUITask
 	public static IEnumerable<int> GetOrderedRecCombIds(int _1)
 	{
 		HashSet<int> cardPoolCharIds = new HashSet<int>();
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1);
-		if (cardPoolInfo._0024LKb())
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
+		if (cardPoolInfo._0024pKb())
 		{
-			foreach (int item in cardPoolInfo._0024mKb())
+			foreach (int item in cardPoolInfo._0024PKb())
 			{
 				ConfigDataCardItemsInfo configDataCardItemsInfo = ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(item);
 				if (configDataCardItemsInfo != null && configDataCardItemsInfo.CardItems.Count != 0)

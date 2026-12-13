@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class MomentOfSharedBattleReportCommon : GuildMomentInfo
 {
 	[CompilerGenerated]
-	private BattleReportSharedCommonInfo _0024NHA;
+	private BattleReportSharedCommonInfo _0024QHA;
 
 	public BattleReportSharedCommonInfo ReportInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NHA;
+			return _0024QHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NHA = value;
+			_0024QHA = value;
 		}
 	}
 }

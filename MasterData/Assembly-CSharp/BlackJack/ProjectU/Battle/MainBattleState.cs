@@ -20,7 +20,7 @@ public class MainBattleState : ProcessHandlerState
 
 	private BattleRecord m_record;
 
-	protected override bool needShowLoadViewOnExit => BattleHelper._0024lUb(m_battleInstance._0024eYC(), m_record);
+	protected override bool needShowLoadViewOnExit => BattleHelper._0024PUb(m_battleInstance._0024gdd(), m_record);
 
 	public override EBattleStateType battleStateType => EBattleStateType.MainBattleScene;
 
@@ -52,15 +52,15 @@ public class MainBattleState : ProcessHandlerState
 	protected override void OnInit()
 	{
 		base.OnInit();
-		Singleton<EventManager>.Instance._0024nNb<ETurnBlockType>(EventID.Battle_StartWaitAfterTeamActive, OnStartWaitAfterTeamActive);
-		Singleton<EventManager>.Instance._0024nNb<ETurnBlockType>(EventID.Battle_EndWaitAfterTeamActive, OnEndWaitAfterTeamActive);
+		Singleton<EventManager>.Instance._0024QNb<ETurnBlockType>(EventID.Battle_StartWaitAfterTeamActive, OnStartWaitAfterTeamActive);
+		Singleton<EventManager>.Instance._0024QNb<ETurnBlockType>(EventID.Battle_EndWaitAfterTeamActive, OnEndWaitAfterTeamActive);
 	}
 
 	protected override void OnUninit()
 	{
 		base.OnUninit();
-		Singleton<EventManager>.Instance._0024PNb<ETurnBlockType>(EventID.Battle_StartWaitAfterTeamActive, OnStartWaitAfterTeamActive);
-		Singleton<EventManager>.Instance._0024PNb<ETurnBlockType>(EventID.Battle_EndWaitAfterTeamActive, OnEndWaitAfterTeamActive);
+		Singleton<EventManager>.Instance._0024tNb<ETurnBlockType>(EventID.Battle_StartWaitAfterTeamActive, OnStartWaitAfterTeamActive);
+		Singleton<EventManager>.Instance._0024tNb<ETurnBlockType>(EventID.Battle_EndWaitAfterTeamActive, OnEndWaitAfterTeamActive);
 	}
 
 	private void OnStartWaitAfterTeamActive(ETurnBlockType _1)
@@ -94,7 +94,7 @@ public class MainBattleState : ProcessHandlerState
 		{
 			if (m_isShowConditionNeedWait4ViewProcessEnd)
 			{
-				m_battleInstance._0024CWA(BattleViewProcessType.Starting);
+				m_battleInstance._0024eWA(BattleViewProcessType.Starting);
 			}
 			if (_1 != null)
 			{
@@ -103,11 +103,11 @@ public class MainBattleState : ProcessHandlerState
 			return;
 		}
 		m_needShowCondition = false;
-		Singleton<EventManager>.Instance._0024sNb<Action>(EventID.BattleMessage_ShowBattleCondition, () =>
+		Singleton<EventManager>.Instance._0024VNb<Action>(EventID.BattleMessage_ShowBattleCondition, () =>
 		{
 			if (m_isShowConditionNeedWait4ViewProcessEnd)
 			{
-				m_battleInstance._0024CWA(BattleViewProcessType.Starting);
+				m_battleInstance._0024eWA(BattleViewProcessType.Starting);
 			}
 			if (_1 != null)
 			{
@@ -130,7 +130,7 @@ public class MainBattleState : ProcessHandlerState
 	protected override void OnPostEnter(object[] _1)
 	{
 		base.OnPostEnter(_1);
-		Singleton<EventManager>.Instance._0024RNb(EventID.BattleMessage_MainBattleStart);
+		Singleton<EventManager>.Instance._0024vNb(EventID.BattleMessage_MainBattleStart);
 	}
 
 	protected override void OnExit(object[] _1)
@@ -150,7 +150,7 @@ public class MainBattleState : ProcessHandlerState
 	private void OnBattleTurnStarting(bool _1)
 	{
 		BattleStaticVar.isPlayerTurnEnd = false;
-		Singleton<EventManager>.Instance._0024RNb(EventID.BattleMessage_BattleTurnStarting);
+		Singleton<EventManager>.Instance._0024vNb(EventID.BattleMessage_BattleTurnStarting);
 		SendEndProcessEnd(BattleViewProcessType.BattleTurnStarting, _1);
 	}
 
@@ -180,15 +180,15 @@ public class MainBattleState : ProcessHandlerState
 	{
 		if (_1)
 		{
-			m_battleInstance._0024CWA(_1);
+			m_battleInstance._0024eWA(_1);
 		}
 	}
 
 	private void OnActorSwapSkill(int _1, SkillTypeEnum _1, int _1, int _1, int _1)
 	{
-		Singleton<EventManager>.Instance._0024TNb(EventID.CombatFlow_OnActorSwapSkill, _1, _1, _1, _1);
+		Singleton<EventManager>.Instance._0024xNb(EventID.CombatFlow_OnActorSwapSkill, _1, _1, _1, _1);
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
-		if (actor == null || actor.NormalSkillId == _1 || (actor != null && actor.BattleActor._0024QbC()))
+		if (actor == null || actor.NormalSkillId == _1 || (actor != null && actor.BattleActor._0024MFC()))
 		{
 			return;
 		}
@@ -212,11 +212,11 @@ public class MainBattleState : ProcessHandlerState
 			{
 				num = configDataPassiveSkillInfo.GetAngerPoint();
 			}
-			ActorPassiveSkill actorPassiveSkill = actor.BattleActor._0024ZdC(_1);
+			ActorPassiveSkill actorPassiveSkill = actor.BattleActor._0024vHC(_1);
 			if (actorPassiveSkill != null)
 			{
-				flag = actorPassiveSkill._0024EoC();
-				num2 = actorPassiveSkill._0024XcA();
+				flag = actorPassiveSkill._0024BSC();
+				num2 = actorPassiveSkill._0024vcA();
 			}
 			break;
 		}
@@ -227,11 +227,11 @@ public class MainBattleState : ProcessHandlerState
 			{
 				num = configDataSkillInfo.GetAngerPoint();
 			}
-			ActorSkillBase actorSkillBase = actor.BattleActor._0024XCC(_1);
+			ActorSkillBase actorSkillBase = actor.BattleActor._0024thC(_1);
 			if (actorSkillBase != null)
 			{
-				flag = actorSkillBase._0024EoC();
-				num2 = actorSkillBase._0024YGA();
+				flag = actorSkillBase._0024BSC();
+				num2 = actorSkillBase._0024VGA();
 			}
 			break;
 		}
@@ -251,17 +251,17 @@ public class MainBattleState : ProcessHandlerState
 
 	public void EventOnStartTeamQuitVote(ControllerId _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.BattleMessage_OnStartTeamQuitVote, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.BattleMessage_OnStartTeamQuitVote, _1);
 	}
 
 	public void EventOnJoinTeamQuitVote(ControllerId _1, TeamVoteStatus _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.BattleMessage_OnJoinTeamQuitVote, _1, _1);
+		Singleton<EventManager>.Instance._0024wNb(EventID.BattleMessage_OnJoinTeamQuitVote, _1, _1);
 	}
 
 	public void EventOnNotifyTeamQuitVoteResult(bool _1, TeamQuitVoteInfo _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, _1, _1);
+		Singleton<EventManager>.Instance._0024wNb(EventID.BattleMessage_OnNotifyTeamQuitVoteResult, _1, _1);
 	}
 
 	protected override void OnLoadingViewCloseEnd()

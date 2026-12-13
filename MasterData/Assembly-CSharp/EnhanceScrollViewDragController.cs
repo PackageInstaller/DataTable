@@ -22,10 +22,7 @@ public class EnhanceScrollViewDragController : MonoBehaviour
 
 	private void Update()
 	{
-		if (!(targetCamera == null))
-		{
-			ProcessTouchInput();
-		}
+		_ = targetCamera == null;
 	}
 
 	private void ProcessMouseInput()

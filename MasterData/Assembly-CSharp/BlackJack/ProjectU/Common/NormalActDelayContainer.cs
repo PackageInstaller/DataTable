@@ -43,19 +43,19 @@ public class NormalActDelayContainer : ScriptableObject
 	[Space(20f)]
 	public List<ActGroup> m_actGroups = new List<ActGroup>();
 
-	private const string _0024QzA = "Assets/GameProject/RuntimeAssets/Setting_ABS/ActDelayConfigSetting.asset";
+	private const string _0024mbb = "Assets/GameProject/RuntimeAssets/Setting_ABS/ActDelayConfigSetting.asset";
 
-	private static NormalActDelayContainer _0024rzA;
+	private static NormalActDelayContainer _0024Mbb;
 
 	public static NormalActDelayContainer Instance
 	{
 		get
 		{
-			if (_0024rzA == null)
+			if (_0024Mbb == null)
 			{
-				_0024rzA = ResourceManager.Instance.LoadAssetSync<NormalActDelayContainer>("Assets/GameProject/RuntimeAssets/Setting_ABS/ActDelayConfigSetting.asset");
+				_0024Mbb = ResourceManager.Instance.LoadAssetSync<NormalActDelayContainer>("Assets/GameProject/RuntimeAssets/Setting_ABS/ActDelayConfigSetting.asset");
 			}
-			return _0024rzA;
+			return _0024Mbb;
 		}
 	}
 

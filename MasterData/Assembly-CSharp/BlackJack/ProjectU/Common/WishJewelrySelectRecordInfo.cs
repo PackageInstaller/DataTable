@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class WishJewelrySelectRecordInfo
 {
 	[CompilerGenerated]
-	private int _0024IOA;
+	private int _0024tpA;
 
 	[CompilerGenerated]
-	private int _0024jOA;
+	private int _0024TpA;
 
 	[CompilerGenerated]
-	private DateTime _0024JOA;
+	private DateTime _0024upA;
 
 	public int WishJewelryItemId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024IOA;
+			return _0024tpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IOA = value;
+			_0024tpA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class WishJewelrySelectRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jOA;
+			return _0024TpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jOA = value;
+			_0024TpA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class WishJewelrySelectRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JOA;
+			return _0024upA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JOA = value;
+			_0024upA = value;
 		}
 	}
 }

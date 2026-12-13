@@ -137,7 +137,7 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 				text = (flag ? "NowLevel" : "Grey");
 			}
 			mainStateCtrl.SetToUIStateExtra(text, false, false);
-			string text2 = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip), Level);
+			string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), Level);
 			m_levelText.text = text2;
 			m_levelTextGrey.text = text2;
 			List<ItemInfo> list = new List<ItemInfo>();
@@ -170,7 +170,7 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 			text = (flag ? "NowLevel" : "Grey");
 		}
 		mainStateCtrl.SetToUIStateExtra(text, false, false);
-		string text2 = $"{string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip), _1)}+";
+		string text2 = $"{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1)}+";
 		m_levelText.text = text2;
 		m_levelTextGrey.text = text2;
 		List<ItemInfo> list = new List<ItemInfo>();
@@ -216,8 +216,8 @@ public class BattlePassOverviewRewardItemUIController : UIControllerBase
 	private void UpdateReward(int _1, int _1, List<ItemInfo> _1, bool _1, bool _1 = false, int _1 = 0)
 	{
 		bool flag = BattlePassUtil.IsPremiumPassActivated(_1);
-		int num = PlayerContext.GamePlayer._0024QED();
-		int num2 = PlayerContext.GamePlayer._0024rED();
+		int num = PlayerContext.GamePlayer._0024pJD();
+		int num2 = PlayerContext.GamePlayer._0024PJD();
 		for (int i = 0; i < m_itemIconList.Count; i++)
 		{
 			if (_1.Count > i && m_itemIconList.get_Item(i) != null)

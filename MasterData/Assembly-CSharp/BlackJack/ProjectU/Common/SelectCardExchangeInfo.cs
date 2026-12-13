@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class SelectCardExchangeInfo
 {
 	[CompilerGenerated]
-	private int _0024aOA;
+	private int _0024KpA;
 
 	[CompilerGenerated]
-	private int _0024AOA;
+	private int _0024lpA;
 
 	[CompilerGenerated]
-	private int _0024bOA;
+	private int _0024LpA;
 
 	[CompilerGenerated]
-	private int _0024BOA;
+	private int _0024mpA;
 
 	public int ExchangeId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024aOA;
+			return _0024KpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aOA = value;
+			_0024KpA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class SelectCardExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AOA;
+			return _0024lpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AOA = value;
+			_0024lpA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class SelectCardExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bOA;
+			return _0024LpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bOA = value;
+			_0024LpA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class SelectCardExchangeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BOA;
+			return _0024mpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BOA = value;
+			_0024mpA = value;
 		}
 	}
 }

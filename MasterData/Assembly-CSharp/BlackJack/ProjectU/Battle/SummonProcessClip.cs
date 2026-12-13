@@ -23,12 +23,12 @@ public class SummonProcessClip : ActionProcessClip
 
 	public void PrepareFacility()
 	{
-		if (m_actionProcess is ActionProcessSummon actionProcessSummon && actionProcessSummon.m_actor is BattleActorFacilitie && !(BattleSceneActorManager.Instance.GetSceneActor(actionProcessSummon.m_actor._0024EbC()) != null))
+		if (m_actionProcess is ActionProcessSummon actionProcessSummon && actionProcessSummon.m_actor is BattleActorFacilitie && !(BattleSceneActorManager.Instance.GetSceneActor(actionProcessSummon.m_actor._0024AFC()) != null))
 		{
-			BattleHelper._0024Xub(actionProcessSummon, 0, _1: true, () =>
+			BattleHelper._0024cUb(actionProcessSummon, 0, _1: true, () =>
 			{
 			}, _1: true);
-			m_preparedFacility = BattleSceneActorManager.Instance.GetSceneActor(actionProcessSummon.m_actor._0024EbC()) as BattleSceneFacilitie;
+			m_preparedFacility = BattleSceneActorManager.Instance.GetSceneActor(actionProcessSummon.m_actor._0024AFC()) as BattleSceneFacilitie;
 		}
 	}
 
@@ -42,9 +42,9 @@ public class SummonProcessClip : ActionProcessClip
 		}
 		if (BattleCardGameHelper.IsCardGame() && summon.m_actor != null)
 		{
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(summon.m_actor._0024pbC(), true);
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(summon.m_actor._0024lFC(), true);
 		}
-		BattleHelper._0024Xub(summon, overrideEfxId, isInstant, OnSummonEnd);
+		BattleHelper._0024cUb(summon, overrideEfxId, isInstant, OnSummonEnd);
 	}
 
 	private void OnSummonEnd()
@@ -54,7 +54,7 @@ public class SummonProcessClip : ActionProcessClip
 			FinishSummon();
 			return;
 		}
-		m_rushActor = BattleSceneActorManager.Instance.GetSceneActor(summon.m_actor._0024EbC());
+		m_rushActor = BattleSceneActorManager.Instance.GetSceneActor(summon.m_actor._0024AFC());
 		if (m_rushActor == null || isInstant || !m_rushActor.BattleActorInfo.IsVisible)
 		{
 			FinishSummon();
@@ -71,7 +71,7 @@ public class SummonProcessClip : ActionProcessClip
 		float protectedForwardTime = BattlePipelineTimeSetting.Instance.m_protectedForwardTime;
 		m_rushTween = DOTween.Sequence();
 		m_rushTween.Append(m_rushActor.transform.DOMove(posFollowGrid2D, protectedForwardTime).SetEase(Ease.Linear));
-		if (Grid2D._0024afb(summon.m_rushDestLocation.Value, summon.m_rushTargetLocation.Value))
+		if (Grid2D._0024Bfb(summon.m_rushDestLocation.Value, summon.m_rushTargetLocation.Value))
 		{
 			m_rushTween.AppendCallback(() =>
 			{
@@ -92,7 +92,7 @@ public class SummonProcessClip : ActionProcessClip
 		{
 			Grid2D value = summon.m_rushDestLocation.Value;
 			m_rushActor.BattleActorInfo.RawLocation = value;
-			m_rushActor.BattleActorInfo._0024jtb(value);
+			m_rushActor.BattleActorInfo._0024Ntb(value);
 			m_rushActor.SetActorPosition(value);
 			m_rushActor.SetAnimatorParam("Move", _1: false);
 		}

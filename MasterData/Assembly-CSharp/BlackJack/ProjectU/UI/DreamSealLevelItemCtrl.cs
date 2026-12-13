@@ -46,11 +46,11 @@ public sealed class DreamSealLevelItemCtrl : UIControllerBase
 
 	public void ShowLevel(ConfigDataHalloweenLevelGroup _1, ConfigDataHalloweenLevel _1)
 	{
-		if (PlayerContext.GamePlayer._0024PSd().Contains(_1.ID))
+		if (PlayerContext.GamePlayer._0024uxd().Contains(_1.ID))
 		{
 			m_uiStateCtrl.SetToUIStateExtra("BurnOut");
 		}
-		else if (PlayerContext.GamePlayer._0024MOd(_1.NeedItemId, ItemType.ItemType_Material) <= 0)
+		else if (PlayerContext.GamePlayer._0024Qtd(_1.NeedItemId, ItemType.ItemType_Material) <= 0)
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Gray");
 		}

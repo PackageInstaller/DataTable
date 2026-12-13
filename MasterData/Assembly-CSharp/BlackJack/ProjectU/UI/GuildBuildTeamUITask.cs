@@ -129,11 +129,11 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 	{
 		get
 		{
-			if (playerContext != null && playerContext.GamePlayer != null && playerContext.GamePlayer._0024HSd() != null)
+			if (playerContext != null && playerContext.GamePlayer != null && playerContext.GamePlayer._0024mxd() != null)
 			{
-				return playerContext.GamePlayer._0024HSd();
+				return playerContext.GamePlayer._0024mxd();
 			}
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBeKickoutHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBeKickoutHint), () =>
 			{
 				OnCloseButtonClick(null);
 			});
@@ -196,8 +196,8 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 	{
 		if (Guild != null)
 		{
-			m_maxHeroNum = Guild._0024wWc();
-			m_maxTeamNum = Guild._0024VWc();
+			m_maxHeroNum = Guild._0024sbC();
+			m_maxTeamNum = Guild._0024RbC();
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
@@ -227,9 +227,9 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024QeC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024MIC());
 			if (configDataCharacterInfo != null)
 			{
 				CollectSprite(m_assets, configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
@@ -319,7 +319,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 			List<int> list = new List<int>();
 			foreach (GuildBuildTeamHeroUIData currTeamHero in m_currTeamHeroList)
 			{
-				list.Add(currTeamHero.sActor._0024QeC());
+				list.Add(currTeamHero.sActor._0024MIC());
 			}
 			m_mainUIController.m_assistDetailUICtrl.UpdateInfo(_1.m_assistInfo.ID, _1: false, list);
 		});
@@ -357,7 +357,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		List<GuildBuildTeamHeroUIData> currDatas = new List<GuildBuildTeamHeroUIData>();
 		foreach (GuildBuildTeamHeroUIData item in m_teamsHeroLists.get_Item(m_currTeamIndex))
 		{
-			list.Add(item.sActor._0024QeC());
+			list.Add(item.sActor._0024MIC());
 			currDatas.Add(item);
 		}
 		List<GuildBuildTeamHeroUIData> list2 = new List<GuildBuildTeamHeroUIData>(m_poolHerosSortedList);
@@ -369,7 +369,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 				if (item2.teamIndex < 0)
 				{
 					currDatas.Add(item2);
-					list.Add(item2.sActor._0024QeC());
+					list.Add(item2.sActor._0024MIC());
 					num2++;
 				}
 				continue;
@@ -493,7 +493,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 			}
 			if (data.teamIndex >= 0)
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBuildTeamSwitchTip), ConfigDataUtils._0024kGb(data.sActor._0024mGd().NameStrKey), UIUtility.GetComplexChineseNumber(data.teamIndex + 1)), () =>
+				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBuildTeamSwitchTip), ConfigDataUtils._0024MGb(data.sActor._0024Old().NameStrKey), UIUtility.GetComplexChineseNumber(data.teamIndex + 1)), () =>
 				{
 					TeamSwitchHero(data.teamIndex, m_currTeamIndex, data);
 				}, () =>
@@ -523,7 +523,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 
 	private void OnTeamHeroItemCheckItemClick(GuildBuildTeamHeroItemUIController _1)
 	{
-		OnTeamHeroItemCheckItemClick(_1.m_data.sActor._0024QeC());
+		OnTeamHeroItemCheckItemClick(_1.m_data.sActor._0024MIC());
 	}
 
 	private void OnTeamHeroItemCheckItemClick(int _1)
@@ -552,7 +552,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 
 	private void OnEventHeroDetailsChangeSkill(int _1, bool _1)
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != 0 && m_playerContext.GamePlayer._0024ahD(_1) is StaticActor staticActor)
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != 0 && m_playerContext.GamePlayer._0024qmD(_1) is StaticActor staticActor)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[2]);
 			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true));
@@ -567,7 +567,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 	private void OnEventCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
 	{
 		m_detailUIController.RefreshOnPropertyChanged();
-		if (m_playerContext.GamePlayer._0024ahD(_1) is StaticActor staticActor)
+		if (m_playerContext.GamePlayer._0024qmD(_1) is StaticActor staticActor)
 		{
 			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true));
 		}
@@ -575,12 +575,12 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 
 	private void OnEventHeroDetailsChangeWeapon(int _1, bool _1)
 	{
-		if (_1 != 0 && GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor)
+		if (_1 != 0 && GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor)
 		{
-			(m_currIntent as UIIntentCustom).SetParam("pageType", staticActor._0024QeC());
+			(m_currIntent as UIIntentCustom).SetParam("pageType", staticActor._0024MIC());
 			SceneManager.Instance.PopLayer(m_layerArray[1]);
 			Pause();
-			SoulInsertUITask.StartTask(staticActor._0024fid(), 0, m_currIntent, false);
+			SoulInsertUITask.StartTask(staticActor._0024HMd(), 0, m_currIntent, false);
 		}
 	}
 
@@ -588,11 +588,11 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment) && _1 != 0)
 		{
-			StaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1) as StaticActor;
-			CharacterEquipInfo characterEquipInfo = staticActor?._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass);
+			StaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1) as StaticActor;
+			CharacterEquipInfo characterEquipInfo = staticActor?._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass);
 			if (characterEquipInfo != null)
 			{
-				(m_currIntent as UIIntentCustom).SetParam("pageType", staticActor._0024QeC());
+				(m_currIntent as UIIntentCustom).SetParam("pageType", staticActor._0024MIC());
 				SceneManager.Instance.PopLayer(m_layerArray[1]);
 				Pause();
 				CharacterEquipForgeUITask.StartTask(_1, characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, false);
@@ -690,7 +690,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		List<int> list = new List<int>();
 		foreach (GuildBuildTeamHeroUIData item in _1)
 		{
-			if (item.sActor._0024aFC())
+			if (item.sActor._0024WJC())
 			{
 				list.Add(FormationHelper.GetBattleAssistId(item.sActor));
 			}
@@ -704,12 +704,12 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			list2.Add(new CharAssistUint
 			{
-				m_charId = item2.sActor._0024QeC()
+				m_charId = item2.sActor._0024MIC()
 			});
 		}
 		foreach (int item3 in list)
 		{
-			if (BattleAssistHelper._0024wDb(item3, new List<CharAssistUint>(list2), out var _))
+			if (BattleAssistHelper._0024XDb(item3, new List<CharAssistUint>(list2), out var _))
 			{
 				m_currBattleAssistList.Add(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(item3));
 			}
@@ -733,7 +733,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return;
 		}
-		foreach (IStaticActor item in playerContext.GamePlayer._0024AhD())
+		foreach (IStaticActor item in playerContext.GamePlayer._0024QmD())
 		{
 			if (item is StaticActor staticActor)
 			{
@@ -741,7 +741,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 				guildBuildTeamHeroUIData.sActor = staticActor;
 				guildBuildTeamHeroUIData.teamIndex = -1;
 				m_poolHerosSortedList.Add(guildBuildTeamHeroUIData);
-				m_poolHerosList.set_Item(staticActor._0024QeC(), guildBuildTeamHeroUIData);
+				m_poolHerosList.set_Item(staticActor._0024MIC(), guildBuildTeamHeroUIData);
 			}
 		}
 		SortHeroPool();
@@ -803,9 +803,9 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		List<int> list = new List<int>();
 		foreach (GuildBuildTeamHeroUIData item in m_teamsHeroLists.get_Item(_1))
 		{
-			list.Add(item.sActor._0024QeC());
+			list.Add(item.sActor._0024MIC());
 		}
-		list.Add(_1.sActor._0024QeC());
+		list.Add(_1.sActor._0024MIC());
 		GuildBuildTeamSaveNetTask guildBuildTeamSaveNetTask = new GuildBuildTeamSaveNetTask(_1, list);
 		guildBuildTeamSaveNetTask.EventOnStop += (Task task) =>
 		{
@@ -817,7 +817,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 				{
 					m_dataNeedUpdate.Add(_1);
 				}
-				GodDemonUIUtil.ShowFormationTips(_1.sActor, GetCurrTeamForumlationIds(), (int num) => m_currTeamHeroList.Find((GuildBuildTeamHeroUIData guildBuildTeamHeroUIData) => guildBuildTeamHeroUIData.sActor._0024QeC() == num)?.sActor);
+				GodDemonUIUtil.ShowFormationTips(_1.sActor, GetCurrTeamForumlationIds(), (int num) => m_currTeamHeroList.Find((GuildBuildTeamHeroUIData guildBuildTeamHeroUIData) => guildBuildTeamHeroUIData.sActor._0024MIC() == num)?.sActor);
 				UpdateState(ETaskPiplineState.RefreshTeam);
 				StartUpdatePipeLine();
 			}
@@ -838,9 +838,9 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		List<int> list = new List<int>();
 		foreach (GuildBuildTeamHeroUIData item in m_teamsHeroLists.get_Item(_1))
 		{
-			list.Add(item.sActor._0024QeC());
+			list.Add(item.sActor._0024MIC());
 		}
-		list.Remove(_1.sActor._0024QeC());
+		list.Remove(_1.sActor._0024MIC());
 		GuildBuildTeamSaveNetTask guildBuildTeamSaveNetTask = new GuildBuildTeamSaveNetTask(_1, list);
 		guildBuildTeamSaveNetTask.EventOnStop += (Task task) =>
 		{
@@ -872,9 +872,9 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		List<int> list = new List<int>();
 		foreach (GuildBuildTeamHeroUIData item in m_teamsHeroLists.get_Item(_1))
 		{
-			list.Add(item.sActor._0024QeC());
+			list.Add(item.sActor._0024MIC());
 		}
-		list.Remove(_1.sActor._0024QeC());
+		list.Remove(_1.sActor._0024MIC());
 		GuildBuildTeamSaveNetTask guildBuildTeamSaveNetTask = new GuildBuildTeamSaveNetTask(_1, list);
 		guildBuildTeamSaveNetTask.EventOnStop += (Task task) =>
 		{
@@ -952,7 +952,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 
 	private void OnHunLianClickCb(int _1, int _1)
 	{
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
 		{
 			Debug.LogError("GuildBuildTeam HunLianClick charId=" + _1);
 			return;
@@ -978,12 +978,12 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return 1;
 		}
-		int num = _1.sActor._0024GfC() - _1.sActor._0024GfC();
+		int num = _1.sActor._0024dJC() - _1.sActor._0024dJC();
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.sActor._0024QeC() - _1.sActor._0024QeC();
+		return _1.sActor._0024MIC() - _1.sActor._0024MIC();
 	}
 
 	private int SortByRarity(GuildBuildTeamHeroUIData _1, GuildBuildTeamHeroUIData _1)
@@ -996,13 +996,13 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return 1;
 		}
-		int num = (int)_1.sActor._0024IbC();
-		if (CharacterUtil.IsURLCollectionChr(_1.sActor._0024QeC()))
+		int num = (int)_1.sActor._0024EFC();
+		if (CharacterUtil.IsURLCollectionChr(_1.sActor._0024MIC()))
 		{
 			num++;
 		}
-		int num2 = (int)_1.sActor._0024IbC();
-		if (CharacterUtil.IsURLCollectionChr(_1.sActor._0024QeC()))
+		int num2 = (int)_1.sActor._0024EFC();
+		if (CharacterUtil.IsURLCollectionChr(_1.sActor._0024MIC()))
 		{
 			num2++;
 		}
@@ -1011,7 +1011,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return num3;
 		}
-		return _1.sActor._0024QeC() - _1.sActor._0024QeC();
+		return _1.sActor._0024MIC() - _1.sActor._0024MIC();
 	}
 
 	private int SortByLevel(GuildBuildTeamHeroUIData _1, GuildBuildTeamHeroUIData _1)
@@ -1024,12 +1024,12 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return 1;
 		}
-		int num = _1.sActor._0024fbC() - _1.sActor._0024fbC();
+		int num = _1.sActor._0024bFC() - _1.sActor._0024bFC();
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.sActor._0024QeC() - _1.sActor._0024QeC();
+		return _1.sActor._0024MIC() - _1.sActor._0024MIC();
 	}
 
 	private int SortByStarLv(GuildBuildTeamHeroUIData _1, GuildBuildTeamHeroUIData _1)
@@ -1042,12 +1042,12 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return 1;
 		}
-		int num = _1.sActor._0024FbC() - _1.sActor._0024FbC();
+		int num = _1.sActor._0024BFC() - _1.sActor._0024BFC();
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.sActor._0024QeC() - _1.sActor._0024QeC();
+		return _1.sActor._0024MIC() - _1.sActor._0024MIC();
 	}
 
 	private int SortByProfession(GuildBuildTeamHeroUIData _1, GuildBuildTeamHeroUIData _1)
@@ -1060,12 +1060,12 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return 1;
 		}
-		int num = CharacterUtil.GetProessionSort(_1.sActor._0024mGd().Career) - CharacterUtil.GetProessionSort(_1.sActor._0024mGd().Career);
+		int num = CharacterUtil.GetProessionSort(_1.sActor._0024Old().Career) - CharacterUtil.GetProessionSort(_1.sActor._0024Old().Career);
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.sActor._0024QeC() - _1.sActor._0024QeC();
+		return _1.sActor._0024MIC() - _1.sActor._0024MIC();
 	}
 
 	private int SortByProperty(GuildBuildTeamHeroUIData _1, GuildBuildTeamHeroUIData _1)
@@ -1078,12 +1078,12 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		{
 			return 1;
 		}
-		int num = CharacterUtil.GetPropertySort(_1.sActor._0024mGd().ActorSign) - CharacterUtil.GetPropertySort(_1.sActor._0024mGd().ActorSign);
+		int num = CharacterUtil.GetPropertySort(_1.sActor._0024Old().ActorSign) - CharacterUtil.GetPropertySort(_1.sActor._0024Old().ActorSign);
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.sActor._0024QeC() - _1.sActor._0024QeC();
+		return _1.sActor._0024MIC() - _1.sActor._0024MIC();
 	}
 
 	private List<int> GetCurrTeamForumlationIds()
@@ -1091,7 +1091,7 @@ public class GuildBuildTeamUITask(string _1) : UITask(typeof(GuildBuildTeamUITas
 		List<int> list = new List<int>();
 		foreach (GuildBuildTeamHeroUIData currTeamHero in m_currTeamHeroList)
 		{
-			list.Add(currTeamHero.sActor._0024QeC());
+			list.Add(currTeamHero.sActor._0024MIC());
 		}
 		return list;
 	}

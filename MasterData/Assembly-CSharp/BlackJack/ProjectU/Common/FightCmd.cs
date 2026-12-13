@@ -36,7 +36,7 @@ public class FightCmd
 		{
 			return false;
 		}
-		if (Grid2D._0024afb(m_moveTo, fightCmd.m_moveTo))
+		if (Grid2D._0024Bfb(m_moveTo, fightCmd.m_moveTo))
 		{
 			return false;
 		}

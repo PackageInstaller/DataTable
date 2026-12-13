@@ -72,7 +72,7 @@ public class BotGameAssistCharacterInfoUITask(string _1) : UITask(typeof(BotGame
 		}
 		BotGameAssistUserInfo classParam = customIntent.GetClassParam<BotGameAssistUserInfo>(ParamKey_UserInfo);
 		int structParam = customIntent.GetStructParam<int>(ParamKey_CharId);
-		BotGameAssistCharQueryNetTask botGameAssistCharQueryNetTask = new BotGameAssistCharQueryNetTask(classParam._0024Wfb(), structParam);
+		BotGameAssistCharQueryNetTask botGameAssistCharQueryNetTask = new BotGameAssistCharQueryNetTask(classParam._0024yfb(), structParam);
 		botGameAssistCharQueryNetTask.EventOnStop += (Task task) =>
 		{
 			BotGameAssistCharQueryNetTask botGameAssistCharQueryNetTask2 = task as BotGameAssistCharQueryNetTask;

@@ -110,13 +110,13 @@ public class GDChallengeBattleTeamUICtrl : UIControllerBase
 			string text2;
 			if (_1 > 0)
 			{
-				text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TeamName);
+				text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamName);
 				StringTableId stringTableId = ((_1 == 1) ? StringTableId.StringTableId_PeakArenaReplayRound2 : StringTableId.StringTableId_PeakArenaReplayRound3);
-				text2 += ConfigDataUtils._0024KGb(stringTableId);
+				text2 += ConfigDataUtils._0024nGb(stringTableId);
 			}
 			else
 			{
-				text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GDTBattleTeamTip);
+				text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTBattleTeamTip);
 			}
 			m_battleIndexText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTBattleIdx.GetString(), _1 + 1));
 			m_battleSceneLevelText.SetTextSafely(_1);

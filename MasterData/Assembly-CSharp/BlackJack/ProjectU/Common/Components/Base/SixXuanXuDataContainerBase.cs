@@ -6,12 +6,12 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 {
 	protected SixXuanXuDataSectionBase m_dsBase;
 
-	public virtual void _0024gaD(SixXuanXuDataSectionBase _1)
+	public virtual void _0024DfD(SixXuanXuDataSectionBase _1)
 	{
 		m_dsBase = _1;
 	}
 
-	public SixXuanXuEntryInfo _0024NAE(int _1)
+	public SixXuanXuEntryInfo _0024whE(int _1)
 	{
 		if (!m_dsBase.m_entryInfos.TryGetValue(_1, out var value))
 		{
@@ -20,7 +20,7 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		return value;
 	}
 
-	public bool _0024oAE(int _1)
+	public bool _0024WhE(int _1)
 	{
 		if (m_dsBase.m_entryInfos.ContainsKey(_1))
 		{
@@ -30,23 +30,23 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		{
 			EntryId = _1
 		});
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 		return true;
 	}
 
-	public IEnumerable<SixXuanXuEntryInfo> _0024OAE()
+	public IEnumerable<SixXuanXuEntryInfo> _0024xhE()
 	{
 		return m_dsBase.m_entryInfos.Values;
 	}
 
-	public bool _0024pAE(int _1)
+	public bool _0024XhE(int _1)
 	{
 		return m_dsBase.m_entryInfos.ContainsKey(_1);
 	}
 
-	public SixXuanXuLevelRecordInfo _0024PAE(int _1, int _1)
+	public SixXuanXuLevelRecordInfo _0024yhE(int _1, int _1)
 	{
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return null;
@@ -58,9 +58,9 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		return value;
 	}
 
-	public bool _0024qAE(int _1, int _1)
+	public bool _0024YhE(int _1, int _1)
 	{
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return false;
@@ -73,30 +73,30 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		{
 			LevelId = _1
 		});
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 		return true;
 	}
 
-	public bool _0024QAE(int _1, int _1)
+	public bool _0024zhE(int _1, int _1)
 	{
-		return _0024NAE(_1)?.CompletedLevelIds.Contains(_1) ?? false;
+		return _0024whE(_1)?.CompletedLevelIds.Contains(_1) ?? false;
 	}
 
-	public void _0024rAE(int _1, int _1)
+	public void _0024ZhE(int _1, int _1)
 	{
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return;
 		}
-		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024PAE(_1, _1);
+		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024yhE(_1, _1);
 		if (sixXuanXuLevelRecordInfo == null)
 		{
-			if (!_0024qAE(_1, _1))
+			if (!_0024YhE(_1, _1))
 			{
 				return;
 			}
-			sixXuanXuLevelRecordInfo = _0024PAE(_1, _1);
+			sixXuanXuLevelRecordInfo = _0024yhE(_1, _1);
 			if (sixXuanXuLevelRecordInfo == null)
 			{
 				return;
@@ -104,28 +104,28 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		}
 		sixXuanXuEntryInfo.CompletedLevelIds.Add(_1);
 		sixXuanXuLevelRecordInfo.Completed = true;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024RAE(int _1, int _1, SixXuanXuChallengeRecordInfo _1)
+	public void _0024aHE(int _1, int _1, SixXuanXuChallengeRecordInfo _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return;
 		}
-		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024PAE(_1, _1);
+		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024yhE(_1, _1);
 		if (sixXuanXuLevelRecordInfo == null)
 		{
-			if (!_0024qAE(_1, _1))
+			if (!_0024YhE(_1, _1))
 			{
 				return;
 			}
-			sixXuanXuLevelRecordInfo = _0024PAE(_1, _1);
+			sixXuanXuLevelRecordInfo = _0024yhE(_1, _1);
 			if (sixXuanXuLevelRecordInfo == null)
 			{
 				return;
@@ -134,26 +134,26 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		sixXuanXuEntryInfo.CompletedLevelIds.Add(_1);
 		sixXuanXuLevelRecordInfo.Completed = true;
 		sixXuanXuLevelRecordInfo.ChallengeRecord = _1;
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024sAE(int _1, int _1)
+	public void _0024AHE(int _1, int _1)
 	{
-		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024PAE(_1, _1);
+		SixXuanXuLevelRecordInfo sixXuanXuLevelRecordInfo = _0024yhE(_1, _1);
 		if (sixXuanXuLevelRecordInfo != null && sixXuanXuLevelRecordInfo.ChallengeRecord != null)
 		{
 			sixXuanXuLevelRecordInfo.ChallengeRecord = null;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024SAE(int _1, SixXuanXuLevelRecordInfo _1)
+	public void _0024bHE(int _1, SixXuanXuLevelRecordInfo _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo != null)
 		{
 			sixXuanXuEntryInfo.LevelRecords.set_Item(_1.LevelId, _1);
@@ -165,17 +165,17 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 			{
 				sixXuanXuEntryInfo.CompletedLevelIds.Remove(_1.LevelId);
 			}
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024tAE(int _1, IEnumerable<int> _1)
+	public void _0024BHE(int _1, IEnumerable<int> _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return;
@@ -190,18 +190,18 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		}
 		if (flag)
 		{
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public bool _0024TAE(int _1, int _1)
+	public bool _0024cHE(int _1, int _1)
 	{
-		return _0024NAE(_1)?.UnlockedTalismanIds.Contains(_1) ?? false;
+		return _0024whE(_1)?.UnlockedTalismanIds.Contains(_1) ?? false;
 	}
 
-	public List<int> _0024uAE(int _1)
+	public List<int> _0024CHE(int _1)
 	{
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo != null)
 		{
 			return new List<int>(sixXuanXuEntryInfo.EquippedTalismanIds);
@@ -209,9 +209,9 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		return new List<int>();
 	}
 
-	public void _0024UAE(int _1, IEnumerable<int> _1)
+	public void _0024dHE(int _1, IEnumerable<int> _1)
 	{
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return;
@@ -229,10 +229,10 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		}
 		sixXuanXuEntryInfo.EquippedTalismanIds.Clear();
 		sixXuanXuEntryInfo.EquippedTalismanIds.AddRange(list);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public bool _0024vAE(IEnumerable<int> _1)
+	public bool _0024DHE(IEnumerable<int> _1)
 	{
 		if (_1 == null)
 		{
@@ -261,18 +261,18 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		}
 		if (flag)
 		{
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 		return flag;
 	}
 
-	public void _0024VAE(int _1, IEnumerable<int> _1)
+	public void _0024eHE(int _1, IEnumerable<int> _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return;
@@ -284,47 +284,47 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		}
 		if (flag)
 		{
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024wAE(int _1, int _1)
+	public void _0024EHE(int _1, int _1)
 	{
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo != null && sixXuanXuEntryInfo.LastRankScore != _1)
 		{
 			sixXuanXuEntryInfo.LastRankScore = _1;
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public int _0024WAE(int _1)
+	public int _0024fHE(int _1)
 	{
-		return _0024NAE(_1)?.LastRankScore ?? 0;
+		return _0024whE(_1)?.LastRankScore ?? 0;
 	}
 
-	public int _0024xAE(int _1)
+	public int _0024FHE(int _1)
 	{
 		int num = 0;
-		foreach (KeyValuePair<int, SixXuanXuChallengeRecordInfo> item in _0024YAE(_1))
+		foreach (KeyValuePair<int, SixXuanXuChallengeRecordInfo> item in _0024hHE(_1))
 		{
 			num += item.Value.Damage;
 		}
 		return num;
 	}
 
-	public IEnumerable<int> _0024XAE(int _1)
+	public IEnumerable<int> _0024gHE(int _1)
 	{
-		foreach (KeyValuePair<int, SixXuanXuChallengeRecordInfo> item in _0024YAE(_1))
+		foreach (KeyValuePair<int, SixXuanXuChallengeRecordInfo> item in _0024hHE(_1))
 		{
 			yield return item.Key;
 		}
 	}
 
-	public HashSet<int> _0024yAE(int _1, int _1)
+	public HashSet<int> _0024GHE(int _1, int _1)
 	{
 		HashSet<int> hashSet = new HashSet<int>();
-		foreach (KeyValuePair<int, SixXuanXuChallengeRecordInfo> item in _0024YAE(_1))
+		foreach (KeyValuePair<int, SixXuanXuChallengeRecordInfo> item in _0024hHE(_1))
 		{
 			if (item.Key == _1 || item.Value.CharInfos == null)
 			{
@@ -341,10 +341,10 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		return hashSet;
 	}
 
-	public Dictionary<int, SixXuanXuChallengeRecordInfo> _0024YAE(int _1)
+	public Dictionary<int, SixXuanXuChallengeRecordInfo> _0024hHE(int _1)
 	{
 		Dictionary<int, SixXuanXuChallengeRecordInfo> dictionary = new Dictionary<int, SixXuanXuChallengeRecordInfo>();
-		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024NAE(_1);
+		SixXuanXuEntryInfo sixXuanXuEntryInfo = _0024whE(_1);
 		if (sixXuanXuEntryInfo == null)
 		{
 			return dictionary;
@@ -359,8 +359,8 @@ public class SixXuanXuDataContainerBase : ISixXuanXuDataContainerBase
 		return dictionary;
 	}
 
-	public void _0024zAE(int _1)
+	public void _0024HHE(int _1)
 	{
-		m_dsBase._0024dRc(_1);
+		m_dsBase._0024yVc(_1);
 	}
 }

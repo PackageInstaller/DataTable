@@ -91,11 +91,11 @@ public class WuDaoCupChampionCandidateUIController : UIControllerBase
 			return;
 		}
 		m_battleAssist.SetActiveSafely(_1: false);
-		if (!(GameStaticVar.gamePlayer._0024ahD(m_charId) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(m_charId) is StaticActor staticActor))
 		{
 			return;
 		}
-		List<int> list = staticActor._0024ZfC();
+		List<int> list = staticActor._0024wJC();
 		if (!list.IsNullOrEmpty())
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));

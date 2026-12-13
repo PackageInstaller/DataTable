@@ -104,7 +104,7 @@ public sealed class ChatReportUITask(string _1) : UITask(_1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ComplaintReasonIsNullTip);
 		}
-		else if (!m_playerContext.GamePlayer._0024iqd(out _4))
+		else if (!m_playerContext.GamePlayer._0024mUd(out _4))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ComplaintSendFrequentlyTip);
 		}

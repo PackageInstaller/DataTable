@@ -63,7 +63,7 @@ public class BotGameDetailDataActorItemUICtrl : UIControllerBase
 		m_levelText.SetTextSafely(ConfigDataCharacterLevelInfo.CharLevelMax);
 		m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo(_1.CharInfo.SkinId).EyesImage);
 		ActorSignCareerCtrl.SetInfo(_1.CharInfo.CharId, m_careerDummy);
-		m_rarityState.SetToUIStateExtra(UIUtility.GetRarityStateName(_1.CharInfo._0024ZFb()));
+		m_rarityState.SetToUIStateExtra(UIUtility.GetRarityStateName(_1.CharInfo._0024cgb()));
 		SetStar(_1.CharInfo.Star);
 		m_damageText.SetTextSafely(_1.DisplayInfo.Damage);
 		m_beDamagedText.SetTextSafely(_1.DisplayInfo.BeDamaged);

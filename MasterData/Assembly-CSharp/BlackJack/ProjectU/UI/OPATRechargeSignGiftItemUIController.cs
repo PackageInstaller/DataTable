@@ -100,11 +100,11 @@ public class OPATRechargeSignGiftItemUIController : MonoBehaviour
 		{
 			return;
 		}
-		if (lBRechargeSignOperationalActivityBase._0024SCe(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024TCe(m_weekCnfId, _1) && !lBRechargeSignOperationalActivityBase._0024vCe(m_weekCnfId, _1))
+		if (lBRechargeSignOperationalActivityBase._0024Eje(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024Fje(m_weekCnfId, _1) && !lBRechargeSignOperationalActivityBase._0024hje(m_weekCnfId, _1))
 		{
 			m_stateCtrl.SetToUIStateExtra("Available");
 		}
-		else if (lBRechargeSignOperationalActivityBase._0024vCe(m_weekCnfId, _1))
+		else if (lBRechargeSignOperationalActivityBase._0024hje(m_weekCnfId, _1))
 		{
 			m_stateCtrl.SetToUIStateExtra("Taken");
 		}
@@ -127,7 +127,7 @@ public class OPATRechargeSignGiftItemUIController : MonoBehaviour
 
 	private void OnDayBtnClick()
 	{
-		if (OperateActivityUIUtil.GetActivityInfo(m_instanceId) is LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase && lBRechargeSignOperationalActivityBase._0024SCe(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024TCe(m_weekCnfId, m_dayIdx) && !lBRechargeSignOperationalActivityBase._0024vCe(m_weekCnfId, m_dayIdx) && m_onPanelItemClickCb != null)
+		if (OperateActivityUIUtil.GetActivityInfo(m_instanceId) is LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase && lBRechargeSignOperationalActivityBase._0024Eje(m_weekCnfId) && lBRechargeSignOperationalActivityBase._0024Fje(m_weekCnfId, m_dayIdx) && !lBRechargeSignOperationalActivityBase._0024hje(m_weekCnfId, m_dayIdx) && m_onPanelItemClickCb != null)
 		{
 			m_onPanelItemClickCb(lBRechargeSignOperationalActivityBase, m_param);
 		}

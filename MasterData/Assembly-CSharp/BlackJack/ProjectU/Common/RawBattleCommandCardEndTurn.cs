@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandCardEndTurn : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024rGA;
+	private int _0024uGA;
 
 	[CompilerGenerated]
-	private int _0024RGA;
+	private int _0024UGA;
 
 	[CompilerGenerated]
-	private int _0024sGA;
+	private int _0024vGA;
 
 	[CompilerGenerated]
-	private long _0024SGA;
+	private long _0024VGA;
 
 	public int FightStep
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024rGA;
+			return _0024uGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024rGA = value;
+			_0024uGA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RawBattleCommandCardEndTurn : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024RGA;
+			return _0024UGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RGA = value;
+			_0024UGA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RawBattleCommandCardEndTurn : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024sGA;
+			return _0024vGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sGA = value;
+			_0024vGA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RawBattleCommandCardEndTurn : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024SGA;
+			return _0024VGA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SGA = value;
+			_0024VGA = value;
 		}
 	}
 
@@ -82,6 +82,6 @@ public class RawBattleCommandCardEndTurn : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} TeamId:{TeamId} NextTurnInputTimeout{NextTurnInputTimeout}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} TeamId:{TeamId} NextTurnInputTimeout{NextTurnInputTimeout}";
 	}
 }

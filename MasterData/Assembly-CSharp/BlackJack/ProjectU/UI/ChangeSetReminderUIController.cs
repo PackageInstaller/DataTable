@@ -62,7 +62,7 @@ public class ChangeSetReminderUIController : UIControllerBase
 		{
 			m_pairPool.Allocate().UpdateView(item.Value, item.Key);
 		}
-		m_titleText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_JewelryPlanApplyNoticeTip1);
+		m_titleText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_JewelryPlanApplyNoticeTip1);
 		m_promptToggle.SetToggle(false, true);
 	}
 

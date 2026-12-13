@@ -46,8 +46,8 @@ public class WorldMapChangeState : WorldMapHappenStateBase
 		{
 			Singleton<TimerManager>.Instance.Start(1f, () =>
 			{
-				WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(m_wayPointId);
-				Singleton<EventManager>.Instance._0024sNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
+				WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(m_wayPointId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
 			});
 		}
 		else if (m_mapChangeType == WorldMapPipeType.MapChange || m_mapChangeType == WorldMapPipeType.WorldMapTime)

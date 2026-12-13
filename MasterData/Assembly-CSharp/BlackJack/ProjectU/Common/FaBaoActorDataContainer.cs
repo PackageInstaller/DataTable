@@ -10,7 +10,7 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 
 	protected readonly ConfigDataFaBaoInfo m_confFaBaoInfo;
 
-	private Action<FaBaoInfo> _0024qXA;
+	private Action<FaBaoInfo> _0024hZA;
 
 	public FaBaoActorDataContainer(FaBaoInfo _1)
 	{
@@ -18,44 +18,44 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		m_confFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(m_fabaoInfo.FaBaoId);
 	}
 
-	public void _0024Vrb(Action<FaBaoInfo> _1)
+	public void _0024Yrb(Action<FaBaoInfo> _1)
 	{
-		_0024qXA = (Action<FaBaoInfo>)Delegate.Combine(_0024qXA, _1);
+		_0024hZA = (Action<FaBaoInfo>)Delegate.Combine(_0024hZA, _1);
 	}
 
-	protected void _0024wrb()
+	protected void _0024zrb()
 	{
-		if (_0024qXA != null)
+		if (_0024hZA != null)
 		{
-			_0024qXA(m_fabaoInfo);
+			_0024hZA(m_fabaoInfo);
 		}
 	}
 
-	public ConfigDataFaBaoInfo _0024hNC()
+	public ConfigDataFaBaoInfo _0024esC()
 	{
 		return m_confFaBaoInfo;
 	}
 
-	public int _0024HNC()
+	public int _0024EsC()
 	{
 		return m_fabaoInfo.FaBaoId;
 	}
 
-	public bool _0024iNC()
+	public bool _0024fsC()
 	{
 		return m_fabaoInfo.FaBaoUnLock;
 	}
 
-	public bool _0024qKd()
+	public bool _0024tpd()
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _0024hNC();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = _0024esC();
 		FaBaoLevelInfo faBaoLevelInfo = new FaBaoLevelInfo();
 		faBaoLevelInfo.Level = 1;
 		ConfigDataFaBaoLevelInfo levelInfo = configDataFaBaoInfo.GetLevelInfo(faBaoLevelInfo.Level);
 		Dictionary<int, FaBaoForgeSlotInfo> dictionary = new Dictionary<int, FaBaoForgeSlotInfo>();
 		foreach (ConfigDataFaBaoForgeSlotInfo forgeSlotInfo in levelInfo.ForgeSlotInfos)
 		{
-			FaBaoForgeSlotInfo faBaoForgeSlotInfo = FaBaoForgeSlotInfo._0024Xhb(forgeSlotInfo.ID);
+			FaBaoForgeSlotInfo faBaoForgeSlotInfo = FaBaoForgeSlotInfo._0024aHb(forgeSlotInfo.ID);
 			dictionary.Add(faBaoForgeSlotInfo.SlotId, faBaoForgeSlotInfo);
 		}
 		faBaoLevelInfo.ForgeSlotInfos = dictionary;
@@ -64,7 +64,7 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		Dictionary<int, FaBaoSoulSlotInfo> dictionary2 = new Dictionary<int, FaBaoSoulSlotInfo>();
 		foreach (ConfigDataFaBaoSoulSlotInfo soulSlotInfo in configDataFaBaoInfo.SoulSlotInfos)
 		{
-			FaBaoSoulSlotInfo faBaoSoulSlotInfo = FaBaoSoulSlotInfo._0024Yhb(soulSlotInfo.ID);
+			FaBaoSoulSlotInfo faBaoSoulSlotInfo = FaBaoSoulSlotInfo._0024bHb(soulSlotInfo.ID);
 			dictionary2.Add(faBaoSoulSlotInfo.SlotId, faBaoSoulSlotInfo);
 		}
 		m_fabaoInfo.SoulSlotInfos = dictionary2;
@@ -79,50 +79,50 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 			};
 			dictionary3.Add(faBaoEnchantSlotInfo.SlotId, faBaoEnchantSlotInfo);
 		}
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public bool _0024QKd()
+	public bool _0024Tpd()
 	{
 		m_fabaoInfo.FaBaoUnLock = true;
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public int _0024rKd()
+	public int _0024upd()
 	{
 		return m_fabaoInfo.Points;
 	}
 
-	public int _0024RKd(int _1)
+	public int _0024Upd(int _1)
 	{
 		m_fabaoInfo.Points -= _1;
 		if (m_fabaoInfo.Points < 0)
 		{
 			m_fabaoInfo.Points = 0;
 		}
-		_0024wrb();
+		_0024zrb();
 		return m_fabaoInfo.Points;
 	}
 
-	public int _0024sKd(int _1)
+	public int _0024vpd(int _1)
 	{
 		m_fabaoInfo.Points += _1;
-		_0024wrb();
+		_0024zrb();
 		return m_fabaoInfo.Points;
 	}
 
-	public int _0024FnC()
+	public int _0024CRC()
 	{
 		return 0;
 	}
 
-	public void _0024gnC(int _1)
+	public void _0024dRC(int _1)
 	{
 	}
 
-	public FaBaoEnchantSlotInfo _0024SKd(int _1)
+	public FaBaoEnchantSlotInfo _0024Vpd(int _1)
 	{
 		if (m_fabaoInfo.EnchantSlotInfos == null)
 		{
@@ -135,24 +135,24 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		return value;
 	}
 
-	public bool _0024tKd(int _1, int _1)
+	public bool _0024wpd(int _1, int _1)
 	{
-		FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024SKd(_1);
+		FaBaoEnchantSlotInfo faBaoEnchantSlotInfo = _0024Vpd(_1);
 		if (faBaoEnchantSlotInfo == null)
 		{
 			return false;
 		}
 		faBaoEnchantSlotInfo.CharacterId = _1;
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public int _0024INC()
+	public int _0024FsC()
 	{
 		return m_fabaoInfo.Level;
 	}
 
-	public bool _0024jNC(int _1)
+	public bool _0024gsC(int _1)
 	{
 		if (m_fabaoInfo.CurLevel == null)
 		{
@@ -165,10 +165,10 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		return value.Actived;
 	}
 
-	public bool _0024TKd(out int _1)
+	public bool _0024Wpd(out int _1)
 	{
 		_1 = m_fabaoInfo.Level + 1;
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _0024hNC();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = _0024esC();
 		FaBaoLevelInfo faBaoLevelInfo = new FaBaoLevelInfo
 		{
 			Level = _1
@@ -177,16 +177,16 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		Dictionary<int, FaBaoForgeSlotInfo> dictionary = new Dictionary<int, FaBaoForgeSlotInfo>();
 		foreach (ConfigDataFaBaoForgeSlotInfo forgeSlotInfo in levelInfo.ForgeSlotInfos)
 		{
-			FaBaoForgeSlotInfo faBaoForgeSlotInfo = FaBaoForgeSlotInfo._0024Xhb(forgeSlotInfo.ID);
+			FaBaoForgeSlotInfo faBaoForgeSlotInfo = FaBaoForgeSlotInfo._0024aHb(forgeSlotInfo.ID);
 			dictionary.Add(faBaoForgeSlotInfo.SlotId, faBaoForgeSlotInfo);
 		}
 		faBaoLevelInfo.ForgeSlotInfos = dictionary;
 		m_fabaoInfo.CurLevel = faBaoLevelInfo;
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public FaBaoForgeSlotInfo _0024JNC(int _1)
+	public FaBaoForgeSlotInfo _0024GsC(int _1)
 	{
 		if (m_fabaoInfo.CurLevel == null)
 		{
@@ -199,69 +199,69 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		return value;
 	}
 
-	public bool _0024uKd(int _1)
+	public bool _0024xpd(int _1)
 	{
-		FaBaoForgeSlotInfo faBaoForgeSlotInfo = _0024JNC(_1);
+		FaBaoForgeSlotInfo faBaoForgeSlotInfo = _0024GsC(_1);
 		if (faBaoForgeSlotInfo == null)
 		{
 			return false;
 		}
 		faBaoForgeSlotInfo.Actived = true;
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public IEnumerable<int> _0024TnC()
+	public IEnumerable<int> _0024QRC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public IEnumerable<int> _0024unC()
+	public IEnumerable<int> _0024rRC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public void _0024UnC(int _1)
+	public void _0024RRC(int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024vnC(int _1)
+	public void _0024sRC(int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024VnC(int _1, int _1)
+	public bool _0024SRC(int _1, int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024wnC(int _1)
+	public void _0024tRC(int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024WnC(int _1)
+	public void _0024TRC(int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024xnC(int _1, int _1)
+	public bool _0024uRC(int _1, int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public List<int> _0024XnC()
+	public List<int> _0024URC()
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024ynC(int _1)
+	public void _0024vRC(int _1)
 	{
 		throw new NotImplementedException();
 	}
 
-	public bool _0024kNC(int _1, out FaBaoSoulSlotInfo _1, out FaBaoSoulType _1)
+	public bool _0024hsC(int _1, out FaBaoSoulSlotInfo _1, out FaBaoSoulType _1)
 	{
 		_1 = FaBaoSoulType.FaBaoSoulType_Linbao;
 		if (!m_fabaoInfo.SoulSlotInfos.TryGetValue(_1, out _1))
@@ -277,9 +277,9 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		return true;
 	}
 
-	public bool _0024UKd(int _1)
+	public bool _0024Xpd(int _1)
 	{
-		if (!_0024kNC(_1, out var _2, out var _3))
+		if (!_0024hsC(_1, out var _2, out var _3))
 		{
 			return false;
 		}
@@ -296,13 +296,13 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 		{
 			_ = 2;
 		}
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public bool _0024vKd(int _1, int _1)
+	public bool _0024ypd(int _1, int _1)
 	{
-		if (!_0024kNC(_1, out var _2, out var _3))
+		if (!_0024hsC(_1, out var _2, out var _3))
 		{
 			return false;
 		}
@@ -311,13 +311,13 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 			return false;
 		}
 		_2.PointLevel = _1;
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public bool _0024VKd(int _1, FaBaoLinbaoHandBookInfo _1)
+	public bool _0024Ypd(int _1, FaBaoLinbaoHandBookInfo _1)
 	{
-		if (!_0024kNC(_1, out var _2, out var _3))
+		if (!_0024hsC(_1, out var _2, out var _3))
 		{
 			return false;
 		}
@@ -335,13 +335,13 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 			_2.LinbaoHandBookId = 0;
 			_2.LinbaoId = 0;
 		}
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 
-	public bool _0024wKd(int _1, int _1, int _1)
+	public bool _0024zpd(int _1, int _1, int _1)
 	{
-		if (!_0024kNC(_1, out var _2, out var _3))
+		if (!_0024hsC(_1, out var _2, out var _3))
 		{
 			return false;
 		}
@@ -354,7 +354,7 @@ public class FaBaoActorDataContainer : IFaBaoActorDataContainer, ICommonActorFaB
 			return false;
 		}
 		_2.LinbaoId = _1;
-		_0024wrb();
+		_0024zrb();
 		return true;
 	}
 }

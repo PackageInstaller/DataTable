@@ -85,7 +85,7 @@ public class HuanShouPropUIController : UIControllerBase
 		}
 		foreach (long slotCrystalId in m_huanShouPlate.SlotCrystalIdList)
 		{
-			SBSectHuanShouCrystalInstance item = GameStaticVar.gamePlayer._0024RXD(slotCrystalId);
+			SBSectHuanShouCrystalInstance item = GameStaticVar.gamePlayer._0024Pde(slotCrystalId);
 			m_crystalInstances.Add(item);
 		}
 		ShowBasicSign();
@@ -173,7 +173,7 @@ public class HuanShouPropUIController : UIControllerBase
 	{
 		m_termPool.Deactive();
 		m_noneText.SetActiveSafely(_1: false);
-		List<KeyValuePair<int, int>> list = GameStaticVar.gamePlayer._0024xXD(m_huanShouPlate.PlanIdx);
+		List<KeyValuePair<int, int>> list = GameStaticVar.gamePlayer._0024vde(m_huanShouPlate.PlanIdx);
 		HuanShouUtils.GetCombineTerms(list, ref m_outTermLst);
 		foreach (Turple<int, int, int> item in m_outTermLst)
 		{
@@ -192,9 +192,9 @@ public class HuanShouPropUIController : UIControllerBase
 			if (crystalInstance != null)
 			{
 				Fix64 propVal = GetPropVal(_1, crystalInstance);
-				if (num == crystalInstance._0024uFe())
+				if (num == crystalInstance._0024gme())
 				{
-					propVal *= new Fix64(1) + (Fix64)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000);
+					propVal *= new Fix64(1) + (Fix64)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000);
 				}
 				zero += propVal;
 			}
@@ -208,22 +208,22 @@ public class HuanShouPropUIController : UIControllerBase
 		switch (_1)
 		{
 		case PropertiesId.PropertiesId_HpMax_F:
-			result = _1._0024ZFe();
+			result = _1._0024Lme();
 			break;
 		case PropertiesId.PropertiesId_PhysicDefend_F:
-			result = _1._0024Age();
+			result = _1._0024Mme();
 			break;
 		case PropertiesId.PropertiesId_Attack_F:
-			result = _1._0024age();
+			result = _1._0024mme();
 			break;
 		case PropertiesId.PropertiesId_MagicDefend_F:
-			result = _1._0024Bge();
+			result = _1._0024Nme();
 			break;
 		case PropertiesId.PropertiesId_Spirit_F:
-			result = _1._0024bge();
+			result = _1._0024nme();
 			break;
 		case PropertiesId.PropertiesId_CriticalRate_F:
-			result = _1._0024cge();
+			result = _1._0024ome();
 			break;
 		}
 		return result;

@@ -9,7 +9,7 @@ public class SecretsDailyCopyDataSectionBase : DataSection
 
 	public Dictionary<SecretsCopyType, SecretsDailyCopyInfo> m_dailyCopyInfos = new Dictionary<SecretsCopyType, SecretsDailyCopyInfo>(EqualityComparer.m_secretsCopyTypeComparer);
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_SecretsDailyCopy;
 	}

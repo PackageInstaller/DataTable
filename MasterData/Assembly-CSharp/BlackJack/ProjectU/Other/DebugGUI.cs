@@ -214,7 +214,7 @@ public class DebugGUI : MonoBehaviour
 			}
 			else
 			{
-				string text = (Clipboard.Text = (GUIUtility.systemCopyBuffer = $"ID：{GameStaticVar.gamePlayer._0024PeD()}\nName：{GameStaticVar.gamePlayer._0024UdD()}"));
+				string text = (Clipboard.Text = (GUIUtility.systemCopyBuffer = $"ID：{GameStaticVar.gamePlayer._0024ojD()}\nName：{GameStaticVar.gamePlayer._0024tiD()}"));
 				Debug.Log($"<color=#009900>{text}</color>");
 				TipWindowUITask.ShowTipWindow("已复制\n" + text);
 			}
@@ -248,7 +248,7 @@ public class DebugGUI : MonoBehaviour
 		}
 		if (ToolButton(ref _1, _1, 6f, "重新加载配置"))
 		{
-			GMConfigDataReloadUtility._0024wNb(() =>
+			GMConfigDataReloadUtility._0024ZNb(() =>
 			{
 				Relogin();
 				PlayerPrefs.SetString(m_enterSceneInputPrefKey, m_enterSceneInputStr);
@@ -310,7 +310,7 @@ public class DebugGUI : MonoBehaviour
 			}
 			if (ToolButton(ref _3, num2, 7f, "ClearMtLRedPt"))
 			{
-				GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024mUd(GameFunctionType.GameFunctionType_MonthCard);
+				GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024wzd(GameFunctionType.GameFunctionType_MonthCard);
 			}
 			if (ToolButton(ref _3, num2, 7f, "NewFuncTest"))
 			{
@@ -392,7 +392,7 @@ public class DebugGUI : MonoBehaviour
 			m_showCombatReport = !m_showCombatReport;
 			if (m_showCombatReport)
 			{
-				BattleTrace battleTrace = Singleton<BattleManager>.Instance.curBattle._0024EyC();
+				BattleTrace battleTrace = Singleton<BattleManager>.Instance.curBattle._0024GCd();
 				if (battleTrace != null && battleTrace.SkillTraceLst.Count > 0)
 				{
 					m_showskilltraceIdx = battleTrace.SkillTraceLst.Count - 1;
@@ -412,10 +412,10 @@ public class DebugGUI : MonoBehaviour
 			}
 			foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 			{
-				if (Grid2D._0024ZEb(item._0024KTb()._0024dH(), Singleton<BattleModeHandler>.Instance.m_preClickGridForDebugGUI))
+				if (Grid2D._0024bfb(item._0024pTb()._0024DH(), Singleton<BattleModeHandler>.Instance.m_preClickGridForDebugGUI))
 				{
 					m_showActor = item.BattleActor;
-					if (item._0024Ttb() == SceneActorType.Character)
+					if (item._0024ytb() == SceneActorType.Character)
 					{
 						break;
 					}
@@ -473,7 +473,7 @@ public class DebugGUI : MonoBehaviour
 
 	private void CombatReportWnd(int _1)
 	{
-		BattleTrace battleTrace = Singleton<BattleManager>.Instance.curBattle._0024EyC();
+		BattleTrace battleTrace = Singleton<BattleManager>.Instance.curBattle._0024GCd();
 		if (battleTrace == null || battleTrace.SkillTraceLst.Count <= 0)
 		{
 			return;
@@ -545,18 +545,18 @@ public class DebugGUI : MonoBehaviour
 
 	private void PropertyWnd(int _1)
 	{
-		BattleTrace battleTrace = Singleton<BattleManager>.Instance.curBattle._0024EyC();
+		BattleTrace battleTrace = Singleton<BattleManager>.Instance.curBattle._0024GCd();
 		if (battleTrace == null)
 		{
 			return;
 		}
 		GUILayout.BeginVertical();
 		GUILayout.BeginHorizontal();
-		string arg = ConfigDataUtils._0024kGb(m_showActor._0024EI().NameStrKey);
-		string text = $"角色:{arg},(char:{m_showActor._0024QeC()},actor:{m_showActor._0024EbC()})";
-		if (m_showActor._0024OeC() && m_showActor is BattleActorFaBao battleActorFaBao)
+		string arg = ConfigDataUtils._0024MGb(m_showActor._0024EI().NameStrKey);
+		string text = $"角色:{arg},(char:{m_showActor._0024MIC()},actor:{m_showActor._0024AFC()})";
+		if (m_showActor._0024kIC() && m_showActor is BattleActorFaBao battleActorFaBao)
 		{
-			text = $"角色:{arg},(fabao:{battleActorFaBao._0024Hj()},actor:{m_showActor._0024EbC()})";
+			text = $"角色:{arg},(fabao:{battleActorFaBao._0024Hj()},actor:{m_showActor._0024AFC()})";
 		}
 		GUILayout.TextArea(text, m_textFieldStyle);
 		if (GUILayout.Button("物攻", m_buttonStyle))
@@ -598,19 +598,19 @@ public class DebugGUI : MonoBehaviour
 		}
 		if (GUILayout.Button("计算", m_buttonStyle) && m_showProperty != PropertiesId.PropertiesId_Level && Enum.IsDefined(typeof(PropertiesId), m_showProperty))
 		{
-			battleTrace.PropertyTrace._0024RYA(m_showProperty);
+			battleTrace.PropertyTrace._0024SYA(m_showProperty);
 			battleTrace.PropertyTrace.PropertieCaculateTree.TraceDetail = true;
-			battleTrace.PropertyTrace.PropertieCaculateTree.PropValue = m_showActor._0024ubC(m_showProperty, battleTrace.PropertyTrace.PropertieCaculateTree);
+			battleTrace.PropertyTrace.PropertieCaculateTree.PropValue = m_showActor._0024qFC(m_showProperty, battleTrace.PropertyTrace.PropertieCaculateTree);
 			m_showPropNode = battleTrace.PropertyTrace.PropertieCaculateTree;
 		}
 		GUILayout.EndHorizontal();
 		GUILayout.EndVertical();
 		GUILayout.BeginHorizontal();
-		if (GUILayout.Button("法宝", m_buttonStyle) && m_showActor._0024KbC() is BattleTeamPlayer battleTeamPlayer)
+		if (GUILayout.Button("法宝", m_buttonStyle) && m_showActor._0024GFC() is BattleTeamPlayer battleTeamPlayer)
 		{
-			int num = battleTeamPlayer._0024uiA(m_fabaoSlot, out var _2);
+			int num = battleTeamPlayer._0024QiA(m_fabaoSlot, out var _2);
 			m_fabaoSlot = _2;
-			BattleActorFaBao battleActorFaBao2 = battleTeamPlayer._0024KIA(num);
+			BattleActorFaBao battleActorFaBao2 = battleTeamPlayer._0024GIA(num);
 			if (battleActorFaBao2 != null)
 			{
 				m_showActor = battleActorFaBao2;
@@ -639,7 +639,7 @@ public class DebugGUI : MonoBehaviour
 		{
 			m_scrollpos = GUILayout.BeginScrollView(m_scrollpos);
 			GUILayout.BeginVertical();
-			foreach (ActorBufBase item in m_showActor._0024uBC())
+			foreach (ActorBufBase item in m_showActor._0024PgC())
 			{
 				GUILayout.Label(item.ToString(), m_textFieldStyle);
 			}
@@ -668,7 +668,7 @@ public class DebugGUI : MonoBehaviour
 						GUILayout.Label($"槽位[{i}]: 空", m_textFieldStyle);
 						continue;
 					}
-					string text2 = ((soulItemInfo.Config != null) ? ConfigDataUtils._0024kGb(configDataSoulSuitInfo.NameStrKey) : "Unknown");
+					string text2 = ((soulItemInfo.Config != null) ? ConfigDataUtils._0024MGb(configDataSoulSuitInfo.NameStrKey) : "Unknown");
 					GUILayout.Label($"槽位[{i}]: {text2} (ID:{soulItemInfo.m_itemId}, Lv:{soulItemInfo.Level}, {soulItemInfo.ToString()})", m_textFieldStyle);
 				}
 			}
@@ -692,7 +692,7 @@ public class DebugGUI : MonoBehaviour
 					if (equip.m_scrollInfo != null)
 					{
 						ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(equip.m_scrollInfo.m_itemId);
-						string arg3 = ((configDataItemInfo != null) ? ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey) : "Unknown");
+						string arg3 = ((configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : "Unknown");
 						arg2 = $"{arg3} (ID:{equip.m_scrollInfo.m_itemId}, InstId:{equip.m_scrollInfo.InstanceId})";
 					}
 					GUILayout.Label($"{equip.m_equipType} (阶:{equip.m_section}) - 饰品:{arg2}", m_textFieldStyle);
@@ -748,14 +748,14 @@ public class DebugGUI : MonoBehaviour
 	{
 		m_scrollpos = GUILayout.BeginScrollView(m_scrollpos);
 		GUILayout.BeginVertical();
-		IBattleCompStat battleCompStat = Singleton<BattleManager>.Instance.curBattle._0024XyC();
-		foreach (BattleTeamBase item in Singleton<BattleManager>.Instance.curBattle._0024hqC())
+		IBattleCompStat battleCompStat = Singleton<BattleManager>.Instance.curBattle._0024ZCd();
+		foreach (BattleTeamBase item in Singleton<BattleManager>.Instance.curBattle._0024JUC())
 		{
 			int num = 0;
 			int num2 = 0;
 			int num3 = 0;
 			int num4 = 0;
-			foreach (BattleActorBase item2 in item._0024MHA())
+			foreach (BattleActorBase item2 in item._0024JHA())
 			{
 				if (item2 is BattleActorFacilitie)
 				{
@@ -777,43 +777,43 @@ public class DebugGUI : MonoBehaviour
 			if (num2 > 0 || num3 > 0 || num > 0 || num4 > 0)
 			{
 				GUILayout.BeginVertical();
-				GUILayout.TextArea("队伍类型:" + item._0024kHA().ToString() + " ID:" + item._0024JHA(), m_textFieldStyle);
+				GUILayout.TextArea("队伍类型:" + item._0024hHA().ToString() + " ID:" + item._0024GHA(), m_textFieldStyle);
 				GUILayout.TextArea("单位:" + num + " 机关:" + num2 + " 地形:" + num3 + " 天气:" + num4, m_textFieldStyle);
 				GUILayout.EndVertical();
 			}
 		}
 		GUILayout.BeginVertical();
-		int num5 = battleCompStat._0024OBd(BattleTeamType.TeamA, _1: false);
+		int num5 = battleCompStat._0024Qgd(BattleTeamType.TeamA, _1: false);
 		if (num5 > 0)
 		{
 			GUILayout.TextArea($"TeamA: 死亡：{num5}", m_textFieldStyle);
 		}
-		num5 = battleCompStat._0024OBd(BattleTeamType.TeamANpc, _1: false);
+		num5 = battleCompStat._0024Qgd(BattleTeamType.TeamANpc, _1: false);
 		if (num5 > 0)
 		{
 			GUILayout.TextArea($"TeamANpc: 死亡：{num5}", m_textFieldStyle);
 		}
-		num5 = battleCompStat._0024OBd(BattleTeamType.TeamB, _1: false);
+		num5 = battleCompStat._0024Qgd(BattleTeamType.TeamB, _1: false);
 		if (num5 > 0)
 		{
 			GUILayout.TextArea($"TeamB: 死亡：{num5}", m_textFieldStyle);
 		}
-		num5 = battleCompStat._0024OBd(BattleTeamType.TeamBNpc, _1: false);
+		num5 = battleCompStat._0024Qgd(BattleTeamType.TeamBNpc, _1: false);
 		if (num5 > 0)
 		{
 			GUILayout.TextArea(string.Format("TeamBNpc: 死亡：{0}", num5, false), m_textFieldStyle);
 		}
-		num5 = battleCompStat._0024OBd(BattleTeamType.TeamC, _1: false);
+		num5 = battleCompStat._0024Qgd(BattleTeamType.TeamC, _1: false);
 		if (num5 > 0)
 		{
 			GUILayout.TextArea($"TeamC: 死亡：{num5}", m_textFieldStyle);
 		}
-		num5 = battleCompStat._0024OBd(BattleTeamType.TeamCNpc, _1: false);
+		num5 = battleCompStat._0024Qgd(BattleTeamType.TeamCNpc, _1: false);
 		if (num5 > 0)
 		{
 			GUILayout.TextArea($"TeamCNpc: 死亡：{num5}", m_textFieldStyle);
 		}
-		num5 = battleCompStat._0024OBd(BattleTeamType.Env, _1: false);
+		num5 = battleCompStat._0024Qgd(BattleTeamType.Env, _1: false);
 		if (num5 > 0)
 		{
 			GUILayout.TextArea($"Env: 死亡：{num5}", m_textFieldStyle);
@@ -847,29 +847,29 @@ public class DebugGUI : MonoBehaviour
 
 	private void ShowCardInDeck(ControllerId _1)
 	{
-		IEnumerable<SouShenCardDebugInfo> enumerable = BattleStaticVar.mainBattle._0024grC(_1);
+		IEnumerable<SouShenCardDebugInfo> enumerable = BattleStaticVar.mainBattle._0024IVC(_1);
 		GUILayout.BeginVertical();
 		foreach (SouShenCardDebugInfo item in enumerable)
 		{
-			GUILayout.TextArea($"InstanceId:{item.Card._0024NLA()} ID:{item.Card._0024MLA()} Cost:{item.Cost}", m_textFieldStyle);
+			GUILayout.TextArea($"InstanceId:{item.Card._0024sLA()} ID:{item.Card._0024rLA()} Cost:{item.Cost}", m_textFieldStyle);
 		}
 		GUILayout.EndVertical();
 	}
 
 	private void ShowHandCard(ControllerId _1)
 	{
-		IEnumerable<SouShenCardDebugInfo> enumerable = BattleStaticVar.mainBattle._0024FrC(_1);
+		IEnumerable<SouShenCardDebugInfo> enumerable = BattleStaticVar.mainBattle._0024iVC(_1);
 		GUILayout.BeginVertical();
 		foreach (SouShenCardDebugInfo item in enumerable)
 		{
-			GUILayout.TextArea($"InstanceId:{item.Card._0024NLA()} ID:{item.Card._0024MLA()} Cost:{item.Cost}", m_textFieldStyle);
+			GUILayout.TextArea($"InstanceId:{item.Card._0024sLA()} ID:{item.Card._0024rLA()} Cost:{item.Cost}", m_textFieldStyle);
 		}
 		GUILayout.EndVertical();
 	}
 
 	private void ShowCardBuff(ControllerId _1)
 	{
-		IEnumerable<int> enumerable = BattleStaticVar.mainBattle._0024GrC(_1);
+		IEnumerable<int> enumerable = BattleStaticVar.mainBattle._0024jVC(_1);
 		GUILayout.BeginVertical();
 		foreach (int item in enumerable)
 		{
@@ -889,7 +889,7 @@ public class DebugGUI : MonoBehaviour
 		GUILayout.BeginHorizontal();
 		if (GUILayout.Button("清除", m_buttonStyle))
 		{
-			curBattle._0024WXA();
+			curBattle._0024yXA();
 		}
 		GUILayout.EndHorizontal();
 		GUILayout.BeginHorizontal();
@@ -898,7 +898,7 @@ public class DebugGUI : MonoBehaviour
 		if (GUILayout.Button("复制", m_buttonStyle))
 		{
 			StringBuilder stringBuilder = new StringBuilder();
-			foreach (string item in curBattle._0024xXA())
+			foreach (string item in curBattle._0024YXA())
 			{
 				stringBuilder.Append(item).AppendLine();
 			}
@@ -909,7 +909,7 @@ public class DebugGUI : MonoBehaviour
 		GUILayout.EndHorizontal();
 		m_scrollpos = GUILayout.BeginScrollView(m_scrollpos);
 		GUILayout.BeginVertical();
-		foreach (string item2 in curBattle._0024xXA())
+		foreach (string item2 in curBattle._0024YXA())
 		{
 			GUILayout.TextField(item2, m_textFieldStyle);
 		}
@@ -960,7 +960,7 @@ public class DebugGUI : MonoBehaviour
 		TimelineSceneTask timelineSceneTask = TaskManager.Instance.FindTaskByName<TimelineSceneTask>("OpSceneTask");
 		if (timelineSceneTask != null && ToolButton(ref _1, _1, 3f, "Skiltm"))
 		{
-			timelineSceneTask._0024OPb();
+			timelineSceneTask._0024sPb();
 		}
 		if (BattleStaticVar.isInCutSceneState && ToolButton(ref _1, _1, 3f, "跳剧情") && Singleton<BattleManager>.Instance.curBattleState is ProcessHandlerState processHandlerState)
 		{
@@ -971,7 +971,7 @@ public class DebugGUI : MonoBehaviour
 		if (ToolToggle(ref _1, _1, 1.5f, "FPS", m_isShowFPS) ^ m_isShowFPS)
 		{
 			m_isShowFPS = !m_isShowFPS;
-			GMManager.Instance._0024bob(m_isShowFPS);
+			GMManager.Instance._0024Eob(m_isShowFPS);
 		}
 		if (m_isShowTime = ToolToggle(ref _1, _1, 2.5f, "Time", m_isShowTime))
 		{
@@ -1104,7 +1104,7 @@ public class DebugGUI : MonoBehaviour
 
 	private void LogRunningProcess()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.BattleStateLogRunningProcess);
+		Singleton<EventManager>.Instance._0024vNb(EventID.BattleStateLogRunningProcess);
 		Singleton<GuideManager>.Instance.LogRunningGuideId();
 		if (!Singleton<BattleManager>.HasInstance)
 		{
@@ -1194,7 +1194,7 @@ public class DebugGUI : MonoBehaviour
 		Debug.LogError("BattleStaticVar.battleType is " + BattleStaticVar.battleType);
 		CommandLineModuleNet.GMCmd.SendGMCmdReq("completebattle " + (_1 ? "win" : "lose"), delegate
 		{
-			Singleton<BattleManager>.Instance.mainBattle._0024uzC(_1);
+			Singleton<BattleManager>.Instance.mainBattle._0024wDd(_1);
 		});
 	}
 
@@ -1204,7 +1204,7 @@ public class DebugGUI : MonoBehaviour
 		{
 			foreach (KeyValuePair<int, ConfigDataBattleSceneInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBattleSceneInfo())
 			{
-				string text = ConfigDataUtils._0024kGb(item.Value.SceneNameStrKey);
+				string text = ConfigDataUtils._0024MGb(item.Value.SceneNameStrKey);
 				if (text == _1 || (result <= 0 && text.Contains(_1)))
 				{
 					result = item.Value.ID;
@@ -1228,7 +1228,7 @@ public class DebugGUI : MonoBehaviour
 		{
 			foreach (KeyValuePair<int, ConfigDataBattleSceneInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBattleSceneInfo())
 			{
-				string text = ConfigDataUtils._0024kGb(item.Value.SceneNameStrKey);
+				string text = ConfigDataUtils._0024MGb(item.Value.SceneNameStrKey);
 				if (text == _1 || (sceneId <= 0 && text.Contains(_1)))
 				{
 					sceneId = item.Value.ID;
@@ -1245,16 +1245,16 @@ public class DebugGUI : MonoBehaviour
 			MessageBox.Show($"找不到场景:{_1}");
 			return;
 		}
-		MessageBox.Show($"是否进入场景:{ConfigDataUtils._0024kGb(battleInfo.SceneNameStrKey)}", () =>
+		MessageBox.Show($"是否进入场景:{ConfigDataUtils._0024MGb(battleInfo.SceneNameStrKey)}", () =>
 		{
 			if (battleInfo.AttackStaticActorPoolId > 0)
 			{
-				int num = GameStaticVar.gamePlayer._0024EFd(battleInfo);
-				if (!GameStaticVar.gamePlayer._0024OhD(battleInfo.AttackStaticActorPoolId, num)._0024nld(out var _2))
+				int num = GameStaticVar.gamePlayer._0024hkd(battleInfo);
+				if (!GameStaticVar.gamePlayer._0024EMD(battleInfo.AttackStaticActorPoolId, num)._0024qPd(out var _2))
 				{
 					_2 = EquipSeparatorType.EquipSeparatorType_Unknow;
 				}
-				if (_2 == EquipSeparatorType.EquipSeparatorType_PeakArenaPVP && !GameStaticVar.gamePlayer._0024Brd(_2))
+				if (_2 == EquipSeparatorType.EquipSeparatorType_PeakArenaPVP && !GameStaticVar.gamePlayer._0024FVd(_2))
 				{
 					_2 = EquipSeparatorType.EquipSeparatorType_Unknow;
 				}
@@ -1285,7 +1285,7 @@ public class DebugGUI : MonoBehaviour
 			if (arenaBattleReportPlayBackDataReqNetTask2.Result == 0)
 			{
 				isArenaBattleReport = true;
-				ArenaHelper._0024dDb(arenaBattleReportPlayBackDataReqNetTask2.Report, _1: true);
+				ArenaHelper._0024EDb(arenaBattleReportPlayBackDataReqNetTask2.Report, _1: true);
 			}
 		};
 		arenaBattleReportPlayBackDataReqNetTask.Start();

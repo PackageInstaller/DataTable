@@ -7,12 +7,12 @@ public class BattleActorCompExtraHpBarFake : BattleActorCompBase, IBattleActorCo
 	{
 	}
 
-	public int _0024fFC()
+	public int _0024BkC()
 	{
 		return 0;
 	}
 
-	public int _0024FFC()
+	public int _0024ckC()
 	{
 		return 0;
 	}

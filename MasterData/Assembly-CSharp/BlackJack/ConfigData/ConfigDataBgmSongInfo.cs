@@ -102,7 +102,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameLocKey);
+	public string Name => ConfigDataUtils._0024MGb(NameLocKey);
 
 	[DebuggerNonUserCode]
 	public string DetailComposeLoc
@@ -117,7 +117,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string DetailCompose => ConfigDataUtils._0024kGb(DetailComposeLoc);
+	public string DetailCompose => ConfigDataUtils._0024MGb(DetailComposeLoc);
 
 	[DebuggerNonUserCode]
 	public string DetailSingerLoc
@@ -132,7 +132,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string DetailSinger => ConfigDataUtils._0024kGb(DetailSingerLoc);
+	public string DetailSinger => ConfigDataUtils._0024MGb(DetailSingerLoc);
 
 	[DebuggerNonUserCode]
 	public string DetailHeroLoc
@@ -147,7 +147,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string DetailHero => ConfigDataUtils._0024kGb(DetailHeroLoc);
+	public string DetailHero => ConfigDataUtils._0024MGb(DetailHeroLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBgmSongInfo()

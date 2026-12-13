@@ -75,10 +75,10 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 	public void ShowItem(IPointEvent _1)
 	{
 		PointEvent = _1;
-		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024vfE();
-		ConfigDataWayPointEventInfo config = _1._0024vfE().Config;
+		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024LME();
+		ConfigDataWayPointEventInfo config = _1._0024LME().Config;
 		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(config.ID);
-		m_titleText.text = ConfigDataUtils._0024kGb(worldWayPointEventInfo.Config.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(worldWayPointEventInfo.Config.NameStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(config.FuncTypeParam);
 		if (configDataBattleSceneInfo == null)
 		{
@@ -86,9 +86,9 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_levelText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
+			m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
 		}
-		bool flag = _1._0024TfE(0);
+		bool flag = _1._0024kME(0);
 		m_tipImage.SetToUIStateExtra((config.EventShowType == WayPointEventShowType.WayPointEventShowType_Challlenge) ? "Purple" : "Green");
 		UpdateDropReward();
 		int num = (flag ? config.EnergySuccess : config.FirstEnergySuccess);
@@ -118,8 +118,8 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 
 	private void UpdateDropReward()
 	{
-		ConfigDataWayPointEventInfo config = PointEvent._0024vfE().Config;
-		int num = (PointEvent._0024TfE(0) ? config.RewardDropId : config.FirstRewardDropId);
+		ConfigDataWayPointEventInfo config = PointEvent._0024LME().Config;
+		int num = (PointEvent._0024kME(0) ? config.RewardDropId : config.FirstRewardDropId);
 		if (config.EventType == WayPointEventType.WayPointEventType_Fortuitous)
 		{
 			num = config.RewardDropId;
@@ -153,7 +153,7 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 	{
 		if (EventOnBless != null)
 		{
-			EventOnBless(m_blessingBtn.gameObject, PointEvent._0024VfE());
+			EventOnBless(m_blessingBtn.gameObject, PointEvent._0024mME());
 		}
 	}
 

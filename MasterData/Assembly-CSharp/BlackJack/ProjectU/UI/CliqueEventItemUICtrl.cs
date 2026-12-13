@@ -101,10 +101,10 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 			}
 			if (_1 != null)
 			{
-				string text = ConfigDataUtils._0024kGb(configDataCliqueMission.NameStrKey);
+				string text = ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey);
 				if (string.IsNullOrEmpty(text))
 				{
-					text = ConfigDataUtils._0024kGb(configDataCliqueMission.NameStrKey);
+					text = ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey);
 				}
 				m_txtName.text = text;
 			}
@@ -146,7 +146,7 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 	{
 		if (m_Cfg != null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024kGb(m_Cfg.ClueStrKey));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(m_Cfg.ClueStrKey));
 		}
 	}
 

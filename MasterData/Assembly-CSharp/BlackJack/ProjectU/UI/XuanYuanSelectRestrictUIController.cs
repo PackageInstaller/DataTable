@@ -124,11 +124,11 @@ public class XuanYuanSelectRestrictUIController : UIControllerBase
 		if (configDataBattleAssistInfo != null)
 		{
 			m_selectImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-			string input = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+			string input = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 			string pattern = "[+-]?\\d+%?";
 			string text = Regex.Replace(input, pattern, "<color=#1F8128FF>$0</color>");
 			m_selectDescTxt.text = text;
-			m_selectTitleTxt.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_selectTitleTxt.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
 		}
 	}
 

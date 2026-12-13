@@ -36,8 +36,8 @@ public class DivineWeaponSkillDescUIController : SKillDescItemBase
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo value = item.Value;
 			if (value.UnitId == _1 && value.Level == _1)
 			{
-				UpdateSkillName(m_nameText, ConfigDataUtils._0024kGb(value.NameStrKey));
-				UpdateSkillDesc(m_descText, ConfigDataUtils._0024kGb(value.DescStrKey));
+				UpdateSkillName(m_nameText, ConfigDataUtils._0024MGb(value.NameStrKey));
+				UpdateSkillDesc(m_descText, ConfigDataUtils._0024MGb(value.DescStrKey));
 				break;
 			}
 		}

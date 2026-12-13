@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompProgressReward : GamePlayerCompProgressRewardBase, IGamePlayerCompProgressReward, IGamePlayerCompProgressRewardBase, IGamePlayerComp, IGamePlayerProgressRewardBase, IGamePlayerProgressReward
 {
-	private IProgressRewardDataContainer _0024Mcb;
+	private IProgressRewardDataContainer _0024jeb;
 
 	public GamePlayerCompProgressReward(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -18,17 +18,17 @@ public sealed class GamePlayerCompProgressReward : GamePlayerCompProgressRewardB
 		{
 			return false;
 		}
-		_0024Mcb = _0024kPB()._0024Cmd() as IProgressRewardDataContainer;
+		_0024jeb = _0024fQB()._0024FQd() as IProgressRewardDataContainer;
 		return true;
 	}
 
-	public void _0024wud(int _1, int _1)
+	public void _0024gzd(int _1, int _1)
 	{
 		foreach (int item in ConfigDataLoader.Instance.GetConfigDataProgressRewardInfo(_1).Progress)
 		{
-			if (!_0024uWD(_1, item))
+			if (!_0024Lce(_1, item))
 			{
-				_0024xBc(_1, item);
+				_0024Wec(_1, item);
 				if (item == _1)
 				{
 					break;

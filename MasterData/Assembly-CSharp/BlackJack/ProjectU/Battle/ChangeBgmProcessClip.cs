@@ -8,7 +8,7 @@ public class ChangeBgmProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessChangeBgm actionProcessChangeBgm)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.Change_BattleBgm, actionProcessChangeBgm.m_paramStr);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Change_BattleBgm, actionProcessChangeBgm.m_paramStr);
 		}
 		End();
 	}

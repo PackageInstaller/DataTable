@@ -13,13 +13,13 @@ public class CharacterListStarInfo
 	public List<CharacterStargazingStepInfo> BigStarStepInfos = new List<CharacterStargazingStepInfo>();
 
 	[CompilerGenerated]
-	private int _0024pCA;
+	private int _0024sCA;
 
 	[CompilerGenerated]
-	private bool _0024PCA;
+	private bool _0024SCA;
 
 	[CompilerGenerated]
-	private int _0024qCA;
+	private int _0024tCA;
 
 	public Dictionary<int, bool> StargazingLevelRewardStatus = new Dictionary<int, bool>();
 
@@ -28,12 +28,12 @@ public class CharacterListStarInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pCA;
+			return _0024sCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pCA = value;
+			_0024sCA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class CharacterListStarInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PCA;
+			return _0024SCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PCA = value;
+			_0024SCA = value;
 		}
 	}
 
@@ -56,25 +56,25 @@ public class CharacterListStarInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qCA;
+			return _0024tCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qCA = value;
+			_0024tCA = value;
 		}
 	}
 
-	public CharacterListStarInfo _0024Qgb()
+	public CharacterListStarInfo _0024tgb()
 	{
 		CharacterListStarInfo info = new CharacterListStarInfo();
 		StargazingInfos.ForEach((CharacterStargazingStepInfo characterStargazingStepInfo) =>
 		{
-			info.StargazingInfos.Add(characterStargazingStepInfo._0024ggb());
+			info.StargazingInfos.Add(characterStargazingStepInfo._0024Igb());
 		});
 		AchievementInfos.ForEach((CharacterAchievementInfo characterAchievementInfo) =>
 		{
-			info.AchievementInfos.Add(characterAchievementInfo._0024Pgb());
+			info.AchievementInfos.Add(characterAchievementInfo._0024sgb());
 		});
 		info.CollectReward = CollectReward;
 		info.Footprint = Footprint;
@@ -91,7 +91,7 @@ public class CharacterListStarInfo
 		return info;
 	}
 
-	public static CharacterListStarInfo _0024rgb(List<CharacterStargazingStepInfo> _1, List<CharacterStargazingStepInfo> _1, int _1)
+	public static CharacterListStarInfo _0024Tgb(List<CharacterStargazingStepInfo> _1, List<CharacterStargazingStepInfo> _1, int _1)
 	{
 		CharacterListStarInfo characterListStarInfo = new CharacterListStarInfo();
 		characterListStarInfo.StargazingInfos.AddRange(_1.Select((CharacterStargazingStepInfo characterStargazingStepInfo) => new CharacterStargazingStepInfo
@@ -108,7 +108,7 @@ public class CharacterListStarInfo
 		return characterListStarInfo;
 	}
 
-	public CharacterStargazingStepInfo _0024Rgb()
+	public CharacterStargazingStepInfo _0024ugb()
 	{
 		if (SelectBigStarStepId != 0)
 		{
@@ -117,7 +117,7 @@ public class CharacterListStarInfo
 		return null;
 	}
 
-	public int _0024sgb()
+	public int _0024Ugb()
 	{
 		int totalLv = 0;
 		BigStarStepInfos.ForEach((CharacterStargazingStepInfo characterStargazingStepInfo) =>

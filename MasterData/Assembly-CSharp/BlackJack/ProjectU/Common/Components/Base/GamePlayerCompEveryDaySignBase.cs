@@ -24,43 +24,43 @@ public abstract class GamePlayerCompEveryDaySignBase : GamePlayerCompBase, IGame
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024Xld();
-		m_compBasicCtx = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024fQB()._0024Aqd();
+		m_compBasicCtx = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
-		DateTime dateTime = m_compBasicCtx._0024Jpd();
-		if (!_0024BRB(dateTime))
+		base._0024DUd(_1);
+		DateTime dateTime = m_compBasicCtx._0024NTd();
+		if (!_0024WsB(dateTime))
 		{
-			m_dcBase._0024Ure();
+			m_dcBase._0024OXe();
 		}
 	}
 
-	public DateTime _0024bnD()
+	public DateTime _0024rsD()
 	{
-		return m_dcBase._0024tre();
+		return m_dcBase._0024nXe();
 	}
 
-	public int _0024BnD()
+	public int _0024RsD()
 	{
-		return m_dcBase._0024Tre();
+		return m_dcBase._0024NXe();
 	}
 
-	public bool _0024cnD()
+	public bool _0024ssD()
 	{
-		DateTime dateTime = m_compBasicCtx._0024Jpd();
-		DateTime dateTime2 = new DateTime(m_dcBase._0024tre().Year, m_dcBase._0024tre().Month, m_dcBase._0024tre().Day);
+		DateTime dateTime = m_compBasicCtx._0024NTd();
+		DateTime dateTime2 = new DateTime(m_dcBase._0024nXe().Year, m_dcBase._0024nXe().Month, m_dcBase._0024nXe().Day);
 		return dateTime >= dateTime2.AddDays(1.0);
 	}
 
-	protected bool _0024BRB(DateTime _1)
+	protected bool _0024WsB(DateTime _1)
 	{
-		if (m_dcBase._0024tre().Year == _1.Year)
+		if (m_dcBase._0024nXe().Year == _1.Year)
 		{
-			return m_dcBase._0024tre().Month == _1.Month;
+			return m_dcBase._0024nXe().Month == _1.Month;
 		}
 		return false;
 	}

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class SelectWishJewelryActivityInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private int _0024QKA;
+	private int _0024bLA;
 
 	[CompilerGenerated]
-	private bool _0024rKA;
+	private bool _0024BLA;
 
 	public int UsedExtSelectTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QKA;
+			return _0024bLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QKA = value;
+			_0024bLA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class SelectWishJewelryActivityInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024rKA;
+			return _0024BLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rKA = value;
+			_0024BLA = value;
 		}
 	}
 }

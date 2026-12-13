@@ -10,8 +10,8 @@ public class ActorBufActiveCondActiveSkillCastDistanceCenter : ActorBufActiveCon
 	{
 	}
 
-	public override int _0024IFC(BattleGrid _1, BattleGrid _1)
+	public override int _0024fkC(BattleGrid _1, BattleGrid _1)
 	{
-		return _1._0024dH()._0024Bf(_1._0024dH());
+		return _1._0024DH()._0024cf(_1._0024DH());
 	}
 }

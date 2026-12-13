@@ -204,7 +204,7 @@ public class StoreNPC
 			});
 		}
 		m_uiStateDlg.SetToUIStateExtra("Show");
-		m_txtDlgContent.text = ConfigDataUtils._0024kGb(configDataCharacterPerformanceInfo.WordStrKey);
+		m_txtDlgContent.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
 	}
 
 	public void PlaySpVoice()
@@ -225,7 +225,7 @@ public class StoreNPC
 			});
 		}
 		m_uiStateDlg.SetToUIStateExtra("Show");
-		m_txtDlgContent.text = ConfigDataUtils._0024kGb(m_characterPerformanceSp.WordStrKey);
+		m_txtDlgContent.text = ConfigDataUtils._0024MGb(m_characterPerformanceSp.WordStrKey);
 	}
 
 	public void PlayVoice(bool _1)
@@ -252,11 +252,11 @@ public class StoreNPC
 		m_uiStateDlg.SetToUIStateExtra("Show");
 		if (m_characterPerformanceInfoList.get_Item(num).FmtParam != null && m_characterPerformanceInfoList.get_Item(num).FmtParam.Count > 0)
 		{
-			m_txtDlgContent.text = string.Format(ConfigDataUtils._0024kGb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey), m_characterPerformanceInfoList.get_Item(num).FmtParam.get_Item(Time.frameCount % m_characterPerformanceInfoList.get_Item(num).FmtParam.Count));
+			m_txtDlgContent.text = string.Format(ConfigDataUtils._0024MGb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey), m_characterPerformanceInfoList.get_Item(num).FmtParam.get_Item(Time.frameCount % m_characterPerformanceInfoList.get_Item(num).FmtParam.Count));
 		}
 		else
 		{
-			m_txtDlgContent.text = ConfigDataUtils._0024kGb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey);
+			m_txtDlgContent.text = ConfigDataUtils._0024MGb(m_characterPerformanceInfoList.get_Item(num).Cfg.WordStrKey);
 		}
 		m_iVoiceIdx = num + 1;
 	}

@@ -43,7 +43,7 @@ public static class FengShenEventUtil
 
 	public static FengShenTrainingInfo GetTrainingInfo()
 	{
-		return GameStaticVar.gamePlayer._0024fRd()?.TrainingInfo;
+		return GameStaticVar.gamePlayer._0024jwd()?.TrainingInfo;
 	}
 
 	public static int GetMaxMoraleValue()
@@ -84,12 +84,12 @@ public static class FengShenEventUtil
 	{
 		return _1 switch
 		{
-			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command => ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenLeaderShipTip), 
-			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm => ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenCharmTip), 
-			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Force => ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenForceTip), 
-			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Intellect => ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenIntelligenceTip), 
-			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale => ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenMoraleTip), 
-			_ => ConfigDataUtils._0024KGb(StringTableId.StringTableId_AllPropertyTip), 
+			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command => ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenLeaderShipTip), 
+			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm => ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenCharmTip), 
+			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Force => ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenForceTip), 
+			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Intellect => ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenIntelligenceTip), 
+			FengShenTrainingPropertyType.FengShenTrainingPropertyType_Morale => ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenMoraleTip), 
+			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_AllPropertyTip), 
 		};
 	}
 
@@ -127,7 +127,7 @@ public static class FengShenEventUtil
 		ConfigDataFengShenEntryInfo entryInfo = FengShenGameUtil.GetEntryInfo();
 		int num = ((entryInfo.TrainAssistUnlockInfo.Count > 0) ? entryInfo.TrainAssistUnlockInfo.get_Item(0) : 0);
 		int num2 = ((entryInfo.TrainAssistUnlockInfo.Count > 1) ? entryInfo.TrainAssistUnlockInfo.get_Item(1) : 0);
-		FengShenRoundInfo fengShenRoundInfo = GameStaticVar.gamePlayer._0024fRd();
+		FengShenRoundInfo fengShenRoundInfo = GameStaticVar.gamePlayer._0024jwd();
 		if (fengShenRoundInfo == null)
 		{
 			return true;

@@ -8,16 +8,16 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenGuildHallMonsterRefinerInfo
 {
 	[CompilerGenerated]
-	private List<int> _0024crA;
+	private List<int> _0024MRA;
 
 	[CompilerGenerated]
-	private DateTime _0024CrA;
+	private DateTime _0024nRA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenGuildHallMonsterRefinerInfo _0024drA;
+	private ConfigDataSouShenGuildHallMonsterRefinerInfo _0024NRA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenMonsterRefinerNPCInfo _0024DrA;
+	private ConfigDataSouShenMonsterRefinerNPCInfo _0024oRA;
 
 	public int ID => GuildHallMonsterRefinerConf.ID;
 
@@ -30,12 +30,12 @@ public class SouShenGuildHallMonsterRefinerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024crA;
+			return _0024MRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024crA = value;
+			_0024MRA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class SouShenGuildHallMonsterRefinerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CrA;
+			return _0024nRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CrA = value;
+			_0024nRA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class SouShenGuildHallMonsterRefinerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024drA;
+			return _0024NRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024drA = value;
+			_0024NRA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class SouShenGuildHallMonsterRefinerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DrA;
+			return _0024oRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DrA = value;
+			_0024oRA = value;
 		}
 	}
 
@@ -97,7 +97,7 @@ public class SouShenGuildHallMonsterRefinerInfo
 		}
 	}
 
-	public bool _0024oLb(int _1)
+	public bool _0024RLb(int _1)
 	{
 		if (GuildHallMonsterRefinerConf.UnlockConds.Count == 0)
 		{
@@ -106,10 +106,10 @@ public class SouShenGuildHallMonsterRefinerInfo
 		return GuildHallMonsterRefinerConf.UnlockConds.Contains(_1);
 	}
 
-	public int _0024OLb(DateTime _1)
+	public int _0024sLb(DateTime _1)
 	{
 		int guildHallBaseRate = GuildHallMonsterRefinerConf.GuildHallBaseRate;
-		List<RewardCardInfo> list = _0024pLb();
+		List<RewardCardInfo> list = _0024SLb();
 		guildHallBaseRate += list.Count * ConfigDataSouShenConstInfo.ConstValue.GuildHallOneCardWeight;
 		if (_1 <= WeightRestoreTime)
 		{
@@ -118,7 +118,7 @@ public class SouShenGuildHallMonsterRefinerInfo
 		return guildHallBaseRate;
 	}
 
-	public List<RewardCardInfo> _0024pLb()
+	public List<RewardCardInfo> _0024SLb()
 	{
 		List<RewardCardInfo> list = new List<RewardCardInfo>();
 		foreach (RewardCardInfo item in GuildHallMonsterRefinerConf.RewardCardsInfo)
@@ -131,7 +131,7 @@ public class SouShenGuildHallMonsterRefinerInfo
 		return list;
 	}
 
-	public bool _0024PLb()
+	public bool _0024tLb()
 	{
 		foreach (RewardCardInfo item in GuildHallMonsterRefinerConf.RewardCardsInfo)
 		{

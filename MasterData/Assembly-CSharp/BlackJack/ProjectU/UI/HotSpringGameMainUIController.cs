@@ -206,7 +206,7 @@ public class HotSpringGameMainUIController : UIControllerBase
 
 	public void RefreshAllUIByLogic()
 	{
-		RefreshLeftSecondsUI(m_gameInstance._0024Qsc());
+		RefreshLeftSecondsUI(m_gameInstance._0024MWc());
 		RefreshCurrentScore((int)(long)m_gameInstance.m_gameContext.m_currentTotalScore);
 		if (m_gameInstance.m_gameContext.m_levelConfig.PassSocre == 0)
 		{
@@ -266,12 +266,12 @@ public class HotSpringGameMainUIController : UIControllerBase
 		m_rightTopGroup.SetToUIStateExtra(isInSpaTimeState ? "Full" : "Normal", true);
 		if (isInSpaTimeState)
 		{
-			m_spaTimeSlider.value = (float)m_gameInstance.m_gameContext.m_spaTimeStateData._0024bsc();
+			m_spaTimeSlider.value = (float)m_gameInstance.m_gameContext.m_spaTimeStateData._0024xwc();
 			return;
 		}
-		float num = (float)m_gameInstance.m_gameContext.m_comboProgressData._0024Bsc();
+		float num = (float)m_gameInstance.m_gameContext.m_comboProgressData._0024Xwc();
 		m_comboSlider.value = num;
-		m_comboEffectText.text = string.Format(StringTableId.StringTableId_HotSpringGameComboEffect.GetString(), (int)(long)m_gameInstance._0024Psc());
+		m_comboEffectText.text = string.Format(StringTableId.StringTableId_HotSpringGameComboEffect.GetString(), (int)(long)m_gameInstance._0024LWc());
 		m_comboSliderIcon.SetActiveSafely(num < 0.9999f);
 	}
 

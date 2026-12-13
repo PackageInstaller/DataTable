@@ -95,19 +95,19 @@ public class FengShenLoopBattleUIController : UIControllerBase
 		m_battleButton.interactable = flag;
 		if (!flag)
 		{
-			m_battleTimerTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
+			m_battleTimerTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
 		}
 		int battleSceneId = FengShenGameUtil.GetBattleSceneId();
 		ConfigDataFengShenBattleSceneInfo configDataFengShenBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataFengShenBattleSceneInfo(battleSceneId);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(battleSceneId);
 		int num = configDataFengShenBattleSceneInfo?.Monster ?? 0;
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-		m_bossNameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		m_bossNameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		m_actorSignImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign));
 		m_jobImg.sprite = AssetUtility.GetSprite(CommonUtility.GetCareerPath(configDataCharacterInfo.Career));
 		m_levelText.text = string.Format(StringTableId.StringTableId_LevelFormat.GetString(), configDataFengShenBattleSceneInfo.MonsterLevel);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataFengShenBattleSceneInfo.DescStrKey);
-		m_sceneNameText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.SceneNameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataFengShenBattleSceneInfo.DescStrKey);
+		m_sceneNameText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
 		UpdateSkillInfo(configDataCharacterInfo);
 		UpdateSpine(configDataCharacterInfo);
 		UpdateSelectFabaoInfo();

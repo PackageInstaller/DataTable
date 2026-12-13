@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.Common;
 
 public static class RandomSeedGenerater
 {
-	private static ThreadSaftyRandom _0024Yx = new ThreadSaftyRandom();
+	private static ThreadSaftyRandom _0024BX = new ThreadSaftyRandom();
 
-	public static int _0024Sdb()
+	public static int _0024udb()
 	{
-		return _0024Yx.Next();
+		return _0024BX.Next();
 	}
 }

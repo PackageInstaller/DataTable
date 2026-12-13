@@ -63,14 +63,14 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		StartUITaskWithNet(null, () =>
 		{
 			UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FestivalUITask).Name);
-			FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024dCe(), uIIntentCustom);
+			FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024pIe(), uIIntentCustom);
 		});
 	}
 
 	public static void StartUITaskWithNet(UIIntent _1, Action _1 = null, Action _1 = null)
 	{
 		List<string> list = new List<string>();
-		foreach (ReceiveWordInfo item in GameStaticVar.gamePlayer._0024BpD())
+		foreach (ReceiveWordInfo item in GameStaticVar.gamePlayer._0024RuD())
 		{
 			if (item.m_source == ReceiveWordSource.Friend)
 			{
@@ -243,7 +243,7 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<FestivalSceneController>(m_unitySceneLayer.gameObject);
 				m_sceneCtrl.Init(m_unitySceneLayer);
 			}
-			Singleton<EventManager>.Instance._0024MNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
+			Singleton<EventManager>.Instance._0024qNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
 			UpdateTitlePos(0f);
 		}
 	}
@@ -256,7 +256,7 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 	{
 		base.ClearAllContextAndRes();
 		m_mainCtrl.EventFunType -= MainCtrlOnEventFunType;
-		Singleton<EventManager>.Instance._0024pNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
+		Singleton<EventManager>.Instance._0024SNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
 	}
 
 	private void MainCtrlOnEventFunType(FestivalUIItemBaseController _1)
@@ -291,8 +291,8 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
 		if (festivalInfo != null)
 		{
-			int num = festivalInfo._0024gde();
-			int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024fde());
+			int num = festivalInfo._0024sje();
+			int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024rje());
 			if (num < maxLevel)
 			{
 				StartSpringFestivalFestiveLevelRewardNetTask();
@@ -328,14 +328,14 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		{
 			return;
 		}
-		int num = festivalInfo._0024gde();
-		Dictionary<int, ConfigDataFestiveValueInfo> allConfig = ConfigDataFestiveValueInfo.GetAllConfig(festivalInfo._0024fde());
+		int num = festivalInfo._0024sje();
+		Dictionary<int, ConfigDataFestiveValueInfo> allConfig = ConfigDataFestiveValueInfo.GetAllConfig(festivalInfo._0024rje());
 		List<ShowRewardListInfo> list = new List<ShowRewardListInfo>();
 		foreach (KeyValuePair<int, ConfigDataFestiveValueInfo> item2 in allConfig)
 		{
 			List<BagItem>  = new List<BagItem>();
 			int num2 = 0;
-			string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip6), item2.Key);
+			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip6), item2.Key);
 			bool flag = false;
 			if (item2.Value.FestiveValueRewards != 0)
 			{
@@ -344,8 +344,8 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 			}
 			else
 			{
-				num2 = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(festivalInfo._0024fde()).DecorateBox;
-				text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip9);
+				num2 = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(festivalInfo._0024rje()).DecorateBox;
+				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip9);
 				flag = false;
 			}
 			CommonLogicUtil.ConvertDropIdToBagItemBase(num2, out );
@@ -394,7 +394,7 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 			ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
 			if (festivalInfo != null)
 			{
-				m_festiveValueConf = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024fde(), festivalInfo._0024gde());
+				m_festiveValueConf = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024rje(), festivalInfo._0024sje());
 			}
 		}
 	}

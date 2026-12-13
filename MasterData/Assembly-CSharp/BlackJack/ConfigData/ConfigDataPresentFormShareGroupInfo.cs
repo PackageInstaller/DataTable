@@ -66,7 +66,7 @@ public sealed class ConfigDataPresentFormShareGroupInfo : IMessage<ConfigDataPre
 		}
 	}
 
-	public string AdditionDesc => ConfigDataUtils._0024kGb(AdditionDescStrKey);
+	public string AdditionDesc => ConfigDataUtils._0024MGb(AdditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPresentFormShareGroupInfo()

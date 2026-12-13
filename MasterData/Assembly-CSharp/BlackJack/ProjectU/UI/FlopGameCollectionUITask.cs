@@ -145,12 +145,12 @@ public class FlopGameCollectionUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024uJd(OnEventMissionCompleteWait);
+		m_playerContext.GamePlayer._0024xod(OnEventMissionCompleteWait);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024UJd(OnEventMissionCompleteWait);
+		m_playerContext.GamePlayer._0024Xod(OnEventMissionCompleteWait);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -243,10 +243,10 @@ public class FlopGameCollectionUITask : UITask
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(_1);
-		if (GameStaticVar.gamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
+		if (GameStaticVar.gamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattlePassBagFullTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassBagFullTip));
 			return;
 		}
 		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);

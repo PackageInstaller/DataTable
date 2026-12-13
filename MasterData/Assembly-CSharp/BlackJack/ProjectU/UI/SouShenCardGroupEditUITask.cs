@@ -157,7 +157,7 @@ public class SouShenCardGroupEditUITask(string _1) : UITask(typeof(SouShenCardGr
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024ZYD(_1, m_groupId, _1, _1 == ENSouShenCardGroupCardType.Refiner, out var _2);
+			projectUPlayerContext.GamePlayer._0024Xee(_1, m_groupId, _1, _1 == ENSouShenCardGroupCardType.Refiner, out var _2);
 			if (_2 != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -177,7 +177,7 @@ public class SouShenCardGroupEditUITask(string _1) : UITask(typeof(SouShenCardGr
 		}
 		if (!_1 && _1 == ENSouShenCardGroupCardType.Character)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024czD(m_groupId);
+			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024aEe(m_groupId);
 			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = ((souShenCardGroupInfo != null && souShenCardGroupInfo.CharacterCards.ContainsKey(_1)) ? souShenCardGroupInfo.CharacterCards.get_Item(_1) : null);
 			if (souShenCardGroupCharacterInfo != null)
 			{

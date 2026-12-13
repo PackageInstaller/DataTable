@@ -14,6 +14,6 @@ public class CharacterGenderCliqueConditionInfo : CliqueSingleParamBoolCondition
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024HbC() == (ActorGender)GetParam(0);
+		return _1._0024DFC() == (ActorGender)GetParam(0);
 	}
 }

@@ -49,7 +49,7 @@ public abstract class BattleStateBase
 			{
 				return null;
 			}
-			return battleInstance._0024eYC();
+			return battleInstance._0024gdd();
 		}
 	}
 
@@ -127,7 +127,7 @@ public abstract class BattleStateBase
 
 	protected virtual void OnLoadEnd()
 	{
-		if ((battleSceneConfig == null || !battleSceneConfig._0024rub()) && !Singleton<BattleManager>.Instance.needResultAfterPostStart)
+		if ((battleSceneConfig == null || !battleSceneConfig._0024Vub()) && !Singleton<BattleManager>.Instance.needResultAfterPostStart)
 		{
 			LoadingUITask.StopLoadingUITask(OnLoadingViewCloseEnd);
 		}

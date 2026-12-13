@@ -88,7 +88,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 		OnClick();
 		if (m_data.IsFixStoreItem || m_data.ItemCfg.GiftType != GiftType.GiftType_BackFlow || OperateBackFlowUtil.CheckActvityValid())
 		{
-			if (m_data.IsNewPlayerLimitGift && PlayerContext.GamePlayer._0024VdD() < m_data.PlayerBuyMinLevel)
+			if (m_data.IsNewPlayerLimitGift && PlayerContext.GamePlayer._0024uiD() < m_data.PlayerBuyMinLevel)
 			{
 				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_NewPlayerGiftBuyLevelTip.GetString(), m_data.PlayerBuyMinLevel));
 			}
@@ -117,32 +117,32 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			m_limitRoot.SetActiveSafely(_1: true);
 			if (_1.RefreshParam == 1)
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_DayBuyLimit);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_DayBuyLimit);
 				m_txtlimitTime.text = string.Format(format, _1.MaxCount);
 			}
 			else
 			{
-				string arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_BuyLimit), _1.MaxCount);
-				string arg2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+				string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit), _1.MaxCount);
+				string arg2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 				m_txtlimitTime.text = $"{_1.RefreshParam}{arg2}{arg}";
 			}
 		}
 		else if (_1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_WeekTime)
 		{
 			m_limitRoot.SetActiveSafely(_1: true);
-			string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_WeekBuyLimit), _1.MaxCount);
+			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_WeekBuyLimit), _1.MaxCount);
 			m_txtlimitTime.text = text;
 		}
 		else if (_1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_MonthTime)
 		{
 			m_limitRoot.SetActiveSafely(_1: true);
-			string text2 = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_MonthBuyLimit), _1.MaxCount);
+			string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_MonthBuyLimit), _1.MaxCount);
 			m_txtlimitTime.text = text2;
 		}
 		else if (_1.MaxCount > 0)
 		{
 			m_limitRoot.SetActiveSafely(_1: true);
-			string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_BuyLimit);
+			string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
 			m_txtlimitTime.text = string.Format(format2, _1.MaxCount);
 		}
 		else
@@ -179,7 +179,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			{
 				return false;
 			}
-			_1 = playerContext.GamePlayer._0024TTD(_1.ID);
+			_1 = playerContext.GamePlayer._0024lzD(_1.ID);
 			if (_1 == null)
 			{
 				return false;
@@ -212,7 +212,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 				m_commonUIState.SetToUIStateExtra("DaysLaterFree");
 			}
 			TimeSpan timeSpan = _1.StartSaleTime - currServerTime;
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 			m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(timeSpan));
 			m_fRefreshTime = 1f;
 		}
@@ -232,7 +232,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 						{
 							m_commonUIState.SetToUIStateExtra("DaysLaterAndSeldoutFree");
 						}
-						string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+						string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 						m_txtComingsoon.text = string.Format(format2, UIUtility.TimeSpanToStringDay2(_1.ItemGold.refreshTime - PlayerContext.GetCurrServerTime()));
 						m_fRefreshTime = 1f;
 					}
@@ -244,7 +244,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 				}
 				else
 				{
-					bool flag = (_1.IsLevelGift || _1.IsNewPlayerLimitGift) && PlayerContext.GamePlayer._0024VdD() < _1.PlayerBuyMinLevel;
+					bool flag = (_1.IsLevelGift || _1.IsNewPlayerLimitGift) && PlayerContext.GamePlayer._0024uiD() < _1.PlayerBuyMinLevel;
 					if (_1.Price > 0.0)
 					{
 						m_commonUIState.SetToUIStateExtra(flag ? "Grey" : "Normal");
@@ -267,7 +267,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 					m_commonUIState.SetToUIStateExtra("DaysLaterAndSeldout");
 					if (_3 != null)
 					{
-						string format3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+						string format3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 						m_txtComingsoon.text = string.Format(format3, UIUtility.TimeSpanToStringDay2(_3.NextRefreshTime - PlayerContext.GetCurrServerTime()));
 						m_fRefreshTime = 1f;
 					}
@@ -280,7 +280,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			}
 			else
 			{
-				bool flag2 = (_1.IsLevelGift || _1.IsNewPlayerLimitGift) && PlayerContext.GamePlayer._0024VdD() < _1.PlayerBuyMinLevel;
+				bool flag2 = (_1.IsLevelGift || _1.IsNewPlayerLimitGift) && PlayerContext.GamePlayer._0024uiD() < _1.PlayerBuyMinLevel;
 				m_commonUIState.SetToUIStateExtra(flag2 ? "Grey" : "Normal");
 				ShowSurplus(_1);
 				UpdateNewState(_1);
@@ -372,11 +372,11 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 		if (_1.HasEndSaleTime)
 		{
 			m_goSurplusGroup.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 			TimeSpan timeSpan = _1.EndSaleTime - PlayerContext.GetCurrServerTime();
 			m_txtSurplusValue.text = timeSpan.Days + 1 + text;
 		}
-		if (_1.IsFixStoreItem && _1.IsNewPlayerLimitGift && PlayerContext.GamePlayer._0024VdD() < _1.PlayerBuyMinLevel)
+		if (_1.IsFixStoreItem && _1.IsNewPlayerLimitGift && PlayerContext.GamePlayer._0024uiD() < _1.PlayerBuyMinLevel)
 		{
 			m_commonUIState.SetToUIStateExtra("GreyFree");
 		}
@@ -392,18 +392,18 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			{
 				return 0;
 			}
-			if (backFlowActivityBase._0024tce() == null)
+			if (backFlowActivityBase._0024fIe() == null)
 			{
 				return 0;
 			}
-			DateTime dateTime = backFlowActivityBase._0024gCe();
+			DateTime dateTime = backFlowActivityBase._0024sIe();
 			return dateTime.DayOfYear + dateTime.Year * 1000;
 		}
 		if (_1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Forever || _1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_OperationalActivity || _1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Unknow)
 		{
 			return 0;
 		}
-		return _1?.NextRefreshTime.DayOfYear ?? StoreItemRefreshHelper._0024Ndb(_1.StoreItemRefreshType, _1.StoreItemRefreshParam, projectUPlayerContext.GetCurrServerTime(), 0L).DayOfYear;
+		return _1?.NextRefreshTime.DayOfYear ?? StoreItemRefreshHelper._0024pdb(_1.StoreItemRefreshType, _1.StoreItemRefreshParam, projectUPlayerContext.GetCurrServerTime(), 0L).DayOfYear;
 	}
 
 	public static void ClearNew(int _1, int _1, bool _1, GameFunctionType _1 = GameFunctionType.GameFunctionType_RMBGift)
@@ -416,8 +416,8 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
 			if (configDataGiftStoreItemInfo != null && configDataGiftStoreItemInfo.StoreId == StoreId.StoreId_NewPlayerLimitGift && configDataGiftStoreItemInfo.SpecialRedPoint != SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
 			{
-				GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, configDataGiftStoreItemInfo.ID);
-				GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, configDataGiftStoreItemInfo.ID, _1);
+				GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, configDataGiftStoreItemInfo.ID);
+				GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, configDataGiftStoreItemInfo.ID, _1);
 				return;
 			}
 			break;
@@ -427,15 +427,15 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(_1);
 			if (configDataFixedStoreItemInfo != null && configDataFixedStoreItemInfo.StoreID == StoreId.StoreId_NewPlayerLimitGiftFree)
 			{
-				projectUPlayerContext.GamePlayer._0024pUd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID);
-				projectUPlayerContext.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID, _1);
+				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID);
+				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID, _1);
 				return;
 			}
 			break;
 		}
 		}
 		int _2 = 0;
-		if (projectUPlayerContext.GamePlayer._0024PUd(_1, _1, out _2))
+		if (projectUPlayerContext.GamePlayer._0024Zzd(_1, _1, out _2))
 		{
 			int num = _1;
 			if (_2 > 0)
@@ -446,19 +446,19 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 					{
 						num = 0;
 					}
-					projectUPlayerContext.GamePlayer._0024pUd(_1, _1);
-					projectUPlayerContext.GamePlayer._0024OUd(_1, _1, num);
+					projectUPlayerContext.GamePlayer._0024zzd(_1, _1);
+					projectUPlayerContext.GamePlayer._0024Yzd(_1, _1, num);
 				}
 			}
 			else if (_2 == 0 && !_1)
 			{
-				projectUPlayerContext.GamePlayer._0024pUd(_1, _1);
-				projectUPlayerContext.GamePlayer._0024OUd(_1, _1, num);
+				projectUPlayerContext.GamePlayer._0024zzd(_1, _1);
+				projectUPlayerContext.GamePlayer._0024Yzd(_1, _1, num);
 			}
 		}
 		else
 		{
-			projectUPlayerContext.GamePlayer._0024OUd(_1, _1, (!_1) ? _1 : 0);
+			projectUPlayerContext.GamePlayer._0024Yzd(_1, _1, (!_1) ? _1 : 0);
 		}
 	}
 
@@ -476,7 +476,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			}
 			if (configDataFixedStoreItemInfo.StoreID == StoreId.StoreId_LevelGiftFree)
 			{
-				int num3 = projectUPlayerContext.GamePlayer._0024VdD();
+				int num3 = projectUPlayerContext.GamePlayer._0024uiD();
 				if (!StoreUITask.IsStoreUnlock(StoreId.StoreId_LevelGiftFree) || num3 < configDataFixedStoreItemInfo.PlayerBuyMinLevel)
 				{
 					return false;
@@ -484,13 +484,13 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			}
 			else if (configDataFixedStoreItemInfo.StoreID == StoreId.StoreId_NewPlayerLimitGiftFree)
 			{
-				int num4 = projectUPlayerContext.GamePlayer._0024VdD();
+				int num4 = projectUPlayerContext.GamePlayer._0024uiD();
 				if (!StoreUITask.IsStoreUnlock(StoreId.StoreId_NewPlayerLimitGiftFree) || num4 < configDataFixedStoreItemInfo.PlayerBuyMinLevel)
 				{
 					return false;
 				}
 				int _3;
-				return !GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1, out _3);
+				return !GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1, out _3);
 			}
 			break;
 		}
@@ -503,7 +503,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			}
 			if (configDataGiftStoreItemInfo.StoreId == StoreId.StoreId_LevelGift)
 			{
-				int num = projectUPlayerContext.GamePlayer._0024VdD();
+				int num = projectUPlayerContext.GamePlayer._0024uiD();
 				if (!StoreUITask.IsStoreUnlock(StoreId.StoreId_LevelGift) || num < configDataGiftStoreItemInfo.PlayerBuyMinLevel)
 				{
 					return false;
@@ -511,19 +511,19 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			}
 			else if (configDataGiftStoreItemInfo.StoreId == StoreId.StoreId_NewPlayerLimitGift)
 			{
-				int num2 = projectUPlayerContext.GamePlayer._0024VdD();
+				int num2 = projectUPlayerContext.GamePlayer._0024uiD();
 				if (!StoreUITask.IsStoreUnlock(StoreId.StoreId_NewPlayerLimitGift) || num2 < configDataGiftStoreItemInfo.PlayerBuyMinLevel)
 				{
 					return false;
 				}
 				int _2;
-				return !GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, configDataGiftStoreItemInfo.ID, out _2);
+				return !GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, configDataGiftStoreItemInfo.ID, out _2);
 			}
 			break;
 		}
 		}
 		int _4 = 0;
-		if (projectUPlayerContext.GamePlayer._0024PUd(_1, _1, out _4))
+		if (projectUPlayerContext.GamePlayer._0024Zzd(_1, _1, out _4))
 		{
 			if (_1 && _4 == 0)
 			{
@@ -554,7 +554,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 		if (m_data.StartSaleTime > currServerTime)
 		{
 			TimeSpan timeSpan = m_data.StartSaleTime - currServerTime;
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 			m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(timeSpan));
 			m_bWaitRefresh = timeSpan.TotalSeconds <= 1.0;
 		}
@@ -570,7 +570,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 				{
 					if (m_data.RefreshType != StoreItemRefreshType.StoreItemRefreshType_Forever)
 					{
-						string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+						string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 						m_txtComingsoon.text = string.Format(format2, UIUtility.TimeSpanToStringDay2(m_data.ItemGold.refreshTime - PlayerContext.GetCurrServerTime()));
 						m_fRefreshTime = 1f;
 					}
@@ -587,7 +587,7 @@ public class StoreGiftWareItem : StoreItem<GiftWareItemData>
 			{
 				if (m_data.ItemCfg.StoreItemRefreshType != StoreItemRefreshType.StoreItemRefreshType_Forever && .StoreItemRefreshType != StoreItemRefreshType.StoreItemRefreshType_OperationalActivity && _2 != null)
 				{
-					string format3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+					string format3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 					TimeSpan timeSpan2 = _2.NextRefreshTime - PlayerContext.GetCurrServerTime();
 					m_txtComingsoon.text = string.Format(format3, UIUtility.TimeSpanToStringDay2(timeSpan2));
 					m_bWaitRefresh = timeSpan2.TotalSeconds <= 1.0;

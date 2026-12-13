@@ -41,7 +41,7 @@ public static class BattleCardGameHelper
 			}
 			else if (IsCardGame(_1))
 			{
-				if (GameStaticVar.gamePlayer._0024ozD() > 0)
+				if (GameStaticVar.gamePlayer._0024mEe() > 0)
 				{
 					Singleton<HappeningManager>.Instance.StartBattleHappening(_1, _1);
 				}
@@ -110,22 +110,22 @@ public static class BattleCardGameHelper
 
 	public static int CardGameCurrentManaLimit()
 	{
-		return BattleStaticVar.mainBattle._0024arC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
+		return BattleStaticVar.mainBattle._0024CVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
 	}
 
 	public static int CardGameCurrentCostLeft()
 	{
-		return BattleStaticVar.mainBattle._0024ArC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
+		return BattleStaticVar.mainBattle._0024dVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
 	}
 
 	public static int CardGameDeckLeftCardNum()
 	{
-		return BattleStaticVar.mainBattle._0024ZQC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
+		return BattleStaticVar.mainBattle._0024cVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
 	}
 
 	public static BattleActorSouShenMonsterRefiner GetPlayerRefiner()
 	{
-		return BattleStaticVar.mainBattle._0024BqC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
+		return BattleStaticVar.mainBattle._0024eUC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
 	}
 
 	public static string PlayerRefinerSkillIcon()
@@ -136,7 +136,7 @@ public static class BattleCardGameHelper
 			Debug.LogError("refiner==null");
 			return string.Empty;
 		}
-		return playerRefiner._0024bHA().SepllIcon;
+		return playerRefiner._0024yhA().SepllIcon;
 	}
 
 	public static int PlayerRefinerSkillCost()
@@ -147,7 +147,7 @@ public static class BattleCardGameHelper
 			Debug.LogError("refiner==null");
 			return 0;
 		}
-		return playerRefiner._0024BHA();
+		return playerRefiner._0024YhA();
 	}
 
 	public static string PlayerRefinerImage()
@@ -158,12 +158,12 @@ public static class BattleCardGameHelper
 			Debug.LogError("refiner==null");
 			return string.Empty;
 		}
-		return UIUtility.GetPlayerHeadIconImageName(playerRefiner._0024EI().ID, playerRefiner._0024ReC());
+		return UIUtility.GetPlayerHeadIconImageName(playerRefiner._0024EI().ID, playerRefiner._0024NIC());
 	}
 
 	public static Vector3 GetCurrentTouchPosition()
 	{
-		return Input.GetTouch(0).position;
+		return Input.mousePosition;
 	}
 
 	public static List<BattleGrid> GetTargetGridCanEffectGrids(BattleCardInstanceInfo _1, Grid2D _1)
@@ -173,7 +173,7 @@ public static class BattleCardGameHelper
 			m_grids = new List<BattleGrid>();
 		}
 		m_grids.Clear();
-		if (Grid2D._0024ZEb(_1, Grid2D.Null))
+		if (Grid2D._0024bfb(_1, Grid2D.Null))
 		{
 			return m_grids;
 		}
@@ -207,12 +207,12 @@ public static class BattleCardGameHelper
 
 	public static List<GridDecalData> GetDragCardGridDecal(ControllerId _1, int _1, Grid2D _1, Grid2D _1)
 	{
-		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024YQC(_1, _1);
+		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(_1, _1);
 		if (battleSouShenCard == null)
 		{
 			return null;
 		}
-		if (battleSouShenCard._0024oLA() == SouShenCardType.SouShenCardType_Spell)
+		if (battleSouShenCard._0024SLA() == SouShenCardType.SouShenCardType_Spell)
 		{
 			return GetDragSpellCardGridDecal(_1, _1, _1);
 		}
@@ -226,7 +226,7 @@ public static class BattleCardGameHelper
 			m_decalDataList = new List<GridDecalData>();
 		}
 		m_decalDataList.Clear();
-		if (!BattleStaticVar.mainBattle._0024RuC(_1, _1, out var _, out var _3))
+		if (!BattleStaticVar.mainBattle._0024TYC(_1, _1, out var _, out var _3))
 		{
 			return m_decalDataList;
 		}
@@ -240,12 +240,12 @@ public static class BattleCardGameHelper
 		}
 		for (int num = m_decalDataList.Count - 1; num >= 0; num--)
 		{
-			if (Grid2D._0024ZEb(m_decalDataList.get_Item(num).m_grid2D, _1))
+			if (Grid2D._0024bfb(m_decalDataList.get_Item(num).m_grid2D, _1))
 			{
 				m_decalDataList.RemoveAt(num);
 			}
 		}
-		if (Grid2D._0024afb(_1, Grid2D.Null))
+		if (Grid2D._0024Bfb(_1, Grid2D.Null))
 		{
 			m_decalDataList.Add(new GridDecalData
 			{
@@ -263,22 +263,22 @@ public static class BattleCardGameHelper
 			m_decalDataList = new List<GridDecalData>();
 		}
 		m_decalDataList.Clear();
-		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024YQC(_1, _1);
-		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ((battleSouShenCard != null) ? ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(battleSouShenCard._0024MLA()) : null);
+		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(_1, _1);
+		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ((battleSouShenCard != null) ? ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(battleSouShenCard._0024rLA()) : null);
 		if (configDataSouShenSpellCardInfo == null || configDataSouShenSpellCardInfo.UseCardSelectCond || !GetSkillGridDecalListByEffect(_1, configDataSouShenSpellCardInfo.CardEffects, m_decalDataList))
 		{
 			m_decalDataList.Clear();
-			BattleGrid[,] array = BattleStaticVar.mainBattle._0024gYC();
+			BattleGrid[,] array = BattleStaticVar.mainBattle._0024idd();
 			foreach (BattleGrid battleGrid in array)
 			{
 				m_decalDataList.Add(new GridDecalData
 				{
-					m_grid2D = battleGrid._0024dH(),
+					m_grid2D = battleGrid._0024DH(),
 					m_gridDecalType = BattleGridDecalType.Skill
 				});
 			}
 		}
-		if (Grid2D._0024afb(_1, Grid2D.Null) && BattleStaticVar.mainBattle._0024RuC(_1, _1, out var _, out var _3))
+		if (Grid2D._0024Bfb(_1, Grid2D.Null) && BattleStaticVar.mainBattle._0024TYC(_1, _1, out var _, out var _3))
 		{
 			bool flag = _3.Contains(_1);
 			RemoveGridFromDecalDataList(_1);
@@ -287,14 +287,14 @@ public static class BattleCardGameHelper
 				m_grid2D = _1,
 				m_gridDecalType = (flag ? BattleGridDecalType.GreenGrid : BattleGridDecalType.RedGrid)
 			});
-			if (TryGetSpellCardNormalSkillObj(_1, battleSouShenCard._0024MLA(), out var _4))
+			if (TryGetSpellCardNormalSkillObj(_1, battleSouShenCard._0024rLA(), out var _4))
 			{
 				foreach (BattleGridInfo4Attack item in GetSpellCardFinalRangeRegion(_4, _1))
 				{
-					RemoveGridFromDecalDataList(item.m_battleGrid._0024dH());
+					RemoveGridFromDecalDataList(item.m_battleGrid._0024DH());
 					m_decalDataList.Add(new GridDecalData
 					{
-						m_grid2D = item.m_battleGrid._0024dH(),
+						m_grid2D = item.m_battleGrid._0024DH(),
 						m_gridDecalType = (flag ? BattleGridDecalType.GreenGrid : BattleGridDecalType.RedGrid)
 					});
 				}
@@ -305,8 +305,8 @@ public static class BattleCardGameHelper
 
 	private static List<BattleGridInfo4Attack> GetSpellCardFinalRangeRegion(ActorSkillBase _1, Grid2D _1)
 	{
-		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1);
-		return _1._0024KoC(battleGrid);
+		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1);
+		return _1._0024HSC(battleGrid);
 	}
 
 	public static List<GridDecalData> GetDragRefinerSkillGridDecal(ControllerId _1, Grid2D _1)
@@ -316,21 +316,21 @@ public static class BattleCardGameHelper
 			m_decalDataList = new List<GridDecalData>();
 		}
 		m_decalDataList.Clear();
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024BqC(_1)?._0024bHA();
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024eUC(_1)?._0024yhA();
 		if (configDataSouShenMonsterRefinerInfo == null || !GetSkillGridDecalListByEffect(_1, configDataSouShenMonsterRefinerInfo.SpellEffects, m_decalDataList))
 		{
 			m_decalDataList.Clear();
-			BattleGrid[,] array = BattleStaticVar.mainBattle._0024gYC();
+			BattleGrid[,] array = BattleStaticVar.mainBattle._0024idd();
 			foreach (BattleGrid battleGrid in array)
 			{
 				m_decalDataList.Add(new GridDecalData
 				{
-					m_grid2D = battleGrid._0024dH(),
+					m_grid2D = battleGrid._0024DH(),
 					m_gridDecalType = BattleGridDecalType.Skill
 				});
 			}
 		}
-		if (Grid2D._0024afb(_1, Grid2D.Null) && BattleStaticVar.mainBattle._0024tuC(_1, out var _, out var _3))
+		if (Grid2D._0024Bfb(_1, Grid2D.Null) && BattleStaticVar.mainBattle._0024vYC(_1, out var _, out var _3))
 		{
 			bool flag = _3.Contains(_1);
 			RemoveGridFromDecalDataList(_1);
@@ -339,15 +339,15 @@ public static class BattleCardGameHelper
 				m_grid2D = _1,
 				m_gridDecalType = (flag ? BattleGridDecalType.GreenGrid : BattleGridDecalType.RedGrid)
 			});
-			ActorSkillBase actorSkillBase = GetPlayerRefiner()._0024gHA();
+			ActorSkillBase actorSkillBase = GetPlayerRefiner()._0024dHA();
 			if (actorSkillBase != null)
 			{
 				foreach (BattleGridInfo4Attack item in GetSpellCardFinalRangeRegion(actorSkillBase, _1))
 				{
-					RemoveGridFromDecalDataList(item.m_battleGrid._0024dH());
+					RemoveGridFromDecalDataList(item.m_battleGrid._0024DH());
 					m_decalDataList.Add(new GridDecalData
 					{
-						m_grid2D = item.m_battleGrid._0024dH(),
+						m_grid2D = item.m_battleGrid._0024DH(),
 						m_gridDecalType = (flag ? BattleGridDecalType.GreenGrid : BattleGridDecalType.RedGrid)
 					});
 				}
@@ -362,7 +362,7 @@ public static class BattleCardGameHelper
 		{
 			return false;
 		}
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(_1);
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
 		if (battleActorSouShenMonsterRefiner == null)
 		{
 			return false;
@@ -375,14 +375,14 @@ public static class BattleCardGameHelper
 				continue;
 			}
 			int p = configDataSouShenEffectInfo.P1;
-			ActorSkillBase actorSkillBase = battleActorSouShenMonsterRefiner._0024gdC(p);
+			ActorSkillBase actorSkillBase = battleActorSouShenMonsterRefiner._0024BHC(p);
 			if (actorSkillBase != null)
 			{
-				foreach (BattleGridInfo4Select item2 in actorSkillBase._0024MOC(battleActorSouShenMonsterRefiner._0024WbC()))
+				foreach (BattleGridInfo4Select item2 in actorSkillBase._0024jtC(battleActorSouShenMonsterRefiner._0024SFC()))
 				{
 					m_decalDataList.Add(new GridDecalData
 					{
-						m_grid2D = new Grid2D(item2.m_battleGrid._0024YZc(), item2.m_battleGrid._0024zZc()),
+						m_grid2D = new Grid2D(item2.m_battleGrid._0024ueC(), item2.m_battleGrid._0024UeC()),
 						m_gridDecalType = BattleGridDecalType.Skill
 					});
 				}
@@ -396,7 +396,7 @@ public static class BattleCardGameHelper
 	public static void ShowCardTargetGridEffect(ControllerId _1, int _1)
 	{
 		Singleton<BattleSceneGridManager>.Instance.RemoveAllGridAllEfx();
-		if (!BattleStaticVar.mainBattle._0024RuC(_1, _1, out var _, out var _3))
+		if (!BattleStaticVar.mainBattle._0024TYC(_1, _1, out var _, out var _3))
 		{
 			return;
 		}
@@ -422,11 +422,11 @@ public static class BattleCardGameHelper
 	public static void ShowSpellCardTargetGridEffectForSecondTarget(ControllerId _1, int _1, Grid2D _1)
 	{
 		Singleton<BattleSceneGridManager>.Instance.RemoveAllGridAllEfx();
-		if (!BattleStaticVar.mainBattle._0024suC(_1, _1, _1, out var _, out var _3))
+		if (!BattleStaticVar.mainBattle._0024uYC(_1, _1, _1, out var _, out var _3))
 		{
 			return;
 		}
-		if (BattleStaticVar.mainBattle._0024YQC(_1, _1)._0024oLA() == SouShenCardType.SouShenCardType_Spell)
+		if (BattleStaticVar.mainBattle._0024bVC(_1, _1)._0024SLA() == SouShenCardType.SouShenCardType_Spell)
 		{
 			foreach (Grid2D item in _3)
 			{
@@ -446,11 +446,11 @@ public static class BattleCardGameHelper
 	public static void ShowRefinerSkillTargetGridEffect(ControllerId _1)
 	{
 		Singleton<BattleSceneGridManager>.Instance.RemoveAllGridAllEfx();
-		if (!BattleStaticVar.mainBattle._0024tuC(_1, out var _, out var _3))
+		if (!BattleStaticVar.mainBattle._0024vYC(_1, out var _, out var _3))
 		{
 			return;
 		}
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024BqC(_1)?._0024bHA();
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024eUC(_1)?._0024yhA();
 		GridEffectType gridEffectType = ((configDataSouShenMonsterRefinerInfo != null) ? GetGridEffectTypeFromEffectList(configDataSouShenMonsterRefinerInfo.SpellEffects) : GridEffectType.SkillCureRange);
 		foreach (Grid2D item in _3)
 		{
@@ -506,7 +506,7 @@ public static class BattleCardGameHelper
 		}
 		for (int num = m_decalDataList.Count - 1; num >= 0; num--)
 		{
-			if (Grid2D._0024ZEb(m_decalDataList.get_Item(num).m_grid2D, _1))
+			if (Grid2D._0024bfb(m_decalDataList.get_Item(num).m_grid2D, _1))
 			{
 				m_decalDataList.RemoveAt(num);
 				break;
@@ -516,12 +516,12 @@ public static class BattleCardGameHelper
 
 	public static bool IsSingleTargetCard(ControllerId _1, int _1)
 	{
-		return BattleStaticVar.mainBattle._0024vuC(_1, _1) == 1;
+		return BattleStaticVar.mainBattle._0024xYC(_1, _1) == 1;
 	}
 
 	public static bool IsSingleTargetRefinerSkill(ControllerId _1)
 	{
-		return BattleStaticVar.mainBattle._0024VuC(_1) == 1;
+		return BattleStaticVar.mainBattle._0024XYC(_1) == 1;
 	}
 
 	public static BattleSouShenHandItemRootUI GetHandCardItemUIByCardId(int _1)
@@ -569,9 +569,9 @@ public static class BattleCardGameHelper
 
 	public static bool PlayerHasCanMoveActorsInSouShen()
 	{
-		foreach (BattleActorChar item in BattleStaticVar.mainBattle._0024NqC())
+		foreach (BattleActorChar item in BattleStaticVar.mainBattle._0024qUC())
 		{
-			if (item._0024yfC() == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId && !item._0024qeC() && item._0024LbC())
+			if (item._0024UJC() == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId && !item._0024LIC() && item._0024HFC())
 			{
 				return true;
 			}
@@ -582,14 +582,14 @@ public static class BattleCardGameHelper
 	public static bool CanPlayCardOrRefinerSkill()
 	{
 		int num = CardGameCurrentCostLeft();
-		foreach (BattleSouShenCard item in BattleStaticVar.mainBattle._0024XQC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId))
+		foreach (BattleSouShenCard item in BattleStaticVar.mainBattle._0024aVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId))
 		{
-			if (BattleStaticVar.mainBattle._0024frC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, item) <= num)
+			if (BattleStaticVar.mainBattle._0024HVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, item) <= num)
 			{
 				return true;
 			}
 		}
-		if (BattleStaticVar.mainBattle._0024BqC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId)._0024zhA(out var _))
+		if (BattleStaticVar.mainBattle._0024eUC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId)._0024whA(out var _))
 		{
 			return true;
 		}
@@ -611,8 +611,8 @@ public static class BattleCardGameHelper
 		{
 			return false;
 		}
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(_1);
-		_1 = battleActorSouShenMonsterRefiner._0024gdC(_2);
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
+		_1 = battleActorSouShenMonsterRefiner._0024BHC(_2);
 		return _1 != null;
 	}
 
@@ -646,7 +646,7 @@ public static class BattleCardGameHelper
 		}
 		foreach (int cardEffect in configDataSouShenSpellCardInfo.CardEffects)
 		{
-			int num = SouShenHelper._0024vLb(cardEffect);
+			int num = SouShenHelper._0024YLb(cardEffect);
 			if (num > 0)
 			{
 				_1 = num;
@@ -694,7 +694,7 @@ public static class BattleCardGameHelper
 		}
 		try
 		{
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo = battleActorSouShenMonster._0024VhA()._0024nLA();
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo = battleActorSouShenMonster._0024ShA()._0024RLA();
 			_1 = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterCardInfo(configDataSouShenCardInfo.ID);
 			return !string.IsNullOrEmpty(_1.CardEffectDesc);
 		}

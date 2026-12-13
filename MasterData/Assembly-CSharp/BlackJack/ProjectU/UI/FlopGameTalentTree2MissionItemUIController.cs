@@ -59,15 +59,15 @@ public class FlopGameTalentTree2MissionItemUIController : RollScrollItem
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataTearlessGateFacultyEffectInfo.Icon);
 			m_image.SetNativeSize();
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
-			m_buffDescText.text = ConfigDataUtils._0024kGb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
+			m_buffDescText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
 		}
 		if (configDataMissionInfo != null)
 		{
-			m_missionDescText.text = ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey);
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(configDataMissionInfo.ID);
-			int num = configDataMissionInfo._0024Pjb(0);
-			int num2 = iLBGamePlayerProcessingMissionBase?._0024HBe() ?? num;
+			m_missionDescText.text = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(configDataMissionInfo.ID);
+			int num = configDataMissionInfo._0024tjb(0);
+			int num2 = iLBGamePlayerProcessingMissionBase?._0024THe() ?? num;
 			m_processText.text = $"{num2}/{num}";
 			m_processImage.fillAmount = (float)num2 * 1f / (float)num;
 			m_stateCtrl.SetToUIStateExtra((iLBGamePlayerProcessingMissionBase == null) ? "Activate" : "Inactivate");

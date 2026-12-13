@@ -74,7 +74,7 @@ public class JianghuPracticeSweepUITask(string _1) : UITask(_1)
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
 	{
 		InitPipeLineCtx(_1);
-		m_playerContext.GamePlayer._0024eJd(OnTeamLevelUp);
+		m_playerContext.GamePlayer._0024hod(OnTeamLevelUp);
 		return base.OnStart(_1, _1);
 	}
 
@@ -86,7 +86,7 @@ public class JianghuPracticeSweepUITask(string _1) : UITask(_1)
 
 	protected override void OnStop()
 	{
-		m_playerContext.GamePlayer._0024EJd(OnTeamLevelUp);
+		m_playerContext.GamePlayer._0024Hod(OnTeamLevelUp);
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", null);
@@ -231,7 +231,7 @@ public class JianghuPracticeSweepUITask(string _1) : UITask(_1)
 	{
 		Debug.Log("JianghuPracticeSweepUITask.OnExRewardButtonClick");
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateSweepRewardDropId), list);
+		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateSweepRewardDropId), list);
 		ItemInfo itemInfo = ((list.Count > 0) ? list.get_Item(0) : null);
 		if (itemInfo != null)
 		{
@@ -243,7 +243,7 @@ public class JianghuPracticeSweepUITask(string _1) : UITask(_1)
 	{
 		if (m_isNeedShowTeamLevelUp)
 		{
-			CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+			CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 		}
 		ReturnPrevUITask();
 		Pause();
@@ -292,7 +292,7 @@ public class JianghuPracticeSweepUITask(string _1) : UITask(_1)
 			{
 				if (m_isNeedShowTeamLevelUp)
 				{
-					CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+					CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 				}
 				m_isNeedShowTeamLevelUp = false;
 				m_isSweeping = false;
@@ -307,7 +307,7 @@ public class JianghuPracticeSweepUITask(string _1) : UITask(_1)
 					{
 						if (m_isNeedShowTeamLevelUp)
 						{
-							CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+							CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 						}
 						m_isNeedShowTeamLevelUp = false;
 						m_isSweeping = false;

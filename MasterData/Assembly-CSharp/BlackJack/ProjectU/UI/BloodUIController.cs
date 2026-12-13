@@ -291,13 +291,13 @@ public class BloodUIController : UIControllerBase
 		{
 			if (BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
 			{
-				int num = GameStaticVar.gamePlayer._0024fgD();
-				bool flag = GameStaticVar.gamePlayer._0024ysd(m_owner.BattleActorInfo.CharacterId);
+				int num = GameStaticVar.gamePlayer._0024DlD();
+				bool flag = GameStaticVar.gamePlayer._0024cxd(m_owner.BattleActorInfo.CharacterId);
 				m_differentRoot.SetActiveSafely(!flag && GDTribulationMainUtil.IsSPCharacter(num, m_owner.BattleActorInfo.BattleActor));
 			}
-			if (BattleHelper._0024oUb() && m_piFuState != null)
+			if (BattleHelper._0024SUb() && m_piFuState != null)
 			{
-				int num2 = m_owner.BattleActorInfo.BattleActor._0024teC();
+				int num2 = m_owner.BattleActorInfo.BattleActor._0024pIC();
 				if (num2 > 0)
 				{
 					ConfigDataPeakArenaBloodTitleInfo configDataPeakArenaBloodTitleInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaBloodTitleInfo(num2);
@@ -318,7 +318,7 @@ public class BloodUIController : UIControllerBase
 		bool flag2 = TeamUtility.IsFriendTeamType(m_owner.BattleActorInfo.TeamType);
 		if (BattleStaticVar.hostTeam == null)
 		{
-			flag = ControllerIdHelper._0024Beb(m_owner.BattleActorInfo.ControllerId) == BattleCamp.Attack;
+			flag = ControllerIdHelper._0024deb(m_owner.BattleActorInfo.ControllerId) == BattleCamp.Attack;
 		}
 		m_greenBlood.gameObject.SetActive(flag);
 		m_blueBlood.gameObject.SetActive(!flag & flag2);
@@ -336,9 +336,9 @@ public class BloodUIController : UIControllerBase
 		blood = image;
 		m_blood.fillAmount = (float)m_owner.BattleActorInfo.Hp * 1f / (float)m_owner.BattleActorInfo.MaxHp;
 		ActorSignCareerCtrl.SetInfo(m_owner.BattleActorInfo, m_propertyDummy);
-		m_beastPointRoot.SetActiveSafely(m_owner.BattleActorInfo._0024vtb());
+		m_beastPointRoot.SetActiveSafely(m_owner.BattleActorInfo._0024Ztb());
 		m_shiRoot.SetActiveSafely(m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider);
-		m_buffGroupUIState.SetToUIStateExtra((m_owner.BattleActorInfo._0024ntb() || m_owner.BattleActorInfo._0024vtb() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down");
+		m_buffGroupUIState.SetToUIStateExtra((m_owner.BattleActorInfo._0024Rtb() || m_owner.BattleActorInfo._0024Ztb() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down");
 		HidePropertyRelationSymbol();
 		Enable();
 		UpdateBloodValue();
@@ -439,15 +439,15 @@ public class BloodUIController : UIControllerBase
 		HidePropertyRelationSymbol();
 		foreach (BattleGridInfo4Select item in _1)
 		{
-			if (!Grid2D._0024ZEb(item.m_battleGrid._0024dH(), rawLocation) || !item.m_selectable)
+			if (!Grid2D._0024bfb(item.m_battleGrid._0024DH(), rawLocation) || !item.m_selectable)
 			{
 				continue;
 			}
-			ActorSkillBase actorSkillBase = ((_1 == -1) ? _1.NormalSkill : _1._0024lTb(_1));
+			ActorSkillBase actorSkillBase = ((_1 == -1) ? _1.NormalSkill : _1._0024PTb(_1));
 			string text = "Hide";
 			if (actorSkillBase != null)
 			{
-				int num = BattleHelper._0024AUb(actorSkillBase, m_owner.BattleActorInfo.BattleActor);
+				int num = BattleHelper._0024fUb(actorSkillBase, m_owner.BattleActorInfo.BattleActor);
 				if (num > 0)
 				{
 					text = "Advantage";
@@ -633,7 +633,7 @@ public class BloodUIController : UIControllerBase
 				m_shiPreviewFill.SetActiveSafely(_1: false);
 				return;
 			}
-			int num = (m_owner.BattleActorInfo.BattleActor._0024gFC() ? configDataBattleActorRiderInfo.MoveLengthToGetShiInRider : configDataBattleActorRiderInfo.MoveLengthToGetShiInNoRider);
+			int num = (m_owner.BattleActorInfo.BattleActor._0024CkC() ? configDataBattleActorRiderInfo.MoveLengthToGetShiInRider : configDataBattleActorRiderInfo.MoveLengthToGetShiInNoRider);
 			int num2 = (_1 - 1) / num;
 			int num3 = Mathf.Clamp(m_owner.BattleActorInfo.RiderShi + num2, 0, configDataBattleActorRiderInfo.MaxShiLevel);
 			m_shiPreviewFill.SetActiveSafely(_1: true);
@@ -686,7 +686,7 @@ public class BloodUIController : UIControllerBase
 			return;
 		}
 		Vector3 position = m_owner.HudRoot.position;
-		if (m_owner.BattleActorInfo._0024Vtb())
+		if (m_owner.BattleActorInfo._0024aTb())
 		{
 			position.y += 0.2f;
 		}
@@ -754,7 +754,7 @@ public class BloodUIController : UIControllerBase
 				int hp = m_owner.BattleActorInfo.Hp;
 				int shield = m_owner.BattleActorInfo.Shield;
 				m_blood.DOFillAmount((float)hp * 1f / (float)m_owner.BattleActorInfo.MaxHp, 0.55f).SetEase(Ease.Linear);
-				if (!m_owner.BattleActorInfo._0024Mtb())
+				if (!m_owner.BattleActorInfo._0024rtb())
 				{
 					ShowOrHideShieldUI(_1: false);
 				}
@@ -785,9 +785,9 @@ public class BloodUIController : UIControllerBase
 
 	private void UpdateBeastActionPoint(bool _1)
 	{
-		if (m_owner.BattleActorInfo._0024vtb())
+		if (m_owner.BattleActorInfo._0024Ztb())
 		{
-			float num = ((m_owner.BattleActorInfo._0024UTb() == 0) ? 0f : ((float)m_owner.BattleActorInfo._0024UTb() * 1f / (float)m_owner.BattleActorInfo._0024vTb()));
+			float num = ((m_owner.BattleActorInfo._0024zTb() == 0) ? 0f : ((float)m_owner.BattleActorInfo._0024zTb() * 1f / (float)m_owner.BattleActorInfo._0024ZTb()));
 			if (_1)
 			{
 				m_beastPointProgressBar.value = num;
@@ -814,20 +814,20 @@ public class BloodUIController : UIControllerBase
 	{
 		bool flag = TeamUtility.IsHostTeamActor(m_owner.BattleActorInfo);
 		bool flag2 = TeamUtility.IsFriendTeamType(m_owner.BattleActorInfo.TeamType);
-		bool flag3 = m_owner.BattleActorInfo._0024Ptb();
-		bool flag4 = m_owner.BattleActorInfo._0024ptb();
-		bool flag5 = BattleStaticVar.battleType == BattleType.BattleType_GDTribulation && GameStaticVar.gamePlayer._0024ysd(m_owner.BattleActorInfo.CharacterId);
+		bool flag3 = m_owner.BattleActorInfo._0024utb();
+		bool flag4 = m_owner.BattleActorInfo._0024Ttb();
+		bool flag5 = BattleStaticVar.battleType == BattleType.BattleType_GDTribulation && GameStaticVar.gamePlayer._0024cxd(m_owner.BattleActorInfo.CharacterId);
 		m_friendRoot.SetActiveSafely((!flag & flag2) && !BattleStaticVar.isTeamUpMode);
 		m_missonRoot.SetActiveSafely(flag & flag3);
 		m_forceFormationRoot.SetActiveSafely(flag && !flag3 && !flag4);
 		m_leaderRoot.SetActiveSafely(flag & flag5);
-		m_killRoot.SetActiveSafely(m_owner.BattleActorInfo._0024qtb());
-		m_protectRoot.SetActiveSafely(m_owner.BattleActorInfo._0024Qtb());
+		m_killRoot.SetActiveSafely(m_owner.BattleActorInfo._0024Utb());
+		m_protectRoot.SetActiveSafely(m_owner.BattleActorInfo._0024vtb());
 	}
 
 	private void InitBeastPointProgressBar()
 	{
-		if (!m_owner.BattleActorInfo._0024vtb())
+		if (!m_owner.BattleActorInfo._0024Ztb())
 		{
 			return;
 		}
@@ -840,7 +840,7 @@ public class BloodUIController : UIControllerBase
 			actionPointLine.SetActiveSafely(_1: false);
 		}
 		m_actionPointLine.SetActiveSafely(_1: false);
-		int num = m_owner.BattleActorInfo._0024vTb();
+		int num = m_owner.BattleActorInfo._0024ZTb();
 		int num2 = ((num % 5 != 0) ? (num / 5 + 1) : (num / 5)) - 1;
 		for (int i = 0; i < num2; i++)
 		{
@@ -858,7 +858,7 @@ public class BloodUIController : UIControllerBase
 	private void ShowOrHideShieldUI(bool _1)
 	{
 		m_shieldRoot.SetActiveSafely(_1);
-		m_buffGroupUIState.SetToUIStateExtra((_1 || m_owner.BattleActorInfo._0024vtb() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down", true, false);
+		m_buffGroupUIState.SetToUIStateExtra((_1 || m_owner.BattleActorInfo._0024Ztb() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down", true, false);
 	}
 
 	private void CheckAndHideShieldUI()
@@ -882,7 +882,7 @@ public class BloodUIController : UIControllerBase
 				m_keZhiGroup.SetActiveSafely(_1: false);
 				return;
 			}
-			int num = ((Singleton<BattleModeHandler>.HasInstance && Singleton<BattleModeHandler>.Instance.CastSkillInfo != null) ? Singleton<BattleModeHandler>.Instance.CastSkillInfo._0024AoC() : actor.NormalSkillId);
+			int num = ((Singleton<BattleModeHandler>.HasInstance && Singleton<BattleModeHandler>.Instance.CastSkillInfo != null) ? Singleton<BattleModeHandler>.Instance.CastSkillInfo._0024XsC() : actor.NormalSkillId);
 			m_keZhiText.SetTextSafely(GodDemonUIUtil.GetAttackPercent(actor, m_owner.BattleActorInfo, num));
 		}
 	}

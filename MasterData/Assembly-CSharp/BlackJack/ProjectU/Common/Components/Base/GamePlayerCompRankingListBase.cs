@@ -22,8 +22,8 @@ public abstract class GamePlayerCompRankingListBase : GamePlayerCompBase, IGameP
 		{
 			return false;
 		}
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_dcBase = _0024kPB()._0024kLd();
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024fQB()._0024nqd();
 		return true;
 	}
 }

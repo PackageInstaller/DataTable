@@ -34,7 +34,7 @@ public abstract class CutSceneLoader : BattleStateLoader
 			AudioPlayUtility.PlayBackGroundMusic("BGM_None");
 			if (m_battleState.battleSceneConfig.IsCanSkipSceneAction)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.Battle_ShowSkipCutSceneButton);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Battle_ShowSkipCutSceneButton);
 			}
 		}
 	}
@@ -62,7 +62,7 @@ public abstract class CutSceneLoader : BattleStateLoader
 			MonoSingleton<BattleSceneCameraManager>.Instance.SetFollowActor(null);
 			DialogUITask.PauseUITask();
 			Singleton<BattleSceneManager>.Instance.ToggleScene(MapType.E_MAIN);
-			Singleton<EventManager>.Instance._0024RNb(EventID.Battle_HideSkipCutSceneButton);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Battle_HideSkipCutSceneButton);
 			SetActorCutSceneIdle(_1: false);
 			UnloadEnd();
 		}
@@ -71,7 +71,7 @@ public abstract class CutSceneLoader : BattleStateLoader
 			SetActorCutSceneIdle(_1: false);
 			if (m_battleState.battleSceneConfig.IsCanSkipSceneAction)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.Battle_HideSkipCutSceneButton);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Battle_HideSkipCutSceneButton);
 			}
 			UnloadEnd();
 		}

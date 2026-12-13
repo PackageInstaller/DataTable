@@ -408,12 +408,12 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 			if (configDataMoziCoreUnit != null)
 			{
 				m_coreDescStateCtrl.SetToUIStateExtra("Normal");
-				m_coreNameText.text = ConfigDataUtils._0024kGb(configDataMoziCoreUnit.NameStrKey);
-				m_coreTipText.text = ConfigDataUtils._0024kGb(configDataMoziCoreUnit.WarningInfoStrKey);
+				m_coreNameText.text = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.NameStrKey);
+				m_coreTipText.text = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.WarningInfoStrKey);
 				m_currSlotNumText.text = configDataMoziCoreUnit.BossSkillNum.ToString();
 				m_currCoreLevelText.text = configDataMoziCoreUnit.BossLevel.ToString();
 				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ((configDataMoziCoreUnit.InherentBufID > 0) ? ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataMoziCoreUnit.InherentBufID) : null);
-				m_currCoreDescText.text = ((configDataPassiveSkillInfo != null) ? ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey) : string.Empty);
+				m_currCoreDescText.text = ((configDataPassiveSkillInfo != null) ? ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey) : string.Empty);
 				string text = "None";
 				switch (configDataMoziCoreUnit.CoreQuality)
 				{
@@ -437,7 +437,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 			}
 			else
 			{
-				m_coreNoneText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).CoreTitleStrKey));
+				m_coreNoneText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).CoreTitleStrKey));
 				m_coreDescStateCtrl.SetToUIStateExtra("None");
 				m_coreQualityStateCtrl.SetToUIStateExtra("None");
 			}
@@ -449,7 +449,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		{
 			m_skillDescStateCtrl.SetToUIStateExtra("Normal");
 			SkillUIInfo skillUIInfo = new SkillUIInfo(m_isCoreHighLevel ? configDataMoziSkillUnit.SkillID2 : configDataMoziSkillUnit.SkillID, (SkillTypeEnum)configDataMoziSkillUnit.Type);
-			string text2 = ConfigDataUtils._0024kGb(configDataMoziSkillUnit.NameStrKey);
+			string text2 = ConfigDataUtils._0024MGb(configDataMoziSkillUnit.NameStrKey);
 			m_skillNameText.text = text2;
 			m_skillIconImage.sprite = AssetUtility.GetSprite(skillUIInfo.m_icon);
 			m_skillTypeValueText.text = skillUIInfo.m_typeValue;
@@ -464,11 +464,11 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 			{
 				m_skillDescValueText.SetTextSafely(UnderscoreLinkText.ReplaceLink(skillUIInfo.m_desc));
 			}
-			m_skillTipText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziSkillInfo), text2);
+			m_skillTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziSkillInfo), text2);
 		}
 		else
 		{
-			m_skillNoneText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).SkillTitleStrKey));
+			m_skillNoneText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).SkillTitleStrKey));
 			m_skillDescStateCtrl.SetToUIStateExtra("None");
 		}
 	}
@@ -514,7 +514,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 				ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(_1);
 				if (configDataMoziCoreUnit != null)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024kGb(configDataMoziCoreUnit.UnlockMessageStrKey));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataMoziCoreUnit.UnlockMessageStrKey));
 				}
 				else
 				{
@@ -528,7 +528,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 			ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(_1);
 			if (configDataMoziSkillUnit != null)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024kGb(configDataMoziSkillUnit.UnlockMessageStrKey));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataMoziSkillUnit.UnlockMessageStrKey));
 			}
 			else
 			{

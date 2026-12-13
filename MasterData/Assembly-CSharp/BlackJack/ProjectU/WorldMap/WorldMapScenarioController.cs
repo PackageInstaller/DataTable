@@ -55,8 +55,8 @@ public class WorldMapScenarioController : PrefabControllerBase, IPointerClickHan
 	{
 		if (m_wayPointId != 0 && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024KrD(m_wayPointId);
-			Singleton<EventManager>.Instance._0024sNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
+			WayPointInfo wayPointInfo = projectUPlayerContext.GamePlayer._0024cWD(m_wayPointId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
 		}
 	}
 

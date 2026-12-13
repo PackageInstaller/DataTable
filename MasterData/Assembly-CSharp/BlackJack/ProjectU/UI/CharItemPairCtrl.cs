@@ -34,7 +34,7 @@ public class CharItemPairCtrl : UIControllerBase
 	{
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		m_itemIconCtrl.SetItemInfo(configDataItemInfo);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-		m_charImage.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024mGd().GetCharacterHeadIconPath(staticActor._0024ReC()));
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		m_charImage.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
 	}
 }

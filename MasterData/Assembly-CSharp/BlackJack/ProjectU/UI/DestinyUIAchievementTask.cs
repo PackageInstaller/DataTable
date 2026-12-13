@@ -142,16 +142,16 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
 		base.OnPause();
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 	}
 
 	public void OnUITaskStopOrPause(string _1)
@@ -217,12 +217,12 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 	private void OnToAstro(UIControllerBase _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp, out _2))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterStargazingLevelUp);
 			return;
 		}
-		m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CharacterStarUp, m_ChrID);
+		m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterStarUp, m_ChrID);
 		Pause();
 		DestinyUISkillTask.StartUITask(m_currIntent, m_ChrID);
 	}
@@ -244,15 +244,15 @@ public sealed class DestinyUIAchievementTask(string _1) : UITask(_1)
 
 	public void ShowRecycleReward()
 	{
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(m_ChrID);
-		if (!staticActor._0024Vgd(out var ))
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_ChrID);
+		if (!staticActor._0024yKd(out var ))
 		{
 			CommonUtility.ShowErrorCodeStringInfo();
 			return;
 		}
-		int itemId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemId);
-		int itemNum = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemCount);
-		itemNum = staticActor._0024jgd();
+		int itemId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemId);
+		int itemNum = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_RecycleCharacterFootprintGetItemCount);
+		itemNum = staticActor._0024LKd();
 		m_items.Clear();
 		RecycleCharacterFootprintNetTask recycleCharacterFootprintNetTask = new RecycleCharacterFootprintNetTask(m_ChrID);
 		recycleCharacterFootprintNetTask.EventOnStop += (Task task) =>

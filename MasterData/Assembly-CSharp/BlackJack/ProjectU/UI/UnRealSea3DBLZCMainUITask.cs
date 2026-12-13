@@ -78,7 +78,7 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 			}
 			return false;
 		}
-		if (activityInfo != null && !activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo != null && !activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -107,7 +107,7 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 			}
 			return false;
 		}
-		if (activityInfo != null && !activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo != null && !activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -234,8 +234,8 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 					IsPrevCompleted = flag,
 					IsFirstSeaCnf = (i == configDataUnrealSeaSetting.StartID)
 				};
-				bool flag2 = GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, i, out );
-				flag = GameStaticVar.gamePlayer._0024xTD(i);
+				bool flag2 = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, i, out );
+				flag = GameStaticVar.gamePlayer._0024OzD(i);
 				if ((flag2 && !flag) | flag)
 				{
 					currentSeaInfoId = i;
@@ -282,7 +282,7 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 			}
 		}
 		m_currentSeaInfoId = currentSeaInfoId;
-		bool flag3 = GameStaticVar.gamePlayer._0024xTD(m_currentSeaInfoId);
+		bool flag3 = GameStaticVar.gamePlayer._0024OzD(m_currentSeaInfoId);
 		m_isBattleSuccAndUnlockNext = structParam > 0 && !flag3 && m_currentSeaInfoId != structParam;
 	}
 
@@ -337,7 +337,7 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 		switch (_1.SceneItemInfo.ItemType)
 		{
 		case UnRealSea3DBLZCSceneItemType.SeaInfo:
-			if (!GameStaticVar.gamePlayer._0024yTD(_1.SceneItemInfo.ActivityID, _1.SceneItemInfo.ConfigID, out _2))
+			if (!GameStaticVar.gamePlayer._0024PzD(_1.SceneItemInfo.ActivityID, _1.SceneItemInfo.ConfigID, out _2))
 			{
 				if (_1)
 				{
@@ -347,13 +347,13 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 			}
 			return true;
 		case UnRealSea3DBLZCSceneItemType.News:
-			if (!GameStaticVar.gamePlayer._0024EuD(_1.SceneItemInfo.ActivityID, _1.SceneItemInfo.ConfigID, out _2))
+			if (!GameStaticVar.gamePlayer._0024wzD(_1.SceneItemInfo.ActivityID, _1.SceneItemInfo.ConfigID, out _2))
 			{
 				return false;
 			}
 			return true;
 		case UnRealSea3DBLZCSceneItemType.Action:
-			if (!GameStaticVar.gamePlayer._0024FuD(_1.SceneItemInfo.ActivityID, _1.SceneItemInfo.ConfigID, out _2))
+			if (!GameStaticVar.gamePlayer._0024xzD(_1.SceneItemInfo.ActivityID, _1.SceneItemInfo.ConfigID, out _2))
 			{
 				return false;
 			}
@@ -619,7 +619,7 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 	private bool NeedPlayPV()
 	{
 		int num;
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, -1102, out var ))
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, -1102, out var ))
 		{
 			num = (( != m_settingId) ? 1 : 0);
 			if (num == 0)
@@ -631,8 +631,8 @@ public class UnRealSea3DBLZCMainUITask(string _1) : UITask(_1)
 		{
 			num = 1;
 		}
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, -1102);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, -1102, m_settingId);
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, -1102);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_UnrealSeaAnniversary, -1102, m_settingId);
 		goto IL_0059;
 		IL_0059:
 		return (byte)num != 0;

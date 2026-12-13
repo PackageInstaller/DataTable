@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandSetTrusteeship : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private bool _0024HGA;
+	private bool _0024KGA;
 
 	public bool IsTrusteeship
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HGA;
+			return _0024KGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024HGA = value;
+			_0024KGA = value;
 		}
 	}
 
@@ -29,6 +29,6 @@ public class RawBattleCommandSetTrusteeship : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} IsTrusteeship:{IsTrusteeship}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} IsTrusteeship:{IsTrusteeship}";
 	}
 }

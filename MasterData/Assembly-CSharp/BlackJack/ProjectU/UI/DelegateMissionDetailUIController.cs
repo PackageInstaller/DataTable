@@ -80,7 +80,7 @@ public class DelegateMissionDetailUIController : UIControllerBase
 	public void UpdateView(int _1)
 	{
 		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.DescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.DescStrKey);
 		m_descScrollRect.verticalNormalizedPosition = 1f;
 		UpdateConditionView(configDataDelegateMissionInfo, _1: false, null);
 		DelegateUIUtility.RefreshItemPool(m_pool, configDataDelegateMissionInfo, null, _1: true);
@@ -91,7 +91,7 @@ public class DelegateMissionDetailUIController : UIControllerBase
 	public void UpdateView(int _1, List<int> _1)
 	{
 		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.DescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.DescStrKey);
 		m_descScrollRect.verticalNormalizedPosition = 1f;
 		UpdateConditionView(configDataDelegateMissionInfo, _1: true, _1);
 		DelegateUIUtility.RefreshItemPool(m_pool, configDataDelegateMissionInfo, _1, _1: true);

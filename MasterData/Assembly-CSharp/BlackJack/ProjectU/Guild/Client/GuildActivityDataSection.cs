@@ -12,9 +12,9 @@ public class GuildActivityDataSection : GuildActivityDataSectionBase, IGuildData
 		ProGuildActivityDSInfo proGuildActivityDSInfo = _1 as ProGuildActivityDSInfo;
 		foreach (ProGuildActivityInfo activityInfo in proGuildActivityDSInfo.ActivityInfos)
 		{
-			m_activityInfos.Add(PBTransformer._0024JAB(activityInfo));
+			m_activityInfos.Add(PBTransformer._0024pAB(activityInfo));
 		}
 		m_lastSuccessExpeditionLevelId = proGuildActivityDSInfo.LastSuccessExpeditionLevelId;
-		_0024jcb((ushort)proGuildActivityDSInfo.Version, (ushort)proGuildActivityDSInfo.Version);
+		_0024Kcb((ushort)proGuildActivityDSInfo.Version, (ushort)proGuildActivityDSInfo.Version);
 	}
 }

@@ -104,8 +104,8 @@ public class SixXuanXuTaskUIController : UIControllerBase
 		if (activityInfo != null)
 		{
 			m_limitTimeRoot.SetActiveSafely(_1: true);
-			TimeSpan timeSpan = activityInfo._0024GCe() - GameStaticVar.playerContext.GetCurrServerTime();
-			string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToString3(timeSpan, "0"));
+			TimeSpan timeSpan = activityInfo._0024SIe() - GameStaticVar.playerContext.GetCurrServerTime();
+			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToString3(timeSpan, "0"));
 			m_limitTimeText.SetTextSafely(text);
 		}
 	}

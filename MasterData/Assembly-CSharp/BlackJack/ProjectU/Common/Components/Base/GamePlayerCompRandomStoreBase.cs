@@ -25,14 +25,14 @@ public abstract class GamePlayerCompRandomStoreBase : GamePlayerCompBase, IGameP
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024bLd();
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024fQB()._0024eqd();
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
@@ -43,16 +43,16 @@ public abstract class GamePlayerCompRandomStoreBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	public abstract bool _0024aUd(int _1, out RandomStore _1, out int _1);
+	public abstract bool _0024kzd(int _1, out RandomStore _1, out int _1);
 
-	public bool _0024CSD(RandomStore _1, out int _1)
+	public bool _0024uXD(RandomStore _1, out int _1)
 	{
-		if (!m_compBasicCtxBase._0024reD(_1._0024pkb(), _1._0024Pkb()))
+		if (!m_compBasicCtxBase._0024PjD(_1._0024Skb(), _1._0024tkb()))
 		{
 			_1 = 2008;
 			return false;
 		}
-		if (_1.ManualRefreshNums >= _0024DSD())
+		if (_1.ManualRefreshNums >= _0024vXD())
 		{
 			_1 = 5004;
 			return false;
@@ -61,14 +61,14 @@ public abstract class GamePlayerCompRandomStoreBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	public bool _0024dSD(RandomStoreItem _1, out int _1)
+	public bool _0024UXD(RandomStoreItem _1, out int _1)
 	{
 		if (_1.Bought)
 		{
 			_1 = 5003;
 			return false;
 		}
-		if (!m_compBasicCtxBase._0024reD(_1._0024Tkb(), _1._0024ukb()))
+		if (!m_compBasicCtxBase._0024PjD(_1._0024xkb(), _1._0024Xkb()))
 		{
 			_1 = 5002;
 			return false;
@@ -77,17 +77,17 @@ public abstract class GamePlayerCompRandomStoreBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	public int _0024DSD()
+	public int _0024vXD()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_RandomStoreManualRefreshNumMax);
 	}
 
-	public void _0024Lee()
+	public void _0024Xke()
 	{
 		m_dcBase.ResetManualRefreshCountOfAllRandomStores();
 	}
 
-	private void _0024yBc()
+	private void _0024Xec()
 	{
 		m_dcBase.ResetManualRefreshCountOfAllRandomStores();
 	}

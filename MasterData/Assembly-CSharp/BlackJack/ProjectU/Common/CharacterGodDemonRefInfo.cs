@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterGodDemonRefInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, CharacterGodDemonSlotInfo> _0024CdA;
+	private Dictionary<int, CharacterGodDemonSlotInfo> _0024FdA;
 
 	[CompilerGenerated]
-	private Dictionary<int, CharacterGodDemonSlotInfo> _0024ddA;
+	private Dictionary<int, CharacterGodDemonSlotInfo> _0024gdA;
 
 	public Dictionary<int, CharacterGodDemonSlotInfo> GodDemonAttackLinks
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024CdA;
+			return _0024FdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CdA = value;
+			_0024FdA = value;
 		}
 	}
 
@@ -31,16 +31,16 @@ public class CharacterGodDemonRefInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ddA;
+			return _0024gdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ddA = value;
+			_0024gdA = value;
 		}
 	}
 
-	public static CharacterGodDemonRefInfo _0024zgb(CharInstanceGodDemonRefInfo _1)
+	public static CharacterGodDemonRefInfo _0024BGb(CharInstanceGodDemonRefInfo _1)
 	{
 		CharacterGodDemonRefInfo characterGodDemonRefInfo = new CharacterGodDemonRefInfo();
 		if (_1 == null)
@@ -55,7 +55,7 @@ public class CharacterGodDemonRefInfo
 			}
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonAttackLink in _1.GodDemonAttackLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = CharacterGodDemonSlotInfo._0024aGb(godDemonAttackLink.Value);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo = CharacterGodDemonSlotInfo._0024CGb(godDemonAttackLink.Value);
 				if (characterGodDemonSlotInfo != null)
 				{
 					characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, characterGodDemonSlotInfo);
@@ -70,7 +70,7 @@ public class CharacterGodDemonRefInfo
 			}
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonDefendLink in _1.GodDemonDefendLinks)
 			{
-				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = CharacterGodDemonSlotInfo._0024aGb(godDemonDefendLink.Value);
+				CharacterGodDemonSlotInfo characterGodDemonSlotInfo2 = CharacterGodDemonSlotInfo._0024CGb(godDemonDefendLink.Value);
 				if (characterGodDemonSlotInfo2 != null)
 				{
 					characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, characterGodDemonSlotInfo2);
@@ -80,7 +80,7 @@ public class CharacterGodDemonRefInfo
 		return characterGodDemonRefInfo;
 	}
 
-	public CharacterGodDemonRefInfo _0024Zgb()
+	public CharacterGodDemonRefInfo _0024cGb()
 	{
 		CharacterGodDemonRefInfo characterGodDemonRefInfo = new CharacterGodDemonRefInfo();
 		if (GodDemonAttackLinks != null)
@@ -88,7 +88,7 @@ public class CharacterGodDemonRefInfo
 			characterGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonAttackLink in GodDemonAttackLinks)
 			{
-				characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024AGb());
+				characterGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024dGb());
 			}
 		}
 		if (GodDemonDefendLinks != null)
@@ -96,7 +96,7 @@ public class CharacterGodDemonRefInfo
 			characterGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharacterGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharacterGodDemonSlotInfo> godDemonDefendLink in GodDemonDefendLinks)
 			{
-				characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024AGb());
+				characterGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024dGb());
 			}
 		}
 		return characterGodDemonRefInfo;

@@ -174,7 +174,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string CommonSkillSelectRange => ConfigDataUtils._0024kGb(CommonSkillSelectRangeStrKey);
+	public string CommonSkillSelectRange => ConfigDataUtils._0024MGb(CommonSkillSelectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string AttackTypeNameStrKey
@@ -189,7 +189,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string AttackTypeName => ConfigDataUtils._0024kGb(AttackTypeNameStrKey);
+	public string AttackTypeName => ConfigDataUtils._0024MGb(AttackTypeNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillSelectRangeStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string SkillSelectRange => ConfigDataUtils._0024kGb(SkillSelectRangeStrKey);
+	public string SkillSelectRange => ConfigDataUtils._0024MGb(SkillSelectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillEffectRangeStrKey
@@ -219,7 +219,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string SkillEffectRange => ConfigDataUtils._0024kGb(SkillEffectRangeStrKey);
+	public string SkillEffectRange => ConfigDataUtils._0024MGb(SkillEffectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossSkillSelectRangeStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string BossSkillSelectRange => ConfigDataUtils._0024kGb(BossSkillSelectRangeStrKey);
+	public string BossSkillSelectRange => ConfigDataUtils._0024MGb(BossSkillSelectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossSkillEffectRangeStrKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string BossSkillEffectRange => ConfigDataUtils._0024kGb(BossSkillEffectRangeStrKey);
+	public string BossSkillEffectRange => ConfigDataUtils._0024MGb(BossSkillEffectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSkillRangeInfo()

@@ -9,9 +9,9 @@ public class ActorBufActiveCondAttackSkillNotBeBreak : ActorBufActiveCondWithAct
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -21,7 +21,7 @@ public class ActorBufActiveCondAttackSkillNotBeBreak : ActorBufActiveCondWithAct
 			return false;
 		}
 		ActorSkillBase actionInitiatorActiveSkill = fightCtx.ActionInitiatorActiveSkill;
-		if (actionInitiatorActiveSkill != null && actionInitiatorActiveSkill._0024BDA())
+		if (actionInitiatorActiveSkill != null && actionInitiatorActiveSkill._0024zdA())
 		{
 			return false;
 		}

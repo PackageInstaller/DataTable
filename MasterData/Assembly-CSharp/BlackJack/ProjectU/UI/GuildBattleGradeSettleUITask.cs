@@ -77,7 +77,7 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 	{
 		if (GuildBattleUtil.CanOpenGradeSettle())
 		{
-			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024HSd().GetGuildBattleEntityStaticInfo();
+			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
 			int lastSeasonGradeScore = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonGradeScore;
 			int gradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
 			int num = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonRank - 1;
@@ -101,7 +101,7 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 	{
 		if (GuildBattleUtil.CanOpenGradeSettle())
 		{
-			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024HSd().GetGuildBattleEntityStaticInfo();
+			GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = GameStaticVar.gamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
 			int lastSeasonGradeScore = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonGradeScore;
 			int gradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
 			int num = guildBattleEntityStaticInfo.BalanceInfo.LastSeasonRank - 1;
@@ -132,7 +132,7 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 	{
 		GuildBattleGrade _2 = GuildBattleGrade.GuildBattleGrade_Unknow;
 		int _3 = 0;
-		if (!GuildBattleHelper._0024QIb(_1, out _2, out _3))
+		if (!GuildBattleHelper._0024tIb(_1, out _2, out _3))
 		{
 			return 100;
 		}
@@ -241,7 +241,7 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 	protected override void UpdateDataCache()
 	{
 		m_isSkipShow = false;
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = m_playerContext.GamePlayer._0024HSd().GetGuildBattleEntityStaticInfo();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = m_playerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
 		GuildBattleUtil.ParseGradeScore(m_preGradeScore, out var , out var _);
 		List<int> gradeRankRewardDropGroupIdList = GuildBattleUtil.GetGradeRankRewardDropGroupIdList();
 		m_rewardList = GuildBattleUtil.GetRewardItemList((gradeRankRewardDropGroupIdList != null && gradeRankRewardDropGroupIdList.Count > m_rankIndex) ? gradeRankRewardDropGroupIdList.get_Item(m_rankIndex) : 0);
@@ -290,8 +290,8 @@ public class GuildBattleGradeSettleUITask(string _1) : UITask(_1)
 
 	private void UpdateRedPoint()
 	{
-		m_playerContext.GamePlayer._0024pUd(GameFunctionType.GameFunctionType_GuildBattle, 100);
-		m_playerContext.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_GuildBattle, 100, m_playerContext.GamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo().SeasonInfo.ConfigId);
+		m_playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 100);
+		m_playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 100, m_playerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().SeasonInfo.ConfigId);
 	}
 
 	private void OnBackButtonClick(UIControllerBase _1)

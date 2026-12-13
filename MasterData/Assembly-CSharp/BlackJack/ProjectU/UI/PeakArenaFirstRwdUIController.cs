@@ -122,8 +122,8 @@ public class PeakArenaFirstRwdUIController : UIControllerBase
 		{
 			_1.CreateItem();
 			ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			PeakArenaPlayerInfo peakArenaPlayerInfo = obj.GamePlayer._0024cAD();
-			PeakArenaSeasonInfo peakArenaSeasonInfo = obj.GamePlayer._0024CAD();
+			PeakArenaPlayerInfo peakArenaPlayerInfo = obj.GamePlayer._0024AFD();
+			PeakArenaSeasonInfo peakArenaSeasonInfo = obj.GamePlayer._0024bFD();
 			bool flag = peakArenaSeasonInfo?.ReachGradeRewardAcquired.Contains(-_1.m_cfg.ID) ?? false;
 			bool flag2 = false;
 			bool normal = false;
@@ -181,13 +181,13 @@ public class PeakArenaFirstRwdUIController : UIControllerBase
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		PeakArenaSeasonInfo peakArenaSeasonInfo = projectUPlayerContext.GamePlayer._0024CAD();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = projectUPlayerContext.GamePlayer._0024bFD();
 		if (peakArenaSeasonInfo == null)
 		{
 			Debug.LogWarning("NoSeasonInfo");
 			return;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024AFD();
 		if (peakArenaPlayerInfo == null)
 		{
 			Debug.LogWarning("NoPlayerSeasonInfo");

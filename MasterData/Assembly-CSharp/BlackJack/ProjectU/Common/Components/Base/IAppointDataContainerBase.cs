@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IAppointDataContainerBase
 {
-	void _0024oLe(AppointInfo _1);
+	void _0024ise(AppointInfo _1);
 
-	AppointInfo _0024OLe();
+	AppointInfo _0024Ise();
 
-	void _0024pLe(int _1);
+	void _0024jse(int _1);
 
-	int _0024PLe();
+	int _0024Jse();
 
-	void _0024qLe(int _1);
+	void _0024kse(int _1);
 
-	int _0024QLe();
+	int _0024Kse();
 
-	void _0024rLe(GameFunctionType _1, bool _1);
+	void _0024lse(GameFunctionType _1, bool _1);
 
-	List<GameFunctionType> _0024RLe();
+	List<GameFunctionType> _0024Lse();
 
-	void _0024sLe(GameFunctionType _1);
+	void _0024mse(GameFunctionType _1);
 
-	GameFunctionType _0024SLe();
+	GameFunctionType _0024Mse();
 
-	void _0024tLe(GameFunctionType _1, int _1, int _1);
+	void _0024nse(GameFunctionType _1, int _1, int _1);
 
-	int _0024TLe(GameFunctionType _1, int _1);
+	int _0024Nse(GameFunctionType _1, int _1);
 }

@@ -121,7 +121,7 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 		}
 	}
 
-	public string ToolName => ConfigDataUtils._0024kGb(ToolNameStrKey);
+	public string ToolName => ConfigDataUtils._0024MGb(ToolNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ToolDescStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 		}
 	}
 
-	public string ToolDesc => ConfigDataUtils._0024kGb(ToolDescStrKey);
+	public string ToolDesc => ConfigDataUtils._0024MGb(ToolDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiToolInfo()

@@ -115,15 +115,15 @@ public class CaveRaidActorListUIController : UIControllerBase
 		m_doneActorIdList.Clear();
 		m_deadActorIdList.Clear();
 		m_actorIdList.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 		{
-			int num = item._0024QeC();
-			if (GameStaticVar.gamePlayer._0024StD().Contains(num))
+			int num = item._0024MIC();
+			if (GameStaticVar.gamePlayer._0024kYD().Contains(num))
 			{
 				m_deadActorIdList.Add(num);
 				continue;
 			}
-			if (GameStaticVar.gamePlayer._0024bTd().ContainsKey(num))
+			if (GameStaticVar.gamePlayer._0024lyd().ContainsKey(num))
 			{
 				m_doneActorIdList.Add(num);
 			}
@@ -137,7 +137,7 @@ public class CaveRaidActorListUIController : UIControllerBase
 
 	private int SortByBattlePower(int _1, int _1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-		return GameStaticVar.gamePlayer._0024ahD(_1)._0024GfC().CompareTo(staticActor._0024GfC());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		return GameStaticVar.gamePlayer._0024qmD(_1)._0024dJC().CompareTo(staticActor._0024dJC());
 	}
 }

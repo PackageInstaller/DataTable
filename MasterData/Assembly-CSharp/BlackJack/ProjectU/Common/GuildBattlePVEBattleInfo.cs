@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattlePVEBattleInfo
 {
 	[CompilerGenerated]
-	private int _0024aIA;
+	private int _0024dIA;
 
 	[CompilerGenerated]
-	private int _0024AIA;
+	private int _0024DIA;
 
 	[CompilerGenerated]
-	private int _0024bIA;
+	private int _0024eIA;
 
 	[CompilerGenerated]
-	private int _0024BIA;
+	private int _0024EIA;
 
 	[CompilerGenerated]
-	private int _0024cIA;
+	private int _0024fIA;
 
 	[CompilerGenerated]
-	private int _0024CIA;
+	private int _0024FIA;
 
 	public List<PlayerTeamBattleFormationInfo.Item> ActorDetailInfos = new List<PlayerTeamBattleFormationInfo.Item>();
 
@@ -36,12 +36,12 @@ public class GuildBattlePVEBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aIA;
+			return _0024dIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aIA = value;
+			_0024dIA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class GuildBattlePVEBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AIA;
+			return _0024DIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AIA = value;
+			_0024DIA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class GuildBattlePVEBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bIA;
+			return _0024eIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bIA = value;
+			_0024eIA = value;
 		}
 	}
 
@@ -78,12 +78,12 @@ public class GuildBattlePVEBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BIA;
+			return _0024EIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BIA = value;
+			_0024EIA = value;
 		}
 	}
 
@@ -92,12 +92,12 @@ public class GuildBattlePVEBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cIA;
+			return _0024fIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cIA = value;
+			_0024fIA = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public class GuildBattlePVEBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CIA;
+			return _0024FIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CIA = value;
+			_0024FIA = value;
 		}
 	}
 }

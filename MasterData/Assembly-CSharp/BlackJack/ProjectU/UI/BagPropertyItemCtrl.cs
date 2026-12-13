@@ -36,7 +36,7 @@ public class BagPropertyItemCtrl : UIControllerBase
 		string text = "";
 		PropertiesId id = _1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		string text2;
 		if (_1)
 		{
@@ -56,7 +56,7 @@ public class BagPropertyItemCtrl : UIControllerBase
 		}
 		if (_1 > 0)
 		{
-			text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+			text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
 		}
 		m_txtValue.text = (_1 ? text2 : text);
 		UIUtility.SetCharacterPropImg(m_imgIcon, id);

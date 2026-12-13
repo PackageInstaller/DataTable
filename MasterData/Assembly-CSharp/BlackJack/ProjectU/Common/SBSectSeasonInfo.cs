@@ -7,79 +7,79 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectSeasonInfo
 {
 	[CompilerGenerated]
-	private int _0024yOA;
+	private int _0024IPA;
 
 	[CompilerGenerated]
-	private bool _0024YOA;
+	private bool _0024jPA;
 
 	[CompilerGenerated]
-	private DateTime _0024zOA;
+	private DateTime _0024JPA;
 
 	[CompilerGenerated]
-	private int _0024ZOA;
+	private int _0024kPA;
 
 	[CompilerGenerated]
-	private DateTime _0024apA;
+	private DateTime _0024KPA;
 
 	public Dictionary<int, SBSectCityInfo> CityInfos = new Dictionary<int, SBSectCityInfo>();
 
 	[CompilerGenerated]
-	private bool _0024ApA;
+	private bool _0024lPA;
 
 	public Dictionary<int, int> FormationCharacters = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private SBSectDefenceInfo _0024bpA;
+	private SBSectDefenceInfo _0024LPA;
 
 	[CompilerGenerated]
-	private bool _0024BpA;
+	private bool _0024mPA;
 
 	[CompilerGenerated]
-	private int _0024cpA;
+	private int _0024MPA;
 
 	[CompilerGenerated]
-	private int _0024CpA;
+	private int _0024nPA;
 
 	[CompilerGenerated]
-	private int _0024dpA;
+	private int _0024NPA;
 
 	[CompilerGenerated]
-	private int _0024DpA;
+	private int _0024oPA;
 
 	public Dictionary<string, int> RepeatMatchIgnore = new Dictionary<string, int>();
 
 	public Dictionary<string, int> RepeatBattleIgnore = new Dictionary<string, int>();
 
 	[CompilerGenerated]
-	private int _0024epA;
+	private int _0024OPA;
 
 	[CompilerGenerated]
-	private DateTime _0024EpA;
+	private DateTime _0024pPA;
 
 	[CompilerGenerated]
-	private SBSectChallengeInfo _0024fpA;
+	private SBSectChallengeInfo _0024PPA;
 
 	public SBSectHuanShouSeasonInfo HuanShouSeasonInfo = new SBSectHuanShouSeasonInfo();
 
 	public List<ulong> ReportIds = new List<ulong>();
 
 	[CompilerGenerated]
-	private DateTime _0024FpA;
+	private DateTime _0024qPA;
 
 	[CompilerGenerated]
-	private int _0024gpA;
+	private int _0024QPA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024yOA;
+			return _0024IPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yOA = value;
+			_0024IPA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YOA;
+			return _0024jPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YOA = value;
+			_0024jPA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zOA;
+			return _0024JPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zOA = value;
+			_0024JPA = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZOA;
+			return _0024kPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZOA = value;
+			_0024kPA = value;
 		}
 	}
 
@@ -130,12 +130,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024apA;
+			return _0024KPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024apA = value;
+			_0024KPA = value;
 		}
 	}
 
@@ -144,12 +144,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ApA;
+			return _0024lPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ApA = value;
+			_0024lPA = value;
 		}
 	}
 
@@ -158,12 +158,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bpA;
+			return _0024LPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bpA = value;
+			_0024LPA = value;
 		}
 	}
 
@@ -172,12 +172,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BpA;
+			return _0024mPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BpA = value;
+			_0024mPA = value;
 		}
 	}
 
@@ -186,12 +186,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cpA;
+			return _0024MPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cpA = value;
+			_0024MPA = value;
 		}
 	}
 
@@ -200,12 +200,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CpA;
+			return _0024nPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CpA = value;
+			_0024nPA = value;
 		}
 	}
 
@@ -214,12 +214,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dpA;
+			return _0024NPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dpA = value;
+			_0024NPA = value;
 		}
 	}
 
@@ -228,12 +228,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DpA;
+			return _0024oPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DpA = value;
+			_0024oPA = value;
 		}
 	}
 
@@ -242,12 +242,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024epA;
+			return _0024OPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024epA = value;
+			_0024OPA = value;
 		}
 	}
 
@@ -256,12 +256,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EpA;
+			return _0024pPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EpA = value;
+			_0024pPA = value;
 		}
 	}
 
@@ -270,12 +270,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fpA;
+			return _0024PPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fpA = value;
+			_0024PPA = value;
 		}
 	}
 
@@ -284,12 +284,12 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FpA;
+			return _0024qPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FpA = value;
+			_0024qPA = value;
 		}
 	}
 
@@ -298,16 +298,16 @@ public class SBSectSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gpA;
+			return _0024QPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gpA = value;
+			_0024QPA = value;
 		}
 	}
 
-	public static SBSectSeasonInfo _0024hlb(int _1)
+	public static SBSectSeasonInfo _0024Klb(int _1)
 	{
 		return new SBSectSeasonInfo
 		{

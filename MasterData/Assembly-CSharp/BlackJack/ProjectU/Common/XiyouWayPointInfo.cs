@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouWayPointInfo
 {
 	[CompilerGenerated]
-	private int _0024fUA;
+	private int _0024wwA;
 
 	[CompilerGenerated]
-	private int _0024FUA;
+	private int _0024WwA;
 
 	[CompilerGenerated]
-	private XiyouWayPointType _0024gUA;
+	private XiyouWayPointType _0024xwA;
 
 	[CompilerGenerated]
-	private bool _0024GUA;
+	private bool _0024XwA;
 
 	[CompilerGenerated]
-	private XiyouEventInfo _0024hUA;
+	private XiyouEventInfo _0024ywA;
 
 	public int ConfId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fUA;
+			return _0024wwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fUA = value;
+			_0024wwA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class XiyouWayPointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FUA;
+			return _0024WwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FUA = value;
+			_0024WwA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class XiyouWayPointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gUA;
+			return _0024xwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gUA = value;
+			_0024xwA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class XiyouWayPointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GUA;
+			return _0024XwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GUA = value;
+			_0024XwA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class XiyouWayPointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hUA;
+			return _0024ywA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hUA = value;
+			_0024ywA = value;
 		}
 	}
 }

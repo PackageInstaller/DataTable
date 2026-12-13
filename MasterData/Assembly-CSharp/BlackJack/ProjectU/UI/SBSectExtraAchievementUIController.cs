@@ -42,7 +42,7 @@ public class SBSectExtraAchievementUIController : UIControllerBase
 			Debug.LogError("battleSceneCfg == null:" + configDataSelfBuildSectCityInfo.BattleSceneId);
 			return;
 		}
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 		foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 		{
 			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(battleAchievementId);

@@ -85,8 +85,8 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		InitPipeLineCtx(_1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
@@ -100,8 +100,8 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		InitPipeLineCtx(_1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XingLie_0");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
@@ -176,8 +176,8 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 		base.OnStop();
 		_ = PlayerContext;
 		if ((bool)m_mainCtrl)
@@ -193,8 +193,8 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Destiny);
 		}
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskStopOrPause);
 	}
 
 	public void OnUITaskStopOrPause(string _1)
@@ -363,7 +363,7 @@ public sealed class DestinyUITask(string _1) : UITask(_1)
 	private void OnFetterClick(UIControllerBase _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterStarGroup, out _2))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStarGroup, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterStarGroup);
 			return;

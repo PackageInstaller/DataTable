@@ -10,18 +10,18 @@ public class ActorSkillExtraAction : ActorSkillExtraMove
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		_0024NeA()._0024tI(m_conf.FuncParams.get_Item(0));
-		m_env._0024JmC()._0024bab();
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
-		actionProcessAttackBase._0024KZA(m_owner._0024EbC());
-		_0024dpC(actionProcessAttackBase.m_id);
-		m_env._0024JmC()._0024bab();
+		_0024LeA()._0024tI(m_conf.FuncParams.get_Item(0));
+		m_env._0024gQC()._0024Cab();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		actionProcessAttackBase._0024mZA(m_owner._0024AFC());
+		_0024ZtC(actionProcessAttackBase.m_id);
+		m_env._0024gQC()._0024Cab();
 	}
 
-	protected virtual void _0024dpC(int _1)
+	protected virtual void _0024ZtC(int _1)
 	{
-		m_owner._0024xZA(m_owner, _1, 0);
+		m_owner._0024YZA(m_owner, _1, 0);
 	}
 }

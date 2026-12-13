@@ -197,7 +197,7 @@ public sealed class YiJianLuMainUICtrl : UIControllerBase
 			m_activityTimeText.SetActiveSafely(_1: false);
 			m_bookActivityTip.SetActiveSafely(_1: false);
 		}
-		else if (!_1._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		else if (!_1._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			m_storeButton.SetActiveSafely(_1: false);
 			m_bookActivityTip.SetActiveSafely(_1: false);
@@ -205,10 +205,10 @@ public sealed class YiJianLuMainUICtrl : UIControllerBase
 		}
 		else
 		{
-			string arg = _1._0024FCe().ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			string arg2 = _1._0024gCe().ToString(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			string arg = _1._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			string arg2 = _1._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
 			m_activityTimeText.SetActiveSafely(_1: true);
-			m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+			m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
 			m_bookActivityTip.SetActiveSafely(_1: true);
 		}
 	}

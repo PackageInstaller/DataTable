@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectHuanShouCrystalInfo
 {
 	[CompilerGenerated]
-	private int _0024IqA;
+	private int _0024tQA;
 
 	[CompilerGenerated]
-	private int _0024jqA;
+	private int _0024TQA;
 
 	[CompilerGenerated]
-	private bool _0024JqA;
+	private bool _0024uQA;
 
 	[CompilerGenerated]
-	private int _0024kqA;
+	private int _0024UQA;
 
 	public List<SBSectHuanShouCrystalTermInfo> TermList = new List<SBSectHuanShouCrystalTermInfo>();
 
@@ -31,12 +31,12 @@ public class SBSectHuanShouCrystalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IqA;
+			return _0024tQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IqA = value;
+			_0024tQA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class SBSectHuanShouCrystalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jqA;
+			return _0024TQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jqA = value;
+			_0024TQA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class SBSectHuanShouCrystalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JqA;
+			return _0024uQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JqA = value;
+			_0024uQA = value;
 		}
 	}
 
@@ -73,16 +73,16 @@ public class SBSectHuanShouCrystalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kqA;
+			return _0024UQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kqA = value;
+			_0024UQA = value;
 		}
 	}
 
-	public SBSectHuanShouCrystalInfo _0024Ulb()
+	public SBSectHuanShouCrystalInfo _0024ylb()
 	{
 		SBSectHuanShouCrystalInfo sBSectHuanShouCrystalInfo = new SBSectHuanShouCrystalInfo();
 		sBSectHuanShouCrystalInfo.CrystalId = CrystalId;
@@ -98,12 +98,12 @@ public class SBSectHuanShouCrystalInfo
 			}
 			else
 			{
-				sBSectHuanShouCrystalInfo.TermList.Add(term._0024ulb());
+				sBSectHuanShouCrystalInfo.TermList.Add(term._0024Xlb());
 			}
 		}
 		if (ReforgeTerm != null)
 		{
-			sBSectHuanShouCrystalInfo.ReforgeTerm = ReforgeTerm._0024ulb();
+			sBSectHuanShouCrystalInfo.ReforgeTerm = ReforgeTerm._0024Xlb();
 		}
 		sBSectHuanShouCrystalInfo.RemovedTermTypes.AddRange(RemovedTermTypes);
 		return sBSectHuanShouCrystalInfo;

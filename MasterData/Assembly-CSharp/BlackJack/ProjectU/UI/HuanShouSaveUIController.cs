@@ -72,11 +72,11 @@ public class HuanShouSaveUIController : UIControllerBase
 		ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = SBSectHomeUIUtil.GetCurSeasonConfig();
 		if (SBSectHomeUIUtil.IsInReward() || SBSectHomeUIUtil.IsOnSeason())
 		{
-			m_dateText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardStartDate.Year, curSeasonConfig.RewardStartDate.Month, curSeasonConfig.RewardStartDate.Day) + "-" + string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardEndDate.Year, curSeasonConfig.RewardEndDate.Month, curSeasonConfig.RewardEndDate.Day);
+			m_dateText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardStartDate.Year, curSeasonConfig.RewardStartDate.Month, curSeasonConfig.RewardStartDate.Day) + "-" + string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip8), curSeasonConfig.RewardEndDate.Year, curSeasonConfig.RewardEndDate.Month, curSeasonConfig.RewardEndDate.Day);
 		}
 		else
 		{
-			m_dateText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanShouTip10);
+			m_dateText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip10);
 		}
 	}
 

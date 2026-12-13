@@ -16,7 +16,7 @@ public class GuildBattleMainGuildInsUIController : MonoBehaviour
 			ulong num = 0uL;
 			if (isMy)
 			{
-				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024HSd()._0024IXc().GuildId;
+				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd()._0024EcC().GuildId;
 			}
 			return GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx)?.GuildInfo.GuildId ?? 0;
 		}

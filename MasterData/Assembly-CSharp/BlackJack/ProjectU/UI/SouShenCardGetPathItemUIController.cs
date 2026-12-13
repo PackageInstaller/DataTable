@@ -48,18 +48,18 @@ public class SouShenCardGetPathItemUIController : UIControllerBase
 		m_descText.text = ItemApproachExtension.GetApproachName(_1);
 		if (_1.PathType == GetPathType.GetPathType_SouShenBattle && m_iconImage != null && m_iconImageStateCtrl != null && m_iconImageDark != null)
 		{
-			SouShenFengYaoLuInfo souShenFengYaoLuInfo = GameStaticVar.gamePlayer._0024HzD(_1.ID);
+			SouShenFengYaoLuInfo souShenFengYaoLuInfo = GameStaticVar.gamePlayer._0024FEe(_1.ID);
 			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(souShenFengYaoLuInfo.FengYaoLuConf.GuildHallMonsterRefinerId);
 			ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner);
 			int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 			if (souShenFengYaoLuInfo.UnlockName)
 			{
-				m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardBattleGetTip), configDataCharacterInfo.Name);
+				m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardBattleGetTip), configDataCharacterInfo.Name);
 			}
 			else
 			{
-				m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardBattleGetTip), "???");
+				m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardBattleGetTip), "???");
 			}
 			string characterHeadIconPath = configDataCharacterInfo.GetCharacterHeadIconPath();
 			m_iconImage.sprite = AssetUtility.GetSprite(characterHeadIconPath);
@@ -75,7 +75,7 @@ public class SouShenCardGetPathItemUIController : UIControllerBase
 			break;
 		case GetPathType.GetPathType_SouShenBattle:
 		{
-			SouShenFengYaoLuInfo souShenFengYaoLuInfo2 = GameStaticVar.gamePlayer._0024HzD(_1.ID);
+			SouShenFengYaoLuInfo souShenFengYaoLuInfo2 = GameStaticVar.gamePlayer._0024FEe(_1.ID);
 			if (souShenFengYaoLuInfo2 == null || !souShenFengYaoLuInfo2.UnlockAll)
 			{
 				text = "NotTurned";
@@ -83,7 +83,7 @@ public class SouShenCardGetPathItemUIController : UIControllerBase
 			break;
 		}
 		case GetPathType.GetPathType_SouShenMission:
-			if ((ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1.P1) != null && GameStaticVar.gamePlayer._0024ZRD(_1.P1)) || GameStaticVar.gamePlayer._0024lzD((SouShenAchieveType)_1.ID))
+			if ((ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1.P1) != null && GameStaticVar.gamePlayer._0024rxD(_1.P1)) || GameStaticVar.gamePlayer._0024jEe((SouShenAchieveType)_1.ID))
 			{
 				text = "Acquired";
 			}
@@ -103,18 +103,18 @@ public class SouShenCardGetPathItemUIController : UIControllerBase
 	{
 		if (m_iconImage != null && m_iconImageStateCtrl != null && m_iconImageDark != null)
 		{
-			SouShenFengYaoLuInfo souShenFengYaoLuInfo = GameStaticVar.gamePlayer._0024HzD(_1);
+			SouShenFengYaoLuInfo souShenFengYaoLuInfo = GameStaticVar.gamePlayer._0024FEe(_1);
 			ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(souShenFengYaoLuInfo.FengYaoLuConf.GuildHallMonsterRefinerId);
 			ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner);
 			int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 			if (souShenFengYaoLuInfo.UnlockName)
 			{
-				m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardBattleGetTip), configDataCharacterInfo.Name);
+				m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardBattleGetTip), configDataCharacterInfo.Name);
 			}
 			else
 			{
-				m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardBattleGetTip), "???");
+				m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardBattleGetTip), "???");
 			}
 			string characterHeadIconPath = configDataCharacterInfo.GetCharacterHeadIconPath();
 			m_iconImage.sprite = AssetUtility.GetSprite(characterHeadIconPath);

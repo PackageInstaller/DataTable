@@ -64,7 +64,7 @@ public class RecActivityItemUIController : UIControllerBase
 			Debug.LogError("BackFlowHeadlinesItemInfo not found: " + _1);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024JcD(_1, out var _))
+		if (!GameStaticVar.gamePlayer._0024ihD(_1, out var _))
 		{
 			m_previewRewardBtn.SetActiveSafely(_1: false);
 		}
@@ -84,15 +84,15 @@ public class RecActivityItemUIController : UIControllerBase
 		}
 		if (m_redComp1 != null)
 		{
-			m_redComp1._0024Dpb(0, _1.ID, _1: false);
-			m_redComp1._0024Dpb(1, _1);
-			m_redComp1._0024cpb();
+			m_redComp1._0024hpb(0, _1.ID, _1: false);
+			m_redComp1._0024hpb(1, _1);
+			m_redComp1._0024Fpb();
 		}
 		else if (m_redComp2 != null)
 		{
-			m_redComp2._0024Dpb(0, _1.ID, _1: false);
-			m_redComp2._0024Dpb(1, _1);
-			m_redComp1._0024cpb();
+			m_redComp2._0024hpb(0, _1.ID, _1: false);
+			m_redComp2._0024hpb(1, _1);
+			m_redComp1._0024Fpb();
 		}
 		if (m_previewBGPrefabDummy.childCount > 0)
 		{

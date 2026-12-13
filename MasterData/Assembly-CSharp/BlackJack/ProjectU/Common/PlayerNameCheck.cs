@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class PlayerNameCheck
 {
-	public static bool _0024Hdb(string _1, string _1, out int _1)
+	public static bool _0024jdb(string _1, string _1, out int _1)
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
@@ -29,7 +29,7 @@ public static class PlayerNameCheck
 			_1 = 2013;
 			return false;
 		}
-		if (Singleton<SensitiveWordManager>.Default._0024Jdb(_1, _1))
+		if (Singleton<SensitiveWordManager>.Default._0024ldb(_1, _1))
 		{
 			_1 = 2001;
 			return false;

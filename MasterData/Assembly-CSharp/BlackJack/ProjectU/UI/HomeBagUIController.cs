@@ -123,9 +123,9 @@ public sealed class HomeBagUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_toggleGroup.actionOnSelectionChanged = ActionOnSelectionChanged;
-		m_toggleGroup._0024qSb(m_itemButton);
-		m_toggleGroup._0024qSb(m_foodButton);
-		m_itemButton._0024RSb(_1: true);
+		m_toggleGroup._0024USb(m_itemButton);
+		m_toggleGroup._0024USb(m_foodButton);
+		m_itemButton._0024wSb(_1: true);
 		m_pattenLeftImgInsPool.Setup(m_bordItem, m_bordContent);
 		InitLoopScrollViewRect();
 		m_loopScrollView.onValueChanged.AddListener(delegate
@@ -200,11 +200,11 @@ public sealed class HomeBagUIController : UIControllerBase
 	{
 		if (m_itemType == ItemType.ItemType_HomeSceneCustomizeObject)
 		{
-			m_toggleGroup._0024OSb(m_itemButton, true, false);
+			m_toggleGroup._0024tSb(m_itemButton, true, false);
 		}
 		else if (m_itemType == ItemType.ItemType_HomeFood)
 		{
-			m_toggleGroup._0024OSb(m_foodButton, true, false);
+			m_toggleGroup._0024tSb(m_foodButton, true, false);
 		}
 	}
 
@@ -228,7 +228,7 @@ public sealed class HomeBagUIController : UIControllerBase
 	private void ShowMatList()
 	{
 		m_matPool.Deactive();
-		List<BagItem> list = GameStaticVar.gamePlayer._0024NOd<BagItem>(ItemType.ItemType_HomeMaterial).ToList();
+		List<BagItem> list = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeMaterial).ToList();
 		list.Sort(SortBagItems);
 		foreach (BagItem item in list)
 		{

@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectCharacterInfo
 {
 	[CompilerGenerated]
-	private int _0024XOA;
+	private int _0024iPA;
 
 	public List<int> SelectedActiveSkillIds = new List<int>();
 
@@ -22,16 +22,16 @@ public class SBSectCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XOA;
+			return _0024iPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XOA = value;
+			_0024iPA = value;
 		}
 	}
 
-	public static SBSectCharacterInfo _0024Flb(int _1)
+	public static SBSectCharacterInfo _0024jlb(int _1)
 	{
 		return new SBSectCharacterInfo
 		{
@@ -39,12 +39,12 @@ public class SBSectCharacterInfo
 		};
 	}
 
-	public int _0024glb()
+	public int _0024Jlb()
 	{
 		return SelectedActiveSkillIds.Count + SelectedPassiveSkillIds.Count;
 	}
 
-	public Dictionary<CharacterEquipType, long> _0024Glb()
+	public Dictionary<CharacterEquipType, long> _0024klb()
 	{
 		Dictionary<CharacterEquipType, long> dictionary = new Dictionary<CharacterEquipType, long>();
 		foreach (KeyValuePair<CharacterEquipType, long> equipInfo in EquipInfos)

@@ -150,7 +150,7 @@ public class InnerUpgradeDItemUIController : MonoBehaviour, IInnerUpgradeItemUIC
 
 	private void UpdateIcon()
 	{
-		string text = ((InnerSkillInfo != null) ? SkillUIInfo._0024VSb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
+		string text = ((InnerSkillInfo != null) ? SkillUIInfo._0024atb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
 		text = CommonUtility.GetEffectSkinSkillIcon(InnerFakeStaticActorHelper.GetStaticActor(m_charId), text);
 		m_iconImage.sprite = AssetUtility.GetSprite(text);
 		m_iconImageGrey.sprite = m_iconImage.sprite;

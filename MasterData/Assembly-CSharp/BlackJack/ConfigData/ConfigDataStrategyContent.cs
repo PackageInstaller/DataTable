@@ -60,7 +60,7 @@ public sealed class ConfigDataStrategyContent : IMessage<ConfigDataStrategyConte
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataStrategyContent : IMessage<ConfigDataStrategyConte
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStrategyContent()

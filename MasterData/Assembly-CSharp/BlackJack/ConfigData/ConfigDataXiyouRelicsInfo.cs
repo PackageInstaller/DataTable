@@ -158,7 +158,7 @@ public sealed class ConfigDataXiyouRelicsInfo : IMessage<ConfigDataXiyouRelicsIn
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouRelicsInfo()

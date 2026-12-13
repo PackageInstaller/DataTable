@@ -72,7 +72,7 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 	public static HuanShouHangUpUITask StartUITask(UIIntent _1, Action _1 = null)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou);
 			return null;
@@ -232,20 +232,20 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 	private void OnResourcePointClick(int _1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnResourcePointClick");
-		if (GameStaticVar.gamePlayer._0024FXD(_1) <= 0)
+		if (GameStaticVar.gamePlayer._0024Dde(_1) <= 0)
 		{
 			return;
 		}
-		int fragmentItemId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId);
+		int fragmentItemId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId);
 		ConfigDataItemInfo fragmentItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(fragmentItemId);
-		int preFragmentCount = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024MOd(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
+		int preFragmentCount = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
 		HuanShouTakeResourcePointNetTask huanShouTakeResourcePointNetTask = new HuanShouTakeResourcePointNetTask();
 		huanShouTakeResourcePointNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is HuanShouTakeResourcePointNetTask { Result: 0 } huanShouTakeResourcePointNetTask2)
 			{
 				ShowRewardUITask.StartUITask(huanShouTakeResourcePointNetTask2.ItemList);
-				int num = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024MOd(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
+				int num = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
 				int fragmentCount = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(m_composeIdList.Last()).FragmentCount;
 				if (preFragmentCount < fragmentCount && num >= fragmentCount)
 				{
@@ -317,7 +317,7 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		{
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024vXD(num, out var _))
+		if (GameStaticVar.gamePlayer._0024tde(num, out var _))
 		{
 			HuanShouCrystalComposeNetTask huanShouCrystalComposeNetTask = new HuanShouCrystalComposeNetTask(num);
 			huanShouCrystalComposeNetTask.EventOnStop += (Task task) =>
@@ -340,7 +340,7 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 	private void OnCrystalFragmentItemClick(UIControllerBase _1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnCrystalFragmentItemClick");
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
 		if (configDataItemInfo != null)
 		{
 			ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, m_currIntent);

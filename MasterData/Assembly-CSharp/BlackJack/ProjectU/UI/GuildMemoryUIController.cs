@@ -50,7 +50,7 @@ public class GuildMemoryUIController : UIControllerBase
 		{
 			return;
 		}
-		IEnumerable<GuildLogInfo> collection = _1._0024fxc();
+		IEnumerable<GuildLogInfo> collection = _1._0024bBC();
 		m_tempLogs.Clear();
 		m_tempLogs.AddRange(collection);
 		m_tempLogs.Sort(SortLogByTime);
@@ -69,7 +69,7 @@ public class GuildMemoryUIController : UIControllerBase
 		{
 			if (num >= 0 && (m_tempLogs.get_Item(i).m_time - m_tempLogs.get_Item(num).m_time).TotalMinutes < 30.0)
 			{
-				stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024fIb());
+				stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024HIb());
 				continue;
 			}
 			if (num >= 0)
@@ -78,7 +78,7 @@ public class GuildMemoryUIController : UIControllerBase
 			}
 			num = i;
 			stringBuilder.Length = 0;
-			stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024fIb());
+			stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024HIb());
 		}
 		if (stringBuilder.Length > 0 && num < m_tempLogs.Count)
 		{
@@ -119,7 +119,7 @@ public class GuildMemoryUIController : UIControllerBase
 		Transform transform = null;
 		_1 = _1.TrimEnd(Environment.NewLine.ToCharArray());
 		transform = ((m_memoryParent.transform.childCount <= _1) ? GameObjectInstanteUtil.Instantiate(m_memoryParent.transform.GetChild(0).gameObject, m_memoryParent.transform, _1: false).transform : m_memoryParent.transform.GetChild(_1));
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 		transform.Find("Time/FrameImage/Text").GetComponent<Text>().text = string.Format(text + " {2:D2}:{3:D2}", _1.Month, _1.Day, _1.TimeOfDay.Hours, _1.TimeOfDay.Minutes);
 		transform.Find("DescText").GetComponent<Text>().text = _1;
 	}

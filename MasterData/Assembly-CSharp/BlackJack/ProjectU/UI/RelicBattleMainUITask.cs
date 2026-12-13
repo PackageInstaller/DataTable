@@ -366,7 +366,7 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 
 	private void OnPlayerStrongCharClickCb(UserSummary _1)
 	{
-		if (!(_1.UserId == GameStaticVar.gamePlayer._0024PeD()))
+		if (!(_1.UserId == GameStaticVar.gamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
@@ -409,8 +409,8 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		{
 			if (flag)
 			{
-				string text = RankingListHelper._0024vkb(_1, m_entryId);
-				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+				string text = RankingListHelper._0024Ykb(_1, m_entryId);
+				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 				if (rankingListInfo != null && rankingListInfo.PlayerList != null && rankingListInfo.PlayerList.Count != 0)
 				{
 					List<string> list = new List<string>();

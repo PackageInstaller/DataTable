@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 public class ActionProcessMetamorphosis : ActionProcess
 {
 	[CompilerGenerated]
-	private int _0024uw;
+	private int _0024xw;
 
 	public int Morph
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uw;
+			return _0024xw;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uw = value;
+			_0024xw = value;
 		}
 	}
 

@@ -92,7 +92,7 @@ public class XianJianChallengeItemUIController : UIControllerBase
 		m_bgShowImage.sprite = AssetUtility.GetSprite(m_challengeInfoConf.BgImageStr);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_challengeInfoConf.ActorSignId);
 		m_natureImg.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
-		m_nameText.text = ConfigDataUtils._0024kGb(m_challengeInfoConf.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_challengeInfoConf.NameStrKey);
 		m_scroreText.text = ChallengeNodeInfo.NodeScore.ToString();
 		m_bGImage.sprite = AssetUtility.GetSprite(m_challengeInfoConf.BgSignImageStr);
 		m_text.SetTextSafely(m_challengeInfoConf.Info);

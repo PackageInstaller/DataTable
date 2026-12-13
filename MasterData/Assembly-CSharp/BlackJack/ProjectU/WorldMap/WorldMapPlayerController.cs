@@ -88,7 +88,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 	protected virtual void Init(WorldMapTaskBase _1)
 	{
 		m_mapTask = _1;
-		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JrD();
+		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bWD();
 		WorldMapWayPointBaseController wayPoint = _1.GetWayPoint(num);
 		float num2 = 0.8f;
 		gameObject.AddComponent<WorldMapBiliboard>();
@@ -118,7 +118,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 
 	public virtual void UpdatePlayerIcon()
 	{
-		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(m_playerContext.GamePlayer._0024XdD());
+		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(m_playerContext.GamePlayer._0024wiD());
 		GameObject gameObject = GameObjectUtility.FindChildGameObject_R(base.gameObject, "PlayerIcon");
 		if (gameObject != null)
 		{
@@ -128,7 +128,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 				component.sprite = AssetUtility.GetSprite(headSmallIconNameByHeadIcon);
 			}
 		}
-		headSmallIconNameByHeadIcon = UIUtility.GetHeadRarityPathByHeadIcon(m_playerContext.GamePlayer._0024XdD());
+		headSmallIconNameByHeadIcon = UIUtility.GetHeadRarityPathByHeadIcon(m_playerContext.GamePlayer._0024wiD());
 		gameObject = GameObjectUtility.FindChildGameObject_R(base.gameObject, "PlayerBg");
 		if (gameObject != null)
 		{
@@ -142,7 +142,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 
 	public void MovePath(List<int> _1, Action _1 = null)
 	{
-		if (_1.Count == 0 || (_1.Count == 1 && _1.get_Item(0) == m_playerContext.GamePlayer._0024JrD()))
+		if (_1.Count == 0 || (_1.Count == 1 && _1.get_Item(0) == m_playerContext.GamePlayer._0024bWD()))
 		{
 			SetCapsuleEnable(_1: false);
 			_1?.Invoke();
@@ -351,7 +351,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 
 	private void SetPlayerSortingOrder(int _1)
 	{
-		if (WorldMapUtil.GetHappeningEventIdOnWayPoint(_1) > 0 || _1 == m_playerContext.GamePlayer._0024nYd())
+		if (WorldMapUtil.GetHappeningEventIdOnWayPoint(_1) > 0 || _1 == m_playerContext.GamePlayer._0024KDD())
 		{
 			UIUtility.SetSortingOrder(gameObject, 2);
 		}
@@ -388,7 +388,7 @@ public class WorldMapPlayerController : PrefabControllerBase
 
 	private void PlayEff()
 	{
-		Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+		Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 		{
 			EfxId = 10000025,
 			Offset = gameObject.transform.position,

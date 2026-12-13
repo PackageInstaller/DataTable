@@ -144,7 +144,7 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 
 	private void UpdateTopSpCostInfo()
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(gDTribulationEntryInfo.Config.SPItemID);
 		if (configDataItemInfo != null && gDTribulationEntryInfo != null)
 		{
@@ -180,7 +180,7 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 
 	private void UpdateLeftPanel()
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
 		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(m_selectTreasureId);
 		if (configDataGDTribulationTreasureInfo == null || gDTribulationEntryInfo == null)
 		{
@@ -193,7 +193,7 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 		m_desc.SetContentText(configDataGDTribulationTreasureInfo.TreasureDesc);
 		bool flag = GDTribulationSpUtil.IsTreasureUnlock(m_selectTreasureId);
 		bool flag2 = GDTribulationSpUtil.IsTreasureCareerRight(m_selectTreasureId, m_selectCharId);
-		int num = gDTribulationEntryInfo._0024uib(m_selectTreasureId);
+		int num = gDTribulationEntryInfo._0024Wib(m_selectTreasureId);
 		bool flag3 = !flag || !flag2;
 		m_operateBtn.interactable = !flag3;
 		if (flag3)

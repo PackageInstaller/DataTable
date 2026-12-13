@@ -86,10 +86,10 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 
 		private void UpdateSkillEnergyState(SkillWrap _1)
 		{
-			if (_1 != null && _1._0024dub())
+			if (_1 != null && _1._0024Hub())
 			{
-				int num = _1.Skill._0024YGA();
-				switch (_1.Skill._0024zGA())
+				int num = _1.Skill._0024VGA();
+				switch (_1.Skill._0024wGA())
 				{
 				case 2:
 					m_skillEnergyGroup3.SetToUIStateExtra("None", true, false);
@@ -289,8 +289,8 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 			return;
 		}
 		m_battleActorInfo = _1;
-		int num = m_battleActorInfo.BattleActor._0024DFC();
-		int num2 = m_battleActorInfo.BattleActor._0024eFC();
+		int num = m_battleActorInfo.BattleActor._0024akC();
+		int num2 = m_battleActorInfo.BattleActor._0024AkC();
 		m_organInfoConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(num);
 		m_organLevelInfo = ConfigDataSelfBuildSectOrganLevelInfo.GetOrganLevelInfoByIdLevel(num, num2);
 		ShowOrHideBattleActorDetailPanel(true, false, false);
@@ -331,13 +331,13 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 		m_bloodBar.value = (float)m_battleActorInfo.Hp * 1f / (float)m_battleActorInfo.MaxHp;
 		m_bloodText.text = $"{m_battleActorInfo.Hp}/{m_battleActorInfo.MaxHp}";
 		UpdateBloodPercent();
-		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024Mtb());
+		m_shieldBar.SetActiveSafely(m_battleActorInfo._0024rtb());
 		m_shieldBar.value = ((m_battleActorInfo.MaxShield == 0) ? 0f : ((float)m_battleActorInfo.Shield * 1f / (float)m_battleActorInfo.MaxShield));
 		BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, m_battleActorInfo.Shield, m_battleActorInfo.ShieldLifeTime);
 		m_shieldTextValue.text = $"{m_battleActorInfo.Shield}/{m_battleActorInfo.MaxShield}";
-		if (m_battleActorInfo._0024JTb())
+		if (m_battleActorInfo._0024oTb())
 		{
-			m_invokeRangeValueText.text = m_battleActorInfo._0024kTb();
+			m_invokeRangeValueText.text = m_battleActorInfo._0024OTb();
 		}
 		else
 		{
@@ -348,21 +348,21 @@ public class BattleActorSBSectTrapDetailUIController : UIControllerBase
 
 	private void UpdatePropInfo()
 	{
-		Fix64 fix = m_battleActorInfo.BattleActor._0024PdC();
+		Fix64 fix = m_battleActorInfo.BattleActor._0024lHC();
 		Fix64 attack = m_battleActorInfo.BattleActor.GetAttack();
 		m_physicalAttackValue.text = string.Format(GetPropertyFormatColor(fix, attack), attack);
-		Fix64 fix2 = m_battleActorInfo.BattleActor._0024RdC();
-		Fix64 fix3 = m_battleActorInfo.BattleActor._0024WAC();
+		Fix64 fix2 = m_battleActorInfo.BattleActor._0024nHC();
+		Fix64 fix3 = m_battleActorInfo.BattleActor._0024SfC();
 		m_physicalArmorValue.text = string.Format(GetPropertyFormatColor(fix2, fix3), fix3);
-		m_battleActorInfo.BattleActor._0024UdC();
-		m_battleActorInfo.BattleActor._0024ZAC();
-		m_battleActorInfo.BattleActor._0024vdC();
-		m_battleActorInfo.BattleActor._0024AbC();
-		Fix64 fix4 = m_battleActorInfo.BattleActor._0024qdC();
+		m_battleActorInfo.BattleActor._0024qHC();
+		m_battleActorInfo.BattleActor._0024VfC();
+		m_battleActorInfo.BattleActor._0024QHC();
+		m_battleActorInfo.BattleActor._0024WfC();
+		Fix64 fix4 = m_battleActorInfo.BattleActor._0024LHC();
 		Fix64 spirit = m_battleActorInfo.BattleActor.GetSpirit();
 		m_magicAttackValue.text = string.Format(GetPropertyFormatColor(fix4, spirit), spirit);
-		Fix64 fix5 = m_battleActorInfo.BattleActor._0024SdC();
-		Fix64 fix6 = m_battleActorInfo.BattleActor._0024XAC();
+		Fix64 fix5 = m_battleActorInfo.BattleActor._0024oHC();
+		Fix64 fix6 = m_battleActorInfo.BattleActor._0024TfC();
 		m_magicArmorValue.text = string.Format(GetPropertyFormatColor(fix5, fix6), fix6);
 	}
 

@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SelectWishJewelryDataContainer : SelectWishJewelryDataContainerBase, ISelectWishJewelryDataContainer, ISelectWishJewelryDataContainerBase
 {
-	private SelectWishJewelryDataSection _0024ieb;
+	private SelectWishJewelryDataSection _0024ggb;
 
-	public override void _0024ZZd(SelectWishJewelryDataSectionBase _1)
+	public override void _0024xED(SelectWishJewelryDataSectionBase _1)
 	{
-		base._0024ZZd(_1);
-		_0024ieb = _1 as SelectWishJewelryDataSection;
+		base._0024xED(_1);
+		_0024ggb = _1 as SelectWishJewelryDataSection;
 	}
 
-	public void _0024zZd(WishJewelrySelectResultInfo _1)
+	public void _0024WED(WishJewelrySelectResultInfo _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024iYe(_1.PoolId, _1: true);
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024QfE(_1.PoolId, _1: true);
 		if (_1.IsSingle)
 		{
 			wishJewelryPoolInfo.SingleSelectedTimes++;

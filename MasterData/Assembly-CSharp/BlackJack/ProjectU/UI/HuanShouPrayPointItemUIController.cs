@@ -40,7 +40,7 @@ public class HuanShouPrayPointItemUIController : UIControllerBase
 	public void UpdateItem(int _1, int _1)
 	{
 		m_prayPointId = _1;
-		bool flag = !GameStaticVar.gamePlayer._0024zXD(_1);
+		bool flag = !GameStaticVar.gamePlayer._0024xde(_1);
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;
 		if (flag)
@@ -54,7 +54,7 @@ public class HuanShouPrayPointItemUIController : UIControllerBase
 		stateCtrl.SetToUIStateExtra(text);
 		ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(_1);
 		m_image.sprite = AssetUtility.GetSprite(configDataSBSectHuanShouPrayPointInfo.Image);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataSBSectHuanShouPrayPointInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataSBSectHuanShouPrayPointInfo.NameStrKey);
 	}
 
 	private void OnButtonClick()

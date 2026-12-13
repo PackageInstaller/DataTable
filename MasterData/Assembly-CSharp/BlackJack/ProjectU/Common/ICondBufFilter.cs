@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICondBufFilter
 {
-	List<int> _0024Ibd(BattleActorChar _1);
+	List<int> _0024KFd(BattleActorChar _1);
 }

@@ -118,7 +118,7 @@ public class GuildBattleDefendSettingBaseUIController : UIControllerBase
 					num = i;
 				}
 			}
-			else if (m_formationInfoList.get_Item(i).DeployerSummary.UserId == GameStaticVar.gamePlayer._0024PeD() && num2 < 0)
+			else if (m_formationInfoList.get_Item(i).DeployerSummary.UserId == GameStaticVar.gamePlayer._0024ojD() && num2 < 0)
 			{
 				num2 = i;
 			}

@@ -9,7 +9,7 @@ public class ActorBufDisperseBufBySelf : ActorBufDisperseBuf4Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024go(), _0024Go(), _0024ho(), _0024Ho());
 	}
@@ -29,17 +29,17 @@ public class ActorBufDisperseBufBySelf : ActorBufDisperseBuf4Targets
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024oGC()
+	protected override int _0024KlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024OGC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override bool _0024pGC()
+	protected override bool _0024LlC()
 	{
 		if (m_confInfo.FuncParams.Count >= 6)
 		{
@@ -57,7 +57,7 @@ public class ActorBufDisperseBufBySelf : ActorBufDisperseBuf4Targets
 		return false;
 	}
 
-	protected override bool _0024PGC()
+	protected override bool _0024mlC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{

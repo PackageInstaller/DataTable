@@ -185,10 +185,10 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_curLevelId);
 		m_curTowerType = configDataJiuruTowerLevelInfo.TowerType;
 		m_subLevelUnlockState.Clear();
-		bool flag = configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024OvD(m_curTowerType);
+		bool flag = configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024gAe(m_curTowerType);
 		foreach (int subLevel in configDataJiuruTowerLevelInfo.SubLevelList)
 		{
-			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024PvD();
+			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024hAe();
 			if (!dictionary.ContainsKey(subLevel))
 			{
 				m_subLevelUnlockState.set_Item(subLevel, false);
@@ -285,8 +285,8 @@ public class JiuRuTowerRoundFightUITask(string _1) : UITask(_1)
 		{
 			m_fromBattleSubLevelId = uIIntentCustom.GetStructParam<int>("FromSubLevelId");
 			ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(m_curLevelId);
-			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024PvD();
-			if ((dictionary.ContainsKey(m_fromBattleSubLevelId) && dictionary.get_Item(m_fromBattleSubLevelId).Formations.Count > 0) || configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024OvD(configDataJiuruTowerLevelInfo.TowerType))
+			Dictionary<int, JiuruTowerFormationInfo> dictionary = m_playerContext.GamePlayer._0024hAe();
+			if ((dictionary.ContainsKey(m_fromBattleSubLevelId) && dictionary.get_Item(m_fromBattleSubLevelId).Formations.Count > 0) || configDataJiuruTowerLevelInfo.Level <= m_playerContext.GamePlayer._0024gAe(configDataJiuruTowerLevelInfo.TowerType))
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.ShowUnlockAni);
 			}

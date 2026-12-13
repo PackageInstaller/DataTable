@@ -6,7 +6,7 @@ public abstract class SelectWishJewelryDataSectionBase : DataSection
 {
 	public Dictionary<int, WishJewelryPoolInfo> PoolInfos = new Dictionary<int, WishJewelryPoolInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_SelectWishJewelry;
 	}

@@ -11,14 +11,14 @@ public class ActorBufSummonFacilityByShapeBase : ActorBufSummonFacilityOnStageBa
 	{
 	}
 
-	protected int _0024jT()
+	protected int _0024IT()
 	{
 		return m_confInfo.FuncParams.get_Item(10);
 	}
 
-	protected override List<SummonGridInfo> _0024niC()
+	protected override List<SummonGridInfo> _0024JMC()
 	{
-		ConfigDataFacilitieInfo facInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024Zt());
+		ConfigDataFacilitieInfo facInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024zt());
 		if (facInfo == null || facInfo.States.Count == 0)
 		{
 			return ActorBufSummonFacility.EmptySummonGridInfos;
@@ -28,14 +28,14 @@ public class ActorBufSummonFacilityByShapeBase : ActorBufSummonFacilityOnStageBa
 		{
 			return ActorBufSummonFacility.EmptySummonGridInfos;
 		}
-		int num = _0024jT();
+		int num = _0024IT();
 		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(num);
 		if (configDataBufRangeToForm == null)
 		{
 			return ActorBufSummonFacility.EmptySummonGridInfos;
 		}
-		BattleGrid battleGrid = _0024al()._0024WbC();
-		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024By(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
+		BattleGrid battleGrid = _0024al()._0024SFC();
+		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
 		List<BattleGrid> list = new List<BattleGrid>();
 		foreach (BattleGrid item in listUsePool)
 		{
@@ -44,14 +44,14 @@ public class ActorBufSummonFacilityByShapeBase : ActorBufSummonFacilityOnStageBa
 				list.Add(item);
 			}
 		}
-		listUsePool._0024Hf();
-		BattleGrid[,] array = _0024El()._0024gYC();
+		listUsePool._0024if();
+		BattleGrid[,] array = _0024El()._0024idd();
 		List<SummonGridInfo> destGrids = new List<SummonGridInfo>();
 		List<BattleGrid> destGridRefs = new List<BattleGrid>();
-		IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024OyC();
+		IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024QCd();
 		foreach (BattleGrid centerGrid in list)
 		{
-			GridUtility._0024Df(array, centerGrid._0024dH(), 1, (BattleGrid battleGrid2) =>
+			GridUtility._0024ef(array, centerGrid._0024DH(), 1, (BattleGrid battleGrid2) =>
 			{
 				if (battleGrid2 == null)
 				{
@@ -61,7 +61,7 @@ public class ActorBufSummonFacilityByShapeBase : ActorBufSummonFacilityOnStageBa
 				{
 					return false;
 				}
-				if (!BattleCompActorContainer._0024ZIA(BattleDir.BattleDir_Up, battleGrid2._0024dH(), facInfo, stateInfo, map, null, BattleActorSourceType.Summon, m_owner))
+				if (!BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid2._0024DH(), facInfo, stateInfo, map, null, BattleActorSourceType.Summon, m_owner))
 				{
 					return false;
 				}

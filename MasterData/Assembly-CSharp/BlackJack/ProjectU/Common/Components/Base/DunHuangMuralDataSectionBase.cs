@@ -4,7 +4,7 @@ public abstract class DunHuangMuralDataSectionBase : DataSection
 {
 	public DunHuangMuralInfo m_muralInfo = new DunHuangMuralInfo();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_DunHuangMural;
 	}

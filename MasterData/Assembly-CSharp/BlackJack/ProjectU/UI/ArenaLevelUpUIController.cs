@@ -51,7 +51,7 @@ public class ArenaLevelUpUIController : UIControllerBase
 		{
 			if (item.Value.Season == _1 && item.Value.Level == _1)
 			{
-				_1.text = ConfigDataUtils._0024kGb(item.Value.LevelTextStrKey);
+				_1.text = ConfigDataUtils._0024MGb(item.Value.LevelTextStrKey);
 				_1.sprite = AssetUtility.GetSprite(item.Value.Icon);
 				break;
 			}

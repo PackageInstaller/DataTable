@@ -8,6 +8,6 @@ public class BattleTeamNpcDefault : BattleTeamBase
 		: base(_1, _1, _1)
 	{
 		m_teamAIType = _1;
-		_0024RHA(ControllerId.ControllerId_AI);
+		_0024OHA(ControllerId.ControllerId_AI);
 	}
 }

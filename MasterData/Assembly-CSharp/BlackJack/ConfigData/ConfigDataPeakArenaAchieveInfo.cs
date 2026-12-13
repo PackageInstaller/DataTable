@@ -128,7 +128,7 @@ public sealed class ConfigDataPeakArenaAchieveInfo : IMessage<ConfigDataPeakAren
 		}
 	}
 
-	public string Descript => ConfigDataUtils._0024kGb(DescriptStrKey);
+	public string Descript => ConfigDataUtils._0024MGb(DescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaAchieveInfo()

@@ -215,7 +215,7 @@ public class TeamReadyUIController : UIControllerBase
 		if (m_topCtrl.context.userId == _1.UserId)
 		{
 			m_topCtrl.SetActiveSafely(_1: false);
-			Singleton<EventManager>.Instance._0024RNb(EventID.TeamCamp_HideHighlight);
+			Singleton<EventManager>.Instance._0024vNb(EventID.TeamCamp_HideHighlight);
 		}
 		UpdateViewInternal();
 	}
@@ -279,7 +279,7 @@ public class TeamReadyUIController : UIControllerBase
 			{
 				actionOnChangeSlotIndex(_1.slotId, num);
 			}
-			Singleton<EventManager>.Instance._0024RNb(EventID.TeamCamp_HideHighlight);
+			Singleton<EventManager>.Instance._0024vNb(EventID.TeamCamp_HideHighlight);
 			m_topCtrl.SetActiveSafely(_1: false);
 		}
 	}
@@ -289,7 +289,7 @@ public class TeamReadyUIController : UIControllerBase
 		if (m_isHostPlayerLeader)
 		{
 			int num = funcOnGetSlotIndex(_1.position);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TeamCamp_ShowHighlight, num, _1.slotId);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TeamCamp_ShowHighlight, num, _1.slotId);
 			SetTopCtrlPos(_1.position);
 		}
 	}
@@ -312,13 +312,13 @@ public class TeamReadyUIController : UIControllerBase
 		m_isHostPlayerLeader = false;
 		bool flag = false;
 		m_targetTime = m_team.LeaderKickOutTime;
-		IEnumerator<ISectionTeamMember> enumerator = m_team._0024Zdd().GetEnumerator();
+		IEnumerator<ISectionTeamMember> enumerator = m_team._0024Bid().GetEnumerator();
 		while (enumerator.MoveNext())
 		{
 			ISectionTeamMember current = enumerator.Current;
-			if (current.UserId == projectUPlayerContext.GamePlayer._0024PeD())
+			if (current.UserId == projectUPlayerContext.GamePlayer._0024ojD())
 			{
-				m_isHostPlayerLeader = m_team._0024GDd(current.UserId);
+				m_isHostPlayerLeader = m_team._0024Iid(current.UserId);
 				flag = current.IsReady;
 			}
 			TeamPlayerContext teamPlayerContext = default;
@@ -346,7 +346,7 @@ public class TeamReadyUIController : UIControllerBase
 
 	private void TickTimeLeft()
 	{
-		int num = (int)(m_targetTime - GameStaticVar.gamePlayer._0024Jpd()).TotalSeconds;
+		int num = (int)(m_targetTime - GameStaticVar.gamePlayer._0024NTd()).TotalSeconds;
 		if (num != m_lastSec)
 		{
 			m_lastSec = num;

@@ -55,12 +55,12 @@ public class MapStateMachine
 		m_mlSceneMapState = CreateState(WorldMapOrEnterBattleState.MLSceneMap) as MLSceneMapState;
 		m_activityCampMapState = CreateState(WorldMapOrEnterBattleState.ActivityCampMap) as ActivityCampMapState;
 		m_strangeMazeMapState = CreateState(WorldMapOrEnterBattleState.NewStrangeMaze) as StrangeMazeMapState;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
 	}
 
 	public void UnInit()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Common_WorldMap_OnloadComplete, WorldMapLoadComplete);
 	}
 
 	public void ChangeStateTo(MapBaseState _1)

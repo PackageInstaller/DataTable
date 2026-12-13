@@ -2,24 +2,24 @@ namespace BlackJack.ProjectU.Common;
 
 public class GuildBattleEntityInfoBase
 {
-	private int _0024giA = 1;
+	private int _0024jiA = 1;
 
-	public int Version => _0024giA;
+	public int Version => _0024jiA;
 
-	public void _0024lIb(int _1)
+	public void _0024NIb(int _1)
 	{
-		_0024giA = _1;
+		_0024jiA = _1;
 	}
 
-	public void _0024LIb()
+	public void _0024oIb()
 	{
-		_0024giA++;
-		_0024giA = ((_0024giA == int.MaxValue) ? 1 : _0024giA);
+		_0024jiA++;
+		_0024jiA = ((_0024jiA == int.MaxValue) ? 1 : _0024jiA);
 	}
 
-	public bool _0024mIb(int _1)
+	public bool _0024OIb(int _1)
 	{
-		if (_1 == 0 || _0024giA != _1)
+		if (_1 == 0 || _0024jiA != _1)
 		{
 			return true;
 		}

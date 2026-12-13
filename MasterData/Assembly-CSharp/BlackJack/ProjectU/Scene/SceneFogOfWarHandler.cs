@@ -101,9 +101,9 @@ public class SceneFogOfWarHandler
 		{
 			foreach (BattleGrid item in _1)
 			{
-				if (!list.Contains(item._0024dH()))
+				if (!list.Contains(item._0024DH()))
 				{
-					list.Add(item._0024dH());
+					list.Add(item._0024DH());
 				}
 			}
 		}
@@ -227,7 +227,7 @@ public class SceneFogOfWarHandler
 	private float GetDelayTime(Grid2D _1, Grid2D _1)
 	{
 		float result = 0f;
-		if (Grid2D._0024afb(_1, Grid2D.Zero))
+		if (Grid2D._0024Bfb(_1, Grid2D.Zero))
 		{
 			result = Mathf.Sqrt(Mathf.Pow(_1.m_x - _1.m_x, 2f) + Mathf.Pow(_1.m_y - _1.m_y, 2f)) * 0.2f;
 		}

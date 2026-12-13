@@ -134,7 +134,7 @@ public class InnerUpgradeUnitResultUIController : MonoBehaviour
 		{
 			text = "AllAttributes";
 			CharacterUtil.ShowPropertyGroup(m_propertyGroup, _1.Properties);
-			string text2 = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VarstrInfo_3), _1.WeaponLevel));
+			string text2 = ((innerPowerUnitTypeWrap == InnerPowerUnitTypeWrap.PropertyExt) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPropertyExt) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VarstrInfo_3), _1.WeaponLevel));
 			m_passiveInfoText.text = text2;
 			break;
 		}
@@ -155,7 +155,7 @@ public class InnerUpgradeUnitResultUIController : MonoBehaviour
 		Text text = (ShowFormatSkillDesc(skillUIInfo) ? null : m_skillDescText);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_costGroup, m_skillNameText, text);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_skillcdText, m_skillTypeText, m_skillRangeText, m_skillSelectRangeText);
-		string text2 = SkillUIInfo._0024VSb(_1, _1);
+		string text2 = SkillUIInfo._0024atb(_1, _1);
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
 		m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, text2));
 	}

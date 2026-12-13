@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameChampionPlayerInfo
 {
 	[CompilerGenerated]
-	private string _0024fbA;
+	private string _0024ibA;
 
 	[CompilerGenerated]
-	private string _0024FbA;
+	private string _0024IbA;
 
 	[CompilerGenerated]
-	private int _0024gbA;
+	private int _0024jbA;
 
 	public int Level = 1;
 
@@ -20,19 +20,19 @@ public class BotGameChampionPlayerInfo
 	public int Score;
 
 	[CompilerGenerated]
-	private BotGameBattleDisplayInfo _0024GbA;
+	private BotGameBattleDisplayInfo _0024JbA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fbA;
+			return _0024ibA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fbA = value;
+			_0024ibA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class BotGameChampionPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FbA;
+			return _0024IbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FbA = value;
+			_0024IbA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class BotGameChampionPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gbA;
+			return _0024jbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gbA = value;
+			_0024jbA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class BotGameChampionPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GbA;
+			return _0024JbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GbA = value;
+			_0024JbA = value;
 		}
 	}
 }

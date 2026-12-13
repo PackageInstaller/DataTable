@@ -80,8 +80,8 @@ public class ArenaAchievementItemUIController : UIControllerBase
 	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
 	{
 		m_mission = _1;
-		m_missionConfigId = m_mission._0024GBe();
-		m_missionInfo = m_mission._0024FBe();
+		m_missionConfigId = m_mission._0024SHe();
+		m_missionInfo = m_mission._0024RHe();
 		UpdateInfo();
 	}
 
@@ -95,22 +95,22 @@ public class ArenaAchievementItemUIController : UIControllerBase
 
 	public void UpdateInfo()
 	{
-		m_title.text = ConfigDataUtils._0024kGb(m_missionInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(m_missionInfo.DescStrKey);
+		m_title.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
 		if (m_mission != null)
 		{
-			int num = m_mission._0024HBe();
-			int num2 = m_missionInfo._0024Pjb(0);
+			int num = m_mission._0024THe();
+			int num2 = m_missionInfo._0024tjb(0);
 			m_expProgressBar.fillAmount = (float)num * 1f / (float)num2;
 			m_textNum.text = $"<size=40><color=#F19149FF>{num}</color></size>/{num2}";
 			m_completed.SetActiveSafely(_1: false);
 			m_getRewardButton.SetActiveSafely(_1: true);
-			m_getRewardUIState.SetToUIStateExtra(m_mission._0024hBe() ? "Normal" : "Grey");
-			m_getRewardButton.interactable = m_mission._0024hBe();
+			m_getRewardUIState.SetToUIStateExtra(m_mission._0024tHe() ? "Normal" : "Grey");
+			m_getRewardButton.interactable = m_mission._0024tHe();
 		}
 		else
 		{
-			float num3 = (float)m_missionInfo._0024Pjb(0) * 1f;
+			float num3 = (float)m_missionInfo._0024tjb(0) * 1f;
 			m_expProgressBar.fillAmount = 1f;
 			m_textNum.text = $"<size=40><color=#F19149FF>{num3}</color></size>/{num3}";
 			m_completed.SetActiveSafely(_1: true);

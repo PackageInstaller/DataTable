@@ -20,7 +20,7 @@ public abstract class GamePlayerCompCharSimpleInfoBase : GamePlayerCompBase, IGa
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024DLd();
+		m_dcBase = _0024fQB()._0024Gqd();
 		return true;
 	}
 }

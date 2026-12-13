@@ -48,7 +48,7 @@ public class GuildCreateGuildUIController : MonoBehaviour
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ItemOnCreateGuild);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt);
-		int num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && configDataItemInfo != null) ? projectUPlayerContext.GamePlayer._0024MOd(configDataConfigableConstInt, configDataItemInfo.ItemType) : 0);
+		int num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && configDataItemInfo != null) ? projectUPlayerContext.GamePlayer._0024Qtd(configDataConfigableConstInt, configDataItemInfo.ItemType) : 0);
 		m_countMoneyTxt.text = num.ToString();
 	}
 
@@ -77,7 +77,7 @@ public class GuildCreateGuildUIController : MonoBehaviour
 	private void OnSubmitNameText(string _1)
 	{
 		string text = m_nameInput.text;
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildNameMaxLength);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildNameMaxLength);
 		int length = ((text.Length > num) ? num : text.Length);
 		text = text.Substring(0, length);
 		m_nameInput.text = text;
@@ -86,7 +86,7 @@ public class GuildCreateGuildUIController : MonoBehaviour
 	private void OnSubmitAnnounceText(string _1)
 	{
 		string text = m_annouseInput.text;
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength);
 		int length = ((text.Length > num) ? num : text.Length);
 		text = text.Substring(0, length);
 		m_annouseInput.text = text;

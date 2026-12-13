@@ -146,7 +146,7 @@ public class SBSectMechanismOrganSurgeryDetailUITask(string _1) : UITask(typeof(
 				{
 					PlayUIProcess(m_mainCtrl.GetStudyUIProcess(), _1: true, delegate
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024kGb(organSurgeryConfig.NameStrKey)));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024MGb(organSurgeryConfig.NameStrKey)));
 					});
 				});
 			}

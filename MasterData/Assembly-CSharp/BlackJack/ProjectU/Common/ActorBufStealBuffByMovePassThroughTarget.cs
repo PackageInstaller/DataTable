@@ -15,51 +15,51 @@ public class ActorBufStealBuffByMovePassThroughTarget : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByMovePassThrough(this, 1, _0024ts(), _0024Ts());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByMovePassThrough(this, 1, _0024Ss(), _0024ts());
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024Rs().Count >= 1;
+		return _0024rs().Count >= 1;
 	}
 
-	public List<BattleActorBase> _0024Rs()
+	public List<BattleActorBase> _0024rs()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024ss()).Categories;
-		m_owner._0024bab();
-		ActorBufTriggerHelper._0024cU(m_owner, _0024Rs(), categories, _0024Ss());
-		m_owner._0024bab();
+		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Rs()).Categories;
+		m_owner._0024Cab();
+		ActorBufTriggerHelper._0024BU(m_owner, _0024rs(), categories, _0024ss());
+		m_owner._0024Cab();
 	}
 
-	public int _0024ss()
+	public int _0024Rs()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024Ss()
+	protected int _0024ss()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected int _0024ts()
+	protected int _0024Ss()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024Ts()
+	protected int _0024ts()
 	{
 		return -1;
 	}

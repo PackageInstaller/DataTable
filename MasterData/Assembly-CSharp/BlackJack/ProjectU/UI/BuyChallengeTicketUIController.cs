@@ -39,11 +39,11 @@ public class BuyChallengeTicketUIController : UIControllerBase
 
 	public void UpdateAndShowBuyInfo()
 	{
-		ConfigDataArenaTicketPriceInfo configDataArenaTicketPriceInfo = m_playerContext.GamePlayer._0024vBD();
-		ArenaPlayerInfo arenaPlayerInfo = m_playerContext.GamePlayer._0024KBD();
+		ConfigDataArenaTicketPriceInfo configDataArenaTicketPriceInfo = m_playerContext.GamePlayer._0024TGD();
+		ArenaPlayerInfo arenaPlayerInfo = m_playerContext.GamePlayer._0024jGD();
 		m_priceText.text = configDataArenaTicketPriceInfo.Price.ToString();
 		m_countText.text = configDataArenaTicketPriceInfo.Count.ToString();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaTicketBuyNums);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaTicketBuyNums);
 		m_leftBuyTicketCountText.text = $"{num - arenaPlayerInfo.BoughtTicketTimes}次";
 		m_mainUIState.SetToUIStateExtra("Show");
 	}

@@ -12,17 +12,17 @@ public class ActorBufDamageBySelf : ActorBufDamageBySelfBase
 		int num = _0024an();
 		if (num > 0)
 		{
-			m_skillDamageFactorProvider._0024AhA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, num);
+			m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, num);
 		}
 	}
 
-	protected override int _0024cGC()
+	protected override int _0024YKC()
 	{
 		if (m_confInfo.FuncParams.Count > 16 && m_confInfo.FuncParams.get_Item(16) > 0)
 		{
 			return (int)(long)(new Fix64(m_owner.GetCurrHp()) * (new Fix64(m_confInfo.FuncParams.get_Item(16)) / Formula.Fix64_10000));
 		}
-		return base._0024cGC();
+		return base._0024YKC();
 	}
 
 	private int _0024an()

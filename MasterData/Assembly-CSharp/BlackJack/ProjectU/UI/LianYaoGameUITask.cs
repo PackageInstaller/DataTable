@@ -196,7 +196,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 		base.OnTick();
 		if (m_gameInstance != null && m_gameInstance.m_state == RefineDemonGameInstance.State.Running)
 		{
-			m_gameInstance._0024poc((int)(Time.deltaTime * 1000f));
+			m_gameInstance._0024hsc((int)(Time.deltaTime * 1000f));
 			int num = Math.Max(0, (m_gameInstance.m_context.m_totalMillSeconds - m_gameInstance.m_context.m_usedMillSeconds) / 1000);
 			RefreshCurrentLeftSeconds(num);
 			m_mainUIController.RefreshAllOrdersProgressUI();
@@ -218,7 +218,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 
 	private void OnLianHuaBtnClick(UIControllerBase _1)
 	{
-		int num = m_gameInstance._0024Loc(m_currentSelectFurnaceIndex);
+		int num = m_gameInstance._0024Dsc(m_currentSelectFurnaceIndex);
 		Debug.Log($"LianYaoGameUITask OnLianHuaBtnClick furnaceIndex:{m_currentSelectFurnaceIndex.ToString()} result:{num.ToString()}");
 	}
 
@@ -237,13 +237,13 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 
 	private void OnSubmitFurnaceBtnClick(LianYaoFurnaceItemUI _1)
 	{
-		int num = m_gameInstance._0024moc(_1.m_furnace.m_index);
+		int num = m_gameInstance._0024esc(_1.m_furnace.m_index);
 		Debug.Log($"LianYaoGameUITask OnSubmitBtnClick furnaceIndex:{_1.m_furnace.m_index.ToString()} result:{num.ToString()}");
 	}
 
 	private void OnRetryLianHuaClick(UIControllerBase _1)
 	{
-		bool flag = m_gameInstance._0024Noc(m_currentSelectFurnaceIndex);
+		bool flag = m_gameInstance._0024Fsc(m_currentSelectFurnaceIndex);
 		Debug.Log($"LianYaoGameUITask OnRetryLianHuaClick furnaceIndex:{m_currentSelectFurnaceIndex} result:{flag}");
 	}
 
@@ -256,13 +256,13 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 			switch (currentSelectFurnace.m_fireLevel)
 			{
 			case RefineDemonFireLevel.RefineDemonFireLevel_LowFire:
-				m_gameInstance._0024joc(m_currentSelectFurnaceIndex, RefineDemonFireLevel.RefineDemonFireLevel_MediumFire);
+				m_gameInstance._0024bsc(m_currentSelectFurnaceIndex, RefineDemonFireLevel.RefineDemonFireLevel_MediumFire);
 				break;
 			case RefineDemonFireLevel.RefineDemonFireLevel_MediumFire:
-				m_gameInstance._0024joc(m_currentSelectFurnaceIndex, (!m_gameInstance.m_context.m_canUseHighFireLevel) ? RefineDemonFireLevel.RefineDemonFireLevel_LowFire : RefineDemonFireLevel.RefineDemonFireLevel_HighFire);
+				m_gameInstance._0024bsc(m_currentSelectFurnaceIndex, (!m_gameInstance.m_context.m_canUseHighFireLevel) ? RefineDemonFireLevel.RefineDemonFireLevel_LowFire : RefineDemonFireLevel.RefineDemonFireLevel_HighFire);
 				break;
 			case RefineDemonFireLevel.RefineDemonFireLevel_HighFire:
-				m_gameInstance._0024joc(m_currentSelectFurnaceIndex, RefineDemonFireLevel.RefineDemonFireLevel_LowFire);
+				m_gameInstance._0024bsc(m_currentSelectFurnaceIndex, RefineDemonFireLevel.RefineDemonFireLevel_LowFire);
 				break;
 			}
 		}
@@ -272,7 +272,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 	{
 		if (!_1.m_isEmpty && GetCurrentSelectFurnace().m_state == DemonRefiningFurnace.State.Idle)
 		{
-			m_gameInstance._0024loc(m_currentSelectFurnaceIndex, _1.m_matConfig.ID);
+			m_gameInstance._0024dsc(m_currentSelectFurnaceIndex, _1.m_matConfig.ID);
 		}
 	}
 
@@ -280,7 +280,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 	{
 		if (!_1.m_isEmpty && GetCurrentSelectFurnace().m_state == DemonRefiningFurnace.State.Idle)
 		{
-			m_gameInstance._0024loc(m_currentSelectFurnaceIndex, _1.m_matConfig.ID);
+			m_gameInstance._0024dsc(m_currentSelectFurnaceIndex, _1.m_matConfig.ID);
 		}
 	}
 
@@ -289,7 +289,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 		Debug.Log("LianYaoGameUITask OnWeaponMatClick");
 		if (!_1.m_isEmpty && GetCurrentSelectFurnace().m_state == DemonRefiningFurnace.State.Idle)
 		{
-			m_gameInstance._0024loc(m_currentSelectFurnaceIndex, _1.m_matConfig.ID);
+			m_gameInstance._0024dsc(m_currentSelectFurnaceIndex, _1.m_matConfig.ID);
 		}
 	}
 
@@ -345,17 +345,17 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 
 	private void InitMatsBtn()
 	{
-		List<int> list = m_gameInstance._0024xoc(RefineDemonMaterialType.RefineDemonMaterialType_Demon);
+		List<int> list = m_gameInstance._0024psc(RefineDemonMaterialType.RefineDemonMaterialType_Demon);
 		for (int i = 0; i < m_mainUIController.m_demonMatItemUis.Count; i++)
 		{
 			m_mainUIController.m_demonMatItemUis.get_Item(i).SetData((list.Count >= i + 1) ? list.get_Item(i) : 0);
 		}
-		List<int> list2 = m_gameInstance._0024xoc(RefineDemonMaterialType.RefineDemonMaterialType_Armor);
+		List<int> list2 = m_gameInstance._0024psc(RefineDemonMaterialType.RefineDemonMaterialType_Armor);
 		for (int j = 0; j < m_mainUIController.m_weaponMatItemUis.Count; j++)
 		{
 			m_mainUIController.m_weaponMatItemUis.get_Item(j).SetData((list2.Count >= j + 1) ? list2.get_Item(j) : 0);
 		}
-		List<int> list3 = m_gameInstance._0024xoc(RefineDemonMaterialType.RefineDemonMaterialType_Color);
+		List<int> list3 = m_gameInstance._0024psc(RefineDemonMaterialType.RefineDemonMaterialType_Color);
 		for (int k = 0; k < m_mainUIController.m_gemMatItemUis.Count; k++)
 		{
 			m_mainUIController.m_gemMatItemUis.get_Item(k).SetData((list3.Count >= k + 1) ? list3.get_Item(k) : 0);
@@ -374,7 +374,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 	{
 		foreach (DemonRefiningFurnace furnace in m_gameInstance.m_context.m_furnaces)
 		{
-			m_gameInstance._0024Noc(furnace.m_index);
+			m_gameInstance._0024Fsc(furnace.m_index);
 		}
 	}
 
@@ -394,13 +394,13 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 	private void StartLianYaoGameInternal()
 	{
 		Debug.Log("StartLianYaoGameInternal");
-		m_gameInstance._0024ooc();
+		m_gameInstance._0024gsc();
 	}
 
 	private void EndLianYaoGameInternal()
 	{
 		Debug.Log("EndLianYaoGameInternal");
-		m_gameInstance._0024Ooc();
+		m_gameInstance._0024Gsc();
 		m_gameInstance.EventOnAddOrder -= OnAddOrder;
 		m_gameInstance.EventOnRemoveOrder -= OnRemoveOrder;
 		m_gameInstance.EventOnUpdateScore -= RefreshCurrentScore;
@@ -476,7 +476,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 
 	private void OnFurnaceAddScore(int _1, int _1, RefineDemonOrder _1)
 	{
-		m_mainUIController.m_furnaceItemUis.get_Item(_1).ShowAddScoreUI(_1._0024aOc(), _1);
+		m_mainUIController.m_furnaceItemUis.get_Item(_1).ShowAddScoreUI(_1._0024ssc(), _1);
 	}
 
 	private void UpdateCanSelectMatBtnUI()
@@ -504,7 +504,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 
 	private void OnFurnaceCancel(LianYaoFurnaceItemUI _1)
 	{
-		m_gameInstance._0024Noc(_1.m_furnace.m_index);
+		m_gameInstance._0024Fsc(_1.m_furnace.m_index);
 	}
 
 	private void ShowRoundUIAndStartGame()
@@ -528,7 +528,7 @@ public class LianYaoGameUITask(string _1) : UITask(typeof(LianYaoGameUITask).Nam
 		{
 			if (flag)
 			{
-				m_scoreUIController.SetScore(m_gameInstance._0024Koc());
+				m_scoreUIController.SetScore(m_gameInstance._0024Csc());
 				PlayUIProcess(m_scoreUIController.ShowMainUI(_1: true));
 			}
 			else

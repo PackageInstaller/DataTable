@@ -119,7 +119,7 @@ public class BattleActorActionUIController : UIControllerBase
 			m_actionDamageRates = new List<float>();
 		}
 		m_actionDamageRates.Clear();
-		int num = GameStaticVar.gamePlayer._0024Gfd(2);
+		int num = GameStaticVar.gamePlayer._0024IJd(2);
 		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(num);
 		int num2 = configDataSixXuanXuEntryInfo?.BaseAddDamageRate ?? 0;
 		ActorSign actorSign = configDataSixXuanXuEntryInfo?.ActorSign ?? ActorSign.ActorSign_None;

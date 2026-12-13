@@ -87,7 +87,7 @@ public class FaBaoLevelUpUIController : UIControllerBase
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1);
 		if (configDataFaBaoInfo != null)
 		{
-			m_nameTxt.text = ConfigDataUtils._0024kGb(configDataFaBaoInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
 			if (m_fabaoSpine != null)
 			{
 				if (m_fabaoId != _1)
@@ -174,13 +174,13 @@ public class FaBaoLevelUpUIController : UIControllerBase
 			switch (_1)
 			{
 			case NewReward.Skill:
-				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoLevelUpGetNewSkill);
+				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLevelUpGetNewSkill);
 				break;
 			case NewReward.FuMo:
-				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoBuff);
+				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoBuff);
 				break;
 			case NewReward.FuMoSlot:
-				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoSlot);
+				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoSlot);
 				break;
 			}
 		}

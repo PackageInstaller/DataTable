@@ -18,9 +18,9 @@ public static class SBSectMechanismUIUtil
 		foreach (ConfigDataSelfBuildSectOrganSurgeryInfo value in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectOrganSurgeryInfo().Values)
 		{
 			int  = 0;
-			bool flag2 = GameStaticVar.gamePlayer._0024HXD(value.ID, out );
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MECHANISM_ORGANSURGERY_ORGANSURGERYITEM), value.ID.ToString());
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, (flag2 & flag) ? 1 : 0);
+			bool flag2 = GameStaticVar.gamePlayer._0024Fde(value.ID, out );
+			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MECHANISM_ORGANSURGERY_ORGANSURGERYITEM), value.ID.ToString());
+			Singleton<RedPointSystem>.Instance._0024ppb(text, (flag2 & flag) ? 1 : 0);
 			if (flag2)
 			{
 				result = true;
@@ -29,10 +29,10 @@ public static class SBSectMechanismUIUtil
 		foreach (ConfigDataSelfBuildSectOrganInfo value2 in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectOrganInfo().Values)
 		{
 			int _2 = 0;
-			SBSectOrganInfo sBSectOrganInfo = GameStaticVar.gamePlayer._0024lXD(value2.ID);
-			bool flag3 = sBSectOrganInfo != null && SelfBuildSectHelper._0024Tlb(value2.ID, sBSectOrganInfo.Level) != null && GameStaticVar.gamePlayer._0024IXD(value2.ID, out _2);
-			string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MECHANISM_ORGAN_ORGANITEM), value2.ID.ToString());
-			Singleton<RedPointSystem>.Instance._0024Lpb(text2, (flag3 & flag) ? 1 : 0);
+			SBSectOrganInfo sBSectOrganInfo = GameStaticVar.gamePlayer._0024jde(value2.ID);
+			bool flag3 = sBSectOrganInfo != null && SelfBuildSectHelper._0024xlb(value2.ID, sBSectOrganInfo.Level) != null && GameStaticVar.gamePlayer._0024Gde(value2.ID, out _2);
+			string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MECHANISM_ORGAN_ORGANITEM), value2.ID.ToString());
+			Singleton<RedPointSystem>.Instance._0024ppb(text2, (flag3 & flag) ? 1 : 0);
 			if (flag3)
 			{
 				result = true;
@@ -40,8 +40,8 @@ public static class SBSectMechanismUIUtil
 		}
 		if (!flag)
 		{
-			string text3 = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MECHANISM));
-			Singleton<RedPointSystem>.Instance._0024Lpb(text3, 0);
+			string text3 = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MECHANISM));
+			Singleton<RedPointSystem>.Instance._0024ppb(text3, 0);
 			return false;
 		}
 		return result;
@@ -94,12 +94,12 @@ public static class SBSectMechanismUIUtil
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024lXD(_1).Level;
+		return GameStaticVar.gamePlayer._0024jde(_1).Level;
 	}
 
 	public static bool IsOrganUnlock(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024lXD(_1) != null;
+		return GameStaticVar.gamePlayer._0024jde(_1) != null;
 	}
 
 	public static SkillTypeEnum GetSkillType(int _1)

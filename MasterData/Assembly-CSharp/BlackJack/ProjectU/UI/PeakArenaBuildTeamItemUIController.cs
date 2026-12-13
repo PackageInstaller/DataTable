@@ -81,14 +81,14 @@ public class PeakArenaBuildTeamItemUIController : UIControllerBase
 			return;
 		}
 		m_deleteBtn.SetActiveSafely(_1: true);
-		m_charId = _1.sActor._0024QeC();
-		SetRarity(_1.sActor._0024IbC(), m_charId);
+		m_charId = _1.sActor._0024MIC();
+		SetRarity(_1.sActor._0024EFC(), m_charId);
 		SetUIState(_1.source);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId);
 		if (configDataCharacterInfo != null)
 		{
-			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(_1.sActor._0024ReC()));
-			m_levelTxt.text = _1.sActor._0024fbC().ToString();
+			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(_1.sActor._0024NIC()));
+			m_levelTxt.text = _1.sActor._0024bFC().ToString();
 			ActorSignCareerCtrl.SetInfo(_1.sActor, m_propertyDummy);
 		}
 		bool flag = _1 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam && _1 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus && _1.source == PeakArenaBuildTeamUIController.HeroTab.MyHero && _1.BeJoinedWhichGodDemonCharId(_1) > 0;
@@ -139,7 +139,7 @@ public class PeakArenaBuildTeamItemUIController : UIControllerBase
 			break;
 		}
 		EquipSeparatorType equipSeparatorType = Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType();
-		m_lackTipObj.SetActiveSafely(_1 == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024mrd(equipSeparatorType, m_charId, out var _, out var _, out var _));
+		m_lackTipObj.SetActiveSafely(_1 == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024qVd(equipSeparatorType, m_charId, out var _, out var _, out var _));
 	}
 
 	private void OnActorItemClick()

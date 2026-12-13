@@ -165,7 +165,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 
 	protected override void OnPrepareGetClip()
 	{
-		int num = m_attackProcess.m_owner._0024EbC();
+		int num = m_attackProcess.m_owner._0024AFC();
 		m_attacker = BattleSceneActorManager.Instance.GetSceneActor(num);
 		m_skillAdapter = GetParentOf(ProcessType.ProcessType_SkillHead) as SkillProcessAdapter;
 		if (GetParentOf(ProcessType.ProcessType_SkillPipelineBegin) is SkillPipelineProcessAdapter skillPipelineProcessAdapter)
@@ -191,7 +191,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		base.OnCollectStaticResources(_1);
 		if (_1 != null && m_attackProcess != null && m_attackProcess.m_owner != null && m_skillInfo != null)
 		{
-			int num = m_attackProcess.m_owner._0024EbC();
+			int num = m_attackProcess.m_owner._0024AFC();
 			m_attacker = BattleSceneActorManager.Instance.GetSceneActor(num);
 			m_skillAdapter = GetParentOf(ProcessType.ProcessType_SkillHead) as SkillProcessAdapter;
 			m_skillAdapterForTarget = (GetParentOf(ProcessType.ProcessType_SkillPipelineBegin) as SkillPipelineProcessAdapter)?.skillAdapter;
@@ -205,7 +205,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 	{
 		if (_1 != null && m_attackProcess != null && m_attackProcess.m_owner != null && (isScenePerformance || needShowAnimation))
 		{
-			int num = m_attackProcess.m_owner._0024EbC();
+			int num = m_attackProcess.m_owner._0024AFC();
 			_1.SetContext((m_skillInfo != null) ? m_skillInfo.ID : 0, num);
 			BattleResourceCollectContext battleResourceCollectContext = new BattleResourceCollectContext(num);
 			battleResourceCollectContext.AddDramaBehavior(_1, m_dramaBehavior, GetType().Name);
@@ -220,7 +220,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			configDataCharacterShowInfo = m_attacker.BattleActorInfo.CharacterShowInfo;
 		}
-		m_dramaBehaviourId = BattleHelper._0024Uub(configDataCharacterShowInfo, m_skillInfo, m_attackProcess.Type, m_attackProcess);
+		m_dramaBehaviourId = BattleHelper._0024zub(configDataCharacterShowInfo, m_skillInfo, m_attackProcess.Type, m_attackProcess);
 		return ConfigDataLoader.Instance.GetConfigDataDramaBehavior(m_dramaBehaviourId);
 	}
 
@@ -262,7 +262,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		if (dramaWrap == null)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((m_attacker != null && m_attacker.BattleActorInfo != null) ? m_attacker.BattleActorInfo.CharacterShowInfo : null);
-			Debug.LogError($"找不到Drama: {((m_dramaBehavior != null) ? m_dramaBehavior.Animation : m_dramaBehaviourId.ToString())}, SkillId: {m_skillInfo.ID}, AttackType: {m_attackProcess.Type}, ActorId: {((m_attacker != null) ? m_attacker.ActorId : 0)}, ConfigId: {((m_attackProcess.m_owner != null) ? m_attackProcess.m_owner._0024UbC() : 0)}, CharacterShowId: {configDataCharacterShowInfo?.ID ?? 0}, ResPath: {((configDataCharacterShowInfo != null) ? configDataCharacterShowInfo.ResPath : string.Empty)}, DramaBehaviorId: {m_dramaBehaviourId}");
+			Debug.LogError($"找不到Drama: {((m_dramaBehavior != null) ? m_dramaBehavior.Animation : m_dramaBehaviourId.ToString())}, SkillId: {m_skillInfo.ID}, AttackType: {m_attackProcess.Type}, ActorId: {((m_attacker != null) ? m_attacker.ActorId : 0)}, ConfigId: {((m_attackProcess.m_owner != null) ? m_attackProcess.m_owner._0024QFC() : 0)}, CharacterShowId: {configDataCharacterShowInfo?.ID ?? 0}, ResPath: {((configDataCharacterShowInfo != null) ? configDataCharacterShowInfo.ResPath : string.Empty)}, DramaBehaviorId: {m_dramaBehaviourId}");
 			return false;
 		}
 		return !BattleStaticVar.isSkippingBattlePerformance;
@@ -299,7 +299,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			return null;
 		}
-		return m_attacker.DramaContainer._0024Jub(m_dramaBehavior.Animation);
+		return m_attacker.DramaContainer._0024oub(m_dramaBehavior.Animation);
 	}
 
 	protected virtual ProcessClip GetOtherProcessClip()
@@ -362,8 +362,8 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = nextAttackProcess.m_owner._0024KbC()._0024kHA();
-		BattleTeamType battleTeamType2 = FindActionProcess<ActionProcessAttackBase>().m_owner._0024KbC()._0024kHA();
+		BattleTeamType battleTeamType = nextAttackProcess.m_owner._0024GFC()._0024hHA();
+		BattleTeamType battleTeamType2 = FindActionProcess<ActionProcessAttackBase>().m_owner._0024GFC()._0024hHA();
 		return !TeamUtility.IsFriendTeamType(battleTeamType, battleTeamType2);
 	}
 
@@ -527,7 +527,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 						flag = false;
 						break;
 					}
-					ProcessType processType = BattleHelper._0024uub(actGroup2.m_actsList.get_Item(num).m_actType);
+					ProcessType processType = BattleHelper._0024Yub(actGroup2.m_actsList.get_Item(num).m_actType);
 					ActionProcessAttackBase actionProcessAttackBase = child.FindActionProcess<ActionProcessAttackBase>();
 					if (actionProcessAttackBase != null && actionProcessAttackBase.Type != ProcessType.ProcessType_CooperateAttack)
 					{
@@ -549,7 +549,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 			{
 				for (int i = 0; i < actGroup.m_actsList.Count; i++)
 				{
-					if (BattleHelper._0024uub(actGroup.m_actsList.get_Item(i).m_actType) == m_attackProcess.Type)
+					if (BattleHelper._0024Yub(actGroup.m_actsList.get_Item(i).m_actType) == m_attackProcess.Type)
 					{
 						return actGroup.m_actsList.get_Item(i).m_delayTime;
 					}
@@ -624,7 +624,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			return;
 		}
-		m_dramaWrap = m_attacker.DramaContainer._0024Jub(m_dramaBehavior.Animation);
+		m_dramaWrap = m_attacker.DramaContainer._0024oub(m_dramaBehavior.Animation);
 		if (!(m_dramaWrap == null) || string.IsNullOrEmpty(m_dramaBehavior.Path))
 		{
 			return;
@@ -653,6 +653,6 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 				break;
 			}
 		}
-		m_attacker.DramaContainer._0024kub(m_dramaBehavior.Animation, m_dramaWrap);
+		m_attacker.DramaContainer._0024Oub(m_dramaBehavior.Animation, m_dramaWrap);
 	}
 }

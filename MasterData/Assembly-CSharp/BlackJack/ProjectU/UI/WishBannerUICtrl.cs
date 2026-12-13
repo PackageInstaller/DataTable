@@ -112,8 +112,8 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 		if (m_txtTime != null)
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			DateTime dateTime = playerContext.GamePlayer._0024HRD(_1.ID);
-			DateTime dateTime2 = playerContext.GamePlayer._0024hRD(_1.ID);
+			DateTime dateTime = playerContext.GamePlayer._0024zWD(_1.ID);
+			DateTime dateTime2 = playerContext.GamePlayer._0024YWD(_1.ID);
 			if (dateTime != DateTime.MinValue && dateTime2 != DateTime.MinValue && dateTime != DateTime.MaxValue && dateTime2 != DateTime.MaxValue)
 			{
 				m_txtTime.text = $"{UIUtility.DateTimeToStringNoYear(dateTime2)}-{UIUtility.DateTimeToStringNoYear(dateTime)}";
@@ -144,13 +144,13 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 	public void UpdateUIState()
 	{
 		List<int> list = new List<int>();
-		CardPoolInfo cardPoolInfo = PlayerContext.GamePlayer._0024IRD(m_Cfg.ID);
+		CardPoolInfo cardPoolInfo = PlayerContext.GamePlayer._0024axD(m_Cfg.ID);
 		if (cardPoolInfo == null)
 		{
 			Debug.LogError("cardpoolinfo is null: " + m_Cfg.ID);
 			return;
 		}
-		list.AddRange(cardPoolInfo._0024nKb());
+		list.AddRange(cardPoolInfo._0024QKb());
 		if (list.Count == m_Cfg.CustomCount)
 		{
 			mWishSelectCtrl.Show(_1: false);
@@ -195,7 +195,7 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 				}
 			}
 			UpdateWishDescText(list);
-			m_btnResetWish.SetActiveSafely((m_Cfg.CustomResetTimes >= 0 && cardPoolInfo._0024PKb() < m_Cfg.CustomResetTimes) || m_Cfg.CustomResetTimes < 0);
+			m_btnResetWish.SetActiveSafely((m_Cfg.CustomResetTimes >= 0 && cardPoolInfo._0024tKb() < m_Cfg.CustomResetTimes) || m_Cfg.CustomResetTimes < 0);
 			if (m_wishBannerState != null)
 			{
 				m_wishBannerState.SetToUIStateExtra((!string.IsNullOrEmpty(m_Cfg.StateDesc)) ? m_Cfg.StateDesc.Trim() : "Wish_Normal");
@@ -222,7 +222,7 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 			if (configDataCharacterInfo != null)
 			{
-				string arg = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+				string arg = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 				m_txtWishDesc.text = string.Format(detailDesc, arg);
 			}
 		}
@@ -276,7 +276,7 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 	public void OnSelectConfirm(List<int> _1)
 	{
 		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024ERD(m_Cfg.ID, _1, out _2))
+		if (!PlayerContext.GamePlayer._0024wWD(m_Cfg.ID, _1, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -310,10 +310,10 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 	public void OnResetWish()
 	{
 		int num = 0;
-		CardPoolInfo cardPoolInfo = PlayerContext.GamePlayer._0024IRD(m_Cfg.ID);
+		CardPoolInfo cardPoolInfo = PlayerContext.GamePlayer._0024axD(m_Cfg.ID);
 		if (cardPoolInfo != null)
 		{
-			num = cardPoolInfo._0024PKb();
+			num = cardPoolInfo._0024tKb();
 		}
 		if (m_Cfg.CustomResetTimes >= 0 && num >= m_Cfg.CustomResetTimes)
 		{
@@ -321,13 +321,13 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 			return;
 		}
 		int  = 0;
-		if (!PlayerContext.GamePlayer._0024fRD(m_Cfg.ID, out ))
+		if (!PlayerContext.GamePlayer._0024WWD(m_Cfg.ID, out ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 		}
 		else if (m_Cfg.CustomResetTimes >= 0)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectCardWishReset), num, m_Cfg.CustomResetTimes), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardWishReset), num, m_Cfg.CustomResetTimes), () =>
 			{
 				ResetReq();
 			}, () =>
@@ -350,7 +350,7 @@ public class WishBannerUICtrl : BaseBannerUICtrl
 				if (selectCardResetWishNetTask2.Result == 0)
 				{
 					gameObject.SetActiveSafely(_1: false);
-					CardPoolInfo cardPoolInfo = PlayerContext.GamePlayer._0024IRD(m_Cfg.ID);
+					CardPoolInfo cardPoolInfo = PlayerContext.GamePlayer._0024axD(m_Cfg.ID);
 					if (cardPoolInfo == null)
 					{
 						mWishSelectCtrl.Show(m_Cfg, new List<int>());

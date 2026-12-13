@@ -90,10 +90,10 @@ public class TianLuNaCaiGameUITask : UITask
 	public void LoadInitData()
 	{
 		m_gameContext = TianLuNaCaiGameContext.InitGameContext();
-		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
-		m_gameContext.m_playerEnterGameLevel = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024cde();
-		m_gameContext.m_curPlayerLevel.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024cde();
-		m_gameContext.m_curPlayerExp.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Cde();
+		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
+		m_gameContext.m_playerEnterGameLevel = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024oje();
+		m_gameContext.m_curPlayerLevel.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024oje();
+		m_gameContext.m_curPlayerExp.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Oje();
 		ResetScore();
 		UpdatePlayerAttack();
 		m_controller.SetPlayerLevelText(m_gameContext.m_playerEnterGameLevel);
@@ -112,7 +112,7 @@ public class TianLuNaCaiGameUITask : UITask
 	{
 		m_gameState = GameState.GameEnd;
 		m_controller.ClearEnemy();
-		m_gameContext.m_gameEndTimeStamp = GameStaticVar.gamePlayer._0024Jpd();
+		m_gameContext.m_gameEndTimeStamp = GameStaticVar.gamePlayer._0024NTd();
 		double totalSeconds = (m_gameContext.m_gameEndTimeStamp - m_gameContext.m_gameStartTimeStamp).TotalSeconds;
 		Debug.LogErrorFormat("real time passed: {0}, unity time passed : {1}", totalSeconds, m_gameContext.m_gameCostUnitySeconds);
 		if (m_gameContext.m_curPlayerLevel.Value - m_gameContext.m_playerEnterGameLevel >= s_levelThresholdPerRound)
@@ -245,7 +245,7 @@ public class TianLuNaCaiGameUITask : UITask
 	{
 		yield return PlayUIProcessCoroutine(m_controller.CreateBattleProcess());
 		m_gameState = GameState.Running;
-		m_gameContext.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024Jpd();
+		m_gameContext.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024NTd();
 		m_gameContext.m_gameCostUnitySeconds = 0f;
 		m_gameContext.m_dropStatistics.Clear();
 		m_gameContext.m_lossScore.Value = 0;
@@ -274,7 +274,7 @@ public class TianLuNaCaiGameUITask : UITask
 
 	private void EndGameResultViewCoroutine()
 	{
-		int num = (GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase)._0024Dde();
+		int num = (GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase)._0024Pje();
 		Debug.Log("tianlunacai game best score: " + num);
 		m_controller.UpdateGameResultUI(m_gameContext.m_curScore, num, m_gameContext.m_playerEnterGameLevel, m_gameContext.m_curPlayerLevel);
 		PlayUIProcess(m_controller.CreateGameOverProcess());
@@ -302,7 +302,7 @@ public class TianLuNaCaiGameUITask : UITask
 		if (m_gameContext.m_curPlayerLevel.Value < TianLuNaCaiGameContext.m_maxLevel)
 		{
 			int value = m_gameContext.m_curPlayerLevel.Value;
-			m_gamePlayer._0024RvD(m_gameContext.m_curPlayerLevel.Value, m_gameContext.m_curPlayerExp.Value, _1, out var _2, out var _3);
+			m_gamePlayer._0024jAe(m_gameContext.m_curPlayerLevel.Value, m_gameContext.m_curPlayerExp.Value, _1, out var _2, out var _3);
 			m_gameContext.m_curPlayerExp.Value = _3;
 			if (_2 > m_gameContext.m_curPlayerLevel.Value)
 			{
@@ -475,7 +475,7 @@ public class TianLuNaCaiGameUITask : UITask
 
 	private void ForceCloseGame()
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FalseData));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData));
 		CloseGameUI();
 	}
 

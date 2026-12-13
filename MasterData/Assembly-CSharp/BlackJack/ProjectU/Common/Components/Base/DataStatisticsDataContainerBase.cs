@@ -6,12 +6,12 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 {
 	protected DataStatisticsDataSectionBase m_dsBase;
 
-	public virtual void _0024Wqe(DataStatisticsDataSectionBase _1)
+	public virtual void _0024QWe(DataStatisticsDataSectionBase _1)
 	{
 		m_dsBase = _1;
 	}
 
-	public void _0024Mqe(StatisticalDataType _1, int _1)
+	public void _0024GWe(StatisticalDataType _1, int _1)
 	{
 		if (!m_dsBase.m_singleData.ContainsKey(_1))
 		{
@@ -29,10 +29,10 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		{
 			m_dsBase.m_dailySingleData.get_Item(_1) += _1;
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024nqe(StatisticalDataType _1, int _1, int _1)
+	public void _0024hWe(StatisticalDataType _1, int _1, int _1)
 	{
 		if (!m_dsBase.m_keyValueData.TryGetValue(_1, out var value))
 		{
@@ -60,10 +60,10 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		{
 			value2.get_Item(_1) += _1;
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Nqe(StatisticalDataType _1, long _1)
+	public void _0024HWe(StatisticalDataType _1, long _1)
 	{
 		if (!m_dsBase.m_singleData.ContainsKey(_1))
 		{
@@ -73,10 +73,10 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		{
 			m_dsBase.m_singleData.set_Item(_1, _1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024oqe(StatisticalDataType _1, int _1, long _1)
+	public void _0024iWe(StatisticalDataType _1, int _1, long _1)
 	{
 		if (!m_dsBase.m_keyValueData.TryGetValue(_1, out var value))
 		{
@@ -91,10 +91,10 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		{
 			value.set_Item(_1, _1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public long _0024Oqe(StatisticalDataType _1)
+	public long _0024IWe(StatisticalDataType _1)
 	{
 		if (m_dsBase.m_singleData.TryGetValue(_1, out var value))
 		{
@@ -103,7 +103,7 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		return 0L;
 	}
 
-	public long _0024pqe(StatisticalDataType _1)
+	public long _0024jWe(StatisticalDataType _1)
 	{
 		if (m_dsBase.m_dailySingleData.TryGetValue(_1, out var value))
 		{
@@ -112,7 +112,7 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		return 0L;
 	}
 
-	public long _0024Pqe(StatisticalDataType _1, int _1)
+	public long _0024JWe(StatisticalDataType _1, int _1)
 	{
 		if (m_dsBase.m_keyValueData.TryGetValue(_1, out var value) && value.TryGetValue(_1, out var value2))
 		{
@@ -121,7 +121,7 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		return 0L;
 	}
 
-	public long _0024qqe(StatisticalDataType _1, int _1)
+	public long _0024kWe(StatisticalDataType _1, int _1)
 	{
 		if (m_dsBase.m_dailyKeyValueData.TryGetValue(_1, out var value) && value.TryGetValue(_1, out var value2))
 		{
@@ -130,29 +130,29 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		return 0L;
 	}
 
-	public void _0024Qqe()
+	public void _0024KWe()
 	{
 		m_dsBase.m_dailySingleData.Clear();
 		m_dsBase.m_dailyKeyValueData.Clear();
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024rqe(StatisticalDataType _1)
+	public void _0024lWe(StatisticalDataType _1)
 	{
 		m_dsBase.m_dailySingleData.set_Item(_1, 0L);
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Rqe(StatisticalDataType _1, int _1)
+	public void _0024LWe(StatisticalDataType _1, int _1)
 	{
 		if (m_dsBase.m_dailyKeyValueData.TryGetValue(_1, out var value))
 		{
 			value.set_Item(_1, 0L);
-			m_dsBase._0024scd();
+			m_dsBase._0024uGd();
 		}
 	}
 
-	public void _0024sqe(StatisticalDataType _1)
+	public void _0024mWe(StatisticalDataType _1)
 	{
 		if (m_dsBase.m_singleData.ContainsKey(_1))
 		{
@@ -160,7 +160,7 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		}
 	}
 
-	public void _0024Sqe(StatisticalDataType _1)
+	public void _0024MWe(StatisticalDataType _1)
 	{
 		if (m_dsBase.m_keyValueData.ContainsKey(_1))
 		{
@@ -168,19 +168,19 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		}
 	}
 
-	public void _0024tqe(int _1, CharStatisticalDataType _1, int _1)
+	public void _0024nWe(int _1, CharStatisticalDataType _1, int _1)
 	{
-		long num = _0024uqe(_1, _1);
-		_0024vqe(_1, _1, num + _1);
+		long num = _0024oWe(_1, _1);
+		_0024pWe(_1, _1, num + _1);
 	}
 
-	public void _0024Tqe(int _1, CharStatisticalDataType _1, int _1, int _1)
+	public void _0024NWe(int _1, CharStatisticalDataType _1, int _1, int _1)
 	{
-		long num = _0024Uqe(_1, _1, _1);
-		_0024Vqe(_1, _1, _1, num + _1);
+		long num = _0024OWe(_1, _1, _1);
+		_0024PWe(_1, _1, _1, num + _1);
 	}
 
-	public long _0024uqe(int _1, CharStatisticalDataType _1)
+	public long _0024oWe(int _1, CharStatisticalDataType _1)
 	{
 		if (m_dsBase.m_characterData.TryGetValue(_1, out var value) && value.TryGetValue(_1, out var value2))
 		{
@@ -189,7 +189,7 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		return 0L;
 	}
 
-	public long _0024Uqe(int _1, CharStatisticalDataType _1, int _1)
+	public long _0024OWe(int _1, CharStatisticalDataType _1, int _1)
 	{
 		if (m_dsBase.m_characterKeyValueData.TryGetValue(_1, out var value) && value.TryGetValue(_1, out var value2) && value2.TryGetValue(_1, out var value3))
 		{
@@ -198,7 +198,7 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		return 0L;
 	}
 
-	public void _0024vqe(int _1, CharStatisticalDataType _1, long _1)
+	public void _0024pWe(int _1, CharStatisticalDataType _1, long _1)
 	{
 		Dictionary<CharStatisticalDataType, long> value = null;
 		if (!m_dsBase.m_characterData.TryGetValue(_1, out value))
@@ -214,10 +214,10 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		{
 			value.set_Item(_1, _1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024Vqe(int _1, CharStatisticalDataType _1, int _1, long _1)
+	public void _0024PWe(int _1, CharStatisticalDataType _1, int _1, long _1)
 	{
 		Dictionary<CharStatisticalDataType, Dictionary<int, long>> value = null;
 		if (!m_dsBase.m_characterKeyValueData.TryGetValue(_1, out value))
@@ -238,10 +238,10 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		{
 			value2.set_Item(_1, _1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 
-	public void _0024wqe(int _1)
+	public void _0024qWe(int _1)
 	{
 		if (m_dsBase.m_characterData.ContainsKey(_1))
 		{
@@ -251,6 +251,6 @@ public class DataStatisticsDataContainerBase : IDataStatisticsDataContainerBase
 		{
 			m_dsBase.m_characterKeyValueData.Remove(_1);
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 }

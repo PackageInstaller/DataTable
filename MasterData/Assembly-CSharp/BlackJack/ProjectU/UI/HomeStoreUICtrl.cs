@@ -272,19 +272,19 @@ public class HomeStoreUICtrl : UIControllerBase
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD(_1);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
 			if (fixedStore == null)
 			{
 				Debug.Log("Miss FixedStore:" + _1);
 				return;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1.storeitemId);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1.storeitemId);
 			if (fixedStoreItem == null)
 			{
 				Debug.Log("Miss StoreItem:" + _1.storeitemId);
 				return;
 			}
-			if (fixedStoreItem._0024THb())
+			if (fixedStoreItem._0024wHb())
 			{
 				Debug.Log("SelOut StoreItem:" + _1.storeitemId);
 				return;
@@ -301,7 +301,7 @@ public class HomeStoreUICtrl : UIControllerBase
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeStoreLevelWarning1);
 			}
-			ItemInfo itemInfo = fixedStoreItem._0024kHb();
+			ItemInfo itemInfo = fixedStoreItem._0024MHb();
 			if (UIUtility.GetItemFunType(itemInfo.ItemId, itemInfo.ItemType) == ItemFunType.ItemFunType_SelfSelectedBox)
 			{
 				BagItem bagItem = new BagItem(itemInfo.ItemType, itemInfo.ItemId, 1);
@@ -316,13 +316,13 @@ public class HomeStoreUICtrl : UIControllerBase
 			}
 			return;
 		}
-		PlayerContext.GamePlayer._0024aUd(_1, out var _2, out var _);
+		PlayerContext.GamePlayer._0024kzd(_1, out var _2, out var _);
 		if (_2 == null)
 		{
 			Debug.Log("Miss RStore" + _1);
 			return;
 		}
-		RandomStoreItem randomStoreItem = _2._0024qkb(_1.storeitemIdx);
+		RandomStoreItem randomStoreItem = _2._0024Tkb(_1.storeitemIdx);
 		if (randomStoreItem == null)
 		{
 			Debug.Log("Miss RStoreItem" + _1.storeitemIdx);
@@ -333,7 +333,7 @@ public class HomeStoreUICtrl : UIControllerBase
 			Debug.Log("Bought RStoreItem" + _1.storeitemIdx);
 			return;
 		}
-		ItemInfo itemInfo2 = randomStoreItem._0024Ukb();
+		ItemInfo itemInfo2 = randomStoreItem._0024ykb();
 		if (UIUtility.GetItemFunType(itemInfo2.ItemId, itemInfo2.ItemType) == ItemFunType.ItemFunType_SelfSelectedBox)
 		{
 			BuyFuncParam.Clear();
@@ -350,8 +350,8 @@ public class HomeStoreUICtrl : UIControllerBase
 
 	private void OnBuyExchangeGoods(StoreExchangeItemData _1)
 	{
-		FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD(56);
-		if (!PlayerContext.GamePlayer._0024uRd(fixedStore, _1.itemfix, 1, out var _2))
+		FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(56);
+		if (!PlayerContext.GamePlayer._0024ywd(fixedStore, _1.itemfix, 1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -365,8 +365,8 @@ public class HomeStoreUICtrl : UIControllerBase
 
 	private int GetMaxExchangeCount(FixedStoreItem _1)
 	{
-		long num = ((_1._0024RHb() == 0) ? int.MaxValue : _1._0024RHb());
-		foreach (ItemInfo item in _1._0024PHb())
+		long num = ((_1._0024uHb() == 0) ? int.MaxValue : _1._0024uHb());
+		foreach (ItemInfo item in _1._0024sHb())
 		{
 			num = Math.Min(BagUtilty.GetItemNum(item.ItemId, item.ItemType) / item.Count, num);
 		}
@@ -398,11 +398,11 @@ public class HomeStoreUICtrl : UIControllerBase
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD(_1);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
 			if (fixedStore != null)
 			{
-				FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1.storeitemId);
-				if (fixedStoreItem != null && !fixedStoreItem._0024THb())
+				FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1.storeitemId);
+				if (fixedStoreItem != null && !fixedStoreItem._0024wHb())
 				{
 					BuyFuncParam.Clear();
 					BuyFuncParam.Add(_1);
@@ -412,10 +412,10 @@ public class HomeStoreUICtrl : UIControllerBase
 			}
 			return;
 		}
-		PlayerContext.GamePlayer._0024aUd(_1, out var _2, out var _);
+		PlayerContext.GamePlayer._0024kzd(_1, out var _2, out var _);
 		if (_2 != null)
 		{
-			RandomStoreItem randomStoreItem = _2._0024qkb(_1.storeitemIdx);
+			RandomStoreItem randomStoreItem = _2._0024Tkb(_1.storeitemIdx);
 			if (randomStoreItem != null && !randomStoreItem.Bought)
 			{
 				BuyFuncParam.Clear();
@@ -436,10 +436,10 @@ public class HomeStoreUICtrl : UIControllerBase
 			break;
 		case 5002:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024KHb());
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024nHb());
 			if (configDataItemInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
 			}
 			else
 			{
@@ -463,10 +463,10 @@ public class HomeStoreUICtrl : UIControllerBase
 			break;
 		case 5002:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024Tkb());
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024xkb());
 			if (configDataItemInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
 			}
 			else
 			{
@@ -500,7 +500,7 @@ public class HomeStoreUICtrl : UIControllerBase
 			{
 				if (_1 > 1)
 				{
-					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024uTD(giftWareItemData.ItemCfg.ID, out var _2);
+					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(giftWareItemData.ItemCfg.ID, out var _2);
 					if (_2 != 0)
 					{
 						CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -531,7 +531,7 @@ public class HomeStoreUICtrl : UIControllerBase
 			}
 			else if (obj is StoreExchangeItemData storeExchangeItemData)
 			{
-				flag = OnGoldBuyConfirm(num, storeExchangeItemData.itemfix._0024JHb(), 0, num2, _1);
+				flag = OnGoldBuyConfirm(num, storeExchangeItemData.itemfix._0024mHb(), 0, num2, _1);
 			}
 		}
 		if (flag && bagGiftTask != null)
@@ -551,18 +551,18 @@ public class HomeStoreUICtrl : UIControllerBase
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024nOD(_1);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
 			int _2 = int.MinValue;
-			if (PlayerContext.GamePlayer._0024uRd(fixedStore, fixedStoreItem, _1, out _2))
+			if (PlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, _1, out _2))
 			{
 				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(_1, _1, _1, _1);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;
@@ -572,7 +572,7 @@ public class HomeStoreUICtrl : UIControllerBase
 			OnStoreError(_2, fixedStoreItem);
 			if (_2 == 5002)
 			{
-				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024KHb(), m_taskBelong.CurrentIntent, CloseWndBuy);
+				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024nHb(), m_taskBelong.CurrentIntent, CloseWndBuy);
 			}
 		}
 		return false;

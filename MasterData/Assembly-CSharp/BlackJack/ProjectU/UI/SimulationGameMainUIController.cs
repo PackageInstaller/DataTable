@@ -263,8 +263,8 @@ public sealed class SimulationGameMainUIController : UIControllerBase
 
 	private void UpdateButtonVisible()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024jYD(m_gameInfo, m_gameInfo.Conf.UnlockBuilding, null);
-		bool flag2 = GameStaticVar.gamePlayer._0024jYD(m_gameInfo, m_gameInfo.Conf.UnlockComment, null);
+		bool flag = GameStaticVar.gamePlayer._0024hee(m_gameInfo, m_gameInfo.Conf.UnlockBuilding, null);
+		bool flag2 = GameStaticVar.gamePlayer._0024hee(m_gameInfo, m_gameInfo.Conf.UnlockComment, null);
 		m_buildingButton.SetActiveSafely(flag);
 		m_commentButton.SetActiveSafely(flag2);
 	}

@@ -55,13 +55,13 @@ public class FatigueToastView : BaseToastView<FatigueToastData>
 	{
 		if (m_data.m_energyType == M_FatigueType.Fatigue)
 		{
-			m_addText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateTip6);
-			m_minusText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateTip7);
+			m_addText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip6);
+			m_minusText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip7);
 		}
 		else
 		{
-			m_addText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateTip8);
-			m_minusText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateTip9);
+			m_addText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip8);
+			m_minusText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateTip9);
 		}
 	}
 

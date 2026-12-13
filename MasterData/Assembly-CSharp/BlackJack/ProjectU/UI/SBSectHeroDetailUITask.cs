@@ -126,7 +126,7 @@ public class SBSectHeroDetailUITask(string _1) : UITask(typeof(SBSectHeroDetailU
 
 	private void OnEventHeroDetailsChangeSkill(int _1, bool _1)
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != 0 && m_playerContext.GamePlayer._0024ayD(_1) is StaticActor staticActor)
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != 0 && m_playerContext.GamePlayer._0024yde(_1) is StaticActor staticActor)
 		{
 			SceneManager.Instance.PushLayer(m_characterSelectSkillUILayer);
 			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.SBSect);
@@ -152,7 +152,7 @@ public class SBSectHeroDetailUITask(string _1) : UITask(typeof(SBSectHeroDetailU
 		if (_1 != 0 && CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, _1) is StaticActor staticActor)
 		{
 			Pause();
-			SoulInsertUITask.StartTask(staticActor._0024fid(), 0, m_currIntent, _1: false, CharacterDetailDataType.SBSect);
+			SoulInsertUITask.StartTask(staticActor._0024HMd(), 0, m_currIntent, _1: false, CharacterDetailDataType.SBSect);
 		}
 	}
 
@@ -160,7 +160,7 @@ public class SBSectHeroDetailUITask(string _1) : UITask(typeof(SBSectHeroDetailU
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment) && _1 != 0)
 		{
-			CharacterEquipInfo characterEquipInfo = ((CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, _1) is StaticActor staticActor) ? staticActor._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
+			CharacterEquipInfo characterEquipInfo = ((CustomizedCharacterUIUtility.GetStaticActor(CharacterDetailDataType.SBSect, _1) is StaticActor staticActor) ? staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
 			if (characterEquipInfo != null)
 			{
 				Pause();

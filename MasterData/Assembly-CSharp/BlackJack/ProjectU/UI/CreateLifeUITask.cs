@@ -130,10 +130,10 @@ public class CreateLifeUITask : UnchartedDailyUITask
 
 	protected override void OnSweepBtnClicked(UnchartedDailyGroupItemInfo _1)
 	{
-		int prevBagSoulCount = GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count();
+		int prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
 		UnchartedUIUtility.SendSweepSecretsDailyCopyNetTask(_1.secretsType, _1.id, m_approachData, () =>
 		{
-			if (GameStaticVar.gamePlayer._0024McD<SoulItemInfo>().Count() > prevBagSoulCount)
+			if (GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count() > prevBagSoulCount)
 			{
 				BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 			}

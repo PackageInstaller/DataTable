@@ -75,7 +75,7 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		{
 			if (m_characterMode == CharacterMode.MyCharacter)
 			{
-				return GameStaticVar.gamePlayer._0024ahD(m_charId) as StaticActor;
+				return GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor;
 			}
 			return m_actor;
 		}
@@ -126,7 +126,7 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 	{
 		if (m_characterMode == CharacterMode.MyCharacter)
 		{
-			m_actor = m_playerContext.GamePlayer._0024ahD(m_actor._0024QeC()) as StaticActor;
+			m_actor = m_playerContext.GamePlayer._0024qmD(m_actor._0024MIC()) as StaticActor;
 			StartUpdatePipeLine();
 		}
 	}
@@ -145,11 +145,11 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		m_assets.Clear();
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.Init))
 		{
-			if (!(m_playerContext.GamePlayer._0024ahD(m_charId) is StaticActor staticActor))
+			if (!(m_playerContext.GamePlayer._0024qmD(m_charId) is StaticActor staticActor))
 			{
 				return m_assets;
 			}
-			foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> item in staticActor._0024qjd()._0024RGd().EnhanceGroupInfoDic)
+			foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> item in staticActor._0024tNd()._0024uld().EnhanceGroupInfoDic)
 			{
 				CollectRes(item.Value);
 			}
@@ -194,9 +194,9 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 			m_charChooseUICtrl = m_uiCtrlArray[1] as CharacterChooseUIController;
 			m_charChooseUICtrl.SetButtonClickListener("m_closeButton", EventOnClickCloseChooseChar);
 			m_charChooseUICtrl.EventOnUpdateViewInListAndDetail += OnCharChange;
-			Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
-			Singleton<EventManager>.Instance._0024nNb<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.QuickChgChar, OnCharChange);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024QNb<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.QuickChgChar, OnCharChange);
 		}
 	}
 
@@ -205,7 +205,7 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		if (State == TaskState.Running && m_characterMode == CharacterMode.MyCharacter)
 		{
 			m_charId = _1;
-			m_actor = m_playerContext.GamePlayer._0024ahD(_1) as StaticActor;
+			m_actor = m_playerContext.GamePlayer._0024qmD(_1) as StaticActor;
 			(m_currIntent as UIIntentCustom).SetParam("StaticActor", m_actor);
 			StartUpdatePipeLine();
 		}
@@ -218,9 +218,9 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		{
 			m_mainCtrl.EventOnItemClick -= OnEventOnItemClick;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024PNb<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024tNb<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.QuickChgChar, OnCharChange);
 	}
 
 	protected override void UpdateView()
@@ -265,12 +265,12 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 
 	private void OnEventOnItemClick(ArtifactItemBaseUIController _1)
 	{
-		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = StaticActor._0024qjd();
+		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = StaticActor._0024tNd();
 		if (_1.UnitInfoConf == null || _1.UnitInfoConf.UnitLevelInfos.Count == 0 || staticActorCompDivineWeapon == null)
 		{
 			Debug.LogError("in OnEventOnItemClick, UnitInfoConf is null !");
 		}
-		else if (StaticActor._0024uGd(staticActorCompDivineWeapon._0024rGd(_1.UnitInfoConf.ID)) || m_characterMode != CharacterMode.MyCharacter)
+		else if (StaticActor._0024Wld(staticActorCompDivineWeapon._0024Tld(_1.UnitInfoConf.ID)) || m_characterMode != CharacterMode.MyCharacter)
 		{
 			ArtifactInnerTipUITask.StartUITask(m_currIntent, StaticActor, _1.UnitInfoConf, _1.gameObject, m_characterMode);
 		}
@@ -338,7 +338,7 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		if (_1 != null)
 		{
 			m_actor = _1.GetClassParam<StaticActor>("StaticActor");
-			m_charId = m_actor._0024QeC();
+			m_charId = m_actor._0024MIC();
 			m_currPipeLineCtx.AddUpdateMask(0);
 			m_characterMode = _1.GetStructParam<CharacterMode>("CharacterMode");
 		}

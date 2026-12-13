@@ -125,7 +125,7 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 				m_selectedCricketUids.Add(0L);
 			}
 		}
-		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024CZD(m_entryId);
+		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024Afe(m_entryId);
 		for (int j = 0; j < 3; j++)
 		{
 			if (j >= readOnlyList.Count)
@@ -215,7 +215,7 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 
 	private void CachePrepareData()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024cZD(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
 		m_masterConfig = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiMasterNodeInfo(m_masterNodeId);
 		m_battleConstConfig = ((m_masterConfig == null) ? null : ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleConstInfo(m_masterConfig.ConstId));
 		m_enemyCrickets.Clear();
@@ -227,7 +227,7 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 		for (int i = 0; i < num; i++)
 		{
 			TaiWuXSBattleCricketInfo taiWuXSBattleCricketInfo = m_masterConfig.BattleCrickets.get_Item(i);
-			if (!TaiWuXiShuaiHelper.Instance._0024Qhc(taiWuXSBattleCricketInfo, out var , out var _))
+			if (!TaiWuXiShuaiHelper.Instance._0024qJc(taiWuXSBattleCricketInfo, out var , out var _))
 			{
 				m_enemyCrickets.Add(null);
 				continue;
@@ -335,7 +335,7 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 		{
 			list.Add(m_entryInfo.CricketInfos.get_Item(m_selectedCricketUids.get_Item(i)));
 		}
-		if (!GameStaticVar.gamePlayer._0024FZD(list, m_masterConfig, out var , out var _2))
+		if (!GameStaticVar.gamePlayer._0024Dfe(list, m_masterConfig, out var , out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

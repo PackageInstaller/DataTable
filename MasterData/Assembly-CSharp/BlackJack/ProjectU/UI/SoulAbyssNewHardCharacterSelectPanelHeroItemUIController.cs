@@ -74,7 +74,7 @@ public class SoulAbyssNewHardCharacterSelectPanelHeroItemUIController : UIContro
 	public void UpdateItem(int _1)
 	{
 		m_charId = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_charId);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId);
 		if (staticActor != null)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId);
@@ -83,10 +83,10 @@ public class SoulAbyssNewHardCharacterSelectPanelHeroItemUIController : UIContro
 			m_heroCareerImage.sprite = AssetUtility.GetSprite(configDataCareerInfo.NormalIconPath);
 			m_heroSignImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalIconPath);
 			m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(m_charId);
-			m_levelText.SetTextSafely(staticActor._0024fbC());
-			UIUtility.SetCircleRarityImgByCharId(m_charId, staticActor._0024IbC(), m_rarityImage);
+			m_levelText.SetTextSafely(staticActor._0024bFC());
+			UIUtility.SetCircleRarityImgByCharId(m_charId, staticActor._0024EFC(), m_rarityImage);
 			m_careerLLRObj.SetActiveSafely(CharacterUtil.IsURLCollectionChr(_1));
-			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(staticActor._0024ZfC().GetValueSafely(0, 0));
+			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(staticActor._0024wJC().GetValueSafely(0, 0));
 			m_assistIcon.SetActiveSafely(configDataBattleAssistInfo != null);
 			if (configDataBattleAssistInfo != null)
 			{

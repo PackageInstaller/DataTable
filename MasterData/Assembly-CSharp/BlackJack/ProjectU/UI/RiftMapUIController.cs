@@ -426,7 +426,7 @@ public sealed class RiftMapUIController : UIControllerBase
 		}
 		int _2 = 0;
 		bool sectionUnLock = _1.SectionUnLock;
-		bool flag = !sectionUnLock && _1.SectionBehavieInfo != null && m_playerContext != null && !m_playerContext.GamePlayer._0024XrD(_1.SectionBehavieInfo.m_sectionId, out _2) && _2 != 3311;
+		bool flag = !sectionUnLock && _1.SectionBehavieInfo != null && m_playerContext != null && !m_playerContext.GamePlayer._0024pWD(_1.SectionBehavieInfo.m_sectionId, out _2) && _2 != 3311;
 		if (((_1 == m_curLevelItemCtrl) & sectionUnLock) && EventOnEnterCb != null)
 		{
 			EventOnEnterCb(m_curLevelItemCtrl.SectionBehavieInfo.m_sectionId, m_curLevelItemCtrl.ConfSectionInfo.SectionContentType);
@@ -460,7 +460,7 @@ public sealed class RiftMapUIController : UIControllerBase
 
 	public void UpdateReward()
 	{
-		int num = m_playerContext.GamePlayer._0024zrD(m_chapterInfo.ID);
+		int num = m_playerContext.GamePlayer._0024QWD(m_chapterInfo.ID);
 		RepeatedField<int> rewardNeedStarCounts = m_chapterInfo.RewardNeedStarCounts;
 		RepeatedField<int> rewards = m_chapterInfo.Rewards;
 		if (rewardNeedStarCounts.Count < 3 || rewards.Count < 3)
@@ -478,7 +478,7 @@ public sealed class RiftMapUIController : UIControllerBase
 	private string GetRewardBtnStateName(int _1)
 	{
 		int _2 = 0;
-		if (m_playerContext.GamePlayer._0024wrD(m_chapterInfo.ID, _1, out _2))
+		if (m_playerContext.GamePlayer._0024NWD(m_chapterInfo.ID, _1, out _2))
 		{
 			return "CanOpen";
 		}
@@ -491,7 +491,7 @@ public sealed class RiftMapUIController : UIControllerBase
 
 	private void SetRewardProgress()
 	{
-		int num = m_playerContext.GamePlayer._0024zrD(m_chapterInfo.ID);
+		int num = m_playerContext.GamePlayer._0024QWD(m_chapterInfo.ID);
 		RepeatedField<int> rewardNeedStarCounts = m_chapterInfo.RewardNeedStarCounts;
 		int num2 = rewardNeedStarCounts.get_Item(2);
 		if (num < rewardNeedStarCounts.get_Item(0))
@@ -522,8 +522,8 @@ public sealed class RiftMapUIController : UIControllerBase
 	public void UpdateTitle()
 	{
 		ShowGroupState();
-		ChapterCountText.text = ConfigDataUtils._0024kGb(m_chapterInfo.ChapterIndexStrKey);
-		ChapterNameText.text = ConfigDataUtils._0024kGb(m_chapterInfo.NameStrKey);
+		ChapterCountText.text = ConfigDataUtils._0024MGb(m_chapterInfo.ChapterIndexStrKey);
+		ChapterNameText.text = ConfigDataUtils._0024MGb(m_chapterInfo.NameStrKey);
 		Dictionary<int, ConfigDataRiftBookInfo> allConfigDataRiftBookInfo = ConfigDataLoader.Instance.GetAllConfigDataRiftBookInfo();
 		ConfigDataRiftBookInfo configDataRiftBookInfo = null;
 		foreach (KeyValuePair<int, ConfigDataRiftBookInfo> item in allConfigDataRiftBookInfo)
@@ -541,7 +541,7 @@ public sealed class RiftMapUIController : UIControllerBase
 	{
 		if (m_curLevelItemCtrl != null)
 		{
-			m_curLevelName.text = ConfigDataUtils._0024kGb(m_curLevelItemCtrl.ConfSectionInfo.NameStrKey);
+			m_curLevelName.text = ConfigDataUtils._0024MGb(m_curLevelItemCtrl.ConfSectionInfo.NameStrKey);
 		}
 	}
 
@@ -611,7 +611,7 @@ public sealed class RiftMapUIController : UIControllerBase
 
 	private void OnReceiveGradeReward(int _1)
 	{
-		int num = m_playerContext.GamePlayer._0024zrD(m_chapterInfo.ID);
+		int num = m_playerContext.GamePlayer._0024QWD(m_chapterInfo.ID);
 		RepeatedField<int> rewardNeedStarCounts = m_chapterInfo.RewardNeedStarCounts;
 		RepeatedField<int> rewards = m_chapterInfo.Rewards;
 		if (_1 >= rewardNeedStarCounts.Count)
@@ -661,19 +661,19 @@ public sealed class RiftMapUIController : UIControllerBase
 		int _2 = 0;
 		ConfigDataRiftChapterInfo riftChapterInfo = RiftUtils.GetRiftChapterInfo(_1, m_chapterInfo);
 		int num = riftChapterInfo?.ID ?? 0;
-		bool flag = m_playerContext.GamePlayer._0024yrD(num, out _2);
+		bool flag = m_playerContext.GamePlayer._0024PWD(num, out _2);
 		Dictionary<int, string> dictionary = (m_toggleStates.ContainsKey((int)m_chapterInfo.Hard) ? m_toggleStates.get_Item((int)m_chapterInfo.Hard) : null);
 		if (!flag)
 		{
 			List<UnLockHintInfo> unlockList = ConditionDescribe.GetUnlockList(riftChapterInfo?.UnlockConditions);
-			string text = ConfigDataUtils._0024lGb(_2);
+			string text = ConfigDataUtils._0024NGb(_2);
 			if (_2 == 3101)
 			{
 				text = _1 switch
 				{
-					RiftChapterDifficult.RiftChapterDifficult_Hard => ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftHardChapterNotOpenHint), 
-					RiftChapterDifficult.RiftChapterDifficult_Difficult => ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftDifficultChapterNotOpenHint), 
-					_ => ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftNormalChapterNotOpenHint), 
+					RiftChapterDifficult.RiftChapterDifficult_Hard => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftHardChapterNotOpenHint), 
+					RiftChapterDifficult.RiftChapterDifficult_Difficult => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftDifficultChapterNotOpenHint), 
+					_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftNormalChapterNotOpenHint), 
 				};
 			}
 			int key = (int)(m_chapterInfo.Hard + (int)_1 * 10);

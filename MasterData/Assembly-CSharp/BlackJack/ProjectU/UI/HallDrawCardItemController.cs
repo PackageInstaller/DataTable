@@ -23,7 +23,7 @@ public class HallDrawCardItemController : HallSceneBaseItemController
 
 	protected override void ShowInternal()
 	{
-		m_text.text = GameStaticVar.gamePlayer._0024ezD().ToString();
+		m_text.text = GameStaticVar.gamePlayer._0024cEe().ToString();
 		m_searchGod.SetActiveSafely(HallUtils.IsDrawCardOpen(_1: false));
 	}
 

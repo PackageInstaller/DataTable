@@ -31,15 +31,15 @@ public class ActorBufReviveAfterDead : ActorBufTriggerable
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (m_owner._0024dBC() > 0)
+		if (m_owner._0024zFC() > 0)
 		{
-			FightCtx fightCtx = m_owner._0024OBC();
+			FightCtx fightCtx = m_owner._0024kgC();
 			AttackInfo currentAttackInfo = fightCtx.CurrentAttackInfo;
 			if (currentAttackInfo != null)
 			{
-				foreach (AttackEffectInfo item in currentAttackInfo._0024UyA())
+				foreach (AttackEffectInfo item in currentAttackInfo._0024wyA())
 				{
 					if (item.m_destActor == m_owner && item.m_damageInfo != null && (item.m_damageInfo.m_damageFlag & 8) != 0)
 					{
@@ -49,7 +49,7 @@ public class ActorBufReviveAfterDead : ActorBufTriggerable
 			}
 			foreach (KeyValuePair<int, AttackInfo> mapPassiveSkillAttackInfo in fightCtx.MapPassiveSkillAttackInfos)
 			{
-				foreach (AttackEffectInfo item2 in mapPassiveSkillAttackInfo.Value._0024UyA())
+				foreach (AttackEffectInfo item2 in mapPassiveSkillAttackInfo.Value._0024wyA())
 				{
 					if (item2.m_destActor == m_owner && item2.m_damageInfo != null && (item2.m_damageInfo.m_damageFlag & 8) != 0)
 					{
@@ -61,18 +61,18 @@ public class ActorBufReviveAfterDead : ActorBufTriggerable
 		return false;
 	}
 
-	protected override bool _0024uFC()
+	protected override bool _0024QkC()
 	{
 		return true;
 	}
 
-	protected override void _0024EgC()
+	protected override void _0024bKC()
 	{
-		base._0024EgC();
+		base._0024bKC();
 		IsBreakWhenOwnerIsDead = false;
 	}
 
-	public override bool _0024hgC()
+	public override bool _0024DKC()
 	{
 		if (_0024kl() || _0024Ol())
 		{
@@ -80,60 +80,60 @@ public class ActorBufReviveAfterDead : ActorBufTriggerable
 		}
 		else
 		{
-			ForceActive = base._0024CgC();
+			ForceActive = base._0024zkC();
 		}
 		return ForceActive;
 	}
 
-	public override bool _0024CgC()
+	public override bool _0024zkC()
 	{
 		return ForceActive;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		int num = m_owner._0024dBC();
+		int num = m_owner._0024zFC();
 		if (num <= 0)
 		{
 			return;
 		}
-		FightCtx fightCtx = m_owner._0024OBC();
+		FightCtx fightCtx = m_owner._0024kgC();
 		AttackInfo currentAttackInfo = fightCtx.CurrentAttackInfo;
 		if (currentAttackInfo != null)
 		{
-			foreach (AttackEffectInfo item in currentAttackInfo._0024UyA())
+			foreach (AttackEffectInfo item in currentAttackInfo._0024wyA())
 			{
 				if (item.m_destActor == m_owner && item.m_damageInfo != null && (item.m_damageInfo.m_damageFlag & 8) != 0)
 				{
 					item.m_damageInfo.m_damageFlag &= -17;
 					item.m_damageInfo.m_damageFlag &= -9;
-					double num2 = (double)num * (double)_0024PR() / 10000.0;
+					double num2 = (double)num * (double)_0024pR() / 10000.0;
 					int num3 = Math.Max(1, (int)num2);
 					m_owner._0024li(num3, _0024wK());
-					m_owner._0024PBC();
+					m_owner._0024lgC();
 					return;
 				}
 			}
 		}
 		foreach (KeyValuePair<int, AttackInfo> mapPassiveSkillAttackInfo in fightCtx.MapPassiveSkillAttackInfos)
 		{
-			foreach (AttackEffectInfo item2 in mapPassiveSkillAttackInfo.Value._0024UyA())
+			foreach (AttackEffectInfo item2 in mapPassiveSkillAttackInfo.Value._0024wyA())
 			{
 				if (item2.m_destActor == m_owner && item2.m_damageInfo != null && (item2.m_damageInfo.m_damageFlag & 8) != 0)
 				{
 					item2.m_damageInfo.m_damageFlag &= -17;
 					item2.m_damageInfo.m_damageFlag &= -9;
-					double num4 = (double)num * (double)_0024PR() / 10000.0;
+					double num4 = (double)num * (double)_0024pR() / 10000.0;
 					int num5 = Math.Max(1, (int)num4);
 					m_owner._0024li(num5, _0024wK());
-					m_owner._0024PBC();
+					m_owner._0024lgC();
 					return;
 				}
 			}
 		}
 	}
 
-	protected int _0024PR()
+	protected int _0024pR()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

@@ -11,7 +11,7 @@ public class ActorBufAttackTypeExchange : ActorBufBase
 
 	public SkillDamageType? _0024HK(SkillDamageType _1)
 	{
-		if (m_confInfo.FuncParams.get_Item(0) == (int)_1 && _0024CgC())
+		if (m_confInfo.FuncParams.get_Item(0) == (int)_1 && _0024zkC())
 		{
 			return (SkillDamageType)m_confInfo.FuncParams.get_Item(1);
 		}

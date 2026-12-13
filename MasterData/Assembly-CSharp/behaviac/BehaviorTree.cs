@@ -62,7 +62,7 @@ public class BehaviorTree : BehaviorNode
 			while (enumerator.MoveNext())
 			{
 				uint current = enumerator.Current;
-				_1.set_Item(current, _0024Ze.get_Item(current)._0024ZTc());
+				_1.set_Item(current, _0024Ze.get_Item(current)._0024Vyc());
 			}
 		}
 	}
@@ -80,7 +80,7 @@ public class BehaviorTree : BehaviorNode
 		}
 	}
 
-	protected override void _0024Suc(int _1, string _1, SecurityElement _1)
+	protected override void _0024OYc(int _1, string _1, SecurityElement _1)
 	{
 		if (!(_1.Tag != "par"))
 		{
@@ -91,7 +91,7 @@ public class BehaviorTree : BehaviorNode
 		}
 	}
 
-	protected override void _0024tuc(int _1, string _1, BsonDeserizer _1)
+	protected override void _0024pYc(int _1, string _1, BsonDeserizer _1)
 	{
 		_1._0024Kd();
 		string text = _1._0024od();
@@ -177,7 +177,7 @@ public class BehaviorTree : BehaviorNode
 		m_name = _1;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new BehaviorTreeTask();
 	}

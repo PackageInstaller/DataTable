@@ -40,7 +40,7 @@ public class CharacterQuickChooseUIController : UIControllerBase
 			{
 				return 0;
 			}
-			return m_chooseInfo.m_info._0024QeC();
+			return m_chooseInfo.m_info._0024MIC();
 		}
 	}
 
@@ -105,7 +105,7 @@ public class CharacterQuickChooseUIController : UIControllerBase
 	private void InitHeroData()
 	{
 		m_charList.Clear();
-		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024QmD())
 		{
 			if (CheckCanAdd(item2 as StaticActor))
 			{
@@ -118,15 +118,15 @@ public class CharacterQuickChooseUIController : UIControllerBase
 
 	private bool CheckCanAdd(StaticActor _1)
 	{
-		if (_1._0024QeC() == m_charId)
+		if (_1._0024MIC() == m_charId)
 		{
 			return false;
 		}
 		if (m_quickType == CharacterQuickChooseUITask.CharQuickType.Artifact)
 		{
-			bool flag = _1._0024pGd();
-			bool flag2 = _1._0024RGd() != null;
-			bool flag3 = ArtifactUtils.IsDivineQuestComplete(_1) && _1._0024fid().Grade >= 4;
+			bool flag = _1._0024Rld();
+			bool flag2 = _1._0024uld() != null;
+			bool flag3 = ArtifactUtils.IsDivineQuestComplete(_1) && _1._0024HMd().Grade >= 4;
 			return flag & flag2 & flag3;
 		}
 		if (m_quickType == CharacterQuickChooseUITask.CharQuickType.Destiny)
@@ -146,7 +146,7 @@ public class CharacterQuickChooseUIController : UIControllerBase
 			m_chooseInfo = characterListItemUIController.ShowInfo;
 			m_charPool.ForEach((CharacterListItemUIController characterListItemUIController2) =>
 			{
-				characterListItemUIController2.SetSelectIndex(characterListItemUIController2.ShowInfo.m_info._0024QeC() == CurSelCharId);
+				characterListItemUIController2.SetSelectIndex(characterListItemUIController2.ShowInfo.m_info._0024MIC() == CurSelCharId);
 			});
 		}
 	}

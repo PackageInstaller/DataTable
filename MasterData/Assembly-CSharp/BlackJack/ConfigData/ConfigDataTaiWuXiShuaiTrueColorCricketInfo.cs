@@ -196,7 +196,7 @@ public sealed class ConfigDataTaiWuXiShuaiTrueColorCricketInfo : IMessage<Config
 		}
 	}
 
-	public string TrueColorName => ConfigDataUtils._0024kGb(TrueColorNameStrKey);
+	public string TrueColorName => ConfigDataUtils._0024MGb(TrueColorNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PoemTextStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataTaiWuXiShuaiTrueColorCricketInfo : IMessage<Config
 		}
 	}
 
-	public string PoemText => ConfigDataUtils._0024kGb(PoemTextStrKey);
+	public string PoemText => ConfigDataUtils._0024MGb(PoemTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiTrueColorCricketInfo()

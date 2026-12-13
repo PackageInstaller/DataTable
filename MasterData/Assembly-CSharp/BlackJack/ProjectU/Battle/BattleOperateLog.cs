@@ -46,7 +46,7 @@ public static class BattleOperateLog
 		BuildServerId(stringBuilder);
 		BuildOperateLogParam(stringBuilder, Singleton<SDKProxy>.Instance.GetChannelID());
 		BuildOperateLogParam(stringBuilder, Singleton<SDKProxy>.Instance.UserId);
-		BuildOperateLogParam(stringBuilder, GameStaticVar.gamePlayer._0024PeD());
+		BuildOperateLogParam(stringBuilder, GameStaticVar.gamePlayer._0024ojD());
 		BuildPlayerLevel(stringBuilder);
 		BuildOperateLogParam(stringBuilder, (int)_1);
 		BuildOperateLogParam(stringBuilder, _1);
@@ -61,11 +61,11 @@ public static class BattleOperateLog
 		{
 			foreach (PlayerTeamBattleFormationInfo playerFormation in _1.m_playerFormationList)
 			{
-				if (ControllerIdHelper._0024beb(BattleCamp.Attack).Contains(playerFormation.m_controllerId))
+				if (ControllerIdHelper._0024Ceb(BattleCamp.Attack).Contains(playerFormation.m_controllerId))
 				{
 					num++;
 				}
-				if (ControllerIdHelper._0024beb(BattleCamp.Attack).Contains(playerFormation.m_controllerId))
+				if (ControllerIdHelper._0024Ceb(BattleCamp.Attack).Contains(playerFormation.m_controllerId))
 				{
 					num2++;
 				}
@@ -93,7 +93,7 @@ public static class BattleOperateLog
 		{
 			List<OperateLogFightHeroInfo> list2 = new List<OperateLogFightHeroInfo>();
 			string playerCtxKey = playerFormation3.m_playerCtxKey;
-			bool flag2 = playerCtxKey == GameStaticVar.gamePlayer._0024PeD();
+			bool flag2 = playerCtxKey == GameStaticVar.gamePlayer._0024ojD();
 			foreach (PlayerTeamBattleFormationInfo.Item member in playerFormation3.m_members)
 			{
 				int charId = member.m_charIntanceInfo.m_charId;
@@ -101,17 +101,17 @@ public static class BattleOperateLog
 				CharacterBattleStatistics characterBattleStatistics = ((_1 == null) ? new CharacterBattleStatistics
 				{
 					CharId = charId
-				} : _1._0024Teb(playerCtxKey, charId));
+				} : _1._0024veb(playerCtxKey, charId));
 				operateLogFightHeroInfo.heroid = charId;
 				operateLogFightHeroInfo.deadTurn = characterBattleStatistics.DeadTurn;
 				operateLogFightHeroInfo.killEnemies = characterBattleStatistics.KillEnemies;
 				operateLogFightHeroInfo.killerId = characterBattleStatistics.KillerId;
 				if (flag2)
 				{
-					IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(charId);
+					IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(charId);
 					if (staticActor != null)
 					{
-						num3 += staticActor._0024GfC();
+						num3 += staticActor._0024dJC();
 					}
 				}
 				foreach (int selectedSkillId in member.m_charIntanceInfo.m_selectedSkillIds)
@@ -125,11 +125,11 @@ public static class BattleOperateLog
 				operateLogFightHeroInfo.level = member.m_charIntanceInfo.m_level;
 				list2.Add(operateLogFightHeroInfo);
 			}
-			if (GameStaticVar.gamePlayer._0024PeD() == playerFormation3.m_playerCtxKey)
+			if (GameStaticVar.gamePlayer._0024ojD() == playerFormation3.m_playerCtxKey)
 			{
 				dictionary.Add("own", list2);
 			}
-			if (_1 == BattleType.BattleType_ArenaAttack && GameStaticVar.gamePlayer._0024PeD() != playerFormation3.m_playerCtxKey)
+			if (_1 == BattleType.BattleType_ArenaAttack && GameStaticVar.gamePlayer._0024ojD() != playerFormation3.m_playerCtxKey)
 			{
 				dictionary.Add("opponent", list2);
 			}
@@ -156,22 +156,22 @@ public static class BattleOperateLog
 		BuildServerId(stringBuilder);
 		BuildOperateLogParam(stringBuilder, Singleton<SDKProxy>.Instance.GetChannelID());
 		BuildOperateLogParam(stringBuilder, Singleton<SDKProxy>.Instance.UserId);
-		BuildOperateLogParam(stringBuilder, GameStaticVar.gamePlayer._0024PeD());
+		BuildOperateLogParam(stringBuilder, GameStaticVar.gamePlayer._0024ojD());
 		BuildPlayerLevel(stringBuilder);
-		BuildOperateLogParam(stringBuilder, GameStaticVar.gamePlayer._0024HED());
+		BuildOperateLogParam(stringBuilder, GameStaticVar.gamePlayer._0024gJD());
 		BuildOperateLogParam(stringBuilder, _1);
 		BuildOperateLogParam(stringBuilder, _1.InstanceId);
 		BuildOperateLogParam(stringBuilder, _1);
 		BuildOperateLogParam(stringBuilder, _1);
 		BuildOperateLogParam(stringBuilder, _1 - _1 + 1);
-		BuildOperateLogParam(stringBuilder, BattleStaticVar.mainBattle._0024vwA());
+		BuildOperateLogParam(stringBuilder, BattleStaticVar.mainBattle._0024WwA());
 		BuildNull(stringBuilder);
 		return stringBuilder.ToString();
 	}
 
 	public static void BuildPlayerLevel(StringBuilder _1)
 	{
-		BuildOperateLogParam(_1, ((GameStaticVar.gamePlayer == null) ? 1 : GameStaticVar.gamePlayer._0024VdD()).ToString());
+		BuildOperateLogParam(_1, ((GameStaticVar.gamePlayer == null) ? 1 : GameStaticVar.gamePlayer._0024uiD()).ToString());
 	}
 
 	public static void BuildNull(StringBuilder _1)

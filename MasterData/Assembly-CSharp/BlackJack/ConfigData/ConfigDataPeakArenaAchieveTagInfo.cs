@@ -90,7 +90,7 @@ public sealed class ConfigDataPeakArenaAchieveTagInfo : IMessage<ConfigDataPeakA
 		}
 	}
 
-	public string TagContent => ConfigDataUtils._0024kGb(TagContentStrKey);
+	public string TagContent => ConfigDataUtils._0024MGb(TagContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaAchieveTagInfo()

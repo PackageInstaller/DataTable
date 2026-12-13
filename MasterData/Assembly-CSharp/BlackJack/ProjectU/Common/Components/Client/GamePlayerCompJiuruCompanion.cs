@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompJiuruCompanion : GamePlayerCompJiuruCompanionBase, IGamePlayerCompJiuruCompanion, IGamePlayerCompJiuruCompanionBase, IGamePlayerComp, IGamePlayerJiuruCompanionBase, IGamePlayerJiuruCompanion
 {
-	private IJiuruCompanionDataContainer _0024tBb;
+	private IJiuruCompanionDataContainer _0024pDb;
 
-	private IGamePlayerCompBattle _0024TBb;
+	private IGamePlayerCompBattle _0024PDb;
 
-	private IGamePlayerCompBag _0024uBb;
+	private IGamePlayerCompBag _0024qDb;
 
 	public GamePlayerCompJiuruCompanion(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -23,22 +23,22 @@ public sealed class GamePlayerCompJiuruCompanion : GamePlayerCompJiuruCompanionB
 		{
 			return false;
 		}
-		_0024tBb = _0024kPB()._0024Hmd() as IJiuruCompanionDataContainer;
-		_0024TBb = _0024kPB()._0024ikD<IGamePlayerCompBattle>("Battle");
-		_0024uBb = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
+		_0024pDb = _0024fQB()._0024KQd() as IJiuruCompanionDataContainer;
+		_0024PDb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
+		_0024qDb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024Htd(int _1, int _1)
+	public void _0024mXd(int _1, int _1)
 	{
-		_0024SXB(_1);
-		_0024TBb._0024Ifd(_1);
+		_0024SYB(_1);
+		_0024PDb._0024KJd(_1);
 	}
 
-	public void _0024itd(int _1, bool _1, List<BagItem> _1, List<int> _1, BattleRecord _1)
+	public void _0024MXd(int _1, bool _1, List<BagItem> _1, List<int> _1, BattleRecord _1)
 	{
-		_0024uBb._0024LOd(_1);
-		BattleResultStatInfo battleResultStatInfo = _0024TBb._0024Kpd();
+		_0024qDb._0024Ptd(_1);
+		BattleResultStatInfo battleResultStatInfo = _0024PDb._0024OTd();
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
@@ -53,12 +53,12 @@ public sealed class GamePlayerCompJiuruCompanion : GamePlayerCompJiuruCompanionB
 				num3 = configDataJiuruCompanionDifficultyInfo.GradeId;
 			}
 		}
-		_0024tXB(_1, num, num2, num3, _1, _1, _1, battleResultStatInfo._0024lEb());
+		_0024tYB(_1, num, num2, num3, _1, _1, _1, battleResultStatInfo._0024MEb());
 	}
 
-	public void _0024Itd(int _1, List<BagItem> _1, List<int> _1)
+	public void _0024nXd(int _1, List<BagItem> _1, List<int> _1)
 	{
-		_0024uBb._0024LOd(_1);
+		_0024qDb._0024Ptd(_1);
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
@@ -73,36 +73,36 @@ public sealed class GamePlayerCompJiuruCompanion : GamePlayerCompJiuruCompanionB
 				num3 = configDataJiuruCompanionDifficultyInfo.GradeId;
 			}
 		}
-		_0024TXB(_1, num, num2, num3, _1);
+		_0024TYB(_1, num, num2, num3, _1);
 	}
 
-	public void _0024jtd()
+	public void _0024NXd()
 	{
-		_0024uXB();
+		_0024uYB();
 	}
 
-	public int _0024Jtd()
+	public int _0024oXd()
 	{
-		return _0024tBb._0024Bve();
+		return _0024pDb._0024VbE();
 	}
 
-	public HashSet<int> _0024ktd()
+	public HashSet<int> _0024OXd()
 	{
-		return _0024tBb._0024RZd();
+		return _0024pDb._0024pED();
 	}
 
-	public Dictionary<int, JiuruCompanionEnterInfo> _0024Ktd()
+	public Dictionary<int, JiuruCompanionEnterInfo> _0024pXd()
 	{
-		return _0024tBb._0024sZd();
+		return _0024pDb._0024PED();
 	}
 
-	public HashSet<int> _0024ltd()
+	public HashSet<int> _0024PXd()
 	{
-		return _0024tBb._0024SZd();
+		return _0024pDb._0024qED();
 	}
 
-	public JiuruCompanionEnterInfo _0024Ltd(int _1)
+	public JiuruCompanionEnterInfo _0024qXd(int _1)
 	{
-		return _0024tBb._0024Dve(_1);
+		return _0024pDb._0024XbE(_1);
 	}
 }

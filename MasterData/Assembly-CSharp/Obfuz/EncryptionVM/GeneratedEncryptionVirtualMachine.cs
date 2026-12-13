@@ -1,9 +1,9 @@
 using System;
-using _0024B;
+using _0024c;
 
 namespace Obfuz.EncryptionVM;
 
-public class GeneratedEncryptionVirtualMachine : _0024j
+public class GeneratedEncryptionVirtualMachine : _0024m
 {
 	private const int kOpCodeBits = 8;
 
@@ -17,7 +17,7 @@ public class GeneratedEncryptionVirtualMachine : _0024j
 
 	public GeneratedEncryptionVirtualMachine(byte[] _1)
 	{
-		_secretKey = _0024j._0024etc(_1);
+		_secretKey = _0024m._0024aXc(_1);
 	}
 
 	public override int Encrypt(int _1, int _1, int _1)

@@ -12,7 +12,7 @@ public static class ConfigDataDunHuangMuralPaintInfoReflection
 
 	static ConfigDataDunHuangMuralPaintInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiZDb25maWdEYXRhRHVuSHVhbmdNdXJhbFBhaW50SW5mby5wcm90bxIUQmxh\n            Y2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1\n            YkRhdGFEZWZpbmUucHJvdG8inwEKIENvbmZpZ0RhdGFEdW5IdWFuZ011cmFs\n            UGFpbnRJbmZvEgoKAklEGAIgASgFEkIKC1BhaW50VW5sb2NrGAMgAygLMi0u\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEuRHVuSHVhbmdQYWludFVubG9ja0luZm8S\n            FgoOTmVlZENvbG9ySW5mb3MYBCADKAUSEwoLUHJlZmFiTGFiZWwYBSABKAli\n            BnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiZDb25maWdEYXRhRHVuSHVhbmdNdXJhbFBhaW50SW5mby5wcm90bxIUQmxh\r\n            Y2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1\r\n            YkRhdGFEZWZpbmUucHJvdG8inwEKIENvbmZpZ0RhdGFEdW5IdWFuZ011cmFs\r\n            UGFpbnRJbmZvEgoKAklEGAIgASgFEkIKC1BhaW50VW5sb2NrGAMgAygLMi0u\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEuRHVuSHVhbmdQYWludFVubG9ja0luZm8S\r\n            FgoOTmVlZENvbG9ySW5mb3MYBCADKAUSEwoLUHJlZmFiTGFiZWwYBSABKAli\r\n            BnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -6,55 +6,55 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IBuddhaDataContainerBase
 {
-	void _0024WNe(int _1, int _1);
+	void _0024Que(int _1, int _1);
 
-	int _0024xNe(int _1);
+	int _0024rue(int _1);
 
-	void _0024XNe(int _1, int _1);
+	void _0024Rue(int _1, int _1);
 
-	int _0024yNe(int _1);
+	int _0024sue(int _1);
 
-	List<int> _0024YNe(int _1);
+	List<int> _0024Sue(int _1);
 
-	void _0024zNe(int _1, List<int> _1);
+	void _0024tue(int _1, List<int> _1);
 
-	List<int> _0024ZNe(int _1);
+	List<int> _0024Tue(int _1);
 
-	void _0024aoe(int _1, List<int> _1);
+	void _0024uue(int _1, List<int> _1);
 
-	void _0024Aoe(int _1, int _1);
+	void _0024Uue(int _1, int _1);
 
-	List<int> _0024boe(int _1);
+	List<int> _0024vue(int _1);
 
-	int _0024Boe(int _1);
+	int _0024Vue(int _1);
 
-	void _0024coe(int _1, int _1);
+	void _0024wue(int _1, int _1);
 
-	DateTime _0024Coe(int _1);
+	DateTime _0024Wue(int _1);
 
-	void _0024doe(int _1, DateTime _1);
+	void _0024xue(int _1, DateTime _1);
 
-	int _0024Doe(int _1);
+	int _0024Xue(int _1);
 
-	void _0024eoe(int _1, int _1);
+	void _0024yue(int _1, int _1);
 
-	BuddhaLevelInfo _0024Eoe(int _1);
+	BuddhaLevelInfo _0024Yue(int _1);
 
-	BuddhaUnitInfo _0024foe(int _1);
+	BuddhaUnitInfo _0024zue(int _1);
 
-	Dictionary<int, BuddhaUnitInfo> _0024Foe();
+	Dictionary<int, BuddhaUnitInfo> _0024Zue();
 
-	void _0024goe();
+	void _0024aUe();
 
-	BuddhaHighestInfo _0024Goe(OldRegionCopyBattleType _1);
+	BuddhaHighestInfo _0024AUe(OldRegionCopyBattleType _1);
 
-	void _0024hoe(OldRegionCopyBattleType _1, int _1);
+	void _0024bUe(OldRegionCopyBattleType _1, int _1);
 
-	void _0024Hoe(OldRegionCopyBattleType _1, IEnumerable<int> _1);
+	void _0024BUe(OldRegionCopyBattleType _1, IEnumerable<int> _1);
 
-	void _0024ioe(OldRegionCopyBattleType _1, IEnumerable<int> _1);
+	void _0024cUe(OldRegionCopyBattleType _1, IEnumerable<int> _1);
 
-	bool _0024Ioe();
+	bool _0024CUe();
 
-	void _0024joe(bool _1);
+	void _0024dUe(bool _1);
 }

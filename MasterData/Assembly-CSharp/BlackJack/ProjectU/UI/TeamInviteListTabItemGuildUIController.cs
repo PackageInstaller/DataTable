@@ -7,7 +7,7 @@ public class TeamInviteListTabItemGuildUIController : TeamInviteListTabItemUICon
 {
 	public override void UpdateView()
 	{
-		isLocked = !GameStaticVar.gamePlayer._0024YSD();
+		isLocked = !GameStaticVar.gamePlayer._0024qyD();
 	}
 
 	protected override void OnClickLocked()

@@ -32,9 +32,9 @@ public class StrangeMazeMapState : MapBaseState
 	{
 		int num = 7;
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_StrangeMaze);
-		if (activityInfo != null && activityInfo._0024ECe().ActivitionParam1 != 0)
+		if (activityInfo != null && activityInfo._0024QIe().ActivitionParam1 != 0)
 		{
-			num = activityInfo._0024ECe().ActivitionParam1;
+			num = activityInfo._0024QIe().ActivitionParam1;
 		}
 		if (WorldMapUtil.GetCurMapId() == num)
 		{
@@ -84,10 +84,10 @@ public class StrangeMazeMapState : MapBaseState
 	private IEnumerator LoadPreUI()
 	{
 		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024atb(loadingUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
 		yield return new WaitSeconds(1.1f);
 		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024atb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator LoadMazeScene()
@@ -96,7 +96,7 @@ public class StrangeMazeMapState : MapBaseState
 		if (WorldMapStrangeMapTask.Instance() == null)
 		{
 			sceMapTask = WorldMapStrangeMapTask.StartTask();
-			yield return WaitSceneTask._0024Dtb(sceMapTask, WaitUITaskNtfType.LoadComplete);
+			yield return WaitSceneTask._0024itb(sceMapTask, WaitUITaskNtfType.LoadComplete);
 		}
 		else
 		{
@@ -104,7 +104,7 @@ public class StrangeMazeMapState : MapBaseState
 		}
 		yield return 1;
 		WorldMapNewStrangeMazeUITask worldMapNewStrangeMazeUITask = sceMapTask.StartMazeMapUITask();
-		yield return WaitUITask._0024atb(worldMapNewStrangeMazeUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(worldMapNewStrangeMazeUITask, WaitUITaskNtfType.LoadComplete);
 		sceMapTask.EnterWorldMapNextStep();
 		yield return 1;
 		if (m_stopLoading)

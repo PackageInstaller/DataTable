@@ -60,7 +60,7 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 		}
 	}
 
-	public string Complex => ConfigDataUtils._0024kGb(ComplexStrKey);
+	public string Complex => ConfigDataUtils._0024MGb(ComplexStrKey);
 
 	[DebuggerNonUserCode]
 	public string SimplifiedStrKey
@@ -75,7 +75,7 @@ public sealed class ConfigDataNumberInfo : IMessage<ConfigDataNumberInfo>, IMess
 		}
 	}
 
-	public string Simplified => ConfigDataUtils._0024kGb(SimplifiedStrKey);
+	public string Simplified => ConfigDataUtils._0024MGb(SimplifiedStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataNumberInfo()

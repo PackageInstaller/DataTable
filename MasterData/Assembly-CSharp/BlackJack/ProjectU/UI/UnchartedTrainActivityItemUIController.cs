@@ -37,20 +37,20 @@ public class UnchartedTrainActivityItemUIController : UnchartedTrainItemUIContro
 		}
 		if (OperateActivityUIUtil.IsPastActivity(m_config.activityId))
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnChartedPastActivityTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnChartedPastActivityTip));
 			if (OperateActivityUIUtil.IsPastActivityUnlocked(m_config.activityId))
 			{
 				m_isUnlocked = true;
 				m_highLightStateCtrl.SetToUIStateExtra("UnLockFlowing");
-				m_titleText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityOpenTip));
+				m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityOpenTip));
 				ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(m_config.activityId);
-				m_bottomText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnChartedPastActivityRewardTip), ConfigDataUtils._0024kGb(configDataOperationalActivityInfo.ResidentRewardStrKey)).Replace("\\n", "\n"));
+				m_bottomText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnChartedPastActivityRewardTip), ConfigDataUtils._0024MGb(configDataOperationalActivityInfo.ResidentRewardStrKey)).Replace("\\n", "\n"));
 			}
 			else
 			{
 				m_isUnlocked = false;
 				m_highLightStateCtrl.SetToUIStateExtra("Hide");
-				m_titleText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LockedTip));
+				m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LockedTip));
 				ConfigDataOperationalActivityInfo configDataOperationalActivityInfo2 = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(m_config.activityId);
 				if (configDataOperationalActivityInfo2.ResidentUnlockItem.Count == 0)
 				{
@@ -59,15 +59,15 @@ public class UnchartedTrainActivityItemUIController : UnchartedTrainItemUIContro
 				}
 				ItemInfo itemInfo = configDataOperationalActivityInfo2.ResidentUnlockItem.get_Item(0);
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-				m_bottomText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnChartedPastActivityUnlockTip), itemInfo.Count, ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)));
+				m_bottomText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnChartedPastActivityUnlockTip), itemInfo.Count, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
 			}
 		}
 		else
 		{
 			m_isUnlocked = m_config.isFuncOpened;
 			m_highLightStateCtrl.SetToUIStateExtra("Hide");
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LimitTimeTip));
-			m_titleText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OpenTimeTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LimitTimeTip));
+			m_titleText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OpenTimeTip));
 		}
 		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", true);
 	}
@@ -112,7 +112,7 @@ public class UnchartedTrainActivityItemUIController : UnchartedTrainItemUIContro
 		}
 		if (OperateActivityUIUtil.IsPastActivity(m_config.activityId))
 		{
-			if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PreviousActivity, out var ))
+			if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PreviousActivity, out var ))
 			{
 				TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 				return;

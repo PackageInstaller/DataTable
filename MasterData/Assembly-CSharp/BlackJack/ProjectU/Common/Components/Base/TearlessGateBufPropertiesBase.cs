@@ -9,20 +9,20 @@ public abstract class TearlessGateBufPropertiesBase : TearlessGateBufBase
 	{
 	}
 
-	public override bool _0024tIe()
+	public override bool _0024fpe()
 	{
 		return true;
 	}
 
-	protected override bool _0024VIe(PropertiesId _1)
+	protected override bool _0024Hpe(PropertiesId _1)
 	{
-		return _0024dje() == _1;
+		return _0024ppe() == _1;
 	}
 
-	protected override void _0024Cje()
+	protected override void _0024Ope()
 	{
-		m_propertiesGroupMask |= PropertiesCalculater._0024qw(_0024dje());
+		m_propertiesGroupMask |= PropertiesCalculater._0024Pw(_0024ppe());
 	}
 
-	protected abstract PropertiesId _0024dje();
+	protected abstract PropertiesId _0024ppe();
 }

@@ -71,7 +71,7 @@ public class SouShenPvpSelectCardGroupItemUIController : UIControllerBase
 	{
 		if (_1 == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024czD(_1);
+			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024aEe(_1);
 			m_groupName = SouShenCardGroupEditUtil.GetGroupName(souShenCardGroupInfo);
 			m_monsterRefinerId = souShenCardGroupInfo.MonsterRefinerId;
 			m_cardCount = SouShenCardGroupEditUtil.GetGroupCardCount(souShenCardGroupInfo);

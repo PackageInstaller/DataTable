@@ -136,7 +136,7 @@ public sealed class ConfigDataMoziSkillUnit : IMessage<ConfigDataMoziSkillUnit>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockMessageStrKey
@@ -151,7 +151,7 @@ public sealed class ConfigDataMoziSkillUnit : IMessage<ConfigDataMoziSkillUnit>,
 		}
 	}
 
-	public string UnlockMessage => ConfigDataUtils._0024kGb(UnlockMessageStrKey);
+	public string UnlockMessage => ConfigDataUtils._0024MGb(UnlockMessageStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillTipsInfoStrKey
@@ -166,7 +166,7 @@ public sealed class ConfigDataMoziSkillUnit : IMessage<ConfigDataMoziSkillUnit>,
 		}
 	}
 
-	public string SkillTipsInfo => ConfigDataUtils._0024kGb(SkillTipsInfoStrKey);
+	public string SkillTipsInfo => ConfigDataUtils._0024MGb(SkillTipsInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillItemTipsInfoStrKey
@@ -181,7 +181,7 @@ public sealed class ConfigDataMoziSkillUnit : IMessage<ConfigDataMoziSkillUnit>,
 		}
 	}
 
-	public string SkillItemTipsInfo => ConfigDataUtils._0024kGb(SkillItemTipsInfoStrKey);
+	public string SkillItemTipsInfo => ConfigDataUtils._0024MGb(SkillItemTipsInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziSkillUnit()

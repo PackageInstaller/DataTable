@@ -51,7 +51,7 @@ public class FaBaoDescUIController : UIControllerBase
 
 	public void UpdatePanel()
 	{
-		int carryId = GameStaticVar.gamePlayer._0024cRd();
+		int carryId = GameStaticVar.gamePlayer._0024gwd();
 		ConfigDataFaBaoCarry configDataFaBaoCarry = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(carryId);
 		m_itemCtrl.ShowItem(configDataFaBaoCarry, 0, 0, _1: true);
 		m_curIndex = m_confLst.FindIndex((ConfigDataFaBaoCarry configDataFaBaoCarry2) => configDataFaBaoCarry2.CarryId == carryId);

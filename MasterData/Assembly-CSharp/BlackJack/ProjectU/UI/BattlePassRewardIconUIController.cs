@@ -51,7 +51,7 @@ public class BattlePassRewardIconUIController : UIControllerBase
 	public void UpdateIcon(string _1, string _1, bool _1 = false)
 	{
 		m_stateCtrl.SetToUIStateExtra(_1 ? "Lock" : "Normal");
-		m_nameText.text = ConfigDataUtils._0024kGb(_1);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1);
 		if (m_spine != null)
 		{
 			UnityEngine.Object.Destroy(m_spine);

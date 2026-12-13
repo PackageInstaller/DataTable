@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class KillEffectInfo
 {
 	[CompilerGenerated]
-	private int _0024DJA;
+	private int _0024GJA;
 
 	[CompilerGenerated]
-	private int _0024eJA;
+	private int _0024hJA;
 
 	[CompilerGenerated]
-	private int _0024EJA;
+	private int _0024HJA;
 
 	public int KillEffectId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024DJA;
+			return _0024GJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DJA = value;
+			_0024GJA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class KillEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eJA;
+			return _0024hJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eJA = value;
+			_0024hJA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class KillEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EJA;
+			return _0024HJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EJA = value;
+			_0024HJA = value;
 		}
 	}
 

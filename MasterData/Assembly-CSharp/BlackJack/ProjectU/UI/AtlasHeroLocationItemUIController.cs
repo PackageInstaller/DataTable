@@ -17,7 +17,7 @@ public class AtlasHeroLocationItemUIController : UIControllerBase
 	public void Refresh(int _1)
 	{
 		ConfigDataCharacterLocationData configDataCharacterLocationData = ConfigDataLoader.Instance.GetConfigDataCharacterLocationData(_1);
-		m_locationName.text = ConfigDataUtils._0024kGb(configDataCharacterLocationData.NameStrKey);
+		m_locationName.text = ConfigDataUtils._0024MGb(configDataCharacterLocationData.NameStrKey);
 		m_stateCtrl.SetToUIStateExtra(GetLocationStateName(configDataCharacterLocationData.Type));
 	}
 

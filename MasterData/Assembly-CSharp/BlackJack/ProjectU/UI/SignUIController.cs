@@ -103,7 +103,7 @@ public class SignUIController : UIControllerBase
 
 	public void SetSignDays()
 	{
-		m_titleText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SignTip1), m_playerContext.GetCurrServerTime().Month.ToString());
+		m_titleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SignTip1), m_playerContext.GetCurrServerTime().Month.ToString());
 	}
 
 	public void InitSignRewardItem()
@@ -139,7 +139,7 @@ public class SignUIController : UIControllerBase
 
 	public void AutoSign()
 	{
-		if (m_playerContext.GamePlayer._0024cnD())
+		if (m_playerContext.GamePlayer._0024ssD())
 		{
 			StartCoroutine(Co_AutoSign());
 		}
@@ -149,12 +149,12 @@ public class SignUIController : UIControllerBase
 	{
 		yield return new WaitForSeconds(0.2f);
 		EnableCloseButton(_1: false);
-		m_allSignList.get_Item(Math.Min(m_allSignList.Count - 1, m_playerContext.GamePlayer._0024BnD())).TodayAutoSign();
+		m_allSignList.get_Item(Math.Min(m_allSignList.Count - 1, m_playerContext.GamePlayer._0024RsD())).TodayAutoSign();
 	}
 
 	public void PlaySignAnimation(Action _1)
 	{
-		m_allSignList.get_Item(m_playerContext.GamePlayer._0024BnD() - 1).PlaySignAnimation(_1);
+		m_allSignList.get_Item(m_playerContext.GamePlayer._0024RsD() - 1).PlaySignAnimation(_1);
 	}
 
 	private void OnCloseButtonClick()

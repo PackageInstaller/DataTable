@@ -43,7 +43,7 @@ public class BackFlowActivityMissionScoreGetRewardNetTask : NetWorkTaskBase
 		LBBackFlowOperationalActivityBase backFlowActivityBase = OperateBackFlowUtil.GetBackFlowActivityBase();
 		if (projectUPlayerContext != null && backFlowActivityBase != null)
 		{
-			flag |= projectUPlayerContext.SendBackFlowActivityMissionRewardReq(backFlowActivityBase._0024DCe(), m_index);
+			flag |= projectUPlayerContext.SendBackFlowActivityMissionRewardReq(backFlowActivityBase._0024PIe(), m_index);
 		}
 		return flag;
 	}

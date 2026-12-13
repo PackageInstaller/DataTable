@@ -68,12 +68,12 @@ public class InnerUpgradeUnitMaterialUIController : MonoBehaviour
 			return;
 		}
 		int _2 = 0;
-		staticActor?._0024uhd(innerPowerBranch, out _2);
+		staticActor?._0024WLd(innerPowerBranch, out _2);
 		ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerUnitInfo(InnerInfo.DependencyUnitId);
 		CharacterInnerUIUtil.GetInnerPowerType(_1, configDataInnerPowerUnitInfo);
 		bool flag = CharacterInnerUIUtil.GetInnerPowerBranch(_1, configDataInnerPowerUnitInfo) != InnerPowerBranch.InnerPowerBranch_Unknow && CharacterInnerUIUtil.IsInnerUnitLock(_1, configDataInnerPowerUnitInfo);
 		bool flag2 = CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(m_charId, InnerInfo);
-		bool flag3 = staticActor != null && _1.NeedCharLevel > staticActor._0024fbC();
+		bool flag3 = staticActor != null && _1.NeedCharLevel > staticActor._0024bFC();
 		bool flag4 = CharacterInnerUIUtil.IsInnerUnitLock(_1, CharacterInnerUIUtil.GetPrevUnit(_1, _1));
 		CharacterInnerUIUtil.GetInnerLevel(_1, _1);
 		_1.Hide();
@@ -86,7 +86,7 @@ public class InnerUpgradeUnitMaterialUIController : MonoBehaviour
 		{
 			m_stateCtrl.SetToUIStateExtra("Locked");
 			m_teamLvl.SetToUIStateExtra(flag3 ? "Red" : "Normal");
-			m_teamLvl.transform.Find("Text").GetComponent<Text>().text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNeedCharLevel), _1.NeedCharLevel);
+			m_teamLvl.transform.Find("Text").GetComponent<Text>().text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNeedCharLevel), _1.NeedCharLevel);
 			m_teamLvl.SetActiveSafely(_1.NeedCharLevel > 0);
 			SetDependUnitInfo(m_innerLvl, _1, CharacterInnerUIUtil.GetPrevUnit(_1, _1));
 			SetDependUnitInfo(m_dependLvl, _1, configDataInnerPowerUnitInfo);
@@ -101,7 +101,7 @@ public class InnerUpgradeUnitMaterialUIController : MonoBehaviour
 		}
 		else
 		{
-			enumerable = staticActor._0024vhd(innerPowerBranch);
+			enumerable = staticActor._0024XLd(innerPowerBranch);
 		}
 		IEnumerable<ItemInfo> enumerable2 = enumerable;
 		int num = 0;
@@ -123,15 +123,15 @@ public class InnerUpgradeUnitMaterialUIController : MonoBehaviour
 		if (InnerInfo != null && staticActor != null)
 		{
 			_ = InnerInfo.NeedCharLevel;
-			staticActor._0024fbC();
+			staticActor._0024bFC();
 		}
-		bool flag5 = InnerInfo != null && projectUPlayerContext.GamePlayer._0024EhD(m_charId, innerPowerBranch, out _2);
-		m_redMark.SetActiveSafely(((staticActor != null) & flag5) && staticActor._0024whd() >= staticActor._0024Vhd(innerPowerBranch));
+		bool flag5 = InnerInfo != null && projectUPlayerContext.GamePlayer._0024UmD(m_charId, innerPowerBranch, out _2);
+		m_redMark.SetActiveSafely(((staticActor != null) & flag5) && staticActor._0024YLd() >= staticActor._0024yLd(innerPowerBranch));
 		m_confirmButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag5 ? "Normal" : "Grey");
 		m_confirmButton.SetActiveSafely(InnerInfo != null);
-		if (GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterInnerPowerOneClickUpgrade, out _2))
+		if (GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterInnerPowerOneClickUpgrade, out _2))
 		{
-			int num4 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId4);
+			int num4 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId4);
 			_1.Refresh(new List<ItemInfo>(enumerable2), num4);
 		}
 	}
@@ -186,15 +186,15 @@ public class InnerUpgradeUnitMaterialUIController : MonoBehaviour
 		if (InnerInfo != null && staticActor != null)
 		{
 			_ = InnerInfo.NeedCharLevel;
-			staticActor._0024fbC();
+			staticActor._0024bFC();
 		}
-		bool flag2 = InnerInfo != null && projectUPlayerContext.GamePlayer._0024fhD(_1, _1.ID, innerPowerBranch, out _2);
-		m_redMark.SetActiveSafely(((staticActor != null) & flag2) && staticActor._0024whd() >= _1);
+		bool flag2 = InnerInfo != null && projectUPlayerContext.GamePlayer._0024vmD(_1, _1.ID, innerPowerBranch, out _2);
+		m_redMark.SetActiveSafely(((staticActor != null) & flag2) && staticActor._0024YLd() >= _1);
 		m_confirmButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag2 ? "Normal" : "Grey");
 		m_confirmButton.SetActiveSafely(InnerInfo != null);
-		if (GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterInnerPowerOneClickUpgrade, out _2))
+		if (GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterInnerPowerOneClickUpgrade, out _2))
 		{
-			int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId4);
+			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_OneKeyCompletionItemId4);
 			_1.Refresh(_1, num);
 		}
 	}
@@ -205,7 +205,7 @@ public class InnerUpgradeUnitMaterialUIController : MonoBehaviour
 		string text = ((innerPowerType != InnerPowerType.InnerPowerType_Unknow) ? CharacterInnerUIUtil.TypeStrs[(int)(innerPowerType - 1)] : string.Empty);
 		int innerLevel = CharacterInnerUIUtil.GetInnerLevel(_1, _1);
 		_1.SetToUIStateExtra(CharacterInnerUIUtil.IsInnerUnitLock(_1, _1) ? "Red" : "Normal");
-		_1.transform.Find("Text").GetComponent<Text>().text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNeedInnerLevel), text + "-", UIUtility.GetComplexChineseNumber(innerLevel));
+		_1.transform.Find("Text").GetComponent<Text>().text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNeedInnerLevel), text + "-", UIUtility.GetComplexChineseNumber(innerLevel));
 		_1.SetActiveSafely(_1 != null);
 	}
 

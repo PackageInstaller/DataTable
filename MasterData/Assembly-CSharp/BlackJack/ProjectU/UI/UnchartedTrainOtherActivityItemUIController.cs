@@ -19,7 +19,7 @@ public class UnchartedTrainOtherActivityItemUIController : UnchartedTrainItemUIC
 		m_isUnlocked = false;
 		if (m_config != null)
 		{
-			m_isUnlocked = GameStaticVar.gamePlayer._0024lpD(m_config.gameFuncType, out m_errorCode);
+			m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(m_config.gameFuncType, out m_errorCode);
 		}
 		m_highLightStateCtrl.SetToUIStateExtra("Hide");
 		m_greyStateCtrl.SetToUIStateExtra(m_isUnlocked ? "Normal" : "Grey", true);

@@ -24,20 +24,20 @@ public class ActorBufActiveCondContainsBufCategory : ActorBufActiveCondWithActio
 		_0024IG = _1.CondParam5 > 0;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
 		if (_0024GG == 0)
 		{
-			return battleActorChar._0024HcC(_0024hG, _0024HG, _0024iG, _0024IG);
+			return battleActorChar._0024dGC(_0024hG, _0024HG, _0024iG, _0024IG);
 		}
 		if (_0024GG == 2)
 		{
-			foreach (BattleActorChar item in _1._0024El()._0024NqC())
+			foreach (BattleActorChar item in _1._0024El()._0024qUC())
 			{
-				if (item._0024EbC() == battleActorChar.MasterID)
+				if (item._0024AFC() == battleActorChar.MasterID)
 				{
-					return item._0024HcC(_0024hG, _0024HG, _0024iG, _0024IG);
+					return item._0024dGC(_0024hG, _0024HG, _0024iG, _0024IG);
 				}
 			}
 			return false;
@@ -48,9 +48,9 @@ public class ActorBufActiveCondContainsBufCategory : ActorBufActiveCondWithActio
 			{
 				return false;
 			}
-			return _1._0024bl()._0024HcC(_0024hG, _0024HG, _0024iG, _0024IG);
+			return _1._0024bl()._0024dGC(_0024hG, _0024HG, _0024iG, _0024IG);
 		}
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -61,28 +61,28 @@ public class ActorBufActiveCondContainsBufCategory : ActorBufActiveCondWithActio
 		}
 		if (_0024GG == 1)
 		{
-			if (battleActorChar == actorSkillBase._0024boC())
+			if (battleActorChar == actorSkillBase._0024ysC())
 			{
-				foreach (BattleActorBase item2 in actorSkillBase._0024ZeA())
+				foreach (BattleActorBase item2 in actorSkillBase._0024XeA())
 				{
-					if (item2._0024HcC(_0024hG, _0024HG, _0024iG, _0024IG))
+					if (item2._0024dGC(_0024hG, _0024HG, _0024iG, _0024IG))
 					{
 						return true;
 					}
 				}
 			}
-			else if (actorSkillBase._0024ZeA().Contains(_1._0024al()))
+			else if (actorSkillBase._0024XeA().Contains(_1._0024al()))
 			{
-				return actorSkillBase._0024boC()._0024HcC(_0024hG, _0024HG, _0024iG, _0024IG);
+				return actorSkillBase._0024ysC()._0024dGC(_0024hG, _0024HG, _0024iG, _0024IG);
 			}
 		}
 		if (_0024GG == 4)
 		{
-			return actorSkillBase._0024boC()._0024HcC(_0024hG, _0024HG, _0024iG, _0024IG);
+			return actorSkillBase._0024ysC()._0024dGC(_0024hG, _0024HG, _0024iG, _0024IG);
 		}
-		if (_0024GG == 5 && actorSkillBase._0024aEA() != null && actorSkillBase._0024aEA()._0024jH() != null)
+		if (_0024GG == 5 && actorSkillBase._0024yeA() != null && actorSkillBase._0024yeA()._0024JH() != null)
 		{
-			return actorSkillBase._0024aEA()._0024jH()._0024HcC(_0024hG, _0024HG, _0024iG, _0024IG);
+			return actorSkillBase._0024yeA()._0024JH()._0024dGC(_0024hG, _0024HG, _0024iG, _0024IG);
 		}
 		return false;
 	}

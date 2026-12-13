@@ -138,21 +138,21 @@ public class FeiHuaLingUICtrl : UIControllerBase
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(missionId);
 			if (configDataMissionInfo != null)
 			{
-				titleText = ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey);
-				descText = ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey);
-				text2 = configDataMissionInfo._0024Pjb(0).ToString();
+				titleText = ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
+				descText = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
+				text2 = configDataMissionInfo._0024tjb(0).ToString();
 				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataMissionInfo.DropReward, out var _2);
 				if (_2.IsIndexValid(0))
 				{
 					rewardView = _2.get_Item(0);
 				}
 			}
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(missionId);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(missionId);
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
-				text = iLBGamePlayerProcessingMissionBase._0024HBe().ToString();
+				text = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
 			}
-			else if (GameStaticVar.gamePlayer._0024ZRD(missionId))
+			else if (GameStaticVar.gamePlayer._0024rxD(missionId))
 			{
 				text = text2;
 				text3 = (_1 ? "Completed" : "UnLock");

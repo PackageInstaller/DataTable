@@ -126,7 +126,7 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataYunShanQuestInfo()

@@ -80,7 +80,7 @@ public class CookingResultUIController : UIControllerBase
 		m_knackCountText.text = _1.ToString();
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.SolidFoodId);
 		m_energyImage.sprite = AssetUtility.GetSprite(configDataItemInfo2.ItemIcon);
-		int num = GameStaticVar.gamePlayer._0024MOd(configDataItemInfo2.ID, configDataItemInfo2.ItemType) - _1;
+		int num = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo2.ID, configDataItemInfo2.ItemType) - _1;
 		m_energyText.text = $"{_1} + {num}";
 		Sprite sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		ConfigDataItemInfo configDataItemInfo3 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.DeliciousFoodId);
@@ -91,12 +91,12 @@ public class CookingResultUIController : UIControllerBase
 		m_dishImage.sprite = sprite;
 		if (_1)
 		{
-			m_specialItemText.text = ConfigDataUtils._0024kGb(configDataItemInfo3.ItemNameStrKey);
+			m_specialItemText.text = ConfigDataUtils._0024MGb(configDataItemInfo3.ItemNameStrKey);
 			m_specialGroupImage.sprite = sprite2;
 		}
 		else
 		{
-			m_specialItemText.text = ConfigDataUtils._0024kGb(_1.DishNameStrKey);
+			m_specialItemText.text = ConfigDataUtils._0024MGb(_1.DishNameStrKey);
 			m_specialGroupImage.sprite = sprite;
 		}
 	}

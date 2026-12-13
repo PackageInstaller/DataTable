@@ -81,7 +81,7 @@ public class SBSectReportItemUIController : ScrollItemBaseUIController
 		{
 			return;
 		}
-		bool flag = _1.DefencePlayer.UserId == projectUPlayerContext.GamePlayer._0024PeD();
+		bool flag = _1.DefencePlayer.UserId == projectUPlayerContext.GamePlayer._0024ojD();
 		SBSectPlayerSimpleInfo sBSectPlayerSimpleInfo = (flag ? _1.AttackPlayer : _1.DefencePlayer);
 		bool isWin = _1.IsWin;
 		m_nameTxt.text = sBSectPlayerSimpleInfo.Name;
@@ -91,7 +91,7 @@ public class SBSectReportItemUIController : ScrollItemBaseUIController
 		LevelText.text = sBSectPlayerSimpleInfo.Level.ToString();
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, sBSectPlayerSimpleInfo.EquipTitle);
 		SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy, sBSectPlayerSimpleInfo.PlaqueStyleId);
-		m_timeTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildOffline), UIUtility.TimeSpanToString(projectUPlayerContext.GetCurrServerTime() - _1.BeginTime));
+		m_timeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildOffline), UIUtility.TimeSpanToString(projectUPlayerContext.GetCurrServerTime() - _1.BeginTime));
 		string text2;
 		if (flag)
 		{

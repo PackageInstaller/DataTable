@@ -42,7 +42,7 @@ public class ArenaKnockoutsBattleBtnUIController : UIControllerBase
 
 	private void SetBtnType()
 	{
-		switch (m_playerContext.GamePlayer._0024aud(m_matchUpInfo.MatchupId))
+		switch (m_playerContext.GamePlayer._0024kYd(m_matchUpInfo.MatchupId))
 		{
 		case ArenaKnockoutsMatchState.Fighting:
 			if (IsFinalMatch())
@@ -118,6 +118,6 @@ public class ArenaKnockoutsBattleBtnUIController : UIControllerBase
 
 	private bool IsFinalMatch()
 	{
-		return m_playerContext.GamePlayer._0024Cud(m_knockoutsGroupType, m_matchUpInfo.MatchupId);
+		return m_playerContext.GamePlayer._0024MYd(m_knockoutsGroupType, m_matchUpInfo.MatchupId);
 	}
 }

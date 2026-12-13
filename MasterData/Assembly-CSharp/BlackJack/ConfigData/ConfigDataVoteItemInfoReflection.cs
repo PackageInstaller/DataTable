@@ -12,7 +12,7 @@ public static class ConfigDataVoteItemInfoReflection
 
 	static ConfigDataVoteItemInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChxDb25maWdEYXRhVm90ZUl0ZW1JbmZvLnByb3RvEhRCbGFja0phY2suQ29u\n            ZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURlZmlu\n            ZS5wcm90byJIChZDb25maWdEYXRhVm90ZUl0ZW1JbmZvEgoKAklEGAIgASgF\n            EhMKC0NoYXJhY3RlcklEGAMgASgFEg0KBUNvbG9yGAQgASgJYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChxDb25maWdEYXRhVm90ZUl0ZW1JbmZvLnByb3RvEhRCbGFja0phY2suQ29u\r\n            ZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURlZmlu\r\n            ZS5wcm90byJIChZDb25maWdEYXRhVm90ZUl0ZW1JbmZvEgoKAklEGAIgASgF\r\n            EhMKC0NoYXJhY3RlcklEGAMgASgFEg0KBUNvbG9yGAQgASgJYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

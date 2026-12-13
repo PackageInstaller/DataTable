@@ -90,7 +90,7 @@ public class WithdrawUIController : UIControllerBase
 		m_preStepButtonStateCtrl.SetToUIStateExtra(Singleton<BattleWithdrawManager>.Instance.canPreStep ? "Normal" : "Grey");
 		m_nextStepButtonStateCtrl.SetToUIStateExtra(Singleton<BattleWithdrawManager>.Instance.canNextStep ? "Normal" : "Grey");
 		m_confirmButtonStateCtrl.SetToUIStateExtra(Singleton<BattleWithdrawManager>.Instance.canWithDrawToCur ? "Normal" : "Grey");
-		m_chooseTurnButton.SetActiveSafely(BattleHelper._0024sUb());
+		m_chooseTurnButton.SetActiveSafely(BattleHelper._0024WUb());
 	}
 
 	public void PlayClose()

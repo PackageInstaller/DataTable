@@ -81,7 +81,7 @@ public class SBSectBattleReportUIController : UIControllerBase
 				return;
 			}
 			m_reportLst.Clear();
-			m_reportLst.AddRange(projectUPlayerContext.GamePlayer._0024hVd());
+			m_reportLst.AddRange(projectUPlayerContext.GamePlayer._0024raD());
 			m_scroll.totalCount = m_reportLst.Count;
 			m_scroll.RefillCells();
 		}
@@ -161,11 +161,11 @@ public class SBSectBattleReportUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectCityReportDailySharedLimit);
-		int num2 = projectUPlayerContext.GamePlayer._0024rXD();
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectCityReportDailySharedLimit);
+		int num2 = projectUPlayerContext.GamePlayer._0024pde();
 		if (num2 < num)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
 			{
 				if (ActionOnShareClick != null)
 				{

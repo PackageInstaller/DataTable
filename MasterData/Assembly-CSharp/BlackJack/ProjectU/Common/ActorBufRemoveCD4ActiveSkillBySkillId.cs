@@ -9,26 +9,26 @@ public class ActorBufRemoveCD4ActiveSkillBySkillId : ActorBufTriggerable, IActor
 	{
 	}
 
-	public override bool _0024UFC()
+	public override bool _0024rkC()
 	{
-		if (!base._0024UFC())
+		if (!base._0024rkC())
 		{
 			return false;
 		}
-		int num = _0024OFC();
+		int num = _0024lkC();
 		if (num == 0)
 		{
 			return false;
 		}
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			if (_0024Er() == item._0024AoC())
+			if (_0024er() == item._0024XsC())
 			{
 				if (num <= 0)
 				{
 					return true;
 				}
-				if (item._0024BoC() > 0)
+				if (item._0024YsC() > 0)
 				{
 					return true;
 				}
@@ -37,28 +37,28 @@ public class ActorBufRemoveCD4ActiveSkillBySkillId : ActorBufTriggerable, IActor
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (!this._0024fU())
+		if (!this._0024EU())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			if (_0024Er() == item._0024AoC())
+			if (_0024er() == item._0024XsC())
 			{
-				item._0024CoC(_0024OFC());
+				item._0024ZsC(_0024lkC());
 				break;
 			}
 		}
 	}
 
-	public int _0024OFC()
+	public int _0024lkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024Er()
+	protected int _0024er()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

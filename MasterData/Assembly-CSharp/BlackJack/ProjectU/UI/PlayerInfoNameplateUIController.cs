@@ -60,8 +60,8 @@ public class PlayerInfoNameplateUIController : UIControllerBase
 				componentInChildren.SetToUIStateExtra(_1 ? "Normal" : "Unavailable", true);
 			}
 		}
-		m_inUseGroup.SetActive(GameStaticVar.gamePlayer._0024OSD().EquipTitleId == _1.ID);
-		m_defaultGroup.SetActiveSafely(_1.ID == ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DefaultNameplate));
+		m_inUseGroup.SetActive(GameStaticVar.gamePlayer._0024gyD().EquipTitleId == _1.ID);
+		m_defaultGroup.SetActiveSafely(_1.ID == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DefaultNameplate));
 		DateTime _2 = DateTime.MinValue;
 		DateTime _3 = DateTime.MinValue;
 		bool flag = PlayerInfoUtility.IsNameplateInfoTimeLimit(_1.ID, ref _2, ref _3);

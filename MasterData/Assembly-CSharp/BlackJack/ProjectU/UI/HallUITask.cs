@@ -171,7 +171,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 
 	protected override void UpdateDataCache()
 	{
-		m_souShenGuildHallInfo = m_playerContext.GamePlayer._0024xYD();
+		m_souShenGuildHallInfo = m_playerContext.GamePlayer._0024vee();
 	}
 
 	protected override void StartLoadStaticRes()
@@ -219,9 +219,9 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 				m_sceneCtrl.Init(m_unitySceneLayer, m_souShenGuildHallInfo);
 				ShowScene(_1: true);
 			}
-			Singleton<EventManager>.Instance._0024nNb<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.Hall_Rest, OnCharRefresh);
-			Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChg);
+			Singleton<EventManager>.Instance._0024QNb<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Hall_Rest, OnCharRefresh);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChg);
 			m_playerContext.EventShenGuildHallMonsterRefinerFres += OnShenGuildHallMonsterRefinerFres;
 			m_playerContext.EventOnSouShenExploreNormalEventFinishAck += PlayerContextOnEventOnSouShenExploreNormalEventFinishAck;
 			m_mainCtrl.UpdateTitle();
@@ -248,9 +248,9 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 			m_playerContext.EventShenGuildHallMonsterRefinerFres -= OnShenGuildHallMonsterRefinerFres;
 			m_playerContext.EventOnSouShenExploreNormalEventFinishAck -= PlayerContextOnEventOnSouShenExploreNormalEventFinishAck;
 		}
-		Singleton<EventManager>.Instance._0024PNb<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Hall_Rest, OnCharRefresh);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChg);
+		Singleton<EventManager>.Instance._0024tNb<HallCharSlotSetting>(EventID.Hall_MonsterCharClick, OnActorClick);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Hall_Rest, OnCharRefresh);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChg);
 	}
 
 	protected override void UpdateView()
@@ -404,7 +404,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 
 	private void OnEditorCb(UIControllerBase _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024wYD(out var _2))
+		if (!GameStaticVar.gamePlayer._0024uee(out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 		}
@@ -429,8 +429,8 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 			int storeId = HallUtils.GetConstConf().StoreId;
 			ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(storeId);
 			ActivityStoreExchangeUITask.StartTask(storeId, m_currIntent);
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0, configDataStoreInfo.ActivityID);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SouShenGuildHall, 0, configDataStoreInfo.ActivityID);
 		}
 	}
 
@@ -441,7 +441,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 
 	protected void OnReviewCb(UIControllerBase _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SouShen, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShen, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShen);
 		}
@@ -473,7 +473,7 @@ public class HallUITask(string _1) : UITask(typeof(HallUITask).Name)
 	{
 		if (SouShenUIUtility.IsSouShenOpen(_1: true))
 		{
-			if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SouShenMentorVolume, out var _))
+			if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenMentorVolume, out var _))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenMentorVolume);
 			}

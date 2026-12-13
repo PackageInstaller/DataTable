@@ -31,8 +31,8 @@ public class BattleResultPeakArenaBo3 : BattleResultMultiPlayer
 		m_collection = _1;
 		m_collection.peakArenaResultFeatureData.isPeakArenaBo3 = true;
 		m_collection.peakArenaResultFeatureData.isFinalPeakArenaBo3 = !_1;
-		m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = _1.AddSeconds(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaWaitForNextRoundMaxTime));
-		m_collection.peakArenaResultFeatureData.curPeakArenaRank = PeakArenaHelper._0024hJb(_1);
+		m_collection.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime = _1.AddSeconds(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaWaitForNextRoundMaxTime));
+		m_collection.peakArenaResultFeatureData.curPeakArenaRank = PeakArenaHelper._0024KJb(_1);
 		m_winInfoList.AddRange(_1);
 		TryStartHandleResult();
 	}
@@ -42,7 +42,7 @@ public class BattleResultPeakArenaBo3 : BattleResultMultiPlayer
 		CollectPlayerInfos();
 		if (m_record.m_isGiveUp && TeamUtility.IsFriendTeamType(m_record.m_winTeam.GetValueOrDefault()))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape));
 		}
 		base.OnStartHandleResult();
 	}
@@ -53,7 +53,7 @@ public class BattleResultPeakArenaBo3 : BattleResultMultiPlayer
 		{
 			return;
 		}
-		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024mwA();
+		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024NwA();
 		if (battleRecord == null)
 		{
 			return;

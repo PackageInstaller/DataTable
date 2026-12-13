@@ -148,7 +148,7 @@ public sealed class ConfigDataCTriditionalStyleEntryInfo : IMessage<ConfigDataCT
 		}
 	}
 
-	public string SubTitleName => ConfigDataUtils._0024kGb(SubTitleNameStrKey);
+	public string SubTitleName => ConfigDataUtils._0024MGb(SubTitleNameStrKey);
 
 	public bool IsExtMode()
 	{

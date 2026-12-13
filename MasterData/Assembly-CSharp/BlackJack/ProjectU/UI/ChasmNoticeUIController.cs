@@ -40,7 +40,7 @@ public class ChasmNoticeUIController : MonoBehaviour
 		{
 			if (HaveDataToUpdate())
 			{
-				int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024sPd() != null) ? projectUPlayerContext.GamePlayer._0024sPd().GetChasmSubmitItemInfos().Count() : 0);
+				int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024wud() != null) ? projectUPlayerContext.GamePlayer._0024wud().GetChasmSubmitItemInfos().Count() : 0);
 				m_time = 0f;
 				m_index = ((m_index < num - 1) ? (m_index + 1) : m_index);
 				m_stateCtrl.SetToUIStateExtra("Change");
@@ -55,14 +55,14 @@ public class ChasmNoticeUIController : MonoBehaviour
 
 	private void UpdateText()
 	{
-		IEnumerable<ChasmSubmitInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024sPd() != null) ? projectUPlayerContext.GamePlayer._0024sPd().GetChasmSubmitItemInfos() : null);
+		IEnumerable<ChasmSubmitInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024wud() != null) ? projectUPlayerContext.GamePlayer._0024wud().GetChasmSubmitItemInfos() : null);
 		int num = ((enumerable != null) ? enumerable.Count() : (-1));
 		m_index = ((m_index >= num) ? (num - 1) : m_index);
 		if (m_index >= 0)
 		{
 			ChasmSubmitInfo chasmSubmitInfo = enumerable.ElementAt(m_index);
 			m_lastUserId = chasmSubmitInfo.UserId;
-			m_text.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmSubmitItem), chasmSubmitInfo.SubmitPlayerName, chasmSubmitInfo.SubmitItemCount);
+			m_text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmSubmitItem), chasmSubmitInfo.SubmitPlayerName, chasmSubmitInfo.SubmitItemCount);
 		}
 	}
 
@@ -80,8 +80,8 @@ public class ChasmNoticeUIController : MonoBehaviour
 	private bool HaveDataToUpdate()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024sPd() != null) ? projectUPlayerContext.GamePlayer._0024sPd().GetChasmSubmitItemInfos().Count() : 0);
-		IEnumerable<ChasmSubmitInfo> enumerable = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024sPd() != null) ? projectUPlayerContext.GamePlayer._0024sPd().GetChasmSubmitItemInfos() : null);
+		int num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024wud() != null) ? projectUPlayerContext.GamePlayer._0024wud().GetChasmSubmitItemInfos().Count() : 0);
+		IEnumerable<ChasmSubmitInfo> enumerable = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024wud() != null) ? projectUPlayerContext.GamePlayer._0024wud().GetChasmSubmitItemInfos() : null);
 		ChasmSubmitInfo chasmSubmitInfo = ((enumerable != null && num > 0) ? enumerable.ElementAt(num - 1) : null);
 		if (num <= 0)
 		{

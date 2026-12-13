@@ -51,12 +51,12 @@ internal static class TaiWuXiShuaiViewDataUtility
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024MOd(configDataTaiWuXiShuaiEntryInfo.CurrencyItemId, ItemType.ItemType_Item);
+		return GameStaticVar.gamePlayer._0024Qtd(configDataTaiWuXiShuaiEntryInfo.CurrencyItemId, ItemType.ItemType_Item);
 	}
 
 	public static int GetToolCount(int _1, int _1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		if (taiWuXiShuaiEntryInfo?.ToolInfos == null)
 		{
 			return 0;
@@ -103,7 +103,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 			return true;
 		}
 		int _2;
-		return GameStaticVar.gamePlayer._0024kkD(configDataTaiWuXiShuaiEntryInfo.HandbookButtonUnlockConditionList, out _2);
+		return GameStaticVar.gamePlayer._0024aPD(configDataTaiWuXiShuaiEntryInfo.HandbookButtonUnlockConditionList, out _2);
 	}
 
 	public static bool IsJarUnlocked(int _1)
@@ -118,7 +118,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 			return true;
 		}
 		int _2;
-		return GameStaticVar.gamePlayer._0024kkD(configDataTaiWuXiShuaiEntryInfo.CricketJarButtonUnlockConditionList, out _2);
+		return GameStaticVar.gamePlayer._0024aPD(configDataTaiWuXiShuaiEntryInfo.CricketJarButtonUnlockConditionList, out _2);
 	}
 
 	public static int GetToolBuyMaxCount(int _1, ConfigDataTaiWuXiShuaiToolInfo _1)
@@ -162,7 +162,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 		{
 			return 0;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		TaiWuXiShuaiCatchNodeState value = null;
 		if (taiWuXiShuaiEntryInfo?.CatchNodeStates != null)
 		{
@@ -172,7 +172,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 		int num2 = Math.Max(0, configDataTaiWuXiShuaiCatchNodeInfo.MaxCatchCount);
 		if (configDataTaiWuXiShuaiCatchNodeInfo.RecoverIntervalOverrideSec > 0 && value != null && value.LastRecoverTime > 0 && num < num2)
 		{
-			long num3 = GameStaticVar.gamePlayer._0024sXd();
+			long num3 = GameStaticVar.gamePlayer._0024cCD();
 			long num4 = Math.Max(0L, num3 - value.LastRecoverTime) / configDataTaiWuXiShuaiCatchNodeInfo.RecoverIntervalOverrideSec;
 			num += (int)num4;
 		}
@@ -214,7 +214,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 
 	public static TaiWuXiShuaiBattleCricketSnapshot BuildBattleCricketSnapshot(TaiWuXSBattleCricketInfo _1)
 	{
-		if (!TaiWuXiShuaiHelper.Instance._0024Qhc(_1, out var _2, out var _))
+		if (!TaiWuXiShuaiHelper.Instance._0024qJc(_1, out var _2, out var _))
 		{
 			return null;
 		}
@@ -224,7 +224,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 	public static bool TryBuildDisplayBattleCore(TaiWuXiShuaiCricketInfo _1, out TaiWuXiShuaiBattleCore _1)
 	{
 		_1 = default;
-		if (!TaiWuXiShuaiHelper.Instance._0024qhc(_1, out var _2, out var _) || _2 == null)
+		if (!TaiWuXiShuaiHelper.Instance._0024PJc(_1, out var _2, out var _) || _2 == null)
 		{
 			return false;
 		}
@@ -351,7 +351,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 
 	public static List<TaiWuXiShuaiHandbookDisplayItem> BuildHandbookDisplayItems(int _1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		if (taiWuXiShuaiEntryInfo?.HandbookInfos == null)
 		{
 			return new List<TaiWuXiShuaiHandbookDisplayItem>();
@@ -391,7 +391,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 
 	public static int GetCollectedHandbookCount(int _1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		if (taiWuXiShuaiEntryInfo?.HandbookInfos == null)
 		{
 			return 0;
@@ -401,7 +401,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 
 	public static TaiWuXiShuaiHandbookRewardState GetHandbookRewardState(int _1, TaiWuXSHandBookInfo _1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		if (taiWuXiShuaiEntryInfo != null && taiWuXiShuaiEntryInfo.HandbookRewardOfNum >= _1.XiShuaiNum)
 		{
 			return TaiWuXiShuaiHandbookRewardState.Received;
@@ -421,7 +421,7 @@ internal static class TaiWuXiShuaiViewDataUtility
 	private static Dictionary<TaiWuXiShuaiHandbookKey, TaiWuXiShuaiHandbookInfo> BuildRuntimeHandbookInfoMap(int _1)
 	{
 		Dictionary<TaiWuXiShuaiHandbookKey, TaiWuXiShuaiHandbookInfo> dictionary = new Dictionary<TaiWuXiShuaiHandbookKey, TaiWuXiShuaiHandbookInfo>();
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024cZD(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
 		if (taiWuXiShuaiEntryInfo?.HandbookInfos == null)
 		{
 			return dictionary;

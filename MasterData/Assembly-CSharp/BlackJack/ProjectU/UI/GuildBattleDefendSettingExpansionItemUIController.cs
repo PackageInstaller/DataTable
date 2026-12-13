@@ -175,7 +175,7 @@ public class GuildBattleDefendSettingExpansionItemUIController : UIControllerBas
 		m_canEditFormation = _1;
 		m_isManagerMode = _1;
 		m_isBroken = _1 != null && m_attackInfo.AttackIdx > _1;
-		m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
+		m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
 		UpdateItemState();
 		m_ScoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.Distance.ToString() : "0");
 		int num = ((!m_canEditFormation && m_attackInfo.AttackIdx == _1) ? m_attackInfo.AttackTimes : 0);

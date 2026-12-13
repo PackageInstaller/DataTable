@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateDamageUnitResultInfo : TearlessGateResultInfo
 {
 	[CompilerGenerated]
-	private int _0024JtA;
+	private int _0024uTA;
 
 	public List<TearlessGateDamageViewInfo> DamageViewInfos = new List<TearlessGateDamageViewInfo>();
 
@@ -15,12 +15,12 @@ public class TearlessGateDamageUnitResultInfo : TearlessGateResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JtA;
+			return _0024uTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JtA = value;
+			_0024uTA = value;
 		}
 	}
 

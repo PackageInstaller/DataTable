@@ -19,7 +19,7 @@ public static class GaoHuangJunUtils
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(GetActivityId());
-		if (activityInfo == null || !activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -110,8 +110,8 @@ public static class GaoHuangJunUtils
 	public static void UpdateRedPoint()
 	{
 		bool flag = IsActivityOpen();
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUN_UNREALSEA, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUNSTORE_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUN_UNREALSEA, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUNSTORE_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
 		MiniGameShiLiPoHelper.UpdateXianJianShiLiPoChallengeRedPoint();
 	}
 

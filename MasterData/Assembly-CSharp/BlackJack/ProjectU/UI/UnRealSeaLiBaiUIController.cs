@@ -80,7 +80,7 @@ public class UnRealSeaLiBaiUIController : UIControllerBase
 		m_currencyCtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024iJd(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024lod(PlayerContext_OnEnergyChange);
 		}
 	}
 
@@ -89,7 +89,7 @@ public class UnRealSeaLiBaiUIController : UIControllerBase
 		base.Clear();
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024IJd(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024Lod(PlayerContext_OnEnergyChange);
 		}
 	}
 
@@ -158,7 +158,7 @@ public class UnRealSeaLiBaiUIController : UIControllerBase
 			m_levelScroll.ResetScrollNormalizedPosition(num, _1: false);
 		}
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
-		bool flag = GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _) && !GameStaticVar.gamePlayer._0024xTD(_1.ID);
+		bool flag = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _) && !GameStaticVar.gamePlayer._0024OzD(_1.ID);
 		m_energeGroup.SetActiveSafely(flag);
 		if (flag)
 		{

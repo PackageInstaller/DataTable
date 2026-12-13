@@ -190,7 +190,7 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public static void ClearConfigDataCacheForGM()
 	{

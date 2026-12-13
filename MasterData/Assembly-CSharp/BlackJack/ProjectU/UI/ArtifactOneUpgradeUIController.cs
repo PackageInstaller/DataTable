@@ -156,9 +156,9 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 
 	public StaticActor StaticActor { get; set; }
 
-	public bool IsLock => !StaticActor._0024tGd(DivineWeaponEnhanceUnitInfo);
+	public bool IsLock => !StaticActor._0024Vld(DivineWeaponEnhanceUnitInfo);
 
-	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024rGd(UnitInfoConf.ID);
+	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024Tld(UnitInfoConf.ID);
 
 	public ConfigDataDivineWeaponEnhanceUnitInfo UnitInfoConf { get; protected set; }
 
@@ -203,7 +203,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 	public void UpdateView(StaticActor _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, bool _1)
 	{
 		StaticActor = _1;
-		m_charId = _1._0024QeC();
+		m_charId = _1._0024MIC();
 		UnitInfoConf = _1;
 		if (_1)
 		{
@@ -218,7 +218,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 
 	private void ShowInternal(ConfigDataDivineWeaponEnhanceUnitInfo _1)
 	{
-		StaticActor._0024qjd()._0024RGd();
+		StaticActor._0024tNd()._0024uld();
 		int num = ((DivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : DivineWeaponEnhanceUnitInfo.Level);
 		ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = DivineWeaponEnhanceUnitInfo.GetLevelConf(num);
 		if (levelConf == null)
@@ -226,7 +226,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 			Debug.LogError("in ShowInternal, levelConf error!，UnitId is " + _1.ID + "   level is " + num);
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(levelConf.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(levelConf.NameStrKey);
 		m_scrollRect.normalizedPosition = Vector2.one;
 		m_slotSmall.SetActiveSafely(_1: false);
 		m_slotCenter.SetActiveSafely(_1: false);
@@ -268,7 +268,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 			CommonUIStateController component3 = m_slotCenter.GetComponent<CommonUIStateController>();
 			if ((bool)component3)
 			{
-				component3.SetToUIStateExtra((StaticActor._0024FJC() == 0) ? "Gray" : "Normal");
+				component3.SetToUIStateExtra((StaticActor._0024coC() == 0) ? "Gray" : "Normal");
 			}
 		}
 		m_quenchGroup.SetActiveSafely(_1: false);
@@ -293,7 +293,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 		DivineWeaponEnhanceGroupType  = DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Attack;
 		int _2 = 0;
 		ArtifactUtils.GetEnhanceGroupTypAndIndex(StaticActor, UnitInfoConf, ref , ref _2);
-		List<ItemInfo> list = gamePlayer._0024EHD(m_charId, , _2, TargetLevel);
+		List<ItemInfo> list = gamePlayer._0024UMD(m_charId, , _2, TargetLevel);
 		list.Sort((ItemInfo itemInfo3, ItemInfo itemInfo4) => itemInfo3.ItemId - itemInfo4.ItemId);
 		ItemInfo itemInfo = null;
 		bool flag = false;
@@ -314,7 +314,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 			}
 			weaponItemBtnUIController.ShowView(list.get_Item(num2), m_charId);
 			ItemInfo itemInfo2 = list.get_Item(num2);
-			int num3 = GameStaticVar.gamePlayer._0024nOd(itemInfo2.ItemType, itemInfo2.ItemId);
+			int num3 = GameStaticVar.gamePlayer._0024rtd(itemInfo2.ItemType, itemInfo2.ItemId);
 			if (num3 < itemInfo2.Count)
 			{
 				ItemInfo neededCommonExchangeMaterialCount = GetNeededCommonExchangeMaterialCount(itemInfo2, out var _4);
@@ -334,7 +334,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 		}
 		m_materialItemPool.DeactiveFrom(list.Count + (flag ? (-1) : 0));
 		int _5 = 0;
-		bool flag2 = GameStaticVar.gamePlayer._0024DHD(m_charId, , _2, TargetLevel, out _5);
+		bool flag2 = GameStaticVar.gamePlayer._0024TMD(m_charId, , _2, TargetLevel, out _5);
 		CommonUIStateController component = m_confirmButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
@@ -390,18 +390,18 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 		}
 		if (_1.UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_SkillUnit)
 		{
-			int num = (IsLock ? 1 : StaticActor._0024FJC());
+			int num = (IsLock ? 1 : StaticActor._0024coC());
 			num = ((num <= 0) ? 1 : num);
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf2 = DivineWeaponEnhanceUnitInfo.GetLevelConf(num);
 			m_descText1.SetActiveSafely(_1: true);
-			m_descText1.text = ConfigDataUtils._0024kGb(levelConf2.DescStrKey);
+			m_descText1.text = ConfigDataUtils._0024MGb(levelConf2.DescStrKey);
 		}
 		else
 		{
 			int num2 = ((DivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : DivineWeaponEnhanceUnitInfo.Level);
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf3 = DivineWeaponEnhanceUnitInfo.GetLevelConf(num2);
 			m_descText1.SetActiveSafely(_1: true);
-			m_descText1.text = ConfigDataUtils._0024kGb(levelConf3.DescStrKey);
+			m_descText1.text = ConfigDataUtils._0024MGb(levelConf3.DescStrKey);
 		}
 	}
 
@@ -410,7 +410,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 		m_completeGroup.SetActiveSafely(_1 > 0);
 		if (_1 > 0 && _1 > 0)
 		{
-			int num = GameStaticVar.gamePlayer._0024MOd(_1, ItemType.ItemType_Material);
+			int num = GameStaticVar.gamePlayer._0024Qtd(_1, ItemType.ItemType_Material);
 			UIUtility.SetItemIcon(m_completeItemImg, _1);
 			string text = ((num >= _1) ? $"<color=#23ED7DFF>{_1}</color>/{num}" : $"<color=#F31B19FF>{_1}</color>/{num}");
 			m_completeItemCount.SetTextSafely(text);
@@ -423,7 +423,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 		{
 			return;
 		}
-		if (m_batchExchangeMaterials.Sum((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> tuple) => tuple.Item1.Count) > GameStaticVar.gamePlayer._0024MOd(m_batchExchangeMaterials.get_Item(0).Item1.ItemId, m_batchExchangeMaterials.get_Item(0).Item1.ItemType))
+		if (m_batchExchangeMaterials.Sum((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> tuple) => tuple.Item1.Count) > GameStaticVar.gamePlayer._0024Qtd(m_batchExchangeMaterials.get_Item(0).Item1.ItemId, m_batchExchangeMaterials.get_Item(0).Item1.ItemType))
 		{
 			TipWindowUITask.ShowTipWindow(5603, TipWindowUITask.TipType.Normal);
 		}
@@ -483,7 +483,7 @@ public class ArtifactOneUpgradeUIController : UIControllerBase
 			{
 				continue;
 			}
-			int num = _1.Count - GameStaticVar.gamePlayer._0024nOd(_1.ItemType, _1.ItemId);
+			int num = _1.Count - GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ItemId);
 			if (num > 0)
 			{
 				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(item.ID);

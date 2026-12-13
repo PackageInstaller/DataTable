@@ -117,7 +117,7 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string ShowText => ConfigDataUtils._0024kGb(ShowTextStrKey);
+	public string ShowText => ConfigDataUtils._0024MGb(ShowTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTianDiJourneyMilestoneTypeInfo()

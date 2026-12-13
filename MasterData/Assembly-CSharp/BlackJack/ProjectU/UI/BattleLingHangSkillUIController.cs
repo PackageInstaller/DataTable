@@ -48,7 +48,7 @@ public class BattleLingHangSkillUIController : UIControllerBase
 	public void UpdateView(int _1)
 	{
 		gameObject.SetActiveSafely(_1: false);
-		if (!BattleHelper._0024PUb() || _1 <= 0 || !GameStaticVar.gamePlayer._0024ysd(_1))
+		if (!BattleHelper._0024uUb() || _1 <= 0 || !GameStaticVar.gamePlayer._0024cxd(_1))
 		{
 			return;
 		}
@@ -67,7 +67,7 @@ public class BattleLingHangSkillUIController : UIControllerBase
 		}
 		foreach (int skillId in configDataGDTribulationLeaderInfo.SkillIds)
 		{
-			if (GameStaticVar.gamePlayer._0024PpD(skillId))
+			if (GameStaticVar.gamePlayer._0024FUD(skillId))
 			{
 				ConfigDataGDTribulationLeaderSkillInfo configDataGDTribulationLeaderSkillInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderSkillInfo(skillId);
 				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(configDataGDTribulationLeaderSkillInfo.BufId);

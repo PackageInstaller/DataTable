@@ -153,7 +153,7 @@ public class ArtifactUIController : UIControllerBase
 
 	public StaticActor StaticActor { get; set; }
 
-	public WeaponInfo WeaponInfo => StaticActor._0024fid();
+	public WeaponInfo WeaponInfo => StaticActor._0024HMd();
 
 	public event Action<ArtifactItemBaseUIController> EventOnItemClick;
 
@@ -165,7 +165,7 @@ public class ArtifactUIController : UIControllerBase
 
 	public void UpdateView(StaticActor _1, CharacterMode _1)
 	{
-		m_charId = _1._0024QeC();
+		m_charId = _1._0024MIC();
 		StaticActor = _1;
 		UpdateItems();
 		m_charSwitchButton.SetActiveSafely(_1 == CharacterMode.MyCharacter);
@@ -236,7 +236,7 @@ public class ArtifactUIController : UIControllerBase
 
 	private void UpdateItems()
 	{
-		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = StaticActor._0024qjd()._0024RGd().EnhanceGroupInfoDic;
+		Dictionary<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> enhanceGroupInfoDic = StaticActor._0024tNd()._0024uld().EnhanceGroupInfoDic;
 		if (enhanceGroupInfoDic.TryGetValue(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, out var value) && value.Count > 0)
 		{
 			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = value.get_Item(0);

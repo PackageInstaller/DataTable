@@ -167,7 +167,7 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 	private void OnStartLianYaoGameBtnClick(UIControllerBase _1)
 	{
 		Debug.Log("OnStartLianYaoGameBtnClick");
-		LianYaoGameUITask.StartUITask(RefineDemonGameInstance._0024ioc(GameStaticVar.gamePlayer, LianYaoHelper.GetEntryId(), new RandomFix64(new Fix64(UnityEngine.Random.Range(int.MinValue, int.MaxValue))), _1: false), m_currIntent, delegate
+		LianYaoGameUITask.StartUITask(RefineDemonGameInstance._0024asc(GameStaticVar.gamePlayer, LianYaoHelper.GetEntryId(), new RandomFix64(new Fix64(UnityEngine.Random.Range(int.MinValue, int.MaxValue))), _1: false), m_currIntent, delegate
 		{
 			Pause();
 		});
@@ -177,14 +177,14 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 	{
 		try
 		{
-			string[] array = ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_LianYaoGuideInfoImage).Split('/');
+			string[] array = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_LianYaoGuideInfoImage).Split('/');
 			List<int> list = new List<int>();
 			string[] array2 = array;
 			foreach (string s in array2)
 			{
 				list.Add(int.Parse(s));
 			}
-			Singleton<EventManager>.Instance._0024sNb(EventID.GuideGraphicShow, list);
+			Singleton<EventManager>.Instance._0024VNb(EventID.GuideGraphicShow, list);
 		}
 		catch (Exception ex)
 		{
@@ -199,8 +199,8 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 		m_bookUIController.SetToggleBtn(_1: false);
 		UpdateMissionDataAndUI();
 		PlayUIProcess(m_bookUIController.ShowMainUI(_1: true));
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.EnterLianYaoDayRedPointParam, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
 		LianYaoHelper.RefreshRedPoint();
 	}
 
@@ -279,17 +279,17 @@ public class LianYaoEntryUITask(string _1) : UITask(typeof(LianYaoEntryUITask).N
 		_1.Clear();
 		int entryId = LianYaoHelper.GetEntryId();
 		ConfigDataRefineDemonEntryInfo configDataRefineDemonEntryInfo = ConfigDataLoader.Instance.GetConfigDataRefineDemonEntryInfo(entryId);
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024tRD();
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024KxD();
 		foreach (int item in (_1 == MissionType.MissionType_RefineDemonInfo) ? configDataRefineDemonEntryInfo.InfoMissions : configDataRefineDemonEntryInfo.ChallengeMissions)
 		{
-			if (m_playerContext.GamePlayer._0024ZRD(item))
+			if (m_playerContext.GamePlayer._0024rxD(item))
 			{
 				_1.Add(item);
 				continue;
 			}
 			foreach (ILBGamePlayerProcessingMissionBase item2 in enumerable)
 			{
-				if (item2._0024GBe() == item)
+				if (item2._0024SHe() == item)
 				{
 					_1.Add(item2);
 				}

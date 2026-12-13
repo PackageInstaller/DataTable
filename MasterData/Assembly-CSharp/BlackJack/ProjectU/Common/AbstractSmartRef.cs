@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common;
 [Serializable]
 public abstract class AbstractSmartRef : ISmartRef, IDisposable
 {
-	public abstract void _0024fEd();
+	public abstract void _0024hjd();
 
-	public void _0024FEd()
+	public void _0024Hjd()
 	{
-		_0024gEd();
-		SmartReferenceUtils._0024wpb(this);
+		_0024ijd();
+		SmartReferenceUtils._0024Zpb(this);
 	}
 
-	protected abstract void _0024gEd();
+	protected abstract void _0024ijd();
 
 	public virtual void Dispose()
 	{

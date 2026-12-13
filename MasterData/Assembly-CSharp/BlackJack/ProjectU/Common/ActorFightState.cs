@@ -4,7 +4,7 @@ public class ActorFightState
 {
 	public int HpPercent;
 
-	public void _0024ZyA(BattleActorBase _1)
+	public void _0024bYA(BattleActorBase _1)
 	{
 		HpPercent = _1.GetHpPercent();
 	}

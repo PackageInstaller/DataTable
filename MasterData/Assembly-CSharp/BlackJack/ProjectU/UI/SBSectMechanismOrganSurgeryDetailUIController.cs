@@ -66,7 +66,7 @@ public class SBSectMechanismOrganSurgeryDetailUIController : UIControllerBase
 
 	public void UpdatePanel(int _1)
 	{
-		SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024KXD(_1);
+		SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024Ide(_1);
 		bool flag = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Lock;
 		bool flag2 = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Grasp;
 		bool flag3 = sBSectOrganSurgeryState == SBSectOrganSurgeryState.SBSectOrganSurgeryState_Confidential;
@@ -86,9 +86,9 @@ public class SBSectMechanismOrganSurgeryDetailUIController : UIControllerBase
 		ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(_1);
 		m_image.sprite = AssetUtility.GetSprite(flag3 ? SBSectMechanismUIUtil.GetSecretOrganSurgeryIconPath : configDataSelfBuildSectOrganSurgeryInfo.IconPath);
 		m_image2.sprite = m_image.sprite;
-		m_nameText.text = ConfigDataUtils._0024kGb(flag3 ? configDataSelfBuildSectOrganSurgeryInfo.SecretNameStrKey : configDataSelfBuildSectOrganSurgeryInfo.NameStrKey);
-		m_effectText.text = ConfigDataUtils._0024kGb(configDataSelfBuildSectOrganSurgeryInfo.EffectDescStrKey);
-		m_getPathText.text = ConfigDataUtils._0024kGb(configDataSelfBuildSectOrganSurgeryInfo.GetPathDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(flag3 ? configDataSelfBuildSectOrganSurgeryInfo.SecretNameStrKey : configDataSelfBuildSectOrganSurgeryInfo.NameStrKey);
+		m_effectText.text = ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganSurgeryInfo.EffectDescStrKey);
+		m_getPathText.text = ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganSurgeryInfo.GetPathDescStrKey);
 		if (flag4)
 		{
 			ItemInfo itemInfo = ((configDataSelfBuildSectOrganSurgeryInfo.StudyCost.Count > 0) ? configDataSelfBuildSectOrganSurgeryInfo.StudyCost.get_Item(0) : null);
@@ -99,11 +99,11 @@ public class SBSectMechanismOrganSurgeryDetailUIController : UIControllerBase
 				return;
 			}
 			m_costImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			long num = ((itemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)itemInfo.ItemId) : GameStaticVar.gamePlayer._0024MOd(itemInfo.ItemId, itemInfo.ItemType));
+			long num = ((itemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)itemInfo.ItemId) : GameStaticVar.gamePlayer._0024Qtd(itemInfo.ItemId, itemInfo.ItemType));
 			string format = ((num < itemInfo.Count) ? "<color=#FD4C4CFF><size=40>{0}</size></color>/{1}" : "<size=40>{0}</size>/{1}");
 			m_costText.text = string.Format(format, num, itemInfo.Count);
 			int _2 = 0;
-			m_learnButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024HXD(_1, out _2) ? "Normal" : "Gray");
+			m_learnButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024Fde(_1, out _2) ? "Normal" : "Gray");
 		}
 	}
 

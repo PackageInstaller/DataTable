@@ -9,13 +9,13 @@ public class GuideTriggerMainBattleStarted : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.BattleMessage_MainBattleStart, OnMainBattleStart);
+		Singleton<EventManager>.Instance._0024qNb(EventID.BattleMessage_MainBattleStart, OnMainBattleStart);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.BattleMessage_MainBattleStart, OnMainBattleStart);
+		Singleton<EventManager>.Instance._0024SNb(EventID.BattleMessage_MainBattleStart, OnMainBattleStart);
 	}
 
 	protected override bool CheckTrigger()

@@ -51,9 +51,9 @@ public class WisperPlayerUIController : UIControllerBase
 		UIUtility.SetPlayerHeadIcon(_1, m_icon, m_rarityImage, m_headFrameDummy);
 		m_name.text = _1.Name;
 		m_redPointNum.text = _1.ToString();
-		m_nameRedPoint._0024dpb(0, _1.UserId);
-		m_nameRedPoint._0024cpb();
-		Singleton<RedPointSystem>.Instance._0024Lpb(m_nameRedPoint.msTreeNodeName, _1);
+		m_nameRedPoint._0024Gpb(0, _1.UserId);
+		m_nameRedPoint._0024Fpb();
+		Singleton<RedPointSystem>.Instance._0024ppb(m_nameRedPoint.msTreeNodeName, _1);
 	}
 
 	private void OnClick(UIControllerBase _1)

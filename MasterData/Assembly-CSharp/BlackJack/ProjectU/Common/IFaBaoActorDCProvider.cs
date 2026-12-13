@@ -2,15 +2,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IFaBaoActorDCProvider
 {
-	ICommonActorFaBaoDataContainer _0024nKd();
+	ICommonActorFaBaoDataContainer _0024qpd();
 
-	IFaBaoActorBasicDataContainer _0024NKd();
+	IFaBaoActorBasicDataContainer _0024Qpd();
 
-	IFaBaoActorForgeDataContainer _0024oKd();
+	IFaBaoActorForgeDataContainer _0024rpd();
 
-	IFaBaoActorSoulDataContainer _0024OKd();
+	IFaBaoActorSoulDataContainer _0024Rpd();
 
-	IFaBaoActorEnchantDataContainer _0024pKd();
+	IFaBaoActorEnchantDataContainer _0024spd();
 
-	IFaBaoActorDataContainer _0024PKd();
+	IFaBaoActorDataContainer _0024Spd();
 }

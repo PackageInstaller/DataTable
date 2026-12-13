@@ -13,9 +13,9 @@ public class ActorBufActiveCondTargetSign : ActorBufActiveCondWithActionCtx
 		_0024yh = (ActorSign)_1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -24,11 +24,11 @@ public class ActorBufActiveCondTargetSign : ActorBufActiveCondWithActionCtx
 		{
 			return false;
 		}
-		bool flag = _1._0024al() == actorSkillBase._0024boC();
-		if (flag && actorSkillBase._0024ZeA().Count == 0)
+		bool flag = _1._0024al() == actorSkillBase._0024ysC();
+		if (flag && actorSkillBase._0024XeA().Count == 0)
 		{
 			return false;
 		}
-		return (flag ? actorSkillBase._0024ZeA().First()._0024gbC() : actorSkillBase._0024kCA()) == _0024yh;
+		return (flag ? actorSkillBase._0024XeA().First()._0024cFC() : actorSkillBase._0024HCA()) == _0024yh;
 	}
 }

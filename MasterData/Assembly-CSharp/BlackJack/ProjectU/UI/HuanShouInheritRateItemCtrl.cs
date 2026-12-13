@@ -38,29 +38,29 @@ public class HuanShouInheritRateItemCtrl : UIControllerBase
 		switch (_1)
 		{
 		case PropertiesId.PropertiesId_HpBaseMax:
-			text = ((int)(long)_1._0024Ige()).ToString();
-			num = (int)(long)(_1._0024jge() - _1._0024Ige());
+			text = ((int)(long)_1._0024Ume()).ToString();
+			num = (int)(long)(_1._0024vme() - _1._0024Ume());
 			break;
 		case PropertiesId.PropertiesId_AttackBase:
-			text = ((int)(long)_1._0024Jge()).ToString();
-			num = (int)(long)(_1._0024kge() - _1._0024Jge());
+			text = ((int)(long)_1._0024Vme()).ToString();
+			num = (int)(long)(_1._0024wme() - _1._0024Vme());
 			break;
 		case PropertiesId.PropertiesId_PhysicDefendBase:
-			text = ((int)(long)_1._0024Kge()).ToString();
-			num = (int)(long)(_1._0024lge() - _1._0024Kge());
+			text = ((int)(long)_1._0024Wme()).ToString();
+			num = (int)(long)(_1._0024xme() - _1._0024Wme());
 			break;
 		case PropertiesId.PropertiesId_SpiritBase:
-			text = ((int)(long)_1._0024Lge()).ToString();
-			num = (int)(long)(_1._0024mge() - _1._0024Lge());
+			text = ((int)(long)_1._0024Xme()).ToString();
+			num = (int)(long)(_1._0024yme() - _1._0024Xme());
 			break;
 		case PropertiesId.PropertiesId_MagicDefendBase:
-			text = ((int)(long)_1._0024Mge()).ToString();
-			num = (int)(long)(_1._0024nge() - _1._0024Mge());
+			text = ((int)(long)_1._0024Yme()).ToString();
+			num = (int)(long)(_1._0024zme() - _1._0024Yme());
 			break;
 		case PropertiesId.PropertiesId_CriticalRateBase_S:
 		{
-			int num2 = Mathf.RoundToInt((float)_1._0024Nge() / 10f);
-			int num3 = Mathf.RoundToInt((float)(_1._0024oge() - _1._0024Nge()) / 10f);
+			int num2 = Mathf.RoundToInt((float)_1._0024Zme() / 10f);
+			int num3 = Mathf.RoundToInt((float)(_1._0024aMe() - _1._0024Zme()) / 10f);
 			text = $"{num2}";
 			num = num3;
 			break;
@@ -77,29 +77,29 @@ public class HuanShouInheritRateItemCtrl : UIControllerBase
 		switch (_1)
 		{
 		case PropertiesId.PropertiesId_HpBaseMax:
-			text = ((int)(long)_1._0024Tge()).ToString();
-			num = (int)(long)(_1._0024uge() - _1._0024Tge());
+			text = ((int)(long)_1._0024FMe()).ToString();
+			num = (int)(long)(_1._0024gMe() - _1._0024FMe());
 			break;
 		case PropertiesId.PropertiesId_AttackBase:
-			text = ((int)(long)_1._0024Uge()).ToString();
-			num = (int)(long)(_1._0024vge() - _1._0024Uge());
+			text = ((int)(long)_1._0024GMe()).ToString();
+			num = (int)(long)(_1._0024hMe() - _1._0024GMe());
 			break;
 		case PropertiesId.PropertiesId_PhysicDefendBase:
-			text = ((int)(long)_1._0024Vge()).ToString();
-			num = (int)(long)(_1._0024wge() - _1._0024Vge());
+			text = ((int)(long)_1._0024HMe()).ToString();
+			num = (int)(long)(_1._0024iMe() - _1._0024HMe());
 			break;
 		case PropertiesId.PropertiesId_SpiritBase:
-			text = ((int)(long)_1._0024Wge()).ToString();
-			num = (int)(long)(_1._0024xge() - _1._0024Wge());
+			text = ((int)(long)_1._0024IMe()).ToString();
+			num = (int)(long)(_1._0024jMe() - _1._0024IMe());
 			break;
 		case PropertiesId.PropertiesId_MagicDefendBase:
-			text = ((int)(long)_1._0024Xge()).ToString();
-			num = (int)(long)(_1._0024yge() - _1._0024Xge());
+			text = ((int)(long)_1._0024JMe()).ToString();
+			num = (int)(long)(_1._0024kMe() - _1._0024JMe());
 			break;
 		case PropertiesId.PropertiesId_CriticalRateBase_S:
 		{
-			int num2 = Mathf.RoundToInt((float)_1._0024Yge() / 10f);
-			int num3 = Mathf.RoundToInt((float)(_1._0024zge() - _1._0024Yge()) / 10f);
+			int num2 = Mathf.RoundToInt((float)_1._0024KMe() / 10f);
+			int num3 = Mathf.RoundToInt((float)(_1._0024lMe() - _1._0024KMe()) / 10f);
 			text = $"{num2}";
 			num = num3;
 			break;

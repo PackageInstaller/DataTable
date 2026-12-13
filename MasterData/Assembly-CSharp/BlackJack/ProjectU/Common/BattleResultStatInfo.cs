@@ -77,7 +77,7 @@ public class BattleResultStatInfo
 		return stringBuilder.ToString();
 	}
 
-	public static int _0024IEb(BattleRecord _1, BattleTeamType _1)
+	public static int _0024kEb(BattleRecord _1, BattleTeamType _1)
 	{
 		int num = 0;
 		int num2 = 0;
@@ -102,12 +102,12 @@ public class BattleResultStatInfo
 		return num;
 	}
 
-	public int _0024jEb()
+	public int _0024KEb()
 	{
 		return m_deadAttackerCharIds.Count;
 	}
 
-	public List<int> _0024JEb(string _1)
+	public List<int> _0024lEb(string _1)
 	{
 		List<int> list = new List<int>();
 		if (m_userId2FormationCharIds.TryGetValue(_1, out var value))
@@ -123,7 +123,7 @@ public class BattleResultStatInfo
 		return list;
 	}
 
-	public IEnumerable<int> _0024kEb(string _1)
+	public IEnumerable<int> _0024LEb(string _1)
 	{
 		if (!m_userId2FormationCharIds.TryGetValue(_1, out var value))
 		{
@@ -135,7 +135,7 @@ public class BattleResultStatInfo
 		}
 	}
 
-	public int _0024KEb(string _1)
+	public int _0024mEb(string _1)
 	{
 		if (m_userId2FormationCharIds.TryGetValue(_1, out var value))
 		{
@@ -144,7 +144,7 @@ public class BattleResultStatInfo
 		return 0;
 	}
 
-	public BattleStatisticsInfo _0024lEb()
+	public BattleStatisticsInfo _0024MEb()
 	{
 		BattleStatisticsInfo battleStatisticsInfo = new BattleStatisticsInfo
 		{
@@ -168,29 +168,29 @@ public class BattleResultStatInfo
 		}
 		if (m_cTriditionalStyleStatisticsInfo != null)
 		{
-			battleStatisticsInfo.CTriditionalStyleStatisticsInfo = m_cTriditionalStyleStatisticsInfo._0024veb();
+			battleStatisticsInfo.CTriditionalStyleStatisticsInfo = m_cTriditionalStyleStatisticsInfo._0024Web();
 		}
 		return battleStatisticsInfo;
 	}
 
-	public int _0024LEb(string _1)
+	public int _0024nEb(string _1)
 	{
-		return m_userId2BattleStatistics._0024reb(_1);
+		return m_userId2BattleStatistics._0024Seb(_1);
 	}
 
-	public int _0024mEb(string _1)
+	public int _0024NEb(string _1)
 	{
-		return m_userId2BattleStatistics._0024Reb(_1);
+		return m_userId2BattleStatistics._0024teb(_1);
 	}
 
-	public bool _0024MEb(out int _1)
+	public bool _0024oEb(out int _1)
 	{
 		foreach (ActorHpRemainWhenBattleEnd actorHpRemainWhenBattleEndInfo in m_actorHpRemainWhenBattleEndInfos)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(actorHpRemainWhenBattleEndInfo.CharId);
 			if (configDataCharacterInfo.Career == CareerType.CareerType_Boss)
 			{
-				DebugUtility._0024Odb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_actorHpRemainWhenBattleEndInfos BossID:{0}, HpRemainPercent:{1}", configDataCharacterInfo.ID, actorHpRemainWhenBattleEndInfo.HpRemainPercent);
+				DebugUtility._0024qdb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_actorHpRemainWhenBattleEndInfos BossID:{0}, HpRemainPercent:{1}", configDataCharacterInfo.ID, actorHpRemainWhenBattleEndInfo.HpRemainPercent);
 				_1 = actorHpRemainWhenBattleEndInfo.HpRemainPercent;
 				return true;
 			}
@@ -200,7 +200,7 @@ public class BattleResultStatInfo
 			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(attackerKillEnemy);
 			if (configDataCharacterInfo2.Career == CareerType.CareerType_Boss)
 			{
-				DebugUtility._0024Odb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_attackerKillEnemyList BossID:{0}", configDataCharacterInfo2.ID);
+				DebugUtility._0024qdb("BattleResultStateInfo::TryGetBossRemainHpPercent from m_attackerKillEnemyList BossID:{0}", configDataCharacterInfo2.ID);
 				_1 = 0;
 				return true;
 			}
@@ -209,7 +209,7 @@ public class BattleResultStatInfo
 		return false;
 	}
 
-	public int _0024nEb(string _1)
+	public int _0024OEb(string _1)
 	{
 		if (!m_userId2BattleStatistics.TryGetValue(_1, out var value))
 		{
@@ -218,7 +218,7 @@ public class BattleResultStatInfo
 		int num = 0;
 		foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in value.ChacterBattleStatisticsInfos)
 		{
-			if (chacterBattleStatisticsInfo._0024REb())
+			if (chacterBattleStatisticsInfo._0024tEb())
 			{
 				num++;
 			}
@@ -226,7 +226,7 @@ public class BattleResultStatInfo
 		return num;
 	}
 
-	public int _0024NEb(string _1)
+	public int _0024pEb(string _1)
 	{
 		if (!m_userId2BattleStatistics.TryGetValue(_1, out var value))
 		{
@@ -235,7 +235,7 @@ public class BattleResultStatInfo
 		int num = 0;
 		foreach (CharacterBattleStatistics chacterBattleStatisticsInfo in value.ChacterBattleStatisticsInfos)
 		{
-			int num2 = chacterBattleStatisticsInfo._0024sEb();
+			int num2 = chacterBattleStatisticsInfo._0024TEb();
 			if (num2 > num)
 			{
 				num = num2;

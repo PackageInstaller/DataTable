@@ -9,101 +9,101 @@ public sealed class BattleActorCompFakeShield : BattleActorCompBase, IBattleActo
 	{
 	}
 
-	public bool _0024ZEC()
+	public bool _0024VjC()
 	{
 		return false;
 	}
 
-	public bool _0024afC()
+	public bool _0024wjC()
 	{
 		return true;
 	}
 
-	public bool _0024AfC()
+	public bool _0024WjC()
 	{
 		return true;
 	}
 
-	public int _0024bfC()
+	public int _0024xjC()
 	{
 		return 0;
 	}
 
-	public int _0024BfC()
+	public int _0024XjC()
 	{
 		return 0;
 	}
 
-	public int _0024cfC()
+	public int _0024yjC()
 	{
 		return 0;
 	}
 
-	public void _0024CfC(int _1)
+	public void _0024YjC(int _1)
 	{
 	}
 
-	public int _0024dfC()
-	{
-		return 0;
-	}
-
-	public void _0024DfC()
-	{
-	}
-
-	public int _0024efC(HealInfo _1)
+	public int _0024zjC()
 	{
 		return 0;
 	}
 
-	public void _0024UMC(DamageInfo _1)
+	public void _0024ZjC()
 	{
 	}
 
-	public void _0024vMC(DamageInfo _1)
+	public int _0024aJC(HealInfo _1)
+	{
+		return 0;
+	}
+
+	public void _0024rrC(DamageInfo _1)
 	{
 	}
 
-	public void _0024VMC(bool _1, int _1)
+	public void _0024RrC(DamageInfo _1)
 	{
 	}
 
-	public void _0024zbA(bool _1 = false)
+	public void _0024srC(bool _1, int _1)
 	{
 	}
 
-	public void _0024ZbA()
+	public void _0024XbA(bool _1 = false)
 	{
 	}
 
-	public int _0024EfC()
+	public void _0024ybA()
+	{
+	}
+
+	public int _0024AJC()
 	{
 		return -1;
 	}
 
-	public void _0024ffC(int _1)
+	public void _0024bJC(int _1)
 	{
 	}
 
-	public void _0024FfC(int _1)
+	public void _0024BJC(int _1)
 	{
 	}
 
-	public void _0024gfC()
+	public void _0024cJC()
 	{
 	}
 
-	public void _0024iBC()
+	public void _0024CJC()
 	{
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.ShieldApply;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}

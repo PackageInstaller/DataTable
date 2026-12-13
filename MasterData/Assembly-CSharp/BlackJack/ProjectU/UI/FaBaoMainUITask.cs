@@ -101,7 +101,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 			m_mainCtrl.m_lockCtrl.EventWeaponShowMat += MainCtrl_OnPathCb;
 			m_mainCtrl.SetButtonClickListener("m_showButton", OnShowTipCb);
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		m_unLockCtrl = m_uiCtrlArray[1] as FaoBaoUnLockSuccessUICtrl;
 		m_unLockLayer = m_layerArray[1];
 	}
@@ -124,7 +124,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 			m_mainCtrl.EventOnFaBaoCb -= MainCtrlOnEventOnFaBaoIconCb;
 			m_mainCtrl.m_lockCtrl.EventWeaponShowMat -= MainCtrl_OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -150,7 +150,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 	protected override void UpdateView()
 	{
 		FaBaoUtility.UpdateRedPoint();
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoVideo);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoVideo);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			if (FaBaoUtility.IsFirstEnter(GameFunctionType.GameFunctionType_FaBao) && ConfigDataLoader.Instance.GetConfigDataCutInVideo(num) != null)
@@ -192,7 +192,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 	private void OnFaCb(UIControllerBase _1)
 	{
 		int iD = m_mainCtrl.CurFaBaoConf.ID;
-		if (m_playerContext.GamePlayer._0024GnD(iD) is FaBaoActor faBaoActor && faBaoActor._0024wjC())
+		if (m_playerContext.GamePlayer._0024WsD(iD) is FaBaoActor faBaoActor && faBaoActor._0024SNC())
 		{
 			FaoBaoUITask.StartUITask(iD, FaoBaoUITask.FaBaoUIType.Soul, m_currIntent);
 			Pause();
@@ -206,8 +206,8 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 
 	private void MainCtrlOnEventOnFaBaoIconCb(ConfigDataFaBaoInfo _1)
 	{
-		FaBaoActor faBaoActor = m_playerContext.GamePlayer._0024GnD(_1.ID) as FaBaoActor;
-		int num = faBaoActor?._0024VjC() ?? 1;
+		FaBaoActor faBaoActor = m_playerContext.GamePlayer._0024WsD(_1.ID) as FaBaoActor;
+		int num = faBaoActor?._0024sNC() ?? 1;
 		ConfigDataFaBaoLevelInfo levelInfo = _1.GetLevelInfo(num);
 		if (levelInfo == null)
 		{
@@ -221,7 +221,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 
 	private bool StartFaBaoUnlockTask(int _1, bool _1 = true)
 	{
-		bool flag = m_playerContext.GamePlayer._0024hnD(_1, out var _2);
+		bool flag = m_playerContext.GamePlayer._0024xsD(_1, out var _2);
 		if (!flag & _1)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -273,7 +273,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 		{
 			ConfigDataFaBaoInfo value = item.Value;
 			int  = 0;
-			if (m_playerContext.GamePlayer._0024hnD(item.Key, out ) && value.UnlockNeedItems.Count == 0 && value.UnlockCondInfoList.Count != 0)
+			if (m_playerContext.GamePlayer._0024xsD(item.Key, out ) && value.UnlockNeedItems.Count == 0 && value.UnlockCondInfoList.Count != 0)
 			{
 				StartFaBaoUnlockTask(item.Key, _1: false);
 				break;
@@ -283,7 +283,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 
 	private void ReleaseOnLowMemory()
 	{
-		if (DeviceInfoRatingHelper._0024INb())
+		if (DeviceInfoRatingHelper._0024mNb())
 		{
 			UIManager.Instance.StopUITask(typeof(FaBaoMainUITask).Name);
 			UIManager.Instance.StopUITask(typeof(FaoBaoUITask).Name);

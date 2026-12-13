@@ -7,37 +7,37 @@ public class TearlessGateBufTriggerEventByUseFaBaoCountOnStage : TearlessGateBuf
 	{
 	}
 
-	public override bool _0024sIe()
+	public override bool _0024epe()
 	{
-		if (!base._0024sIe())
+		if (!base._0024epe())
 		{
 			return false;
 		}
-		int num = _0024vkc();
+		int num = _0024UMc();
 		if (num == 0)
 		{
 			return false;
 		}
-		return num % _0024ukc() == 0;
+		return num % _0024TMc() == 0;
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024THe(_0024akc(), _0024Ukc());
+		m_env._0024Foe(_0024Zmc(), _0024uMc());
 	}
 
-	private int _0024ukc()
+	private int _0024TMc()
 	{
 		return Config.P1;
 	}
 
-	private int _0024Ukc()
+	private int _0024uMc()
 	{
 		return Config.P2;
 	}
 
-	private int _0024vkc()
+	private int _0024UMc()
 	{
-		return m_env._0024UHe(TearlessGateStatType.UseFaBao);
+		return m_env._0024Goe(TearlessGateStatType.UseFaBao);
 	}
 }

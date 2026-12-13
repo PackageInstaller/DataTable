@@ -17,7 +17,7 @@ public class ImmuneProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Singleton<EventManager>.Instance._0024tNb<int, int, Action>(EventID.SceneActorImmune, actionProcessImmune.m_owner._0024EbC(), (int)immuneType, null);
+		Singleton<EventManager>.Instance._0024WNb<int, int, Action>(EventID.SceneActorImmune, actionProcessImmune.m_owner._0024AFC(), (int)immuneType, null);
 		End();
 	}
 }

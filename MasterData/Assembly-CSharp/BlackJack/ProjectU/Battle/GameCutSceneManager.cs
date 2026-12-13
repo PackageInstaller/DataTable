@@ -8,15 +8,15 @@ public class GameCutSceneManager : Singleton<GameCutSceneManager>
 {
 	public void ExecuteCutSceneBegin()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.CutScene, _1: true);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.CutScene, _1: true);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.CutScene, _1: true);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.CutScene, _1: true);
 		Singleton<TimeScaleManager>.Instance.SetIgnorePerformTimeScale(_1: true);
 		BattleUITask uITask = BattleUITask.GetUITask();
 		if (uITask != null && !uITask.IsAnyPipeLineRuning())
 		{
 			uITask.ShowOrHideBattleUIPrefab(_1: false);
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.Battle_CutSceneBegin);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Battle_CutSceneBegin);
 		Singleton<BattleSceneGridManager>.Instance.HideAllGrid();
 		Singleton<BattleSceneGridManager>.Instance.RemoveAllGridAllEfx();
 		Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
@@ -25,15 +25,15 @@ public class GameCutSceneManager : Singleton<GameCutSceneManager>
 
 	public void ExecuteCutSceneEnd()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.CutScene, _1: false);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.CutScene, _1: false);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.CutScene, _1: false);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.CutScene, _1: false);
 		Singleton<TimeScaleManager>.Instance.SetIgnorePerformTimeScale(_1: false);
 		if (BattleSceneActorManager.Instance != null)
 		{
 			BattleSceneActorManager.Instance.ResetAllActorMorphAnim();
 		}
 		BattleUITask uITask = BattleUITask.GetUITask();
-		if (!BattleStaticVar.mainBattle._0024hXA() && uITask != null && !uITask.IsAnyPipeLineRuning() && !BattleStaticVar.isInCutSceneState && !BattleStaticVar.isPerformanceBattle)
+		if (!BattleStaticVar.mainBattle._0024IXA() && uITask != null && !uITask.IsAnyPipeLineRuning() && !BattleStaticVar.isInCutSceneState && !BattleStaticVar.isPerformanceBattle)
 		{
 			uITask.ShowOrHideBattleUIPrefab(_1: true);
 		}
@@ -41,7 +41,7 @@ public class GameCutSceneManager : Singleton<GameCutSceneManager>
 		{
 			Singleton<BattleModeHandler>.Instance.UpdateDangerRange();
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.Battle_CutSceneEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Battle_CutSceneEnd);
 		BattleStaticVar.isCutsceneExcuting = false;
 	}
 }

@@ -207,7 +207,7 @@ public class TeamInviteListUITask : UITask
 				{
 					if (netTask2.Result == 0)
 					{
-						List<UserSummary> collection = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024vRd();
+						List<UserSummary> collection = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024zwd();
 						cache.list.Clear();
 						cache.ResetTime();
 						cache.list.AddRange(collection);
@@ -229,12 +229,12 @@ public class TeamInviteListUITask : UITask
 				{
 					if (netTask.Result == 0)
 					{
-						IGuild guild = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024HSd();
+						IGuild guild = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024mxd();
 						cache.list.Clear();
 						cache.ResetTime();
 						if (guild != null)
 						{
-							foreach (GuildMemberInfo item in guild._0024Fxc())
+							foreach (GuildMemberInfo item in guild._0024BBC())
 							{
 								cache.list.Add(item.Summary);
 							}
@@ -275,7 +275,7 @@ public class TeamInviteListUITask : UITask
 		for (int i = 0; i < _1.Count; i++)
 		{
 			UserSummary userSummary = _1.get_Item(i);
-			if (!(userSummary.UserId == GameStaticVar.gamePlayer._0024PeD()))
+			if (!(userSummary.UserId == GameStaticVar.gamePlayer._0024ojD()))
 			{
 				TeamFriendContext item = new TeamFriendContext
 				{
@@ -286,9 +286,9 @@ public class TeamInviteListUITask : UITask
 					headIconId = userSummary.HeadIcon,
 					isOnLine = userSummary.Online,
 					logoutTime = userSummary.LogoutTime,
-					seasonId = userSummary._0024Qib(),
+					seasonId = userSummary._0024tib(),
 					rank = userSummary.PeakArenaPlayOffRank,
-					isHeadFrameSet = userSummary._0024rib(PeakArenaFlag.HeadIcon)
+					isHeadFrameSet = userSummary._0024Tib(PeakArenaFlag.HeadIcon)
 				};
 				m_contextList.Add(item);
 			}

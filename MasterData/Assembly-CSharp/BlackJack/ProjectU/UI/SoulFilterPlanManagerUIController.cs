@@ -156,7 +156,7 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		}
 		if (m_view != ENSoulFilterPlanManageUITaskView.createPlan && m_view != ENSoulFilterPlanManageUITaskView.savePlan)
 		{
-			IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024jXd() : null);
+			IEnumerable<SoulFilterPlanInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024tcD() : null);
 			int num = ((enumerable != null) ? enumerable.Count() : 0);
 			SoulFilterPlanInfo soulFilterPlanInfo = ((_1 >= 0 && _1 < num) ? enumerable.ElementAt(_1) : null);
 			SetEditPlanName(soulFilterPlanInfo.GetNameEx());
@@ -173,7 +173,7 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024jXd().Count();
+		int num = projectUPlayerContext.GamePlayer._0024tcD().Count();
 		m_planScrollView.totalCount = num;
 		if (_1)
 		{
@@ -228,7 +228,7 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024jXd().Count();
+		int num = projectUPlayerContext.GamePlayer._0024tcD().Count();
 		m_redLeftBtnCtrl.SetToUIStateExtra((_1 == ENSoulFilterPlanManageUITaskView.plans) ? "Delete" : "Cancel");
 		m_rightBtnCtrl.SetToUIStateExtra((_1 == ENSoulFilterPlanManageUITaskView.plans) ? "Edit" : "Save");
 		int num2 = m_curSelectPlanIdx;
@@ -318,12 +318,12 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 		{
 			return;
 		}
-		SoulFilterPlanInfo soulFilterPlanInfo = projectUPlayerContext.GamePlayer._0024jXd().ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex);
+		SoulFilterPlanInfo soulFilterPlanInfo = projectUPlayerContext.GamePlayer._0024tcD().ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex);
 		if (m_view == ENSoulFilterPlanManageUITaskView.savePlan)
 		{
 			int idx = soulFilterPlanSimpleItemUIController.ItemIndex;
 			UpdatePlanSimpleItemSelectState(idx);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulFilterPlanTip1), soulFilterPlanInfo.GetNameEx()), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip1), soulFilterPlanInfo.GetNameEx()), () =>
 			{
 				if (EventOnModifyPlan != null)
 				{
@@ -342,7 +342,7 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024jXd();
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
 			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
 			soulFilterPlanSimpleItemUIController.UpdateView(source.ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex));
 			soulFilterPlanSimpleItemUIController.UpdateMSelectState(soulFilterPlanSimpleItemUIController.ItemIndex == m_curSelectPlanIdx);
@@ -433,10 +433,10 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 			{
 				return;
 			}
-			SoulFilterPlanInfo soulFilterPlanInfo = projectUPlayerContext.GamePlayer._0024jXd().ElementAt(m_curSelectPlanIdx);
+			SoulFilterPlanInfo soulFilterPlanInfo = projectUPlayerContext.GamePlayer._0024tcD().ElementAt(m_curSelectPlanIdx);
 			if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.SoulFilterPlanDel))
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulFilterPlanTip4), soulFilterPlanInfo.GetNameEx()), () =>
+				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip4), soulFilterPlanInfo.GetNameEx()), () =>
 				{
 					if (EventOnDeletePlan != null)
 					{
@@ -445,7 +445,7 @@ public class SoulFilterPlanManagerUIController : UIControllerBase
 				}, null, (bool flag) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SoulFilterPlanDel, !flag);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else if (EventOnDeletePlan != null)
 			{

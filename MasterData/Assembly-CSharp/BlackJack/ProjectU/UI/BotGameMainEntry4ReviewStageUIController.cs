@@ -79,7 +79,7 @@ public class BotGameMainEntry4ReviewStageUIController : UIControllerBase
 
 	public void UpdateTime()
 	{
-		DateTime seasonEndTime = GameStaticVar.gamePlayer._0024wfD().SeasonEndTime;
+		DateTime seasonEndTime = GameStaticVar.gamePlayer._0024UkD().SeasonEndTime;
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (seasonEndTime > currServerTime)
 		{
@@ -87,7 +87,7 @@ public class BotGameMainEntry4ReviewStageUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 

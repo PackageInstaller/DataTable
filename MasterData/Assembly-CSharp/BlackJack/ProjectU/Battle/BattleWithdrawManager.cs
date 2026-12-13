@@ -227,7 +227,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 				BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 				if (mainBattle != null)
 				{
-					foreach (FightCmd fightCmd in mainBattle._0024mwA().m_fightCmdList)
+					foreach (FightCmd fightCmd in mainBattle._0024NwA().m_fightCmdList)
 					{
 						if (TeamUtility.IsHostTeamType(fightCmd.m_extraInfo.m_battleTeamType) && !fightCmd.m_extraInfo.m_isForce && m_withDrawCmdTypes.Contains((int)fightCmd.m_cmdType))
 						{
@@ -249,7 +249,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 				BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 				if (mainBattle != null)
 				{
-					BattleRecord battleRecord = mainBattle._0024mwA();
+					BattleRecord battleRecord = mainBattle._0024NwA();
 					if (battleRecord.m_fightCmdList.Count > 0 && battleRecord.m_fightCmdList.get_Item(battleRecord.m_fightCmdList.Count - 1).m_cmdType == FightCmdType.Choose)
 					{
 						return true;
@@ -267,7 +267,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			List<BattleActorInfo> allActorByTeam = BattleActorInfoManager.Instance.GetAllActorByTeam(TeamUtility.GetHostTeam());
 			for (int i = 0; i < allActorByTeam.Count; i++)
 			{
-				if (allActorByTeam.get_Item(i)._0024rtb())
+				if (allActorByTeam.get_Item(i)._0024Vtb())
 				{
 					return true;
 				}
@@ -299,10 +299,10 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 	{
 		if (Singleton<BattleManager>.HasInstance)
 		{
-			IBattleCompRebuild battleCompRebuild = Singleton<BattleManager>.Instance.mainBattle._0024vyC();
+			IBattleCompRebuild battleCompRebuild = Singleton<BattleManager>.Instance.mainBattle._0024xCd();
 			if (battleCompRebuild != null)
 			{
-				return battleCompRebuild._0024XxC();
+				return battleCompRebuild._0024ZBd();
 			}
 		}
 		return -1;
@@ -324,11 +324,11 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			if (mainBattle is Battle4PVEArena)
 			{
 				Battle4PVEArena battle4PVEArena = mainBattle as Battle4PVEArena;
-				m_context.arenaBattleId = battle4PVEArena._0024uYA();
-				m_context.isAutoBattle = battle4PVEArena._0024gyC();
+				m_context.arenaBattleId = battle4PVEArena._0024VYA();
+				m_context.isAutoBattle = battle4PVEArena._0024iCd();
 			}
-			m_context.battleRecord = mainBattle._0024mwA()._0024cCd();
-			m_context.battleType = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024gfd();
+			m_context.battleRecord = mainBattle._0024NwA()._0024ehd();
+			m_context.battleType = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024iJd();
 		}
 		m_context.skipPreCutScene = true;
 		m_cmdList.Clear();
@@ -501,8 +501,8 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 	private void AddWithDrawInfo(List<WithdrawTurnInfo> _1, EWithdrawCmdType _1, int _1 = 0)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		int num = mainBattle._0024gUC();
-		int num2 = mainBattle._0024mwA().m_fightCmdList.Count + _1;
+		int num = mainBattle._0024izC();
+		int num2 = mainBattle._0024NwA().m_fightCmdList.Count + _1;
 		AddWithDrawInfo(_1, num, num2, _1);
 	}
 
@@ -803,13 +803,13 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			ProcessAfterWithDrawTurnEnd();
 			BattleSceneActorManager.Instance.ClearUnusedActorPool();
 			ClearWithdrawInfo();
-			Singleton<EventManager>.Instance._0024RNb(EventID.Update_BattleBgm);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Update_BattleBgm);
 		}
 	}
 
 	private void ProcessAfterWithDrawTurnEnd()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.WithDrawTurnEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.WithDrawTurnEnd);
 		if (Singleton<BattleModeHandler>.HasInstance)
 		{
 			Singleton<BattleModeHandler>.Instance.UpdateDangerRange();

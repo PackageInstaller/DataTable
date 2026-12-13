@@ -78,12 +78,12 @@ public class MissionDailyScoreUIController : UIControllerBase
 			}
 			int num5 = ((dailyMissionScoreCnf.DropList.Count > i) ? dailyMissionScoreCnf.DropList.get_Item(i) : (-1));
 			int num6 = -1;
-			if (GameStaticVar.gamePlayer._0024KeD())
+			if (GameStaticVar.gamePlayer._0024jjD())
 			{
 				num6 = ((dailyMissionScoreCnf.NoviceSpeedDropList.Count > i) ? dailyMissionScoreCnf.NoviceSpeedDropList.get_Item(i) : (-1));
 			}
 			bool flag2 = MissionUIController.CangetDailyMissionScore(num4);
-			bool flag3 = projectUPlayerContext.GamePlayer._0024Wtd(num4);
+			bool flag3 = projectUPlayerContext.GamePlayer._0024Gyd(num4);
 			flag |= flag2;
 			if (flag2 && i > num)
 			{
@@ -96,7 +96,7 @@ public class MissionDailyScoreUIController : UIControllerBase
 			m_itemCtrls.Add(missionDailyScoreItemUIController);
 			missionDailyScoreItemUIController.UpdateView(num3, num4, num5, num6);
 		}
-		m_curLightScore = projectUPlayerContext.GamePlayer._0024wtd();
+		m_curLightScore = projectUPlayerContext.GamePlayer._0024gyd();
 		if (_1)
 		{
 			m_lastLightScore = m_curLightScore;

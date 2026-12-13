@@ -373,7 +373,7 @@ public class CommonItemIconUIController : UIControllerBase
 			if (_1 is SoulItemInfo soulItemInfo)
 			{
 				int num = 0;
-				num = ((_1 != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024Ird(_1, soulItemInfo.InstanceId) : CustomizedCharacterUIUtility.GetSoulInlaidCharId(_1, soulItemInfo.InstanceId));
+				num = ((_1 != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024MVd(_1, soulItemInfo.InstanceId) : CustomizedCharacterUIUtility.GetSoulInlaidCharId(_1, soulItemInfo.InstanceId));
 				m_soulheroIcon.SetActiveSafely(_1: false);
 				if (num != 0)
 				{
@@ -391,7 +391,7 @@ public class CommonItemIconUIController : UIControllerBase
 		{
 			m_soulheroIcon.SetActiveSafely(_1: false);
 			int num2 = 0;
-			num2 = ((_1 != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024jrd(_1, _1.InstanceId) : CustomizedCharacterUIUtility.GetScrollInlaidCharId(_1, _1.InstanceId));
+			num2 = ((_1 != EquipSeparatorType.EquipSeparatorType_Unknow) ? GameStaticVar.gamePlayer._0024nVd(_1, _1.InstanceId) : CustomizedCharacterUIUtility.GetScrollInlaidCharId(_1, _1.InstanceId));
 			if (num2 > 0)
 			{
 				m_stateCtrl.SetToUIStateExtra("SoulEquiped", true);
@@ -601,7 +601,7 @@ public class CommonItemIconUIController : UIControllerBase
 				soulItemInfo = _1 as SoulItemInfo;
 				if (_1 is RewardSoulItemInfo)
 				{
-					soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<SoulItemInfo>(_1.InstanceId);
+					soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<SoulItemInfo>(_1.InstanceId);
 				}
 			}
 			if (soulItemInfo == null && SoulUIUtil.IsFixSoul(_1))

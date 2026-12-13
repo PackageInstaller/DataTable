@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Base.PeakArena;
 
 public static class PeakArenaSetupHelper
 {
-	public static bool _0024YRc(IEnumerable<int> _1, IEnumerable<int> _1, out int _1)
+	public static bool _0024Uwc(IEnumerable<int> _1, IEnumerable<int> _1, out int _1)
 	{
 		_1 = 0;
 		ConfigDataPeakArenaSetupInfo setupConfig = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaSetupInfo().FirstOrDefault().Value;

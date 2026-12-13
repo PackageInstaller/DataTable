@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorAttackableTarget
 {
-	void _0024ueC(DamageInfo _1);
+	void _0024qIC(DamageInfo _1);
 }

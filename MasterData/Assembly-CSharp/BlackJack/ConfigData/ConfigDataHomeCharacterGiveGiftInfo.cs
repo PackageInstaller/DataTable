@@ -178,7 +178,7 @@ public sealed class ConfigDataHomeCharacterGiveGiftInfo : IMessage<ConfigDataHom
 		}
 	}
 
-	public string LevelRewardsDesc => ConfigDataUtils._0024kGb(LevelRewardsDescStrKey);
+	public string LevelRewardsDesc => ConfigDataUtils._0024MGb(LevelRewardsDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeCharacterGiveGiftInfo()

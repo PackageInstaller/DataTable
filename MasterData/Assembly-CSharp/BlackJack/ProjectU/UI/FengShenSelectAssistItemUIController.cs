@@ -50,13 +50,13 @@ public class FengShenSelectAssistItemUIController : UIControllerBase
 	{
 		ShowInfo = _1;
 		m_headCtrl.SetHeroInfo(_1);
-		m_nameTxt.text = ConfigDataUtils._0024kGb(_1.m_confInfo.NameStrKey);
+		m_nameTxt.text = ConfigDataUtils._0024MGb(_1.m_confInfo.NameStrKey);
 		ConfigDataFengShenAssistInfo configDataFengShenAssistInfo = ConfigDataLoader.Instance.GetConfigDataFengShenAssistInfo(_1.m_confInfo.ID);
 		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ((configDataFengShenAssistInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(configDataFengShenAssistInfo.TrainingSkill));
 		if (configDataFengShenEffectGroupInfo != null)
 		{
-			m_skillNameTxt.text = ConfigDataUtils._0024kGb(configDataFengShenEffectGroupInfo.EffectNameStrKey);
-			m_skillDescTxt.text = ConfigDataUtils._0024kGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
+			m_skillNameTxt.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectNameStrKey);
+			m_skillDescTxt.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
 		}
 	}
 

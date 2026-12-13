@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IChasmNodeBase
 {
-	ConfigDataChasmNodeInfo _0024pCd();
+	ConfigDataChasmNodeInfo _0024rhd();
 
-	ChasmNodeType _0024PCd();
+	ChasmNodeType _0024Rhd();
 
-	int _0024qCd();
+	int _0024shd();
 
-	bool _0024QCd();
+	bool _0024Shd();
 
-	void _0024rCd(bool _1, DateTime _1);
+	void _0024thd(bool _1, DateTime _1);
 
-	DateTime _0024RCd();
+	DateTime _0024Thd();
 
-	bool _0024sCd();
+	bool _0024uhd();
 
-	DateTime? _0024SCd();
+	DateTime? _0024Uhd();
 
-	List<int> _0024tCd();
+	List<int> _0024vhd();
 
-	bool _0024TCd();
+	bool _0024Vhd();
 
-	DateTime? _0024uCd();
+	DateTime? _0024whd();
 }

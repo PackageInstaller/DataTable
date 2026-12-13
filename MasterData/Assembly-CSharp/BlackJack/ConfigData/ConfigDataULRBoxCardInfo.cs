@@ -176,7 +176,7 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 		}
 	}
 
-	public string NormalUnlockStr => ConfigDataUtils._0024kGb(NormalUnlockStrKey);
+	public string NormalUnlockStr => ConfigDataUtils._0024MGb(NormalUnlockStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -191,7 +191,7 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -206,7 +206,7 @@ public sealed class ConfigDataULRBoxCardInfo : IMessage<ConfigDataULRBoxCardInfo
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataULRBoxCardInfo()

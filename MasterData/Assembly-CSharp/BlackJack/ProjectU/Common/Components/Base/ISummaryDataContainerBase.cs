@@ -5,47 +5,47 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISummaryDataContainerBase
 {
-	void _0024aTe(string _1);
+	void _0024uZe(string _1);
 
-	void _0024ATe(string _1);
+	void _0024UZe(string _1);
 
-	void _0024bTe(int _1);
+	void _0024vZe(int _1);
 
-	void _0024BTe(long _1);
+	void _0024VZe(long _1);
 
-	void _0024cTe(long _1);
+	void _0024wZe(long _1);
 
-	void _0024CTe(DateTime _1);
+	void _0024WZe(DateTime _1);
 
-	void _0024dTe(int _1);
+	void _0024xZe(int _1);
 
-	void _0024DTe(string _1);
+	void _0024XZe(string _1);
 
-	void _0024eTe(int _1);
+	void _0024yZe(int _1);
 
-	void _0024ETe(int _1);
+	void _0024YZe(int _1);
 
-	void _0024fTe(int _1);
+	void _0024zZe(int _1);
 
-	void _0024FTe(int _1);
+	void _0024ZZe(int _1);
 
-	void _0024gTe(PeakArenaFlag _1);
+	void _0024aaE(PeakArenaFlag _1);
 
-	void _0024GTe(PeakArenaFlag _1);
+	void _0024AaE(PeakArenaFlag _1);
 
-	UserSummary _0024hTe();
+	UserSummary _0024baE();
 
-	void _0024HTe(UserSummary _1);
+	void _0024BaE(UserSummary _1);
 
-	void _0024iTe(Dictionary<int, int> _1);
+	void _0024caE(Dictionary<int, int> _1);
 
-	void _0024ITe(int _1, int _1);
+	void _0024CaE(int _1, int _1);
 
-	void _0024jTe(int _1);
+	void _0024daE(int _1);
 
-	int _0024JTe();
+	int _0024DaE();
 
-	void _0024LaD(UserSummary _1);
+	void _0024jfD(UserSummary _1);
 
-	void _0024kTe(CharacterShowSwitchType _1, bool _1);
+	void _0024eaE(CharacterShowSwitchType _1, bool _1);
 }

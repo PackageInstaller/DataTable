@@ -12,101 +12,101 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorInfo
 {
-	private readonly List<BufFuncType> _0024wzA = new List<BufFuncType>
+	private readonly List<BufFuncType> _0024Rbb = new List<BufFuncType>
 	{
 		BufFuncType.BufFuncType_CanGuardAttack,
 		BufFuncType.BufFuncType_PassiveGuardAttack
 	};
 
 	[CompilerGenerated]
-	private bool _0024WzA;
+	private bool _0024sbb;
 
 	[CompilerGenerated]
-	private int _0024xzA;
+	private int _0024Sbb;
 
 	[CompilerGenerated]
-	private int _0024XzA;
+	private int _0024tbb;
 
 	[CompilerGenerated]
-	private int _0024yzA;
+	private int _0024Tbb;
 
 	[CompilerGenerated]
-	private int _0024YzA;
+	private int _0024ubb;
 
 	[CompilerGenerated]
-	private ConfigDataCharacterInfo _0024zzA;
+	private ConfigDataCharacterInfo _0024Ubb;
 
 	[CompilerGenerated]
-	private BattleActorChar _0024ZzA;
+	private BattleActorChar _0024vbb;
 
 	[CompilerGenerated]
-	private BattleTeamType _0024aZA;
+	private BattleTeamType _0024Vbb;
 
 	[CompilerGenerated]
-	private MoveType _0024AZA;
+	private MoveType _0024wbb;
 
 	[CompilerGenerated]
-	private int _0024bZA;
+	private int _0024Wbb;
 
 	[CompilerGenerated]
-	private ControllerId _0024BZA;
+	private ControllerId _0024xbb;
 
 	[CompilerGenerated]
-	private ActorSign _0024cZA;
+	private ActorSign _0024Xbb;
 
 	[CompilerGenerated]
-	private string _0024CZA;
+	private string _0024ybb;
 
 	[CompilerGenerated]
-	private int _0024dZA;
+	private int _0024Ybb;
 
 	[CompilerGenerated]
-	private Grid2D _0024DZA;
+	private Grid2D _0024zbb;
 
 	[CompilerGenerated]
-	private Grid2D _0024eZA;
+	private Grid2D _0024Zbb;
 
 	[CompilerGenerated]
-	private Vector3 _0024EZA;
+	private Vector3 _0024aBb;
 
 	[CompilerGenerated]
-	private int _0024fZA;
+	private int _0024ABb;
 
 	[CompilerGenerated]
-	private int _0024FZA;
+	private int _0024bBb;
 
 	[CompilerGenerated]
-	private int _0024gZA;
+	private int _0024BBb;
 
 	[CompilerGenerated]
-	private int _0024GZA;
+	private int _0024cBb;
 
 	[CompilerGenerated]
-	private int _0024hZA;
+	private int _0024CBb;
 
 	[CompilerGenerated]
-	private int _0024HZA;
+	private int _0024dBb;
 
 	[CompilerGenerated]
-	private int _0024iZA;
+	private int _0024DBb;
 
 	[CompilerGenerated]
-	private int _0024IZA;
+	private int _0024eBb;
 
 	[CompilerGenerated]
-	private int _0024jZA;
+	private int _0024EBb;
 
 	[CompilerGenerated]
-	private int _0024JZA;
+	private int _0024fBb;
 
 	[CompilerGenerated]
-	private int _0024kZA;
+	private int _0024FBb;
 
 	[CompilerGenerated]
-	private List<Buf> _0024KZA;
+	private List<Buf> _0024gBb;
 
 	[CompilerGenerated]
-	private ActorSkillNormalAttackBase _0024lZA;
+	private ActorSkillNormalAttackBase _0024GBb;
 
 	public List<SkillWrap> PositiveSkills = new List<SkillWrap>();
 
@@ -116,27 +116,27 @@ public class BattleActorInfo
 
 	public int m_tempSkillUseCnt;
 
-	private SkillWrap _0024LZA;
+	private SkillWrap _0024hBb;
 
-	private ConfigDataCharacterShowInfo _0024mZA;
+	private ConfigDataCharacterShowInfo _0024HBb;
 
-	private ConfigDataCharacterShowInfo _0024MZA;
+	private ConfigDataCharacterShowInfo _0024iBb;
 
-	private Action<int, SkillTypeEnum, int, bool> _0024nZA;
+	private Action<int, SkillTypeEnum, int, bool> _0024IBb;
 
-	private Action<int, SkillTypeEnum, int, int> _0024NZA;
+	private Action<int, SkillTypeEnum, int, int> _0024jBb;
 
 	public bool IsVisible
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024WzA;
+			return _0024sbb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WzA = value;
+			_0024sbb = value;
 		}
 	}
 
@@ -145,12 +145,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xzA;
+			return _0024Sbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024xzA = value;
+			_0024Sbb = value;
 		}
 	}
 
@@ -159,12 +159,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XzA;
+			return _0024tbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024XzA = value;
+			_0024tbb = value;
 		}
 	}
 
@@ -173,12 +173,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yzA;
+			return _0024Tbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024yzA = value;
+			_0024Tbb = value;
 		}
 	}
 
@@ -187,12 +187,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YzA;
+			return _0024ubb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024YzA = value;
+			_0024ubb = value;
 		}
 	}
 
@@ -201,12 +201,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zzA;
+			return _0024Ubb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024zzA = value;
+			_0024Ubb = value;
 		}
 	}
 
@@ -214,11 +214,11 @@ public class BattleActorInfo
 	{
 		get
 		{
-			if (_0024MZA != null)
+			if (_0024iBb != null)
 			{
-				return _0024MZA;
+				return _0024iBb;
 			}
-			return _0024mZA;
+			return _0024HBb;
 		}
 	}
 
@@ -227,12 +227,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZzA;
+			return _0024vbb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZzA = value;
+			_0024vbb = value;
 		}
 	}
 
@@ -241,12 +241,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aZA;
+			return _0024Vbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024aZA = value;
+			_0024Vbb = value;
 		}
 	}
 
@@ -255,12 +255,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AZA;
+			return _0024wbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024AZA = value;
+			_0024wbb = value;
 		}
 	}
 
@@ -269,12 +269,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bZA;
+			return _0024Wbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024bZA = value;
+			_0024Wbb = value;
 		}
 	}
 
@@ -283,12 +283,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BZA;
+			return _0024xbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024BZA = value;
+			_0024xbb = value;
 		}
 	}
 
@@ -297,12 +297,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cZA;
+			return _0024Xbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024cZA = value;
+			_0024Xbb = value;
 		}
 	}
 
@@ -311,12 +311,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CZA;
+			return _0024ybb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024CZA = value;
+			_0024ybb = value;
 		}
 	}
 
@@ -325,12 +325,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dZA;
+			return _0024Ybb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024dZA = value;
+			_0024Ybb = value;
 		}
 	}
 
@@ -339,12 +339,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DZA;
+			return _0024zbb;
 		}
 		[CompilerGenerated]
 		protected set
 		{
-			_0024DZA = value;
+			_0024zbb = value;
 		}
 	}
 
@@ -353,12 +353,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eZA;
+			return _0024Zbb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eZA = value;
+			_0024Zbb = value;
 		}
 	}
 
@@ -367,12 +367,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EZA;
+			return _0024aBb;
 		}
 		[CompilerGenerated]
 		internal set
 		{
-			_0024EZA = value;
+			_0024aBb = value;
 		}
 	}
 
@@ -381,12 +381,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fZA;
+			return _0024ABb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fZA = value;
+			_0024ABb = value;
 		}
 	}
 
@@ -395,12 +395,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FZA;
+			return _0024bBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FZA = value;
+			_0024bBb = value;
 		}
 	}
 
@@ -409,12 +409,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gZA;
+			return _0024BBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gZA = value;
+			_0024BBb = value;
 		}
 	}
 
@@ -423,12 +423,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GZA;
+			return _0024cBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GZA = value;
+			_0024cBb = value;
 		}
 	}
 
@@ -437,12 +437,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hZA;
+			return _0024CBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hZA = value;
+			_0024CBb = value;
 		}
 	}
 
@@ -451,12 +451,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HZA;
+			return _0024dBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HZA = value;
+			_0024dBb = value;
 		}
 	}
 
@@ -465,12 +465,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iZA;
+			return _0024DBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iZA = value;
+			_0024DBb = value;
 		}
 	}
 
@@ -479,12 +479,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IZA;
+			return _0024eBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IZA = value;
+			_0024eBb = value;
 		}
 	}
 
@@ -493,12 +493,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jZA;
+			return _0024EBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jZA = value;
+			_0024EBb = value;
 		}
 	}
 
@@ -507,12 +507,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JZA;
+			return _0024fBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JZA = value;
+			_0024fBb = value;
 		}
 	}
 
@@ -521,12 +521,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kZA;
+			return _0024FBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kZA = value;
+			_0024FBb = value;
 		}
 	}
 
@@ -535,12 +535,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KZA;
+			return _0024gBb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KZA = value;
+			_0024gBb = value;
 		}
 	}
 
@@ -549,12 +549,12 @@ public class BattleActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lZA;
+			return _0024GBb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024lZA = value;
+			_0024GBb = value;
 		}
 	}
 
@@ -564,7 +564,7 @@ public class BattleActorInfo
 		{
 			if (NormalSkill != null)
 			{
-				return NormalSkill._0024AoC();
+				return NormalSkill._0024XsC();
 			}
 			return -1;
 		}
@@ -588,22 +588,22 @@ public class BattleActorInfo
 		get
 		{
 			m_tempSkillUseCnt = 0;
-			BattleActor._0024kdC(out var , out m_tempSkillUseCnt, out var _2);
-			if ( != null && (_0024LZA == null || _0024LZA.SkillId != ._0024AoC()))
+			BattleActor._0024FHC(out var , out m_tempSkillUseCnt, out var _2);
+			if ( != null && (_0024hBb == null || _0024hBb.SkillId != ._0024XsC()))
 			{
-				_0024LZA = new SkillWrap(._0024AoC(), );
+				_0024hBb = new SkillWrap(._0024XsC(), );
 			}
-			if (_2 != null && (_0024LZA == null || _0024LZA.SkillId != _2._0024AoC()))
+			if (_2 != null && (_0024hBb == null || _0024hBb.SkillId != _2._0024XsC()))
 			{
-				_0024LZA = new SkillWrap(_2._0024AoC(), _2);
+				_0024hBb = new SkillWrap(_2._0024XsC(), _2);
 			}
-			return _0024LZA;
+			return _0024hBb;
 		}
 	}
 
-	public bool IsNeedExtraAction => BattleActor._0024mbC();
+	public bool IsNeedExtraAction => BattleActor._0024iFC();
 
-	public bool IsNeedExtraMove => BattleActor._0024MbC();
+	public bool IsNeedExtraMove => BattleActor._0024IFC();
 
 	public bool IsHaveSkill
 	{
@@ -625,15 +625,15 @@ public class BattleActorInfo
 		}
 	}
 
-	public CareerType CareerType => BattleActor._0024ibC();
+	public CareerType CareerType => BattleActor._0024eFC();
 
-	public void _0024Etb(BattleActorChar _1, int _1 = 0)
+	public void _0024jtb(BattleActorChar _1, int _1 = 0)
 	{
 		BattleActor = _1;
-		CharacterId = BattleActor._0024QeC();
-		WeaponGradeId = _1._0024wDC();
-		CharacterShowId = _1._0024ReC();
-		Name = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharacterId).NameStrKey);
+		CharacterId = BattleActor._0024MIC();
+		WeaponGradeId = _1._0024RiC();
+		CharacterShowId = _1._0024NIC();
+		Name = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharacterId).NameStrKey);
 		CharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharacterId);
 		if (_1 > 0)
 		{
@@ -643,18 +643,18 @@ public class BattleActorInfo
 		{
 			CharacterShowId = CharacterInfo.CharacterShowId;
 		}
-		_0024mZA = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(CharacterShowId);
-		_0024MZA = null;
-		_0024Ftb(_1: true, ActorSign.ActorSign_Unknow, _1: true);
+		_0024HBb = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(CharacterShowId);
+		_0024iBb = null;
+		_0024ktb(_1: true, ActorSign.ActorSign_Unknow, _1: true);
 		bool? flag = null;
-		if (TeamUtility.IsHostCamp(ActorId) && (_0024utb(SceneActorType.Facility) || _0024utb(SceneActorType.GroundBuff)))
+		if (TeamUtility.IsHostCamp(ActorId) && (_0024Ytb(SceneActorType.Facility) || _0024Ytb(SceneActorType.GroundBuff)))
 		{
 			flag = true;
 		}
-		_0024uTb(flag);
+		_0024YTb(flag);
 	}
 
-	public void _0024ftb()
+	public void _0024Jtb()
 	{
 		if (Bufs != null)
 		{
@@ -672,52 +672,52 @@ public class BattleActorInfo
 		{
 			PrePositiveSkills.Clear();
 		}
-		_0024LZA = null;
+		_0024hBb = null;
 	}
 
-	public void _0024Ftb(bool _1 = true, ActorSign _1 = ActorSign.ActorSign_Unknow, bool _1 = false, bool _1 = true)
+	public void _0024ktb(bool _1 = true, ActorSign _1 = ActorSign.ActorSign_Unknow, bool _1 = false, bool _1 = true)
 	{
 		if (BattleActor == null)
 		{
 			return;
 		}
-		ActorId = BattleActor._0024EbC();
-		Level = BattleActor._0024fbC();
-		ActorSign = ((_1 != ActorSign.ActorSign_Unknow) ? _1 : BattleActor._0024gbC());
+		ActorId = BattleActor._0024AFC();
+		Level = BattleActor._0024bFC();
+		ActorSign = ((_1 != ActorSign.ActorSign_Unknow) ? _1 : BattleActor._0024cFC());
 		if (_1)
 		{
 			if (_1)
 			{
-				Hp = BattleActor._0024fBC();
-				Shield = BattleActor._0024cfC();
-				RiderShi = ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(BattleActor._0024QeC());
+				Hp = BattleActor._0024bgC();
+				Shield = BattleActor._0024yjC();
+				RiderShi = ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(BattleActor._0024MIC());
 			}
 			else
 			{
 				Hp = BattleActor.GetCurrHp();
-				Shield = BattleActor._0024BfC();
-				RiderShi = BattleActor._0024GFC();
+				Shield = BattleActor._0024XjC();
+				RiderShi = BattleActor._0024dkC();
 			}
-			MaxHp = BattleActor._0024dBC();
-			MaxShield = BattleActor._0024dfC();
-			ShieldLifeTime = BattleActor._0024EfC();
+			MaxHp = BattleActor._0024zFC();
+			MaxShield = BattleActor._0024zjC();
+			ShieldLifeTime = BattleActor._0024AJC();
 		}
 		MoveType = BattleActor._0024jI();
-		_0024ytb(BattleActor._0024uBC());
-		foreach (ActorBufBase item2 in BattleActor._0024uBC())
+		_0024CTb(BattleActor._0024PgC());
+		foreach (ActorBufBase item2 in BattleActor._0024PgC())
 		{
-			_0024xtb(item2._0024WK(), item2._0024wK(), item2._0024xK(), item2._0024Fl());
+			_0024BTb(item2._0024WK(), item2._0024wK(), item2._0024xK(), item2._0024Fl());
 		}
-		_0024Itb(_1);
-		TeamType = BattleActor._0024kbC();
-		TeamId = BattleActor._0024JbC();
-		ControllerId = BattleActor._0024yfC();
-		NormalSkill = BattleActor._0024UeC();
+		_0024ntb(_1);
+		TeamType = BattleActor._0024gFC();
+		TeamId = BattleActor._0024FFC();
+		ControllerId = BattleActor._0024UJC();
+		NormalSkill = BattleActor._0024QIC();
 		PositiveSkills.Clear();
-		foreach (ActorSkillBase item3 in BattleActor._0024JCC())
+		foreach (ActorSkillBase item3 in BattleActor._0024fhC())
 		{
-			int num = item3._0024AoC();
-			if (NormalSkill != null && NormalSkill._0024AoC() == num)
+			int num = item3._0024XsC();
+			if (NormalSkill != null && NormalSkill._0024XsC() == num)
 			{
 				continue;
 			}
@@ -756,54 +756,54 @@ public class BattleActorInfo
 				}
 			}
 		}
-		BattleActor._0024kdC(out var _, out var _, out var _4);
+		BattleActor._0024FHC(out var _, out var _, out var _4);
 		PassiveSkills.Clear();
-		foreach (ActorPassiveSkill item4 in BattleActor._0024ydC())
+		foreach (ActorPassiveSkill item4 in BattleActor._0024THC())
 		{
 			if (item4 != _4)
 			{
-				SkillWrap item = new SkillWrap(item4._0024AoC(), item4);
+				SkillWrap item = new SkillWrap(item4._0024XsC(), item4);
 				PassiveSkills.Add(item);
 			}
 		}
-		_0024LZA = null;
-		_0024jTb();
+		_0024hBb = null;
+		_0024NTb();
 	}
 
-	public void _0024gtb(bool _1 = true)
+	public void _0024Ktb(bool _1 = true)
 	{
 		if (BattleActor == null)
 		{
 			return;
 		}
-		Location = BattleActor._0024pbC();
+		Location = BattleActor._0024lFC();
 		if (_1)
 		{
-			RawLocation = BattleActor._0024pbC();
+			RawLocation = BattleActor._0024lFC();
 		}
-		_0024ytb(BattleActor._0024uBC());
-		foreach (ActorBufBase item in BattleActor._0024uBC())
+		_0024CTb(BattleActor._0024PgC());
+		foreach (ActorBufBase item in BattleActor._0024PgC())
 		{
-			_0024xtb(item._0024WK(), item._0024wK(), item._0024xK(), item._0024Fl());
+			_0024BTb(item._0024WK(), item._0024wK(), item._0024xK(), item._0024Fl());
 		}
 	}
 
-	public void _0024Gtb()
+	public void _0024ltb()
 	{
 		BuffStoreValue storeValue = default;
 		foreach (Buf buf in Bufs)
 		{
-			if (!(BattleActor._0024TBC(buf.BufInstanceId) is IActorBufStoreValueForShow actorBufStoreValueForShow))
+			if (!(BattleActor._0024pgC(buf.BufInstanceId) is IActorBufStoreValueForShow actorBufStoreValueForShow))
 			{
 				continue;
 			}
-			int num = actorBufStoreValueForShow._0024EiC();
+			int num = actorBufStoreValueForShow._0024bMC();
 			IActorBufStoreValue actorBufStoreValue = null;
 			foreach (Buf buf2 in Bufs)
 			{
 				if (num == buf2.BufId)
 				{
-					actorBufStoreValue = BattleActor._0024TBC(buf2.BufInstanceId) as IActorBufStoreValue;
+					actorBufStoreValue = BattleActor._0024pgC(buf2.BufInstanceId) as IActorBufStoreValue;
 					break;
 				}
 			}
@@ -813,22 +813,22 @@ public class BattleActorInfo
 				continue;
 			}
 			storeValue.m_isStoreValue = true;
-			storeValue.m_storeValue1 = actorBufStoreValue._0024rHC().m_storeValue1;
-			storeValue.m_storeValue2 = actorBufStoreValue._0024rHC().m_storeValue2;
-			storeValue.m_storeValue3 = actorBufStoreValue._0024rHC().m_storeValue3;
-			storeValue.m_storeValue4 = actorBufStoreValue._0024rHC().m_storeValue4;
-			storeValue.m_storeValue5 = actorBufStoreValue._0024rHC().m_storeValue5;
+			storeValue.m_storeValue1 = actorBufStoreValue._0024NmC().m_storeValue1;
+			storeValue.m_storeValue2 = actorBufStoreValue._0024NmC().m_storeValue2;
+			storeValue.m_storeValue3 = actorBufStoreValue._0024NmC().m_storeValue3;
+			storeValue.m_storeValue4 = actorBufStoreValue._0024NmC().m_storeValue4;
+			storeValue.m_storeValue5 = actorBufStoreValue._0024NmC().m_storeValue5;
 			buf.StoreValue = storeValue;
 		}
 	}
 
-	public void _0024htb(int _1, int _1, int _1, int _1)
+	public void _0024Ltb(int _1, int _1, int _1, int _1)
 	{
 		if (BattleActor != null)
 		{
 			Hp = _1;
 			MaxHp = _1;
-			if (BattleActor._0024ZEC())
+			if (BattleActor._0024VjC())
 			{
 				Shield = _1;
 				MaxShield = _1;
@@ -836,45 +836,45 @@ public class BattleActorInfo
 		}
 	}
 
-	public void _0024Htb(int? _1)
+	public void _0024mtb(int? _1)
 	{
-		if (BattleActor != null && BattleActor._0024ZEC())
+		if (BattleActor != null && BattleActor._0024VjC())
 		{
 			if (!_1.HasValue)
 			{
-				Shield = BattleActor._0024BfC();
+				Shield = BattleActor._0024XjC();
 			}
 			else
 			{
 				Shield = _1.Value;
 			}
-			MaxShield = BattleActor._0024dfC();
-			ShieldLifeTime = BattleActor._0024EfC();
+			MaxShield = BattleActor._0024zjC();
+			ShieldLifeTime = BattleActor._0024AJC();
 		}
 	}
 
-	public void _0024itb(int _1)
+	public void _0024Mtb(int _1)
 	{
 		if (BattleActor != null)
 		{
 			RiderShi += _1;
-			RiderShi = Mathf.Clamp(RiderShi, 0, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(BattleActor._0024QeC()));
+			RiderShi = Mathf.Clamp(RiderShi, 0, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(BattleActor._0024MIC()));
 		}
 	}
 
-	public void _0024Itb(bool _1 = true)
+	public void _0024ntb(bool _1 = true)
 	{
 		if (BattleActor != null)
 		{
-			Location = BattleActor._0024pbC();
+			Location = BattleActor._0024lFC();
 			if (_1)
 			{
-				RawLocation = BattleActor._0024pbC();
+				RawLocation = BattleActor._0024lFC();
 			}
 		}
 	}
 
-	public void _0024jtb(Grid2D? _1)
+	public void _0024Ntb(Grid2D? _1)
 	{
 		if (_1.HasValue)
 		{
@@ -883,62 +883,62 @@ public class BattleActorInfo
 		Location = RawLocation;
 	}
 
-	public void _0024Jtb()
+	public void _0024otb()
 	{
 		RawLocation = Location;
 	}
 
-	public int _0024ktb()
+	public int _0024Otb()
 	{
-		return Math.Max(0, BattleActor._0024eEC()) / 1000;
+		return Math.Max(0, BattleActor._0024ajC()) / 1000;
 	}
 
-	public int _0024Ktb()
+	public int _0024ptb()
 	{
-		return (int)(long)BattleActor._0024WAC();
+		return (int)(long)BattleActor._0024SfC();
 	}
 
-	public int _0024ltb()
+	public int _0024Ptb()
 	{
-		return (int)(long)BattleActor._0024XAC();
+		return (int)(long)BattleActor._0024TfC();
 	}
 
-	public void _0024Ltb(int _1)
+	public void _0024qtb(int _1)
 	{
-		_0024MZA = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1);
+		_0024iBb = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1);
 	}
 
-	public void _0024mtb()
+	public void _0024Qtb()
 	{
-		_0024MZA = null;
+		_0024iBb = null;
 	}
 
-	public bool _0024Mtb()
+	public bool _0024rtb()
 	{
-		return BattleActor._0024ZEC();
+		return BattleActor._0024VjC();
 	}
 
-	public bool _0024ntb()
+	public bool _0024Rtb()
 	{
-		if (BattleActor._0024ZEC())
+		if (BattleActor._0024VjC())
 		{
 			return Shield > 0;
 		}
 		return false;
 	}
 
-	public bool _0024Ntb(BattleActorInfo _1)
+	public bool _0024stb(BattleActorInfo _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		return BattleTeamTypeRelationship._0024FyA(BattleActor, _1.BattleActor);
+		return BattleTeamTypeRelationship._0024hyA(BattleActor, _1.BattleActor);
 	}
 
-	public bool _0024otb(BattleGrid _1)
+	public bool _0024Stb(BattleGrid _1)
 	{
-		ConfigDataBattleGridTypeInfo configDataBattleGridTypeInfo = ConfigDataLoader.Instance.GetConfigDataBattleGridTypeInfo((int)_1._0024BH());
+		ConfigDataBattleGridTypeInfo configDataBattleGridTypeInfo = ConfigDataLoader.Instance.GetConfigDataBattleGridTypeInfo((int)_1._0024cH());
 		if (BattleActor._0024lI())
 		{
 			return (configDataBattleGridTypeInfo.GridStayFlags & 1) != 0;
@@ -950,28 +950,28 @@ public class BattleActorInfo
 		return false;
 	}
 
-	public bool _0024Otb()
+	public bool _0024ttb()
 	{
-		return Singleton<BattleManager>.Instance.mainBattle._0024YtC(BattleActor);
+		return Singleton<BattleManager>.Instance.mainBattle._0024byC(BattleActor);
 	}
 
-	public bool _0024ptb()
+	public bool _0024Ttb()
 	{
-		return Singleton<BattleManager>.Instance.mainBattle._0024ztC(BattleActor);
+		return Singleton<BattleManager>.Instance.mainBattle._0024ByC(BattleActor);
 	}
 
-	public bool _0024Ptb()
+	public bool _0024utb()
 	{
-		return Singleton<BattleManager>.Instance.mainBattle._0024aWA(BattleActor);
+		return Singleton<BattleManager>.Instance.mainBattle._0024BWA(BattleActor);
 	}
 
-	public bool _0024qtb()
+	public bool _0024Utb()
 	{
 		if (TeamUtility.IsFriendTeamActorId(ActorId))
 		{
 			return false;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 		if (configDataBattleSceneInfo != null)
 		{
 			foreach (ConfigDataWinCondAndGroupInfo attackWinCondGroup in configDataBattleSceneInfo.AttackWinCondGroups)
@@ -988,13 +988,13 @@ public class BattleActorInfo
 		return false;
 	}
 
-	public bool _0024Qtb()
+	public bool _0024vtb()
 	{
 		if (!TeamUtility.IsFriendTeamActorId(ActorId))
 		{
 			return false;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 		if (configDataBattleSceneInfo != null)
 		{
 			foreach (ConfigDataWinCondAndGroupInfo defendWinCondGroup in configDataBattleSceneInfo.DefendWinCondGroups)
@@ -1011,39 +1011,39 @@ public class BattleActorInfo
 		return false;
 	}
 
-	public bool _0024rtb()
+	public bool _0024Vtb()
 	{
-		if (BattleActor._0024LbC())
+		if (BattleActor._0024HFC())
 		{
-			return !BattleActor._0024qeC();
+			return !BattleActor._0024LIC();
 		}
 		return false;
 	}
 
-	public bool _0024Rtb()
+	public bool _0024wtb()
 	{
-		return BattleActor._0024DCC();
+		return BattleActor._0024zGC();
 	}
 
-	public bool _0024stb()
+	public bool _0024Wtb()
 	{
-		return BattleActor._0024PEC();
+		return BattleActor._0024LjC();
 	}
 
-	public bool _0024Stb()
+	public bool _0024xtb()
 	{
 		if (BattleActor == null)
 		{
 			return false;
 		}
-		if (BattleActor._0024KbC() is BattleTeamPlayer battleTeamPlayer)
+		if (BattleActor._0024GFC() is BattleTeamPlayer battleTeamPlayer)
 		{
-			return battleTeamPlayer._0024NIA();
+			return battleTeamPlayer._0024JIA();
 		}
 		return false;
 	}
 
-	public bool _0024ttb(int _1)
+	public bool _0024Xtb(int _1)
 	{
 		foreach (SkillWrap positiveSkill in PositiveSkills)
 		{
@@ -1055,7 +1055,7 @@ public class BattleActorInfo
 		return false;
 	}
 
-	public SceneActorType _0024Ttb()
+	public SceneActorType _0024ytb()
 	{
 		if (BattleActor is BattleActorFacilitie)
 		{
@@ -1072,12 +1072,12 @@ public class BattleActorInfo
 		return SceneActorType.Character;
 	}
 
-	public bool _0024utb(SceneActorType _1)
+	public bool _0024Ytb(SceneActorType _1)
 	{
-		return (_1 & _0024Ttb()) != 0;
+		return (_1 & _0024ytb()) != 0;
 	}
 
-	public bool _0024Utb()
+	public bool _0024ztb()
 	{
 		if (BattleActor is BattleActorPlayer battleActorPlayer)
 		{
@@ -1086,17 +1086,17 @@ public class BattleActorInfo
 		return false;
 	}
 
-	public bool _0024vtb()
+	public bool _0024Ztb()
 	{
 		return BattleActor is BattleActorHuanShou;
 	}
 
-	public bool _0024Vtb()
+	public bool _0024aTb()
 	{
 		return BattleActor is BattleActorSouShenMonsterRefiner;
 	}
 
-	public void _0024wtb(int _1, bool _1, bool _1)
+	public void _0024ATb(int _1, bool _1, bool _1)
 	{
 		int _5;
 		if (_1)
@@ -1127,7 +1127,7 @@ public class BattleActorInfo
 		}
 	}
 
-	public Buf _0024Wtb(int _1)
+	public Buf _0024bTb(int _1)
 	{
 		if (Bufs == null)
 		{
@@ -1145,13 +1145,13 @@ public class BattleActorInfo
 		return result;
 	}
 
-	public void _0024xtb(int _1, int _1, int _1, int _1)
+	public void _0024BTb(int _1, int _1, int _1, int _1)
 	{
 		if (Bufs == null)
 		{
 			Bufs = new List<Buf>();
 		}
-		Buf buf = _0024Wtb(_1);
+		Buf buf = _0024bTb(_1);
 		if (buf == null)
 		{
 			buf = new Buf(_1, _1);
@@ -1161,20 +1161,20 @@ public class BattleActorInfo
 		buf.LifeTime = _1;
 	}
 
-	public void _0024Xtb(int _1)
+	public void _0024cTb(int _1)
 	{
 		if (Bufs == null)
 		{
 			Bufs = new List<Buf>();
 		}
-		Buf buf = _0024Wtb(_1);
+		Buf buf = _0024bTb(_1);
 		if (buf != null)
 		{
 			Bufs.Remove(buf);
 		}
 	}
 
-	public void _0024ytb(IEnumerable<ActorBufBase> _1)
+	public void _0024CTb(IEnumerable<ActorBufBase> _1)
 	{
 		if (Bufs == null)
 		{
@@ -1193,38 +1193,38 @@ public class BattleActorInfo
 			}
 			if (!flag)
 			{
-				_0024Xtb(Bufs.get_Item(num).BufInstanceId);
+				_0024cTb(Bufs.get_Item(num).BufInstanceId);
 			}
 		}
 	}
 
-	public bool _0024Ytb(BattleActorInfo _1)
+	public bool _0024dTb(BattleActorInfo _1)
 	{
-		return BattleActor._0024BCC(_1.BattleActor);
+		return BattleActor._0024xGC(_1.BattleActor);
 	}
 
-	public bool _0024ztb(BattleActorInfo _1)
+	public bool _0024DTb(BattleActorInfo _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		return BattleActor._0024cCC(_1.BattleActor);
+		return BattleActor._0024XGC(_1.BattleActor);
 	}
 
-	public bool _0024Ztb()
+	public bool _0024eTb()
 	{
-		return _0024aTb(FightLogicFlag.FightLogicFlag_BanCommonSkill);
+		return _0024ETb(FightLogicFlag.FightLogicFlag_BanCommonSkill);
 	}
 
-	public bool _0024aTb(FightLogicFlag _1)
+	public bool _0024ETb(FightLogicFlag _1)
 	{
 		bool result = false;
 		if (Bufs != null)
 		{
 			foreach (Buf buf in Bufs)
 			{
-				if (BattleHelper._0024BUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId), _1))
+				if (BattleHelper._0024gUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId), _1))
 				{
 					result = true;
 					break;
@@ -1234,7 +1234,7 @@ public class BattleActorInfo
 		return result;
 	}
 
-	public List<ConfigDataActorBufInfo> _0024ATb(FightLogicFlag _1)
+	public List<ConfigDataActorBufInfo> _0024fTb(FightLogicFlag _1)
 	{
 		List<ConfigDataActorBufInfo> list = null;
 		if (Bufs != null)
@@ -1242,7 +1242,7 @@ public class BattleActorInfo
 			foreach (Buf buf in Bufs)
 			{
 				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId);
-				if (BattleHelper._0024BUb(configDataActorBufInfo, _1))
+				if (BattleHelper._0024gUb(configDataActorBufInfo, _1))
 				{
 					if (list == null)
 					{
@@ -1255,14 +1255,14 @@ public class BattleActorInfo
 		return list;
 	}
 
-	public bool _0024bTb(BufFuncType _1)
+	public bool _0024FTb(BufFuncType _1)
 	{
 		bool flag = false;
 		if (Bufs != null)
 		{
 			foreach (Buf buf in Bufs)
 			{
-				flag = BattleHelper._0024cUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId), _1);
+				flag = BattleHelper._0024GUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId), _1);
 				if (flag)
 				{
 					break;
@@ -1273,7 +1273,7 @@ public class BattleActorInfo
 	}
 
 	[CanBeNull]
-	public List<ConfigDataActorBufInfo> _0024BTb(BufFuncType _1)
+	public List<ConfigDataActorBufInfo> _0024gTb(BufFuncType _1)
 	{
 		List<ConfigDataActorBufInfo> list = null;
 		if (Bufs != null)
@@ -1281,7 +1281,7 @@ public class BattleActorInfo
 			foreach (Buf buf in Bufs)
 			{
 				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(buf.BufId);
-				if (BattleHelper._0024cUb(configDataActorBufInfo, _1))
+				if (BattleHelper._0024GUb(configDataActorBufInfo, _1))
 				{
 					if (list == null)
 					{
@@ -1294,46 +1294,46 @@ public class BattleActorInfo
 		return list;
 	}
 
-	public List<ActorBufBase> _0024cTb()
+	public List<ActorBufBase> _0024GTb()
 	{
 		List<ActorBufBase> list = new List<ActorBufBase>();
-		IEnumerable<ActorBufBase> collection = _0024CTb(FightLogicFlag.FightLogicFlag_Stun);
+		IEnumerable<ActorBufBase> collection = _0024hTb(FightLogicFlag.FightLogicFlag_Stun);
 		list.AddRange(collection);
-		collection = _0024CTb(FightLogicFlag.FightLogicFlag_JinBi);
+		collection = _0024hTb(FightLogicFlag.FightLogicFlag_JinBi);
 		list.AddRange(collection);
 		return list;
 	}
 
-	private IEnumerable<ActorBufBase> _0024CTb(FightLogicFlag _1, bool _1 = true, List<BufCategory> _1 = null)
+	private IEnumerable<ActorBufBase> _0024hTb(FightLogicFlag _1, bool _1 = true, List<BufCategory> _1 = null)
 	{
 		if (BattleActor != null)
 		{
-			return BattleActor._0024acC(_1, _1, _1);
+			return BattleActor._0024VgC(_1, _1, _1);
 		}
 		return EnumerableEmptyRefs.EmptyBufLst;
 	}
 
-	private IEnumerable<ActorBufBase> _0024dTb(BufFuncType _1)
+	private IEnumerable<ActorBufBase> _0024HTb(BufFuncType _1)
 	{
 		if (BattleActor != null)
 		{
-			return BattleActor._0024wBC(_1);
+			return BattleActor._0024RgC(_1);
 		}
 		return EnumerableEmptyRefs.EmptyBufLst;
 	}
 
-	private IEnumerable<ActorBufBase> _0024DTb(List<BufFuncType> _1)
+	private IEnumerable<ActorBufBase> _0024iTb(List<BufFuncType> _1)
 	{
 		if (BattleActor != null)
 		{
-			return BattleActor._0024yBC(_1);
+			return BattleActor._0024TgC(_1);
 		}
 		return EnumerableEmptyRefs.EmptyBufLst;
 	}
 
-	public bool _0024eTb()
+	public bool _0024ITb()
 	{
-		foreach (ActorBufBase item in _0024DTb(_0024wzA))
+		foreach (ActorBufBase item in _0024iTb(_0024Rbb))
 		{
 			if (!item._0024Nl())
 			{
@@ -1343,9 +1343,9 @@ public class BattleActorInfo
 		return false;
 	}
 
-	public bool _0024ETb()
+	public bool _0024jTb()
 	{
-		foreach (ActorBufBase item in BattleActor._0024uBC())
+		foreach (ActorBufBase item in BattleActor._0024PgC())
 		{
 			if (item._0024Ul(FightLogicFlag.FightLogicFlag_Petrified))
 			{
@@ -1355,26 +1355,26 @@ public class BattleActorInfo
 		return false;
 	}
 
-	public bool _0024fTb(Grid2D _1)
+	public bool _0024JTb(Grid2D _1)
 	{
 		int _2;
-		return _0024FTb(NormalSkillId, _1, Grid2D.Null, out _2);
+		return _0024kTb(NormalSkillId, _1, Grid2D.Null, out _2);
 	}
 
-	public bool _0024FTb(int _1, Grid2D _1, Grid2D _1, out int _1, List<int> _1 = null)
+	public bool _0024kTb(int _1, Grid2D _1, Grid2D _1, out int _1, List<int> _1 = null)
 	{
 		_1 = 0;
-		if (!_0024iTb(_1, out _1, _1))
+		if (!_0024MTb(_1, out _1, _1))
 		{
 			return false;
 		}
-		if (!Singleton<BattleManager>.Instance.mainBattle._0024fWA(ControllerId, ActorId))
+		if (!Singleton<BattleManager>.Instance.mainBattle._0024GWA(ControllerId, ActorId))
 		{
 			Debug.LogError("Cant Open Ctx!");
 			return false;
 		}
 		bool flag = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1).GridSelectFormType == SkillFormType.SkillFormType_SingleGridOrSelf;
-		if (!((!_0024utb(SceneActorType.FaBaoActor)) ? GameStaticVar.playerContext.ManualActionCtxMakeCastSkill(ControllerId, ActorId, _1, BattleActor._0024pbC(), flag ? RawLocation : _1, _1, out _1, _1) : GameStaticVar.playerContext.ManualActionCtxMakeCastFaBaoSkill(ControllerId, ActorId, _1, _1, _1, out _1)))
+		if (!((!_0024Ytb(SceneActorType.FaBaoActor)) ? GameStaticVar.playerContext.ManualActionCtxMakeCastSkill(ControllerId, ActorId, _1, BattleActor._0024lFC(), flag ? RawLocation : _1, _1, out _1, _1) : GameStaticVar.playerContext.ManualActionCtxMakeCastFaBaoSkill(ControllerId, ActorId, _1, _1, _1, out _1)))
 		{
 			Debug.LogErrorFormat("Cast Skill Fail! Errcode {0}", _1);
 			return false;
@@ -1382,27 +1382,27 @@ public class BattleActorInfo
 		return true;
 	}
 
-	public CooperateAttackInfo _0024gTb()
+	public CooperateAttackInfo _0024KTb()
 	{
-		return BattleActor._0024bEC();
+		return BattleActor._0024xIC();
 	}
 
-	public bool _0024GTb()
+	public bool _0024lTb()
 	{
 		if (BattleActor != null)
 		{
-			return BattleActor._0024ufC();
+			return BattleActor._0024QJC();
 		}
 		Debug.LogErrorFormat("[ManualActionCtxOpen] BattleActor == null");
 		return false;
 	}
 
-	public List<BattleGrid> _0024hTb(Grid2D _1)
+	public List<BattleGrid> _0024LTb(Grid2D _1)
 	{
 		BattleActorChar battleActor = BattleActor;
 		if (battleActor != null)
 		{
-			if (_0024GTb())
+			if (_0024lTb())
 			{
 				return battleActor._0024Bj(_1).ToList();
 			}
@@ -1414,68 +1414,68 @@ public class BattleActorInfo
 		return null;
 	}
 
-	public bool _0024HTb(Grid2D _1)
+	public bool _0024mTb(Grid2D _1)
 	{
-		if (Singleton<BattleManager>.Instance.mainBattle._0024fWA(ControllerId, ActorId))
+		if (Singleton<BattleManager>.Instance.mainBattle._0024GWA(ControllerId, ActorId))
 		{
-			return Singleton<BattleManager>.Instance.mainBattle._0024GWA(ControllerId, ActorId, _1);
+			return Singleton<BattleManager>.Instance.mainBattle._0024iWA(ControllerId, ActorId, _1);
 		}
 		return false;
 	}
 
-	public bool _0024iTb(int _1, out int _1, List<int> _1 = null)
+	public bool _0024MTb(int _1, out int _1, List<int> _1 = null)
 	{
 		if (BattleAutoCastSkillManager.IsInAutoPlaying())
 		{
 			_1 = 0;
 			return true;
 		}
-		if (!BattleActor._0024AdC(_1, out _1, _1))
+		if (!BattleActor._0024whC(_1, out _1, _1))
 		{
 			return false;
 		}
-		return Singleton<BattleManager>.Instance.mainBattle._0024EWA(ControllerId, ActorId, out _1);
+		return Singleton<BattleManager>.Instance.mainBattle._0024gWA(ControllerId, ActorId, out _1);
 	}
 
-	public void _0024ITb()
+	public void _0024nTb()
 	{
 		if (BattleActor != null)
 		{
 			PhysicAttackValue = (int)(long)BattleActor.GetAttack();
-			PhysicDefendValue = (int)(long)BattleActor._0024WAC();
+			PhysicDefendValue = (int)(long)BattleActor._0024SfC();
 			MagicAttackValue = (int)(long)BattleActor.GetSpirit();
-			MagicDefendValue = (int)(long)BattleActor._0024XAC();
+			MagicDefendValue = (int)(long)BattleActor._0024TfC();
 		}
 	}
 
-	public void _0024jTb()
+	public void _0024NTb()
 	{
 		if (BattleActor != null)
 		{
-			ExtraHpBarCurIndex = BattleActor._0024FFC();
+			ExtraHpBarCurIndex = BattleActor._0024ckC();
 		}
 	}
 
-	public bool _0024JTb()
+	public bool _0024oTb()
 	{
-		if (!BattleActor._0024dFC())
+		if (!BattleActor._0024ZJC())
 		{
 			return false;
 		}
-		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(BattleActor._0024DFC());
+		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(BattleActor._0024akC());
 		if (configDataSelfBuildSectOrganInfo == null)
 		{
-			Debug.LogError($"organConfig==null OrganId:{BattleActor._0024DFC()}");
+			Debug.LogError($"organConfig==null OrganId:{BattleActor._0024akC()}");
 			return false;
 		}
 		return configDataSelfBuildSectOrganInfo.IsDynamicInvokeRange;
 	}
 
-	public string _0024kTb()
+	public string _0024OTb()
 	{
-		foreach (ActorBufBase item in BattleActor._0024wBC(BufFuncType.BufFuncType_PassiveGuardAttack))
+		foreach (ActorBufBase item in BattleActor._0024RgC(BufFuncType.BufFuncType_PassiveGuardAttack))
 		{
-			if (!item._0024CgC() || !(item is ActorBufPassiveGuardAttack actorBufPassiveGuardAttack))
+			if (!item._0024zkC() || !(item is ActorBufPassiveGuardAttack actorBufPassiveGuardAttack))
 			{
 				continue;
 			}
@@ -1491,16 +1491,16 @@ public class BattleActorInfo
 		return string.Empty;
 	}
 
-	public BattleGrid _0024KTb()
+	public BattleGrid _0024pTb()
 	{
-		return BattleActor._0024WbC();
+		return BattleActor._0024SFC();
 	}
 
-	public ActorSkillBase _0024lTb(int _1)
+	public ActorSkillBase _0024PTb(int _1)
 	{
 		foreach (SkillWrap positiveSkill in PositiveSkills)
 		{
-			ISkill skill = positiveSkill._0024Cub(_1);
+			ISkill skill = positiveSkill._0024hub(_1);
 			if (skill != null)
 			{
 				return skill as ActorSkillBase;
@@ -1510,10 +1510,10 @@ public class BattleActorInfo
 		{
 			return NormalSkill;
 		}
-		return BattleActor._0024XCC(_1);
+		return BattleActor._0024thC(_1);
 	}
 
-	public ActorSkillBase _0024LTb(int _1)
+	public ActorSkillBase _0024qTb(int _1)
 	{
 		if (PrePositiveSkills == null)
 		{
@@ -1521,7 +1521,7 @@ public class BattleActorInfo
 		}
 		foreach (SkillWrap prePositiveSkill in PrePositiveSkills)
 		{
-			ISkill skill = prePositiveSkill._0024Cub(_1);
+			ISkill skill = prePositiveSkill._0024hub(_1);
 			if (skill != null)
 			{
 				return skill as ActorSkillBase;
@@ -1530,7 +1530,7 @@ public class BattleActorInfo
 		return null;
 	}
 
-	public void _0024mTb()
+	public void _0024QTb()
 	{
 		if (PrePositiveSkills != null)
 		{
@@ -1538,7 +1538,7 @@ public class BattleActorInfo
 		}
 	}
 
-	public int _0024MTb(int _1)
+	public int _0024rTb(int _1)
 	{
 		int result = 0;
 		foreach (SkillWrap positiveSkill in PositiveSkills)
@@ -1551,100 +1551,100 @@ public class BattleActorInfo
 		return result;
 	}
 
-	public ActorPassiveSkill _0024nTb(int _1)
+	public ActorPassiveSkill _0024RTb(int _1)
 	{
 		foreach (SkillWrap passiveSkill in PassiveSkills)
 		{
-			ISkill skill = passiveSkill._0024Cub(_1);
+			ISkill skill = passiveSkill._0024hub(_1);
 			if (skill != null)
 			{
 				return skill as ActorPassiveSkill;
 			}
 		}
-		return BattleActor._0024ZdC(_1);
+		return BattleActor._0024vHC(_1);
 	}
 
-	public List<BattleGridInfo4Move> _0024NTb()
+	public List<BattleGridInfo4Move> _0024sTb()
 	{
-		if (BattleActor._0024OeC())
+		if (BattleActor._0024kIC())
 		{
 			return EnumerableEmptyRefs.Empty4MoveGridLst;
 		}
-		return BattleActor._0024JEC();
+		return BattleActor._0024FjC();
 	}
 
-	public List<BattleGridInfo4Attack> _0024oTb()
+	public List<BattleGridInfo4Attack> _0024STb()
 	{
-		return BattleActor._0024xeC();
+		return BattleActor._0024tIC();
 	}
 
-	public List<BattleGridInfo4Select> _0024OTb()
+	public List<BattleGridInfo4Select> _0024tTb()
 	{
-		return BattleActor._0024lEC();
+		return BattleActor._0024hjC();
 	}
 
-	public List<BattleGridInfo4Move> _0024pTb()
+	public List<BattleGridInfo4Move> _0024TTb()
 	{
-		if (BattleActor._0024OeC())
+		if (BattleActor._0024kIC())
 		{
 			return EnumerableEmptyRefs.Empty4MoveGridLst;
 		}
 		BattleActorChar battleActor = BattleActor;
 		if (BattleStaticVar.isInMainBattleState && battleActor != null)
 		{
-			if (!battleActor._0024LbC())
+			if (!battleActor._0024HFC())
 			{
-				return BattleActor._0024EEC();
+				return BattleActor._0024AjC();
 			}
-			if (battleActor._0024ufC())
+			if (battleActor._0024QJC())
 			{
 				return battleActor._0024zI();
 			}
 		}
-		return BattleActor._0024EEC();
+		return BattleActor._0024AjC();
 	}
 
-	public List<BattleGridInfo4Attack> _0024PTb()
+	public List<BattleGridInfo4Attack> _0024uTb()
 	{
 		BattleActorChar battleActor = BattleActor;
 		if (BattleStaticVar.isInMainBattleState)
 		{
 			if (battleActor == null)
 			{
-				return BattleActor._0024mEC();
+				return BattleActor._0024ijC();
 			}
 			return battleActor._0024Aj();
 		}
-		return _0024oTb();
+		return _0024STb();
 	}
 
-	public List<BattleGridInfo4Select> _0024qTb()
+	public List<BattleGridInfo4Select> _0024UTb()
 	{
 		BattleActorChar battleActor = BattleActor;
 		if (BattleStaticVar.isInMainBattleState)
 		{
 			if (battleActor != null)
 			{
-				if (!battleActor._0024LbC())
+				if (!battleActor._0024HFC())
 				{
-					return battleActor._0024kEC().ToList();
+					return battleActor._0024gjC().ToList();
 				}
-				if (battleActor._0024ufC())
+				if (battleActor._0024QJC())
 				{
 					return battleActor._0024ZI().ToList();
 				}
 			}
-			return BattleActor._0024kEC().ToList();
+			return BattleActor._0024gjC().ToList();
 		}
-		return BattleActor._0024lEC().ToList();
+		return BattleActor._0024hjC().ToList();
 	}
 
-	public BattleGrid _0024QTb(BattleGrid _1, Grid2D _1)
+	public BattleGrid _0024vTb(BattleGrid _1, Grid2D _1)
 	{
-		return BattleActor._0024yeC(_1, _1);
+		return BattleActor._0024uIC(_1, _1);
 	}
 
-	public List<BattleGrid> _0024rTb()
+	public List<BattleGrid> _0024VTb()
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		if (BattleActor is BattleActorFacilitie)
@@ -1654,76 +1654,76 @@ public class BattleActorInfo
 		}
 		else
 		{
-			BattleGrid battleGrid = BattleActor._0024WbC();
+			BattleGrid battleGrid = BattleActor._0024SFC();
 			list.Add(battleGrid);
 			if (BattleActor._0024LI())
 			{
-				list.AddRange(battleGrid._0024lH());
+				list.AddRange(battleGrid._0024LH());
 			}
 		}
 		return list;
 	}
 
-	public BattleActorInfo _0024RTb(BattleActorInfo _1)
+	public BattleActorInfo _0024wTb(BattleActorInfo _1)
 	{
-		BattleActorChar battleActorChar = BattleActor._0024aEC(_1.BattleActor);
+		BattleActorChar battleActorChar = BattleActor._0024wIC(_1.BattleActor);
 		if (battleActorChar != null)
 		{
-			return BattleActorInfoManager.Instance.GetActor(battleActorChar._0024EbC());
+			return BattleActorInfoManager.Instance.GetActor(battleActorChar._0024AFC());
 		}
 		return null;
 	}
 
-	public BattleActorInfo _0024sTb(BattleActorInfo _1, ActorSkillBase _1)
+	public BattleActorInfo _0024WTb(BattleActorInfo _1, ActorSkillBase _1)
 	{
-		BattleActorChar battleActorChar = BattleActor._0024BEC(_1.BattleActor, _1, out var _);
+		BattleActorChar battleActorChar = BattleActor._0024XIC(_1.BattleActor, _1, out var _);
 		if (battleActorChar != null)
 		{
-			return BattleActorInfoManager.Instance.GetActor(battleActorChar._0024EbC());
+			return BattleActorInfoManager.Instance.GetActor(battleActorChar._0024AFC());
 		}
 		return null;
 	}
 
-	public long _0024STb()
+	public long _0024xTb()
 	{
-		return BattleActor._0024lbC();
+		return BattleActor._0024hFC();
 	}
 
-	public int _0024tTb()
+	public int _0024XTb()
 	{
 		int result = 0;
 		if (BattleActor != null)
 		{
-			ICommonActorCompDivineWeapon commonActorCompDivineWeapon = BattleActor._0024kAC();
+			ICommonActorCompDivineWeapon commonActorCompDivineWeapon = BattleActor._0024gfC();
 			if (commonActorCompDivineWeapon != null)
 			{
-				result = commonActorCompDivineWeapon._0024FJC();
+				result = commonActorCompDivineWeapon._0024coC();
 			}
 		}
 		return result;
 	}
 
-	public bool _0024TTb()
+	public bool _0024yTb()
 	{
 		return BattleActor._0024wI();
 	}
 
-	public void _0024uTb(bool? _1 = null)
+	public void _0024YTb(bool? _1 = null)
 	{
-		IsVisible = _1 ?? _0024TTb();
+		IsVisible = _1 ?? _0024yTb();
 	}
 
-	public int _0024UTb()
+	public int _0024zTb()
 	{
 		return (BattleActor as BattleActorHuanShou)._0024kj();
 	}
 
-	public int _0024vTb()
+	public int _0024ZTb()
 	{
 		return (BattleActor as BattleActorHuanShou)._0024Kj();
 	}
 
-	public void _0024VTb(int _1, SkillTypeEnum _1, int _1, bool _1)
+	public void _0024aub(int _1, SkillTypeEnum _1, int _1, bool _1)
 	{
 		if (_1 != ActorId)
 		{
@@ -1736,7 +1736,7 @@ public class BattleActorInfo
 			{
 				if (PassiveSkills.FindIndex((SkillWrap skillWrap) => skillWrap.SkillId == _1) == -1)
 				{
-					ISkill skill2 = BattleActor._0024ZdC(_1);
+					ISkill skill2 = BattleActor._0024vHC(_1);
 					SkillWrap item2 = new SkillWrap(_1, skill2);
 					PassiveSkills.Add(item2);
 				}
@@ -1756,7 +1756,7 @@ public class BattleActorInfo
 			{
 				if (PositiveSkills.FindIndex((SkillWrap skillWrap) => skillWrap.SkillId == _1) == -1)
 				{
-					ISkill skill = BattleActor._0024XCC(_1);
+					ISkill skill = BattleActor._0024thC(_1);
 					SkillWrap item = new SkillWrap(_1, skill);
 					PositiveSkills.Add(item);
 				}
@@ -1777,15 +1777,15 @@ public class BattleActorInfo
 		}
 	}
 
-	public void _0024wTb(int _1, SkillTypeEnum _1, int _1, int _1)
+	public void _0024Aub(int _1, SkillTypeEnum _1, int _1, int _1)
 	{
 		if (_1 != ActorId)
 		{
 			return;
 		}
-		if (NormalSkill != null && (NormalSkill._0024AoC() == _1 || NormalSkill._0024AoC() == _1))
+		if (NormalSkill != null && (NormalSkill._0024XsC() == _1 || NormalSkill._0024XsC() == _1))
 		{
-			NormalSkill = BattleActor._0024UeC();
+			NormalSkill = BattleActor._0024QIC();
 			return;
 		}
 		switch (_1)
@@ -1796,13 +1796,13 @@ public class BattleActorInfo
 			{
 				break;
 			}
-			ISkill skill2 = BattleActor._0024ZdC(_1);
+			ISkill skill2 = BattleActor._0024vHC(_1);
 			if (skill2 != null)
 			{
 				int num2 = PassiveSkills.FindIndex((SkillWrap skillWrap) => skillWrap.SkillId == _1);
 				if (num2 != -1)
 				{
-					PassiveSkills.get_Item(num2)._0024bub(_1, skill2);
+					PassiveSkills.get_Item(num2)._0024Fub(_1, skill2);
 					break;
 				}
 				SkillWrap item2 = new SkillWrap(_1, skill2);
@@ -1816,13 +1816,13 @@ public class BattleActorInfo
 			{
 				break;
 			}
-			ISkill skill = BattleActor._0024XCC(_1);
+			ISkill skill = BattleActor._0024thC(_1);
 			if (skill != null)
 			{
 				int num = PositiveSkills.FindIndex((SkillWrap skillWrap) => skillWrap.SkillId == _1);
 				if (num != -1)
 				{
-					PositiveSkills.get_Item(num)._0024bub(_1, skill);
+					PositiveSkills.get_Item(num)._0024Fub(_1, skill);
 					break;
 				}
 				SkillWrap item = new SkillWrap(_1, skill);

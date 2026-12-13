@@ -309,7 +309,7 @@ public class YunShanHeroInfoUIController : UIControllerBase
 		{
 			return;
 		}
-		m_heroWrap.SetActor(heroUIData.actor._0024ReC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
+		m_heroWrap.SetActor(heroUIData.actor._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
 		if (m_heroNameObj != null)
 		{
@@ -429,7 +429,7 @@ public class YunShanHeroInfoUIController : UIControllerBase
 				RefreshHeroList(_1: false);
 				RefreshTabs();
 				RefreshTabPanel(_1: false);
-				Singleton<EventManager>.Instance._0024sNb(EventID.YunShan_HeroEscortChanged, _1);
+				Singleton<EventManager>.Instance._0024VNb(EventID.YunShan_HeroEscortChanged, _1);
 			}
 		});
 	}
@@ -448,7 +448,7 @@ public class YunShanHeroInfoUIController : UIControllerBase
 				RefreshHeroList(_1: false);
 				RefreshTabs();
 				RefreshTabPanel(_1: false);
-				Singleton<EventManager>.Instance._0024sNb(EventID.YunShan_HeroEscortChanged, _1);
+				Singleton<EventManager>.Instance._0024VNb(EventID.YunShan_HeroEscortChanged, _1);
 			}
 		});
 	}
@@ -456,19 +456,19 @@ public class YunShanHeroInfoUIController : UIControllerBase
 	private void UpdateData(int _1)
 	{
 		m_heroDatas.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024SZD(_1))
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024PFe(_1))
 		{
 			if (item != null)
 			{
 				HeroUIData heroUIData = new HeroUIData();
 				heroUIData.actor = item;
-				heroUIData.charId = item._0024QeC();
+				heroUIData.charId = item._0024MIC();
 				m_heroDatas.Add(heroUIData);
 				YunShanUIUtility.GetGuardInfo(_1, heroUIData.charId, out heroUIData.guard1, out heroUIData.guard2);
 			}
 		}
 		m_haveHuJiaDatas.Clear();
-		foreach (YunShanGuardInfo item2 in GameStaticVar.gamePlayer._0024qzd(_1))
+		foreach (YunShanGuardInfo item2 in GameStaticVar.gamePlayer._0024NeD(_1))
 		{
 			if (item2 != null)
 			{

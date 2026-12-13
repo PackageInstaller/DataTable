@@ -10,39 +10,39 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 	protected readonly List<BattleActorChar> m_targetsPassiveMove = new List<BattleActorChar>();
 
 	[CompilerGenerated]
-	private int _0024mp;
+	private int _0024Gp;
 
 	[CompilerGenerated]
-	private int _0024Mp;
+	private int _0024hp;
 
 	[CompilerGenerated]
-	private int _0024np;
+	private int _0024Hp;
 
 	[CompilerGenerated]
-	private bool _0024Np;
+	private bool _0024ip;
 
 	protected Predicate<BattleActorChar> m_targetPredicate;
 
 	[CompilerGenerated]
-	private int _0024op;
+	private int _0024Ip;
 
 	[CompilerGenerated]
-	private int _0024Op;
+	private int _0024jp;
 
 	[CompilerGenerated]
-	private int _0024pp;
+	private int _0024Jp;
 
 	protected int TargetSelectRange
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024mp;
+			return _0024Gp;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024mp = value;
+			_0024Gp = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		[CompilerGenerated]
 		get
 		{
-			return _0024Mp;
+			return _0024hp;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Mp = value;
+			_0024hp = value;
 		}
 	}
 
@@ -65,12 +65,12 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		[CompilerGenerated]
 		get
 		{
-			return _0024np;
+			return _0024Hp;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024np = value;
+			_0024Hp = value;
 		}
 	}
 
@@ -79,12 +79,12 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		[CompilerGenerated]
 		get
 		{
-			return _0024Np;
+			return _0024ip;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Np = value;
+			_0024ip = value;
 		}
 	}
 
@@ -93,12 +93,12 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		[CompilerGenerated]
 		get
 		{
-			return _0024op;
+			return _0024Ip;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024op = value;
+			_0024Ip = value;
 		}
 	}
 
@@ -107,12 +107,12 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		[CompilerGenerated]
 		get
 		{
-			return _0024Op;
+			return _0024jp;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Op = value;
+			_0024jp = value;
 		}
 	}
 
@@ -121,12 +121,12 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		[CompilerGenerated]
 		get
 		{
-			return _0024pp;
+			return _0024Jp;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024pp = value;
+			_0024Jp = value;
 		}
 	}
 
@@ -142,23 +142,23 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		AddMeAndPassengerToTarget = ((m_conf.FuncParams.Count > 11) ? m_conf.FuncParams.get_Item(11) : 0);
 	}
 
-	protected override void _0024uoC()
+	protected override void _0024rSC()
 	{
-		base._0024uoC();
+		base._0024rSC();
 		foreach (BattleActorChar item in m_targetsPassiveMove)
 		{
-			m_processSkillHead.m_targetActorIdsPositiveMove.Add(item._0024EbC());
+			m_processSkillHead.m_targetActorIdsPositiveMove.Add(item._0024AFC());
 		}
 	}
 
-	protected override void _0024WoC()
+	protected override void _0024tSC()
 	{
-		base._0024WoC();
+		base._0024tSC();
 		if (m_targetPredicate == null)
 		{
-			m_targetPredicate = (BattleActorChar battleActorChar) => !battleActorChar._0024FcC(FightLogicFlag.FightLogicFlag_BanTeleportPostive) && battleActorChar._0024kbC() == m_owner._0024kbC();
+			m_targetPredicate = (BattleActorChar battleActorChar) => !battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_BanTeleportPostive) && battleActorChar._0024gFC() == m_owner._0024gFC();
 		}
-		List<BattleActorChar> list = ActorBufTargetFilter._0024uT(m_env._0024JmC(), m_charOwner, TargetSelectRange, TargetFilterId, TargetMax, _1: false, m_targetPredicate, null);
+		List<BattleActorChar> list = ActorBufTargetFilter._0024hBA(m_env._0024gQC(), m_charOwner, TargetSelectRange, TargetFilterId, TargetMax, _1: false, m_targetPredicate, null);
 		m_targetsPassiveMove.AddRange(list);
 		if (AddMeAndPassengerToTarget != 1)
 		{
@@ -177,15 +177,15 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		}
 	}
 
-	protected override void _0024ZoC(bool _1)
+	protected override void _0024wSC(bool _1)
 	{
 		if (PreferMode == 0)
 		{
-			ActorSkillHelper._0024EFA(this, m_targetsPassiveMove, IsHideTarget);
+			ActorSkillHelper._0024CFA(this, m_targetsPassiveMove, IsHideTarget);
 		}
-		else if (PreferMode == 1 && TargetMax == 1 && m_targetsPassiveMove.Count == 1 && !ActorSkillHelper._0024fFA(this, m_targetsPassiveMove, IsHideTarget))
+		else if (PreferMode == 1 && TargetMax == 1 && m_targetsPassiveMove.Count == 1 && !ActorSkillHelper._0024dFA(this, m_targetsPassiveMove, IsHideTarget))
 		{
-			ActorSkillHelper._0024EFA(this, m_targetsPassiveMove, IsHideTarget);
+			ActorSkillHelper._0024CFA(this, m_targetsPassiveMove, IsHideTarget);
 		}
 		if (BuffIdForPassenger <= 0)
 		{
@@ -193,13 +193,13 @@ public class ActorSkillTractionWithOtherCharacter : ActorSkillTraction
 		}
 		foreach (BattleActorChar item in m_targetsPassiveMove)
 		{
-			item._0024jcC(BuffIdForPassenger, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+			item._0024EGC(BuffIdForPassenger, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 		}
 	}
 
-	protected override void _0024noC(bool _1 = false)
+	protected override void _0024kSC(bool _1 = false)
 	{
-		base._0024noC(_1);
+		base._0024kSC(_1);
 		m_targetsPassiveMove.Clear();
 	}
 }

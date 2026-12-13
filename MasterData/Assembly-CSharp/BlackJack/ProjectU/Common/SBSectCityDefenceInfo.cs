@@ -6,16 +6,16 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectCityDefenceInfo
 {
 	[CompilerGenerated]
-	private int _0024UpA;
+	private int _0024fqA;
 
 	[CompilerGenerated]
-	private int _0024vpA;
+	private int _0024FqA;
 
 	[CompilerGenerated]
-	private int _0024VpA;
+	private int _0024gqA;
 
 	[CompilerGenerated]
-	private int _0024wpA;
+	private int _0024GqA;
 
 	public List<SBSectDefenceCharInfo> CharInfos = new List<SBSectDefenceCharInfo>();
 
@@ -26,28 +26,28 @@ public class SBSectCityDefenceInfo
 	public List<int> DefenceAssistsByOrganSurgery = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024WpA;
+	private int _0024hqA;
 
 	[CompilerGenerated]
-	private bool _0024xpA;
+	private bool _0024HqA;
 
 	[CompilerGenerated]
-	private bool _0024XpA;
+	private bool _0024iqA;
 
 	[CompilerGenerated]
-	private bool _0024ypA;
+	private bool _0024IqA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UpA;
+			return _0024fqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UpA = value;
+			_0024fqA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class SBSectCityDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vpA;
+			return _0024FqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vpA = value;
+			_0024FqA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class SBSectCityDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VpA;
+			return _0024gqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VpA = value;
+			_0024gqA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class SBSectCityDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wpA;
+			return _0024GqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wpA = value;
+			_0024GqA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public class SBSectCityDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WpA;
+			return _0024hqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WpA = value;
+			_0024hqA = value;
 		}
 	}
 
@@ -112,12 +112,12 @@ public class SBSectCityDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xpA;
+			return _0024HqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xpA = value;
+			_0024HqA = value;
 		}
 	}
 
@@ -126,12 +126,12 @@ public class SBSectCityDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XpA;
+			return _0024iqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XpA = value;
+			_0024iqA = value;
 		}
 	}
 
@@ -140,16 +140,16 @@ public class SBSectCityDefenceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ypA;
+			return _0024IqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ypA = value;
+			_0024IqA = value;
 		}
 	}
 
-	public SBSectCityDefenceInfo _0024Nlb()
+	public SBSectCityDefenceInfo _0024rlb()
 	{
 		SBSectCityDefenceInfo sBSectCityDefenceInfo = new SBSectCityDefenceInfo();
 		sBSectCityDefenceInfo.Id = Id;
@@ -161,12 +161,12 @@ public class SBSectCityDefenceInfo
 		sBSectCityDefenceInfo.Captured = Captured;
 		foreach (SBSectDefenceCharInfo charInfo in CharInfos)
 		{
-			SBSectDefenceCharInfo item = charInfo._0024Llb();
+			SBSectDefenceCharInfo item = charInfo._0024plb();
 			sBSectCityDefenceInfo.CharInfos.Add(item);
 		}
 		foreach (SBSectDefenceOrganInfo organInfo in OrganInfos)
 		{
-			SBSectDefenceOrganInfo item2 = organInfo._0024mlb();
+			SBSectDefenceOrganInfo item2 = organInfo._0024Plb();
 			sBSectCityDefenceInfo.OrganInfos.Add(item2);
 		}
 		sBSectCityDefenceInfo.AttackAssistsByOrganSurgery.AddRange(AttackAssistsByOrganSurgery);
@@ -174,7 +174,7 @@ public class SBSectCityDefenceInfo
 		return sBSectCityDefenceInfo;
 	}
 
-	public void _0024olb(int _1)
+	public void _0024Rlb(int _1)
 	{
 		foreach (SBSectDefenceCharInfo charInfo in CharInfos)
 		{
@@ -182,7 +182,7 @@ public class SBSectCityDefenceInfo
 		}
 	}
 
-	public SBSectDefenceInfo4Export _0024Olb()
+	public SBSectDefenceInfo4Export _0024slb()
 	{
 		SBSectDefenceInfo4Export sBSectDefenceInfo4Export = new SBSectDefenceInfo4Export
 		{

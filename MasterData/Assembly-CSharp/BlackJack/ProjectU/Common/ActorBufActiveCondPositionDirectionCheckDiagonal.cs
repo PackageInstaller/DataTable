@@ -10,9 +10,9 @@ public class ActorBufActiveCondPositionDirectionCheckDiagonal : ActorBufActiveCo
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -23,13 +23,13 @@ public class ActorBufActiveCondPositionDirectionCheckDiagonal : ActorBufActiveCo
 		}
 		BattleActorBase battleActorBase = null;
 		BattleActorChar battleActorChar = _1._0024al();
-		if (actorSkillBase._0024boC() != battleActorChar)
+		if (actorSkillBase._0024ysC() != battleActorChar)
 		{
-			battleActorBase = actorSkillBase._0024boC();
+			battleActorBase = actorSkillBase._0024ysC();
 		}
 		else
 		{
-			List<BattleActorBase> list = actorSkillBase._0024ZeA();
+			List<BattleActorBase> list = actorSkillBase._0024XeA();
 			if (list != null && list.Count > 0)
 			{
 				battleActorBase = list.get_Item(0);
@@ -39,22 +39,22 @@ public class ActorBufActiveCondPositionDirectionCheckDiagonal : ActorBufActiveCo
 		{
 			return false;
 		}
-		if (_0024EJ() > 0 && !ActorBufTargetFilter._0024VT(battleActorChar, battleActorBase, _0024EJ(), _1))
+		if (_0024EJ() > 0 && !ActorBufTargetFilter._0024vT(battleActorChar, battleActorBase, _0024EJ(), _1))
 		{
 			return false;
 		}
-		Grid2D grid2D = battleActorBase._0024pbC();
-		Grid2D grid2D2 = battleActorChar._0024pbC();
-		BattleActorChar battleActorChar2 = actorSkillBase._0024oDA();
+		Grid2D grid2D = battleActorBase._0024lFC();
+		Grid2D grid2D2 = battleActorChar._0024lFC();
+		BattleActorChar battleActorChar2 = actorSkillBase._0024mDA();
 		if (battleActorChar2 != null)
 		{
 			if (battleActorChar2 == battleActorChar)
 			{
-				grid2D2 = actorSkillBase._0024NDA()._0024pbC();
+				grid2D2 = actorSkillBase._0024LDA()._0024lFC();
 			}
 			else if (battleActorChar2 == battleActorBase)
 			{
-				grid2D = actorSkillBase._0024NDA()._0024pbC();
+				grid2D = actorSkillBase._0024LDA()._0024lFC();
 			}
 		}
 		if (_0024eJ(grid2D2, grid2D))
@@ -66,7 +66,7 @@ public class ActorBufActiveCondPositionDirectionCheckDiagonal : ActorBufActiveCo
 
 	private bool _0024eJ(Grid2D _1, Grid2D _1)
 	{
-		if (Grid2D._0024ZEb(_1, _1))
+		if (Grid2D._0024bfb(_1, _1))
 		{
 			return false;
 		}

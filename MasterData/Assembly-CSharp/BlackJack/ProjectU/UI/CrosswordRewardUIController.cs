@@ -69,7 +69,7 @@ public class CrosswordRewardUIController : UIControllerBase
 			crosswordRewardItemUIController.UpdateItem(i, _1.ID, num, num2);
 		}
 		_1 = Mathf.Min(_1, _1.Progress.Count);
-		m_compLevelText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip), _1));
+		m_compLevelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1));
 		m_processSlider.value = (float)_1 * 1f / (float)_1.Progress.Count;
 		m_processText.SetTextSafely($"{_1}/{_1.Progress.Count}");
 	}

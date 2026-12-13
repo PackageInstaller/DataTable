@@ -28,7 +28,7 @@ public static class GDTribulationMainUtil
 	public static bool IsFuncOpen(int _1, bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_GDTribulation, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_GDTribulation, out var _))
 		{
 			if (_1)
 			{
@@ -42,9 +42,9 @@ public static class GDTribulationMainUtil
 		}
 		if (GetCurEntryId() == _1)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulation);
-			GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024Tsd();
-			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) || gDTribulationEntryInfo == null)
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulation);
+			GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024XWd();
+			if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) || gDTribulationEntryInfo == null)
 			{
 				if (_1)
 				{
@@ -56,7 +56,7 @@ public static class GDTribulationMainUtil
 		else
 		{
 			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-			if (GameStaticVar.gamePlayer._0024usd(_1) == null || configDataGDTribulationEntryInfo == null || !configDataGDTribulationEntryInfo.IsResident)
+			if (GameStaticVar.gamePlayer._0024yWd(_1) == null || configDataGDTribulationEntryInfo == null || !configDataGDTribulationEntryInfo.IsResident)
 			{
 				if (_1)
 				{
@@ -113,13 +113,13 @@ public static class GDTribulationMainUtil
 				return false;
 			}
 			List<int> _2 = null;
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex, out _2);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex, out _2);
 			return _2 == null || !_2.Contains(_1);
 		};
 		Action saveDialogRedPoint = () =>
 		{
 			List<int> _2 = null;
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex, out _2);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex, out _2);
 			if (_2 == null)
 			{
 				_2 = new List<int>();
@@ -127,8 +127,8 @@ public static class GDTribulationMainUtil
 			if (!_2.Contains(_1))
 			{
 				_2.Add(_1);
-				GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex);
-				GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex, _2);
+				GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex);
+				GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, m_dialogRedPointIndex, _2);
 			}
 		};
 		if (!func())
@@ -187,7 +187,7 @@ public static class GDTribulationMainUtil
 		{
 			return false;
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		if (gDTribulationEntryInfo == null)
 		{
 			return false;
@@ -221,18 +221,18 @@ public static class GDTribulationMainUtil
 		{
 			_1 = GetCurEntryId();
 		}
-		if (GameStaticVar.gamePlayer._0024tsd(_1) == null)
+		if (GameStaticVar.gamePlayer._0024xWd(_1) == null)
 		{
 			return false;
 		}
 		if (_1 == GetCurEntryId())
 		{
 			bool flag2 = false;
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024hCe(GameStaticVar.gamePlayer._0024Jpd()) && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value))
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(GameStaticVar.gamePlayer._0024NTd()) && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
 			{
-				string text = RankingListHelper._0024vkb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
-				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+				string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
+				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 				if (rankingListInfo == null)
 				{
 					CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
@@ -241,7 +241,7 @@ public static class GDTribulationMainUtil
 				{
 					for (int i = 0; i < value.Rewards.Count; i++)
 					{
-						if (GameStaticVar.gamePlayer._0024VpD(i + 1, rankingListInfo.RankCount, out var _))
+						if (GameStaticVar.gamePlayer._0024LUD(i + 1, rankingListInfo.RankCount, out var _))
 						{
 							flag2 = true;
 							break;
@@ -262,7 +262,7 @@ public static class GDTribulationMainUtil
 		{
 			_1 = GetCurEntryId();
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		if (gDTribulationEntryInfo == null)
 		{
 			return false;
@@ -278,7 +278,7 @@ public static class GDTribulationMainUtil
 
 	public static int GetCurEntryId()
 	{
-		return GameStaticVar.gamePlayer._0024opD()?.ID ?? 0;
+		return GameStaticVar.gamePlayer._0024eUD()?.ID ?? 0;
 	}
 
 	public static GDTribulationLevelInfo GetGDTribulationLevelInfo(int _1)
@@ -288,7 +288,7 @@ public static class GDTribulationMainUtil
 		{
 			return null;
 		}
-		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024Usd(configDataGDTribulationLevelInfo.EntryId, _1);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024YWd(configDataGDTribulationLevelInfo.EntryId, _1);
 		if (gDTribulationLevelInfo == null)
 		{
 			return new GDTribulationLevelInfo(_1);
@@ -308,7 +308,7 @@ public static class GDTribulationMainUtil
 		{
 			return DateTime.MaxValue;
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = gamePlayer._0024tsd(configDataGDTribulationEntryInfo.ID);
+		GDTribulationEntryInfo gDTribulationEntryInfo = gamePlayer._0024xWd(configDataGDTribulationEntryInfo.ID);
 		if (gDTribulationEntryInfo == null)
 		{
 			return DateTime.MaxValue;
@@ -334,26 +334,26 @@ public static class GDTribulationMainUtil
 		{
 			return false;
 		}
-		return IsSPCharacter(_1, _1._0024QeC());
+		return IsSPCharacter(_1, _1._0024MIC());
 	}
 
 	public static bool IsSPCharacter(int _1, IStaticActor _1)
 	{
-		if (_1._0024PGD() == StaticActorSourceFromType.BotGameAid || _1._0024PGD() == StaticActorSourceFromType.FriendAid)
+		if (_1._0024oLD() == StaticActorSourceFromType.BotGameAid || _1._0024oLD() == StaticActorSourceFromType.FriendAid)
 		{
 			return false;
 		}
-		return IsSPCharacter(_1, _1._0024QeC());
+		return IsSPCharacter(_1, _1._0024MIC());
 	}
 
 	public static bool IsLevelPass(int _1, int _1)
 	{
-		return GameStaticVar.gamePlayer._0024Usd(_1, _1)?.FirstPass ?? false;
+		return GameStaticVar.gamePlayer._0024YWd(_1, _1)?.FirstPass ?? false;
 	}
 
 	public static bool IsLevelTimeUnlock(int _1, int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		if (gDTribulationEntryInfo == null)
 		{
 			return false;
@@ -400,8 +400,8 @@ public static class GDTribulationMainUtil
 				list.Add(cloudUnlockInfo.BindLevelId);
 			}
 		}
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex, list);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex, list);
 	}
 
 	public static bool IsCloudUnlocked(int _1, int _1)
@@ -424,7 +424,7 @@ public static class GDTribulationMainUtil
 			return true;
 		}
 		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex, out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex, out _2);
 		return _2?.Contains(_1) ?? false;
 	}
 
@@ -436,7 +436,7 @@ public static class GDTribulationMainUtil
 			return false;
 		}
 		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex, out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, m_cloudUnlockRedPointIndex, out _2);
 		if (_2 == null)
 		{
 			_2 = new List<int>();
@@ -490,8 +490,8 @@ public static class GDTribulationMainUtil
 			List<int> _3 = null;
 			int num = _1 * 1000 + m_fxShowRedPointIndex;
 			int num2 = _1 * 1000 + m_fxHideRedPointIndex;
-			bool flag = GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, num, out _2);
-			bool flag2 = GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, num2, out _3);
+			bool flag = GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, num, out _2);
+			bool flag2 = GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, num2, out _3);
 			if (!flag || !flag2)
 			{
 				SetMapFxState(_1);
@@ -522,11 +522,11 @@ public static class GDTribulationMainUtil
 			}
 		}
 		int num = _1 * 1000 + m_fxShowRedPointIndex;
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, num);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, num, list);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, num);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, num, list);
 		int num2 = _1 * 1000 + m_fxHideRedPointIndex;
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, num2);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, num2, list2);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, num2);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, num2, list2);
 	}
 
 	public static void Get3DSceneItemLocalState(int _1, int _1, out bool _1, out bool _1)
@@ -537,8 +537,8 @@ public static class GDTribulationMainUtil
 		int num2 = -_1 * 1000 + m_fxHideRedPointIndex;
 		List<int> _2 = null;
 		List<int> _3 = null;
-		bool flag = GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, num, out _2);
-		bool flag2 = GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, num2, out _3);
+		bool flag = GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, num, out _2);
+		bool flag2 = GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, num2, out _3);
 		if (flag && _2.Contains(_1))
 		{
 			_1 = true;
@@ -574,10 +574,10 @@ public static class GDTribulationMainUtil
 				}
 			}
 		}
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, num);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, num, list);
-		GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, num2);
-		GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, num2, list2);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, num);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, num, list);
+		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, num2);
+		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, num2, list2);
 	}
 
 	public static bool HasMapFxChange(int _1, bool _1)
@@ -590,7 +590,7 @@ public static class GDTribulationMainUtil
 		int num = (_1 ? m_fxShowRedPointIndex : m_fxHideRedPointIndex);
 		num += configDataGDTribulationMapFxInfo.GroupId * 1000;
 		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, num, out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, num, out _2);
 		if (_2 == null)
 		{
 			_2 = new List<int>();
@@ -605,7 +605,7 @@ public static class GDTribulationMainUtil
 			return false;
 		}
 		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, GetPathPointUnlockAniRedPointIndex(_1), out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, GetPathPointUnlockAniRedPointIndex(_1), out _2);
 		return _2?.Contains(_1) ?? false;
 	}
 
@@ -615,7 +615,7 @@ public static class GDTribulationMainUtil
 		{
 			int pathPointUnlockAniRedPointIndex = GetPathPointUnlockAniRedPointIndex(_1);
 			List<int> _2 = null;
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, pathPointUnlockAniRedPointIndex, out _2);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, pathPointUnlockAniRedPointIndex, out _2);
 			if (_2 == null)
 			{
 				_2 = new List<int>();
@@ -623,8 +623,8 @@ public static class GDTribulationMainUtil
 			if (!_2.Contains(_1))
 			{
 				_2.Add(_1);
-				GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, pathPointUnlockAniRedPointIndex);
-				GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, pathPointUnlockAniRedPointIndex, _2);
+				GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, pathPointUnlockAniRedPointIndex);
+				GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, pathPointUnlockAniRedPointIndex, _2);
 			}
 		}
 	}
@@ -637,7 +637,7 @@ public static class GDTribulationMainUtil
 			return false;
 		}
 		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, GetMapFxProcessAniRedPointIndex(configDataGDTribulationMapFxInfo.GroupId, _1), out _2);
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, GetMapFxProcessAniRedPointIndex(configDataGDTribulationMapFxInfo.GroupId, _1), out _2);
 		return _2?.Contains(_1) ?? false;
 	}
 
@@ -648,7 +648,7 @@ public static class GDTribulationMainUtil
 		{
 			int mapFxProcessAniRedPointIndex = GetMapFxProcessAniRedPointIndex(configDataGDTribulationMapFxInfo.GroupId, _1);
 			List<int> _2 = null;
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_GDTribulation, mapFxProcessAniRedPointIndex, out _2);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_GDTribulation, mapFxProcessAniRedPointIndex, out _2);
 			if (_2 == null)
 			{
 				_2 = new List<int>();
@@ -656,8 +656,8 @@ public static class GDTribulationMainUtil
 			if (!_2.Contains(_1))
 			{
 				_2.Add(_1);
-				GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_GDTribulation, mapFxProcessAniRedPointIndex);
-				GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_GDTribulation, mapFxProcessAniRedPointIndex, _2);
+				GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_GDTribulation, mapFxProcessAniRedPointIndex);
+				GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_GDTribulation, mapFxProcessAniRedPointIndex, _2);
 			}
 		}
 	}
@@ -682,45 +682,45 @@ public static class GDTribulationMainUtil
 		int _2 = 0;
 		if (_1)
 		{
-			return GameStaticVar.gamePlayer._0024kkD(configDataGDTribulationMapFxInfo.ShowCond, out _2);
+			return GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationMapFxInfo.ShowCond, out _2);
 		}
 		if (configDataGDTribulationMapFxInfo.HideCond != null && configDataGDTribulationMapFxInfo.HideCond.Count != 0)
 		{
-			return GameStaticVar.gamePlayer._0024kkD(configDataGDTribulationMapFxInfo.HideCond, out _2);
+			return GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationMapFxInfo.HideCond, out _2);
 		}
 		return false;
 	}
 
 	public static int GetSpCharacterEnergy(int _1, int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		IStaticActor staticActor;
 		if (gDTribulationEntryInfo == null)
 		{
-			staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+			staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		}
 		else
 		{
-			IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024tpD(gDTribulationEntryInfo.Id, _1) as StaticActor;
+			IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024jUD(gDTribulationEntryInfo.Id, _1) as StaticActor;
 			staticActor = staticActor2;
 		}
-		int num = staticActor?._0024wCC() ?? 5;
+		int num = staticActor?._0024RhC() ?? 5;
 		int num2 = ((gDTribulationEntryInfo != null && gDTribulationEntryInfo.SPCharInfos.ContainsKey(_1)) ? gDTribulationEntryInfo.SPCharInfos.get_Item(_1).UpInnerCosts : 0);
 		return num + num2;
 	}
 
 	public static int GetRemainSlotPointCount(int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		ConfigDataGDTribulationFaBaoSetupInfo configDataGDTribulationFaBaoSetupInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoSetupInfo(gDTribulationEntryInfo.Config.FaBaoSetup);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataGDTribulationFaBaoSetupInfo.SlotPointItemId);
-		return GameStaticVar.gamePlayer._0024MOd(configDataGDTribulationFaBaoSetupInfo.SlotPointItemId, configDataItemInfo.ItemType);
+		return GameStaticVar.gamePlayer._0024Qtd(configDataGDTribulationFaBaoSetupInfo.SlotPointItemId, configDataItemInfo.ItemType);
 	}
 
 	public static int GetTotalSlotPointCount(int _1)
 	{
 		int remainSlotPointCount = GetRemainSlotPointCount(_1);
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		int num = 0;
 		foreach (int unlockFaBaoSlotId in gDTribulationEntryInfo.UnlockFaBaoSlotIds)
 		{
@@ -735,16 +735,16 @@ public static class GDTribulationMainUtil
 
 	public static int GetRemainStrengthPointCount(int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		ConfigDataGDTribulationFaBaoSetupInfo configDataGDTribulationFaBaoSetupInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoSetupInfo(gDTribulationEntryInfo.Config.FaBaoSetup);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataGDTribulationFaBaoSetupInfo.StrengthPointItemId);
-		return GameStaticVar.gamePlayer._0024MOd(configDataGDTribulationFaBaoSetupInfo.StrengthPointItemId, configDataItemInfo.ItemType);
+		return GameStaticVar.gamePlayer._0024Qtd(configDataGDTribulationFaBaoSetupInfo.StrengthPointItemId, configDataItemInfo.ItemType);
 	}
 
 	public static int GetTotalStrengthPointCount(int _1)
 	{
 		int remainStrengthPointCount = GetRemainStrengthPointCount(_1);
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		ConfigDataGDTribulationFaBaoSetupInfo configDataGDTribulationFaBaoSetupInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoSetupInfo(gDTribulationEntryInfo.Config.FaBaoSetup);
 		int num = 0;
 		foreach (KeyValuePair<int, int> strengthLevelInfo in gDTribulationEntryInfo.StrengthLevelInfos)
@@ -786,7 +786,7 @@ public static class GDTribulationMainUtil
 	public static int GetAddFaBaoPoint(int _1, out int _1)
 	{
 		_1 = 0;
-		if (GameStaticVar.gamePlayer._0024tsd(_1) == null)
+		if (GameStaticVar.gamePlayer._0024xWd(_1) == null)
 		{
 			return 0;
 		}
@@ -806,7 +806,7 @@ public static class GDTribulationMainUtil
 
 	public static string GetFabaoCharExtDesc(int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		foreach (int item in ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoSetupInfo(gDTribulationEntryInfo.Config.FaBaoSetup).FaBaoExtChar)
 		{
 			ConfigDataGDTribulationFaBaoCharExtInfo configDataGDTribulationFaBaoCharExtInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoCharExtInfo(item);
@@ -820,7 +820,7 @@ public static class GDTribulationMainUtil
 
 	public static int GetFabaoCharExtSlotRatio(int _1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		foreach (int item in ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoSetupInfo(gDTribulationEntryInfo.Config.FaBaoSetup).FaBaoExtChar)
 		{
 			ConfigDataGDTribulationFaBaoCharExtInfo configDataGDTribulationFaBaoCharExtInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoCharExtInfo(item);
@@ -838,7 +838,7 @@ public static class GDTribulationMainUtil
 		{
 			return string.Empty;
 		}
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(GetCurEntryId());
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(GetCurEntryId());
 		ConfigDataGDTribulationEntryInfo config = gDTribulationEntryInfo.Config;
 		DateTime dateTime = gDTribulationEntryInfo.FaBaoPointLastFreshTime;
 		if (dateTime == DateTime.MinValue)
@@ -932,7 +932,7 @@ public static class GDTribulationMainUtil
 		}
 		if (configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_ChallengeBattle)
 		{
-			GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024Usd(configDataGDTribulationLevelInfo.EntryId, _1);
+			GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024YWd(configDataGDTribulationLevelInfo.EntryId, _1);
 			int index = ((gDTribulationLevelInfo != null) ? ((gDTribulationLevelInfo.BattleRecordInfos.Count < configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.Count) ? gDTribulationLevelInfo.BattleRecordInfos.Count : (configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.Count - 1)) : 0);
 			GDChallengeLevelInfo gDChallengeLevelInfo = configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.get_Item(index);
 			return ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId).SceneName;
@@ -949,7 +949,7 @@ public static class GDTribulationMainUtil
 		}
 		foreach (ConfigDataGDTribulationCreditRewardInfo value in ConfigDataLoader.Instance.GetAllConfigDataGDTribulationCreditRewardInfo().Values)
 		{
-			if (value.GroupId == configDataGDTribulationEntryInfo.BossCreditGroupId && GameStaticVar.gamePlayer._0024RpD(_1, value.StageIndex, out var _))
+			if (value.GroupId == configDataGDTribulationEntryInfo.BossCreditGroupId && GameStaticVar.gamePlayer._0024HUD(_1, value.StageIndex, out var _))
 			{
 				return true;
 			}
@@ -965,7 +965,7 @@ public static class GDTribulationMainUtil
 		{
 			result = false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_GDTribulationBossBattle, out _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_GDTribulationBossBattle, out _2))
 		{
 			if (_1)
 			{
@@ -985,8 +985,8 @@ public static class GDTribulationMainUtil
 		RedPointComponent[] componentsInChildren = _1.GetComponentsInChildren<RedPointComponent>();
 		foreach (RedPointComponent obj in componentsInChildren)
 		{
-			obj._0024Dpb(0, _1);
-			obj._0024cpb();
+			obj._0024hpb(0, _1);
+			obj._0024Fpb();
 		}
 	}
 
@@ -1022,7 +1022,7 @@ public static class GDTribulationMainUtil
 		}
 		bool flag2 = false;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataGDTribulationResidentRewardInfo.RewardItemId);
-		flag2 = configDataItemInfo.ItemType != ItemType.ItemType_KillEffectSkin || !ConfigDataCharacterKillEffectInfo.KillEffectIdGetByUnlockItemId(configDataItemInfo.ID, out var _2) || GameStaticVar.gamePlayer._0024qPd(_2);
+		flag2 = configDataItemInfo.ItemType != ItemType.ItemType_KillEffectSkin || !ConfigDataCharacterKillEffectInfo.KillEffectIdGetByUnlockItemId(configDataItemInfo.ID, out var _2) || GameStaticVar.gamePlayer._0024uud(_2);
 		return flag & flag2;
 	}
 
@@ -1037,7 +1037,7 @@ public static class GDTribulationMainUtil
 
 	private static void SetRedPoint(RedPointSystem.E_UIList _1, int _1, int _1)
 	{
-		string text = Singleton<RedPointSystem>.Instance._0024Opb(_1, _1);
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, _1);
+		string text = Singleton<RedPointSystem>.Instance._0024spb(_1, _1);
+		Singleton<RedPointSystem>.Instance._0024ppb(text, _1);
 	}
 }

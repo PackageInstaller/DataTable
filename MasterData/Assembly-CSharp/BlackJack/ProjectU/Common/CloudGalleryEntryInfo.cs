@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public class CloudGalleryEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024vDA;
+	private int _0024yDA;
 
 	[CompilerGenerated]
-	private int _0024VDA;
+	private int _0024YDA;
 
 	[CompilerGenerated]
-	private List<CloudGalleryLevelInfo> _0024wDA;
+	private List<CloudGalleryLevelInfo> _0024zDA;
 
 	[CompilerGenerated]
-	private List<int> _0024WDA;
+	private List<int> _0024ZDA;
 
 	[CompilerGenerated]
-	private int _0024xDA;
+	private int _0024aeA;
 
 	[CompilerGenerated]
-	private int _0024XDA;
+	private int _0024AeA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024vDA;
+			return _0024yDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vDA = value;
+			_0024yDA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VDA;
+			return _0024YDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VDA = value;
+			_0024YDA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wDA;
+			return _0024zDA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024wDA = value;
+			_0024zDA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WDA;
+			return _0024ZDA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024WDA = value;
+			_0024ZDA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xDA;
+			return _0024aeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xDA = value;
+			_0024aeA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XDA;
+			return _0024AeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XDA = value;
+			_0024AeA = value;
 		}
 	}
 

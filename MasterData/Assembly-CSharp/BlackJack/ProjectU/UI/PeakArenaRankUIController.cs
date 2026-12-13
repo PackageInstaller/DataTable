@@ -84,8 +84,8 @@ public class PeakArenaRankUIController : UIControllerBase
 		mEmptyObj.SetActiveSafely(_1.Count <= 0);
 		if (SelfItem != null)
 		{
-			PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024cAD();
-			SelfInfo.UserSummary = projectUPlayerContext.GamePlayer._0024OSD();
+			PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024AFD();
+			SelfInfo.UserSummary = projectUPlayerContext.GamePlayer._0024gyD();
 			if (peakArenaPlayerInfo != null)
 			{
 				SelfInfo.Grade = peakArenaPlayerInfo.Grade;

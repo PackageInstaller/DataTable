@@ -121,7 +121,7 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataSouShenMonsterRefinerNPCInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenMonsterRefinerNPCInfo()

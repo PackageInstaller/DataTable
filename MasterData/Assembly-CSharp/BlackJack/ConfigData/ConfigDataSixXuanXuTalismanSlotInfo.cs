@@ -100,7 +100,7 @@ public sealed class ConfigDataSixXuanXuTalismanSlotInfo : IMessage<ConfigDataSix
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuTalismanSlotInfo()

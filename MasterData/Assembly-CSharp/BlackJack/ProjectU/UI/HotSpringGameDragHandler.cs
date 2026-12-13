@@ -45,7 +45,7 @@ public class HotSpringGameDragHandler : MonoBehaviour, IDragHandler, IEventSyste
 	{
 		if (CanDrag())
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.HotSpringGameDragItemBegin, this);
+			Singleton<EventManager>.Instance._0024VNb(EventID.HotSpringGameDragItemBegin, this);
 			m_dragItem.SetActiveSafely(_1: true);
 			TeaCup.TeaType teaType = (m_isTeaCup ? m_gameInstance.m_gameContext.m_hotSpringTeaBowl.m_finishTeaCup.m_teaType : m_teaType);
 			m_dragItem.RefreshUI(m_wishType, teaType, m_isTeaCup);
@@ -58,7 +58,7 @@ public class HotSpringGameDragHandler : MonoBehaviour, IDragHandler, IEventSyste
 		if (CanDrag())
 		{
 			DragEndInternal(_1);
-			Singleton<EventManager>.Instance._0024sNb(EventID.HotSpringGameDragItemEnd, this);
+			Singleton<EventManager>.Instance._0024VNb(EventID.HotSpringGameDragItemEnd, this);
 		}
 	}
 
@@ -86,7 +86,7 @@ public class HotSpringGameDragHandler : MonoBehaviour, IDragHandler, IEventSyste
 							Command command = CreateCommandOnDragEnd(null);
 							if (command != null)
 							{
-								m_gameInstance._0024Fsc(command);
+								m_gameInstance._0024BWc(command);
 							}
 							return;
 						}
@@ -101,7 +101,7 @@ public class HotSpringGameDragHandler : MonoBehaviour, IDragHandler, IEventSyste
 			Command command2 = CreateCommandOnDragEnd(hotSpringGameActor);
 			if (command2 != null)
 			{
-				m_gameInstance._0024Fsc(command2);
+				m_gameInstance._0024BWc(command2);
 			}
 		}
 	}
@@ -125,14 +125,14 @@ public class HotSpringGameDragHandler : MonoBehaviour, IDragHandler, IEventSyste
 
 	public static Vector3 GetCurrentTouchPosition()
 	{
-		return Input.GetTouch(0).position;
+		return Input.mousePosition;
 	}
 
 	public Command CreateCommandOnDragEnd(HotSpringGameActor _1)
 	{
 		if (!m_isTeaCup && m_wishType == HotSpringGameWishType.HotSpringGameWishType_Tea)
 		{
-			PutTeaToTeaBowl putTeaToTeaBowl = m_gameInstance._0024Dsc<PutTeaToTeaBowl>();
+			PutTeaToTeaBowl putTeaToTeaBowl = m_gameInstance._0024Zwc<PutTeaToTeaBowl>();
 			putTeaToTeaBowl.m_teaType = m_teaType;
 			return putTeaToTeaBowl;
 		}
@@ -148,7 +148,7 @@ public class HotSpringGameDragHandler : MonoBehaviour, IDragHandler, IEventSyste
 				Debug.LogError($"是茶杯类型 但不是茶愿望 错误 wishType:{m_wishType} teaType:{m_teaType}");
 				return null;
 			}
-			PutTeaToActorFromTeaBowl putTeaToActorFromTeaBowl = m_gameInstance._0024Dsc<PutTeaToActorFromTeaBowl>();
+			PutTeaToActorFromTeaBowl putTeaToActorFromTeaBowl = m_gameInstance._0024Zwc<PutTeaToActorFromTeaBowl>();
 			putTeaToActorFromTeaBowl.m_charId = _1.m_charIdInHotSpringRoleInfo;
 			return putTeaToActorFromTeaBowl;
 		}
@@ -156,19 +156,19 @@ public class HotSpringGameDragHandler : MonoBehaviour, IDragHandler, IEventSyste
 		{
 		case HotSpringGameWishType.HotSpringGameWishType_Flower:
 		{
-			PutFlowerToActor putFlowerToActor = m_gameInstance._0024Dsc<PutFlowerToActor>();
+			PutFlowerToActor putFlowerToActor = m_gameInstance._0024Zwc<PutFlowerToActor>();
 			putFlowerToActor.m_charId = _1.m_charIdInHotSpringRoleInfo;
 			return putFlowerToActor;
 		}
 		case HotSpringGameWishType.HotSpringGameWishType_Towel:
 		{
-			PutTowelToActor putTowelToActor = m_gameInstance._0024Dsc<PutTowelToActor>();
+			PutTowelToActor putTowelToActor = m_gameInstance._0024Zwc<PutTowelToActor>();
 			putTowelToActor.m_charId = _1.m_charIdInHotSpringRoleInfo;
 			return putTowelToActor;
 		}
 		case HotSpringGameWishType.HotSpringGameWishType_ZaoDou:
 		{
-			PutZaoDouToActor putZaoDouToActor = m_gameInstance._0024Dsc<PutZaoDouToActor>();
+			PutZaoDouToActor putZaoDouToActor = m_gameInstance._0024Zwc<PutZaoDouToActor>();
 			putZaoDouToActor.m_charId = _1.m_charIdInHotSpringRoleInfo;
 			return putZaoDouToActor;
 		}

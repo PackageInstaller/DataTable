@@ -29,15 +29,15 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 
 	protected override void Init()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
 		base.Init();
 	}
 
 	protected override void UnInit()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionBegin, ActorMoveBegin);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionEnd, ActorMoveEnd);
 		RemoveAllEffect();
 		RemoveAllChinEffectData();
 	}
@@ -108,17 +108,17 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 	public long PlayEfx(EfxOptions _1)
 	{
 		bool flag = !string.IsNullOrEmpty(_1.EfxPath);
-		bool flag2 = (flag ? Singleton<ParticleManager>.Instance._0024aOb(_1.EfxPath) : Singleton<ParticleManager>.Instance._0024Zob(_1.EfxId));
+		bool flag2 = (flag ? Singleton<ParticleManager>.Instance._0024DOb(_1.EfxPath) : Singleton<ParticleManager>.Instance._0024dOb(_1.EfxId));
 		Transform transform = null;
 		if (!_1.OnlyLoop | flag2)
 		{
 			if (_1.ActorId > 0)
 			{
-				transform = ((!flag) ? Singleton<ParticleManager>.Instance._0024Uob(_1) : Singleton<ParticleManager>.Instance._0024vob(_1));
+				transform = ((!flag) ? Singleton<ParticleManager>.Instance._0024yob(_1) : Singleton<ParticleManager>.Instance._0024Yob(_1));
 			}
 			else
 			{
-				transform = ((!flag) ? Singleton<ParticleManager>.Instance._0024yob(_1) : Singleton<ParticleManager>.Instance._0024Yob(_1));
+				transform = ((!flag) ? Singleton<ParticleManager>.Instance._0024BOb(_1) : Singleton<ParticleManager>.Instance._0024cOb(_1));
 			}
 		}
 		MapType mapType = ((_1.MapType != MapType.E_MAIN) ? _1.MapType : MapType.E_MAIN);
@@ -127,7 +127,7 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 
 	public long Play4LoopEffect(Transform _1, MapType _1 = MapType.E_MAIN, Transform _1 = null, int _1 = 0, bool _1 = false)
 	{
-		Transform transform = Singleton<ParticleManager>.Instance._0024Xob(_1, Vector3.zero, _1);
+		Transform transform = Singleton<ParticleManager>.Instance._0024bOb(_1, Vector3.zero, _1);
 		return AddEffect(_1, transform, 0, _1, _1);
 	}
 
@@ -248,7 +248,7 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 
 	public long PlayChainEffect(Transform _1, BattleLineData _1, int _1, MapType _1 = MapType.E_MAIN, Transform _1 = null, int _1 = 0)
 	{
-		Transform transform = Singleton<ParticleManager>.Instance._0024Xob(_1, m_chainEffectOffset, _1);
+		Transform transform = Singleton<ParticleManager>.Instance._0024bOb(_1, m_chainEffectOffset, _1);
 		BattleLineRender orAddComponent = transform.gameObject.GetOrAddComponent<BattleLineRender>();
 		m_tempLineVectors[0] = _1.m_from;
 		m_tempLineVectors[1] = _1.m_to;
@@ -297,9 +297,9 @@ public class BattleSceneEffectManager : Singleton<BattleSceneEffectManager>
 			{
 				ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1.BattleLineData.Value.m_effectId);
 				BattleSceneActor sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(_1.BattleLineData.Value.m_fromId);
-				_1 = sceneActor.BoneBinder._0024fub(configDataCharacterEffectInfo.CharacterSocketType);
+				_1 = sceneActor.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType);
 				SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<SceneActorBase>(_1.BattleLineData.Value.m_toId);
-				Transform transform = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform : sceneActor2.BoneBinder._0024fub(configDataCharacterEffectInfo.CharacterSocketType));
+				Transform transform = ((sceneActor2.BoneBinder == null) ? sceneActor2.transform : sceneActor2.BoneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType));
 				_1 = transform;
 			}
 		}

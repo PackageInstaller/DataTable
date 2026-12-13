@@ -18,7 +18,7 @@ public static class WebInfoUIUtil
 		{
 			return false;
 		}
-		WebInfoShowControl webInfoShowControl = projectUPlayerContext.GamePlayer._0024mTd();
+		WebInfoShowControl webInfoShowControl = projectUPlayerContext.GamePlayer._0024wyd();
 		if (webInfoShowControl == null)
 		{
 			return false;

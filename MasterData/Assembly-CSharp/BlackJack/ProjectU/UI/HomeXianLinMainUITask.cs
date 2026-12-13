@@ -81,7 +81,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 		m_mainCtrl.EventHeroItemClick = null;
 		m_mainCtrl.EventItemClick = null;
 		m_mainCtrl.m_xianLinStoreCtrl.EventOnRewardCb = null;
-		Singleton<EventManager>.Instance._0024pNb(EventID.HomeAuto_Update, OnHomeAutoUpdate);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HomeAuto_Update, OnHomeAutoUpdate);
 		base.ClearAllContextAndRes();
 	}
 
@@ -104,7 +104,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 			m_mainCtrl.EventItemClick = OnItemClick;
 			m_mainCtrl.m_xianLinStoreCtrl.EventOnRewardCb = OnRewardCb;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.HomeAuto_Update, OnHomeAutoUpdate);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HomeAuto_Update, OnHomeAutoUpdate);
 	}
 
 	private void OnHomeAutoUpdate()
@@ -122,7 +122,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 
 	protected override void UpdateDataCache()
 	{
-		m_autoData = GameStaticVar.gamePlayer._0024TVD();
+		m_autoData = GameStaticVar.gamePlayer._0024lbe();
 	}
 
 	protected override void UpdateView()
@@ -172,7 +172,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 
 	private void OnRewardCb()
 	{
-		DateTime dateTime = m_autoData.StartTime.AddSeconds(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeAutoProductIntervalTime));
+		DateTime dateTime = m_autoData.StartTime.AddSeconds(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeAutoProductIntervalTime));
 		if (!(GameStaticVar.playerContext.GetCurrServerTime() > dateTime))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTravelSetTip10);
@@ -227,10 +227,10 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 			StopBuildingAutoCloseNetTask();
 			return;
 		}
-		TravelHomeBuilding travelBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		List<int> _2 = new List<int>();
 		List<int> _3 = new List<int>();
-		bool autoMutex = m_playerContext.GamePlayer._0024owD(out var _, out _2, out _3);
+		bool autoMutex = m_playerContext.GamePlayer._0024FBe(out var _, out _2, out _3);
 		if (travelBuilding.m_delegates.Count == 0 && Enumerable.Count(_3) == 0 && _2.Count == 0)
 		{
 			StartBuildingAutoOpenNetTask();
@@ -292,7 +292,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 
 	private void OnBubbleClick(UIControllerBase _1)
 	{
-		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> enumerable = GameStaticVar.gamePlayer._0024LVD();
+		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> enumerable = GameStaticVar.gamePlayer._0024dbe();
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in enumerable)
 		{
@@ -316,7 +316,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 					ShowRewardUITask.StartUITask(getHomeSceneObjectGiftNetTask2.m_rewardItems);
 				}
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024RNb(EventID.HomeBuilding_Refresh);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HomeBuilding_Refresh);
 			}
 		};
 		getHomeSceneObjectGiftNetTask.Start();
@@ -435,7 +435,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 		}
 		if (!HomeUtility.IsEntryBuildingType(_1))
 		{
-			IHomeBuilding homeBuilding = m_playerContext.GamePlayer._0024HVD<IHomeBuilding>(_1);
+			IHomeBuilding homeBuilding = m_playerContext.GamePlayer._0024zAe<IHomeBuilding>(_1);
 			if (homeBuilding != null)
 			{
 				switch (homeBuilding.GetState(m_playerContext.GetCurrServerTime()))
@@ -446,7 +446,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 				case HomeBuildingState.Unlock:
 				case HomeBuildingState.Normal:
 				{
-					if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024IVD(homeBuilding.GetId(), out var _))
+					if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024abe(homeBuilding.GetId(), out var _))
 					{
 						BuildingUpgradeDescUITask.StartUITask(m_currIntent, homeBuilding.GetBuildingType());
 						return;
@@ -613,7 +613,7 @@ public class HomeXianLinMainUITask(string _1) : UITask(typeof(HomeXianLinMainUIT
 			else
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024RNb(EventID.HomeBuilding_Refresh);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HomeBuilding_Refresh);
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip2);
 			}
 		};

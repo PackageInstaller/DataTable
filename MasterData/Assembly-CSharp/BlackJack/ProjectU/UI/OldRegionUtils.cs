@@ -9,7 +9,7 @@ public static class OldRegionUtils
 {
 	public static ConfigDataOldRegionCopyInfo GetOldRegionInfoByType(OldRegionCopyType _1)
 	{
-		int? num = GameStaticVar.gamePlayer._0024ETd();
+		int? num = GameStaticVar.gamePlayer._0024Oyd();
 		Dictionary<int, ConfigDataOldRegionCopyInfo> allConfigDataOldRegionCopyInfo = ConfigDataLoader.Instance.GetAllConfigDataOldRegionCopyInfo();
 		ConfigDataOldRegionCopyInfo configDataOldRegionCopyInfo = null;
 		foreach (KeyValuePair<int, ConfigDataOldRegionCopyInfo> item in allConfigDataOldRegionCopyInfo)
@@ -44,7 +44,7 @@ public static class OldRegionUtils
 		_1 = configDataBattleSceneInfo.BattleAchievementIds.Count;
 		foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 		{
-			if (GameStaticVar.gamePlayer._0024ufd(battleAchievementId))
+			if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
 			{
 				_1++;
 			}
@@ -57,10 +57,10 @@ public static class OldRegionUtils
 		{
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024eTd();
+		GameStaticVar.gamePlayer._0024oyd();
 		_ = _1.m_belongCopyInfo;
 		int preLevel = _1.PreLevel;
-		if (preLevel == 0 || GameStaticVar.gamePlayer._0024wUD(preLevel))
+		if (preLevel == 0 || GameStaticVar.gamePlayer._0024Nae(preLevel))
 		{
 			return true;
 		}
@@ -77,7 +77,7 @@ public static class OldRegionUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024ETd().HasValue)
+		if (!GameStaticVar.gamePlayer._0024Oyd().HasValue)
 		{
 			if (_1)
 			{
@@ -95,12 +95,12 @@ public static class OldRegionUtils
 			return false;
 		}
 		ConfigDataOldRegionCopyInfo belongCopyInfo = configDataOldRegionLevelInfo.m_belongCopyInfo;
-		if (!belongCopyInfo.IsInOpenTimeRange(GameStaticVar.playerContext.GetCurrServerTime()) || !GameStaticVar.gamePlayer._0024vPd())
+		if (!belongCopyInfo.IsInOpenTimeRange(GameStaticVar.playerContext.GetCurrServerTime()) || !GameStaticVar.gamePlayer._0024zud())
 		{
 			TipWindowUITask.ShowTipWindow(7906, TipWindowUITask.TipType.Normal);
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024kkD(belongCopyInfo.OpenCondition, out var _2))
+		if (!GameStaticVar.gamePlayer._0024aPD(belongCopyInfo.OpenCondition, out var _2))
 		{
 			if (_1)
 			{
@@ -133,7 +133,7 @@ public static class OldRegionUtils
 		{
 			return false;
 		}
-		int? num = GameStaticVar.gamePlayer._0024ETd();
+		int? num = GameStaticVar.gamePlayer._0024Oyd();
 		if (!num.HasValue)
 		{
 			return false;
@@ -153,7 +153,7 @@ public static class OldRegionUtils
 			{
 				return false;
 			}
-			int? num = GameStaticVar.gamePlayer._0024ETd();
+			int? num = GameStaticVar.gamePlayer._0024Oyd();
 			foreach (int copy in ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(num.Value).CopyList)
 			{
 				ConfigDataOldRegionCopyInfo configDataOldRegionCopyInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionCopyInfo(copy);
@@ -169,23 +169,23 @@ public static class OldRegionUtils
 
 	public static void UpdateOldRegionRedPoint()
 	{
-		int? num = GameStaticVar.gamePlayer._0024ETd();
+		int? num = GameStaticVar.gamePlayer._0024Oyd();
 		if (num.HasValue)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024lUd(GameFunctionType.GameFunctionType_OldRegionBattle, num.Value) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OldRegionBattle, _1: false);
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_OLDREGION, (!flag) ? 1 : 0);
+			bool flag = GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_OldRegionBattle, num.Value) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OldRegionBattle, _1: false);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_OLDREGION, (!flag) ? 1 : 0);
 		}
 	}
 
 	public static void AddOldRedPoint()
 	{
-		int? num = GameStaticVar.gamePlayer._0024ETd();
+		int? num = GameStaticVar.gamePlayer._0024Oyd();
 		if (num.HasValue)
 		{
-			if (!GameStaticVar.gamePlayer._0024lUd(GameFunctionType.GameFunctionType_OldRegionBattle, num.Value))
+			if (!GameStaticVar.gamePlayer._0024vzd(GameFunctionType.GameFunctionType_OldRegionBattle, num.Value))
 			{
-				GameStaticVar.gamePlayer._0024mUd(GameFunctionType.GameFunctionType_OldRegionBattle);
-				GameStaticVar.gamePlayer._0024NUd(GameFunctionType.GameFunctionType_OldRegionBattle, num.Value);
+				GameStaticVar.gamePlayer._0024wzd(GameFunctionType.GameFunctionType_OldRegionBattle);
+				GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_OldRegionBattle, num.Value);
 			}
 			UpdateOldRegionRedPoint();
 		}

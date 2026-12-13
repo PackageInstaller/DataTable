@@ -9,8 +9,8 @@ public class ActorBufEffectTargetsCollectorBySpecialActorIncludeFacilitie : Acto
 	{
 	}
 
-	protected override IEnumerable<BattleActorChar> _0024chC()
+	protected override IEnumerable<BattleActorChar> _0024YlC()
 	{
-		return m_buf._0024El()._0024oqC();
+		return m_buf._0024El()._0024QUC();
 	}
 }

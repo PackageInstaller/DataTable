@@ -88,7 +88,7 @@ public class SouShenCardGroupSelectItemUIController : ScrollItemBaseUIController
 	{
 		SouShenCardGroupEditUtil.SendRenameReq(GroupId, _1, delegate
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024czD(GroupId) : null);
+			SouShenCardGroupInfo souShenCardGroupInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024aEe(GroupId) : null);
 			m_nameTxt.text = SouShenCardGroupEditUtil.GetGroupName(souShenCardGroupInfo);
 		});
 	}

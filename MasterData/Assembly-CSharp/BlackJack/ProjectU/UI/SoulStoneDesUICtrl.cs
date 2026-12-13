@@ -66,7 +66,7 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 		m_uiPosState.SetToUIStateExtra("Soul");
 		_ = GameManager.Instance.PlayerContext;
 		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(_1, _1.CharacterId);
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024Did()[_1];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
 		WeaponSlotStatus key = keyValuePair.Key;
 		_ = keyValuePair.Value;
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = staticActor);
@@ -106,7 +106,7 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 		m_uiPosState.SetToUIStateExtra("Normal", true);
 		_ = GameManager.Instance.PlayerContext;
 		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(CharDetailType, _1.CharacterId);
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024Did()[_1];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
 		_ = keyValuePair.Key;
 		_ = keyValuePair.Value;
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = staticActor);
@@ -118,7 +118,7 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 	public void ShowSoulViewPlanInsertMode(SoulPlanInfo _1, int _1, SoulItemInfo _1)
 	{
 		m_uiPosState.SetToUIStateExtra("Soul");
-		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<SoulItemInfo>(_1.m_soulInstanceIds[_1]);
+		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<SoulItemInfo>(_1.m_soulInstanceIds[_1]);
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
 		if (soulItemInfo == null)
 		{
@@ -144,7 +144,7 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 	public void ShowSoulViewPlanCompareMode(SoulPlanInfo _1, int _1, WeaponInfo _1)
 	{
 		m_uiPosState.SetToUIStateExtra("Soul");
-		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<SoulItemInfo>(_1.m_soulInstanceIds[_1]);
+		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<SoulItemInfo>(_1.m_soulInstanceIds[_1]);
 		WeaponSlotStatus _2 = WeaponSlotStatus.Inlayed;
 		SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(_1, _1, CharDetailType, ref _2);
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
@@ -178,7 +178,7 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 		_ = GameManager.Instance.PlayerContext;
 		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(_1, _1.CharacterId);
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = staticActor);
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024Did()[_1];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
 		_ = keyValuePair.Key;
 		_ = keyValuePair.Value;
 		m_soulDesLeft.SetActiveSafely(_1: true);

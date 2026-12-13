@@ -6,26 +6,26 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationSPCharInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024IgA;
+	private readonly int _0024LgA;
 
 	[CompilerGenerated]
-	private int _0024jgA;
+	private int _0024mgA;
 
 	[CompilerGenerated]
-	private readonly List<int> _0024JgA;
+	private readonly List<int> _0024MgA;
 
 	[CompilerGenerated]
-	private readonly List<int> _0024kgA;
+	private readonly List<int> _0024ngA;
 
 	[CompilerGenerated]
-	private int _0024KgA;
+	private int _0024NgA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024IgA;
+			return _0024LgA;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class GDTribulationSPCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jgA;
+			return _0024mgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jgA = value;
+			_0024mgA = value;
 		}
 	}
 
@@ -48,7 +48,7 @@ public class GDTribulationSPCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JgA;
+			return _0024MgA;
 		}
 	}
 
@@ -57,7 +57,7 @@ public class GDTribulationSPCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kgA;
+			return _0024ngA;
 		}
 	}
 
@@ -66,25 +66,25 @@ public class GDTribulationSPCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KgA;
+			return _0024NgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KgA = value;
+			_0024NgA = value;
 		}
 	}
 
 	public GDTribulationSPCharInfo(int _1)
 	{
-		_0024IgA = _1;
+		_0024LgA = _1;
 		UpInnerCosts = 0;
-		_0024JgA = new List<int>();
-		_0024kgA = new List<int>();
+		_0024MgA = new List<int>();
+		_0024ngA = new List<int>();
 		TreasureIdEquiped = 0;
 	}
 
-	public void _0024Yib()
+	public void _0024bIb()
 	{
 		UpInnerCosts = 0;
 		Study3CActiveSkillIds.Clear();

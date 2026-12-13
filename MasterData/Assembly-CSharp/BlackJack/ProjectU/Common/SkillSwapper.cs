@@ -7,17 +7,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class SkillSwapper
 {
-	private List<KeyValuePair<ISkill, ISkill>> _0024Un = new List<KeyValuePair<ISkill, ISkill>>();
+	private List<KeyValuePair<ISkill, ISkill>> _0024qn = new List<KeyValuePair<ISkill, ISkill>>();
 
 	protected List<ISkill> m_skillsSwap = new List<ISkill>();
 
 	protected List<ISkill> m_passiveSkillsSwap = new List<ISkill>();
 
-	private readonly Dictionary<ISkill, int> _0024vn = new Dictionary<ISkill, int>();
+	private readonly Dictionary<ISkill, int> _0024Qn = new Dictionary<ISkill, int>();
 
-	private readonly List<ISkill> _0024Vn = new List<ISkill>();
+	private readonly List<ISkill> _0024rn = new List<ISkill>();
 
-	private readonly BattleActorChar _0024wn;
+	private readonly BattleActorChar _0024Rn;
 
 	protected readonly ISkillEnv m_skillEnv;
 
@@ -25,99 +25,99 @@ public class SkillSwapper
 
 	public SkillSwapper(BattleActorChar _1, ISkillEnv _1)
 	{
-		_0024wn = _1;
+		_0024Rn = _1;
 		m_skillEnv = _1;
-		m_ownerCompSkill = ((IBattleActorCompOwner)_0024wn)._0024XNC();
+		m_ownerCompSkill = ((IBattleActorCompOwner)_0024Rn)._0024UsC();
 	}
 
-	public bool _0024mY(ISkill _1, ISkill _1)
+	public bool _0024KY(ISkill _1, ISkill _1)
 	{
-		_1._0024hoC(_1);
-		_0024MY(_1);
-		_0024OY(_1);
-		_0024pY(_1);
+		_1._0024eSC(_1);
+		_0024lY(_1);
 		_0024nY(_1);
-		BattleActorBase battleActorBase = _1._0024boC();
+		_0024NY(_1);
+		_0024LY(_1);
+		BattleActorBase battleActorBase = _1._0024ysC();
 		if (battleActorBase != null)
 		{
-			IEnumerable<int> source = battleActorBase._0024OCC();
-			if (!_1._0024EoC() && !source.Contains(_1._0024AoC()))
+			IEnumerable<int> source = battleActorBase._0024khC();
+			if (!_1._0024BSC() && !source.Contains(_1._0024XsC()))
 			{
-				_1._0024coC(0);
+				_1._0024zsC(0);
 			}
 		}
 		return true;
 	}
 
-	public void _0024MY(ISkill _1)
+	public void _0024lY(ISkill _1)
 	{
-		IEnumerable<int> enumerable = _1._0024goC();
+		IEnumerable<int> enumerable = _1._0024dSC();
 		if (!enumerable.Any())
 		{
 			return;
 		}
 		foreach (int item in enumerable)
 		{
-			ActorBufBase actorBufBase = _0024wn._0024TBC(item);
+			ActorBufBase actorBufBase = _0024Rn._0024pgC(item);
 			if (actorBufBase != null)
 			{
-				_0024wn._0024JcC(actorBufBase);
+				_0024Rn._0024fGC(actorBufBase);
 			}
 		}
 	}
 
-	public void _0024nY(ISkill _1)
+	public void _0024LY(ISkill _1)
 	{
-		foreach (int item in _1._0024GoC())
+		foreach (int item in _1._0024DSC())
 		{
-			if (_1._0024ZNC())
+			if (_1._0024WsC())
 			{
-				_0024wn._0024jcC(item, 1, -1, BufSrcType.SkillSelf, _0024wn, _1 as ActorSkillBase, null, null);
+				_0024Rn._0024EGC(item, 1, -1, BufSrcType.SkillSelf, _0024Rn, _1 as ActorSkillBase, null, null);
 			}
 			else
 			{
-				_0024wn._0024jcC(item, 1, -1, BufSrcType.PassiveSkill, _0024wn, null, _1 as ActorPassiveSkill, null);
+				_0024Rn._0024EGC(item, 1, -1, BufSrcType.PassiveSkill, _0024Rn, null, _1 as ActorPassiveSkill, null);
 			}
 		}
 	}
 
-	public ISkill _0024NY(int _1, SkillTypeEnum _1)
+	public ISkill _0024mY(int _1, SkillTypeEnum _1)
 	{
 		try
 		{
-			ISkill skill = _0024oY(_1, _1);
+			ISkill skill = _0024MY(_1, _1);
 			if (skill != null)
 			{
 				return skill;
 			}
-			skill = _0024QY(_1, _1);
+			skill = _0024pY(_1, _1);
 			if (skill != null)
 			{
-				_0024OY(skill);
+				_0024nY(skill);
 				return skill;
 			}
-			DebugUtility._0024Pdb($"BattleActorCompSkill::GetSwapSkill fail swapSkillId {_1}");
+			DebugUtility._0024rdb($"BattleActorCompSkill::GetSwapSkill fail swapSkillId {_1}");
 		}
 		catch
 		{
-			DebugUtility._0024Pdb($"BattleActorCompSkill::GetSwapSkill swapSkillId {_1}");
+			DebugUtility._0024rdb($"BattleActorCompSkill::GetSwapSkill swapSkillId {_1}");
 		}
 		return null;
 	}
 
-	private ISkill _0024oY(int _1, SkillTypeEnum _1)
+	private ISkill _0024MY(int _1, SkillTypeEnum _1)
 	{
 		return _1 switch
 		{
-			SkillTypeEnum.PositiveSkill => m_skillsSwap.FirstOrDefault((ISkill skill) => skill._0024AoC() == _1), 
-			SkillTypeEnum.PassiveSkill => m_passiveSkillsSwap.FirstOrDefault((ISkill skill) => skill._0024AoC() == _1), 
+			SkillTypeEnum.PositiveSkill => m_skillsSwap.FirstOrDefault((ISkill skill) => skill._0024XsC() == _1), 
+			SkillTypeEnum.PassiveSkill => m_passiveSkillsSwap.FirstOrDefault((ISkill skill) => skill._0024XsC() == _1), 
 			_ => null, 
 		};
 	}
 
-	public void _0024OY(ISkill _1)
+	public void _0024nY(ISkill _1)
 	{
-		if (_1._0024aoC())
+		if (_1._0024xsC())
 		{
 			m_passiveSkillsSwap.Add(_1);
 		}
@@ -127,9 +127,9 @@ public class SkillSwapper
 		}
 	}
 
-	private void _0024pY(ISkill _1)
+	private void _0024NY(ISkill _1)
 	{
-		if (_1._0024aoC())
+		if (_1._0024xsC())
 		{
 			if (m_passiveSkillsSwap.Contains(_1))
 			{
@@ -142,34 +142,34 @@ public class SkillSwapper
 		}
 	}
 
-	public void _0024PY(int _1)
+	public void _0024oY(int _1)
 	{
-		ISkill skill = m_skillsSwap.Find((ISkill skill2) => skill2._0024AoC() == _1);
+		ISkill skill = m_skillsSwap.Find((ISkill skill2) => skill2._0024XsC() == _1);
 		if (skill != null)
 		{
 			m_skillsSwap.Remove(skill);
 		}
-		foreach (KeyValuePair<ISkill, int> item3 in _0024vn)
+		foreach (KeyValuePair<ISkill, int> item3 in _0024Qn)
 		{
-			if (item3.Key != null && item3.Key._0024AoC() == _1)
+			if (item3.Key != null && item3.Key._0024XsC() == _1)
 			{
-				_0024vn.Remove(item3.Key);
+				_0024Qn.Remove(item3.Key);
 				break;
 			}
 		}
-		KeyValuePair<ISkill, ISkill> item = _0024Un.Find((KeyValuePair<ISkill, ISkill> keyValuePair) => keyValuePair.Key._0024AoC() == _1);
-		if (_0024Un.Contains(item))
+		KeyValuePair<ISkill, ISkill> item = _0024qn.Find((KeyValuePair<ISkill, ISkill> keyValuePair) => keyValuePair.Key._0024XsC() == _1);
+		if (_0024qn.Contains(item))
 		{
-			_0024Un.Remove(item);
+			_0024qn.Remove(item);
 		}
-		KeyValuePair<ISkill, ISkill> item2 = _0024Un.Find((KeyValuePair<ISkill, ISkill> keyValuePair) => keyValuePair.Value._0024AoC() == _1);
-		if (_0024Un.Contains(item2))
+		KeyValuePair<ISkill, ISkill> item2 = _0024qn.Find((KeyValuePair<ISkill, ISkill> keyValuePair) => keyValuePair.Value._0024XsC() == _1);
+		if (_0024qn.Contains(item2))
 		{
-			_0024Un.Remove(item2);
+			_0024qn.Remove(item2);
 		}
 	}
 
-	public IEnumerable<ISkill> _0024qY(SkillTypeEnum _1)
+	public IEnumerable<ISkill> _0024OY(SkillTypeEnum _1)
 	{
 		if (_1 == SkillTypeEnum.PositiveSkill)
 		{
@@ -178,85 +178,85 @@ public class SkillSwapper
 		return m_passiveSkillsSwap;
 	}
 
-	protected ISkill _0024QY(int _1, SkillTypeEnum _1)
+	protected ISkill _0024pY(int _1, SkillTypeEnum _1)
 	{
 		return _1 switch
 		{
-			SkillTypeEnum.PositiveSkill => (ISkill)ActorSkillFactory._0024zfA(_1, m_skillEnv), 
-			SkillTypeEnum.PassiveSkill => ActorSkillFactory._0024ZfA(_1, m_skillEnv), 
+			SkillTypeEnum.PositiveSkill => (ISkill)ActorSkillFactory._0024xfA(_1, m_skillEnv), 
+			SkillTypeEnum.PassiveSkill => ActorSkillFactory._0024XfA(_1, m_skillEnv), 
 			_ => null, 
 		};
 	}
 
-	public bool _0024rY()
+	public bool _0024PY()
 	{
-		if (_0024vn.Count == 0)
+		if (_0024Qn.Count == 0)
 		{
-			return _0024Vn.Count != 0;
+			return _0024rn.Count != 0;
 		}
 		return true;
 	}
 
-	private Dictionary<ISkill, int> _0024RY()
+	private Dictionary<ISkill, int> _0024qY()
 	{
-		return _0024vn;
+		return _0024Qn;
 	}
 
-	public IEnumerable<ISkill> _0024sY()
+	public IEnumerable<ISkill> _0024QY()
 	{
-		return _0024Vn;
+		return _0024rn;
 	}
 
-	public void _0024SY(ISkill _1)
+	public void _0024rY(ISkill _1)
 	{
-		if (_1._0024doC())
+		if (_1._0024aSC())
 		{
-			ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(_1._0024DoC());
+			ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(_1._0024ASC());
 			if (configDataSkillSwapInfo != null)
 			{
-				_0024tY(_1, configDataSkillSwapInfo.SwapSkill);
+				_0024RY(_1, configDataSkillSwapInfo.SwapSkill);
 			}
 		}
 		else
 		{
-			_0024tY(_1, 0);
+			_0024RY(_1, 0);
 		}
 	}
 
-	public void _0024tY(ISkill _1, int _1, bool _1 = false)
+	public void _0024RY(ISkill _1, int _1, bool _1 = false)
 	{
-		if (_1._0024ZNC())
+		if (_1._0024WsC())
 		{
-			if (!_0024vn.ContainsKey(_1) | _1)
+			if (!_0024Qn.ContainsKey(_1) | _1)
 			{
-				_0024vn.set_Item(_1, _1);
+				_0024Qn.set_Item(_1, _1);
 			}
 		}
-		else if (!_0024Vn.Contains(_1))
+		else if (!_0024rn.Contains(_1))
 		{
-			_0024Vn.Add(_1);
+			_0024rn.Add(_1);
 		}
 	}
 
-	private void _0024TY()
+	private void _0024sY()
 	{
-		_0024vn.Clear();
-		_0024Vn.Clear();
+		_0024Qn.Clear();
+		_0024rn.Clear();
 	}
 
-	public void _0024uY(ISkill _1, LogicEvent _1)
+	public void _0024SY(ISkill _1, LogicEvent _1)
 	{
-		if (_1._0024doC())
+		if (_1._0024aSC())
 		{
-			ConfigDataSkillSwapInfo configDataSkillSwapInfo = _0024UY(_1, _1, _1._0024AoC());
-			if (configDataSkillSwapInfo != null && configDataSkillSwapInfo.NeedSuccessiveCheck && _0024vn.TryGetValue(_1, out var value))
+			ConfigDataSkillSwapInfo configDataSkillSwapInfo = _0024tY(_1, _1, _1._0024XsC());
+			if (configDataSkillSwapInfo != null && configDataSkillSwapInfo.NeedSuccessiveCheck && _0024Qn.TryGetValue(_1, out var value))
 			{
-				_0024UY(_1, _1, value);
+				_0024tY(_1, _1, value);
 			}
 		}
 	}
 
-	private ConfigDataSkillSwapInfo _0024UY(ISkill _1, LogicEvent _1, int _1)
+	private ConfigDataSkillSwapInfo _0024tY(ISkill _1, LogicEvent _1, int _1)
 	{
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
 		if (configDataSkillInfo != null)
@@ -264,9 +264,9 @@ public class SkillSwapper
 			if (configDataSkillInfo.SkillSwap != 0)
 			{
 				ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(configDataSkillInfo.SkillSwap);
-				if (_0024vY(_1, configDataSkillSwapInfo))
+				if (_0024TY(_1, configDataSkillSwapInfo))
 				{
-					_0024tY(_1, configDataSkillSwapInfo.SwapSkill, _1: true);
+					_0024RY(_1, configDataSkillSwapInfo.SwapSkill, _1: true);
 				}
 				return configDataSkillSwapInfo;
 			}
@@ -277,9 +277,9 @@ public class SkillSwapper
 					foreach (int skillSwap in configDataSkillInfo.SkillSwapList)
 					{
 						configDataSkillSwapInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(skillSwap);
-						if (_0024vY(_1, configDataSkillSwapInfo2))
+						if (_0024TY(_1, configDataSkillSwapInfo2))
 						{
-							_0024tY(_1, configDataSkillSwapInfo2.SwapSkill, _1: true);
+							_0024RY(_1, configDataSkillSwapInfo2.SwapSkill, _1: true);
 						}
 					}
 					return configDataSkillSwapInfo2;
@@ -289,7 +289,7 @@ public class SkillSwapper
 		return null;
 	}
 
-	private bool _0024vY(LogicEvent _1, ConfigDataSkillSwapInfo _1)
+	private bool _0024TY(LogicEvent _1, ConfigDataSkillSwapInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -350,7 +350,7 @@ public class SkillSwapper
 			break;
 		}
 		case LogicEventIDDefine.LogicEventIDDefine_Damage:
-			if ((_1 as LogicEventDamage).DamageInfo.m_srcActor != _0024wn)
+			if ((_1 as LogicEventDamage).DamageInfo.m_srcActor != _0024Rn)
 			{
 				break;
 			}
@@ -390,52 +390,52 @@ public class SkillSwapper
 		return false;
 	}
 
-	public bool _0024VY()
+	public bool _0024uY()
 	{
-		_0024Un.Clear();
-		if (!_0024rY())
+		_0024qn.Clear();
+		if (!_0024PY())
 		{
 			return false;
 		}
-		foreach (KeyValuePair<ISkill, int> item in _0024RY())
+		foreach (KeyValuePair<ISkill, int> item in _0024qY())
 		{
-			_0024wY(item.Key, item.Value);
+			_0024UY(item.Key, item.Value);
 		}
-		foreach (ISkill item2 in _0024sY())
+		foreach (ISkill item2 in _0024QY())
 		{
-			_0024wY(item2);
+			_0024UY(item2);
 		}
-		_0024TY();
+		_0024sY();
 		return true;
 	}
 
-	private void _0024wY(ISkill _1, int _1 = 0)
+	private void _0024UY(ISkill _1, int _1 = 0)
 	{
 		ISkill skill = null;
 		int num = 0;
-		if (_1._0024EoC())
+		if (_1._0024BSC())
 		{
-			num = ConfigDataLoader.Instance.GetAngerSkillIdByAngerSlotIdAndPoint(_1._0024foC(), _0024wn._0024CdC(_1._0024foC()));
+			num = ConfigDataLoader.Instance.GetAngerSkillIdByAngerSlotIdAndPoint(_1._0024cSC(), _0024Rn._0024yhC(_1._0024cSC()));
 		}
 		else
 		{
-			num = ((_1 != 0) ? _1 : ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(_1._0024DoC()).SwapSkill);
+			num = ((_1 != 0) ? _1 : ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(_1._0024ASC()).SwapSkill);
 		}
-		skill = _0024NY(num, _1._0024zNC());
-		_0024mY(_1, skill);
-		_0024Un.Add(new KeyValuePair<ISkill, ISkill>(_1, skill));
+		skill = _0024mY(num, _1._0024wsC());
+		_0024KY(_1, skill);
+		_0024qn.Add(new KeyValuePair<ISkill, ISkill>(_1, skill));
 	}
 
-	public List<KeyValuePair<ISkill, ISkill>> _0024WY()
+	public List<KeyValuePair<ISkill, ISkill>> _0024vY()
 	{
-		return _0024Un;
+		return _0024qn;
 	}
 
-	public void _0024xY(TurnBackTimeSkillInfoOld _1)
+	public void _0024VY(TurnBackTimeSkillInfoOld _1)
 	{
 		foreach (ISkill item2 in m_skillsSwap)
 		{
-			UTuple<int, int> item = new UTuple<int, int>(item2._0024AoC(), item2._0024BoC());
+			UTuple<int, int> item = new UTuple<int, int>(item2._0024XsC(), item2._0024YsC());
 			_1.m_skillsSwapOld.Add(item);
 		}
 	}

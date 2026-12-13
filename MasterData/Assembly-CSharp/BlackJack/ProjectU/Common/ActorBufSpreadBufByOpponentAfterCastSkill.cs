@@ -14,47 +14,47 @@ public class ActorBufSpreadBufByOpponentAfterCastSkill : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024Hs(), _0024is(), _0024Is());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024hs(), _0024Hs(), _0024is());
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		_0024Gs();
+		m_bufEffectTargetsCollector._0024RkC();
+		_0024gs();
 	}
 
-	protected void _0024Gs()
+	protected void _0024gs()
 	{
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024bab();
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024js());
+		m_owner._0024Cab();
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Is());
 		if (configDataBufCategorySetInfo == null)
 		{
-			DebugUtility._0024Pdb("ActorBufSpreadBufBySelf::OnTriggerAction bufCategorySetInfo == null BufCategorySetId:{0}", _0024js());
+			DebugUtility._0024rdb("ActorBufSpreadBufBySelf::OnTriggerAction bufCategorySetInfo == null BufCategorySetId:{0}", _0024Is());
 			return;
 		}
 		RepeatedField<BufCategory> categories = configDataBufCategorySetInfo.Categories;
 		int num = 0;
-		BattleActorBase battleActorBase = _0024hs();
+		BattleActorBase battleActorBase = _0024Gs();
 		if (battleActorBase != null)
 		{
-			foreach (ActorBufBase item in battleActorBase._0024uBC().ToList())
+			foreach (ActorBufBase item in battleActorBase._0024PgC().ToList())
 			{
 				BattleActorChar battleActorChar = ((_0024bl() != null) ? _0024bl() : m_owner);
 				if (!item._0024Dl(categories) || !item.Config.CanSpread)
@@ -62,7 +62,7 @@ public class ActorBufSpreadBufByOpponentAfterCastSkill : ActorBufTriggerable
 					continue;
 				}
 				int num2 = item._0024Fl();
-				if (_0024ks() == 1)
+				if (_0024Js() == 1)
 				{
 					num2 = item.Config.LifeTime;
 				}
@@ -72,27 +72,27 @@ public class ActorBufSpreadBufByOpponentAfterCastSkill : ActorBufTriggerable
 					{
 						battleActorChar = item._0024bl();
 					}
-					ActorBufTriggerHelper._0024Xu(_0024nFC(), item._0024wK(), item._0024xK(), num2, BufSrcType.BuffApply, battleActorChar, null, this);
-					if (++num >= _0024Js() && _0024Js() > 0)
+					ActorBufTriggerHelper._0024xu(_0024JkC(), item._0024wK(), item._0024xK(), num2, BufSrcType.BuffApply, battleActorChar, null, this);
+					if (++num >= _0024js() && _0024js() > 0)
 					{
 						break;
 					}
 				}
 			}
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 
-	private BattleActorBase _0024hs()
+	private BattleActorBase _0024Gs()
 	{
-		ActorSkillBase activeSkill = _0024El()._0024SYC().ActiveSkill;
+		ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
 		if (activeSkill != null)
 		{
-			if (activeSkill._0024boC() != m_owner)
+			if (activeSkill._0024ysC() != m_owner)
 			{
 				return m_owner;
 			}
-			List<BattleActorBase> list = activeSkill._0024ZeA();
+			List<BattleActorBase> list = activeSkill._0024XeA();
 			if (list.Count > 0)
 			{
 				return list.get_Item(0);
@@ -101,32 +101,32 @@ public class ActorBufSpreadBufByOpponentAfterCastSkill : ActorBufTriggerable
 		return null;
 	}
 
-	private int _0024Hs()
+	private int _0024hs()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024is()
+	private int _0024Hs()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024Is()
+	private int _0024is()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private int _0024js()
+	private int _0024Is()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private int _0024Js()
+	private int _0024js()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	private int _0024ks()
+	private int _0024Js()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}

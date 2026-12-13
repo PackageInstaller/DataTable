@@ -7,37 +7,37 @@ namespace BlackJack.ProjectU.Common;
 public class WorldWayPointEventInfo
 {
 	[CompilerGenerated]
-	private int _0024juA;
+	private int _0024awA;
 
 	[CompilerGenerated]
-	private byte _0024JuA;
+	private byte _0024AwA;
 
 	[CompilerGenerated]
-	private byte _0024kuA;
+	private byte _0024bwA;
 
 	[CompilerGenerated]
-	private int _0024KuA;
+	private int _0024BwA;
 
 	[CompilerGenerated]
-	private int _0024luA;
+	private int _0024cwA;
 
 	[CompilerGenerated]
-	private DateTime _0024LuA;
+	private DateTime _0024CwA;
 
 	[CompilerGenerated]
-	private ConfigDataWayPointEventInfo _0024muA;
+	private ConfigDataWayPointEventInfo _0024dwA;
 
 	public int EventId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024juA;
+			return _0024awA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024juA = value;
+			_0024awA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JuA;
+			return _0024AwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JuA = value;
+			_0024AwA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kuA;
+			return _0024bwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kuA = value;
+			_0024bwA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KuA;
+			return _0024BwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KuA = value;
+			_0024BwA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024luA;
+			return _0024cwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024luA = value;
+			_0024cwA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LuA;
+			return _0024CwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LuA = value;
+			_0024CwA = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024muA;
+			return _0024dwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024muA = value;
+			_0024dwA = value;
 		}
 	}
 

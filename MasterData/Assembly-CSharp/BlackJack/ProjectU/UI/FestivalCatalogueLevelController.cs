@@ -46,7 +46,7 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 
 	public int ActivityId => m_rootCtrl.m_belongtask.ConfSeaSetting.ActivityID;
 
-	public ILBOperationalActivityBase ActivityInfo => GameStaticVar.gamePlayer._0024eTD(ActivityId);
+	public ILBOperationalActivityBase ActivityInfo => GameStaticVar.gamePlayer._0024VYD(ActivityId);
 
 	public void ShowView(int _1 = 0)
 	{
@@ -99,11 +99,11 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 		});
 		for (int num = 0; num < m_activitycfg.Count && num < m_items.Count; num++)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024yTD(ActivityId, m_activitycfg.get_Item(num).ID, out var _);
+			bool flag = GameStaticVar.gamePlayer._0024PzD(ActivityId, m_activitycfg.get_Item(num).ID, out var _);
 			bool flag2 = false;
 			if (m_activitycfg.get_Item(num).DialogSectionId > 0)
 			{
-				flag2 = GameStaticVar.gamePlayer._0024xTD(m_activitycfg.get_Item(num).ID);
+				flag2 = GameStaticVar.gamePlayer._0024OzD(m_activitycfg.get_Item(num).ID);
 			}
 			else
 			{
@@ -111,7 +111,7 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
 					ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-					if (GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaBattleSectionInfo.StartLevel))
+					if (GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaBattleSectionInfo.StartLevel))
 					{
 						flag2 = true;
 					}
@@ -127,13 +127,13 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 
 	private void GetLeftDay(ConfigDataUnrealSeaInfo _1, ref int _1, ref int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(ActivityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(ActivityId);
 		if (iLBOperationalActivityBase == null)
 		{
 			return;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		DateTime dateTime = iLBOperationalActivityBase._0024FCe();
+		DateTime dateTime = iLBOperationalActivityBase._0024RIe();
 		if (_1.DaysSinceFuncOpen > 0)
 		{
 			DateTime dateTime2 = dateTime.AddDays(_1.DaysSinceFuncOpen);
@@ -142,7 +142,7 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 				_1 = (dateTime2.Date - currServerTime.Date).Days;
 				return;
 			}
-			dateTime2 = GameStaticVar.gamePlayer._0024fDD(dateTime2);
+			dateTime2 = GameStaticVar.gamePlayer._0024DID(dateTime2);
 			_1 = (int)Mathf.Ceil((float)(dateTime2 - currServerTime).TotalHours);
 		}
 	}
@@ -159,8 +159,8 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 				return;
 			}
 			m_titleText.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_titleText.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024gCe().ToString(text);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_titleText.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
 		}
 		else
 		{
@@ -180,7 +180,7 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
 		if (configDataUnrealSeaLevelInfo != null)
 		{
-			if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(_1.m_energyCost))
+			if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.m_energyCost))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -195,13 +195,13 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 	private bool IsItemOpen(int _1, ConfigDataUnrealSeaInfo _1, bool _1 = false)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024yTD(_1, _1.ID, out _2))
+		if (!GameStaticVar.gamePlayer._0024PzD(_1, _1.ID, out _2))
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 			if (iLBOperationalActivityBase != null && _2 == 7310)
 			{
 				DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-				DateTime dateTime = iLBOperationalActivityBase._0024FCe();
+				DateTime dateTime = iLBOperationalActivityBase._0024RIe();
 				if (_1.DaysSinceFuncOpen > 0)
 				{
 					DateTime dateTime2 = dateTime.AddDays(_1.DaysSinceFuncOpen);
@@ -210,7 +210,7 @@ public sealed class FestivalCatalogueLevelController : UIControllerBase
 						int days = (dateTime2.Date - currServerTime.Date).Days;
 						if (days > 0)
 						{
-							string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
+							string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
 							if (_1)
 							{
 								TipWindowUITask.ShowTipWindow(text);

@@ -9,13 +9,13 @@ public class QualityGameObject : MonoBehaviour, IQualityInterface
 
 	public int mMapIndex;
 
-	private MapType _0024DwA;
+	private MapType _0024UXA;
 
-	private bool _0024ewA;
+	private bool _0024vXA;
 
 	public void ChangeQuality(int _1)
 	{
-		if (_0024ewA || BattleSceneTask.Instance == null || (_0024DwA == BattleSceneTask.Instance.m_currentScene && (!BattleSceneTask.Instance.IsMultiScene || mMapIndex == BattleSceneTask.Instance.CurMapIndex)))
+		if (_0024vXA || BattleSceneTask.Instance == null || (_0024UXA == BattleSceneTask.Instance.m_currentScene && (!BattleSceneTask.Instance.IsMultiScene || mMapIndex == BattleSceneTask.Instance.CurMapIndex)))
 		{
 			if (_1 >= (int)mOpenQuality)
 			{
@@ -28,9 +28,9 @@ public class QualityGameObject : MonoBehaviour, IQualityInterface
 		}
 	}
 
-	public void _0024oOb(MapType _1)
+	public void _0024ROb(MapType _1)
 	{
-		if (_0024DwA == _1)
+		if (_0024UXA == _1)
 		{
 			ChangeQuality((int)Singleton<QualityManager>.Instance.CurrentQuality);
 		}
@@ -38,10 +38,10 @@ public class QualityGameObject : MonoBehaviour, IQualityInterface
 
 	public void RegisterQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Quality_Change, ChangeQuality);
-		Singleton<EventManager>.Instance._0024nNb(EventID.Change_BattleScene, (MapType mapType) =>
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024QNb(EventID.Change_BattleScene, (MapType mapType) =>
 		{
-			if (_0024DwA == mapType)
+			if (_0024UXA == mapType)
 			{
 				ChangeQuality((int)Singleton<QualityManager>.Instance.CurrentQuality);
 			}
@@ -50,10 +50,10 @@ public class QualityGameObject : MonoBehaviour, IQualityInterface
 
 	public void RemoveQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Quality_Change, ChangeQuality);
-		Singleton<EventManager>.Instance._0024PNb(EventID.Change_BattleScene, (MapType mapType) =>
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024tNb(EventID.Change_BattleScene, (MapType mapType) =>
 		{
-			if (_0024DwA == mapType)
+			if (_0024UXA == mapType)
 			{
 				ChangeQuality((int)Singleton<QualityManager>.Instance.CurrentQuality);
 			}
@@ -66,17 +66,17 @@ public class QualityGameObject : MonoBehaviour, IQualityInterface
 		ChangeQuality((int)Singleton<QualityManager>.Instance.CurrentQuality);
 		if (gameObject.scene.name.Contains("Camp_"))
 		{
-			_0024ewA = true;
+			_0024vXA = true;
 			return;
 		}
-		_0024ewA = false;
+		_0024vXA = false;
 		if (gameObject.scene.name.Contains("_Battle"))
 		{
-			_0024DwA = MapType.E_BATTLE;
+			_0024UXA = MapType.E_BATTLE;
 		}
 		else
 		{
-			_0024DwA = MapType.E_MAIN;
+			_0024UXA = MapType.E_MAIN;
 		}
 	}
 

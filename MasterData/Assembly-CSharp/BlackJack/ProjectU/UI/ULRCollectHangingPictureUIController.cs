@@ -29,7 +29,7 @@ public class ULRCollectHangingPictureUIController : UIControllerBase
 
 	public void UpdateView(int _1)
 	{
-		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = ULRCollectUtils.GetBoxInfoById(_1)._0024QMb();
+		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = ULRCollectUtils.GetBoxInfoById(_1)._0024uMb();
 		if (configDataULRBoxOtherInfo != null)
 		{
 			if (!string.IsNullOrEmpty(configDataULRBoxOtherInfo.HangPaintImageLeft))

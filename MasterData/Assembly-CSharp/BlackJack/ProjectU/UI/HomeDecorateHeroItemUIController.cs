@@ -84,9 +84,9 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 	public void ShowItem(StaticActor _1)
 	{
 		StaticActor = _1;
-		Id = _1._0024QeC();
+		Id = _1._0024MIC();
 		ObjType = HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character;
-		UIUtility.SetSmallHeadIcon(m_iconImage, m_qualityImage, _1._0024QeC());
+		UIUtility.SetSmallHeadIcon(m_iconImage, m_qualityImage, _1._0024MIC());
 		UIUtility.SetImageDefault(m_iconImage.gameObject);
 		UIUtility.SetImageDefault(m_qualityImage.gameObject);
 		m_canDrag = true;
@@ -95,12 +95,12 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 	public void ShowItem(int _1, int _1)
 	{
 		Id = _1;
-		StaticActor = GameStaticVar.gamePlayer._0024ahD(_1) as StaticActor;
+		StaticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
 		ObjType = HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter;
 		UIUtility.SetSmallHeadIcon(m_iconImage, m_qualityImage, _1);
 		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(_1, _1);
 		m_iconImage.sprite = AssetUtility.GetSprite(playerSmallHeadIconImageName);
-		if (StaticActor == null || !StaticActor._0024jGd().Contains(_1))
+		if (StaticActor == null || !StaticActor._0024Lld().Contains(_1))
 		{
 			UIUtility.SetImageGray(m_iconImage.gameObject);
 			UIUtility.SetImageGray(m_qualityImage.gameObject);
@@ -215,11 +215,7 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 
 	private Vector3 GetCurrentTouchPosition()
 	{
-		if (Input.touchCount == 1)
-		{
-			return Input.GetTouch(0).position;
-		}
-		return m_pointDownPos;
+		return Input.mousePosition;
 	}
 
 	public void OnPointerDown(PointerEventData _1)

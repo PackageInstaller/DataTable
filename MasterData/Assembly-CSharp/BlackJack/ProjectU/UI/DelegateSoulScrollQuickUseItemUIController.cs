@@ -44,7 +44,7 @@ public class DelegateSoulScrollQuickUseItemUIController : UIControllerBase
 		DelegateSoulScrollQuickUseUtility.TryGetMissionIdByItemId(_1, out var _2);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
 		bool flag = DelegateSoulScrollQuickUseUtility.IsMissionOpened(_2);
-		int num = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024MOd(_1, configDataItemInfo.ItemType) : 0);
+		int num = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(_1, configDataItemInfo.ItemType) : 0);
 		m_nameText.text = DelegateSoulScrollQuickUseUtility.GetItemName(_1);
 		m_countText.text = num.ToString();
 		m_stateController.SetToUIStateExtra(flag ? "Used" : "Use");

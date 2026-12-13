@@ -7,24 +7,6 @@ namespace BlackJack.ProjectU.Common;
 public class Property
 {
 	[CompilerGenerated]
-	private int _0024YBA;
-
-	[CompilerGenerated]
-	private int _0024zBA;
-
-	[CompilerGenerated]
-	private int _0024ZBA;
-
-	[CompilerGenerated]
-	private int _0024acA;
-
-	[CompilerGenerated]
-	private int _0024AcA;
-
-	[CompilerGenerated]
-	private int _0024bcA;
-
-	[CompilerGenerated]
 	private int _0024BcA;
 
 	[CompilerGenerated]
@@ -42,91 +24,25 @@ public class Property
 	[CompilerGenerated]
 	private int _0024ecA;
 
+	[CompilerGenerated]
+	private int _0024EcA;
+
+	[CompilerGenerated]
+	private int _0024fcA;
+
+	[CompilerGenerated]
+	private int _0024FcA;
+
+	[CompilerGenerated]
+	private int _0024gcA;
+
+	[CompilerGenerated]
+	private int _0024GcA;
+
+	[CompilerGenerated]
+	private int _0024hcA;
+
 	public int HpMaxBase
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024YBA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024YBA = value;
-		}
-	}
-
-	public int PhysicDefendBase
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024zBA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024zBA = value;
-		}
-	}
-
-	public int MagicDefendBase
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024ZBA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024ZBA = value;
-		}
-	}
-
-	public int AttackBase
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024acA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024acA = value;
-		}
-	}
-
-	public int SpiritBase
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024AcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024AcA = value;
-		}
-	}
-
-	public int CriticalRateBase
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024bcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024bcA = value;
-		}
-	}
-
-	public int HpMax
 	{
 		[CompilerGenerated]
 		get
@@ -140,7 +56,7 @@ public class Property
 		}
 	}
 
-	public int PhysicDefend
+	public int PhysicDefendBase
 	{
 		[CompilerGenerated]
 		get
@@ -154,7 +70,7 @@ public class Property
 		}
 	}
 
-	public int MagicDefend
+	public int MagicDefendBase
 	{
 		[CompilerGenerated]
 		get
@@ -168,7 +84,7 @@ public class Property
 		}
 	}
 
-	public int Attack
+	public int AttackBase
 	{
 		[CompilerGenerated]
 		get
@@ -182,7 +98,7 @@ public class Property
 		}
 	}
 
-	public int Spirit
+	public int SpiritBase
 	{
 		[CompilerGenerated]
 		get
@@ -196,7 +112,7 @@ public class Property
 		}
 	}
 
-	public int CriticalRate
+	public int CriticalRateBase
 	{
 		[CompilerGenerated]
 		get
@@ -207,6 +123,90 @@ public class Property
 		set
 		{
 			_0024ecA = value;
+		}
+	}
+
+	public int HpMax
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024EcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024EcA = value;
+		}
+	}
+
+	public int PhysicDefend
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024fcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024fcA = value;
+		}
+	}
+
+	public int MagicDefend
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024FcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024FcA = value;
+		}
+	}
+
+	public int Attack
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024gcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024gcA = value;
+		}
+	}
+
+	public int Spirit
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024GcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024GcA = value;
+		}
+	}
+
+	public int CriticalRate
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024hcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024hcA = value;
 		}
 	}
 }

@@ -155,7 +155,7 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 				TimeSpan timeSpan = data.refreshTime - PlayerContext.GetCurrServerTime();
 				if (timeSpan.Days <= 0)
 				{
-					string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GoodStartSale);
+					string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
 					item.m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(timeSpan));
 				}
 			}

@@ -8,7 +8,7 @@ public abstract class SwordCompetitionDataSectionBase : DataSection
 
 	public int SelectedChapter;
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_SwordCompetition;
 	}

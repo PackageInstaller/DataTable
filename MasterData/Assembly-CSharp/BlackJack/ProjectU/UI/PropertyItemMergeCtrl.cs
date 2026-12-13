@@ -27,13 +27,13 @@ public class PropertyItemMergeCtrl : UIControllerBase
 	{
 		m_stateCtrl.SetToUIStateExtra("Normal");
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		UIUtility.SetCharacterPropImg(m_imgIcon, _1);
 		if (m_unlocktxt != null)
 		{
 			if (_1 > 0)
 			{
-				m_unlocktxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+				m_unlocktxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
 			}
 			else
 			{

@@ -103,12 +103,12 @@ public class GDBattlePushInfoUITask : UITask
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void AnalyzeIntent(UIIntentCustom _1)
@@ -154,7 +154,7 @@ public class GDBattlePushInfoUITask : UITask
 			if (flag)
 			{
 				Pause();
-				Singleton<EventManager>.Instance._0024SNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
+				Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
 			}
 		});
 	}

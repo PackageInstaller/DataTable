@@ -224,7 +224,7 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		case BtnStateEnum.select:
 		{
 			m_buttonGroupState.SetToUIStateExtra("Extract");
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShouShenLotteryInfo);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShouShenLotteryInfo);
 			m_text.text = string.Format(format, m_cards.Count - m_selectCardDic.Count);
 			break;
 		}
@@ -236,7 +236,7 @@ public class SouShenLotteryUICtrl : UIControllerBase
 
 	private bool IsCardNew(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024aWd(_1);
+		int num = GameStaticVar.gamePlayer._0024kbD(_1);
 		int num2 = Enumerable.Count(m_cards, (int num3) => num3 == _1);
 		return num == num2;
 	}

@@ -91,7 +91,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
 	{
 		InitPipeLineCtx(_1);
-		m_playerContext.GamePlayer._0024eJd(OnTeamLevelUp);
+		m_playerContext.GamePlayer._0024hod(OnTeamLevelUp);
 		return base.OnStart(_1, _1);
 	}
 
@@ -103,7 +103,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 
 	protected override void OnStop()
 	{
-		m_playerContext.GamePlayer._0024EJd(OnTeamLevelUp);
+		m_playerContext.GamePlayer._0024Hod(OnTeamLevelUp);
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", null);
@@ -193,7 +193,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 		foreach (ConfigDataCliqueChallengeLinBaoMatCollectInfo value in ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeLinBaoMatCollectInfo().Values)
 		{
 			int  = 0;
-			if (GameStaticVar.gamePlayer._0024kkD(value.Conditions, out ))
+			if (GameStaticVar.gamePlayer._0024aPD(value.Conditions, out ))
 			{
 				m_sweepItemInfoList.Add(new JianghuSweepItemInfoLinBao(value.ID));
 			}
@@ -271,7 +271,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 	{
 		Debug.Log("JianghuPracticeCollectUITask.OnExRewardButtonClick");
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardShowDropId), list);
+		UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateCollectRewardShowDropId), list);
 		ItemInfo itemInfo = ((list.Count > 0) ? list.get_Item(0) : null);
 		if (itemInfo != null)
 		{
@@ -283,7 +283,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 	{
 		if (m_isNeedShowTeamLevelUp)
 		{
-			CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+			CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 		}
 		ReturnPrevUITask();
 		Pause();
@@ -334,7 +334,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 				{
 					if (m_isNeedShowTeamLevelUp)
 					{
-						CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+						CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 					}
 					m_isNeedShowTeamLevelUp = false;
 					m_isSweeping = false;
@@ -352,7 +352,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 						{
 							if (m_isNeedShowTeamLevelUp)
 							{
-								CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+								CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 							}
 							m_isNeedShowTeamLevelUp = false;
 							m_isSweeping = false;
@@ -377,7 +377,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 			{
 				if (m_isNeedShowTeamLevelUp)
 				{
-					CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+					CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 				}
 				m_isNeedShowTeamLevelUp = false;
 				m_isSweeping = false;
@@ -392,7 +392,7 @@ public class JianghuPracticeCollectUITask(string _1) : UITask(typeof(JianghuPrac
 					{
 						if (m_isNeedShowTeamLevelUp)
 						{
-							CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024VdD(), null);
+							CommonUITask.Instance.HandlePlayerLevelUp(GameStaticVar.gamePlayer._0024uiD(), null);
 						}
 						m_isNeedShowTeamLevelUp = false;
 						m_isSweeping = false;

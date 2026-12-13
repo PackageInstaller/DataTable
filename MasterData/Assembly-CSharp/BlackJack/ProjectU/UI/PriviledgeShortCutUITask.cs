@@ -142,9 +142,9 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 			ConfigDataMonthCardInfo monthCardConfig = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.GiftParams1);
 			ItemInfo itemInfo = monthCardConfig.NeedItems.First();
 			int _2 = int.MinValue;
-			if (GameStaticVar.gamePlayer._0024VTD(_1.ID, out _2))
+			if (GameStaticVar.gamePlayer._0024nzD(_1.ID, out _2))
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MonthCardBuyTip), itemInfo?.Count ?? 0, monthCardConfig.Name), () =>
+				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MonthCardBuyTip), itemInfo?.Count ?? 0, monthCardConfig.Name), () =>
 				{
 					GiftStoreItemExchangeNetTask giftStoreItemExchangeNetTask = new GiftStoreItemExchangeNetTask(_1.ID);
 					giftStoreItemExchangeNetTask.EventOnStop += (Task task) =>
@@ -155,7 +155,7 @@ public sealed class PriviledgeShortCutUITask(string _1) : UITask(typeof(Priviled
 							{
 								ShowRewardUITask.StartUITask(giftStoreItemExchangeNetTask2.RewardList);
 							}
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MonthCardGetTip), monthCardConfig.Name));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MonthCardGetTip), monthCardConfig.Name));
 							m_mainCtrl.Refresh();
 						}
 					};

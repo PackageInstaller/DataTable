@@ -39,8 +39,8 @@ public class HallSceneItemController : HallSceneBaseItemController
 		if (m_refinerInfo != null)
 		{
 			m_text.text = m_refinerInfo.GuildHallMonsterRefinerConf.Name;
-			m_icon.SetActiveSafely(m_refinerInfo._0024pLb().Count > 0);
-			m_numText.text = m_refinerInfo._0024pLb().Count.ToString();
+			m_icon.SetActiveSafely(m_refinerInfo._0024SLb().Count > 0);
+			m_numText.text = m_refinerInfo._0024SLb().Count.ToString();
 		}
 	}
 

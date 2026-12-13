@@ -112,7 +112,7 @@ public class BotGameBetListItemUIController : UIControllerBase
 		{
 			m_missionImage.sprite = AssetUtility.GetSprite(configDataBotGameMissionInfo.Icon);
 		}
-		if (GMManager.Instance != null && GMManager.Instance._0024ZNb())
+		if (GMManager.Instance != null && GMManager.Instance._0024dob())
 		{
 			ShowJoinModeInfoToLog(_1, _1, _1);
 		}

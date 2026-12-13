@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompEventPipe : IBattleCompBase
 {
-	bool _0024KTC();
+	bool _0024nyC();
 
-	bool _0024lTC();
+	bool _0024NyC();
 
-	void _0024LTC(Action _1);
+	void _0024oyC(Action _1);
 
-	void _0024mTC(BattleEvent _1);
+	void _0024OyC(BattleEvent _1);
 }

@@ -41,7 +41,7 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 			m_itemInfo = _1;
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
 			m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			long num = ((_1.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024BeD((CurrencyType)_1.ItemId) : GameStaticVar.gamePlayer._0024MOd(_1.ItemId, _1.ItemType));
+			long num = ((_1.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)_1.ItemId) : GameStaticVar.gamePlayer._0024Qtd(_1.ItemId, _1.ItemType));
 			string format = ((num >= _1.Count) ? "<size=48>{0}</size>/{1}" : "<color=#FD4C4CFF><size=48>{0}</size></color>/{1}");
 			m_valueText.text = string.Format(format, num, _1.Count);
 		}
@@ -131,7 +131,7 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 			m_skillCtrl.ShowSkillItemInfo(_1, SBSectMechanismUIUtil.GetSkillType(_1));
 			if (!_1)
 			{
-				m_unlockText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectOrganSkillLockTip), UIUtility.GetChineseNumbers(_1));
+				m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganSkillLockTip), UIUtility.GetChineseNumbers(_1));
 			}
 		}
 
@@ -318,17 +318,17 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		m_selectedOrganId = _1;
 		m_scrollRect.totalCount = m_organIdList.Count;
 		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
-		int num = GameStaticVar.gamePlayer._0024JXD(m_selectedOrganId);
+		int num = GameStaticVar.gamePlayer._0024Hde(m_selectedOrganId);
 		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(_1);
 		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_1);
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024Tlb(_1, (organLevel == 0) ? 1 : organLevel);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024xlb(_1, (organLevel == 0) ? 1 : organLevel);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSelfBuildSectOrganLevelInfo.CharacterId);
 		ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = ((configDataCharacterInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(configDataCharacterInfo.PropertiesTemplateGroupIds.get_Item(0)) : null);
 		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(configDataSelfBuildSectOrganLevelInfo.FacilitieId);
 		bool flag = configDataCharacterInfo != null;
 		m_typeStateCtrl.SetToUIStateExtra(flag ? "Organ" : "Trap");
 		SBSectMechanismUIUtil.SetOrganTypeState(m_typeIconStateCtrl, configDataSelfBuildSectOrganInfo.Type);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
 		m_levelText.text = $"<size=54>{organLevel}</size>/{num}";
 		m_rangeText.text = configDataSelfBuildSectOrganInfo.Range.ToString();
 		m_costText.text = configDataSelfBuildSectOrganInfo.Cost.ToString();
@@ -347,7 +347,7 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		if (flag)
 		{
 			m_hpPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_HpBaseMax);
-			m_countPropCtrl.UpdateValue(GameStaticVar.gamePlayer._0024kXD(m_selectedOrganId));
+			m_countPropCtrl.UpdateValue(GameStaticVar.gamePlayer._0024ide(m_selectedOrganId));
 			m_dfPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_PhysicDefendBase);
 			m_atPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_AttackBase);
 			m_mdPropCtrl.UpdateItem(configDataCharPropertiesTemplate, PropertiesId.PropertiesId_MagicDefendBase);
@@ -356,7 +356,7 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataSelfBuildSectOrganLevelInfo.Feature);
 		if (configDataPassiveSkillInfo != null)
 		{
-			m_featureDescText.SetContentText(ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey));
+			m_featureDescText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
 		}
 		List<int> organMaxLevelSkill = SBSectMechanismUIUtil.GetOrganMaxLevelSkill(_1);
 		bool flag2 = flag && organMaxLevelSkill != null && organMaxLevelSkill.Count > 0;
@@ -389,13 +389,13 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		{
 			m_buttonGroupStateCtrl.SetToUIStateExtra("Lock");
 			ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(configDataSelfBuildSectOrganInfo.UnlockConditions.get_Item(0).P1);
-			m_lockText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectOrganLockTip), ConfigDataUtils._0024kGb(configDataSelfBuildSectOrganSurgeryInfo.NameStrKey));
+			m_lockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganLockTip), ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganSurgeryInfo.NameStrKey));
 			return;
 		}
 		m_buttonGroupStateCtrl.SetToUIStateExtra("Upgrade");
 		int _3 = 0;
-		bool flag3 = GameStaticVar.gamePlayer._0024kkD(configDataSelfBuildSectOrganLevelInfo.UpgradationConditions, out _3);
-		m_levelUpButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024IXD(m_selectedOrganId, out _3) ? "Normal" : "Gray");
+		bool flag3 = GameStaticVar.gamePlayer._0024aPD(configDataSelfBuildSectOrganLevelInfo.UpgradationConditions, out _3);
+		m_levelUpButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024Gde(m_selectedOrganId, out _3) ? "Normal" : "Gray");
 		m_requestItemCtrl1.SetActiveSafely(_1: false);
 		m_requestItemCtrl2.SetActiveSafely(_1: false);
 		if (configDataSelfBuildSectOrganLevelInfo.UpgradationCost.Count > 0)
@@ -413,7 +413,7 @@ public class SBSectMechanismOrganUIController : UIControllerBase
 		{
 			m_conditionRoot.SetActiveSafely(_1: true);
 			ConfigDataSelfBuildSectOrganSurgeryInfo configDataSelfBuildSectOrganSurgeryInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryInfo(configDataSelfBuildSectOrganLevelInfo.UpgradationConditions.get_Item(0).P1);
-			m_conditionText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024kGb(configDataSelfBuildSectOrganSurgeryInfo2.NameStrKey));
+			m_conditionText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganUpgradeConditionTip), ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganSurgeryInfo2.NameStrKey));
 		}
 	}
 

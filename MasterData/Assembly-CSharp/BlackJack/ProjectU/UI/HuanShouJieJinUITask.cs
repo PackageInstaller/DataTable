@@ -114,10 +114,10 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 			m_mainCtrl.m_jieJinCenterCtrl.SetBelongTask(this);
 			m_mainCtrl.SetButtonClickListener("m_turnButton", OnPlanChg);
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.HuanShou_ChgPlate, OnCommonChg);
-		Singleton<EventManager>.Instance._0024MNb(EventID.HuanShou_Crystal_Equip, OnCryChg);
-		Singleton<EventManager>.Instance._0024MNb(EventID.HuanShou_Crystal_Unequip, OnCryChg);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_ChgPlate, OnCommonChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_Crystal_Equip, OnCryChg);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_Crystal_Unequip, OnCryChg);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
 	}
 
 	private void OnPlanChg(UIControllerBase _1)
@@ -147,10 +147,10 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 			m_mainCtrl.m_leftCtrl.EventOnToggleClick -= LeftCtrlOnEventOnToggleClick;
 			m_mainCtrl.m_jieJinCenterCtrl.EventOnPlateIndexClick -= JieJinCenterCtrlOnEventOnPlateIndexClick;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.HuanShou_ChgPlate, OnCommonChg);
-		Singleton<EventManager>.Instance._0024pNb(EventID.HuanShou_Crystal_Equip, OnCryChg);
-		Singleton<EventManager>.Instance._0024pNb(EventID.HuanShou_Crystal_Unequip, OnCryChg);
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_ChgPlate, OnCommonChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_Crystal_Equip, OnCryChg);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_Crystal_Unequip, OnCryChg);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
 		base.ClearAllContextAndRes();
 	}
 
@@ -216,11 +216,11 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 			if (sBSectHuanShouCrystalPlanClearNetTask2.Result == 0)
 			{
 				int plateIdx = 0;
-				List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024wXD();
+				List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024ude();
 				for (int num = list.Count - 1; num >= 0; num--)
 				{
 					SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = list.get_Item(num);
-					if (sBSectHuanShouCrystalPlanInfo != null && sBSectHuanShouCrystalPlanInfo._0024vlb())
+					if (sBSectHuanShouCrystalPlanInfo != null && sBSectHuanShouCrystalPlanInfo._0024Ylb())
 					{
 						plateIdx = sBSectHuanShouCrystalPlanInfo.PlanIdx;
 						if (sBSectHuanShouCrystalPlanInfo.PlanIdx < planIdx)
@@ -286,7 +286,7 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 		SBSectHuanShouCrystalInstance huanShouCryStalInfo = _1.m_huanShouCryStalInfo;
 		int index = m_mainCtrl.m_jieJinCenterCtrl.Index;
 		long valueSafely = curHuanShouPlanInfo.SlotCrystalIdList.GetValueSafely(index, 0L);
-		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024RXD(valueSafely);
+		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024Pde(valueSafely);
 		E_HuanShouCrystalTip e_HuanShouCrystalTip = E_HuanShouCrystalTip.FromTo;
 		GameObject gameObject = _1.gameObject;
 		gameObject = m_mainCtrl.m_leftCtrl.m_pattern2.gameObject;

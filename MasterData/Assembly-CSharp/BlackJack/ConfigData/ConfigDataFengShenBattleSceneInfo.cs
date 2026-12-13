@@ -107,7 +107,7 @@ public sealed class ConfigDataFengShenBattleSceneInfo : IMessage<ConfigDataFengS
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenBattleSceneInfo()

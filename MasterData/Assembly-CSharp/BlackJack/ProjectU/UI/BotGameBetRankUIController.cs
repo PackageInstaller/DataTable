@@ -54,7 +54,7 @@ public class BotGameBetRankUIController : UIControllerBase
 
 	public void UpdatePanel(int _1)
 	{
-		BotGameSeasonRedisInfo botGameSeasonRedisInfo = GameStaticVar.gamePlayer._0024xfD();
+		BotGameSeasonRedisInfo botGameSeasonRedisInfo = GameStaticVar.gamePlayer._0024VkD();
 		m_jackportText.SetTextSafely(botGameSeasonRedisInfo?.TotalBotPoints ?? 0);
 	}
 
@@ -71,7 +71,7 @@ public class BotGameBetRankUIController : UIControllerBase
 		m_tabStateCtrl.SetToUIStateExtra("2", false, false);
 		m_bringWealthTabButton.SetIsOn(_1: false);
 		m_spendWealthTabButton.SetIsOn(_1: true);
-		BotGameSeasonStage botGameSeasonStage = GameStaticVar.gamePlayer._0024wfD()._0024Rfb(GameStaticVar.gamePlayer._0024Jpd());
+		BotGameSeasonStage botGameSeasonStage = GameStaticVar.gamePlayer._0024UkD()._0024tfb(GameStaticVar.gamePlayer._0024NTd());
 		m_spendWealthRankCtrl.UpdatePanel(_1, botGameSeasonStage >= BotGameSeasonStage.RewardStage);
 	}
 

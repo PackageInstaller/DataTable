@@ -108,7 +108,7 @@ public class ArenaEntryUIController : UIControllerBase
 	{
 		ShowPVPLobbyEntry();
 		PeakArenaUtils.RefreshCountDownTagState(m_countDownTag);
-		int num = playerCtx.GamePlayer._0024xuD();
+		int num = playerCtx.GamePlayer._0024OZD();
 		if (m_topOpenTimeTxt != null && num > 0)
 		{
 			ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num);
@@ -116,7 +116,7 @@ public class ArenaEntryUIController : UIControllerBase
 			{
 				string text = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
 				m_seasonNumTxt.SetTextSafely(text);
-				string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+				string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
 				m_topOpenTimeTxt.text = configDataPeakArenaSeasonInfo.StartDate.ToString(text2) + " - " + configDataPeakArenaSeasonInfo.FinishDate.ToString(text2);
 				SetTopOpenTimeActive(_1: true);
 				return;
@@ -125,7 +125,7 @@ public class ArenaEntryUIController : UIControllerBase
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo2 = PeakArenaUtils.NextSeasonCfg();
 		if (m_topOpenTimeTxt != null && configDataPeakArenaSeasonInfo2 != null)
 		{
-			string text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
 			m_topOpenTimeTxt.text = configDataPeakArenaSeasonInfo2.StartDate.ToString(text3) + " - " + configDataPeakArenaSeasonInfo2.FinishDate.ToString(text3);
 			SetTopOpenTimeActive(_1: true);
 		}
@@ -159,23 +159,23 @@ public class ArenaEntryUIController : UIControllerBase
 
 	private void ShowPVPLobbyEntry()
 	{
-		if (!GameStaticVar.gamePlayer._0024LpD(GameFunctionType.GameFunctionType_PVPLobby))
+		if (!GameStaticVar.gamePlayer._0024BUD(GameFunctionType.GameFunctionType_PVPLobby))
 		{
 			m_vsBtnState.SetToUIStateExtra("Lock");
 			SetVsBtnOpenTimeActive(_1: false);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024NxD())
+		if (!GameStaticVar.gamePlayer._0024LCe())
 		{
 			m_vsBtnState.SetToUIStateExtra("ActivityClosed");
 			SetVsBtnOpenTimeActive(_1: false);
 			return;
 		}
 		m_vsBtnState.SetToUIStateExtra("Normal");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024CTD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024uYD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
 		m_vsEffectObj.SetActiveSafely(_1: true);
 		SetVsBtnOpenTimeActive(_1: true);
-		m_vsOpenTimeText.SetTextSafely(iLBOperationalActivityBase._0024FCe().ToString(text) + " - " + iLBOperationalActivityBase._0024gCe().ToString(text));
+		m_vsOpenTimeText.SetTextSafely(iLBOperationalActivityBase._0024RIe().ToString(text) + " - " + iLBOperationalActivityBase._0024sIe().ToString(text));
 	}
 }

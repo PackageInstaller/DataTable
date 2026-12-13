@@ -81,7 +81,7 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		}
 		if (m_cliqueText != null)
 		{
-			m_cliqueText.text = string.Format(ConfigDataUtils._0024kGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024kGb(configDataCliqueChallengeCliqueInfo.NameStrKey));
+			m_cliqueText.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataCliqueChallengeCliqueInfo.NameStrKey));
 		}
 	}
 
@@ -104,7 +104,7 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(_1.KeyId);
 		if (m_yiJianLuText != null)
 		{
-			m_yiJianLuText.text = ConfigDataUtils._0024kGb(configDataSwordCompetitionChapterInfo.NameStrKey);
+			m_yiJianLuText.text = ConfigDataUtils._0024MGb(configDataSwordCompetitionChapterInfo.NameStrKey);
 		}
 	}
 
@@ -137,7 +137,7 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		}
 		if (m_riftText != null)
 		{
-			m_riftText.text = ConfigDataUtils._0024kGb(configDataRiftChapterInfo.ChapterIndexStrKey);
+			m_riftText.text = ConfigDataUtils._0024MGb(configDataRiftChapterInfo.ChapterIndexStrKey);
 		}
 		if (m_stateShizhixi != null)
 		{

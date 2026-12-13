@@ -118,7 +118,7 @@ internal class GamePlotDetailUIController : UIControllerBase
 			m_bg.rectTransform.SetLocalScaleX(configDataStorySumItemInfo.AdjustPos.get_Item(0).scaleX);
 			m_bg.rectTransform.SetLocalScaleY(configDataStorySumItemInfo.AdjustPos.get_Item(0).scaleY);
 		}
-		List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024mXd(_1);
+		List<StorySummarySpecialItemInfo> list = GameStaticVar.gamePlayer._0024wcD(_1);
 		for (int i = 0; i < m_rewardItemsDummy.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_rewardItemsDummy.get_Item(i).GetComponentInChildren<CommonItemIconUIController>();

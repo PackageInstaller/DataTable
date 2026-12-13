@@ -6,96 +6,96 @@ namespace BlackJack.ProjectU.Common;
 
 public class EventManager : Singleton<EventManager>
 {
-	private Dictionary<int, Delegate> _0024oVA = new Dictionary<int, Delegate>();
+	private Dictionary<int, Delegate> _0024fXA = new Dictionary<int, Delegate>();
 
 	protected override void UnInit()
 	{
-		_0024oVA.Clear();
+		_0024fXA.Clear();
 	}
 
-	public void _0024MNb(EventID _1, Action _1)
+	public void _0024qNb(EventID _1, Action _1)
 	{
-		if (_0024uNb(_1, _1))
+		if (_0024XNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action)Delegate.Combine((Action)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action)Delegate.Combine((Action)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024nNb<T1>(EventID _1, Action<T1> _1)
+	public void _0024QNb<T1>(EventID _1, Action<T1> _1)
 	{
-		if (_0024uNb(_1, _1))
+		if (_0024XNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1>)Delegate.Combine((Action<T1>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1>)Delegate.Combine((Action<T1>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024NNb<T1, T2>(EventID _1, Action<T1, T2> _1)
+	public void _0024rNb<T1, T2>(EventID _1, Action<T1, T2> _1)
 	{
-		if (_0024uNb(_1, _1))
+		if (_0024XNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1, T2>)Delegate.Combine((Action<T1, T2>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1, T2>)Delegate.Combine((Action<T1, T2>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024oNb<T1, T2, T3>(EventID _1, Action<T1, T2, T3> _1)
+	public void _0024RNb<T1, T2, T3>(EventID _1, Action<T1, T2, T3> _1)
 	{
-		if (_0024uNb(_1, _1))
+		if (_0024XNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3>)Delegate.Combine((Action<T1, T2, T3>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3>)Delegate.Combine((Action<T1, T2, T3>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024ONb<T1, T2, T3, T4>(EventID _1, Action<T1, T2, T3, T4> _1)
+	public void _0024sNb<T1, T2, T3, T4>(EventID _1, Action<T1, T2, T3, T4> _1)
 	{
-		if (_0024uNb(_1, _1))
+		if (_0024XNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3, T4>)Delegate.Combine((Action<T1, T2, T3, T4>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3, T4>)Delegate.Combine((Action<T1, T2, T3, T4>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024pNb(EventID _1, Action _1)
+	public void _0024SNb(EventID _1, Action _1)
 	{
-		if (_0024vNb(_1, _1))
+		if (_0024YNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action)Delegate.Remove((Action)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action)Delegate.Remove((Action)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024PNb<T1>(EventID _1, Action<T1> _1)
+	public void _0024tNb<T1>(EventID _1, Action<T1> _1)
 	{
-		if (_0024vNb(_1, _1))
+		if (_0024YNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1>)Delegate.Remove((Action<T1>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1>)Delegate.Remove((Action<T1>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024qNb<T1, T2>(EventID _1, Action<T1, T2> _1)
+	public void _0024TNb<T1, T2>(EventID _1, Action<T1, T2> _1)
 	{
-		if (_0024vNb(_1, _1))
+		if (_0024YNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1, T2>)Delegate.Remove((Action<T1, T2>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1, T2>)Delegate.Remove((Action<T1, T2>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024QNb<T1, T2, T3>(EventID _1, Action<T1, T2, T3> _1)
+	public void _0024uNb<T1, T2, T3>(EventID _1, Action<T1, T2, T3> _1)
 	{
-		if (_0024vNb(_1, _1))
+		if (_0024YNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3>)Delegate.Remove((Action<T1, T2, T3>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3>)Delegate.Remove((Action<T1, T2, T3>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024rNb<T1, T2, T3, T4>(EventID _1, Action<T1, T2, T3, T4> _1)
+	public void _0024UNb<T1, T2, T3, T4>(EventID _1, Action<T1, T2, T3, T4> _1)
 	{
-		if (_0024vNb(_1, _1))
+		if (_0024YNb(_1, _1))
 		{
-			_0024oVA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3, T4>)Delegate.Remove((Action<T1, T2, T3, T4>)_0024oVA.get_Item((int)_1), _1));
+			_0024fXA.set_Item((int)_1, (Delegate)(Action<T1, T2, T3, T4>)Delegate.Remove((Action<T1, T2, T3, T4>)_0024fXA.get_Item((int)_1), _1));
 		}
 	}
 
-	public void _0024RNb(EventID _1)
+	public void _0024vNb(EventID _1)
 	{
-		if (_1 == EventID.None || !_0024oVA.TryGetValue((int)_1, out var value))
+		if (_1 == EventID.None || !_0024fXA.TryGetValue((int)_1, out var value))
 		{
 			return;
 		}
@@ -126,9 +126,9 @@ public class EventManager : Singleton<EventManager>
 		}
 	}
 
-	public void _0024sNb<T1>(EventID _1, T1 _1)
+	public void _0024VNb<T1>(EventID _1, T1 _1)
 	{
-		if (_1 == EventID.None || !_0024oVA.TryGetValue((int)_1, out var value))
+		if (_1 == EventID.None || !_0024fXA.TryGetValue((int)_1, out var value))
 		{
 			return;
 		}
@@ -158,9 +158,9 @@ public class EventManager : Singleton<EventManager>
 		}
 	}
 
-	public void _0024SNb<T1, T2>(EventID _1, T1 _1, T2 _1)
+	public void _0024wNb<T1, T2>(EventID _1, T1 _1, T2 _1)
 	{
-		if (_1 == EventID.None || !_0024oVA.TryGetValue((int)_1, out var value))
+		if (_1 == EventID.None || !_0024fXA.TryGetValue((int)_1, out var value))
 		{
 			return;
 		}
@@ -191,9 +191,9 @@ public class EventManager : Singleton<EventManager>
 		}
 	}
 
-	public void _0024tNb<T1, T2, T3>(EventID _1, T1 _1, T2 _1, T3 _1)
+	public void _0024WNb<T1, T2, T3>(EventID _1, T1 _1, T2 _1, T3 _1)
 	{
-		if (_1 == EventID.None || !_0024oVA.TryGetValue((int)_1, out var value))
+		if (_1 == EventID.None || !_0024fXA.TryGetValue((int)_1, out var value))
 		{
 			return;
 		}
@@ -224,9 +224,9 @@ public class EventManager : Singleton<EventManager>
 		}
 	}
 
-	public void _0024TNb<T1, T2, T3, T4>(EventID _1, T1 _1, T2 _1, T3 _1, T4 _1)
+	public void _0024xNb<T1, T2, T3, T4>(EventID _1, T1 _1, T2 _1, T3 _1, T4 _1)
 	{
-		if (_1 == EventID.None || !_0024oVA.TryGetValue((int)_1, out var value))
+		if (_1 == EventID.None || !_0024fXA.TryGetValue((int)_1, out var value))
 		{
 			return;
 		}
@@ -257,16 +257,16 @@ public class EventManager : Singleton<EventManager>
 		}
 	}
 
-	private bool _0024uNb(EventID _1, Delegate _1)
+	private bool _0024XNb(EventID _1, Delegate _1)
 	{
 		if (_1 == EventID.None)
 		{
 			return false;
 		}
 		Delegate value = null;
-		if (!_0024oVA.TryGetValue((int)_1, out value))
+		if (!_0024fXA.TryGetValue((int)_1, out value))
 		{
-			_0024oVA.Add((int)_1, null);
+			_0024fXA.Add((int)_1, null);
 		}
 		if ((object)value != null && _1.GetType() != value.GetType())
 		{
@@ -276,11 +276,11 @@ public class EventManager : Singleton<EventManager>
 		return true;
 	}
 
-	private bool _0024UNb(EventID _1, Delegate _1)
+	private bool _0024yNb(EventID _1, Delegate _1)
 	{
-		if (_0024oVA.ContainsKey((int)_1))
+		if (_0024fXA.ContainsKey((int)_1))
 		{
-			Delegate obj = _0024oVA.get_Item((int)_1);
+			Delegate obj = _0024fXA.get_Item((int)_1);
 			if ((object)obj != null)
 			{
 				bool result = true;
@@ -300,22 +300,22 @@ public class EventManager : Singleton<EventManager>
 		return true;
 	}
 
-	private bool _0024vNb(EventID _1, Delegate _1)
+	private bool _0024YNb(EventID _1, Delegate _1)
 	{
 		if (_1 == EventID.None)
 		{
 			return false;
 		}
-		if (_0024oVA.TryGetValue((int)_1, out var value) && (object)value != null && value.GetType() == _1.GetType())
+		if (_0024fXA.TryGetValue((int)_1, out var value) && (object)value != null && value.GetType() == _1.GetType())
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024VNb()
+	public void _0024zNb()
 	{
-		Dictionary<int, Delegate>.Enumerator enumerator = _0024oVA.GetEnumerator();
+		Dictionary<int, Delegate>.Enumerator enumerator = _0024fXA.GetEnumerator();
 		while (enumerator.MoveNext())
 		{
 			if ((object)enumerator.Current.Value != null && enumerator.Current.Value.GetInvocationList().Length != 0)

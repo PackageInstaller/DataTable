@@ -121,18 +121,18 @@ public class BattleCombatUIController : UIControllerBase
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024NNb<ActionProcess, Action>(EventID.CombatUIShowDetail, EventOnShowCombatDetail);
-		Singleton<EventManager>.Instance._0024NNb<int, int>(EventID.CombatUIProtect, EventOnCombatUIProtect);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
+		Singleton<EventManager>.Instance._0024rNb<ActionProcess, Action>(EventID.CombatUIShowDetail, EventOnShowCombatDetail);
+		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CombatUIProtect, EventOnCombatUIProtect);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
 	}
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024qNb<ActionProcess, Action>(EventID.CombatUIShowDetail, EventOnShowCombatDetail);
-		Singleton<EventManager>.Instance._0024qNb<int, int>(EventID.CombatUIProtect, EventOnCombatUIProtect);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
+		Singleton<EventManager>.Instance._0024TNb<ActionProcess, Action>(EventID.CombatUIShowDetail, EventOnShowCombatDetail);
+		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CombatUIProtect, EventOnCombatUIProtect);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
 	}
 
 	public void UpdateAndShowInfo(BattleActorInfo _1, BattleActorInfo _1, BattleActorInfo _1, BattleActorInfo _1, int _1, Action _1, Action _1, bool _1 = true)
@@ -143,8 +143,8 @@ public class BattleCombatUIController : UIControllerBase
 		m_defender = _1;
 		m_skillId = _1;
 		m_isNormalSkill = _1.NormalSkillId == _1;
-		ActorSkillBase attackerSkill = _1.BattleActor._0024XCC(_1);
-		int num = BattleHelper._0024AUb(attackerSkill, _1.BattleActor);
+		ActorSkillBase attackerSkill = _1.BattleActor._0024thC(_1);
+		int num = BattleHelper._0024fUb(attackerSkill, _1.BattleActor);
 		string text;
 		if (TeamUtility.IsFriendTeamType(_1.TeamType))
 		{
@@ -202,19 +202,19 @@ public class BattleCombatUIController : UIControllerBase
 				text = "ShowSame2";
 			}
 		}
-		m_leftActor._0024jTb();
-		m_rightActor._0024jTb();
+		m_leftActor._0024NTb();
+		m_rightActor._0024NTb();
 		m_leftCtrl.UpdateActorBasicInfo(m_leftActor, m_rightActor, m_leftActorHelper, m_leftCooperateStateType);
 		m_rightCtrl.UpdateActorBasicInfo(m_rightActor, m_leftActor, m_rightActorHelper, m_rightCooperateStateType);
 		m_leftCtrl.UpdateActorSkillPropNumBeforeCastSkill(_1, _1, _1, _1: false);
 		m_rightCtrl.UpdateActorSkillPropNumBeforeCastSkill(_1, _1, _1, _1: false);
 		if (m_leftActorHelper != null)
 		{
-			m_leftActorHelper._0024ITb();
+			m_leftActorHelper._0024nTb();
 		}
 		if (m_rightActorHelper != null)
 		{
-			m_rightActorHelper._0024ITb();
+			m_rightActorHelper._0024nTb();
 		}
 		m_buttonGroup.SetActiveSafely(_1);
 		m_battleText.SetActiveSafely(_1);
@@ -222,8 +222,8 @@ public class BattleCombatUIController : UIControllerBase
 		{
 			if (LocalUserConfig.IsNeedShowCombatDamagePreview() && attackerSkill is ActorSkillNormalAttackBase)
 			{
-				(attackerSkill as ActorSkillNormalAttackBase)._0024phA(_1.BattleActor, out var _2, out var _, out var _4, out var _, out var _6, out var _7, out var _8, out var _9, out var _10, out var _, out var _);
-				bool flag = _1.BattleActor._0024wAC() >= Formula.Fix64_10000;
+				(attackerSkill as ActorSkillNormalAttackBase)._0024mhA(_1.BattleActor, out var _2, out var _, out var _4, out var _, out var _6, out var _7, out var _8, out var _9, out var _10, out var _, out var _);
+				bool flag = _1.BattleActor._0024sfC() >= Formula.Fix64_10000;
 				if (m_rightActor.Hp + m_rightActor.Shield <= _2)
 				{
 					AudioPlayUtility.PlaySoundIndependently("UI_combat_Kill_It");
@@ -259,7 +259,7 @@ public class BattleCombatUIController : UIControllerBase
 		m_defender = _1;
 		m_skillId = _1;
 		m_isNormalSkill = _1.NormalSkillId == _1;
-		int num = BattleHelper._0024AUb(_1.BattleActor._0024XCC(_1), _1.BattleActor);
+		int num = BattleHelper._0024fUb(_1.BattleActor._0024thC(_1), _1.BattleActor);
 		string text;
 		if (TeamUtility.IsFriendTeamType(_1.TeamType))
 		{
@@ -390,7 +390,7 @@ public class BattleCombatUIController : UIControllerBase
 
 	private void OnConfirmButtonClick(UIControllerBase _1)
 	{
-		if (!m_attacker._0024rtb())
+		if (!m_attacker._0024Vtb())
 		{
 			HideCombatInfo();
 		}
@@ -458,22 +458,22 @@ public class BattleCombatUIController : UIControllerBase
 		switch (_1.Type)
 		{
 		case ProcessType.ProcessType_NormalAttackFast:
-			NormalAttackFast((_1.m_owner._0024EbC() == m_leftActor.ActorId) ? "LeftAttackChange" : "RightAttackChange", _1, _1);
+			NormalAttackFast((_1.m_owner._0024AFC() == m_leftActor.ActorId) ? "LeftAttackChange" : "RightAttackChange", _1, _1);
 			break;
 		case ProcessType.ProcessType_NormalAttack:
 			NormalAttack(_1, _1);
 			break;
 		case ProcessType.ProcessType_NormalDoubleHit:
-			NormalDoubleHit((_1.m_owner._0024EbC() == m_leftActor.ActorId) ? "LeftCombo" : "RightCombo", _1, _1);
+			NormalDoubleHit((_1.m_owner._0024AFC() == m_leftActor.ActorId) ? "LeftCombo" : "RightCombo", _1, _1);
 			break;
 		case ProcessType.ProcessType_NormalChasingStrikeFast:
-			NormalChasingStrikeFast((_1.m_owner._0024EbC() == m_leftActor.ActorId) ? "LeftChase" : "RightChase", _1, _1);
+			NormalChasingStrikeFast((_1.m_owner._0024AFC() == m_leftActor.ActorId) ? "LeftChase" : "RightChase", _1, _1);
 			break;
 		case ProcessType.ProcessType_NormalFightBack:
 			NormalFightBackAttack(_1, _1);
 			break;
 		case ProcessType.ProcessType_NormalChasingStrike:
-			NormalChasingStrike((_1.m_owner._0024EbC() == m_leftActor.ActorId) ? "LeftChase" : "RightChase", _1, _1);
+			NormalChasingStrike((_1.m_owner._0024AFC() == m_leftActor.ActorId) ? "LeftChase" : "RightChase", _1, _1);
 			break;
 		case ProcessType.ProcessType_OnHit:
 			OnHit((ActionProcessOnHit)_1, _1);
@@ -505,7 +505,7 @@ public class BattleCombatUIController : UIControllerBase
 			int num = 0;
 			if (_1.m_owner != null)
 			{
-				num = _1.m_owner._0024EbC();
+				num = _1.m_owner._0024AFC();
 			}
 			if (num == m_attacker.ActorId || num == m_defender.ActorId)
 			{
@@ -526,7 +526,7 @@ public class BattleCombatUIController : UIControllerBase
 
 	private void NormalAttackFast(string _1, ActionProcess _1, Action _1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024UbC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024QFC());
 		if (configDataCharacterInfo != null)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -551,7 +551,7 @@ public class BattleCombatUIController : UIControllerBase
 
 	private void NormalChasingStrike(string _1, ActionProcess _1, Action _1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024UbC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024QFC());
 		if (configDataCharacterInfo != null)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -560,7 +560,7 @@ public class BattleCombatUIController : UIControllerBase
 				AudioPlayUtility.PlaySoundIndependently(configDataCharacterShowInfo.ChaseAttackVoice);
 			}
 		}
-		int actorId = _1.m_owner._0024EbC();
+		int actorId = _1.m_owner._0024AFC();
 		StageAnnounceAttack(_1, () =>
 		{
 			Attack(actorId, SpineAttackSpeedType.Fast, _1);
@@ -569,7 +569,7 @@ public class BattleCombatUIController : UIControllerBase
 
 	private void NormalDoubleHit(string _1, ActionProcess _1, Action _1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024UbC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024QFC());
 		if (configDataCharacterInfo != null)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -578,7 +578,7 @@ public class BattleCombatUIController : UIControllerBase
 				AudioPlayUtility.PlaySoundIndependently(configDataCharacterShowInfo.DoubleAttackVoice);
 			}
 		}
-		int actorId = _1.m_owner._0024EbC();
+		int actorId = _1.m_owner._0024AFC();
 		StageAnnounceAttack(_1, () =>
 		{
 			Attack(actorId, SpineAttackSpeedType.Fast, _1);
@@ -587,7 +587,7 @@ public class BattleCombatUIController : UIControllerBase
 
 	private void NormalChasingStrikeFast(string _1, ActionProcess _1, Action _1)
 	{
-		int actorId = _1.m_owner._0024EbC();
+		int actorId = _1.m_owner._0024AFC();
 		StageAnnounceAttack(_1, () =>
 		{
 			Attack(actorId, SpineAttackSpeedType.Fast, _1);
@@ -623,7 +623,7 @@ public class BattleCombatUIController : UIControllerBase
 	private void AttackAndPullScreenAnnounce(ActionProcess _1, Action _1)
 	{
 		SpineAttackSpeedType spineAttackSpeedType = SpineAttackSpeedType.Normal;
-		if (!m_isNormalSkill && _1.m_owner._0024EbC() == m_attacker.ActorId)
+		if (!m_isNormalSkill && _1.m_owner._0024AFC() == m_attacker.ActorId)
 		{
 			if (m_timerId != 0)
 			{
@@ -653,12 +653,12 @@ public class BattleCombatUIController : UIControllerBase
 				});
 			});
 		}
-		Attack(_1.m_owner._0024EbC(), spineAttackSpeedType, _1);
+		Attack(_1.m_owner._0024AFC(), spineAttackSpeedType, _1);
 	}
 
 	protected void CastSkill(ActionProcess _1, Action _1)
 	{
-		int num = _1.m_owner._0024EbC();
+		int num = _1.m_owner._0024AFC();
 		if (m_leftCtrl.CheckSelfOrHelpActor(num))
 		{
 			m_leftCtrl.TriggerSkillAnnounce(((ActionProcessCastSkill)_1).m_skillId, _1.m_owner);
@@ -694,7 +694,7 @@ public class BattleCombatUIController : UIControllerBase
 			_1?.Invoke();
 			return;
 		}
-		int num = _1.m_owner._0024EbC();
+		int num = _1.m_owner._0024AFC();
 		if (m_leftCtrl.CheckSelfActor(num))
 		{
 			BattleActorInfo battleActorInfo = (_1.m_damageInfo.m_isFromCooperate ? m_rightActorHelper : m_rightActor);
@@ -780,7 +780,7 @@ public class BattleCombatUIController : UIControllerBase
 		case CooperateType.CooperateType_ChangeSign:
 		case CooperateType.CooperateType_AddBuff:
 		case CooperateType.CooperateType_Debuff:
-			if (m_leftCtrl.CheckSelfOrHelpActor(_1.m_owner._0024EbC()) || m_rightCtrl.CheckSelfOrHelpActor(_1.m_owner._0024EbC()))
+			if (m_leftCtrl.CheckSelfOrHelpActor(_1.m_owner._0024AFC()) || m_rightCtrl.CheckSelfOrHelpActor(_1.m_owner._0024AFC()))
 			{
 				m_leftCtrl.CooperateAnnounce((ActionProcessCooperateProcess)_1, cooperateType, _1);
 				m_rightCtrl.CooperateAnnounce((ActionProcessCooperateProcess)_1, cooperateType, _1);
@@ -792,7 +792,7 @@ public class BattleCombatUIController : UIControllerBase
 			break;
 		case CooperateType.CooperateType_Attack:
 		{
-			int num = _1.m_owner._0024EbC();
+			int num = _1.m_owner._0024AFC();
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
 			UpdateCharImage(num, actor.CharacterShowInfo.ID, SpineAttackSpeedType.Fast, _1);
 			break;
@@ -841,7 +841,7 @@ public class BattleCombatUIController : UIControllerBase
 	{
 		if (_1 is ActionProcessAttachBuf actionProcessAttachBuf)
 		{
-			int num = actionProcessAttachBuf.m_owner._0024EbC();
+			int num = actionProcessAttachBuf.m_owner._0024AFC();
 			if (m_leftCtrl.CheckSelfActor(num))
 			{
 				m_leftCtrl.AttachBuff(actionProcessAttachBuf.m_bufId);
@@ -856,7 +856,7 @@ public class BattleCombatUIController : UIControllerBase
 
 	private void BufTriggerAnnounce(ActionProcessBufTriggerAnnounce _1, Action _1)
 	{
-		int num = _1.m_owner._0024EbC();
+		int num = _1.m_owner._0024AFC();
 		if (m_leftCtrl.CheckSelfActor(num))
 		{
 			m_leftCtrl.TriggerBuffAnnounce(_1.m_triggerBufId);

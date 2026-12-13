@@ -8,22 +8,22 @@ public class PlayerEnvironmentInfo
 	public class BuffInfo
 	{
 		[CompilerGenerated]
-		private int _0024Gz;
+		private int _0024Jz;
 
 		[CompilerGenerated]
-		private BufSrcType _0024hz;
+		private BufSrcType _0024kz;
 
 		public int BuffId
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024Gz;
+				return _0024Jz;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024Gz = value;
+				_0024Jz = value;
 			}
 		}
 
@@ -32,12 +32,12 @@ public class PlayerEnvironmentInfo
 			[CompilerGenerated]
 			get
 			{
-				return _0024hz;
+				return _0024kz;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024hz = value;
+				_0024kz = value;
 			}
 		}
 
@@ -61,7 +61,7 @@ public class PlayerEnvironmentInfo
 	}
 
 	[CompilerGenerated]
-	private string _0024gz;
+	private string _0024jz;
 
 	public List<BuffInfo> EnvBuffs = new List<BuffInfo>();
 
@@ -74,16 +74,16 @@ public class PlayerEnvironmentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gz;
+			return _0024jz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gz = value;
+			_0024jz = value;
 		}
 	}
 
-	public PlayerEnvironmentInfo _0024Leb()
+	public PlayerEnvironmentInfo _0024neb()
 	{
 		PlayerEnvironmentInfo playerEnvironmentInfo = new PlayerEnvironmentInfo
 		{

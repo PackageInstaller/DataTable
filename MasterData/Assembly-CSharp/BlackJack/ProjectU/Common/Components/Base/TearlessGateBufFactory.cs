@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufFactory
 {
-	public static ITearlessGateBuf _0024Fkc(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1 = null)
+	public static ITearlessGateBuf _0024fMc(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1 = null)
 	{
 		ConfigDataTearlessGateBufInfo configDataTearlessGateBufInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBufInfo(_1);
 		if (configDataTearlessGateBufInfo == null)
@@ -95,7 +95,7 @@ public class TearlessGateBufFactory
 		case TearlessGateBufFuncType.TearlessGateBufFuncType_PlayerBattleAssist:
 			return new TearlessGateBufPlayerBattleAssist(_1, _1, _1);
 		default:
-			_1._0024PIe("TearlessGateBufFactory.CreateTearlessGateBuf funcType not find. type:{0}", configDataTearlessGateBufInfo.FuncType);
+			_1._0024Bpe("TearlessGateBufFactory.CreateTearlessGateBuf funcType not find. type:{0}", configDataTearlessGateBufInfo.FuncType);
 			return null;
 		}
 	}

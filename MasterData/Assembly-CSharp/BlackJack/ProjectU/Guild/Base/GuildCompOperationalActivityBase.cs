@@ -18,12 +18,12 @@ public abstract class GuildCompOperationalActivityBase : GuildCompBase, IGuildCo
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024lXc();
+		m_compBasicBase = m_owner._0024hcC();
 		return true;
 	}
 
-	public int _0024iXc(ulong _1)
+	public int _0024ecC(ulong _1)
 	{
-		return m_dcBase._0024WYc(_1);
+		return m_dcBase._0024SdC(_1);
 	}
 }

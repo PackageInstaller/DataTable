@@ -57,7 +57,7 @@ public class PeakArenaBuildTeamHeroUIController : ScrollItemBaseUIController
 			m_lackTipObj.SetActiveSafely(_1: false);
 			return;
 		}
-		m_charId = _1.sActor._0024QeC();
+		m_charId = _1.sActor._0024MIC();
 		if (_1.showInfo != null)
 		{
 			m_actorCtrl.Initialize(_1.showInfo, ItemIndex, CharacterListItemUIController.CharacterListItemType.MonterRiver);
@@ -68,7 +68,7 @@ public class PeakArenaBuildTeamHeroUIController : ScrollItemBaseUIController
 	public void UpdateUIState()
 	{
 		EquipSeparatorType equipSeparatorType = Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType();
-		m_lackTipObj.SetActiveSafely(m_source == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024mrd(equipSeparatorType, m_charId, out var _, out var _, out var _));
+		m_lackTipObj.SetActiveSafely(m_source == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024qVd(equipSeparatorType, m_charId, out var _, out var _, out var _));
 		SetUIState((m_data != null) ? m_data.team : PeakArenaBuildTeamUIController.TeamTab.None);
 	}
 

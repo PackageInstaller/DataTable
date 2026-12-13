@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class BuddhaHighestInfo
 {
 	[CompilerGenerated]
-	private OldRegionCopyBattleType _0024xbA;
+	private OldRegionCopyBattleType _0024aBA;
 
 	[CompilerGenerated]
-	private int _0024XbA;
+	private int _0024ABA;
 
 	public List<int> BattleAchievementIndexes = new List<int>();
 
@@ -21,12 +21,12 @@ public class BuddhaHighestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xbA;
+			return _0024aBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xbA = value;
+			_0024aBA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class BuddhaHighestInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XbA;
+			return _0024ABA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XbA = value;
+			_0024ABA = value;
 		}
 	}
 

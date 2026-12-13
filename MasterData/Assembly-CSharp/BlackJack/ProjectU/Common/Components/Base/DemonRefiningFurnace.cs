@@ -38,39 +38,39 @@ public class DemonRefiningFurnace
 	public int m_completeEndSeconds;
 
 	[CompilerGenerated]
-	private Action<DemonRefiningFurnace, State> _0024Zob;
+	private Action<DemonRefiningFurnace, State> _0024wrb;
 
 	public event Action<DemonRefiningFurnace, State> EventOnFurnaceStateUpdate
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<DemonRefiningFurnace, State> action = _0024Zob;
+			Action<DemonRefiningFurnace, State> action = _0024wrb;
 			Action<DemonRefiningFurnace, State> action2;
 			do
 			{
 				action2 = action;
 				Action<DemonRefiningFurnace, State> value2 = (Action<DemonRefiningFurnace, State>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Zob, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024wrb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<DemonRefiningFurnace, State> action = _0024Zob;
+			Action<DemonRefiningFurnace, State> action = _0024wrb;
 			Action<DemonRefiningFurnace, State> action2;
 			do
 			{
 				action2 = action;
 				Action<DemonRefiningFurnace, State> value2 = (Action<DemonRefiningFurnace, State>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024Zob, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024wrb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public static DemonRefiningFurnace _0024Boc(RefineDemonGameContext _1, int _1)
+	public static DemonRefiningFurnace _0024TRc(RefineDemonGameContext _1, int _1)
 	{
 		return new DemonRefiningFurnace
 		{
@@ -87,7 +87,7 @@ public class DemonRefiningFurnace
 		};
 	}
 
-	public void _0024coc(int _1)
+	public void _0024uRc(int _1)
 	{
 		if (m_state == State.Idle)
 		{
@@ -102,16 +102,16 @@ public class DemonRefiningFurnace
 		{
 			if (m_state != State.Complete)
 			{
-				_0024foc(State.Complete);
+				_0024xRc(State.Complete);
 			}
 		}
 		else if (m_state != State.Failure)
 		{
-			_0024foc(State.Failure);
+			_0024xRc(State.Failure);
 		}
 	}
 
-	public bool _0024Coc()
+	public bool _0024URc()
 	{
 		m_weaponId = 0;
 		m_gemIds.Clear();
@@ -119,13 +119,13 @@ public class DemonRefiningFurnace
 		m_completeStartSeconds = 0;
 		m_completeEndSeconds = 0;
 		m_refineMillSeconds = 0;
-		_0024foc(State.Idle);
+		_0024xRc(State.Idle);
 		return true;
 	}
 
-	public int _0024doc()
+	public int _0024vRc()
 	{
-		int num = _0024Eoc();
+		int num = _0024WRc();
 		if (num != 0)
 		{
 			return num;
@@ -133,13 +133,13 @@ public class DemonRefiningFurnace
 		int num2 = 2 + m_gemIds.Count;
 		if (num2 < 3 || num2 > 5)
 		{
-			DebugUtility._0024Pdb($"炼妖材料数量错误 matCount:{num2}");
+			DebugUtility._0024rdb($"炼妖材料数量错误 matCount:{num2}");
 			return -1;
 		}
 		ConfigDataRefineDemonOrderRecipeFireInfo configDataRefineDemonOrderRecipeFireInfo = ConfigDataLoader.Instance.GetConfigDataRefineDemonOrderRecipeFireInfo(num2);
 		if (configDataRefineDemonOrderRecipeFireInfo == null)
 		{
-			DebugUtility._0024Pdb($"炼妖材料数量错误 matCount:{num2}");
+			DebugUtility._0024rdb($"炼妖材料数量错误 matCount:{num2}");
 			return -1;
 		}
 		List<int> list = null;
@@ -158,25 +158,25 @@ public class DemonRefiningFurnace
 		m_completeStartSeconds = list.get_Item(0);
 		m_completeEndSeconds = ((list.Count == 2) ? list.get_Item(1) : 0);
 		m_refineMillSeconds = 0;
-		_0024foc(State.Refining);
+		_0024xRc(State.Refining);
 		return 0;
 	}
 
-	public RefineDemonOrder _0024Doc()
+	public RefineDemonOrder _0024VRc()
 	{
 		if (m_refineDemonGameContext.m_receivedOrders.Count == 0)
 		{
 			return null;
 		}
-		RefineDemonOrder refineDemonOrder = _0024eoc(_1: true);
+		RefineDemonOrder refineDemonOrder = _0024wRc(_1: true);
 		if (refineDemonOrder != null)
 		{
 			return refineDemonOrder;
 		}
-		return _0024eoc(_1: false);
+		return _0024wRc(_1: false);
 	}
 
-	private RefineDemonOrder _0024eoc(bool _1)
+	private RefineDemonOrder _0024wRc(bool _1)
 	{
 		foreach (RefineDemonOrder receivedOrder in m_refineDemonGameContext.m_receivedOrders)
 		{
@@ -201,7 +201,7 @@ public class DemonRefiningFurnace
 		return null;
 	}
 
-	private int _0024Eoc()
+	private int _0024WRc()
 	{
 		if (m_state != State.Idle)
 		{
@@ -222,17 +222,17 @@ public class DemonRefiningFurnace
 		return 0;
 	}
 
-	private void _0024foc(State _1)
+	private void _0024xRc(State _1)
 	{
 		State state = m_state;
 		m_state = _1;
-		if (_0024Zob != null)
+		if (_0024wrb != null)
 		{
-			_0024Zob(this, state);
+			_0024wrb(this, state);
 		}
 	}
 
-	public bool _0024Foc()
+	public bool _0024XRc()
 	{
 		if (m_demonId == 0 && m_weaponId == 0)
 		{
@@ -241,7 +241,7 @@ public class DemonRefiningFurnace
 		return false;
 	}
 
-	public float _0024goc()
+	public float _0024yRc()
 	{
 		if (m_state == State.Idle)
 		{
@@ -253,13 +253,13 @@ public class DemonRefiningFurnace
 		return Math.Min(1f, val);
 	}
 
-	public int _0024Goc()
+	public int _0024YRc()
 	{
 		return 0 + ((m_weaponId != 0) ? 1 : 0) + ((m_demonId != 0) ? 1 : 0) + m_gemIds.Count;
 	}
 
-	public ConfigDataRefineDemonOrderRecipeFireInfo _0024hoc()
+	public ConfigDataRefineDemonOrderRecipeFireInfo _0024zRc()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataRefineDemonEntryInfo(m_refineDemonGameContext.m_entryId).GetRecipeFireInfo(_0024Goc());
+		return ConfigDataLoader.Instance.GetConfigDataRefineDemonEntryInfo(m_refineDemonGameContext.m_entryId).GetRecipeFireInfo(_0024YRc());
 	}
 }

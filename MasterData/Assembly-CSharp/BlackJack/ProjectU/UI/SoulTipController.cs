@@ -25,14 +25,14 @@ public class SoulTipController : UIControllerBase
 
 	public bool ShowState(WeaponInfo _1, int _1, SoulItemInfo _1, bool _1, IStaticActor _1)
 	{
-		CareerType item = _1._0024ibC();
+		CareerType item = _1._0024eFC();
 		if (!_1.Config.Careers.Contains(item))
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Jin");
 		}
 		else
 		{
-			List<SoulItemInfo> list = (from keyValuePair in _1._0024Did()
+			List<SoulItemInfo> list = (from keyValuePair in _1._0024gMd()
 				select keyValuePair.Value).ToList();
 			if (SoulUIUtil.IsActiveSoulSuit(list, _1))
 			{

@@ -52,7 +52,7 @@ public class BattleSixXuanXuUICtrl : UIControllerBase
 
 	public bool IsFormationSwitching => m_isFormationSwitching;
 
-	private bool HasTalisman => !BattleStaticVar.mainBattle._0024LuC().IsNullOrEmpty();
+	private bool HasTalisman => !BattleStaticVar.mainBattle._0024NYC().IsNullOrEmpty();
 
 	public bool IsCombatUIOpen
 	{
@@ -68,30 +68,30 @@ public class BattleSixXuanXuUICtrl : UIControllerBase
 		m_talismanUICtrl = GameObjectUtility.AddControllerToGameObject<BattleTalismanUICtrl>(m_topGroup);
 		m_talismanActorUICtrl = GameObjectUtility.AddControllerToGameObject<BattleTalismanActorUICtrl>(m_bottomGroup);
 		m_talismanActorUICtrl.EventOnActorClick += OnActorClick;
-		int num = GameStaticVar.gamePlayer._0024Gfd(2);
+		int num = GameStaticVar.gamePlayer._0024IJd(2);
 		m_talismanUICtrl.UpdateView(num);
 		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(num);
-		m_descText.SetTextSafely((configDataSixXuanXuEntryInfo != null) ? ConfigDataUtils._0024kGb(configDataSixXuanXuEntryInfo.EffectDescStrKey) : string.Empty);
-		UpdateMutationDesc(ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(GameStaticVar.gamePlayer._0024Gfd(0)));
+		m_descText.SetTextSafely((configDataSixXuanXuEntryInfo != null) ? ConfigDataUtils._0024MGb(configDataSixXuanXuEntryInfo.EffectDescStrKey) : string.Empty);
+		UpdateMutationDesc(ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(GameStaticVar.gamePlayer._0024IJd(0)));
 		m_closeSelfUI = m_descPanel.AddComponent<CloseSelfUIWhenClickOut>();
 		m_closeSelfUI.AddSelfUIFromRoot(m_descPanel);
 		m_closeSelfUI.EventOnCloseUI += OnDescClose;
-		Singleton<EventManager>.Instance._0024MNb(EventID.WithDrawTurnEnd, OnWithDrawEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.BattleManager_OnReplayingEnd, OnReplayEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Formation_OnFormationSetupEnd, OnFormationSetupEnd);
-		Singleton<EventManager>.Instance._0024MNb(EventID.BattleMessage_BattleTurnStarting, OnBattleTurnStarting);
-		Singleton<EventManager>.Instance._0024ONb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, OnCampActionStarting);
-		Singleton<EventManager>.Instance._0024nNb<EBattleStateType>(EventID.BattleStateTypeChange, OnBattleStateTypeChange);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WithDrawTurnEnd, OnWithDrawEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.BattleManager_OnReplayingEnd, OnReplayEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Formation_OnFormationSetupEnd, OnFormationSetupEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.BattleMessage_BattleTurnStarting, OnBattleTurnStarting);
+		Singleton<EventManager>.Instance._0024sNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, OnCampActionStarting);
+		Singleton<EventManager>.Instance._0024QNb<EBattleStateType>(EventID.BattleStateTypeChange, OnBattleStateTypeChange);
 	}
 
 	public override void Clear()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.WithDrawTurnEnd, OnWithDrawEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.BattleManager_OnReplayingEnd, OnReplayEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Formation_OnFormationSetupEnd, OnFormationSetupEnd);
-		Singleton<EventManager>.Instance._0024pNb(EventID.BattleMessage_BattleTurnStarting, OnBattleTurnStarting);
-		Singleton<EventManager>.Instance._0024rNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, OnCampActionStarting);
-		Singleton<EventManager>.Instance._0024PNb<EBattleStateType>(EventID.BattleStateTypeChange, OnBattleStateTypeChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WithDrawTurnEnd, OnWithDrawEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.BattleManager_OnReplayingEnd, OnReplayEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_OnFormationSetupEnd, OnFormationSetupEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.BattleMessage_BattleTurnStarting, OnBattleTurnStarting);
+		Singleton<EventManager>.Instance._0024UNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, OnCampActionStarting);
+		Singleton<EventManager>.Instance._0024tNb<EBattleStateType>(EventID.BattleStateTypeChange, OnBattleStateTypeChange);
 		if (m_talismanActorUICtrl != null)
 		{
 			m_talismanActorUICtrl.EventOnActorClick -= OnActorClick;
@@ -262,7 +262,7 @@ public class BattleSixXuanXuUICtrl : UIControllerBase
 		case EBattleStateType.Prepare:
 		{
 			m_isFormationSwitching = false;
-			int num2 = GameStaticVar.gamePlayer._0024Gfd(2);
+			int num2 = GameStaticVar.gamePlayer._0024IJd(2);
 			m_talismanUICtrl?.UpdateView(num2);
 			ShowOrHideTop(_1: true);
 			break;
@@ -270,7 +270,7 @@ public class BattleSixXuanXuUICtrl : UIControllerBase
 		case EBattleStateType.MainBattleScene:
 			if (!m_isFormationSwitching)
 			{
-				int num = GameStaticVar.gamePlayer._0024Gfd(2);
+				int num = GameStaticVar.gamePlayer._0024IJd(2);
 				m_talismanUICtrl?.UpdateView(num);
 				ShowOrHide(true, false);
 			}
@@ -296,14 +296,14 @@ public class BattleSixXuanXuUICtrl : UIControllerBase
 	{
 		if (_1)
 		{
-			int num = GameStaticVar.gamePlayer._0024Gfd(2);
+			int num = GameStaticVar.gamePlayer._0024IJd(2);
 			m_talismanUICtrl?.UpdateView(num);
 		}
 	}
 
 	private void OnReplayEnd()
 	{
-		int num = GameStaticVar.gamePlayer._0024Gfd(2);
+		int num = GameStaticVar.gamePlayer._0024IJd(2);
 		m_talismanUICtrl?.UpdateView(num);
 		m_talismanActorUICtrl?.RefreshAfterReplay();
 		ShowOrHide(true, false);
@@ -313,7 +313,7 @@ public class BattleSixXuanXuUICtrl : UIControllerBase
 	{
 		if (!Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
-			int num = GameStaticVar.gamePlayer._0024Gfd(2);
+			int num = GameStaticVar.gamePlayer._0024IJd(2);
 			m_talismanUICtrl?.UpdateView(num);
 			m_talismanActorUICtrl?.RefreshAfterWithdraw();
 		}

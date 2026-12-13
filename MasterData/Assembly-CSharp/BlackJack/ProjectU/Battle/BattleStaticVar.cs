@@ -102,8 +102,8 @@ public static class BattleStaticVar
 		{
 			if (m_staticPool == null && battleSceneConfig != null && mainBattle != null)
 			{
-				int num = GameStaticVar.gamePlayer._0024EFd(battleSceneConfig);
-				m_staticPool = GameStaticVar.gamePlayer._0024OhD(mainBattle._0024eYC().AttackStaticActorPoolId, num);
+				int num = GameStaticVar.gamePlayer._0024hkd(battleSceneConfig);
+				m_staticPool = GameStaticVar.gamePlayer._0024EMD(mainBattle._0024gdd().AttackStaticActorPoolId, num);
 			}
 			return m_staticPool;
 		}
@@ -135,7 +135,7 @@ public static class BattleStaticVar
 		{
 			if (mainBattle != null)
 			{
-				ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024eYC();
+				ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024gdd();
 				if (configDataBattleSceneInfo != null)
 				{
 					return configDataBattleSceneInfo.IsSkipBattle;
@@ -151,7 +151,7 @@ public static class BattleStaticVar
 		{
 			if (mainBattle != null)
 			{
-				return mainBattle._0024hYC();
+				return mainBattle._0024jdd();
 			}
 			return false;
 		}
@@ -175,7 +175,7 @@ public static class BattleStaticVar
 		{
 			if (mainBattle != null && hostTeam != null)
 			{
-				return mainBattle._0024YSC(hostTeam._0024QHA()).Count() > 1;
+				return mainBattle._0024bXC(hostTeam._0024NHA()).Count() > 1;
 			}
 			return false;
 		}
@@ -212,7 +212,7 @@ public static class BattleStaticVar
 		{
 			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				return Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+				return Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 			}
 			return null;
 		}
@@ -226,14 +226,14 @@ public static class BattleStaticVar
 		{
 			if (hostTeam != null)
 			{
-				return hostTeam._0024rHA();
+				return hostTeam._0024oHA();
 			}
 			if (mainBattle != null)
 			{
-				BattleTeamPlayer battleTeamPlayer = mainBattle._0024WqC(hostUserId);
+				BattleTeamPlayer battleTeamPlayer = mainBattle._0024zUC(hostUserId);
 				if (battleTeamPlayer != null)
 				{
-					return battleTeamPlayer._0024rHA();
+					return battleTeamPlayer._0024oHA();
 				}
 			}
 			return ControllerId.ControllerId_None;
@@ -246,14 +246,14 @@ public static class BattleStaticVar
 		{
 			if (hostTeam != null)
 			{
-				return hostTeam._0024QHA();
+				return hostTeam._0024NHA();
 			}
 			if (mainBattle != null)
 			{
-				BattleTeamPlayer battleTeamPlayer = mainBattle._0024WqC(hostUserId);
+				BattleTeamPlayer battleTeamPlayer = mainBattle._0024zUC(hostUserId);
 				if (battleTeamPlayer != null)
 				{
-					return battleTeamPlayer._0024QHA();
+					return battleTeamPlayer._0024NHA();
 				}
 			}
 			return BattleCamp.Attack;
@@ -268,8 +268,8 @@ public static class BattleStaticVar
 			{
 				return false;
 			}
-			BattleCamp battleCamp = Singleton<BattleManager>.Instance.mainBattle._0024UXA();
-			BattleCamp battleCamp2 = ControllerIdHelper._0024Beb(hostTeamControllerId);
+			BattleCamp battleCamp = Singleton<BattleManager>.Instance.mainBattle._0024wXA();
+			BattleCamp battleCamp2 = ControllerIdHelper._0024deb(hostTeamControllerId);
 			return battleCamp == battleCamp2;
 		}
 	}
@@ -280,7 +280,7 @@ public static class BattleStaticVar
 		{
 			if (activeTeam != null)
 			{
-				return activeTeam._0024rHA();
+				return activeTeam._0024oHA();
 			}
 			return ControllerId.ControllerId_None;
 		}
@@ -292,7 +292,7 @@ public static class BattleStaticVar
 		{
 			if (hostTeam != null)
 			{
-				return hostTeam._0024Pub();
+				return hostTeam._0024uub();
 			}
 			return false;
 		}
@@ -309,7 +309,7 @@ public static class BattleStaticVar
 			int combatAniMode = LocalUserConfig.Instance.Data.CombatAniMode;
 			if (mainBattle != null)
 			{
-				ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024eYC();
+				ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024gdd();
 				int combatAniModeLimit = configDataBattleSceneInfo.CombatAniModeLimit;
 				if (combatAniModeLimit > 0 && (combatAniModeLimit & (1 << combatAniMode)) == 0)
 				{
@@ -341,7 +341,7 @@ public static class BattleStaticVar
 			int num = value % 3;
 			if (mainBattle != null)
 			{
-				int combatAniModeLimit = mainBattle._0024eYC().CombatAniModeLimit;
+				int combatAniModeLimit = mainBattle._0024gdd().CombatAniModeLimit;
 				if (combatAniModeLimit > 0)
 				{
 					if ((combatAniModeLimit & (1 << num)) == 0)
@@ -374,7 +374,7 @@ public static class BattleStaticVar
 			int combatSpeed = LocalUserConfig.Instance.Data.CombatSpeed;
 			if (mainBattle != null)
 			{
-				ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024eYC();
+				ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024gdd();
 				int combatSpeedLimit = configDataBattleSceneInfo.CombatSpeedLimit;
 				if (combatSpeedLimit > 0 && (combatSpeedLimit & (1 << combatSpeed - 1)) == 0)
 				{
@@ -406,7 +406,7 @@ public static class BattleStaticVar
 			int num = (value - 1) % 3 + 1;
 			if (mainBattle != null)
 			{
-				int combatSpeedLimit = mainBattle._0024eYC().CombatSpeedLimit;
+				int combatSpeedLimit = mainBattle._0024gdd().CombatSpeedLimit;
 				if (combatSpeedLimit > 0)
 				{
 					if ((combatSpeedLimit & (1 << num - 1)) == 0)
@@ -436,10 +436,10 @@ public static class BattleStaticVar
 	{
 		get
 		{
-			BattleTeamBase battleTeamBase = mainBattle._0024FzC();
+			BattleTeamBase battleTeamBase = mainBattle._0024HDd();
 			if (battleTeamBase != null)
 			{
-				return battleTeamBase._0024rHA() == hostTeam._0024rHA();
+				return battleTeamBase._0024oHA() == hostTeam._0024oHA();
 			}
 			return false;
 		}
@@ -451,7 +451,7 @@ public static class BattleStaticVar
 		{
 			if (battleType == BattleType.BattleType_SouShenMonsterRefiner)
 			{
-				return GameStaticVar.gamePlayer._0024Gfd(3) == 3;
+				return GameStaticVar.gamePlayer._0024IJd(3) == 3;
 			}
 			return false;
 		}
@@ -509,12 +509,12 @@ public static class BattleStaticVar
 
 	public static bool CheckOnLineBattle()
 	{
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024Mpd();
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
 		if (clientGameSession == null)
 		{
 			return false;
 		}
-		return clientGameSession._0024zDd() != 0;
+		return clientGameSession._0024bId() != 0;
 	}
 
 	public static bool isReviewBattle()

@@ -64,7 +64,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PeakArena, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PeakArena, out var _))
 		{
 			if (_1)
 			{
@@ -81,7 +81,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PeakArenaPlus, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PeakArenaPlus, out var _))
 		{
 			if (_1)
 			{
@@ -90,12 +90,12 @@ public static class PeakArenaUtils
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = PeakArenaHelper._0024aJb(currServerTime);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = PeakArenaHelper._0024DJb(currServerTime);
 		if (configDataPeakArenaSeasonInfo == null || !configDataPeakArenaSeasonInfo.PlusModeIsOpen)
 		{
 			return false;
 		}
-		if (!PeakArenaHelper._0024AJb(currServerTime))
+		if (!PeakArenaHelper._0024eJb(currServerTime))
 		{
 			return false;
 		}
@@ -104,7 +104,7 @@ public static class PeakArenaUtils
 
 	public static bool IsSeasonOpen(bool _1 = true)
 	{
-		int num = GameStaticVar.gamePlayer._0024xuD();
+		int num = GameStaticVar.gamePlayer._0024OZD();
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num);
 		if (configDataPeakArenaSeasonInfo == null)
 		{
@@ -115,9 +115,9 @@ public static class PeakArenaUtils
 		{
 			if (_1)
 			{
-				string arg = ConfigDataUtils._0024kGb(configDataPeakArenaSeasonInfo.DescStrKey);
+				string arg = ConfigDataUtils._0024MGb(configDataPeakArenaSeasonInfo.DescStrKey);
 				TimeSpan timeSpan = configDataPeakArenaSeasonInfo.StartDate - currServerTime;
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaSeasonComingSoon), arg, UIUtility.TimeSpanToStringJustDay(timeSpan)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonComingSoon), arg, UIUtility.TimeSpanToStringJustDay(timeSpan)));
 			}
 			return false;
 		}
@@ -134,7 +134,7 @@ public static class PeakArenaUtils
 
 	public static bool IsMyTeamOk(bool _1 = true)
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		if (peakArenaPlayerInfo == null)
 		{
 			return true;
@@ -144,7 +144,7 @@ public static class PeakArenaUtils
 		{
 			return true;
 		}
-		if (!GameStaticVar.gamePlayer._0024HUD(22, out var _2))
+		if (!GameStaticVar.gamePlayer._0024zZD(22, out var _2))
 		{
 			if (_1)
 			{
@@ -157,7 +157,7 @@ public static class PeakArenaUtils
 
 	public static bool IsReinforceFull()
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(peakArenaPlayerInfo.Grade);
 		if (configDataPeakArenaDanInfo == null || !configDataPeakArenaDanInfo.IsTeamCheck)
 		{
@@ -172,7 +172,7 @@ public static class PeakArenaUtils
 
 	public static bool IsMyTeamBuildComplete(bool _1 = true)
 	{
-		if (!GameStaticVar.gamePlayer._0024HUD(22, out var _2))
+		if (!GameStaticVar.gamePlayer._0024zZD(22, out var _2))
 		{
 			if (_1)
 			{
@@ -189,7 +189,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PeakArenaMatch, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PeakArenaMatch, out var _))
 		{
 			if (_1)
 			{
@@ -206,7 +206,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PeakArenaMatchLeisure, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PeakArenaMatchLeisure, out var _))
 		{
 			if (_1)
 			{
@@ -223,7 +223,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PeakArenaMatch, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PeakArenaMatch, out var _))
 		{
 			if (_1)
 			{
@@ -233,7 +233,7 @@ public static class PeakArenaUtils
 		}
 		int peakArenaCurrentSeasonId = PeakArenaDataUtils.GetPeakArenaCurrentSeasonId();
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(peakArenaCurrentSeasonId);
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		int num = (IsOldWorldFuncOpen(_1: false) ? configDataPeakArenaSeasonInfo.OldWorldNeedGrade : configDataPeakArenaSeasonInfo.PlusNeedGrade);
 		if (peakArenaPlayerInfo.Grade < num)
 		{
@@ -253,7 +253,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PeakArenaOldWorld, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PeakArenaOldWorld, out var _))
 		{
 			if (_1)
 			{
@@ -262,7 +262,7 @@ public static class PeakArenaUtils
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = PeakArenaHelper._0024aJb(currServerTime);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = PeakArenaHelper._0024DJb(currServerTime);
 		if (configDataPeakArenaSeasonInfo == null || !configDataPeakArenaSeasonInfo.OldWorldModeIsOpen)
 		{
 			return false;
@@ -271,7 +271,7 @@ public static class PeakArenaUtils
 		{
 			return configDataPeakArenaSeasonInfo.OldWorldModeIsOpen;
 		}
-		if (!PeakArenaHelper._0024AJb(currServerTime))
+		if (!PeakArenaHelper._0024eJb(currServerTime))
 		{
 			return false;
 		}
@@ -284,7 +284,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PeakArenaMatch, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PeakArenaMatch, out var _))
 		{
 			if (_1)
 			{
@@ -294,7 +294,7 @@ public static class PeakArenaUtils
 		}
 		int peakArenaCurrentSeasonId = PeakArenaDataUtils.GetPeakArenaCurrentSeasonId();
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(peakArenaCurrentSeasonId);
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		int oldWorldNeedGrade = configDataPeakArenaSeasonInfo.OldWorldNeedGrade;
 		if (peakArenaPlayerInfo.Grade < oldWorldNeedGrade)
 		{
@@ -310,7 +310,7 @@ public static class PeakArenaUtils
 
 	public static bool IsMyTeamOkForOldWorld(bool _1 = true)
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		if (peakArenaPlayerInfo == null)
 		{
 			return true;
@@ -320,7 +320,7 @@ public static class PeakArenaUtils
 		{
 			return true;
 		}
-		if (!GameStaticVar.gamePlayer._0024HUD(75, out var _2))
+		if (!GameStaticVar.gamePlayer._0024zZD(75, out var _2))
 		{
 			if (_1)
 			{
@@ -382,7 +382,7 @@ public static class PeakArenaUtils
 		};
 		if (_1)
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildArenaBattleShared), action, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), action, null);
 		}
 		else
 		{
@@ -402,14 +402,14 @@ public static class PeakArenaUtils
 			{
 				return;
 			}
-			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024IUD(projectUPlayerContext.GamePlayer._0024PeD()))
+			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024aae(projectUPlayerContext.GamePlayer._0024ojD()))
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(8946));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(8946));
 				return;
 			}
 			if (_1.BattleRecord.m_isGiveUp && _1.BattleRecord.m_battleState <= 4)
 			{
-				string text = GameStaticVar.gamePlayer._0024PeD();
+				string text = GameStaticVar.gamePlayer._0024ojD();
 				if (_1.ReportInfo.AttackerInfo.UserId == text)
 				{
 					if (_1.ReportInfo.WinUserId == text)
@@ -434,11 +434,11 @@ public static class PeakArenaUtils
 				}
 				else if (_1.ReportInfo.WinUserId == _1.ReportInfo.AttackerInfo.UserId)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_3), _1.ReportInfo.DefenderInfo.Name));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), _1.ReportInfo.DefenderInfo.Name));
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_3), _1.ReportInfo.AttackerInfo.Name));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), _1.ReportInfo.AttackerInfo.Name));
 				}
 				return;
 			}
@@ -490,8 +490,8 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		PeakArenaSeasonInfo peakArenaSeasonInfo = GameStaticVar.gamePlayer._0024CAD();
-		if (peakArenaSeasonInfo != null && CanGetFirstRwd(_1: false) && !PeakArenaHelper._0024AJb(GameStaticVar.playerContext.GetCurrServerTime()) && peakArenaSeasonInfo.WeekFirstWinRewardStatus > 0)
+		PeakArenaSeasonInfo peakArenaSeasonInfo = GameStaticVar.gamePlayer._0024bFD();
+		if (peakArenaSeasonInfo != null && CanGetFirstRwd(_1: false) && !PeakArenaHelper._0024eJb(GameStaticVar.playerContext.GetCurrServerTime()) && peakArenaSeasonInfo.WeekFirstWinRewardStatus > 0)
 		{
 			return true;
 		}
@@ -512,12 +512,12 @@ public static class PeakArenaUtils
 		}
 		if (peakArenaSeasonInfo != null && IsPlusFuncOpen(_1: false))
 		{
-			if (GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_PeakArenaPlus).Any((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024hBe()))
+			if (GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_PeakArenaPlus).Any((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024tHe()))
 			{
 				return true;
 			}
-			int num = GameStaticVar.gamePlayer._0024xuD();
-			if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_PeakArenaPlus, num, out var ) ||  == 0)
+			int num = GameStaticVar.gamePlayer._0024OZD();
+			if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_PeakArenaPlus, num, out var ) ||  == 0)
 			{
 				return true;
 			}
@@ -594,17 +594,17 @@ public static class PeakArenaUtils
 		switch (_1)
 		{
 		case BattleType.BattleType_FastMatchingArena:
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_8);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_8);
 		case BattleType.BattleType_PeakArena:
-			if (_1._0024Heb())
+			if (_1._0024jeb())
 			{
-				return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_10);
+				return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_10);
 			}
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaCommonTips_9);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_9);
 		case BattleType.BattleType_PeakArenaPlus:
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlusModeName);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlusModeName);
 		case BattleType.BattleType_PeakArenaOldWorld:
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaOldWorldTitle1);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaOldWorldTitle1);
 		default:
 			return _1.ToString();
 		}
@@ -624,7 +624,7 @@ public static class PeakArenaUtils
 
 	public static string GetKORankString(int _1, bool _1)
 	{
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOGrade);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade);
 		switch (_1)
 		{
 		case 1:
@@ -644,11 +644,11 @@ public static class PeakArenaUtils
 		case 8:
 			if (_1)
 			{
-				return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOSecond);
+				return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOSecond);
 			}
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOFinal);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOFinal);
 		case 9:
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOChampion);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOChampion);
 		default:
 			return "";
 		}
@@ -680,17 +680,17 @@ public static class PeakArenaUtils
 		string result = "";
 		if (_1 <= 6)
 		{
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), GetKORoundString(_1), GetKORoundString(_1 + 1));
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), GetKORoundString(_1), GetKORoundString(_1 + 1));
 		}
 		else
 		{
 			switch (_1)
 			{
 			case 7:
-				result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOHFinal);
+				result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOHFinal);
 				break;
 			case 8:
-				result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKOFinal);
+				result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOFinal);
 				break;
 			}
 		}
@@ -782,23 +782,23 @@ public static class PeakArenaUtils
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (PeakArenaHelper._0024aJb(currServerTime) == null || !PeakArenaHelper._0024AJb(currServerTime))
+		if (PeakArenaHelper._0024DJb(currServerTime) == null || !PeakArenaHelper._0024eJb(currServerTime))
 		{
 			Debug.Log("[PeakArenaUtils]IsShowGuideToSpareTeam=false for time not in Season");
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024eud() == ArenaKnockoutsGroupType.GroupNone)
+		if (GameStaticVar.gamePlayer._0024oYd() == ArenaKnockoutsGroupType.GroupNone)
 		{
 			Debug.Log("[PeakArenaUtils]IsShowGuideToSpareTeam=false for player not in group");
 			return false;
 		}
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		if (PlayerPrefs.HasKey($"Player_{arg}_PeakArena_IsShowGuideToSpareTeam"))
 		{
 			Debug.Log("[PeakArenaUtils]IsShowGuideToSpareTeam=false for already guided");
 			return false;
 		}
-		GameStaticVar.gamePlayer._0024EUD(out List<int> , out , out var _2, out );
+		GameStaticVar.gamePlayer._0024wZD(out List<int> , out , out var _2, out );
 		if (_2 != null && _2.Count > 0)
 		{
 			Debug.Log("[PeakArenaUtils]IsShowGuideToSpareTeam=false for spareTeam not empty");
@@ -809,24 +809,24 @@ public static class PeakArenaUtils
 
 	public static void SetFlagGuideToSpareTeam()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		PlayerPrefs.SetInt($"Player_{arg}_PeakArena_IsShowGuideToSpareTeam", 1);
 	}
 
 	public static void ClearFlagGuideToSpareTeam()
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		PlayerPrefs.DeleteKey($"Player_{arg}_PeakArena_IsShowGuideToSpareTeam");
 	}
 
 	public static bool IsWinner(this PeakArenaPlayOffMatchupInfo _1)
 	{
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		if (_1.WinnerId == text)
 		{
 			return true;
 		}
-		if (!_1.GetOpponent(text)._0024CJb())
+		if (!_1.GetOpponent(text)._0024gJb())
 		{
 			return true;
 		}
@@ -841,11 +841,11 @@ public static class PeakArenaUtils
 		}
 		PeakArenaPlayerSimpleInfo attackerInfo = _1.ReportInfo.AttackerInfo;
 		PeakArenaPlayerSimpleInfo defenderInfo = _1.ReportInfo.DefenderInfo;
-		long headIcon = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
-		bool flag = _1.BattleRecord._0024Zeb(attackerInfo.UserId);
+		long headIcon = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
+		bool flag = _1.BattleRecord._0024bEb(attackerInfo.UserId);
 		Dictionary<int, ConfigDataBattleReportWallPlayerName> allConfigDataBattleReportWallPlayerName = ConfigDataLoader.Instance.GetAllConfigDataBattleReportWallPlayerName();
-		string text = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 0) ? ConfigDataUtils._0024kGb(allConfigDataBattleReportWallPlayerName.get_Item(0).NameStrKey) : string.Empty);
-		string text2 = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 4) ? ConfigDataUtils._0024kGb(allConfigDataBattleReportWallPlayerName.get_Item(4).NameStrKey) : text);
+		string text = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 0) ? ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(0).NameStrKey) : string.Empty);
+		string text2 = ((allConfigDataBattleReportWallPlayerName != null && allConfigDataBattleReportWallPlayerName.Count > 4) ? ConfigDataUtils._0024MGb(allConfigDataBattleReportWallPlayerName.get_Item(4).NameStrKey) : text);
 		attackerInfo.Name = (flag ? text : text2);
 		attackerInfo.HeadIcon = headIcon;
 		defenderInfo.Name = (flag ? text2 : text);
@@ -869,7 +869,7 @@ public static class PeakArenaUtils
 
 	public static void QueryBattleReport(ulong _1, Action<PeakArenaBattleReport> _1 = null)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !projectUPlayerContext.GamePlayer._0024MsD(_1))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !projectUPlayerContext.GamePlayer._0024eXD(_1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchIdError);
 			return;
@@ -895,7 +895,7 @@ public static class PeakArenaUtils
 			CommonBattleRecordGetReqNetTask netTask = task as CommonBattleRecordGetReqNetTask;
 			if (netTask.IsNetworkError)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(netTask.Result));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(netTask.Result));
 			}
 			else if (netTask.Result == 0)
 			{
@@ -1015,18 +1015,18 @@ public static class PeakArenaUtils
 	public static bool IsExtraScoreActivityValid(out ILBOperationalActivityBase _1, out bool _1)
 	{
 		_1 = false;
-		_1 = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_PeakArenaExtraScore);
+		_1 = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_PeakArenaExtraScore);
 		if (_1 == null)
 		{
 			return false;
 		}
-		_1 = _1._0024hCe(GameStaticVar.playerContext.GetCurrServerTime());
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1._0024dCe());
+		_1 = _1._0024tIe(GameStaticVar.playerContext.GetCurrServerTime());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1._0024pIe());
 		if (configDataOperationalActivityInfo == null || !_1)
 		{
 			return false;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		foreach (ActivityParam operationalActivityParm in configDataOperationalActivityInfo.OperationalActivityParms)
 		{
 			ConfigDataPeakArenaExtraScoreActivityInfo configDataPeakArenaExtraScoreActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaExtraScoreActivityInfo(operationalActivityParm.P1);
@@ -1041,19 +1041,19 @@ public static class PeakArenaUtils
 	public static bool IsProtectStarActivityValid(out ILBOperationalActivityBase _1, out int _1, out bool _1)
 	{
 		_1 = false;
-		_1 = GameStaticVar.gamePlayer._0024ksD();
-		_1 = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_PeakArenaProtectStar);
+		_1 = GameStaticVar.gamePlayer._0024BXD();
+		_1 = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_PeakArenaProtectStar);
 		if (_1 == null)
 		{
 			return false;
 		}
-		_1 = _1._0024hCe(GameStaticVar.playerContext.GetCurrServerTime());
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1._0024dCe());
+		_1 = _1._0024tIe(GameStaticVar.playerContext.GetCurrServerTime());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1._0024pIe());
 		if (configDataOperationalActivityInfo == null || !_1 || _1 <= 0)
 		{
 			return false;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		foreach (ActivityParam operationalActivityParm in configDataOperationalActivityInfo.OperationalActivityParms)
 		{
 			ConfigDataPeakArenaProtectStarActivityInfo configDataPeakArenaProtectStarActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaProtectStarActivityInfo(operationalActivityParm.P1);
@@ -1083,7 +1083,7 @@ public static class PeakArenaUtils
 		{
 			return false;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
 		if (peakArenaPlayerInfo == null || peakArenaPlayerInfo.Grade < configDataPeakArenaSeasonInfo.MultipleNeedGrade)
 		{
 			return false;

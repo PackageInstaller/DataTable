@@ -172,8 +172,8 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 		ConfigDataInnerPowerUnitInfo mainLastUnit = CharacterInnerUIUtil.GetMainLastUnit(m_charId);
 		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(m_charId, mainLastUnit);
 		bool flag = CharacterInnerUIUtil.GetCurInnerLevel(m_charId, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(m_charId, mainLastUnit);
-		bool flag2 = staticActor != null && projectUPlayerContext.GamePlayer._0024PHD(m_charId, out _2);
-		staticActor?._0024Yhd();
+		bool flag2 = staticActor != null && projectUPlayerContext.GamePlayer._0024FnD(m_charId, out _2);
+		staticActor?._0024bmd();
 		m_progress.fillAmount = 1f;
 		for (int i = 0; i < m_petalStateCtrls.Count; i++)
 		{
@@ -185,7 +185,7 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 		}
 		else if (!HaveOpenRefinedInfo())
 		{
-			if (staticActor != null && staticActor._0024zhd(out _2))
+			if (staticActor != null && staticActor._0024Bmd(out _2))
 			{
 				m_activingStateCtrl.SetToUIStateExtra("GrayBreathe");
 			}
@@ -204,12 +204,12 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 			{
 				m_activingStateCtrl.SetToUIStateExtra("Openstay");
 			}
-			int num = staticActor?._0024yhd().Point ?? 6;
+			int num = staticActor?._0024Amd().Point ?? 6;
 			for (int j = 0; j < m_petalStateCtrls.Count; j++)
 			{
 				m_petalStateCtrls.get_Item(j).SetToUIStateExtra((j < num) ? "Light" : "Normal");
 			}
-			m_progress.fillAmount = ((staticActor == null) ? 1f : ((float)staticActor._0024EHd()));
+			m_progress.fillAmount = ((staticActor == null) ? 1f : ((float)staticActor._0024hmd()));
 			m_centerStateCtrl.SetToUIStateExtra((m_progress.fillAmount > 0f) ? "Uping" : "UnLock");
 		}
 		string text = ((!flag) ? "Gray" : PowerType2StateName(_1));
@@ -314,12 +314,12 @@ public class InnerAwakenItemUIController : MonoBehaviour, IInnerUpgradeItemUICon
 		{
 			return true;
 		}
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024Yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor._0024bmd();
 		if (innerForceRefinedInfo != null)
 		{
 			return true;
 		}
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor._0024Amd();
 		if (characterInnerForceInfo == null)
 		{
 			return false;

@@ -29,7 +29,7 @@ public class MountainDataSection : MountainDataSectionBase, IClientDataSection, 
 		m_shopBuyTimes = mountainDataSectionNtf.ShopBuyTimes;
 		m_curShopBoughtIndexes.AddRange(mountainDataSectionNtf.CurNodeShopBoughtIndexes);
 		m_deathCharIds.AddRange(mountainDataSectionNtf.DeadCharIds);
-		m_gotRewards.AddRange(PBTransformer._0024NVb(mountainDataSectionNtf.GotRewards));
+		m_gotRewards.AddRange(PBTransformer._0024sVb(mountainDataSectionNtf.GotRewards));
 		mountainDataSectionNtf.CharId2Buff.ForEach((ProDictionary proDictionary) =>
 		{
 			m_charId2Buff.set_Item(proDictionary.Key, proDictionary.Value);
@@ -39,6 +39,6 @@ public class MountainDataSection : MountainDataSectionBase, IClientDataSection, 
 			m_mountainId2CompletedMaxNodeIndex.set_Item(proDictionary.Key, proDictionary.Value);
 		});
 		m_sweepLevel = mountainDataSectionNtf.SweepLevel;
-		_0024jcb((ushort)mountainDataSectionNtf.Version, (ushort)mountainDataSectionNtf.Version);
+		_0024Kcb((ushort)mountainDataSectionNtf.Version, (ushort)mountainDataSectionNtf.Version);
 	}
 }

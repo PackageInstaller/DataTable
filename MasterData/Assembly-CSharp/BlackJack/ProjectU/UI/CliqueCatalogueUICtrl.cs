@@ -104,7 +104,7 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 			objectFromPool.transform.SetParent(m_CliqueContent.transform);
 			cliqueItemUICtrl.onSelect = OnSelectClique;
 			bool flag = item.Key != _1;
-			bool flag2 = PlayerContext.GamePlayer._0024tJD(item.Key);
+			bool flag2 = PlayerContext.GamePlayer._0024jpD(item.Key);
 			cliqueItemUICtrl.Show(item.Value, !flag2);
 			cliqueItemUICtrl.SetCollapse(flag);
 			if (!flag)
@@ -118,7 +118,7 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 
 	public void OnSelectClique(ConfigDataCliqueManual _1)
 	{
-		if (!PlayerContext.GamePlayer._0024tJD(_1.ID))
+		if (!PlayerContext.GamePlayer._0024jpD(_1.ID))
 		{
 			return;
 		}

@@ -13,61 +13,61 @@ public abstract class ActorBufDisperseBuf4Targets : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024oGC());
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024KlC());
 		if (configDataBufCategorySetInfo == null)
 		{
-			DebugUtility._0024Pdb($"UnValid BuffCategory:ID:{m_confInfo.ID} Cat:{_0024oGC()}");
+			DebugUtility._0024rdb($"UnValid BuffCategory:ID:{m_confInfo.ID} Cat:{_0024KlC()}");
 			return;
 		}
 		RepeatedField<BufCategory> categories = configDataBufCategorySetInfo.Categories;
-		m_owner._0024bab();
-		BattleActorChar battleActorChar = (_0024pGC() ? m_owner : null);
-		_0024NGC(_0024nFC(), categories, _0024OGC(), _1: true, battleActorChar);
-		m_owner._0024bab();
+		m_owner._0024Cab();
+		BattleActorChar battleActorChar = (_0024LlC() ? m_owner : null);
+		_0024klC(_0024JkC(), categories, _0024llC(), _1: true, battleActorChar);
+		m_owner._0024Cab();
 	}
 
-	protected virtual void _0024NGC(IEnumerable<BattleActorBase> _1, IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1)
+	protected virtual void _0024klC(IEnumerable<BattleActorBase> _1, IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1)
 	{
-		if (_0024PGC())
+		if (_0024mlC())
 		{
 			_1 *= _0024xK();
 		}
-		ActorBufTriggerHelper._0024zu(_1, _1, _1, _1, _1);
+		ActorBufTriggerHelper._0024Yu(_1, _1, _1, _1, _1);
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
-	protected abstract int _0024oGC();
+	protected abstract int _0024KlC();
 
-	protected abstract int _0024OGC();
+	protected abstract int _0024llC();
 
-	protected virtual bool _0024pGC()
+	protected virtual bool _0024LlC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024PGC()
+	protected virtual bool _0024mlC()
 	{
 		return false;
 	}

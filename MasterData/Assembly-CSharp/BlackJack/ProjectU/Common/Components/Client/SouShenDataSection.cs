@@ -11,15 +11,15 @@ public sealed class SouShenDataSection : SouShenDataSectionBase, IClientDataSect
 	{
 		ClearInitedData();
 		SouShenDataSectionNtf souShenDataSectionNtf = _1 as SouShenDataSectionNtf;
-		_0024jcb((ushort)souShenDataSectionNtf.Version, (ushort)souShenDataSectionNtf.Version);
-		GuildHallInfo = PBTransformer._0024AEB(souShenDataSectionNtf.GuildHall);
-		SelectCardInfo = PBTransformer._0024XeB(souShenDataSectionNtf.SelectCardInfo);
-		ActiveTaskInfo = PBTransformer._0024ZeB(souShenDataSectionNtf.ActiveTaskInfo);
+		_0024Kcb((ushort)souShenDataSectionNtf.Version, (ushort)souShenDataSectionNtf.Version);
+		GuildHallInfo = PBTransformer._0024oEB(souShenDataSectionNtf.GuildHall);
+		SelectCardInfo = PBTransformer._0024lEB(souShenDataSectionNtf.SelectCardInfo);
+		ActiveTaskInfo = PBTransformer._0024nEB(souShenDataSectionNtf.ActiveTaskInfo);
 		if (souShenDataSectionNtf.AchieveTypeInfos != null)
 		{
 			foreach (ProSouShenAchieveTypeInfo achieveTypeInfo in souShenDataSectionNtf.AchieveTypeInfos)
 			{
-				AchievmentTypeInfoDict.set_Item(achieveTypeInfo.AchieveType, PBTransformer._0024LEB(achieveTypeInfo));
+				AchievmentTypeInfoDict.set_Item(achieveTypeInfo.AchieveType, PBTransformer._0024zEB(achieveTypeInfo));
 			}
 		}
 		foreach (int finishedExploreEvent in souShenDataSectionNtf.FinishedExploreEvents)
@@ -32,7 +32,7 @@ public sealed class SouShenDataSection : SouShenDataSectionBase, IClientDataSect
 		}
 		foreach (ProSouShenExploreClientData exploreClientDatum in souShenDataSectionNtf.ExploreClientData)
 		{
-			SouShenExploreClientData souShenExploreClientData = PBTransformer._0024MEB(exploreClientDatum);
+			SouShenExploreClientData souShenExploreClientData = PBTransformer._0024afB(exploreClientDatum);
 			ExploreClientDatas.Add(souShenExploreClientData.AreaId, souShenExploreClientData);
 		}
 	}

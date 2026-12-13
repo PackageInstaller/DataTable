@@ -33,25 +33,25 @@ public class LBExpeditionBossBase : ILBExpeditionBossBase
 		m_dcBase = _1;
 	}
 
-	public int _0024WVc()
+	public int _0024SaC()
 	{
 		return m_readOnlyInfo.BossId;
 	}
 
-	public int _0024xVc()
+	public int _0024taC()
 	{
 		return m_readOnlyInfo.Fight;
 	}
 
-	public bool _0024XVc()
+	public bool _0024TaC()
 	{
 		return m_readOnlyInfo.Fight >= m_config.Fight;
 	}
 
-	public int _0024YVc()
+	public int _0024UaC()
 	{
-		int num = _0024xVc();
-		int fight = _0024Cwc().Fight;
+		int num = _0024taC();
+		int fight = _0024YaC().Fight;
 		int num2 = (int)((double)fight * 0.3);
 		int num3 = (int)((double)fight * 0.6);
 		if (num < num2)
@@ -69,14 +69,14 @@ public class LBExpeditionBossBase : ILBExpeditionBossBase
 		return 3;
 	}
 
-	public int _0024yVc()
+	public int _0024uaC()
 	{
-		if (_0024XVc())
+		if (_0024TaC())
 		{
 			return m_config.DropReward;
 		}
-		int num = _0024xVc();
-		int fight = _0024Cwc().Fight;
+		int num = _0024taC();
+		int fight = _0024YaC().Fight;
 		int num2 = (int)((double)fight * 0.3);
 		int num3 = (int)((double)fight * 0.6);
 		if (num <= num2)
@@ -90,76 +90,76 @@ public class LBExpeditionBossBase : ILBExpeditionBossBase
 		return m_config.DropReward6;
 	}
 
-	public DateTime _0024zVc()
+	public DateTime _0024vaC()
 	{
 		return m_readOnlyInfo.FightStartTime;
 	}
 
-	public DateTime _0024ZVc()
+	public DateTime _0024VaC()
 	{
 		if (!m_fightEndTime.HasValue)
 		{
-			m_fightEndTime = m_owner._0024Iwc(m_readOnlyInfo.FightStartTime);
+			m_fightEndTime = m_owner._0024EAC(m_readOnlyInfo.FightStartTime);
 		}
 		return m_fightEndTime.Value;
 	}
 
-	public DateTime _0024awc()
+	public DateTime _0024waC()
 	{
 		if (!m_rewardStartTime.HasValue)
 		{
-			m_rewardStartTime = m_owner._0024jwc(m_readOnlyInfo.FightStartTime);
+			m_rewardStartTime = m_owner._0024fAC(m_readOnlyInfo.FightStartTime);
 		}
 		return m_rewardStartTime.Value;
 	}
 
-	public bool _0024Awc(DateTime _1)
+	public bool _0024WaC(DateTime _1)
 	{
-		if (_0024zVc() <= _1)
+		if (_0024vaC() <= _1)
 		{
-			return _1 < _0024ZVc();
+			return _1 < _0024VaC();
 		}
 		return false;
 	}
 
-	public bool _0024bwc(string _1)
+	public bool _0024xaC(string _1)
 	{
 		return m_readOnlyInfo.GetRewardMembers.Contains(_1);
 	}
 
-	public bool _0024Bwc(string _1)
+	public bool _0024XaC(string _1)
 	{
 		return m_readOnlyInfo.FightMemebers.Contains(_1);
 	}
 
-	public List<GuildExpeditionFightInfo> _0024cwc()
+	public List<GuildExpeditionFightInfo> _0024yaC()
 	{
 		return m_readOnlyInfo.ExpeditionFightRecords;
 	}
 
-	public ConfigDataGuildExpeditionBossInfo _0024Cwc()
+	public ConfigDataGuildExpeditionBossInfo _0024YaC()
 	{
 		return m_config;
 	}
 
-	public void _0024dwc(int _1, GuildExpeditionFightInfo _1 = null)
+	public void _0024zaC(int _1, GuildExpeditionFightInfo _1 = null)
 	{
-		m_dcBase._0024uXc(m_owner._0024Owc(), _0024WVc(), _1, _1);
+		m_dcBase._0024qcC(m_owner._0024KAC(), _0024SaC(), _1, _1);
 	}
 
-	public void _0024Dwc()
+	public void _0024ZaC()
 	{
-		if (!_0024XVc())
+		if (!_0024TaC())
 		{
 			DateTime currDateTime = m_contextEnvBase.GetCurrDateTime();
-			DateTime dateTime = m_owner._0024iwc(currDateTime);
-			m_dcBase._0024wXc(m_owner._0024Owc(), _0024WVc(), dateTime);
+			DateTime dateTime = m_owner._0024eAC(currDateTime);
+			m_dcBase._0024scC(m_owner._0024KAC(), _0024SaC(), dateTime);
 			m_rewardStartTime = null;
 			m_fightEndTime = null;
 		}
 	}
 
-	public ExpeditionBossInfo _0024Og()
+	public ExpeditionBossInfo _0024pg()
 	{
 		return m_readOnlyInfo;
 	}

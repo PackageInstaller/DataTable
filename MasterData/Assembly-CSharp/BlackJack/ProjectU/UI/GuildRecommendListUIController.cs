@@ -61,7 +61,7 @@ public class GuildRecommendListUIController : MonoBehaviour
 		selectInfo = null;
 		scrollView.totalCount = ((guildList != null) ? guildList.Count : 0);
 		scrollView.RefillCells();
-		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024HtD().Count() : 0);
+		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024zyD().Count() : 0);
 		m_inviteButton.transform.parent.SetActiveSafely(num > 0);
 	}
 
@@ -152,7 +152,7 @@ public class GuildRecommendListUIController : MonoBehaviour
 	{
 		string text = m_searchInput.text;
 		text = (string.IsNullOrEmpty(text) ? text : CommonUtility.FilterEmoji(text));
-		m_searchInput.text = (string.IsNullOrEmpty(text) ? text : Singleton<SensitiveWordManager>.Default._0024kdb("", text));
+		m_searchInput.text = (string.IsNullOrEmpty(text) ? text : Singleton<SensitiveWordManager>.Default._0024Ldb("", text));
 	}
 
 	private void OnManifestoClick()

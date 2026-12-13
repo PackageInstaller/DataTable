@@ -144,11 +144,11 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 		m_battleAssistBtn.SetActiveSafely(_1: true);
 		UpdateActorVisual(_1, m_topHeadImage, m_topHeadBgImage, m_topLevelText);
 		ActorSignCareerCtrl.SetInfo(_1, m_jobDummy);
-		if (!(GameStaticVar.gamePlayer._0024ahD(_1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
 		{
 			return;
 		}
-		List<int> list = staticActor._0024ZfC();
+		List<int> list = staticActor._0024wJC();
 		if (!list.IsNullOrEmpty())
 		{
 			m_battleAssistId = list.get_Item(0);
@@ -235,9 +235,9 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 			{
 				m_allActorIds = new List<int>();
 			}
-			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 			{
-				m_allActorIds.Add(item._0024QeC());
+				m_allActorIds.Add(item._0024MIC());
 			}
 		}
 		m_assistDetailUICtrl.UpdateInfo(m_battleAssistId, _1: false, m_allActorIds);
@@ -247,11 +247,11 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 	{
 		if (_1 > 0)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 			if (staticActor != null)
 			{
 				UIUtility.SetSmallHeadIcon(_1, _1, _1);
-				_1.SetTextSafely(staticActor._0024fbC());
+				_1.SetTextSafely(staticActor._0024bFC());
 			}
 		}
 	}

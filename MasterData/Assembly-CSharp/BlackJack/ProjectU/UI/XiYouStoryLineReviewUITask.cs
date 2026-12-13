@@ -88,7 +88,7 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 		{
 			int unrealSeaSettingId = ConfigDataLoader.Instance.GetUnrealSeaSettingId(item.ID);
 			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(unrealSeaSettingId);
-			if (configDataUnrealSeaSetting != null && activityInfo != null && configDataUnrealSeaSetting.ActivityID == activityInfo._0024dCe())
+			if (configDataUnrealSeaSetting != null && activityInfo != null && configDataUnrealSeaSetting.ActivityID == activityInfo._0024pIe())
 			{
 				m_allUnrealSeaLineCfgs.Add(item);
 			}
@@ -148,8 +148,8 @@ public sealed class XiYouStoryLineReviewUITask(string _1) : UITask(typeof(XiYouS
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_XiyouStory).FirstOrDefault();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024LCe())
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_XiyouStory).FirstOrDefault();
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024XIe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 		}

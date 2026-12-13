@@ -68,7 +68,7 @@ public class ActivityCampMapState : MapBaseState
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
 					ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-					if (configDataUnrealSeaLevelInfo != null && !m_playerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID))
+					if (configDataUnrealSeaLevelInfo != null && !m_playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
 					{
 						new UnRealSeaBattleReqNetTask(cfgSetting.ActivityID, configDataUnrealSeaLevelInfo).Start();
 						yield break;
@@ -85,7 +85,7 @@ public class ActivityCampMapState : MapBaseState
 		int campId = 0;
 		if (_1 == 0)
 		{
-			campId = m_playerContext.GamePlayer._0024xgD(CampType.CampType_Activity);
+			campId = m_playerContext.GamePlayer._0024VlD(CampType.CampType_Activity);
 		}
 		else
 		{
@@ -116,7 +116,7 @@ public class ActivityCampMapState : MapBaseState
 		}
 		CommonUITask.Instance.InitWhenEnterMap();
 		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024atb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
 		UIIntent classParam = m_param.GetClassParam<UIIntent>("prevIntent");
 		ActivityCampUITask camptask = campTask.StartCampUITask(classParam);
 		while (!camptask.IsLayerInStack())

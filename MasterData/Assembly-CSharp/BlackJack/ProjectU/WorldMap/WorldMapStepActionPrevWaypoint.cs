@@ -12,7 +12,7 @@ public class WorldMapStepActionPrevWaypoint : WorldMapStepActionBase
 	protected override void OnStart()
 	{
 		Debug.Log("==========WorldMapStepActionPrevWaypoint==========");
-		Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 		m_happeningManager.NextHappeningStep();
 		End();
 	}

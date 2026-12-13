@@ -7,8 +7,8 @@ public class ShieldRestoreProcessClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
-		int num = m_actionProcess.m_owner._0024EbC();
-		int num2 = ((BattleActorChar)m_actionProcess.m_owner)._0024BfC();
+		int num = m_actionProcess.m_owner._0024AFC();
+		int num2 = ((BattleActorChar)m_actionProcess.m_owner)._0024XjC();
 		Debug.LogError($"[Tip] 护甲充能, ActorId: {num}");
 		BattleActorInfoManager.Instance.UpdateActorHp(num, 0, num2);
 		ActorDamageParam actorDamageParam = new ActorDamageParam
@@ -20,7 +20,7 @@ public class ShieldRestoreProcessClip : ActionProcessClip
 			m_isCritical = false,
 			m_shieldRestore = true
 		};
-		Singleton<EventManager>.Instance._0024sNb(EventID.SceneBloodValueChange, actorDamageParam);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
 		End();
 	}
 }

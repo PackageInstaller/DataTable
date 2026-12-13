@@ -196,7 +196,7 @@ public sealed class ConfigDataTaiWuXiShuaiRareCricketInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string RareCricketName => ConfigDataUtils._0024kGb(RareCricketNameStrKey);
+	public string RareCricketName => ConfigDataUtils._0024MGb(RareCricketNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PoemTextStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataTaiWuXiShuaiRareCricketInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string PoemText => ConfigDataUtils._0024kGb(PoemTextStrKey);
+	public string PoemText => ConfigDataUtils._0024MGb(PoemTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiRareCricketInfo()

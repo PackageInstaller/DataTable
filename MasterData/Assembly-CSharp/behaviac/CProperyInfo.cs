@@ -25,14 +25,14 @@ public class CProperyInfo : CMemberBase
 		_0024Re = _1;
 	}
 
-	public override string _0024muc()
+	public override string _0024iYc()
 	{
 		return _0024Re.DeclaringType.FullName;
 	}
 
-	public override object _0024ouc(object _1)
+	public override object _0024kYc(object _1)
 	{
-		if (_0024Luc())
+		if (_0024HYc())
 		{
 			MethodInfo methodInfo = _0024aC(_0024Re);
 			if (methodInfo != null)
@@ -51,7 +51,7 @@ public class CProperyInfo : CMemberBase
 		return null;
 	}
 
-	public override void _0024Ouc(object _1, object _1)
+	public override void _0024KYc(object _1, object _1)
 	{
 		MethodInfo methodInfo = _0024AC(_0024Re);
 		if (!(methodInfo == null))

@@ -75,7 +75,7 @@ public class CaveRaidPrayUIController : UIControllerBase
 	{
 		m_heroImage.enabled = false;
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.PrayBuffId);
-		m_buffText.text = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey) : string.Empty);
+		m_buffText.text = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey) : string.Empty);
 		CollectActors();
 		m_scrollRect.totalCount = m_actorIdList.Count;
 		m_scrollRect.RefillCells();
@@ -158,7 +158,7 @@ public class CaveRaidPrayUIController : UIControllerBase
 	{
 		if (m_deadActorIdList.Contains(_1.actorId))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CaveRaidEnhanceErrorDead));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidEnhanceErrorDead));
 			return;
 		}
 		if (m_selectedCtrl != null)
@@ -200,15 +200,15 @@ public class CaveRaidPrayUIController : UIControllerBase
 		m_doneActorIdList.Clear();
 		m_deadActorIdList.Clear();
 		m_actorIdList.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 		{
-			int num = item._0024QeC();
-			if (GameStaticVar.gamePlayer._0024StD().Contains(num))
+			int num = item._0024MIC();
+			if (GameStaticVar.gamePlayer._0024kYD().Contains(num))
 			{
 				m_deadActorIdList.Add(num);
 				continue;
 			}
-			if (GameStaticVar.gamePlayer._0024bTd().ContainsKey(num))
+			if (GameStaticVar.gamePlayer._0024lyd().ContainsKey(num))
 			{
 				m_doneActorIdList.Add(num);
 			}
@@ -222,7 +222,7 @@ public class CaveRaidPrayUIController : UIControllerBase
 
 	private int SortByBattlePower(int _1, int _1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-		return GameStaticVar.gamePlayer._0024ahD(_1)._0024GfC().CompareTo(staticActor._0024GfC());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		return GameStaticVar.gamePlayer._0024qmD(_1)._0024dJC().CompareTo(staticActor._0024dJC());
 	}
 }

@@ -22,18 +22,18 @@ public class BatchReplaceHandCardProcessClip : ActionProcessClip
 		{
 			Singleton<SouShenBattleClientManager>.Instance.RemoveCardsFromHand(actionProcessBatchReplaceHandCard.m_controllerId, actionProcessBatchReplaceHandCard.m_removedCards);
 			Singleton<SouShenBattleClientManager>.Instance.AddCardsToHand(actionProcessBatchReplaceHandCard.m_controllerId, actionProcessBatchReplaceHandCard.m_addedCards);
-			Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattlePlayerInfoChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
 			End();
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024tNb<List<BattleSouShenCard>, List<BattleSouShenCard>, Action>(EventID.SouShenBattleReplaceHandCards, actionProcessBatchReplaceHandCard.m_removedCards, actionProcessBatchReplaceHandCard.m_addedCards, OnPlayEnd);
+			Singleton<EventManager>.Instance._0024WNb<List<BattleSouShenCard>, List<BattleSouShenCard>, Action>(EventID.SouShenBattleReplaceHandCards, actionProcessBatchReplaceHandCard.m_removedCards, actionProcessBatchReplaceHandCard.m_addedCards, OnPlayEnd);
 		}
 	}
 
 	private void OnPlayEnd()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattlePlayerInfoChange);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
 		End();
 	}
 }

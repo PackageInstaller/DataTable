@@ -2,15 +2,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompReplay : IBattleCompBase
 {
-	BattleRecord _0024BXC();
+	BattleRecord _0024Dcd();
 
-	FightCmd _0024cXC();
+	FightCmd _0024ecd();
 
-	void _0024CXC(int _1, int _1);
+	void _0024Ecd(int _1, int _1);
 
-	int _0024dXC();
+	int _0024fcd();
 
-	int _0024DXC();
+	int _0024Fcd();
 
-	int _0024eXC();
+	int _0024gcd();
 }

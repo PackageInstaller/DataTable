@@ -61,9 +61,9 @@ public class HeroSelectUIControl : UIControllerBase
 	public void Show(List<int> _1, int _1 = -1)
 	{
 		m_HeroList.Clear();
-		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AhD())
+		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
 		{
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024QeC()) != null)
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024MIC()) != null)
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_HeroList.Add(item);
@@ -105,7 +105,7 @@ public class HeroSelectUIControl : UIControllerBase
 
 	private int HeroListItemCompare(CharacterShowInfo _1, CharacterShowInfo _1)
 	{
-		int num = CompareBool(m_curChrIds.Contains(_1.m_info._0024QeC()), m_curChrIds.Contains(_1.m_info._0024QeC()));
+		int num = CompareBool(m_curChrIds.Contains(_1.m_info._0024MIC()), m_curChrIds.Contains(_1.m_info._0024MIC()));
 		if (num != 0)
 		{
 			return num;
@@ -119,20 +119,20 @@ public class HeroSelectUIControl : UIControllerBase
 		num6 *= m_isAscend;
 		if (_1.m_info != null && _1.m_info != null)
 		{
-			num2 = _1.m_info._0024fbC() - _1.m_info._0024fbC();
+			num2 = _1.m_info._0024bFC() - _1.m_info._0024bFC();
 			num2 *= m_isAscend;
-			num3 = _1.m_info._0024FbC() - _1.m_info._0024FbC();
+			num3 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
 			num3 *= m_isAscend;
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1.m_info._0024QeC());
-			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024ahD(_1.m_info._0024QeC());
-			num4 = (staticActor2._0024GfC() - staticActor._0024GfC()) * m_isAscend;
-			int num7 = (int)staticActor._0024IbC();
-			int num8 = (int)staticActor2._0024IbC();
-			if (CharacterUtil.IsURLCollectionChr(staticActor._0024QeC()))
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
+			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
+			num4 = (staticActor2._0024dJC() - staticActor._0024dJC()) * m_isAscend;
+			int num7 = (int)staticActor._0024EFC();
+			int num8 = (int)staticActor2._0024EFC();
+			if (CharacterUtil.IsURLCollectionChr(staticActor._0024MIC()))
 			{
 				num7++;
 			}
-			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024QeC()))
+			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024MIC()))
 			{
 				num8++;
 			}
@@ -277,7 +277,7 @@ public class HeroSelectUIControl : UIControllerBase
 		{
 			int itemIndex = characterListItemUIController.ScrollItemCtrl.ItemIndex;
 			characterListItemUIController.Initialize(m_HeroList.get_Item(itemIndex), itemIndex);
-			int selectIndex = m_curChrIds.IndexOf(characterListItemUIController.ShowInfo.m_info._0024QeC());
+			int selectIndex = m_curChrIds.IndexOf(characterListItemUIController.ShowInfo.m_info._0024MIC());
 			characterListItemUIController.SetSelectIndex(selectIndex);
 			characterListItemUIController.SetCollectionActive(_1: false);
 		}

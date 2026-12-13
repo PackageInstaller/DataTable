@@ -80,7 +80,7 @@ public class TianDiJourneyTrophyBigItemUIController : UIControllerBase
 		for (int i = 0; i < configDataMissionSetInfo.MissionList.Count; i++)
 		{
 			m_itemPool.Allocate(out _2).UpdateView(_1, configDataMissionSetInfo.MissionList.get_Item(i), _1);
-			if (projectUPlayerContext.GamePlayer._0024ZRD(configDataMissionSetInfo.MissionList.get_Item(i)))
+			if (projectUPlayerContext.GamePlayer._0024rxD(configDataMissionSetInfo.MissionList.get_Item(i)))
 			{
 				num = i;
 				ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(i));
@@ -97,19 +97,19 @@ public class TianDiJourneyTrophyBigItemUIController : UIControllerBase
 		if (num < configDataMissionSetInfo.MissionList.Count - 1)
 		{
 			ConfigDataMissionInfo configDataMissionInfo2 = ((num >= 0) ? ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(num)) : null);
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(configDataMissionSetInfo.MissionList.get_Item(num + 1));
-			int num4 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(num + 1))?._0024Pjb(0) ?? 1;
-			int num5 = iLBGamePlayerProcessingMissionBase?._0024HBe() ?? 1;
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(configDataMissionSetInfo.MissionList.get_Item(num + 1));
+			int num4 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(num + 1))?._0024tjb(0) ?? 1;
+			int num5 = iLBGamePlayerProcessingMissionBase?._0024THe() ?? 1;
 			if (configDataMissionInfo2 != null)
 			{
-				if (num5 < configDataMissionInfo2._0024Pjb(0) || num4 < configDataMissionInfo2._0024Pjb(0))
+				if (num5 < configDataMissionInfo2._0024tjb(0) || num4 < configDataMissionInfo2._0024tjb(0))
 				{
 					Debug.LogError("历程奖杯界面，总任务条件不是递增 ID=" + configDataMissionSetInfo.MissionList.get_Item(num + 1));
 				}
 				else
 				{
-					num5 -= configDataMissionInfo2._0024Pjb(0);
-					num4 -= configDataMissionInfo2._0024Pjb(0);
+					num5 -= configDataMissionInfo2._0024tjb(0);
+					num4 -= configDataMissionInfo2._0024tjb(0);
 				}
 			}
 			num3 = (float)num5 * 1f / (float)configDataMissionSetInfo.MissionList.Count / (float)num4;
@@ -117,16 +117,16 @@ public class TianDiJourneyTrophyBigItemUIController : UIControllerBase
 		m_progress.fillAmount = num2 + num3 * 0.9f;
 		int num6 = 0;
 		int index = configDataMissionSetInfo.MissionList.Count - 1;
-		bool flag = projectUPlayerContext.GamePlayer._0024ZRD(configDataMissionSetInfo.MissionList.get_Item(index));
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = projectUPlayerContext.GamePlayer._0024URD(configDataMissionSetInfo.MissionList.get_Item(index));
-		int num7 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(index))?._0024Pjb(0) ?? 1;
+		bool flag = projectUPlayerContext.GamePlayer._0024rxD(configDataMissionSetInfo.MissionList.get_Item(index));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = projectUPlayerContext.GamePlayer._0024mxD(configDataMissionSetInfo.MissionList.get_Item(index));
+		int num7 = ConfigDataLoader.Instance.GetConfigDataMissionInfo(configDataMissionSetInfo.MissionList.get_Item(index))?._0024tjb(0) ?? 1;
 		if (flag)
 		{
 			num6 = num7;
 		}
 		else if (iLBGamePlayerProcessingMissionBase2 != null)
 		{
-			num6 = Mathf.Min(iLBGamePlayerProcessingMissionBase2._0024HBe(), num7);
+			num6 = Mathf.Min(iLBGamePlayerProcessingMissionBase2._0024THe(), num7);
 		}
 		m_percent.text = $"{(float)num6 * 100f / (float)num7:0.#}%";
 	}
@@ -136,11 +136,11 @@ public class TianDiJourneyTrophyBigItemUIController : UIControllerBase
 		ConfigDataBadgeTypeInfo trophyConfigInfo = TianDiJourneyTrophyUITask.GetTrophyConfigInfo();
 		return _1 switch
 		{
-			BadgeType.BadgeType_Campaign => ConfigDataUtils._0024kGb(trophyConfigInfo.CampaignNameStrKey), 
-			BadgeType.BadgeType_GrowUp => ConfigDataUtils._0024kGb(trophyConfigInfo.GrowNameStrKey), 
-			BadgeType.BadgeType_Arena => ConfigDataUtils._0024kGb(trophyConfigInfo.ArenaNameStrKey), 
-			BadgeType.BadgeType_Collection => ConfigDataUtils._0024kGb(trophyConfigInfo.CollectionNameStrKey), 
-			BadgeType.BadgeType_Activity => ConfigDataUtils._0024kGb(trophyConfigInfo.ActivityNameStrKey), 
+			BadgeType.BadgeType_Campaign => ConfigDataUtils._0024MGb(trophyConfigInfo.CampaignNameStrKey), 
+			BadgeType.BadgeType_GrowUp => ConfigDataUtils._0024MGb(trophyConfigInfo.GrowNameStrKey), 
+			BadgeType.BadgeType_Arena => ConfigDataUtils._0024MGb(trophyConfigInfo.ArenaNameStrKey), 
+			BadgeType.BadgeType_Collection => ConfigDataUtils._0024MGb(trophyConfigInfo.CollectionNameStrKey), 
+			BadgeType.BadgeType_Activity => ConfigDataUtils._0024MGb(trophyConfigInfo.ActivityNameStrKey), 
 			_ => string.Empty, 
 		};
 	}

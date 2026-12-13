@@ -11,8 +11,8 @@ public sealed class TearlessGateDataSection : TearlessGateDataSectionBase, IClie
 	{
 		ClearInitedData();
 		TearlessGateDataSectionNtf tearlessGateDataSectionNtf = _1 as TearlessGateDataSectionNtf;
-		_0024jcb((ushort)tearlessGateDataSectionNtf.Version, (ushort)tearlessGateDataSectionNtf.Version);
-		GameInfo = PBTransformer._0024ofB(tearlessGateDataSectionNtf.GameInfo);
+		_0024Kcb((ushort)tearlessGateDataSectionNtf.Version, (ushort)tearlessGateDataSectionNtf.Version);
+		GameInfo = PBTransformer._0024BFB(tearlessGateDataSectionNtf.GameInfo);
 		WeeklyCompleteTimes = tearlessGateDataSectionNtf.WeeklyCompleteTimes;
 		WeeklyRewardIdxSet = new HashSet<int>(tearlessGateDataSectionNtf.WeeklyRewardIdxSet);
 		foreach (KeyValuePair<int, int> item in tearlessGateDataSectionNtf.FacultyLevelDict)
@@ -24,7 +24,7 @@ public sealed class TearlessGateDataSection : TearlessGateDataSectionBase, IClie
 		m_handbookReceivedSerieses.AddRange(tearlessGateDataSectionNtf.HandbookReceivedSerieses);
 		foreach (KeyValuePair<int, ProInt32List> handbookReceivedChapter in tearlessGateDataSectionNtf.HandbookReceivedChapters)
 		{
-			m_handbookReceivedChapters.Add(handbookReceivedChapter.Key, PBTransformer._0024LYb(handbookReceivedChapter.Value));
+			m_handbookReceivedChapters.Add(handbookReceivedChapter.Key, PBTransformer._0024rYb(handbookReceivedChapter.Value));
 		}
 	}
 

@@ -87,7 +87,7 @@ public sealed class ConfigDataGameFunctionOpenInfo : IMessage<ConfigDataGameFunc
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string MessageStrKey
@@ -102,7 +102,7 @@ public sealed class ConfigDataGameFunctionOpenInfo : IMessage<ConfigDataGameFunc
 		}
 	}
 
-	public string Message => ConfigDataUtils._0024kGb(MessageStrKey);
+	public string Message => ConfigDataUtils._0024MGb(MessageStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGameFunctionOpenInfo()

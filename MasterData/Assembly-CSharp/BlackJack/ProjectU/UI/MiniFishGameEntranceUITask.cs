@@ -52,7 +52,7 @@ public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameE
 
 	private void UpdatePopMsgQueue(Action<bool> _1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !projectUPlayerContext.GamePlayer._0024tRd())
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !projectUPlayerContext.GamePlayer._0024xwd())
 		{
 			FishGetScoreInfoNetwork fishGetScoreInfoNetwork = new FishGetScoreInfoNetwork();
 			fishGetScoreInfoNetwork.Start();
@@ -169,7 +169,7 @@ public class MiniFishGameEntranceUITask(string _1) : UITask(typeof(MiniFishGameE
 			return;
 		}
 		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024kOD(_1, 0, EnumerableEmptyRefs.EmptyListInts, out _2);
+		bool flag = projectUPlayerContext.GamePlayer._0024auD(_1, 0, EnumerableEmptyRefs.EmptyListInts, out _2);
 		Debug.Log("FishGameEntranceUITask OnLevelBtnClick id=" + _1 + " errcode=" + _2);
 		if (!flag)
 		{

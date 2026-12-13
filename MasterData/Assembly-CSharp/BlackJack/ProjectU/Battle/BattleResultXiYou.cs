@@ -23,11 +23,11 @@ public class BattleResultXiYou : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_gameRecordId = GameStaticVar.gamePlayer._0024Izd();
-		m_bossId = GameStaticVar.gamePlayer._0024izd();
-		m_wayPointId = GameStaticVar.gamePlayer._0024Hzd();
-		m_difficultId = GameStaticVar.gamePlayer._0024jzd()?.DifficultyConfId ?? 0;
+		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_gameRecordId = GameStaticVar.gamePlayer._0024geD();
+		m_bossId = GameStaticVar.gamePlayer._0024FeD();
+		m_wayPointId = GameStaticVar.gamePlayer._0024feD();
+		m_difficultId = GameStaticVar.gamePlayer._0024GeD()?.DifficultyConfId ?? 0;
 	}
 
 	protected override void OnStartResult()

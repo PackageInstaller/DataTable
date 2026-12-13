@@ -57,9 +57,9 @@ public class FlopGameContext
 
 	public void UpdateData()
 	{
-		m_gateGameInfo = GameStaticVar.gamePlayer._0024fyd();
-		m_levelInfo = GameStaticVar.gamePlayer._0024Fyd();
-		m_gridInfo = GameStaticVar.gamePlayer._0024gyd();
+		m_gateGameInfo = GameStaticVar.gamePlayer._0024pCD();
+		m_levelInfo = GameStaticVar.gamePlayer._0024PCD();
+		m_gridInfo = GameStaticVar.gamePlayer._0024qCD();
 		m_flopGameSkip = LocalUserConfig.Instance.Data.m_flopSkipDialgue;
 	}
 
@@ -90,7 +90,7 @@ public class FlopGameContext
 		TearlessGateGridInfo[,] gridInfo = m_gridInfo;
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in gridInfo)
 		{
-			if (Grid2D._0024ZEb(tearlessGateGridInfo.Pos, _1))
+			if (Grid2D._0024bfb(tearlessGateGridInfo.Pos, _1))
 			{
 				return tearlessGateGridInfo;
 			}
@@ -111,7 +111,7 @@ public class FlopGameContext
 			while (num <= upperBound2)
 			{
 				tearlessGateGridInfo2 = gridInfo[i, num];
-				if (!Grid2D._0024ZEb(tearlessGateGridInfo2.Pos, _1))
+				if (!Grid2D._0024bfb(tearlessGateGridInfo2.Pos, _1))
 				{
 					num++;
 					continue;

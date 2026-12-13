@@ -87,7 +87,7 @@ public class JiuRuProRankUIController : RankingListUIController
 	{
 		if (EventOnPlayerStrongCharClick != null)
 		{
-			EventOnPlayerStrongCharClick(GameStaticVar.gamePlayer._0024OSD(), m_selfItemCtrl.CharImage.gameObject);
+			EventOnPlayerStrongCharClick(GameStaticVar.gamePlayer._0024gyD(), m_selfItemCtrl.CharImage.gameObject);
 		}
 	}
 

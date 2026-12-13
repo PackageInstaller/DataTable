@@ -135,7 +135,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string SubTitleStrKey
@@ -150,7 +150,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string SubTitle => ConfigDataUtils._0024kGb(SubTitleStrKey);
+	public string SubTitle => ConfigDataUtils._0024MGb(SubTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -165,7 +165,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBackFlowRecommendItemInfo()

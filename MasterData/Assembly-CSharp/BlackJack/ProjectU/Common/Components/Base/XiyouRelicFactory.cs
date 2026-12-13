@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public sealed class XiyouRelicFactory
 {
-	public static LBXiyouRelic _0024Pnc(XiyouRelicInfo _1, IXiyouGameEnv _1)
+	public static LBXiyouRelic _0024Hrc(XiyouRelicInfo _1, IXiyouGameEnv _1)
 	{
 		LBXiyouRelic lBXiyouRelic = null;
-		return _1._0024Onb() switch
+		return _1._0024snb() switch
 		{
 			XiyouRelicsFuncType.XiyouRelicsFuncType_LuckyOpenCardPackage => new LBXiyouRelicLuckyOpenCardPackage(_1, _1), 
 			XiyouRelicsFuncType.XiyouRelicsFuncType_TriggerEffectOnEnterWayPoint => new LBXiyouRelicTriggerEffectOnEnterWayPoint(_1, _1), 

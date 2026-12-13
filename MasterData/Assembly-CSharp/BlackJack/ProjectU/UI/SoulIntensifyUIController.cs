@@ -386,7 +386,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 		CloseSortTypesPanel(_1: true);
 		if (SoulIntensifyUITask.LossExpLv > 0)
 		{
-			m_txtTip.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulIntensifyExLoss), SoulIntensifyUITask.LossExpLv);
+			m_txtTip.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulIntensifyExLoss), SoulIntensifyUITask.LossExpLv);
 		}
 		else
 		{
@@ -469,7 +469,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 			else
 			{
 				m_bagItems.get_Item(itemIndex);
-				if (m_playerContext.GamePlayer._0024zCD(goCtrl.BagItem.InstanceId))
+				if (m_playerContext.GamePlayer._0024XHD(goCtrl.BagItem.InstanceId))
 				{
 					goCtrl.SetDark(_1: true);
 				}
@@ -511,7 +511,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 	private void ShowItemLstInfo()
 	{
 		m_bagItems.Clear();
-		IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Material);
+		IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Material);
 		commonItem.Clear();
 		foreach (BagItem item in enumerable)
 		{
@@ -522,7 +522,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 		}
 		commonItem.Sort(CommonMatItemCompare);
 		matItem.Clear();
-		foreach (BagItem item2 in m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item2 in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
 		{
 			if ((m_FilterRarity == Rarity.Rarity_None || ConfigDataLoader.Instance.GetConfigDataItemInfo(item2.m_itemId).Rarity == m_FilterRarity) && item2 is SoulItemInfo soulItemInfo)
 			{
@@ -638,7 +638,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 		if (!flag && _1 > 0)
 		{
 			BagItem bagItem = new BagItem();
-			bagItem = _1._0024bCd();
+			bagItem = _1._0024dhd();
 			bagItem.m_count = _1;
 			m_expItems.Add(bagItem);
 		}
@@ -662,8 +662,8 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 		m_curItemCtrl.SetActiveSafely(_1: true);
 		UpdateLockState();
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_soulItemInfo.m_itemId);
-		m_txtItemDesc.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey);
-		m_txtItemName.text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+		m_txtItemDesc.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
+		m_txtItemName.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 		UpdateUpgradeProgress();
 		ShowSoulLevelUpResult();
 	}
@@ -684,16 +684,16 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 					bool flag = false;
 					if (itemDiscardNetTask2.m_isDiscard)
 					{
-						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bvD(m_soulItemInfo.InstanceId);
+						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Sae(m_soulItemInfo.InstanceId);
 						if (list != null && list.Count > 0)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 							flag = true;
 						}
 					}
 					if (!flag)
 					{
-						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BagDisCardTip2));
+						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
 					}
 				}
 				else
@@ -746,7 +746,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 
 	public void UpdateLockState()
 	{
-		if (!m_playerContext.GamePlayer._0024zCD(m_soulItemInfo.InstanceId) && !m_soulItemInfo.IsLocked)
+		if (!m_playerContext.GamePlayer._0024XHD(m_soulItemInfo.InstanceId) && !m_soulItemInfo.IsLocked)
 		{
 			m_stateDiscard.SetToUIStateExtra(m_soulItemInfo.PreDiscard ? "Lock" : "Unlock");
 		}
@@ -759,9 +759,9 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 
 	private void ShowCostMat()
 	{
-		int num = m_playerContext.GamePlayer._0024TCD(GetMatListIds());
-		num += m_playerContext.GamePlayer._0024uCD(m_expItems);
-		long num2 = m_playerContext.GamePlayer._0024BeD(CurrencyType.CurrencyType_Gold);
+		int num = m_playerContext.GamePlayer._0024sHD(GetMatListIds());
+		num += m_playerContext.GamePlayer._0024SHD(m_expItems);
+		long num2 = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
 		string text = num.ToString();
 		m_bGoldLack = false;
 		if (num2 < num)
@@ -953,7 +953,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 				ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(num + 1);
 				if (configDataSoulLevelInfo != null)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulStoneUpLevelLimit), configDataSoulLevelInfo.NeedPlayerLevel));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulStoneUpLevelLimit), configDataSoulLevelInfo.NeedPlayerLevel));
 				}
 				else
 				{
@@ -992,7 +992,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 			{
 				return;
 			}
-			if (m_playerContext.GamePlayer._0024zCD(soulItemInfo.InstanceId))
+			if (m_playerContext.GamePlayer._0024XHD(soulItemInfo.InstanceId))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_Soul_insert_tip1);
 				return;
@@ -1047,10 +1047,10 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 
 	public bool CheckSoulInSet(long _1)
 	{
-		List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bvD(_1);
+		List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Sae(_1);
 		if (list != null && list.Count > 0)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 			return true;
 		}
 		return false;
@@ -1097,7 +1097,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 			}
 		}
 		IEnumerable<long> source = m_matItems.Select((BagItem bagItem) => bagItem.InstanceId);
-		return num + m_playerContext.GamePlayer._0024vCD(source.ToList());
+		return num + m_playerContext.GamePlayer._0024THD(source.ToList());
 	}
 
 	public int CurMaxDesLv(ref bool _1)
@@ -1254,7 +1254,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 
 	private void QuestIntensify()
 	{
-		m_playerContext.GamePlayer._0024nCD(m_soulItemInfo, out var );
+		m_playerContext.GamePlayer._0024LHD(m_soulItemInfo, out var );
 		if (m_soulItemInfo.Level >= )
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulStoneUpLevelLimit);
@@ -1277,7 +1277,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 		{
 			if (matItem is SoulItemInfo soulItemInfo && (soulItemInfo.ItemConfig.Rarity == Rarity.Rarity_SSR || soulItemInfo.ItemConfig.Rarity > m_soulItemInfo.ItemConfig.Rarity))
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulStoneUpWarning2), UIUtility.RarityName(soulItemInfo.ItemConfig.Rarity)), QuestIntensify, null);
+				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulStoneUpWarning2), UIUtility.RarityName(soulItemInfo.ItemConfig.Rarity)), QuestIntensify, null);
 				return;
 			}
 		}
@@ -1314,7 +1314,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 	{
 		soulinstanceList.Clear();
 		soulinstanceList.Add(_1.InstanceId);
-		return m_playerContext.GamePlayer._0024vCD(soulinstanceList);
+		return m_playerContext.GamePlayer._0024THD(soulinstanceList);
 	}
 
 	private void SetChooseAllState(bool _1)
@@ -1358,7 +1358,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 				ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(num + 1);
 				if (configDataSoulLevelInfo != null)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulStoneUpLevelLimit), configDataSoulLevelInfo.NeedPlayerLevel));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulStoneUpLevelLimit), configDataSoulLevelInfo.NeedPlayerLevel));
 				}
 				else
 				{
@@ -1442,7 +1442,7 @@ public sealed class SoulIntensifyUIController : UIControllerBase
 		{
 			return false;
 		}
-		if (m_playerContext.GamePlayer._0024zCD(_1.InstanceId))
+		if (m_playerContext.GamePlayer._0024XHD(_1.InstanceId))
 		{
 			return false;
 		}

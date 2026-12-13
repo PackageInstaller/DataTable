@@ -12,7 +12,7 @@ public static class ConfigDataGuildBattleAttackInstructionInfoReflection
 
 	static ConfigDataGuildBattleAttackInstructionInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CjBDb25maWdEYXRhR3VpbGRCYXR0bGVBdHRhY2tJbnN0cnVjdGlvbkluZm8u\n            cHJvdG8SFEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5l\n            LnByb3RvGhNTdWJEYXRhRGVmaW5lLnByb3RvIjgKKkNvbmZpZ0RhdGFHdWls\n            ZEJhdHRsZUF0dGFja0luc3RydWN0aW9uSW5mbxIKCgJJRBgCIAEoBWIGcHJv\n            dG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CjBDb25maWdEYXRhR3VpbGRCYXR0bGVBdHRhY2tJbnN0cnVjdGlvbkluZm8u\r\n            cHJvdG8SFEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5l\r\n            LnByb3RvGhNTdWJEYXRhRGVmaW5lLnByb3RvIjgKKkNvbmZpZ0RhdGFHdWls\r\n            ZEJhdHRsZUF0dGFja0luc3RydWN0aW9uSW5mbxIKCgJJRBgCIAEoBWIGcHJv\r\n            dG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -68,7 +68,7 @@ public class NewBossChallengeTeamMemeberItemUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra((_1 != null) ? "Normal" : "Add");
 		if (_1 != null)
 		{
-			m_showInfo._0024uSb(_1);
+			m_showInfo._0024YSb(_1);
 			charItemUIController.Initialize(m_showInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 		}
 	}

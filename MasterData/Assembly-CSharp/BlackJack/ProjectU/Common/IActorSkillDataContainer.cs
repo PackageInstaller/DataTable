@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorSkillDataContainer
 {
-	int _0024Xcd();
+	int _0024ZGd();
 
-	int _0024ycd();
+	int _0024ahd();
 
-	IEnumerable<int> _0024Ycd();
+	IEnumerable<int> _0024Ahd();
 
-	void _0024zcd(int _1);
+	void _0024bhd(int _1);
 
-	void _0024Zcd(int _1);
+	void _0024Bhd(int _1);
 
-	IEnumerable<int> _0024aCd();
+	IEnumerable<int> _0024chd();
 }

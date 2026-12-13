@@ -48,7 +48,7 @@ public class ActorAnimationProcessClip : ActionProcessClip
 			return;
 		}
 		ConfigDataDramaBehavior configBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(_1.m_dramaBehaviorId);
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024Jub(configBehavior.Animation);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub(configBehavior.Animation);
 		if (!(dramaSequenceAnimationWrap != null))
 		{
 			return;

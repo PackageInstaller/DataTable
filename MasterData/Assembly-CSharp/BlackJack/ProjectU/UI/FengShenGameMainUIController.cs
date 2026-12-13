@@ -161,9 +161,9 @@ public class FengShenGameMainUIController : UIControllerBase
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo != null)
 		{
-			m_dayTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TheDayth), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetServerTotalDay()));
+			m_dayTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TheDayth), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetServerTotalDay()));
 			m_dayCtrl.SetToUIStateExtra(FengShenGameUtil.IsBattleDay() ? "Battle" : "Normal");
-			m_addGoldTxt.text = (FengShenGameUtil.IsBattleDay() ? "0" : ("+" + GameStaticVar.gamePlayer._0024ZND()));
+			m_addGoldTxt.text = (FengShenGameUtil.IsBattleDay() ? "0" : ("+" + GameStaticVar.gamePlayer._0024PtD()));
 			m_goldTxt.text = roundInfo.Gold.ToString();
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(FengShenGameUtil.GetEntryInfo().CurrencyId);
 			m_goldIcon.sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
@@ -174,7 +174,7 @@ public class FengShenGameMainUIController : UIControllerBase
 			m_battleCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray", true);
 			if (!flag)
 			{
-				m_battleTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
+				m_battleTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
 			}
 			UpdateMissionRedMark();
 			UpdateButton();
@@ -361,11 +361,11 @@ public class FengShenGameMainUIController : UIControllerBase
 		if (configDataFengShenEffectGroupInfo != null)
 		{
 			m_buffTimeTxt.SetActiveSafely(_1 > 0);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 			text = _1 + text;
 			string text2 = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), text);
 			m_buffTimeTxt.text = text2;
-			m_buffTxt.text = ConfigDataUtils._0024kGb(configDataFengShenEffectGroupInfo.EffectNameStrKey) + ":" + ConfigDataUtils._0024kGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
+			m_buffTxt.text = ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectNameStrKey) + ":" + ConfigDataUtils._0024MGb(configDataFengShenEffectGroupInfo.EffectDescStrKey);
 		}
 	}
 

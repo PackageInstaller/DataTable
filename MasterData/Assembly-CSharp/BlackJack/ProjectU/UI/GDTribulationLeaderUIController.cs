@@ -57,7 +57,7 @@ public class GDTribulationLeaderUIController : UIControllerBase
 		m_selectedLeaderId = _1;
 		UpdateLeaderList(_1);
 		UpdateSelectedLeader();
-		bool grayState = !GameStaticVar.gamePlayer._0024OpD(m_entryId, m_selectedLeaderId, out var _);
+		bool grayState = !GameStaticVar.gamePlayer._0024EUD(m_entryId, m_selectedLeaderId, out var _);
 		m_changeButtonGray.SetGrayState(grayState);
 	}
 

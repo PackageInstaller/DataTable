@@ -42,7 +42,7 @@ public class CMemberBase
 		}
 	}
 
-	public virtual bool _0024Luc()
+	public virtual bool _0024HYc()
 	{
 		return false;
 	}
@@ -57,30 +57,30 @@ public class CMemberBase
 		return _0024Qe;
 	}
 
-	public virtual string _0024muc()
+	public virtual string _0024iYc()
 	{
 		return null;
 	}
 
-	public virtual int _0024Muc()
+	public virtual int _0024IYc()
 	{
 		return 0;
 	}
 
-	public virtual void _0024nuc(Agent _1, ISerializableNode _1)
+	public virtual void _0024jYc(Agent _1, ISerializableNode _1)
 	{
 	}
 
-	public virtual void _0024Nuc(Agent _1, ISerializableNode _1)
+	public virtual void _0024JYc(Agent _1, ISerializableNode _1)
 	{
 	}
 
-	public virtual object _0024ouc(object _1)
+	public virtual object _0024kYc(object _1)
 	{
 		return null;
 	}
 
-	public virtual void _0024Ouc(object _1, object _1)
+	public virtual void _0024KYc(object _1, object _1)
 	{
 	}
 }

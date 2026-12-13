@@ -9,12 +9,12 @@ public abstract class ActorBufSummonWeatherBufBase : ActorBufTriggerable
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024lT() == 0)
+		if (_0024KT() == 0)
 		{
-			BattleActorWeatherBuf battleActorWeatherBuf = _0024El()._0024TYC();
-			if (battleActorWeatherBuf != null && battleActorWeatherBuf.MasterID == _0024al()._0024EbC() && battleActorWeatherBuf.WeatherLevel >= battleActorWeatherBuf.Config.MaxLevel)
+			BattleActorWeatherBuf battleActorWeatherBuf = _0024El()._0024Vdd();
+			if (battleActorWeatherBuf != null && battleActorWeatherBuf.MasterID == _0024al()._0024AFC() && battleActorWeatherBuf.WeatherLevel >= battleActorWeatherBuf.Config.MaxLevel)
 			{
 				return false;
 			}
@@ -22,43 +22,43 @@ public abstract class ActorBufSummonWeatherBufBase : ActorBufTriggerable
 		return true;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		BattleActorWeatherBuf battleActorWeatherBuf = _0024El()._0024TYC();
-		if (battleActorWeatherBuf == null || battleActorWeatherBuf.MasterID != _0024al()._0024EbC())
+		BattleActorWeatherBuf battleActorWeatherBuf = _0024El()._0024Vdd();
+		if (battleActorWeatherBuf == null || battleActorWeatherBuf.MasterID != _0024al()._0024AFC())
 		{
-			_0024kT(_0024KT());
+			_0024JT(_0024kT());
 		}
-		else if (_0024lT() == 0)
+		else if (_0024KT() == 0)
 		{
-			battleActorWeatherBuf._0024lcA(_0024al());
+			battleActorWeatherBuf._0024IcA(_0024al());
 		}
-		else if (_0024lT() == 1)
+		else if (_0024KT() == 1)
 		{
-			_0024kT(_0024KT());
+			_0024JT(_0024kT());
 		}
-		((IBattleActorCompOwner)m_owner)._0024tNC()._0024iZC();
+		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
 	}
 
-	private void _0024kT(int _1)
+	private void _0024JT(int _1)
 	{
-		m_owner._0024bab();
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-		if (_0024El()._0024DAd(m_owner, _1, (int)m_owner._0024kbC(), m_owner._0024JbC(), m_owner._0024pbC().m_x, m_owner._0024pbC().m_y, 0, out var _2, out var _) && _2 is BattleActorWeatherBuf)
+		m_owner._0024Cab();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+		if (_0024El()._0024Ffd(m_owner, _1, (int)m_owner._0024gFC(), m_owner._0024FFC(), m_owner._0024lFC().m_x, m_owner._0024lFC().m_y, 0, out var _2, out var _) && _2 is BattleActorWeatherBuf)
 		{
-			m_owner._0024Kab(m_owner, _2);
+			m_owner._0024mab(m_owner, _2);
 		}
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
-		m_owner._0024bab();
-		_0024El()._0024JAd();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+		m_owner._0024Cab();
+		_0024El()._0024Lfd();
 	}
 
-	protected int _0024KT()
+	protected int _0024kT()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024lT()
+	protected int _0024KT()
 	{
 		if (m_confInfo.FuncParams.Count <= 1)
 		{

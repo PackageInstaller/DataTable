@@ -22,10 +22,10 @@ public class AttackEffectInfo
 		m_dmgCount = 0;
 	}
 
-	public AttackEffectInfo _0024WyA()
+	public AttackEffectInfo _0024yyA()
 	{
-		DamageInfo damageInfo = ((m_damageInfo != null) ? m_damageInfo._0024iyA() : null);
-		HealInfo healInfo = ((m_healInfo != null) ? m_healInfo._0024jyA() : null);
+		DamageInfo damageInfo = ((m_damageInfo != null) ? m_damageInfo._0024JyA() : null);
+		HealInfo healInfo = ((m_healInfo != null) ? m_healInfo._0024KyA() : null);
 		return new AttackEffectInfo(m_destActor, damageInfo, healInfo);
 	}
 }

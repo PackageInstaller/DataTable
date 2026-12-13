@@ -74,7 +74,7 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PageContentStrKey
@@ -89,7 +89,7 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 		}
 	}
 
-	public string PageContent => ConfigDataUtils._0024kGb(PageContentStrKey);
+	public string PageContent => ConfigDataUtils._0024MGb(PageContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string PageBottomStrKey
@@ -104,7 +104,7 @@ public sealed class ConfigDataFestiveShiTang : IMessage<ConfigDataFestiveShiTang
 		}
 	}
 
-	public string PageBottom => ConfigDataUtils._0024kGb(PageBottomStrKey);
+	public string PageBottom => ConfigDataUtils._0024MGb(PageBottomStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFestiveShiTang()

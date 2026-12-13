@@ -163,7 +163,7 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 			m_previewInfo = new CharacterShowInfo(classParam as StaticActor, _1: true);
 			return;
 		}
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024zND();
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024ptD();
 		m_teamCharacters.Clear();
 		foreach (IStaticActor item in enumerable)
 		{

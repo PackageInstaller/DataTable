@@ -17,7 +17,7 @@ public static class ArenaKnockoutsHelper
 		int num = ((_1 == ArenaKnockoutsGroupType.Finals) ? 8 : 4);
 		if (projectUPlayerContext != null)
 		{
-			foreach (PeakArenaPlayOffMatchupInfo item in projectUPlayerContext.GamePlayer._0024zTd(_1))
+			foreach (PeakArenaPlayOffMatchupInfo item in projectUPlayerContext.GamePlayer._0024jYd(_1))
 			{
 				if (item.Round == num)
 				{
@@ -37,7 +37,7 @@ public static class ArenaKnockoutsHelper
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			return projectUPlayerContext.GamePlayer._0024aud(_1);
+			return projectUPlayerContext.GamePlayer._0024kYd(_1);
 		}
 		return ArenaKnockoutsMatchState.NoMatch;
 	}
@@ -46,17 +46,17 @@ public static class ArenaKnockoutsHelper
 	{
 		return _1 switch
 		{
-			1 => ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOffBO1), 
-			3 => ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOffBO3), 
+			1 => ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffBO1), 
+			3 => ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOffBO3), 
 			_ => null, 
 		};
 	}
 
 	public static bool CheckArenaRoundFinish(int _1)
 	{
-		foreach (PeakArenaPlayOffMatchupInfo item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZTd(_1))
+		foreach (PeakArenaPlayOffMatchupInfo item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JYd(_1))
 		{
-			if (string.IsNullOrEmpty(item.WinnerId) || !item.WinnerId._0024cJb())
+			if (string.IsNullOrEmpty(item.WinnerId) || !item.WinnerId._0024FJb())
 			{
 				Debug.Log($"Round : {_1.ToString()} 正在进行");
 				return false;
@@ -93,7 +93,7 @@ public static class ArenaKnockoutsHelper
 	public static bool CheckIsTodayMatch(PeakArenaPlayOffMatchupInfo _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		DateTime dateTime = PeakArenaHelper._0024BJb(projectUPlayerContext.GetCurrServerTime(), _1.Round);
+		DateTime dateTime = PeakArenaHelper._0024fJb(projectUPlayerContext.GetCurrServerTime(), _1.Round);
 		Debug.Log("CheckIsTodayMatch : startDateTime: {0}, GetCurrServerTime: {1}, round: {2}", dateTime.ToString(), projectUPlayerContext.GetCurrServerTime().ToString(), _1.Round.ToString());
 		if (dateTime.DayOfYear == projectUPlayerContext.GetCurrServerTime().DayOfYear)
 		{
@@ -105,9 +105,9 @@ public static class ArenaKnockoutsHelper
 	public static bool CheckIsMatchCanFight(PeakArenaPlayOffMatchupInfo _1)
 	{
 		Debug.Log($"CheckIsMatchCanFight left:{_1.PlayerOnLeft.UserId}  right:{_1.PlayerOnRight.UserId}");
-		if (_1.PlayerOnLeft.UserId._0024CJb())
+		if (_1.PlayerOnLeft.UserId._0024gJb())
 		{
-			return _1.PlayerOnRight.UserId._0024CJb();
+			return _1.PlayerOnRight.UserId._0024gJb();
 		}
 		return false;
 	}
@@ -119,34 +119,34 @@ public static class ArenaKnockoutsHelper
 
 	public static long GetPlayerCurrency(CurrencyType _1)
 	{
-		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024BeD(_1);
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ajD(_1);
 	}
 
 	public static int GetCurrentOrBreakSeasonId()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = PeakArenaHelper._0024yjb(projectUPlayerContext.GetCurrServerTime());
+		int num = PeakArenaHelper._0024BJb(projectUPlayerContext.GetCurrServerTime());
 		if (num != -1)
 		{
 			return num;
 		}
-		return PeakArenaHelper._0024eJb(projectUPlayerContext.GetCurrServerTime())?.ID ?? 1;
+		return PeakArenaHelper._0024HJb(projectUPlayerContext.GetCurrServerTime())?.ID ?? 1;
 	}
 
 	public static int GetCurrentOrBreakSeasonShowId()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = PeakArenaHelper._0024yjb(projectUPlayerContext.GetCurrServerTime());
+		int num = PeakArenaHelper._0024BJb(projectUPlayerContext.GetCurrServerTime());
 		if (num != -1)
 		{
 			return ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num).PlayOffSeasonNum;
 		}
-		return PeakArenaHelper._0024eJb(projectUPlayerContext.GetCurrServerTime())?.PlayOffSeasonNum ?? 1;
+		return PeakArenaHelper._0024HJb(projectUPlayerContext.GetCurrServerTime())?.PlayOffSeasonNum ?? 1;
 	}
 
 	public static int GetCurrentPlayOffRound()
 	{
-		return PeakArenaHelper._0024bJb((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GetCurrServerTime());
+		return PeakArenaHelper._0024EJb((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GetCurrServerTime());
 	}
 
 	public static int GetNextNotFinishRound()
@@ -173,11 +173,11 @@ public static class ArenaKnockoutsHelper
 		case 4:
 		case 5:
 		case 6:
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaKORace), (1 << 9 - _1).ToString(), (1 << 8 - _1).ToString());
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORace), (1 << 9 - _1).ToString(), (1 << 8 - _1).ToString());
 		case 7:
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOff4);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOff4);
 		case 8:
-			return ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaPlayOff2);
+			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaPlayOff2);
 		}
 	}
 
@@ -231,7 +231,7 @@ public static class ArenaKnockoutsHelper
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			return projectUPlayerContext.GamePlayer._0024cud(_1);
+			return projectUPlayerContext.GamePlayer._0024mYd(_1);
 		}
 		return null;
 	}
@@ -242,7 +242,7 @@ public static class ArenaKnockoutsHelper
 		{
 			return 0;
 		}
-		return projectUPlayerContext.GamePlayer._0024Gud();
+		return projectUPlayerContext.GamePlayer._0024QYd();
 	}
 
 	public static int GetMaxBuyTicketCountOneDay()
@@ -256,7 +256,7 @@ public static class ArenaKnockoutsHelper
 		{
 			return 0;
 		}
-		return projectUPlayerContext.GamePlayer._0024Hud();
+		return projectUPlayerContext.GamePlayer._0024RYd();
 	}
 
 	public static int GetMaxBetTicketCountOneDay()
@@ -270,12 +270,12 @@ public static class ArenaKnockoutsHelper
 		{
 			return 0;
 		}
-		return projectUPlayerContext.GamePlayer._0024hud();
+		return projectUPlayerContext.GamePlayer._0024rYd();
 	}
 
 	public static bool CanByJetton()
 	{
 		int ;
-		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lUD(1, out );
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Cae(1, out );
 	}
 }

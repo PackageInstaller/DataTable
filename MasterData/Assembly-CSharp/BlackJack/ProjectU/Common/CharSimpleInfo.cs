@@ -10,133 +10,49 @@ namespace BlackJack.ProjectU.Common;
 public class CharSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024EcA;
+	private int _0024HcA;
 
 	[CompilerGenerated]
-	private int _0024fcA;
+	private int _0024icA;
 
 	[CompilerGenerated]
-	private int _0024FcA;
+	private int _0024IcA;
 
 	[CompilerGenerated]
-	private int _0024gcA;
+	private int _0024jcA;
 
 	[CompilerGenerated]
-	private int _0024GcA;
+	private int _0024JcA;
 
 	public List<int> SelectedActiveSkillIds = new List<int>();
 
 	public List<int> SelectedPassiveSkillIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024hcA;
+	private int _0024kcA;
 
 	[CompilerGenerated]
-	private Property _0024HcA;
+	private Property _0024KcA;
 
 	[CompilerGenerated]
-	private WeaponInstanceInfo _0024icA;
+	private WeaponInstanceInfo _0024lcA;
 
 	[CompilerGenerated]
-	private Dictionary<CharacterEquipType, CharacterEquipInfo> _0024IcA;
+	private Dictionary<CharacterEquipType, CharacterEquipInfo> _0024LcA;
 
 	[CompilerGenerated]
-	private CharInstanceStarCrystalInfo _0024jcA;
+	private CharInstanceStarCrystalInfo _0024mcA;
 
 	[CompilerGenerated]
-	private CharDivineWeaponSimpleInfo _0024JcA;
+	private CharDivineWeaponSimpleInfo _0024McA;
 
 	[CompilerGenerated]
-	private CharInstanceGodDemonRefInfo _0024kcA;
+	private CharInstanceGodDemonRefInfo _0024ncA;
 
 	[CompilerGenerated]
-	private bool _0024KcA;
+	private bool _0024NcA;
 
 	public int CharId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024EcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024EcA = value;
-		}
-	}
-
-	public int SkinId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024fcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024fcA = value;
-		}
-	}
-
-	public int CharLevel
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024FcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024FcA = value;
-		}
-	}
-
-	public int Star
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024gcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024gcA = value;
-		}
-	}
-
-	public int BattlePower
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024GcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024GcA = value;
-		}
-	}
-
-	public int TalentSkillId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024hcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024hcA = value;
-		}
-	}
-
-	public Property Property
 	{
 		[CompilerGenerated]
 		get
@@ -150,7 +66,7 @@ public class CharSimpleInfo
 		}
 	}
 
-	public WeaponInstanceInfo WeaponInstanceInfo
+	public int SkinId
 	{
 		[CompilerGenerated]
 		get
@@ -164,7 +80,7 @@ public class CharSimpleInfo
 		}
 	}
 
-	public Dictionary<CharacterEquipType, CharacterEquipInfo> EquipInfos
+	public int CharLevel
 	{
 		[CompilerGenerated]
 		get
@@ -178,7 +94,7 @@ public class CharSimpleInfo
 		}
 	}
 
-	public CharInstanceStarCrystalInfo CharInstanceStarCrystalInfo
+	public int Star
 	{
 		[CompilerGenerated]
 		get
@@ -192,7 +108,7 @@ public class CharSimpleInfo
 		}
 	}
 
-	public CharDivineWeaponSimpleInfo DivineWeaponSimpleInfo
+	public int BattlePower
 	{
 		[CompilerGenerated]
 		get
@@ -206,7 +122,7 @@ public class CharSimpleInfo
 		}
 	}
 
-	public CharInstanceGodDemonRefInfo GodDemonInfo
+	public int TalentSkillId
 	{
 		[CompilerGenerated]
 		get
@@ -220,7 +136,7 @@ public class CharSimpleInfo
 		}
 	}
 
-	public bool HaveInnerForceArcaneSkill
+	public Property Property
 	{
 		[CompilerGenerated]
 		get
@@ -234,6 +150,90 @@ public class CharSimpleInfo
 		}
 	}
 
+	public WeaponInstanceInfo WeaponInstanceInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024lcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024lcA = value;
+		}
+	}
+
+	public Dictionary<CharacterEquipType, CharacterEquipInfo> EquipInfos
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024LcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024LcA = value;
+		}
+	}
+
+	public CharInstanceStarCrystalInfo CharInstanceStarCrystalInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024mcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024mcA = value;
+		}
+	}
+
+	public CharDivineWeaponSimpleInfo DivineWeaponSimpleInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024McA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024McA = value;
+		}
+	}
+
+	public CharInstanceGodDemonRefInfo GodDemonInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ncA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ncA = value;
+		}
+	}
+
+	public bool HaveInnerForceArcaneSkill
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024NcA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024NcA = value;
+		}
+	}
+
 	public CharSimpleInfo()
 	{
 		Property = new Property();
@@ -243,7 +243,7 @@ public class CharSimpleInfo
 		DivineWeaponSimpleInfo = new CharDivineWeaponSimpleInfo();
 	}
 
-	public bool _0024YFb()
+	public bool _0024bgb()
 	{
 		if (GodDemonInfo == null)
 		{
@@ -256,7 +256,7 @@ public class CharSimpleInfo
 		return false;
 	}
 
-	public Rarity _0024zFb()
+	public Rarity _0024Bgb()
 	{
 		return CharacterHelper.GetRarity(CharId, Star);
 	}

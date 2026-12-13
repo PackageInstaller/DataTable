@@ -9,39 +9,39 @@ public abstract class ActorBufPassiveMoveActionInitiator : ActorBufPassiveMove4T
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificActionInitActor(this);
 	}
 
-	protected override void _0024dHC()
+	protected override void _0024ZLC()
 	{
-		m_passiveMoveCenterGrid = m_passiveMoveCenterActor._0024WbC();
+		m_passiveMoveCenterGrid = m_passiveMoveCenterActor._0024SFC();
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		base._0024oFC();
+		base._0024KkC();
 		m_passiveMoveCenterActor = m_owner;
-		_0024dHC();
+		_0024ZLC();
 	}
 
-	protected override PassiveMoveType _0024DHC()
+	protected override PassiveMoveType _0024amC()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024eHC()
+	protected override int _0024AmC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int? _0024fHC()
+	protected override int? _0024BmC()
 	{
 		return _0024vP(2);
 	}
 
-	protected override int? _0024FHC()
+	protected override int? _0024cmC()
 	{
 		return _0024vP(3);
 	}

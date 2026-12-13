@@ -13,68 +13,68 @@ public class Battle4PeakArena(BattleType _1, IPropertiesCalculaterPool _1 = null
 
 	protected ulong m_liveRoomId;
 
-	protected override IBattleCompBanPick _0024MyC(BattleInitInfo _1)
+	protected override IBattleCompBanPick _0024OCd(BattleInitInfo _1)
 	{
-		return BattleCompBanPick._0024hmA(_1.m_battleParams, this);
+		return BattleCompBanPick._0024LmA(_1.m_battleParams, this);
 	}
 
-	public override void _0024qZC()
+	public override void _0024sed()
 	{
-		m_compController._0024wzc();
+		m_compController._0024sDC();
 	}
 
-	protected override BattleCompReferee _0024jyC()
+	protected override BattleCompReferee _0024lCd()
 	{
 		return new BattleCompPeakArenaReferee(this);
 	}
 
-	public override int _0024QZC()
+	public override int _0024Sed()
 	{
 		return m_battleMode;
 	}
 
-	public int _0024YYA()
+	public int _0024azA()
 	{
 		return m_battleIndex;
 	}
 
-	public int _0024zYA()
+	public int _0024AzA()
 	{
 		return m_battleMatchId;
 	}
 
-	public ulong _0024ZYA()
+	public ulong _0024bzA()
 	{
 		return m_liveRoomId;
 	}
 
-	public override long _0024rZC()
+	public override long _0024ted()
 	{
 		if (m_compBanPick != null)
 		{
-			long num = m_compBanPick._0024hSC();
+			long num = m_compBanPick._0024JxC();
 			if (num > 0)
 			{
 				return num;
 			}
 		}
-		return m_startTime + m_compFormationSetup._0024XSC();
+		return m_startTime + m_compFormationSetup._0024aXC();
 	}
 
-	public override void _0024RZC(string _1, List<CharInstanceInfo> _1)
+	public override void _0024Ted(string _1, List<CharInstanceInfo> _1)
 	{
-		if (_0024PyC() is BattleCompFormationSetupPeakArena battleCompFormationSetupPeakArena)
+		if (_0024RCd() is BattleCompFormationSetupPeakArena battleCompFormationSetupPeakArena)
 		{
-			battleCompFormationSetupPeakArena._0024VnA(_1, _1);
+			battleCompFormationSetupPeakArena._0024aNA(_1, _1);
 		}
 	}
 
-	protected override BattleCompFightBase _0024wXC()
+	protected override BattleCompFightBase _0024ycd()
 	{
 		return new BattleCompFight4PeakArena(this, m_playerTeamInputTimeout);
 	}
 
-	protected override bool _0024zXC(BattleInitInfo _1)
+	protected override bool _0024bCd(BattleInitInfo _1)
 	{
 		if (_1.m_battleParams.Count > 0)
 		{
@@ -94,15 +94,15 @@ public class Battle4PeakArena(BattleType _1, IPropertiesCalculaterPool _1 = null
 				m_liveRoomId = (num << 32) | num2;
 			}
 		}
-		return base._0024zXC(_1);
+		return base._0024bCd(_1);
 	}
 
-	protected override BattleCompController _0024iyC()
+	protected override BattleCompController _0024kCd()
 	{
 		return new BattleCompControllerPeakArena(this);
 	}
 
-	protected override BattleCompFormationSetupBase _0024VXC()
+	protected override BattleCompFormationSetupBase _0024Xcd()
 	{
 		return new BattleCompFormationSetupPeakArena(this, m_playerTeamInitFormations, m_formationConfirmTimeout);
 	}

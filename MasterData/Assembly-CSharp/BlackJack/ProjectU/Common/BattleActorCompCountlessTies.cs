@@ -7,73 +7,73 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompCountlessTies : BattleActorCompBase, IBattleActorCompCountlessTies, IBattleActorComp, ICommonActorComp, IBattleActorCountlessTies
 {
-	private IBattleActorCompBufContainer _0024ZN;
+	private IBattleActorCompBufContainer _0024vN;
 
-	private IBattleCompMap _0024ao;
+	private IBattleCompMap _0024VN;
 
-	private IBattleCompActorContainer _0024Ao;
+	private IBattleCompActorContainer _0024wN;
 
 	public BattleActorCompCountlessTies(IBattleActorCompOwner _1)
 		: base(_1)
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		_0024ZN = ((IBattleActorCharCompOwner)m_owner)._0024WNC();
-		_0024ao = ((IBattleCompOwner)((IBattleActorCharCompOwner)m_owner)._0024tNC())._0024OyC();
-		_0024Ao = ((IBattleCompOwner)((IBattleActorCharCompOwner)m_owner)._0024tNC())._0024pyC();
+		_0024vN = ((IBattleActorCharCompOwner)m_owner)._0024TsC();
+		_0024VN = ((IBattleCompOwner)((IBattleActorCharCompOwner)m_owner)._0024qsC())._0024QCd();
+		_0024wN = ((IBattleCompOwner)((IBattleActorCharCompOwner)m_owner)._0024qsC())._0024rCd();
 		return true;
 	}
 
-	private List<BattleGrid> _0024RbA(UTuple<BattleActorChar, BattleActorChar> _1)
+	private List<BattleGrid> _0024qbA(UTuple<BattleActorChar, BattleActorChar> _1)
 	{
-		if (_1.Item1._0024pbC().m_x != _1.Item2._0024pbC().m_x && _1.Item1._0024pbC().m_y != _1.Item2._0024pbC().m_y)
+		if (_1.Item1._0024lFC().m_x != _1.Item2._0024lFC().m_x && _1.Item1._0024lFC().m_y != _1.Item2._0024lFC().m_y)
 		{
 			return EnumerableEmptyRefs.EmptyGrids;
 		}
 		List<BattleGrid> list = new List<BattleGrid>();
-		if (_1.Item1._0024pbC().m_x == _1.Item2._0024pbC().m_x)
+		if (_1.Item1._0024lFC().m_x == _1.Item2._0024lFC().m_x)
 		{
-			int num = Math.Max(_1.Item1._0024pbC().m_y, _1.Item2._0024pbC().m_y);
-			for (int i = Math.Min(_1.Item1._0024pbC().m_y, _1.Item2._0024pbC().m_y) + 1; i < num; i++)
+			int num = Math.Max(_1.Item1._0024lFC().m_y, _1.Item2._0024lFC().m_y);
+			for (int i = Math.Min(_1.Item1._0024lFC().m_y, _1.Item2._0024lFC().m_y) + 1; i < num; i++)
 			{
-				list.Add(_0024ao._0024EZc(_1.Item1._0024pbC().m_x, i));
+				list.Add(_0024VN._0024aeC(_1.Item1._0024lFC().m_x, i));
 			}
 		}
-		else if (_1.Item1._0024pbC().m_y == _1.Item2._0024pbC().m_y)
+		else if (_1.Item1._0024lFC().m_y == _1.Item2._0024lFC().m_y)
 		{
-			int num2 = Math.Max(_1.Item1._0024pbC().m_x, _1.Item2._0024pbC().m_x);
-			for (int j = Math.Min(_1.Item1._0024pbC().m_x, _1.Item2._0024pbC().m_x) + 1; j < num2; j++)
+			int num2 = Math.Max(_1.Item1._0024lFC().m_x, _1.Item2._0024lFC().m_x);
+			for (int j = Math.Min(_1.Item1._0024lFC().m_x, _1.Item2._0024lFC().m_x) + 1; j < num2; j++)
 			{
-				list.Add(_0024ao._0024EZc(j, _1.Item1._0024pbC().m_y));
+				list.Add(_0024VN._0024aeC(j, _1.Item1._0024lFC().m_y));
 			}
 		}
 		return list;
 	}
 
-	public List<UTuple<BattleActorChar, BattleActorChar>> _0024HfC()
+	public List<UTuple<BattleActorChar, BattleActorChar>> _0024eJC()
 	{
-		if (!_0024jfC())
+		if (!_0024FJC())
 		{
 			return EnumerableEmptyRefs.EmptyTuple2ActorChars;
 		}
 		List<UTuple<BattleActorChar, BattleActorChar>> list = new List<UTuple<BattleActorChar, BattleActorChar>>();
 		List<BattleActorChar> list2 = new List<BattleActorChar>();
 		List<BattleActorChar> list3 = new List<BattleActorChar>();
-		foreach (BattleActorChar item in _0024Ao._0024NqC())
+		foreach (BattleActorChar item in _0024wN._0024qUC())
 		{
-			if (!item._0024JfC())
+			if (!item._0024gJC())
 			{
 				continue;
 			}
-			foreach (BattleActorChar item2 in item._0024kfC())
+			foreach (BattleActorChar item2 in item._0024GJC())
 			{
-				if (BattleTeamTypeRelationship._0024FyA(item2, (BattleActorBase)m_owner))
+				if (BattleTeamTypeRelationship._0024hyA(item2, (BattleActorBase)m_owner))
 				{
 					list2.Add(item);
 					break;
@@ -84,7 +84,7 @@ public class BattleActorCompCountlessTies : BattleActorCompBase, IBattleActorCom
 		{
 			foreach (BattleActorChar item4 in list2)
 			{
-				if (item3 != item4 && (item3._0024pbC().m_x == item4._0024pbC().m_x || item3._0024pbC().m_y == item4._0024pbC().m_y))
+				if (item3 != item4 && (item3._0024lFC().m_x == item4._0024lFC().m_x || item3._0024lFC().m_y == item4._0024lFC().m_y))
 				{
 					if (!list3.Contains(item3))
 					{
@@ -97,14 +97,14 @@ public class BattleActorCompCountlessTies : BattleActorCompBase, IBattleActorCom
 				}
 			}
 		}
-		list3.Sort((BattleActorChar battleActorChar, BattleActorChar battleActorChar2) => battleActorChar._0024EbC() - battleActorChar2._0024EbC());
+		list3.Sort((BattleActorChar battleActorChar, BattleActorChar battleActorChar2) => battleActorChar._0024AFC() - battleActorChar2._0024AFC());
 		List<UTuple<BattleActorChar, BattleActorChar>> list4 = new List<UTuple<BattleActorChar, BattleActorChar>>();
 		List<BattleActorChar> list5 = new List<BattleActorChar>();
 		foreach (BattleActorChar item5 in list3)
 		{
 			foreach (BattleActorChar item6 in list3)
 			{
-				if (item5 != item6 && !list5.Contains(item6) && (item5._0024pbC().m_x == item6._0024pbC().m_x || item5._0024pbC().m_y == item6._0024pbC().m_y))
+				if (item5 != item6 && !list5.Contains(item6) && (item5._0024lFC().m_x == item6._0024lFC().m_x || item5._0024lFC().m_y == item6._0024lFC().m_y))
 				{
 					list4.Add(new UTuple<BattleActorChar, BattleActorChar>(item5, item6));
 				}
@@ -114,9 +114,9 @@ public class BattleActorCompCountlessTies : BattleActorCompBase, IBattleActorCom
 		foreach (UTuple<BattleActorChar, BattleActorChar> item7 in list4)
 		{
 			bool flag = false;
-			foreach (BattleGrid item8 in _0024RbA(item7))
+			foreach (BattleGrid item8 in _0024qbA(item7))
 			{
-				if (item8._0024jH() != null && (!item8._0024jH()._0024WbC()._0024nH() || !item8._0024JH()) && list3.Contains(item8._0024jH()))
+				if (item8._0024JH() != null && (!item8._0024JH()._0024SFC()._0024NH() || !item8._0024kH()) && list3.Contains(item8._0024JH()))
 				{
 					flag = true;
 					break;
@@ -130,18 +130,18 @@ public class BattleActorCompCountlessTies : BattleActorCompBase, IBattleActorCom
 		return list;
 	}
 
-	public List<BattleGrid> _0024ifC()
+	public List<BattleGrid> _0024EJC()
 	{
-		if (!_0024jfC())
+		if (!_0024FJC())
 		{
 			return EnumerableEmptyRefs.EmptyGrids;
 		}
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (UTuple<BattleActorChar, BattleActorChar> item in _0024HfC())
+		foreach (UTuple<BattleActorChar, BattleActorChar> item in _0024eJC())
 		{
-			foreach (BattleGrid item2 in _0024RbA(item))
+			foreach (BattleGrid item2 in _0024qbA(item))
 			{
-				if (!item2._0024nH() && !item2._0024JH())
+				if (!item2._0024NH() && !item2._0024kH())
 				{
 					list.Add(item2);
 				}
@@ -150,22 +150,22 @@ public class BattleActorCompCountlessTies : BattleActorCompBase, IBattleActorCom
 		return list;
 	}
 
-	public List<BattleActorChar> _0024IfC(BattleGrid _1)
+	public List<BattleActorChar> _0024fJC(BattleGrid _1)
 	{
-		if (!_0024jfC())
+		if (!_0024FJC())
 		{
 			return new List<BattleActorChar>();
 		}
 		Dictionary<int, List<BattleActorChar>> dictionary = new Dictionary<int, List<BattleActorChar>>();
-		foreach (UTuple<BattleActorChar, BattleActorChar> item in _0024HfC())
+		foreach (UTuple<BattleActorChar, BattleActorChar> item in _0024eJC())
 		{
-			foreach (BattleGrid item2 in _0024RbA(item))
+			foreach (BattleGrid item2 in _0024qbA(item))
 			{
-				if (item2._0024nH() || item2._0024JH())
+				if (item2._0024NH() || item2._0024kH())
 				{
 					continue;
 				}
-				int key = item2._0024dH()._0024WEb();
+				int key = item2._0024DH()._0024yEb();
 				if (!dictionary.ContainsKey(key))
 				{
 					List<BattleActorChar> list = new List<BattleActorChar>();
@@ -184,27 +184,27 @@ public class BattleActorCompCountlessTies : BattleActorCompBase, IBattleActorCom
 				}
 			}
 		}
-		if (!dictionary.TryGetValue(_1._0024dH()._0024WEb(), out var value))
+		if (!dictionary.TryGetValue(_1._0024DH()._0024yEb(), out var value))
 		{
 			return new List<BattleActorChar>();
 		}
 		return value;
 	}
 
-	public bool _0024jfC()
+	public bool _0024FJC()
 	{
-		return _0024ZN._0024FcC(FightLogicFlag.FightLogicFlag_CountlessTiesSrcActor);
+		return _0024vN._0024bGC(FightLogicFlag.FightLogicFlag_CountlessTiesSrcActor);
 	}
 
-	public bool _0024JfC()
+	public bool _0024gJC()
 	{
-		return _0024ZN._0024FcC(FightLogicFlag.FightLogicFlag_CountlessTiesCarrier);
+		return _0024vN._0024bGC(FightLogicFlag.FightLogicFlag_CountlessTiesCarrier);
 	}
 
-	public List<BattleActorChar> _0024kfC()
+	public List<BattleActorChar> _0024GJC()
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (ActorBufBase item in _0024ZN._0024acC(FightLogicFlag.FightLogicFlag_CountlessTiesCarrier))
+		foreach (ActorBufBase item in _0024vN._0024VgC(FightLogicFlag.FightLogicFlag_CountlessTiesCarrier))
 		{
 			if (item._0024bl() != null)
 			{

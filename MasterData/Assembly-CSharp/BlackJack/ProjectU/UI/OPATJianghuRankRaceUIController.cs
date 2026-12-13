@@ -82,13 +82,13 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 		{
 			return;
 		}
-		m_sMatchActivityInfo = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
-		m_sMatchChallengeActivityInfo = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
+		m_sMatchActivityInfo = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
+		m_sMatchChallengeActivityInfo = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
 		if (m_sMatchActivityInfo != null)
 		{
 			foreach (ConfigDataCliqueChallengeSMatchInfo value in ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeSMatchInfo().Values)
 			{
-				if (m_sMatchActivityInfo._0024dCe() == value.ActivityId)
+				if (m_sMatchActivityInfo._0024pIe() == value.ActivityId)
 				{
 					m_racePanelCtrl.Init(value, m_sMatchActivityInfo);
 					break;
@@ -118,14 +118,14 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 			{
 				ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)m_racePanelCtrl.MatchInfo.RacingCliqueType);
 				m_racePanelCtrl.UpdatePanel();
-				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OPATJianghuDaXiaRankTip), configDataCliqueChallengeCliqueInfo.Name));
+				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuDaXiaRankTip), configDataCliqueChallengeCliqueInfo.Name));
 				m_panelStateCtrl.SetToUIStateExtra("Content01");
 				m_toggleStateCtrl.SetToUIStateExtra("Yellow");
 			}
 			else
 			{
 				m_challengePanelCtrl.UpdatePanel(m_sMatchChallengeActivityInfo);
-				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OPATJianghuChallangePanelTip)));
+				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuChallangePanelTip)));
 				m_panelStateCtrl.SetToUIStateExtra("Content02");
 				m_toggleStateCtrl.SetToUIStateExtra("Blue");
 			}
@@ -153,7 +153,7 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 	{
 		if (m_activityInfo != null)
 		{
-			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024dCe());
+			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024pIe());
 			if (configDataOperationalActivityDescription != null)
 			{
 				FunctionDescUITask.StartTask(configDataOperationalActivityDescription);
@@ -188,12 +188,12 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 		{
 			m_challengePanelRedPoint.SetActiveSafely(_1: true);
 		});
-		OperateActivityUITask.UpdateTask(m_activityInfo._0024DCe());
+		OperateActivityUITask.UpdateTask(m_activityInfo._0024PIe());
 	}
 
 	private void OnPlayerStrongCharClickCb(UserSummary _1)
 	{
-		if (!(_1.UserId == GameStaticVar.gamePlayer._0024PeD()))
+		if (!(_1.UserId == GameStaticVar.gamePlayer._0024ojD()))
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(OperateActivityUITask).Name);
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, (uITaskBase != null) ? uITaskBase.CurrentIntent : WorldMapUITask.Instance.CurrentIntent);

@@ -47,15 +47,15 @@ public class ArenaRewardMapItemUIController : UIControllerBase
 	{
 		m_arenaBattleInfo = _1;
 		m_sceneMapImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(m_arenaBattleInfo.Image);
-		m_title.text = ConfigDataUtils._0024kGb(m_arenaBattleInfo.NameStrKey);
-		m_winConditionValue.text = ConfigDataUtils._0024kGb(m_arenaBattleInfo.DefendWinCondStrKey);
+		m_title.text = ConfigDataUtils._0024MGb(m_arenaBattleInfo.NameStrKey);
+		m_winConditionValue.text = ConfigDataUtils._0024MGb(m_arenaBattleInfo.DefendWinCondStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_arenaBattleInfo.BattleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataBattleSceneInfo.DefendBatteAssistId);
 			if (configDataBattleAssistInfo != null)
 			{
-				m_sceneCharacteristicValue.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+				m_sceneCharacteristicValue.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 			}
 		}
 		m_mapToggle.isOn = _1;

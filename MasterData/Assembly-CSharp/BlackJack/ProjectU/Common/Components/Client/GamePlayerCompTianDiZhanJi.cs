@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompTianDiZhanJi : GamePlayerCompTianDiZhanJiBase, IGamePlayerCompTianDiZhanJi, IGamePlayerCompTianDiZhanJiBase, IGamePlayerComp, IGamePlayerTianDiZhanJiBase, IGamePlayerTianDiZhanJi
 {
-	private IGamePlayerCompBasicCtx _0024fDb;
+	private IGamePlayerCompBasicCtx _0024BFb;
 
-	private IGamePlayerCompOperationalActivity _0024FDb;
+	private IGamePlayerCompOperationalActivity _0024cFb;
 
-	private ITianDiZhanJiDataContainer _0024gDb;
+	private ITianDiZhanJiDataContainer _0024CFb;
 
 	public GamePlayerCompTianDiZhanJi(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -23,18 +23,18 @@ public sealed class GamePlayerCompTianDiZhanJi : GamePlayerCompTianDiZhanJiBase,
 		{
 			return false;
 		}
-		_0024fDb = _0024kPB()._0024ikD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024FDb = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivity>("OperationalActivity");
-		_0024gDb = _0024kPB()._0024YLd() as ITianDiZhanJiDataContainer;
+		_0024BFb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024cFb = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivity>("OperationalActivity");
+		_0024CFb = _0024fQB()._0024BQd() as ITianDiZhanJiDataContainer;
 		return true;
 	}
 
-	public int _0024DYd()
+	public int _0024NdD()
 	{
-		_0024fDb._0024Jpd();
+		_0024BFb._0024NTd();
 		foreach (KeyValuePair<int, ConfigDataTianDiZhanJiEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTianDiZhanJiEntryInfo())
 		{
-			if (_0024FDb._0024ETD(item.Value.ActivityID, ActivtyOpenLimitFlag.RewardEnd) != null)
+			if (_0024cFb._0024wYD(item.Value.ActivityID, ActivtyOpenLimitFlag.RewardEnd) != null)
 			{
 				return item.Key;
 			}
@@ -42,34 +42,34 @@ public sealed class GamePlayerCompTianDiZhanJi : GamePlayerCompTianDiZhanJiBase,
 		return 0;
 	}
 
-	public void _0024eYd(int _1, int _1, IEnumerable<int> _1)
+	public void _0024odD(int _1, int _1, IEnumerable<int> _1)
 	{
-		_0024Plc(_1, _1, _1);
+		_0024pNc(_1, _1, _1);
 	}
 
-	public void _0024EYd(bool _1, TianDiZhanJiChallengeLevelInfo _1, BattleResultStatInfo _1)
+	public void _0024OdD(bool _1, TianDiZhanJiChallengeLevelInfo _1, BattleResultStatInfo _1)
 	{
-		bool flag = _0024Tlc(_1.Id);
+		bool flag = _0024tNc(_1.Id);
 		if (_1)
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(_1.Id).ChallengeType == TianDiZhanJiChallengeLeveType.TianDiZhanJiChallengeLeveType_Big)
 			{
-				_0024ulc(_1);
+				_0024TNc(_1);
 			}
 			else
 			{
-				_0024gDb._0024jdE(_1);
+				_0024CFb._0024RJE(_1);
 			}
 		}
-		_0024Qlc(_1, _1.Id, flag, _1);
+		_0024qNc(_1, _1.Id, flag, _1);
 	}
 
-	public void _0024fYd(int _1)
+	public void _0024pdD(int _1)
 	{
-		_0024qlc(_1);
+		_0024PNc(_1);
 	}
 
-	public int _0024FYd(TianDiZhanJiChallengeLevelInfo _1)
+	public int _0024PdD(TianDiZhanJiChallengeLevelInfo _1)
 	{
 		int num = 0;
 		ConfigDataTianDiZhanJiLevelScoreInfo configDataTianDiZhanJiLevelScoreInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiLevelScoreInfo(_1.BattleSceneLevel);

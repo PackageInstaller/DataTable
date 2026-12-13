@@ -77,7 +77,7 @@ public sealed class ConfigDataUnrealSeaXiYouShowDialogue : IMessage<ConfigDataUn
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataUnrealSeaXiYouShowDialogue : IMessage<ConfigDataUn
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaXiYouShowDialogue()

@@ -10,17 +10,17 @@ public class MercenaryStaticActorPool : StaticActorPoolBase
 	{
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = StaticActor.Builder._0024TnB(item, _1, StaticActorSourceFromType.Mercenary);
+			IStaticActor staticActor = StaticActor.Builder._0024OoB(item, _1, StaticActorSourceFromType.Mercenary);
 			if (staticActor != null)
 			{
-				_0024bRb(staticActor);
+				_0024eRb(staticActor);
 				continue;
 			}
-			DebugUtility._0024Pdb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
+			DebugUtility._0024rdb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
 		}
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
 		return _1 == StaticActorPoolType.StaticActorPoolType_Mercenary;
 	}

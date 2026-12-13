@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleSouShenCard : ISouShenBufOwner
 {
-	private readonly int _0024tr;
+	private readonly int _0024xr;
 
-	private SouShenSimpleCardInfo _0024Tr;
+	private SouShenSimpleCardInfo _0024Xr;
 
-	private NumericalCalculator _0024ur = new NumericalCalculator();
+	private NumericalCalculator _0024yr = new NumericalCalculator();
 
-	private BattleActorBase _0024Ur;
+	private BattleActorBase _0024Yr;
 
-	private List<SouShenTag> _0024vr = new List<SouShenTag>();
+	private List<SouShenTag> _0024zr = new List<SouShenTag>();
 
 	protected int m_randomSeed;
 
@@ -22,153 +22,153 @@ public class BattleSouShenCard : ISouShenBufOwner
 
 	public BattleSouShenCard(int _1, int _1, IBattleSouShenCardEnv _1)
 	{
-		_0024tr = _1;
-		_0024RLA(_1);
+		_0024xr = _1;
+		_0024wLA(_1);
 		m_env = _1;
-		_0024mLA();
+		_0024QLA();
 	}
 
-	public void _0024mLA()
+	public void _0024QLA()
 	{
-		_0024vLA();
-		_0024vr.Clear();
-		_0024vr.AddRange(_0024nLA().Tags);
-		if (_0024ULA())
+		_0024ZLA();
+		_0024zr.Clear();
+		_0024zr.AddRange(_0024RLA().Tags);
+		if (_0024zLA())
 		{
-			m_randomSeed = m_env._0024hRC();
+			m_randomSeed = m_env._0024JwC();
 		}
 	}
 
-	public int _0024MLA()
+	public int _0024rLA()
 	{
-		return _0024Tr._0024dmb();
+		return _0024Xr._0024Gmb();
 	}
 
-	public ConfigDataSouShenCardInfo _0024nLA()
+	public ConfigDataSouShenCardInfo _0024RLA()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_0024MLA());
+		return ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_0024rLA());
 	}
 
-	public int _0024NLA()
+	public int _0024sLA()
 	{
-		return _0024tr;
+		return _0024xr;
 	}
 
-	public SouShenCardType _0024oLA()
+	public SouShenCardType _0024SLA()
 	{
-		return _0024qLA()._0024Cmb();
+		return _0024ULA()._0024gmb();
 	}
 
-	public bool _0024OLA(SouShenTag _1)
+	public bool _0024tLA(SouShenTag _1)
 	{
-		return _0024vr.Contains(_1);
+		return _0024zr.Contains(_1);
 	}
 
-	public void _0024pLA(SouShenTag _1)
+	public void _0024TLA(SouShenTag _1)
 	{
-		if (!_0024vr.Contains(_1))
+		if (!_0024zr.Contains(_1))
 		{
-			_0024vr.Add(_1);
+			_0024zr.Add(_1);
 		}
 	}
 
-	public void _0024PLA(SouShenTag _1)
+	public void _0024uLA(SouShenTag _1)
 	{
-		_0024vr.Remove(_1);
+		_0024zr.Remove(_1);
 	}
 
-	public SouShenSimpleCardInfo _0024qLA()
+	public SouShenSimpleCardInfo _0024ULA()
 	{
-		return _0024Tr;
+		return _0024Xr;
 	}
 
-	public int _0024QLA()
+	public int _0024vLA()
 	{
-		return _0024Tr._0024wdd();
+		return _0024Xr._0024yHd();
 	}
 
-	public Fix64 _0024rLA()
+	public Fix64 _0024VLA()
 	{
-		return _0024wLA(NumericalId.NumericalId_CardCost);
+		return _0024AmA(NumericalId.NumericalId_CardCost);
 	}
 
-	private void _0024RLA(int _1)
+	private void _0024wLA(int _1)
 	{
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
 		switch (configDataSouShenCardInfo.CardType)
 		{
 		case SouShenCardType.SouShenCardType_Character:
-			_0024Tr = new SouShenCharacterSimpleCardInfo(configDataSouShenCardInfo);
+			_0024Xr = new SouShenCharacterSimpleCardInfo(configDataSouShenCardInfo);
 			break;
 		case SouShenCardType.SouShenCardType_Monster:
-			_0024Tr = new SouShenMonsterSimpleCardInfo(configDataSouShenCardInfo);
+			_0024Xr = new SouShenMonsterSimpleCardInfo(configDataSouShenCardInfo);
 			break;
 		case SouShenCardType.SouShenCardType_Spell:
-			_0024Tr = new SouShenSpellSimpleCardInfo(configDataSouShenCardInfo);
+			_0024Xr = new SouShenSpellSimpleCardInfo(configDataSouShenCardInfo);
 			break;
 		}
 	}
 
-	public void _0024sLA(BattleActorBase _1)
+	public void _0024WLA(BattleActorBase _1)
 	{
-		_0024Ur = _1;
+		_0024Yr = _1;
 	}
 
-	public BattleActorBase _0024SLA()
+	public BattleActorBase _0024xLA()
 	{
-		return _0024Ur;
+		return _0024Yr;
 	}
 
-	public bool _0024tLA()
+	public bool _0024XLA()
 	{
-		if (!(_0024Tr is SouShenSpellSimpleCardInfo souShenSpellSimpleCardInfo))
+		if (!(_0024Xr is SouShenSpellSimpleCardInfo souShenSpellSimpleCardInfo))
 		{
 			return false;
 		}
-		return souShenSpellSimpleCardInfo._0024Emb() != null;
+		return souShenSpellSimpleCardInfo._0024imb() != null;
 	}
 
-	public int _0024TLA()
+	public int _0024yLA()
 	{
 		return m_randomSeed;
 	}
 
-	public bool _0024uLA(SouShenCardType _1, SouShenTag _1)
+	public bool _0024YLA(SouShenCardType _1, SouShenTag _1)
 	{
-		if (_1 != SouShenCardType.SouShenCardType_None && _0024oLA() != _1)
+		if (_1 != SouShenCardType.SouShenCardType_None && _0024SLA() != _1)
 		{
 			return false;
 		}
-		if (_1 != SouShenTag.SouShenTag_None && !_0024OLA(_1))
+		if (_1 != SouShenTag.SouShenTag_None && !_0024tLA(_1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024ULA()
+	private bool _0024zLA()
 	{
-		return _0024tLA();
+		return _0024XLA();
 	}
 
-	private void _0024vLA()
+	private void _0024ZLA()
 	{
-		_0024ur._0024zLA();
-		_0024VLA();
+		_0024yr._0024DmA();
+		_0024amA();
 	}
 
-	public void _0024VLA()
+	public void _0024amA()
 	{
-		_0024ur._0024YLA(NumericalId.NumericalId_CardCost, new Fix64(_0024qLA()._0024wdd()));
+		_0024yr._0024dmA(NumericalId.NumericalId_CardCost, new Fix64(_0024ULA()._0024yHd()));
 	}
 
-	public Fix64 _0024wLA(NumericalId _1)
+	public Fix64 _0024AmA(NumericalId _1)
 	{
-		return _0024ur._0024ZLA(_1);
+		return _0024yr._0024emA(_1);
 	}
 
-	public void _0024WLA(NumericalId _1, NumericalALG _1, Fix64 _1)
+	public void _0024bmA(NumericalId _1, NumericalALG _1, Fix64 _1)
 	{
-		_0024ur._0024amA(_1, _1, _1);
+		_0024yr._0024EmA(_1, _1, _1);
 	}
 }

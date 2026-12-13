@@ -60,13 +60,13 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 	public static void UpdateFreshActivityRedPoint()
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 0);
-		if (playerContext.GamePlayer._0024YsD())
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 0);
+		if (playerContext.GamePlayer._0024qXD())
 		{
 			return;
 		}
 		int  = 0;
-		if (!playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SevenActivity, out ))
+		if (!playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SevenActivity, out ))
 		{
 			return;
 		}
@@ -74,35 +74,35 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		{
 			for (int i = 0; i < item.Value.DropReward.Count; i++)
 			{
-				if (playerContext.GamePlayer._0024WsD(item.Key, i) == NoviceStageStatus.Reached)
+				if (playerContext.GamePlayer._0024oXD(item.Key, i) == NoviceStageStatus.Reached)
 				{
-					Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 1);
+					Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 1);
 					return;
 				}
 			}
 			foreach (int extraPoint in item.Value.ExtraPoints)
 			{
 				int _2 = 0;
-				if (playerContext.GamePlayer._0024ZsD(item.Key, extraPoint, out _2))
+				if (playerContext.GamePlayer._0024rXD(item.Key, extraPoint, out _2))
 				{
-					Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 1);
+					Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 1);
 					return;
 				}
 			}
 		}
-		int num = playerContext.GamePlayer._0024zsD() + 1;
+		int num = playerContext.GamePlayer._0024QXD() + 1;
 		for (int j = 1; j <= 14 && num >= j; j++)
 		{
-			List<ILBGamePlayerProcessingMissionBase> list = playerContext.GamePlayer._0024xsD(j);
+			List<ILBGamePlayerProcessingMissionBase> list = playerContext.GamePlayer._0024OXD(j);
 			if (list == null)
 			{
 				break;
 			}
 			foreach (ILBGamePlayerProcessingMissionBase item2 in list)
 			{
-				if (item2._0024hBe())
+				if (item2._0024tHe())
 				{
-					Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 1);
+					Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ACTIVITY_FRESH, 1);
 					return;
 				}
 			}
@@ -285,7 +285,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_WayPointEventFortuitousTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_AccWayPointEventFortuitousTimes:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_WorldMapFortuitous, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_WorldMapFortuitous, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_WorldMapFortuitous);
 				return false;
@@ -309,7 +309,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			{
 				return false;
 			}
-			if (PlayerContext.GamePlayer._0024lrD(p, out _2))
+			if (PlayerContext.GamePlayer._0024CWD(p, out _2))
 			{
 				Stop();
 				if (WorldMapTask.IsActive)
@@ -328,7 +328,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		}
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteRiftSection:
 		{
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Rift, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Rift, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Rift);
 				return false;
@@ -338,10 +338,10 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			{
 				return false;
 			}
-			if (!m_playerContext.GamePlayer._0024XrD(_1.P1, out _2))
+			if (!m_playerContext.GamePlayer._0024pWD(_1.P1, out _2))
 			{
 				int _3 = 0;
-				if (!m_playerContext.GamePlayer._0024yrD(configDataRiftSectionInfo.ChapterInfo.ID, out _3))
+				if (!m_playerContext.GamePlayer._0024PWD(configDataRiftSectionInfo.ChapterInfo.ID, out _3))
 				{
 					CommonUtility.ShowDetailLevelLockTip(GameFunctionType.GameFunctionType_RiftChapter, _1.P1);
 					return false;
@@ -355,7 +355,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		case MissionCompleteCondType.MissionCompleteCondType_RiftWinTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_AccRiftWinTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_RiftChapterStarNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Rift, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Rift, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Rift);
 				return false;
@@ -370,7 +370,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterRatiyNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterRatiyCareerNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterStarRirityNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterSelect, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterSelect, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterSelect);
 				return false;
@@ -406,7 +406,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			CharacterListUITask.ShowCharacterTaskWithFade(m_currIntent);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnchantmentTimes:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_EquipEnhantment);
 				return false;
@@ -415,7 +415,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnhanceTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnchantment:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhance, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhance, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_EquipEnhance);
 				return false;
@@ -423,7 +423,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			CharacterListUITask.ShowCharacterTaskWithFade(m_currIntent);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponGrade:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_WeaponEnhance);
 				return false;
@@ -432,7 +432,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponLevelNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponGradeNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_WeaponEnhance);
 				return false;
@@ -440,7 +440,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			CharacterListUITask.ShowCharacterTaskWithFade(m_currIntent);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerGrade:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_InnerPower);
 				return false;
@@ -449,7 +449,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerMaxGradeNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerGradeNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_InnerPower);
 				return false;
@@ -457,7 +457,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			CharacterListUITask.ShowCharacterTaskWithFade(m_currIntent);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerLevelTimes:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_InnerPower);
 				return false;
@@ -468,7 +468,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterStargazingLevelUpTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterStargazingTotalLevelNums:
 		case MissionCompleteCondType.MissionCompleteCondType_CharacterAchievementPointsNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CharacterStargazingUI);
 				return false;
@@ -481,7 +481,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		case MissionCompleteCondType.MissionCompleteCondType_FriendInviteNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccFriendInviteNums:
 		case MissionCompleteCondType.MissionCompleteCondType_FriendNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Friend, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Friend, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Friend);
 				return false;
@@ -499,7 +499,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		case MissionCompleteCondType.MissionCompleteCondType_AccArenaTimes:
 		case MissionCompleteCondType.MissionCompleteCondType_ArenaChallengeMysteryNums:
 		case MissionCompleteCondType.MissionCompleteCondType_ArenaPoints:
-			if (!ArenaHelper._0024GDb())
+			if (!ArenaHelper._0024iDb())
 			{
 				return false;
 			}
@@ -515,7 +515,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteQualityDelegateMissionNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccCompleteQualityDelegateMissionNums:
 		case MissionCompleteCondType.MissionCompleteCondType_DistrictPrestigeLevel:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_DelegateMission, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_DelegateMission, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_DelegateMission);
 				return false;
@@ -527,7 +527,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			switch ((SecretsCopyType)_1.P1)
 			{
 			case SecretsCopyType.SecretsCopyType_CreateLife:
-				if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CreateLife, out _2))
+				if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CreateLife, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CreateLife);
 					return false;
@@ -535,7 +535,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 				CreateLifeUITask.StartTask(m_currIntent);
 				return true;
 			case SecretsCopyType.SecretsCopyType_ExpInstance:
-				if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ExpInstance, out _2))
+				if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ExpInstance, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ExpInstance);
 					return false;
@@ -543,7 +543,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 				ExpInstanceUITask.StartTask(m_currIntent);
 				return true;
 			case SecretsCopyType.SecretsCopyType_ArrestWarrant:
-				if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
+				if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ArrestWarrant);
 					return false;
@@ -551,7 +551,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 				ArrestWarrantUITask.StartTask(m_currIntent);
 				return true;
 			case SecretsCopyType.SecretsCopyType_SpiritLight:
-				if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
+				if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
 				{
 					CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SpiritLight);
 					return false;
@@ -562,7 +562,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 				return false;
 			}
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteSpiritLvSections:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SpiritLight, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SpiritLight);
 				return false;
@@ -570,7 +570,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			SpiritLightUITask.StartTask(m_currIntent);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteCreateLifeLvSections:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CreateLife, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CreateLife, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CreateLife);
 				return false;
@@ -578,7 +578,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			CreateLifeUITask.StartTask(m_currIntent);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_AccArrestWarrantDefeatNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ArrestWarrant, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ArrestWarrant);
 				return false;
@@ -587,7 +587,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_SelectRecipeNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccSelectRecipeNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SoulStoneSelect);
 				return false;
@@ -596,7 +596,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_ComposeItemNums:
 		case MissionCompleteCondType.MissionCompleteCondType_AccComposeItemNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemCompose, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemCompose, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ItemCompose);
 				return false;
@@ -604,7 +604,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			ComposeUITask.StartTask(m_currIntent, null, ComposeUIMode.Compose);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_AccDecomposeItemHeavenDustCount:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemDecompose, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ItemDecompose);
 				return false;
@@ -616,7 +616,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			BagUITask.StartTask(m_currIntent, BagType.BagType_Soul);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_AccBattleAchievementNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Rift, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Rift, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Rift);
 				return false;
@@ -638,7 +638,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			});
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteMountainChapterTimes:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Mountain, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Mountain, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Mountain);
 				return false;
@@ -650,7 +650,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			BagUITask.StartTask(m_currIntent, BagType.BagType_Soul);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_ComposeSeal:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ItemComposeEnchantment, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ItemComposeEnchantment, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ItemComposeEnchantment);
 				return false;
@@ -658,17 +658,17 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			ComposeUITask.StartTask(m_currIntent, null, ComposeUIMode.Compose, ComposeDisplayType.Enchant);
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompleteCliqueMission:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Diary, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Diary, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Diary);
 				return false;
 			}
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_CliqueManual, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CliqueManual, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CliqueManual);
 				return false;
 			}
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_BambooRoom, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_BambooRoom, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_BambooRoom);
 				return false;
@@ -697,7 +697,7 @@ public sealed class FreshActivityUITask(string _1) : UITask(typeof(FreshActivity
 			}
 			return true;
 		case MissionCompleteCondType.MissionCompleteCondType_CompletedHalloweenNums:
-			if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Halloween, out _2))
+			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Halloween, out _2))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Halloween);
 				return false;

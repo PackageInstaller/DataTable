@@ -147,7 +147,7 @@ public sealed class SBSectPVPMatchUITask(string _1) : UITask(typeof(SBSectPVPMat
 
 	private void OnConfirm(bool _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024wvd();
+		int num = GameStaticVar.gamePlayer._0024gaD();
 		if (num > 0 && !_1)
 		{
 			MessageBox.Show(string.Format(StringTableId.StringTableId_SBSectPVPMatchGiveUp.GetString(), UIUtility.TimeSpanToStringMS(new TimeSpan(0, 0, num))), () =>
@@ -186,7 +186,7 @@ public sealed class SBSectPVPMatchUITask(string _1) : UITask(typeof(SBSectPVPMat
 				{
 					uIIntent = ((UIIntentReturnable)CurrentIntent).PrevTaskIntent;
 				}
-				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 				SBSectPrepareDefenseAttackUITask.StartUITask(_1: false, sBSectChallengeInfo, uIIntent, Stop);
 			}
 		};

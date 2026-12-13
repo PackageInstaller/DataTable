@@ -53,7 +53,7 @@ public class GDTribulationBossChallengeRewardPanelUIController : UIControllerBas
 
 	public void UpdatePanel(int _1, List<int> _1, bool _1 = false)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		UpdatePlayerIcon();
 		m_scoreText.SetTextSafely(gDTribulationEntryInfo.BossBattleTotalScoreMax);
 		m_rewardItemPool.Deactive();
@@ -78,7 +78,7 @@ public class GDTribulationBossChallengeRewardPanelUIController : UIControllerBas
 
 	private void UpdatePlayerIcon()
 	{
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024OSD();
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
 		UIUtility.SetPlayerHead(userSummary, m_charImage, m_rarityImage, m_frameImage, _1: false);
 		m_levelText.text = userSummary.Level.ToString();
 	}

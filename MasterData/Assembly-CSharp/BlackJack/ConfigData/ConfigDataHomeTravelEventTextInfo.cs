@@ -141,7 +141,7 @@ public sealed class ConfigDataHomeTravelEventTextInfo : IMessage<ConfigDataHomeT
 		}
 	}
 
-	public string Text => ConfigDataUtils._0024kGb(TextLoc);
+	public string Text => ConfigDataUtils._0024MGb(TextLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelEventTextInfo()

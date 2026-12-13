@@ -57,7 +57,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 
 	protected static readonly DateTime InitUnixEpoch = new DateTime(1970, 1, 1, 0, 0, 0, DateTimeKind.Utc);
 
-	private const int _0024XMb = 3;
+	private const int _0024ypb = 3;
 
 	protected ITaiWuXiShuaiDataContainerBase m_dcBase;
 
@@ -81,7 +81,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return "TaiWuXiShuai";
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
 		if (m_compOperationalActivityBase != null)
 		{
@@ -89,22 +89,22 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			{
 				if (iLBOperationalActivityBase != null)
 				{
-					ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = _0024BZD(iLBOperationalActivityBase._0024dCe());
+					ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = _0024ZEe(iLBOperationalActivityBase._0024pIe());
 					if (configDataTaiWuXiShuaiEntryInfo != null)
 					{
-						if (m_dcBase._0024UBE(configDataTaiWuXiShuaiEntryInfo.ID))
+						if (m_dcBase._0024dIE(configDataTaiWuXiShuaiEntryInfo.ID))
 						{
-							m_dcBase._0024vBE(configDataTaiWuXiShuaiEntryInfo.ID);
+							m_dcBase._0024DIE(configDataTaiWuXiShuaiEntryInfo.ID);
 						}
-						if (m_dcBase._0024tBE(configDataTaiWuXiShuaiEntryInfo.ID))
+						if (m_dcBase._0024BIE(configDataTaiWuXiShuaiEntryInfo.ID))
 						{
-							_0024Bhc(configDataTaiWuXiShuaiEntryInfo);
+							_0024bJc(configDataTaiWuXiShuaiEntryInfo);
 						}
 					}
 				}
 			};
 		}
-		base._0024Vrd();
+		base._0024ZVd();
 	}
 
 	public override bool Init()
@@ -113,28 +113,28 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024tmd();
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compFuncOpenBase = _0024kPB()._0024ikD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
+		m_dcBase = _0024fQB()._0024wQd();
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
 		if (m_compOperationalActivityBase != null)
 		{
 			m_compOperationalActivityBase.EventOnOperationalActivityStarted += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 			{
 				if (iLBOperationalActivityBase != null)
 				{
-					ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = _0024BZD(iLBOperationalActivityBase._0024dCe());
+					ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = _0024ZEe(iLBOperationalActivityBase._0024pIe());
 					if (configDataTaiWuXiShuaiEntryInfo != null)
 					{
-						if (m_dcBase._0024UBE(configDataTaiWuXiShuaiEntryInfo.ID))
+						if (m_dcBase._0024dIE(configDataTaiWuXiShuaiEntryInfo.ID))
 						{
-							m_dcBase._0024vBE(configDataTaiWuXiShuaiEntryInfo.ID);
+							m_dcBase._0024DIE(configDataTaiWuXiShuaiEntryInfo.ID);
 						}
-						if (m_dcBase._0024tBE(configDataTaiWuXiShuaiEntryInfo.ID))
+						if (m_dcBase._0024BIE(configDataTaiWuXiShuaiEntryInfo.ID))
 						{
-							_0024Bhc(configDataTaiWuXiShuaiEntryInfo);
+							_0024bJc(configDataTaiWuXiShuaiEntryInfo);
 						}
 					}
 				}
@@ -143,9 +143,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024TzD(int _1, out int _1)
+	public bool _0024REe(int _1, out int _1)
 	{
-		if (!m_compFuncOpenBase._0024lpD(GameFunctionType.GameFunctionType_TaiWuXiShuai, out _1))
+		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_TaiWuXiShuai, out _1))
 		{
 			return false;
 		}
@@ -155,15 +155,15 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = 16151;
 			return false;
 		}
-		if (configDataTaiWuXiShuaiEntryInfo.OpenCondition != null && configDataTaiWuXiShuaiEntryInfo.OpenCondition.Count > 0 && !m_compConditionBase._0024kkD(configDataTaiWuXiShuaiEntryInfo.OpenCondition, out _1))
+		if (configDataTaiWuXiShuaiEntryInfo.OpenCondition != null && configDataTaiWuXiShuaiEntryInfo.OpenCondition.Count > 0 && !m_compConditionBase._0024aPD(configDataTaiWuXiShuaiEntryInfo.OpenCondition, out _1))
 		{
 			return false;
 		}
-		if (configDataTaiWuXiShuaiEntryInfo.ActivityId > 0 && m_compOperationalActivityBase != null && !m_compOperationalActivityBase._0024tvD(configDataTaiWuXiShuaiEntryInfo.ActivityId, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (configDataTaiWuXiShuaiEntryInfo.ActivityId > 0 && m_compOperationalActivityBase != null && !m_compOperationalActivityBase._0024KAe(configDataTaiWuXiShuaiEntryInfo.ActivityId, out _1, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
-		if (m_dcBase._0024SBE(_1) == null)
+		if (m_dcBase._0024bIE(_1) == null)
 		{
 			_1 = 16153;
 			return false;
@@ -172,9 +172,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024uzD(int _1, int _1, out int _1)
+	public bool _0024sEe(int _1, int _1, out int _1)
 	{
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
@@ -190,7 +190,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = 16154;
 			return false;
 		}
-		if (configDataTaiWuXiShuaiMapInfo.UnlockConditionList != null && configDataTaiWuXiShuaiMapInfo.UnlockConditionList.Count > 0 && !m_compConditionBase._0024kkD(configDataTaiWuXiShuaiMapInfo.UnlockConditionList, out _1))
+		if (configDataTaiWuXiShuaiMapInfo.UnlockConditionList != null && configDataTaiWuXiShuaiMapInfo.UnlockConditionList.Count > 0 && !m_compConditionBase._0024aPD(configDataTaiWuXiShuaiMapInfo.UnlockConditionList, out _1))
 		{
 			return false;
 		}
@@ -198,9 +198,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024UzD(int _1, int _1, int _1, out int _1)
+	public bool _0024SEe(int _1, int _1, int _1, out int _1)
 	{
-		if (!_0024uzD(_1, _1, out _1))
+		if (!_0024sEe(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -221,7 +221,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = ((configDataTaiWuXiShuaiNodeInfo == null) ? 16178 : 16179);
 			return false;
 		}
-		if (configDataTaiWuXiShuaiNodeInfo.UnlockConditionList != null && configDataTaiWuXiShuaiNodeInfo.UnlockConditionList.Count > 0 && !m_compConditionBase._0024kkD(configDataTaiWuXiShuaiNodeInfo.UnlockConditionList, out _1))
+		if (configDataTaiWuXiShuaiNodeInfo.UnlockConditionList != null && configDataTaiWuXiShuaiNodeInfo.UnlockConditionList.Count > 0 && !m_compConditionBase._0024aPD(configDataTaiWuXiShuaiNodeInfo.UnlockConditionList, out _1))
 		{
 			return false;
 		}
@@ -229,9 +229,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024vzD(int _1, int _1, int _1, out int _1)
+	public bool _0024tEe(int _1, int _1, int _1, out int _1)
 	{
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
@@ -247,39 +247,39 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = ((configDataTaiWuXiShuaiEntryInfo == null) ? 16151 : 16165);
 			return false;
 		}
-		if (!_0024Fhc(configDataTaiWuXiShuaiToolInfo, _1, out var _2))
+		if (!_0024fJc(configDataTaiWuXiShuaiToolInfo, _1, out var _2))
 		{
 			_1 = 16181;
 			return false;
 		}
-		return _0024fhc(configDataTaiWuXiShuaiEntryInfo, _2, out _1);
+		return _0024EJc(configDataTaiWuXiShuaiEntryInfo, _2, out _1);
 	}
 
-	public bool _0024VzD(int _1, int _1, int _1, out int _1)
+	public bool _0024TEe(int _1, int _1, int _1, out int _1)
 	{
 		CaptureStartContext _2;
-		return _0024XGc(_1, _1, _1, out _2, out _1);
+		return _0024xjc(_1, _1, _1, out _2, out _1);
 	}
 
-	public bool _0024wzD(int _1, long _1, int _1, out int _1)
+	public bool _0024uEe(int _1, long _1, int _1, out int _1)
 	{
 		CaptureToolUseContext _2;
-		return _0024yGc(_1, _1, _1, out _2, out _1);
+		return _0024Xjc(_1, _1, _1, out _2, out _1);
 	}
 
-	public bool _0024WzD(int _1, long _1, int _1, out int _1)
+	public bool _0024UEe(int _1, long _1, int _1, out int _1)
 	{
 		CaptureCommitContext _2;
-		return _0024YGc(_1, _1, _1, out _2, out _1);
+		return _0024yjc(_1, _1, _1, out _2, out _1);
 	}
 
-	public bool _0024xzD(int _1, long _1, out int _1)
+	public bool _0024vEe(int _1, long _1, out int _1)
 	{
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
-		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024IcE(_1);
+		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024rIE(_1);
 		if (taiWuXiShuaiCaptureSessionInfo == null || taiWuXiShuaiCaptureSessionInfo.SessionId != _1 || taiWuXiShuaiCaptureSessionInfo.EntryId != _1)
 		{
 			_1 = 16161;
@@ -289,9 +289,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024XzD(int _1, IReadOnlyList<long> _1, out int _1)
+	public bool _0024VEe(int _1, IReadOnlyList<long> _1, out int _1)
 	{
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
@@ -308,13 +308,13 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 				_1 = 16190;
 				return false;
 			}
-			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = m_dcBase._0024XBE(_1, item);
+			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = m_dcBase._0024gIE(_1, item);
 			if (taiWuXiShuaiCricketInfo == null)
 			{
 				_1 = 16167;
 				return false;
 			}
-			if (!_0024ghc(_1, taiWuXiShuaiCricketInfo, out var _, out _1))
+			if (!_0024FJc(_1, taiWuXiShuaiCricketInfo, out var _, out _1))
 			{
 				return false;
 			}
@@ -323,9 +323,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024yzD(int _1, out int _1)
+	public bool _0024wEe(int _1, out int _1)
 	{
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
@@ -344,10 +344,10 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	protected bool _0024XGc(int _1, int _1, int _1, out CaptureStartContext _1, out int _1)
+	protected bool _0024xjc(int _1, int _1, int _1, out CaptureStartContext _1, out int _1)
 	{
 		_1 = null;
-		if (!_0024UzD(_1, _1, _1, out _1))
+		if (!_0024SEe(_1, _1, _1, out _1))
 		{
 			return false;
 		}
@@ -358,18 +358,18 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = ((configDataTaiWuXiShuaiEntryInfo == null) ? 16151 : 16157);
 			return false;
 		}
-		int num = _0024hhc();
-		if (!_0024zGc(_1, num, out _1))
+		int num = _0024GJc();
+		if (!_0024Yjc(_1, num, out _1))
 		{
 			return false;
 		}
-		if (configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity > 0 && m_dcBase._0024YBE(_1) >= configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity)
+		if (configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity > 0 && m_dcBase._0024hIE(_1) >= configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity)
 		{
 			_1 = 16160;
 			return false;
 		}
-		TaiWuXiShuaiCatchNodeState taiWuXiShuaiCatchNodeState = m_dcBase._0024WBE(_1, _1, configDataTaiWuXiShuaiCatchNodeInfo.InitialCatchCount, num);
-		_0024ZGc(_1, configDataTaiWuXiShuaiCatchNodeInfo, taiWuXiShuaiCatchNodeState, num);
+		TaiWuXiShuaiCatchNodeState taiWuXiShuaiCatchNodeState = m_dcBase._0024fIE(_1, _1, configDataTaiWuXiShuaiCatchNodeInfo.InitialCatchCount, num);
+		_0024zjc(_1, configDataTaiWuXiShuaiCatchNodeInfo, taiWuXiShuaiCatchNodeState, num);
 		if (taiWuXiShuaiCatchNodeState == null || taiWuXiShuaiCatchNodeState.CurrentCount <= 0)
 		{
 			_1 = 16159;
@@ -386,23 +386,23 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	protected bool _0024yGc(int _1, long _1, int _1, out CaptureToolUseContext _1, out int _1)
+	protected bool _0024Xjc(int _1, long _1, int _1, out CaptureToolUseContext _1, out int _1)
 	{
 		_1 = null;
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
-		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024IcE(_1);
+		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024rIE(_1);
 		if (taiWuXiShuaiCaptureSessionInfo == null || taiWuXiShuaiCaptureSessionInfo.EntryId != _1 || taiWuXiShuaiCaptureSessionInfo.SessionId != _1 || taiWuXiShuaiCaptureSessionInfo.State != TaiWuXiShuaiCaptureSessionState.Running)
 		{
 			_1 = 16161;
 			return false;
 		}
-		if (_0024hhc() > taiWuXiShuaiCaptureSessionInfo.EndTime)
+		if (_0024GJc() > taiWuXiShuaiCaptureSessionInfo.EndTime)
 		{
 			taiWuXiShuaiCaptureSessionInfo.State = TaiWuXiShuaiCaptureSessionState.Expired;
-			m_dcBase._0024jcE(_1);
+			m_dcBase._0024RIE(_1);
 			_1 = 16162;
 			return false;
 		}
@@ -422,7 +422,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = 16166;
 			return false;
 		}
-		if (m_dcBase._0024acE(_1, _1) <= 0)
+		if (m_dcBase._0024IIE(_1, _1) <= 0)
 		{
 			_1 = 16182;
 			return false;
@@ -437,25 +437,25 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	protected bool _0024YGc(int _1, long _1, int _1, out CaptureCommitContext _1, out int _1)
+	protected bool _0024yjc(int _1, long _1, int _1, out CaptureCommitContext _1, out int _1)
 	{
 		_1 = null;
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = m_dcBase._0024SBE(_1);
-		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024IcE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = m_dcBase._0024bIE(_1);
+		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024rIE(_1);
 		if (taiWuXiShuaiEntryInfo == null || taiWuXiShuaiCaptureSessionInfo == null || taiWuXiShuaiCaptureSessionInfo.SessionId != _1 || taiWuXiShuaiCaptureSessionInfo.State != TaiWuXiShuaiCaptureSessionState.Running || taiWuXiShuaiCaptureSessionInfo.EntryId != _1)
 		{
 			_1 = 16161;
 			return false;
 		}
-		int num = _0024hhc();
+		int num = _0024GJc();
 		if (num > taiWuXiShuaiCaptureSessionInfo.EndTime)
 		{
 			taiWuXiShuaiCaptureSessionInfo.State = TaiWuXiShuaiCaptureSessionState.Expired;
-			m_dcBase._0024jcE(_1);
+			m_dcBase._0024RIE(_1);
 			_1 = 16162;
 			return false;
 		}
@@ -472,7 +472,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = ((configDataTaiWuXiShuaiEntryInfo == null) ? 16151 : 16157);
 			return false;
 		}
-		if (configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity > 0 && m_dcBase._0024YBE(_1) >= configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity)
+		if (configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity > 0 && m_dcBase._0024hIE(_1) >= configDataTaiWuXiShuaiEntryInfo.CricketJarCapacity)
 		{
 			_1 = 16160;
 			return false;
@@ -489,9 +489,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	private bool _0024zGc(int _1, int _1, out int _1)
+	private bool _0024Yjc(int _1, int _1, out int _1)
 	{
-		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024IcE(_1);
+		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = m_dcBase._0024rIE(_1);
 		if (taiWuXiShuaiCaptureSessionInfo == null)
 		{
 			_1 = 0;
@@ -506,19 +506,19 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		{
 			taiWuXiShuaiCaptureSessionInfo.State = TaiWuXiShuaiCaptureSessionState.Expired;
 		}
-		m_dcBase._0024jcE(_1);
+		m_dcBase._0024RIE(_1);
 		_1 = 0;
 		return true;
 	}
 
-	private void _0024ZGc(int _1, ConfigDataTaiWuXiShuaiCatchNodeInfo _1, TaiWuXiShuaiCatchNodeState _1, int _1)
+	private void _0024zjc(int _1, ConfigDataTaiWuXiShuaiCatchNodeInfo _1, TaiWuXiShuaiCatchNodeState _1, int _1)
 	{
 		if (_1 == null || _1 == null)
 		{
 			return;
 		}
 		int num = Math.Max(0, _1.MaxCatchCount);
-		_1.CurrentCount = _0024Hhc(_1.CurrentCount, 0, num);
+		_1.CurrentCount = _0024hJc(_1.CurrentCount, 0, num);
 		int recoverIntervalOverrideSec = _1.RecoverIntervalOverrideSec;
 		if (recoverIntervalOverrideSec <= 0)
 		{
@@ -526,13 +526,13 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			{
 				_1.LastRecoverTime = _1;
 			}
-			m_dcBase._0024xBE(_1, _1);
+			m_dcBase._0024FIE(_1, _1);
 			return;
 		}
 		if (_1.CurrentCount >= num)
 		{
 			_1.LastRecoverTime = _1;
-			m_dcBase._0024xBE(_1, _1);
+			m_dcBase._0024FIE(_1, _1);
 			return;
 		}
 		if (_1.LastRecoverTime <= 0)
@@ -542,17 +542,17 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		int num2 = Math.Max(0, _1 - _1.LastRecoverTime) / recoverIntervalOverrideSec;
 		if (num2 <= 0)
 		{
-			m_dcBase._0024xBE(_1, _1);
+			m_dcBase._0024FIE(_1, _1);
 			return;
 		}
 		_1.CurrentCount = Math.Min(num, _1.CurrentCount + num2);
 		_1.LastRecoverTime = ((_1.CurrentCount >= num) ? _1 : (_1.LastRecoverTime + num2 * recoverIntervalOverrideSec));
-		m_dcBase._0024xBE(_1, _1);
+		m_dcBase._0024FIE(_1, _1);
 	}
 
-	public bool _0024YzD(int _1, IReadOnlyList<long> _1, out int _1)
+	public bool _0024WEe(int _1, IReadOnlyList<long> _1, out int _1)
 	{
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
@@ -569,7 +569,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 				_1 = 16189;
 				return false;
 			}
-			if (m_dcBase._0024XBE(_1, item) == null)
+			if (m_dcBase._0024gIE(_1, item) == null)
 			{
 				_1 = 16167;
 				return false;
@@ -579,42 +579,42 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public virtual bool _0024zzD(int _1, long _1, out int _1)
+	public virtual bool _0024xEe(int _1, long _1, out int _1)
 	{
 		CricketIdentifyContext _2;
-		return _0024ahc(_1, _1, out _2, out _1);
+		return _0024Zjc(_1, _1, out _2, out _1);
 	}
 
-	protected bool _0024ahc(int _1, long _1, out CricketIdentifyContext _1, out int _1)
+	protected bool _0024Zjc(int _1, long _1, out CricketIdentifyContext _1, out int _1)
 	{
 		_1 = null;
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
-		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = m_dcBase._0024XBE(_1, _1);
+		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = m_dcBase._0024gIE(_1, _1);
 		if (taiWuXiShuaiCricketInfo == null || taiWuXiShuaiCricketInfo.CricketType != TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal || taiWuXiShuaiCricketInfo.Identified)
 		{
 			_1 = ((taiWuXiShuaiCricketInfo == null) ? 16167 : 16168);
 			return false;
 		}
-		ConfigDataTaiWuXiShuaiIdentifyInfo configDataTaiWuXiShuaiIdentifyInfo = _0024Dhc(taiWuXiShuaiCricketInfo.Grade);
+		ConfigDataTaiWuXiShuaiIdentifyInfo configDataTaiWuXiShuaiIdentifyInfo = _0024dJc(taiWuXiShuaiCricketInfo.Grade);
 		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
 		if (configDataTaiWuXiShuaiIdentifyInfo == null || configDataTaiWuXiShuaiEntryInfo == null)
 		{
 			_1 = ((configDataTaiWuXiShuaiIdentifyInfo == null) ? 16169 : 16151);
 			return false;
 		}
-		if (!_0024ehc(taiWuXiShuaiCricketInfo, out var _2, out var _3, out var _4, out _1))
+		if (!_0024DJc(taiWuXiShuaiCricketInfo, out var _2, out var _3, out var _4, out _1))
 		{
 			return false;
 		}
-		if (!_0024Ehc(configDataTaiWuXiShuaiIdentifyInfo, _2, _4))
+		if (!_0024eJc(configDataTaiWuXiShuaiIdentifyInfo, _2, _4))
 		{
 			_1 = 16164;
 			return false;
 		}
-		if (!_0024fhc(configDataTaiWuXiShuaiEntryInfo, configDataTaiWuXiShuaiIdentifyInfo.CostItemCount, out _1))
+		if (!_0024EJc(configDataTaiWuXiShuaiEntryInfo, configDataTaiWuXiShuaiIdentifyInfo.CostItemCount, out _1))
 		{
 			return false;
 		}
@@ -631,9 +631,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024ZzD(int _1, int _1, out int _1)
+	public bool _0024XEe(int _1, int _1, out int _1)
 	{
-		if (!_0024TzD(_1, out _1))
+		if (!_0024REe(_1, out _1))
 		{
 			return false;
 		}
@@ -644,12 +644,12 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = ((configDataTaiWuXiShuaiEntryInfo == null) ? 16151 : 16170);
 			return false;
 		}
-		if (m_dcBase._0024fcE(_1, _1))
+		if (m_dcBase._0024NIE(_1, _1))
 		{
 			_1 = 16172;
 			return false;
 		}
-		if (m_dcBase._0024EcE(_1) < _1)
+		if (m_dcBase._0024nIE(_1) < _1)
 		{
 			_1 = 16171;
 			return false;
@@ -658,23 +658,23 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public bool _0024aZD(int _1, int _1, int _1, out int _1)
+	public bool _0024yEe(int _1, int _1, int _1, out int _1)
 	{
-		return _0024Ahc(_1, _1, _1, TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Master, out _1);
+		return _0024aJc(_1, _1, _1, TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Master, out _1);
 	}
 
-	public bool _0024AZD(int _1, int _1, int _1, out int _1)
+	public bool _0024YEe(int _1, int _1, int _1, out int _1)
 	{
-		return _0024Ahc(_1, _1, _1, TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure, out _1);
+		return _0024aJc(_1, _1, _1, TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure, out _1);
 	}
 
-	public bool _0024bZD(int _1, int _1, int _1, out int _1)
+	public bool _0024zEe(int _1, int _1, int _1, out int _1)
 	{
-		if (!_0024AZD(_1, _1, _1, out _1))
+		if (!_0024YEe(_1, _1, _1, out _1))
 		{
 			return false;
 		}
-		if (m_dcBase._0024hcE(_1, _1))
+		if (m_dcBase._0024PIE(_1, _1))
 		{
 			_1 = 16177;
 			return false;
@@ -688,7 +688,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	public ConfigDataTaiWuXiShuaiEntryInfo _0024BZD(int _1)
+	public ConfigDataTaiWuXiShuaiEntryInfo _0024ZEe(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataTaiWuXiShuaiEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTaiWuXiShuaiEntryInfo())
 		{
@@ -700,29 +700,29 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return null;
 	}
 
-	public TaiWuXiShuaiEntryInfo _0024cZD(int _1)
+	public TaiWuXiShuaiEntryInfo _0024afe(int _1)
 	{
-		return m_dcBase._0024SBE(_1);
+		return m_dcBase._0024bIE(_1);
 	}
 
-	public IReadOnlyList<long> _0024CZD(int _1)
+	public IReadOnlyList<long> _0024Afe(int _1)
 	{
-		return m_dcBase._0024zBE(_1);
+		return m_dcBase._0024HIE(_1);
 	}
 
-	public TaiWuXiShuaiCaptureSessionInfo _0024dZD(int _1)
+	public TaiWuXiShuaiCaptureSessionInfo _0024bfe(int _1)
 	{
-		return m_dcBase._0024IcE(_1);
+		return m_dcBase._0024rIE(_1);
 	}
 
-	public IEnumerable<TaiWuXiShuaiEntryInfo> _0024DZD()
+	public IEnumerable<TaiWuXiShuaiEntryInfo> _0024Bfe()
 	{
-		return m_dcBase._0024uBE();
+		return m_dcBase._0024CIE();
 	}
 
-	public int _0024eZD(int _1, int _1, int _1)
+	public int _0024cfe(int _1, int _1, int _1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = m_dcBase._0024SBE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = m_dcBase._0024bIE(_1);
 		if (taiWuXiShuaiEntryInfo == null || taiWuXiShuaiEntryInfo.HandbookInfos == null)
 		{
 			return 0;
@@ -730,9 +730,9 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return Enumerable.Count(taiWuXiShuaiEntryInfo.HandbookInfos, (TaiWuXiShuaiHandbookInfo taiWuXiShuaiHandbookInfo) => (_1 <= 0 || taiWuXiShuaiHandbookInfo.Grade >= _1) && (_1 <= 0 || taiWuXiShuaiHandbookInfo.Grade <= _1));
 	}
 
-	public int _0024EZD(int _1)
+	public int _0024Cfe(int _1)
 	{
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = m_dcBase._0024SBE(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = m_dcBase._0024bIE(_1);
 		if (taiWuXiShuaiEntryInfo == null || taiWuXiShuaiEntryInfo.PassedMasterNodeIds == null)
 		{
 			return 0;
@@ -740,7 +740,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return Enumerable.Count(taiWuXiShuaiEntryInfo.PassedMasterNodeIds, (KeyValuePair<int, bool> keyValuePair) => keyValuePair.Value && ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiMasterNodeInfo(keyValuePair.Key) != null);
 	}
 
-	public bool _0024fZD(int _1, int _1)
+	public bool _0024dfe(int _1, int _1)
 	{
 		bool flag = _1 > 0 && _1 == 0;
 		bool flag2 = _1 == 0 && _1 > 0;
@@ -755,7 +755,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 				return false;
 			}
 			bool value = default;
-			foreach (TaiWuXiShuaiEntryInfo item in m_dcBase._0024uBE())
+			foreach (TaiWuXiShuaiEntryInfo item in m_dcBase._0024CIE())
 			{
 				if ((item?.PassedMasterNodeIds != null && item.PassedMasterNodeIds.TryGetValue(_1, out value)) & value)
 				{
@@ -765,7 +765,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			return false;
 		}
 		HashSet<int> hashSet = new HashSet<int>();
-		foreach (TaiWuXiShuaiEntryInfo item2 in m_dcBase._0024uBE())
+		foreach (TaiWuXiShuaiEntryInfo item2 in m_dcBase._0024CIE())
 		{
 			if (item2?.PassedMasterNodeIds == null)
 			{
@@ -782,7 +782,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return hashSet.Count >= _1;
 	}
 
-	public virtual bool _0024gZD(int _1, out int _1)
+	public virtual bool _0024efe(int _1, out int _1)
 	{
 		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
 		if (configDataTaiWuXiShuaiEntryInfo == null)
@@ -790,25 +790,25 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = 16151;
 			return false;
 		}
-		if (!m_dcBase._0024TBE(_1))
+		if (!m_dcBase._0024cIE(_1))
 		{
 			_1 = 16153;
 			return false;
 		}
-		_0024Bhc(configDataTaiWuXiShuaiEntryInfo);
+		_0024bJc(configDataTaiWuXiShuaiEntryInfo);
 		_1 = 0;
 		return true;
 	}
 
-	public bool _0024FZD(IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, ConfigDataTaiWuXiShuaiMasterNodeInfo _1, out TaiWuXiShuaiBattleCalcResult _1, out int _1)
+	public bool _0024Dfe(IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, ConfigDataTaiWuXiShuaiMasterNodeInfo _1, out TaiWuXiShuaiBattleCalcResult _1, out int _1)
 	{
-		int num = m_compBasicCtxBase._0024yDD().Next();
-		return TaiWuXiShuaiHelper.Instance._0024rhc(_1, _1, num, out _1, out _1);
+		int num = m_compBasicCtxBase._0024WID().Next();
+		return TaiWuXiShuaiHelper.Instance._0024QJc(_1, _1, num, out _1, out _1);
 	}
 
-	protected bool _0024Ahc(int _1, int _1, int _1, TaiWuXiShuaiNodeType _1, out int _1)
+	protected bool _0024aJc(int _1, int _1, int _1, TaiWuXiShuaiNodeType _1, out int _1)
 	{
-		if (!_0024uzD(_1, _1, out _1))
+		if (!_0024sEe(_1, _1, out _1))
 		{
 			return false;
 		}
@@ -842,7 +842,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = ((configDataTaiWuXiShuaiNodeInfo == null) ? 16178 : 16179);
 			return false;
 		}
-		if (configDataTaiWuXiShuaiNodeInfo.UnlockConditionList != null && configDataTaiWuXiShuaiNodeInfo.UnlockConditionList.Count > 0 && !m_compConditionBase._0024kkD(configDataTaiWuXiShuaiNodeInfo.UnlockConditionList, out _1))
+		if (configDataTaiWuXiShuaiNodeInfo.UnlockConditionList != null && configDataTaiWuXiShuaiNodeInfo.UnlockConditionList.Count > 0 && !m_compConditionBase._0024aPD(configDataTaiWuXiShuaiNodeInfo.UnlockConditionList, out _1))
 		{
 			return false;
 		}
@@ -850,65 +850,65 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	private void _0024bhc(ILBOperationalActivityBase _1)
+	private void _0024AJc(ILBOperationalActivityBase _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = _0024BZD(_1._0024dCe());
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = _0024ZEe(_1._0024pIe());
 		if (configDataTaiWuXiShuaiEntryInfo != null)
 		{
-			if (m_dcBase._0024UBE(configDataTaiWuXiShuaiEntryInfo.ID))
+			if (m_dcBase._0024dIE(configDataTaiWuXiShuaiEntryInfo.ID))
 			{
-				m_dcBase._0024vBE(configDataTaiWuXiShuaiEntryInfo.ID);
+				m_dcBase._0024DIE(configDataTaiWuXiShuaiEntryInfo.ID);
 			}
-			if (m_dcBase._0024tBE(configDataTaiWuXiShuaiEntryInfo.ID))
+			if (m_dcBase._0024BIE(configDataTaiWuXiShuaiEntryInfo.ID))
 			{
-				_0024Bhc(configDataTaiWuXiShuaiEntryInfo);
+				_0024bJc(configDataTaiWuXiShuaiEntryInfo);
 			}
 		}
 	}
 
-	private void _0024Bhc(ConfigDataTaiWuXiShuaiEntryInfo _1)
+	private void _0024bJc(ConfigDataTaiWuXiShuaiEntryInfo _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		m_dcBase._0024VBE(_1.ID, _1.CricketLuckMin);
-		_0024chc(_1);
+		m_dcBase._0024eIE(_1.ID, _1.CricketLuckMin);
+		_0024BJc(_1);
 		if (_1.InitCrickets == null || _1.InitCrickets.Count == 0)
 		{
 			return;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
-		int num = _0024dhc(dateTime);
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		int num = _0024CJc(dateTime);
 		foreach (TaiWuXSInitCricketInfo initCricket in _1.InitCrickets)
 		{
-			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = _0024Chc(_1, initCricket);
+			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = _0024cJc(_1, initCricket);
 			if (taiWuXiShuaiCricketInfo == null)
 			{
-				_0024MPB("TaiWuXiShuai init cricket config invalid, EntryId:{0}, RareId:{1}, TrueColorId:{2}, ColorId:{3}, PartId:{4}, CatchNodeId:{5}, CatchPointId:{6}", _1.ID, initCricket?.RareCricketId ?? 0, initCricket?.TrueColorId ?? 0, initCricket?.NormalColorId ?? 0, initCricket?.NormalPartId ?? 0, initCricket?.FromCatchNodeId ?? 0, initCricket?.FromCatchPointId ?? 0);
+				_0024HQB("TaiWuXiShuai init cricket config invalid, EntryId:{0}, RareId:{1}, TrueColorId:{2}, ColorId:{3}, PartId:{4}, CatchNodeId:{5}, CatchPointId:{6}", _1.ID, initCricket?.RareCricketId ?? 0, initCricket?.TrueColorId ?? 0, initCricket?.NormalColorId ?? 0, initCricket?.NormalPartId ?? 0, initCricket?.FromCatchNodeId ?? 0, initCricket?.FromCatchPointId ?? 0);
 			}
 			else
 			{
-				taiWuXiShuaiCricketInfo.CricketUid = m_dcBase._0024ccE(_1.ID);
+				taiWuXiShuaiCricketInfo.CricketUid = m_dcBase._0024KIE(_1.ID);
 				if (taiWuXiShuaiCricketInfo.CricketUid <= 0)
 				{
-					_0024MPB("TaiWuXiShuai alloc init cricket uid failed, EntryId:{0}", _1.ID);
+					_0024HQB("TaiWuXiShuai alloc init cricket uid failed, EntryId:{0}", _1.ID);
 				}
 				else
 				{
 					taiWuXiShuaiCricketInfo.GotTime = dateTime;
-					m_dcBase._0024CcE(_1.ID, taiWuXiShuaiCricketInfo);
-					m_dcBase._0024ecE(_1.ID, taiWuXiShuaiCricketInfo, num);
+					m_dcBase._0024lIE(_1.ID, taiWuXiShuaiCricketInfo);
+					m_dcBase._0024MIE(_1.ID, taiWuXiShuaiCricketInfo, num);
 				}
 			}
 		}
 	}
 
-	private void _0024chc(ConfigDataTaiWuXiShuaiEntryInfo _1)
+	private void _0024BJc(ConfigDataTaiWuXiShuaiEntryInfo _1)
 	{
 		if (_1.InitItems == null || _1.InitItems.Count == 0)
 		{
@@ -918,16 +918,16 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		{
 			if (initItem == null || initItem.ID <= 0 || initItem.Count <= 0 || ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiToolInfo(initItem.ID) == null)
 			{
-				_0024MPB("TaiWuXiShuai init item config invalid, EntryId:{0}, ToolId:{1}, Count:{2}", _1.ID, initItem?.ID ?? 0, initItem?.Count ?? 0);
+				_0024HQB("TaiWuXiShuai init item config invalid, EntryId:{0}, ToolId:{1}, Count:{2}", _1.ID, initItem?.ID ?? 0, initItem?.Count ?? 0);
 			}
 			else
 			{
-				m_dcBase._0024bcE(_1.ID, initItem.ID, initItem.Count);
+				m_dcBase._0024JIE(_1.ID, initItem.ID, initItem.Count);
 			}
 		}
 	}
 
-	private TaiWuXiShuaiCricketInfo _0024Chc(ConfigDataTaiWuXiShuaiEntryInfo _1, TaiWuXSInitCricketInfo _1)
+	private TaiWuXiShuaiCricketInfo _0024cJc(ConfigDataTaiWuXiShuaiEntryInfo _1, TaiWuXSInitCricketInfo _1)
 	{
 		if (_1 == null || _1 == null || _1.RareCricketId < 0 || _1.TrueColorId < 0 || _1.NormalColorId < 0 || _1.NormalPartId < 0 || _1.FromCatchNodeId <= 0 || _1.FromCatchPointId <= 0)
 		{
@@ -1000,7 +1000,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		};
 	}
 
-	private static int _0024dhc(DateTime _1)
+	private static int _0024CJc(DateTime _1)
 	{
 		if (!(_1 == default(DateTime)))
 		{
@@ -1009,7 +1009,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return 0;
 	}
 
-	protected ConfigDataTaiWuXiShuaiIdentifyInfo _0024Dhc(int _1)
+	protected ConfigDataTaiWuXiShuaiIdentifyInfo _0024dJc(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataTaiWuXiShuaiIdentifyInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTaiWuXiShuaiIdentifyInfo())
 		{
@@ -1021,7 +1021,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return null;
 	}
 
-	protected bool _0024ehc(TaiWuXiShuaiCricketInfo _1, out ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1, out ConfigDataTaiWuXiShuaiCricketPartInfo _1, out ConfigDataTaiWuXiShuaiCatchPointInfo _1, out int _1)
+	protected bool _0024DJc(TaiWuXiShuaiCricketInfo _1, out ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1, out ConfigDataTaiWuXiShuaiCricketPartInfo _1, out ConfigDataTaiWuXiShuaiCatchPointInfo _1, out int _1)
 	{
 		_1 = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(_1.ColorId));
 		_1 = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(_1.PartId));
@@ -1035,7 +1035,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	private static bool _0024Ehc(ConfigDataTaiWuXiShuaiIdentifyInfo _1, ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1, ConfigDataTaiWuXiShuaiCatchPointInfo _1)
+	private static bool _0024eJc(ConfigDataTaiWuXiShuaiIdentifyInfo _1, ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1, ConfigDataTaiWuXiShuaiCatchPointInfo _1)
 	{
 		if (_1.TargetCricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor)
 		{
@@ -1052,7 +1052,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			select configDataTaiWuXiShuaiCricketNormalColorInfo).Any((ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo) => partConfigs.Any((ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo) => (configDataTaiWuXiShuaiCricketNormalColorInfo.Grade >= _1.TargetGrade) ? (configDataTaiWuXiShuaiCricketPartInfo.Grade <= _1.TargetGrade) : (configDataTaiWuXiShuaiCricketPartInfo.Grade == _1.TargetGrade)));
 	}
 
-	protected bool _0024fhc(ConfigDataTaiWuXiShuaiEntryInfo _1, int _1, out int _1)
+	protected bool _0024EJc(ConfigDataTaiWuXiShuaiEntryInfo _1, int _1, out int _1)
 	{
 		if (_1 == null)
 		{
@@ -1064,7 +1064,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 			_1 = 0;
 			return true;
 		}
-		if (!m_compBagBase._0024ycD(ItemType.ItemType_Item, _1.CurrencyItemId, _1))
+		if (!m_compBagBase._0024WhD(ItemType.ItemType_Item, _1.CurrencyItemId, _1))
 		{
 			_1 = 3002;
 			return false;
@@ -1073,7 +1073,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	private static bool _0024Fhc(ConfigDataTaiWuXiShuaiToolInfo _1, int _1, out int _1)
+	private static bool _0024fJc(ConfigDataTaiWuXiShuaiToolInfo _1, int _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == null || _1 <= 0)
@@ -1089,10 +1089,10 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	private static bool _0024ghc(int _1, TaiWuXiShuaiCricketInfo _1, out ItemInfo _1, out int _1)
+	private static bool _0024FJc(int _1, TaiWuXiShuaiCricketInfo _1, out ItemInfo _1, out int _1)
 	{
 		_1 = null;
-		int num = _0024Ghc(_1);
+		int num = _0024gJc(_1);
 		if (num <= 0)
 		{
 			_1 = 0;
@@ -1125,7 +1125,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return true;
 	}
 
-	private static int _0024Ghc(TaiWuXiShuaiCricketInfo _1)
+	private static int _0024gJc(TaiWuXiShuaiCricketInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -1144,12 +1144,12 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(_1.SpecialId)?.SellPrice ?? 0;
 	}
 
-	private int _0024hhc()
+	private int _0024GJc()
 	{
-		return (int)(m_compBasicCtxBase._0024Jpd().ToUniversalTime() - InitUnixEpoch).TotalSeconds;
+		return (int)(m_compBasicCtxBase._0024NTd().ToUniversalTime() - InitUnixEpoch).TotalSeconds;
 	}
 
-	private static int _0024Hhc(int _1, int _1, int _1)
+	private static int _0024hJc(int _1, int _1, int _1)
 	{
 		if (_1 < _1)
 		{
@@ -1166,7 +1166,7 @@ public abstract class GamePlayerCompTaiWuXiShuaiBase : GamePlayerCompBase, IGame
 		return _1;
 	}
 
-	protected static void _0024ihc(TaiWuXiShuaiCaptureSessionInfo _1, ConfigDataTaiWuXiShuaiToolInfo _1)
+	protected static void _0024HJc(TaiWuXiShuaiCaptureSessionInfo _1, ConfigDataTaiWuXiShuaiToolInfo _1)
 	{
 		if (_1 == null || _1.GridInfos == null || _1 == null || _1.ToolEffects == null)
 		{

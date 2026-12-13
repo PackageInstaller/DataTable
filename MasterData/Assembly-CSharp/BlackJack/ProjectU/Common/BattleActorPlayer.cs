@@ -12,23 +12,23 @@ public class BattleActorPlayer : BattleActorChar
 	{
 	}
 
-	public override void _0024LaC()
+	public override void _0024hEC()
 	{
-		base._0024LaC();
-		_0024MaC();
+		base._0024hEC();
+		_0024iEC();
 	}
 
-	protected override IBattleActorCompBasicCtx _0024SaC()
+	protected override IBattleActorCompBasicCtx _0024oEC()
 	{
 		return new BattleActorCompBasicCtx(this, m_sourceType, BattleActorType.Player, m_actorId);
 	}
 
-	protected override IBattleActorCompAI _0024XaC(string _1)
+	protected override IBattleActorCompAI _0024tEC(string _1)
 	{
 		return new BattleActorCompAI4Player(this, _1);
 	}
 
-	protected override IBattleActorCompFaBaoEquip _0024MeC()
+	protected override IBattleActorCompFaBaoEquip _0024iIC()
 	{
 		if (m_sourceType == BattleActorSourceType.Formation)
 		{
@@ -37,29 +37,29 @@ public class BattleActorPlayer : BattleActorChar
 		return new BattleActorCompFaBaoEquipFake(this);
 	}
 
-	public override void _0024HeC()
+	public override void _0024dIC()
 	{
 	}
 
-	public override bool _0024KfC()
+	public override bool _0024hJC()
 	{
 		return _0024UI();
 	}
 
-	public override IEnumerable<BattleGrid> _0024lfC(Grid2D? _1 = null)
+	public override IEnumerable<BattleGrid> _0024HJC(Grid2D? _1 = null)
 	{
-		if (!_0024KfC())
+		if (!_0024hJC())
 		{
 			return EnumerableEmptyRefs.EmptyGrids;
 		}
-		if (_0024kbC()._0024GyA())
+		if (_0024gFC()._0024iyA())
 		{
-			return m_compMoveable._0024zKC(_1);
+			return m_compMoveable._0024VpC(_1);
 		}
-		return m_compBufContainer._0024SLC();
+		return m_compBufContainer._0024pqC();
 	}
 
-	public override bool _0024hFC(FightCmdType _1, out int _1)
+	public override bool _0024DkC(FightCmdType _1, out int _1)
 	{
 		switch (_1)
 		{
@@ -88,11 +88,11 @@ public class BattleActorPlayer : BattleActorChar
 
 	public void _0024Oj(IEnumerable<BattleActorFaBao> _1)
 	{
-		int num = m_actorEnv._0024qPC(ControllerId.ControllerId_AttackPlayer0);
+		int num = m_actorEnv._0024NuC(ControllerId.ControllerId_AttackPlayer0);
 		if (num != 0)
 		{
-			m_compFaBaoEquip._0024okC(num, _1);
-			_0024vAC();
+			m_compFaBaoEquip._0024KOC(num, _1);
+			_0024rfC();
 		}
 	}
 }

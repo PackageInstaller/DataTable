@@ -46,7 +46,7 @@ public class FreshLevelActivityLevelItemUIController : UIControllerBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		foreach (int item in ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(_1).AcceptQuest)
 		{
-			if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || !projectUPlayerContext.GamePlayer._0024ZRD(item))
+			if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || !projectUPlayerContext.GamePlayer._0024rxD(item))
 			{
 				flag = false;
 				break;
@@ -59,7 +59,7 @@ public class FreshLevelActivityLevelItemUIController : UIControllerBase
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = projectUPlayerContext.GamePlayer._0024VdD() >= m_level;
+			bool flag = projectUPlayerContext.GamePlayer._0024uiD() >= m_level;
 			CommonUIStateController state = m_state;
 			string text;
 			if (m_level == _1)

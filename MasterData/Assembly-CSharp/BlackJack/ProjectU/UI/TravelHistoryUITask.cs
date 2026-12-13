@@ -193,7 +193,7 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 
 	private void InitData(UIIntent _1)
 	{
-		m_travelBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		m_historyList.Clear();
 		m_historyList.AddRange(m_travelBuilding.GetTravelHistoryInfos());
 		m_historyList.Sort((HomeTravelHistoryInfo homeTravelHistoryInfo, HomeTravelHistoryInfo homeTravelHistoryInfo2) => -homeTravelHistoryInfo.EndTime.CompareTo(homeTravelHistoryInfo2.EndTime));
@@ -282,7 +282,7 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 
 	public void RefreshRewardItems(HomeTravelHistoryInfo _1)
 	{
-		List<ItemInfo> list = BagItemHelper._0024qKB(_1.CityReward);
+		List<ItemInfo> list = BagItemHelper._0024pLB(_1.CityReward);
 		list.RemoveAll((ItemInfo itemInfo3) => itemInfo3.Count <= 0);
 		List<ItemInfo> eventRewards = new List<ItemInfo>();
 		_1.EventTextInfos.ForEach((HomeTravelEventTextHistoryInfo homeTravelEventTextHistoryInfo) =>
@@ -290,7 +290,7 @@ public class TravelHistoryUITask(string _1) : UITask(typeof(TravelHistoryUITask)
 			eventRewards.AddRange(homeTravelEventTextHistoryInfo.Reward);
 		});
 		eventRewards.AddRange(_1.CitySpecialReward);
-		eventRewards = BagItemHelper._0024qKB(eventRewards);
+		eventRewards = BagItemHelper._0024pLB(eventRewards);
 		eventRewards.RemoveAll((ItemInfo itemInfo3) => itemInfo3.Count <= 0);
 		int count = list.Count;
 		int count2 = eventRewards.Count;

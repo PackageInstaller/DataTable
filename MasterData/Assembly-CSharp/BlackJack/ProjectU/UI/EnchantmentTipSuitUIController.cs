@@ -80,7 +80,7 @@ public class EnchantmentTipSuitUIController : UIControllerBase
 		m_isValid = false;
 		m_bSecondEffect = false;
 		m_haveItemIds.Clear();
-		_1?._0024hhd(_1, out m_isValid, out _1, out m_haveItemIds, out m_bSecondEffect);
+		_1?._0024JLd(_1, out m_isValid, out _1, out m_haveItemIds, out m_bSecondEffect);
 		gameObject.SetActiveSafely(_1: true);
 		UpdateItem(_1);
 		UpdateSuit(_1);
@@ -138,9 +138,9 @@ public class EnchantmentTipSuitUIController : UIControllerBase
 		}
 		_1.SetActiveSafely(_1: true);
 		image.sprite = AssetUtility.GetSprite(_1.Icon);
-		text.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		image2.sprite = AssetUtility.GetSprite(_1.Icon);
-		text2.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		text2.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		image.SetActiveSafely(_1: false);
 		image2.SetActiveSafely(_1: false);
 		text.SetActiveSafely(_1: false);
@@ -150,8 +150,8 @@ public class EnchantmentTipSuitUIController : UIControllerBase
 
 	private void UpdateItem(ConfigDataJewelrySuitInfo _1)
 	{
-		m_titleText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_grayTitleText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_grayTitleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_titleItemTextGroup.SetToUIStateExtra(m_isValid ? "Normal" : "Inactivated");
 		RepeatedField<int> jewelries = _1.Jewelries;
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
@@ -167,11 +167,11 @@ public class EnchantmentTipSuitUIController : UIControllerBase
 
 	private void UpdateSuit(ConfigDataJewelrySuitInfo _1)
 	{
-		m_descText1.text = ConfigDataUtils._0024kGb(_1.Effect1NameStrKey);
+		m_descText1.text = ConfigDataUtils._0024MGb(_1.Effect1NameStrKey);
 		m_descObj1.SetActiveSafely(_1: true);
 		m_descCtrl.SetToUIStateExtra(m_isValid ? "Normal" : "Grey");
 		m_descObj2.SetActiveSafely(_1.EffectBuffId2.Count > 0);
-		m_descText2.text = ConfigDataUtils._0024kGb(_1.Effect2NameStrKey);
+		m_descText2.text = ConfigDataUtils._0024MGb(_1.Effect2NameStrKey);
 		if (_1.EffectBuffId2.Count > 0)
 		{
 			m_desc2Ctrl.SetToUIStateExtra(m_bSecondEffect ? "Normal" : "Grey");

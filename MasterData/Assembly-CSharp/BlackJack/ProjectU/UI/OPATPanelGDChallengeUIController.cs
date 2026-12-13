@@ -60,12 +60,12 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 	public override void UpdateInfo(ILBOperationalActivityBase _1)
 	{
 		base.UpdateInfo(_1);
-		int p = _1._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		ConfigDataGDTribulationChallengeInfo challengeConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeInfo(p);
-		string passKey = RankingListHelper._0024vkb(RankingListType.RankingListType_GDTribulationChallengeLS, challengeConf.JoinLevelId);
-		string rewardKey = RankingListHelper._0024vkb(RankingListType.RankingListType_GDTribulationChallengeLS2, challengeConf.JoinLevelId);
-		RankingListInfo rewardRankInfo = GameStaticVar.gamePlayer._0024BUd(rewardKey);
-		RankingListInfo passRankInfo = GameStaticVar.gamePlayer._0024BUd(passKey);
+		string passKey = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS, challengeConf.JoinLevelId);
+		string rewardKey = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS2, challengeConf.JoinLevelId);
+		RankingListInfo rewardRankInfo = GameStaticVar.gamePlayer._0024Lzd(rewardKey);
+		RankingListInfo passRankInfo = GameStaticVar.gamePlayer._0024Lzd(passKey);
 		RefreshRankList(passRankInfo);
 		RefreshRewardList(_1, rewardRankInfo?.RankCount ?? 0);
 		if (passRankInfo != null)
@@ -76,7 +76,7 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 		{
 			if (flag)
 			{
-				passRankInfo = GameStaticVar.gamePlayer._0024BUd(passKey);
+				passRankInfo = GameStaticVar.gamePlayer._0024Lzd(passKey);
 				RefreshRankList(passRankInfo);
 			}
 			if (rewardRankInfo == null)
@@ -85,7 +85,7 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 				{
 					if (flag2)
 					{
-						rewardRankInfo = GameStaticVar.gamePlayer._0024BUd(rewardKey);
+						rewardRankInfo = GameStaticVar.gamePlayer._0024Lzd(rewardKey);
 						RefreshRewardList(_1, rewardRankInfo?.RankCount ?? 0);
 					}
 				});
@@ -95,7 +95,7 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 
 	private void RefreshRankList(RankingListInfo _1)
 	{
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		m_rankItemPool.Deactive();
 		List<RankingListPlayerInfo> list = _1?.PlayerList.Take(10).ToList() ?? new List<RankingListPlayerInfo>();
 		while (list.Count < 10)
@@ -120,13 +120,13 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 
 	private void RefreshRewardList(ILBOperationalActivityBase _1, int _1)
 	{
-		int p = _1._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		m_challengeConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeInfo(p);
-		DateTime dateTime = _1._0024FCe();
+		DateTime dateTime = _1._0024RIe();
 		if (null != m_timeText)
 		{
 			DateTime dateTime2 = dateTime.AddDays(m_challengeConf.JoinDays);
-			DateTime dateTime3 = GameStaticVar.gamePlayer._0024Jpd();
+			DateTime dateTime3 = GameStaticVar.gamePlayer._0024NTd();
 			if (dateTime3 > dateTime2)
 			{
 				m_timeText.text = StringTableId.StringTableId_GDRankEndTime.GetString() + StringTableId.StringTableId_GuildBattleStageEndTip.GetString();
@@ -154,7 +154,7 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 			GDCRewardItem gDCRewardItem = m_challengeConf.Rewards.get_Item(num3);
 			OPATPanelGDChallengeRewardUIController oPATPanelGDChallengeRewardUIController = m_missionRewardPool.Allocate();
 			GDCRewardState gDCRewardState = GDCRewardState.HighLight;
-			if (!GameStaticVar.gamePlayer._0024VpD(num3 + 1, _1, out var _2))
+			if (!GameStaticVar.gamePlayer._0024LUD(num3 + 1, _1, out var _2))
 			{
 				gDCRewardState = _2 switch
 				{
@@ -179,7 +179,7 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 
 	private void OnGotoBtnClick()
 	{
-		ILBOperationalActivityBase arg = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulation);
+		ILBOperationalActivityBase arg = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulation);
 		m_onPanelItemClickCb?.Invoke(arg, null);
 	}
 

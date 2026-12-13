@@ -16,47 +16,47 @@ public class ActorBufHealBySelfAndFacilitie : ActorBufHealBySelf
 		_0024ti = configDataFacilitieInfo.CharacterID;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = _0024Ip();
 		if (num != 0)
 		{
 			_0024Si = num;
-			base._0024LFC();
+			base._0024ikC();
 		}
 	}
 
-	protected override int _0024IhC()
+	protected override int _0024fLC()
 	{
 		return m_confInfo.FuncParams.get_Item(5) * _0024Si;
 	}
 
-	protected override int _0024jhC()
+	protected override int _0024FLC()
 	{
 		return m_confInfo.FuncParams.get_Item(6) * _0024Si;
 	}
 
-	protected override int _0024JhC()
+	protected override int _0024gLC()
 	{
 		return m_confInfo.FuncParams.get_Item(7) * _0024Si;
 	}
 
-	protected override int _0024khC()
+	protected override int _0024GLC()
 	{
 		return m_confInfo.FuncParams.get_Item(8) * _0024Si;
 	}
 
-	protected override int _0024KhC()
+	protected override int _0024hLC()
 	{
 		return m_confInfo.FuncParams.get_Item(9) * _0024Si;
 	}
 
-	protected override int _0024lhC()
+	protected override int _0024HLC()
 	{
 		return m_confInfo.FuncParams.get_Item(10) * _0024Si;
 	}
 
-	protected override int _0024LhC()
+	protected override int _0024iLC()
 	{
 		return 0;
 	}
@@ -66,22 +66,22 @@ public class ActorBufHealBySelfAndFacilitie : ActorBufHealBySelf
 		int num = m_confInfo.FuncParams.get_Item(12);
 		int num2 = m_confInfo.FuncParams.get_Item(13);
 		int num3 = 0;
-		foreach (BattleActorChar item in _0024El()._0024oqC())
+		foreach (BattleActorChar item in _0024El()._0024QUC())
 		{
-			if (item == null || !item._0024oeC() || item._0024QeC() != _0024ti)
+			if (item == null || !item._0024JIC() || item._0024MIC() != _0024ti)
 			{
 				continue;
 			}
 			switch (num2)
 			{
 			case 0:
-				if (!BattleTeamTypeRelationship._0024FyA(m_owner, item))
+				if (!BattleTeamTypeRelationship._0024hyA(m_owner, item))
 				{
 					continue;
 				}
 				break;
 			case 1:
-				if (BattleTeamTypeRelationship._0024FyA(m_owner, item))
+				if (BattleTeamTypeRelationship._0024hyA(m_owner, item))
 				{
 					continue;
 				}

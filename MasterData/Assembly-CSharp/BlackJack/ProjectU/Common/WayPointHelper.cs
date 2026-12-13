@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class WayPointHelper
 {
-	public static OperationalActivityType _0024Gnb(int _1, out int _1)
+	public static OperationalActivityType _0024knb(int _1, out int _1)
 	{
 		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(_1);
 		if (configDataWayPointInfo == null)
@@ -25,6 +25,6 @@ public static class WayPointHelper
 			return OperationalActivityType.OperationalActivityType_None;
 		}
 		_1 = 0;
-		return configDataWorldMapInfo.Type._0024Fnb();
+		return configDataWorldMapInfo.Type._0024jnb();
 	}
 }

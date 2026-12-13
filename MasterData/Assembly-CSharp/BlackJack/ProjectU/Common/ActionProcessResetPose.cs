@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 public class ActionProcessResetPose : ActionProcess
 {
 	[CompilerGenerated]
-	private Grid2D _0024Uw;
+	private Grid2D _0024Xw;
 
 	public Grid2D Location
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Uw;
+			return _0024Xw;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Uw = value;
+			_0024Xw = value;
 		}
 	}
 

@@ -51,7 +51,7 @@ public class BuildingMaxLevelReminderUIController : UIControllerBase
 	public void UpdateView(ConfigDataHomeBuildingInfo _1, ConfigDataHomeBuildingLevelInfo _1)
 	{
 		m_levelIconCtrl.UpdateStatus(_1.BuildingType);
-		m_title.text = ConfigDataUtils._0024kGb(_1.BuildingNameStrKey);
+		m_title.text = ConfigDataUtils._0024MGb(_1.BuildingNameStrKey);
 		m_buildingImage.sprite = AssetUtility.GetSprite(_1.BuildingIconPath);
 		m_descPool.Deactive();
 		foreach (int item in _1.BuildingDescGroupPerLevel)

@@ -21,7 +21,7 @@ public class ActorBufAttachBufBeforeCastSkill : ActorBufAttachBuf
 	{
 	}
 
-	protected override bool _0024sFC()
+	protected override bool _0024OkC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{

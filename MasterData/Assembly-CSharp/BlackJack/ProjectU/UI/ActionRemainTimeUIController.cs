@@ -71,7 +71,7 @@ public class ActionRemainTimeUIController : UIControllerBase
 		{
 			return;
 		}
-		if (BattleHelper._0024IUb())
+		if (BattleHelper._0024nUb())
 		{
 			if (BattleStaticVar.isSpectator)
 			{
@@ -147,7 +147,7 @@ public class ActionRemainTimeUIController : UIControllerBase
 
 	private void ShowOrHideRemainTime(bool _1, bool _1 = false, bool _1 = true)
 	{
-		if (BattleHelper._0024IUb())
+		if (BattleHelper._0024nUb())
 		{
 			m_mineActionTip.SetActiveSafely(_1: false);
 			m_otherActionTip.SetActiveSafely(_1: false);

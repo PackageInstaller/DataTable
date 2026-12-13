@@ -13,13 +13,13 @@ public class GuideTriggerCustomGameGuideTrigger : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024NNb<GameFunctionType, int>(EventID.CustomGameGuideTrigger, OnTrigger);
+		Singleton<EventManager>.Instance._0024rNb<GameFunctionType, int>(EventID.CustomGameGuideTrigger, OnTrigger);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024qNb<GameFunctionType, int>(EventID.CustomGameGuideTrigger, OnTrigger);
+		Singleton<EventManager>.Instance._0024TNb<GameFunctionType, int>(EventID.CustomGameGuideTrigger, OnTrigger);
 	}
 
 	private void OnTrigger(GameFunctionType _1, int _1)

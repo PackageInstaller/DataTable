@@ -101,7 +101,7 @@ public class ArenaBattleReportUIController : UIControllerBase
 	{
 		if (_1 > 0)
 		{
-			int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaDefendRewardItemId);
+			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaDefendRewardItemId);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 			BagItem bagItem = new BagItem();
 			if (configDataItemInfo != null)
@@ -150,7 +150,7 @@ public class ArenaBattleReportUIController : UIControllerBase
 
 	private void OnReportRevengeButtonClick(ulong _1)
 	{
-		if (ArenaHelper._0024NDb())
+		if (ArenaHelper._0024pDb())
 		{
 			m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
 			{

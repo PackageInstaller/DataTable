@@ -41,7 +41,7 @@ public sealed class FestivalEnvelopeUITask(string _1) : UITask(typeof(FestivalEn
 	public static void StartUITaskWithNet()
 	{
 		List<string> list = new List<string>();
-		foreach (ReceiveWordInfo item in GameStaticVar.gamePlayer._0024BpD())
+		foreach (ReceiveWordInfo item in GameStaticVar.gamePlayer._0024RuD())
 		{
 			if (item.m_source == ReceiveWordSource.Friend)
 			{
@@ -158,7 +158,7 @@ public sealed class FestivalEnvelopeUITask(string _1) : UITask(typeof(FestivalEn
 
 	private void OnReceiveCb(UIControllerBase _1)
 	{
-		if (!m_playerContext.GamePlayer._0024YOD(out var _2))
+		if (!m_playerContext.GamePlayer._0024OuD(out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -183,7 +183,7 @@ public sealed class FestivalEnvelopeUITask(string _1) : UITask(typeof(FestivalEn
 							list.AddRange(_3);
 						}
 					}
-					Singleton<EventManager>.Instance._0024RNb(EventID.SpringFestival_RedPointUpdate);
+					Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_RedPointUpdate);
 					ShowRewardUITask.StartUITask(list, _1: false, () =>
 					{
 						FestivalWordUITask.StartUITask();

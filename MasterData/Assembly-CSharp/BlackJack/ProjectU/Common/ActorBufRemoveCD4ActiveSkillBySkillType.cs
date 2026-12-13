@@ -21,26 +21,26 @@ public class ActorBufRemoveCD4ActiveSkillBySkillType : ActorBufTriggerable, IAct
 	{
 	}
 
-	public override bool _0024UFC()
+	public override bool _0024rkC()
 	{
-		if (!base._0024UFC())
+		if (!base._0024rkC())
 		{
 			return false;
 		}
-		int num = _0024OFC();
+		int num = _0024lkC();
 		if (num == 0)
 		{
 			return false;
 		}
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			if (item._0024AoC() == m_owner._0024NCC() || !item._0024sCA().ContainsForSkillGroup((SkillGroup)_0024Fr()))
+			if (item._0024XsC() == m_owner._0024jhC() || !item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024fr()))
 			{
 				continue;
 			}
 			if (num > 0)
 			{
-				if (item._0024BoC() > 0)
+				if (item._0024YsC() > 0)
 				{
 					return true;
 				}
@@ -51,7 +51,7 @@ public class ActorBufRemoveCD4ActiveSkillBySkillType : ActorBufTriggerable, IAct
 				{
 					return true;
 				}
-				if (item._0024BoC() > 0)
+				if (item._0024YsC() > 0)
 				{
 					return true;
 				}
@@ -60,27 +60,27 @@ public class ActorBufRemoveCD4ActiveSkillBySkillType : ActorBufTriggerable, IAct
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (!this._0024fU())
+		if (!this._0024EU())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024JCC())
+		foreach (ActorSkillBase item in m_owner._0024fhC())
 		{
-			if (item._0024AoC() != m_owner._0024NCC() && item._0024sCA().ContainsForSkillGroup((SkillGroup)_0024Fr()) && (_0024OFC() >= 0 || !OnlyModifyInCdSkill || item._0024BoC() > 0))
+			if (item._0024XsC() != m_owner._0024jhC() && item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024fr()) && (_0024lkC() >= 0 || !OnlyModifyInCdSkill || item._0024YsC() > 0))
 			{
-				item._0024CoC(_0024OFC());
+				item._0024ZsC(_0024lkC());
 			}
 		}
 	}
 
-	public int _0024OFC()
+	public int _0024lkC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024Fr()
+	protected int _0024fr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

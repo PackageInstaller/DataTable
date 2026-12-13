@@ -10,11 +10,11 @@ public class ActorBufKillMe : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ActorSkillBase actorSkillBase = m_owner._0024ZeC(8053, this);
-		actorSkillBase._0024idA(SkillDamageType.SkillDamageType_KillMe);
-		actorSkillBase._0024IdA(ActorSign.ActorSign_None);
-		actorSkillBase._0024VoC(null, new List<BattleActorBase> { m_owner });
+		ActorSkillBase actorSkillBase = m_owner._0024VIC(8053, this);
+		actorSkillBase._0024FdA(SkillDamageType.SkillDamageType_KillMe);
+		actorSkillBase._0024gdA(ActorSign.ActorSign_None);
+		actorSkillBase._0024SSC(null, new List<BattleActorBase> { m_owner });
 	}
 }

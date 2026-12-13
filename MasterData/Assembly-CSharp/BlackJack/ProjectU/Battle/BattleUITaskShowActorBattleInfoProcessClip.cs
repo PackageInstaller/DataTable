@@ -12,7 +12,7 @@ public class BattleUITaskShowActorBattleInfoProcessClip : ProcessClip
 
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024tNb(EventID.CombatFlow_OnShowActorBattleInfo, actorInfo1, actorInfo2, skillId);
+		Singleton<EventManager>.Instance._0024WNb(EventID.CombatFlow_OnShowActorBattleInfo, actorInfo1, actorInfo2, skillId);
 		End();
 	}
 

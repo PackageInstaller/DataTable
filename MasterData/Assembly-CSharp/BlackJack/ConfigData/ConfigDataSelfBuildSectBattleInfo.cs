@@ -107,7 +107,7 @@ public sealed class ConfigDataSelfBuildSectBattleInfo : IMessage<ConfigDataSelfB
 		}
 	}
 
-	public string DefendWinDesc => ConfigDataUtils._0024kGb(DefendWinDescStrKey);
+	public string DefendWinDesc => ConfigDataUtils._0024MGb(DefendWinDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectBattleInfo()

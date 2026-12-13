@@ -48,7 +48,7 @@ public class FaBaoJuHuaLingJiUIController : UIControllerBase
 				itemInfo = _1.ActiveNeedItems.get_Item(0);
 				UIUtility.SetItemIcon(m_itemImg, itemInfo.ItemId, itemInfo.ItemType);
 			}
-			if (_1 != null && _1._0024WjC(_1.ID))
+			if (_1 != null && _1._0024tNC(_1.ID))
 			{
 				m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
 			}

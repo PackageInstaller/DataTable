@@ -10,9 +10,9 @@ public class HotSpringGameUtil
 {
 	public static void UpdateRedPoint(bool _1 = false)
 	{
-		if (GameStaticVar.gamePlayer._0024BxD() == null)
+		if (GameStaticVar.gamePlayer._0024tce() == null)
 		{
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame, 0);
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame, 0);
 			return;
 		}
 		UpdateFeelingRewardRedMark();
@@ -24,25 +24,25 @@ public class HotSpringGameUtil
 			foreach (KeyValuePair<int, ConfigDataHotSpringLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHotSpringLevelInfo())
 			{
 				int key = item.Key;
-				if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_HotSpring, key, out var _2))
+				if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_HotSpring, key, out var _2))
 				{
 					if (_1 && _2 > 0)
 					{
-						GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_HotSpring, key);
-						GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_HotSpring, key, 0);
+						GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_HotSpring, key);
+						GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_HotSpring, key, 0);
 					}
 				}
-				else if (festivalInfo._0024gde() >= item.Value.SpringFestivalLevel)
+				else if (festivalInfo._0024sje() >= item.Value.SpringFestivalLevel)
 				{
-					GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_HotSpring, key, 1);
+					GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_HotSpring, key, 1);
 				}
-				GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_HotSpring, key, out _2);
+				GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_HotSpring, key, out _2);
 				num += _2;
 			}
 		}
-		num += Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_FeelingReward);
-		num += Singleton<RedPointSystem>.Instance._0024Mpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_Achievement);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame, num);
+		num += Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_FeelingReward);
+		num += Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_Achievement);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame, num);
 	}
 
 	private static void UpdateFeelingRewardRedMark()
@@ -52,13 +52,13 @@ public class HotSpringGameUtil
 		{
 			for (int i = 0; i < value.FeelingRewards.Count; i++)
 			{
-				if (GameStaticVar.gamePlayer._0024DxD(value.ID, i, out var _))
+				if (GameStaticVar.gamePlayer._0024vce(value.ID, i, out var _))
 				{
 					num++;
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_FeelingReward, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_FeelingReward, num);
 	}
 
 	private static void UpdateAchievementRedMark()
@@ -76,15 +76,15 @@ public class HotSpringGameUtil
 		{
 			num++;
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_Achievement, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_HotSpringGame_Achievement, num);
 	}
 
 	private static bool HasUnCompleteMission(MissionType _1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		foreach (ILBGamePlayerProcessingMissionBase item in gamePlayer._0024TRD(_1))
+		foreach (ILBGamePlayerProcessingMissionBase item in gamePlayer._0024lxD(_1))
 		{
-			if (!gamePlayer._0024ZRD(item._0024FBe().ID))
+			if (!gamePlayer._0024rxD(item._0024RHe().ID))
 			{
 				return true;
 			}
@@ -94,7 +94,7 @@ public class HotSpringGameUtil
 
 	public static int HardestLevelIdCanPlay()
 	{
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024BxD();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
 		if (configDataHotSpringGameInfo == null)
 		{
 			Debug.LogError("没有找到当前活动对应的游戏配置数据");
@@ -102,7 +102,7 @@ public class HotSpringGameUtil
 		}
 		for (int num = configDataHotSpringGameInfo.LevelList.Count - 1; num >= 0; num--)
 		{
-			if (GameStaticVar.gamePlayer._0024cxD(configDataHotSpringGameInfo.LevelList.get_Item(num), out var _))
+			if (GameStaticVar.gamePlayer._0024Tce(configDataHotSpringGameInfo.LevelList.get_Item(num), out var _))
 			{
 				return configDataHotSpringGameInfo.LevelList.get_Item(num);
 			}

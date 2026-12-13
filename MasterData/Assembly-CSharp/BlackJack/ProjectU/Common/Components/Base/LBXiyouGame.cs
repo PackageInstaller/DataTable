@@ -5,76 +5,76 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBXiyouGame : IEventListener<XiyouEvent>
 {
-	private XiyouGameInfo _0024oob;
+	private XiyouGameInfo _0024Krb;
 
-	private IXiyouGameEnv _0024Oob;
+	private IXiyouGameEnv _0024lrb;
 
-	private readonly List<LBXiyouRelic> _0024pob = new List<LBXiyouRelic>();
+	private readonly List<LBXiyouRelic> _0024Lrb = new List<LBXiyouRelic>();
 
 	public LBXiyouGame(XiyouGameInfo _1, IXiyouGameEnv _1)
 	{
-		_0024oob = _1;
-		_0024Oob = _1;
-		_0024cNc();
+		_0024Krb = _1;
+		_0024lrb = _1;
+		_0024urc();
 	}
 
-	protected void _0024cNc()
+	protected void _0024urc()
 	{
-		foreach (XiyouRelicInfo relicInfo in _0024oob.RelicInfos)
+		foreach (XiyouRelicInfo relicInfo in _0024Krb.RelicInfos)
 		{
-			_0024fNc(relicInfo);
+			_0024xrc(relicInfo);
 		}
-		_0024Oob._0024fke(this);
+		_0024lrb._0024zqe(this);
 	}
 
-	public void _0024CNc(XiyouRelicInfo _1)
+	public void _0024Urc(XiyouRelicInfo _1)
 	{
-		if (_1._0024onb() != null)
+		if (_1._0024Rnb() != null)
 		{
-			LBXiyouRelic lBXiyouRelic = _0024fNc(_1);
-			if (lBXiyouRelic._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_TriggerEffectImm)
+			LBXiyouRelic lBXiyouRelic = _0024xrc(_1);
+			if (lBXiyouRelic._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_TriggerEffectImm)
 			{
-				(lBXiyouRelic as LBXiyouRelicTriggerEffectImm)._0024Xnc();
+				(lBXiyouRelic as LBXiyouRelicTriggerEffectImm)._0024Prc();
 			}
-			else if (lBXiyouRelic._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_FixHpMax)
+			else if (lBXiyouRelic._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_FixHpMax)
 			{
-				_0024Oob._0024Rke(lBXiyouRelic._0024Qnc().P1);
+				_0024lrb._0024LQe(lBXiyouRelic._0024Irc().P1);
 			}
 		}
 	}
 
-	public LBXiyouRelic _0024dNc(ulong _1)
+	public LBXiyouRelic _0024vrc(ulong _1)
 	{
 		LBXiyouRelic result = null;
-		int num = _0024FNc(_1);
+		int num = _0024Xrc(_1);
 		if (num >= 0)
 		{
-			result = _0024pob.get_Item(num);
-			_0024pob.RemoveAt(num);
+			result = _0024Lrb.get_Item(num);
+			_0024Lrb.RemoveAt(num);
 		}
 		return result;
 	}
 
-	public LBXiyouRelic _0024DNc(ulong _1)
+	public LBXiyouRelic _0024Vrc(ulong _1)
 	{
-		int num = _0024FNc(_1);
+		int num = _0024Xrc(_1);
 		if (num >= 0)
 		{
-			return _0024pob.get_Item(num);
+			return _0024Lrb.get_Item(num);
 		}
 		return null;
 	}
 
-	public List<LBXiyouRelic> _0024eNc()
+	public List<LBXiyouRelic> _0024wrc()
 	{
-		return _0024pob;
+		return _0024Lrb;
 	}
 
-	public LBXiyouRelic _0024ENc(XiyouRelicsFuncType _1)
+	public LBXiyouRelic _0024Wrc(XiyouRelicsFuncType _1)
 	{
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == _1)
+			if (item._0024krc() == _1)
 			{
 				return item;
 			}
@@ -82,29 +82,29 @@ public class LBXiyouGame : IEventListener<XiyouEvent>
 		return null;
 	}
 
-	public void _0024jdd(XiyouEvent _1)
+	public void _0024lHd(XiyouEvent _1)
 	{
-		foreach (LBXiyouRelic item in new List<LBXiyouRelic>(_0024pob))
+		foreach (LBXiyouRelic item in new List<LBXiyouRelic>(_0024Lrb))
 		{
 			if (item is IEventListener<XiyouEvent> eventListener)
 			{
-				eventListener._0024jdd(_1);
+				eventListener._0024lHd(_1);
 			}
 		}
 	}
 
-	private LBXiyouRelic _0024fNc(XiyouRelicInfo _1)
+	private LBXiyouRelic _0024xrc(XiyouRelicInfo _1)
 	{
-		LBXiyouRelic lBXiyouRelic = XiyouRelicFactory._0024Pnc(_1, _0024Oob);
-		_0024pob.Add(lBXiyouRelic);
+		LBXiyouRelic lBXiyouRelic = XiyouRelicFactory._0024Hrc(_1, _0024lrb);
+		_0024Lrb.Add(lBXiyouRelic);
 		return lBXiyouRelic;
 	}
 
-	private int _0024FNc(ulong _1)
+	private int _0024Xrc(ulong _1)
 	{
-		for (int i = 0; i < _0024pob.Count; i++)
+		for (int i = 0; i < _0024Lrb.Count; i++)
 		{
-			if (_0024pob.get_Item(i)._0024Rnc() == _1)
+			if (_0024Lrb.get_Item(i)._0024Jrc() == _1)
 			{
 				return i;
 			}
@@ -112,11 +112,11 @@ public class LBXiyouGame : IEventListener<XiyouEvent>
 		return -1;
 	}
 
-	public bool _0024gNc()
+	public bool _0024yrc()
 	{
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_LuckyOpenCardPackage && item is LBXiyouRelicLuckyOpenCardPackage lBXiyouRelicLuckyOpenCardPackage && lBXiyouRelicLuckyOpenCardPackage._0024Snc())
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_LuckyOpenCardPackage && item is LBXiyouRelicLuckyOpenCardPackage lBXiyouRelicLuckyOpenCardPackage && lBXiyouRelicLuckyOpenCardPackage._0024Krc())
 			{
 				return true;
 			}
@@ -124,22 +124,22 @@ public class LBXiyouGame : IEventListener<XiyouEvent>
 		return false;
 	}
 
-	public IEnumerable<int> _0024GNc()
+	public IEnumerable<int> _0024Yrc()
 	{
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_UnlockStoreBuyPermissionForCardPack)
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_UnlockStoreBuyPermissionForCardPack)
 			{
-				yield return item._0024Qnc().P1;
+				yield return item._0024Irc().P1;
 			}
 		}
 	}
 
-	public bool _0024hNc()
+	public bool _0024zrc()
 	{
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_CardPackCoinReplaceGold)
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_CardPackCoinReplaceGold)
 			{
 				return true;
 			}
@@ -147,66 +147,66 @@ public class LBXiyouGame : IEventListener<XiyouEvent>
 		return false;
 	}
 
-	public int _0024HNc()
+	public int _0024Zrc()
 	{
 		int num = 0;
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_LuckyOpenProbabilityFix)
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_LuckyOpenProbabilityFix)
 			{
-				num += item._0024Qnc().P1;
+				num += item._0024Irc().P1;
 			}
 		}
 		return num;
 	}
 
-	public int _0024iNc()
+	public int _0024aRc()
 	{
 		int num = 0;
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_ShopItemPriceFix)
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_ShopItemPriceFix)
 			{
-				num += item._0024Qnc().P1;
+				num += item._0024Irc().P1;
 			}
 		}
 		return num;
 	}
 
-	public int _0024INc()
+	public int _0024ARc()
 	{
 		int num = 0;
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_GoldGetFix)
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_GoldGetFix)
 			{
-				num += item._0024Qnc().P1;
+				num += item._0024Irc().P1;
 			}
 		}
 		return num;
 	}
 
-	public int _0024jNc()
+	public int _0024bRc()
 	{
 		int num = 0;
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_MonsterRefinerRecoverFix)
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_MonsterRefinerRecoverFix)
 			{
-				num += item._0024Qnc().P1;
+				num += item._0024Irc().P1;
 			}
 		}
 		return num;
 	}
 
-	public void _0024JNc(ref List<int> _1, ref List<int> _1)
+	public void _0024BRc(ref List<int> _1, ref List<int> _1)
 	{
-		foreach (LBXiyouRelic item in _0024pob)
+		foreach (LBXiyouRelic item in _0024Lrb)
 		{
-			if (item._0024snc() == XiyouRelicsFuncType.XiyouRelicsFuncType_AddBattleAssist)
+			if (item._0024krc() == XiyouRelicsFuncType.XiyouRelicsFuncType_AddBattleAssist)
 			{
-				int p = item._0024Qnc().P1;
-				int p2 = item._0024Qnc().P2;
+				int p = item._0024Irc().P1;
+				int p2 = item._0024Irc().P2;
 				if (p2 == 0 || p2 == 2)
 				{
 					_1.Add(p);

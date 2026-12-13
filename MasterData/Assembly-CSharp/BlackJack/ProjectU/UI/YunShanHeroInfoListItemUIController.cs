@@ -85,10 +85,10 @@ public class YunShanHeroInfoListItemUIController : UIControllerBase
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_data.charId);
 			if (configDataCharacterInfo != null)
 			{
-				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_data.actor._0024ReC()));
+				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_data.actor._0024NIC()));
 				m_heroNameTxt.text = configDataCharacterInfo.Name;
 			}
-			SetBg(m_data.actor._0024gbC());
+			SetBg(m_data.actor._0024cFC());
 		}
 	}
 

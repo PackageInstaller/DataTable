@@ -13,13 +13,13 @@ public class ClimbTowerDataSection : ClimbTowerDataSectionBase, IClientDataSecti
 		ClimbTowerDataSectionNtf climbTowerDataSectionNtf = _1 as ClimbTowerDataSectionNtf;
 		foreach (ProClimbTowerSingleGameInfo gameInfo in climbTowerDataSectionNtf.GameInfos)
 		{
-			m_climbTowerSingleGameInfos.Add(PBTransformer._0024Oyb(gameInfo));
+			m_climbTowerSingleGameInfos.Add(PBTransformer._0024uyb(gameInfo));
 		}
 		foreach (ProClimbTowerGlobalGameInfo globalGameInfo in climbTowerDataSectionNtf.GlobalGameInfos)
 		{
-			m_climbTowerGlobalGameInfo.Add(PBTransformer._0024Wyb(globalGameInfo));
+			m_climbTowerGlobalGameInfo.Add(PBTransformer._0024cYb(globalGameInfo));
 		}
 		m_climbTowerActivityId = climbTowerDataSectionNtf.ClimbTowerActivityId;
-		m_talentInfo = PBTransformer._0024Xyb(climbTowerDataSectionNtf.TalentInfo);
+		m_talentInfo = PBTransformer._0024dYb(climbTowerDataSectionNtf.TalentInfo);
 	}
 }

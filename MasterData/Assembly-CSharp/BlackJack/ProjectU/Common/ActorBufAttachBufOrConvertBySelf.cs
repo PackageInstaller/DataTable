@@ -9,9 +9,9 @@ public class ActorBufAttachBufOrConvertBySelf : ActorBufAttachBufOrConvert
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024xk(), _0024qFC(), _0024QFC());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024xk(), _0024MkC(), _0024nkC());
 	}
 
 	private int _0024xk()

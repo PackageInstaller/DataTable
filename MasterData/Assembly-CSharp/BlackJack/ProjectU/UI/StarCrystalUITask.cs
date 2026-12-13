@@ -190,13 +190,13 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -247,12 +247,12 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			return;
 		}
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(m_charId);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
 		if (staticActor == null)
 		{
 			return;
 		}
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024giD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_mainCtrl.m_curbagItem.m_itemId);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_mainCtrl.m_curbagItem.m_itemId);
 		if (configDataStarCrystalCondense == null)
 		{
 			return;
@@ -262,9 +262,9 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.StarCrystalShine))
 			{
-				if ((float)staticActor._0024vHd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
+				if ((float)staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
 				{
-					MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
+					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
 					{
 						Intensify(_1: false);
 					}, () =>
@@ -272,7 +272,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 					}, (bool flag) =>
 					{
 						MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.StarCrystalShine, !flag);
-					}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+					}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 				}
 				else
 				{
@@ -285,24 +285,24 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 			}
 			return;
 		}
-		if (staticActor._0024vHd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + m_mainCtrl.GetBatchTotalSparkleAdd() < 100)
+		if (staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + m_mainCtrl.GetBatchTotalSparkleAdd() < 100)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarCrystalSparkleMaterialNotEnough));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalSparkleMaterialNotEnough));
 			return;
 		}
 		int batchTotalGoldCost = m_mainCtrl.GetBatchTotalGoldCost();
-		if (PlayerContext.GamePlayer._0024BeD(CurrencyType.CurrencyType_Gold) < batchTotalGoldCost)
+		if (PlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) < batchTotalGoldCost)
 		{
 			TipWindowUITask.ShowTipWindow(2007, TipWindowUITask.TipType.Normal);
 		}
 		else if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.StarCrystalBatchShine))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarCrystalWarningBatchShine), SendIntensifyBatchedReq, () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalWarningBatchShine), SendIntensifyBatchedReq, () =>
 			{
 			}, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.StarCrystalBatchShine, !flag);
-			}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 		}
 		else
 		{
@@ -317,7 +317,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			return false;
 		}
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024giD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
 		if (configDataStarCrystalCondense != null && configDataStarCrystalCondense.NeedItems.Count > 0)
 		{
 			List<ItemInfo> list = new List<ItemInfo>();
@@ -333,7 +333,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 			}
 			foreach (ItemInfo item in list)
 			{
-				if (!PlayerContext.GamePlayer._0024UcD(item))
+				if (!PlayerContext.GamePlayer._0024thD(item))
 				{
 					if (item.ItemType == ItemType.ItemType_Currency)
 					{
@@ -357,21 +357,21 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		{
 			return;
 		}
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(m_charId);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
 		if (staticActor == null || !CheckCost())
 		{
 			return;
 		}
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024giD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, configDataDivineWeaponEnhanceUnitInfo.SlotType, m_curConsumeItemId);
 		if (configDataStarCrystalCondense == null)
 		{
 			return;
 		}
 		if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.StarCrystalShine))
 		{
-			if ((float)staticActor._0024vHd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
+			if ((float)staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType) + (float)configDataStarCrystalCondense.SparkleAdd >= 100f)
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarCrystalWarningShining), () =>
 				{
 					IntensifyContinueReq();
 				}, () =>
@@ -379,7 +379,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 				}, (bool flag) =>
 				{
 					MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.StarCrystalShine, !flag);
-				}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 			}
 			else
 			{
@@ -402,10 +402,10 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 				if (starCrystalUpAbandonNetTask2.Result != 0)
 				{
 					TipWindowUITask.ShowTipWindow(starCrystalUpAbandonNetTask2.Result, TipWindowUITask.TipType.Normal);
-					IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(m_charId);
+					IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
 					if (staticActor != null)
 					{
-						int num = staticActor._0024uHd(m_unitInfoId);
+						int num = staticActor._0024Wmd(m_unitInfoId);
 						ShowRes(num, true, true);
 					}
 				}
@@ -421,7 +421,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	public void Intensify(bool _1)
 	{
 		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024EiD(m_charId, m_unitInfoId, m_curConsumeItemId, out _2))
+		if (!PlayerContext.GamePlayer._0024UnD(m_charId, m_unitInfoId, m_curConsumeItemId, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -436,10 +436,10 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 					TipWindowUITask.ShowTipWindow(starCrystalUpReqNetTask2.Result, TipWindowUITask.TipType.Normal);
 					if (_1)
 					{
-						IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(m_charId);
+						IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
 						if (staticActor != null)
 						{
-							int num = staticActor._0024uHd(m_unitInfoId);
+							int num = staticActor._0024Wmd(m_unitInfoId);
 							ShowRes(num, _1);
 						}
 					}
@@ -447,7 +447,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 				else
 				{
 					m_mainCtrl.UpdateView(m_charId, m_unitInfoId);
-					if (PlayerContext.GamePlayer._0024ahD(m_charId) != null)
+					if (PlayerContext.GamePlayer._0024qmD(m_charId) != null)
 					{
 						ShowRes(starCrystalUpReqNetTask2.m_randomCrystalID, !_1);
 					}
@@ -459,7 +459,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 
 	private void SendIntensifyBatchedReq()
 	{
-		BagItem bagItem = ((m_mainCtrl.m_curbagItem != null) ? PlayerContext.GamePlayer._0024KcD<BagItem>(ItemType.ItemType_Material, m_mainCtrl.m_curbagItem.m_itemId) : null);
+		BagItem bagItem = ((m_mainCtrl.m_curbagItem != null) ? PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, m_mainCtrl.m_curbagItem.m_itemId) : null);
 		if (m_mainCtrl.m_curbagItem == null || bagItem == null || bagItem.m_count <= 0)
 		{
 			TipWindowUITask.ShowTipWindow(3002, TipWindowUITask.TipType.Normal);
@@ -469,7 +469,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 		List<BagItem> list = new List<BagItem>(2);
 		m_mainCtrl.GetLowLevelMaterialUseNum(list);
 		int  = 0;
-		if (!PlayerContext.GamePlayer._0024fiD(m_charId, m_unitInfoId, m_curConsumeItemId, list, out ))
+		if (!PlayerContext.GamePlayer._0024vnD(m_charId, m_unitInfoId, m_curConsumeItemId, list, out ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			m_mainCtrl.UpdateView(m_charId, m_unitInfoId);
@@ -611,10 +611,10 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 			m_mainCtrl.CleanCache();
 		}
 		m_mainCtrl.UpdateView(m_charId, m_unitInfoId);
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024ahD(m_charId);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(m_charId);
 		if (staticActor != null)
 		{
-			int num = staticActor._0024uHd(m_unitInfoId);
+			int num = staticActor._0024Wmd(m_unitInfoId);
 			ShowRes(num, true, true);
 		}
 	}
@@ -623,7 +623,7 @@ public sealed class StarCrystalUITask(string _1) : UITask(typeof(StarCrystalUITa
 	{
 		if (_1 > 0)
 		{
-			if (PlayerContext.GamePlayer._0024ahD(m_charId) == null)
+			if (PlayerContext.GamePlayer._0024qmD(m_charId) == null)
 			{
 				return;
 			}

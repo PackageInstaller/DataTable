@@ -27,7 +27,7 @@ public class ActorBufFixBufOnBufAttach : ActorBufBase, IActorBufTriggerableWhenA
 		ActorBufBase actorBufBase2 = _1;
 		if (_0024bp() != 0)
 		{
-			DebugUtility._0024Odb("ActorBufFixBufOnBufAttach ChangeBufRank bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
+			DebugUtility._0024qdb("ActorBufFixBufOnBufAttach ChangeBufRank bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
 			actorBufBase2 = _0024ZO(actorBufBase2);
 		}
 		if (actorBufBase2 == null)
@@ -37,15 +37,15 @@ public class ActorBufFixBufOnBufAttach : ActorBufBase, IActorBufTriggerableWhenA
 		int num = _0024Bp();
 		if (num != 0)
 		{
-			DebugUtility._0024Odb("ActorBufFixBufOnBufAttach ChangeLifeTime bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
+			DebugUtility._0024qdb("ActorBufFixBufOnBufAttach ChangeLifeTime bufId:{0} owner={1}", actorBufBase2._0024wK(), m_confInfo.ID);
 			if (num > 0)
 			{
-				actorBufBase2._0024egC(num);
+				actorBufBase2._0024AKC(num);
 			}
 			else
 			{
 				actorBufBase2._0024Gl(-num);
-				m_owner._0024tcC(actorBufBase2, _1: false);
+				m_owner._0024OGC(actorBufBase2, _1: false);
 			}
 		}
 		_0024Ri = false;
@@ -53,7 +53,7 @@ public class ActorBufFixBufOnBufAttach : ActorBufBase, IActorBufTriggerableWhenA
 
 	private ActorBufBase _0024ZO(ActorBufBase _1)
 	{
-		if (m_owner._0024TBC(_1._0024WK()) == null)
+		if (m_owner._0024pgC(_1._0024WK()) == null)
 		{
 			return _1;
 		}
@@ -62,9 +62,9 @@ public class ActorBufFixBufOnBufAttach : ActorBufBase, IActorBufTriggerableWhenA
 		{
 			return _1;
 		}
-		m_owner._0024JcC(_1);
-		m_owner._0024jcC(num, _1._0024xK(), _1._0024Fl(), _1.SrcType, _1._0024bl(), _1._0024Bl(), _1._0024cl(), _1._0024Cl(), _1._0024Zl());
-		return m_owner._0024QBC(num);
+		m_owner._0024fGC(_1);
+		m_owner._0024EGC(num, _1._0024xK(), _1._0024Fl(), _1.SrcType, _1._0024bl(), _1._0024Bl(), _1._0024cl(), _1._0024Cl(), _1._0024Zl());
+		return m_owner._0024mgC(num);
 	}
 
 	private List<BufCategory> _0024ap()
@@ -92,15 +92,15 @@ public class ActorBufFixBufOnBufAttach : ActorBufBase, IActorBufTriggerableWhenA
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	public void _0024xFC(ActorBufBase _1)
+	public void _0024TkC(ActorBufBase _1)
 	{
-		if (_0024CgC())
+		if (_0024zkC())
 		{
 			_0024zO(_1);
 		}
 	}
 
-	public int _0024XFC()
+	public int _0024ukC()
 	{
 		return 0;
 	}

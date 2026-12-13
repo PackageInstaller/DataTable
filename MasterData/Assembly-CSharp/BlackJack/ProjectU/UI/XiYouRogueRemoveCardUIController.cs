@@ -136,10 +136,10 @@ public class XiYouRogueRemoveCardUIController : UIControllerBase
 		m_maxSelectCount = _1;
 		m_showOwnedCount = _1;
 		m_useTimesText.SetTextSafely(_1);
-		bool flag = !SouShenUIUtility.IsRefinerHasSpellEffect(_1._0024nLb());
+		bool flag = !SouShenUIUtility.IsRefinerHasSpellEffect(_1._0024QLb());
 		m_costGroup.SetActiveSafely(!flag);
 		m_passiveGroup.SetActiveSafely(flag);
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1._0024nLb());
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1._0024QLb());
 		int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
 		m_heroImg.SetSpriteSafely(UIUtility.GetHeadIconWithSkin(num, _1: false));
 		m_heroName.SetTextSafely(configDataSouShenMonsterRefinerInfo.Name);

@@ -13,10 +13,10 @@ public class BattleActorSouShenPlayerCharacter : BattleActorSouShenCharacterBase
 	{
 	}
 
-	protected override void _0024iaC()
+	protected override void _0024DEC()
 	{
-		base._0024iaC();
-		ConfigDataCharacterTopLvFixInfo configDataCharacterTopLvFixInfo = ConfigDataLoader.Instance.GetConfigDataCharacterTopLvFixInfo(_0024UbC());
+		base._0024DEC();
+		ConfigDataCharacterTopLvFixInfo configDataCharacterTopLvFixInfo = ConfigDataLoader.Instance.GetConfigDataCharacterTopLvFixInfo(_0024QFC());
 		if (configDataCharacterTopLvFixInfo != null && configDataCharacterTopLvFixInfo.FixPropertyGroupId > 0)
 		{
 			m_compTopLevelPropsFix = new CommonActorTopLevelPropsFix(this, configDataCharacterTopLvFixInfo.FixPropertyGroupId);
@@ -26,28 +26,28 @@ public class BattleActorSouShenPlayerCharacter : BattleActorSouShenCharacterBase
 		m_compList.Add(m_compCharacterCostFix);
 	}
 
-	protected override void _0024OPC()
+	protected override void _0024muC()
 	{
 		if (m_instanceCardInfo != null)
 		{
-			_0024whA();
-			int num = m_instanceCardInfo._0024QLA();
-			_0024IHA(num);
+			_0024thA();
+			int num = m_instanceCardInfo._0024vLA();
+			_0024FHA(num);
 		}
 	}
 
-	protected override bool _0024pPC()
+	protected override bool _0024MuC()
 	{
-		if (m_instanceCardInfo._0024QLA() >= ConfigDataSouShenCardGameRuleInfo.Instance.FirstTurnActionCost)
+		if (m_instanceCardInfo._0024vLA() >= ConfigDataSouShenCardGameRuleInfo.Instance.FirstTurnActionCost)
 		{
 			return true;
 		}
-		return base._0024pPC();
+		return base._0024MuC();
 	}
 
-	public void _0024IHA(int _1)
+	public void _0024FHA(int _1)
 	{
-		m_compCharacterCostFix._0024Ov(_1);
-		_0024vAC();
+		m_compCharacterCostFix._0024ov(_1);
+		_0024rfC();
 	}
 }

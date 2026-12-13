@@ -13,7 +13,7 @@ public class WayPointInfo
 	public List<int> m_completeEvents = new List<int>();
 
 	[CompilerGenerated]
-	private ConfigDataWayPointInfo _0024MuA;
+	private ConfigDataWayPointInfo _0024DwA;
 
 	public bool m_needReUpdateState;
 
@@ -24,12 +24,12 @@ public class WayPointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MuA;
+			return _0024DwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MuA = value;
+			_0024DwA = value;
 		}
 	}
 

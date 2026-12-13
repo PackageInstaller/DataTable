@@ -52,7 +52,7 @@ public class PlayerCardHeroSettingItemUI : UIControllerBase
 
 	public void RefreshShowUIBySwitchSetting()
 	{
-		bool isShow = GameStaticVar.gamePlayer._0024ZeD(m_characterShowSwitchType);
+		bool isShow = GameStaticVar.gamePlayer._0024yjD(m_characterShowSwitchType);
 		SetIsShow(isShow);
 	}
 }

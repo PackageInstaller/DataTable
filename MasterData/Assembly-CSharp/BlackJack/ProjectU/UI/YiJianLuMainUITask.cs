@@ -205,7 +205,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		m_levelGraphUICtrl = m_uiCtrlArray[1] as YiJianLuLevelGraphUICtrl;
 		m_levelGraphUICtrl.EventOnNodeViewClicked += OnLevelNodeViewClicked;
 		m_levelGraphUICtrl.Init(m_levelNodeManager);
-		m_playerContext.GamePlayer._0024iJd(OnEnergyChanged);
+		m_playerContext.GamePlayer._0024lod(OnEnergyChanged);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -215,7 +215,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		{
 			m_levelGraphUICtrl.EventOnNodeViewClicked -= OnLevelNodeViewClicked;
 		}
-		m_playerContext.GamePlayer._0024IJd(OnEnergyChanged);
+		m_playerContext.GamePlayer._0024Lod(OnEnergyChanged);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -265,7 +265,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		m_timeTicker -= Time.unscaledDeltaTime;
 		if (m_timeTicker < 0.0001f)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
 			if (iLBOperationalActivityBase != null)
 			{
 				m_activityInfo = iLBOperationalActivityBase;
@@ -329,7 +329,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		{
 			OnChapterSelect = OnChapterSelect
 		});
-		YiJianLuHelper.CheckActivity((m_activityInfo != null) ? m_activityInfo._0024dCe() : 0);
+		YiJianLuHelper.CheckActivity((m_activityInfo != null) ? m_activityInfo._0024pIe() : 0);
 		RefreshWeekGuide(_1: false);
 	}
 
@@ -376,7 +376,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 			return;
 		}
 		int iD = m_selectLevelInfo.ID;
-		bool flag = m_playerContext.GamePlayer._0024XwD(iD, out var _2);
+		bool flag = m_playerContext.GamePlayer._0024pBe(iD, out var _2);
 		Log($"Start level {iD} {m_selectLevelInfo.Name}, code {_2}");
 		if (!flag)
 		{
@@ -470,7 +470,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 			FillLevelNodeManager(null, _1);
 			return;
 		}
-		m_chapterId = m_playerContext.GamePlayer._0024aWD();
+		m_chapterId = m_playerContext.GamePlayer._0024RBe();
 		Log($"Load chapter {m_chapterId}");
 		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(m_chapterId);
 		if (configDataSwordCompetitionChapterInfo == null || !configDataSwordCompetitionChapterInfo.IsOpened || !YiJianLuHelper.IsChapterUnlock(configDataSwordCompetitionChapterInfo))
@@ -583,7 +583,7 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, battleSceneId))
 		{
 			int num = ((!YiJianLuHelper.IsLevelCompleted(_1)) ? battleInfo.FirstEnergySuccess : battleInfo.EnergySuccess);
-			if (!m_playerContext.GamePlayer._0024bDD(num))
+			if (!m_playerContext.GamePlayer._0024ZiD(num))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -630,13 +630,13 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 	public void RefreshAllRedPoints()
 	{
 		RefreshBookAchievementRedPoint();
-		m_uiCtrl.m_storeRedMark.SetActiveSafely(m_activityInfo != null && StrangeMazeUtil.HasExchangeNewGood(m_activityInfo._0024dCe()));
+		m_uiCtrl.m_storeRedMark.SetActiveSafely(m_activityInfo != null && StrangeMazeUtil.HasExchangeNewGood(m_activityInfo._0024pIe()));
 	}
 
 	public void RefreshBookAchievementRedPoint()
 	{
 		bool flag = YiJianLuHelper.HasYiJianLuBookAchievementRedPoint();
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_YIJIANLU_BOOK, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_YIJIANLU_BOOK, flag ? 1 : 0);
 		m_uiCtrl.m_redPointBook.SetActiveSafely(flag);
 	}
 
@@ -649,6 +649,6 @@ public class YiJianLuMainUITask(string _1) : UITask(typeof(YiJianLuMainUITask).N
 
 	private void RefreshWeekGuide(bool _1)
 	{
-		m_uiCtrl.m_weekGuideRoot.SetActiveSafely(_1 && !YiJianLuHelper.IsActivityCheck((m_activityInfo != null) ? m_activityInfo._0024dCe() : 0));
+		m_uiCtrl.m_weekGuideRoot.SetActiveSafely(_1 && !YiJianLuHelper.IsActivityCheck((m_activityInfo != null) ? m_activityInfo._0024pIe() : 0));
 	}
 }

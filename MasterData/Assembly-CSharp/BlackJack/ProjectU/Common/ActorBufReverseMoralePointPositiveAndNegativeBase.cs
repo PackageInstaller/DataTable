@@ -9,10 +9,10 @@ public abstract class ActorBufReverseMoralePointPositiveAndNegativeBase : ActorB
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		IBattleActorEnv battleActorEnv = _0024El();
-		int num = battleActorEnv._0024yZC();
-		battleActorEnv._0024aad(-num);
+		int num = battleActorEnv._0024aEd();
+		battleActorEnv._0024cEd(-num);
 	}
 }

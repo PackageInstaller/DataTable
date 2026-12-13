@@ -6,16 +6,16 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefenceInfo4Export
 {
 	[CompilerGenerated]
-	private int _0024wPA;
+	private int _0024GQA;
 
 	[CompilerGenerated]
-	private int _0024WPA;
+	private int _0024hQA;
 
 	[CompilerGenerated]
-	private int _0024xPA;
+	private int _0024HQA;
 
 	[CompilerGenerated]
-	private int _0024XPA;
+	private int _0024iQA;
 
 	public List<SBSectDenfenseCharInfo4Export> CharExportInfos = new List<SBSectDenfenseCharInfo4Export>();
 
@@ -26,12 +26,12 @@ public class SBSectDefenceInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024wPA;
+			return _0024GQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wPA = value;
+			_0024GQA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class SBSectDefenceInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024WPA;
+			return _0024hQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WPA = value;
+			_0024hQA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class SBSectDefenceInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024xPA;
+			return _0024HQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xPA = value;
+			_0024HQA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class SBSectDefenceInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024XPA;
+			return _0024iQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XPA = value;
+			_0024iQA = value;
 		}
 	}
 }

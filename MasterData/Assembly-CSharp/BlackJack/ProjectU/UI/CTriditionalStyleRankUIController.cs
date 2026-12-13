@@ -56,8 +56,8 @@ public class CTriditionalStyleRankUIController : AbyssChallengeRankingListUICont
 
 	public void ShowUI(int _1)
 	{
-		string text = RankingListHelper._0024vkb(RankingListType.RankingListType_CTriditionalStyleInfinityDamage, _1);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CTriditionalStyleInfinityDamage, _1);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		ShowRankingList(m_rankingListInfo);
 		m_mainState.SetToUIStateExtra("Open");
 	}

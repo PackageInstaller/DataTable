@@ -68,18 +68,18 @@ public sealed class CampDiaryCharInfoUIController : UIControllerBase
 
 	public void ShowView()
 	{
-		int num = m_playerContext.GamePlayer._0024VgD();
-		int num2 = m_playerContext.GamePlayer._0024WgD();
+		int num = m_playerContext.GamePlayer._0024ulD();
+		int num2 = m_playerContext.GamePlayer._0024vlD();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip);
 		m_levelText.text = string.Format(format, num);
-		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(m_playerContext.GamePlayer._0024ydD());
+		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(m_playerContext.GamePlayer._0024WiD());
 		m_heroIcon.sprite = AssetUtility.GetSprite(playerSmallHeadIconImageName);
 		float num3 = 0f;
 		if (configDataPlayerCampLevelInfo != null)
 		{
 			num3 = (float)num2 / (float)configDataPlayerCampLevelInfo.Exp;
-			m_evaluateText.text = ConfigDataUtils._0024kGb(configDataPlayerCampLevelInfo.NameStrKey);
+			m_evaluateText.text = ConfigDataUtils._0024MGb(configDataPlayerCampLevelInfo.NameStrKey);
 			m_expText.text = num2 + "/" + configDataPlayerCampLevelInfo.Exp;
 			m_showReward.Clear();
 			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out m_showReward);
@@ -92,9 +92,9 @@ public sealed class CampDiaryCharInfoUIController : UIControllerBase
 			ShowItems(new List<BagItem>());
 		}
 		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024ugD(out );
-		m_greyLevelUpText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampLevelUp);
-		m_levelUpText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampLevelUp);
+		bool flag = m_playerContext.GamePlayer._0024SlD(out );
+		m_greyLevelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelUp);
+		m_levelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelUp);
 		float num4 = num3 - m_progressBarImage.fillAmount;
 		if (Math.Abs(m_curPercent) < 0.0001f || Math.Abs(num4) < 1E-05f || Math.Abs(num3) < 1E-05f ||  == 5405)
 		{
@@ -119,8 +119,8 @@ public sealed class CampDiaryCharInfoUIController : UIControllerBase
 		m_expUICtrl.SetToUIStateExtra("Normal");
 		if ( == 5405)
 		{
-			m_greyLevelUpText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampLevelFull);
-			m_levelUpText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampLevelFull);
+			m_greyLevelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelFull);
+			m_levelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelFull);
 			m_expText.text = "0/-";
 		}
 	}

@@ -94,7 +94,7 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -109,7 +109,7 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectPlaqueStyleInfo()

@@ -93,7 +93,7 @@ public class EightDiagramDetailUIController : UIControllerBase
 			return;
 		}
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1.ID);
-		m_assistNameText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
+		m_assistNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
 		if (_1)
 		{
 			m_diagramUIStateCtrl.SetToUIStateExtra("Lock", true);
@@ -103,7 +103,7 @@ public class EightDiagramDetailUIController : UIControllerBase
 				int num = _1.HardBufList.get_Item(i);
 				foreach (int param in ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistBufInfo(num).ParamList)
 				{
-					string value = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(param).AssistDescStrKey);
+					string value = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(param).AssistDescStrKey);
 					stringBuilder.AppendLine(value);
 				}
 				if (i != _1.HardBufList.Count - 1)
@@ -123,7 +123,7 @@ public class EightDiagramDetailUIController : UIControllerBase
 			{
 				m_assistIconImage.sprite = AssetUtility.GetSprite(icon);
 			}
-			m_assistDescText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_assistDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 		UpdateAssistItem(configDataBattleAssistInfo);
 	}

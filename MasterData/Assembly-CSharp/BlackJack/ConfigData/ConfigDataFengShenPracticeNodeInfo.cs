@@ -266,7 +266,7 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -281,7 +281,7 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenPracticeNodeInfo()

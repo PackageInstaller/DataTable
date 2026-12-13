@@ -93,8 +93,8 @@ public class BaoQingTianPersonageNoteUIController : UIControllerBase
 		ConfigDataBaoQingTianCharacterInfo configDataBaoQingTianCharacterInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCharacterInfo(m_curCharacterId);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataBaoQingTianCharacterInfo.CharacterID);
 		m_detailImage.sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.Head);
-		m_detailNameText.text = ConfigDataUtils._0024kGb(configDataBaoQingTianCharacterInfo.CharacterNameStrKey);
-		m_detailDescText.text = ConfigDataUtils._0024kGb(configDataBaoQingTianCharacterInfo.DescStrKey);
+		m_detailNameText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCharacterInfo.CharacterNameStrKey);
+		m_detailDescText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCharacterInfo.DescStrKey);
 		BaoQingTianPersonageItemUIController[] componentsInChildren = m_scrollRect.content.GetComponentsInChildren<BaoQingTianPersonageItemUIController>();
 		foreach (BaoQingTianPersonageItemUIController baoQingTianPersonageItemUIController in componentsInChildren)
 		{

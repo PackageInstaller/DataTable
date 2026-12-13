@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class RechargeBenefitLinkInfo
 {
 	[CompilerGenerated]
-	private bool _0024qkA;
+	private bool _0024AlA;
 
 	[CompilerGenerated]
-	private long _0024QkA;
+	private long _0024blA;
 
 	public List<ItemInfo> Rewards = new List<ItemInfo>();
 
@@ -19,12 +19,12 @@ public class RechargeBenefitLinkInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qkA;
+			return _0024AlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qkA = value;
+			_0024AlA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class RechargeBenefitLinkInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QkA;
+			return _0024blA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QkA = value;
+			_0024blA = value;
 		}
 	}
 }

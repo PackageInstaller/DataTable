@@ -101,7 +101,7 @@ public class WorldMapChatUIController : UIControllerBase
 		if (_1.m_chatInfo.m_playerInfo != null)
 		{
 			text2 = _1.m_chatInfo.m_playerInfo.Name;
-			if (_1.m_chatInfo.m_playerInfo.UserId == m_playerContext.GamePlayer._0024PeD())
+			if (_1.m_chatInfo.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD())
 			{
 				text2 = $"<color=green>{text2}</color>";
 			}
@@ -140,7 +140,7 @@ public class WorldMapChatUIController : UIControllerBase
 		m_noticeTextInitPos = m_text.rectTransform.localPosition;
 		m_noticeTextInitShowPos = m_noticeTextInitPos;
 		m_noticeTextInitWidth = (m_text.transform.parent as RectTransform).rect.width;
-		ShowNoticeTime = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_WorldMapChatInterval);
+		ShowNoticeTime = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_WorldMapChatInterval);
 		TweenPos[] components = m_text.GetComponents<TweenPos>();
 		m_noticeMoveTween = components[0];
 	}

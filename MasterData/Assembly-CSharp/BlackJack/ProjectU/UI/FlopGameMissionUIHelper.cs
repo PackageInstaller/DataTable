@@ -31,10 +31,10 @@ public static class FlopGameMissionUIHelper
 	public static int SortMissionConfigsCommon(ConfigDataMissionInfo _1, ConfigDataMissionInfo _1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = gamePlayer._0024URD(_1.ID);
-		int num = ((iLBGamePlayerProcessingMissionBase != null) ? ((!iLBGamePlayerProcessingMissionBase._0024hBe()) ? 1 : 2) : ((!gamePlayer._0024ZRD(_1.ID)) ? 1 : 0));
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = gamePlayer._0024URD(_1.ID);
-		int num2 = ((iLBGamePlayerProcessingMissionBase2 != null) ? ((!iLBGamePlayerProcessingMissionBase2._0024hBe()) ? 1 : 2) : ((!gamePlayer._0024ZRD(_1.ID)) ? 1 : 0));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = gamePlayer._0024mxD(_1.ID);
+		int num = ((iLBGamePlayerProcessingMissionBase != null) ? ((!iLBGamePlayerProcessingMissionBase._0024tHe()) ? 1 : 2) : ((!gamePlayer._0024rxD(_1.ID)) ? 1 : 0));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = gamePlayer._0024mxD(_1.ID);
+		int num2 = ((iLBGamePlayerProcessingMissionBase2 != null) ? ((!iLBGamePlayerProcessingMissionBase2._0024tHe()) ? 1 : 2) : ((!gamePlayer._0024rxD(_1.ID)) ? 1 : 0));
 		if (num != num2)
 		{
 			return -num.CompareTo(num2);
@@ -75,7 +75,7 @@ public static class FlopGameMissionUIHelper
 	{
 		if (_1 == FlopGameMissionTab.WeeklyMissionTab)
 		{
-			return GetFlopGameWeeklyMissionConfigs(_1: false).Any((ConfigDataMissionInfo configDataMissionInfo) => GameStaticVar.gamePlayer._0024URD(configDataMissionInfo.ID)?._0024hBe() ?? false);
+			return GetFlopGameWeeklyMissionConfigs(_1: false).Any((ConfigDataMissionInfo configDataMissionInfo) => GameStaticVar.gamePlayer._0024mxD(configDataMissionInfo.ID)?._0024tHe() ?? false);
 		}
 		return false;
 	}

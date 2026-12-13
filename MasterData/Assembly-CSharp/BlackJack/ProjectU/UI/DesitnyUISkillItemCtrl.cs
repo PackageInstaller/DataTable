@@ -57,7 +57,7 @@ public class DesitnyUISkillItemCtrl : UIControllerBase
 			return;
 		}
 		Text txtname = m_txtname;
-		string text = (m_darktxtname.text = ConfigDataUtils._0024kGb(_1.NameStrKey));
+		string text = (m_darktxtname.text = ConfigDataUtils._0024MGb(_1.NameStrKey));
 		txtname.text = text;
 		if (IsLocked)
 		{
@@ -69,7 +69,7 @@ public class DesitnyUISkillItemCtrl : UIControllerBase
 			{
 				m_commonUIState.SetToUIStateExtra("Locked");
 			}
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnLockFetter);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockFetter);
 			m_txtunlock.text = string.Format(format, _1.CharacterLevel);
 			return;
 		}

@@ -68,7 +68,7 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 			return;
 		}
 		int skillUnitId = configDataCharacterBaseInfo.Weapon.DivineWeaponInfo.SkillUnitId;
-		int num = m_battleActorInfo.BattleActor._0024mI().m_divineWeaponUnitInfo._0024VFb();
+		int num = m_battleActorInfo.BattleActor._0024mI().m_divineWeaponUnitInfo._0024yFb();
 		m_divineWeaponGradeText.text = UIUtility.GetChineseNumbers(num);
 		foreach (KeyValuePair<int, ConfigDataDivineWeaponEnhanceUnitLevelInfo> item in ConfigDataHelper.ConfigDataLoader.GetAllConfigDataDivineWeaponEnhanceUnitLevelInfo())
 		{
@@ -88,7 +88,7 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 	{
 		foreach (int skillBufId in _1.SkillBufIds)
 		{
-			ActorBufBase actorBufBase = m_battleActorInfo.BattleActor._0024QBC(skillBufId);
+			ActorBufBase actorBufBase = m_battleActorInfo.BattleActor._0024mgC(skillBufId);
 			if (actorBufBase != null && actorBufBase._0024ml() > 0)
 			{
 				return actorBufBase._0024ml();

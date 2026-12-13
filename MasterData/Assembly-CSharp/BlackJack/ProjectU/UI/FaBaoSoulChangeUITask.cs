@@ -102,7 +102,7 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 	protected override void UpdateDataCache()
 	{
 		m_bagItems.Clear();
-		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024LnD().ToList();
+		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024BSD().ToList();
 		if (list.Count <= 0)
 		{
 			return;
@@ -143,10 +143,10 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 
 	protected void OnUnEquipCb(UIControllerBase _1)
 	{
-		StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024vjC(), m_soulSlotInfo.SlotId, 0, () =>
+		StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId, 0, () =>
 		{
 			Stop();
-			Singleton<EventManager>.Instance._0024SNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024vjC(), m_soulSlotInfo.SlotId);
+			Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId);
 		});
 	}
 
@@ -161,32 +161,32 @@ public class FaBaoSoulChangeUITask(string _1) : UITask(typeof(FaBaoSoulChangeUIT
 		int slotId = m_soulSlotInfo.SlotId;
 		if (m_mainCtrl.m_curBagItem.FaBaoId != 0)
 		{
-			IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024GnD(m_mainCtrl.m_curBagItem.FaBaoId);
+			IFaBaoActor faBaoActor = m_playerContext.GamePlayer._0024WsD(m_mainCtrl.m_curBagItem.FaBaoId);
 			FaBaoSoulSlotInfo faBaoSoulSlotInfo = null;
-			foreach (int soulSlot in faBaoActor._0024AKd().SoulSlots)
+			foreach (int soulSlot in faBaoActor._0024Dpd().SoulSlots)
 			{
-				FaBaoSoulSlotInfo faBaoSoulSlotInfo2 = faBaoActor._0024ZjC(soulSlot, out var _);
+				FaBaoSoulSlotInfo faBaoSoulSlotInfo2 = faBaoActor._0024wNC(soulSlot, out var _);
 				if (faBaoSoulSlotInfo2.LinbaoId == linbaoId)
 				{
 					faBaoSoulSlotInfo = faBaoSoulSlotInfo2;
 					break;
 				}
 			}
-			StartSoulSlotLinbaoEquipNetTask(faBaoActor._0024vjC(), faBaoSoulSlotInfo.SlotId, 0, () =>
+			StartSoulSlotLinbaoEquipNetTask(faBaoActor._0024RNC(), faBaoSoulSlotInfo.SlotId, 0, () =>
 			{
-				StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024vjC(), slotId, linBaoBookId, () =>
+				StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024RNC(), slotId, linBaoBookId, () =>
 				{
 					Stop();
-					Singleton<EventManager>.Instance._0024SNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024vjC(), m_soulSlotInfo.SlotId);
+					Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId);
 				});
 			});
 		}
 		else
 		{
-			StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024vjC(), m_soulSlotInfo.SlotId, linBaoBookId, () =>
+			StartSoulSlotLinbaoEquipNetTask(m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId, linBaoBookId, () =>
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024SNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024vjC(), m_soulSlotInfo.SlotId);
+				Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotLinBaoChg, m_faBaoActor._0024RNC(), m_soulSlotInfo.SlotId);
 			});
 		}
 	}

@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024nSA;
+	private int _0024XtA;
 
 	[CompilerGenerated]
-	private int _0024NSA;
+	private int _0024ytA;
 
 	public TearlessGateGridInfo[,] GridInfos;
 
 	[CompilerGenerated]
-	private bool _0024oSA;
+	private bool _0024YtA;
 
 	public List<int> BufIds = new List<int>();
 
@@ -23,12 +23,12 @@ public class TearlessGateLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nSA;
+			return _0024XtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nSA = value;
+			_0024XtA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class TearlessGateLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NSA;
+			return _0024ytA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NSA = value;
+			_0024ytA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class TearlessGateLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oSA;
+			return _0024YtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oSA = value;
+			_0024YtA = value;
 		}
 	}
 

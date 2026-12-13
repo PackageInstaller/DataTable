@@ -126,7 +126,7 @@ public class GDTribulationSpListUITask(string _1) : UITask(_1)
 	{
 		m_mainCtrl.DestroyPainting();
 		ReturnPrevUITask();
-		Singleton<EventManager>.Instance._0024RNb(EventID.GDTribulation_RefreshSpInfo);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GDTribulation_RefreshSpInfo);
 		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), _1: true, delegate
 		{
 			Pause();

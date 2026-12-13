@@ -16,9 +16,9 @@ public class BattleResultJianghu : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_cliqueChallengeType = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(1);
-		m_isFistPass = GameStaticVar.gamePlayer._0024Gfd(2);
+		m_cliqueChallengeType = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_isFistPass = GameStaticVar.gamePlayer._0024IJd(2);
 	}
 
 	protected override bool IsLevelCompleted()

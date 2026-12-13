@@ -165,12 +165,12 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 	{
 		if (!FestivalUtility.CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
-		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = m_playerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
-		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Bde());
-		int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024dde();
+		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
+		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Nje());
+		int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024pje();
 		int num2 = configDataSpringFestivalInfo?.PlayMakeMoneyCount ?? 0;
 		if (num < num2)
 		{
@@ -179,7 +179,7 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NewYearChallgeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NewYearChallgeLimit));
 		}
 	}
 
@@ -211,17 +211,17 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 	{
 		if (FestivalUtility.CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney, _1: false))
 		{
-			if (!(GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) is ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase))
+			if (!(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) is ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase))
 			{
 				Debug.LogError("TianLuNaCaiEntryUITask :: ShowEntryUI: MakeMoney activity is null");
 				return;
 			}
-			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Bde());
+			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Nje());
 			if (configDataSpringFestivalInfo == null)
 			{
 				return;
 			}
-			int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024dde();
+			int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024pje();
 			int playMakeMoneyCount = configDataSpringFestivalInfo.PlayMakeMoneyCount;
 			m_mainController.UpdateGameNumTxt(playMakeMoneyCount - num, playMakeMoneyCount);
 		}
@@ -251,15 +251,15 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 
 	private void UpdateAchievementViewData()
 	{
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024TRD(MissionType.MissionType_SpringFestivalMakeMoneyInfo).ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_SpringFestivalMakeMoneyInfo).ToList();
 		foreach (ILBGamePlayerProcessingMissionBase item in list)
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
-				Debug.Log($"可领取成就： {ConfigDataUtils._0024kGb(item._0024FBe().TitleStrKey)}");
+				Debug.Log($"可领取成就： {ConfigDataUtils._0024MGb(item._0024RHe().TitleStrKey)}");
 			}
 		}
-		List<int> list2 = m_playerContext.GamePlayer._0024uRD().ToList();
+		List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
 		Debug.Log(list.Count.ToString());
 		m_mainController.UpdateAchievementView(list, list2);
 		Debug.Log(list.Count.ToString());

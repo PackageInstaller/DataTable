@@ -71,11 +71,11 @@ public class PostEffectQualitySetting : MonoBehaviour, IQualityInterface
 
 	public void RegisterQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, ChangeQuality);
 	}
 
 	public void RemoveQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, ChangeQuality);
 	}
 }

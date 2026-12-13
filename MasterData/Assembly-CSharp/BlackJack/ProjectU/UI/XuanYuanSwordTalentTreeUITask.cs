@@ -181,7 +181,7 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 				foreach (int curTalent in m_curTalentList)
 				{
 					ConfigDataClimbTowerTalentInfo configDataClimbTowerTalentInfo2 = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentInfo(curTalent);
-					if (m_playerContext.GamePlayer._0024Nqd(curTalent))
+					if (m_playerContext.GamePlayer._0024RUd(curTalent))
 					{
 						m_curTalentId = curTalent;
 						m_nextTalentId = configDataClimbTowerTalentInfo2.NextID;
@@ -244,7 +244,7 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 	{
 		Debug.Log("XuanYuanSwordTalentTreeUITask.OnTalentLevelUpButtonClick");
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024YID(m_nextTalentId, out _2))
+		if (!m_playerContext.GamePlayer._0024OoD(m_nextTalentId, out _2))
 		{
 			return;
 		}
@@ -272,7 +272,7 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 	private void OnTalentIconClick(GameObject _1)
 	{
 		Debug.Log("XuanYuanSwordTalentTreeUITask.OnTalentIconClick");
-		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), _1);
+		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), _1);
 	}
 
 	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)

@@ -65,8 +65,8 @@ public class BFMissionItemUIController : MonoBehaviour
 			text = (flag ? "Normal" : "Goto");
 		}
 		btnStateCtrl.SetToUIStateExtra(text);
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024URD(_1);
-		int num = m_curMission._0024Pjb(0);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
+		int num = m_curMission._0024tjb(0);
 		bool flag3 = m_curMission.CompleteCondList.Count > 0 && !IsNotGotoMission(m_curMission.CompleteCondList.get_Item(0));
 		bool flag4 = flag2 || flag || flag3;
 		m_btnGet.SetActiveSafely(flag4);
@@ -74,7 +74,7 @@ public class BFMissionItemUIController : MonoBehaviour
 		string text2;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			text2 = iLBGamePlayerProcessingMissionBase._0024HBe().ToString();
+			text2 = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
 		}
 		else
 		{
@@ -84,7 +84,7 @@ public class BFMissionItemUIController : MonoBehaviour
 		m_txtValue2.text = num.ToString();
 		if (m_curMission != null)
 		{
-			string text3 = ConfigDataUtils._0024kGb(m_curMission.TitleStrKey);
+			string text3 = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
 			m_txtName.text = text3;
 		}
 		CommonItemIconUIController commonItemIconUIController = null;

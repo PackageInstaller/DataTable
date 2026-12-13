@@ -68,7 +68,7 @@ public class SBSectReputationLevelUpUIController : UIControllerBase
 		m_unlockPool.Deactive();
 		for (int num = 0; num < list.Count; num++)
 		{
-			m_unlockPool.Allocate(out var _).transform.Find("TextUnlock").GetComponent<Text>().text = ConfigDataUtils._0024kGb(list.get_Item(num).UnlockDescStrKey);
+			m_unlockPool.Allocate(out var _).transform.Find("TextUnlock").GetComponent<Text>().text = ConfigDataUtils._0024MGb(list.get_Item(num).UnlockDescStrKey);
 		}
 		m_unlockParent.SetActiveSafely(list.Count > 0);
 	}

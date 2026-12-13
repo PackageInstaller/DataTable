@@ -10,9 +10,9 @@ public class ActorBufActiveCondTargetDeadStateAndKillByMe : ActorBufActiveCondWi
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -21,23 +21,23 @@ public class ActorBufActiveCondTargetDeadStateAndKillByMe : ActorBufActiveCondWi
 		{
 			return false;
 		}
-		if (actorSkillBase._0024ZeA().Count == 0)
+		if (actorSkillBase._0024XeA().Count == 0)
 		{
 			return false;
 		}
-		bool flag = _1._0024al() == actorSkillBase._0024boC();
+		bool flag = _1._0024al() == actorSkillBase._0024ysC();
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		if (flag)
 		{
-			list = actorSkillBase._0024ZeA();
+			list = actorSkillBase._0024XeA();
 		}
 		else
 		{
-			list.Add(actorSkillBase._0024boC());
+			list.Add(actorSkillBase._0024ysC());
 		}
 		foreach (BattleActorBase item in list)
 		{
-			if (item._0024QbC() && (item._0024Ji() == _1._0024al() || item._0024ki() == _1._0024al()))
+			if (item._0024MFC() && (item._0024Ji() == _1._0024al() || item._0024ki() == _1._0024al()))
 			{
 				return true;
 			}

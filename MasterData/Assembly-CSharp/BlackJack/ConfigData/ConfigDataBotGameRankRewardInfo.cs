@@ -103,7 +103,7 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	public static void RegistConf(ConfigDataBotGameRankRewardInfo _1)
 	{

@@ -112,8 +112,8 @@ public class FlopGameCollectionItemDetailsUIController : UIControllerBase
 			}
 			else
 			{
-				m_nameTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotCollected);
-				m_descTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotCollected);
+				m_nameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
+				m_descTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
 				m_itemImgStateCtrl.SetToUIStateExtra("Unknown", true, false);
 				m_rewardBtnStateCtrl.SetToUIStateExtra("Gray", true, false);
 			}
@@ -122,8 +122,8 @@ public class FlopGameCollectionItemDetailsUIController : UIControllerBase
 		{
 			m_itemImg.sprite = null;
 			m_getWayTxt.text = string.Empty;
-			m_nameTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotCollected);
-			m_descTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotCollected);
+			m_nameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
+			m_descTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
 			m_itemImgStateCtrl.SetToUIStateExtra("Unknown", true, false);
 			m_rewardBtnStateCtrl.SetToUIStateExtra("Gray", true, false);
 		}
@@ -156,7 +156,7 @@ public class FlopGameCollectionItemDetailsUIController : UIControllerBase
 		m_rewardObj1.SetActiveSafely(m_rewards.Count <= 1);
 		if (m_rewards.Count == 1)
 		{
-			string text = BagItemHelper._0024lKB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
+			string text = BagItemHelper._0024kLB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
 			m_rewardImg.sprite = AssetUtility.GetSprite(text);
 			m_rewardNumTxt.text = Mathf.Max(1, m_rewards.get_Item(0).m_count).ToString();
 		}
@@ -168,10 +168,10 @@ public class FlopGameCollectionItemDetailsUIController : UIControllerBase
 		m_rewardObj2.SetActiveSafely(m_rewards.Count > 1);
 		if (m_rewards.Count > 1)
 		{
-			string text2 = BagItemHelper._0024lKB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
+			string text2 = BagItemHelper._0024kLB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
 			m_rewardImg2A.sprite = AssetUtility.GetSprite(text2);
 			m_rewardNumTxt2A.text = Mathf.Max(1, m_rewards.get_Item(0).m_count).ToString();
-			string text3 = BagItemHelper._0024lKB(m_rewards.get_Item(1).m_type, m_rewards.get_Item(1).m_itemId);
+			string text3 = BagItemHelper._0024kLB(m_rewards.get_Item(1).m_type, m_rewards.get_Item(1).m_itemId);
 			m_rewardImg2B.sprite = AssetUtility.GetSprite(text3);
 			m_rewardNumTxt2B.text = Mathf.Max(1, m_rewards.get_Item(1).m_count).ToString();
 		}

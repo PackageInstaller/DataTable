@@ -52,11 +52,11 @@ public class NewBossChallengeTeamHeroItemUIController : ScrollItemBaseUIControll
 			m_levelDifficultyTxt.SetTextSafely(_1.ConfExLevelInfo.LevelDifficulty.ToString());
 			m_lockTrans.SetActiveSafely(_1.State == BossChallengeExLevelSate.Cleared);
 		}
-		UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, _1._0024QeC());
+		UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, _1._0024MIC());
 		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		m_levelValueText.text = _1._0024fbC().ToString();
-		List<int> list = _1._0024ZfC();
-		if (_1._0024aFC() && list.Count > 0)
+		m_levelValueText.text = _1._0024bFC().ToString();
+		List<int> list = _1._0024wJC();
+		if (_1._0024WJC() && list.Count > 0)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 			m_battleAssitIconImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);

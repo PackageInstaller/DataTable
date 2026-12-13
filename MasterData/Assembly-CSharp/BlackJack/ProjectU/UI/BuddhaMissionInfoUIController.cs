@@ -73,8 +73,8 @@ public class BuddhaMissionInfoUIController : UIControllerBase
 		}
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group);
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataBuddhaLevelGroupInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataBuddhaLevelGroupInfo.StrategyStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.StrategyStrKey);
 		m_chapterImage.sprite = AssetUtility.GetSprite(configDataBuddhaLevelGroupInfo.MiniMap);
 	}
 }

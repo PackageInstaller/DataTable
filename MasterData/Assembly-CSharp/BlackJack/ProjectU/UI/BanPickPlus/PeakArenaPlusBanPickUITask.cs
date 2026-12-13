@@ -216,12 +216,12 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowAdjustHeroResult = OnEventShowAdjustHeroResult;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowBanResult = OnEventShowBanResult;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowPickResult = OnEventShowPickResult;
-		Singleton<EventManager>.Instance._0024nNb<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
-		Singleton<EventManager>.Instance._0024NNb<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
-		Singleton<EventManager>.Instance._0024ONb<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
-		Singleton<EventManager>.Instance._0024oNb<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
-		Singleton<EventManager>.Instance._0024NNb<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
-		Singleton<EventManager>.Instance._0024oNb<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
+		Singleton<EventManager>.Instance._0024QNb<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
+		Singleton<EventManager>.Instance._0024rNb<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
+		Singleton<EventManager>.Instance._0024sNb<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
+		Singleton<EventManager>.Instance._0024RNb<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
+		Singleton<EventManager>.Instance._0024rNb<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
+		Singleton<EventManager>.Instance._0024RNb<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
 		m_playerContext.EventOnPeakArenaExpressionNtf += OnEventExpressionNtf;
 	}
 
@@ -240,12 +240,12 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnPreviewAdjustHeroResult = null;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowBanResult = null;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowPickResult = null;
-		Singleton<EventManager>.Instance._0024PNb<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
-		Singleton<EventManager>.Instance._0024qNb<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
-		Singleton<EventManager>.Instance._0024QNb<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
-		Singleton<EventManager>.Instance._0024qNb<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
-		Singleton<EventManager>.Instance._0024QNb<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
+		Singleton<EventManager>.Instance._0024tNb<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
+		Singleton<EventManager>.Instance._0024TNb<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
+		Singleton<EventManager>.Instance._0024UNb<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
+		Singleton<EventManager>.Instance._0024uNb<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
+		Singleton<EventManager>.Instance._0024TNb<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
+		Singleton<EventManager>.Instance._0024uNb<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
 		m_playerContext.EventOnPeakArenaExpressionNtf -= OnEventExpressionNtf;
 	}
 
@@ -287,7 +287,7 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		{
 			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_StringTable_MsgBoxAudienceExitWatch, BattleRetreat, action);
 		}
-		else if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_QuitBattle, out _2))
+		else if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_QuitBattle, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_QuitBattle);
 		}
@@ -311,7 +311,7 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		}
 		else if (m_processController.myRole == PeakArenaRoleType.Audience)
 		{
-			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024JUD()).Send(delegate
+			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024bae()).Send(delegate
 			{
 				Singleton<BattleManager>.Instance.HandleWatchEnd();
 			});
@@ -501,18 +501,18 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 	private void StartBattle()
 	{
 		Debug.Log("PeakArenaBanPickUITask StartBattle");
-		IBattleCompBanPick battleCompBanPick = Singleton<BattleManager>.Instance.mainBattle?._0024zyC();
+		IBattleCompBanPick battleCompBanPick = Singleton<BattleManager>.Instance.mainBattle?._0024bdd();
 		if (battleCompBanPick != null)
 		{
 			long ticks = GameStaticVar.playerContext.GetCurrServerTime().Ticks;
 			BattleCompBanPick4Replay battleCompBanPick4Replay = battleCompBanPick as BattleCompBanPick4Replay;
 			if (battleCompBanPick is BattleCompPVPLobbyBanPick4Replay battleCompPVPLobbyBanPick4Replay)
 			{
-				battleCompPVPLobbyBanPick4Replay._0024MNA(ticks);
+				battleCompPVPLobbyBanPick4Replay._0024rNA(ticks);
 			}
 			else
 			{
-				battleCompBanPick4Replay?._0024rmA(ticks);
+				battleCompBanPick4Replay?._0024VmA(ticks);
 			}
 		}
 		else

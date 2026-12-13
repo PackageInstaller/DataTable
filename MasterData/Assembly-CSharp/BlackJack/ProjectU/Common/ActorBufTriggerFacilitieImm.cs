@@ -45,13 +45,13 @@ public class ActorBufTriggerFacilitieImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 		if (!(_0024al() is BattleActorFacilitie { CurrentState: not null } battleActorFacilitie))
 		{
 			return;
@@ -59,14 +59,14 @@ public class ActorBufTriggerFacilitieImm : ActorBufTriggerable
 		if (_0024A)
 		{
 			BattleActorChar battleActorChar = _0024bl();
-			if (battleActorChar == null || battleActorChar._0024EbC() != battleActorFacilitie.MasterID)
+			if (battleActorChar == null || battleActorChar._0024AFC() != battleActorFacilitie.MasterID)
 			{
 				return;
 			}
 		}
 		if (_0024b <= 0 || battleActorFacilitie.Config.ID == _0024b)
 		{
-			battleActorFacilitie.CurrentState._0024ucA(_0024al(), !_0024a);
+			battleActorFacilitie.CurrentState._0024RcA(_0024al(), !_0024a);
 		}
 	}
 }

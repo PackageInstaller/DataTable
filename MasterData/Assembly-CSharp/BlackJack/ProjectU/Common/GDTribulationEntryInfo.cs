@@ -8,31 +8,13 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationEntryInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024YFA;
+	private readonly int _0024BgA;
 
 	[CompilerGenerated]
-	private bool _0024zFA;
+	private bool _0024cgA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, GDTribulationLevelInfo> _0024ZFA;
-
-	[CompilerGenerated]
-	private int _0024agA;
-
-	[CompilerGenerated]
-	private int _0024AgA;
-
-	[CompilerGenerated]
-	private readonly Dictionary<int, GDTribulationSPCharInfo> _0024bgA;
-
-	[CompilerGenerated]
-	private readonly List<int> _0024BgA;
-
-	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024cgA;
-
-	[CompilerGenerated]
-	private int _0024CgA;
+	private readonly Dictionary<int, GDTribulationLevelInfo> _0024CgA;
 
 	[CompilerGenerated]
 	private int _0024dgA;
@@ -41,90 +23,39 @@ public class GDTribulationEntryInfo
 	private int _0024DgA;
 
 	[CompilerGenerated]
-	private int _0024egA;
+	private readonly Dictionary<int, GDTribulationSPCharInfo> _0024egA;
 
 	[CompilerGenerated]
-	private DateTime _0024EgA;
+	private readonly List<int> _0024EgA;
 
 	[CompilerGenerated]
-	private DateTime _0024fgA;
+	private readonly Dictionary<int, int> _0024fgA;
 
 	[CompilerGenerated]
 	private int _0024FgA;
 
 	[CompilerGenerated]
-	private readonly ConfigDataGDTribulationEntryInfo _0024ggA;
+	private int _0024ggA;
+
+	[CompilerGenerated]
+	private int _0024GgA;
+
+	[CompilerGenerated]
+	private int _0024hgA;
+
+	[CompilerGenerated]
+	private DateTime _0024HgA;
+
+	[CompilerGenerated]
+	private DateTime _0024igA;
+
+	[CompilerGenerated]
+	private int _0024IgA;
+
+	[CompilerGenerated]
+	private readonly ConfigDataGDTribulationEntryInfo _0024jgA;
 
 	public int Id
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024YFA;
-		}
-	}
-
-	public bool ResidentConverted
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024zFA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024zFA = value;
-		}
-	}
-
-	public Dictionary<int, GDTribulationLevelInfo> LevelInfos
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024ZFA;
-		}
-	}
-
-	public int BossBattleTotalScoreMax
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024agA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024agA = value;
-		}
-	}
-
-	public int BossBattleGetCreditStage
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024AgA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024AgA = value;
-		}
-	}
-
-	public Dictionary<int, GDTribulationSPCharInfo> SPCharInfos
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024bgA;
-		}
-	}
-
-	public List<int> UnlockFaBaoSlotIds
 	{
 		[CompilerGenerated]
 		get
@@ -133,30 +64,30 @@ public class GDTribulationEntryInfo
 		}
 	}
 
-	public Dictionary<int, int> StrengthLevelInfos
+	public bool ResidentConverted
 	{
 		[CompilerGenerated]
 		get
 		{
 			return _0024cgA;
 		}
+		[CompilerGenerated]
+		set
+		{
+			_0024cgA = value;
+		}
 	}
 
-	public int FaBaoPointTotal
+	public Dictionary<int, GDTribulationLevelInfo> LevelInfos
 	{
 		[CompilerGenerated]
 		get
 		{
 			return _0024CgA;
 		}
-		[CompilerGenerated]
-		set
-		{
-			_0024CgA = value;
-		}
 	}
 
-	public int FaBaoPointUsed
+	public int BossBattleTotalScoreMax
 	{
 		[CompilerGenerated]
 		get
@@ -170,7 +101,7 @@ public class GDTribulationEntryInfo
 		}
 	}
 
-	public int FaBaoLevel
+	public int BossBattleGetCreditStage
 	{
 		[CompilerGenerated]
 		get
@@ -184,49 +115,34 @@ public class GDTribulationEntryInfo
 		}
 	}
 
-	public int FaBaoPointGiveTimes
+	public Dictionary<int, GDTribulationSPCharInfo> SPCharInfos
 	{
 		[CompilerGenerated]
 		get
 		{
 			return _0024egA;
 		}
-		[CompilerGenerated]
-		set
-		{
-			_0024egA = value;
-		}
 	}
 
-	public DateTime FaBaoPointLastFreshTime
+	public List<int> UnlockFaBaoSlotIds
 	{
 		[CompilerGenerated]
 		get
 		{
 			return _0024EgA;
 		}
-		[CompilerGenerated]
-		set
-		{
-			_0024EgA = value;
-		}
 	}
 
-	public DateTime StartTime
+	public Dictionary<int, int> StrengthLevelInfos
 	{
 		[CompilerGenerated]
 		get
 		{
 			return _0024fgA;
 		}
-		[CompilerGenerated]
-		set
-		{
-			_0024fgA = value;
-		}
 	}
 
-	public int LeaderCharId
+	public int FaBaoPointTotal
 	{
 		[CompilerGenerated]
 		get
@@ -240,55 +156,139 @@ public class GDTribulationEntryInfo
 		}
 	}
 
-	public ConfigDataGDTribulationEntryInfo Config
+	public int FaBaoPointUsed
 	{
 		[CompilerGenerated]
 		get
 		{
 			return _0024ggA;
 		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ggA = value;
+		}
+	}
+
+	public int FaBaoLevel
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024GgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024GgA = value;
+		}
+	}
+
+	public int FaBaoPointGiveTimes
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024hgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024hgA = value;
+		}
+	}
+
+	public DateTime FaBaoPointLastFreshTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024HgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024HgA = value;
+		}
+	}
+
+	public DateTime StartTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024igA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024igA = value;
+		}
+	}
+
+	public int LeaderCharId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024IgA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024IgA = value;
+		}
+	}
+
+	public ConfigDataGDTribulationEntryInfo Config
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024jgA;
+		}
 	}
 
 	public GDTribulationEntryInfo(int _1)
 	{
-		_0024YFA = _1;
-		_0024ZFA = new Dictionary<int, GDTribulationLevelInfo>();
+		_0024BgA = _1;
+		_0024CgA = new Dictionary<int, GDTribulationLevelInfo>();
 		BossBattleTotalScoreMax = 0;
 		BossBattleGetCreditStage = 0;
-		_0024bgA = new Dictionary<int, GDTribulationSPCharInfo>();
-		_0024BgA = new List<int>();
+		_0024egA = new Dictionary<int, GDTribulationSPCharInfo>();
+		_0024EgA = new List<int>();
 		FaBaoPointTotal = 0;
 		FaBaoPointUsed = 0;
 		FaBaoPointGiveTimes = 0;
 		FaBaoLevel = 0;
 		StartTime = DateTime.MinValue;
 		FaBaoPointLastFreshTime = DateTime.MinValue;
-		_0024cgA = new Dictionary<int, int>();
+		_0024fgA = new Dictionary<int, int>();
 		ResidentConverted = false;
 		LeaderCharId = 0;
-		_0024ggA = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(Id);
+		_0024jgA = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(Id);
 		if (Config != null && Config.IsSupportLeader())
 		{
 			LeaderCharId = Config.DefaultLeaderId;
 		}
 	}
 
-	public bool _0024Sib()
+	public bool _0024vib()
 	{
 		return !Config.IsResident;
 	}
 
-	public int _0024tib()
+	public int _0024Vib()
 	{
 		return FaBaoPointTotal - FaBaoPointUsed;
 	}
 
-	public int _0024Tib()
+	public int _0024wib()
 	{
 		return FaBaoLevel;
 	}
 
-	public int _0024uib(int _1)
+	public int _0024Wib(int _1)
 	{
 		foreach (KeyValuePair<int, GDTribulationSPCharInfo> sPCharInfo in SPCharInfos)
 		{
@@ -301,38 +301,38 @@ public class GDTribulationEntryInfo
 		return 0;
 	}
 
-	public int _0024Uib(IEnumerable<int> _1)
+	public int _0024xib(IEnumerable<int> _1)
 	{
 		int num = 0;
 		foreach (int item in _1)
 		{
 			if (LevelInfos.TryGetValue(item, out var value))
 			{
-				num += value._0024Wib();
+				num += value._0024zib();
 			}
 		}
 		return num;
 	}
 
-	public void _0024vib(IEnumerable<int> _1, HashSet<int> _1)
+	public void _0024Xib(IEnumerable<int> _1, HashSet<int> _1)
 	{
 		foreach (int item in _1)
 		{
 			if (LevelInfos.TryGetValue(item, out var value))
 			{
-				value._0024xib(_1);
+				value._0024Zib(_1);
 			}
 		}
 	}
 
-	public int _0024Vib(int _1)
+	public int _0024yib(int _1)
 	{
 		int value = 0;
 		StrengthLevelInfos.TryGetValue(_1, out value);
 		return value;
 	}
 
-	public void _0024wib()
+	public void _0024Yib()
 	{
 		UnlockFaBaoSlotIds.Clear();
 		StrengthLevelInfos.Clear();
@@ -342,7 +342,7 @@ public class GDTribulationEntryInfo
 		}
 		foreach (GDTribulationSPCharInfo value in SPCharInfos.Values)
 		{
-			value._0024Yib();
+			value._0024bIb();
 		}
 	}
 }

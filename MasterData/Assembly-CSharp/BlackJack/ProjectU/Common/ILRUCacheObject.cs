@@ -2,13 +2,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ILRUCacheObject
 {
-	void _0024QDd();
+	void _0024Sid();
 
-	long _0024rDd();
+	long _0024tid();
 
-	void _0024RDd();
+	void _0024Tid();
 
-	long _0024sDd();
+	long _0024uid();
 
-	long _0024SDd();
+	long _0024Uid();
 }

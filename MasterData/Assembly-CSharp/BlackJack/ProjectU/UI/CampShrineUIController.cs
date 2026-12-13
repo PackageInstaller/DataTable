@@ -131,7 +131,7 @@ public sealed class CampShrineUIController : UIControllerBase
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		int  = 0;
-		if (!playerContext.GamePlayer._0024vtD(out ))
+		if (!playerContext.GamePlayer._0024MYD(out ))
 		{
 			CommonUtility.ShowErrorCodeStringInfo();
 		}
@@ -214,8 +214,8 @@ public sealed class CampShrineUIController : UIControllerBase
 			break;
 		}
 		m_curShowState = currentShrineState;
-		m_RemainTimeTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShrineRemainTimes), playerContext.GamePlayer._0024lwd());
-		int num3 = playerContext.GamePlayer._0024UtD();
+		m_RemainTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShrineRemainTimes), playerContext.GamePlayer._0024vAD());
+		int num3 = playerContext.GamePlayer._0024mYD();
 		Dictionary<int, ConfigDataShrineAccumulateReward> allConfigDataShrineAccumulateReward = ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward();
 		int num4 = -1;
 		int num5 = 0;
@@ -239,7 +239,7 @@ public sealed class CampShrineUIController : UIControllerBase
 		if (num4 > 0)
 		{
 			m_accTimeTxt.SetActiveSafely(_1: true);
-			m_accTimeTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShrineAccTimes), num4 - num5, num3 - num5, num4 - num5);
+			m_accTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShrineAccTimes), num4 - num5, num3 - num5, num4 - num5);
 		}
 		else
 		{
@@ -256,10 +256,10 @@ public sealed class CampShrineUIController : UIControllerBase
 		if (m_cfgShrineWords != null)
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			string text = ConfigDataUtils._0024kGb(m_cfgShrineWords.StartTitleWordStrKey);
-			text = text.Replace("#username#", playerContext.GamePlayer._0024UdD());
-			string text2 = ConfigDataUtils._0024kGb(m_cfgShrineWords.StartOption1WordStrKey);
-			string text3 = ConfigDataUtils._0024kGb(m_cfgShrineWords.StartOption2WordStrKey);
+			string text = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartTitleWordStrKey);
+			text = text.Replace("#username#", playerContext.GamePlayer._0024tiD());
+			string text2 = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartOption1WordStrKey);
+			string text3 = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartOption2WordStrKey);
 			m_TitleTxt.text = text;
 			m_StartOptionTxt1.text = text2;
 			m_StartOptionTxt2.text = text3;
@@ -270,7 +270,7 @@ public sealed class CampShrineUIController : UIControllerBase
 
 	public int CurrentRwdCount()
 	{
-		int num = PlayerContext.GamePlayer._0024Kwd();
+		int num = PlayerContext.GamePlayer._0024UAD();
 		if (CurrentShrineState == ShrineState.Demand)
 		{
 			num++;
@@ -282,12 +282,12 @@ public sealed class CampShrineUIController : UIControllerBase
 	{
 		if (m_cfgShrineWords != null)
 		{
-			string text = ConfigDataUtils._0024kGb(m_cfgShrineWords.StartEndTitleWordWordStrKey);
+			string text = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartEndTitleWordWordStrKey);
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			int num = playerContext.GamePlayer._0024kwd() - playerContext.GamePlayer._0024utD();
+			int num = playerContext.GamePlayer._0024uAD() - playerContext.GamePlayer._0024LYD();
 			text = text.Replace("#onlinetime#", UIUtility.TimeSpanToStringDay2(TimeSpan.FromSeconds(num / 1000)));
-			text = text.Replace("#username#", playerContext.GamePlayer._0024UdD());
-			string text2 = ConfigDataUtils._0024kGb(m_cfgShrineWords.StartEndConfirmWordWordStrKey);
+			text = text.Replace("#username#", playerContext.GamePlayer._0024tiD());
+			string text2 = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartEndConfirmWordWordStrKey);
 			m_TitleTxt.text = text;
 			m_StartOptionTxt1.text = text2;
 		}
@@ -299,10 +299,10 @@ public sealed class CampShrineUIController : UIControllerBase
 	{
 		if (m_cfgShrineWords != null)
 		{
-			string text = ConfigDataUtils._0024kGb(m_cfgShrineWords.GetRewardTitleWordWordStrKey);
+			string text = ConfigDataUtils._0024MGb(m_cfgShrineWords.GetRewardTitleWordWordStrKey);
 			m_TitleTxt.text = text;
 		}
-		m_StartOptionTxt1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Confirm);
+		m_StartOptionTxt1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Confirm);
 		m_StartOptionBtn1.SetActiveSafely(_1: true);
 		m_StartOptionBtn2.SetActiveSafely(_1: false);
 	}
@@ -422,13 +422,13 @@ public sealed class CampShrineUIController : UIControllerBase
 	public void ShowAccRewardState()
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		m_accCount = playerContext.GamePlayer._0024UtD();
+		m_accCount = playerContext.GamePlayer._0024mYD();
 		ConfigDataShrineAccumulateReward configDataShrineAccumulateReward = ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward().Values.FirstOrDefault((ConfigDataShrineAccumulateReward configDataShrineAccumulateReward2) => configDataShrineAccumulateReward2.Count == m_accCount);
 		if (configDataShrineAccumulateReward != null)
 		{
-			m_TitleTxt.text = ConfigDataUtils._0024kGb(configDataShrineAccumulateReward.WordsStrKey);
+			m_TitleTxt.text = ConfigDataUtils._0024MGb(configDataShrineAccumulateReward.WordsStrKey);
 		}
-		m_StartOptionTxt1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Confirm);
+		m_StartOptionTxt1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Confirm);
 		m_StartOptionBtn1.SetActiveSafely(_1: true);
 		m_StartOptionBtn2.SetActiveSafely(_1: false);
 	}

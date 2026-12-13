@@ -302,7 +302,7 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 			m_bossChallengeScoreCtrl.UpdateView(m_collection);
 			SwitchCtrl(m_bossChallengeScoreCtrl);
 		}
-		else if (_1.battleType == BattleType.BattleType_AbysslChallenge || (_1.battleType == BattleType.BattleType_AbysslChallengeNewHard && !BattleHelper._0024vUb(m_collection)) || (_1.battleType == BattleType.BattleType_SouShenBoss && m_collection.abyssLevelId > 0) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss || BattleStaticVar.battleType == BattleType.BattleType_BotGame || BattleStaticVar.battleType == BattleType.BattleType_BotGameReward || BattleStaticVar.battleType == BattleType.BattleType_BotGameOldWorld || BattleStaticVar.battleType == BattleType.BattleType_BotGameRewardOldWorld || IsSixXuanXuChallengeResult(_1))
+		else if (_1.battleType == BattleType.BattleType_AbysslChallenge || (_1.battleType == BattleType.BattleType_AbysslChallengeNewHard && !BattleHelper._0024ZUb(m_collection)) || (_1.battleType == BattleType.BattleType_SouShenBoss && m_collection.abyssLevelId > 0) || BattleStaticVar.battleType == BattleType.BattleType_XiyouBoss || BattleStaticVar.battleType == BattleType.BattleType_BotGame || BattleStaticVar.battleType == BattleType.BattleType_BotGameReward || BattleStaticVar.battleType == BattleType.BattleType_BotGameOldWorld || BattleStaticVar.battleType == BattleType.BattleType_BotGameRewardOldWorld || IsSixXuanXuChallengeResult(_1))
 		{
 			m_abyssOfSoulResultUICtrl.PlayShow();
 			m_abyssOfSoulResultUICtrl.UpdateView(m_collection);
@@ -386,7 +386,7 @@ public class BattleResultExpUIController : BattleResultProcessSequenceUIControll
 			}
 			if (_1.battleType == BattleType.BattleType_AbysslChallengeNewHard)
 			{
-				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+				AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 				if (abyssChallengeRoundInfo != null && abyssChallengeRoundInfo.FirstHalfAchievementIds.Contains(battleAchievementInfo.ID))
 				{
 					num++;

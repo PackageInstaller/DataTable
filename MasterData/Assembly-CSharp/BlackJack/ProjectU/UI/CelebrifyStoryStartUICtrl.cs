@@ -144,7 +144,7 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 			m_originItemDict.set_Item(origin, celebrifyStoryOriginItemUICtrl);
 		}
 		UpdatePropsItem(_1, _1);
-		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024mGD());
+		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024KLD());
 		ConfigDataCelebrifyStoryBackGroupPicInfo configDataCelebrifyStoryBackGroupPicInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryBackGroupPicInfo(configDataCelebrifyStoryEntryInfo.BackGroupPicId);
 		if (configDataCelebrifyStoryBackGroupPicInfo != null && configDataCelebrifyStoryBackGroupPicInfo.PicturePath.Length > 0)
 		{
@@ -161,7 +161,7 @@ public class CelebrifyStoryStartUICtrl : UIControllerBase
 
 	public void UpdatePropsItem(Dictionary<int, int> _1, int _1)
 	{
-		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024mGD());
+		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(GameStaticVar.gamePlayer._0024KLD());
 		foreach (KeyValuePair<int, int> prop in _1)
 		{
 			CelebrifyStoryPropItemUICtrl celebrifyStoryPropItemUICtrl = m_propsItemList.get_Item(prop.Key - 1);

@@ -76,12 +76,12 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 
 	private void InitConfigParam()
 	{
-		Time_DecideFirstHand = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChoseFirst);
-		Time_AdjustHero = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChangeBox);
-		Time_BanPick = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
-		Time_Spare = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
-		Time_AudienceDelayEnter = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
-		Time_BattleFormation = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayerControllerFormationTimeOut);
+		Time_DecideFirstHand = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChoseFirst);
+		Time_AdjustHero = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChangeBox);
+		Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
+		Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
+		Time_AudienceDelayEnter = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
+		Time_BattleFormation = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerControllerFormationTimeOut);
 	}
 
 	private void InitBanPickSteps()
@@ -90,7 +90,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		BattleBase battleBase = (Singleton<BattleManager>.HasInstance ? Singleton<BattleManager>.Instance.mainBattle : null);
 		if (BattleStaticVar.battleType == BattleType.BattleType_PeakArenaLobby && battleBase != null)
 		{
-			num = battleBase._0024rzc(GameInitParamType.PVPLobby_BanpicGroupId);
+			num = battleBase._0024nDC(GameInitParamType.PVPLobby_BanpicGroupId);
 		}
 		List<ConfigDataPeakArenaBanpickSequence> list = new List<ConfigDataPeakArenaBanpickSequence>(ConfigDataPeakArenaBanpickSequence.GetSequences(BattleStaticVar.battleType, num));
 		m_banPickSteps = new PeakArenaBanPickData[list.Count];
@@ -273,12 +273,12 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 
 	public void InitPlayersFromGameContext()
 	{
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024Mpd();
-		BattleBase battleBase = clientGameSession?._0024aed();
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
+		BattleBase battleBase = clientGameSession?._0024cId();
 		Battle4PeakArena battle4PeakArena = battleBase as Battle4PeakArena;
-		FormationPlayerInfo formationPlayerInfo = battleBase?._0024sSC(ControllerId.ControllerId_AttackPlayer0);
-		FormationPlayerInfo formationPlayerInfo2 = battleBase?._0024sSC(ControllerId.ControllerId_DefendPlayer0);
-		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Yed(formationPlayerInfo?.UserId)._0024aEd();
+		FormationPlayerInfo formationPlayerInfo = battleBase?._0024UxC(ControllerId.ControllerId_AttackPlayer0);
+		FormationPlayerInfo formationPlayerInfo2 = battleBase?._0024UxC(ControllerId.ControllerId_DefendPlayer0);
+		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Ajd(formationPlayerInfo?.UserId)._0024cjd();
 		if (formationPlayerInfo != null)
 		{
 			if (gameSessionControllerInfo?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo)
@@ -290,7 +290,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				formationPlayerInfo.AchieveTagIds = rawPeakArenaLobbyExtraInfo.AchieveTagIds;
 			}
 		}
-		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Yed(formationPlayerInfo2?.UserId)._0024aEd();
+		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Ajd(formationPlayerInfo2?.UserId)._0024cjd();
 		if (formationPlayerInfo2 != null)
 		{
 			if (gameSessionControllerInfo2?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo2)
@@ -302,7 +302,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				formationPlayerInfo2.AchieveTagIds = rawPeakArenaLobbyExtraInfo2.AchieveTagIds;
 			}
 		}
-		string text = ((battleBase != null) ? battleBase._0024uXA() : string.Empty);
+		string text = ((battleBase != null) ? battleBase._0024VXA() : string.Empty);
 		Debug.Log("[processCtrl]FirstHandInBattle=" + text);
 		if (battle4PeakArena == null)
 		{
@@ -314,7 +314,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		m_bluePlayer.Clear();
 		m_bluePlayer.playerId = ((formationPlayerInfo != null) ? formationPlayerInfo.UserId : "blue");
 		m_bluePlayer.playerType = PeakArenaPlayerType.Blue;
-		m_bluePlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024dud(battle4PeakArena._0024zYA(), m_bluePlayer.playerId) : 0);
+		m_bluePlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024nYd(battle4PeakArena._0024AzA(), m_bluePlayer.playerId) : 0);
 		m_bluePlayer.playerInfo = formationPlayerInfo;
 		GetPlayerInitialTeam(m_bluePlayer.playerId, list, list2, list3);
 		for (int i = 0; i < list.Count; i++)
@@ -343,7 +343,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		m_redPlayer.Clear();
 		m_redPlayer.playerId = ((formationPlayerInfo2 != null) ? formationPlayerInfo2.UserId : "red");
 		m_redPlayer.playerType = PeakArenaPlayerType.Red;
-		m_redPlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024dud(battle4PeakArena._0024zYA(), m_redPlayer.playerId) : 0);
+		m_redPlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024nYd(battle4PeakArena._0024AzA(), m_redPlayer.playerId) : 0);
 		m_redPlayer.playerInfo = formationPlayerInfo2;
 		GetPlayerInitialTeam(m_redPlayer.playerId, list, list2, list3);
 		for (int l = 0; l < list.Count; l++)
@@ -385,7 +385,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		}
 		if (winRule == PeakArenaWinRule.ThreeRound && currentRound > 1 && battleBase != null)
 		{
-			string text2 = battleBase._0024DSC();
+			string text2 = battleBase._0024gxC();
 			if (m_bluePlayer.playerId == text2)
 			{
 				whoDecideFirstHand = PeakArenaPlayerType.Blue;
@@ -416,11 +416,11 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		_1.Clear();
 		_1.Clear();
 		_1.Clear();
-		GameStaticVar.gamePlayer._0024xTd(_1, _1, _1, _1);
+		GameStaticVar.gamePlayer._0024hYd(_1, _1, _1, _1);
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
 		List<int> list3 = new List<int>();
-		GameStaticVar.gamePlayer._0024XTd(_1, list, list2, list3);
+		GameStaticVar.gamePlayer._0024HYd(_1, list, list2, list3);
 		if (_1.Count + _1.Count + _1.Count != list.Count + list2.Count + list3.Count)
 		{
 			Debug.LogErrorFormat("[processCtrl]当前队伍人数与其初始队伍人数不一致，userid={0},当前队伍自己英雄={1},佣兵={2},备用={3};初始队伍自己英雄={4},佣兵={5},备用={6}", _1, _1.Count, _1.Count, _1.Count, list.Count, list2.Count, list3.Count);
@@ -474,7 +474,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			_1.Clear();
 			_1.Clear();
 			_1.Clear();
-			GameStaticVar.gamePlayer._0024xTd(_1, _1, _1, _1);
+			GameStaticVar.gamePlayer._0024hYd(_1, _1, _1, _1);
 		}
 	}
 
@@ -861,16 +861,16 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 	public void RecoverTimerFromGameContext(long _1)
 	{
 		Debug.Log($"[processCtrl]开始矫正计时器 Stage:{currentStage}");
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024Mpd();
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
 		if (clientGameSession == null)
 		{
 			return;
 		}
-		BattleBase battleBase = clientGameSession._0024aed();
+		BattleBase battleBase = clientGameSession._0024cId();
 		if (battleBase != null)
 		{
-			m_bluePlayer.spareTime = (float)battleBase._0024pXA(ControllerId.ControllerId_AttackPlayer0) / 1000f;
-			m_redPlayer.spareTime = (float)battleBase._0024pXA(ControllerId.ControllerId_DefendPlayer0) / 1000f;
+			m_bluePlayer.spareTime = (float)battleBase._0024QXA(ControllerId.ControllerId_AttackPlayer0) / 1000f;
+			m_redPlayer.spareTime = (float)battleBase._0024QXA(ControllerId.ControllerId_DefendPlayer0) / 1000f;
 			Debug.Log($"[processCtrl]服务器同步备用时间剩余，蓝方={m_bluePlayer.spareTime}s,红方={m_redPlayer.spareTime}s");
 			DateTime dateTime = new DateTime(_1);
 			float num = (float)(GameStaticVar.playerContext.GetCurrServerTime() - dateTime).TotalSeconds;
@@ -917,23 +917,23 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		ClearPlayers();
 		if (Singleton<PeakArenaManager>.Instance.isComparePlus)
 		{
-			Time_BanPick = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
 		}
 		else if (Singleton<PeakArenaManager>.Instance.isComparePlayOff)
 		{
-			Time_BanPick = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
 		}
 		else if (Singleton<PeakArenaManager>.Instance.isComparePractice)
 		{
-			Time_BanPick = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickPublicInputTimeOut);
 		}
 		else
 		{
-			Time_BanPick = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
 		}
 		m_stateMachine.ChangeStageTo(PeakArenaStage.None);
 	}

@@ -2,27 +2,27 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorBasicDataContainer
 {
-	int _0024yMC();
+	int _0024vrC();
 
-	int _0024YMC();
+	int _0024VrC();
 
-	void _0024zMC();
+	void _0024wrC();
 
-	void _0024ZMC(int _1);
+	void _0024WrC(int _1);
 
-	int _0024anC();
+	int _0024xrC();
 
-	void _0024AnC();
+	void _0024XrC();
 
-	int _0024bnC();
+	int _0024yrC();
 
-	int _0024BnC();
+	int _0024YrC();
 
-	int _0024cnC();
+	int _0024zrC();
 
-	int _0024CnC();
+	int _0024ZrC();
 
-	void _0024DnC(int? _1);
+	void _0024ARC(int? _1);
 
-	int _0024dnC();
+	int _0024aRC();
 }

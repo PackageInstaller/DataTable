@@ -7,7 +7,7 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 {
 	protected readonly List<BattleActorChar> m_toDeleteActors = new List<BattleActorChar>();
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		_0024rN();
 		return m_toDeleteActors.Count > 0;
@@ -16,15 +16,15 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 	protected void _0024rN()
 	{
 		m_toDeleteActors.Clear();
-		List<BattleGrid> list = ((_0024UN() != -2 || _0024El()._0024SYC() == null || _0024El()._0024SYC().ActionInitiatorActiveSkill == null) ? (SkillFormHelper._0024Ay(_0024El(), _0024al()._0024WbC(), _0024al()._0024PbC(), _0024UN()) as List<BattleGrid>) : _0024El()._0024SYC().ActionInitiatorActiveSkill._0024cEA());
+		List<BattleGrid> list = ((_0024UN() != -2 || _0024El()._0024Udd() == null || _0024El()._0024Udd().ActionInitiatorActiveSkill == null) ? (SkillFormHelper._0024ay(_0024El(), _0024al()._0024SFC(), _0024al()._0024LFC(), _0024UN()) as List<BattleGrid>) : _0024El()._0024Udd().ActionInitiatorActiveSkill._0024aEA());
 		if (list == null || list.Count == 0)
 		{
 			return;
 		}
-		bool flag = m_owner._0024peC();
-		foreach (BattleActorChar item3 in _0024El()._0024oqC())
+		bool flag = m_owner._0024KIC();
+		foreach (BattleActorChar item3 in _0024El()._0024QUC())
 		{
-			if (item3 != null && item3._0024oeC() && (flag || _0024sN(item3)) && list.Contains(item3._0024WbC()) && (_0024tN() != 1 || BattleTeamTypeRelationship._0024FyA(m_owner, item3)) && (_0024tN() != 2 || !BattleTeamTypeRelationship._0024FyA(m_owner, item3)) && (_0024TN() == 0 || item3._0024QBC(_0024TN()) == null) && (_0024vN() == 0 || item3._0024QBC(_0024vN()) != null))
+			if (item3 != null && item3._0024JIC() && (flag || _0024sN(item3)) && list.Contains(item3._0024SFC()) && (_0024tN() != 1 || BattleTeamTypeRelationship._0024hyA(m_owner, item3)) && (_0024tN() != 2 || !BattleTeamTypeRelationship._0024hyA(m_owner, item3)) && (_0024TN() == 0 || item3._0024mgC(_0024TN()) == null) && (_0024vN() == 0 || item3._0024mgC(_0024vN()) != null))
 			{
 				if ((_0024SN() == 0 || _0024SN() == 1) && item3 is BattleActorFacilitie item)
 				{
@@ -44,15 +44,15 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 		for (int i = 0; i < m_toDeleteActors.Count; i++)
 		{
 			BattleActorChar battleActorChar = m_toDeleteActors.get_Item(i);
-			if (battleActorChar != null && (!battleActorChar._0024QbC() || !battleActorChar._0024sEC()))
+			if (battleActorChar != null && (!battleActorChar._0024MFC() || !battleActorChar._0024ojC()))
 			{
 				if (battleActorChar is BattleActorFacilitie battleActorFacilitie)
 				{
-					battleActorFacilitie._0024ZBA(ActionProcessFacilitieVanish.VanishType.Retreat);
+					battleActorFacilitie._0024xBA(ActionProcessFacilitieVanish.VanishType.Retreat);
 				}
-				battleActorChar._0024SEC();
-				battleActorChar._0024oab(battleActorChar, true);
-				int item = battleActorChar._0024QeC();
+				battleActorChar._0024OjC();
+				battleActorChar._0024Pab(battleActorChar, true);
+				int item = battleActorChar._0024MIC();
 				if (!list.Contains(item))
 				{
 					list.Add(item);
@@ -66,7 +66,7 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 			if (list.Count >= num)
 			{
 				int num2 = m_confInfo.FuncParams.get_Item(j + 1);
-				m_owner._0024jcC(num2, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
+				m_owner._0024EGC(num2, 1, -1, BufSrcType.BuffApply, m_owner, null, null, this);
 			}
 		}
 	}
@@ -75,16 +75,16 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 	{
 		if (_1 is IBattleActorDeleteable battleActorDeleteable)
 		{
-			if (battleActorDeleteable._0024MNC(this))
+			if (battleActorDeleteable._0024JsC(this))
 			{
 				return false;
 			}
-			if (battleActorDeleteable._0024mNC(this))
+			if (battleActorDeleteable._0024jsC(this))
 			{
 				return true;
 			}
 		}
-		if (BattleActorSourceType.Summon != _1._0024DbC())
+		if (BattleActorSourceType.Summon != _1._0024ZfC())
 		{
 			return false;
 		}
@@ -95,10 +95,10 @@ public abstract class ActorBufDeleteFacilityAndGroundBuff(int _1, ConfigDataActo
 		return true;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		_0024RN();
-		((IBattleActorCompOwner)m_owner)._0024tNC()._0024iZC();
+		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
 	}
 
 	protected int _0024SN()

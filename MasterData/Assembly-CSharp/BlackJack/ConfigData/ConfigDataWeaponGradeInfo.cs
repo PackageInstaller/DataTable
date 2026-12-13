@@ -409,7 +409,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -424,7 +424,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffId1DesStrKey
@@ -439,7 +439,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string BuffId1Des => ConfigDataUtils._0024kGb(BuffId1DesStrKey);
+	public string BuffId1Des => ConfigDataUtils._0024MGb(BuffId1DesStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffId2DesStrKey
@@ -454,7 +454,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string BuffId2Des => ConfigDataUtils._0024kGb(BuffId2DesStrKey);
+	public string BuffId2Des => ConfigDataUtils._0024MGb(BuffId2DesStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffId3DesStrKey
@@ -469,7 +469,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string BuffId3Des => ConfigDataUtils._0024kGb(BuffId3DesStrKey);
+	public string BuffId3Des => ConfigDataUtils._0024MGb(BuffId3DesStrKey);
 
 	[DebuggerNonUserCode]
 	public string StoryStrKey
@@ -484,7 +484,7 @@ public sealed class ConfigDataWeaponGradeInfo : IMessage<ConfigDataWeaponGradeIn
 		}
 	}
 
-	public string Story => ConfigDataUtils._0024kGb(StoryStrKey);
+	public string Story => ConfigDataUtils._0024MGb(StoryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWeaponGradeInfo()

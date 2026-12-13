@@ -100,7 +100,7 @@ public class XiYouRogueRelicItemUIController : UIControllerBase
 	public void OnDefaultButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("XiYouRogueRelicItemUIController.OnDefaultButtonClick");
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (m_relicInfo != null)
 		{
 			XiYouRelicTipUITask.StartUITask(null, m_relicInfo, gameObject, xiyouGameInfo?.RelicInfos);

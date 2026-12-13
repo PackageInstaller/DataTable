@@ -6,159 +6,75 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBasicInfo
 {
 	[CompilerGenerated]
-	private ulong _0024WhA;
+	private ulong _0024ZhA;
 
 	[CompilerGenerated]
-	private string _0024xhA;
+	private string _0024aHA;
 
 	[CompilerGenerated]
-	private DateTime _0024XhA;
+	private DateTime _0024AHA;
 
 	[CompilerGenerated]
-	private string _0024yhA;
+	private string _0024bHA;
 
 	[CompilerGenerated]
-	private bool _0024YhA;
+	private bool _0024BHA;
 
 	[CompilerGenerated]
-	private DateTime _0024zhA;
-
-	[CompilerGenerated]
-	private DateTime _0024ZhA;
-
-	[CompilerGenerated]
-	private bool _0024aHA;
-
-	[CompilerGenerated]
-	private string _0024AHA;
-
-	[CompilerGenerated]
-	private DateTime _0024bHA;
-
-	[CompilerGenerated]
-	private DateTime _0024BHA;
-
-	[CompilerGenerated]
-	private bool _0024cHA;
+	private DateTime _0024cHA;
 
 	[CompilerGenerated]
 	private DateTime _0024CHA;
 
 	[CompilerGenerated]
-	private DateTime _0024dHA;
+	private bool _0024dHA;
 
 	[CompilerGenerated]
-	private int _0024DHA;
+	private string _0024DHA;
 
 	[CompilerGenerated]
-	private int _0024eHA;
+	private DateTime _0024eHA;
 
 	[CompilerGenerated]
-	private int _0024EHA;
+	private DateTime _0024EHA;
 
 	[CompilerGenerated]
 	private bool _0024fHA;
 
 	[CompilerGenerated]
-	private int _0024FHA;
+	private DateTime _0024FHA;
 
 	[CompilerGenerated]
 	private DateTime _0024gHA;
 
 	[CompilerGenerated]
-	private DateTime _0024GHA;
+	private int _0024GHA;
 
 	[CompilerGenerated]
-	private long _0024hHA;
+	private int _0024hHA;
 
 	[CompilerGenerated]
-	private DateTime _0024HHA;
+	private int _0024HHA;
+
+	[CompilerGenerated]
+	private bool _0024iHA;
+
+	[CompilerGenerated]
+	private int _0024IHA;
+
+	[CompilerGenerated]
+	private DateTime _0024jHA;
+
+	[CompilerGenerated]
+	private DateTime _0024JHA;
+
+	[CompilerGenerated]
+	private long _0024kHA;
+
+	[CompilerGenerated]
+	private DateTime _0024KHA;
 
 	public ulong GuildId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024WhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024WhA = value;
-		}
-	}
-
-	public string GuildName
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024xhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024xhA = value;
-		}
-	}
-
-	public DateTime CreateTime
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024XhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024XhA = value;
-		}
-	}
-
-	public string Announcement
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024yhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024yhA = value;
-		}
-	}
-
-	public bool AutoJoin
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024YhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024YhA = value;
-		}
-	}
-
-	public DateTime NextDailyTime
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024zhA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024zhA = value;
-		}
-	}
-
-	public DateTime NextWeeklyTime
 	{
 		[CompilerGenerated]
 		get
@@ -172,7 +88,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public bool IsInDemiseProcess
+	public string GuildName
 	{
 		[CompilerGenerated]
 		get
@@ -186,7 +102,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public string DemiseTargetUserId
+	public DateTime CreateTime
 	{
 		[CompilerGenerated]
 		get
@@ -200,7 +116,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public DateTime NextDemiseTime
+	public string Announcement
 	{
 		[CompilerGenerated]
 		get
@@ -214,7 +130,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public DateTime ApplyDemiseTime
+	public bool AutoJoin
 	{
 		[CompilerGenerated]
 		get
@@ -228,7 +144,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public bool IsInImpeachProcess
+	public DateTime NextDailyTime
 	{
 		[CompilerGenerated]
 		get
@@ -242,7 +158,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public DateTime NextImpeachTime
+	public DateTime NextWeeklyTime
 	{
 		[CompilerGenerated]
 		get
@@ -256,7 +172,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public DateTime ApplyImpeachTime
+	public bool IsInDemiseProcess
 	{
 		[CompilerGenerated]
 		get
@@ -270,7 +186,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public int TotalActivityPoint
+	public string DemiseTargetUserId
 	{
 		[CompilerGenerated]
 		get
@@ -284,7 +200,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public int QuitMemberAmount
+	public DateTime NextDemiseTime
 	{
 		[CompilerGenerated]
 		get
@@ -298,7 +214,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public int ChairmanContinueLessActiveLevelDays
+	public DateTime ApplyDemiseTime
 	{
 		[CompilerGenerated]
 		get
@@ -312,7 +228,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public bool IsAdvertise
+	public bool IsInImpeachProcess
 	{
 		[CompilerGenerated]
 		get
@@ -326,7 +242,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public int RecruitCount
+	public DateTime NextImpeachTime
 	{
 		[CompilerGenerated]
 		get
@@ -340,7 +256,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public DateTime NextRecruitTime
+	public DateTime ApplyImpeachTime
 	{
 		[CompilerGenerated]
 		get
@@ -354,7 +270,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public DateTime ChangeNameEndTime
+	public int TotalActivityPoint
 	{
 		[CompilerGenerated]
 		get
@@ -368,7 +284,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public long LastWeekMemberActivity
+	public int QuitMemberAmount
 	{
 		[CompilerGenerated]
 		get
@@ -382,7 +298,7 @@ public class GuildBasicInfo
 		}
 	}
 
-	public DateTime LastRecruitTime
+	public int ChairmanContinueLessActiveLevelDays
 	{
 		[CompilerGenerated]
 		get
@@ -393,6 +309,90 @@ public class GuildBasicInfo
 		set
 		{
 			_0024HHA = value;
+		}
+	}
+
+	public bool IsAdvertise
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024iHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024iHA = value;
+		}
+	}
+
+	public int RecruitCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024IHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024IHA = value;
+		}
+	}
+
+	public DateTime NextRecruitTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024jHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024jHA = value;
+		}
+	}
+
+	public DateTime ChangeNameEndTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024JHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024JHA = value;
+		}
+	}
+
+	public long LastWeekMemberActivity
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024kHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024kHA = value;
+		}
+	}
+
+	public DateTime LastRecruitTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024KHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024KHA = value;
 		}
 	}
 }

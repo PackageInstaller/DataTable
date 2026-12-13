@@ -62,16 +62,16 @@ public class FlopGameTalentTree2GainItemUIController : RollScrollItem
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataTearlessGateFaBaoLevelEffectInfo.Icon);
 			m_image.SetNativeSize();
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataTearlessGateFaBaoLevelEffectInfo.NameStrKey);
-			m_descText.text = ConfigDataUtils._0024kGb(configDataTearlessGateFaBaoLevelEffectInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFaBaoLevelEffectInfo.NameStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFaBaoLevelEffectInfo.DescStrKey);
 			ConfigDataTearlessGateFaBaoFacultyInfo configDataTearlessGateFaBaoFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(configDataTearlessGateFaBaoLevelEffectInfo.FaBaoId);
 			m_costText.text = configDataTearlessGateFaBaoFacultyInfo.EnergyCost.ToString();
-			int num = GameStaticVar.gamePlayer._0024GnD(configDataTearlessGateFaBaoLevelEffectInfo.FaBaoId)._0024VjC();
+			int num = GameStaticVar.gamePlayer._0024WsD(configDataTearlessGateFaBaoLevelEffectInfo.FaBaoId)._0024sNC();
 			m_stateCtrl.SetToUIStateExtra((num >= configDataTearlessGateFaBaoLevelEffectInfo.Level) ? "Normal" : "Grey");
 			ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoLevelEffectInfo(_1);
 			m_activeObj.SetActiveSafely(configDataTearlessGateFaBaoLevelEffectInfo2 != null && configDataTearlessGateFaBaoLevelEffectInfo2.Level == configDataTearlessGateFaBaoLevelEffectInfo.Level);
 			CharacterUIUtility.ShowSign(configDataTearlessGateFaBaoFacultyInfo.ActorSign, m_propertyStateCtrl);
-			m_unlockText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateFaBaoLevelEffectLockTip), UIUtility.GetChineseNumbers(configDataTearlessGateFaBaoLevelEffectInfo.Level));
+			m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateFaBaoLevelEffectLockTip), UIUtility.GetChineseNumbers(configDataTearlessGateFaBaoLevelEffectInfo.Level));
 		}
 	}
 

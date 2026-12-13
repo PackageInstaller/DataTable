@@ -102,7 +102,7 @@ public class HomeXianLianTravelSetUITask : UITask
 		{
 			TravelDatas = new List<HomeAutoTravelData>();
 		}
-		TravelBuilding = m_playerContext.GamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		TravelDatas.Clear();
 		foreach (KeyValuePair<int, ConfigDataHomeTravelCityInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeTravelCityInfo())
 		{
@@ -110,7 +110,7 @@ public class HomeXianLianTravelSetUITask : UITask
 			homeAutoTravelData.CityId = item.Key;
 			TravelDatas.Add(homeAutoTravelData);
 		}
-		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024TVD();
+		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024lbe();
 		if (homeAutoData == null)
 		{
 			return;
@@ -129,7 +129,7 @@ public class HomeXianLianTravelSetUITask : UITask
 		m_foodId = homeAutoData.FoodId;
 		if (m_foodId == 0)
 		{
-			m_foodId = GameStaticVar.gamePlayer._0024uVD().GetValueSafely(0, 402083301);
+			m_foodId = GameStaticVar.gamePlayer._0024Lbe().GetValueSafely(0, 402083301);
 		}
 	}
 
@@ -165,7 +165,7 @@ public class HomeXianLianTravelSetUITask : UITask
 				list.Add(travelData);
 			}
 		}
-		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024TVD();
+		HomeAutoData homeAutoData = GameStaticVar.gamePlayer._0024lbe();
 		List<HomeAutoTravelData> travelDatas = homeAutoData.TravelDatas;
 		bool flag = travelDatas == null || travelDatas.Count != list.Count || m_foodId != homeAutoData.FoodId;
 		if (!flag)
@@ -202,7 +202,7 @@ public class HomeXianLianTravelSetUITask : UITask
 				tempDatas.Add(travelData);
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024SVD(m_foodId, tempDatas, out var ))
+		if (!GameStaticVar.gamePlayer._0024kbe(m_foodId, tempDatas, out var ))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			return;
@@ -225,7 +225,7 @@ public class HomeXianLianTravelSetUITask : UITask
 					{
 						Close();
 					}
-					Singleton<EventManager>.Instance._0024RNb(EventID.HomeAuto_Update);
+					Singleton<EventManager>.Instance._0024vNb(EventID.HomeAuto_Update);
 				}
 			};
 			homeAutoDataUpdateReqNetTask.Start();
@@ -245,7 +245,7 @@ public class HomeXianLianTravelSetUITask : UITask
 	{
 		if (NeedSendNet())
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeXianLinTip), Close, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeXianLinTip), Close, null);
 		}
 		else
 		{

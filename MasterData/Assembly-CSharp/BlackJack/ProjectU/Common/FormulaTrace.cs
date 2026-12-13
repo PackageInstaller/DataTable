@@ -17,21 +17,21 @@ public class FormulaTrace
 
 	public int m_iTargetID;
 
-	public void _0024oYA(string _1, BattleActorChar _1, BattleActorChar _1)
+	public void _0024pYA(string _1, BattleActorChar _1, BattleActorChar _1)
 	{
 		m_strFormulaName = _1;
-		m_strCastName = $"{ConfigDataUtils._0024kGb(_1._0024EI().NameStrKey)}({_1._0024EbC()})";
-		m_iCastID = _1._0024EbC();
-		m_strTargetName = $"{ConfigDataUtils._0024kGb(_1._0024EI().NameStrKey)}({_1._0024EbC()})";
-		m_iTargetID = _1._0024EbC();
+		m_strCastName = $"{ConfigDataUtils._0024MGb(_1._0024EI().NameStrKey)}({_1._0024AFC()})";
+		m_iCastID = _1._0024AFC();
+		m_strTargetName = $"{ConfigDataUtils._0024MGb(_1._0024EI().NameStrKey)}({_1._0024AFC()})";
+		m_iTargetID = _1._0024AFC();
 	}
 
-	public void _0024OYA(string _1, Fix64 _1)
+	public void _0024PYA(string _1, Fix64 _1)
 	{
 		FormulaContext.Add(_1, _1);
 	}
 
-	public void _0024pYA(string _1, Fix64 _1)
+	public void _0024qYA(string _1, Fix64 _1)
 	{
 		FormulaContext.Remove(_1);
 		FormulaContext.Add(_1, _1);

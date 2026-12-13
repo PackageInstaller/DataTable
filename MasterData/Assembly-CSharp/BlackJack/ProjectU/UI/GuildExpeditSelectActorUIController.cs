@@ -128,9 +128,9 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 			m_slotList.Add(delegateActorSlotUIController);
 		}
 		m_tempIntList.Clear();
-		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024AhD())
+		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024QmD())
 		{
-			m_tempIntList.Add(item._0024QeC());
+			m_tempIntList.Add(item._0024MIC());
 		}
 		m_actorListCtrl.UpdateView(m_tempIntList);
 	}
@@ -214,7 +214,7 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 			flag = conditionCountAfterSelect >= BossInfo.CharacterCount;
 			foreach (IStaticActor item in charList)
 			{
-				num += item._0024GfC();
+				num += item._0024dJC();
 			}
 			List<GuildExpeditSelectConditionUIController> list2 = m_conditionPool.GetList();
 			for (int j = 0; j < m_addConditionInfos.Count; j++)
@@ -226,7 +226,7 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 					guildExpeditSelectConditionUIController2.UpdateText(m_addConditionInfos.get_Item(j).GetProgressStr(conditionCountAfterSelect, 1), conditionCountAfterSelect >= 1);
 				}
 			}
-			num2 = projectUPlayerContext.GamePlayer._0024EtD(BossInfo.ID, m_actorListCtrl.SelectActorIdList);
+			num2 = projectUPlayerContext.GamePlayer._0024wyD(BossInfo.ID, m_actorListCtrl.SelectActorIdList);
 			num2 -= num;
 		}
 		m_teamBtn.interactable = flag;
@@ -270,7 +270,7 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 				for (int i = 0; i < _1.Count; i++)
 				{
 					int num2 = _1.get_Item(i);
-					IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num2);
+					IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num2);
 					if (delegateBoolConditionInfo.Check(staticActor) && i != 0)
 					{
 						_1.RemoveAt(i);

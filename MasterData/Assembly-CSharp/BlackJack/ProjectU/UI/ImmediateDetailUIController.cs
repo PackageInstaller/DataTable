@@ -163,14 +163,14 @@ public sealed class ImmediateDetailUIController : UIControllerBase
 		ImmediateGradeUtils.CalculateEquipMat(m_actor, m_configDataSJInfo.EquipEnhanceLevel, CharacterEquipType.CharacterEquipType_Utensil, list);
 		ImmediateGradeUtils.CalculateInnerMat(m_actor, m_configDataSJInfo.InnerPowerMainLevel, list);
 		ImmediateGradeUtils.CalculateDestinyMat(m_actor, m_configDataSJInfo, list);
-		m_costItemLst = BagItemHelper._0024qKB(list);
+		m_costItemLst = BagItemHelper._0024pLB(list);
 	}
 
 	private void ShowPlayerInfo()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_actor._0024QeC());
-		m_heroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_actor._0024ReC()));
-		m_levelTextNum.text = m_actor._0024fbC().ToString();
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_actor._0024MIC());
+		m_heroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_actor._0024NIC()));
+		m_levelTextNum.text = m_actor._0024bFC().ToString();
 		ActorSignCareerCtrl.SetInfo(m_actor, m_propertyDummy);
 		if (!string.IsNullOrEmpty(configDataCharacterInfo.GetCharacterNameImgPath()))
 		{
@@ -198,9 +198,9 @@ public sealed class ImmediateDetailUIController : UIControllerBase
 			m_consumeNumText.text = text;
 			m_purchaseText.SetActiveSafely(m_item.m_count == 0);
 			m_useText.SetActiveSafely(m_item.m_count > 0);
-			m_remindText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShenlinTip8), m_configDataSJInfo.NeedPlayerLevel);
-			m_remindText.color = ((GameStaticVar.gamePlayer._0024VdD() >= m_configDataSJInfo.NeedPlayerLevel) ? m_remindTxtColor : Color.red);
-			bool flag = GameStaticVar.gamePlayer._0024khD(m_actor._0024QeC(), m_item.m_itemId, out var _);
+			m_remindText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip8), m_configDataSJInfo.NeedPlayerLevel);
+			m_remindText.color = ((GameStaticVar.gamePlayer._0024uiD() >= m_configDataSJInfo.NeedPlayerLevel) ? m_remindTxtColor : Color.red);
+			bool flag = GameStaticVar.gamePlayer._0024aMD(m_actor._0024MIC(), m_item.m_itemId, out var _);
 			m_purchaseButton.enabled = true;
 			CommonUIStateController component = m_purchaseButton.GetComponent<CommonUIStateController>();
 			if (m_item.m_count == 0)

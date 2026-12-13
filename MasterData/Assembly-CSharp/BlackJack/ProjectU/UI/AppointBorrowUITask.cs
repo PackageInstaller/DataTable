@@ -68,8 +68,8 @@ public class AppointBorrowUITask(string _1) : UITask(typeof(AppointBorrowUITask)
 		mainCtrl.EventOnItemClick = (Action<AppointBorrowItemCtrl>)Delegate.Remove(mainCtrl.EventOnItemClick, new Action<AppointBorrowItemCtrl>(EventOnItemClick));
 		AppointBorrowUIController mainCtrl2 = m_mainCtrl;
 		mainCtrl2.EventOnBorrowCb = (Action<AppointBorrowItemCtrl>)Delegate.Remove(mainCtrl2.EventOnBorrowCb, new Action<AppointBorrowItemCtrl>(EventOnBorrowCb));
-		Singleton<EventManager>.Instance._0024pNb(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
 		base.OnStop();
 	}
 
@@ -85,8 +85,8 @@ public class AppointBorrowUITask(string _1) : UITask(typeof(AppointBorrowUITask)
 			m_mainCtrl.SetButtonClickListener("m_blackBGImage", OnCoveredButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_pasteButton", OnPasteButtonCb);
 			m_mainCtrl.SetButtonClickListener("m_foodBoxAllocateBtn", OnFoodBoxAllocateBtnClick);
-			Singleton<EventManager>.Instance._0024MNb(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
-			Singleton<EventManager>.Instance._0024MNb(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Appoint_ChgFish, PlayerContext_OnFishChange);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Appoint_SetUseDailyRewardTimes, PlayerContext_OnFishChange);
 			AppointBorrowUIController mainCtrl = m_mainCtrl;
 			mainCtrl.EventOnItemClick = (Action<AppointBorrowItemCtrl>)Delegate.Combine(mainCtrl.EventOnItemClick, new Action<AppointBorrowItemCtrl>(EventOnItemClick));
 			AppointBorrowUIController mainCtrl2 = m_mainCtrl;
@@ -97,11 +97,11 @@ public class AppointBorrowUITask(string _1) : UITask(typeof(AppointBorrowUITask)
 	private void EventOnBorrowCb(AppointBorrowItemCtrl _1)
 	{
 		GameFunctionType funType = _1.m_appointInfoConf.FunctionType;
-		bool flag = GameStaticVar.gamePlayer._0024yod().Contains(funType);
+		bool flag = GameStaticVar.gamePlayer._0024ctd().Contains(funType);
 		StartSetUseDailyRewardTime(funType, !flag, delegate
 		{
-			List<GameFunctionType> list = GameStaticVar.gamePlayer._0024yod();
-			if (GameStaticVar.gamePlayer._0024Yod() == funType && !list.Contains(funType))
+			List<GameFunctionType> list = GameStaticVar.gamePlayer._0024ctd();
+			if (GameStaticVar.gamePlayer._0024Ctd() == funType && !list.Contains(funType))
 			{
 				StartSetPreferDailyRewardTimes(GameFunctionType.GameFunctionType_None);
 			}
@@ -111,13 +111,13 @@ public class AppointBorrowUITask(string _1) : UITask(typeof(AppointBorrowUITask)
 	private void EventOnItemClick(AppointBorrowItemCtrl _1)
 	{
 		GameFunctionType functionType = _1.m_appointInfoConf.FunctionType;
-		if (functionType == GameStaticVar.gamePlayer._0024Yod())
+		if (functionType == GameStaticVar.gamePlayer._0024Ctd())
 		{
 			StartSetPreferDailyRewardTimes(GameFunctionType.GameFunctionType_None);
 		}
-		else if (!GameStaticVar.gamePlayer._0024yod().Contains(functionType))
+		else if (!GameStaticVar.gamePlayer._0024ctd().Contains(functionType))
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AppointTip5);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip5);
 			ConfigDataGameFunctionOpenInfo functionInfo = CommonUtility.GetFunctionInfo(functionType);
 			MessageBox.Show(string.Format(format, functionInfo.Name), () =>
 			{
@@ -136,7 +136,7 @@ public class AppointBorrowUITask(string _1) : UITask(typeof(AppointBorrowUITask)
 	{
 		StartSetPreferDailyRewardTimes(_1, delegate
 		{
-			if (!GameStaticVar.gamePlayer._0024yod().Contains(_1))
+			if (!GameStaticVar.gamePlayer._0024ctd().Contains(_1))
 			{
 				StartSetUseDailyRewardTime(_1, true);
 			}
@@ -158,7 +158,7 @@ public class AppointBorrowUITask(string _1) : UITask(typeof(AppointBorrowUITask)
 
 	protected override void UpdateDataCache()
 	{
-		m_appointInfo = GameStaticVar.gamePlayer._0024Wod();
+		m_appointInfo = GameStaticVar.gamePlayer._0024Atd();
 	}
 
 	protected override void UpdateView()
@@ -239,7 +239,7 @@ public class AppointBorrowUITask(string _1) : UITask(typeof(AppointBorrowUITask)
 
 	private void Refresh()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.Appoint_SetUseDailyRewardTimes);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_SetUseDailyRewardTimes);
 		StartUpdatePipeLine();
 	}
 }

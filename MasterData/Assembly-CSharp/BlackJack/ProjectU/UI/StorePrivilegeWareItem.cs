@@ -73,7 +73,7 @@ public class StorePrivilegeWareItem : StoreItem<PrivilegeWareItemData>, IPointer
 		{
 			return;
 		}
-		m_txtName.text = ConfigDataUtils._0024kGb(_1.ItemCfg.NameStrKey);
+		m_txtName.text = ConfigDataUtils._0024MGb(_1.ItemCfg.NameStrKey);
 		m_txtDes.text = configDataMonthCardInfo.SimpleDesc;
 		if (_1.ItemCfg.Price > 0.0)
 		{
@@ -109,11 +109,11 @@ public class StorePrivilegeWareItem : StoreItem<PrivilegeWareItemData>, IPointer
 		{
 			GameDoPay.PDSDKGetGoods().get_Item(num);
 		}
-		MonthCard monthCard = PlayerContext.GamePlayer._0024IuD(_1.ItemCfg.GiftParams1);
+		MonthCard monthCard = PlayerContext.GamePlayer._0024aZD(_1.ItemCfg.GiftParams1);
 		m_goRedMark.SetActiveSafely(_1: false);
 		if (monthCard != null)
 		{
-			if (Singleton<RedPointSystem>.Instance._0024mpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI)) > 0)
+			if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI)) > 0)
 			{
 				TimeSpan timeSpan = monthCard.ExpiredTime - PlayerContext.GetCurrServerTime();
 				if (timeSpan.TotalDays < (double)StoreUITask.s_MonthCardRedDays && timeSpan.TotalDays > 0.0)
@@ -127,7 +127,7 @@ public class StorePrivilegeWareItem : StoreItem<PrivilegeWareItemData>, IPointer
 		{
 			m_goInEffect.SetActiveSafely(_1: false);
 			List<int> _2 = new List<int>();
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_MonthCard, 0, out _2);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_MonthCard, 0, out _2);
 			if (_2 == null || !_2.Contains(_1.ItemCfg.GiftParams1))
 			{
 				m_goRedMark.SetActiveSafely(_1: true);

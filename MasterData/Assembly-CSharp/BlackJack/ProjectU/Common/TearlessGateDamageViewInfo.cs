@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateDamageViewInfo
 {
 	[CompilerGenerated]
-	private TearlessGateDamageInfo _0024ktA;
+	private TearlessGateDamageInfo _0024UTA;
 
 	[CompilerGenerated]
-	private int _0024KtA;
+	private int _0024vTA;
 
 	[CompilerGenerated]
-	private int _0024ltA;
+	private int _0024VTA;
 
 	public TearlessGateDamageInfo Damage
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ktA;
+			return _0024UTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ktA = value;
+			_0024UTA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TearlessGateDamageViewInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KtA;
+			return _0024vTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KtA = value;
+			_0024vTA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class TearlessGateDamageViewInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ltA;
+			return _0024VTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ltA = value;
+			_0024VTA = value;
 		}
 	}
 }

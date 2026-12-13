@@ -12,7 +12,7 @@ public class GuideActionShowTip : GuideAction
 		int param2 = GetParam<int>(1);
 		int param3 = GetParam<int>(2);
 		Debug.Log($"StartGuide: ShowTip {param}, {param2}, {param3}");
-		Singleton<EventManager>.Instance._0024tNb(EventID.GuideTipShow, param, param2, param3);
+		Singleton<EventManager>.Instance._0024WNb(EventID.GuideTipShow, param, param2, param3);
 		End();
 	}
 }

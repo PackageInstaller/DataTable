@@ -94,7 +94,7 @@ public class CampDiaryShowRewardUITask(string _1) : UITask(typeof(CampDiaryShowR
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		m_assets.Clear();
-		int num = m_playerContext.GamePlayer._0024VgD();
+		int num = m_playerContext.GamePlayer._0024ulD();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
 		if (configDataPlayerCampLevelInfo != null)
 		{

@@ -236,7 +236,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -251,7 +251,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuTalismanInfo()

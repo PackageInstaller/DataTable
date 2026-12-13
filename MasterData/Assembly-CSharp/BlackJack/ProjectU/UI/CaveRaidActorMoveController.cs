@@ -257,7 +257,7 @@ public class CaveRaidActorMoveController : MonoBehaviour
 	private void SetPos(float _1)
 	{
 		m_sceneTask.SetPos(_1);
-		Singleton<EventManager>.Instance._0024sNb(EventID.CaveRaid_ScrollPosUpdate, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.CaveRaid_ScrollPosUpdate, _1);
 	}
 
 	private void SetActorPos(Vector3 _1)

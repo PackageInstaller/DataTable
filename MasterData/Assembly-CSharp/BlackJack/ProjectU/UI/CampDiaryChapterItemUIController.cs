@@ -65,10 +65,10 @@ public sealed class CampDiaryChapterItemUIController : UIControllerBase
 	public void ShowView(ConfigDataWayPointChapterInfo _1)
 	{
 		m_chapterConf = _1;
-		IsOpen = m_playerContext.GamePlayer._0024DGD(_1.ID);
-		IsComplete = m_playerContext.GamePlayer._0024eGD(_1.ID);
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
-		m_infoTitleText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		IsOpen = m_playerContext.GamePlayer._0024cLD(_1.ID);
+		IsComplete = m_playerContext.GamePlayer._0024CLD(_1.ID);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+		m_infoTitleText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		if (!IsOpen)
 		{
 			m_panelState.SetToUIStateExtra("Unknow");
@@ -83,9 +83,9 @@ public sealed class CampDiaryChapterItemUIController : UIControllerBase
 			m_branchObj.SetActiveSafely(_1: false);
 			List<ConfigDataWayPointEventInfo> events = _1.Events;
 			List<ConfigDataWayPointEventInfo> list = events.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => configDataWayPointEventInfo.EventType == WayPointEventType.WayPointEventType_Master);
-			List<ConfigDataWayPointEventInfo> list2 = list.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => m_playerContext.GamePlayer._0024LrD(configDataWayPointEventInfo.ID));
+			List<ConfigDataWayPointEventInfo> list2 = list.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => m_playerContext.GamePlayer._0024dWD(configDataWayPointEventInfo.ID));
 			List<ConfigDataWayPointEventInfo> list3 = events.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => configDataWayPointEventInfo.EventType == WayPointEventType.WayPointEventType_Branch);
-			List<ConfigDataWayPointEventInfo> list4 = list3.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => m_playerContext.GamePlayer._0024LrD(configDataWayPointEventInfo.ID));
+			List<ConfigDataWayPointEventInfo> list4 = list3.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => m_playerContext.GamePlayer._0024dWD(configDataWayPointEventInfo.ID));
 			m_mainNumText.text = list2.Count + "/" + list.Count;
 			m_branchNumText.text = list4.Count + "/" + list3.Count;
 		}
@@ -115,8 +115,8 @@ public sealed class CampDiaryChapterItemUIController : UIControllerBase
 		RedPointComponent component = m_chapter.GetComponent<RedPointComponent>();
 		if ((bool)component)
 		{
-			component._0024dpb(0, m_chapterConf.ID.ToString());
-			component._0024cpb();
+			component._0024Gpb(0, m_chapterConf.ID.ToString());
+			component._0024Fpb();
 		}
 	}
 

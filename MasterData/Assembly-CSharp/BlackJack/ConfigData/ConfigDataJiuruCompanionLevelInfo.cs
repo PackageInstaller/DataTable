@@ -143,7 +143,7 @@ public sealed class ConfigDataJiuruCompanionLevelInfo : IMessage<ConfigDataJiuru
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataJiuruCompanionLevelInfo()

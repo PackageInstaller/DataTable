@@ -168,7 +168,7 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUserGuideGroup()

@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationChallengeActInfo
 {
 	[CompilerGenerated]
-	private bool _0024SgA;
+	private bool _0024VgA;
 
 	[CompilerGenerated]
-	private int _0024tgA;
+	private int _0024wgA;
 
 	[CompilerGenerated]
-	private int _0024TgA;
+	private int _0024WgA;
 
 	public bool PassOne
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SgA;
+			return _0024VgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SgA = value;
+			_0024VgA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class GDTribulationChallengeActInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tgA;
+			return _0024wgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tgA = value;
+			_0024wgA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class GDTribulationChallengeActInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TgA;
+			return _0024WgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TgA = value;
+			_0024WgA = value;
 		}
 	}
 }

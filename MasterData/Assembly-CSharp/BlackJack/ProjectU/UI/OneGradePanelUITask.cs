@@ -131,7 +131,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 				m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone += OnEventOneKeyCompletionDone;
 			}
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void MainCtrlOnOnEquipChg(CharacterEquipType _1)
@@ -155,7 +155,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 		{
 			m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone -= OnEventOneKeyCompletionDone;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -198,7 +198,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 	{
 		int  = 0;
 		int curLevel = m_mainCtrl.m_curLevel;
-		if (!m_playerContext.GamePlayer._0024riD(m_charId, curLevel, out ))
+		if (!m_playerContext.GamePlayer._0024hND(m_charId, curLevel, out ))
 		{
 			if ( == 3002)
 			{
@@ -219,7 +219,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 			{
 				int openSlotIndex = characterWeaponEnhanceNetTask2.m_openSlotIndex;
 				Stop();
-				Singleton<EventManager>.Instance._0024SNb(EventID.CharcaterOneClickWeaponEnhance, lastIndex, openSlotIndex);
+				Singleton<EventManager>.Instance._0024wNb(EventID.CharcaterOneClickWeaponEnhance, lastIndex, openSlotIndex);
 			}
 			else
 			{
@@ -231,7 +231,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 
 	private int GetLastWeaponSlotIndex()
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = (GameStaticVar.gamePlayer._0024ahD(m_charId) as StaticActor)._0024Did();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = (GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor)._0024gMd();
 		int result = -1;
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -245,7 +245,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 
 	private void EquipOneClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024ucD(m_mainCtrl.m_confItems))
+		if (!GameStaticVar.gamePlayer._0024ShD(m_mainCtrl.m_confItems))
 		{
 			CharacterUIUtility.ShowLackItem(m_mainCtrl.m_confItems, m_currIntent);
 			return;
@@ -258,7 +258,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 			if (characterEquipOneClickEnhanceNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024sNb(EventID.CharcaterOneClickEquip, characterEquipOneClickEnhanceNetTask2.m_equipType);
+				Singleton<EventManager>.Instance._0024VNb(EventID.CharcaterOneClickEquip, characterEquipOneClickEnhanceNetTask2.m_equipType);
 			}
 			else
 			{

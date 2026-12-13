@@ -34,7 +34,7 @@ public class FestivalSendWordUIController : UIControllerBase
 	public void ShowList(List<AskWordInfo> _1)
 	{
 		m_itemPool.Deactive();
-		Dictionary<int, int> dictionary = (from keyValuePair in GameStaticVar.gamePlayer._0024ApD()
+		Dictionary<int, int> dictionary = (from keyValuePair in GameStaticVar.gamePlayer._0024QuD()
 			orderby keyValuePair.Value
 			select keyValuePair).ToDictionary((KeyValuePair<int, int> keyValuePair) => keyValuePair.Key, (KeyValuePair<int, int> keyValuePair) => keyValuePair.Value);
 		foreach (AskWordInfo item in _1)
@@ -50,8 +50,8 @@ public class FestivalSendWordUIController : UIControllerBase
 			dictionary.TryGetValue(item.m_askWordId, out value);
 			envelopeSendItemUIController.ShowItem(item.m_userSummary, item.m_askWordId, value);
 		}
-		int num = GameStaticVar.gamePlayer._0024FpD();
-		m_valueText.text = GameStaticVar.gamePlayer._0024CpD().Count() + "/" + ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num).WordsAuspiciousGiveWordLimit;
+		int num = GameStaticVar.gamePlayer._0024VuD();
+		m_valueText.text = GameStaticVar.gamePlayer._0024SuD().Count() + "/" + ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num).WordsAuspiciousGiveWordLimit;
 	}
 
 	protected override void OnBindFiledsCompleted()

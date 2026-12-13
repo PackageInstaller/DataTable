@@ -90,12 +90,12 @@ public class NewPlayerMissionItemUIController : ScrollItemBaseUIController
 			m_button.GetComponent<Button>().interactable = (flag | flag3) && !flag2;
 			m_buttonCtrl.SetToUIStateExtra(text);
 			float num = OperateActivityUIUtil.GetMissionProgress(_1, _1);
-			num = ((_1._0024eCe() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num / 100f) : num);
+			num = ((_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num / 100f) : num);
 			float num2 = _1.P1;
-			num2 = ((_1._0024eCe() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num2 / 100f) : num2);
+			num2 = ((_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeRebates) ? (num2 / 100f) : num2);
 			m_contentText.text = $"(<color=#FF0000FF>{num}</color>/{num2})";
-			m_textR.SetActiveSafely(_1._0024eCe() == OperationalActivityType.OperationalActivityType_RechargeRebates);
-			m_textL.SetActiveSafely(_1._0024eCe() == OperationalActivityType.OperationalActivityType_PlayerLevelUp);
+			m_textR.SetActiveSafely(_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeRebates);
+			m_textL.SetActiveSafely(_1._0024qIe() == OperationalActivityType.OperationalActivityType_PlayerLevelUp);
 			Text titleRText = m_titleRText;
 			string text2 = (m_titleLText.text = OperateActivityUIUtil.GetMissionItemText(_1, _1));
 			titleRText.text = text2;

@@ -325,7 +325,7 @@ public class ActivityCampCharacter
 		{
 			for (int i = 0; i < Conf.OperationIDs.Count; i++)
 			{
-				if (!PlayerContext.GamePlayer._0024pbD(Conf.ID, Conf.OperationIDs.get_Item(i), out var _))
+				if (!PlayerContext.GamePlayer._0024NgD(Conf.ID, Conf.OperationIDs.get_Item(i), out var _))
 				{
 					continue;
 				}
@@ -519,7 +519,7 @@ public class ActivityCampCharacter
 			Transform transform2 = null;
 			if (m_boneBinder != null)
 			{
-				transform2 = m_boneBinder._0024fub(_1.CharacterSocketType);
+				transform2 = m_boneBinder._0024Jub(_1.CharacterSocketType);
 			}
 			if (transform2 == null)
 			{

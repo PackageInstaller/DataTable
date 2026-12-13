@@ -14,12 +14,12 @@ public class HeroSortCriteria
 	public static int OnSortByStarLevel(int _1, int _1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		IStaticActor staticActor = gamePlayer._0024ahD(_1);
-		IStaticActor staticActor2 = gamePlayer._0024ahD(_1);
-		int num = staticActor2._0024FbC().CompareTo(staticActor._0024FbC());
+		IStaticActor staticActor = gamePlayer._0024qmD(_1);
+		IStaticActor staticActor2 = gamePlayer._0024qmD(_1);
+		int num = staticActor2._0024BFC().CompareTo(staticActor._0024BFC());
 		if (num == 0)
 		{
-			num = staticActor2._0024fbC().CompareTo(staticActor._0024fbC());
+			num = staticActor2._0024bFC().CompareTo(staticActor._0024bFC());
 		}
 		if (num == 0)
 		{
@@ -38,11 +38,11 @@ public class HeroSortCriteria
 		{
 			if (staticActor == null)
 			{
-				GameStaticVar.gamePlayer._0024ahD(_1);
+				GameStaticVar.gamePlayer._0024qmD(_1);
 			}
 			if (staticActor2 == null)
 			{
-				GameStaticVar.gamePlayer._0024ahD(_1);
+				GameStaticVar.gamePlayer._0024qmD(_1);
 			}
 			int value2 = funcOnCalcActorConditionFitWeight(_1);
 			num = funcOnCalcActorConditionFitWeight(_1).CompareTo(value2);

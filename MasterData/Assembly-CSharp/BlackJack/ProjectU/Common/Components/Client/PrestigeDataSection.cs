@@ -9,11 +9,11 @@ public class PrestigeDataSection : PrestigeDataSectionBase, IClientDataSection, 
 	public void InitFromPB(object _1)
 	{
 		PrestigeDataSectionNtf prestigeDataSectionNtf = _1 as PrestigeDataSectionNtf;
-		_0024jcb((ushort)prestigeDataSectionNtf.Version, (ushort)prestigeDataSectionNtf.Version);
+		_0024Kcb((ushort)prestigeDataSectionNtf.Version, (ushort)prestigeDataSectionNtf.Version);
 		ClearInitedData();
 		foreach (ProDistrictPrestigeInfo item in prestigeDataSectionNtf.DistrictPrestigeInfo)
 		{
-			m_districtPrestigeInfos.Add(PBTransformer._0024AdB(item));
+			m_districtPrestigeInfos.Add(PBTransformer._0024odB(item));
 		}
 	}
 }

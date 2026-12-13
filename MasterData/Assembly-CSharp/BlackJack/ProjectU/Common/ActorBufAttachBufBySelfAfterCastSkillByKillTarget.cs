@@ -10,19 +10,19 @@ public class ActorBufAttachBufBySelfAfterCastSkillByKillTarget : ActorBufAttachB
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024RFC() >= 1;
+		return _0024okC() >= 1;
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
-		FightCtx fightCtx = _0024El()._0024SYC();
+		FightCtx fightCtx = _0024El()._0024Udd();
 		if (fightCtx.ActionInitiatorActiveSkill == null)
 		{
 			return 0;
 		}
-		if (fightCtx.ActionInitiatorActiveSkill._0024boC() != m_owner)
+		if (fightCtx.ActionInitiatorActiveSkill._0024ysC() != m_owner)
 		{
 			return 0;
 		}
@@ -30,7 +30,7 @@ public class ActorBufAttachBufBySelfAfterCastSkillByKillTarget : ActorBufAttachB
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		foreach (DamageInfo item in fightCtx.ListDeadDamageInfo)
 		{
-			if (!BattleTeamTypeRelationship._0024FyA(m_owner, item.m_destActor) && (item.m_destActor._0024Ji() == m_owner || item.m_destActor._0024ki() == m_owner) && !list.Contains(item.m_destActor))
+			if (!BattleTeamTypeRelationship._0024hyA(m_owner, item.m_destActor) && (item.m_destActor._0024Ji() == m_owner || item.m_destActor._0024ki() == m_owner) && !list.Contains(item.m_destActor))
 			{
 				list.Add(item.m_destActor);
 				num++;

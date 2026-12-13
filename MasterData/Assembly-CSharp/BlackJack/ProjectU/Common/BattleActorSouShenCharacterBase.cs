@@ -13,124 +13,124 @@ public abstract class BattleActorSouShenCharacterBase : BattleActorPlayer
 	{
 	}
 
-	public override bool _0024keC(BattleActorSourceType _1, IBattleActorCharacterDataContainer _1, IBattleActorEnv _1, Dictionary<PropertiesId, Fix64> _1 = null)
+	public override bool _0024FIC(BattleActorSourceType _1, IBattleActorCharacterDataContainer _1, IBattleActorEnv _1, Dictionary<PropertiesId, Fix64> _1 = null)
 	{
-		if (!base._0024keC(_1, _1, _1, _1))
+		if (!base._0024FIC(_1, _1, _1, _1))
 		{
 			return false;
 		}
-		_0024UhA(0);
+		_0024RhA(0);
 		return true;
 	}
 
-	protected override ICommonActorCompWeapon _0024ZaC()
+	protected override ICommonActorCompWeapon _0024vEC()
 	{
-		return base._0024ZaC();
+		return base._0024vEC();
 	}
 
-	protected override ICommonActorCompEquip _0024aAC()
+	protected override ICommonActorCompEquip _0024VEC()
 	{
-		return base._0024aAC();
+		return base._0024VEC();
 	}
 
-	protected override ICommonActorCompInnerPower _0024cAC()
+	protected override ICommonActorCompInnerPower _0024XEC()
 	{
-		return base._0024cAC();
+		return base._0024XEC();
 	}
 
-	protected override ICommonActorCompFetterGroup _0024CAC()
+	protected override ICommonActorCompFetterGroup _0024yEC()
 	{
-		return base._0024CAC();
+		return base._0024yEC();
 	}
 
-	protected override ICommonActorCompDivineWeapon _0024dAC()
+	protected override ICommonActorCompDivineWeapon _0024YEC()
 	{
-		return base._0024dAC();
+		return base._0024YEC();
 	}
 
-	protected override ICommonActorCompStargazing _0024bAC()
+	protected override ICommonActorCompStargazing _0024WEC()
 	{
-		return base._0024bAC();
+		return base._0024WEC();
 	}
 
-	protected override ICommonActorCompStarCrystal _0024DAC()
+	protected override ICommonActorCompStarCrystal _0024zEC()
 	{
-		return base._0024DAC();
+		return base._0024zEC();
 	}
 
-	public override void _0024JBC(BattleActorBase _1, DamageSourceInfo _1)
+	public override void _0024fgC(BattleActorBase _1, DamageSourceInfo _1)
 	{
 		if (m_actorEnv is IBattleCompOwner battleCompOwner)
 		{
-			IBattleCompSouShenCardGroup battleCompSouShenCardGroup = battleCompOwner._0024ZyC();
+			IBattleCompSouShenCardGroup battleCompSouShenCardGroup = battleCompOwner._0024Bdd();
 			if (battleCompSouShenCardGroup != null)
 			{
-				ControllerId controllerId = _0024KbC()._0024rHA();
-				battleCompSouShenCardGroup._0024krC(controllerId, m_instanceCardInfo);
+				ControllerId controllerId = _0024GFC()._0024oHA();
+				battleCompSouShenCardGroup._0024MVC(controllerId, m_instanceCardInfo);
 			}
 		}
-		base._0024JBC(_1, _1);
-		m_instanceCardInfo._0024sLA(null);
+		base._0024fgC(_1, _1);
+		m_instanceCardInfo._0024WLA(null);
 	}
 
-	protected override IBattleActorCompFaBaoEquip _0024MeC()
+	protected override IBattleActorCompFaBaoEquip _0024iIC()
 	{
 		return new BattleActorCompFaBaoEquipFake(this);
 	}
 
-	public override void _0024SEC()
+	public override void _0024OjC()
 	{
 		if (m_actorEnv is IBattleCompOwner battleCompOwner)
 		{
-			IBattleCompSouShenCardGroup battleCompSouShenCardGroup = battleCompOwner._0024ZyC();
+			IBattleCompSouShenCardGroup battleCompSouShenCardGroup = battleCompOwner._0024Bdd();
 			if (battleCompSouShenCardGroup != null)
 			{
-				ControllerId controllerId = _0024KbC()._0024rHA();
-				m_instanceCardInfo._0024sLA(null);
-				battleCompSouShenCardGroup._0024KrC(controllerId, m_instanceCardInfo);
+				ControllerId controllerId = _0024GFC()._0024oHA();
+				m_instanceCardInfo._0024WLA(null);
+				battleCompSouShenCardGroup._0024nVC(controllerId, m_instanceCardInfo);
 			}
 		}
-		base._0024SEC();
+		base._0024OjC();
 	}
 
-	protected void _0024UhA(int _1)
+	protected void _0024RhA(int _1)
 	{
-		_0024dbC(_1);
-		m_compAction._0024pEC(_1 == 0);
+		_0024zfC(_1);
+		m_compAction._0024ljC(_1 == 0);
 	}
 
-	public void _0024vhA(BattleSouShenCard _1)
+	public void _0024shA(BattleSouShenCard _1)
 	{
 		if (m_instanceCardInfo == null)
 		{
 			m_instanceCardInfo = _1;
-			_0024OPC();
+			_0024muC();
 		}
 	}
 
-	public BattleSouShenCard _0024VhA()
+	public BattleSouShenCard _0024ShA()
 	{
 		return m_instanceCardInfo;
 	}
 
-	protected virtual void _0024OPC()
+	protected virtual void _0024muC()
 	{
 	}
 
-	protected virtual bool _0024pPC()
+	protected virtual bool _0024MuC()
 	{
-		ControllerId controllerId = _0024KbC()._0024rHA();
-		return m_actorEnv._0024MAd(controllerId, this);
+		ControllerId controllerId = _0024GFC()._0024oHA();
+		return m_actorEnv._0024Ofd(controllerId, this);
 	}
 
-	protected void _0024whA()
+	protected void _0024thA()
 	{
-		if (_0024pPC())
+		if (_0024MuC())
 		{
-			_0024UhA(1);
-			this._0024bab();
-			this._0024mab(this, _1: true);
-			this._0024bab();
+			_0024RhA(1);
+			this._0024Cab();
+			this._0024Nab(this, _1: true);
+			this._0024Cab();
 		}
 	}
 }

@@ -25,16 +25,16 @@ public static class CrosswordUtil
 		{
 			return false;
 		}
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_CrossWord_Level));
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_CrossWord_Level));
+		Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		int mapId = GetMapId();
 		List<int>  = null;
-		GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_Crossword, 0, out );
+		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Crossword, 0, out );
 		foreach (ConfigDataCrosswordLevelInfo value in ConfigDataLoader.Instance.GetAllConfigDataCrosswordLevelInfo().Values)
 		{
 			if ( == null || (value.MapId == mapId && IsLevelUnlock(value.ID) && !.Contains(value.ID)))
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, 1);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
 				return true;
 			}
 		}
@@ -47,10 +47,10 @@ public static class CrosswordUtil
 		{
 			return false;
 		}
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_CrossWord_Map));
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_CrossWord_Map));
+		Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		ConfigDataProgressRewardInfo progressRewardInfo = GetProgressRewardInfo();
-		if (progressRewardInfo == null || progressRewardInfo.Progress.Count <= GameStaticVar.gamePlayer._0024gQd())
+		if (progressRewardInfo == null || progressRewardInfo.Progress.Count <= GameStaticVar.gamePlayer._0024kvd())
 		{
 			return false;
 		}
@@ -69,7 +69,7 @@ public static class CrosswordUtil
 			}
 			foreach (CrosswordUnlockInfo unlockWord in value.UnlockWordList)
 			{
-				bool flag = GameStaticVar.gamePlayer._0024ufd(unlockWord.AchieveId);
+				bool flag = GameStaticVar.gamePlayer._0024wJd(unlockWord.AchieveId);
 				list.Add(new CrosswordMapUITask.WordInsInfo(unlockWord.Word1, value.ID, flag));
 				list.Add(new CrosswordMapUITask.WordInsInfo(unlockWord.Word2, value.ID, flag));
 			}
@@ -113,7 +113,7 @@ public static class CrosswordUtil
 		}
 		else
 		{
-			foreach (int item2 in GameStaticVar.gamePlayer._0024nkD())
+			foreach (int item2 in GameStaticVar.gamePlayer._0024dPD())
 			{
 				foreach (CrosswordAnswerInfo answer in ConfigDataLoader.Instance.GetConfigDataCrosswordAnswerInfo(item2).AnswerList)
 				{
@@ -125,7 +125,7 @@ public static class CrosswordUtil
 			}
 		}
 		bool flag2 = list2.Count > num2;
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
 		return flag2;
 	}
 
@@ -135,8 +135,8 @@ public static class CrosswordUtil
 		{
 			return false;
 		}
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_CrossWord_Reward));
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, 0);
+		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_CrossWord_Reward));
+		Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
 		ConfigDataProgressRewardInfo progressRewardInfo = GetProgressRewardInfo();
 		if (progressRewardInfo == null)
 		{
@@ -145,9 +145,9 @@ public static class CrosswordUtil
 		int  = 0;
 		for (int i = 0; i < progressRewardInfo.Progress.Count; i++)
 		{
-			if (GameStaticVar.gamePlayer._0024TWD(progressRewardInfo.ID, progressRewardInfo.Progress.get_Item(i), out ))
+			if (GameStaticVar.gamePlayer._0024lce(progressRewardInfo.ID, progressRewardInfo.Progress.get_Item(i), out ))
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, 1);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
 				return true;
 			}
 		}
@@ -157,7 +157,7 @@ public static class CrosswordUtil
 	public static bool IsCrosswordOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_Crossword, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_Crossword, out var _))
 		{
 			if (_1)
 			{
@@ -197,7 +197,7 @@ public static class CrosswordUtil
 			}
 			foreach (CrosswordUnlockInfo unlockWord in value.UnlockWordList)
 			{
-				if (GameStaticVar.gamePlayer._0024ufd(unlockWord.AchieveId))
+				if (GameStaticVar.gamePlayer._0024wJd(unlockWord.AchieveId))
 				{
 					num += 2;
 				}
@@ -216,7 +216,7 @@ public static class CrosswordUtil
 
 	public static bool IsRewardPanelOpen(bool _1 = false)
 	{
-		if (GameStaticVar.gamePlayer._0024gQd() == 0)
+		if (GameStaticVar.gamePlayer._0024kvd() == 0)
 		{
 			if (_1)
 			{
@@ -229,10 +229,10 @@ public static class CrosswordUtil
 
 	public static int GetActivityId()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_Crossword);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_Crossword);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			return iLBOperationalActivityBase._0024dCe();
+			return iLBOperationalActivityBase._0024pIe();
 		}
 		return 0;
 	}
@@ -244,12 +244,12 @@ public static class CrosswordUtil
 
 	public static bool IsAnswerComp(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024nkD().Contains(_1);
+		return GameStaticVar.gamePlayer._0024dPD().Contains(_1);
 	}
 
 	public static bool IsLevelUnlock(int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_Crossword) == null)
+		if (GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_Crossword) == null)
 		{
 			return false;
 		}
@@ -258,7 +258,7 @@ public static class CrosswordUtil
 
 	public static DateTime GetLevelUnlockDateTime(int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_Crossword);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_Crossword);
 		if (iLBOperationalActivityBase == null)
 		{
 			return DateTime.MaxValue;
@@ -268,12 +268,12 @@ public static class CrosswordUtil
 		{
 			return DateTime.MaxValue;
 		}
-		return iLBOperationalActivityBase._0024FCe().AddDays(configDataCrosswordLevelInfo.UnlockDay);
+		return iLBOperationalActivityBase._0024RIe().AddDays(configDataCrosswordLevelInfo.UnlockDay);
 	}
 
 	public static ConfigDataProgressRewardInfo GetProgressRewardInfo()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_Crossword);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_Crossword);
 		ConfigDataProgressRewardInfo result = null;
 		ConfigDataProgressRewardInfo configDataProgressRewardInfo = null;
 		foreach (ConfigDataProgressRewardInfo value in ConfigDataLoader.Instance.GetAllConfigDataProgressRewardInfo().Values)
@@ -282,7 +282,7 @@ public static class CrosswordUtil
 			{
 				result = value;
 			}
-			if (iLBOperationalActivityBase != null && value.GameFunctionType == GameFunctionType.GameFunctionType_Crossword && value.ActivityID == iLBOperationalActivityBase._0024dCe())
+			if (iLBOperationalActivityBase != null && value.GameFunctionType == GameFunctionType.GameFunctionType_Crossword && value.ActivityID == iLBOperationalActivityBase._0024pIe())
 			{
 				configDataProgressRewardInfo = value;
 			}

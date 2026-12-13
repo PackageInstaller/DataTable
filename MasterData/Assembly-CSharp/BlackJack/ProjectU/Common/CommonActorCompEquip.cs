@@ -24,58 +24,58 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		_0024Zj = _1;
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		int num = m_owner._0024Qcd()._0024QeC();
-		List<CharacterEquipInstanceInfo> list = _0024Zj._0024KnC();
+		int num = m_owner._0024SGd()._0024MIC();
+		List<CharacterEquipInstanceInfo> list = _0024Zj._0024HRC();
 		_0024zj = new ActorCompEquipPropertiesProvider(m_owner, num, list);
-		_0024BJ = m_owner._0024Qcd();
+		_0024BJ = m_owner._0024SGd();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		m_owner._0024pcd()._0024gjC(this);
-		m_owner._0024Ocd()._0024zJC(_0024zj);
-		m_owner._0024lAC()._0024zJC(_0024zj);
+		m_owner._0024rGd()._0024CNC(this);
+		m_owner._0024QGd()._0024VoC(_0024zj);
+		m_owner._0024hfC()._0024VoC(_0024zj);
 		return true;
 	}
 
-	public IEnumerable<CharacterEquipInstanceInfo> _0024tIC()
+	public IEnumerable<CharacterEquipInstanceInfo> _0024PnC()
 	{
-		return _0024Zj._0024KnC();
+		return _0024Zj._0024HRC();
 	}
 
-	public void _0024TIC(CharacterEquipType _1)
+	public void _0024qnC(CharacterEquipType _1)
 	{
-		_0024Zj._0024HnC(_1);
-		int num = _0024Zj._0024inC(_1);
-		_0024zj._0024sV(_1, num);
+		_0024Zj._0024ERC(_1);
+		int num = _0024Zj._0024fRC(_1);
+		_0024zj._0024RV(_1, num);
 		if (_0024aJ != null)
 		{
 			_0024aJ();
 		}
 	}
 
-	public void _0024uIC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024QnC(CharacterEquipType _1, InstanceBagItem _1)
 	{
-		_0024Zj._0024LnC(_1, _1);
+		_0024Zj._0024IRC(_1, _1);
 	}
 
-	public void _0024UIC(CharacterEquipType _1)
+	public void _0024rnC(CharacterEquipType _1)
 	{
-		_0024Zj._0024mnC(_1);
+		_0024Zj._0024jRC(_1);
 	}
 
-	public bool _0024vIC(InstanceBagItem _1, out int _1)
+	public bool _0024RnC(InstanceBagItem _1, out int _1)
 	{
 		if (_1 == null)
 		{
@@ -88,7 +88,7 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 			_1 = 3101;
 			return false;
 		}
-		CareerType item = _0024BJ._0024ibC();
+		CareerType item = _0024BJ._0024eFC();
 		if (!configDataEnchantmentScrollInfo.Careers.Contains(item))
 		{
 			_1 = 3222;
@@ -98,7 +98,7 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		return true;
 	}
 
-	public void _0024VIC(CharacterEquipType _1, int _1)
+	public void _0024snC(CharacterEquipType _1, int _1)
 	{
 		if (_0024AJ != null)
 		{
@@ -106,7 +106,7 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		}
 	}
 
-	public void _0024WIC(CharacterEquipType _1)
+	public void _0024tnC(CharacterEquipType _1)
 	{
 		if (_0024bJ != null)
 		{
@@ -114,19 +114,19 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		}
 	}
 
-	public bool _0024wIC(CharacterEquipType _1, InstanceBagItem _1)
+	public bool _0024SnC(CharacterEquipType _1, InstanceBagItem _1)
 	{
-		return _0024Zj._0024MnC(_1, _1);
+		return _0024Zj._0024JRC(_1, _1);
 	}
 
-	public int _0024xIC()
+	public int _0024TnC()
 	{
 		int num = 0;
-		foreach (ConfigDataCharacterEquipSuitInfo item in _0024zj._0024SV())
+		foreach (ConfigDataCharacterEquipSuitInfo item in _0024zj._0024sV())
 		{
 			num += item.BattlePower;
 		}
-		foreach (CharacterEquipInstanceInfo item2 in _0024Zj._0024KnC())
+		foreach (CharacterEquipInstanceInfo item2 in _0024Zj._0024HRC())
 		{
 			if (item2 != null && item2.m_scrollInfo != null)
 			{
@@ -140,46 +140,46 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		return num;
 	}
 
-	public Dictionary<CharacterEquipType, InstanceBagItem> _0024XIC()
+	public Dictionary<CharacterEquipType, InstanceBagItem> _0024unC()
 	{
-		return _0024Zj._0024lnC();
+		return _0024Zj._0024iRC();
 	}
 
-	public InstanceBagItem _0024yIC(CharacterEquipType _1)
+	public InstanceBagItem _0024UnC(CharacterEquipType _1)
 	{
-		return _0024Zj._0024jnC(_1);
+		return _0024Zj._0024gRC(_1);
 	}
 
-	public void _0024YIC(CharacterEquipType _1, InstanceBagItem _1)
+	public void _0024vnC(CharacterEquipType _1, InstanceBagItem _1)
 	{
-		_0024Zj._0024JnC(_1, _1);
+		_0024Zj._0024GRC(_1, _1);
 	}
 
-	public void _0024zIC(Action _1)
+	public void _0024VnC(Action _1)
 	{
 		_0024aJ = (Action)Delegate.Combine(_0024aJ, _1);
 	}
 
-	public void _0024ZIC(Action<CharacterEquipType, int> _1)
+	public void _0024wnC(Action<CharacterEquipType, int> _1)
 	{
 		_0024AJ = (Action<CharacterEquipType, int>)Delegate.Combine(_0024AJ, _1);
 	}
 
-	public void _0024ajC(Action<CharacterEquipType> _1)
+	public void _0024WnC(Action<CharacterEquipType> _1)
 	{
 		_0024bJ = (Action<CharacterEquipType>)Delegate.Combine(_0024bJ, _1);
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.Equip;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
 		List<int> list = new List<int>();
-		list.AddRange(_0024zj._0024TV());
-		foreach (CharacterEquipInstanceInfo item in _0024Zj._0024KnC())
+		list.AddRange(_0024zj._0024tV());
+		foreach (CharacterEquipInstanceInfo item in _0024Zj._0024HRC())
 		{
 			if (item.m_scrollInfo != null)
 			{
@@ -190,7 +190,7 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 				}
 			}
 		}
-		List<int> list2 = _0024ev();
+		List<int> list2 = _0024Dv();
 		if (list2.Count > 0)
 		{
 			list.AddRange(list2);
@@ -198,16 +198,16 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		return list;
 	}
 
-	public int _0024SIC(CharacterEquipType _1)
+	public int _0024pnC(CharacterEquipType _1)
 	{
-		return _0024Zj._0024inC(_1);
+		return _0024Zj._0024fRC(_1);
 	}
 
-	private List<int> _0024ev()
+	private List<int> _0024Dv()
 	{
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
-		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024Zj._0024lnC())
+		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item in _0024Zj._0024iRC())
 		{
 			if (item.Value != null)
 			{
@@ -215,7 +215,7 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 			}
 		}
 		List<int> list3 = new List<int>();
-		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item2 in _0024Zj._0024lnC())
+		foreach (KeyValuePair<CharacterEquipType, InstanceBagItem> item2 in _0024Zj._0024iRC())
 		{
 			InstanceBagItem value = item2.Value;
 			if (value == null)
@@ -244,9 +244,9 @@ public class CommonActorCompEquip : CommonActorCompBase, ICommonActorCompEquip, 
 		return list;
 	}
 
-	public override void _0024pIC()
+	public override void _0024LnC()
 	{
-		base._0024pIC();
-		_0024zj._0024pIC();
+		base._0024LnC();
+		_0024zj._0024LnC();
 	}
 }

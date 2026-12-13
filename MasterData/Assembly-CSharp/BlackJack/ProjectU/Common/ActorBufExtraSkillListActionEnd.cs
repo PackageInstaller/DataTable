@@ -10,13 +10,13 @@ public class ActorBufExtraSkillListActionEnd : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (m_owner._0024KbC() is BattleTeamPlayer battleTeamPlayer)
+		if (m_owner._0024GFC() is BattleTeamPlayer battleTeamPlayer)
 		{
-			string text = battleTeamPlayer._0024IIA();
+			string text = battleTeamPlayer._0024EIA();
 			IBattleActorEnv battleActorEnv = _0024El();
-			DebugUtility._0024Odb("ActorBufExtraSkillListActionEnd trigger, actorId:{0}, pos:{1}, playerCtx:{2}, sessionId:{3}, randomSeed:{4}, lastResult:{5}", m_owner._0024EbC(), m_owner._0024WbC(), text, battleActorEnv._0024FZC(), battleActorEnv._0024fZC(), battleActorEnv._0024EZC());
+			DebugUtility._0024qdb("ActorBufExtraSkillListActionEnd trigger, actorId:{0}, pos:{1}, playerCtx:{2}, sessionId:{3}, randomSeed:{4}, lastResult:{5}", m_owner._0024AFC(), m_owner._0024SFC(), text, battleActorEnv._0024Hed(), battleActorEnv._0024hed(), battleActorEnv._0024Ged());
 		}
 		int num = Config.FuncParams.get_Item(0);
 		int num2 = Config.FuncParams.get_Item(Config.FuncParams.Count - 1);

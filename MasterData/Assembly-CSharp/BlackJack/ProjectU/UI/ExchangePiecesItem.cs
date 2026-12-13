@@ -71,14 +71,14 @@ public class ExchangePiecesItem : UIControllerBase
 			int num3 = ((configDataItemInfo.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo.ID : 0);
 			ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.after.get_Item(0).ItemId);
 			int num4 = ((configDataItemInfo2.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo2.ID : 0);
-			num = GameStaticVar.gamePlayer._0024kRD(configDataCardPoolExchangeNewInfo.ID, num3, num4);
+			num = GameStaticVar.gamePlayer._0024BxD(configDataCardPoolExchangeNewInfo.ID, num3, num4);
 			m_newCfg = configDataCardPoolExchangeNewInfo;
 		}
 		else
 		{
 			ConfigDataCardPoolExchangeInfo configDataCardPoolExchangeInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolExchangeInfo(_1.cfgId);
 			num2 = configDataCardPoolExchangeInfo.ExchangeTimes;
-			num = GameStaticVar.gamePlayer._0024JRD(configDataCardPoolExchangeInfo.ID);
+			num = GameStaticVar.gamePlayer._0024bxD(configDataCardPoolExchangeInfo.ID);
 			m_oldCfg = configDataCardPoolExchangeInfo;
 		}
 		m_txtChangeTimes.text = $"{num}/{num2}";
@@ -111,7 +111,7 @@ public class ExchangePiecesItem : UIControllerBase
 			{
 				m_itemConsumeDummy1.SetActiveSafely(_1: true);
 			}
-			int num5 = GameStaticVar.gamePlayer._0024MOd(_1.before.get_Item(i).ItemId, _1.before.get_Item(i).ItemType);
+			int num5 = GameStaticVar.gamePlayer._0024Qtd(_1.before.get_Item(i).ItemId, _1.before.get_Item(i).ItemType);
 			string text = num5.ToString();
 			if (num5 < _1.before.get_Item(i).Count)
 			{
@@ -164,10 +164,10 @@ public class ExchangePiecesItem : UIControllerBase
 		}
 		ItemInfo fragmentItemInfo = _1.before.Find((ItemInfo itemInfo) => itemInfo.ItemType == ItemType.ItemType_CharacterFragment);
 		int iD = ConfigDataLoader.Instance.GetAllConfigDataCharacterBaseInfo().FirstOrDefault((KeyValuePair<int, ConfigDataCharacterBaseInfo> keyValuePair) => keyValuePair.Value.FragmentItem_ID == fragmentItemInfo.ItemId).Value.ID;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(iD);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(iD);
 		if (staticActor != null)
 		{
-			flag2 = staticActor._0024dGd();
+			flag2 = staticActor._0024Fld();
 		}
 		if (!flag2 && iD > 0)
 		{
@@ -189,10 +189,10 @@ public class ExchangePiecesItem : UIControllerBase
 		if (m_exchangeItem.after.get_Item(0).ItemType == ItemType.ItemType_CharacterFragment)
 		{
 			int num = CharacterUtil.FragmentToCharId(m_exchangeItem.after.get_Item(0).ItemId);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num);
-			if (staticActor != null && staticActor._0024dGd())
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
+			if (staticActor != null && staticActor._0024Fld())
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ShiZhiShaExchangeTip), () =>
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShiZhiShaExchangeTip), () =>
 				{
 					StopAllCoroutines();
 					StartCoroutine(ExchangeDelay());
@@ -218,7 +218,7 @@ public class ExchangePiecesItem : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_exchangeItem.after.get_Item(0).ItemId);
 		int toId = ((m_exchangeItem.isNew && configDataItemInfo2.ItemType == ItemType.ItemType_CharacterFragment) ? configDataItemInfo2.ID : 0);
 		ConfigDataItemInfo configDataItemInfo3 = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_exchangeItem.after.get_Item(0).ItemId);
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DustExchangeWarning), ConfigDataUtils._0024kGb(configDataItemInfo3.ItemNameStrKey), m_exchangeItem.after.get_Item(0).Count), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DustExchangeWarning), ConfigDataUtils._0024MGb(configDataItemInfo3.ItemNameStrKey), m_exchangeItem.after.get_Item(0).Count), () =>
 		{
 			SelectCardGetAccRewardNetTask selectCardGetAccRewardNetTask = new SelectCardGetAccRewardNetTask(m_exchangeItem.cfgId, m_exchangeItem.isNew, fromId, toId);
 			selectCardGetAccRewardNetTask.onGetRwd = OnGetRwd;

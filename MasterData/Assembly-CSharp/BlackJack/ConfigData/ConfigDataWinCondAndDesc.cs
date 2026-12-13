@@ -69,7 +69,7 @@ public sealed class ConfigDataWinCondAndDesc : IMessage<ConfigDataWinCondAndDesc
 		}
 	}
 
-	public string WinDesc => ConfigDataUtils._0024kGb(WinDescStrKey);
+	public string WinDesc => ConfigDataUtils._0024MGb(WinDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWinCondAndDesc()

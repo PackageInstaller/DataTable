@@ -9,7 +9,7 @@ public sealed class PreviewLevelDataSection : PreviewLevelDataSectionBase, IClie
 	{
 		ClearInitedData();
 		PreviewLevelDataSectionNtf previewLevelDataSectionNtf = _1 as PreviewLevelDataSectionNtf;
-		_0024jcb((ushort)previewLevelDataSectionNtf.Version, (ushort)previewLevelDataSectionNtf.Version);
+		_0024Kcb((ushort)previewLevelDataSectionNtf.Version, (ushort)previewLevelDataSectionNtf.Version);
 		foreach (int passLevelId in previewLevelDataSectionNtf.PassLevelIds)
 		{
 			PassLevelIdSet.Add(passLevelId);

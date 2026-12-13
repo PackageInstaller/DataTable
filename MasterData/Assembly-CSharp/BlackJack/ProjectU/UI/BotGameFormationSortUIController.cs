@@ -73,7 +73,7 @@ public class BotGameFormationSortUIController : UIControllerBase
 			{
 				continue;
 			}
-			CharacterShowInfo characterShowInfo = ((GameStaticVar.gamePlayer._0024ahD(_1.get_Item(i)) is StaticActor staticActor) ? new CharacterShowInfo(staticActor) : null);
+			CharacterShowInfo characterShowInfo = ((GameStaticVar.gamePlayer._0024qmD(_1.get_Item(i)) is StaticActor staticActor) ? new CharacterShowInfo(staticActor) : null);
 			if (characterShowInfo != null)
 			{
 				m_actorIdList.Add(_1.get_Item(i));

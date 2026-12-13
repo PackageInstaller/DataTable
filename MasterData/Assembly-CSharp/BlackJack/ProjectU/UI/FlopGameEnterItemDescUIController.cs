@@ -70,7 +70,7 @@ public class FlopGameEnterItemDescUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_panelState.SetToUIStateExtra("Show");
-		m_nameText.text = ConfigDataUtils._0024kGb(m_curBagItem.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_curBagItem.ItemConfig.ItemNameStrKey);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_curBagItem.m_itemId);
 		m_itemCtrl.SetItemInfo(m_curBagItem);
 		UIUtility.SetRareImg(m_fontImage_Level, m_curBagItem.ItemConfig.Rarity);

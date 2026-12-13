@@ -8,22 +8,22 @@ namespace BlackJack.ProjectU.Common;
 public class CustomMail : Mail
 {
 	[CompilerGenerated]
-	private uint _0024JJA;
+	private uint _0024MJA;
 
 	[CompilerGenerated]
-	private uint _0024kJA;
+	private uint _0024nJA;
 
 	[CompilerGenerated]
-	private bool _0024KJA;
+	private bool _0024NJA;
 
 	[CompilerGenerated]
-	private string _0024lJA;
+	private string _0024oJA;
 
 	[CompilerGenerated]
-	private string _0024LJA;
+	private string _0024OJA;
 
 	[CompilerGenerated]
-	private GameFunctionType _0024mJA;
+	private GameFunctionType _0024pJA;
 
 	public List<ItemInfo> Attachments = new List<ItemInfo>();
 
@@ -32,12 +32,12 @@ public class CustomMail : Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024JJA;
+			return _0024MJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JJA = value;
+			_0024MJA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class CustomMail : Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024kJA;
+			return _0024nJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kJA = value;
+			_0024nJA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class CustomMail : Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024KJA;
+			return _0024NJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KJA = value;
+			_0024NJA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class CustomMail : Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024lJA;
+			return _0024oJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lJA = value;
+			_0024oJA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class CustomMail : Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024LJA;
+			return _0024OJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LJA = value;
+			_0024OJA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class CustomMail : Mail
 		[CompilerGenerated]
 		get
 		{
-			return _0024mJA;
+			return _0024pJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mJA = value;
+			_0024pJA = value;
 		}
 	}
 
@@ -140,8 +140,8 @@ public class CustomMail : Mail
 		MailType = MailType.MailType_Custom;
 		InstanceId = _1.InstanceId;
 		Status = _1.Status;
-		Title = _1._0024pdd();
-		Content = _1._0024Qdd();
+		Title = _1._0024rHd();
+		Content = _1._0024SHd();
 		SendTime = _1.SendTime;
 		ReadTime = _1.ReadTime;
 		ExpiredTime = _1.Config.ExpiredTime;
@@ -149,9 +149,9 @@ public class CustomMail : Mail
 		GotDeleted = _1.Config.GotDeleted;
 		TargetTypeId = _1.TargetTypeId;
 		JumpFuncType = _1.Config.JumpFuncType;
-		if (_1._0024Odd())
+		if (_1._0024QHd())
 		{
-			Attachments.AddRange(_1._0024qdd());
+			Attachments.AddRange(_1._0024sHd());
 		}
 		if (_1 != null)
 		{
@@ -164,8 +164,8 @@ public class CustomMail : Mail
 		MailType = MailType.MailType_Custom;
 		InstanceId = _1.InstanceId;
 		Status = _1.Status;
-		Title = _1._0024pdd();
-		Content = _1._0024Qdd();
+		Title = _1._0024rHd();
+		Content = _1._0024SHd();
 		SendTime = _1.SendTime;
 		ReadTime = _1.ReadTime;
 		ExpiredTime = _1.Config.ExpiredTime;
@@ -173,9 +173,9 @@ public class CustomMail : Mail
 		GotDeleted = _1.Config.GotDeleted;
 		TargetTypeId = _1.TargetTypeId;
 		JumpFuncType = _1.Config.JumpFuncType;
-		if (_1._0024Odd())
+		if (_1._0024QHd())
 		{
-			Attachments.AddRange(_1._0024qdd());
+			Attachments.AddRange(_1._0024sHd());
 		}
 		if (_1 != null)
 		{
@@ -183,7 +183,7 @@ public class CustomMail : Mail
 		}
 	}
 
-	public override bool _0024Odd()
+	public override bool _0024QHd()
 	{
 		if (Attachments != null)
 		{
@@ -192,7 +192,7 @@ public class CustomMail : Mail
 		return false;
 	}
 
-	public override List<ItemInfo> _0024qdd()
+	public override List<ItemInfo> _0024sHd()
 	{
 		if (Attachments.Count > 0)
 		{
@@ -201,27 +201,27 @@ public class CustomMail : Mail
 		return null;
 	}
 
-	public override string _0024Qdd()
+	public override string _0024SHd()
 	{
 		return Content;
 	}
 
-	public override bool _0024rdd()
+	public override bool _0024tHd()
 	{
 		return GotDeleted;
 	}
 
-	public override int _0024Rdd()
+	public override int _0024THd()
 	{
 		return 0;
 	}
 
-	public override GameFunctionType _0024sdd()
+	public override GameFunctionType _0024uHd()
 	{
 		return JumpFuncType;
 	}
 
-	public override Mail _0024Sdd()
+	public override Mail _0024UHd()
 	{
 		CustomMail customMail = new CustomMail();
 		customMail.MailType = MailType;
@@ -237,17 +237,17 @@ public class CustomMail : Mail
 		customMail.GotDeleted = GotDeleted;
 		customMail.TargetTypeId = TargetTypeId;
 		customMail.JumpFuncType = JumpFuncType;
-		customMail._0024mjb(_0024Mjb());
+		customMail._0024Ojb(_0024pjb());
 		return customMail;
 	}
 
-	public override string _0024pdd()
+	public override string _0024rHd()
 	{
 		return Title;
 	}
 
-	public override TimeSpan _0024Pdd(DateTime _1)
+	public override TimeSpan _0024RHd(DateTime _1)
 	{
-		return _0024ljb(_1, ExpiredTime, ReadExpiredTime, GotDeleted);
+		return _0024Njb(_1, ExpiredTime, ReadExpiredTime, GotDeleted);
 	}
 }

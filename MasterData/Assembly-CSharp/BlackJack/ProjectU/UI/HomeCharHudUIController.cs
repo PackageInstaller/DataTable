@@ -24,7 +24,7 @@ public class HomeCharHudUIController : UIControllerBase
 	public void Init()
 	{
 		DeactiveList();
-		Dictionary<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> dictionary = GameStaticVar.gamePlayer._0024LVD().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value);
+		Dictionary<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> dictionary = GameStaticVar.gamePlayer._0024dbe().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value);
 		int num = 0;
 		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in dictionary)
 		{

@@ -89,8 +89,8 @@ public class CTriditionalStyleStoryLevelItemUIController : UIControllerBase
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
 		m_levelNameText.SetTextSafely(configDataUnrealSeaLevelInfo.Desc);
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024WTD(_1);
-		bool flag2 = GameStaticVar.gamePlayer._0024yTD(m_activityId, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out _2) && (configDataUnrealSeaLevelInfo.PreLevel == null || GameStaticVar.gamePlayer._0024WTD(configDataUnrealSeaLevelInfo.PreLevel.ID));
+		bool flag = GameStaticVar.gamePlayer._0024ozD(_1);
+		bool flag2 = GameStaticVar.gamePlayer._0024PzD(m_activityId, configDataUnrealSeaLevelInfo.Belong.Belong.ID, out _2) && (configDataUnrealSeaLevelInfo.PreLevel == null || GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.PreLevel.ID));
 		CommonUIStateController levelStateCtrl = m_levelStateCtrl;
 		string text;
 		if (flag2)

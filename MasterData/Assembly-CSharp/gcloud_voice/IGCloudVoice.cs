@@ -1,6 +1,3 @@
-using System;
-using UnityEngine;
-
 namespace gcloud_voice;
 
 public abstract class IGCloudVoice : IGCloudVoiceExtension
@@ -14,11 +11,6 @@ public abstract class IGCloudVoice : IGCloudVoiceExtension
 			if (instance == null)
 			{
 				instance = new GCloudVoiceEngine();
-				GCloudVoiceEngine.PrintLog("GCloudVoice_C# API: Call java from c sharp before");
-				AndroidJavaObject androidJavaObject = new AndroidJavaClass("com.unity3d.player.UnityPlayer").GetStatic<AndroidJavaObject>("currentActivity");
-				AndroidJavaObject androidJavaObject2 = androidJavaObject.Call<AndroidJavaObject>("getApplicationContext", Array.Empty<object>());
-				new AndroidJavaClass("com.tencent.gcloud.voice.GCloudVoiceEngine").CallStatic<AndroidJavaObject>("getInstance", Array.Empty<object>()).Call<int>("init", new object[2] { androidJavaObject2, androidJavaObject });
-				GCloudVoiceEngine.PrintLog("GCloudVoice_C# API: Call java from c sharp after");
 			}
 			return instance;
 		}

@@ -216,9 +216,9 @@ public class DelegateUIController : UIControllerBase
 		for (int i = 0; i < _1.Count; i++)
 		{
 			ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase = _1.get_Item(i);
-			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(iLBProcessingDelegateMissionBase._0024elD()).Type == DelegateType.DelegateType_Assist)
+			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(iLBProcessingDelegateMissionBase._0024uqD()).Type == DelegateType.DelegateType_Assist)
 			{
-				if (iLBProcessingDelegateMissionBase._0024HlD())
+				if (iLBProcessingDelegateMissionBase._0024XqD())
 				{
 					m_coSlot.transform.SetSiblingIndex(1);
 				}
@@ -229,7 +229,7 @@ public class DelegateUIController : UIControllerBase
 				m_coSlot.UpdateView(_1: false, iLBProcessingDelegateMissionBase, _1);
 				flag = true;
 			}
-			else if (num < m_slotList.Count && !iLBProcessingDelegateMissionBase._0024HlD())
+			else if (num < m_slotList.Count && !iLBProcessingDelegateMissionBase._0024XqD())
 			{
 				m_slotList.get_Item(num).UpdateView(num >= _1, iLBProcessingDelegateMissionBase, _1);
 				num++;
@@ -252,7 +252,7 @@ public class DelegateUIController : UIControllerBase
 		}
 		if (!flag)
 		{
-			List<WaitCooperateDelegateMissionInfo> list = GameStaticVar.gamePlayer._0024PKD();
+			List<WaitCooperateDelegateMissionInfo> list = GameStaticVar.gamePlayer._0024FqD();
 			m_coSlot.UpdateView(_1: false, list.GetValueSafely(0), _1);
 			m_coSlot.transform.SetAsLastSibling();
 		}

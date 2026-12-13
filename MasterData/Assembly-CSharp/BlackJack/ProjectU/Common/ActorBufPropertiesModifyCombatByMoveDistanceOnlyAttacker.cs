@@ -10,23 +10,23 @@ public class ActorBufPropertiesModifyCombatByMoveDistanceOnlyAttacker : ActorBuf
 	{
 	}
 
-	protected override PropertiesId _0024hhC()
+	protected override PropertiesId _0024DLC()
 	{
 		return (PropertiesId)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override Fix64 _0024HhC()
+	protected override Fix64 _0024eLC()
 	{
-		int num = ((_0024BQ() > _0024bQ()) ? _0024bQ() : _0024BQ());
+		int num = ((_0024bQ() > _0024AQ()) ? _0024AQ() : _0024bQ());
 		return (Fix64)(m_confInfo.FuncParams.get_Item(1) * num);
 	}
 
-	private int _0024bQ()
+	private int _0024AQ()
 	{
-		return m_owner._0024GEC();
+		return m_owner._0024CjC();
 	}
 
-	private int _0024BQ()
+	private int _0024bQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

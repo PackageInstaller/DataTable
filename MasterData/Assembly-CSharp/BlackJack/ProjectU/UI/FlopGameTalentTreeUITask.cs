@@ -142,8 +142,8 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		m_detailUICtrl = m_uiCtrlArray[1] as FlopGameTalentTreeDetailUICtrl;
 		m_detailUICtrl.SetButtonClickListener("m_btnBg", OnDetailUICloseBtnClick);
 		m_detailUICtrl.SetButtonClickListener("m_btnStudy", OnStudyBtnClick);
-		m_playerContext.GamePlayer._0024hkd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024hkd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -152,8 +152,8 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		{
 			m_uiCtrl.EventOnNodeViewClick -= OnNodeViewClickEvent;
 		}
-		m_playerContext.GamePlayer._0024Hkd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024Hkd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
 		base.ClearAllContextAndRes();
 	}
 
@@ -200,7 +200,7 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		if (m_selectedFacultyCfg != null)
 		{
 			int iD = m_selectedFacultyCfg.ID;
-			bool flag = m_playerContext.GamePlayer._0024zyd(iD, out var _2);
+			bool flag = m_playerContext.GamePlayer._0024jdD(iD, out var _2);
 			Log($"Click study FacultyId {iD}, canStudy code {_2}");
 			if (!flag)
 			{
@@ -246,10 +246,10 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 	{
 		base.OnReconnectInitEnd();
 		Log("OnReconnect");
-		m_playerContext.GamePlayer._0024Hkd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024hkd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024Hkd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
-		m_playerContext.GamePlayer._0024hkd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
 	}
 
 	public void InitData(UIIntent _1, bool _1)
@@ -301,7 +301,7 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 	{
 		if ((bool)m_uiCtrl)
 		{
-			int num = m_playerContext.GamePlayer._0024QWD();
+			int num = m_playerContext.GamePlayer._0024ice();
 			m_uiCtrl.RefreshLevelLine(num);
 			m_uiCtrl.SetLevelText(num.ToString());
 		}

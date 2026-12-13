@@ -10,6 +10,6 @@ public class GuideConditionMoziLevelFinished : GuideCondition
 	{
 		int param = GetParam<int>(0);
 		bool param2 = GetParam<bool>(1);
-		return GameStaticVar.gamePlayer._0024puD(param) == param2;
+		return GameStaticVar.gamePlayer._0024GZD(param) == param2;
 	}
 }

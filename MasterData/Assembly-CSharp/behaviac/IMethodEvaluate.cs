@@ -2,5 +2,5 @@ namespace behaviac;
 
 public interface IMethodEvaluate<T>
 {
-	T _0024nTc(Agent _1);
+	T _0024jyc(Agent _1);
 }

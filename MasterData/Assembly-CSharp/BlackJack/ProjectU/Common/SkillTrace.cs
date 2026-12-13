@@ -13,10 +13,10 @@ public class SkillTrace
 		SkillID = _1;
 	}
 
-	public FormulaTrace _0024PYA(string _1, BattleActorChar _1, BattleActorChar _1)
+	public FormulaTrace _0024QYA(string _1, BattleActorChar _1, BattleActorChar _1)
 	{
 		FormulaTrace formulaTrace = new FormulaTrace();
-		formulaTrace._0024oYA(_1, _1, _1);
+		formulaTrace._0024pYA(_1, _1, _1);
 		FormulaTraceLst.Add(formulaTrace);
 		return formulaTrace;
 	}

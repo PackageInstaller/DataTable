@@ -367,7 +367,7 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 
 	private void EventOnQualityChange()
 	{
-		bool flag = DeviceInfoRatingHelper._0024INb();
+		bool flag = DeviceInfoRatingHelper._0024mNb();
 		m_normalCharacterMaxSize = 15;
 		m_normalCharacterMinSize = 10;
 		m_characterSpineMaxSize = 15;

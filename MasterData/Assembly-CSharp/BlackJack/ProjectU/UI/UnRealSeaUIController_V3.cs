@@ -116,9 +116,9 @@ public sealed class UnRealSeaUIController_V3 : UIControllerBase
 			}
 			m_starCtrl.Show(cfg);
 			m_goGMGroup.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtTimePeriold.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024gCe().ToString(text);
-			m_txtTimeEndGetRwd.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024GCe().ToString(text);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtTimePeriold.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
+			m_txtTimeEndGetRwd.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024SIe().ToString(text);
 		}
 	}
 
@@ -146,7 +146,7 @@ public sealed class UnRealSeaUIController_V3 : UIControllerBase
 			m_txtSweepTicketObj.SetActiveSafely(m_belongtask.m_Cfg.SweepItem > 0);
 			if (m_txtSweepTickets != null)
 			{
-				m_txtSweepTickets.text = m_playerContext.GamePlayer._0024MOd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString();
+				m_txtSweepTickets.text = m_playerContext.GamePlayer._0024Qtd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString();
 			}
 		}
 	}

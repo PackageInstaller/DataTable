@@ -7,7 +7,7 @@ public class BattleCompFaBaoFake : BattleCompBase, IBattleCompFaBao, IBattleComp
 	{
 	}
 
-	public void _0024iqC(BattleEvent _1)
+	public void _0024KUC(BattleEvent _1)
 	{
 	}
 }

@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanEventBattleResult
 {
 	[CompilerGenerated]
-	private bool _0024pvA;
+	private bool _0024gxA;
 
 	[CompilerGenerated]
-	private List<int> _0024PvA;
+	private List<int> _0024GxA;
 
 	[CompilerGenerated]
-	private BattleRecord _0024qvA;
+	private BattleRecord _0024hxA;
 
 	[CompilerGenerated]
-	private BattleStatisticsInfo _0024QvA;
+	private BattleStatisticsInfo _0024HxA;
 
 	public bool IsWin
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024pvA;
+			return _0024gxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pvA = value;
+			_0024gxA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class YunShanEventBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024PvA;
+			return _0024GxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PvA = value;
+			_0024GxA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class YunShanEventBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024qvA;
+			return _0024hxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qvA = value;
+			_0024hxA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class YunShanEventBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024QvA;
+			return _0024HxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QvA = value;
+			_0024HxA = value;
 		}
 	}
 }

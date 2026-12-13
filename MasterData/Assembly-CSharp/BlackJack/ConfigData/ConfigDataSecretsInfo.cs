@@ -185,7 +185,7 @@ public sealed class ConfigDataSecretsInfo : IMessage<ConfigDataSecretsInfo>, IMe
 		}
 	}
 
-	public string SecretsTopName => ConfigDataUtils._0024kGb(SecretsTopNameStrKey);
+	public string SecretsTopName => ConfigDataUtils._0024MGb(SecretsTopNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSecretsInfo()

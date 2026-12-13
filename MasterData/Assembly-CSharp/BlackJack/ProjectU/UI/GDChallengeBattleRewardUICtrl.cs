@@ -61,7 +61,7 @@ public class GDChallengeBattleRewardUICtrl : UIControllerBase
 		bool flag = false;
 		if (_1.EndWeeks > 0)
 		{
-			DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
+			DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
 			if (GDTribulationMainUtil.GetChallengeTreasureEndTime(configDataGDTribulationLevelInfo.EntryId, _1) < dateTime)
 			{
 				flag = true;

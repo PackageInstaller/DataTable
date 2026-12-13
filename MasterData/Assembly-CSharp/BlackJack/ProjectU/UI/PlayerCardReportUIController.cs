@@ -93,7 +93,7 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 	public void SetData(BusinessCard _1)
 	{
 		m_cardInfo = _1;
-		m_isMyself = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024PeD());
+		m_isMyself = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD());
 	}
 
 	public void SwitchAndUpdateReportUI()
@@ -244,7 +244,7 @@ public sealed class PlayerCardReportUIController : UIControllerBase
 		m_bottomTipGroup.SetActiveSafely(m_isMyself);
 		if (m_isMyself)
 		{
-			bool flag = m_cardInfo.Summary._0024rib(PeakArenaFlag.HistoryRecord);
+			bool flag = m_cardInfo.Summary._0024Tib(PeakArenaFlag.HistoryRecord);
 			CommonUIStateController component = m_button.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{

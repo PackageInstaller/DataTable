@@ -58,14 +58,14 @@ public class CaveRaidActorController : MonoBehaviour
 		m_actorId = _1;
 		m_newCharacterManager = _1;
 		Empty();
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-		m_sceneActor = SceneActorUtility.CreateNormalSceneActor(staticActor._0024QeC(), staticActor._0024wDC(), staticActor._0024ReC(), transform);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		m_sceneActor = SceneActorUtility.CreateNormalSceneActor(staticActor._0024MIC(), staticActor._0024RiC(), staticActor._0024NIC(), transform);
 		if (m_sceneActor != null)
 		{
 			m_sceneActor.gameObject.SetLayer(LayerMask.NameToLayer("Character"));
 			m_anim = m_sceneActor.GetComponentInChildren<Animator>();
 			m_isEmpty = false;
-			m_newCharacterManager.AddActor(staticActor._0024QeC(), m_sceneActor);
+			m_newCharacterManager.AddActor(staticActor._0024MIC(), m_sceneActor);
 		}
 		else
 		{

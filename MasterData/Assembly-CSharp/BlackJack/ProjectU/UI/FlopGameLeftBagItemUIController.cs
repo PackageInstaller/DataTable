@@ -56,7 +56,7 @@ public class FlopGameLeftBagItemUIController : UIControllerBase
 	{
 		BagItem = _1;
 		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1.m_itemId);
-		IsBan = GameStaticVar.gamePlayer._0024Lyd();
+		IsBan = GameStaticVar.gamePlayer._0024VCD();
 		m_eItemMode = _1;
 		ShowInternal();
 	}

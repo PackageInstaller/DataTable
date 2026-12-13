@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorStargazingDataContainer
 {
-	IEnumerable<CharacterStargazingStepInfo> _0024znC();
+	IEnumerable<CharacterStargazingStepInfo> _0024wRC();
 
-	IEnumerable<CharacterStargazingStepInfo> _0024ZnC();
+	IEnumerable<CharacterStargazingStepInfo> _0024WRC();
 
-	int _0024aNC();
+	int _0024xRC();
 }

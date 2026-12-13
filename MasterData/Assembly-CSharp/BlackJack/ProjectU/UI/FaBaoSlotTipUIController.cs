@@ -138,7 +138,7 @@ public class FaBaoSlotTipUIController : UIControllerBase
 				return false;
 			}
 			int ;
-			return GameStaticVar.gamePlayer._0024rnD(m_faBaoActor, getUnlockSlotExtInfo.PreCondInfoList, out );
+			return GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, getUnlockSlotExtInfo.PreCondInfoList, out );
 		}
 	}
 
@@ -173,7 +173,7 @@ public class FaBaoSlotTipUIController : UIControllerBase
 		m_slotId = _1;
 		m_faBaoActor = _1;
 		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024ZjC(_1, out m_soulType);
+		m_slotInfo = _1._0024wNC(_1, out m_soulType);
 		ShowInternal();
 	}
 
@@ -243,31 +243,31 @@ public class FaBaoSlotTipUIController : UIControllerBase
 	private void ShowBasic()
 	{
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_scrollRect.transform as RectTransform);
-		m_titleText.text = ConfigDataUtils._0024kGb(m_slotConf.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(m_slotConf.NameStrKey);
 		if (CurSoulSlotExtInfo != null)
 		{
-			m_desc1.text = ConfigDataUtils._0024kGb(CurSoulSlotExtInfo.SlotDescStrKey);
+			m_desc1.text = ConfigDataUtils._0024MGb(CurSoulSlotExtInfo.SlotDescStrKey);
 		}
 		else
 		{
-			m_desc1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_None);
+			m_desc1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_None);
 		}
 		if (m_slotConf.SlotType == FaBaoSoulType.FaBaoSoulType_Linbao && m_slotInfo != null && m_slotInfo.LinbaoId != 0)
 		{
 			ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(m_slotInfo.LinbaoId);
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataFaBaoLinbaoInfo.ItemInfo.ItemNameStrKey);
-			m_desc1.text = ConfigDataUtils._0024kGb(configDataFaBaoLinbaoInfo.ItemInfo.ItemDescStrKey);
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataFaBaoLinbaoInfo.ItemInfo.ItemNameStrKey);
+			m_desc1.text = ConfigDataUtils._0024MGb(configDataFaBaoLinbaoInfo.ItemInfo.ItemDescStrKey);
 		}
 		m_desc1.SetActiveSafely(_1: true);
 		if (NextSoulSlotExtInfo != null)
 		{
-			m_desc2.text = ConfigDataUtils._0024kGb(NextSoulSlotExtInfo.SlotDescStrKey);
+			m_desc2.text = ConfigDataUtils._0024MGb(NextSoulSlotExtInfo.SlotDescStrKey);
 		}
 		else
 		{
 			m_desc2.text = "";
 		}
-		m_needText.text = ((GetUnlockSlotExtInfo != null) ? ConfigDataUtils._0024kGb(GetUnlockSlotExtInfo.PreCondInfoStrKey) : "");
+		m_needText.text = ((GetUnlockSlotExtInfo != null) ? ConfigDataUtils._0024MGb(GetUnlockSlotExtInfo.PreCondInfoStrKey) : "");
 		m_title1.SetActiveSafely(m_slotConf.SlotType == FaBaoSoulType.FaBaoSoulType_Point);
 		m_title2.text = ((NextSoulSlotExtInfo != null) ? m_titleStr : "");
 		m_title2.SetActiveSafely(_1: false);
@@ -292,7 +292,7 @@ public class FaBaoSlotTipUIController : UIControllerBase
 		{
 			ItemInfo item = new ItemInfo
 			{
-				ItemId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId),
+				ItemId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId),
 				ItemType = ItemType.ItemType_Material,
 				Count = getUnlockSlotExtInfo.UnlockSkillPoint
 			};
@@ -305,9 +305,9 @@ public class FaBaoSlotTipUIController : UIControllerBase
 			if (i < m_matInfos.Count)
 			{
 				int num = -1;
-				if (m_matInfos.get_Item(i).ItemId == ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId))
+				if (m_matInfos.get_Item(i).ItemId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId))
 				{
-					num = m_faBaoActor._0024cKd();
+					num = m_faBaoActor._0024fpd();
 				}
 				faBalSlotTipItemBtnUICtrl.ShowView(m_matInfos.get_Item(i), num);
 			}

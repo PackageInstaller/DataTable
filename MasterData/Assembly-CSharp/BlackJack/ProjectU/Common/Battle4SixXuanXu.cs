@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public class Battle4SixXuanXu : Battle4SinglePlayer
 {
-	private int _0024jV;
+	private int _0024mV;
 
-	private int _0024JV;
+	private int _0024MV;
 
-	private readonly List<int> _0024kV = new List<int>();
+	private readonly List<int> _0024nV = new List<int>();
 
 	public Battle4SixXuanXu(IPropertiesCalculaterPool _1 = null)
 		: base(_1)
@@ -20,52 +20,52 @@ public class Battle4SixXuanXu : Battle4SinglePlayer
 	{
 		if (_1 != null && _1 is BattleRecordSixXuanXuExtraInfo battleRecordSixXuanXuExtraInfo)
 		{
-			_0024jV = battleRecordSixXuanXuExtraInfo.m_entryId;
-			_0024JV = battleRecordSixXuanXuExtraInfo.m_levelId;
-			_0024kV.AddRange(battleRecordSixXuanXuExtraInfo.m_talismanIds);
+			_0024mV = battleRecordSixXuanXuExtraInfo.m_entryId;
+			_0024MV = battleRecordSixXuanXuExtraInfo.m_levelId;
+			_0024nV.AddRange(battleRecordSixXuanXuExtraInfo.m_talismanIds);
 		}
 	}
 
-	protected override BattleCompFightBase _0024wXC()
+	protected override BattleCompFightBase _0024ycd()
 	{
-		return new BattleCompFight4SixXuanXu(this, m_playerTeamInputTimeout, _0024jV, _0024JV, _0024kV);
+		return new BattleCompFight4SixXuanXu(this, m_playerTeamInputTimeout, _0024mV, _0024MV, _0024nV);
 	}
 
-	protected override bool _0024zXC(BattleInitInfo _1)
+	protected override bool _0024bCd(BattleInitInfo _1)
 	{
 		if (_1.m_battleParams.Count > 2)
 		{
-			_0024JV = _1.m_battleParams.get_Item(0);
-			_0024jV = _1.m_battleParams.get_Item(2);
-			_0024kV.Clear();
+			_0024MV = _1.m_battleParams.get_Item(0);
+			_0024mV = _1.m_battleParams.get_Item(2);
+			_0024nV.Clear();
 			for (int i = 3; i < _1.m_battleParams.Count; i++)
 			{
 				int num = _1.m_battleParams.get_Item(i);
 				if (num > 0)
 				{
-					_0024kV.Add(num);
+					_0024nV.Add(num);
 				}
 			}
 		}
-		if (!base._0024zXC(_1))
+		if (!base._0024bCd(_1))
 		{
 			return false;
 		}
-		_0024xYA();
+		_0024YYA();
 		return true;
 	}
 
-	private void _0024xYA()
+	private void _0024YYA()
 	{
-		if (m_compRecord._0024VwC().m_extraInfo == null)
+		if (m_compRecord._0024XAd().m_extraInfo == null)
 		{
 			BattleRecordSixXuanXuExtraInfo battleRecordSixXuanXuExtraInfo = new BattleRecordSixXuanXuExtraInfo
 			{
-				m_entryId = _0024jV,
-				m_levelId = _0024JV
+				m_entryId = _0024mV,
+				m_levelId = _0024MV
 			};
-			battleRecordSixXuanXuExtraInfo.m_talismanIds.AddRange(_0024kV);
-			m_compRecord._0024VwC().m_extraInfo = battleRecordSixXuanXuExtraInfo;
+			battleRecordSixXuanXuExtraInfo.m_talismanIds.AddRange(_0024nV);
+			m_compRecord._0024XAd().m_extraInfo = battleRecordSixXuanXuExtraInfo;
 		}
 	}
 }

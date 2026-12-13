@@ -4,39 +4,39 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ICelebrityStoryDataContainerBase
 {
-	void _0024Roe(int _1);
+	void _0024LUe(int _1);
 
-	CelebrityStoryEntryInfo _0024soe(int _1);
+	CelebrityStoryEntryInfo _0024mUe(int _1);
 
-	void _0024Soe(int _1);
+	void _0024MUe(int _1);
 
-	CelebrityStoryGameInfo _0024toe(int _1);
+	CelebrityStoryGameInfo _0024nUe(int _1);
 
-	void _0024Toe(int _1, CelebrityStoryGameInfo _1);
+	void _0024NUe(int _1, CelebrityStoryGameInfo _1);
 
-	void _0024uoe(int _1, CelebrityStoryEventInfo _1);
+	void _0024oUe(int _1, CelebrityStoryEventInfo _1);
 
-	void _0024Uoe(int _1, CelebrifyStoryOriginPropType _1, int _1);
+	void _0024OUe(int _1, CelebrifyStoryOriginPropType _1, int _1);
 
-	void _0024voe(int _1, int _1, int _1);
+	void _0024pUe(int _1, int _1, int _1);
 
-	void _0024Voe(int _1, int _1, int _1);
+	void _0024PUe(int _1, int _1, int _1);
 
-	void _0024woe(int _1, int _1, int _1);
+	void _0024qUe(int _1, int _1, int _1);
 
-	void _0024Woe(int _1, int _1);
+	void _0024QUe(int _1, int _1);
 
-	void _0024xoe(int _1, int _1, int _1);
+	void _0024rUe(int _1, int _1, int _1);
 
-	void _0024Xoe(int _1, int _1);
+	void _0024RUe(int _1, int _1);
 
-	void _0024yoe(int _1, int _1);
+	void _0024sUe(int _1, int _1);
 
-	bool _0024Yoe(int _1, CelebrifyStoryOriginPropType _1, int _1);
+	bool _0024SUe(int _1, CelebrifyStoryOriginPropType _1, int _1);
 
-	void _0024zoe(int _1);
+	void _0024tUe(int _1);
 
-	bool _0024Zoe(int _1, int _1);
+	bool _0024TUe(int _1, int _1);
 
-	void _0024aOe(int _1, int _1);
+	void _0024uUe(int _1, int _1);
 }

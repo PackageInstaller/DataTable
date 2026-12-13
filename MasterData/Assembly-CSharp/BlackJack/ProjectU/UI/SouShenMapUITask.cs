@@ -336,7 +336,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		if (State == TaskState.Running)
 		{
 			m_mainCtrl.ResetJoystickState();
-			Singleton<EventManager>.Instance._0024RNb(EventID.SouShenEventEnd);
+			Singleton<EventManager>.Instance._0024vNb(EventID.SouShenEventEnd);
 		}
 	}
 
@@ -574,7 +574,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 
 	private void OnEventActionFinished(int _1)
 	{
-		if (!SouShenUIUtility.CheckEventFinished(_1) && (!ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1).IsFinishAfterFixedTime || GameStaticVar.gamePlayer._0024pzD(_1, out var _)))
+		if (!SouShenUIUtility.CheckEventFinished(_1) && (!ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1).IsFinishAfterFixedTime || GameStaticVar.gamePlayer._0024nEe(_1, out var _)))
 		{
 			OnFinishEvent(_1);
 		}
@@ -633,7 +633,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		{
 			return;
 		}
-		SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024WYD();
+		SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024Uee();
 		if (souShenTimeInfo == null)
 		{
 			return;

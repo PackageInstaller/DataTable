@@ -339,7 +339,7 @@ public class CatBlindBoxMainUIController : UIControllerBase
 	private void RefreshTopBottomInfo(PrizePoolManager _1)
 	{
 		m_currentPoolInfo = _1.CurrentPoolInfo;
-		string text = ConfigDataUtils._0024kGb(_1.CurrentPoolInfo.ConfigDataPrizePoolInfo.RemarkStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.CurrentPoolInfo.ConfigDataPrizePoolInfo.RemarkStrKey);
 		m_poolTitleText.SetTextSafely(text);
 		m_drawCardBtnState.SetToUIStateExtra((_1.RemainPrizeAmount > 0) ? "Normal" : "Gray");
 		m_topCenterCurrencyRemain.SetTextSafely(_1.CurrentPoolInfo.RemainLittlePrizeAmount);

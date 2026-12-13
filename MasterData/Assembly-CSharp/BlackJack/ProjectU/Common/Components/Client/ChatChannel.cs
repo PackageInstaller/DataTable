@@ -19,9 +19,9 @@ public class ChatChannel : IChatChannel
 		m_ownerUserId = _1;
 	}
 
-	public void _0024VPd(ChatInfo _1, bool _1 = true)
+	public void _0024Zud(ChatInfo _1, bool _1 = true)
 	{
-		int num = _0024vhB(m_channelType);
+		int num = _0024GiB(m_channelType);
 		if (m_chatInfoQueue.Count >= num)
 		{
 			m_chatInfoQueue.Dequeue();
@@ -53,7 +53,7 @@ public class ChatChannel : IChatChannel
 		}
 	}
 
-	public static int _0024vhB(ChatChannelType _1)
+	public static int _0024GiB(ChatChannelType _1)
 	{
 		return _1 switch
 		{
@@ -66,38 +66,38 @@ public class ChatChannel : IChatChannel
 		};
 	}
 
-	public void _0024wPd()
+	public void _0024aUd()
 	{
 		m_chatInfoQueue.Clear();
 		m_unreadMsgCount = 0;
 	}
 
-	public virtual void _0024WPd()
+	public virtual void _0024AUd()
 	{
 		m_unreadMsgCount = 0;
 	}
 
-	public virtual int _0024xPd()
+	public virtual int _0024bUd()
 	{
 		return m_unreadMsgCount;
 	}
 
-	public IEnumerable<ChatInfo> _0024XPd()
+	public IEnumerable<ChatInfo> _0024BUd()
 	{
 		return m_chatInfoQueue;
 	}
 
-	public int _0024yPd()
+	public int _0024cUd()
 	{
 		return m_chatInfoQueue.Count;
 	}
 
-	public ChatChannelType _0024YPd()
+	public ChatChannelType _0024CUd()
 	{
 		return m_channelType;
 	}
 
-	public void _0024zPd(int _1)
+	public void _0024dUd(int _1)
 	{
 		if (m_chatInfoQueue.Count < _1)
 		{

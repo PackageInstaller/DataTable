@@ -54,7 +54,7 @@ public sealed class FestivalEnvelopeUIController : UIControllerBase
 
 	public void ShowView()
 	{
-		m_receiveWordInfo = GameStaticVar.gamePlayer._0024BpD().ToList();
+		m_receiveWordInfo = GameStaticVar.gamePlayer._0024RuD().ToList();
 		UpdateBtn();
 		ShowList();
 	}
@@ -81,10 +81,10 @@ public sealed class FestivalEnvelopeUIController : UIControllerBase
 	{
 		m_leftImage.SetActiveSafely(m_receiveWordInfo.Count > 1 && m_curIndex > 0);
 		m_rightImage.SetActiveSafely(m_receiveWordInfo.Count > 1 && m_curIndex < m_receiveWordInfo.Count - 1);
-		int num = GameStaticVar.gamePlayer._0024FpD();
+		int num = GameStaticVar.gamePlayer._0024VuD();
 		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num);
 		int num2 = configDataSpringFestivalInfo.WordsAuspiciousReceiveWordLimit + configDataSpringFestivalInfo.WordsAuspiciousSystemGiveWordCount;
-		m_valueText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip3), GameStaticVar.gamePlayer._0024DpD() + "/" + num2);
+		m_valueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip3), GameStaticVar.gamePlayer._0024TuD() + "/" + num2);
 	}
 
 	private void ShowList()

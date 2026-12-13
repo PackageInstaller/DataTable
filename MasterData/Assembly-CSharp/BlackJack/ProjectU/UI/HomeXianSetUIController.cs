@@ -42,24 +42,24 @@ public class HomeXianSetUIController : UIControllerBase
 
 	public void ShowPanel()
 	{
-		m_toggleGroup._0024oSb(LocalUserConfig.Instance.Data.m_homeSettingIndex, true, false);
+		m_toggleGroup._0024SSb(LocalUserConfig.Instance.Data.m_homeSettingIndex, true, false);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_toggleGroup.actionOnSelectionChanged = ActionOnModeChanged;
-		m_toggleGroup._0024qSb(m_button1);
-		m_button1._0024SSb(0);
-		m_toggleGroup._0024qSb(m_button2);
-		m_button2._0024SSb(1);
-		m_toggleGroup._0024qSb(m_button3);
-		m_button3._0024SSb(2);
+		m_toggleGroup._0024USb(m_button1);
+		m_button1._0024xSb(0);
+		m_toggleGroup._0024USb(m_button2);
+		m_button2._0024xSb(1);
+		m_toggleGroup._0024USb(m_button3);
+		m_button3._0024xSb(2);
 	}
 
 	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
 	{
-		int homeSettingIndex = (int)_1._0024tSb();
+		int homeSettingIndex = (int)_1._0024XSb();
 		LocalUserConfig.Instance.Data.m_homeSettingIndex = homeSettingIndex;
 		LocalUserConfig.Instance.Save();
 	}

@@ -132,7 +132,7 @@ public class PeakArenaDetailDataUICtrl : UIControllerBase
 		{
 			return null;
 		}
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		string text2 = ((m_curTab == TeamTab.Self) ? text : null);
 		foreach (PeakArenaSideDetailInfo item in list)
 		{
@@ -158,7 +158,7 @@ public class PeakArenaDetailDataUICtrl : UIControllerBase
 		{
 			return null;
 		}
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		foreach (PeakArenaSideDetailInfo item in list)
 		{
 			if (m_curTab == TeamTab.Self)

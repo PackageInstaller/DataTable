@@ -18,7 +18,7 @@ public static class DelegateSoulScrollQuickUseUtility
 		foreach (int quickUseItemId in GetQuickUseItemIds())
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(quickUseItemId);
-			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024MOd(quickUseItemId, configDataItemInfo.ItemType) > 0)
+			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024Qtd(quickUseItemId, configDataItemInfo.ItemType) > 0)
 			{
 				return true;
 			}
@@ -40,9 +40,9 @@ public static class DelegateSoulScrollQuickUseUtility
 
 	public static bool IsMissionOpened(int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024KKD(_1) && GameStaticVar.gamePlayer._0024GKD(_1) == null && GameStaticVar.gamePlayer._0024hKD(_1) == null)
+		if (!GameStaticVar.gamePlayer._0024AqD(_1) && GameStaticVar.gamePlayer._0024WPD(_1) == null && GameStaticVar.gamePlayer._0024xPD(_1) == null)
 		{
-			return GameStaticVar.gamePlayer._0024qKD(_1) != null;
+			return GameStaticVar.gamePlayer._0024gqD(_1) != null;
 		}
 		return true;
 	}
@@ -54,7 +54,7 @@ public static class DelegateSoulScrollQuickUseUtility
 			_1 = 3101;
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024EAD(_1, 1, out _1);
+		return GameStaticVar.gamePlayer._0024dFD(_1, 1, out _1);
 	}
 
 	public static string GetItemName(int _1)

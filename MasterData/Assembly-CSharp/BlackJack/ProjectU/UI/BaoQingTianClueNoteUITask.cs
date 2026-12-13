@@ -62,7 +62,7 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 			Debug.Log("BaoQingTianClueNoteUITask.StartUITask function gmt close");
 			return null;
 		}
-		if (GameStaticVar.gamePlayer._0024OdD() == 0)
+		if (GameStaticVar.gamePlayer._0024niD() == 0)
 		{
 			Debug.Log("BaoQingTianClueNoteUITask.StartUITask no activity");
 			return null;
@@ -132,7 +132,7 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(m_playerContext.GamePlayer._0024OdD());
+			ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(m_playerContext.GamePlayer._0024niD());
 			m_caseIdList = ((configDataBaoQingTianActivityInfo != null) ? configDataBaoQingTianActivityInfo.CaseList : new List<int>());
 		}
 		if (!IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeCase))
@@ -240,7 +240,7 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		{
 			OnBackButtonClick(null);
 		}
-		else if (GameStaticVar.gamePlayer._0024pdD(m_caseId) != null && GameStaticVar.gamePlayer._0024pdD(m_caseId).QuestionInfos.Count > 0)
+		else if (GameStaticVar.gamePlayer._0024NiD(m_caseId) != null && GameStaticVar.gamePlayer._0024NiD(m_caseId).QuestionInfos.Count > 0)
 		{
 			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
 			{

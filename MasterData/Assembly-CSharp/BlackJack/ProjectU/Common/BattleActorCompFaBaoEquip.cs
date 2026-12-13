@@ -18,11 +18,11 @@ public class BattleActorCompFaBaoEquip : BattleActorCompBase, IBattleActorCompFa
 	public BattleActorCompFaBaoEquip(IBattleActorCompOwner _1)
 		: base(_1)
 	{
-		m_limitedpropertiesCalculater = _1._0024UNC();
-		_0024jV();
+		m_limitedpropertiesCalculater = _1._0024RsC();
+		_0024IV();
 	}
 
-	private void _0024jV()
+	private void _0024IV()
 	{
 		_0024nk.Add(PropertiesId.PropertiesId_HpAdditional_D, PropertiesId.PropertiesId_HpMax_F);
 		_0024nk.Add(PropertiesId.PropertiesId_AttackAdditional_D, PropertiesId.PropertiesId_Attack_F);
@@ -32,7 +32,7 @@ public class BattleActorCompFaBaoEquip : BattleActorCompBase, IBattleActorCompFa
 		_0024nk.Add(PropertiesId.PropertiesId_CriticalRateAdditional_D, PropertiesId.PropertiesId_CriticalRate_F);
 	}
 
-	protected bool _0024JV(PropertiesId _1, out Fix64 _1)
+	protected bool _0024jV(PropertiesId _1, out Fix64 _1)
 	{
 		_1 = Fix64.Zero;
 		if (!_0024nk.ContainsKey(_1))
@@ -40,7 +40,7 @@ public class BattleActorCompFaBaoEquip : BattleActorCompBase, IBattleActorCompFa
 			return false;
 		}
 		ConfigDataFaBaoAttachEnergyInfo configDataFaBaoAttachEnergyInfo = null;
-		BattleTeamBase battleTeamBase = m_owner._0024uNC()._0024KbC();
+		BattleTeamBase battleTeamBase = m_owner._0024rsC()._0024GFC();
 		if (battleTeamBase != null)
 		{
 			configDataFaBaoAttachEnergyInfo = battleTeamBase.FabaoAttachEnergeConf;
@@ -63,20 +63,20 @@ public class BattleActorCompFaBaoEquip : BattleActorCompBase, IBattleActorCompFa
 				}
 			}
 			PropertiesId propertiesId = _0024nk.get_Item(_1);
-			Fix64 fix2 = key._0024ubC(propertiesId);
+			Fix64 fix2 = key._0024qFC(propertiesId);
 			fix2 *= fix / Formula.Fix64_10000;
 			_1 += fix2;
 		}
 		return true;
 	}
 
-	public void _0024okC(int _1, IEnumerable<BattleActorFaBao> _1)
+	public void _0024KOC(int _1, IEnumerable<BattleActorFaBao> _1)
 	{
 		if (_1 == 0)
 		{
 			return;
 		}
-		BattleTeamBase battleTeamBase = m_owner._0024uNC()._0024KbC();
+		BattleTeamBase battleTeamBase = m_owner._0024rsC()._0024GFC();
 		if (battleTeamBase == null)
 		{
 			return;
@@ -84,20 +84,20 @@ public class BattleActorCompFaBaoEquip : BattleActorCompBase, IBattleActorCompFa
 		_0024ok = ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(_1);
 		foreach (BattleActorFaBao item in _1)
 		{
-			int num = battleTeamBase._0024tiA(item._0024Hj());
+			int num = battleTeamBase._0024PiA(item._0024Hj());
 			ConfigDataFaBaoCarryInfo slotInfoOfCarry = _0024ok.GetSlotInfoOfCarry(num);
 			_0024Nk.Add(item, slotInfoOfCarry);
 		}
 		List<CommonPropertyInfo> list = new List<CommonPropertyInfo>();
 		foreach (PropertiesId key in _0024nk.Keys)
 		{
-			if (_0024JV(key, out var _2))
+			if (_0024jV(key, out var _2))
 			{
 				int num2 = (int)(long)_2;
 				list.Add(new CommonPropertyInfo(key, num2));
 			}
 		}
 		SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(list);
-		m_limitedpropertiesCalculater._0024zJC(simplePropertiesProvider);
+		m_limitedpropertiesCalculater._0024VoC(simplePropertiesProvider);
 	}
 }

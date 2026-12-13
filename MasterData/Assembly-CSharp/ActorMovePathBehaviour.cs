@@ -21,7 +21,7 @@ public class ActorMovePathBehaviour : PlayableBehaviour
 	public override void OnBehaviourPlay(Playable _1, FrameData _1)
 	{
 		Debug.Log("[ActorMovePath] Play.");
-		Singleton<EventManager>.Instance._0024SNb(EventID.CampMovePath, actorID, pathID);
+		Singleton<EventManager>.Instance._0024wNb(EventID.CampMovePath, actorID, pathID);
 		base.OnBehaviourPlay(_1, _1);
 	}
 

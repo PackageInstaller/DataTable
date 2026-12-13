@@ -285,12 +285,12 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 	{
 		if (m_charIndex < m_actors.Count - 1)
 		{
-			m_charId = m_actors.get_Item(m_charIndex + 1)._0024QeC();
+			m_charId = m_actors.get_Item(m_charIndex + 1)._0024MIC();
 			m_charIndex++;
 		}
 		else
 		{
-			m_charId = m_actors.get_Item(0)._0024QeC();
+			m_charId = m_actors.get_Item(0)._0024MIC();
 			m_charIndex = 0;
 		}
 		ClearSpine();
@@ -307,7 +307,7 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		{
 			m_charIndex = m_actors.Count - 1;
 		}
-		m_charId = m_actors.get_Item(m_charIndex)._0024QeC();
+		m_charId = m_actors.get_Item(m_charIndex)._0024MIC();
 		ClearSpine();
 		StartUpdatePipeLine();
 	}
@@ -373,7 +373,7 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		m_charIndex = 0;
 		for (int i = 0; i < m_actors.Count; i++)
 		{
-			if (m_actors.get_Item(i)._0024QeC() == m_charId)
+			if (m_actors.get_Item(i)._0024MIC() == m_charId)
 			{
 				m_charIndex = i;
 			}

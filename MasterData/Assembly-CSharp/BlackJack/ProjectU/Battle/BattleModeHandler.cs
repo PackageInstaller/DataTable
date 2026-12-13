@@ -120,7 +120,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			{
 				return null;
 			}
-			if (Grid2D._0024ZEb(SouShenCardTargetData.SecondTarget, Grid2D.Null))
+			if (Grid2D._0024bfb(SouShenCardTargetData.SecondTarget, Grid2D.Null))
 			{
 				return null;
 			}
@@ -166,7 +166,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		if (ActionActor != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
 		}
 		ActionActor = null;
 		CastSkillInfo = null;
@@ -199,7 +199,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	public void OnGridClick(Grid2D _1)
 	{
-		if (Grid2D._0024ZEb(m_preClickGrid, _1) && Time.realtimeSinceStartup - m_lastClickTime <= 0.4f)
+		if (Grid2D._0024bfb(m_preClickGrid, _1) && Time.realtimeSinceStartup - m_lastClickTime <= 0.4f)
 		{
 			return;
 		}
@@ -286,7 +286,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			{
 				return;
 			}
-			if (ActionActor._0024utb(SceneActorType.FaBaoActor))
+			if (ActionActor._0024Ytb(SceneActorType.FaBaoActor))
 			{
 				SetUIState2Default();
 				if (BattleUITask != null)
@@ -303,7 +303,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			}
 			else if (BattleModeType == BattleModeType.SelectTeleportGrid)
 			{
-				if (CastSkillInfo._0024QCA())
+				if (CastSkillInfo._0024oCA())
 				{
 					SetUIState2MoveActor(ActionActor, _1: false, _1: true, 2);
 				}
@@ -324,7 +324,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		Debug.Log("OnCancelButtonClick");
 		if (BattleModeType == BattleModeType.SouShenCardTargetConfirm)
 		{
-			if (BattleStaticVar.mainBattle._0024vuC(BattleStaticVar.ActiveTeamControllerId, SouShenCardTargetData.CardInstanceId) <= 1)
+			if (BattleStaticVar.mainBattle._0024xYC(BattleStaticVar.ActiveTeamControllerId, SouShenCardTargetData.CardInstanceId) <= 1)
 			{
 				if (CastSkillInfo != null)
 				{
@@ -355,14 +355,14 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		else if (ActionActor != null && CastSkillInfo != null)
 		{
-			if (ActionActor._0024utb(SceneActorType.FaBaoActor))
+			if (ActionActor._0024Ytb(SceneActorType.FaBaoActor))
 			{
 				List<BattleGridInfo4Attack> skillFinalRangeRegion2 = GetSkillFinalRangeRegion(CastSkillInfo);
 				Set2DefaultMaterialOfActorOnGrid(skillFinalRangeRegion2);
 				CancelPreviewSceneActorBloodChange(skillFinalRangeRegion2);
 				SetUIState2SelectSkillTarget(CastSkillInfo);
 			}
-			else if (BattleHelper._0024wUb(CastSkillInfo))
+			else if (BattleHelper._0024Avb(CastSkillInfo))
 			{
 				List<BattleGridInfo4Attack> skillFinalRangeRegion3 = GetSkillFinalRangeRegion(CastSkillInfo);
 				CancelPreviewSceneActorBloodChange(skillFinalRangeRegion3);
@@ -373,7 +373,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			{
 				SetUIState2TeleportPosition(SkillTarget);
 			}
-			else if (CastSkillInfo._0024QCA() || CastSkillInfo is ActorSkillExchangePosition)
+			else if (CastSkillInfo._0024oCA() || CastSkillInfo is ActorSkillExchangePosition)
 			{
 				List<BattleGridInfo4Attack> skillFinalRangeRegion4 = GetSkillFinalRangeRegion(CastSkillInfo);
 				Set2DefaultMaterialOfActorOnGrid(skillFinalRangeRegion4);
@@ -414,8 +414,8 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		else if (ActionActor != null && CastSkillInfo != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
-			if (ActionActor._0024utb(SceneActorType.FaBaoActor) && BattleUITask != null)
+			Singleton<EventManager>.Instance._0024VNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
+			if (ActionActor._0024Ytb(SceneActorType.FaBaoActor) && BattleUITask != null)
 			{
 				BattleUITask.ExpandOrShrinkFaBaoSkillFunctionUI(_1: false);
 				BattleUITask.ShowOrHideFaBaoSkillFunctionUI(_1: false);
@@ -424,10 +424,10 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			Set2DefaultMaterialOfActorOnGrid(skillFinalRangeRegion);
 			CancelPreviewSceneActorBloodChange(skillFinalRangeRegion);
 			BattleSceneActorManager.Instance.GetSceneActor(ActionActor.ActorId).SaveActorCurrentDir();
-			if (ActionActor._0024FTb(CastSkillInfo._0024AoC(), SkillTarget, TargetGrid, out var _2, _1))
+			if (ActionActor._0024kTb(CastSkillInfo._0024XsC(), SkillTarget, TargetGrid, out var _2, _1))
 			{
-				Debug.Log(string.Format("[BattleAction] {0} ({4}_{5}) start cast skill({6}), RawLocation {1}, SkillTarget: {2}  TargetGrid: {3}", ActionActor.Name, ActionActor.RawLocation, SkillTarget, TargetGrid, ActionActor.CharacterId, ActionActor.ActorId, CastSkillInfo._0024AoC()));
-				ActionActor._0024jtb(ActionActor.RawLocation);
+				Debug.Log(string.Format("[BattleAction] {0} ({4}_{5}) start cast skill({6}), RawLocation {1}, SkillTarget: {2}  TargetGrid: {3}", ActionActor.Name, ActionActor.RawLocation, SkillTarget, TargetGrid, ActionActor.CharacterId, ActionActor.ActorId, CastSkillInfo._0024XsC()));
+				ActionActor._0024Ntb(ActionActor.RawLocation);
 				SetCommonButtonState(BattleUILayoutEnum.CastSkill);
 				ActionEnd(_1: false);
 			}
@@ -469,11 +469,11 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			list.Clear();
 			foreach (BattleActorInfo item in allActor)
 			{
-				if (item.BattleActor._0024QbC() || item.BattleActor._0024sEC() || TeamUtility.IsFriendTeamType(item.TeamType) || !item.IsVisible)
+				if (item.BattleActor._0024MFC() || item.BattleActor._0024ojC() || TeamUtility.IsFriendTeamType(item.TeamType) || !item.IsVisible)
 				{
 					continue;
 				}
-				if (item._0024JTb())
+				if (item._0024oTb())
 				{
 					foreach (BattleGrid item2 in item.BattleActor._0024Xi())
 					{
@@ -481,7 +481,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 					}
 					continue;
 				}
-				foreach (BattleGridInfo4Select item3 in item._0024OTb())
+				foreach (BattleGridInfo4Select item3 in item._0024tTb())
 				{
 					list.Add(item3.m_battleGrid);
 				}
@@ -505,7 +505,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		BattleUITask.EventOnMoveEnd += () =>
 		{
-			if (_1.NormalSkill != null && _1.NormalSkill._0024FoC(out var _) && _1.NormalSkill._0024MOC(_1._0024KTb()).Exists((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && _1.BattleActor._0024CI(battleGridInfo4Select.m_battleGrid)))
+			if (_1.NormalSkill != null && _1.NormalSkill._0024CSC(out var _) && _1.NormalSkill._0024jtC(_1._0024pTb()).Exists((BattleGridInfo4Select battleGridInfo4Select) => battleGridInfo4Select.m_selectable && _1.BattleActor._0024CI(battleGridInfo4Select.m_battleGrid)))
 			{
 				ImmediateShowPreBattleActorInfo(_1, _1, _1, _1, _1.NormalSkillId);
 			}
@@ -568,7 +568,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			}
 			if (IsForceActorActive(_1))
 			{
-				while (!focusActor.BattleActor._0024QEC())
+				while (!focusActor.BattleActor._0024MjC())
 				{
 					focusActor = _1.get_Item(0);
 					_1.Remove(focusActor);
@@ -627,7 +627,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		if (ActionActor != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
 			BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(ActionActor.ActorId) as BattleSceneActor;
 			if (battleSceneActor != null && battleSceneActor.IsMoving)
 			{
@@ -662,9 +662,9 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 		{
-			if (ControllerUtility.HasControllerPermission(item) && item.ControllerId == BattleStaticVar.activeTeam._0024rHA() && item.BattleActor._0024QEC())
+			if (ControllerUtility.HasControllerPermission(item) && item.ControllerId == BattleStaticVar.activeTeam._0024oHA() && item.BattleActor._0024MjC())
 			{
-				BattleActorChar battleActorChar = item.BattleActor._0024KbC()._0024NHA();
+				BattleActorChar battleActorChar = item.BattleActor._0024GFC()._0024KHA();
 				if (battleActorChar == null || battleActorChar == item.BattleActor)
 				{
 					return item;
@@ -696,7 +696,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		HideAllGridAndGridEffect();
 		SetCommonButtonState(BattleUILayoutEnum.CastSkill);
-		Singleton<BattleManager>.Instance.mainBattle._0024qWA(ActiveControllerId, ActiveHuanShouId, TargetGrid, out var );
+		Singleton<BattleManager>.Instance.mainBattle._0024RWA(ActiveControllerId, ActiveHuanShouId, TargetGrid, out var );
 		Reset();
 		if ( != 0)
 		{
@@ -737,7 +737,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		Reset();
 		PreviewSceneActorBloodPercent(null);
 		BattleModeType = BattleModeType.Default;
-		Singleton<EventManager>.Instance._0024sNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
 	}
 
 	public void Set2ShowFacilityRange(Grid2D _1, BattleActorInfo _1)
@@ -761,7 +761,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		SetCommonButtonState(BattleUILayoutEnum.BasicCommonButton);
 		ActionActor = null;
 		BattleModeType = BattleModeType.SelectNormalActor;
-		Singleton<EventManager>.Instance._0024sNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
 	}
 
 	public void SetUIState2MoveActor(BattleActorInfo _1, bool _1 = true, bool _1 = true, int _1 = -1)
@@ -780,7 +780,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		ActionActor = _1;
 		Debug.Log($"[BattleAction] {ActionActor.Name} ({ActionActor.CharacterId}_{ActionActor.ActorId}) ClickCanMoveActor, Location {ActionActor.Location}, OperatorFlag {_1}");
-		if (!ActionActor._0024Rtb())
+		if (!ActionActor._0024wtb())
 		{
 			SetUIState2SelectNormalActor(_1);
 			return;
@@ -798,16 +798,16 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		TargetGrid = Grid2D.Null;
 		CastSkillInfo = null;
 		BattleModeType = BattleModeType.SelectMoveActor;
-		Singleton<EventManager>.Instance._0024sNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
 		if (ActionActor.IsNeedExtraMove)
 		{
-			List<int> list = ActionActor.BattleActor._0024nbC();
+			List<int> list = ActionActor.BattleActor._0024jFC();
 			if (list != null && list.Count > 0)
 			{
 				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(list.get_Item(0));
 				if (Enumerable.Count(list) == 1 && configDataSkillInfo != null && configDataSkillInfo.ImmediatelyCast)
 				{
-					ActorSkillBase actorSkillBase = ActionActor.BattleActor._0024bDC(list.get_Item(0));
+					ActorSkillBase actorSkillBase = ActionActor.BattleActor._0024WHC(list.get_Item(0));
 					if (configDataSkillInfo.GridSelectFormType == SkillFormType.SkillFormType_SingleGridOrSelf && actorSkillBase is ActorSkillTeleport)
 					{
 						CastSkillInfo = actorSkillBase;
@@ -830,7 +830,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				SetCommonButtonState(BattleUILayoutEnum.Actor_OnlyStandby);
 			}
 		}
-		else if (ActionActor._0024Ztb())
+		else if (ActionActor._0024eTb())
 		{
 			ShowMoveRangeRegion(ActionActor, _1: true);
 			SetCommonButtonState(BattleUILayoutEnum.Actor_Skill);
@@ -849,7 +849,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		Singleton<BattleSceneGridManager>.Instance.ShowInteractionBornGrid(_1);
 		foreach (BattleGrid item in _1)
 		{
-			Singleton<BattleSceneGridManager>.Instance.AddGirdSomeEfx(new Grid2D(item._0024YZc(), item._0024zZc()), GridEffectType.SkillCureRange);
+			Singleton<BattleSceneGridManager>.Instance.AddGirdSomeEfx(new Grid2D(item._0024ueC(), item._0024UeC()), GridEffectType.SkillCureRange);
 		}
 		Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
 		Singleton<BattlePredictManager>.Instance.ShowOrHidePredictGridEffect(_1: false);
@@ -869,7 +869,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			return;
 		}
 		HideAllGridAndGridEffect();
-		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1);
+		BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1);
 		Singleton<BattleSceneGridManager>.Instance.ShowSummonBeastTargetGrid(battleGrid);
 		SetCommonButtonState(BattleUILayoutEnum.Actor_CastSkillConfirmBtn);
 		MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(_1, false);
@@ -884,7 +884,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			HideAllGridAndGridEffect();
 			ShowSkillRangeRegion(ActionActor, CastSkillInfo);
 			SetCommonButtonState(_1);
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
 			if (configDataSkillInfo != null && configDataSkillInfo.ShowAllHpPercentInSkillSelectTarget != 0)
 			{
 				PreviewAllSceneActorBloodPercent(configDataSkillInfo.ShowAllHpPercentInSkillSelectTarget);
@@ -917,13 +917,13 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			souShenCardTargetData.SecondTarget = secondTarget;
 			HideAllGridAndGridEffect();
 			ShowSkillRangeRegion(ActionActor, CastSkillInfo, _1, _1: true);
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024AoC());
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024XsC());
 			if (configDataSkillInfo.SkillFuncType != SkillFuncType.SkillFuncType_TeleportAndCastDirSkill && configDataSkillInfo.SkillFuncType != SkillFuncType.SkillFuncType_TeleportAndSummonRush)
 			{
 				SetMaterialOfActorOnGrid(configDataSkillInfo.SkillEffectType);
 			}
 			BattleUILayoutEnum commonButtonState = BattleUILayoutEnum.Actor_CastSkillConfirmBtn;
-			if (NeedSelectSecondTargetBeforeConfirm(CastSkillInfo._0024ICA()))
+			if (NeedSelectSecondTargetBeforeConfirm(CastSkillInfo._0024gCA()))
 			{
 				commonButtonState = BattleUILayoutEnum.Actor_SelectSkillTargetBtn;
 			}
@@ -951,8 +951,8 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			{
 				HideAllGridAndGridEffect();
 				ShowTeleportSkillRangeRegion(actorSkillTeleport);
-				List<BattleGridInfo4Attack> list = CastSkillInfo._0024KoC(CastSkillInfo._0024TdA()._0024rad(_1));
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024AoC());
+				List<BattleGridInfo4Attack> list = CastSkillInfo._0024HSC(CastSkillInfo._0024rdA()._0024tEd(_1));
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024XsC());
 				Singleton<BattleSceneGridManager>.Instance.ShowInteractionSkillAttackGrid(list, TargetGrid, configDataSkillInfo.SkillEffectType);
 				SetMaterialOfActorOnGrid(configDataSkillInfo.SkillEffectType);
 				SetCommonButtonState(_1);
@@ -971,8 +971,8 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			HideAllGridAndGridEffect();
 			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(TargetGrid, false);
 			SetCommonButtonState(BattleUILayoutEnum.Actor_CastSkillConfirmBtn);
-			List<BattleGridInfo4Attack> list = CastSkillInfo._0024KoC(CastSkillInfo._0024TdA()._0024rad(_1));
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024AoC());
+			List<BattleGridInfo4Attack> list = CastSkillInfo._0024HSC(CastSkillInfo._0024rdA()._0024tEd(_1));
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024XsC());
 			Singleton<BattleSceneGridManager>.Instance.ShowInteractionSkillAttackGrid(list, TargetGrid, configDataSkillInfo.SkillEffectType);
 			BattleModeType = BattleModeType.SkillConfirm;
 		}
@@ -987,7 +987,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		Grid2D? grid2D = SkillTarget;
 		bool flag = false;
-		if (BattleHelper._0024wUb(CastSkillInfo) && SouShenCardTargetData != null)
+		if (BattleHelper._0024Avb(CastSkillInfo) && SouShenCardTargetData != null)
 		{
 			SouShenCardTargetData souShenCardTargetData = SouShenCardTargetData;
 			Grid2D secondTarget = (TargetGrid = _1);
@@ -998,7 +998,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		HideAllGridAndGridEffect();
 		ShowSkillFinalRangeRegion(CastSkillInfo);
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024AoC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024XsC());
 		SkillEffectType skillEffectType = configDataSkillInfo.SkillEffectType;
 		if (flag)
 		{
@@ -1020,7 +1020,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		if (skillPreBattleTarget == null)
 		{
 			Grid2D grid2D3 = SkillTarget;
-			if (CastSkillInfo._0024Qub())
+			if (CastSkillInfo._0024vub())
 			{
 				grid2D3 = ActionActor.RawLocation;
 			}
@@ -1036,7 +1036,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			}, () =>
 			{
 				SetUIState2MoveActor(ActionActor, _1: true, _1: true, 3);
-			}, CastSkillInfo._0024AoC());
+			}, CastSkillInfo._0024XsC());
 		}
 		BattleModeType = BattleModeType.SkillConfirm;
 	}
@@ -1047,8 +1047,8 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			return null;
 		}
-		BattleGrid battleGrid = CastSkillInfo._0024TdA()._0024rad(SkillTarget);
-		if (battleGrid != null && battleGrid._0024SH(_1.CanSelectFacilitie ? 2 : 0) is BattleActorFacilitie)
+		BattleGrid battleGrid = CastSkillInfo._0024rdA()._0024tEd(SkillTarget);
+		if (battleGrid != null && battleGrid._0024tH(_1.CanSelectFacilitie ? 2 : 0) is BattleActorFacilitie)
 		{
 			return null;
 		}
@@ -1057,7 +1057,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	public void SetUIState2Withdraw(BattleActorInfo _1)
 	{
-		if (_1 != null && _1.IsVisible && !_1.BattleActor._0024OeC())
+		if (_1 != null && _1.IsVisible && !_1.BattleActor._0024kIC())
 		{
 			ActionActor = _1;
 			HideAllGridAndGridEffect();
@@ -1114,7 +1114,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		HideAllGridAndGridEffect();
 		ShowSkillFinalRangeRegion(CastSkillInfo, _1);
-		ConfigDataSkillInfo skillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024AoC());
+		ConfigDataSkillInfo skillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024XsC());
 		SetMaterialOfActorOnGrid(skillInfo.SkillEffectType);
 		PreviewSceneActorBloodChange(skillInfo.SkillEffectType, ActionActor, SkillTarget);
 		TurnBattleSceneActorDir(ActionActor, SkillTarget, _1);
@@ -1129,7 +1129,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			if (skillPreBattleTarget == null)
 			{
 				Grid2D grid2D = SkillTarget;
-				if (CastSkillInfo._0024Qub())
+				if (CastSkillInfo._0024vub())
 				{
 					grid2D = ActionActor.RawLocation;
 				}
@@ -1138,7 +1138,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			else
 			{
 				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(SkillTarget, false);
-				ImmediateShowPreBattleActorInfo(ActionActor, skillPreBattleTarget, null, null, CastSkillInfo._0024AoC(), _1: false);
+				ImmediateShowPreBattleActorInfo(ActionActor, skillPreBattleTarget, null, null, CastSkillInfo._0024XsC(), _1: false);
 			}
 		};
 		if (_1 > 0)
@@ -1155,10 +1155,10 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		if (ActionActor != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
-			if (ControllerUtility.HasControllerPermission(ActionActor) && Singleton<BattleManager>.Instance.mainBattle._0024gWA(ActionActor.ControllerId, ActionActor.ActorId))
+			Singleton<EventManager>.Instance._0024VNb(EventID.ResetPreviewSceneActorRideShiChange, ActionActor.ActorId);
+			if (ControllerUtility.HasControllerPermission(ActionActor) && Singleton<BattleManager>.Instance.mainBattle._0024HWA(ActionActor.ControllerId, ActionActor.ActorId))
 			{
-				BattleHelper._0024bUb(ActionActor.ActorId, ActionActor.Location);
+				BattleHelper._0024FUb(ActionActor.ActorId, ActionActor.Location);
 			}
 			BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(ActionActor.ActorId) as BattleSceneActor;
 			if (battleSceneActor != null && battleSceneActor.IsMoving)
@@ -1178,13 +1178,13 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActorByTeam(BattleStaticVar.activeTeam))
 		{
-			if (item != null && item.BattleActor != null && item._0024rtb() && ControllerUtility.HasControllerPermission(item) && item._0024utb(SceneActorType.Character) && (!IsForceActorAction || item.BattleActor._0024QEC()) && !Grid2D._0024afb(item.RawLocation, item.Location) && !item.BattleActor._0024FcC(FightLogicFlag.FightLogicFlag_OutOfControl))
+			if (item != null && item.BattleActor != null && item._0024Vtb() && ControllerUtility.HasControllerPermission(item) && item._0024Ytb(SceneActorType.Character) && (!IsForceActorAction || item.BattleActor._0024MjC()) && !Grid2D._0024Bfb(item.RawLocation, item.Location) && !item.BattleActor._0024bGC(FightLogicFlag.FightLogicFlag_OutOfControl))
 			{
 				if (item == ActionActor)
 				{
 					Singleton<BattleSceneGridManager>.Instance.AddGirdSomeEfx(item.RawLocation, GridEffectType.Active);
 				}
-				else if (!IsForceActorAction || (IsForceActorAction && item.BattleActor._0024QEC()))
+				else if (!IsForceActorAction || (IsForceActorAction && item.BattleActor._0024MjC()))
 				{
 					Singleton<BattleSceneGridManager>.Instance.AddGirdSomeEfx(item.RawLocation, GridEffectType.Activable);
 				}
@@ -1200,7 +1200,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			return;
 		}
 		_1.ResetAnimatorTrigger("SelectAnnounce");
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024Jub(ConstDefine.m_selectAnnounceClipName);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub(ConstDefine.m_selectAnnounceClipName);
 		DramaTimeline dramaTimeline = ((dramaSequenceAnimationWrap != null) ? dramaSequenceAnimationWrap.Register(_1) : MonoSingleton<DramaManager>.Instance.CreateDramaTimeline());
 		DramaPlayAnimation dramaPlayAnimation = dramaTimeline.FindDrama<DramaPlayAnimation>();
 		if (dramaPlayAnimation == null)
@@ -1253,7 +1253,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			Vector3 vector = new Vector3(_1.m_x - _1.RawLocation.m_x, 0f, _1.m_y - _1.RawLocation.m_y);
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.ActorId);
-			if (Grid2D._0024afb(sceneActor.BattleActorInfo.RawLocation, _1) && sceneActor.canRotate)
+			if (Grid2D._0024Bfb(sceneActor.BattleActorInfo.RawLocation, _1) && sceneActor.canRotate)
 			{
 				sceneActor.UpdateActorPhysicalDir(vector, _1);
 			}
@@ -1267,7 +1267,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			BattleActorChar battleActorChar = _1.BattleActor._0024MI(_1.BattleActor);
 			if (battleActorChar != null)
 			{
-				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(battleActorChar._0024EbC());
+				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(battleActorChar._0024AFC());
 				Vector3 vector = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1.Location) - sceneActor.transform.position;
 				sceneActor.UpdateActorPhysicalDir(vector, 0, _1: true);
 			}
@@ -1278,7 +1278,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		foreach (BattleGridInfo4Attack item in GetSkillFinalRangeRegion(CastSkillInfo, _1))
 		{
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(item.m_battleGrid._0024dH(), ActorType.Actor);
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(item.m_battleGrid._0024DH(), ActorType.Actor);
 			if (!(sceneActor == null) && item.m_attackable)
 			{
 				switch (_1)
@@ -1311,7 +1311,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			if (item.m_attackable)
 			{
-				Set2DefaultMaterialOfActorOnGrid(item.m_battleGrid._0024dH());
+				Set2DefaultMaterialOfActorOnGrid(item.m_battleGrid._0024DH());
 			}
 		}
 	}
@@ -1347,7 +1347,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			list.Add(item.m_battleGrid);
 			if (item.m_attackable)
 			{
-				BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024dH(), _1: true);
+				BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024DH(), _1: true);
 				if (actorWithRawLocation != null)
 				{
 					num++;
@@ -1355,15 +1355,15 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				}
 			}
 		}
-		if (CastSkillInfo._0024ICA() == SkillFuncType.SkillFuncType_NonNormalWithLineDampedDamage)
+		if (CastSkillInfo._0024gCA() == SkillFuncType.SkillFuncType_NonNormalWithLineDampedDamage)
 		{
-			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1);
-			(CastSkillInfo as ActorSkillNonNormalWithLineDampedDamage)._0024OFA(_1.BattleActor, battleGrid, list, list2);
+			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1);
+			(CastSkillInfo as ActorSkillNonNormalWithLineDampedDamage)._0024mFA(_1.BattleActor, battleGrid, list, list2);
 		}
 		HashSet<int> hashSet = ((actorSkillNonNormalWithTridentDamageShare != null || CastSkillInfo is ActorSkillNonNormalWithFirstTargetPerLine) ? new HashSet<int>() : null);
 		foreach (BattleGridInfo4Attack item2 in skillFinalRangeRegion)
 		{
-			BattleActorInfo actorWithRawLocation2 = BattleActorInfoManager.Instance.GetActorWithRawLocation(item2.m_battleGrid._0024dH(), _1: true);
+			BattleActorInfo actorWithRawLocation2 = BattleActorInfoManager.Instance.GetActorWithRawLocation(item2.m_battleGrid._0024DH(), _1: true);
 			if (actorWithRawLocation2 == null || !item2.m_attackable || (hashSet != null && !hashSet.Add(actorWithRawLocation2.ActorId)) || !(CastSkillInfo is ActorSkillNonNormalAttackBase actorSkillNonNormalAttackBase))
 			{
 				continue;
@@ -1372,30 +1372,30 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			int _3;
 			if (actorSkillNonNormalWithTridentDamageShare != null)
 			{
-				actorSkillNonNormalWithTridentDamageShare._0024VFA(actorWithRawLocation2.BattleActor, Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1), list, list2, out _2, out _3);
+				actorSkillNonNormalWithTridentDamageShare._0024tFA(actorWithRawLocation2.BattleActor, Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1), list, list2, out _2, out _3);
 			}
 			else
 			{
-				actorSkillNonNormalAttackBase._0024HFA(actorWithRawLocation2.BattleActor, out _2, out _3);
+				actorSkillNonNormalAttackBase._0024FFA(actorWithRawLocation2.BattleActor, out _2, out _3);
 			}
-			SkillDamageType skillDamageType = actorSkillNonNormalAttackBase._0024oPC();
+			SkillDamageType skillDamageType = actorSkillNonNormalAttackBase._0024LuC();
 			switch (_1)
 			{
 			case SkillEffectType.SkillEffectType_Damage:
 			case SkillEffectType.SkillEffectType_DirDamage:
 			case SkillEffectType.SkillEffectType_ExtraMoveDamage:
-				if (actorSkillNonNormalWithTridentDamageShare == null && CastSkillInfo._0024wdA())
+				if (actorSkillNonNormalWithTridentDamageShare == null && CastSkillInfo._0024TdA())
 				{
 					_2 /= num;
 				}
 				if (skillDamageType != SkillDamageType.SkillDamageType_None)
 				{
-					Singleton<EventManager>.Instance._0024SNb(EventID.PreviewSceneActorBlood, actorWithRawLocation2.ActorId, -_2);
+					Singleton<EventManager>.Instance._0024wNb(EventID.PreviewSceneActorBlood, actorWithRawLocation2.ActorId, -_2);
 				}
 				break;
 			case SkillEffectType.SkillEffectType_Heal:
 			case SkillEffectType.SkillEffectType_ExtraMoveHeal:
-				Singleton<EventManager>.Instance._0024SNb(EventID.PreviewSceneActorBlood, actorWithRawLocation2.ActorId, _3);
+				Singleton<EventManager>.Instance._0024wNb(EventID.PreviewSceneActorBlood, actorWithRawLocation2.ActorId, _3);
 				break;
 			}
 		}
@@ -1403,9 +1403,9 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	private void PreviewMirrorSkillSceneActorBloodChange(SkillEffectType _1, BattleActorInfo _1, Grid2D _1, List<MirrorSkillPreviewPart> _1)
 	{
-		BattleGrid battleGrid = (CastSkillInfo._0024Qub() ? _1._0024KTb() : Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1));
-		BattleGrid battleGrid2 = (SecondTargetGrid.HasValue ? Singleton<BattleManager>.Instance.mainBattle._0024xwA(SecondTargetGrid.Value) : null);
-		List<BattleGridInfo4Attack> list = CastSkillInfo._0024KoC(battleGrid, _1: false, _1: false, battleGrid2);
+		BattleGrid battleGrid = (CastSkillInfo._0024vub() ? _1._0024pTb() : Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1));
+		BattleGrid battleGrid2 = (SecondTargetGrid.HasValue ? Singleton<BattleManager>.Instance.mainBattle._0024YwA(SecondTargetGrid.Value) : null);
+		List<BattleGridInfo4Attack> list = CastSkillInfo._0024HSC(battleGrid, _1: false, _1: false, battleGrid2);
 		List<MirrorSkillPreviewPart> list2 = new List<MirrorSkillPreviewPart>();
 		list2.Add(new MirrorSkillPreviewPart(_1.BattleActor, CastSkillInfo, battleGrid, battleGrid2, list));
 		list2.AddRange(_1);
@@ -1416,7 +1416,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			{
 				continue;
 			}
-			List<BattleActorChar> list3 = item.Skill._0024POC(item.Caster._0024WbC(), item.SelectGrid1, item.SelectGrid2);
+			List<BattleActorChar> list3 = item.Skill._0024mtC(item.Caster._0024SFC(), item.SelectGrid1, item.SelectGrid2);
 			list3.RemoveAll((BattleActorChar battleActorChar) => battleActorChar == null);
 			if (list3.Count == 0)
 			{
@@ -1438,7 +1438,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				{
 					list5.Add(item2);
 				}
-				actorSkillNonNormalWithLineDampedDamage?._0024OFA(item.Caster, item.SelectGrid1, list4, list5);
+				actorSkillNonNormalWithLineDampedDamage?._0024mFA(item.Caster, item.SelectGrid1, list4, list5);
 			}
 			foreach (BattleActorChar item3 in list3)
 			{
@@ -1446,11 +1446,11 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				int _3;
 				if (actorSkillNonNormalWithTridentDamageShare != null)
 				{
-					actorSkillNonNormalWithTridentDamageShare._0024VFA(item3, item.SelectGrid1, list4, list5, out _2, out _3);
+					actorSkillNonNormalWithTridentDamageShare._0024tFA(item3, item.SelectGrid1, list4, list5, out _2, out _3);
 				}
 				else
 				{
-					actorSkillNonNormalAttackBase._0024HFA(item3, out _2, out _3);
+					actorSkillNonNormalAttackBase._0024FFA(item3, out _2, out _3);
 				}
 				int num = 0;
 				switch (_1)
@@ -1458,11 +1458,11 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				case SkillEffectType.SkillEffectType_Damage:
 				case SkillEffectType.SkillEffectType_DirDamage:
 				case SkillEffectType.SkillEffectType_ExtraMoveDamage:
-					if (actorSkillNonNormalWithTridentDamageShare == null && item.Skill._0024wdA())
+					if (actorSkillNonNormalWithTridentDamageShare == null && item.Skill._0024TdA())
 					{
 						_2 /= list3.Count;
 					}
-					if (actorSkillNonNormalAttackBase._0024oPC() != SkillDamageType.SkillDamageType_None)
+					if (actorSkillNonNormalAttackBase._0024LuC() != SkillDamageType.SkillDamageType_None)
 					{
 						num = -_2;
 					}
@@ -1474,14 +1474,14 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				}
 				if (num != 0)
 				{
-					dictionary.TryGetValue(item3._0024EbC(), out var value);
-					dictionary.set_Item(item3._0024EbC(), value + num);
+					dictionary.TryGetValue(item3._0024AFC(), out var value);
+					dictionary.set_Item(item3._0024AFC(), value + num);
 				}
 			}
 		}
 		foreach (KeyValuePair<int, int> item4 in dictionary)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.PreviewSceneActorBlood, item4.Key, item4.Value);
+			Singleton<EventManager>.Instance._0024wNb(EventID.PreviewSceneActorBlood, item4.Key, item4.Value);
 		}
 	}
 
@@ -1493,10 +1493,10 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		foreach (BattleGridInfo4Attack item in _1)
 		{
-			BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024dH(), _1: true);
+			BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024DH(), _1: true);
 			if (actorWithRawLocation != null)
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.CancelPreviewSceneActorBlood, actorWithRawLocation.ActorId);
+				Singleton<EventManager>.Instance._0024VNb(EventID.CancelPreviewSceneActorBlood, actorWithRawLocation.ActorId);
 			}
 		}
 	}
@@ -1514,7 +1514,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			{
 				if (item.m_selectable)
 				{
-					BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024dH(), _1: true);
+					BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024DH(), _1: true);
 					if (actorWithRawLocation != null)
 					{
 						m_needShowBloodPercentActors.Add(actorWithRawLocation.ActorId);
@@ -1543,7 +1543,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 		{
-			if (ActionActor._0024Ntb(item) == flag)
+			if (ActionActor._0024stb(item) == flag)
 			{
 				m_needShowBloodPercentActors.Add(item.ActorId);
 			}
@@ -1564,7 +1564,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			{
 				if (item.m_attackable)
 				{
-					BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024dH(), _1: true);
+					BattleActorInfo actorWithRawLocation = BattleActorInfoManager.Instance.GetActorWithRawLocation(item.m_battleGrid._0024DH(), _1: true);
 					if (actorWithRawLocation != null)
 					{
 						m_needShowBloodPercentActors.Add(actorWithRawLocation.ActorId);
@@ -1594,7 +1594,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				int actorId = item.ActorId;
 				bool flag = _1?.Contains(actorId) ?? false;
 				int num = _1?.ActorId ?? 0;
-				Singleton<EventManager>.Instance._0024tNb(EventID.PreviewSceneActorBloodPercentValue, flag, actorId, num);
+				Singleton<EventManager>.Instance._0024WNb(EventID.PreviewSceneActorBloodPercentValue, flag, actorId, num);
 			}
 		}
 	}
@@ -1631,7 +1631,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			num = (_1.IsNeedExtraAction ? 1 : 0);
 			if (num == 0)
 			{
-				list = _1._0024NTb();
+				list = _1._0024sTb();
 				goto IL_0022;
 			}
 		}
@@ -1639,39 +1639,39 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			num = 1;
 		}
-		list = _1._0024pTb();
+		list = _1._0024TTb();
 		goto IL_0022;
 		IL_0022:
 		List<BattleGridInfo4Move> list2 = list;
 		list2 = AdjustMoveAble(list2, _1);
-		List<BattleGridInfo4Select> list3 = ((num != 0) ? _1._0024qTb() : _1._0024OTb());
+		List<BattleGridInfo4Select> list3 = ((num != 0) ? _1._0024UTb() : _1._0024tTb());
 		BattlePerformUITask.Instance.ShowOrHideActorSignState(_1: true, _1, list3, _1.NormalSkillId);
 		OtherGridSet otherGridSet = new OtherGridSet();
-		if (_1.BattleActor._0024jfC())
+		if (_1.BattleActor._0024FJC())
 		{
-			List<BattleGrid> list4 = _1.BattleActor._0024ifC();
+			List<BattleGrid> list4 = _1.BattleActor._0024EJC();
 			if (list4.Count > 0)
 			{
 				otherGridSet.m_countlessTiesGrids.AddRange(list4);
 			}
 		}
 		otherGridSet.m_cooperateGrids = GetCooperateRangeRegion(_1, list2);
-		Singleton<BattleSceneGridManager>.Instance.ShowInteractionGrid(_1._0024rTb(), list2, list3, otherGridSet, _1);
+		Singleton<BattleSceneGridManager>.Instance.ShowInteractionGrid(_1._0024VTb(), list2, list3, otherGridSet, _1);
 		Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
 		Singleton<BattlePredictManager>.Instance.ShowOrHidePredictGridEffect(_1: true);
-		ShowBattleAttackHelpLine(list3, ActionActor.BattleActor._0024UeC());
+		ShowBattleAttackHelpLine(list3, ActionActor.BattleActor._0024QIC());
 		PreviewSceneActorBloodPercent4SelectGrid(list3);
 	}
 
 	private void ShowMoveRangeRegion(BattleActorInfo _1, bool _1)
 	{
 		bool flag = _1.IsNeedExtraMove || _1.IsNeedExtraAction;
-		List<BattleGridInfo4Move> list = (flag ? _1._0024pTb() : _1._0024NTb());
+		List<BattleGridInfo4Move> list = (flag ? _1._0024TTb() : _1._0024sTb());
 		list = AdjustMoveAble(list, _1);
 		List<BattleGridInfo4Select> list2 = null;
-		if (!_1.IsNeedExtraMove && !_1._0024Ztb())
+		if (!_1.IsNeedExtraMove && !_1._0024eTb())
 		{
-			if (_1._0024JTb())
+			if (_1._0024oTb())
 			{
 				list2 = new List<BattleGridInfo4Select>();
 				foreach (BattleGrid item in _1.BattleActor._0024Xi())
@@ -1685,19 +1685,19 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			}
 			else
 			{
-				list2 = (flag ? _1._0024qTb() : _1._0024OTb());
+				list2 = (flag ? _1._0024UTb() : _1._0024tTb());
 			}
 		}
 		OtherGridSet otherGridSet = new OtherGridSet();
-		if (_1.BattleActor._0024jfC())
+		if (_1.BattleActor._0024FJC())
 		{
-			List<BattleGrid> list3 = _1.BattleActor._0024ifC();
+			List<BattleGrid> list3 = _1.BattleActor._0024EJC();
 			if (list3.Count > 0)
 			{
 				otherGridSet.m_countlessTiesGrids.AddRange(list3);
 			}
 		}
-		Singleton<BattleSceneGridManager>.Instance.ShowInteractionGrid(_1._0024rTb(), list, list2, otherGridSet);
+		Singleton<BattleSceneGridManager>.Instance.ShowInteractionGrid(_1._0024VTb(), list, list2, otherGridSet);
 		Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
 		Singleton<BattlePredictManager>.Instance.ShowOrHidePredictGridEffect(_1: true);
 		if (_1)
@@ -1712,16 +1712,16 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		List<BattleGridInfo4Select> list;
 		if (_1 && _1.HasValue)
 		{
-			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1.Value);
-			list = _1._0024XeA(battleGrid);
+			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1.Value);
+			list = _1._0024VeA(battleGrid);
 			grid2D = _1.Value;
 		}
 		else
 		{
-			list = _1._0024MOC(_1._0024KTb());
+			list = _1._0024jtC(_1._0024pTb());
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
-		bool flag = _1._0024utb(SceneActorType.FaBaoActor);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
+		bool flag = _1._0024Ytb(SceneActorType.FaBaoActor);
 		SkillEffectType skillEffectType = (_1 ? configDataSkillInfo.SkillEffectType2 : configDataSkillInfo.SkillEffectType);
 		Singleton<BattleSceneGridManager>.Instance.ShowInteractionSkillGrid(grid2D, list, skillEffectType, flag, _1);
 		Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
@@ -1732,15 +1732,15 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	private void ShowTeleportSkillRangeRegion(ActorSkillTeleport _1)
 	{
-		List<BattleGridInfo4Select> list = _1._0024RgA(SkillTarget).ToList();
-		BattleGridInfo4Select item = list.Find((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024ZEb(battleGridInfo4Select.m_battleGrid._0024dH(), SkillTarget));
+		List<BattleGridInfo4Select> list = _1._0024OgA(SkillTarget).ToList();
+		BattleGridInfo4Select item = list.Find((BattleGridInfo4Select battleGridInfo4Select) => Grid2D._0024bfb(battleGridInfo4Select.m_battleGrid._0024DH(), SkillTarget));
 		if (item.m_battleGrid != null)
 		{
 			item.m_selectable = false;
 			list.Remove(item);
 			list.Insert(0, item);
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
 		Singleton<BattleSceneGridManager>.Instance.ShowInteractionSkillGrid(SkillTarget, list, configDataSkillInfo.SkillEffectType);
 		Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
 		Singleton<BattlePredictManager>.Instance.ShowOrHidePredictGridEffect(_1: false);
@@ -1753,7 +1753,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			_1 = GetSkillFinalRangeRegion(_1);
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
 		GetSpecialGridType(_1, _1);
 		GetSecondTargetGridInfo(_1);
 		SkillEffectType skillEffectType = configDataSkillInfo.SkillEffectType;
@@ -1764,7 +1764,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		Singleton<BattleSceneGridManager>.Instance.ShowInteractionSkillAttackGrid(_1, SkillTarget, skillEffectType, SecondTargetGrid);
 		Singleton<BattleSceneGridManager>.Instance.RefreshGridEfx2Scene();
 		Singleton<BattlePredictManager>.Instance.ShowOrHidePredictGridEffect(_1: false);
-		ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
+		ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
 		if (configDataSkillInfo2 != null && configDataSkillInfo2.ShowAllHpPercentInSkillSelectTarget != 0)
 		{
 			PreviewAllSceneActorBloodPercent(configDataSkillInfo2.ShowAllHpPercentInSkillSelectTarget);
@@ -1783,25 +1783,25 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		foreach (BattleGridInfo4Attack item in _1)
 		{
-			if (item._0024Oad() != null && Grid2D._0024ZEb(item._0024Oad()._0024dH(), SecondTargetGrid.Value))
+			if (item._0024QEd() != null && Grid2D._0024bfb(item._0024QEd()._0024DH(), SecondTargetGrid.Value))
 			{
 				return;
 			}
 		}
 		_1.Add(new BattleGridInfo4Attack
 		{
-			m_battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024xwA(SecondTargetGrid.Value),
+			m_battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(SecondTargetGrid.Value),
 			m_attackable = false
 		});
 	}
 
 	private void GetSpecialGridType(ActorSkillBase _1, List<BattleGridInfo4Attack> _1)
 	{
-		if (_1._0024jCA() == PassiveMoveType.PassiveMoveType_DrawByVerticalDirection)
+		if (_1._0024GCA() == PassiveMoveType.PassiveMoveType_DrawByVerticalDirection)
 		{
 			GetSpecialGridType4DrawByVerticalDirection(_1, _1);
 		}
-		else if (_1._0024jCA() == PassiveMoveType.PassiveMoveType_PushByVerticalDirectionVersion2)
+		else if (_1._0024GCA() == PassiveMoveType.PassiveMoveType_PushByVerticalDirectionVersion2)
 		{
 			GetSpecialGridType4PushByVerticalDirectionVersion2(_1, _1);
 		}
@@ -1809,32 +1809,32 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	private void GetSpecialGridType4DrawByVerticalDirection(ActorSkillBase _1, List<BattleGridInfo4Attack> _1)
 	{
-		BattleGrid battleGrid = (_1._0024Qub() ? ActionActor._0024KTb() : Singleton<BattleManager>.Instance.mainBattle._0024xwA(SkillTarget));
-		Grid2D grid2D = _1._0024boC()._0024pbC();
-		Grid2D? grid2D2 = _1._0024PeA();
+		BattleGrid battleGrid = (_1._0024vub() ? ActionActor._0024pTb() : Singleton<BattleManager>.Instance.mainBattle._0024YwA(SkillTarget));
+		Grid2D grid2D = _1._0024ysC()._0024lFC();
+		Grid2D? grid2D2 = _1._0024NeA();
 		if (!grid2D2.HasValue)
 		{
-			grid2D2 = new Grid2D(Grid2D._0024dfb(battleGrid._0024dH(), grid2D));
+			grid2D2 = new Grid2D(Grid2D._0024Efb(battleGrid._0024DH(), grid2D));
 		}
 		int count = _1.Count;
 		for (int i = 0; i < count; i++)
 		{
 			BattleGridInfo4Attack value = _1.get_Item(i);
-			Grid2D grid2D3 = value.m_battleGrid._0024dH();
+			Grid2D grid2D3 = value.m_battleGrid._0024DH();
 			if (grid2D2.Value.Y == 0)
 			{
-				if (grid2D3.Y == battleGrid._0024zZc())
+				if (grid2D3.Y == battleGrid._0024UeC())
 				{
 					continue;
 				}
 				if (grid2D2.Value.X > 0)
 				{
-					if ((Math.Abs(grid2D3.X - battleGrid._0024YZc()) % 2 == 0 && grid2D3.Y < grid2D.Y) || (Math.Abs(grid2D3.X - battleGrid._0024YZc()) % 2 == 1 && grid2D3.Y > grid2D.Y))
+					if ((Math.Abs(grid2D3.X - battleGrid._0024ueC()) % 2 == 0 && grid2D3.Y < grid2D.Y) || (Math.Abs(grid2D3.X - battleGrid._0024ueC()) % 2 == 1 && grid2D3.Y > grid2D.Y))
 					{
 						continue;
 					}
 				}
-				else if ((Math.Abs(grid2D3.X - battleGrid._0024YZc()) % 2 == 1 && grid2D3.Y < grid2D.Y) || (Math.Abs(grid2D3.X - battleGrid._0024YZc()) % 2 == 0 && grid2D3.Y > grid2D.Y))
+				else if ((Math.Abs(grid2D3.X - battleGrid._0024ueC()) % 2 == 1 && grid2D3.Y < grid2D.Y) || (Math.Abs(grid2D3.X - battleGrid._0024ueC()) % 2 == 0 && grid2D3.Y > grid2D.Y))
 				{
 					continue;
 				}
@@ -1843,18 +1843,18 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			}
 			if (grid2D2.Value.X == 0)
 			{
-				if (grid2D3.X == battleGrid._0024YZc())
+				if (grid2D3.X == battleGrid._0024ueC())
 				{
 					continue;
 				}
 				if (grid2D2.Value.Y > 0)
 				{
-					if ((Math.Abs(grid2D3.Y - battleGrid._0024zZc()) % 2 == 1 && grid2D3.X < grid2D.X) || (Math.Abs(grid2D3.Y - battleGrid._0024zZc()) % 2 == 0 && grid2D3.X > grid2D.X))
+					if ((Math.Abs(grid2D3.Y - battleGrid._0024UeC()) % 2 == 1 && grid2D3.X < grid2D.X) || (Math.Abs(grid2D3.Y - battleGrid._0024UeC()) % 2 == 0 && grid2D3.X > grid2D.X))
 					{
 						continue;
 					}
 				}
-				else if ((Math.Abs(grid2D3.Y - battleGrid._0024zZc()) % 2 == 0 && grid2D3.X < grid2D.X) || (Math.Abs(grid2D3.Y - battleGrid._0024zZc()) % 2 == 1 && grid2D3.X > grid2D.X))
+				else if ((Math.Abs(grid2D3.Y - battleGrid._0024UeC()) % 2 == 0 && grid2D3.X < grid2D.X) || (Math.Abs(grid2D3.Y - battleGrid._0024UeC()) % 2 == 1 && grid2D3.X > grid2D.X))
 				{
 					continue;
 				}
@@ -1867,18 +1867,18 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	private void GetSpecialGridType4PushByVerticalDirectionVersion2(ActorSkillBase _1, List<BattleGridInfo4Attack> _1)
 	{
-		BattleGrid battleGrid = (_1._0024Qub() ? ActionActor._0024KTb() : Singleton<BattleManager>.Instance.mainBattle._0024xwA(SkillTarget));
-		Grid2D grid2D = _1._0024boC()._0024pbC();
-		Grid2D? grid2D2 = _1._0024PeA();
+		BattleGrid battleGrid = (_1._0024vub() ? ActionActor._0024pTb() : Singleton<BattleManager>.Instance.mainBattle._0024YwA(SkillTarget));
+		Grid2D grid2D = _1._0024ysC()._0024lFC();
+		Grid2D? grid2D2 = _1._0024NeA();
 		if (!grid2D2.HasValue)
 		{
-			grid2D2 = new Grid2D(Grid2D._0024dfb(battleGrid._0024dH(), grid2D));
+			grid2D2 = new Grid2D(Grid2D._0024Efb(battleGrid._0024DH(), grid2D));
 		}
 		int count = _1.Count;
 		for (int i = 0; i < count; i++)
 		{
 			BattleGridInfo4Attack value = _1.get_Item(i);
-			Grid2D grid2D3 = value.m_battleGrid._0024dH();
+			Grid2D grid2D3 = value.m_battleGrid._0024DH();
 			if (grid2D3.X != grid2D.X && grid2D3.Y != grid2D.Y)
 			{
 				continue;
@@ -1915,7 +1915,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	private void ShowBattleAttackHelpLine(List<BattleGridInfo4Select> _1, ActorSkillBase _1)
 	{
-		if (_1.Count == 0 || !_1._0024ODA())
+		if (_1.Count == 0 || !_1._0024MDA())
 		{
 			return;
 		}
@@ -1924,15 +1924,15 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			if (item.m_selectable)
 			{
-				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(item.m_battleGrid._0024dH(), _1: true);
+				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(item.m_battleGrid._0024DH(), _1: true);
 				if (actor != null)
 				{
-					BattleActorChar battleActorChar = ActionActor.BattleActor._0024AEC(actor.BattleActor, _1: true);
-					GetCooperateAttackGrid(battleActorChar, item.m_battleGrid._0024dH(), ref m_battleLines, _1: false);
-					BattleActorChar battleActorChar2 = ActionActor.BattleActor._0024AEC(actor.BattleActor, _1: false);
-					GetCooperateAttackGrid(battleActorChar2, item.m_battleGrid._0024dH(), ref m_battleLines);
+					BattleActorChar battleActorChar = ActionActor.BattleActor._0024WIC(actor.BattleActor, _1: true);
+					GetCooperateAttackGrid(battleActorChar, item.m_battleGrid._0024DH(), ref m_battleLines, _1: false);
+					BattleActorChar battleActorChar2 = ActionActor.BattleActor._0024WIC(actor.BattleActor, _1: false);
+					GetCooperateAttackGrid(battleActorChar2, item.m_battleGrid._0024DH(), ref m_battleLines);
 					BattleActorChar battleActorChar3 = ActionActor.BattleActor._0024MI(actor.BattleActor);
-					GetDamageAfterOtherCastSkillAttackGrid(battleActorChar3, item.m_battleGrid._0024dH(), ref m_battleLines);
+					GetDamageAfterOtherCastSkillAttackGrid(battleActorChar3, item.m_battleGrid._0024DH(), ref m_battleLines);
 				}
 			}
 		}
@@ -1942,7 +1942,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	private void ShowBattleAttackHelpLineByTarget(List<BattleGridInfo4Select> _1, ActorSkillBase _1)
 	{
-		if (_1.Count == 0 || !_1._0024ODA())
+		if (_1.Count == 0 || !_1._0024MDA())
 		{
 			return;
 		}
@@ -1951,11 +1951,11 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			if (item.m_selectable)
 			{
-				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(item.m_battleGrid._0024dH(), _1: true);
+				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(item.m_battleGrid._0024DH(), _1: true);
 				if (actor != null)
 				{
-					BattleActorChar battleActorChar = ActionActor.BattleActor._0024aEC(actor.BattleActor);
-					GetCooperateAttackGrid(battleActorChar, item.m_battleGrid._0024dH(), ref m_battleLines);
+					BattleActorChar battleActorChar = ActionActor.BattleActor._0024wIC(actor.BattleActor);
+					GetCooperateAttackGrid(battleActorChar, item.m_battleGrid._0024DH(), ref m_battleLines);
 				}
 			}
 		}
@@ -1969,24 +1969,24 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			return;
 		}
-		CooperateAttackInfo cooperateAttackInfo = _1._0024bEC();
+		CooperateAttackInfo cooperateAttackInfo = _1._0024xIC();
 		if (cooperateAttackInfo == null)
 		{
 			return;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.PreviewSceneActorCooperateSign, _1._0024EbC(), _1: true);
-		if (_1 && cooperateAttackInfo._0024zyA())
+		Singleton<EventManager>.Instance._0024wNb(EventID.PreviewSceneActorCooperateSign, _1._0024AFC(), _1: true);
+		if (_1 && cooperateAttackInfo._0024AYA())
 		{
-			BattleSceneActor helper = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(_1._0024EbC());
+			BattleSceneActor helper = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(_1._0024AFC());
 			BattleSceneActor hitter = BattleSceneActorManager.Instance.GetSceneActor(_1, ActorType.Actor) as BattleSceneActor;
 			if (helper != null && hitter != null && _1.FindIndex((BattleLineData battleLineData) => battleLineData.m_fromId == helper.ActorId && battleLineData.m_toId == hitter.ActorId) == -1)
 			{
 				BattleLineData item = new BattleLineData
 				{
 					m_fromId = helper.ActorId,
-					m_from = helper.BoneBinder._0024fub(CharacterSocketType.CharacterSocketType_Head).position,
+					m_from = helper.BoneBinder._0024Jub(CharacterSocketType.CharacterSocketType_Head).position,
 					m_toId = hitter.ActorId,
-					m_to = hitter.BoneBinder._0024fub(CharacterSocketType.CharacterSocketType_Head).position
+					m_to = hitter.BoneBinder._0024Jub(CharacterSocketType.CharacterSocketType_Head).position
 				};
 				_1.Add(item);
 			}
@@ -1997,16 +1997,16 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		if (_1 != null)
 		{
-			BattleSceneActor helper = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(_1._0024EbC());
+			BattleSceneActor helper = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneActor>(_1._0024AFC());
 			BattleSceneActor hitter = BattleSceneActorManager.Instance.GetSceneActor(_1, ActorType.Actor) as BattleSceneActor;
 			if (helper != null && hitter != null && _1.FindIndex((BattleLineData battleLineData) => battleLineData.m_fromId == helper.ActorId && battleLineData.m_toId == hitter.ActorId) == -1)
 			{
 				BattleLineData item = new BattleLineData
 				{
 					m_fromId = helper.ActorId,
-					m_from = helper.BoneBinder._0024fub(CharacterSocketType.CharacterSocketType_Head).position,
+					m_from = helper.BoneBinder._0024Jub(CharacterSocketType.CharacterSocketType_Head).position,
 					m_toId = hitter.ActorId,
-					m_to = hitter.BoneBinder._0024fub(CharacterSocketType.CharacterSocketType_Head).position
+					m_to = hitter.BoneBinder._0024Jub(CharacterSocketType.CharacterSocketType_Head).position
 				};
 				_1.Add(item);
 			}
@@ -2019,14 +2019,14 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			_1 = SkillTarget;
 		}
-		BattleGrid battleGrid = (_1._0024Qub() ? ActionActor._0024KTb() : Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1.Value));
-		BattleGrid battleGrid2 = (SecondTargetGrid.HasValue ? Singleton<BattleManager>.Instance.mainBattle._0024xwA(SecondTargetGrid.Value) : null);
-		List<BattleGridInfo4Attack> list = _1._0024KoC(battleGrid, _1: false, _1: false, battleGrid2);
+		BattleGrid battleGrid = (_1._0024vub() ? ActionActor._0024pTb() : Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1.Value));
+		BattleGrid battleGrid2 = (SecondTargetGrid.HasValue ? Singleton<BattleManager>.Instance.mainBattle._0024YwA(SecondTargetGrid.Value) : null);
+		List<BattleGridInfo4Attack> list = _1._0024HSC(battleGrid, _1: false, _1: false, battleGrid2);
 		foreach (MirrorSkillPreviewPart mirrorSkillPreviewPart in GetMirrorSkillPreviewParts(_1, _1.Value))
 		{
 			foreach (BattleGridInfo4Attack mirrorGrid in mirrorSkillPreviewPart.AttackGrids)
 			{
-				int num = list.FindIndex((BattleGridInfo4Attack battleGridInfo4Attack) => Grid2D._0024ZEb(battleGridInfo4Attack.m_battleGrid._0024dH(), mirrorGrid.m_battleGrid._0024dH()));
+				int num = list.FindIndex((BattleGridInfo4Attack battleGridInfo4Attack) => Grid2D._0024bfb(battleGridInfo4Attack.m_battleGrid._0024DH(), mirrorGrid.m_battleGrid._0024DH()));
 				if (num < 0)
 				{
 					list.Add(mirrorGrid);
@@ -2049,19 +2049,19 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			return list;
 		}
-		Grid2D grid2D = (_1._0024Qub() ? ActionActor.RawLocation : _1);
-		MirrorSkillCastContext mirrorSkillCastContext = ActorBufMirrorSkill._0024CP(ActionActor.BattleActor, _1._0024AoC(), grid2D, TargetGrid, null);
+		Grid2D grid2D = (_1._0024vub() ? ActionActor.RawLocation : _1);
+		MirrorSkillCastContext mirrorSkillCastContext = ActorBufMirrorSkill._0024CP(ActionActor.BattleActor, _1._0024XsC(), grid2D, TargetGrid, null);
 		if (mirrorSkillCastContext == null)
 		{
 			return list;
 		}
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)ActionActor.BattleActor)._0024tNC();
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)ActionActor.BattleActor)._0024qsC();
 		foreach (int relationActorId in mirrorSkillCastContext.RelationActorIds)
 		{
-			BattleActorChar battleActorChar = battleActorEnv._0024RYC(relationActorId) as BattleActorChar;
+			BattleActorChar battleActorChar = battleActorEnv._0024Tdd(relationActorId) as BattleActorChar;
 			if (ActorBufMirrorSkill._0024dP(battleActorChar, mirrorSkillCastContext, out var _2, out var _3, out var _4, out var _))
 			{
-				List<BattleGridInfo4Attack> list2 = _2._0024KoC(_3, _1: false, _1: false, _4);
+				List<BattleGridInfo4Attack> list2 = _2._0024HSC(_3, _1: false, _1: false, _4);
 				list.Add(new MirrorSkillPreviewPart(battleActorChar, _2, _3, _4, list2));
 			}
 		}
@@ -2073,16 +2073,16 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		List<BattleGrid> list = new List<BattleGrid>();
 		foreach (BattleActorInfo item in BattleActorInfoManager.Instance.GetAllActor())
 		{
-			if (_1.ActorId == item.ActorId || !_1._0024Ntb(item))
+			if (_1.ActorId == item.ActorId || !_1._0024stb(item))
 			{
 				continue;
 			}
-			CooperateAttackInfo cooperateAttackInfo = item._0024gTb();
-			if (cooperateAttackInfo == null || !cooperateAttackInfo._0024YyA())
+			CooperateAttackInfo cooperateAttackInfo = item._0024KTb();
+			if (cooperateAttackInfo == null || !cooperateAttackInfo._0024aYA())
 			{
 				continue;
 			}
-			List<BattleGrid> list2 = cooperateAttackInfo._0024xyA().ToList();
+			List<BattleGrid> list2 = cooperateAttackInfo._0024YyA().ToList();
 			bool flag = false;
 			foreach (BattleGridInfo4Move item2 in _1)
 			{
@@ -2092,9 +2092,9 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 				}
 				foreach (BattleGrid item3 in list2)
 				{
-					if (item2.m_stayable && Grid2D._0024ZEb(item2.m_battleGrid._0024dH(), item3._0024dH()))
+					if (item2.m_stayable && Grid2D._0024bfb(item2.m_battleGrid._0024DH(), item3._0024DH()))
 					{
-						Singleton<EventManager>.Instance._0024SNb(EventID.PreviewSceneActorCooperateSign, item.ActorId, _1: true);
+						Singleton<EventManager>.Instance._0024wNb(EventID.PreviewSceneActorCooperateSign, item.ActorId, _1: true);
 						flag = true;
 						break;
 					}
@@ -2110,8 +2110,8 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		List<BattleGridInfo4Move> list = new List<BattleGridInfo4Move>();
 		for (int i = 0; i < _1.Count; i++)
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1.get_Item(i).m_battleGrid._0024dH(), _1: true);
-			if (_1._0024otb(_1.get_Item(i).m_battleGrid) && (actor == null || (_1._0024Ntb(actor) && !actor._0024Vtb()) || (actor._0024Vtb() && _1 == actor)))
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1.get_Item(i).m_battleGrid._0024DH(), _1: true);
+			if (_1._0024Stb(_1.get_Item(i).m_battleGrid) && (actor == null || (_1._0024stb(actor) && !actor._0024aTb()) || (actor._0024aTb() && _1 == actor)))
 			{
 				list.Add(new BattleGridInfo4Move
 				{
@@ -2133,17 +2133,17 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 
 	private void ShowMovePathRegion()
 	{
-		List<BattleGrid> list = ActionActor._0024hTb(ActionActor.RawLocation);
+		List<BattleGrid> list = ActionActor._0024LTb(ActionActor.RawLocation);
 		Singleton<BattleSceneGridManager>.Instance.ShowGuidePath(list);
 	}
 
 	public bool IsForceActorActive(List<BattleActorInfo> _1)
 	{
 		bool result = false;
-		int num = BattleStaticVar.activeTeam._0024JHA();
+		int num = BattleStaticVar.activeTeam._0024GHA();
 		foreach (BattleActorInfo item in _1)
 		{
-			if (num == item.TeamId && item.BattleActor._0024QEC())
+			if (num == item.TeamId && item.BattleActor._0024MjC())
 			{
 				result = true;
 				break;
@@ -2165,7 +2165,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		SouShenCardTargetData = null;
 		if (m_temporarySkillId.HasValue)
 		{
-			BattleStaticVar.mainBattle._0024BqC(BattleStaticVar.ActiveTeamControllerId)._0024GdC(m_temporarySkillId.Value);
+			BattleStaticVar.mainBattle._0024eUC(BattleStaticVar.ActiveTeamControllerId)._0024cHC(m_temporarySkillId.Value);
 			m_temporarySkillId = null;
 		}
 	}
@@ -2173,13 +2173,13 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	public void StartCastRefinerSkill()
 	{
 		BattleActorSouShenMonsterRefiner playerRefiner = BattleCardGameHelper.GetPlayerRefiner();
-		if (playerRefiner == null || !playerRefiner._0024GHA())
+		if (playerRefiner == null || !playerRefiner._0024DHA())
 		{
 			InternalStartCastRefinerSkill();
 			return;
 		}
 		SetCommonButtonState(BattleUILayoutEnum.CastSkill);
-		List<int> list = playerRefiner._0024HHA();
+		List<int> list = playerRefiner._0024EHA();
 		BattleFirstHandUITask.StartTask(InternalStartCastRefinerSkill, BattleFirstHandUITask.SelectType.CardSelect, list);
 	}
 
@@ -2211,7 +2211,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		}
 		SouShenCardTargetData souShenCardTargetData = SouShenCardTargetData;
 		SetUIState2Default();
-		Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattlePlayerStartPlayCard, souShenCardTargetData);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattlePlayerStartPlayCard, souShenCardTargetData);
 	}
 
 	public void SwitchUIStateBetweenShouShenHandCardAndActorDetail(BattleActorInfo _1)
@@ -2235,7 +2235,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		SetCommonButtonState(BattleUILayoutEnum.SouShenBasicBasicCommon);
 		ActionActor = null;
 		BattleModeType = BattleModeType.SelectNormalActor;
-		Singleton<EventManager>.Instance._0024sNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Battle_BattleModeTypeChange, BattleModeType);
 	}
 
 	public void SetUIState2SelectRefinerSkillTarget()
@@ -2244,7 +2244,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		Singleton<BattlePredictManager>.Instance.ShowOrHidePredictGridEffect(_1: false);
 		SkillTarget = Grid2D.Null;
 		TargetGrid = Grid2D.Null;
-		if (!BattleStaticVar.mainBattle._0024tuC(BattleStaticVar.hostTeamControllerId, out var _, out var _2))
+		if (!BattleStaticVar.mainBattle._0024vYC(BattleStaticVar.hostTeamControllerId, out var _, out var _2))
 		{
 			SetUiState2RefinerSkillTargetConfirm(Grid2D.Null, _1: false);
 			return;
@@ -2269,12 +2269,12 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		HideAllGridAndGridEffect();
 		SetCommonButtonState(BattleUILayoutEnum.Actor_CastSkillConfirmBtn);
 		BattleModeType = BattleModeType.RefinerSkillTargetConfirm;
-		if (_1 && Grid2D._0024ZEb(_1, Grid2D.Null))
+		if (_1 && Grid2D._0024bfb(_1, Grid2D.Null))
 		{
 			SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
 			return;
 		}
-		ActorSkillBase actorSkillBase = BattleStaticVar.mainBattle._0024BqC(BattleStaticVar.ActiveTeamControllerId)._0024gHA();
+		ActorSkillBase actorSkillBase = BattleStaticVar.mainBattle._0024eUC(BattleStaticVar.ActiveTeamControllerId)._0024dHA();
 		if (actorSkillBase != null)
 		{
 			HandleRefinerConfirmForNormalSkill(BattleStaticVar.ActiveTeamControllerId, actorSkillBase);
@@ -2322,12 +2322,12 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		HideAllGridAndGridEffect();
 		SetCommonButtonState(BattleUILayoutEnum.Actor_CastSkillConfirmBtn);
 		BattleModeType = BattleModeType.SouShenCardTargetConfirm;
-		if (Grid2D._0024ZEb(_1, Grid2D.Null))
+		if (Grid2D._0024bfb(_1, Grid2D.Null))
 		{
 			Debug.LogError("clickGrid== Grid2D.Null");
 			return;
 		}
-		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024YQC(_1, _1);
+		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(_1, _1);
 		if (SouShenCardTargetData == null)
 		{
 			SouShenCardTargetData = new SouShenCardTargetData
@@ -2343,7 +2343,7 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			SouShenCardTargetData.SecondTarget = _1;
 		}
-		if (BattleCardGameHelper.TryGetSpellCardNormalSkillObj(_1, battleSouShenCard._0024MLA(), out var _2))
+		if (BattleCardGameHelper.TryGetSpellCardNormalSkillObj(_1, battleSouShenCard._0024rLA(), out var _2))
 		{
 			HandleCardConfirmForNormalSkill(_1, _2, SouShenCardTargetData.FirstTarget);
 		}
@@ -2364,8 +2364,8 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 			SouShenCardTargetData = new SouShenCardTargetData();
 		}
 		SouShenCardTargetData.CardInstanceId = _1;
-		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024YQC(_1, _1);
-		if (BattleCardGameHelper.TryGetSpellCardNormalSkillObj(_1, battleSouShenCard._0024MLA(), out var _2))
+		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(_1, _1);
+		if (BattleCardGameHelper.TryGetSpellCardNormalSkillObj(_1, battleSouShenCard._0024rLA(), out var _2))
 		{
 			HandleCardConfirmForNormalSkill(_1, _2, Grid2D.Null);
 		}
@@ -2379,14 +2379,14 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 	{
 		SkillTarget = _1;
 		CastSkillInfo = _1;
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(_1);
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(battleActorSouShenMonsterRefiner._0024EbC());
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(battleActorSouShenMonsterRefiner._0024AFC());
 		ActionActor = actor;
 		ShowSkillFinalRangeRegion(CastSkillInfo);
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024AoC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(CastSkillInfo._0024XsC());
 		SetMaterialOfActorOnGrid(configDataSkillInfo.SkillEffectType);
 		PreviewSceneActorBloodChange(configDataSkillInfo.SkillEffectType, ActionActor, SkillTarget);
-		if (Grid2D._0024afb(SkillTarget, Grid2D.Null))
+		if (Grid2D._0024Bfb(SkillTarget, Grid2D.Null))
 		{
 			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(SkillTarget, false);
 		}
@@ -2405,21 +2405,21 @@ public class BattleModeHandler : Singleton<BattleModeHandler>
 		{
 			return;
 		}
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024BqC(_1);
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1);
 		if (battleActorSouShenMonsterRefiner == null)
 		{
 			return;
 		}
 		foreach (int cardEffect in configDataSouShenSpellCardInfo.CardEffects)
 		{
-			int num = SouShenHelper._0024vLb(cardEffect);
+			int num = SouShenHelper._0024YLb(cardEffect);
 			if (num > 0)
 			{
-				battleActorSouShenMonsterRefiner._0024gdC(num);
-				battleActorSouShenMonsterRefiner._0024GdC(num);
+				battleActorSouShenMonsterRefiner._0024BHC(num);
+				battleActorSouShenMonsterRefiner._0024cHC(num);
 			}
 		}
-		battleActorSouShenMonsterRefiner._0024gHA();
+		battleActorSouShenMonsterRefiner._0024dHA();
 	}
 
 	private void PreviewSouShenSpellCardDamage(ControllerId _1, int _1)

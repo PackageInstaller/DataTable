@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class RelicBattleCompletedInfo
 {
 	[CompilerGenerated]
-	private int _0024EoA;
+	private int _0024pOA;
 
 	[CompilerGenerated]
-	private string _0024foA;
+	private string _0024POA;
 
 	[CompilerGenerated]
-	private List<RelicBattleLevelRecordInfo> _0024FoA;
+	private List<RelicBattleLevelRecordInfo> _0024qOA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024EoA;
+			return _0024pOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EoA = value;
+			_0024pOA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class RelicBattleCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024foA;
+			return _0024POA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024foA = value;
+			_0024POA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class RelicBattleCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FoA;
+			return _0024qOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FoA = value;
+			_0024qOA = value;
 		}
 	}
 
@@ -62,7 +62,7 @@ public class RelicBattleCompletedInfo
 		RecordInfos = new List<RelicBattleLevelRecordInfo>();
 	}
 
-	public int _0024iKb()
+	public int _0024LKb()
 	{
 		int num = 0;
 		foreach (RelicBattleLevelRecordInfo recordInfo in RecordInfos)
@@ -72,7 +72,7 @@ public class RelicBattleCompletedInfo
 		return num;
 	}
 
-	public int _0024IKb()
+	public int _0024mKb()
 	{
 		int num = 0;
 		foreach (RelicBattleLevelRecordInfo recordInfo in RecordInfos)

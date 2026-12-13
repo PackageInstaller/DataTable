@@ -104,7 +104,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		}
 	};
 
-	private string AffixIndexKey => m_playerContext.GamePlayer._0024PeD() + "_affixIndex";
+	private string AffixIndexKey => m_playerContext.GamePlayer._0024ojD() + "_affixIndex";
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
@@ -112,7 +112,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 
 	public static JiuRuProUITask StartUITask(UIIntent _1, bool _1 = false, bool _1 = false, int _1 = 0)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024AxD();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
 		if (!JiuRuProUtility.IsJiuRuProOpen() || jiuRuProEntryInfo == null)
 		{
 			Debug.LogError("JiuRuProUITask.StartUITask JiuRuProUITask is not running");
@@ -230,7 +230,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_entryInfo = GameStaticVar.gamePlayer._0024AxD();
+			m_entryInfo = GameStaticVar.gamePlayer._0024sce();
 			m_levelCount = Mathf.Max(m_entryInfo.TopLevel + 3, 5);
 			m_curLevel = Mathf.Max(1, m_entryInfo.TopLevel);
 			m_chooseAffixIdList.Clear();
@@ -481,7 +481,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 	{
 		if (m_entryInfo == null)
 		{
-			m_entryInfo = GameStaticVar.gamePlayer._0024AxD();
+			m_entryInfo = GameStaticVar.gamePlayer._0024sce();
 		}
 		return m_entryInfo.Config.GetLevelInfo(Mathf.Max(1, m_entryInfo.TopLevel)).GroupId == m_entryInfo.Config.InfinityGroupId;
 	}
@@ -544,12 +544,12 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 
 	private int GetActivityId()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_JiuRuPro);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024iCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiuRuPro);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return 0;
 		}
-		return iLBOperationalActivityBase._0024dCe();
+		return iLBOperationalActivityBase._0024pIe();
 	}
 
 	private void TryShowLayerUnlock()

@@ -74,9 +74,7 @@
     <Reference Include="spine-unity">
       <HintPath>../../dll/spine-unity.dll</HintPath>
     </Reference>
-    <Reference Include="UnityEngine.AndroidJNIModule">
-      <HintPath>../../dll/UnityEngine.AndroidJNIModule.dll</HintPath>
-    </Reference>
+    <Reference Include="ZFBrowser" />
     <Reference Include="UnityEngine.AudioModule">
       <HintPath>../../dll/UnityEngine.AudioModule.dll</HintPath>
     </Reference>

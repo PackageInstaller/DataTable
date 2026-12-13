@@ -157,14 +157,14 @@ public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).N
 	private void OnBattlePracticeDeclinedNtf()
 	{
 		Debug.Log("[WaitPVPReplyUITask]收到通知，对方拒绝了邀请");
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PvpTip1));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PvpTip1));
 		ClosePanel();
 	}
 
 	private void OnArenaBattleTimeoutNtf()
 	{
 		Debug.Log("[WaitPVPReplyUITask]收到通知，邀请已超时");
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_PvpTip1));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PvpTip1));
 		ClosePanel();
 	}
 
@@ -177,7 +177,7 @@ public class WaitPVPReplyUITask(string _1) : UITask(typeof(WaitPVPReplyUITask).N
 	private void OnArenaBattleCancelNtf(int _1, string _1)
 	{
 		Debug.Log("[WaitPVPReplyUITask]收到通知，邀请已取消");
-		if (State == TaskState.Running && _1 != 0 && (string.IsNullOrEmpty(_1) || _1 == GameStaticVar.gamePlayer._0024PeD()))
+		if (State == TaskState.Running && _1 != 0 && (string.IsNullOrEmpty(_1) || _1 == GameStaticVar.gamePlayer._0024ojD()))
 		{
 			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
 			ClosePanel();

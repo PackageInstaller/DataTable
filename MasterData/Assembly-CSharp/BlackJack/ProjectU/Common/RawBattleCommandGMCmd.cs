@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandGMCmd : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024vGA;
+	private int _0024yGA;
 
 	[CompilerGenerated]
-	private string _0024VGA;
+	private string _0024YGA;
 
 	public int FightStep
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024vGA;
+			return _0024yGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024vGA = value;
+			_0024yGA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class RawBattleCommandGMCmd : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024VGA;
+			return _0024YGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024VGA = value;
+			_0024YGA = value;
 		}
 	}
 
@@ -47,6 +47,6 @@ public class RawBattleCommandGMCmd : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} strCmd:{StrCmd}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} strCmd:{StrCmd}";
 	}
 }

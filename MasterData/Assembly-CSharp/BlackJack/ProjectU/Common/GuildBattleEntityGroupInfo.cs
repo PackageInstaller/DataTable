@@ -11,28 +11,28 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 		public GuildSimpleInfo GuildInfo = new GuildSimpleInfo();
 
 		[CompilerGenerated]
-		private bool _0024kiA;
-
-		[CompilerGenerated]
-		private int _0024KiA;
-
-		[CompilerGenerated]
-		private int _0024liA;
-
-		[CompilerGenerated]
-		private int _0024LiA;
-
-		[CompilerGenerated]
-		private DateTime _0024miA;
-
-		[CompilerGenerated]
-		private DateTime _0024MiA;
-
-		[CompilerGenerated]
-		private int _0024niA;
+		private bool _0024niA;
 
 		[CompilerGenerated]
 		private int _0024NiA;
+
+		[CompilerGenerated]
+		private int _0024oiA;
+
+		[CompilerGenerated]
+		private int _0024OiA;
+
+		[CompilerGenerated]
+		private DateTime _0024piA;
+
+		[CompilerGenerated]
+		private DateTime _0024PiA;
+
+		[CompilerGenerated]
+		private int _0024qiA;
+
+		[CompilerGenerated]
+		private int _0024QiA;
 
 		public GuildBattleAttackIndexInfo AttackIndexInfo;
 
@@ -43,12 +43,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024kiA;
+				return _0024niA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024kiA = value;
+				_0024niA = value;
 			}
 		}
 
@@ -69,90 +69,6 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024KiA;
-			}
-			[CompilerGenerated]
-			set
-			{
-				_0024KiA = value;
-			}
-		}
-
-		public int Score
-		{
-			[CompilerGenerated]
-			get
-			{
-				return _0024liA;
-			}
-			[CompilerGenerated]
-			set
-			{
-				_0024liA = value;
-			}
-		}
-
-		public int Distance
-		{
-			[CompilerGenerated]
-			get
-			{
-				return _0024LiA;
-			}
-			[CompilerGenerated]
-			set
-			{
-				_0024LiA = value;
-			}
-		}
-
-		public DateTime LastScoreUpdateTime
-		{
-			[CompilerGenerated]
-			get
-			{
-				return _0024miA;
-			}
-			[CompilerGenerated]
-			set
-			{
-				_0024miA = value;
-			}
-		}
-
-		public DateTime ReachDestinationTime
-		{
-			[CompilerGenerated]
-			get
-			{
-				return _0024MiA;
-			}
-			[CompilerGenerated]
-			set
-			{
-				_0024MiA = value;
-			}
-		}
-
-		public int SeasonTotalScore
-		{
-			[CompilerGenerated]
-			get
-			{
-				return _0024niA;
-			}
-			[CompilerGenerated]
-			set
-			{
-				_0024niA = value;
-			}
-		}
-
-		public int DefFormationIndexBreakCount
-		{
-			[CompilerGenerated]
-			get
-			{
 				return _0024NiA;
 			}
 			[CompilerGenerated]
@@ -161,10 +77,94 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 				_0024NiA = value;
 			}
 		}
+
+		public int Score
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024oiA;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024oiA = value;
+			}
+		}
+
+		public int Distance
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024OiA;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024OiA = value;
+			}
+		}
+
+		public DateTime LastScoreUpdateTime
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024piA;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024piA = value;
+			}
+		}
+
+		public DateTime ReachDestinationTime
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024PiA;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024PiA = value;
+			}
+		}
+
+		public int SeasonTotalScore
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024qiA;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024qiA = value;
+			}
+		}
+
+		public int DefFormationIndexBreakCount
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024QiA;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024QiA = value;
+			}
+		}
 	}
 
 	[CompilerGenerated]
-	private int _0024JiA;
+	private int _0024MiA;
 
 	public List<EntitySummary> ClientEntityList = new List<EntitySummary>();
 
@@ -173,12 +173,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024JiA;
+			return _0024MiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JiA = value;
+			_0024MiA = value;
 		}
 	}
 

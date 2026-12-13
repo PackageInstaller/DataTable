@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameAidBattleInfo
 {
 	[CompilerGenerated]
-	private string _0024nbA;
+	private string _0024qbA;
 
 	[CompilerGenerated]
-	private CharInstanceInfo _0024NbA;
+	private CharInstanceInfo _0024QbA;
 
 	[CompilerGenerated]
-	private bool _0024obA;
+	private bool _0024rbA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nbA;
+			return _0024qbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nbA = value;
+			_0024qbA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class BotGameAidBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NbA;
+			return _0024QbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NbA = value;
+			_0024QbA = value;
 		}
 	}
 
@@ -46,16 +46,16 @@ public class BotGameAidBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024obA;
+			return _0024rbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024obA = value;
+			_0024rbA = value;
 		}
 	}
 
-	public static bool _0024Yfb(string _1, out string _1, out int _1)
+	public static bool _0024aFb(string _1, out string _1, out int _1)
 	{
 		_1 = "";
 		_1 = 0;
@@ -80,12 +80,12 @@ public class BotGameAidBattleInfo
 		return true;
 	}
 
-	public string _0024zfb()
+	public string _0024AFb()
 	{
-		return $"{UserId}_{_0024Zfb()}";
+		return $"{UserId}_{_0024bFb()}";
 	}
 
-	public int _0024Zfb()
+	public int _0024bFb()
 	{
 		return CharInfo.m_charId;
 	}

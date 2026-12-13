@@ -27,6 +27,6 @@ public sealed class OldWorldClassicDataSection : OldWorldClassicDataSectionBase,
 			m_openFunctionTypeOnWeeklyRefresh.Add(list);
 		}
 		m_lastCurrencyRefreshTime = new DateTime(oldWorldClassicDataSectionNtf.LastCurrencyRefreshTime);
-		_0024jcb((ushort)oldWorldClassicDataSectionNtf.Version, (ushort)oldWorldClassicDataSectionNtf.Version);
+		_0024Kcb((ushort)oldWorldClassicDataSectionNtf.Version, (ushort)oldWorldClassicDataSectionNtf.Version);
 	}
 }

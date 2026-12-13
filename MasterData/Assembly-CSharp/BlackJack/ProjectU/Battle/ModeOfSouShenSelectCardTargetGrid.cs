@@ -21,7 +21,7 @@ public class ModeOfSouShenSelectCardTargetGrid : ModeBase
 			return;
 		}
 		Grid2D firstTarget = _1.SouShenCardTargetData.FirstTarget;
-		if (!BattleStaticVar.mainBattle._0024suC(BattleStaticVar.hostTeamControllerId, cardInstanceId, firstTarget, out var _, out var _3))
+		if (!BattleStaticVar.mainBattle._0024uYC(BattleStaticVar.hostTeamControllerId, cardInstanceId, firstTarget, out var _, out var _3))
 		{
 			Debug.LogError("GetSouShenCardPlaceableGrids error");
 			_1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
@@ -30,7 +30,7 @@ public class ModeOfSouShenSelectCardTargetGrid : ModeBase
 		{
 			Debug.Log($"点击到有效格子外 clickGrid:{_1}");
 		}
-		else if (Grid2D._0024ZEb(firstTarget, _1))
+		else if (Grid2D._0024bfb(firstTarget, _1))
 		{
 			Debug.Log($"点击到已选择的第一目标格子 clickGrid:{_1}");
 		}

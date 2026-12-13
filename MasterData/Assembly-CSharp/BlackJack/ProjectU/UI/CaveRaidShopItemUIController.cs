@@ -59,7 +59,7 @@ public class CaveRaidShopItemUIController : UIControllerBase
 		m_index = _1;
 		m_config = _1;
 		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1.Id);
-		m_nameText.text = BagItemHelper._0024mKB(_1.Type, _1.Id);
+		m_nameText.text = BagItemHelper._0024lLB(_1.Type, _1.Id);
 		m_itemCtrl.SetItemInfo(_1.Type, _1.Id, _1.Count.ToString());
 		if (configDataMountainItemInfo != null && configDataMountainItemInfo.Price.Count > 0)
 		{

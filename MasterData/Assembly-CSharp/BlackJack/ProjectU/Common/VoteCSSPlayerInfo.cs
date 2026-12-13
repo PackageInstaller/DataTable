@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class VoteCSSPlayerInfo
 {
 	[CompilerGenerated]
-	private int _0024EuA;
+	private int _0024VVA;
 
 	[CompilerGenerated]
-	private string _0024fuA;
+	private string _0024wVA;
 
 	public Dictionary<int, int> VoteItemInfos = new Dictionary<int, int>();
 
@@ -18,12 +18,12 @@ public class VoteCSSPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EuA;
+			return _0024VVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EuA = value;
+			_0024VVA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class VoteCSSPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fuA;
+			return _0024wVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fuA = value;
+			_0024wVA = value;
 		}
 	}
 }

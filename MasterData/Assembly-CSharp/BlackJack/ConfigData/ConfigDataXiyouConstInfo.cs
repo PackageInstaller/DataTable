@@ -170,7 +170,7 @@ public sealed class ConfigDataXiyouConstInfo : IMessage<ConfigDataXiyouConstInfo
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouConstInfo()

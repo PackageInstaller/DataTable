@@ -32,37 +32,37 @@ public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollect
 		_0024hi = _1;
 	}
 
-	public override void _0024vFC()
+	public override void _0024RkC()
 	{
 		if (_0024fi)
 		{
 			_0024cO();
 			return;
 		}
-		BattleGrid battleGrid = _0024BhC();
+		BattleGrid battleGrid = _0024ylC();
 		_0024Di.Clear();
 		_0024ei.Clear();
 		List<BattleActorBase> list = EnumerableEmptyRefs.EmptyActorList;
 		if (_0024gi)
 		{
-			list = m_buf._0024El()._0024gAd();
+			list = m_buf._0024El()._0024ifd();
 		}
-		SkillFormType? skillFormType = _0024ZGC();
+		SkillFormType? skillFormType = _0024wlC();
 		if (skillFormType.HasValue)
 		{
 			if (skillFormType.Value == SkillFormType.SkillFormType_All)
 			{
-				foreach (BattleActorChar item in _0024AhC())
+				foreach (BattleActorChar item in _0024xlC())
 				{
 					_0024BO(item);
-					_0024ei.Add(item._0024pbC());
+					_0024ei.Add(item._0024lFC());
 				}
 				if (list.Count > 0)
 				{
 					foreach (BattleActorBase item2 in list)
 					{
 						_0024BO(item2);
-						_0024ei.Add(item2._0024pbC());
+						_0024ei.Add(item2._0024lFC());
 					}
 				}
 			}
@@ -72,41 +72,41 @@ public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollect
 				{
 					m_buf._0024al()._0024LI();
 				}
-				ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024qNC()._0024EPC(battleGrid, skillFormType.Value, _0024ahC());
+				ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024nsC()._0024buC(battleGrid, skillFormType.Value, _0024WlC());
 				foreach (BattleGrid grid in listUsePool)
 				{
 					if (grid == null)
 					{
 						continue;
 					}
-					BattleActorBase battleActorBase = _0024bhC(grid);
+					BattleActorBase battleActorBase = _0024XlC(grid);
 					_0024BO(battleActorBase);
 					if (list.Count > 0)
 					{
-						battleActorBase = list.FirstOrDefault((BattleActorBase battleActorBase2) => Grid2D._0024ZEb(battleActorBase2._0024pbC(), grid._0024dH()));
+						battleActorBase = list.FirstOrDefault((BattleActorBase battleActorBase2) => Grid2D._0024bfb(battleActorBase2._0024lFC(), grid._0024DH()));
 						_0024BO(battleActorBase);
 					}
 					if (_0024hi)
 					{
-						battleActorBase = grid._0024NH();
+						battleActorBase = grid._0024oH();
 						_0024BO(battleActorBase);
 					}
-					_0024ei.Add(grid._0024dH());
+					_0024ei.Add(grid._0024DH());
 				}
-				listUsePool._0024Hf();
+				listUsePool._0024if();
 			}
 		}
 		_0024zo(_0024Di);
 	}
 
-	protected virtual SkillFormType? _0024ZGC()
+	protected virtual SkillFormType? _0024wlC()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024Ei)?.FormType;
 	}
 
-	protected virtual BattleDir _0024ahC()
+	protected virtual BattleDir _0024WlC()
 	{
-		return m_buf._0024al()._0024PbC();
+		return m_buf._0024al()._0024LFC();
 	}
 
 	private void _0024BO(BattleActorBase _1)
@@ -119,10 +119,10 @@ public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollect
 
 	private void _0024cO()
 	{
-		BattleGrid battleGrid = _0024BhC();
+		BattleGrid battleGrid = _0024ylC();
 		_0024Di.Clear();
 		_0024ei.Clear();
-		SkillFormType? skillFormType = _0024ZGC();
+		SkillFormType? skillFormType = _0024wlC();
 		if (!skillFormType.HasValue)
 		{
 			return;
@@ -134,7 +134,7 @@ public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollect
 			{
 				m_buf._0024al()._0024LI();
 			}
-			ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024qNC()._0024EPC(battleGrid, skillFormType.Value, m_buf._0024al()._0024PbC());
+			ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024nsC()._0024buC(battleGrid, skillFormType.Value, m_buf._0024al()._0024LFC());
 			foreach (BattleGrid item in listUsePool)
 			{
 				if (item != null)
@@ -142,18 +142,18 @@ public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollect
 					_0024Fi.Add(item);
 				}
 			}
-			listUsePool._0024Hf();
+			listUsePool._0024if();
 		}
 		foreach (BattleGrid item2 in _0024Fi)
 		{
-			BattleActorChar battleActorChar = _0024bhC(item2);
+			BattleActorChar battleActorChar = _0024XlC(item2);
 			_0024BO(battleActorChar);
 			if (_0024hi)
 			{
-				battleActorChar = item2._0024NH();
+				battleActorChar = item2._0024oH();
 				_0024BO(battleActorChar);
 			}
-			_0024ei.Add(item2._0024dH());
+			_0024ei.Add(item2._0024DH());
 		}
 		_0024zo(_0024Di);
 	}
@@ -161,8 +161,8 @@ public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollect
 	public void _0024CO()
 	{
 		_0024fi = false;
-		SkillFormType? skillFormType = _0024ZGC();
-		if (!skillFormType.HasValue || skillFormType.Value == SkillFormType.SkillFormType_All || !m_buf._0024al()._0024oeC())
+		SkillFormType? skillFormType = _0024wlC();
+		if (!skillFormType.HasValue || skillFormType.Value == SkillFormType.SkillFormType_All || !m_buf._0024al()._0024JIC())
 		{
 			return;
 		}
@@ -182,28 +182,28 @@ public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollect
 		_0024Fi = null;
 	}
 
-	protected virtual IEnumerable<BattleActorChar> _0024AhC()
+	protected virtual IEnumerable<BattleActorChar> _0024xlC()
 	{
 		IBattleActorEnv battleActorEnv = m_buf._0024El();
 		if (_0024hi)
 		{
-			return battleActorEnv._0024oqC();
+			return battleActorEnv._0024QUC();
 		}
-		return battleActorEnv._0024NqC();
+		return battleActorEnv._0024qUC();
 	}
 
-	protected virtual BattleActorChar _0024bhC(BattleGrid _1)
+	protected virtual BattleActorChar _0024XlC(BattleGrid _1)
 	{
-		return _1._0024jH();
+		return _1._0024JH();
 	}
 
-	public override List<Grid2D> _0024dgC()
+	public override List<Grid2D> _0024ZkC()
 	{
 		return _0024ei;
 	}
 
-	protected virtual BattleGrid _0024BhC()
+	protected virtual BattleGrid _0024ylC()
 	{
-		return m_buf._0024al()._0024WbC();
+		return m_buf._0024al()._0024SFC();
 	}
 }

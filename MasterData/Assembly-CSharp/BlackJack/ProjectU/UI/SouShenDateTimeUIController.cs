@@ -89,7 +89,7 @@ public class SouShenDateTimeUIController : UIControllerBase
 		ConfigDataSouShenExploreAreaInfo configDataSouShenExploreAreaInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(m_areaId);
 		if (configDataSouShenExploreAreaInfo == null || !configDataSouShenExploreAreaInfo.HideTimeChange)
 		{
-			SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024WYD();
+			SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024Uee();
 			if (souShenTimeInfo == null)
 			{
 				return;
@@ -163,14 +163,14 @@ public class SouShenDateTimeUIController : UIControllerBase
 			{
 				if (showCondition.Type == SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_FixedTime)
 				{
-					if (!GameStaticVar.gamePlayer._0024vwd(item.Param1, out _2))
+					if (!GameStaticVar.gamePlayer._0024fbD(item.Param1, out _2))
 					{
 						flag = false;
 						break;
 					}
 					_2 = _2.AddMinutes(showCondition.P1);
 				}
-				else if (!GameStaticVar.gamePlayer._0024Uwd(item.Param1, showCondition))
+				else if (!GameStaticVar.gamePlayer._0024EbD(item.Param1, showCondition))
 				{
 					flag = false;
 					break;

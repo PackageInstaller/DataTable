@@ -46,12 +46,12 @@ public class CharacterEvaluateUIController : UIControllerBase
 		bool flag = !BattleStaticVar.isTeamUpMode;
 		for (int i = 0; i < _1.Count; i++)
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(_1.get_Item(i));
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.get_Item(i));
 			if (staticActor != null)
 			{
 				CharacterEvaluateItemUIController characterEvaluateItemUIController = m_itemList.CreateItem();
 				characterEvaluateItemUIController.ShowView(staticActor, flag);
-				int actorID = staticActor._0024QeC();
+				int actorID = staticActor._0024MIC();
 				characterEvaluateItemUIController.EventOnClick = () =>
 				{
 					OnClickActor(actorID);

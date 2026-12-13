@@ -124,7 +124,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 		m_mapId = uIIntentCustom.GetStructParam<int>("MapId");
 		m_catchNodeId = uIIntentCustom.GetStructParam<int>("CatchNodeId");
-		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = GameStaticVar.gamePlayer._0024dZD(m_entryId);
+		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = GameStaticVar.gamePlayer._0024bfe(m_entryId);
 		if (taiWuXiShuaiCaptureSessionInfo != null && taiWuXiShuaiCaptureSessionInfo.State == TaiWuXiShuaiCaptureSessionState.Running)
 		{
 			new TaiWuXiShuaiCaptureLeaveNetTask(m_entryId, taiWuXiShuaiCaptureSessionInfo.SessionId).Send(delegate
@@ -188,7 +188,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 			m_catchNodeId = uIIntentCustom.GetStructParam<int>("CatchNodeId");
 			m_entryConfig = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(m_entryId);
 			m_nodeConfig = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCatchNodeInfo(m_catchNodeId);
-			m_entryInfo = GameStaticVar.gamePlayer._0024cZD(m_entryId);
+			m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
 		}
 	}
 
@@ -279,7 +279,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 
 	private long GetCaptureUnixTime()
 	{
-		long num = GameStaticVar.gamePlayer._0024sXd();
+		long num = GameStaticVar.gamePlayer._0024cCD();
 		if (m_captureTimeSessionId != m_session.SessionId || m_captureTimeBaseUtcTime == default(DateTime))
 		{
 			m_captureTimeSessionId = m_session.SessionId;
@@ -535,7 +535,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 
 	private void RefreshSession()
 	{
-		m_session = GameStaticVar.gamePlayer._0024dZD(m_entryId);
+		m_session = GameStaticVar.gamePlayer._0024bfe(m_entryId);
 		if (m_session != null && (m_session.MapId != m_mapId || m_session.CatchNodeId != m_catchNodeId || m_session.State != TaiWuXiShuaiCaptureSessionState.Running))
 		{
 			m_session = null;

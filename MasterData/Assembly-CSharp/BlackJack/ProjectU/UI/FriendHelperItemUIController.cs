@@ -63,7 +63,7 @@ public class FriendHelperItemUIController : UIControllerBase
 	{
 		m_showInfo = _1;
 		UpdateCharInfo(_1);
-		UpdateOverallPower(_1?.m_info._0024GfC() ?? 0);
+		UpdateOverallPower(_1?.m_info._0024dJC() ?? 0);
 		UpdateSkillsInfo(_1);
 	}
 
@@ -96,7 +96,7 @@ public class FriendHelperItemUIController : UIControllerBase
 		}
 		int num = 0;
 		StaticActor info = _1.m_info;
-		foreach (int item in info._0024OCC())
+		foreach (int item in info._0024khC())
 		{
 			if (num >= 3)
 			{
@@ -105,7 +105,7 @@ public class FriendHelperItemUIController : UIControllerBase
 			m_skillCtrls[num].ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill);
 			num++;
 		}
-		foreach (int item2 in info._0024sCC())
+		foreach (int item2 in info._0024NhC())
 		{
 			if (num >= 3)
 			{

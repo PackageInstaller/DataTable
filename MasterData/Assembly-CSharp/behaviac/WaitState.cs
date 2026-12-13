@@ -14,9 +14,9 @@ public class WaitState : State
 
 		private int _0024PE;
 
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 			WaitStateTask waitStateTask = (WaitStateTask)_1;
 			waitStateTask._0024oE = _0024oE;
 			waitStateTask._0024OE = _0024OE;
@@ -24,22 +24,22 @@ public class WaitState : State
 			waitStateTask._0024PE = _0024PE;
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 			CSerializationID cSerializationID = new CSerializationID("start");
-			_1._0024kuc(cSerializationID, _0024oE);
+			_1._0024gYc(cSerializationID, _0024oE);
 			CSerializationID cSerializationID2 = new CSerializationID("time");
-			_1._0024kuc(cSerializationID2, _0024OE);
+			_1._0024gYc(cSerializationID2, _0024OE);
 			CSerializationID cSerializationID3 = new CSerializationID("intstart");
-			_1._0024kuc(cSerializationID3, _0024pE);
+			_1._0024gYc(cSerializationID3, _0024pE);
 			CSerializationID cSerializationID4 = new CSerializationID("inttime");
-			_1._0024kuc(cSerializationID4, _0024PE);
+			_1._0024gYc(cSerializationID4, _0024PE);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
 		private double _0024Ve(Agent _1)
@@ -48,7 +48,7 @@ public class WaitState : State
 			{
 				return 0.0;
 			}
-			return waitState._0024KUc(_1);
+			return waitState._0024Gzc(_1);
 		}
 
 		private int _0024we(Agent _1)
@@ -57,10 +57,10 @@ public class WaitState : State
 			{
 				return 0;
 			}
-			return waitState._0024lUc(_1);
+			return waitState._0024hzc(_1);
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
 			m_nextStateId = -1;
 			if (Workspace.Instance.UseIntValue)
@@ -74,11 +74,11 @@ public class WaitState : State
 			return _0024OE >= 0.0;
 		}
 
-		protected override void _0024dUc(Agent _1, EBTStatus _1)
+		protected override void _0024zYc(Agent _1, EBTStatus _1)
 		{
 		}
 
-		protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 		{
 			WaitState waitState = (WaitState)m_node;
 			if (Workspace.Instance.UseIntValue)
@@ -100,9 +100,9 @@ public class WaitState : State
 
 	protected IInstanceMember m_time;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -120,38 +120,38 @@ public class WaitState : State
 		}
 	}
 
-	protected virtual double _0024KUc(Agent _1)
+	protected virtual double _0024Gzc(Agent _1)
 	{
 		double result = 0.0;
 		if (m_time != null)
 		{
 			if (m_time is CInstanceMember<double>)
 			{
-				result = ((CInstanceMember<double>)m_time)._0024XTc(_1);
+				result = ((CInstanceMember<double>)m_time)._0024Tyc(_1);
 			}
 			else if (m_time is CInstanceMember<float>)
 			{
-				result = ((CInstanceMember<float>)m_time)._0024XTc(_1);
+				result = ((CInstanceMember<float>)m_time)._0024Tyc(_1);
 			}
 			else if (m_time is CInstanceMember<int>)
 			{
-				result = ((CInstanceMember<int>)m_time)._0024XTc(_1);
+				result = ((CInstanceMember<int>)m_time)._0024Tyc(_1);
 			}
 		}
 		return result;
 	}
 
-	protected virtual int _0024lUc(Agent _1)
+	protected virtual int _0024hzc(Agent _1)
 	{
 		int result = 0;
 		if (m_time != null && m_time is CInstanceMember<int>)
 		{
-			result = ((CInstanceMember<int>)m_time)._0024XTc(_1);
+			result = ((CInstanceMember<int>)m_time)._0024Tyc(_1);
 		}
 		return result;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new WaitStateTask();
 	}

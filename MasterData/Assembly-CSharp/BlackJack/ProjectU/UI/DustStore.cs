@@ -65,7 +65,7 @@ public class DustStore : UIControllerBase
 	public void UpdateView()
 	{
 		m_goodsItems.ClearItem();
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024Rvd(m_curPool.ID);
+		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024BaD(m_curPool.ID);
 		m_txtValue.text = num.ToString();
 		foreach (ConfigDataSelectTimesExchangeInfo exchangeData in m_curPool.ExchangeDataList)
 		{

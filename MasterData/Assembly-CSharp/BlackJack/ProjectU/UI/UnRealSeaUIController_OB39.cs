@@ -126,7 +126,7 @@ public class UnRealSeaUIController_OB39 : UIControllerBase
 	{
 		if (m_txtSweepTickets != null && m_belongtask.m_Cfg != null)
 		{
-			m_txtSweepTickets.text = m_playerContext.GamePlayer._0024MOd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString();
+			m_txtSweepTickets.text = m_playerContext.GamePlayer._0024Qtd(m_belongtask.m_Cfg.SweepItem, ItemType.ItemType_Item).ToString();
 		}
 	}
 
@@ -138,9 +138,9 @@ public class UnRealSeaUIController_OB39 : UIControllerBase
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(cfg.ActivityID);
 			if (activityInfo != null)
 			{
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-				m_txtTimePeriold.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024gCe().ToString(text);
-				m_txtTimeEndGetRwd.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024GCe().ToString(text);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+				m_txtTimePeriold.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
+				m_txtTimeEndGetRwd.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024SIe().ToString(text);
 			}
 		}
 	}

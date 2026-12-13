@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ILogicEventListener
 {
-	LogicEventCategory _0024ZkC();
+	LogicEventCategory _0024wOC();
 
-	void _0024aKC(LogicEvent _1);
+	void _0024WOC(LogicEvent _1);
 }

@@ -53,11 +53,11 @@ public sealed class HomeHeroReputationUIController : UIControllerBase
 
 	public void ShowView(List<IStaticActor> _1)
 	{
-		m_homeBuilding = GameStaticVar.gamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		m_staticActors = _1;
 		ShowList(_1: true);
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024VVD();
-		m_valueText.text = num + "/" + ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024nbe();
+		m_valueText.text = num + "/" + ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -92,7 +92,7 @@ public sealed class HomeHeroReputationUIController : UIControllerBase
 		if (itemIndex < m_staticActors.Count && m_staticActors.get_Item(itemIndex) is StaticActor)
 		{
 			StaticActor staticActor = m_staticActors.get_Item(itemIndex) as StaticActor;
-			HomeTravelCharacterInfo characterInfo = m_homeBuilding.GetCharacterInfo(staticActor._0024QeC());
+			HomeTravelCharacterInfo characterInfo = m_homeBuilding.GetCharacterInfo(staticActor._0024MIC());
 			if (characterInfo != null)
 			{
 				homeHeroReputationItemUIController.ShowView(staticActor, characterInfo);

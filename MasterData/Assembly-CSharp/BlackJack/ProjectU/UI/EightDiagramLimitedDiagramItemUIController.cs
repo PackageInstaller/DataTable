@@ -43,8 +43,8 @@ public class EightDiagramLimitedDiagramItemUIController : UIControllerBase
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
 		if (configDataBattleAssistInfo != null)
 		{
-			m_assistNameText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.SceneNameStrKey);
-			m_assistHeroNameText.text = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleAssistInfo.EyeCharacter).NameStrKey);
+			m_assistNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_assistHeroNameText.text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleAssistInfo.EyeCharacter).NameStrKey);
 			string icon = configDataBattleAssistInfo.Icon;
 			if (!string.IsNullOrEmpty(icon))
 			{

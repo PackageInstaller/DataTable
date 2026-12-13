@@ -107,7 +107,7 @@ public sealed class ConfigDataFeiHuaLingInfo : IMessage<ConfigDataFeiHuaLingInfo
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFeiHuaLingInfo()

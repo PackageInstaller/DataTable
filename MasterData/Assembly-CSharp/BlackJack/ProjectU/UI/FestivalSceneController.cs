@@ -150,9 +150,9 @@ public class FestivalSceneController : UIControllerBase
 	public void UpdateCharacter()
 	{
 		ClearActor();
-		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024BpD().ToList();
+		List<ReceiveWordInfo> list = GameStaticVar.gamePlayer._0024RuD().ToList();
 		int num = 0;
-		int num2 = GameStaticVar.gamePlayer._0024FpD();
+		int num2 = GameStaticVar.gamePlayer._0024VuD();
 		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(num2);
 		foreach (ReceiveWordInfo item2 in list)
 		{

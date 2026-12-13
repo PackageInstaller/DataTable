@@ -27,29 +27,29 @@ public class CampsiteDataSectionBase : DataSection
 
 	public int m_currentMusicId;
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Campsite;
 	}
 
-	public void _0024Iqc(int _1, sbyte _1 = -1)
+	public void _0024DUc(int _1, sbyte _1 = -1)
 	{
 		if (_1 > -1)
 		{
 			m_operateInCampId2Index.set_Item(_1, _1);
 		}
 		m_operateInCamp.SetABit(_1);
-		_0024scd();
+		_0024uGd();
 	}
 
-	public void _0024jqc(int _1)
+	public void _0024eUc(int _1)
 	{
 		if (m_operateInCampId2Index.ContainsKey(_1))
 		{
 			m_operateInCampId2Index.Remove(_1);
 		}
 		m_operateInCamp.CleanABit(_1);
-		_0024scd();
+		_0024uGd();
 	}
 
 	public override void ClearInitedData()

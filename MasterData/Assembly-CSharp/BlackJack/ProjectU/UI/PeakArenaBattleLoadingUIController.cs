@@ -170,7 +170,7 @@ public class PeakArenaBattleLoadingUIController : LoadingUIController
 
 	public override void ShowLoadingUI(Action<bool> _1, object _1 = null, object _1 = null)
 	{
-		string text = GameStaticVar.gamePlayer._0024PeD();
+		string text = GameStaticVar.gamePlayer._0024ojD();
 		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo = _1 as PeakArenaPlayerSimpleInfo;
 		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo2 = _1 as PeakArenaPlayerSimpleInfo;
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.isReportReplay && Singleton<BattleManager>.Instance.replayContext != null && Singleton<BattleManager>.Instance.replayContext.battleRecord != null)
@@ -179,12 +179,12 @@ public class PeakArenaBattleLoadingUIController : LoadingUIController
 		}
 		else
 		{
-			m_isLeftFirst = GameStaticVar.gamePlayer._0024ifd() % 2 == 0;
+			m_isLeftFirst = GameStaticVar.gamePlayer._0024kJd() % 2 == 0;
 		}
 		bool flag = text == peakArenaPlayerSimpleInfo.UserId || text == peakArenaPlayerSimpleInfo2.UserId;
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		bool flag2 = mainBattle._0024QXA();
-		bool flag3 = mainBattle._0024QZC()._0024Ieb();
+		bool flag2 = mainBattle._0024sXA();
+		bool flag3 = mainBattle._0024Sed()._0024keb();
 		bool flag4 = (((BattleStaticVar.battleType == BattleType.BattleType_PeakArena || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaPlus || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaOldWorld) && BattleStaticVar.isOnlineBattle) & flag) && !flag2 && !flag3;
 		bool flag5 = (BattleStaticVar.battleType == BattleType.BattleType_PeakArena || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaPlus || BattleStaticVar.battleType == BattleType.BattleType_PeakArenaOldWorld) & flag2;
 		if (peakArenaPlayerSimpleInfo2 != null && peakArenaPlayerSimpleInfo2.UserId == text)
@@ -194,9 +194,9 @@ public class PeakArenaBattleLoadingUIController : LoadingUIController
 			peakArenaPlayerSimpleInfo2 = peakArenaPlayerSimpleInfo3;
 			m_isLeftFirst = !m_isLeftFirst;
 		}
-		if (mainBattle._0024Qzc() == BattleType.BattleType_PeakArenaPlus)
+		if (mainBattle._0024MDC() == BattleType.BattleType_PeakArenaPlus)
 		{
-			m_isLeftFirst = mainBattle._0024uXA() == text;
+			m_isLeftFirst = mainBattle._0024VXA() == text;
 		}
 		if (peakArenaPlayerSimpleInfo != null)
 		{
@@ -228,11 +228,11 @@ public class PeakArenaBattleLoadingUIController : LoadingUIController
 				int num = 0;
 				if (mainBattle is Battle4PeakArena battle4PeakArena)
 				{
-					num = GameStaticVar.gamePlayer._0024dud(battle4PeakArena._0024zYA(), peakArenaPlayerSimpleInfo.UserId);
+					num = GameStaticVar.gamePlayer._0024nYd(battle4PeakArena._0024AzA(), peakArenaPlayerSimpleInfo.UserId);
 				}
 				else if (mainBattle is Battle4PeakArenaReplay battle4PeakArenaReplay)
 				{
-					num = battle4PeakArenaReplay._0024bzA(peakArenaPlayerSimpleInfo.UserId);
+					num = battle4PeakArenaReplay._0024CzA(peakArenaPlayerSimpleInfo.UserId);
 				}
 				m_leftPlayerWinRoot.SetActiveSafely(_1: true);
 				m_leftPlayerWin1StateCtrl.SetToUIStateExtra((num >= 1) ? "Active" : "Inactive", true, false);
@@ -302,11 +302,11 @@ public class PeakArenaBattleLoadingUIController : LoadingUIController
 					int num3 = 0;
 					if (mainBattle is Battle4PeakArena battle4PeakArena2)
 					{
-						num3 = GameStaticVar.gamePlayer._0024dud(battle4PeakArena2._0024zYA(), peakArenaPlayerSimpleInfo2.UserId);
+						num3 = GameStaticVar.gamePlayer._0024nYd(battle4PeakArena2._0024AzA(), peakArenaPlayerSimpleInfo2.UserId);
 					}
 					else if (mainBattle is Battle4PeakArenaReplay battle4PeakArenaReplay2)
 					{
-						num3 = battle4PeakArenaReplay2._0024bzA(peakArenaPlayerSimpleInfo2.UserId);
+						num3 = battle4PeakArenaReplay2._0024CzA(peakArenaPlayerSimpleInfo2.UserId);
 					}
 					m_rightPlayerWinRoot.SetActiveSafely(_1: true);
 					m_rightPlayerWin1StateCtrl.SetToUIStateExtra((num3 >= 1) ? "Active" : "Inactive", true, false);

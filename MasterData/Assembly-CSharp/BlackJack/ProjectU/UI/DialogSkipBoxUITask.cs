@@ -69,13 +69,13 @@ public class DialogSkipBoxUITask(string _1) : UITask(_1)
 		string text2;
 		if (configDataSkipMessageInfo == null)
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Error);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Error);
 			text2 = "SkipMessageInfo cannot find skip message id = " + _1;
 		}
 		else
 		{
-			text = ConfigDataUtils._0024kGb(configDataSkipMessageInfo.TitleStrKey);
-			text2 = ConfigDataUtils._0024kGb(configDataSkipMessageInfo.ContentStrKey);
+			text = ConfigDataUtils._0024MGb(configDataSkipMessageInfo.TitleStrKey);
+			text2 = ConfigDataUtils._0024MGb(configDataSkipMessageInfo.ContentStrKey);
 		}
 		return ShowDialogSkipBox(text, text2, _1, _1, _1, _1);
 	}

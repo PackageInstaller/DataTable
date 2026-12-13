@@ -186,14 +186,14 @@ public class BotGameFormationUIController : UIControllerBase
 		m_countStateCtrl.SetToUIStateExtra((_1.Count > 0) ? "Normal" : "None");
 		if (m_gameModeTagObj != null)
 		{
-			bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024wfD().EntryId);
+			bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024UkD().EntryId);
 			m_gameModeTagObj.SetActiveSafely(flag && _1.Count == 0);
 		}
 	}
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024wfD()._0024sfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024Tfb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -201,7 +201,7 @@ public class BotGameFormationUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 
@@ -213,7 +213,7 @@ public class BotGameFormationUIController : UIControllerBase
 			int valueSafely = m_charList.GetValueSafely(characterListItemUIController.ItemIndex(), 0);
 			if (valueSafely > 0)
 			{
-				CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024ahD(valueSafely) as StaticActor);
+				CharacterShowInfo characterShowInfo = new CharacterShowInfo(GameStaticVar.gamePlayer._0024qmD(valueSafely) as StaticActor);
 				characterListItemUIController.Initialize(characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 				characterListItemUIController.SetCheckBtnActive(_1: true);
 				characterListItemUIController.SetSelect(m_selectedCharIdList.Contains(valueSafely));

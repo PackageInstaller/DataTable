@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleAssistHelper
 {
-	public static bool _0024wDb(int _1, List<CharAssistUint> _1, out List<int> _1)
+	public static bool _0024XDb(int _1, List<CharAssistUint> _1, out List<int> _1)
 	{
 		_1 = new List<int>();
 		ConfigDataBattleAssistInfo config = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
@@ -36,13 +36,13 @@ public static class BattleAssistHelper
 				}
 				for (int num2 = 0; num2 < configDataBattleAssistActiveCondGroupInfo.ActiveCondList.Count; num2++)
 				{
-					if (!_0024WDb(configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(num2), num2, list, _1))
+					if (!_0024yDb(configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(num2), num2, list, _1))
 					{
 						return false;
 					}
 				}
 				List<CharAssistUint> _2 = null;
-				_0024XDb(list, 0, null, ref _2);
+				_0024zDb(list, 0, null, ref _2);
 				if (_2 == null)
 				{
 					return false;
@@ -57,7 +57,7 @@ public static class BattleAssistHelper
 		return true;
 	}
 
-	private static bool _0024WDb(int _1, int _1, List<List<CharAssistUint>> _1, List<CharAssistUint> _1)
+	private static bool _0024yDb(int _1, int _1, List<List<CharAssistUint>> _1, List<CharAssistUint> _1)
 	{
 		ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(_1);
 		if (configDataBattleAssistActiveCondInfo == null)
@@ -109,7 +109,7 @@ public static class BattleAssistHelper
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_EyeCharacter:
 			foreach (CharAssistUint item5 in _1)
 			{
-				if (_0024xDb(item5.m_charId))
+				if (_0024YDb(item5.m_charId))
 				{
 					list.Add(item5);
 				}
@@ -118,7 +118,7 @@ public static class BattleAssistHelper
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_CombineOr:
 			foreach (int item6 in new List<int> { configDataBattleAssistActiveCondInfo.CondParam1, configDataBattleAssistActiveCondInfo.CondParam2, configDataBattleAssistActiveCondInfo.CondParam3 })
 			{
-				_0024WDb(item6, _1, _1, _1);
+				_0024yDb(item6, _1, _1, _1);
 			}
 			break;
 		}
@@ -129,7 +129,7 @@ public static class BattleAssistHelper
 		return true;
 	}
 
-	public static bool _0024xDb(int _1)
+	public static bool _0024YDb(int _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataBattleAssistInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBattleAssistInfo())
 		{
@@ -141,7 +141,7 @@ public static class BattleAssistHelper
 		return false;
 	}
 
-	private static void _0024XDb(List<List<CharAssistUint>> _1, int _1, List<CharAssistUint> _1, ref List<CharAssistUint> _1)
+	private static void _0024zDb(List<List<CharAssistUint>> _1, int _1, List<CharAssistUint> _1, ref List<CharAssistUint> _1)
 	{
 		List<CharAssistUint> list = _1.get_Item(_1);
 		for (int i = 0; i < list.Count; i++)
@@ -170,7 +170,7 @@ public static class BattleAssistHelper
 			}
 			else
 			{
-				_0024XDb(_1, _1 + 1, _1, ref _1);
+				_0024zDb(_1, _1 + 1, _1, ref _1);
 			}
 		}
 	}

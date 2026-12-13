@@ -109,8 +109,8 @@ public class JianghuPracticeEditEventCtrl : UIControllerBase
 		m_eventInfo = _1;
 		m_eventCfg = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(_1.LevelId);
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(m_eventCfg.BattleAssistId);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataBattleAssistInfo.AssistDescStrKey);
-		m_nameText.text = ConfigDataUtils._0024kGb(m_eventCfg.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_eventCfg.NameStrKey);
 		SwitchEventState(m_eventCfg.CliqueEventType);
 		SwitchButtonState(EventEditState.Enter);
 		m_heroGroupCtrl.InitSlots(_1.CharIds, m_eventCfg.FormationCount);

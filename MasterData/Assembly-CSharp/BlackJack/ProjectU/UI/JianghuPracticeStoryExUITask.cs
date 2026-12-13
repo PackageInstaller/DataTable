@@ -182,7 +182,7 @@ public class JianghuPracticeStoryExUITask(string _1) : JianghuPracticeStoryUITas
 		}
 		int _2 = 0;
 		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
-		if (!GameStaticVar.gamePlayer._0024lpD(configDataCliqueChallengeCliqueInfo.UnlockFuncType, out _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(configDataCliqueChallengeCliqueInfo.UnlockFuncType, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(configDataCliqueChallengeCliqueInfo.UnlockFuncType);
 			return;

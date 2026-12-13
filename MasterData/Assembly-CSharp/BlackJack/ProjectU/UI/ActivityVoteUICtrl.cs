@@ -121,10 +121,10 @@ public class ActivityVoteUICtrl : UIControllerBase
 	public void OpenInfo(ILBOperationalActivityBase _1)
 	{
 		m_activityInfo = _1;
-		int p = m_activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		int p = m_activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
 		m_voteEntryConfig = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(p);
 		m_voteItemConfig = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_voteEntryConfig.VoteItemId);
-		m_voteEntryInfo = GameStaticVar.gamePlayer._0024jZD(m_voteEntryConfig.ID);
+		m_voteEntryInfo = GameStaticVar.gamePlayer._0024gFe(m_voteEntryConfig.ID);
 		UpdateStaticInfo();
 	}
 
@@ -147,18 +147,18 @@ public class ActivityVoteUICtrl : UIControllerBase
 
 	private void UpdateStaticInfo()
 	{
-		m_unlockDescText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelReachTip), m_voteEntryConfig.VoteLevel));
+		m_unlockDescText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelReachTip), m_voteEntryConfig.VoteLevel));
 		m_currencyGetNumTxt.SetTextSafely(m_voteEntryConfig.InitVoteNum);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanShouTip8);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip8);
 		text += " {3:D2}:{4:D2}";
 		DateTime startTimeDT = m_voteEntryConfig.StartTimeDT;
 		DateTime voteEndTimeDT = m_voteEntryConfig.VoteEndTimeDT;
 		DateTime endTimeDT = m_voteEntryConfig.EndTimeDT;
 		string arg = string.Format(text, startTimeDT.Year, startTimeDT.Month, startTimeDT.Day, startTimeDT.TimeOfDay.Hours, startTimeDT.TimeOfDay.Minutes);
 		string arg2 = string.Format(text, voteEndTimeDT.Year, voteEndTimeDT.Month, voteEndTimeDT.Day, voteEndTimeDT.TimeOfDay.Hours, voteEndTimeDT.TimeOfDay.Minutes);
-		m_voteTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VoteTimeTip), arg, arg2));
+		m_voteTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoteTimeTip), arg, arg2));
 		arg2 = string.Format(text, endTimeDT.Year, endTimeDT.Month, endTimeDT.Day, endTimeDT.TimeOfDay.Hours, endTimeDT.TimeOfDay.Minutes);
-		m_voteResultTimeTxt.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_VoteCheckTimeTip), arg, arg2));
+		m_voteResultTimeTxt.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoteCheckTimeTip), arg, arg2));
 		m_voteItemName.SetTextSafely(m_voteItemConfig.ItemName);
 		Sprite sprite = AssetUtility.GetSprite(m_voteItemConfig.ItemIcon);
 		m_voteItemIcon.sprite = sprite;
@@ -197,7 +197,7 @@ public class ActivityVoteUICtrl : UIControllerBase
 		{
 			text = "Got";
 		}
-		else if (GameStaticVar.gamePlayer._0024VdD() < m_voteEntryConfig.VoteLevel)
+		else if (GameStaticVar.gamePlayer._0024uiD() < m_voteEntryConfig.VoteLevel)
 		{
 			text = "Gray";
 		}
@@ -226,7 +226,7 @@ public class ActivityVoteUICtrl : UIControllerBase
 
 	private void OnVoteClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024GZD(m_voteEntryConfig.ID))
+		if (!GameStaticVar.gamePlayer._0024DFe(m_voteEntryConfig.ID))
 		{
 			TipWindowUITask.ShowTipWindow(15451, TipWindowUITask.TipType.Normal);
 		}
@@ -265,7 +265,7 @@ public class ActivityVoteUICtrl : UIControllerBase
 	private void UpdateVoteBtnState()
 	{
 		string text = "Normal";
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
 		if (m_voteEntryConfig.VoteEndTimeDT < dateTime)
 		{
 			text = "Got";
@@ -280,7 +280,7 @@ public class ActivityVoteUICtrl : UIControllerBase
 
 	private void UpdateVoteCurrency()
 	{
-		m_maxVoteNum = (m_leftVoteNum = GameStaticVar.gamePlayer._0024MOd(m_voteItemConfig.ID, m_voteItemConfig.ItemType));
+		m_maxVoteNum = (m_leftVoteNum = GameStaticVar.gamePlayer._0024Qtd(m_voteItemConfig.ID, m_voteItemConfig.ItemType));
 		m_currencyText.SetTextSafely(m_leftVoteNum);
 	}
 
@@ -302,6 +302,6 @@ public class ActivityVoteUICtrl : UIControllerBase
 	private bool VoteHasEnd()
 	{
 		DateTime voteEndTimeDT = m_voteEntryConfig.VoteEndTimeDT;
-		return GameStaticVar.gamePlayer._0024Jpd() > voteEndTimeDT;
+		return GameStaticVar.gamePlayer._0024NTd() > voteEndTimeDT;
 	}
 }

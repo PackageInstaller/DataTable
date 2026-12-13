@@ -58,7 +58,7 @@ public abstract class LimitedHeroDisplayUITaskBase(string _1) : UITask(_1)
 		m_limitedActors.Clear();
 		m_youChengActors.Clear();
 		m_ownedActors.Clear();
-		foreach (CharacterInfo item in m_playerContext.GamePlayer._0024ChD())
+		foreach (CharacterInfo item in m_playerContext.GamePlayer._0024SmD())
 		{
 			m_ownedActors.Add(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item.CharId));
 		}

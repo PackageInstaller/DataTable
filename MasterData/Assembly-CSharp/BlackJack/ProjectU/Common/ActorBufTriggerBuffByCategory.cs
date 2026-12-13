@@ -12,16 +12,16 @@ public abstract class ActorBufTriggerBuffByCategory : ActorBufTriggerBuff
 	{
 	}
 
-	private int _0024Ru()
+	private int _0024ru()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private List<BufCategory> _0024su()
+	private List<BufCategory> _0024Ru()
 	{
 		if (_0024Nj == null)
 		{
-			int num = _0024Ru();
+			int num = _0024ru();
 			ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(num);
 			if (configDataBufCategorySetInfo != null)
 			{
@@ -35,7 +35,7 @@ public abstract class ActorBufTriggerBuffByCategory : ActorBufTriggerBuff
 		return _0024Nj;
 	}
 
-	protected override bool _0024uiC()
+	protected override bool _0024QMC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -44,7 +44,7 @@ public abstract class ActorBufTriggerBuffByCategory : ActorBufTriggerBuff
 		return false;
 	}
 
-	protected override bool _0024UiC()
+	protected override bool _0024rMC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -53,9 +53,9 @@ public abstract class ActorBufTriggerBuffByCategory : ActorBufTriggerBuff
 		return true;
 	}
 
-	protected override bool _0024viC(ActorBufBase _1)
+	protected override bool _0024RMC(ActorBufBase _1)
 	{
-		List<BufCategory> list = _0024su();
+		List<BufCategory> list = _0024Ru();
 		if (list.Count == 0)
 		{
 			return false;

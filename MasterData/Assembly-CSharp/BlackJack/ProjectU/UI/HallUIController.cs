@@ -220,7 +220,7 @@ public class HallUIController : UIControllerBase
 	public void UpdateBtn()
 	{
 		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024wYD(out );
+		bool flag = GameStaticVar.gamePlayer._0024uee(out );
 		SetBtnEnable(m_editCardButton, flag);
 		SetBtnEnable(m_achievementButton, UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenAchievement, _1: false));
 		SetBtnEnable(m_reviewButton, SouShenReviewUITask.IsReviewOpen());
@@ -232,7 +232,7 @@ public class HallUIController : UIControllerBase
 		}
 		SetBtnEnable(m_pvpButton, _1: false);
 		m_bookButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenMentorVolume, _1: false));
-		bool flag2 = GameStaticVar.gamePlayer._0024uYD(out );
+		bool flag2 = GameStaticVar.gamePlayer._0024see(out );
 		SetBtnEnable(m_chuXingButton, flag2);
 	}
 
@@ -289,13 +289,13 @@ public class HallUIController : UIControllerBase
 	public void UpdateOtherTitle()
 	{
 		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024vYD(out );
+		bool flag = GameStaticVar.gamePlayer._0024tee(out );
 		m_resetTitleCtrl.SetActiveSafely(flag);
 		if (flag)
 		{
 			m_resetTitleCtrl.ShowItem(m_uiTask.SceneController().RestSlotSetting);
 		}
-		bool flag2 = GameStaticVar.gamePlayer._0024VYD(out );
+		bool flag2 = GameStaticVar.gamePlayer._0024Tee(out );
 		m_drawCardTitleCtrl.SetActiveSafely(flag2);
 		if (flag2)
 		{

@@ -44,9 +44,9 @@ public class YunShanMapCharItemUIController : UIControllerBase
 		UIUtility.SetSmallHeadIconWithoutSkin(m_iconImage, null, _1.CharId);
 		m_guardMarkRoot1.SetActiveSafely(_1);
 		m_guardMarkRoot2.SetActiveSafely(_1);
-		m_guardMark1.SetActiveSafely(_1._0024Snb(0) > 0);
-		m_guardMark2.SetActiveSafely(_1._0024Snb(1) > 0);
-		bool flag = _1._0024Snb(0) <= 0 || _1._0024Snb(1) <= 0;
+		m_guardMark1.SetActiveSafely(_1._0024wnb(0) > 0);
+		m_guardMark2.SetActiveSafely(_1._0024wnb(1) > 0);
+		bool flag = _1._0024wnb(0) <= 0 || _1._0024wnb(1) <= 0;
 		m_redPointObj.SetActiveSafely(_1 & _1 & flag);
 	}
 }

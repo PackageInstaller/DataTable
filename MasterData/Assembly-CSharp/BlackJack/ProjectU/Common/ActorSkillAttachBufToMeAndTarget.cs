@@ -10,28 +10,28 @@ public class ActorSkillAttachBufToMeAndTarget : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		m_owner._0024bab();
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
+		m_owner._0024Cab();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
 		int num = m_conf.FuncParams.get_Item(0);
 		int num2 = m_conf.FuncParams.get_Item(1);
 		if (num != 0)
 		{
-			actionProcessAttackBase._0024KZA(m_owner._0024EbC());
-			m_owner._0024jcC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+			actionProcessAttackBase._0024mZA(m_owner._0024AFC());
+			m_owner._0024EGC(num, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 		}
 		if (num2 != 0)
 		{
 			foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 			{
-				actionProcessAttackBase._0024KZA(skillPipeTarget._0024EbC());
+				actionProcessAttackBase._0024mZA(skillPipeTarget._0024AFC());
 			}
 			foreach (BattleActorBase skillPipeTarget2 in m_skillPipeTargetList)
 			{
-				skillPipeTarget2._0024jcC(num2, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+				skillPipeTarget2._0024EGC(num2, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 			}
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 }

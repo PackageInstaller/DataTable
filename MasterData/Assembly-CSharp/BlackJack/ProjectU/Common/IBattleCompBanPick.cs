@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompBanPick : IBattleCompBase, IBattleBanPick
 {
-	void _0024FSC();
+	void _0024ixC();
 
-	bool _0024gSC();
+	bool _0024IxC();
 
-	bool _0024GSC(ControllerId _1, int _1);
+	bool _0024jxC(ControllerId _1, int _1);
 
-	long _0024hSC();
+	long _0024JxC();
 
-	void _0024HSC(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1);
+	void _0024kxC(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1);
 }

@@ -118,12 +118,12 @@ public class RewardItemWithTagUIController : UIControllerBase
 		if ((_1 & ERewardState.LiXuZhaoYuan) == ERewardState.LiXuZhaoYuan)
 		{
 			m_liYuLabelGroup.SetActiveSafely(_1: true);
-			m_liYuText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LiYuZhaoHuan));
+			m_liYuText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LiYuZhaoHuan));
 		}
 		else if ((_1 & ERewardState.TeXuanFengLi) == ERewardState.TeXuanFengLi)
 		{
 			m_liYuLabelGroup.SetActiveSafely(_1: true);
-			m_liYuText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TeXuanFengLi));
+			m_liYuText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeXuanFengLi));
 		}
 		else
 		{

@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompAbyssReappear : GamePlayerCompAbyssReappearBase, IGamePlayerCompAbyssReappear, IGamePlayerCompAbyssReappearBase, IGamePlayerComp, IGamePlayerAbyssReappearBase, IGamePlayerAbyssReappear
 {
-	private IAbyssReappearDataContainer _0024wab;
+	private IAbyssReappearDataContainer _0024Rcb;
 
-	private IGamePlayerCompBag _0024Wab;
+	private IGamePlayerCompBag _0024scb;
 
 	public GamePlayerCompAbyssReappear(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -21,31 +21,31 @@ public sealed class GamePlayerCompAbyssReappear : GamePlayerCompAbyssReappearBas
 		{
 			return false;
 		}
-		_0024wab = _0024kPB()._0024Jmd() as IAbyssReappearDataContainer;
-		_0024Wab = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
+		_0024Rcb = _0024fQB()._0024MQd() as IAbyssReappearDataContainer;
+		_0024scb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024fod(int _1, int _1, List<BagItem> _1)
+	public void _0024jSd(int _1, int _1, List<BagItem> _1)
 	{
-		_0024Wab._0024LOd(_1);
-		_0024GJB(_1, _1);
+		_0024scb._0024Ptd(_1);
+		_0024FKB(_1, _1);
 	}
 
-	public void _0024Fod(int _1, int _1)
+	public void _0024JSd(int _1, int _1)
 	{
-		m_compBattleBase._0024Ifd(_1);
-		_0024FJB(_1);
+		m_compBattleBase._0024KJd(_1);
+		_0024EKB(_1);
 	}
 
-	public void _0024god(int _1, BattleRecord _1, BattleResultStatInfo _1, out List<CharSimpleInfo> _1)
+	public void _0024kSd(int _1, BattleRecord _1, BattleResultStatInfo _1, out List<CharSimpleInfo> _1)
 	{
-		_0024gJB(_1, _1, _1, out _1);
+		_0024fKB(_1, _1, _1, out _1);
 	}
 
-	public AbyssReappearLevelInfo _0024God(int _1)
+	public AbyssReappearLevelInfo _0024KSd(int _1)
 	{
-		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024IJB(_1);
+		ConfigDataAbyssReappearContent configDataAbyssReappearContent = _0024HKB(_1);
 		if (configDataAbyssReappearContent == null)
 		{
 			return null;
@@ -53,12 +53,12 @@ public sealed class GamePlayerCompAbyssReappear : GamePlayerCompAbyssReappearBas
 		foreach (int levelId in configDataAbyssReappearContent.LevelIdList)
 		{
 			ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(levelId);
-			if (_0024hJB(configDataAbyssReappearLevelInfo.Conditions))
+			if (_0024gKB(configDataAbyssReappearLevelInfo.Conditions))
 			{
-				int num = _0024wab._0024sle(levelId);
+				int num = _0024Rcb._0024mRe(levelId);
 				if (configDataAbyssReappearLevelInfo.LevelType != AbyssReappearLevelType.AbyssReappearLevelType_ClimbTower || num < configDataAbyssReappearLevelInfo.DamageRewards.Count - 1)
 				{
-					return _0024wab._0024ple(levelId) ?? new AbyssReappearLevelInfo(levelId);
+					return _0024Rcb._0024jRe(levelId) ?? new AbyssReappearLevelInfo(levelId);
 				}
 			}
 		}

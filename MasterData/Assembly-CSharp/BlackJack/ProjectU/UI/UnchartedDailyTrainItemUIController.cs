@@ -94,7 +94,7 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 
 	public void RefreshByState()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024iSD(m_info.secretsType) > 0;
+		bool flag = GameStaticVar.gamePlayer._0024ZXD(m_info.secretsType) > 0;
 		string tipState = string.Empty;
 		m_dropGroupIdList.Clear();
 		if (!m_info.isCompleted)
@@ -112,7 +112,7 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 			m_dropGroupIdList.Add(m_info.normalDrop);
 		}
 		Action<CommonItemIconUIController, ItemInfo> action = null;
-		if (GameStaticVar.gamePlayer._0024KeD())
+		if (GameStaticVar.gamePlayer._0024jjD())
 		{
 			m_tempItemInfoList.Clear();
 			m_dropGroupIdList.Add(m_info.newbeeDrop);
@@ -145,19 +145,19 @@ public abstract class UnchartedDailyTrainItemUIController : UIControllerBase
 
 	protected virtual void OnStartBtnClicked()
 	{
-		if (!GameStaticVar.gamePlayer._0024gSD(m_info.secretsType, m_info.id, out var ))
+		if (!GameStaticVar.gamePlayer._0024XXD(m_info.secretsType, m_info.id, out var ))
 		{
 			NotifyStartOrSweepErrorEvent();
 		}
 		else if (m_entrustInfo != null && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.UnchartedEntrust))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedMissionRequestMsgBox), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedMissionRequestMsgBox), () =>
 			{
 				UnchartedUIUtility.ShowEntrustLevelInfo(m_entrustInfo);
 			}, NotifyStartBtnClicked, (bool flag) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.UnchartedEntrust, !flag);
-			}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint), MessageBoxType.Normal, _1: true);
+			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint), MessageBoxType.Normal, _1: true);
 		}
 		else
 		{

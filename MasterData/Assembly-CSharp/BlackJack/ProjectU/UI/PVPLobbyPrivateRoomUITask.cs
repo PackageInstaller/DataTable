@@ -180,7 +180,7 @@ public class PVPLobbyPrivateRoomUITask(string _1) : UITask(typeof(PVPLobbyPrivat
 				}
 				else if (pVPLobbyRoomQueryReqNetTask.RoomInfoList != null && pVPLobbyRoomQueryReqNetTask.RoomInfoList.Count > 0)
 				{
-					SendJoinPrivateRoomReq(pVPLobbyRoomQueryReqNetTask.RoomInfoList.get_Item(0)._0024lkb(), roomId, GetRoomPwd);
+					SendJoinPrivateRoomReq(pVPLobbyRoomQueryReqNetTask.RoomInfoList.get_Item(0)._0024Okb(), roomId, GetRoomPwd);
 				}
 				else
 				{

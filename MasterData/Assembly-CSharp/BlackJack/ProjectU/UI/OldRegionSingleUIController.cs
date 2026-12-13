@@ -132,7 +132,7 @@ public sealed class OldRegionSingleUIController : UIControllerBase
 			return false;
 		}
 		int iD = m_curOldLevelInfo.ID;
-		bool flag = m_playerContext.GamePlayer._0024GTd(iD, out var _, out var _2);
+		bool flag = m_playerContext.GamePlayer._0024Qyd(iD, out var _, out var _2);
 		Debug.Log($"[OldRegionSingleUICtrl] CanShowSweep {flag}, {_2}");
 		return flag;
 	}
@@ -161,7 +161,7 @@ public sealed class OldRegionSingleUIController : UIControllerBase
 	{
 		if (!_1.CanIn)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_OldRegionTip1));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip1));
 		}
 		else if (!m_curOldLevelInfo.Equals(_1.ConfRegionLevelInfo))
 		{
@@ -176,7 +176,7 @@ public sealed class OldRegionSingleUIController : UIControllerBase
 
 	private void UpdateLeftPanel()
 	{
-		m_nametText.text = ConfigDataUtils._0024kGb(m_curOldLevelInfo.NameStrKey);
+		m_nametText.text = ConfigDataUtils._0024MGb(m_curOldLevelInfo.NameStrKey);
 		m_levelText.text = m_curOldLevelInfo.MonsterLevel.ToString();
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_curOldLevelInfo.BattleSceneId);
 		if (configDataBattleSceneInfo != null)
@@ -184,7 +184,7 @@ public sealed class OldRegionSingleUIController : UIControllerBase
 			int num = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (m_playerContext.GamePlayer._0024ufd(battleAchievementId))
+				if (m_playerContext.GamePlayer._0024wJd(battleAchievementId))
 				{
 					num++;
 				}
@@ -193,7 +193,7 @@ public sealed class OldRegionSingleUIController : UIControllerBase
 			m_achNumGroup.SetActiveSafely(configDataBattleSceneInfo.BattleAchievementIds.Count != 0);
 		}
 		m_itemListPool.Deactive();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024wUD(m_curOldLevelInfo.ID) ? m_curOldLevelInfo.DropId : m_curOldLevelInfo.FirstRewardDropId, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024Nae(m_curOldLevelInfo.ID) ? m_curOldLevelInfo.DropId : m_curOldLevelInfo.FirstRewardDropId, out var );
 		for (int i = 0; i < .Count; i++)
 		{
 			bool _2 = false;
@@ -216,7 +216,7 @@ public sealed class OldRegionSingleUIController : UIControllerBase
 
 	private void UpdateLevelGroup()
 	{
-		bool flag = m_playerContext.GamePlayer._0024wUD(m_curOldLevelInfo.ID);
+		bool flag = m_playerContext.GamePlayer._0024Nae(m_curOldLevelInfo.ID);
 		m_energyCostText.text = (flag ? m_curOldLevelInfo.EnergySuccess.ToString() : m_curOldLevelInfo.FirstEnergySuccess.ToString());
 		List<ConfigDataOldRegionLevelInfo> levelInfo = m_singleCopyInfo.m_levelInfo;
 		string text = ((levelInfo.Count == 3) ? "Small" : "Big");

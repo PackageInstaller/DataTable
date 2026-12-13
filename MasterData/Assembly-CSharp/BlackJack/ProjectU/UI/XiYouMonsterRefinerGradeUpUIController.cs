@@ -82,7 +82,7 @@ public class XiYouMonsterRefinerGradeUpUIController : UIControllerBase
 
 	public void UpdateView(XiyouChooseEventInfo _1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024TUD();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardGroupInfo == null)
 		{
 			return;
@@ -136,7 +136,7 @@ public class XiYouMonsterRefinerGradeUpUIController : UIControllerBase
 			}
 		}
 		UpdateChooseCount();
-		UpdateRefinerSkillInfo(xiyouGameInfo.CardGroupInfo._0024nLb());
+		UpdateRefinerSkillInfo(xiyouGameInfo.CardGroupInfo._0024QLb());
 	}
 
 	private void UpdateChooseCount()

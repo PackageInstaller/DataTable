@@ -166,7 +166,7 @@ public class WisperBoxUIController : UIControllerBase
 				if (wisperPlayerUIController != null)
 				{
 					bool flag = m_currentWisperPlayer != null && m_currentWisperPlayer.UserId == wisper.UserId;
-					wisperPlayerUIController.UpdateInfo(wisper, flag, projectUPlayerContext.GamePlayer._0024fqd(ChatChannelType.Wisper, wisper.UserId));
+					wisperPlayerUIController.UpdateInfo(wisper, flag, projectUPlayerContext.GamePlayer._0024jUd(ChatChannelType.Wisper, wisper.UserId));
 					wisperPlayerUIController.EventOnSelect += OnUserSelectItemClick;
 					wisperPlayerUIController.SetActiveSafely(_1: true);
 				}

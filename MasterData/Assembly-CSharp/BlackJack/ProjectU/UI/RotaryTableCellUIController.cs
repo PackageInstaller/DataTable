@@ -55,7 +55,7 @@ public class RotaryTableCellUIController : UIControllerBase
 		m_itemInfo = ((curActivityRewardList != null && curActivityRewardList.Count > 0) ? curActivityRewardList.get_Item(_1) : null);
 		if (m_itemInfo != null)
 		{
-			m_icon.sprite = AssetUtility.GetSprite(BagItemHelper._0024lKB(m_itemInfo.ItemType, m_itemInfo.ItemId));
+			m_icon.sprite = AssetUtility.GetSprite(BagItemHelper._0024kLB(m_itemInfo.ItemType, m_itemInfo.ItemId));
 			if ((bool)m_numTxt)
 			{
 				m_numTxt.text = m_itemInfo.Count.ToString();

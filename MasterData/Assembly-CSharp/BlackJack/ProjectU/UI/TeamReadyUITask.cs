@@ -62,7 +62,7 @@ public class TeamReadyUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	private bool isStayAtTeam => GameStaticVar.gamePlayer._0024WSD();
+	private bool isStayAtTeam => GameStaticVar.gamePlayer._0024oyD();
 
 	public static UITaskBase StartTask(UIIntent _1, ISectionTeam _1)
 	{
@@ -136,7 +136,7 @@ public class TeamReadyUITask : UITask
 		m_team = _1.GetClassParam<ISectionTeam>("team");
 		m_hasReturnIntent = _1.GetStructParam<bool>("hasReturnIntent");
 		m_teamMemberList.Clear();
-		m_teamMemberList.AddRange(m_team._0024Zdd());
+		m_teamMemberList.AddRange(m_team._0024Bid());
 	}
 
 	protected override void InitAllUIControllers()
@@ -186,7 +186,7 @@ public class TeamReadyUITask : UITask
 			projectUPlayerContext.EventOnReceiveChatMsg += OnTeamChannelMessageNtf;
 			projectUPlayerContext.EventOnTeamMemberReadyStatusNtf += OnTeamMemberReadyStatusNtf;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
@@ -201,7 +201,7 @@ public class TeamReadyUITask : UITask
 			projectUPlayerContext.EventOnReceiveChatMsg -= OnTeamChannelMessageNtf;
 			projectUPlayerContext.EventOnTeamMemberReadyStatusNtf -= OnTeamMemberReadyStatusNtf;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	protected override void UpdateView()
@@ -291,9 +291,9 @@ public class TeamReadyUITask : UITask
 	{
 		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext)
 		{
-			m_team = projectUPlayerContext.GamePlayer._0024zXd();
+			m_team = projectUPlayerContext.GamePlayer._0024jCD();
 			m_teamMemberList.Clear();
-			m_teamMemberList.AddRange(m_team._0024Zdd());
+			m_teamMemberList.AddRange(m_team._0024Bid());
 			StartUpdatePipeLine();
 		}
 	}
@@ -536,12 +536,12 @@ public class TeamReadyUITask : UITask
 		{
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024Sfd())
+		if (GameStaticVar.gamePlayer._0024UJd())
 		{
-			ulong num = GameStaticVar.gamePlayer._0024Rfd();
+			ulong num = GameStaticVar.gamePlayer._0024TJd();
 			SendAndEnterTeamBattle(num);
 		}
-		else if (!GameStaticVar.gamePlayer._0024VSD() || _1 == null)
+		else if (!GameStaticVar.gamePlayer._0024nyD() || _1 == null)
 		{
 			Debug.LogError("TeamReadyUITask:UpdateView 队伍已经解散");
 			HandleReturn();
@@ -581,11 +581,11 @@ public class TeamReadyUITask : UITask
 	private bool IsHostReady()
 	{
 		bool result = false;
-		IEnumerator<ISectionTeamMember> enumerator = m_team._0024Zdd().GetEnumerator();
+		IEnumerator<ISectionTeamMember> enumerator = m_team._0024Bid().GetEnumerator();
 		while (enumerator.MoveNext())
 		{
 			ISectionTeamMember current = enumerator.Current;
-			if (current != null && current.UserId == GameStaticVar.gamePlayer._0024PeD())
+			if (current != null && current.UserId == GameStaticVar.gamePlayer._0024ojD())
 			{
 				result = current.IsReady;
 				break;
@@ -597,6 +597,6 @@ public class TeamReadyUITask : UITask
 
 	private bool IsHostLeader()
 	{
-		return m_team._0024GDd(GameStaticVar.gamePlayer._0024PeD());
+		return m_team._0024Iid(GameStaticVar.gamePlayer._0024ojD());
 	}
 }

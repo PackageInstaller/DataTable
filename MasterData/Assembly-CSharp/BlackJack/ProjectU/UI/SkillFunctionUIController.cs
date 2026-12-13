@@ -148,7 +148,7 @@ public class SkillFunctionUIController : UIControllerBase
 		m_buffLinkTipBgBtn.SetActiveSafely(_1: false);
 		m_linkSKillDetailUI = GameObjectUtility.AddControllerToGameObject<BattleSkillDescItemUIController>(m_linkSkillDetailObj);
 		m_linkBuffDetailUI = GameObjectUtility.AddControllerToGameObject<BuffDescItemUIController>(m_linkBuffDetailObj);
-		if (ReinforceHelper._0024gvb())
+		if (ReinforceHelper._0024Kvb())
 		{
 			BindResContainer();
 			m_reinforceGroup.SetActiveSafely(_1: true);
@@ -313,7 +313,7 @@ public class SkillFunctionUIController : UIControllerBase
 		m_tempGroupParent.SetActiveSafely(_1: false);
 		m_skillState = SkillState.Normal;
 		int num = 0;
-		if (_1 != 0 && _1._0024ttb(_1))
+		if (_1 != 0 && _1._0024Xtb(_1))
 		{
 			UpdateReinforceUI(true, false);
 			SkillWrap skillWrap = _1.PositiveSkills.Find((SkillWrap skillWrap2) => skillWrap2.SkillId == _1);
@@ -367,7 +367,7 @@ public class SkillFunctionUIController : UIControllerBase
 			m_tempSkillUseCntTxt.text = _1.m_tempSkillUseCnt.ToString();
 			m_tempSkillNumberGroup.SetActiveSafely(_1.m_tempSkillUseCnt > 0);
 		}
-		if (ReinforceHelper._0024gvb())
+		if (ReinforceHelper._0024Kvb())
 		{
 			List<SkillWrap> list = Singleton<BattleManager>.Instance.ReinforceSkills(BattleStaticVar.ActiveTeamControllerId);
 			num = ((num < 3) ? 3 : num);
@@ -394,7 +394,7 @@ public class SkillFunctionUIController : UIControllerBase
 			}
 		}
 		int num = 0;
-		foreach (int item in _1.BattleActor._0024nbC())
+		foreach (int item in _1.BattleActor._0024jFC())
 		{
 			if (num >= 3)
 			{
@@ -402,7 +402,7 @@ public class SkillFunctionUIController : UIControllerBase
 			}
 			if (_1.NormalSkillId != item)
 			{
-				ActorSkillBase actorSkillBase = _1.BattleActor._0024bDC(item);
+				ActorSkillBase actorSkillBase = _1.BattleActor._0024WHC(item);
 				if (actorSkillBase != null)
 				{
 					SkillWrap skillWrap = new SkillWrap(item, actorSkillBase);
@@ -420,7 +420,7 @@ public class SkillFunctionUIController : UIControllerBase
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.SkillFunctionUISkillButtonClick, _1.SkillId, _1.SkillType);
+			Singleton<EventManager>.Instance._0024wNb(EventID.SkillFunctionUISkillButtonClick, _1.SkillId, _1.SkillType);
 		}
 	}
 
@@ -434,27 +434,27 @@ public class SkillFunctionUIController : UIControllerBase
 
 	private void OnClickComfirmButton(UIControllerBase _1 = null)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.SkillFunctionUISkillConfirmButtonClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkillConfirmButtonClick);
 	}
 
 	private void OnClickCancelButton(UIControllerBase _1 = null)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.SkillFunctionUISkillCancleButtonClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkillCancleButtonClick);
 	}
 
 	private void OnClickSecCancelButton(UIControllerBase _1 = null)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.SkillFunctionUISkillPreCancelButtonClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkillPreCancelButtonClick);
 	}
 
 	private void OnClickSkipButton(UIControllerBase _1 = null)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.SkillFunctionUISkipButtonClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUISkipButtonClick);
 	}
 
 	private void OnClickReturnButton(UIControllerBase _1 = null)
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.SkillFunctionUIReturnButtonClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SkillFunctionUIReturnButtonClick);
 	}
 
 	private void OnSKillTipBgBtnClick(UIControllerBase _1)
@@ -514,7 +514,7 @@ public class SkillFunctionUIController : UIControllerBase
 				ISkill skill = null;
 				if (m_actorInfo != null)
 				{
-					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024nTb(_1)) : ((ISkill)m_actorInfo._0024lTb(_1)));
+					skill = ((skillTypeEnum != SkillTypeEnum.PositiveSkill) ? ((ISkill)m_actorInfo._0024RTb(_1)) : ((ISkill)m_actorInfo._0024PTb(_1)));
 				}
 				if (skill != null)
 				{
@@ -600,7 +600,7 @@ public class SkillFunctionUIController : UIControllerBase
 
 	private void OnReinforceClick(UIControllerBase _1)
 	{
-		if (ReinforceHelper._0024gvb())
+		if (ReinforceHelper._0024Kvb())
 		{
 			m_skillState = ((m_skillState == SkillState.Normal) ? SkillState.Reinforce : SkillState.Normal);
 			UpdateReinforceUI(false, true);
@@ -609,9 +609,9 @@ public class SkillFunctionUIController : UIControllerBase
 
 	private void UpdateReinforceUI(bool _1, bool _1)
 	{
-		if (ReinforceHelper._0024gvb())
+		if (ReinforceHelper._0024Kvb())
 		{
-			if (m_actorInfo == null || !m_actorInfo.BattleActor._0024jeC() || m_actorInfo.BattleActor.Master != null)
+			if (m_actorInfo == null || !m_actorInfo.BattleActor._0024EIC() || m_actorInfo.BattleActor.Master != null)
 			{
 				_1 = false;
 			}

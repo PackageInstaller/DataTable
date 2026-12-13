@@ -103,7 +103,7 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDialogChooseItem()

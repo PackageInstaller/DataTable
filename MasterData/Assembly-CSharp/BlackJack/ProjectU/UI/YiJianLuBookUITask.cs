@@ -144,8 +144,8 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 
 	private void OnActivityButtonClick(UIControllerBase _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(YiJianLuMainUITask).Name);
 			OperateActivityUITask.StartTask(uITaskBase.CurrentIntent, iLBOperationalActivityBase);
@@ -191,18 +191,18 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 		{
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(missionId);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(missionId);
 		if (iLBGamePlayerProcessingMissionBase == null)
 		{
 			return;
 		}
-		if (!iLBGamePlayerProcessingMissionBase._0024hBe())
+		if (!iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 		}
-		else if (m_playerContext.GamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		else if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
 				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(missionId);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
@@ -233,16 +233,16 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024bSD(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe()), out var _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
 				ShowRewardUITask.StartUITask(_2);
 			}
 			RefreshHeroAchievementCards(_1: false);
 			RefreshSelectedHeroCard();
 			if (m_uiParam != null && m_uiParam.OnGetReward != null)
 			{
-				m_uiParam.OnGetReward(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe());
+				m_uiParam.OnGetReward(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe());
 			}
 		}
 		else
@@ -265,9 +265,9 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 			return new List<ILBGamePlayerProcessingMissionBase>();
 		}
 		HashSet<int> achievementIds = new HashSet<int>(_1.SwordAchievements);
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024TRD(MissionType.MissionType_YiJianLu).ToList().FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) =>
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_YiJianLu).ToList().FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) =>
 		{
-			ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024FBe();
+			ConfigDataMissionInfo configDataMissionInfo = iLBGamePlayerProcessingMissionBase._0024RHe();
 			return configDataMissionInfo != null && achievementIds.Contains(configDataMissionInfo.ID);
 		});
 		list.Sort(SortProcessingMissions);
@@ -283,7 +283,7 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 			return list;
 		}
 		HashSet<int> hashSet = new HashSet<int>(_1.SwordAchievements);
-		foreach (int item in m_playerContext.GamePlayer._0024uRD())
+		foreach (int item in m_playerContext.GamePlayer._0024LxD())
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item);
 			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_YiJianLu && hashSet.Contains(item))
@@ -298,14 +298,14 @@ public class YiJianLuBookUITask(string _1) : UITask(typeof(YiJianLuBookUITask).N
 
 	private int SortProcessingMissions(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		int num = (_1._0024hBe() ? 1 : 0);
-		int num2 = (_1._0024hBe() ? 1 : 0);
+		int num = (_1._0024tHe() ? 1 : 0);
+		int num2 = (_1._0024tHe() ? 1 : 0);
 		if (num != num2)
 		{
 			return -num.CompareTo(num2);
 		}
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
-		ConfigDataMissionInfo configDataMissionInfo2 = _1._0024FBe();
+		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
+		ConfigDataMissionInfo configDataMissionInfo2 = _1._0024RHe();
 		if (configDataMissionInfo.SortId != configDataMissionInfo2.SortId)
 		{
 			return configDataMissionInfo.SortId.CompareTo(configDataMissionInfo2.SortId);

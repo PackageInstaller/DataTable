@@ -104,8 +104,8 @@ public class SBSectRankUIController : UIControllerBase
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int num = _1;
-			m_forceTxt.text = projectUPlayerContext.GamePlayer._0024RyD().ToString();
-			m_rankTxt.text = ((num != int.MaxValue && num != 0) ? num.ToString() : ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotInRank));
+			m_forceTxt.text = projectUPlayerContext.GamePlayer._0024PDe().ToString();
+			m_rankTxt.text = ((num != int.MaxValue && num != 0) ? num.ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank));
 			SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy);
 			SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy);
 			if (_1)

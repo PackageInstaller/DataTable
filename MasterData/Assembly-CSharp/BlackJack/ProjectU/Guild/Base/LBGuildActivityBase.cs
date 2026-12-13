@@ -19,50 +19,50 @@ public abstract class LBGuildActivityBase : ILBGuildActivityBase
 		m_envBase = _1;
 	}
 
-	public ulong _0024Owc()
+	public ulong _0024KAC()
 	{
 		return m_readOnlyIBasenfo.InstanceId;
 	}
 
-	public GuildActivityType _0024pwc()
+	public GuildActivityType _0024lAC()
 	{
 		return m_readOnlyIBasenfo.ActivityType;
 	}
 
-	public int _0024Pwc()
+	public int _0024LAC()
 	{
 		return m_readOnlyIBasenfo.ActivityId;
 	}
 
-	public DateTime _0024qwc()
+	public DateTime _0024mAC()
 	{
 		return m_readOnlyIBasenfo.StartTime;
 	}
 
-	public DateTime _0024Qwc()
+	public DateTime _0024MAC()
 	{
 		return m_readOnlyIBasenfo.EndTime;
 	}
 
-	public bool _0024rwc()
+	public bool _0024nAC()
 	{
-		return m_contextEnvBase.GetCurrDateTime() >= _0024qwc();
+		return m_contextEnvBase.GetCurrDateTime() >= _0024mAC();
 	}
 
-	public bool _0024Rwc()
+	public bool _0024NAC()
 	{
-		return m_contextEnvBase.GetCurrDateTime() >= _0024Qwc();
+		return m_contextEnvBase.GetCurrDateTime() >= _0024MAC();
 	}
 
-	public virtual void _0024Mwc()
-	{
-	}
-
-	public virtual void _0024mwc()
+	public virtual void _0024IAC()
 	{
 	}
 
-	public virtual bool _0024Lwc()
+	public virtual void _0024iAC()
+	{
+	}
+
+	public virtual bool _0024HAC()
 	{
 		return true;
 	}

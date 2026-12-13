@@ -134,7 +134,7 @@ public class JiuRuTowerLayerController : UIControllerBase
 		Level = _1.Level;
 		TowerType = _1.TowerType;
 		bool flag = JiuRuTowerUtil.IsTowerClear(_1.TowerType);
-		bool num = (_1 > _1.Level || (_1 && _1 == _1.Level)) && PlayerContext.GamePlayer._0024ovD(LevelId);
+		bool num = (_1 > _1.Level || (_1 && _1 == _1.Level)) && PlayerContext.GamePlayer._0024FAe(LevelId);
 		bool flag2 = _1 == _1.Level && !flag;
 		bool flag3 = (_1.Level < _1) | flag;
 		m_isNodeLevel = _1.IsNode;
@@ -215,7 +215,7 @@ public class JiuRuTowerLayerController : UIControllerBase
 
 	public void UpdateTipPanel(bool _1)
 	{
-		bool flag = _1 && !PlayerContext.GamePlayer._0024ovD(LevelId);
+		bool flag = _1 && !PlayerContext.GamePlayer._0024FAe(LevelId);
 		m_unlockTipPanel.SetActiveSafely(flag);
 		if (flag)
 		{
@@ -225,7 +225,7 @@ public class JiuRuTowerLayerController : UIControllerBase
 			int towerClearLevel = JiuRuTowerUtil.GetTowerClearLevel(unlockType);
 			string tipStrByUnlockType = JiuRuTowerUtil.GetTipStrByUnlockType(unlockType);
 			m_unlockTip.text = string.Format(tipStrByUnlockType, unlockParam);
-			m_unlockProcessTip.text = $"{ConfigDataUtils._0024KGb(StringTableId.StringTableId_CurProcessTip)} {towerClearLevel}/{unlockParam}";
+			m_unlockProcessTip.text = $"{ConfigDataUtils._0024nGb(StringTableId.StringTableId_CurProcessTip)} {towerClearLevel}/{unlockParam}";
 		}
 	}
 
@@ -244,7 +244,7 @@ public class JiuRuTowerLayerController : UIControllerBase
 
 	public void ShowUnlockAni(int _1)
 	{
-		if (LevelId == _1 && PlayerContext.GamePlayer._0024ovD(LevelId))
+		if (LevelId == _1 && PlayerContext.GamePlayer._0024FAe(LevelId))
 		{
 			m_stateCtrl.SetToUIStateExtra(m_isNodeLevel ? "MainOpen" : "SideOpen");
 			CommonUIStateController mirrorStateCtrl = m_mirrorStateCtrl;

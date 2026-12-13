@@ -19,101 +19,101 @@ public abstract class ActorBufReplaceOtherBySelf : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024iR(), _0024IR(), _0024jR());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024HR(), _0024iR(), _0024IR());
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		_0024hR();
+		m_bufEffectTargetsCollector._0024RkC();
+		_0024GR();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected void _0024hR()
+	protected void _0024GR()
 	{
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		List<KeyValuePair<BattleActorBase, BattleActorBase>> list = new List<KeyValuePair<BattleActorBase, BattleActorBase>>();
 		IBattleActorEnv battleActorEnv = _0024El();
 		bool flag = false;
 		try
 		{
-			battleActorEnv._0024uad(_1: false);
+			battleActorEnv._0024wEd(_1: false);
 			flag = true;
-			foreach (BattleActorBase item in m_bufEffectTargetsCollector._0024YGC())
+			foreach (BattleActorBase item in m_bufEffectTargetsCollector._0024vlC())
 			{
-				if (item._0024QbC())
+				if (item._0024MFC())
 				{
 					continue;
 				}
-				int num = _0024lR();
+				int num = _0024KR();
 				if (num == 2)
 				{
-					num = (item._0024LbC() ? 1 : 0);
+					num = (item._0024HFC() ? 1 : 0);
 				}
-				Grid2D grid2D = item._0024pbC();
-				item._0024JaC();
+				Grid2D grid2D = item._0024lFC();
+				item._0024fEC();
 				BattleActorBase  = null;
-				if (!battleActorEnv._0024bAd(_0024JR(), m_owner._0024fbC(), 10000, _0024KR(item), 0, grid2D.m_x, grid2D.m_y, null, out , out var _2))
+				if (!battleActorEnv._0024dfd(_0024jR(), m_owner._0024bFC(), 10000, _0024kR(item), 0, grid2D.m_x, grid2D.m_y, null, out , out var _2))
 				{
-					DebugUtility._0024Pdb("ActorBufReplaceOtherBySelf::OnTriggerAction SummonActor fail errCode:{0}", _2);
+					DebugUtility._0024rdb("ActorBufReplaceOtherBySelf::OnTriggerAction SummonActor fail errCode:{0}", _2);
 					continue;
 				}
 				list.Add(new KeyValuePair<BattleActorBase, BattleActorBase>(item, ));
-				._0024IaC();
+				._0024eEC();
 				if (num == 0)
 				{
-					._0024dbC(0);
-					((BattleActorChar))._0024pEC(_1: true);
-					._0024YZA();
+					._0024zfC(0);
+					((BattleActorChar))._0024ljC(_1: true);
+					._0024aab();
 				}
 			}
-			battleActorEnv._0024bab();
+			battleActorEnv._0024Cab();
 			foreach (KeyValuePair<BattleActorBase, BattleActorBase> item2 in list)
 			{
-				_0024HR(item2.Value, item2.Key);
+				_0024hR(item2.Value, item2.Key);
 			}
 			foreach (KeyValuePair<BattleActorBase, BattleActorBase> item3 in list)
 			{
 				BattleActorBase value = item3.Value;
-				battleActorEnv._0024Nab(item3.Key, value, _0024kR(), _1: true);
+				battleActorEnv._0024pab(item3.Key, value, _0024JR(), _1: true);
 				BattleEventOnActorMove battleEventOnActorMove = new BattleEventOnActorMove(item3.Value as BattleActorChar);
-				battleActorEnv._0024pAd(battleEventOnActorMove);
+				battleActorEnv._0024rfd(battleEventOnActorMove);
 			}
-			battleActorEnv._0024uad(_1: true);
+			battleActorEnv._0024wEd(_1: true);
 			flag = false;
-			battleActorEnv._0024vad();
+			battleActorEnv._0024xEd();
 		}
 		finally
 		{
 			if (flag)
 			{
-				battleActorEnv._0024uad(_1: true);
+				battleActorEnv._0024wEd(_1: true);
 			}
 		}
-		battleActorEnv._0024JAd();
-		battleActorEnv._0024bab();
+		battleActorEnv._0024Lfd();
+		battleActorEnv._0024Cab();
 	}
 
-	private void _0024HR(BattleActorBase _1, BattleActorBase _1)
+	private void _0024hR(BattleActorBase _1, BattleActorBase _1)
 	{
 		if (_1 != null)
 		{
-			List<ActorBufBase> list = _1._0024yBC(_0024Dj);
+			List<ActorBufBase> list = _1._0024TgC(_0024Dj);
 			if (list != null && list.Any() && list.First() is ActorBufReplaceOnDeath actorBufReplaceOnDeath)
 			{
 				actorBufReplaceOnDeath.StashedActor = _1 as BattleActorChar;
@@ -121,41 +121,41 @@ public abstract class ActorBufReplaceOtherBySelf : ActorBufTriggerable
 		}
 	}
 
-	private int _0024iR()
+	private int _0024HR()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024IR()
+	private int _0024iR()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024jR()
+	private int _0024IR()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private int _0024JR()
+	private int _0024jR()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private int _0024kR()
+	private int _0024JR()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	private int _0024KR(BattleActorBase _1)
+	private int _0024kR(BattleActorBase _1)
 	{
-		if (_0024LR())
+		if (_0024lR())
 		{
-			return (int)_1._0024kbC();
+			return (int)_1._0024gFC();
 		}
-		return (int)m_owner._0024kbC();
+		return (int)m_owner._0024gFC();
 	}
 
-	protected int _0024lR()
+	protected int _0024KR()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -164,7 +164,7 @@ public abstract class ActorBufReplaceOtherBySelf : ActorBufTriggerable
 		return 1;
 	}
 
-	protected bool _0024LR()
+	protected bool _0024lR()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{

@@ -110,7 +110,7 @@ public class SoulAbyssNewHardFirstHalfUIController : UIControllerBase
 		m_buttonPanelStateCtrl.SetToUIStateExtra("FirstPass");
 		m_firstPassRewardPool.Deactive();
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(_1._0024zdb().FirstHalfPassDropId, list);
+		UIUtility.AddItemInfoToListByDropGroup(_1._0024ADb().FirstHalfPassDropId, list);
 		foreach (ItemInfo item in list)
 		{
 			bool _2 = false;

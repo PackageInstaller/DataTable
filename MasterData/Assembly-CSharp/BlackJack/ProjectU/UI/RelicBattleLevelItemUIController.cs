@@ -50,7 +50,7 @@ public class RelicBattleLevelItemUIController : UIControllerBase
 		RelicBattleLevelInfo levelInfo = RelicBattleMainUtil.GetLevelInfo(_1, _1);
 		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(_1);
 		m_tagStateCtrl.SetToUIStateExtra((configDataRelicBattleLevelInfo.LevelType == RelicBattleLevelType.RelicBattleLevelType_ShareBattle) ? "GongZhan" : "LuanDou");
-		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(levelInfo._0024hKb()));
+		m_damageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(levelInfo._0024KKb()));
 		bool flag = RelicBattleMainUtil.IsLevelUnlock(_1, _1);
 		bool flag2 = levelInfo.FirstPass && levelInfo.BattleRecordInfo != null && levelInfo.BattleRecordInfo.CharInfos != null && levelInfo.BattleRecordInfo.CharInfos.Count > 0;
 		int num = ((levelInfo.BattleRecordInfo != null && levelInfo.BattleRecordInfo.CompleteAchIds != null) ? levelInfo.BattleRecordInfo.CompleteAchIds.Count : 0);
@@ -73,8 +73,8 @@ public class RelicBattleLevelItemUIController : UIControllerBase
 		}
 		if (m_redPointComp != null)
 		{
-			m_redPointComp._0024dpb(0, _1.ToString());
-			m_redPointComp._0024cpb();
+			m_redPointComp._0024Gpb(0, _1.ToString());
+			m_redPointComp._0024Fpb();
 		}
 	}
 

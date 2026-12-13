@@ -87,8 +87,8 @@ public class MissionDailyScoreItemUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024wtd();
-		bool flag = projectUPlayerContext.GamePlayer._0024Wtd(m_targetScore);
+		int num = projectUPlayerContext.GamePlayer._0024gyd();
+		bool flag = projectUPlayerContext.GamePlayer._0024Gyd(m_targetScore);
 		bool flag2 = num >= m_targetScore;
 		string text = "Normal";
 		if (_1)

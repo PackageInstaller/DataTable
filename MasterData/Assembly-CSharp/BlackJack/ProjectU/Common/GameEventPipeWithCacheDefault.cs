@@ -8,7 +8,7 @@ public class GameEventPipeWithCacheDefault : GameEventPipeWithCache
 
 	protected List<GameEvent> m_cachEvents = new List<GameEvent>();
 
-	public override void _0024Gdd(IGameEventPipeListener _1)
+	public override void _0024IHd(IGameEventPipeListener _1)
 	{
 		if (_1 != null)
 		{
@@ -16,7 +16,7 @@ public class GameEventPipeWithCacheDefault : GameEventPipeWithCache
 		}
 	}
 
-	public override void _0024hdd(IGameEventPipeListener _1)
+	public override void _0024jHd(IGameEventPipeListener _1)
 	{
 		if (_1 != null)
 		{
@@ -24,7 +24,7 @@ public class GameEventPipeWithCacheDefault : GameEventPipeWithCache
 		}
 	}
 
-	public override void _0024Hdd(GameEvent _1)
+	public override void _0024JHd(GameEvent _1)
 	{
 		EventCategory eventCategory = _1.m_eventCategory;
 		List<IGameEventPipeListener> list = new List<IGameEventPipeListener>();
@@ -38,12 +38,12 @@ public class GameEventPipeWithCacheDefault : GameEventPipeWithCache
 		}
 	}
 
-	public override void _0024idd(GameEvent _1)
+	public override void _0024kHd(GameEvent _1)
 	{
 		m_cachEvents.Add(_1);
 	}
 
-	public override void _0024Idd()
+	public override void _0024KHd()
 	{
 		if (m_cachEvents.Count <= 0)
 		{
@@ -51,7 +51,7 @@ public class GameEventPipeWithCacheDefault : GameEventPipeWithCache
 		}
 		foreach (GameEvent cachEvent in m_cachEvents)
 		{
-			_0024Hdd(cachEvent);
+			_0024JHd(cachEvent);
 		}
 		m_cachEvents.Clear();
 	}

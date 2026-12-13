@@ -12,7 +12,7 @@ public static class ConfigDataCharacterRiderInfoReflection
 
 	static ConfigDataCharacterRiderInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiJDb25maWdEYXRhQ2hhcmFjdGVyUmlkZXJJbmZvLnByb3RvEhRCbGFja0ph\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\n            YURlZmluZS5wcm90byI7ChxDb25maWdEYXRhQ2hhcmFjdGVyUmlkZXJJbmZv\n            EgoKAklEGAIgASgFEg8KB1JpZGVySWQYAyABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiJDb25maWdEYXRhQ2hhcmFjdGVyUmlkZXJJbmZvLnByb3RvEhRCbGFja0ph\r\n            Y2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0\r\n            YURlZmluZS5wcm90byI7ChxDb25maWdEYXRhQ2hhcmFjdGVyUmlkZXJJbmZv\r\n            EgoKAklEGAIgASgFEg8KB1JpZGVySWQYAyABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

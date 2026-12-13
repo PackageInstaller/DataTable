@@ -328,33 +328,33 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 		switch (_1)
 		{
 		case EPerformTimeScaleMode.Normal:
-			if (BattleHelper._0024iUb())
+			if (BattleHelper._0024MUb())
 			{
-				num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_1);
+				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_1);
 			}
 			else
 			{
-				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_1)) : ((float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_1)));
+				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_1)) : ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_1)));
 			}
 			break;
 		case EPerformTimeScaleMode.SpeedX2:
-			if (BattleHelper._0024iUb())
+			if (BattleHelper._0024MUb())
 			{
-				num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_2);
+				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_2);
 			}
 			else
 			{
-				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_2)) : ((float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_2)));
+				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_2)) : ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_2)));
 			}
 			break;
 		case EPerformTimeScaleMode.SpeedX3:
-			if (BattleHelper._0024iUb())
+			if (BattleHelper._0024MUb())
 			{
-				num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_3);
+				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_3);
 			}
 			else
 			{
-				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_3)) : ((float)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_3)));
+				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_3)) : ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_3)));
 			}
 			break;
 		}

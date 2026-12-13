@@ -98,7 +98,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 		if (_1 == CurrencyType.CurrencyType_Crystal || _1 == CurrencyType.CurrencyType_Gold)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotEnoughToPay), ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey)), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnoughToPay), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)), () =>
 			{
 				StartFromCurrency(_1, (int)_1, _1, _1);
 			}, null);
@@ -187,7 +187,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			m_mainCtrl.EventOnUseButtonClick += OnUseButtonClickCb;
 			m_mainCtrl.EventOnUseCommonMatClick += OnUserCommonMatClick;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -201,7 +201,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			m_mainCtrl.EventOnUseButtonClick -= OnUseButtonClickCb;
 			m_mainCtrl.EventOnUseCommonMatClick -= OnUserCommonMatClick;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnTreasureBoxUseButtonClick);
 	}
 
 	protected override void UpdateView()
@@ -264,7 +264,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(_1.m_itemId)?.Items.Find((ItemInfo itemInfo2) => itemInfo2.ItemId == m_itemGetApproachData.NeedItemId);
 			Action actionOnBagGiftTaskPause = () =>
 			{
-				if (!m_defultNeedCount && m_itemGetApproachData.NeedCount <= GameStaticVar.gamePlayer._0024nOd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId))
+				if (!m_defultNeedCount && m_itemGetApproachData.NeedCount <= GameStaticVar.gamePlayer._0024rtd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId))
 				{
 					Pause();
 				}
@@ -274,7 +274,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 				int num = 1;
 				if (itemInfo != null)
 				{
-					int num2 = Mathf.Max(0, m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024nOd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId));
+					int num2 = Mathf.Max(0, m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024rtd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId));
 					num = num2 / itemInfo.Count;
 					if (num2 % itemInfo.Count != 0)
 					{
@@ -312,9 +312,9 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 			Debug.LogError("in SetCommonMat , get item error !");
 			return;
 		}
-		int num = m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024nOd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId);
+		int num = m_itemGetApproachData.NeedCount - GameStaticVar.gamePlayer._0024rtd(m_itemGetApproachData.NeedItemType, m_itemGetApproachData.NeedItemId);
 		num = ((num > 0) ? num : m_itemGetApproachData.NeedCount);
-		int num2 = GameStaticVar.gamePlayer._0024nOd(itemInfo.ItemType, itemInfo.ItemId);
+		int num2 = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
 		if (num > num2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip7);
@@ -329,7 +329,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 				{
 					ShowRewardUITask.StartUITask(activityItemExchangeNetTask2.m_bagItems);
 					Stop();
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 				}
 				else
 				{
@@ -359,7 +359,7 @@ public sealed class ItemGetApproachUITask(string _1) : UITask(typeof(ItemGetAppr
 	private List<BagItem> GetTreasureBoxListContainCurItem(ItemType _1, int _1)
 	{
 		m_tmpResultList.Clear();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024ncD<BagItem>(ItemFunType.ItemFunType_SelfTreasureBox))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024LhD<BagItem>(ItemFunType.ItemFunType_SelfTreasureBox))
 		{
 			ConfigDataTreasureBoxItemInfo configDataTreasureBoxItemInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataTreasureBoxItemInfo(item.m_itemId);
 			if (configDataTreasureBoxItemInfo == null)

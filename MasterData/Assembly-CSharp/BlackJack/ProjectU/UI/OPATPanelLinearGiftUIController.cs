@@ -44,7 +44,7 @@ public class OPATPanelLinearGiftUIController : OPATPanelBaseUIController
 			m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(_1);
 		}
 		m_giftPool.Deactive();
-		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024rCe();
+		List<LinearGiftItem> list = lBLinearGiftOperationalActivityBase._0024dje();
 		bool _2 = false;
 		int num = int.MaxValue;
 		for (int i = 0; i < list.Count - 1; i++)
@@ -60,13 +60,13 @@ public class OPATPanelLinearGiftUIController : OPATPanelBaseUIController
 			{
 				component.m_onPanelItemClickCb = m_onPanelItemClickCb;
 			}
-			component.UpdateView(_1._0024DCe(), linearGiftItem);
+			component.UpdateView(_1._0024PIe(), linearGiftItem);
 			if (!linearGiftItem.HasBought && linearGiftItem.IsUnlocked && !OperateActivityUIUtil.IsGiftExpired(linearGiftItem.GiftId) && num > i)
 			{
 				num = i;
 			}
 		}
-		m_finalGiftUnitCtrl.UpdateView(_1._0024DCe(), list.get_Item(list.Count - 1));
+		m_finalGiftUnitCtrl.UpdateView(_1._0024PIe(), list.get_Item(list.Count - 1));
 		if (m_finalGiftUnitCtrl.m_onPanelItemClickCb == null)
 		{
 			m_finalGiftUnitCtrl.m_onPanelItemClickCb = m_onPanelItemClickCb;

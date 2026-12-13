@@ -14,9 +14,9 @@ public class DecoratorTime : DecoratorNode
 
 		private int _0024ME;
 
-		public override void _0024Xuc(BehaviorTask _1)
+		public override void _0024TYc(BehaviorTask _1)
 		{
-			base._0024Xuc(_1);
+			base._0024TYc(_1);
 			DecoratorTimeTask decoratorTimeTask = (DecoratorTimeTask)_1;
 			decoratorTimeTask._0024lE = _0024lE;
 			decoratorTimeTask._0024LE = _0024LE;
@@ -24,37 +24,37 @@ public class DecoratorTime : DecoratorNode
 			decoratorTimeTask._0024ME = _0024ME;
 		}
 
-		public override void _0024yuc(ISerializableNode _1)
+		public override void _0024uYc(ISerializableNode _1)
 		{
-			base._0024yuc(_1);
+			base._0024uYc(_1);
 			CSerializationID cSerializationID = new CSerializationID("start");
-			_1._0024kuc(cSerializationID, _0024lE);
+			_1._0024gYc(cSerializationID, _0024lE);
 			CSerializationID cSerializationID2 = new CSerializationID("time");
-			_1._0024kuc(cSerializationID2, _0024LE);
+			_1._0024gYc(cSerializationID2, _0024LE);
 			CSerializationID cSerializationID3 = new CSerializationID("intstart");
-			_1._0024kuc(cSerializationID3, _0024mE);
+			_1._0024gYc(cSerializationID3, _0024mE);
 			CSerializationID cSerializationID4 = new CSerializationID("inttime");
-			_1._0024kuc(cSerializationID4, _0024ME);
+			_1._0024gYc(cSerializationID4, _0024ME);
 		}
 
-		public override void _0024Yuc(ISerializableNode _1)
+		public override void _0024UYc(ISerializableNode _1)
 		{
-			base._0024Yuc(_1);
+			base._0024UYc(_1);
 		}
 
 		private double _0024Re(Agent _1)
 		{
-			return ((DecoratorTime)_0024rD())?._0024jUc(_1) ?? 0.0;
+			return ((DecoratorTime)_0024rD())?._0024fzc(_1) ?? 0.0;
 		}
 
 		private int _0024se(Agent _1)
 		{
-			return ((DecoratorTime)_0024rD())?._0024JUc(_1) ?? 0;
+			return ((DecoratorTime)_0024rD())?._0024Fzc(_1) ?? 0;
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
-			base._0024CUc(_1);
+			base._0024YYc(_1);
 			if (Workspace.Instance.UseIntValue)
 			{
 				_0024mE = Workspace.Instance.IntValueSinceStartup;
@@ -66,7 +66,7 @@ public class DecoratorTime : DecoratorNode
 			return _0024LE >= 0.0;
 		}
 
-		protected override EBTStatus _0024fUc(EBTStatus _1)
+		protected override EBTStatus _0024bzc(EBTStatus _1)
 		{
 			if (Workspace.Instance.UseIntValue)
 			{
@@ -85,9 +85,9 @@ public class DecoratorTime : DecoratorNode
 
 	protected IInstanceMember m_time;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -105,38 +105,38 @@ public class DecoratorTime : DecoratorNode
 		}
 	}
 
-	protected virtual double _0024jUc(Agent _1)
+	protected virtual double _0024fzc(Agent _1)
 	{
 		double result = 0.0;
 		if (m_time != null)
 		{
 			if (m_time is CInstanceMember<double>)
 			{
-				result = ((CInstanceMember<double>)m_time)._0024XTc(_1);
+				result = ((CInstanceMember<double>)m_time)._0024Tyc(_1);
 			}
 			else if (m_time is CInstanceMember<float>)
 			{
-				result = ((CInstanceMember<float>)m_time)._0024XTc(_1);
+				result = ((CInstanceMember<float>)m_time)._0024Tyc(_1);
 			}
 			else if (m_time is CInstanceMember<int>)
 			{
-				result = ((CInstanceMember<int>)m_time)._0024XTc(_1);
+				result = ((CInstanceMember<int>)m_time)._0024Tyc(_1);
 			}
 		}
 		return result;
 	}
 
-	protected virtual int _0024JUc(Agent _1)
+	protected virtual int _0024Fzc(Agent _1)
 	{
 		int result = 0;
 		if (m_time != null && m_time is CInstanceMember<int>)
 		{
-			result = ((CInstanceMember<int>)m_time)._0024XTc(_1);
+			result = ((CInstanceMember<int>)m_time)._0024Tyc(_1);
 		}
 		return result;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new DecoratorTimeTask();
 	}

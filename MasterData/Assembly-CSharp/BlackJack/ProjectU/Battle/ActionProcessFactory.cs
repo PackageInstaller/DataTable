@@ -49,12 +49,12 @@ public static class ActionProcessFactory
 	{
 		bool flag = false;
 		ActionProcessDefaultActionActorActive actionProcessDefaultActionActorActive = _1 as ActionProcessDefaultActionActorActive;
-		int num = actionProcessDefaultActionActorActive.m_actor._0024EbC();
-		if (TeamUtility.IsHostTeamActorId(actionProcessDefaultActionActorActive.m_actor._0024EbC()))
+		int num = actionProcessDefaultActionActorActive.m_actor._0024AFC();
+		if (TeamUtility.IsHostTeamActorId(actionProcessDefaultActionActorActive.m_actor._0024AFC()))
 		{
 			bool flag2 = false;
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
-			if (actor != null && actor.BattleActor._0024QEC())
+			if (actor != null && actor.BattleActor._0024MjC())
 			{
 				flag2 = true;
 			}
@@ -73,7 +73,7 @@ public static class ActionProcessFactory
 			else if (BattleStaticVar.forceNextActionActorId > 0)
 			{
 				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(BattleStaticVar.forceNextActionActorId);
-				if (sceneActor != null && !sceneActor.BattleActorInfo._0024stb())
+				if (sceneActor != null && !sceneActor.BattleActorInfo._0024Wtb())
 				{
 					flag = true;
 					num = BattleStaticVar.forceNextActionActorId;
@@ -82,7 +82,7 @@ public static class ActionProcessFactory
 			}
 			else if (BattleStaticVar.extraActiveProcess != null)
 			{
-				num = BattleStaticVar.extraActiveProcess.m_owner._0024EbC();
+				num = BattleStaticVar.extraActiveProcess.m_owner._0024AFC();
 			}
 			else if (MonoSingleton<BattleSceneCameraManager>.Instance.GetGrid2DByScreenPosition(new Vector2((float)Screen.width / 2f, (float)Screen.height / 2f), out _2))
 			{
@@ -92,7 +92,7 @@ public static class ActionProcessFactory
 				for (int i = 0; i < allActorByTeam.Count; i++)
 				{
 					BattleActorInfo battleActorInfo = allActorByTeam.get_Item(i);
-					if ((battleActorInfo.BattleActor == null || !battleActorInfo.BattleActor._0024OeC()) && battleActorInfo._0024Rtb() && battleActorInfo._0024rtb() && !battleActorInfo._0024Stb() && (num2 < 0 || Grid2D._0024YEb(battleActorInfo.Location, _2) < Grid2D._0024YEb(grid2D, _2)))
+					if ((battleActorInfo.BattleActor == null || !battleActorInfo.BattleActor._0024kIC()) && battleActorInfo._0024wtb() && battleActorInfo._0024Vtb() && !battleActorInfo._0024xtb() && (num2 < 0 || Grid2D._0024afb(battleActorInfo.Location, _2) < Grid2D._0024afb(grid2D, _2)))
 					{
 						num2 = battleActorInfo.ActorId;
 						grid2D = battleActorInfo.Location;
@@ -109,12 +109,12 @@ public static class ActionProcessFactory
 		if (BattleStaticVar.extraActionProcess != null)
 		{
 			SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor(num);
-			sequenceProcessClip.Add(BattleHelper._0024Sub(sceneActor2, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraActionAnnounceFromBuf)));
+			sequenceProcessClip.Add(BattleHelper._0024xub(sceneActor2, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraActionAnnounceFromBuf)));
 		}
 		else if (BattleStaticVar.extraMoveProcess != null)
 		{
 			SceneActorBase sceneActor3 = BattleSceneActorManager.Instance.GetSceneActor(num);
-			sequenceProcessClip.Add(BattleHelper._0024Sub(sceneActor3, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraMoveAnnounceFromBuf)));
+			sequenceProcessClip.Add(BattleHelper._0024xub(sceneActor3, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ExtraMoveAnnounceFromBuf)));
 		}
 		BattleStaticVar.actionActorId = num;
 		DefaultActionActorActiveProcessClip defaultActionActorActiveProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<DefaultActionActorActiveProcessClip>();
@@ -135,7 +135,7 @@ public static class ActionProcessFactory
 	private static ProcessClip OnBufTriggerAnnounce(ActionProcess _1)
 	{
 		ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = _1 as ActionProcessBufTriggerAnnounce;
-		SceneActorBase actor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessBufTriggerAnnounce.m_owner._0024EbC());
+		SceneActorBase actor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessBufTriggerAnnounce.m_owner._0024AFC());
 		if (actor == null)
 		{
 			return null;
@@ -144,9 +144,9 @@ public static class ActionProcessFactory
 		sequenceProcessClip.funcOnCustomCheckCanStart = () => actor.IsVisible;
 		sequenceProcessClip.Add(CallbackProcessClip.Create(() =>
 		{
-			Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, _1, null);
+			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, _1, null);
 		}));
-		ProcessClip processClip = BattleHelper._0024Sub(actor, actionProcessBufTriggerAnnounce.m_triggerBufId);
+		ProcessClip processClip = BattleHelper._0024xub(actor, actionProcessBufTriggerAnnounce.m_triggerBufId);
 		if (processClip != null)
 		{
 			CameraFocusPosProcessClip cameraFocusPosProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraFocusPosProcessClip>();
@@ -194,7 +194,7 @@ public static class ActionProcessFactory
 	{
 		ActionProcessTurnDir actionProcessTurnDir = _1 as ActionProcessTurnDir;
 		TurnDirProcessClip turnDirProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<TurnDirProcessClip>();
-		turnDirProcessClip.actorId = _1.m_owner._0024EbC();
+		turnDirProcessClip.actorId = _1.m_owner._0024AFC();
 		if (actionProcessTurnDir != null)
 		{
 			turnDirProcessClip.duration = actionProcessTurnDir.m_duration;

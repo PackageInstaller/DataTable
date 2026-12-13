@@ -151,14 +151,14 @@ internal class WorldMapStrangeMapTask(string _1) : WorldMapTaskBase(_1)
 
 	private void EnterFirstEvent()
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_YueLingFirstWayPointId);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_YueLingFirstWayPointId);
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num);
-		bool flag = m_playerContext.GamePlayer._0024LrD(num);
+		bool flag = m_playerContext.GamePlayer._0024dWD(num);
 		Debug.LogWarning(" firstWatEventId is " + num + "  isComplete is " + flag);
 		if (!flag)
 		{
 			int wayPointId = configDataWayPointEventInfo.GetWayPointId();
-			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024KrD(wayPointId);
+			WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(wayPointId);
 			Singleton<HappeningManager>.Instance.StartWaypointEvent(num, wayPointInfo, null);
 		}
 	}
@@ -173,7 +173,7 @@ internal class WorldMapStrangeMapTask(string _1) : WorldMapTaskBase(_1)
 
 	protected override void CreatePlayerActor()
 	{
-		int num = m_playerContext.GamePlayer._0024ydD();
+		int num = m_playerContext.GamePlayer._0024WiD();
 		m_playerController = WorldMapPlayerController.CreateMapPlayerController(num, m_mapSceneRoot.transform, this);
 	}
 
@@ -184,7 +184,7 @@ internal class WorldMapStrangeMapTask(string _1) : WorldMapTaskBase(_1)
 		{
 			m_scenarioController.gameObject.SetActiveSafely(_1: false);
 		}
-		int num = m_playerContext.GamePlayer._0024NYd(m_curMapInfo.ID);
+		int num = m_playerContext.GamePlayer._0024lDD(m_curMapInfo.ID);
 		WorldMapWayPointBaseController wayPoint = GetWayPoint(num);
 		if (!(wayPoint == null))
 		{
@@ -234,7 +234,7 @@ internal class WorldMapStrangeMapTask(string _1) : WorldMapTaskBase(_1)
 
 	public override void PlayBgMusic()
 	{
-		int num = m_playerContext.GamePlayer._0024OYd(m_curMapInfo.ID);
+		int num = m_playerContext.GamePlayer._0024mDD(m_curMapInfo.ID);
 		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(num);
 		string backgroundMusic = m_curMapInfo.BackgroundMusic;
 		if (configDataWayPointChapterInfo != null && m_curMapInfo.ID == configDataWayPointChapterInfo.WorldMapID && !string.IsNullOrEmpty(configDataWayPointChapterInfo.BackgroundMusic))
@@ -246,11 +246,11 @@ internal class WorldMapStrangeMapTask(string _1) : WorldMapTaskBase(_1)
 
 	protected override void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMapStepDialogBeforeStart, HideMainUI);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMapStepDialogAfterEnd, ShowMainUI);
-		Singleton<EventManager>.Instance._0024MNb(EventID.WorldMapStepDialogBeforeEnd, ShowMainUI);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogBeforeStart, HideMainUI);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogAfterEnd, ShowMainUI);
+		Singleton<EventManager>.Instance._0024qNb(EventID.WorldMapStepDialogBeforeEnd, ShowMainUI);
 		base.RegisterEvent();
 	}
 
@@ -260,11 +260,11 @@ internal class WorldMapStrangeMapTask(string _1) : WorldMapTaskBase(_1)
 		{
 			m_worldStatemachine.UnRegiseterEvent();
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMapStepDialogBeforeStart, HideMainUI);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMapStepDialogAfterEnd, ShowMainUI);
-		Singleton<EventManager>.Instance._0024pNb(EventID.WorldMapStepDialogBeforeEnd, ShowMainUI);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, CheckChapterCloudAniByEvent);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogBeforeStart, HideMainUI);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogAfterEnd, ShowMainUI);
+		Singleton<EventManager>.Instance._0024SNb(EventID.WorldMapStepDialogBeforeEnd, ShowMainUI);
 		base.UnRegisterEvent();
 	}
 

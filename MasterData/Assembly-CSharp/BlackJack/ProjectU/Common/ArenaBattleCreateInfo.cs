@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaBattleCreateInfo
 {
 	[CompilerGenerated]
-	private int _0024ez;
+	private int _0024hz;
 
 	[CompilerGenerated]
-	private bool _0024Ez;
+	private bool _0024Hz;
 
 	public int ArenaBattleId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ez;
+			return _0024hz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ez = value;
+			_0024hz = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class ArenaBattleCreateInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ez;
+			return _0024Hz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ez = value;
+			_0024Hz = value;
 		}
 	}
 }

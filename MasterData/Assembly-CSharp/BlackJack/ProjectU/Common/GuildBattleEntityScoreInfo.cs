@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleEntityScoreInfo : GuildBattleEntityInfoBase
 {
 	[CompilerGenerated]
-	private int _0024HiA;
+	private int _0024KiA;
 
 	[CompilerGenerated]
-	private int _0024iiA;
+	private int _0024liA;
 
 	public DateTime LastScoreUpdateTime = DateTime.MaxValue;
 
@@ -18,22 +18,22 @@ public class GuildBattleEntityScoreInfo : GuildBattleEntityInfoBase
 	public int LastBattleStageRank = -1;
 
 	[CompilerGenerated]
-	private int _0024IiA;
+	private int _0024LiA;
 
 	[CompilerGenerated]
-	private int _0024jiA;
+	private int _0024miA;
 
 	public int Score
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HiA;
+			return _0024KiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HiA = value;
+			_0024KiA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class GuildBattleEntityScoreInfo : GuildBattleEntityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024iiA;
+			return _0024liA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iiA = value;
+			_0024liA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class GuildBattleEntityScoreInfo : GuildBattleEntityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024IiA;
+			return _0024LiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IiA = value;
+			_0024LiA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class GuildBattleEntityScoreInfo : GuildBattleEntityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024jiA;
+			return _0024miA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jiA = value;
+			_0024miA = value;
 		}
 	}
 }

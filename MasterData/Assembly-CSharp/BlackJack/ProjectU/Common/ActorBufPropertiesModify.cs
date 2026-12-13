@@ -9,16 +9,16 @@ public class ActorBufPropertiesModify : ActorBufBase
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		if (!_1._0024MdC() && _0024vl(true) && m_owner._0024OBC().ActionInitiator == m_owner)
+		base._0024IkC(_1);
+		if (!_1._0024iHC() && _0024vl(true) && m_owner._0024kgC().ActionInitiator == m_owner)
 		{
-			_1._0024odC();
+			_1._0024JHC();
 		}
 	}
 
-	public override bool _0024sgC()
+	public override bool _0024OKC()
 	{
 		return true;
 	}

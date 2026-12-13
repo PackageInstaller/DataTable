@@ -103,7 +103,7 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 				m_iconUIState.SetToUIStateExtra("Skill");
 				break;
 			}
-			m_name.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
+			m_name.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
 			m_commonUIState.SetToUIStateExtra("Show");
 			result = m_commonUIState.GetMaxTweenDurationByUIState("Show");
 			break;
@@ -111,7 +111,7 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 		case EAnnounceType.Skill:
 		{
 			ConfigDataSkillInfo configDataSkillInfo3 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-			m_name.text = ConfigDataUtils._0024kGb(configDataSkillInfo3.NameStrKey);
+			m_name.text = ConfigDataUtils._0024MGb(configDataSkillInfo3.NameStrKey);
 			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(battleActorChar, configDataSkillInfo3.Icon));
 			m_iconUIState.SetToUIStateExtra("Skill");
 			m_commonUIState.SetToUIStateExtra("Show");
@@ -122,8 +122,8 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
 			ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-			string format2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SkillXActivated);
-			m_name.text = string.Format(format2, ConfigDataUtils._0024kGb(configDataSkillInfo2.NameStrKey));
+			string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillXActivated);
+			m_name.text = string.Format(format2, ConfigDataUtils._0024MGb(configDataSkillInfo2.NameStrKey));
 			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(battleActorChar, configDataSkillInfo.Icon));
 			m_newIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataSkillInfo2.Icon);
 			m_iconUIState.SetToUIStateExtra("Skill");
@@ -135,8 +135,8 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SkillXActivated);
-			m_name.text = string.Format(format, ConfigDataUtils._0024kGb(configDataPassiveSkillInfo2.NameStrKey));
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillXActivated);
+			m_name.text = string.Format(format, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo2.NameStrKey));
 			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(battleActorChar, configDataPassiveSkillInfo.Icon));
 			m_newIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataPassiveSkillInfo2.Icon);
 			m_iconUIState.SetToUIStateExtra("Skill");

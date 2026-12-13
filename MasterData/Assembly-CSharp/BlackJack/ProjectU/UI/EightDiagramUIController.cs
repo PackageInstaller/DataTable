@@ -186,7 +186,7 @@ public class EightDiagramUIController : UIControllerBase
 			}
 			return;
 		}
-		bool flag2 = GameStaticVar.gamePlayer._0024zlD(configDataEightDiagramLevelInfo.ID, _1: false, out var _);
+		bool flag2 = GameStaticVar.gamePlayer._0024pQD(configDataEightDiagramLevelInfo.ID, _1: false, out var _);
 		m_doorState.SetToUIStateExtra(flag2 ? "ClosedToOpen" : "Closed");
 		if (m_spineActor != null)
 		{

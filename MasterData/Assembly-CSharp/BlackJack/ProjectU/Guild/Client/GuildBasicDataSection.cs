@@ -10,7 +10,7 @@ public class GuildBasicDataSection : GuildBasicDataSectionBase, IGuildDataSectio
 	{
 		ClearInitedData();
 		ProGuildBasicInfo proGuildBasicInfo = _1 as ProGuildBasicInfo;
-		m_guildBasicInfo = PBTransformer._0024BAB(proGuildBasicInfo);
-		_0024jcb((ushort)proGuildBasicInfo.Version, (ushort)proGuildBasicInfo.Version);
+		m_guildBasicInfo = PBTransformer._0024hAB(proGuildBasicInfo);
+		_0024Kcb((ushort)proGuildBasicInfo.Version, (ushort)proGuildBasicInfo.Version);
 	}
 }

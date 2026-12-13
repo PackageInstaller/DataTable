@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefencePlayerSummaryInfo
 {
 	[CompilerGenerated]
-	private string _0024lpA;
+	private string _0024VPA;
 
 	[CompilerGenerated]
-	private int _0024LpA;
+	private int _0024wPA;
 
 	[CompilerGenerated]
-	private long _0024mpA;
+	private long _0024WPA;
 
 	[CompilerGenerated]
-	private int _0024MpA;
+	private int _0024xPA;
 
 	[CompilerGenerated]
-	private long _0024npA;
+	private long _0024XPA;
 
 	public string Name
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lpA;
+			return _0024VPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lpA = value;
+			_0024VPA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SBSectDefencePlayerSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LpA;
+			return _0024wPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LpA = value;
+			_0024wPA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class SBSectDefencePlayerSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mpA;
+			return _0024WPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mpA = value;
+			_0024WPA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class SBSectDefencePlayerSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MpA;
+			return _0024xPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MpA = value;
+			_0024xPA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class SBSectDefencePlayerSummaryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024npA;
+			return _0024XPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024npA = value;
+			_0024XPA = value;
 		}
 	}
 }

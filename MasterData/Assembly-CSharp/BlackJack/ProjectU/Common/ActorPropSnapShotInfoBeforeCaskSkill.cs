@@ -7,7 +7,7 @@ public class ActorPropSnapShotInfoBeforeCaskSkill
 {
 	public Dictionary<int, Dictionary<CompareAttribute, Fix64>> m_actorPropDic = new Dictionary<int, Dictionary<CompareAttribute, Fix64>>();
 
-	public void _0024SyA(int _1, CompareAttribute _1, Fix64 _1)
+	public void _0024uyA(int _1, CompareAttribute _1, Fix64 _1)
 	{
 		Dictionary<CompareAttribute, Fix64> value = null;
 		if (!m_actorPropDic.TryGetValue(_1, out value))
@@ -22,7 +22,7 @@ public class ActorPropSnapShotInfoBeforeCaskSkill
 		}
 	}
 
-	public Fix64 _0024tyA(int _1, CompareAttribute _1)
+	public Fix64 _0024UyA(int _1, CompareAttribute _1)
 	{
 		Dictionary<CompareAttribute, Fix64> value = null;
 		if (!m_actorPropDic.TryGetValue(_1, out value))
@@ -36,7 +36,7 @@ public class ActorPropSnapShotInfoBeforeCaskSkill
 		return value2;
 	}
 
-	public void _0024TyA()
+	public void _0024vyA()
 	{
 		m_actorPropDic.Clear();
 	}

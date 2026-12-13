@@ -189,7 +189,7 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SourceStrKey
@@ -219,7 +219,7 @@ public sealed class ConfigDataNameplateInfo : IMessage<ConfigDataNameplateInfo>,
 		}
 	}
 
-	public string Source => ConfigDataUtils._0024kGb(SourceStrKey);
+	public string Source => ConfigDataUtils._0024MGb(SourceStrKey);
 
 	public bool IsTimeValid(DateTime _1)
 	{

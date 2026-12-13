@@ -14,15 +14,15 @@ public abstract class EightDiagramDataSectionBase : DataSection
 		m_rewardInfos.Clear();
 	}
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_EightDiagram;
 	}
 
-	public void _0024Zqc()
+	public void _0024UUc()
 	{
 		m_fightRecords.Clear();
 		m_rewardInfos.Clear();
-		_0024scd();
+		_0024uGd();
 	}
 }

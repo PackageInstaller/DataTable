@@ -188,7 +188,7 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 
 	private void UpdateInfo()
 	{
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024xQd(m_confSection.ID);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_confSection.ID);
 		bool flag = false;
 		if (eightDiagramRewardInfo != null)
 		{
@@ -204,15 +204,15 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(m_confSection.BosImage);
 		}
-		string text = ConfigDataUtils._0024kGb(m_confSection.DescStrKey);
+		string text = ConfigDataUtils._0024MGb(m_confSection.DescStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_descText.text = text;
-		m_nameText.text = ConfigDataUtils._0024kGb(m_confSection.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_confSection.NameStrKey);
 		m_gradeImage.SetActiveSafely(flag);
-		m_conditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_conditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_energyValueText.text = m_confSection.CostEnergy.ToString();
 		bool flag2 = eightDiagramRewardInfo?.GotHardReward ?? false;
 		m_energyImage.SetActiveSafely(_1: false);
@@ -221,8 +221,8 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 			m_energyImage.SetActiveSafely(!flag2);
 			m_energyValueText.SetActiveSafely(!flag2);
 		}
-		m_difficultValueText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
-		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024WQd(m_confSection.ID);
+		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
+		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(m_confSection.ID);
 		m_resetButton.SetActiveSafely(eightDiagramFightRecord != null && eightDiagramFightRecord.UsedAssistId > 0);
 		m_lockText.SetActiveSafely(!m_confSection.Boss);
 		m_forceUpText.SetActiveSafely(m_confSection.Boss);
@@ -234,7 +234,7 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 	{
 		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.NormalDropId, out var );
 		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.HardDropId, out var _2);
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024xQd(m_confSection.ID);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_confSection.ID);
 		if (eightDiagramRewardInfo == null)
 		{
 			eightDiagramRewardInfo = new EightDiagramRewardInfo();
@@ -254,7 +254,7 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 	{
 		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.NormalDropId, out var );
 		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.HardDropId, out var _2);
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024xQd(m_confSection.ID);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_confSection.ID);
 		if (eightDiagramRewardInfo == null)
 		{
 			eightDiagramRewardInfo = new EightDiagramRewardInfo();
@@ -272,10 +272,10 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 
 	private void ShowHeroLst()
 	{
-		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024WQd(m_confSection.ID);
+		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(m_confSection.ID);
 		if (m_confSection.Boss)
 		{
-			List<int> list = GameStaticVar.gamePlayer._0024XQd(0).ToList();
+			List<int> list = GameStaticVar.gamePlayer._0024BVd(0).ToList();
 			int num = 0;
 			{
 				foreach (EightDiagramEnterHeroItemCtrl heroCtrl in m_heroCtrls)

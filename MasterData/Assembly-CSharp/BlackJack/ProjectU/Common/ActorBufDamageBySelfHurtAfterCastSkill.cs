@@ -12,26 +12,26 @@ public class ActorBufDamageBySelfHurtAfterCastSkill : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Kn(), _0024ln(), _0024Ln());
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = _0024kn();
-		ActorBufTriggerHelper._0024CU(m_owner, _0024nFC(), m_srcSkill, num);
+		ActorBufTriggerHelper._0024cU(m_owner, _0024JkC(), m_srcSkill, num);
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024nFC().Count > 0)
+		if (_0024JkC().Count > 0)
 		{
 			return _0024kn() > 0;
 		}
@@ -40,17 +40,17 @@ public class ActorBufDamageBySelfHurtAfterCastSkill : ActorBufTriggerable
 
 	private int _0024kn()
 	{
-		return ActorBufTriggerHelper._0024EU(m_owner);
+		return ActorBufTriggerHelper._0024eU(m_owner);
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override List<Grid2D> _0024NFC()
+	protected override List<Grid2D> _0024kkC()
 	{
-		return m_bufEffectTargetsCollector._0024dgC();
+		return m_bufEffectTargetsCollector._0024ZkC();
 	}
 
 	private int _0024Kn()

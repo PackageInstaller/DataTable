@@ -138,11 +138,11 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 		}
 		m_icon.sprite = AssetUtility.GetSprite(unitInfo.Config.Icon);
 		m_icon.SetNativeSize();
-		m_rateTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerForceSuccessRate), unitInfo.SuccessPercentage);
+		m_rateTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSuccessRate), unitInfo.SuccessPercentage);
 		StringBuilder stringBuilder = new StringBuilder();
 		if (unitInfo.Config.InnerForcePoint > 0)
 		{
-			stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerForce)).Append("+").Append("<size=40>" + unitInfo.Config.InnerForcePoint + "</size>");
+			stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForce)).Append("+").Append("<size=40>" + unitInfo.Config.InnerForcePoint + "</size>");
 		}
 		int count = unitInfo.Config.Properties.Count;
 		bool flag = count > 0;
@@ -154,7 +154,7 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 		{
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)unitInfo.Config.Properties.get_Item(i).Id);
 			flag &= CharacterInnerUIUtil.IsInnerForcePropertyMax(_1, unitInfo.Config.Properties.get_Item(i).Id);
-			stringBuilder.Append(ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey));
+			stringBuilder.Append(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
 			stringBuilder.Append("+");
 			stringBuilder.Append("<size=40>" + unitInfo.Config.Properties.get_Item(i).Value + "</size>");
 			if (i != count - 1)

@@ -10,57 +10,57 @@ public abstract class ActorBufPropertiesModifyCombatSingle : ActorBufTriggerable
 	{
 	}
 
-	public override bool _0024sgC()
+	public override bool _0024OKC()
 	{
 		return true;
 	}
 
-	protected override void _0024fgC()
+	protected override void _0024BKC()
 	{
-		m_propertiesGroupMask |= PropertiesCalculater._0024qw(_0024hhC());
+		m_propertiesGroupMask |= PropertiesCalculater._0024Pw(_0024DLC());
 	}
 
-	protected override void _0024FgC()
+	protected override void _0024cKC()
 	{
-		m_propertiesGroupIdMin = PropertiesCalculater._0024Qw(_0024hhC());
+		m_propertiesGroupIdMin = PropertiesCalculater._0024qw(_0024DLC());
 	}
 
-	protected override bool _0024MgC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (!_0024sgC())
+		if (!_0024OKC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (!_0024CgC())
+		if (!_0024zkC())
 		{
 			_1 = Fix64.Zero;
 			return false;
 		}
-		if (_1 == _0024hhC())
+		if (_1 == _0024DLC())
 		{
-			_1 = _0024HhC();
+			_1 = _0024eLC();
 			return true;
 		}
 		_1 = Fix64.Zero;
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 	}
 
-	protected virtual PropertiesId _0024hhC()
+	protected virtual PropertiesId _0024DLC()
 	{
 		PropertiesId propertiesId = (PropertiesId)m_confInfo.FuncParams.get_Item(0);
 		if (PropertiesHelper.Instance.GetPropertiesInfoById(propertiesId).Algorithm != PropertiesALG.PropertiesALG_Add)
 		{
-			DebugUtility._0024Pdb("ActorBufPropertiesModifyCombat bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
+			DebugUtility._0024rdb("ActorBufPropertiesModifyCombat bufId:{0} propId {1} is not match PropertiesALG.PropertiesALG_Add", _0024wK(), propertiesId);
 		}
 		return (PropertiesId)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected virtual Fix64 _0024HhC()
+	protected virtual Fix64 _0024eLC()
 	{
 		return new Fix64(m_confInfo.FuncParams.get_Item(1));
 	}

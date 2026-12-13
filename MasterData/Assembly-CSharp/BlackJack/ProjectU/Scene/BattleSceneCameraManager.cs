@@ -104,9 +104,9 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		SceneUtility.IgnoreCameraCullMask(MainCamera);
 		m_qualityPostProcess = MainCamera.gameObject.GetOrAddComponent<QualityPostProcess>();
 		EventOnSetCameraFar(MapType.E_MAIN);
-		Singleton<EventManager>.Instance._0024nNb<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
-		Singleton<EventManager>.Instance._0024oNb<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
-		Singleton<EventManager>.Instance._0024NNb<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
+		Singleton<EventManager>.Instance._0024QNb<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
+		Singleton<EventManager>.Instance._0024RNb<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
+		Singleton<EventManager>.Instance._0024rNb<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
 		m_isInit = true;
 		RefreshDefaultValue();
 		return m_isInit;
@@ -114,9 +114,9 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 
 	public void Clear(bool _1 = true)
 	{
-		Singleton<EventManager>.Instance._0024PNb<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
-		Singleton<EventManager>.Instance._0024QNb<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
-		Singleton<EventManager>.Instance._0024qNb<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
+		Singleton<EventManager>.Instance._0024tNb<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
+		Singleton<EventManager>.Instance._0024uNb<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
+		Singleton<EventManager>.Instance._0024TNb<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
 		if (SceneMapCamera != null)
 		{
 			SceneMapCamera.EventOnTouchBegan -= EventOnTouchBegan;
@@ -174,7 +174,7 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 
 	protected void OnApplicationFocus(bool _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.SceneCameraFingerOnDragEnd, m_preScreenPosition);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDragEnd, m_preScreenPosition);
 	}
 
 	public bool GetGrid2DByScreenPosition(Vector2 _1, out Grid2D _1)
@@ -402,7 +402,7 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 	{
 		if (SceneMapCamera.SwitchSceneMapCamera(_1, _1))
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.BaseSceneCameraSwitch, _1 == 2);
+			Singleton<EventManager>.Instance._0024VNb(EventID.BaseSceneCameraSwitch, _1 == 2);
 		}
 	}
 
@@ -432,7 +432,7 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 
 	public void ResetCameraToDefault()
 	{
-		RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024eYC().CameraVisions;
+		RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024gdd().CameraVisions;
 		SwitchSceneMapCamera(cameraVisions.get_Item(0), _1: true);
 		ResetCameraZoomValue();
 	}
@@ -441,7 +441,7 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 	{
 		if (!(m_qualityPostProcess == null))
 		{
-			m_qualityPostProcess._0024zOb(_1);
+			m_qualityPostProcess._0024Cpb(_1);
 		}
 	}
 
@@ -563,24 +563,24 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 
 	private void EventOnTouchBegan(Vector2 _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.SceneCameraFingerOnDragBegin, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDragBegin, _1);
 		m_preScreenPosition = _1;
 	}
 
 	private void EventOnTouchMoved(Vector2 _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.SceneCameraFingerOnDrag, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDrag, _1);
 		m_preScreenPosition = _1;
 	}
 
 	private void EventOnTouchEnded(Vector2 _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.SceneCameraFingerOnDragEnd, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDragEnd, _1);
 	}
 
 	private void EventOnTouchTap(Vector2 _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.SceneCameraFingerOnClick, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnClick, _1);
 		if (GetGrid2DByScreenPosition(_1, out var _2))
 		{
 			Debug.Log(string.Format("[EventOnTouchTap] ScreenPos: {1}, ClickGrid: <color=#00ff00ff>{0}</color>", _2, _1));

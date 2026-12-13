@@ -33,10 +33,10 @@ public class HomeXianLinStoreItemCtrl : UIControllerBase
 			DateTime startTime = _1.StartTime;
 			if (!_1.IsAutoDataFull())
 			{
-				string text = UIUtility.TimeSpanToString(startTime.AddHours(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeAutoFullHours)) - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelSetTip7);
+				string text = UIUtility.TimeSpanToString(startTime.AddHours(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeAutoFullHours)) - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelSetTip7);
 				m_timeText.text = text;
 				m_timeGroup.SetActiveSafely(_1: true);
-				DateTime dateTime = startTime.AddSeconds(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeAutoProductIntervalTime));
+				DateTime dateTime = startTime.AddSeconds(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeAutoProductIntervalTime));
 				bool flag = GameStaticVar.playerContext.GetCurrServerTime() > dateTime;
 				m_buildingCtrl.SetToUIStateExtra(flag ? "NotFull" : "Empty");
 			}

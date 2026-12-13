@@ -10,7 +10,7 @@ public class OperationalActivityDataSectionBase : DataSection
 
 	public bool m_isBackFlowClosed;
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_OperationalActivity;
 	}

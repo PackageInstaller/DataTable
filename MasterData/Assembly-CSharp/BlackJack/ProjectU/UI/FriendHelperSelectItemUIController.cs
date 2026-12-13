@@ -109,10 +109,10 @@ public class FriendHelperSelectItemUIController : UIControllerBase
 		{
 			m_charImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(_1.CharSimpleInfo.SkinId));
 			ActorSignCareerCtrl.SetInfo(_1.CharSimpleInfo, m_propertyDummy);
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 			m_levelValueText.text = _1.CharSimpleInfo.CharLevel.ToString();
 		}
-		Rarity rarity = _1.CharSimpleInfo._0024zFb();
+		Rarity rarity = _1.CharSimpleInfo._0024Bgb();
 		int charId = _1.CharSimpleInfo.CharId;
 		UpdateQuality(rarity, charId);
 		UIUtility.SetCharacterRareBg(m_qualityImage, rarity, charId);
@@ -122,15 +122,15 @@ public class FriendHelperSelectItemUIController : UIControllerBase
 		UpdateSkillInfo(_1);
 		m_playerNameText.text = _1.UserName;
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
-		m_relationText.text = ConfigDataUtils._0024KGb(_1.IsFriend ? StringTableId.StringTableId_FriendTip1 : StringTableId.StringTableId_Stranger);
-		int num = ConfigDataUtils._0024mGb(_1.IsFriend ? ConfigableConstId.ConfigableConstId_FriendAssistanceSelfRewardWithFriend : ConfigableConstId.ConfigableConstId_FriendAssistanceSelfRewardWithStranger);
+		m_relationText.text = ConfigDataUtils._0024nGb(_1.IsFriend ? StringTableId.StringTableId_FriendTip1 : StringTableId.StringTableId_Stranger);
+		int num = ConfigDataUtils._0024OGb(_1.IsFriend ? ConfigableConstId.ConfigableConstId_FriendAssistanceSelfRewardWithFriend : ConfigableConstId.ConfigableConstId_FriendAssistanceSelfRewardWithStranger);
 		m_selfFameText.text = num.ToString();
-		int num2 = ConfigDataUtils._0024mGb(_1.IsFriend ? ConfigableConstId.ConfigableConstId_FriendAssistanceFriendReward : ConfigableConstId.ConfigableConstId_FriendAssistanceStrangerReward);
+		int num2 = ConfigDataUtils._0024OGb(_1.IsFriend ? ConfigableConstId.ConfigableConstId_FriendAssistanceFriendReward : ConfigableConstId.ConfigableConstId_FriendAssistanceStrangerReward);
 		m_helperFameText.text = num2.ToString();
 		if (_1.Online)
 		{
 			m_frameStateCtrl.SetToUIStateExtra("Online");
-			m_lastLoginTimeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_FriendOnline);
+			m_lastLoginTimeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendOnline);
 		}
 		else
 		{

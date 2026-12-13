@@ -118,7 +118,7 @@ public class FlopGameChooseUITask(string _1) : UITask(typeof(FlopGameChooseUITas
 
 	private void ChooseEndAction(TearlessGateGridInfo _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.FlopGame_ChooseEventEnd, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.FlopGame_ChooseEventEnd, _1);
 	}
 
 	private void OnCoveredButtonClick(UIControllerBase _1)

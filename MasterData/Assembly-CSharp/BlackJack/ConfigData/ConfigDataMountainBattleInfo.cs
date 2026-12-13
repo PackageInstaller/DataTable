@@ -376,7 +376,7 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public static List<ConfigDataMountainBattleInfo> GetInfos(int _1, MountainBattleNodeType _1)
 	{

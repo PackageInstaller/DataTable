@@ -9,30 +9,30 @@ public class XiyouRewardEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 	public class RewardItem
 	{
 		[CompilerGenerated]
-		private XiyouRewardType _0024cvA;
+		private XiyouRewardType _0024tWA;
 
 		[CompilerGenerated]
-		private int _0024CvA;
+		private int _0024TWA;
 
 		[CompilerGenerated]
-		private int _0024dvA;
+		private int _0024uWA;
 
 		public List<XiyouRelicInfo> Relics = new List<XiyouRelicInfo>();
 
 		[CompilerGenerated]
-		private bool _0024DvA;
+		private bool _0024UWA;
 
 		public XiyouRewardType Type
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024cvA;
+				return _0024tWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024cvA = value;
+				_0024tWA = value;
 			}
 		}
 
@@ -41,12 +41,12 @@ public class XiyouRewardEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 			[CompilerGenerated]
 			get
 			{
-				return _0024CvA;
+				return _0024TWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024CvA = value;
+				_0024TWA = value;
 			}
 		}
 
@@ -55,12 +55,12 @@ public class XiyouRewardEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 			[CompilerGenerated]
 			get
 			{
-				return _0024dvA;
+				return _0024uWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024dvA = value;
+				_0024uWA = value;
 			}
 		}
 
@@ -69,12 +69,12 @@ public class XiyouRewardEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 			[CompilerGenerated]
 			get
 			{
-				return _0024DvA;
+				return _0024UWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024DvA = value;
+				_0024UWA = value;
 			}
 		}
 	}

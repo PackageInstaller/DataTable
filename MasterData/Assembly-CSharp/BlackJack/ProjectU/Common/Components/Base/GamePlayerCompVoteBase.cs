@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCompVoteBase, IGamePlayerComp, IGamePlayerVoteBase
 {
-	private IVoteDataContainerBase _0024SNb;
+	private IVoteDataContainerBase _0024pQb;
 
 	protected IGamePlayerCompBagBase m_compBagBase;
 
@@ -30,9 +30,9 @@ public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCo
 		return "Vote";
 	}
 
-	public override void _0024Vrd()
+	public override void _0024ZVd()
 	{
-		base._0024Vrd();
+		base._0024ZVd();
 	}
 
 	public override bool Init()
@@ -41,32 +41,32 @@ public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return false;
 		}
-		_0024SNb = _0024kPB()._0024Omd();
-		m_compBagBase = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
+		_0024pQb = _0024fQB()._0024RQd();
+		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024GZD(int _1)
+	public bool _0024DFe(int _1)
 	{
 		ConfigDataVoteEntryInfo configDataVoteEntryInfo = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(_1);
 		if (configDataVoteEntryInfo == null)
 		{
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		if (dateTime < configDataVoteEntryInfo.StartTimeDT || dateTime > configDataVoteEntryInfo.EndTimeDT)
 		{
 			return false;
@@ -74,14 +74,14 @@ public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024hZD(int _1)
+	public bool _0024eFe(int _1)
 	{
 		ConfigDataVoteEntryInfo configDataVoteEntryInfo = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(_1);
 		if (configDataVoteEntryInfo == null)
 		{
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd();
+		DateTime dateTime = m_compBasicCtxBase._0024NTd();
 		if (dateTime < configDataVoteEntryInfo.StartTimeDT || dateTime > configDataVoteEntryInfo.VoteEndTimeDT)
 		{
 			return false;
@@ -89,35 +89,35 @@ public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public bool _0024HZD(int _1, out int _1)
+	public bool _0024EFe(int _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024GZD(_1))
+		if (!_0024DFe(_1))
 		{
 			_1 = 15451;
 			return false;
 		}
 		ConfigDataVoteEntryInfo configDataVoteEntryInfo = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(_1);
-		if (m_compBasicCtxBase._0024VdD() < configDataVoteEntryInfo.VoteLevel)
+		if (m_compBasicCtxBase._0024uiD() < configDataVoteEntryInfo.VoteLevel)
 		{
 			_1 = 15454;
 			return false;
 		}
-		if (_0024SNb._0024vdE(_1).HasVotePoint)
+		if (_0024pQb._0024LKE(_1).HasVotePoint)
 		{
 			_1 = 15456;
 			return false;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataVoteEntryInfo.VoteItemId);
-		m_compBagBase._0024NcD(configDataItemInfo.ItemType, configDataItemInfo.ID, configDataVoteEntryInfo.InitVoteNum, GameFunctionType.GameFunctionType_Vote);
-		_0024SNb._0024VdE(_1);
+		m_compBagBase._0024mhD(configDataItemInfo.ItemType, configDataItemInfo.ID, configDataVoteEntryInfo.InitVoteNum, GameFunctionType.GameFunctionType_Vote);
+		_0024pQb._0024mKE(_1);
 		return true;
 	}
 
-	public bool _0024iZD(int _1, Dictionary<int, int> _1, out int _1)
+	public bool _0024fFe(int _1, Dictionary<int, int> _1, out int _1)
 	{
 		_1 = 0;
-		if (!_0024hZD(_1))
+		if (!_0024eFe(_1))
 		{
 			_1 = 15452;
 			return false;
@@ -154,7 +154,7 @@ public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCo
 			_1 = 3101;
 			return false;
 		}
-		if (!m_compBagBase._0024ycD(configDataItemInfo.ItemType, configDataItemInfo.ID, num))
+		if (!m_compBagBase._0024WhD(configDataItemInfo.ItemType, configDataItemInfo.ID, num))
 		{
 			_1 = 15453;
 			return false;
@@ -162,7 +162,7 @@ public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public void _0024IZD(int _1, Dictionary<int, int> _1)
+	public void _0024FFe(int _1, Dictionary<int, int> _1)
 	{
 		ConfigDataVoteEntryInfo configDataVoteEntryInfo = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(_1);
 		if (_1 == null || configDataVoteEntryInfo == null)
@@ -179,12 +179,12 @@ public abstract class GamePlayerCompVoteBase : GamePlayerCompBase, IGamePlayerCo
 		}
 		string text = JsonConvert.SerializeObject(_1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataVoteEntryInfo.VoteItemId);
-		m_compBagBase._0024ocD(configDataItemInfo.ItemType, configDataItemInfo.ID, num, GameFunctionType.GameFunctionType_Vote, null, text);
-		_0024SNb._0024wdE(_1);
+		m_compBagBase._0024MhD(configDataItemInfo.ItemType, configDataItemInfo.ID, num, GameFunctionType.GameFunctionType_Vote, null, text);
+		_0024pQb._0024MKE(_1);
 	}
 
-	public VoteEntryInfo _0024jZD(int _1)
+	public VoteEntryInfo _0024gFe(int _1)
 	{
-		return _0024SNb._0024vdE(_1);
+		return _0024pQb._0024LKE(_1);
 	}
 }

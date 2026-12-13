@@ -81,7 +81,7 @@ public sealed class SoulMergeResItem : UIControllerBase
 				}
 			}
 		}
-		m_txtName.SetTextSafely(ConfigDataUtils._0024kGb(_1.ItemConfig.ItemNameStrKey));
+		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey));
 	}
 
 	protected override void OnBindFiledsCompleted()

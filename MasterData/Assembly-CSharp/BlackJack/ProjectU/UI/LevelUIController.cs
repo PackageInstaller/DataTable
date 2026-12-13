@@ -195,7 +195,7 @@ public class LevelUIController : UIControllerBase
 		Text component = _1.Find("LevelTypeName").GetComponent<Text>();
 		if ((bool)component)
 		{
-			component.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+			component.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		}
 	}
 

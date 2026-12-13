@@ -75,7 +75,7 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 
 	private int ItemSortor(ExchangeStoreItem _1, ExchangeStoreItem _1)
 	{
-		return _1._0024Ehb() - _1._0024Ehb();
+		return _1._0024hhb() - _1._0024hhb();
 	}
 
 	private void RefreshItemUIList(bool _1 = true)
@@ -117,18 +117,18 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 
 	private void OnExchange(ExchangeStoreItem _1)
 	{
-		if (_1 == null || _1._0024fhb() == null)
+		if (_1 == null || _1._0024Hhb() == null)
 		{
 			return;
 		}
-		Debug.Log("兑换" + _1._0024Ehb());
+		Debug.Log("兑换" + _1._0024hhb());
 		ExchangeItemBuyUITask.StartTask(_1, GetCanBuyMaxCount(_1), (int num) =>
 		{
 			if (!CanExchangeStoreItem(_1, num))
 			{
 				return false;
 			}
-			SendExchangeMsg(_1._0024Ehb(), num);
+			SendExchangeMsg(_1._0024hhb(), num);
 			return true;
 		});
 	}
@@ -136,12 +136,12 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 	private bool CanExchangeStoreItem(ExchangeStoreItem _1, int _1)
 	{
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024CnD(m_storeId, _1._0024Ehb(), _1, out _1, out _2);
-		if (_1 != null && _1._0024Lhb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel)
+		bool flag = GameStaticVar.gamePlayer._0024SsD(m_storeId, _1._0024hhb(), _1, out _1, out _2);
+		if (_1 != null && _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PrestigeLevelNoReach);
 		}
-		else if (_1 != null && _1._0024Lhb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
+		else if (_1 != null && _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_WayPointLock);
 		}
@@ -154,17 +154,17 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 
 	private int GetCanBuyMaxCount(ExchangeStoreItem _1)
 	{
-		if (_1 == null || _1._0024fhb() == null)
+		if (_1 == null || _1._0024Hhb() == null)
 		{
 			return 0;
 		}
-		RepeatedField<ItemInfo> needItems = _1._0024fhb().NeedItems;
+		RepeatedField<ItemInfo> needItems = _1._0024Hhb().NeedItems;
 		if (needItems == null || needItems.Count == 0)
 		{
 			return 0;
 		}
-		int a = ((_1._0024hhb() > 0) ? _1._0024hhb() : int.MaxValue);
-		a = Mathf.Min(a, _1._0024Hhb());
+		int a = ((_1._0024Jhb() > 0) ? _1._0024Jhb() : int.MaxValue);
+		a = Mathf.Min(a, _1._0024khb());
 		for (int i = 0; i < needItems.Count; i++)
 		{
 			if (needItems.get_Item(i).Count > 0)

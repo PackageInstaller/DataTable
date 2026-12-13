@@ -34,7 +34,7 @@ public class RewardToastView : BaseToastView<RewardToastData>
 	{
 		base.Inflate(_1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_data.ItemId);
-		string text = ((configDataItemInfo != null) ? ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey) : "???");
+		string text = ((configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : "???");
 		if (m_data.ItemCount > 0)
 		{
 			m_txtInfo.SetTextSafely($"{text}×{m_data.ItemCount}");

@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaCharacterSeasonInfo
 {
 	[CompilerGenerated]
-	private int _0024WmA;
+	private int _0024hnA;
 
 	public Dictionary<PACharStatisticSeasonSaveType, int> StatisticDatas = new Dictionary<PACharStatisticSeasonSaveType, int>();
 
@@ -16,22 +16,22 @@ public class PeakArenaCharacterSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WmA;
+			return _0024hnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WmA = value;
+			_0024hnA = value;
 		}
 	}
 
-	public PeakArenaCharCategoryType _0024VJb()
+	public PeakArenaCharCategoryType _0024zJb()
 	{
 		return ConfigDataLoader.Instance.GetPeakArenaCharCategory(CharId);
 	}
 
-	public int _0024wJb(PeakArenaStaticsQueryType _1)
+	public int _0024ZJb(PeakArenaStaticsQueryType _1)
 	{
-		return PeakArenaBattleHelper._0024dkb(_0024VJb(), _1, StatisticDatas);
+		return PeakArenaBattleHelper._0024Gkb(_0024zJb(), _1, StatisticDatas);
 	}
 }

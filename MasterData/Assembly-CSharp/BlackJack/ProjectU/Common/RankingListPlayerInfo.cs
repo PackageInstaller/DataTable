@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class RankingListPlayerInfo
 {
 	[CompilerGenerated]
-	private UserSummary _0024ANA;
+	private UserSummary _0024loA;
 
 	[CompilerGenerated]
-	private DateTime _0024bNA;
+	private DateTime _0024LoA;
 
 	[CompilerGenerated]
-	private int _0024BNA;
+	private int _0024moA;
 
 	public UserSummary UserSummary
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ANA;
+			return _0024loA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ANA = value;
+			_0024loA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class RankingListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bNA;
+			return _0024LoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bNA = value;
+			_0024LoA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class RankingListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BNA;
+			return _0024moA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BNA = value;
+			_0024moA = value;
 		}
 	}
 }

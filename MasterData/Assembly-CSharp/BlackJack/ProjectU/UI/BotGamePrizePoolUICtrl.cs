@@ -60,12 +60,12 @@ public class BotGamePrizePoolUICtrl : UIControllerBase
 	public void UpdateView(int _1)
 	{
 		m_bonusText.SetTextSafely(_1);
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
-		m_seasonStartTime = botGameGSEntryInfo._0024Sfb();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		m_seasonStartTime = botGameGSEntryInfo._0024ufb();
 		m_seasonEndTime = botGameGSEntryInfo.SeasonEndTime;
 		m_timeText.SetTextSafely(string.Empty);
 		UpdateTimeInfo(_1: true);
-		string text = ((GameStaticVar.gamePlayer._0024Jpd() > m_seasonStartTime) ? "HeFa" : "YuGu");
+		string text = ((GameStaticVar.gamePlayer._0024NTd() > m_seasonStartTime) ? "HeFa" : "YuGu");
 		m_bonusState.SetToUIStateExtra(text, true);
 	}
 
@@ -81,7 +81,7 @@ public class BotGamePrizePoolUICtrl : UIControllerBase
 
 	private void UpdateTimeInfo(bool _1 = false)
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
 		DateTime dateTime2;
 		if (dateTime < m_seasonStartTime)
 		{

@@ -15,7 +15,7 @@ public class JianghuPracticeConfirmOneEventNetTask : NetWorkTaskBase
 		m_eventInfo.CliqueType = configDataCliqueChallengeEventInfo.CliqueType;
 		m_eventInfo.CharIds = _1.charIds;
 		m_eventInfo.LevelId = _1.eventId;
-		m_eventInfo.IsComplete = GameStaticVar.gamePlayer._0024rjD(_1.eventId, _1.charIds, out var _);
+		m_eventInfo.IsComplete = GameStaticVar.gamePlayer._0024hOD(_1.eventId, _1.charIds, out var _);
 	}
 
 	protected override void RegisterNetworkEvent()

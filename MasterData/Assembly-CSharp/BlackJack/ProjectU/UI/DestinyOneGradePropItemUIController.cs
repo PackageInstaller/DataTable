@@ -30,7 +30,7 @@ public class DestinyOneGradePropItemUIController : UIControllerBase
 	public void ShowProperty(ConfigDataPropertiesInfo _1, int _1, int _1, string _1, string _1)
 	{
 		gameObject.SetActiveSafely(_1: true);
-		string text = ((_1 != null) ? _1 : ConfigDataUtils._0024kGb(_1.NameStrKey));
+		string text = ((_1 != null) ? _1 : ConfigDataUtils._0024MGb(_1.NameStrKey));
 		string text2;
 		if (_1 != null)
 		{
@@ -38,7 +38,7 @@ public class DestinyOneGradePropItemUIController : UIControllerBase
 		}
 		else
 		{
-			text2 = ((_1 > 0) ? ConfigDataUtils._0024kGb(_1.NameStrKey) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotUnlocked));
+			text2 = ((_1 > 0) ? ConfigDataUtils._0024MGb(_1.NameStrKey) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked));
 		}
 		m_curItemText.text = text2;
 		m_nextItemText.text = text;

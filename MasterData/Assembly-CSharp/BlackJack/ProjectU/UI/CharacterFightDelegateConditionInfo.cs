@@ -14,6 +14,6 @@ public class CharacterFightDelegateConditionInfo : DelegateSingleParamBoolCondit
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024GfC() >= GetParam(0);
+		return _1._0024dJC() >= GetParam(0);
 	}
 }

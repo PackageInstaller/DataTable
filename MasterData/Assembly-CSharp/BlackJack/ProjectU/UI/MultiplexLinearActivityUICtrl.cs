@@ -82,7 +82,7 @@ public class MultiplexLinearActivityUICtrl : UIControllerBase
 			Debug.LogError("MultiplexLinearActivityUICtrl storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;
@@ -116,9 +116,9 @@ public class MultiplexLinearActivityUICtrl : UIControllerBase
 		if (activityInfo != null)
 		{
 			m_goTime.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtActivityTime.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024gCe().ToString(text);
-			m_txtActivityStoreTime.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024GCe().ToString(text);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtActivityTime.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
+			m_txtActivityStoreTime.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024SIe().ToString(text);
 		}
 		else
 		{

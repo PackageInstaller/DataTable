@@ -51,7 +51,7 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 	public void SetData(ControllerId _1, BattleSouShenCard _1, bool _1, bool _1, CardRecord _1 = null)
 	{
 		m_isHandCard = _1;
-		if (_1 || m_cardInstanceInfo == null || m_cardInstanceInfo.CardInstanceId != _1._0024NLA())
+		if (_1 || m_cardInstanceInfo == null || m_cardInstanceInfo.CardInstanceId != _1._0024sLA())
 		{
 			m_cardInstanceInfo = new BattleCardInstanceInfo(_1, _1, _1);
 		}
@@ -64,13 +64,13 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 		m_isHandCard = _1;
 		if (_1 || m_cardInstanceInfo == null || m_cardInstanceInfo.CardInstanceId != _1)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024YQC(_1, _1);
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(_1, _1);
 			if (battleSouShenCard == null)
 			{
 				Debug.LogError($"cardObj==null cardInstanceId:{_1}");
 				return;
 			}
-			m_cardInstanceInfo = new BattleCardInstanceInfo(_1, battleSouShenCard._0024MLA(), _1, _1);
+			m_cardInstanceInfo = new BattleCardInstanceInfo(_1, battleSouShenCard._0024rLA(), _1, _1);
 		}
 		m_internalUI.m_tipsButton.SetActiveSafely(_1: false);
 		RefreshUI();
@@ -110,7 +110,7 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 		if (CanDrag())
 		{
 			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleHandCardOnDrag, this, vector);
+			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleHandCardOnDrag, this, vector);
 		}
 	}
 
@@ -119,7 +119,7 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 		if (CanDrag())
 		{
 			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleHandCardDragBegin, this, vector);
+			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleHandCardDragBegin, this, vector);
 		}
 	}
 
@@ -128,7 +128,7 @@ public class BattleSouShenHandItemRootUI : UIControllerBase, IDragHandler, IEven
 		if (CanDrag())
 		{
 			Vector2 vector = BattleCardGameHelper.GetCurrentTouchPosition();
-			Singleton<EventManager>.Instance._0024SNb(EventID.SouShenBattleHandCardDragEnd, this, vector);
+			Singleton<EventManager>.Instance._0024wNb(EventID.SouShenBattleHandCardDragEnd, this, vector);
 		}
 	}
 

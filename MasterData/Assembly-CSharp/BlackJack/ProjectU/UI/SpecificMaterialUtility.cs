@@ -142,7 +142,7 @@ public class SpecificMaterialUtility
 		hashSet.AddRange(configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR);
 		foreach (int item in hashSet)
 		{
-			if (GameStaticVar.gamePlayer._0024MOd(item, ItemType.ItemType_Material) > 0)
+			if (GameStaticVar.gamePlayer._0024Qtd(item, ItemType.ItemType_Material) > 0)
 			{
 				return true;
 			}
@@ -163,7 +163,7 @@ public class SpecificMaterialUtility
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Material);
+			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
 			_1[i] = num;
 		}
 		return _1 > 0;
@@ -182,7 +182,7 @@ public class SpecificMaterialUtility
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Material);
+			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
 			_1[i] = num;
 		}
 		return _1 > 0;
@@ -201,7 +201,7 @@ public class SpecificMaterialUtility
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Material);
+			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
 			_1[i] = num;
 		}
 		return _1 > 0;
@@ -220,7 +220,7 @@ public class SpecificMaterialUtility
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Material);
+			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
 			_1[i] = num;
 		}
 		return _1 > 0;
@@ -239,7 +239,7 @@ public class SpecificMaterialUtility
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Material);
+			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
 			_1[i] = num;
 		}
 		return _1 > 0;
@@ -258,7 +258,7 @@ public class SpecificMaterialUtility
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Material);
+			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
 			_1[i] = num;
 		}
 		return _1 > 0;
@@ -277,7 +277,7 @@ public class SpecificMaterialUtility
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024MOd(num, ItemType.ItemType_Material);
+			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
 			_1[i] = num;
 		}
 		return _1 > 0;
@@ -324,7 +324,7 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		foreach (ItemInfo needItem in GameStaticVar.gamePlayer._0024ahD(_1)._0024sGd(_1, _1).NeedItems)
+		foreach (ItemInfo needItem in GameStaticVar.gamePlayer._0024qmD(_1)._0024Uld(_1, _1).NeedItems)
 		{
 			if (needItem.ItemId == num)
 			{
@@ -372,7 +372,7 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = GameStaticVar.gamePlayer._0024ahD(_1)._0024BFC(_1);
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = GameStaticVar.gamePlayer._0024qmD(_1)._0024yJC(_1);
 		foreach (ItemInfo item2 in (configDataInnerForceArcaneSkillInfo.Skill1 == _1) ? configDataInnerForceArcaneSkillInfo.SkillMaterials1 : configDataInnerForceArcaneSkillInfo.SkillMaterials2)
 		{
 			if (item2.ItemId == num)
@@ -397,7 +397,7 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		foreach (ItemInfo material in GameStaticVar.gamePlayer._0024ahD(_1)._0024fHd().Materials)
+		foreach (ItemInfo material in GameStaticVar.gamePlayer._0024qmD(_1)._0024Hmd().Materials)
 		{
 			if (material.ItemId == num)
 			{
@@ -505,7 +505,7 @@ public class SpecificMaterialUtility
 		foreach (KeyValuePair<int, ConfigDataItemTimeLimitInfo> item in ConfigDataLoader.Instance.GetAllConfigDataItemTimeLimitInfo())
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
-			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024MOd(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0 && item.Value.OvertimeDateTime < _2)
+			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0 && item.Value.OvertimeDateTime < _2)
 			{
 				num = item.Key;
 				_2 = item.Value.OvertimeDateTime;

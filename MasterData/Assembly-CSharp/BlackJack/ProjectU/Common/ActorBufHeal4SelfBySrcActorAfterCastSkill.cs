@@ -11,25 +11,25 @@ public class ActorBufHeal4SelfBySrcActorAfterCastSkill : ActorBufHeal4Self
 	{
 	}
 
-	public override bool _0024BgC()
+	public override bool _0024ykC()
 	{
 		return false;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		if (m_srcActorChar != null)
 		{
-			ActorSkillBase actorSkillBase = m_srcActorChar._0024ZeC(8051, this);
+			ActorSkillBase actorSkillBase = m_srcActorChar._0024VIC(8051, this);
 			Fix64 fix = (Formula.Fix64_10000 + new Fix64(m_confInfo.LevelPropertiesMulti * (m_level - 1))) / Formula.Fix64_10000;
-			actorSkillBase._0024jdA((int)(long)(new Fix64(_0024ihC()) * fix * _0024mhC()));
-			actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Attack, (int)(long)(new Fix64(_0024IhC()) * fix * _0024mhC()));
-			actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)(new Fix64(_0024jhC()) * fix * _0024mhC()));
-			actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, (int)(long)(new Fix64(_0024JhC()) * fix * _0024mhC()));
-			actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, (int)(long)(new Fix64(_0024khC()) * fix * _0024mhC()));
-			actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, (int)(long)(new Fix64(_0024KhC()) * fix * _0024mhC()));
-			actorSkillBase._0024KdA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, (int)(long)(new Fix64(_0024lhC()) * fix * _0024mhC()));
-			actorSkillBase._0024VoC(null, _0024nFC());
+			actorSkillBase._0024GdA((int)(long)(new Fix64(_0024ELC()) * fix * _0024ILC()));
+			actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Attack, (int)(long)(new Fix64(_0024fLC()) * fix * _0024ILC()));
+			actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_Spirit, (int)(long)(new Fix64(_0024FLC()) * fix * _0024ILC()));
+			actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, (int)(long)(new Fix64(_0024gLC()) * fix * _0024ILC()));
+			actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, (int)(long)(new Fix64(_0024GLC()) * fix * _0024ILC()));
+			actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, (int)(long)(new Fix64(_0024hLC()) * fix * _0024ILC()));
+			actorSkillBase._0024idA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, (int)(long)(new Fix64(_0024HLC()) * fix * _0024ILC()));
+			actorSkillBase._0024SSC(null, _0024JkC());
 		}
 	}
 }

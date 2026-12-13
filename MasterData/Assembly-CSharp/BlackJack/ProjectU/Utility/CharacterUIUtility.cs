@@ -31,7 +31,7 @@ public static class CharacterUIUtility
 		}
 		if ((bool)text)
 		{
-			text.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+			text.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		}
 	}
 
@@ -56,7 +56,7 @@ public static class CharacterUIUtility
 		}
 		if ((bool)text)
 		{
-			text.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+			text.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		}
 	}
 
@@ -101,7 +101,7 @@ public static class CharacterUIUtility
 	{
 		foreach (ItemInfo item in _1)
 		{
-			if (GameStaticVar.gamePlayer._0024nOd(item.ItemType, item.ItemId) < item.Count)
+			if (GameStaticVar.gamePlayer._0024rtd(item.ItemType, item.ItemId) < item.Count)
 			{
 				int count = item.Count;
 				ItemGetApproachUITask.StartUITask(item.ItemType, item.ItemId, _1, count);
@@ -156,16 +156,16 @@ public static class CharacterUIUtility
 
 	public static void SetSortText(Button _1, SoulFilterPanel_V2 _1)
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulArrangeTip9);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulArrangeTip9);
 		bool flag = false;
 		if (_1 != null)
 		{
 			text = _1.SortToggleName;
 			flag = _1.IsInFilter;
 		}
-		if (text.Equals(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulArrangeTip10)))
+		if (text.Equals(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulArrangeTip10)))
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulArrangeTip9);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulArrangeTip9);
 		}
 		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
 		if (component != null)

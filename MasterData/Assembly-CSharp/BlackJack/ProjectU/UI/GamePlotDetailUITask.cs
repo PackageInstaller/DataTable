@@ -165,7 +165,7 @@ public sealed class GamePlotDetailUITask(string _1) : UITask(typeof(GamePlotDeta
 		{
 			return;
 		}
-		if (configDataStorySumItemInfo.OpenCondition != null && configDataStorySumItemInfo.OpenCondition.Count > 0 && !GameStaticVar.gamePlayer._0024kkD(configDataStorySumItemInfo.OpenCondition, out var ))
+		if (configDataStorySumItemInfo.OpenCondition != null && configDataStorySumItemInfo.OpenCondition.Count > 0 && !GameStaticVar.gamePlayer._0024aPD(configDataStorySumItemInfo.OpenCondition, out var ))
 		{
 			switch ()
 			{

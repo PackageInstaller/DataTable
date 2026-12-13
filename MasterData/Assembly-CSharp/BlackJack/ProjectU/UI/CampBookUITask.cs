@@ -212,7 +212,7 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 				BottomBtnCb(GameFunctionType.GameFunctionType_ULRBox);
 			});
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -221,7 +221,7 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		{
 			m_bottomCtrl.EventGoToFunc -= OnBottomUIController_EventGoToFunc;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
 		base.ClearAllContextAndRes();
 	}
 

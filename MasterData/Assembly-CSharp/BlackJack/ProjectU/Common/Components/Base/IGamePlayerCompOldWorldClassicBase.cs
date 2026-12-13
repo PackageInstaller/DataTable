@@ -7,7 +7,7 @@ public interface IGamePlayerCompOldWorldClassicBase : IGamePlayerComp, IGamePlay
 {
 	event Action<GameFunctionType> EventOnWeeklyTreasureBoxGet;
 
-	bool _0024Oce(GameFunctionType _1);
+	bool _0024AIe(GameFunctionType _1);
 
-	void _0024pce(GameFunctionType _1);
+	void _0024bIe(GameFunctionType _1);
 }

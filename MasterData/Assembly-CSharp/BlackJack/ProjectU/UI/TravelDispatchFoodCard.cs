@@ -59,7 +59,7 @@ public class TravelDispatchFoodCard : UIControllerBase
 		m_foodCount = _1;
 		m_foodCountOriginal = _1;
 		m_foodIcon.sprite = AssetUtility.GetSprite(_1.ItemIcon);
-		m_txtName.SetTextSafely(ConfigDataUtils._0024kGb(_1.ItemNameStrKey));
+		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemNameStrKey));
 		m_txtNum.SetTextSafely(m_foodCount);
 		m_txtDesc.SetTextSafely(_1.GetLocDesc());
 		m_stateCtrl.SetToUIStateExtra((m_foodCountOriginal > 0) ? "Normal" : "Gray");

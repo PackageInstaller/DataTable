@@ -76,7 +76,7 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 			{
 				return m_selectHeroTreasures;
 			}
-			IEnumerable<KeyValuePair<int, int>> gameTreasureCards = m_playerContext.GamePlayer._0024OID(XuanYuanSwordTowerClimbData.Instance.TowerId).GetGameTreasureCards();
+			IEnumerable<KeyValuePair<int, int>> gameTreasureCards = m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetGameTreasureCards();
 			int charId = m_mainController.m_currentSelectHeroItemUIController.m_heroItemInfo.CharId;
 			foreach (KeyValuePair<int, int> item in gameTreasureCards)
 			{
@@ -270,7 +270,7 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		m_mainController.EventOnSkillItemClick += OnSkillItemClick;
 		m_mainController.m_skillDescUIControllder.EventOnClose += OnSKillDescBackBtnClick;
 		m_mainController.EventOnTreasureItemClick += OnTreasureItemClick;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnRegisterListener()
@@ -279,7 +279,7 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		m_mainController.EventOnSkillItemClick -= OnSkillItemClick;
 		m_mainController.m_skillDescUIControllder.EventOnClose -= OnSKillDescBackBtnClick;
 		m_mainController.EventOnTreasureItemClick -= OnTreasureItemClick;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -380,19 +380,19 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 
 	private void LoadInTowerActorData(RepeatedField<int> _1)
 	{
-		IEnumerable<int> deadCharIds = m_playerContext.GamePlayer._0024OID(XuanYuanSwordTowerClimbData.Instance.TowerId).GetDeadCharIds();
-		IEnumerable<int> formationCharIds = m_playerContext.GamePlayer._0024OID(XuanYuanSwordTowerClimbData.Instance.TowerId).GetFormationCharIds();
+		IEnumerable<int> deadCharIds = m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetDeadCharIds();
+		IEnumerable<int> formationCharIds = m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetFormationCharIds();
 		foreach (int item in _1)
 		{
 			if (formationCharIds.Contains(item))
 			{
 				if (!deadCharIds.Contains(item))
 				{
-					m_liveStaticActors.Add(m_playerContext.GamePlayer._0024OID(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
+					m_liveStaticActors.Add(m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
 				}
 				else
 				{
-					m_deadStaticActors.Add(m_playerContext.GamePlayer._0024OID(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
+					m_deadStaticActors.Add(m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
 				}
 			}
 		}
@@ -414,8 +414,8 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 	{
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024Lqd(XuanYuanSwordTowerClimbData.Instance.TowerId, item);
-			if (m_playerContext.GamePlayer._0024mqd(XuanYuanSwordTowerClimbData.Instance.TowerId, item))
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024PUd(XuanYuanSwordTowerClimbData.Instance.TowerId, item);
+			if (m_playerContext.GamePlayer._0024qUd(XuanYuanSwordTowerClimbData.Instance.TowerId, item))
 			{
 				m_heroItemInfos.Add(new XYSHeroInfo(staticActor, XuanYuanSwordTowerClimbData.Instance.TowerId));
 			}

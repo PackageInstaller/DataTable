@@ -58,11 +58,11 @@ public class XiYouGuardChallengeItemUIController : UIControllerBase
 	public void FillInfo(XiyouBossBattleInfo _1)
 	{
 		m_bossInfo = _1;
-		bool flag = GameStaticVar.gamePlayer._0024nZD(_1.Id);
+		bool flag = GameStaticVar.gamePlayer._0024kFe(_1.Id);
 		m_unlockState.SetToUIStateExtra(flag ? "Normal" : "Gray");
 		if (!flag)
 		{
-			TimeSpan timeSpan = ((GamePlayer)GameStaticVar.gamePlayer)._0024Jzd(_1.Id) - GameStaticVar.playerContext.GetCurrServerTime();
+			TimeSpan timeSpan = ((GamePlayer)GameStaticVar.gamePlayer)._0024heD(_1.Id) - GameStaticVar.playerContext.GetCurrServerTime();
 			string text = string.Format(StringTableId.StringTableId_XiYouBossChallengeUnlockTip.GetString(), Mathf.CeilToInt((float)timeSpan.TotalDays));
 			m_unlockTimeTip.SetTextSafely(text);
 		}

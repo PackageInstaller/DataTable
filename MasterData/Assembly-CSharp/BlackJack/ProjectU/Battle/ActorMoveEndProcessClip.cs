@@ -22,7 +22,7 @@ public class ActorMoveEndProcessClip : ProcessClip
 			End();
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024Jub("MoveEnd");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub("MoveEnd");
 		if (dramaSequenceAnimationWrap == null)
 		{
 			End();

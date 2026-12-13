@@ -74,7 +74,7 @@ public class ULRCollectMainSceneController : UIControllerBase
 			mCameraCtrl = new CampCamera(mCameraCtrlObj);
 			mCameraCtrl.Init();
 		}
-		if (m_boxInfo == null || m_boxInfo._0024QMb() == null)
+		if (m_boxInfo == null || m_boxInfo._0024uMb() == null)
 		{
 			Debug.LogError("in ULRCollectMainSceneController, get conf error !! " + ((m_boxInfo == null) ? "boxInfo is null" : " other info is nul"));
 		}
@@ -160,10 +160,10 @@ public class ULRCollectMainSceneController : UIControllerBase
 		for (int j = 0; j < list.Count; j++)
 		{
 			ULRCollectSlotSetting slotSetting2 = GetSlotSetting(list.get_Item(j), string.Empty);
-			string assetByType = ULRCollectUtils.GetAssetByType(list.get_Item(j), m_boxInfo._0024QMb());
+			string assetByType = ULRCollectUtils.GetAssetByType(list.get_Item(j), m_boxInfo._0024uMb());
 			if (!(slotSetting2 == null) && !string.IsNullOrEmpty(assetByType))
 			{
-				ULRCollectActorBase uLRCollectActorBase = ULRCollectActorBase.CreateActor(slotSetting2, assetByType, m_boxInfo._0024QMb(), m_boxInfo.BoxConf);
+				ULRCollectActorBase uLRCollectActorBase = ULRCollectActorBase.CreateActor(slotSetting2, assetByType, m_boxInfo._0024uMb(), m_boxInfo.BoxConf);
 				if (uLRCollectActorBase != null)
 				{
 					m_refineActors.Add(uLRCollectActorBase);

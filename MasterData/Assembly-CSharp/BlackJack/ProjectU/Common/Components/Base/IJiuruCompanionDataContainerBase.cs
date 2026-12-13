@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IJiuruCompanionDataContainerBase
 {
-	int _0024Bve();
+	int _0024VbE();
 
-	bool _0024cve(int _1);
+	bool _0024wbE(int _1);
 
-	bool _0024Cve(int _1);
+	bool _0024WbE(int _1);
 
-	void _0024dve(int _1, int _1, int _1, List<int> _1);
+	void _0024xbE(int _1, int _1, int _1, List<int> _1);
 
-	JiuruCompanionEnterInfo _0024Dve(int _1);
+	JiuruCompanionEnterInfo _0024XbE(int _1);
 
-	void _0024eve();
+	void _0024ybE();
 
-	void _0024Eve();
+	void _0024YbE();
 }

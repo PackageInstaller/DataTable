@@ -23,7 +23,7 @@ public class FengShenYanYiPlotUtil
 			}
 			return false;
 		}
-		if (!activityInfo._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -45,7 +45,7 @@ public class FengShenYanYiPlotUtil
 		{
 			return null;
 		}
-		int num = GetActivityInfo()._0024dCe();
+		int num = GetActivityInfo()._0024pIe();
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
 			if (item.Value.ActivityID == num)
@@ -98,7 +98,7 @@ public class FengShenYanYiPlotUtil
 		for (int i = 0; i < allUnrealSeaLevelInfos.Count; i++)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = allUnrealSeaLevelInfos.get_Item(i);
-			if (!GameStaticVar.gamePlayer._0024yTD(GetActivityInfo()._0024dCe(), configDataUnrealSeaLevelInfo.ID, out var _))
+			if (!GameStaticVar.gamePlayer._0024PzD(GetActivityInfo()._0024pIe(), configDataUnrealSeaLevelInfo.ID, out var _))
 			{
 				return allUnrealSeaLevelInfos.get_Item(i - 1).ID;
 			}
@@ -131,7 +131,7 @@ public class FengShenYanYiPlotUtil
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = allUnrealSeaInfos.get_Item(0);
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = GetUnrealSeaLevelInfo(configDataUnrealSeaInfo.ID);
 		bool flag = IsUnlockedSectionVisited(configDataUnrealSeaInfo.ID);
-		bool flag2 = GameStaticVar.gamePlayer._0024WTD(unrealSeaLevelInfo.ID);
+		bool flag2 = GameStaticVar.gamePlayer._0024ozD(unrealSeaLevelInfo.ID);
 		if (!flag)
 		{
 			return !flag2;

@@ -9,17 +9,17 @@ public class ActorBufSpecialShieldChange : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024nfC()._0024VMC(_0024Fs(), _0024gs());
+		m_owner._0024JJC()._0024srC(_0024fs(), _0024Fs());
 	}
 
-	protected bool _0024Fs()
+	protected bool _0024fs()
 	{
 		return m_confInfo.FuncParams.get_Item(0) == 1;
 	}
 
-	protected int _0024gs()
+	protected int _0024Fs()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

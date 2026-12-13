@@ -116,7 +116,7 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 		{
 			PlayUIProcess(m_mainUICtrl.CreateUIProcess());
 		}
-		HotSpringRoleInfo hotSpringRoleInfo = m_playerContext.GamePlayer._0024ZSd(m_roleID);
+		HotSpringRoleInfo hotSpringRoleInfo = m_playerContext.GamePlayer._0024eXd(m_roleID);
 		if (hotSpringRoleInfo == null)
 		{
 			hotSpringRoleInfo = new HotSpringRoleInfo
@@ -183,7 +183,7 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 				{
 					HotSpringGameUtil.UpdateRedPoint();
 					m_mainUICtrl.UpdateRedPoint();
-					Singleton<EventManager>.Instance._0024RNb(EventID.HotSpringGameRewardUpgrade);
+					Singleton<EventManager>.Instance._0024vNb(EventID.HotSpringGameRewardUpgrade);
 				});
 			}
 			else

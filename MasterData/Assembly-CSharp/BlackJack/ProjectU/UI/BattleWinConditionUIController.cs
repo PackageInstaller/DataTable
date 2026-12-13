@@ -30,10 +30,10 @@ public class BattleWinConditionUIController : UIControllerBase
 
 	public void ShowBattleCondition(Action _1)
 	{
-		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024SyC();
+		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024UCd();
 		if (battleCompReferee != null && m_winConditionUIController != null)
 		{
-			m_winConditionUIController.UpdateView(battleCompReferee._0024NVC());
+			m_winConditionUIController.UpdateView(battleCompReferee._0024Pad());
 		}
 		m_battleConditionStateController.SetActiveSafely(_1: true);
 		m_battleConditionStateController.SetToUIStateExtra("Show", _1: false, _1: true, delegate

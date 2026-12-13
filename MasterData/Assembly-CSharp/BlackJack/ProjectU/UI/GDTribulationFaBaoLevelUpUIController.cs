@@ -67,7 +67,7 @@ public class GDTribulationFaBaoLevelUpUIController : UIControllerBase
 
 	public void ShowUI(int _1, IFaBaoActor _1)
 	{
-		int num = _1._0024VjC();
+		int num = _1._0024sNC();
 		m_levelBeforeText.SetTextSafely(num - 1);
 		m_levelAfterText.SetTextSafely(num);
 		ShowProps(_1);
@@ -81,7 +81,7 @@ public class GDTribulationFaBaoLevelUpUIController : UIControllerBase
 		for (int i = 0; i < m_propIds.Length; i++)
 		{
 			PropertiesId propertiesId = m_propIds[i];
-			Fix64 fix = _1._0024ubC(propertiesId);
+			Fix64 fix = _1._0024qFC(propertiesId);
 			string propertyValueById = CharacterUtil.GetPropertyValueById((int)propertiesId, (int)(long)fix);
 			m_propValuesText[i].SetTextSafely(propertyValueById);
 		}

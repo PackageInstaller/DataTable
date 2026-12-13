@@ -10,7 +10,7 @@ public class ActionProcessBlockBar : ActionProcess
 		m_type = ProcessType.ProcessType_BlockBar;
 	}
 
-	public override bool _0024iBd()
+	public override bool _0024kgd()
 	{
 		return false;
 	}

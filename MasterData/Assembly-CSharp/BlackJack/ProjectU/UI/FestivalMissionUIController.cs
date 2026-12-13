@@ -116,7 +116,7 @@ public class FestivalMissionUIController : UIControllerBase
 			}
 			else
 			{
-				int num = m_goOnMissions.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024GBe() == _1);
+				int num = m_goOnMissions.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024SHe() == _1);
 				if (num != -1)
 				{
 					m_curMissionIndex = m_completeMission.Count + num;
@@ -161,13 +161,13 @@ public class FestivalMissionUIController : UIControllerBase
 
 	private void ShowBoxInfo()
 	{
-		if (!(GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SpringFestival) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase))
+		if (!(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase))
 		{
 			return;
 		}
-		int count = iLBSpringFestivalOperationalBase._0024Hde().Count;
-		int num = iLBSpringFestivalOperationalBase._0024ide();
-		bool flag = iLBSpringFestivalOperationalBase._0024Gde();
+		int count = iLBSpringFestivalOperationalBase._0024Tje().Count;
+		int num = iLBSpringFestivalOperationalBase._0024uje();
+		bool flag = iLBSpringFestivalOperationalBase._0024Sje();
 		m_wishPacketGroup.SetActiveSafely(!flag);
 		if (!flag)
 		{
@@ -188,12 +188,12 @@ public class FestivalMissionUIController : UIControllerBase
 			Debug.LogError("in ShowNoteInfo, curConf is null !");
 			return;
 		}
-		m_noteText.text = ConfigDataUtils._0024kGb(curMissionConf.MissionNoteStrKey);
-		m_descText.text = ConfigDataUtils._0024kGb(curMissionConf.DescStrKey);
-		m_upDescText.text = ConfigDataUtils._0024kGb(curMissionConf.BatchDesStrKey);
-		m_upTitleText.text = ConfigDataUtils._0024kGb(curMissionConf.TripodDesStrKey);
+		m_noteText.text = ConfigDataUtils._0024MGb(curMissionConf.MissionNoteStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(curMissionConf.DescStrKey);
+		m_upDescText.text = ConfigDataUtils._0024MGb(curMissionConf.BatchDesStrKey);
+		m_upTitleText.text = ConfigDataUtils._0024MGb(curMissionConf.TripodDesStrKey);
 		bool flag = IsCurComplete();
-		GameStaticVar.gamePlayer._0024URD(curMissionConf.ID);
+		GameStaticVar.gamePlayer._0024mxD(curMissionConf.ID);
 		int showCharId = curMissionConf.ShowCharId;
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(showCharId);
 		if (configDataCharacterShowInfo != null)
@@ -213,19 +213,19 @@ public class FestivalMissionUIController : UIControllerBase
 
 	protected void UpdateMissionItem(ILBGamePlayerProcessingMissionBase _1)
 	{
-		float num = (float)_1._0024FBe()._0024Pjb(0) * 1f;
-		float num2 = ((_1 != null) ? ((float)_1._0024HBe() * 1f) : num);
+		float num = (float)_1._0024RHe()._0024tjb(0) * 1f;
+		float num2 = ((_1 != null) ? ((float)_1._0024THe() * 1f) : num);
 		m_missionValueText.text = $"<size=32><color=#F19149FF>{num2}</color></size>/{num}";
-		m_missionTitleText.text = ConfigDataUtils._0024kGb(_1._0024FBe().TitleStrKey);
-		m_missionContentText.text = ConfigDataUtils._0024kGb(_1._0024FBe().DescStrKey);
+		m_missionTitleText.text = ConfigDataUtils._0024MGb(_1._0024RHe().TitleStrKey);
+		m_missionContentText.text = ConfigDataUtils._0024MGb(_1._0024RHe().DescStrKey);
 		m_itemsPool.Deactive();
 		int num3 = -1;
 		if (GameStaticVar.gamePlayer != null)
 		{
-			num3 = GameStaticVar.gamePlayer._0024bSD(_1._0024GBe());
-			if (GameStaticVar.gamePlayer._0024KeD())
+			num3 = GameStaticVar.gamePlayer._0024SXD(_1._0024SHe());
+			if (GameStaticVar.gamePlayer._0024jjD())
 			{
-				_ = _1._0024FBe().NoviceSpeedReward;
+				_ = _1._0024RHe().NoviceSpeedReward;
 			}
 		}
 		CommonLogicUtil.ConvertDropIdToBagItemBase(num3, out var _2);
@@ -239,7 +239,7 @@ public class FestivalMissionUIController : UIControllerBase
 			}
 			commonItemIconUIController.SetItemInfo(item);
 		}
-		bool flag = _1._0024hBe();
+		bool flag = _1._0024tHe();
 		CommonUIStateController component = m_getButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
@@ -259,7 +259,7 @@ public class FestivalMissionUIController : UIControllerBase
 		}
 		if (m_goOnMissions.Count > m_curMissionIndex - m_completeMission.Count)
 		{
-			return m_goOnMissions.get_Item(m_curMissionIndex - m_completeMission.Count)._0024GBe();
+			return m_goOnMissions.get_Item(m_curMissionIndex - m_completeMission.Count)._0024SHe();
 		}
 		return 0;
 	}

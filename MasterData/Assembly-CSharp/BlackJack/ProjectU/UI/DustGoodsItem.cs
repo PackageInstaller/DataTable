@@ -47,7 +47,7 @@ public class DustGoodsItem : UIControllerBase
 
 	public void Show(ConfigDataSelectTimesExchangeInfo _1, int _1)
 	{
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024svd(_1.ID);
+		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024caD(_1.ID);
 		m_txtChangeTimes.text = $"{num}/{_1.ExchangeTimes}";
 		m_txtValue.text = _1.NeedSelectTimes.ToString();
 		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.Reward, out var _2);

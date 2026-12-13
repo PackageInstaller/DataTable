@@ -38,35 +38,35 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		m_topDamageCompletedInfo = new AbysslChallengeLevelCompletedInfo();
 	}
 
-	public void _0024VPc(IAbysslChallengeLevelEnvBase _1)
+	public void _0024Quc(IAbysslChallengeLevelEnvBase _1)
 	{
 		m_envBase = _1;
-		int num = _0024OEE();
-		m_envBase._0024nbD("abysslchallenge level ={0} m_rewardTopStageIndex={1} m_topDamage={2} m_oldRankTopDamage ={3} m_currTopStageIndex={4}", _0024iEE(), m_rewardTopStageIndex, m_topDamage, m_rankTopDamage, num);
+		int num = _0024fmE();
+		m_envBase._0024LgD("abysslchallenge level ={0} m_rewardTopStageIndex={1} m_topDamage={2} m_oldRankTopDamage ={3} m_currTopStageIndex={4}", _0024YLE(), m_rewardTopStageIndex, m_topDamage, m_rankTopDamage, num);
 		if (num != m_rewardTopStageIndex)
 		{
-			m_envBase._0024NbD("abysslchallenge level ={0} currTopStageIndex and m_rewardTopStageIndex not match, currTopStageIndex={1} rewardTopStageIndex={2}", _0024iEE(), num, m_rewardTopStageIndex);
+			m_envBase._0024mgD("abysslchallenge level ={0} currTopStageIndex and m_rewardTopStageIndex not match, currTopStageIndex={1} rewardTopStageIndex={2}", _0024YLE(), num, m_rewardTopStageIndex);
 		}
 	}
 
-	public override bool _0024UEE(object _1)
+	public override bool _0024lmE(object _1)
 	{
 		ConfigDataAbysslChallengeLevelInfo configDataAbysslChallengeLevelInfo = _1 as ConfigDataAbysslChallengeLevelInfo;
 		m_levelId = configDataAbysslChallengeLevelInfo.ID;
 		return true;
 	}
 
-	public AbysslChallengeType _0024HEE()
+	public AbysslChallengeType _0024yLE()
 	{
-		return _0024rEE().ChallengeType;
+		return _0024HmE().ChallengeType;
 	}
 
-	public int _0024iEE()
+	public int _0024YLE()
 	{
 		return m_levelId;
 	}
 
-	public virtual bool _0024IEE()
+	public virtual bool _0024zLE()
 	{
 		if (ConfigDataAbysslChallengeInfo.Default.CurRankIndex == m_rankIndex)
 		{
@@ -94,21 +94,21 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		m_topDamageCompletedInfo.RankIndex = m_rankIndex;
 		m_topDamageCompletedInfo.CompletedCharSimpleInfos.Clear();
 		m_topDamageCompletedInfo.ReInforceSkills.Clear();
-		_0024grc();
+		_0024bVc();
 		return true;
 	}
 
-	public int _0024jEE()
+	public int _0024ZLE()
 	{
 		return m_rankTopDamage;
 	}
 
-	public int _0024JEE()
+	public int _0024amE()
 	{
 		return m_rankIndex;
 	}
 
-	public bool _0024kEE()
+	public bool _0024AmE()
 	{
 		if (m_topDamage == 0)
 		{
@@ -117,12 +117,12 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		return false;
 	}
 
-	public int _0024KEE()
+	public int _0024bmE()
 	{
 		return m_topDamage;
 	}
 
-	public int _0024LEE()
+	public int _0024cmE()
 	{
 		if (m_topDamage < m_rankTopDamage)
 		{
@@ -131,19 +131,19 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		return m_topDamage;
 	}
 
-	public AbysslChallengeLevelCompletedInfo _0024mEE()
+	public AbysslChallengeLevelCompletedInfo _0024CmE()
 	{
 		return m_topDamageCompletedInfo;
 	}
 
-	public int _0024lEE()
+	public int _0024BmE()
 	{
 		return m_oldTopDamage;
 	}
 
-	public virtual bool _0024vEE(int _1, IEnumerable<CharSimpleInfo> _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public virtual bool _0024LmE(int _1, IEnumerable<CharSimpleInfo> _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
 	{
-		if (_0024KEE() >= _1)
+		if (_0024bmE() >= _1)
 		{
 			return false;
 		}
@@ -162,15 +162,15 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		{
 			m_topDamageCompletedInfo.ReInforceSkills.AddRange(_1);
 		}
-		_0024grc();
+		_0024bVc();
 		return true;
 	}
 
-	private void _0024wPc(long _1)
+	private void _0024ruc(long _1)
 	{
 		if (m_version != _1)
 		{
-			m_envBase._0024nbD("ResetTopDamageInfo, levelId={0} version={1} newVersion={2}", _0024iEE(), m_version, _1);
+			m_envBase._0024LgD("ResetTopDamageInfo, levelId={0} version={1} newVersion={2}", _0024YLE(), m_version, _1);
 			m_topDamage = 0;
 			m_rewardTopStageIndex = -1;
 			if (m_topDamageCompletedInfo != null)
@@ -179,33 +179,33 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 				m_topDamageCompletedInfo.ReInforceSkills.Clear();
 			}
 			m_version = _1;
-			_0024grc();
+			_0024bVc();
 		}
 	}
 
-	public void _0024WPc(int _1)
+	public void _0024Ruc(int _1)
 	{
 		m_rewardTopStageIndex = _1;
-		_0024grc();
+		_0024bVc();
 	}
 
-	public void _0024xPc(int _1)
+	public void _0024suc(int _1)
 	{
 		m_topDamage = _1;
 		if (m_rankTopDamage > _1)
 		{
 			_1 = m_rankTopDamage;
 		}
-		m_rewardTopStageIndex = _0024qEE(_1);
+		m_rewardTopStageIndex = _0024GmE(_1);
 		if (m_topDamageCompletedInfo != null)
 		{
 			m_topDamageCompletedInfo.CompletedCharSimpleInfos.Clear();
 			m_topDamageCompletedInfo.ReInforceSkills.Clear();
 		}
-		_0024grc();
+		_0024bVc();
 	}
 
-	public IEnumerable<CharSimpleInfo> _0024MEE()
+	public IEnumerable<CharSimpleInfo> _0024dmE()
 	{
 		if (m_topDamageCompletedInfo == null)
 		{
@@ -214,7 +214,7 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		return m_topDamageCompletedInfo.CompletedCharSimpleInfos;
 	}
 
-	public IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024nEE()
+	public IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024DmE()
 	{
 		if (m_topDamageCompletedInfo == null || m_topDamageCompletedInfo.ReInforceSkills == null)
 		{
@@ -226,7 +226,7 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		}
 	}
 
-	public IEnumerable<CharSimpleInfo> _0024NEE(int _1)
+	public IEnumerable<CharSimpleInfo> _0024emE(int _1)
 	{
 		if (m_topDamageCompletedInfo == null)
 		{
@@ -239,7 +239,7 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		return EnumerableEmptyRefs.EmptyCharSimpleInfo;
 	}
 
-	public IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024oEE(int _1)
+	public IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024EmE(int _1)
 	{
 		if (m_topDamageCompletedInfo == null || !m_topDamageCompletedInfo.OldReInforceSkills.TryGetValue(_1, out var value) || value == null)
 		{
@@ -251,65 +251,65 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		}
 	}
 
-	public int _0024OEE()
+	public int _0024fmE()
 	{
-		int num = _0024KEE();
-		if (_0024jEE() > num)
+		int num = _0024bmE();
+		if (_0024ZLE() > num)
 		{
-			num = _0024jEE();
+			num = _0024ZLE();
 		}
-		return _0024qEE(num);
+		return _0024GmE(num);
 	}
 
-	public int _0024pEE()
+	public int _0024FmE()
 	{
 		return m_rewardTopStageIndex;
 	}
 
-	public ConfigDataAbysslChallengeDamageInfo _0024PEE()
+	public ConfigDataAbysslChallengeDamageInfo _0024gmE()
 	{
-		int index = _0024OEE();
+		int index = _0024fmE();
 		if (index < 0)
 		{
 			return null;
 		}
-		return _0024QEE().FirstOrDefault((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo) => configDataAbysslChallengeDamageInfo.StageIndex == index);
+		return _0024hmE().FirstOrDefault((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo) => configDataAbysslChallengeDamageInfo.StageIndex == index);
 	}
 
-	public int _0024qEE(int _1)
+	public int _0024GmE(int _1)
 	{
-		return _0024QEE().LastOrDefault((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo) => _1 >= configDataAbysslChallengeDamageInfo.StageDamage)?.StageIndex ?? (-1);
+		return _0024hmE().LastOrDefault((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo) => _1 >= configDataAbysslChallengeDamageInfo.StageDamage)?.StageIndex ?? (-1);
 	}
 
-	public IEnumerable<ConfigDataAbysslChallengeDamageInfo> _0024QEE()
+	public IEnumerable<ConfigDataAbysslChallengeDamageInfo> _0024hmE()
 	{
-		return _0024rEE().GetChallengeDamageInfos();
+		return _0024HmE().GetChallengeDamageInfos();
 	}
 
-	public ConfigDataAbysslChallengeLevelInfo _0024rEE()
+	public ConfigDataAbysslChallengeLevelInfo _0024HmE()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(_0024iEE());
+		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(_0024YLE());
 	}
 
-	public ConfigDataAbysslChallengeInfo _0024REE()
+	public ConfigDataAbysslChallengeInfo _0024imE()
 	{
 		return ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeInfo().FirstOrDefault().Value;
 	}
 
-	public IEnumerable<int> _0024sEE()
+	public IEnumerable<int> _0024ImE()
 	{
 		return m_affixIds;
 	}
 
-	public bool _0024SEE(out int _1)
+	public bool _0024jmE(out int _1)
 	{
 		_1 = 0;
-		if (_0024HEE() != AbysslChallengeType.AbysslChallengeType_Normal || _0024rEE().SweepEnergy < 0)
+		if (_0024yLE() != AbysslChallengeType.AbysslChallengeType_Normal || _0024HmE().SweepEnergy < 0)
 		{
 			_1 = 12301;
 			return false;
 		}
-		if (_0024OEE() < 0)
+		if (_0024fmE() < 0)
 		{
 			_1 = 12303;
 			return false;
@@ -317,26 +317,26 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		return true;
 	}
 
-	public bool _0024tEE()
+	public bool _0024JmE()
 	{
-		if (_0024HEE() == AbysslChallengeType.AbysslChallengeType_Hard && !m_isOpen)
+		if (_0024yLE() == AbysslChallengeType.AbysslChallengeType_Hard && !m_isOpen)
 		{
 			return false;
 		}
-		DateTime dateTime = m_envBase._0024bbD();
-		if (dateTime >= _0024TEE())
+		DateTime dateTime = m_envBase._0024ZFD();
+		if (dateTime >= _0024kmE())
 		{
-			return dateTime < _0024uEE();
+			return dateTime < _0024KmE();
 		}
 		return false;
 	}
 
-	public DateTime _0024TEE()
+	public DateTime _0024kmE()
 	{
-		if (_0024HEE() == AbysslChallengeType.AbysslChallengeType_Normal)
+		if (_0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal)
 		{
-			ConfigDataAbysslChallengeInfo configDataAbysslChallengeInfo = _0024REE();
-			AbysslLevelOpenInfo abysslLevelOpenInfo = configDataAbysslChallengeInfo.NormalOpenInfo.Find((AbysslLevelOpenInfo abysslLevelOpenInfo2) => abysslLevelOpenInfo2.LevelId == _0024iEE());
+			ConfigDataAbysslChallengeInfo configDataAbysslChallengeInfo = _0024imE();
+			AbysslLevelOpenInfo abysslLevelOpenInfo = configDataAbysslChallengeInfo.NormalOpenInfo.Find((AbysslLevelOpenInfo abysslLevelOpenInfo2) => abysslLevelOpenInfo2.LevelId == _0024YLE());
 			if (abysslLevelOpenInfo != null)
 			{
 				return configDataAbysslChallengeInfo.DT_StartTime.AddSeconds(abysslLevelOpenInfo.StartTime);
@@ -345,18 +345,18 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		return m_startTime;
 	}
 
-	public DateTime _0024uEE()
+	public DateTime _0024KmE()
 	{
-		if (_0024HEE() == AbysslChallengeType.AbysslChallengeType_Normal)
+		if (_0024yLE() == AbysslChallengeType.AbysslChallengeType_Normal)
 		{
-			return _0024REE().DT_Endime;
+			return _0024imE().DT_Endime;
 		}
 		return m_endTime;
 	}
 
-	public void _0024XPc(AbysslChallengeOpenLevelInfo _1)
+	public void _0024Suc(AbysslChallengeOpenLevelInfo _1)
 	{
-		if (_0024HEE() != AbysslChallengeType.AbysslChallengeType_Hard)
+		if (_0024yLE() != AbysslChallengeType.AbysslChallengeType_Hard)
 		{
 			return;
 		}
@@ -364,16 +364,16 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 		m_endTime = DateTime.MinValue;
 		m_affixIds.Clear();
 		m_isOpen = false;
-		ConfigDataAbysslChallengeInfo configDataAbysslChallengeInfo = _0024REE();
+		ConfigDataAbysslChallengeInfo configDataAbysslChallengeInfo = _0024imE();
 		if (_1 == null)
 		{
-			int num = configDataAbysslChallengeInfo.HardOpenList.FindIndex((int num4) => num4 == _0024iEE());
+			int num = configDataAbysslChallengeInfo.HardOpenList.FindIndex((int num4) => num4 == _0024YLE());
 			m_startTime = configDataAbysslChallengeInfo.DT_HardStartTime.AddDays(num * configDataAbysslChallengeInfo.HardOpenPeriond);
 			m_endTime = m_startTime.AddDays(configDataAbysslChallengeInfo.HardOpenPeriond);
 			return;
 		}
 		long ticks = _1.StartTime.Ticks;
-		if (_1.LevelId == _0024iEE())
+		if (_1.LevelId == _0024YLE())
 		{
 			m_isOpen = true;
 			m_startTime = _1.StartTime;
@@ -381,12 +381,12 @@ public abstract class AbysslChallengeLevelBase : LogicBaseDS, IAbysslChallengeLe
 			m_affixIds.AddRange(_1.AffixIds);
 			if (m_version != ticks)
 			{
-				_0024wPc(ticks);
+				_0024ruc(ticks);
 			}
 			return;
 		}
 		int num2 = configDataAbysslChallengeInfo.HardOpenList.FindIndex((int num4) => num4 == _1.LevelId);
-		int num3 = configDataAbysslChallengeInfo.HardOpenList.FindIndex((int num4) => num4 == _0024iEE()) - num2;
+		int num3 = configDataAbysslChallengeInfo.HardOpenList.FindIndex((int num4) => num4 == _0024YLE()) - num2;
 		if (num3 < 0)
 		{
 			num3 = configDataAbysslChallengeInfo.HardOpenList.Count + num3;

@@ -65,14 +65,14 @@ public class ArenaSweepUIController : UIControllerBase
 
 	public void UpdateInfo(ArenaPlayerInfo _1)
 	{
-		ArenaBattleReportInfo arenaBattleReportInfo = ArenaHelper._0024oDb();
+		ArenaBattleReportInfo arenaBattleReportInfo = ArenaHelper._0024PDb();
 		if (arenaBattleReportInfo != null)
 		{
 			m_nameText.text = arenaBattleReportInfo.DefenderInfo.Name;
 			m_levelText.text = arenaBattleReportInfo.DefenderInfo.Level.ToString();
-			int num = ArenaHelper._0024CDb(_1: true, arenaBattleReportInfo.Difficulty);
+			int num = ArenaHelper._0024eDb(_1: true, arenaBattleReportInfo.Difficulty);
 			m_integralValue.text = $"+{num}";
-			int num2 = ArenaHelper._0024cDb(arenaBattleReportInfo.IsAutoBattle, arenaBattleReportInfo.Difficulty);
+			int num2 = ArenaHelper._0024DDb(arenaBattleReportInfo.IsAutoBattle, arenaBattleReportInfo.Difficulty);
 			m_winPointValue.text = $"+{num2}";
 			UIUtility.SetPlayerHeadIcon(arenaBattleReportInfo.DefenderInfo.HeadIcon, m_charImage, m_rarityImage, m_headFrameDummy);
 			m_infoGroupUIState.SetToUIStateExtra("Normal");
@@ -87,8 +87,8 @@ public class ArenaSweepUIController : UIControllerBase
 			ReportInstanceId = 0uL;
 			m_sweepConfirmButtonUIState.SetToUIStateExtra("Grey");
 		}
-		int num3 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ArenaSweepDailyMaxCount);
-		int num4 = GameStaticVar.gamePlayer._0024OBD();
+		int num3 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaSweepDailyMaxCount);
+		int num4 = GameStaticVar.gamePlayer._0024nGD();
 		m_timeNumText.text = (num3 - num4).ToString();
 		m_mainUIState.SetActiveSafely(_1: true);
 		m_mainUIState.SetToUIStateExtra("Show");

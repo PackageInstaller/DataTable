@@ -43,7 +43,7 @@ public class FengShenSelectAssistUIController : UIControllerBase
 		private set
 		{
 			m_assistCharId = value;
-			m_tipTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTip1), (m_assistCharId > 0) ? "1/1" : "0/1");
+			m_tipTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip1), (m_assistCharId > 0) ? "1/1" : "0/1");
 		}
 	}
 
@@ -77,12 +77,12 @@ public class FengShenSelectAssistUIController : UIControllerBase
 			{
 				fengShenSelectAssistItemUIController.EventOnClick += SelectHero;
 			}
-			StaticActor staticActor = GameStaticVar.gamePlayer._0024FRd(assistListConfig.SelectList.get_Item(i), roundInfo.Round, roundInfo.TeamLevel) as StaticActor;
+			StaticActor staticActor = GameStaticVar.gamePlayer._0024Jwd(assistListConfig.SelectList.get_Item(i), roundInfo.Round, roundInfo.TeamLevel) as StaticActor;
 			fengShenSelectAssistItemUIController.SetHeroInfo(new CharacterShowInfo(staticActor, _1: true));
 			fengShenSelectAssistItemUIController.SelectHeroInfo(null);
 		}
 		m_heroPool.DeactiveFrom(assistListConfig.SelectList.Count);
-		m_titleTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTip2), UIUtility.GetSingleChineseNumber(roundInfo.Loop + 1));
+		m_titleTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip2), UIUtility.GetSingleChineseNumber(roundInfo.Loop + 1));
 	}
 
 	private void SelectHero(CharacterShowInfo _1)

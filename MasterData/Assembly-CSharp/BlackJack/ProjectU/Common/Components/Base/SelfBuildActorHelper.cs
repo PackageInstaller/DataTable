@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class SelfBuildActorHelper
 {
-	public static bool _0024ifc(IStaticActor _1, out int _1)
+	public static bool _0024HHc(IStaticActor _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 == null)
@@ -16,12 +16,12 @@ public class SelfBuildActorHelper
 			_1 = 13508;
 			return false;
 		}
-		if (_1._0024IbC() != Rarity.Rarity_SSR)
+		if (_1._0024EFC() != Rarity.Rarity_SSR)
 		{
 			_1 = 13539;
 			return false;
 		}
-		if (_1._0024fbC() < 60)
+		if (_1._0024bFC() < 60)
 		{
 			_1 = 13540;
 			return false;
@@ -32,7 +32,7 @@ public class SelfBuildActorHelper
 			{
 				continue;
 			}
-			int num = _1._0024thd(value);
+			int num = _1._0024VLd(value);
 			if (value == InnerPowerBranch.InnerPowerBranch_Main)
 			{
 				if (num < 10)
@@ -47,12 +47,12 @@ public class SelfBuildActorHelper
 				return false;
 			}
 		}
-		if (_1._0024vDC() < 60)
+		if (_1._0024QiC() < 60)
 		{
 			_1 = 13543;
 			return false;
 		}
-		foreach (CharacterEquipInfo item in _1._0024Bhd())
+		foreach (CharacterEquipInfo item in _1._0024eLd())
 		{
 			if (item.Section < 11)
 			{
@@ -60,7 +60,7 @@ public class SelfBuildActorHelper
 				return false;
 			}
 		}
-		if (_1._0024tgd() < 60)
+		if (_1._0024VKd() < 60)
 		{
 			_1 = 13545;
 			return false;
@@ -73,7 +73,7 @@ public class SelfBuildActorHelper
 		return true;
 	}
 
-	public static SBSectCustomizedActorInfo _0024Ifc(List<IStaticActor> _1)
+	public static SBSectCustomizedActorInfo _0024iHc(List<IStaticActor> _1)
 	{
 		if (_1 == null || _1.Count == 0)
 		{
@@ -86,11 +86,11 @@ public class SelfBuildActorHelper
 		bool _5 = false;
 		foreach (IStaticActor item in _1)
 		{
-			_0024jfc(item, sBSectCustomizedActorInfo, ref _2, ref _3);
-			_0024Jfc(item, sBSectCustomizedActorInfo, ref _5, ref _3);
-			_0024kfc(item, sBSectCustomizedActorInfo, ref _5, ref _3);
-			_0024Kfc(item, sBSectCustomizedActorInfo, ref _2, ref _3, ref _4);
-			_0024lfc(item, sBSectCustomizedActorInfo, ref _2, ref _3);
+			_0024IHc(item, sBSectCustomizedActorInfo, ref _2, ref _3);
+			_0024jHc(item, sBSectCustomizedActorInfo, ref _5, ref _3);
+			_0024JHc(item, sBSectCustomizedActorInfo, ref _5, ref _3);
+			_0024kHc(item, sBSectCustomizedActorInfo, ref _2, ref _3, ref _4);
+			_0024KHc(item, sBSectCustomizedActorInfo, ref _2, ref _3);
 			_3 = false;
 		}
 		if (_2)
@@ -98,7 +98,7 @@ public class SelfBuildActorHelper
 			int _6 = 2;
 			foreach (IStaticActor item2 in _1)
 			{
-				_0024Lfc(item2, sBSectCustomizedActorInfo, ref _6);
+				_0024lHc(item2, sBSectCustomizedActorInfo, ref _6);
 			}
 			sBSectCustomizedActorInfo.InnerArcaneSkills.Clear();
 			for (int i = 0; i < 3; i++)
@@ -106,35 +106,35 @@ public class SelfBuildActorHelper
 				sBSectCustomizedActorInfo.InnerArcaneSkills.Add(_6);
 			}
 		}
-		_0024mfc(sBSectCustomizedActorInfo);
+		_0024LHc(sBSectCustomizedActorInfo);
 		return sBSectCustomizedActorInfo;
 	}
 
-	protected static void _0024jfc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
+	protected static void _0024IHc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
 	{
-		int num = _1._0024fbC();
+		int num = _1._0024bFC();
 		if (_1 || _1.Level > num)
 		{
 			_1.Level = num;
 		}
-		int num2 = _1._0024FbC();
+		int num2 = _1._0024BFC();
 		if (_1 || _1.Star > num2)
 		{
 			_1.Star = num2;
 		}
-		int num3 = _1._0024thd(InnerPowerBranch.InnerPowerBranch_Main);
+		int num3 = _1._0024VLd(InnerPowerBranch.InnerPowerBranch_Main);
 		if (_1 || _1.InnerMainLevel > num3)
 		{
 			_1.InnerMainLevel = num3;
 		}
-		int num4 = _1._0024vDC();
+		int num4 = _1._0024QiC();
 		if (_1 || _1.WeaponLevel > num4)
 		{
 			_1.WeaponLevel = num4;
 		}
 		int num5 = 0;
 		int num6 = 0;
-		foreach (CharacterEquipInfo item in _1._0024Bhd())
+		foreach (CharacterEquipInfo item in _1._0024eLd())
 		{
 			num5 += item.Section;
 			num6++;
@@ -144,7 +144,7 @@ public class SelfBuildActorHelper
 		{
 			_1.EquipSectionLevel = num5;
 		}
-		int num7 = _1._0024tgd();
+		int num7 = _1._0024VKd();
 		if (_1 || _1.StargazingLevel > num7)
 		{
 			_1.StargazingLevel = num7;
@@ -154,25 +154,25 @@ public class SelfBuildActorHelper
 		{
 			_1.WeaponGradeLevel = weaponCurGrade;
 		}
-		int point = _1._0024yhd().Point;
+		int point = _1._0024Amd().Point;
 		if (_1 || _1.InnerForcePoint > point)
 		{
 			_1.InnerForcePoint = point;
 		}
-		int num8 = _1._0024FJC();
+		int num8 = _1._0024coC();
 		if (_1 || _1.DivineWeaponLevel > num8)
 		{
 			_1.DivineWeaponLevel = num8;
 		}
 	}
 
-	protected static void _0024Jfc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
+	protected static void _0024jHc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
 	{
 		if (_1)
 		{
 			return;
 		}
-		CharacterDivineWeaponInfo characterDivineWeaponInfo = _1._0024VGd();
+		CharacterDivineWeaponInfo characterDivineWeaponInfo = _1._0024yld();
 		if (characterDivineWeaponInfo != null && _1.GetWeaponCurGrade() == 4)
 		{
 			foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<CharacterDivineWeaponEnhanceUnitInfo>> item in characterDivineWeaponInfo.GroupTypeUnitInfosDict)
@@ -207,7 +207,7 @@ public class SelfBuildActorHelper
 		_1.DivineWeapon.Clear();
 	}
 
-	protected static void _0024kfc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
+	protected static void _0024JHc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
 	{
 		if (_1)
 		{
@@ -217,14 +217,14 @@ public class SelfBuildActorHelper
 			}
 			return;
 		}
-		_1._0024FJC();
-		if (_1._0024VGd() == null)
+		_1._0024coC();
+		if (_1._0024yld() == null)
 		{
 			return;
 		}
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		List<int> list = new List<int>();
-		foreach (KeyValuePair<int, int> item in _1._0024hkC())
+		foreach (KeyValuePair<int, int> item in _1._0024DOC())
 		{
 			int value = 0;
 			int value2 = item.Value;
@@ -250,15 +250,15 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024Kfc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1, ref bool _1)
+	protected static void _0024kHc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1, ref bool _1)
 	{
 		if (_1)
 		{
 			return;
 		}
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1._0024QeC());
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1._0024MIC());
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = null;
-		CharacterInnerForceInfo characterInnerForceInfo = _1._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = _1._0024Amd();
 		if (configDataInnerForceCharacterInfo != null && characterInnerForceInfo != null && characterInnerForceInfo.TotalProperties.Count != 0 && (configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId)) != null)
 		{
 			foreach (CommonPropertyInfo totalProperty in configDataInnerForceRefinedTemplateInfo.TotalProperties)
@@ -292,9 +292,9 @@ public class SelfBuildActorHelper
 		_1.InnerForceRefined.Clear();
 	}
 
-	protected static void _0024lfc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
+	protected static void _0024KHc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref bool _1, ref bool _1)
 	{
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(num);
 		if (configDataInnerForceCharacterInfo != null)
 		{
@@ -326,9 +326,9 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024Lfc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref int _1)
+	protected static void _0024lHc(IStaticActor _1, SBSectCustomizedActorInfo _1, ref int _1)
 	{
-		int num = _1._0024QeC();
+		int num = _1._0024MIC();
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(num);
 		List<int> list = new List<int>();
 		list.AddRange(_1.GetInnerForceArcaneSkills(_1: true));
@@ -344,7 +344,7 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024mfc(SBSectCustomizedActorInfo _1)
+	protected static void _0024LHc(SBSectCustomizedActorInfo _1)
 	{
 		if (_1.Level < 60)
 		{
@@ -380,21 +380,21 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	public static IStaticActor _0024Mfc(IStaticActor _1, SBSectShiTuType _1, SBSectCustomizedActorInfo _1, SBSectCharacterInfo _1, Func<long, SoulItemInfo> _1, Func<long, InstanceBagItem> _1)
+	public static IStaticActor _0024mHc(IStaticActor _1, SBSectShiTuType _1, SBSectCustomizedActorInfo _1, SBSectCharacterInfo _1, Func<long, SoulItemInfo> _1, Func<long, InstanceBagItem> _1)
 	{
 		if (_1 == null || _1 == null || _1 == null || _1 == null)
 		{
 			return null;
 		}
-		CharInstanceInfo charInstanceInfo = _1._0024oGD();
-		_0024Nfc(charInstanceInfo, _1, _1);
+		CharInstanceInfo charInstanceInfo = _1._0024MLD();
+		_0024nHc(charInstanceInfo, _1, _1);
 		if (_1 != null)
 		{
-			_0024sfc(charInstanceInfo, _1, _1, _1);
+			_0024RHc(charInstanceInfo, _1, _1, _1);
 		}
-		CharacterInfo characterInfo = CharacterInfo._0024Kgb(charInstanceInfo);
+		CharacterInfo characterInfo = CharacterInfo._0024ngb(charInstanceInfo);
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(charInstanceInfo.m_charId).Weapon.DivineWeaponInfo;
-		if (divineWeaponInfo != null && _1._0024clb())
+		if (divineWeaponInfo != null && _1._0024Flb())
 		{
 			foreach (int achievement in divineWeaponInfo.Achievements)
 			{
@@ -411,39 +411,39 @@ public class SelfBuildActorHelper
 		{
 			dictionary.set_Item(equip.m_equipType, equip.m_scrollInfo);
 		}
-		return StaticActor.Builder._0024vnB(soulItemInfos, dictionary, characterInfo, null, StaticActorSourceFromType.SelfBuildSect);
+		return StaticActor.Builder._0024qoB(soulItemInfos, dictionary, characterInfo, null, StaticActorSourceFromType.SelfBuildSect);
 	}
 
-	public static IStaticActor _0024nfc(IStaticActor _1, SBSectCharacterInfo _1, Func<long, SoulItemInfo> _1, Func<long, InstanceBagItem> _1)
+	public static IStaticActor _0024MHc(IStaticActor _1, SBSectCharacterInfo _1, Func<long, SoulItemInfo> _1, Func<long, InstanceBagItem> _1)
 	{
 		if (_1 == null || _1 == null || _1 == null || _1 == null)
 		{
 			return null;
 		}
-		CharInstanceInfo charInstanceInfo = _1._0024oGD();
-		_0024sfc(charInstanceInfo, _1, _1, _1);
-		return StaticActor.Builder._0024UnB(charInstanceInfo, null, StaticActorSourceFromType.SelfBuildSect);
+		CharInstanceInfo charInstanceInfo = _1._0024MLD();
+		_0024RHc(charInstanceInfo, _1, _1, _1);
+		return StaticActor.Builder._0024PoB(charInstanceInfo, null, StaticActorSourceFromType.SelfBuildSect);
 	}
 
-	public static void _0024Nfc(CharInstanceInfo _1, SBSectCustomizedActorInfo _1, SBSectShiTuType _1)
+	public static void _0024nHc(CharInstanceInfo _1, SBSectCustomizedActorInfo _1, SBSectShiTuType _1)
 	{
 		if (_1 != null && _1 != null)
 		{
 			int charId = _1.m_charId;
-			_0024ofc(_1, _1, _1);
-			_0024Ofc(charId, _1, _1);
-			_0024pfc(charId, _1, _1);
-			_0024Pfc(charId, _1, _1);
-			_0024qfc(charId, _1, _1);
-			_0024Qfc(charId, _1, _1);
-			_0024rfc(charId, _1, _1);
-			_0024Rfc(charId, _1, _1);
+			_0024NHc(_1, _1, _1);
+			_0024oHc(charId, _1, _1);
+			_0024OHc(charId, _1, _1);
+			_0024pHc(charId, _1, _1);
+			_0024PHc(charId, _1, _1);
+			_0024qHc(charId, _1, _1);
+			_0024QHc(charId, _1, _1);
+			_0024rHc(charId, _1, _1);
 			_1.m_selectedPassiveSkillIds.Clear();
 			_1.m_selectedSkillIds.Clear();
 		}
 	}
 
-	protected static void _0024ofc(CharInstanceInfo _1, SBSectCustomizedActorInfo _1, SBSectShiTuType _1)
+	protected static void _0024NHc(CharInstanceInfo _1, SBSectCustomizedActorInfo _1, SBSectShiTuType _1)
 	{
 		if (_1.m_level < _1.Level)
 		{
@@ -455,7 +455,7 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024Ofc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
+	protected static void _0024oHc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
 	{
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
 		if (configDataInnerPowerInfo == null)
@@ -489,7 +489,7 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024pfc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
+	protected static void _0024OHc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
 	{
 		ConfigDataCharacterBaseInfo charConf = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
 		int num = ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv;
@@ -529,7 +529,7 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024Pfc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
+	protected static void _0024pHc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
 	{
 		int num = 0;
 		foreach (CharacterStargazingStepInfo stargazingInfo in _1.m_stargazingInfos)
@@ -585,7 +585,7 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024qfc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
+	protected static void _0024PHc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
 	{
 		if (_1.DivineWeapon.Count == 0)
 		{
@@ -671,10 +671,10 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024Qfc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
+	protected static void _0024qHc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
 	{
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).Weapon.DivineWeaponInfo;
-		if (divineWeaponInfo == null || !_1._0024Dlb())
+		if (divineWeaponInfo == null || !_1._0024hlb())
 		{
 			return;
 		}
@@ -727,11 +727,11 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024rfc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
+	protected static void _0024QHc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
 	{
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = null;
-		if (configDataInnerForceCharacterInfo == null || !_1._0024Clb() || (configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId)) == null)
+		if (configDataInnerForceCharacterInfo == null || !_1._0024glb() || (configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId)) == null)
 		{
 			return;
 		}
@@ -784,10 +784,10 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	protected static void _0024Rfc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
+	protected static void _0024rHc(int _1, CharInstanceInfo _1, SBSectCustomizedActorInfo _1)
 	{
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
-		if (configDataInnerForceCharacterInfo == null || configDataInnerForceCharacterInfo.ArcaneSkills.Count <= 0 || !_1._0024dlb())
+		if (configDataInnerForceCharacterInfo == null || configDataInnerForceCharacterInfo.ArcaneSkills.Count <= 0 || !_1._0024Glb())
 		{
 			return;
 		}
@@ -865,7 +865,7 @@ public class SelfBuildActorHelper
 		}
 	}
 
-	public static void _0024sfc(CharInstanceInfo _1, SBSectCharacterInfo _1, Func<long, SoulItemInfo> _1, Func<long, InstanceBagItem> _1)
+	public static void _0024RHc(CharInstanceInfo _1, SBSectCharacterInfo _1, Func<long, SoulItemInfo> _1, Func<long, InstanceBagItem> _1)
 	{
 		if (_1 == null || _1 == null || _1.GetCharacterId() != _1.CharId || _1 == null || _1 == null)
 		{

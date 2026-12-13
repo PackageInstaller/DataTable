@@ -62,8 +62,8 @@ public sealed class FlopGameChooseUIController : UIControllerBase
 		ConfigDataTearlessGateChooseEventInfo configDataTearlessGateChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventInfo(m_eventConf.Param1);
 		if (configDataTearlessGateChooseEventInfo != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024kGb(configDataTearlessGateChooseEventInfo.NameStrKey);
-			BagUtilty.SetContentTxt(m_text, ConfigDataUtils._0024kGb(configDataTearlessGateChooseEventInfo.DescStrKey));
+			m_titleText.text = ConfigDataUtils._0024MGb(configDataTearlessGateChooseEventInfo.NameStrKey);
+			BagUtilty.SetContentTxt(m_text, ConfigDataUtils._0024MGb(configDataTearlessGateChooseEventInfo.DescStrKey));
 			UpdateSingleBtn(m_button1, configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(0));
 			UpdateSingleBtn(m_button2, (configDataTearlessGateChooseEventInfo.ChooseEffectList.Count > 1) ? configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(1) : 0);
 			UpdateSingleBtn(m_button3, (configDataTearlessGateChooseEventInfo.ChooseEffectList.Count > 2) ? configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(2) : 0);
@@ -82,7 +82,7 @@ public sealed class FlopGameChooseUIController : UIControllerBase
 		UnderscoreLinkText underscoreLinkText = UIUtility.FindChildComponent<UnderscoreLinkText>(_1.gameObject, "Text");
 		underscoreLinkText.OnLinkClick.RemoveAllListeners();
 		underscoreLinkText.OnLinkClick.AddListener(OnContentEmojiLinkTextClick);
-		BagUtilty.SetContentTxt(underscoreLinkText, ConfigDataUtils._0024kGb(configDataTearlessGateChooseEventEffectInfo.DescStrKey));
+		BagUtilty.SetContentTxt(underscoreLinkText, ConfigDataUtils._0024MGb(configDataTearlessGateChooseEventEffectInfo.DescStrKey));
 	}
 
 	private void OnContentEmojiLinkTextClick(string _1, string _1)

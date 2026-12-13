@@ -12,7 +12,7 @@ public static class ConfigDataVoucherInfoReflection
 
 	static ConfigDataVoucherInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChtDb25maWdEYXRhVm91Y2hlckluZm8ucHJvdG8SFEJsYWNrSmFjay5Db25m\n            aWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5l\n            LnByb3RvIkIKFUNvbmZpZ0RhdGFWb3VjaGVySW5mbxIKCgJJRBgCIAEoBRIN\n            CgVTREtJRBgDIAEoCRIOCgZBbW91bnQYBCABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChtDb25maWdEYXRhVm91Y2hlckluZm8ucHJvdG8SFEJsYWNrSmFjay5Db25m\r\n            aWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5l\r\n            LnByb3RvIkIKFUNvbmZpZ0RhdGFWb3VjaGVySW5mbxIKCgJJRBgCIAEoBRIN\r\n            CgVTREtJRBgDIAEoCRIOCgZBbW91bnQYBCABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

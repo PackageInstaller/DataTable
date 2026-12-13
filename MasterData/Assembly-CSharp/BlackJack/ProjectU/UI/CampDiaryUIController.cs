@@ -297,7 +297,7 @@ public sealed class CampDiaryUIController : UIControllerBase
 		foreach (ConfigDataWayPointChapterInfo item in list)
 		{
 			bool  = false;
-			m_playerContext.GamePlayer._0024DGD(item.ID);
+			m_playerContext.GamePlayer._0024cLD(item.ID);
 			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(item.WorldMapID);
 			if (configDataWorldMapInfo != null && WorldMapUtil.IsWorldMapByType(configDataWorldMapInfo.Type) && !item.IsHideInCampDiary)
 			{
@@ -316,8 +316,8 @@ public sealed class CampDiaryUIController : UIControllerBase
 	public static int SortOperationInCamp(ConfigDataWayPointChapterInfo _1, ConfigDataWayPointChapterInfo _1)
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = obj.GamePlayer._0024DGD(_1.ID);
-		bool flag2 = obj.GamePlayer._0024DGD(_1.ID);
+		bool flag = obj.GamePlayer._0024cLD(_1.ID);
+		bool flag2 = obj.GamePlayer._0024cLD(_1.ID);
 		if (flag != flag2)
 		{
 			return flag2.CompareTo(flag);

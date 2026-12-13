@@ -66,7 +66,7 @@ public static class QuShuiLiuShangUIHelper
 
 	public static bool IsActivityOpen(bool _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
 		if (iLBOperationalActivityBase == null)
 		{
 			if (_1)
@@ -75,9 +75,9 @@ public static class QuShuiLiuShangUIHelper
 			}
 			return false;
 		}
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
-		DateTime dateTime2 = iLBOperationalActivityBase._0024FCe();
-		DateTime dateTime3 = iLBOperationalActivityBase._0024gCe();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+		DateTime dateTime2 = iLBOperationalActivityBase._0024RIe();
+		DateTime dateTime3 = iLBOperationalActivityBase._0024sIe();
 		if (dateTime < dateTime2)
 		{
 			if (_1)
@@ -108,8 +108,8 @@ public static class QuShuiLiuShangUIHelper
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		DateTime dateTime = _1._0024FCe();
-		DateTime dateTime2 = _1._0024gCe();
+		DateTime dateTime = _1._0024RIe();
+		DateTime dateTime2 = _1._0024sIe();
 		if (currServerTime < dateTime)
 		{
 			if (_1)
@@ -135,7 +135,7 @@ public static class QuShuiLiuShangUIHelper
 		{
 			return Enumerable.Empty<ConfigDataMissionInfo>();
 		}
-		int activityId = _1._0024dCe();
+		int activityId = _1._0024pIe();
 		return from configDataMissionInfo in ConfigDataLoader.Instance.GetAllConfigDataMissionInfo().Values
 			where configDataMissionInfo.RelatedActivityId == activityId && configDataMissionInfo.MissionType == MissionType.MissionType_QuShuiLiuShang && configDataMissionInfo.CompleteCondList.IsIndexValid(0) && configDataMissionInfo.CompleteCondList.get_Item(0).CondType == MissionCompleteCondType.MissionCompleteCondType_ActivityActiveValue && configDataMissionInfo.CompleteCondList.get_Item(0).P1 == activityId
 			orderby configDataMissionInfo.CompleteCondList.get_Item(0).P2
@@ -194,7 +194,7 @@ public static class QuShuiLiuShangUIHelper
 	{
 		foreach (int delegateMissionActivityId in ConfigDataLoader.Instance.GetDelegateMissionActivityIds())
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(delegateMissionActivityId);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(delegateMissionActivityId);
 			if (iLBOperationalActivityBase != null)
 			{
 				return iLBOperationalActivityBase;
@@ -235,16 +235,16 @@ public static class QuShuiLiuShangUIHelper
 	public static bool HasQuShuiCupRewardCanGet()
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(currServerTime))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(currServerTime))
 		{
 			return false;
 		}
 		foreach (ConfigDataMissionInfo showQuShuiLiuShangCfg in GetShowQuShuiLiuShangCfgs(iLBOperationalActivityBase))
 		{
 			int iD = showQuShuiLiuShangCfg.ID;
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(iD);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(iD);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return true;
 			}
@@ -254,12 +254,12 @@ public static class QuShuiLiuShangUIHelper
 
 	public static bool CanPlayLaoMao()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_PinBallMachine);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_PinBallMachine);
 		if (iLBOperationalActivityBase == null)
 		{
 			return false;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024ECe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
 		if (configDataOperationalActivityInfo == null || !configDataOperationalActivityInfo.OperationalActivityParms.IsIndexValid(0))
 		{
 			return false;
@@ -294,33 +294,33 @@ public static class QuShuiLiuShangUIHelper
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase iLBOperationalActivityBase = ((_1 != OperationalActivityType.OperationalActivityType_Delegate) ? GameStaticVar.gamePlayer._0024FTD(_1) : GetShanHeYiDongActivity());
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(currServerTime))
+		ILBOperationalActivityBase iLBOperationalActivityBase = ((_1 != OperationalActivityType.OperationalActivityType_Delegate) ? GameStaticVar.gamePlayer._0024xYD(_1) : GetShanHeYiDongActivity());
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(currServerTime))
 		{
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
+		ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_QuShuiLiuShang);
 		if (iLBOperationalActivityBase2 == null)
 		{
 			return false;
 		}
-		int entryMissionIdByQuShuiLiuShangActivity = GetEntryMissionIdByQuShuiLiuShangActivity(iLBOperationalActivityBase2._0024dCe(), _1);
+		int entryMissionIdByQuShuiLiuShangActivity = GetEntryMissionIdByQuShuiLiuShangActivity(iLBOperationalActivityBase2._0024pIe(), _1);
 		if (entryMissionIdByQuShuiLiuShangActivity == 0)
 		{
 			return false;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(entryMissionIdByQuShuiLiuShangActivity);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(entryMissionIdByQuShuiLiuShangActivity);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(entryMissionIdByQuShuiLiuShangActivity);
 		if (configDataMissionInfo == null)
 		{
 			return false;
 		}
-		bool flag = iLBGamePlayerProcessingMissionBase?._0024hBe() ?? false;
+		bool flag = iLBGamePlayerProcessingMissionBase?._0024tHe() ?? false;
 		if (flag & _1)
 		{
 			return true;
 		}
-		bool flag2 = GameStaticVar.gamePlayer._0024ZRD(entryMissionIdByQuShuiLiuShangActivity);
+		bool flag2 = GameStaticVar.gamePlayer._0024rxD(entryMissionIdByQuShuiLiuShangActivity);
 		if (!flag && !flag2)
 		{
 			if (_1 != OperationalActivityType.OperationalActivityType_PinBallMachine)
@@ -347,7 +347,7 @@ public static class QuShuiLiuShangUIHelper
 	public static string GetTips1(int _1)
 	{
 		string singleChineseNumber = UIUtility.GetSingleChineseNumber(_1);
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_QuShuiLiuShang1), singleChineseNumber);
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_QuShuiLiuShang1), singleChineseNumber);
 	}
 
 	public static void ShowTips1(int _1)
@@ -357,7 +357,7 @@ public static class QuShuiLiuShangUIHelper
 
 	public static void ShowTips2(int _1)
 	{
-		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_QuShuiLiuShang2), _1));
+		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_QuShuiLiuShang2), _1));
 	}
 
 	public static void Log(string _1, bool _1 = false)

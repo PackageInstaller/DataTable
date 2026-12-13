@@ -11,10 +11,10 @@ public sealed class FengShenDataSection : FengShenDataSectionBase, IClientDataSe
 	{
 		ClearInitedData();
 		FengShenDataSectionNtf fengShenDataSectionNtf = _1 as FengShenDataSectionNtf;
-		_0024jcb((ushort)fengShenDataSectionNtf.Version, (ushort)fengShenDataSectionNtf.Version);
+		_0024Kcb((ushort)fengShenDataSectionNtf.Version, (ushort)fengShenDataSectionNtf.Version);
 		if (fengShenDataSectionNtf.RoundInfo != null)
 		{
-			RoundInfo = PBTransformer._0024Uzb(fengShenDataSectionNtf.RoundInfo);
+			RoundInfo = PBTransformer._0024aZb(fengShenDataSectionNtf.RoundInfo);
 		}
 		foreach (KeyValuePair<int, int> item in fengShenDataSectionNtf.ChiefFinishedRound)
 		{

@@ -14,60 +14,60 @@ public class ActorBufSyncHpBySelf : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024sT(), _0024ST(), _0024tT());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024RT(), _0024sT(), _0024ST());
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = 0;
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		if (_0024RT() == 0)
+		if (_0024rT() == 0)
 		{
 			num = m_owner.GetHpPercent();
-			list.AddRange(_0024nFC());
+			list.AddRange(_0024JkC());
 		}
 		else
 		{
-			num = _0024nFC().First().GetHpPercent();
+			num = _0024JkC().First().GetHpPercent();
 			list.Add(m_owner);
 		}
-		this._0024FU(new Fix64(num), list, _1: false);
+		this._0024fU(new Fix64(num), list, _1: false);
 	}
 
-	private int _0024RT()
+	private int _0024rT()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024sT()
+	private int _0024RT()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024ST()
+	private int _0024sT()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private int _0024tT()
+	private int _0024ST()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

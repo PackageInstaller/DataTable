@@ -10,7 +10,7 @@ public class GuildOperationalActivityDataSection : GuildOperationalActivityDataS
 	{
 		ClearInitedData();
 		ProGuildOperationalActivityDSInfo proGuildOperationalActivityDSInfo = _1 as ProGuildOperationalActivityDSInfo;
-		_0024jcb((ushort)proGuildOperationalActivityDSInfo.Version, (ushort)proGuildOperationalActivityDSInfo.Version);
-		m_guildConveneOperationalActivityInfo = PBTransformer._0024NAB(proGuildOperationalActivityDSInfo.GuildConveneInfo);
+		_0024Kcb((ushort)proGuildOperationalActivityDSInfo.Version, (ushort)proGuildOperationalActivityDSInfo.Version);
+		m_guildConveneOperationalActivityInfo = PBTransformer._0024tAB(proGuildOperationalActivityDSInfo.GuildConveneInfo);
 	}
 }

@@ -7,52 +7,52 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaMatchingInfo
 {
 	[CompilerGenerated]
-	private string _0024MlA;
+	private string _0024xLA;
 
 	[CompilerGenerated]
-	private int _0024nlA;
+	private int _0024XLA;
 
 	[CompilerGenerated]
-	private int _0024NlA;
+	private int _0024yLA;
 
 	[CompilerGenerated]
-	private int _0024olA;
+	private int _0024YLA;
 
 	[CompilerGenerated]
-	private int _0024OlA;
+	private int _0024zLA;
 
 	[CompilerGenerated]
-	private int _0024plA;
+	private int _0024ZLA;
 
 	[CompilerGenerated]
-	private int _0024PlA;
+	private int _0024amA;
 
 	[CompilerGenerated]
-	private int _0024qlA;
+	private int _0024AmA;
 
 	[CompilerGenerated]
-	private DateTime _0024QlA;
+	private DateTime _0024bmA;
 
 	[CompilerGenerated]
-	private DateTime _0024rlA;
+	private DateTime _0024BmA;
 
 	[CompilerGenerated]
-	private int _0024RlA;
+	private int _0024cmA;
 
 	[CompilerGenerated]
-	private List<string> _0024slA;
+	private List<string> _0024CmA;
 
 	[CompilerGenerated]
-	private PeakArenaMatchingStatus _0024SlA;
+	private PeakArenaMatchingStatus _0024dmA;
 
 	[CompilerGenerated]
-	private FormationPlayerInfo _0024tlA;
+	private FormationPlayerInfo _0024DmA;
 
 	[CompilerGenerated]
-	private List<PlayerTeamBattleFormationInfo.Item> _0024TlA;
+	private List<PlayerTeamBattleFormationInfo.Item> _0024emA;
 
 	[CompilerGenerated]
-	private List<int> _0024ulA;
+	private List<int> _0024EmA;
 
 	public List<int> AchieveTagIds = new List<int>();
 
@@ -63,12 +63,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MlA;
+			return _0024xLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MlA = value;
+			_0024xLA = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nlA;
+			return _0024XLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nlA = value;
+			_0024XLA = value;
 		}
 	}
 
@@ -91,12 +91,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NlA;
+			return _0024yLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NlA = value;
+			_0024yLA = value;
 		}
 	}
 
@@ -105,12 +105,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024olA;
+			return _0024YLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024olA = value;
+			_0024YLA = value;
 		}
 	}
 
@@ -119,12 +119,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OlA;
+			return _0024zLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OlA = value;
+			_0024zLA = value;
 		}
 	}
 
@@ -133,12 +133,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024plA;
+			return _0024ZLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024plA = value;
+			_0024ZLA = value;
 		}
 	}
 
@@ -147,12 +147,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PlA;
+			return _0024amA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PlA = value;
+			_0024amA = value;
 		}
 	}
 
@@ -161,12 +161,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qlA;
+			return _0024AmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qlA = value;
+			_0024AmA = value;
 		}
 	}
 
@@ -175,12 +175,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QlA;
+			return _0024bmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QlA = value;
+			_0024bmA = value;
 		}
 	}
 
@@ -189,12 +189,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rlA;
+			return _0024BmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rlA = value;
+			_0024BmA = value;
 		}
 	}
 
@@ -203,12 +203,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RlA;
+			return _0024cmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RlA = value;
+			_0024cmA = value;
 		}
 	}
 
@@ -217,12 +217,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024slA;
+			return _0024CmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024slA = value;
+			_0024CmA = value;
 		}
 	}
 
@@ -231,12 +231,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SlA;
+			return _0024dmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SlA = value;
+			_0024dmA = value;
 		}
 	}
 
@@ -245,12 +245,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tlA;
+			return _0024DmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tlA = value;
+			_0024DmA = value;
 		}
 	}
 
@@ -259,12 +259,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TlA;
+			return _0024emA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TlA = value;
+			_0024emA = value;
 		}
 	}
 
@@ -273,12 +273,12 @@ public class PeakArenaMatchingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ulA;
+			return _0024EmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ulA = value;
+			_0024EmA = value;
 		}
 	}
 }

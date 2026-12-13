@@ -93,7 +93,7 @@ public sealed class ConfigDataWordsAuspiciousInfo : IMessage<ConfigDataWordsAusp
 		}
 	}
 
-	public string Word => ConfigDataUtils._0024kGb(WordStrKey);
+	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWordsAuspiciousInfo()

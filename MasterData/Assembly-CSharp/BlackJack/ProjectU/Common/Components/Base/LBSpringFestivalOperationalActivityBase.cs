@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBSpringFestivalOperationalActivityBase : LBOperationalActivityBase, ILBSpringFestivalOperationalBase, ILBOperationalActivityBase
 {
-	private readonly SpringFestivalActivityInfo _0024klb;
+	private readonly SpringFestivalActivityInfo _0024KNb;
 
 	public LBSpringFestivalOperationalActivityBase(OperationalActivityInfoBase _1, ILBOperationalActivityEnv _1)
 		: base(_1, _1)
 	{
-		_0024klb = _1 as SpringFestivalActivityInfo;
+		_0024KNb = _1 as SpringFestivalActivityInfo;
 	}
 
-	public int _0024fde()
+	public int _0024rje()
 	{
 		if (m_config.OperationalActivityParms.Count > 0)
 		{
@@ -23,31 +23,31 @@ public class LBSpringFestivalOperationalActivityBase : LBOperationalActivityBase
 		return 0;
 	}
 
-	public int _0024Fde()
+	public int _0024Rje()
 	{
-		return _0024klb.DecorateHouseInfo.FestiveValue;
+		return _0024KNb.DecorateHouseInfo.FestiveValue;
 	}
 
-	public int _0024gde()
+	public int _0024sje()
 	{
-		return _0024klb.DecorateHouseInfo.FestiveLevel;
+		return _0024KNb.DecorateHouseInfo.FestiveLevel;
 	}
 
-	public bool _0024Gde()
+	public bool _0024Sje()
 	{
-		return _0024klb.PrayerInfo.IsPrayerBoxRewarded;
+		return _0024KNb.PrayerInfo.IsPrayerBoxRewarded;
 	}
 
-	public bool _0024hde(int _1)
+	public bool _0024tje(int _1)
 	{
-		return _0024klb.PrayerInfo.AcceptedMissions.ContainsKey(_1);
+		return _0024KNb.PrayerInfo.AcceptedMissions.ContainsKey(_1);
 	}
 
-	public List<int> _0024Hde()
+	public List<int> _0024Tje()
 	{
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
-		Dictionary<int, ConfigDataSpringFestivalPrayer> allConfig = ConfigDataSpringFestivalPrayer.GetAllConfig(_0024fde());
+		Dictionary<int, ConfigDataSpringFestivalPrayer> allConfig = ConfigDataSpringFestivalPrayer.GetAllConfig(_0024rje());
 		if (allConfig == null)
 		{
 			return list;
@@ -64,7 +64,7 @@ public class LBSpringFestivalOperationalActivityBase : LBOperationalActivityBase
 		}
 		foreach (int item3 in list2)
 		{
-			if (m_env._0024ODe(item3))
+			if (m_env._0024Ake(item3))
 			{
 				list.Add(item3);
 			}
@@ -72,19 +72,19 @@ public class LBSpringFestivalOperationalActivityBase : LBOperationalActivityBase
 		return list;
 	}
 
-	public int _0024ide()
+	public int _0024uje()
 	{
-		return ConfigDataSpringFestivalPrayer.GetMaxCount(_0024fde());
+		return ConfigDataSpringFestivalPrayer.GetMaxCount(_0024rje());
 	}
 
-	public bool _0024Ide(out int _1)
+	public bool _0024Uje(out int _1)
 	{
-		if (_0024Hde().Count < _0024ide())
+		if (_0024Tje().Count < _0024uje())
 		{
 			_1 = 6936;
 			return false;
 		}
-		if (_0024Gde())
+		if (_0024Sje())
 		{
 			_1 = 6935;
 			return false;
@@ -93,15 +93,15 @@ public class LBSpringFestivalOperationalActivityBase : LBOperationalActivityBase
 		return true;
 	}
 
-	public IEnumerable<int> _0024jde()
+	public IEnumerable<int> _0024vje()
 	{
-		Dictionary<int, List<int>> acceptedMissions = _0024klb.PrayerInfo.AcceptedMissions;
+		Dictionary<int, List<int>> acceptedMissions = _0024KNb.PrayerInfo.AcceptedMissions;
 		List<int> list = new List<int>();
-		if (_0024klb.PrayerInfo.AcceptedMissions.Count == 0)
+		if (_0024KNb.PrayerInfo.AcceptedMissions.Count == 0)
 		{
 			return list;
 		}
-		List<int> list2 = _0024klb.PrayerInfo.AcceptedMissions.Keys.ToList();
+		List<int> list2 = _0024KNb.PrayerInfo.AcceptedMissions.Keys.ToList();
 		list2.Sort();
 		foreach (int item in list2)
 		{

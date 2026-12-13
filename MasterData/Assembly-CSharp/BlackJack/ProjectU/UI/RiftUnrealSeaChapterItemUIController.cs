@@ -80,7 +80,7 @@ public class RiftUnrealSeaChapterItemUIController : UIControllerBase
 		m_isPass = RiftUnrealSeaUtil.IsChapterPass(_1);
 		m_isPrefectPass = RiftUnrealSeaUtil.IsChapterPrefectPass(_1);
 		ConfigDataRiftUnrealSeaChapterInfo configDataRiftUnrealSeaChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftUnrealSeaChapterInfo(_1);
-		m_numText.text = ConfigDataUtils._0024kGb(configDataRiftUnrealSeaChapterInfo.NameStrKey);
+		m_numText.text = ConfigDataUtils._0024MGb(configDataRiftUnrealSeaChapterInfo.NameStrKey);
 		m_greyImage.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(configDataRiftUnrealSeaChapterInfo.ImageBefore));
 		m_lightImage.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(configDataRiftUnrealSeaChapterInfo.Image));
 		RefreshItem();

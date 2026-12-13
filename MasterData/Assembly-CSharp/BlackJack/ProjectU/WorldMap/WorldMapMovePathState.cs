@@ -30,7 +30,7 @@ public class WorldMapMovePathState : WorldMapHappenStateBase
 
 	private void StartPlayerMove(WayPointInfo _1, WayPointInfo _1, bool _1)
 	{
-		if (_1.m_id != m_playerContext.GamePlayer._0024JrD())
+		if (_1.m_id != m_playerContext.GamePlayer._0024bWD())
 		{
 			m_mapTask.StartWayPointMoveNetTask(_1.m_id, delegate
 			{

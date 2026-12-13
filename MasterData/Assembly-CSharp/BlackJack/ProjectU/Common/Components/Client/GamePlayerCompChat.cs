@@ -8,19 +8,19 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBase(_1), IGamePlayerCompChat, IGamePlayerCompChatBase, IGamePlayerComp, IGamePlayerChatBase, IGamePlayerChat
 {
-	private Dictionary<ChatChannelType, IChatChannel> _0024zAb = new Dictionary<ChatChannelType, IChatChannel>();
+	private Dictionary<ChatChannelType, IChatChannel> _0024UCb = new Dictionary<ChatChannelType, IChatChannel>();
 
-	private Dictionary<string, IChatChannel> _0024ZAb = new Dictionary<string, IChatChannel>();
+	private Dictionary<string, IChatChannel> _0024vCb = new Dictionary<string, IChatChannel>();
 
-	private LinkedList<UserSummary> _0024abb = new LinkedList<UserSummary>();
+	private LinkedList<UserSummary> _0024VCb = new LinkedList<UserSummary>();
 
-	private string _0024Abb = string.Empty;
+	private string _0024wCb = string.Empty;
 
-	private bool _0024bbb;
+	private bool _0024WCb;
 
-	private IGamePlayerCompFriend _0024Bbb;
+	private IGamePlayerCompFriend _0024xCb;
 
-	private IGamePlayerCompBasicCtx _0024cbb;
+	private IGamePlayerCompBasicCtx _0024XCb;
 
 	public override bool Init()
 	{
@@ -28,43 +28,43 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		{
 			return false;
 		}
-		_0024abb.Clear();
-		_0024ZAb.Clear();
-		_0024zAb.Clear();
-		_0024zAb.Add(ChatChannelType.World, _0024Iqd(ChatChannelType.World));
-		_0024zAb.Add(ChatChannelType.System, _0024Iqd(ChatChannelType.System));
-		_0024zAb.Add(ChatChannelType.Recruit, _0024Iqd(ChatChannelType.Recruit));
-		_0024zAb.Add(ChatChannelType.Guild, _0024Iqd(ChatChannelType.Guild));
-		_0024zAb.Add(ChatChannelType.Team, _0024Iqd(ChatChannelType.Team));
-		_0024Bbb = _0024kPB()._0024ikD<IGamePlayerCompFriend>("Friend");
-		_0024cbb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
+		_0024VCb.Clear();
+		_0024vCb.Clear();
+		_0024UCb.Clear();
+		_0024UCb.Add(ChatChannelType.World, _0024MUd(ChatChannelType.World));
+		_0024UCb.Add(ChatChannelType.System, _0024MUd(ChatChannelType.System));
+		_0024UCb.Add(ChatChannelType.Recruit, _0024MUd(ChatChannelType.Recruit));
+		_0024UCb.Add(ChatChannelType.Guild, _0024MUd(ChatChannelType.Guild));
+		_0024UCb.Add(ChatChannelType.Team, _0024MUd(ChatChannelType.Team));
+		_0024xCb = _0024fQB()._0024ypD<IGamePlayerCompFriend>("Friend");
+		_0024XCb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		m_compBasicCtxBase._0024Jpd();
-		base._0024ZPd(_1);
+		m_compBasicCtxBase._0024NTd();
+		base._0024DUd(_1);
 	}
 
-	public void _0024aqd(ChatChannelType _1, List<ChatInfo> _1)
+	public void _0024eUd(ChatChannelType _1, List<ChatInfo> _1)
 	{
 		foreach (ChatInfo item in _1)
 		{
-			_0024Aqd(_1, item);
+			_0024EUd(_1, item);
 		}
 	}
 
-	public void _0024Aqd(ChatChannelType _1, ChatInfo _1)
+	public void _0024EUd(ChatChannelType _1, ChatInfo _1)
 	{
 		switch (_1)
 		{
@@ -73,7 +73,7 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		case ChatChannelType.World:
 		case ChatChannelType.System:
 		case ChatChannelType.Recruit:
-			_0024XhB(_1)?._0024VPd(_1);
+			_0024jiB(_1)?._0024Zud(_1);
 			break;
 		case ChatChannelType.Wisper:
 		case ChatChannelType.Danmaku:
@@ -81,47 +81,47 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		}
 	}
 
-	public void _0024bqd(ChatInfo _1, string _1)
+	public void _0024fUd(ChatInfo _1, string _1)
 	{
-		_0024VhB(_1, _1);
+		_0024hiB(_1, _1);
 	}
 
-	public void _0024Bqd(ChatChannelType _1)
+	public void _0024FUd(ChatChannelType _1)
 	{
 		switch (_1)
 		{
 		case ChatChannelType.Wisper:
-			_0024ZAb.Clear();
+			_0024vCb.Clear();
 			break;
 		case ChatChannelType.Team:
 		case ChatChannelType.Guild:
 		case ChatChannelType.World:
 		case ChatChannelType.System:
-			_0024XhB(_1)._0024wPd();
+			_0024jiB(_1)._0024aUd();
 			break;
 		}
 	}
 
-	public void _0024cqd()
+	public void _0024gUd()
 	{
-		foreach (KeyValuePair<string, IChatChannel> item in _0024ZAb)
+		foreach (KeyValuePair<string, IChatChannel> item in _0024vCb)
 		{
-			item.Value._0024wPd();
+			item.Value._0024aUd();
 		}
-		foreach (KeyValuePair<ChatChannelType, IChatChannel> item2 in _0024zAb)
+		foreach (KeyValuePair<ChatChannelType, IChatChannel> item2 in _0024UCb)
 		{
-			item2.Value._0024wPd();
+			item2.Value._0024aUd();
 		}
 	}
 
-	public IEnumerable<ChatInfo> _0024Cqd(ChatChannelType _1, string _1 = null)
+	public IEnumerable<ChatInfo> _0024GUd(ChatChannelType _1, string _1 = null)
 	{
 		switch (_1)
 		{
 		case ChatChannelType.Wisper:
-			if (!string.IsNullOrEmpty(_1) && _0024ZAb.ContainsKey(_1))
+			if (!string.IsNullOrEmpty(_1) && _0024vCb.ContainsKey(_1))
 			{
-				return _0024ZAb.get_Item(_1)._0024XPd();
+				return _0024vCb.get_Item(_1)._0024BUd();
 			}
 			break;
 		case ChatChannelType.Team:
@@ -130,8 +130,8 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		case ChatChannelType.System:
 		case ChatChannelType.Recruit:
 		{
-			IEnumerable<ChatInfo> enumerable = _0024XhB(_1)._0024XPd();
-			if (_0024Bbb._0024WRd().Count == 0)
+			IEnumerable<ChatInfo> enumerable = _0024jiB(_1)._0024BUd();
+			if (_0024xCb._0024AWd().Count == 0)
 			{
 				return enumerable;
 			}
@@ -139,7 +139,7 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 			{
 				foreach (ChatInfo item in enumerable)
 				{
-					if (item.m_playerInfo == null || !_0024Bbb._0024bsd(item.m_playerInfo.UserId))
+					if (item.m_playerInfo == null || !_0024xCb._0024fWd(item.m_playerInfo.UserId))
 					{
 						list.Add(item);
 					}
@@ -151,42 +151,42 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		return null;
 	}
 
-	public IEnumerable<UserSummary> _0024dqd()
+	public IEnumerable<UserSummary> _0024hUd()
 	{
-		return _0024abb;
+		return _0024VCb;
 	}
 
-	public void _0024Dqd(UserSummary _1)
+	public void _0024HUd(UserSummary _1)
 	{
-		if (_1 != null && !(_1.UserId == m_compBasicCtxBase._0024PeD()))
+		if (_1 != null && !(_1.UserId == m_compBasicCtxBase._0024ojD()))
 		{
-			_0024Abb = _1.UserId;
-			if (_0024abb.Find((UserSummary userSummary) => userSummary.UserId == _1.UserId) == null)
+			_0024wCb = _1.UserId;
+			if (_0024VCb.Find((UserSummary userSummary) => userSummary.UserId == _1.UserId) == null)
 			{
-				_0024whB(_1);
+				_0024HiB(_1);
 			}
-			if (!_0024ZAb.ContainsKey(_1.UserId))
+			if (!_0024vCb.ContainsKey(_1.UserId))
 			{
-				_0024ZAb.Add(_1.UserId, _0024Iqd(ChatChannelType.Wisper));
+				_0024vCb.Add(_1.UserId, _0024MUd(ChatChannelType.Wisper));
 			}
 		}
 	}
 
-	public UserSummary _0024eqd()
+	public UserSummary _0024iUd()
 	{
-		if (!string.IsNullOrEmpty(_0024Abb))
+		if (!string.IsNullOrEmpty(_0024wCb))
 		{
-			return _0024abb.Find((UserSummary userSummary) => userSummary.UserId == _0024Abb)?.Value;
+			return _0024VCb.Find((UserSummary userSummary) => userSummary.UserId == _0024wCb)?.Value;
 		}
 		return null;
 	}
 
-	public void _0024Eqd(string _1)
+	public void _0024IUd(string _1)
 	{
-		_0024WhB(_1);
+		_0024iiB(_1);
 	}
 
-	public int _0024fqd(ChatChannelType _1, string _1 = null)
+	public int _0024jUd(ChatChannelType _1, string _1 = null)
 	{
 		switch (_1)
 		{
@@ -196,9 +196,9 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 			{
 				return 0;
 			}
-			if (_0024ZAb.TryGetValue(_1, out var value))
+			if (_0024vCb.TryGetValue(_1, out var value))
 			{
-				return value._0024xPd();
+				return value._0024bUd();
 			}
 			break;
 		}
@@ -206,20 +206,20 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		case ChatChannelType.Guild:
 		case ChatChannelType.World:
 		case ChatChannelType.System:
-			return _0024XhB(_1)._0024xPd();
+			return _0024jiB(_1)._0024bUd();
 		}
 		return 0;
 	}
 
-	public void _0024Fqd(ChatChannelType _1, string _1 = null)
+	public void _0024JUd(ChatChannelType _1, string _1 = null)
 	{
 		switch (_1)
 		{
 		case ChatChannelType.Wisper:
 		{
-			if (!string.IsNullOrEmpty(_1) && _0024ZAb.TryGetValue(_1, out var value))
+			if (!string.IsNullOrEmpty(_1) && _0024vCb.TryGetValue(_1, out var value))
 			{
-				value._0024WPd();
+				value._0024AUd();
 			}
 			break;
 		}
@@ -227,82 +227,82 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		case ChatChannelType.Guild:
 		case ChatChannelType.World:
 		case ChatChannelType.System:
-			_0024XhB(_1)._0024WPd();
+			_0024jiB(_1)._0024AUd();
 			break;
 		}
 	}
 
-	public void _0024gqd()
+	public void _0024kUd()
 	{
-		foreach (KeyValuePair<string, IChatChannel> item in _0024ZAb)
+		foreach (KeyValuePair<string, IChatChannel> item in _0024vCb)
 		{
-			item.Value?._0024WPd();
+			item.Value?._0024AUd();
 		}
 	}
 
-	public void _0024Gqd()
+	public void _0024KUd()
 	{
-		_0024gqd();
-		foreach (KeyValuePair<ChatChannelType, IChatChannel> item in _0024zAb)
+		_0024kUd();
+		foreach (KeyValuePair<ChatChannelType, IChatChannel> item in _0024UCb)
 		{
-			item.Value._0024WPd();
+			item.Value._0024AUd();
 		}
 	}
 
-	public ChatSaveData _0024hqd()
+	public ChatSaveData _0024lUd()
 	{
-		if (!_0024bbb)
+		if (!_0024WCb)
 		{
 			return null;
 		}
 		ChatSaveData chatSaveData = new ChatSaveData();
-		chatSaveData.m_userId = m_compBasicCtxBase._0024PeD();
+		chatSaveData.m_userId = m_compBasicCtxBase._0024ojD();
 		chatSaveData.m_recentWisperPlayers = new List<UserSummary>();
-		foreach (UserSummary item in _0024abb)
+		foreach (UserSummary item in _0024VCb)
 		{
 			chatSaveData.m_recentWisperPlayers.Add(item);
 		}
-		foreach (KeyValuePair<string, IChatChannel> item2 in _0024ZAb)
+		foreach (KeyValuePair<string, IChatChannel> item2 in _0024vCb)
 		{
 			string key = item2.Key;
 			_ = item2.Value;
 			List<ChatInfo> list = new List<ChatInfo>();
-			list.AddRange(item2.Value._0024XPd());
+			list.AddRange(item2.Value._0024BUd());
 			chatSaveData.m_wisperChatDataDict.Add(key, list);
 		}
-		_0024bbb = false;
+		_0024WCb = false;
 		return chatSaveData;
 	}
 
-	public void _0024Hqd(ChatSaveData _1)
+	public void _0024LUd(ChatSaveData _1)
 	{
-		if (_1.m_userId != m_compBasicCtxBase._0024PeD())
+		if (_1.m_userId != m_compBasicCtxBase._0024ojD())
 		{
 			return;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024Jpd().AddDays(-ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ChatHistoryRecordStoreTimeLimit));
+		DateTime dateTime = m_compBasicCtxBase._0024NTd().AddDays(-ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ChatHistoryRecordStoreTimeLimit));
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ChatHistoryRecordStoreMessageLengthLimit);
 		int num = 0;
-		_0024abb.Clear();
+		_0024VCb.Clear();
 		foreach (UserSummary recentWisperPlayer in _1.m_recentWisperPlayers)
 		{
-			_0024abb.AddLast(recentWisperPlayer);
+			_0024VCb.AddLast(recentWisperPlayer);
 		}
-		_0024ZAb.Clear();
+		_0024vCb.Clear();
 		foreach (KeyValuePair<string, List<ChatInfo>> item in _1.m_wisperChatDataDict)
 		{
-			IChatChannel chatChannel = _0024Iqd(ChatChannelType.Wisper);
+			IChatChannel chatChannel = _0024MUd(ChatChannelType.Wisper);
 			foreach (ChatInfo item2 in item.Value)
 			{
 				if (item2.m_srcType != ChatSrcType.ChannelLocalSys && !(item2.m_sendTime < dateTime))
 				{
-					chatChannel._0024VPd(item2, _1: false);
+					chatChannel._0024Zud(item2, _1: false);
 					num++;
 				}
 			}
-			if (chatChannel._0024yPd() > 0)
+			if (chatChannel._0024cUd() > 0)
 			{
-				_0024ZAb.Add(item.Key, chatChannel);
+				_0024vCb.Add(item.Key, chatChannel);
 			}
 		}
 		if (num <= 0 || num <= configDataConfigableConstInt)
@@ -310,24 +310,24 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 			return;
 		}
 		double num2 = (double)(num - configDataConfigableConstInt) / (double)num;
-		foreach (KeyValuePair<string, IChatChannel> item3 in _0024ZAb)
+		foreach (KeyValuePair<string, IChatChannel> item3 in _0024vCb)
 		{
 			IChatChannel value = item3.Value;
-			if (value._0024yPd() > 0)
+			if (value._0024cUd() > 0)
 			{
-				int num3 = (int)(num2 * (double)value._0024yPd());
+				int num3 = (int)(num2 * (double)value._0024cUd());
 				if (num3 > 0)
 				{
-					value._0024zPd(num3);
+					value._0024dUd(num3);
 				}
 			}
 		}
 	}
 
-	public bool _0024iqd(out int _1)
+	public bool _0024mUd(out int _1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ComplaintIntervalTime);
-		if (m_reportTime.AddSeconds(configDataConfigableConstInt) > _0024cbb._0024Jpd())
+		if (m_reportTime.AddSeconds(configDataConfigableConstInt) > _0024XCb._0024NTd())
 		{
 			_1 = 3917;
 			return false;
@@ -336,96 +336,96 @@ public class GamePlayerCompChat(IGamePlayerCompOwner _1) : GamePlayerCompChatBas
 		return true;
 	}
 
-	protected virtual IChatChannel _0024Iqd(ChatChannelType _1)
+	protected virtual IChatChannel _0024MUd(ChatChannelType _1)
 	{
 		return _1 switch
 		{
-			_ => (IChatChannel)new ChatChannel(_1, m_compBasicCtxBase._0024PeD()), 
+			_ => (IChatChannel)new ChatChannel(_1, m_compBasicCtxBase._0024ojD()), 
 		};
 	}
 
-	private void _0024VhB(ChatInfo _1, string _1, bool _1 = true)
+	private void _0024hiB(ChatInfo _1, string _1, bool _1 = true)
 	{
-		string text = m_compBasicCtxBase._0024PeD();
+		string text = m_compBasicCtxBase._0024ojD();
 		bool flag = _1.m_playerInfo.UserId == text;
 		if (!flag)
 		{
-			_0024whB(_1.m_playerInfo);
+			_0024HiB(_1.m_playerInfo);
 		}
 		string key = (flag ? _1 : _1.m_playerInfo.UserId);
-		if (_0024ZAb.TryGetValue(key, out var value))
+		if (_0024vCb.TryGetValue(key, out var value))
 		{
-			value._0024VPd(_1, _1);
+			value._0024Zud(_1, _1);
 		}
 		else
 		{
-			value = _0024Iqd(ChatChannelType.Wisper);
-			value._0024VPd(_1, _1);
-			_0024ZAb.Add(key, value);
+			value = _0024MUd(ChatChannelType.Wisper);
+			value._0024Zud(_1, _1);
+			_0024vCb.Add(key, value);
 		}
-		_0024bbb = true;
+		_0024WCb = true;
 	}
 
-	private void _0024whB(UserSummary _1)
+	private void _0024HiB(UserSummary _1)
 	{
 		string userId = _1.UserId;
-		if (_0024abb.Count != 0 && _0024abb.First.Value.UserId == userId)
+		if (_0024VCb.Count != 0 && _0024VCb.First.Value.UserId == userId)
 		{
-			_0024abb.First.Value = _1;
+			_0024VCb.First.Value = _1;
 			return;
 		}
-		LinkedListNode<UserSummary> linkedListNode = _0024abb.Find((UserSummary userSummary) => userSummary.UserId == _1.UserId);
+		LinkedListNode<UserSummary> linkedListNode = _0024VCb.Find((UserSummary userSummary) => userSummary.UserId == _1.UserId);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ChatPrivateChatRecentLinkPlayerCountLimit);
 		if (linkedListNode == null)
 		{
-			if (_0024abb.Count >= configDataConfigableConstInt)
+			if (_0024VCb.Count >= configDataConfigableConstInt)
 			{
-				UserSummary value = _0024abb.Last.Value;
-				_0024abb.RemoveLast();
-				_0024ZAb.Remove(value.UserId);
-				if (!string.IsNullOrEmpty(_0024Abb) && _0024Abb == value.UserId)
+				UserSummary value = _0024VCb.Last.Value;
+				_0024VCb.RemoveLast();
+				_0024vCb.Remove(value.UserId);
+				if (!string.IsNullOrEmpty(_0024wCb) && _0024wCb == value.UserId)
 				{
-					_0024Abb = string.Empty;
+					_0024wCb = string.Empty;
 				}
 			}
 		}
 		else
 		{
-			_0024abb.Remove(linkedListNode);
+			_0024VCb.Remove(linkedListNode);
 		}
-		_0024abb.AddFirst(_1);
-		if (!_0024ZAb.ContainsKey(_1.UserId))
+		_0024VCb.AddFirst(_1);
+		if (!_0024vCb.ContainsKey(_1.UserId))
 		{
-			_0024ZAb.Add(_1.UserId, _0024Iqd(ChatChannelType.Wisper));
+			_0024vCb.Add(_1.UserId, _0024MUd(ChatChannelType.Wisper));
 		}
-		if (string.IsNullOrEmpty(_0024Abb))
+		if (string.IsNullOrEmpty(_0024wCb))
 		{
-			_0024xhB();
+			_0024IiB();
 		}
 	}
 
-	private void _0024WhB(string _1)
+	private void _0024iiB(string _1)
 	{
-		LinkedListNode<UserSummary> linkedListNode = _0024abb.Find((UserSummary userSummary) => userSummary.UserId == _1);
+		LinkedListNode<UserSummary> linkedListNode = _0024VCb.Find((UserSummary userSummary) => userSummary.UserId == _1);
 		if (linkedListNode != null)
 		{
-			_0024abb.Remove(linkedListNode);
-			_0024ZAb.Remove(_1);
-			if (_0024Abb == _1)
+			_0024VCb.Remove(linkedListNode);
+			_0024vCb.Remove(_1);
+			if (_0024wCb == _1)
 			{
-				_0024xhB();
+				_0024IiB();
 			}
 		}
 	}
 
-	private void _0024xhB()
+	private void _0024IiB()
 	{
-		_0024Abb = ((_0024abb.Count != 0) ? _0024abb.First.Value.UserId : null);
+		_0024wCb = ((_0024VCb.Count != 0) ? _0024VCb.First.Value.UserId : null);
 	}
 
-	private IChatChannel _0024XhB(ChatChannelType _1)
+	private IChatChannel _0024jiB(ChatChannelType _1)
 	{
-		_0024zAb.TryGetValue(_1, out var value);
+		_0024UCb.TryGetValue(_1, out var value);
 		return value;
 	}
 }

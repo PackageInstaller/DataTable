@@ -13,8 +13,8 @@ public class CTriditionalStyleUtil
 {
 	public static void UpdateRedPoint()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_CTriditionalStyle).Any((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024hBe());
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CTriditionalStyle_Mission, flag ? 1 : 0);
+		bool flag = GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_CTriditionalStyle).Any((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024tHe());
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CTriditionalStyle_Mission, flag ? 1 : 0);
 	}
 
 	public static List<int> SortLevels(Dictionary<int, int> _1)
@@ -44,7 +44,7 @@ public class CTriditionalStyleUtil
 	public static bool IsFuncOpen(bool _1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_CTriditionalStyle, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CTriditionalStyle, out var _))
 		{
 			if (_1)
 			{
@@ -52,8 +52,8 @@ public class CTriditionalStyleUtil
 			}
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			if (_1)
 			{
@@ -88,17 +88,17 @@ public class CTriditionalStyleUtil
 
 	public static int GetCurEntryId()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024hCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return 0;
 		}
-		return ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024dCe()).ID;
+		return ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(iLBOperationalActivityBase._0024pIe()).ID;
 	}
 
 	public static int GetExtRankParam(int _1, int _1)
 	{
-		return CTriditionalStyleExtCompletedInfo._0024BFb(_1, _1);
+		return CTriditionalStyleExtCompletedInfo._0024dFb(_1, _1);
 	}
 
 	public static string GetExtRankTab(int _1, int _1)
@@ -106,15 +106,15 @@ public class CTriditionalStyleUtil
 		int extRankHeroCountFormParam = GetExtRankHeroCountFormParam(_1, _1);
 		if (extRankHeroCountFormParam != 0)
 		{
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CTriditionalStyleRankFormat), UIUtility.GetChineseNumbers(extRankHeroCountFormParam));
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CTriditionalStyleRankFormat), UIUtility.GetChineseNumbers(extRankHeroCountFormParam));
 		}
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_CTriditionalStyleMixRankTip);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_CTriditionalStyleMixRankTip);
 	}
 
 	public static int GetExtRankHeroCountFormParam(int _1, int _1)
 	{
 		int _2 = 0;
-		CTriditionalStyleExtCompletedInfo._0024cFb(_1, out _1, out _2);
+		CTriditionalStyleExtCompletedInfo._0024DFb(_1, out _1, out _2);
 		return _2;
 	}
 }

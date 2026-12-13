@@ -311,7 +311,7 @@ public class FestivalSpSceneController : UIControllerBase
 		}
 		foreach (KeyValuePair<int, ConfigDataFestiveHotSpring> item in ConfigDataLoader.Instance.GetAllConfigDataFestiveHotSpring())
 		{
-			if (festivalInfo._0024gde() >= item.Value.NeedFestiveLevel)
+			if (festivalInfo._0024sje() >= item.Value.NeedFestiveLevel)
 			{
 				m_hotSpringConf = item.Value;
 				continue;

@@ -74,8 +74,8 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		m_sectionInfo = _1;
 		m_difficult = _1;
 		m_levelInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfo(m_sectionInfo.RiftLevelId);
-		m_levelNameText.text = ConfigDataUtils._0024kGb(m_sectionInfo.NameStrKey);
-		m_isUnLock = GameStaticVar.gamePlayer._0024wWD(m_sectionInfo.ID, out var _);
+		m_levelNameText.text = ConfigDataUtils._0024MGb(m_sectionInfo.NameStrKey);
+		m_isUnLock = GameStaticVar.gamePlayer._0024Nce(m_sectionInfo.ID, out var _);
 		m_redMark.SetActiveSafely(_1: false);
 		if (m_isUnLock)
 		{
@@ -94,9 +94,9 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		if (!leftOpenTime.Equals(TimeSpan.Zero))
 		{
 			string arg = UIUtility.TimeSpanToString(leftOpenTime);
-			return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziUnlockTimeInfo), arg);
+			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo), arg);
 		}
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_OldRegionTip1);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip1);
 	}
 
 	private void UpdateRewardGroup()
@@ -144,7 +144,7 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		if (m_timer >= m_checkTimeInterval)
 		{
 			m_timer -= m_checkTimeInterval;
-			if (GameStaticVar.gamePlayer._0024wWD(m_sectionInfo.ID, out var _) && !m_isUnLock)
+			if (GameStaticVar.gamePlayer._0024Nce(m_sectionInfo.ID, out var _) && !m_isUnLock)
 			{
 				m_isUnLock = true;
 				SetSectionUnlock();
@@ -155,7 +155,7 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 	private void SetSectionUnlock()
 	{
 		m_uiStateController.SetToUIStateExtra((m_difficult == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Normal" : "Challenge", true);
-		bool flag = GameStaticVar.gamePlayer._0024WWD(m_sectionInfo.ID);
+		bool flag = GameStaticVar.gamePlayer._0024oce(m_sectionInfo.ID);
 		m_battlePassText.SetActiveSafely(flag);
 		if (!flag && !NankeDreamUtils.IsUnlockedSectionVisited(m_sectionInfo.ID))
 		{

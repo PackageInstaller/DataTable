@@ -35,12 +35,12 @@ public class UITask(string _1) : UITaskBase(_1)
 	{
 		m_isOpeningUI = true;
 		m_isNeedRegisterPlayerContextEvents = true;
-		Singleton<EventManager>.Instance._0024sNb(EventID.UITask_OnPreStart, Name);
+		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnPreStart, Name);
 		AssetUtility.RegisterDynamicAssetCache(m_dynamicResCacheDict);
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
 		if (m_isInTaskPool)
 		{
-			MonoSingleton<UITaskPoolManager>.Instance._0024ZPb(this);
+			MonoSingleton<UITaskPoolManager>.Instance._0024dqb(this);
 		}
 		return base.OnStart(_1, _1);
 	}
@@ -53,14 +53,14 @@ public class UITask(string _1) : UITaskBase(_1)
 			UnregisterPlayerContextEvents();
 		}
 		AssetUtility.UnregisterDynamicAssetCache(m_dynamicResCacheDict);
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
 		base.OnStop();
 		UIManager.Instance.RemoveIntentFromStack(m_currIntent);
 		if (m_isInTaskPool)
 		{
-			MonoSingleton<UITaskPoolManager>.Instance._0024aqb(this);
+			MonoSingleton<UITaskPoolManager>.Instance._0024Dqb(this);
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.UITask_OnStop, Name);
+		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnStop, Name);
 		Debug.Log("UITask.OnStop: " + GetType().Name);
 	}
 
@@ -72,7 +72,7 @@ public class UITask(string _1) : UITaskBase(_1)
 			UnregisterPlayerContextEvents();
 		}
 		base.OnPause();
-		Singleton<EventManager>.Instance._0024sNb(EventID.UITask_OnPause, Name);
+		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnPause, Name);
 		Debug.Log("UITask.OnPause: " + GetType().Name);
 	}
 
@@ -80,11 +80,11 @@ public class UITask(string _1) : UITaskBase(_1)
 	{
 		m_isOpeningUI = true;
 		m_isNeedRegisterPlayerContextEvents = true;
-		Singleton<EventManager>.Instance._0024sNb(EventID.UITask_OnPreResume, Name);
+		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnPreResume, Name);
 		InitLayerStateOnLoadAllResCompleted();
 		if (m_isInTaskPool)
 		{
-			MonoSingleton<UITaskPoolManager>.Instance._0024ZPb(this);
+			MonoSingleton<UITaskPoolManager>.Instance._0024dqb(this);
 		}
 		bool result = base.OnResume(_1, _1);
 		Debug.Log("UITask.OnResume: " + GetType().Name);
@@ -127,7 +127,7 @@ public class UITask(string _1) : UITaskBase(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.UITask_OnInitOrResumeUpdateView, Name);
+			Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnInitOrResumeUpdateView, Name);
 		}
 		base.StartUpdateView();
 		if (m_isNeedCloseOnPostUpdateViewEnd)
@@ -164,11 +164,11 @@ public class UITask(string _1) : UITaskBase(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.UITask_OnStart, Name);
+			Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnStart, Name);
 		}
 		else if (m_currPipeLineCtx.m_isTaskResume)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.UITask_OnResume, Name);
+			Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnResume, Name);
 		}
 	}
 

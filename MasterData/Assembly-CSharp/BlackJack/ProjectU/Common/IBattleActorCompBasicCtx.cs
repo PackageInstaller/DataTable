@@ -4,35 +4,35 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompBasicCtx : IBattleActorComp, ICommonActorComp, IBattleActorBasicCtx, ICommonActorBasicCtx
 {
-	bool _0024RkC();
+	bool _0024oOC();
 
-	bool _0024skC();
+	bool _0024OOC();
 
-	void _0024SkC();
+	void _0024pOC();
 
-	void _0024tkC();
+	void _0024POC();
 
-	void _0024TkC(IEnumerable<int> _1);
+	void _0024qOC(IEnumerable<int> _1);
 
-	void _0024ukC();
+	void _0024QOC();
 
-	void _0024UkC(DamageInfo _1);
+	void _0024rOC(DamageInfo _1);
 
-	BattleActorBase _0024vkC();
+	BattleActorBase _0024ROC();
 
-	DamageSourceInfo _0024VkC();
+	DamageSourceInfo _0024sOC();
 
-	BattleActorBase _0024wkC();
+	BattleActorBase _0024SOC();
 
-	void _0024WkC();
+	void _0024tOC();
 
-	void _0024xkC();
+	void _0024TOC();
 
-	void _0024XkC();
+	void _0024uOC();
 
-	void _0024ykC();
+	void _0024UOC();
 
-	bool _0024YkC();
+	bool _0024vOC();
 
-	void _0024zkC();
+	void _0024VOC();
 }

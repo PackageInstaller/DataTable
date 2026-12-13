@@ -43,7 +43,7 @@ public class CaveRaidDialogSelectionUIController : UIControllerBase
 			return;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		m_text.text = ((configDataItemInfo != null) ? ConfigDataUtils._0024kGb(configDataItemInfo.ItemDescStrKey) : string.Empty);
+		m_text.text = ((configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey) : string.Empty);
 		m_itemCtrl.SetActiveSafely(_1: true);
 		m_itemCtrl.UpdateView(_1.ItemId);
 	}

@@ -9,38 +9,38 @@ public abstract class ActorBufPassiveMoveByTargetBase : ActorBufPassiveMove4Targ
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024TP(), _0024uP(), _0024UP());
 	}
 
-	protected override void _0024dHC()
+	protected override void _0024ZLC()
 	{
-		ActorSkillBase activeSkill = m_owner._0024OBC().ActiveSkill;
+		ActorSkillBase activeSkill = m_owner._0024kgC().ActiveSkill;
 		if (activeSkill == null)
 		{
 			return;
 		}
 		BattleGrid battleGrid;
-		if (activeSkill._0024boC() != _0024al())
+		if (activeSkill._0024ysC() != _0024al())
 		{
-			battleGrid = activeSkill._0024boC()._0024WbC();
+			battleGrid = activeSkill._0024ysC()._0024SFC();
 		}
 		else
 		{
-			if (activeSkill._0024ZeA().Count == 0)
+			if (activeSkill._0024XeA().Count == 0)
 			{
 				return;
 			}
-			battleGrid = activeSkill._0024ZeA().get_Item(0)._0024WbC();
+			battleGrid = activeSkill._0024XeA().get_Item(0)._0024SFC();
 		}
-		m_passiveMoveCenterActor = battleGrid._0024jH();
+		m_passiveMoveCenterActor = battleGrid._0024JH();
 		m_passiveMoveCenterGrid = battleGrid;
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		base._0024oFC();
-		_0024dHC();
+		base._0024KkC();
+		_0024ZLC();
 	}
 }

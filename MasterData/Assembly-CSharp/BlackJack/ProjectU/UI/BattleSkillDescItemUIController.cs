@@ -188,10 +188,10 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
 			if (configDataPassiveSkillInfo != null)
 			{
-				UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey));
+				UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
 				ShowFormatSkillDesc(configDataPassiveSkillInfo.Desc, SkillTypeEnum.PassiveSkill);
 				UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon);
-				m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+				m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 				m_skillCdValue.text = "-";
 				m_skillSelectRangeValue.text = "-";
 				m_skillRangeValue.text = "-";
@@ -203,11 +203,11 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
 			if (configDataSkillInfo != null)
 			{
-				UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey));
+				UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
 				ShowFormatSkillDesc(configDataSkillInfo.SkillDesc, SkillTypeEnum.PositiveSkill);
 				UpdateSkillIcon(m_icon, configDataSkillInfo.Icon);
-				m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillTypeDescStrKey);
-				m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+				m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
+				m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 				SkillFormType gridSelectFormType = configDataSkillInfo.GridSelectFormType;
 				SkillFormType castAreaFormType = configDataSkillInfo.CastAreaFormType;
 				Color color = m_skillSelectRangeValue.color;
@@ -229,13 +229,13 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 	{
 		if (_1 != null)
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1._0024AoC());
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1._0024XsC());
 			if (configDataPassiveSkillInfo != null)
 			{
-				UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey));
+				UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
 				ShowFormatSkillDesc(configDataPassiveSkillInfo.Desc, SkillTypeEnum.PassiveSkill);
 				UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon);
-				m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+				m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 				m_skillCdValue.text = "-";
 				m_skillSelectRangeValue.text = "-";
 				m_skillRangeValue.text = "-";
@@ -250,12 +250,12 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 		{
 			return;
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
 		if (configDataSkillInfo == null)
 		{
 			return;
 		}
-		UpdateSkillName(m_skillName, ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey));
+		UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
 		ShowFormatSkillDesc(configDataSkillInfo.SkillDesc, SkillTypeEnum.PositiveSkill);
 		UpdateSkillIcon(m_icon, configDataSkillInfo.Icon);
 		SkillFormType skillFormType = configDataSkillInfo.GridSelectFormType;
@@ -264,7 +264,7 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 		Color color2 = m_skillRangeValue.color;
 		if (_1 is ActorSkillBase actorSkillBase)
 		{
-			SkillFormType skillFormType3 = actorSkillBase._0024fEA();
+			SkillFormType skillFormType3 = actorSkillBase._0024dEA();
 			if (skillFormType != skillFormType3)
 			{
 				if (skillFormType3 > skillFormType)
@@ -277,9 +277,9 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 				}
 				skillFormType = skillFormType3;
 			}
-			if (!actorSkillBase._0024dCA())
+			if (!actorSkillBase._0024ACA())
 			{
-				int num = (int)(long)actorSkillBase._0024SdA();
+				int num = (int)(long)actorSkillBase._0024qdA();
 				SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num);
 				if (skillFormType2 != effectFormByAdditionalRange)
 				{
@@ -296,8 +296,8 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 			}
 		}
 		UpdateSkillRangeInfo(skillFormType, color, skillFormType2, color2, _1);
-		m_skillTypeValue.text = ConfigDataUtils._0024kGb(configDataSkillInfo.SkillTypeDescStrKey);
-		m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}";
+		m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
+		m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
 		UpdateSkillCastPointInfo(_1, configDataSkillInfo.SkillPointsCost);
 	}
 
@@ -314,7 +314,7 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 			{
 				flag = true;
 				string text = (_1 ? item.Value.BossSkillSelectRangeStrKey : item.Value.SkillSelectRangeStrKey);
-				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(text), _1);
+				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text), _1);
 				if (flag2)
 				{
 					break;
@@ -324,7 +324,7 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 			{
 				flag2 = true;
 				string text2 = (_1 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
-				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024kGb(text2), _1);
+				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text2), _1);
 				if (flag)
 				{
 					break;

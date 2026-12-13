@@ -2,77 +2,77 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class ShilipoGameDataContainerBase : IShilipoGameDataContainerBase
 {
-	private ShilipoGameDataSectionBase _0024pPb;
+	private ShilipoGameDataSectionBase _0024LSb;
 
-	public virtual void _0024EaD(ShilipoGameDataSectionBase _1)
+	public virtual void _0024cfD(ShilipoGameDataSectionBase _1)
 	{
-		_0024pPb = _1;
+		_0024LSb = _1;
 	}
 
-	public int _0024IaE()
+	public int _0024rGE()
 	{
-		return _0024pPb.m_level;
+		return _0024LSb.m_level;
 	}
 
-	public void _0024jaE(int _1)
+	public void _0024RGE(int _1)
 	{
 		if (_1 > 0)
 		{
-			_0024pPb.m_level = _1;
-			_0024pPb._0024scd();
+			_0024LSb.m_level = _1;
+			_0024LSb._0024uGd();
 		}
 	}
 
-	public int _0024JaE()
+	public int _0024sGE()
 	{
-		return _0024pPb.m_exp;
+		return _0024LSb.m_exp;
 	}
 
-	public void _0024kaE(int _1)
+	public void _0024SGE(int _1)
 	{
 		if (_1 >= 0)
 		{
-			_0024pPb.m_exp = _1;
-			_0024pPb._0024scd();
+			_0024LSb.m_exp = _1;
+			_0024LSb._0024uGd();
 		}
 	}
 
-	public int _0024KaE()
+	public int _0024tGE()
 	{
-		return _0024pPb.m_gameCountToday;
+		return _0024LSb.m_gameCountToday;
 	}
 
-	public void _0024laE(int _1)
+	public void _0024TGE(int _1)
 	{
 		if (_1 >= 0)
 		{
-			_0024pPb.m_gameCountToday = _1;
-			_0024pPb._0024scd();
+			_0024LSb.m_gameCountToday = _1;
+			_0024LSb._0024uGd();
 		}
 	}
 
-	public int _0024LaE()
+	public int _0024uGE()
 	{
-		return _0024pPb.m_highestKillCount;
+		return _0024LSb.m_highestKillCount;
 	}
 
-	public void _0024maE(int _1)
+	public void _0024UGE(int _1)
 	{
 		if (_1 >= 0)
 		{
-			_0024pPb.m_highestKillCount = _1;
-			_0024pPb._0024scd();
+			_0024LSb.m_highestKillCount = _1;
+			_0024LSb._0024uGd();
 		}
 	}
 
-	public int _0024MaE()
+	public int _0024vGE()
 	{
-		return _0024pPb.m_gameInfoId;
+		return _0024LSb.m_gameInfoId;
 	}
 
-	public void _0024naE(int _1)
+	public void _0024VGE(int _1)
 	{
-		_0024pPb.m_gameInfoId = _1;
-		_0024pPb._0024scd();
+		_0024LSb.m_gameInfoId = _1;
+		_0024LSb._0024uGd();
 	}
 }

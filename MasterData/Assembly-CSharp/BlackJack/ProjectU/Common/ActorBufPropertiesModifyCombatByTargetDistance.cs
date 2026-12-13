@@ -12,38 +12,38 @@ public class ActorBufPropertiesModifyCombatByTargetDistance : ActorBufProperties
 	{
 	}
 
-	private int _0024NQ()
+	private int _0024nQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override PropertiesId _0024hhC()
+	protected override PropertiesId _0024DLC()
 	{
 		return (PropertiesId)m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override Fix64 _0024HhC()
+	protected override Fix64 _0024eLC()
 	{
-		int num = _0024oQ();
-		if (num < _0024NQ())
+		int num = _0024NQ();
+		if (num < _0024nQ())
 		{
 			return Fix64.Zero;
 		}
-		int num2 = ((_0024OQ() > num) ? num : _0024OQ());
-		return (Fix64)(m_confInfo.FuncParams.get_Item(2) * (num2 - _0024NQ() + 1));
+		int num2 = ((_0024oQ() > num) ? num : _0024oQ());
+		return (Fix64)(m_confInfo.FuncParams.get_Item(2) * (num2 - _0024nQ() + 1));
 	}
 
-	private int _0024oQ()
+	private int _0024NQ()
 	{
-		ActorSkillBase activeSkill = _0024El()._0024SYC().ActiveSkill;
+		ActorSkillBase activeSkill = _0024El()._0024Udd().ActiveSkill;
 		if (activeSkill == null)
 		{
 			return 0;
 		}
 		BattleActorBase battleActorBase;
-		if (activeSkill._0024boC() == m_owner)
+		if (activeSkill._0024ysC() == m_owner)
 		{
-			List<BattleActorBase> list = activeSkill._0024ZeA();
+			List<BattleActorBase> list = activeSkill._0024XeA();
 			if (list.Count == 0)
 			{
 				return 0;
@@ -52,12 +52,12 @@ public class ActorBufPropertiesModifyCombatByTargetDistance : ActorBufProperties
 		}
 		else
 		{
-			battleActorBase = activeSkill._0024boC();
+			battleActorBase = activeSkill._0024ysC();
 		}
-		return Grid2D._0024YEb(m_owner._0024pbC(), battleActorBase._0024pbC());
+		return Grid2D._0024afb(m_owner._0024lFC(), battleActorBase._0024lFC());
 	}
 
-	private int _0024OQ()
+	private int _0024oQ()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

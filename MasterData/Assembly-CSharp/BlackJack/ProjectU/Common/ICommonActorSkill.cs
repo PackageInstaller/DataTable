@@ -4,53 +4,53 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorSkill
 {
-	int _0024NCC();
+	int _0024jhC();
 
-	int _0024ckC();
+	int _0024YoC();
 
-	IEnumerable<int> _0024OCC();
+	IEnumerable<int> _0024khC();
 
-	void _0024pCC(int _1);
+	void _0024KhC(int _1);
 
-	void _0024PCC(List<int> _1);
+	void _0024lhC(List<int> _1);
 
-	void _0024qCC(int _1);
+	void _0024LhC(int _1);
 
-	void _0024QCC(List<int> _1);
+	void _0024mhC(List<int> _1);
 
-	IEnumerable<int> _0024rCC(bool _1 = false);
+	IEnumerable<int> _0024MhC(bool _1 = false);
 
-	void _0024RCC(int _1, int _1);
+	void _0024nhC(int _1, int _1);
 
-	IEnumerable<int> _0024sCC();
+	IEnumerable<int> _0024NhC();
 
-	void _0024SCC(int _1);
+	void _0024ohC(int _1);
 
-	void _0024tCC(List<int> _1);
+	void _0024OhC(List<int> _1);
 
-	void _0024TCC(int _1);
+	void _0024phC(int _1);
 
-	void _0024uCC(List<int> _1);
+	void _0024PhC(List<int> _1);
 
-	void _0024UCC(int _1, int _1);
+	void _0024qhC(int _1, int _1);
 
-	IEnumerable<int> _0024vCC(bool _1 = false);
+	IEnumerable<int> _0024QhC(bool _1 = false);
 
-	bool _0024VCC(bool _1, int _1, out int _1);
+	bool _0024rhC(bool _1, int _1, out int _1);
 
-	int _0024wCC();
+	int _0024RhC();
 
-	bool _0024WCC(bool _1, int _1, out int _1);
+	bool _0024shC(bool _1, int _1, out int _1);
 
-	bool _0024xCC();
+	bool _0024ShC();
 
-	bool _0024hCC();
+	bool _0024ChC();
 
-	bool _0024HCC(int _1, out int _1);
+	bool _0024dhC(int _1, out int _1);
 
-	void _0024iCC(int _1);
+	void _0024DhC(int _1);
 
-	IEnumerable<int> _0024ICC();
+	IEnumerable<int> _0024ehC();
 
-	Dictionary<int, int> _0024jCC();
+	Dictionary<int, int> _0024EhC();
 }

@@ -68,12 +68,12 @@ public class DelegateMissionItemUIController : UIControllerBase
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		DistrictType districtType = DistrictType.DistrictType_None;
-		if (projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtType, missionId))
+		if (projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtType, missionId))
 		{
-			projectUPlayerContext.GamePlayer._0024KUd(GameFunctionType.GameFunctionType_DelegateMission, m_missionId);
+			projectUPlayerContext.GamePlayer._0024Uzd(GameFunctionType.GameFunctionType_DelegateMission, m_missionId);
 			projectUPlayerContext.SaveRedPointData();
 			m_redMarkObj.SetActiveSafely(_1: false);
-			Singleton<EventManager>.Instance._0024sNb(EventID.LocalRedPointUpdate, 91);
+			Singleton<EventManager>.Instance._0024VNb(EventID.LocalRedPointUpdate, 91);
 		}
 	}
 
@@ -87,7 +87,7 @@ public class DelegateMissionItemUIController : UIControllerBase
 		m_missionId = _1;
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		DistrictType districtType = DistrictType.DistrictType_None;
-		m_redMarkObj.SetActiveSafely(projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtType, _1));
+		m_redMarkObj.SetActiveSafely(projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtType, _1));
 		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
 		if (_1)
 		{
@@ -97,7 +97,7 @@ public class DelegateMissionItemUIController : UIControllerBase
 		{
 			RefreshLockedView(configDataDelegateMissionInfo);
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
 		m_timeText.text = UIUtility.TimeSpanToString3(new TimeSpan(configDataDelegateMissionInfo.CompleteTime / 60, configDataDelegateMissionInfo.CompleteTime % 60, 0));
 		m_prestigeText.text = configDataDelegateMissionInfo.Prestige.ToString();
 		RefreshDropIcon(configDataDelegateMissionInfo);
@@ -108,12 +108,12 @@ public class DelegateMissionItemUIController : UIControllerBase
 		bool flag = false;
 		if (_1.MissionShowType == MissionShowType.MissionShowType_PlayerLevel)
 		{
-			if (GameStaticVar.gamePlayer._0024VdD() >= _1.MissionShowParam1)
+			if (GameStaticVar.gamePlayer._0024uiD() >= _1.MissionShowParam1)
 			{
 				flag = true;
 			}
 		}
-		else if (_1.MissionShowType == MissionShowType.MissionShowType_PrestigeLevel && (int)GameStaticVar.gamePlayer._0024rRD((DistrictType)_1.MissionShowParam1) >= _1.MissionShowParam2)
+		else if (_1.MissionShowType == MissionShowType.MissionShowType_PrestigeLevel && (int)GameStaticVar.gamePlayer._0024IxD((DistrictType)_1.MissionShowParam1) >= _1.MissionShowParam2)
 		{
 			flag = true;
 		}
@@ -124,12 +124,12 @@ public class DelegateMissionItemUIController : UIControllerBase
 			m_mainStateCtrl.SetToUIStateExtra("Lock");
 			if (delegateUnlockCondInfo.ConditionType == DelegateUnlockType.DelegateUnlockType_PrestigeLevel)
 			{
-				m_lockCondText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DelegateLockCondPrestige);
+				m_lockCondText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DelegateLockCondPrestige);
 				m_lockText.text = ConfigDataLoader.Instance.GetConfigDataPrestigeLevelInfo(delegateUnlockCondInfo.P2).Name;
 			}
 			else if (delegateUnlockCondInfo.ConditionType == DelegateUnlockType.DelegateUnlockType_PlayerLevel)
 			{
-				m_lockCondText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_DelegateLockCondPlayerLevel);
+				m_lockCondText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DelegateLockCondPlayerLevel);
 				m_lockText.text = delegateUnlockCondInfo.P1.ToString();
 			}
 		}

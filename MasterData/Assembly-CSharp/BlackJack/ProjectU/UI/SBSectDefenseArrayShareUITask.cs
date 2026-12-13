@@ -147,7 +147,7 @@ public sealed class SBSectDefenseArrayShareUITask(string _1) : UITask(typeof(SBS
 		SBSectDefenseImportNetTask sBSectDefenseImportNetTask = new SBSectDefenseImportNetTask(_1);
 		sBSectDefenseImportNetTask.EventOnStop += (Task task) =>
 		{
-			if (!(task is SBSectDefenseImportNetTask { Result: 0, DefenseInfo: not null } sBSectDefenseImportNetTask2) || sBSectDefenseImportNetTask2.DefenseInfo.SeasonId != GameStaticVar.gamePlayer._0024SyD())
+			if (!(task is SBSectDefenseImportNetTask { Result: 0, DefenseInfo: not null } sBSectDefenseImportNetTask2) || sBSectDefenseImportNetTask2.DefenseInfo.SeasonId != GameStaticVar.gamePlayer._0024QDe())
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectShareCodeExpire);
 			}

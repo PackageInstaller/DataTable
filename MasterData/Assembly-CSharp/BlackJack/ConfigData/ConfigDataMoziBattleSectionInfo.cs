@@ -295,7 +295,7 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SectionDescStrKey
@@ -310,7 +310,7 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 		}
 	}
 
-	public string SectionDesc => ConfigDataUtils._0024kGb(SectionDescStrKey);
+	public string SectionDesc => ConfigDataUtils._0024MGb(SectionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziBattleSectionInfo()

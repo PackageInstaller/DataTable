@@ -131,7 +131,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockTipStrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024kGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenBossChallengeInfo()

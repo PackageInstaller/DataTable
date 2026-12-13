@@ -205,7 +205,7 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 		{
 			return;
 		}
-		m_roundInfo = GameStaticVar.gamePlayer._0024ebD();
+		m_roundInfo = GameStaticVar.gamePlayer._0024CgD();
 		if (m_halfPartId == m_roundInfo.FirstHalfConfId || m_halfPartId == m_roundInfo.SecondHalfConfId)
 		{
 			return;
@@ -219,7 +219,7 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 				break;
 			}
 		}
-		m_halfPartId = ((m_roundInfo.FirstHalfPass & flag) ? m_roundInfo.SecondHalfConfId : m_roundInfo._0024zdb().ID);
+		m_halfPartId = ((m_roundInfo.FirstHalfPass & flag) ? m_roundInfo.SecondHalfConfId : m_roundInfo._0024ADb().ID);
 	}
 
 	protected override void UpdateView()
@@ -270,8 +270,8 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 	private void OnSweepButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnSweepButtonClick");
-		int num = GameStaticVar.gamePlayer._0024FbD();
-		if (!GameStaticVar.gamePlayer._0024ibD(num, out var _2) && _2 != 2005 && _2 != 15106)
+		int num = GameStaticVar.gamePlayer._0024egD();
+		if (!GameStaticVar.gamePlayer._0024GgD(num, out var _2) && _2 != 2005 && _2 != 15106)
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 		}
@@ -347,9 +347,9 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 	private void OnFirstHalfButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnFirstHalfButtonClick");
-		if (m_roundInfo._0024zdb().ID != m_halfPartId)
+		if (m_roundInfo._0024ADb().ID != m_halfPartId)
 		{
-			m_halfPartId = m_roundInfo._0024zdb().ID;
+			m_halfPartId = m_roundInfo._0024ADb().ID;
 			StartUpdatePipeLine();
 		}
 	}
@@ -357,9 +357,9 @@ public class SoulAbyssNewHardUITask(string _1) : UITask(typeof(SoulAbyssNewHardU
 	private void OnLastHalfButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("SoulAbyssNewHardUITask.OnLastHalfButtonClick");
-		if (m_roundInfo._0024Zdb().ID != m_halfPartId)
+		if (m_roundInfo._0024bDb().ID != m_halfPartId)
 		{
-			m_halfPartId = m_roundInfo._0024Zdb().ID;
+			m_halfPartId = m_roundInfo._0024bDb().ID;
 			StartUpdatePipeLine();
 		}
 	}

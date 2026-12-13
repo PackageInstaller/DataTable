@@ -9,7 +9,7 @@ public class NewPlayerGiftUtility
 {
 	public static ILBOperationalActivityBase GetNewPlayerGiftActivityInfo()
 	{
-		return GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_PlayerLevelUp)?.FirstOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024ECe().ActivityClientType == OperationalActivityType.OperationalActivityType_PlayerLevelUp);
+		return GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_PlayerLevelUp)?.FirstOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024QIe().ActivityClientType == OperationalActivityType.OperationalActivityType_PlayerLevelUp);
 	}
 
 	public static int SortForNewPlayerLimitGift(GiftWareItemData _1, GiftWareItemData _1)

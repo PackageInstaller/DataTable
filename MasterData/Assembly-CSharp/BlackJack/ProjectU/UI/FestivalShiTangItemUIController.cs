@@ -53,16 +53,16 @@ public class FestivalShiTangItemUIController : UIControllerBase
 			return;
 		}
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, _1.ID, out _2);
-		string text = (GameStaticVar.gamePlayer._0024xTD(_1.ID) ? "Finished" : "Normal");
+		bool flag = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out _2);
+		string text = (GameStaticVar.gamePlayer._0024OzD(_1.ID) ? "Finished" : "Normal");
 		if (!flag)
 		{
 			text = ((_2 == 7310) ? "TimeLimit" : "Lock");
 			if (_2 == 7310)
 			{
 				DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-				DateTime dateTime = GameStaticVar.gamePlayer._0024eTD(configDataUnrealSeaSetting.ActivityID)._0024FCe().AddDays(SeaInfoCnf.DaysSinceFuncOpen);
-				int num = (int)Math.Ceiling(GameStaticVar.gamePlayer._0024fDD(dateTime).Subtract(currServerTime).TotalDays);
+				DateTime dateTime = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID)._0024RIe().AddDays(SeaInfoCnf.DaysSinceFuncOpen);
+				int num = (int)Math.Ceiling(GameStaticVar.gamePlayer._0024DID(dateTime).Subtract(currServerTime).TotalDays);
 				string text2 = string.Format(StringTableId.StringTableId_TianDiZhanJiChallengeTimeLocked.GetString(), num);
 				m_timeTxt.SetTextSafely(text2);
 			}

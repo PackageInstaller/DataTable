@@ -32,7 +32,7 @@ public class CharacterStarCrystalInfo
 		}
 	}
 
-	public CharacterStarCrystalInfo _0024Xgb()
+	public CharacterStarCrystalInfo _0024aGb()
 	{
 		CharacterStarCrystalInfo characterStarCrystalInfo = new CharacterStarCrystalInfo();
 		foreach (KeyValuePair<int, int> item in StarCrystalSlot)
@@ -49,7 +49,7 @@ public class CharacterStarCrystalInfo
 		}
 		foreach (KeyValuePair<int, CharacterStarCrystalCondenseLog> starCrystalCondenseLog in StarCrystalCondenseLogs)
 		{
-			characterStarCrystalInfo.StarCrystalCondenseLogs.set_Item(starCrystalCondenseLog.Key, starCrystalCondenseLog.Value._0024Ygb());
+			characterStarCrystalInfo.StarCrystalCondenseLogs.set_Item(starCrystalCondenseLog.Key, starCrystalCondenseLog.Value._0024bGb());
 		}
 		return characterStarCrystalInfo;
 	}
@@ -87,7 +87,7 @@ public class CharacterStarCrystalInfo
 		return stringBuilder.ToString();
 	}
 
-	public static CharacterStarCrystalInfo _0024ygb(CharInstanceStarCrystalInfo _1)
+	public static CharacterStarCrystalInfo _0024AGb(CharInstanceStarCrystalInfo _1)
 	{
 		CharacterStarCrystalInfo characterStarCrystalInfo = new CharacterStarCrystalInfo();
 		foreach (KeyValuePair<int, int> item in _1.StarCrystalSlot)

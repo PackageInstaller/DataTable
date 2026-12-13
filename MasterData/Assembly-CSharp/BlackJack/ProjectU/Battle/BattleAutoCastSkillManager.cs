@@ -218,8 +218,8 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 				{
 					GameStaticVar.playerContext.RemoveFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, battleActorFaBao._0024Hj(), out );
 				}
-				GameStaticVar.playerContext.SetFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, faBaoActor._0024WKd(), 1, out );
-				m_curActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(faBaoActor._0024vjC());
+				GameStaticVar.playerContext.SetFaBaoActorInFormation(ControllerId.ControllerId_AttackPlayer0, faBaoActor._0024Zpd(), 1, out );
+				m_curActorInfo = BattleActorInfoManager.Instance.GetFaBaoActorInfo(faBaoActor._0024RNC());
 				yield break;
 			}
 			m_allFaBaoActors.Clear();
@@ -232,15 +232,15 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 			yield break;
 		}
 		IStaticActor staticActor = m_allStaticActors.get_Item(m_curActorIndex);
-		staticActor._0024nHd();
-		staticActor._0024PCC(staticActor._0024rCC().ToList());
+		staticActor._0024Pmd();
+		staticActor._0024lhC(staticActor._0024MhC().ToList());
 		if (m_curActorInfo != null)
 		{
 			GameStaticVar.playerContext.RemovePlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, m_curActorInfo.ActorId, out );
 		}
-		if (!GameStaticVar.playerContext.SetPlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, staticActor._0024oGD(), m_fixedGrid2D, out ))
+		if (!GameStaticVar.playerContext.SetPlayerActorInFormation(ControllerId.ControllerId_AttackPlayer0, staticActor._0024MLD(), m_fixedGrid2D, out ))
 		{
-			LogError($"UpdateCurrentActor error curActorIndex = {m_curActorIndex}, charactorId = {staticActor._0024QeC()}");
+			LogError($"UpdateCurrentActor error curActorIndex = {m_curActorIndex}, charactorId = {staticActor._0024MIC()}");
 		}
 		SceneActorBase sceneActor = null;
 		while (sceneActor == null)
@@ -266,7 +266,7 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 		ActorSkillNormalAttackBase normalSkill = m_curActorInfo.NormalSkill;
 		if (normalSkill != null)
 		{
-			m_curSkillIds.Add(normalSkill._0024AoC());
+			m_curSkillIds.Add(normalSkill._0024XsC());
 		}
 		List<SkillWrap> positiveSkills = m_curActorInfo.PositiveSkills;
 		int count = positiveSkills.Count;
@@ -327,11 +327,11 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 		int deviceLimitMemory2 = GameManager.GetDeviceLimitMemory();
 		Log(StrExt.Format("[skillMemory]|begin|actor={0}|skill={1}|memory={2}", m_curActorInfo.CharacterId, num, deviceLimitMemory2));
 		BattleActorChar battleActor = m_curActorInfo.BattleActor;
-		if (battleActor._0024XCC(num) == null)
+		if (battleActor._0024thC(num) == null)
 		{
-			battleActor._0024EdC(num);
+			battleActor._0024aHC(num);
 		}
-		if (!m_curActorInfo._0024FTb(num, grid2D, m_emptyGrid2D, out var _))
+		if (!m_curActorInfo._0024kTb(num, grid2D, m_emptyGrid2D, out var _))
 		{
 			LogError("has error; next");
 			Next();
@@ -394,17 +394,17 @@ public class BattleAutoCastSkillManager : Singleton<BattleAutoCastSkillManager>
 	private void ResetDefaultData()
 	{
 		m_friendActor.transform.position = m_friendWorldPos;
-		m_friendActorInfo._0024jtb(m_friendGrid);
+		m_friendActorInfo._0024Ntb(m_friendGrid);
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_emptyGrid2D, ActorType.Facilitie);
 		if (sceneActor != null && sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo.BattleActor != null)
 		{
-			sceneActor.BattleActorInfo.BattleActor._0024SEC();
+			sceneActor.BattleActorInfo.BattleActor._0024OjC();
 			RemoveSceneActor(sceneActor.ActorId);
 		}
 		sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_emptyGrid2D, ActorType.Actor);
 		if (sceneActor != null && sceneActor.BattleActorInfo != null && sceneActor.BattleActorInfo.BattleActor != null && sceneActor.BattleActorInfo != m_curActorInfo && sceneActor.BattleActorInfo != m_friendActorInfo)
 		{
-			sceneActor.BattleActorInfo.BattleActor._0024SEC();
+			sceneActor.BattleActorInfo.BattleActor._0024OjC();
 			RemoveSceneActor(sceneActor.ActorId);
 		}
 	}

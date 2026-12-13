@@ -9,9 +9,9 @@ public class ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe : ActorBufBase
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
+		base._0024HkC();
 	}
 
 	public int _0024jJ()

@@ -25,7 +25,7 @@ internal class GamePlotSubEntranceUIControllerBase : UIControllerBase
 		{
 			int  = 0;
 			int _2 = 0;
-			GameStaticVar.gamePlayer._0024MXd(CatalogInfoId, out , out _2);
+			GameStaticVar.gamePlayer._0024WcD(CatalogInfoId, out , out _2);
 			if ( != 0)
 			{
 				return (float)_2 / (float);

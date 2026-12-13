@@ -60,7 +60,7 @@ public class ArtifactQuestItemUIController : UIControllerBase
 
 	private void ShowInternalItem()
 	{
-		m_descText.text = ConfigDataUtils._0024kGb(AchievementInfoConf.AchieveDescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(AchievementInfoConf.AchieveDescStrKey);
 		m_confirmButton.SetActiveSafely(_1: false);
 		m_rewardButton.SetActiveSafely(_1: false);
 		bool flag = false;
@@ -73,21 +73,21 @@ public class ArtifactQuestItemUIController : UIControllerBase
 		else
 		{
 			m_panelState.SetToUIStateExtra("Normal", true);
-			CharacterAchievementCompleteType completeType = ActorProcessingAchievement._0024agd().CompleteType;
+			CharacterAchievementCompleteType completeType = ActorProcessingAchievement._0024CKd().CompleteType;
 			bool flag3 = true;
-			if (ActorProcessingAchievement._0024cgd())
+			if (ActorProcessingAchievement._0024EKd())
 			{
 				flag3 = false;
 			}
-			else if (ActorProcessingAchievement._0024agd().GoToFunction == GameFunctionType.GameFunctionType_None && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponBattlerComplete && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponDialogComplete)
+			else if (ActorProcessingAchievement._0024CKd().GoToFunction == GameFunctionType.GameFunctionType_None && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponBattlerComplete && completeType != CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponDialogComplete)
 			{
 				flag3 = false;
 			}
 			m_confirmButton.SetActiveSafely(flag3);
-			bool flag4 = ActorProcessingAchievement._0024agd().DropReward != 0 && ActorProcessingAchievement._0024cgd() && !ActorProcessingAchievement._0024Cgd();
+			bool flag4 = ActorProcessingAchievement._0024CKd().DropReward != 0 && ActorProcessingAchievement._0024EKd() && !ActorProcessingAchievement._0024fKd();
 			m_rewardButton.SetActiveSafely(flag4);
 			flag2 = true;
-			flag = ActorProcessingAchievement._0024cgd();
+			flag = ActorProcessingAchievement._0024EKd();
 		}
 		m_item.SetActiveSafely(!IsFirst);
 		m_item2.SetActiveSafely(IsFirst);

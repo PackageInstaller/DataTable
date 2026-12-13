@@ -106,7 +106,7 @@ public class FaBaoBagUITask(string _1) : UITask(typeof(FaBaoBagUITask).Name)
 	{
 		m_items.Clear();
 		m_confLst.Clear();
-		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024LnD().ToList();
+		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024BSD().ToList();
 		if (list.Count > 0)
 		{
 			foreach (FaBaoLinbaoHandBookInfo item in list)

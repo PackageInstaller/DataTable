@@ -83,7 +83,7 @@ public class UnrealSeaShenMoUITask(string _1) : UITask(typeof(UnrealSeaShenMoUIT
 
 	public static UnrealSeaShenMoUITask StartUITaskByActivityId(UIIntent _1, int _1, int _1 = 0, Action _1 = null, Action<bool> _1 = null)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
 		if (unrealSeaSettingIdByActivityId != 0)
 		{
@@ -245,7 +245,7 @@ public class UnrealSeaShenMoUITask(string _1) : UITask(typeof(UnrealSeaShenMoUIT
 					break;
 				}
 				m_unrealSeaId = i;
-				if (!GameStaticVar.gamePlayer._0024xTD(i))
+				if (!GameStaticVar.gamePlayer._0024OzD(i))
 				{
 					break;
 				}
@@ -302,11 +302,11 @@ public class UnrealSeaShenMoUITask(string _1) : UITask(typeof(UnrealSeaShenMoUIT
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		int dayOfYear = UnnaturalTimeCalculator._0024RMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
@@ -395,11 +395,11 @@ public class UnrealSeaShenMoUITask(string _1) : UITask(typeof(UnrealSeaShenMoUIT
 	private bool CheckSectionOpen(int _1, int _1, bool _1 = false)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024yTD(_1, _1, out _2))
+		if (!GameStaticVar.gamePlayer._0024PzD(_1, _1, out _2))
 		{
 			if (_1)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 				if (iLBOperationalActivityBase != null)
 				{
 					switch (_2)
@@ -407,28 +407,28 @@ public class UnrealSeaShenMoUITask(string _1) : UITask(typeof(UnrealSeaShenMoUIT
 					case 7310:
 					{
 						DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-						DateTime dateTime = iLBOperationalActivityBase._0024FCe();
+						DateTime dateTime = iLBOperationalActivityBase._0024RIe();
 						ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
 						if (configDataUnrealSeaInfo.DaysSinceFuncOpen <= 0)
 						{
 							break;
 						}
 						DateTime dateTime2 = dateTime.AddDays(configDataUnrealSeaInfo.DaysSinceFuncOpen);
-						dateTime2 = GameStaticVar.gamePlayer._0024fDD(dateTime2);
+						dateTime2 = GameStaticVar.gamePlayer._0024DID(dateTime2);
 						if (currServerTime < dateTime2)
 						{
 							TimeSpan timeSpan = dateTime2 - currServerTime;
 							if (timeSpan.Days > 0)
 							{
-								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays), timeSpan.Days + 1));
+								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), timeSpan.Days + 1));
 								return false;
 							}
 							if (timeSpan.Hours > 0)
 							{
-								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterTip), string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Hour), timeSpan.Hours)));
+								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterTip), string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Hour), timeSpan.Hours)));
 								return false;
 							}
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterTip), string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Format_Minute), (timeSpan.Minutes <= 0) ? 1 : timeSpan.Minutes)));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterTip), string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Format_Minute), (timeSpan.Minutes <= 0) ? 1 : timeSpan.Minutes)));
 							return false;
 						}
 						break;
@@ -483,7 +483,7 @@ public class UnrealSeaShenMoUITask(string _1) : UITask(typeof(UnrealSeaShenMoUIT
 		int num;
 		if (activityInfo != null)
 		{
-			num = (activityInfo._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
+			num = (activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
 			if (num != 0)
 			{
 				goto IL_0030;

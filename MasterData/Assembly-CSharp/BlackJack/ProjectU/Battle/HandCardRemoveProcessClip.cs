@@ -35,7 +35,7 @@ public class HandCardRemoveProcessClip : ActionProcessClip
 
 	private void PlayerProcess(ActionProcessHandCardRemove _1)
 	{
-		Singleton<EventManager>.Instance._0024tNb<List<BattleSouShenCard>, SouShenCardRemoveSrcType, Action>(EventID.SouShenBattleRemoveCardFromHand, _1.m_cards, _1.m_srcType, OnPlayerProcessEnd);
+		Singleton<EventManager>.Instance._0024WNb<List<BattleSouShenCard>, SouShenCardRemoveSrcType, Action>(EventID.SouShenBattleRemoveCardFromHand, _1.m_cards, _1.m_srcType, OnPlayerProcessEnd);
 	}
 
 	private void OnPlayerProcessEnd()
@@ -47,7 +47,7 @@ public class HandCardRemoveProcessClip : ActionProcessClip
 	{
 		foreach (BattleSouShenCard card in _1.m_cards)
 		{
-			Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(_1.m_controllerId, card._0024NLA());
+			Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(_1.m_controllerId, card._0024sLA());
 		}
 		End();
 	}

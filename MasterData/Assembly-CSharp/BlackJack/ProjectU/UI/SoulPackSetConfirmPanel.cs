@@ -49,7 +49,7 @@ public class SoulPackSetConfirmPanel : UIControllerBase
 
 	public void Show(List<KeyValuePair<long, int>> _1, Action _1, CharacterDetailDataType _1)
 	{
-		m_txtTitle.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip2), _1.Count);
+		m_txtTitle.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip2), _1.Count);
 		m_stateCtrl.SetToUIStateExtra("Open");
 		onConfirm = _1;
 		m_itemList.ClearItem();
@@ -63,7 +63,7 @@ public class SoulPackSetConfirmPanel : UIControllerBase
 	public void Show(int _1, SoulStonePackViewInfo _1, Action _1, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
 	{
 		int num = Array.FindAll(_1.m_hostCharIds, (int num3) => num3 != 0 && num3 != _1).Length;
-		m_txtTitle.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip2), num);
+		m_txtTitle.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip2), num);
 		m_stateCtrl.SetToUIStateExtra("Open");
 		onConfirm = _1;
 		m_itemList.ClearItem();

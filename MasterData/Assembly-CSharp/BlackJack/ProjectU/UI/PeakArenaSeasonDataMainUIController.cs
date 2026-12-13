@@ -132,14 +132,14 @@ public class PeakArenaSeasonDataMainUIController : UIControllerBase
 		m_mainState.SetToUIStateExtra("Show");
 		m_shareBtn.SetActiveSafely(!m_toggles.get_Item(1).isOn);
 		m_achieveBtn.SetActiveSafely(m_toggles.get_Item(1).isOn);
-		m_currentShowingSeasonId = GameStaticVar.gamePlayer._0024xuD();
-		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024PsD(m_currentShowingSeasonId);
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024OSD();
+		m_currentShowingSeasonId = GameStaticVar.gamePlayer._0024OZD();
+		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024hXD(m_currentShowingSeasonId);
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
 		UIUtility.SetPlayerHead(userSummary, m_playerHeader, null, m_headerFrameDummy.transform, _1: false);
 		m_playerLevel.SetTextSafely(userSummary.Level);
 		UIUtility.SetPlayerNameplate(m_mingPaiDummy.transform, userSummary.EquipTitleId);
 		m_playerName.SetTextSafely(userSummary.Name);
-		PeakArenaUtils.AttachGradeIcon(GameStaticVar.gamePlayer._0024cAD().Grade, m_gradeIconDummy.transform, _1: true);
+		PeakArenaUtils.AttachGradeIcon(GameStaticVar.gamePlayer._0024AFD().Grade, m_gradeIconDummy.transform, _1: true);
 		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(peakArenaPlayerSeasonInfo?.Grade ?? 0);
 		m_grade.SetTextSafely(configDataPeakArenaDanInfo?.Name ?? "— —");
 		m_score.SetTextSafely(peakArenaPlayerSeasonInfo?.Score.ToString() ?? StringTableId.StringTableId_None.GetString());
@@ -152,9 +152,9 @@ public class PeakArenaSeasonDataMainUIController : UIControllerBase
 		{
 			m_toggles.get_Item(_1).isOn = true;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024psD().Any((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.SeasonId != m_currentShowingSeasonId);
+		bool flag = GameStaticVar.gamePlayer._0024GXD().Any((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.SeasonId != m_currentShowingSeasonId);
 		m_toggles.get_Item(m_toggles.Count - 1).SetActiveSafely(flag);
-		m_heroToggleRedComp._0024cpb();
+		m_heroToggleRedComp._0024Fpb();
 	}
 
 	public void UpdateRank(int _1)

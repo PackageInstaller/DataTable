@@ -301,7 +301,7 @@ public class WangZhiYuanUIController : UIControllerBase
 			Image component = _1.GetComponent<Image>();
 			if (component != null)
 			{
-				string text = SkillUIInfo._0024VSb(_1, _1);
+				string text = SkillUIInfo._0024atb(_1, _1);
 				component.SetSpriteSafely(AssetUtility.GetSprite(text));
 			}
 		}
@@ -334,8 +334,8 @@ public class WangZhiYuanUIController : UIControllerBase
 
 	private void QueryAndUpdateRank()
 	{
-		string key = RankingListHelper._0024vkb(RankingListType.RankingListType_AbyssReappearDamage, m_currLevelInfo.LevelId);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(key);
+		string key = RankingListHelper._0024Ykb(RankingListType.RankingListType_AbyssReappearDamage, m_currLevelInfo.LevelId);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
 		if (rankingListInfo == null)
 		{
 			RankingListNetTask rankingListNetTask = new RankingListNetTask(RankingListType.RankingListType_AbyssReappearDamage, m_currLevelInfo.LevelId);
@@ -348,7 +348,7 @@ public class WangZhiYuanUIController : UIControllerBase
 				}
 				else
 				{
-					rankingListInfo = GameStaticVar.gamePlayer._0024BUd(key);
+					rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
 					UpdateRank(rankingListInfo);
 				}
 			};

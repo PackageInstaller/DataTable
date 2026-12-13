@@ -7,132 +7,48 @@ namespace BlackJack.ProjectU.Common;
 public class GuildSummaryInfo
 {
 	[CompilerGenerated]
-	private ulong _0024qHA;
+	private ulong _0024tHA;
 
 	[CompilerGenerated]
-	private string _0024QHA;
+	private string _0024THA;
 
 	[CompilerGenerated]
-	private int _0024rHA;
+	private int _0024uHA;
 
 	[CompilerGenerated]
-	private int _0024RHA;
+	private int _0024UHA;
 
 	[CompilerGenerated]
-	private string _0024sHA;
+	private string _0024vHA;
 
 	[CompilerGenerated]
-	private GuildMemberInfo _0024SHA;
+	private GuildMemberInfo _0024VHA;
 
 	[CompilerGenerated]
-	private bool _0024tHA;
-
-	[CompilerGenerated]
-	private int _0024THA;
-
-	[CompilerGenerated]
-	private bool _0024uHA;
-
-	[CompilerGenerated]
-	private bool _0024UHA;
-
-	[CompilerGenerated]
-	private long _0024vHA;
-
-	[CompilerGenerated]
-	private DateTime _0024VHA;
-
-	[CompilerGenerated]
-	private int _0024wHA;
+	private bool _0024wHA;
 
 	[CompilerGenerated]
 	private int _0024WHA;
 
+	[CompilerGenerated]
+	private bool _0024xHA;
+
+	[CompilerGenerated]
+	private bool _0024XHA;
+
+	[CompilerGenerated]
+	private long _0024yHA;
+
+	[CompilerGenerated]
+	private DateTime _0024YHA;
+
+	[CompilerGenerated]
+	private int _0024zHA;
+
+	[CompilerGenerated]
+	private int _0024ZHA;
+
 	public ulong GuildId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024qHA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024qHA = value;
-		}
-	}
-
-	public string GuildName
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024QHA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024QHA = value;
-		}
-	}
-
-	public int Fight
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024rHA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024rHA = value;
-		}
-	}
-
-	public int LastWeekActivities
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024RHA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024RHA = value;
-		}
-	}
-
-	public string Announcement
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024sHA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024sHA = value;
-		}
-	}
-
-	public GuildMemberInfo Chairman
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024SHA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024SHA = value;
-		}
-	}
-
-	public bool HaveSendJoinReq
 	{
 		[CompilerGenerated]
 		get
@@ -146,7 +62,7 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public int MemberCount
+	public string GuildName
 	{
 		[CompilerGenerated]
 		get
@@ -160,7 +76,7 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public bool AutoJoin
+	public int Fight
 	{
 		[CompilerGenerated]
 		get
@@ -174,7 +90,7 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public bool IsMemberFlowFrequently
+	public int LastWeekActivities
 	{
 		[CompilerGenerated]
 		get
@@ -188,7 +104,7 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public long LastWeekMemberActivity
+	public string Announcement
 	{
 		[CompilerGenerated]
 		get
@@ -202,7 +118,7 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public DateTime LastRecruitTime
+	public GuildMemberInfo Chairman
 	{
 		[CompilerGenerated]
 		get
@@ -216,7 +132,7 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public int CompleteExpeditionCount
+	public bool HaveSendJoinReq
 	{
 		[CompilerGenerated]
 		get
@@ -230,7 +146,7 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public int GuildBattleGradeScore
+	public int MemberCount
 	{
 		[CompilerGenerated]
 		get
@@ -244,7 +160,91 @@ public class GuildSummaryInfo
 		}
 	}
 
-	public GuildSimpleInfo _0024GIb()
+	public bool AutoJoin
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024xHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024xHA = value;
+		}
+	}
+
+	public bool IsMemberFlowFrequently
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024XHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024XHA = value;
+		}
+	}
+
+	public long LastWeekMemberActivity
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024yHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024yHA = value;
+		}
+	}
+
+	public DateTime LastRecruitTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024YHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024YHA = value;
+		}
+	}
+
+	public int CompleteExpeditionCount
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024zHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024zHA = value;
+		}
+	}
+
+	public int GuildBattleGradeScore
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ZHA;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024ZHA = value;
+		}
+	}
+
+	public GuildSimpleInfo _0024jIb()
 	{
 		return new GuildSimpleInfo
 		{

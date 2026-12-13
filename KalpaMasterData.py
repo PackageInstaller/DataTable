@@ -18,6 +18,7 @@ from KalpaCommon import (
     MASTER_STATE_FILE,
     TABLES_SUBDIR,
     TARGET_BUNDLE_NAME,
+    assets_platform_dir,
     console,
     load_json_file,
     mode_root,
@@ -92,11 +93,12 @@ def extract_bundle_manifest_from_bytes(bundle_data: bytes) -> Dict[str, Any]:
             continue
         for key in ("m_bundleList", "bundleList"):
             if isinstance(tt.get(key), list):
+                manifest_name = tt.get("m_Name") or "BundleDataStandaloneWindows64"
                 console.print(
-                    "[bold green]✔ 成功解析出目标清单 (Name: BundleDataAndroid)[/]"
+                    f"[bold green]✔ 成功解析出目标清单 (Name: {manifest_name})[/]"
                 )
                 return tt
-    raise RuntimeError("未找到可用的 BundleDataAndroid 清单对象")
+    raise RuntimeError("未找到可用的 BundleDataStandaloneWindows64 清单对象")
 
 
 def collect_configdata_assets_from_bytes(bundle_data: bytes) -> Dict[str, bytes]:
@@ -357,7 +359,7 @@ def ensure_datatable(
     manifest: Optional[Tuple[str, List[Dict[str, Any]]]] = None,
 ) -> Tuple[Path, Dict[str, Any]]:
     """确保数据表 configdata_abs.b 存在且是最新版本（只下载这一个包）。"""
-    dest = mode_root(out_root) / "Assets" / "Android" / TARGET_BUNDLE_NAME
+    dest = assets_platform_dir(out_root) / TARGET_BUNDLE_NAME
     report = sync_bundles(
         out_root, "数据表", lambda n: n == TARGET_BUNDLE_NAME, args, manifest=manifest
     )

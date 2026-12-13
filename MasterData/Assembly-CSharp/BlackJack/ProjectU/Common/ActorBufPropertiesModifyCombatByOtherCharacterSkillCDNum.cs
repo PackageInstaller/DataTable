@@ -11,57 +11,57 @@ public class ActorBufPropertiesModifyCombatByOtherCharacterSkillCDNum : ActorBuf
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 	}
 
-	protected override bool _0024MgC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
 	{
-		if (base._0024MgC(_1, out var _2))
+		if (base._0024jKC(_1, out var _2))
 		{
-			_1 = _2 * new Fix64(_0024LQ());
+			_1 = _2 * new Fix64(_0024lQ());
 			return true;
 		}
 		_1 = Fix64.Zero;
 		return false;
 	}
 
-	protected int _0024LQ()
+	protected int _0024lQ()
 	{
-		List<BattleActorChar> list = ActorBufTargetFilter._0024uT(_0024El(), m_owner, _0024mQ(), _0024MQ(), -1, _1: false, null, this);
+		List<BattleActorChar> list = ActorBufTargetFilter._0024hBA(_0024El(), m_owner, _0024LQ(), _0024mQ(), -1, _1: false, null, this);
 		int num = 0;
 		foreach (BattleActorChar item in list)
 		{
-			foreach (ActorSkillBase item2 in item._0024JCC())
+			foreach (ActorSkillBase item2 in item._0024fhC())
 			{
-				if (item2._0024AoC() != m_owner._0024NCC() && item2._0024BoC() > 0)
+				if (item2._0024XsC() != m_owner._0024jhC() && item2._0024YsC() > 0)
 				{
 					num++;
 				}
 			}
 		}
-		if (_0024nQ() == -1)
+		if (_0024MQ() == -1)
 		{
 			return num;
 		}
-		if (num >= _0024nQ())
+		if (num >= _0024MQ())
 		{
-			return _0024nQ();
+			return _0024MQ();
 		}
 		return num;
 	}
 
-	private int _0024mQ()
+	private int _0024LQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024MQ()
+	private int _0024mQ()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024nQ()
+	private int _0024MQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

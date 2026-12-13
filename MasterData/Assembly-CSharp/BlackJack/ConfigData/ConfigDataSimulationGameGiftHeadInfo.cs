@@ -73,7 +73,7 @@ public sealed class ConfigDataSimulationGameGiftHeadInfo : IMessage<ConfigDataSi
 		}
 	}
 
-	public string SayInfo => ConfigDataUtils._0024kGb(NameStrKey);
+	public string SayInfo => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSimulationGameGiftHeadInfo()

@@ -158,7 +158,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 			ILBSpringFestivalLionDanceOperationalActivityBase lionDanceActivity = SpringMusicDataHelper.GetLionDanceActivity();
 			if (lionDanceActivity != null)
 			{
-				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024Ade(songInfo.ID));
+				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024Mje(songInfo.ID));
 			}
 			m_uiCtrl.m_txtTopUnlockTime.text = text;
 		}
@@ -167,7 +167,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 	public override void Quit()
 	{
 		base.Quit();
-		Singleton<EventManager>.Instance._0024RNb(EventID.SpringFestival_RedPointUpdate);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_RedPointUpdate);
 	}
 
 	public override GameFunctionType GetGameFunctionType()
@@ -182,7 +182,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 
 	public override string GetTitleText()
 	{
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_MusicGameTitle1);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_MusicGameTitle1);
 	}
 
 	public override bool IsSongUnlock(int _1)
@@ -219,7 +219,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 			string text = string.Empty;
 			if (lionDanceActivity != null)
 			{
-				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024Ade(_1.m_songInfo.ID));
+				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024Mje(_1.m_songInfo.ID));
 				TipWindowUITask.ShowTipWindow(text);
 			}
 			BaseMusicGameUITask.Log($"曲目ID'{_1.m_songInfo.ID}'还未解锁 {text}");
@@ -236,7 +236,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 	public override void RefreshRedPoint()
 	{
 		bool flag = SpringMusicDataHelper.HasLionDanceAchievementRedPoint();
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_LIONDANCE_ACHIEVEMENT, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_LIONDANCE_ACHIEVEMENT, flag ? 1 : 0);
 	}
 
 	public override void MarkRedPointsAsRead(List<int> _1)

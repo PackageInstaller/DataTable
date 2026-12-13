@@ -34,16 +34,16 @@ public class XiYouUnlockUIController : UIControllerBase
 		TimeSpan timeSpan = TimeSpan.Zero;
 		if (_1.DaysSinceFuncOpen != 0)
 		{
-			DateTime dateTime = DunHuangHelper.GetActivityInfo()._0024FCe();
-			DateTime dateTime2 = GameStaticVar.gamePlayer._0024Jpd();
+			DateTime dateTime = DunHuangHelper.GetActivityInfo()._0024RIe();
+			DateTime dateTime2 = GameStaticVar.gamePlayer._0024NTd();
 			DateTime dateTime3 = dateTime.AddDays(_1.DaysSinceFuncOpen);
-			DateTime dateTime4 = GameStaticVar.gamePlayer._0024fDD(dateTime3);
+			DateTime dateTime4 = GameStaticVar.gamePlayer._0024DID(dateTime3);
 			if (dateTime2 < dateTime4)
 			{
 				timeSpan = dateTime4 - dateTime2;
 			}
 			string arg = UIUtility.TimeSpanToString(timeSpan);
-			arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
+			arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
 			m_chapterTime.text = arg;
 		}
 	}

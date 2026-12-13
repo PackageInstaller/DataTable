@@ -281,7 +281,7 @@ public class NankeDreamMainUIController : UIControllerBase
 		foreach (ConfigDataRiftReviewAchievementDialogue nankeDreamAchievementDialogueInfo in NankeDreamUtils.GetNankeDreamAchievementDialogueInfos())
 		{
 			int iD = nankeDreamAchievementDialogueInfo.ID;
-			if (GameStaticVar.gamePlayer._0024axD(iD, out var ) &&  == 0)
+			if (GameStaticVar.gamePlayer._0024Rce(iD, out var ) &&  == 0)
 			{
 				m_achievementDialogueConfig = nankeDreamAchievementDialogueInfo;
 				m_dialogBubbleButtonUIStateController.SetToUIStateExtra("Show");

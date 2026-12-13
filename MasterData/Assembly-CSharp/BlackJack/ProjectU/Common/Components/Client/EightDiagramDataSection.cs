@@ -10,10 +10,10 @@ public sealed class EightDiagramDataSection : EightDiagramDataSectionBase, IClie
 	{
 		ClearInitedData();
 		EightDiagramDataSectionNtf eightDiagramDataSectionNtf = _1 as EightDiagramDataSectionNtf;
-		_0024jcb((ushort)eightDiagramDataSectionNtf.Version, (ushort)eightDiagramDataSectionNtf.Version);
+		_0024Kcb((ushort)eightDiagramDataSectionNtf.Version, (ushort)eightDiagramDataSectionNtf.Version);
 		foreach (ProEightDiagramFightRecord fightRecord in eightDiagramDataSectionNtf.FightRecords)
 		{
-			EightDiagramFightRecord eightDiagramFightRecord = PBTransformer._0024ezb(fightRecord);
+			EightDiagramFightRecord eightDiagramFightRecord = PBTransformer._0024Jzb(fightRecord);
 			if (!m_fightRecords.ContainsKey(eightDiagramFightRecord.LevelId))
 			{
 				m_fightRecords.Add(eightDiagramFightRecord.LevelId, eightDiagramFightRecord);
@@ -21,7 +21,7 @@ public sealed class EightDiagramDataSection : EightDiagramDataSectionBase, IClie
 		}
 		foreach (ProEightDiagramRewardInfo rewardInfo in eightDiagramDataSectionNtf.RewardInfos)
 		{
-			EightDiagramRewardInfo eightDiagramRewardInfo = PBTransformer._0024fzb(rewardInfo);
+			EightDiagramRewardInfo eightDiagramRewardInfo = PBTransformer._0024Kzb(rewardInfo);
 			if (!m_rewardInfos.ContainsKey(eightDiagramRewardInfo.LevelId))
 			{
 				m_rewardInfos.Add(eightDiagramRewardInfo.LevelId, eightDiagramRewardInfo);

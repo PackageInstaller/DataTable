@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class TearlessGateDataContainer : TearlessGateDataContainerBase, ITearlessGateDataContainer, ITearlessGateDataContainerBase
 {
-	private TearlessGateDataSection _0024Peb;
+	private TearlessGateDataSection _0024Ngb;
 
-	public override void _0024qaD(TearlessGateDataSectionBase _1)
+	public override void _0024NfD(TearlessGateDataSectionBase _1)
 	{
-		base._0024qaD(_1);
-		_0024Peb = _1 as TearlessGateDataSection;
+		base._0024NfD(_1);
+		_0024Ngb = _1 as TearlessGateDataSection;
 	}
 
-	public IEnumerable<TearlessGateStoreItem> _0024oaD(Grid2D _1)
+	public IEnumerable<TearlessGateStoreItem> _0024LfD(Grid2D _1)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024ACE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024jjE(_1);
 		if (tearlessGateGridInfo == null)
 		{
 			return new List<TearlessGateStoreItem>();
@@ -27,9 +27,9 @@ public sealed class TearlessGateDataContainer : TearlessGateDataContainerBase, I
 		return tearlessGateRandomShopGridInfo.StoreItems;
 	}
 
-	public TearlessGateStoreItem _0024OaD(Grid2D _1, int _1)
+	public TearlessGateStoreItem _0024mfD(Grid2D _1, int _1)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024ACE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024jjE(_1);
 		if (tearlessGateGridInfo == null)
 		{
 			return null;
@@ -41,9 +41,9 @@ public sealed class TearlessGateDataContainer : TearlessGateDataContainerBase, I
 		return tearlessGateRandomShopGridInfo.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == _1);
 	}
 
-	public IEnumerable<TearlessGateStoreItem> _0024paD()
+	public IEnumerable<TearlessGateStoreItem> _0024MfD()
 	{
-		TearlessGateResidentShopInfo tearlessGateResidentShopInfo = _0024FCE();
+		TearlessGateResidentShopInfo tearlessGateResidentShopInfo = _0024ojE();
 		if (tearlessGateResidentShopInfo == null)
 		{
 			return new List<TearlessGateStoreItem>();
@@ -51,8 +51,8 @@ public sealed class TearlessGateDataContainer : TearlessGateDataContainerBase, I
 		return tearlessGateResidentShopInfo.StoreItems;
 	}
 
-	public TearlessGateStoreItem _0024PaD(int _1)
+	public TearlessGateStoreItem _0024nfD(int _1)
 	{
-		return _0024FCE()?.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == _1);
+		return _0024ojE()?.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == _1);
 	}
 }

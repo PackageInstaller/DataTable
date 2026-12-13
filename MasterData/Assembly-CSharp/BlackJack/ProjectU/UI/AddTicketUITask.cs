@@ -115,7 +115,7 @@ public class AddTicketUITask : UITask
 		{
 			if (!netTask.IsNetworkError && netTask.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024sNb(EventID.UnchartedSweepComplete, (int)m_context.secretsType);
+				Singleton<EventManager>.Instance._0024VNb(EventID.UnchartedSweepComplete, (int)m_context.secretsType);
 				m_mainCtrl.PlayClose(Pause);
 			}
 			else

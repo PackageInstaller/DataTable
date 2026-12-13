@@ -12,12 +12,12 @@ public class ActorBufActiveCondStandOnSPLandSet : ActorBufActiveCondStandOnSPLan
 		_0024Ph = (GroundBufCategory)_1.CondParam2;
 	}
 
-	protected override bool _0024kFC(BattleActorGroundBuf _1)
+	protected override bool _0024GkC(BattleActorGroundBuf _1)
 	{
 		return _1.Config.Categories.Contains(_0024Ph);
 	}
 
-	protected override BattleActorBase _0024KFC(ActorBufBase _1)
+	protected override BattleActorBase _0024hkC(ActorBufBase _1)
 	{
 		return _1._0024al();
 	}

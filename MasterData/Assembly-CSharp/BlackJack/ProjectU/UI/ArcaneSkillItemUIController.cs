@@ -48,7 +48,7 @@ public class ArcaneSkillItemUIController : MonoBehaviour
 			return;
 		}
 		m_heroImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(_1));
-		m_heroNameTxt.text = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		m_heroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		CommonUIStateController heroRarity = m_heroRarity;
 		string text;
 		if (configDataCharacterInfo.Rarity == Rarity.Rarity_SSR)

@@ -108,7 +108,7 @@ public class MiniFishGameUITask(string _1) : UITask(typeof(MiniFishGameUITask).N
 		{
 			Singleton<FishGameContext>.Instance.SetState(E_FishGameState.Running);
 			ReturnPrevUITask();
-			Singleton<EventManager>.Instance._0024sNb(EventID.Fish_GetA_Fish, m_fishConf);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Fish_GetA_Fish, m_fishConf);
 			Stop();
 		});
 	}

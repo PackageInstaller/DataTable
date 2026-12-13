@@ -61,7 +61,7 @@ public class GDTribulationBossChallengeLevelPassItemUIController : UIControllerB
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId);
 		m_difficultyStateCtrl.SetToUIStateExtra((_1.Difficulty == 1) ? "Normal" : "Hard");
 		m_scoreText.SetTextSafely(_1.Score);
-		m_turnText.SetTextSafely($"{_1.TurnCount}{ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnTip)}");
+		m_turnText.SetTextSafely($"{_1.TurnCount}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}");
 		m_heroItemPool.Deactive();
 		foreach (CharSimpleInfo charInfo in _1.CharInfos)
 		{

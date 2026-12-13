@@ -228,8 +228,8 @@ public class UnchartedUITask : UITask
 		GameStaticVar.playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivity;
 		GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOperationalActivity;
-		GameStaticVar.gamePlayer._0024nkd(OnRemoveOperationalActivity);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		GameStaticVar.gamePlayer._0024qOd(OnRemoveOperationalActivity);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
 	private void UnregisterListener()
@@ -237,8 +237,8 @@ public class UnchartedUITask : UITask
 		GameStaticVar.playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 		GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivity;
 		GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOperationalActivity;
-		GameStaticVar.gamePlayer._0024Nkd(OnRemoveOperationalActivity);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		GameStaticVar.gamePlayer._0024QOd(OnRemoveOperationalActivity);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -273,27 +273,27 @@ public class UnchartedUITask : UITask
 
 	private void OnAddNewOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null && _1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"UnchartedUITask.OnAddNewOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"UnchartedUITask.OnAddNewOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			UpdateMultiDropMark();
 		}
 	}
 
 	private void OnUpdateOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null && _1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"UnchartedUITask.OnUpdateOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"UnchartedUITask.OnUpdateOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			UpdateMultiDropMark();
 		}
 	}
 
 	private void OnRemoveOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"UnchartedUITask.OnRemoveOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"UnchartedUITask.OnRemoveOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			UpdateMultiDropMark();
 		}
 	}
@@ -334,7 +334,7 @@ public class UnchartedUITask : UITask
 
 	private bool OnCheckTopActive(SecretsTopType _1)
 	{
-		if (_1 == SecretsTopType.SecretsTopType_Past && !GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_PreviousActivity, out var _))
+		if (_1 == SecretsTopType.SecretsTopType_Past && !GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PreviousActivity, out var _))
 		{
 			return false;
 		}
@@ -426,7 +426,7 @@ public class UnchartedUITask : UITask
 		{
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnChartedPastActivityConfirmTip), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnChartedPastActivityConfirmTip), () =>
 		{
 			UnchartedResidentActivityOpenNetTask unchartedResidentActivityOpenNetTask = new UnchartedResidentActivityOpenNetTask(_1);
 			unchartedResidentActivityOpenNetTask.EventOnStop += (Task task) =>

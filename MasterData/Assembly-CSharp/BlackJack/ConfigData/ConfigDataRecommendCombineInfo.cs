@@ -104,7 +104,7 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 		}
 	}
 
-	public string RecReason => ConfigDataUtils._0024kGb(RecReasonStrKey);
+	public string RecReason => ConfigDataUtils._0024MGb(RecReasonStrKey);
 
 	[DebuggerNonUserCode]
 	public string SuitedPlayPatternStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 		}
 	}
 
-	public string SuitedPlayPattern => ConfigDataUtils._0024kGb(SuitedPlayPatternStrKey);
+	public string SuitedPlayPattern => ConfigDataUtils._0024MGb(SuitedPlayPatternStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRecommendCombineInfo()

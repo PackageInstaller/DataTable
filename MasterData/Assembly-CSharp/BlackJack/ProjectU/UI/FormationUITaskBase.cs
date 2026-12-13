@@ -176,8 +176,8 @@ public abstract class FormationUITaskBase : UITask
 	{
 		base.OnStop();
 		ShowOrHideSetupEfx(_1: false);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -232,7 +232,7 @@ public abstract class FormationUITaskBase : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
+			EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
 			if (equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
 				EquipSeparatorWrapper.EnterEquipSeparator(Name, equipSeparatorType);
@@ -244,10 +244,10 @@ public abstract class FormationUITaskBase : UITask
 	{
 		if (Singleton<BattleSceneManager>.Instance != null)
 		{
-			Singleton<EventManager>.Instance._0024nNb<Vector2>(EventID.SceneCameraFingerOnClick, EventOnFingerClick);
-			Singleton<EventManager>.Instance._0024nNb<Vector2>(EventID.SceneCameraFingerOnDragBegin, EventOnFingerDragBegin);
-			Singleton<EventManager>.Instance._0024nNb<Vector2>(EventID.SceneCameraFingerOnDrag, EventOnFingerDrag);
-			Singleton<EventManager>.Instance._0024nNb<Vector2>(EventID.SceneCameraFingerOnDragEnd, EventOnFingerDragEnd);
+			Singleton<EventManager>.Instance._0024QNb<Vector2>(EventID.SceneCameraFingerOnClick, EventOnFingerClick);
+			Singleton<EventManager>.Instance._0024QNb<Vector2>(EventID.SceneCameraFingerOnDragBegin, EventOnFingerDragBegin);
+			Singleton<EventManager>.Instance._0024QNb<Vector2>(EventID.SceneCameraFingerOnDrag, EventOnFingerDrag);
+			Singleton<EventManager>.Instance._0024QNb<Vector2>(EventID.SceneCameraFingerOnDragEnd, EventOnFingerDragEnd);
 		}
 		if (m_formationUICtrlBase != null)
 		{
@@ -262,10 +262,10 @@ public abstract class FormationUITaskBase : UITask
 	{
 		if (Singleton<BattleSceneManager>.Instance != null)
 		{
-			Singleton<EventManager>.Instance._0024PNb<Vector2>(EventID.SceneCameraFingerOnClick, EventOnFingerClick);
-			Singleton<EventManager>.Instance._0024PNb<Vector2>(EventID.SceneCameraFingerOnDragBegin, EventOnFingerDragBegin);
-			Singleton<EventManager>.Instance._0024PNb<Vector2>(EventID.SceneCameraFingerOnDrag, EventOnFingerDrag);
-			Singleton<EventManager>.Instance._0024PNb<Vector2>(EventID.SceneCameraFingerOnDragEnd, EventOnFingerDragEnd);
+			Singleton<EventManager>.Instance._0024tNb<Vector2>(EventID.SceneCameraFingerOnClick, EventOnFingerClick);
+			Singleton<EventManager>.Instance._0024tNb<Vector2>(EventID.SceneCameraFingerOnDragBegin, EventOnFingerDragBegin);
+			Singleton<EventManager>.Instance._0024tNb<Vector2>(EventID.SceneCameraFingerOnDrag, EventOnFingerDrag);
+			Singleton<EventManager>.Instance._0024tNb<Vector2>(EventID.SceneCameraFingerOnDragEnd, EventOnFingerDragEnd);
 		}
 		if (m_formationUICtrlBase != null)
 		{
@@ -287,7 +287,7 @@ public abstract class FormationUITaskBase : UITask
 
 	protected virtual CharacterDetailDataType GetCharacterDetailDataType()
 	{
-		return BattleHelper._0024QUb();
+		return BattleHelper._0024vUb();
 	}
 
 	protected virtual void OnHeroItemClick(int _1, string _1)
@@ -306,8 +306,8 @@ public abstract class FormationUITaskBase : UITask
 	protected virtual void OnHeroItemDragBegin(int _1, string _1)
 	{
 		IsDraging = true;
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: true);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: true);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: true);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: true);
 		HideActorInfoUI();
 	}
 
@@ -322,8 +322,8 @@ public abstract class FormationUITaskBase : UITask
 	protected virtual void OnHeroItemDragEnd(Vector2 _1)
 	{
 		IsDraging = false;
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
+		Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
 	}
 
 	protected virtual void EventOnFingerClick(Vector2 _1)
@@ -337,8 +337,8 @@ public abstract class FormationUITaskBase : UITask
 	{
 		if (IsDraging)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: true);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: true);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: true);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: true);
 		}
 		HideActorInfoUI();
 	}
@@ -355,8 +355,8 @@ public abstract class FormationUITaskBase : UITask
 	{
 		if (IsDraging)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
 		}
 		m_formationUICtrlBase.ReleaseDragImage();
 	}
@@ -365,8 +365,8 @@ public abstract class FormationUITaskBase : UITask
 	{
 		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_canFormationActors, _1: true);
 		m_canFormationActors.Clear();
-		int num = m_playerContext.GamePlayer._0024EFd(BattleStaticVar.battleSceneConfig);
-		foreach (IStaticActor item in m_playerContext.GamePlayer._0024OhD(_1, num)._0024Lld())
+		int num = m_playerContext.GamePlayer._0024hkd(BattleStaticVar.battleSceneConfig);
+		foreach (IStaticActor item in m_playerContext.GamePlayer._0024EMD(_1, num)._0024OPd())
 		{
 			FormationStaticActor formationStaticActor = Singleton<ClassPoolManager>.Instance.Fetch<FormationStaticActor>();
 			formationStaticActor.m_staticActor = item as StaticActor;
@@ -414,7 +414,7 @@ public abstract class FormationUITaskBase : UITask
 		{
 			return;
 		}
-		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024DgD();
+		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024clD();
 		if (configDataCTriditionalStyleEntryInfo != null && configDataCTriditionalStyleEntryInfo.IsExtMode())
 		{
 			int relationalBasicCharacterId = CharacterHelper.GetRelationalBasicCharacterId(_1.CharacterId);
@@ -431,8 +431,8 @@ public abstract class FormationUITaskBase : UITask
 		if (BattleStaticVar.battleType == BattleType.BattleType_WuDaoCup)
 		{
 			GamePlayer obj = GameStaticVar.gamePlayer as GamePlayer;
-			int num = obj._0024Gfd(2);
-			if (obj._0024kWB(num).Contains(_1.CharacterId))
+			int num = obj._0024IJd(2);
+			if (obj._0024kXB(num).Contains(_1.CharacterId))
 			{
 				_1.SetState(FormationStaticActor.State.IsLeiZhu, _1: true);
 			}
@@ -497,7 +497,7 @@ public abstract class FormationUITaskBase : UITask
 	{
 		if (string.IsNullOrEmpty(_1))
 		{
-			_1 = m_playerContext.GamePlayer._0024PeD();
+			_1 = m_playerContext.GamePlayer._0024ojD();
 		}
 		foreach (FormationStaticActor canFormationActor in m_canFormationActors)
 		{
@@ -507,7 +507,7 @@ public abstract class FormationUITaskBase : UITask
 				{
 					return canFormationActor.m_staticActor;
 				}
-				if (canFormationActor.m_staticActor != null && canFormationActor.m_staticActor._0024PGD() == m_characterSourceFromType)
+				if (canFormationActor.m_staticActor != null && canFormationActor.m_staticActor._0024oLD() == m_characterSourceFromType)
 				{
 					return canFormationActor.m_staticActor;
 				}
@@ -526,12 +526,12 @@ public abstract class FormationUITaskBase : UITask
 			}
 			if (!m_isSupportYongBing || m_characterSourceFromType == StaticActorSourceFromType.Character || !_1)
 			{
-				if (BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview || (canFormationActor.m_staticActor._0024PGD() != StaticActorSourceFromType.PeakArenaPublicBox && canFormationActor.m_staticActor._0024PGD() != StaticActorSourceFromType.Mercenary))
+				if (BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview || (canFormationActor.m_staticActor._0024oLD() != StaticActorSourceFromType.PeakArenaPublicBox && canFormationActor.m_staticActor._0024oLD() != StaticActorSourceFromType.Mercenary))
 				{
 					return canFormationActor;
 				}
 			}
-			else if (canFormationActor.m_staticActor._0024PGD() == m_characterSourceFromType)
+			else if (canFormationActor.m_staticActor._0024oLD() == m_characterSourceFromType)
 			{
 				return canFormationActor;
 			}
@@ -543,7 +543,7 @@ public abstract class FormationUITaskBase : UITask
 	{
 		foreach (FormationStaticActor canFormationActor in m_canFormationActors)
 		{
-			if (canFormationActor.CharacterId == _1 && canFormationActor.m_userId == _1 && (canFormationActor.m_staticActor._0024PGD() == StaticActorSourceFromType.PeakArenaPublicBox || canFormationActor.m_staticActor._0024PGD() == StaticActorSourceFromType.Mercenary))
+			if (canFormationActor.CharacterId == _1 && canFormationActor.m_userId == _1 && (canFormationActor.m_staticActor._0024oLD() == StaticActorSourceFromType.PeakArenaPublicBox || canFormationActor.m_staticActor._0024oLD() == StaticActorSourceFromType.Mercenary))
 			{
 				return canFormationActor;
 			}
@@ -650,7 +650,7 @@ public abstract class FormationUITaskBase : UITask
 
 	protected virtual void ChangeSkillButtonClick(UIControllerBase _1)
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ChangeSkillInUI, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ChangeSkillInUI, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ChangeSkillInUI);
 		}
@@ -679,7 +679,7 @@ public abstract class FormationUITaskBase : UITask
 
 	protected virtual void OnChangeSoulStoneBtnClick()
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponInlaySoul, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponInlaySoul, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_WeaponInlaySoul);
 		}
@@ -696,8 +696,8 @@ public abstract class FormationUITaskBase : UITask
 				{
 					SceneManager.Instance.PushLayer(m_charSelectSoulStoneUILayer);
 				}
-				SoulItemInfo[] array = staticActorFollowId._0024VDC();
-				List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024ZUD();
+				SoulItemInfo[] array = staticActorFollowId._0024riC();
+				List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024rae();
 				list = RemoveEmptyPacks(list);
 				SoulStonePackViewInfo[] array2 = new SoulStonePackViewInfo[list.Count];
 				for (int i = 0; i < list.Count; i++)
@@ -750,7 +750,7 @@ public abstract class FormationUITaskBase : UITask
 		SoulItemInfo[] array = new SoulItemInfo[3];
 		for (int i = 0; i < array.Length; i++)
 		{
-			array[i] = m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(_1[i]);
+			array[i] = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(_1[i]);
 		}
 		return array;
 	}
@@ -758,23 +758,23 @@ public abstract class FormationUITaskBase : UITask
 	protected int[] GetSoulStonePackHostCharIds(long[] _1)
 	{
 		int[] array = new int[3];
-		EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
+		EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
 		for (int i = 0; i < _1.Length; i++)
 		{
 			long num = _1[i];
 			if (equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
-				if (!m_playerContext.GamePlayer._0024zCD(num))
+				if (!m_playerContext.GamePlayer._0024XHD(num))
 				{
 					array[i] = 0;
 					continue;
 				}
-				int num2 = m_playerContext.GamePlayer._0024ZCD(num);
+				int num2 = m_playerContext.GamePlayer._0024yHD(num);
 				array[i] = num2;
 			}
 			else
 			{
-				array[i] = m_playerContext.GamePlayer._0024Ird(equipSeparatorType, num);
+				array[i] = m_playerContext.GamePlayer._0024MVd(equipSeparatorType, num);
 			}
 		}
 		return array;
@@ -802,7 +802,7 @@ public abstract class FormationUITaskBase : UITask
 
 	protected virtual void OnChangeAccessoriesBtnClick()
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhantment, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_EquipEnhantment);
 		}
@@ -823,11 +823,11 @@ public abstract class FormationUITaskBase : UITask
 				InstanceBagItem[] array = new InstanceBagItem[length];
 				for (int i = 0; i < length; i++)
 				{
-					array[i] = staticActorFollowId._0024chd((CharacterEquipType)i);
+					array[i] = staticActorFollowId._0024ELd((CharacterEquipType)i);
 				}
 				List<int> formationCharIdList = GetFormationCharIdList();
-				List<BagItem> list = m_playerContext.GamePlayer._0024LcD<BagItem>(ItemType.ItemType_EnchantmentScroll).ToList();
-				CareerType careerType = staticActorFollowId._0024ibC();
+				List<BagItem> list = m_playerContext.GamePlayer._0024khD<BagItem>(ItemType.ItemType_EnchantmentScroll).ToList();
+				CareerType careerType = staticActorFollowId._0024eFC();
 				m_selectAccessoriesUICtrl.ShowSelectAccessoriesPanel(m_selectCharacterId, careerType, array, list, formationCharIdList);
 			}
 		}

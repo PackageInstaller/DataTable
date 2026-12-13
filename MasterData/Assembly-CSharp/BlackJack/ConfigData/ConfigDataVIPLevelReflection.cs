@@ -12,7 +12,7 @@ public static class ConfigDataVIPLevelReflection
 
 	static ConfigDataVIPLevelReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            ChhDb25maWdEYXRhVklQTGV2ZWwucHJvdG8SFEJsYWNrSmFjay5Db25maWdE\n            YXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnBy\n            b3RvIjgKEkNvbmZpZ0RhdGFWSVBMZXZlbBIKCgJJRBgCIAEoBRIWCg5SZWNo\n            YXJnZUFtb3VudBgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            ChhDb25maWdEYXRhVklQTGV2ZWwucHJvdG8SFEJsYWNrSmFjay5Db25maWdE\r\n            YXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVmaW5lLnBy\r\n            b3RvIjgKEkNvbmZpZ0RhdGFWSVBMZXZlbBIKCgJJRBgCIAEoBRIWCg5SZWNo\r\n            YXJnZUFtb3VudBgDIAEoBWIGcHJvdG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

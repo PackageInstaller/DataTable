@@ -73,7 +73,7 @@ public sealed class ConfigDataUnrealSeaBattleSectionInfoXYEx : IMessage<ConfigDa
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaBattleSectionInfoXYEx()

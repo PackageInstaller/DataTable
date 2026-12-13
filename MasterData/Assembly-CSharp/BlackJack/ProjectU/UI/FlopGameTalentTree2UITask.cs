@@ -77,7 +77,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 	public static FlopGameTalentTree2UITask StartUITask(UIIntent _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_YunShan, out _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_YunShan, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_YunShan);
 			return null;
@@ -193,7 +193,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_currMode = "Main";
-			m_curLevel = GameStaticVar.gamePlayer._0024tWD();
+			m_curLevel = GameStaticVar.gamePlayer._0024Kce();
 			m_levelList.Clear();
 			m_levelList.AddRange(ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo().Keys);
 			m_levelList.Sort((int num3, int num2) => num2 - num3);
@@ -229,7 +229,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 				ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(missionId);
 				if (configDataMissionInfo != null)
 				{
-					if (GameStaticVar.gamePlayer._0024URD(missionId) != null)
+					if (GameStaticVar.gamePlayer._0024mxD(missionId) != null)
 					{
 						list.Add(configDataMissionInfo);
 					}
@@ -259,7 +259,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 			}
 			m_gainList.Clear();
 			m_curGainId = 0;
-			int num = GameStaticVar.gamePlayer._0024GnD(m_curFaBaoId)._0024VjC();
+			int num = GameStaticVar.gamePlayer._0024WsD(m_curFaBaoId)._0024sNC();
 			foreach (ConfigDataTearlessGateFaBaoLevelEffectInfo value in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoLevelEffectInfo().Values)
 			{
 				if (value.FaBaoId == m_curFaBaoId)
@@ -430,7 +430,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnShiLianButtonClick");
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, out _2);
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, out _2);
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_2);
 		if (configDataFaBaoInfo == null)
 		{
@@ -461,13 +461,13 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 
 	private bool IsCurFaBaoUnlock()
 	{
-		return GameStaticVar.gamePlayer._0024GnD(m_curFaBaoId)?._0024wjC() ?? false;
+		return GameStaticVar.gamePlayer._0024WsD(m_curFaBaoId)?._0024SNC() ?? false;
 	}
 
 	private void SelectFaBao(int _1)
 	{
-		GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0);
-		GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, _1);
+		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0);
+		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, _1);
 	}
 
 	private void SwitchMode(string _1, bool _1 = false)

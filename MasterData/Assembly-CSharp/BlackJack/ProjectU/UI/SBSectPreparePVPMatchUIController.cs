@@ -70,16 +70,16 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 		m_coolDownObj.SetActiveSafely(_1: false);
 		m_selfCurRank = _1;
 		m_rankText.SetTextSafely(_1);
-		int num = GameStaticVar.gamePlayer._0024RyD();
+		int num = GameStaticVar.gamePlayer._0024PDe();
 		m_forceText.SetTextSafely(num);
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
-		int num3 = GameStaticVar.gamePlayer._0024VyD();
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
+		int num3 = GameStaticVar.gamePlayer._0024TDe();
 		m_matchCountText.SetTextSafely($"{num3}/{num2}");
 		if (m_hallDummy.transform.childCount > 0)
 		{
 			UnityEngine.Object.Destroy(m_hallDummy.transform.GetChild(0).gameObject);
 		}
-		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024JVd();
+		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024TaD();
 		if (sBSectDefenceInfo != null && sBSectDefenceInfo.CityDefenceInfos.ContainsKey(1))
 		{
 			int level = sBSectDefenceInfo.CityDefenceInfos.get_Item(1).Level;
@@ -97,7 +97,7 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 		{
 			UnityEngine.Object.Destroy(m_plaqueDummy.transform.GetChild(0).gameObject);
 		}
-		int num4 = GameStaticVar.gamePlayer._0024kyD();
+		int num4 = GameStaticVar.gamePlayer._0024iDe();
 		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(num4);
 		if (configDataSelfBuildSectPlaqueStyleInfo != null)
 		{
@@ -107,7 +107,7 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 				GameObjectUtility.CreateObject(asset2, m_plaqueDummy.transform);
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024tyD(out var _2, out var _))
+		if (!GameStaticVar.gamePlayer._0024rDe(out var _2, out var _))
 		{
 			if (_2 == 13527)
 			{
@@ -117,7 +117,7 @@ public class SBSectPreparePVPMatchUIController : UIControllerBase
 				{
 					StopCoroutine(m_cooldownCoroutine);
 				}
-				DateTime dateTime = GameStaticVar.gamePlayer._0024vyD();
+				DateTime dateTime = GameStaticVar.gamePlayer._0024tDe();
 				m_cooldownCoroutine = StartCoroutine(CoolDownEnumerator(dateTime));
 			}
 			else

@@ -144,7 +144,7 @@ public class SouShenAchievementUIController : UIControllerBase
 		int num = 0;
 		if (_1 != 0)
 		{
-			num = m_processingMissionList.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024GBe() == _1);
+			num = m_processingMissionList.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024SHe() == _1);
 			if (num < 0)
 			{
 				num = m_completedMissionList.FindIndex((ConfigDataMissionInfo configDataMissionInfo) => configDataMissionInfo.ID == _1);

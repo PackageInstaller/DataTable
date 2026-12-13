@@ -8,7 +8,7 @@ public abstract class GDTribulationDataSectionBase : DataSection
 
 	public readonly Dictionary<int, GDTribulationChallengeActInfo> m_actInfos = new Dictionary<int, GDTribulationChallengeActInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_GDTribulation;
 	}

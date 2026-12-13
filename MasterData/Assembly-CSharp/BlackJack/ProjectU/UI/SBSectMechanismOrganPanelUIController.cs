@@ -36,7 +36,7 @@ public class SBSectMechanismOrganPanelUIController : SBSectSkillPanelUIControlle
 		m_unlockTipRoot.SetActiveSafely(!_1);
 		if (!_1)
 		{
-			m_unlockTip.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectOrganSkillDetailLockTip), _1);
+			m_unlockTip.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganSkillDetailLockTip), _1);
 		}
 	}
 }

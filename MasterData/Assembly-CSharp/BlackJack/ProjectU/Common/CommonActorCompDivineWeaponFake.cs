@@ -11,38 +11,38 @@ public class CommonActorCompDivineWeaponFake : CommonActorCompBase, ICommonActor
 	{
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.DivineWeapon;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	public void _0024gJC(CharacterDivineWeaponEnhanceUnitInfo _1)
+	public void _0024CoC(CharacterDivineWeaponEnhanceUnitInfo _1)
 	{
 	}
 
-	public int _0024GJC()
+	public int _0024doC()
 	{
 		return 0;
 	}
 
-	public void _0024hJC(Action _1)
+	public void _0024DoC(Action _1)
 	{
 	}
 
-	public void _0024HJC(Action _1)
+	public void _0024eoC(Action _1)
 	{
 	}
 
-	public void _0024iJC()
+	public void _0024EoC()
 	{
 	}
 
-	public int _0024FJC()
+	public int _0024coC()
 	{
 		return 0;
 	}

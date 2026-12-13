@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompRechargeStore : GamePlayerCompRechargeStoreBase, IGamePlayerCompRechargeStore, IGamePlayerCompRechargeStoreBase, IGamePlayerComp, IGamePlayerRechargeStoreBase, IGamePlayerRechargeStore
 {
-	private IRechargeStoreDataContainer _0024rcb;
+	private IRechargeStoreDataContainer _0024Neb;
 
-	private IGamePlayerCompBasicCtx _0024Rcb;
+	private IGamePlayerCompBasicCtx _0024oeb;
 
-	private IGamePlayerCompGiftStore _0024scb;
+	private IGamePlayerCompGiftStore _0024Oeb;
 
-	private IGamePlayerCompBag _0024Scb;
+	private IGamePlayerCompBag _0024peb;
 
 	public GamePlayerCompRechargeStore(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -24,28 +24,28 @@ public class GamePlayerCompRechargeStore : GamePlayerCompRechargeStoreBase, IGam
 		{
 			return false;
 		}
-		_0024rcb = _0024kPB()._0024LLd() as IRechargeStoreDataContainer;
-		_0024Rcb = _0024kPB()._0024ikD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024scb = _0024kPB()._0024ikD<IGamePlayerCompGiftStore>("GiftStore");
-		_0024Scb = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
+		_0024Neb = _0024fQB()._0024Oqd() as IRechargeStoreDataContainer;
+		_0024oeb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024Oeb = _0024fQB()._0024ypD<IGamePlayerCompGiftStore>("GiftStore");
+		_0024peb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024cUd(int _1, int _1, string _1)
+	public void _0024mzd(int _1, int _1, string _1)
 	{
-		_0024Rcb._0024HDD(_1);
-		_0024rcb._0024cye(_1);
-		_0024scb._0024hSd(_1);
+		_0024oeb._0024gID(_1);
+		_0024Neb._0024KEE(_1);
+		_0024Oeb._0024Lxd(_1);
 	}
 
-	public void _0024CUd(string _1)
+	public void _0024Mzd(string _1)
 	{
 		int value = 0;
 		ConfigDataZiLongVoucher.ZiLongVoucherId2ItemId.TryGetValue(_1, out value);
 	}
 
-	public void _0024dUd(int _1)
+	public void _0024nzd(int _1)
 	{
-		_0024Rcb._0024kED(_1);
+		_0024oeb._0024IJD(_1);
 	}
 }

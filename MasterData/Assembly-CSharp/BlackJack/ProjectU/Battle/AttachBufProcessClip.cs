@@ -20,7 +20,7 @@ public class AttachBufProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessAttachBuf.m_owner._0024EbC();
+		int num = actionProcessAttachBuf.m_owner._0024AFC();
 		SceneActorBase sceneActorBase = BattleSceneActorManager.Instance.GetSceneActor(num) as BattleSceneActor;
 		if (sceneActorBase == null)
 		{
@@ -32,14 +32,14 @@ public class AttachBufProcessClip : ActionProcessClip
 			return;
 		}
 		BattleActorInfoManager.Instance.AttachActorBuf(num, actionProcessAttachBuf.m_bufInstanceId, actionProcessAttachBuf.m_bufId, actionProcessAttachBuf.m_bufLevel, actionProcessAttachBuf.m_lifeTime);
-		int num2 = actionProcessAttachBuf.m_srcActor?._0024EbC() ?? 0;
-		Singleton<EventManager>.Instance._0024tNb(EventID.SceneAttachActorBuf, num, actionProcessAttachBuf.m_bufInstanceId, num2);
-		Singleton<EventManager>.Instance._0024SNb(EventID.SceneActorBufDisableByNoSensation, num, actionProcessAttachBuf.m_disabledByNoSensationBufInstanceIdList);
-		Singleton<EventManager>.Instance._0024sNb(EventID.UIAttachActorBuf, num);
+		int num2 = actionProcessAttachBuf.m_srcActor?._0024AFC() ?? 0;
+		Singleton<EventManager>.Instance._0024WNb(EventID.SceneAttachActorBuf, num, actionProcessAttachBuf.m_bufInstanceId, num2);
+		Singleton<EventManager>.Instance._0024wNb(EventID.SceneActorBufDisableByNoSensation, num, actionProcessAttachBuf.m_disabledByNoSensationBufInstanceIdList);
+		Singleton<EventManager>.Instance._0024VNb(EventID.UIAttachActorBuf, num);
 		BattleSceneActor battleSceneActor = sceneActorBase as BattleSceneActor;
 		if (battleSceneActor != null)
 		{
-			ActorBufBase actorBufBase = battleSceneActor.BattleActorInfo.BattleActor._0024TBC(actionProcessAttachBuf.m_bufInstanceId);
+			ActorBufBase actorBufBase = battleSceneActor.BattleActorInfo.BattleActor._0024pgC(actionProcessAttachBuf.m_bufInstanceId);
 			if (actorBufBase != null)
 			{
 				battleSceneActor.TryUpdateActorBuffState(actorBufBase);
@@ -50,7 +50,7 @@ public class AttachBufProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Singleton<EventManager>.Instance._0024SNb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
+		Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
 		if (actionProcessAttachBuf.m_processImm)
 		{
 			End();

@@ -518,7 +518,7 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string MinorLvStrKey
@@ -533,7 +533,7 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 	}
 
-	public string MinorLv => ConfigDataUtils._0024kGb(MinorLvStrKey);
+	public string MinorLv => ConfigDataUtils._0024MGb(MinorLvStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaDanInfo()

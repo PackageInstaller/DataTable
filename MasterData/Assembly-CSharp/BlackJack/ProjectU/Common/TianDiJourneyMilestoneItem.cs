@@ -7,28 +7,28 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private TianDiJourneyMilestoneType _0024VtA;
+	private TianDiJourneyMilestoneType _0024guA;
 
 	[CompilerGenerated]
-	private DateTime _0024wtA;
+	private DateTime _0024GuA;
 
 	[CompilerGenerated]
-	private int _0024WtA;
+	private int _0024huA;
 
 	[CompilerGenerated]
-	private int _0024xtA;
+	private int _0024HuA;
 
 	public TianDiJourneyMilestoneType MilestoneItemType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024VtA;
+			return _0024guA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VtA = value;
+			_0024guA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024wtA;
+			return _0024GuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wtA = value;
+			_0024GuA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024WtA;
+			return _0024huA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WtA = value;
+			_0024huA = value;
 		}
 	}
 
@@ -65,16 +65,16 @@ public class TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024xtA;
+			return _0024HuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xtA = value;
+			_0024HuA = value;
 		}
 	}
 
-	public virtual void _0024pDd(TianDiJourneyMilestoneItem _1)
+	public virtual void _0024rid(TianDiJourneyMilestoneItem _1)
 	{
 		if (_1 != null)
 		{
@@ -85,7 +85,7 @@ public class TianDiJourneyMilestoneItem
 		}
 	}
 
-	public virtual bool _0024PDd(TianDiJourneyMilestoneItem _1)
+	public virtual bool _0024Rid(TianDiJourneyMilestoneItem _1)
 	{
 		if (_1 == null)
 		{
@@ -106,7 +106,7 @@ public class TianDiJourneyMilestoneItem
 		return true;
 	}
 
-	public virtual int _0024qDd(TianDiJourneyMilestoneItem _1)
+	public virtual int _0024sid(TianDiJourneyMilestoneItem _1)
 	{
 		if (ReachTime != _1.ReachTime)
 		{

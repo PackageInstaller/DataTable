@@ -21,7 +21,7 @@ public class LocalChatInfo
 
 	public int m_duration;
 
-	public static LocalChatInfo _0024GGb(ChatInfo _1)
+	public static LocalChatInfo _0024jGb(ChatInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -31,7 +31,7 @@ public class LocalChatInfo
 		{
 			m_srcType = _1.m_srcType,
 			m_contentType = _1.m_contentType,
-			m_playerInfo = LocalUserSummary._0024FGb(_1.m_playerInfo),
+			m_playerInfo = LocalUserSummary._0024iGb(_1.m_playerInfo),
 			m_sendTime = _1.m_sendTime,
 			m_isRead = _1.m_isRead
 		};
@@ -48,7 +48,7 @@ public class LocalChatInfo
 		return localChatInfo;
 	}
 
-	public static ChatInfo _0024hGb(LocalChatInfo _1)
+	public static ChatInfo _0024JGb(LocalChatInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -60,7 +60,7 @@ public class LocalChatInfo
 			{
 				m_srcType = _1.m_srcType,
 				m_contentType = _1.m_contentType,
-				m_playerInfo = LocalUserSummary._0024gGb(_1.m_playerInfo),
+				m_playerInfo = LocalUserSummary._0024IGb(_1.m_playerInfo),
 				m_sendTime = _1.m_sendTime,
 				m_isRead = _1.m_isRead,
 				m_text = (string.IsNullOrEmpty(_1.m_text) ? "" : _1.m_text)
@@ -72,7 +72,7 @@ public class LocalChatInfo
 			{
 				m_srcType = _1.m_srcType,
 				m_contentType = _1.m_contentType,
-				m_playerInfo = LocalUserSummary._0024gGb(_1.m_playerInfo),
+				m_playerInfo = LocalUserSummary._0024IGb(_1.m_playerInfo),
 				m_sendTime = _1.m_sendTime,
 				m_isRead = _1.m_isRead,
 				m_text = (string.IsNullOrEmpty(_1.m_text) ? "" : _1.m_text),

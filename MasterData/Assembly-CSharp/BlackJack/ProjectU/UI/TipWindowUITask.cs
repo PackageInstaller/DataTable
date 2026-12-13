@@ -76,7 +76,7 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 
 	public static void ShowTipWindow(int _1, TipType _1 = TipType.Normal, params object[] _1)
 	{
-		string text = ConfigDataUtils._0024lGb(_1);
+		string text = ConfigDataUtils._0024NGb(_1);
 		if (_1 == 5009)
 		{
 			text = string.Format(text, _1);
@@ -86,12 +86,12 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 
 	public static void ShowTipWindow(StringTableId _1, TipType _1 = TipType.Normal)
 	{
-		ShowTipWindow(ConfigDataUtils._0024KGb(_1), _1);
+		ShowTipWindow(ConfigDataUtils._0024nGb(_1), _1);
 	}
 
 	public static void ShowTipWindow(StringTableId _1, TipType _1 = TipType.Normal, params object[] _1)
 	{
-		ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(_1), _1), _1);
+		ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(_1), _1), _1);
 	}
 
 	private static void StartTask(TipInfoData _1)

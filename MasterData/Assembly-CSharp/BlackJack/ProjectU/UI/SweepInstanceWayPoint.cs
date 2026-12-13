@@ -22,7 +22,7 @@ public class SweepInstanceWayPoint : SweepInstanceBase
 
 	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024TrD(m_wayPointId, m_wayPointEventId, 0, out var _2))
+		if (!GameStaticVar.gamePlayer._0024lWD(m_wayPointId, m_wayPointEventId, 0, out var _2))
 		{
 			if (_1 != null)
 			{
@@ -54,7 +54,7 @@ public class SweepInstanceWayPoint : SweepInstanceBase
 		{
 			return base.GetSweepDailyLimitLeft();
 		}
-		return GameStaticVar.gamePlayer._0024MOd(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item);
+		return GameStaticVar.gamePlayer._0024Qtd(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item);
 	}
 
 	protected override bool CanSweepSpecifiedTimes(int _1, out int _1, out string _1)
@@ -66,7 +66,7 @@ public class SweepInstanceWayPoint : SweepInstanceBase
 		}
 		_1 = 0;
 		_1 = string.Empty;
-		if (_1 > GameStaticVar.gamePlayer._0024MOd(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item))
+		if (_1 > GameStaticVar.gamePlayer._0024Qtd(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item))
 		{
 			_1 = string.Format(StringTableId.StringTableId_ContinuousSweepNoSweepItem.GetString(), GetSweepTicketName());
 			return false;

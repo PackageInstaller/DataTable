@@ -10,7 +10,7 @@ public class PushDataSection : PushDataSectionBase, IClientDataSection, IDataSec
 	{
 		ClearInitedData();
 		PushInfoDataSectionNtf pushInfoDataSectionNtf = _1 as PushInfoDataSectionNtf;
-		_0024kcb((ushort)pushInfoDataSectionNtf.Version);
+		_0024Lcb((ushort)pushInfoDataSectionNtf.Version);
 		m_isAlreadyGotReward = pushInfoDataSectionNtf.IsAlreadyGotReward;
 		foreach (int pushType in pushInfoDataSectionNtf.PushTypes)
 		{

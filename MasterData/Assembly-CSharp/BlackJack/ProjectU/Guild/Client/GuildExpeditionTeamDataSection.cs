@@ -10,7 +10,7 @@ public class GuildExpeditionTeamDataSection : GuildExpeditionTeamDataSectionBase
 
 	public override void ClearInitedData()
 	{
-		m_userTeamInfo._0024dh();
+		m_userTeamInfo._0024Dh();
 	}
 
 	public void InitFromPB(object _1)
@@ -18,7 +18,7 @@ public class GuildExpeditionTeamDataSection : GuildExpeditionTeamDataSectionBase
 		ClearInitedData();
 		foreach (ProGuildMemberExpeditionTeamInfo teamInfo in (_1 as ProGuildExpeditionTeamDSInfo).TeamInfos)
 		{
-			m_userTeamInfo._0024zG(PBTransformer._0024yaB(teamInfo));
+			m_userTeamInfo._0024ZG(PBTransformer._0024DAB(teamInfo));
 		}
 	}
 }

@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouGlobalInfo
 {
 	[CompilerGenerated]
-	private int _0024vUA;
+	private int _0024mWA;
 
 	[CompilerGenerated]
-	private int _0024VUA;
+	private int _0024MWA;
 
 	public List<int> UnlockedInitRelicIds = new List<int>();
 
@@ -22,12 +22,12 @@ public class XiyouGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vUA;
+			return _0024mWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vUA = value;
+			_0024mWA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class XiyouGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VUA;
+			return _0024MWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VUA = value;
+			_0024MWA = value;
 		}
 	}
 }

@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class VoteResultInfo
 {
 	[CompilerGenerated]
-	private int _0024GuA;
+	private int _0024XVA;
 
 	public Dictionary<int, int> Options = new Dictionary<int, int>();
 
@@ -15,12 +15,12 @@ public class VoteResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GuA;
+			return _0024XVA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GuA = value;
+			_0024XVA = value;
 		}
 	}
 }

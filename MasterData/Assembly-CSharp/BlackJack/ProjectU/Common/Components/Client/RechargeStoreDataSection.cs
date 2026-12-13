@@ -9,7 +9,7 @@ public sealed class RechargeStoreDataSection : RechargeStoreDataSectionBase, ICl
 	{
 		ClearInitedData();
 		RechargeStoreDataSectionNtf rechargeStoreDataSectionNtf = _1 as RechargeStoreDataSectionNtf;
-		_0024jcb((ushort)rechargeStoreDataSectionNtf.Version, (ushort)rechargeStoreDataSectionNtf.Version);
+		_0024Kcb((ushort)rechargeStoreDataSectionNtf.Version, (ushort)rechargeStoreDataSectionNtf.Version);
 		foreach (int boughtId in rechargeStoreDataSectionNtf.BoughtIds)
 		{
 			m_alreadyBoughtIds.Add(boughtId);

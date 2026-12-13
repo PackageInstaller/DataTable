@@ -26,21 +26,21 @@ public class BattleCompViewSim4Server : BattleCompBase, IBattleCompViewSim4Serve
 	{
 	}
 
-	public bool _0024EXC(bool _1)
+	public bool _0024Gcd(bool _1)
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
 		m_skipAllAnimation = _1;
-		m_compFormationSetup = m_owner._0024PyC() as BattleCompFormationSetupBase;
-		m_compProcessQueue = m_owner._0024oyC() as BattleCompProcessQueue;
-		m_compFight = m_owner._0024RyC() as BattleCompFightBase;
-		m_compSceneActionHandler = m_owner._0024TyC() as BattleCompSceneActionHandler;
+		m_compFormationSetup = m_owner._0024RCd() as BattleCompFormationSetupBase;
+		m_compProcessQueue = m_owner._0024qCd() as BattleCompProcessQueue;
+		m_compFight = m_owner._0024TCd() as BattleCompFightBase;
+		m_compSceneActionHandler = m_owner._0024VCd() as BattleCompSceneActionHandler;
 		m_compBasicCtx.EventOnPreCutsceneStart += (Battle4CutScene battle4CutScene) =>
 		{
 			m_battle4CutScene = battle4CutScene;
-			m_battle4CutScene._0024ByC(m_skipAllAnimation);
+			m_battle4CutScene._0024DCd(m_skipAllAnimation);
 		};
 		m_compBasicCtx.EventOnPreCutsceneEnd += () =>
 		{
@@ -49,7 +49,7 @@ public class BattleCompViewSim4Server : BattleCompBase, IBattleCompViewSim4Serve
 		m_compBasicCtx.EventOnPostCutsceneStart += (Battle4CutScene battle4CutScene) =>
 		{
 			m_battle4CutScene = battle4CutScene;
-			m_battle4CutScene._0024ByC(m_skipAllAnimation);
+			m_battle4CutScene._0024DCd(m_skipAllAnimation);
 		};
 		m_compBasicCtx.EventOnPostCutsceneEnd += () =>
 		{
@@ -62,7 +62,7 @@ public class BattleCompViewSim4Server : BattleCompBase, IBattleCompViewSim4Serve
 		{
 			foreach (ActionProcess item in list)
 			{
-				m_compProcessQueue._0024CZc(item);
+				m_compProcessQueue._0024yDC(item);
 			}
 		};
 		m_compFormationSetup.EventOnFormationSetupStart += delegate
@@ -79,39 +79,39 @@ public class BattleCompViewSim4Server : BattleCompBase, IBattleCompViewSim4Serve
 		};
 		m_compFight.EventOnBattleStarting += delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.Starting);
+			m_compFight._0024iZC(BattleViewProcessType.Starting);
 		};
 		m_compFight.EventOnBattleTurnStarting += delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.BattleTurnStarting);
+			m_compFight._0024iZC(BattleViewProcessType.BattleTurnStarting);
 		};
 		BattleCompFightBase compFight = m_compFight;
 		compFight.EventOnBattleCampActionStarting = (Action<BattleCamp, bool>)Delegate.Combine(compFight.EventOnBattleCampActionStarting, (Action<BattleCamp, bool>)delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.BattleCampActionStarting);
+			m_compFight._0024iZC(BattleViewProcessType.BattleCampActionStarting);
 		});
 		BattleCompFightBase compFight2 = m_compFight;
 		compFight2.EventOnBattleTeamActiving = (Action<BattleTeamBase, bool>)Delegate.Combine(compFight2.EventOnBattleTeamActiving, (Action<BattleTeamBase, bool>)delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.TeamActiving);
+			m_compFight._0024iZC(BattleViewProcessType.TeamActiving);
 		});
 		m_compFight.EventOnBattleTurnEnding += delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.BattleTurnEnding);
+			m_compFight._0024iZC(BattleViewProcessType.BattleTurnEnding);
 		};
 		BattleCompFightBase compFight3 = m_compFight;
 		compFight3.EventOnTeamTurnStarting = (Action<BattleTeamBase, BattleTeamType, bool>)Delegate.Combine(compFight3.EventOnTeamTurnStarting, (Action<BattleTeamBase, BattleTeamType, bool>)delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.TeamTurnStarting);
+			m_compFight._0024iZC(BattleViewProcessType.TeamTurnStarting);
 		});
 		BattleCompFightBase compFight4 = m_compFight;
 		compFight4.EventOnTeamTurnEnding = (Action<BattleTeamBase, bool>)Delegate.Combine(compFight4.EventOnTeamTurnEnding, (Action<BattleTeamBase, bool>)delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.TeamTurnEnding);
+			m_compFight._0024iZC(BattleViewProcessType.TeamTurnEnding);
 		});
 		m_compFight.EventOnBattleEnding += delegate
 		{
-			m_compFight._0024gvC(BattleViewProcessType.BattleEnding);
+			m_compFight._0024iZC(BattleViewProcessType.BattleEnding);
 		};
 		m_compFight.EventOnBattleEnd += delegate
 		{
@@ -119,22 +119,22 @@ public class BattleCompViewSim4Server : BattleCompBase, IBattleCompViewSim4Serve
 		BattleCompFightBase compFight5 = m_compFight;
 		compFight5.EventOnWaitInput = (Action<BattleTeamBase>)Delegate.Combine(compFight5.EventOnWaitInput, (Action<BattleTeamBase>)delegate
 		{
-			if (m_owner._0024UyC() != null)
+			if (m_owner._0024WCd() != null)
 			{
-				FightCmd fightCmd = m_owner._0024UyC()._0024cXC();
+				FightCmd fightCmd = m_owner._0024WCd()._0024ecd();
 				if (fightCmd == null)
 				{
 					throw new Exception("fightCmd is unexpected");
 				}
-				m_compFight._0024GvC(fightCmd);
+				m_compFight._0024IZC(fightCmd);
 			}
 		});
 		m_compSceneActionHandler.EventOnWait4ChooseConfirm += () =>
 		{
-			FightCmd fightCmd = m_owner._0024UyC()._0024cXC();
+			FightCmd fightCmd = m_owner._0024WCd()._0024ecd();
 			if (fightCmd != null)
 			{
-				m_owner._0024wyC()._0024dbd(0, fightCmd.m_param1, fightCmd.m_param2);
+				m_owner._0024yCd()._0024fFd(0, fightCmd.m_param1, fightCmd.m_param2);
 				return;
 			}
 			throw new Exception("chooseCmd is unexpected");
@@ -142,133 +142,133 @@ public class BattleCompViewSim4Server : BattleCompBase, IBattleCompViewSim4Serve
 		return true;
 	}
 
-	private void _0024kvA(Battle4CutScene _1)
+	private void _0024LvA(Battle4CutScene _1)
 	{
 		m_battle4CutScene = _1;
-		m_battle4CutScene._0024ByC(m_skipAllAnimation);
+		m_battle4CutScene._0024DCd(m_skipAllAnimation);
 	}
 
-	private void _0024KvA()
+	private void _0024mvA()
 	{
 		m_battle4CutScene = null;
 	}
 
-	private void _0024lvA(Battle4CutScene _1)
+	private void _0024MvA(Battle4CutScene _1)
 	{
 		m_battle4CutScene = _1;
-		m_battle4CutScene._0024ByC(m_skipAllAnimation);
+		m_battle4CutScene._0024DCd(m_skipAllAnimation);
 	}
 
-	private void _0024LvA()
+	private void _0024nvA()
 	{
 		m_battle4CutScene = null;
 	}
 
-	private void _0024mvA(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
+	private void _0024NvA(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
 	{
 	}
 
-	private void _0024MvA(BattleTeamPlayer _1)
+	private void _0024ovA(BattleTeamPlayer _1)
 	{
 	}
 
-	private void _0024nvA(BattleTeamPlayer _1)
+	private void _0024OvA(BattleTeamPlayer _1)
 	{
 	}
 
-	private void _0024NvA()
+	private void _0024pvA()
 	{
 	}
 
-	private void _0024ovA(bool _1)
+	private void _0024PvA(bool _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.Starting);
+		m_compFight._0024iZC(BattleViewProcessType.Starting);
 	}
 
-	private void _0024OvA(bool _1)
+	private void _0024qvA(bool _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.BattleTurnStarting);
+		m_compFight._0024iZC(BattleViewProcessType.BattleTurnStarting);
 	}
 
-	private void _0024pvA(BattleCamp _1, bool _1)
+	private void _0024QvA(BattleCamp _1, bool _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.BattleCampActionStarting);
+		m_compFight._0024iZC(BattleViewProcessType.BattleCampActionStarting);
 	}
 
-	private void _0024PvA(BattleTeamBase _1, bool _1)
+	private void _0024rvA(BattleTeamBase _1, bool _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.TeamActiving);
+		m_compFight._0024iZC(BattleViewProcessType.TeamActiving);
 	}
 
-	private void _0024qvA(BattleTeamBase _1, BattleTeamType _1, bool _1)
+	private void _0024RvA(BattleTeamBase _1, BattleTeamType _1, bool _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.TeamTurnStarting);
-	}
-
-	private void _0024QvA(BattleTeamBase _1)
-	{
-		m_compFight._0024gvC(BattleViewProcessType.TeamTurnStarting);
-	}
-
-	private void _0024rvA(BattleTeamBase _1)
-	{
-	}
-
-	private void _0024RvA(BattleTeamBase _1, bool _1)
-	{
-		m_compFight._0024gvC(BattleViewProcessType.TeamTurnEnding);
+		m_compFight._0024iZC(BattleViewProcessType.TeamTurnStarting);
 	}
 
 	private void _0024svA(BattleTeamBase _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.TeamTurnEnding);
+		m_compFight._0024iZC(BattleViewProcessType.TeamTurnStarting);
 	}
 
-	private void _0024SvA(bool _1)
+	private void _0024SvA(BattleTeamBase _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.BattleTurnEnding);
 	}
 
-	private void _0024tvA(List<ActionProcess> _1)
+	private void _0024tvA(BattleTeamBase _1, bool _1)
+	{
+		m_compFight._0024iZC(BattleViewProcessType.TeamTurnEnding);
+	}
+
+	private void _0024TvA(BattleTeamBase _1)
+	{
+		m_compFight._0024iZC(BattleViewProcessType.TeamTurnEnding);
+	}
+
+	private void _0024uvA(bool _1)
+	{
+		m_compFight._0024iZC(BattleViewProcessType.BattleTurnEnding);
+	}
+
+	private void _0024UvA(List<ActionProcess> _1)
 	{
 		foreach (ActionProcess item in _1)
 		{
-			m_compProcessQueue._0024CZc(item);
+			m_compProcessQueue._0024yDC(item);
 		}
 	}
 
-	private void _0024TvA(BattleRecord _1, bool _1)
+	private void _0024vvA(BattleRecord _1, bool _1)
 	{
-		m_compFight._0024gvC(BattleViewProcessType.BattleEnding);
+		m_compFight._0024iZC(BattleViewProcessType.BattleEnding);
 	}
 
-	private void _0024uvA(BattleRecord _1)
+	private void _0024VvA(BattleRecord _1)
 	{
 	}
 
-	private void _0024UvA(BattleTeamBase _1)
+	private void _0024wvA(BattleTeamBase _1)
 	{
-		if (m_owner._0024UyC() != null)
+		if (m_owner._0024WCd() != null)
 		{
-			FightCmd fightCmd = m_owner._0024UyC()._0024cXC();
+			FightCmd fightCmd = m_owner._0024WCd()._0024ecd();
 			if (fightCmd == null)
 			{
 				throw new Exception("fightCmd is unexpected");
 			}
-			m_compFight._0024GvC(fightCmd);
+			m_compFight._0024IZC(fightCmd);
 		}
 	}
 
-	protected void _0024vvA(BattleRecord _1)
+	protected void _0024WvA(BattleRecord _1)
 	{
 	}
 
-	protected void _0024VvA()
+	protected void _0024xvA()
 	{
-		FightCmd fightCmd = m_owner._0024UyC()._0024cXC();
+		FightCmd fightCmd = m_owner._0024WCd()._0024ecd();
 		if (fightCmd != null)
 		{
-			m_owner._0024wyC()._0024dbd(0, fightCmd.m_param1, fightCmd.m_param2);
+			m_owner._0024yCd()._0024fFd(0, fightCmd.m_param1, fightCmd.m_param2);
 			return;
 		}
 		throw new Exception("chooseCmd is unexpected");

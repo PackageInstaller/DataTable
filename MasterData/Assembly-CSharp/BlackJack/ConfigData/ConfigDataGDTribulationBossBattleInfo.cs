@@ -383,7 +383,7 @@ public sealed class ConfigDataGDTribulationBossBattleInfo : IMessage<ConfigDataG
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossNameStrKey
@@ -398,7 +398,7 @@ public sealed class ConfigDataGDTribulationBossBattleInfo : IMessage<ConfigDataG
 		}
 	}
 
-	public string BossName => ConfigDataUtils._0024kGb(BossNameStrKey);
+	public string BossName => ConfigDataUtils._0024MGb(BossNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationBossBattleInfo()

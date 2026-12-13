@@ -90,15 +90,15 @@ public class HomeXianLinDishUITask(string _1) : UITask("HomeXianLinDishUITask")
 	protected override void UpdateDataCache()
 	{
 		IEnumerable allConfigDataHomeTravelFoodFixInfoEx = ConfigDataLoader.Instance.GetAllConfigDataHomeTravelFoodFixInfoEx();
-		List<int> list = GameStaticVar.gamePlayer._0024uVD();
+		List<int> list = GameStaticVar.gamePlayer._0024Lbe();
 		foreach (ConfigDataHomeTravelFoodFixInfo item2 in allConfigDataHomeTravelFoodFixInfoEx)
 		{
 			if (item2.IsAutoFood)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item2.ID);
 				string descLoc = item2.DescLoc;
-				string dishName = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
-				string dishDesc = ConfigDataUtils._0024kGb(descLoc);
+				string dishName = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+				string dishDesc = ConfigDataUtils._0024MGb(descLoc);
 				Sprite sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 				bool isUnlocked = list.Contains(item2.ID);
 				HomeXianLinDishUIController.AutoDishInfo item = new HomeXianLinDishUIController.AutoDishInfo

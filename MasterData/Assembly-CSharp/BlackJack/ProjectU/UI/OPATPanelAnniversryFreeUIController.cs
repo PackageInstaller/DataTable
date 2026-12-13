@@ -32,10 +32,10 @@ public class OPATPanelAnniversryFreeUIController : OPATPanelBaseUIController
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			bool flag = OperateActivityUIUtil.GetMissionStatus(_1, _1._0024ECe().OperationalActivityParms.get_Item(0)) == OperationalActivityMissionStatus.GetReward;
+			bool flag = OperateActivityUIUtil.GetMissionStatus(_1, _1._0024QIe().OperationalActivityParms.get_Item(0)) == OperationalActivityMissionStatus.GetReward;
 			m_goBtn.SetActiveSafely(!flag);
 			m_gotObj.SetActiveSafely(flag);
-			m_text.text = projectUPlayerContext.GamePlayer._0024VdD() + "/" + _1._0024ECe().OperationalActivityParms.get_Item(0).P1;
+			m_text.text = projectUPlayerContext.GamePlayer._0024uiD() + "/" + _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
 			if (null != m_heroBtn)
 			{
 				Transform transform = m_heroBtn.transform.Find("ItemDummy");
@@ -71,13 +71,13 @@ public class OPATPanelAnniversryFreeUIController : OPATPanelBaseUIController
 	{
 		if (m_onPanelItemClickCb != null && ActivityInfo != null)
 		{
-			if (OperateActivityUIUtil.GetMissionStatus(ActivityInfo, ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0)) == OperationalActivityMissionStatus.UnCompleted)
+			if (OperateActivityUIUtil.GetMissionStatus(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0)) == OperationalActivityMissionStatus.UnCompleted)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_OperationalActivityNotReachLevelHint);
 			}
 			else
 			{
-				m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024ECe().OperationalActivityParms.get_Item(0));
+				m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
 			}
 		}
 	}
@@ -123,7 +123,7 @@ public class OPATPanelAnniversryFreeUIController : OPATPanelBaseUIController
 
 	private bool GetItemId(ref int _1, ref ItemType _1)
 	{
-		if (ActivityInfo == null || ActivityInfo._0024ECe() == null)
+		if (ActivityInfo == null || ActivityInfo._0024QIe() == null)
 		{
 			return false;
 		}
@@ -132,7 +132,7 @@ public class OPATPanelAnniversryFreeUIController : OPATPanelBaseUIController
 			m_bgItems = new List<BagItem>();
 		}
 		m_bgItems.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(ActivityInfo._0024ECe().Reward.get_Item(0), m_bgItems);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(ActivityInfo._0024QIe().Reward.get_Item(0), m_bgItems);
 		if (m_bgItems.Count > 0)
 		{
 			_1 = m_bgItems.get_Item(0).m_itemId;

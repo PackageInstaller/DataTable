@@ -66,7 +66,7 @@ public sealed class ConfigDataCollectionBadgeInfo : IMessage<ConfigDataCollectio
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCollectionBadgeInfo()

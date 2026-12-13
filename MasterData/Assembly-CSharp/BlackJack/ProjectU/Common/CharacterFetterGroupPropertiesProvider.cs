@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterFetterGroupPropertiesProvider : CommonPropertiesProvider
 {
-	private List<CharacterFetterInfo> _0024bW = new List<CharacterFetterInfo>();
+	private List<CharacterFetterInfo> _0024eW = new List<CharacterFetterInfo>();
 
-	public void _0024tAb(List<CharacterFetterInfo> _1)
+	public void _0024UAb(List<CharacterFetterInfo> _1)
 	{
-		_0024bW.Clear();
+		_0024eW.Clear();
 		foreach (CharacterFetterInfo item in _1)
 		{
-			_0024bW.Add(item._0024qgb());
+			_0024eW.Add(item._0024Sgb());
 		}
-		_0024uAb();
+		_0024VAb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024TAb(int _1, FettersConditionType _1, int _1)
+	public void _0024vAb(int _1, FettersConditionType _1, int _1)
 	{
-		_0024Pbb();
-		CharacterFetterInfo characterFetterInfo = _0024bW.Find((CharacterFetterInfo characterFetterInfo2) => characterFetterInfo2.FetterGroupId == _1);
+		_0024rbb();
+		CharacterFetterInfo characterFetterInfo = _0024eW.Find((CharacterFetterInfo characterFetterInfo2) => characterFetterInfo2.FetterGroupId == _1);
 		if (characterFetterInfo == null)
 		{
 			ConfigDataLoader.Instance.GetConfigDataCharacterFettersGroupInfo(_1);
@@ -32,7 +32,7 @@ public class CharacterFetterGroupPropertiesProvider : CommonPropertiesProvider
 			{
 				FetterGroupId = _1
 			};
-			_0024bW.Add(characterFetterInfo);
+			_0024eW.Add(characterFetterInfo);
 		}
 		switch (_1)
 		{
@@ -55,17 +55,17 @@ public class CharacterFetterGroupPropertiesProvider : CommonPropertiesProvider
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
-		_0024uAb();
+		_0024VAb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	private void _0024uAb()
+	private void _0024VAb()
 	{
-		_0024Pbb();
-		foreach (CharacterFetterInfo item in _0024bW)
+		_0024rbb();
+		foreach (CharacterFetterInfo item in _0024eW)
 		{
 			int fetterGroupId = item.FetterGroupId;
 			ConfigDataCharacterFettersGroupInfo configDataCharacterFettersGroupInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFettersGroupInfo(fetterGroupId);
@@ -74,7 +74,7 @@ public class CharacterFetterGroupPropertiesProvider : CommonPropertiesProvider
 				FettersConditionInfo fettersConditionInfo = configDataCharacterFettersGroupInfo.ConditionInfo.get_Item(item.StarIndex);
 				foreach (CommonPropertyInfo property in ConfigDataLoader.Instance.GetConfigDataCommonPropertyGroupInfo(fettersConditionInfo.PropertyGroupId).Properties)
 				{
-					_0024obb(new CommonPropertyInfo
+					_0024Pbb(new CommonPropertyInfo
 					{
 						Id = property.Id,
 						Value = property.Value
@@ -88,13 +88,13 @@ public class CharacterFetterGroupPropertiesProvider : CommonPropertiesProvider
 			FettersConditionInfo fettersConditionInfo2 = configDataCharacterFettersGroupInfo.ConditionInfo.get_Item(item.StargazingIndex);
 			foreach (CommonPropertyInfo property2 in ConfigDataLoader.Instance.GetConfigDataCommonPropertyGroupInfo(fettersConditionInfo2.PropertyGroupId).Properties)
 			{
-				_0024obb(new CommonPropertyInfo
+				_0024Pbb(new CommonPropertyInfo
 				{
 					Id = property2.Id,
 					Value = property2.Value
 				});
 			}
 		}
-		_0024Nbb();
+		_0024pbb();
 	}
 }

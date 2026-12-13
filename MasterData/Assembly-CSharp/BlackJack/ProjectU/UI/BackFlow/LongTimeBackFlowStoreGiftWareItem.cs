@@ -16,7 +16,7 @@ public class LongTimeBackFlowStoreGiftWareItem : StoreGiftWareItem
 		if (_1.HasEndSaleTime)
 		{
 			m_timeRemain.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 			text = (_1.EndSaleTime - PlayerContext.GetCurrServerTime()).Days + 1 + text;
 			string text2 = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), text);
 			m_timeRemain.SetTextSafely(text2);

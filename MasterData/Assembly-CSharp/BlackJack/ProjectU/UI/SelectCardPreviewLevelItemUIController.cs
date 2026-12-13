@@ -76,7 +76,7 @@ public class SelectCardPreviewLevelItemUIController : UIControllerBase
 		PreviewLevelUIUtility.GetPreviewLevelAchievementCount(_1, out _2, out _3);
 		m_achievementRoot.SetActiveSafely(_2 > 0);
 		m_achievementCount.text = _3 + "/" + _2;
-		bool flag = GameStaticVar.gamePlayer._0024vWD(_1.ID);
+		bool flag = GameStaticVar.gamePlayer._0024Mce(_1.ID);
 		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.FirstDropId, out var _4);
 		for (int i = 0; i < m_itemCtrl.Count; i++)
 		{

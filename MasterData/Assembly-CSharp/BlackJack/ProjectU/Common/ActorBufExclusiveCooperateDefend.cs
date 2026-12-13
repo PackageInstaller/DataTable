@@ -9,25 +9,25 @@ public class ActorBufExclusiveCooperateDefend : ActorBufCooperateDefend
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		int num = _0024MO();
 		if (num > 0)
 		{
-			ActorBufTriggerHelper._0024yu(m_owner, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+			ActorBufTriggerHelper._0024Xu(m_owner, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 		}
-		ActorSkillBase activeSkill = m_owner._0024OBC().ActiveSkill;
+		ActorSkillBase activeSkill = m_owner._0024kgC().ActiveSkill;
 		if (activeSkill == null)
 		{
 			return;
 		}
-		BattleActorChar battleActorChar = activeSkill._0024oDA();
+		BattleActorChar battleActorChar = activeSkill._0024mDA();
 		if (battleActorChar != null)
 		{
 			num = _0024mO();
 			if (num > 0)
 			{
-				ActorBufTriggerHelper._0024yu(battleActorChar, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024Xu(battleActorChar, num, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 			}
 		}
 	}
@@ -42,7 +42,7 @@ public class ActorBufExclusiveCooperateDefend : ActorBufCooperateDefend
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override BattleActorChar _0024zgC()
+	protected override BattleActorChar _0024VKC()
 	{
 		return m_srcActorChar;
 	}

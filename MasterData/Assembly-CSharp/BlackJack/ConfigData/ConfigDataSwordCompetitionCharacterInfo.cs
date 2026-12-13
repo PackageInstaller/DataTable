@@ -104,7 +104,7 @@ public sealed class ConfigDataSwordCompetitionCharacterInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CharacterTextStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataSwordCompetitionCharacterInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string CharacterText => ConfigDataUtils._0024kGb(CharacterTextStrKey);
+	public string CharacterText => ConfigDataUtils._0024MGb(CharacterTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSwordCompetitionCharacterInfo()

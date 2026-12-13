@@ -9,17 +9,17 @@ public class ActorBufDisperseBuf4Self : ActorBufDisperseBuf4Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override int _0024oGC()
+	protected override int _0024KlC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024OGC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

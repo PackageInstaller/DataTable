@@ -169,11 +169,11 @@ public class CharacterChooseUIController : UIControllerBase
 			m_isAscend = LocalUserConfig.Instance.Data.m_isAscend;
 		}
 		m_unLockedHeroList.Clear();
-		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024AhD())
+		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
 		{
 			if (item2 is StaticActor staticActor)
 			{
-				int num = staticActor._0024QeC();
+				int num = staticActor._0024MIC();
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(num);
 				if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, false) && (_1 != CharacterChooseUIFilterType.Artifact || ArtifactUtils.IsDivineUnlock(staticActor)) && (_1 != CharacterChooseUIFilterType.Destiny || (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterListStarLock, num) && CharacterUtil.CheckCharacterDestinyOpen(staticActor))))
 				{
@@ -186,7 +186,7 @@ public class CharacterChooseUIController : UIControllerBase
 
 	public void UpdateView(int _1 = 0)
 	{
-		m_collectHeroHashSet = GameStaticVar.gamePlayer._0024WhD() as HashSet<int>;
+		m_collectHeroHashSet = GameStaticVar.gamePlayer._0024MMD() as HashSet<int>;
 		m_unLockedHeroList.Sort(HeroListItemCompare);
 		m_collectHeroHashSet = null;
 		m_curHeroIndex = 0;
@@ -308,19 +308,19 @@ public class CharacterChooseUIController : UIControllerBase
 		num10 *= m_isAscend;
 		if (_1.m_info != null && _1.m_info != null)
 		{
-			num2 = _1.m_info._0024fbC() - _1.m_info._0024fbC();
+			num2 = _1.m_info._0024bFC() - _1.m_info._0024bFC();
 			num2 *= m_isAscend;
-			num3 = _1.m_info._0024FbC() - _1.m_info._0024FbC();
+			num3 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
 			num3 *= m_isAscend;
 			StaticActor info = _1.m_info;
 			StaticActor info2 = _1.m_info;
-			num4 = (info2._0024GfC() - info._0024GfC()) * m_isAscend;
-			num7 = (int)info._0024IbC();
+			num4 = (info2._0024dJC() - info._0024dJC()) * m_isAscend;
+			num7 = (int)info._0024EFC();
 			if (flag)
 			{
 				num7++;
 			}
-			num8 = (int)info2._0024IbC();
+			num8 = (int)info2._0024EFC();
 			if (flag2)
 			{
 				num8++;

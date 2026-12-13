@@ -10,22 +10,22 @@ public abstract class ActorBufDuplicateBuf4Normal : ActorBufDuplicateBuf
 		m_bufFlow = m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024wGC()
+	protected override int _0024SlC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024WGC()
+	protected override int _0024tlC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024xGC()
+	protected override int _0024TlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024XGC()
+	protected override int _0024ulC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

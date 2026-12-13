@@ -6,7 +6,7 @@ public abstract class ProgressRewardDataSectionBase : DataSection
 {
 	public Dictionary<int, ProgressRewardInfo> m_progressRewardInfos = new Dictionary<int, ProgressRewardInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_ProgressReward;
 	}

@@ -237,7 +237,7 @@ public class CrosswordMapUIController : UIControllerBase
 
 	public void UpdateCompCount(int _1, int _1)
 	{
-		m_bestRewardText.SetTextSafely((!CrosswordUtil.IsRewardPanelOpen()) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_NotUnlocked) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip), UIUtility.GetChineseNumbers(Mathf.Min(GameStaticVar.gamePlayer._0024gQd(), _1))));
+		m_bestRewardText.SetTextSafely((!CrosswordUtil.IsRewardPanelOpen()) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), UIUtility.GetChineseNumbers(Mathf.Min(GameStaticVar.gamePlayer._0024kvd(), _1))));
 		m_curCompCountText.SetTextSafely($"{Mathf.Min(_1, _1)}/{_1}");
 	}
 

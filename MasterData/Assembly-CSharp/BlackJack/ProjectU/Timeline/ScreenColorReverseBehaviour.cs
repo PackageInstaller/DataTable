@@ -23,7 +23,7 @@ public class ScreenColorReverseBehaviour : TimelineBehaviourEx
 			ScreenColorReverseClip screenColorReverseClip = m_clip as ScreenColorReverseClip;
 			if (screenColorReverseClip != null)
 			{
-				Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_ScreenColorReverse, _1: false, screenColorReverseClip.m_isGray);
+				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_ScreenColorReverse, _1: false, screenColorReverseClip.m_isGray);
 			}
 		}
 	}
@@ -36,7 +36,7 @@ public class ScreenColorReverseBehaviour : TimelineBehaviourEx
 			ScreenColorReverseClip screenColorReverseClip = m_clip as ScreenColorReverseClip;
 			if (screenColorReverseClip != null)
 			{
-				Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_ScreenColorReverse, _1: true, screenColorReverseClip.m_isGray);
+				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_ScreenColorReverse, _1: true, screenColorReverseClip.m_isGray);
 			}
 			m_isPlayed = true;
 		}

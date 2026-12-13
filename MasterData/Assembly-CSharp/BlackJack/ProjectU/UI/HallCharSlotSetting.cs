@@ -48,7 +48,7 @@ public class HallCharSlotSetting : MonoBehaviour, IPointerClickHandler, IEventSy
 		int  = 0;
 		if (SlotType == E_HallCharPosType.Rest)
 		{
-			m_isFunOpen = GameStaticVar.gamePlayer._0024vYD(out );
+			m_isFunOpen = GameStaticVar.gamePlayer._0024tee(out );
 		}
 	}
 
@@ -73,7 +73,7 @@ public class HallCharSlotSetting : MonoBehaviour, IPointerClickHandler, IEventSy
 	{
 		if (SlotType == E_HallCharPosType.Rest || SlotType == E_HallCharPosType.DrawCard)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.Hall_MonsterCharClick, this);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Hall_MonsterCharClick, this);
 		}
 	}
 }

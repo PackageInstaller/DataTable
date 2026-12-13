@@ -120,19 +120,19 @@ public class HuanShouJieJinLeftListCtrl : UIControllerBase
 
 	public void UpdateData()
 	{
-		m_crystalPlanInfos = GameStaticVar.gamePlayer._0024wXD();
-		List<SBSectHuanShouCrystalInstance> list = GameStaticVar.gamePlayer._0024Cwd();
+		m_crystalPlanInfos = GameStaticVar.gamePlayer._0024ude();
+		List<SBSectHuanShouCrystalInstance> list = GameStaticVar.gamePlayer._0024MAD();
 		m_crystalInstances.Clear();
 		foreach (SBSectHuanShouCrystalInstance item in list)
 		{
-			if (m_filterPanel.Match(item) && (CurHuanShouPlanInfo == null || !CurHuanShouPlanInfo.SlotCrystalIdList.Contains(item._0024uFe())))
+			if (m_filterPanel.Match(item) && (CurHuanShouPlanInfo == null || !CurHuanShouPlanInfo.SlotCrystalIdList.Contains(item._0024gme())))
 			{
 				m_crystalInstances.Add(item);
 			}
 		}
-		if (m_crystalPlanInfos.get_Item(m_curPlanIdx) == null || !m_crystalPlanInfos.get_Item(m_curPlanIdx)._0024vlb())
+		if (m_crystalPlanInfos.get_Item(m_curPlanIdx) == null || !m_crystalPlanInfos.get_Item(m_curPlanIdx)._0024Ylb())
 		{
-			m_curPlanIdx = m_crystalPlanInfos.FindIndex((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo?._0024vlb() ?? false);
+			m_curPlanIdx = m_crystalPlanInfos.FindIndex((SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo) => sBSectHuanShouCrystalPlanInfo?._0024Ylb() ?? false);
 		}
 		m_crystalInstances.Sort(BagItemRareCompare);
 	}
@@ -188,7 +188,7 @@ public class HuanShouJieJinLeftListCtrl : UIControllerBase
 
 	private void UpdateBtnState()
 	{
-		m_toggleGroup._0024OSb((m_uiType == HuanShouJieJinUITask.E_JieJinUIType.JinPan) ? m_plateButton : m_crystalButton);
+		m_toggleGroup._0024tSb((m_uiType == HuanShouJieJinUITask.E_JieJinUIType.JinPan) ? m_plateButton : m_crystalButton);
 		m_ordertButton.SetActiveSafely(m_uiType == HuanShouJieJinUITask.E_JieJinUIType.Bag);
 		m_sortButton.SetActiveSafely(m_uiType == HuanShouJieJinUITask.E_JieJinUIType.Bag);
 		if (m_uiType == HuanShouJieJinUITask.E_JieJinUIType.Bag)
@@ -221,16 +221,16 @@ public class HuanShouJieJinLeftListCtrl : UIControllerBase
 	private void AddLinBao(ToggleStateBtnUIController _1, HuanShouJieJinUITask.E_JieJinUIType _1)
 	{
 		m_toggleList.Add(_1);
-		_1._0024SSb(_1);
-		_1._0024QSb();
-		m_toggleGroup._0024qSb(_1);
+		_1._0024xSb(_1);
+		_1._0024vSb();
+		m_toggleGroup._0024USb(_1);
 	}
 
 	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
 	{
-		if ((HuanShouJieJinUITask.E_JieJinUIType)_1._0024tSb() != m_uiType)
+		if ((HuanShouJieJinUITask.E_JieJinUIType)_1._0024XSb() != m_uiType)
 		{
-			HuanShouJieJinUITask.E_JieJinUIType e_JieJinUIType = (HuanShouJieJinUITask.E_JieJinUIType)_1._0024tSb();
+			HuanShouJieJinUITask.E_JieJinUIType e_JieJinUIType = (HuanShouJieJinUITask.E_JieJinUIType)_1._0024XSb();
 			ChgShowType(e_JieJinUIType);
 			UpdateBtnState();
 			if (EventOnToggleClick != null)
@@ -269,7 +269,7 @@ public class HuanShouJieJinLeftListCtrl : UIControllerBase
 				huanShouJieJinItemUIController.EventOnClick += JieJinCtrlOnEventOnClick;
 			}
 			huanShouJieJinItemUIController.ShowItem(crystalPlanInfo, num);
-			if (huanShouJieJinItemUIController.Index == m_curPlanIdx && crystalPlanInfo != null && crystalPlanInfo._0024vlb())
+			if (huanShouJieJinItemUIController.Index == m_curPlanIdx && crystalPlanInfo != null && crystalPlanInfo._0024Ylb())
 			{
 				m_curPlateCtrl = huanShouJieJinItemUIController;
 			}
@@ -372,10 +372,10 @@ public class HuanShouJieJinLeftListCtrl : UIControllerBase
 
 	public int BagItemRareCompare(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
 	{
-		_1._0024vFe();
-		_1._0024vFe();
-		int num = _1._0024UFe() - _1._0024UFe();
-		int num2 = _1._0024tFe() - _1._0024tFe();
+		_1._0024hme();
+		_1._0024hme();
+		int num = _1._0024Gme() - _1._0024Gme();
+		int num2 = _1._0024fme() - _1._0024fme();
 		int num3 = 0;
 		if (num != 0)
 		{

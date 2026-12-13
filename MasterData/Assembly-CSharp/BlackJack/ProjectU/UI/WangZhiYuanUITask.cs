@@ -106,8 +106,8 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 
 	public static void UpdateRedPoint(int _1)
 	{
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_WangZhi, 0);
-		AbyssReappearLevelInfo abyssReappearLevelInfo = GameStaticVar.gamePlayer._0024God(_1);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_WangZhi, 0);
+		AbyssReappearLevelInfo abyssReappearLevelInfo = GameStaticVar.gamePlayer._0024KSd(_1);
 		if (abyssReappearLevelInfo != null)
 		{
 			ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(abyssReappearLevelInfo.LevelId);
@@ -117,7 +117,7 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 				AbyssReappearDamageReward abyssReappearDamageReward = configDataAbyssReappearLevelInfo.DamageRewards.get_Item(index);
 				int evaluateValue = abyssReappearDamageReward.EvaluateValue;
 				int num = ((i > abyssReappearLevelInfo.ClaimedTopRewardIndex && evaluateValue <= abyssReappearLevelInfo.RewardRelatedValue) ? 1 : 0);
-				Singleton<RedPointSystem>.Instance._0024Npb(RedPointSystem.E_UIList.E_MAIN_WangZhi_Reward, num, abyssReappearLevelInfo.LevelId, abyssReappearDamageReward.EvaluateValue);
+				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_WangZhi_Reward, num, abyssReappearLevelInfo.LevelId, abyssReappearDamageReward.EvaluateValue);
 			}
 		}
 	}
@@ -162,7 +162,7 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 
 	protected override void UpdateDataCache()
 	{
-		m_currLevelInfo = GameStaticVar.gamePlayer._0024God(m_abyssReappearActivityId);
+		m_currLevelInfo = GameStaticVar.gamePlayer._0024KSd(m_abyssReappearActivityId);
 		m_abyssReappearContentConf = ConfigDataLoader.Instance.GetAllConfigDataAbyssReappearContent().LastOrDefault((KeyValuePair<int, ConfigDataAbyssReappearContent> keyValuePair) => keyValuePair.Value.ActivityId == m_abyssReappearActivityId).Value;
 		if (m_currLevelInfo == null)
 		{
@@ -300,7 +300,7 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 
 	private void OnRewardBtnClick(int _1, int _1, GameObject _1)
 	{
-		if (GameStaticVar.gamePlayer._0024GAD(_1, _1, out var _2))
+		if (GameStaticVar.gamePlayer._0024fFD(_1, _1, out var _2))
 		{
 			new WangZhiYuanRewardReqNetTask(_1, _1).Send((WangZhiYuanRewardReqNetTask wangZhiYuanRewardReqNetTask) =>
 			{
@@ -349,8 +349,8 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 
 	private void UpdateRankingList(bool _1 = true)
 	{
-		string key = RankingListHelper._0024vkb(m_rankingListType, m_currLevelInfo.LevelId);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(key);
+		string key = RankingListHelper._0024Ykb(m_rankingListType, m_currLevelInfo.LevelId);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
 		if (m_rankingListInfo != null)
 		{
 			m_rankCtrl.ShowRankingList(m_rankingListInfo, m_currLevelInfo, m_rankingListType, _1);
@@ -366,7 +366,7 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 			}
 			else
 			{
-				m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(key);
+				m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
 				m_rankCtrl.ShowRankingList(m_rankingListInfo, m_currLevelInfo, m_rankingListType, _1);
 			}
 		};
@@ -387,7 +387,7 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 	private void OnRewardShowFinished()
 	{
 		AbyssReappearLevelInfo currLevelInfo = m_currLevelInfo;
-		m_currLevelInfo = GameStaticVar.gamePlayer._0024God(m_abyssReappearActivityId);
+		m_currLevelInfo = GameStaticVar.gamePlayer._0024KSd(m_abyssReappearActivityId);
 		m_abyssReappearContentConf = ConfigDataLoader.Instance.GetAllConfigDataAbyssReappearContent().LastOrDefault((KeyValuePair<int, ConfigDataAbyssReappearContent> keyValuePair) => keyValuePair.Value.ActivityId == m_abyssReappearActivityId).Value;
 		m_mainCtrl.ShowUI(m_abyssReappearContentConf, m_currLevelInfo, _1: false);
 		UpdateRedPoint(m_abyssReappearActivityId);

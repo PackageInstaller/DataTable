@@ -204,7 +204,7 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 			else if (blockProcessAdapter != null)
 			{
 				T val = blockProcessAdapter.FindActionProcess<T>();
-				if (val != null && (_1 <= 0 || val.m_owner == null || _1 == val.m_owner._0024EbC()) && (_1 == null || !_1.ContainsForProcessType(val.Type)))
+				if (val != null && (_1 <= 0 || val.m_owner == null || _1 == val.m_owner._0024AFC()) && (_1 == null || !_1.ContainsForProcessType(val.Type)))
 				{
 					result = blockProcessAdapter;
 					break;

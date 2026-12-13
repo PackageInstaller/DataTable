@@ -96,7 +96,7 @@ public sealed class ConfigDataHomeTravelAchievementInfo : IMessage<ConfigDataHom
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleLoc);
+	public string Title => ConfigDataUtils._0024MGb(TitleLoc);
 
 	[DebuggerNonUserCode]
 	public string DescLoc
@@ -111,7 +111,7 @@ public sealed class ConfigDataHomeTravelAchievementInfo : IMessage<ConfigDataHom
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescLoc);
+	public string Desc => ConfigDataUtils._0024MGb(DescLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelAchievementInfo()

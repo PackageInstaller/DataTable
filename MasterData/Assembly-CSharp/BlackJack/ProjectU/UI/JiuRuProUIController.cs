@@ -183,7 +183,7 @@ public class JiuRuProUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<JiuRuProAffixTagItemUIController>(m_enemyAffixItemObj);
 		m_enemyAffixPool.Setup(m_enemyAffixItemObj, m_enemyAffixItemRoot);
 		m_enemyAffixItemObj.SetActiveSafely(_1: false);
-		m_affixUnlockText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuProAffixCountUnlockTip));
+		m_affixUnlockText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuProAffixCountUnlockTip));
 	}
 
 	public void InitPanel(bool _1)

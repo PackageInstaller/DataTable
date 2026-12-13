@@ -10,7 +10,7 @@ public class BattleResultSouShenPvpFast : BattleResultMultiPlayer
 	{
 		if (m_record.m_isGiveUp && TeamUtility.IsFriendTeamType(m_record.m_winTeam.GetValueOrDefault()))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape), base.OnStartHandleResult);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaReportTip_AttackerEscape), base.OnStartHandleResult);
 		}
 		else
 		{

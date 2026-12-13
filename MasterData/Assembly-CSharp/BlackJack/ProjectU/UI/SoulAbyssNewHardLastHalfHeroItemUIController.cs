@@ -72,7 +72,7 @@ public class SoulAbyssNewHardLastHalfHeroItemUIController : UIControllerBase
 		if (_1 != 0)
 		{
 			m_stateCtrl.SetToUIStateExtra("Common");
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 			if (staticActor != null)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
@@ -81,8 +81,8 @@ public class SoulAbyssNewHardLastHalfHeroItemUIController : UIControllerBase
 				m_heroCareerImage.sprite = AssetUtility.GetSprite(configDataCareerInfo2.NormalIconPath);
 				m_heroSignImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalIconPath);
 				m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(_1);
-				m_levelText.SetTextSafely(staticActor._0024fbC());
-				UIUtility.SetCircleRarityImgByCharId(_1, staticActor._0024IbC(), m_rarityImage);
+				m_levelText.SetTextSafely(staticActor._0024bFC());
+				UIUtility.SetCircleRarityImgByCharId(_1, staticActor._0024EFC(), m_rarityImage);
 				SetActorSignActiveState(_1.Sign == configDataCharacterInfo.ActorSign);
 				m_careerStateCtrl.SetToUIStateExtra((configDataCharacterInfo.Career == _1.Career) ? "HighLight" : "Common");
 				m_careerLLRObj.SetActiveSafely(CharacterUtil.IsURLCollectionChr(_1));
@@ -123,7 +123,7 @@ public class SoulAbyssNewHardLastHalfHeroItemUIController : UIControllerBase
 		m_heroSignImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalIconPath);
 		m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(_1.CharId);
 		m_levelText.SetTextSafely(_1.CharLevel);
-		UIUtility.SetCircleRarityImgByCharId(_1.CharId, _1._0024zFb(), m_rarityImage);
+		UIUtility.SetCircleRarityImgByCharId(_1.CharId, _1._0024Bgb(), m_rarityImage);
 		m_careerLLRObj.SetActiveSafely(CharacterUtil.IsURLCollectionChr(_1.CharId));
 	}
 

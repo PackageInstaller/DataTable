@@ -242,11 +242,11 @@ public class GDTribulationMainUITask(string _1) : UITask(typeof(GDTribulationMai
 				m_nextLevelId = int.MaxValue;
 			}
 			m_curSelectLevelId = ((m_levelFromBattleId != 0) ? m_levelFromBattleId : m_curLevelId);
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-			if (iLBOperationalActivityBase != null && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024dCe(), out var value))
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+			if (iLBOperationalActivityBase != null && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
 			{
-				string text = RankingListHelper._0024vkb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
-				m_rankInfo = GameStaticVar.gamePlayer._0024BUd(text);
+				string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
+				m_rankInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 			}
 		}
 		m_tickCounter = 1f;
@@ -277,7 +277,7 @@ public class GDTribulationMainUITask(string _1) : UITask(typeof(GDTribulationMai
 			{
 				EnableUIInput(_1: true);
 				ExtraAction();
-				Singleton<EventManager>.Instance._0024SNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
+				Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
 			});
 		}
 		else if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.TriggerExtraAction))
@@ -366,7 +366,7 @@ public class GDTribulationMainUITask(string _1) : UITask(typeof(GDTribulationMai
 			{
 				GDTribulationLevelInfo gDTribulationLevelInfo2 = GDTribulationMainUtil.GetGDTribulationLevelInfo(m_curLevelId);
 				int num = configDataGDTribulationLevelInfo.ChallengeBattleInfo.BattleSceneIDS.Max((GDChallengeLevelInfo gDChallengeLevelInfo) => gDChallengeLevelInfo.Diff);
-				if (gDTribulationLevelInfo2 != null && gDTribulationLevelInfo2._0024yib(num))
+				if (gDTribulationLevelInfo2 != null && gDTribulationLevelInfo2._0024AIb(num))
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GDTLevelCompTip);
 				}
@@ -493,8 +493,8 @@ public class GDTribulationMainUITask(string _1) : UITask(typeof(GDTribulationMai
 	private void OnJump2ActivityBtnClick()
 	{
 		Debug.Log("GDTribulationMainUITask.OnJump2ActivityBtnClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			OperateActivityUITask.StartTask(CurrentIntent, iLBOperationalActivityBase, () =>
 			{
@@ -563,7 +563,7 @@ public class GDTribulationMainUITask(string _1) : UITask(typeof(GDTribulationMai
 		{
 			if (flag2)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.GDTribulation_CheckAchievement);
+				Singleton<EventManager>.Instance._0024vNb(EventID.GDTribulation_CheckAchievement);
 			}
 		};
 		if (configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_NormalBattle)
@@ -599,16 +599,16 @@ public class GDTribulationMainUITask(string _1) : UITask(typeof(GDTribulationMai
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
-		Singleton<EventManager>.Instance._0024MNb(EventID.GDTribulation_RefreshSpInfo, OnRefreshSpInfo);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GDTribulation_RefreshSpInfo, OnRefreshSpInfo);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
-		Singleton<EventManager>.Instance._0024pNb(EventID.GDTribulation_RefreshSpInfo, OnRefreshSpInfo);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GDTribulation_RefreshSpInfo, OnRefreshSpInfo);
 	}
 
 	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)

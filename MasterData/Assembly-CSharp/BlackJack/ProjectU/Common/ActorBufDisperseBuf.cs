@@ -10,7 +10,7 @@ public abstract class ActorBufDisperseBuf : ActorBufDisperseBuf4Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		if (_0024Do() == 0)
 		{
@@ -22,13 +22,13 @@ public abstract class ActorBufDisperseBuf : ActorBufDisperseBuf4Targets
 		}
 	}
 
-	protected override void _0024NGC(IEnumerable<BattleActorBase> _1, IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1)
+	protected override void _0024klC(IEnumerable<BattleActorBase> _1, IEnumerable<BufCategory> _1, int _1, bool _1, BattleActorChar _1)
 	{
 		foreach (BattleActorBase item in _1)
 		{
-			if (!item._0024QbC() || !IsBreakWhenOwnerIsDead)
+			if (!item._0024MFC() || !IsBreakWhenOwnerIsDead)
 			{
-				int num = ActorBufTriggerHelper._0024Zu(item, _1, _1, _1, _1, _1: false, IsBreakWhenOwnerIsDead);
+				int num = ActorBufTriggerHelper._0024zu(item, _1, _1, _1, _1, _1: false, IsBreakWhenOwnerIsDead);
 				_0024do(item, num);
 			}
 		}
@@ -36,10 +36,10 @@ public abstract class ActorBufDisperseBuf : ActorBufDisperseBuf4Targets
 
 	protected void _0024do(BattleActorBase _1, int _1)
 	{
-		int num = _0024OGC();
+		int num = _0024llC();
 		if (_1 >= num && _0024fo() != 0)
 		{
-			_1._0024jcC(_0024fo(), _0024Fo(), -1, BufSrcType.BuffApply, _0024al(), null, null, null, _1: false, null, _1: true, IsBreakWhenOwnerIsDead);
+			_1._0024EGC(_0024fo(), _0024Fo(), -1, BufSrcType.BuffApply, _0024al(), null, null, null, _1: false, null, _1: true, IsBreakWhenOwnerIsDead);
 		}
 	}
 
@@ -58,12 +58,12 @@ public abstract class ActorBufDisperseBuf : ActorBufDisperseBuf4Targets
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024oGC()
+	protected override int _0024KlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024OGC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

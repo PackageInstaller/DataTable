@@ -9,13 +9,13 @@ public class TearlessGateBufDropByItemGroupItemCount : TearlessGateBufTriggerabl
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		int num = _0024ckc() / Config.P1;
-		m_env._0024RHe(Config.ID, Config.P3, num);
+		int num = _0024BMc() / Config.P1;
+		m_env._0024Doe(Config.ID, Config.P3, num);
 	}
 
-	private int _0024ckc()
+	private int _0024BMc()
 	{
 		int p = Config.P2;
 		ConfigDataTearlessGateItemGroupInfo configDataTearlessGateItemGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemGroupInfo(p);
@@ -26,7 +26,7 @@ public class TearlessGateBufDropByItemGroupItemCount : TearlessGateBufTriggerabl
 		int num = 0;
 		foreach (int item in configDataTearlessGateItemGroupInfo.Items)
 		{
-			num += m_env._0024qie(item);
+			num += m_env._0024cOe(item);
 		}
 		return num;
 	}

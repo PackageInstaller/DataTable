@@ -58,7 +58,7 @@ public static class SBSectFormationUIUtility
 
 	public static bool CheckIsLockedFormationCharId(int _1, int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024AYD(_1);
+		int num = GameStaticVar.gamePlayer._0024YDe(_1);
 		if (num > 0)
 		{
 			return num != _1;

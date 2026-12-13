@@ -174,7 +174,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockMessageStrKey
@@ -189,7 +189,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string UnlockMessage => ConfigDataUtils._0024kGb(UnlockMessageStrKey);
+	public string UnlockMessage => ConfigDataUtils._0024MGb(UnlockMessageStrKey);
 
 	[DebuggerNonUserCode]
 	public string WarningInfoStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string WarningInfo => ConfigDataUtils._0024kGb(WarningInfoStrKey);
+	public string WarningInfo => ConfigDataUtils._0024MGb(WarningInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public string CoreTipsInfoStrKey
@@ -219,7 +219,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string CoreTipsInfo => ConfigDataUtils._0024kGb(CoreTipsInfoStrKey);
+	public string CoreTipsInfo => ConfigDataUtils._0024MGb(CoreTipsInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public string CoreItemTipsInfoStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string CoreItemTipsInfo => ConfigDataUtils._0024kGb(CoreItemTipsInfoStrKey);
+	public string CoreItemTipsInfo => ConfigDataUtils._0024MGb(CoreItemTipsInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziCoreUnit()

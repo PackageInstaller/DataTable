@@ -11,7 +11,7 @@ public class BattlePassMissionItemUIController : MissionItemUIController
 		if (_1 && m_missionInfo.MissionType != MissionType.MissionType_BattlePass)
 		{
 			int totalWeeklyExp = BattlePassUtil.GetTotalWeeklyExp();
-			int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
+			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattlePassMaxExpPerWeek);
 			if (totalWeeklyExp >= num)
 			{
 				m_getRewardButtonUIState.SetToUIStateExtra("Grey", true);

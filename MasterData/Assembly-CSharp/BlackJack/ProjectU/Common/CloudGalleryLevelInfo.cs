@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class CloudGalleryLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024yDA;
+	private int _0024beA;
 
 	[CompilerGenerated]
-	private int _0024YDA;
+	private int _0024BeA;
 
 	[CompilerGenerated]
-	private List<int> _0024zDA;
+	private List<int> _0024ceA;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024yDA;
+			return _0024beA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yDA = value;
+			_0024beA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class CloudGalleryLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YDA;
+			return _0024BeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YDA = value;
+			_0024BeA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class CloudGalleryLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zDA;
+			return _0024ceA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zDA = value;
+			_0024ceA = value;
 		}
 	}
 

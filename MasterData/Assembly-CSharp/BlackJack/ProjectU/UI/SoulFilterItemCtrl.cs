@@ -98,9 +98,9 @@ public class SoulFilterItemCtrl : UIControllerBase, IPointerClickHandler, IEvent
 
 	public void Show(WeaponInfo _1, ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
 	{
-		m_NameTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_suitTxt1.text = ConfigDataUtils._0024kGb(_1.TweDesStrKey);
-		m_suitTxt2.text = ConfigDataUtils._0024kGb(_1.ThreeDesStrKey);
+		m_NameTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_suitTxt1.text = ConfigDataUtils._0024MGb(_1.TweDesStrKey);
+		m_suitTxt2.text = ConfigDataUtils._0024MGb(_1.ThreeDesStrKey);
 		m_imgItem.sprite = AssetUtility.GetAsset<Sprite>(_1.Icon);
 		m_suHunGroup.SetActiveSafely(_1: false);
 		m_templateIds.Clear();

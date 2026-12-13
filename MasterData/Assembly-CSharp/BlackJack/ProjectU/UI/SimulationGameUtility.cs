@@ -21,7 +21,7 @@ public static class SimulationGameUtility
 
 	public static int GetSimulationGameActivityId(bool _1 = false)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_SimulationGame);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SimulationGame);
 		if (iLBOperationalActivityBase == null)
 		{
 			if (_1)
@@ -30,9 +30,9 @@ public static class SimulationGameUtility
 			}
 			return 0;
 		}
-		if (OperateActivityUIUtil.IsActivityOpen(iLBOperationalActivityBase._0024dCe(), _1))
+		if (OperateActivityUIUtil.IsActivityOpen(iLBOperationalActivityBase._0024pIe(), _1))
 		{
-			return iLBOperationalActivityBase._0024dCe();
+			return iLBOperationalActivityBase._0024pIe();
 		}
 		return 0;
 	}
@@ -48,13 +48,13 @@ public static class SimulationGameUtility
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024eTD(simulationGameActivityId)._0024ECe().OperationalActivityParms.get_Item(0).P1;
+		return GameStaticVar.gamePlayer._0024VYD(simulationGameActivityId)._0024QIe().OperationalActivityParms.get_Item(0).P1;
 	}
 
 	public static SimulationGameInfo GetSimulationGameInfo(bool _1 = false)
 	{
 		int simulationGameEntryId = GetSimulationGameEntryId(_1);
-		return GameStaticVar.gamePlayer._0024GYD(simulationGameEntryId);
+		return GameStaticVar.gamePlayer._0024Eee(simulationGameEntryId);
 	}
 
 	public static ConfigDataSimulationGameFameInfo GetCurFrameInfo()
@@ -86,7 +86,7 @@ public static class SimulationGameUtility
 		{
 			return false;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024eYD(_1, out var _2);
+		bool flag = GameStaticVar.gamePlayer._0024cee(_1, out var _2);
 		if (!flag & _1)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -123,7 +123,7 @@ public static class SimulationGameUtility
 		m_tmpActorIds.Add(_1);
 		foreach (SGShowCond showCond in configDataSimulationGameTuneTitleInfo.ShowConds)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024KYD(m_tmpActorIds, showCond);
+			bool flag = GameStaticVar.gamePlayer._0024Iee(m_tmpActorIds, showCond);
 			num += (flag ? 1 : 0);
 		}
 		return num;
@@ -142,44 +142,44 @@ public static class SimulationGameUtility
 	{
 		int num = 0;
 		SimulationGameInfo simulationGameInfo = GetSimulationGameInfo();
-		if (simulationGameInfo != null && GameStaticVar.gamePlayer._0024jYD(simulationGameInfo, simulationGameInfo.Conf.UnlockBuilding, null))
+		if (simulationGameInfo != null && GameStaticVar.gamePlayer._0024hee(simulationGameInfo, simulationGameInfo.Conf.UnlockBuilding, null))
 		{
 			foreach (KeyValuePair<int, SimulationGameHallTechInfo> hallTech in simulationGameInfo.HallTechs)
 			{
 				int techId = hallTech.Value.TechId;
-				if (GameStaticVar.gamePlayer._0024FYD(simulationGameInfo.EntryId, techId, out var _))
+				if (GameStaticVar.gamePlayer._0024Dee(simulationGameInfo.EntryId, techId, out var _))
 				{
 					num++;
 					break;
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_HALL_UPGRADE, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_HALL_UPGRADE, num);
 	}
 
 	public static void RefreshNewCommentRedPoint()
 	{
 		int num = 0;
 		SimulationGameInfo simulationGameInfo = GetSimulationGameInfo();
-		if (simulationGameInfo != null && GameStaticVar.gamePlayer._0024jYD(simulationGameInfo, simulationGameInfo.Conf.UnlockComment, null))
+		if (simulationGameInfo != null && GameStaticVar.gamePlayer._0024hee(simulationGameInfo, simulationGameInfo.Conf.UnlockComment, null))
 		{
-			foreach (KeyValuePair<int, bool> item in GameStaticVar.gamePlayer._0024Owd(simulationGameInfo.EntryId))
+			foreach (KeyValuePair<int, bool> item in GameStaticVar.gamePlayer._0024YAD(simulationGameInfo.EntryId))
 			{
-				if (GameStaticVar.gamePlayer._0024gYD(simulationGameInfo.EntryId, item.Key, out var _))
+				if (GameStaticVar.gamePlayer._0024eee(simulationGameInfo.EntryId, item.Key, out var _))
 				{
 					num++;
 					break;
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_NEW_COMMENT, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_NEW_COMMENT, num);
 	}
 
 	public static void RefreshTaskCompleteRedPoint()
 	{
 		int num = 0;
 		num = (CommonActivityAchievementUITask.HasRedPoint(GetSimulationGameInfo()?.Conf.TaskIds) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_TASK_COMPLETE, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_TASK_COMPLETE, num);
 	}
 
 	public static void MarkAllUnlockedTuneTitlesAsRead()
@@ -200,16 +200,16 @@ public static class SimulationGameUtility
 		List<int> readTuneTitleIds = GetReadTuneTitleIds();
 		if (readTuneTitleIds == null || readTuneTitleIds.Count != list.Count)
 		{
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_SimulationGame, 0);
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_SimulationGame, 0);
 			List<int> list2 = new List<int>();
 			list2.AddRange(list);
-			GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_SimulationGame, 0, list2);
+			GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_SimulationGame, 0, list2);
 		}
 	}
 
 	public static List<int> GetReadTuneTitleIds()
 	{
-		if (GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_SimulationGame, 0, out var ))
+		if (GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SimulationGame, 0, out var ))
 		{
 			return  ?? m_emptyLst;
 		}
@@ -231,7 +231,7 @@ public static class SimulationGameUtility
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_NEW_TUNETITLE, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_NEW_TUNETITLE, num);
 	}
 
 	public static void RefreshRecuitActorRedPoint()
@@ -242,17 +242,17 @@ public static class SimulationGameUtility
 		{
 			num = 1;
 		}
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_RECUITACTOR, num);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SIMULATIONGAME_RECUITACTOR, num);
 	}
 
 	public static void SavePlayedTunesToLocal()
 	{
-		if (!GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_SimulationGame, 1, out var ) || .Count != m_playedTunes.Count)
+		if (!GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SimulationGame, 1, out var ) || .Count != m_playedTunes.Count)
 		{
-			GameStaticVar.gamePlayer._0024rUd(GameFunctionType.GameFunctionType_SimulationGame, 1);
+			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_SimulationGame, 1);
 			List<int> list = new List<int>();
 			list.AddRange(m_playedTunes);
-			GameStaticVar.gamePlayer._0024QUd(GameFunctionType.GameFunctionType_SimulationGame, 1, list);
+			GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_SimulationGame, 1, list);
 		}
 	}
 
@@ -278,7 +278,7 @@ public static class SimulationGameUtility
 	public static void LoadPlayedTunes()
 	{
 		m_playedTunes.Clear();
-		if (GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_SimulationGame, 1, out var ) &&  != null)
+		if (GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SimulationGame, 1, out var ) &&  != null)
 		{
 			m_playedTunes.AddRange();
 		}

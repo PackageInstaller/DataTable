@@ -16,47 +16,47 @@ public class VersionCheckTask : Task
 		E_STOP
 	}
 
-	private float _0024YWA;
+	private float _0024PYA;
 
-	private const float _0024zWA = 60f;
+	private const float _0024qYA = 60f;
 
-	private E_STATE _0024ZWA;
+	private E_STATE _0024QYA;
 
-	private bool _0024axA;
+	private bool _0024rYA;
 
 	public VersionCheckTask()
 		: base("VersionCheckTask")
 	{
 	}
 
-	public void _0024eqb()
+	public void _0024Hqb()
 	{
-		if (_0024ZWA != E_STATE.E_NORMAL)
+		if (_0024QYA != E_STATE.E_NORMAL)
 		{
 			Debug.Log("[VersionCheck] Start!");
-			_0024fqb();
-			_0024ZWA = E_STATE.E_NORMAL;
+			_0024Iqb();
+			_0024QYA = E_STATE.E_NORMAL;
 		}
 	}
 
-	public void _0024Eqb()
+	public void _0024iqb()
 	{
-		if (_0024ZWA == E_STATE.E_NORMAL)
+		if (_0024QYA == E_STATE.E_NORMAL)
 		{
 			Debug.Log("[VersionCheck] Stop!");
-			_0024Fqb();
-			_0024ZWA = E_STATE.E_STOP;
+			_0024jqb();
+			_0024QYA = E_STATE.E_STOP;
 		}
 	}
 
 	protected override void OnTick()
 	{
-		switch (_0024ZWA)
+		switch (_0024QYA)
 		{
 		case E_STATE.E_NORMAL:
-			if (_0024YWA > 60f)
+			if (_0024PYA > 60f)
 			{
-				_0024YWA = 0f;
+				_0024PYA = 0f;
 				if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 				{
 					Debug.Log("[VersionCheck] SendVersionSyncReq");
@@ -65,27 +65,27 @@ public class VersionCheckTask : Task
 			}
 			else
 			{
-				_0024YWA += Time.deltaTime;
+				_0024PYA += Time.deltaTime;
 			}
 			break;
 		}
 		base.OnTick();
 	}
 
-	private void _0024fqb()
+	private void _0024Iqb()
 	{
-		if (_0024axA)
+		if (_0024rYA)
 		{
 			return;
 		}
-		_0024axA = true;
+		_0024rYA = true;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += () =>
 		{
-			_0024Eqb();
+			_0024iqb();
 		};
 		GameManager.Instance.PlayerContext.EventOnGameServerNetworkError += () =>
 		{
-			_0024Eqb();
+			_0024iqb();
 		};
 		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).EventOnVersionSyncAck += (string text) =>
 		{
@@ -97,20 +97,20 @@ public class VersionCheckTask : Task
 		};
 	}
 
-	private void _0024Fqb()
+	private void _0024jqb()
 	{
-		if (!_0024axA)
+		if (!_0024rYA)
 		{
 			return;
 		}
-		_0024axA = false;
+		_0024rYA = false;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= () =>
 		{
-			_0024Eqb();
+			_0024iqb();
 		};
 		GameManager.Instance.PlayerContext.EventOnGameServerNetworkError -= () =>
 		{
-			_0024Eqb();
+			_0024iqb();
 		};
 		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).EventOnVersionSyncAck -= (string text) =>
 		{
@@ -122,17 +122,17 @@ public class VersionCheckTask : Task
 		};
 	}
 
-	private void _0024gqb()
+	private void _0024Jqb()
 	{
-		_0024Eqb();
+		_0024iqb();
 	}
 
-	private void _0024Gqb()
+	private void _0024kqb()
 	{
-		_0024Eqb();
+		_0024iqb();
 	}
 
-	private void _0024hqb(string _1)
+	private void _0024Kqb(string _1)
 	{
 		if (!_1.Equals(VersionHelper.GetVersion()))
 		{

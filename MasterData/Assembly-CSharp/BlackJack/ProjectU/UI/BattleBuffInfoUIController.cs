@@ -45,20 +45,20 @@ public class BattleBuffInfoUIController : UIControllerBase
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.BufId);
 		if (configDataActorBufInfo != null)
 		{
-			string arg = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
-			string arg2 = ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey);
+			string arg = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+			string arg2 = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
 			if (_1.StoreValue.m_isStoreValue)
 			{
-				arg2 = string.Format(ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDynamicDescStrKey), string.Empty, _1.StoreValue.m_storeValue1, _1.StoreValue.m_storeValue2, _1.StoreValue.m_storeValue3, _1.StoreValue.m_storeValue4, _1.StoreValue.m_storeValue5);
+				arg2 = string.Format(ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDynamicDescStrKey), string.Empty, _1.StoreValue.m_storeValue1, _1.StoreValue.m_storeValue2, _1.StoreValue.m_storeValue3, _1.StoreValue.m_storeValue4, _1.StoreValue.m_storeValue5);
 			}
-			m_descText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuffDescFormat), arg, arg2);
+			m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuffDescFormat), arg, arg2);
 			if (BattleUtility.IsBuffLifeTimeInfinite(configDataActorBufInfo.LifeTime))
 			{
-				m_leftTimeText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PermanentBuffDescription);
+				m_leftTimeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PermanentBuffDescription);
 			}
 			else
 			{
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TurnLeftDescFormat);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnLeftDescFormat);
 				m_leftTimeText.text = string.Format(format, _1.LifeTime);
 			}
 			m_buffIcon.sprite = (string.IsNullOrEmpty(configDataActorBufInfo.Icon) ? null : ResourceManager.Instance.LoadAssetSync<Sprite>(configDataActorBufInfo.Icon));

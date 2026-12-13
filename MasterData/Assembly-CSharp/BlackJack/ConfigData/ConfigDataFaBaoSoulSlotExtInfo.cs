@@ -150,7 +150,7 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 	}
 
-	public string SlotDesc => ConfigDataUtils._0024kGb(SlotDescStrKey);
+	public string SlotDesc => ConfigDataUtils._0024MGb(SlotDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string PreCondInfoStrKey
@@ -165,7 +165,7 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 	}
 
-	public string PreCondInfoTipStr => ConfigDataUtils._0024kGb(PreCondInfoStrKey);
+	public string PreCondInfoTipStr => ConfigDataUtils._0024MGb(PreCondInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoSoulSlotExtInfo()

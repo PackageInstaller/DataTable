@@ -12,7 +12,7 @@ public static class ConfigDataClimbTowerTreaureBoxEventInfoReflection
 
 	static ConfigDataClimbTowerTreaureBoxEventInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ci1Db25maWdEYXRhQ2xpbWJUb3dlclRyZWF1cmVCb3hFdmVudEluZm8ucHJv\n            dG8SFEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnBy\n            b3RvGhNTdWJEYXRhRGVmaW5lLnByb3RvIkUKJ0NvbmZpZ0RhdGFDbGltYlRv\n            d2VyVHJlYXVyZUJveEV2ZW50SW5mbxIKCgJJRBgCIAEoBRIOCgZSZXdhcmQY\n            AyABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ci1Db25maWdEYXRhQ2xpbWJUb3dlclRyZWF1cmVCb3hFdmVudEluZm8ucHJv\r\n            dG8SFEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnBy\r\n            b3RvGhNTdWJEYXRhRGVmaW5lLnByb3RvIkUKJ0NvbmZpZ0RhdGFDbGltYlRv\r\n            d2VyVHJlYXVyZUJveEV2ZW50SW5mbxIKCgJJRBgCIAEoBRIOCgZSZXdhcmQY\r\n            AyABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

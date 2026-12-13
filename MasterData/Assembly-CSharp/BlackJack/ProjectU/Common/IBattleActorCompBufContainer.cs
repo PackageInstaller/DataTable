@@ -4,39 +4,39 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompBufContainer : IBattleActorComp, ICommonActorComp, IBattleActorBufContainer, ICommonActorCompBufContainer
 {
-	void _0024UlC();
+	void _0024rPC();
 
-	bool _0024qlC();
+	bool _0024MPC();
 
-	void _0024bLC();
+	void _0024XPC();
 
-	bool _0024BLC();
+	bool _0024yPC();
 
-	bool _0024cLC();
+	bool _0024YPC();
 
-	bool _0024CLC();
+	bool _0024zPC();
 
-	bool _0024zlC();
+	bool _0024VPC();
 
-	bool _0024ZlC();
+	bool _0024wPC();
 
-	bool _0024aLC();
+	bool _0024WPC();
 
-	Grid2D? _0024lLC();
+	Grid2D? _0024HqC();
 
-	List<BattleGrid> _0024LLC();
+	List<BattleGrid> _0024iqC();
 
-	void _0024mLC();
+	void _0024IqC();
 
-	bool _0024ALC();
+	bool _0024xPC();
 
-	int _0024iLC();
+	int _0024EqC();
 
-	void _0024ILC(ActorBufBase _1, int _1);
+	void _0024fqC(ActorBufBase _1, int _1);
 
-	List<BattleGrid> _0024SLC();
+	List<BattleGrid> _0024pqC();
 
-	bool _0024tLC();
+	bool _0024PqC();
 
-	void _0024KLC(BattleEvent _1);
+	void _0024hqC(BattleEvent _1);
 }

@@ -83,7 +83,7 @@ public static class FengShenGameTaskSequenceUtil
 			ConfigDataCharacterInfo configDataCharacterInfo = ((turple != null) ? ConfigDataLoader.Instance.GetConfigDataCharacterInfo(turple.Elem2) : null);
 			if (configDataCharacterInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip6.GetString(), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip6.GetString(), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 			}
 		}
 		if (IsSelectAssist())

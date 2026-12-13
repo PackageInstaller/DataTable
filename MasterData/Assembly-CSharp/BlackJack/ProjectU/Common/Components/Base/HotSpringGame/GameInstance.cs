@@ -11,33 +11,33 @@ namespace BlackJack.ProjectU.Common.Components.Base.HotSpringGame;
 public class GameInstance
 {
 	[CompilerGenerated]
-	private GameState _0024UQb;
+	private GameState _0024RTb;
 
 	public GameContext m_gameContext;
 
 	[CompilerGenerated]
-	private HotSpringGameStatisticInfo _0024vQb;
+	private HotSpringGameStatisticInfo _0024sTb;
 
 	[CompilerGenerated]
-	private Action<Event> _0024VQb;
+	private Action<Event> _0024STb;
 
-	private Dictionary<Type, Stack<Command>> _0024wQb;
+	private Dictionary<Type, Stack<Command>> _0024tTb;
 
-	private Dictionary<Type, Stack<Event>> _0024WQb;
+	private Dictionary<Type, Stack<Event>> _0024TTb;
 
-	private List<Command> _0024xQb;
+	private List<Command> _0024uTb;
 
 	public GameState GameState
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UQb;
+			return _0024RTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UQb = value;
+			_0024RTb = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class GameInstance
 		[CompilerGenerated]
 		get
 		{
-			return _0024vQb;
+			return _0024sTb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024vQb = value;
+			_0024sTb = value;
 		}
 	}
 
@@ -60,32 +60,32 @@ public class GameInstance
 		[CompilerGenerated]
 		add
 		{
-			Action<Event> action = _0024VQb;
+			Action<Event> action = _0024STb;
 			Action<Event> action2;
 			do
 			{
 				action2 = action;
 				Action<Event> value2 = (Action<Event>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024VQb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024STb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<Event> action = _0024VQb;
+			Action<Event> action = _0024STb;
 			Action<Event> action2;
 			do
 			{
 				action2 = action;
 				Action<Event> value2 = (Action<Event>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024VQb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024STb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public static GameInstance _0024csc(List<int> _1, int _1, int _1, int _1)
+	public static GameInstance _0024ywc(List<int> _1, int _1, int _1, int _1)
 	{
 		GameInstance gameInstance = new GameInstance();
 		gameInstance.m_gameContext = new GameContext();
@@ -127,23 +127,23 @@ public class GameInstance
 		if (gameInstance.m_gameContext.m_levelMapConfig.EnableTeaWish)
 		{
 			gameInstance.m_gameContext.m_hotSpringTeaBowl = new HotSpringTeaBowl();
-			gameInstance.m_gameContext.m_hotSpringTeaBowl._0024BSc(gameInstance);
+			gameInstance.m_gameContext.m_hotSpringTeaBowl._0024XWc(gameInstance);
 		}
-		gameInstance._0024wQb = new Dictionary<Type, Stack<Command>>();
-		gameInstance._0024WQb = new Dictionary<Type, Stack<Event>>();
-		gameInstance._0024Nsc();
+		gameInstance._0024tTb = new Dictionary<Type, Stack<Command>>();
+		gameInstance._0024TTb = new Dictionary<Type, Stack<Event>>();
+		gameInstance._0024JWc();
 		return gameInstance;
 	}
 
-	public void _0024Csc(List<Command> _1)
+	public void _0024Ywc(List<Command> _1)
 	{
 		foreach (Command item in _1)
 		{
-			_0024Fsc(item);
+			_0024BWc(item);
 		}
 	}
 
-	public void _0024dsc()
+	public void _0024zwc()
 	{
 		switch (GameState)
 		{
@@ -154,17 +154,17 @@ public class GameInstance
 		case GameState.Pause:
 			break;
 		case GameState.Running:
-			_0024Hsc();
+			_0024DWc();
 			break;
 		}
 	}
 
-	public T _0024Dsc<T>() where T : Command
+	public T _0024Zwc<T>() where T : Command
 	{
-		if (!_0024wQb.TryGetValue(typeof(T), out var value))
+		if (!_0024tTb.TryGetValue(typeof(T), out var value))
 		{
 			value = new Stack<Command>();
-			_0024wQb.Add(typeof(T), value);
+			_0024tTb.Add(typeof(T), value);
 		}
 		if (value.Count > 0)
 		{
@@ -173,22 +173,22 @@ public class GameInstance
 		return Activator.CreateInstance<T>();
 	}
 
-	public void _0024esc(Command _1)
+	public void _0024aWc(Command _1)
 	{
-		if (!_0024wQb.TryGetValue(_1.GetType(), out var value))
+		if (!_0024tTb.TryGetValue(_1.GetType(), out var value))
 		{
 			value = new Stack<Command>();
-			_0024wQb.Add(_1.GetType(), value);
+			_0024tTb.Add(_1.GetType(), value);
 		}
 		value.Push(_1);
 	}
 
-	public T _0024Esc<T>() where T : Event
+	public T _0024AWc<T>() where T : Event
 	{
-		if (!_0024WQb.TryGetValue(typeof(T), out var value))
+		if (!_0024TTb.TryGetValue(typeof(T), out var value))
 		{
 			value = new Stack<Event>();
-			_0024WQb.Add(typeof(T), value);
+			_0024TTb.Add(typeof(T), value);
 		}
 		if (value.Count > 0)
 		{
@@ -197,46 +197,46 @@ public class GameInstance
 		return Activator.CreateInstance<T>();
 	}
 
-	public void _0024fsc(Event _1)
+	public void _0024bWc(Event _1)
 	{
-		if (!_0024WQb.TryGetValue(_1.GetType(), out var value))
+		if (!_0024TTb.TryGetValue(_1.GetType(), out var value))
 		{
 			value = new Stack<Event>();
-			_0024WQb.Add(_1.GetType(), value);
+			_0024TTb.Add(_1.GetType(), value);
 		}
 		value.Push(_1);
 	}
 
-	public void _0024Fsc(Command _1)
+	public void _0024BWc(Command _1)
 	{
-		DebugUtility._0024Odb("PushCommand command:{0}", _1.GetType());
+		DebugUtility._0024qdb("PushCommand command:{0}", _1.GetType());
 		if ((GameState == GameState.NotStart && _1 is StartGameCommand) || GameState == GameState.Running)
 		{
 			_1.FrameIndex = m_gameContext.m_currentFrameIndex;
-			_0024xQb.Add(_1);
-			_1._0024JFE(this);
-			_1._0024asc(this);
+			_0024uTb.Add(_1);
+			_1._0024anE(this);
+			_1._0024wwc(this);
 		}
 		else
 		{
-			DebugUtility._0024Pdb("PushCommand 命令异常 command: {0} gameState:{1}", _1.GetType(), GameState);
+			DebugUtility._0024rdb("PushCommand 命令异常 command: {0} gameState:{1}", _1.GetType(), GameState);
 		}
 	}
 
-	public void _0024gsc(Event _1)
+	public void _0024cWc(Event _1)
 	{
-		if (_0024VQb != null)
+		if (_0024STb != null)
 		{
-			_0024VQb(_1);
+			_0024STb(_1);
 		}
-		_1._0024Asc(this);
+		_1._0024Wwc(this);
 	}
 
-	public void _0024Gsc()
+	public void _0024CWc()
 	{
 		if (GameState != GameState.Running)
 		{
-			DebugUtility._0024Pdb("Pause 游戏状态异常 gameState: {0}", GameState);
+			DebugUtility._0024rdb("Pause 游戏状态异常 gameState: {0}", GameState);
 		}
 		else
 		{
@@ -244,11 +244,11 @@ public class GameInstance
 		}
 	}
 
-	public void _0024hsc()
+	public void _0024dWc()
 	{
 		if (GameState != GameState.Pause)
 		{
-			DebugUtility._0024Pdb("Resume 游戏状态异常 gameState: {0}", GameState);
+			DebugUtility._0024rdb("Resume 游戏状态异常 gameState: {0}", GameState);
 		}
 		else
 		{
@@ -256,60 +256,60 @@ public class GameInstance
 		}
 	}
 
-	private void _0024Hsc()
+	private void _0024DWc()
 	{
 		m_gameContext.m_currentFrameIndex++;
 		if (m_gameContext.m_currentFrameIndex % m_gameContext.m_frameCountOneSecond == 0)
 		{
-			_0024jsc();
-			GameTickSecondEvent gameTickSecondEvent = _0024Esc<GameTickSecondEvent>();
+			_0024fWc();
+			GameTickSecondEvent gameTickSecondEvent = _0024AWc<GameTickSecondEvent>();
 			gameTickSecondEvent.m_costSeconds = m_gameContext.m_currentFrameIndex / m_gameContext.m_frameCountOneSecond;
-			_0024gsc(gameTickSecondEvent);
+			_0024cWc(gameTickSecondEvent);
 		}
-		_0024isc();
-		_0024Msc();
-		_0024Isc();
-		_0024nsc();
+		_0024eWc();
+		_0024IWc();
+		_0024EWc();
+		_0024jWc();
 		if (m_gameContext.m_currentFrameIndex >= m_gameContext.m_totalCanPlaySeconds * m_gameContext.m_frameCountOneSecond)
 		{
 			GameState = GameState.End;
-			_0024gsc(new GameEndEvent());
+			_0024cWc(new GameEndEvent());
 		}
 	}
 
-	private void _0024isc()
+	private void _0024eWc()
 	{
 		if (m_gameContext.m_enableTeaWish)
 		{
-			m_gameContext.m_hotSpringTeaBowl._0024cSc();
+			m_gameContext.m_hotSpringTeaBowl._0024yWc();
 		}
 	}
 
-	private void _0024Isc()
+	private void _0024EWc()
 	{
 		if (m_gameContext.m_spaTimeStateData.m_isInSpaTimeState)
 		{
-			_0024msc();
+			_0024iWc();
 		}
 		else if (m_gameContext.m_levelMapConfig.EnableSpaTime && m_gameContext.m_comboProgressData.m_currentComboScore >= m_gameContext.m_comboProgressData.m_totalNeedComboScoreStartSpaTime)
 		{
-			_0024lsc();
+			_0024hWc();
 		}
 		else
 		{
-			_0024Jsc();
+			_0024FWc();
 		}
 	}
 
-	private void _0024jsc()
+	private void _0024fWc()
 	{
 		foreach (HotSpringActor value in m_gameContext.m_actorDict.Values)
 		{
-			value._0024wsc();
+			value._0024sWc();
 		}
 	}
 
-	private void _0024Jsc()
+	private void _0024FWc()
 	{
 		m_gameContext.m_leftFramesNextSpawn -= Fix64.One;
 		int num = 0;
@@ -323,11 +323,11 @@ public class GameInstance
 		if (num < m_gameContext.m_levelMapConfig.MaxWishesOnMap && m_gameContext.m_leftFramesNextSpawn <= Fix64.Zero)
 		{
 			m_gameContext.m_leftFramesNextSpawn = m_gameContext.m_totalFramesNextSpawn;
-			_0024ksc();
+			_0024gWc();
 		}
 	}
 
-	private void _0024ksc()
+	private void _0024gWc()
 	{
 		m_gameContext.m_tempList.Clear();
 		foreach (HotSpringActor value in m_gameContext.m_actorDict.Values)
@@ -344,20 +344,20 @@ public class GameInstance
 			int num = m_gameContext.m_tempList.get_Item(index);
 			HotSpringActor hotSpringActor = m_gameContext.m_actorDict.get_Item(num);
 			int maxTeaWishCountSameTime = m_gameContext.m_levelMapConfig.MaxTeaWishCountSameTime;
-			bool flag = _0024usc() < maxTeaWishCountSameTime;
-			HotSpringGameWishType hotSpringGameWishType = _0024Ksc(flag);
+			bool flag = _0024qWc() < maxTeaWishCountSameTime;
+			HotSpringGameWishType hotSpringGameWishType = _0024GWc(flag);
 			if (hotSpringGameWishType == HotSpringGameWishType.HotSpringGameWishType_Tea && !m_gameContext.m_levelMapConfig.EnableTeaWish)
 			{
-				DebugUtility._0024Pdb("charID:{0} 愿望类型错误 wishType:{1} 未启用茶类愿望", num, hotSpringGameWishType);
+				DebugUtility._0024rdb("charID:{0} 愿望类型错误 wishType:{1} 未启用茶类愿望", num, hotSpringGameWishType);
 			}
 			else
 			{
-				hotSpringActor._0024Wsc(hotSpringGameWishType);
+				hotSpringActor._0024SWc(hotSpringGameWishType);
 			}
 		}
 	}
 
-	private HotSpringGameWishType _0024Ksc(bool _1)
+	private HotSpringGameWishType _0024GWc(bool _1)
 	{
 		int num = 0;
 		foreach (WishSpawnWeight wishSpawnWeight in m_gameContext.m_levelMapConfig.WishSpawnWeightList)
@@ -382,18 +382,18 @@ public class GameInstance
 		return HotSpringGameWishType.HotSpringGameWishType_Unknow;
 	}
 
-	private void _0024lsc()
+	private void _0024hWc()
 	{
 		m_gameContext.m_spaTimeStateData.m_leftSpaTimeFrames = m_gameContext.m_spaTimeStateData.m_totalSpaTimeFrames;
 		m_gameContext.m_spaTimeStateData.m_isInSpaTimeState = true;
 		foreach (HotSpringActor value in m_gameContext.m_actorDict.Values)
 		{
-			value._0024ysc();
+			value._0024uWc();
 		}
-		_0024gsc(_0024Esc<SpaTimeStartEvent>());
+		_0024cWc(_0024AWc<SpaTimeStartEvent>());
 	}
 
-	private void _0024Lsc()
+	private void _0024HWc()
 	{
 		m_gameContext.m_spaTimeStateData.m_leftSpaTimeFrames = Fix64.Zero;
 		m_gameContext.m_spaTimeStateData.m_isInSpaTimeState = false;
@@ -410,40 +410,40 @@ public class GameInstance
 		foreach (int item in tempList)
 		{
 			m_gameContext.m_likeBubbleDict.Remove(item);
-			LikeBubbleHideEvent likeBubbleHideEvent = _0024Esc<LikeBubbleHideEvent>();
+			LikeBubbleHideEvent likeBubbleHideEvent = _0024AWc<LikeBubbleHideEvent>();
 			likeBubbleHideEvent.m_bubbleInstanceId = item;
-			_0024gsc(likeBubbleHideEvent);
+			_0024cWc(likeBubbleHideEvent);
 		}
 		foreach (HotSpringActor value2 in m_gameContext.m_actorDict.Values)
 		{
-			value2._0024Ysc();
+			value2._0024UWc();
 		}
-		_0024gsc(_0024Esc<SpaTimeEndEvent>());
+		_0024cWc(_0024AWc<SpaTimeEndEvent>());
 	}
 
-	private void _0024msc()
+	private void _0024iWc()
 	{
 		if (!m_gameContext.m_spaTimeStateData.m_isInSpaTimeState)
 		{
-			DebugUtility._0024Pdb("TickSpaTimeState 当前不在温泉时刻");
+			DebugUtility._0024rdb("TickSpaTimeState 当前不在温泉时刻");
 			return;
 		}
 		m_gameContext.m_spaTimeStateData.m_leftSpaTimeFrames -= Fix64.One;
 		if (m_gameContext.m_spaTimeStateData.m_leftSpaTimeFrames <= Fix64.Zero)
 		{
-			_0024Lsc();
+			_0024HWc();
 		}
 	}
 
-	public void _0024Msc()
+	public void _0024IWc()
 	{
 		foreach (HotSpringActor value in m_gameContext.m_actorDict.Values)
 		{
-			value._0024vsc();
+			value._0024rWc();
 		}
 	}
 
-	public void _0024nsc()
+	public void _0024jWc()
 	{
 		bool isInSpaTimeState = m_gameContext.m_spaTimeStateData.m_isInSpaTimeState;
 		List<int> tempList = m_gameContext.m_tempList;
@@ -470,43 +470,43 @@ public class GameInstance
 			{
 				HotSpringActor hotSpringActor = m_gameContext.m_actorDict.get_Item(likeBubbleData.m_charId);
 				int num = m_gameContext.m_levelMapConfig.LikebilityGetValueOnWishComplete / 2;
-				DebugUtility._0024Odb("charID:{0}  愿望消失 消失会得到一半好感 value:{1}", likeBubbleData.m_charId, num);
-				hotSpringActor._0024aSc(num);
+				DebugUtility._0024qdb("charID:{0}  愿望消失 消失会得到一半好感 value:{1}", likeBubbleData.m_charId, num);
+				hotSpringActor._0024wWc(num);
 			}
-			LikeBubbleHideEvent likeBubbleHideEvent = _0024Esc<LikeBubbleHideEvent>();
+			LikeBubbleHideEvent likeBubbleHideEvent = _0024AWc<LikeBubbleHideEvent>();
 			likeBubbleHideEvent.m_bubbleInstanceId = item;
-			_0024gsc(likeBubbleHideEvent);
+			_0024cWc(likeBubbleHideEvent);
 		}
 		foreach (LikeBubbleData value2 in m_gameContext.m_likeBubbleDict.Values)
 		{
 			if (!value2.m_hasFadeOut && value2.m_leftFrames <= new Fix64(m_gameContext.m_frameCountOneSecond * 2))
 			{
 				value2.m_hasFadeOut = true;
-				LikeBubbleFadeOutEvent likeBubbleFadeOutEvent = _0024Esc<LikeBubbleFadeOutEvent>();
+				LikeBubbleFadeOutEvent likeBubbleFadeOutEvent = _0024AWc<LikeBubbleFadeOutEvent>();
 				likeBubbleFadeOutEvent.m_bubbleInstanceId = value2.m_instanceId;
-				_0024gsc(likeBubbleFadeOutEvent);
+				_0024cWc(likeBubbleFadeOutEvent);
 			}
 		}
 	}
 
-	private void _0024Nsc()
+	private void _0024JWc()
 	{
 		GameState = GameState.NotStart;
-		_0024xQb = new List<Command>();
+		_0024uTb = new List<Command>();
 		m_gameContext.m_actorDict = new Dictionary<int, HotSpringActor>();
 		foreach (int charId in m_gameContext.m_charIdList)
 		{
-			HotSpringActor value = new HotSpringActor()._0024Usc(charId, this);
+			HotSpringActor value = new HotSpringActor()._0024QWc(charId, this);
 			m_gameContext.m_actorDict.Add(charId, value);
 		}
 	}
 
-	public int _0024osc()
+	public int _0024kWc()
 	{
 		return m_gameContext.m_likeBubbleInstanceIdGen++;
 	}
 
-	public void _0024Osc(float _1)
+	public void _0024KWc(float _1)
 	{
 		if (GameState == GameState.Running)
 		{
@@ -515,23 +515,23 @@ public class GameInstance
 			Fix64 fix2 = Fix64.One / new Fix64(m_gameContext.m_frameCountOneSecond);
 			while (m_gameContext.m_leftSecondsCanTick >= fix2)
 			{
-				_0024dsc();
+				_0024zwc();
 				m_gameContext.m_leftSecondsCanTick -= fix2;
 			}
 		}
 	}
 
-	public void _0024psc()
+	public void _0024lWc()
 	{
 		for (int i = 0; i < m_gameContext.m_levelMapConfig.WishCountOnStart; i++)
 		{
-			_0024ksc();
+			_0024gWc();
 		}
 	}
 
-	public Fix64 _0024Psc()
+	public Fix64 _0024LWc()
 	{
-		Fix64 fix = m_gameContext.m_comboProgressData._0024Bsc();
+		Fix64 fix = m_gameContext.m_comboProgressData._0024Xwc();
 		for (int num = m_gameContext.m_gameConfig.ComboProgressEffectList.Count - 1; num >= 0; num--)
 		{
 			ComboProgressEffect comboProgressEffect = m_gameContext.m_gameConfig.ComboProgressEffectList.get_Item(num);
@@ -544,9 +544,9 @@ public class GameInstance
 		return Fix64.Zero;
 	}
 
-	public Fix64 _0024qsc()
+	public Fix64 _0024mWc()
 	{
-		Fix64 fix = m_gameContext.m_comboProgressData._0024Bsc();
+		Fix64 fix = m_gameContext.m_comboProgressData._0024Xwc();
 		for (int num = m_gameContext.m_gameConfig.ComboProgressEffectList.Count - 1; num >= 0; num--)
 		{
 			ComboProgressEffect comboProgressEffect = m_gameContext.m_gameConfig.ComboProgressEffectList.get_Item(num);
@@ -559,12 +559,12 @@ public class GameInstance
 		return Fix64.Zero;
 	}
 
-	public int _0024Qsc()
+	public int _0024MWc()
 	{
 		return m_gameContext.m_totalCanPlaySeconds - m_gameContext.m_currentFrameIndex / m_gameContext.m_frameCountOneSecond;
 	}
 
-	public HotSpringActor _0024rsc(int _1)
+	public HotSpringActor _0024nWc(int _1)
 	{
 		if (!m_gameContext.m_actorDict.TryGetValue(_1, out var value))
 		{
@@ -573,7 +573,7 @@ public class GameInstance
 		return value;
 	}
 
-	public void _0024Rsc(Fix64 _1, bool _1)
+	public void _0024NWc(Fix64 _1, bool _1)
 	{
 		m_gameContext.m_currentTotalScore += _1;
 		if (_1)
@@ -583,48 +583,48 @@ public class GameInstance
 			m_gameContext.m_comboProgressData = comboProgressData;
 		}
 		m_statisticInfo.Score = (int)Math.Round((float)m_gameContext.m_currentTotalScore);
-		GetScoreEvent getScoreEvent = _0024Esc<GetScoreEvent>();
+		GetScoreEvent getScoreEvent = _0024AWc<GetScoreEvent>();
 		getScoreEvent.m_getScore = (int)(long)_1;
-		_0024gsc(getScoreEvent);
+		_0024cWc(getScoreEvent);
 	}
 
-	public bool _0024ssc()
+	public bool _0024oWc()
 	{
 		Fix64 fix = new Fix64(m_gameContext.m_levelConfig.PassSocre);
 		return m_gameContext.m_currentTotalScore >= fix;
 	}
 
-	public LikeBubbleData _0024Ssc(int _1)
+	public LikeBubbleData _0024OWc(int _1)
 	{
 		if (!m_gameContext.m_likeBubbleDict.TryGetValue(_1, out var value))
 		{
-			DebugUtility._0024Pdb("likeBubbleData is null instanceId:{0}", _1);
+			DebugUtility._0024rdb("likeBubbleData is null instanceId:{0}", _1);
 			return null;
 		}
 		return value;
 	}
 
-	public void _0024tsc(int _1)
+	public void _0024pWc(int _1)
 	{
-		LikeBubbleData likeBubbleData = _0024Ssc(_1);
+		LikeBubbleData likeBubbleData = _0024OWc(_1);
 		if (likeBubbleData == null)
 		{
-			DebugUtility._0024Pdb("likeBubbleData is null instanceId:{0}", _1);
+			DebugUtility._0024rdb("likeBubbleData is null instanceId:{0}", _1);
 			return;
 		}
 		m_gameContext.m_likeBubbleDict.Remove(_1);
-		HotSpringActor hotSpringActor = _0024rsc(likeBubbleData.m_charId);
+		HotSpringActor hotSpringActor = _0024nWc(likeBubbleData.m_charId);
 		if (hotSpringActor == null)
 		{
-			DebugUtility._0024Pdb("actor is null charId:{0}", likeBubbleData.m_charId);
+			DebugUtility._0024rdb("actor is null charId:{0}", likeBubbleData.m_charId);
 		}
 		else
 		{
-			hotSpringActor._0024ASc(likeBubbleData);
+			hotSpringActor._0024WWc(likeBubbleData);
 		}
 	}
 
-	public HotSpringRoleInteractInfo _0024Tsc(int _1)
+	public HotSpringRoleInteractInfo _0024PWc(int _1)
 	{
 		foreach (HotSpringRoleInteractInfo roleInfo in m_statisticInfo.RoleInfos)
 		{
@@ -633,11 +633,11 @@ public class GameInstance
 				return roleInfo;
 			}
 		}
-		DebugUtility._0024Pdb("GetRoleInteractInfo charId:{0} not found", _1);
+		DebugUtility._0024rdb("GetRoleInteractInfo charId:{0} not found", _1);
 		return null;
 	}
 
-	public int _0024usc()
+	public int _0024qWc()
 	{
 		int num = 0;
 		foreach (HotSpringActor value in m_gameContext.m_actorDict.Values)

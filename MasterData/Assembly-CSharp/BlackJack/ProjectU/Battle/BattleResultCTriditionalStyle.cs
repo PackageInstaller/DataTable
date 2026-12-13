@@ -18,8 +18,8 @@ public class BattleResultCTriditionalStyle : BattleResultLocal
 	protected override void OnInit()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		m_entryId = gamePlayer._0024fgD();
-		m_levelId = gamePlayer._0024FgD();
+		m_entryId = gamePlayer._0024DlD();
+		m_levelId = gamePlayer._0024elD();
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

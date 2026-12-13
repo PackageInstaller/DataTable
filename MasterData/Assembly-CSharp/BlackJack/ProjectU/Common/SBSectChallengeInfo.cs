@@ -7,37 +7,37 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectChallengeInfo
 {
 	[CompilerGenerated]
-	private ulong _0024cPA;
+	private ulong _0024MqA;
 
 	[CompilerGenerated]
-	private SBSectDefenceInfo _0024CPA;
+	private SBSectDefenceInfo _0024nqA;
 
 	[CompilerGenerated]
-	private SBSectDefencePlayerSummaryInfo _0024dPA;
+	private SBSectDefencePlayerSummaryInfo _0024NqA;
 
 	[CompilerGenerated]
-	private SBSectChallengeStatus _0024DPA;
+	private SBSectChallengeStatus _0024oqA;
 
 	[CompilerGenerated]
-	private DateTime _0024ePA;
+	private DateTime _0024OqA;
 
 	[CompilerGenerated]
-	private int _0024EPA;
+	private int _0024pqA;
 
 	[CompilerGenerated]
-	private int _0024fPA;
+	private int _0024PqA;
 
 	[CompilerGenerated]
-	private ulong _0024FPA;
+	private ulong _0024qqA;
 
 	[CompilerGenerated]
-	private int _0024gPA;
+	private int _0024QqA;
 
 	[CompilerGenerated]
-	private int _0024GPA;
+	private int _0024rqA;
 
 	[CompilerGenerated]
-	private int _0024hPA;
+	private int _0024RqA;
 
 	public HashSet<int> DeadCharIds = new HashSet<int>();
 
@@ -50,12 +50,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cPA;
+			return _0024MqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cPA = value;
+			_0024MqA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CPA;
+			return _0024nqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CPA = value;
+			_0024nqA = value;
 		}
 	}
 
@@ -78,12 +78,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dPA;
+			return _0024NqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dPA = value;
+			_0024NqA = value;
 		}
 	}
 
@@ -92,12 +92,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DPA;
+			return _0024oqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DPA = value;
+			_0024oqA = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ePA;
+			return _0024OqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ePA = value;
+			_0024OqA = value;
 		}
 	}
 
@@ -120,12 +120,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EPA;
+			return _0024pqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EPA = value;
+			_0024pqA = value;
 		}
 	}
 
@@ -134,12 +134,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fPA;
+			return _0024PqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fPA = value;
+			_0024PqA = value;
 		}
 	}
 
@@ -148,12 +148,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FPA;
+			return _0024qqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FPA = value;
+			_0024qqA = value;
 		}
 	}
 
@@ -162,12 +162,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gPA;
+			return _0024QqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gPA = value;
+			_0024QqA = value;
 		}
 	}
 
@@ -176,12 +176,12 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GPA;
+			return _0024rqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GPA = value;
+			_0024rqA = value;
 		}
 	}
 
@@ -190,16 +190,16 @@ public class SBSectChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hPA;
+			return _0024RqA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hPA = value;
+			_0024RqA = value;
 		}
 	}
 
-	public SBSectChallengeTimeoutInfo _0024Qlb()
+	public SBSectChallengeTimeoutInfo _0024ulb()
 	{
 		return new SBSectChallengeTimeoutInfo
 		{

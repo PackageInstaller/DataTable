@@ -56,19 +56,19 @@ public class TianDiZhanJiStoryMissionItemUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
+		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
 		if (configDataMissionInfo != null)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey);
-			m_descTxt.text = ConfigDataUtils._0024kGb(configDataMissionInfo.DescStrKey);
+			m_titleTxt.text = ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
+			m_descTxt.text = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
 		}
 		else
 		{
-			m_titleTxt.text = _1._0024GBe().ToString();
+			m_titleTxt.text = _1._0024SHe().ToString();
 			m_descTxt.text = string.Empty;
 		}
-		int num = _1._0024HBe();
-		int num2 = _1._0024iBe();
+		int num = _1._0024THe();
+		int num2 = _1._0024uHe();
 		if (num2 != 0)
 		{
 			m_progressBar.fillAmount = (float)num / (float)num2;
@@ -76,11 +76,11 @@ public class TianDiZhanJiStoryMissionItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_progressBar.fillAmount = (_1._0024hBe() ? 1 : 0);
+			m_progressBar.fillAmount = (_1._0024tHe() ? 1 : 0);
 			m_progressValueTxt.text = $"<color=#F19149FF>{num}</color>/{num2}";
 		}
 		m_items.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1._0024gBe(), m_items);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1._0024sHe(), m_items);
 		for (int i = 0; i < m_itemCtrls.Length; i++)
 		{
 			m_itemCtrls[i].SetActiveSafely(i < m_items.Count);

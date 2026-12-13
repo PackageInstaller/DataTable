@@ -6,39 +6,39 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerRiftBase
 {
-	RiftBattleLevelInfo _0024vrD(int _1);
+	RiftBattleLevelInfo _0024MWD(int _1);
 
-	bool _0024VrD(int _1, out int _1);
+	bool _0024nWD(int _1, out int _1);
 
-	bool _0024wrD(int _1, int _1, out int _1);
+	bool _0024NWD(int _1, int _1, out int _1);
 
-	bool _0024WrD(int _1, int _1);
+	bool _0024oWD(int _1, int _1);
 
-	bool _0024xrD(int _1, int _1, out int _1);
+	bool _0024OWD(int _1, int _1, out int _1);
 
-	bool _0024XrD(int _1, out int _1);
+	bool _0024pWD(int _1, out int _1);
 
-	bool _0024yrD(int _1, out int _1);
+	bool _0024PWD(int _1, out int _1);
 
-	bool _0024YrD(int _1);
+	bool _0024qWD(int _1);
 
-	int _0024zrD(int _1);
+	int _0024QWD(int _1);
 
-	bool _0024ZrD(int _1, List<BagItem> _1, out int _1);
+	bool _0024rWD(int _1, List<BagItem> _1, out int _1);
 
-	bool _0024aRD(int _1);
+	bool _0024RWD(int _1);
 
-	int _0024ARD();
+	int _0024sWD();
 
-	int _0024bRD();
+	int _0024SWD();
 
-	int _0024BRD();
+	int _0024tWD();
 
-	int _0024cRD();
+	int _0024TWD();
 
-	ConfigDataRiftUnrealSeaInfo _0024CRD();
+	ConfigDataRiftUnrealSeaInfo _0024uWD();
 
-	bool _0024dRD(int _1);
+	bool _0024UWD(int _1);
 
-	bool _0024DRD(int _1, out int _1);
+	bool _0024vWD(int _1, out int _1);
 }

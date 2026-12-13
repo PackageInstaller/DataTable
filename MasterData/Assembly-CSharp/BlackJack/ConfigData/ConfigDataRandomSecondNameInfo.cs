@@ -56,7 +56,7 @@ public sealed class ConfigDataRandomSecondNameInfo : IMessage<ConfigDataRandomSe
 		}
 	}
 
-	public string FirstName => ConfigDataUtils._0024kGb(RandomSecondNameInfoStrKey);
+	public string FirstName => ConfigDataUtils._0024MGb(RandomSecondNameInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRandomSecondNameInfo()

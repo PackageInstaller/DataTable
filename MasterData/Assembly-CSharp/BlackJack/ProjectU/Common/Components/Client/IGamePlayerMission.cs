@@ -7,29 +7,29 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerMission : IGamePlayerMissionBase
 {
-	DateTime _0024rtd();
+	DateTime _0024byd();
 
-	void _0024Rtd(int _1);
+	void _0024Byd(int _1);
 
-	void _0024std(int _1, int _1, List<BagItem> _1);
+	void _0024cyd(int _1, int _1, List<BagItem> _1);
 
-	bool _0024Std(int _1, int _1);
+	bool _0024Cyd(int _1, int _1);
 
-	void _0024ttd(int _1, int _1, List<BagItem> _1);
+	void _0024dyd(int _1, int _1, List<BagItem> _1);
 
-	void _0024Ttd(MissionType _1, List<int> _1);
+	void _0024Dyd(MissionType _1, List<int> _1);
 
-	void _0024utd(int _1, bool _1, List<BagItem> _1);
+	void _0024eyd(int _1, bool _1, List<BagItem> _1);
 
-	int _0024Utd();
+	int _0024Eyd();
 
-	void _0024vtd(bool _1, List<BagItem> _1);
+	void _0024fyd(bool _1, List<BagItem> _1);
 
-	IEnumerable<int> _0024Vtd(bool _1);
+	IEnumerable<int> _0024Fyd(bool _1);
 
-	int _0024wtd();
+	int _0024gyd();
 
-	bool _0024Wtd(int _1);
+	bool _0024Gyd(int _1);
 
-	void _0024xtd(List<int> _1, List<BagItem> _1);
+	void _0024hyd(List<int> _1, List<BagItem> _1);
 }

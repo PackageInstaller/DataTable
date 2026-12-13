@@ -102,14 +102,14 @@ public class TravelDispatchFoodSelectUIController : UIControllerBase
 			ConfigDataHomeTravelFoodFixInfo configDataHomeTravelFoodFixInfo = _1.get_Item(i);
 			int foodId = configDataHomeTravelFoodFixInfo.ID;
 			ConfigDataItemInfo foodItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(foodId);
-			int bagAmount = m_playerContext.GamePlayer._0024MOd(foodId, ItemType.ItemType_HomeFood);
+			int bagAmount = m_playerContext.GamePlayer._0024Qtd(foodId, ItemType.ItemType_HomeFood);
 			int num = Enumerable.Count(travelDispatchUITask.m_allFoods, (int num3) => num3 == foodId);
 			int num2 = Mathf.Max(0, bagAmount - num);
 			TravelDispatchFoodCard travelDispatchFoodCard = CardPool.Allocate();
 			travelDispatchFoodCard.SetFoodInfo(foodItemInfo, configDataHomeTravelFoodFixInfo, num2, bagAmount);
 			travelDispatchFoodCard.SetCardClickListener((UIControllerBase uIControllerBase) =>
 			{
-				TravelUITask.Log($"clicked {foodId} {ConfigDataUtils._0024kGb(foodItemInfo.ItemNameStrKey)} {bagAmount}");
+				TravelUITask.Log($"clicked {foodId} {ConfigDataUtils._0024MGb(foodItemInfo.ItemNameStrKey)} {bagAmount}");
 				if (EventOnFoodCardClicked != null)
 				{
 					EventOnFoodCardClicked(uIControllerBase as TravelDispatchFoodCard);

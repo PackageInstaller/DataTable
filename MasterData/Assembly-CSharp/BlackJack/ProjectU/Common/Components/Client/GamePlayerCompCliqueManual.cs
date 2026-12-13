@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompCliqueManual : GamePlayerCompCliqueManualBase, IGamePlayerCompCliqueManual, IGamePlayerCompCliqueManualBase, IGamePlayerComp, IGamePlayerCliqueManualBase, IGamePlayerCliqueManual
 {
-	private ICliqueManualDataContainer _0024Ebb;
+	private ICliqueManualDataContainer _0024adb;
 
 	public GamePlayerCompCliqueManual(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -18,32 +18,32 @@ public class GamePlayerCompCliqueManual : GamePlayerCompCliqueManualBase, IGameP
 		{
 			return false;
 		}
-		_0024Ebb = _0024kPB()._0024HLd() as ICliqueManualDataContainer;
+		_0024adb = _0024fQB()._0024Kqd() as ICliqueManualDataContainer;
 		return true;
 	}
 
-	public void _0024vqd(int _1)
+	public void _0024zUd(int _1)
 	{
-		_0024VJD(_1);
+		_0024LpD(_1);
 	}
 
-	public IEnumerable<int> _0024Vqd()
+	public IEnumerable<int> _0024ZUd()
 	{
-		return _0024Ebb._0024DZd();
+		return _0024adb._0024bED();
 	}
 
-	public CliqueMissionInfo _0024wqd(int _1)
+	public CliqueMissionInfo _0024avd(int _1)
 	{
-		return _0024Ebb._0024jPe(_1);
+		return _0024adb._0024dwe(_1);
 	}
 
-	public IEnumerable<int> _0024Wqd()
+	public IEnumerable<int> _0024Avd()
 	{
-		return _0024Ebb._0024EZd();
+		return _0024adb._0024cED();
 	}
 
-	public IEnumerable<CliqueMissionInfo> _0024xqd()
+	public IEnumerable<CliqueMissionInfo> _0024bvd()
 	{
-		return _0024Ebb._0024eZd();
+		return _0024adb._0024BED();
 	}
 }

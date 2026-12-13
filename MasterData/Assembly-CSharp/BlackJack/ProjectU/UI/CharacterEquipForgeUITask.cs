@@ -127,14 +127,14 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		UnRegisterEvent();
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024PNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		UnRegisterEvent();
 		base.OnPause();
 	}
@@ -161,15 +161,15 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024nNb<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024QNb<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024PNb<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024tNb<CharacterEquipType>(EventID.CharcaterOneClickEquip, OnEquipOnClick);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -190,7 +190,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 
 	private void OnEquipOnClick(CharacterEquipType _1)
 	{
-		m_equipInfo = m_staticActor._0024bhd(_1);
+		m_equipInfo = m_staticActor._0024DLd(_1);
 		EnablePipelineStateMask(PipeLineStateMaskType.Upgrade);
 		StartUpdatePipeLine();
 	}
@@ -262,12 +262,12 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			m_playerResourceCtrl.InitCurrencyInfo(new ShowCurrencyType[1]);
 			m_playerResourceCtrl.m_belongTask = this;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
+		Singleton<EventManager>.Instance._0024qNb(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
 	}
 
 	private void OnJewelryPlanClick(UIControllerBase _1)
 	{
-		EnchantmentSetUITask.StartUITask((_1 as CharacterEquipForgeUIController).m_staticActor._0024QeC());
+		EnchantmentSetUITask.StartUITask((_1 as CharacterEquipForgeUIController).m_staticActor._0024MIC());
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -292,7 +292,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			m_enchanteResultCtrl.EventOnAgain -= EnchanteResultUIController_OnAgain;
 			m_enchanteResultCtrl.EventOnSave -= EnchanteResultUIController_OnSave;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
+		Singleton<EventManager>.Instance._0024SNb(EventID.JewelryPlanAppliedToChar, OnEnchantmentOnCharChanged);
 	}
 
 	protected override void UpdateView()
@@ -302,7 +302,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			return;
 		}
 		m_staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_chrID);
-		m_equipInfo = m_staticActor._0024bhd(m_equipInfo.EquipType);
+		m_equipInfo = m_staticActor._0024DLd(m_equipInfo.EquipType);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			mChrList = null;
@@ -367,11 +367,11 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		}
 		if (m_mainCtrl.m_equipInfo != null)
 		{
-			m_equipInfo = m_staticActor._0024bhd(m_mainCtrl.m_equipInfo.EquipType);
+			m_equipInfo = m_staticActor._0024DLd(m_mainCtrl.m_equipInfo.EquipType);
 		}
 		else
 		{
-			m_equipInfo = m_staticActor._0024bhd(CharacterEquipType.CharacterEquipType_Cuirass);
+			m_equipInfo = m_staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass);
 		}
 		if (m_staticActor == null)
 		{
@@ -409,7 +409,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 
 	private void OnWeaponOneClickCb(UIControllerBase _1)
 	{
-		OneGradePanelUITask.StartUITask(OneGradePanelUITask.CharOneGradePanelType.Equip, m_staticActor._0024QeC(), m_equipInfo.EquipType);
+		OneGradePanelUITask.StartUITask(OneGradePanelUITask.CharOneGradePanelType.Equip, m_staticActor._0024MIC(), m_equipInfo.EquipType);
 	}
 
 	private void CharacterEquipForgeUIController_OnRecommendClick(int _1)
@@ -420,10 +420,10 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 	private void CharacterEquipForgeUIController_OnSuitClick(int _1)
 	{
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_staticActor._0024QeC()) as StaticActor;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_staticActor._0024MIC()) as StaticActor;
 		if (staticActor != null)
 		{
-			InstanceBagItem instanceBagItem = staticActor._0024chd(configDataEnchantmentScrollInfo.Equip);
+			InstanceBagItem instanceBagItem = staticActor._0024ELd(configDataEnchantmentScrollInfo.Equip);
 			if (instanceBagItem != null && instanceBagItem.m_itemId == _1)
 			{
 				EnchantmentTipUITask.StartUITask(instanceBagItem, staticActor);
@@ -438,7 +438,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			}
 			List<int> list = new List<int>();
 			list.Add(_1);
-			foreach (CharacterEquipInfo item in staticActor._0024Bhd())
+			foreach (CharacterEquipInfo item in staticActor._0024eLd())
 			{
 				if (item != null && item.EquipType != configDataEnchantmentScrollInfo.Equip)
 				{
@@ -472,7 +472,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			return;
 		}
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024GHD(_1, _1, out _2))
+		if (!m_playerContext.GamePlayer._0024WMD(_1, _1, out _2))
 		{
 			switch (_2)
 			{
@@ -486,7 +486,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 				for (int i = 0; i < confEquipEnhanceInfo.NeedItems.Count; i++)
 				{
 					int count = confEquipEnhanceInfo.NeedItems.get_Item(i).Count;
-					if (m_playerContext.GamePlayer._0024MOd(confEquipEnhanceInfo.NeedItems.get_Item(i).ItemId, confEquipEnhanceInfo.NeedItems.get_Item(i).ItemType) < count)
+					if (m_playerContext.GamePlayer._0024Qtd(confEquipEnhanceInfo.NeedItems.get_Item(i).ItemId, confEquipEnhanceInfo.NeedItems.get_Item(i).ItemType) < count)
 					{
 						ItemGetApproachUITask.StartUITask(ItemType.ItemType_Material, confEquipEnhanceInfo.NeedItems.get_Item(i).ItemId, m_currIntent, count);
 						break;
@@ -536,19 +536,19 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 		if (scrollInlaidCharId > 0 && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ScrollInLayWarning))
 		{
 			IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, scrollInlaidCharId);
-			string arg = ((staticActor != null) ? ConfigDataUtils._0024kGb(staticActor._0024mGd().NameStrKey) : "");
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ScrollInLayed);
-			InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024lcD<InstanceBagItem>(_1);
+			string arg = ((staticActor != null) ? ConfigDataUtils._0024MGb(staticActor._0024Old().NameStrKey) : "");
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ScrollInLayed);
+			InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(_1);
 			if (instanceBagItem == null)
 			{
-				DebugUtility._0024Pdb("cant find scroll item, Scroll instanceId" + _1);
+				DebugUtility._0024rdb("cant find scroll item, Scroll instanceId" + _1);
 				return;
 			}
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(instanceBagItem.m_itemId);
 			string arg2 = "";
 			if (configDataItemInfo != null)
 			{
-				arg2 = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+				arg2 = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 			}
 			format = string.Format(format, arg2, arg);
 			MessageBox.Show(format, () =>
@@ -758,7 +758,7 @@ public sealed class CharacterEquipForgeUITask(string _1) : UITask(typeof(Charact
 			{
 				m_enableCharLst = (bool)_2;
 			}
-			Singleton<EventManager>.Instance._0024nNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+			Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		}
 	}
 

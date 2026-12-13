@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandJoinTeamQuitVote : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private TeamVoteStatus _0024JGA;
+	private TeamVoteStatus _0024MGA;
 
 	public TeamVoteStatus Status
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JGA;
+			return _0024MGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024JGA = value;
+			_0024MGA = value;
 		}
 	}
 
@@ -29,6 +29,6 @@ public class RawBattleCommandJoinTeamQuitVote : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} Status:{Status} ";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} Status:{Status} ";
 	}
 }

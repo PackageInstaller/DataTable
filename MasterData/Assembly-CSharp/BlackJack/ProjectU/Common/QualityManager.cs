@@ -29,37 +29,37 @@ public class QualityManager : Singleton<QualityManager>
 		ENormal
 	}
 
-	private const string _0024EwA = "ProjectU_QualitySetting";
+	private const string _0024VXA = "ProjectU_QualitySetting";
 
-	private const string _0024fwA = "ProjectU_FpsSetting";
+	private const string _0024wXA = "ProjectU_FpsSetting";
 
-	private const string _0024FwA = "ProjectU_ResolutionSetting";
+	private const string _0024WXA = "ProjectU_ResolutionSetting";
 
-	private EQuality _0024gwA;
+	private EQuality _0024xXA;
 
-	private EFps _0024GwA;
+	private EFps _0024XXA;
 
-	private EResolution _0024hwA;
-
-	[CompilerGenerated]
-	private ShadowmaskMode _0024HwA;
+	private EResolution _0024yXA;
 
 	[CompilerGenerated]
-	private bool _0024iwA;
+	private ShadowmaskMode _0024YXA;
 
-	private bool _0024IwA = true;
+	[CompilerGenerated]
+	private bool _0024zXA;
 
-	private float _0024jwA;
+	private bool _0024ZXA = true;
+
+	private float _0024ayA;
 
 	public EQuality CurrentQuality
 	{
 		get
 		{
-			return _0024gwA;
+			return _0024xXA;
 		}
 		set
 		{
-			_0024tOb(value);
+			_0024WOb(value);
 		}
 	}
 
@@ -67,11 +67,11 @@ public class QualityManager : Singleton<QualityManager>
 	{
 		get
 		{
-			return _0024GwA;
+			return _0024XXA;
 		}
 		set
 		{
-			_0024UOb(value);
+			_0024yOb(value);
 		}
 	}
 
@@ -79,11 +79,11 @@ public class QualityManager : Singleton<QualityManager>
 	{
 		get
 		{
-			return _0024hwA;
+			return _0024yXA;
 		}
 		set
 		{
-			_0024wOb(value);
+			_0024ZOb(value);
 		}
 	}
 
@@ -92,12 +92,12 @@ public class QualityManager : Singleton<QualityManager>
 		[CompilerGenerated]
 		get
 		{
-			return _0024HwA;
+			return _0024YXA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024HwA = value;
+			_0024YXA = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public class QualityManager : Singleton<QualityManager>
 		[CompilerGenerated]
 		get
 		{
-			return _0024iwA;
+			return _0024zXA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iwA = value;
+			_0024zXA = value;
 		}
 	}
 
@@ -119,155 +119,155 @@ public class QualityManager : Singleton<QualityManager>
 	{
 		get
 		{
-			return _0024IwA;
+			return _0024ZXA;
 		}
 		set
 		{
-			_0024uOb(value);
+			_0024XOb(value);
 		}
 	}
 
 	protected override void Init()
 	{
-		_0024vOb();
+		_0024YOb();
 		FSR = false;
 		EHFEnable = true;
-		EQuality eQuality = _0024qOb();
+		EQuality eQuality = _0024TOb();
 		if (eQuality == EQuality.EDefault)
 		{
-			if (_0024OOb())
+			if (_0024sOb())
 			{
 				eQuality = EQuality.EHigh;
-				_0024hwA = EResolution.EHigh;
-				_0024wOb(_0024hwA, _1: true);
-				_0024UOb(EFps.EHigh, _1: true);
+				_0024yXA = EResolution.EHigh;
+				_0024ZOb(_0024yXA, _1: true);
+				_0024yOb(EFps.EHigh, _1: true);
 			}
 			else
 			{
-				switch (DeviceInfoRatingHelper._0024iNb())
+				switch (DeviceInfoRatingHelper._0024LNb())
 				{
 				case DeviceRatingLevel.DeviceRatingLevel_Perfect:
 					eQuality = EQuality.EHigh;
-					_0024hwA = EResolution.EHigh;
+					_0024yXA = EResolution.EHigh;
 					break;
 				case DeviceRatingLevel.DeviceRatingLevel_High:
 					eQuality = EQuality.EHigh;
-					_0024hwA = EResolution.ENormal;
+					_0024yXA = EResolution.ENormal;
 					break;
 				case DeviceRatingLevel.DeviceRatingLevel_Medium:
 					eQuality = EQuality.EMiddle;
-					_0024hwA = EResolution.ENormal;
+					_0024yXA = EResolution.ENormal;
 					break;
 				case DeviceRatingLevel.DeviceRatingLevel_Low:
 					eQuality = EQuality.ELow;
-					_0024hwA = EResolution.ENormal;
+					_0024yXA = EResolution.ENormal;
 					break;
 				default:
 					eQuality = EQuality.EMiddle;
-					_0024hwA = EResolution.ENormal;
+					_0024yXA = EResolution.ENormal;
 					break;
 				}
-				_0024wOb(_0024hwA, _1: true);
-				_0024UOb(EFps.ENormal, _1: true);
+				_0024ZOb(_0024yXA, _1: true);
+				_0024yOb(EFps.ENormal, _1: true);
 			}
 		}
 		else
 		{
-			_0024GwA = _0024QOb();
-			_0024UOb(_0024GwA, _1: true);
-			_0024hwA = _0024rOb();
-			_0024wOb(_0024hwA, _1: true);
+			_0024XXA = _0024uOb();
+			_0024yOb(_0024XXA, _1: true);
+			_0024yXA = _0024UOb();
+			_0024ZOb(_0024yXA, _1: true);
 		}
-		_0024tOb(eQuality, _1: true);
-		Singleton<EventManager>.Instance._0024NNb(EventID.GameState_Change, (ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE, ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE2) =>
+		_0024WOb(eQuality, _1: true);
+		Singleton<EventManager>.Instance._0024rNb(EventID.GameState_Change, (ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE, ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE2) =>
 		{
 			Debug.Log("[QualityManager] OnChangeFps: " + e_GAMESTATE);
 			if (e_GAMESTATE == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
 			{
-				if (_0024GwA == EFps.EHigh || _0024GwA == EFps.EBattleHigh)
+				if (_0024XXA == EFps.EHigh || _0024XXA == EFps.EBattleHigh)
 				{
-					_0024VOb(60);
+					_0024zOb(60);
 				}
-				else if (_0024GwA == EFps.ENormal)
+				else if (_0024XXA == EFps.ENormal)
 				{
-					_0024VOb(30);
+					_0024zOb(30);
 				}
 			}
-			else if (_0024GwA == EFps.EHigh)
+			else if (_0024XXA == EFps.EHigh)
 			{
-				_0024VOb(60);
+				_0024zOb(60);
 			}
 			else
 			{
-				_0024VOb(30);
+				_0024zOb(30);
 			}
 		});
 		base.Init();
 	}
 
-	private bool _0024OOb()
+	private bool _0024sOb()
 	{
 		return false;
 	}
 
-	private bool _0024pOb()
+	private bool _0024SOb()
 	{
 		return false;
 	}
 
 	protected override void UnInit()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.GameState_Change, (ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE, ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE2) =>
+		Singleton<EventManager>.Instance._0024TNb(EventID.GameState_Change, (ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE, ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE2) =>
 		{
 			Debug.Log("[QualityManager] OnChangeFps: " + e_GAMESTATE);
 			if (e_GAMESTATE == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
 			{
-				if (_0024GwA == EFps.EHigh || _0024GwA == EFps.EBattleHigh)
+				if (_0024XXA == EFps.EHigh || _0024XXA == EFps.EBattleHigh)
 				{
-					_0024VOb(60);
+					_0024zOb(60);
 				}
-				else if (_0024GwA == EFps.ENormal)
+				else if (_0024XXA == EFps.ENormal)
 				{
-					_0024VOb(30);
+					_0024zOb(30);
 				}
 			}
-			else if (_0024GwA == EFps.EHigh)
+			else if (_0024XXA == EFps.EHigh)
 			{
-				_0024VOb(60);
+				_0024zOb(60);
 			}
 			else
 			{
-				_0024VOb(30);
+				_0024zOb(30);
 			}
 		});
 		base.UnInit();
 	}
 
-	private void _0024POb(ProjectUGameStateMachine.E_GAMESTATE _1, ProjectUGameStateMachine.E_GAMESTATE _1)
+	private void _0024tOb(ProjectUGameStateMachine.E_GAMESTATE _1, ProjectUGameStateMachine.E_GAMESTATE _1)
 	{
 		Debug.Log("[QualityManager] OnChangeFps: " + _1);
 		if (_1 == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
 		{
-			if (_0024GwA == EFps.EHigh || _0024GwA == EFps.EBattleHigh)
+			if (_0024XXA == EFps.EHigh || _0024XXA == EFps.EBattleHigh)
 			{
-				_0024VOb(60);
+				_0024zOb(60);
 			}
-			else if (_0024GwA == EFps.ENormal)
+			else if (_0024XXA == EFps.ENormal)
 			{
-				_0024VOb(30);
+				_0024zOb(30);
 			}
 		}
-		else if (_0024GwA == EFps.EHigh)
+		else if (_0024XXA == EFps.EHigh)
 		{
-			_0024VOb(60);
+			_0024zOb(60);
 		}
 		else
 		{
-			_0024VOb(30);
+			_0024zOb(30);
 		}
 	}
 
-	private EQuality _0024qOb()
+	private EQuality _0024TOb()
 	{
 		if (PlayerPrefs.HasKey("ProjectU_QualitySetting"))
 		{
@@ -276,7 +276,7 @@ public class QualityManager : Singleton<QualityManager>
 		return EQuality.EDefault;
 	}
 
-	private EFps _0024QOb()
+	private EFps _0024uOb()
 	{
 		if (PlayerPrefs.HasKey("ProjectU_FpsSetting"))
 		{
@@ -285,7 +285,7 @@ public class QualityManager : Singleton<QualityManager>
 		return EFps.ENormal;
 	}
 
-	private EResolution _0024rOb()
+	private EResolution _0024UOb()
 	{
 		if (PlayerPrefs.HasKey("ProjectU_ResolutionSetting"))
 		{
@@ -294,102 +294,104 @@ public class QualityManager : Singleton<QualityManager>
 		return EResolution.ENormal;
 	}
 
-	public void _0024ROb()
+	public void _0024vOb()
 	{
 		int currentQuality = (int)CurrentQuality;
 		PlayerPrefs.SetInt("ProjectU_QualitySetting", currentQuality);
 	}
 
-	public void _0024sOb()
+	public void _0024VOb()
 	{
 		int currentFps = (int)CurrentFps;
 		PlayerPrefs.SetInt("ProjectU_FpsSetting", currentFps);
 	}
 
-	public void _0024SOb()
+	public void _0024wOb()
 	{
 		int currentResolution = (int)CurrentResolution;
 		PlayerPrefs.SetInt("ProjectU_ResolutionSetting", currentResolution);
 	}
 
-	private void _0024tOb(EQuality _1, bool _1 = false)
+	private void _0024WOb(EQuality _1, bool _1 = false)
 	{
-		if ((_0024gwA != _1) | _1)
+		if ((_0024xXA != _1) | _1)
 		{
-			_0024gwA = _1;
-			Debug.Log("[QualityManager] Quality: " + _0024gwA);
-			_0024TOb();
+			_0024xXA = _1;
+			Debug.Log("[QualityManager] Quality: " + _0024xXA);
+			_0024xOb();
 		}
 	}
 
-	private void _0024TOb()
+	private void _0024xOb()
 	{
-		_0024XOb(CurrentQuality);
-		_0024yOb(CurrentQuality);
-		_0024YOb(CurrentQuality);
-		Singleton<EventManager>.Instance._0024sNb(EventID.Quality_Change, (int)CurrentQuality);
+		_0024bpb(CurrentQuality);
+		_0024Bpb(CurrentQuality);
+		_0024cpb(CurrentQuality);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Quality_Change, (int)CurrentQuality);
 	}
 
-	public void _0024uOb(bool _1)
+	public void _0024XOb(bool _1)
 	{
-		_0024IwA = _1;
-		Singleton<EventManager>.Instance._0024sNb(EventID.EHF_Change, _0024IwA);
+		_0024ZXA = _1;
+		Singleton<EventManager>.Instance._0024VNb(EventID.EHF_Change, _0024ZXA);
 	}
 
-	private void _0024UOb(EFps _1, bool _1 = false)
+	private void _0024yOb(EFps _1, bool _1 = false)
 	{
-		if (_1 || _1 != _0024GwA)
+		FrameRateOverrideManager._0024NOb(60);
+	}
+
+	private void _0024YOb()
+	{
+		int refreshRate = Screen.currentResolution.refreshRate;
+		int num = 90;
+		int num2 = 150;
+		int num3 = 200;
+		int num4 = 1;
+		if (refreshRate > num3)
 		{
-			_0024GwA = _1;
-			Debug.Log("[QualityManager] FPS: " + _0024GwA);
-			_0024POb(Singleton<ProjectUGameStateMachine>.Instance._0024dOb(), Singleton<ProjectUGameStateMachine>.Instance._0024DOb());
+			num4 = 4;
 		}
+		else
+		{
+			num4 = ((refreshRate > num2) ? 3 : ((refreshRate <= num) ? 1 : 2));
+		}
+		FrameRateOverrideManager._0024oOb(num4);
 	}
 
-	private void _0024vOb()
-	{
-	}
-
-	private void _0024VOb(int _1)
+	private void _0024zOb(int _1)
 	{
 		Debug.Log("[QualityManager] SetFpsInternal: " + _1);
-		FrameRateOverrideManager._0024kOb(_1);
+		FrameRateOverrideManager._0024NOb(_1);
 	}
 
-	public void _0024wOb(EResolution _1, bool _1 = false)
+	public void _0024ZOb(EResolution _1, bool _1 = false)
 	{
-		if (_1 || _1 != _0024hwA)
-		{
-			_0024hwA = _1;
-			Debug.Log("[QualityManager] Resolution: " + _0024hwA);
-			_0024jwA = 0f;
-			_0024WOb(Display.main.systemWidth, Display.main.systemHeight);
-		}
 	}
 
-	public void _0024WOb(int _1, int _1, bool _1 = false)
+	public void _0024apb(int _1, int _1, bool _1 = false)
 	{
-		if (_0024pOb() && _0024hwA == EResolution.EHigh)
+		if (_0024SOb() && _0024yXA == EResolution.EHigh)
 		{
 			Screen.SetResolution(Display.main.systemWidth, Display.main.systemHeight, fullscreen: true);
-			UScreen._0024Bpb(-1, -1);
+			UScreen._0024fpb(-1, -1);
 			Debug.Log("[QualityManager] Use native iPad resolution.");
 			return;
 		}
 		float num = (float)_1 / (float)_1;
-		if (Mathf.Abs(num - _0024jwA) < 0.4f)
+		if (Mathf.Abs(num - _0024ayA) < 0.4f)
 		{
-			Debug.Log($"[QualityManager] Resolution: curRatio={num}; lastRatio={_0024jwA}");
+			Debug.Log($"[QualityManager] Resolution: curRatio={num}; lastRatio={_0024ayA}");
 			return;
 		}
 		int num2 = 1920;
 		int num3 = 1080;
-		if (_0024hwA == EResolution.EHigh)
+		if (_0024yXA == EResolution.EHigh)
 		{
 			num2 = Mathf.CeilToInt(num * 1080f);
 			num3 = 1080;
 		}
-		else if (_0024hwA == EResolution.ENormal)
+		else if (_0024yXA == EResolution.ENormal)
 		{
 			num2 = Mathf.CeilToInt(num * 720f);
 			num3 = 720;
@@ -407,7 +409,7 @@ public class QualityManager : Singleton<QualityManager>
 		}
 		if (num2 > num3)
 		{
-			_0024jwA = num;
+			_0024ayA = num;
 			Screen.SetResolution(num2, num3, fullscreen: true);
 			Debug.Log($"[QualityManager] Resolution: Width{num2} Height{num3}");
 		}
@@ -424,92 +426,41 @@ public class QualityManager : Singleton<QualityManager>
 			float renderTextureScale = FsrRender.Instance.GetRenderTextureScale();
 			num3 = Mathf.FloorToInt(renderTextureScale * (float)num4);
 			num2 = Mathf.FloorToInt(renderTextureScale * (float)num5);
-			UScreen._0024Bpb(num2, num3);
+			UScreen._0024fpb(num2, num3);
 		}
 		else
 		{
 			FsrRender.Instance.SetFsrGrade(FSRGrade.None);
-			UScreen._0024Bpb(-1, -1);
+			UScreen._0024fpb(-1, -1);
 		}
 	}
 
-	private EQuality _0024xOb()
+	private EQuality _0024Apb()
 	{
-		EQuality eQuality = EQuality.EHigh;
-		int systemMemorySize = SystemInfo.systemMemorySize;
-		if (systemMemorySize >= 3072 && SystemInfo.processorCount >= 4)
-		{
-			return EQuality.EHigh;
-		}
-		if (systemMemorySize <= 2048 || SystemInfo.processorCount <= 2)
-		{
-			return EQuality.ELow;
-		}
-		return EQuality.EMiddle;
+		return EQuality.EHigh;
 	}
 
-	private void _0024XOb(EQuality _1)
+	private void _0024bpb(EQuality _1)
 	{
-		if (Graphics.activeTier != (GraphicsTier)_1)
-		{
-			Graphics.activeTier = GraphicsTier.Tier3;
-		}
+		Graphics.activeTier = GraphicsTier.Tier3;
 	}
 
-	private void _0024yOb(EQuality _1)
+	private void _0024Bpb(EQuality _1)
 	{
-		switch (_1)
-		{
-		case EQuality.EHigh:
-			QualitySettings.pixelLightCount = 3;
-			QualitySettings.antiAliasing = 0;
-			QualitySettings.shadows = ShadowQuality.All;
-			QualitySettings.shadowResolution = ShadowResolution.High;
-			QualitySettings.shadowmaskMode = ShadowmaskMode.DistanceShadowmask;
-			QualitySettings.lodBias = 1.2f;
-			QualitySettings.asyncUploadTimeSlice = 4;
-			QualitySettings.asyncUploadBufferSize = 16;
-			break;
-		case EQuality.EMiddle:
-			QualitySettings.pixelLightCount = 2;
-			QualitySettings.antiAliasing = 0;
-			QualitySettings.shadows = ShadowQuality.HardOnly;
-			QualitySettings.shadowResolution = ShadowResolution.High;
-			QualitySettings.shadowmaskMode = ShadowmaskMode.DistanceShadowmask;
-			QualitySettings.lodBias = 1f;
-			QualitySettings.asyncUploadTimeSlice = 4;
-			QualitySettings.asyncUploadBufferSize = 16;
-			break;
-		default:
-			QualitySettings.pixelLightCount = 1;
-			QualitySettings.antiAliasing = 0;
-			QualitySettings.shadows = ShadowQuality.HardOnly;
-			QualitySettings.shadowResolution = ShadowResolution.Medium;
-			QualitySettings.shadowmaskMode = ShadowmaskMode.DistanceShadowmask;
-			QualitySettings.lodBias = 0.7f;
-			QualitySettings.asyncUploadTimeSlice = 2;
-			QualitySettings.asyncUploadBufferSize = 4;
-			break;
-		}
+		QualitySettings.pixelLightCount = 4;
+		QualitySettings.antiAliasing = 8;
+		QualitySettings.shadows = ShadowQuality.All;
+		QualitySettings.shadowResolution = ShadowResolution.VeryHigh;
+		QualitySettings.shadowmaskMode = ShadowmaskMode.DistanceShadowmask;
+		QualitySettings.lodBias = 2f;
 		ShadowMode = QualitySettings.shadowmaskMode;
 	}
 
-	public void _0024YOb(EQuality _1)
+	public void _0024cpb(EQuality _1)
 	{
-		if (Singleton<ProjectUGameStateMachine>.Instance._0024dOb() != ProjectUGameStateMachine.E_GAMESTATE.E_LOGIN)
+		if (Singleton<ProjectUGameStateMachine>.Instance._0024GOb() != ProjectUGameStateMachine.E_GAMESTATE.E_LOGIN)
 		{
-			switch (_1)
-			{
-			case EQuality.EHigh:
-				QualitySettings.masterTextureLimit = 0;
-				break;
-			case EQuality.EMiddle:
-				QualitySettings.masterTextureLimit = 0;
-				break;
-			case EQuality.ELow:
-				QualitySettings.masterTextureLimit = 1;
-				break;
-			}
+			QualitySettings.masterTextureLimit = 0;
 		}
 	}
 }

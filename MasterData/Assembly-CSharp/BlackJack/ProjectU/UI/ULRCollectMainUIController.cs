@@ -109,7 +109,7 @@ public class ULRCollectMainUIController : UIControllerBase
 				ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(slotActor.m_slotSetting.P1);
 				if (configDataULRBoxCardInfo != null)
 				{
-					flag = GameStaticVar.gamePlayer._0024kkD(configDataULRBoxCardInfo.UnlockConds, out var _);
+					flag = GameStaticVar.gamePlayer._0024aPD(configDataULRBoxCardInfo.UnlockConds, out var _);
 				}
 			}
 			uLRCollectMainItemUICtrl.ShowItem(slotActor.m_slotSetting, m_uiTask.m_boxInfo, flag);

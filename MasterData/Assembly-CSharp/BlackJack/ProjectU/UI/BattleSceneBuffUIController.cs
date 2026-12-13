@@ -26,7 +26,7 @@ public class BattleSceneBuffUIController : UIControllerBase
 		ConfigDataMountainAssistCampInfo configDataMountainAssistCampInfo = ConfigDataLoader.Instance.GetConfigDataMountainAssistCampInfo(_1);
 		if (configDataMountainAssistCampInfo != null)
 		{
-			m_descText.text = ConfigDataUtils._0024kGb(configDataMountainAssistCampInfo.DescStrKey);
+			m_descText.text = ConfigDataUtils._0024MGb(configDataMountainAssistCampInfo.DescStrKey);
 		}
 		else
 		{

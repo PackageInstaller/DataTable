@@ -145,7 +145,7 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnLockDesTextStrKey
@@ -160,7 +160,7 @@ public sealed class ConfigDataCharacterSkillEffectInfo : IMessage<ConfigDataChar
 		}
 	}
 
-	public string UnLockDesText => ConfigDataUtils._0024kGb(UnLockDesTextStrKey);
+	public string UnLockDesText => ConfigDataUtils._0024MGb(UnLockDesTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterSkillEffectInfo()

@@ -57,7 +57,7 @@ public sealed class SoulDissolveUIController : UIControllerBase
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		int  = 0;
-		obj.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_SoulDecompose, 0, out );
+		obj.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SoulDecompose, 0, out );
 		toggleR.m_bChecked = ( & 1) != 0;
 		toggleSR.m_bChecked = ( & 2) != 0;
 		toggleDiscard.m_bChecked = ( & 4) != 0;

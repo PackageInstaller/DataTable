@@ -82,7 +82,7 @@ public static class MessageBox
 
 	public static int Show(StringTableId _1, Action _1, Action _1, MessageBoxType _1 = MessageBoxType.Normal)
 	{
-		return Show(ConfigDataUtils._0024KGb(_1), _1, _1, _1);
+		return Show(ConfigDataUtils._0024nGb(_1), _1, _1, _1);
 	}
 
 	public static int ShowByScrollView(string _1, Action _1, Action _1, MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
@@ -182,17 +182,17 @@ public static class MessageBox
 
 	public static void Error(int _1)
 	{
-		ShowInternal(ConfigDataUtils._0024lGb(_1), MessageBoxShowingBtn.None, _1: false, null, null);
+		ShowInternal(ConfigDataUtils._0024NGb(_1), MessageBoxShowingBtn.None, _1: false, null, null);
 	}
 
 	public static void Error(int _1, Action _1)
 	{
-		ShowInternal(ConfigDataUtils._0024lGb(_1), MessageBoxShowingBtn.Ensure, _1: false, _1, null);
+		ShowInternal(ConfigDataUtils._0024NGb(_1), MessageBoxShowingBtn.Ensure, _1: false, _1, null);
 	}
 
 	public static void Error(int _1, Action _1, Action _1)
 	{
-		ShowInternal(ConfigDataUtils._0024lGb(_1), MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, _1: false, _1, _1);
+		ShowInternal(ConfigDataUtils._0024NGb(_1), MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, _1: false, _1, _1);
 	}
 
 	public static void SetConfirmMask(ENMessageBoxConfirmMask _1, bool _1)
@@ -278,7 +278,7 @@ public static class MessageBox
 
 	private static string GetMessageBoxConfirmMaskKey(ENMessageBoxConfirmMask _1, MaskExpireType _1)
 	{
-		string arg = GameStaticVar.gamePlayer._0024PeD();
+		string arg = GameStaticVar.gamePlayer._0024ojD();
 		return $"MessageBoxConfirmMaskKey_{arg}_{_1.ToString()}_{_1.ToString()}";
 	}
 }

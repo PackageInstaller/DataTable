@@ -168,7 +168,7 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(_1.EnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.EnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
@@ -176,7 +176,7 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 			else
 			{
 				Stop();
-				new UnRealSeaBattleReqNetTask(m_activityInfo._0024dCe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(m_activityInfo._0024pIe(), _1).Start();
 			}
 		}
 	}
@@ -206,12 +206,12 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 	private void OnSweepCb()
 	{
 		UpdateView();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 	}
 
 	public void StartSweepNetTask(ConfigDataUnrealSeaLevelInfo _1)
 	{
-		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024dCe()))
+		if (OperateActivityUIUtil.IsPastActivity(m_activityInfo._0024pIe()))
 		{
 			return;
 		}
@@ -220,7 +220,7 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
-		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024DuD(m_activityInfo._0024dCe(), _1.ID, out _2))
+		else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzD(m_activityInfo._0024pIe(), _1.ID, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			if (_2 == 2005)
@@ -230,7 +230,7 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 		}
 		else
 		{
-			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024dCe(), _1);
+			UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask = new UnRealSeaBattleSweepReqNetTask(m_activityInfo._0024pIe(), _1);
 			unRealSeaBattleSweepReqNetTask.EventOnUnrealSeaDlgRecRewardAck = OnRecSweepAck;
 			unRealSeaBattleSweepReqNetTask.Start();
 		}
@@ -242,7 +242,7 @@ public sealed class GreenSnakeEventListUITask(string _1) : UITask(typeof(GreenSn
 		{
 			ShowRewardUITask.StartUITask(_1);
 			UpdateView();
-			Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
 		}
 		else
 		{

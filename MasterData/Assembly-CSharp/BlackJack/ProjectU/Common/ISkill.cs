@@ -4,41 +4,41 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ISkill : IBufProvider
 {
-	SkillTypeEnum _0024zNC();
+	SkillTypeEnum _0024wsC();
 
-	bool _0024ZNC();
+	bool _0024WsC();
 
-	bool _0024aoC();
+	bool _0024xsC();
 
-	int _0024AoC();
+	int _0024XsC();
 
-	BattleActorBase _0024boC();
+	BattleActorBase _0024ysC();
 
-	int _0024BoC();
+	int _0024YsC();
 
-	void _0024coC(int _1);
+	void _0024zsC(int _1);
 
-	void _0024CoC(int _1, bool _1 = true, bool _1 = false);
+	void _0024ZsC(int _1, bool _1 = true, bool _1 = false);
 
-	bool _0024doC();
+	bool _0024aSC();
 
-	int _0024DoC();
+	int _0024ASC();
 
-	List<int> _0024eoC();
+	List<int> _0024bSC();
 
-	bool _0024EoC();
+	bool _0024BSC();
 
-	int _0024foC();
+	int _0024cSC();
 
-	bool _0024FoC(out int _1, List<int> _1 = null);
+	bool _0024CSC(out int _1, List<int> _1 = null);
 
-	IEnumerable<int> _0024goC();
+	IEnumerable<int> _0024dSC();
 
-	IEnumerable<int> _0024GoC();
+	IEnumerable<int> _0024DSC();
 
-	void _0024hoC(ISkill _1);
+	void _0024eSC(ISkill _1);
 
-	bool _0024HoC();
+	bool _0024ESC();
 
-	void _0024ioC(ISkill _1);
+	void _0024fSC(ISkill _1);
 }

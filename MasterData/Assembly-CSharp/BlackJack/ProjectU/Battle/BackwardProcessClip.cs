@@ -20,7 +20,7 @@ public class BackwardProcessClip : ProcessClip
 			End();
 			return;
 		}
-		Grid2D grid2D = Grid2D._0024dfb(actor.BattleActorInfo.RawLocation, sceneActor.BattleActorInfo.RawLocation);
+		Grid2D grid2D = Grid2D._0024Efb(actor.BattleActorInfo.RawLocation, sceneActor.BattleActorInfo.RawLocation);
 		Vector3 normalized = new Vector3(grid2D.m_x, 0f, grid2D.m_y).normalized;
 		Grid2D posFollowGrid = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid(actor.BattleActorInfo.RawLocation, normalized, Mathf.Sqrt(2f));
 		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(actor.BattleActorInfo.RawLocation);

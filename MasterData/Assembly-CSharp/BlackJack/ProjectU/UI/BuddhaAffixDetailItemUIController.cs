@@ -49,7 +49,7 @@ public class BuddhaAffixDetailItemUIController : MonoBehaviour
 			m_showImageBuff.SetToUIStateExtra("Show");
 		}
 		_ = GameManager.Instance.PlayerContext;
-		m_valueText.text = BuddhaHelper._0024tmB(_1, _1).ToString();
+		m_valueText.text = BuddhaHelper._0024snB(_1, _1).ToString();
 		string text = (flag ? "Value" : "Aid");
 		if (!m_stateCtrl.CheckCurrentUIState(text))
 		{
@@ -61,7 +61,7 @@ public class BuddhaAffixDetailItemUIController : MonoBehaviour
 			if (configDataBuddhaAffixInfo != null)
 			{
 				m_affixId = _1;
-				m_descText.text = ConfigDataUtils._0024kGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
+				m_descText.text = ConfigDataUtils._0024MGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataBuddhaAffixInfo.Icon);
 			}
 		}

@@ -141,9 +141,9 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		}
 		List<Mail> list = new List<Mail>();
 		List<Mail> list2 = new List<Mail>();
-		foreach (Mail item in m_playerContext.GamePlayer._0024NRD())
+		foreach (Mail item in m_playerContext.GamePlayer._0024fxD())
 		{
-			if (item._0024Jjb())
+			if (item._0024mjb())
 			{
 				list.Add(item);
 			}
@@ -169,7 +169,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		List<string> list = new List<string>();
 		foreach (Mail item in m_mailInfoCache)
 		{
-			List<ItemInfo> list2 = item._0024qdd();
+			List<ItemInfo> list2 = item._0024sHd();
 			if (list2 == null || list2.Count <= 0)
 			{
 				continue;
@@ -208,7 +208,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 			m_mailListUICtrl.m_mailDetailUICtrl.EventOnGetAttachmentButtonClick += MailDetailUIController_OnGetAttachmentButtonClick;
 			m_mailListUICtrl.m_mailDetailUICtrl.EventOnGotoButtonClick += MailDetailUIController_GotoButtonClick;
 			m_playerContext.EventOnMailReadAck += OnMailReadAck;
-			m_playerContext.GamePlayer._0024gkd(OnMailRemoved);
+			m_playerContext.GamePlayer._0024jOd(OnMailRemoved);
 		}
 		else
 		{
@@ -226,7 +226,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		m_mailListUICtrl.m_mailDetailUICtrl.EventOnGetAttachmentButtonClick -= MailDetailUIController_OnGetAttachmentButtonClick;
 		m_mailListUICtrl.m_mailDetailUICtrl.EventOnGotoButtonClick -= MailDetailUIController_GotoButtonClick;
 		m_playerContext.EventOnMailReadAck -= OnMailReadAck;
-		m_playerContext.GamePlayer._0024Gkd(OnMailRemoved);
+		m_playerContext.GamePlayer._0024JOd(OnMailRemoved);
 	}
 
 	protected override void UpdateView()
@@ -253,7 +253,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 	{
 		m_currentSelectedMail = _1;
 		EnablePipelineStateMask(PipeLineStateMaskType.ForUIClick);
-		if (!_1._0024Jjb())
+		if (!_1._0024mjb())
 		{
 			MailReadNetTask mailReadNetTask = new MailReadNetTask(m_currentSelectedMail.InstanceId);
 			mailReadNetTask.EventOnStop += (Task task) =>
@@ -265,7 +265,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 				}
 				else
 				{
-					m_currentSelectedMail._0024kjb();
+					m_currentSelectedMail._0024Mjb();
 				}
 			};
 			mailReadNetTask.Start();
@@ -276,7 +276,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 	private void MailListUIController_OnGetAllAttachments()
 	{
 		int  = 0;
-		m_playerContext.GamePlayer._0024Ptd(out );
+		m_playerContext.GamePlayer._0024uXd(out );
 		if ( == 0)
 		{
 			MailAttachmentsAutoGetNetTask mailAttachmentsAutoGetNetTask = new MailAttachmentsAutoGetNetTask();
@@ -286,7 +286,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 				if (mailAttachmentsAutoGetNetTask2.Result == 0)
 				{
 					ShowRewardUITask.StartUITask(mailAttachmentsAutoGetNetTask2.Reward);
-					if (m_currentSelectedMail != null && m_currentSelectedMail._0024rdd())
+					if (m_currentSelectedMail != null && m_currentSelectedMail._0024tHd())
 					{
 						m_currentSelectedMail = null;
 					}
@@ -310,7 +310,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 	{
 		if (HasUnReadMail(m_mailInfoCache))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MailDelete), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MailDelete), () =>
 			{
 				MailListUIController_OnRemoveAllReadNet();
 			}, null);
@@ -338,7 +338,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 			MaildRemoveAllReadMailNetTask maildRemoveAllReadMailNetTask2 = task as MaildRemoveAllReadMailNetTask;
 			if (maildRemoveAllReadMailNetTask2.Result == 0)
 			{
-				if (m_currentSelectedMail != null && m_currentSelectedMail._0024rdd())
+				if (m_currentSelectedMail != null && m_currentSelectedMail._0024tHd())
 				{
 					m_currentSelectedMail = null;
 				}
@@ -375,10 +375,10 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		{
 		case 3801:
 		case 3802:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Mail_IsExpired));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Mail_IsExpired));
 			break;
 		case 3804:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Mail_IsExpired));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Mail_IsExpired));
 			break;
 		default:
 			CommonUtility.ShowErrorCodeStringInfo(_1);
@@ -391,7 +391,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 	private void MailDetailUIController_OnGetAttachmentButtonClick(Mail _1)
 	{
 		int _2 = 0;
-		m_playerContext.GamePlayer._0024pRD(_1.InstanceId, out _2);
+		m_playerContext.GamePlayer._0024GxD(_1.InstanceId, out _2);
 		if (_2 == 0)
 		{
 			MailAttachmentsGetNetTask mailAttachmentsGetNetTask = new MailAttachmentsGetNetTask(m_currentSelectedMail.InstanceId);
@@ -401,8 +401,8 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 				if (mailAttachmentsGetNetTask2.Result == 0)
 				{
 					ShowRewardUITask.StartUITask(mailAttachmentsGetNetTask2.Reward);
-					m_currentSelectedMail._0024jjb();
-					if (_1._0024rdd())
+					m_currentSelectedMail._0024Ljb();
+					if (_1._0024tHd())
 					{
 						Mail mail = m_mailInfoCache.Find((Mail mail2) => mail2 == _1);
 						if (mail != null)
@@ -429,7 +429,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 
 	private void MailDetailUIController_GotoButtonClick(Mail _1)
 	{
-		GameFunctionType gameFunctionType = _1._0024sdd();
+		GameFunctionType gameFunctionType = _1._0024uHd();
 		switch (gameFunctionType)
 		{
 		case GameFunctionType.GameFunctionType_None:
@@ -475,8 +475,8 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 
 	private int MailCompare(Mail _1, Mail _1)
 	{
-		bool flag = _1._0024qdd() != null && _1._0024qdd().Count > 0;
-		bool flag2 = _1._0024qdd() != null && _1._0024qdd().Count > 0;
+		bool flag = _1._0024sHd() != null && _1._0024sHd().Count > 0;
+		bool flag2 = _1._0024sHd() != null && _1._0024sHd().Count > 0;
 		if ((!flag && !flag2) || (flag & flag2))
 		{
 			long ticks = (_1.SendTime - _1.SendTime).Ticks;

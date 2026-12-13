@@ -10,7 +10,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class ParticleManager : Singleton<ParticleManager>
 {
-	public Transform _0024Uob(EfxOptions _1)
+	public Transform _0024yob(EfxOptions _1)
 	{
 		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1.EfxId);
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.ActorId);
@@ -21,7 +21,7 @@ public class ParticleManager : Singleton<ParticleManager>
 			{
 				return null;
 			}
-			Transform transform = boneBinder._0024fub(configDataCharacterEffectInfo.CharacterSocketType);
+			Transform transform = boneBinder._0024Jub(configDataCharacterEffectInfo.CharacterSocketType);
 			if (transform == null)
 			{
 				Debug.LogErrorFormat("[ParticleManager] attachObj == null actorName = {0}, efxId = {1}", sceneActor.BattleActorInfo.Name, _1.EfxId);
@@ -36,21 +36,21 @@ public class ParticleManager : Singleton<ParticleManager>
 				vector = new Vector3(configDataCharacterShowInfo.EfxScale, configDataCharacterShowInfo.EfxScale, configDataCharacterShowInfo.EfxScale);
 			}
 			_1.EfxPath = configDataCharacterEffectInfo.ResPath;
-			string text = _0024cOb(_1);
-			GameObject gameObject = _0024BOb(text) as GameObject;
+			string text = _0024FOb(_1);
+			GameObject gameObject = _0024fOb(text) as GameObject;
 			if (gameObject == null)
 			{
 				Debug.LogErrorFormat("[ParticleManager] particlePrefab == null actorName = {0}, efxId = {1}", sceneActor.BattleActorInfo.Name, _1.EfxId);
 				return null;
 			}
-			Transform transform2 = _0024Wob(gameObject.transform, configDataCharacterEffectInfo, transform, _1.Offset, vector, _1.AutoRelease);
+			Transform transform2 = _0024aOb(gameObject.transform, configDataCharacterEffectInfo, transform, _1.Offset, vector, _1.AutoRelease);
 			if (transform2 != null && _1.AddActorContainer)
 			{
 				ParticleActor component = transform2.GetComponent<ParticleActor>();
 				if (component != null)
 				{
 					sceneActor.AddSocketParticle(configDataCharacterEffectInfo.CharacterSocketType, transform2);
-					component._0024Qob(sceneActor);
+					component._0024uob(sceneActor);
 				}
 			}
 			return transform2;
@@ -66,7 +66,7 @@ public class ParticleManager : Singleton<ParticleManager>
 		return null;
 	}
 
-	public Transform _0024vob(EfxOptions _1)
+	public Transform _0024Yob(EfxOptions _1)
 	{
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.ActorId);
 		if (sceneActor != null)
@@ -77,8 +77,8 @@ public class ParticleManager : Singleton<ParticleManager>
 				return null;
 			}
 			Transform transform = null;
-			transform = ((_1.SocketType != CharacterSocketType.CharacterSocketType_HudRoot) ? boneBinder._0024fub(_1.SocketType) : sceneActor.HudRoot);
-			string text = _0024cOb(_1);
+			transform = ((_1.SocketType != CharacterSocketType.CharacterSocketType_HudRoot) ? boneBinder._0024Jub(_1.SocketType) : sceneActor.HudRoot);
+			string text = _0024FOb(_1);
 			if (transform == null)
 			{
 				Debug.LogErrorFormat("[ParticleManager] attachObj == null actorName = {0}, efxPath = {1}", sceneActor.BattleActorInfo.Name, text);
@@ -92,20 +92,20 @@ public class ParticleManager : Singleton<ParticleManager>
 			{
 				vector = new Vector3(configDataCharacterShowInfo.EfxScale, configDataCharacterShowInfo.EfxScale, configDataCharacterShowInfo.EfxScale);
 			}
-			GameObject gameObject = _0024BOb(text) as GameObject;
+			GameObject gameObject = _0024fOb(text) as GameObject;
 			if (gameObject == null)
 			{
 				Debug.LogErrorFormat("[ParticleManager] particlePrefab == null actorName = {0}, efxPath = {1}", sceneActor.BattleActorInfo.Name, text);
 				return null;
 			}
-			Transform transform2 = _0024xob(gameObject.transform, _1.IsFollow, _1.IsLockRotation, transform, _1.Offset, vector);
+			Transform transform2 = _0024AOb(gameObject.transform, _1.IsFollow, _1.IsLockRotation, transform, _1.Offset, vector);
 			if (transform2 != null && _1.AddActorContainer)
 			{
 				ParticleActor component = transform2.GetComponent<ParticleActor>();
 				if (component != null)
 				{
 					sceneActor.AddSocketParticle(_1.SocketType, transform2);
-					component._0024Qob(sceneActor);
+					component._0024uob(sceneActor);
 				}
 			}
 			return transform2;
@@ -117,30 +117,30 @@ public class ParticleManager : Singleton<ParticleManager>
 		return null;
 	}
 
-	public Transform _0024Vob(int _1, GameObject _1, Vector3 _1, bool _1 = false)
+	public Transform _0024zob(int _1, GameObject _1, Vector3 _1, bool _1 = false)
 	{
 		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1);
 		if (_1 != null && configDataCharacterEffectInfo != null)
 		{
-			GameObject gameObject = _0024BOb(configDataCharacterEffectInfo.ResPath) as GameObject;
+			GameObject gameObject = _0024fOb(configDataCharacterEffectInfo.ResPath) as GameObject;
 			if (gameObject == null)
 			{
 				Debug.LogError("[ParticleManager] particlePrefab == null ");
 				return null;
 			}
-			return _0024Wob(gameObject.transform, configDataCharacterEffectInfo, _1.transform, _1, Vector3.one, _1);
+			return _0024aOb(gameObject.transform, configDataCharacterEffectInfo, _1.transform, _1, Vector3.one, _1);
 		}
 		Debug.LogError("[ParticleManager] pActor != null && efxInfo != null!");
 		return null;
 	}
 
-	public Transform _0024wob(Transform _1, int _1, int _1, Vector3 _1, bool _1 = false, bool _1 = false)
+	public Transform _0024Zob(Transform _1, int _1, int _1, Vector3 _1, bool _1 = false, bool _1 = false)
 	{
 		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1);
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
 		if (sceneActor != null && configDataCharacterEffectInfo != null)
 		{
-			Transform transform = sceneActor.GetComponent<CharacterBoneBinder>()._0024fub(configDataCharacterEffectInfo.CharacterSocketType);
+			Transform transform = sceneActor.GetComponent<CharacterBoneBinder>()._0024Jub(configDataCharacterEffectInfo.CharacterSocketType);
 			int characterId = sceneActor.CharacterId;
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(characterId);
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -149,14 +149,14 @@ public class ParticleManager : Singleton<ParticleManager>
 			{
 				vector = new Vector3(configDataCharacterShowInfo.EfxScale, configDataCharacterShowInfo.EfxScale, configDataCharacterShowInfo.EfxScale);
 			}
-			Transform transform2 = _0024Wob(_1, configDataCharacterEffectInfo, transform, _1, vector, _1);
+			Transform transform2 = _0024aOb(_1, configDataCharacterEffectInfo, transform, _1, vector, _1);
 			if ((transform2 != null) & _1)
 			{
 				ParticleActor component = transform2.GetComponent<ParticleActor>();
 				if (component != null)
 				{
 					sceneActor.AddSocketParticle(configDataCharacterEffectInfo.CharacterSocketType, transform2);
-					component._0024Qob(sceneActor);
+					component._0024uob(sceneActor);
 				}
 			}
 			return transform2;
@@ -165,21 +165,21 @@ public class ParticleManager : Singleton<ParticleManager>
 		return null;
 	}
 
-	public Transform _0024Wob(Transform _1, ConfigDataCharacterEffectInfo _1, Transform _1, Vector3 _1, Vector3 _1, bool _1 = false)
+	public Transform _0024aOb(Transform _1, ConfigDataCharacterEffectInfo _1, Transform _1, Vector3 _1, Vector3 _1, bool _1 = false)
 	{
 		if (_1 != null)
 		{
-			return _0024xob(_1, _1.IsFollow, _1.IsLockRotation, _1, _1, _1, _1);
+			return _0024AOb(_1, _1.IsFollow, _1.IsLockRotation, _1, _1, _1, _1);
 		}
 		Debug.LogError("[ParticleManager] pInfo || attachObj is null!");
 		return null;
 	}
 
-	public Transform _0024xob(Transform _1, bool _1, bool _1, Transform _1, Vector3 _1, Vector3 _1, bool _1 = false)
+	public Transform _0024AOb(Transform _1, bool _1, bool _1, Transform _1, Vector3 _1, Vector3 _1, bool _1 = false)
 	{
 		if (_1 != null && _1 != null)
 		{
-			Transform transform = ((!_1) ? _0024bOb(_1, _1.position + _1, _1.rotation, _1, null, _1: true, _1) : _0024bOb(_1, _1, Quaternion.identity, _1, _1, _1: false, _1));
+			Transform transform = ((!_1) ? _0024EOb(_1, _1.position + _1, _1.rotation, _1, null, _1: true, _1) : _0024EOb(_1, _1, Quaternion.identity, _1, _1, _1: false, _1));
 			if (_1)
 			{
 				LockRotation component = transform.GetComponent<LockRotation>();
@@ -198,35 +198,35 @@ public class ParticleManager : Singleton<ParticleManager>
 		return null;
 	}
 
-	public Transform _0024Xob(Transform _1, Vector3 _1, Transform _1 = null, bool _1 = false)
+	public Transform _0024bOb(Transform _1, Vector3 _1, Transform _1 = null, bool _1 = false)
 	{
 		if (_1 == null)
 		{
-			return _0024bOb(_1, _1, Quaternion.identity, Vector3.one, null, _1: true, _1);
+			return _0024EOb(_1, _1, Quaternion.identity, Vector3.one, null, _1: true, _1);
 		}
-		return _0024bOb(_1, _1, Quaternion.identity, Vector3.one, _1, _1: false, _1);
+		return _0024EOb(_1, _1, Quaternion.identity, Vector3.one, _1, _1: false, _1);
 	}
 
-	public Transform _0024yob(EfxOptions _1)
+	public Transform _0024BOb(EfxOptions _1)
 	{
 		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1.EfxId);
 		if (configDataCharacterEffectInfo != null)
 		{
 			_1.EfxId = 0;
 			_1.EfxPath = configDataCharacterEffectInfo.ResPath;
-			return _0024Yob(_1);
+			return _0024cOb(_1);
 		}
 		return null;
 	}
 
-	public Transform _0024Yob(EfxOptions _1)
+	public Transform _0024cOb(EfxOptions _1)
 	{
-		string text = _0024cOb(_1);
-		GameObject gameObject = _0024BOb(text) as GameObject;
+		string text = _0024FOb(_1);
+		GameObject gameObject = _0024fOb(text) as GameObject;
 		if (gameObject != null)
 		{
 			Transform transform = null;
-			transform = ((!(_1.Parent == null)) ? _0024bOb(gameObject.transform, _1.Offset, Quaternion.identity, Vector3.one, _1.Parent, _1: false, _1.AutoRelease) : _0024bOb(gameObject.transform, _1.Offset, Quaternion.identity, Vector3.one, null, _1: true, _1.AutoRelease));
+			transform = ((!(_1.Parent == null)) ? _0024EOb(gameObject.transform, _1.Offset, Quaternion.identity, Vector3.one, _1.Parent, _1: false, _1.AutoRelease) : _0024EOb(gameObject.transform, _1.Offset, Quaternion.identity, Vector3.one, null, _1: true, _1.AutoRelease));
 			if (_1.IsLockRotation)
 			{
 				LockRotation component = transform.GetComponent<LockRotation>();
@@ -244,7 +244,7 @@ public class ParticleManager : Singleton<ParticleManager>
 		return null;
 	}
 
-	public void _0024zob(Transform _1)
+	public void _0024COb(Transform _1)
 	{
 		if (_1 == null)
 		{
@@ -262,7 +262,7 @@ public class ParticleManager : Singleton<ParticleManager>
 			{
 				component.actor.RemoveSocketParticle(_1);
 			}
-			component._0024Tob();
+			component._0024xob();
 		}
 		else
 		{
@@ -270,19 +270,19 @@ public class ParticleManager : Singleton<ParticleManager>
 		}
 	}
 
-	public bool _0024Zob(int _1)
+	public bool _0024dOb(int _1)
 	{
 		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1);
 		if (configDataCharacterEffectInfo != null)
 		{
-			return _0024aOb(configDataCharacterEffectInfo.ResPath);
+			return _0024DOb(configDataCharacterEffectInfo.ResPath);
 		}
 		return false;
 	}
 
-	public bool _0024aOb(string _1)
+	public bool _0024DOb(string _1)
 	{
-		GameObject gameObject = _0024BOb(_1) as GameObject;
+		GameObject gameObject = _0024fOb(_1) as GameObject;
 		if (gameObject != null)
 		{
 			return gameObject.transform.CheckParticleLoop();
@@ -290,12 +290,12 @@ public class ParticleManager : Singleton<ParticleManager>
 		return false;
 	}
 
-	public float _0024AOb(int _1)
+	public float _0024eOb(int _1)
 	{
 		ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1);
 		if (configDataCharacterEffectInfo != null)
 		{
-			GameObject gameObject = _0024BOb(configDataCharacterEffectInfo.ResPath) as GameObject;
+			GameObject gameObject = _0024fOb(configDataCharacterEffectInfo.ResPath) as GameObject;
 			if (gameObject != null)
 			{
 				return gameObject.transform.GetParticleDuration();
@@ -304,7 +304,7 @@ public class ParticleManager : Singleton<ParticleManager>
 		return 0f;
 	}
 
-	private Transform _0024bOb(Transform _1, Vector3 _1, Quaternion _1, Vector3 _1, Transform _1 = null, bool _1 = true, bool _1 = false)
+	private Transform _0024EOb(Transform _1, Vector3 _1, Quaternion _1, Vector3 _1, Transform _1 = null, bool _1 = true, bool _1 = false)
 	{
 		if (_1 == null)
 		{
@@ -336,7 +336,7 @@ public class ParticleManager : Singleton<ParticleManager>
 		{
 			particleActor = transform.gameObject.AddComponent<ParticleActor>();
 		}
-		particleActor._0024Rob(_1);
+		particleActor._0024vob(_1);
 		if (_1)
 		{
 			transform.gameObject.GetOrAddComponent<ParticleAutoRelease>();
@@ -344,7 +344,7 @@ public class ParticleManager : Singleton<ParticleManager>
 		return transform;
 	}
 
-	private Object _0024BOb(string _1)
+	private Object _0024fOb(string _1)
 	{
 		if (Singleton<BattleSceneManager>.Instance != null)
 		{
@@ -358,7 +358,7 @@ public class ParticleManager : Singleton<ParticleManager>
 		return ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
 	}
 
-	private string _0024cOb(EfxOptions _1)
+	private string _0024FOb(EfxOptions _1)
 	{
 		string efxPath = _1.EfxPath;
 		if (_1.OwnerActorId <= 0)

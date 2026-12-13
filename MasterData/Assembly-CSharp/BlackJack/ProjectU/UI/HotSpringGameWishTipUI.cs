@@ -56,7 +56,7 @@ public class HotSpringGameWishTipUI : UIControllerBase
 	{
 		m_charId = _1;
 		m_gameInstance = _1;
-		HotSpringActor hotSpringActor = m_gameInstance._0024rsc(_1);
+		HotSpringActor hotSpringActor = m_gameInstance._0024nWc(_1);
 		if (hotSpringActor == null || !hotSpringActor.m_currentWishData.HasValue)
 		{
 			Debug.LogError($"HotSpringGameWishTipUI Init error charId:{_1}");

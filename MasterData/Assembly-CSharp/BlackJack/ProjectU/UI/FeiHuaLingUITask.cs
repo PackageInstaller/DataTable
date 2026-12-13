@@ -133,14 +133,14 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 		m_uiCtrl.SetButtonClickListener("m_btnBack", OnCloseBtnClick);
 		m_uiCtrl.SetButtonClickListener("m_btnAnswer", OnAnswerBtnClick);
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
-		m_playerContext.GamePlayer._0024uJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		m_feiHuaLingCfgs.Clear();
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
-		m_playerContext.GamePlayer._0024UJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
 		base.ClearAllContextAndRes();
 	}
 
@@ -166,7 +166,7 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 	{
 		if ((bool)m_uiCtrl && m_uiCtrl.gameObject.activeSelf && _1 != null)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
+			ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
 			if (configDataMissionInfo != null && (configDataMissionInfo.MissionType == MissionType.MissionType_Activity || configDataMissionInfo.MissionType == MissionType.MissionType_QuShuiLiuShang || configDataMissionInfo.MissionType == MissionType.MissionType_ActivityDaily))
 			{
 				Log("OnMissionCompleteWaitEvent " + configDataMissionInfo.ID);
@@ -188,12 +188,12 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 			return;
 		}
 		int missionId = m_firstShowCfg.MissionId;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(missionId);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(missionId);
 		if (iLBGamePlayerProcessingMissionBase == null)
 		{
 			return;
 		}
-		if (!iLBGamePlayerProcessingMissionBase._0024hBe())
+		if (!iLBGamePlayerProcessingMissionBase._0024tHe())
 		{
 			TipWindowUITask.ShowTipWindow(4605, TipWindowUITask.TipType.Normal);
 			return;
@@ -204,9 +204,9 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 			missionCompletedConfirmReqNetTask.EventOnStop += OnMissionCompletedConfirmAck;
 			missionCompletedConfirmReqNetTask.Start();
 		};
-		if (m_playerContext.GamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), action, null);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), action, null);
 		}
 		else
 		{
@@ -230,14 +230,14 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024bSD(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe()), out var _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
 				ShowRewardUITask.StartUITask(_2);
 			}
-			QuShuiLiuShangUIHelper.TryShowGetLiuShangRewardHint(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe(), m_uiParam.QuShuiLiuShangActivityId);
+			QuShuiLiuShangUIHelper.TryShowGetLiuShangRewardHint(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe(), m_uiParam.QuShuiLiuShangActivityId);
 			RefreshViews();
-			Singleton<EventManager>.Instance._0024RNb(EventID.QuShuiLiuShang_RefreshEntries);
+			Singleton<EventManager>.Instance._0024vNb(EventID.QuShuiLiuShang_RefreshEntries);
 		}
 		else
 		{
@@ -249,14 +249,14 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 	{
 		base.OnReconnectInitEnd();
 		Log("OnReconnect");
-		m_playerContext.GamePlayer._0024UJd(OnMissionCompleteWaitEvent);
-		m_playerContext.GamePlayer._0024uJd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
 	}
 
 	public void InitData(UIIntent _1, bool _1)
 	{
 		m_uiParam = (_1 as UIIntentCustom).GetClassParam<FeiHuaLingUIParam>("data");
-		m_activity = m_playerContext.GamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_FeiHuaLing) as LBFeiHuaLingOperationalActivity;
+		m_activity = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_FeiHuaLing) as LBFeiHuaLingOperationalActivity;
 		if (m_activity != null)
 		{
 			m_feiHuaLingCfgs.Clear();
@@ -280,13 +280,13 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 				break;
 			}
 			int missionId = configDataFeiHuaLingInfo.MissionId;
-			if (!m_playerContext.GamePlayer._0024ZRD(missionId))
+			if (!m_playerContext.GamePlayer._0024rxD(missionId))
 			{
 				return configDataFeiHuaLingInfo;
 			}
 			result = configDataFeiHuaLingInfo;
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(missionId);
-			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(missionId);
+			if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 			{
 				return configDataFeiHuaLingInfo;
 			}
@@ -330,8 +330,8 @@ public class FeiHuaLingUITask(string _1) : UITask(typeof(FeiHuaLingUITask).Name)
 	{
 		if ((bool)m_uiCtrl && m_activity != null)
 		{
-			DateTime dateTime = m_activity._0024FCe();
-			DateTime dateTime2 = m_activity._0024gCe();
+			DateTime dateTime = m_activity._0024RIe();
+			DateTime dateTime2 = m_activity._0024sIe();
 			m_uiCtrl.SetTimeText(dateTime, dateTime2);
 		}
 	}

@@ -17,7 +17,7 @@ public class SweepInstanceSoulAbyssNew : SweepInstanceBase
 
 	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024ibD(m_roundId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024GgD(m_roundId, out var _2))
 		{
 			if (_1 != null)
 			{
@@ -41,13 +41,13 @@ public class SweepInstanceSoulAbyssNew : SweepInstanceBase
 
 	public override int GetTotalEnergyNeeded(int _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024jbD();
+		int num = GameStaticVar.gamePlayer._0024HgD();
 		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeSweepInfo(num).SweepEnergy * _1;
 	}
 
 	protected override int GetSweepDailyLimitLeft()
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 		return Math.Max(0, ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - abyssChallengeRoundInfo.WeekSweepTimes);
 	}
 }

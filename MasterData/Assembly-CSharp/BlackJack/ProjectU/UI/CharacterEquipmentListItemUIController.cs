@@ -124,15 +124,15 @@ public sealed class CharacterEquipmentListItemUIController : UIControllerBase
 		{
 			text = UIUtility.ReplaceBreakingSpaceStr("+" + (m_characterEquipInfo.Section - 1));
 		}
-		m_equiptNameText.text = ConfigDataUtils._0024kGb(confEquipRarityInfo.NameStrKey);
+		m_equiptNameText.text = ConfigDataUtils._0024MGb(confEquipRarityInfo.NameStrKey);
 		m_equiptLevelText.text = text;
 		int curSectionByRaraty = CharacterUtil.GetCurSectionByRaraty(m_characterEquipInfo);
-		m_characterEquipInfo._0024ogb(out var );
+		m_characterEquipInfo._0024Qgb(out var );
 		m_equiptIemCtrl.ShowInfo(confEquipRarityInfo, , curSectionByRaraty);
 		m_equiptIemCtrl.ShowStarGroup(_1: false);
 		m_qualityCtrl.SetActiveSafely(_1: false);
 		ShowProp();
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<InstanceBagItem>(m_characterEquipInfo.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(m_characterEquipInfo.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -160,9 +160,9 @@ public sealed class CharacterEquipmentListItemUIController : UIControllerBase
 				m_sSR.SetActiveSafely(_1: true);
 			}
 			m_effectImage.SetToUIStateExtra(text2);
-			if (m_characterMode == CharacterMode.MyCharacter && m_playerContext.GamePlayer._0024ahD(m_characterEquipInfo.CharId) is StaticActor staticActor && instanceBagItem != null)
+			if (m_characterMode == CharacterMode.MyCharacter && m_playerContext.GamePlayer._0024qmD(m_characterEquipInfo.CharId) is StaticActor staticActor && instanceBagItem != null)
 			{
-				staticActor._0024Ghd(instanceBagItem.m_itemId, out var _2);
+				staticActor._0024jLd(instanceBagItem.m_itemId, out var _2);
 				m_setState.SetToUIStateExtra(_2 ? "Set" : "None");
 			}
 		}
@@ -170,7 +170,7 @@ public sealed class CharacterEquipmentListItemUIController : UIControllerBase
 		{
 			if (m_characterMode == CharacterMode.MyCharacter)
 			{
-				StaticActor staticActor2 = m_playerContext.GamePlayer._0024ahD(m_characterEquipInfo.CharId) as StaticActor;
+				StaticActor staticActor2 = m_playerContext.GamePlayer._0024qmD(m_characterEquipInfo.CharId) as StaticActor;
 				if (CharacterUtil.HasAvailableEnchantItem(m_characterEquipInfo, m_characterEquipInfo.EquipType) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterGrowSetUp, _1: false) && CharacterUtil.IsCharGameFuncSel(staticActor2, GameFunctionType.GameFunctionType_EquipEnhantment))
 				{
 					m_enchantingCtrl.SetToUIStateExtra("Add");
@@ -205,8 +205,8 @@ public sealed class CharacterEquipmentListItemUIController : UIControllerBase
 
 	public void UpdateRedCompoment()
 	{
-		m_equiptRedPointComponent._0024Dpb(0, m_characterEquipInfo.CharId);
-		m_equiptRedPointComponent._0024cpb();
+		m_equiptRedPointComponent._0024hpb(0, m_characterEquipInfo.CharId);
+		m_equiptRedPointComponent._0024Fpb();
 		UpdateEnchantRedCompoment(m_characterEquipInfo.CharId);
 	}
 
@@ -215,8 +215,8 @@ public sealed class CharacterEquipmentListItemUIController : UIControllerBase
 		RedPointComponent component = m_enchantingCtrl.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			component._0024Dpb(0, m_characterEquipInfo.CharId);
-			component._0024cpb();
+			component._0024hpb(0, m_characterEquipInfo.CharId);
+			component._0024Fpb();
 		}
 	}
 

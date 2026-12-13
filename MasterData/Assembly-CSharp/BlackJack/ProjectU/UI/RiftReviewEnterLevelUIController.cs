@@ -115,25 +115,25 @@ public class RiftReviewEnterLevelUIController : UIControllerBase
 
 	private void UpdateInfo()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024WWD(m_confSection.ID);
+		bool flag = GameStaticVar.gamePlayer._0024oce(m_confSection.ID);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_confLvConf.BattleSceneId);
 		if (!string.IsNullOrEmpty(configDataBattleSceneInfo.MinMap))
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		}
-		string text = ConfigDataUtils._0024kGb(m_confSection.DescStrKey);
+		string text = ConfigDataUtils._0024MGb(m_confSection.DescStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_descText.text = text;
-		m_nameText.text = ConfigDataUtils._0024kGb(m_confSection.NameStrKey);
-		m_difficultValueText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficult).RecommendLevel;
+		m_nameText.text = ConfigDataUtils._0024MGb(m_confSection.NameStrKey);
+		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficult).RecommendLevel;
 		m_stageLevelText.SetActiveSafely(_1: false);
 		m_passImage.SetActiveSafely(_1: false);
 		m_perfectImage.SetActiveSafely(_1: false);
 		m_passImage.SetActiveSafely(flag);
-		m_winConditionText.text = ConfigDataUtils._0024kGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_boxValueText.text = RiftUtils.GetCompleteBattleShowBoxNum(configDataBattleSceneInfo.BattleTreasureBoxIds) + "/" + configDataBattleSceneInfo.BattleTreasureBoxIds.Count;
 		int completeBattleShowAchNum = RiftUtils.GetCompleteBattleShowAchNum(configDataBattleSceneInfo.BattleAchievementIds);
 		int battleShowAchNum = RiftUtils.GetBattleShowAchNum(configDataBattleSceneInfo.BattleAchievementIds);
@@ -146,7 +146,7 @@ public class RiftReviewEnterLevelUIController : UIControllerBase
 	private void ShowDropItems()
 	{
 		int num = m_confLvConf.FirstRewardDropId;
-		if (GameStaticVar.gamePlayer._0024WWD(m_confSection.ID))
+		if (GameStaticVar.gamePlayer._0024oce(m_confSection.ID))
 		{
 			num = 0;
 		}

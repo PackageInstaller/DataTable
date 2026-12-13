@@ -407,12 +407,12 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 	private void CheckTeamChange()
 	{
 		int num = ((m_areaConfig != null) ? m_areaConfig.EntryId : 0);
-		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024Tzd(num);
+		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024reD(num);
 		int teamLevel = yunShanClientData.TeamLevel;
 		int teamExp = yunShanClientData.TeamExp;
 		List<int> teamMemberList = yunShanClientData.TeamMemberList;
 		bool flag = false;
-		GameStaticVar.gamePlayer._0024uZD(num, out var , out var _2);
+		GameStaticVar.gamePlayer._0024rFe(num, out var , out var _2);
 		if (teamLevel !=  || teamExp != _2)
 		{
 			flag = true;
@@ -433,7 +433,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 					{
 						Level = i
 					});
-					foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024Ozd(num))
+					foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024meD(num))
 					{
 						if (!teamMemberList.Contains(item.CharId))
 						{
@@ -473,7 +473,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		{
 			foreach (int item2 in teamMemberList)
 			{
-				if (GameStaticVar.gamePlayer._0024ozd(num, item2) == null)
+				if (GameStaticVar.gamePlayer._0024LeD(num, item2) == null)
 				{
 					m_messageQueue.Enqueue(new YunShanMapMemberChangeMessage
 					{
@@ -483,7 +483,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 					flag = true;
 				}
 			}
-			foreach (YunShanActorInfo item3 in GameStaticVar.gamePlayer._0024Ozd(num))
+			foreach (YunShanActorInfo item3 in GameStaticVar.gamePlayer._0024meD(num))
 			{
 				int charId = item3.CharId;
 				if (!teamMemberList.Contains(charId))
@@ -502,7 +502,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 			yunShanClientData.TeamLevel = ;
 			yunShanClientData.TeamExp = _2;
 			yunShanClientData.TeamMemberList.Clear();
-			foreach (YunShanActorInfo item4 in GameStaticVar.gamePlayer._0024Ozd(num))
+			foreach (YunShanActorInfo item4 in GameStaticVar.gamePlayer._0024meD(num))
 			{
 				yunShanClientData.TeamMemberList.Add(item4.CharId);
 			}
@@ -510,7 +510,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		}
 		if (m_messageQueue.Count == 0)
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.YunShanEventEnd);
+			Singleton<EventManager>.Instance._0024vNb(EventID.YunShanEventEnd);
 		}
 	}
 
@@ -534,7 +534,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		m_messageQueueIsRunning = false;
 		m_sceneCtrl.ResumeAll("MessageQueue");
 		m_mainCtrl.HideAllMessageTips();
-		Singleton<EventManager>.Instance._0024RNb(EventID.YunShanEventEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.YunShanEventEnd);
 	}
 
 	private void ShowMessage(YunShanMapMessageBase _1)

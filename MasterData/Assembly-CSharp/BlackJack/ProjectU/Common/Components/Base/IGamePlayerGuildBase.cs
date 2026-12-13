@@ -5,59 +5,59 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerGuildBase
 {
-	bool _0024YSD();
+	bool _0024qyD();
 
-	ulong _0024zSD();
+	ulong _0024QyD();
 
-	void _0024ZSD(ulong _1);
+	void _0024ryD(ulong _1);
 
-	void _0024atD();
+	void _0024RyD();
 
-	void _0024AtD();
+	void _0024syD();
 
-	bool _0024btD(out int _1);
+	bool _0024SyD(out int _1);
 
-	void _0024BtD();
+	void _0024tyD();
 
-	bool _0024ctD(out int _1);
+	bool _0024TyD(out int _1);
 
-	DateTime _0024CtD();
+	DateTime _0024uyD();
 
-	bool _0024dtD(int _1, int _1, out int _1);
+	bool _0024UyD(int _1, int _1, out int _1);
 
-	bool _0024DtD(int _1, List<int> _1, out int _1);
+	bool _0024vyD(int _1, List<int> _1, out int _1);
 
-	bool _0024etD(int _1, List<int> _1, out int _1, out int _1);
+	bool _0024VyD(int _1, List<int> _1, out int _1, out int _1);
 
-	int _0024EtD(int _1, List<int> _1);
+	int _0024wyD(int _1, List<int> _1);
 
-	bool _0024ftD(out int _1);
+	bool _0024WyD(out int _1);
 
-	void _0024FtD();
+	void _0024xyD();
 
-	void _0024gtD();
+	void _0024XyD();
 
-	void _0024GtD();
+	void _0024yyD();
 
-	void _0024htD();
+	void _0024YyD();
 
-	IEnumerable<GuildInviteInfo> _0024HtD();
+	IEnumerable<GuildInviteInfo> _0024zyD();
 
-	GuildInviteInfo _0024itD(ulong _1);
+	GuildInviteInfo _0024ZyD(ulong _1);
 
-	bool _0024ItD(ulong _1, out int _1);
+	bool _0024aYD(ulong _1, out int _1);
 
-	bool _0024jtD(GuildInviteInfo _1);
+	bool _0024AYD(GuildInviteInfo _1);
 
-	bool _0024JtD(ulong _1, out int _1);
+	bool _0024bYD(ulong _1, out int _1);
 
-	bool _0024ktD(out int _1);
+	bool _0024BYD(out int _1);
 
-	bool _0024KtD(ulong _1, out int _1);
+	bool _0024cYD(ulong _1, out int _1);
 
-	void _0024ltD(bool _1, ulong _1);
+	void _0024CYD(bool _1, ulong _1);
 
-	void _0024LtD(ulong _1);
+	void _0024dYD(ulong _1);
 
-	bool _0024mtD(out int _1);
+	bool _0024DYD(out int _1);
 }

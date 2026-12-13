@@ -26,7 +26,7 @@ public class FuncItemInfo
 	{
 		m_functionType = _1;
 		ConfigDataGameFunctionOpenInfo functionInfo = CommonUtility.GetFunctionInfo(_1);
-		m_showNameStr = ConfigDataUtils._0024kGb(functionInfo.NameStrKey);
+		m_showNameStr = ConfigDataUtils._0024MGb(functionInfo.NameStrKey);
 		m_showEvaluateLv = true;
 		m_nextEvaluateLv = CharacterUtil.EvaluateLv.A;
 	}

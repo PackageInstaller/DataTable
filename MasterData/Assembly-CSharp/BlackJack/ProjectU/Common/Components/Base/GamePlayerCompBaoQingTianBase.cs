@@ -42,65 +42,65 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024vLd();
-		m_operateLog = _0024kPB()._0024jkD().GetOperateLog();
-		m_compBattleBase = _0024kPB()._0024ikD<IGamePlayerCompBattleBase>("Battle");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compMapBase = _0024kPB()._0024ikD<IGamePlayerCompWorldMapBase>("WorldMap");
-		m_compConditionBase = _0024kPB()._0024ikD<IGamePlayerCompConditionBase>("Condition");
-		m_compBasicBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharacter = _0024kPB()._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compWorldMapBase = _0024kPB()._0024ikD<IGamePlayerCompWorldMapBase>("WorldMap");
-		m_compEventPipeBase._0024ZMD(this);
+		m_dcBase = _0024fQB()._0024yqd();
+		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compMapBase = _0024fQB()._0024ypD<IGamePlayerCompWorldMapBase>("WorldMap");
+		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacter = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compWorldMapBase = _0024fQB()._0024ypD<IGamePlayerCompWorldMapBase>("WorldMap");
+		m_compEventPipeBase._0024PsD(this);
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_BaoQingTian)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_BaoQingTian)
 			{
-				int p = iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P1;
-				if (m_dcBase._0024lne() != p)
+				int p = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P1;
+				if (m_dcBase._0024fTe() != p)
 				{
-					_0024DLB(p);
+					_0024CMB(p);
 				}
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024ECe();
-			if (configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BaoQingTian && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1 == m_dcBase._0024lne())
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
+			if (configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BaoQingTian && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1 == m_dcBase._0024fTe())
 			{
-				_0024dLB();
+				_0024cMB();
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
-		if (m_dcBase._0024lne() != 0)
+		if (m_dcBase._0024fTe() != 0)
 		{
-			_0024aLB();
+			_0024zmB();
 		}
 		return true;
 	}
 
-	public int _0024OdD()
+	public int _0024niD()
 	{
-		return m_dcBase._0024lne();
+		return m_dcBase._0024fTe();
 	}
 
-	public BaoQingTianCaseInfo _0024pdD(int _1)
+	public BaoQingTianCaseInfo _0024NiD(int _1)
 	{
-		return m_dcBase._0024mne(_1);
+		return m_dcBase._0024gTe(_1);
 	}
 
-	public bool _0024PdD(int _1, int _1, List<int> _1, out int _1)
+	public bool _0024oiD(int _1, int _1, List<int> _1, out int _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			_1 = 11000;
@@ -112,7 +112,7 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 			_1 = 11003;
 			return false;
 		}
-		BaoQingTianQuestionInfo baoQingTianQuestionInfo = baoQingTianCaseInfo._0024vDb(_1);
+		BaoQingTianQuestionInfo baoQingTianQuestionInfo = baoQingTianCaseInfo._0024WDb(_1);
 		if (baoQingTianQuestionInfo == null)
 		{
 			_1 = 11001;
@@ -148,60 +148,60 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	public void _0024qdD(int _1, int _1)
+	public void _0024OiD(int _1, int _1)
 	{
-		m_dcBase._0024qne(_1, _1, _1: true);
-		_0024cLB(_1);
+		m_dcBase._0024kTe(_1, _1, _1: true);
+		_0024bMB(_1);
 	}
 
-	public bool _0024QdD(int _1, out int _1)
+	public bool _0024piD(int _1, out int _1)
 	{
-		if (!_0024eLB(_1, out _1))
+		if (!_0024dMB(_1, out _1))
 		{
 			return false;
 		}
-		int battleSceneId = _0024pdD(_1).Config.BattleSceneId;
-		m_compBattleBase._0024Hfd(BattleType.BattleType_BaoQingTian, _1, battleSceneId);
+		int battleSceneId = _0024NiD(_1).Config.BattleSceneId;
+		m_compBattleBase._0024JJd(BattleType.BattleType_BaoQingTian, _1, battleSceneId);
 		m_operateLog.OutputFightOperateLog(battleSceneId, BattleType.BattleType_BaoQingTian, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 		_1 = 0;
 		return true;
 	}
 
-	public void _0024rdD(int _1, List<int> _1, bool _1)
+	public void _0024PiD(int _1, List<int> _1, bool _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			return;
 		}
-		bool flag = !_0024RdD(_1);
+		bool flag = !_0024qiD(_1);
 		if (_1 & flag)
 		{
 			ConfigDataBaoQingTianCaseInfo config = baoQingTianCaseInfo.Config;
 			if (config.EnergySuccess > 0)
 			{
-				m_compBasicBase._0024deD(-config.EnergySuccess, GameFunctionType.GameFunctionType_BaoQingTian, _1: true, _1.ToString());
+				m_compBasicBase._0024BjD(-config.EnergySuccess, GameFunctionType.GameFunctionType_BaoQingTian, _1: true, _1.ToString());
 			}
 			if (config.PlayerExpReward > 0)
 			{
-				m_compBasicBase._0024CeD(config.PlayerExpReward, GameFunctionType.GameFunctionType_BaoQingTian, _1.ToString());
+				m_compBasicBase._0024bjD(config.PlayerExpReward, GameFunctionType.GameFunctionType_BaoQingTian, _1.ToString());
 			}
 			if (config.CharExpReward > 0 && _1 != null && _1.Count > 0)
 			{
 				foreach (int item in _1)
 				{
-					m_compCharacter._0024chD(item, config.CharExpReward, GameFunctionType.GameFunctionType_BaoQingTian);
+					m_compCharacter._0024smD(item, config.CharExpReward, GameFunctionType.GameFunctionType_BaoQingTian);
 				}
 			}
-			m_dcBase._0024rne(_1, _1: true);
+			m_dcBase._0024lTe(_1, _1: true);
 		}
-		m_compBattleBase._0024nfd();
-		_0024ELB(_1);
+		m_compBattleBase._0024pJd();
+		_0024DMB(_1);
 	}
 
-	public bool _0024RdD(int _1)
+	public bool _0024qiD(int _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			return false;
@@ -211,10 +211,10 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 			return baoQingTianCaseInfo.IsCompletedCourtBattle;
 		}
 		int _2;
-		return _0024fLB(_1, out _2);
+		return _0024eMB(_1, out _2);
 	}
 
-	public bool _0024sdD(int _1, out int _1)
+	public bool _0024QiD(int _1, out int _1)
 	{
 		ConfigDataBaoQingTianBookDialogueInfo configDataBaoQingTianBookDialogueInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianBookDialogueInfo(_1);
 		if (configDataBaoQingTianBookDialogueInfo == null)
@@ -222,32 +222,32 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 			_1 = 11008;
 			return false;
 		}
-		if (!m_compConditionBase._0024kkD(configDataBaoQingTianBookDialogueInfo.UnlockCond, out _1))
+		if (!m_compConditionBase._0024aPD(configDataBaoQingTianBookDialogueInfo.UnlockCond, out _1))
 		{
 			return false;
 		}
-		m_dcBase._0024Rne(_1);
+		m_dcBase._0024LTe(_1);
 		_1 = 0;
 		return true;
 	}
 
-	protected void _0024aLB(int _1 = 0)
+	protected void _0024zmB(int _1 = 0)
 	{
-		int num = ((_1 != 0) ? _1 : m_dcBase._0024lne());
-		_0024ALB(num);
-		foreach (BaoQingTianCaseInfo item in m_dcBase._0024Mne())
+		int num = ((_1 != 0) ? _1 : m_dcBase._0024fTe());
+		_0024ZmB(num);
+		foreach (BaoQingTianCaseInfo item in m_dcBase._0024GTe())
 		{
-			if (!_0024RdD(item.Id))
+			if (!_0024qiD(item.Id))
 			{
-				_0024bLB(item.Id);
-				_0024BLB(item.Id);
-				_0024cLB(item.Id);
-				_0024CLB(item.Id);
+				_0024aMB(item.Id);
+				_0024AMB(item.Id);
+				_0024bMB(item.Id);
+				_0024BMB(item.Id);
 			}
 		}
 	}
 
-	protected void _0024ALB(int _1)
+	protected void _0024ZmB(int _1)
 	{
 		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(_1);
 		if (configDataBaoQingTianActivityInfo == null)
@@ -256,60 +256,60 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 		}
 		foreach (int @case in configDataBaoQingTianActivityInfo.CaseList)
 		{
-			if (_0024pdD(@case) == null)
+			if (_0024NiD(@case) == null)
 			{
 				ConfigDataBaoQingTianCaseInfo configDataBaoQingTianCaseInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(@case);
-				if (configDataBaoQingTianCaseInfo != null && m_compConditionBase._0024kkD(configDataBaoQingTianCaseInfo.UnlockCond, out var _))
+				if (configDataBaoQingTianCaseInfo != null && m_compConditionBase._0024aPD(configDataBaoQingTianCaseInfo.UnlockCond, out var _))
 				{
 					BaoQingTianCaseInfo baoQingTianCaseInfo = new BaoQingTianCaseInfo(@case);
-					m_dcBase._0024nne(baoQingTianCaseInfo);
+					m_dcBase._0024hTe(baoQingTianCaseInfo);
 				}
 			}
 		}
 	}
 
-	protected void _0024bLB(int _1)
+	protected void _0024aMB(int _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			return;
 		}
 		foreach (ConfigDataBaoQingTianCaseDescriptInfo descriptConf in baoQingTianCaseInfo.Config.DescriptConfs)
 		{
-			if (!baoQingTianCaseInfo.CaseDescriptIds.Contains(descriptConf.ID) && m_compConditionBase._0024kkD(descriptConf.UnlockCond, out var _))
+			if (!baoQingTianCaseInfo.CaseDescriptIds.Contains(descriptConf.ID) && m_compConditionBase._0024aPD(descriptConf.UnlockCond, out var _))
 			{
-				m_dcBase._0024one(_1, descriptConf.ID);
+				m_dcBase._0024iTe(_1, descriptConf.ID);
 			}
 		}
 	}
 
-	protected void _0024BLB(int _1)
+	protected void _0024AMB(int _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			return;
 		}
 		foreach (ConfigDataBaoQingTianNoteInfo noteConf in baoQingTianCaseInfo.Config.NoteConfs)
 		{
-			if (!baoQingTianCaseInfo.NoteIds.Contains(noteConf.ID) && m_compConditionBase._0024kkD(noteConf.UnlockCond, out var _))
+			if (!baoQingTianCaseInfo.NoteIds.Contains(noteConf.ID) && m_compConditionBase._0024aPD(noteConf.UnlockCond, out var _))
 			{
-				m_dcBase._0024One(_1, noteConf.ID);
+				m_dcBase._0024ITe(_1, noteConf.ID);
 			}
 		}
 	}
 
-	protected void _0024cLB(int _1)
+	protected void _0024bMB(int _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			return;
 		}
 		foreach (ConfigDataBaoQingTianQuestionInfo questionConf in baoQingTianCaseInfo.Config.QuestionConfs)
 		{
-			if (m_dcBase._0024Pne(_1, questionConf.ID) != null)
+			if (m_dcBase._0024JTe(_1, questionConf.ID) != null)
 			{
 				continue;
 			}
@@ -318,7 +318,7 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 			{
 				foreach (int perQuestion in questionConf.PerQuestionList)
 				{
-					BaoQingTianQuestionInfo baoQingTianQuestionInfo = m_dcBase._0024Pne(_1, perQuestion);
+					BaoQingTianQuestionInfo baoQingTianQuestionInfo = m_dcBase._0024JTe(_1, perQuestion);
 					if (baoQingTianQuestionInfo == null || !baoQingTianQuestionInfo.IsCompleted)
 					{
 						flag = false;
@@ -326,49 +326,49 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 					}
 				}
 			}
-			if (flag && m_compConditionBase._0024kkD(questionConf.UnlockCond, out var _))
+			if (flag && m_compConditionBase._0024aPD(questionConf.UnlockCond, out var _))
 			{
 				BaoQingTianQuestionInfo baoQingTianQuestionInfo2 = new BaoQingTianQuestionInfo(questionConf.ID);
-				m_dcBase._0024pne(_1, baoQingTianQuestionInfo2);
+				m_dcBase._0024jTe(_1, baoQingTianQuestionInfo2);
 			}
 		}
 	}
 
-	protected void _0024CLB(int _1)
+	protected void _0024BMB(int _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			return;
 		}
 		foreach (ConfigDataBaoQingTianQuestionClueInfo questionClueConf in baoQingTianCaseInfo.Config.QuestionClueConfs)
 		{
-			if (!baoQingTianCaseInfo.QuestionClueIds.Contains(questionClueConf.ID) && m_compConditionBase._0024kkD(questionClueConf.UnlockCond, out var _))
+			if (!baoQingTianCaseInfo.QuestionClueIds.Contains(questionClueConf.ID) && m_compConditionBase._0024aPD(questionClueConf.UnlockCond, out var _))
 			{
-				m_dcBase._0024Qne(_1, questionClueConf.ID);
+				m_dcBase._0024KTe(_1, questionClueConf.ID);
 			}
 		}
 	}
 
-	protected void _0024dLB()
+	protected void _0024cMB()
 	{
-		m_dcBase._0024Sne();
+		m_dcBase._0024MTe();
 	}
 
-	protected void _0024DLB(int _1)
+	protected void _0024CMB(int _1)
 	{
-		int num = m_dcBase._0024lne();
+		int num = m_dcBase._0024fTe();
 		if (num != 0 && num != _1)
 		{
-			_0024dLB();
+			_0024cMB();
 		}
-		m_dcBase._0024Lne(_1);
-		_0024aLB(_1);
+		m_dcBase._0024FTe(_1);
+		_0024zmB(_1);
 	}
 
-	protected bool _0024eLB(int _1, out int _1)
+	protected bool _0024dMB(int _1, out int _1)
 	{
-		if (!_0024fLB(_1, out _1))
+		if (!_0024eMB(_1, out _1))
 		{
 			return false;
 		}
@@ -376,14 +376,14 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	protected void _0024ELB(int _1)
+	protected void _0024DMB(int _1)
 	{
-		_0024aLB();
+		_0024zmB();
 	}
 
-	protected bool _0024fLB(int _1, out int _1)
+	protected bool _0024eMB(int _1, out int _1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024pdD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = _0024NiD(_1);
 		if (baoQingTianCaseInfo == null)
 		{
 			_1 = 11000;
@@ -391,7 +391,7 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 		}
 		foreach (ConfigDataBaoQingTianQuestionInfo questionConf in baoQingTianCaseInfo.Config.QuestionConfs)
 		{
-			BaoQingTianQuestionInfo baoQingTianQuestionInfo = baoQingTianCaseInfo._0024vDb(questionConf.ID);
+			BaoQingTianQuestionInfo baoQingTianQuestionInfo = baoQingTianCaseInfo._0024WDb(questionConf.ID);
 			if (baoQingTianQuestionInfo == null)
 			{
 				_1 = 11001;
@@ -407,7 +407,7 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	public bool _0024SdD(int _1)
+	public bool _0024riD(int _1)
 	{
 		ConfigDataBaoQingTianCaseDescriptInfo configDataBaoQingTianCaseDescriptInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseDescriptInfo(_1);
 		if (configDataBaoQingTianCaseDescriptInfo == null)
@@ -415,12 +415,12 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 			return false;
 		}
 		int _2;
-		return m_compConditionBase._0024kkD(configDataBaoQingTianCaseDescriptInfo.UnlockCond, out _2);
+		return m_compConditionBase._0024aPD(configDataBaoQingTianCaseDescriptInfo.UnlockCond, out _2);
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024chb()._0024Dhb(GetSupportEventIds());
+		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -430,54 +430,54 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 
 	public void OnEvent(GameEvent _1)
 	{
-		if (m_dcBase._0024lne() != 0 && _1.m_eventId == GameEventIdDefine.CompleteWayPointEvent && _1 is EnumableGameEvent enumableGameEvent)
+		if (m_dcBase._0024fTe() != 0 && _1.m_eventId == GameEventIdDefine.CompleteWayPointEvent && _1 is EnumableGameEvent enumableGameEvent)
 		{
-			_0024FLB(enumableGameEvent.m_p3, enumableGameEvent.m_p1);
+			_0024EMB(enumableGameEvent.m_p3, enumableGameEvent.m_p1);
 		}
 	}
 
-	private void _0024FLB(int _1, int _1)
+	private void _0024EMB(int _1, int _1)
 	{
-		if (m_compMapBase._0024cJe(_1, _1, OperationalActivityType.OperationalActivityType_BaoQingTian))
+		if (m_compMapBase._0024wPe(_1, _1, OperationalActivityType.OperationalActivityType_BaoQingTian))
 		{
-			_0024aLB();
+			_0024zmB();
 		}
 	}
 
-	protected void _0024gLB(ILBOperationalActivityBase _1)
+	protected void _0024fMB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_BaoQingTian)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_BaoQingTian)
 		{
-			int p = _1._0024ECe().OperationalActivityParms.get_Item(0).P1;
-			if (m_dcBase._0024lne() != p)
+			int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
+			if (m_dcBase._0024fTe() != p)
 			{
-				_0024DLB(p);
+				_0024CMB(p);
 			}
 		}
 	}
 
-	protected void _0024GLB(ILBOperationalActivityBase _1)
+	protected void _0024FMB(ILBOperationalActivityBase _1)
 	{
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024ECe();
-		if (configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BaoQingTian && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1 == m_dcBase._0024lne())
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024QIe();
+		if (configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BaoQingTian && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1 == m_dcBase._0024fTe())
 		{
-			_0024dLB();
+			_0024cMB();
 		}
 	}
 
-	public void _0024tdD(int _1)
+	public void _0024RiD(int _1)
 	{
 		if (_1 == 0)
 		{
-			m_dcBase._0024Sne();
+			m_dcBase._0024MTe();
 			{
-				foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024BTD())
+				foreach (ILBOperationalActivityBase item in m_compOperationalActivityBase._0024tYD())
 				{
-					if (item._0024eCe() != OperationalActivityType.OperationalActivityType_BaoQingTian)
+					if (item._0024qIe() != OperationalActivityType.OperationalActivityType_BaoQingTian)
 					{
 						continue;
 					}
-					WorldInfo worldInfo = m_compWorldMapBase._0024QrD(item._0024ECe().OperationalActivityParms.get_Item(0).P3);
+					WorldInfo worldInfo = m_compWorldMapBase._0024iWD(item._0024QIe().OperationalActivityParms.get_Item(0).P3);
 					if (worldInfo == null)
 					{
 						continue;
@@ -488,16 +488,16 @@ public abstract class GamePlayerCompBaoQingTianBase : GamePlayerCompBase, IGameP
 						{
 							foreach (ConfigDataWayPointEventInfo @event in wayPoint.Events)
 							{
-								m_compWorldMapBase._0024fJe(@event.ID);
+								m_compWorldMapBase._0024zPe(@event.ID);
 							}
 						}
 					}
-					_0024DLB(item._0024ECe().OperationalActivityParms.get_Item(0).P1);
+					_0024CMB(item._0024QIe().OperationalActivityParms.get_Item(0).P1);
 					break;
 				}
 				return;
 			}
 		}
-		m_dcBase._0024Nne(_1);
+		m_dcBase._0024HTe(_1);
 	}
 }

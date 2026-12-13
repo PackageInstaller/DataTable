@@ -10,7 +10,7 @@ public static class ConditionDescribe
 {
 	public static readonly List<UnLockHintInfo> EmptyUnLockHintInfos = new List<UnLockHintInfo>();
 
-	private static string ErrString => ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNoConfig);
+	private static string ErrString => ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNoConfig);
 
 	public static bool IsConditionMatch(ConditionInfo _1, out int _1)
 	{
@@ -20,7 +20,7 @@ public static class ConditionDescribe
 		{
 			return true;
 		}
-		return projectUPlayerContext.GamePlayer._0024JkD(_1, out _1);
+		return projectUPlayerContext.GamePlayer._0024ZpD(_1, out _1);
 	}
 
 	public static List<UnLockHintInfo> GetUnlockList(IEnumerable<ConditionInfo> _1)
@@ -83,35 +83,35 @@ public static class ConditionDescribe
 
 	private static string GetStringFromErrorCode(int _1, int _1 = 0, int _1 = 0)
 	{
-		string result = ConfigDataUtils._0024lGb(_1);
+		string result = ConfigDataUtils._0024NGb(_1);
 		string empty = string.Empty;
 		_ = string.Empty;
 		switch (_1)
 		{
 		case 2006:
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_PlayerLevel), _1);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_PlayerLevel), _1);
 			break;
 		case 3200:
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-			empty = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey) : empty);
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftSectionUnlockConditionType_Character), empty);
+			empty = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : empty);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftSectionUnlockConditionType_Character), empty);
 			break;
 		}
 		case 3212:
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ConditionCharacterLevelNotEnough), _1);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ConditionCharacterLevelNotEnough), _1);
 			break;
 		case 3108:
 		{
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
-			empty = ((configDataWayPointEventInfo != null) ? ConfigDataUtils._0024kGb(configDataWayPointEventInfo.NameStrKey) : empty);
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_Scenario), empty);
+			empty = ((configDataWayPointEventInfo != null) ? ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey) : empty);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_Scenario), empty);
 			break;
 		}
 		case 3306:
 		{
 			ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
-			empty = ((configDataRiftSectionInfo != null) ? ConfigDataUtils._0024kGb(configDataRiftSectionInfo.NameStrKey) : empty);
+			empty = ((configDataRiftSectionInfo != null) ? ConfigDataUtils._0024MGb(configDataRiftSectionInfo.NameStrKey) : empty);
 			StringTableId stringTableId3 = StringTableId.StringTableId_RiftChapterNormal;
 			if (configDataRiftSectionInfo != null && configDataRiftSectionInfo.ChapterInfo != null)
 			{
@@ -124,30 +124,30 @@ public static class ConditionDescribe
 					stringTableId3 = ((configDataRiftSectionInfo.ChapterInfo.Hard == RiftChapterDifficult.RiftChapterDifficult_Difficult) ? StringTableId.StringTableId_RiftChapterDifficult : stringTableId3);
 				}
 			}
-			empty = empty + "·" + ConfigDataUtils._0024KGb(stringTableId3);
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_RiftScenario), empty);
+			empty = empty + "·" + ConfigDataUtils._0024nGb(stringTableId3);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_RiftScenario), empty);
 			break;
 		}
 		case 5402:
 		{
 			ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
-			empty = ((configDataOperationInCamp != null) ? ConfigDataUtils._0024kGb(configDataOperationInCamp.Title2StrKey) : empty);
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ConditionCampDialogDontComplete), empty);
+			empty = ((configDataOperationInCamp != null) ? ConfigDataUtils._0024MGb(configDataOperationInCamp.Title2StrKey) : empty);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ConditionCampDialogDontComplete), empty);
 			break;
 		}
 		case 4605:
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
-			empty = ((configDataMissionInfo != null) ? ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey) : empty);
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftSectionUnlockConditionType_MissionAchievement), empty);
+			empty = ((configDataMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey) : empty);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftSectionUnlockConditionType_MissionAchievement), empty);
 			break;
 		}
 		case 3400:
 		case 4403:
 		{
 			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1);
-			empty = ((configDataBattleAchievementInfo != null) ? ConfigDataUtils._0024kGb(configDataBattleAchievementInfo.NameStrKey) : empty);
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftSectionUnlockConditionType_BattleAchievement), empty);
+			empty = ((configDataBattleAchievementInfo != null) ? ConfigDataUtils._0024MGb(configDataBattleAchievementInfo.NameStrKey) : empty);
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftSectionUnlockConditionType_BattleAchievement), empty);
 			break;
 		}
 		case 3302:
@@ -164,7 +164,7 @@ public static class ConditionDescribe
 				stringTableId = ((configDataRiftChapterInfo.Hard == RiftChapterDifficult.RiftChapterDifficult_Hard) ? StringTableId.StringTableId_RiftChapterDifficult : StringTableId.StringTableId_RiftChapterHard);
 				stringTableId2 = ((configDataRiftChapterInfo.Hard == RiftChapterDifficult.RiftChapterDifficult_Hard) ? StringTableId.StringTableId_RiftChapterHard : StringTableId.StringTableId_RiftChapterNormal);
 			}
-			result = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_ChapterGradeCount), ConfigDataUtils._0024KGb(stringTableId2), _1, ConfigDataUtils._0024KGb(stringTableId));
+			result = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RiftChapterUnlockConditionType_ChapterGradeCount), ConfigDataUtils._0024nGb(stringTableId2), _1, ConfigDataUtils._0024nGb(stringTableId));
 			break;
 		}
 		}

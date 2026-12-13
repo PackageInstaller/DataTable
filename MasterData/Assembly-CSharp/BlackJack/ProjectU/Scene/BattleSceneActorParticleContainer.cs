@@ -46,7 +46,7 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 			SetParticle();
 			if (m_actorMaterialState == SceneActorMaterialHandle.ActorMaterialType.Transparent)
 			{
-				_1._0024Sob();
+				_1._0024wob();
 			}
 		}
 	}
@@ -104,7 +104,7 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 		{
 			if (!(mParticleActor == null))
 			{
-				mParticleActor._0024Sob();
+				mParticleActor._0024wob();
 			}
 		}
 	}
@@ -115,7 +115,7 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 		{
 			if (!(mParticleActor == null))
 			{
-				mParticleActor._0024tob();
+				mParticleActor._0024Wob();
 			}
 		}
 	}

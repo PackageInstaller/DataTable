@@ -12,7 +12,7 @@ public class End : BehaviorNode
 			{
 				return EBTStatus.BT_SUCCESS;
 			}
-			return end._0024FUc(_1);
+			return end._0024Bzc(_1);
 		}
 
 		private bool _0024Ge()
@@ -24,16 +24,16 @@ public class End : BehaviorNode
 			return end._0024Fe();
 		}
 
-		protected override bool _0024CUc(Agent _1)
+		protected override bool _0024YYc(Agent _1)
 		{
 			return true;
 		}
 
-		protected override void _0024dUc(Agent _1, EBTStatus _1)
+		protected override void _0024zYc(Agent _1, EBTStatus _1)
 		{
 		}
 
-		protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 		{
 			BehaviorTreeTask behaviorTreeTask = null;
 			if (!_0024Ge())
@@ -53,9 +53,9 @@ public class End : BehaviorNode
 
 	protected bool m_endOutside;
 
-	protected override void _0024puc(int _1, string _1, List<property_t> _1)
+	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
 	{
-		base._0024puc(_1, _1, _1);
+		base._0024lYc(_1, _1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			property_t property_t2 = _1.get_Item(i);
@@ -77,13 +77,13 @@ public class End : BehaviorNode
 		}
 	}
 
-	protected virtual EBTStatus _0024FUc(Agent _1)
+	protected virtual EBTStatus _0024Bzc(Agent _1)
 	{
 		if (m_endStatus == null)
 		{
 			return EBTStatus.BT_SUCCESS;
 		}
-		return ((CInstanceMember<EBTStatus>)m_endStatus)._0024XTc(_1);
+		return ((CInstanceMember<EBTStatus>)m_endStatus)._0024Tyc(_1);
 	}
 
 	protected bool _0024Fe()
@@ -91,7 +91,7 @@ public class End : BehaviorNode
 		return m_endOutside;
 	}
 
-	protected override BehaviorTask _0024Quc()
+	protected override BehaviorTask _0024MYc()
 	{
 		return new EndTask();
 	}

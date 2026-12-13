@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterStargazingStepInfo
 {
 	[CompilerGenerated]
-	private int _0024KCA;
+	private int _0024NCA;
 
 	public int Level;
 
@@ -15,12 +15,12 @@ public class CharacterStargazingStepInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KCA;
+			return _0024NCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KCA = value;
+			_0024NCA = value;
 		}
 	}
 
@@ -42,7 +42,7 @@ public class CharacterStargazingStepInfo
 		return base.GetHashCode();
 	}
 
-	public static CharacterStargazingStepInfo _0024Ogb(int _1)
+	public static CharacterStargazingStepInfo _0024rgb(int _1)
 	{
 		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1);
 		return new CharacterStargazingStepInfo
@@ -52,7 +52,7 @@ public class CharacterStargazingStepInfo
 		};
 	}
 
-	public bool _0024pgb()
+	public bool _0024Rgb()
 	{
 		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(StepId);
 		if (configDataCharacterStargazingStepInfo == null)

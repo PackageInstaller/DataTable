@@ -35,7 +35,7 @@ public class BattleResultBossChallengeScoreUIController : BattleResultProcessUIC
 		m_canStart = true;
 		m_collection = _1;
 		m_powerValueText.text = GetBattlePower().ToString();
-		m_roundsValueText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziEndTurn), BattleHelper._0024HUb());
+		m_roundsValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), BattleHelper._0024mUb());
 	}
 
 	public void PlayShow()
@@ -46,12 +46,12 @@ public class BattleResultBossChallengeScoreUIController : BattleResultProcessUIC
 	private int GetBattlePower()
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		if (mainBattle == null || mainBattle._0024mwA() == null)
+		if (mainBattle == null || mainBattle._0024NwA() == null)
 		{
 			return 0;
 		}
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = null;
-		foreach (PlayerTeamBattleFormationInfo playerFormation in mainBattle._0024mwA().m_playerFormationList)
+		foreach (PlayerTeamBattleFormationInfo playerFormation in mainBattle._0024NwA().m_playerFormationList)
 		{
 			if (playerFormation.m_playerCtxKey == BattleStaticVar.hostUserId)
 			{
@@ -65,10 +65,10 @@ public class BattleResultBossChallengeScoreUIController : BattleResultProcessUIC
 			{
 				if (member.m_charIntanceInfo != null)
 				{
-					IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(member.m_charIntanceInfo.m_charId);
+					IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(member.m_charIntanceInfo.m_charId);
 					if (staticActor != null)
 					{
-						num += staticActor._0024GfC();
+						num += staticActor._0024dJC();
 					}
 				}
 			}

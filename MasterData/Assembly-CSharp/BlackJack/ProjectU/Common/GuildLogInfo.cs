@@ -14,7 +14,7 @@ public class GuildLogInfo
 
 	public readonly List<string> m_params = new List<string>();
 
-	public GuildLogInfo _0024EIb()
+	public GuildLogInfo _0024hIb()
 	{
 		GuildLogInfo guildLogInfo = new GuildLogInfo();
 		guildLogInfo.m_modeId = m_modeId;
@@ -23,7 +23,7 @@ public class GuildLogInfo
 		return guildLogInfo;
 	}
 
-	public string _0024fIb()
+	public string _0024HIb()
 	{
 		GuildMessageId modeId = (GuildMessageId)m_modeId;
 		string result = "";

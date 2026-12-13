@@ -16,7 +16,7 @@ public class PlayerTeamBattleFormationInfo
 
 		public int m_aiTacticId;
 
-		public bool _0024meb(Item _1)
+		public bool _0024Neb(Item _1)
 		{
 			if (_1 == null)
 			{
@@ -28,7 +28,7 @@ public class PlayerTeamBattleFormationInfo
 			}
 			Grid2D? location = m_location;
 			Grid2D? location2 = _1.m_location;
-			if (location.HasValue != location2.HasValue || (location.HasValue && Grid2D._0024afb(location.GetValueOrDefault(), location2.GetValueOrDefault())))
+			if (location.HasValue != location2.HasValue || (location.HasValue && Grid2D._0024Bfb(location.GetValueOrDefault(), location2.GetValueOrDefault())))
 			{
 				return false;
 			}

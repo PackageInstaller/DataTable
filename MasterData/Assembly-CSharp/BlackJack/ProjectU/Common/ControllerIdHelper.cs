@@ -19,7 +19,7 @@ public class ControllerIdHelper
 		ControllerId.ControllerId_DefendPlayer2
 	};
 
-	public static BattleTeamType _0024Aeb(ControllerId _1)
+	public static BattleTeamType _0024ceb(ControllerId _1)
 	{
 		switch (_1)
 		{
@@ -36,7 +36,7 @@ public class ControllerIdHelper
 		}
 	}
 
-	public static IEnumerable<ControllerId> _0024beb(BattleCamp _1)
+	public static IEnumerable<ControllerId> _0024Ceb(BattleCamp _1)
 	{
 		return _1 switch
 		{
@@ -46,7 +46,7 @@ public class ControllerIdHelper
 		};
 	}
 
-	public static BattleCamp _0024Beb(ControllerId _1)
+	public static BattleCamp _0024deb(ControllerId _1)
 	{
 		switch (_1)
 		{

@@ -106,7 +106,7 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 			m_mainCtrl.EventOnRefine += MainCtrlOnEventOnRefine;
 			m_mainCtrl.EventOnArtifactShow += MainCtrlOnEventOnArtifactShow;
 			m_mainCtrl.EventItemApproach += OnPathCb;
-			Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -119,7 +119,7 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 			m_mainCtrl.EventOnArtifactShow -= MainCtrlOnEventOnArtifactShow;
 			m_mainCtrl.EventItemApproach -= OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void OnItemChangeCb()
@@ -206,27 +206,27 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 			return;
 		}
 		int charId = _1.CharId;
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024ahD(charId);
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(charId);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId);
 		if (configDataCharacterInfo == null)
 		{
 			Debug.LogError("In WeaponManualUITask.DoWeaponGradeUp, ConfigDataCharacterInfo is null!");
 			return;
 		}
-		string arg = ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey);
+		string arg = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
 		if (staticActor == null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip7), arg));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip7), arg));
 			return;
 		}
-		WeaponInfo weaponInfo = staticActor._0024fid();
+		WeaponInfo weaponInfo = staticActor._0024HMd();
 		int grade = weaponInfo.Grade;
 		if (_1.Grade != grade)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeTip8), ConfigDataUtils._0024kGb(_1.NameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip8), ConfigDataUtils._0024MGb(_1.NameStrKey)));
 			return;
 		}
-		m_playerContext.GamePlayer._0024siD(charId, out var _2);
+		m_playerContext.GamePlayer._0024iND(charId, out var _2);
 		if (_2 != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);

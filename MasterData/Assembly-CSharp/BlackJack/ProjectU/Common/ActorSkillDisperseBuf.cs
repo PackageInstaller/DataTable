@@ -10,9 +10,9 @@ public class ActorSkillDisperseBuf : ActorSkillNonNormalAttackBase
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		_0024xOC();
+		_0024TtC();
 		int num = m_conf.FuncParams.get_Item(0);
 		BufCategory[] array = new BufCategory[m_conf.FuncParams.Count - 1];
 		for (int i = 1; i < m_conf.FuncParams.Count; i++)
@@ -21,7 +21,7 @@ public class ActorSkillDisperseBuf : ActorSkillNonNormalAttackBase
 		}
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			skillPipeTarget._0024LcC(array, num, _1: true, null, _1: false);
+			skillPipeTarget._0024hGC(array, num, _1: true, null, _1: false);
 		}
 	}
 }

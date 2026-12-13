@@ -103,7 +103,7 @@ public class CookingResultUITask(string _1) : UITask(_1)
 
 	protected override void UpdateView()
 	{
-		m_cookingInterface = GameStaticVar.gamePlayer._0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		m_cookingInterface = GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		m_dishCfg = ConfigDataLoader.Instance.GetConfigDataFoodInfo(m_dishId);
 		m_status = E_CookingResultPageStatus.Normal;
 		bool flag = IsSecretDish();
@@ -163,18 +163,18 @@ public class CookingResultUITask(string _1) : UITask(_1)
 
 	private void ChangeToUnlockAutoCook()
 	{
-		if (m_cookingInterface.CanAutoCookFood(m_dishId) && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024PeD()}_{m_dishId}_autoCook"))
+		if (m_cookingInterface.CanAutoCookFood(m_dishId) && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_autoCook"))
 		{
-			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024PeD()}_{m_dishId}_autoCook", 1);
+			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_autoCook", 1);
 			m_status = E_CookingResultPageStatus.UnlockAutoCook;
 		}
 	}
 
 	private void ChangeToUnlockSpecialFood()
 	{
-		if (IsSecretDish() && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024PeD()}_{m_dishId}_specialFood"))
+		if (IsSecretDish() && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_specialFood"))
 		{
-			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024PeD()}_{m_dishId}_specialFood", 1);
+			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_specialFood", 1);
 			m_status = E_CookingResultPageStatus.UnlockSpecialFood;
 		}
 	}
@@ -184,8 +184,8 @@ public class CookingResultUITask(string _1) : UITask(_1)
 		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
 		{
 			Pause();
-			Singleton<EventManager>.Instance._0024RNb(EventID.HomeCooking_UpdateAchievementRedPoint);
-			Singleton<EventManager>.Instance._0024RNb(EventID.HomeCooking_ResultPopupCloses);
+			Singleton<EventManager>.Instance._0024vNb(EventID.HomeCooking_UpdateAchievementRedPoint);
+			Singleton<EventManager>.Instance._0024vNb(EventID.HomeCooking_ResultPopupCloses);
 		});
 	}
 

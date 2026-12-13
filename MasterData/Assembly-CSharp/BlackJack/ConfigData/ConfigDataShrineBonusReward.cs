@@ -56,7 +56,7 @@ public sealed class ConfigDataShrineBonusReward : IMessage<ConfigDataShrineBonus
 		}
 	}
 
-	public string GetRewardTitleWord => ConfigDataUtils._0024kGb(GetRewardTitleWordStrKey);
+	public string GetRewardTitleWord => ConfigDataUtils._0024MGb(GetRewardTitleWordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataShrineBonusReward()

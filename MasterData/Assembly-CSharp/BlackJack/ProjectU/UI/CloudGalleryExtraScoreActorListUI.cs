@@ -58,7 +58,7 @@ public class CloudGalleryExtraScoreActorListUI : UIControllerBase
 		foreach (int scoreUpCharacterId in entryInfo.ScoreUpCharacterIdList)
 		{
 			CloudGalleryExtraScoreActorItemUI cloudGalleryExtraScoreActorItemUI = m_actorPool.Allocate();
-			bool flag = GameStaticVar.gamePlayer._0024ahD(scoreUpCharacterId) != null;
+			bool flag = GameStaticVar.gamePlayer._0024qmD(scoreUpCharacterId) != null;
 			cloudGalleryExtraScoreActorItemUI.RefreshUI(scoreUpCharacterId, !flag);
 		}
 		m_scrollRect.ScrollToTop();

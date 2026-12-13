@@ -147,7 +147,7 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		string text = string.Empty;
 		if (m_crystal != null)
 		{
-			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024TFe();
+			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
 			if (configDataSBSectHuanShouCrystalInfo != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSBSectHuanShouCrystalInfo.ID);
@@ -162,19 +162,19 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 
 	private void RefreshLevel()
 	{
-		int num = ((m_crystal != null) ? m_crystal._0024UFe() : 0);
+		int num = ((m_crystal != null) ? m_crystal._0024Gme() : 0);
 		m_levelTxt.text = num.ToString();
 	}
 
 	private void RefreshStage()
 	{
-		int num = ((m_crystal == null) ? 1 : (m_crystal._0024vFe() + 1));
+		int num = ((m_crystal == null) ? 1 : (m_crystal._0024hme() + 1));
 		m_stageNumStateCtrl.SetToUIStateExtra(num.ToString());
 	}
 
 	private void RefreshResetTag()
 	{
-		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024xFe());
+		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024jme());
 	}
 
 	private void RefreshPlate()
@@ -231,7 +231,7 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 	{
 		if (_1 >= 0)
 		{
-			foreach (SBSectHuanShouCrystalPlanInfo item in GameStaticVar.gamePlayer._0024wXD())
+			foreach (SBSectHuanShouCrystalPlanInfo item in GameStaticVar.gamePlayer._0024ude())
 			{
 				if (item != null && item.PlanIdx == _1)
 				{
@@ -248,6 +248,6 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		{
 			return -1;
 		}
-		return m_plate.SlotCrystalIdList.IndexOf(_1._0024uFe());
+		return m_plate.SlotCrystalIdList.IndexOf(_1._0024gme());
 	}
 }

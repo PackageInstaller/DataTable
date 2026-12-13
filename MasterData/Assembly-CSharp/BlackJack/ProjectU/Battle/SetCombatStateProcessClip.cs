@@ -47,7 +47,7 @@ public class SetCombatStateProcessClip : ProcessClip
 				sceneActor.SceneActorMaterialHandle.IsSwitch2Combat = m_switch2CombatState;
 			}
 		}
-		Singleton<EventManager>.Instance._0024sNb<BattleActorInfo>(EventID.BattleFocusActor, null);
+		Singleton<EventManager>.Instance._0024VNb<BattleActorInfo>(EventID.BattleFocusActor, null);
 		End();
 	}
 }

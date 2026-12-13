@@ -141,7 +141,7 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_roundInfo = GameStaticVar.gamePlayer._0024ebD();
+			m_roundInfo = GameStaticVar.gamePlayer._0024CgD();
 			List<AbyssChallengePosEffectInfo> secondPosEffects = m_roundInfo.SecondPosEffects;
 			if (m_selectIndex >= secondPosEffects.Count)
 			{
@@ -153,12 +153,12 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 			List<AbyssChallengePosEffectInfo> secondPosEffects2 = m_roundInfo.SecondPosEffects;
 			m_posInfo = secondPosEffects2.GetValueSafely(m_selectIndex);
 			m_charId.Clear();
-			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 			{
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024QeC());
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024MIC());
 				if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, false))
 				{
-					m_charId.Add(item._0024QeC());
+					m_charId.Add(item._0024MIC());
 				}
 			}
 			m_charId.Sort(SortCharId);
@@ -179,16 +179,16 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		List<CharAssistUint> list2 = new List<CharAssistUint>(list.Count);
 		foreach (int secondFormationCharId2 in m_roundInfo.SecondFormationCharIds)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(secondFormationCharId2);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(secondFormationCharId2);
 			if (staticActor == null)
 			{
 				continue;
 			}
-			foreach (int item2 in staticActor._0024ZfC())
+			foreach (int item2 in staticActor._0024wJC())
 			{
 				list2.Clear();
 				list2.AddRange(list);
-				if (BattleAssistHelper._0024wDb(item2, list2, out var _))
+				if (BattleAssistHelper._0024XDb(item2, list2, out var _))
 				{
 					if (!m_activeAssistList.Contains(item2))
 					{
@@ -207,21 +207,21 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 	{
 		int num = 0;
 		int num2 = 0;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-		IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024ahD(_1);
-		if (staticActor._0024ibC() == m_posInfo.Career)
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024qmD(_1);
+		if (staticActor._0024eFC() == m_posInfo.Career)
 		{
 			num += 2;
 		}
-		if (staticActor._0024gbC() == m_posInfo.Sign)
+		if (staticActor._0024cFC() == m_posInfo.Sign)
 		{
 			num++;
 		}
-		if (staticActor2._0024ibC() == m_posInfo.Career)
+		if (staticActor2._0024eFC() == m_posInfo.Career)
 		{
 			num2 += 2;
 		}
-		if (staticActor2._0024gbC() == m_posInfo.Sign)
+		if (staticActor2._0024cFC() == m_posInfo.Sign)
 		{
 			num2++;
 		}
@@ -229,9 +229,9 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		{
 			return num2 - num;
 		}
-		if (staticActor._0024GfC() != staticActor2._0024GfC())
+		if (staticActor._0024dJC() != staticActor2._0024dJC())
 		{
-			return staticActor2._0024GfC() - staticActor._0024GfC();
+			return staticActor2._0024dJC() - staticActor._0024dJC();
 		}
 		return _1 - _1;
 	}
@@ -324,9 +324,9 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 
 	private void CheckSceneActorEquipAndWeaponStone(int _1)
 	{
-		if (GameStaticVar.gamePlayer._0024QMD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, _1) is StaticActor staticActor)
+		if (GameStaticVar.gamePlayer._0024GsD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, _1) is StaticActor staticActor)
 		{
-			GodDemonUIUtil.ShowFormationTips(staticActor, m_roundInfo.SecondFormationCharIds, (int num) => GameStaticVar.gamePlayer._0024QMD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, num) as StaticActor);
+			GodDemonUIUtil.ShowFormationTips(staticActor, m_roundInfo.SecondFormationCharIds, (int num) => GameStaticVar.gamePlayer._0024GsD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, num) as StaticActor);
 		}
 	}
 

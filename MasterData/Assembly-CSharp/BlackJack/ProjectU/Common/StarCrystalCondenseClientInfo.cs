@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class StarCrystalCondenseClientInfo
 {
 	[CompilerGenerated]
-	private int _0024WCA;
+	private int _0024ZCA;
 
 	[CompilerGenerated]
-	private int _0024xCA;
+	private int _0024adA;
 
 	[CompilerGenerated]
-	private int _0024XCA;
+	private int _0024AdA;
 
 	[CompilerGenerated]
-	private int _0024yCA;
+	private int _0024bdA;
 
 	public int RawStarCrystalId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024WCA;
+			return _0024ZCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WCA = value;
+			_0024ZCA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class StarCrystalCondenseClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xCA;
+			return _0024adA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xCA = value;
+			_0024adA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class StarCrystalCondenseClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XCA;
+			return _0024AdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XCA = value;
+			_0024AdA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class StarCrystalCondenseClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yCA;
+			return _0024bdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yCA = value;
+			_0024bdA = value;
 		}
 	}
 

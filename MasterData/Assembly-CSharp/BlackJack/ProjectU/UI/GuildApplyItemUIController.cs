@@ -60,7 +60,7 @@ public class GuildApplyItemUIController : ScrollItemBaseUIController
 			m_level.text = memeberInfo.Level.ToString();
 			m_name.text = memeberInfo.Name;
 			TimeSpan timeSpan = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now) - memeberInfo.LogoutTime;
-			m_offlineText.text = (memeberInfo.Online ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(timeSpan));
+			m_offlineText.text = (memeberInfo.Online ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(timeSpan));
 		}
 	}
 

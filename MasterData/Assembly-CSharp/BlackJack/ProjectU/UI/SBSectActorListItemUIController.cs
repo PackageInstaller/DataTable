@@ -67,8 +67,8 @@ public class SBSectActorListItemUIController : ScrollItemBaseUIController, IBegi
 			return;
 		}
 		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Grey", false, false);
-		m_rarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(Actor._0024IbC()), false, false);
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = (Actor._0024TGd() ? Actor._0024RGd() : null);
+		m_rarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(Actor._0024EFC()), false, false);
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = (Actor._0024wld() ? Actor._0024uld() : null);
 		if (configDataDivineWeaponInfo == null || configDataDivineWeaponInfo.IsFake)
 		{
 			m_godWeaponStateCtrl.SetActiveSafely(_1: false);
@@ -76,14 +76,14 @@ public class SBSectActorListItemUIController : ScrollItemBaseUIController, IBegi
 		else
 		{
 			m_godWeaponStateCtrl.SetActiveSafely(_1: true);
-			m_godWeaponStateCtrl.SetToUIStateExtra((Actor._0024FJC() > 0) ? "Light" : "Gray", true, false);
+			m_godWeaponStateCtrl.SetToUIStateExtra((Actor._0024coC() > 0) ? "Light" : "Gray", true, false);
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024QeC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024MIC());
 		if (configDataCharacterInfo != null)
 		{
-			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024FbC());
-			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(Actor._0024ReC()));
-			m_levelTxt.text = Actor._0024fbC().ToString();
+			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024BFC());
+			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(Actor._0024NIC()));
+			m_levelTxt.text = Actor._0024bFC().ToString();
 			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign, configDataCharacterInfo.ID));
 			CharacterUIUtility.ShowSign(configDataCharacterInfo.ActorSign, m_propertyStateCtrl);
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
@@ -101,8 +101,8 @@ public class SBSectActorListItemUIController : ScrollItemBaseUIController, IBegi
 		m_stateCtrl.SetToUIStateExtra((!_1) ? "Normal" : "Grey", false, false);
 		if (Actor != null)
 		{
-			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024FbC());
-			CharacterUIUtility.ShowSign(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024QeC()).ActorSign, m_propertyStateCtrl);
+			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024BFC());
+			CharacterUIUtility.ShowSign(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024MIC()).ActorSign, m_propertyStateCtrl);
 		}
 	}
 

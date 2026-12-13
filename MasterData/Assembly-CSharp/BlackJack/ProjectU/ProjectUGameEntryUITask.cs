@@ -78,7 +78,7 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 	{
 		m_projectUGameEntryLoc = new ProjectUGameEntryLoc(GameManager.Instance.CurrLocalization);
 		m_projectUGameEntryLoc.ReadGameEntryLang();
-		Singleton<ProjectUGameStateMachine>.Instance._0024COb(ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY);
+		Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY);
 		return base.OnStart(_1, _1);
 	}
 
@@ -262,7 +262,7 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 			m_mainCtrl.SetMsg("OnLoadConfigDataEnd fail");
 		}
 		m_mainCtrl.SetProcessBar(_1: true, 0.9f);
-		Singleton<Loader>.Instance._0024Lg("Assets/GameProject/RuntimeAssets/BTTree_ABS/", "bttree_abs.b");
+		Singleton<Loader>.Instance._0024mg("Assets/GameProject/RuntimeAssets/BTTree_ABS/", "bttree_abs.b");
 		Debug.Log($"behaviac totalsignature={AgentMeta.TotalSignature}");
 		Singleton<QualityManager>.CreateInstance();
 		GC.Collect();

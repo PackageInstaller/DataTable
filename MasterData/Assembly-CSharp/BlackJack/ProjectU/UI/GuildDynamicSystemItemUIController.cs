@@ -19,7 +19,7 @@ public class GuildDynamicSystemItemUIController : GuildDynamicItemBaseUIControll
 		if (_1 is MomentOfSystemLog momentOfSystemLog)
 		{
 			UpdateSystemTimeTxt();
-			m_dialogText.text = momentOfSystemLog.LogInfo._0024fIb();
+			m_dialogText.text = momentOfSystemLog.LogInfo._0024HIb();
 		}
 	}
 }

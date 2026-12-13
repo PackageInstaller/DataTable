@@ -518,7 +518,7 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDialogueInfo()

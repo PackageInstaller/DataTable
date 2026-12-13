@@ -38,7 +38,7 @@ public class SoulAbyssRankNewHardUITask(string _1) : SoulAbyssRankUITask(_1)
 
 	public static void StartNewHardUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
 	{
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 		if (SoulAbyssNewHardUtil.IsFuncOpen(_1: true) && abyssChallengeRoundInfo != null)
 		{
 			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulAbyssRankNewHardUITask).Name);
@@ -55,14 +55,14 @@ public class SoulAbyssRankNewHardUITask(string _1) : SoulAbyssRankUITask(_1)
 			m_rankKeyList.Clear();
 			m_rankInfoDic.Clear();
 			m_rankKeyToSceneIdDic.Clear();
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 			if (abyssChallengeRoundInfo != null && SoulAbyssNewHardUtil.IsFuncOpen() && abyssChallengeRoundInfo != null)
 			{
 				m_rankKeyList.Add(abyssChallengeRoundInfo.RankTypeP1);
 				m_rankInfoDic.set_Item(abyssChallengeRoundInfo.RankTypeP1, new List<RankingListType> { RankingListType.RankingListType_AbysslChallengeNewHard });
 				m_rankKeyToSceneIdDic.set_Item(abyssChallengeRoundInfo.RankTypeP1, abyssChallengeRoundInfo.SecondBattleSceneId);
 			}
-			Dictionary<int, int> dictionary = GameStaticVar.gamePlayer._0024Lod();
+			Dictionary<int, int> dictionary = GameStaticVar.gamePlayer._0024PSd();
 			if (dictionary != null)
 			{
 				foreach (ConfigDataAbysslChallengeBattleSceneInfo value in ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeBattleSceneInfo().Values)
@@ -86,8 +86,8 @@ public class SoulAbyssRankNewHardUITask(string _1) : SoulAbyssRankUITask(_1)
 				m_rankingListType = m_rankInfoDic.get_Item(m_levelId).get_Item(0);
 			}
 		}
-		string text = RankingListHelper._0024vkb(m_rankingListType, m_levelId);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(m_rankingListType, m_levelId);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 	}
 
 	protected override void UpdateView()

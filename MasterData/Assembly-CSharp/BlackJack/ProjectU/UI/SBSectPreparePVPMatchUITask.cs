@@ -130,7 +130,7 @@ public sealed class SBSectPreparePVPMatchUITask(string _1) : UITask(typeof(SBSec
 
 	private void OnMatchBtnClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024tyD(out var , out var _))
+		if (!GameStaticVar.gamePlayer._0024rDe(out var , out var _))
 		{
 			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			StartUpdatePipeLine(CurrentIntent);

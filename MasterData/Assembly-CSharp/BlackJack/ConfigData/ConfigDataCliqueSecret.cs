@@ -91,7 +91,7 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TagStrKey
@@ -106,7 +106,7 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 		}
 	}
 
-	public string Tag => ConfigDataUtils._0024kGb(TagStrKey);
+	public string Tag => ConfigDataUtils._0024MGb(TagStrKey);
 
 	[DebuggerNonUserCode]
 	public string WordsStrKey
@@ -121,7 +121,7 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024kGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueSecret()

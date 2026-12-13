@@ -28,7 +28,7 @@ public class CampDiaryShowRewardUIItemController : UIControllerBase
 
 	public void UpdateView(ConfigDataPlayerCampLevelInfo _1)
 	{
-		string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampDiaryTip5), _1.ID);
+		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiaryTip5), _1.ID);
 		m_rewardTitleText.text = text;
 		List<BagItem> _2 = new List<BagItem>();
 		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.Reward, out _2);
@@ -39,7 +39,7 @@ public class CampDiaryShowRewardUIItemController : UIControllerBase
 			commonItemIconUIController.SetItemInfo(_2.get_Item(i));
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
-		int num = m_playerContext.GamePlayer._0024VgD();
+		int num = m_playerContext.GamePlayer._0024ulD();
 		m_receivedState.SetToUIStateExtra((num > _1.ID) ? "Received" : "Normal");
 	}
 

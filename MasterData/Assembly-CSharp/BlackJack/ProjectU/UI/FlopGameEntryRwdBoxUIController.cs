@@ -37,8 +37,8 @@ public class FlopGameEntryRwdBoxUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_numText.text = m_rewardRuleInfo.MinScore.ToString();
-		bool flag = GameStaticVar.gamePlayer._0024nWD() >= m_rewardRuleInfo.MinScore;
-		bool flag2 = GameStaticVar.gamePlayer._0024Gyd().Contains(m_rewardRuleInfo.ID);
+		bool flag = GameStaticVar.gamePlayer._0024Ece() >= m_rewardRuleInfo.MinScore;
+		bool flag2 = GameStaticVar.gamePlayer._0024QCD().Contains(m_rewardRuleInfo.ID);
 		bool flag3 = flag && !flag2;
 		if (m_stateCtrl != null)
 		{

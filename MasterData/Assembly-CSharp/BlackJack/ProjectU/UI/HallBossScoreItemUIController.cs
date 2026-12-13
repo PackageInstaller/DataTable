@@ -64,7 +64,7 @@ public class HallBossScoreItemUIController : UIControllerBase
 	{
 		m_achieveObj.SetActiveSafely(_1 <= _1);
 		UIUtility.SetRareImg(m_rarityImage, _1);
-		m_scoreText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulAbyssDamageUnit), _1 / 10000);
+		m_scoreText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit), _1 / 10000);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(_1, list);
 		for (int i = 0; i < m_rewardItemList.Count; i++)

@@ -46,7 +46,7 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 
 	public static bool IsReviewOpen(bool _1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SouShenReveiw, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenReveiw, out var _))
 		{
 			if (_1)
 			{
@@ -148,7 +148,7 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 		m_allLevelList.Clear();
 		foreach (ConfigDataSouShenExploreEventInfo value in ConfigDataLoader.Instance.GetAllConfigDataSouShenExploreEventInfo().Values)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024OzD(value.ID);
+			bool flag = GameStaticVar.gamePlayer._0024MEe(value.ID);
 			if (value.IsMaster)
 			{
 				m_allLevelList.Add(value.ID);
@@ -210,10 +210,10 @@ public class SouShenReviewUITask(string _1) : UITask(typeof(SouShenReviewUITask)
 				int num2 = 0;
 				int _4 = 0;
 				int _5 = 0;
-				GameStaticVar.gamePlayer._0024PzD(_1, out _2, out _3, out _4, out _5);
-				GameStaticVar.gamePlayer._0024Hfd(_2, _3, num, _1, num2, _4, _5);
+				GameStaticVar.gamePlayer._0024NEe(_1, out _2, out _3, out _4, out _5);
+				GameStaticVar.gamePlayer._0024JJd(_2, _3, num, _1, num2, _4, _5);
 				Random random = new Random();
-				GameStaticVar.gamePlayer._0024Ifd(random.Next());
+				GameStaticVar.gamePlayer._0024KJd(random.Next());
 				BattleStaticVar.SetReviewBattle();
 				BattleCardGameHelper.StartSouShenBattleHappening(_2, _3, configDataDialogueInfo);
 			}

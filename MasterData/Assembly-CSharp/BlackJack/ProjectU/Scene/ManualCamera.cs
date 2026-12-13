@@ -178,8 +178,8 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 			m_minProtectRange = new Vector2(0.25f / MainCamera.aspect, 0.25f);
 			m_maxProtectRange = new Vector2(1f - 0.25f / MainCamera.aspect, 0.75f);
 		}
-		Singleton<EventManager>.Instance._0024NNb<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
-		Singleton<EventManager>.Instance._0024NNb<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
+		Singleton<EventManager>.Instance._0024rNb<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
+		Singleton<EventManager>.Instance._0024rNb<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
 	}
 
 	public override void Enable()
@@ -214,8 +214,8 @@ public abstract class ManualCamera(GameObject _1) : SingleCamera(_1)
 			}
 			m_clickLocksContainer.Clear();
 		}
-		Singleton<EventManager>.Instance._0024qNb<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
-		Singleton<EventManager>.Instance._0024qNb<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
+		Singleton<EventManager>.Instance._0024TNb<TouchLockType, bool>(EventID.TouchClickLockEvent, ProcessLock4TouchClick);
+		Singleton<EventManager>.Instance._0024TNb<TouchLockType, bool>(EventID.TouchMoveLockEvent, ProcessLock4TouchMove);
 		m_cameraFollowMode = CameraFollowMode.Default;
 		m_followActor = null;
 	}

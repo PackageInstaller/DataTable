@@ -17,18 +17,18 @@ public class BattleResultRelicBattle : BattleResultLocal
 	protected override void OnInit()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		m_entryId = gamePlayer._0024VUd();
-		m_levelId = gamePlayer._0024wUd();
+		m_entryId = gamePlayer._0024FZd();
+		m_levelId = gamePlayer._0024gZd();
 	}
 
 	protected override void OnStartResult()
 	{
-		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle is Battle4Relic battle4Relic && battle4Relic._0024zAd(out var , out var _2))
+		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle is Battle4Relic battle4Relic && battle4Relic._0024bFd(out var , out var _2))
 		{
 			RelicBattleEntryInfo entryIInfo = RelicBattleMainUtil.GetEntryIInfo(m_entryId);
 			ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(m_levelId);
-			m_collection.SetIntParam("relicTotalNew", (entryIInfo == null ||  > entryIInfo._0024gKb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
-			m_collection.SetIntParam("relicMaxNew", (entryIInfo == null || _2 > entryIInfo._0024GKb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
+			m_collection.SetIntParam("relicTotalNew", (entryIInfo == null ||  > entryIInfo._0024JKb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
+			m_collection.SetIntParam("relicMaxNew", (entryIInfo == null || _2 > entryIInfo._0024kKb(configDataRelicBattleLevelInfo.Difficulty)) ? 1 : 0);
 			m_collection.SetIntParam("relicTotalDamage", );
 			m_collection.SetIntParam("relicMaxDamage", _2);
 		}

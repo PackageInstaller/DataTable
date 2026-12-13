@@ -7,9 +7,9 @@ public class ActorBufUpdateTargetCollectorRange(int _1, ConfigDataActorBufInfo _
 {
 	private readonly Dictionary<ActorBufActiveCondBase, int> _0024Qj = new Dictionary<ActorBufActiveCondBase, int>();
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
+		base._0024HkC();
 		for (int i = 0; i < m_confInfo.FuncParams.Count; i += 2)
 		{
 			int num = m_confInfo.FuncParams.get_Item(i);
@@ -23,7 +23,7 @@ public class ActorBufUpdateTargetCollectorRange(int _1, ConfigDataActorBufInfo _
 		}
 	}
 
-	public int _0024XiC()
+	public int _0024uMC()
 	{
 		foreach (KeyValuePair<ActorBufActiveCondBase, int> item in _0024Qj)
 		{

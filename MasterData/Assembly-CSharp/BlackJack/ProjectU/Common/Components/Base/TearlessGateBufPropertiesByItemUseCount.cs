@@ -10,30 +10,30 @@ public class TearlessGateBufPropertiesByItemUseCount : TearlessGateBufProperties
 	{
 	}
 
-	protected override bool _0024TIe(PropertiesId _1, out int _1)
+	protected override bool _0024Fpe(PropertiesId _1, out int _1)
 	{
 		_1 = 0;
-		if (_0024dje() != _1)
+		if (_0024ppe() != _1)
 		{
 			return false;
 		}
-		int num = Math.Min(_0024Rkc(), Config.P4);
+		int num = Math.Min(_0024rMc(), Config.P4);
 		_1 = num * Config.P3;
 		return true;
 	}
 
-	protected override PropertiesId _0024dje()
+	protected override PropertiesId _0024ppe()
 	{
 		return (PropertiesId)Config.P2;
 	}
 
-	private int _0024Rkc()
+	private int _0024rMc()
 	{
-		int num = m_env._0024QHe();
+		int num = m_env._0024Coe();
 		if (num == 0)
 		{
 			return 0;
 		}
-		return m_env._0024vHe(TearlessGateStatType.UseItem, num);
+		return m_env._0024hoe(TearlessGateStatType.UseItem, num);
 	}
 }

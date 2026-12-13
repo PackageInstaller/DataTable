@@ -8,21 +8,21 @@ public abstract class StaticActorPoolBase : IStaticActorPool
 {
 	protected List<IStaticActor> m_staticActors = new List<IStaticActor>();
 
-	public virtual IEnumerable<IStaticActor> _0024Lld()
+	public virtual IEnumerable<IStaticActor> _0024OPd()
 	{
 		return m_staticActors;
 	}
 
-	public bool _0024Nld(int _1)
+	public bool _0024QPd(int _1)
 	{
-		return _0024old(_1) != null;
+		return _0024rPd(_1) != null;
 	}
 
-	public IStaticActor _0024old(int _1)
+	public IStaticActor _0024rPd(int _1)
 	{
-		foreach (IStaticActor item in _0024Lld())
+		foreach (IStaticActor item in _0024OPd())
 		{
-			if (item._0024QeC() == _1)
+			if (item._0024MIC() == _1)
 			{
 				return item;
 			}
@@ -30,23 +30,23 @@ public abstract class StaticActorPoolBase : IStaticActorPool
 		return null;
 	}
 
-	protected void _0024bRb(IStaticActor _1)
+	protected void _0024eRb(IStaticActor _1)
 	{
-		if (_1 != null && !_0024Nld(_1._0024QeC()))
+		if (_1 != null && !_0024QPd(_1._0024MIC()))
 		{
 			m_staticActors.Add(_1);
 		}
 	}
 
-	public virtual bool _0024nld(out EquipSeparatorType _1)
+	public virtual bool _0024qPd(out EquipSeparatorType _1)
 	{
 		_1 = EquipSeparatorType.EquipSeparatorType_PeakArenaPVP;
 		return false;
 	}
 
-	public abstract bool _0024mld(StaticActorPoolType _1);
+	public abstract bool _0024pPd(StaticActorPoolType _1);
 
-	public virtual IStaticActor _0024Mld(int _1)
+	public virtual IStaticActor _0024PPd(int _1)
 	{
 		return null;
 	}

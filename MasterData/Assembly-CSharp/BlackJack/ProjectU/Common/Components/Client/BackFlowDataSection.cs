@@ -10,7 +10,7 @@ public sealed class BackFlowDataSection : BackFlowDataSectionBase, IClientDataSe
 	{
 		ClearInitedData();
 		BackFlowDataSectionNtf backFlowDataSectionNtf = _1 as BackFlowDataSectionNtf;
-		_0024jcb((ushort)backFlowDataSectionNtf.Version, (ushort)backFlowDataSectionNtf.Version);
-		m_headlinesInfo = PBTransformer._0024LVb(backFlowDataSectionNtf.HeadlinesInfo);
+		_0024Kcb((ushort)backFlowDataSectionNtf.Version, (ushort)backFlowDataSectionNtf.Version);
+		m_headlinesInfo = PBTransformer._0024qVb(backFlowDataSectionNtf.HeadlinesInfo);
 	}
 }

@@ -21,7 +21,7 @@ public class CaveRaidLeftTimeUIController : MonoBehaviour
 
 	private void Update()
 	{
-		TimeSpan timeSpan = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024RtD() - GameStaticVar.playerContext.GetCurrServerTime();
+		TimeSpan timeSpan = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024jYD() - GameStaticVar.playerContext.GetCurrServerTime();
 		int num = (int)timeSpan.TotalSeconds;
 		if (m_leftSec != num)
 		{

@@ -9,8 +9,8 @@ public class ActorBufActiveCondShieldEffective : ActorBufActiveCondBase
 	{
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		return _1._0024al()._0024BfC() > 0;
+		return _1._0024al()._0024XjC() > 0;
 	}
 }

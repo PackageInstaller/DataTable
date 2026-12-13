@@ -297,15 +297,15 @@ public class FlopGameEntryUIController : UIControllerBase
 
 	private void UpdateBottomUI(int _1)
 	{
-		m_numText.text = GameStaticVar.gamePlayer._0024nWD().ToString();
-		int num = GameStaticVar.gamePlayer._0024hyd();
-		TearlessGateHelper._0024AMb(_1, num);
+		m_numText.text = GameStaticVar.gamePlayer._0024Ece().ToString();
+		int num = GameStaticVar.gamePlayer._0024rCD();
+		TearlessGateHelper._0024eMb(_1, num);
 		m_energy.SetActiveSafely(_1: false);
 		m_qianJiXiaCtrl.SetToUIStateExtra((_1 == 1) ? "1.0" : "2.0", false, false);
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024fyd();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
 		if (tearlessGateGameInfo == null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024IWD(_1, new List<int>(), out var _);
+			bool flag = GameStaticVar.gamePlayer._0024ace(_1, new List<int>(), out var _);
 			if (_1 == 1)
 			{
 				m_battleCtrl.SetToUIStateExtra(flag ? "Blue" : "BlueGray", false, false);
@@ -334,7 +334,7 @@ public class FlopGameEntryUIController : UIControllerBase
 		List<int> list = new List<int>(1);
 		if (m_curConfId == 1)
 		{
-			list.Add(ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_TearlessGateTalentMaterial));
+			list.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateTalentMaterial));
 		}
 		m_itemCtrl.RefreshItems(list);
 	}

@@ -19,39 +19,39 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleHelper
 {
-	private static readonly List<int> _0024eab = new List<int> { 14, 30, 27, 80, 98, 100 };
+	private static readonly List<int> _0024ZBb = new List<int> { 14, 30, 27, 80, 98, 100 };
 
-	public static IEnumerable<int> otherProcessTypeIter => _0024eab;
+	public static IEnumerable<int> otherProcessTypeIter => _0024ZBb;
 
-	public static bool _0024Pub(this BattleTeamBase _1)
+	public static bool _0024uub(this BattleTeamBase _1)
 	{
 		if (_1 is BattleTeamPlayer battleTeamPlayer)
 		{
-			return battleTeamPlayer._0024NIA();
+			return battleTeamPlayer._0024JIA();
 		}
 		return true;
 	}
 
-	public static bool _0024qub(this BattleTeamBase _1)
+	public static bool _0024Uub(this BattleTeamBase _1)
 	{
-		if (TeamUtility.IsFriendTeamType(_1._0024kHA()))
+		if (TeamUtility.IsFriendTeamType(_1._0024hHA()))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool _0024Qub(this ActorSkillBase _1)
+	public static bool _0024vub(this ActorSkillBase _1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024AoC()).GridSelectFormType == SkillFormType.SkillFormType_SingleGridOrSelf;
+		return ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC()).GridSelectFormType == SkillFormType.SkillFormType_SingleGridOrSelf;
 	}
 
-	public static bool _0024rub(this ConfigDataBattleSceneInfo _1)
+	public static bool _0024Vub(this ConfigDataBattleSceneInfo _1)
 	{
 		return _1?.AllProbablySceneActionInfos.Exists((ConfigDataBattleSceneActionInfo configDataBattleSceneActionInfo) => configDataBattleSceneActionInfo.ActionType == BattleSceneActionType.BattleSceneActionType_CloseLoadingUI) ?? false;
 	}
 
-	public static IEnumerable<int> _0024Rub(this ConfigDataBattleSceneInfo _1)
+	public static IEnumerable<int> _0024wub(this ConfigDataBattleSceneInfo _1)
 	{
 		HashSet<int> hashSet = new HashSet<int>();
 		if (_1.PreBattleSceneId != 0)
@@ -59,7 +59,7 @@ public static class BattleHelper
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.PreBattleSceneId);
 			if (configDataBattleSceneInfo != null)
 			{
-				foreach (int item2 in configDataBattleSceneInfo._0024Rub())
+				foreach (int item2 in configDataBattleSceneInfo._0024wub())
 				{
 					hashSet.Add(item2);
 				}
@@ -93,7 +93,7 @@ public static class BattleHelper
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.PostBattleSceneId);
 			if (configDataBattleSceneInfo2 != null)
 			{
-				foreach (int item4 in configDataBattleSceneInfo2._0024Rub())
+				foreach (int item4 in configDataBattleSceneInfo2._0024wub())
 				{
 					hashSet.Add(item4);
 				}
@@ -102,7 +102,7 @@ public static class BattleHelper
 		return hashSet;
 	}
 
-	public static bool _0024sub(int _1)
+	public static bool _0024Wub(int _1)
 	{
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
 		if (configDataActorBufInfo == null || configDataActorBufInfo.SkillPipeline)
@@ -116,19 +116,19 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static ProcessClip _0024Sub(SceneActorBase _1, int _1)
+	public static ProcessClip _0024xub(SceneActorBase _1, int _1)
 	{
 		if (_1 == null)
 		{
 			return null;
 		}
-		if (!_0024sub(_1))
+		if (!_0024Wub(_1))
 		{
 			return null;
 		}
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
 		ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(configDataActorBufInfo.TriggerBehaviorId);
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024Jub(configDataDramaBehavior.Animation);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub(configDataDramaBehavior.Animation);
 		if (dramaSequenceAnimationWrap == null && !string.IsNullOrEmpty(configDataDramaBehavior.Path))
 		{
 			GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(configDataDramaBehavior.Path);
@@ -173,12 +173,12 @@ public static class BattleHelper
 		return WaitDramaTimelineProcessClip.Create(dramaTimeline);
 	}
 
-	public static DramaTimeline _0024tub(SceneActorBase _1, string _1, IList<int> _1, bool _1, ProcessType _1)
+	public static DramaTimeline _0024Xub(SceneActorBase _1, string _1, IList<int> _1, bool _1, ProcessType _1)
 	{
-		return _0024Tub(_1, _1, _1, _1, EAnnounceType.None, 0, 0, _1: false, _1, null);
+		return _0024yub(_1, _1, _1, _1, EAnnounceType.None, 0, 0, _1: false, _1, null);
 	}
 
-	public static DramaTimeline _0024Tub(SceneActorBase _1, string _1, IList<int> _1, bool _1, EAnnounceType _1, int _1, int _1, bool _1, ProcessType _1, Action _1)
+	public static DramaTimeline _0024yub(SceneActorBase _1, string _1, IList<int> _1, bool _1, EAnnounceType _1, int _1, int _1, bool _1, ProcessType _1, Action _1)
 	{
 		DramaTimeline dramaTimeline = MonoSingleton<DramaManager>.Instance.CreateDramaTimeline();
 		if (!string.IsNullOrEmpty(_1))
@@ -255,7 +255,7 @@ public static class BattleHelper
 		return dramaTimeline;
 	}
 
-	public static ProcessType _0024uub(NormalActDelayContainer.ActType _1)
+	public static ProcessType _0024Yub(NormalActDelayContainer.ActType _1)
 	{
 		return _1 switch
 		{
@@ -269,37 +269,37 @@ public static class BattleHelper
 		};
 	}
 
-	public static int _0024Uub(ConfigDataCharacterShowInfo _1, ConfigDataSkillInfo _1, ProcessType _1, ActionProcessAttackBase _1 = null)
+	public static int _0024zub(ConfigDataCharacterShowInfo _1, ConfigDataSkillInfo _1, ProcessType _1, ActionProcessAttackBase _1 = null)
 	{
 		if (_1 == null || _1 == null)
 		{
 			return -1;
 		}
-		ConfigDataSkillInfo configDataSkillInfo = _0024vub(_1, _1.OwnerCharId);
+		ConfigDataSkillInfo configDataSkillInfo = _0024Zub(_1, _1.OwnerCharId);
 		switch (_1)
 		{
 		case ProcessType.ProcessType_NormalAttack:
 		case ProcessType.ProcessType_NormalAttackFast:
-			return _0024Vub(configDataSkillInfo.NormalAttackBehaviorIds, _1);
+			return _0024aUb(configDataSkillInfo.NormalAttackBehaviorIds, _1);
 		case ProcessType.ProcessType_NormalFightBack:
-			return _0024Vub(configDataSkillInfo.FightBackBehaviorIds, _1);
+			return _0024aUb(configDataSkillInfo.FightBackBehaviorIds, _1);
 		case ProcessType.ProcessType_NormalDoubleHit:
 		case ProcessType.ProcessType_NormalChasingStrikeFast:
-			return _0024Vub(configDataSkillInfo.DoubleHitBehaviorIds, _1);
+			return _0024aUb(configDataSkillInfo.DoubleHitBehaviorIds, _1);
 		case ProcessType.ProcessType_NormalChasingStrike:
-			return _0024Vub(configDataSkillInfo.ChasingStrikeBehaviorIds, _1);
+			return _0024aUb(configDataSkillInfo.ChasingStrikeBehaviorIds, _1);
 		case ProcessType.ProcessType_CastSkill:
-			return _0024Vub(configDataSkillInfo.CastSkillBehaviorIds, _1);
+			return _0024aUb(configDataSkillInfo.CastSkillBehaviorIds, _1);
 		case ProcessType.ProcessType_CooperateAttack:
 		{
 			if (_1 is ActionProcessCooperateProcess { m_processSkillId: not 0 } actionProcessCooperateProcess)
 			{
-				return _0024Vub(ConfigDataLoader.Instance.GetConfigDataCooperateAttackPerformance(actionProcessCooperateProcess.m_processSkillId).DramaBehviorIds, null);
+				return _0024aUb(ConfigDataLoader.Instance.GetConfigDataCooperateAttackPerformance(actionProcessCooperateProcess.m_processSkillId).DramaBehviorIds, null);
 			}
 			ConfigDataCooperateAttackPerformance configDataCooperateAttackPerformance = ConfigDataLoader.Instance.GetConfigDataCooperateAttackPerformance(_1.ID);
 			if (configDataCooperateAttackPerformance != null)
 			{
-				return _0024Vub(configDataCooperateAttackPerformance.DramaBehviorIds, _1);
+				return _0024aUb(configDataCooperateAttackPerformance.DramaBehviorIds, _1);
 			}
 			break;
 		}
@@ -307,7 +307,7 @@ public static class BattleHelper
 		return -1;
 	}
 
-	public static ConfigDataSkillInfo _0024vub(ConfigDataSkillInfo _1, int _1)
+	public static ConfigDataSkillInfo _0024Zub(ConfigDataSkillInfo _1, int _1)
 	{
 		if (!ConfigDataLoader.Instance.IsSouShenWeaponSkill(_1.ID))
 		{
@@ -325,7 +325,7 @@ public static class BattleHelper
 		return _1;
 	}
 
-	private static int _0024Vub(List<int> _1, ConfigDataCharacterShowInfo _1)
+	private static int _0024aUb(List<int> _1, ConfigDataCharacterShowInfo _1)
 	{
 		if (_1 != null)
 		{
@@ -345,7 +345,7 @@ public static class BattleHelper
 		return -1;
 	}
 
-	public static void _0024wub(DramaPlayEfx _1, int _1)
+	public static void _0024AUb(DramaPlayEfx _1, int _1)
 	{
 		if (_1 < 0)
 		{
@@ -357,19 +357,19 @@ public static class BattleHelper
 		}
 	}
 
-	public static int _0024Wub(this ActorSkillBase _1)
+	public static int _0024bUb(this ActorSkillBase _1)
 	{
-		return (int)(long)_1._0024ndA() / 10;
+		return (int)(long)_1._0024KdA() / 10;
 	}
 
-	public static int _0024xub(this IStaticActor _1)
+	public static int _0024BUb(this IStaticActor _1)
 	{
-		return (int)(long)_1._0024ZAC() / 10;
+		return (int)(long)_1._0024VfC() / 10;
 	}
 
-	public static void _0024Xub(ActionProcessSummon _1, int _1, bool _1, Action _1, bool _1 = false)
+	public static void _0024cUb(ActionProcessSummon _1, int _1, bool _1, Action _1, bool _1 = false)
 	{
-		if (_1 && (!(_1.m_actor is BattleActorFacilitie) || BattleSceneActorManager.Instance.GetSceneActor(_1.m_actor._0024EbC()) != null))
+		if (_1 && (!(_1.m_actor is BattleActorFacilitie) || BattleSceneActorManager.Instance.GetSceneActor(_1.m_actor._0024AFC()) != null))
 		{
 			return;
 		}
@@ -381,17 +381,17 @@ public static class BattleHelper
 			}
 			return;
 		}
-		int actorId = _1.m_actor._0024EbC();
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor((_1.m_owner != null) ? _1.m_owner._0024EbC() : 0);
+		int actorId = _1.m_actor._0024AFC();
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor((_1.m_owner != null) ? _1.m_owner._0024AFC() : 0);
 		int num = 0;
 		if (actor != null)
 		{
-			num = _0024kUb(_1.m_actor._0024UbC(), actor.CharacterShowId);
+			num = _0024OUb(_1.m_actor._0024QFC(), actor.CharacterShowId);
 		}
 		BattleActorInfo battleActorInfo = BattleActorInfoManager.Instance.UpdateBattleActorInfo((BattleActorChar)_1.m_actor, num);
 		if (battleActorInfo == null)
 		{
-			Debug.LogError("初始化ActorInfo失败， ActorId: " + _1.m_actor._0024EbC());
+			Debug.LogError("初始化ActorInfo失败， ActorId: " + _1.m_actor._0024AFC());
 			_1();
 			return;
 		}
@@ -402,16 +402,16 @@ public static class BattleHelper
 		}
 		else if (_1.m_faced.HasValue)
 		{
-			Grid2D grid2D = Grid2D._0024dfb(_1.m_faced.Value, battleActorInfo.RawLocation);
+			Grid2D grid2D = Grid2D._0024Efb(_1.m_faced.Value, battleActorInfo.RawLocation);
 			battleActorInfo.Dir = new Vector3(grid2D.m_x, 0f, grid2D.m_y).normalized;
 		}
-		else if (_1.m_actor._0024OaC() && actor != null && actor.ActorId != battleActorInfo.ActorId)
+		else if (_1.m_actor._0024kEC() && actor != null && actor.ActorId != battleActorInfo.ActorId)
 		{
 			battleActorInfo.Dir = actor.Dir;
 		}
 		else
 		{
-			switch (_1.m_actor._0024PbC())
+			switch (_1.m_actor._0024LFC())
 			{
 			case BattleDir.BattleDir_Right:
 				battleActorInfo.Dir = Vector3.right;
@@ -445,7 +445,7 @@ public static class BattleHelper
 			{
 				if (!_1)
 				{
-					_0024yub(_1, sceneActorBase);
+					_0024CUb(_1, sceneActorBase);
 				}
 				_1();
 			}
@@ -458,7 +458,7 @@ public static class BattleHelper
 		}
 		if (_1)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ShowSceneActorBlood, actorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ShowSceneActorBlood, actorId);
 			_1();
 			return;
 		}
@@ -474,23 +474,23 @@ public static class BattleHelper
 				sceneActorBase.SetClipOverrideName(sceneActorBase.AnimCtrl.normalIdleClipName, EIdleOverridePriority.CutScene, storyIdle);
 			}
 		}
-		DramaTimeline dramaTimeline = _0024Yub(_1, sceneActorBase, _1);
+		DramaTimeline dramaTimeline = _0024dUb(_1, sceneActorBase, _1);
 		if (dramaTimeline == null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ShowSceneActorBlood, actorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ShowSceneActorBlood, actorId);
 			_1();
 			return;
 		}
 		dramaTimeline.Start(() =>
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.ShowSceneActorBlood, actorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.ShowSceneActorBlood, actorId);
 			_1();
 		});
 	}
 
-	private static void _0024yub(ActionProcessSummon _1, SceneActorBase _1)
+	private static void _0024CUb(ActionProcessSummon _1, SceneActorBase _1)
 	{
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024Jub("Summon");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub("Summon");
 		if (!(dramaSequenceAnimationWrap != null))
 		{
 			return;
@@ -511,7 +511,7 @@ public static class BattleHelper
 		dramaTimeline.Start();
 	}
 
-	private static DramaTimeline _0024Yub(ActionProcessSummon _1, SceneActorBase _1, int _1)
+	private static DramaTimeline _0024dUb(ActionProcessSummon _1, SceneActorBase _1, int _1)
 	{
 		DramaTimeline dramaTimeline = null;
 		if (!_1.BattleActorInfo.IsVisible)
@@ -522,7 +522,7 @@ public static class BattleHelper
 		{
 			if (_1.m_fadeInEffectId.Value == 3)
 			{
-				DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024Jub("Summon");
+				DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub("Summon");
 				if (dramaSequenceAnimationWrap != null)
 				{
 					dramaTimeline = dramaSequenceAnimationWrap.Register(_1);
@@ -535,7 +535,7 @@ public static class BattleHelper
 		}
 		else
 		{
-			DramaSequenceAnimationWrap dramaSequenceAnimationWrap2 = _1.DramaContainer._0024Jub("Summon");
+			DramaSequenceAnimationWrap dramaSequenceAnimationWrap2 = _1.DramaContainer._0024oub("Summon");
 			if (dramaSequenceAnimationWrap2 != null)
 			{
 				dramaTimeline = dramaSequenceAnimationWrap2.Register(_1);
@@ -558,8 +558,8 @@ public static class BattleHelper
 			else if (_1.m_fadeInEffectId == 2 || _1.m_fadeInEffectId.GetValueOrDefault() == 0)
 			{
 				DramaPlayEfx dramaPlayEfx = (DramaPlayEfx)dramaSequence.CreateDrama(DramaBase.E_DramaType.E_PlayEfx);
-				int num = ((_1 > 0) ? _1 : ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CommonSummonEffectId));
-				string text = _0024zub(_1);
+				int num = ((_1 > 0) ? _1 : ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CommonSummonEffectId));
+				string text = _0024DUb(_1);
 				if (!string.IsNullOrEmpty(text))
 				{
 					dramaPlayEfx.Set("efxPath", text);
@@ -576,7 +576,7 @@ public static class BattleHelper
 			{
 				DramaPlayEfx dramaPlayEfx2 = (DramaPlayEfx)dramaSequence.CreateDrama(DramaBase.E_DramaType.E_PlayEfx);
 				int valueOrDefault = _1.m_fadeInEffectId.GetValueOrDefault();
-				string text2 = _0024zub(_1);
+				string text2 = _0024DUb(_1);
 				if (!string.IsNullOrEmpty(text2))
 				{
 					dramaPlayEfx2.Set("efxPath", text2);
@@ -602,7 +602,7 @@ public static class BattleHelper
 				dramaPlayAnimation.blendIdleTrigger = true;
 			}
 			List<DramaPlayEfx> list = dramaTimeline.FindDramas<DramaPlayEfx>();
-			string text3 = _0024zub(_1);
+			string text3 = _0024DUb(_1);
 			foreach (DramaPlayEfx item in list)
 			{
 				if (!string.IsNullOrEmpty(text3))
@@ -615,7 +615,7 @@ public static class BattleHelper
 		return dramaTimeline;
 	}
 
-	private static string _0024zub(SceneActorBase _1)
+	private static string _0024DUb(SceneActorBase _1)
 	{
 		if (!BattleCardGameHelper.IsCardGame() || _1.BattleActorInfo == null)
 		{
@@ -633,21 +633,21 @@ public static class BattleHelper
 		});
 		if (!flag)
 		{
-			return ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_CallCard_Hong);
+			return ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_CallCard_Hong);
 		}
-		return ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_CallCard_Lan);
+		return ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_CallCard_Lan);
 	}
 
-	public static int _0024Zub(BattleType _1)
+	public static int _0024eUb(BattleType _1)
 	{
 		switch (_1)
 		{
 		case BattleType.BattleType_WayPointEvent:
 		case BattleType.BattleType_WayPointRandomEvent:
-			return ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(GameStaticVar.gamePlayer._0024Gfd(1))?.EnergyFail ?? 0;
+			return ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(GameStaticVar.gamePlayer._0024IJd(1))?.EnergyFail ?? 0;
 		case BattleType.BattleType_SecretsCreateLife:
 		{
-			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(GameStaticVar.gamePlayer._0024Gfd(0));
+			ConfigDataCreateLifeLevelInfo configDataCreateLifeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeLevelInfo(GameStaticVar.gamePlayer._0024IJd(0));
 			if (configDataCreateLifeLevelInfo != null)
 			{
 				if (!BattleStaticVar.isOnlineBattle)
@@ -660,7 +660,7 @@ public static class BattleHelper
 		}
 		case BattleType.BattleType_SecretsSpiritLight:
 		{
-			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(GameStaticVar.gamePlayer._0024Gfd(0));
+			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(GameStaticVar.gamePlayer._0024IJd(0));
 			if (configDataSpiritLightLevelInfo != null)
 			{
 				if (!BattleStaticVar.isOnlineBattle)
@@ -672,10 +672,10 @@ public static class BattleHelper
 			return 0;
 		}
 		case BattleType.BattleType_SecretsArrestWarrant:
-			return ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(GameStaticVar.gamePlayer._0024Gfd(0))?.EnergyFail ?? 0;
+			return ConfigDataLoader.Instance.GetConfigDataArrestWarrantLevelInfo(GameStaticVar.gamePlayer._0024IJd(0))?.EnergyFail ?? 0;
 		case BattleType.BattleType_ExpInstance:
 		{
-			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(GameStaticVar.gamePlayer._0024Gfd(0));
+			ConfigDataExpInstanceLevelInfo configDataExpInstanceLevelInfo = ConfigDataLoader.Instance.GetConfigDataExpInstanceLevelInfo(GameStaticVar.gamePlayer._0024IJd(0));
 			if (configDataExpInstanceLevelInfo != null)
 			{
 				if (!BattleStaticVar.isOnlineBattle)
@@ -687,11 +687,11 @@ public static class BattleHelper
 			return 0;
 		}
 		case BattleType.BattleType_Rift:
-			return ConfigDataLoader.Instance.GetConfigDataRiftLevelInfo(GameStaticVar.gamePlayer._0024Gfd(0))?.EnergyFail ?? 0;
+			return ConfigDataLoader.Instance.GetConfigDataRiftLevelInfo(GameStaticVar.gamePlayer._0024IJd(0))?.EnergyFail ?? 0;
 		case BattleType.BattleType_OldRegion:
 		case BattleType.BattleType_OldRegionTeam:
 		{
-			ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(GameStaticVar.gamePlayer._0024Gfd(0));
+			ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(GameStaticVar.gamePlayer._0024IJd(0));
 			if (configDataOldRegionLevelInfo != null)
 			{
 				if (!BattleStaticVar.isOnlineBattle)
@@ -707,7 +707,7 @@ public static class BattleHelper
 		}
 	}
 
-	public static int _0024aUb(ActorSign _1, ActorSign _1)
+	public static int _0024EUb(ActorSign _1, ActorSign _1)
 	{
 		Fix64 actorSignRestrainedMult = ActorSignMultHelper.GetActorSignRestrainedMult(_1, _1);
 		if (actorSignRestrainedMult > Fix64.Zero)
@@ -721,13 +721,13 @@ public static class BattleHelper
 		return 0;
 	}
 
-	public static int _0024AUb(ActorSkillBase _1, BattleActorChar _1, ActorSign? _1 = null)
+	public static int _0024fUb(ActorSkillBase _1, BattleActorChar _1, ActorSign? _1 = null)
 	{
 		if (_1 == null)
 		{
 			return 0;
 		}
-		Fix64 fix = _1._0024WCA(_1, _1);
+		Fix64 fix = _1._0024uCA(_1, _1);
 		if (fix > Fix64.Zero)
 		{
 			return 1;
@@ -739,10 +739,10 @@ public static class BattleHelper
 		return 0;
 	}
 
-	public static void _0024bUb(int _1, Grid2D _1, bool _1 = true)
+	public static void _0024FUb(int _1, Grid2D _1, bool _1 = true)
 	{
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
-		if (sceneActor != null && Grid2D._0024afb(sceneActor.BattleActorInfo.RawLocation, _1))
+		if (sceneActor != null && Grid2D._0024Bfb(sceneActor.BattleActorInfo.RawLocation, _1))
 		{
 			ConfigDataConfigableConst configDataConfigableConst = ConfigDataLoader.Instance.GetConfigDataConfigableConst(16);
 			if (_1)
@@ -756,8 +756,8 @@ public static class BattleHelper
 			}
 			Singleton<BattleSceneGridManager>.Instance.ShowGuidePath(null);
 			sceneActor.SetActorPosition(_1, _1: true);
-			sceneActor.BattleActorInfo._0024jtb(_1);
-			sceneActor.BattleActorInfo._0024Jtb();
+			sceneActor.BattleActorInfo._0024Ntb(_1);
+			sceneActor.BattleActorInfo._0024otb();
 			sceneActor.UpdateActorPhysicalDir(sceneActor.BattleActorInfo.Dir);
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(_1);
 		}
@@ -767,12 +767,12 @@ public static class BattleHelper
 			Grid2D? grid2D = sceneActor.BattleActorInfo.BattleActor._0024xi();
 			if (grid2D.HasValue)
 			{
-				battleSceneActor.LookAtGrid2D(Grid2D._0024Cfb(sceneActor.BattleActorInfo.Location, grid2D.Value));
+				battleSceneActor.LookAtGrid2D(Grid2D._0024efb(sceneActor.BattleActorInfo.Location, grid2D.Value));
 			}
 		}
 	}
 
-	public static bool _0024BUb(ConfigDataActorBufInfo _1, FightLogicFlag _1)
+	public static bool _0024gUb(ConfigDataActorBufInfo _1, FightLogicFlag _1)
 	{
 		if (_1 == null)
 		{
@@ -786,7 +786,7 @@ public static class BattleHelper
 		{
 			for (int i = 0; i < _1.FuncParams.Count; i++)
 			{
-				if (_0024BUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.FuncParams.get_Item(i)), _1))
+				if (_0024gUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.FuncParams.get_Item(i)), _1))
 				{
 					return true;
 				}
@@ -795,7 +795,7 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static bool _0024cUb(ConfigDataActorBufInfo _1, BufFuncType _1)
+	public static bool _0024GUb(ConfigDataActorBufInfo _1, BufFuncType _1)
 	{
 		if (_1 == null)
 		{
@@ -809,7 +809,7 @@ public static class BattleHelper
 		{
 			for (int i = 0; i < _1.FuncParams.Count; i++)
 			{
-				if (_0024cUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.FuncParams.get_Item(i)), _1))
+				if (_0024GUb(ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.FuncParams.get_Item(i)), _1))
 				{
 					return true;
 				}
@@ -818,11 +818,11 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static bool _0024CUb(BattleType _1, int _1)
+	public static bool _0024hUb(BattleType _1, int _1)
 	{
 		if (_1 == BattleType.BattleType_WayPointEvent || _1 == BattleType.BattleType_WayPointRandomEvent)
 		{
-			ConfigDataWayPointEventInfo configDataWayPointEventInfo = _0024dUb(_1, _1);
+			ConfigDataWayPointEventInfo configDataWayPointEventInfo = _0024HUb(_1, _1);
 			if (configDataWayPointEventInfo != null && configDataWayPointEventInfo.EventType == WayPointEventType.WayPointEventType_Fortuitous)
 			{
 				return true;
@@ -831,7 +831,7 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static ConfigDataWayPointEventInfo _0024dUb(BattleType _1, int _1)
+	public static ConfigDataWayPointEventInfo _0024HUb(BattleType _1, int _1)
 	{
 		if (_1 == BattleType.BattleType_WayPointEvent || _1 == BattleType.BattleType_WayPointRandomEvent)
 		{
@@ -852,7 +852,7 @@ public static class BattleHelper
 		return null;
 	}
 
-	public static ConfigDataUnrealSeaLevelInfo _0024DUb(BattleType _1, int _1)
+	public static ConfigDataUnrealSeaLevelInfo _0024iUb(BattleType _1, int _1)
 	{
 		if (_1 == BattleType.BattleType_UnrealSea)
 		{
@@ -870,13 +870,13 @@ public static class BattleHelper
 		return null;
 	}
 
-	public static bool _0024eUb()
+	public static bool _0024IUb()
 	{
 		if (!Singleton<BattleManager>.HasInstance || Singleton<BattleManager>.Instance.mainBattle == null)
 		{
 			return false;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 		if (configDataBattleSceneInfo == null)
 		{
 			return false;
@@ -889,7 +889,7 @@ public static class BattleHelper
 		return !configDataStrategyInfo.Strategies.IsNullOrEmpty();
 	}
 
-	public static bool _0024EUb()
+	public static bool _0024jUb()
 	{
 		if (BattleStaticVar.isTeamUpMode)
 		{
@@ -913,7 +913,7 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static bool _0024fUb()
+	public static bool _0024JUb()
 	{
 		if (PlayerPrefs.GetInt("BattleDanmuState", 1) == 1)
 		{
@@ -922,19 +922,19 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static void _0024FUb(bool _1)
+	public static void _0024kUb(bool _1)
 	{
 		PlayerPrefs.SetInt("BattleDanmuState", _1 ? 1 : 0);
 		PlayerPrefs.Save();
 	}
 
-	public static bool _0024gUb()
+	public static bool _0024KUb()
 	{
 		if (!Singleton<BattleManager>.HasInstance || Singleton<BattleManager>.Instance.mainBattle == null)
 		{
 			return false;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 		if (configDataBattleSceneInfo == null)
 		{
 			return false;
@@ -942,7 +942,7 @@ public static class BattleHelper
 		return ConfigDataLoader.Instance.GetConfigDataStrategyInfo(configDataBattleSceneInfo.Strategy)?.IsUseSystemDanmu ?? false;
 	}
 
-	public static List<DanmakuEntry> _0024GUb(ConfigDataBattleSceneInfo _1, int _1)
+	public static List<DanmakuEntry> _0024lUb(ConfigDataBattleSceneInfo _1, int _1)
 	{
 		if (_1 == null)
 		{
@@ -968,7 +968,7 @@ public static class BattleHelper
 				{
 					list.Add(new DanmakuEntry
 					{
-						Content = ConfigDataUtils._0024kGb(configDataDanmuInfo.DescStrKey)
+						Content = ConfigDataUtils._0024MGb(configDataDanmuInfo.DescStrKey)
 					});
 				}
 			}
@@ -976,23 +976,23 @@ public static class BattleHelper
 		return list;
 	}
 
-	public static bool _0024hUb()
+	public static bool _0024LUb()
 	{
-		if (_0024iUb())
+		if (_0024MUb())
 		{
 			return false;
 		}
 		return BattleStaticVar.battleSceneConfig?.CanAutoContinue ?? false;
 	}
 
-	public static int _0024HUb()
+	public static int _0024mUb()
 	{
 		if (Singleton<BattleManager>.HasInstance)
 		{
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024eyC();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_battleTurnCount;
@@ -1002,21 +1002,21 @@ public static class BattleHelper
 		return 0;
 	}
 
-	public static bool _0024iUb()
+	public static bool _0024MUb()
 	{
-		if (BattleStaticVar.battleType != BattleType.BattleType_ArenaBattle && !_0024jUb())
+		if (BattleStaticVar.battleType != BattleType.BattleType_ArenaBattle && !_0024NUb())
 		{
-			return _0024IUb();
+			return _0024nUb();
 		}
 		return true;
 	}
 
-	public static bool _0024IUb()
+	public static bool _0024nUb()
 	{
-		return BattleStaticVar.battleType._0024geb();
+		return BattleStaticVar.battleType._0024Heb();
 	}
 
-	public static bool _0024jUb(bool _1 = true)
+	public static bool _0024NUb(bool _1 = true)
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_PeakArena && BattleStaticVar.battleType != BattleType.BattleType_FastMatchingArena && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaPlus && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaOldWorld)
 		{
@@ -1029,17 +1029,17 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static bool _0024JUb()
+	public static bool _0024oUb()
 	{
 		bool result = false;
-		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null && Singleton<BattleManager>.Instance.mainBattle._0024zyC() != null)
+		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null && Singleton<BattleManager>.Instance.mainBattle._0024bdd() != null)
 		{
 			result = true;
 		}
 		return result;
 	}
 
-	public static int _0024kUb(int _1, int _1)
+	public static int _0024OUb(int _1, int _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		if (configDataCharacterInfo != null)
@@ -1055,7 +1055,7 @@ public static class BattleHelper
 		return 0;
 	}
 
-	public static bool _0024KUb()
+	public static bool _0024pUb()
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.replayContext != null && Singleton<BattleManager>.Instance.replayContext.reportSource == 11)
 		{
@@ -1088,21 +1088,21 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static bool _0024lUb(ConfigDataBattleSceneInfo _1, BattleRecord _1)
+	public static bool _0024PUb(ConfigDataBattleSceneInfo _1, BattleRecord _1)
 	{
 		if (_1.PostBattleSceneId > 0 && _1 != null)
 		{
-			return _1._0024Zeb(BattleStaticVar.hostUserId);
+			return _1._0024bEb(BattleStaticVar.hostUserId);
 		}
 		return false;
 	}
 
-	public static bool _0024LUb(int _1)
+	public static bool _0024qUb(int _1)
 	{
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
 		if (actor != null)
 		{
-			if (!actor._0024TTb())
+			if (!actor._0024yTb())
 			{
 				return actor.IsVisible;
 			}
@@ -1111,17 +1111,17 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static bool _0024mUb(ProcessType _1)
+	public static bool _0024QUb(ProcessType _1)
 	{
-		return _0024eab.Contains((int)_1);
+		return _0024ZBb.Contains((int)_1);
 	}
 
-	public static int _0024MUb()
+	public static int _0024rUb()
 	{
 		int num = 0;
 		if (GameStaticVar.gamePlayer != null && GameStaticVar.playerContext != null)
 		{
-			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = GameStaticVar.gamePlayer._0024BVD();
+			GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = GameStaticVar.gamePlayer._0024tAe();
 			if (guildBattleAttackBattleInfo != null)
 			{
 				num = (int)(guildBattleAttackBattleInfo.BattleExpiredTime - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds;
@@ -1138,13 +1138,13 @@ public static class BattleHelper
 		return num;
 	}
 
-	public static bool _0024nUb()
+	public static bool _0024RUb()
 	{
 		Debug.Log($"FriendHelperActiveCheck");
 		return true;
 	}
 
-	public static bool _0024NUb()
+	public static bool _0024sUb()
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_YunShan)
 		{
@@ -1153,7 +1153,7 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static bool _0024oUb()
+	public static bool _0024SUb()
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_PeakArena && BattleStaticVar.battleType != BattleType.BattleType_FastMatchingArena && BattleStaticVar.battleType != BattleType.BattleType_ArenaBattle && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaPlus && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaOldWorld)
 		{
@@ -1162,7 +1162,7 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static bool _0024OUb()
+	public static bool _0024tUb()
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_SelfBuildSect)
 		{
@@ -1171,17 +1171,17 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static bool _0024pUb()
+	public static bool _0024TUb()
 	{
 		return BattleStaticVar.battleType == BattleType.BattleType_FengShen;
 	}
 
-	public static bool _0024PUb()
+	public static bool _0024uUb()
 	{
 		return BattleStaticVar.battleType == BattleType.BattleType_GDTribulation;
 	}
 
-	public static bool _0024qUb(int _1)
+	public static bool _0024UUb(int _1)
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_RelicBattle)
 		{
@@ -1189,29 +1189,29 @@ public static class BattleHelper
 		}
 		if (Singleton<BattleManager>.Instance.mainBattle is IRelicBattleEnv relicBattleEnv)
 		{
-			return relicBattleEnv._0024XAd(_1);
+			return relicBattleEnv._0024Zfd(_1);
 		}
 		return false;
 	}
 
-	public static CharacterDetailDataType _0024QUb()
+	public static CharacterDetailDataType _0024vUb()
 	{
-		if (_0024OUb())
+		if (_0024tUb())
 		{
 			return CharacterDetailDataType.SBSect;
 		}
-		if (_0024SUb() != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (_0024xUb() != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			return CharacterDetailDataType.EquipSeparator;
 		}
 		return CharacterDetailDataType.Normal;
 	}
 
-	public static bool _0024rUb(ControllerId _1, int _1, Grid2D _1)
+	public static bool _0024VUb(ControllerId _1, int _1, Grid2D _1)
 	{
-		foreach (BattleGrid item in Singleton<BattleManager>.Instance.mainBattle._0024jUC(_1, _1))
+		foreach (BattleGrid item in Singleton<BattleManager>.Instance.mainBattle._0024lzC(_1, _1))
 		{
-			if (Grid2D._0024ZEb(new Grid2D(item._0024YZc(), item._0024zZc()), _1))
+			if (Grid2D._0024bfb(new Grid2D(item._0024ueC(), item._0024UeC()), _1))
 			{
 				return true;
 			}
@@ -1219,7 +1219,7 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static bool _0024RUb()
+	public static bool _0024wUb()
 	{
 		BattleType battleType = BattleStaticVar.battleType;
 		if (battleType != BattleType.BattleType_XiyouStory && battleType != BattleType.BattleType_XiyouStoryBoss)
@@ -1229,28 +1229,28 @@ public static class BattleHelper
 		return true;
 	}
 
-	public static bool _0024sUb()
+	public static bool _0024WUb()
 	{
 		int ;
-		return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_RegretSelect, out );
+		return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_RegretSelect, out );
 	}
 
-	public static EquipSeparatorType _0024SUb()
+	public static EquipSeparatorType _0024xUb()
 	{
 		if (BattleStaticVar.mainBattle == null)
 		{
 			return EquipSeparatorType.EquipSeparatorType_Unknow;
 		}
-		if (BattleStaticVar.mainBattle._0024Qzc() == BattleType.BattleType_GMTest)
+		if (BattleStaticVar.mainBattle._0024MDC() == BattleType.BattleType_GMTest)
 		{
 			BattleTeamBase hostTeam = BattleStaticVar.hostTeam;
 			if (hostTeam != null)
 			{
-				if (hostTeam._0024QHA() == BattleCamp.Attack)
+				if (hostTeam._0024NHA() == BattleCamp.Attack)
 				{
 					return EquipSeparatorType.EquipSeparatorType_PVPTestAttack;
 				}
-				if (hostTeam._0024QHA() == BattleCamp.Defend)
+				if (hostTeam._0024NHA() == BattleCamp.Defend)
 				{
 					return EquipSeparatorType.EquipSeparatorType_PVPTestDefend;
 				}
@@ -1261,18 +1261,18 @@ public static class BattleHelper
 		{
 			return EquipSeparatorType.EquipSeparatorType_Unknow;
 		}
-		if (!staticPool._0024nld(out var ))
+		if (!staticPool._0024qPd(out var ))
 		{
 			return EquipSeparatorType.EquipSeparatorType_Unknow;
 		}
-		if ( == EquipSeparatorType.EquipSeparatorType_PeakArenaPVP && !GameStaticVar.gamePlayer._0024Brd())
+		if ( == EquipSeparatorType.EquipSeparatorType_PeakArenaPVP && !GameStaticVar.gamePlayer._0024FVd())
 		{
 			return EquipSeparatorType.EquipSeparatorType_Unknow;
 		}
 		return ;
 	}
 
-	public static bool _0024tUb()
+	public static bool _0024XUb()
 	{
 		if (BattleStaticVar.mainBattle == null)
 		{
@@ -1281,13 +1281,13 @@ public static class BattleHelper
 		return BattleStaticVar.battleType == BattleType.BattleType_FaBaoChallenge;
 	}
 
-	public static BattleActorFaBao _0024TUb()
+	public static BattleActorFaBao _0024yUb()
 	{
-		if (!_0024tUb())
+		if (!_0024XUb())
 		{
 			return null;
 		}
-		foreach (BattleActorBase item in BattleStaticVar.hostTeam._0024MHA(_1: true))
+		foreach (BattleActorBase item in BattleStaticVar.hostTeam._0024JHA(_1: true))
 		{
 			if (item is BattleActorFaBao)
 			{
@@ -1297,11 +1297,11 @@ public static class BattleHelper
 		return null;
 	}
 
-	public static BattleActorChar _0024uUb()
+	public static BattleActorChar _0024YUb()
 	{
-		foreach (BattleActorChar item in BattleStaticVar.mainBattle._0024NqC())
+		foreach (BattleActorChar item in BattleStaticVar.mainBattle._0024qUC())
 		{
-			BattleTeamType battleTeamType = item._0024kbC();
+			BattleTeamType battleTeamType = item._0024gFC();
 			if ((battleTeamType == BattleTeamType.TeamB || battleTeamType == BattleTeamType.TeamBNpc || battleTeamType == BattleTeamType.TeamC || battleTeamType == BattleTeamType.TeamCNpc) && item._0024Hi())
 			{
 				return item;
@@ -1310,17 +1310,17 @@ public static class BattleHelper
 		return null;
 	}
 
-	public static bool _0024UUb()
+	public static bool _0024zUb()
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_AbyssReappear)
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		return ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(num).LevelType == AbyssReappearLevelType.AbyssReappearLevelType_Endless;
 	}
 
-	public static bool _0024vUb(BattleResultDataCollection _1 = null)
+	public static bool _0024ZUb(BattleResultDataCollection _1 = null)
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_AbysslChallengeNewHard)
 		{
@@ -1334,10 +1334,10 @@ public static class BattleHelper
 			}
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024Kod();
+		return GameStaticVar.gamePlayer._0024OSd();
 	}
 
-	public static List<ConfigDataBattleAchievementInfo> _0024VUb(ConfigDataBattleSceneInfo _1, BattleType _1)
+	public static List<ConfigDataBattleAchievementInfo> _0024avb(ConfigDataBattleSceneInfo _1, BattleType _1)
 	{
 		if (_1 == null)
 		{
@@ -1345,7 +1345,7 @@ public static class BattleHelper
 		}
 		if (_1 == BattleType.BattleType_AbysslChallengeNewHard)
 		{
-			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+			AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 			if (abyssChallengeRoundInfo == null)
 			{
 				return _1.BattleAchievementInfos;
@@ -1385,27 +1385,27 @@ public static class BattleHelper
 		return _1.BattleAchievementInfos;
 	}
 
-	public static bool _0024wUb(ActorSkillBase _1)
+	public static bool _0024Avb(ActorSkillBase _1)
 	{
 		if (_1 == null)
 		{
 			return false;
 		}
-		return SkillFuncTypeHelper._0024keb(_1._0024ICA());
+		return SkillFuncTypeHelper._0024Leb(_1._0024gCA());
 	}
 
-	public static StaticActorSourceFromType _0024WUb(FormationStaticActor _1)
+	public static StaticActorSourceFromType _0024bvb(FormationStaticActor _1)
 	{
-		return _0024xUb(_1.m_staticActor);
+		return _0024Bvb(_1.m_staticActor);
 	}
 
-	public static StaticActorSourceFromType _0024xUb(StaticActor _1)
+	public static StaticActorSourceFromType _0024Bvb(StaticActor _1)
 	{
 		if (_1 == null)
 		{
 			return StaticActorSourceFromType.Character;
 		}
-		StaticActorSourceFromType staticActorSourceFromType = _1._0024PGD();
+		StaticActorSourceFromType staticActorSourceFromType = _1._0024oLD();
 		if (staticActorSourceFromType == StaticActorSourceFromType.ESKongFu)
 		{
 			return StaticActorSourceFromType.ESCharacter;
@@ -1413,13 +1413,13 @@ public static class BattleHelper
 		return staticActorSourceFromType;
 	}
 
-	public static void _0024XUb(FormationStaticActor _1, List<FormationStaticActor> _1)
+	public static void _0024cvb(FormationStaticActor _1, List<FormationStaticActor> _1)
 	{
 		if (_1 == null || _1 == null)
 		{
 			return;
 		}
-		StaticActorSourceFromType staticActorSourceFromType = _0024WUb(_1);
+		StaticActorSourceFromType staticActorSourceFromType = _0024bvb(_1);
 		bool flag = GodDemonUIUtil.IsGodDemon(_1.CharacterId);
 		StringBuilder stringBuilder = new StringBuilder();
 		string arg = string.Empty;
@@ -1427,11 +1427,11 @@ public static class BattleHelper
 		if (flag)
 		{
 			arg = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharacterId).Name;
-			IEnumerable<int> source = _1.m_staticActor._0024geC();
+			IEnumerable<int> source = _1.m_staticActor._0024BIC();
 			for (int i = 0; i < _1.Count; i++)
 			{
 				FormationStaticActor formationStaticActor = _1.get_Item(i);
-				if (staticActorSourceFromType == _0024WUb(formationStaticActor) && source.Contains(formationStaticActor.CharacterId))
+				if (staticActorSourceFromType == _0024bvb(formationStaticActor) && source.Contains(formationStaticActor.CharacterId))
 				{
 					flag2 = true;
 					if (stringBuilder.Length > 0 && i < _1.Count - 1)
@@ -1446,7 +1446,7 @@ public static class BattleHelper
 		{
 			foreach (FormationStaticActor item in _1)
 			{
-				if (GodDemonUIUtil.IsGodDemon(item.CharacterId) && staticActorSourceFromType == _0024WUb(item) && item.m_staticActor._0024geC().Contains(_1.CharacterId))
+				if (GodDemonUIUtil.IsGodDemon(item.CharacterId) && staticActorSourceFromType == _0024bvb(item) && item.m_staticActor._0024BIC().Contains(_1.CharacterId))
 				{
 					flag2 = true;
 					arg = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item.CharacterId).Name;
@@ -1460,11 +1460,11 @@ public static class BattleHelper
 		}
 		if (flag && (!GodDemonUIUtil.IsSlotFull(_1.m_staticActor, _1: true) || !GodDemonUIUtil.IsSlotFull(_1.m_staticActor, _1: false)))
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_GodDemonNotFull.GetString(), _1.m_staticActor._0024mGd().Name), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_GodDemonNotFull.GetString(), _1.m_staticActor._0024Old().Name), TipWindowUITask.TipType.Loop);
 		}
 	}
 
-	public static bool _0024yUb(List<FormationStaticActor> _1)
+	public static bool _0024Cvb(List<FormationStaticActor> _1)
 	{
 		if (_1 == null)
 		{
@@ -1475,17 +1475,17 @@ public static class BattleHelper
 			bool flag = GodDemonUIUtil.IsGodDemon(item.CharacterId);
 			foreach (FormationStaticActor item2 in _1)
 			{
-				if (item2 != item && _0024WUb(item2) == _0024WUb(item))
+				if (item2 != item && _0024bvb(item2) == _0024bvb(item))
 				{
 					bool flag2 = GodDemonUIUtil.IsGodDemon(item2.CharacterId);
 					IEnumerable<int> enumerable;
 					if (flag)
 					{
-						enumerable = item.m_staticActor._0024geC();
+						enumerable = item.m_staticActor._0024BIC();
 					}
 					else
 					{
-						enumerable = (flag2 ? item2.m_staticActor._0024geC() : null);
+						enumerable = (flag2 ? item2.m_staticActor._0024BIC() : null);
 					}
 					if (enumerable != null && (enumerable.Contains(item.CharacterId) || enumerable.Contains(item2.CharacterId)))
 					{
@@ -1497,7 +1497,7 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static bool _0024YUb(List<FormationStaticActor> _1)
+	public static bool _0024dvb(List<FormationStaticActor> _1)
 	{
 		if (_1 == null)
 		{
@@ -1513,31 +1513,31 @@ public static class BattleHelper
 		return false;
 	}
 
-	public static bool _0024zUb()
+	public static bool _0024Dvb()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (!gamePlayer._0024lpD(GameFunctionType.GameFunctionType_OneClickWin, out var _))
+		if (!gamePlayer._0024bUD(GameFunctionType.GameFunctionType_OneClickWin, out var _))
 		{
 			return false;
 		}
 		switch (BattleStaticVar.battleType)
 		{
 		case BattleType.BattleType_Rift:
-			return gamePlayer._0024ivd();
+			return gamePlayer._0024sZd();
 		case BattleType.BattleType_WayPointEvent:
 		case BattleType.BattleType_WayPointRandomEvent:
-			return gamePlayer._0024UYd();
+			return gamePlayer._0024sDD();
 		default:
 			return false;
 		}
 	}
 
-	public static int _0024ZUb(ConfigDataFaBaoSkillInfo _1, ConfigDataSkillInfo _1, FaBaoCustomizeType _1)
+	public static int _0024evb(ConfigDataFaBaoSkillInfo _1, ConfigDataSkillInfo _1, FaBaoCustomizeType _1)
 	{
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
 		if (mainBattle != null)
 		{
-			int num = mainBattle._0024QPC(BattleStaticVar.hostTeamControllerId, _1);
+			int num = mainBattle._0024ouC(BattleStaticVar.hostTeamControllerId, _1);
 			if (num > 0)
 			{
 				return num;
@@ -1552,7 +1552,7 @@ public static class BattleHelper
 		};
 	}
 
-	public static bool _0024avb()
+	public static bool _0024Evb()
 	{
 		if (BattleStaticVar.mainBattle == null)
 		{
@@ -1562,7 +1562,7 @@ public static class BattleHelper
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(num);
 		if (configDataBossChallengeLevelInfo == null)
 		{

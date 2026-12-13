@@ -75,7 +75,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 			{
 				return 0;
 			}
-			return m_sActor._0024QeC();
+			return m_sActor._0024MIC();
 		}
 	}
 
@@ -121,21 +121,21 @@ public class YunShanHeroStatusUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			m_levelTxt.text = m_sActor._0024fbC().ToString();
-			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_sActor._0024gbC());
+			m_levelTxt.text = m_sActor._0024bFC().ToString();
+			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_sActor._0024cFC());
 			m_propertyIcon.sprite = ((configDataActorSignInfo != null) ? AssetUtility.GetSprite(configDataActorSignInfo.RectIconPath) : null);
-			ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(m_sActor._0024ibC());
+			ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(m_sActor._0024eFC());
 			if (careerShowInfo != null)
 			{
 				m_jobIcon.sprite = AssetUtility.GetSprite(careerShowInfo.CareerImg);
-				m_jobTxt.text = ConfigDataUtils._0024kGb(careerShowInfo.NameStrKey);
+				m_jobTxt.text = ConfigDataUtils._0024MGb(careerShowInfo.NameStrKey);
 			}
-			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_sActor._0024qHd();
+			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_sActor._0024Smd();
 			if (configDataSkillRangeInfo != null)
 			{
-				m_attackTypeTxt.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-				m_attackDistanceTxt.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-				m_moveDistanceTxt.text = ((int)(long)m_sActor._0024AbC() / 1000).ToString();
+				m_attackTypeTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+				m_attackDistanceTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+				m_moveDistanceTxt.text = ((int)(long)m_sActor._0024WfC() / 1000).ToString();
 			}
 		}
 	}
@@ -178,12 +178,12 @@ public class YunShanHeroStatusUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			int num = m_sActor._0024ckC();
+			int num = m_sActor._0024YoC();
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_talentIcon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
-				m_talentNameTxt.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey);
+				m_talentNameTxt.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
 				m_talentDescTxt.SetContentText(configDataPassiveSkillInfo.Desc);
 			}
 		}
@@ -197,7 +197,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 		}
 		int num = 0;
 		int num2 = 0;
-		foreach (int item in m_sActor._0024OCC())
+		foreach (int item in m_sActor._0024khC())
 		{
 			if (num2 < m_skillCtrlArr.Length)
 			{
@@ -208,7 +208,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 			}
 			break;
 		}
-		foreach (int item2 in m_sActor._0024sCC())
+		foreach (int item2 in m_sActor._0024NhC())
 		{
 			if (num2 < m_skillCtrlArr.Length)
 			{
@@ -238,7 +238,7 @@ public class YunShanHeroStatusUIController : UIControllerBase
 	{
 		if (m_sActor != null)
 		{
-			OnEventSkillClick(m_sActor._0024ckC(), SkillTypeEnum.PassiveSkill);
+			OnEventSkillClick(m_sActor._0024YoC(), SkillTypeEnum.PassiveSkill);
 		}
 	}
 

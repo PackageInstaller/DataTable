@@ -24,7 +24,7 @@ public class GDTribulationBossChallengeLevelLockItemUIController : UIControllerB
 	public void UpdateItem(int _1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TeamName));
+		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamName));
 		stringBuilder.Append(UIUtility.GetSingleChineseNumber(_1 + 1));
 		m_teamText.SetTextSafely(stringBuilder.ToString());
 	}

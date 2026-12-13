@@ -7,15 +7,15 @@ public class TearlessGateBufFaBaoEnergyMaxFix : TearlessGateBufBase
 	{
 	}
 
-	public void _0024Ekc(ref int _1)
+	public void _0024eMc(ref int _1)
 	{
-		if (_0024sIe())
+		if (_0024epe())
 		{
-			_1 += _0024fkc();
+			_1 += _0024EMc();
 		}
 	}
 
-	public int _0024fkc()
+	public int _0024EMc()
 	{
 		return Config.P1;
 	}

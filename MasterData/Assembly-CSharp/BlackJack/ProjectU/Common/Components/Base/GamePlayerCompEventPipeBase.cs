@@ -22,32 +22,32 @@ public class GamePlayerCompEventPipeBase : GamePlayerCompBase, IGamePlayerCompEv
 		{
 			return false;
 		}
-		m_pipe = _0024Srd();
+		m_pipe = _0024WVd();
 		return true;
 	}
 
-	public override void _0024ZPd(uint _1)
+	public override void _0024DUd(uint _1)
 	{
-		base._0024ZPd(_1);
+		base._0024DUd(_1);
 	}
 
-	protected virtual GameEventPipe _0024Srd()
+	protected virtual GameEventPipe _0024WVd()
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024ZMD(IGameEventPipeListener _1)
+	public void _0024PsD(IGameEventPipeListener _1)
 	{
-		m_pipe._0024Gdd(_1);
+		m_pipe._0024IHd(_1);
 	}
 
-	public void _0024anD(IGameEventPipeListener _1)
+	public void _0024qsD(IGameEventPipeListener _1)
 	{
-		m_pipe._0024hdd(_1);
+		m_pipe._0024jHd(_1);
 	}
 
-	public virtual void _0024AnD(GameEvent _1)
+	public virtual void _0024QsD(GameEvent _1)
 	{
-		m_pipe._0024Hdd(_1);
+		m_pipe._0024JHd(_1);
 	}
 }

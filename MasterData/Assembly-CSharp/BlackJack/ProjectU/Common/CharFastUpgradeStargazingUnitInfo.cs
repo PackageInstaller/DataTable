@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024rcA;
+	private readonly Dictionary<int, int> _0024ucA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024RcA;
+	private readonly Dictionary<int, int> _0024UcA;
 
 	public override int TargetLevel => 0;
 
@@ -19,7 +19,7 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rcA;
+			return _0024ucA;
 		}
 	}
 
@@ -28,15 +28,15 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RcA;
+			return _0024UcA;
 		}
 	}
 
 	public CharFastUpgradeStargazingUnitInfo(CharacterFastUpgradeInfo _1)
 		: base(_1)
 	{
-		_0024rcA = new Dictionary<int, int>();
-		_0024RcA = new Dictionary<int, int>();
+		_0024ucA = new Dictionary<int, int>();
+		_0024UcA = new Dictionary<int, int>();
 		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(Owner.CharId);
 		if (configDataCharacterStargazingInfo != null)
 		{
@@ -53,7 +53,7 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		}
 	}
 
-	public override int _0024oCd()
+	public override int _0024qhd()
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, int> curSmallStarInfo in CurSmallStarInfos)
@@ -67,7 +67,7 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		return num;
 	}
 
-	public override int _0024NCd()
+	public override int _0024Phd()
 	{
 		int num = 0;
 		foreach (int item in Owner.TargetLevelConf.SStargazingLevel)
@@ -81,24 +81,24 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		return num;
 	}
 
-	public override bool _0024OCd()
+	public override bool _0024Qhd()
 	{
 		if (ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(Owner.CharId) == null)
 		{
 			return false;
 		}
-		if (_0024Agb().Count > 0)
+		if (_0024dgb().Count > 0)
 		{
 			return true;
 		}
-		if (_0024Bgb().Count > 0)
+		if (_0024egb().Count > 0)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public Dictionary<int, int> _0024Agb()
+	public Dictionary<int, int> _0024dgb()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(Owner.CharId);
@@ -115,7 +115,7 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		return dictionary;
 	}
 
-	public Dictionary<int, int> _0024bgb()
+	public Dictionary<int, int> _0024Dgb()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(Owner.CharId);
@@ -127,7 +127,7 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		return dictionary;
 	}
 
-	public Dictionary<int, int> _0024Bgb()
+	public Dictionary<int, int> _0024egb()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(Owner.CharId);
@@ -144,7 +144,7 @@ public class CharFastUpgradeStargazingUnitInfo : CharFastUpgradeUnitBaseInfo
 		return dictionary;
 	}
 
-	public Dictionary<int, int> _0024cgb()
+	public Dictionary<int, int> _0024Egb()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(Owner.CharId);

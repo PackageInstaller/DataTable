@@ -13,7 +13,7 @@ public static class MultiDropUIHelper
 		{
 			return new UTuple<bool, int>(_1: false, 0);
 		}
-		return GameStaticVar.gamePlayer._0024VvD(multiDropFuncType);
+		return GameStaticVar.gamePlayer._0024nAe(multiDropFuncType);
 	}
 
 	public static UTuple<bool, int> HasAnyUnchartMultiDrop()
@@ -30,7 +30,7 @@ public static class MultiDropUIHelper
 		};
 		foreach (MultiDropFuncType multiDropFuncType in array)
 		{
-			UTuple<bool, int> uTuple = GameStaticVar.gamePlayer._0024VvD(multiDropFuncType);
+			UTuple<bool, int> uTuple = GameStaticVar.gamePlayer._0024nAe(multiDropFuncType);
 			if (uTuple.Item1)
 			{
 				return uTuple;
@@ -57,7 +57,7 @@ public static class MultiDropUIHelper
 		{
 			return new UTuple<bool, int>(_1: false, 0);
 		}
-		return GameStaticVar.gamePlayer._0024VvD(multiDropFuncType);
+		return GameStaticVar.gamePlayer._0024nAe(multiDropFuncType);
 	}
 
 	public static UTuple<bool, int> HasAnyRiftMultiDrop()
@@ -73,7 +73,7 @@ public static class MultiDropUIHelper
 		};
 		foreach (MultiDropFuncType multiDropFuncType in array)
 		{
-			UTuple<bool, int> uTuple = GameStaticVar.gamePlayer._0024VvD(multiDropFuncType);
+			UTuple<bool, int> uTuple = GameStaticVar.gamePlayer._0024nAe(multiDropFuncType);
 			if (uTuple.Item1)
 			{
 				return uTuple;

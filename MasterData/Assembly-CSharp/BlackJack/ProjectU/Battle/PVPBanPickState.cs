@@ -78,9 +78,9 @@ public class PVPBanPickState : BattleStateBase
 	private void UpdateForReconnect()
 	{
 		BattleReplay4Online replay = GameStaticVar.playerContext.m_replay;
-		if (replay != null && m_battleInstance._0024zyC() != null)
+		if (replay != null && m_battleInstance._0024bdd() != null)
 		{
-			OnEventBattleCommandNtf(replay._0024bNb(), _1: true);
+			OnEventBattleCommandNtf(replay._0024ENb(), _1: true);
 		}
 	}
 
@@ -112,11 +112,11 @@ public class PVPBanPickState : BattleStateBase
 		if (m_hasEnterBanPick && (!BattleLocalManager.Instance.IsReplaying || Singleton<PeakArenaManager>.Instance.isPlayback))
 		{
 			BattleBase battleBase = (Singleton<BattleManager>.HasInstance ? Singleton<BattleManager>.Instance.mainBattle : null);
-			BattleType num = battleBase?._0024Qzc() ?? BattleType.BattleType_None;
+			BattleType num = battleBase?._0024MDC() ?? BattleType.BattleType_None;
 			bool flag = num == BattleType.BattleType_PeakArenaPlus;
 			if (num == BattleType.BattleType_PeakArenaLobby && battleBase != null)
 			{
-				flag = battleBase._0024rzc(GameInitParamType.PVPLobby_BattleMode) == 3;
+				flag = battleBase._0024nDC(GameInitParamType.PVPLobby_BattleMode) == 3;
 			}
 			if (flag)
 			{
@@ -135,7 +135,7 @@ public class PVPBanPickState : BattleStateBase
 
 	private void BanPickSetupStart()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.BanPick_OnSetupStart);
+		Singleton<EventManager>.Instance._0024vNb(EventID.BanPick_OnSetupStart);
 	}
 
 	private void SetFirstHandStart(long _1)
@@ -144,12 +144,12 @@ public class PVPBanPickState : BattleStateBase
 		{
 			Singleton<PeakArenaManager>.Instance.realTimeProcess.RecoverTimerFromGameContext(_1);
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.BanPick_OnSetFirstHandStart, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.BanPick_OnSetFirstHandStart, _1);
 	}
 
 	private void SetFirstHand(ControllerId _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.BanPick_OnSetFirstHand, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.BanPick_OnSetFirstHand, _1);
 	}
 
 	private void UpdateTeamStart(long _1)
@@ -158,12 +158,12 @@ public class PVPBanPickState : BattleStateBase
 		{
 			Singleton<PeakArenaManager>.Instance.realTimeProcess.RecoverTimerFromGameContext(_1);
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.BanPick_OnUpdateTeamStart, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.BanPick_OnUpdateTeamStart, _1);
 	}
 
 	private void UpdateTeam(ControllerId _1, List<int> _1)
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.BanPick_OnUpdateTeam, _1, _1);
+		Singleton<EventManager>.Instance._0024wNb(EventID.BanPick_OnUpdateTeam, _1, _1);
 	}
 
 	private void BanPickSequenceStart(ControllerId _1, int _1, int _1, long _1)
@@ -172,17 +172,17 @@ public class PVPBanPickState : BattleStateBase
 		{
 			Singleton<PeakArenaManager>.Instance.realTimeProcess.RecoverTimerFromGameContext(_1);
 		}
-		Singleton<EventManager>.Instance._0024TNb(EventID.BanPick_OnSequenceStart, _1, _1, _1, _1);
+		Singleton<EventManager>.Instance._0024xNb(EventID.BanPick_OnSequenceStart, _1, _1, _1, _1);
 	}
 
 	private void BanPickSequenceEnd(ControllerId _1, int _1, List<int> _1)
 	{
-		Singleton<EventManager>.Instance._0024tNb(EventID.BanPick_OnSequenceEnd, _1, _1, _1);
+		Singleton<EventManager>.Instance._0024WNb(EventID.BanPick_OnSequenceEnd, _1, _1, _1);
 	}
 
 	private void PrePick(ControllerId _1, int _1, List<int> _1)
 	{
-		Singleton<EventManager>.Instance._0024tNb(EventID.PeakArena_PrePick, _1, _1, _1);
+		Singleton<EventManager>.Instance._0024WNb(EventID.PeakArena_PrePick, _1, _1, _1);
 	}
 
 	private void BanPickSetupEnd()
@@ -201,7 +201,7 @@ public class PVPBanPickState : BattleStateBase
 				ExitBanPickAfterBanPickOk(3f);
 			}
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.BanPick_OnSetupEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.BanPick_OnSetupEnd);
 	}
 
 	private void OnFormationSetupStart(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
@@ -211,7 +211,7 @@ public class PVPBanPickState : BattleStateBase
 			long num = GameStaticVar.playerContext.GameSessionStartTime;
 			if (Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				num = Singleton<BattleManager>.Instance.mainBattle._0024rZC();
+				num = Singleton<BattleManager>.Instance.mainBattle._0024ted();
 			}
 			Singleton<PeakArenaManager>.Instance.realTimeProcess.RecoverTimerFromGameContext(num);
 		}
@@ -237,10 +237,10 @@ public class PVPBanPickState : BattleStateBase
 			long num = 0L;
 			foreach (IBattleCommand item in _1)
 			{
-				switch (item._0024ndd())
+				switch (item._0024pHd())
 				{
 				case BattleCommandType.GetReady:
-					if (item._0024Ndd() is RawBattleCommandGetReady rawBattleCommandGetReady && !m_hasEnterBanPick)
+					if (item._0024PHd() is RawBattleCommandGetReady rawBattleCommandGetReady && !m_hasEnterBanPick)
 					{
 						m_hasEnterBanPick = true;
 						num = rawBattleCommandGetReady.GetReadyTime;
@@ -248,10 +248,10 @@ public class PVPBanPickState : BattleStateBase
 					}
 					break;
 				case BattleCommandType.BanPick:
-					if (item._0024Ndd() is RawBattleCommandBanPick rawBattleCommandBanPick && m_hasEnterBanPick)
+					if (item._0024PHd() is RawBattleCommandBanPick rawBattleCommandBanPick && m_hasEnterBanPick)
 					{
 						num = rawBattleCommandBanPick.ExecuteTime;
-						Singleton<EventManager>.Instance._0024tNb(EventID.BanPick_OnCommandNtf, rawBattleCommandBanPick._0024Mdd(), rawBattleCommandBanPick.BanPickType, rawBattleCommandBanPick.TargetCharIds);
+						Singleton<EventManager>.Instance._0024WNb(EventID.BanPick_OnCommandNtf, rawBattleCommandBanPick._0024OHd(), rawBattleCommandBanPick.BanPickType, rawBattleCommandBanPick.TargetCharIds);
 					}
 					break;
 				}
@@ -264,10 +264,10 @@ public class PVPBanPickState : BattleStateBase
 		}
 		foreach (IBattleCommand item2 in _1)
 		{
-			switch (item2._0024ndd())
+			switch (item2._0024pHd())
 			{
 			case BattleCommandType.GetReady:
-				if (item2._0024Ndd() is RawBattleCommandGetReady rawBattleCommandGetReady2 && !m_hasEnterBanPick)
+				if (item2._0024PHd() is RawBattleCommandGetReady rawBattleCommandGetReady2 && !m_hasEnterBanPick)
 				{
 					m_hasEnterBanPick = true;
 					Singleton<PeakArenaManager>.Instance.EnterBanPickAfterMatchOk();
@@ -275,9 +275,9 @@ public class PVPBanPickState : BattleStateBase
 				}
 				break;
 			case BattleCommandType.BanPick:
-				if (item2._0024Ndd() is RawBattleCommandBanPick rawBattleCommandBanPick2 && m_hasEnterBanPick)
+				if (item2._0024PHd() is RawBattleCommandBanPick rawBattleCommandBanPick2 && m_hasEnterBanPick)
 				{
-					Singleton<EventManager>.Instance._0024tNb(EventID.BanPick_OnCommandNtf, rawBattleCommandBanPick2._0024Mdd(), rawBattleCommandBanPick2.BanPickType, rawBattleCommandBanPick2.TargetCharIds);
+					Singleton<EventManager>.Instance._0024WNb(EventID.BanPick_OnCommandNtf, rawBattleCommandBanPick2._0024OHd(), rawBattleCommandBanPick2.BanPickType, rawBattleCommandBanPick2.TargetCharIds);
 					Singleton<PeakArenaManager>.Instance.realTimeProcess.RecoverTimerFromGameContext(rawBattleCommandBanPick2.ExecuteTime);
 				}
 				break;

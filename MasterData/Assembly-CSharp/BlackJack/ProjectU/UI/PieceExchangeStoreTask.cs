@@ -65,14 +65,14 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 		}
 		foreach (ConfigDataCardPoolExchangeInfo exchangeCfg in _1.ExchangeCfgList)
 		{
-			if (GameStaticVar.gamePlayer._0024JRD(exchangeCfg.ID) < exchangeCfg.ExchangeTimes && exchangeCfg.BeforeExchangeItems.All((ItemInfo itemInfo) => GameStaticVar.gamePlayer._0024MOd(itemInfo.ItemId, itemInfo.ItemType) >= itemInfo.Count))
+			if (GameStaticVar.gamePlayer._0024bxD(exchangeCfg.ID) < exchangeCfg.ExchangeTimes && exchangeCfg.BeforeExchangeItems.All((ItemInfo itemInfo) => GameStaticVar.gamePlayer._0024Qtd(itemInfo.ItemId, itemInfo.ItemType) >= itemInfo.Count))
 			{
 				return true;
 			}
 		}
 		foreach (ConfigDataCardPoolExchangeNewInfo item in _1.ExchangeCfgNew)
 		{
-			if (!GameStaticVar.gamePlayer._0024ucD(item.OtherConsumeItems))
+			if (!GameStaticVar.gamePlayer._0024ShD(item.OtherConsumeItems))
 			{
 				continue;
 			}
@@ -80,15 +80,15 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 			{
 				return true;
 			}
-			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(_1.ID);
-			List<int> list = ((!cardPoolInfo._0024LKb()) ? item.ExchangeItemIds : (from num in cardPoolInfo._0024nKb()
+			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1.ID);
+			List<int> list = ((!cardPoolInfo._0024pKb()) ? item.ExchangeItemIds : (from num in cardPoolInfo._0024QKb()
 				select ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(num) into configDataCardItemsInfo
 				select ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCardItemsInfo.CardItems.get_Item(0).ItemId).FragmentItem_ID).ToList());
 			foreach (int item2 in list)
 			{
 				foreach (int item3 in list)
 				{
-					if (item2 != item3 && GameStaticVar.gamePlayer._0024kRD(item.ID, item2, item3) < item.ExchangeTimes && GameStaticVar.gamePlayer._0024MOd(item2, ItemType.ItemType_CharacterFragment) >= item.ItemNum)
+					if (item2 != item3 && GameStaticVar.gamePlayer._0024BxD(item.ID, item2, item3) < item.ExchangeTimes && GameStaticVar.gamePlayer._0024Qtd(item2, ItemType.ItemType_CharacterFragment) >= item.ItemNum)
 					{
 						return true;
 					}
@@ -184,8 +184,8 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 				m_allExchangeItems.Add((item.OtherConsumeItems, item.OtherGiveItems, item.ID, true));
 				continue;
 			}
-			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024IRD(m_cardPoolInfo.ID);
-			List<int> list = ((!cardPoolInfo._0024LKb()) ? item.ExchangeItemIds : (from num in cardPoolInfo._0024nKb()
+			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(m_cardPoolInfo.ID);
+			List<int> list = ((!cardPoolInfo._0024pKb()) ? item.ExchangeItemIds : (from num in cardPoolInfo._0024QKb()
 				select ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(num) into configDataCardItemsInfo
 				select ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCardItemsInfo.CardItems.get_Item(0).ItemId).FragmentItem_ID).ToList());
 			foreach (int item2 in list)

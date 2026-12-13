@@ -20,7 +20,7 @@ public class MonsterRefinerUseSpellEndProcessClip : ActionProcessClip
 		}
 		if (Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId != actionProcessMonsterRefinerUseSpellEnd.m_controllerId)
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattlePlayerInfoChange);
+			Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
 			End();
 			return;
 		}
@@ -39,8 +39,8 @@ public class MonsterRefinerUseSpellEndProcessClip : ActionProcessClip
 	private void OnCardCostUpdateEnd()
 	{
 		ActionProcessMonsterRefinerUseSpellEnd actionProcessMonsterRefinerUseSpellEnd = m_actionProcess as ActionProcessMonsterRefinerUseSpellEnd;
-		Singleton<EventManager>.Instance._0024sNb(EventID.SouShenBattlePlayRefinerSkillEnd, actionProcessMonsterRefinerUseSpellEnd.m_controllerId);
-		Singleton<EventManager>.Instance._0024RNb(EventID.SouShenBattlePlayerInfoChange);
+		Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattlePlayRefinerSkillEnd, actionProcessMonsterRefinerUseSpellEnd.m_controllerId);
+		Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattlePlayerInfoChange);
 		End();
 	}
 }

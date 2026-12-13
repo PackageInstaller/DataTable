@@ -87,7 +87,7 @@ public class PieceExchangeStore : UIControllerBase
 		CommonLogicUtil.ConvertDropIdToBagItemBase(m_curPool.SelectMaxStarUpCharacterExtraDropId, out var _2);
 		if (_2 != null && _2.Count > 0)
 		{
-			num = playerContext.GamePlayer._0024MOd(_2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
+			num = playerContext.GamePlayer._0024Qtd(_2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
 		}
 		m_txtExhcangeItemNum.text = num.ToString();
 		ConfigDataConfigableConst configDataConfigableConst = ConfigDataLoader.Instance.GetConfigDataConfigableConst(668);
@@ -96,7 +96,7 @@ public class PieceExchangeStore : UIControllerBase
 			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataConfigableConst.Value, out _2);
 			if (_2 != null && _2.Count > 0)
 			{
-				num = playerContext.GamePlayer._0024MOd(_2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
+				num = playerContext.GamePlayer._0024Qtd(_2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
 			}
 			m_txtExhcangeItem1Num.SetTextSafely(num);
 		}

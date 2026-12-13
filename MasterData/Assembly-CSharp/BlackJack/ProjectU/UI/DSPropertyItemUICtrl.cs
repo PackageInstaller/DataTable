@@ -18,7 +18,7 @@ public class DSPropertyItemUICtrl : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			m_propname.text = ((_1 != null) ? _1 : ConfigDataUtils._0024kGb(_1.NameStrKey));
+			m_propname.text = ((_1 != null) ? _1 : ConfigDataUtils._0024MGb(_1.NameStrKey));
 			m_propvalue.text = "+" + CharacterUtil.GetPropertyValueById(_1.ID, _1);
 			m_propvalue.SetActiveSafely(_1: true);
 		}

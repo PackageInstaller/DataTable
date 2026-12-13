@@ -202,7 +202,7 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 
 	private void ReceiveReward(TaiWuXSHandBookInfo _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024ZzD(m_entryId, _1.XiShuaiNum, out var _2))
+		if (!GameStaticVar.gamePlayer._0024XEe(m_entryId, _1.XiShuaiNum, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			RefreshRuntimeData();

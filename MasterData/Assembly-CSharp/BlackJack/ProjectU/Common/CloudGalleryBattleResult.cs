@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class CloudGalleryBattleResult
 {
 	[CompilerGenerated]
-	private int _0024ZDA;
+	private int _0024CeA;
 
 	[CompilerGenerated]
-	private int _0024aeA;
+	private int _0024deA;
 
 	[CompilerGenerated]
-	private int _0024AeA;
+	private int _0024DeA;
 
 	[CompilerGenerated]
-	private List<int> _0024beA;
+	private List<int> _0024eeA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZDA;
+			return _0024CeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZDA = value;
+			_0024CeA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class CloudGalleryBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024aeA;
+			return _0024deA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aeA = value;
+			_0024deA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class CloudGalleryBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024AeA;
+			return _0024DeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AeA = value;
+			_0024DeA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class CloudGalleryBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024beA;
+			return _0024eeA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024beA = value;
+			_0024eeA = value;
 		}
 	}
 

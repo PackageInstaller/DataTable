@@ -16,7 +16,7 @@ public class NotifyCombatBloodUIStateProcessClip : ProcessClip
 
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.CombatBloodPositionChange, isOwnerTeam);
+		Singleton<EventManager>.Instance._0024VNb(EventID.CombatBloodPositionChange, isOwnerTeam);
 		End();
 	}
 }

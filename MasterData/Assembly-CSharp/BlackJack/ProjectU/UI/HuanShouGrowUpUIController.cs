@@ -47,7 +47,7 @@ public class HuanShouGrowUpUIController : UIControllerBase
 	public void UpdatePanel(ConfigDataSBSectHuanShouBaseInfo _1)
 	{
 		m_huanShouConf = _1;
-		m_titleText.text = ConfigDataUtils._0024kGb(m_huanShouConf.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(m_huanShouConf.NameStrKey);
 		ShowBasicProp();
 	}
 

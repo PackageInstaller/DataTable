@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouBossInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024uUA;
+	private DateTime _0024lWA;
 
 	[CompilerGenerated]
-	private Dictionary<int, XiyouBossBattleInfo> _0024UUA;
+	private Dictionary<int, XiyouBossBattleInfo> _0024LWA;
 
 	public DateTime UnlockTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uUA;
+			return _0024lWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uUA = value;
+			_0024lWA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class XiyouBossInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UUA;
+			return _0024LWA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024UUA = value;
+			_0024LWA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class XiyouBossInfo
 		BossBattleInfos = new Dictionary<int, XiyouBossBattleInfo>();
 	}
 
-	public bool _0024mnb()
+	public bool _0024Pnb()
 	{
 		return UnlockTime != DateTime.MinValue;
 	}
 
-	public XiyouBossBattleInfo _0024Mnb(int _1)
+	public XiyouBossBattleInfo _0024qnb(int _1)
 	{
 		if (!BossBattleInfos.TryGetValue(_1, out var value))
 		{

@@ -19,14 +19,14 @@ public class UnchartedSpecialActivityButtonConfig : UnchartedButtonConfig
 
 	public bool CheckActive()
 	{
-		return GameStaticVar.gamePlayer._0024LpD(m_gameFuncType);
+		return GameStaticVar.gamePlayer._0024BUD(m_gameFuncType);
 	}
 
 	protected override void OnRefresh()
 	{
 		if (m_gameFuncType == GameFunctionType.GameFunctionType_OldRegionBattle)
 		{
-			int? num = GameStaticVar.gamePlayer._0024ETd();
+			int? num = GameStaticVar.gamePlayer._0024Oyd();
 			if (num.HasValue)
 			{
 				ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(num.Value);

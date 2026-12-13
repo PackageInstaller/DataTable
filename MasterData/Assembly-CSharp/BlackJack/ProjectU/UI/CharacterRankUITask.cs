@@ -139,8 +139,8 @@ public class CharacterRankUITask(string _1) : UITask(typeof(CharacterRankUITask)
 	protected void UpdateRankingList(RankingListType _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024vkb(_1, m_charId);
-		RankingListInfo rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024BUd(text) : null);
+		string text = RankingListHelper._0024Ykb(_1, m_charId);
+		RankingListInfo rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
 		if (rankingListInfo == null)
 		{
 			RankingListNetTask rankingListNetTask = new RankingListNetTask(_1, m_charId);
@@ -182,8 +182,8 @@ public class CharacterRankUITask(string _1) : UITask(typeof(CharacterRankUITask)
 	private void ShowContent(RankingListType _1, bool _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024vkb(_1, m_charId);
-		RankingListInfo rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024BUd(text) : null);
+		string text = RankingListHelper._0024Ykb(_1, m_charId);
+		RankingListInfo rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
 		m_rankCtrller.m_curRankCharId = m_charId;
 		m_rankCtrller.ShowRankingList(rankingListInfo, _1);
 	}
@@ -220,7 +220,7 @@ public class CharacterRankUITask(string _1) : UITask(typeof(CharacterRankUITask)
 		{
 			Debug.LogWarning($"RankingList {m_rankingListType} PlayerClick userSummary Error score={playerInfo?.Score ?? 0}");
 		}
-		else if (!(playerInfo.UserSummary.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		else if (!(playerInfo.UserSummary.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(playerInfo.UserSummary, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)

@@ -101,14 +101,14 @@ public class CommonUtility
 
 	public static void ShowErrorCodeStringInfo(int _1)
 	{
-		string text = ConfigDataUtils._0024lGb(_1);
+		string text = ConfigDataUtils._0024NGb(_1);
 		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
 		TipWindowUITask.ShowTipWindow(text);
 	}
 
 	public static void ShowErroCodesStringInfoAndSpecial(int _1)
 	{
-		string text = ConfigDataUtils._0024lGb(_1);
+		string text = ConfigDataUtils._0024NGb(_1);
 		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
 		TipWindowUITask.ShowTipWindow(text);
 		if (_1 == 2005 || _1 == 5105)
@@ -119,7 +119,7 @@ public class CommonUtility
 
 	public static void ShowErrorCodeMessageBox(int _1, Action _1)
 	{
-		string text = ConfigDataUtils._0024lGb(_1);
+		string text = ConfigDataUtils._0024NGb(_1);
 		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
 		MessageBox.Show(text, _1);
 	}
@@ -132,7 +132,7 @@ public class CommonUtility
 		{
 			uITaskBase.Stop();
 		}
-		string text = ConfigDataUtils._0024lGb(_1);
+		string text = ConfigDataUtils._0024NGb(_1);
 		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
 		MessageBox.Show(text, _1, MessageBoxType.System);
 	}
@@ -141,8 +141,8 @@ public class CommonUtility
 	{
 		if (_1 == GameFunctionType.GameFunctionType_RiftChapter)
 		{
-			string arg = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1).NameStrKey);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelXIsNotOpenYet), arg));
+			string arg = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1).NameStrKey);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelXIsNotOpenYet), arg));
 		}
 	}
 
@@ -165,7 +165,7 @@ public class CommonUtility
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024kGb(configDataGameFunctionOpenInfo.MessageStrKey));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataGameFunctionOpenInfo.MessageStrKey));
 		}
 	}
 
@@ -189,7 +189,7 @@ public class CommonUtility
 	{
 		if (!(_1 is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable) || uIIntentReturnable.PrevTaskIntent.TargetTaskName == "WorldMapUITask")
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.WorldMap_OnEnterMapEnd);
+			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnEnterMapEnd);
 		}
 	}
 
@@ -278,30 +278,17 @@ public class CommonUtility
 
 	public static Vector3 GetTouchPosition()
 	{
-		Vector3 zero = Vector3.zero;
-		if (Input.touchCount > 0)
-		{
-			return Input.GetTouch(0).position;
-		}
-		return zero;
+		return Input.mousePosition;
 	}
 
 	public static bool GetTouchDown()
 	{
-		if (Input.touchCount > 0)
-		{
-			return Input.GetTouch(0).phase == TouchPhase.Began;
-		}
-		return false;
+		return Input.GetMouseButtonDown(0);
 	}
 
 	public static bool GetTouchUp()
 	{
-		if (Input.touchCount > 0)
-		{
-			return Input.GetTouch(0).phase == TouchPhase.Ended;
-		}
-		return false;
+		return Input.GetMouseButtonUp(0);
 	}
 
 	public static bool IsTouchUI()
@@ -532,23 +519,23 @@ public class CommonUtility
 
 	public static int GetReconnectBattleId()
 	{
-		return PlayerPrefs.GetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024PeD()}");
+		return PlayerPrefs.GetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024ojD()}");
 	}
 
 	public static int GetReconnectBattleCount()
 	{
-		return PlayerPrefs.GetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024PeD()}");
+		return PlayerPrefs.GetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024ojD()}");
 	}
 
 	public static void SetReconnectBattleId(int _1)
 	{
-		PlayerPrefs.SetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024PeD()}", _1);
+		PlayerPrefs.SetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024ojD()}", _1);
 		PlayerPrefs.Save();
 	}
 
 	public static void SetReconnectBattleCount(int _1)
 	{
-		PlayerPrefs.SetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024PeD()}", _1);
+		PlayerPrefs.SetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024ojD()}", _1);
 		PlayerPrefs.Save();
 	}
 
@@ -588,7 +575,7 @@ public class CommonUtility
 		}
 		try
 		{
-			int num = _1.BattleActorInfo.BattleActor._0024SeC();
+			int num = _1.BattleActorInfo.BattleActor._0024OIC();
 			if (num <= 0)
 			{
 				return _1;
@@ -644,8 +631,8 @@ public class CommonUtility
 		{
 			return _1;
 		}
-		int num = _1._0024SeC();
-		if (_1._0024PGD() == StaticActorSourceFromType.FriendAid || _1._0024PGD() == StaticActorSourceFromType.BotGameAid)
+		int num = _1._0024OIC();
+		if (_1._0024oLD() == StaticActorSourceFromType.FriendAid || _1._0024oLD() == StaticActorSourceFromType.BotGameAid)
 		{
 			return _1;
 		}
@@ -663,7 +650,7 @@ public class CommonUtility
 		{
 			return _1;
 		}
-		int num = battleActorChar._0024SeC();
+		int num = battleActorChar._0024OIC();
 		return GetEffectSkinSkillIcon(_1, num);
 	}
 

@@ -10,15 +10,15 @@ public class MaxedStaticActorPool : StaticActorPoolBase
 	{
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = StaticActor.Builder._0024SnB(item, StaticActorSourceFromType.MaxLevelActorPool);
+			IStaticActor staticActor = StaticActor.Builder._0024NoB(item, StaticActorSourceFromType.MaxLevelActorPool);
 			if (staticActor != null)
 			{
-				_0024bRb(staticActor);
+				_0024eRb(staticActor);
 			}
 		}
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
 		return _1 == StaticActorPoolType.StaticActorPoolType_Maxed;
 	}

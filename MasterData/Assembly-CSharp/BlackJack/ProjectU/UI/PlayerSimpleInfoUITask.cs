@@ -93,7 +93,7 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 	public static void ShowPlayerSimpleInfoWithNet(string _1, Vector3 _1, PostionType _1 = PostionType.Right, UIIntent _1 = null, PlayerSimpleInfoFromType _1 = PlayerSimpleInfoFromType.Friend, Action _1 = null)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!(_1 != projectUPlayerContext.GamePlayer._0024PeD()))
+		if (!(_1 != projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			return;
 		}
@@ -258,7 +258,7 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 			bool flag = IsInBattle();
 			bool flag2 = false;
 			bool flag3 = false;
-			bool flag4 = m_playerContext.GamePlayer._0024Asd(m_userSummary.UserId);
+			bool flag4 = m_playerContext.GamePlayer._0024EWd(m_userSummary.UserId);
 			m_mainCtrl.UpdatePlayerInfo(m_userSummary, flag4, flag3, flag, flag2, m_panelFromType);
 		}
 	}
@@ -283,7 +283,7 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		{
 			EventOnPrivateChatButtonClick(m_userSummary);
 		}
-		Singleton<EventManager>.Instance._0024sNb(EventID.PlayerSimpleUI_PrivateChat, m_userSummary);
+		Singleton<EventManager>.Instance._0024VNb(EventID.PlayerSimpleUI_PrivateChat, m_userSummary);
 		ClosePanel();
 	}
 
@@ -335,7 +335,7 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 	private void PlayerSimpleInfoUIController_OnDeleteFriend(UserSummary _1)
 	{
 		m_deleteFriendUserID = _1.UserId;
-		MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Friend_ConfirmDeleteFriend), _1.Name), OnDeleteFreindDialogBoxCallback, null);
+		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Friend_ConfirmDeleteFriend), _1.Name), OnDeleteFreindDialogBoxCallback, null);
 	}
 
 	private void OnDeleteFreindDialogBoxCallback()
@@ -388,7 +388,7 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 
 	private void PlayerSimpleInfoUIController_OnBlock(string _1)
 	{
-		if (m_playerContext.GamePlayer._0024PeD() != _1)
+		if (m_playerContext.GamePlayer._0024ojD() != _1)
 		{
 			PlayerBlockNetTask playerBlockNetTask = new PlayerBlockNetTask(_1);
 			playerBlockNetTask.EventOnStop += (Task task) =>
@@ -480,6 +480,6 @@ public class PlayerSimpleInfoUITask(string _1) : UITask(_1)
 		{
 			EventOnClose(this);
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.PlayerSimpleUI_Close);
+		Singleton<EventManager>.Instance._0024vNb(EventID.PlayerSimpleUI_Close);
 	}
 }

@@ -30,14 +30,14 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		Singleton<EventManager>.Instance._0024nNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
+		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
 		m_damageUIPrefab = m_resourceContainer.GetAsset<GameObject>("DamageUIPrefab");
 	}
 
 	public override void Clear()
 	{
 		base.Clear();
-		Singleton<EventManager>.Instance._0024PNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
+		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.BaseSceneCameraSwitch, EventOnBaseCameraSwitch);
 		foreach (DamageUIController item in m_skillAnnounceContainer)
 		{
 			item.Clear();
@@ -57,7 +57,7 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 		{
 			m_damageParam.Add(_1);
 		}
-		else if (Grid2D._0024afb(_1.m_grid, Grid2D.Null) && !CheckIsFireImmediately(_1.m_grid))
+		else if (Grid2D._0024Bfb(_1.m_grid, Grid2D.Null) && !CheckIsFireImmediately(_1.m_grid))
 		{
 			m_damageParam.Add(_1);
 		}
@@ -70,7 +70,7 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 	private void ShowDamage(ActorDamageParam _1, float _1)
 	{
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.m_actorId);
-		if (sceneActor == null && Grid2D._0024ZEb(_1.m_grid, Grid2D.Null))
+		if (sceneActor == null && Grid2D._0024bfb(_1.m_grid, Grid2D.Null))
 		{
 			return;
 		}
@@ -125,7 +125,7 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 	{
 		foreach (DamageUIController skillAnnounce in m_skillAnnounces)
 		{
-			if (Grid2D._0024ZEb(_1, skillAnnounce.Grid))
+			if (Grid2D._0024bfb(_1, skillAnnounce.Grid))
 			{
 				return false;
 			}
@@ -136,11 +136,11 @@ public class BattleSceneBloodDamageUIController : UIControllerBase
 	private void ProcessNextDamage(int _1, Grid2D _1)
 	{
 		ActorDamageParam actorDamageParam = null;
-		if (Grid2D._0024afb(_1, Grid2D.Null))
+		if (Grid2D._0024Bfb(_1, Grid2D.Null))
 		{
 			foreach (ActorDamageParam item in m_damageParam)
 			{
-				if (Grid2D._0024ZEb(item.m_grid, _1))
+				if (Grid2D._0024bfb(item.m_grid, _1))
 				{
 					actorDamageParam = item;
 					break;

@@ -28,11 +28,11 @@ public static class SouShenCardGroupEditUtil
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 			if (configDataCharacterInfo == null)
 			{
-				return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip3), UIUtility.GetChineseNumbers(_1.SortId));
+				return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip3), UIUtility.GetChineseNumbers(_1.SortId));
 			}
 			return $"{configDataCharacterInfo.Name}·{UIUtility.GetChineseNumbers(_1.SortId)}";
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip3), UIUtility.GetChineseNumbers(_1.SortId));
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip3), UIUtility.GetChineseNumbers(_1.SortId));
 	}
 
 	public static int GetGroupCardCount(SouShenCardGroupInfo _1)
@@ -66,13 +66,13 @@ public static class SouShenCardGroupEditUtil
 		}
 		if (_1 == ENSouShenCardGroupCardType.Character || _1 == ENSouShenCardGroupCardType.Refiner)
 		{
-			if (projectUPlayerContext.GamePlayer._0024ahD(_1) == null)
+			if (projectUPlayerContext.GamePlayer._0024qmD(_1) == null)
 			{
 				return 0;
 			}
 			return 1;
 		}
-		SouShenGuildHallInfo souShenGuildHallInfo = projectUPlayerContext.GamePlayer._0024xYD();
+		SouShenGuildHallInfo souShenGuildHallInfo = projectUPlayerContext.GamePlayer._0024vee();
 		if (souShenGuildHallInfo == null)
 		{
 			return 0;
@@ -108,12 +108,12 @@ public static class SouShenCardGroupEditUtil
 		}
 		default:
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024czD(_1);
+			SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024aEe(_1);
 			bool num = souShenCardGroupInfo?.CharacterCards.ContainsKey(_1) ?? false;
 			int num2 = configDataSouShenCardInfo.InitCost;
 			if (num)
 			{
-				num2 += souShenCardGroupInfo.CharacterCards.get_Item(_1)._0024aLb() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
+				num2 += souShenCardGroupInfo.CharacterCards.get_Item(_1)._0024DLb() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
 			}
 			else
 			{
@@ -150,7 +150,7 @@ public static class SouShenCardGroupEditUtil
 			int num2 = configDataSouShenCardInfo.InitCost;
 			if (num)
 			{
-				num2 += _1.CharacterCards.get_Item(_1)._0024aLb() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
+				num2 += _1.CharacterCards.get_Item(_1)._0024DLb() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
 			}
 			return num2 / 100;
 		}
@@ -235,23 +235,23 @@ public static class SouShenCardGroupEditUtil
 			_1 = new List<int>();
 		}
 		_1.Clear();
-		SouShenGuildHallInfo souShenGuildHallInfo = projectUPlayerContext.GamePlayer._0024xYD();
+		SouShenGuildHallInfo souShenGuildHallInfo = projectUPlayerContext.GamePlayer._0024vee();
 		switch (_1)
 		{
 		case ENSouShenCardGroupViewType.All:
 			switch (_1)
 			{
 			case ENSouShenCardGroupCardType.Refiner:
-				_1.AddRange(projectUPlayerContext.GamePlayer._0024FWd());
+				_1.AddRange(projectUPlayerContext.GamePlayer._0024PbD());
 				break;
 			case ENSouShenCardGroupCardType.Character:
-				_1.AddRange(projectUPlayerContext.GamePlayer._0024GWd());
+				_1.AddRange(projectUPlayerContext.GamePlayer._0024QbD());
 				break;
 			case ENSouShenCardGroupCardType.Monster:
-				_1.AddRange(projectUPlayerContext.GamePlayer._0024HWd());
+				_1.AddRange(projectUPlayerContext.GamePlayer._0024RbD());
 				break;
 			case ENSouShenCardGroupCardType.Spell:
-				_1.AddRange(projectUPlayerContext.GamePlayer._0024IWd());
+				_1.AddRange(projectUPlayerContext.GamePlayer._0024SbD());
 				break;
 			}
 			return;
@@ -260,9 +260,9 @@ public static class SouShenCardGroupEditUtil
 			{
 			case ENSouShenCardGroupCardType.Refiner:
 			{
-				foreach (int item in projectUPlayerContext.GamePlayer._0024FWd())
+				foreach (int item in projectUPlayerContext.GamePlayer._0024PbD())
 				{
-					if (projectUPlayerContext.GamePlayer._0024ahD(item) != null)
+					if (projectUPlayerContext.GamePlayer._0024qmD(item) != null)
 					{
 						_1.Add(item);
 					}
@@ -271,9 +271,9 @@ public static class SouShenCardGroupEditUtil
 			}
 			case ENSouShenCardGroupCardType.Character:
 			{
-				foreach (int item2 in projectUPlayerContext.GamePlayer._0024GWd())
+				foreach (int item2 in projectUPlayerContext.GamePlayer._0024QbD())
 				{
-					if (projectUPlayerContext.GamePlayer._0024ahD(item2) != null)
+					if (projectUPlayerContext.GamePlayer._0024qmD(item2) != null)
 					{
 						_1.Add(item2);
 					}
@@ -317,9 +317,9 @@ public static class SouShenCardGroupEditUtil
 		{
 		case ENSouShenCardGroupCardType.Refiner:
 		{
-			foreach (int item3 in projectUPlayerContext.GamePlayer._0024FWd())
+			foreach (int item3 in projectUPlayerContext.GamePlayer._0024PbD())
 			{
-				if (projectUPlayerContext.GamePlayer._0024ahD(item3) == null)
+				if (projectUPlayerContext.GamePlayer._0024qmD(item3) == null)
 				{
 					_1.Add(item3);
 				}
@@ -328,9 +328,9 @@ public static class SouShenCardGroupEditUtil
 		}
 		case ENSouShenCardGroupCardType.Character:
 		{
-			foreach (int item4 in projectUPlayerContext.GamePlayer._0024GWd())
+			foreach (int item4 in projectUPlayerContext.GamePlayer._0024QbD())
 			{
-				if (projectUPlayerContext.GamePlayer._0024ahD(item4) == null)
+				if (projectUPlayerContext.GamePlayer._0024qmD(item4) == null)
 				{
 					_1.Add(item4);
 				}
@@ -339,7 +339,7 @@ public static class SouShenCardGroupEditUtil
 		}
 		case ENSouShenCardGroupCardType.Monster:
 		{
-			foreach (int item5 in projectUPlayerContext.GamePlayer._0024HWd())
+			foreach (int item5 in projectUPlayerContext.GamePlayer._0024RbD())
 			{
 				if (souShenGuildHallInfo == null || !souShenGuildHallInfo.MonsterCardIds.ContainsKey(item5))
 				{
@@ -350,7 +350,7 @@ public static class SouShenCardGroupEditUtil
 		}
 		case ENSouShenCardGroupCardType.Spell:
 		{
-			foreach (int item6 in projectUPlayerContext.GamePlayer._0024IWd())
+			foreach (int item6 in projectUPlayerContext.GamePlayer._0024SbD())
 			{
 				if (souShenGuildHallInfo == null || !souShenGuildHallInfo.SpellCardIds.ContainsKey(item6))
 				{
@@ -373,7 +373,7 @@ public static class SouShenCardGroupEditUtil
 		{
 			return false;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024czD(_1);
+		SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024aEe(_1);
 		if (souShenCardGroupInfo == null)
 		{
 			return false;
@@ -394,7 +394,7 @@ public static class SouShenCardGroupEditUtil
 		{
 			return 0;
 		}
-		SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024czD(_1);
+		SouShenCardGroupInfo souShenCardGroupInfo = projectUPlayerContext.GamePlayer._0024aEe(_1);
 		if (souShenCardGroupInfo == null)
 		{
 			return 0;
@@ -434,10 +434,10 @@ public static class SouShenCardGroupEditUtil
 	public static void SendRenameReq(int _1, string _1, Action<bool> _1 = null)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		SouShenCardGroupInfo souShenCardGroupInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024czD(_1) : null);
+		SouShenCardGroupInfo souShenCardGroupInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024aEe(_1) : null);
 		_1 = _1.Trim();
 		string groupName = GetGroupName(souShenCardGroupInfo);
-		if (souShenCardGroupInfo == null || _1 == groupName || string.IsNullOrEmpty(_1) || !projectUPlayerContext.GamePlayer._0024azD(_1, _1, out var _))
+		if (souShenCardGroupInfo == null || _1 == groupName || string.IsNullOrEmpty(_1) || !projectUPlayerContext.GamePlayer._0024yee(_1, _1, out var _))
 		{
 			if (_1 != null)
 			{
@@ -467,7 +467,7 @@ public static class SouShenCardGroupEditUtil
 
 	public static void SendCreateGroupReq(Action<bool, int> _1 = null)
 	{
-		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024YYD(out var _2))
+		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Wee(out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -490,7 +490,7 @@ public static class SouShenCardGroupEditUtil
 
 	public static void DelGroup(int _1, Action<bool> _1 = null)
 	{
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip4), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip4), () =>
 		{
 			SendDelGroupReq(_1, _1);
 		}, null, MessageBoxType.Normal, _1: true);
@@ -516,7 +516,7 @@ public static class SouShenCardGroupEditUtil
 
 	public static void ExportGroupCode(int _1, Action<bool, string> _1 = null, bool _1 = false)
 	{
-		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024FzD(_1, out var _2))
+		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024DEe(_1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -550,7 +550,7 @@ public static class SouShenCardGroupEditUtil
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SouShenCardGroupEditTip1);
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip2), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip2), () =>
 		{
 			GetExportInfo(exportkey, (bool flag, SouShenCardGroupExportInfo souShenCardGroupExportInfo, bool flag2) =>
 			{
@@ -586,7 +586,7 @@ public static class SouShenCardGroupEditUtil
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SouShenCardGroupEditTip1);
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SouShenCardGroupEditTip12), () =>
+		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardGroupEditTip12), () =>
 		{
 			GetExportInfo(exportkey, (bool flag, SouShenCardGroupExportInfo souShenCardGroupExportInfo, bool flag2) =>
 			{
@@ -651,14 +651,14 @@ public static class SouShenCardGroupEditUtil
 		{
 			return false;
 		}
-		return !projectUPlayerContext.GamePlayer._0024SUd(GameFunctionType.GameFunctionType_SouShenCardGroup, (int)_1, _1);
+		return !projectUPlayerContext.GamePlayer._0024CZd(GameFunctionType.GameFunctionType_SouShenCardGroup, (int)_1, _1);
 	}
 
 	public static void RemoveRedPoint(ENSouShenCardGroupCardType _1, int _1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024sUd(GameFunctionType.GameFunctionType_SouShenCardGroup, (int)_1, _1);
+			projectUPlayerContext.GamePlayer._0024cZd(GameFunctionType.GameFunctionType_SouShenCardGroup, (int)_1, _1);
 		}
 	}
 }

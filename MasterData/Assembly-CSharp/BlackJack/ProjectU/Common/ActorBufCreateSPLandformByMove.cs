@@ -10,53 +10,53 @@ public class ActorBufCreateSPLandformByMove : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		List<BattleGrid> list = _0024El()._0024tYC().m_path;
+		List<BattleGrid> list = _0024El()._0024vdd().m_path;
 		if (list.Count == 0 && _0024lM())
 		{
 			list = new List<BattleGrid>();
-			BattleGrid item = m_owner._0024WbC();
+			BattleGrid item = m_owner._0024SFC();
 			list.Add(item);
 		}
 		BattleActorBase  = null;
-		int num = (int)m_owner._0024kbC();
-		int num2 = m_owner._0024JbC();
+		int num = (int)m_owner._0024gFC();
+		int num2 = m_owner._0024FFC();
 		if (_0024KM())
 		{
 			BattleActorChar battleActorChar = _0024bl();
 			if (battleActorChar != null)
 			{
-				num = (int)battleActorChar._0024kbC();
-				num2 = battleActorChar._0024JbC();
+				num = (int)battleActorChar._0024gFC();
+				num2 = battleActorChar._0024FFC();
 			}
 		}
-		m_owner._0024bab();
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupStart);
+		m_owner._0024Cab();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
 		foreach (BattleGrid item2 in list)
 		{
 			if (_0024kM())
 			{
-				BattleActorGroundBuf battleActorGroundBuf = item2._0024oH();
-				if (battleActorGroundBuf != null && battleActorGroundBuf.Config.ID == _0024JM() && battleActorGroundBuf.MasterID == m_owner._0024EbC())
+				BattleActorGroundBuf battleActorGroundBuf = item2._0024OH();
+				if (battleActorGroundBuf != null && battleActorGroundBuf.Config.ID == _0024JM() && battleActorGroundBuf.MasterID == m_owner._0024AFC())
 				{
 					continue;
 				}
 			}
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-			if (_0024El()._0024CAd(_0024JM(), num, num2, item2._0024dH().m_x, item2._0024dH().m_y, 0, out , out var _, m_owner))
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+			if (_0024El()._0024Efd(_0024JM(), num, num2, item2._0024DH().m_x, item2._0024DH().m_y, 0, out , out var _, m_owner))
 			{
 				if ( is BattleActorGroundBuf battleActorGroundBuf2)
 				{
-					battleActorGroundBuf2._0024FcA(m_owner._0024EbC());
+					battleActorGroundBuf2._0024dcA(m_owner._0024AFC());
 				}
-				m_owner._0024Kab(m_owner, );
+				m_owner._0024mab(m_owner, );
 			}
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
 		}
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-		m_owner._0024bab();
-		_0024El()._0024JAd();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+		m_owner._0024Cab();
+		_0024El()._0024Lfd();
 	}
 
 	protected int _0024JM()

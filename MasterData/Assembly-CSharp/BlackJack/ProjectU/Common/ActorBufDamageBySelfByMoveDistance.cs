@@ -13,7 +13,7 @@ public class ActorBufDamageBySelfByMoveDistance : ActorBufDamageBySelfBase
 
 	private int _0024An()
 	{
-		return m_owner._0024GEC();
+		return m_owner._0024CjC();
 	}
 
 	private int _0024bn()
@@ -36,12 +36,12 @@ public class ActorBufDamageBySelfByMoveDistance : ActorBufDamageBySelfBase
 		return m_confInfo.FuncParams.get_Item(18);
 	}
 
-	protected override bool _0024FGC()
+	protected override bool _0024clC()
 	{
 		return false;
 	}
 
-	protected override Fix64 _0024gGC()
+	protected override Fix64 _0024ClC()
 	{
 		int num = ((_0024An() >= _0024bn()) ? _0024bn() : _0024An());
 		if (num < _0024Bn())

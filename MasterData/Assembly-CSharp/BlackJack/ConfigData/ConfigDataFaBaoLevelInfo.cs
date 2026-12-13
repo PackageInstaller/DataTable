@@ -247,7 +247,7 @@ public sealed class ConfigDataFaBaoLevelInfo : IMessage<ConfigDataFaBaoLevelInfo
 		}
 	}
 
-	public string EnchantBufDescs => ConfigDataUtils._0024kGb(EnchantBufDescsStrKey);
+	public string EnchantBufDescs => ConfigDataUtils._0024MGb(EnchantBufDescsStrKey);
 
 	public int GetForgeSlotNum()
 	{

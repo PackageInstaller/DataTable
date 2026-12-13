@@ -16,10 +16,10 @@ public class ActorBufActiveCondSoulFireLevelCompare : ActorBufActiveCondBase
 		_0024Ih = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
-		int num = battleActorChar._0024fFC() - battleActorChar._0024FFC();
-		return PropertyCompare._0024Lf(_0024ih, num, _0024Ih);
+		int num = battleActorChar._0024BkC() - battleActorChar._0024ckC();
+		return PropertyCompare._0024mf(_0024ih, num, _0024Ih);
 	}
 }

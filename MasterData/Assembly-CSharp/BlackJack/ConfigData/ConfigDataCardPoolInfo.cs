@@ -929,7 +929,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DetailDescStrKey
@@ -944,7 +944,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string DetailDesc => ConfigDataUtils._0024kGb(DetailDescStrKey);
+	public string DetailDesc => ConfigDataUtils._0024MGb(DetailDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardPoolDescExtraTipStrKey
@@ -959,7 +959,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string CardPoolDescExtraTip => ConfigDataUtils._0024kGb(CardPoolDescExtraTipStrKey);
+	public string CardPoolDescExtraTip => ConfigDataUtils._0024MGb(CardPoolDescExtraTipStrKey);
 
 	[DebuggerNonUserCode]
 	public string CollectionDescTIpStrKey
@@ -974,7 +974,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string CollectionDescTIp => ConfigDataUtils._0024kGb(CollectionDescTIpStrKey);
+	public string CollectionDescTIp => ConfigDataUtils._0024MGb(CollectionDescTIpStrKey);
 
 	public bool CanExchange()
 	{

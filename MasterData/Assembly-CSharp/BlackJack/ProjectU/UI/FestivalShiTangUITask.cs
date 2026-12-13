@@ -61,10 +61,10 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 
 	public static bool HaveRedPoint()
 	{
-		int key = GameStaticVar.gamePlayer._0024FTD(FestivalSubEntryParamInstance.ShiTang.ActivityType)?._0024dCe() ?? 0;
+		int key = GameStaticVar.gamePlayer._0024xYD(FestivalSubEntryParamInstance.ShiTang.ActivityType)?._0024pIe() ?? 0;
 		ConfigDataLoader.Instance.GetAllRelatedActivityMissions().TryGetValue(key, out var value);
 		bool flag = CommonActivityAchievementUITask.HasRedPoint(value);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_ShiTang, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_ShiTang, flag ? 1 : 0);
 		return flag;
 	}
 
@@ -74,7 +74,7 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024FTD(FestivalSubEntryParamInstance.ShiTang.ActivityType)?._0024dCe() ?? 0;
+		int num = GameStaticVar.gamePlayer._0024xYD(FestivalSubEntryParamInstance.ShiTang.ActivityType)?._0024pIe() ?? 0;
 		int settingId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(num);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(settingId);
 		if (configDataUnrealSeaSetting == null)
@@ -82,7 +82,7 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 			Debug.LogError("FestivalShiTangUITask StartUITask settingId is invalid, activityId:" + num);
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaSetting.StartID))
+		if (!GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaSetting.StartID))
 		{
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(configDataUnrealSeaSetting.StartID);
 			CompleteDialogSection(settingId, configDataUnrealSeaInfo, (bool flag) =>
@@ -131,7 +131,7 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 			return;
 		}
 		ConfigDataUnrealSeaDialogSectionInfo conf = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1.DialogSectionId);
-		bool isComplete = GameStaticVar.gamePlayer._0024xTD(_1.ID);
+		bool isComplete = GameStaticVar.gamePlayer._0024OzD(_1.ID);
 		Action<int, int, List<BagItem>> sendMsgBack = (int num, int num2, List<BagItem> list) =>
 		{
 			if (num != 0)
@@ -265,8 +265,8 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 
 	private void OnExplainBtnClick(UIControllerBase _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(FestivalSubEntryParamInstance.ShiTang.ActivityType);
-		FunctionDescUITask.StartTask((iLBOperationalActivityBase == null) ? null : ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024dCe()));
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(FestivalSubEntryParamInstance.ShiTang.ActivityType);
+		FunctionDescUITask.StartTask((iLBOperationalActivityBase == null) ? null : ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024pIe()));
 	}
 
 	private void OnBackButtonClick(UIControllerBase _1)
@@ -298,7 +298,7 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 		if (IsActivityOpen(_1: true))
 		{
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(m_curSeaInfoIndex);
-			if (!GameStaticVar.gamePlayer._0024yTD(num, configDataUnrealSeaInfo.ID, out var _2))
+			if (!GameStaticVar.gamePlayer._0024PzD(num, configDataUnrealSeaInfo.ID, out var _2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 				return;
@@ -340,7 +340,7 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 	private void OnSeaItemClick(ConfigDataUnrealSeaInfo _1)
 	{
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
-		if (!GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2))
+		if (!GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -361,8 +361,8 @@ public class FestivalShiTangUITask(string _1) : UITask(_1)
 		for (int i = 0; i < m_unrealSeaInfoList.Count; i++)
 		{
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(i);
-			bool flag = GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, configDataUnrealSeaInfo.ID, out );
-			bool flag2 = GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaInfo.ID);
+			bool flag = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, configDataUnrealSeaInfo.ID, out );
+			bool flag2 = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaInfo.ID);
 			if ((flag && !flag2) | flag2)
 			{
 				curSeaInfoIndex = i;

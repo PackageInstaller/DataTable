@@ -72,7 +72,7 @@ public class HomeCharActor : HomeSceneActorBase, IPointerClickHandler, IEventSys
 			m_curPlayActionTime = PlayAnimation(GetRandomAnimation());
 			Debug.Log("OnPointerClick , t is " + m_curPlayActionTime);
 			m_isPlayInteractAnimation = true;
-			Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_CharClick, CharId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_CharClick, CharId);
 		}
 	}
 

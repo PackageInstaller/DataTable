@@ -93,7 +93,7 @@ public class ULRCollectCharacterClayUnitySceneUIController1 : UIControllerBase
 
 	private void TickInput()
 	{
-		TickFingerInput();
+		TickMouseInput();
 	}
 
 	private void TickMouseInput()

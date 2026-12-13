@@ -192,7 +192,7 @@ public sealed class ConfigDataCharacterStargazingStepInfo : IMessage<ConfigDataC
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterStargazingStepInfo()

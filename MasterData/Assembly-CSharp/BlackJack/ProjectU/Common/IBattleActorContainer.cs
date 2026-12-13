@@ -4,45 +4,45 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorContainer
 {
-	List<BattleTeamBase> _0024hqC();
+	List<BattleTeamBase> _0024JUC();
 
-	IEnumerable<BattleTeamBase> _0024HqC(BattleTeamType _1);
+	IEnumerable<BattleTeamBase> _0024kUC(BattleTeamType _1);
 
-	BattleActorBase _0024LqC(int _1, bool _1 = false);
+	BattleActorBase _0024oUC(int _1, bool _1 = false);
 
-	BattleActorChar _0024mqC(int _1, bool _1 = false);
+	BattleActorChar _0024OUC(int _1, bool _1 = false);
 
-	IEnumerable<BattleActorChar> _0024MqC(BattleTeamType _1);
+	IEnumerable<BattleActorChar> _0024pUC(BattleTeamType _1);
 
-	List<BattleActorChar> _0024nqC();
+	List<BattleActorChar> _0024PUC();
 
-	List<BattleActorChar> _0024NqC();
+	List<BattleActorChar> _0024qUC();
 
-	List<BattleActorChar> _0024oqC(bool _1 = false);
+	List<BattleActorChar> _0024QUC(bool _1 = false);
 
-	BattleActorChar _0024RqC(Grid2D _1);
+	BattleActorChar _0024uUC(Grid2D _1);
 
-	BattleActorFacilitie _0024sqC(Grid2D _1);
+	BattleActorFacilitie _0024UUC(Grid2D _1);
 
-	BattleActorGroundBuf _0024SqC(Grid2D _1);
+	BattleActorGroundBuf _0024vUC(Grid2D _1);
 
-	BattleActorWeatherBuf _0024tqC(Grid2D _1);
+	BattleActorWeatherBuf _0024VUC(Grid2D _1);
 
-	BattleTeamBase _0024IqC(ControllerId _1);
+	BattleTeamBase _0024lUC(ControllerId _1);
 
-	BattleTeamBase _0024jqC(BattleTeamType _1);
+	BattleTeamBase _0024LUC(BattleTeamType _1);
 
-	BattleTeamBase _0024JqC(int _1);
+	BattleTeamBase _0024mUC(int _1);
 
-	BattleTeamBase _0024kqC(ControllerId _1);
+	BattleTeamBase _0024MUC(ControllerId _1);
 
-	IEnumerable<BattleTeamBase> _0024KqC(ControllerId _1);
+	IEnumerable<BattleTeamBase> _0024nUC(ControllerId _1);
 
-	int _0024lqC(ControllerId _1);
+	int _0024NUC(ControllerId _1);
 
-	BattleTeamPlayer _0024WqC(string _1);
+	BattleTeamPlayer _0024zUC(string _1);
 
-	BattleCamp _0024xqC(string _1);
+	BattleCamp _0024ZUC(string _1);
 
-	BattleActorSouShenMonsterRefiner _0024BqC(ControllerId _1);
+	BattleActorSouShenMonsterRefiner _0024eUC(ControllerId _1);
 }

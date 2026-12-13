@@ -19,7 +19,7 @@ public class SweepInstanceBossChallengeEx : SweepInstanceBase
 	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024FfD(m_levelId, out _2))
+		if (!GameStaticVar.gamePlayer._0024ekD(m_levelId, out _2))
 		{
 			return;
 		}
@@ -55,7 +55,7 @@ public class SweepInstanceBossChallengeEx : SweepInstanceBase
 		}
 		if (configDataBossChallengeExEntryInfo.DailySweepTime != -1)
 		{
-			BossChallengeExEntryInfo bossChallengeExEntryInfo = GameStaticVar.gamePlayer._0024HfD(entryId);
+			BossChallengeExEntryInfo bossChallengeExEntryInfo = GameStaticVar.gamePlayer._0024gkD(entryId);
 			return configDataBossChallengeExEntryInfo.DailySweepTime - bossChallengeExEntryInfo.SweepTimes;
 		}
 		return base.GetSweepDailyLimitLeft();

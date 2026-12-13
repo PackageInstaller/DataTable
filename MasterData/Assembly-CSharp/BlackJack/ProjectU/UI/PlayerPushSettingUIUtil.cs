@@ -16,7 +16,7 @@ public class PlayerPushSettingUIUtil
 		bool flag = false;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			flag = projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_Push, 1);
+			flag = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Push, 1);
 		}
 		if (!flag && !HaveOpenPushFlag())
 		{
@@ -29,7 +29,7 @@ public class PlayerPushSettingUIUtil
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			return projectUPlayerContext.GamePlayer._0024xud();
+			return projectUPlayerContext.GamePlayer._0024hzd();
 		}
 		return false;
 	}

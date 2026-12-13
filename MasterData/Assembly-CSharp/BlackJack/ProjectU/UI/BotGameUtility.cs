@@ -16,22 +16,22 @@ public static class BotGameUtility
 {
 	public static bool HasRedPoint()
 	{
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		if (botGameGSEntryInfo == null)
 		{
 			return false;
 		}
-		BotGameSeasonStage botGameSeasonStage = botGameGSEntryInfo._0024Rfb(GameStaticVar.gamePlayer._0024Jpd());
+		BotGameSeasonStage botGameSeasonStage = botGameGSEntryInfo._0024tfb(GameStaticVar.gamePlayer._0024NTd());
 		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(botGameGSEntryInfo.EntryId);
 		if (BotGamePrizePoolUITask.UpdateRedPoint())
 		{
 			return true;
 		}
-		if (botGameSeasonStage < BotGameSeasonStage.BattleStage && configDataBotGameEntryInfo.MissionIds.Any((int num) => GameStaticVar.gamePlayer._0024YfD(num, out var _)))
+		if (botGameSeasonStage < BotGameSeasonStage.BattleStage && configDataBotGameEntryInfo.MissionIds.Any((int num) => GameStaticVar.gamePlayer._0024xkD(num, out var _)))
 		{
 			return true;
 		}
-		if (botGameSeasonStage > BotGameSeasonStage.MatchStage && configDataBotGameEntryInfo.BattleMissionIds.Any((int num) => GameStaticVar.gamePlayer._0024aFD(num, out var _)))
+		if (botGameSeasonStage > BotGameSeasonStage.MatchStage && configDataBotGameEntryInfo.BattleMissionIds.Any((int num) => GameStaticVar.gamePlayer._0024YkD(num, out var _)))
 		{
 			return true;
 		}
@@ -204,7 +204,7 @@ public static class BotGameUtility
 
 	public static int GetTotalBotPointCount()
 	{
-		return GameStaticVar.gamePlayer._0024wfD().Conf.InitBotPoints;
+		return GameStaticVar.gamePlayer._0024UkD().Conf.InitBotPoints;
 	}
 
 	public static int GetLeftBotPointCount()
@@ -232,7 +232,7 @@ public static class BotGameUtility
 
 	public static Dictionary<string, int> GetMyBotUserInfos()
 	{
-		BotGameBottedInfo botGameBottedInfo = GameStaticVar.gamePlayer._0024yfD();
+		BotGameBottedInfo botGameBottedInfo = GameStaticVar.gamePlayer._0024WkD();
 		if (botGameBottedInfo == null || botGameBottedInfo.BotUserInfos == null)
 		{
 			return new Dictionary<string, int>();
@@ -242,6 +242,6 @@ public static class BotGameUtility
 
 	public static EquipSeparatorType GetCurEquipSeparatorType()
 	{
-		return GameStaticVar.gamePlayer._0024wfD()?.Conf.ESType ?? EquipSeparatorType.EquipSeparatorType_Unknow;
+		return GameStaticVar.gamePlayer._0024UkD()?.Conf.ESType ?? EquipSeparatorType.EquipSeparatorType_Unknow;
 	}
 }

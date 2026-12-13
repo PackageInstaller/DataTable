@@ -8,6 +8,6 @@ public class GuideConditionRiftLevelNotFinished : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		return !GameStaticVar.gamePlayer._0024aRD(GetParam<int>(0));
+		return !GameStaticVar.gamePlayer._0024RWD(GetParam<int>(0));
 	}
 }

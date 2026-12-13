@@ -9,10 +9,10 @@ public class TearlessGateBufMonster_SummonMonsterOnStage : TearlessGateBufTrigge
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
 		List<Grid2D> list = new List<Grid2D>();
-		TearlessGateGridInfo[,] array = m_env._0024oie();
+		TearlessGateGridInfo[,] array = m_env._0024aOe();
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 		{
 			if (tearlessGateGridInfo.GridState == TearlessGateGridState.Reveal && tearlessGateGridInfo.GridType == TearlessGateGridType.Empty)
@@ -26,15 +26,15 @@ public class TearlessGateBufMonster_SummonMonsterOnStage : TearlessGateBufTrigge
 		}
 		if (list.Count != 0)
 		{
-			TearlessGateGridInfo tearlessGateGridInfo2 = m_env._0024uHe(_0024Qkc(), list);
+			TearlessGateGridInfo tearlessGateGridInfo2 = m_env._0024goe(_0024qMc(), list);
 			if (tearlessGateGridInfo2 != null)
 			{
-				m_env._0024NHe(new TearlessGatePlaceEventEventResultInfo(Grid2D.Null, 0, tearlessGateGridInfo2));
+				m_env._0024ZNe(new TearlessGatePlaceEventEventResultInfo(Grid2D.Null, 0, tearlessGateGridInfo2));
 			}
 		}
 	}
 
-	private int _0024Qkc()
+	private int _0024qMc()
 	{
 		return Config.P1;
 	}

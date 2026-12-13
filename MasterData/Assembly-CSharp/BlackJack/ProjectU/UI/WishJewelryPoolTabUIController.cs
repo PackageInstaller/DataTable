@@ -38,7 +38,7 @@ public class WishJewelryPoolTabUIController : UIControllerBase
 	public void UpdateItem(int _1)
 	{
 		bool flag = WishJewelryUIUtil.IsPoolNew(m_activityId, m_poolId);
-		bool flag2 = !GameStaticVar.gamePlayer._0024CXD(m_activityId, m_poolId);
+		bool flag2 = !GameStaticVar.gamePlayer._0024Ade(m_activityId, m_poolId);
 		CommonUIStateController selectStateCtrl = m_selectStateCtrl;
 		string text;
 		if (flag2)

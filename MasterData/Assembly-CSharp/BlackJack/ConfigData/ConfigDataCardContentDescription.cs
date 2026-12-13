@@ -76,7 +76,7 @@ public sealed class ConfigDataCardContentDescription : IMessage<ConfigDataCardCo
 		}
 	}
 
-	public string Name1 => ConfigDataUtils._0024kGb(Name1StrKey);
+	public string Name1 => ConfigDataUtils._0024MGb(Name1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc1StrKey
@@ -91,7 +91,7 @@ public sealed class ConfigDataCardContentDescription : IMessage<ConfigDataCardCo
 		}
 	}
 
-	public string Desc1 => ConfigDataUtils._0024kGb(Desc1StrKey);
+	public string Desc1 => ConfigDataUtils._0024MGb(Desc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Name2StrKey
@@ -106,7 +106,7 @@ public sealed class ConfigDataCardContentDescription : IMessage<ConfigDataCardCo
 		}
 	}
 
-	public string Name2 => ConfigDataUtils._0024kGb(Name2StrKey);
+	public string Name2 => ConfigDataUtils._0024MGb(Name2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc2StrKey
@@ -121,7 +121,7 @@ public sealed class ConfigDataCardContentDescription : IMessage<ConfigDataCardCo
 		}
 	}
 
-	public string Desc2 => ConfigDataUtils._0024kGb(Desc2StrKey);
+	public string Desc2 => ConfigDataUtils._0024MGb(Desc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Name3StrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataCardContentDescription : IMessage<ConfigDataCardCo
 		}
 	}
 
-	public string Name3 => ConfigDataUtils._0024kGb(Name3StrKey);
+	public string Name3 => ConfigDataUtils._0024MGb(Name3StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc3StrKey
@@ -151,7 +151,7 @@ public sealed class ConfigDataCardContentDescription : IMessage<ConfigDataCardCo
 		}
 	}
 
-	public string Desc3 => ConfigDataUtils._0024kGb(Desc3StrKey);
+	public string Desc3 => ConfigDataUtils._0024MGb(Desc3StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCardContentDescription()

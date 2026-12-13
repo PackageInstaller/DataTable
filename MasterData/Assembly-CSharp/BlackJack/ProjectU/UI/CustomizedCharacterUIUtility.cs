@@ -14,10 +14,10 @@ public static class CustomizedCharacterUIUtility
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024OkD(_1), 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024ayD(_1), 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024EPD(_1), 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024yde(_1), 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.GetStaticActor(_1), 
-			_ => GameStaticVar.gamePlayer._0024ahD(_1), 
+			_ => GameStaticVar.gamePlayer._0024qmD(_1), 
 		};
 	}
 
@@ -25,10 +25,10 @@ public static class CustomizedCharacterUIUtility
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024OkD(_1), 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024ayD(_1), 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024EPD(_1), 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024yde(_1), 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.GetStaticActorPreview(_1), 
-			_ => GameStaticVar.gamePlayer._0024ahD(_1), 
+			_ => GameStaticVar.gamePlayer._0024qmD(_1), 
 		};
 	}
 
@@ -38,17 +38,17 @@ public static class CustomizedCharacterUIUtility
 		{
 			return EquipSeparatorWrapper.GetStaticActorsPreview();
 		}
-		return GameStaticVar.gamePlayer._0024AhD();
+		return GameStaticVar.gamePlayer._0024QmD();
 	}
 
 	public static bool IsSoulInlaid2Char(CharacterDetailDataType _1, long _1)
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024iQd(_1) > 0, 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024Vvd(_1) > 0, 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024mvd(_1) > 0, 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024FaD(_1) > 0, 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.GetSoulInlaidCharId(_1) > 0, 
-			_ => GameStaticVar.gamePlayer._0024zCD(_1), 
+			_ => GameStaticVar.gamePlayer._0024XHD(_1), 
 		};
 	}
 
@@ -56,10 +56,10 @@ public static class CustomizedCharacterUIUtility
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024iQd(_1), 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024Vvd(_1), 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024mvd(_1), 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024FaD(_1), 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.GetSoulInlaidCharId(_1), 
-			_ => GameStaticVar.gamePlayer._0024ZCD(_1), 
+			_ => GameStaticVar.gamePlayer._0024yHD(_1), 
 		};
 	}
 
@@ -67,10 +67,10 @@ public static class CustomizedCharacterUIUtility
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024SkD(_1, _1, _1, out _1), 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024iyD(_1, _1, _1, out _1), 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024IPD(_1, _1, _1, out _1), 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024gDe(_1, _1, _1, out _1), 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.CanWeaponInlaySoul(_1, _1, _1, out _1), 
-			_ => GameStaticVar.gamePlayer._0024tiD(_1, _1, _1, out _1), 
+			_ => GameStaticVar.gamePlayer._0024jND(_1, _1, _1, out _1), 
 		};
 	}
 
@@ -78,10 +78,10 @@ public static class CustomizedCharacterUIUtility
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024tkD(_1, _1, out _1), 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024IyD(_1, _1, out _1), 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024jPD(_1, _1, out _1), 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024GDe(_1, _1, out _1), 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.CanWeaponTakeDownSoul(_1, _1, out _1), 
-			_ => GameStaticVar.gamePlayer._0024UiD(_1, _1, out _1), 
+			_ => GameStaticVar.gamePlayer._0024KND(_1, _1, out _1), 
 		};
 	}
 
@@ -89,10 +89,10 @@ public static class CustomizedCharacterUIUtility
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024HQd(_1), 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024vvd(_1), 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024Lvd(_1), 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024faD(_1), 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.GetScrollInlaidCharId(_1), 
-			_ => GameStaticVar.gamePlayer._0024XcD(_1), 
+			_ => GameStaticVar.gamePlayer._0024whD(_1), 
 		};
 	}
 
@@ -100,10 +100,10 @@ public static class CustomizedCharacterUIUtility
 	{
 		return _1 switch
 		{
-			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024RkD(_1, _1, out _1), 
-			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024hyD(_1, _1, out _1), 
+			CharacterDetailDataType.Pvp => GameStaticVar.gamePlayer._0024HPD(_1, _1, out _1), 
+			CharacterDetailDataType.SBSect => GameStaticVar.gamePlayer._0024fDe(_1, _1, out _1), 
 			CharacterDetailDataType.EquipSeparator => EquipSeparatorWrapper.CanCharacterEquipEnchantment(_1, _1, out _1), 
-			_ => GameStaticVar.gamePlayer._0024HHD(_1, _1, _1, out _1), 
+			_ => GameStaticVar.gamePlayer._0024XMD(_1, _1, _1, out _1), 
 		};
 	}
 
@@ -113,7 +113,7 @@ public static class CustomizedCharacterUIUtility
 		{
 			return EquipSeparatorWrapper.EquipSeparatorJewelryPlanApplyCan(_1, _1, out _1);
 		}
-		return GameStaticVar.gamePlayer._0024dWD(_1, _1, out _1);
+		return GameStaticVar.gamePlayer._0024UBe(_1, _1, out _1);
 	}
 
 	public static List<int> GetAllNotEnoughJewelryIdByJewelryPlan(JewelryPlanInfo _1)
@@ -124,7 +124,7 @@ public static class CustomizedCharacterUIUtility
 		{
 			if (num != 0L)
 			{
-				IEnumerable<InstanceBagItem> enumerable = GameStaticVar.gamePlayer._0024mcD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, (int)num);
+				IEnumerable<InstanceBagItem> enumerable = GameStaticVar.gamePlayer._0024KhD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, (int)num);
 				if (enumerable == null || enumerable.Count() == 0)
 				{
 					list.Add((int)num);
@@ -138,7 +138,7 @@ public static class CustomizedCharacterUIUtility
 	{
 		if (_1 == 12510)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JewelryPlanApplyNoticeTip5));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JewelryPlanApplyNoticeTip5));
 			return true;
 		}
 		List<int> allNotEnoughJewelryIdByJewelryPlan = GetAllNotEnoughJewelryIdByJewelryPlan(_1);
@@ -147,12 +147,12 @@ public static class CustomizedCharacterUIUtility
 			StringBuilder stringBuilder = new StringBuilder();
 			foreach (int item in allNotEnoughJewelryIdByJewelryPlan)
 			{
-				string value = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(item).ItemNameStrKey);
+				string value = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(item).ItemNameStrKey);
 				stringBuilder.Append(value);
 				stringBuilder.Append("，");
 			}
 			stringBuilder.Remove(stringBuilder.Length - 1, 1);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JewelryPlanApplyNoticeTip2), stringBuilder.ToString()));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JewelryPlanApplyNoticeTip2), stringBuilder.ToString()));
 			return true;
 		}
 		CommonUtility.ShowErrorCodeStringInfo(_1);
@@ -165,8 +165,8 @@ public static class CustomizedCharacterUIUtility
 		{
 			return EquipSeparatorWrapper.GetMinBattlePowerCharJewelryInfo(_1);
 		}
-		List<InstanceBagItem> list = GameStaticVar.gamePlayer._0024mcD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, _1).ToList();
-		return GameStaticVar.gamePlayer._0024DWD(list)?.MinBattlePowerChar ?? 0;
+		List<InstanceBagItem> list = GameStaticVar.gamePlayer._0024KhD<InstanceBagItem>(ItemType.ItemType_EnchantmentScroll, _1).ToList();
+		return GameStaticVar.gamePlayer._0024vBe(list)?.MinBattlePowerChar ?? 0;
 	}
 
 	public static SoulPlanInfo GetSoulPlanInfoByCharId(CharacterDetailDataType _1, int _1)
@@ -175,7 +175,7 @@ public static class CustomizedCharacterUIUtility
 		{
 			return EquipSeparatorWrapper.GetSoulPlanInfoByCharId(_1);
 		}
-		return GameStaticVar.gamePlayer._0024avD(_1);
+		return GameStaticVar.gamePlayer._0024Rae(_1);
 	}
 
 	public static bool CanApplySoulPlanInfo(CharacterDetailDataType _1, int _1, int _1, out int _1)
@@ -185,7 +185,7 @@ public static class CustomizedCharacterUIUtility
 		{
 			return EquipSeparatorWrapper.EquipSeparatorSoulPlanApplyCan(_1, _1, out _1);
 		}
-		return GameStaticVar.gamePlayer._0024DvD(_1, _1, out _1);
+		return GameStaticVar.gamePlayer._0024vae(_1, _1, out _1);
 	}
 
 	public static int GetCharWeaponUsingFaBao(CharacterDetailDataType _1, int _1, out int _1)
@@ -204,6 +204,6 @@ public static class CustomizedCharacterUIUtility
 		{
 			return EquipSeparatorWrapper.GetCharJoinedToGodDemonId(_1);
 		}
-		return GameStaticVar.gamePlayer._0024OHD(_1);
+		return GameStaticVar.gamePlayer._0024EnD(_1);
 	}
 }

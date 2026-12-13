@@ -212,13 +212,13 @@ public class JianghuPracticeStoryUIController : UIControllerBase
 	public void UpdateFaBaoEnergyActivityInfo(CliqueChallengeMode _1, int _1)
 	{
 		int faBaoEnergyActivityId = JianghuPracticeUtil.GetFaBaoEnergyActivityId(_1, _1);
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(faBaoEnergyActivityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(faBaoEnergyActivityId);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		m_faBaoEnergyRoot.SetActiveSafely(faBaoEnergyActivityId != 0);
-		if (faBaoEnergyActivityId != 0 && iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024gCe() > currServerTime)
+		if (faBaoEnergyActivityId != 0 && iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024sIe() > currServerTime)
 		{
 			m_faBaoEnergyRoot.SetActiveSafely(_1: true);
-			m_faBaoEnergyText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JianghuFaBaoTimeTip), UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024gCe() - currServerTime)));
+			m_faBaoEnergyText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuFaBaoTimeTip), UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024sIe() - currServerTime)));
 		}
 		else
 		{

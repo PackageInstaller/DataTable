@@ -90,7 +90,7 @@ public sealed class ConfigDataXiyouBattleEventInfo : IMessage<ConfigDataXiyouBat
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouBattleEventInfo()

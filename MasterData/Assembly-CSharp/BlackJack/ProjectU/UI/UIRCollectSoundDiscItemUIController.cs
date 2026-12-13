@@ -79,14 +79,14 @@ public class UIRCollectSoundDiscItemUIController : RollScrollItem
 	{
 		m_boxId = _1;
 		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(m_boxId);
-		ULRBoxInfo uLRBoxInfo = new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024gYd()).Find((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == _1);
+		ULRBoxInfo uLRBoxInfo = new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024DDD()).Find((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == _1);
 		m_isUnlock = uLRBoxInfo != null;
 		m_image.sprite = AssetUtility.GetSprite(configDataULRBoxInfo.CDPackResPath);
 		m_titleText.SetTextSafely(configDataULRBoxInfo.CDTitle1);
 		m_titleText2.SetTextSafely(configDataULRBoxInfo.CDTitle2);
 		if (!m_isUnlock)
 		{
-			m_lockText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ULRSoundUnlockTip), configDataULRBoxInfo.Name));
+			m_lockText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ULRSoundUnlockTip), configDataULRBoxInfo.Name));
 		}
 	}
 

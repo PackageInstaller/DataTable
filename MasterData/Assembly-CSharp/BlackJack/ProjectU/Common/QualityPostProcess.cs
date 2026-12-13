@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common;
 
 public class QualityPostProcess : MonoBehaviour, IQualityInterface
 {
-	private PostProcessLayer _0024kwA;
+	private PostProcessLayer _0024byA;
 
-	private PostProcessVolume _0024KwA;
+	private PostProcessVolume _0024ByA;
 
 	public PostProcessProfile mHighProfile;
 
@@ -18,61 +18,61 @@ public class QualityPostProcess : MonoBehaviour, IQualityInterface
 
 	public List<PostProcessProfile> mMiddleProfiles;
 
-	private int _0024lwA;
+	private int _0024cyA;
 
-	private bool _0024a => _0024lwA >= 0;
+	private bool _0024a => _0024cyA >= 0;
 
 	public void ChangeQuality(int _1)
 	{
 		switch ((QualityManager.EQuality)_1)
 		{
 		case QualityManager.EQuality.EHigh:
-			_0024KwA.enabled = true;
-			_0024KwA.profile = (_0024a ? mHighProfiles.get_Item(_0024lwA) : mHighProfile);
+			_0024ByA.enabled = true;
+			_0024ByA.profile = (_0024a ? mHighProfiles.get_Item(_0024cyA) : mHighProfile);
 			break;
 		case QualityManager.EQuality.EMiddle:
-			_0024KwA.enabled = true;
-			_0024KwA.profile = (_0024a ? mMiddleProfiles.get_Item(_0024lwA) : mMiddleProfile);
+			_0024ByA.enabled = true;
+			_0024ByA.profile = (_0024a ? mMiddleProfiles.get_Item(_0024cyA) : mMiddleProfile);
 			break;
 		case QualityManager.EQuality.ELow:
-			_0024KwA.enabled = false;
+			_0024ByA.enabled = false;
 			break;
 		}
 	}
 
-	public void _0024zOb(int _1)
+	public void _0024Cpb(int _1)
 	{
-		if (_0024a && !(_0024KwA == null) && _0024lwA != _1 && _1 >= 0 && _1 < mHighProfiles.Count)
+		if (_0024a && !(_0024ByA == null) && _0024cyA != _1 && _1 >= 0 && _1 < mHighProfiles.Count)
 		{
-			_0024lwA = _1;
+			_0024cyA = _1;
 			ChangeQuality((int)Singleton<QualityManager>.Instance.CurrentQuality);
 		}
 	}
 
 	public void RegisterQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, ChangeQuality);
 	}
 
 	public void RemoveQualityChange()
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Quality_Change, ChangeQuality);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, ChangeQuality);
 	}
 
-	private void _0024ZOb(bool _1)
+	private void _0024dpb(bool _1)
 	{
-		EHF ehf = _0024kwA.ehf;
+		EHF ehf = _0024byA.ehf;
 		if (ehf != null)
 		{
 			ehf.EHFEnable = _1;
 		}
 	}
 
-	public void _0024apb()
+	public void _0024Dpb()
 	{
-		Singleton<EventManager>.Instance._0024nNb(EventID.EHF_Change, (bool eHFEnable) =>
+		Singleton<EventManager>.Instance._0024QNb(EventID.EHF_Change, (bool eHFEnable) =>
 		{
-			EHF ehf = _0024kwA.ehf;
+			EHF ehf = _0024byA.ehf;
 			if (ehf != null)
 			{
 				ehf.EHFEnable = eHFEnable;
@@ -80,11 +80,11 @@ public class QualityPostProcess : MonoBehaviour, IQualityInterface
 		});
 	}
 
-	public void _0024Apb()
+	public void _0024epb()
 	{
-		Singleton<EventManager>.Instance._0024PNb(EventID.EHF_Change, (bool eHFEnable) =>
+		Singleton<EventManager>.Instance._0024tNb(EventID.EHF_Change, (bool eHFEnable) =>
 		{
-			EHF ehf = _0024kwA.ehf;
+			EHF ehf = _0024byA.ehf;
 			if (ehf != null)
 			{
 				ehf.EHFEnable = eHFEnable;
@@ -94,27 +94,27 @@ public class QualityPostProcess : MonoBehaviour, IQualityInterface
 
 	private void Awake()
 	{
-		_0024lwA = -1;
+		_0024cyA = -1;
 		if (!mHighProfiles.IsNullOrEmpty() && !mMiddleProfiles.IsNullOrEmpty() && mHighProfiles.Count == mMiddleProfiles.Count)
 		{
-			_0024lwA = 0;
+			_0024cyA = 0;
 		}
-		_0024kwA = GetComponent<PostProcessLayer>();
-		if (_0024kwA != null)
+		_0024byA = GetComponent<PostProcessLayer>();
+		if (_0024byA != null)
 		{
-			_0024apb();
-			_0024ZOb(Singleton<QualityManager>.Instance.EHFEnable);
+			_0024Dpb();
+			_0024dpb(Singleton<QualityManager>.Instance.EHFEnable);
 		}
-		_0024KwA = GetComponentInChildren<PostProcessVolume>();
-		if (_0024KwA != null)
+		_0024ByA = GetComponentInChildren<PostProcessVolume>();
+		if (_0024ByA != null)
 		{
 			if (mHighProfile == null)
 			{
-				mHighProfile = _0024KwA.profile;
+				mHighProfile = _0024ByA.profile;
 			}
 			if (mMiddleProfile == null)
 			{
-				mMiddleProfile = _0024KwA.profile;
+				mMiddleProfile = _0024ByA.profile;
 			}
 			RegisterQualityChange();
 			ChangeQuality((int)Singleton<QualityManager>.Instance.CurrentQuality);
@@ -123,13 +123,13 @@ public class QualityPostProcess : MonoBehaviour, IQualityInterface
 
 	private void OnDestroy()
 	{
-		if (_0024KwA != null)
+		if (_0024ByA != null)
 		{
 			RemoveQualityChange();
 		}
-		if (_0024kwA != null)
+		if (_0024byA != null)
 		{
-			_0024Apb();
+			_0024epb();
 		}
 	}
 }

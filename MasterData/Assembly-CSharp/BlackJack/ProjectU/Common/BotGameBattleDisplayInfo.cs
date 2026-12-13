@@ -8,25 +8,25 @@ public class BotGameBattleDisplayInfo
 	public List<BotGameBattleDisplayCharInfo> CharInfos = new List<BotGameBattleDisplayCharInfo>();
 
 	[CompilerGenerated]
-	private int _0024kAA;
+	private int _0024nAA;
 
 	[CompilerGenerated]
-	private int _0024KAA;
+	private int _0024NAA;
 
 	[CompilerGenerated]
-	private int _0024lAA;
+	private int _0024oAA;
 
 	public int TotalDamage
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024kAA;
+			return _0024nAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kAA = value;
+			_0024nAA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class BotGameBattleDisplayInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KAA;
+			return _0024NAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KAA = value;
+			_0024NAA = value;
 		}
 	}
 
@@ -49,16 +49,16 @@ public class BotGameBattleDisplayInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lAA;
+			return _0024oAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lAA = value;
+			_0024oAA = value;
 		}
 	}
 
-	public static BotGameBattleDisplayInfo _0024pfb(BattleResultStatInfo _1, string _1)
+	public static BotGameBattleDisplayInfo _0024Qfb(BattleResultStatInfo _1, string _1)
 	{
 		if (_1 == null || string.IsNullOrEmpty(_1))
 		{
@@ -118,7 +118,7 @@ public class BotGameBattleDisplayInfo
 		return botGameBattleDisplayInfo;
 	}
 
-	public bool _0024Pfb()
+	public bool _0024rfb()
 	{
 		if (CharInfos == null || CharInfos.Count == 0)
 		{
@@ -145,7 +145,7 @@ public class BotGameBattleDisplayInfo
 		return false;
 	}
 
-	public BotGameBattleDisplayInfo _0024qfb()
+	public BotGameBattleDisplayInfo _0024Rfb()
 	{
 		BotGameBattleDisplayInfo botGameBattleDisplayInfo = new BotGameBattleDisplayInfo
 		{
@@ -159,7 +159,7 @@ public class BotGameBattleDisplayInfo
 			{
 				if (charInfo != null)
 				{
-					botGameBattleDisplayInfo.CharInfos.Add(charInfo._0024Ofb());
+					botGameBattleDisplayInfo.CharInfos.Add(charInfo._0024qfb());
 				}
 			}
 		}

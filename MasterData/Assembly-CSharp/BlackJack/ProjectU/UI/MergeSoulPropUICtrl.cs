@@ -48,7 +48,7 @@ public class MergeSoulPropUICtrl : UIControllerBase
 			return;
 		}
 		m_state.SetToUIStateExtra("Normal");
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.ItemConfig.ItemNameStrKey);
 		if (_1.AdvanceProperties != null)
 		{
 			for (int i = 0; i < _1.AdvanceProperties.Count; i++)

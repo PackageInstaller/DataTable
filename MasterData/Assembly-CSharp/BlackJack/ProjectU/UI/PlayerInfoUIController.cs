@@ -109,20 +109,20 @@ public sealed class PlayerInfoUIController : UIControllerBase
 		m_pushSettingBtn.SetActiveSafely(PlayerPushSettingUITask.IsShowPushBtn());
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			m_playerNameText.text = projectUPlayerContext.GamePlayer._0024UdD();
-			UIUtility.SetPlayerNameplate(m_nameTagDunmmy, projectUPlayerContext.GamePlayer._0024OSD().EquipTitleId);
-			string text = projectUPlayerContext.GamePlayer._0024VdD().ToString();
+			m_playerNameText.text = projectUPlayerContext.GamePlayer._0024tiD();
+			UIUtility.SetPlayerNameplate(m_nameTagDunmmy, projectUPlayerContext.GamePlayer._0024gyD().EquipTitleId);
+			string text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
 			m_playerLvNum.text = text;
-			int num = projectUPlayerContext.GamePlayer._0024WdD();
-			int num2 = ((projectUPlayerContext.GamePlayer._0024xdD() > 0) ? projectUPlayerContext.GamePlayer._0024xdD() : 0);
+			int num = projectUPlayerContext.GamePlayer._0024viD();
+			int num2 = ((projectUPlayerContext.GamePlayer._0024ViD() > 0) ? projectUPlayerContext.GamePlayer._0024ViD() : 0);
 			float fillAmount = (float)num / (float)num2;
 			m_playerExpImage.fillAmount = fillAmount;
 			m_playerNextLvNum.text = (num2 - num).ToString();
-			m_playerIdText.text = projectUPlayerContext.GamePlayer._0024PeD();
+			m_playerIdText.text = projectUPlayerContext.GamePlayer._0024ojD();
 			m_nextExpText.text = (num2 - num).ToString();
-			int headPortrait = HeadIconTools.GetHeadPortrait(projectUPlayerContext.GamePlayer._0024XdD());
+			int headPortrait = HeadIconTools.GetHeadPortrait(projectUPlayerContext.GamePlayer._0024wiD());
 			UIUtility.SetSmallHeadIcon(m_headIcon, m_charBgImage, headPortrait);
-			UIUtility.SetSelfPlayerHeadFrame(m_headDummy.transform, projectUPlayerContext.GamePlayer._0024YdD());
+			UIUtility.SetSelfPlayerHeadFrame(m_headDummy.transform, projectUPlayerContext.GamePlayer._0024xiD());
 			if (m_videoButton.gameObject.activeSelf)
 			{
 				m_videoButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(LocalConfig.Instance.Data.ScreenRecordOn ? "Open" : "Close");

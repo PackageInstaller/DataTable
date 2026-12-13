@@ -82,7 +82,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		{
 			return null;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024XrD(_1.ID, out var _2))
+		if (!projectUPlayerContext.GamePlayer._0024pWD(_1.ID, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return null;
@@ -146,7 +146,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
 		base.OnStop();
 	}
 
@@ -251,7 +251,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 			m_riftLevelDesc.EventOnRaidRiftLevel += RiftMap_OntBattleSectionRaid;
 			m_riftLevelDesc.EventOnAttackCb += RiftLevelDescUIController_OnEnterBtnCb;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
 		m_playerCurrency = m_uiCtrlArray[2] as PlayerCurrencyUIController;
 		if (null != m_playerCurrency)
 		{
@@ -266,7 +266,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		m_playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivity;
 		m_playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOperationalActivity;
-		m_playerContext.GamePlayer._0024nkd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024qOd(OnRemoveOperationalActivity);
 	}
 
 	private void RiftMap_OnShowStarReward(List<BagItem> _1)
@@ -297,13 +297,13 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 		m_playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivity;
 		m_playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOperationalActivity;
-		m_playerContext.GamePlayer._0024Nkd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024QOd(OnRemoveOperationalActivity);
 	}
 
 	protected override void UpdateView()
 	{
 		UpdateFromIntent(m_currIntent as UIIntentCustom);
-		RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024Hvd(m_chapterInfo.ID);
+		RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024RZd(m_chapterInfo.ID);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			m_riftLevelDesc.HideDescView();
@@ -400,7 +400,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 				{
 					ConfigDataRiftSectionExtInfo configDataRiftSectionExtInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionExtInfo(_1);
 					ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(configDataRiftSectionExtInfo.PreSection);
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CommonLevelUnlockTip), configDataRiftSectionInfo.Name));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CommonLevelUnlockTip), configDataRiftSectionInfo.Name));
 				}
 				else
 				{
@@ -430,9 +430,9 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 
 	private void OnAddNewOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null && _1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"RiftMapUITask.OnAddNewOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"RiftMapUITask.OnAddNewOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateMultiDropMark();
@@ -442,9 +442,9 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 
 	private void OnUpdateOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1 != null && _1._0024ECe() != null && _1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"RiftMapUITask.OnUpdateOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"RiftMapUITask.OnUpdateOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateMultiDropMark();
@@ -454,9 +454,9 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 
 	private void OnRemoveOperationalActivity(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"RiftMapUITask.OnRemoveOperationalActivity, id: {_1._0024dCe()}, type: MultiDrop");
+			Debug.Log($"RiftMapUITask.OnRemoveOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateMultiDropMark();
@@ -502,7 +502,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 	{
 		int _2 = 0;
 		int num = _1?.ID ?? 0;
-		if (!m_playerContext.GamePlayer._0024yrD(num, out _2))
+		if (!m_playerContext.GamePlayer._0024PWD(num, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 		}
@@ -522,7 +522,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 	private void RiftMap_OnGradeReward(int _1, int _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024wrD(_1, _1, out _2))
+		if (!m_playerContext.GamePlayer._0024NWD(_1, _1, out _2))
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.GradeReward);
 			StartUpdatePipeLine();
@@ -552,7 +552,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 	private void RiftMap_OntBattleSectionRaid(int _1, int _1)
 	{
 		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024xrD(_1, _1, out _2))
+		if (!m_playerContext.GamePlayer._0024OWD(_1, _1, out _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 		}

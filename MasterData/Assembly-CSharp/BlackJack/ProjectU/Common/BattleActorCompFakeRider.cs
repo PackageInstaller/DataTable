@@ -7,25 +7,25 @@ public class BattleActorCompFakeRider : BattleActorCompBase, IBattleActorCompRid
 	{
 	}
 
-	public bool _0024gFC()
+	public bool _0024CkC()
 	{
 		return false;
 	}
 
-	public int _0024GFC()
+	public int _0024dkC()
 	{
 		return 0;
 	}
 
-	public void _0024tMC()
+	public void _0024PrC()
 	{
 	}
 
-	public void _0024TMC(BattleActorChar _1)
+	public void _0024qrC(BattleActorChar _1)
 	{
 	}
 
-	public void _0024uMC()
+	public void _0024QrC()
 	{
 	}
 }

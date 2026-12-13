@@ -8,7 +8,7 @@ public struct ComboProgressData
 
 	public Fix64 m_totalNeedComboScoreStartSpaTime;
 
-	public Fix64 _0024Bsc()
+	public Fix64 _0024Xwc()
 	{
 		return m_currentComboScore / m_totalNeedComboScoreStartSpaTime;
 	}

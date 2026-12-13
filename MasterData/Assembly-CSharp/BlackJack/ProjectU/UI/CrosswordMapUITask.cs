@@ -207,7 +207,7 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 				}
 				foreach (CrosswordUnlockInfo unlockWord in value2.UnlockWordList)
 				{
-					bool flag = GameStaticVar.gamePlayer._0024ufd(unlockWord.AchieveId);
+					bool flag = GameStaticVar.gamePlayer._0024wJd(unlockWord.AchieveId);
 					m_allWordIdList.Add(new WordInsInfo(unlockWord.Word1, value2.ID, flag));
 					m_allWordIdList.Add(new WordInsInfo(unlockWord.Word2, value2.ID, flag));
 				}

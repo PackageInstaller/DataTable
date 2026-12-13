@@ -97,7 +97,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 			m_mainCtrl.SetButtonClickListener("m_difficultyButton", null);
 			m_mainCtrl.SetButtonClickListener("m_challengeButton", null);
 			m_mainCtrl.EventOnSectItemClick -= OnSectItemClick;
-			Singleton<EventManager>.Instance._0024pNb(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
+			Singleton<EventManager>.Instance._0024SNb(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
 		}
 		UnregisterNetEvent();
 		base.OnStop();
@@ -120,7 +120,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 			m_mainCtrl.SetButtonClickListener("m_difficultyButton", OnDifficultyButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_challengeButton", OnChallengeButtonClick);
 			m_mainCtrl.EventOnSectItemClick += OnSectItemClick;
-			Singleton<EventManager>.Instance._0024MNb(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
+			Singleton<EventManager>.Instance._0024qNb(EventID.WuDaoCupLevelUpEnd, ProsperityLevelUpEnd);
 		}
 	}
 
@@ -177,14 +177,14 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 
 	private string GetActivityTimeText(int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			return string.Empty;
 		}
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityTime);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-		return string.Format(format, iLBOperationalActivityBase._0024FCe().ToString(text), iLBOperationalActivityBase._0024gCe().ToString(text));
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+		return string.Format(format, iLBOperationalActivityBase._0024RIe().ToString(text), iLBOperationalActivityBase._0024sIe().ToString(text));
 	}
 
 	private void InitPipeLineCtx(UIIntent _1)
@@ -278,7 +278,7 @@ public class WuDaoCupMainUITask(string _1) : UITask("WuDaoCupMainUITask")
 	{
 		if (GameStaticVar.gamePlayer is GamePlayer gamePlayer)
 		{
-			if (!gamePlayer._0024jWB(m_entryId, out var _2))
+			if (!gamePlayer._0024jXB(m_entryId, out var _2))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 			}

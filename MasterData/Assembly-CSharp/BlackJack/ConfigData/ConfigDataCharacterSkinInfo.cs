@@ -379,7 +379,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SourceStrKey
@@ -394,7 +394,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string Source => ConfigDataUtils._0024kGb(SourceStrKey);
+	public string Source => ConfigDataUtils._0024MGb(SourceStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -409,7 +409,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string HeadSignNameStrKey
@@ -424,7 +424,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string HeadSignName => ConfigDataUtils._0024kGb(HeadSignNameStrKey);
+	public string HeadSignName => ConfigDataUtils._0024MGb(HeadSignNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string StoreLabelNameStrKey
@@ -439,7 +439,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string StoreLabelName => ConfigDataUtils._0024kGb(StoreLabelNameStrKey);
+	public string StoreLabelName => ConfigDataUtils._0024MGb(StoreLabelNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PeakLabelDescStrKey
@@ -454,7 +454,7 @@ public sealed class ConfigDataCharacterSkinInfo : IMessage<ConfigDataCharacterSk
 		}
 	}
 
-	public string PeakLabelDesc => ConfigDataUtils._0024kGb(PeakLabelDescStrKey);
+	public string PeakLabelDesc => ConfigDataUtils._0024MGb(PeakLabelDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterSkinInfo()

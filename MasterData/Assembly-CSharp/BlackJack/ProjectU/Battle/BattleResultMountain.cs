@@ -22,7 +22,7 @@ public class BattleResultMountain : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_useItemId = GameStaticVar.gamePlayer._0024ATd().CurBattleUseArtifact;
+		m_useItemId = GameStaticVar.gamePlayer._0024Kyd().CurBattleUseArtifact;
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

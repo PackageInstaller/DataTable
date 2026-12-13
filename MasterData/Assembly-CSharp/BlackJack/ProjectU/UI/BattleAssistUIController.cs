@@ -116,7 +116,7 @@ public class BattleAssistUIController : UIControllerBase
 					m_charId = item3
 				});
 			}
-			bool flag = BattleAssistHelper._0024wDb(item2, list, out var _);
+			bool flag = BattleAssistHelper._0024XDb(item2, list, out var _);
 			battleAssistItemUIController.UpdateInfo(configDataBattleAssistInfo, OnAssistItemButtonClick, m_isShowAssistItems, flag);
 			num++;
 		}

@@ -6,16 +6,16 @@ public class PeakArenaSelectedPublicBoxCharacterInfo
 
 	public CharInstanceInfo CharInstance;
 
-	public PeakArenaSelectedPublicBoxCharacterInfo _0024xjb()
+	public PeakArenaSelectedPublicBoxCharacterInfo _0024AJb()
 	{
 		return new PeakArenaSelectedPublicBoxCharacterInfo
 		{
 			UserId = UserId,
-			CharInstance = CharInstance._0024LFb()
+			CharInstance = CharInstance._0024nFb()
 		};
 	}
 
-	public bool _0024Xjb(PeakArenaSelectedPublicBoxCharacterInfo _1)
+	public bool _0024bJb(PeakArenaSelectedPublicBoxCharacterInfo _1)
 	{
 		if (_1 == null)
 		{

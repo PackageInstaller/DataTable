@@ -41,13 +41,13 @@ public class MiniFishGameAtlasPoolFishUIController : MonoBehaviour
 			m_numTxt.text = "+" + configDataFishInfo.Score;
 			m_qualityImage.sprite = FishGameUtils.GetFishSpriteByRarity(configDataFishInfo.Rarity);
 			m_icon.sprite = AssetUtility.GetSprite(configDataFishInfo.Icon);
-			m_nameTxt.text = ConfigDataUtils._0024kGb(configDataFishInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataFishInfo.NameStrKey);
 		}
 	}
 
 	public void UpdateView(int _1, int _1)
 	{
 		UpdateView(_1);
-		m_numTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FishGameResultRecord2), _1);
+		m_numTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FishGameResultRecord2), _1);
 	}
 }

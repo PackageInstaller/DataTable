@@ -10,15 +10,15 @@ public static class RhombusRange
 
 		public InnerRhombusRange(int _1)
 		{
-			_0024Jf = _0024tf(_1);
+			_0024Jf = _0024Tf(_1);
 		}
 
-		public List<GridOffset> _0024Sf()
+		public List<GridOffset> _0024tf()
 		{
 			return _0024Jf;
 		}
 
-		private static List<GridOffset> _0024tf(int _1)
+		private static List<GridOffset> _0024Tf(int _1)
 		{
 			List<GridOffset> list = new List<GridOffset>();
 			for (int i = -_1; i <= _1; i++)
@@ -27,14 +27,14 @@ public static class RhombusRange
 				{
 					for (int j = -(_1 + i); j <= _1 + i; j++)
 					{
-						list.Add(GridOffset._0024bf(i, j));
+						list.Add(GridOffset._0024Bf(i, j));
 					}
 				}
 				else
 				{
 					for (int k = i - _1; k <= _1 - i; k++)
 					{
-						list.Add(GridOffset._0024bf(i, k));
+						list.Add(GridOffset._0024Bf(i, k));
 					}
 				}
 			}
@@ -59,12 +59,12 @@ public static class RhombusRange
 		}
 	}
 
-	public static List<GridOffset> _0024sf(int _1)
+	public static List<GridOffset> _0024Sf(int _1)
 	{
 		if (_1 < 0 || _1 > _0024if)
 		{
-			return _0024jf._0024Sf();
+			return _0024jf._0024tf();
 		}
-		return _0024If.get_Item(_1)._0024Sf();
+		return _0024If.get_Item(_1)._0024tf();
 	}
 }

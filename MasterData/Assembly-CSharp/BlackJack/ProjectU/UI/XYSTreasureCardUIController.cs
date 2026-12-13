@@ -220,7 +220,7 @@ public class XYSTreasureCardUIController : UIControllerBase
 		RepeatedField<int> unlockConds = m_currentTreasureItem.m_treasureConfig.UnlockConds;
 		if (unlockConds != null && unlockConds.Count >= 1)
 		{
-			string text = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardUnlockCondInfo(unlockConds.get_Item(0)).UnlockDescriptStrKey);
+			string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardUnlockCondInfo(unlockConds.get_Item(0)).UnlockDescriptStrKey);
 			m_treasureUnlockText.text = text;
 		}
 		else

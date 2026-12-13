@@ -134,7 +134,7 @@ public class SoulSuPutQuickUIController : UIControllerBase
 		m_itemCtrl.SetItemInfo(ItemType.ItemType_Soul, m_soulTemplateId, string.Empty, _1: false);
 		int num = 0;
 		bool flag = false;
-		foreach (SoulItemInfo item in GameStaticVar.gamePlayer._0024McD<SoulItemInfo>())
+		foreach (SoulItemInfo item in GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>())
 		{
 			if (item != null && item.Config != null && item.Config.SoulType == configDataSoulStoneInfo.SoulType && item.Config.SuitGroupId == configDataSoulStoneInfo.SuitGroupId && SoulMergeUICtrl.CanAddToShowListOfSuHun(item))
 			{

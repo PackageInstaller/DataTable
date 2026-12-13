@@ -16,10 +16,10 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 		_0024Mg = _1.CondParam2;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		_1._0024al();
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -33,9 +33,9 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 			return false;
 		}
 		BattleActorChar battleActorChar = null;
-		if (activeSkill._0024ZeA().Count > 0)
+		if (activeSkill._0024XeA().Count > 0)
 		{
-			battleActorChar = activeSkill._0024NeA();
+			battleActorChar = activeSkill._0024LeA();
 		}
 		if (battleActorChar == null)
 		{
@@ -44,13 +44,13 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 		int num = 0;
 		BattleActorChar battleActorChar2 = null;
 		BattleActorChar battleActorChar3 = null;
-		if (_1._0024El()._0024HAd() != battleActorChar)
+		if (_1._0024El()._0024Jfd() != battleActorChar)
 		{
 			battleActorChar2 = battleActorChar;
 		}
 		else
 		{
-			BattleActorChar battleActorChar4 = activeSkill._0024NDA();
+			BattleActorChar battleActorChar4 = activeSkill._0024LDA();
 			if (battleActorChar4 != null)
 			{
 				battleActorChar2 = battleActorChar4;
@@ -60,26 +60,26 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 		{
 			return false;
 		}
-		if (!(activeSkill._0024boC() is BattleActorChar battleActorChar5))
+		if (!(activeSkill._0024ysC() is BattleActorChar battleActorChar5))
 		{
 			return false;
 		}
-		BattleGrid battleGrid = battleActorChar2._0024WbC();
-		BattleGrid battleGrid2 = activeSkill._0024poC();
+		BattleGrid battleGrid = battleActorChar2._0024SFC();
+		BattleGrid battleGrid2 = activeSkill._0024mSC();
 		if (battleGrid2 == null)
 		{
-			battleGrid2 = battleActorChar5._0024WbC();
+			battleGrid2 = battleActorChar5._0024SFC();
 		}
 		if (battleGrid == null || battleGrid2 == null)
 		{
 			return false;
 		}
-		num = _0024IFC(battleGrid2, battleGrid);
-		return PropertyCompare._0024mf((PropertyCompare.CompareOperator)_0024mg, num, _0024Mg);
+		num = _0024fkC(battleGrid2, battleGrid);
+		return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_0024mg, num, _0024Mg);
 	}
 
-	public virtual int _0024IFC(BattleGrid _1, BattleGrid _1)
+	public virtual int _0024fkC(BattleGrid _1, BattleGrid _1)
 	{
-		return _1._0024cf(_1);
+		return _1._0024Cf(_1);
 	}
 }

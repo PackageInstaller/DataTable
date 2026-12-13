@@ -33,6 +33,6 @@ public sealed class ArtifactUpgradeTipIconUIController : UIControllerBase
 	{
 		m_soulImage.sprite = AssetUtility.GetSprite(UnitLevelInfo.Icon);
 		m_valueText.text = UnitLevelInfo.Level.ToString();
-		m_text.text = ConfigDataUtils._0024kGb(UnitLevelInfo.NameStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(UnitLevelInfo.NameStrKey);
 	}
 }

@@ -69,7 +69,7 @@ public sealed class CampBookUIController : UIControllerBase
 			RedPointComponent[] array = componentsInChildren;
 			for (int i = 0; i < array.Length; i++)
 			{
-				array[i]._0024cpb();
+				array[i]._0024Fpb();
 			}
 		}
 	}
@@ -82,7 +82,7 @@ public sealed class CampBookUIController : UIControllerBase
 
 	private void SetSingleFuncBtn(Button _1, GameFunctionType _1)
 	{
-		bool flag = m_playerContext.GamePlayer._0024tDD(_1);
+		bool flag = m_playerContext.GamePlayer._0024RID(_1);
 		_1.SetActiveSafely(flag);
 	}
 

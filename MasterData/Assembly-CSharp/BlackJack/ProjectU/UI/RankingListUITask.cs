@@ -191,8 +191,8 @@ public class RankingListUITask(string _1) : UITask(_1)
 	private void UpdateRankingList(RankingListType _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024vkb(_1);
-		RankingListInfo rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024BUd(text) : null);
+		string text = RankingListHelper._0024Ykb(_1);
+		RankingListInfo rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
 		if (rankingListInfo == null)
 		{
 			RankingListNetTask rankingListNetTask = new RankingListNetTask(_1);
@@ -234,8 +234,8 @@ public class RankingListUITask(string _1) : UITask(_1)
 	private void ShowContent(RankingListType _1, bool _1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024vkb(_1);
-		RankingListInfo rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024BUd(text) : null);
+		string text = RankingListHelper._0024Ykb(_1);
+		RankingListInfo rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
 		m_rankCtrller.ShowRankingList(rankingListInfo, _1);
 	}
 
@@ -286,7 +286,7 @@ public class RankingListUITask(string _1) : UITask(_1)
 
 	protected void OnEventOnShowPlayerSummary(UserSummary _1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)

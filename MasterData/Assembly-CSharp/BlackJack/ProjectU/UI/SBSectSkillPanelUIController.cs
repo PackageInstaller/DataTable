@@ -57,12 +57,12 @@ public class SBSectSkillPanelUIController : UIControllerBase
 			Debug.LogError("in BufDescInternalUIController, get conf error !!!");
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
 		if (DescText != null)
 		{
-			DescText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey);
+			DescText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
 		}
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip9);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
 		if (configDataActorBufInfo.Categories.Count != 0)
 		{
 			foreach (BufCategory category in configDataActorBufInfo.Categories)
@@ -70,10 +70,10 @@ public class SBSectSkillPanelUIController : UIControllerBase
 				switch (category)
 				{
 				case BufCategory.BufCategory_Enhance:
-					text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip1);
+					text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip1);
 					goto end_IL_00b7;
 				case BufCategory.BufCategory_Weak:
-					text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip2);
+					text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip2);
 					goto end_IL_00b7;
 				}
 				continue;
@@ -83,17 +83,17 @@ public class SBSectSkillPanelUIController : UIControllerBase
 		}
 		if (configDataActorBufInfo.OtherBuffFlag)
 		{
-			m_infoText1.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip9);
-			m_infoText2.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip4);
-			m_infoText3.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip6);
-			m_infoText4.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip8);
+			m_infoText1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
+			m_infoText2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4);
+			m_infoText3.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6);
+			m_infoText4.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8);
 		}
 		else
 		{
 			m_infoText1.text = text;
-			m_infoText2.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip4));
-			m_infoText3.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip6));
-			m_infoText4.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_BufDescTip8));
+			m_infoText2.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4));
+			m_infoText3.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6));
+			m_infoText4.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8));
 		}
 	}
 

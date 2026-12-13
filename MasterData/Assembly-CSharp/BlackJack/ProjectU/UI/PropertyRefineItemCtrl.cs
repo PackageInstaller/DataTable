@@ -42,10 +42,10 @@ public class PropertyRefineItemCtrl : UIControllerBase
 		m_sfxstate.SetActiveSafely(_1: false);
 		PropertiesId id = _1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
-		m_txtTitle.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		if (_1 > 0)
 		{
-			string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
 			m_txtValue.text = text;
 			m_stateCtrl.SetToUIStateExtra("Gray");
 			m_btn.interactable = false;

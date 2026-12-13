@@ -12,7 +12,7 @@ public sealed class JiuruTowerDataSection : JiuruTowerDataSectionBase, IClientDa
 	{
 		ClearInitedData();
 		JiuruTowerDataSectionNtf jiuruTowerDataSectionNtf = _1 as JiuruTowerDataSectionNtf;
-		_0024jcb((ushort)jiuruTowerDataSectionNtf.Version, (ushort)jiuruTowerDataSectionNtf.Version);
+		_0024Kcb((ushort)jiuruTowerDataSectionNtf.Version, (ushort)jiuruTowerDataSectionNtf.Version);
 		m_mainChallengeTimes = jiuruTowerDataSectionNtf.MainChallengeTimes;
 		m_propertyChallengeTimes = jiuruTowerDataSectionNtf.PropertyChallengeTimes;
 		m_mainLeftChallengeTimes = jiuruTowerDataSectionNtf.MainLeftChallengeTimes;
@@ -23,7 +23,7 @@ public sealed class JiuruTowerDataSection : JiuruTowerDataSectionBase, IClientDa
 		}
 		foreach (KeyValuePair<int, ProJiuruTowerFormationInfo> formation in jiuruTowerDataSectionNtf.Formations)
 		{
-			m_formations.set_Item(formation.Key, PBTransformer._0024ZbB(formation.Value));
+			m_formations.set_Item(formation.Key, PBTransformer._0024fBB(formation.Value));
 		}
 	}
 

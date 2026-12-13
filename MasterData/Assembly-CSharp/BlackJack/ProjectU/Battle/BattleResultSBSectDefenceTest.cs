@@ -22,7 +22,7 @@ public class BattleResultSBSectDefenceTest : BattleResultLocal
 	protected override void OnInit()
 	{
 		base.OnInit();
-		m_cityId = GameStaticVar.gamePlayer._0024Gfd(1);
+		m_cityId = GameStaticVar.gamePlayer._0024IJd(1);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

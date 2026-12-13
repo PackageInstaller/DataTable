@@ -207,7 +207,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024qNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
 		if (m_mainUICtrl != null)
 		{
 			m_mainUICtrl.SetButtonClickListener("m_closeButton", OnCloseBtnClicked);
@@ -224,7 +224,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024SNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
 		if (m_mainUICtrl != null)
 		{
 			m_mainUICtrl.SetButtonClickListener("m_closeButton", null);
@@ -271,17 +271,17 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 			return;
 		}
 		int num = _1.FirstEnergySuccess;
-		if (GameStaticVar.gamePlayer._0024WTD(_1.ID))
+		if (GameStaticVar.gamePlayer._0024ozD(_1.ID))
 		{
 			num = _1.EnergySuccess;
 		}
-		if (!m_playerContext.GamePlayer._0024bDD(num))
+		if (!m_playerContext.GamePlayer._0024ZiD(num))
 		{
 			TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 			BuyEnergyUITask.StartUITask();
 			return;
 		}
-		UnRealSeaBattleReqNetTask netTask = new UnRealSeaBattleReqNetTask(FengShenYanYiPlotUtil.GetActivityInfo()._0024dCe(), _1);
+		UnRealSeaBattleReqNetTask netTask = new UnRealSeaBattleReqNetTask(FengShenYanYiPlotUtil.GetActivityInfo()._0024pIe(), _1);
 		netTask.EventOnStop += delegate
 		{
 			if (!netTask.IsNetworkError && netTask.Result == 0)
@@ -330,7 +330,7 @@ public class FengShenYanYiPlotMainUITask(string _1) : UITask("FengShenYanYiPlotM
 			Debug.LogError("活动信息为空！ 活动类型：OperationalActivityType_FengShenStory");
 			return;
 		}
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(activityInfo._0024dCe());
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(activityInfo._0024pIe());
 		if (!storeId.HasValue)
 		{
 			Debug.LogError("活动商店id为空！ 活动类型：OperationalActivityType_FengShenStory");

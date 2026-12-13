@@ -62,6 +62,6 @@ public class BattleResultChallengeRefreshTeamUIController : UIControllerBase
 		{
 			m_itemCtrlList.get_Item(j).SetActiveSafely(_1: false);
 		}
-		m_roundsValueText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_MoziEndTurn), _1);
+		m_roundsValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziEndTurn), _1);
 	}
 }

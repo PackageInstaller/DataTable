@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompShilipoGame : GamePlayerCompShilipoGameBase, IGamePlayerCompShilipoGame, IGamePlayerCompShilipoGameBase, IGamePlayerComp, IGamePlayerShilipoGameBase, IGamePlayerShilipoGame
 {
-	private IShilipoGameDataContainer _0024pCb;
+	private IShilipoGameDataContainer _0024LEb;
 
 	public GamePlayerCompShilipoGame(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -18,26 +18,26 @@ public sealed class GamePlayerCompShilipoGame : GamePlayerCompShilipoGameBase, I
 		{
 			return false;
 		}
-		_0024pCb = _0024kPB()._0024QLd() as IShilipoGameDataContainer;
+		_0024LEb = _0024fQB()._0024Tqd() as IShilipoGameDataContainer;
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024hwd(Dictionary<int, int> _1)
+	public void _0024rAD(Dictionary<int, int> _1)
 	{
-		int num = _0024pCb._0024KaE();
-		_0024pCb._0024laE(++num);
-		int num2 = _0024zfc(_1);
-		_0024Zfc(num2);
-		int num3 = _0024pCb._0024LaE();
+		int num = _0024LEb._0024tGE();
+		_0024LEb._0024TGE(++num);
+		int num2 = _0024YHc(_1);
+		_0024zHc(num2);
+		int num3 = _0024LEb._0024uGE();
 		int num4 = 0;
 		foreach (int value in _1.Values)
 		{
@@ -45,11 +45,11 @@ public sealed class GamePlayerCompShilipoGame : GamePlayerCompShilipoGameBase, I
 		}
 		if (num4 > num3)
 		{
-			_0024pCb._0024maE(num4);
-			m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ShilipoGameHighestKillCountChange, num4));
+			_0024LEb._0024UGE(num4);
+			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ShilipoGameHighestKillCountChange, num4));
 		}
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.ShilipoGameComplete, 1);
-		objectGameEvent._0024ZGb(0, new Dictionary<int, int>(_1));
-		m_compEventPipeBase._0024AnD(objectGameEvent);
+		objectGameEvent._0024chb(0, new Dictionary<int, int>(_1));
+		m_compEventPipeBase._0024QsD(objectGameEvent);
 	}
 }

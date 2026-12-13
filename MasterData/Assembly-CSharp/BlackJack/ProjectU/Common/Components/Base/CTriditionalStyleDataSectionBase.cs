@@ -6,7 +6,7 @@ public abstract class CTriditionalStyleDataSectionBase : DataSection
 {
 	public readonly Dictionary<int, CTriditionalStyleEntryInfo> m_entryInfos = new Dictionary<int, CTriditionalStyleEntryInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_CTriditionalStyle;
 	}

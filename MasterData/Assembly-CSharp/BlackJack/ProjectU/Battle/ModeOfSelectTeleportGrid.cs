@@ -11,9 +11,9 @@ public class ModeOfSelectTeleportGrid : ModeBase
 			return;
 		}
 		bool flag = false;
-		foreach (BattleGridInfo4Select item in actorSkillTeleport._0024RgA(_1.SkillTarget))
+		foreach (BattleGridInfo4Select item in actorSkillTeleport._0024OgA(_1.SkillTarget))
 		{
-			if (item.m_selectable && Grid2D._0024ZEb(item.m_battleGrid._0024dH(), _1))
+			if (item.m_selectable && Grid2D._0024bfb(item.m_battleGrid._0024DH(), _1))
 			{
 				flag = true;
 				_1.SetUIState2TeleportConfirm(_1);

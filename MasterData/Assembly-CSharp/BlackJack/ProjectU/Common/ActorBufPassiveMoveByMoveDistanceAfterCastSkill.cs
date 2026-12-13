@@ -10,7 +10,7 @@ public class ActorBufPassiveMoveByMoveDistanceAfterCastSkill : ActorBufPassiveMo
 	{
 	}
 
-	protected override int _0024HHC()
+	protected override int _0024emC()
 	{
 		int val = _0024jq() / _0024kq();
 		return _0024Jq() + Math.Min(val, _0024Kq());
@@ -18,35 +18,35 @@ public class ActorBufPassiveMoveByMoveDistanceAfterCastSkill : ActorBufPassiveMo
 
 	private int _0024jq()
 	{
-		return m_owner._0024GEC();
+		return m_owner._0024CjC();
 	}
 
-	protected override PassiveMoveType _0024XgC()
+	protected override PassiveMoveType _0024uKC()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int? _0024ygC()
+	protected override int? _0024UKC()
 	{
 		return _0024Eq(2);
 	}
 
-	protected override int? _0024KHC()
+	protected override int? _0024hmC()
 	{
 		return _0024Eq(5);
 	}
 
-	protected override PositveMoveType _0024iHC()
+	protected override PositveMoveType _0024EmC()
 	{
 		return PositveMoveType.PositveMoveType_None;
 	}
 
-	protected override int _0024IHC()
+	protected override int _0024fmC()
 	{
 		return 0;
 	}
 
-	protected override bool _0024jHC()
+	protected override bool _0024FmC()
 	{
 		return false;
 	}

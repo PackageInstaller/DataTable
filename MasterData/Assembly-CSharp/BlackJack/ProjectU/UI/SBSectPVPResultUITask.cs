@@ -87,7 +87,7 @@ public sealed class SBSectPVPResultUITask(string _1) : UITask(typeof(SBSectPVPRe
 
 	protected override void UpdateDataCache()
 	{
-		m_currChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+		m_currChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()

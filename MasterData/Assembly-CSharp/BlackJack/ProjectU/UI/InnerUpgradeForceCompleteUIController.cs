@@ -35,8 +35,8 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 	public void UpdateView(int _1)
 	{
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024Yhd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024yhd();
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
 		m_upgradeAddPoint = 0;
 		m_lastPoint = 0;
 		if (innerForceRefinedInfo == null || characterInnerForceInfo == null)
@@ -76,7 +76,7 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 				m_upgradeAddPoint += unitInfo.Config.InnerForcePoint;
 			}
 		}
-		if (!innerForceRefinedInfo._0024cjb())
+		if (!innerForceRefinedInfo._0024Ejb())
 		{
 			m_upgradeAddPoint = characterInnerForceInfo.Point - innerForceRefinedInfo.PointSnap;
 			foreach (CommonPropertyInfo item in list)
@@ -102,7 +102,7 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 
 	public void UpdateView(int _1, List<CommonPropertyInfo> _1, int _1)
 	{
-		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(_1)._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(_1)._0024Amd();
 		List<CommonPropertyInfo> list = new List<CommonPropertyInfo>();
 		m_lastPoint = _1;
 		m_upgradeAddPoint = characterInnerForceInfo.Point - _1;

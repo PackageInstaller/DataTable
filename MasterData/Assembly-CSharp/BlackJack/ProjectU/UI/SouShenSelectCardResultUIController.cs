@@ -175,7 +175,7 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 
 	private void OnFinallyAnim()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024qzD(m_cardPoolId, m_drawCount, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024oEe(m_cardPoolId, m_drawCount, out var _);
 		m_drawBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 		m_btnGroupState.SetToUIStateExtra("Normal");
 		if (ActionOnDrawAnimEnd != null)
@@ -212,7 +212,7 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 
 	private bool IsCardNew(int _1, List<int> _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024aWd(_1);
+		int num = GameStaticVar.gamePlayer._0024kbD(_1);
 		int num2 = Enumerable.Count(_1, (int num3) => num3 == _1);
 		return num == num2;
 	}

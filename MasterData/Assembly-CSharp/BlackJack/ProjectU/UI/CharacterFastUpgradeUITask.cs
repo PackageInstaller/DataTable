@@ -126,7 +126,7 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 				m_mainCtrl.m_oneKeyCompletionView.SetBelongTask(this);
 			}
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void OnItemChangeCb()
@@ -143,7 +143,7 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 		{
 			m_mainCtrl.OnItemPath -= Character_OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -187,12 +187,12 @@ public sealed class CharacterFastUpgradeUITask(string _1) : UITask(typeof(Charac
 			Debug.LogError("fast upgrade info is null!");
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024ucD(m_mainCtrl.m_lackItems))
+		if (!GameStaticVar.gamePlayer._0024ShD(m_mainCtrl.m_lackItems))
 		{
 			CharacterUIUtility.ShowLackItem(m_mainCtrl.m_lackItems, m_currIntent);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024nHD(m_charId, m_mainCtrl.TargetLevelGroup, out var , out var _2))
+		if (!GameStaticVar.gamePlayer._0024dnD(m_charId, m_mainCtrl.TargetLevelGroup, out var , out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;

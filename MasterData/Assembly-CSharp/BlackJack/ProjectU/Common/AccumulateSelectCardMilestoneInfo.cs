@@ -6,27 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public class AccumulateSelectCardMilestoneInfo
 {
 	[CompilerGenerated]
-	private int _0024OKA;
+	private int _0024zlA;
 
 	[CompilerGenerated]
-	private int _0024pKA;
+	private int _0024ZlA;
 
 	[CompilerGenerated]
-	private bool _0024PKA;
+	private bool _0024aLA;
 
-	private ConfigDataAccumulateSelectCardMilestoneInfo _0024qKA;
+	private ConfigDataAccumulateSelectCardMilestoneInfo _0024ALA;
 
 	public int MilestoneId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OKA;
+			return _0024zlA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024OKA = value;
+			_0024zlA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class AccumulateSelectCardMilestoneInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pKA;
+			return _0024ZlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pKA = value;
+			_0024ZlA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class AccumulateSelectCardMilestoneInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PKA;
+			return _0024aLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PKA = value;
+			_0024aLA = value;
 		}
 	}
 
@@ -62,15 +62,15 @@ public class AccumulateSelectCardMilestoneInfo
 	{
 		get
 		{
-			if (_0024qKA == null)
+			if (_0024ALA == null)
 			{
-				_0024qKA = ConfigDataLoader.Instance.GetConfigDataAccumulateSelectCardMilestoneInfo(MilestoneId);
+				_0024ALA = ConfigDataLoader.Instance.GetConfigDataAccumulateSelectCardMilestoneInfo(MilestoneId);
 			}
-			return _0024qKA;
+			return _0024ALA;
 		}
 		private set
 		{
-			_0024qKA = value;
+			_0024ALA = value;
 		}
 	}
 

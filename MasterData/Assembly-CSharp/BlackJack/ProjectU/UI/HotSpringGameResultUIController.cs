@@ -170,7 +170,7 @@ public class HotSpringGameResultUIController : UIControllerBase
 
 	private void UpdateRoleSpine(ConfigDataHotSpringRoleInfo _1)
 	{
-		string text = ConfigDataUtils._0024kGb(_1.WordStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.WordStrKey);
 		if (!string.IsNullOrEmpty(text))
 		{
 			m_wordText.SetActiveSafely(_1: true);

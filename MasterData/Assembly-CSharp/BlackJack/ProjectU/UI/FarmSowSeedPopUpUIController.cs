@@ -94,15 +94,15 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 
 	public void UpdateView(PlantHomeBuilding _1)
 	{
-		if (GameStaticVar.gamePlayer._0024lwD().Count == 0)
+		if (GameStaticVar.gamePlayer._0024CBe().Count == 0)
 		{
 			Debug.LogError("FarmSowSeedPopUpUIController :: unlock seed count is zero");
 			return;
 		}
 		bool flag = false;
-		if (GameStaticVar.gamePlayer._0024TVD() != null)
+		if (GameStaticVar.gamePlayer._0024lbe() != null)
 		{
-			flag = GameStaticVar.gamePlayer._0024TVD().IsAuto;
+			flag = GameStaticVar.gamePlayer._0024lbe().IsAuto;
 		}
 		InitAllSeeds(flag);
 		m_seedPool.Deactive();
@@ -116,7 +116,7 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 			else
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.SeedItemID);
-				int num = GameStaticVar.gamePlayer._0024MOd(item.SeedItemID, configDataItemInfo.ItemType);
+				int num = GameStaticVar.gamePlayer._0024Qtd(item.SeedItemID, configDataItemInfo.ItemType);
 				commonItemIconUIController.SetItemInfo(item.SeedIcon, configDataItemInfo.Rarity, num);
 				commonItemIconUIController.SetDark(flag && item.IsMutexWithAuto);
 			}
@@ -132,7 +132,7 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 
 	private void InitAllSeeds(bool _1)
 	{
-		List<int> list = GameStaticVar.gamePlayer._0024lwD();
+		List<int> list = GameStaticVar.gamePlayer._0024CBe();
 		m_allSeedInfo.Clear();
 		foreach (int item in list)
 		{
@@ -210,8 +210,8 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Produce.get_Item(0).ItemId);
 			m_iconItemCtrl.SetItemInfo(configDataItemInfo.ItemIcon, configDataItemInfo.Rarity, 0, _1: false);
-			m_seedText.text = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Produce.get_Item(0).ItemId).ItemNameStrKey);
-			List<ItemInfo> list = GameStaticVar.gamePlayer._0024JwD(-1, _1.ID);
+			m_seedText.text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Produce.get_Item(0).ItemId).ItemNameStrKey);
+			List<ItemInfo> list = GameStaticVar.gamePlayer._0024bBe(-1, _1.ID);
 			m_numberText.text = list.get_Item(0).Count.ToString();
 		}
 		else
@@ -219,7 +219,7 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 			ItemInfo itemInfo = FarmUtility.FindFlowerFirstDropItem(_1.Produce2);
 			ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
 			m_iconItemCtrl.SetItemInfo(configDataItemInfo2.ItemIcon, configDataItemInfo2.Rarity, 0, _1: false);
-			m_seedText.text = ConfigDataUtils._0024kGb(configDataItemInfo2.ItemNameStrKey);
+			m_seedText.text = ConfigDataUtils._0024MGb(configDataItemInfo2.ItemNameStrKey);
 			m_numberText.text = itemInfo.Count.ToString();
 		}
 		m_timeText.text = UIUtility.TimeSpanToStringHMS(TimeSpan.FromSeconds(_1.CompleteTime));
@@ -235,9 +235,9 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 		m_border.SetActiveSafely(_1: true);
 		m_buttonGroup.SetActiveSafely(_1: true);
 		bool flag = false;
-		if (GameStaticVar.gamePlayer._0024TVD() != null)
+		if (GameStaticVar.gamePlayer._0024lbe() != null)
 		{
-			flag = GameStaticVar.gamePlayer._0024TVD().IsAuto;
+			flag = GameStaticVar.gamePlayer._0024lbe().IsAuto;
 		}
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(m_selectedSeedId);
 		m_tuoGuanGroup.SetActiveSafely(_1: false);

@@ -46,7 +46,7 @@ public class FlopGameUICutInUIController : UIControllerBase
 				_1();
 			}
 		});
-		m_text.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_fireImage.SetActiveSafely(_1: false);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_faBaoConf.ActorSign);
 		if (configDataActorSignInfo != null && m_faBaoConf.ActorSign != ActorSign.ActorSign_None)

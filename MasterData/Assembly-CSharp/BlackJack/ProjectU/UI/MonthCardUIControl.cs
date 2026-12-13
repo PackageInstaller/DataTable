@@ -71,7 +71,7 @@ public class MonthCardUIControl : UIControllerBase, IPointerClickHandler, IEvent
 			UnityEngine.Object.Destroy(spineObj);
 			spineObj = null;
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.GiftParams1);
 		if (configDataMonthCardInfo == null)
 		{
@@ -112,13 +112,13 @@ public class MonthCardUIControl : UIControllerBase, IPointerClickHandler, IEvent
 			}
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		MonthCard monthCard = projectUPlayerContext.GamePlayer._0024IuD(_1.GiftParams1);
+		MonthCard monthCard = projectUPlayerContext.GamePlayer._0024aZD(_1.GiftParams1);
 		if (monthCard != null)
 		{
 			if (monthCard.ExpiredTime >= projectUPlayerContext.GetCurrServerTime())
 			{
 				m_uiMonthCardState.SetToUIStateExtra("Surplus");
-				if (projectUPlayerContext.GamePlayer._0024UTD(configDataMonthCardInfo.ID) >= _1.Count)
+				if (projectUPlayerContext.GamePlayer._0024mzD(configDataMonthCardInfo.ID) >= _1.Count)
 				{
 					m_btnBuy.SetActiveSafely(_1: false);
 					m_btnContinue.SetActiveSafely(_1: false);
@@ -137,7 +137,7 @@ public class MonthCardUIControl : UIControllerBase, IPointerClickHandler, IEvent
 				m_btnContinue.SetActiveSafely(_1: false);
 				m_uiMonthCardState.SetToUIStateExtra("Overdue");
 			}
-			if (Singleton<RedPointSystem>.Instance._0024mpb(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI)) > 0)
+			if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI)) > 0)
 			{
 				TimeSpan timeSpan = monthCard.ExpiredTime - GameStaticVar.playerContext.GetCurrServerTime();
 				if (timeSpan.TotalDays < (double)StoreUITask.s_MonthCardRedDays && timeSpan.TotalDays > 0.0)
@@ -152,7 +152,7 @@ public class MonthCardUIControl : UIControllerBase, IPointerClickHandler, IEvent
 			m_btnContinue.SetActiveSafely(_1: false);
 			m_uiMonthCardState.SetActiveSafely(_1: false);
 			List<int> _2 = new List<int>();
-			GameStaticVar.gamePlayer._0024RUd(GameFunctionType.GameFunctionType_MonthCard, 0, out _2);
+			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_MonthCard, 0, out _2);
 			if (_2 == null || !_2.Contains(_1.GiftParams1))
 			{
 				m_redPoint.SetActiveSafely(_1: true);

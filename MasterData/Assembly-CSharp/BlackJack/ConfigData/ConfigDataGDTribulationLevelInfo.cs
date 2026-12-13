@@ -187,7 +187,7 @@ public sealed class ConfigDataGDTribulationLevelInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string TDJourneyName => ConfigDataUtils._0024kGb(TDJourneyNameStrKey);
+	public string TDJourneyName => ConfigDataUtils._0024MGb(TDJourneyNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationLevelInfo()

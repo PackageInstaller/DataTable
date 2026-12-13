@@ -10,7 +10,7 @@ public sealed class FishDataSection : FishDataSectionBase, IClientDataSection, I
 	{
 		ClearInitedData();
 		FishDataSectionNtf fishDataSectionNtf = _1 as FishDataSectionNtf;
-		_0024jcb((ushort)fishDataSectionNtf.Version, (ushort)fishDataSectionNtf.Version);
+		_0024Kcb((ushort)fishDataSectionNtf.Version, (ushort)fishDataSectionNtf.Version);
 		foreach (KeyValuePair<int, int> item in fishDataSectionNtf.LevelId2HighestScore)
 		{
 			m_levelId2HighestScore.Add(item.Key, item.Value);

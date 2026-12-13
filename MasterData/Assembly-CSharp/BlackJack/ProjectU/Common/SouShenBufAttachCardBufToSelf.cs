@@ -7,8 +7,8 @@ public class SouShenBufAttachCardBufToSelf : SouShenBufBase
 	{
 	}
 
-	protected override void _0024tQC(BattleEvent _1)
+	protected override void _0024VvC(BattleEvent _1)
 	{
-		_0024iJA()?._0024DsC(m_conf.P1, _0024HJA());
+		_0024MJA()?._0024gWC(m_conf.P1, _0024mJA());
 	}
 }

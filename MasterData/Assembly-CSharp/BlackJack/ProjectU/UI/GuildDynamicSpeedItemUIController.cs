@@ -52,16 +52,16 @@ public class GuildDynamicSpeedItemUIController : GuildDynamicItemBaseUIControlle
 			return;
 		}
 		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(momentOfAssistDelegateMission.DelegateMissionId);
-		if (configDataDelegateMissionInfo == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024HSd() == null)
+		if (configDataDelegateMissionInfo == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
 		{
 			return;
 		}
-		m_missionNameTxt.text = ConfigDataUtils._0024kGb(configDataDelegateMissionInfo.NameStrKey);
-		int num = projectUPlayerContext.GamePlayer._0024HSd()._0024fXc();
+		m_missionNameTxt.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
+		int num = projectUPlayerContext.GamePlayer._0024mxd()._0024bcC();
 		int num2 = ((momentOfAssistDelegateMission.AssistMembers != null) ? momentOfAssistDelegateMission.AssistMembers.Count : 0);
-		bool flag = momentOfAssistDelegateMission.AssistMembers != null && momentOfAssistDelegateMission.AssistMembers.Contains(projectUPlayerContext.GamePlayer._0024PeD());
+		bool flag = momentOfAssistDelegateMission.AssistMembers != null && momentOfAssistDelegateMission.AssistMembers.Contains(projectUPlayerContext.GamePlayer._0024ojD());
 		bool flag2 = num2 >= num;
-		bool flag3 = projectUPlayerContext.GamePlayer._0024PeD() == _1.UserId;
+		bool flag3 = projectUPlayerContext.GamePlayer._0024ojD() == _1.UserId;
 		bool flag4 = _1 | flag | flag3 | flag2;
 		for (int i = 0; i < m_progressList.Length; i++)
 		{
@@ -97,16 +97,16 @@ public class GuildDynamicSpeedItemUIController : GuildDynamicItemBaseUIControlle
 		{
 			if (flag)
 			{
-				text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildDynamicSpeed_2);
+				text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_2);
 			}
 			else
 			{
-				text3 = (flag3 ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildDynamicSpeed_3) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildDynamicSpeed_4));
+				text3 = (flag3 ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_3) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_4));
 			}
 		}
 		else
 		{
-			text3 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildDynamicSpeed_1);
+			text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_1);
 		}
 		hintTxt.text = text3;
 		ButtonEx clickBtn = GetClickBtn();

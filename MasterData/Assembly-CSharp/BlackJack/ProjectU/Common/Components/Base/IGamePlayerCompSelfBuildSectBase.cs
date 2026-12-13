@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompSelfBuildSectBase : IGamePlayerComp, IGamePlayerSelfBuildSectBase
 {
-	IEnumerable<IStaticActor> _0024efe();
+	IEnumerable<IStaticActor> _0024qle();
 
-	void _0024Efe(int _1);
+	void _0024Qle(int _1);
 
-	void _0024ffe(int _1);
+	void _0024rle(int _1);
 
-	SBSectHuanShouPrefabInstance _0024tfe(int _1);
+	SBSectHuanShouPrefabInstance _0024fLe(int _1);
 
-	bool _0024Ffe(out int _1);
+	bool _0024Rle(out int _1);
 
-	void _0024Ofe(int _1);
+	void _0024ALe(int _1);
 
-	bool _0024pfe(int _1, int _1, out int _1);
+	bool _0024bLe(int _1, int _1, out int _1);
 
-	bool _0024Pfe(int _1, out int _1);
+	bool _0024BLe(int _1, out int _1);
 
-	void _0024Qfe(int _1);
+	void _0024CLe(int _1);
 
-	void _0024rfe();
+	void _0024dLe();
 
-	void _0024Rfe(int _1);
+	void _0024DLe(int _1);
 
-	int _0024sfe(Predicate<SBSectHuanShouCrystalItemInfo> _1);
+	int _0024eLe(Predicate<SBSectHuanShouCrystalItemInfo> _1);
 
-	int _0024Sfe();
+	int _0024ELe();
 
-	IEnumerable<SBSectOrganInfo> _0024Vfe();
+	IEnumerable<SBSectOrganInfo> _0024HLe();
 
-	int _0024wfe(int _1, Predicate<SBSectDefenceOrganInfo> _1);
+	int _0024iLe(int _1, Predicate<SBSectDefenceOrganInfo> _1);
 
-	void _0024Wfe(int _1, SBSectOrganSurgeryState _1);
+	void _0024ILe(int _1, SBSectOrganSurgeryState _1);
 
-	void _0024xfe(int _1, int _1);
+	void _0024jLe(int _1, int _1);
 }

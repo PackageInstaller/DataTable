@@ -64,7 +64,7 @@ internal class GamePlotSubEntryShenMoItemUIController : UIControllerBase
 			m_detailCtrl.UpdateView(_1.ItemInfo, _1.TabId, _1.CatalogInfoId);
 			int _2 = 0;
 			int _3 = 0;
-			GameStaticVar.gamePlayer._0024MXd(_1.CatalogInfoId, out _2, out _3);
+			GameStaticVar.gamePlayer._0024WcD(_1.CatalogInfoId, out _2, out _3);
 			float num = ((_2 == 0) ? 0f : ((float)_3 / (float)_2));
 			m_detailCtrl.UpdateProgress(num);
 		}

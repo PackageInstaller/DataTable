@@ -12,7 +12,7 @@ public static class ConfigDataHuanShouSkillInfoReflection
 
 	static ConfigDataHuanShouSkillInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiFDb25maWdEYXRhSHVhblNob3VTa2lsbEluZm8ucHJvdG8SFEJsYWNrSmFj\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\n            RGVmaW5lLnByb3RvIkMKG0NvbmZpZ0RhdGFIdWFuU2hvdVNraWxsSW5mbxIK\n            CgJJRBgCIAEoBRIYChBTa2lsbEFjdGlvblBvaW50GAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiFDb25maWdEYXRhSHVhblNob3VTa2lsbEluZm8ucHJvdG8SFEJsYWNrSmFj\r\n            ay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRh\r\n            RGVmaW5lLnByb3RvIkMKG0NvbmZpZ0RhdGFIdWFuU2hvdVNraWxsSW5mbxIK\r\n            CgJJRBgCIAEoBRIYChBTa2lsbEFjdGlvblBvaW50GAMgASgFYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

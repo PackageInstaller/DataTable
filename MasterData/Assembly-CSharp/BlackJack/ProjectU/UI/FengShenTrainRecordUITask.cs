@@ -82,11 +82,11 @@ public class FengShenTrainRecordUITask(string _1) : UITask(typeof(FengShenTrainR
 
 	public static bool CanSkipRecord()
 	{
-		if (GameStaticVar.gamePlayer._0024fRd() == null)
+		if (GameStaticVar.gamePlayer._0024jwd() == null)
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024fRd().Round >= 3;
+		return GameStaticVar.gamePlayer._0024jwd().Round >= 3;
 	}
 
 	public static FengShenTrainRecordUITask StartUITask(UIIntent _1, bool _1, Action _1)
@@ -177,7 +177,7 @@ public class FengShenTrainRecordUITask(string _1) : UITask(typeof(FengShenTrainR
 		}
 		m_isPlaying = false;
 		FengShenTrainingInfo trainingInfo = FengShenEventUtil.GetTrainingInfo();
-		m_initialTrainingInfo = trainingInfo._0024BHb();
+		m_initialTrainingInfo = trainingInfo._0024eHb();
 		m_initialTrainingInfo.Properties = CopyDic(trainingInfo.PropertiesDailyBase);
 		m_propertyChangeInfoList.Clear();
 		m_propertyChangeInfoList.Add(CopyDic(m_initialTrainingInfo.Properties));
@@ -202,7 +202,7 @@ public class FengShenTrainRecordUITask(string _1) : UITask(typeof(FengShenTrainR
 			{
 				m_recordList.Add(new KeyValuePair<RecordType, int>(RecordType.Command, execInstructionInfo2.Id));
 			}
-			GameStaticVar.gamePlayer._0024MRd(m_initialTrainingInfo, execInstructionInfo2);
+			GameStaticVar.gamePlayer._0024Qwd(m_initialTrainingInfo, execInstructionInfo2);
 			m_propertyChangeInfoList.Add(CopyDic(m_initialTrainingInfo.Properties));
 		}
 		m_recordList.Add(new KeyValuePair<RecordType, int>(RecordType.End, 0));
@@ -214,7 +214,7 @@ public class FengShenTrainRecordUITask(string _1) : UITask(typeof(FengShenTrainR
 		{
 			return;
 		}
-		m_mainCtrl.InitPanel(m_propertyChangeInfoList.get_Item(0), GameStaticVar.gamePlayer._0024fRd());
+		m_mainCtrl.InitPanel(m_propertyChangeInfoList.get_Item(0), GameStaticVar.gamePlayer._0024jwd());
 		if (m_isSkipPrefrom)
 		{
 			m_mainCtrl.CompRecord(FengShenEventUtil.GetTrainingInfo(), m_propertyChangeInfoList, 1f);

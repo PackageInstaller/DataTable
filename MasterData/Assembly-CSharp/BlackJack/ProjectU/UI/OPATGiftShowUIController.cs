@@ -90,23 +90,23 @@ public class OPATGiftShowUIController : UIControllerBase
 
 	public void UpdateView(ConfigDataGiftStoreItemInfo _1, ulong _1)
 	{
-		m_activity = GameStaticVar.gamePlayer._0024DTD(_1);
+		m_activity = GameStaticVar.gamePlayer._0024vYD(_1);
 		m_storeItemcfg = _1;
 		m_discountPercentText.text = _1.Discount.ToString();
-		m_giftTitle.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_giftTitle.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		bool flag = _1.StoreItemRefreshParam == 1;
-		int num = GameStaticVar.gamePlayer._0024TTD(_1.ID)?.BoughtNum ?? 0;
+		int num = GameStaticVar.gamePlayer._0024lzD(_1.ID)?.BoughtNum ?? 0;
 		int count = _1.Count;
 		m_remainBuyTimeText.text = $"（{num}/{count}）";
-		string format = ((!flag) ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_BuyLimit) : ConfigDataUtils._0024KGb(StringTableId.StringTableId_Store_DayBuyLimit));
+		string format = ((!flag) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_DayBuyLimit));
 		m_buyLimitText.text = string.Format(format, count);
 		bool flag2 = num >= count;
 		m_state.SetToUIStateExtra(flag2 ? "SoldOUt" : "Normal");
 		ShowPrice(_1);
 		ShowInternalItems(_1.ID, _1.Reward, flag2);
-		DateTime dateTime = ((_1.ShowEndDateTime == DateTime.MaxValue) ? m_activity._0024gCe() : _1.ShowEndDateTime);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
-		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024Jpd()).TotalDays);
+		DateTime dateTime = ((_1.ShowEndDateTime == DateTime.MaxValue) ? m_activity._0024sIe() : _1.ShowEndDateTime);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024NTd()).TotalDays);
 		m_remainDayText.text = num2 + text;
 	}
 

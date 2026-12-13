@@ -84,8 +84,8 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 
 	public void UpdateItem(RelicBattleCompletedInfo _1)
 	{
-		string text = RankingListHelper._0024vkb(m_rankType, m_param);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(m_rankType, m_param);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
 			m_playerInfo = null;
@@ -108,7 +108,7 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 			}
 			int relicCharId = _1.RecordInfos.get_Item(0).RelicCharId;
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(relicCharId);
-			m_recordText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_RelicBattleRankNameTip), configDataCharacterInfo?.Name));
+			m_recordText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleRankNameTip), configDataCharacterInfo?.Name));
 		}
 		else
 		{
@@ -124,7 +124,7 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 			int skillId = _1.RecordInfos.get_Item(0).SkillId;
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillId);
 			Text recordText = m_recordText;
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_RelicBattleRankNameTip);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleRankNameTip);
 			object arg;
 			if (configDataSkillInfo == null)
 			{
@@ -132,7 +132,7 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 			}
 			else
 			{
-				arg = (configDataSkillInfo.IsCommonSkill ? ConfigDataUtils._0024KGb(StringTableId.StringTableId_RelicBattleCommonSkillName) : configDataSkillInfo.Name);
+				arg = (configDataSkillInfo.IsCommonSkill ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleCommonSkillName) : configDataSkillInfo.Name);
 			}
 			recordText.SetTextSafely(string.Format(format, arg));
 		}

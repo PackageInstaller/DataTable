@@ -242,7 +242,7 @@ public sealed class FlopGameBagUIController : UIControllerBase
 		}
 		m_leftGroup.SetToUIStateExtra("Normal");
 		m_image.SetActiveSafely(_1: true);
-		m_nameText.text = ConfigDataUtils._0024kGb(m_curBagItem.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_curBagItem.ItemConfig.ItemNameStrKey);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_curBagItem.m_itemId);
 		m_numText.text = m_curBagItem.m_count.ToString();
 		m_image.sprite = AssetUtility.GetSprite(m_curBagItem.ItemConfig.ItemIcon);
@@ -302,7 +302,7 @@ public sealed class FlopGameBagUIController : UIControllerBase
 	private void ShowScoreDesc()
 	{
 		m_descPrefab.SetToUIStateExtra("Show");
-		m_detailText.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_TearlessGateBagTip1);
+		m_detailText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateBagTip1);
 	}
 
 	private void HideScoreDesc()

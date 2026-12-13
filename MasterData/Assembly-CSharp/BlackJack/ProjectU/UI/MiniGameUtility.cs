@@ -36,23 +36,23 @@ public static class MiniGameUtility
 
 	public static void UpdateCookingMenuRedPoint()
 	{
-		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
+		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
 		{
-			PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024PeD()}_{allUnlockFoodId}");
+			PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{allUnlockFoodId}");
 		}
 	}
 
 	public static int GetAutoCookEnergyCount(int _1, int _1)
 	{
 		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
-		return _1 * (configDataFoodInfo.NormalEnergyVal + GameStaticVar.gamePlayer._0024fwD(_1));
+		return _1 * (configDataFoodInfo.NormalEnergyVal + GameStaticVar.gamePlayer._0024Wbe(_1));
 	}
 
 	public static HomeBuildingBubbleInfo GetCookingBubbleStatus()
 	{
 		HomeBuildingBubbleInfo empty = HomeBuildingBubbleInfo.Empty;
 		empty.m_buildingType = HomeBuildingType.HomeBuildingType_Cook;
-		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024HVD<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
+		foreach (int allUnlockFoodId in GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetAllUnlockFoodIds())
 		{
 			if (HomeUpgradeUtility.IsNeedMaterialSufficient(ConfigDataLoader.Instance.GetConfigDataFoodInfo(allUnlockFoodId).Materials, out var _) && allUnlockFoodId > empty.m_id)
 			{
@@ -75,9 +75,9 @@ public static class MiniGameUtility
 
 	public static bool IsAnyCookingGameAchievementReceivable()
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024TRD(MissionType.MissionType_HomeCooking))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_HomeCooking))
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				return true;
 			}
@@ -90,10 +90,10 @@ public static class MiniGameUtility
 		new Dictionary<int, int>();
 		List<ItemInfo> list = new List<ItemInfo>();
 		int i = 0;
-		for (int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_CookingFoodCountLimit); i < num; i++)
+		for (int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CookingFoodCountLimit); i < num; i++)
 		{
 			list.AddRange(_1.Materials);
-			if (!GameStaticVar.gamePlayer._0024ucD(list))
+			if (!GameStaticVar.gamePlayer._0024ShD(list))
 			{
 				break;
 			}

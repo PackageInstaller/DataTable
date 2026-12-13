@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class SelfBuildSectSeasonHelper
 {
-	public static SBSectSeasonStage _0024Hlb(ConfigDataSelfBuildSectSeasonInfo _1, DateTime _1, DateTime _1)
+	public static SBSectSeasonStage _0024llb(ConfigDataSelfBuildSectSeasonInfo _1, DateTime _1, DateTime _1)
 	{
 		if (_1 == null)
 		{
@@ -37,7 +37,7 @@ public class SelfBuildSectSeasonHelper
 		return SBSectSeasonStage.OffDuty;
 	}
 
-	public static bool _0024ilb(SBSectSeasonStage _1)
+	public static bool _0024Llb(SBSectSeasonStage _1)
 	{
 		if (_1 == SBSectSeasonStage.Battle)
 		{
@@ -46,7 +46,7 @@ public class SelfBuildSectSeasonHelper
 		return false;
 	}
 
-	public static bool _0024Ilb(SBSectSeasonStage _1)
+	public static bool _0024mlb(SBSectSeasonStage _1)
 	{
 		if (_1 >= SBSectSeasonStage.Battle && _1 < SBSectSeasonStage.SBSectReward)
 		{
@@ -55,22 +55,22 @@ public class SelfBuildSectSeasonHelper
 		return false;
 	}
 
-	public static bool _0024jlb(SBSectSeasonStage _1)
+	public static bool _0024Mlb(SBSectSeasonStage _1)
 	{
 		return _1 != SBSectSeasonStage.OffDuty;
 	}
 
-	public static bool _0024Jlb(SBSectSeasonStage _1)
+	public static bool _0024nlb(SBSectSeasonStage _1)
 	{
 		return _1 == SBSectSeasonStage.SeasonRewardProtect;
 	}
 
-	public static bool _0024klb(SBSectSeasonStage _1)
+	public static bool _0024Nlb(SBSectSeasonStage _1)
 	{
 		return _1 == SBSectSeasonStage.SBSectReward;
 	}
 
-	public static bool _0024Klb(DateTime _1)
+	public static bool _0024olb(DateTime _1)
 	{
 		foreach (KeyValuePair<int, ConfigDataSelfBuildSectSeasonInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectSeasonInfo())
 		{

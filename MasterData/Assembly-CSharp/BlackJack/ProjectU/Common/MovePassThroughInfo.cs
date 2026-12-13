@@ -14,7 +14,7 @@ public class MovePassThroughInfo
 
 	public int m_actorId;
 
-	public void _0024kyA()
+	public void _0024LyA()
 	{
 		m_path.Clear();
 		m_passThroughActors.Clear();

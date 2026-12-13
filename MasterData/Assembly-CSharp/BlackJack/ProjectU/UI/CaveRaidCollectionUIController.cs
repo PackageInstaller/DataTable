@@ -36,7 +36,7 @@ public class CaveRaidCollectionUIController : UIControllerBase
 	public void UpdateView()
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
-		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024BTd();
+		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Lyd();
 		m_pool.ReleaseAll();
 		List<BagItem> list = new List<BagItem>();
 		UIUtility.AddBagItemList(mountainSeasonStatisticsInfo.GotRewards, list);

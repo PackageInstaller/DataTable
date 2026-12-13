@@ -25,11 +25,11 @@ public class ActorPlayAnimationBehaviour : PlayableBehaviour
 		Debug.Log("[ActorPlayAnimation] Play.");
 		if (interactionID > 0)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.CampInteraction, actorID, interactionID);
+			Singleton<EventManager>.Instance._0024wNb(EventID.CampInteraction, actorID, interactionID);
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.PlayAnimation, actorID, aniStateName);
+			Singleton<EventManager>.Instance._0024wNb(EventID.PlayAnimation, actorID, aniStateName);
 		}
 		base.OnBehaviourPlay(_1, _1);
 	}
@@ -38,7 +38,7 @@ public class ActorPlayAnimationBehaviour : PlayableBehaviour
 	{
 		if (interactionID <= 0)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.RestoreAnimation, actorID);
+			Singleton<EventManager>.Instance._0024VNb(EventID.RestoreAnimation, actorID);
 		}
 		base.OnGraphStop(_1);
 	}

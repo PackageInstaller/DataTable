@@ -134,7 +134,7 @@ public sealed class ConfigDataRecipeInfo : IMessage<ConfigDataRecipeInfo>, IMess
 		}
 	}
 
-	public string RecipeDesc => ConfigDataUtils._0024kGb(ItemDescStrKey);
+	public string RecipeDesc => ConfigDataUtils._0024MGb(ItemDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRecipeInfo()

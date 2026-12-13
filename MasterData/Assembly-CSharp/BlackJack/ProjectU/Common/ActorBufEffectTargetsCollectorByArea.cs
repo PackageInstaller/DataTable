@@ -12,12 +12,12 @@ public class ActorBufEffectTargetsCollectorByArea : ActorBufEffectTargetsCollect
 		_0024zH = _1;
 	}
 
-	public override void _0024vFC()
+	public override void _0024RkC()
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		foreach (BattleGrid item in _0024zH._0024bM())
 		{
-			BattleActorChar battleActorChar = item._0024jH();
+			BattleActorChar battleActorChar = item._0024JH();
 			if (battleActorChar != null && !list.Contains(battleActorChar))
 			{
 				list.Add(battleActorChar);

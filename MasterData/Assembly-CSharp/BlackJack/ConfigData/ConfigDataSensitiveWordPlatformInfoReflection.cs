@@ -12,7 +12,7 @@ public static class ConfigDataSensitiveWordPlatformInfoReflection
 
 	static ConfigDataSensitiveWordPlatformInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CilDb25maWdEYXRhU2Vuc2l0aXZlV29yZFBsYXRmb3JtSW5mby5wcm90bxIU\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iMQojQ29uZmlnRGF0YVNlbnNpdGl2ZVdv\n            cmRQbGF0Zm9ybUluZm8SCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CilDb25maWdEYXRhU2Vuc2l0aXZlV29yZFBsYXRmb3JtSW5mby5wcm90bxIU\r\n            QmxhY2tKYWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8a\r\n            E1N1YkRhdGFEZWZpbmUucHJvdG8iMQojQ29uZmlnRGF0YVNlbnNpdGl2ZVdv\r\n            cmRQbGF0Zm9ybUluZm8SCgoCSUQYAiABKAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -4,35 +4,35 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class ExchangeStoreDataContainerBase : IExchangeStoreDataContainerBase
 {
-	private ExchangeStoreDataSectionBase _0024Epb;
+	private ExchangeStoreDataSectionBase _0024bsb;
 
-	public virtual void _0024kZd(ExchangeStoreDataSectionBase _1)
+	public virtual void _0024HED(ExchangeStoreDataSectionBase _1)
 	{
-		_0024Epb = _1;
+		_0024bsb = _1;
 	}
 
-	public IEnumerable<ExchangeStore> _0024Vre()
+	public IEnumerable<ExchangeStore> _0024PXe()
 	{
-		return _0024Epb._0024FQc();
+		return _0024bsb._0024Avc();
 	}
 
-	public ExchangeStore _0024wre(int _1)
+	public ExchangeStore _0024qXe(int _1)
 	{
-		return _0024Epb._0024gQc(_1);
+		return _0024bsb._0024bvc(_1);
 	}
 
-	public void _0024Wre(int _1)
+	public void _0024QXe(int _1)
 	{
-		_0024Epb._0024GQc(_1);
+		_0024bsb._0024Bvc(_1);
 	}
 
-	public void _0024xre(int _1)
+	public void _0024rXe(int _1)
 	{
-		_0024Epb._0024hQc(_1);
+		_0024bsb._0024cvc(_1);
 	}
 
-	public void _0024Xre(int _1, int _1, int _1)
+	public void _0024RXe(int _1, int _1, int _1)
 	{
-		_0024Epb._0024HQc(_1, _1, _1);
+		_0024bsb._0024Cvc(_1, _1, _1);
 	}
 }

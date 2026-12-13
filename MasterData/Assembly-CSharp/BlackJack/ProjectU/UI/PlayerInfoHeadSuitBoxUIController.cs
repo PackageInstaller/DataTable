@@ -119,7 +119,7 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 		m_headPanelState.SetToUIStateExtra("Taozhuang", true);
 		if (m_playerContext != null && m_playerContext.GamePlayer != null)
 		{
-			string text = m_playerContext.GamePlayer._0024UdD();
+			string text = m_playerContext.GamePlayer._0024tiD();
 			m_playerNameText.text = text;
 			m_nameTagNormalNameText.text = text;
 		}

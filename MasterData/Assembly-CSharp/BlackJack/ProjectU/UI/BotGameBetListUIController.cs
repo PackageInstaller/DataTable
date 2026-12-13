@@ -149,7 +149,7 @@ public class BotGameBetListUIController : UIControllerBase
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024wfD()._0024sfb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024Tfb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -157,7 +157,7 @@ public class BotGameBetListUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 

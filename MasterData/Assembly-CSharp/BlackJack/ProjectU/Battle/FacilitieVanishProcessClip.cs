@@ -12,7 +12,7 @@ public class FacilitieVanishProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		int num = actionProcessFacilitieVanish.m_owner._0024EbC();
+		int num = actionProcessFacilitieVanish.m_owner._0024AFC();
 		if (!(actionProcessFacilitieVanish.m_owner is BattleActorFacilitie))
 		{
 			End();

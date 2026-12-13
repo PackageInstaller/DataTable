@@ -73,7 +73,7 @@ public sealed class ConfigDataTaiWuXiShuaiIGradeInfo : IMessage<ConfigDataTaiWuX
 		}
 	}
 
-	public string GradeName => ConfigDataUtils._0024kGb(GradeNameStrKey);
+	public string GradeName => ConfigDataUtils._0024MGb(GradeNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiIGradeInfo()

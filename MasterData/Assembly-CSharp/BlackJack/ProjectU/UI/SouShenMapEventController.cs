@@ -280,7 +280,7 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		}
 		else
 		{
-			if (!HaveCountDown || !GameStaticVar.gamePlayer._0024vwd(EventId, out var ))
+			if (!HaveCountDown || !GameStaticVar.gamePlayer._0024fbD(EventId, out var ))
 			{
 				return;
 			}
@@ -318,12 +318,12 @@ public class SouShenMapEventController : YunShanMapEventControllerBase, IPointer
 		{
 			if (unlockCondition.Type == SouShenExploreEventUnlockType.SouShenExploreEventUnlockType_FixedTime)
 			{
-				if (!GameStaticVar.gamePlayer._0024vwd(EventId, out var _))
+				if (!GameStaticVar.gamePlayer._0024fbD(EventId, out var _))
 				{
 					return false;
 				}
 			}
-			else if (!GameStaticVar.gamePlayer._0024Uwd(m_config.ID, unlockCondition))
+			else if (!GameStaticVar.gamePlayer._0024EbD(m_config.ID, unlockCondition))
 			{
 				return false;
 			}

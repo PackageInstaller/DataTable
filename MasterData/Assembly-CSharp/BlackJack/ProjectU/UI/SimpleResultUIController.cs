@@ -101,7 +101,7 @@ public class SimpleResultUIController : BattleResultProcessUIController
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = null;
 		foreach (PlayerTeamBattleFormationInfo playerFormation in _1.record.m_playerFormationList)
 		{
-			if (playerFormation.m_playerCtxKey == GameStaticVar.gamePlayer._0024PeD())
+			if (playerFormation.m_playerCtxKey == GameStaticVar.gamePlayer._0024ojD())
 			{
 				playerTeamBattleFormationInfo = playerFormation;
 			}
@@ -112,8 +112,8 @@ public class SimpleResultUIController : BattleResultProcessUIController
 		}
 		if (playerTeamBattleFormationInfo != null && playerTeamBattleFormationInfo2 != null)
 		{
-			m_leftPlayerCtrl.SetPlayer(playerTeamBattleFormationInfo.m_playerInfo, _1.record._0024Zeb(playerTeamBattleFormationInfo.m_playerInfo.UserId));
-			m_rightPlayerCtrl.SetPlayer(playerTeamBattleFormationInfo2.m_playerInfo, _1.record._0024Zeb(playerTeamBattleFormationInfo2.m_playerInfo.UserId));
+			m_leftPlayerCtrl.SetPlayer(playerTeamBattleFormationInfo.m_playerInfo, _1.record._0024bEb(playerTeamBattleFormationInfo.m_playerInfo.UserId));
+			m_rightPlayerCtrl.SetPlayer(playerTeamBattleFormationInfo2.m_playerInfo, _1.record._0024bEb(playerTeamBattleFormationInfo2.m_playerInfo.UserId));
 		}
 		m_againBtn.SetActiveSafely(_1: false);
 	}
@@ -122,8 +122,8 @@ public class SimpleResultUIController : BattleResultProcessUIController
 	{
 		if (_1.ReportInfo.IsFought)
 		{
-			m_leftPlayerCtrl.SetPlayer(_1.ReportInfo.AttackerInfo, _1._0024Zeb(_1.ReportInfo.AttackerInfo.UserId));
-			m_rightPlayerCtrl.SetPlayer(_1.ReportInfo.DefenderInfo, _1._0024Zeb(_1.ReportInfo.DefenderInfo.UserId));
+			m_leftPlayerCtrl.SetPlayer(_1.ReportInfo.AttackerInfo, _1._0024bEb(_1.ReportInfo.AttackerInfo.UserId));
+			m_rightPlayerCtrl.SetPlayer(_1.ReportInfo.DefenderInfo, _1._0024bEb(_1.ReportInfo.DefenderInfo.UserId));
 		}
 		else
 		{
@@ -135,15 +135,15 @@ public class SimpleResultUIController : BattleResultProcessUIController
 
 	private void UpdateViewByPeakArenaBattleReport(PeakArenaBattleReport _1)
 	{
-		m_leftPlayerCtrl.SetPlayer(_1.ReportInfo.AttackerInfo, _1.BattleRecord._0024Zeb(_1.ReportInfo.AttackerInfo.UserId));
-		m_rightPlayerCtrl.SetPlayer(_1.ReportInfo.DefenderInfo, _1.BattleRecord._0024Zeb(_1.ReportInfo.DefenderInfo.UserId));
+		m_leftPlayerCtrl.SetPlayer(_1.ReportInfo.AttackerInfo, _1.BattleRecord._0024bEb(_1.ReportInfo.AttackerInfo.UserId));
+		m_rightPlayerCtrl.SetPlayer(_1.ReportInfo.DefenderInfo, _1.BattleRecord._0024bEb(_1.ReportInfo.DefenderInfo.UserId));
 		m_againBtn.SetActiveSafely(_1: true);
 	}
 
 	private void UpdateViewByCommonReport(BattleReportSharedCommonInfo _1)
 	{
-		m_leftPlayerCtrl.SetPlayer(_1.AttackerInfo, _1._0024iEb(_1.AttackerInfo.UserId));
-		m_rightPlayerCtrl.SetPlayer(_1.DefenderInfo, _1._0024iEb(_1.DefenderInfo.UserId));
+		m_leftPlayerCtrl.SetPlayer(_1.AttackerInfo, _1._0024JEb(_1.AttackerInfo.UserId));
+		m_rightPlayerCtrl.SetPlayer(_1.DefenderInfo, _1._0024JEb(_1.DefenderInfo.UserId));
 		m_againBtn.SetActiveSafely(_1: true);
 	}
 

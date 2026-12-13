@@ -28,7 +28,7 @@ public class GuildImpeachNetWork : NetWorkTaskBase
 		bool flag = base.StartNetWorking();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			flag &= projectUPlayerContext.SendGuildImpeachReq(projectUPlayerContext.GamePlayer._0024PeD());
+			flag &= projectUPlayerContext.SendGuildImpeachReq(projectUPlayerContext.GamePlayer._0024ojD());
 		}
 		return flag;
 	}

@@ -8,35 +8,35 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 public class SouShenCharacterCard : SouShenCardBase
 {
 	[CompilerGenerated]
-	private ConfigDataSouShenCharacterCardInfo _0024qdb;
+	private ConfigDataSouShenCharacterCardInfo _0024Mfb;
 
-	private List<int> _0024Qdb = new List<int>();
+	private List<int> _0024nfb = new List<int>();
 
-	private List<int> _0024rdb = new List<int>();
+	private List<int> _0024Nfb = new List<int>();
 
-	private List<int> _0024Rdb = new List<int>();
+	private List<int> _0024ofb = new List<int>();
 
-	private List<int> _0024sdb = new List<int>();
+	private List<int> _0024Ofb = new List<int>();
 
-	public List<int> ActiveSkillIds => _0024Qdb;
+	public List<int> ActiveSkillIds => _0024nfb;
 
-	public List<int> PassiveSkillIds => _0024rdb;
+	public List<int> PassiveSkillIds => _0024Nfb;
 
-	public List<int> AllActiveSkillIds => _0024Rdb;
+	public List<int> AllActiveSkillIds => _0024ofb;
 
-	public List<int> AllPassiveSkillIds => _0024sdb;
+	public List<int> AllPassiveSkillIds => _0024Ofb;
 
 	public ConfigDataSouShenCharacterCardInfo CharacterCardConf
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024qdb;
+			return _0024Mfb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qdb = value;
+			_0024Mfb = value;
 		}
 	}
 
@@ -46,74 +46,74 @@ public class SouShenCharacterCard : SouShenCardBase
 		CharacterCardConf = _1;
 	}
 
-	public void _0024JIB(SouShenCardGroupCharacterInfo _1, IStaticActor _1)
+	public void _0024VjB(SouShenCardGroupCharacterInfo _1, IStaticActor _1)
 	{
 		if (_1 == null || _1 == null)
 		{
 			return;
 		}
-		_0024Qdb.Clear();
-		_0024Qdb.AddRange(_1.ActiveSkillIds);
-		_0024rdb.Clear();
-		_0024rdb.AddRange(_1.PassiveSkillIds);
-		_0024sdb.Clear();
-		_0024sdb.AddRange(_1._0024vCC());
-		_0024Rdb.Clear();
-		foreach (int item in _1._0024rCC())
+		_0024nfb.Clear();
+		_0024nfb.AddRange(_1.ActiveSkillIds);
+		_0024Nfb.Clear();
+		_0024Nfb.AddRange(_1.PassiveSkillIds);
+		_0024Ofb.Clear();
+		_0024Ofb.AddRange(_1._0024QhC());
+		_0024ofb.Clear();
+		foreach (int item in _1._0024MhC())
 		{
-			if (!_0024sdb.Contains(item))
+			if (!_0024Ofb.Contains(item))
 			{
-				_0024Rdb.Add(item);
+				_0024ofb.Add(item);
 			}
 		}
 	}
 
-	public void _0024kIB(IStaticActor _1, List<int> _1)
+	public void _0024wjB(IStaticActor _1, List<int> _1)
 	{
 		if (_1 == null)
 		{
 			return;
 		}
-		_0024sdb.Clear();
-		_0024sdb.AddRange(_1._0024vCC());
-		_0024Rdb.Clear();
-		foreach (int item in _1._0024rCC())
+		_0024Ofb.Clear();
+		_0024Ofb.AddRange(_1._0024QhC());
+		_0024ofb.Clear();
+		foreach (int item in _1._0024MhC())
 		{
-			if (!_0024sdb.Contains(item))
+			if (!_0024Ofb.Contains(item))
 			{
-				_0024Rdb.Add(item);
+				_0024ofb.Add(item);
 			}
 		}
-		_0024Qdb.Clear();
-		_0024rdb.Clear();
+		_0024nfb.Clear();
+		_0024Nfb.Clear();
 		if (_1 == null)
 		{
 			return;
 		}
 		foreach (int item2 in _1)
 		{
-			if (_0024Rdb.Contains(item2))
+			if (_0024ofb.Contains(item2))
 			{
-				_0024Qdb.Add(item2);
+				_0024nfb.Add(item2);
 			}
 			else
 			{
-				_0024rdb.Add(item2);
+				_0024Nfb.Add(item2);
 			}
 		}
 	}
 
-	public override int _0024FXd()
+	public override int _0024PcD()
 	{
 		return CharacterCardConf.CharacterId;
 	}
 
-	public override int _0024GXd()
+	public override int _0024QcD()
 	{
-		return base._0024GXd() + _0024LIB() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
+		return base._0024QcD() + _0024XjB() * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
 	}
 
-	public bool _0024KIB(int _1, bool _1)
+	public bool _0024WjB(int _1, bool _1)
 	{
 		if (_1)
 		{
@@ -126,39 +126,39 @@ public class SouShenCharacterCard : SouShenCardBase
 		{
 			return false;
 		}
-		if (_0024lIB())
+		if (_0024xjB())
 		{
 			return false;
 		}
-		if ((base._0024GXd() + (_0024LIB() + _0024mIB(_1, _1)) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
+		if ((base._0024QcD() + (_0024XjB() + _0024yjB(_1, _1)) * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost) / 100 > ConfigDataSouShenConstInfo.ConstValue.CardGroupCostMax)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024lIB()
+	public bool _0024xjB()
 	{
 		int num = ActiveSkillIds.Count + PassiveSkillIds.Count;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
 		return num >= configDataConfigableConstInt;
 	}
 
-	public int _0024LIB()
+	public int _0024XjB()
 	{
 		int num = 0;
 		foreach (int activeSkillId in ActiveSkillIds)
 		{
-			num += _0024mIB(activeSkillId, _1: true);
+			num += _0024yjB(activeSkillId, _1: true);
 		}
 		foreach (int passiveSkillId in PassiveSkillIds)
 		{
-			num += _0024mIB(passiveSkillId, _1: false);
+			num += _0024yjB(passiveSkillId, _1: false);
 		}
 		return num;
 	}
 
-	private int _0024mIB(int _1, bool _1)
+	private int _0024yjB(int _1, bool _1)
 	{
 		int result = 0;
 		if (_1)

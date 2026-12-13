@@ -7,6 +7,6 @@ public class GuideConditionWayPointArrived : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		return gamePlayer._0024LYd().m_id == GetParam<int>(0);
+		return gamePlayer._0024jDD().m_id == GetParam<int>(0);
 	}
 }

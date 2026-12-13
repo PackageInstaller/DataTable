@@ -146,7 +146,7 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		CollectHeadIconRes(PlayerContext.GamePlayer._0024XdD(), list);
+		CollectHeadIconRes(PlayerContext.GamePlayer._0024wiD(), list);
 		if (m_rankingListInfo != null && m_rankingListInfo.PlayerList != null)
 		{
 			foreach (RankingListPlayerInfo player in m_rankingListInfo.PlayerList)
@@ -165,8 +165,8 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 	protected override void UpdateDataCache()
 	{
 		_ = GameManager.Instance.PlayerContext;
-		string text = RankingListHelper._0024vkb(m_rankingListType, m_rankingParam);
-		m_rankingListInfo = PlayerContext.GamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(m_rankingListType, m_rankingParam);
+		m_rankingListInfo = PlayerContext.GamePlayer._0024Lzd(text);
 	}
 
 	protected override void UpdateView()
@@ -198,7 +198,7 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 	{
 		Debug.Log("CommonActivityRanUITask.OnRankingListItemClick");
 		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(m_rankingListType, _1, m_rankingParam);
-		if (playerSummaryInfo != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && playerSummaryInfo != null && !(playerSummaryInfo.UserId == projectUPlayerContext.GamePlayer._0024PeD()))
+		if (playerSummaryInfo != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && playerSummaryInfo != null && !(playerSummaryInfo.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(playerSummaryInfo, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
@@ -283,8 +283,8 @@ public class CommonActivityRankUITask(string _1) : UITask(_1)
 		bool result = true;
 		if (!_1)
 		{
-			string text = RankingListHelper._0024vkb(_1, _1);
-			if (GameStaticVar.gamePlayer._0024BUd(text) != null)
+			string text = RankingListHelper._0024Ykb(_1, _1);
+			if (GameStaticVar.gamePlayer._0024Lzd(text) != null)
 			{
 				if (_1 != null)
 				{

@@ -12,8 +12,8 @@ public class GuildMissionDataSection : GuildMissionDataSectionBase, IGuildDataSe
 		ProGuildMissionDSInfo proGuildMissionDSInfo = _1 as ProGuildMissionDSInfo;
 		foreach (ProGuildMissionInfo missionInfo in proGuildMissionDSInfo.MissionInfos)
 		{
-			m_guildMissionInfos.Add(PBTransformer._0024EAB(missionInfo));
+			m_guildMissionInfos.Add(PBTransformer._0024kAB(missionInfo));
 		}
-		_0024jcb((ushort)proGuildMissionDSInfo.Version, (ushort)proGuildMissionDSInfo.Version);
+		_0024Kcb((ushort)proGuildMissionDSInfo.Version, (ushort)proGuildMissionDSInfo.Version);
 	}
 }

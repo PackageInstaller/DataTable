@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompActivityCamp : GamePlayerCompActivityCampBase, IGamePlayerCompActivityCamp, IGamePlayerCompActivityCampBase, IGamePlayerComp, IGamePlayerActivityCampBase, IGamePlayerActivityCamp
 {
-	private IActivityCampDataContainer _0024AAb;
+	private IActivityCampDataContainer _0024wcb;
 
 	public GamePlayerCompActivityCamp(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -17,24 +17,24 @@ public sealed class GamePlayerCompActivityCamp : GamePlayerCompActivityCampBase,
 		{
 			return false;
 		}
-		_0024AAb = _0024kPB()._0024qLd() as IActivityCampDataContainer;
+		_0024wcb = _0024fQB()._0024tqd() as IActivityCampDataContainer;
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024sod(int _1, int _1, sbyte _1)
+	public void _0024wSd(int _1, int _1, sbyte _1)
 	{
-		if (_0024CkB(_1, _1) && !_0024qbD(_1))
+		if (_0024BlB(_1, _1) && !_0024OgD(_1))
 		{
-			_0024SbD(_1, _1, _1);
+			_0024rgD(_1, _1, _1);
 		}
 	}
 }

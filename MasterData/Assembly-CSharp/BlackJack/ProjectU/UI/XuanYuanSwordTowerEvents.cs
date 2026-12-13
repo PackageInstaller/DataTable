@@ -26,14 +26,14 @@ public static class XuanYuanSwordTowerEvents
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame != null)
 		{
 			XuanYuanSwordTowerUITask.StartTaskFromTeam(_1, _1, _1);
 		}
-		else if (projectUPlayerContext.GamePlayer._0024XID(_1) <= 0)
+		else if (projectUPlayerContext.GamePlayer._0024NoD(_1) <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordChallgeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordChallgeLimit));
 			_1?.Invoke(obj: false);
 		}
 		else
@@ -67,13 +67,13 @@ public static class XuanYuanSwordTowerEvents
 			return false;
 		}
 		int _2 = 0;
-		projectUPlayerContext.GamePlayer._0024uID(_1, _1, _1, out _2);
+		projectUPlayerContext.GamePlayer._0024koD(_1, _1, _1, out _2);
 		return _2 == 10015;
 	}
 
 	public static bool CanReviveChar(int _1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame == null)
 		{
 			return false;
@@ -83,7 +83,7 @@ public static class XuanYuanSwordTowerEvents
 
 	public static bool IsInLastWaypoint(int _1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame == null)
 		{
 			return false;
@@ -106,7 +106,7 @@ public static class XuanYuanSwordTowerEvents
 
 	public static bool IsInBattleEvent(int _1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame == null)
 		{
 			return false;
@@ -142,7 +142,7 @@ public static class XuanYuanSwordTowerEvents
 			}
 			return true;
 		}
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame == null)
 		{
 			return true;
@@ -157,7 +157,7 @@ public static class XuanYuanSwordTowerEvents
 
 	public static void ExecuteEvent(int _1, int _1, int _1)
 	{
-		ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null)?.GetCurrEventInfo();
+		ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null)?.GetCurrEventInfo();
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
 		if (configDataClimbTowerEventInfo == null)
 		{
@@ -223,7 +223,7 @@ public static class XuanYuanSwordTowerEvents
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.ChooseEventResult.ReviveCharId);
 			if (configDataCharacterInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanTowerReviveSuccess), ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerReviveSuccess), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
 			}
 		}
 		if (flag)
@@ -243,7 +243,7 @@ public static class XuanYuanSwordTowerEvents
 	{
 		if (UIManager.Instance.FindUITaskWithName(XuanYuanSwordTowerUITask.m_sXuanYuanSwordTowerTaskName) is XuanYuanSwordTowerUITask { State: Task.TaskState.Running } xuanYuanSwordTowerUITask && !(null == xuanYuanSwordTowerUITask.m_contextCmp))
 		{
-			IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
+			IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
 			if (climbTowerGame != null)
 			{
 				xuanYuanSwordTowerUITask.CheckAndExecuteEvent();
@@ -257,7 +257,7 @@ public static class XuanYuanSwordTowerEvents
 		{
 			return;
 		}
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
 		if (climbTowerGame != null)
 		{
 			ClimbTowerEventInfo currEventInfo = climbTowerGame.GetCurrEventInfo();

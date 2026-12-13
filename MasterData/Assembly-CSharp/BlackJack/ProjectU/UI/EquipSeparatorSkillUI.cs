@@ -61,7 +61,7 @@ public class EquipSeparatorSkillUI : UIControllerBase
 				GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath), m_skillDesDummy);
 				m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 			}
-			m_skillDescCtrl.ShowSkillDesc(m_staticActor._0024ckC(), SkillTypeEnum.PassiveSkill, true, true);
+			m_skillDescCtrl.ShowSkillDesc(m_staticActor._0024YoC(), SkillTypeEnum.PassiveSkill, true, true);
 		});
 	}
 
@@ -72,14 +72,14 @@ public class EquipSeparatorSkillUI : UIControllerBase
 			m_staticActor = _1;
 			m_skillDesDummy = _1;
 			int num = 0;
-			int num2 = _1._0024ckC();
+			int num2 = _1._0024YoC();
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num2);
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_talentImage.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			}
 			int num3 = 0;
-			foreach (int item in _1._0024OCC())
+			foreach (int item in _1._0024khC())
 			{
 				if (num3 <= 2)
 				{
@@ -90,7 +90,7 @@ public class EquipSeparatorSkillUI : UIControllerBase
 				}
 				break;
 			}
-			foreach (int item2 in _1._0024sCC())
+			foreach (int item2 in _1._0024NhC())
 			{
 				if (num3 > 2)
 				{

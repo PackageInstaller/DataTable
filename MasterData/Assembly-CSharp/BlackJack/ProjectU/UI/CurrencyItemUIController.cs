@@ -62,7 +62,7 @@ public class CurrencyItemUIController : UIControllerBase
 		CurrencyItemType = CurrencyItemType.Energy;
 		if ((bool)m_text)
 		{
-			m_text.text = GameStaticVar.gamePlayer._0024aDD() + "/" + GameStaticVar.gamePlayer._0024BDD();
+			m_text.text = GameStaticVar.gamePlayer._0024YiD() + "/" + GameStaticVar.gamePlayer._0024aID();
 		}
 	}
 
@@ -72,7 +72,7 @@ public class CurrencyItemUIController : UIControllerBase
 		ItemCount = _1 ?? BagUtilty.GetItemNum(ItemId, ItemType);
 		if ((bool)m_text)
 		{
-			m_text.text = (m_isShowMaxCount ? $"{ItemCount}/{GameStaticVar.gamePlayer._0024iCD(ItemType, ItemId)}" : ItemCount.ToString());
+			m_text.text = (m_isShowMaxCount ? $"{ItemCount}/{GameStaticVar.gamePlayer._0024GHD(ItemType, ItemId)}" : ItemCount.ToString());
 		}
 	}
 

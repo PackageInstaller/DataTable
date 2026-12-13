@@ -111,8 +111,8 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 	public void ShowList()
 	{
 		List<BagItem> list = new List<BagItem>();
-		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024NOd<BagItem>(ItemType.ItemType_HomeGift);
-		IEnumerable<BagItem> enumerable2 = GameStaticVar.gamePlayer._0024NOd<BagItem>(ItemType.ItemType_HomeFood);
+		IEnumerable<BagItem> enumerable = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeGift);
+		IEnumerable<BagItem> enumerable2 = GameStaticVar.gamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeFood);
 		if (enumerable != null)
 		{
 			list.AddRange(enumerable);
@@ -151,7 +151,7 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 			m_curItemCtrl.m_itemCtrl.ShowFrame(_1: false);
 			m_curItemCtrl = null;
 		}
-		int num = GameStaticVar.gamePlayer._0024XVD();
+		int num = GameStaticVar.gamePlayer._0024pbe();
 		int num2 = num - HomeCharInfo.DailyReceivedGiftCount;
 		m_textNum.text = num2 + "/" + num;
 		UpdateGiftBtn();
@@ -234,7 +234,7 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 			return;
 		}
 		BagItem item = new BagItem(m_curItemCtrl.BagItem.m_type, m_curItemCtrl.BagItem.m_itemId, 1);
-		if (!GameStaticVar.gamePlayer._0024xVD(Actor._0024QeC(), item, out var ))
+		if (!GameStaticVar.gamePlayer._0024Obe(Actor._0024MIC(), item, out var ))
 		{
 			CommonUtility.ShowErrorCodeStringInfo();
 			SetQuenchBtnUp();
@@ -242,7 +242,7 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 		else if (IsFullExp())
 		{
 			SetQuenchBtnUp();
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip15), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip15), () =>
 			{
 				if (EventOnAddGift != null)
 				{
@@ -265,10 +265,10 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 			return;
 		}
 		BagItem item = new BagItem(m_curItemCtrl.BagItem.m_type, m_curItemCtrl.BagItem.m_itemId, 1);
-		int val = GameStaticVar.gamePlayer._0024XVD() - HomeCharInfo.DailyReceivedGiftCount;
-		int val2 = GameStaticVar.gamePlayer._0024YVD(Actor._0024QeC(), item);
+		int val = GameStaticVar.gamePlayer._0024pbe() - HomeCharInfo.DailyReceivedGiftCount;
+		int val2 = GameStaticVar.gamePlayer._0024qbe(Actor._0024MIC(), item);
 		item.m_count = Math.Min(Math.Min(m_curItemCtrl.BagItem.m_count, val), val2);
-		bool flag = GameStaticVar.gamePlayer._0024xVD(Actor._0024QeC(), item, out var );
+		bool flag = GameStaticVar.gamePlayer._0024Obe(Actor._0024MIC(), item, out var );
 		Debug.LogError("err is " + );
 		if (!flag)
 		{
@@ -278,7 +278,7 @@ public sealed class HomeHeroGiftInternalUIController : UIControllerBase
 		else if (IsFullExp())
 		{
 			SetQuenchBtnUp();
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip15), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip15), () =>
 			{
 				if (EventOnAddGift != null)
 				{

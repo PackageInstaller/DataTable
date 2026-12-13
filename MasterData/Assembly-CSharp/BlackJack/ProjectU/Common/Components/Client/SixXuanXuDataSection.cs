@@ -10,10 +10,10 @@ public sealed class SixXuanXuDataSection : SixXuanXuDataSectionBase, IClientData
 	{
 		ClearInitedData();
 		SixXuanXuDataSectionNtf sixXuanXuDataSectionNtf = _1 as SixXuanXuDataSectionNtf;
-		_0024jcb((ushort)sixXuanXuDataSectionNtf.Version, (ushort)sixXuanXuDataSectionNtf.Version);
+		_0024Kcb((ushort)sixXuanXuDataSectionNtf.Version, (ushort)sixXuanXuDataSectionNtf.Version);
 		foreach (ProSixXuanXuEntryInfo entry in sixXuanXuDataSectionNtf.Entries)
 		{
-			SixXuanXuEntryInfo sixXuanXuEntryInfo = PBTransformer._0024TeB(entry);
+			SixXuanXuEntryInfo sixXuanXuEntryInfo = PBTransformer._0024hEB(entry);
 			if (sixXuanXuEntryInfo != null)
 			{
 				m_entryInfos.set_Item(sixXuanXuEntryInfo.EntryId, sixXuanXuEntryInfo);

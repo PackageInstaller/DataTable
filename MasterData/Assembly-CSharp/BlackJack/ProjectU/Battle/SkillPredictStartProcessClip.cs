@@ -49,7 +49,7 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 		}
 		if (!isInstant)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SkillPredictStartTip), _1.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillPredictStartTip), _1.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey)));
 		}
 		if (configDataSkillInfo.PredictTargetLockType == 0 && _1.m_lockedActorId.HasValue)
 		{
@@ -92,7 +92,7 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 			{
 				return;
 			}
-			string tip = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SkillPredictStartTip), _1.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey));
+			string tip = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillPredictStartTip), _1.Name, configDataSkillInfo.PredictTurnCount + 1, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
 			if (isInstant)
 			{
 				ShowWarningUI(_1, tip);
@@ -132,18 +132,18 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 		{
 			Grid2D? lockedLocation = _1.m_lockedLocation;
 			Debug.Log("技能预警锁定格子：" + lockedLocation.ToString());
-			ActorSkillBase actorSkillBase = _1._0024lTb(_1.m_predictedSkillId);
+			ActorSkillBase actorSkillBase = _1._0024PTb(_1.m_predictedSkillId);
 			if (actorSkillBase != null)
 			{
-				BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024xwA(_1.m_lockedLocation.Value);
-				List<BattleGridInfo4Attack> list = actorSkillBase._0024KoC(battleGrid);
+				BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1.m_lockedLocation.Value);
+				List<BattleGridInfo4Attack> list = actorSkillBase._0024HSC(battleGrid);
 				List<Grid2D> list2 = new List<Grid2D>();
 				foreach (BattleGridInfo4Attack item in list)
 				{
-					BattleActorChar battleActorChar = item.m_battleGrid._0024jH();
-					if (battleActorChar == null || battleActorChar._0024EbC() != _1.ActorId)
+					BattleActorChar battleActorChar = item.m_battleGrid._0024JH();
+					if (battleActorChar == null || battleActorChar._0024AFC() != _1.ActorId)
 					{
-						list2.Add(item.m_battleGrid._0024dH());
+						list2.Add(item.m_battleGrid._0024DH());
 					}
 				}
 				Singleton<BattlePredictManager>.Instance.AddPredictEffect(_1, list2);
@@ -161,7 +161,7 @@ public class SkillPredictStartProcessClip : ActionProcessClip
 
 	private void ShowWarningUI(SkillPredictInfo _1, string _1)
 	{
-		Singleton<EventManager>.Instance._0024tNb(EventID.BattleEvent_BossSkillWarning, _1.m_id, _1: true, _1);
+		Singleton<EventManager>.Instance._0024WNb(EventID.BattleEvent_BossSkillWarning, _1.m_id, _1: true, _1);
 		End();
 	}
 }

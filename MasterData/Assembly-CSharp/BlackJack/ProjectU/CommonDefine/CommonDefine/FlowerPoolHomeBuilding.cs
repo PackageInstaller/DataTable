@@ -51,7 +51,7 @@ public sealed class FlowerPoolHomeBuilding : HomeBuilding, IFlowerPoolHomeBuildi
 			}
 			foreach (NodeInfo item in configDataFlowerPoolNodeInfo.NodeFunc)
 			{
-				LogicTools._0024MGb(ref );
+				LogicTools._0024pGb(ref );
 				GetNodeFunc(item, ref , ref _2);
 			}
 		}

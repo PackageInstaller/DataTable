@@ -12,7 +12,7 @@ public static class ConfigDataXiyouEventVoiceInfoReflection
 
 	static ConfigDataXiyouEventVoiceInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CiNDb25maWdEYXRhWGl5b3VFdmVudFZvaWNlSW5mby5wcm90bxIUQmxhY2tK\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\n            dGFEZWZpbmUucHJvdG8iOwodQ29uZmlnRGF0YVhpeW91RXZlbnRWb2ljZUlu\n            Zm8SCgoCSUQYAiABKAUSDgoGVm9pY2VzGAMgAygJYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CiNDb25maWdEYXRhWGl5b3VFdmVudFZvaWNlSW5mby5wcm90bxIUQmxhY2tK\r\n            YWNrLkNvbmZpZ0RhdGEaFkNvbmZpZ1R5cGVEZWZpbmUucHJvdG8aE1N1YkRh\r\n            dGFEZWZpbmUucHJvdG8iOwodQ29uZmlnRGF0YVhpeW91RXZlbnRWb2ljZUlu\r\n            Zm8SCgoCSUQYAiABKAUSDgoGVm9pY2VzGAMgAygJYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

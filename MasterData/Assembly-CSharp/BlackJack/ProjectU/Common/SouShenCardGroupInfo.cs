@@ -7,49 +7,49 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenCardGroupInfo
 {
 	[CompilerGenerated]
-	private int _0024WQA;
+	private int _0024hRA;
 
 	[CompilerGenerated]
-	private string _0024xQA;
+	private string _0024HRA;
 
 	[CompilerGenerated]
-	private int _0024XQA;
+	private int _0024iRA;
 
 	[CompilerGenerated]
-	private int _0024yQA;
+	private int _0024IRA;
 
 	[CompilerGenerated]
-	private int _0024YQA;
+	private int _0024jRA;
 
 	[CompilerGenerated]
-	private List<int> _0024zQA;
+	private List<int> _0024JRA;
 
 	[CompilerGenerated]
-	private int _0024ZQA;
+	private int _0024kRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SouShenCardGroupCharacterInfo> _0024arA;
+	private Dictionary<int, SouShenCardGroupCharacterInfo> _0024KRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024ArA;
+	private Dictionary<int, int> _0024lRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024brA;
+	private Dictionary<int, int> _0024LRA;
 
 	[CompilerGenerated]
-	private bool _0024BrA;
+	private bool _0024mRA;
 
 	public int GroupId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024WQA;
+			return _0024hRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WQA = value;
+			_0024hRA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xQA;
+			return _0024HRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xQA = value;
+			_0024HRA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XQA;
+			return _0024iRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XQA = value;
+			_0024iRA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yQA;
+			return _0024IRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yQA = value;
+			_0024IRA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YQA;
+			return _0024jRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YQA = value;
+			_0024jRA = value;
 		}
 	}
 
@@ -114,12 +114,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zQA;
+			return _0024JRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zQA = value;
+			_0024JRA = value;
 		}
 	}
 
@@ -128,12 +128,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZQA;
+			return _0024kRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZQA = value;
+			_0024kRA = value;
 		}
 	}
 
@@ -142,12 +142,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024arA;
+			return _0024KRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024arA = value;
+			_0024KRA = value;
 		}
 	}
 
@@ -156,12 +156,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ArA;
+			return _0024lRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ArA = value;
+			_0024lRA = value;
 		}
 	}
 
@@ -170,12 +170,12 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024brA;
+			return _0024LRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024brA = value;
+			_0024LRA = value;
 		}
 	}
 
@@ -184,21 +184,21 @@ public class SouShenCardGroupInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BrA;
+			return _0024mRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BrA = value;
+			_0024mRA = value;
 		}
 	}
 
-	public static SouShenCardGroupInfo _0024cLb(int _1)
+	public static SouShenCardGroupInfo _0024FLb(int _1)
 	{
 		ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(_1);
 		if (configDataSouShenMonsterRefinerNPCInfo == null)
 		{
-			DebugUtility._0024Pdb("[SouShen] SouShenMonsterRefinerNPCInfo:{0} not exist", _1);
+			DebugUtility._0024rdb("[SouShen] SouShenMonsterRefinerNPCInfo:{0} not exist", _1);
 			return null;
 		}
 		SouShenCardGroupInfo souShenCardGroupInfo = new SouShenCardGroupInfo();
@@ -236,7 +236,7 @@ public class SouShenCardGroupInfo
 				{
 					continue;
 				}
-				SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = souShenCardGroupInfo._0024hLb(charInfo.CardId);
+				SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = souShenCardGroupInfo._0024KLb(charInfo.CardId);
 				List<int> list = new List<int>();
 				if (charInfo.SkillId1 > 0)
 				{
@@ -269,7 +269,7 @@ public class SouShenCardGroupInfo
 		return souShenCardGroupInfo;
 	}
 
-	public static SouShenCardGroupCharacterInfo _0024CLb(int _1)
+	public static SouShenCardGroupCharacterInfo _0024gLb(int _1)
 	{
 		ConfigDataSouShenNPCCardGroupCharInfo configDataSouShenNPCCardGroupCharInfo = ConfigDataLoader.Instance.GetConfigDataSouShenNPCCardGroupCharInfo(_1);
 		if (configDataSouShenNPCCardGroupCharInfo == null)
@@ -330,14 +330,14 @@ public class SouShenCardGroupInfo
 		IsFixedCardSequence = false;
 	}
 
-	public SouShenCardGroupExportInfo _0024dLb()
+	public SouShenCardGroupExportInfo _0024GLb()
 	{
 		SouShenCardGroupExportInfo souShenCardGroupExportInfo = new SouShenCardGroupExportInfo();
 		souShenCardGroupExportInfo.MonsterRefinerId = MonsterRefinerId;
 		souShenCardGroupExportInfo.MonsterRefinerSkillIds.AddRange(MonsterRefinerSkillIds);
 		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in CharacterCards)
 		{
-			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = characterCard.Value._0024zlb();
+			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = characterCard.Value._0024CLb();
 			souShenCardGroupCharacterInfo.SkinId = 0;
 			souShenCardGroupExportInfo.CharacterCards.set_Item(souShenCardGroupCharacterInfo.Id, souShenCardGroupCharacterInfo);
 		}
@@ -352,7 +352,7 @@ public class SouShenCardGroupInfo
 		return souShenCardGroupExportInfo;
 	}
 
-	public SouShenCardGroupInfo _0024DLb()
+	public SouShenCardGroupInfo _0024hLb()
 	{
 		SouShenCardGroupInfo souShenCardGroupInfo = new SouShenCardGroupInfo();
 		souShenCardGroupInfo.GroupId = GroupId;
@@ -365,7 +365,7 @@ public class SouShenCardGroupInfo
 		souShenCardGroupInfo.IsFixedCardSequence = IsFixedCardSequence;
 		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in CharacterCards)
 		{
-			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = characterCard.Value._0024zlb();
+			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = characterCard.Value._0024CLb();
 			souShenCardGroupInfo.CharacterCards.set_Item(souShenCardGroupCharacterInfo.Id, souShenCardGroupCharacterInfo);
 		}
 		foreach (KeyValuePair<int, int> monsterCardId in MonsterCardIds)
@@ -379,7 +379,7 @@ public class SouShenCardGroupInfo
 		return souShenCardGroupInfo;
 	}
 
-	public void _0024eLb(SouShenCardGroupExportInfo _1)
+	public void _0024HLb(SouShenCardGroupExportInfo _1)
 	{
 		MonsterRefinerId = _1.MonsterRefinerId;
 		MonsterRefinerSkinId = 0;
@@ -388,7 +388,7 @@ public class SouShenCardGroupInfo
 		CharacterCards.Clear();
 		foreach (KeyValuePair<int, SouShenCardGroupCharacterInfo> characterCard in _1.CharacterCards)
 		{
-			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = characterCard.Value._0024zlb();
+			SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = characterCard.Value._0024CLb();
 			souShenCardGroupCharacterInfo.SkinId = 0;
 			CharacterCards.set_Item(souShenCardGroupCharacterInfo.Id, souShenCardGroupCharacterInfo);
 		}
@@ -404,13 +404,13 @@ public class SouShenCardGroupInfo
 		}
 	}
 
-	public bool _0024ELb()
+	public bool _0024iLb()
 	{
 		if (MonsterRefinerId <= 0)
 		{
 			return false;
 		}
-		if (_0024fLb() != ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum)
+		if (_0024ILb() != ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum)
 		{
 			return false;
 		}
@@ -435,7 +435,7 @@ public class SouShenCardGroupInfo
 		return true;
 	}
 
-	public int _0024fLb()
+	public int _0024ILb()
 	{
 		int num = 0;
 		num += CharacterCards.Count;
@@ -450,7 +450,7 @@ public class SouShenCardGroupInfo
 		return num;
 	}
 
-	public int _0024FLb(int _1)
+	public int _0024jLb(int _1)
 	{
 		int value = 0;
 		if (!MonsterCardIds.TryGetValue(_1, out value))
@@ -460,7 +460,7 @@ public class SouShenCardGroupInfo
 		return value;
 	}
 
-	public int _0024gLb(int _1)
+	public int _0024JLb(int _1)
 	{
 		int value = 0;
 		if (!SpellCardIds.TryGetValue(_1, out value))
@@ -470,7 +470,7 @@ public class SouShenCardGroupInfo
 		return value;
 	}
 
-	public SouShenCardGroupCharacterInfo _0024GLb(int _1)
+	public SouShenCardGroupCharacterInfo _0024kLb(int _1)
 	{
 		SouShenCardGroupCharacterInfo value = null;
 		if (!CharacterCards.TryGetValue(_1, out value))
@@ -480,7 +480,7 @@ public class SouShenCardGroupInfo
 		return value;
 	}
 
-	public SouShenCardGroupCharacterInfo _0024hLb(int _1)
+	public SouShenCardGroupCharacterInfo _0024KLb(int _1)
 	{
 		SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = new SouShenCardGroupCharacterInfo();
 		souShenCardGroupCharacterInfo.Id = _1;
@@ -488,21 +488,21 @@ public class SouShenCardGroupInfo
 		return souShenCardGroupCharacterInfo;
 	}
 
-	public void _0024HLb(int _1)
+	public void _0024lLb(int _1)
 	{
 		CharacterCards.Remove(_1);
 	}
 
-	public void _0024iLb(int _1)
+	public void _0024LLb(int _1)
 	{
-		int num = _0024FLb(_1);
+		int num = _0024jLb(_1);
 		num++;
 		MonsterCardIds.set_Item(_1, num);
 	}
 
-	public void _0024ILb(int _1)
+	public void _0024mLb(int _1)
 	{
-		int num = _0024FLb(_1);
+		int num = _0024jLb(_1);
 		num--;
 		if (num <= 0)
 		{
@@ -514,16 +514,16 @@ public class SouShenCardGroupInfo
 		}
 	}
 
-	public void _0024jLb(int _1)
+	public void _0024MLb(int _1)
 	{
-		int num = _0024gLb(_1);
+		int num = _0024JLb(_1);
 		num++;
 		SpellCardIds.set_Item(_1, num);
 	}
 
-	public void _0024JLb(int _1)
+	public void _0024nLb(int _1)
 	{
-		int num = _0024gLb(_1);
+		int num = _0024JLb(_1);
 		num--;
 		if (num <= 0)
 		{
@@ -535,9 +535,9 @@ public class SouShenCardGroupInfo
 		}
 	}
 
-	public bool _0024kLb(int _1, int _1, bool _1, bool _1)
+	public bool _0024NLb(int _1, int _1, bool _1, bool _1)
 	{
-		SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = _0024GLb(_1);
+		SouShenCardGroupCharacterInfo souShenCardGroupCharacterInfo = _0024kLb(_1);
 		if (souShenCardGroupCharacterInfo == null)
 		{
 			return false;
@@ -575,7 +575,7 @@ public class SouShenCardGroupInfo
 		return true;
 	}
 
-	public bool _0024KLb(SouShenCardGroupInfo _1)
+	public bool _0024oLb(SouShenCardGroupInfo _1)
 	{
 		if (_1 == null)
 		{
@@ -624,7 +624,7 @@ public class SouShenCardGroupInfo
 			{
 				return false;
 			}
-			if (!value._0024Zlb(value2))
+			if (!value._0024dLb(value2))
 			{
 				return false;
 			}
@@ -666,7 +666,7 @@ public class SouShenCardGroupInfo
 		return true;
 	}
 
-	public bool _0024lLb(int _1)
+	public bool _0024OLb(int _1)
 	{
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
 		if (configDataSouShenCardInfo == null)
@@ -688,7 +688,7 @@ public class SouShenCardGroupInfo
 		return false;
 	}
 
-	public void _0024LLb(int _1, int _1 = 0)
+	public void _0024pLb(int _1, int _1 = 0)
 	{
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
 		if (configDataSouShenCardInfo == null)
@@ -699,44 +699,44 @@ public class SouShenCardGroupInfo
 		{
 			if (_1 > 0)
 			{
-				CharacterCards.set_Item(_1, _0024CLb(_1));
+				CharacterCards.set_Item(_1, _0024gLb(_1));
 			}
 			else
 			{
-				_0024hLb(_1);
+				_0024KLb(_1);
 			}
 		}
 		else if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Monster)
 		{
-			_0024iLb(_1);
+			_0024LLb(_1);
 		}
 		else if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Spell)
 		{
-			_0024jLb(_1);
+			_0024MLb(_1);
 		}
 	}
 
-	public void _0024mLb(int _1)
+	public void _0024PLb(int _1)
 	{
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
 		if (configDataSouShenCardInfo != null)
 		{
 			if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
 			{
-				_0024HLb(_1);
+				_0024lLb(_1);
 			}
 			else if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Monster)
 			{
-				_0024ILb(_1);
+				_0024mLb(_1);
 			}
 			else if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Spell)
 			{
-				_0024JLb(_1);
+				_0024nLb(_1);
 			}
 		}
 	}
 
-	public int _0024MLb(int _1)
+	public int _0024qLb(int _1)
 	{
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
 		if (configDataSouShenCardInfo == null)
@@ -770,7 +770,7 @@ public class SouShenCardGroupInfo
 		return 0;
 	}
 
-	public int _0024nLb()
+	public int _0024QLb()
 	{
 		if (ReplaceMonsterRefinerId != 0)
 		{
@@ -779,7 +779,7 @@ public class SouShenCardGroupInfo
 		return MonsterRefinerId;
 	}
 
-	public int _0024NLb()
+	public int _0024rLb()
 	{
 		return MonsterRefinerId;
 	}

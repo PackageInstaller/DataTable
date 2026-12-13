@@ -14,16 +14,16 @@ public static class MiniGameShiLiPoHelper
 	public static void UpdateXianJianShiLiPoChallengeRedPoint()
 	{
 		bool flag = IsNeedShowRedPointShiLipoChallenge();
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_SMALLGAME_CHALLENGE, flag ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUN_MINIGAME_CHALLENGE, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_SMALLGAME_CHALLENGE, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GAOHUANGJUN_MINIGAME_CHALLENGE, flag ? 1 : 0);
 	}
 
 	public static bool IsNeedShowRedPointShiLipoChallenge()
 	{
 		bool result = false;
-		foreach (ILBGamePlayerProcessingMissionBase item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024TRD(MissionType.MissionType_ShilipoGame).ToList())
+		foreach (ILBGamePlayerProcessingMissionBase item in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lxD(MissionType.MissionType_ShilipoGame).ToList())
 		{
-			if (item._0024hBe())
+			if (item._0024tHe())
 			{
 				result = true;
 				break;
@@ -35,9 +35,9 @@ public static class MiniGameShiLiPoHelper
 	public static void UpdateShiLiPoIconRedPoint()
 	{
 		bool flag = false;
-		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JvD();
+		int num = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bAe();
 		flag = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value > num;
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_SMALLGAME_CANPLAY, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_XIANJIAN_SMALLGAME_CANPLAY, flag ? 1 : 0);
 	}
 
 	public static List<ConfigDataXianJianGenerateBuff> GetGenerateBuffRulesByActivity(int _1)
@@ -72,15 +72,15 @@ public static class MiniGameShiLiPoHelper
 		{
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_ShilipoGame);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_ShilipoGame);
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.Log("game is null");
 			return false;
 		}
-		if (iLBOperationalActivityBase._0024JCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (iLBOperationalActivityBase._0024VIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			return !iLBOperationalActivityBase._0024iCe(GameStaticVar.playerContext.GetCurrServerTime());
+			return !iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime());
 		}
 		return false;
 	}

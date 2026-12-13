@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IBossChallengeDataContainer : IBossChallengeDataContainerBase
 {
-	BossChallengeEntryInfo _0024aZd(int _1);
+	BossChallengeEntryInfo _0024XeD(int _1);
 }

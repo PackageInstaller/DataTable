@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerCompletedWayPointEventParam
 {
 	[CompilerGenerated]
-	private ClimbTowerBattleEventParam _0024mDA;
+	private ClimbTowerBattleEventParam _0024pDA;
 
 	[CompilerGenerated]
-	private ClimbTowerChooseEventParam _0024MDA;
+	private ClimbTowerChooseEventParam _0024PDA;
 
 	[CompilerGenerated]
-	private ClimbTowerTreasureCardDropEventParam _0024nDA;
+	private ClimbTowerTreasureCardDropEventParam _0024qDA;
 
 	public ClimbTowerBattleEventParam BattleEventParam
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024mDA;
+			return _0024pDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mDA = value;
+			_0024pDA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class ClimbTowerCompletedWayPointEventParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024MDA;
+			return _0024PDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MDA = value;
+			_0024PDA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class ClimbTowerCompletedWayPointEventParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024nDA;
+			return _0024qDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nDA = value;
+			_0024qDA = value;
 		}
 	}
 }

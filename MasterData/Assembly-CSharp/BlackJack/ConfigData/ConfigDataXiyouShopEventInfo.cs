@@ -148,7 +148,7 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouShopEventInfo()

@@ -53,7 +53,7 @@ public class EquipSeparatorAccessoriesUI : UIControllerBase
 			{
 				return;
 			}
-			IEnumerable<CharacterEquipInfo> enumerable = _1._0024Bhd();
+			IEnumerable<CharacterEquipInfo> enumerable = _1._0024eLd();
 			if (enumerable == null)
 			{
 				Debug.LogError("PeakArenaHeroDetailsUIController, equiptInfos is null ! ");

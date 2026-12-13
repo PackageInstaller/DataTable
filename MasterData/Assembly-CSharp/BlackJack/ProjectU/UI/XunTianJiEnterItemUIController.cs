@@ -83,9 +83,9 @@ public class XunTianJiEnterItemUIController : UIControllerBase
 				m_titleTextList.get_Item(i).SetActiveSafely(_1: false);
 			}
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(configDataUnrealSeaSetting.ActivityID);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
 		m_activityTip.SetActiveSafely(iLBOperationalActivityBase != null);
-		m_compTip.SetActiveSafely(GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaSetting.EndID));
+		m_compTip.SetActiveSafely(GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaSetting.EndID));
 	}
 
 	private void OnButtonClick()

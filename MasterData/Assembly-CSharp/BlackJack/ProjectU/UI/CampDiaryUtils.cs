@@ -36,12 +36,12 @@ public static class CampDiaryUtils
 
 	public static void OnOperationCb(ConfigDataOperationInCamp _1)
 	{
-		if (!GamePlayer._0024cGD(_1.ID))
+		if (!GamePlayer._0024ALD(_1.ID))
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CampDiaryTip3);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiaryTip3);
 			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataCurrencyInfo.Type2Data.get_Item(_1.ReCallCurrencyType);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCurrencyInfo.ID);
-			string arg = ((configDataItemInfo != null) ? ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey) : "");
+			string arg = ((configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : "");
 			MessageBox.Show(string.Format(format, arg, _1.ReCallCost), () =>
 			{
 				CheckMoneyOperation(_1);
@@ -59,7 +59,7 @@ public static class CampDiaryUtils
 		{
 			Debug.LogError("in CheckMoneyOperation, get CampDiaryUITask error !");
 		}
-		else if (!GamePlayer._0024cGD(_1.ID))
+		else if (!GamePlayer._0024ALD(_1.ID))
 		{
 			if (UIUtility.IsCurrencyEnough(_1.ReCallCurrencyType, _1.ReCallCost))
 			{
@@ -90,7 +90,7 @@ public static class CampDiaryUtils
 		foreach (ConfigDataCharacterRefreshInCamp item in values)
 		{
 			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(item.CharacterID.get_Item(0));
-			if (configDataCharacterInCamp.CharacterID != _1 || configDataCharacterInCamp.OperationIDs.Count <= 0 || !projectUPlayerContext.GamePlayer._0024kkD(item.AppearCondition, out _2))
+			if (configDataCharacterInCamp.CharacterID != _1 || configDataCharacterInCamp.OperationIDs.Count <= 0 || !projectUPlayerContext.GamePlayer._0024aPD(item.AppearCondition, out _2))
 			{
 				continue;
 			}
@@ -98,9 +98,9 @@ public static class CampDiaryUtils
 			{
 				int num = configDataCharacterInCamp.OperationIDs.get_Item(i);
 				ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(num);
-				if (!projectUPlayerContext.GamePlayer._0024ygD(configDataCharacterInCamp.ID, num, out _2) && configDataOperationInCamp.IsInDiary && projectUPlayerContext.GamePlayer._0024kkD(configDataOperationInCamp.AppearCondition, out _2) && !m_unLockleteLst.Contains(configDataOperationInCamp) && !m_completeleteLst.Contains(configDataOperationInCamp))
+				if (!projectUPlayerContext.GamePlayer._0024WlD(configDataCharacterInCamp.ID, num, out _2) && configDataOperationInCamp.IsInDiary && projectUPlayerContext.GamePlayer._0024aPD(configDataOperationInCamp.AppearCondition, out _2) && !m_unLockleteLst.Contains(configDataOperationInCamp) && !m_completeleteLst.Contains(configDataOperationInCamp))
 				{
-					if (!projectUPlayerContext.GamePlayer._0024cGD(num))
+					if (!projectUPlayerContext.GamePlayer._0024ALD(num))
 					{
 						m_unLockleteLst.Add(configDataOperationInCamp);
 					}
@@ -125,8 +125,8 @@ public static class CampDiaryUtils
 	public static int SortOperationInCamp(ConfigDataOperationInCamp _1, ConfigDataOperationInCamp _1)
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = obj.GamePlayer._0024cGD(_1.ID);
-		bool flag2 = obj.GamePlayer._0024cGD(_1.ID);
+		bool flag = obj.GamePlayer._0024ALD(_1.ID);
+		bool flag2 = obj.GamePlayer._0024ALD(_1.ID);
 		if (flag != flag2)
 		{
 			return flag.CompareTo(flag2);
@@ -136,10 +136,10 @@ public static class CampDiaryUtils
 
 	public static void UpdateRedPoint()
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_Diary, out var ))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Diary, out var ))
 		{
-			bool flag = projectUPlayerContext.GamePlayer._0024ugD(out );
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_DIARY_UPGRADE, flag ? 1 : 0);
+			bool flag = projectUPlayerContext.GamePlayer._0024SlD(out );
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_DIARY_UPGRADE, flag ? 1 : 0);
 			CampCliqueManualUITask.UpdateRedPoint();
 			UpdateCampDiaryRedPoint();
 			UpdateCampRecordRedPoint();
@@ -155,13 +155,13 @@ public static class CampDiaryUtils
 		foreach (KeyValuePair<int, ConfigDataWayPointChapterInfo> item in ConfigDataLoader.Instance.GetAllConfigDataWayPointChapterInfo())
 		{
 			ConfigDataWayPointChapterInfo value = item.Value;
-			bool flag = projectUPlayerContext.GamePlayer._0024DGD(value.ID);
+			bool flag = projectUPlayerContext.GamePlayer._0024cLD(value.ID);
 			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(value.WorldMapID);
 			if (configDataWorldMapInfo != null && WorldMapUtil.IsWorldMapByType(configDataWorldMapInfo.Type) && flag)
 			{
-				bool flag2 = projectUPlayerContext.GamePlayer._0024prD(value.ID, out var _);
-				string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_DIARY_DIARYBOOK_CHAPTER_ID), value.ID);
-				Singleton<RedPointSystem>.Instance._0024Lpb(text, flag2 ? 1 : 0);
+				bool flag2 = projectUPlayerContext.GamePlayer._0024GWD(value.ID, out var _);
+				string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_DIARYBOOK_CHAPTER_ID), value.ID);
+				Singleton<RedPointSystem>.Instance._0024ppb(text, flag2 ? 1 : 0);
 			}
 		}
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Story, _1: false))
@@ -171,15 +171,15 @@ public static class CampDiaryUtils
 		foreach (KeyValuePair<int, ConfigDataCampDiaryScenarioGroup> item2 in ConfigDataLoader.Instance.GetAllConfigDataCampDiaryScenarioGroup())
 		{
 			ConfigDataCampDiaryScenarioGroup value2 = item2.Value;
-			bool flag3 = projectUPlayerContext.GamePlayer._0024fGD(value2.ID, out var _);
-			string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_DIARY_DIARYBOOK_STORY_ID), value2.ID);
+			bool flag3 = projectUPlayerContext.GamePlayer._0024DLD(value2.ID, out var _);
+			string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_DIARYBOOK_STORY_ID), value2.ID);
 			if (flag3 && value2.CompleteEventGroup)
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(text2, 1);
+				Singleton<RedPointSystem>.Instance._0024ppb(text2, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024Lpb(text2, 0);
+				Singleton<RedPointSystem>.Instance._0024ppb(text2, 0);
 			}
 		}
 	}
@@ -195,16 +195,16 @@ public static class CampDiaryUtils
 		foreach (KeyValuePair<int, ConfigDataPictureAlbumOpenInfo> item in allConfigDataPictureAlbumOpenInfo)
 		{
 			ConfigDataPictureAlbumOpenInfo value = item.Value;
-			PictureAlbumState pictureAlbumState = projectUPlayerContext.GamePlayer._0024Gwd(value.ID);
+			PictureAlbumState pictureAlbumState = projectUPlayerContext.GamePlayer._0024QAD(value.ID);
 			bool flag = false;
 			if (CanShare(pictureAlbumState))
 			{
 				stringBuilder.Length = 0;
-				stringBuilder.Append(projectUPlayerContext.GamePlayer._0024PeD()).Append("ConfigDataPictureAlbumOpenInfo").Append(value.ID);
+				stringBuilder.Append(projectUPlayerContext.GamePlayer._0024ojD()).Append("ConfigDataPictureAlbumOpenInfo").Append(value.ID);
 				flag = !PlayerPrefs.HasKey(stringBuilder.ToString());
 			}
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), value.ID);
-			Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), value.ID);
+			Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 		}
 	}
 
@@ -221,20 +221,20 @@ public static class CampDiaryUtils
 	{
 		if (GamePlayer == null)
 		{
-			DebugUtility._0024Pdb("CampDiaryUtils::IsCampDiaryScenarioGroupComplete GamePlayer is null");
+			DebugUtility._0024rdb("CampDiaryUtils::IsCampDiaryScenarioGroupComplete GamePlayer is null");
 			return false;
 		}
-		return GamePlayer._0024SYd(_1);
+		return GamePlayer._0024qDD(_1);
 	}
 
 	public static bool IsScenarioGroupOpen(int _1)
 	{
 		if (GamePlayer == null)
 		{
-			DebugUtility._0024Pdb("CampDiaryUtils::IsCampDiaryScenarioGroupOpen GamePlayer is null");
+			DebugUtility._0024rdb("CampDiaryUtils::IsCampDiaryScenarioGroupOpen GamePlayer is null");
 			return false;
 		}
-		return GamePlayer._0024tYd(_1);
+		return GamePlayer._0024QDD(_1);
 	}
 
 	public static bool CanShowChapterList(ConfigDataWayPointEventInfo _1)

@@ -52,7 +52,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 
 	protected override void AnalyzeIntent(object _1)
 	{
-		BattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+		BattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 		PreBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(BattleSceneInfo.PreBattleSceneId);
 		PostBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(BattleSceneInfo.PostBattleSceneId);
 		UpdateBattleMapInfo();
@@ -60,7 +60,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 
 	protected override bool OnStart(object _1, Action<bool> _1)
 	{
-		Singleton<ProjectUGameStateMachine>.Instance._0024COb(ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE);
+		Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE);
 		Register();
 		return base.OnStart(_1, _1);
 	}
@@ -229,11 +229,11 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024SyC();
+			IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024UCd();
 			if (battleCompReferee != null)
 			{
-				List<Grid2D> battleLoseConditionGrid = GetBattleLoseConditionGrid(battleCompReferee._0024oVC());
-				List<Grid2D> battleLoseConditionGrid2 = GetBattleLoseConditionGrid(battleCompReferee._0024pVC());
+				List<Grid2D> battleLoseConditionGrid = GetBattleLoseConditionGrid(battleCompReferee._0024qad());
+				List<Grid2D> battleLoseConditionGrid2 = GetBattleLoseConditionGrid(battleCompReferee._0024rad());
 				Singleton<BattleSceneGridManager>.Instance.ShowBattleAimRange(battleLoseConditionGrid, battleLoseConditionGrid2);
 			}
 		}
@@ -246,7 +246,7 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 
 	private void InitializeTreasureBox()
 	{
-		List<int> list = Singleton<BattleManager>.Instance.mainBattle._0024FXA().ToList();
+		List<int> list = Singleton<BattleManager>.Instance.mainBattle._0024hXA().ToList();
 		if (list.Count == 0)
 		{
 			return;
@@ -367,19 +367,19 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 			return;
 		}
 		List<int> list = new List<int>();
-		int num = m_playerContext.GamePlayer._0024EFd(BattleSceneInfo);
-		IStaticActorPool staticActorPool = m_playerContext.GamePlayer._0024OhD(BattleSceneInfo.AttackStaticActorPoolId, num);
+		int num = m_playerContext.GamePlayer._0024hkd(BattleSceneInfo);
+		IStaticActorPool staticActorPool = m_playerContext.GamePlayer._0024EMD(BattleSceneInfo.AttackStaticActorPoolId, num);
 		if (staticActorPool != null)
 		{
-			foreach (IStaticActor item in staticActorPool._0024Lld())
+			foreach (IStaticActor item in staticActorPool._0024OPd())
 			{
-				list.Add(item._0024QeC());
+				list.Add(item._0024MIC());
 			}
 		}
-		int num2 = Singleton<BattleManager>.Instance.mainBattle._0024WtC();
+		int num2 = Singleton<BattleManager>.Instance.mainBattle._0024zXC();
 		if (BattleStaticVar.isTeamUpMode)
 		{
-			num2 = Singleton<BattleManager>.Instance.mainBattle._0024ftC(BattleStaticVar.hostTeamControllerId).Count;
+			num2 = Singleton<BattleManager>.Instance.mainBattle._0024HXC(BattleStaticVar.hostTeamControllerId).Count;
 		}
 		foreach (KeyValuePair<int, Grid2D> item2 in recommendFormationCharIds)
 		{
@@ -468,19 +468,19 @@ public class BattleSceneTask(string _1) : MapSceneBase(_1)
 
 	private void Register()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
 	}
 
 	private void UnRegister()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.BattleManager_OnReplayingEnd, EventOnReplayingEnd);
 	}
 
 	private void EventOnReplayingEnd()
 	{
 		if (IsMultiScene)
 		{
-			int num = Singleton<BattleManager>.Instance.mainBattle._0024kUC();
+			int num = Singleton<BattleManager>.Instance.mainBattle._0024mzC();
 			if (m_curMapIndex != num)
 			{
 				ChangeSceneByIndex(num, null, _1: true);

@@ -17,7 +17,7 @@ public class ArtifactInnerTipLockUIController : UIControllerBase
 	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitInfo _1, bool _1)
 	{
 		m_lvNum.SetToUIStateExtra(_1 ? "Normal" : "Red");
-		m_text.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_WeaponDivineTip1) + ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_text.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_WeaponDivineTip1) + ConfigDataUtils._0024MGb(_1.NameStrKey);
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -12,7 +12,7 @@ public static class ConfigDataTearlessGateAssistGroupInfoReflection
 
 	static ConfigDataTearlessGateAssistGroupInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CitDb25maWdEYXRhVGVhcmxlc3NHYXRlQXNzaXN0R3JvdXBJbmZvLnByb3Rv\n            EhRCbGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90\n            bxoTU3ViRGF0YURlZmluZS5wcm90byJECiVDb25maWdEYXRhVGVhcmxlc3NH\n            YXRlQXNzaXN0R3JvdXBJbmZvEgoKAklEGAIgASgFEg8KB0Fzc2lzdHMYAyAD\n            KAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CitDb25maWdEYXRhVGVhcmxlc3NHYXRlQXNzaXN0R3JvdXBJbmZvLnByb3Rv\r\n            EhRCbGFja0phY2suQ29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90\r\n            bxoTU3ViRGF0YURlZmluZS5wcm90byJECiVDb25maWdEYXRhVGVhcmxlc3NH\r\n            YXRlQXNzaXN0R3JvdXBJbmZvEgoKAklEGAIgASgFEg8KB0Fzc2lzdHMYAyAD\r\n            KAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

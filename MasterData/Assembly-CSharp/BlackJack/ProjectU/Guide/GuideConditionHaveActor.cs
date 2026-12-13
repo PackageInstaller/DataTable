@@ -8,6 +8,6 @@ public class GuideConditionHaveActor : GuideCondition
 	protected override bool OnCheck()
 	{
 		int param = GetParam<int>(0);
-		return gamePlayer._0024ahD(param) != null;
+		return gamePlayer._0024qmD(param) != null;
 	}
 }

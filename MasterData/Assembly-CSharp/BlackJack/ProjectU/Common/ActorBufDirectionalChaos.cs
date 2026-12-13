@@ -13,6 +13,6 @@ public class ActorBufDirectionalChaos : ActorBufBase
 
 	public bool _0024bo()
 	{
-		return _0024El()._0024NAd(10000) < _0024a;
+		return _0024El()._0024Pfd(10000) < _0024a;
 	}
 }

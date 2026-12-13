@@ -11,7 +11,7 @@ public class SurveyDataSection : SurveyDataSectionBase, IClientDataSection, IDat
 		SurveyDataSectionNtf surveyDataSectionNtf = _1 as SurveyDataSectionNtf;
 		foreach (ProSurvey currentSurvey in surveyDataSectionNtf.CurrentSurveys)
 		{
-			Survey survey = PBTransformer._0024VEB(currentSurvey);
+			Survey survey = PBTransformer._0024jfB(currentSurvey);
 			if (survey != null)
 			{
 				CurrentSurveys.Add(survey);
@@ -21,6 +21,6 @@ public class SurveyDataSection : SurveyDataSectionBase, IClientDataSection, IDat
 		{
 			FinishedSurveyIds.Add(finishedSurveyId);
 		}
-		_0024jcb((ushort)surveyDataSectionNtf.Version, (ushort)surveyDataSectionNtf.Version);
+		_0024Kcb((ushort)surveyDataSectionNtf.Version, (ushort)surveyDataSectionNtf.Version);
 	}
 }

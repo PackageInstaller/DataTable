@@ -24,7 +24,7 @@ public class SweepInstanceSoulAbyss : SweepInstanceBase
 
 	protected override void SendMultiSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024abD(m_levelId, SweepTotalCount, out var _2))
+		if (!GameStaticVar.gamePlayer._0024YFD(m_levelId, SweepTotalCount, out var _2))
 		{
 			if (_1 != null)
 			{

@@ -161,7 +161,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 	protected override void UpdateDataCache()
 	{
 		EquipSeparatorWrapper.SendEnterEquipSeparator(BotGameUtility.GetCurEquipSeparatorType());
-		m_curEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+		m_curEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 		new BotGameSeasonInfoNetTask().Send((BotGameSeasonInfoNetTask botGameSeasonInfoNetTask) =>
 		{
 			if (botGameSeasonInfoNetTask.Result == 0)
@@ -336,7 +336,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 
 	private void OnJoinMatch()
 	{
-		if (GameStaticVar.gamePlayer._0024VdD() < GameStaticVar.gamePlayer._0024wdD())
+		if (GameStaticVar.gamePlayer._0024uiD() < GameStaticVar.gamePlayer._0024UiD())
 		{
 			MessageBox.Show(StringTableId.StringTableId_BotGameJoinMatchConditionTip.GetString(), () =>
 			{
@@ -362,9 +362,9 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 	{
 		MessageBox.Show(StringTableId.StringTableId_BotGameDemoLevelTip.GetString(), () =>
 		{
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024wfD();
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
 			BattleStaticVar.SetReviewBattle();
-			m_playerContext.GamePlayer._0024Hfd(BattleType.BattleType_BotGamePreview);
+			m_playerContext.GamePlayer._0024JJd(BattleType.BattleType_BotGamePreview);
 			Singleton<BattleManager>.Instance.StartBattleLocal(BattleType.BattleType_BotGamePreview, botGameGSEntryInfo.Conf.DemoLevelID);
 			BattleStaticVar.PreIntent = CurrentIntent;
 		}, null);
@@ -399,7 +399,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 		{
 			Debug.LogError("m_seasonInfo == null");
 		}
-		else if (m_stage < BotGameSeasonStage.BattleStage && GameStaticVar.gamePlayer._0024YfD(_1, out _2))
+		else if (m_stage < BotGameSeasonStage.BattleStage && GameStaticVar.gamePlayer._0024xkD(_1, out _2))
 		{
 			new BotGameGetMissionRewardNetTask(_1).Send((BotGameGetMissionRewardNetTask botGameGetMissionRewardNetTask) =>
 			{
@@ -417,7 +417,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 				}
 			});
 		}
-		else if (m_stage > BotGameSeasonStage.MatchStage && GameStaticVar.gamePlayer._0024aFD(_1, out _2))
+		else if (m_stage > BotGameSeasonStage.MatchStage && GameStaticVar.gamePlayer._0024YkD(_1, out _2))
 		{
 			new BotGameGetBattleMissionRewardNetTask(_1).Send((BotGameGetBattleMissionRewardNetTask botGameGetBattleMissionRewardNetTask) =>
 			{
@@ -494,7 +494,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 				{
 					if (botGameReBattleStartNetTask.Result == 0)
 					{
-						int num = GameStaticVar.gamePlayer._0024tfD();
+						int num = GameStaticVar.gamePlayer._0024RkD();
 						ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
 						Singleton<BattleManager>.Instance.StartBattle(configDataBotGameEntryInfo.RewardBattleSceneId);
 						BattleStaticVar.PreIntent = CurrentIntent;

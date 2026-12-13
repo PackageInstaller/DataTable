@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorExtraProperties
 {
-	List<CommonPropertyInfo> _0024yDC();
+	List<CommonPropertyInfo> _0024TiC();
 
-	void _0024YDC(IEnumerable<CommonPropertyInfo> _1);
+	void _0024uiC(IEnumerable<CommonPropertyInfo> _1);
 }

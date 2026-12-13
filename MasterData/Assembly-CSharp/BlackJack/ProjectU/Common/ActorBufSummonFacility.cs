@@ -19,100 +19,100 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 
 	protected readonly List<BattleActorFacilitie> m_summonedFacilities = new List<BattleActorFacilitie>();
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024aT() == 1)
+		if (_0024Zt() == 1)
 		{
-			m_summonedFacilities.RemoveAll((BattleActorFacilitie battleActorFacilitie) => battleActorFacilitie._0024QbC() || battleActorFacilitie._0024sEC());
+			m_summonedFacilities.RemoveAll((BattleActorFacilitie battleActorFacilitie) => battleActorFacilitie._0024MFC() || battleActorFacilitie._0024ojC());
 			return m_summonedFacilities.Count == 0;
 		}
 		return true;
 	}
 
-	protected void _0024Ut()
+	protected void _0024ut()
 	{
 		for (int i = 0; i < m_summonedFacilities.Count; i++)
 		{
-			if (m_summonedFacilities.get_Item(i) != null && (!m_summonedFacilities.get_Item(i)._0024QbC() || !m_summonedFacilities.get_Item(i)._0024sEC()))
+			if (m_summonedFacilities.get_Item(i) != null && (!m_summonedFacilities.get_Item(i)._0024MFC() || !m_summonedFacilities.get_Item(i)._0024ojC()))
 			{
-				m_summonedFacilities.get_Item(i)._0024SEC();
-				m_summonedFacilities.get_Item(i)._0024oab(m_summonedFacilities.get_Item(i), true);
+				m_summonedFacilities.get_Item(i)._0024OjC();
+				m_summonedFacilities.get_Item(i)._0024Pab(m_summonedFacilities.get_Item(i), true);
 			}
 		}
 		m_summonedFacilities.Clear();
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (_0024aT() == 2)
+		if (_0024Zt() == 2)
 		{
-			_0024Ut();
+			_0024ut();
 		}
-		List<SummonGridInfo> list = _0024niC();
+		List<SummonGridInfo> list = _0024JMC();
 		if (list.Count == 0)
 		{
 			return;
 		}
 		Dictionary<PropertiesId, Fix64>  = null;
-		PropertyUtil._0024rf(out , m_owner, _0024LiC(), m_srcActorChar);
+		PropertyUtil._0024Rf(out , m_owner, _0024iMC(), m_srcActorChar);
 		BattleActorChar battleActorChar = m_owner;
-		if (_0024miC() && m_srcActorChar != null)
+		if (_0024IMC() && m_srcActorChar != null)
 		{
 			battleActorChar = m_srcActorChar;
 		}
-		m_owner._0024bab();
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupStart);
+		m_owner._0024Cab();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
 		foreach (SummonGridInfo item in list)
 		{
 			BattleGrid destGrid = item.DestGrid;
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-			if (_0024El()._0024cAd(_0024Zt(), 0, 10000, 7, _0024bT(), destGrid._0024dH().m_x, destGrid._0024dH().m_y, 0, out var _2, out var _, battleActorChar, _0024liC(), ))
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+			if (_0024El()._0024efd(_0024zt(), 0, 10000, 7, _0024AT(), destGrid._0024DH().m_x, destGrid._0024DH().m_y, 0, out var _2, out var _, battleActorChar, _0024HMC(), ))
 			{
 				BattleActorFacilitie battleActorFacilitie = _2 as BattleActorFacilitie;
-				battleActorFacilitie._0024rBA(battleActorChar, _0024SiC());
-				_0024Yt(battleActorFacilitie);
+				battleActorFacilitie._0024OBA(battleActorChar, _0024pMC());
+				_0024yt(battleActorFacilitie);
 				m_summonedFacilities.Add(battleActorFacilitie);
-				m_owner._0024bab();
-				Grid2D? grid2D = _0024piC(battleActorFacilitie);
-				Grid2D? grid2D2 = _0024vt(battleActorFacilitie, grid2D, item.CenterGrid);
-				m_owner._0024Kab(m_owner, battleActorFacilitie, 0, 0, grid2D, null, grid2D2);
+				m_owner._0024Cab();
+				Grid2D? grid2D = _0024LMC(battleActorFacilitie);
+				Grid2D? grid2D2 = _0024Ut(battleActorFacilitie, grid2D, item.CenterGrid);
+				m_owner._0024mab(m_owner, battleActorFacilitie, 0, 0, grid2D, null, grid2D2);
 				if (grid2D2.HasValue)
 				{
-					battleActorFacilitie._0024EcA(grid2D2);
+					battleActorFacilitie._0024ccA(grid2D2);
 				}
-				m_owner._0024bab();
-				if (_0024qiC())
+				m_owner._0024Cab();
+				if (_0024MMC())
 				{
-					_0024Xt(battleActorFacilitie);
+					_0024xt(battleActorFacilitie);
 				}
 			}
 			else
 			{
-				DebugUtility._0024Pdb("bufSummon fac error bufId:{0}", _0024wK());
+				DebugUtility._0024rdb("bufSummon fac error bufId:{0}", _0024wK());
 			}
-			m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
 		}
-		m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-		m_owner._0024bab();
-		_0024El()._0024JAd();
-		((IBattleActorCompOwner)m_owner)._0024tNC()._0024iZC();
+		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+		m_owner._0024Cab();
+		_0024El()._0024Lfd();
+		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
 	}
 
-	private Grid2D? _0024vt(BattleActorFacilitie _1, Grid2D? _1, BattleGrid _1)
+	private Grid2D? _0024Ut(BattleActorFacilitie _1, Grid2D? _1, BattleGrid _1)
 	{
-		if (!_0024siC())
+		if (!_0024OMC())
 		{
 			return null;
 		}
-		if (_0024QiC())
+		if (_0024nMC())
 		{
-			ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024SYC().ActionInitiatorActiveSkill;
+			ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024Udd().ActionInitiatorActiveSkill;
 			if (actionInitiatorActiveSkill != null)
 			{
-				Grid2D? grid2D = actionInitiatorActiveSkill._0024PeA();
+				Grid2D? grid2D = actionInitiatorActiveSkill._0024NeA();
 				if (grid2D.HasValue)
 				{
-					return _0024Wt(grid2D.Value);
+					return _0024wt(grid2D.Value);
 				}
 			}
 		}
@@ -120,31 +120,31 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		{
 			return null;
 		}
-		Grid2D grid2D2 = _1._0024pbC();
-		Grid2D grid2D3 = _1?._0024dH() ?? grid2D2;
-		Grid2D grid2D4 = _0024Vt(grid2D3, _1.Value);
-		if (_0024wt(grid2D4) && Grid2D._0024afb(grid2D2, _1.Value))
+		Grid2D grid2D2 = _1._0024lFC();
+		Grid2D grid2D3 = _1?._0024DH() ?? grid2D2;
+		Grid2D grid2D4 = _0024vt(grid2D3, _1.Value);
+		if (_0024Vt(grid2D4) && Grid2D._0024Bfb(grid2D2, _1.Value))
 		{
-			grid2D4 = _0024Vt(grid2D2, _1.Value);
+			grid2D4 = _0024vt(grid2D2, _1.Value);
 		}
-		else if (Grid2D._0024ZEb(grid2D3, _1.Value))
+		else if (Grid2D._0024bfb(grid2D3, _1.Value))
 		{
-			grid2D4 = _0024Vt(m_owner._0024pbC(), _1.Value);
+			grid2D4 = _0024vt(m_owner._0024lFC(), _1.Value);
 		}
-		return _0024Wt(grid2D4);
+		return _0024wt(grid2D4);
 	}
 
-	private Grid2D _0024Vt(Grid2D _1, Grid2D _1)
+	private Grid2D _0024vt(Grid2D _1, Grid2D _1)
 	{
-		Grid2D result = Grid2D._0024dfb(_1, _1);
-		if (_0024RiC())
+		Grid2D result = Grid2D._0024Efb(_1, _1);
+		if (_0024oMC())
 		{
-			result = Grid2D._0024dfb(_1, _1);
+			result = Grid2D._0024Efb(_1, _1);
 		}
 		return result;
 	}
 
-	private bool _0024wt(Grid2D _1)
+	private bool _0024Vt(Grid2D _1)
 	{
 		int num = Math.Abs(_1.m_x);
 		int num2 = Math.Abs(_1.m_y);
@@ -155,18 +155,18 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		return false;
 	}
 
-	private Grid2D _0024Wt(Grid2D _1)
+	private Grid2D _0024wt(Grid2D _1)
 	{
 		int num = Math.Abs(_1.m_x);
 		int num2 = Math.Abs(_1.m_y);
 		if (num >= num2)
 		{
-			return new Grid2D(_0024xt(_1.m_x), 0);
+			return new Grid2D(_0024Wt(_1.m_x), 0);
 		}
-		return new Grid2D(0, _0024xt(_1.m_y));
+		return new Grid2D(0, _0024Wt(_1.m_y));
 	}
 
-	private int _0024xt(int _1)
+	private int _0024Wt(int _1)
 	{
 		if (_1 < 0)
 		{
@@ -175,12 +175,12 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		return 1;
 	}
 
-	protected virtual List<SummonGridInfo> _0024niC()
+	protected virtual List<SummonGridInfo> _0024JMC()
 	{
-		BattleGrid[,] array = _0024El()._0024gYC();
-		Grid2D grid2D = m_owner._0024pbC();
-		BattleGrid centerGrid = m_owner._0024WbC();
-		ConfigDataFacilitieInfo facInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024Zt());
+		BattleGrid[,] array = _0024El()._0024idd();
+		Grid2D grid2D = m_owner._0024lFC();
+		BattleGrid centerGrid = m_owner._0024SFC();
+		ConfigDataFacilitieInfo facInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024zt());
 		if (facInfo == null || facInfo.States.Count == 0)
 		{
 			return EmptySummonGridInfos;
@@ -193,8 +193,8 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		List<SummonGridInfo> destGrids = new List<SummonGridInfo>();
 		List<BattleGrid> destGridRefs = new List<BattleGrid>();
 		List<BattleGrid> occgrids = new List<BattleGrid>();
-		IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024OyC();
-		GridUtility._0024Df(array, grid2D, _0024OiC(), (BattleGrid battleGrid) =>
+		IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024QCd();
+		GridUtility._0024ef(array, grid2D, _0024lMC(), (BattleGrid battleGrid) =>
 		{
 			if (battleGrid == null)
 			{
@@ -204,7 +204,7 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 			{
 				return false;
 			}
-			if (!BattleCompActorContainer._0024ZIA(BattleDir.BattleDir_Up, battleGrid._0024dH(), facInfo, stateInfo, map, occgrids, BattleActorSourceType.Summon, m_owner))
+			if (!BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid._0024DH(), facInfo, stateInfo, map, occgrids, BattleActorSourceType.Summon, m_owner))
 			{
 				return false;
 			}
@@ -215,13 +215,13 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		return destGrids;
 	}
 
-	private void _0024Xt(BattleActorFacilitie _1)
+	private void _0024xt(BattleActorFacilitie _1)
 	{
-		BattleActorChar stashedActor = _0024yt();
+		BattleActorChar stashedActor = _0024Xt();
 		_1.StashedActor = stashedActor;
 	}
 
-	private BattleActorChar _0024yt()
+	private BattleActorChar _0024Xt()
 	{
 		BattleActorChar battleActorChar = m_owner;
 		for (BattleActorChar battleActorChar2 = battleActorChar._0024aI(); battleActorChar2 != null; battleActorChar2 = battleActorChar._0024aI())
@@ -231,9 +231,9 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		return battleActorChar;
 	}
 
-	public virtual bool _0024NiC(List<BattleGrid> _1)
+	public virtual bool _0024kMC(List<BattleGrid> _1)
 	{
-		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024Zt());
+		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024zt());
 		if (configDataFacilitieInfo == null || configDataFacilitieInfo.States.Count == 0)
 		{
 			return false;
@@ -244,15 +244,15 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 			return false;
 		}
 		List<BattleGrid> list = new List<BattleGrid>();
-		IBattleCompMap battleCompMap = ((IBattleCompOwner)((IBattleActorCompOwner)m_owner)._0024tNC())._0024OyC();
+		IBattleCompMap battleCompMap = ((IBattleCompOwner)((IBattleActorCompOwner)m_owner)._0024qsC())._0024QCd();
 		Dictionary<PropertiesId, Fix64> _2 = null;
-		PropertyUtil._0024rf(out _2, m_owner, _0024LiC(), m_srcActorChar);
+		PropertyUtil._0024Rf(out _2, m_owner, _0024iMC(), m_srcActorChar);
 		BattleActorChar battleActorChar = m_owner;
-		if (_0024miC() && m_srcActorChar != null)
+		if (_0024IMC() && m_srcActorChar != null)
 		{
 			battleActorChar = m_srcActorChar;
 		}
-		int num = _0024El()._0024NAd(_1.Count);
+		int num = _0024El()._0024Pfd(_1.Count);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			int num2 = i + num;
@@ -262,29 +262,29 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 			}
 			BattleGrid battleGrid = _1.get_Item(num2);
 			bool flag = false;
-			if (BattleCompActorContainer._0024ZIA(BattleDir.BattleDir_Up, battleGrid._0024dH(), configDataFacilitieInfo, configDataFacilitieStateInfo, battleCompMap, list, BattleActorSourceType.Summon, m_owner) && _0024oiC(battleGrid))
+			if (BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid._0024DH(), configDataFacilitieInfo, configDataFacilitieStateInfo, battleCompMap, list, BattleActorSourceType.Summon, m_owner) && _0024KMC(battleGrid))
 			{
-				m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-				if (_0024El()._0024cAd(_0024Zt(), 0, 10000, 7, _0024bT(), battleGrid._0024dH().m_x, battleGrid._0024dH().m_y, 0, out var _3, out var _, battleActorChar, _0024liC(), _2))
+				m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+				if (_0024El()._0024efd(_0024zt(), 0, 10000, 7, _0024AT(), battleGrid._0024DH().m_x, battleGrid._0024DH().m_y, 0, out var _3, out var _, battleActorChar, _0024HMC(), _2))
 				{
 					if (_3 is BattleActorFacilitie battleActorFacilitie)
 					{
-						battleActorFacilitie._0024rBA(battleActorChar, _1: false);
-						_0024Yt(battleActorFacilitie);
+						battleActorFacilitie._0024OBA(battleActorChar, _1: false);
+						_0024yt(battleActorFacilitie);
 						m_summonedFacilities.Add(battleActorFacilitie);
-						m_owner._0024bab();
-						m_owner._0024Kab(m_owner, battleActorFacilitie, 0, 0, _0024piC(battleActorFacilitie));
-						m_owner._0024bab();
+						m_owner._0024Cab();
+						m_owner._0024mab(m_owner, battleActorFacilitie, 0, 0, _0024LMC(battleActorFacilitie));
+						m_owner._0024Cab();
 						flag = true;
-						_0024Xt(battleActorFacilitie);
+						_0024xt(battleActorFacilitie);
 					}
 				}
 				else
 				{
-					DebugUtility._0024Pdb("bufSummon fac error bufId:{0}", _0024wK());
+					DebugUtility._0024rdb("bufSummon fac error bufId:{0}", _0024wK());
 				}
-				m_owner._0024nab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
-				_0024El()._0024JAd();
+				m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+				_0024El()._0024Lfd();
 			}
 			if (flag)
 			{
@@ -294,33 +294,33 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		return false;
 	}
 
-	protected virtual bool _0024oiC(BattleGrid _1)
+	protected virtual bool _0024KMC(BattleGrid _1)
 	{
-		if (_0024MiC() || _1._0024jH() == null)
+		if (_0024jMC() || _1._0024JH() == null)
 		{
-			return _1._0024NH() == null;
+			return _1._0024oH() == null;
 		}
 		return false;
 	}
 
-	protected void _0024Yt(BattleActorFacilitie _1)
+	protected void _0024yt(BattleActorFacilitie _1)
 	{
-		if (!_0024QiC())
+		if (!_0024nMC())
 		{
 			return;
 		}
-		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024SYC().ActionInitiatorActiveSkill;
+		ActorSkillBase actionInitiatorActiveSkill = _0024El()._0024Udd().ActionInitiatorActiveSkill;
 		if (actionInitiatorActiveSkill != null)
 		{
-			Grid2D? grid2D = actionInitiatorActiveSkill._0024PeA();
+			Grid2D? grid2D = actionInitiatorActiveSkill._0024NeA();
 			if (grid2D.HasValue)
 			{
-				_1._0024ObC(_0024zt(grid2D.Value));
+				_1._0024KFC(_0024Yt(grid2D.Value));
 			}
 		}
 	}
 
-	protected BattleDir _0024zt(Grid2D _1)
+	protected BattleDir _0024Yt(Grid2D _1)
 	{
 		if (_1.X == 0 && _1.Y > 0)
 		{
@@ -341,99 +341,99 @@ public abstract class ActorBufSummonFacility(int _1, ConfigDataActorBufInfo _1, 
 		return BattleDir.BattleDir_Up;
 	}
 
-	protected int _0024Zt()
+	protected int _0024zt()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected virtual int _0024OiC()
+	protected virtual int _0024lMC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024aT()
+	protected int _0024Zt()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected int _0024AT()
+	protected int _0024aT()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected virtual Grid2D? _0024piC(BattleActorBase _1)
+	protected virtual Grid2D? _0024LMC(BattleActorBase _1)
 	{
-		if (_0024riC())
+		if (_0024NMC())
 		{
 			BattleActorChar battleActorChar = _0024bl();
 			if (battleActorChar != null)
 			{
-				return battleActorChar._0024pbC();
+				return battleActorChar._0024lFC();
 			}
 		}
-		return m_owner._0024pbC();
+		return m_owner._0024lFC();
 	}
 
-	protected virtual bool _0024PiC()
+	protected virtual bool _0024mMC()
 	{
 		return false;
 	}
 
-	protected int _0024bT()
+	protected int _0024AT()
 	{
-		if (_0024PiC() && m_srcActorChar != null)
+		if (_0024mMC() && m_srcActorChar != null)
 		{
-			return m_srcActorChar._0024JbC();
+			return m_srcActorChar._0024FFC();
 		}
-		return m_owner._0024JbC();
+		return m_owner._0024FFC();
 	}
 
-	protected virtual bool _0024liC()
+	protected virtual bool _0024HMC()
 	{
 		return false;
 	}
 
-	protected virtual int _0024LiC()
+	protected virtual int _0024iMC()
 	{
 		return 0;
 	}
 
-	protected virtual bool _0024miC()
+	protected virtual bool _0024IMC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024MiC()
+	protected virtual bool _0024jMC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024qiC()
+	protected virtual bool _0024MMC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024QiC()
+	protected virtual bool _0024nMC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024riC()
+	protected virtual bool _0024NMC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024RiC()
+	protected virtual bool _0024oMC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024siC()
+	protected virtual bool _0024OMC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024SiC()
+	protected virtual bool _0024pMC()
 	{
 		return true;
 	}

@@ -84,7 +84,7 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 	public static SBSectMechanismUITask StartUITask(UIIntent _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_SelfBuildSectOrgan, out _2))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SelfBuildSectOrgan, out _2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SelfBuildSectOrgan);
 			return null;
@@ -255,7 +255,7 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 				m_organSurgeryCategoryDic.Clear();
 				foreach (ConfigDataSelfBuildSectOrganSurgeryInfo value3 in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectOrganSurgeryInfo().Values)
 				{
-					if (GameStaticVar.gamePlayer._0024KXD(value3.ID) != SBSectOrganSurgeryState.SBSectOrganSurgeryState_Hide)
+					if (GameStaticVar.gamePlayer._0024Ide(value3.ID) != SBSectOrganSurgeryState.SBSectOrganSurgeryState_Hide)
 					{
 						if (!m_organSurgeryCategoryDic.ContainsKey(value3.CategoryID))
 						{
@@ -268,8 +268,8 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 				{
 					m_organSurgeryCategoryDic.get_Item(key).Sort((int num, int num2) =>
 					{
-						SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024KXD(num);
-						SBSectOrganSurgeryState sBSectOrganSurgeryState2 = GameStaticVar.gamePlayer._0024KXD(num2);
+						SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024Ide(num);
+						SBSectOrganSurgeryState sBSectOrganSurgeryState2 = GameStaticVar.gamePlayer._0024Ide(num2);
 						return (sBSectOrganSurgeryState != sBSectOrganSurgeryState2) ? (sBSectOrganSurgeryState2 - sBSectOrganSurgeryState) : (num - num2);
 					});
 				}
@@ -348,13 +348,13 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 	private void OnOrganLevelUpButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganLevelUpButtonClick");
-		ConfigDataSelfBuildSectOrganLevelInfo preOrganLevelConfig = SelfBuildSectHelper._0024Tlb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
+		ConfigDataSelfBuildSectOrganLevelInfo preOrganLevelConfig = SelfBuildSectHelper._0024xlb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
 		SBSectMechanismOrganUpgradeNetTask sBSectMechanismOrganUpgradeNetTask = new SBSectMechanismOrganUpgradeNetTask(m_selectedOrganId);
 		sBSectMechanismOrganUpgradeNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is SBSectMechanismOrganUpgradeNetTask { Result: 0 })
 			{
-				ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024Tlb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
+				ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024xlb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
 				SBSectMechanismOrganLevelUpResultUITask.StartUITask(m_currIntent, configDataSelfBuildSectOrganLevelInfo?.ID ?? 0, (preOrganLevelConfig != null) ? preOrganLevelConfig.ID : 0);
 				EnablePipelineStateMask(PipeLineStateMaskType.RefreshPanel);
 				StartUpdatePipeLine();

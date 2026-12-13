@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompShilipoGameBase : GamePlayerCompBase, IGamePlayerCompShilipoGameBase, IGamePlayerComp, IGamePlayerShilipoGameBase
 {
-	private IShilipoGameDataContainerBase _0024cMb;
+	private IShilipoGameDataContainerBase _0024Cpb;
 
 	protected IGamePlayerCompEventPipeBase m_compEventPipeBase;
 
@@ -31,87 +31,87 @@ public abstract class GamePlayerCompShilipoGameBase : GamePlayerCompBase, IGameP
 		{
 			return false;
 		}
-		_0024cMb = _0024kPB()._0024QLd();
-		m_compEventPipeBase = _0024kPB()._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicCtxBase = _0024kPB()._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compMissionBase = _0024kPB()._0024ikD<IGamePlayerCompMissionBase>("Mission");
+		_0024Cpb = _0024fQB()._0024Tqd();
+		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			_0024cMb._0024laE(0);
+			_0024Cpb._0024TGE(0);
 		};
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
 			{
-				_0024AFc();
+				_0024aic();
 			}
 		};
 		m_compOperationalActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
 			{
-				_0024AFc();
+				_0024aic();
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024GQd()
+	public override bool _0024Kvd()
 	{
-		if (!base._0024GQd())
+		if (!base._0024Kvd())
 		{
 			return false;
 		}
-		if (_0024KvD() != _0024cMb._0024MaE())
+		if (_0024cAe() != _0024Cpb._0024vGE())
 		{
-			_0024AFc();
+			_0024aic();
 		}
 		return true;
 	}
 
-	public int _0024IvD()
+	public int _0024aAe()
 	{
-		return _0024cMb._0024IaE();
+		return _0024Cpb._0024rGE();
 	}
 
-	public int _0024jvD()
+	public int _0024AAe()
 	{
-		return _0024cMb._0024JaE();
+		return _0024Cpb._0024sGE();
 	}
 
-	public int _0024JvD()
+	public int _0024bAe()
 	{
-		return _0024cMb._0024KaE();
+		return _0024Cpb._0024tGE();
 	}
 
-	public int _0024kvD()
+	public int _0024BAe()
 	{
-		return _0024cMb._0024LaE();
+		return _0024Cpb._0024uGE();
 	}
 
-	public int _0024KvD()
+	public int _0024cAe()
 	{
-		return m_compOperationalActivityBase._0024FTD(OperationalActivityType.OperationalActivityType_ShilipoGame)?._0024ECe().OperationalActivityParms.get_Item(0).P1 ?? 0;
+		return m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_ShilipoGame)?._0024QIe().OperationalActivityParms.get_Item(0).P1 ?? 0;
 	}
 
-	public bool _0024lvD(Dictionary<int, int> _1, out int _1)
+	public bool _0024CAe(Dictionary<int, int> _1, out int _1)
 	{
 		if (_1 == null)
 		{
 			_1 = 9101;
 			return false;
 		}
-		if (!m_compOperationalActivityBase._0024SvD(OperationalActivityType.OperationalActivityType_ShilipoGame, out _1, ActivtyOpenLimitFlag.InOperation))
+		if (!m_compOperationalActivityBase._0024kAe(OperationalActivityType.OperationalActivityType_ShilipoGame, out _1, ActivtyOpenLimitFlag.InOperation))
 		{
 			return false;
 		}
@@ -142,14 +142,14 @@ public abstract class GamePlayerCompShilipoGameBase : GamePlayerCompBase, IGameP
 			}
 		}
 		int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ShilipoGameUpgradeMax);
-		int num2 = _0024zfc(_1);
-		ConfigDataXianJianGameLevelInfo.CalShilipoGameLevel(ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(_0024cMb._0024MaE()).LevelGroup, _0024cMb._0024IaE(), _0024cMb._0024JaE(), num2, out var _2, out var _);
-		if (_2 - _0024cMb._0024IaE() > configDataConfigableConstInt2)
+		int num2 = _0024YHc(_1);
+		ConfigDataXianJianGameLevelInfo.CalShilipoGameLevel(ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(_0024Cpb._0024vGE()).LevelGroup, _0024Cpb._0024rGE(), _0024Cpb._0024sGE(), num2, out var _2, out var _);
+		if (_2 - _0024Cpb._0024rGE() > configDataConfigableConstInt2)
 		{
 			_1 = 9105;
 			return false;
 		}
-		if (_0024cMb._0024KaE() >= ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value)
+		if (_0024Cpb._0024tGE() >= ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value)
 		{
 			_1 = 9103;
 			return false;
@@ -158,27 +158,27 @@ public abstract class GamePlayerCompShilipoGameBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	public void _0024GGe(int _1)
+	public void _0024SMe(int _1)
 	{
-		_0024cMb._0024jaE(_1);
+		_0024Cpb._0024RGE(_1);
 	}
 
-	public void _0024hGe(int _1)
+	public void _0024tMe(int _1)
 	{
-		_0024cMb._0024kaE(_1);
+		_0024Cpb._0024SGE(_1);
 	}
 
-	public void _0024HGe(int _1)
+	public void _0024TMe(int _1)
 	{
-		_0024cMb._0024laE(_1);
+		_0024Cpb._0024TGE(_1);
 	}
 
-	public void _0024iGe(int _1)
+	public void _0024uMe(int _1)
 	{
-		_0024cMb._0024maE(_1);
+		_0024Cpb._0024UGE(_1);
 	}
 
-	protected int _0024zfc(Dictionary<int, int> _1)
+	protected int _0024YHc(Dictionary<int, int> _1)
 	{
 		int num = 0;
 		if (_1 == null)
@@ -196,58 +196,58 @@ public abstract class GamePlayerCompShilipoGameBase : GamePlayerCompBase, IGameP
 		return num;
 	}
 
-	protected void _0024Zfc(int _1)
+	protected void _0024zHc(int _1)
 	{
-		ConfigDataXianJianGameLevelInfo.CalShilipoGameLevel(ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(_0024cMb._0024MaE()).LevelGroup, _0024cMb._0024IaE(), _0024cMb._0024JaE(), _1, out var _2, out var _3);
-		_0024cMb._0024jaE(_2);
-		_0024cMb._0024kaE(_3);
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.ShilipoGameLevelUp, _2));
+		ConfigDataXianJianGameLevelInfo.CalShilipoGameLevel(ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(_0024Cpb._0024vGE()).LevelGroup, _0024Cpb._0024rGE(), _0024Cpb._0024sGE(), _1, out var _2, out var _3);
+		_0024Cpb._0024RGE(_2);
+		_0024Cpb._0024SGE(_3);
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ShilipoGameLevelUp, _2));
 	}
 
-	private void _0024aFc()
+	private void _0024ZHc()
 	{
-		_0024cMb._0024laE(0);
+		_0024Cpb._0024TGE(0);
 	}
 
-	protected void _0024AFc()
+	protected void _0024aic()
 	{
-		int num = _0024KvD();
-		int num2 = _0024cMb._0024MaE();
+		int num = _0024cAe();
+		int num2 = _0024Cpb._0024vGE();
 		if (num == num2)
 		{
-			_0024mPB("GamePlayerCompShilipoGameBase::ResetShilipoGameData ShilipoGameInfoId Err. dbGameInfoId={0} currGameInfoId={1}", num2, num);
+			_0024hQB("GamePlayerCompShilipoGameBase::ResetShilipoGameData ShilipoGameInfoId Err. dbGameInfoId={0} currGameInfoId={1}", num2, num);
 			return;
 		}
-		_0024lPB("GamePlayerCompShilipoGameBase::ResetShilipoGameData dbGameInfoId={0} currGameInfoId={1}", num2, num);
-		_0024cMb._0024naE(num);
-		_0024cMb._0024jaE(1);
-		_0024cMb._0024kaE(0);
-		_0024cMb._0024maE(0);
-		_0024cMb._0024laE(0);
-		m_compMissionBase._0024Kbe(MissionType.MissionType_ShilipoGame);
+		_0024gQB("GamePlayerCompShilipoGameBase::ResetShilipoGameData dbGameInfoId={0} currGameInfoId={1}", num2, num);
+		_0024Cpb._0024VGE(num);
+		_0024Cpb._0024RGE(1);
+		_0024Cpb._0024SGE(0);
+		_0024Cpb._0024UGE(0);
+		_0024Cpb._0024TGE(0);
+		m_compMissionBase._0024Whe(MissionType.MissionType_ShilipoGame);
 		if (num <= 0)
 		{
 			return;
 		}
 		foreach (int mission in ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(num).MissionList)
 		{
-			m_compMissionBase._0024cSD(mission, out var _, out var _);
+			m_compMissionBase._0024TXD(mission, out var _, out var _);
 		}
 	}
 
-	private void _0024bFc(ILBOperationalActivityBase _1)
+	private void _0024Aic(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
 		{
-			_0024AFc();
+			_0024aic();
 		}
 	}
 
-	private void _0024BFc(ILBOperationalActivityBase _1)
+	private void _0024bic(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_ShilipoGame)
 		{
-			_0024AFc();
+			_0024aic();
 		}
 	}
 }

@@ -48,11 +48,11 @@ public class StoreGiftUtility
 			}
 			ConfigDataGiftStoreItemInfo value = item.Value;
 			bool flag = value.GiftType == GiftType.GiftType_Item || value.GiftType == GiftType.GiftType_BackFlow || value.GiftType == GiftType.GiftType_Collection;
-			if (!((value.StoreId == _1) & flag) || !GameStaticVar.gamePlayer._0024GSd(value) || !GameDoPay.CheckGoods(value.CommodityID))
+			if (!((value.StoreId == _1) & flag) || !GameStaticVar.gamePlayer._0024lxd(value) || !GameDoPay.CheckGoods(value.CommodityID))
 			{
 				continue;
 			}
-			GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024TTD(value.ID);
+			GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024lzD(value.ID);
 			if (StoreGiftPanel.IsValidGiftGood(value, giftStoreItem, currServerTime, value.StoreId == StoreId.StoreId_NewPlayerLimitGift))
 			{
 				num++;
@@ -83,12 +83,12 @@ public class StoreGiftUtility
 		{
 			return num;
 		}
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD((int)fixedStoreIdByGift);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)fixedStoreIdByGift);
 		if (fixedStore == null)
 		{
 			return num;
 		}
-		foreach (FixedStoreItem item in fixedStore._0024Hib())
+		foreach (FixedStoreItem item in fixedStore._0024kib())
 		{
 			if ((_1 == null || IsItemContainFilterItem(item.Cfg.ItemId, _1)) && StoreGoldPanel.IsShouldShow(item))
 			{
@@ -101,22 +101,22 @@ public class StoreGiftUtility
 						StoreItem = null,
 						ItemGold = new GoldWareItemData
 						{
-							currencyType = item._0024KHb(),
-							info = item._0024kHb(),
-							price = item._0024lHb(currServerTime),
-							storeitemId = item._0024JHb(),
+							currencyType = item._0024nHb(),
+							info = item._0024MHb(),
+							price = item._0024NHb(currServerTime),
+							storeitemId = item._0024mHb(),
 							storeitemIdx = _1.Count,
-							showrefresh = item._0024vHb(),
-							refreshTime = item._0024VHb(),
-							limittimes = item._0024rHb(),
-							maxtimes = item._0024RHb(),
+							showrefresh = item._0024XHb(),
+							refreshTime = item._0024yHb(),
+							limittimes = item._0024THb(),
+							maxtimes = item._0024uHb(),
 							refreshType = item.RefreshType,
 							resetParam = item.ResetParam,
 							lockedType = item.LockType,
-							lockParam1 = item._0024Aib(),
-							lockLevel = item._0024bib(),
-							normalprice = item._0024QHb(),
-							hasdiscount = item._0024nHb(currServerTime),
+							lockParam1 = item._0024dib(),
+							lockLevel = item._0024Dib(),
+							normalprice = item._0024tHb(),
+							hasdiscount = item._0024PHb(currServerTime),
 							itemrandom = null,
 							itemfix = item
 						}

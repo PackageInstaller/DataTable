@@ -56,7 +56,7 @@ public class EnchantmentSetUITask(string _1) : UITask(_1)
 
 	public static void StartUITask(int _1, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow, UIIntent _1 = null)
 	{
-		if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_JewelryPlanSet, out var _))
+		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_JewelryPlanSet, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_JewelryPlanSet);
 			return;
@@ -77,8 +77,8 @@ public class EnchantmentSetUITask(string _1) : UITask(_1)
 	{
 		base.UpdateDataCache();
 		m_charInfo = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_charId);
-		m_allEquipInfo = m_charInfo._0024Bhd();
-		m_jewelryInfoPlans = GameStaticVar.gamePlayer._0024AWD(m_charId);
+		m_allEquipInfo = m_charInfo._0024eLd();
+		m_jewelryInfoPlans = GameStaticVar.gamePlayer._0024sBe(m_charId);
 	}
 
 	protected override bool OnStart(UIIntent _1, Action<bool> _1)
@@ -243,7 +243,7 @@ public class EnchantmentSetUITask(string _1) : UITask(_1)
 				if (flag)
 				{
 					m_charInfo = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, m_charId);
-					m_allEquipInfo = m_charInfo._0024Bhd();
+					m_allEquipInfo = m_charInfo._0024eLd();
 					StartUpdatePipeLine();
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_JewelryPlanApplyNoticeTip4);
 				}
@@ -256,7 +256,7 @@ public class EnchantmentSetUITask(string _1) : UITask(_1)
 			EnchantmentSetApplyReq enchantmentSetApplyReq2 = task as EnchantmentSetApplyReq;
 			if (enchantmentSetApplyReq2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.JewelryPlanAppliedToChar);
+				Singleton<EventManager>.Instance._0024vNb(EventID.JewelryPlanAppliedToChar);
 				StartUpdatePipeLine();
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_JewelryPlanApplyNoticeTip4);
 			}

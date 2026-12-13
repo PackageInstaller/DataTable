@@ -73,16 +73,16 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 		ConfigDataInnerPowerUnitInfo mainLastUnit = CharacterInnerUIUtil.GetMainLastUnit(_1);
 		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(_1, mainLastUnit);
 		int curInnerLevel = CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch);
-		bool num = curInnerLevel >= CharacterInnerUIUtil.GetInnerLevel(_1, mainLastUnit) && staticActor._0024fbC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
+		bool num = curInnerLevel >= CharacterInnerUIUtil.GetInnerLevel(_1, mainLastUnit) && staticActor._0024bFC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
 		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024PHD(_1, out _2);
+		bool flag = projectUPlayerContext.GamePlayer._0024FnD(_1, out _2);
 		if (!num)
 		{
 			m_stateCtrl.SetToUIStateExtra("Locked");
 			m_lockGroupTxt.SetActiveSafely(_1: true);
 			m_lockGroup.SetActiveSafely(_1: false);
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_lockGroupTxt, 2);
-			m_lockGroupTxt.transform.GetChild(0).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForHeroLv(configDataInnerForceCharacterInfo.NeedCharLevel, staticActor._0024fbC());
+			m_lockGroupTxt.transform.GetChild(0).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForHeroLv(configDataInnerForceCharacterInfo.NeedCharLevel, staticActor._0024bFC());
 			m_lockGroupTxt.transform.GetChild(1).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(_1, innerPowerBranch), CharacterInnerUIUtil.GetInnerLevel(_1, mainLastUnit), curInnerLevel);
 			return;
 		}
@@ -96,7 +96,7 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 			return;
 		}
 		m_stateCtrl.SetToUIStateExtra("Normal");
-		ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = staticActor._0024fHd();
+		ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = staticActor._0024Hmd();
 		UpdateMaterials(_1, (configDataInnerForceRefinedTemplateStageInfo != null) ? configDataInnerForceRefinedTemplateStageInfo.Materials : EnumerableEmptyRefs.EmptyItemInfos);
 		m_redMark.SetActiveSafely(flag);
 		m_confirmButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Normal" : "Grey");
@@ -119,7 +119,7 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 		bool flag = CharacterInnerUIUtil.HaveLearnedInnerSkill(_1, _1);
 		bool flag2 = CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill1);
 		bool flag3 = CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill2);
-		bool flag4 = projectUPlayerContext.GamePlayer._0024sHD(_1, _1, out _2);
+		bool flag4 = projectUPlayerContext.GamePlayer._0024inD(_1, _1, out _2);
 		if (_1 == _1)
 		{
 			if (flag)
@@ -160,7 +160,7 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 		}
 		else if (_1 == configDataInnerForceArcaneSkillInfo.Skill1)
 		{
-			bool flag5 = staticActor._0024gHd(_1, out _2);
+			bool flag5 = staticActor._0024Imd(_1, out _2);
 			if (flag2)
 			{
 				m_stateCtrl.SetToUIStateExtra("Done");
@@ -187,7 +187,7 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 		}
 		else if (_1 == configDataInnerForceArcaneSkillInfo.Skill2)
 		{
-			bool flag6 = staticActor._0024gHd(_1, out _2);
+			bool flag6 = staticActor._0024Imd(_1, out _2);
 			if (flag3)
 			{
 				m_stateCtrl.SetToUIStateExtra("Done");
@@ -222,7 +222,7 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 	{
 		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(_1, _1);
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
 		if (staticActor == null || characterInnerForceInfo == null || configDataInnerForceArcaneSkillInfo == null)
 		{
 			return 0;

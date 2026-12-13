@@ -13,7 +13,7 @@ public class FlopGameGridDoorItemUIController : FlopGameGridItemUIBaseController
 	{
 		Pos = m_gridInfo.Pos;
 		_ = m_gridInfo.GridState;
-		if (!GameStaticVar.gamePlayer._0024kWD(m_gridInfo.Pos, m_gridInfo.EventId, 0, out var _))
+		if (!GameStaticVar.gamePlayer._0024Bce(m_gridInfo.Pos, m_gridInfo.EventId, 0, out var _))
 		{
 			m_panelState.SetToUIStateExtra("Lock", true);
 		}

@@ -84,7 +84,7 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		}
 	};
 
-	private CelebrityStoryEntryInfo m_entryinfo => GameStaticVar.gamePlayer._0024MGD();
+	private CelebrityStoryEntryInfo m_entryinfo => GameStaticVar.gamePlayer._0024lLD();
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
@@ -125,8 +125,8 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 			m_gameStage = uIIntentCustom.GetStructParam<CelebrifyStoryGameStage>("GameStageKey");
 			m_isContinue = uIIntentCustom.GetStructParam<bool>("IsContinueKey");
 		}
-		m_entryId = GameStaticVar.gamePlayer._0024mGD();
-		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024lGD(m_entryId);
+		m_entryId = GameStaticVar.gamePlayer._0024KLD();
+		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024JLD(m_entryId);
 		list.Sort((ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo2, ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo) =>
 		{
 			int num = configDataCelebrifyStoryOriginInfo.Rarity.CompareTo(configDataCelebrifyStoryOriginInfo2.Rarity);
@@ -138,7 +138,7 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 		}
 		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(m_entryId);
 		m_maxOriginCount = configDataCelebrifyStoryEntryInfo.OriginNumMax;
-		m_sumInitPoints = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024LGD(m_entryId);
+		m_sumInitPoints = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024kLD(m_entryId);
 		m_remainingpoints = m_sumInitPoints;
 	}
 
@@ -315,7 +315,7 @@ public class CelebrifyStoryStartUITask(string _1) : UITask(typeof(CelebrifyStory
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CelebrifyStoryOriginTip.GetString());
 			return;
 		}
-		GameStaticVar.gamePlayer._0024JGD(m_entryId, m_originsIdList.ToList(), m_props, out var );
+		GameStaticVar.gamePlayer._0024iLD(m_entryId, m_originsIdList.ToList(), m_props, out var );
 		if ( != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo();

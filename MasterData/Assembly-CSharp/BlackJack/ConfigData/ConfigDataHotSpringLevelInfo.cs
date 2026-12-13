@@ -179,7 +179,7 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockConditionDescStrKey
@@ -194,7 +194,7 @@ public sealed class ConfigDataHotSpringLevelInfo : IMessage<ConfigDataHotSpringL
 		}
 	}
 
-	public string UnlockConditionDesc => ConfigDataUtils._0024kGb(UnlockConditionDescStrKey);
+	public string UnlockConditionDesc => ConfigDataUtils._0024MGb(UnlockConditionDescStrKey);
 
 	public void SetNextLevelId(int _1)
 	{

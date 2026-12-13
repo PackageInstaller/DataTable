@@ -148,14 +148,14 @@ public class MLSceneActionPlayer
 			int num2 = _1.Param1.get_Item(0);
 			if (num2 < 0)
 			{
-				num = mTask.mMoveSetting.mMoveCharacter.AniPlayer._0024GNb(_1.Param2.get_Item(0));
+				num = mTask.mMoveSetting.mMoveCharacter.AniPlayer._0024kNb(_1.Param2.get_Item(0));
 			}
 			else
 			{
 				MLCharacter nodeCharacter = mTask.GetNodeCharacter(num2);
 				if (nodeCharacter != null)
 				{
-					num = nodeCharacter.AniPlayer._0024GNb(_1.Param2.get_Item(0));
+					num = nodeCharacter.AniPlayer._0024kNb(_1.Param2.get_Item(0));
 				}
 			}
 			if (num > 0f)

@@ -181,13 +181,13 @@ public class CommonReinforceSkillDescUIController : UIControllerBase
 	{
 		m_charIcon.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(m_charId, m_skinId));
 		ActorSignCareerCtrl.SetInfo(m_charId, m_propertyDummy.transform);
-		int num = ReinforceHelper._0024Hvb(m_charId, m_skillId);
+		int num = ReinforceHelper._0024mvb(m_charId, m_skillId);
 		num = ((m_star > num) ? m_star : num);
 		m_star5.SetActiveSafely(num > 4);
 		m_star6.SetActiveSafely(num > 5);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId);
 		m_nameText.SetTextSafely(configDataCharacterInfo.Name);
-		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024jvb(configDataCharacterInfo.ActorSign, 2));
+		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 2));
 	}
 
 	private void ShowEquipOrRemoveBtn(bool _1, bool _1)

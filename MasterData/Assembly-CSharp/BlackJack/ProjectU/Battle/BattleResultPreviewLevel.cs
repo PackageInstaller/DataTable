@@ -14,13 +14,13 @@ public class BattleResultPreviewLevel : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_cardPoolId = GameStaticVar.gamePlayer._0024Gfd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024Gfd(1);
+		m_cardPoolId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
 	}
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024vWD(m_levelId);
+		return GameStaticVar.gamePlayer._0024Mce(m_levelId);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

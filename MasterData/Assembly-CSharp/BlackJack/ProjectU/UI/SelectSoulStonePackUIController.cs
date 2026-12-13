@@ -213,7 +213,7 @@ public class SelectSoulStonePackUIController : UIControllerBase
 			}
 			else
 			{
-				MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulSetTip5), OnSelectSoulStonePackPackConfirm, null);
+				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip5), OnSelectSoulStonePackPackConfirm, null);
 			}
 		}
 		else
@@ -233,7 +233,7 @@ public class SelectSoulStonePackUIController : UIControllerBase
 			}
 			return;
 		}
-		EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
+		EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
 		if (equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			SoulStonePlanEquipNetTask soulStonePlanEquipNetTask = new SoulStonePlanEquipNetTask(soulStonePackViewInfo.m_soulStonePackInsId, m_charId);
@@ -258,7 +258,7 @@ public class SelectSoulStonePackUIController : UIControllerBase
 			{
 				foreach (int effectCharId in equipSeparatorSoulPlanApplyReqNetTask.m_effectCharIds)
 				{
-					Singleton<EventManager>.Instance._0024sNb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
+					Singleton<EventManager>.Instance._0024VNb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
 				}
 				if (EventOnSelectSoulStonePackConfirm != null)
 				{

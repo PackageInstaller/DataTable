@@ -12,25 +12,25 @@ public abstract class SouShenSimpleCardInfo
 		m_cardConf = _1;
 	}
 
-	public SouShenCardType _0024Cmb()
+	public SouShenCardType _0024gmb()
 	{
 		return m_cardConf.CardType;
 	}
 
-	public int _0024dmb()
+	public int _0024Gmb()
 	{
 		return m_cardConf.ID;
 	}
 
-	public virtual int _0024wdd()
+	public virtual int _0024yHd()
 	{
-		return (int)Math.Floor((double)_0024Dmb() / 100.0);
+		return (int)Math.Floor((double)_0024hmb() / 100.0);
 	}
 
-	protected int _0024Dmb()
+	protected int _0024hmb()
 	{
 		return m_cardConf.InitCost;
 	}
 
-	public abstract int _0024Wdd();
+	public abstract int _0024YHd();
 }

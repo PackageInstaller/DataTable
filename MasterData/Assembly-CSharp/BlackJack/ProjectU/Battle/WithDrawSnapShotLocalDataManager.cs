@@ -27,7 +27,7 @@ public class WithDrawSnapShotLocalDataManager : MonoSingleton<WithDrawSnapShotLo
 
 	protected override void Init()
 	{
-		CurrentBattleSaveDir = string.Format("{0}{1}{2}/", Application.persistentDataPath, "/Config/WithdrawSnapShot/", GameStaticVar.gamePlayer._0024PeD());
+		CurrentBattleSaveDir = string.Format("{0}{1}{2}/", Application.persistentDataPath, "/Config/WithdrawSnapShot/", GameStaticVar.gamePlayer._0024ojD());
 		m_currentTurnSaved = false;
 	}
 
@@ -141,33 +141,33 @@ public class WithDrawSnapShotLocalDataManager : MonoSingleton<WithDrawSnapShotLo
 	{
 		WithDrawSnapShotTurnData withDrawSnapShotTurnData = (_1.TurnData = new WithDrawSnapShotTurnData());
 		withDrawSnapShotTurnData.PlayerDeadActors = new List<WithDrawSnapShotActorData>();
-		foreach (BattleActorChar item in BattleStaticVar.mainBattle._0024vZC())
+		foreach (BattleActorChar item in BattleStaticVar.mainBattle._0024xed())
 		{
-			BattleTeamType battleTeamType = item._0024kbC();
-			if (battleTeamType != BattleTeamType.TeamB && battleTeamType != BattleTeamType.TeamBNpc && battleTeamType != BattleTeamType.TeamC && battleTeamType != BattleTeamType.TeamCNpc && item._0024OaC() && item.Master == null)
+			BattleTeamType battleTeamType = item._0024gFC();
+			if (battleTeamType != BattleTeamType.TeamB && battleTeamType != BattleTeamType.TeamBNpc && battleTeamType != BattleTeamType.TeamC && battleTeamType != BattleTeamType.TeamCNpc && item._0024kEC() && item.Master == null)
 			{
 				withDrawSnapShotTurnData.PlayerDeadActors.Add(new WithDrawSnapShotActorData
 				{
 					IsBoss = false,
-					CharacterShowConfigId = item._0024ReC(),
-					CharacterId = item._0024QeC()
+					CharacterShowConfigId = item._0024NIC(),
+					CharacterId = item._0024MIC()
 				});
 			}
 		}
 		withDrawSnapShotTurnData.TurnIndex = _1;
 		withDrawSnapShotTurnData.AliveEnemies = new List<WithDrawSnapShotActorData>();
-		foreach (BattleActorChar item2 in BattleStaticVar.mainBattle._0024NqC())
+		foreach (BattleActorChar item2 in BattleStaticVar.mainBattle._0024qUC())
 		{
 			m_tempPassiveSkills.Clear();
 			m_tempPositiveSkills.Clear();
 			m_tempPassiveSkillCDs.Clear();
 			m_tempPositiveSkillCDs.Clear();
-			BattleTeamType battleTeamType2 = item2._0024kbC();
-			if ((battleTeamType2 != BattleTeamType.TeamB && battleTeamType2 != BattleTeamType.TeamBNpc && battleTeamType2 != BattleTeamType.TeamC && battleTeamType2 != BattleTeamType.TeamCNpc) || !item2._0024OaC() || item2._0024QbC())
+			BattleTeamType battleTeamType2 = item2._0024gFC();
+			if ((battleTeamType2 != BattleTeamType.TeamB && battleTeamType2 != BattleTeamType.TeamBNpc && battleTeamType2 != BattleTeamType.TeamC && battleTeamType2 != BattleTeamType.TeamCNpc) || !item2._0024kEC() || item2._0024MFC())
 			{
 				continue;
 			}
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(item2._0024EbC());
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(item2._0024AFC());
 			if (actor == null)
 			{
 				continue;
@@ -183,17 +183,17 @@ public class WithDrawSnapShotLocalDataManager : MonoSingleton<WithDrawSnapShotLo
 				m_tempPassiveSkillCDs.Add(passiveSkill.SkillCd);
 			}
 			int talentCD = 0;
-			ActorPassiveSkill actorPassiveSkill = actor.BattleActor._0024JeC();
+			ActorPassiveSkill actorPassiveSkill = actor.BattleActor._0024fIC();
 			if (actorPassiveSkill != null)
 			{
-				talentCD = actorPassiveSkill._0024BoC();
+				talentCD = actorPassiveSkill._0024YsC();
 			}
 			withDrawSnapShotTurnData.AliveEnemies.Add(new WithDrawSnapShotActorData
 			{
 				IsBoss = item2._0024Hi(),
-				CharacterShowConfigId = item2._0024ReC(),
-				CharacterId = item2._0024QeC(),
-				MaxHp = item2._0024dBC(),
+				CharacterShowConfigId = item2._0024NIC(),
+				CharacterId = item2._0024MIC(),
+				MaxHp = item2._0024zFC(),
 				CurrentHp = item2.GetCurrHp(),
 				PositiveSkillIdList = m_tempPositiveSkills.ToList(),
 				PositiveSkillCDList = m_tempPositiveSkillCDs.ToList(),

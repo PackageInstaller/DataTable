@@ -7,54 +7,54 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterFastUpgradeInfo
 {
 	[CompilerGenerated]
-	private int _0024TcA;
+	private int _0024WcA;
 
 	[CompilerGenerated]
-	private int _0024ucA;
+	private int _0024xcA;
 
 	[CompilerGenerated]
-	private int _0024UcA;
+	private int _0024XcA;
 
 	[CompilerGenerated]
-	private int _0024vcA;
+	private int _0024ycA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeLevelUnitInfo _0024VcA;
+	private CharFastUpgradeLevelUnitInfo _0024YcA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeMainInnerUnitInfo _0024wcA;
+	private CharFastUpgradeMainInnerUnitInfo _0024zcA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeWeaponUnitInfo _0024WcA;
+	private CharFastUpgradeWeaponUnitInfo _0024ZcA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeWeaponGradeUnitInfo _0024xcA;
+	private CharFastUpgradeWeaponGradeUnitInfo _0024aCA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeEquipSectionUnitInfo _0024XcA;
+	private CharFastUpgradeEquipSectionUnitInfo _0024ACA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeStargazingUnitInfo _0024ycA;
+	private CharFastUpgradeStargazingUnitInfo _0024bCA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeDivineWeaponUnitInfo _0024YcA;
+	private CharFastUpgradeDivineWeaponUnitInfo _0024BCA;
 
 	[CompilerGenerated]
-	private CharFastUpgradeInnerForceRefineUnitInfo _0024zcA;
+	private CharFastUpgradeInnerForceRefineUnitInfo _0024cCA;
 
-	private List<CharFastUpgradeUnitBaseInfo> _0024ZcA = new List<CharFastUpgradeUnitBaseInfo>();
+	private List<CharFastUpgradeUnitBaseInfo> _0024CCA = new List<CharFastUpgradeUnitBaseInfo>();
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TcA;
+			return _0024WcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TcA = value;
+			_0024WcA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class CharacterFastUpgradeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ucA;
+			return _0024xcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ucA = value;
+			_0024xcA = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class CharacterFastUpgradeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UcA;
+			return _0024XcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UcA = value;
+			_0024XcA = value;
 		}
 	}
 
@@ -91,100 +91,16 @@ public class CharacterFastUpgradeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vcA;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024vcA = value;
-		}
-	}
-
-	public CharFastUpgradeLevelUnitInfo LevelUnitInfo
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024VcA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024VcA = value;
-		}
-	}
-
-	public CharFastUpgradeMainInnerUnitInfo MainInnerUnitInfo
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024wcA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024wcA = value;
-		}
-	}
-
-	public CharFastUpgradeWeaponUnitInfo WeaponUnitInfo
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024WcA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024WcA = value;
-		}
-	}
-
-	public CharFastUpgradeWeaponGradeUnitInfo WeaponGradeUnitInfo
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024xcA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024xcA = value;
-		}
-	}
-
-	public CharFastUpgradeEquipSectionUnitInfo EquipSectionUnitInfo
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024XcA;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024XcA = value;
-		}
-	}
-
-	public CharFastUpgradeStargazingUnitInfo StargazingUnitInfo
-	{
-		[CompilerGenerated]
-		get
-		{
 			return _0024ycA;
 		}
 		[CompilerGenerated]
-		private set
+		set
 		{
 			_0024ycA = value;
 		}
 	}
 
-	public CharFastUpgradeDivineWeaponUnitInfo DivineWeaponUnitInfo
+	public CharFastUpgradeLevelUnitInfo LevelUnitInfo
 	{
 		[CompilerGenerated]
 		get
@@ -198,7 +114,7 @@ public class CharacterFastUpgradeInfo
 		}
 	}
 
-	public CharFastUpgradeInnerForceRefineUnitInfo InnerForceRefineUnitInfo
+	public CharFastUpgradeMainInnerUnitInfo MainInnerUnitInfo
 	{
 		[CompilerGenerated]
 		get
@@ -212,11 +128,95 @@ public class CharacterFastUpgradeInfo
 		}
 	}
 
+	public CharFastUpgradeWeaponUnitInfo WeaponUnitInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ZcA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024ZcA = value;
+		}
+	}
+
+	public CharFastUpgradeWeaponGradeUnitInfo WeaponGradeUnitInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024aCA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024aCA = value;
+		}
+	}
+
+	public CharFastUpgradeEquipSectionUnitInfo EquipSectionUnitInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024ACA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024ACA = value;
+		}
+	}
+
+	public CharFastUpgradeStargazingUnitInfo StargazingUnitInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024bCA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024bCA = value;
+		}
+	}
+
+	public CharFastUpgradeDivineWeaponUnitInfo DivineWeaponUnitInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024BCA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024BCA = value;
+		}
+	}
+
+	public CharFastUpgradeInnerForceRefineUnitInfo InnerForceRefineUnitInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024cCA;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024cCA = value;
+		}
+	}
+
 	public ConfigDataCharacterFastUpgradeInfo CurLevelConf => ConfigDataLoader.Instance.GetConfigDataCharacterFastUpgradeInfo(CurLevel);
 
 	public ConfigDataCharacterFastUpgradeInfo TargetLevelConf => ConfigDataLoader.Instance.GetConfigDataCharacterFastUpgradeInfo(TargetLevel);
 
-	public static CharacterFastUpgradeInfo _0024Egb(int _1, int _1, int _1, int _1)
+	public static CharacterFastUpgradeInfo _0024hgb(int _1, int _1, int _1, int _1)
 	{
 		CharacterFastUpgradeInfo characterFastUpgradeInfo = new CharacterFastUpgradeInfo
 		{
@@ -226,29 +226,29 @@ public class CharacterFastUpgradeInfo
 			TargetLevel = _1
 		};
 		characterFastUpgradeInfo.LevelUnitInfo = new CharFastUpgradeLevelUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.LevelUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.LevelUnitInfo);
 		characterFastUpgradeInfo.MainInnerUnitInfo = new CharFastUpgradeMainInnerUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.MainInnerUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.MainInnerUnitInfo);
 		characterFastUpgradeInfo.WeaponUnitInfo = new CharFastUpgradeWeaponUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.WeaponUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.WeaponUnitInfo);
 		characterFastUpgradeInfo.WeaponGradeUnitInfo = new CharFastUpgradeWeaponGradeUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.WeaponGradeUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.WeaponGradeUnitInfo);
 		characterFastUpgradeInfo.EquipSectionUnitInfo = new CharFastUpgradeEquipSectionUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.EquipSectionUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.EquipSectionUnitInfo);
 		characterFastUpgradeInfo.StargazingUnitInfo = new CharFastUpgradeStargazingUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.StargazingUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.StargazingUnitInfo);
 		characterFastUpgradeInfo.DivineWeaponUnitInfo = new CharFastUpgradeDivineWeaponUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.DivineWeaponUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.DivineWeaponUnitInfo);
 		characterFastUpgradeInfo.InnerForceRefineUnitInfo = new CharFastUpgradeInnerForceRefineUnitInfo(characterFastUpgradeInfo);
-		characterFastUpgradeInfo._0024ZcA.Add(characterFastUpgradeInfo.InnerForceRefineUnitInfo);
+		characterFastUpgradeInfo._0024CCA.Add(characterFastUpgradeInfo.InnerForceRefineUnitInfo);
 		return characterFastUpgradeInfo;
 	}
 
-	public bool _0024fgb()
+	public bool _0024Hgb()
 	{
-		foreach (CharFastUpgradeUnitBaseInfo item in _0024ZcA)
+		foreach (CharFastUpgradeUnitBaseInfo item in _0024CCA)
 		{
-			if (item._0024OCd())
+			if (item._0024Qhd())
 			{
 				return true;
 			}
@@ -256,10 +256,10 @@ public class CharacterFastUpgradeInfo
 		return false;
 	}
 
-	public Dictionary<int, int> _0024Fgb()
+	public Dictionary<int, int> _0024igb()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (CharFastUpgradeUnitBaseInfo item in _0024ZcA)
+		foreach (CharFastUpgradeUnitBaseInfo item in _0024CCA)
 		{
 			foreach (KeyValuePair<int, int> needNormalMat in item.NeedNormalMats)
 			{

@@ -285,6 +285,6 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 
 	private void OnBubbleClick()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
+		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
 	}
 }

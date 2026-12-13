@@ -79,13 +79,13 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 			m_mainCtrl.SetButtonClickListener("m_befallButton", OnJiangShiCb);
 			m_mainCtrl.SetButtonClickListener("m_crystalButton", OnCryStalCb);
 		}
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
 	}
 
 	private void OnHuanShouChg(int _1)
@@ -136,8 +136,8 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HuanShouTip6);
 			return;
 		}
-		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024WXD();
-		List<SBSectHuanShouPrefabInstance> list2 = ((list != null) ? list.FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024ege() > 0) : new List<SBSectHuanShouPrefabInstance>());
+		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024Ude();
+		List<SBSectHuanShouPrefabInstance> list2 = ((list != null) ? list.FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024qme() > 0) : new List<SBSectHuanShouPrefabInstance>());
 		if (SBSectHomeUIUtil.IsInReward() && list2.Count == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HuanShouTip12);

@@ -89,11 +89,11 @@ public class StoreUIBuyCtrl : UIControllerBase
 	public void ShowStoreItem(FixedStoreItem _1)
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
-		m_storeItemId = _1._0024JHb();
-		mItemInfo = _1._0024kHb();
-		DateTime dateTime = PlayerContext.GamePlayer._0024Jpd();
-		m_valueTxt.text = _1._0024lHb(dateTime).ToString();
-		string text = BagItemHelper._0024lKB(ItemType.ItemType_Currency, (int)_1._0024KHb());
+		m_storeItemId = _1._0024mHb();
+		mItemInfo = _1._0024MHb();
+		DateTime dateTime = PlayerContext.GamePlayer._0024NTd();
+		m_valueTxt.text = _1._0024NHb(dateTime).ToString();
+		string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024nHb());
 		if (!string.IsNullOrEmpty(text))
 		{
 			m_currencyicon.sprite = AssetUtility.GetSprite(text);
@@ -110,10 +110,10 @@ public class StoreUIBuyCtrl : UIControllerBase
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_storeItemId = _1;
-		mItemInfo = _1._0024Ukb();
-		PlayerContext.GamePlayer._0024Jpd();
-		m_valueTxt.text = _1._0024ukb().ToString();
-		string text = BagItemHelper._0024lKB(ItemType.ItemType_Currency, (int)_1._0024Tkb());
+		mItemInfo = _1._0024ykb();
+		PlayerContext.GamePlayer._0024NTd();
+		m_valueTxt.text = _1._0024Xkb().ToString();
+		string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024xkb());
 		if (!string.IsNullOrEmpty(text))
 		{
 			m_currencyicon.sprite = AssetUtility.GetSprite(text);

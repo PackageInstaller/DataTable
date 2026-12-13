@@ -141,48 +141,48 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 
 	protected readonly Dictionary<BattleActorBase, BattleGrid> m_preActionActorGrids = new Dictionary<BattleActorBase, BattleGrid>();
 
-	public override bool _0024Fzc()
+	public override bool _0024BDC()
 	{
-		if (!base._0024Fzc())
+		if (!base._0024BDC())
 		{
 			return false;
 		}
-		m_compBasicCtx = (BattleCompBasicCtx)m_owner._0024nyC();
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_compBasicCtx._0024hzc();
-		m_mapConfInfo = _0024xh(configDataBattleSceneInfo.BattleMapId);
+		m_compBasicCtx = (BattleCompBasicCtx)m_owner._0024pCd();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_compBasicCtx._0024dDC();
+		m_mapConfInfo = _0024Xh(configDataBattleSceneInfo.BattleMapId);
 		m_maxX = m_mapConfInfo.Width;
 		m_maxY = m_mapConfInfo.Height;
 		m_grids = new BattleGrid[m_maxY, m_maxX];
 		m_gridList = new List<BattleGrid>(m_maxX * m_maxY);
 		foreach (BattleGridInfo grid in m_mapConfInfo.Grids)
 		{
-			BattleGrid battleGrid = new BattleGrid(grid, _0024yh(grid.Y, grid.X));
+			BattleGrid battleGrid = new BattleGrid(grid, _0024Yh(grid.Y, grid.X));
 			m_grids[grid.Y, grid.X] = battleGrid;
 			m_gridList.Add(battleGrid);
 		}
 		m_flagPveWarFog = configDataBattleSceneInfo.HasPveWarFog;
-		_0024oZc((configDataBattleSceneInfo.PveWarFogConfig.Count <= 0) ? 1 : configDataBattleSceneInfo.PveWarFogConfig.get_Item(0));
+		_0024JeC((configDataBattleSceneInfo.PveWarFogConfig.Count <= 0) ? 1 : configDataBattleSceneInfo.PveWarFogConfig.get_Item(0));
 		BattleGridInfo battleGridInfo = new BattleGridInfo
 		{
 			X = _0024pF.X,
 			Y = _0024pF.Y,
 			GridType = GridType.GridType_Invalid
 		};
-		m_specialGrid = new BattleGrid(battleGridInfo, _0024yh(battleGridInfo.Y, battleGridInfo.X));
+		m_specialGrid = new BattleGrid(battleGridInfo, _0024Yh(battleGridInfo.Y, battleGridInfo.X));
 		return true;
 	}
 
-	public void _0024DZc()
+	public void _0024zDC()
 	{
 		m_fightStated = true;
 	}
 
-	public int _0024eZc()
+	public int _0024ZDC()
 	{
 		return m_mapDataVersion;
 	}
 
-	public BattleGrid _0024EZc(int _1, int _1)
+	public BattleGrid _0024aeC(int _1, int _1)
 	{
 		if (_1 == _0024pF.X && _1 == _0024pF.Y)
 		{
@@ -195,14 +195,14 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return m_grids[_1, _1];
 	}
 
-	public BattleGrid _0024fZc(Grid2D _1)
+	public BattleGrid _0024AeC(Grid2D _1)
 	{
-		return _0024EZc(_1.m_x, _1.m_y);
+		return _0024aeC(_1.m_x, _1.m_y);
 	}
 
-	public IEnumerable<BattleGrid> _0024FZc(Grid2D _1, int _1)
+	public IEnumerable<BattleGrid> _0024beC(Grid2D _1, int _1)
 	{
-		if (_0024fZc(_1) == null || _1 < 1)
+		if (_0024AeC(_1) == null || _1 < 1)
 		{
 			return new List<BattleGrid>();
 		}
@@ -213,7 +213,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 			new Grid2D(1, 0),
 			new Grid2D(-1, 0)
 		};
-		List<BattleGrid> list = new List<BattleGrid> { _0024fZc(_1) };
+		List<BattleGrid> list = new List<BattleGrid> { _0024AeC(_1) };
 		int num = 0;
 		int count = list.Count;
 		for (int i = 0; i < _1; i++)
@@ -223,7 +223,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 				Grid2D[] array2 = array;
 				foreach (Grid2D grid2D in array2)
 				{
-					BattleGrid battleGrid = _0024fZc(Grid2D._0024Cfb(list.get_Item(j)._0024dH(), grid2D));
+					BattleGrid battleGrid = _0024AeC(Grid2D._0024efb(list.get_Item(j)._0024DH(), grid2D));
 					if (battleGrid != null && !list.Contains(battleGrid))
 					{
 						list.Add(battleGrid);
@@ -237,10 +237,10 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return list;
 	}
 
-	public IEnumerable<BattleGrid> _0024gZc(Grid2D _1, Grid2D _1)
+	public IEnumerable<BattleGrid> _0024BeC(Grid2D _1, Grid2D _1)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		if (!Grid2D._0024Afb(_1, _1) || Grid2D._0024ZEb(_1, _1))
+		if (!Grid2D._0024cfb(_1, _1) || Grid2D._0024bfb(_1, _1))
 		{
 			return list;
 		}
@@ -250,7 +250,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 			{
 				foreach (BattleGrid grid in m_gridList)
 				{
-					if (grid._0024dH().m_x == _1.m_x && grid._0024dH().m_y > _1.m_y)
+					if (grid._0024DH().m_x == _1.m_x && grid._0024DH().m_y > _1.m_y)
 					{
 						list.Add(grid);
 					}
@@ -260,7 +260,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 			{
 				foreach (BattleGrid grid2 in m_gridList)
 				{
-					if (grid2._0024dH().m_x == _1.m_x && grid2._0024dH().m_y < _1.m_y)
+					if (grid2._0024DH().m_x == _1.m_x && grid2._0024DH().m_y < _1.m_y)
 					{
 						list.Add(grid2);
 					}
@@ -273,7 +273,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 			{
 				foreach (BattleGrid grid3 in m_gridList)
 				{
-					if (grid3._0024dH().m_y == _1.m_y && grid3._0024dH().m_x > _1.m_x)
+					if (grid3._0024DH().m_y == _1.m_y && grid3._0024DH().m_x > _1.m_x)
 					{
 						list.Add(grid3);
 					}
@@ -283,7 +283,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 			{
 				foreach (BattleGrid grid4 in m_gridList)
 				{
-					if (grid4._0024dH().m_y == _1.m_y && grid4._0024dH().m_x < _1.m_x)
+					if (grid4._0024DH().m_y == _1.m_y && grid4._0024DH().m_x < _1.m_x)
 					{
 						list.Add(grid4);
 					}
@@ -293,17 +293,17 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return list;
 	}
 
-	public BattleGrid[,] _0024GZc()
+	public BattleGrid[,] _0024ceC()
 	{
 		return m_grids;
 	}
 
-	public IEnumerable<BattleGrid> _0024hZc()
+	public IEnumerable<BattleGrid> _0024CeC()
 	{
 		return m_gridList;
 	}
 
-	public IEnumerable<BattleGrid> _0024HZc(int _1)
+	public IEnumerable<BattleGrid> _0024deC(int _1)
 	{
 		if (m_zoenId2Grids.ContainsKey(_1))
 		{
@@ -315,7 +315,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 			List<BattleGrid> list = new List<BattleGrid>();
 			foreach (GridPosition location in configDataBattleMapZoneInfo.Locations)
 			{
-				BattleGrid battleGrid = _0024EZc(location.X, location.Y);
+				BattleGrid battleGrid = _0024aeC(location.X, location.Y);
 				if (battleGrid != null)
 				{
 					list.Add(battleGrid);
@@ -327,11 +327,11 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return new BattleGrid[0];
 	}
 
-	public Dijkstra _0024iZc()
+	public Dijkstra _0024DeC()
 	{
 		if (m_dijkstra == null)
 		{
-			_0024Yh();
+			_0024zh();
 			m_dijkstra = new Dijkstra();
 			List<DJNode> list = new List<DJNode>();
 			list.AddRange(m_grids.Cast<DJNode>().ToList().FindAll((DJNode dJNode) => dJNode != null));
@@ -340,7 +340,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return m_dijkstra;
 	}
 
-	public void _0024IZc(Action<BattleGrid> _1)
+	public void _0024eeC(Action<BattleGrid> _1)
 	{
 		BattleGrid[,] grids = m_grids;
 		foreach (BattleGrid obj in grids)
@@ -349,179 +349,179 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 	}
 
-	public bool _0024jZc(BattleActorBase _1, Grid2D _1, BattleDir _1)
+	public bool _0024EeC(BattleActorBase _1, Grid2D _1, BattleDir _1)
 	{
-		BattleGrid battleGrid = _0024EZc(_1.m_x, _1.m_y);
+		BattleGrid battleGrid = _0024aeC(_1.m_x, _1.m_y);
 		if (battleGrid == null)
 		{
-			DebugUtility._0024Pdb("Grid is null X:{0}, Y:{1}", _1.m_x, _1.m_y);
+			DebugUtility._0024rdb("Grid is null X:{0}, Y:{1}", _1.m_x, _1.m_y);
 			return false;
 		}
 		BattleActorChar battleActorChar = (BattleActorChar)_1;
-		switch (_1._0024ebC())
+		switch (_1._0024aFC())
 		{
 		case BattleActorType.Player:
 		case BattleActorType.Npc:
 		case BattleActorType.HuanShou:
-			if (!battleGrid._0024fH(battleActorChar))
+			if (!battleGrid._0024FH(battleActorChar))
 			{
-				DebugUtility._0024Pdb("Actor actorId {0} cant stay on grid X:{1}, Y:{2}", _1._0024EbC(), _1.m_x, _1.m_y);
+				DebugUtility._0024rdb("Actor actorId {0} cant stay on grid X:{1}, Y:{2}", _1._0024AFC(), _1.m_x, _1.m_y);
 				return false;
 			}
-			_0024uh(battleGrid, battleActorChar, _1);
+			_0024Uh(battleGrid, battleActorChar, _1);
 			break;
 		case BattleActorType.Facilitie:
 		case BattleActorType.FaBao:
-			_0024uh(battleGrid, battleActorChar, _1);
+			_0024Uh(battleGrid, battleActorChar, _1);
 			break;
 		default:
 			throw new ArgumentOutOfRangeException();
 		}
-		_0024wh();
+		_0024Wh();
 		return true;
 	}
 
-	private void _0024uh(BattleGrid _1, BattleActorChar _1, BattleDir _1)
+	private void _0024Uh(BattleGrid _1, BattleActorChar _1, BattleDir _1)
 	{
-		_1._0024gH(_1, _1);
-		if (_1._0024LI() && _1._0024PeC())
-		{
-			_0024vh(_1);
-		}
-	}
-
-	private void _0024Uh(BattleGrid _1, BattleActorChar _1)
-	{
-		_1._0024GH(_1);
-		if (_1._0024LI() && _1._0024PeC())
+		_1._0024GH(_1, _1);
+		if (_1._0024LI() && _1._0024lIC())
 		{
 			_0024Vh(_1);
 		}
 	}
 
-	private void _0024vh(BattleGrid _1)
+	private void _0024vh(BattleGrid _1, BattleActorChar _1)
 	{
-		_1._0024KH();
+		_1._0024hH(_1);
+		if (_1._0024LI() && _1._0024lIC())
+		{
+			_0024wh(_1);
+		}
+	}
+
+	private void _0024Vh(BattleGrid _1)
+	{
+		_1._0024lH();
 		for (int i = -1; i <= 1; i++)
 		{
 			for (int j = -1; j <= 1; j++)
 			{
 				if (i != 0 || j != 0)
 				{
-					_0024EZc(_1._0024dH().m_x + i, _1._0024dH().m_y + j)?._0024mH(_1);
+					_0024aeC(_1._0024DH().m_x + i, _1._0024DH().m_y + j)?._0024MH(_1);
 				}
 			}
 		}
 	}
 
-	private void _0024Vh(BattleGrid _1)
+	private void _0024wh(BattleGrid _1)
 	{
-		foreach (BattleGrid item in _1._0024lH())
+		foreach (BattleGrid item in _1._0024LH())
 		{
-			item._0024MH();
+			item._0024nH();
 		}
-		_1._0024MH();
+		_1._0024nH();
 	}
 
-	public void _0024JZc(BattleActorBase _1)
+	public void _0024feC(BattleActorBase _1)
 	{
-		BattleGrid battleGrid = _0024fZc(_1._0024pbC());
+		BattleGrid battleGrid = _0024AeC(_1._0024lFC());
 		if (battleGrid != null)
 		{
 			BattleActorChar battleActorChar = (BattleActorChar)_1;
-			_0024Uh(battleGrid, battleActorChar);
+			_0024vh(battleGrid, battleActorChar);
 			if (battleActorChar._0024LI())
 			{
-				_0024Vh(battleGrid);
+				_0024wh(battleGrid);
 			}
-			_1._0024qaC(battleGrid);
-			_0024wh();
+			_1._0024LEC(battleGrid);
+			_0024Wh();
 		}
 	}
 
-	public void _0024kZc(BattleActorBase _1)
+	public void _0024FeC(BattleActorBase _1)
 	{
-		_1._0024obC(_0024pF);
-		_1._0024ZbC(m_specialGrid);
+		_1._0024kFC(_0024pF);
+		_1._0024VFC(m_specialGrid);
 	}
 
-	public void _0024KZc(BattleActorBase _1, IEnumerable<BattleGrid> _1)
+	public void _0024geC(BattleActorBase _1, IEnumerable<BattleGrid> _1)
 	{
 		if (_1.Count() > 1)
 		{
-			_1.First()._0024GH(_1);
-			_1.Last()._0024gH(_1, BattleDir.BattleDir_Right);
+			_1.First()._0024hH(_1);
+			_1.Last()._0024GH(_1, BattleDir.BattleDir_Right);
 		}
 	}
 
-	public void _0024lZc(BattleActorChar _1, Grid2D _1)
+	public void _0024GeC(BattleActorChar _1, Grid2D _1)
 	{
-		BattleGrid battleGrid = _0024fZc(_1._0024pbC());
-		battleGrid._0024GH(_1);
-		BattleGrid battleGrid2 = _0024fZc(_1);
-		battleGrid2._0024gH(_1);
+		BattleGrid battleGrid = _0024AeC(_1._0024lFC());
+		battleGrid._0024hH(_1);
+		BattleGrid battleGrid2 = _0024AeC(_1);
+		battleGrid2._0024GH(_1);
 		if (battleGrid != battleGrid2)
 		{
-			battleGrid2._0024iH(_1, _1: false);
+			battleGrid2._0024IH(_1, _1: false);
 		}
-		_1._0024ybC();
-		_1._0024zbC();
-		_1._0024YbC();
+		_1._0024uFC();
+		_1._0024vFC();
+		_1._0024UFC();
 	}
 
-	public void _0024LZc(BattleActorChar _1, Grid2D _1, BattleDir? _1, bool _1, bool _1 = false)
+	public void _0024heC(BattleActorChar _1, Grid2D _1, BattleDir? _1, bool _1, bool _1 = false)
 	{
-		if (Grid2D._0024ZEb(_1._0024pbC(), _1))
+		if (Grid2D._0024bfb(_1._0024lFC(), _1))
 		{
 			return;
 		}
 		if (!_1.HasValue)
 		{
-			_1 = _1._0024PbC();
+			_1 = _1._0024LFC();
 		}
-		BattleGrid battleGrid = _0024fZc(_1._0024pbC());
+		BattleGrid battleGrid = _0024AeC(_1._0024lFC());
 		if (battleGrid != null)
 		{
-			_0024Uh(battleGrid, _1);
+			_0024vh(battleGrid, _1);
 		}
-		if (Grid2D._0024afb(_1, Grid2D.Null))
+		if (Grid2D._0024Bfb(_1, Grid2D.Null))
 		{
-			BattleGrid battleGrid2 = _0024fZc(_1);
-			_0024uh(battleGrid2, _1, _1.Value);
+			BattleGrid battleGrid2 = _0024AeC(_1);
+			_0024Uh(battleGrid2, _1, _1.Value);
 			if (_1)
 			{
-				battleGrid2._0024iH(_1, _1: false);
+				battleGrid2._0024IH(_1, _1: false);
 			}
 		}
-		_1._0024ybC();
+		_1._0024uFC();
 		if (!_1)
 		{
-			_1._0024zbC();
-			_1._0024YbC();
+			_1._0024vFC();
+			_1._0024UFC();
 		}
 	}
 
-	public void _0024mZc(BattleActorChar _1, BattleGrid _1)
+	public void _0024HeC(BattleActorChar _1, BattleGrid _1)
 	{
-		_1._0024iH(_1, _1: true);
-		_0024wh();
+		_1._0024IH(_1, _1: true);
+		_0024Wh();
 	}
 
-	protected void _0024wh()
+	protected void _0024Wh()
 	{
 		m_mapDataVersion++;
 	}
 
-	protected ConfigDataBattleMapInfo _0024Wh()
+	protected ConfigDataBattleMapInfo _0024xh()
 	{
 		if (m_mapConfInfo == null)
 		{
-			m_mapConfInfo = _0024xh(m_compBasicCtx._0024hzc().BattleMapId);
+			m_mapConfInfo = _0024Xh(m_compBasicCtx._0024dDC().BattleMapId);
 		}
 		return m_mapConfInfo;
 	}
 
-	protected ConfigDataBattleMapInfo _0024xh(int _1)
+	protected ConfigDataBattleMapInfo _0024Xh(int _1)
 	{
 		if (m_mapConfInfo == null || m_mapConfInfo.ID != _1)
 		{
@@ -530,11 +530,11 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return m_mapConfInfo;
 	}
 
-	protected BattleDir _0024Xh(BattleGrid _1, BattleGrid _1)
+	protected BattleDir _0024yh(BattleGrid _1, BattleGrid _1)
 	{
 		BattleDir result = BattleDir.BattleDir_Up;
-		int num = _1._0024dH().m_x - _1._0024dH().m_x;
-		int num2 = _1._0024dH().m_y - _1._0024dH().m_y;
+		int num = _1._0024DH().m_x - _1._0024DH().m_x;
+		int num2 = _1._0024DH().m_y - _1._0024DH().m_y;
 		switch (num)
 		{
 		case 1:
@@ -556,24 +556,24 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return result;
 	}
 
-	protected int _0024yh(int _1, int _1)
+	protected int _0024Yh(int _1, int _1)
 	{
 		return _1 * m_maxX + _1 + 1;
 	}
 
-	protected void _0024Yh()
+	protected void _0024zh()
 	{
 		for (int i = 0; i < m_maxY; i++)
 		{
 			for (int j = 0; j < m_maxX; j++)
 			{
-				BattleGrid battleGrid = _0024EZc(j, i);
+				BattleGrid battleGrid = _0024aeC(j, i);
 				if (battleGrid != null)
 				{
-					BattleGrid battleGrid2 = _0024EZc(j, i - 1);
-					BattleGrid battleGrid3 = _0024EZc(j, i + 1);
-					BattleGrid battleGrid4 = _0024EZc(j - 1, i);
-					BattleGrid battleGrid5 = _0024EZc(j + 1, i);
+					BattleGrid battleGrid2 = _0024aeC(j, i - 1);
+					BattleGrid battleGrid3 = _0024aeC(j, i + 1);
+					BattleGrid battleGrid4 = _0024aeC(j - 1, i);
+					BattleGrid battleGrid5 = _0024aeC(j + 1, i);
 					if (battleGrid2 != null)
 					{
 						battleGrid.AddLink(new BattleGrid.GridLink(battleGrid.m_id, battleGrid2.m_id, BattleDir.BattleDir_Up, battleGrid2));
@@ -595,43 +595,43 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 	}
 
-	public bool _0024zh(Grid2D _1)
+	public bool _0024Zh(Grid2D _1)
 	{
-		return _0024fZc(_1)._0024jH() == null;
+		return _0024AeC(_1)._0024JH() == null;
 	}
 
-	public bool _0024MZc()
+	public bool _0024ieC()
 	{
 		return m_flagPveWarFog;
 	}
 
-	public void _0024nZc(bool _1)
+	public void _0024IeC(bool _1)
 	{
 		m_flagPveWarFog = _1;
 		if (!_1)
 		{
-			m_visualFieldGridList.AddRange(_0024hZc());
+			m_visualFieldGridList.AddRange(_0024CeC());
 		}
 	}
 
-	public BattleFogVisualFieldRuleType _0024NZc()
+	public BattleFogVisualFieldRuleType _0024jeC()
 	{
 		return m_visualFieldRule;
 	}
 
-	public void _0024oZc(int _1)
+	public void _0024JeC(int _1)
 	{
 		m_visualFieldRule = (BattleFogVisualFieldRuleType)_1;
 	}
 
-	public List<BattleGrid> _0024OZc()
+	public List<BattleGrid> _0024keC()
 	{
 		return m_visualFieldGridList;
 	}
 
-	public bool _0024pZc(BattleActorChar _1)
+	public bool _0024KeC(BattleActorChar _1)
 	{
-		if (!_0024MZc())
+		if (!_0024ieC())
 		{
 			return true;
 		}
@@ -639,16 +639,16 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		{
 			return true;
 		}
-		if (_1._0024LfC(m_visualFieldGridList))
+		if (_1._0024iJC(m_visualFieldGridList))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024PZc(BattleGrid _1, int _1, bool _1)
+	public void _0024leC(BattleGrid _1, int _1, bool _1)
 	{
-		if (!_0024MZc() || m_visualFieldRule != BattleFogVisualFieldRuleType.ModifyByBuf)
+		if (!_0024ieC() || m_visualFieldRule != BattleFogVisualFieldRuleType.ModifyByBuf)
 		{
 			return;
 		}
@@ -684,7 +684,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 	}
 
-	public void _0024qZc(BattleGrid _1, int _1)
+	public void _0024LeC(BattleGrid _1, int _1)
 	{
 		bool flag = false;
 		for (int i = 0; i < m_notPveWarFogGridListForTurn.Count; i++)
@@ -706,7 +706,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 	}
 
-	private void _0024Zh(int _1)
+	private void _0024aH(int _1)
 	{
 		bool flag = false;
 		for (int num = m_notPveWarFogGridListForTurn.Count - 1; num >= 0; num--)
@@ -719,24 +719,24 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 		if (flag)
 		{
-			m_owner._0024RyC()._0024XUC(null, null);
+			m_owner._0024TCd()._0024ZzC(null, null);
 		}
 	}
 
-	public void _0024QZc(IEnumerable<BattleActorChar> _1, int _1)
+	public void _0024meC(IEnumerable<BattleActorChar> _1, int _1)
 	{
-		if (!_0024MZc())
+		if (!_0024ieC())
 		{
 			return;
 		}
 		m_visualFieldGridList.Clear();
 		foreach (BattleActorChar item in _1)
 		{
-			if (!item._0024KfC())
+			if (!item._0024hJC())
 			{
 				continue;
 			}
-			foreach (BattleGrid item2 in item._0024lfC())
+			foreach (BattleGrid item2 in item._0024HJC())
 			{
 				if (!m_visualFieldGridList.Contains(item2))
 				{
@@ -767,7 +767,7 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 	}
 
-	public void _0024rZc(int _1, BattleGrid _1)
+	public void _0024MeC(int _1, BattleGrid _1)
 	{
 		switch (_1)
 		{
@@ -783,17 +783,17 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 	}
 
-	public int _0024RZc()
+	public int _0024neC()
 	{
 		return m_extraActionTimesOfEachTurnForEachActor;
 	}
 
-	public void _0024sZc(int _1)
+	public void _0024NeC(int _1)
 	{
 		m_extraActionTimesOfEachTurnForEachActor = _1;
 	}
 
-	public void _0024SZc(int _1, IEnumerable<BattleGrid> _1, BattleActorChar _1, ActorSkillBase _1, BattleDir? _1, bool _1)
+	public void _0024oeC(int _1, IEnumerable<BattleGrid> _1, BattleActorChar _1, ActorSkillBase _1, BattleDir? _1, bool _1)
 	{
 		if (_1 != null && _1.Count() != 0)
 		{
@@ -806,18 +806,18 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 				IsUnique = _1
 			};
 			gridListInfo.Grids.AddRange(_1);
-			DebugUtility._0024Odb("AddGridBuf srcActorId:{0} srcSkillId:{1} bufId:{2}", _1?._0024EbC() ?? 0, _1?._0024AoC() ?? 0, _1);
+			DebugUtility._0024qdb("AddGridBuf srcActorId:{0} srcSkillId:{1} bufId:{2}", _1?._0024AFC() ?? 0, _1?._0024XsC() ?? 0, _1);
 			_0024PF.Add(gridListInfo);
 		}
 	}
 
-	public void _0024tZc(int _1)
+	public void _0024OeC(int _1)
 	{
-		_0024aH();
-		_0024Zh(_1);
+		_0024AH();
+		_0024aH(_1);
 	}
 
-	private void _0024aH()
+	private void _0024AH()
 	{
 		if (_0024PF.Count == 0)
 		{
@@ -828,15 +828,15 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 			int bufId = item.BufId;
 			foreach (BattleGrid grid in item.Grids)
 			{
-				BattleActorChar battleActorChar = grid._0024jH();
-				if (battleActorChar != null && !battleActorChar._0024QbC() && (item.SrcActor == null || item.SrcActor._0024kbC() == battleActorChar._0024kbC()))
+				BattleActorChar battleActorChar = grid._0024JH();
+				if (battleActorChar != null && !battleActorChar._0024MFC() && (item.SrcActor == null || item.SrcActor._0024gFC() == battleActorChar._0024gFC()))
 				{
-					battleActorChar._0024jcC(bufId, 0, -1, BufSrcType.BuffApply, item.SrcActor, item.SrcSkill, null, null);
-					if (item.BufDir.HasValue && battleActorChar._0024rBC(bufId, item.SrcActor) is IActorBufWithDir actorBufWithDir)
+					battleActorChar._0024EGC(bufId, 0, -1, BufSrcType.BuffApply, item.SrcActor, item.SrcSkill, null, null);
+					if (item.BufDir.HasValue && battleActorChar._0024MgC(bufId, item.SrcActor) is IActorBufWithDir actorBufWithDir)
 					{
-						actorBufWithDir._0024AgC(item.BufDir.Value);
+						actorBufWithDir._0024xkC(item.BufDir.Value);
 					}
-					battleActorChar._0024TEC();
+					battleActorChar._0024PjC();
 					if (item.IsUnique)
 					{
 						break;
@@ -844,20 +844,20 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 				}
 			}
 		}
-		m_owner._0024oyC()._0024AZc();
+		m_owner._0024qCd()._0024WDC();
 		_0024PF.Clear();
 	}
 
-	private void _0024TZc(int _1)
+	private void _0024peC(int _1)
 	{
-		m_mapConfInfo = _0024xh(_1);
+		m_mapConfInfo = _0024Xh(_1);
 		m_maxX = m_mapConfInfo.Width;
 		m_maxY = m_mapConfInfo.Height;
 		m_grids = new BattleGrid[m_maxY, m_maxX];
 		m_gridList.Clear();
 		foreach (BattleGridInfo grid in m_mapConfInfo.Grids)
 		{
-			BattleGrid battleGrid = new BattleGrid(grid, _0024yh(grid.Y, grid.X));
+			BattleGrid battleGrid = new BattleGrid(grid, _0024Yh(grid.Y, grid.X));
 			m_grids[grid.Y, grid.X] = battleGrid;
 			m_gridList.Add(battleGrid);
 		}
@@ -869,60 +869,60 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		m_notPveWarFogGridListForTurn.Clear();
 	}
 
-	void IBattleCompMap._0024CaC(int _1)
+	void IBattleCompMap._0024yeC(int _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $TZc
-		this._0024TZc(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $peC
+		this._0024peC(_1);
 	}
 
-	private void _0024uZc(BattleActorBase _1, BattleGrid _1)
-	{
-		foreach (IActorBufOnCharacterMove item in _0024qF)
-		{
-			item._0024TGC(_1, _1);
-		}
-	}
-
-	void IBattleCompMap._0024daC(BattleActorBase _1, BattleGrid _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $uZc
-		this._0024uZc(_1, _1);
-	}
-
-	private void _0024UZc(BattleActorBase _1)
+	private void _0024PeC(BattleActorBase _1, BattleGrid _1)
 	{
 		foreach (IActorBufOnCharacterMove item in _0024qF)
 		{
-			item._0024UGC(_1);
+			item._0024qlC(_1, _1);
 		}
 	}
 
-	void IBattleCompMap._0024eaC(BattleActorBase _1)
+	void IBattleCompMap._0024YeC(BattleActorBase _1, BattleGrid _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $UZc
-		this._0024UZc(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $PeC
+		this._0024PeC(_1, _1);
 	}
 
-	private void _0024vZc()
+	private void _0024qeC(BattleActorBase _1)
+	{
+		foreach (IActorBufOnCharacterMove item in _0024qF)
+		{
+			item._0024rlC(_1);
+		}
+	}
+
+	void IBattleCompMap._0024ZeC(BattleActorBase _1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $qeC
+		this._0024qeC(_1);
+	}
+
+	private void _0024QeC()
 	{
 		m_preActionActorGrids.Clear();
-		foreach (BattleActorChar item in m_owner._0024pyC()._0024NqC())
+		foreach (BattleActorChar item in m_owner._0024rCd()._0024qUC())
 		{
-			m_preActionActorGrids.Add(item, item._0024WbC());
+			m_preActionActorGrids.Add(item, item._0024SFC());
 		}
 		foreach (IActorBufOnCharacterMove item2 in _0024qF)
 		{
-			item2._0024vGC();
+			item2._0024RlC();
 		}
 	}
 
-	void IBattleCompMap._0024EaC()
+	void IBattleCompMap._0024aEC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $vZc
-		this._0024vZc();
+		//ILSpy generated this explicit interface implementation from .override directive in $QeC
+		this._0024QeC();
 	}
 
-	private BattleGrid _0024VZc(BattleActorBase _1)
+	private BattleGrid _0024reC(BattleActorBase _1)
 	{
 		if (m_preActionActorGrids.TryGetValue(_1, out var value))
 		{
@@ -931,38 +931,38 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		return null;
 	}
 
-	BattleGrid IBattleCompMap._0024faC(BattleActorBase _1)
+	BattleGrid IBattleCompMap._0024AEC(BattleActorBase _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $VZc
-		return this._0024VZc(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $reC
+		return this._0024reC(_1);
 	}
 
-	private void _0024wZc(BattleActorBase _1)
+	private void _0024ReC(BattleActorBase _1)
 	{
-		m_preActionActorGrids.set_Item(_1, _1._0024WbC());
+		m_preActionActorGrids.set_Item(_1, _1._0024SFC());
 	}
 
-	void IBattleCompMap._0024FaC(BattleActorBase _1)
+	void IBattleCompMap._0024bEC(BattleActorBase _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $wZc
-		this._0024wZc(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ReC
+		this._0024ReC(_1);
 	}
 
-	private void _0024WZc(BattleActorBase _1, bool _1)
+	private void _0024seC(BattleActorBase _1, bool _1)
 	{
 		foreach (IActorBufOnCharacterMove item in _0024qF)
 		{
-			item._0024uGC(_1, _1);
+			item._0024QlC(_1, _1);
 		}
 	}
 
-	void IBattleCompMap._0024DaC(BattleActorBase _1, bool _1)
+	void IBattleCompMap._0024zeC(BattleActorBase _1, bool _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WZc
-		this._0024WZc(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $seC
+		this._0024seC(_1, _1);
 	}
 
-	private void _0024xZc(IActorBufOnCharacterMove _1)
+	private void _0024SeC(IActorBufOnCharacterMove _1)
 	{
 		if (!_0024qF.Contains(_1))
 		{
@@ -970,38 +970,38 @@ public class BattleCompMap(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCom
 		}
 	}
 
-	void IBattleCompMap._0024gaC(IActorBufOnCharacterMove _1)
+	void IBattleCompMap._0024BEC(IActorBufOnCharacterMove _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $xZc
-		this._0024xZc(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $SeC
+		this._0024SeC(_1);
 	}
 
-	private void _0024XZc(IActorBufOnCharacterMove _1)
+	private void _0024teC(IActorBufOnCharacterMove _1)
 	{
 		_0024qF.Remove(_1);
 	}
 
-	void IBattleCompMap._0024GaC(IActorBufOnCharacterMove _1)
+	void IBattleCompMap._0024cEC(IActorBufOnCharacterMove _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XZc
-		this._0024XZc(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $teC
+		this._0024teC(_1);
 	}
 
-	private void _0024yZc()
+	private void _0024TeC()
 	{
-		foreach (BattleActorChar item in m_owner._0024pyC()._0024NqC())
+		foreach (BattleActorChar item in m_owner._0024rCd()._0024qUC())
 		{
-			if (item._0024LI() && item._0024PeC())
+			if (item._0024LI() && item._0024lIC())
 			{
-				BattleGrid battleGrid = item._0024WbC();
-				_0024vh(battleGrid);
+				BattleGrid battleGrid = item._0024SFC();
+				_0024Vh(battleGrid);
 			}
 		}
 	}
 
-	void IBattleCompMap._0024haC()
+	void IBattleCompMap._0024CEC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yZc
-		this._0024yZc();
+		//ILSpy generated this explicit interface implementation from .override directive in $TeC
+		this._0024TeC();
 	}
 }

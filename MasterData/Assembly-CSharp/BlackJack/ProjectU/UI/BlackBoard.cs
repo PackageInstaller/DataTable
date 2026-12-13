@@ -72,7 +72,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 			SyncBannerId();
 			GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOp;
 			GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOp;
-			GameStaticVar.gamePlayer._0024nkd(OnRemoveOpActivity);
+			GameStaticVar.gamePlayer._0024qOd(OnRemoveOpActivity);
 		}
 	}
 
@@ -81,7 +81,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		ClearCache();
 		GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOp;
 		GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOp;
-		GameStaticVar.gamePlayer._0024Nkd(OnRemoveOpActivity);
+		GameStaticVar.gamePlayer._0024QOd(OnRemoveOpActivity);
 	}
 
 	private void ClearCache()
@@ -157,8 +157,8 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 	private void SyncRecentTimer()
 	{
 		List<int> list = m_allBannerIds.Except(m_showBannerIds).ToList();
-		m_toShowNearest = SyncToNearestTime(list, _1: false, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024fCe());
-		m_toEndNearest = SyncToNearestTime(m_showBannerIds, _1: true, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024GCe());
+		m_toShowNearest = SyncToNearestTime(list, _1: false, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024rIe());
+		m_toEndNearest = SyncToNearestTime(m_showBannerIds, _1: true, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024SIe());
 	}
 
 	private DateTime SyncToNearestTime(List<int> _1, bool _1, Func<ILBOperationalActivityBase, DateTime> _1)
@@ -175,7 +175,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		for (int i = 0; i < Enumerable.Count(_1); i++)
 		{
 			int activityID = allConfigDataActivitySmallBanner.get_Item(_1.get_Item(i)).ActivityId;
-			ILBOperationalActivityBase iLBOperationalActivityBase = tempActivityList.FirstOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase2) => iLBOperationalActivityBase2._0024dCe() == activityID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = tempActivityList.FirstOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase2) => iLBOperationalActivityBase2._0024pIe() == activityID);
 			if (iLBOperationalActivityBase != null)
 			{
 				DateTime dateTime3 = _1(iLBOperationalActivityBase);
@@ -199,7 +199,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		}
 		foreach (ILBOperationalActivityBase tempActivity in m_tempActivityList)
 		{
-			int num = tempActivity._0024dCe();
+			int num = tempActivity._0024pIe();
 			if (IsBannerActivity(num))
 			{
 				_1.Add(m_activityId2BannerId.get_Item(num));
@@ -214,7 +214,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
 			int ;
-			return projectUPlayerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_OperationalActivitySmallBanner, out );
+			return projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_OperationalActivitySmallBanner, out );
 		}
 		return false;
 	}
@@ -239,7 +239,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 
 	private void OnAddNewOp(ILBOperationalActivityBase _1)
 	{
-		if (IsBannerActivity(_1._0024dCe()))
+		if (IsBannerActivity(_1._0024pIe()))
 		{
 			SyncBannerId();
 		}
@@ -247,7 +247,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 
 	private void OnUpdateOp(ILBOperationalActivityBase _1)
 	{
-		if (IsBannerActivity(_1._0024dCe()))
+		if (IsBannerActivity(_1._0024pIe()))
 		{
 			SyncBannerId();
 		}
@@ -255,7 +255,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 
 	private void OnRemoveOpActivity(ILBOperationalActivityBase _1)
 	{
-		if (IsBannerActivity(_1._0024dCe()))
+		if (IsBannerActivity(_1._0024pIe()))
 		{
 			SyncBannerId();
 		}

@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerTianDiZhanJi : IGamePlayerTianDiZhanJiBase
 {
-	int _0024DYd();
+	int _0024NdD();
 
-	void _0024eYd(int _1, int _1, IEnumerable<int> _1);
+	void _0024odD(int _1, int _1, IEnumerable<int> _1);
 
-	void _0024EYd(bool _1, TianDiZhanJiChallengeLevelInfo _1, BattleResultStatInfo _1);
+	void _0024OdD(bool _1, TianDiZhanJiChallengeLevelInfo _1, BattleResultStatInfo _1);
 
-	void _0024fYd(int _1);
+	void _0024pdD(int _1);
 
-	int _0024FYd(TianDiZhanJiChallengeLevelInfo _1);
+	int _0024PdD(TianDiZhanJiChallengeLevelInfo _1);
 }

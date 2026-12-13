@@ -227,7 +227,7 @@ public class DelegateDispatchUITask : UITask
 	{
 		base.RegisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024oJd(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024rod(OnAddNewUnlockDelegateMission);
 		obj.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 	}
 
@@ -235,7 +235,7 @@ public class DelegateDispatchUITask : UITask
 	{
 		base.UnregisterPlayerContextEvents();
 		ProjectUPlayerContext obj = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		obj.GamePlayer._0024OJd(OnAddNewUnlockDelegateMission);
+		obj.GamePlayer._0024Rod(OnAddNewUnlockDelegateMission);
 		obj.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 	}
 
@@ -312,16 +312,16 @@ public class DelegateDispatchUITask : UITask
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		if (DelegateUIUtility.IsMissionAssist(m_selectedMissionId))
 		{
-			if (projectUPlayerContext.GamePlayer._0024PKD().Count >= 1)
+			if (projectUPlayerContext.GamePlayer._0024FqD().Count >= 1)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(4208));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(4208));
 				return;
 			}
-			foreach (ILBProcessingDelegateMissionBase item in projectUPlayerContext.GamePlayer._0024gKD())
+			foreach (ILBProcessingDelegateMissionBase item in projectUPlayerContext.GamePlayer._0024wPD())
 			{
-				if (DelegateUIUtility.IsMissionAssist(item._0024ElD()))
+				if (DelegateUIUtility.IsMissionAssist(item._0024UqD()))
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(4208));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(4208));
 					return;
 				}
 			}
@@ -330,13 +330,13 @@ public class DelegateDispatchUITask : UITask
 		{
 			int completeMissionCount = DelegateUIUtility.GetCompleteMissionCount(_1: true);
 			int processingMissionCount = DelegateUIUtility.GetProcessingMissionCount(_1: true);
-			int num = GameStaticVar.gamePlayer._0024clD();
-			int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxDelegateMissionRewardCount);
+			int num = GameStaticVar.gamePlayer._0024sqD();
+			int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxDelegateMissionRewardCount);
 			int stashMissionSlotCount = DelegateUIUtility.GetStashMissionSlotCount();
-			int num3 = GameStaticVar.gamePlayer._0024EKD();
+			int num3 = GameStaticVar.gamePlayer._0024UPD();
 			if (completeMissionCount + processingMissionCount + num >= num2 || processingMissionCount + num >= num3 + stashMissionSlotCount)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(4208));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(4208));
 				return;
 			}
 		}
@@ -348,8 +348,8 @@ public class DelegateDispatchUITask : UITask
 
 	private void UpdateActorSelectCtrl(bool _1)
 	{
-		List<int> list = GameStaticVar.gamePlayer._0024kKD(m_selectedMissionId);
-		List<int> list2 = GameStaticVar.gamePlayer._0024NKD(m_selectedMissionId);
+		List<int> list = GameStaticVar.gamePlayer._0024aqD(m_selectedMissionId);
+		List<int> list2 = GameStaticVar.gamePlayer._0024DqD(m_selectedMissionId);
 		m_actorIdList.Clear();
 		foreach (int item in list2)
 		{
@@ -373,8 +373,8 @@ public class DelegateDispatchUITask : UITask
 			list3 = new List<int>();
 			foreach (int item2 in list)
 			{
-				IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(item2);
-				if ((!DelegateUIUtility.IsMissionActorPiece(m_selectedMissionId) || !staticActor._0024dGd()) && m_actorIdList.Contains(item2) && !list3.Contains(item2))
+				IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(item2);
+				if ((!DelegateUIUtility.IsMissionActorPiece(m_selectedMissionId) || !staticActor._0024Fld()) && m_actorIdList.Contains(item2) && !list3.Contains(item2))
 				{
 					list3.Add(item2);
 				}
@@ -399,7 +399,7 @@ public class DelegateDispatchUITask : UITask
 		}
 		if (_1 <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TeamLeaderTip1));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamLeaderTip1));
 			return;
 		}
 		if (!DelegateUIUtility.IsMissionDistrictOpen(m_selectedMissionId))
@@ -500,11 +500,11 @@ public class DelegateDispatchUITask : UITask
 	{
 		m_dispatchingMissionIdList.Clear();
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		foreach (ILBProcessingDelegateMissionBase item in projectUPlayerContext.GamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item in projectUPlayerContext.GamePlayer._0024wPD())
 		{
-			m_dispatchingMissionIdList.Add(item._0024elD());
+			m_dispatchingMissionIdList.Add(item._0024uqD());
 		}
-		foreach (WaitCooperateDelegateMissionInfo item2 in projectUPlayerContext.GamePlayer._0024PKD())
+		foreach (WaitCooperateDelegateMissionInfo item2 in projectUPlayerContext.GamePlayer._0024FqD())
 		{
 			m_dispatchingMissionIdList.Add(item2.m_id);
 		}

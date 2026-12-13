@@ -79,7 +79,7 @@ public class FacilityUIController : UIControllerBase
 			m_facilitites.Add(item);
 		}
 		m_facilitites.get_Item(0).gameObject.SetActiveSafely(_1: true);
-		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024kGb(_1.NameDescStrKey), ConfigDataUtils._0024kGb(_1.BuffDescStrKey));
+		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024MGb(_1.NameDescStrKey), ConfigDataUtils._0024MGb(_1.BuffDescStrKey));
 		m_hasFacilityShow = true;
 	}
 
@@ -96,7 +96,7 @@ public class FacilityUIController : UIControllerBase
 			m_facilitites.Add(item);
 		}
 		m_facilitites.get_Item(0).gameObject.SetActiveSafely(_1: true);
-		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024kGb(_1.NameDescStrKey), ConfigDataUtils._0024kGb(_1.BuffDescStrKey));
+		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024MGb(_1.NameDescStrKey), ConfigDataUtils._0024MGb(_1.BuffDescStrKey));
 		m_hasFacilityShow = true;
 	}
 

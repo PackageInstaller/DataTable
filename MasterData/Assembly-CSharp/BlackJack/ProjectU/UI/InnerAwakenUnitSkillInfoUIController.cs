@@ -65,7 +65,7 @@ public class InnerAwakenUnitSkillInfoUIController : MonoBehaviour
 		}
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_costGroup, m_skillNameText, underscoreLinkText);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_skillcdText, m_skillTypeText, m_skillRangeText, m_skillSelectRangeText);
-		string text = SkillUIInfo._0024VSb(_1, _1);
+		string text = SkillUIInfo._0024atb(_1, _1);
 		m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(_1, text));
 		if (_1 == SkillStatus.Learned)
 		{

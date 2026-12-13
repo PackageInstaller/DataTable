@@ -182,16 +182,16 @@ public class CharacterDetailUIController : UIControllerBase
 			StaticActor info = _1.m_info;
 			m_curInfo = _1;
 			string format = "{0}<size=30>/{1}</size>";
-			int num = projectUPlayerContext.GamePlayer._0024hPd(_1.m_info._0024QeC());
-			string text = info._0024bGd() + " / " + projectUPlayerContext.GamePlayer._0024gPd(_1.m_info._0024QeC());
-			float fillAmount = (float)info._0024bGd() / (float)projectUPlayerContext.GamePlayer._0024gPd(_1.m_info._0024QeC());
+			int num = projectUPlayerContext.GamePlayer._0024lud(_1.m_info._0024MIC());
+			string text = info._0024Dld() + " / " + projectUPlayerContext.GamePlayer._0024kud(_1.m_info._0024MIC());
+			float fillAmount = (float)info._0024Dld() / (float)projectUPlayerContext.GamePlayer._0024kud(_1.m_info._0024MIC());
 			if (_1 == CharacterMode.ShowOther)
 			{
 				num = ConfigDataPlayerLevelInfo.GetPlayerLevelMax();
-				text = info._0024bGd() + " / 0";
+				text = info._0024Dld() + " / 0";
 				fillAmount = 0f;
 			}
-			format = string.Format(format, info._0024fbC(), num);
+			format = string.Format(format, info._0024bFC(), num);
 			m_statusLevel.text = format;
 			m_statusExpText.text = text;
 			m_statusExpBar.fillAmount = fillAmount;
@@ -202,7 +202,7 @@ public class CharacterDetailUIController : UIControllerBase
 				{
 					m_jobImage.sprite = AssetUtility.GetSprite(careerShowInfo.CareerImg);
 				}
-				m_jobText.text = ConfigDataUtils._0024kGb(careerShowInfo.NameStrKey);
+				m_jobText.text = ConfigDataUtils._0024MGb(careerShowInfo.NameStrKey);
 			}
 			UpdateTalentInfo(_1);
 			UpdateSkillInfo(_1);
@@ -234,24 +234,24 @@ public class CharacterDetailUIController : UIControllerBase
 				GameObjectUtility.AddControllerToGameObject<CharacterAttributeUIController>(m_statusAttributeObj.transform.GetChild(i).gameObject).UpdateAttributeItem(array[i], info);
 			}
 		}
-		ConfigDataSkillRangeInfo configDataSkillRangeInfo = info._0024qHd();
-		m_attackTypeText.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-		m_rangeValueText.text = ConfigDataUtils._0024kGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-		m_moveValueText.text = ((int)(long)info._0024AbC() / 1000).ToString();
-		m_moveTypeText.text = UIUtility.GetMoveTypeStr(info._0024QeC());
+		ConfigDataSkillRangeInfo configDataSkillRangeInfo = info._0024Smd();
+		m_attackTypeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+		m_rangeValueText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+		m_moveValueText.text = ((int)(long)info._0024WfC() / 1000).ToString();
+		m_moveTypeText.text = UIUtility.GetMoveTypeStr(info._0024MIC());
 	}
 
 	private void UpdateTalentInfo(CharacterShowInfo _1)
 	{
-		int num = _1.m_info._0024ckC();
+		int num = _1.m_info._0024YoC();
 		if (num != 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
-			m_statusTalentName.text = ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.NameStrKey);
+			m_statusTalentName.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
 			m_statusTalentIcon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			if (m_statusTalentDesc != null)
 			{
-				m_statusTalentDesc.SetContentText(ConfigDataUtils._0024kGb(configDataPassiveSkillInfo.DescStrKey));
+				m_statusTalentDesc.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
 			}
 		}
 	}
@@ -282,7 +282,7 @@ public class CharacterDetailUIController : UIControllerBase
 		m_skillPool.Deactive();
 		int num3 = 3;
 		StaticActor info = _1.m_info;
-		foreach (int item in info._0024OCC())
+		foreach (int item in info._0024khC())
 		{
 			if (num >= num3)
 			{
@@ -293,7 +293,7 @@ public class CharacterDetailUIController : UIControllerBase
 			num++;
 			num2 += characterSkillItemUIController.SkillCost;
 		}
-		foreach (int item2 in info._0024sCC())
+		foreach (int item2 in info._0024NhC())
 		{
 			if (num >= num3)
 			{
@@ -311,14 +311,14 @@ public class CharacterDetailUIController : UIControllerBase
 				CreateOrGetSkillItemCtrl().ShowSkillItemInfo(0, SkillTypeEnum.PassiveSkill);
 			}
 		}
-		int num4 = info._0024wCC();
+		int num4 = info._0024RhC();
 		UIUtility.SetGameObjectChildrenActive(m_costBGGroup.gameObject, num4);
 		UIUtility.SetGameObjectChildrenActive(m_costImgGroup.gameObject, num2);
 	}
 
 	private void UpdateAssistToggle(CharacterShowInfo _1)
 	{
-		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024QeC());
+		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024MIC());
 		bool flag = GodDemonUIUtil.IsGodDemon(_1.m_confInfo.ActorSign);
 		if (battleAssistByCharId > 0 && m_curDetailToggleShow == DetailToggleShow.BattleAssist)
 		{
@@ -364,8 +364,8 @@ public class CharacterDetailUIController : UIControllerBase
 		{
 			return;
 		}
-		List<int> list = _1.m_info._0024ZfC();
-		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024QeC());
+		List<int> list = _1.m_info._0024wJC();
+		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024MIC());
 		if (battleAssistByCharId == 0)
 		{
 			return;
@@ -376,8 +376,8 @@ public class CharacterDetailUIController : UIControllerBase
 		{
 			m_assistIconImage.sprite = AssetUtility.GetSprite(confAssist.Icon);
 		}
-		m_assistNameText.text = ConfigDataUtils._0024kGb(confAssist.SceneNameStrKey);
-		m_assistDescText.text = ConfigDataUtils._0024kGb(confAssist.AssistDescStrKey);
+		m_assistNameText.text = ConfigDataUtils._0024MGb(confAssist.SceneNameStrKey);
+		m_assistDescText.text = ConfigDataUtils._0024MGb(confAssist.AssistDescStrKey);
 		m_assistTipTextGo.SetActiveSafely(list.Count == 0);
 		bool _2 = false;
 		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistCondPool.Allocate(out _2);

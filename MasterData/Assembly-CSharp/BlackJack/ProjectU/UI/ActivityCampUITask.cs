@@ -229,14 +229,14 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 	{
 		m_ctrl.ResetSelectCardRedPoint();
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_QianNv);
-		if (activityInfo == null || activityInfo._0024ECe() == null || activityInfo._0024ECe().OperationalActivityParms.Count == 0)
+		if (activityInfo == null || activityInfo._0024QIe() == null || activityInfo._0024QIe().OperationalActivityParms.Count == 0)
 		{
 			Debug.LogError("activitycamp == null || activitycamp.GetConfig() == null || activitycamp.GetConfig().OperationalActivityParms.Count == 0");
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024ECe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
 		int selectCardPoolId = ((OperateActivityUIUtil.IsActivityOpen(activityInfo) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
-		if (selectCardPoolId > 0 && activityInfo._0024ECe().ActivityType == OperationalActivityType.OperationalActivityType_QianNv && GameStaticVar.gamePlayer._0024LRD(selectCardPoolId, out var _))
+		if (selectCardPoolId > 0 && activityInfo._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_QianNv && GameStaticVar.gamePlayer._0024dxD(selectCardPoolId, out var _))
 		{
 			MessageBox.Show(StringTableId.StringTableId_ManualUnlockCardPoolTip, () =>
 			{
@@ -253,7 +253,7 @@ public class ActivityCampUITask(string _1) : UITask(_1)
 					}
 					else
 					{
-						if (GameStaticVar.gamePlayer._0024HRD(selectCardPoolId) <= GameStaticVar.playerContext.GetCurrServerTime())
+						if (GameStaticVar.gamePlayer._0024zWD(selectCardPoolId) <= GameStaticVar.playerContext.GetCurrServerTime())
 						{
 							selectCardPoolId = 0;
 						}

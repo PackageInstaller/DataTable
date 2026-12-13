@@ -13,9 +13,9 @@ public class ActorBufActiveCondTargetClique : ActorBufActiveCondWithActionCtx
 		_0024uh = (CliqueType)_1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
@@ -24,10 +24,10 @@ public class ActorBufActiveCondTargetClique : ActorBufActiveCondWithActionCtx
 		{
 			return false;
 		}
-		if (actorSkillBase._0024ZeA().Count == 0)
+		if (actorSkillBase._0024XeA().Count == 0)
 		{
 			return false;
 		}
-		return ((_1._0024al() == actorSkillBase._0024boC()) ? actorSkillBase._0024ZeA().First() : actorSkillBase._0024boC())?._0024hbC().Contains(_0024uh) ?? false;
+		return ((_1._0024al() == actorSkillBase._0024ysC()) ? actorSkillBase._0024XeA().First() : actorSkillBase._0024ysC())?._0024dFC().Contains(_0024uh) ?? false;
 	}
 }

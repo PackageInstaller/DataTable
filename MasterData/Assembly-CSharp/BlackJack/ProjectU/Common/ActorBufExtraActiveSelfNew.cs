@@ -9,23 +9,23 @@ public abstract class ActorBufExtraActiveSelfNew : ActorBufTriggerable
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (_0024El()._0024SYC().ActionInitiator != m_owner)
+		if (_0024El()._0024Udd().ActionInitiator != m_owner)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		if (m_owner._0024FcC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
+		if (m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
 		{
-			_0024El()._0024iab(m_owner, ProcessImmuneType.ExtraActive);
+			_0024El()._0024Jab(m_owner, ProcessImmuneType.ExtraActive);
 			return;
 		}
 		m_owner._0024QI(_1: false, m_owner);
-		m_owner._0024XZA(m_owner, m_owner, 0, 0);
+		m_owner._0024zZA(m_owner, m_owner, 0, 0);
 	}
 }

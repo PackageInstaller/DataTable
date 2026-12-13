@@ -25,7 +25,7 @@ public class GuildExpeditFightCharacterItem : MonoBehaviour
 
 	public void ShowCharacterHeadImage(string _1, int _1)
 	{
-		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024PeD() == _1;
+		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024ojD() == _1;
 		m_stateCtrl.SetToUIStateExtra((_1 > 0) ? "Hero" : "Empty");
 		if (_1 > 0)
 		{

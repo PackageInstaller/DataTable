@@ -43,14 +43,14 @@ public class CutSceneSkipUIController : UIControllerBase
 			FireSkipEvent();
 			return;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024gdd();
 		if (configDataBattleSceneInfo == null)
 		{
 			FireSkipEvent();
 			return;
 		}
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Skip);
-		string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MessageBoxCancel);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Skip);
+		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel);
 		DialogSkipBoxUITask.ShowDialogSkipBox(configDataBattleSceneInfo.SkipMessageID, text, text2, FireSkipEvent, null);
 	}
 
@@ -63,7 +63,7 @@ public class CutSceneSkipUIController : UIControllerBase
 		}
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024eYC();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024gdd();
 			if (configDataBattleSceneInfo != null)
 			{
 				if (configDataBattleSceneInfo.ID == 20200101)

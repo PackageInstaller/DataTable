@@ -29,7 +29,7 @@ public class FaBaoFuMoPropertyItemUIController : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			m_descTxt.text = ConfigDataUtils._0024kGb(_1.BuffDescStrKey);
+			m_descTxt.text = ConfigDataUtils._0024MGb(_1.BuffDescStrKey);
 		}
 		else
 		{

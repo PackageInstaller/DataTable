@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompWuDaoCup : GamePlayerCompWuDaoCupBase, IGamePlayerCompWuDaoCup, IGamePlayerCompWuDaoCupBase, IGamePlayerComp, IGamePlayerWuDaoCupBase, IGamePlayerWuDaoCup
 {
-	private IWuDaoCupDataContainerBase _0024kDb;
+	private IWuDaoCupDataContainerBase _0024iFb;
 
-	private IGamePlayerCompBattle _0024KDb;
+	private IGamePlayerCompBattle _0024IFb;
 
-	private IGamePlayerCompBag _0024lDb;
+	private IGamePlayerCompBag _0024jFb;
 
 	public GamePlayerCompWuDaoCup(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -23,29 +23,29 @@ public sealed class GamePlayerCompWuDaoCup : GamePlayerCompWuDaoCupBase, IGamePl
 		{
 			return false;
 		}
-		_0024kDb = _0024kPB()._0024smd();
-		_0024KDb = _0024kPB()._0024ikD<IGamePlayerCompBattle>("Battle");
-		_0024lDb = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
+		_0024iFb = _0024fQB()._0024vQd();
+		_0024IFb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
+		_0024jFb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024VYd(int _1, int _1)
+	public void _0024tDD(int _1, int _1)
 	{
-		int num = _0024kDb._0024hDE(_1);
+		int num = _0024iFb._0024XKE(_1);
 		if (_1 > num)
 		{
-			_0024kDb._0024IDE(_1);
+			_0024iFb._0024zKE(_1);
 		}
-		_0024kDb._0024iDE(_1, _1);
+		_0024iFb._0024YKE(_1, _1);
 	}
 
-	public void _0024wYd(int _1, int _1, int _1)
+	public void _0024TDD(int _1, int _1, int _1)
 	{
-		_0024FMc(_1, _1);
-		_0024KDb._0024Ifd(_1);
+		_0024Xqc(_1, _1);
+		_0024IFb._0024KJd(_1);
 	}
 
-	public void _0024WYd(int _1, int _1, bool _1, List<BagItem> _1, List<BagItem> _1, List<RewardSlotKey> _1, int _1, bool _1, List<int> _1, BattleRecord _1, List<int> _1)
+	public void _0024uDD(int _1, int _1, bool _1, List<BagItem> _1, List<BagItem> _1, List<RewardSlotKey> _1, int _1, bool _1, List<int> _1, BattleRecord _1, List<int> _1)
 	{
 		List<BagItem> list = null;
 		if (_1 != null || _1 != null)
@@ -62,7 +62,7 @@ public sealed class GamePlayerCompWuDaoCup : GamePlayerCompWuDaoCupBase, IGamePl
 		}
 		if (list != null)
 		{
-			_0024lDb._0024LOd(list);
+			_0024jFb._0024Ptd(list);
 		}
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(_1);
 		ConfigDataWuDaoCupSectInfo configDataWuDaoCupSectInfo = ((configDataWuDaoCupLevelInfo != null) ? ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(configDataWuDaoCupLevelInfo.SectId) : null);
@@ -70,35 +70,35 @@ public sealed class GamePlayerCompWuDaoCup : GamePlayerCompWuDaoCupBase, IGamePl
 		{
 			return;
 		}
-		BattleStatisticsInfo battleStatisticsInfo = _0024KDb._0024Kpd()?._0024lEb();
+		BattleStatisticsInfo battleStatisticsInfo = _0024IFb._0024OTd()?._0024MEb();
 		if (_1 != null && configDataWuDaoCupLevelInfo != null)
 		{
-			int num = _0024kDb._0024HDE(_1);
+			int num = _0024iFb._0024yKE(_1);
 			foreach (int item in _1)
 			{
-				if (item != _1 && !_0024kDb._0024fDE(_1, item))
+				if (item != _1 && !_0024iFb._0024VKE(_1, item))
 				{
 					ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(item);
 					if (configDataWuDaoCupLevelInfo2 != null)
 					{
 						int num2 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupProsperityInfo(configDataWuDaoCupLevelInfo2.Prosperity)?.Level ?? 1;
-						_0024kDb._0024jDE(_1, item, configDataWuDaoCupLevelInfo2.SectId, configDataWuDaoCupLevelInfo2.Difficulty, num2, num, null);
+						_0024iFb._0024ZKE(_1, item, configDataWuDaoCupLevelInfo2.SectId, configDataWuDaoCupLevelInfo2.Difficulty, num2, num, null);
 					}
 				}
 			}
 		}
 		foreach (int item2 in _1)
 		{
-			_0024KDb._0024Ufd(item2);
+			_0024IFb._0024WJd(item2);
 		}
-		_0024gMc(_1, _1, configDataWuDaoCupLevelInfo, configDataWuDaoCupSectInfo, _1, _1, _1, battleStatisticsInfo);
+		_0024yqc(_1, _1, configDataWuDaoCupLevelInfo, configDataWuDaoCupSectInfo, _1, _1, _1, battleStatisticsInfo);
 	}
 
-	public void _0024xYd(int _1, int _1, List<BagItem> _1, List<RewardSlotKey> _1, List<int> _1)
+	public void _0024UDD(int _1, int _1, List<BagItem> _1, List<RewardSlotKey> _1, List<int> _1)
 	{
 		if (_1 != null)
 		{
-			_0024lDb._0024LOd(_1);
+			_0024jFb._0024Ptd(_1);
 		}
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(_1);
 		ConfigDataWuDaoCupSectInfo configDataWuDaoCupSectInfo = ((configDataWuDaoCupLevelInfo != null) ? ConfigDataLoader.Instance.GetConfigDataWuDaoCupSectInfo(configDataWuDaoCupLevelInfo.SectId) : null);
@@ -106,45 +106,45 @@ public sealed class GamePlayerCompWuDaoCup : GamePlayerCompWuDaoCupBase, IGamePl
 		{
 			return;
 		}
-		int num = _0024kDb._0024HDE(_1);
+		int num = _0024iFb._0024yKE(_1);
 		if (_1 != null && configDataWuDaoCupLevelInfo != null)
 		{
 			foreach (int item in _1)
 			{
-				if (item != _1 && !_0024kDb._0024fDE(_1, item))
+				if (item != _1 && !_0024iFb._0024VKE(_1, item))
 				{
 					ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(item);
 					if (configDataWuDaoCupLevelInfo2 != null)
 					{
 						int num2 = ConfigDataLoader.Instance.GetConfigDataWuDaoCupProsperityInfo(configDataWuDaoCupLevelInfo2.Prosperity)?.Level ?? 0;
-						_0024kDb._0024jDE(_1, item, configDataWuDaoCupLevelInfo2.SectId, configDataWuDaoCupLevelInfo2.Difficulty, num2, num, null);
+						_0024iFb._0024ZKE(_1, item, configDataWuDaoCupLevelInfo2.SectId, configDataWuDaoCupLevelInfo2.Difficulty, num2, num, null);
 					}
 				}
 			}
 		}
-		_0024GMc(_1, _1, configDataWuDaoCupLevelInfo, configDataWuDaoCupSectInfo, _1);
+		_0024Yqc(_1, _1, configDataWuDaoCupLevelInfo, configDataWuDaoCupSectInfo, _1);
 	}
 
-	public void _0024XYd(int _1)
+	public void _0024vDD(int _1)
 	{
-		_0024hMc(_1);
+		_0024zqc(_1);
 	}
 
-	public void _0024yYd(int _1, int _1, int _1)
+	public void _0024VDD(int _1, int _1, int _1)
 	{
 		if (_1 == 0)
 		{
-			_0024kDb._0024kDE(_1, _1);
+			_0024iFb._0024AlE(_1, _1);
 		}
 		else
 		{
-			_0024kDb._0024JDE(_1, _1, _1);
+			_0024iFb._0024alE(_1, _1, _1);
 		}
 	}
 
-	public ConfigDataWuDaoCupLevelInfo _0024YYd(int _1, int _1)
+	public ConfigDataWuDaoCupLevelInfo _0024wDD(int _1, int _1)
 	{
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024kDb._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024iFb._0024vKE(_1);
 		if (wuDaoCupEntryInfo == null)
 		{
 			return null;
@@ -178,15 +178,15 @@ public sealed class GamePlayerCompWuDaoCup : GamePlayerCompWuDaoCupBase, IGamePl
 		return null;
 	}
 
-	public int _0024zYd(int _1, int _1)
+	public int _0024WDD(int _1, int _1)
 	{
-		return _0024kDb._0024GDE(_1, _1);
+		return _0024iFb._0024xKE(_1, _1);
 	}
 
-	public HashSet<int> _0024ZYd(int _1, int _1)
+	public HashSet<int> _0024xDD(int _1, int _1)
 	{
 		HashSet<int> hashSet = new HashSet<int>();
-		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024kDb._0024EDE(_1);
+		WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024iFb._0024vKE(_1);
 		if (wuDaoCupEntryInfo == null)
 		{
 			return hashSet;
@@ -201,18 +201,18 @@ public sealed class GamePlayerCompWuDaoCup : GamePlayerCompWuDaoCupBase, IGamePl
 		return hashSet;
 	}
 
-	public int _0024azd(int _1)
+	public int _0024XDD(int _1)
 	{
-		return _0024kDb._0024HDE(_1);
+		return _0024iFb._0024yKE(_1);
 	}
 
-	public HashSet<int> _0024Azd(int _1)
+	public HashSet<int> _0024yDD(int _1)
 	{
-		return _0024kDb._0024EDE(_1)?.FinishedLevels;
+		return _0024iFb._0024vKE(_1)?.FinishedLevels;
 	}
 
-	public IEnumerable<WuDaoCupEntryInfo> _0024bzd()
+	public IEnumerable<WuDaoCupEntryInfo> _0024YDD()
 	{
-		return (_0024kDb as IWuDaoCupDataContainer)?._0024SaD();
+		return (_0024iFb as IWuDaoCupDataContainer)?._0024rfD();
 	}
 }

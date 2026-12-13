@@ -9,7 +9,7 @@ public class DiceDataSection : DiceDataSectionBase, IClientDataSection, IDataSec
 	{
 		ClearInitedData();
 		DiceDataSectionNtf diceDataSectionNtf = _1 as DiceDataSectionNtf;
-		_0024jcb((ushort)diceDataSectionNtf.Version, (ushort)diceDataSectionNtf.Version);
+		_0024Kcb((ushort)diceDataSectionNtf.Version, (ushort)diceDataSectionNtf.Version);
 		m_diceInfo.ActivityId = diceDataSectionNtf.ActivityId;
 		m_diceInfo.FreeCount = diceDataSectionNtf.FreeCount;
 		m_diceInfo.CurrentSlot = diceDataSectionNtf.CurrentSlot;

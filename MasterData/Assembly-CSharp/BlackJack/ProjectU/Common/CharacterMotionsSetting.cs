@@ -96,7 +96,7 @@ public class CharacterMotionsSetting : ScriptableObject
 
 	public static bool LowMemory => m_lowMemory;
 
-	public CharacterMotionsSetting _0024wSb(CharacterMotionsSetting _1 = null)
+	public CharacterMotionsSetting _0024Atb(CharacterMotionsSetting _1 = null)
 	{
 		if (_1 == null)
 		{
@@ -109,27 +109,27 @@ public class CharacterMotionsSetting : ScriptableObject
 		{
 			_1.m_motions.Add(motion);
 		}
-		_1.m_onHitActs = _0024WSb(m_onHitActs);
-		_1.m_restrainActs = _0024WSb(m_restrainActs);
-		_1.m_restrainStrikeActs = _0024WSb(m_restrainStrikeActs);
+		_1.m_onHitActs = _0024btb(m_onHitActs);
+		_1.m_restrainActs = _0024btb(m_restrainActs);
+		_1.m_restrainStrikeActs = _0024btb(m_restrainStrikeActs);
 		_1.m_restrainActualDistance = m_restrainActualDistance;
-		_1.m_defenseActs = _0024WSb(m_defenseActs);
-		_1.m_defenseStrikeActs = _0024WSb(m_defenseStrikeActs);
+		_1.m_defenseActs = _0024btb(m_defenseActs);
+		_1.m_defenseStrikeActs = _0024btb(m_defenseStrikeActs);
 		_1.m_defenseActualDistance = m_defenseActualDistance;
-		_1.m_dodgeActs = _0024WSb(m_dodgeActs);
-		_1.m_dodgeStrikeActs = _0024WSb(m_dodgeStrikeActs);
-		_1.m_dodgeSceneActs = _0024WSb(m_dodgeSceneActs);
+		_1.m_dodgeActs = _0024btb(m_dodgeActs);
+		_1.m_dodgeStrikeActs = _0024btb(m_dodgeStrikeActs);
+		_1.m_dodgeSceneActs = _0024btb(m_dodgeSceneActs);
 		_1.m_dodgeActualDistance = m_dodgeActualDistance;
-		_1.m_combatDeadActs = _0024WSb(m_combatDeadActs);
-		_1.m_sceneDeadActs = _0024WSb(m_sceneDeadActs);
-		_1.m_deadIdleActs = _0024WSb(m_deadIdleActs);
+		_1.m_combatDeadActs = _0024btb(m_combatDeadActs);
+		_1.m_sceneDeadActs = _0024btb(m_sceneDeadActs);
+		_1.m_deadIdleActs = _0024btb(m_deadIdleActs);
 		_1.m_deadActualDistance = m_deadActualDistance;
-		_1.m_dragActs = _0024WSb(m_dragActs);
-		_1.m_airActs = _0024WSb(m_airActs);
-		_1.m_airLoopActs = _0024WSb(m_airLoopActs);
-		_1.m_airDownActs = _0024WSb(m_airDownActs);
-		_1.m_airGetUpActs = _0024WSb(m_airGetUpActs);
-		_1.m_airStrikeActs = _0024WSb(m_airStrikeActs);
+		_1.m_dragActs = _0024btb(m_dragActs);
+		_1.m_airActs = _0024btb(m_airActs);
+		_1.m_airLoopActs = _0024btb(m_airLoopActs);
+		_1.m_airDownActs = _0024btb(m_airDownActs);
+		_1.m_airGetUpActs = _0024btb(m_airGetUpActs);
+		_1.m_airStrikeActs = _0024btb(m_airStrikeActs);
 		_1.m_airActualDistance = m_airActualDistance;
 		_1.m_airActualHeight = m_airActualHeight;
 		_1.m_animationClips = new List<AnimationClip>();
@@ -144,7 +144,7 @@ public class CharacterMotionsSetting : ScriptableObject
 		return _1;
 	}
 
-	private List<MotionParams> _0024WSb(List<MotionParams> _1)
+	private List<MotionParams> _0024btb(List<MotionParams> _1)
 	{
 		List<MotionParams> list = new List<MotionParams>();
 		foreach (MotionParams item in _1)

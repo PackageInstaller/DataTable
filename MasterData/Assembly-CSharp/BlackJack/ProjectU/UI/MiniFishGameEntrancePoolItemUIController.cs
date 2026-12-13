@@ -54,10 +54,10 @@ public class MiniFishGameEntrancePoolItemUIController : UIControllerBase
 		}
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			bool flag = projectUPlayerContext.GamePlayer._0024SRd(_1);
-			int num = projectUPlayerContext.GamePlayer._0024sRd(_1);
+			bool flag = projectUPlayerContext.GamePlayer._0024Wwd(_1);
+			int num = projectUPlayerContext.GamePlayer._0024wwd(_1);
 			int _2 = 0;
-			bool flag2 = projectUPlayerContext.GamePlayer._0024kOD(_1, 0, EnumerableEmptyRefs.EmptyListInts, out _2);
+			bool flag2 = projectUPlayerContext.GamePlayer._0024auD(_1, 0, EnumerableEmptyRefs.EmptyListInts, out _2);
 			bool flag3 = configDataFishLevelInfo != null && projectUPlayerContext.GetCurrServerTime() < configDataFishLevelInfo.OpenTime;
 			m_topScoreTxt.text = num.ToString();
 			string text;
@@ -73,9 +73,9 @@ public class MiniFishGameEntrancePoolItemUIController : UIControllerBase
 			m_lockTimeTxt.transform.parent.SetActiveSafely(flag3);
 			if (flag3)
 			{
-				m_lockTimeTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataFishLevelInfo.OpenTime - projectUPlayerContext.GetCurrServerTime(), true));
+				m_lockTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataFishLevelInfo.OpenTime - projectUPlayerContext.GetCurrServerTime(), true));
 			}
-			m_nameTxt.text = ConfigDataUtils._0024kGb(configDataFishLevelInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataFishLevelInfo.NameStrKey);
 			m_icon.sprite = AssetUtility.GetSprite(configDataFishLevelInfo.ICON);
 		}
 	}

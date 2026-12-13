@@ -27,46 +27,46 @@ public class StaticActorCompItemUse : StaticActorCompBase, IStaticActorCompItemU
 	{
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
-		m_compBasic = m_owner._0024ojd();
-		m_commonCompBasic = m_owner._0024Qcd();
-		m_compInnerPower = m_owner._0024Qjd();
-		m_compEquip = m_owner._0024rjd();
-		m_compWeapon = m_owner._0024Pjd();
-		m_compStargazing = m_owner._0024Mjd();
-		m_commonCompWeapon = m_owner._0024qcd();
-		m_commonCompStargazing = m_owner._0024HAC();
+		m_compBasic = m_owner._0024rNd();
+		m_commonCompBasic = m_owner._0024SGd();
+		m_compInnerPower = m_owner._0024TNd();
+		m_compEquip = m_owner._0024uNd();
+		m_compWeapon = m_owner._0024SNd();
+		m_compStargazing = m_owner._0024PNd();
+		m_commonCompWeapon = m_owner._0024sGd();
+		m_commonCompStargazing = m_owner._0024DfC();
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024IHd(ConfigDataShenlinjindanInfo _1)
+	public void _0024lmd(ConfigDataShenlinjindanInfo _1)
 	{
-		_0024Trb("UseShenlinjindan, itemId={0}", _1.ID);
-		m_compBasic._0024oGd(_1);
-		m_compInnerPower._0024iHd(_1);
-		m_compWeapon._0024Gid(_1);
-		m_compEquip._0024Hhd(_1);
-		m_compStargazing._0024zgd(_1);
+		_0024Wrb("UseShenlinjindan, itemId={0}", _1.ID);
+		m_compBasic._0024Qld(_1);
+		m_compInnerPower._0024Kmd(_1);
+		m_compWeapon._0024JMd(_1);
+		m_compEquip._0024kLd(_1);
+		m_compStargazing._0024Bld(_1);
 	}
 
-	public bool _0024jHd(ConfigDataShenlinjindanInfo _1, out int _1)
+	public bool _0024Lmd(ConfigDataShenlinjindanInfo _1, out int _1)
 	{
 		_1 = 0;
-		if (m_env._0024djd() < _1.NeedPlayerLevel)
+		if (m_env._0024gNd() < _1.NeedPlayerLevel)
 		{
 			_1 = 3024;
 			return false;
@@ -78,14 +78,14 @@ public class StaticActorCompItemUse : StaticActorCompBase, IStaticActorCompItemU
 				switch (useCondition.CondType)
 				{
 				case ShenlinjindanUseCondType.ShenlinjindanUseCondType_Character:
-					if (m_compBasic._0024nGd().CharId != useCondition.P1)
+					if (m_compBasic._0024Pld().CharId != useCondition.P1)
 					{
 						_1 = 3026;
 						return false;
 					}
 					break;
 				case ShenlinjindanUseCondType.ShenlinjindanUseCondType_ActorSign:
-					if (m_compBasic._0024mGd().ActorSign != (ActorSign)useCondition.P1)
+					if (m_compBasic._0024Old().ActorSign != (ActorSign)useCondition.P1)
 					{
 						_1 = 3028;
 						return false;
@@ -97,14 +97,14 @@ public class StaticActorCompItemUse : StaticActorCompBase, IStaticActorCompItemU
 		return true;
 	}
 
-	public bool _0024JHd(ConfigDataShenlinjindanInfo _1)
+	public bool _0024mmd(ConfigDataShenlinjindanInfo _1)
 	{
-		if (m_commonCompBasic._0024fbC() < _1.CharLevel)
+		if (m_commonCompBasic._0024bFC() < _1.CharLevel)
 		{
 			return true;
 		}
 		bool flag = false;
-		List<CharacterStargazingStepInfo> list = m_commonCompStargazing._0024hjC().ToList();
+		List<CharacterStargazingStepInfo> list = m_commonCompStargazing._0024DNC().ToList();
 		for (int i = 0; i < Enumerable.Count(list) && i < Enumerable.Count(_1.StargazingStarLevel); i++)
 		{
 			if (list.get_Item(i).Level < _1.StargazingStarLevel.get_Item(i))
@@ -118,7 +118,7 @@ public class StaticActorCompItemUse : StaticActorCompBase, IStaticActorCompItemU
 			return true;
 		}
 		bool flag2 = false;
-		List<CharacterStargazingStepInfo> list2 = m_commonCompStargazing._0024ijC().ToList();
+		List<CharacterStargazingStepInfo> list2 = m_commonCompStargazing._0024ENC().ToList();
 		for (int j = 0; j < Enumerable.Count(list2) && j < Enumerable.Count(_1.StargazingBigStarLevel); j++)
 		{
 			if (list2.get_Item(j).Level < _1.StargazingBigStarLevel.get_Item(j))
@@ -131,15 +131,15 @@ public class StaticActorCompItemUse : StaticActorCompBase, IStaticActorCompItemU
 		{
 			return true;
 		}
-		if (m_compInnerPower._0024thd(InnerPowerBranch.InnerPowerBranch_Main) < _1.InnerPowerMainLevel)
+		if (m_compInnerPower._0024VLd(InnerPowerBranch.InnerPowerBranch_Main) < _1.InnerPowerMainLevel)
 		{
 			return true;
 		}
-		if (m_commonCompWeapon._0024vDC() < _1.WeaponEnhanceLevel)
+		if (m_commonCompWeapon._0024QiC() < _1.WeaponEnhanceLevel)
 		{
 			return true;
 		}
-		if ((from characterEquipInfo in m_compEquip._0024Bhd()
+		if ((from characterEquipInfo in m_compEquip._0024eLd()
 			where characterEquipInfo.Section < _1.EquipEnhanceLevel
 			select characterEquipInfo).Any())
 		{

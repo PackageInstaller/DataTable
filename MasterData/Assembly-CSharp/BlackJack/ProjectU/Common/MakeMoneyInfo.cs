@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public sealed class MakeMoneyInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private int _0024xkA;
+	private int _0024HlA;
 
 	[CompilerGenerated]
-	private int _0024XkA;
+	private int _0024ilA;
 
 	[CompilerGenerated]
-	private int _0024ykA;
+	private int _0024IlA;
 
 	[CompilerGenerated]
-	private int _0024YkA;
+	private int _0024jlA;
 
 	[CompilerGenerated]
-	private int _0024zkA;
+	private int _0024JlA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024ZkA;
+	private readonly Dictionary<int, int> _0024klA;
 
 	public int HighestScore
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xkA;
+			return _0024HlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xkA = value;
+			_0024HlA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public sealed class MakeMoneyInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024XkA;
+			return _0024ilA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XkA = value;
+			_0024ilA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public sealed class MakeMoneyInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024ykA;
+			return _0024IlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ykA = value;
+			_0024IlA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public sealed class MakeMoneyInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024YkA;
+			return _0024jlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YkA = value;
+			_0024jlA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public sealed class MakeMoneyInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024zkA;
+			return _0024JlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zkA = value;
+			_0024JlA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public sealed class MakeMoneyInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZkA;
+			return _0024klA;
 		}
 	}
 
 	public MakeMoneyInfo()
 	{
-		_0024ZkA = new Dictionary<int, int>();
+		_0024klA = new Dictionary<int, int>();
 	}
 }

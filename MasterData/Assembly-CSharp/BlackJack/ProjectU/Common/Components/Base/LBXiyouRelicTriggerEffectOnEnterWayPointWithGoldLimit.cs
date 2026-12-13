@@ -7,26 +7,26 @@ public class LBXiyouRelicTriggerEffectOnEnterWayPointWithGoldLimit : LBXiyouReli
 	{
 	}
 
-	public void _0024jdd(XiyouEvent _1)
+	public void _0024lHd(XiyouEvent _1)
 	{
-		if (_1 is XiyouEventSelectWayPoint && m_env._0024Qke() < _0024Vnc())
+		if (_1 is XiyouEventSelectWayPoint && m_env._0024KQe() < _0024Nrc())
 		{
-			_0024Unc();
+			_0024Mrc();
 		}
 	}
 
-	private void _0024Unc()
+	private void _0024Mrc()
 	{
-		m_env._0024qke(_0024vnc());
+		m_env._0024kQe(_0024nrc());
 	}
 
-	private int _0024vnc()
+	private int _0024nrc()
 	{
-		return _0024Qnc().P1;
+		return _0024Irc().P1;
 	}
 
-	private int _0024Vnc()
+	private int _0024Nrc()
 	{
-		return _0024Qnc().P2;
+		return _0024Irc().P2;
 	}
 }

@@ -252,7 +252,7 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 			int _2 = 0;
 			if (configDataGDTribulationDialogInfo.HideCond != null && configDataGDTribulationDialogInfo.HideCond.Count != 0)
 			{
-				return GameStaticVar.gamePlayer._0024kkD(configDataGDTribulationDialogInfo.HideCond, out _2);
+				return GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.HideCond, out _2);
 			}
 			return false;
 		}
@@ -273,7 +273,7 @@ public class GDTribulationParallaxMapPathPointUIController : UIControllerBase
 				return false;
 			}
 			int _2 = 0;
-			return GameStaticVar.gamePlayer._0024kkD(configDataGDTribulationDialogInfo.ShowCond, out _2);
+			return GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.ShowCond, out _2);
 		}
 		return GDTribulationMainUtil.IsLevelUnlock(_1, ConfigId);
 	}

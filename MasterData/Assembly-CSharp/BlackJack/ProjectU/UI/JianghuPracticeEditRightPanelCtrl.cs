@@ -193,7 +193,7 @@ public class JianghuPracticeEditRightPanelCtrl : UIControllerBase
 				jianghuPracticeEditEventCtrl.InitView(_1.get_Item(i));
 			}
 		}
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_EventEditableNumFormat);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_EventEditableNumFormat);
 		m_editValueText.text = string.Format(format, _1.GetCouldEditCount(), _1.GetMaxEditCount());
 		m_maxPageNum = (int)Mathf.Ceil(m_eventInfoCache.Count / s_numPerPageLimit);
 		m_pageText.text = string.Format(s_pageTextFormat, m_pageIndex, m_maxPageNum);
@@ -235,7 +235,7 @@ public class JianghuPracticeEditRightPanelCtrl : UIControllerBase
 		{
 			EventOnSaveOneEventEdit(_1, _1, _1.m_prevActorList);
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.JianghuPracticeRightPanelEventCancelClicked);
+		Singleton<EventManager>.Instance._0024vNb(EventID.JianghuPracticeRightPanelEventCancelClicked);
 	}
 
 	private void OnChangeHeroConfig(JianghuPracticeEditEventCtrl _1)
@@ -250,7 +250,7 @@ public class JianghuPracticeEditRightPanelCtrl : UIControllerBase
 				item.SetBlackCover(_1: true);
 			}
 		}
-		Singleton<EventManager>.Instance._0024tNb(EventID.JianghuPracticeRightPanelEventChangeClicked, _1.GetCurCfg(), _1.GetHeroGroupCtrl(), m_eventInfoCache);
+		Singleton<EventManager>.Instance._0024WNb(EventID.JianghuPracticeRightPanelEventChangeClicked, _1.GetCurCfg(), _1.GetHeroGroupCtrl(), m_eventInfoCache);
 	}
 
 	private void OnCancelEditClicked(JianghuPracticeEditEventCtrl _1)
@@ -262,7 +262,7 @@ public class JianghuPracticeEditRightPanelCtrl : UIControllerBase
 		{
 			item.SetBlackCover(_1: false);
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.JianghuPracticeRightPanelEventCancelClicked);
+		Singleton<EventManager>.Instance._0024vNb(EventID.JianghuPracticeRightPanelEventCancelClicked);
 	}
 
 	public int GetCurSelectedEventId()

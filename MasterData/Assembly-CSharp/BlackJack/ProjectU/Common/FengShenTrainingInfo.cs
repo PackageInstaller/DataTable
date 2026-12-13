@@ -15,12 +15,12 @@ public class FengShenTrainingInfo
 	public List<FengShenTrainingExecInstructionInfo> ExecInstructionInfos = new List<FengShenTrainingExecInstructionInfo>();
 
 	[CompilerGenerated]
-	private int _0024NfA;
+	private int _0024QfA;
 
 	public List<int> TrainingSkillIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024ofA;
+	private int _0024rfA;
 
 	public List<FengShenEffectGroupInfo> EventEffectGroups = new List<FengShenEffectGroupInfo>();
 
@@ -29,12 +29,12 @@ public class FengShenTrainingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NfA;
+			return _0024QfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NfA = value;
+			_0024QfA = value;
 		}
 	}
 
@@ -43,16 +43,16 @@ public class FengShenTrainingInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ofA;
+			return _0024rfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ofA = value;
+			_0024rfA = value;
 		}
 	}
 
-	public FengShenTrainingInfo _0024BHb()
+	public FengShenTrainingInfo _0024eHb()
 	{
 		FengShenTrainingInfo fengShenTrainingInfo = new FengShenTrainingInfo();
 		foreach (KeyValuePair<FengShenTrainingPropertyType, int> property in Properties)

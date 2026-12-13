@@ -61,12 +61,12 @@ public class MLActivityLevelDesUICtrl : UIControllerBase
 		if (activityInfo != null)
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			if (!activityInfo._0024JCe(currServerTime) || activityInfo._0024iCe(currServerTime))
+			if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
 			{
 				flag = true;
 			}
 		}
-		m_txtTitle.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_txtTitle.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		m_storyItemCtrl.SetActiveSafely(_1: false);
 		m_battleItemCtrl.SetActiveSafely(_1: false);
 		m_battleRepeatItemCtrl.SetActiveSafely(_1: false);
@@ -78,7 +78,7 @@ public class MLActivityLevelDesUICtrl : UIControllerBase
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
 			if (configDataUnrealSeaLevelInfo != null)
 			{
-				flag2 = projectUPlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID);
+				flag2 = projectUPlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
 				m_storyItemCtrl.ShowItem(_1.ActivityID, configDataUnrealSeaBattleSectionInfo, configDataUnrealSeaLevelInfo, m_itemPool, flag);
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next);
 				if (configDataUnrealSeaLevelInfo2 != null)
@@ -93,14 +93,14 @@ public class MLActivityLevelDesUICtrl : UIControllerBase
 						ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo2.Next);
 						if (configDataUnrealSeaLevelInfo3 != null && configDataUnrealSeaLevelInfo3.LoopStage)
 						{
-							m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo3, _1.ActivityID, PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo2.ID), m_itemPool, flag);
+							m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo3, _1.ActivityID, PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo2.ID), m_itemPool, flag);
 						}
 					}
 				}
 			}
 		}
 		m_uiTxtState.SetToUIStateExtra(flag2 ? "Normal" : "None");
-		m_txtDesc.text = ConfigDataUtils._0024kGb(_1.ScenarioStrKey);
+		m_txtDesc.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
 		m_Cfg = _1;
 	}
 

@@ -7,21 +7,21 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ICliqueChallengeDataContainerBase
 {
-	CliqueChallenge _0024Zpe();
+	CliqueChallenge _0024TVe();
 
-	CliqueChallengeSparringMatchInfo _0024aPe(int _1, bool _1);
+	CliqueChallengeSparringMatchInfo _0024uVe(int _1, bool _1);
 
-	void _0024APe(int _1, int _1, int _1);
+	void _0024UVe(int _1, int _1, int _1);
 
-	void _0024bPe(int _1, IEnumerable<int> _1, DateTime _1);
+	void _0024vVe(int _1, IEnumerable<int> _1, DateTime _1);
 
-	void _0024BPe(int _1, int _1);
+	void _0024VVe(int _1, int _1);
 
-	CliqueChallengeSMatchChallengeInfo _0024cPe(int _1, bool _1);
+	CliqueChallengeSMatchChallengeInfo _0024wVe(int _1, bool _1);
 
-	void _0024CPe(int _1, int _1, int _1);
+	void _0024WVe(int _1, int _1, int _1);
 
-	DateTime _0024dPe(CliqueChallengeCliqueType _1, DateTime _1, int _1, int _1);
+	DateTime _0024xVe(CliqueChallengeCliqueType _1, DateTime _1, int _1, int _1);
 
-	CliqueChallengeCollectLimitOpenInfo _0024DPe(CliqueChallengeCliqueType _1);
+	CliqueChallengeCollectLimitOpenInfo _0024XVe(CliqueChallengeCliqueType _1);
 }

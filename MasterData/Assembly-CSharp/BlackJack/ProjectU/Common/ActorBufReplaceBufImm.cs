@@ -9,19 +9,19 @@ public class ActorBufReplaceBufImm : ActorBufReplaceBuf
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Wr(), _0024Pr(), _0024qr());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024wr(), _0024pr(), _0024Pr());
 	}
 
-	protected int _0024Wr()
+	protected int _0024wr()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 }

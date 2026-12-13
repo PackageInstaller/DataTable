@@ -7,22 +7,22 @@ public abstract class GuildLogDataContainerBase : IGuildLogDataContainerBase
 {
 	private GuildLogDataSectionBase _0024zf;
 
-	public void _0024WG(GuildLogDataSectionBase _1)
+	public void _0024xG(GuildLogDataSectionBase _1)
 	{
 		_0024zf = _1;
 	}
 
-	public void _0024CYc(GuildLogInfo _1)
+	public void _0024YCC(GuildLogInfo _1)
 	{
-		_0024zf._0024Eh(_1);
+		_0024zf._0024fh(_1);
 	}
 
-	public void _0024dYc()
+	public void _0024zCC()
 	{
-		_0024zf._0024fh();
+		_0024zf._0024Fh();
 	}
 
-	public IEnumerable<GuildLogInfo> _0024DYc()
+	public IEnumerable<GuildLogInfo> _0024ZCC()
 	{
 		return _0024zf.m_guildLogs;
 	}

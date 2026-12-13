@@ -169,7 +169,7 @@ public class CusGiftCtrl : UIControllerBase
 			{
 				return false;
 			}
-			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024uTD(itemSel.ItemCfg.ID, out var _2);
+			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(itemSel.ItemCfg.ID, out var _2);
 			if (_2 != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(_2);
@@ -201,8 +201,8 @@ public class CusGiftCtrl : UIControllerBase
 	{
 		itemSel.ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		itemSel.StoreItem = projectUPlayerContext.GamePlayer._0024TTD(_1);
-		m_txtName.SetTextSafely(ConfigDataUtils._0024kGb(itemSel.ItemCfg.NameStrKey));
+		itemSel.StoreItem = projectUPlayerContext.GamePlayer._0024lzD(_1);
+		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(itemSel.ItemCfg.NameStrKey));
 		m_txtLimit1.SetTextSafely(itemSel.BoughtCount.ToString());
 		m_txtLimit2.SetTextSafely(itemSel.MaxCount.ToString());
 		m_goDiscountLabel.SetActiveSafely(itemSel.ItemCfg.Lable == LabelType.LabelType_Discount);

@@ -70,7 +70,7 @@ public class GuildBattleStageProcessItemUIController : UIControllerBase
 				dateTime = GuildBattleUtil.GetStageStartTime(GuildBattleStage.Battle_4);
 				break;
 			}
-			m_dayText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TheDayth), (currServerTime - dateTime).Days + 1);
+			m_dayText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TheDayth), (currServerTime - dateTime).Days + 1);
 		}
 	}
 

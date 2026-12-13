@@ -70,7 +70,7 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string RewardTitlesStrKey
@@ -85,7 +85,7 @@ public sealed class ConfigDataRechargeRebatesMultiRewardsInfo : IMessage<ConfigD
 		}
 	}
 
-	public string RewardTitles => ConfigDataUtils._0024kGb(RewardTitlesStrKey);
+	public string RewardTitles => ConfigDataUtils._0024MGb(RewardTitlesStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRechargeRebatesMultiRewardsInfo()

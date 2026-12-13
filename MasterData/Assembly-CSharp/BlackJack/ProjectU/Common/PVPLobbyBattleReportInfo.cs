@@ -7,36 +7,36 @@ namespace BlackJack.ProjectU.Common;
 public class PVPLobbyBattleReportInfo : BattleReportInfoBase
 {
 	[CompilerGenerated]
-	private string _0024TMA;
+	private string _0024eNA;
 
 	[CompilerGenerated]
-	private PVPLobbyPlayerSimpleInfo _0024uMA;
+	private PVPLobbyPlayerSimpleInfo _0024ENA;
 
 	[CompilerGenerated]
-	private PVPLobbyPlayerSimpleInfo _0024UMA;
+	private PVPLobbyPlayerSimpleInfo _0024fNA;
 
 	[CompilerGenerated]
-	private int _0024vMA;
+	private int _0024FNA;
 
 	[CompilerGenerated]
-	private string _0024VMA;
+	private string _0024gNA;
 
 	public Dictionary<GameInitParamType, int> BattleParamExt = new Dictionary<GameInitParamType, int>();
 
 	[CompilerGenerated]
-	private PVPLobbyBattleModeType _0024wMA;
+	private PVPLobbyBattleModeType _0024GNA;
 
 	public string ReportName
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TMA;
+			return _0024eNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TMA = value;
+			_0024eNA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class PVPLobbyBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024uMA;
+			return _0024ENA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uMA = value;
+			_0024ENA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class PVPLobbyBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024UMA;
+			return _0024fNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UMA = value;
+			_0024fNA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class PVPLobbyBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024vMA;
+			return _0024FNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vMA = value;
+			_0024FNA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class PVPLobbyBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024VMA;
+			return _0024gNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VMA = value;
+			_0024gNA = value;
 		}
 	}
 
@@ -101,18 +101,18 @@ public class PVPLobbyBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024wMA;
+			return _0024GNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wMA = value;
+			_0024GNA = value;
 		}
 	}
 
 	public override BattleRecordType BattleRecordType => BattleRecordType.PVPLobby;
 
-	public override string _0024ACd(string _1)
+	public override string _0024Chd(string _1)
 	{
 		if (_1 == AttackerInfo.UserId)
 		{
@@ -121,7 +121,7 @@ public class PVPLobbyBattleReportInfo : BattleReportInfoBase
 		return AttackerInfo.Name;
 	}
 
-	public PVPLobbyPlayerSimpleInfo _0024nkb(string _1)
+	public PVPLobbyPlayerSimpleInfo _0024Qkb(string _1)
 	{
 		if (_1 == AttackerInfo.UserId)
 		{

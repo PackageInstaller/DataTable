@@ -15,46 +15,46 @@ public abstract class ActorBufRankUpBuf2OtherBuf : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override void _0024oFC()
+	protected override void _0024KkC()
 	{
-		m_bufEffectTargetsCollector._0024vFC();
-		_0024vQ();
+		m_bufEffectTargetsCollector._0024RkC();
+		_0024UQ();
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		return _0024nFC().Count > 0;
+		return _0024JkC().Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024VQ());
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024vQ());
 		if (configDataBufCategorySetInfo == null)
 		{
 			return;
 		}
 		RepeatedField<BufCategory> categories = configDataBufCategorySetInfo.Categories;
-		m_owner._0024bab();
-		BattleActorBase battleActorBase = _0024nFC().FirstOrDefault();
+		m_owner._0024Cab();
+		BattleActorBase battleActorBase = _0024JkC().FirstOrDefault();
 		if (!(battleActorBase is BattleActorChar battleActorChar))
 		{
 			return;
 		}
-		int num = _0024wQ();
+		int num = _0024VQ();
 		if (num == 0)
 		{
 			return;
 		}
 		int num2 = ((num > 0) ? num : int.MaxValue);
 		List<ActorBufBase> list = null;
-		foreach (ActorBufBase item in battleActorBase._0024uBC())
+		foreach (ActorBufBase item in battleActorBase._0024PgC())
 		{
-			if (ConfigDataLoader.Instance.GetActorBufRankInfo(item._0024wK()) != null && (_0024XQ() != 1 || (item._0024Zl() && item.TurnAfterSteal == 0)) && item._0024Dl(categories) && item.Config.LifeTime > 0)
+			if (ConfigDataLoader.Instance.GetActorBufRankInfo(item._0024wK()) != null && (_0024xQ() != 1 || (item._0024Zl() && item.TurnAfterSteal == 0)) && item._0024Dl(categories) && item.Config.LifeTime > 0)
 			{
 				if (list == null)
 				{
@@ -68,7 +68,7 @@ public abstract class ActorBufRankUpBuf2OtherBuf : ActorBufTriggerable
 			return;
 		}
 		int num3 = 0;
-		ShuffleTools._0024wf(_0024El(), list, out var );
+		ShuffleTools._0024Wf(_0024El(), list, out var );
 		foreach (ActorBufBase item2 in )
 		{
 			if (num3 >= num2)
@@ -93,38 +93,38 @@ public abstract class ActorBufRankUpBuf2OtherBuf : ActorBufTriggerable
 			if (num8 != -1)
 			{
 				int num9 = -1;
-				num9 = ((_0024xQ() != 0) ? (num8 - _0024WQ()) : (num8 + _0024WQ()));
+				num9 = ((_0024WQ() != 0) ? (num8 - _0024wQ()) : (num8 + _0024wQ()));
 				num9 = ((num9 < num7) ? num7 : num9);
 				num9 = ((num9 > num6) ? num6 : num9);
 				if (num8 != num9)
 				{
 					int num10 = actorBufRankInfo.get_Item(num9);
-					battleActorChar.BattleActorBufContainer._0024JcC(item2);
+					battleActorChar.BattleActorBufContainer._0024fGC(item2);
 					BuffExtraLifeTimeSetByThisInfoWhenAttach buffExtraLifeTimeSetByThisInfoWhenAttach = new BuffExtraLifeTimeSetByThisInfoWhenAttach(flag);
-					ActorBufTriggerHelper._0024Yu(battleActorChar, num10, num5, num4, BufSrcType.BuffApply, m_srcActorChar, null, this, buffExtraLifeTimeSetByThisInfoWhenAttach);
+					ActorBufTriggerHelper._0024yu(battleActorChar, num10, num5, num4, BufSrcType.BuffApply, m_srcActorChar, null, this, buffExtraLifeTimeSetByThisInfoWhenAttach);
 					num3++;
 				}
 			}
 		}
-		m_owner._0024bab();
+		m_owner._0024Cab();
 	}
 
-	public override List<BattleActorBase> _0024nFC()
+	public override List<BattleActorBase> _0024JkC()
 	{
-		return m_bufEffectTargetsCollector._0024YGC();
+		return m_bufEffectTargetsCollector._0024vlC();
 	}
 
-	protected void _0024vQ()
+	protected void _0024UQ()
 	{
-		m_bufEffectTargetsCollector._0024yGC();
+		m_bufEffectTargetsCollector._0024UlC();
 	}
 
-	protected int _0024VQ()
+	protected int _0024vQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024wQ()
+	protected int _0024VQ()
 	{
 		if (m_confInfo.FuncParams.Count <= 1)
 		{
@@ -133,7 +133,7 @@ public abstract class ActorBufRankUpBuf2OtherBuf : ActorBufTriggerable
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected int _0024WQ()
+	protected int _0024wQ()
 	{
 		if (m_confInfo.FuncParams.Count <= 2)
 		{
@@ -142,7 +142,7 @@ public abstract class ActorBufRankUpBuf2OtherBuf : ActorBufTriggerable
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected int _0024xQ()
+	protected int _0024WQ()
 	{
 		if (m_confInfo.FuncParams.Count <= 3)
 		{
@@ -151,7 +151,7 @@ public abstract class ActorBufRankUpBuf2OtherBuf : ActorBufTriggerable
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected int _0024XQ()
+	protected int _0024xQ()
 	{
 		if (m_confInfo.FuncParams.Count <= 4)
 		{

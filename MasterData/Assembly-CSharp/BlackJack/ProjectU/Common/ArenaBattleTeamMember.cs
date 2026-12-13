@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaBattleTeamMember : IArenaBattleTeamMember, ITeamMember
 {
 	[CompilerGenerated]
-	private string _0024dSA;
+	private string _0024NtA;
 
 	[CompilerGenerated]
-	private int _0024DSA;
+	private int _0024otA;
 
 	[CompilerGenerated]
-	private string _0024eSA;
+	private string _0024OtA;
 
 	[CompilerGenerated]
-	private int _0024ESA;
+	private int _0024ptA;
 
 	public string Name
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dSA;
+			return _0024NtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dSA = value;
+			_0024NtA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class ArenaBattleTeamMember : IArenaBattleTeamMember, ITeamMember
 		[CompilerGenerated]
 		get
 		{
-			return _0024DSA;
+			return _0024otA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DSA = value;
+			_0024otA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class ArenaBattleTeamMember : IArenaBattleTeamMember, ITeamMember
 		[CompilerGenerated]
 		get
 		{
-			return _0024eSA;
+			return _0024OtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eSA = value;
+			_0024OtA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class ArenaBattleTeamMember : IArenaBattleTeamMember, ITeamMember
 		[CompilerGenerated]
 		get
 		{
-			return _0024ESA;
+			return _0024ptA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ESA = value;
+			_0024ptA = value;
 		}
 	}
 }

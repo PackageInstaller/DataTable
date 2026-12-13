@@ -10,11 +10,11 @@ public class RaffleDataSectionBase : DataSection
 	{
 		RaffleData.RegEventOnDataUpdate(() =>
 		{
-			_0024scd();
+			_0024uGd();
 		});
 	}
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Raffle;
 	}
@@ -25,8 +25,8 @@ public class RaffleDataSectionBase : DataSection
 		RaffleData = null;
 	}
 
-	private void _0024mrc()
+	private void _0024hVc()
 	{
-		_0024scd();
+		_0024uGd();
 	}
 }

@@ -142,6 +142,6 @@ public sealed class CharacterSkinUnLockUITask : UITask
 		{
 			m_skinConf = uIIntentCustom.GetClassParam<ConfigDataCharacterSkinInfo>("ConfigDataCharacterSkinInfo");
 		}
-		m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
+		m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterGrowSetUp);
 	}
 }

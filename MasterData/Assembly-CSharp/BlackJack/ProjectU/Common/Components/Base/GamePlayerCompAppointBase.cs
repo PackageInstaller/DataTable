@@ -9,7 +9,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlayerCompAppointBase, IGamePlayerComp, IGamePlayerAppointBase
 {
-	private IAppointDataContainerBase _0024iFb;
+	private IAppointDataContainerBase _0024HHb;
 
 	protected IGamePlayerCompBagBase m_compBagBase;
 
@@ -26,33 +26,33 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 	protected IGamePlayerCompConditionBase m_compConditionBase;
 
 	[CompilerGenerated]
-	private Action<AppointCompleteInfo> _0024IFb;
+	private Action<AppointCompleteInfo> _0024iHb;
 
 	public event Action<AppointCompleteInfo> EventOnAppointCompleted
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<AppointCompleteInfo> action = _0024IFb;
+			Action<AppointCompleteInfo> action = _0024iHb;
 			Action<AppointCompleteInfo> action2;
 			do
 			{
 				action2 = action;
 				Action<AppointCompleteInfo> value2 = (Action<AppointCompleteInfo>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024IFb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024iHb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<AppointCompleteInfo> action = _0024IFb;
+			Action<AppointCompleteInfo> action = _0024iHb;
 			Action<AppointCompleteInfo> action2;
 			do
 			{
 				action2 = action;
 				Action<AppointCompleteInfo> value2 = (Action<AppointCompleteInfo>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024IFb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024iHb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -74,19 +74,19 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		{
 			return false;
 		}
-		IGamePlayerCompOwner gamePlayerCompOwner = _0024kPB();
-		_0024iFb = gamePlayerCompOwner._0024fmd();
-		m_compBagBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompBagBase>("Bag");
-		m_compCharacterBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompCharacterBase>("Character");
-		m_compSecretsDailyCopyBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
-		m_compRiftBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompRiftBase>("Rift");
-		m_compBasicCtxBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compConditionBase = gamePlayerCompOwner._0024ikD<IGamePlayerCompConditionBase>("Condition");
+		IGamePlayerCompOwner gamePlayerCompOwner = _0024fQB();
+		_0024HHb = gamePlayerCompOwner._0024iQd();
+		m_compBagBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBagBase>("Bag");
+		m_compCharacterBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompCharacterBase>("Character");
+		m_compSecretsDailyCopyBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
+		m_compRiftBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompRiftBase>("Rift");
+		m_compBasicCtxBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compConditionBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompConditionBase>("Condition");
 		return true;
 	}
 
-	public bool _0024tbD(int _1, int _1, List<int> _1, out int _1)
+	public bool _0024RgD(int _1, int _1, List<int> _1, out int _1)
 	{
 		ConfigDataAppointInfo configDataAppointInfo = ConfigDataLoader.Instance.GetConfigDataAppointInfo(_1);
 		if (configDataAppointInfo == null)
@@ -94,7 +94,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 			_1 = -111;
 			return false;
 		}
-		if (_0024iFb._0024OLe().State != AppointState.NotRunning)
+		if (_0024HHb._0024Ise().State != AppointState.NotRunning)
 		{
 			_1 = 14206;
 			return false;
@@ -105,16 +105,16 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 			switch (configDataAppointInfo.FunctionType)
 			{
 			case GameFunctionType.GameFunctionType_ExpInstance:
-				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compSecretsDailyCopyBase._0024hSD(SecretsCopyType.SecretsCopyType_ExpInstance, num));
+				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compSecretsDailyCopyBase._0024YXD(SecretsCopyType.SecretsCopyType_ExpInstance, num));
 				break;
 			case GameFunctionType.GameFunctionType_CreateLife:
-				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compSecretsDailyCopyBase._0024hSD(SecretsCopyType.SecretsCopyType_CreateLife, num));
+				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compSecretsDailyCopyBase._0024YXD(SecretsCopyType.SecretsCopyType_CreateLife, num));
 				break;
 			case GameFunctionType.GameFunctionType_SpiritLight:
-				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compSecretsDailyCopyBase._0024hSD(SecretsCopyType.SecretsCopyType_SpiritLight, num));
+				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compSecretsDailyCopyBase._0024YXD(SecretsCopyType.SecretsCopyType_SpiritLight, num));
 				break;
 			case GameFunctionType.GameFunctionType_Rift:
-				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compRiftBase._0024aRD(num));
+				flag = configDataAppointInfo.RelatedLevelIdList.Exists((int num) => m_compRiftBase._0024RWD(num));
 				break;
 			default:
 				_1 = -33;
@@ -126,7 +126,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 				return false;
 			}
 		}
-		if (!m_compConditionBase._0024kkD(configDataAppointInfo.UnlockCond, out _1))
+		if (!m_compConditionBase._0024aPD(configDataAppointInfo.UnlockCond, out _1))
 		{
 			return false;
 		}
@@ -140,7 +140,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 			_1 = -33;
 			return false;
 		}
-		if (!m_compBasicCtxBase._0024bDD(configDataAppointInfo.EnergyCost))
+		if (!m_compBasicCtxBase._0024ZiD(configDataAppointInfo.EnergyCost))
 		{
 			_1 = 2005;
 			return false;
@@ -150,25 +150,25 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 			_1 = 14209;
 			return false;
 		}
-		if (m_compBagBase._0024tcD())
+		if (m_compBagBase._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		if (configDataAppointInfo.AppointType == AppointType.AppointType_Soul && m_compBagBase._0024scD(BagType.BagType_Soul))
+		if (configDataAppointInfo.AppointType == AppointType.AppointType_Soul && m_compBagBase._0024QhD(BagType.BagType_Soul))
 		{
 			_1 = 3015;
 			return false;
 		}
 		foreach (int item in _1)
 		{
-			IStaticActor actor = m_compCharacterBase._0024ahD(item);
+			IStaticActor actor = m_compCharacterBase._0024qmD(item);
 			if (actor == null)
 			{
 				_1 = 1026;
 				return false;
 			}
-			if (!configDataAppointInfo.HeroRarity.Exists((int num) => num == (int)actor._0024IbC()))
+			if (!configDataAppointInfo.HeroRarity.Exists((int num) => num == (int)actor._0024EFC()))
 			{
 				_1 = 14202;
 				return false;
@@ -183,9 +183,9 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024TbD(out int _1)
+	public bool _0024sgD(out int _1)
 	{
-		if (_0024iFb._0024OLe().State != AppointState.Running)
+		if (_0024HHb._0024Ise().State != AppointState.Running)
 		{
 			_1 = 14203;
 			return false;
@@ -194,7 +194,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024ubD(GameFunctionType _1, bool _1, out int _1)
+	public bool _0024SgD(GameFunctionType _1, bool _1, out int _1)
 	{
 		ConfigDataAppointRelatedFunctionInfo appointFunctionInfoByFunctionType = ConfigDataLoader.Instance.GetAppointFunctionInfoByFunctionType(_1);
 		if (appointFunctionInfoByFunctionType == null)
@@ -211,7 +211,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024UbD(GameFunctionType _1, out int _1)
+	public bool _0024tgD(GameFunctionType _1, out int _1)
 	{
 		if (_1 != GameFunctionType.GameFunctionType_None)
 		{
@@ -231,11 +231,11 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024vbD(int _1, out int _1)
+	public bool _0024TgD(int _1, out int _1)
 	{
 		if (_1 > 0)
 		{
-			BagItem bagItem = m_compBagBase._0024KcD<BagItem>(ItemType.ItemType_Item, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EngeryFishItemId));
+			BagItem bagItem = m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_Item, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EngeryFishItemId));
 			if (bagItem == null || bagItem.m_count < _1)
 			{
 				_1 = 3002;
@@ -249,7 +249,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 				_1 = -33;
 				return false;
 			}
-			if (-_1 > _0024iFb._0024PLe())
+			if (-_1 > _0024HHb._0024Jse())
 			{
 				_1 = 3002;
 				return false;
@@ -259,7 +259,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public bool _0024VbD(int _1, out int _1)
+	public bool _0024ugD(int _1, out int _1)
 	{
 		_1 = 0;
 		if (_1 <= 0)
@@ -267,12 +267,12 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 			_1 = -33;
 			return false;
 		}
-		if (m_compBasicCtxBase._0024ADD() < _1)
+		if (m_compBasicCtxBase._0024ziD() < _1)
 		{
 			_1 = 2025;
 			return false;
 		}
-		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_AppointEnergyBoxMax) - _0024iFb._0024QLe();
+		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_AppointEnergyBoxMax) - _0024HHb._0024Kse();
 		if (_1 > num)
 		{
 			_1 = 2027;
@@ -281,19 +281,19 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	protected void _0024DkB(int _1)
+	protected void _0024ClB(int _1)
 	{
 		if (_1 > 0)
 		{
-			m_compBasicCtxBase._0024DeD(-1 * _1, GameFunctionType.GameFunctionType_Appoint, _1: false, "2");
-			_0024iFb._0024qLe(_1 + _0024iFb._0024QLe());
+			m_compBasicCtxBase._0024cjD(-1 * _1, GameFunctionType.GameFunctionType_Appoint, _1: false, "2");
+			_0024HHb._0024kse(_1 + _0024HHb._0024Kse());
 		}
 	}
 
-	public bool _0024ekB(out int _1)
+	public bool _0024dlB(out int _1)
 	{
 		_1 = 0;
-		if (_0024iFb._0024OLe().State != AppointState.Complete)
+		if (_0024HHb._0024Ise().State != AppointState.Complete)
 		{
 			_1 = 14206;
 			return false;
@@ -301,11 +301,11 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return true;
 	}
 
-	public GameFunctionType _0024wbD(GameFunctionType _1)
+	public GameFunctionType _0024UgD(GameFunctionType _1)
 	{
-		foreach (GameFunctionType item in _0024HkB(_1))
+		foreach (GameFunctionType item in _0024GlB(_1))
 		{
-			if (_0024xbD(item) > 0)
+			if (_0024VgD(item) > 0)
 			{
 				return item;
 			}
@@ -313,29 +313,29 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return GameFunctionType.GameFunctionType_None;
 	}
 
-	public int _0024WbD(GameFunctionType _1)
+	public int _0024vgD(GameFunctionType _1)
 	{
 		return _1 switch
 		{
-			GameFunctionType.GameFunctionType_ExpInstance => m_compSecretsDailyCopyBase._0024HSD(SecretsCopyType.SecretsCopyType_ExpInstance), 
-			GameFunctionType.GameFunctionType_CreateLife => m_compSecretsDailyCopyBase._0024HSD(SecretsCopyType.SecretsCopyType_CreateLife), 
-			GameFunctionType.GameFunctionType_SpiritLight => m_compSecretsDailyCopyBase._0024HSD(SecretsCopyType.SecretsCopyType_SpiritLight), 
+			GameFunctionType.GameFunctionType_ExpInstance => m_compSecretsDailyCopyBase._0024zXD(SecretsCopyType.SecretsCopyType_ExpInstance), 
+			GameFunctionType.GameFunctionType_CreateLife => m_compSecretsDailyCopyBase._0024zXD(SecretsCopyType.SecretsCopyType_CreateLife), 
+			GameFunctionType.GameFunctionType_SpiritLight => m_compSecretsDailyCopyBase._0024zXD(SecretsCopyType.SecretsCopyType_SpiritLight), 
 			_ => 0, 
 		};
 	}
 
-	public int _0024xbD(GameFunctionType _1)
+	public int _0024VgD(GameFunctionType _1)
 	{
 		return _1 switch
 		{
-			GameFunctionType.GameFunctionType_ExpInstance => m_compSecretsDailyCopyBase._0024iSD(SecretsCopyType.SecretsCopyType_ExpInstance), 
-			GameFunctionType.GameFunctionType_CreateLife => m_compSecretsDailyCopyBase._0024iSD(SecretsCopyType.SecretsCopyType_CreateLife), 
-			GameFunctionType.GameFunctionType_SpiritLight => m_compSecretsDailyCopyBase._0024iSD(SecretsCopyType.SecretsCopyType_SpiritLight), 
+			GameFunctionType.GameFunctionType_ExpInstance => m_compSecretsDailyCopyBase._0024ZXD(SecretsCopyType.SecretsCopyType_ExpInstance), 
+			GameFunctionType.GameFunctionType_CreateLife => m_compSecretsDailyCopyBase._0024ZXD(SecretsCopyType.SecretsCopyType_CreateLife), 
+			GameFunctionType.GameFunctionType_SpiritLight => m_compSecretsDailyCopyBase._0024ZXD(SecretsCopyType.SecretsCopyType_SpiritLight), 
 			_ => 0, 
 		};
 	}
 
-	public int _0024XbD(int _1)
+	public int _0024wgD(int _1)
 	{
 		ConfigDataAppointInfo configDataAppointInfo = ConfigDataLoader.Instance.GetConfigDataAppointInfo(_1);
 		if (configDataAppointInfo == null)
@@ -346,7 +346,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		int num2 = int.MaxValue;
 		foreach (int relatedLevelId in configDataAppointInfo.RelatedLevelIdList)
 		{
-			num2 = Math.Min(num2, _0024iFb._0024TLe(configDataAppointInfo.FunctionType, relatedLevelId));
+			num2 = Math.Min(num2, _0024HHb._0024Nse(configDataAppointInfo.FunctionType, relatedLevelId));
 		}
 		if (num2 != int.MaxValue)
 		{
@@ -355,24 +355,24 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		return num;
 	}
 
-	public void _0024ybD(GameFunctionType _1, int _1, int _1)
+	public void _0024WgD(GameFunctionType _1, int _1, int _1)
 	{
 		if (ConfigDataLoader.Instance.IsLevelIdNeedSavePassRoundForAppoint(_1, _1))
 		{
 			if (_1 <= 0)
 			{
-				_0024mPB("SaveLevelPassRoundForAppoint Invalid round = {0}", _1);
+				_0024hQB("SaveLevelPassRoundForAppoint Invalid round = {0}", _1);
 			}
 			else
 			{
-				_0024iFb._0024tLe(_1, _1, _1);
+				_0024HHb._0024nse(_1, _1, _1);
 			}
 		}
 	}
 
-	public void _0024YbD()
+	public void _0024xgD()
 	{
-		AppointInfo appointInfo = _0024iFb._0024OLe();
+		AppointInfo appointInfo = _0024HHb._0024Ise();
 		if (appointInfo.State == AppointState.Running)
 		{
 			appointInfo.LeftCompleteTimeSec = 0;
@@ -380,7 +380,7 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		}
 	}
 
-	protected void _0024EkB(int _1, int _1, List<int> _1, DateTime _1, int _1)
+	protected void _0024DlB(int _1, int _1, List<int> _1, DateTime _1, int _1)
 	{
 		AppointInfo appointInfo = new AppointInfo
 		{
@@ -391,60 +391,60 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 			CompleteTimeSecPerRound = _1,
 			LeftRound = _1 - 1,
 			TotalRound = _1,
-			OriginPlayerLevel = m_compBasicCtxBase._0024VdD(),
-			OriginPlayerExp = m_compBasicCtxBase._0024WdD()
+			OriginPlayerLevel = m_compBasicCtxBase._0024uiD(),
+			OriginPlayerExp = m_compBasicCtxBase._0024viD()
 		};
 		appointInfo.CharIds.AddRange(_1);
-		_0024iFb._0024oLe(appointInfo);
+		_0024HHb._0024ise(appointInfo);
 	}
 
-	protected void _0024fkB()
+	protected void _0024elB()
 	{
-		AppointInfo appointInfo = _0024iFb._0024OLe();
+		AppointInfo appointInfo = _0024HHb._0024Ise();
 		int num = ConfigDataLoader.Instance.GetConfigDataAppointInfo(appointInfo.AppointInfoId).PlayerExp * appointInfo.CompleteRound;
 		if (num > 0)
 		{
-			m_compBasicCtxBase._0024CeD(num, GameFunctionType.GameFunctionType_Appoint);
+			m_compBasicCtxBase._0024bjD(num, GameFunctionType.GameFunctionType_Appoint);
 		}
-		_0024iFb._0024oLe(new AppointInfo());
+		_0024HHb._0024ise(new AppointInfo());
 	}
 
-	protected void _0024FkB(GameFunctionType _1, bool _1)
+	protected void _0024ElB(GameFunctionType _1, bool _1)
 	{
-		_0024iFb._0024rLe(_1, _1);
+		_0024HHb._0024lse(_1, _1);
 	}
 
-	protected void _0024gkB(GameFunctionType _1)
+	protected void _0024flB(GameFunctionType _1)
 	{
-		_0024iFb._0024sLe(_1);
+		_0024HHb._0024mse(_1);
 	}
 
-	protected void _0024GkB(int _1)
+	protected void _0024FlB(int _1)
 	{
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EngeryFishItemId));
 		if (_1 > 0)
 		{
-			m_compBagBase._0024ocD(configDataItemInfo.ItemType, configDataItemInfo.ID, _1, GameFunctionType.GameFunctionType_Appoint);
+			m_compBagBase._0024MhD(configDataItemInfo.ItemType, configDataItemInfo.ID, _1, GameFunctionType.GameFunctionType_Appoint);
 		}
 		else
 		{
-			m_compBagBase._0024NcD(configDataItemInfo.ItemType, configDataItemInfo.ID, -_1, GameFunctionType.GameFunctionType_Appoint);
+			m_compBagBase._0024mhD(configDataItemInfo.ItemType, configDataItemInfo.ID, -_1, GameFunctionType.GameFunctionType_Appoint);
 		}
-		_0024iFb._0024pLe(_0024iFb._0024PLe() + _1);
+		_0024HHb._0024jse(_0024HHb._0024Jse() + _1);
 	}
 
-	protected void _0024hkB()
+	protected void _0024glB()
 	{
-		AppointInfo appointInfo = _0024iFb._0024OLe();
+		AppointInfo appointInfo = _0024HHb._0024Ise();
 		int num = ConfigDataLoader.Instance.GetConfigDataAppointInfo(appointInfo.AppointInfoId).PlayerExp * appointInfo.CompleteRound;
-		m_compBasicCtxBase._0024CeD(num, GameFunctionType.GameFunctionType_Appoint);
-		_0024iFb._0024oLe(new AppointInfo());
+		m_compBasicCtxBase._0024bjD(num, GameFunctionType.GameFunctionType_Appoint);
+		_0024HHb._0024ise(new AppointInfo());
 	}
 
-	protected IEnumerable<GameFunctionType> _0024HkB(GameFunctionType _1)
+	protected IEnumerable<GameFunctionType> _0024GlB(GameFunctionType _1)
 	{
-		List<GameFunctionType> list = new List<GameFunctionType>(_0024iFb._0024RLe());
-		GameFunctionType gameFunctionType = _0024iFb._0024SLe();
+		List<GameFunctionType> list = new List<GameFunctionType>(_0024HHb._0024Lse());
+		GameFunctionType gameFunctionType = _0024HHb._0024Mse();
 		if (gameFunctionType != GameFunctionType.GameFunctionType_None && list.Contains(gameFunctionType))
 		{
 			yield return gameFunctionType;
@@ -453,8 +453,8 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		{
 			list.Sort((GameFunctionType gameFunctionType2, GameFunctionType gameFunctionType3) =>
 			{
-				int num = _0024xbD(gameFunctionType2);
-				int num2 = _0024xbD(gameFunctionType3);
+				int num = _0024VgD(gameFunctionType2);
+				int num2 = _0024VgD(gameFunctionType3);
 				num = ((gameFunctionType2 == _1) ? int.MaxValue : num);
 				num2 = ((gameFunctionType3 == _1) ? int.MaxValue : num2);
 				return (num == num2) ? ConfigDataLoader.Instance.GetAppointFunctionInfoByFunctionType(gameFunctionType2).UseDailyRewardTimesPriority.CompareTo(ConfigDataLoader.Instance.GetAppointFunctionInfoByFunctionType(gameFunctionType3).UseDailyRewardTimesPriority) : num2.CompareTo(num);
@@ -466,32 +466,32 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		}
 	}
 
-	protected void _0024ikB(AppointCompleteInfo _1)
+	protected void _0024hlB(AppointCompleteInfo _1)
 	{
-		if (_0024IFb != null)
+		if (_0024iHb != null)
 		{
-			_0024IFb(_1);
+			_0024iHb(_1);
 		}
 	}
 
-	protected void _0024IkB(AppointCompleteInfo _1)
+	protected void _0024HlB(AppointCompleteInfo _1)
 	{
-		AppointInfo appointInfo = _0024iFb._0024OLe();
+		AppointInfo appointInfo = _0024HHb._0024Ise();
 		ConfigDataAppointInfo configDataAppointInfo = ConfigDataLoader.Instance.GetConfigDataAppointInfo(appointInfo.AppointInfoId);
 		if (_1.AutoUseBoxEnergyCount > 0)
 		{
-			_0024iFb._0024qLe(_0024iFb._0024QLe() - _1.AutoUseBoxEnergyCount);
-			m_compBasicCtxBase._0024deD(_1.AutoUseBoxEnergyCount, GameFunctionType.GameFunctionType_Appoint, _1: true, "2");
+			_0024HHb._0024kse(_0024HHb._0024Kse() - _1.AutoUseBoxEnergyCount);
+			m_compBasicCtxBase._0024BjD(_1.AutoUseBoxEnergyCount, GameFunctionType.GameFunctionType_Appoint, _1: true, "2");
 		}
 		if (_1.AutoUseEnergyFishCount > 0)
 		{
-			_0024iFb._0024pLe(_0024iFb._0024PLe() - _1.AutoUseEnergyFishCount);
+			_0024HHb._0024jse(_0024HHb._0024Jse() - _1.AutoUseEnergyFishCount);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EngeryFishItemId));
 			int num = _1.AutoUseEnergyFishCount * configDataItemInfo.FunParams.get_Item(0);
-			m_compBasicCtxBase._0024deD(num, GameFunctionType.GameFunctionType_Appoint, _1: true, "3");
+			m_compBasicCtxBase._0024BjD(num, GameFunctionType.GameFunctionType_Appoint, _1: true, "3");
 		}
-		m_compBasicCtxBase._0024deD(-configDataAppointInfo.EnergyCost, GameFunctionType.GameFunctionType_Appoint, _1: true, "1");
-		_0024zbD(_1);
+		m_compBasicCtxBase._0024BjD(-configDataAppointInfo.EnergyCost, GameFunctionType.GameFunctionType_Appoint, _1: true, "1");
+		_0024XgD(_1);
 		AppointRewardInfo item = new AppointRewardInfo
 		{
 			Rewards = _1.Rewards,
@@ -507,35 +507,35 @@ public abstract class GamePlayerCompAppointBase : GamePlayerCompBase, IGamePlaye
 		}
 		if (_1.NextStartTime != DateTime.MinValue)
 		{
-			_0024iFb._0024oLe(appointInfo);
+			_0024HHb._0024ise(appointInfo);
 		}
 		else
 		{
 			appointInfo.State = AppointState.Complete;
-			_0024iFb._0024oLe(appointInfo);
+			_0024HHb._0024ise(appointInfo);
 		}
-		m_compEventPipeBase._0024AnD(new GameEventDefault(GameEventIdDefine.AppointCompleted, _1.AppointInfoId));
+		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AppointCompleted, _1.AppointInfoId));
 	}
 
-	protected virtual void _0024zbD(AppointCompleteInfo _1)
+	protected virtual void _0024XgD(AppointCompleteInfo _1)
 	{
 	}
 
-	protected void _0024jkB(GameFunctionType _1)
+	protected void _0024ilB(GameFunctionType _1)
 	{
 		switch (_1)
 		{
 		case GameFunctionType.GameFunctionType_ExpInstance:
-			m_compSecretsDailyCopyBase._0024mSD(SecretsCopyType.SecretsCopyType_ExpInstance);
+			m_compSecretsDailyCopyBase._0024DyD(SecretsCopyType.SecretsCopyType_ExpInstance);
 			break;
 		case GameFunctionType.GameFunctionType_SpiritLight:
-			m_compSecretsDailyCopyBase._0024mSD(SecretsCopyType.SecretsCopyType_SpiritLight);
+			m_compSecretsDailyCopyBase._0024DyD(SecretsCopyType.SecretsCopyType_SpiritLight);
 			break;
 		case GameFunctionType.GameFunctionType_CreateLife:
-			m_compSecretsDailyCopyBase._0024mSD(SecretsCopyType.SecretsCopyType_CreateLife);
+			m_compSecretsDailyCopyBase._0024DyD(SecretsCopyType.SecretsCopyType_CreateLife);
 			break;
 		default:
-			_0024MPB("ReduceDailyRewardTimes invalid function type {0}", _1);
+			_0024HQB("ReduceDailyRewardTimes invalid function type {0}", _1);
 			break;
 		}
 	}

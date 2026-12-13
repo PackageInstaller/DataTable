@@ -31,12 +31,12 @@ public class HuanShouTermtemUIController : UIControllerBase
 		ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(m_termId);
 		PropertiesId value = PropertiesId.PropertiesId_Level;
 		SelfBuildHelper4HuanShou.s_TermFuncType2Property.TryGetValue(configDataSBSectHuanShouCrystalTermInfo.TermFuncType, out value);
-		string text = ConfigDataUtils._0024kGb(configDataSBSectHuanShouCrystalTermInfo.DescForNumStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataSBSectHuanShouCrystalTermInfo.DescForNumStrKey);
 		if (configDataSBSectHuanShouCrystalTermInfo.TermGroup == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Top)
 		{
 			if (configDataSBSectHuanShouCrystalTermInfo.m_rarity2EffectDict.TryGetValue((SBSectHuanShouCrystalTermRarity)m_val, out var value2))
 			{
-				text = ConfigDataUtils._0024kGb(value2.DescStrKey);
+				text = ConfigDataUtils._0024MGb(value2.DescStrKey);
 			}
 		}
 		else

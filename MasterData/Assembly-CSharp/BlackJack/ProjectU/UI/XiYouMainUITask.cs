@@ -138,8 +138,8 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 			m_mainCtrl.EventOnDragBeginInFormation -= EventOnDragBegin;
 			m_mainCtrl.EventOnDragEndInFormation -= EventOnDragEnd;
 		}
-		Singleton<EventManager>.Instance._0024PNb<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
-		Singleton<EventManager>.Instance._0024pNb(EventID.DramaEventEnd, OnHideText);
+		Singleton<EventManager>.Instance._0024tNb<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
+		Singleton<EventManager>.Instance._0024SNb(EventID.DramaEventEnd, OnHideText);
 	}
 
 	protected override void InitAllUIControllers()
@@ -164,8 +164,8 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 			m_mainCtrl.EventOnDragEndInFormation += EventOnDragEnd;
 		}
 		m_mainCtrl.SetBelongTask(this);
-		Singleton<EventManager>.Instance._0024nNb<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
-		Singleton<EventManager>.Instance._0024MNb(EventID.DramaEventEnd, OnHideText);
+		Singleton<EventManager>.Instance._0024QNb<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
+		Singleton<EventManager>.Instance._0024qNb(EventID.DramaEventEnd, OnHideText);
 	}
 
 	private void OnShowText(DramaEventArgs _1)
@@ -259,7 +259,7 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 
 	public void OnDlgEnd(int _1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024dCe(), _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024pIe(), _1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
@@ -292,14 +292,14 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(_1.EnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.EnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
 			}
 			else
 			{
-				new UnRealSeaBattleReqNetTask(XiYouUtils.GetActivityInfo()._0024dCe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(XiYouUtils.GetActivityInfo()._0024pIe(), _1).Start();
 			}
 		}
 	}
@@ -441,7 +441,7 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		if (m_unitShowInfo.m_isCaiDan)
 		{
 			m_isPlayShow = false;
-			if (m_unitShowInfo.m_lineSectionId == ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_XiYouShowCloseId))
+			if (m_unitShowInfo.m_lineSectionId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_XiYouShowCloseId))
 			{
 				LocalUserConfig.Instance.Data.XiYouEnter = 1;
 				LocalUserConfig.Instance.Save();

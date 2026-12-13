@@ -6,125 +6,125 @@ namespace ProjectU.BT;
 
 public interface ICastSkillAIAgent
 {
-	void _0024Pvc(ref List<SkillCastPreview> _1);
+	void _0024LZc(ref List<SkillCastPreview> _1);
 
-	void _0024qvc(ref List<SkillCastPreview> _1);
+	void _0024mZc(ref List<SkillCastPreview> _1);
 
-	void _0024Qvc(ref List<SkillCastPreview> _1);
+	void _0024MZc(ref List<SkillCastPreview> _1);
 
-	void _0024rvc(ref List<SkillCastPreview> _1);
+	void _0024nZc(ref List<SkillCastPreview> _1);
 
-	void _0024Rvc(int _1, ref List<SkillCastPreview> _1);
+	void _0024NZc(int _1, ref List<SkillCastPreview> _1);
 
-	void _0024svc(ref List<SkillCastPreview> _1);
+	void _0024oZc(ref List<SkillCastPreview> _1);
 
-	void _0024Svc(ref List<SkillCastPreview> _1);
+	void _0024OZc(ref List<SkillCastPreview> _1);
 
-	void _0024tvc(ref List<SkillCastPreview> _1);
+	void _0024pZc(ref List<SkillCastPreview> _1);
 
-	void _0024Tvc(ref List<SkillCastPreview> _1);
+	void _0024PZc(ref List<SkillCastPreview> _1);
 
-	void _0024uvc(ref List<SkillCastPreview> _1);
+	void _0024qZc(ref List<SkillCastPreview> _1);
 
-	void _0024Uvc(ref List<SkillCastPreview> _1);
+	void _0024QZc(ref List<SkillCastPreview> _1);
 
-	void _0024vvc(ref List<SkillCastPreview> _1);
+	void _0024rZc(ref List<SkillCastPreview> _1);
 
-	void _0024Vvc(ref List<SkillCastPreview> _1);
+	void _0024RZc(ref List<SkillCastPreview> _1);
 
-	void _0024wvc(ref List<SkillCastPreview> _1);
+	void _0024sZc(ref List<SkillCastPreview> _1);
 
-	void _0024Wvc(ref List<SkillCastPreview> _1);
+	void _0024SZc(ref List<SkillCastPreview> _1);
 
-	void _0024xvc(ref List<SkillCastPreview> _1);
+	void _0024tZc(ref List<SkillCastPreview> _1);
 
-	void _0024Xvc(ref List<SkillCastPreview> _1);
+	void _0024TZc(ref List<SkillCastPreview> _1);
 
-	void _0024yvc(ref List<SkillCastPreview> _1);
+	void _0024uZc(ref List<SkillCastPreview> _1);
 
-	void _0024Yvc(ref List<SkillCastPreview> _1);
+	void _0024UZc(ref List<SkillCastPreview> _1);
 
-	void _0024zvc(ref List<SkillCastPreview> _1);
+	void _0024vZc(ref List<SkillCastPreview> _1);
 
-	void _0024Zvc(ref List<SkillCastPreview> _1);
+	void _0024VZc(ref List<SkillCastPreview> _1);
 
-	bool _0024aVc(ref List<SkillCastPreview> _1);
+	bool _0024wZc(ref List<SkillCastPreview> _1);
 
-	bool _0024AVc(ref List<SkillCastPreview> _1);
+	bool _0024WZc(ref List<SkillCastPreview> _1);
 
-	void _0024bVc(List<CareerType> _1, ref List<SkillCastPreview> _1);
+	void _0024xZc(List<CareerType> _1, ref List<SkillCastPreview> _1);
 
-	string _0024BVc();
+	string _0024XZc();
 
-	void _0024cVc(ref List<SkillCastPreview> _1);
+	void _0024yZc(ref List<SkillCastPreview> _1);
 
-	void _0024CVc(ref List<SkillCastPreview> _1);
+	void _0024YZc(ref List<SkillCastPreview> _1);
 
-	void _0024dVc(ref List<SkillCastPreview> _1);
+	void _0024zZc(ref List<SkillCastPreview> _1);
 
-	void _0024DVc(int _1, ref List<SkillCastPreview> _1);
+	void _0024ZZc(int _1, ref List<SkillCastPreview> _1);
 
-	void _0024eVc(ref List<SkillCastPreview> _1);
+	void _0024aaC(ref List<SkillCastPreview> _1);
 
-	void _0024EVc(ref List<SkillCastPreview> _1);
+	void _0024AaC(ref List<SkillCastPreview> _1);
 
-	void _0024fVc(ref List<SkillCastPreview> _1);
+	void _0024baC(ref List<SkillCastPreview> _1);
 
-	void _0024FVc(ref List<SkillCastPreview> _1);
+	void _0024BaC(ref List<SkillCastPreview> _1);
 
-	void _0024gVc(ref List<SkillCastPreview> _1);
+	void _0024caC(ref List<SkillCastPreview> _1);
 
-	void _0024GVc(ref List<SkillCastPreview> _1);
+	void _0024CaC(ref List<SkillCastPreview> _1);
 
-	void _0024hVc(ref List<SkillCastPreview> _1);
+	void _0024daC(ref List<SkillCastPreview> _1);
 
-	void _0024HVc(ref List<SkillCastPreview> _1);
+	void _0024DaC(ref List<SkillCastPreview> _1);
 
-	int _0024iVc();
+	int _0024eaC();
 
-	int _0024IVc(ActorSkillBase _1);
+	int _0024EaC(ActorSkillBase _1);
 
-	AITargetFlag _0024jVc(ActorSkillBase _1);
+	AITargetFlag _0024faC(ActorSkillBase _1);
 
-	bool _0024JVc(bool _1, ref List<SkillCastPreview> _1);
+	bool _0024FaC(bool _1, ref List<SkillCastPreview> _1);
 
-	void _0024kVc(ref List<SkillCastPreview> _1);
+	void _0024gaC(ref List<SkillCastPreview> _1);
 
-	bool _0024KVc(bool _1, ref List<SkillCastPreview> _1);
+	bool _0024GaC(bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024lVc(bool _1, ref List<SkillCastPreview> _1);
+	bool _0024haC(bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024LVc(bool _1, ref List<SkillCastPreview> _1);
+	bool _0024HaC(bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024mVc(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool _0024iaC(int _1, bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024MVc(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool _0024IaC(int _1, bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024nVc(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool _0024jaC(int _1, bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024NVc(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool _0024JaC(int _1, bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024oVc(bool _1, int _1, ref List<SkillCastPreview> _1);
+	bool _0024kaC(bool _1, int _1, ref List<SkillCastPreview> _1);
 
-	bool _0024OVc(ActorSkillBase _1, SkillGroup _1);
+	bool _0024KaC(ActorSkillBase _1, SkillGroup _1);
 
-	bool _0024pVc(int _1, int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool _0024laC(int _1, int _1, bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024PVc(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool _0024LaC(int _1, bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024qVc(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool _0024maC(int _1, bool _1, ref List<SkillCastPreview> _1);
 
-	bool _0024QVc(ref List<SkillCastPreview> _1);
+	bool _0024MaC(ref List<SkillCastPreview> _1);
 
-	void _0024rVc(ref List<SkillCastPreview> _1);
+	void _0024naC(ref List<SkillCastPreview> _1);
 
-	void _0024RVc(ref List<SkillCastPreview> _1);
+	void _0024NaC(ref List<SkillCastPreview> _1);
 
-	void _0024sVc();
+	void _0024oaC();
 
-	TeamAIType _0024SVc();
+	TeamAIType _0024OaC();
 
-	TeamMemberAIType _0024tVc();
+	TeamMemberAIType _0024paC();
 
-	bool _0024TVc(List<SkillCastPreview> _1);
+	bool _0024PaC(List<SkillCastPreview> _1);
 }

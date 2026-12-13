@@ -147,7 +147,7 @@ public class XiYouRogueStoreUIController : UIControllerBase
 				{
 					m_buyCardShopItem = item;
 					ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(_1.GameConfId);
-					int val = GameStaticVar.gamePlayer._0024rZD() + configDataXiyouGameInfo.CanCustomizeCardCount - _1.CardShopInfo.CustomizeCardTimes;
+					int val = GameStaticVar.gamePlayer._0024oFe() + configDataXiyouGameInfo.CanCustomizeCardCount - _1.CardShopInfo.CustomizeCardTimes;
 					m_buyCardShopItem.BuyTimesMax = Math.Min(m_buyCardShopItem.BuyTimesMax, Math.Max(0, val));
 				}
 				else if (configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_RemoveCard)

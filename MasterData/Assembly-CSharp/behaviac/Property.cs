@@ -162,7 +162,7 @@ public class Property
 		return 1f;
 	}
 
-	public virtual Property _0024juc()
+	public virtual Property _0024fYc()
 	{
 		return new Property(this);
 	}

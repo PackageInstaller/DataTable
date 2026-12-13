@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class AccumulateSelectCardActivityInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private List<AccumulateSelectCardPhaseInfo> _0024lKA;
+	private List<AccumulateSelectCardPhaseInfo> _0024VlA;
 
 	public List<AccumulateSelectCardPhaseInfo> PhaseInfos
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lKA;
+			return _0024VlA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024lKA = value;
+			_0024VlA = value;
 		}
 	}
 
@@ -28,12 +28,12 @@ public class AccumulateSelectCardActivityInfo : OperationalActivityInfoBase
 		PhaseInfos = new List<AccumulateSelectCardPhaseInfo>();
 	}
 
-	public AccumulateSelectCardPhaseInfo _0024Ujb(int _1)
+	public AccumulateSelectCardPhaseInfo _0024yjb(int _1)
 	{
 		return PhaseInfos.Find((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo) => accumulateSelectCardPhaseInfo.PhaseId == _1);
 	}
 
-	public AccumulateSelectCardMilestoneInfo _0024vjb(int _1)
+	public AccumulateSelectCardMilestoneInfo _0024Yjb(int _1)
 	{
 		ConfigDataAccumulateSelectCardMilestoneInfo configDataAccumulateSelectCardMilestoneInfo = ConfigDataLoader.Instance.GetConfigDataAccumulateSelectCardMilestoneInfo(_1);
 		if (configDataAccumulateSelectCardMilestoneInfo == null)
@@ -41,7 +41,7 @@ public class AccumulateSelectCardActivityInfo : OperationalActivityInfoBase
 			return null;
 		}
 		int num = configDataAccumulateSelectCardMilestoneInfo.RelatedPhaseIdGet();
-		foreach (AccumulateSelectCardMilestoneInfo milestoneInfo in _0024Ujb(num).MilestoneInfos)
+		foreach (AccumulateSelectCardMilestoneInfo milestoneInfo in _0024yjb(num).MilestoneInfos)
 		{
 			if (milestoneInfo.MilestoneId == _1)
 			{

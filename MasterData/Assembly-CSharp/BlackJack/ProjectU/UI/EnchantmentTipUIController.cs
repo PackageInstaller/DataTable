@@ -98,7 +98,7 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 	public UIProcess CreateShowPanelState(bool _1, CharacterEquipInfo _1, bool _1)
 	{
 		string text = (_1 ? "ShowLeft" : "ShowRight");
-		if (_1 && ((ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.ScrollId) != null) & _1) && GameStaticVar.gamePlayer._0024lcD<BagItem>(_1.ScrollInstanceId) != null)
+		if (_1 && ((ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.ScrollId) != null) & _1) && GameStaticVar.gamePlayer._0024JhD<BagItem>(_1.ScrollInstanceId) != null)
 		{
 			text = "ShowAll";
 		}
@@ -131,20 +131,20 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 		if (configDataItemInfo != null && configDataEnchantmentScrollInfo != null)
 		{
 			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", _1: false);
-			m_text.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.DescStrKey);
-			m_nameText.text = ConfigDataUtils._0024kGb(configDataEnchantmentScrollInfo.NameStrKey);
+			m_text.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024MGb(configDataEnchantmentScrollInfo.NameStrKey);
 			UpdateEquipJob(configDataEnchantmentScrollInfo);
 			m_suitGroup.SetActiveSafely(_1: false);
 			ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.JewelrySuitInfoGet(m_equipInfo.ScrollId);
 			if (configDataJewelrySuitInfo != null && _1 != null)
 			{
 				string format = "『<link type=item>{0}</link>』";
-				m_setText.text = string.Format(format, ConfigDataUtils._0024kGb(configDataJewelrySuitInfo.NameStrKey));
+				m_setText.text = string.Format(format, ConfigDataUtils._0024MGb(configDataJewelrySuitInfo.NameStrKey));
 				m_suitGroup.SetActiveSafely(_1: true);
 			}
 			if (_1 != null)
 			{
-				BagItem bagItem = GameStaticVar.gamePlayer._0024lcD<BagItem>(m_equipInfo.ScrollInstanceId);
+				BagItem bagItem = GameStaticVar.gamePlayer._0024JhD<BagItem>(m_equipInfo.ScrollInstanceId);
 				ShowSuitView(bagItem, m_actor);
 			}
 		}
@@ -292,7 +292,7 @@ public sealed class EnchantmentTipUIController : UIControllerBase
 		default:
 		{
 			m_confirmButton.SetActiveSafely(_1: true);
-			InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<InstanceBagItem>(_1.ScrollInstanceId);
+			InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId);
 			m_unloadButton.SetActiveSafely(instanceBagItem != null);
 			m_recommendButton.SetActiveSafely(_1: true);
 			break;

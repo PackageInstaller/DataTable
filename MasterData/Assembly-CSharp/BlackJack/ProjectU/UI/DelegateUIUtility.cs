@@ -111,7 +111,7 @@ public static class DelegateUIUtility
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024RRD(configDataDelegateMissionInfo.District);
+		return GameStaticVar.gamePlayer._0024jxD(configDataDelegateMissionInfo.District);
 	}
 
 	public static bool CanDelegateMissionStart(int _1, IList<int> _1)
@@ -202,7 +202,7 @@ public static class DelegateUIUtility
 
 	public static bool CheckMissionAlwaysShow(ConfigDataDelegateMissionInfo _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024KKD(_1.ID) && CheckMissionAlwaysShowByCondition(_1))
+		if (!GameStaticVar.gamePlayer._0024AqD(_1.ID) && CheckMissionAlwaysShowByCondition(_1))
 		{
 			return true;
 		}
@@ -224,7 +224,7 @@ public static class DelegateUIUtility
 		GamePlayer gamePlayer = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = gamePlayer._0024ahD(item);
+			IStaticActor staticActor = gamePlayer._0024qmD(item);
 			if (staticActor != null)
 			{
 				m_tempCharInfoList.Add(staticActor);
@@ -283,7 +283,7 @@ public static class DelegateUIUtility
 	private static List<ItemInfo> GetActorFregmentItemList(ConfigDataDelegateMissionInfo _1, List<int> _1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		int count = GameStaticVar.gamePlayer._0024AlD(_1, _1);
+		int count = GameStaticVar.gamePlayer._0024QqD(_1, _1);
 		for (int i = 0; i < _1.Count; i++)
 		{
 			int num = _1.get_Item(i);
@@ -380,7 +380,7 @@ public static class DelegateUIUtility
 	{
 		if (_1.ItemType == ItemType.ItemType_SpecialItem)
 		{
-			return _1.ItemId == ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_DelegateMissionSpecialDropShow);
+			return _1.ItemId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DelegateMissionSpecialDropShow);
 		}
 		return false;
 	}
@@ -492,20 +492,20 @@ public static class DelegateUIUtility
 
 	public static int GetStashMissionSlotMaxCount()
 	{
-		return ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_MaxDelegateMissionAddSlotCount);
+		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxDelegateMissionAddSlotCount);
 	}
 
 	public static int GetStashMissionSlotCount()
 	{
-		return (GameStaticVar.gamePlayer as GamePlayer)._0024HkD(RectificationFunctionType.AddDelegateSlotCount);
+		return (GameStaticVar.gamePlayer as GamePlayer)._0024XpD(RectificationFunctionType.AddDelegateSlotCount);
 	}
 
 	public static int GetProcessingMissionCount(bool _1 = false)
 	{
 		int num = 0;
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
 		{
-			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024elD()).Type == DelegateType.DelegateType_Assist) & _1) && !item._0024HlD())
+			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024uqD()).Type == DelegateType.DelegateType_Assist) & _1) && !item._0024XqD())
 			{
 				num++;
 			}
@@ -516,9 +516,9 @@ public static class DelegateUIUtility
 	public static int GetCompleteMissionCount(bool _1 = false)
 	{
 		int num = 0;
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024gKD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
 		{
-			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024elD()).Type == DelegateType.DelegateType_Assist) & _1) && item._0024HlD())
+			if (!((ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item._0024uqD()).Type == DelegateType.DelegateType_Assist) & _1) && item._0024XqD())
 			{
 				num++;
 			}
@@ -528,7 +528,7 @@ public static class DelegateUIUtility
 
 	public static int GetCompleteTimeInSecond(ConfigDataDelegateMissionInfo _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024JuD(MonthCardEffectType.MonthCardEffectType_DelegateReduceTime);
+		int num = GameStaticVar.gamePlayer._0024bZD(MonthCardEffectType.MonthCardEffectType_DelegateReduceTime);
 		if (num > 0 && num <= 100)
 		{
 			return (10000 - num * 100) * _1.CompleteTime * 60 / 10000;

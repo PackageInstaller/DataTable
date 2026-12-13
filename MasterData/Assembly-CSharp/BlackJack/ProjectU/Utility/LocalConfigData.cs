@@ -52,7 +52,7 @@ public class LocalConfigData
 		if (_1 != ColorWeaknessOn)
 		{
 			ColorWeaknessOn = _1;
-			Singleton<EventManager>.Instance._0024RNb(EventID.ColorWeakness_Change);
+			Singleton<EventManager>.Instance._0024vNb(EventID.ColorWeakness_Change);
 		}
 	}
 }

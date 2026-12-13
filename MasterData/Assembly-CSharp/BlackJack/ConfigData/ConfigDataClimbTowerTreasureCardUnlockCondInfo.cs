@@ -117,7 +117,7 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 		}
 	}
 
-	public string UnlockDescript => ConfigDataUtils._0024kGb(UnlockDescriptStrKey);
+	public string UnlockDescript => ConfigDataUtils._0024MGb(UnlockDescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerTreasureCardUnlockCondInfo()

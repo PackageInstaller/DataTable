@@ -20,7 +20,7 @@ public class SkillPredictInfo
 
 	public int m_castTurn;
 
-	public SkillPredictInfo _0024LbA()
+	public SkillPredictInfo _0024kbA()
 	{
 		return new SkillPredictInfo
 		{

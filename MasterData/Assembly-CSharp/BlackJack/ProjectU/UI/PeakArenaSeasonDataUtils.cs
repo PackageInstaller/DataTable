@@ -20,7 +20,7 @@ public class PeakArenaSeasonDataUtils
 	public static bool UpdateAnySeasonHeroDataRedPoint(bool _1 = true)
 	{
 		bool flag = false;
-		foreach (PeakArenaCharacterTotalInfo item in GameStaticVar.gamePlayer._0024qsD())
+		foreach (PeakArenaCharacterTotalInfo item in GameStaticVar.gamePlayer._0024HXD())
 		{
 			if (UpdateSeasonHeroDataRedPoint(item.CharId))
 			{
@@ -37,19 +37,19 @@ public class PeakArenaSeasonDataUtils
 	public static bool UpdateSeasonHeroDataRedPoint(int _1)
 	{
 		bool flag = HasSeasonHeroDataRedPoint(_1);
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM), _1);
-		Singleton<RedPointSystem>.Instance._0024Lpb(text, flag ? 1 : 0);
+		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM), _1);
+		Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
 		return flag;
 	}
 
 	public static bool HasHistorySeasonHeroDataRedPoint(int _1)
 	{
-		IEnumerable<PeakArenaPlayerSeasonInfo> enumerable = GameStaticVar.gamePlayer._0024psD();
+		IEnumerable<PeakArenaPlayerSeasonInfo> enumerable = GameStaticVar.gamePlayer._0024GXD();
 		if (enumerable == null)
 		{
 			return false;
 		}
-		Dictionary<int, PeakArenaCharacterSeasonInfo> dictionary = GameStaticVar.gamePlayer._0024PsD(_1)?.CharInfos;
+		Dictionary<int, PeakArenaCharacterSeasonInfo> dictionary = GameStaticVar.gamePlayer._0024hXD(_1)?.CharInfos;
 		HashSet<int> hashSet = null;
 		foreach (PeakArenaPlayerSeasonInfo item in enumerable)
 		{
@@ -83,7 +83,7 @@ public class PeakArenaSeasonDataUtils
 
 	private static bool HasSeasonHeroDataRedPoint(int _1)
 	{
-		PeakArenaCharacterTotalInfo charShowInfo = GameStaticVar.gamePlayer._0024QsD(_1);
+		PeakArenaCharacterTotalInfo charShowInfo = GameStaticVar.gamePlayer._0024iXD(_1);
 		if (charShowInfo == null)
 		{
 			return false;
@@ -190,19 +190,19 @@ public class PeakArenaSeasonDataUtils
 		switch (_1)
 		{
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.Lv:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Level);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Level);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.Professsion:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.Property:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Character_Property);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Property);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.battleTimes:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaStatistic_BattleTotal);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaStatistic_BattleTotal);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.win:
-			result = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PeakArenaStatistic_WinRate);
+			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaStatistic_WinRate);
 			break;
 		}
 		return result;
@@ -210,11 +210,11 @@ public class PeakArenaSeasonDataUtils
 
 	public static IStaticActor GetPeakArenaPublicBoxStaticActorWithPast(int _1)
 	{
-		IStaticActor value = GameStaticVar.gamePlayer._0024hUD(_1);
+		IStaticActor value = GameStaticVar.gamePlayer._0024YZD(_1);
 		if (value == null && !m_publicStaticActors.TryGetValue(_1, out value))
 		{
-			int num = ((GamePlayer)GameStaticVar.gamePlayer)._0024xjB();
-			value = StaticActor.Builder._0024tnB(_1, num, StaticActorSourceFromType.PresetLevelActorPool);
+			int num = ((GamePlayer)GameStaticVar.gamePlayer)._0024wkB();
+			value = StaticActor.Builder._0024ooB(_1, num, StaticActorSourceFromType.PresetLevelActorPool);
 			m_publicStaticActors.Add(_1, value);
 		}
 		return value;

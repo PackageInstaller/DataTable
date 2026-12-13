@@ -15,14 +15,14 @@ public class ChasmBossRewardItemUIController : ChasmIntelligenceItemUIController
 		ChasmUIUtil.GetChasm();
 		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Locked");
 		m_confirmBtnStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Collect");
-		m_descTxt.text = $"<color=#FFFFFF00>jayw</color>{ConfigDataUtils._0024kGb(_1.DescStrKey)}";
-		m_titleTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_titleTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_descTxt.text = $"<color=#FFFFFF00>jayw</color>{ConfigDataUtils._0024MGb(_1.DescStrKey)}";
+		m_titleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_titleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		if (null != m_lockTitleTxt)
 		{
 			m_lockTitleTxt.text = m_titleTxt.text;
 		}
-		m_lockTxt.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossRewardHint);
+		m_lockTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossRewardHint);
 		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropId, out var _2);
 		if (_2 != null && _2.Count > 0)
 		{

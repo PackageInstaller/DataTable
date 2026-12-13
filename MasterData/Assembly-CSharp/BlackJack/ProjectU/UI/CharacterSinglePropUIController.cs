@@ -35,7 +35,7 @@ public sealed class CharacterSinglePropUIController : UIControllerBase
 			Debug.LogError("in  CharacterAttributeUIController , get conf error !");
 			return;
 		}
-		m_attributeText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_attributeText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		string text = "0";
 		int num = 0;
 		Property property = _1.Property;

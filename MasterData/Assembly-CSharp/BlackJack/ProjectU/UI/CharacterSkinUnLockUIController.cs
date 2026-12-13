@@ -35,7 +35,7 @@ public class CharacterSkinUnLockUIController : UIControllerBase
 	public void ShowSuccessPanel(ConfigDataCharacterSkinInfo _1)
 	{
 		m_unlockSuccessPanel.SetToUIStateExtra("Show");
-		m_unlockText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_unlockText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		GameObject gameObject = ((m_skinIconUIPrefabDummy.transform.childCount > 0) ? m_skinIconUIPrefabDummy.transform.GetChild(0).gameObject : null);
 		if (null == gameObject)
 		{

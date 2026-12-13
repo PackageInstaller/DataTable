@@ -49,10 +49,10 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 
 	public static void StartBuyTask(int _1, FixedStoreItem _1, Action<bool> _1 = null)
 	{
-		ConfigDataItemInfo configDataItemInfo = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024kHb().ItemId) : null);
+		ConfigDataItemInfo configDataItemInfo = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024MHb().ItemId) : null);
 		if (configDataItemInfo == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNoConfig));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNoConfig));
 			return;
 		}
 		m_onBuyResult = _1;
@@ -71,7 +71,7 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 	{
 		if (_1 != null)
 		{
-			OnBuyConfirm(_1._0024JHb(), _1, _1);
+			OnBuyConfirm(_1._0024mHb(), _1, _1);
 		}
 	}
 
@@ -86,23 +86,23 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024nOD(_1);
+			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD(_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
 			int _2 = int.MinValue;
-			if (projectUPlayerContext.GamePlayer._0024uRd(fixedStore, fixedStoreItem, num, out _2))
+			if (projectUPlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, num, out _2))
 			{
 				OnBuyFixStoreItemConfirmImp(_1, fixedStoreItem, _1);
 				return true;
 			}
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(_2));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_2));
 		}
 		return false;
 	}
@@ -118,7 +118,7 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 	{
 		if (!(_1 is BuyFixStoreItemNetWork buyFixStoreItemNetWork))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildNetworkTypeError));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
 			if (m_onBuyResult != null)
 			{
 				m_onBuyResult(obj: false);
@@ -127,7 +127,7 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 		if (buyFixStoreItemNetWork.Result != 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(buyFixStoreItemNetWork.Result));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(buyFixStoreItemNetWork.Result));
 		}
 		else
 		{
@@ -150,7 +150,7 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 	{
 		if (!(_1 is BuyFixStoreItemNetWork buyFixStoreItemNetWork))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildNetworkTypeError));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
 			if (m_onBuyResult != null)
 			{
 				m_onBuyResult(obj: false);
@@ -159,7 +159,7 @@ public class StoreUIBuyTask(string _1) : UITask(typeof(StoreUIBuyTask).Name)
 		}
 		if (buyFixStoreItemNetWork.Result != 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024lGb(buyFixStoreItemNetWork.Result));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(buyFixStoreItemNetWork.Result));
 		}
 		else
 		{

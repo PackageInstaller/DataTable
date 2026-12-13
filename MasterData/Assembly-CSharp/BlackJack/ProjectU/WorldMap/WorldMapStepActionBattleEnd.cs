@@ -329,10 +329,10 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 				if (settingCfg.UI == UnrealSeaUI.UnrealSeaUI_Default)
 				{
 					ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(settingCfg.ID);
-					ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(settingCfg.ActivityID);
+					ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(settingCfg.ActivityID);
 					if (configDataTianDiCollectXunTianJiInfo != null)
 					{
-						if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+						if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 						{
 							uIIntent = new UIIntentReturnable(_1.CurrentIntent, typeof(ActivityIntegrationEntryUITask).Name);
 						}
@@ -342,7 +342,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 							uIIntent = new UIIntentReturnable(uIIntent, typeof(XunTianJiEnterUITask).Name);
 						}
 					}
-					if (configDataTianDiCollectXunTianJiInfo != null && (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime())))
+					if (configDataTianDiCollectXunTianJiInfo != null && (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())))
 					{
 						if (!TianDiJiUITask.IsOpen())
 						{
@@ -404,7 +404,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 				}
 				if (settingCfg.UI == UnrealSeaUI.UnrealSeaUI_SpringLevel && FestivalUtility.GetFestivalLevelInfo() != null)
 				{
-					FestivalSpLevelUITask.StartUITask(FestivalSpUtils.GetFestivalLevelInfo()._0024dCe(), null);
+					FestivalSpLevelUITask.StartUITask(FestivalSpUtils.GetFestivalLevelInfo()._0024pIe(), null);
 					return false;
 				}
 				if (settingCfg.UI == UnrealSeaUI.UnrealSeaUI_TianDiZhanJi)
@@ -501,7 +501,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 								return false;
 							}
 							ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(settingCfg.ID);
-							ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024eTD(settingCfg.ActivityID);
+							ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024VYD(settingCfg.ActivityID);
 							UIIntent uIIntent3 = null;
 							if (_1 != null)
 							{
@@ -512,7 +512,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 							{
 								uIIntent = BattleStaticVar.PreIntent;
 							}
-							else if ((iLBOperationalActivityBase2 == null || !iLBOperationalActivityBase2._0024jCe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo != null)
+							else if ((iLBOperationalActivityBase2 == null || !iLBOperationalActivityBase2._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo != null)
 							{
 								uIIntent = new UIIntentReturnable(uIIntent3, typeof(RiftUITask).Name);
 								uIIntent = new UIIntentReturnable(uIIntent, typeof(ShenMoBookEntryUITask).Name);
@@ -532,7 +532,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 								return false;
 							}
 							ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo2 = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(settingCfg.ID);
-							ILBOperationalActivityBase iLBOperationalActivityBase3 = GameStaticVar.gamePlayer._0024eTD(settingCfg.ActivityID);
+							ILBOperationalActivityBase iLBOperationalActivityBase3 = GameStaticVar.gamePlayer._0024VYD(settingCfg.ActivityID);
 							UIIntent uIIntent4 = null;
 							if (_1 != null)
 							{
@@ -543,7 +543,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 							{
 								uIIntent = BattleStaticVar.PreIntent;
 							}
-							else if ((iLBOperationalActivityBase3 == null || !iLBOperationalActivityBase3._0024jCe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo2 != null)
+							else if ((iLBOperationalActivityBase3 == null || !iLBOperationalActivityBase3._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo2 != null)
 							{
 								uIIntent = new UIIntentReturnable(uIIntent4, typeof(RiftUITask).Name);
 								uIIntent = new UIIntentReturnable(uIIntent, typeof(ShenMoBookEntryUITask).Name);
@@ -563,7 +563,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 								return false;
 							}
 							ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo3 = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(settingCfg.ID);
-							ILBOperationalActivityBase iLBOperationalActivityBase4 = GameStaticVar.gamePlayer._0024eTD(settingCfg.ActivityID);
+							ILBOperationalActivityBase iLBOperationalActivityBase4 = GameStaticVar.gamePlayer._0024VYD(settingCfg.ActivityID);
 							UIIntent uIIntent5 = null;
 							if (_1 != null)
 							{
@@ -574,7 +574,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 							{
 								uIIntent = BattleStaticVar.PreIntent;
 							}
-							else if ((iLBOperationalActivityBase4 == null || !iLBOperationalActivityBase4._0024jCe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo3 != null)
+							else if ((iLBOperationalActivityBase4 == null || !iLBOperationalActivityBase4._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo3 != null)
 							{
 								uIIntent = new UIIntentReturnable(uIIntent5, typeof(RiftUITask).Name);
 								uIIntent = new UIIntentReturnable(uIIntent, typeof(ShenMoBookEntryUITask).Name);
@@ -591,14 +591,14 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 						if (settingCfg.UI == UnrealSeaUI.UnrealSeaUI_ShenMo)
 						{
 							ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo4 = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(settingCfg.ID);
-							ILBOperationalActivityBase iLBOperationalActivityBase5 = GameStaticVar.gamePlayer._0024eTD(settingCfg.ActivityID);
+							ILBOperationalActivityBase iLBOperationalActivityBase5 = GameStaticVar.gamePlayer._0024VYD(settingCfg.ActivityID);
 							int structParam15 = GetStructParam<int>("UnRealSeaLevelId");
 							ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(structParam15);
 							if (BattleStaticVar.PreIntent != null)
 							{
 								uIIntent = BattleStaticVar.PreIntent;
 							}
-							else if ((iLBOperationalActivityBase5 == null || !iLBOperationalActivityBase5._0024jCe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo4 != null)
+							else if ((iLBOperationalActivityBase5 == null || !iLBOperationalActivityBase5._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo4 != null)
 							{
 								uIIntent = new UIIntentReturnable(_1.CurrentIntent, typeof(RiftUITask).Name);
 								uIIntent = new UIIntentReturnable(uIIntent, typeof(ShenMoBookEntryUITask).Name);
@@ -614,14 +614,14 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 						if (settingCfg.UI == UnrealSeaUI.UnrealSeaUI_CTriditionalStyle)
 						{
 							ConfigDataTianDiCollectGodDemonStoryInfo configDataTianDiCollectGodDemonStoryInfo5 = ConfigDataLoader.Instance.GetConfigDataTianDiCollectGodDemonStoryInfo(settingCfg.ID);
-							ILBOperationalActivityBase iLBOperationalActivityBase6 = GameStaticVar.gamePlayer._0024eTD(settingCfg.ActivityID);
+							ILBOperationalActivityBase iLBOperationalActivityBase6 = GameStaticVar.gamePlayer._0024VYD(settingCfg.ActivityID);
 							int structParam16 = GetStructParam<int>("UnRealSeaLevelId");
 							ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo4 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(structParam16);
 							if (BattleStaticVar.PreIntent != null)
 							{
 								uIIntent = BattleStaticVar.PreIntent;
 							}
-							else if ((iLBOperationalActivityBase6 == null || !iLBOperationalActivityBase6._0024jCe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo5 != null)
+							else if ((iLBOperationalActivityBase6 == null || !iLBOperationalActivityBase6._0024vIe(GameStaticVar.playerContext.GetCurrServerTime())) && configDataTianDiCollectGodDemonStoryInfo5 != null)
 							{
 								uIIntent = new UIIntentReturnable(_1.CurrentIntent, typeof(RiftUITask).Name);
 								uIIntent = new UIIntentReturnable(uIIntent, typeof(ShenMoBookEntryUITask).Name);
@@ -651,19 +651,19 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 					ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(boxId);
 					ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(configDataULRBoxInfo.GetRelatedUnrealSeaSetting());
 					ILBOperationalActivityBase iLBOperationalActivityBase7 = null;
-					iLBOperationalActivityBase7 = GameStaticVar.gamePlayer._0024eTD(settingCfg.ActivityID);
+					iLBOperationalActivityBase7 = GameStaticVar.gamePlayer._0024VYD(settingCfg.ActivityID);
 					if (_1 != null)
 					{
 						bool flag = CharacterUtil.IsURBoxValid(boxId);
-						if ((structParam17 == 1 || !flag) && iLBOperationalActivityBase7 != null && iLBOperationalActivityBase7._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+						if ((structParam17 == 1 || !flag) && iLBOperationalActivityBase7 != null && iLBOperationalActivityBase7._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 						{
 							uIIntent = new UIIntentReturnable(_1.CurrentIntent, typeof(ActivityIntegrationEntryUITask).Name);
 							bool isULRActivityComp = LocalUserConfig.Instance.Data.ULRActivityComp;
-							_1 = ULRCollectActivityUITask.StartUITaskByActivityId(iLBOperationalActivityBase7._0024dCe(), uIIntent, () =>
+							_1 = ULRCollectActivityUITask.StartUITaskByActivityId(iLBOperationalActivityBase7._0024pIe(), uIIntent, () =>
 							{
 								UITaskBase uITaskBase = UIUtility.FindUITaskWithType(typeof(ULRCollectActivityUITask));
 								UIUtility.UITaskLoadAllResCompleted(typeof(ULRCollectActivityUITask));
-								if (uITaskBase != null && (isULRActivityComp || !GameStaticVar.gamePlayer._0024xTD(settingCfg.EndID)))
+								if (uITaskBase != null && (isULRActivityComp || !GameStaticVar.gamePlayer._0024OzD(settingCfg.EndID)))
 								{
 									ULRCollectLevelUITask.StartUITaskByBoxId(boxId, uITaskBase.CurrentIntent, lvcfg.Belong.Belong.ID);
 								}
@@ -672,7 +672,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 						else if (flag)
 						{
 							UIIntentReturnable uIIntentReturnable3 = new UIIntentReturnable(_1.CurrentIntent, typeof(CampBookUITask).Name);
-							ULRBoxInfo uLRBoxInfo = new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024gYd()).Find((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == boxId);
+							ULRBoxInfo uLRBoxInfo = new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024DDD()).Find((ULRBoxInfo uLRBoxInfo2) => uLRBoxInfo2.BoxId == boxId);
 							if (configDataULRBoxInfo != null)
 							{
 								CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null);
@@ -849,7 +849,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 	{
 		UIIntent uIIntent = ((BattleStaticVar.PreIntent != null) ? BattleStaticVar.PreIntent : new UIIntentReturnable(_1.CurrentIntent, typeof(ActivityIntegrationEntryUITask).Name));
 		int structParam = GetStructParam<int>("EntryId");
-		if (GameStaticVar.gamePlayer._0024egD(structParam) != null)
+		if (GameStaticVar.gamePlayer._0024ClD(structParam) != null)
 		{
 			UITaskBase result = CTriditionalStyleUtil.StartUITask(uIIntent, structParam);
 			_1.Pause();
@@ -951,7 +951,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 
 	private UITaskBase HandleJiuRuProBattle(WorldMapUITask _1)
 	{
-		if (GameStaticVar.gamePlayer._0024AxD() != null)
+		if (GameStaticVar.gamePlayer._0024sce() != null)
 		{
 			int structParam = GetStructParam<int>("Level");
 			bool structParam2 = GetStructParam<bool>("FromLastBattle");
@@ -1096,7 +1096,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 			ConfigDataRiftSectionExtInfo configDataRiftSectionExtInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionExtInfo(classParam.ID);
 			instance.Pause();
 			UIIntent uIIntent = ((BattleStaticVar.PreIntent != null && BattleStaticVar.PreIntent is UIIntentReturnable) ? (BattleStaticVar.PreIntent as UIIntentReturnable).PrevTaskIntent : new UIIntentReturnable(instance.CurrentIntent, typeof(ActivityIntegrationEntryUITask).Name));
-			return RiftUnrealSeaUITask.StartUITaskByUnrealSeaSettingId(GameStaticVar.gamePlayer._0024CRD().ID, uIIntent, configDataRiftSectionExtInfo.ChapterId, configDataRiftSectionExtInfo.ID);
+			return RiftUnrealSeaUITask.StartUITaskByUnrealSeaSettingId(GameStaticVar.gamePlayer._0024uWD().ID, uIIntent, configDataRiftSectionExtInfo.ChapterId, configDataRiftSectionExtInfo.ID);
 		}
 		instance.Pause();
 		return RiftMapUITask.StartTask((BattleStaticVar.PreIntent != null && BattleStaticVar.PreIntent is UIIntentReturnable) ? (BattleStaticVar.PreIntent as UIIntentReturnable).PrevTaskIntent : instance.CurrentIntent, chapterInfo, classParam, _1: true);
@@ -1141,8 +1141,8 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		uIIntentReturnable.SetParam("topType", SecretsTopType.SecretsTopType_Daily);
 		if (GetStructParam<bool>("isTeam"))
 		{
-			bool flag = GameStaticVar.gamePlayer._0024WSD();
-			ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024zXd();
+			bool flag = GameStaticVar.gamePlayer._0024oyD();
+			ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024jCD();
 			if (flag && sectionTeam != null)
 			{
 				uITaskBase = TeamReadyUITask.StartTask(uIIntentReturnable, sectionTeam);
@@ -1206,8 +1206,8 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		if (GetStructParam<bool>("isTeam"))
 		{
 			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(instance.CurrentIntent, "OldRegionTeamUITask");
-			bool flag = GameStaticVar.gamePlayer._0024WSD();
-			ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024zXd();
+			bool flag = GameStaticVar.gamePlayer._0024oyD();
+			ISectionTeam sectionTeam = GameStaticVar.gamePlayer._0024jCD();
 			if (flag && sectionTeam != null)
 			{
 				uIIntentReturnable = new UIIntentReturnable(new UIIntentReturnable(instance.CurrentIntent, "OldRegionTeamUITask"), "TeamSelectUITask");
@@ -1300,7 +1300,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		int structParam = GetStructParam<int>("LevelId");
 		ConfigDataYunShanRepeatInfo configDataYunShanRepeatInfo = ConfigDataLoader.Instance.GetConfigDataYunShanRepeatInfo(structParam);
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1.CurrentIntent, typeof(UnchartedUITask).Name);
-		uIIntentReturnable.SetParam("topType", OperateActivityUIUtil.IsPastActivity(YunShanBigMapUIUtil.GetActivityInfo()._0024dCe()) ? SecretsTopType.SecretsTopType_Past : SecretsTopType.SecretsTopType_DailyLimit);
+		uIIntentReturnable.SetParam("topType", OperateActivityUIUtil.IsPastActivity(YunShanBigMapUIUtil.GetActivityInfo()._0024pIe()) ? SecretsTopType.SecretsTopType_Past : SecretsTopType.SecretsTopType_DailyLimit);
 		YunShanBigMapUITask.StartUITask(uIIntentReturnable);
 		YunShanRepeatChallengeUITask yunShanRepeatChallengeUITask = YunShanRepeatChallengeUITask.StartUITask(new UIIntentReturnable(uIIntentReturnable, typeof(YunShanBigMapUITask).Name), configDataYunShanRepeatInfo.Area);
 		if (yunShanRepeatChallengeUITask != null)
@@ -1314,7 +1314,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 	{
 		int eventId = GetStructParam<int>("eventId");
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1.CurrentIntent, typeof(UnchartedUITask).Name);
-		uIIntentReturnable.SetParam("topType", OperateActivityUIUtil.IsPastActivity(YunShanBigMapUIUtil.GetActivityInfo()._0024dCe()) ? SecretsTopType.SecretsTopType_Past : SecretsTopType.SecretsTopType_DailyLimit);
+		uIIntentReturnable.SetParam("topType", OperateActivityUIUtil.IsPastActivity(YunShanBigMapUIUtil.GetActivityInfo()._0024pIe()) ? SecretsTopType.SecretsTopType_Past : SecretsTopType.SecretsTopType_DailyLimit);
 		YunShanBigMapUITask yunShanBigMapUITask = YunShanBigMapUITask.StartUITask(uIIntentReturnable, _1: false, delegate
 		{
 			ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(eventId);
@@ -1339,7 +1339,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 			switch (GetStructParam<int>("reportSource"))
 			{
 			case 3:
-				if (GameStaticVar.gamePlayer._0024YSD())
+				if (GameStaticVar.gamePlayer._0024qyD())
 				{
 					uITaskBase = GuildUITask.StartTask(GuildPipelineMask.ShowGuildDynamic, _1.CurrentIntent);
 				}
@@ -1359,7 +1359,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		}
 		else
 		{
-			SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024BYD();
+			SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
 			AttackResultData result = Singleton<SBSectAttackResultLocalDataManager>.Instance.GetResult();
 			bool flag = sBSectChallengeInfo == null || (sBSectChallengeInfo.Status == SBSectChallengeStatus.End && result == null) || (result != null && result.ChallengeInstanceId != sBSectChallengeInfo.InstanceId);
 			if (!structParam & flag)
@@ -1387,7 +1387,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		UITask uITask;
 		if (BattleStaticVar.PreIntent != null)
 		{
-			uITask = OperateActivityUIUtil.JumpToActivityIntegrationEntry(GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault(), _1.CurrentIntent, () =>
+			uITask = OperateActivityUIUtil.JumpToActivityIntegrationEntry(GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault(), _1.CurrentIntent, () =>
 			{
 				List<UTuple<int, int>> list = new List<UTuple<int, int>>();
 				PreviewLevelUIUtility.GetCanPreviewCardGroup(list);
@@ -1399,8 +1399,8 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		{
 			uITask = SelectCardUITask.StartTask(_1.CurrentIntent, () =>
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024hvD(cardPoolId);
-				int num = ((iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ECe().OperationalActivityParms.Count > 0) ? iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P2 : 0);
+				ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024Yae(cardPoolId);
+				int num = ((iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Count > 0) ? iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P2 : 0);
 				if (num > 0)
 				{
 					SelectCardPreviewLevelUITask.StartUITask(cardPoolId, num);
@@ -1511,7 +1511,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 			switch (GetStructParam<int>("reportSource"))
 			{
 			case 3:
-				if (GameStaticVar.gamePlayer._0024YSD())
+				if (GameStaticVar.gamePlayer._0024qyD())
 				{
 					uITaskBase = GuildUITask.StartTask(GuildPipelineMask.ShowGuildDynamic, _1.CurrentIntent);
 				}
@@ -1583,10 +1583,10 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		{
 			if (_1.RollCardIds.Count > 0)
 			{
-				SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = GameStaticVar.gamePlayer._0024XYD(_1.m_monsterRefinerId);
+				SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = GameStaticVar.gamePlayer._0024Vee(_1.m_monsterRefinerId);
 				if (souShenGuildHallMonsterRefinerInfo != null)
 				{
-					foreach (RewardCardInfo item in souShenGuildHallMonsterRefinerInfo._0024pLb())
+					foreach (RewardCardInfo item in souShenGuildHallMonsterRefinerInfo._0024SLb())
 					{
 						list.Add(item.CardId);
 					}
@@ -1688,7 +1688,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 			switch (GetStructParam<int>("reportSource"))
 			{
 			case 3:
-				if (GameStaticVar.gamePlayer._0024YSD())
+				if (GameStaticVar.gamePlayer._0024qyD())
 				{
 					uITaskBase = GuildUITask.StartTask(GuildPipelineMask.ShowGuildDynamic, instance.CurrentIntent);
 				}
@@ -1767,7 +1767,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 				}
 			}
 		}
-		else if (!GetStructParam<int>("BattleMode")._0024Ieb() && PeakArenaUtils.IsFuncOpen())
+		else if (!GetStructParam<int>("BattleMode")._0024keb() && PeakArenaUtils.IsFuncOpen())
 		{
 			uITaskBase = PeakArenaUITask.StartUITask(instance.CurrentIntent);
 			if (uITaskBase != null)
@@ -1819,7 +1819,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 			uIIntentReturnable = new UIIntentReturnable(instance.CurrentIntent, "UnchartedUITask");
 			uIIntentReturnable.SetParam("topType", SecretsTopType.SecretsTopType_Daily);
 		}
-		uITaskBase = ((GameStaticVar.gamePlayer._0024CTd() != MountainSeasonState.NotStart) ? ((UITask)CaveRaidScrollUITask.StartTask(new UIIntentReturnable(uIIntentReturnable, "CaveRaidSelectUITask"), _1: true, classParam)) : ((UITask)CaveRaidSelectUITask.StartTask(uIIntentReturnable, _1: true)));
+		uITaskBase = ((GameStaticVar.gamePlayer._0024Myd() != MountainSeasonState.NotStart) ? ((UITask)CaveRaidScrollUITask.StartTask(new UIIntentReturnable(uIIntentReturnable, "CaveRaidSelectUITask"), _1: true, classParam)) : ((UITask)CaveRaidSelectUITask.StartTask(uIIntentReturnable, _1: true)));
 		SetDoNotStopLoading();
 		instance.Pause();
 		return uITaskBase;
@@ -1887,7 +1887,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		int structParam = GetStructParam<int>("charId");
 		int structParam2 = GetStructParam<int>("achievementId");
 		CharacterListUITask result = CharacterListUITask.StartTask(new UIIntentReturnable(_1.CurrentIntent, typeof(CharacterListUITask).Name), null, structParam, CharacterListMode.CharacterWeapon);
-		ConfigDataDivineWeaponInfo divineWeaponInfo = (GameStaticVar.gamePlayer._0024ahD(structParam) as StaticActor)._0024fid().Config.DivineWeaponInfo;
+		ConfigDataDivineWeaponInfo divineWeaponInfo = (GameStaticVar.gamePlayer._0024qmD(structParam) as StaticActor)._0024HMd().Config.DivineWeaponInfo;
 		if (divineWeaponInfo != null && divineWeaponInfo.Achievements.Count != 0 && divineWeaponInfo.Achievements.get_Item(divineWeaponInfo.Achievements.Count - 1) != structParam2)
 		{
 			ArtifactQuestUITask.StartUITask(null, structParam);
@@ -1982,7 +1982,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 		GetClassParam<List<BagItem>>("rewards");
 		bool structParam = GetStructParam<bool>("isFirstHalf");
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1.CurrentIntent, typeof(UnchartedUITask).Name);
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return null;
@@ -1998,13 +1998,13 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 
 	private UITaskBase HandleWangZhiYuan(WorldMapUITask _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_AbyssReappear).LastOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_AbyssReappear).LastOrDefault();
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(new UIIntentReturnable(_1.CurrentIntent, typeof(WorldMapUITask).Name), typeof(ActivityIntegrationEntryUITask).Name);
-		WangZhiYuanUITask wangZhiYuanUITask = WangZhiYuanUITask.StartUITask(iLBOperationalActivityBase._0024dCe(), uIIntentReturnable);
+		WangZhiYuanUITask wangZhiYuanUITask = WangZhiYuanUITask.StartUITask(iLBOperationalActivityBase._0024pIe(), uIIntentReturnable);
 		if (wangZhiYuanUITask != null)
 		{
 			_1.Pause();
@@ -2058,7 +2058,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 	{
 		if (BattleType == BattleType.BattleType_XiyouBoss)
 		{
-			if (!GameStaticVar.gamePlayer._0024MZD())
+			if (!GameStaticVar.gamePlayer._0024JFe())
 			{
 				return null;
 			}
@@ -2080,7 +2080,7 @@ public class WorldMapStepActionBattleEnd : WorldMapStepActionBase
 			{
 				if (result == 0 && flag && IsWin)
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.XiYouWayPointFinish);
+					Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
 				}
 			});
 		}

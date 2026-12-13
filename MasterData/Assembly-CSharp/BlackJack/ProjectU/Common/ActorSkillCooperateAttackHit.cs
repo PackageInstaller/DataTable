@@ -10,10 +10,10 @@ public class ActorSkillCooperateAttackHit : ActorSkillCooperateAttackBase
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		_0024TDA();
-		_0024wEA(_1, _1, _1);
-		_0024WEA(_1, _1, _1);
+		_0024RDA();
+		_0024uEA(_1, _1, _1);
+		_0024UEA(_1, _1, _1);
 	}
 }

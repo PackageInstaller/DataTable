@@ -137,7 +137,7 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 
 	private void OnShowHistoryCb(UIControllerBase _1)
 	{
-		bool flag = m_arenaInfos.Summary._0024rib(PeakArenaFlag.HistoryRecord);
+		bool flag = m_arenaInfos.Summary._0024Tib(PeakArenaFlag.HistoryRecord);
 		string userId = m_arenaInfos.Summary.UserId;
 		if (flag)
 		{
@@ -164,7 +164,7 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 		m_mainCtrl.ShowHeroToggle(_1: true);
 		m_mainCtrl.ShowZhuLuToggle(_1: true);
 		m_mainCtrl.SetData(m_arenaInfos);
-		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024PeD()))
+		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD()))
 		{
 			m_mainCtrl.ShowHeroToggle(_1: false);
 			m_mainCtrl.SwitchAndUpdateReportUI();
@@ -254,7 +254,7 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 			{
 				BusinessCard businessCard = (m_arenaInfos = businessCardGetNetTask2.BusinessCard);
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024sNb(EventID.BusinessCard_InfoChg, businessCard);
+				Singleton<EventManager>.Instance._0024VNb(EventID.BusinessCard_InfoChg, businessCard);
 			}
 			else
 			{
@@ -266,13 +266,13 @@ public class PlayerCardReportUITask(string _1) : UITask(typeof(PlayerCardReportU
 
 	private bool IsNeedUpdateCharSetting()
 	{
-		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024PeD()))
+		if (!m_arenaInfos.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD()))
 		{
 			return false;
 		}
 		foreach (PlayerCardHeroSettingItemUI charSettingItemUI in m_mainCtrl.m_charSettingItemUIList)
 		{
-			if (GameStaticVar.gamePlayer._0024ZeD(charSettingItemUI.m_characterShowSwitchType) != charSettingItemUI.m_isShow)
+			if (GameStaticVar.gamePlayer._0024yjD(charSettingItemUI.m_characterShowSwitchType) != charSettingItemUI.m_isShow)
 			{
 				return true;
 			}

@@ -99,7 +99,7 @@ public class StrangeMazeMissonUIController : UIControllerBase
 	private void CheckMissionType()
 	{
 		m_missionType = MissionType.MissionType_StrangeMazeChallenge;
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024TRD(MissionType.MissionType_StrangeMazeChallenge).ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_StrangeMazeChallenge).ToList();
 		if (list.Count == 0)
 		{
 			m_missionType = MissionType.MissionType_StrangeMazeDaily;
@@ -143,8 +143,8 @@ public class StrangeMazeMissonUIController : UIControllerBase
 
 	private void UpdateListInfo()
 	{
-		m_allProcessingMissions = m_playerContext.GamePlayer._0024TRD(m_missionType).ToList();
-		m_allCompletedMissions = m_playerContext.GamePlayer._0024uRD().ToList();
+		m_allProcessingMissions = m_playerContext.GamePlayer._0024lxD(m_missionType).ToList();
+		m_allCompletedMissions = m_playerContext.GamePlayer._0024LxD().ToList();
 		m_completedMissions.Clear();
 		m_processingMissions.Clear();
 		m_completedMissionInfos.Clear();
@@ -152,19 +152,19 @@ public class StrangeMazeMissonUIController : UIControllerBase
 		m_processeMissionsDic.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase allProcessingMission in m_allProcessingMissions)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024FBe();
-			if (configDataMissionInfo == null || (!allProcessingMission._0024hBe() && configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024RHe();
+			if (configDataMissionInfo == null || (!allProcessingMission._0024tHe() && configDataMissionInfo.IsClientHide))
 			{
 				continue;
 			}
-			if (allProcessingMission._0024hBe())
+			if (allProcessingMission._0024tHe())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (m_completeMissionsDic.ContainsKey(groupId))
 					{
-						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024GBe() > configDataMissionInfo.ID)
+						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024SHe() > configDataMissionInfo.ID)
 						{
 							m_completeMissionsDic.set_Item(groupId, allProcessingMission);
 						}
@@ -185,7 +185,7 @@ public class StrangeMazeMissonUIController : UIControllerBase
 			{
 				if (m_processeMissionsDic.ContainsKey(groupId2))
 				{
-					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024GBe() > configDataMissionInfo.ID)
+					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024SHe() > configDataMissionInfo.ID)
 					{
 						m_processeMissionsDic.set_Item(groupId2, allProcessingMission);
 					}
@@ -243,15 +243,15 @@ public class StrangeMazeMissonUIController : UIControllerBase
 
 	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		return _1._0024FBe().SortId - _1._0024FBe().SortId;
+		return _1._0024RHe().SortId - _1._0024RHe().SortId;
 	}
 
 	private void OnMissionCompleteButtonClick(int _1)
 	{
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024URD(_1);
-		if (m_playerContext.GamePlayer._0024VsD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
+		if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
 				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(_1);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
@@ -283,9 +283,9 @@ public class StrangeMazeMissonUIController : UIControllerBase
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024VsD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024bSD(missionCompletedConfirmReqNetTask.MissionInfo._0024GBe()), out var _2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
 				ShowRewardUITask.StartUITask(_2);
 			}
 		}

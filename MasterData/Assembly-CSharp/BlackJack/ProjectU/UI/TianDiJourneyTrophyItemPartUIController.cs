@@ -57,7 +57,7 @@ public class TianDiJourneyTrophyItemPartUIController : UIControllerBase
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
 		if (null != m_nameTxt)
 		{
-			m_nameTxt.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024kGb(configDataMissionInfo.TitleStrKey) : string.Empty);
+			m_nameTxt.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey) : string.Empty);
 		}
 		m_temBagItems.Clear();
 		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(configDataMissionInfo?.DropReward ?? 0, m_temBagItems);
@@ -75,7 +75,7 @@ public class TianDiJourneyTrophyItemPartUIController : UIControllerBase
 		}
 		if (null != m_stateCtrl)
 		{
-			m_stateCtrl.SetToUIStateExtra(projectUPlayerContext.GamePlayer._0024ZRD(_1) ? "Got" : "Normal");
+			m_stateCtrl.SetToUIStateExtra(projectUPlayerContext.GamePlayer._0024rxD(_1) ? "Got" : "Normal");
 		}
 	}
 

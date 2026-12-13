@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerGuildInfo
 {
 	[CompilerGenerated]
-	private ulong _0024BjA;
+	private ulong _0024EjA;
 
 	[CompilerGenerated]
-	private DateTime _0024cjA;
+	private DateTime _0024fjA;
 
 	[CompilerGenerated]
-	private bool _0024CjA;
+	private bool _0024FjA;
 
 	public List<GuildInviteInfo> InviteInfos = new List<GuildInviteInfo>();
 
@@ -22,12 +22,12 @@ public class PlayerGuildInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BjA;
+			return _0024EjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BjA = value;
+			_0024EjA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class PlayerGuildInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cjA;
+			return _0024fjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cjA = value;
+			_0024fjA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class PlayerGuildInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CjA;
+			return _0024FjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CjA = value;
+			_0024FjA = value;
 		}
 	}
 }

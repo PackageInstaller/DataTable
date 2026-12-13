@@ -83,7 +83,7 @@ public class GDTribulationSpListUIController : UIControllerBase
 				m_characterIds.Add(0);
 			}
 		}
-		BagItem bagItem = GameStaticVar.gamePlayer._0024KcD<BagItem>(m_itemCnf.ItemType, m_itemCnf.ID);
+		BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(m_itemCnf.ItemType, m_itemCnf.ID);
 		m_currencyTxt.SetTextSafely((bagItem != null) ? bagItem.m_count.ToString() : "0");
 		HorizontalLayoutGroup component = m_scroll.content.GetComponent<HorizontalLayoutGroup>();
 		float num = 0f;

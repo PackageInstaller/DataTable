@@ -105,7 +105,7 @@ public sealed class BattleStrategyUITask(string _1) : UITask(typeof(BattleStrate
 
 	protected override void UpdateView()
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024eYC();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
 		m_battleStrategyUICtrl.ShowUI(configDataBattleSceneInfo?.Strategy ?? 0);
 	}
 

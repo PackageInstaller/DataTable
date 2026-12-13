@@ -103,7 +103,7 @@ public class XiYouRogueRefinerInfoUIController : UIControllerBase
 	{
 		if (_1)
 		{
-			m_groupInfo = SouShenCardGroupInfo._0024cLb(_1);
+			m_groupInfo = SouShenCardGroupInfo._0024FLb(_1);
 			UISceneLayer componentInParent = m_rootTrans.GetComponentInParent<UISceneLayer>();
 			Vector3 vector = componentInParent.transform.InverseTransformPoint(_1);
 			float num = componentInParent.GetComponent<RectTransform>().rect.width / 2f - (1f - m_rootTrans.pivot.x) * m_rootTrans.rect.width;
@@ -114,7 +114,7 @@ public class XiYouRogueRefinerInfoUIController : UIControllerBase
 		}
 		m_refinerCommonCtrl.UpdatePanelInfo(_1, m_groupInfo);
 		SouShenUIUtility.ShowRefinerSkillDescByInfoTool(m_groupInfo.MonsterRefinerId, m_buffAttr2Text, m_buffAttr1Text, m_buffAttr4Text, m_buffAttr3Text, m_buffAttr2.gameObject, m_buffAttr1.gameObject, m_buffAttr4.gameObject, m_buffAttr3.gameObject);
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((m_groupInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(m_groupInfo._0024nLb()));
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((m_groupInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(m_groupInfo._0024QLb()));
 		m_nameTxt.text = ((configDataSouShenMonsterRefinerInfo != null) ? configDataSouShenMonsterRefinerInfo.Name : "?");
 		ConfigDataSouShenTagDesc configDataSouShenTagDesc = ConfigDataLoader.Instance.GetConfigDataSouShenTagDesc((int)(configDataSouShenMonsterRefinerInfo?.InitTag ?? SouShenTag.SouShenTag_None));
 		if (configDataSouShenTagDesc != null && m_tagList.Count > 0)

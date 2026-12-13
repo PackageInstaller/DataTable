@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class HotSpringBroadcastInfo
 {
 	[CompilerGenerated]
-	private string _0024jjA;
+	private string _0024mjA;
 
 	[CompilerGenerated]
-	private string _0024JjA;
+	private string _0024MjA;
 
 	[CompilerGenerated]
-	private int _0024kjA;
+	private int _0024njA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jjA;
+			return _0024mjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jjA = value;
+			_0024mjA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class HotSpringBroadcastInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JjA;
+			return _0024MjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JjA = value;
+			_0024MjA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class HotSpringBroadcastInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kjA;
+			return _0024njA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kjA = value;
+			_0024njA = value;
 		}
 	}
 }

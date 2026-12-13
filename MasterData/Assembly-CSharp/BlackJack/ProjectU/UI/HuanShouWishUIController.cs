@@ -114,7 +114,7 @@ public class HuanShouWishUIController : UIControllerBase
 			huanShouPrayPointPreviewItemUIController.UpdateItem(item2);
 		}
 		m_prayButton.SetActiveSafely(configDataSBSectHuanShouPrayPointInfo != null);
-		m_timeText.text = $"{GameStaticVar.gamePlayer._0024fXD()}/{ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouDailyPrayTime)}";
+		m_timeText.text = $"{GameStaticVar.gamePlayer._0024dde()}/{ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouDailyPrayTime)}";
 	}
 
 	private void OnPrayPointItemClick(int _1)

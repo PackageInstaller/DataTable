@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerDanmaku : IGamePlayerDanmakuBase
 {
-	LevelDanmaku _0024NQd();
+	LevelDanmaku _0024Rvd();
 
-	void _0024oQd(LevelDanmaku _1);
+	void _0024svd(LevelDanmaku _1);
 
-	void _0024OQd(PostDanmakuEntry _1);
+	void _0024Svd(PostDanmakuEntry _1);
 
-	void _0024pQd();
+	void _0024tvd();
 }

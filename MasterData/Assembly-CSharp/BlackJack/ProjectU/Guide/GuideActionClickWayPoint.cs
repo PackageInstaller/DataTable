@@ -24,21 +24,21 @@ public class GuideActionClickWayPoint : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
 		End();
-		WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024KrD(m_wayPointId);
-		Singleton<EventManager>.Instance._0024sNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
+		WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024cWD(m_wayPointId);
+		Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
 	}
 
 	protected override void OnTickAction(float _1)
@@ -64,7 +64,7 @@ public class GuideActionClickWayPoint : GuideActionClickBase
 		if (m_showMask)
 		{
 			HandleCommonParamsFrom(1);
-			Singleton<EventManager>.Instance._0024sNb(EventID.GuideTouchMaskShowByBounds, wayPoint.GetComponentInChildren<Collider>().bounds);
+			Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByBounds, wayPoint.GetComponentInChildren<Collider>().bounds);
 		}
 	}
 

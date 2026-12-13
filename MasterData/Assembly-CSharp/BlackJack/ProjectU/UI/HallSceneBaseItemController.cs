@@ -40,7 +40,7 @@ public abstract class HallSceneBaseItemController : ActivityEntrySceneItemBaseCo
 	{
 		if (m_redCmp != null)
 		{
-			m_redCmp._0024cpb();
+			m_redCmp._0024Fpb();
 		}
 	}
 
@@ -57,7 +57,7 @@ public abstract class HallSceneBaseItemController : ActivityEntrySceneItemBaseCo
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.Hall_MonsterCharClick, m_slot);
+			Singleton<EventManager>.Instance._0024VNb(EventID.Hall_MonsterCharClick, m_slot);
 		}
 	}
 }

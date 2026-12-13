@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024zgA;
+	private int _0024cGA;
 
 	[CompilerGenerated]
-	private SkillTypeEnum _0024ZgA;
+	private SkillTypeEnum _0024CGA;
 
 	[CompilerGenerated]
-	private int _0024aGA;
+	private int _0024dGA;
 
 	[CompilerGenerated]
-	private bool _0024AGA;
+	private bool _0024DGA;
 
 	public int ActorId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zgA;
+			return _0024cGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zgA = value;
+			_0024cGA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZgA;
+			return _0024CGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZgA = value;
+			_0024CGA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024aGA;
+			return _0024dGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024aGA = value;
+			_0024dGA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024AGA;
+			return _0024DGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024AGA = value;
+			_0024DGA = value;
 		}
 	}
 
@@ -83,6 +83,6 @@ public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()} ActorId:{ActorId} SkillId:{SkillId} SkillType:{SkillType}, IsSelect:{IsSelect}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} ActorId:{ActorId} SkillId:{SkillId} SkillType:{SkillType}, IsSelect:{IsSelect}";
 	}
 }

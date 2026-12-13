@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaPlayerSeasonInfo
 {
 	[CompilerGenerated]
-	private int _0024SmA;
+	private int _0024dnA;
 
 	[CompilerGenerated]
-	private int _0024tmA;
+	private int _0024DnA;
 
 	[CompilerGenerated]
-	private int _0024TmA;
+	private int _0024enA;
 
 	[CompilerGenerated]
-	private int _0024umA;
+	private int _0024EnA;
 
 	[CompilerGenerated]
-	private int _0024UmA;
+	private int _0024fnA;
 
 	[CompilerGenerated]
-	private int _0024vmA;
+	private int _0024FnA;
 
 	[CompilerGenerated]
-	private int _0024VmA;
+	private int _0024gnA;
 
 	[CompilerGenerated]
-	private int _0024wmA;
+	private int _0024GnA;
 
 	public Dictionary<int, PeakArenaCharacterSeasonInfo> CharInfos = new Dictionary<int, PeakArenaCharacterSeasonInfo>();
 
@@ -38,12 +38,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SmA;
+			return _0024dnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SmA = value;
+			_0024dnA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tmA;
+			return _0024DnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tmA = value;
+			_0024DnA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TmA;
+			return _0024enA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TmA = value;
+			_0024enA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024umA;
+			return _0024EnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024umA = value;
+			_0024EnA = value;
 		}
 	}
 
@@ -94,12 +94,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UmA;
+			return _0024fnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UmA = value;
+			_0024fnA = value;
 		}
 	}
 
@@ -108,12 +108,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vmA;
+			return _0024FnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vmA = value;
+			_0024FnA = value;
 		}
 	}
 
@@ -122,12 +122,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VmA;
+			return _0024gnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VmA = value;
+			_0024gnA = value;
 		}
 	}
 
@@ -136,12 +136,12 @@ public class PeakArenaPlayerSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wmA;
+			return _0024GnA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wmA = value;
+			_0024GnA = value;
 		}
 	}
 }

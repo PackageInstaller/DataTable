@@ -24,29 +24,29 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024lXc();
-		m_compMembersBase = m_owner._0024LXc();
+		m_compBasicBase = m_owner._0024hcC();
+		m_compMembersBase = m_owner._0024HcC();
 		return true;
 	}
 
-	public GuildTalentStatusInfo _0024Axc(int _1)
+	public GuildTalentStatusInfo _0024WbC(int _1)
 	{
-		return m_dcBase._0024yYc(_1);
+		return m_dcBase._0024udC(_1);
 	}
 
-	public bool _0024bxc(string _1, int _1, bool _1, out int _1)
+	public bool _0024xbC(string _1, int _1, bool _1, out int _1)
 	{
-		if (!_0024EG(_1))
+		if (!_0024fG(_1))
 		{
 			_1 = 6184;
 			return false;
 		}
-		if (_0024fG(_1))
+		if (_0024FG(_1))
 		{
 			_1 = 6183;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo = _0024GG(_1);
+		GuildMemberInfo guildMemberInfo = _0024hG(_1);
 		if (guildMemberInfo == null)
 		{
 			_1 = 6105;
@@ -74,25 +74,25 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return true;
 	}
 
-	public int _0024Bxc()
+	public int _0024XbC()
 	{
-		return m_dcBase._0024zYc();
+		return m_dcBase._0024vdC();
 	}
 
-	public bool _0024cxc(string _1, int _1, out int _1)
+	public bool _0024ybC(string _1, int _1, out int _1)
 	{
-		GuildMemberInfo guildMemberInfo = _0024GG(_1);
+		GuildMemberInfo guildMemberInfo = _0024hG(_1);
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
 			_1 = 6185;
 			return false;
 		}
-		if (!_0024EG(_1))
+		if (!_0024fG(_1))
 		{
 			_1 = 6184;
 			return false;
 		}
-		if (_0024fG(_1))
+		if (_0024FG(_1))
 		{
 			_1 = 6183;
 			return false;
@@ -101,14 +101,14 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return true;
 	}
 
-	public bool _0024Cxc(string _1, out int _1)
+	public bool _0024YbC(string _1, out int _1)
 	{
-		if (_0024Bxc() == 0)
+		if (_0024XbC() == 0)
 		{
 			_1 = 6186;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo = _0024GG(_1);
+		GuildMemberInfo guildMemberInfo = _0024hG(_1);
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
 			_1 = 6185;
@@ -118,17 +118,17 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return true;
 	}
 
-	public void _0024dxc(int _1)
+	public void _0024zbC(int _1)
 	{
-		m_dcBase._0024ZYc(_1);
+		m_dcBase._0024VdC(_1);
 	}
 
-	public void _0024Dxc()
+	public void _0024ZbC()
 	{
-		m_dcBase._0024ZYc(0);
+		m_dcBase._0024VdC(0);
 	}
 
-	public int _0024exc(GuildTalentTreeEffectType _1)
+	public int _0024aBC(GuildTalentTreeEffectType _1)
 	{
 		List<ConfigDataGuildTalentTree> guildTalentsFromEffectId = ConfigDataLoader.Instance.GetGuildTalentsFromEffectId(_1);
 		if (guildTalentsFromEffectId == null || guildTalentsFromEffectId.Count == 0)
@@ -138,7 +138,7 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		int num = 0;
 		foreach (ConfigDataGuildTalentTree item in guildTalentsFromEffectId)
 		{
-			int num2 = _0024FG(item.ID);
+			int num2 = _0024gG(item.ID);
 			if (0 < num2 && num2 <= item.EffectValue.Count)
 			{
 				num += item.EffectValue.get_Item(num2 - 1);
@@ -147,7 +147,7 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return num;
 	}
 
-	public List<int> _0024Exc()
+	public List<int> _0024ABC()
 	{
 		GuildTalentTreeEffectType guildTalentTreeEffectType = GuildTalentTreeEffectType.GuildTalentTreeEffectType_BuffEffect;
 		List<ConfigDataGuildTalentTree> guildTalentsFromEffectId = ConfigDataLoader.Instance.GetGuildTalentsFromEffectId(guildTalentTreeEffectType);
@@ -158,7 +158,7 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		List<int> list = new List<int>();
 		foreach (ConfigDataGuildTalentTree item in guildTalentsFromEffectId)
 		{
-			int num = _0024FG(item.ID);
+			int num = _0024gG(item.ID);
 			if (0 < num && num <= item.EffectValue.Count)
 			{
 				list.Add(item.EffectValue.get_Item(num - 1));
@@ -167,26 +167,9 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return list;
 	}
 
-	protected void _0024eG(int _1, int _1, int _1)
+	protected void _0024EG(int _1, int _1, int _1)
 	{
-		m_dcBase._0024YYc(_1, _1, _1);
-	}
-
-	protected bool _0024EG(int _1)
-	{
-		ConfigDataGuildTalentTree configDataGuildTalentTree = ConfigDataLoader.Instance.GetConfigDataGuildTalentTree(_1);
-		if (configDataGuildTalentTree == null)
-		{
-			return false;
-		}
-		foreach (Prerequest prerequest in configDataGuildTalentTree.Prerequests)
-		{
-			if (_0024Axc(prerequest.TalentID).m_level < prerequest.Level)
-			{
-				return false;
-			}
-		}
-		return true;
+		m_dcBase._0024UdC(_1, _1, _1);
 	}
 
 	protected bool _0024fG(int _1)
@@ -196,27 +179,44 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		{
 			return false;
 		}
-		return configDataGuildTalentTree.LevelExp.Count <= _0024FG(_1);
+		foreach (Prerequest prerequest in configDataGuildTalentTree.Prerequests)
+		{
+			if (_0024WbC(prerequest.TalentID).m_level < prerequest.Level)
+			{
+				return false;
+			}
+		}
+		return true;
 	}
 
-	protected int _0024FG(int _1)
+	protected bool _0024FG(int _1)
 	{
-		return _0024Axc(_1)?.m_level ?? 0;
+		ConfigDataGuildTalentTree configDataGuildTalentTree = ConfigDataLoader.Instance.GetConfigDataGuildTalentTree(_1);
+		if (configDataGuildTalentTree == null)
+		{
+			return false;
+		}
+		return configDataGuildTalentTree.LevelExp.Count <= _0024gG(_1);
 	}
 
-	protected void _0024gG()
+	protected int _0024gG(int _1)
+	{
+		return _0024WbC(_1)?.m_level ?? 0;
+	}
+
+	protected void _0024GG()
 	{
 		foreach (KeyValuePair<int, ConfigDataGuildTalentTree> item in ConfigDataLoader.Instance.GetAllConfigDataGuildTalentTree())
 		{
-			if (_0024Axc(item.Key) == null)
+			if (_0024WbC(item.Key) == null)
 			{
-				m_dcBase._0024azc(item.Key);
+				m_dcBase._0024wdC(item.Key);
 			}
 		}
 	}
 
-	protected GuildMemberInfo _0024GG(string _1)
+	protected GuildMemberInfo _0024hG(string _1)
 	{
-		return m_compMembersBase._0024Jxc(_1);
+		return m_compMembersBase._0024FBC(_1);
 	}
 }

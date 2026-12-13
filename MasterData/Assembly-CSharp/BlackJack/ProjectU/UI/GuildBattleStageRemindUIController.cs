@@ -60,12 +60,12 @@ public class GuildBattleStageRemindUIController : UIControllerBase
 		m_imageFillTime = 0f;
 		m_radialImage.fillAmount = 0f;
 		GuildBattleStage stage = GuildBattleMainUIUtil.GetStage();
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleScoreRankName) + "·";
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleScoreRankName) + "·";
 		m_infoTxt1.SetActiveSafely(_1: false);
 		m_infoTxt2.SetActiveSafely(_1: false);
 		if (GuildBattleMainUIUtil.isDeploy())
 		{
-			text += ConfigDataUtils._0024KGb(StringTableId.StringTableId_DefendSettingStage);
+			text += ConfigDataUtils._0024nGb(StringTableId.StringTableId_DefendSettingStage);
 			m_infoTxt2.SetActiveSafely(_1: true);
 		}
 		else if (GuildBattleMainUIUtil.isBattle())
@@ -74,16 +74,16 @@ public class GuildBattleStageRemindUIController : UIControllerBase
 			switch (stage)
 			{
 			case GuildBattleStage.Battle_1:
-				text = text + ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(1);
+				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(1);
 				break;
 			case GuildBattleStage.Battle_2:
-				text = text + ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(2);
+				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(2);
 				break;
 			case GuildBattleStage.Battle_3:
-				text = text + ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(3);
+				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(3);
 				break;
 			case GuildBattleStage.Battle_4:
-				text = text + ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(4);
+				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(4);
 				break;
 			}
 		}

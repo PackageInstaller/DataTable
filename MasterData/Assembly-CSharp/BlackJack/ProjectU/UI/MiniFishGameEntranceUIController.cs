@@ -99,7 +99,7 @@ public class MiniFishGameEntranceUIController : UIControllerBase
 	{
 		m_scoreStateCtrl.SetActiveSafely(_1: false);
 		CancelInvoke("ShowPopMsg");
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024tRd())
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024xwd())
 		{
 			InvokeRepeating("ShowPopMsg", 0f, 6f);
 		}
@@ -111,10 +111,10 @@ public class MiniFishGameEntranceUIController : UIControllerBase
 		{
 			return;
 		}
-		if (projectUPlayerContext.GamePlayer._0024tRd())
+		if (projectUPlayerContext.GamePlayer._0024xwd())
 		{
-			FishScoreInfo fishScoreInfo = projectUPlayerContext.GamePlayer._0024TRd();
-			m_scoreText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FishGamePopMsg), fishScoreInfo.Name, fishScoreInfo.Score);
+			FishScoreInfo fishScoreInfo = projectUPlayerContext.GamePlayer._0024Xwd();
+			m_scoreText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FishGamePopMsg), fishScoreInfo.Name, fishScoreInfo.Score);
 			m_scoreText.rectTransform.anchoredPosition = m_scoreTextAnchorPos;
 			m_scoreStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
 			{

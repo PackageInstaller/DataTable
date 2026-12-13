@@ -45,8 +45,8 @@ public class MoziRoadUnitDescUIController : UIControllerBase
 			if (configDataMoziCoreUnit != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziCoreUnit.Icon);
-				m_nameText.text = ConfigDataUtils._0024kGb(configDataMoziCoreUnit.NameStrKey);
-				string text2 = ConfigDataUtils._0024kGb(configDataMoziCoreUnit.CoreItemTipsInfoStrKey);
+				m_nameText.text = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.NameStrKey);
+				string text2 = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.CoreItemTipsInfoStrKey);
 				m_descText.text = (string.IsNullOrEmpty(text2) ? string.Empty : text2.Replace("\\n", "\n"));
 			}
 			break;
@@ -57,8 +57,8 @@ public class MoziRoadUnitDescUIController : UIControllerBase
 			if (configDataMoziSkillUnit != null)
 			{
 				m_iconImage.sprite = AssetUtility.GetSprite(configDataMoziSkillUnit.Icon);
-				m_nameText.text = ConfigDataUtils._0024kGb(configDataMoziSkillUnit.NameStrKey);
-				string text = ConfigDataUtils._0024kGb(configDataMoziSkillUnit.SkillItemTipsInfoStrKey);
+				m_nameText.text = ConfigDataUtils._0024MGb(configDataMoziSkillUnit.NameStrKey);
+				string text = ConfigDataUtils._0024MGb(configDataMoziSkillUnit.SkillItemTipsInfoStrKey);
 				m_descText.text = (string.IsNullOrEmpty(text) ? string.Empty : text.Replace("\\n", "\n"));
 			}
 			break;

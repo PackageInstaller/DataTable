@@ -41,7 +41,7 @@ public class OPATPanelWeekFundUIController : OPATPanelBaseUIController
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024npD();
+			return projectUPlayerContext.GamePlayer._0024dUD();
 		}
 	}
 

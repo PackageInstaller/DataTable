@@ -339,7 +339,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		ConfigDataTaiWuXiShuaiEntryInfo entryConfig = GameStaticVar.gamePlayer._0024BZD(m_settingConfig.ActivityID);
+		ConfigDataTaiWuXiShuaiEntryInfo entryConfig = GameStaticVar.gamePlayer._0024ZEe(m_settingConfig.ActivityID);
 		if (entryConfig == null)
 		{
 			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuUnrealSea] missing TaiWuXiShuaiEntryInfo, activityId:" + m_settingConfig.ActivityID);
@@ -401,7 +401,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024yTD(m_settingConfig.ActivityID, _1.UnrealSeaInfoId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024PzD(m_settingConfig.ActivityID, _1.UnrealSeaInfoId, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
@@ -812,7 +812,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_UnrealSea, GetFirstDialogPlayedRedPointId(), out var ))
+		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_UnrealSea, GetFirstDialogPlayedRedPointId(), out var ))
 		{
 			return  == m_settingId;
 		}
@@ -824,8 +824,8 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		if (GameStaticVar.gamePlayer != null)
 		{
 			int firstDialogPlayedRedPointId = GetFirstDialogPlayedRedPointId();
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId, m_settingId);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId, m_settingId);
 		}
 	}
 

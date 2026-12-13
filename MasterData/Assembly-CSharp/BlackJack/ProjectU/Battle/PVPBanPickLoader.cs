@@ -40,7 +40,7 @@ public class PVPBanPickLoader : BattleStateLoader
 	{
 		if (Singleton<SceneActorLoadTask>.HasInstance && Singleton<SceneActorLoadTask>.Instance.IsLoadingCharacter)
 		{
-			Singleton<EventManager>.Instance._0024MNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
 		}
 		else
 		{
@@ -50,7 +50,7 @@ public class PVPBanPickLoader : BattleStateLoader
 
 	private void OnSceneActorLoadEnd()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
 		UnloadEnd();
 	}
 }

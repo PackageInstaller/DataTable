@@ -121,7 +121,7 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 		}
 	}
 
-	public string MusicName => ConfigDataUtils._0024kGb(NameStrKey);
+	public string MusicName => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockErrorStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 		}
 	}
 
-	public string UnlockError => ConfigDataUtils._0024kGb(UnlockErrorStrKey);
+	public string UnlockError => ConfigDataUtils._0024MGb(UnlockErrorStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCampMusicInfo()

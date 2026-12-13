@@ -9,16 +9,16 @@ public class ActorBufAttachBuf4SelfAfterAttack : ActorBufAttachBuf4Self
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		if (m_confInfo.FuncParams.Count > 2 && m_confInfo.FuncParams.get_Item(2) == 1)
 		{
-			ActorSkillBase currentContextSkill = m_owner._0024OBC().CurrentContextSkill;
-			if (currentContextSkill != null && currentContextSkill._0024wCA())
+			ActorSkillBase currentContextSkill = m_owner._0024kgC().CurrentContextSkill;
+			if (currentContextSkill != null && currentContextSkill._0024TCA())
 			{
 				return false;
 			}
 		}
-		return base._0024MFC();
+		return base._0024jkC();
 	}
 }

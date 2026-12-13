@@ -6,27 +6,27 @@ namespace BlackJack.ProjectU.Common;
 public class PendingDelegateMissionInfo
 {
 	[CompilerGenerated]
-	private int _0024meA;
+	private int _0024peA;
 
 	public List<int> Characters = new List<int>();
 
 	[CompilerGenerated]
-	private DelegateMissionGuildSharedInfo _0024MeA;
+	private DelegateMissionGuildSharedInfo _0024PeA;
 
 	[CompilerGenerated]
-	private int _0024neA;
+	private int _0024qeA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024meA;
+			return _0024peA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024meA = value;
+			_0024peA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class PendingDelegateMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MeA;
+			return _0024PeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MeA = value;
+			_0024PeA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class PendingDelegateMissionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024neA;
+			return _0024qeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024neA = value;
+			_0024qeA = value;
 		}
 	}
 }

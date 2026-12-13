@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IXiyouGameEnv
 {
-	void _0024Eke(XiyouRelicInfo _1);
+	void _0024Yqe(XiyouRelicInfo _1);
 
-	void _0024fke(IEventListener<XiyouEvent> _1);
+	void _0024zqe(IEventListener<XiyouEvent> _1);
 
-	void _0024Fke(IEventListener<XiyouEvent> _1);
+	void _0024Zqe(IEventListener<XiyouEvent> _1);
 
-	void _0024qke(int _1, List<int> _1 = null);
+	void _0024kQe(int _1, List<int> _1 = null);
 
-	int _0024Qke();
+	int _0024KQe();
 
-	int _0024rke();
+	int _0024lQe();
 
-	void _0024Rke(int _1);
+	void _0024LQe(int _1);
 }

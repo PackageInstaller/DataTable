@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class WuDaoCupSectPassRecord : IComparable<WuDaoCupSectPassRecord>
 {
 	[CompilerGenerated]
-	private int _0024tuA;
+	private int _0024kwA;
 
 	[CompilerGenerated]
-	private int _0024TuA;
+	private int _0024KwA;
 
 	[CompilerGenerated]
-	private int _0024uuA;
+	private int _0024lwA;
 
 	public int SectId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tuA;
+			return _0024kwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tuA = value;
+			_0024kwA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class WuDaoCupSectPassRecord : IComparable<WuDaoCupSectPassRecord>
 		[CompilerGenerated]
 		get
 		{
-			return _0024TuA;
+			return _0024KwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TuA = value;
+			_0024KwA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class WuDaoCupSectPassRecord : IComparable<WuDaoCupSectPassRecord>
 		[CompilerGenerated]
 		get
 		{
-			return _0024uuA;
+			return _0024lwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uuA = value;
+			_0024lwA = value;
 		}
 	}
 
@@ -70,13 +70,13 @@ public class WuDaoCupSectPassRecord : IComparable<WuDaoCupSectPassRecord>
 	}
 
 	[SpecialName]
-	public static bool _0024inb(WuDaoCupSectPassRecord _1, WuDaoCupSectPassRecord _1)
+	public static bool _0024Lnb(WuDaoCupSectPassRecord _1, WuDaoCupSectPassRecord _1)
 	{
 		return _1.CompareTo(_1) < 0;
 	}
 
 	[SpecialName]
-	public static bool _0024Inb(WuDaoCupSectPassRecord _1, WuDaoCupSectPassRecord _1)
+	public static bool _0024mnb(WuDaoCupSectPassRecord _1, WuDaoCupSectPassRecord _1)
 	{
 		return _1.CompareTo(_1) > 0;
 	}

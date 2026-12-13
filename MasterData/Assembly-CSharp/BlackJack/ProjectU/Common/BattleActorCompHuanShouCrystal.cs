@@ -15,22 +15,22 @@ public class BattleActorCompHuanShouCrystal : BattleActorCompBase, IBufProvider
 	{
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		m_owner._0024pcd()._0024gjC(this);
+		m_owner._0024rGd()._0024CNC(this);
 		return true;
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.HuanShouCrystal;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
 		if (_0024pk == null)
 		{
@@ -46,9 +46,9 @@ public class BattleActorCompHuanShouCrystal : BattleActorCompBase, IBufProvider
 		}
 	}
 
-	private void _0024lV()
+	private void _0024KV()
 	{
-		_0024Ok = m_owner._0024UNC();
+		_0024Ok = m_owner._0024RsC();
 		if (_0024pk == null || (_0024pk.PropertyInfo.Count == 0 && _0024pk.ElementInfo.Count == 0))
 		{
 			return;
@@ -67,23 +67,23 @@ public class BattleActorCompHuanShouCrystal : BattleActorCompBase, IBufProvider
 			}
 		}
 		SimplePropertiesProvider simplePropertiesProvider = new SimplePropertiesProvider(list);
-		_0024Ok._0024zJC(simplePropertiesProvider);
-		m_owner._0024lAC()._0024zJC(simplePropertiesProvider);
+		_0024Ok._0024VoC(simplePropertiesProvider);
+		m_owner._0024hfC()._0024VoC(simplePropertiesProvider);
 	}
 
-	private SBSectHuanShouBattleInstanceInfo _0024LV()
+	private SBSectHuanShouBattleInstanceInfo _0024lV()
 	{
 		if (!(m_owner is BattleActorChar battleActorChar))
 		{
 			return null;
 		}
-		ControllerId controllerId = battleActorChar._0024yfC();
-		return m_env._0024aTC(controllerId);
+		ControllerId controllerId = battleActorChar._0024UJC();
+		return m_env._0024CyC(controllerId);
 	}
 
-	public void _0024mV()
+	public void _0024LV()
 	{
-		_0024pk = _0024LV();
-		_0024lV();
+		_0024pk = _0024lV();
+		_0024KV();
 	}
 }

@@ -46,7 +46,7 @@ public class ArenaKOTipUIController : UIControllerBase
 		PeakArenaUIController.RefreshKOState(_1: true);
 		if (PeakArenaUIController.mKOState.IsParticpant() && !PeakArenaUIController.mKOState.IsKOEnd() && PeakArenaDataUtils.GetMatchupInfoState(PeakArenaUIController.mKOState.MatchInfo.MatchupId) == ArenaKnockoutsMatchState.NotStarted)
 		{
-			int seconds = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayOffPushSendBeforeTime_ForPlayer);
+			int seconds = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffPushSendBeforeTime_ForPlayer);
 			if (PeakArenaUIController.mKOState.IsRoundStart(PeakArenaDataUtils.GetCurrServerTime() + new TimeSpan(0, 0, seconds)))
 			{
 				Show();

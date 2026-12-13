@@ -160,7 +160,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string CardTypeName => ConfigDataUtils._0024kGb(CardTypeNameStrKey);
+	public string CardTypeName => ConfigDataUtils._0024MGb(CardTypeNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardEffectNameStrKey
@@ -175,7 +175,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string CardEffectName => ConfigDataUtils._0024kGb(CardEffectNameStrKey);
+	public string CardEffectName => ConfigDataUtils._0024MGb(CardEffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardEffectDescStrKey
@@ -190,7 +190,7 @@ public sealed class ConfigDataSouShenMonsterCardInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string CardEffectDesc => ConfigDataUtils._0024kGb(CardEffectDescStrKey);
+	public string CardEffectDesc => ConfigDataUtils._0024MGb(CardEffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenMonsterCardInfo()

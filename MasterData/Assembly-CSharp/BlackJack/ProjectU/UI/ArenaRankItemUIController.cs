@@ -46,7 +46,7 @@ public class ArenaRankItemUIController : UIControllerBase
 	{
 		m_switchState.SetToUIStateExtra((_1 % 2 == 1) ? "White" : "Normal");
 		m_rankValue.text = _1.ToString();
-		m_selfRankUIState.SetToUIStateExtra(ArenaHelper._0024fDb(_1), true);
+		m_selfRankUIState.SetToUIStateExtra(ArenaHelper._0024GDb(_1), true);
 		m_nameValue.text = _1.UserSummary.Name;
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.UserSummary.EquipTitleId);
 		m_levelValue.text = _1.UserSummary.Level.ToString();

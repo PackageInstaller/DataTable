@@ -13,12 +13,12 @@ public class BattleResultRift : BattleResultLocal
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024aRD(m_sectionId);
+		return GameStaticVar.gamePlayer._0024RWD(m_sectionId);
 	}
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024Gfd(0);
+		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()

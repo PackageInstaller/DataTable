@@ -13,7 +13,7 @@ public sealed class AppointDataSection : AppointDataSectionBase, IClientDataSect
 	{
 		ClearInitedData();
 		AppointDataSectionNtf appointDataSectionNtf = _1 as AppointDataSectionNtf;
-		_0024jcb((ushort)appointDataSectionNtf.Version, (ushort)appointDataSectionNtf.Version);
+		_0024Kcb((ushort)appointDataSectionNtf.Version, (ushort)appointDataSectionNtf.Version);
 		CurAppointInfo = new AppointInfo
 		{
 			AppointInfoId = appointDataSectionNtf.AppointInfo.AppointInfoId,
@@ -43,7 +43,7 @@ public sealed class AppointDataSection : AppointDataSectionBase, IClientDataSect
 		{
 			AppointRewardInfo appointRewardInfo = new AppointRewardInfo();
 			appointRewardInfo.IsDailyReward = reward.IsDailyReward;
-			appointRewardInfo.Rewards.AddRange(PBTransformer._0024NVb(reward.Rewards));
+			appointRewardInfo.Rewards.AddRange(PBTransformer._0024sVb(reward.Rewards));
 			CurAppointInfo.RewardList.Add(appointRewardInfo);
 		}
 	}

@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class CTriditionalStyleExtCompletedInfo
 {
 	[CompilerGenerated]
-	private int _0024HBA;
+	private int _0024KBA;
 
 	[CompilerGenerated]
-	private int _0024iBA;
+	private int _0024lBA;
 
 	public List<CharSimpleInfo> CharInfos = new List<CharSimpleInfo>();
 
@@ -18,12 +18,12 @@ public class CTriditionalStyleExtCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HBA;
+			return _0024KBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HBA = value;
+			_0024KBA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class CTriditionalStyleExtCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024iBA;
+			return _0024lBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iBA = value;
+			_0024lBA = value;
 		}
 	}
 
@@ -47,19 +47,19 @@ public class CTriditionalStyleExtCompletedInfo
 		SubCat = _1;
 	}
 
-	public static int _0024BFb(int _1, int _1)
+	public static int _0024dFb(int _1, int _1)
 	{
 		return _1 * 1000 + _1;
 	}
 
-	public static void _0024cFb(int _1, out int _1, out int _1)
+	public static void _0024DFb(int _1, out int _1, out int _1)
 	{
 		_1 /= 1000;
 		_1 -= _1 * 1000;
 	}
 
-	public int _0024CFb()
+	public int _0024eFb()
 	{
-		return _0024BFb(EntryId, SubCat);
+		return _0024dFb(EntryId, SubCat);
 	}
 }

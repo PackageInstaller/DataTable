@@ -9,23 +9,23 @@ public class ActorBufAddTempSkill : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		m_owner._0024JdC(_0024VJ(), _0024wJ(), _0024WJ(), _0024XJ());
+		m_owner._0024fHC(_0024VJ(), _0024wJ(), _0024WJ(), _0024XJ());
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
-		base._0024pFC();
+		base._0024LkC();
 		if (_0024xJ())
 		{
-			m_owner._0024ldC(_0024WJ());
+			m_owner._0024GHC(_0024WJ());
 		}
 	}
 

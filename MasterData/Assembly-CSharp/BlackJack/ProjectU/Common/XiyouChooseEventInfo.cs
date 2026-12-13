@@ -9,27 +9,27 @@ public class XiyouChooseEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 	public class EffectExtraInfo
 	{
 		[CompilerGenerated]
-		private int _0024xUA;
+		private int _0024oWA;
 
 		[CompilerGenerated]
-		private int _0024XUA;
+		private int _0024OWA;
 
 		public List<int> IntParams = new List<int>();
 
 		[CompilerGenerated]
-		private XiyouRelicInfo _0024yUA;
+		private XiyouRelicInfo _0024pWA;
 
 		public int Index
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024xUA;
+				return _0024oWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024xUA = value;
+				_0024oWA = value;
 			}
 		}
 
@@ -38,12 +38,12 @@ public class XiyouChooseEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 			[CompilerGenerated]
 			get
 			{
-				return _0024XUA;
+				return _0024OWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024XUA = value;
+				_0024OWA = value;
 			}
 		}
 
@@ -52,12 +52,12 @@ public class XiyouChooseEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 			[CompilerGenerated]
 			get
 			{
-				return _0024yUA;
+				return _0024pWA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024yUA = value;
+				_0024pWA = value;
 			}
 		}
 	}

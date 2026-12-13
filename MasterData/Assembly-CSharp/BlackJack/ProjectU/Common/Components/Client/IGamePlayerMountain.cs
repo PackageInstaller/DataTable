@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerMountain : IGamePlayerMountainBase
 {
-	int _0024Ytd();
+	int _0024Iyd();
 
-	void _0024ztd(bool _1, List<BagItem> _1, List<BagItem> _1, BattleRecord _1);
+	void _0024jyd(bool _1, List<BagItem> _1, List<BagItem> _1, BattleRecord _1);
 
-	void _0024Ztd(int _1, DateTime _1, Queue<MountainBattleNodeInfo> _1, Queue<MountainEventNodeInfo> _1);
+	void _0024Jyd(int _1, DateTime _1, Queue<MountainBattleNodeInfo> _1, Queue<MountainEventNodeInfo> _1);
 
-	int _0024aTd();
+	int _0024kyd();
 
-	MountainCurrentNodeState _0024ATd();
+	MountainCurrentNodeState _0024Kyd();
 
-	Dictionary<int, int> _0024bTd();
+	Dictionary<int, int> _0024lyd();
 
-	MountainSeasonStatisticsInfo _0024BTd();
+	MountainSeasonStatisticsInfo _0024Lyd();
 
-	List<MountainNodeInfo> _0024cTd();
+	List<MountainNodeInfo> _0024myd();
 
-	MountainSeasonState _0024CTd();
+	MountainSeasonState _0024Myd();
 
-	int _0024dTd();
+	int _0024nyd();
 
-	void _0024DTd(int _1, List<BagItem> _1);
+	void _0024Nyd(int _1, List<BagItem> _1);
 }

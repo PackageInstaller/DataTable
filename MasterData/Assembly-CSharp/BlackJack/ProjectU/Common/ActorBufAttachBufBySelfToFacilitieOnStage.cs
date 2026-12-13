@@ -9,7 +9,7 @@ public class ActorBufAttachBufBySelfToFacilitieOnStage : ActorBufAttachBuf2Targe
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelfOnlyFacilitie(this, _0024mk(), _0024Mk(), _0024nk());
 	}
@@ -29,26 +29,26 @@ public class ActorBufAttachBufBySelfToFacilitieOnStage : ActorBufAttachBuf2Targe
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		base._0024LFC();
+		base._0024ikC();
 		int num = _0024Nk();
 		if (num <= 0)
 		{
 			return;
 		}
-		foreach (BattleActorBase item in _0024nFC())
+		foreach (BattleActorBase item in _0024JkC())
 		{
-			item._0024bAb(item._0024EbC(), num);
+			item._0024CAb(item._0024AFC(), num);
 		}
 	}
 
-	protected override int _0024rFC()
+	protected override int _0024NkC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024RFC()
+	protected override int _0024okC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

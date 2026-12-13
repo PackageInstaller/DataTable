@@ -36,7 +36,7 @@ public class BattleCommandCommitReqNetTask : BattleNetTaskBase
 	{
 		if (_1 != 0)
 		{
-			DebugUtility._0024Pdb("BattleCommandCommitReqNetTask::OnCommandCommit result:{0}", _1);
+			DebugUtility._0024rdb("BattleCommandCommitReqNetTask::OnCommandCommit result:{0}", _1);
 		}
 		OnMessageAck(_1);
 	}

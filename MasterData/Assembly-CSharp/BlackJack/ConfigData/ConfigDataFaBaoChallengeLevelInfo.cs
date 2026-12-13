@@ -279,7 +279,7 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoChallengeLevelInfo()

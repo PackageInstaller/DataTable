@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public static class CollectionComparer
 {
-	public static bool _0024odb<T>(IEnumerable<T> _1, IEnumerable<T> _1)
+	public static bool _0024Pdb<T>(IEnumerable<T> _1, IEnumerable<T> _1)
 	{
 		if (_1 == null && _1 == null)
 		{

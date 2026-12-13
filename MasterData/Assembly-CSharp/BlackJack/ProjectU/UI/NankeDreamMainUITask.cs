@@ -352,7 +352,7 @@ public class NankeDreamMainUITask : UITask
 	private void OnBattleStartButtonClick(ConfigDataRiftReviewSectionInfo _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024VWD(_1.ID, out _2))
+		if (!GameStaticVar.gamePlayer._0024nce(_1.ID, out _2))
 		{
 			WorldMapUtil.HanleEnterLevelError(_2);
 			return;
@@ -386,7 +386,7 @@ public class NankeDreamMainUITask : UITask
 				RiftReviewAchievementDialogueFinishNetTask riftReviewAchievementDialogueFinishNetTask2 = task as RiftReviewAchievementDialogueFinishNetTask;
 				if (riftReviewAchievementDialogueFinishNetTask2.Result == 0)
 				{
-					GameStaticVar.gamePlayer._0024ZWD(_1);
+					GameStaticVar.gamePlayer._0024rce(_1);
 				}
 				else
 				{

@@ -62,7 +62,7 @@ public class GDTribulationBossChallengeRewardItemUIController : UIControllerBase
 	public void UpdateItem(int _1, int _1, int _1)
 	{
 		m_rewardId = _1;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024tsd(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
 		ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(_1);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(configDataGDTribulationCreditRewardInfo.DropId, list);
@@ -80,7 +80,7 @@ public class GDTribulationBossChallengeRewardItemUIController : UIControllerBase
 			}
 		}
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024RpD(_1, configDataGDTribulationCreditRewardInfo.StageIndex, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024HUD(_1, configDataGDTribulationCreditRewardInfo.StageIndex, out _2);
 		CommonUIStateController buttonStateCtrl = m_buttonStateCtrl;
 		string text;
 		if (flag)

@@ -206,7 +206,7 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockInfoStrKey
@@ -221,7 +221,7 @@ public sealed class ConfigDataCampInfo : IMessage<ConfigDataCampInfo>, IMessage,
 		}
 	}
 
-	public string UnlockInfo => ConfigDataUtils._0024kGb(UnlockInfoStrKey);
+	public string UnlockInfo => ConfigDataUtils._0024MGb(UnlockInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCampInfo()

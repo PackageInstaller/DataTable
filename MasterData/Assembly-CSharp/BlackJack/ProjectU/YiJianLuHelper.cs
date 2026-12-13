@@ -63,13 +63,13 @@ public static class YiJianLuHelper
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024YwD(_1.ID, out _2);
+		return GameStaticVar.gamePlayer._0024qBe(_1.ID, out _2);
 	}
 
 	public static bool IsChapterUnlock(int _1)
 	{
 		int _2 = int.MinValue;
-		return GameStaticVar.gamePlayer._0024YwD(_1, out _2);
+		return GameStaticVar.gamePlayer._0024qBe(_1, out _2);
 	}
 
 	public static bool IsChapterCompleted(ConfigDataSwordCompetitionChapterInfo _1)
@@ -89,13 +89,13 @@ public static class YiJianLuHelper
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024ywD(_1.ID, out _2);
+		return GameStaticVar.gamePlayer._0024PBe(_1.ID, out _2);
 	}
 
 	public static bool IsLevelUnlock(int _1)
 	{
 		int _2 = int.MinValue;
-		return GameStaticVar.gamePlayer._0024ywD(_1, out _2);
+		return GameStaticVar.gamePlayer._0024PBe(_1, out _2);
 	}
 
 	public static bool IsLevelCompleted(ConfigDataSwordCompetitionPointInfo _1)
@@ -109,7 +109,7 @@ public static class YiJianLuHelper
 
 	public static bool IsLevelCompleted(int _1)
 	{
-		return GameStaticVar.gamePlayer._0024zwD(_1);
+		return GameStaticVar.gamePlayer._0024QBe(_1);
 	}
 
 	public static bool HasYiJianLuBookAchievementRedPoint()
@@ -122,8 +122,8 @@ public static class YiJianLuHelper
 			}
 			foreach (int swordAchievement in displayCharacterInfo.SwordAchievements)
 			{
-				ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024URD(swordAchievement);
-				if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024hBe())
+				ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(swordAchievement);
+				if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
 				{
 					return true;
 				}
@@ -247,7 +247,7 @@ public static class YiJianLuHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameStrKey);
+			return ConfigDataUtils._0024MGb(_1.NameStrKey);
 		}
 		return string.Empty;
 	}
@@ -256,7 +256,7 @@ public static class YiJianLuHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.DescStrKey);
+			return ConfigDataUtils._0024MGb(_1.DescStrKey);
 		}
 		return string.Empty;
 	}
@@ -265,7 +265,7 @@ public static class YiJianLuHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameStrKey);
+			return ConfigDataUtils._0024MGb(_1.NameStrKey);
 		}
 		return string.Empty;
 	}
@@ -274,7 +274,7 @@ public static class YiJianLuHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.NameStrKey);
+			return ConfigDataUtils._0024MGb(_1.NameStrKey);
 		}
 		return string.Empty;
 	}
@@ -283,7 +283,7 @@ public static class YiJianLuHelper
 	{
 		if (_1 != null)
 		{
-			return ConfigDataUtils._0024kGb(_1.CharacterTextStrKey);
+			return ConfigDataUtils._0024MGb(_1.CharacterTextStrKey);
 		}
 		return string.Empty;
 	}
@@ -322,7 +322,7 @@ public static class YiJianLuHelper
 		ILBOperationalActivityBase chapterActivity = GetChapterActivity(_1);
 		if (!configDataSwordCompetitionChapterInfo.NewChapter)
 		{
-			return chapterActivity?._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
+			return chapterActivity?._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ?? false;
 		}
 		return true;
 	}
@@ -334,17 +334,17 @@ public static class YiJianLuHelper
 		{
 			return null;
 		}
-		return GameStaticVar.gamePlayer._0024eTD(configDataSwordCompetitionChapterInfo.ActivityID);
+		return GameStaticVar.gamePlayer._0024VYD(configDataSwordCompetitionChapterInfo.ActivityID);
 	}
 
 	public static int GetStoreId(int _1)
 	{
 		ILBOperationalActivityBase chapterActivity = GetChapterActivity(_1);
-		if (chapterActivity == null || !chapterActivity._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (chapterActivity == null || !chapterActivity._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return 0;
 		}
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(chapterActivity._0024dCe());
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(chapterActivity._0024pIe());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			return 0;
@@ -361,7 +361,7 @@ public static class YiJianLuHelper
 			foreach (int swordCompetitionPointId in value.SwordCompetitionPointIds)
 			{
 				num++;
-				if (GameStaticVar.gamePlayer._0024zwD(swordCompetitionPointId))
+				if (GameStaticVar.gamePlayer._0024QBe(swordCompetitionPointId))
 				{
 					num2++;
 				}
@@ -380,13 +380,13 @@ public static class YiJianLuHelper
 		{
 			return true;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(_1);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return true;
 		}
 		int _2 = 0;
-		GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_YiJianLu, s_activityRedPointIndex, out _2);
+		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_YiJianLu, s_activityRedPointIndex, out _2);
 		return _2 == _1;
 	}
 
@@ -394,8 +394,8 @@ public static class YiJianLuHelper
 	{
 		if (_1 != 0)
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_YiJianLu, s_activityRedPointIndex);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_YiJianLu, s_activityRedPointIndex, _1);
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_YiJianLu, s_activityRedPointIndex);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_YiJianLu, s_activityRedPointIndex, _1);
 		}
 	}
 }

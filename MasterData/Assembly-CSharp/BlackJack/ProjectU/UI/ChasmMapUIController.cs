@@ -142,11 +142,11 @@ public class ChasmMapUIController : UIControllerBase
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
 		DateTime dateTime = projectUPlayerContext?.GetCurrServerTime() ?? DateTime.Now;
-		bool flag = projectUPlayerContext != null && chasm != null && chasm._0024bdd(dateTime);
-		DateTime? dateTime2 = ((chasm != null && projectUPlayerContext != null) ? chasm._0024Bdd() : new DateTime?(dateTime));
+		bool flag = projectUPlayerContext != null && chasm != null && chasm._0024dHd(dateTime);
+		DateTime? dateTime2 = ((chasm != null && projectUPlayerContext != null) ? chasm._0024DHd() : new DateTime?(dateTime));
 		DateTime dateTime3 = (dateTime2.HasValue ? dateTime2.Value : dateTime);
 		m_openTimeTxt.SetActiveSafely(_1 && !flag);
-		m_openTimeTxt.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock), UIUtility.TimeSpanToString3(dateTime3 - dateTime, "00:00:00"));
+		m_openTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock), UIUtility.TimeSpanToString3(dateTime3 - dateTime, "00:00:00"));
 	}
 
 	private void UpdateOpenCount()
@@ -162,7 +162,7 @@ public class ChasmMapUIController : UIControllerBase
 		if (m_mapNodes == null)
 		{
 			m_mapNodes = new List<ConfigDataChasmNodeInfo>();
-			ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024cdd());
+			ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024eHd());
 			int num = configDataChasmClientInfo?.MapNodes.Count ?? 0;
 			for (int i = 0; i < num; i++)
 			{
@@ -173,10 +173,10 @@ public class ChasmMapUIController : UIControllerBase
 		{
 			for (int j = 0; j < m_mapNodes.Count; j++)
 			{
-				IChasmNodeBase chasmNodeBase = chasm._0024xCd(m_mapNodes.get_Item(j).ID);
-				bool flag = chasmNodeBase != null && ChasmUIUtil.NeedPlayMapOpenEffect(chasmNodeBase._0024qCd());
-				m_openCount += ((chasmNodeBase != null && chasmNodeBase._0024QCd()) ? 1 : 0);
-				m_openEffectCount += ((flag && chasmNodeBase._0024QCd()) ? 1 : 0);
+				IChasmNodeBase chasmNodeBase = chasm._0024zhd(m_mapNodes.get_Item(j).ID);
+				bool flag = chasmNodeBase != null && ChasmUIUtil.NeedPlayMapOpenEffect(chasmNodeBase._0024shd());
+				m_openCount += ((chasmNodeBase != null && chasmNodeBase._0024Shd()) ? 1 : 0);
+				m_openEffectCount += ((flag && chasmNodeBase._0024Shd()) ? 1 : 0);
 			}
 		}
 	}

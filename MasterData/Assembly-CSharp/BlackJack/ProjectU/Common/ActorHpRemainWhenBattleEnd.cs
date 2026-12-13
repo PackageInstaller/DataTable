@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class ActorHpRemainWhenBattleEnd
 {
 	[CompilerGenerated]
-	private int _0024bz;
+	private int _0024ez;
 
 	[CompilerGenerated]
-	private int _0024Bz;
+	private int _0024Ez;
 
 	[CompilerGenerated]
-	private int _0024cz;
+	private int _0024fz;
 
 	[CompilerGenerated]
-	private int _0024Cz;
+	private int _0024Fz;
 
 	[CompilerGenerated]
-	private int _0024dz;
+	private int _0024gz;
 
 	[CompilerGenerated]
-	private int _0024Dz;
+	private int _0024Gz;
 
 	public int ActorId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024bz;
+			return _0024ez;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bz = value;
+			_0024ez = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024Bz;
+			return _0024Ez;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Bz = value;
+			_0024Ez = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024cz;
+			return _0024fz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cz = value;
+			_0024fz = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024Cz;
+			return _0024Fz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Cz = value;
+			_0024Fz = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024dz;
+			return _0024gz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dz = value;
+			_0024gz = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024Dz;
+			return _0024Gz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Dz = value;
+			_0024Gz = value;
 		}
 	}
 
@@ -114,32 +114,32 @@ public class ActorHpRemainWhenBattleEnd
 		}
 		if (ActorId != actorHpRemainWhenBattleEnd.ActorId)
 		{
-			DebugUtility._0024Pdb("ActorId not match, src={0} dest={1}", ActorId, actorHpRemainWhenBattleEnd.ActorId);
+			DebugUtility._0024rdb("ActorId not match, src={0} dest={1}", ActorId, actorHpRemainWhenBattleEnd.ActorId);
 			return false;
 		}
 		if (CharId != actorHpRemainWhenBattleEnd.CharId)
 		{
-			DebugUtility._0024Pdb("CharId not match, src={0} dest={1}", CharId, actorHpRemainWhenBattleEnd.CharId);
+			DebugUtility._0024rdb("CharId not match, src={0} dest={1}", CharId, actorHpRemainWhenBattleEnd.CharId);
 			return false;
 		}
 		if (HpRemainPercent != actorHpRemainWhenBattleEnd.HpRemainPercent)
 		{
-			DebugUtility._0024Pdb("HpRemainPercent not match, src={0} dest={1}", HpRemainPercent, actorHpRemainWhenBattleEnd.HpRemainPercent);
+			DebugUtility._0024rdb("HpRemainPercent not match, src={0} dest={1}", HpRemainPercent, actorHpRemainWhenBattleEnd.HpRemainPercent);
 			return false;
 		}
 		if (SourceType != actorHpRemainWhenBattleEnd.SourceType)
 		{
-			DebugUtility._0024Pdb("SourceType not match, src={0} dest={1}", SourceType, actorHpRemainWhenBattleEnd.SourceType);
+			DebugUtility._0024rdb("SourceType not match, src={0} dest={1}", SourceType, actorHpRemainWhenBattleEnd.SourceType);
 			return false;
 		}
 		if (BattleTeamType != actorHpRemainWhenBattleEnd.BattleTeamType)
 		{
-			DebugUtility._0024Pdb("BattleTeamType not match, src={0} dest={1}", BattleTeamType, actorHpRemainWhenBattleEnd.BattleTeamType);
+			DebugUtility._0024rdb("BattleTeamType not match, src={0} dest={1}", BattleTeamType, actorHpRemainWhenBattleEnd.BattleTeamType);
 			return false;
 		}
 		if (HpRemainValue != actorHpRemainWhenBattleEnd.HpRemainValue)
 		{
-			DebugUtility._0024Pdb("HpRemainValue not match, src={0} dest={1}", HpRemainValue, actorHpRemainWhenBattleEnd.HpRemainValue);
+			DebugUtility._0024rdb("HpRemainValue not match, src={0} dest={1}", HpRemainValue, actorHpRemainWhenBattleEnd.HpRemainValue);
 			return false;
 		}
 		return true;

@@ -177,7 +177,7 @@ public class HuanShouCrystalFilterPanel : UIControllerBase
 		{
 			return true;
 		}
-		int num = (_1._0024xFe() ? 1 : 2);
+		int num = (_1._0024jme() ? 1 : 2);
 		return m_resetToggles.CheckToggleSelect(num);
 	}
 
@@ -187,7 +187,7 @@ public class HuanShouCrystalFilterPanel : UIControllerBase
 		{
 			return true;
 		}
-		int num = 1 << (int)(_1._0024TFe().Type - 1);
+		int num = 1 << (int)(_1._0024Fme().Type - 1);
 		return m_categoryToggles.CheckToggleSelect(num);
 	}
 
@@ -198,27 +198,27 @@ public class HuanShouCrystalFilterPanel : UIControllerBase
 			return true;
 		}
 		int num = 0;
-		if (_1._0024Cge(ActorSign.ActorSign_Fire) > 0)
+		if (_1._0024Ome(ActorSign.ActorSign_Fire) > 0)
 		{
 			num |= 1;
 		}
-		if (_1._0024Cge(ActorSign.ActorSign_Ice) > 0)
+		if (_1._0024Ome(ActorSign.ActorSign_Ice) > 0)
 		{
 			num |= 4;
 		}
-		if (_1._0024Cge(ActorSign.ActorSign_Electricity) > 0)
+		if (_1._0024Ome(ActorSign.ActorSign_Electricity) > 0)
 		{
 			num |= 2;
 		}
-		if (_1._0024Cge(ActorSign.ActorSign_Light) > 0)
+		if (_1._0024Ome(ActorSign.ActorSign_Light) > 0)
 		{
 			num |= 8;
 		}
-		if (_1._0024Cge(ActorSign.ActorSign_Shadow) > 0)
+		if (_1._0024Ome(ActorSign.ActorSign_Shadow) > 0)
 		{
 			num |= 0x10;
 		}
-		if (_1._0024Cge(ActorSign.ActorSign_Dusk) > 0)
+		if (_1._0024Ome(ActorSign.ActorSign_Dusk) > 0)
 		{
 			num |= 0x20;
 		}
@@ -231,7 +231,7 @@ public class HuanShouCrystalFilterPanel : UIControllerBase
 		{
 			return true;
 		}
-		int num = 1 << _1._0024vFe();
+		int num = 1 << _1._0024hme();
 		return m_evolutionToggles.CheckToggleSelect(num);
 	}
 
@@ -251,7 +251,7 @@ public class HuanShouCrystalFilterPanel : UIControllerBase
 		{
 			return true;
 		}
-		int num = (_1._0024zFe().IsLocked ? 1 : 2);
+		int num = (_1._0024lme().IsLocked ? 1 : 2);
 		return m_lockToggles.CheckToggleSelect(num);
 	}
 

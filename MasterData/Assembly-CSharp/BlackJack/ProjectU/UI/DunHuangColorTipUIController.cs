@@ -75,7 +75,7 @@ public class DunHuangColorTipUIController : UIControllerBase
 			Debug.LogError($"colorConfig==null colorConfigId:{_1}");
 			return;
 		}
-		string text = ConfigDataUtils._0024kGb(configDataDunHuangMuralColorInfo.ColorNameStrKey);
+		string text = ConfigDataUtils._0024MGb(configDataDunHuangMuralColorInfo.ColorNameStrKey);
 		if (text.Length == 2)
 		{
 			m_colorNameUIState.SetToUIStateExtra("Two", true);
@@ -93,7 +93,7 @@ public class DunHuangColorTipUIController : UIControllerBase
 		{
 			Debug.LogError("colorName.Length error! colorName:" + text);
 		}
-		m_colorDesTxt.text = ConfigDataUtils._0024kGb(configDataDunHuangMuralColorInfo.ColorDescStrKey);
+		m_colorDesTxt.text = ConfigDataUtils._0024MGb(configDataDunHuangMuralColorInfo.ColorDescStrKey);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataDunHuangMuralColorInfo.UnlockItem);
 		UIUtility.SetItemIcon(m_iconImage, configDataItemInfo.ID, configDataItemInfo.ItemType);
 	}

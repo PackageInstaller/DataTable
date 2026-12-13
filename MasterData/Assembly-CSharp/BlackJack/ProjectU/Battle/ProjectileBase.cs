@@ -69,7 +69,7 @@ public class ProjectileBase
 		SceneActorBase component2 = _1.GetComponent<SceneActorBase>();
 		if (component2 != null && component2.BoneBinder != null)
 		{
-			m_targetTransform = component2.BoneBinder._0024fub(_1);
+			m_targetTransform = component2.BoneBinder._0024Jub(_1);
 		}
 		if (m_projectileTrans != null)
 		{
@@ -83,7 +83,7 @@ public class ProjectileBase
 	{
 		if (m_trailEffectHelper != null)
 		{
-			m_trailEffectHelper._0024TSb();
+			m_trailEffectHelper._0024ySb();
 		}
 		m_projectileTrans.SetActiveSafely(_1);
 	}

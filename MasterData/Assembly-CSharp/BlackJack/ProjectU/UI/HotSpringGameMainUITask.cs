@@ -91,15 +91,15 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 			m_mainCtrl.SetButtonClickListener("m_backButton", OnBackBtnCLick);
 		}
 		UIUtility.SetLayerProperty(MainLayer, 100);
-		Singleton<EventManager>.Instance._0024nNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
-		Singleton<EventManager>.Instance._0024nNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
+		Singleton<EventManager>.Instance._0024QNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
+		Singleton<EventManager>.Instance._0024QNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024PNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
-		Singleton<EventManager>.Instance._0024PNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
+		Singleton<EventManager>.Instance._0024tNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
+		Singleton<EventManager>.Instance._0024tNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
 	}
 
 	protected override void UpdateView()
@@ -127,13 +127,13 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 
 	private void OnBackBtnCLick(UIControllerBase _1)
 	{
-		m_gameInstance._0024Gsc();
+		m_gameInstance._0024CWc();
 		MessageBox.Show(StringTableId.StringTableId_HotSpringGameCancelTip, () =>
 		{
 			SendGameCancelReq();
 		}, () =>
 		{
-			m_gameInstance._0024hsc();
+			m_gameInstance._0024dWc();
 		});
 	}
 
@@ -169,7 +169,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 				if (!m_hasInvokeGuideEvent)
 				{
 					m_hasInvokeGuideEvent = true;
-					Singleton<EventManager>.Instance._0024SNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_HotSpring, m_gameInstance.m_gameContext.m_levelConfig.ID);
+					Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_HotSpring, m_gameInstance.m_gameContext.m_levelConfig.ID);
 				}
 				else if (!Singleton<GuideManager>.Instance.isGuiding)
 				{
@@ -180,7 +180,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		}
 		else if (m_gameInstance != null && m_gameInstance.GameState == BlackJack.ProjectU.Common.Components.Base.HotSpringGame.GameState.Running && (bool)m_mainCtrl)
 		{
-			m_gameInstance._0024Osc(Time.deltaTime);
+			m_gameInstance._0024KWc(Time.deltaTime);
 			m_mainCtrl.Tick();
 		}
 	}
@@ -190,13 +190,13 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		Debug.Log("OnLoadSceneEnd " + _1);
 		if (!_1)
 		{
-			DebugUtility._0024Pdb("Load HotSpringGameScene failed");
+			DebugUtility._0024rdb("Load HotSpringGameScene failed");
 			return;
 		}
 		HotSpringGameSceneTask.Instance.RefreshActors(m_gameInstance.m_gameContext.m_charIdList);
 		PlayUIProcess(m_mainCtrl.ShowRoundUI(), _1: true, delegate
 		{
-			m_gameInstance._0024Fsc(new StartGameCommand());
+			m_gameInstance._0024BWc(new StartGameCommand());
 		});
 	}
 
@@ -274,7 +274,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 			EnableUIInput(true, true);
 			PlayUIProcess(m_mainCtrl.ShowRoundUI(), _1: true, delegate
 			{
-				m_gameInstance._0024Fsc(new StartGameCommand());
+				m_gameInstance._0024BWc(new StartGameCommand());
 			});
 		});
 	}
@@ -433,7 +433,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 
 	private void OnLikeBubbleSpawnEvent(LikeBubbleSpawnEvent _1)
 	{
-		LikeBubbleData likeBubbleData = m_gameInstance._0024Ssc(_1.m_bubbleInstanceId);
+		LikeBubbleData likeBubbleData = m_gameInstance._0024OWc(_1.m_bubbleInstanceId);
 		if (likeBubbleData == null)
 		{
 			Debug.LogError($"bubbleData is null instanceId:{_1.m_bubbleInstanceId}");
@@ -537,7 +537,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 	private void OnGetScoreEvent(GetScoreEvent _1)
 	{
 		m_mainCtrl.RefreshCurrentScore((int)Math.Round((float)m_gameInstance.m_gameContext.m_currentTotalScore));
-		bool flag = m_gameInstance._0024ssc();
+		bool flag = m_gameInstance._0024oWc();
 		m_mainCtrl.m_scoreTargetCompeleteObj.SetActiveSafely(flag);
 		m_mainCtrl.SwitchAndRefreshRightTopUI(m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState);
 	}

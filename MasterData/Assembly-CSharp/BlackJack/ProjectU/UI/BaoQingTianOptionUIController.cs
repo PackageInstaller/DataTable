@@ -24,7 +24,7 @@ public class BaoQingTianOptionUIController : UIControllerBase
 	[AutoBind("./LiziDummy", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_lizi;
 
-	public bool IsUnlock => GameStaticVar.gamePlayer._0024pdD(m_config.CaseId)?.QuestionClueIds.Contains(m_config.ID) ?? false;
+	public bool IsUnlock => GameStaticVar.gamePlayer._0024NiD(m_config.CaseId)?.QuestionClueIds.Contains(m_config.ID) ?? false;
 
 	public int ID => m_config.ID;
 

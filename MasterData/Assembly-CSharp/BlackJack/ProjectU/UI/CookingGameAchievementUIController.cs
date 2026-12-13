@@ -54,7 +54,7 @@ public class CookingGameAchievementUIController : UIControllerBase
 			{
 				if (EventOnRewardBtnClicked != null)
 				{
-					EventOnRewardBtnClicked(mission._0024GBe());
+					EventOnRewardBtnClicked(mission._0024SHe());
 				}
 			});
 			commonAchievementItemUIController.UpdateView(mission);
@@ -77,19 +77,19 @@ public class CookingGameAchievementUIController : UIControllerBase
 
 	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
 	{
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024FBe();
-		ConfigDataMissionInfo configDataMissionInfo2 = _1._0024FBe();
-		bool flag = _1._0024hBe();
-		bool flag2 = _1._0024hBe();
+		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
+		ConfigDataMissionInfo configDataMissionInfo2 = _1._0024RHe();
+		bool flag = _1._0024tHe();
+		bool flag2 = _1._0024tHe();
 		if ((flag & flag2) || (!flag && !flag2))
 		{
 			return configDataMissionInfo.SortId - configDataMissionInfo2.SortId;
 		}
-		if (_1._0024hBe())
+		if (_1._0024tHe())
 		{
 			return -1;
 		}
-		if (_1._0024hBe())
+		if (_1._0024tHe())
 		{
 			return 1;
 		}

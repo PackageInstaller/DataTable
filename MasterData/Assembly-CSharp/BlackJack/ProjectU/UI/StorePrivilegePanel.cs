@@ -61,10 +61,10 @@ public class StorePrivilegePanel : StoreNormalPanel<StorePrivilegeWareItem, Priv
 		{
 			OnStoreChange(this);
 		}
-		PlayerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
-		PlayerContext.GamePlayer._0024qUd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024QUd(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
+		PlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
+		PlayerContext.GamePlayer._0024aZd(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
 	}
 
 	public void OnBuy(StorePrivilegeWareItem _1)

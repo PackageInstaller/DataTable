@@ -82,12 +82,12 @@ internal class SoulAbyssSweepSupplementPanelController : UIControllerBase
 		m_state.SetToUIStateExtra("Show");
 		m_maxSupplementSweepTimes = _1;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		m_ticketCount = GameStaticVar.gamePlayer._0024MOd(_1, _1);
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_AlreadyHaveCountTip);
-		m_itemCount.SetTextSafely(string.Format(format, ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey), m_ticketCount));
+		m_ticketCount = GameStaticVar.gamePlayer._0024Qtd(_1, _1);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AlreadyHaveCountTip);
+		m_itemCount.SetTextSafely(string.Format(format, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), m_ticketCount));
 		Sprite sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_itemImg.SetSpriteSafely(sprite);
-		m_sweepTicketName = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey);
+		m_sweepTicketName = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
 		InputCount = GetValidCount(1);
 		m_inputText.text = InputCount.ToString();
 	}
@@ -160,7 +160,7 @@ internal class SoulAbyssSweepSupplementPanelController : UIControllerBase
 	{
 		if (m_ticketCount < m_maxSupplementSweepTimes)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ItemNotEnough), m_sweepTicketName));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ItemNotEnough), m_sweepTicketName));
 		}
 		else
 		{

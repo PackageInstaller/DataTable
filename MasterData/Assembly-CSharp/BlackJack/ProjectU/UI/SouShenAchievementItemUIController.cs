@@ -56,18 +56,18 @@ public class SouShenAchievementItemUIController : UIControllerBase
 		m_achievementId = _1;
 		ConfigDataSouShenAchieveTypeRewardInfo configDataSouShenAchieveTypeRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeRewardInfo(_1);
 		int needPoint = configDataSouShenAchieveTypeRewardInfo.NeedPoint;
-		int num = GameStaticVar.gamePlayer._0024KzD((SouShenAchieveType)_1);
+		int num = GameStaticVar.gamePlayer._0024IEe((SouShenAchieveType)_1);
 		m_processText.text = $"<size=40><color=#EF924AFF>{num}</color></size>/{needPoint}";
 		m_processImage.fillAmount = (float)num * 1f / (float)needPoint;
 		m_nameText.text = configDataSouShenAchieveTypeRewardInfo.Name;
 		m_descText.text = configDataSouShenAchieveTypeRewardInfo.Desc;
 		m_cardCtrl.UpdateItem(configDataSouShenAchieveTypeRewardInfo.RewardCardID);
 		int _2;
-		if (GameStaticVar.gamePlayer._0024lzD((SouShenAchieveType)_1))
+		if (GameStaticVar.gamePlayer._0024jEe((SouShenAchieveType)_1))
 		{
 			m_getButtonStateCtrl.SetToUIStateExtra("Reached");
 		}
-		else if (GameStaticVar.gamePlayer._0024kzD((SouShenAchieveType)_1, out _2))
+		else if (GameStaticVar.gamePlayer._0024iEe((SouShenAchieveType)_1, out _2))
 		{
 			m_getButtonStateCtrl.SetToUIStateExtra("Normal");
 		}

@@ -191,7 +191,7 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 			m_fireLine3.SetActiveSafely(_1: false);
 			return;
 		}
-		ConfigDataRefineDemonOrderRecipeFireInfo configDataRefineDemonOrderRecipeFireInfo = m_furnace._0024hoc();
+		ConfigDataRefineDemonOrderRecipeFireInfo configDataRefineDemonOrderRecipeFireInfo = m_furnace._0024zRc();
 		m_fireLine1.SetActiveSafely(_1: true);
 		m_fireLine1.transform.localRotation = Quaternion.Euler(0f, 0f, 0f);
 		int num = 0;
@@ -229,16 +229,16 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 			break;
 		case DemonRefiningFurnace.State.Refining:
 			m_progressBarUIState.SetToUIStateExtra("Doing", false, false);
-			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024goc());
+			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024yRc());
 			break;
 		case DemonRefiningFurnace.State.Complete:
 			m_progressBarUIState.SetToUIStateExtra("Complete", false, false);
-			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024goc());
-			m_completeButton.SetActiveSafely(m_furnace._0024Doc() != null);
+			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024yRc());
+			m_completeButton.SetActiveSafely(m_furnace._0024VRc() != null);
 			break;
 		case DemonRefiningFurnace.State.Failure:
 			m_progressBarUIState.SetToUIStateExtra("Over", false, false);
-			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024goc());
+			m_progressBarImage.fillAmount = (m_percent = m_furnace._0024yRc());
 			break;
 		}
 		RefreshTopUI();
@@ -251,7 +251,7 @@ public class LianYaoFurnaceItemUI : UIControllerBase
 			m_topState.SetToUIStateExtra("Empty");
 			return;
 		}
-		if (m_furnace._0024Doc() == null)
+		if (m_furnace._0024VRc() == null)
 		{
 			m_topState.SetToUIStateExtra("Cancel");
 			return;

@@ -25,10 +25,10 @@ public class CatmullRomSpline : MonoBehaviour
 
 	public void Awake()
 	{
-		_0024iPb();
+		_0024LPb();
 	}
 
-	public void _0024iPb()
+	public void _0024LPb()
 	{
 		if (controlPoints == null || controlPoints.Length == 0)
 		{
@@ -46,11 +46,11 @@ public class CatmullRomSpline : MonoBehaviour
 		m_catmullRomCurve = new CatmullRomCurve(controlPoints, resolution, closedLoop);
 	}
 
-	public void _0024IPb()
+	public void _0024mPb()
 	{
 		if (m_catmullRomCurve != null)
 		{
-			m_catmullRomCurve._0024APb(controlPoints);
+			m_catmullRomCurve._0024ePb(controlPoints);
 		}
 	}
 
@@ -60,23 +60,23 @@ public class CatmullRomSpline : MonoBehaviour
 		{
 			if (m_catmullRomCurve == null)
 			{
-				_0024iPb();
+				_0024LPb();
 			}
-			m_catmullRomCurve._0024APb(controlPoints);
-			m_catmullRomCurve._0024bPb(resolution, closedLoop);
-			m_catmullRomCurve._0024BPb(Color.white);
+			m_catmullRomCurve._0024ePb(controlPoints);
+			m_catmullRomCurve._0024EPb(resolution, closedLoop);
+			m_catmullRomCurve._0024fPb(Color.white);
 			if (showControlPoints)
 			{
-				m_catmullRomCurve._0024cPb(controlPointSize);
+				m_catmullRomCurve._0024FPb(controlPointSize);
 			}
 			if (showSplinePoints)
 			{
-				m_catmullRomCurve._0024CPb(splinePointSize);
+				m_catmullRomCurve._0024gPb(splinePointSize);
 			}
 		}
 	}
 
-	private Transform _0024jPb()
+	private Transform _0024MPb()
 	{
 		Transform transform = base.transform.Find("ControlPoints");
 		if (transform == null)

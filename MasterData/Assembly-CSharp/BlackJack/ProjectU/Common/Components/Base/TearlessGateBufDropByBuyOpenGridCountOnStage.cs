@@ -7,9 +7,9 @@ public class TearlessGateBufDropByBuyOpenGridCountOnStage : TearlessGateBufTrigg
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		int num = m_env._0024nHe() / Config.P1;
-		m_env._0024RHe(Config.ID, Config.P2, num);
+		int num = m_env._0024zNe() / Config.P1;
+		m_env._0024Doe(Config.ID, Config.P2, num);
 	}
 }

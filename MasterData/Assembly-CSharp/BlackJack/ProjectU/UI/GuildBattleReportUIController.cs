@@ -147,13 +147,13 @@ public class GuildBattleReportUIController : UIControllerBase
 		switch (_1)
 		{
 		case ENReportToggleType.Rank:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleReportRankNone);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReportRankNone);
 			break;
 		case ENReportToggleType.Report:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleReportNone);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReportNone);
 			break;
 		case ENReportToggleType.Stage:
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleReportStage);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReportStage);
 			break;
 		}
 		m_noneTxt.text = text;

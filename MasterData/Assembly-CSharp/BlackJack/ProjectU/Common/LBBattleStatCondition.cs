@@ -4,45 +4,45 @@ namespace BlackJack.ProjectU.Common;
 
 public class LBBattleStatCondition
 {
-	private readonly ConfigDataBattleStatCondInfo _0024wz;
+	private readonly ConfigDataBattleStatCondInfo _0024zz;
 
-	private int _0024Wz;
+	private int _0024Zz;
 
 	public LBBattleStatCondition(int _1)
 	{
-		_0024wz = ConfigDataLoader.Instance.GetConfigDataBattleStatCondInfo(_1);
+		_0024zz = ConfigDataLoader.Instance.GetConfigDataBattleStatCondInfo(_1);
 	}
 
-	public ConfigDataBattleStatCondInfo _0024OEb()
+	public ConfigDataBattleStatCondInfo _0024qEb()
 	{
-		return _0024wz;
+		return _0024zz;
 	}
 
-	public int _0024pEb()
+	public int _0024QEb()
 	{
-		return _0024OEb().ID;
+		return _0024qEb().ID;
 	}
 
-	public BattleStatCondType _0024PEb()
+	public BattleStatCondType _0024rEb()
 	{
-		return _0024OEb().ConditonType;
+		return _0024qEb().ConditonType;
 	}
 
-	public void _0024qEb()
+	public void _0024REb()
 	{
-		_0024Wz++;
+		_0024Zz++;
 	}
 
-	public bool _0024QEb()
+	public bool _0024sEb()
 	{
-		return _0024OEb().CanRepeat;
+		return _0024qEb().CanRepeat;
 	}
 
-	public bool _0024rEb()
+	public bool _0024SEb()
 	{
-		if (!_0024QEb())
+		if (!_0024sEb())
 		{
-			return _0024Wz <= 0;
+			return _0024Zz <= 0;
 		}
 		return true;
 	}

@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 {
 	[CompilerGenerated]
-	private int _0024oRA;
+	private int _0024YsA;
 
 	[CompilerGenerated]
-	private BattleType _0024ORA;
+	private BattleType _0024zsA;
 
 	[CompilerGenerated]
-	private SouShenPVPPlayerSimpleInfo _0024pRA;
+	private SouShenPVPPlayerSimpleInfo _0024ZsA;
 
 	[CompilerGenerated]
-	private SouShenPVPPlayerSimpleInfo _0024PRA;
+	private SouShenPVPPlayerSimpleInfo _0024aSA;
 
 	[CompilerGenerated]
-	private string _0024qRA;
+	private string _0024ASA;
 
 	public int BattleSceneId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oRA;
+			return _0024YsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oRA = value;
+			_0024YsA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024ORA;
+			return _0024zsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ORA = value;
+			_0024zsA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024pRA;
+			return _0024ZsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pRA = value;
+			_0024ZsA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024PRA;
+			return _0024aSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PRA = value;
+			_0024aSA = value;
 		}
 	}
 
@@ -81,18 +81,18 @@ public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024qRA;
+			return _0024ASA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qRA = value;
+			_0024ASA = value;
 		}
 	}
 
 	public override BattleRecordType BattleRecordType => BattleRecordType.SouShenPVP;
 
-	public bool _0024Amb(string _1)
+	public bool _0024emb(string _1)
 	{
 		if (_1 == null || WinUserId == null)
 		{
@@ -101,7 +101,7 @@ public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 		return WinUserId == _1;
 	}
 
-	public bool _0024bmb()
+	public bool _0024Emb()
 	{
 		if (WinUserId != null)
 		{
@@ -110,7 +110,7 @@ public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 		return true;
 	}
 
-	public override string _0024ACd(string _1)
+	public override string _0024Chd(string _1)
 	{
 		if (_1 == AttackerInfo.UserId)
 		{
@@ -119,7 +119,7 @@ public class SouShenPVPBattleReportInfo : BattleReportInfoBase
 		return AttackerInfo.Name;
 	}
 
-	public SouShenPVPPlayerSimpleInfo _0024Bmb(string _1)
+	public SouShenPVPPlayerSimpleInfo _0024fmb(string _1)
 	{
 		if (_1 == AttackerInfo.UserId)
 		{

@@ -12,7 +12,7 @@ public static class ConfigDataComboScoreInfoReflection
 
 	static ConfigDataComboScoreInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch5Db25maWdEYXRhQ29tYm9TY29yZUluZm8ucHJvdG8SFEJsYWNrSmFjay5D\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\n            aW5lLnByb3RvIlEKGENvbmZpZ0RhdGFDb21ib1Njb3JlSW5mbxIKCgJJRBgC\n            IAEoBRIRCglCYXNlVmFsdWUYAyABKAUSFgoORXhjZWxsZW50U2NvcmUYBCAB\n            KAViBnByb3RvMw=="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch5Db25maWdEYXRhQ29tYm9TY29yZUluZm8ucHJvdG8SFEJsYWNrSmFjay5D\r\n            b25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3RvGhNTdWJEYXRhRGVm\r\n            aW5lLnByb3RvIlEKGENvbmZpZ0RhdGFDb21ib1Njb3JlSW5mbxIKCgJJRBgC\r\n            IAEoBRIRCglCYXNlVmFsdWUYAyABKAUSFgoORXhjZWxsZW50U2NvcmUYBCAB\r\n            KAViBnByb3RvMw=="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

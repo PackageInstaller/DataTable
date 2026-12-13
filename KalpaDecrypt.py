@@ -27,7 +27,7 @@ from KalpaCommon import DEFAULT_JOBS, UNITY_BUNDLE_MAGICS, console
 def unityfs_is_complete(path: Path) -> bool:
     """UnityFS 结构自洽（块表能解析、压缩数据不超出文件）。
 
-    清单里的 size 偶尔和实际文件差几个字节（例如包里那个名为 Android 的
+    清单里的 size 偶尔和实际文件差几个字节（例如包里那个名为 StandaloneWindows64 的
     清单包，且它的 hash 是全 0 占位），这时用它兜底判断文件是否完整。
     """
     if not is_unity_bundle_file(path):

@@ -16,27 +16,27 @@ public class ActorBufRemainMovepointTransfer2MovepointMax : ActorBufTriggerable
 		_0024ZI = new Fix64(m_confInfo.FuncParams.get_Item(0));
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		_0024zI = new Fix64(m_owner._0024dEC());
+		_0024zI = new Fix64(m_owner._0024zIC());
 	}
 
-	protected override void _0024FgC()
+	protected override void _0024cKC()
 	{
-		m_propertiesGroupIdMin = PropertiesCalculater._0024Qw(PropertiesId.PropertiesId_MovePointBonus_D);
+		m_propertiesGroupIdMin = PropertiesCalculater._0024qw(PropertiesId.PropertiesId_MovePointBonus_D);
 	}
 
-	protected override bool _0024kgC(PropertiesId _1)
+	protected override bool _0024GKC(PropertiesId _1)
 	{
 		return _1 == PropertiesId.PropertiesId_MovePointBonus_D;
 	}
 
-	protected override int _0024lgC()
+	protected override int _0024HKC()
 	{
-		return PropertiesCalculater._0024qw(PropertiesId.PropertiesId_MovePointBonus_D);
+		return PropertiesCalculater._0024Pw(PropertiesId.PropertiesId_MovePointBonus_D);
 	}
 
-	protected override bool _0024OgC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024lKC(PropertiesId _1, out Fix64 _1)
 	{
 		_1 = Fix64.Zero;
 		if (_1 != PropertiesId.PropertiesId_MovePointBonus_D)

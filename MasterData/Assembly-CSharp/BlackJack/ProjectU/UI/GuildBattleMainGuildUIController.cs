@@ -52,7 +52,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 				ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 				if (isMy)
 				{
-					int distance = projectUPlayerContext.GamePlayer._0024HSd().GetGuildBattleEntityDynamicInfo().ScoreInfo.Distance;
+					int distance = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().ScoreInfo.Distance;
 					return Mathf.Min(GuildBattleMainUIUtil.GetBattleGroupMaxScore(), distance);
 				}
 				GuildBattleEntityGroupInfo.EntitySummary otherGuildSummaryByIdx = GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx);
@@ -85,7 +85,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 				ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 				if (isMy)
 				{
-					return projectUPlayerContext.GamePlayer._0024HSd()._0024AWc();
+					return projectUPlayerContext.GamePlayer._0024mxd()._0024WAC();
 				}
 				GuildBattleEntityGroupInfo.EntitySummary otherGuildSummaryByIdx = GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx);
 				string text = ((otherGuildSummaryByIdx != null && otherGuildSummaryByIdx.GuildInfo != null) ? otherGuildSummaryByIdx.GuildInfo.GuildName : string.Empty);
@@ -102,7 +102,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 			ulong num = 0uL;
 			if (isMy)
 			{
-				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024HSd()._0024IXc().GuildId;
+				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd()._0024EcC().GuildId;
 			}
 			return GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx)?.GuildInfo.GuildId ?? 0;
 		}

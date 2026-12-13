@@ -119,7 +119,7 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 	{
 		m_sliderItemPool.Deactive();
 		int? num = CloudGalleryHelper.CurrentEntryId();
-		if (num.HasValue && GameStaticVar.gamePlayer._0024AQd(num.Value, out var ))
+		if (num.HasValue && GameStaticVar.gamePlayer._0024Evd(num.Value, out var ))
 		{
 			ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo();
 			for (int i = 0; i < configDataCloudGalleryDifficultyInfo.RandomLevelNum; i++)
@@ -180,7 +180,7 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 	{
 		_1.Clear();
 		int value = CloudGalleryHelper.CurrentEntryId().Value;
-		foreach (CloudGalleryLevelInfo item in GameStaticVar.gamePlayer._0024bQd(value))
+		foreach (CloudGalleryLevelInfo item in GameStaticVar.gamePlayer._0024fvd(value))
 		{
 			if (item.CompleteCharIdList == null || item.CompleteCharIdList.Count <= 0)
 			{
@@ -200,7 +200,7 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 			StaticActor staticActor2 = EquipSeparatorWrapper.GetStaticActor(num2);
 			int num3 = CloudGalleryHelper.ActorLeftUseCount(num);
 			int num4 = CloudGalleryHelper.ActorLeftUseCount(num2);
-			int num5 = Mathf.Clamp(staticActor2._0024GfC() - staticActor._0024GfC(), -1, 1);
+			int num5 = Mathf.Clamp(staticActor2._0024dJC() - staticActor._0024dJC(), -1, 1);
 			int leftCountSortWeight = GetLeftCountSortWeight(num3);
 			int num6 = Mathf.Clamp(GetLeftCountSortWeight(num4) - leftCountSortWeight, -1, 1) << 2;
 			num5 <<= 1;

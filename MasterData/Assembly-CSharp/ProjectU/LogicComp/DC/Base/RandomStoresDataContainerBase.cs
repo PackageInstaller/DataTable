@@ -14,15 +14,15 @@ public abstract class RandomStoresDataContainerBase : IRandomStoresDataContainer
 
 	public RandomStore GetRandomStore(int _1)
 	{
-		return m_dsBase._0024prc(_1);
+		return m_dsBase._0024kVc(_1);
 	}
 
 	public void ResetManualRefreshCountOfAllRandomStores()
 	{
-		foreach (RandomStore item in m_dsBase._0024Mrc())
+		foreach (RandomStore item in m_dsBase._0024HVc())
 		{
 			item.ManualRefreshNums = 0;
 		}
-		m_dsBase._0024scd();
+		m_dsBase._0024uGd();
 	}
 }

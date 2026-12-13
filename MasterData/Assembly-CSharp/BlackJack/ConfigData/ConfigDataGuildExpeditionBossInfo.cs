@@ -223,7 +223,7 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string LevelDescStrKey
@@ -238,7 +238,7 @@ public sealed class ConfigDataGuildExpeditionBossInfo : IMessage<ConfigDataGuild
 		}
 	}
 
-	public string LevelDesc => ConfigDataUtils._0024kGb(LevelDescStrKey);
+	public string LevelDesc => ConfigDataUtils._0024MGb(LevelDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildExpeditionBossInfo()

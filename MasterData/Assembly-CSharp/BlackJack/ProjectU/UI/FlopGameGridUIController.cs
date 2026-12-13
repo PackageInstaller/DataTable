@@ -148,7 +148,7 @@ public class FlopGameGridUIController : UIControllerBase
 					signRestraint = _1.Sign;
 				}
 				item.SetSignRestraint(signRestraint);
-				if (!_1 || _1 == null || GameStaticVar.gamePlayer._0024lyd(_1.ID, item.m_gridInfo.Pos, out var _))
+				if (!_1 || _1 == null || GameStaticVar.gamePlayer._0024vCD(_1.ID, item.m_gridInfo.Pos, out var _))
 				{
 					item.SetSelect(_1);
 				}
@@ -171,7 +171,7 @@ public class FlopGameGridUIController : UIControllerBase
 			return;
 		}
 		ConfigDataTearlessGateDamageInfo gateDamageInfo = FlopGameUtils.GetGateDamageInfo(_1.ID);
-		foreach (Grid2D item3 in GameStaticVar.gamePlayer._0024Vyd(gateDamageInfo.DamageFormType, _1))
+		foreach (Grid2D item3 in GameStaticVar.gamePlayer._0024FdD(gateDamageInfo.DamageFormType, _1))
 		{
 			Grid2D grid2D = item3;
 			Debug.Log("grid is " + grid2D.ToString());
@@ -345,7 +345,7 @@ public class FlopGameGridUIController : UIControllerBase
 
 	public FlopGameGridItemUIBaseController GetItemCtrlByGrid(Grid2D _1)
 	{
-		if (m_doorCtrl != null && Grid2D._0024ZEb(_1, m_doorCtrl.m_gridInfo.Pos))
+		if (m_doorCtrl != null && Grid2D._0024bfb(_1, m_doorCtrl.m_gridInfo.Pos))
 		{
 			return m_doorCtrl;
 		}
@@ -354,12 +354,12 @@ public class FlopGameGridUIController : UIControllerBase
 
 	private void CtrlOnEventOnClick(TearlessGateGridInfo _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.FlopGame_ClickGrid, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.FlopGame_ClickGrid, _1);
 	}
 
 	private void CtrlOnEventActorOnClick(TearlessGateGridInfo _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.FlopGame_CharClick, _1);
+		Singleton<EventManager>.Instance._0024VNb(EventID.FlopGame_CharClick, _1);
 	}
 
 	public void SetGridMaskActive(bool _1)
@@ -379,16 +379,16 @@ public class FlopGameGridUIController : UIControllerBase
 
 	private void OnCharMaskCb()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.FlopGame_CharMaskClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.FlopGame_CharMaskClick);
 	}
 
 	private void OnMask1Cb()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.FlopGame_Mask1Click);
+		Singleton<EventManager>.Instance._0024vNb(EventID.FlopGame_Mask1Click);
 	}
 
 	private void OnMainCb()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.FlopGame_GridBgMainClick);
+		Singleton<EventManager>.Instance._0024vNb(EventID.FlopGame_GridBgMainClick);
 	}
 }

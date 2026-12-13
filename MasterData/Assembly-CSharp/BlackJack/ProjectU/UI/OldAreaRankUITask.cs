@@ -102,8 +102,8 @@ public class OldAreaRankUITask(string _1) : RankingListUITask(typeof(OldAreaRank
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(_1, _1);
-		rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024BUd(text) : null);
+		string text = RankingListHelper._0024Ykb(_1, _1);
+		rankingListInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
 		if (rankingListInfo == null)
 		{
 			RankingListNetTask rankingListNetTask = new RankingListNetTask((_1 == RankingListType.RankingListType_OldRegionSingleTotal || _1 == RankingListType.RankingListType_OldRegionTeamTotal) ? RankingListType.RankingListType_OldRegionCopy : _1, _1);
@@ -133,8 +133,8 @@ public class OldAreaRankUITask(string _1) : RankingListUITask(typeof(OldAreaRank
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024vkb(_1, _1);
-		rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024BUd(text) : null);
+		string text = RankingListHelper._0024Ykb(_1, _1);
+		rankingListInfo = ((!_1 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null);
 		m_rankCtrller.ShowRankingList(rankingListInfo, _1);
 	}
 

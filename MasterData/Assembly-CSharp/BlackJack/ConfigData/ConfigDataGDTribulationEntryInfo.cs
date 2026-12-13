@@ -455,7 +455,7 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public bool IsSupportLeader()
 	{

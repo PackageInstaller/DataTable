@@ -10,25 +10,25 @@ namespace BlackJack.ProjectU.Common;
 public class WeaponOutSideEnhanceInstanceInfo
 {
 	[CompilerGenerated]
-	private GameFunctionType _0024uBA;
+	private GameFunctionType _0024xBA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024UBA;
+	private Dictionary<int, int> _0024XBA;
 
 	[CompilerGenerated]
-	private List<int> _0024vBA;
+	private List<int> _0024yBA;
 
 	public GameFunctionType Source
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uBA;
+			return _0024xBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uBA = value;
+			_0024xBA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class WeaponOutSideEnhanceInstanceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UBA;
+			return _0024XBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UBA = value;
+			_0024XBA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class WeaponOutSideEnhanceInstanceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vBA;
+			return _0024yBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vBA = value;
+			_0024yBA = value;
 		}
 	}
 
@@ -73,7 +73,7 @@ public class WeaponOutSideEnhanceInstanceInfo
 		BufIds = new List<int>();
 	}
 
-	public WeaponOutSideEnhanceInstanceInfo _0024RFb()
+	public WeaponOutSideEnhanceInstanceInfo _0024uFb()
 	{
 		WeaponOutSideEnhanceInstanceInfo weaponOutSideEnhanceInstanceInfo = new WeaponOutSideEnhanceInstanceInfo(Source);
 		foreach (KeyValuePair<int, int> item in SourceExtInfo)

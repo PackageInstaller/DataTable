@@ -17,22 +17,22 @@ public class GlobalEventOfChasmBaseBase : IGlobalEventOfChasmBase
 
 	protected long m_currentPoint;
 
-	private List<int> _0024odA = new List<int>(30);
+	private List<int> _0024rdA = new List<int>(30);
 
-	public IEnumerable<IChasmNodeBase> _0024WCd()
+	public IEnumerable<IChasmNodeBase> _0024Yhd()
 	{
 		return m_nodes;
 	}
 
-	public IChasmNodeBase _0024xCd(int _1)
+	public IChasmNodeBase _0024zhd(int _1)
 	{
-		return m_nodes.Find((IChasmNodeBase chasmNodeBase) => chasmNodeBase._0024qCd() == _1);
+		return m_nodes.Find((IChasmNodeBase chasmNodeBase) => chasmNodeBase._0024shd() == _1);
 	}
 
-	public int _0024XCd()
+	public int _0024Zhd()
 	{
-		long num = _0024ZCd().MaxPoint;
-		int num2 = (int)(_0024yCd() * 100 / num);
+		long num = _0024BHd().MaxPoint;
+		int num2 = (int)(_0024aHd() * 100 / num);
 		if (num2 > 100)
 		{
 			num2 = 100;
@@ -44,36 +44,36 @@ public class GlobalEventOfChasmBaseBase : IGlobalEventOfChasmBase
 		return num2;
 	}
 
-	public long _0024yCd()
+	public long _0024aHd()
 	{
 		return m_currentPoint;
 	}
 
-	public DateTime _0024YCd()
+	public DateTime _0024AHd()
 	{
 		return m_startTime;
 	}
 
-	public DateTime _0024zCd()
+	public DateTime _0024bHd()
 	{
 		return m_endTime;
 	}
 
-	public ConfigDataChasmInfo _0024ZCd()
+	public ConfigDataChasmInfo _0024BHd()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataChasmInfo(m_chasmId);
 	}
 
-	public List<int> _0024add()
+	public List<int> _0024cHd()
 	{
-		_0024odA.Clear();
-		foreach (IChasmNodeBase item in _0024WCd())
+		_0024rdA.Clear();
+		foreach (IChasmNodeBase item in _0024Yhd())
 		{
-			if (!item._0024QCd())
+			if (!item._0024Shd())
 			{
 				continue;
 			}
-			foreach (int effect in item._0024pCd().EffectList)
+			foreach (int effect in item._0024rhd().EffectList)
 			{
 				ConfigDataGlobalEventEffectInfo v = ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(effect);
 				if (v == null)
@@ -82,7 +82,7 @@ public class GlobalEventOfChasmBaseBase : IGlobalEventOfChasmBase
 				}
 				if (v.ReplaceRule == GlobalEventEffectReplaceRule.GlobalEventEffectReplaceRule_Overlap)
 				{
-					_0024odA.Add(effect);
+					_0024rdA.Add(effect);
 				}
 				else
 				{
@@ -90,52 +90,52 @@ public class GlobalEventOfChasmBaseBase : IGlobalEventOfChasmBase
 					{
 						continue;
 					}
-					int num = _0024odA.FindIndex((int num2) =>
+					int num = _0024rdA.FindIndex((int num2) =>
 					{
 						ConfigDataGlobalEventEffectInfo configDataGlobalEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(num2);
 						return configDataGlobalEventEffectInfo != null && configDataGlobalEventEffectInfo.EffectType == v.EffectType;
 					});
 					if (num >= 0)
 					{
-						if (ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(_0024odA.get_Item(num)).Priority < v.Priority)
+						if (ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(_0024rdA.get_Item(num)).Priority < v.Priority)
 						{
-							_0024odA.RemoveAt(num);
-							_0024odA.Add(effect);
+							_0024rdA.RemoveAt(num);
+							_0024rdA.Add(effect);
 						}
 					}
 					else
 					{
-						_0024odA.Add(effect);
+						_0024rdA.Add(effect);
 					}
 				}
 			}
 		}
-		return _0024odA;
+		return _0024rdA;
 	}
 
-	public DateTime? _0024Add(IChasmNodeBase _1)
+	public DateTime? _0024CHd(IChasmNodeBase _1)
 	{
-		DateTime dateTime = _0024YCd();
+		DateTime dateTime = _0024AHd();
 		if (_1 == null)
 		{
 			return null;
 		}
-		if (_1._0024pCd().ChasmNodeOpenCond.Count > 0 && _1._0024pCd().ChasmNodeOpenCond.get_Item(0).OpenCondType == ChasmNodeOpenCondType.ChasmNodeOpenCondType_SystemPoint)
+		if (_1._0024rhd().ChasmNodeOpenCond.Count > 0 && _1._0024rhd().ChasmNodeOpenCond.get_Item(0).OpenCondType == ChasmNodeOpenCondType.ChasmNodeOpenCondType_SystemPoint)
 		{
-			int point = _1._0024pCd().ChasmNodeOpenCond.get_Item(0).P1;
+			int point = _1._0024rhd().ChasmNodeOpenCond.get_Item(0).P1;
 			KeyValuePair<int, ConfigDataChasmPointInfo> keyValuePair = ConfigDataLoader.Instance.GetAllConfigDataChasmPointInfo().FirstOrDefault((KeyValuePair<int, ConfigDataChasmPointInfo> keyValuePair2) => keyValuePair2.Value.SystemPoint == point);
 			if (keyValuePair.Value != null)
 			{
 				int key = keyValuePair.Key;
-				return UnnaturalTimeCalculator._0024RMb(dateTime).AddDays(key);
+				return UnnaturalTimeCalculator._0024vMb(dateTime).AddDays(key);
 			}
 		}
 		return null;
 	}
 
-	public bool _0024bdd(DateTime _1)
+	public bool _0024dHd(DateTime _1)
 	{
-		DateTime? dateTime = _0024Bdd();
+		DateTime? dateTime = _0024DHd();
 		if (dateTime.HasValue)
 		{
 			return _1 >= dateTime.Value;
@@ -143,37 +143,37 @@ public class GlobalEventOfChasmBaseBase : IGlobalEventOfChasmBase
 		return false;
 	}
 
-	public DateTime? _0024Bdd()
+	public DateTime? _0024DHd()
 	{
-		foreach (IChasmNodeBase item in _0024WCd())
+		foreach (IChasmNodeBase item in _0024Yhd())
 		{
-			if (item._0024QCd() && item._0024TCd())
+			if (item._0024Shd() && item._0024Vhd())
 			{
-				return item._0024uCd();
+				return item._0024whd();
 			}
 		}
 		return null;
 	}
 
-	public int _0024cdd()
+	public int _0024eHd()
 	{
 		return m_chasmId;
 	}
 
-	public bool _0024Cdd(DateTime _1)
+	public bool _0024EHd(DateTime _1)
 	{
-		return _1 >= _0024zCd();
+		return _1 >= _0024bHd();
 	}
 
-	public void _0024ddd(int _1, string _1)
+	public void _0024fHd(int _1, string _1)
 	{
-		if (_0024xCd(_1) is IChasmNodeOfBossBase chasmNodeOfBossBase)
+		if (_0024zhd(_1) is IChasmNodeOfBossBase chasmNodeOfBossBase)
 		{
-			chasmNodeOfBossBase._0024vCd(_1);
+			chasmNodeOfBossBase._0024xhd(_1);
 		}
 	}
 
-	protected IChasmNodeBase _0024bGb(int _1, bool _1, DateTime _1, string _1)
+	protected IChasmNodeBase _0024DGb(int _1, bool _1, DateTime _1, string _1)
 	{
 		ConfigDataChasmNodeInfo configDataChasmNodeInfo = ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(_1);
 		if (configDataChasmNodeInfo == null)

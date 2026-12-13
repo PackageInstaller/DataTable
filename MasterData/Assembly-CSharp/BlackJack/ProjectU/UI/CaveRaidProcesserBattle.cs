@@ -45,7 +45,7 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 
 	protected override void OnStart()
 	{
-		m_selectedIndex = GameStaticVar.gamePlayer._0024ATd().NodeSelectIndex;
+		m_selectedIndex = GameStaticVar.gamePlayer._0024Kyd().NodeSelectIndex;
 		SetState(EState.Move1);
 	}
 
@@ -85,7 +85,7 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 			switch ((MountainBattleBeforeChoice)m_selectedIndex)
 			{
 			case MountainBattleBeforeChoice.Extort:
-				if (GameStaticVar.gamePlayer._0024ATd().BattleIsAngry)
+				if (GameStaticVar.gamePlayer._0024Kyd().BattleIsAngry)
 				{
 					ShowDialog(m_battleConfig.DialogExtortFail, () =>
 					{
@@ -188,7 +188,7 @@ public class CaveRaidProcesserBattle : CaveRaidProcesserNode
 	{
 		if (m_curState == EState.ShowBattleBtn)
 		{
-			if (m_selectedIndex < 0 && GameStaticVar.gamePlayer._0024rtD())
+			if (m_selectedIndex < 0 && GameStaticVar.gamePlayer._0024IYD())
 			{
 				SetState(EState.ShowSelection);
 			}

@@ -254,7 +254,7 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 		}
 	}
 
-	public string ShowStoreName => ConfigDataUtils._0024kGb(ShowStoreNameStrKey);
+	public string ShowStoreName => ConfigDataUtils._0024MGb(ShowStoreNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStoreInfo()

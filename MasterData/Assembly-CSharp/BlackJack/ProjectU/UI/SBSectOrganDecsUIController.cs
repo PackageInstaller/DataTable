@@ -208,15 +208,15 @@ public class SBSectOrganDecsUIController : UIControllerBase
 	public void ShowAndUpdateUIByActor(BattleActorChar _1, Vector2? _1 = null)
 	{
 		m_battleActor = _1 as BattleActorNpc;
-		if (!_1._0024dFC())
+		if (!_1._0024ZJC())
 		{
-			Debug.LogError($"actor 不是门派机关陷阱 actorId:{_1._0024EbC()}");
+			Debug.LogError($"actor 不是门派机关陷阱 actorId:{_1._0024AFC()}");
 			return;
 		}
 		try
 		{
-			ConfigDataSelfBuildSectOrganLevelInfo organLevelInfoByIdLevel = ConfigDataSelfBuildSectOrganLevelInfo.GetOrganLevelInfoByIdLevel(_1._0024DFC(), _1._0024eFC());
-			m_characterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024QeC());
+			ConfigDataSelfBuildSectOrganLevelInfo organLevelInfoByIdLevel = ConfigDataSelfBuildSectOrganLevelInfo.GetOrganLevelInfoByIdLevel(_1._0024akC(), _1._0024AkC());
+			m_characterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024MIC());
 			SetOrganData(organLevelInfoByIdLevel.ID, _1: false);
 			m_detailUIState.SetToUIStateExtra((m_organLevelInfoConfig.CharacterId != 0) ? "Organ" : "Trap", true);
 			HandleScreenPos(_1);
@@ -419,12 +419,12 @@ public class SBSectOrganDecsUIController : UIControllerBase
 
 	private void RefreshPropertyUIByActor()
 	{
-		m_hpValueText.text = $"{m_battleActor._0024dBC()}/{m_battleActor._0024dBC()}";
+		m_hpValueText.text = $"{m_battleActor._0024zFC()}/{m_battleActor._0024zFC()}";
 		m_hPValueProgress.fillAmount = 1f;
-		if (m_battleActor._0024ZEC())
+		if (m_battleActor._0024VjC())
 		{
 			m_shieldGroupRoot.SetActiveSafely(_1: true);
-			m_sheildValueText.text = $"{m_battleActor._0024dfC()}/{m_battleActor._0024dfC()}";
+			m_sheildValueText.text = $"{m_battleActor._0024zjC()}/{m_battleActor._0024zjC()}";
 			m_sheildProgress.fillAmount = 1f;
 		}
 		else
@@ -433,8 +433,8 @@ public class SBSectOrganDecsUIController : UIControllerBase
 		}
 		m_aTProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor.GetAttack().ToString();
 		m_mGProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor.GetSpirit().ToString();
-		m_dFProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024WAC().ToString();
-		m_mDProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024XAC().ToString();
+		m_dFProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024SfC().ToString();
+		m_mDProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024TfC().ToString();
 	}
 
 	private int GetPropertyValue(PropertiesId _1)

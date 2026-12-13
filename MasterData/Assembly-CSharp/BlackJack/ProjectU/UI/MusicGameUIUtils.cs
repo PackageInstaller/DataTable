@@ -42,7 +42,7 @@ public static class MusicGameUIUtils
 
 	public static string GetSongUnlockTimeFormatText(DateTime _1)
 	{
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SpringFestivalTip4), _1.Year, _1.Month, _1.Day, _1.Hour.ToString("D2"), _1.Minute.ToString("D2"));
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip4), _1.Year, _1.Month, _1.Day, _1.Hour.ToString("D2"), _1.Minute.ToString("D2"));
 	}
 
 	public static void PlayNoteSound(ConfigDataMusicalSongInfo _1, MusicalNoteType _1, MusicGamePointerEvt _1)

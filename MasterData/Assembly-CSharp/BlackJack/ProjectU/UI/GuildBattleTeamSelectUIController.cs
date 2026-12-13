@@ -35,7 +35,7 @@ public class GuildBattleTeamSelectUIController : UIControllerBase
 	[AutoBind("./PresetTeamButton4", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_teamItem3;
 
-	private IGuild Guild => PlayerContext.GamePlayer._0024HSd();
+	private IGuild Guild => PlayerContext.GamePlayer._0024mxd();
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
@@ -126,7 +126,7 @@ public class GuildBattleTeamSelectUIController : UIControllerBase
 	private List<GuildExpeditionTeamInfo> GetTeamList()
 	{
 		List<GuildExpeditionTeamInfo> list = new List<GuildExpeditionTeamInfo>();
-		for (int i = 0; i < Guild._0024VWc(); i++)
+		for (int i = 0; i < Guild._0024RbC(); i++)
 		{
 			list.Add(Guild.GetExpeditionTeam(i));
 		}

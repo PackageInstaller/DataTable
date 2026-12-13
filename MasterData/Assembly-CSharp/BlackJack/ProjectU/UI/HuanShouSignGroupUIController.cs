@@ -72,19 +72,19 @@ public class HuanShouSignGroupUIController : UIControllerBase
 
 	public void Refresh(long _1)
 	{
-		Refresh(GameStaticVar.gamePlayer._0024RXD(_1));
+		Refresh(GameStaticVar.gamePlayer._0024Pde(_1));
 	}
 
 	public void Refresh(ISBSectHuanShouCrystalInstance _1)
 	{
 		if (_1 != null)
 		{
-			m_fireValueTxt.text = _1._0024Cge(ActorSign.ActorSign_Fire).ToString();
-			m_electricValueTxt.text = _1._0024Cge(ActorSign.ActorSign_Electricity).ToString();
-			m_iceValueTxt.text = _1._0024Cge(ActorSign.ActorSign_Ice).ToString();
-			m_lightValueTxt.text = _1._0024Cge(ActorSign.ActorSign_Light).ToString();
-			m_shadowValueTxt.text = _1._0024Cge(ActorSign.ActorSign_Shadow).ToString();
-			m_darkValueTxt.text = _1._0024Cge(ActorSign.ActorSign_Dusk).ToString();
+			m_fireValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Fire).ToString();
+			m_electricValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Electricity).ToString();
+			m_iceValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Ice).ToString();
+			m_lightValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Light).ToString();
+			m_shadowValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Shadow).ToString();
+			m_darkValueTxt.text = _1._0024Ome(ActorSign.ActorSign_Dusk).ToString();
 		}
 		else
 		{

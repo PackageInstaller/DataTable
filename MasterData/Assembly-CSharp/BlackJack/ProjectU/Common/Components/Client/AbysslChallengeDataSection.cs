@@ -8,10 +8,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class AbysslChallengeDataSection : AbysslChallengeDataSectionBase, IClientDataSection, IDataSection
 {
-	public AbysslChallengeLevel _0024OjB(ProAbysslChallengeLevelInfo _1)
+	public AbysslChallengeLevel _0024NkB(ProAbysslChallengeLevelInfo _1)
 	{
 		AbysslChallengeLevel abysslChallengeLevel = new AbysslChallengeLevel();
-		abysslChallengeLevel._0024aAD(_1);
+		abysslChallengeLevel._0024YfD(_1);
 		return abysslChallengeLevel;
 	}
 
@@ -19,14 +19,14 @@ public sealed class AbysslChallengeDataSection : AbysslChallengeDataSectionBase,
 	{
 		ClearInitedData();
 		AbysslChallengeDataSectionNtf abysslChallengeDataSectionNtf = _1 as AbysslChallengeDataSectionNtf;
-		_0024jcb((ushort)abysslChallengeDataSectionNtf.Version, (ushort)abysslChallengeDataSectionNtf.Version);
+		_0024Kcb((ushort)abysslChallengeDataSectionNtf.Version, (ushort)abysslChallengeDataSectionNtf.Version);
 		foreach (ProAbysslChallengeLevelInfo levelInfo in abysslChallengeDataSectionNtf.LevelInfos)
 		{
-			AbysslChallengeLevel abysslChallengeLevel = _0024OjB(levelInfo);
-			_0024eEE(abysslChallengeLevel);
+			AbysslChallengeLevel abysslChallengeLevel = _0024NkB(levelInfo);
+			_0024ULE(abysslChallengeLevel);
 		}
 		m_sweepAvailableCount = abysslChallengeDataSectionNtf.SweepAvailableCount;
-		CurRoundInfo = PBTransformer._0024Xvb(abysslChallengeDataSectionNtf.CurRoundInfo);
+		CurRoundInfo = PBTransformer._0024cVb(abysslChallengeDataSectionNtf.CurRoundInfo);
 		NewHardSweepStage = abysslChallengeDataSectionNtf.NewHardSweepStage;
 		foreach (KeyValuePair<int, int> item in abysslChallengeDataSectionNtf.Boss2RankP1)
 		{

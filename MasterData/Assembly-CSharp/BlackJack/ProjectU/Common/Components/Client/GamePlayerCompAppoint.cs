@@ -7,9 +7,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompAppoint : GamePlayerCompAppointBase, IGamePlayerCompAppoint, IGamePlayerCompAppointBase, IGamePlayerComp, IGamePlayerAppointBase, IGamePlayerAppoint
 {
-	private IAppointDataContainer _0024bAb;
+	private IAppointDataContainer _0024Wcb;
 
-	private IGamePlayerCompBag _0024BAb;
+	private IGamePlayerCompBag _0024xcb;
 
 	public GamePlayerCompAppoint(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -22,74 +22,74 @@ public sealed class GamePlayerCompAppoint : GamePlayerCompAppointBase, IGamePlay
 		{
 			return false;
 		}
-		_0024bAb = _0024kPB()._0024fmd() as IAppointDataContainer;
-		_0024BAb = _0024kPB()._0024ikD<IGamePlayerCompBag>("Bag");
+		_0024Wcb = _0024fQB()._0024iQd() as IAppointDataContainer;
+		_0024xcb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024Sod(int _1, int _1, List<int> _1, DateTime _1, int _1)
+	public void _0024WSd(int _1, int _1, List<int> _1, DateTime _1, int _1)
 	{
-		_0024EkB(_1, _1, _1, _1, _1);
+		_0024DlB(_1, _1, _1, _1, _1);
 	}
 
-	public void _0024tod()
+	public void _0024xSd()
 	{
-		_0024fkB();
+		_0024elB();
 	}
 
-	public void _0024Tod(GameFunctionType _1, bool _1)
+	public void _0024XSd(GameFunctionType _1, bool _1)
 	{
-		_0024FkB(_1, _1);
+		_0024ElB(_1, _1);
 	}
 
-	public void _0024uod(GameFunctionType _1)
+	public void _0024ySd(GameFunctionType _1)
 	{
-		_0024gkB(_1);
+		_0024flB(_1);
 	}
 
-	public void _0024Uod(int _1)
+	public void _0024YSd(int _1)
 	{
-		_0024GkB(_1);
+		_0024FlB(_1);
 	}
 
-	public void _0024vod(int _1)
+	public void _0024zSd(int _1)
 	{
-		_0024DkB(_1);
+		_0024ClB(_1);
 	}
 
-	public void _0024Vod()
+	public void _0024ZSd()
 	{
-		_0024hkB();
+		_0024glB();
 	}
 
-	public void _0024wod(AppointCompleteInfo _1)
+	public void _0024atd(AppointCompleteInfo _1)
 	{
-		_0024BAb._0024LOd(_1.Rewards);
-		_0024IkB(_1);
+		_0024xcb._0024Ptd(_1.Rewards);
+		_0024HlB(_1);
 	}
 
-	public AppointInfo _0024Wod()
+	public AppointInfo _0024Atd()
 	{
-		return _0024bAb._0024OLe();
+		return _0024Wcb._0024Ise();
 	}
 
-	public int _0024xod()
+	public int _0024btd()
 	{
-		return _0024bAb._0024PLe();
+		return _0024Wcb._0024Jse();
 	}
 
-	public int _0024Xod()
+	public int _0024Btd()
 	{
-		return _0024bAb._0024QLe();
+		return _0024Wcb._0024Kse();
 	}
 
-	public List<GameFunctionType> _0024yod()
+	public List<GameFunctionType> _0024ctd()
 	{
-		return _0024bAb._0024RLe();
+		return _0024Wcb._0024Lse();
 	}
 
-	public GameFunctionType _0024Yod()
+	public GameFunctionType _0024Ctd()
 	{
-		return _0024bAb._0024SLe();
+		return _0024Wcb._0024Mse();
 	}
 }

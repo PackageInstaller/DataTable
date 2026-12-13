@@ -16,12 +16,12 @@ public class CampDiaryMemoryTitleUIController : UIControllerBase
 
 	public void ShowView(ConfigDataWayPointChapterInfo _1)
 	{
-		m_text.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 	}
 
 	public void ShowView(ConfigDataCharacterInfo _1)
 	{
-		m_text.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 	}
 
 	protected override void OnBindFiledsCompleted()

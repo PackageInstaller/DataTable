@@ -80,12 +80,12 @@ public class XiYouChallengeRankUIController : RankingListUIController
 			AbyssChallengeRankingListItemController abyssChallengeRankingListItemController = m_selfItemCtrl as AbyssChallengeRankingListItemController;
 			if (abyssChallengeRankingListItemController != null)
 			{
-				int num = GameStaticVar.gamePlayer._0024pZD(_1);
+				int num = GameStaticVar.gamePlayer._0024mFe(_1);
 				abyssChallengeRankingListItemController.SetSelfDefaultScore(SoulAbyssUtility.GetFormatDamageNum(num));
 			}
 		}
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024kGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
 		m_rankTitle.SetTextSafely(text);
 		if (_1)
 		{
@@ -107,7 +107,7 @@ public class XiYouChallengeRankUIController : RankingListUIController
 		{
 			BuildToggles();
 		}
-		List<XiyouBossBattleInfo> source = GameStaticVar.gamePlayer._0024NZD().ToList();
+		List<XiyouBossBattleInfo> source = GameStaticVar.gamePlayer._0024KFe().ToList();
 		foreach (KeyValuePair<int, UTuple<Text, Text>> levelToggleTextPair in m_levelToggleTexts)
 		{
 			XiyouBossBattleInfo xiyouBossBattleInfo = source.FirstOrDefault((XiyouBossBattleInfo xiyouBossBattleInfo2) => xiyouBossBattleInfo2.Id == levelToggleTextPair.Key);
@@ -141,7 +141,7 @@ public class XiYouChallengeRankUIController : RankingListUIController
 
 	private void BuildToggles()
 	{
-		List<int> list = (from xiyouBossBattleInfo in GameStaticVar.gamePlayer._0024NZD()
+		List<int> list = (from xiyouBossBattleInfo in GameStaticVar.gamePlayer._0024KFe()
 			select xiyouBossBattleInfo.Id).ToList();
 		m_levelToggles = new Dictionary<int, LevelToggleEx>();
 		m_levelToggleTexts = new Dictionary<int, UTuple<Text, Text>>();
@@ -176,7 +176,7 @@ public class XiYouChallengeRankUIController : RankingListUIController
 		{
 			Debug.LogError($"SoulAbyssRankUIController {RankingListType.RankingListType_XiyouBossChallenge} PlayerClick userSummary Error index={_1}");
 		}
-		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024PeD()))
+		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD()))
 		{
 			GuildBattleMainUIUtil.ShowPlayerSimpleInfoUITask(playerSummaryInfo.UserId);
 		}

@@ -111,7 +111,7 @@ public class FengShenTrainUpgradeUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_roundInfo = GameStaticVar.gamePlayer._0024fRd();
+			m_roundInfo = GameStaticVar.gamePlayer._0024jwd();
 		}
 	}
 

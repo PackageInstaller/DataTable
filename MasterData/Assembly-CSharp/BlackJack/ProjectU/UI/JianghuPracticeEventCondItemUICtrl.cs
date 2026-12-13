@@ -21,7 +21,7 @@ public class JianghuPracticeEventCondItemUICtrl : UIControllerBase
 	{
 		m_condCfg = _1;
 		ChangeStatus(_1);
-		m_conditionsText.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_conditionsText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 	}
 
 	public void ChangeStatus(List<int> _1)

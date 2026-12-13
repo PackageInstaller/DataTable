@@ -23,9 +23,9 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
+		base._0024IkC(_1);
 		_0024OH = _1 as BattleActorFacilitie;
 		if (_0024OH == null)
 		{
@@ -33,23 +33,23 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 		}
 		if (m_confInfo.FuncParams.Count < 2 || !_0024OH.Config.States.Contains(m_confInfo.FuncParams.get_Item(1)) || ConfigDataLoader.Instance.GetConfigDataFacilitieStateInfo(m_confInfo.FuncParams.get_Item(1)) == null)
 		{
-			DebugUtility._0024Pdb("ChangeFacilitieStateOnGroundBuf invalid params, bufId:{0}, facilitieId:{1}", _0024wK(), _0024OH.Config.ID);
+			DebugUtility._0024rdb("ChangeFacilitieStateOnGroundBuf invalid params, bufId:{0}, facilitieId:{1}", _0024wK(), _0024OH.Config.ID);
 			return;
 		}
 		_0024PH = (GroundBufCategory)m_confInfo.FuncParams.get_Item(0);
 		_0024qH = m_confInfo.FuncParams.get_Item(1);
-		_0024pH = (BattleCompFightBase)((BattleBase)_0024El())._0024RyC();
+		_0024pH = (BattleCompFightBase)((BattleBase)_0024El())._0024TCd();
 		_0024QH = true;
 		_0024OH.EventOnChangePos += () =>
 		{
-			if (_0024QH && !_0024rH && _0024OH._0024di() && !_0024OH._0024QbC() && !_0024OH._0024sEC() && _0024OH.CurrentState != null && _0024OH.CurrentState.Config.ID != _0024qH && _0024CgC())
+			if (_0024QH && !_0024rH && _0024OH._0024Di() && !_0024OH._0024MFC() && !_0024OH._0024ojC() && _0024OH.CurrentState != null && _0024OH.CurrentState.Config.ID != _0024qH && _0024zkC())
 			{
 				bool flag = false;
 				foreach (BattleGrid occupyGrid in _0024OH.OccupyGrids)
 				{
 					flag = true;
-					BattleActorGroundBuf battleActorGroundBuf = occupyGrid._0024oH();
-					if (battleActorGroundBuf == null || battleActorGroundBuf._0024QbC() || battleActorGroundBuf._0024sEC() || !battleActorGroundBuf.Config.Categories.Contains(_0024PH))
+					BattleActorGroundBuf battleActorGroundBuf = occupyGrid._0024OH();
+					if (battleActorGroundBuf == null || battleActorGroundBuf._0024MFC() || battleActorGroundBuf._0024ojC() || !battleActorGroundBuf.Config.Categories.Contains(_0024PH))
 					{
 						return;
 					}
@@ -59,9 +59,9 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 					_0024rH = true;
 					try
 					{
-						_0024OH._0024TBA(_0024qH);
+						_0024OH._0024rBA(_0024qH);
 						_0024nm();
-						_0024El()._0024JAd();
+						_0024El()._0024Lfd();
 					}
 					finally
 					{
@@ -83,7 +83,7 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 				{
 					foreach (BattleGrid occupyGrid2 in _0024OH.OccupyGrids)
 					{
-						if (occupyGrid2._0024oH() == battleActorGroundBuf)
+						if (occupyGrid2._0024OH() == battleActorGroundBuf)
 						{
 							_0024Mm();
 							break;
@@ -95,20 +95,20 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 		_0024Mm();
 	}
 
-	public override void _0024pFC()
+	public override void _0024LkC()
 	{
 		if (_0024QH)
 		{
 			_0024OH.EventOnChangePos -= () =>
 			{
-				if (_0024QH && !_0024rH && _0024OH._0024di() && !_0024OH._0024QbC() && !_0024OH._0024sEC() && _0024OH.CurrentState != null && _0024OH.CurrentState.Config.ID != _0024qH && _0024CgC())
+				if (_0024QH && !_0024rH && _0024OH._0024Di() && !_0024OH._0024MFC() && !_0024OH._0024ojC() && _0024OH.CurrentState != null && _0024OH.CurrentState.Config.ID != _0024qH && _0024zkC())
 				{
 					bool flag = false;
 					foreach (BattleGrid occupyGrid in _0024OH.OccupyGrids)
 					{
 						flag = true;
-						BattleActorGroundBuf battleActorGroundBuf = occupyGrid._0024oH();
-						if (battleActorGroundBuf == null || battleActorGroundBuf._0024QbC() || battleActorGroundBuf._0024sEC() || !battleActorGroundBuf.Config.Categories.Contains(_0024PH))
+						BattleActorGroundBuf battleActorGroundBuf = occupyGrid._0024OH();
+						if (battleActorGroundBuf == null || battleActorGroundBuf._0024MFC() || battleActorGroundBuf._0024ojC() || !battleActorGroundBuf.Config.Categories.Contains(_0024PH))
 						{
 							return;
 						}
@@ -118,9 +118,9 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 						_0024rH = true;
 						try
 						{
-							_0024OH._0024TBA(_0024qH);
+							_0024OH._0024rBA(_0024qH);
 							_0024nm();
-							_0024El()._0024JAd();
+							_0024El()._0024Lfd();
 						}
 						finally
 						{
@@ -142,7 +142,7 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 					{
 						foreach (BattleGrid occupyGrid2 in _0024OH.OccupyGrids)
 						{
-							if (occupyGrid2._0024oH() == battleActorGroundBuf)
+							if (occupyGrid2._0024OH() == battleActorGroundBuf)
 							{
 								_0024Mm();
 								break;
@@ -153,7 +153,7 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 			}));
 		}
 		_0024QH = false;
-		base._0024pFC();
+		base._0024LkC();
 	}
 
 	private void _0024mm(BattleActorChar _1)
@@ -174,7 +174,7 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 			}
 			foreach (BattleGrid occupyGrid in _0024OH.OccupyGrids)
 			{
-				if (occupyGrid._0024oH() == battleActorGroundBuf)
+				if (occupyGrid._0024OH() == battleActorGroundBuf)
 				{
 					_0024Mm();
 					break;
@@ -185,7 +185,7 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 
 	private void _0024Mm()
 	{
-		if (!_0024QH || _0024rH || !_0024OH._0024di() || _0024OH._0024QbC() || _0024OH._0024sEC() || _0024OH.CurrentState == null || _0024OH.CurrentState.Config.ID == _0024qH || !_0024CgC())
+		if (!_0024QH || _0024rH || !_0024OH._0024Di() || _0024OH._0024MFC() || _0024OH._0024ojC() || _0024OH.CurrentState == null || _0024OH.CurrentState.Config.ID == _0024qH || !_0024zkC())
 		{
 			return;
 		}
@@ -193,8 +193,8 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 		foreach (BattleGrid occupyGrid in _0024OH.OccupyGrids)
 		{
 			flag = true;
-			BattleActorGroundBuf battleActorGroundBuf = occupyGrid._0024oH();
-			if (battleActorGroundBuf == null || battleActorGroundBuf._0024QbC() || battleActorGroundBuf._0024sEC() || !battleActorGroundBuf.Config.Categories.Contains(_0024PH))
+			BattleActorGroundBuf battleActorGroundBuf = occupyGrid._0024OH();
+			if (battleActorGroundBuf == null || battleActorGroundBuf._0024MFC() || battleActorGroundBuf._0024ojC() || !battleActorGroundBuf.Config.Categories.Contains(_0024PH))
 			{
 				return;
 			}
@@ -206,9 +206,9 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 		_0024rH = true;
 		try
 		{
-			_0024OH._0024TBA(_0024qH);
+			_0024OH._0024rBA(_0024qH);
 			_0024nm();
-			_0024El()._0024JAd();
+			_0024El()._0024Lfd();
 		}
 		finally
 		{
@@ -219,28 +219,28 @@ public class ActorBufChangeFacilitieStateOnGroundBuf : ActorBufBase
 	private void _0024nm()
 	{
 		BattleFacilitieState currentState = _0024OH.CurrentState;
-		if (_0024OH._0024QbC() || _0024OH._0024sEC() || currentState == null || currentState.Config.ID != _0024qH || currentState.Config.TriggerFuncTp != TriggerFuncType.TriggerFuncType_Enter)
+		if (_0024OH._0024MFC() || _0024OH._0024ojC() || currentState == null || currentState.Config.ID != _0024qH || currentState.Config.TriggerFuncTp != TriggerFuncType.TriggerFuncType_Enter)
 		{
 			return;
 		}
 		List<BattleActorChar> list = new List<BattleActorChar>();
 		foreach (BattleGrid occupyGrid in _0024OH.OccupyGrids)
 		{
-			BattleActorChar battleActorChar = occupyGrid._0024jH();
-			if (battleActorChar != null && !battleActorChar._0024QbC() && !battleActorChar._0024sEC() && !list.Contains(battleActorChar))
+			BattleActorChar battleActorChar = occupyGrid._0024JH();
+			if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC() && !list.Contains(battleActorChar))
 			{
 				list.Add(battleActorChar);
 			}
 		}
 		foreach (BattleActorChar item in list)
 		{
-			if (_0024OH._0024QbC() || _0024OH._0024sEC() || _0024OH.CurrentState != currentState)
+			if (_0024OH._0024MFC() || _0024OH._0024ojC() || _0024OH.CurrentState != currentState)
 			{
 				break;
 			}
-			if (!item._0024QbC() && !item._0024sEC())
+			if (!item._0024MFC() && !item._0024ojC())
 			{
-				_0024OH._0024UBA(item, _1: false);
+				_0024OH._0024sBA(item, _1: false);
 			}
 		}
 	}

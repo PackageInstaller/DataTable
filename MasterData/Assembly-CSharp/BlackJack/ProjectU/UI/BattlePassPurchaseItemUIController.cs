@@ -100,7 +100,7 @@ public class BattlePassPurchaseItemUIController : UIControllerBase
 			m_spine.transform.localPosition = Vector3.zero;
 			m_spine.transform.localScale = Vector3.one;
 		}
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		UpdateBoughtGroup();
 		UpdateShowItems();
 	}

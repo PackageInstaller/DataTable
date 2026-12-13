@@ -257,7 +257,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 	public void UpdateView(BusinessCard _1)
 	{
 		m_cardInfo = _1;
-		m_isMySelf = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024PeD());
+		m_isMySelf = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD());
 		UpdateInfo();
 		UpdateCharacterName();
 		UpdateCharacterHeadLst();
@@ -278,7 +278,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 		m_riftText.text = m_cardInfo.CardInfo.RiftStars.ToString();
 		m_riftAchText.text = m_cardInfo.CardInfo.RiftAchievementCount.ToString();
 		m_playerSignText.text = m_cardInfo.CardInfo.CardInfoSet.Desc;
-		bool flag = m_playerContext.GamePlayer._0024PeD() == m_cardInfo.Summary.UserId;
+		bool flag = m_playerContext.GamePlayer._0024ojD() == m_cardInfo.Summary.UserId;
 		m_changeNameButton.SetActiveSafely(flag);
 		int num = 0;
 		foreach (CharSimplestInfo character in m_cardInfo.CardInfo.Characters)
@@ -303,7 +303,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 		m_ssrPriceText.text = num5.ToString();
 		m_totalText.text = m_cardInfo.CardInfo.UnlockBadgeCount.ToString();
 		UpdateBadgePanel();
-		bool flag3 = m_cardInfo.Summary.UserId == GameStaticVar.gamePlayer._0024PeD();
+		bool flag3 = m_cardInfo.Summary.UserId == GameStaticVar.gamePlayer._0024ojD();
 		m_battleButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag3 ? "SetUp" : "Normal");
 	}
 
@@ -322,7 +322,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 
 	private void UpdateCharacterName()
 	{
-		bool flag = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024PeD());
+		bool flag = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024ojD());
 		for (int i = 0; i < m_nameCtrl.Count; i++)
 		{
 			CharSimplestInfo simpleInfoByIndex = GetSimpleInfoByIndex(i);
@@ -389,7 +389,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 	private void UpdateCharacterHeadLst()
 	{
 		List<CharSimplestInfo> characters = m_cardInfo.CardInfo.Characters;
-		bool flag = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024PeD());
+		bool flag = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024ojD());
 		for (int i = 0; i < m_heroIconCtrl.Count; i++)
 		{
 			CharSimplestInfo charSimplestInfo = ((i < characters.Count) ? characters.get_Item(i) : null);

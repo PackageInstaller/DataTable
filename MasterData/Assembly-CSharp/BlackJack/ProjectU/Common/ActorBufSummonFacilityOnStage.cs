@@ -9,7 +9,7 @@ public class ActorBufSummonFacilityOnStage : ActorBufSummonFacilityOnStageBase
 	{
 	}
 
-	protected override bool _0024riC()
+	protected override bool _0024NMC()
 	{
 		if (m_confInfo.FuncParams.Count > 10)
 		{
@@ -18,7 +18,7 @@ public class ActorBufSummonFacilityOnStage : ActorBufSummonFacilityOnStageBase
 		return false;
 	}
 
-	protected override bool _0024RiC()
+	protected override bool _0024oMC()
 	{
 		if (m_confInfo.FuncParams.Count > 11)
 		{
@@ -27,7 +27,7 @@ public class ActorBufSummonFacilityOnStage : ActorBufSummonFacilityOnStageBase
 		return false;
 	}
 
-	protected override bool _0024siC()
+	protected override bool _0024OMC()
 	{
 		if (m_confInfo.FuncParams.Count > 12)
 		{
@@ -36,7 +36,7 @@ public class ActorBufSummonFacilityOnStage : ActorBufSummonFacilityOnStageBase
 		return false;
 	}
 
-	protected override bool _0024SiC()
+	protected override bool _0024pMC()
 	{
 		if (m_confInfo.FuncParams.Count > 13)
 		{

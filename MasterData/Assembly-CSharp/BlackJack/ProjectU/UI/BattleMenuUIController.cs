@@ -82,16 +82,16 @@ public class BattleMenuUIController : UIControllerBase
 		UpdateTitle(_1);
 		m_prefectConditionUIController.UpdateView(_1);
 		m_entrustButton.SetActiveSafely(UnchartedUIUtility.NeedShowEntrustBtn());
-		m_strategyButton.SetActiveSafely(BattleHelper._0024EUb());
-		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024SyC();
+		m_strategyButton.SetActiveSafely(BattleHelper._0024jUb());
+		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024UCd();
 		if (battleCompReferee != null)
 		{
-			string text = battleCompReferee._0024NVC();
-			string text2 = battleCompReferee._0024OVC();
-			if (!BattleHelper._0024iUb())
+			string text = battleCompReferee._0024Pad();
+			string text2 = battleCompReferee._0024Qad();
+			if (!BattleHelper._0024MUb())
 			{
-				text = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024NVC() : battleCompReferee._0024OVC());
-				text2 = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024OVC() : battleCompReferee._0024NVC());
+				text = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024Pad() : battleCompReferee._0024Qad());
+				text2 = (TeamUtility.IsFriendTeamType(BattleTeamType.TeamA) ? battleCompReferee._0024Qad() : battleCompReferee._0024Pad());
 			}
 			m_winConditionUIController.UpdateView(text);
 			m_loseConditionUIController.UpdateView(text2);
@@ -102,7 +102,7 @@ public class BattleMenuUIController : UIControllerBase
 
 	private void UpdateTitle(ConfigDataBattleSceneInfo _1)
 	{
-		string text = ConfigDataUtils._0024kGb(_1.SceneNameStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.SceneNameStrKey);
 		m_titleText.text = text;
 	}
 
@@ -112,7 +112,7 @@ public class BattleMenuUIController : UIControllerBase
 		int num2 = 0;
 		if (BattleStaticVar.isInMainBattleState || BattleStaticVar.isInPrepareState)
 		{
-			List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024VUb(BattleStaticVar.mainBattle._0024eYC(), BattleStaticVar.battleType);
+			List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(BattleStaticVar.mainBattle._0024gdd(), BattleStaticVar.battleType);
 			if (list != null)
 			{
 				foreach (ConfigDataBattleAchievementInfo item in list)

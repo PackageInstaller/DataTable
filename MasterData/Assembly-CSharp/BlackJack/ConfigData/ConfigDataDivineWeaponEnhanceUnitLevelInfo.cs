@@ -196,7 +196,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -226,7 +226,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDivineWeaponEnhanceUnitLevelInfo()

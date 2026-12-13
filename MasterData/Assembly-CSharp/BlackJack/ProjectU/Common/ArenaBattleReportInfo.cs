@@ -5,111 +5,27 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaBattleReportInfo : BattleReportInfoBase
 {
 	[CompilerGenerated]
-	private bool _0024oY;
+	private bool _0024rY;
 
 	[CompilerGenerated]
-	private bool _0024OY;
+	private bool _0024RY;
 
 	[CompilerGenerated]
-	private ArenaBattleReportStatus _0024pY;
+	private ArenaBattleReportStatus _0024sY;
 
 	[CompilerGenerated]
-	private ArenaOpponentDifficulty _0024PY;
+	private ArenaOpponentDifficulty _0024SY;
 
 	[CompilerGenerated]
-	private int _0024qY;
+	private int _0024tY;
 
 	[CompilerGenerated]
-	private ArenaReportPlayerSimpleInfo _0024QY;
+	private ArenaReportPlayerSimpleInfo _0024TY;
 
 	[CompilerGenerated]
-	private ArenaReportPlayerSimpleInfo _0024rY;
+	private ArenaReportPlayerSimpleInfo _0024uY;
 
 	public bool IsFought
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024oY;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024oY = value;
-		}
-	}
-
-	public bool IsAutoBattle
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024OY;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024OY = value;
-		}
-	}
-
-	public ArenaBattleReportStatus Status
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024pY;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024pY = value;
-		}
-	}
-
-	public ArenaOpponentDifficulty Difficulty
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024PY;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024PY = value;
-		}
-	}
-
-	public int ArenaBattleId
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024qY;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024qY = value;
-		}
-	}
-
-	public ArenaReportPlayerSimpleInfo DefenderInfo
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024QY;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024QY = value;
-		}
-	}
-
-	public ArenaReportPlayerSimpleInfo AttackerInfo
 	{
 		[CompilerGenerated]
 		get
@@ -120,6 +36,90 @@ public class ArenaBattleReportInfo : BattleReportInfoBase
 		set
 		{
 			_0024rY = value;
+		}
+	}
+
+	public bool IsAutoBattle
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024RY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024RY = value;
+		}
+	}
+
+	public ArenaBattleReportStatus Status
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024sY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024sY = value;
+		}
+	}
+
+	public ArenaOpponentDifficulty Difficulty
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024SY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024SY = value;
+		}
+	}
+
+	public int ArenaBattleId
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024tY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024tY = value;
+		}
+	}
+
+	public ArenaReportPlayerSimpleInfo DefenderInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024TY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024TY = value;
+		}
+	}
+
+	public ArenaReportPlayerSimpleInfo AttackerInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024uY;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024uY = value;
 		}
 	}
 
@@ -146,7 +146,7 @@ public class ArenaBattleReportInfo : BattleReportInfoBase
 		BattleReportVersion = _1.BattleReportVersion;
 	}
 
-	public ArenaBattleReportInfo _0024BDb()
+	public ArenaBattleReportInfo _0024dDb()
 	{
 		ArenaBattleReportInfo arenaBattleReportInfo = new ArenaBattleReportInfo();
 		arenaBattleReportInfo.InstanceId = InstanceId;
@@ -176,7 +176,7 @@ public class ArenaBattleReportInfo : BattleReportInfoBase
 		return arenaBattleReportInfo;
 	}
 
-	public override string _0024ACd(string _1)
+	public override string _0024Chd(string _1)
 	{
 		if (_1 == AttackerInfo.UserId)
 		{

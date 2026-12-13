@@ -298,7 +298,7 @@ public class CombatActorUIController : UIControllerBase
 		m_bloodBar.value = (float)_1.Hp * 1f / (float)_1.MaxHp;
 		UpdateHpValue(m_bloodBarBack, m_bloodText, _1.Hp, _1.MaxHp);
 		UpdateExtraHpBar();
-		if (_1._0024ntb())
+		if (_1._0024Rtb())
 		{
 			m_shieldBar.value = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
 			m_shieldBar1.fillAmount = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
@@ -306,7 +306,7 @@ public class CombatActorUIController : UIControllerBase
 			UpdateHpValueWithImage(m_shieldBarBack, m_shieldText, _1.Shield, _1.MaxShield);
 			BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, _1.Shield, m_selfActorInfo.ShieldLifeTime);
 		}
-		m_shieldBar.SetActiveSafely(_1._0024ntb());
+		m_shieldBar.SetActiveSafely(_1._0024Rtb());
 		m_shiBar.SetActiveSafely(m_selfActorInfo.CareerType == CareerType.CareerType_Rider);
 		UpdateRiderShi(m_shiBar, m_shiPreviewBar, m_selfActorInfo.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(m_selfActorInfo.CharacterId), 0f, 0.2f);
 		m_holdActorUIState.SetToUIStateExtra("None");
@@ -316,7 +316,7 @@ public class CombatActorUIController : UIControllerBase
 			m_helperName.text = _1.Name;
 			m_helperLevelText.text = _1.Level.ToString();
 			UpdateHpValue(m_helperBloodBar, m_helperBloodText, _1.Hp, _1.MaxHp);
-			if (_1._0024ntb())
+			if (_1._0024Rtb())
 			{
 				m_helperShieldBar.SetActiveSafely(_1: true);
 				UpdateHpValue(m_helperShieldBar, m_helperShieldText, _1.Shield, _1.MaxShield);
@@ -357,7 +357,7 @@ public class CombatActorUIController : UIControllerBase
 		m_shieldTipRoot.SetActiveSafely(_1: false);
 		m_attackStageRoot.SetActiveSafely(_1: false);
 		m_attackerSkillId = _1;
-		ActorSkillBase actorSkillBase = _1.BattleActor._0024XCC(_1);
+		ActorSkillBase actorSkillBase = _1.BattleActor._0024thC(_1);
 		ActorSkillBase normalSkill = _1.NormalSkill;
 		if (_1.ActorId == m_selfActorInfo.ActorId)
 		{
@@ -374,54 +374,54 @@ public class CombatActorUIController : UIControllerBase
 			{
 				m_skillIcon.SetActiveSafely(_1: false);
 			}
-			if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Physic))
+			if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024MdA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024kdA(), _1);
 			}
-			else if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Magic))
+			else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024odA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024LdA(), _1);
 			}
 			if (normalSkill != null)
 			{
-				if (normalSkill._0024SCA(SkillGroup.SkillGroup_Magic))
+				if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024ltb(), _1);
+					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024Ptb(), _1);
 				}
-				else if (normalSkill._0024SCA(SkillGroup.SkillGroup_Physic))
+				else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024Ktb(), _1);
+					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024ptb(), _1);
 				}
 			}
 			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, _1.BattleActor));
 			return;
 		}
 		m_skillIcon.SetActiveSafely(_1: false);
-		if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Physic))
+		if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicDefendDesc);
-			m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024Ktb(), _1);
+			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
+			m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024ptb(), _1);
 		}
-		else if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Magic))
+		else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicDefendDesc);
-			m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024ltb(), _1);
+			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
+			m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024Ptb(), _1);
 		}
 		if (normalSkill != null)
 		{
-			if (normalSkill._0024SCA(SkillGroup.SkillGroup_Magic))
+			if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)normalSkill._0024odA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)normalSkill._0024LdA(), _1);
 			}
-			else if (normalSkill._0024SCA(SkillGroup.SkillGroup_Physic))
+			else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)normalSkill._0024MdA(), _1);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)normalSkill._0024kdA(), _1);
 			}
 			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, _1.BattleActor));
 		}
@@ -446,7 +446,7 @@ public class CombatActorUIController : UIControllerBase
 			m_bloodTipRoot.SetActiveSafely(_1: false);
 			m_shieldTipRoot.SetActiveSafely(_1: false);
 			m_attackStageRoot.SetActiveSafely(_1: false);
-			ActorSkillBase actorSkillBase = _1.BattleActor._0024idC(_1);
+			ActorSkillBase actorSkillBase = _1.BattleActor._0024DHC(_1);
 			ActorSkillBase normalSkill = _1.NormalSkill;
 			if (actorSkillBase == null || normalSkill == null)
 			{
@@ -477,25 +477,25 @@ public class CombatActorUIController : UIControllerBase
 					Debug.LogError("找不到属性快照信息 " + _1.Name);
 					return;
 				}
-				if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Physic))
+				if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicAttackDesc);
-					m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot._0024LZA(PropertiesId.PropertiesId_Attack_F), _1);
+					m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
+					m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_Attack_F), _1);
 				}
-				else if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Magic))
+				else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicAttackDesc);
-					m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot._0024LZA(PropertiesId.PropertiesId_Spirit_F), _1);
+					m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
+					m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_Spirit_F), _1);
 				}
-				if (normalSkill._0024SCA(SkillGroup.SkillGroup_Magic))
+				if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot._0024LZA(PropertiesId.PropertiesId_MagicDefend_F), _1);
+					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_MagicDefend_F), _1);
 				}
-				else if (normalSkill._0024SCA(SkillGroup.SkillGroup_Physic))
+				else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot._0024LZA(PropertiesId.PropertiesId_PhysicDefend_F), _1);
+					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot._0024nZA(PropertiesId.PropertiesId_PhysicDefend_F), _1);
 				}
 				m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, _1.BattleActor));
 				return;
@@ -507,25 +507,25 @@ public class CombatActorUIController : UIControllerBase
 				return;
 			}
 			m_skillIcon.SetActiveSafely(_1: false);
-			if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Physic))
+			if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicDefendDesc);
-				m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot2._0024LZA(PropertiesId.PropertiesId_PhysicDefend_F), _1);
+				m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
+				m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_PhysicDefend_F), _1);
 			}
-			else if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Magic))
+			else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicDefendDesc);
-				m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot2._0024LZA(PropertiesId.PropertiesId_MagicDefend_F), _1);
+				m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
+				m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_MagicDefend_F), _1);
 			}
-			if (normalSkill._0024SCA(SkillGroup.SkillGroup_Magic))
+			if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot2._0024LZA(PropertiesId.PropertiesId_Spirit_F), _1);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_Spirit_F), _1);
 			}
-			else if (normalSkill._0024SCA(SkillGroup.SkillGroup_Physic))
+			else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot2._0024LZA(PropertiesId.PropertiesId_Attack_F), _1);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)battleActorPropSnapshot2._0024nZA(PropertiesId.PropertiesId_Attack_F), _1);
 			}
 			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, _1.BattleActor));
 		}
@@ -542,14 +542,14 @@ public class CombatActorUIController : UIControllerBase
 		m_shieldTipRoot.SetActiveSafely(_1: false);
 		UpdateHpValue(m_bloodBar, m_bloodText, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, 0f, 0.2f);
 		UpdateHpValue(m_bloodBarBack, null, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, 0.2f, 0.2f);
-		if (m_selfActorInfo._0024ntb())
+		if (m_selfActorInfo._0024Rtb())
 		{
 			UpdateHpValue(m_shieldBar, m_shieldText, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0f, 0.2f);
 			UpdateHpValueWithImage(m_shieldBar1, m_shieldText, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0f, 0.2f);
 			UpdateHpValueWithImage(m_shieldBar2, m_shieldText, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0f, 0.2f);
 			UpdateHpValueWithImage(m_shieldBarBack, null, m_selfActorInfo.Shield, m_selfActorInfo.MaxShield, 0.2f, 0.2f);
 		}
-		m_shieldBar.SetActiveSafely(m_selfActorInfo._0024ntb());
+		m_shieldBar.SetActiveSafely(m_selfActorInfo._0024Rtb());
 		m_shiBar.SetActiveSafely(m_selfActorInfo.CareerType == CareerType.CareerType_Rider);
 		UpdateRiderShi(m_shiBar, m_shiPreviewBar, m_selfActorInfo.RiderShi, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(m_selfActorInfo.CharacterId), 0f, 0.2f);
 		UpdateExtraHpBar();
@@ -564,20 +564,20 @@ public class CombatActorUIController : UIControllerBase
 			if (_1 | _1 | _1)
 			{
 				bool flag = true;
-				string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatBattleUIFireTip);
+				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIFireTip);
 				if (_1)
 				{
-					text += $"<color=#DC661FFF>{ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatBattleUIDoubleHitTip)}</color>";
+					text += $"<color=#DC661FFF>{ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIDoubleHitTip)}</color>";
 					flag = false;
 				}
 				if (_1)
 				{
-					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatBattleUIChasingStrikeTip));
+					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIChasingStrikeTip));
 					flag = false;
 				}
 				if (_1)
 				{
-					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
+					text += string.Format("{0}<color=#DC661FFF>{1}</color>", flag ? string.Empty : "、", ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
 				}
 				m_attackStageText.text = text;
 				m_attackStageRoot.SetActiveSafely(_1: true);
@@ -589,16 +589,16 @@ public class CombatActorUIController : UIControllerBase
 		}
 		else if (_1 | _1)
 		{
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatBattleUIFireTip);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIFireTip);
 			bool flag2 = true;
 			if (_1)
 			{
-				text2 += $"<color=#DC661FFF>{ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatBattleUIAttackFastTip)}</color>";
+				text2 += $"<color=#DC661FFF>{ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIAttackFastTip)}</color>";
 				flag2 = false;
 			}
 			if (_1)
 			{
-				text2 += string.Format("{0}<color=#DC661FFF>{1}</color>", flag2 ? string.Empty : "、", ConfigDataUtils._0024KGb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
+				text2 += string.Format("{0}<color=#DC661FFF>{1}</color>", flag2 ? string.Empty : "、", ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatBattleUIDodgeTip));
 			}
 			m_attackStageText.text = text2;
 			m_attackStageRoot.SetActiveSafely(_1: true);
@@ -610,8 +610,8 @@ public class CombatActorUIController : UIControllerBase
 		int num = ((_1 == m_selfActorInfo.ActorId) ? _1 : _1);
 		if (num > 0)
 		{
-			m_shieldBar.SetActiveSafely(m_selfActorInfo._0024ntb());
-			if (m_selfActorInfo._0024ntb())
+			m_shieldBar.SetActiveSafely(m_selfActorInfo._0024Rtb());
+			if (m_selfActorInfo._0024Rtb())
 			{
 				if (m_selfActorInfo.Shield > num)
 				{
@@ -666,7 +666,7 @@ public class CombatActorUIController : UIControllerBase
 		m_shieldTipRoot.SetActiveSafely(_1: false);
 		if ((_1.m_damageInfo.m_damageFlag & 2) != 0)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024UbC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_owner._0024QFC());
 			if (configDataCharacterInfo != null)
 			{
 				ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -676,7 +676,7 @@ public class CombatActorUIController : UIControllerBase
 				}
 			}
 			AudioPlayUtility.PlaySoundIndependently("EFT_CombatUI_Dodge");
-			if (m_selfActorInfo != null && _1.m_owner._0024EbC() == m_selfActorInfo.ActorId)
+			if (m_selfActorInfo != null && _1.m_owner._0024AFC() == m_selfActorInfo.ActorId)
 			{
 				m_onceActorUIState.SetToUIStateExtra("Dodge", _1: false, _1: true, delegate
 				{
@@ -686,7 +686,7 @@ public class CombatActorUIController : UIControllerBase
 					}
 				});
 			}
-			else if (m_helperActorInfo != null && _1.m_owner._0024EbC() == m_helperActorInfo.ActorId)
+			else if (m_helperActorInfo != null && _1.m_owner._0024AFC() == m_helperActorInfo.ActorId)
 			{
 				if (_1 != null)
 				{
@@ -699,12 +699,12 @@ public class CombatActorUIController : UIControllerBase
 			}
 			return;
 		}
-		if (m_selfActorInfo != null && _1.m_owner._0024EbC() == m_selfActorInfo.ActorId)
+		if (m_selfActorInfo != null && _1.m_owner._0024AFC() == m_selfActorInfo.ActorId)
 		{
 			UpdateHpValue(m_bloodBar, null, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, m_delayShowBloodChangeTime1);
 			UpdateHpValue(m_bloodBarBack, m_bloodText, m_selfActorInfo.Hp, m_selfActorInfo.MaxHp, m_delayShowBloodChangeTime2);
 			UpdateExtraHpBar(_1);
-			if (m_selfActorInfo._0024ntb())
+			if (m_selfActorInfo._0024Rtb())
 			{
 				m_shieldBar.SetActiveSafely(_1: true);
 				m_shieldBar.value = ((m_selfActorInfo.MaxShield == 0) ? 0f : ((float)m_selfActorInfo.Shield * 1f / (float)m_selfActorInfo.MaxShield));
@@ -717,10 +717,10 @@ public class CombatActorUIController : UIControllerBase
 				m_shieldBar.SetActiveSafely(_1: false);
 			}
 		}
-		else if (m_helperActorInfo != null && _1.m_owner._0024EbC() == m_helperActorInfo.ActorId)
+		else if (m_helperActorInfo != null && _1.m_owner._0024AFC() == m_helperActorInfo.ActorId)
 		{
 			UpdateHpValue(m_helperBloodBar, m_helperBloodText, m_helperActorInfo.Hp, m_helperActorInfo.MaxHp, m_delayShowBloodChangeTime1);
-			if (m_helperActorInfo._0024ntb())
+			if (m_helperActorInfo._0024Rtb())
 			{
 				m_helperShieldBar.SetActiveSafely(_1: true);
 				UpdateHpValue(m_helperShieldBar, m_helperShieldText, m_helperActorInfo.Shield, m_helperActorInfo.MaxShield, m_delayShowBloodChangeTime2);
@@ -730,7 +730,7 @@ public class CombatActorUIController : UIControllerBase
 				m_helperShieldBar.SetActiveSafely(_1: false);
 			}
 		}
-		if (_1.m_damageInfo != null && (_1.m_damageInfo.m_srcActor == null || (_1.m_damageInfo.m_srcActor != null && m_selfActorInfo != null && m_selfActorInfo.ActorId == _1.m_damageInfo.m_srcActor._0024EbC())))
+		if (_1.m_damageInfo != null && (_1.m_damageInfo.m_srcActor == null || (_1.m_damageInfo.m_srcActor != null && m_selfActorInfo != null && m_selfActorInfo.ActorId == _1.m_damageInfo.m_srcActor._0024AFC())))
 		{
 			if (_1 != null)
 			{
@@ -744,7 +744,7 @@ public class CombatActorUIController : UIControllerBase
 			if (!string.IsNullOrEmpty(text))
 			{
 				string[] array = text.Split('|');
-				if (_1.m_damageInfo != null && _1.m_damageInfo.m_destActor != null && _1.m_damageInfo.m_destActor._0024EbC() == int.Parse(array[0]))
+				if (_1.m_damageInfo != null && _1.m_damageInfo.m_destActor != null && _1.m_damageInfo.m_destActor._0024AFC() == int.Parse(array[0]))
 				{
 					_1.m_damageInfo.m_showDamage = int.Parse(array[1]);
 					if (int.Parse(array[2]) > 0)
@@ -786,7 +786,7 @@ public class CombatActorUIController : UIControllerBase
 			num = _1.CharacterShowInfo.QuickFightAttkEffect;
 		}
 		DeSpawnDamageEffect();
-		m_damageEffect = Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+		m_damageEffect = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 		{
 			EfxId = num,
 			Offset = Vector3.zero,
@@ -831,7 +831,7 @@ public class CombatActorUIController : UIControllerBase
 		}
 		if (m_damageSteps == null)
 		{
-			string[] array = ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
+			string[] array = ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_DamageHurtValue).Split('|');
 			m_damageSteps = new List<int>();
 			string[] array2 = array;
 			foreach (string s in array2)
@@ -871,10 +871,10 @@ public class CombatActorUIController : UIControllerBase
 		{
 			return;
 		}
-		ActorSkillBase actorSkillBase = _1._0024lTb(_1);
+		ActorSkillBase actorSkillBase = _1._0024PTb(_1);
 		if (actorSkillBase == null)
 		{
-			actorSkillBase = _1._0024LTb(_1);
+			actorSkillBase = _1._0024qTb(_1);
 		}
 		if (actorSkillBase == null)
 		{
@@ -883,53 +883,53 @@ public class CombatActorUIController : UIControllerBase
 		ActorSkillBase normalSkill = _1.NormalSkill;
 		if (_1.ActorId == m_selfActorInfo.ActorId)
 		{
-			if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Physic))
+			if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024MdA());
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, (int)(long)actorSkillBase._0024kdA());
 			}
-			else if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Magic))
+			else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicAttackDesc);
-				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024odA());
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, (int)(long)actorSkillBase._0024LdA());
 			}
 			if (normalSkill != null)
 			{
-				if (normalSkill._0024SCA(SkillGroup.SkillGroup_Magic))
+				if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024ltb());
+					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1._0024Ptb());
 				}
-				else if (normalSkill._0024SCA(SkillGroup.SkillGroup_Physic))
+				else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
 				{
-					m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicDefendDesc);
-					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024Ktb());
+					m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
+					m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1._0024ptb());
 				}
 			}
 			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(actorSkillBase, _1.BattleActor));
 			return;
 		}
 		m_skillIcon.SetActiveSafely(_1: false);
-		if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Physic))
+		if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Physic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicDefendDesc);
+			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicDefendDesc);
 			m_armorValue.text = GetPropertyFormatString(ref m_physicDefendValue, _1.PhysicDefendValue);
 		}
-		else if (actorSkillBase._0024SCA(SkillGroup.SkillGroup_Magic))
+		else if (actorSkillBase._0024qCA(SkillGroup.SkillGroup_Magic))
 		{
-			m_armorDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicDefendDesc);
+			m_armorDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicDefendDesc);
 			m_armorValue.text = GetPropertyFormatString(ref m_magicDefendValue, _1.MagicDefendValue);
 		}
 		if (normalSkill != null)
 		{
-			if (normalSkill._0024SCA(SkillGroup.SkillGroup_Magic))
+			if (normalSkill._0024qCA(SkillGroup.SkillGroup_Magic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_MagicAttackDesc);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MagicAttackDesc);
 				m_attackValue.text = GetPropertyFormatString(ref m_magicAttackValue, _1.MagicAttackValue);
 			}
-			else if (normalSkill._0024SCA(SkillGroup.SkillGroup_Physic))
+			else if (normalSkill._0024qCA(SkillGroup.SkillGroup_Physic))
 			{
-				m_attackDesc.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_PhysicAttackDesc);
+				m_attackDesc.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PhysicAttackDesc);
 				m_attackValue.text = GetPropertyFormatString(ref m_physicAttackValue, _1.PhysicAttackValue);
 			}
 			m_propertyComp.SetToUIStateExtra(PropertyCompareFunc(normalSkill, _1.BattleActor));
@@ -938,7 +938,7 @@ public class CombatActorUIController : UIControllerBase
 
 	public void CooperateAnnounce(ActionProcessCooperateProcess _1, CooperateType _1, Action _1)
 	{
-		if (m_helperActorInfo == null || _1.m_owner._0024EbC() != m_helperActorInfo.ActorId)
+		if (m_helperActorInfo == null || _1.m_owner._0024AFC() != m_helperActorInfo.ActorId)
 		{
 			return;
 		}
@@ -947,7 +947,7 @@ public class CombatActorUIController : UIControllerBase
 		if (configDataSkillInfo != null)
 		{
 			m_helperSkillAnnounceIcon.sprite = Singleton<LoaderManager>.Instance.GetResource(configDataSkillInfo.Icon) as Sprite;
-			m_helperSkillAnnounceText.text = ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey);
+			m_helperSkillAnnounceText.text = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
 		}
 		else if (_1 != null)
 		{
@@ -1006,25 +1006,25 @@ public class CombatActorUIController : UIControllerBase
 				m_skillAnnounceIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Skill");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			case TriggerBehaviorType.TriggerBehaviorType_Talent:
 				m_skillAnnounceTalentIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Gift");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			case TriggerBehaviorType.TriggerBehaviorType_Soul:
 				m_skillAnnounceSoulIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Soul");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			case TriggerBehaviorType.TriggerBehaviorType_Trinket:
 				m_skillAnnounceIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataActorBufInfo.Icon);
 				m_skillTypeUIState.SetToUIStateExtra("Equip");
 				m_skillAnnounceUIState.SetToUIStateExtra("Show");
-				m_skillAnnounceText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
+				m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
 				break;
 			}
 		}
@@ -1037,7 +1037,7 @@ public class CombatActorUIController : UIControllerBase
 		{
 			m_skillAnnounceUIState.SetToUIStateExtra("Show");
 			m_skillAnnounceIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(_1, configDataSkillInfo.Icon));
-			m_skillAnnounceText.text = ConfigDataUtils._0024kGb(configDataSkillInfo.NameStrKey);
+			m_skillAnnounceText.text = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
 		}
 	}
 
@@ -1088,7 +1088,7 @@ public class CombatActorUIController : UIControllerBase
 		{
 			return;
 		}
-		List<ConfigDataActorBufInfo> list = _1._0024ATb(FightLogicFlag.FightLogicFlag_ImmuneRemoveShiOnHit);
+		List<ConfigDataActorBufInfo> list = _1._0024fTb(FightLogicFlag.FightLogicFlag_ImmuneRemoveShiOnHit);
 		if (((_1 <= 0) | _1) || (list != null && list.Count > 0))
 		{
 			_1.SetActiveSafely(_1: false);
@@ -1250,13 +1250,13 @@ public class CombatActorUIController : UIControllerBase
 		ActorSign? actorSign = null;
 		if (m_propSnapshot != null && m_propSnapshot.m_actorPropSnapshots != null)
 		{
-			ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot2) => battleActorPropSnapshot2.m_actorId == _1._0024EbC());
+			ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot = m_propSnapshot.m_actorPropSnapshots.Find((ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot battleActorPropSnapshot2) => battleActorPropSnapshot2.m_actorId == _1._0024AFC());
 			if (battleActorPropSnapshot != null)
 			{
 				actorSign = battleActorPropSnapshot.m_actorSign;
 			}
 		}
-		int num = BattleHelper._0024AUb(_1, _1, actorSign);
+		int num = BattleHelper._0024fUb(_1, _1, actorSign);
 		if (num > 0)
 		{
 			return "Advantage";
@@ -1270,7 +1270,7 @@ public class CombatActorUIController : UIControllerBase
 
 	private string PropertyCompareFunc(BattleActorChar _1, BattleActorChar _1)
 	{
-		int num = BattleHelper._0024aUb(_1._0024gbC(), _1._0024gbC());
+		int num = BattleHelper._0024EUb(_1._0024cFC(), _1._0024cFC());
 		if (num > 0)
 		{
 			return "Advantage";
@@ -1309,7 +1309,7 @@ public class CombatActorUIController : UIControllerBase
 	{
 		if (m_damageEffect != null)
 		{
-			Singleton<ParticleManager>.Instance._0024zob(m_damageEffect);
+			Singleton<ParticleManager>.Instance._0024COb(m_damageEffect);
 			m_damageEffect = null;
 		}
 	}

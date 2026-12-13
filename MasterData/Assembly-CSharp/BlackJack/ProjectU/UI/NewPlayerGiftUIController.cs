@@ -150,10 +150,10 @@ public class NewPlayerGiftUIController : UIControllerBase
 		m_activityInfo = _1;
 		m_giftItemsData = _1;
 		m_missionParams.Clear();
-		m_missionParams.AddRange(_1._0024ECe().OperationalActivityParms);
+		m_missionParams.AddRange(_1._0024QIe().OperationalActivityParms);
 		m_missionParams.Sort(SortMissionItem);
 		DateTime dateTime = ((_1.Count > 0) ? _1.Min((GiftWareItemData giftWareItemData) => giftWareItemData.EndSaleTime) : DateTime.MinValue);
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_Time_Day);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
 		TimeSpan timeSpan = dateTime - GameStaticVar.playerContext.GetCurrServerTime();
 		if (timeSpan >= TimeSpan.Zero && CanBuyGift())
 		{
@@ -195,7 +195,7 @@ public class NewPlayerGiftUIController : UIControllerBase
 		{
 			return num - num2;
 		}
-		return m_activityInfo._0024ECe().OperationalActivityParms.IndexOf(_1) - m_activityInfo._0024ECe().OperationalActivityParms.IndexOf(_1);
+		return m_activityInfo._0024QIe().OperationalActivityParms.IndexOf(_1) - m_activityInfo._0024QIe().OperationalActivityParms.IndexOf(_1);
 	}
 
 	public void CloseUI(Action _1 = null)
@@ -213,7 +213,7 @@ public class NewPlayerGiftUIController : UIControllerBase
 	{
 		if (m_activityInfo != null)
 		{
-			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024dCe());
+			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024pIe());
 			if (configDataOperationalActivityDescription != null)
 			{
 				FunctionDescUITask.StartTask(configDataOperationalActivityDescription);

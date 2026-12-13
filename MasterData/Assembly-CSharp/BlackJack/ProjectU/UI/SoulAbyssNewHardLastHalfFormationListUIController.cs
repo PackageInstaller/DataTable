@@ -48,7 +48,7 @@ public class SoulAbyssNewHardLastHalfFormationListUIController : UIControllerBas
 
 	public void RefreshFormationInfo(AbyssChallengeRoundInfo _1, int _1 = -1)
 	{
-		ConfigDataAbysslChallengeBattlePosEffectInfo configDataAbysslChallengeBattlePosEffectInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePosEffectInfo(_1._0024Zdb().SecondHalfPosEffectId);
+		ConfigDataAbysslChallengeBattlePosEffectInfo configDataAbysslChallengeBattlePosEffectInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePosEffectInfo(_1._0024bDb().SecondHalfPosEffectId);
 		m_formationBuffText1.SetTextSafely(configDataAbysslChallengeBattlePosEffectInfo.Buf1Desc);
 		m_formationBuffText2.SetTextSafely(configDataAbysslChallengeBattlePosEffectInfo.Buf2Desc);
 		List<AbyssChallengePosEffectInfo> secondPosEffects = _1.SecondPosEffects;

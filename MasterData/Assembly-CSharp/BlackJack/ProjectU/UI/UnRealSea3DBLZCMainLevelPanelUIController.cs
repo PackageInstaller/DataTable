@@ -58,8 +58,8 @@ public class UnRealSea3DBLZCMainLevelPanelUIController : UIControllerBase
 		m_title.text = _1.Name;
 		m_infoTxt.text = SeaInfoCnf.Scenario;
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		bool flag = GameStaticVar.gamePlayer._0024xTD(_1.ID);
-		GameStaticVar.gamePlayer._0024yTD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024OzD(_1.ID);
+		GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _);
 		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ((_1.BattleSectionId > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId) : null);
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ((configDataUnrealSeaBattleSectionInfo != null && configDataUnrealSeaBattleSectionInfo.StartLevel > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel) : null);
 		m_energyValueText.text = ((flag || configDataUnrealSeaLevelInfo == null) ? "0" : configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString());

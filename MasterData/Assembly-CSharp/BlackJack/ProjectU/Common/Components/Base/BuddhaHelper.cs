@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BuddhaHelper
 {
-	public static int _0024SmB(int _1, List<int> _1)
+	public static int _0024RnB(int _1, List<int> _1)
 	{
 		if (_1 == null)
 		{
@@ -14,12 +14,12 @@ public class BuddhaHelper
 		int num = 0;
 		foreach (int item in _1)
 		{
-			num += _0024tmB(_1, item);
+			num += _0024snB(_1, item);
 		}
 		return num;
 	}
 
-	public static int _0024tmB(int _1, int _1)
+	public static int _0024snB(int _1, int _1)
 	{
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
 		if (configDataBuddhaAffixInfo == null)

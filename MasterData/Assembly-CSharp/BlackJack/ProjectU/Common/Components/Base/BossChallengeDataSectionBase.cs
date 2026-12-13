@@ -8,7 +8,7 @@ public abstract class BossChallengeDataSectionBase : DataSection
 
 	protected Dictionary<int, BossChallengeEntryInfo> m_entryInfos = new Dictionary<int, BossChallengeEntryInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_BossChallenge;
 	}
@@ -20,7 +20,7 @@ public abstract class BossChallengeDataSectionBase : DataSection
 		m_entryInfos.Clear();
 	}
 
-	public BossChallengeEntryInfo _0024dqc(int _1)
+	public BossChallengeEntryInfo _0024yuc(int _1)
 	{
 		if (m_entryInfos.TryGetValue(_1, out var value))
 		{
@@ -29,13 +29,13 @@ public abstract class BossChallengeDataSectionBase : DataSection
 		return null;
 	}
 
-	public void _0024Dqc(BossChallengeEntryInfo _1)
+	public void _0024Yuc(BossChallengeEntryInfo _1)
 	{
 		m_entryInfos.Add(_1.EntryId, _1);
-		_0024scd();
+		_0024uGd();
 	}
 
-	public int _0024eqc(int _1)
+	public int _0024zuc(int _1)
 	{
 		if (m_entryInfos.TryGetValue(_1, out var value))
 		{
@@ -44,16 +44,16 @@ public abstract class BossChallengeDataSectionBase : DataSection
 		return 0;
 	}
 
-	public bool _0024Eqc(int _1)
+	public bool _0024Zuc(int _1)
 	{
 		return !m_clearedLevelIds.Contains(_1);
 	}
 
-	public void _0024fqc(int _1)
+	public void _0024aUc(int _1)
 	{
 		if (m_clearedLevelIds.Add(_1))
 		{
-			_0024scd(_1: false);
+			_0024uGd(_1: false);
 		}
 	}
 }

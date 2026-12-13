@@ -123,7 +123,7 @@ public class GetPathItemUIController : UIControllerBase
 
 	public void SetCommonMat(GetPathData _1, int _1, ItemType _1, int _1)
 	{
-		int num = _1 - GameStaticVar.gamePlayer._0024nOd(_1, _1);
+		int num = _1 - GameStaticVar.gamePlayer._0024rtd(_1, _1);
 		num = ((num > 0) ? num : _1);
 		GetPathInfo = _1;
 		int iD = _1.ID;
@@ -145,12 +145,12 @@ public class GetPathItemUIController : UIControllerBase
 			return;
 		}
 		UIUtility.SetItemIcon(m_iconImage, itemInfo.ItemId, itemInfo.ItemType);
-		int num2 = GameStaticVar.gamePlayer._0024nOd(itemInfo.ItemType, itemInfo.ItemId);
+		int num2 = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
 		m_getItemValueText.text = num2.ToString();
 		m_nameText2.text = ItemApproachExtension.GetApproachName(GetPathInfo);
 		int num3 = num * itemInfo.Count;
 		string itemName = UIUtility.GetItemName(itemInfo.ItemId, itemInfo.ItemType);
-		m_nameText1.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTip6), num3, itemName);
+		m_nameText1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip6), num3, itemName);
 		m_timeText.SetActiveSafely(_1: false);
 		if (num2 >= num3)
 		{

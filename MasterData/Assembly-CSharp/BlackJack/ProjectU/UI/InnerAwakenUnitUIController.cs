@@ -69,7 +69,7 @@ public class InnerAwakenUnitUIController : MonoBehaviour, IInnerUpgradeUnitInfoU
 		{
 			m_stateCtrl.SetToUIStateExtra("Show");
 		}
-		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024yhd();
+		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(m_charId)?._0024Amd();
 		m_desGroupStateCtrl.SetToUIStateExtra("PrimaryNode");
 		m_skillStateCtrl.SetToUIStateExtra("PrimaryNodeGroup");
 		int num = ((characterInnerForceInfo != null) ? Mathf.Min(characterInnerForceInfo.Point, 6) : 6);

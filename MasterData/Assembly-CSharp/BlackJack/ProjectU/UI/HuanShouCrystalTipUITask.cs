@@ -72,12 +72,12 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 			Debug.LogError("in HuanShouCrystalTipUITask, soulIns is null ");
 			return null;
 		}
-		if (_1 != null && _1._0024uFe() == _1._0024uFe())
+		if (_1 != null && _1._0024gme() == _1._0024gme())
 		{
 			_1 = null;
 		}
-		SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024wXD().GetValueSafely(_1);
-		if (valueSafely != null && valueSafely.SlotCrystalIdList.IsIndexValid(_1) && valueSafely.SlotCrystalIdList.get_Item(_1) == _1._0024uFe())
+		SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024ude().GetValueSafely(_1);
+		if (valueSafely != null && valueSafely.SlotCrystalIdList.IsIndexValid(_1) && valueSafely.SlotCrystalIdList.get_Item(_1) == _1._0024gme())
 		{
 			if (_1 != null)
 			{
@@ -165,13 +165,13 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 
 	private void OnLockButtonClick(SBSectHuanShouCrystalInstance _1)
 	{
-		Debug.Log("HuanShouCrystalTipUITask.OnLockButtonClick ", _1._0024uFe());
-		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(_1._0024zFe().InstanceId, !_1._0024zFe().IsLocked);
+		Debug.Log("HuanShouCrystalTipUITask.OnLockButtonClick ", _1._0024gme());
+		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(_1._0024lme().InstanceId, !_1._0024lme().IsLocked);
 		itemLockNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
 			{
-				TipWindowUITask.ShowTipWindow(_1._0024zFe().IsLocked ? StringTableId.StringTableId_HuanShouCrystalLockTip : StringTableId.StringTableId_HuanShouCrystalUnlockTip);
+				TipWindowUITask.ShowTipWindow(_1._0024lme().IsLocked ? StringTableId.StringTableId_HuanShouCrystalLockTip : StringTableId.StringTableId_HuanShouCrystalUnlockTip);
 				if (itemLockNetTask2.Result == 0)
 				{
 					StartUpdatePipeLine();
@@ -191,7 +191,7 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 
 	private void OnRongLianButtonClick(SBSectHuanShouCrystalInstance _1)
 	{
-		Debug.Log("HuanShouCrystalTipUITask.OnRongLianButtonClick", _1._0024uFe());
+		Debug.Log("HuanShouCrystalTipUITask.OnRongLianButtonClick", _1._0024gme());
 		if (!SBSectHomeUIUtil.IsOnSeason())
 		{
 			return;
@@ -213,7 +213,7 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 			{
 				Pause();
 				UIManager.Instance.FindUITaskWithName(returnableIntent.PrevTaskIntent.TargetTaskName)?.Pause();
-				HuanShouCrystalGrowUITask.StartTask(returnableIntent.PrevTaskIntent, HuanShouCrystalGrowUITab.Smelt, _1._0024uFe(), m_crystalPlanIndex, () =>
+				HuanShouCrystalGrowUITask.StartTask(returnableIntent.PrevTaskIntent, HuanShouCrystalGrowUITab.Smelt, _1._0024gme(), m_crystalPlanIndex, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(HuanShouCrystalGrowUITask));
 				});
@@ -224,7 +224,7 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			Pause();
-			HuanShouCrystalGrowUITask.StartTask(null, HuanShouCrystalGrowUITab.Smelt, _1._0024uFe(), m_crystalPlanIndex, () =>
+			HuanShouCrystalGrowUITask.StartTask(null, HuanShouCrystalGrowUITab.Smelt, _1._0024gme(), m_crystalPlanIndex, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(HuanShouCrystalGrowUITask));
 			});
@@ -233,7 +233,7 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 
 	private void OnLevelUpButtonClick(SBSectHuanShouCrystalInstance _1)
 	{
-		Debug.Log("HuanShouCrystalTipUITask.OnLevelUpButtonClick", _1._0024uFe());
+		Debug.Log("HuanShouCrystalTipUITask.OnLevelUpButtonClick", _1._0024gme());
 		if (!SBSectHomeUIUtil.IsOnSeason())
 		{
 			return;
@@ -255,7 +255,7 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 			{
 				Pause();
 				UIManager.Instance.FindUITaskWithName(returnableIntent.PrevTaskIntent.TargetTaskName)?.Pause();
-				HuanShouCrystalGrowUITask.StartTask(returnableIntent.PrevTaskIntent, HuanShouCrystalGrowUITab.Strengthen, _1._0024uFe(), m_crystalPlanIndex, () =>
+				HuanShouCrystalGrowUITask.StartTask(returnableIntent.PrevTaskIntent, HuanShouCrystalGrowUITab.Strengthen, _1._0024gme(), m_crystalPlanIndex, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(HuanShouCrystalGrowUITask));
 				});
@@ -266,7 +266,7 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			Pause();
-			HuanShouCrystalGrowUITask.StartTask(null, HuanShouCrystalGrowUITab.Strengthen, _1._0024uFe(), m_crystalPlanIndex, () =>
+			HuanShouCrystalGrowUITask.StartTask(null, HuanShouCrystalGrowUITab.Strengthen, _1._0024gme(), m_crystalPlanIndex, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(HuanShouCrystalGrowUITask));
 			});
@@ -275,14 +275,14 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 
 	private void OnInstallButtonClick(SBSectHuanShouCrystalInstance _1)
 	{
-		Debug.Log("HuanShouCrystalTipUITask.OnInstallButtonClick", _1._0024uFe());
-		HuanShouEquipCrystalNetTask huanShouEquipCrystalNetTask = new HuanShouEquipCrystalNetTask(m_crystalPlanIndex, m_crystalSlotIndex, _1._0024uFe());
+		Debug.Log("HuanShouCrystalTipUITask.OnInstallButtonClick", _1._0024gme());
+		HuanShouEquipCrystalNetTask huanShouEquipCrystalNetTask = new HuanShouEquipCrystalNetTask(m_crystalPlanIndex, m_crystalSlotIndex, _1._0024gme());
 		huanShouEquipCrystalNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is HuanShouEquipCrystalNetTask { Result: 0 })
 			{
 				OnBackButtonClick(null);
-				Singleton<EventManager>.Instance._0024RNb(EventID.HuanShou_Crystal_Equip);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HuanShou_Crystal_Equip);
 			}
 		};
 		huanShouEquipCrystalNetTask.Start();
@@ -290,14 +290,14 @@ public class HuanShouCrystalTipUITask(string _1) : UITask(typeof(HuanShouCrystal
 
 	private void OnRemoveButtonClick(SBSectHuanShouCrystalInstance _1)
 	{
-		Debug.Log("HuanShouCrystalTipUITask.OnRemoveButtonClick", _1._0024uFe());
+		Debug.Log("HuanShouCrystalTipUITask.OnRemoveButtonClick", _1._0024gme());
 		HuanShouUnequipCrystalNetTask huanShouUnequipCrystalNetTask = new HuanShouUnequipCrystalNetTask(m_crystalPlanIndex, m_crystalSlotIndex);
 		huanShouUnequipCrystalNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is HuanShouUnequipCrystalNetTask { Result: 0 })
 			{
 				OnBackButtonClick(null);
-				Singleton<EventManager>.Instance._0024RNb(EventID.HuanShou_Crystal_Unequip);
+				Singleton<EventManager>.Instance._0024vNb(EventID.HuanShou_Crystal_Unequip);
 			}
 		};
 		huanShouUnequipCrystalNetTask.Start();

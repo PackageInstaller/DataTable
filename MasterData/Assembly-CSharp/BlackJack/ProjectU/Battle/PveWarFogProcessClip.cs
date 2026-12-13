@@ -12,7 +12,7 @@ public class PveWarFogProcessClip : ActionProcessClip
 		{
 			List<Grid2D> list = SceneFogOfWarHandler.Convert2Grid2D(actionProcessPveWarFog.m_visualFieldGridListNow);
 			BattleActorInfoManager.Instance.UpdateBattleActorVisibleState(list);
-			Singleton<EventManager>.Instance._0024sNb(EventID.BattleSceneFogOfWarUpdate, isInstant);
+			Singleton<EventManager>.Instance._0024VNb(EventID.BattleSceneFogOfWarUpdate, isInstant);
 			Singleton<BattleSceneManager>.Instance.UpdateFogOfWarWithGrid2D(list, isInstant);
 		}
 		End();

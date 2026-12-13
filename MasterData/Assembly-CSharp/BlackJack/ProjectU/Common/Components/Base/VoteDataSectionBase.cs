@@ -6,7 +6,7 @@ public abstract class VoteDataSectionBase : DataSection
 {
 	public readonly Dictionary<int, VoteEntryInfo> m_entryInfos = new Dictionary<int, VoteEntryInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_Vote;
 	}

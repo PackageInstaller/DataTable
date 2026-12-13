@@ -97,7 +97,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 	{
 		if (m_mode == CharacterMode.MyCharacter)
 		{
-			m_actor = m_playerContext.GamePlayer._0024ahD(m_actor._0024QeC()) as StaticActor;
+			m_actor = m_playerContext.GamePlayer._0024qmD(m_actor._0024MIC()) as StaticActor;
 			StartUpdatePipeLine();
 		}
 	}
@@ -141,7 +141,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 				m_mainCtrl.SetButtonClickListener("m_goStarCryButton", OnGoStarCb);
 				m_mainCtrl.EventWeaponShowMat += ArtifactInner_OnPathCb;
 			}
-			Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -152,7 +152,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		{
 			m_mainCtrl.EventWeaponShowMat -= ArtifactInner_OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void UpdateView()
@@ -179,7 +179,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		int index = 0;
 		ArtifactUtils.GetEnhanceGroupTypAndIndex(m_actor, m_unitConf, ref cType, ref index);
 		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024bHD(m_charId, cType, index, out _2);
+		bool flag = m_playerContext.GamePlayer._0024rMD(m_charId, cType, index, out _2);
 		int _3;
 		int[] _4;
 		if (_2 == 10305)
@@ -199,7 +199,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 			}, null, (bool flag2) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ExclusiveDivineWeaponMaterialUse, !flag2);
-			}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 		}
 		else
 		{
@@ -209,8 +209,8 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 
 	private void SendNetTask(DivineWeaponEnhanceGroupType _1, int _1)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(m_charId) as StaticActor;
-		CharacterDivineWeaponEnhanceUnitInfo unitInfo = staticActor._0024rGd(m_unitConf.ID);
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor;
+		CharacterDivineWeaponEnhanceUnitInfo unitInfo = staticActor._0024Tld(m_unitConf.ID);
 		DivineWeaponEnhanceNetTask divineWeaponEnhanceNetTask = new DivineWeaponEnhanceNetTask(m_charId, _1, _1);
 		divineWeaponEnhanceNetTask.EventOnStop += (Task task) =>
 		{
@@ -229,7 +229,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 					{
 						Stop();
 					}
-					Singleton<EventManager>.Instance._0024sNb(EventID.DivineWeapon_Enhance, m_unitConf);
+					Singleton<EventManager>.Instance._0024VNb(EventID.DivineWeapon_Enhance, m_unitConf);
 				}
 				else
 				{
@@ -256,7 +256,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		}
 		foreach (ItemInfo needItem in levelConf.NeedItems)
 		{
-			if (m_playerContext.GamePlayer._0024MOd(needItem.ItemId, needItem.ItemType) < needItem.Count)
+			if (m_playerContext.GamePlayer._0024Qtd(needItem.ItemId, needItem.ItemType) < needItem.Count)
 			{
 				ArtifactInner_OnPathCb(needItem.ItemType, needItem.ItemId, needItem.Count);
 				return true;
@@ -333,7 +333,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 			m_actor = _1.GetClassParam<StaticActor>("StaticActor");
 			m_unitConf = _1.GetClassParam<ConfigDataDivineWeaponEnhanceUnitInfo>("UnitInfo");
 			m_objectPos = _1.GetClassParam<GameObject>("GameObject");
-			m_charId = m_actor._0024QeC();
+			m_charId = m_actor._0024MIC();
 			m_mode = _1.GetStructParam<CharacterMode>("CharacterMode");
 		}
 	}

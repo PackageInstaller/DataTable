@@ -20,13 +20,13 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 	{
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
-		if (!base._0024MFC())
+		if (!base._0024jkC())
 		{
 			return false;
 		}
-		AttackInfo activeSkillAttackInfo = _0024El()._0024SYC().ActiveSkillAttackInfo;
+		AttackInfo activeSkillAttackInfo = _0024El()._0024Udd().ActiveSkillAttackInfo;
 		if (activeSkillAttackInfo == null)
 		{
 			return false;
@@ -34,9 +34,9 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 		return _0024Mn(activeSkillAttackInfo).Count > 0;
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		FightCtx fightCtx = _0024El()._0024SYC();
+		FightCtx fightCtx = _0024El()._0024Udd();
 		AttackInfo activeSkillAttackInfo = fightCtx.ActiveSkillAttackInfo;
 		if (activeSkillAttackInfo == null)
 		{
@@ -62,7 +62,7 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 		DamageInfo damageInfo = _0024Pn(activeSkillAttackInfo);
 		DamageInfo.DamageType damageType = damageInfo?.m_damgeType ?? DamageInfo.DamageType.Absolute;
 		ActorSign actorSign = damageInfo?.m_damageSign ?? ActorSign.ActorSign_None;
-		DamageSourceInfo damageSourceInfo = ((activeSkill != null) ? new DamageSourceInfo(DamageSourceType.Skill, activeSkill._0024AoC()) : null);
+		DamageSourceInfo damageSourceInfo = ((activeSkill != null) ? new DamageSourceInfo(DamageSourceType.Skill, activeSkill._0024XsC()) : null);
 		int num2 = _0024Qn();
 		bool flag = false;
 		foreach (SummonDamageEntry item in list)
@@ -72,22 +72,22 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 				int num3 = _0024pn(item.Damage, num2);
 				if (num3 > 0)
 				{
-					flag |= ActorBufTriggerHelper._0024dU(item.Actor, m_owner, num3, damageType, actorSign, damageSourceInfo, null, _1: false, activeSkill, _1: true);
+					flag |= ActorBufTriggerHelper._0024CU(item.Actor, m_owner, num3, damageType, actorSign, damageSourceInfo, null, _1: false, activeSkill, _1: true);
 				}
 			}
 		}
 		if (flag)
 		{
 			IBattleActorEnv battleActorEnv = _0024El();
-			battleActorEnv._0024xzC();
-			battleActorEnv._0024JAd();
+			battleActorEnv._0024zDd();
+			battleActorEnv._0024Lfd();
 		}
 	}
 
 	private Dictionary<int, SummonDamageEntry> _0024Mn(AttackInfo _1)
 	{
 		Dictionary<int, SummonDamageEntry> dictionary = new Dictionary<int, SummonDamageEntry>();
-		foreach (AttackEffectInfo item in _1._0024UyA())
+		foreach (AttackEffectInfo item in _1._0024wyA())
 		{
 			BattleActorBase destActor = item.m_destActor;
 			if (destActor == null)
@@ -116,9 +116,9 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 
 	private void _0024nn(Dictionary<int, SummonDamageEntry> _1, BattleActorBase _1, int _1)
 	{
-		foreach (BattleActorChar item in _0024El()._0024NqC())
+		foreach (BattleActorChar item in _0024El()._0024qUC())
 		{
-			if (_0024On(item) && item.MasterID == _1._0024EbC())
+			if (_0024On(item) && item.MasterID == _1._0024AFC())
 			{
 				_0024Nn(_1, item, _1);
 			}
@@ -127,7 +127,7 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 
 	private static void _0024Nn(Dictionary<int, SummonDamageEntry> _1, BattleActorBase _1, int _1)
 	{
-		int key = _1._0024EbC();
+		int key = _1._0024AFC();
 		if (_1.TryGetValue(key, out var value))
 		{
 			value.Damage += _1;
@@ -168,11 +168,11 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 
 	private bool _0024On(BattleActorBase _1)
 	{
-		if (_1 == null || _1 == m_owner || _1._0024QbC() || _1._0024Ci())
+		if (_1 == null || _1 == m_owner || _1._0024MFC() || _1._0024di())
 		{
 			return false;
 		}
-		if (_1 is BattleActorChar battleActorChar && battleActorChar._0024sEC())
+		if (_1 is BattleActorChar battleActorChar && battleActorChar._0024ojC())
 		{
 			return false;
 		}
@@ -186,7 +186,7 @@ public class ActorBufDamageBySelfToTargetSummonsAfterCastSkill : ActorBufTrigger
 
 	private static DamageInfo _0024Pn(AttackInfo _1)
 	{
-		foreach (AttackEffectInfo item in _1._0024UyA())
+		foreach (AttackEffectInfo item in _1._0024wyA())
 		{
 			if (item.m_damageInfo != null)
 			{

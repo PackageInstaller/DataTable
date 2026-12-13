@@ -63,7 +63,7 @@ public class FengShenHeroDetailHeadUIController : UIControllerBase
 		if (confInfo != null)
 		{
 			UIUtility.SetSmallHeadIcon(m_heroImg, m_heroRarityImg, confInfo.ID, false);
-			m_levelTxt.text = _1.m_info._0024fbC().ToString();
+			m_levelTxt.text = _1.m_info._0024bFC().ToString();
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)confInfo.Career);
 			m_jobIcon.sprite = ((configDataCareerInfo != null) ? AssetUtility.GetSprite(configDataCareerInfo.BattleIconPath) : null);
 			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(confInfo.ActorSign, confInfo.ID));

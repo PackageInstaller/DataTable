@@ -95,13 +95,13 @@ public class HeroPieceRecycleCurrencyUICtrl : UIControllerBase
 	{
 		m_bagPieceItem.Clear();
 		m_heroPiecePool.Deactive();
-		List<int> list = GameStaticVar.gamePlayer._0024pOd().ToList();
+		List<int> list = GameStaticVar.gamePlayer._0024ttd().ToList();
 		foreach (int item in list)
 		{
 			int num = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(item);
 			if (!(ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(num).Rarity != "SSR"))
 			{
-				BagItem bagItem = GameStaticVar.gamePlayer._0024KcD<BagItem>(ItemType.ItemType_CharacterFragment, item);
+				BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, item);
 				if (bagItem != null)
 				{
 					m_bagPieceItem.Add(bagItem);

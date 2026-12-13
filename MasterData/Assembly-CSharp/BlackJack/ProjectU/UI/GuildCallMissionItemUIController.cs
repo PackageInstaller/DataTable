@@ -47,7 +47,7 @@ public sealed class GuildCallMissionItemUIController : UIControllerBase
 
 	public void ShowProcessingTask(ILBGamePlayerProcessingMissionBase _1, Func<MissionCompleteCondInfo, bool> _1)
 	{
-		if (_1._0024hBe())
+		if (_1._0024tHe())
 		{
 			ongotomission = null;
 			m_uistateImgGot.SetToUIStateExtra("Normal");
@@ -58,21 +58,21 @@ public sealed class GuildCallMissionItemUIController : UIControllerBase
 			ongotomission = _1;
 		}
 		m_curProcessingMission = _1;
-		m_curMission = _1._0024FBe();
+		m_curMission = _1._0024RHe();
 		m_txtValue.SetActiveSafely(_1: true);
 		if (m_curMission != null)
 		{
-			string text = ConfigDataUtils._0024kGb(m_curMission.TitleStrKey);
+			string text = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
 			m_txtName.text = text;
-			if (_1._0024FBe().CompleteCondList.Count > 0)
+			if (_1._0024RHe().CompleteCondList.Count > 0)
 			{
-				m_txtValue.text = $"{_1._0024HBe()}/{_1._0024iBe()}";
+				m_txtValue.text = $"{_1._0024THe()}/{_1._0024uHe()}";
 			}
 			else
 			{
 				m_txtValue.text = "0/0";
 			}
-			m_missionConfigId = _1._0024GBe();
+			m_missionConfigId = _1._0024SHe();
 		}
 		else
 		{
@@ -91,7 +91,7 @@ public sealed class GuildCallMissionItemUIController : UIControllerBase
 		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
 		if (m_curMission != null)
 		{
-			string text = ConfigDataUtils._0024kGb(m_curMission.TitleStrKey);
+			string text = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
 			m_txtName.text = text;
 		}
 		else
@@ -104,9 +104,9 @@ public sealed class GuildCallMissionItemUIController : UIControllerBase
 
 	public void OnMissionGetAck(ILBGamePlayerProcessingMissionBase _1)
 	{
-		if (m_curProcessingMission != null && m_curProcessingMission._0024GBe() == _1._0024GBe())
+		if (m_curProcessingMission != null && m_curProcessingMission._0024SHe() == _1._0024SHe())
 		{
-			ShowFinishTask(_1._0024GBe());
+			ShowFinishTask(_1._0024SHe());
 		}
 	}
 
@@ -162,7 +162,7 @@ public sealed class GuildCallMissionItemUIController : UIControllerBase
 		}
 		if (m_curProcessingMission != null)
 		{
-			if (m_curProcessingMission._0024FBe().CompleteCondList.Count > 0 && m_curProcessingMission._0024HBe() < m_curProcessingMission._0024iBe())
+			if (m_curProcessingMission._0024RHe().CompleteCondList.Count > 0 && m_curProcessingMission._0024THe() < m_curProcessingMission._0024uHe())
 			{
 				ongotomission(m_curMission.CompleteCondList.get_Item(0));
 			}
@@ -177,9 +177,9 @@ public sealed class GuildCallMissionItemUIController : UIControllerBase
 
 	private void OnGetTaskReward()
 	{
-		if (m_curProcessingMission != null && m_curProcessingMission._0024hBe())
+		if (m_curProcessingMission != null && m_curProcessingMission._0024tHe())
 		{
-			new GuildCallGetTaskRwdNetTask(m_curProcessingMission._0024GBe()).Start();
+			new GuildCallGetTaskRwdNetTask(m_curProcessingMission._0024SHe()).Start();
 		}
 	}
 }

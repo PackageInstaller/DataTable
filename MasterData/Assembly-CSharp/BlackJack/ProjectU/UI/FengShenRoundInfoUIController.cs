@@ -67,8 +67,8 @@ public class FengShenRoundInfoUIController : UIControllerBase
 		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1);
 		if (configDataFengShenRoundInfo != null)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024kGb(configDataFengShenRoundInfo.TitleStrKey);
-			string[] array = ConfigDataUtils._0024kGb(configDataFengShenRoundInfo.DescStrKey).Split(m_splitArr, StringSplitOptions.None);
+			m_titleTxt.text = ConfigDataUtils._0024MGb(configDataFengShenRoundInfo.TitleStrKey);
+			string[] array = ConfigDataUtils._0024MGb(configDataFengShenRoundInfo.DescStrKey).Split(m_splitArr, StringSplitOptions.None);
 			bool _2 = false;
 			for (int i = 0; i < array.Length; i++)
 			{

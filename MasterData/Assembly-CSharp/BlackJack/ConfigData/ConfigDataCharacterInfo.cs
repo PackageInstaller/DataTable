@@ -488,7 +488,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CharacterDescStrKey
@@ -503,7 +503,7 @@ public sealed class ConfigDataCharacterInfo : IMessage<ConfigDataCharacterInfo>,
 		}
 	}
 
-	public string CharacterDesc => ConfigDataUtils._0024kGb(CharacterDescStrKey);
+	public string CharacterDesc => ConfigDataUtils._0024MGb(CharacterDescStrKey);
 
 	public bool IsYongCharacter()
 	{

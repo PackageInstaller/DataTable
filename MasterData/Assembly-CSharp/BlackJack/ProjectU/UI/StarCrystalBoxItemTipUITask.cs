@@ -80,7 +80,7 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 		{
 			return;
 		}
-		BagItem bagItem = projectUPlayerContext.GamePlayer._0024KcD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+		BagItem bagItem = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 		if (bagItem == null)
 		{
 			return;

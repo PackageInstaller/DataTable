@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBGamePlayerProcessingMissionBase
 {
-	ConfigDataMissionInfo _0024FBe();
+	ConfigDataMissionInfo _0024RHe();
 
-	int _0024gBe();
+	int _0024sHe();
 
-	int _0024GBe();
+	int _0024SHe();
 
-	bool _0024hBe();
+	bool _0024tHe();
 
-	int _0024HBe();
+	int _0024THe();
 
-	int _0024iBe();
+	int _0024uHe();
 
-	bool _0024IBe();
+	bool _0024UHe();
 
-	bool _0024jBe();
+	bool _0024vHe();
 
-	void _0024JBe();
+	void _0024VHe();
 
-	void _0024kBe();
+	void _0024wHe();
 
-	bool _0024KBe(DateTime _1);
+	bool _0024WHe(DateTime _1);
 }

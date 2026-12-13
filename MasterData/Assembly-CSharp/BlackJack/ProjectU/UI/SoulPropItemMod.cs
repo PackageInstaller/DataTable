@@ -24,7 +24,7 @@ public class SoulPropItemMod : UIControllerBase
 	public void ShowProp(PropertiesId _1, int _1, int _1)
 	{
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_title.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_title.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		UIUtility.SetCharacterPropImg(m_imgProp, _1);
 		if (_1 <= 0)
 		{

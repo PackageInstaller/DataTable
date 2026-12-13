@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorPool
 {
-	IEnumerable<IStaticActor> _0024Lld();
+	IEnumerable<IStaticActor> _0024OPd();
 
-	bool _0024Nld(int _1);
+	bool _0024QPd(int _1);
 
-	IStaticActor _0024old(int _1);
+	IStaticActor _0024rPd(int _1);
 
-	IStaticActor _0024Mld(int _1);
+	IStaticActor _0024PPd(int _1);
 
-	bool _0024nld(out EquipSeparatorType _1);
+	bool _0024qPd(out EquipSeparatorType _1);
 
-	bool _0024mld(StaticActorPoolType _1);
+	bool _0024pPd(StaticActorPoolType _1);
 }

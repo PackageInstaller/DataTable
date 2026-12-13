@@ -9,14 +9,14 @@ public class SouShenBufActiveCondSelfHpPercent : SouShenBufActiveCondBase
 	{
 	}
 
-	public override bool _0024RQC(SouShenBufBase _1)
+	public override bool _0024uvC(SouShenBufBase _1)
 	{
-		if (!(_1._0024HJA() is BattleSouShenCard battleSouShenCard))
+		if (!(_1._0024mJA() is BattleSouShenCard battleSouShenCard))
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = battleSouShenCard._0024SLA();
-		if (battleActorBase == null || battleActorBase._0024QbC())
+		BattleActorBase battleActorBase = battleSouShenCard._0024xLA();
+		if (battleActorBase == null || battleActorBase._0024MFC())
 		{
 			return false;
 		}

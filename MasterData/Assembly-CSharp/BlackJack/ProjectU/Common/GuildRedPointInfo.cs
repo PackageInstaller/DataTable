@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildRedPointInfo
 {
 	[CompilerGenerated]
-	private GuildDataSectionId _0024YIA;
+	private GuildDataSectionId _0024BjA;
 
 	[CompilerGenerated]
-	private GuildRedPointType _0024zIA;
+	private GuildRedPointType _0024cjA;
 
 	public GuildDataSectionId DataSectionId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YIA;
+			return _0024BjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YIA = value;
+			_0024BjA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class GuildRedPointInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zIA;
+			return _0024cjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zIA = value;
+			_0024cjA = value;
 		}
 	}
 }

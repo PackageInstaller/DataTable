@@ -60,7 +60,7 @@ public class ChangeCampUIItemController : UIControllerBase
 		m_stateController.SetToUIStateExtra(m_isLock ? "Lock" : "Unselected");
 		if (m_isLock)
 		{
-			m_lockText.text = ConfigDataUtils._0024kGb(m_config.UnlockInfoStrKey);
+			m_lockText.text = ConfigDataUtils._0024MGb(m_config.UnlockInfoStrKey);
 		}
 	}
 

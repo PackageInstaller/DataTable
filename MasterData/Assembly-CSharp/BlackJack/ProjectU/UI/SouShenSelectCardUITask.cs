@@ -91,7 +91,7 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 
 	protected override void UpdateDataCache()
 	{
-		m_allSelectCard = GameStaticVar.gamePlayer._0024WWd().ToList();
+		m_allSelectCard = GameStaticVar.gamePlayer._0024GBD().ToList();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -155,7 +155,7 @@ public sealed class SouShenSelectCardUITask(string _1) : UITask(typeof(SouShenSe
 
 	private void OnDrawCard(int _1, int _1)
 	{
-		if (!GameStaticVar.gamePlayer._0024qzD(_1, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024oEe(_1, _1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;

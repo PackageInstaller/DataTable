@@ -67,7 +67,7 @@ public class SBSectMechanismOrganSurgeryCategoryUIController : UIControllerBase
 			sBSectMechanismOrganSurgeryItemUIController.UpdateItem(item);
 		}
 		ConfigDataSelfBuildSectOrganSurgeryCategoryInfo configDataSelfBuildSectOrganSurgeryCategoryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryCategoryInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataSelfBuildSectOrganSurgeryCategoryInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganSurgeryCategoryInfo.NameStrKey);
 		int num = _1.Count / m_layout.constraintCount;
 		if (_1.Count % m_layout.constraintCount != 0)
 		{

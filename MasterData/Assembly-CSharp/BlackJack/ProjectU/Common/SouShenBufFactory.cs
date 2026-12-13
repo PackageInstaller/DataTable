@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class SouShenBufFactory
 {
-	public static SouShenBufBase _0024qJA(int _1, ISouShenBufEnv _1, ISouShenBufOwner _1 = null)
+	public static SouShenBufBase _0024UJA(int _1, ISouShenBufEnv _1, ISouShenBufOwner _1 = null)
 	{
 		SouShenBufBase souShenBufBase = null;
 		ConfigDataSouShenBufInfo configDataSouShenBufInfo = ConfigDataLoader.Instance.GetConfigDataSouShenBufInfo(_1);
@@ -50,7 +50,7 @@ public sealed class SouShenBufFactory
 				break;
 			}
 		}
-		souShenBufBase?._0024gJA(_1);
+		souShenBufBase?._0024KJA(_1);
 		return souShenBufBase;
 	}
 }

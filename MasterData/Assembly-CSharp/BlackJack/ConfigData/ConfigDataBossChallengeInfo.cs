@@ -141,7 +141,7 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string InfoStrKey
@@ -156,7 +156,7 @@ public sealed class ConfigDataBossChallengeInfo : IMessage<ConfigDataBossChallen
 		}
 	}
 
-	public string Info => ConfigDataUtils._0024kGb(InfoStrKey);
+	public string Info => ConfigDataUtils._0024MGb(InfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBossChallengeInfo()

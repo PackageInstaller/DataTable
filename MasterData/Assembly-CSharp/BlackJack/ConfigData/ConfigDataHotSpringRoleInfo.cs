@@ -100,7 +100,7 @@ public sealed class ConfigDataHotSpringRoleInfo : IMessage<ConfigDataHotSpringRo
 		}
 	}
 
-	public string Word => ConfigDataUtils._0024kGb(WordStrKey);
+	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHotSpringRoleInfo()

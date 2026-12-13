@@ -93,7 +93,7 @@ public abstract class DelegateConditionInfo
 	{
 		try
 		{
-			string format = ConfigDataUtils._0024kGb(m_descFormat);
+			string format = ConfigDataUtils._0024MGb(m_descFormat);
 			object[] array = new object[m_paramInfoList.Count + 1];
 			array[m_paramInfoList.Count] = _1.ToString();
 			for (int i = 0; i < m_paramInfoList.Count; i++)
@@ -113,7 +113,7 @@ public abstract class DelegateConditionInfo
 	{
 		try
 		{
-			string format = ConfigDataUtils._0024kGb(m_progressFormat);
+			string format = ConfigDataUtils._0024MGb(m_progressFormat);
 			object[] array = new object[m_paramInfoList.Count + 2];
 			array[m_paramInfoList.Count] = _1.ToString();
 			array[m_paramInfoList.Count + 1] = _1.ToString();
@@ -144,14 +144,14 @@ public abstract class DelegateConditionInfo
 			object[] array;
 			if (_1)
 			{
-				format = ConfigDataUtils._0024kGb(m_progressFormat);
+				format = ConfigDataUtils._0024MGb(m_progressFormat);
 				array = new object[m_paramInfoList.Count + 2];
 				array[m_paramInfoList.Count] = _1.ToString();
 				array[m_paramInfoList.Count + 1] = GetMaxCount(_1).ToString();
 			}
 			else
 			{
-				format = ConfigDataUtils._0024kGb(m_descFormat);
+				format = ConfigDataUtils._0024MGb(m_descFormat);
 				array = new object[m_paramInfoList.Count + 1];
 				array[m_paramInfoList.Count] = GetMaxCount(_1).ToString();
 			}

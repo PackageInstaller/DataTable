@@ -7,15 +7,15 @@ public class TearlessGateBufBattleCostFatigueFix : TearlessGateBufBase
 	{
 	}
 
-	public void _0024gkc(ref int _1)
+	public void _0024FMc(ref int _1)
 	{
-		if (_0024sIe())
+		if (_0024epe())
 		{
-			_1 += _0024Gkc();
+			_1 += _0024gMc();
 		}
 	}
 
-	public int _0024Gkc()
+	public int _0024gMc()
 	{
 		return Config.P1;
 	}

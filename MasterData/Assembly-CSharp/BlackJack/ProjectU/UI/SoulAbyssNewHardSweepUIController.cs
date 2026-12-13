@@ -82,9 +82,9 @@ public class SoulAbyssNewHardSweepUIController : UIControllerBase
 		List<KeyValuePair<int, ConfigDataAbysslChallengeSweepInfo>> list = (from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeSweepInfo()
 			where keyValuePair.Value.GroupId == _1
 			select keyValuePair).ToList();
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
-		int num = GameStaticVar.gamePlayer._0024hbD(abyssChallengeRoundInfo.SecondTopDamage);
-		int latestStage = GameStaticVar.gamePlayer._0024jbD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+		int num = GameStaticVar.gamePlayer._0024FgD(abyssChallengeRoundInfo.SecondTopDamage);
+		int latestStage = GameStaticVar.gamePlayer._0024HgD();
 		m_damageStageCtrlPool.Deactive();
 		foreach (KeyValuePair<int, ConfigDataAbysslChallengeSweepInfo> item in list)
 		{

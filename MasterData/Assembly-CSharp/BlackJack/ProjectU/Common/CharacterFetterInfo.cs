@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterFetterInfo
 {
 	[CompilerGenerated]
-	private int _0024NCA;
+	private int _0024QCA;
 
 	[CompilerGenerated]
-	private int _0024oCA;
+	private int _0024rCA;
 
 	[CompilerGenerated]
-	private int _0024OCA;
+	private int _0024RCA;
 
 	public int FetterGroupId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NCA;
+			return _0024QCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NCA = value;
+			_0024QCA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class CharacterFetterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oCA;
+			return _0024rCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oCA = value;
+			_0024rCA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class CharacterFetterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OCA;
+			return _0024RCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OCA = value;
+			_0024RCA = value;
 		}
 	}
 
@@ -61,7 +61,7 @@ public class CharacterFetterInfo
 		StargazingIndex = -1;
 	}
 
-	public CharacterFetterInfo _0024qgb()
+	public CharacterFetterInfo _0024Sgb()
 	{
 		return new CharacterFetterInfo
 		{

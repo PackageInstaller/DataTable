@@ -42,19 +42,19 @@ public struct TeamPlayerContext
 		headIconId = sumamry.HeadIcon;
 		isReady = _1.IsReady;
 		isEmpty = false;
-		isHost = _1.UserId == GameStaticVar.gamePlayer._0024PeD();
+		isHost = _1.UserId == GameStaticVar.gamePlayer._0024ojD();
 		secretBuffId = 0;
 		secretType = SecretsCopyType.SecretsCopyType_None;
 		groupItemInfo = null;
 		isLeader = false;
 		nameplateId = _1.Summary.Sumamry.EquipTitleId;
-		seasonId = sumamry._0024Qib();
-		isHeadFrameSet = sumamry._0024rib(PeakArenaFlag.HeadIcon);
+		seasonId = sumamry._0024tib();
+		isHeadFrameSet = sumamry._0024Tib(PeakArenaFlag.HeadIcon);
 		if (_1 == null)
 		{
 			return;
 		}
-		isLeader = _1._0024GDd(_1.UserId);
+		isLeader = _1._0024Iid(_1.UserId);
 		secretType = UnchartedUIUtility.AdaptSecretsCopyType(_1.FunctionType);
 		if (_1.Summary.HaveSecretsBuff)
 		{

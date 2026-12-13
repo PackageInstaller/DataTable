@@ -46,12 +46,12 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompBasicBase CreateCompBasic()
 	{
-		return new GuildCompBasic(this, m_dcProvider._0024xyc() as IGuildBasicDataContainer, m_contextEnv);
+		return new GuildCompBasic(this, m_dcProvider._0024tCC() as IGuildBasicDataContainer, m_contextEnv);
 	}
 
 	protected override IGuildCompMembersBase CreateCompMembers()
 	{
-		return new GuildCompMembers(this, m_dcProvider._0024Xyc() as IGuildMembersDataContainer);
+		return new GuildCompMembers(this, m_dcProvider._0024TCC() as IGuildMembersDataContainer);
 	}
 
 	protected override IGuildCompSummaryBase CreateCompSummary()
@@ -61,17 +61,17 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompMomentBase CreateCompMoment()
 	{
-		return new GuildCompMoment(this, m_dcProvider._0024yyc() as IGuildMomentDataContainer);
+		return new GuildCompMoment(this, m_dcProvider._0024uCC() as IGuildMomentDataContainer);
 	}
 
 	protected override IGuildCompMissionBase CreateCompMission()
 	{
-		return new GuildCompMission(this, m_dcProvider._0024Yyc() as IGuildMissionDataContainer, m_contextEnv);
+		return new GuildCompMission(this, m_dcProvider._0024UCC() as IGuildMissionDataContainer, m_contextEnv);
 	}
 
 	protected override IGuildCompLogBase CreateCompLog()
 	{
-		return new GuildCompLog(this, m_dcProvider._0024zyc() as IGuildLogDataContainer);
+		return new GuildCompLog(this, m_dcProvider._0024vCC() as IGuildLogDataContainer);
 	}
 
 	protected override IGuildCompEventPipeBase CreateCompEventPipe()
@@ -86,7 +86,7 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompActivityBase CreateCompActivity()
 	{
-		return new GuildCompActivity(this, m_dcProvider._0024Zyc() as IGuildActivityDataContainer, this, m_contextEnv);
+		return new GuildCompActivity(this, m_dcProvider._0024VCC() as IGuildActivityDataContainer, this, m_contextEnv);
 	}
 
 	protected override IGuildCompMailBase CreateCompMail()
@@ -101,27 +101,27 @@ public class Guild : GuildBase, IGuild, IGuildBase, IGuildBasicBase, IGuildMembe
 
 	protected override IGuildCompOperationalActivityBase CreateCompOperationalActivity()
 	{
-		return new GuildCompOperationalActivity(this, m_dcProvider._0024aYc() as IGuildOperationalActivityDataContainer);
+		return new GuildCompOperationalActivity(this, m_dcProvider._0024wCC() as IGuildOperationalActivityDataContainer);
 	}
 
 	protected override IGuildCompTalentBase CreateCompTalent()
 	{
-		return new GuildCompTalent(this, m_dcProvider._0024AYc() as IGuildTalentDataContainer);
+		return new GuildCompTalent(this, m_dcProvider._0024WCC() as IGuildTalentDataContainer);
 	}
 
 	protected override IGuildCompExpeditionTeamBase CreateCompExpeditionTeam()
 	{
-		return new GuildCompExpeditionTeam(this, m_dcProvider._0024bYc() as IGuildExpeditionTeamDataContainer);
+		return new GuildCompExpeditionTeam(this, m_dcProvider._0024xCC() as IGuildExpeditionTeamDataContainer);
 	}
 
 	protected override IGuildCompGuildBattleBase CreateCompGuildBattle()
 	{
-		return new GuildCompGuildBattle(this, m_dcProvider._0024BYc() as IGuildGuildBattleDataContainer, m_contextEnv);
+		return new GuildCompGuildBattle(this, m_dcProvider._0024XCC() as IGuildGuildBattleDataContainer, m_contextEnv);
 	}
 
 	protected override IGuildCompBattlePveBase CreateCompBattlePve()
 	{
-		return new GuildCompBattlePve(this, m_dcProvider._0024cYc() as IGuildBattlePveDataContainer);
+		return new GuildCompBattlePve(this, m_dcProvider._0024yCC() as IGuildBattlePveDataContainer);
 	}
 
 	public void OnGuildMemberExpeditionNtf(string _1, ulong _1, int _1, int _1, IEnumerable<int> _1)

@@ -15,7 +15,7 @@ public static class RankingListUIUtil
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
 		if (configDataRankingListInfo != null)
 		{
-			string text = ConfigDataUtils._0024kGb(configDataRankingListInfo.LeadboardStrKey);
+			string text = ConfigDataUtils._0024MGb(configDataRankingListInfo.LeadboardStrKey);
 			if (_1 == RankingListType.RankingListType_OldRegionLevel)
 			{
 				int num = OldRegionUtils.GetOldRegionInfoByType(OldRegionCopyType.OldRegionCopyType_Single)?.LevelList.IndexOf(_1) ?? (-1);
@@ -31,9 +31,9 @@ public static class RankingListUIUtil
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
 		if (configDataRankingListInfo != null)
 		{
-			return ConfigDataUtils._0024kGb(configDataRankingListInfo.RankCharImageStrKey);
+			return ConfigDataUtils._0024MGb(configDataRankingListInfo.RankCharImageStrKey);
 		}
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_RankCharImage);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_RankCharImage);
 	}
 
 	public static string RankingListType2CharNameTxt(RankingListType _1)
@@ -41,9 +41,9 @@ public static class RankingListUIUtil
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
 		if (configDataRankingListInfo != null)
 		{
-			return ConfigDataUtils._0024kGb(configDataRankingListInfo.RankCharNameStrKey);
+			return ConfigDataUtils._0024MGb(configDataRankingListInfo.RankCharNameStrKey);
 		}
-		return ConfigDataUtils._0024KGb(StringTableId.StringTableId_RankCharName);
+		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_RankCharName);
 	}
 
 	public static int GetSelfScore(RankingListType _1, int _1 = 0)
@@ -54,15 +54,15 @@ public static class RankingListUIUtil
 		}
 		return _1 switch
 		{
-			RankingListType.RankingListType_AllChar => projectUPlayerContext.GamePlayer._0024qhD(), 
-			RankingListType.RankingListType_TopFive => projectUPlayerContext.GamePlayer._0024QhD(), 
-			RankingListType.RankingListType_TopFifteen => projectUPlayerContext.GamePlayer._0024rhD(), 
-			RankingListType.RankingListType_ChampionChar => projectUPlayerContext.GamePlayer._0024shD(), 
-			RankingListType.RankingListType_SingleChar => projectUPlayerContext.GamePlayer._0024ahD(_1)?._0024GfC() ?? 0, 
-			RankingListType.RankingListType_RiftAchievement => projectUPlayerContext.GamePlayer._0024BRD(), 
-			RankingListType.RankingListType_RiftStar => projectUPlayerContext.GamePlayer._0024ARD(), 
-			RankingListType.RankingListType_CampsitePlayerLevel => projectUPlayerContext.GamePlayer._0024VgD(), 
-			RankingListType.RankingListType_GuildBattlePower => projectUPlayerContext.GamePlayer._0024HSd()?._0024IXc().Fight ?? 0, 
+			RankingListType.RankingListType_AllChar => projectUPlayerContext.GamePlayer._0024gMD(), 
+			RankingListType.RankingListType_TopFive => projectUPlayerContext.GamePlayer._0024GMD(), 
+			RankingListType.RankingListType_TopFifteen => projectUPlayerContext.GamePlayer._0024hMD(), 
+			RankingListType.RankingListType_ChampionChar => projectUPlayerContext.GamePlayer._0024iMD(), 
+			RankingListType.RankingListType_SingleChar => projectUPlayerContext.GamePlayer._0024qmD(_1)?._0024dJC() ?? 0, 
+			RankingListType.RankingListType_RiftAchievement => projectUPlayerContext.GamePlayer._0024tWD(), 
+			RankingListType.RankingListType_RiftStar => projectUPlayerContext.GamePlayer._0024sWD(), 
+			RankingListType.RankingListType_CampsitePlayerLevel => projectUPlayerContext.GamePlayer._0024ulD(), 
+			RankingListType.RankingListType_GuildBattlePower => projectUPlayerContext.GamePlayer._0024mxd()?._0024EcC().Fight ?? 0, 
 			_ => 0, 
 		};
 	}
@@ -76,17 +76,17 @@ public static class RankingListUIUtil
 		}
 		if (_1.RankingListType != RankingListType.RankingListType_GuildBattlePower)
 		{
-			RankingListPlayerInfo rankingListPlayerInfo = _1.PlayerList.Find((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && ctx != null && ctx.GamePlayer != null && rankingListPlayerInfo2.UserSummary.UserId == ctx.GamePlayer._0024PeD());
+			RankingListPlayerInfo rankingListPlayerInfo = _1.PlayerList.Find((RankingListPlayerInfo rankingListPlayerInfo2) => rankingListPlayerInfo2.UserSummary != null && ctx != null && ctx.GamePlayer != null && rankingListPlayerInfo2.UserSummary.UserId == ctx.GamePlayer._0024ojD());
 			if (rankingListPlayerInfo != null)
 			{
 				_1.CurrRank = _1.PlayerList.IndexOf(rankingListPlayerInfo) + 1;
 			}
 			return;
 		}
-		IGuild guild = ctx.GamePlayer._0024HSd();
+		IGuild guild = ctx.GamePlayer._0024mxd();
 		if (guild != null)
 		{
-			GuildSimpleInfo guildSimpleInfo = _1.GuildList.Find((GuildSimpleInfo guildSimpleInfo2) => guildSimpleInfo2.GuildId == guild._0024aWc());
+			GuildSimpleInfo guildSimpleInfo = _1.GuildList.Find((GuildSimpleInfo guildSimpleInfo2) => guildSimpleInfo2.GuildId == guild._0024wAC());
 			if (guildSimpleInfo != null)
 			{
 				_1.CurrRank = _1.GuildList.IndexOf(guildSimpleInfo) + 1;
@@ -100,8 +100,8 @@ public static class RankingListUIUtil
 		{
 			return null;
 		}
-		string text = RankingListHelper._0024vkb(_1, _1);
-		return projectUPlayerContext.GamePlayer._0024BUd(text);
+		string text = RankingListHelper._0024Ykb(_1, _1);
+		return projectUPlayerContext.GamePlayer._0024Lzd(text);
 	}
 
 	public static RankingListPlayerInfo GetPlayerInfo(RankingListType _1, int _1, int _1 = 0)
@@ -192,14 +192,14 @@ public static class RankingListUIUtil
 		}
 		if (_1 == RankingListType.RankingListType_GuildBattlePower)
 		{
-			IGuild guild = projectUPlayerContext.GamePlayer._0024HSd();
+			IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
 			if (guild == null)
 			{
-				return projectUPlayerContext.GamePlayer._0024UdD();
+				return projectUPlayerContext.GamePlayer._0024tiD();
 			}
-			return guild._0024AWc();
+			return guild._0024WAC();
 		}
-		return projectUPlayerContext.GamePlayer._0024UdD();
+		return projectUPlayerContext.GamePlayer._0024tiD();
 	}
 
 	public static void SetBottomNameplate(RankingListType _1, RectTransform _1)
@@ -210,7 +210,7 @@ public static class RankingListUIUtil
 		}
 		else
 		{
-			UIUtility.SetPlayerNameplate(_1, GameStaticVar.gamePlayer._0024OSD().EquipTitleId);
+			UIUtility.SetPlayerNameplate(_1, GameStaticVar.gamePlayer._0024gyD().EquipTitleId);
 		}
 	}
 

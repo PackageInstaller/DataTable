@@ -250,7 +250,7 @@ public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulatio
 
 	private void OnBotGameJoinClick(UIControllerBase _1)
 	{
-		if (GameStaticVar.gamePlayer._0024VdD() < GameStaticVar.gamePlayer._0024wdD())
+		if (GameStaticVar.gamePlayer._0024uiD() < GameStaticVar.gamePlayer._0024UiD())
 		{
 			MessageBox.Show(StringTableId.StringTableId_BotGameJoinMatchConditionTip.GetString(), () =>
 			{

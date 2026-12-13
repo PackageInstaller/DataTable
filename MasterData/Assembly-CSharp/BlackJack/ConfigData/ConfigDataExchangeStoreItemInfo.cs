@@ -327,7 +327,7 @@ public sealed class ConfigDataExchangeStoreItemInfo : IMessage<ConfigDataExchang
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string StoreItemTipStrKey
@@ -342,7 +342,7 @@ public sealed class ConfigDataExchangeStoreItemInfo : IMessage<ConfigDataExchang
 		}
 	}
 
-	public string StoreItemTip => ConfigDataUtils._0024kGb(StoreItemTipStrKey);
+	public string StoreItemTip => ConfigDataUtils._0024MGb(StoreItemTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataExchangeStoreItemInfo()

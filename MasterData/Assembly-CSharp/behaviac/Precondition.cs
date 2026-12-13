@@ -18,9 +18,9 @@ public class Precondition : AttachAction
 
 		public bool m_bAnd;
 
-		public override bool _0024ruc(List<property_t> _1)
+		public override bool _0024nYc(List<property_t> _1)
 		{
-			bool result = base._0024ruc(_1);
+			bool result = base._0024nYc(_1);
 			try
 			{
 				for (int i = 0; i < _1.Count; i++)
@@ -92,12 +92,12 @@ public class Precondition : AttachAction
 		m_ActionConfig = new PreconditionConfig();
 	}
 
-	public override bool _0024Ruc(Agent _1, BehaviorTask _1)
+	public override bool _0024NYc(Agent _1, BehaviorTask _1)
 	{
 		if (!(_1._0024rD() is Precondition))
 		{
 			return false;
 		}
-		return base._0024Ruc(_1, _1);
+		return base._0024NYc(_1, _1);
 	}
 }

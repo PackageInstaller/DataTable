@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenSelectCardInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, SouShenCardPoolInfo> _0024TRA;
+	private Dictionary<int, SouShenCardPoolInfo> _0024eSA;
 
 	[CompilerGenerated]
-	private Dictionary<SouShenSelectCardPoolType, int> _0024uRA;
+	private Dictionary<SouShenSelectCardPoolType, int> _0024ESA;
 
 	public Dictionary<int, SouShenCardPoolInfo> CardPools
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TRA;
+			return _0024eSA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024TRA = value;
+			_0024eSA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class SouShenSelectCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uRA;
+			return _0024ESA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024uRA = value;
+			_0024ESA = value;
 		}
 	}
 

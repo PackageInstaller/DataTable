@@ -15,9 +15,9 @@ public class ActorBufEffectTargetsCollectorByTeleportToFarPassThrough : ActorBuf
 		_0024ni = _1;
 	}
 
-	public override void _0024vFC()
+	public override void _0024RkC()
 	{
-		TeleportToFarPassThroughInfo teleportToFarPassThrough = m_buf._0024El()._0024SYC().TeleportToFarPassThrough;
+		TeleportToFarPassThroughInfo teleportToFarPassThrough = m_buf._0024El()._0024Udd().TeleportToFarPassThrough;
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		if (_0024ni == 0)
 		{
@@ -45,11 +45,11 @@ public class ActorBufEffectTargetsCollectorByTeleportToFarPassThrough : ActorBuf
 				{
 					break;
 				}
-				if (_0024Mi == 2 && BattleTeamTypeRelationship._0024FyA(m_buf._0024al(), item))
+				if (_0024Mi == 2 && BattleTeamTypeRelationship._0024hyA(m_buf._0024al(), item))
 				{
 					list2.Add(item);
 				}
-				if (_0024Mi == 1 && !BattleTeamTypeRelationship._0024FyA(m_buf._0024al(), item))
+				if (_0024Mi == 1 && !BattleTeamTypeRelationship._0024hyA(m_buf._0024al(), item))
 				{
 					list2.Add(item);
 				}

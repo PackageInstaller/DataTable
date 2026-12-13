@@ -157,7 +157,7 @@ public sealed class ConfigDataPeakArenaBattleInfo : IMessage<ConfigDataPeakArena
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -172,7 +172,7 @@ public sealed class ConfigDataPeakArenaBattleInfo : IMessage<ConfigDataPeakArena
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string WinDescStrKey
@@ -187,7 +187,7 @@ public sealed class ConfigDataPeakArenaBattleInfo : IMessage<ConfigDataPeakArena
 		}
 	}
 
-	public string WinDesc => ConfigDataUtils._0024kGb(WinDescStrKey);
+	public string WinDesc => ConfigDataUtils._0024MGb(WinDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string LoseDescStrKey
@@ -202,7 +202,7 @@ public sealed class ConfigDataPeakArenaBattleInfo : IMessage<ConfigDataPeakArena
 		}
 	}
 
-	public string LoseDesc => ConfigDataUtils._0024kGb(LoseDescStrKey);
+	public string LoseDesc => ConfigDataUtils._0024MGb(LoseDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string MapNameStrKey
@@ -217,7 +217,7 @@ public sealed class ConfigDataPeakArenaBattleInfo : IMessage<ConfigDataPeakArena
 		}
 	}
 
-	public string MapName => ConfigDataUtils._0024kGb(MapNameStrKey);
+	public string MapName => ConfigDataUtils._0024MGb(MapNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaBattleInfo()

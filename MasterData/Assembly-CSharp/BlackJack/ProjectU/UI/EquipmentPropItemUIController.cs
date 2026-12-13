@@ -26,7 +26,7 @@ public sealed class EquipmentPropItemUIController : UIControllerBase
 			Debug.LogError("in  CharacterEquiptPropUIController , get conf error !");
 			return;
 		}
-		m_propText.text = ConfigDataUtils._0024kGb(configDataPropertiesInfo.NameStrKey);
+		m_propText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
 		m_propNumText.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
 		UIUtility.SetCharacterPropImg(m_propImg, _1);
 	}

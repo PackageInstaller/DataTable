@@ -48,7 +48,7 @@ public class OperationalActivityGainRewardNetTask : NetWorkTaskBase
 		int missionIndex = OperateActivityUIUtil.GetMissionIndex(m_activityInfo, m_activityMissionItemInfo);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && missionIndex >= 0)
 		{
-			flag |= projectUPlayerContext.SendOperationalActivityGainRewardReq(m_activityInfo._0024DCe(), missionIndex, m_selectedRewardId);
+			flag |= projectUPlayerContext.SendOperationalActivityGainRewardReq(m_activityInfo._0024PIe(), missionIndex, m_selectedRewardId);
 		}
 		return flag;
 	}

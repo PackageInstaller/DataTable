@@ -175,7 +175,7 @@ public sealed class ConfigDataGuildBattlePveLevelInfo : IMessage<ConfigDataGuild
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Description => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildBattlePveLevelInfo()

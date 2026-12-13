@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class GDTribulationBattleResult
 {
 	[CompilerGenerated]
-	private int _0024OgA;
+	private int _0024RgA;
 
 	[CompilerGenerated]
-	private bool _0024pgA;
+	private bool _0024sgA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024PgA;
+	private List<BagItem> _0024SgA;
 
 	[CompilerGenerated]
-	private List<int> _0024qgA;
+	private List<int> _0024tgA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024QgA;
+	private BattleResultStatInfo _0024TgA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OgA;
+			return _0024RgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OgA = value;
+			_0024RgA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class GDTribulationBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024pgA;
+			return _0024sgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pgA = value;
+			_0024sgA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class GDTribulationBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024PgA;
+			return _0024SgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PgA = value;
+			_0024SgA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class GDTribulationBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024qgA;
+			return _0024tgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qgA = value;
+			_0024tgA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class GDTribulationBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024QgA;
+			return _0024TgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QgA = value;
+			_0024TgA = value;
 		}
 	}
 

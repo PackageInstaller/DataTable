@@ -41,8 +41,8 @@ public class CrosswordRewardItemUIController : UIControllerBase
 	{
 		int _2 = 0;
 		m_index = _1;
-		bool flag = GameStaticVar.gamePlayer._0024uWD(_1, _1);
-		bool flag2 = GameStaticVar.gamePlayer._0024TWD(_1, _1, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024Lce(_1, _1);
+		bool flag2 = GameStaticVar.gamePlayer._0024lce(_1, _1, out _2);
 		CommonUIStateController stateCtrl = m_stateCtrl;
 		string text;
 		if (flag)
@@ -54,7 +54,7 @@ public class CrosswordRewardItemUIController : UIControllerBase
 			text = (flag2 ? "CanGet" : "Normal");
 		}
 		stateCtrl.SetToUIStateExtra(text);
-		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_LevelTip), _1 + 1));
+		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1 + 1));
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(_1, list);
 		if (list != null && list.Count > 0)

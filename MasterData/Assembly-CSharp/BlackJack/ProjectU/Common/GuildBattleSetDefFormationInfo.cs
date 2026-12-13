@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleSetDefFormationInfo
 {
 	[CompilerGenerated]
-	private int _0024XiA;
+	private int _0024AIA;
 
 	public List<GuildBattleSetDefFormationActorInfo> Actors = new List<GuildBattleSetDefFormationActorInfo>();
 
@@ -15,12 +15,12 @@ public class GuildBattleSetDefFormationInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XiA;
+			return _0024AIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XiA = value;
+			_0024AIA = value;
 		}
 	}
 }

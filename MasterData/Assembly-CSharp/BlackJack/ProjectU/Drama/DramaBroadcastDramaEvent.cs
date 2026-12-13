@@ -74,13 +74,13 @@ public class DramaBroadcastDramaEvent : DramaBase
 
 	protected override void OnStart()
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.DramaEventStart, m_dramaEventArgs);
+		Singleton<EventManager>.Instance._0024VNb(EventID.DramaEventStart, m_dramaEventArgs);
 		base.OnStart();
 	}
 
 	protected override void OnEnd()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.DramaEventEnd);
+		Singleton<EventManager>.Instance._0024vNb(EventID.DramaEventEnd);
 		base.OnEnd();
 	}
 

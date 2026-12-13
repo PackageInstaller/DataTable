@@ -84,9 +84,9 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 	protected override void UpdateDataCache()
 	{
 		m_actors.Clear();
-		foreach (IStaticActor item in m_playerContext.GamePlayer._0024AhD().ToList())
+		foreach (IStaticActor item in m_playerContext.GamePlayer._0024QmD().ToList())
 		{
-			if (m_playerContext.GamePlayer._0024khD(item._0024QeC(), m_item.m_itemId, out var ) ||  == 3024)
+			if (m_playerContext.GamePlayer._0024aMD(item._0024MIC(), m_item.m_itemId, out var ) ||  == 3024)
 			{
 				m_actors.Add(item as StaticActor);
 			}
@@ -128,7 +128,7 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 			m_mainCtrl.SetButtonClickListener("m_closeButton", ImmediateGradeListUIController_OnBack);
 			m_mainCtrl.SetButtonClickListener("m_useButton", OnUpgradeCb);
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -137,7 +137,7 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 		{
 			m_mainCtrl = null;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 

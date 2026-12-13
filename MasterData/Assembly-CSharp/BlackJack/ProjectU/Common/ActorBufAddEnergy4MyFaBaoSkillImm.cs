@@ -9,24 +9,24 @@ public sealed class ActorBufAddEnergy4MyFaBaoSkillImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
-		BattleTeamBase battleTeamBase = m_owner._0024KbC();
+		BattleTeamBase battleTeamBase = m_owner._0024GFC();
 		int num = _0024kJ();
 		if (num > 0)
 		{
-			battleTeamBase._0024XPC(num);
+			battleTeamBase._0024vuC(num);
 		}
 		else
 		{
-			battleTeamBase._0024WPC(-num);
+			battleTeamBase._0024uuC(-num);
 		}
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024WFC();
+		base._0024IkC(_1);
+		_0024tkC();
 	}
 
 	private int _0024kJ()

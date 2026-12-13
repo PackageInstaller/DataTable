@@ -57,7 +57,7 @@ public class CampMapState : MapBaseState
 		}
 		CommonUITask.Instance.InitWhenEnterMap();
 		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024atb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
 		WorldMapUITask wldtask = campTask.StartWorldUITask();
 		while (!wldtask.IsLayerInStack())
 		{
@@ -85,7 +85,7 @@ public class CampMapState : MapBaseState
 			UITaskBase initShowSubTask = CommonUITask.Instance.InitShowSubTask;
 			if (initShowSubTask != null)
 			{
-				yield return WaitUITask._0024atb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
+				yield return WaitUITask._0024Etb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
 			}
 			CommonUITask.Instance.InitShowSubTask = null;
 		}

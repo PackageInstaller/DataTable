@@ -10,56 +10,56 @@ public class BattleCompReferee4SouShenCard : BattleCompReferee
 	{
 	}
 
-	protected override void _0024hVC(BattleEvent _1)
+	protected override void _0024jad(BattleEvent _1)
 	{
 		if (m_owner is BattleBase battleBase)
 		{
-			BattleType battleType = battleBase._0024Qzc();
+			BattleType battleType = battleBase._0024MDC();
 			if (battleType == BattleType.BattleType_SouShenBoss || battleType == BattleType.BattleType_XiyouBoss || battleType == BattleType.BattleType_XiyouStoryBoss)
 			{
-				base._0024hVC(_1);
+				base._0024jad(_1);
 				return;
 			}
 		}
 		bool flag = false;
 		bool flag2 = false;
-		if (m_attackWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024FRA()))
+		if (m_attackWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024iRA()))
 		{
 			m_winTeamType = BattleTeamType.TeamA;
 			flag = true;
 		}
-		if (m_defendWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024FRA()))
+		if (m_defendWinCondGroups.Any((BattleWinCondGroup battleWinCondGroup) => battleWinCondGroup._0024iRA()))
 		{
 			m_winTeamType = BattleTeamType.TeamB;
 			flag2 = true;
 		}
 		if (flag & flag2)
 		{
-			m_winTeamType = _0024qVC();
+			m_winTeamType = _0024sad();
 		}
 		else if (m_isReachTurnMax && !flag && !flag2)
 		{
-			_0024iRA();
+			_0024KRA();
 		}
 		if (m_winTeamType.HasValue)
 		{
-			m_compRecord._0024VwC().m_winTeam = m_winTeamType;
+			m_compRecord._0024XAd().m_winTeam = m_winTeamType;
 		}
 	}
 
-	protected override BattleTeamType _0024qVC()
+	protected override BattleTeamType _0024sad()
 	{
 		return BattleTeamType.TeamB;
 	}
 
-	private void _0024iRA()
+	private void _0024KRA()
 	{
 		int num = 0;
 		m_winTeamType = BattleTeamType.TeamC;
 		int num2 = 0;
-		foreach (BattleTeamBase item in m_compActorContainer._0024hqC())
+		foreach (BattleTeamBase item in m_compActorContainer._0024JUC())
 		{
-			BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = m_compActorContainer._0024BqC(item._0024rHA());
+			BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = m_compActorContainer._0024eUC(item._0024oHA());
 			if (battleActorSouShenMonsterRefiner != null)
 			{
 				num2++;
@@ -72,7 +72,7 @@ public class BattleCompReferee4SouShenCard : BattleCompReferee
 				if (hpPercent > num)
 				{
 					num = hpPercent;
-					m_winTeamType = item._0024kHA();
+					m_winTeamType = item._0024hHA();
 				}
 			}
 		}
@@ -82,8 +82,8 @@ public class BattleCompReferee4SouShenCard : BattleCompReferee
 		}
 		else
 		{
-			m_compRecord._0024VwC().m_isAllAlive = true;
+			m_compRecord._0024XAd().m_isAllAlive = true;
 		}
-		DebugUtility._0024Odb("CheckMonsterRefinerForWinner win team:{0}", m_winTeamType);
+		DebugUtility._0024qdb("CheckMonsterRefinerForWinner win team:{0}", m_winTeamType);
 	}
 }

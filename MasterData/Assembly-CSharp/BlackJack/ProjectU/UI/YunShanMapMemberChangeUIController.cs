@@ -34,6 +34,6 @@ public class YunShanMapMemberChangeUIController : UIControllerBase
 	public void UpdateView(int _1, bool _1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		m_teamChangeText.text = string.Format(ConfigDataUtils._0024KGb(_1 ? StringTableId.StringTableId_YunShanJoinTeam : StringTableId.StringTableId_YunShanLeaveTeam), configDataCharacterInfo?.Name);
+		m_teamChangeText.text = string.Format(ConfigDataUtils._0024nGb(_1 ? StringTableId.StringTableId_YunShanJoinTeam : StringTableId.StringTableId_YunShanLeaveTeam), configDataCharacterInfo?.Name);
 	}
 }

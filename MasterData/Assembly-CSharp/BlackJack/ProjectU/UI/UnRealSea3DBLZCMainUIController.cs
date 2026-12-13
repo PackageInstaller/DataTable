@@ -73,7 +73,7 @@ public class UnRealSea3DBLZCMainUIController : UIControllerBase
 		m_currencyCtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024iJd(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024lod(PlayerContext_OnEnergyChange);
 		}
 	}
 
@@ -81,7 +81,7 @@ public class UnRealSea3DBLZCMainUIController : UIControllerBase
 	{
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024IJd(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024Lod(PlayerContext_OnEnergyChange);
 		}
 		base.Clear();
 	}
@@ -131,9 +131,9 @@ public class UnRealSea3DBLZCMainUIController : UIControllerBase
 		ConfigDataUnrealSeaAnniversaryExtInfo configDataUnrealSeaAnniversaryExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryExtInfo(_1);
 		if (configDataUnrealSeaAnniversaryExtInfo != null && configDataUnrealSeaSetting != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaAnniversaryExtInfo.UnlockActionNewsId);
+			bool flag = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaAnniversaryExtInfo.UnlockActionNewsId);
 			m_newsButton.SetActiveSafely(flag);
-			bool flag2 = GameStaticVar.gamePlayer._0024xTD(configDataUnrealSeaAnniversaryExtInfo.UnlockActionDialogId);
+			bool flag2 = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaAnniversaryExtInfo.UnlockActionDialogId);
 			m_voiceButton.SetActiveSafely(flag2);
 			m_newsRedMark.SetActiveSafely(UnRealSea3DBLZCUtil.HaveNewsRedMark(configDataUnrealSeaSetting.ActivityID));
 			m_voiceRedMark.SetActiveSafely(UnRealSea3DBLZCUtil.HaveVoiceRedMark(configDataUnrealSeaSetting.ActivityID));

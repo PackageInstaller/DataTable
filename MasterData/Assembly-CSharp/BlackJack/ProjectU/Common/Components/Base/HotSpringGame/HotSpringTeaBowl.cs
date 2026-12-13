@@ -12,7 +12,7 @@ public class HotSpringTeaBowl
 	}
 
 	[CompilerGenerated]
-	private GameInstance _0024arb;
+	private GameInstance _0024xTb;
 
 	public State m_state;
 
@@ -29,18 +29,18 @@ public class HotSpringTeaBowl
 		[CompilerGenerated]
 		get
 		{
-			return _0024arb;
+			return _0024xTb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024arb = value;
+			_0024xTb = value;
 		}
 	}
 
 	public Fix64 m_teaBurnProgress => m_burningFrames / m_maxBurningFrames;
 
-	public void _0024BSc(GameInstance _1)
+	public void _0024XWc(GameInstance _1)
 	{
 		m_gameInstance = _1;
 		m_burningFrames = new Fix64(0);
@@ -49,7 +49,7 @@ public class HotSpringTeaBowl
 		m_state = State.Idle;
 	}
 
-	public void _0024cSc()
+	public void _0024yWc()
 	{
 		if (m_state == State.Burning)
 		{
@@ -60,14 +60,14 @@ public class HotSpringTeaBowl
 				m_finishTeaCup = m_burningTeaCup;
 				m_burningTeaCup = null;
 				m_finishTeaCup.m_state = TeaCup.State.Finished;
-				TeaBurnFinishEvent teaBurnFinishEvent = m_gameInstance._0024Esc<TeaBurnFinishEvent>();
+				TeaBurnFinishEvent teaBurnFinishEvent = m_gameInstance._0024AWc<TeaBurnFinishEvent>();
 				teaBurnFinishEvent.m_finishTeaCup = m_finishTeaCup;
-				m_gameInstance._0024gsc(teaBurnFinishEvent);
+				m_gameInstance._0024cWc(teaBurnFinishEvent);
 			}
 		}
 	}
 
-	public TeaCup _0024CSc()
+	public TeaCup _0024YWc()
 	{
 		if (m_finishTeaCup == null || m_finishTeaCup.m_state != TeaCup.State.Finished)
 		{
@@ -78,7 +78,7 @@ public class HotSpringTeaBowl
 		return finishTeaCup;
 	}
 
-	public void _0024dSc(TeaCup _1)
+	public void _0024zWc(TeaCup _1)
 	{
 		if (_1 != null && _1.m_state == TeaCup.State.Init)
 		{

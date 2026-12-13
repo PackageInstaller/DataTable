@@ -122,7 +122,7 @@ public class ProcessHandler
 		if (_1.Type == ProcessType.ProcessType_Replace && m_topAdapter != null && m_topAdapter.HasParentOf(ProcessType.ProcessType_SkillPipelineBegin) && _1 is ActionProcessReplace { m_playImmediatelyInSkillPipeline: false } actionProcessReplace)
 		{
 			BattleActorChar battleActorChar = (BattleActorChar)actionProcessReplace.m_replaceactor;
-			if (!battleActorChar._0024sEC() && !battleActorChar._0024QbC())
+			if (!battleActorChar._0024ojC() && !battleActorChar._0024MFC())
 			{
 				m_replaceProcessList.Add(_1);
 				return;
@@ -740,7 +740,7 @@ public class ProcessHandler
 			LogParallelClip(_1 as ParallelProcessClip);
 			return;
 		}
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_XFormat_X_Is_Executing);
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Is_Executing);
 		string name = _1.GetType().Name;
 		TipWindowUITask.ShowTipWindow(string.Format(format, name));
 		Debug.LogError($"无法结束的process:{name}");

@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class ActorSkillMetamorphosis : ActorSkillNonNormalAttackBase
 {
 	[CompilerGenerated]
-	private int _0024UO;
+	private int _0024pO;
 
 	public int Morph
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024UO;
+			return _0024pO;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024UO = value;
+			_0024pO = value;
 		}
 	}
 
@@ -29,15 +29,15 @@ public class ActorSkillMetamorphosis : ActorSkillNonNormalAttackBase
 		Morph = _1.FuncParams.get_Item(0);
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
-		ActionProcessAttackBase actionProcessAttackBase = _0024xOC();
-		BattleActorChar battleActorChar = _0024NeA();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		BattleActorChar battleActorChar = _0024LeA();
 		if (battleActorChar != null)
 		{
-			actionProcessAttackBase._0024KZA(battleActorChar._0024EbC());
-			battleActorChar._0024sbC(Morph);
-			_0024TdA()._0024Oab(battleActorChar, Morph, actionProcessAttackBase.m_id);
+			actionProcessAttackBase._0024mZA(battleActorChar._0024AFC());
+			battleActorChar._0024oFC(Morph);
+			_0024rdA()._0024qab(battleActorChar, Morph, actionProcessAttackBase.m_id);
 		}
 	}
 }

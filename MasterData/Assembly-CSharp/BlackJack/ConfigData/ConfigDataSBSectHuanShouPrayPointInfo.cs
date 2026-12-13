@@ -122,7 +122,7 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public static List<ConfigDataSBSectHuanShouPrayPointInfo> GetSeasonAllHuanShouPrayPointInfo(int _1)
 	{

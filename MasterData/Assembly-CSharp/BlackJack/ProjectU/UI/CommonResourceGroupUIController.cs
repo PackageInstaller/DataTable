@@ -109,7 +109,7 @@ public class CommonResourceGroupUIController : MonoBehaviour
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024iJd(OnEnergyChange);
+			projectUPlayerContext.GamePlayer._0024lod(OnEnergyChange);
 		}
 		InitInfoList();
 	}
@@ -141,7 +141,7 @@ public class CommonResourceGroupUIController : MonoBehaviour
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024IJd(OnEnergyChange);
+			projectUPlayerContext.GamePlayer._0024Lod(OnEnergyChange);
 		}
 	}
 
@@ -202,7 +202,7 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		}
 		if (num2 != 0)
 		{
-			BagItem bagItem = GameStaticVar.gamePlayer._0024KcD<BagItem>(ItemType.ItemType_Item, num);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_Item, num);
 			AddTicketUITask.StartTask(new AddTicketContext
 			{
 				secretsType = secretsCopyType,
@@ -256,55 +256,55 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		{
 		case EType.Gold:
 		{
-			long num = gamePlayer._0024BeD(CurrencyType.CurrencyType_Gold);
+			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
 			text = GetResourceCountText(num);
 			break;
 		}
 		case EType.Crystal:
 		{
-			long num = gamePlayer._0024BeD(CurrencyType.CurrencyType_Crystal);
+			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal);
 			text = GetResourceCountText(num);
 			break;
 		}
 		case EType.Energy:
 		{
-			long num = gamePlayer._0024aDD();
-			long num2 = gamePlayer._0024BDD();
+			long num = gamePlayer._0024YiD();
+			long num2 = gamePlayer._0024aID();
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
 		case EType.CreateLife:
 		{
-			long num = gamePlayer._0024iSD(SecretsCopyType.SecretsCopyType_CreateLife);
-			long num2 = gamePlayer._0024HSD(SecretsCopyType.SecretsCopyType_CreateLife);
+			long num = gamePlayer._0024ZXD(SecretsCopyType.SecretsCopyType_CreateLife);
+			long num2 = gamePlayer._0024zXD(SecretsCopyType.SecretsCopyType_CreateLife);
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
 		case EType.ExpInstance:
 		{
-			long num = gamePlayer._0024iSD(SecretsCopyType.SecretsCopyType_ExpInstance);
-			long num2 = gamePlayer._0024HSD(SecretsCopyType.SecretsCopyType_ExpInstance);
+			long num = gamePlayer._0024ZXD(SecretsCopyType.SecretsCopyType_ExpInstance);
+			long num2 = gamePlayer._0024zXD(SecretsCopyType.SecretsCopyType_ExpInstance);
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
 		case EType.SpiritLight:
 		{
-			long num = gamePlayer._0024iSD(SecretsCopyType.SecretsCopyType_SpiritLight);
-			long num2 = gamePlayer._0024HSD(SecretsCopyType.SecretsCopyType_SpiritLight);
+			long num = gamePlayer._0024ZXD(SecretsCopyType.SecretsCopyType_SpiritLight);
+			long num2 = gamePlayer._0024zXD(SecretsCopyType.SecretsCopyType_SpiritLight);
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
 		case EType.ArrestWarrant:
 		{
-			long num = gamePlayer._0024kSD(SecretsCopyType.SecretsCopyType_ArrestWarrant);
+			long num = gamePlayer._0024ByD(SecretsCopyType.SecretsCopyType_ArrestWarrant);
 			long num2 = Singleton<UnchartedManager>.Instance.GetArrestWarrantMaxCount();
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
 		case EType.SecretsSweep:
 		{
-			long num = gamePlayer._0024jSD();
-			long num2 = gamePlayer._0024ISD();
+			long num = gamePlayer._0024AyD();
+			long num2 = gamePlayer._0024ayD();
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
@@ -317,22 +317,22 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		}
 		case EType.AbyssSweepTimes:
 		{
-			long num = gamePlayer._0024UAD();
-			long num2 = gamePlayer._0024uAD();
+			long num = gamePlayer._0024tFD();
+			long num2 = gamePlayer._0024SFD();
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
 		case EType.JiuruTowerMainTower:
 		{
-			long num = gamePlayer._0024pvD(JiuruTowerType.JiuruTowerType_Main);
-			long num2 = gamePlayer._0024qvD(JiuruTowerType.JiuruTowerType_Main);
+			long num = gamePlayer._0024GAe(JiuruTowerType.JiuruTowerType_Main);
+			long num2 = gamePlayer._0024HAe(JiuruTowerType.JiuruTowerType_Main);
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
 		case EType.JiuruTowerPropertyTower:
 		{
-			long num = gamePlayer._0024pvD(JiuruTowerType.JiuruTowerType_Electricity);
-			long num2 = gamePlayer._0024qvD(JiuruTowerType.JiuruTowerType_Electricity);
+			long num = gamePlayer._0024GAe(JiuruTowerType.JiuruTowerType_Electricity);
+			long num2 = gamePlayer._0024HAe(JiuruTowerType.JiuruTowerType_Electricity);
 			text = (_1.showMax ? GetResourceCountText(num, num2) : GetResourceCountText(num));
 			break;
 		}
@@ -359,13 +359,13 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		}
 		case EType.OldWorldCoin1:
 		{
-			long num = gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin1);
+			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin1);
 			text = GetResourceCountText(num);
 			break;
 		}
 		case EType.OldWorldCoin2:
 		{
-			long num = gamePlayer._0024BeD(CurrencyType.CurrencyType_OldWorldCoin2);
+			long num = gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2);
 			text = GetResourceCountText(num);
 			break;
 		}
@@ -373,7 +373,7 @@ public class CommonResourceGroupUIController : MonoBehaviour
 		_1.UpdateCountText(text);
 		if (_1.monthCardObj != null)
 		{
-			MonthCard monthCard = GameStaticVar.gamePlayer._0024IuD(2);
+			MonthCard monthCard = GameStaticVar.gamePlayer._0024aZD(2);
 			if (monthCard != null)
 			{
 				_1.monthCardObj.SetActiveSafely(monthCard.ExpiredTime >= GameStaticVar.playerContext.GetCurrServerTime());

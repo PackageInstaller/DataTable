@@ -11,12 +11,12 @@ public class BattleStatWithCondBaseInfo : IBattleStatWithCondInfo
 		m_conditionId = _1;
 	}
 
-	public int _0024GCd()
+	public int _0024Ihd()
 	{
 		return m_conditionId;
 	}
 
-	public BattleStatCondType _0024hCd()
+	public BattleStatCondType _0024jhd()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataBattleStatCondInfo(m_conditionId).ConditonType;
 	}

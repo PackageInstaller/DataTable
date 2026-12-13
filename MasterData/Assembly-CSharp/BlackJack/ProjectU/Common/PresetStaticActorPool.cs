@@ -10,17 +10,17 @@ public class PresetStaticActorPool : StaticActorPoolBase
 	{
 		foreach (int item in _1)
 		{
-			IStaticActor staticActor = StaticActor.Builder._0024tnB(item, _1, StaticActorSourceFromType.PresetLevelActorPool);
+			IStaticActor staticActor = StaticActor.Builder._0024ooB(item, _1, StaticActorSourceFromType.PresetLevelActorPool);
 			if (staticActor != null)
 			{
-				_0024bRb(staticActor);
+				_0024eRb(staticActor);
 				continue;
 			}
-			DebugUtility._0024Pdb("GamePlayerCompCharacterBase::CreateStaticActor actor init fail charId:{0}", item);
+			DebugUtility._0024rdb("GamePlayerCompCharacterBase::CreateStaticActor actor init fail charId:{0}", item);
 		}
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
 		return _1 == StaticActorPoolType.StaticActorPoolType_PresetLevel;
 	}

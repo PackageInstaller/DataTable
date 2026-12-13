@@ -10,14 +10,14 @@ public sealed class BossChallengeDataSection : BossChallengeDataSectionBase, ICl
 	{
 		ClearInitedData();
 		BossChallengeDataSectionNtf bossChallengeDataSectionNtf = _1 as BossChallengeDataSectionNtf;
-		_0024jcb((ushort)bossChallengeDataSectionNtf.Version, (ushort)bossChallengeDataSectionNtf.Version);
+		_0024Kcb((ushort)bossChallengeDataSectionNtf.Version, (ushort)bossChallengeDataSectionNtf.Version);
 		foreach (int clearedLevelId in bossChallengeDataSectionNtf.ClearedLevelIds)
 		{
 			m_clearedLevelIds.Add(clearedLevelId);
 		}
 		foreach (ProBossChallengeEntryInfo entryInfo in bossChallengeDataSectionNtf.EntryInfos)
 		{
-			m_entryInfos.Add(entryInfo.EntryId, PBTransformer._0024yWb(entryInfo));
+			m_entryInfos.Add(entryInfo.EntryId, PBTransformer._0024Dxb(entryInfo));
 		}
 	}
 }

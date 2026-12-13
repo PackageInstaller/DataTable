@@ -107,9 +107,9 @@ public class GDTribulationMapStartPathPointUIController : GDTribulationMapPathPo
 			m_showHeroIndex %= m_newHeroList.Count;
 			int num = m_newHeroList.get_Item(m_showHeroIndex);
 			m_heroIcon.sprite = UIUtility.GetHeadIconWithSkin(num);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(num);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-			UIUtility.SetCircleRarityImgByCharId(num, staticActor?._0024IbC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
+			UIUtility.SetCircleRarityImgByCharId(num, staticActor?._0024EFC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
 			m_heroItemCtrl.SetToUIStateExtra("Show");
 		}
 	}

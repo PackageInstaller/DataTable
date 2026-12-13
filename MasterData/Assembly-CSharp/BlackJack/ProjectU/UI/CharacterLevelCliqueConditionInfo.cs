@@ -14,6 +14,6 @@ public class CharacterLevelCliqueConditionInfo : CliqueSingleParamBoolConditionI
 
 	public override bool Check(IStaticActor _1)
 	{
-		return _1._0024fbC() >= GetParam(0);
+		return _1._0024bFC() >= GetParam(0);
 	}
 }

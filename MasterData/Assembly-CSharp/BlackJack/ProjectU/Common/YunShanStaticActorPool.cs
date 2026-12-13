@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 
 public class YunShanStaticActorPool : StaticActorPoolBase
 {
-	private readonly IGamePlayerCompYunShanBase _0024HyA;
+	private readonly IGamePlayerCompYunShanBase _0024cab;
 
-	private readonly int _0024iyA;
+	private readonly int _0024Cab;
 
 	public YunShanStaticActorPool(IGamePlayerCompYunShanBase _1, int _1)
 	{
-		_0024HyA = _1;
-		_0024iyA = _1;
+		_0024cab = _1;
+		_0024Cab = _1;
 	}
 
-	public override IEnumerable<IStaticActor> _0024Lld()
+	public override IEnumerable<IStaticActor> _0024OPd()
 	{
-		return _0024HyA._0024SZD(_0024iyA);
+		return _0024cab._0024PFe(_0024Cab);
 	}
 
-	public override bool _0024mld(StaticActorPoolType _1)
+	public override bool _0024pPd(StaticActorPoolType _1)
 	{
 		return _1 == StaticActorPoolType.StaticActorPoolType_YunShan;
 	}

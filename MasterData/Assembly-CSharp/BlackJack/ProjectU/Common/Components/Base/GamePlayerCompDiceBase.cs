@@ -13,9 +13,9 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 
 	protected GamePlayerCompBasicCtxBase m_compBasicBase;
 
-	private IGamePlayerCompBagBase _0024FHb;
+	private IGamePlayerCompBagBase _0024FJb;
 
-	private bool _0024gHb;
+	private bool _0024gJb;
 
 	public GamePlayerCompDiceBase(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -33,47 +33,47 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 		{
 			return false;
 		}
-		m_dcBase = _0024kPB()._0024sLd();
-		m_compOperationalActivityBase = _0024kPB()._0024ikD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicBase = _0024kPB()._0024ikD<GamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024FHb = _0024kPB()._0024ikD<IGamePlayerCompBagBase>("Bag");
+		m_dcBase = _0024fQB()._0024vqd();
+		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicBase = _0024fQB()._0024ypD<GamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024FJb = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
 		m_compOperationalActivityBase.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
 		{
-			if (iLBOperationalActivityBase._0024eCe() == OperationalActivityType.OperationalActivityType_DiceTable)
+			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_DiceTable)
 			{
-				int num = iLBOperationalActivityBase._0024dCe();
-				if (num != m_dcBase._0024fre())
+				int num = iLBOperationalActivityBase._0024pIe();
+				if (num != m_dcBase._0024zxe())
 				{
-					m_dcBase._0024Fre(num);
+					m_dcBase._0024Zxe(num);
 					int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceFreeCount);
-					m_dcBase._0024bre(configDataConfigableConstInt);
+					m_dcBase._0024vxe(configDataConfigableConstInt);
 				}
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024Rod()
+	public override bool _0024VSd()
 	{
-		if (!base._0024Rod())
+		if (!base._0024VSd())
 		{
 			return false;
 		}
 		m_compBasicBase.EventOnDailyRefresh += () =>
 		{
-			m_dcBase._0024cre(0);
+			m_dcBase._0024wxe(0);
 		};
 		return true;
 	}
 
-	public void _0024TlD()
+	public void _0024JQD()
 	{
-		_0024gHb = !_0024gHb;
+		_0024gJb = !_0024gJb;
 	}
 
-	public bool _0024klD(int _1, out int _1)
+	public bool _0024aQD(int _1, out int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			_1 = 6902;
@@ -84,14 +84,14 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 			_1 = 6906;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024Jpd();
-		DateTime dateTime2 = iLBOperationalActivityBase._0024FCe();
+		DateTime dateTime = m_compBasicBase._0024NTd();
+		DateTime dateTime2 = iLBOperationalActivityBase._0024RIe();
 		if (dateTime < dateTime2)
 		{
 			_1 = 6915;
 			return false;
 		}
-		DateTime dateTime3 = iLBOperationalActivityBase._0024gCe();
+		DateTime dateTime3 = iLBOperationalActivityBase._0024sIe();
 		if (dateTime >= dateTime3)
 		{
 			_1 = 6916;
@@ -101,9 +101,9 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 		return true;
 	}
 
-	public bool _0024KlD(int _1, out int _1)
+	public bool _0024AQD(int _1, out int _1)
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024eTD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_1);
 		if (iLBOperationalActivityBase == null)
 		{
 			_1 = 6902;
@@ -114,14 +114,14 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 			_1 = 6906;
 			return false;
 		}
-		DateTime dateTime = m_compBasicBase._0024Jpd();
-		DateTime dateTime2 = iLBOperationalActivityBase._0024FCe();
+		DateTime dateTime = m_compBasicBase._0024NTd();
+		DateTime dateTime2 = iLBOperationalActivityBase._0024RIe();
 		if (dateTime < dateTime2)
 		{
 			_1 = 6915;
 			return false;
 		}
-		DateTime dateTime3 = iLBOperationalActivityBase._0024GCe();
+		DateTime dateTime3 = iLBOperationalActivityBase._0024SIe();
 		if (dateTime >= dateTime3)
 		{
 			_1 = 6916;
@@ -131,76 +131,76 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 		return true;
 	}
 
-	public int _0024llD()
+	public int _0024bQD()
 	{
-		return m_dcBase._0024XQe();
+		return m_dcBase._0024Rxe();
 	}
 
-	public int _0024LlD()
+	public int _0024BQD()
 	{
-		return m_dcBase._0024yQe();
+		return m_dcBase._0024sxe();
 	}
 
-	public void _0024mlD(int _1)
+	public void _0024cQD(int _1)
 	{
-		m_dcBase._0024YQe(_1);
+		m_dcBase._0024Sxe(_1);
 	}
 
-	public int _0024MlD()
+	public int _0024CQD()
 	{
-		return m_dcBase._0024zQe();
+		return m_dcBase._0024txe();
 	}
 
-	public void _0024nlD(int _1)
+	public void _0024dQD(int _1)
 	{
-		m_dcBase._0024ZQe(_1);
+		m_dcBase._0024Txe(_1);
 	}
 
-	public int _0024NlD()
+	public int _0024DQD()
 	{
-		return m_dcBase._0024are();
+		return m_dcBase._0024uxe();
 	}
 
-	public void _0024olD(int _1)
+	public void _0024eQD(int _1)
 	{
-		m_dcBase._0024Are(_1);
+		m_dcBase._0024Uxe(_1);
 	}
 
-	public bool _0024OlD(int _1, out int _1)
+	public bool _0024EQD(int _1, out int _1)
 	{
-		if (_0024FHb._0024tcD())
+		if (_0024FJb._0024RhD())
 		{
 			_1 = 3001;
 			return false;
 		}
-		if (_0024FHb._0024TcD(out _1))
+		if (_0024FJb._0024shD(out _1))
 		{
 			return false;
 		}
-		return m_dcBase._0024Cre(_1, out _1);
+		return m_dcBase._0024Wxe(_1, out _1);
 	}
 
-	public void _0024plD(int _1)
+	public void _0024fQD(int _1)
 	{
-		m_dcBase._0024dre(_1);
+		m_dcBase._0024xxe(_1);
 	}
 
-	public List<int> _0024PlD()
+	public List<int> _0024FQD()
 	{
-		return m_dcBase._0024Dre();
+		return m_dcBase._0024Xxe();
 	}
 
-	public void _0024qlD(int _1, bool _1)
+	public void _0024gQD(int _1, bool _1)
 	{
 		int num = ((!_1) ? 1 : 10);
-		int num2 = m_dcBase._0024Bre();
-		m_dcBase._0024cre(num2 + num);
+		int num2 = m_dcBase._0024Vxe();
+		m_dcBase._0024wxe(num2 + num);
 		if (!_1)
 		{
-			int num3 = _0024llD();
+			int num3 = _0024bQD();
 			if (num3 > 0)
 			{
-				m_dcBase._0024bre(num3 - 1);
+				m_dcBase._0024vxe(num3 - 1);
 				return;
 			}
 		}
@@ -210,39 +210,39 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 			foreach (ItemInfo item in diceConsumeItemInfos)
 			{
 				int num4 = (_1 ? (item.Count * 10) : item.Count);
-				_0024FHb._0024ocD(item.ItemType, item.ItemId, num4, GameFunctionType.GameFunctionType_CatDiceTable);
+				_0024FJb._0024MhD(item.ItemType, item.ItemId, num4, GameFunctionType.GameFunctionType_CatDiceTable);
 			}
 			return;
 		}
 		ConfigableConstId configableConstId = (_1 ? ConfigableConstId.ConfigableConstId_DiceTenDrawPrice : ConfigableConstId.ConfigableConstId_DiceDrawPrice);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		m_compBasicBase._0024FDD(CurrencyType.CurrencyType_Crystal, -configDataConfigableConstInt, GameFunctionType.GameFunctionType_CatDiceTable);
+		m_compBasicBase._0024eID(CurrencyType.CurrencyType_Crystal, -configDataConfigableConstInt, GameFunctionType.GameFunctionType_CatDiceTable);
 	}
 
-	public List<DiceHistoryInfo> _0024QlD()
+	public List<DiceHistoryInfo> _0024GQD()
 	{
-		return m_dcBase._0024Ere();
+		return m_dcBase._0024Yxe();
 	}
 
-	public void _0024rlD(List<BagItem> _1, long _1)
+	public void _0024hQD(List<BagItem> _1, long _1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceHistoryMaxCount);
-		m_dcBase._0024ere(_1, _1, configDataConfigableConstInt);
+		m_dcBase._0024yxe(_1, _1, configDataConfigableConstInt);
 	}
 
-	public int _0024RlD()
+	public int _0024HQD()
 	{
-		return m_dcBase._0024fre();
+		return m_dcBase._0024zxe();
 	}
 
-	public void _0024slD(int _1)
+	public void _0024iQD(int _1)
 	{
-		m_dcBase._0024Fre(_1);
+		m_dcBase._0024Zxe(_1);
 	}
 
-	public bool _0024SlD(int _1, bool _1, out int _1)
+	public bool _0024IQD(int _1, bool _1, out int _1)
 	{
-		int num = m_dcBase._0024Bre();
+		int num = m_dcBase._0024Vxe();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceDrawDailyCount);
 		int num2 = ((!_1) ? 1 : 10);
 		if (num + num2 > configDataConfigableConstInt)
@@ -250,20 +250,20 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 			_1 = 9304;
 			return false;
 		}
-		if (!_0024gHb)
+		if (!_0024gJb)
 		{
-			if (_0024FHb._0024tcD())
+			if (_0024FJb._0024RhD())
 			{
 				_1 = 3001;
 				return false;
 			}
-			if (_0024FHb._0024TcD(out _1))
+			if (_0024FJb._0024shD(out _1))
 			{
 				return false;
 			}
 		}
 		_1 = 0;
-		if (!_1 && _0024llD() > 0)
+		if (!_1 && _0024bQD() > 0)
 		{
 			return true;
 		}
@@ -273,7 +273,7 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 			foreach (ItemInfo item in diceConsumeItemInfos)
 			{
 				num2 = (_1 ? (item.Count * 10) : item.Count);
-				if (!_0024FHb._0024ycD(item.ItemType, item.ItemId, num2))
+				if (!_0024FJb._0024WhD(item.ItemType, item.ItemId, num2))
 				{
 					_1 = 3002;
 					return false;
@@ -284,7 +284,7 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 		{
 			ConfigableConstId configableConstId = (_1 ? ConfigableConstId.ConfigableConstId_DiceTenDrawPrice : ConfigableConstId.ConfigableConstId_DiceDrawPrice);
 			int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-			if (!m_compBasicBase._0024reD(CurrencyType.CurrencyType_Crystal, configDataConfigableConstInt2))
+			if (!m_compBasicBase._0024PjD(CurrencyType.CurrencyType_Crystal, configDataConfigableConstInt2))
 			{
 				_1 = 6153;
 				return false;
@@ -293,26 +293,26 @@ public class GamePlayerCompDiceBase : GamePlayerCompBase, IGamePlayerCompDiceBas
 		return true;
 	}
 
-	public int _0024tlD()
+	public int _0024jQD()
 	{
-		return m_dcBase._0024Bre();
+		return m_dcBase._0024Vxe();
 	}
 
-	private void _0024QQB()
+	private void _0024LRB()
 	{
-		m_dcBase._0024cre(0);
+		m_dcBase._0024wxe(0);
 	}
 
-	private void _0024rQB(ILBOperationalActivityBase _1)
+	private void _0024mRB(ILBOperationalActivityBase _1)
 	{
-		if (_1._0024eCe() == OperationalActivityType.OperationalActivityType_DiceTable)
+		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_DiceTable)
 		{
-			int num = _1._0024dCe();
-			if (num != m_dcBase._0024fre())
+			int num = _1._0024pIe();
+			if (num != m_dcBase._0024zxe())
 			{
-				m_dcBase._0024Fre(num);
+				m_dcBase._0024Zxe(num);
 				int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceFreeCount);
-				m_dcBase._0024bre(configDataConfigableConstInt);
+				m_dcBase._0024vxe(configDataConfigableConstInt);
 			}
 		}
 	}

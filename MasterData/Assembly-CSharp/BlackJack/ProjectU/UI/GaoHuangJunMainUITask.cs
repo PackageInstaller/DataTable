@@ -248,7 +248,7 @@ public class GaoHuangJunMainUITask : UITask
 		}
 		if (!MiniGameShiLiPoHelper.IsMiniGameOpen())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
 		Debug.Log("OnWanLiHanBtnClick " + UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ShilipoMiniGame));
@@ -271,12 +271,12 @@ public class GaoHuangJunMainUITask : UITask
 		{
 			Pause();
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(activityID);
-			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024ECe() != null && activityInfo._0024ECe().OperationalActivityParms.Count > 0)
+			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024QIe() != null && activityInfo._0024QIe().OperationalActivityParms.Count > 0)
 			{
 				SelectCardUITask.StartTask(CurrentIntent, () =>
 				{
 					UITask_OnLoadAllResCompleted(typeof(SelectCardUITask));
-				}, activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P2);
+				}, activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2);
 			}
 			else
 			{
@@ -350,7 +350,7 @@ public class GaoHuangJunMainUITask : UITask
 		{
 			m_chapter = m_lastChapter + 1;
 			int num = value.StartID + m_chapter;
-			while (num <= value.EndID && m_playerContext.GamePlayer._0024xTD(num))
+			while (num <= value.EndID && m_playerContext.GamePlayer._0024OzD(num))
 			{
 				num++;
 				m_chapter++;
@@ -360,7 +360,7 @@ public class GaoHuangJunMainUITask : UITask
 		m_lastChapter = -1;
 		m_chapter = 0;
 		int num2 = value.StartID + m_chapter;
-		while (num2 <= value.EndID && m_playerContext.GamePlayer._0024xTD(num2))
+		while (num2 <= value.EndID && m_playerContext.GamePlayer._0024OzD(num2))
 		{
 			m_lastChapter = m_chapter;
 			num2++;

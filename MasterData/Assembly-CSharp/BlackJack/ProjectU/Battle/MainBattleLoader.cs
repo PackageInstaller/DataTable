@@ -37,7 +37,7 @@ public class MainBattleLoader : BattleStateLoader
 			}
 		}
 		LoadEnd();
-		Singleton<EventManager>.Instance._0024RNb(EventID.Reset_BattleBgm);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Reset_BattleBgm);
 		if (m_battleState.battleSceneConfig != null && !Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
 			AudioPlayUtility.PlayBackGroundMusic(m_battleState.battleSceneConfig.AttackTeamBGM);

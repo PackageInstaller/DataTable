@@ -72,19 +72,19 @@ public class XuanYuanEventTreasureExchangeUICtroller : UIControllerBase
 		m_hideGroup1.SetActiveSafely(_1: false);
 		m_hideGroup2.SetActiveSafely(_1: false);
 		m_treasureId = _1;
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		ConfigDataClimbTowerTreasureCardItemInfo configDataClimbTowerTreasureCardItemInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardItemInfo(m_treasureId);
 		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(configDataClimbTowerTreasureCardItemInfo.TreasureCardId);
 		int num = configDataClimbTowerTreasureCardItemInfo.NormalPrice;
 		if (climbTowerGame != null)
 		{
-			num = ClimbTowerDifficultyHelper._0024jGb(climbTowerGame.GetDifficulty(), _1, num);
+			num = ClimbTowerDifficultyHelper._0024LGb(climbTowerGame.GetDifficulty(), _1, num);
 		}
 		Text moneyTxt = m_moneyTxt;
 		string text = (m_moneyGreyTxt.text = num.ToString());
 		moneyTxt.text = text;
-		m_itemDescTxt.text = ConfigDataUtils._0024kGb(configDataClimbTowerTreasureCardItemInfo.DescriptionStrKey);
-		m_itemName.text = ConfigDataUtils._0024kGb(configDataClimbTowerTreasureCardItemInfo.NameStrKey);
+		m_itemDescTxt.text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardItemInfo.DescriptionStrKey);
+		m_itemName.text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardItemInfo.NameStrKey);
 		m_itemCount.text = "1";
 		m_itemIcon.sprite = AssetUtility.GetSprite(configDataClimbTowerTreasureCardInfo.Icon);
 		m_haveTxt.text = ((climbTowerGame != null) ? climbTowerGame.GetGameTreasureCardCount(m_treasureId).ToString() : "0");

@@ -8,6 +8,6 @@ public class GuideConditionScenarioNotFinished : GuideCondition
 	protected override bool OnCheck()
 	{
 		int param = GetParam<int>(0);
-		return !gamePlayer._0024LrD(param);
+		return !gamePlayer._0024dWD(param);
 	}
 }

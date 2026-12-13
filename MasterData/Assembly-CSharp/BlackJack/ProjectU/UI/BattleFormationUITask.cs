@@ -199,7 +199,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private BattleFormationUIController BattleFormationUICtrl => m_formationUICtrlBase as BattleFormationUIController;
 
-	protected ControllerId OwnerControllerId => BattleStaticVar.hostTeam._0024rHA();
+	protected ControllerId OwnerControllerId => BattleStaticVar.hostTeam._0024oHA();
 
 	protected BattleBase MainBattle => Singleton<BattleManager>.Instance.mainBattle;
 
@@ -268,13 +268,13 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		m_allFormationActorDic.Clear();
 		m_friendAidActorFormationFlag = false;
 		m_friendAidActors = null;
-		if (BattleHelper._0024oUb())
+		if (BattleHelper._0024SUb())
 		{
-			GameStaticVar.gamePlayer._0024kQd();
+			GameStaticVar.gamePlayer._0024ovd();
 		}
-		else if (BattleHelper._0024OUb())
+		else if (BattleHelper._0024tUb())
 		{
-			GameStaticVar.gamePlayer._0024Xvd();
+			GameStaticVar.gamePlayer._0024HaD();
 		}
 		base.OnStop();
 	}
@@ -322,8 +322,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		BattleFormationUICtrl.AssistUICtrl.SetButtonClickListener("m_targetButton", OnAssistItemButtonClick);
 		BattleFormationUICtrl.AssistUICtrl.EventOnBattleAssistSelect += EventOnBattleAssistSelect;
 		BattleFormationUICtrl.AssistDetailUICtrl.EventOnBattleAssistReplace += EventOnBattleAssistReplace;
-		int attackStaticActorPoolId = MainBattle._0024eYC().AttackStaticActorPoolId;
-		m_isSupportYongBing = m_playerContext.GamePlayer._0024phD(attackStaticActorPoolId);
+		int attackStaticActorPoolId = MainBattle._0024gdd().AttackStaticActorPoolId;
+		m_isSupportYongBing = m_playerContext.GamePlayer._0024fMD(attackStaticActorPoolId);
 		BattleFormationUICtrl.m_isSupportYongBing = m_isSupportYongBing;
 		m_battleActorOrderUICtrl.EventOnConfirmButtonClick += EventOnConfirmButtonClickCallBack;
 		InitForBeast();
@@ -373,59 +373,59 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024nNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024nNb<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, EventOnBattleTeamCancelFormationConfirm);
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnSceneActorAdd);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
-		Singleton<EventManager>.Instance._0024NNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
-		Singleton<EventManager>.Instance._0024ONb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
-		Singleton<EventManager>.Instance._0024NNb<ControllerId, int>(EventID.Formation_OnBattleAssistChange, EventOnBattleAssistChange);
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFaBaoActorAdd);
-		Singleton<EventManager>.Instance._0024nNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFaBaoActorRemove);
+		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, EventOnBattleTeamCancelFormationConfirm);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnSceneActorAdd);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
+		Singleton<EventManager>.Instance._0024rNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
+		Singleton<EventManager>.Instance._0024sNb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
+		Singleton<EventManager>.Instance._0024rNb<ControllerId, int>(EventID.Formation_OnBattleAssistChange, EventOnBattleAssistChange);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFaBaoActorAdd);
+		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFaBaoActorRemove);
 		m_playerContext.EventOnReceiveChatMsg += EventOnRedPointOfChatMessage;
-		Singleton<EventManager>.Instance._0024MNb(EventID.HuanShou_CloseInBattle, EventOnCloseHuanShouList);
-		Singleton<EventManager>.Instance._0024nNb<int>(EventID.EquipSeparatorFormationUpdateActorData, UpdateActorCache);
-		Singleton<EventManager>.Instance._0024NNb<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, EventOnReinforceFormationChange);
+		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_CloseInBattle, EventOnCloseHuanShouList);
+		Singleton<EventManager>.Instance._0024QNb<int>(EventID.EquipSeparatorFormationUpdateActorData, UpdateActorCache);
+		Singleton<EventManager>.Instance._0024rNb<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, EventOnReinforceFormationChange);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		base.UnregisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024PNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024PNb<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, EventOnBattleTeamCancelFormationConfirm);
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnSceneActorAdd);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
-		Singleton<EventManager>.Instance._0024qNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
-		Singleton<EventManager>.Instance._0024rNb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
-		Singleton<EventManager>.Instance._0024qNb<ControllerId, int>(EventID.Formation_OnBattleAssistChange, EventOnBattleAssistChange);
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFaBaoActorAdd);
-		Singleton<EventManager>.Instance._0024PNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFaBaoActorRemove);
+		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamCancelFormationConfirm, EventOnBattleTeamCancelFormationConfirm);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.Formation_SceneActorAdd, EventOnSceneActorAdd);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Formation_SceneActorRemove, EventOnSceneActorRemove);
+		Singleton<EventManager>.Instance._0024TNb<BattleActorInfo, Grid2D>(EventID.Formation_SceneActorMove, EventOnSceneActorMove);
+		Singleton<EventManager>.Instance._0024UNb<BattleActorInfo, BattleActorInfo, Grid2D, Grid2D>(EventID.Formation_SceneActorExchangePos, EventOnSceneActorExchangePos);
+		Singleton<EventManager>.Instance._0024TNb<ControllerId, int>(EventID.Formation_OnBattleAssistChange, EventOnBattleAssistChange);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.Formation_FaBaoActorAdd, EventOnFaBaoActorAdd);
+		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.Formation_FaBaoActorRemove, EventOnFaBaoActorRemove);
 		m_playerContext.EventOnReceiveChatMsg -= EventOnRedPointOfChatMessage;
-		Singleton<EventManager>.Instance._0024pNb(EventID.HuanShou_CloseInBattle, EventOnCloseHuanShouList);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.EquipSeparatorFormationUpdateActorData, UpdateActorCache);
-		Singleton<EventManager>.Instance._0024qNb<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, EventOnReinforceFormationChange);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_CloseInBattle, EventOnCloseHuanShouList);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.EquipSeparatorFormationUpdateActorData, UpdateActorCache);
+		Singleton<EventManager>.Instance._0024TNb<ControllerId, EBattleEventID>(EventID.Formation_ReinforceActorChange, EventOnReinforceFormationChange);
 	}
 
 	protected override void UpdateView()
 	{
 		base.UpdateView();
-		m_battleSceneInfo = MainBattle._0024eYC();
+		m_battleSceneInfo = MainBattle._0024gdd();
 		BattleFormationArchiveType formationArchiveType = GameStaticVar.playerContext.GetFormationArchiveType();
-		BattleFormationArchiveInfo battleFormationArchiveInfo = m_playerContext.GamePlayer._0024pfd(formationArchiveType);
+		BattleFormationArchiveInfo battleFormationArchiveInfo = m_playerContext.GamePlayer._0024rJd(formationArchiveType);
 		m_currentSelectAssist = battleFormationArchiveInfo.m_battleAssistId;
 		InitFormationGridInfos();
-		int attackStaticActorPoolId = MainBattle._0024eYC().AttackStaticActorPoolId;
+		int attackStaticActorPoolId = MainBattle._0024gdd().AttackStaticActorPoolId;
 		InitFormationActorList(attackStaticActorPoolId);
 		ApplyMercenaryOnlyDisplayMode();
 		UpdateFormationInfo();
 		BattleFormationUICtrl.UpdateView();
-		if (BattleHelper._0024JUb())
+		if (BattleHelper._0024oUb())
 		{
-			ControllerId controllerId = BattleTeamControllerHelper._0024aeb((BattleStaticVar.hostTeam._0024QHA() == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack, 0);
-			BattleTeamBase battleTeamBase = MainBattle._0024kqC(controllerId);
-			BattleFormationUICtrl.UpdateEnemyHeroInfo(battleTeamBase._0024MHA());
+			ControllerId controllerId = BattleTeamControllerHelper._0024Beb((BattleStaticVar.hostTeam._0024NHA() == BattleCamp.Attack) ? BattleCamp.Defend : BattleCamp.Attack, 0);
+			BattleTeamBase battleTeamBase = MainBattle._0024MUC(controllerId);
+			BattleFormationUICtrl.UpdateEnemyHeroInfo(battleTeamBase._0024JHA());
 		}
-		if (BattleHelper._0024KUb())
+		if (BattleHelper._0024pUb())
 		{
 			BattleFormationUICtrl.UpdateForamtionTeamPlayer();
 		}
@@ -434,7 +434,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			UpdateActorActionOrderList(battleFormationArchiveInfo);
 			UpdateActorInitActionValue();
 		}
-		if (BattleHelper._0024hUb())
+		if (BattleHelper._0024LUb())
 		{
 			BattleFormationUICtrl.ShowOrHideContinueBattleButton(_1: true);
 			UpdateContinueBattleState();
@@ -448,8 +448,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		BattleFormationUICtrl.UpdateGMFormationPanel(BattleStaticVar.battleType == BattleType.BattleType_GMTest);
 		BattleFormationUICtrl.UpdateAssistBuffInfo();
 		BattleFormationUICtrl.UpdateFormationUIState(IsFormationConfirm(), _1: true);
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
-		Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024fqd(ChatChannelType.Guild));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
 		MonoSingleton<BattleSceneCameraManager>.Instance.ResetCameraToDefault();
 		UpdateGuildAttackInfo();
 		BattleFormationUICtrl.UpdateAndShowFaBaoEquipGroupInfo();
@@ -481,7 +481,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	protected override void OnReconnectInitEnd()
 	{
-		InitFormationActorList(MainBattle._0024eYC().AttackStaticActorPoolId);
+		InitFormationActorList(MainBattle._0024gdd().AttackStaticActorPoolId);
 		ApplyMercenaryOnlyDisplayMode();
 		BattleFormationUICtrl.UpdateAndShowFaBaoEquipGroupInfo();
 		OpenOrCloseReinforceUI(_1: false);
@@ -516,19 +516,19 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			return;
 		}
 		CharInstanceInfo charInstanceInfo = _1.BattleActor._0024mI();
-		if ((charInstanceInfo != null && charInstanceInfo.SourceFrom == CharInstanceSourceFrom.SourceFrom_PeakArenaPublicBox) || !_1.BattleActor._0024jeC())
+		if ((charInstanceInfo != null && charInstanceInfo.SourceFrom == CharInstanceSourceFrom.SourceFrom_PeakArenaPublicBox) || !_1.BattleActor._0024EIC())
 		{
 			return;
 		}
-		int attackStaticActorPoolId = MainBattle._0024eYC().AttackStaticActorPoolId;
+		int attackStaticActorPoolId = MainBattle._0024gdd().AttackStaticActorPoolId;
 		ConfigDataStaticActorPoolInfo configDataStaticActorPoolInfo = ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(attackStaticActorPoolId);
 		if (configDataStaticActorPoolInfo != null && (configDataStaticActorPoolInfo.PoolType == StaticActorPoolType.StaticActorPoolType_ClimbTower || configDataStaticActorPoolInfo.PoolType == StaticActorPoolType.StaticActorPoolType_YunShan))
 		{
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024VdD();
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FormaitonPlayerLevel_WeaponStoneNotEquipped);
-		int num3 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_FormationPlayerLevel_EquipNotEquipped);
+		int num = m_playerContext.GamePlayer._0024uiD();
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FormaitonPlayerLevel_WeaponStoneNotEquipped);
+		int num3 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FormationPlayerLevel_EquipNotEquipped);
 		int num4 = 0;
 		int num5 = 0;
 		if (charInstanceInfo != null)
@@ -554,27 +554,27 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		}
 		if (num4 < 4 && num >= num2 && num5 < 3 && num >= num3)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationTip_WeaponStoneAndEquipNotEquipped), _1.Name), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationTip_WeaponStoneAndEquipNotEquipped), _1.Name), TipWindowUITask.TipType.Loop);
 		}
 		else if (num4 < 4 && num >= num3)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationTip_EquipNotEquipped), _1.Name), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationTip_EquipNotEquipped), _1.Name), TipWindowUITask.TipType.Loop);
 		}
 		else if (num5 < 3 && num >= num2)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationTip_WeaponStoneNotEquipped), _1.Name), TipWindowUITask.TipType.Loop);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationTip_WeaponStoneNotEquipped), _1.Name), TipWindowUITask.TipType.Loop);
 		}
 		FormationStaticActor formationStaticActor = null;
 		bool flag = charInstanceInfo != null && charInstanceInfo.SourceFrom == CharInstanceSourceFrom.SourceFrom_FriendAid;
 		foreach (FormationStaticActor canFormationActor in m_canFormationActors)
 		{
-			if (canFormationActor.CharacterId == _1.CharacterId && canFormationActor.m_staticActor._0024PGD() == StaticActorSourceFromType.FriendAid == flag)
+			if (canFormationActor.CharacterId == _1.CharacterId && canFormationActor.m_staticActor._0024oLD() == StaticActorSourceFromType.FriendAid == flag)
 			{
 				formationStaticActor = canFormationActor;
 				break;
 			}
 		}
-		BattleHelper._0024XUb(formationStaticActor, m_formationStaticActors);
+		BattleHelper._0024cvb(formationStaticActor, m_formationStaticActors);
 	}
 
 	private void CheckCtriditionalStyleCurCharMax()
@@ -583,7 +583,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			return;
 		}
-		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024DgD();
+		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = GameStaticVar.gamePlayer._0024clD();
 		if (configDataCTriditionalStyleEntryInfo == null || !configDataCTriditionalStyleEntryInfo.IsExtMode())
 		{
 			return;
@@ -643,13 +643,13 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		switch (_1)
 		{
 		case ChatChannelType.Wisper:
-			if (_1.m_playerInfo.UserId != m_playerContext.GamePlayer._0024PeD())
+			if (_1.m_playerInfo.UserId != m_playerContext.GamePlayer._0024ojD())
 			{
-				Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
+				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CHAT_PRIVATE, m_playerContext.GetNewMessagePlayerCount(ChatChannelType.Wisper));
 			}
 			break;
 		case ChatChannelType.Guild:
-			Singleton<RedPointSystem>.Instance._0024npb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024fqd(ChatChannelType.Guild));
+			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_GUILDCHAT_GUILD, m_playerContext.GamePlayer._0024jUd(ChatChannelType.Guild));
 			break;
 		}
 	}
@@ -689,7 +689,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		if (BattleStaticVar.isTeamUpMode || _1 == OwnerControllerId)
 		{
 			m_currentSelectAssist = _1;
-			bool flag = m_currentSelectAssist != 0 && MainBattle._0024QXC(BattleStaticVar.hostTeam._0024QHA(), m_currentSelectAssist, out var _, out var _);
+			bool flag = m_currentSelectAssist != 0 && MainBattle._0024Scd(BattleStaticVar.hostTeam._0024NHA(), m_currentSelectAssist, out var _, out var _);
 			BattleFormationUICtrl.AssistUICtrl.UpdateInfo(m_battleAssistList, m_currentSelectAssist, flag, GetAllFormationCharIds());
 		}
 	}
@@ -706,7 +706,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void EventOnTeamFormationEnd(BattleTeamPlayer _1)
 	{
-		if (_1._0024rHA() != OwnerControllerId)
+		if (_1._0024oHA() != OwnerControllerId)
 		{
 			return;
 		}
@@ -720,8 +720,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		}
 		if (IsDraging)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Formation, _1: false);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.Formation, _1: false);
 			IsDraging = false;
 		}
 	}
@@ -748,14 +748,14 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(true);
 		BattleFormationUICtrl.m_beastSelectDescUI.RefreshUI();
 		BattleFormationUICtrl.m_beastRightUIInFormation.RefreshUI();
-		BattleFormationUICtrl.m_beastRightUIInFormation.ShowBeastScrollView(_1: true, _1: true, _1: false, BattleFormationUICtrl.m_beastSelectDescUI.m_huanShouPrefabInstance._0024YEc());
-		PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = MainBattle._0024ATC(OwnerControllerId);
+		BattleFormationUICtrl.m_beastRightUIInFormation.ShowBeastScrollView(_1: true, _1: true, _1: false, BattleFormationUICtrl.m_beastSelectDescUI.m_huanShouPrefabInstance._0024yhc());
+		PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = MainBattle._0024dyC(OwnerControllerId);
 		if (huanShouItem != null)
 		{
-			PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem2 = m_playerContext.GamePlayer._0024Bwd(huanShouItem.m_prefabIndex);
+			PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem2 = m_playerContext.GamePlayer._0024LAD(huanShouItem.m_prefabIndex);
 			if (huanShouItem2 != null && !huanShouItem.m_huanShouInstanceInfo.Equals(huanShouItem2.m_huanShouInstanceInfo))
 			{
-				MainBattle._0024bTC(OwnerControllerId, huanShouItem2, out var _);
+				MainBattle._0024DyC(OwnerControllerId, huanShouItem2, out var _);
 			}
 		}
 	}
@@ -778,9 +778,9 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void OnBeastScrollItemBtnClick(SBVBeastScrollItemUIInFormation _1)
 	{
-		Debug.Log("OnBeastScrollItemBtnClick index:" + _1.m_huanShouPrefabInstance._0024YEc());
-		int selectBeastScrollItem = _1.m_huanShouPrefabInstance._0024YEc();
-		int num = GameStaticVar.gamePlayer._0024cwd();
+		Debug.Log("OnBeastScrollItemBtnClick index:" + _1.m_huanShouPrefabInstance._0024yhc());
+		int selectBeastScrollItem = _1.m_huanShouPrefabInstance._0024yhc();
+		int num = GameStaticVar.gamePlayer._0024mAD();
 		BattleFormationUICtrl.m_beastRightUIInFormation.SetSelectBeastScrollItem(selectBeastScrollItem);
 		BattleFormationUICtrl.m_beastSelectDescUI.RefreshAndShowUI(_1.m_huanShouPrefabInstance, num);
 	}
@@ -811,13 +811,13 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			GetLayerByName("BattleFormationUI").LayerPrefabRoot.SetActiveSafely(_1: false);
 			BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(false);
-			HuanShouListUITask.StartUITask(m_currIntent, HuanShouListUITask.E_HuanShouType.Battle, null, sBVBeastSelectDescUI.m_huanShouPrefabInstance._0024YEc());
+			HuanShouListUITask.StartUITask(m_currIntent, HuanShouListUITask.E_HuanShouType.Battle, null, sBVBeastSelectDescUI.m_huanShouPrefabInstance._0024yhc());
 		}
 	}
 
 	protected override void ChangeSkillButtonClick(UIControllerBase _1)
 	{
-		if (!m_playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_ChangeSkillInUI, out var _))
+		if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ChangeSkillInUI, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ChangeSkillInUI);
 			return;
@@ -838,8 +838,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			}
 			CharacterShowInfo characterShowInfo = new CharacterShowInfo(selectActorStaticInfo, _1: true);
 			CharacterSelectChgType characterSelectChgType = CharacterSelectChgType.Change;
-			EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
-			if (BattleHelper._0024NUb())
+			EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
+			if (BattleHelper._0024sUb())
 			{
 				characterSelectChgType = CharacterSelectChgType.YunShan;
 			}
@@ -851,7 +851,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			{
 				characterSelectChgType = CharacterSelectChgType.ByYourSelf;
 			}
-			else if (BattleHelper._0024OUb())
+			else if (BattleHelper._0024tUb())
 			{
 				characterSelectChgType = CharacterSelectChgType.SBSectBattle;
 			}
@@ -859,7 +859,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			{
 				characterSelectChgType = CharacterSelectChgType.EquipSeparator;
 			}
-			else if (BattleHelper._0024pUb())
+			else if (BattleHelper._0024TUb())
 			{
 				characterSelectChgType = CharacterSelectChgType.FengShen;
 			}
@@ -908,7 +908,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void OnXunZiBtnClick(UIControllerBase _1)
 	{
-		CrosswordAchievementUITask.StartUITask(MainBattle._0024eYC());
+		CrosswordAchievementUITask.StartUITask(MainBattle._0024gdd());
 	}
 
 	private void OnCouponClick(UIControllerBase _1)
@@ -920,7 +920,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_RelicBattle)
 		{
-			int num = GameStaticVar.gamePlayer._0024wUd();
+			int num = GameStaticVar.gamePlayer._0024gZd();
 			ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(num);
 			RelicBattleMissionUITask.StartTask(null, configDataRelicBattleLevelInfo);
 		}
@@ -936,9 +936,9 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			{
 				return true;
 			}
-			Grid2D grid2D = relicBattleEnv._0024wAd();
+			Grid2D grid2D = relicBattleEnv._0024yfd();
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(grid2D, _1: true);
-			if (actor == null || !relicBattleEnv._0024XAd(actor.CharacterId))
+			if (actor == null || !relicBattleEnv._0024Zfd(actor.CharacterId))
 			{
 				if (_1)
 				{
@@ -960,7 +960,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private bool CheckWuDaoCupCareerActorMax(bool _1)
 	{
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		ConfigDataWuDaoCupLevelInfo configDataWuDaoCupLevelInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupLevelInfo(num);
 		if (configDataWuDaoCupLevelInfo == null)
 		{
@@ -1010,43 +1010,43 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		int count = GetSelfFormationCharIdList().Count;
 		if (count < m_formationActorCountMin)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationActorNumLessMin), m_formationActorCountMin));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationActorNumLessMin), m_formationActorCountMin));
 			return;
 		}
 		if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.BattleAssistNotActive) && !BattleStaticVar.isTeamUpMode)
 		{
 			if (count < m_formationActorCountMax)
 			{
-				list.Add(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationActorNumLessMax));
+				list.Add(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationActorNumLessMax));
 			}
-			if (m_battleAssistList.Count > 0 && m_formationActorCountMax >= 3 && (m_currentSelectAssist == 0 || !MainBattle._0024QXC(BattleStaticVar.hostTeam._0024QHA(), m_currentSelectAssist, out var _, out var _)))
+			if (m_battleAssistList.Count > 0 && m_formationActorCountMax >= 3 && (m_currentSelectAssist == 0 || !MainBattle._0024Scd(BattleStaticVar.hostTeam._0024NHA(), m_currentSelectAssist, out var _, out var _)))
 			{
-				list.Add(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleAssetNotActive));
+				list.Add(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleAssetNotActive));
 			}
-			if (JiuRuFetterFormationUIController.IsShowJiuRuBuffNotActiveTip(MainBattle._0024eYC(), GetSelfFormationCharIdList()))
+			if (JiuRuFetterFormationUIController.IsShowJiuRuBuffNotActiveTip(MainBattle._0024gdd(), GetSelfFormationCharIdList()))
 			{
-				list.Add(ConfigDataUtils._0024KGb(StringTableId.StringTableId_JiuRuTowerGroupBuffTip));
+				list.Add(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerGroupBuffTip));
 			}
 			if (BattleStaticVar.BattleAssistMode == BattleAssistMode.Fabao && BattleFaBaoHelper.IsHaveEmptyFaBaoSlot())
 			{
-				list.Add(ConfigDataUtils._0024KGb(StringTableId.StringTableId_Formation_HaveEmptyFaBaoSlotTip));
+				list.Add(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Formation_HaveEmptyFaBaoSlotTip));
 			}
-			if (BattleHelper._0024yUb(m_formationStaticActors))
+			if (BattleHelper._0024Cvb(m_formationStaticActors))
 			{
 				list.Add(StringTableId.StringTableId_GodDemonBattleConflict.GetString());
 			}
-			if (BattleHelper._0024YUb(m_formationStaticActors))
+			if (BattleHelper._0024dvb(m_formationStaticActors))
 			{
 				list.Add(StringTableId.StringTableId_GodDemonBattleFull.GetString());
 			}
-			if (ReinforceHelper._0024gvb())
+			if (ReinforceHelper._0024Kvb())
 			{
-				List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = MainBattle._0024rPC(OwnerControllerId);
+				List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = MainBattle._0024OuC(OwnerControllerId);
 				if (list2.Count < ConstDefine.ReinforceHeroNum)
 				{
 					foreach (FormationStaticActor actor in m_canFormationActors)
 					{
-						if (actor.m_staticActor._0024ICC().Any() && list2.FindIndex((PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem) => reInforceItem.m_charId == actor.CharacterId) < 0)
+						if (actor.m_staticActor._0024ehC().Any() && list2.FindIndex((PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem) => reInforceItem.m_charId == actor.CharacterId) < 0)
 						{
 							list.Add(StringTableId.StringTableId_ReinforceTips0.GetString());
 							break;
@@ -1072,7 +1072,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			return;
 		}
 		CloseAssistRelatePanel();
-		BattleStaticVar.hostTeam = Singleton<BattleManager>.Instance.curBattle._0024WqC(_1 ? "TestEnemy" : BattleStaticVar.hostUserId);
+		BattleStaticVar.hostTeam = Singleton<BattleManager>.Instance.curBattle._0024zUC(_1 ? "TestEnemy" : BattleStaticVar.hostUserId);
 		InitFormationGridInfos();
 		UpdateFormationInfo();
 		bool flag = m_playerContext.IsFormationConfirm(BattleStaticVar.hostTeamControllerId);
@@ -1090,7 +1090,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			}
 		}
 		UpdateActorInitActionValue();
-		InitFormationActorList(MainBattle._0024eYC().AttackStaticActorPoolId);
+		InitFormationActorList(MainBattle._0024gdd().AttackStaticActorPoolId);
 	}
 
 	protected override void EventOnCharacterSelectSkill_OnSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
@@ -1121,61 +1121,61 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			{
 				if (_1)
 				{
-					staticActor._0024pCC(_1);
+					staticActor._0024KhC(_1);
 				}
 				else
 				{
-					staticActor._0024qCC(_1);
+					staticActor._0024LhC(_1);
 				}
 			}
 			else if (_1)
 			{
-				staticActor._0024SCC(_1);
+				staticActor._0024ohC(_1);
 			}
 			else
 			{
-				staticActor._0024TCC(_1);
+				staticActor._0024phC(_1);
 			}
 		}
 		ChangeSkillButtonClick(null);
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(m_selectActorId);
 		if (actor != null && actor.CharacterId == _1)
 		{
-			if (BattleHelper._0024PUb())
+			if (BattleHelper._0024uUb())
 			{
 				if (_1)
 				{
 					if (_1)
 					{
-						actor.BattleActor._0024pCC(_1);
+						actor.BattleActor._0024KhC(_1);
 					}
 					else
 					{
-						actor.BattleActor._0024qCC(_1);
+						actor.BattleActor._0024LhC(_1);
 					}
 				}
 				else if (_1)
 				{
-					actor.BattleActor._0024SCC(_1);
+					actor.BattleActor._0024ohC(_1);
 				}
 				else
 				{
-					actor.BattleActor._0024TCC(_1);
+					actor.BattleActor._0024phC(_1);
 				}
 			}
 			else
 			{
-				actor._0024wtb(_1, _1, _1);
+				actor._0024ATb(_1, _1, _1);
 			}
-			bool flag = m_enablePreBattleQuickChange && _1 == m_playerContext.GamePlayer._0024PeD();
+			bool flag = m_enablePreBattleQuickChange && _1 == m_playerContext.GamePlayer._0024ojD();
 			bool flag2 = IsFriendAidActor();
-			m_actorInfoCtrl.ShowAndUpdateInfoWithBattleActor(actor, null, flag, flag2, selectActorStaticInfo, BattleHelper._0024QUb());
+			m_actorInfoCtrl.ShowAndUpdateInfoWithBattleActor(actor, null, flag, flag2, selectActorStaticInfo, BattleHelper._0024vUb());
 		}
 		else if (m_selectCharacterId == _1)
 		{
-			bool flag3 = m_enablePreBattleQuickChange && _1 == m_playerContext.GamePlayer._0024PeD();
+			bool flag3 = m_enablePreBattleQuickChange && _1 == m_playerContext.GamePlayer._0024ojD();
 			bool flag4 = IsFriendAidActor();
-			m_actorInfoCtrl.ShowAndUpdateInfo(selectActorStaticInfo, null, flag3, flag4, BattleHelper._0024QUb());
+			m_actorInfoCtrl.ShowAndUpdateInfo(selectActorStaticInfo, null, flag3, flag4, BattleHelper._0024vUb());
 		}
 		else
 		{
@@ -1197,13 +1197,13 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			return;
 		}
 		bool flag = GodDemonUIUtil.IsAttackSlot(configDataCharacterInfo.ActorSign, _1);
-		int num = GetStaticActorFollowId(_1)?._0024FbC() ?? 0;
+		int num = GetStaticActorFollowId(_1)?._0024BFC() ?? 0;
 		StaticActor staticActorFollowId = GetStaticActorFollowId(_1);
-		staticActorFollowId?._0024feC(flag, _1, _1, num);
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(OwnerControllerId, _1, staticActorFollowId?._0024oGD().SourceFrom ?? CharInstanceSourceFrom.SourceFrom_None);
+		staticActorFollowId?._0024AIC(flag, _1, _1, num);
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(OwnerControllerId, _1, staticActorFollowId?._0024MLD().SourceFrom ?? CharInstanceSourceFrom.SourceFrom_None);
 		if (actor != null)
 		{
-			actor.BattleActor._0024feC(flag, _1, _1, num);
+			actor.BattleActor._0024AIC(flag, _1, _1, num);
 			if (!m_godDemonAffectActorIds.Contains(actor.ActorId))
 			{
 				m_godDemonAffectActorIds.Add(actor.ActorId);
@@ -1219,9 +1219,9 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		if (slotCharSlotId > 0)
 		{
 			flag = GodDemonUIUtil.IsAttackSlot(configDataCharacterInfo2.ActorSign, slotCharSlotId);
-			staticActorFollowId2?._0024feC(flag, slotCharSlotId, 0, 0);
+			staticActorFollowId2?._0024AIC(flag, slotCharSlotId, 0, 0);
 		}
-		BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(OwnerControllerId, _1, staticActorFollowId2?._0024oGD().SourceFrom ?? CharInstanceSourceFrom.SourceFrom_None);
+		BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(OwnerControllerId, _1, staticActorFollowId2?._0024MLD().SourceFrom ?? CharInstanceSourceFrom.SourceFrom_None);
 		if (actor2 == null)
 		{
 			return;
@@ -1230,7 +1230,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		if (slotCharSlotId > 0)
 		{
 			flag = GodDemonUIUtil.IsAttackSlot(configDataCharacterInfo2.ActorSign, slotCharSlotId);
-			actor2.BattleActor._0024feC(flag, slotCharSlotId, 0, 0);
+			actor2.BattleActor._0024AIC(flag, slotCharSlotId, 0, 0);
 			if (!m_godDemonAffectActorIds.Contains(actor2.ActorId))
 			{
 				m_godDemonAffectActorIds.Add(actor2.ActorId);
@@ -1244,7 +1244,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		BattleFormationUICtrl.UpdateFormationActorTotalPower(GetCurrentTotalBattlePower());
 		foreach (int godDemonAffectActorId in m_godDemonAffectActorIds)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.UpdateSceneActorBloodState, godDemonAffectActorId);
+			Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodState, godDemonAffectActorId);
 		}
 		m_godDemonAffectActorIds.Clear();
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(m_selectActorId);
@@ -1253,14 +1253,14 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			bool enablePreBattleQuickChange = m_enablePreBattleQuickChange;
 			bool flag = IsFriendAidActor();
 			StaticActor selectActorStaticInfo = GetSelectActorStaticInfo(m_selectActorId, m_selectCharacterId, m_selectCharacterUserId);
-			m_actorInfoCtrl.ShowAndUpdateInfoWithBattleActor(actor, null, enablePreBattleQuickChange, flag, selectActorStaticInfo, BattleHelper._0024QUb());
+			m_actorInfoCtrl.ShowAndUpdateInfoWithBattleActor(actor, null, enablePreBattleQuickChange, flag, selectActorStaticInfo, BattleHelper._0024vUb());
 		}
 		else
 		{
 			StaticActor selectActorStaticInfo2 = GetSelectActorStaticInfo(m_selectActorId, m_selectCharacterId, m_selectCharacterUserId);
 			bool enablePreBattleQuickChange2 = m_enablePreBattleQuickChange;
 			bool flag2 = IsFriendAidActor();
-			m_actorInfoCtrl.ShowAndUpdateInfo(selectActorStaticInfo2, null, enablePreBattleQuickChange2, flag2, BattleHelper._0024QUb());
+			m_actorInfoCtrl.ShowAndUpdateInfo(selectActorStaticInfo2, null, enablePreBattleQuickChange2, flag2, BattleHelper._0024vUb());
 		}
 	}
 
@@ -1274,13 +1274,13 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void UpdateActorCache(int _1)
 	{
-		if (BattleHelper._0024SUb() == EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (BattleHelper._0024xUb() == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024EFd(MainBattle._0024eYC());
-		IStaticActorPool staticActorPool = m_playerContext.GamePlayer._0024OhD(MainBattle._0024eYC().AttackStaticActorPoolId, num);
-		if (!staticActorPool._0024Nld(_1) || !(staticActorPool._0024Mld(_1) is StaticActor staticActor))
+		int num = m_playerContext.GamePlayer._0024hkd(MainBattle._0024gdd());
+		IStaticActorPool staticActorPool = m_playerContext.GamePlayer._0024EMD(MainBattle._0024gdd().AttackStaticActorPoolId, num);
+		if (!staticActorPool._0024QPd(_1) || !(staticActorPool._0024PPd(_1) is StaticActor staticActor))
 		{
 			return;
 		}
@@ -1297,15 +1297,15 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	protected override bool IsSoulStonePackInFormation(SoulPlanInfo _1)
 	{
 		List<int> selfFormationCharIdList = GetSelfFormationCharIdList();
-		EquipSeparatorType equipSeparatorType = BattleHelper._0024SUb();
+		EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
 		long[] soulInstanceIds = _1.m_soulInstanceIds;
 		foreach (long num in soulInstanceIds)
 		{
 			if (equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
-				if (m_playerContext.GamePlayer._0024zCD(num))
+				if (m_playerContext.GamePlayer._0024XHD(num))
 				{
-					int item = m_playerContext.GamePlayer._0024ZCD(num);
+					int item = m_playerContext.GamePlayer._0024yHD(num);
 					if (selfFormationCharIdList.Contains(item))
 					{
 						return true;
@@ -1314,7 +1314,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			}
 			else
 			{
-				int item2 = m_playerContext.GamePlayer._0024Ird(equipSeparatorType, num);
+				int item2 = m_playerContext.GamePlayer._0024MVd(equipSeparatorType, num);
 				if (selfFormationCharIdList.Contains(item2))
 				{
 					return true;
@@ -1330,14 +1330,14 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			return;
 		}
-		if (BattleHelper._0024SUb() != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (BattleHelper._0024xUb() != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			UpdateSelectedEquipSeparatorActorInFormation();
 		}
 		CloseAssistRelatePanel();
 		OnChangeSoulStoneBtnClick();
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(m_selectActorId);
-		SoulPlanInfo soulPlanInfo = m_playerContext.GamePlayer._0024AvD(_1);
+		SoulPlanInfo soulPlanInfo = m_playerContext.GamePlayer._0024sae(_1);
 		long[] array = new long[3]
 		{
 			soulPlanInfo.m_soulInstanceIds[0],
@@ -1350,7 +1350,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			SoulItemInfo[] array2 = new SoulItemInfo[3];
 			for (int i = 0; i < array.Length; i++)
 			{
-				SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024lcD<SoulItemInfo>(array[i]);
+				SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(array[i]);
 				array2[i] = soulItemInfo;
 			}
 			m_playerContext.ManualActionCtxWeaponInlaySoul(BattleStaticVar.hostTeamControllerId, actor.ActorId, array2[0], array2[1], array2[2], out _2);
@@ -1359,14 +1359,14 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 				CommonUtility.ShowErrorCodeStringInfo(_2);
 				return;
 			}
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SuccessfulReplacement));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SuccessfulReplacement));
 			Debug.Log($"OnSelectSoulStonePackConfirm charId:{m_selectCharacterId}, soulStoneId:{array[0]}, soulStoneId:{array[1]}, soulStoneId:{array[2]}");
 		}
 		if (m_selectCharacterId == _1)
 		{
 			StaticActor staticActorFollowId = GetStaticActorFollowId(m_selectCharacterId);
-			m_actorInfoCtrl.ShowAndUpdateInfo(staticActorFollowId, null, m_enablePreBattleQuickChange, _1: false, BattleHelper._0024QUb());
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SuccessfulReplacement));
+			m_actorInfoCtrl.ShowAndUpdateInfo(staticActorFollowId, null, m_enablePreBattleQuickChange, _1: false, BattleHelper._0024vUb());
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SuccessfulReplacement));
 		}
 		else
 		{
@@ -1386,13 +1386,13 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			return;
 		}
-		if (BattleHelper._0024SUb() != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (BattleHelper._0024xUb() != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			UpdateSelectedEquipSeparatorActorInFormation();
 		}
 		CloseAssistRelatePanel();
 		OnChangeAccessoriesBtnClick();
-		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024lcD<InstanceBagItem>(_1);
+		InstanceBagItem instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(_1);
 		m_playerContext.ManualActionCtxFindAndTakeDownJewelry(BattleStaticVar.hostTeamControllerId, _1, instanceBagItem, out var _2);
 		if (_2 != 0)
 		{
@@ -1402,7 +1402,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(m_selectActorId);
 		if (actor != null && actor.CharacterId == _1)
 		{
-			instanceBagItem = m_playerContext.GamePlayer._0024lcD<InstanceBagItem>(_1);
+			instanceBagItem = m_playerContext.GamePlayer._0024JhD<InstanceBagItem>(_1);
 			m_playerContext.ManualActionCtxTakeOnJewelry(BattleStaticVar.hostTeamControllerId, actor.ActorId, _1, instanceBagItem, out _2);
 			if (_2 != 0)
 			{
@@ -1414,8 +1414,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		if (m_selectCharacterId == _1)
 		{
 			StaticActor staticActorFollowId = GetStaticActorFollowId(m_selectCharacterId);
-			m_actorInfoCtrl.ShowAndUpdateInfo(staticActorFollowId, null, m_enablePreBattleQuickChange, _1: false, BattleHelper._0024QUb());
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SuccessfulReplacement));
+			m_actorInfoCtrl.ShowAndUpdateInfo(staticActorFollowId, null, m_enablePreBattleQuickChange, _1: false, BattleHelper._0024vUb());
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SuccessfulReplacement));
 		}
 		else
 		{
@@ -1428,14 +1428,14 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		if (!IsDraging)
 		{
-			BattleHelper._0024SUb();
+			BattleHelper._0024xUb();
 			UpdateBattleCharActorAfterPlanApply(_1);
 			if (m_selectCharacterId == _1)
 			{
 				CloseAssistRelatePanel();
 				OnChangeAccessoriesBtnClick();
 				StaticActor staticActorFollowId = GetStaticActorFollowId(m_selectCharacterId);
-				m_actorInfoCtrl.ShowAndUpdateInfo(staticActorFollowId, null, m_enablePreBattleQuickChange, _1: false, BattleHelper._0024QUb());
+				m_actorInfoCtrl.ShowAndUpdateInfo(staticActorFollowId, null, m_enablePreBattleQuickChange, _1: false, BattleHelper._0024vUb());
 			}
 			else
 			{
@@ -1462,7 +1462,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			for (int i = 0; i < 4; i++)
 			{
 				CharacterEquipType characterEquipType = (CharacterEquipType)i;
-				InstanceBagItem instanceBagItem = staticActorFollowId._0024chd(characterEquipType);
+				InstanceBagItem instanceBagItem = staticActorFollowId._0024ELd(characterEquipType);
 				int _2;
 				if (instanceBagItem != null)
 				{
@@ -1491,7 +1491,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		if (!IsDraging)
 		{
 			BattleFormationUICtrl.AssistDetailUICtrl.ShowOrHideAssistDetailPanel(false, false);
-			if (BattleHelper._0024jUb(_1: false))
+			if (BattleHelper._0024NUb(_1: false))
 			{
 				EmotionUITask.StartEmotionUITaskInBattle(new Vector2(114f, 298f));
 			}
@@ -1523,7 +1523,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			int num2 = m_actorActionOrders.get_Item(num);
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num2);
-			if (actor == null || actor.BattleActor._0024OeC())
+			if (actor == null || actor.BattleActor._0024kIC())
 			{
 				m_actorActionOrders.RemoveAt(num);
 			}
@@ -1546,7 +1546,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			if (GetSelfFormationCharIdList().Count < m_formationActorCountMin)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FormationActorNumLessMin), m_formationActorCountMin));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FormationActorNumLessMin), m_formationActorCountMin));
 				return;
 			}
 			Singleton<BattleManager>.Instance.IsActiveContinuousBattle = !Singleton<BattleManager>.Instance.IsActiveContinuousBattle;
@@ -1566,9 +1566,9 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 				return;
 			}
 			FormationStaticActor formationStaticActorFollowId = GetFormationStaticActorFollowId(m_selectCharacterId, _1);
-			bool flag = m_enablePreBattleQuickChange && _1 == m_playerContext.GamePlayer._0024PeD();
+			bool flag = m_enablePreBattleQuickChange && _1 == m_playerContext.GamePlayer._0024ojD();
 			bool flag2 = IsFriendAidActor();
-			m_actorInfoCtrl.ShowAndUpdateInfo(formationStaticActorFollowId.m_staticActor, Input.mousePosition, flag, flag2, BattleHelper._0024QUb());
+			m_actorInfoCtrl.ShowAndUpdateInfo(formationStaticActorFollowId.m_staticActor, Input.mousePosition, flag, flag2, BattleHelper._0024vUb());
 			CharacterSelectSkill_OnReturn();
 			OnSelectSoulStonePackPanelClose();
 			OnSelectAccessoriesPanelClose();
@@ -1620,11 +1620,11 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(location, _1: true);
 			isValid = true;
-			canFormation = actor?._0024ptb() ?? true;
+			canFormation = actor?._0024Ttb() ?? true;
 		}
-		if ((isValid & canFormation) && ReinforceHelper._0024gvb())
+		if ((isValid & canFormation) && ReinforceHelper._0024Kvb())
 		{
-			List<PlayerTeamBattleFormationInfo.ReInforceItem> list = BattleStaticVar.mainBattle._0024rPC(BattleStaticVar.hostTeam._0024rHA());
+			List<PlayerTeamBattleFormationInfo.ReInforceItem> list = BattleStaticVar.mainBattle._0024OuC(BattleStaticVar.hostTeam._0024oHA());
 			PlayerTeamBattleFormationInfo.ReInforceItem reinforceItem = list.Find((PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem) => reInforceItem.m_charId == m_selectCharacterId);
 			if (reinforceItem != null)
 			{
@@ -1650,7 +1650,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			}
 			else
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CannotExchangeActorPosition));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CannotExchangeActorPosition));
 			}
 		}
 		else
@@ -1682,25 +1682,25 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void ShowClickedFacilities(Grid2D _1)
 	{
-		BattleGrid battleGrid = MainBattle._0024xwA(_1);
+		BattleGrid battleGrid = MainBattle._0024YwA(_1);
 		if (battleGrid == null)
 		{
 			return;
 		}
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		BattleActorFacilitie battleActorFacilitie = battleGrid._0024NH();
+		BattleActorFacilitie battleActorFacilitie = battleGrid._0024oH();
 		if (battleActorFacilitie != null)
 		{
-			BattleSceneFacilitie sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneFacilitie>(battleActorFacilitie._0024EbC());
-			if (sceneActor != null && sceneActor.IsVisible && !battleActorFacilitie._0024dFC())
+			BattleSceneFacilitie sceneActor = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneFacilitie>(battleActorFacilitie._0024AFC());
+			if (sceneActor != null && sceneActor.IsVisible && !battleActorFacilitie._0024ZJC())
 			{
 				list.Add(battleActorFacilitie);
 			}
 		}
-		BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024oH();
+		BattleActorGroundBuf battleActorGroundBuf = battleGrid._0024OH();
 		if (battleActorGroundBuf != null)
 		{
-			BattleSceneGBuf sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneGBuf>(battleActorGroundBuf._0024EbC());
+			BattleSceneGBuf sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor<BattleSceneGBuf>(battleActorGroundBuf._0024AFC());
 			if (sceneActor2 != null && sceneActor2.IsVisible)
 			{
 				list.Add(battleActorGroundBuf);
@@ -1714,7 +1714,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			BattleFormationUICtrl.FacilityUIController.ShowFacilityInfo(list);
 		}
-		if (battleActorFacilitie != null && battleActorFacilitie._0024dFC())
+		if (battleActorFacilitie != null && battleActorFacilitie._0024ZJC())
 		{
 			m_organDecsUIController.ShowAndUpdateUIByActor(battleActorFacilitie, Input.mousePosition);
 		}
@@ -1739,15 +1739,15 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		}
 		else
 		{
-			m_selectCharacterUserId = m_playerContext.GamePlayer._0024PeD();
+			m_selectCharacterUserId = m_playerContext.GamePlayer._0024ojD();
 		}
 		ShowActorInfoUI(actor, _1);
-		if (actor.ActorId != m_selectActorId || Grid2D._0024afb(m_sourceLocation, _1))
+		if (actor.ActorId != m_selectActorId || Grid2D._0024Bfb(m_sourceLocation, _1))
 		{
-			List<BattleGridInfo4Move> list = actor._0024NTb();
-			List<BattleGridInfo4Select> list2 = actor._0024qTb();
+			List<BattleGridInfo4Move> list = actor._0024sTb();
+			List<BattleGridInfo4Select> list2 = actor._0024UTb();
 			list = AdjustMoveAble(list, actor);
-			Singleton<BattleSceneGridManager>.Instance.ShowInteractionGrid(actor._0024rTb(), list, list2, null);
+			Singleton<BattleSceneGridManager>.Instance.ShowInteractionGrid(actor._0024VTb(), list, list2, null);
 			Singleton<BattleSceneGridManager>.Instance.ShowOrHideClickGrid(_1: true, _1);
 			int normalSkillId = actor.NormalSkillId;
 			BattlePerformUITask.Instance.ShowOrHideActorSignState(_1: true, actor, list2, normalSkillId);
@@ -1759,15 +1759,15 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		if (_1 != null && _1.BattleActor != null)
 		{
-			if (_1.BattleActor._0024dFC())
+			if (_1.BattleActor._0024ZJC())
 			{
 				ShowOrganInfoUI(_1.BattleActor);
 				return;
 			}
-			bool flag = m_enablePreBattleQuickChange && m_selectCharacterUserId == m_playerContext.GamePlayer._0024PeD();
+			bool flag = m_enablePreBattleQuickChange && m_selectCharacterUserId == m_playerContext.GamePlayer._0024ojD();
 			bool flag2 = IsFriendAidActor();
 			StaticActor selectActorStaticInfo = GetSelectActorStaticInfo(m_selectActorId, m_selectCharacterId, m_selectCharacterUserId);
-			m_actorInfoCtrl.ShowAndUpdateInfoWithBattleActor(_1, _1, flag, flag2, selectActorStaticInfo, BattleHelper._0024QUb());
+			m_actorInfoCtrl.ShowAndUpdateInfoWithBattleActor(_1, _1, flag, flag2, selectActorStaticInfo, BattleHelper._0024vUb());
 		}
 	}
 
@@ -1821,7 +1821,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			}
 			else
 			{
-				text = m_playerContext.GamePlayer._0024PeD();
+				text = m_playerContext.GamePlayer._0024ojD();
 				staticActor = GetSelectActorStaticInfo(m_selectActorId, m_selectCharacterId, text);
 			}
 			if (ControllerUtility.HasControllerPermission(actor) || TeamUtility.IsHostTeamActorId(actor.ActorId))
@@ -1829,7 +1829,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 				Singleton<BattleSceneGridManager>.Instance.HideInteractionGrid();
 				BattlePerformUITask.Instance.ShowOrHideActorSignState(false);
 				BattleFormationUICtrl.SetDragImagePos(_1);
-				if (actor._0024Otb())
+				if (actor._0024ttb())
 				{
 					BattleSceneActorManager.Instance.RemoveSceneActor(actor.ActorId);
 					BattleFormationUICtrl.UpdateDragImageInfo(staticActor, text, num2, num);
@@ -1838,7 +1838,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CannotMoveActorPosition));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CannotMoveActorPosition));
 					m_selectCharacterId = (m_selectActorId = -1);
 				}
 			}
@@ -1859,14 +1859,14 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			MonoSingleton<BattleSceneCameraManager>.Instance.GetPositionByScreenPosition(_1, out var _2);
 			if (CheckIsFormationGrid(_2, out var _3))
 			{
-				if (actor.ActorId == m_selectActorId && Grid2D._0024ZEb(_3, actor.Location))
+				if (actor.ActorId == m_selectActorId && Grid2D._0024bfb(_3, actor.Location))
 				{
 					BattleSceneActorManager.Instance.AddSceneActor(actor);
 				}
 				else
 				{
 					BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(_3, _1: true);
-					if (actor2 == null || actor2._0024Otb())
+					if (actor2 == null || actor2._0024ttb())
 					{
 						if (!MovePlayerActorInFormation(_3))
 						{
@@ -1875,7 +1875,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 					}
 					else
 					{
-						TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_CannotExchangeActorPosition));
+						TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CannotExchangeActorPosition));
 						BattleSceneActorManager.Instance.AddSceneActor(actor);
 					}
 				}
@@ -1892,7 +1892,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CannotRemoveLastFormationActor);
 					BattleSceneActorManager.Instance.AddSceneActor(actor);
 				}
-				else if (BattleHelper._0024JUb())
+				else if (BattleHelper._0024oUb())
 				{
 					TipWindowUITask.ShowTipWindow(8940, TipWindowUITask.TipType.Normal);
 					BattleSceneActorManager.Instance.AddSceneActor(actor);
@@ -1930,7 +1930,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		base.InitFormationActorList(_1);
 		if (BattleStaticVar.battleType == BattleType.BattleType_PeakArenaOldWorld)
 		{
-			ConfigDataPeakArenaOldWorldSeasonInfo configDataPeakArenaOldWorldSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaOldWorldSeasonInfo(GameStaticVar.gamePlayer._0024xuD());
+			ConfigDataPeakArenaOldWorldSeasonInfo configDataPeakArenaOldWorldSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaOldWorldSeasonInfo(GameStaticVar.gamePlayer._0024OZD());
 			if (configDataPeakArenaOldWorldSeasonInfo != null)
 			{
 				HashSet<int> validCharIds = new HashSet<int>(configDataPeakArenaOldWorldSeasonInfo.SupportCharIds);
@@ -1938,7 +1938,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			}
 		}
 		HandlePeakArenaYongBingHero();
-		string userId = m_playerContext.GamePlayer._0024PeD();
+		string userId = m_playerContext.GamePlayer._0024ojD();
 		foreach (FormationStaticActor canFormationActor in m_canFormationActors)
 		{
 			canFormationActor.m_userId = userId;
@@ -1950,7 +1950,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		if (Singleton<BattleManager>.Instance.IsActiveContinuousBattle)
 		{
 			m_oneSecond = 0f;
-			m_continueBattleCountDownTime = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_ContinuousBattleCountDownDuration) / 1000;
+			m_continueBattleCountDownTime = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ContinuousBattleCountDownDuration) / 1000;
 			BattleFormationUICtrl.UpdateContinueCountDownText(m_continueBattleCountDownTime);
 			m_continueBattleFormationTimingFlag = true;
 			BattleFormationUICtrl.UpdateContinueBattleState(_1: true);
@@ -2003,7 +2003,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 		case BattleType.BattleType_RiftReview:
 		{
-			int num = GameStaticVar.gamePlayer._0024Gfd(0);
+			int num = GameStaticVar.gamePlayer._0024IJd(0);
 			ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewSectionInfo(num);
 			if (configDataRiftReviewSectionInfo == null)
 			{
@@ -2028,7 +2028,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		case BattleType.BattleType_RelicBattle:
 			if (Singleton<BattleManager>.Instance.mainBattle is IRelicBattleEnv relicBattleEnv)
 			{
-				Grid2D grid2D2 = relicBattleEnv._0024wAd();
+				Grid2D grid2D2 = relicBattleEnv._0024yfd();
 				GameObject asset3 = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupPrefab_Mine_Gold.prefab");
 				Singleton<BattleSceneGridManager>.Instance.RemoveGridSomeEfx(grid2D2, GridEffectType.MineSetup);
 				Singleton<BattleSceneGridManager>.Instance.AddGirdSomeEfx(grid2D2, GridEffectType.DynamicSetUp, 0f, 0, asset3);
@@ -2036,7 +2036,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			break;
 		case BattleType.BattleType_GDTribulation:
 		{
-			if (GameStaticVar.gamePlayer._0024Xsd(m_battleSceneInfo, out var _, out var _2))
+			if (GameStaticVar.gamePlayer._0024Bxd(m_battleSceneInfo, out var _, out var _2))
 			{
 				GameObject asset = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupPrefab_Mine_Gold.prefab");
 				Singleton<BattleSceneGridManager>.Instance.RemoveGridSomeEfx(_2, GridEffectType.MineSetup);
@@ -2050,21 +2050,21 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	protected override void InitFormationGridInfos()
 	{
-		if (BattleHelper._0024iUb())
+		if (BattleHelper._0024MUb())
 		{
-			switch (BattleStaticVar.hostTeam._0024QHA())
+			switch (BattleStaticVar.hostTeam._0024NHA())
 			{
 			case BattleCamp.Attack:
-				m_setupGrids = MainBattle._0024etC();
+				m_setupGrids = MainBattle._0024GXC();
 				m_formationActorCountMin = m_battleSceneInfo.AttackTeamFormationMin;
-				m_formationActorCountMax = MainBattle._0024WtC();
-				m_enemySetupGrids = MainBattle._0024EtC();
+				m_formationActorCountMax = MainBattle._0024zXC();
+				m_enemySetupGrids = MainBattle._0024hXC();
 				break;
 			case BattleCamp.Defend:
-				m_setupGrids = MainBattle._0024EtC();
+				m_setupGrids = MainBattle._0024hXC();
 				m_formationActorCountMin = m_battleSceneInfo.DefendTeamFormationMin;
-				m_formationActorCountMax = MainBattle._0024xtC();
-				m_enemySetupGrids = MainBattle._0024etC();
+				m_formationActorCountMax = MainBattle._0024ZXC();
+				m_enemySetupGrids = MainBattle._0024GXC();
 				break;
 			default:
 				Debug.LogError("自己的战斗阵营不合法");
@@ -2074,9 +2074,9 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		else
 		{
 			ControllerId ownerControllerId = OwnerControllerId;
-			m_setupGrids = MainBattle._0024ftC(ownerControllerId);
+			m_setupGrids = MainBattle._0024HXC(ownerControllerId);
 			m_formationActorCountMin = m_battleSceneInfo.AttackTeamFormationMin;
-			m_formationActorCountMax = (BattleStaticVar.isTeamUpMode ? m_setupGrids.Count : MainBattle._0024WtC());
+			m_formationActorCountMax = (BattleStaticVar.isTeamUpMode ? m_setupGrids.Count : MainBattle._0024zXC());
 		}
 	}
 
@@ -2084,11 +2084,11 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		UpdateFormationActors();
 		BattleFormationUICtrl.UpdateFormationActorTotalPower(GetCurrentTotalBattlePower());
-		BattleFormationUICtrl.UpdateFormationWinCondition(MainBattle._0024SyC()._0024NVC());
+		BattleFormationUICtrl.UpdateFormationWinCondition(MainBattle._0024UCd()._0024Pad());
 		List<int> selfFormationCharIdList = GetSelfFormationCharIdList();
 		BattleFormationUICtrl.UpdateFormationActorCount(selfFormationCharIdList.Count, m_formationActorCountMax);
-		BattleFormationUICtrl.UpdateJiuRuFetterInfo(MainBattle._0024eYC(), selfFormationCharIdList);
-		if (!BattleHelper._0024JUb())
+		BattleFormationUICtrl.UpdateJiuRuFetterInfo(MainBattle._0024gdd(), selfFormationCharIdList);
+		if (!BattleHelper._0024oUb())
 		{
 			GetFormationStaticActors();
 			BattleFormationUICtrl.UpdateContentInfo(m_canFormationActors, m_formationStaticActors);
@@ -2161,7 +2161,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		}
 		foreach (BattleActorInfo item in m_allFormationActorDic.get_Item(_1))
 		{
-			if ((item.BattleActor == null || !item.BattleActor._0024OeC()) && CheckIsOnFormationGrid(_1, item))
+			if ((item.BattleActor == null || !item.BattleActor._0024kIC()) && CheckIsOnFormationGrid(_1, item))
 			{
 				_1.Add(item.CharacterId);
 			}
@@ -2182,7 +2182,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			foreach (BattleActorInfo item2 in m_allFormationActorDic.get_Item(OwnerControllerId))
 			{
-				if ((item2.BattleActor != null && item2.BattleActor._0024OeC()) || !CheckIsOnFormationGrid(OwnerControllerId, item2))
+				if ((item2.BattleActor != null && item2.BattleActor._0024kIC()) || !CheckIsOnFormationGrid(OwnerControllerId, item2))
 				{
 					continue;
 				}
@@ -2243,7 +2243,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		}
 		foreach (BattleActorInfo item in m_allFormationActorDic.get_Item(_1))
 		{
-			if ((item.BattleActor == null || !item.BattleActor._0024OeC()) && CheckIsOnFormationGrid(_1, item))
+			if ((item.BattleActor == null || !item.BattleActor._0024kIC()) && CheckIsOnFormationGrid(_1, item))
 			{
 				_1.Add(item.ActorId);
 			}
@@ -2265,7 +2265,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		}
 		if (!m_formationGridDic.TryGetValue(_1, out var value))
 		{
-			value = MainBattle._0024ftC(_1);
+			value = MainBattle._0024HXC(_1);
 			m_formationGridDic.Add(_1, value);
 		}
 		if (value == null)
@@ -2398,7 +2398,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			{
 				if (BattleStaticVar.battleType == BattleType.BattleType_GMTest)
 				{
-					string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleFormationSuccessful);
+					string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleFormationSuccessful);
 					TipWindowUITask.ShowTipWindow(OwnerControllerId.ToString() + text);
 				}
 				BattleFormationUICtrl.UpdateFormationUIState(true, false);
@@ -2413,12 +2413,12 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void RecordChallengeNewHardFormation()
 	{
-		if (BattleStaticVar.battleType != BattleType.BattleType_AbysslChallengeNewHard || BattleHelper._0024vUb())
+		if (BattleStaticVar.battleType != BattleType.BattleType_AbysslChallengeNewHard || BattleHelper._0024ZUb())
 		{
 			return;
 		}
 		LocalUserConfigData data = LocalUserConfig.Instance.Data;
-		List<BattleActorBase> list = BattleStaticVar.mainBattle._0024IqC(OwnerControllerId)._0024MHA();
+		List<BattleActorBase> list = BattleStaticVar.mainBattle._0024lUC(OwnerControllerId)._0024JHA();
 		if (!data.ChallengeNewHardFormationRecord.TryGetValue(BattleStaticVar.battleSceneId, out var value))
 		{
 			value = new List<ChallengeNewHardFormationRecord>(list.Count);
@@ -2426,12 +2426,12 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		value.Clear();
 		foreach (BattleActorBase item2 in list)
 		{
-			if (!item2._0024rbC() && item2._0024ebC() == BattleActorType.Player && item2 is BattleActorChar battleActorChar)
+			if (!item2._0024nFC() && item2._0024aFC() == BattleActorType.Player && item2 is BattleActorChar battleActorChar)
 			{
 				ChallengeNewHardFormationRecord item = new ChallengeNewHardFormationRecord
 				{
-					characterId = battleActorChar._0024QeC(),
-					pos = battleActorChar._0024WbC()._0024dH()
+					characterId = battleActorChar._0024MIC(),
+					pos = battleActorChar._0024SFC()._0024DH()
 				};
 				value.Add(item);
 			}
@@ -2474,7 +2474,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			foreach (int selfFormationActorId in GetSelfFormationActorIdList())
 			{
 				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(selfFormationActorId);
-				if (actor != null && actor._0024ptb() && actor.CharacterId == num)
+				if (actor != null && actor._0024Ttb() && actor.CharacterId == num)
 				{
 					num2 = actor.ActorId;
 					break;
@@ -2511,7 +2511,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			m_friendAidActorFormationFlag = true;
 		}
-		CharInstanceInfo charInstanceInfo = staticActor._0024oGD();
+		CharInstanceInfo charInstanceInfo = staticActor._0024MLD();
 		if (!m_playerContext.SetPlayerActorInFormation(OwnerControllerId, charInstanceInfo, _1, out var _2))
 		{
 			if (m_friendAidActorFormationDragFlag)
@@ -2556,8 +2556,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		List<BattleGridInfo4Move> list = new List<BattleGridInfo4Move>();
 		for (int i = 0; i < _1.Count; i++)
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1.get_Item(i).m_battleGrid._0024dH(), _1: true);
-			if (_1._0024otb(_1.get_Item(i).m_battleGrid) && (actor == null || _1._0024Ntb(actor)))
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1.get_Item(i).m_battleGrid._0024DH(), _1: true);
+			if (_1._0024Stb(_1.get_Item(i).m_battleGrid) && (actor == null || _1._0024stb(actor)))
 			{
 				list.Add(new BattleGridInfo4Move
 				{
@@ -2580,11 +2580,11 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	protected int GetCurrentTotalBattlePower()
 	{
 		int num = 0;
-		foreach (BattleActorChar item in MainBattle._0024MqC(BattleStaticVar.hostTeam._0024kHA()))
+		foreach (BattleActorChar item in MainBattle._0024pUC(BattleStaticVar.hostTeam._0024hHA()))
 		{
 			if (item != null)
 			{
-				num += item._0024GfC();
+				num += item._0024dJC();
 			}
 		}
 		return num;
@@ -2601,9 +2601,9 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		if (m_currentSelectAssist != 0)
 		{
 			ConfigDataBattleAssistInfo assistConfig = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(m_currentSelectAssist);
-			if (!GetFormationStaticActors().Exists((FormationStaticActor formationStaticActor) => formationStaticActor.m_staticActor._0024QeC() == assistConfig.EyeCharacter))
+			if (!GetFormationStaticActors().Exists((FormationStaticActor formationStaticActor) => formationStaticActor.m_staticActor._0024MIC() == assistConfig.EyeCharacter))
 			{
-				BattleStaticVar.mainBattle._0024qXC(BattleCamp.Attack, m_currentSelectAssist);
+				BattleStaticVar.mainBattle._0024scd(BattleCamp.Attack, m_currentSelectAssist);
 				m_currentSelectAssist = 0;
 			}
 		}
@@ -2614,7 +2614,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			{
 				int num2 = m_battleAssistList.get_Item(num);
 				ConfigDataBattleAssistInfo assistConfig2 = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2);
-				if (formationStaticActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.m_staticActor._0024QeC() == assistConfig2.EyeCharacter))
+				if (formationStaticActors.Exists((FormationStaticActor formationStaticActor) => formationStaticActor.m_staticActor._0024MIC() == assistConfig2.EyeCharacter))
 				{
 					m_currentSelectAssist = num2;
 					break;
@@ -2645,7 +2645,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(item);
 			if (actor != null)
 			{
-				List<int> list = actor.BattleActor._0024ZfC();
+				List<int> list = actor.BattleActor._0024wJC();
 				if (list != null && list.Count > 0 && !m_battleAssistList.Contains(list.get_Item(0)))
 				{
 					m_battleAssistList.Add(list.get_Item(0));
@@ -2663,7 +2663,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			m_currentSelectAssist = m_battleAssistList.get_Item(0);
 			foreach (int battleAssist in m_battleAssistList)
 			{
-				if (MainBattle._0024QXC(BattleStaticVar.hostTeam._0024QHA(), battleAssist, out , out var _))
+				if (MainBattle._0024Scd(BattleStaticVar.hostTeam._0024NHA(), battleAssist, out , out var _))
 				{
 					m_currentSelectAssist = battleAssist;
 					break;
@@ -2713,7 +2713,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		}
 		foreach (BattleActorInfo item2 in m_allFormationActorDic.get_Item(OwnerControllerId))
 		{
-			if (!item2.BattleActor._0024OeC() && !m_actorActionOrders.Contains(item2.ActorId))
+			if (!item2.BattleActor._0024kIC() && !m_actorActionOrders.Contains(item2.ActorId))
 			{
 				m_actorActionOrders.Add(item2.ActorId);
 			}
@@ -2729,7 +2729,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			{
 				m_tempDic.set_Item(m_actorActionOrders.get_Item(i), m_actorActionOrders.Count - i);
 			}
-			if (!MainBattle._0024ZSC(OwnerControllerId, m_tempDic, out var ))
+			if (!MainBattle._0024cXC(OwnerControllerId, m_tempDic, out var ))
 			{
 				TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
 			}
@@ -2738,12 +2738,12 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void UpdatePVPOnlineBattleRemainTimeInfo()
 	{
-		if (BattleStaticVar.isTeamUpMode || BattleHelper._0024iUb())
+		if (BattleStaticVar.isTeamUpMode || BattleHelper._0024MUb())
 		{
 			m_onlineFormationTimingFlag = true;
 			BattleBase mainBattle = BattleStaticVar.mainBattle;
-			TimeSpan timeSpan = ((mainBattle == null) ? (m_playerContext.GetCurrServerTime() - new DateTime(GameStaticVar.playerContext.GameSessionStartTime)) : (m_playerContext.GetCurrServerTime() - new DateTime(mainBattle._0024rZC())));
-			m_formationTime = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PlayerControllerFormationTimeOut) - (int)timeSpan.TotalSeconds;
+			TimeSpan timeSpan = ((mainBattle == null) ? (m_playerContext.GetCurrServerTime() - new DateTime(GameStaticVar.playerContext.GameSessionStartTime)) : (m_playerContext.GetCurrServerTime() - new DateTime(mainBattle._0024ted())));
+			m_formationTime = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerControllerFormationTimeOut) - (int)timeSpan.TotalSeconds;
 			BattleFormationUICtrl.ShowOrHideFormationRemainTime(_1: true);
 			BattleFormationUICtrl.UpdateFormationRemainTime(m_formationTime);
 		}
@@ -2780,7 +2780,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			return;
 		}
 		m_oneSecond--;
-		int num = BattleHelper._0024MUb();
+		int num = BattleHelper._0024rUb();
 		if (num > 0)
 		{
 			BattleFormationUICtrl.UpdateFormationRemainTime(num);
@@ -2790,7 +2790,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		m_guildAttackTimingFlag = false;
 		if (Singleton<BattleManager>.HasInstance)
 		{
-			m_playerContext.GiveUp(BattleStaticVar.hostTeam._0024rHA(), out var _);
+			m_playerContext.GiveUp(BattleStaticVar.hostTeam._0024oHA(), out var _);
 		}
 	}
 
@@ -2820,7 +2820,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		IStaticActor staticActor = null;
 		if (IsMercenary(_1, _1, _1))
 		{
-			staticActor = ((Singleton<BattleManager>.Instance.curBattle == null || !Singleton<BattleManager>.Instance.curBattle._0024VXA()) ? GetYongBingFormationStaticActorFollowId(_1, _1).m_staticActor : m_playerContext.GamePlayer._0024hUD(_1));
+			staticActor = ((Singleton<BattleManager>.Instance.curBattle == null || !Singleton<BattleManager>.Instance.curBattle._0024xXA()) ? GetYongBingFormationStaticActorFollowId(_1, _1).m_staticActor : m_playerContext.GamePlayer._0024YZD(_1));
 		}
 		else
 		{
@@ -2853,12 +2853,12 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
 		if (actor != null)
 		{
-			result = actor._0024Utb();
+			result = actor._0024ztb();
 		}
 		else if (_1 != 0 && !string.IsNullOrEmpty(_1))
 		{
 			FormationStaticActor formationStaticActorFollowId = GetFormationStaticActorFollowId(_1, _1);
-			result = formationStaticActorFollowId != null && formationStaticActorFollowId.m_staticActor._0024PGD() == StaticActorSourceFromType.PeakArenaPublicBox;
+			result = formationStaticActorFollowId != null && formationStaticActorFollowId.m_staticActor._0024oLD() == StaticActorSourceFromType.PeakArenaPublicBox;
 		}
 		return result;
 	}
@@ -2870,7 +2870,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			m_guildAttackTimingFlag = false;
 			return;
 		}
-		GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = m_playerContext.GamePlayer._0024BVD();
+		GuildBattleAttackBattleInfo guildBattleAttackBattleInfo = m_playerContext.GamePlayer._0024tAe();
 		if (guildBattleAttackBattleInfo == null || guildBattleAttackBattleInfo.FormationInfo == null || guildBattleAttackBattleInfo.FormationInfo.ActorDetailInfos == null)
 		{
 			return;
@@ -2881,7 +2881,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			list.Add(actorDetailInfo.m_charIntanceInfo.m_charId);
 		}
 		BattleFormationUICtrl.UpdateGuildFetterInfo(list);
-		BattleFormationUICtrl.UpdateFormationRemainTime(BattleHelper._0024MUb());
+		BattleFormationUICtrl.UpdateFormationRemainTime(BattleHelper._0024rUb());
 		BattleFormationUICtrl.ShowOrHideFormationRemainTime(_1: true);
 		m_oneSecond = 0f;
 		m_guildAttackTimingFlag = true;
@@ -2890,11 +2890,11 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	private void UpdateLingHangSkillInfo()
 	{
 		int num = 0;
-		if (BattleHelper._0024PUb())
+		if (BattleHelper._0024uUb())
 		{
 			foreach (FormationStaticActor formationStaticActor in m_formationStaticActors)
 			{
-				if (GameStaticVar.gamePlayer._0024ysd(formationStaticActor.CharacterId))
+				if (GameStaticVar.gamePlayer._0024cxd(formationStaticActor.CharacterId))
 				{
 					num = formationStaticActor.CharacterId;
 					break;
@@ -2938,13 +2938,13 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			if (item.charId == characterId)
 			{
-				if (item.from == StaticActorSourceFromType.PeakArenaPublicBox || _1.m_staticActor._0024PGD() == StaticActorSourceFromType.PeakArenaPublicBox)
+				if (item.from == StaticActorSourceFromType.PeakArenaPublicBox || _1.m_staticActor._0024oLD() == StaticActorSourceFromType.PeakArenaPublicBox)
 				{
-					return item.from == _1.m_staticActor._0024PGD();
+					return item.from == _1.m_staticActor._0024oLD();
 				}
-				if (item.from == StaticActorSourceFromType.BotGameAid || _1.m_staticActor._0024PGD() == StaticActorSourceFromType.BotGameAid)
+				if (item.from == StaticActorSourceFromType.BotGameAid || _1.m_staticActor._0024oLD() == StaticActorSourceFromType.BotGameAid)
 				{
-					return item.from == _1.m_staticActor._0024PGD();
+					return item.from == _1.m_staticActor._0024oLD();
 				}
 				return true;
 			}
@@ -3007,23 +3007,23 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		_1 = new List<PlayerTeamBattleFormationInfo.Item>();
 		_1 = new List<PlayerTeamBattleFormationInfo.FaBaoItem>();
-		BattleTeamPlayer battleTeamPlayer = MainBattle._0024WqC(BattleStaticVar.hostUserId);
+		BattleTeamPlayer battleTeamPlayer = MainBattle._0024zUC(BattleStaticVar.hostUserId);
 		if (battleTeamPlayer != null)
 		{
-			foreach (BattleActorBase item3 in battleTeamPlayer._0024MHA(_1: true))
+			foreach (BattleActorBase item3 in battleTeamPlayer._0024JHA(_1: true))
 			{
-				if (!(item3 is BattleActorChar battleActorChar) || battleActorChar._0024DbC() != BattleActorSourceType.Formation)
+				if (!(item3 is BattleActorChar battleActorChar) || battleActorChar._0024ZfC() != BattleActorSourceType.Formation)
 				{
 					continue;
 				}
-				if (battleActorChar._0024OeC())
+				if (battleActorChar._0024kIC())
 				{
 					if (battleActorChar is BattleActorFaBao battleActorFaBao)
 					{
-						int slotId = battleTeamPlayer._0024tiA(battleActorFaBao._0024Hj());
+						int slotId = battleTeamPlayer._0024PiA(battleActorFaBao._0024Hj());
 						PlayerTeamBattleFormationInfo.FaBaoItem item = new PlayerTeamBattleFormationInfo.FaBaoItem
 						{
-							m_actorId = battleActorChar._0024EbC(),
+							m_actorId = battleActorChar._0024AFC(),
 							m_slotId = slotId,
 							m_faBaoInstanceInfo = battleActorFaBao._0024hj()
 						};
@@ -3033,22 +3033,22 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 				else
 				{
 					PlayerTeamBattleFormationInfo.Item item2 = new PlayerTeamBattleFormationInfo.Item();
-					item2.m_actorId = battleActorChar._0024EbC();
+					item2.m_actorId = battleActorChar._0024AFC();
 					item2.m_charIntanceInfo = battleActorChar._0024mI();
-					item2.m_location = battleActorChar._0024pbC();
+					item2.m_location = battleActorChar._0024lFC();
 					item2.m_actionValue = battleActorChar._0024pI();
 					_1.Add(item2);
 				}
 			}
 		}
-		_1 = MainBattle._0024rPC(OwnerControllerId);
-		_1 = MainBattle._0024ATC(OwnerControllerId);
+		_1 = MainBattle._0024OuC(OwnerControllerId);
+		_1 = MainBattle._0024dyC(OwnerControllerId);
 		if (_1 != null)
 		{
-			PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = m_playerContext.GamePlayer._0024Bwd(_1.m_prefabIndex);
+			PlayerTeamBattleFormationInfo.HuanShouItem huanShouItem = m_playerContext.GamePlayer._0024LAD(_1.m_prefabIndex);
 			if (huanShouItem != null && !_1.m_huanShouInstanceInfo.Equals(huanShouItem.m_huanShouInstanceInfo))
 			{
-				MainBattle._0024bTC(OwnerControllerId, huanShouItem, out var _);
+				MainBattle._0024DyC(OwnerControllerId, huanShouItem, out var _);
 				_1 = huanShouItem;
 			}
 		}
@@ -3058,7 +3058,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		if (!m_forceMercenaryOnlyDisplay)
 		{
-			string key = GameStaticVar.gamePlayer._0024PeD() + "battleFormationYongBing";
+			string key = GameStaticVar.gamePlayer._0024ojD() + "battleFormationYongBing";
 			int num = ((PlayerPrefs.GetInt(key, 1) != 1) ? 1 : 0);
 			PlayerPrefs.SetInt(key, num);
 			PlayerPrefs.Save();
@@ -3093,7 +3093,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			if (canFormationActor?.m_staticActor != null)
 			{
-				StaticActorSourceFromType staticActorSourceFromType = canFormationActor.m_staticActor._0024PGD();
+				StaticActorSourceFromType staticActorSourceFromType = canFormationActor.m_staticActor._0024oLD();
 				if (staticActorSourceFromType == StaticActorSourceFromType.Mercenary || staticActorSourceFromType == StaticActorSourceFromType.PeakArenaPublicBox)
 				{
 					flag = true;
@@ -3150,8 +3150,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		RemoveAidActorFromFormation(BattleStaticVar.BattleAssistMode);
 		InitOrClearFriendAidActors();
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024isd(_1, _1);
-		CharInstanceInfo charInstanceInfo = m_playerContext.GamePlayer._0024Hsd(_1, _1);
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024mWd(_1, _1);
+		CharInstanceInfo charInstanceInfo = m_playerContext.GamePlayer._0024LWd(_1, _1);
 		FormationStaticActor formationStaticActor = Singleton<ClassPoolManager>.Instance.Fetch<FormationStaticActor>();
 		formationStaticActor.m_staticActor = staticActor as StaticActor;
 		formationStaticActor.m_userId = _1;
@@ -3167,7 +3167,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		RemoveAidActorFromFormation(BattleStaticVar.BattleAssistMode);
 		InitOrClearFriendAidActors();
-		List<BotGameAidBattleInfo> list = GameStaticVar.gamePlayer._0024kFd(_1: false);
+		List<BotGameAidBattleInfo> list = GameStaticVar.gamePlayer._0024Mkd(_1: false);
 		for (int i = 0; i < 2; i++)
 		{
 			if (list == null)
@@ -3179,11 +3179,11 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 				break;
 			}
 			BotGameAidBattleInfo botGameAidBattleInfo = list.get_Item(i);
-			IStaticActor staticActor = StaticActor.Builder._0024UnB(botGameAidBattleInfo.CharInfo, null, StaticActorSourceFromType.BotGameAid);
+			IStaticActor staticActor = StaticActor.Builder._0024PoB(botGameAidBattleInfo.CharInfo, null, StaticActorSourceFromType.BotGameAid);
 			CharInstanceInfo charInfo = botGameAidBattleInfo.CharInfo;
 			FormationStaticActor formationStaticActor = Singleton<ClassPoolManager>.Instance.Fetch<FormationStaticActor>();
 			formationStaticActor.m_staticActor = staticActor as StaticActor;
-			formationStaticActor.m_userId = botGameAidBattleInfo._0024zfb();
+			formationStaticActor.m_userId = botGameAidBattleInfo._0024AFb();
 			formationStaticActor.m_skinId = charInfo.m_currentSkin;
 			formationStaticActor.m_star = charInfo.m_star;
 			m_canFormationActors.Insert(0, formationStaticActor);
@@ -3332,7 +3332,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			return;
 		}
-		List<CharInstanceInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024vtC();
+		List<CharInstanceInfo> list = Singleton<BattleManager>.Instance.mainBattle._0024XXC();
 		if (list.IsNullOrEmpty())
 		{
 			return;
@@ -3343,9 +3343,9 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		foreach (CharInstanceInfo item in list)
 		{
 			FormationStaticActor formationStaticActor = Singleton<ClassPoolManager>.Instance.Fetch<FormationStaticActor>();
-			StaticActor staticActor = (formationStaticActor.m_staticActor = GameStaticVar.gamePlayer._0024hUD(item.m_charId) as StaticActor);
-			formationStaticActor.m_star = staticActor._0024FbC();
-			formationStaticActor.m_skinId = staticActor._0024ReC();
+			StaticActor staticActor = (formationStaticActor.m_staticActor = GameStaticVar.gamePlayer._0024YZD(item.m_charId) as StaticActor);
+			formationStaticActor.m_star = staticActor._0024BFC();
+			formationStaticActor.m_skinId = staticActor._0024NIC();
 			m_canFormationActors.Add(formationStaticActor);
 		}
 	}
@@ -3360,7 +3360,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		BattleFormationUICtrl.ShowOrHideYongBingHint(_1: false);
 		if (m_supportYongBingNoBanPick)
 		{
-			int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_PvpYongBingHintMax);
+			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PvpYongBingHintMax);
 			foreach (FormationStaticActor formationStaticActor in m_formationStaticActors)
 			{
 				if (formationStaticActor.m_staticActor != null && formationStaticActor.BattlePower < num)
@@ -3370,15 +3370,15 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 				}
 			}
 		}
-		if (MainBattle._0024Qzc() == BattleType.BattleType_Rift)
+		if (MainBattle._0024MDC() == BattleType.BattleType_Rift)
 		{
-			BattleFormationUICtrl.ShowOrHideYongBingHint(GameStaticVar.gamePlayer._0024VdD() < MainBattle._0024eYC().DefaultNpcLevel);
+			BattleFormationUICtrl.ShowOrHideYongBingHint(GameStaticVar.gamePlayer._0024uiD() < MainBattle._0024gdd().DefaultNpcLevel);
 		}
 	}
 
 	private void OnReinforceBtnClick(UIControllerBase _1)
 	{
-		if (BattleHelper._0024JUb())
+		if (BattleHelper._0024oUb())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips18);
 		}
@@ -3390,7 +3390,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 
 	private void OpenOrCloseReinforceUI(bool _1)
 	{
-		if (!ReinforceHelper._0024gvb() || m_isReinforceFormation == _1)
+		if (!ReinforceHelper._0024Kvb() || m_isReinforceFormation == _1)
 		{
 			return;
 		}
@@ -3399,7 +3399,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			BattleFormationUICtrl.ReinforceFormationUICtrl.ActionOnReinforceFormation = ReinforceFormation;
 			BattleFormationUICtrl.ReinforceFormationUICtrl.ActionOnClose = OpenOrCloseReinforceUI;
 		}
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = MainBattle._0024rPC(OwnerControllerId);
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> list = MainBattle._0024OuC(OwnerControllerId);
 		BattleFormationUICtrl.ReinforceFormationUICtrl.ShowOrHide(_1);
 		m_isReinforceFormation = (BattleFormationUICtrl.m_isReinforceFormation = _1);
 		BattleFormationUICtrl.ShowOrHideReinforceItemGroup(!_1);
@@ -3417,11 +3417,11 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 					m_backupFormationActors = new List<FormationStaticActor>();
 				}
 				m_backupFormationActors.Clear();
-				foreach (IStaticActor item in GameStaticVar.gamePlayer._0024AhD())
+				foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
 				{
 					FormationStaticActor formationStaticActor = Singleton<ClassPoolManager>.Instance.Fetch<FormationStaticActor>();
 					formationStaticActor.m_staticActor = item as StaticActor;
-					formationStaticActor.m_userId = GameStaticVar.gamePlayer._0024PeD();
+					formationStaticActor.m_userId = GameStaticVar.gamePlayer._0024ojD();
 					m_backupFormationActors.Add(formationStaticActor);
 				}
 			}
@@ -3454,12 +3454,12 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 	{
 		if (m_isReinforceFormation)
 		{
-			FormationStaticActor formationStaticActor = m_canFormationActors.Find((FormationStaticActor formationStaticActor2) => formationStaticActor2.m_staticActor._0024QeC() == _1 && formationStaticActor2.SourceFrom == StaticActorSourceFromType.Character);
+			FormationStaticActor formationStaticActor = m_canFormationActors.Find((FormationStaticActor formationStaticActor2) => formationStaticActor2.m_staticActor._0024MIC() == _1 && formationStaticActor2.SourceFrom == StaticActorSourceFromType.Character);
 			if (CanFormationReinforce(formationStaticActor, _1: false))
 			{
-				int num = ReinforceHelper._0024ivb(formationStaticActor.m_staticActor);
-				bool flag = formationStaticActor.m_staticActor._0024ICC().Any();
-				BattleFormationUICtrl.ReinforceFormationUICtrl.ShowSkillDetailInfo(_1, num, formationStaticActor.m_staticActor._0024ReC(), formationStaticActor.m_staticActor._0024FbC(), flag);
+				int num = ReinforceHelper._0024Mvb(formationStaticActor.m_staticActor);
+				bool flag = formationStaticActor.m_staticActor._0024ehC().Any();
+				BattleFormationUICtrl.ReinforceFormationUICtrl.ShowSkillDetailInfo(_1, num, formationStaticActor.m_staticActor._0024NIC(), formationStaticActor.m_staticActor._0024BFC(), flag);
 			}
 		}
 	}
@@ -3471,8 +3471,8 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			FormationStaticActor formationStaticActor = m_canFormationActors.Find((FormationStaticActor formationStaticActor2) => formationStaticActor2.CharacterId == m_selectCharacterId && formationStaticActor2.SourceFrom == StaticActorSourceFromType.Character);
 			if (CanFormationReinforce(formationStaticActor))
 			{
-				int num = ReinforceHelper._0024ivb(formationStaticActor.m_staticActor);
-				BattleFormationUICtrl.ReinforceFormationUICtrl.UpdateDragItemInfo(m_selectCharacterId, num, formationStaticActor.m_staticActor._0024ReC(), formationStaticActor.m_staticActor._0024FbC());
+				int num = ReinforceHelper._0024Mvb(formationStaticActor.m_staticActor);
+				BattleFormationUICtrl.ReinforceFormationUICtrl.UpdateDragItemInfo(m_selectCharacterId, num, formationStaticActor.m_staticActor._0024NIC(), formationStaticActor.m_staticActor._0024BFC());
 				BattleFormationUICtrl.ReinforceFormationUICtrl.OnDragEnd(_1);
 			}
 		}
@@ -3484,12 +3484,12 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 			return false;
 		}
-		if (!_1.m_staticActor._0024hCC())
+		if (!_1.m_staticActor._0024ChC())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips2);
 			return false;
 		}
-		if (_1 && !_1.m_staticActor._0024ICC().Any())
+		if (_1 && !_1.m_staticActor._0024ehC().Any())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips3);
 			return false;
@@ -3506,7 +3506,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 		{
 		case 0:
 		{
-			List<PlayerTeamBattleFormationInfo.ReInforceItem> list = MainBattle._0024rPC(OwnerControllerId);
+			List<PlayerTeamBattleFormationInfo.ReInforceItem> list = MainBattle._0024OuC(OwnerControllerId);
 			if (list.Count >= ConstDefine.ReinforceHeroNum)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips4);
@@ -3524,7 +3524,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			BattleActorInfo battleActorInfo = BattleActorInfoManager.Instance.GetActor(OwnerControllerId, _1.m_charId, CharInstanceSourceFrom.SourceFrom_None);
 			if (battleActorInfo != null)
 			{
-				if (!battleActorInfo._0024ptb())
+				if (!battleActorInfo._0024Ttb())
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips6);
 					return;
@@ -3562,7 +3562,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId2);
 			if (configDataCharacterInfo2.Career != configDataCharacterInfo.Career)
 			{
-				foreach (PlayerTeamBattleFormationInfo.ReInforceItem item2 in MainBattle._0024rPC(OwnerControllerId))
+				foreach (PlayerTeamBattleFormationInfo.ReInforceItem item2 in MainBattle._0024OuC(OwnerControllerId))
 				{
 					if (item2.m_charId != charId && ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item2.m_charId).Career == configDataCharacterInfo2.Career)
 					{
@@ -3593,7 +3593,7 @@ public class BattleFormationUITask(string _1) : FormationUITaskBase(_1)
 			if (m_isReinforceFormation)
 			{
 				BattleFormationUICtrl.UpdateContentInfo(m_canFormationActors, m_formationStaticActors);
-				List<PlayerTeamBattleFormationInfo.ReInforceItem> list = MainBattle._0024rPC(OwnerControllerId);
+				List<PlayerTeamBattleFormationInfo.ReInforceItem> list = MainBattle._0024OuC(OwnerControllerId);
 				BattleFormationUICtrl.ReinforceFormationUICtrl.UpdateView(list);
 				BattleFormationUICtrl.ReinforceFormationUICtrl.FormationChanged(_1);
 			}

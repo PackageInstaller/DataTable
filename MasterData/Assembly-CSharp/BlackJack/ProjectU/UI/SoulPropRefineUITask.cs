@@ -92,13 +92,13 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -134,7 +134,7 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024NOd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -232,8 +232,8 @@ public sealed class SoulPropRefineUITask(string _1) : UITask(typeof(SoulPropRefi
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulPropRefine))
 		{
-			string arg = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(_1).NameStrKey);
-			MessageBox.Show(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SoulPropRefineWarning1), arg), () =>
+			string arg = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(_1).NameStrKey);
+			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropRefineWarning1), arg), () =>
 			{
 				PropSelReq(_1, _1);
 			}, () =>

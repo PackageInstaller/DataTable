@@ -63,12 +63,12 @@ public class BuddhaAffixTipUIController : UIControllerBase
 		BuddhaUnitInfo buddhaInfo = BuddhaUIUtil.GetBuddhaInfo(_1);
 		bool flag = null == _1 || _1.IsAffixUnlockDepend(m_affixId);
 		m_affixCtrl.SetAffixInfoForTipUI(_1, _1, _1);
-		m_affixDescTxt.text = ConfigDataUtils._0024kGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
+		m_affixDescTxt.text = ConfigDataUtils._0024MGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
 		bool flag2 = configDataBuddhaAffixInfo.Price <= 0 || !flag;
 		m_itemCtrl.SetToUIStateExtra(flag2 ? "Level" : "Buy");
 		if (flag2)
 		{
-			string text = ((!flag) ? ConfigDataUtils._0024lGb(8023) : string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BuddhaTips1), configDataBuddhaAffixInfo.UnlockScore));
+			string text = ((!flag) ? ConfigDataUtils._0024NGb(8023) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuddhaTips1), configDataBuddhaAffixInfo.UnlockScore));
 			m_levelTxt.text = text;
 			return;
 		}

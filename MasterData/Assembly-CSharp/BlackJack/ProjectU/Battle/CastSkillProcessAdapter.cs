@@ -103,24 +103,24 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
 		if (skillAdapter == null)
 		{
-			sequenceProcessClip.Add(SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.PositiveSwitch2CombatScene, m_attackProcess.m_owner._0024EbC()));
+			sequenceProcessClip.Add(SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.PositiveSwitch2CombatScene, m_attackProcess.m_owner._0024AFC()));
 			List<int> list = new List<int>();
-			list.AddRange(m_attackProcess._0024kZA());
+			list.AddRange(m_attackProcess._0024LZA());
 			sequenceProcessClip.Add(SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.PassiveSwitch2CombatScene, list));
 		}
 		sequenceProcessClip.Add(AddCombatUIPerformProcessClip());
 		int num = 0;
 		if (m_attackProcess != null)
 		{
-			foreach (int item in m_attackProcess._0024kZA())
+			foreach (int item in m_attackProcess._0024LZA())
 			{
-				if (BattleHelper._0024LUb(item))
+				if (BattleHelper._0024qUb(item))
 				{
 					num++;
 				}
 			}
 		}
-		bool flag = m_attacker != null && !BattleHelper._0024LUb(m_attacker.ActorId);
+		bool flag = m_attacker != null && !BattleHelper._0024qUb(m_attacker.ActorId);
 		if ((!isScenePerformance && !needShowAnimation) || (flag && num == 0))
 		{
 			sequenceProcessClip.Add(GetOtherProcessClip());
@@ -138,7 +138,7 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			int num2 = 0;
 			if (m_attackProcess != null)
 			{
-				num2 = m_attackProcess._0024kZA().First();
+				num2 = m_attackProcess._0024LZA().First();
 			}
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num2);
 			if (sceneActor != null)
@@ -199,7 +199,7 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(originCastSkillId);
 			if (configDataSkillInfo != null && configDataCharacterShowInfo != null)
 			{
-				int num = BattleHelper._0024Uub(configDataCharacterShowInfo, configDataSkillInfo, m_attackProcess.Type);
+				int num = BattleHelper._0024zub(configDataCharacterShowInfo, configDataSkillInfo, m_attackProcess.Type);
 				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num);
 				if (configDataDramaBehavior != null)
 				{
@@ -226,8 +226,8 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 		if (skillAdapter == null)
 		{
 			List<int> list = new List<int>();
-			list.Add(m_attackProcess.m_owner._0024EbC());
-			list.AddRange(m_attackProcess._0024kZA());
+			list.Add(m_attackProcess.m_owner._0024AFC());
+			list.AddRange(m_attackProcess._0024LZA());
 			return SetCombatStateProcessClip.Create(SceneActorMaterialHandle.Switch2CombatState.Switch2BattleScene, list);
 		}
 		return base.GetEndProcessClip();
@@ -261,7 +261,7 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			{
 				continue;
 			}
-			int num = actionProcess.m_owner._0024EbC();
+			int num = actionProcess.m_owner._0024AFC();
 			if (num <= 0)
 			{
 				continue;
@@ -269,7 +269,7 @@ public class CastSkillProcessAdapter : AttackBaseProcessAdapter
 			int num2 = -1;
 			for (int j = 0; j < m_processList.Count && j < i; j++)
 			{
-				if (m_processList.get_Item(j).m_owner != null && m_processList.get_Item(j).m_owner._0024EbC() == num)
+				if (m_processList.get_Item(j).m_owner != null && m_processList.get_Item(j).m_owner._0024AFC() == num)
 				{
 					num2 = j;
 					break;

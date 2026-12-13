@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchievement, IGameEventPipeListener
 {
-	private readonly CharacterAchievementInfo _0024GxA;
+	private readonly CharacterAchievementInfo _0024XYA;
 
 	protected readonly IStaticActorCompAchievement m_owner;
 
@@ -14,390 +14,390 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 
 	protected IGamePlayerActorEnv m_playerEnv;
 
-	private readonly ConfigDataCharacterAchievementInfo _0024hxA;
+	private readonly ConfigDataCharacterAchievementInfo _0024yYA;
 
-	private HashSet<GameEventIdDefine> _0024HxA = new HashSet<GameEventIdDefine>();
+	private HashSet<GameEventIdDefine> _0024YYA = new HashSet<GameEventIdDefine>();
 
 	public LBStaticActorProcessingAchievement(CharacterAchievementInfo _1, IStaticActorCompAchievement _1, IStaticActorEnv _1, IGamePlayerActorEnv _1)
 	{
-		_0024GxA = _1;
-		_0024hxA = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1.AchievementId);
+		_0024XYA = _1;
+		_0024yYA = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1.AchievementId);
 		m_actorEnv = _1;
 		m_playerEnv = _1;
 		m_owner = _1;
 	}
 
-	public virtual bool _0024Egd()
+	public virtual bool _0024hKd()
 	{
-		_0024DQb();
+		_0024hQb();
 		return true;
 	}
 
-	private EventCategory _0024fgd()
+	private EventCategory _0024HKd()
 	{
-		switch (_0024hxA.CompleteType)
+		switch (_0024yYA.CompleteType)
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Fight:
-			_0024dQb(GameEventIdDefine.CharacterBattlePowerUp);
+			_0024GQb(GameEventIdDefine.CharacterBattlePowerUp);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Level:
-			_0024dQb(GameEventIdDefine.CharacterLevelUp);
+			_0024GQb(GameEventIdDefine.CharacterLevelUp);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_InnerPower:
-			_0024dQb(GameEventIdDefine.CharacterInnerPowerGradeUp);
+			_0024GQb(GameEventIdDefine.CharacterInnerPowerGradeUp);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WeaponEnhance:
-			_0024dQb(GameEventIdDefine.CharacterWeaponLevelUp);
+			_0024GQb(GameEventIdDefine.CharacterWeaponLevelUp);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WeaponGrade:
-			_0024dQb(GameEventIdDefine.CharacterWeaponGradeUp);
+			_0024GQb(GameEventIdDefine.CharacterWeaponGradeUp);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_EquipEnhance:
-			_0024dQb(GameEventIdDefine.CharacterEquipEnhance);
+			_0024GQb(GameEventIdDefine.CharacterEquipEnhance);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Star:
-			_0024dQb(GameEventIdDefine.CharacterStarUp);
+			_0024GQb(GameEventIdDefine.CharacterStarUp);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Enchantment:
-			_0024dQb(GameEventIdDefine.CharacterEquipEnchantment);
+			_0024GQb(GameEventIdDefine.CharacterEquipEnchantment);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DelegateMission:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DelegateMissionWithCharId:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateGruop:
-			_0024dQb(GameEventIdDefine.DelegateMissionCompleted);
+			_0024GQb(GameEventIdDefine.DelegateMissionCompleted);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateMission:
-			_0024dQb(GameEventIdDefine.AccCharacterDelegateMission);
+			_0024GQb(GameEventIdDefine.AccCharacterDelegateMission);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WayPointEvent:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WayPointEventWithCharId:
-			_0024dQb(GameEventIdDefine.CompleteWayPointEvent);
+			_0024GQb(GameEventIdDefine.CompleteWayPointEvent);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Rift:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_RiftWithCharId:
-			_0024dQb(GameEventIdDefine.RiftSectionPass);
+			_0024GQb(GameEventIdDefine.RiftSectionPass);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccRiftWin:
-			_0024dQb(GameEventIdDefine.AccCharacterRiftWin);
+			_0024GQb(GameEventIdDefine.AccCharacterRiftWin);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccMysteryWin:
-			_0024dQb(GameEventIdDefine.AccCharacterSecretsWin);
+			_0024GQb(GameEventIdDefine.AccCharacterSecretsWin);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccArenaWin:
-			_0024dQb(GameEventIdDefine.AccCharacterArenaWin);
+			_0024GQb(GameEventIdDefine.AccCharacterArenaWin);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccWayPointEventFortuitous:
-			_0024dQb(GameEventIdDefine.AccCharacterWayPointEvent);
+			_0024GQb(GameEventIdDefine.AccCharacterWayPointEvent);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Secrets:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccSecretsGroup:
-			_0024dQb(GameEventIdDefine.SecretsVictory);
+			_0024GQb(GameEventIdDefine.SecretsVictory);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccBattleWinWithCharId:
-			_0024dQb(GameEventIdDefine.AccCharacterAssociationBattleWin);
+			_0024GQb(GameEventIdDefine.AccCharacterAssociationBattleWin);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_GetSkill:
-			_0024dQb(GameEventIdDefine.CharacterLearnSkill);
+			_0024GQb(GameEventIdDefine.CharacterLearnSkill);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccGuard:
-			_0024dQb(GameEventIdDefine.AccCharacterGuard);
+			_0024GQb(GameEventIdDefine.AccCharacterGuard);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDoubleAttack:
-			_0024dQb(GameEventIdDefine.AccCharacterDoubleAttack);
+			_0024GQb(GameEventIdDefine.AccCharacterDoubleAttack);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccChasingStrike:
-			_0024dQb(GameEventIdDefine.AccCharacterChasingStrike);
+			_0024GQb(GameEventIdDefine.AccCharacterChasingStrike);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccFirstAttack:
-			_0024dQb(GameEventIdDefine.AccCharacterAttackFast);
+			_0024GQb(GameEventIdDefine.AccCharacterAttackFast);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDodge:
-			_0024dQb(GameEventIdDefine.AccCharacterDodge);
+			_0024GQb(GameEventIdDefine.AccCharacterDodge);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccCritical:
-			_0024dQb(GameEventIdDefine.AccCharacterCritical);
+			_0024GQb(GameEventIdDefine.AccCharacterCritical);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccCooperateAttack:
-			_0024dQb(GameEventIdDefine.AccCharacterCooperateAttack);
+			_0024GQb(GameEventIdDefine.AccCharacterCooperateAttack);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDamage:
-			_0024dQb(GameEventIdDefine.AccCharacterDamage);
+			_0024GQb(GameEventIdDefine.AccCharacterDamage);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccBeDamaged:
-			_0024dQb(GameEventIdDefine.AccCharacterBeDamaged);
+			_0024GQb(GameEventIdDefine.AccCharacterBeDamaged);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccHeal:
-			_0024dQb(GameEventIdDefine.AccCharacterHeal);
+			_0024GQb(GameEventIdDefine.AccCharacterHeal);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccUseSkill:
-			_0024dQb(GameEventIdDefine.AccCharacterUseSkill);
+			_0024GQb(GameEventIdDefine.AccCharacterUseSkill);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccTreasureBoxes:
-			_0024dQb(GameEventIdDefine.AccCharacterTreasureBoxes);
+			_0024GQb(GameEventIdDefine.AccCharacterTreasureBoxes);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponDialogComplete:
-			_0024dQb(GameEventIdDefine.DivineWeaponAchievementDialogComplete);
+			_0024GQb(GameEventIdDefine.DivineWeaponAchievementDialogComplete);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponBattlerComplete:
-			_0024dQb(GameEventIdDefine.DivineWeaponAchievementBattleFinished);
+			_0024GQb(GameEventIdDefine.DivineWeaponAchievementBattleFinished);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementComplete:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementAnyComplete:
-			_0024dQb(GameEventIdDefine.CharacterAchievementReached);
+			_0024GQb(GameEventIdDefine.CharacterAchievementReached);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_HaveItem:
-			_0024dQb(GameEventIdDefine.AddItem);
+			_0024GQb(GameEventIdDefine.AddItem);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_HomePlant:
-			_0024dQb(GameEventIdDefine.HomePlantComplete);
+			_0024GQb(GameEventIdDefine.HomePlantComplete);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_HomeCooking:
-			_0024dQb(GameEventIdDefine.HomeCookingComplete);
+			_0024GQb(GameEventIdDefine.HomeCookingComplete);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_HomeTravel:
-			_0024dQb(GameEventIdDefine.HomeTravelStart);
+			_0024GQb(GameEventIdDefine.HomeTravelStart);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_GiveGift:
-			_0024dQb(GameEventIdDefine.GiveGift);
+			_0024GQb(GameEventIdDefine.GiveGift);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_RecoverItem:
-			_0024dQb(GameEventIdDefine.RecoverItem);
+			_0024GQb(GameEventIdDefine.RecoverItem);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccUseSkillGroup:
-			_0024dQb(GameEventIdDefine.AccCharacterUseSkill);
+			_0024GQb(GameEventIdDefine.AccCharacterUseSkill);
 			break;
 		}
-		return EventPipeHelper._0024chb()._0024Dhb(_0024HxA.ToList());
+		return EventPipeHelper._0024Ehb()._0024ghb(_0024YYA.ToList());
 	}
 
 	EventCategory IGameEventPipeListener.GetCategoryMask()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fgd
-		return this._0024fgd();
+		//ILSpy generated this explicit interface implementation from .override directive in $HKd
+		return this._0024HKd();
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024HxA.ToList();
+		return _0024YYA.ToList();
 	}
 
-	private void _0024Fgd(GameEvent _1)
+	private void _0024iKd(GameEvent _1)
 	{
-		if (!_0024cgd() && _0024CQb(_1) && _0024HxA.Contains(_1.m_eventId))
+		if (!_0024EKd() && _0024gQb(_1) && _0024YYA.Contains(_1.m_eventId))
 		{
 			switch (_1.m_eventId)
 			{
 			case GameEventIdDefine.DelegateMissionCompleted:
-				_0024wqb(_1 as EnumableGameEvent);
-				break;
-			case GameEventIdDefine.CharacterEquipEnhance:
-				_0024Xqb(_1 as GameEventDefault);
-				break;
-			case GameEventIdDefine.CharacterEquipEnchantment:
-				_0024yqb(_1 as GameEventDefault);
-				break;
-			case GameEventIdDefine.CompleteWayPointEvent:
-				_0024xqb(_1 as EnumableGameEvent);
-				break;
-			case GameEventIdDefine.RiftSectionPass:
-				_0024Wqb(_1 as EnumableGameEvent);
-				break;
-			case GameEventIdDefine.CharacterLearnSkill:
-				_0024Yqb(_1 as GameEventDefault);
-				break;
-			case GameEventIdDefine.SecretsVictory:
-				_0024zqb(_1 as EnumableGameEvent);
-				break;
-			case GameEventIdDefine.DivineWeaponAchievementBattleFinished:
 				_0024Zqb(_1 as EnumableGameEvent);
 				break;
-			case GameEventIdDefine.HomePlantComplete:
-				_0024aQb(_1 as GameEventDefault);
+			case GameEventIdDefine.CharacterEquipEnhance:
+				_0024bQb(_1 as GameEventDefault);
 				break;
-			case GameEventIdDefine.HomeCookingComplete:
-				_0024AQb(_1 as GameEventDefault);
-				break;
-			case GameEventIdDefine.HomeTravelStart:
-				_0024bQb(_1 as EnumableGameEvent);
-				break;
-			case GameEventIdDefine.GiveGift:
+			case GameEventIdDefine.CharacterEquipEnchantment:
 				_0024BQb(_1 as GameEventDefault);
 				break;
-			case GameEventIdDefine.RecoverItem:
+			case GameEventIdDefine.CompleteWayPointEvent:
+				_0024AQb(_1 as EnumableGameEvent);
+				break;
+			case GameEventIdDefine.RiftSectionPass:
+				_0024aQb(_1 as EnumableGameEvent);
+				break;
+			case GameEventIdDefine.CharacterLearnSkill:
 				_0024cQb(_1 as GameEventDefault);
 				break;
+			case GameEventIdDefine.SecretsVictory:
+				_0024CQb(_1 as EnumableGameEvent);
+				break;
+			case GameEventIdDefine.DivineWeaponAchievementBattleFinished:
+				_0024dQb(_1 as EnumableGameEvent);
+				break;
+			case GameEventIdDefine.HomePlantComplete:
+				_0024DQb(_1 as GameEventDefault);
+				break;
+			case GameEventIdDefine.HomeCookingComplete:
+				_0024eQb(_1 as GameEventDefault);
+				break;
+			case GameEventIdDefine.HomeTravelStart:
+				_0024EQb(_1 as EnumableGameEvent);
+				break;
+			case GameEventIdDefine.GiveGift:
+				_0024fQb(_1 as GameEventDefault);
+				break;
+			case GameEventIdDefine.RecoverItem:
+				_0024FQb(_1 as GameEventDefault);
+				break;
 			}
-			_0024DQb();
+			_0024hQb();
 		}
 	}
 
 	void IGameEventPipeListener.OnEvent(GameEvent _1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Fgd
-		this._0024Fgd(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $iKd
+		this._0024iKd(_1);
 	}
 
-	private void _0024wqb(EnumableGameEvent _1)
+	private void _0024Zqb(EnumableGameEvent _1)
 	{
-		switch (_0024eQb())
+		switch (_0024HQb())
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DelegateMission:
-			if (_1.m_p1 == _0024hxA.P1)
+			if (_1.m_p1 == _0024yYA.P1)
 			{
-				_0024EQb(1);
+				_0024iQb(1);
 			}
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DelegateMissionWithCharId:
-			if (_1.m_p1 == _0024hxA.P1 && _1.m_param.Contains(_0024hxA.P2))
+			if (_1.m_p1 == _0024yYA.P1 && _1.m_param.Contains(_0024yYA.P2))
 			{
-				_0024EQb(1);
+				_0024iQb(1);
 			}
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateGruop:
-			if (_1.m_p1 == _0024hxA.P2 || _1.m_p1 == _0024hxA.P3 || _1.m_p1 == _0024hxA.P4)
+			if (_1.m_p1 == _0024yYA.P2 || _1.m_p1 == _0024yYA.P3 || _1.m_p1 == _0024yYA.P4)
 			{
-				_0024EQb(_0024Agd() + 1);
+				_0024iQb(_0024dKd() + 1);
 			}
 			break;
 		}
 	}
 
-	private void _0024Wqb(EnumableGameEvent _1)
+	private void _0024aQb(EnumableGameEvent _1)
 	{
-		switch (_0024eQb())
+		switch (_0024HQb())
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Rift:
-			if (_1.m_p1 == _0024hxA.P1)
+			if (_1.m_p1 == _0024yYA.P1)
 			{
-				_0024EQb(1);
+				_0024iQb(1);
 			}
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_RiftWithCharId:
 		{
-			int p = _0024hxA.P1;
-			int p2 = _0024hxA.P2;
+			int p = _0024yYA.P1;
+			int p2 = _0024yYA.P2;
 			if (_1.m_p1 == p && _1.m_param.Contains(p2))
 			{
-				_0024EQb(1);
+				_0024iQb(1);
 			}
 			break;
 		}
 		}
 	}
 
-	private void _0024xqb(EnumableGameEvent _1)
+	private void _0024AQb(EnumableGameEvent _1)
 	{
-		switch (_0024eQb())
+		switch (_0024HQb())
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WayPointEvent:
 		{
-			int p3 = _0024hxA.P1;
+			int p3 = _0024yYA.P1;
 			if (_1.m_p1 == p3)
 			{
-				_0024EQb(1);
+				_0024iQb(1);
 			}
 			break;
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WayPointEventWithCharId:
 		{
-			int p = _0024hxA.P1;
-			int p2 = _0024hxA.P2;
+			int p = _0024yYA.P1;
+			int p2 = _0024yYA.P2;
 			if (_1.m_p1 == p && _1.m_param != null && _1.m_param.Contains(p2))
 			{
-				_0024EQb(1);
+				_0024iQb(1);
 			}
 			break;
 		}
 		}
 	}
 
-	private void _0024Xqb(GameEventDefault _1)
+	private void _0024bQb(GameEventDefault _1)
 	{
-	}
-
-	private void _0024yqb(GameEventDefault _1)
-	{
-		_ = _1.m_p1;
-		int p = _1.m_p2;
-		if (_0024hxA.P1 == p)
-		{
-			_0024EQb(1);
-		}
-	}
-
-	private void _0024Yqb(GameEventDefault _1)
-	{
-	}
-
-	private void _0024zqb(EnumableGameEvent _1)
-	{
-		if (_0024hxA.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_Secrets)
-		{
-			if (_1.m_p1 == _0024hxA.P1 && _1.m_p2 == _0024hxA.P2)
-			{
-				_0024EQb(1);
-			}
-		}
-		else if (_0024hxA.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccSecretsGroup && _1.m_p1 == _0024hxA.P1 && _1.m_p2 >= _0024hxA.P2 && _1.m_p2 <= _0024hxA.P3)
-		{
-			_0024EQb(_0024Agd() + 1);
-		}
-	}
-
-	private void _0024Zqb(EnumableGameEvent _1)
-	{
-		if (_0024hxA.P1 == _1.m_p2)
-		{
-			_0024EQb(1);
-		}
-	}
-
-	private void _0024aQb(GameEventDefault _1)
-	{
-		if (_0024hxA.P1 == _1.m_p1 || _0024hxA.P2 == _1.m_p1)
-		{
-			_0024EQb(1);
-		}
-	}
-
-	private void _0024AQb(GameEventDefault _1)
-	{
-		if (_0024hxA.P1 == _1.m_p1)
-		{
-			_0024EQb(1);
-		}
-	}
-
-	private void _0024bQb(EnumableGameEvent _1)
-	{
-		if (_0024hxA.P1 == _1.m_p1)
-		{
-			_0024EQb(1);
-		}
 	}
 
 	private void _0024BQb(GameEventDefault _1)
 	{
-		int num = _0024Agd();
-		if (_0024hxA.P1 == 0)
+		_ = _1.m_p1;
+		int p = _1.m_p2;
+		if (_0024yYA.P1 == p)
 		{
-			_0024EQb(num + _1.m_p3);
-		}
-		else if (_0024hxA.P1 == _1.m_p2)
-		{
-			_0024EQb(num + _1.m_p3);
+			_0024iQb(1);
 		}
 	}
 
 	private void _0024cQb(GameEventDefault _1)
 	{
-		if (_0024hxA.P1 == _1.m_p2)
+	}
+
+	private void _0024CQb(EnumableGameEvent _1)
+	{
+		if (_0024yYA.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_Secrets)
 		{
-			_0024EQb(_0024Agd() + _1.m_p3);
+			if (_1.m_p1 == _0024yYA.P1 && _1.m_p2 == _0024yYA.P2)
+			{
+				_0024iQb(1);
+			}
+		}
+		else if (_0024yYA.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccSecretsGroup && _1.m_p1 == _0024yYA.P1 && _1.m_p2 >= _0024yYA.P2 && _1.m_p2 <= _0024yYA.P3)
+		{
+			_0024iQb(_0024dKd() + 1);
 		}
 	}
 
-	private bool _0024CQb(GameEvent _1)
+	private void _0024dQb(EnumableGameEvent _1)
+	{
+		if (_0024yYA.P1 == _1.m_p2)
+		{
+			_0024iQb(1);
+		}
+	}
+
+	private void _0024DQb(GameEventDefault _1)
+	{
+		if (_0024yYA.P1 == _1.m_p1 || _0024yYA.P2 == _1.m_p1)
+		{
+			_0024iQb(1);
+		}
+	}
+
+	private void _0024eQb(GameEventDefault _1)
+	{
+		if (_0024yYA.P1 == _1.m_p1)
+		{
+			_0024iQb(1);
+		}
+	}
+
+	private void _0024EQb(EnumableGameEvent _1)
+	{
+		if (_0024yYA.P1 == _1.m_p1)
+		{
+			_0024iQb(1);
+		}
+	}
+
+	private void _0024fQb(GameEventDefault _1)
+	{
+		int num = _0024dKd();
+		if (_0024yYA.P1 == 0)
+		{
+			_0024iQb(num + _1.m_p3);
+		}
+		else if (_0024yYA.P1 == _1.m_p2)
+		{
+			_0024iQb(num + _1.m_p3);
+		}
+	}
+
+	private void _0024FQb(GameEventDefault _1)
+	{
+		if (_0024yYA.P1 == _1.m_p2)
+		{
+			_0024iQb(_0024dKd() + _1.m_p3);
+		}
+	}
+
+	private bool _0024gQb(GameEvent _1)
 	{
 		switch (_1.m_eventId)
 		{
@@ -433,7 +433,7 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		case GameEventIdDefine.DivineWeaponAchievementDialogComplete:
 		case GameEventIdDefine.GiveGift:
 		case GameEventIdDefine.RecoverItem:
-			return (_1 as GameEventDefault).m_p1 == m_actorEnv._0024QeC();
+			return (_1 as GameEventDefault).m_p1 == m_actorEnv._0024MIC();
 		case GameEventIdDefine.DelegateMissionCompleted:
 		case GameEventIdDefine.RiftSectionPass:
 		case GameEventIdDefine.SecretsVictory:
@@ -442,12 +442,12 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		case GameEventIdDefine.HomeTravelStart:
 			if (!(_1 is EnumableGameEvent enumableGameEvent))
 			{
-				DebugUtility._0024Pdb("GameEvent is not EnumableGameEvent");
+				DebugUtility._0024rdb("GameEvent is not EnumableGameEvent");
 				return false;
 			}
 			if (enumableGameEvent.m_param != null)
 			{
-				return enumableGameEvent.m_param.Contains(m_actorEnv._0024QeC());
+				return enumableGameEvent.m_param.Contains(m_actorEnv._0024MIC());
 			}
 			return false;
 		case GameEventIdDefine.AddItem:
@@ -459,41 +459,41 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		}
 	}
 
-	private void _0024dQb(GameEventIdDefine _1)
+	private void _0024GQb(GameEventIdDefine _1)
 	{
-		_0024HxA.Add(_1);
+		_0024YYA.Add(_1);
 	}
 
-	private void _0024DQb()
+	private void _0024hQb()
 	{
-		if (!_0024cgd() && _0024Agd() >= _0024bgd())
+		if (!_0024EKd() && _0024dKd() >= _0024DKd())
 		{
-			_0024Dgd();
+			_0024gKd();
 		}
 	}
 
-	public int _0024ZFd()
+	public int _0024cKd()
 	{
-		return _0024GxA.AchievementId;
+		return _0024XYA.AchievementId;
 	}
 
-	public ConfigDataCharacterAchievementInfo _0024agd()
+	public ConfigDataCharacterAchievementInfo _0024CKd()
 	{
-		return _0024hxA;
+		return _0024yYA;
 	}
 
-	public CharacterAchievementCompleteType _0024eQb()
+	public CharacterAchievementCompleteType _0024HQb()
 	{
-		return _0024hxA.CompleteType;
+		return _0024yYA.CompleteType;
 	}
 
-	public int _0024Agd()
+	public int _0024dKd()
 	{
-		if (_0024cgd())
+		if (_0024EKd())
 		{
-			return _0024bgd();
+			return _0024DKd();
 		}
-		switch (_0024eQb())
+		switch (_0024HQb())
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Enchantment:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DelegateMission:
@@ -512,84 +512,84 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_HomeTravel:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_GiveGift:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_RecoverItem:
-			return _0024GxA.Progress;
+			return _0024XYA.Progress;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_GetSkill:
-			if (!m_actorEnv._0024oHd(_1: true, _0024hxA.P1))
+			if (!m_actorEnv._0024Qmd(_1: true, _0024yYA.P1))
 			{
 				return 0;
 			}
 			return 1;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Fight:
-			return m_actorEnv._0024GfC();
+			return m_actorEnv._0024dJC();
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Level:
-			return m_actorEnv._0024fbC();
+			return m_actorEnv._0024bFC();
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_InnerPower:
-			return m_actorEnv._0024thd((InnerPowerBranch)_0024hxA.P1);
+			return m_actorEnv._0024VLd((InnerPowerBranch)_0024yYA.P1);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WeaponEnhance:
-			return m_actorEnv._0024Ujd();
+			return m_actorEnv._0024XNd();
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WeaponGrade:
-			return m_actorEnv._0024wDC();
+			return m_actorEnv._0024RiC();
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Star:
-			return m_actorEnv._0024FbC();
+			return m_actorEnv._0024BFC();
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccRiftWin:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.RiftWin);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.RiftWin);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccMysteryWin:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.SecretsVictory);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.SecretsVictory);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccArenaWin:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.ArenaWin);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.ArenaWin);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccWayPointEventFortuitous:
-			return (int)m_actorEnv._0024yjd(CharStatisticalDataType.WayPointEventFortuitous, _0024hxA.P1);
+			return (int)m_actorEnv._0024bod(CharStatisticalDataType.WayPointEventFortuitous, _0024yYA.P1);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateMission:
-			return (int)m_actorEnv._0024yjd(CharStatisticalDataType.DelegateMission, _0024hxA.P1);
+			return (int)m_actorEnv._0024bod(CharStatisticalDataType.DelegateMission, _0024yYA.P1);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_EquipEnhance:
 		{
-			int p2 = _0024hxA.P1;
-			if (m_actorEnv._0024vjd(p2))
+			int p2 = _0024yYA.P1;
+			if (m_actorEnv._0024yNd(p2))
 			{
 				return 1;
 			}
 			return 0;
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccBattleWinWithCharId:
-			return (int)m_actorEnv._0024wjd(StatisticalDataType.CharAssociationBattleWin, _0024hxA.P1);
+			return (int)m_actorEnv._0024zNd(StatisticalDataType.CharAssociationBattleWin, _0024yYA.P1);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccGuard:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.Guard);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.Guard);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDoubleAttack:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.DoubleAttack);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.DoubleAttack);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccChasingStrike:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.ChasingStrike);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.ChasingStrike);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccFirstAttack:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.AttackFast);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.AttackFast);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDodge:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.Dodge);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.Dodge);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccCritical:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.Critical);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.Critical);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccCooperateAttack:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.CooperateAttack);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.CooperateAttack);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDamage:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.Damage);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.Damage);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccBeDamaged:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.BeDamaged);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.BeDamaged);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccHeal:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.Heal);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.Heal);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccUseSkill:
-			return (int)m_actorEnv._0024yjd(CharStatisticalDataType.UseSkill, _0024hxA.P1);
+			return (int)m_actorEnv._0024bod(CharStatisticalDataType.UseSkill, _0024yYA.P1);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccTreasureBoxes:
-			return (int)m_actorEnv._0024Xjd(CharStatisticalDataType.TreasureBoxes);
+			return (int)m_actorEnv._0024Aod(CharStatisticalDataType.TreasureBoxes);
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementComplete:
 		{
 			int num2 = 0;
 			List<int> list2 = new List<int>();
-			list2.Add(_0024hxA.P1);
-			list2.Add(_0024hxA.P2);
-			list2.Add(_0024hxA.P3);
-			list2.Add(_0024hxA.P4);
+			list2.Add(_0024yYA.P1);
+			list2.Add(_0024yYA.P2);
+			list2.Add(_0024yYA.P3);
+			list2.Add(_0024yYA.P4);
 			for (int j = 0; j < list2.Count; j++)
 			{
 				if (list2.get_Item(j) != 0)
 				{
-					ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement2 = m_owner._0024Hgd(list2.get_Item(j));
-					if (iLBStaticActorProcessingAchievement2 != null && iLBStaticActorProcessingAchievement2._0024cgd())
+					ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement2 = m_owner._0024kKd(list2.get_Item(j));
+					if (iLBStaticActorProcessingAchievement2 != null && iLBStaticActorProcessingAchievement2._0024EKd())
 					{
 						num2++;
 					}
@@ -598,7 +598,7 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 			return num2;
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_HaveItem:
-			if (!m_playerEnv._0024Jjd(_0024hxA.P1, 1))
+			if (!m_playerEnv._0024MNd(_0024yYA.P1, 1))
 			{
 				return 0;
 			}
@@ -606,16 +606,16 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementAnyComplete:
 		{
 			List<int> list = new List<int>();
-			list.Add(_0024hxA.P1);
-			list.Add(_0024hxA.P2);
-			list.Add(_0024hxA.P3);
-			list.Add(_0024hxA.P4);
+			list.Add(_0024yYA.P1);
+			list.Add(_0024yYA.P2);
+			list.Add(_0024yYA.P3);
+			list.Add(_0024yYA.P4);
 			for (int i = 0; i < list.Count; i++)
 			{
 				if (list.get_Item(i) != 0)
 				{
-					ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = m_owner._0024Hgd(list.get_Item(i));
-					if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024cgd())
+					ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = m_owner._0024kKd(list.get_Item(i));
+					if (iLBStaticActorProcessingAchievement != null && iLBStaticActorProcessingAchievement._0024EKd())
 					{
 						return 1;
 					}
@@ -625,13 +625,13 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		}
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccUseSkillGroup:
 		{
-			int p = _0024hxA.P1;
+			int p = _0024yYA.P1;
 			ConfigDataSkillGroupInfo configDataSkillGroupInfo = ConfigDataLoader.Instance.GetConfigDataSkillGroupInfo(p);
 			int num = 0;
 			{
 				foreach (int skillId in configDataSkillGroupInfo.SkillIds)
 				{
-					num += (int)m_actorEnv._0024yjd(CharStatisticalDataType.UseSkill, skillId);
+					num += (int)m_actorEnv._0024bod(CharStatisticalDataType.UseSkill, skillId);
 				}
 				return num;
 			}
@@ -641,9 +641,9 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		}
 	}
 
-	public int _0024bgd()
+	public int _0024DKd()
 	{
-		switch (_0024eQb())
+		switch (_0024HQb())
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_EquipEnhance:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_Enchantment:
@@ -683,7 +683,7 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccTreasureBoxes:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_WeaponGrade:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateGruop:
-			return _0024hxA.P1;
+			return _0024yYA.P1;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_InnerPower:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateMission:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccWayPointEventFortuitous:
@@ -692,25 +692,25 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_GiveGift:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_RecoverItem:
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccUseSkillGroup:
-			return _0024hxA.P2;
+			return _0024yYA.P2;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccSecretsGroup:
-			return _0024hxA.P4;
+			return _0024yYA.P4;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AchievementComplete:
 		{
 			int num = 0;
-			if (_0024hxA.P1 != 0)
+			if (_0024yYA.P1 != 0)
 			{
 				num++;
 			}
-			if (_0024hxA.P2 != 0)
+			if (_0024yYA.P2 != 0)
 			{
 				num++;
 			}
-			if (_0024hxA.P3 != 0)
+			if (_0024yYA.P3 != 0)
 			{
 				num++;
 			}
-			if (_0024hxA.P4 != 0)
+			if (_0024yYA.P4 != 0)
 			{
 				num++;
 			}
@@ -721,108 +721,108 @@ public class LBStaticActorProcessingAchievement : ILBStaticActorProcessingAchiev
 		}
 	}
 
-	public int _0024Bgd()
+	public int _0024eKd()
 	{
-		return _0024GxA.ParentAchievementId;
+		return _0024XYA.ParentAchievementId;
 	}
 
-	public bool _0024cgd()
+	public bool _0024EKd()
 	{
-		return _0024GxA.IsCompleted;
+		return _0024XYA.IsCompleted;
 	}
 
-	public bool _0024Cgd()
+	public bool _0024fKd()
 	{
-		return _0024GxA.IsGetReward;
+		return _0024XYA.IsGetReward;
 	}
 
-	public void _0024dgd()
+	public void _0024FKd()
 	{
-		if (_0024cgd() && !_0024Cgd())
+		if (_0024EKd() && !_0024fKd())
 		{
-			m_owner._0024Ngd(_0024ZFd());
+			m_owner._0024qKd(_0024cKd());
 		}
 	}
 
-	public void _0024EQb(int _1)
+	public void _0024iQb(int _1)
 	{
-		if (_0024Agd() != _1)
+		if (_0024dKd() != _1)
 		{
-			m_owner._0024ngd(_0024ZFd(), _1);
+			m_owner._0024PKd(_0024cKd(), _1);
 		}
 	}
 
-	public void _0024Dgd()
+	public void _0024gKd()
 	{
-		m_owner._0024Mgd(_0024ZFd());
+		m_owner._0024pKd(_0024cKd());
 	}
 
-	public bool _0024egd()
+	public bool _0024GKd()
 	{
-		if (_0024cgd())
+		if (_0024EKd())
 		{
 			return false;
 		}
-		int num = _0024bgd() - 1;
+		int num = _0024DKd() - 1;
 		if (num < 0)
 		{
 			num = 0;
 		}
-		switch (_0024eQb())
+		switch (_0024HQb())
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDelegateMission:
-			m_actorEnv._0024zjd(m_actorEnv._0024QeC(), CharStatisticalDataType.DelegateMission, _0024hxA.P1, num);
+			m_actorEnv._0024cod(m_actorEnv._0024MIC(), CharStatisticalDataType.DelegateMission, _0024yYA.P1, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccRiftWin:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.RiftWin, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.RiftWin, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccMysteryWin:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.SecretsVictory, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.SecretsVictory, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccArenaWin:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.ArenaWin, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.ArenaWin, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccWayPointEventFortuitous:
-			m_actorEnv._0024zjd(m_actorEnv._0024QeC(), CharStatisticalDataType.WayPointEventFortuitous, _0024hxA.P1, num);
+			m_actorEnv._0024cod(m_actorEnv._0024MIC(), CharStatisticalDataType.WayPointEventFortuitous, _0024yYA.P1, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccBattleWinWithCharId:
-			m_actorEnv._0024xjd(StatisticalDataType.CharAssociationBattleWin, _0024hxA.P1, num);
+			m_actorEnv._0024aod(StatisticalDataType.CharAssociationBattleWin, _0024yYA.P1, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccGuard:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.Guard, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.Guard, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDoubleAttack:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.DoubleAttack, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.DoubleAttack, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccChasingStrike:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.ChasingStrike, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.ChasingStrike, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccFirstAttack:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.AttackFast, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.AttackFast, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDodge:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.Dodge, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.Dodge, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccCritical:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.Critical, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.Critical, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccCooperateAttack:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.CooperateAttack, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.CooperateAttack, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccDamage:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.Damage, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.Damage, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccBeDamaged:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.BeDamaged, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.BeDamaged, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccHeal:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.Heal, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.Heal, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccUseSkill:
-			m_actorEnv._0024zjd(m_actorEnv._0024QeC(), CharStatisticalDataType.UseSkill, _0024hxA.P1, num);
+			m_actorEnv._0024cod(m_actorEnv._0024MIC(), CharStatisticalDataType.UseSkill, _0024yYA.P1, num);
 			break;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_AccTreasureBoxes:
-			m_actorEnv._0024Yjd(m_actorEnv._0024QeC(), CharStatisticalDataType.TreasureBoxes, num);
+			m_actorEnv._0024Bod(m_actorEnv._0024MIC(), CharStatisticalDataType.TreasureBoxes, num);
 			break;
 		}
 		return true;

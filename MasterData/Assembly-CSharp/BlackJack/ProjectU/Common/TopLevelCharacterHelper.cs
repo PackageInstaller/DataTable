@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class TopLevelCharacterHelper
 {
-	public static CharInstanceInfo _0024sIA(int _1, int _1, List<int> _1 = null, List<int> _1 = null, int _1 = 0)
+	public static CharInstanceInfo _0024WIA(int _1, int _1, List<int> _1 = null, List<int> _1 = null, int _1 = 0)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
 		if (configDataCharacterInfo == null)
@@ -26,14 +26,14 @@ public class TopLevelCharacterHelper
 		{
 			charInstanceInfo.m_currentSkillEffectId = _1;
 		}
-		_0024SIA(charInstanceInfo);
-		_0024tIA(charInstanceInfo.m_charId, charInstanceInfo);
-		_0024TIA(charInstanceInfo.m_charId, charInstanceInfo);
-		_0024uIA(charInstanceInfo.m_charId, charInstanceInfo);
-		_0024UIA(charInstanceInfo.m_charId, charInstanceInfo);
-		_0024vIA(charInstanceInfo.m_charId, charInstanceInfo);
-		_0024VIA(charInstanceInfo.m_charId, charInstanceInfo);
-		_0024wIA(charInstanceInfo.m_charId, charInstanceInfo);
+		_0024xIA(charInstanceInfo);
+		_0024XIA(charInstanceInfo.m_charId, charInstanceInfo);
+		_0024yIA(charInstanceInfo.m_charId, charInstanceInfo);
+		_0024YIA(charInstanceInfo.m_charId, charInstanceInfo);
+		_0024zIA(charInstanceInfo.m_charId, charInstanceInfo);
+		_0024ZIA(charInstanceInfo.m_charId, charInstanceInfo);
+		_0024ajA(charInstanceInfo.m_charId, charInstanceInfo);
+		_0024AjA(charInstanceInfo.m_charId, charInstanceInfo);
 		charInstanceInfo.m_selectedSkillIds.Clear();
 		if (_1 != null && _1.Count > 0)
 		{
@@ -47,7 +47,7 @@ public class TopLevelCharacterHelper
 		return charInstanceInfo;
 	}
 
-	protected static void _0024SIA(CharInstanceInfo _1)
+	protected static void _0024xIA(CharInstanceInfo _1)
 	{
 		int charId = _1.m_charId;
 		_1.m_level = ConfigDataCharacterLevelInfo.CharLevelMax;
@@ -55,7 +55,7 @@ public class TopLevelCharacterHelper
 		_1.m_star = configDataCharacterStarGrowInfo.FullStarCount;
 	}
 
-	protected static void _0024tIA(int _1, CharInstanceInfo _1)
+	protected static void _0024XIA(int _1, CharInstanceInfo _1)
 	{
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
 		if (configDataInnerPowerInfo == null)
@@ -78,7 +78,7 @@ public class TopLevelCharacterHelper
 		_1.m_innerPowerInfo.InnerForceInfo.Point = configDataConfigableConstInt;
 	}
 
-	protected static void _0024TIA(int _1, CharInstanceInfo _1)
+	protected static void _0024yIA(int _1, CharInstanceInfo _1)
 	{
 		ConfigDataCharacterBaseInfo charConf = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1);
 		int weaponEnhanceMaxLv = ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv;
@@ -96,7 +96,7 @@ public class TopLevelCharacterHelper
 		}
 	}
 
-	protected static void _0024uIA(int _1, CharInstanceInfo _1)
+	protected static void _0024YIA(int _1, CharInstanceInfo _1)
 	{
 		foreach (CharacterStargazingStepInfo stargazingInfo in _1.m_stargazingInfos)
 		{
@@ -108,7 +108,7 @@ public class TopLevelCharacterHelper
 		}
 	}
 
-	protected static void _0024UIA(int _1, CharInstanceInfo _1)
+	protected static void _0024zIA(int _1, CharInstanceInfo _1)
 	{
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).Weapon.DivineWeaponInfo;
 		if (divineWeaponInfo == null)
@@ -153,7 +153,7 @@ public class TopLevelCharacterHelper
 		}
 	}
 
-	protected static void _0024vIA(int _1, CharInstanceInfo _1)
+	protected static void _0024ZIA(int _1, CharInstanceInfo _1)
 	{
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).Weapon.DivineWeaponInfo;
 		if (divineWeaponInfo == null)
@@ -176,7 +176,7 @@ public class TopLevelCharacterHelper
 		}
 	}
 
-	protected static void _0024VIA(int _1, CharInstanceInfo _1)
+	protected static void _0024ajA(int _1, CharInstanceInfo _1)
 	{
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
 		if (configDataInnerForceCharacterInfo == null)
@@ -195,7 +195,7 @@ public class TopLevelCharacterHelper
 		}
 	}
 
-	protected static void _0024wIA(int _1, CharInstanceInfo _1)
+	protected static void _0024AjA(int _1, CharInstanceInfo _1)
 	{
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
 		if (configDataInnerForceCharacterInfo == null || configDataInnerForceCharacterInfo.ArcaneSkills.Count == 0)

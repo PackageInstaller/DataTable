@@ -127,7 +127,7 @@ public class CharacterQuickChooseUITask(string _1) : UITask(typeof(CharacterQuic
 
 	private void CharChg(CharacterShowInfo _1)
 	{
-		Singleton<EventManager>.Instance._0024sNb(EventID.QuickChgChar, _1.m_info._0024QeC());
+		Singleton<EventManager>.Instance._0024VNb(EventID.QuickChgChar, _1.m_info._0024MIC());
 		Pause();
 	}
 }

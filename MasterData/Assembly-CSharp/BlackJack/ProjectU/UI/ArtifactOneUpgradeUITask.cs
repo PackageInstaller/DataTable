@@ -138,8 +138,8 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 				_1.AddRange(activityItemExchangeNetTask.m_bagItems);
 				if (_1.Count == 0)
 				{
-					Singleton<EventManager>.Instance._0024RNb(EventID.Bag_ItemChange);
-					ShowRewardUITask.StartUITask(BagItemHelper._0024NKB(_1), _1: false, () =>
+					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+					ShowRewardUITask.StartUITask(BagItemHelper._0024MLB(_1), _1: false, () =>
 					{
 						m_mainCtrl.UpdateView(m_actor, m_unitConf, _1: false);
 					});
@@ -163,13 +163,13 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 		int index = 0;
 		ArtifactUtils.GetEnhanceGroupTypAndIndex(m_actor, m_unitConf, ref cType, ref index);
 		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024DHD(m_charId, cType, index, m_mainCtrl.TargetLevel, out _2);
-		List<ItemInfo> list = gamePlayer._0024EHD(m_charId, cType, index, m_mainCtrl.TargetLevel);
+		bool flag = m_playerContext.GamePlayer._0024TMD(m_charId, cType, index, m_mainCtrl.TargetLevel, out _2);
+		List<ItemInfo> list = gamePlayer._0024UMD(m_charId, cType, index, m_mainCtrl.TargetLevel);
 		if (_2 == 10305)
 		{
 			foreach (ItemInfo item in list)
 			{
-				int num = m_playerContext.GamePlayer._0024MOd(item.ItemId, item.ItemType);
+				int num = m_playerContext.GamePlayer._0024Qtd(item.ItemId, item.ItemType);
 				SpecificMaterialUtility.HaveCorrespondingExclusiveMaterial(m_charId, item.ItemId, out var _3, out var _);
 				if (item.Count > num + _3)
 				{
@@ -194,7 +194,7 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 			}, null, (bool flag2) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ExclusiveDivineWeaponMaterialUse, !flag2);
-			}, ConfigDataUtils._0024KGb(StringTableId.StringTableId_InnerNotHint));
+			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
 		}
 		else
 		{
@@ -204,7 +204,7 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 
 	private void SendNetTask(DivineWeaponEnhanceGroupType _1, int _1)
 	{
-		(GameStaticVar.gamePlayer._0024ahD(m_charId) as StaticActor)._0024rGd(m_unitConf.ID);
+		(GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor)._0024Tld(m_unitConf.ID);
 		DivineWeaponEnhanceOneClickUpgradeNetTask divineWeaponEnhanceOneClickUpgradeNetTask = new DivineWeaponEnhanceOneClickUpgradeNetTask(m_charId, _1, _1, m_mainCtrl.TargetLevel);
 		divineWeaponEnhanceOneClickUpgradeNetTask.EventOnStop += (Task task) =>
 		{
@@ -212,7 +212,7 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 			{
 				if (divineWeaponEnhanceOneClickUpgradeNetTask2.Result == 0)
 				{
-					Singleton<EventManager>.Instance._0024sNb(EventID.DivineWeapon_Enhance, m_unitConf);
+					Singleton<EventManager>.Instance._0024VNb(EventID.DivineWeapon_Enhance, m_unitConf);
 				}
 				else
 				{
@@ -268,7 +268,7 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 		{
 			m_actor = uIIntentCustom.GetClassParam<StaticActor>("StaticActor");
 			m_unitConf = uIIntentCustom.GetClassParam<ConfigDataDivineWeaponEnhanceUnitInfo>("UnitInfo");
-			m_charId = m_actor._0024QeC();
+			m_charId = m_actor._0024MIC();
 		}
 	}
 
@@ -278,7 +278,7 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 		{
 			projectUPlayerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
 		}
-		Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void UnRegisterNetEvent()
@@ -287,7 +287,7 @@ public class ArtifactOneUpgradeUITask(string _1) : UITask(_1)
 		{
 			projectUPlayerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
 		}
-		Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void OnPlayerInfoInitEnd()

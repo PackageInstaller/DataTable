@@ -12,7 +12,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandler, IEventSystemHandler
+public sealed class SelectCardUIOpenCtrl : UIControllerBase, IPointerClickHandler, IEventSystemHandler, IBeginDragHandler, IEndDragHandler, IDragHandler
 {
 	public struct LinePoint
 	{

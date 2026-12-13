@@ -42,7 +42,7 @@ public class JiuRuProRankRewardUIController : UIControllerBase
 	public void UpdatePanel()
 	{
 		int num = 0;
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024AxD();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
 		if (jiuRuProEntryInfo != null && jiuRuProEntryInfo.Config != null)
 		{
 			num = jiuRuProEntryInfo.Config.NormalGroupId;

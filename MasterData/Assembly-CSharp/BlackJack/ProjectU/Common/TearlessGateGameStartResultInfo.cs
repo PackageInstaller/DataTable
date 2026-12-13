@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateGameStartResultInfo : TearlessGateResultInfo
 {
 	[CompilerGenerated]
-	private TearlessGateGameInfo _0024NtA;
+	private TearlessGateGameInfo _0024yTA;
 
 	public TearlessGateGameInfo GameInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NtA;
+			return _0024yTA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NtA = value;
+			_0024yTA = value;
 		}
 	}
 

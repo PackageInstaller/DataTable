@@ -200,10 +200,10 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 
 	private void UpdateFabaoActor()
 	{
-		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Wsd(m_entryInfo.Id, out var , out var _2, out var _3))
+		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Axd(m_entryInfo.Id, out var , out var _2, out var _3))
 		{
-			m_fabaoActor = ((GamePlayer)GameStaticVar.gamePlayer)._0024DRd(, _2, _3);
-			m_fabaoLevelInfos = m_fabaoActor._0024AKd().LevelInfos.ToDictionary((ConfigDataFaBaoLevelInfo configDataFaBaoLevelInfo) => configDataFaBaoLevelInfo.Level);
+			m_fabaoActor = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(, _2, _3);
+			m_fabaoLevelInfos = m_fabaoActor._0024Dpd().LevelInfos.ToDictionary((ConfigDataFaBaoLevelInfo configDataFaBaoLevelInfo) => configDataFaBaoLevelInfo.Level);
 		}
 	}
 
@@ -356,7 +356,7 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 
 	private void OnMainFaBaoClick()
 	{
-		int key = m_entryInfo._0024Tib();
+		int key = m_entryInfo._0024wib();
 		if (m_fabaoLevelInfos.ContainsKey(key))
 		{
 			if (m_layerArray[1].State != SceneLayerBase.LayerState.InStack)
@@ -364,7 +364,7 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 				SceneManager.Instance.PushLayer(m_layerArray[1]);
 			}
 			ConfigDataFaBaoLevelInfo configDataFaBaoLevelInfo = m_fabaoLevelInfos.get_Item(key);
-			ConfigDataFaBaoInfo configDataFaBaoInfo = m_fabaoActor?._0024AKd();
+			ConfigDataFaBaoInfo configDataFaBaoInfo = m_fabaoActor?._0024Dpd();
 			m_fabaoSkillUICtrl.ShowPanel(m_entryConf.ID, configDataFaBaoLevelInfo.SkillId, configDataFaBaoInfo, m_entryInfo.UnlockFaBaoSlotIds);
 		}
 	}
@@ -439,7 +439,7 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 	private void UnlockFaBaoModule(int _1)
 	{
 		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024spD(m_entryInfo.Id, _1, out _2))
+		if (!GameStaticVar.gamePlayer._0024iUD(m_entryInfo.Id, _1, out _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;
@@ -478,8 +478,8 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 	{
 		if (Singleton<GuideManager>.Instance.isGuiding)
 		{
-			Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		}
 		else
 		{
@@ -489,11 +489,11 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 
 	private void OnGuideStepGroupFinished(int _1)
 	{
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
-		if (!GameStaticVar.gamePlayer._0024PUd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, out var _2) || _2 < m_entryInfo._0024Tib())
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, out var _2) || _2 < m_entryInfo._0024wib())
 		{
-			GameStaticVar.gamePlayer._0024pUd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id);
-			GameStaticVar.gamePlayer._0024OUd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, m_entryInfo._0024Tib());
+			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id);
+			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, m_entryInfo._0024wib());
 			UpdateFabaoActor();
 			ShowOrHideLayer(_1: true, m_layerArray[6]);
 			m_fabaoLevelUpUICtrl.ShowUI(m_entryConf.ID, m_fabaoActor);
@@ -518,7 +518,7 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_entryConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(structParam);
-			m_entryInfo = GameStaticVar.gamePlayer._0024tsd(structParam);
+			m_entryInfo = GameStaticVar.gamePlayer._0024xWd(structParam);
 		}
 	}
 

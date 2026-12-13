@@ -10,7 +10,7 @@ public abstract class ActorBufChangeBufAccumulateLevelBase : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		List<BufCategory> list = EnumerableEmptyRefs.EmptyBufCategoryList;
 		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Fm());
@@ -18,7 +18,7 @@ public abstract class ActorBufChangeBufAccumulateLevelBase : ActorBufTriggerable
 		{
 			list = configDataBufCategorySetInfo.Categories;
 		}
-		m_owner._0024ScC(list, _0024gm(), _0024Gm(), _0024hm(), _0024Hm());
+		m_owner._0024oGC(list, _0024gm(), _0024Gm(), _0024hm(), _0024Hm());
 	}
 
 	protected int _0024Fm()

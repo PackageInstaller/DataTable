@@ -56,7 +56,7 @@ public sealed class ConfigDataDanmuInfo : IMessage<ConfigDataDanmuInfo>, IMessag
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDanmuInfo()

@@ -5,21 +5,21 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompExtraHpBar : BattleActorCompBase, IBattleActorCompExtraHpBar, IBattleActorComp, ICommonActorComp, IBattleActorExtraHpBar, IBufProvider
 {
-	private IBattleActorCompBufContainer _0024Bo;
+	private IBattleActorCompBufContainer _0024xN;
 
 	public BattleActorCompExtraHpBar(IBattleActorCompOwner _1)
 		: base(_1)
 	{
 	}
 
-	public BufSrcType _0024oIC()
+	public BufSrcType _0024KnC()
 	{
 		return BufSrcType.ExtraHpBar;
 	}
 
-	public IEnumerable<int> _0024OIC()
+	public IEnumerable<int> _0024lnC()
 	{
-		int num = m_owner._0024Qcd()._0024QeC();
+		int num = m_owner._0024SGd()._0024MIC();
 		ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(num);
 		if (configDataExtraHpBarCharacterInfo == null)
 		{
@@ -28,20 +28,20 @@ public class BattleActorCompExtraHpBar : BattleActorCompBase, IBattleActorCompEx
 		return configDataExtraHpBarCharacterInfo.ExtraHpBufId;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		_0024Bo = m_owner._0024WNC();
-		m_owner._0024pcd()._0024gjC(this);
+		_0024xN = m_owner._0024TsC();
+		m_owner._0024rGd()._0024CNC(this);
 		return true;
 	}
 
-	public int _0024fFC()
+	public int _0024BkC()
 	{
-		List<ActorBufExtraHpBar> list = _0024Bo._0024wBC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar);
+		List<ActorBufExtraHpBar> list = _0024xN._0024RgC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar);
 		int num = 0;
 		foreach (ActorBufExtraHpBar item in list)
 		{
@@ -50,9 +50,9 @@ public class BattleActorCompExtraHpBar : BattleActorCompBase, IBattleActorCompEx
 		return num;
 	}
 
-	public int _0024FFC()
+	public int _0024ckC()
 	{
-		foreach (ActorBufExtraHpBar item in _0024Bo._0024wBC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar))
+		foreach (ActorBufExtraHpBar item in _0024xN._0024RgC<ActorBufExtraHpBar>(BufFuncType.BufFuncType_ExtraHpBar))
 		{
 			int num = item._0024uO();
 			if (num >= 0)

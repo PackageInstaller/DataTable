@@ -107,7 +107,7 @@ public sealed class ConfigDataFaBaoSoulSlotInfo : IMessage<ConfigDataFaBaoSoulSl
 		}
 	}
 
-	public string SlotName => ConfigDataUtils._0024kGb(NameStrKey);
+	public string SlotName => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public int GetPointLevelNum()
 	{

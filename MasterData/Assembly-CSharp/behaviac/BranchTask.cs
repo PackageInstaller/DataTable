@@ -6,22 +6,22 @@ public abstract class BranchTask : BehaviorTask
 {
 	private BehaviorTask _0024AE;
 
-	public override void _0024xuc()
+	public override void _0024tYc()
 	{
-		base._0024xuc();
+		base._0024tYc();
 		_0024AE = null;
 	}
 
-	protected override bool _0024CUc(Agent _1)
+	protected override bool _0024YYc(Agent _1)
 	{
 		return true;
 	}
 
-	protected override void _0024dUc(Agent _1, EBTStatus _1)
+	protected override void _0024zYc(Agent _1, EBTStatus _1)
 	{
 	}
 
-	public override void _0024AUc(Agent _1)
+	public override void _0024WYc(Agent _1)
 	{
 	}
 
@@ -30,13 +30,13 @@ public abstract class BranchTask : BehaviorTask
 		if (_0024AE != null)
 		{
 			_0024AE._0024qD();
-			bool flag = _0024AE._0024bUc(_1, _1, _1);
+			bool flag = _0024AE._0024xYc(_1, _1, _1);
 			if (flag && _0024AE != null)
 			{
 				BranchTask branchTask = _0024AE._0024sD();
 				while (branchTask != null && branchTask != this)
 				{
-					flag = branchTask._0024bUc(_1, _1, _1);
+					flag = branchTask._0024xYc(_1, _1, _1);
 					if (!flag)
 					{
 						return false;
@@ -49,7 +49,7 @@ public abstract class BranchTask : BehaviorTask
 		return false;
 	}
 
-	public override bool _0024bUc(Agent _1, string _1, Dictionary<uint, IInstantiatedVariable> _1)
+	public override bool _0024xYc(Agent _1, string _1, Dictionary<uint, IInstantiatedVariable> _1)
 	{
 		if (m_node._0024Pd())
 		{
@@ -60,7 +60,7 @@ public abstract class BranchTask : BehaviorTask
 			}
 			if (flag)
 			{
-				flag = base._0024bUc(_1, _1, _1);
+				flag = base._0024xYc(_1, _1, _1);
 			}
 			return flag;
 		}
@@ -76,7 +76,7 @@ public abstract class BranchTask : BehaviorTask
 			_0024AE = null;
 			while (branchTask != null)
 			{
-				eBTStatus = ((branchTask != this) ? branchTask._0024lD(_1, eBTStatus) : branchTask._0024cUc(_1, eBTStatus));
+				eBTStatus = ((branchTask != this) ? branchTask._0024lD(_1, eBTStatus) : branchTask._0024yYc(_1, eBTStatus));
 				if (eBTStatus == EBTStatus.BT_RUNNING)
 				{
 					return EBTStatus.BT_RUNNING;
@@ -91,32 +91,32 @@ public abstract class BranchTask : BehaviorTask
 		return eBTStatus;
 	}
 
-	protected override EBTStatus _0024BUc(Agent _1, EBTStatus _1)
+	protected override EBTStatus _0024XYc(Agent _1, EBTStatus _1)
 	{
 		EBTStatus eBTStatus = EBTStatus.BT_INVALID;
 		if (_0024AE != null)
 		{
 			return _0024yD(_1, _1);
 		}
-		return _0024cUc(_1, _1);
+		return _0024yYc(_1, _1);
 	}
 
 	protected EBTStatus _0024YD(Agent _1, EBTStatus _1)
 	{
 		BranchTask branchTask = null;
-		branchTask = ((!_0024AE._0024rD()._0024suc()) ? _0024AE._0024sD() : ((BranchTask)_0024AE));
+		branchTask = ((!_0024AE._0024rD()._0024oYc()) ? _0024AE._0024sD() : ((BranchTask)_0024AE));
 		_0024AE = null;
 		return branchTask?._0024lD(_1, _1) ?? EBTStatus.BT_INVALID;
 	}
 
-	protected abstract void _0024EUc(BehaviorTask _1);
+	protected abstract void _0024Azc(BehaviorTask _1);
 
-	public override BehaviorTask _0024Zuc()
+	public override BehaviorTask _0024VYc()
 	{
 		return _0024AE;
 	}
 
-	public override void _0024eUc(BehaviorTask _1)
+	public override void _0024azc(BehaviorTask _1)
 	{
 		if (_1 != null)
 		{

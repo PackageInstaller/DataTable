@@ -7,23 +7,23 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class AbysslChallengeLevel : AbysslChallengeLevelBase, IAbysslChallengeLevel, IAbysslChallengeLevelBase, ILogicDS, ILogicBaseDS
 {
-	public int _0024ZaD()
+	public int _0024yfD()
 	{
-		int num = _0024KEE();
-		if (_0024jEE() > num)
+		int num = _0024bmE();
+		if (_0024ZLE() > num)
 		{
-			num = _0024jEE();
+			num = _0024ZLE();
 		}
 		return num;
 	}
 
-	public int _0024pjB()
+	public int _0024okB()
 	{
-		int num = _0024KEE();
-		return _0024qEE(num);
+		int num = _0024bmE();
+		return _0024GmE(num);
 	}
 
-	public void _0024aAD(object _1)
+	public void _0024YfD(object _1)
 	{
 		ProAbysslChallengeLevelInfo proAbysslChallengeLevelInfo = _1 as ProAbysslChallengeLevelInfo;
 		m_levelId = proAbysslChallengeLevelInfo.LevelId;
@@ -37,7 +37,7 @@ public class AbysslChallengeLevel : AbysslChallengeLevelBase, IAbysslChallengeLe
 		m_affixIds.AddRange(proAbysslChallengeLevelInfo.AffixIds);
 		if (proAbysslChallengeLevelInfo.TopDamageCompletedInfo != null)
 		{
-			m_topDamageCompletedInfo = PBTransformer._0024Vvb(proAbysslChallengeLevelInfo.TopDamageCompletedInfo);
+			m_topDamageCompletedInfo = PBTransformer._0024aVb(proAbysslChallengeLevelInfo.TopDamageCompletedInfo);
 		}
 		m_isOpen = proAbysslChallengeLevelInfo.IsOpen;
 		m_version = proAbysslChallengeLevelInfo.Version;

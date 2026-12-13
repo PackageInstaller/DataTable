@@ -202,7 +202,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string GrowName => ConfigDataUtils._0024kGb(GrowNameStrKey);
+	public string GrowName => ConfigDataUtils._0024MGb(GrowNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CampaignNameStrKey
@@ -217,7 +217,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string CampaignName => ConfigDataUtils._0024kGb(CampaignNameStrKey);
+	public string CampaignName => ConfigDataUtils._0024MGb(CampaignNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ArenaNameStrKey
@@ -232,7 +232,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string ArenaName => ConfigDataUtils._0024kGb(ArenaNameStrKey);
+	public string ArenaName => ConfigDataUtils._0024MGb(ArenaNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CollectionNameStrKey
@@ -247,7 +247,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string CollectionName => ConfigDataUtils._0024kGb(CollectionNameStrKey);
+	public string CollectionName => ConfigDataUtils._0024MGb(CollectionNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ActivityNameStrKey
@@ -262,7 +262,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string ActivityName => ConfigDataUtils._0024kGb(ActivityNameStrKey);
+	public string ActivityName => ConfigDataUtils._0024MGb(ActivityNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBadgeTypeInfo()

@@ -83,7 +83,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleLevelUIComplement : IMes
 		}
 	}
 
-	public string StroyDesc => ConfigDataUtils._0024kGb(StroyDescStrKey);
+	public string StroyDesc => ConfigDataUtils._0024MGb(StroyDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaCTriditionalStyleLevelUIComplement()

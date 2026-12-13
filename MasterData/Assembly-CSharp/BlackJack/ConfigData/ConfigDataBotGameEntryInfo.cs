@@ -576,7 +576,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	public bool IsOldWorld()
 	{

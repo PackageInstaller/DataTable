@@ -136,7 +136,7 @@ public class TaiWuBattleChapterItemUIController : UIControllerBase
 			bool flag = false;
 			if (_1 != null && _1.IsBattle && _1 < _1.LevelIdList.Count)
 			{
-				flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024WTD(_1.LevelIdList.get_Item(_1));
+				flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024ozD(_1.LevelIdList.get_Item(_1));
 			}
 			TaiWuUnrealSeaUIUtility.SetState(_1, flag ? "Done" : "Undo");
 		}

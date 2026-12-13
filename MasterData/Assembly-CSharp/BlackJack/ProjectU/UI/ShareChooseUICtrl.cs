@@ -6,6 +6,7 @@ using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.Prefab;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Other;
 using BlackJack.ProjectU.PlayerContext;
 using BlackJack.ProjectU.SDK;
@@ -88,6 +89,8 @@ public class ShareChooseUICtrl : UIControllerBase
 		try
 		{
 			PDSDK.Instance.doSaveImageToPhotoLibrary(SDKHelper.ShareImagePath);
+			string arg = Application.dataPath + "/Screenshots";
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PCSaveSucceed), arg));
 		}
 		catch
 		{

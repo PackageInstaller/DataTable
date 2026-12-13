@@ -165,7 +165,7 @@ public sealed class LevelDesUITask(string _1) : UITask(typeof(LevelDesUITask).Na
 	{
 		if (m_battleLevelInfo != null)
 		{
-			Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+			Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 		}
 		Stop();
 	}

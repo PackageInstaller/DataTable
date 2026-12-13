@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class EquipSeparatorEntityInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, EquipSeparatorCharacterInfo> _0024xeA;
+	private Dictionary<int, EquipSeparatorCharacterInfo> _0024aEA;
 
 	[CompilerGenerated]
-	private List<int> _0024XeA;
+	private List<int> _0024AEA;
 
 	[CompilerGenerated]
-	private ConfigDataEquipSeparatorTypeInfo _0024yeA;
+	private ConfigDataEquipSeparatorTypeInfo _0024bEA;
 
 	public EquipSeparatorType ESType => (EquipSeparatorType)ESConf.ID;
 
@@ -22,12 +22,12 @@ public class EquipSeparatorEntityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xeA;
+			return _0024aEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xeA = value;
+			_0024aEA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class EquipSeparatorEntityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XeA;
+			return _0024AEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XeA = value;
+			_0024AEA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class EquipSeparatorEntityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yeA;
+			return _0024bEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024yeA = value;
+			_0024bEA = value;
 		}
 	}
 
@@ -66,7 +66,7 @@ public class EquipSeparatorEntityInfo
 		NewCharacterIds = new List<int>();
 	}
 
-	public bool _0024TGb()
+	public bool _0024wGb()
 	{
 		if (ESConf.SaveType == 1)
 		{

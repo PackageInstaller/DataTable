@@ -103,7 +103,7 @@ public class AtlasHeroListUIController : UIControllerBase
 			}
 			if (_1.FiltrateChar(GenCharacterShowInfo(configDataCharacterInfo.ID)))
 			{
-				if (gamePlayer._0024ahD(item.ID) != null)
+				if (gamePlayer._0024qmD(item.ID) != null)
 				{
 					num++;
 				}
@@ -150,7 +150,7 @@ public class AtlasHeroListUIController : UIControllerBase
 	{
 		if (!m_tempCharShowDict.TryGetValue(_1, out var value))
 		{
-			value = new CharacterShowInfo(StaticActor.Builder._0024SnB(_1, StaticActorSourceFromType.AtlasUI) as StaticActor, _1: true);
+			value = new CharacterShowInfo(StaticActor.Builder._0024NoB(_1, StaticActorSourceFromType.AtlasUI) as StaticActor, _1: true);
 			m_tempCharShowDict.set_Item(_1, value);
 		}
 		return value;

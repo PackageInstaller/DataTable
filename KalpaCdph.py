@@ -668,7 +668,7 @@ def decrypt_and_decompile_hotupdate_dll(
     decompile: bool = True,
 ) -> Optional[Path]:
     """
-    解密重建 HotUpdate/Default/Android/Assembly-CSharp.dll.bytes，
+    解密重建 HotUpdate/Default/StandaloneWindows64/Assembly-CSharp.dll.bytes，
     并使用 ilspycmd -r <dll_ref_dir> 反编译至 MasterData/Assembly-CSharp/。
     """
     if not hotupdate_dll_bytes.is_file():

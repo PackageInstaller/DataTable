@@ -40,7 +40,7 @@ public class CharInstanceDivineWeaponInfo : IEquatable<CharInstanceDivineWeaponI
 		return base.GetHashCode();
 	}
 
-	public CharInstanceDivineWeaponInfo _0024vFb()
+	public CharInstanceDivineWeaponInfo _0024XFb()
 	{
 		CharInstanceDivineWeaponInfo copy = new CharInstanceDivineWeaponInfo();
 		UnitInfos.ForEach((CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo) =>
@@ -50,7 +50,7 @@ public class CharInstanceDivineWeaponInfo : IEquatable<CharInstanceDivineWeaponI
 		return copy;
 	}
 
-	public int _0024VFb()
+	public int _0024yFb()
 	{
 		foreach (CharacterDivineWeaponEnhanceUnitInfo unitInfo in UnitInfos)
 		{

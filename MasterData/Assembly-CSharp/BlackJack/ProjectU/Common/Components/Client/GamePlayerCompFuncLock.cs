@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompFuncLock(IGamePlayerCompOwner _1) : GamePlayerCompFuncLockBase(_1), IGamePlayerCompFuncLock, IGamePlayerCompFuncLockBase, IGamePlayerComp, IGamePlayerFuncLockBase, IGamePlayerFuncLock
 {
-	private readonly Dictionary<LockedGameFunction, List<LockGameFuncParam>> _0024gBb = new Dictionary<LockedGameFunction, List<LockGameFuncParam>>();
+	private readonly Dictionary<LockedGameFunction, List<LockGameFuncParam>> _0024BDb = new Dictionary<LockedGameFunction, List<LockGameFuncParam>>();
 
-	public void _0024ksd(LockedGameFunction _1, List<LockGameFuncParam> _1)
+	public void _0024oWd(LockedGameFunction _1, List<LockGameFuncParam> _1)
 	{
-		if (!_0024gBb.TryGetValue(_1, out var value))
+		if (!_0024BDb.TryGetValue(_1, out var value))
 		{
 			value = new List<LockGameFuncParam>();
 			value.AddRange(_1);
-			_0024gBb.Add(_1, value);
+			_0024BDb.Add(_1, value);
 		}
 		else
 		{
@@ -23,15 +23,15 @@ public class GamePlayerCompFuncLock(IGamePlayerCompOwner _1) : GamePlayerCompFun
 		}
 	}
 
-	public IEnumerable<LockGameFuncParam> _0024Ksd(LockedGameFunction _1)
+	public IEnumerable<LockGameFuncParam> _0024OWd(LockedGameFunction _1)
 	{
-		_0024gBb.TryGetValue(_1, out var value);
+		_0024BDb.TryGetValue(_1, out var value);
 		return value;
 	}
 
-	public override bool _0024lsd(LockedGameFunction _1, int _1, string _1 = null)
+	public override bool _0024pWd(LockedGameFunction _1, int _1, string _1 = null)
 	{
-		if (!_0024gBb.TryGetValue(_1, out var value))
+		if (!_0024BDb.TryGetValue(_1, out var value))
 		{
 			return false;
 		}

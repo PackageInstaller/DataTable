@@ -12,22 +12,22 @@ public class CelebrityStoryGameInfo
 	public Dictionary<int, int> OriginProps = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private int _0024kBA;
+	private int _0024nBA;
 
 	[CompilerGenerated]
-	private int _0024KBA;
+	private int _0024NBA;
 
 	[CompilerGenerated]
-	private int _0024lBA;
+	private int _0024oBA;
 
 	[CompilerGenerated]
-	private int _0024LBA;
+	private int _0024OBA;
 
 	[CompilerGenerated]
-	private int _0024mBA;
+	private int _0024pBA;
 
 	[CompilerGenerated]
-	private bool _0024MBA;
+	private bool _0024PBA;
 
 	public List<CelebrityStoryEventInfo> EventHisInfos = new List<CelebrityStoryEventInfo>();
 
@@ -44,12 +44,12 @@ public class CelebrityStoryGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kBA;
+			return _0024nBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kBA = value;
+			_0024nBA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class CelebrityStoryGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KBA;
+			return _0024NBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KBA = value;
+			_0024NBA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class CelebrityStoryGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lBA;
+			return _0024oBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lBA = value;
+			_0024oBA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class CelebrityStoryGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LBA;
+			return _0024OBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LBA = value;
+			_0024OBA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class CelebrityStoryGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mBA;
+			return _0024pBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mBA = value;
+			_0024pBA = value;
 		}
 	}
 
@@ -114,16 +114,16 @@ public class CelebrityStoryGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MBA;
+			return _0024PBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MBA = value;
+			_0024PBA = value;
 		}
 	}
 
-	public CelebrityStoryBattleCompletedInfo _0024DFb(int _1, CelebrifyStoryOriginPropType _1)
+	public CelebrityStoryBattleCompletedInfo _0024fFb(int _1, CelebrifyStoryOriginPropType _1)
 	{
 		return new CelebrityStoryBattleCompletedInfo
 		{
@@ -134,13 +134,13 @@ public class CelebrityStoryGameInfo
 			SpineId = SpineId,
 			CelebrityProps = 
 			{
-				[(int)_1] = _0024EFb(_1),
-				[6] = _0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin),
-				[7] = _0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WuLi),
-				[8] = _0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_XianLu),
-				[9] = _0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_ShangYe),
-				[10] = _0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GuanLu),
-				[11] = _0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WenHua)
+				[(int)_1] = _0024gFb(_1),
+				[6] = _0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin),
+				[7] = _0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WuLi),
+				[8] = _0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_XianLu),
+				[9] = _0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_ShangYe),
+				[10] = _0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GuanLu),
+				[11] = _0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WenHua)
 			}
 		};
 	}
@@ -150,7 +150,7 @@ public class CelebrityStoryGameInfo
 		IsGameOver = false;
 	}
 
-	public bool _0024eFb(CelebrifyStoryOriginPropType _1)
+	public bool _0024FFb(CelebrifyStoryOriginPropType _1)
 	{
 		if (_1 == CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WuLi || _1 == CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_XianLu || _1 == CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_ShangYe || _1 == CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GuanLu || _1 == CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WenHua)
 		{
@@ -159,10 +159,10 @@ public class CelebrityStoryGameInfo
 		return true;
 	}
 
-	public int _0024EFb(CelebrifyStoryOriginPropType _1)
+	public int _0024gFb(CelebrifyStoryOriginPropType _1)
 	{
 		int value = 0;
-		if (_0024eFb(_1))
+		if (_0024FFb(_1))
 		{
 			CelebrityProps.TryGetValue((int)_1, out value);
 		}
@@ -170,7 +170,7 @@ public class CelebrityStoryGameInfo
 		{
 			int value2 = 0;
 			CelebrityProps.TryGetValue((int)_1, out value2);
-			value = _0024gFb(_1) + value2;
+			value = _0024HFb(_1) + value2;
 			if (value < 0)
 			{
 				value = 0;
@@ -179,9 +179,9 @@ public class CelebrityStoryGameInfo
 		return value;
 	}
 
-	public int _0024fFb(CelebrifyStoryOriginPropType _1)
+	public int _0024GFb(CelebrifyStoryOriginPropType _1)
 	{
-		if (_0024eFb(_1))
+		if (_0024FFb(_1))
 		{
 			return 0;
 		}
@@ -190,15 +190,15 @@ public class CelebrityStoryGameInfo
 		return value;
 	}
 
-	public int _0024FFb(int _1, Random _1)
+	public int _0024hFb(int _1, Random _1)
 	{
-		int num = _0024EFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_TiZi);
+		int num = _0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_TiZi);
 		double num2 = Math.Min(0.7 + 0.004 * (double)num, 1.0);
 		double num3 = Math.Max(1.0 + 0.005 * (double)num, 1.0);
 		return _1 * _1.Next((int)(num2 * 10000.0), (int)(num3 * 10000.0)) / 10000;
 	}
 
-	public int _0024gFb(CelebrifyStoryOriginPropType _1)
+	public int _0024HFb(CelebrifyStoryOriginPropType _1)
 	{
 		int result = 0;
 		switch (_1)
@@ -269,12 +269,12 @@ public class CelebrityStoryGameInfo
 		return result;
 	}
 
-	public bool _0024GFb(int _1)
+	public bool _0024iFb(int _1)
 	{
 		return EventHisInfos.FindLast((CelebrityStoryEventInfo celebrityStoryEventInfo) => celebrityStoryEventInfo.EventId == _1) != null;
 	}
 
-	public CelebrityStoryEventInfo _0024hFb()
+	public CelebrityStoryEventInfo _0024IFb()
 	{
 		if (EventHisInfos.Count == 0)
 		{
@@ -283,7 +283,7 @@ public class CelebrityStoryGameInfo
 		return EventHisInfos.get_Item(EventHisInfos.Count - 1);
 	}
 
-	public int _0024HFb(int _1, List<int> _1)
+	public int _0024jFb(int _1, List<int> _1)
 	{
 		int value = 0;
 		EventRates.TryGetValue(_1, out value);

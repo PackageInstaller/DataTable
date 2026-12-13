@@ -118,7 +118,7 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024kGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCardPoolExchangeInfo()

@@ -36,8 +36,8 @@ public class SoulAbyssNewHardSweepStageItemUIController : UIControllerBase
 	public void FillInfo(ConfigDataAbysslChallengeSweepInfo _1, bool _1, bool _1)
 	{
 		m_damageRewardItemPool.Deactive();
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024ebD();
-		WeekDropInfo weekDropInfo = GameStaticVar.gamePlayer._0024IbD(_1, abyssChallengeRoundInfo.StartTime);
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+		WeekDropInfo weekDropInfo = GameStaticVar.gamePlayer._0024hgD(_1, abyssChallengeRoundInfo.StartTime);
 		if (weekDropInfo == null)
 		{
 			return;

@@ -131,8 +131,8 @@ public sealed class ComposeSelectRewardUIController : UIControllerBase
 			}
 		}
 		int selectedTimes = m_playerContext.GamePlayer.GetSelectedTimes();
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SelectRecipeBestSelectTimes) - selectedTimes;
-		string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_ComposeSelectCardTip2);
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SelectRecipeBestSelectTimes) - selectedTimes;
+		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeSelectCardTip2);
 		if (num2 > 0)
 		{
 			m_timesText.SetActiveSafely(_1: true);
@@ -147,7 +147,7 @@ public sealed class ComposeSelectRewardUIController : UIControllerBase
 	private ConfigDataTripodDropGroupInfo GetRecipeGroupDropInfo(ConfigDataTripodSelectPoolInfo _1)
 	{
 		int groupId = _1.Groups.get_Item(_1.Groups.Count - 1).GroupId;
-		int num = m_playerContext.GamePlayer._0024VdD();
+		int num = m_playerContext.GamePlayer._0024uiD();
 		for (int i = 0; i < _1.Groups.Count; i++)
 		{
 			if (_1.Groups.get_Item(i).Level >= num)

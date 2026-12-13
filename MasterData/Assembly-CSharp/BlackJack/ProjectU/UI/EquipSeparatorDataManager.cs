@@ -68,7 +68,7 @@ public class EquipSeparatorDataManager : Singleton<EquipSeparatorDataManager>
 		{
 			return null;
 		}
-		if (!(GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, _1) is StaticActor staticActor))
+		if (!(GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, _1) is StaticActor staticActor))
 		{
 			return null;
 		}
@@ -82,7 +82,7 @@ public class EquipSeparatorDataManager : Singleton<EquipSeparatorDataManager>
 		{
 			return;
 		}
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024Hrd(m_equipSeparatorType);
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024LVd(m_equipSeparatorType);
 		bool flag = enumerable.Count() != m_actorCache.Count;
 		if (!(_1 | flag))
 		{
@@ -91,9 +91,9 @@ public class EquipSeparatorDataManager : Singleton<EquipSeparatorDataManager>
 		m_actorCache.Clear();
 		foreach (IStaticActor item in enumerable)
 		{
-			if (GameStaticVar.gamePlayer._0024QMD(m_equipSeparatorType, item._0024QeC()) is StaticActor staticActor)
+			if (GameStaticVar.gamePlayer._0024GsD(m_equipSeparatorType, item._0024MIC()) is StaticActor staticActor)
 			{
-				m_actorCache.Add(staticActor._0024QeC(), staticActor);
+				m_actorCache.Add(staticActor._0024MIC(), staticActor);
 			}
 		}
 	}

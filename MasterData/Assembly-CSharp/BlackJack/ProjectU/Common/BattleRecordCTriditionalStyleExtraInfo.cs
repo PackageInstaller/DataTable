@@ -8,7 +8,7 @@ public class BattleRecordCTriditionalStyleExtraInfo : BattleRecordExtraInfo
 
 	public int m_initSecretId;
 
-	public override int _0024CCd()
+	public override int _0024Ehd()
 	{
 		return 6;
 	}

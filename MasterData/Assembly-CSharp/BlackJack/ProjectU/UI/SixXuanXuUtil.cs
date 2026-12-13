@@ -295,7 +295,7 @@ public static class SixXuanXuUtil
 		{
 			return false;
 		}
-		_1 = activityInfo._0024FCe().AddDays(_1.UnlockDayAfterActiveStart);
+		_1 = activityInfo._0024RIe().AddDays(_1.UnlockDayAfterActiveStart);
 		return true;
 	}
 
@@ -310,7 +310,7 @@ public static class SixXuanXuUtil
 		{
 			timeSpan = TimeSpan.Zero;
 		}
-		return string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChasmBossUnlock2), UIUtility.TimeSpanToString3(timeSpan, "0"));
+		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), UIUtility.TimeSpanToString3(timeSpan, "0"));
 	}
 
 	public static SixXuanXuEntryInfo GetEntryInfo(int _1)
@@ -319,7 +319,7 @@ public static class SixXuanXuUtil
 		{
 			return null;
 		}
-		IEnumerable<SixXuanXuEntryInfo> enumerable = GameStaticVar.gamePlayer._0024Rwd();
+		IEnumerable<SixXuanXuEntryInfo> enumerable = GameStaticVar.gamePlayer._0024BbD();
 		if (enumerable == null)
 		{
 			return null;
@@ -412,7 +412,7 @@ public static class SixXuanXuUtil
 	{
 		if (_1 != null && GameStaticVar.gamePlayer != null)
 		{
-			return GameStaticVar.gamePlayer._0024RYD(_1, _1.UnlockConditions);
+			return GameStaticVar.gamePlayer._0024Pee(_1, _1.UnlockConditions);
 		}
 		return false;
 	}
@@ -656,7 +656,7 @@ public static class SixXuanXuUtil
 		{
 			return string.Empty;
 		}
-		return ConfigDataUtils._0024kGb(battleSceneConfig.SceneNameStrKey);
+		return ConfigDataUtils._0024MGb(battleSceneConfig.SceneNameStrKey);
 	}
 
 	public static string GetWinCondition(ConfigDataSixXuanXuLevelInfo _1)
@@ -666,7 +666,7 @@ public static class SixXuanXuUtil
 		{
 			return string.Empty;
 		}
-		return ConfigDataUtils._0024kGb(battleSceneConfig.AttackWinDescStrKey);
+		return ConfigDataUtils._0024MGb(battleSceneConfig.AttackWinDescStrKey);
 	}
 
 	public static List<BagItem> GetFirstRewardItems(ConfigDataSixXuanXuLevelInfo _1)
@@ -706,7 +706,7 @@ public static class SixXuanXuUtil
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024Gfd(0);
+		int num = GameStaticVar.gamePlayer._0024IJd(0);
 		return IsChallengeLevel(ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(num));
 	}
 
@@ -732,7 +732,7 @@ public static class SixXuanXuUtil
 						AchievementId = battleAchievementId,
 						Title = ((configDataSixXuanXuAchievementInfo != null) ? configDataSixXuanXuAchievementInfo.Name : string.Empty),
 						Reward = _2.get_Item(0),
-						IsComplete = GameStaticVar.gamePlayer._0024ufd(battleAchievementId)
+						IsComplete = GameStaticVar.gamePlayer._0024wJd(battleAchievementId)
 					});
 				}
 			}

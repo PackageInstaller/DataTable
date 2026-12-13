@@ -91,9 +91,9 @@ public class FaBaoDescUIItemController : UIControllerBase
 		if (unlockConds.Count > 0)
 		{
 			int num = 0;
-			foreach (IFaBaoActor item in GameStaticVar.gamePlayer._0024gnD())
+			foreach (IFaBaoActor item in GameStaticVar.gamePlayer._0024wsD())
 			{
-				if (item._0024VjC() >= unlockConds.get_Item(0).P2)
+				if (item._0024sNC() >= unlockConds.get_Item(0).P2)
 				{
 					num++;
 				}

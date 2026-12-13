@@ -6,21 +6,21 @@ namespace BlackJack.ProjectU.Common;
 public class MotseTheoryUnit
 {
 	[CompilerGenerated]
-	private int _0024RJA;
+	private int _0024cKA;
 
 	[CompilerGenerated]
-	private int _0024sJA;
+	private int _0024CKA;
 
 	[CompilerGenerated]
-	private int _0024SJA;
+	private int _0024dKA;
 
 	[CompilerGenerated]
-	private int _0024tJA;
+	private int _0024DKA;
 
 	public HashSet<int> ReceivedRewardIds = new HashSet<int>();
 
 	[CompilerGenerated]
-	private int _0024TJA;
+	private int _0024eKA;
 
 	public HashSet<int> ReceivedMissionScoreRewardIds = new HashSet<int>();
 
@@ -29,12 +29,12 @@ public class MotseTheoryUnit
 		[CompilerGenerated]
 		get
 		{
-			return _0024RJA;
+			return _0024cKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RJA = value;
+			_0024cKA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class MotseTheoryUnit
 		[CompilerGenerated]
 		get
 		{
-			return _0024sJA;
+			return _0024CKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sJA = value;
+			_0024CKA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class MotseTheoryUnit
 		[CompilerGenerated]
 		get
 		{
-			return _0024SJA;
+			return _0024dKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SJA = value;
+			_0024dKA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class MotseTheoryUnit
 		[CompilerGenerated]
 		get
 		{
-			return _0024tJA;
+			return _0024DKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tJA = value;
+			_0024DKA = value;
 		}
 	}
 
@@ -85,12 +85,12 @@ public class MotseTheoryUnit
 		[CompilerGenerated]
 		get
 		{
-			return _0024TJA;
+			return _0024eKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TJA = value;
+			_0024eKA = value;
 		}
 	}
 }

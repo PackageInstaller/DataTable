@@ -24,7 +24,7 @@ public class DamageInfo
 
 	public DamageType m_damgeType;
 
-	private SkillDamageType _0024ov;
+	private SkillDamageType _0024Rv;
 
 	public ActorSign m_damageSign;
 
@@ -56,26 +56,26 @@ public class DamageInfo
 	{
 		get
 		{
-			if (_0024ov == SkillDamageType.SkillDamageType_None)
+			if (_0024Rv == SkillDamageType.SkillDamageType_None)
 			{
 				if (m_damgeType == DamageType.Physic)
 				{
-					_0024ov = SkillDamageType.SkillDamageType_Physic;
+					_0024Rv = SkillDamageType.SkillDamageType_Physic;
 				}
 				else if (m_damgeType == DamageType.Magic)
 				{
-					_0024ov = SkillDamageType.SkillDamageType_Magic;
+					_0024Rv = SkillDamageType.SkillDamageType_Magic;
 				}
 				else
 				{
-					_0024ov = SkillDamageType.SkillDamageType_Absolute;
+					_0024Rv = SkillDamageType.SkillDamageType_Absolute;
 				}
 			}
-			return _0024ov;
+			return _0024Rv;
 		}
 		set
 		{
-			_0024ov = value;
+			_0024Rv = value;
 		}
 	}
 
@@ -113,16 +113,16 @@ public class DamageInfo
 		m_signRestraint = _1;
 		m_isIgnoreShield = _1;
 		m_sourceInfo = _1;
-		_0024ov = _1;
+		_0024Rv = _1;
 		m_extraHpBarCurIndex = _1;
 	}
 
-	public DamageInfo _0024iyA()
+	public DamageInfo _0024JyA()
 	{
-		return new DamageInfo(m_srcActor, m_destActor, m_damgeType, m_damageSign, m_damageFlag, m_showDamage, m_damage, m_shieldDamage, m_isFromCooperate, m_isFromActiveSkill, m_isFromGuardAttack, m_directSrcActor, m_signRestraint, (m_sourceInfo != null) ? m_sourceInfo._0024VEb() : null, m_isIgnoreShield, _0024ov, m_extraHpBarCurIndex);
+		return new DamageInfo(m_srcActor, m_destActor, m_damgeType, m_damageSign, m_damageFlag, m_showDamage, m_damage, m_shieldDamage, m_isFromCooperate, m_isFromActiveSkill, m_isFromGuardAttack, m_directSrcActor, m_signRestraint, (m_sourceInfo != null) ? m_sourceInfo._0024xEb() : null, m_isIgnoreShield, _0024Rv, m_extraHpBarCurIndex);
 	}
 
-	public bool _0024IyA()
+	public bool _0024kyA()
 	{
 		return m_reverseDamageInfo.Count > 0;
 	}
@@ -132,11 +132,11 @@ public class DamageInfo
 		StringBuilder stringBuilder = StrExt.GetStringBuilder();
 		if (m_srcActor != null)
 		{
-			stringBuilder.AppendFormat(" src actor:{0}", m_srcActor._0024EbC());
+			stringBuilder.AppendFormat(" src actor:{0}", m_srcActor._0024AFC());
 		}
 		if (m_destActor != null)
 		{
-			stringBuilder.AppendFormat(" dest actor:{0}", m_destActor._0024EbC());
+			stringBuilder.AppendFormat(" dest actor:{0}", m_destActor._0024AFC());
 		}
 		stringBuilder.AppendFormat(" dmg:{0} dmgType:{1} dmgFlag:{2} showDmg:{3}", AllDamage, m_damgeType, m_damageFlag, m_showDamage);
 		return stringBuilder.ToString();

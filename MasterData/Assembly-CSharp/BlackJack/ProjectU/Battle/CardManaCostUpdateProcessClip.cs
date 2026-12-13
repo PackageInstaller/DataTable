@@ -22,7 +22,7 @@ public class CardManaCostUpdateProcessClip : ActionProcessClip
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024tNb<int, Action, bool>(EventID.SouShenBattleCardCostUpdate, actionProcessCardManaCostUpdate.m_card._0024NLA(), End, isInstant);
+			Singleton<EventManager>.Instance._0024WNb<int, Action, bool>(EventID.SouShenBattleCardCostUpdate, actionProcessCardManaCostUpdate.m_card._0024sLA(), End, isInstant);
 		}
 	}
 }

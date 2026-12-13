@@ -113,13 +113,13 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 		if (ConfActivityInfo != null && ConfActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BotGame && ConfActivityInfo.OperationalActivityParms.Count > 0)
 		{
 			int p = ConfActivityInfo.OperationalActivityParms.get_Item(0).P1;
-			if (DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p).StartExchangeTime, out var result) && GameStaticVar.gamePlayer._0024Jpd() < result)
+			if (DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p).StartExchangeTime, out var result) && GameStaticVar.gamePlayer._0024NTd() < result)
 			{
 				m_preCanBuyCheck = false;
 			}
 		}
 		m_exchangeStoreItems.Clear();
-		m_exchangeStoreItems.AddRange(m_curStoreInfo._0024Shb().ToList());
+		m_exchangeStoreItems.AddRange(m_curStoreInfo._0024vhb().ToList());
 		m_exchangeStoreItems.Sort(ListItemCompare);
 		foreach (ExchangeStoreItem exchangeStoreItem in m_exchangeStoreItems)
 		{
@@ -129,7 +129,7 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 			{
 				activityItemExchangeItemUIController.EventOnExchange += OnItemClick;
 			}
-			activityItemExchangeItemUIController.ShowItem(exchangeStoreItem, (StoreId)m_curStoreInfo._0024shb(), BotGameCanBuyCheck);
+			activityItemExchangeItemUIController.ShowItem(exchangeStoreItem, (StoreId)m_curStoreInfo._0024Uhb(), BotGameCanBuyCheck);
 		}
 	}
 
@@ -147,16 +147,16 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 	private int ListItemCompare(ExchangeStoreItem _1, ExchangeStoreItem _1)
 	{
 		int _2 = 0;
-		int num = ((GameStaticVar.gamePlayer._0024VdD() >= _1._0024fhb().PlayerBuyMinLevel) ? 1 : 0);
-		int num2 = ((GameStaticVar.gamePlayer._0024VdD() >= _1._0024fhb().PlayerBuyMinLevel) ? 1 : 0) - num;
-		int num3 = _1._0024Lhb() - _1._0024Lhb();
-		int num4 = _1._0024Ehb();
-		int num5 = _1._0024Ehb();
-		int num6 = (_1._0024jhb() ? 1 : 0);
-		int num7 = (_1._0024jhb() ? 1 : 0);
+		int num = ((GameStaticVar.gamePlayer._0024uiD() >= _1._0024Hhb().PlayerBuyMinLevel) ? 1 : 0);
+		int num2 = ((GameStaticVar.gamePlayer._0024uiD() >= _1._0024Hhb().PlayerBuyMinLevel) ? 1 : 0) - num;
+		int num3 = _1._0024ohb() - _1._0024ohb();
+		int num4 = _1._0024hhb();
+		int num5 = _1._0024hhb();
+		int num6 = (_1._0024Lhb() ? 1 : 0);
+		int num7 = (_1._0024Lhb() ? 1 : 0);
 		int num8 = num6 - num7;
-		int num9 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024CnD(m_curStoreInfo._0024shb(), _1._0024Ehb(), 1, out _1, out _2)) ? 1 : 0);
-		int num10 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024CnD(m_curStoreInfo._0024shb(), _1._0024Ehb(), 1, out _1, out _2)) ? 1 : 0) - num9;
+		int num9 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024SsD(m_curStoreInfo._0024Uhb(), _1._0024hhb(), 1, out _1, out _2)) ? 1 : 0);
+		int num10 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024SsD(m_curStoreInfo._0024Uhb(), _1._0024hhb(), 1, out _1, out _2)) ? 1 : 0) - num9;
 		int result = num4 - num5;
 		if (num8 != 0)
 		{
@@ -210,26 +210,26 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(ConfActivityInfo.ID);
 			m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(ConfActivityInfo.ID));
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtActivityTime.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024gCe().ToString(text);
-			DateTime dateTime = activityInfo._0024FCe();
-			if (activityInfo._0024ECe().OperationalActivityParms.Count > 0)
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtActivityTime.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
+			DateTime dateTime = activityInfo._0024RIe();
+			if (activityInfo._0024QIe().OperationalActivityParms.Count > 0)
 			{
-				int p = activityInfo._0024ECe().OperationalActivityParms.get_Item(0).P1;
+				int p = activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
 				if (DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p).StartExchangeTime, out var result))
 				{
 					dateTime = result;
 				}
 			}
-			m_txtActivityStoreTime.text = dateTime.ToString(text) + "-" + activityInfo._0024GCe().ToString(text);
+			m_txtActivityStoreTime.text = dateTime.ToString(text) + "-" + activityInfo._0024SIe().ToString(text);
 		}
 		else if (ConfActivityInfo != null && OperateActivityUIUtil.GetActivityInfo(ConfActivityInfo.ID) != null)
 		{
 			ILBOperationalActivityBase activityInfo2 = OperateActivityUIUtil.GetActivityInfo(ConfActivityInfo.ID);
 			m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(ConfActivityInfo.ID));
-			string text2 = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtActivityTime.text = activityInfo2._0024FCe().ToString(text2) + "-" + activityInfo2._0024gCe().ToString(text2);
-			m_txtActivityStoreTime.text = activityInfo2._0024FCe().ToString(text2) + "-" + activityInfo2._0024GCe().ToString(text2);
+			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtActivityTime.text = activityInfo2._0024RIe().ToString(text2) + "-" + activityInfo2._0024sIe().ToString(text2);
+			m_txtActivityStoreTime.text = activityInfo2._0024RIe().ToString(text2) + "-" + activityInfo2._0024SIe().ToString(text2);
 		}
 		else
 		{

@@ -58,8 +58,8 @@ public class FengShenRoundDayNoticeUIController : UIControllerBase
 		m_heroState.SetToUIStateExtra(flag ? "NeZha" : "YangJian");
 		int num = Mathf.Max(FengShenGameUtil.GetServerTotalDay(), 0);
 		bool flag2 = FengShenGameUtil.IsNextDayBattleDay();
-		string text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTip7), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
-		string text2 = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_FengShenTip3), FengShenGameUtil.GetBattleDayTimer(1), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
+		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip7), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
+		string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip3), FengShenGameUtil.GetBattleDayTimer(1), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
 		m_timeTxt.text = (flag2 ? text : text2);
 		int totalDayOfRound = GetTotalDayOfRound(roundInfo.Round);
 		CommonUIStateController progressStateCtrl = m_progressStateCtrl;

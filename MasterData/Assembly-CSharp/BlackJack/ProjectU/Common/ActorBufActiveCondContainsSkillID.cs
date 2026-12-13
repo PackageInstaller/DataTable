@@ -32,15 +32,15 @@ public class ActorBufActiveCondContainsSkillID : ActorBufActiveCondBase
 		}
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (_1._0024al() == null || _1._0024al()._0024JCC() == null)
+		if (_1._0024al() == null || _1._0024al()._0024fhC() == null)
 		{
 			return false;
 		}
-		foreach (ActorSkillBase item in _1._0024al()._0024JCC())
+		foreach (ActorSkillBase item in _1._0024al()._0024fhC())
 		{
-			if (_0024jG.Contains(item._0024AoC()))
+			if (_0024jG.Contains(item._0024XsC()))
 			{
 				return true;
 			}

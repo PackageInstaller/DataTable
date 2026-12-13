@@ -12,7 +12,7 @@ public static class ConfigDataBattleReportWallPlayerNameReflection
 
 	static ConfigDataBattleReportWallPlayerNameReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            CipDb25maWdEYXRhQmF0dGxlUmVwb3J0V2FsbFBsYXllck5hbWUucHJvdG8S\n            FEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3Rv\n            GhNTdWJEYXRhRGVmaW5lLnByb3RvIkYKJENvbmZpZ0RhdGFCYXR0bGVSZXBv\n            cnRXYWxsUGxheWVyTmFtZRIKCgJJRBgCIAEoBRISCgpOYW1lU3RyS2V5GAMg\n            ASgJYgZwcm90bzM="), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            CipDb25maWdEYXRhQmF0dGxlUmVwb3J0V2FsbFBsYXllck5hbWUucHJvdG8S\r\n            FEJsYWNrSmFjay5Db25maWdEYXRhGhZDb25maWdUeXBlRGVmaW5lLnByb3Rv\r\n            GhNTdWJEYXRhRGVmaW5lLnByb3RvIkYKJENvbmZpZ0RhdGFCYXR0bGVSZXBv\r\n            cnRXYWxsUGxheWVyTmFtZRIKCgJJRBgCIAEoBRISCgpOYW1lU3RyS2V5GAMg\r\n            ASgJYgZwcm90bzM="), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

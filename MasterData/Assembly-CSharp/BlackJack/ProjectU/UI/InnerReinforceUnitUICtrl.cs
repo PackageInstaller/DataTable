@@ -107,24 +107,24 @@ public class InnerReinforceUnitUICtrl : MonoBehaviour, IInnerUpgradeUnitInfoUICo
 		m_uiCtrl.m_stateCtrl.SetToUIStateExtra("Show", false, false);
 		m_charId = _1;
 		m_reinforceId = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
 		if (m_reinforceId == 0)
 		{
-			m_reinforceId = staticActor._0024mGd().ReInforceIds.get_Item(0);
+			m_reinforceId = staticActor._0024Old().ReInforceIds.get_Item(0);
 		}
 		ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(_1);
-		int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024FbC(), _1: true);
+		int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024BFC(), _1: true);
 		if (m_skillUIInfo == null)
 		{
 			m_skillUIInfo = new SkillUIInfo(skillId, SkillTypeEnum.PositiveSkill);
 		}
 		else
 		{
-			m_skillUIInfo._0024vSb(skillId, SkillTypeEnum.PositiveSkill);
+			m_skillUIInfo._0024ZSb(skillId, SkillTypeEnum.PositiveSkill);
 		}
-		bool flag = staticActor._0024ICC().Any();
+		bool flag = staticActor._0024ehC().Any();
 		m_uiCtrl.m_skillIconState.SetToUIStateExtra(flag ? "Normal" : "Grey");
-		string text = SkillUIInfo._0024VSb(skillId, SkillTypeEnum.PositiveSkill);
+		string text = SkillUIInfo._0024atb(skillId, SkillTypeEnum.PositiveSkill);
 		m_uiCtrl.m_skillIcon.sprite = AssetUtility.GetSprite(text);
 		Text text2 = m_uiCtrl.m_descText;
 		if (ShowFormatSkillDesc(m_skillUIInfo))
@@ -138,18 +138,18 @@ public class InnerReinforceUnitUICtrl : MonoBehaviour, IInnerUpgradeUnitInfoUICo
 		{
 			m_uiCtrl.m_skillStateUI.SetToUIStateExtra("Done");
 		}
-		else if (!staticActor._0024HCC(_1, out _2))
+		else if (!staticActor._0024dhC(_1, out _2))
 		{
 			m_uiCtrl.m_skillStateUI.SetToUIStateExtra("Locked");
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_uiCtrl.m_lockGroupTxt, 2);
-			UpdateUnlockInfo(0, StringTableId.StringTableId_ReinforceTips14.GetString(), staticActor._0024FbC() >= 4);
-			UpdateUnlockInfo(1, StringTableId.StringTableId_ReinforceTips15.GetString(), staticActor._0024EHd() >= 1.0);
+			UpdateUnlockInfo(0, StringTableId.StringTableId_ReinforceTips14.GetString(), staticActor._0024BFC() >= 4);
+			UpdateUnlockInfo(1, StringTableId.StringTableId_ReinforceTips15.GetString(), staticActor._0024hmd() >= 1.0);
 		}
 		else
 		{
 			m_uiCtrl.m_skillStateUI.SetToUIStateExtra("Normal");
 			UpdateMaterials(_1, configDataCharacterReInforceInfo.UnlockNeedItems);
-			bool flag2 = GameStaticVar.gamePlayer._0024ucD(configDataCharacterReInforceInfo.UnlockNeedItems);
+			bool flag2 = GameStaticVar.gamePlayer._0024ShD(configDataCharacterReInforceInfo.UnlockNeedItems);
 			m_uiCtrl.m_confirmBtnState.SetToUIStateExtra(flag2 ? "Normal" : "Grey");
 		}
 	}

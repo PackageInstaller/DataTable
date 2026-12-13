@@ -16,7 +16,7 @@ public class CommonActorCompShield : CommonActorCompBase, ICommonActorCompShield
 		: base(_1)
 	{
 		_0024Ek = _1;
-		int num = _0024Ek._0024yMC();
+		int num = _0024Ek._0024vrC();
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 		if (configDataCharacterInfo.ShieldId > 0)
 		{
@@ -24,49 +24,49 @@ public class CommonActorCompShield : CommonActorCompBase, ICommonActorCompShield
 		}
 	}
 
-	public override bool _0024GIC()
+	public override bool _0024dnC()
 	{
-		if (!base._0024GIC())
+		if (!base._0024dnC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024hIC()
+	public override bool _0024DnC()
 	{
-		if (!base._0024hIC())
+		if (!base._0024DnC())
 		{
 			return false;
 		}
-		_0024ek = m_owner._0024Ocd();
-		if (_0024AkC() && _0024Dk.ShieldHpAddByHpMaxPercent > 0)
+		_0024ek = m_owner._0024QGd();
+		if (_0024xoC() && _0024Dk.ShieldHpAddByHpMaxPercent > 0)
 		{
 			_0024fk = new SimplePropertiesProvider(new CommonPropertyInfo[1]
 			{
 				new CommonPropertyInfo(PropertiesId.PropertiesId_ShieldHpAddByHpMaxPercent, _0024Dk.ShieldHpAddByHpMaxPercent)
 			});
-			m_owner._0024Ocd()._0024zJC(_0024fk);
-			m_owner._0024lAC()._0024zJC(_0024fk);
+			m_owner._0024QGd()._0024VoC(_0024fk);
+			m_owner._0024hfC()._0024VoC(_0024fk);
 		}
 		return true;
 	}
 
-	public bool _0024AkC()
+	public bool _0024xoC()
 	{
 		return _0024Dk != null;
 	}
 
-	public int _0024bkC()
+	public int _0024XoC()
 	{
-		if (!_0024AkC())
+		if (!_0024xoC())
 		{
 			return 0;
 		}
-		return (int)(long)_0024ek._0024ubC(PropertiesId.PropertiesId_ShieldHpMax_F);
+		return (int)(long)_0024ek._0024qFC(PropertiesId.PropertiesId_ShieldHpMax_F);
 	}
 
-	public ConfigDataBattleActorShieldInfo _0024BkC()
+	public ConfigDataBattleActorShieldInfo _0024yoC()
 	{
 		return _0024Dk;
 	}

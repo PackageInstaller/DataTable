@@ -28,14 +28,14 @@ public class DialogueBehaviour : PlayableBehaviour
 	{
 		Debug.Log("[Dialogue] Init.");
 		director = _1.GetGraph().GetResolver() as PlayableDirector;
-		Singleton<EventManager>.Instance._0024MNb(EventID.Timeline_Dialog_Resume, ResumeTimeline);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Timeline_Dialog_Resume, ResumeTimeline);
 	}
 
 	public override void OnBehaviourPlay(Playable _1, FrameData _1)
 	{
 		meState = E_STATE.E_PLAY;
 		Debug.Log("[Dialogue] Play. ID: " + dialogueId);
-		Singleton<EventManager>.Instance._0024sNb(EventID.Timeline_Dialog_Open, dialogueId);
+		Singleton<EventManager>.Instance._0024VNb(EventID.Timeline_Dialog_Open, dialogueId);
 		if (Application.isPlaying && hasToPause)
 		{
 			pauseScheduled = true;
@@ -51,11 +51,11 @@ public class DialogueBehaviour : PlayableBehaviour
 			{
 				pauseScheduled = false;
 				PauseTimeline();
-				Singleton<EventManager>.Instance._0024RNb(EventID.Timeline_Dialog_Pause);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Timeline_Dialog_Pause);
 			}
 			else
 			{
-				Singleton<EventManager>.Instance._0024RNb(EventID.Timeline_Dialog_Close);
+				Singleton<EventManager>.Instance._0024vNb(EventID.Timeline_Dialog_Close);
 			}
 			Debug.Log("[Dialogue] End....ID: " + dialogueId);
 			meState = E_STATE.E_END;
@@ -64,7 +64,7 @@ public class DialogueBehaviour : PlayableBehaviour
 
 	public override void OnPlayableDestroy(Playable _1)
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Timeline_Dialog_Resume, ResumeTimeline);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Timeline_Dialog_Resume, ResumeTimeline);
 		Debug.Log("[Dialogue] Destroy.");
 		base.OnPlayableDestroy(_1);
 	}
@@ -84,6 +84,6 @@ public class DialogueBehaviour : PlayableBehaviour
 			director.playableGraph.GetRootPlayable(0).SetSpeed(1.0);
 		}
 		pauseScheduled = false;
-		Singleton<EventManager>.Instance._0024RNb(EventID.Timeline_Dialog_Close);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Timeline_Dialog_Close);
 	}
 }

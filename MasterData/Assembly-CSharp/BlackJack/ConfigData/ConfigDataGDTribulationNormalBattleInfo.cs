@@ -124,7 +124,7 @@ public sealed class ConfigDataGDTribulationNormalBattleInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string SceneDesc => ConfigDataUtils._0024kGb(SceneDescStrKey);
+	public string SceneDesc => ConfigDataUtils._0024MGb(SceneDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationNormalBattleInfo()

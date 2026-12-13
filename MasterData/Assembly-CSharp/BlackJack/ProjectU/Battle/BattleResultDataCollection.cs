@@ -273,7 +273,7 @@ public class BattleResultDataCollection
 	{
 		get
 		{
-			ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024dUb(battleType, battleConfigId);
+			ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024HUb(battleType, battleConfigId);
 			if (configDataWayPointEventInfo != null && configDataWayPointEventInfo.EventType == WayPointEventType.WayPointEventType_Fortuitous)
 			{
 				return gainTreasureCount;
@@ -310,29 +310,29 @@ public class BattleResultDataCollection
 	public void CollectFromGamePlayer()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		prePlayerExp = projectUPlayerContext.GamePlayer._0024WdD();
-		prePlayerLevel = projectUPlayerContext.GamePlayer._0024VdD();
-		preMoneyCount = projectUPlayerContext.GamePlayer._0024BeD(CurrencyType.CurrencyType_Gold);
-		preArenaLevel = projectUPlayerContext.GamePlayer._0024gOd();
-		preArenaExp = projectUPlayerContext.GamePlayer._0024fOd();
-		preVictoryPoint = projectUPlayerContext.GamePlayer._0024eOd();
-		abyssLevelId = projectUPlayerContext.GamePlayer._0024hfd()[0];
+		prePlayerExp = projectUPlayerContext.GamePlayer._0024viD();
+		prePlayerLevel = projectUPlayerContext.GamePlayer._0024uiD();
+		preMoneyCount = projectUPlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
+		preArenaLevel = projectUPlayerContext.GamePlayer._0024ktd();
+		preArenaExp = projectUPlayerContext.GamePlayer._0024jtd();
+		preVictoryPoint = projectUPlayerContext.GamePlayer._0024itd();
+		abyssLevelId = projectUPlayerContext.GamePlayer._0024jJd()[0];
 		SoulAbyssGroupInfo soulAbyssGroupInfo = Singleton<UnchartedManager>.Instance.GetGroupList(GameFunctionType.GameFunctionType_AbysslChallenge).Cast<SoulAbyssGroupInfo>().ToList()
 			.Find((SoulAbyssGroupInfo soulAbyssGroupInfo2) => soulAbyssGroupInfo2.LevelConfig.ID == abyssLevelId && soulAbyssGroupInfo2.isOpened);
 		if (soulAbyssGroupInfo != null)
 		{
-			preTotalBossDamage = soulAbyssGroupInfo.AbyssChangeLevel._0024KEE();
+			preTotalBossDamage = soulAbyssGroupInfo.AbyssChangeLevel._0024bmE();
 		}
-		if (battleType == BattleType.BattleType_AbysslChallengeNewHard && projectUPlayerContext.GamePlayer._0024ebD() != null)
+		if (battleType == BattleType.BattleType_AbysslChallengeNewHard && projectUPlayerContext.GamePlayer._0024CgD() != null)
 		{
-			preTotalBossDamage = projectUPlayerContext.GamePlayer._0024ebD().SecondTopDamage;
+			preTotalBossDamage = projectUPlayerContext.GamePlayer._0024CgD().SecondTopDamage;
 		}
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024fyd();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
 		if (tearlessGateGameInfo != null)
 		{
 			preTearlessEnergy = tearlessGateGameInfo.FatigueValue;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024cAD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024AFD();
 		if (peakArenaPlayerInfo != null)
 		{
 			peakArenaResultFeatureData.prePeakArenaGrade = peakArenaPlayerInfo.Grade;
@@ -345,12 +345,12 @@ public class BattleResultDataCollection
 		{
 			Debug.LogError("[Result]GetPeakArenaPlayerInfo is Null");
 		}
-		ArenaPlayerInfo arenaPlayerInfo = projectUPlayerContext.GamePlayer._0024KBD();
+		ArenaPlayerInfo arenaPlayerInfo = projectUPlayerContext.GamePlayer._0024jGD();
 		if (arenaPlayerInfo != null)
 		{
 			preReputationValue = arenaPlayerInfo.Points;
 			preWinPointValue = arenaPlayerInfo.VictoryPoints;
-			isAuto = projectUPlayerContext.GamePlayer._0024RBD()?.IsAutoBattle ?? false;
+			isAuto = projectUPlayerContext.GamePlayer._0024qGD()?.IsAutoBattle ?? false;
 		}
 	}
 
@@ -363,19 +363,19 @@ public class BattleResultDataCollection
 		}
 		needAppraise = false;
 		battleConfigId = _1.m_battleSceneId;
-		statInfo = Singleton<BattleManager>.Instance.mainBattle._0024eyC();
+		statInfo = Singleton<BattleManager>.Instance.mainBattle._0024gCd();
 		isGiveUp = _1.m_isGiveUp;
 		isWin = TeamUtility.IsFriendTeamType(_1.m_winTeam.GetValueOrDefault());
 		isDraw = _1.m_isAllAlive;
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.m_battleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			starStrList.Add(ConfigDataUtils._0024KGb(StringTableId.StringTableId_BattleWinText));
-			starStrList.Add(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarTurnMax), configDataBattleSceneInfo.StarTurnMax));
-			starStrList.Add(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_StarDeadMax), configDataBattleSceneInfo.StarDeadMax));
+			starStrList.Add(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleWinText));
+			starStrList.Add(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarTurnMax), configDataBattleSceneInfo.StarTurnMax));
+			starStrList.Add(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarDeadMax), configDataBattleSceneInfo.StarDeadMax));
 			needAppraise = configDataBattleSceneInfo.StarDeadMax > 0 || configDataBattleSceneInfo.StarTurnMax > 0;
 		}
-		ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE = Singleton<ProjectUGameStateMachine>.Instance._0024DOb();
+		ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE = Singleton<ProjectUGameStateMachine>.Instance._0024hOb();
 		returnTarget = ((e_GAMESTATE == ProjectUGameStateMachine.E_GAMESTATE.E_CAMP) ? EReturnTarget.Camp : EReturnTarget.WorldMap);
 		if (battleType == BattleType.BattleType_Halloween || battleType == BattleType.BattleType_DivineWeapon || battleType == BattleType.BattleType_YiJianLu || battleType == BattleType.BattleType_SouShenNormal || battleType == BattleType.BattleType_SouShenMonsterRefiner || battleType == BattleType.BattleType_SouShenBoss || battleType == BattleType.BattleType_SouShenPVPFast || battleType == BattleType.BattleType_FengShen)
 		{
@@ -393,14 +393,14 @@ public class BattleResultDataCollection
 		{
 			returnTarget = EReturnTarget.Camp;
 		}
-		else if (battleType == BattleType.BattleType_Crossword && GameStaticVar.gamePlayer._0024hfd()[1] != 0)
+		else if (battleType == BattleType.BattleType_Crossword && GameStaticVar.gamePlayer._0024jJd()[1] != 0)
 		{
 			returnTarget = EReturnTarget.SpringFestival;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024cTD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
 		if (iLBOperationalActivityBase != null)
 		{
-			int p = iLBOperationalActivityBase._0024ECe().OperationalActivityParms.get_Item(0).P2;
+			int p = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P2;
 			ConfigDataIntegrationActivityJump configDataIntegrationActivityJump = ConfigDataLoader.Instance.GetConfigDataIntegrationActivityJump(p);
 			if (configDataIntegrationActivityJump != null && configDataIntegrationActivityJump.BattleTypeList.Contains(battleType))
 			{
@@ -412,7 +412,7 @@ public class BattleResultDataCollection
 	private EReturnTarget GetUnrealSeaReturnTarget(EReturnTarget _1)
 	{
 		EReturnTarget eReturnTarget = _1;
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = BattleHelper._0024DUb(battleType, battleConfigId);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = BattleHelper._0024iUb(battleType, battleConfigId);
 		if (configDataUnrealSeaLevelInfo != null && configDataUnrealSeaLevelInfo.UI == UnrealSeaUI.UnrealSeaUI_SpringLevel)
 		{
 			eReturnTarget = EReturnTarget.SpringFestival;
@@ -427,7 +427,7 @@ public class BattleResultDataCollection
 	private EReturnTarget GetWayPointReturnTarget()
 	{
 		EReturnTarget eReturnTarget = EReturnTarget.WorldMap;
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024dUb(battleType, battleConfigId);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024HUb(battleType, battleConfigId);
 		if (configDataWayPointEventInfo != null)
 		{
 			ConfigDataWorldMapInfo worldMapInfoByEvent = WorldMapUtil.GetWorldMapInfoByEvent(configDataWayPointEventInfo);
@@ -476,7 +476,7 @@ public class BattleResultDataCollection
 		{
 			return;
 		}
-		int num = Singleton<BattleManager>.Instance.mainBattle._0024HUC();
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024JzC();
 		bool useWorldRiftTicket = Singleton<BattleManager>.Instance.UseWorldRiftTicket;
 		bool flag = ((num & 1) > 0) | useWorldRiftTicket;
 		bool flag2 = ((num & 2) > 0) | useWorldRiftTicket;
@@ -502,7 +502,7 @@ public class BattleResultDataCollection
 		{
 			return;
 		}
-		string key = projectUPlayerContext.GamePlayer._0024PeD();
+		string key = projectUPlayerContext.GamePlayer._0024ojD();
 		List<int> value = null;
 		if (!statInfo.m_userId2FormationCharIds.TryGetValue(key, out value))
 		{
@@ -510,14 +510,14 @@ public class BattleResultDataCollection
 		}
 		foreach (int item2 in value)
 		{
-			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024ahD(item2);
+			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(item2);
 			if (staticActor != null)
 			{
 				ActorResultInfo item = new ActorResultInfo
 				{
-					id = staticActor._0024QeC(),
-					preExp = staticActor._0024bGd(),
-					preLevel = staticActor._0024fbC()
+					id = staticActor._0024MIC(),
+					preExp = staticActor._0024Dld(),
+					preLevel = staticActor._0024bFC()
 				};
 				actorInfoList.Add(item);
 			}
@@ -901,7 +901,7 @@ public class BattleResultDataCollection
 	{
 		result = _1.result;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		winPointValue = projectUPlayerContext.GamePlayer._0024KBD().VictoryPoints;
+		winPointValue = projectUPlayerContext.GamePlayer._0024jGD().VictoryPoints;
 		reputationValue = preReputationValue + _1.ArenaPointValueChanged;
 		needShowArenaSweep = isWin;
 		UpdateRewardList(_1.Rewards, normalRewardList);
@@ -912,8 +912,8 @@ public class BattleResultDataCollection
 	{
 		result = _1.Result;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		reputationValue = projectUPlayerContext.GamePlayer._0024KBD().Points;
-		winPointValue = projectUPlayerContext.GamePlayer._0024KBD().VictoryPoints;
+		reputationValue = projectUPlayerContext.GamePlayer._0024jGD().Points;
+		winPointValue = projectUPlayerContext.GamePlayer._0024jGD().VictoryPoints;
 		needShowArenaSweep = true;
 		UpdateRewardList(_1.rewards, normalRewardList);
 		UpdateAchievementIdList(null);
@@ -1450,7 +1450,7 @@ public class BattleResultDataCollection
 		{
 			m_type = ItemType.ItemType_Currency,
 			m_itemId = 1,
-			m_count = (int)(GameStaticVar.gamePlayer._0024BeD(CurrencyType.CurrencyType_Gold) - preMoneyCount)
+			m_count = (int)(GameStaticVar.gamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) - preMoneyCount)
 		};
 	}
 
@@ -1475,13 +1475,13 @@ public class BattleResultDataCollection
 			BagItem bagItem = _1.get_Item(i);
 			if (bagItem.m_type == ItemType.ItemType_Character)
 			{
-				BagItemHelper._0024oKB(_1, bagItem);
+				BagItemHelper._0024nLB(_1, bagItem);
 			}
 			else if (bagItem.ItemConfig.DirectUse)
 			{
 				if (ConfigDataLoader.Instance.GetConfigDataItemInfo(bagItem.m_itemId).FunType != ItemFunType.ItemFunType_TreasureBox)
 				{
-					BagItemHelper._0024oKB(_1, bagItem);
+					BagItemHelper._0024nLB(_1, bagItem);
 				}
 			}
 			else if (bagItem.m_type == ItemType.ItemType_Currency)
@@ -1489,16 +1489,16 @@ public class BattleResultDataCollection
 				if (bagItem.m_itemId == 1)
 				{
 					preMoneyCount += bagItem.m_count;
-					BagItemHelper._0024oKB(_1, bagItem);
+					BagItemHelper._0024nLB(_1, bagItem);
 				}
 				else
 				{
-					BagItemHelper._0024oKB(_1, bagItem);
+					BagItemHelper._0024nLB(_1, bagItem);
 				}
 			}
 			else
 			{
-				BagItemHelper._0024oKB(_1, bagItem);
+				BagItemHelper._0024nLB(_1, bagItem);
 			}
 		}
 		_1.Sort(UIUtility.OnBagItemSort);
@@ -1574,7 +1574,7 @@ public class BattleResultDataCollection
 
 	private bool IsGaindedTreasure(int _1)
 	{
-		foreach (int item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Ofd())
+		foreach (int item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024QJd())
 		{
 			if (_1 == item)
 			{

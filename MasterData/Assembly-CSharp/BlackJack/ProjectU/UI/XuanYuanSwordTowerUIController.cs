@@ -172,7 +172,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 	{
 		m_towerId = _1;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame == null)
 		{
 			return;
@@ -194,7 +194,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			int _2 = 0;
 			foreach (ClimbTowerWayPointInitInfo item in nextFloorWayPointInitInfos)
 			{
-				bool flag = projectUPlayerContext.GamePlayer._0024sID(_1, item.WayPointId, out _2);
+				bool flag = projectUPlayerContext.GamePlayer._0024ioD(_1, item.WayPointId, out _2);
 				ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(item.InitEventId);
 				if (flag || !configDataClimbTowerEventInfo.IsHideWayPoint)
 				{
@@ -208,7 +208,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			int _3 = 0;
 			foreach (ClimbTowerWayPointInitInfo tmpWaypointId in m_tmpWaypointIds)
 			{
-				if (projectUPlayerContext.GamePlayer._0024sID(_1, tmpWaypointId.WayPointId, out _3))
+				if (projectUPlayerContext.GamePlayer._0024ioD(_1, tmpWaypointId.WayPointId, out _3))
 				{
 					climbTowerWayPointInitInfo = tmpWaypointId;
 					break;
@@ -276,7 +276,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 	public void UpdateAreaStep(int _1, int _1, int _1)
 	{
 		m_stepText.text = $"{_1}/{_1}";
-		m_areaText.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanTowerArea), UIUtility.GetChineseNumbers(_1));
+		m_areaText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerArea), UIUtility.GetChineseNumbers(_1));
 	}
 
 	public void UpdateBgStoneColor(int _1, int _1)
@@ -295,7 +295,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		Text text = ((null != transform) ? transform.GetComponent<Text>() : null);
 		if (null != text)
 		{
-			text.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanEnterAreaTip), UIUtility.GetChineseNumbers(_1));
+			text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanEnterAreaTip), UIUtility.GetChineseNumbers(_1));
 		}
 		m_floorCtrl.SetToUIStateExtra("ShowWithoutItem");
 	}
@@ -303,7 +303,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 	public void ShowEnterTowerResource(int _1)
 	{
 		m_floorCtrl.SetToUIStateExtra("Show");
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
 		if (climbTowerGame == null)
 		{
 			return;
@@ -312,7 +312,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 		Text text = ((null != transform) ? transform.GetComponent<Text>() : null);
 		if (null != text)
 		{
-			text.text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), UIUtility.GetChineseNumbers(climbTowerGame.GetDifficulty()));
+			text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), UIUtility.GetChineseNumbers(climbTowerGame.GetDifficulty()));
 		}
 		Transform transform2 = m_floorCtrl.transform.Find("ItemGroup/Item1/Text");
 		Transform transform3 = m_floorCtrl.transform.Find("ItemGroup/Item2");
@@ -324,7 +324,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			if (gameCurrencyCount > 0)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)currencyType);
-				transform2.GetComponent<Text>().text = ConfigDataUtils._0024kGb(configDataItemInfo.ItemNameStrKey) + "+" + gameCurrencyCount;
+				transform2.GetComponent<Text>().text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) + "+" + gameCurrencyCount;
 			}
 		}
 		if (!(null != transform3))
@@ -340,7 +340,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 			Transform transform5 = transform3.Find("ImageIcon");
 			if (null != transform4 && configDataClimbTowerTreasureCardInfo != null)
 			{
-				transform4.GetComponent<Text>().text = ConfigDataUtils._0024kGb(configDataClimbTowerTreasureCardInfo.NameStrKey);
+				transform4.GetComponent<Text>().text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardInfo.NameStrKey);
 			}
 			if (null != transform5 && configDataClimbTowerTreasureCardInfo != null)
 			{
@@ -352,7 +352,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 	public void UpdateCurrency(bool _1 = false)
 	{
 		m_energyCtrl.UpdatePlayerResource();
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_towerId) : null);
 		if (climbTowerGame != null)
 		{
 			if (_1)
@@ -473,7 +473,7 @@ public class XuanYuanSwordTowerUIController : UIControllerBase
 
 	private void OnDifficultyBtnClick(UIControllerBase _1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024OID(m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(m_towerId) : null);
 		if (climbTowerGame == null)
 		{
 			return;

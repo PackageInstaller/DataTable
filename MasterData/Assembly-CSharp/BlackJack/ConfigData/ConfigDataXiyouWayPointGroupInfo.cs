@@ -95,7 +95,7 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouWayPointGroupInfo()

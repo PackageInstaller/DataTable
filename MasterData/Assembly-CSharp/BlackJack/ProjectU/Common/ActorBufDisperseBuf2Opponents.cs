@@ -9,7 +9,7 @@ public class ActorBufDisperseBuf2Opponents : ActorBufDisperseBuf4Targets
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollector(this, _0024co(), _0024Co());
 	}
@@ -24,12 +24,12 @@ public class ActorBufDisperseBuf2Opponents : ActorBufDisperseBuf4Targets
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024oGC()
+	protected override int _0024KlC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024OGC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

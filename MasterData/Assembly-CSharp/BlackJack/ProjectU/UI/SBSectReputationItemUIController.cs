@@ -55,7 +55,7 @@ public class SBSectReputationItemUIController : ScrollItemBaseUIController
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024WyD();
+		int num = projectUPlayerContext.GamePlayer._0024UDe();
 		bool flag = _1.Level <= num;
 		bool flag2 = SBSectHomeUIUtil.CanGetReputationLevelReward(_1);
 		m_stateCtrl.SetToUIStateExtra(flag ? "Already" : "Normal");

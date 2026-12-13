@@ -23,7 +23,7 @@ public class Variables
 		return m_variables.ContainsKey(_1);
 	}
 
-	public virtual IInstantiatedVariable _0024mUc(uint _1)
+	public virtual IInstantiatedVariable _0024izc(uint _1)
 	{
 		if (m_variables != null && m_variables.ContainsKey(_1))
 		{
@@ -32,7 +32,7 @@ public class Variables
 		return null;
 	}
 
-	public virtual void _0024MUc(uint _1, IInstantiatedVariable _1, int _1)
+	public virtual void _0024Izc(uint _1, IInstantiatedVariable _1, int _1)
 	{
 		m_variables.set_Item(_1, _1);
 	}
@@ -61,7 +61,7 @@ public class Variables
 		while (enumerator.MoveNext())
 		{
 			uint current = enumerator.Current;
-			IInstantiatedVariable value = m_variables.get_Item(current)._0024duc();
+			IInstantiatedVariable value = m_variables.get_Item(current)._0024zyc();
 			_1.m_variables.set_Item(current, value);
 		}
 		if (_1 != null)
@@ -70,7 +70,7 @@ public class Variables
 			while (enumerator.MoveNext())
 			{
 				uint current2 = enumerator.Current;
-				m_variables.get_Item(current2)._0024Duc(_1);
+				m_variables.get_Item(current2)._0024Zyc(_1);
 			}
 		}
 	}
@@ -78,11 +78,11 @@ public class Variables
 	private void _0024Ze(ISerializableNode _1)
 	{
 		CSerializationID cSerializationID = new CSerializationID("vars");
-		ISerializableNode serializableNode = _1._0024Juc(cSerializationID);
+		ISerializableNode serializableNode = _1._0024FYc(cSerializationID);
 		Dictionary<uint, IInstantiatedVariable>.ValueCollection.Enumerator enumerator = m_variables.Values.GetEnumerator();
 		while (enumerator.MoveNext())
 		{
-			enumerator.Current._0024euc(serializableNode);
+			enumerator.Current._0024aYc(serializableNode);
 		}
 	}
 }

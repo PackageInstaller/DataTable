@@ -68,14 +68,14 @@ public class DestinyUICommonPartController : UIControllerBase
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (m_curShowActor != null)
 		{
-			m_txtFetterPts.text = m_curShowActor._0024jgd().ToString();
+			m_txtFetterPts.text = m_curShowActor._0024LKd().ToString();
 		}
 	}
 
 	public void OnShowHeroList()
 	{
 		m_rootUIState.SetToUIStateExtra("HeroList");
-		m_heroLstCtrl.Show(m_curShowActor._0024QeC());
+		m_heroLstCtrl.Show(m_curShowActor._0024MIC());
 	}
 
 	public void HideHeroList()

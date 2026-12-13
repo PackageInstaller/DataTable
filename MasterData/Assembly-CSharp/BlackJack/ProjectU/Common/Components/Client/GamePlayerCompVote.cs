@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompVote : GamePlayerCompVoteBase, IGamePlayerCompVote, IGamePlayerCompVoteBase, IGamePlayerComp, IGamePlayerVoteBase, IGamePlayerVote
 {
-	private IVoteDataContainer _0024HDb;
+	private IVoteDataContainer _0024FFb;
 
 	public GamePlayerCompVote(IGamePlayerCompOwner _1)
 		: base(_1)
@@ -17,7 +17,7 @@ public sealed class GamePlayerCompVote : GamePlayerCompVoteBase, IGamePlayerComp
 		{
 			return false;
 		}
-		_0024HDb = _0024kPB()._0024Omd() as IVoteDataContainer;
+		_0024FFb = _0024fQB()._0024RQd() as IVoteDataContainer;
 		return true;
 	}
 }

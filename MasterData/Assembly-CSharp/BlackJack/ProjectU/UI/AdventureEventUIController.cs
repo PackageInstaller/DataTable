@@ -73,8 +73,8 @@ public sealed class AdventureEventUIController : UIControllerBase
 		{
 			m_uiDetailState.SetToUIStateExtra("Normal");
 		}
-		m_leveltitleTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_descTxt.text = ConfigDataUtils._0024kGb(_1.DescStrKey);
+		m_leveltitleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_descTxt.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.FuncTypeParam);
 		if (configDataBattleSceneInfo == null)
 		{
@@ -84,7 +84,7 @@ public sealed class AdventureEventUIController : UIControllerBase
 		{
 			m_levelvalueTxt.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 		}
-		int num = (m_playerContext.GamePlayer._0024LrD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess);
+		int num = (m_playerContext.GamePlayer._0024dWD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess);
 		m_staminaCostTxt.text = num.ToString();
 		m_heroWrap.SetActor(_1.CharImageId, EFlatActorRootType.Adventure, EFlatActorResourceType.Picture);
 		m_heroWrap.Play(_1.MotionName, _1.EmotionName, 0.2f, _1: true);
@@ -154,7 +154,7 @@ public sealed class AdventureEventUIController : UIControllerBase
 		m_backButton.OnClick.AddListener(() =>
 		{
 			CommonUtility.FireWorldMapEnterEnd();
-			Singleton<EventManager>.Instance._0024sNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+			Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
 			Hide();
 		});
 		m_goButton.OnClick.RemoveAllListeners();
@@ -195,7 +195,7 @@ public sealed class AdventureEventUIController : UIControllerBase
 	{
 		if (AdventureEventSweepUtils.IsNiLunZhiHuangFull() && AdventureEventSweepUtils.isShiLunZhiYuTask(EvtConfig))
 		{
-			MessageBox.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_AdventureEventSweepItemFull), StartBattle, null, MessageBoxType.Normal, _1: true);
+			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AdventureEventSweepItemFull), StartBattle, null, MessageBoxType.Normal, _1: true);
 		}
 		else
 		{

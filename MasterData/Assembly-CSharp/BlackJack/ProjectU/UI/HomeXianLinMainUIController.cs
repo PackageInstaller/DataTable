@@ -186,7 +186,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 	{
 		if (m_autoData.IsAuto)
 		{
-			GameStaticVar.gamePlayer._0024TVD().IsAutoDataFull();
+			GameStaticVar.gamePlayer._0024lbe().IsAutoDataFull();
 			bool flag = HomeUtility.IsAutoTravalEnd();
 			m_xianlingMoveState.SetToUIStateExtra((m_autoData.TravelDatas.Count > 0 && !flag) ? "1to3" : "1to2");
 		}
@@ -198,7 +198,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 
 	private void ShowTravelActors()
 	{
-		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024HVD<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		m_actorPool.Deactive();
 		List<HomeAutoTravelData> travelDatas = m_autoData.TravelDatas;
 		int num = 0;
@@ -217,7 +217,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 			}
 		}
 		int num2 = 9;
-		int num3 = GameStaticVar.gamePlayer._0024TwD();
+		int num3 = GameStaticVar.gamePlayer._0024lBe();
 		if (num <= num2)
 		{
 			for (int i = num; i < num2; i++)
@@ -256,7 +256,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 		for (int i = 0; i < array.Length; i++)
 		{
 			HomeXianLinItemBaseCtrl homeXianLinItemBaseCtrl = m_itemCtrls.get_Item(i);
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024HVD<HomeBuilding>(array[i]);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(array[i]);
 			homeXianLinItemBaseCtrl.ShowItem(homeBuilding);
 		}
 		m_xianLinStoreCtrl.ShowItem(m_autoData);
@@ -267,7 +267,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingInfo())
 		{
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024iVD<HomeBuilding>(item.Key);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(item.Key);
 			if (homeBuilding != null && homeBuilding.GetConfig().GetLevelConfInfo(homeBuilding.GetLevel()) != null)
 			{
 				HomeXianLinFunItemCtrl valueSafely = m_funcPool.GetValueSafely(num);
@@ -282,7 +282,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 
 	private void UpdateButtom()
 	{
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024VVD();
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024nbe();
 		m_levelText.text = UIUtility.GetComplexChineseNumber(num);
 		m_levelText.SetActiveSafely(num != 0);
 		m_level.SetActiveSafely(num != 0);
@@ -291,7 +291,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 		{
 			component.SetToUIStateExtra(m_autoData.IsAuto ? "Stop" : "Continue");
 		}
-		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> source = GameStaticVar.gamePlayer._0024LVD();
+		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> source = GameStaticVar.gamePlayer._0024dbe();
 		int count = 0;
 		source.ForEach((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) =>
 		{

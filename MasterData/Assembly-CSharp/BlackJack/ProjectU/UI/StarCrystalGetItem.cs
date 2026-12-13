@@ -40,8 +40,8 @@ public sealed class StarCrystalGetItem : UIControllerBase
 	public void ShowItem(ConfigDataItemInfo _1)
 	{
 		m_itemCfg = _1;
-		m_txtItemName.text = ConfigDataUtils._0024kGb(m_itemCfg.ItemNameStrKey);
-		m_txtItemDesc.text = ConfigDataUtils._0024kGb(m_itemCfg.ItemDescStrKey);
+		m_txtItemName.text = ConfigDataUtils._0024MGb(m_itemCfg.ItemNameStrKey);
+		m_txtItemDesc.text = ConfigDataUtils._0024MGb(m_itemCfg.ItemDescStrKey);
 		Transform transform = ((m_goItemRoot.transform.childCount > 0) ? m_goItemRoot.transform.GetChild(0) : null);
 		CommonItemIconUIController commonItemIconUIController = null;
 		if (transform != null)

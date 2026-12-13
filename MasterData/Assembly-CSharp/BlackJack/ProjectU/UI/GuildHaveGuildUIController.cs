@@ -218,9 +218,9 @@ public class GuildHaveGuildUIController : UIControllerBase
 	{
 		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = _1._0024Hxc().Summary != null && projectUPlayerContext.GamePlayer._0024PeD() == _1._0024Hxc().Summary.UserId;
-			bool flag2 = GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024PeD()) == GuildTitle.ViceChairman;
-			bool flag3 = projectUPlayerContext.GetCurrServerTime() < _1._0024nWc();
+			bool flag = _1._0024DBC().Summary != null && projectUPlayerContext.GamePlayer._0024ojD() == _1._0024DBC().Summary.UserId;
+			bool flag2 = GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024ojD()) == GuildTitle.ViceChairman;
+			bool flag3 = projectUPlayerContext.GetCurrServerTime() < _1._0024jbC();
 			m_changeBtn.SetActiveSafely(flag & flag3);
 			m_changeAnnounceBtn.SetActiveSafely(flag);
 			m_changeAnnouceInput.interactable = flag;
@@ -229,10 +229,10 @@ public class GuildHaveGuildUIController : UIControllerBase
 			m_applyRedmark.SetActiveSafely(GuildUIRedPoint.HaveApplyListRedMark());
 			GuildBattleMainUIUtil.ShowGuildBattleGrade(m_guildBattleStarParent, m_guildBattleGradeIcon, null);
 			UpdateUnionBattleStage();
-			m_memberNum.text = GuildUIUtil.GetGuildMemberStr(_1._0024IXc().MemberCount);
-			m_combatNum.text = _1._0024IXc().Fight.ToString();
-			m_changeAnnouceInput.text = _1._0024IXc().Announcement;
-			m_nameTxt.text = _1._0024IXc().GuildName;
+			m_memberNum.text = GuildUIUtil.GetGuildMemberStr(_1._0024EcC().MemberCount);
+			m_combatNum.text = _1._0024EcC().Fight.ToString();
+			m_changeAnnouceInput.text = _1._0024EcC().Announcement;
+			m_nameTxt.text = _1._0024EcC().GuildName;
 		}
 	}
 
@@ -266,45 +266,45 @@ public class GuildHaveGuildUIController : UIControllerBase
 
 	private void UpdateUnionBattleStage()
 	{
-		string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageNotApply);
+		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageNotApply);
 		GuildBattleStage stage = GuildBattleMainUIUtil.GetStage();
 		if (GuildBattleMainUIUtil.isMatch())
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageMatch);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageMatch);
 		}
 		else if (GuildBattleMainUIUtil.isDeploy())
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageDeploy);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageDeploy);
 		}
 		else if (GuildBattleMainUIUtil.isDeployFinish())
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleBalance);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBalance);
 		}
 		else if (GuildBattleMainUIUtil.isBattle())
 		{
 			switch (stage)
 			{
 			case GuildBattleStage.Battle_1:
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(1));
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(1));
 				break;
 			case GuildBattleStage.Battle_2:
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(2));
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(2));
 				break;
 			case GuildBattleStage.Battle_3:
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(3));
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(3));
 				break;
 			case GuildBattleStage.Battle_4:
-				text = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(4));
+				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageBattle), UIUtility.GetSingleChineseNumber(4));
 				break;
 			}
 		}
 		else if (GuildBattleMainUIUtil.isBattleFinish())
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleBalance);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBalance);
 		}
 		else if (GuildBattleMainUIUtil.IsApply())
 		{
-			text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_GuildBattleMainStageApply);
+			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleMainStageApply);
 		}
 		m_unionBattlStage.text = text;
 	}
@@ -312,7 +312,7 @@ public class GuildHaveGuildUIController : UIControllerBase
 	private void OnSubmitAnnounce()
 	{
 		string text = m_changeAnnouceInput.text;
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength);
 		int length = ((text.Length > num) ? num : text.Length);
 		text = text.Substring(0, length);
 		m_changeAnnouceInput.text = text;

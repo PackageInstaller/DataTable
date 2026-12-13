@@ -158,13 +158,13 @@ public sealed class InputBoxUITask(string _1) : UITask(typeof(InputBoxUITask).Na
 			CommonUtility.ShowErrorCodeStringInfo(9007);
 			return;
 		}
-		int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SoulPlanNameLengthUpperLimit);
+		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SoulPlanNameLengthUpperLimit);
 		if (text.Length > num)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(9009);
 			return;
 		}
-		if (Singleton<SensitiveWordManager>.Instance._0024Jdb("", text))
+		if (Singleton<SensitiveWordManager>.Instance._0024ldb("", text))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(9008);
 			return;

@@ -137,7 +137,7 @@ public class HuanShouCrystalGrowBagUIController : UIControllerBase
 		else if (_1.ItemIndex >= 0 && _1.ItemIndex < num)
 		{
 			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = m_showCrystals.get_Item(_1.ItemIndex);
-			selectCrystalInstanceId = sBSectHuanShouCrystalInstance?._0024uFe() ?? 0;
+			selectCrystalInstanceId = sBSectHuanShouCrystalInstance?._0024gme() ?? 0;
 			if (EventOnSelectBagCrystal != null)
 			{
 				EventOnSelectBagCrystal(sBSectHuanShouCrystalInstance);

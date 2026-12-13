@@ -6,11 +6,11 @@ public class LBXiyouRelicLuckyOpenCardPackage : LBXiyouRelic, IEventListener<Xiy
 	{
 		get
 		{
-			return m_info._0024pnb(0);
+			return m_info._0024Snb(0);
 		}
 		set
 		{
-			m_info._0024Pnb(0, value);
+			m_info._0024tnb(0, value);
 		}
 	}
 
@@ -20,25 +20,25 @@ public class LBXiyouRelicLuckyOpenCardPackage : LBXiyouRelic, IEventListener<Xiy
 		_0024a = 0;
 	}
 
-	public bool _0024Snc()
+	public bool _0024Krc()
 	{
-		return _0024a == _0024tnc();
+		return _0024a == _0024lrc();
 	}
 
-	public void _0024jdd(XiyouEvent _1)
+	public void _0024lHd(XiyouEvent _1)
 	{
 		if (_1 is XiyouEventOpenCardPackage)
 		{
-			if (++_0024a > _0024tnc())
+			if (++_0024a > _0024lrc())
 			{
 				_0024a = 0;
 			}
-			_0024qnc();
+			_0024irc();
 		}
 	}
 
-	private int _0024tnc()
+	private int _0024lrc()
 	{
-		return _0024Qnc().P1;
+		return _0024Irc().P1;
 	}
 }

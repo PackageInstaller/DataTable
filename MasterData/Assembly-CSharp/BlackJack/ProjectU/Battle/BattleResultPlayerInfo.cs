@@ -26,7 +26,7 @@ public class BattleResultPlayerInfo
 		battleShowIcon = playerInfo.BattleShowIcon;
 		level = playerInfo.Level;
 		name = playerInfo.Name;
-		isWin = _1._0024Zeb(userId);
+		isWin = _1._0024bEb(userId);
 		winCount = _1;
 	}
 }

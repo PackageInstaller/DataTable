@@ -205,7 +205,7 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024eTD(m_sMatchChallengeActivityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_sMatchChallengeActivityId);
 		if (m_sMatchChallengeActivityId == 0 || iLBOperationalActivityBase == null)
 		{
 			return;
@@ -216,8 +216,8 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 			{
 				continue;
 			}
-			DateTime dateTime = iLBOperationalActivityBase._0024FCe().AddHours(value3.StartHours);
-			DateTime dateTime2 = iLBOperationalActivityBase._0024FCe().AddHours(value3.EndHours);
+			DateTime dateTime = iLBOperationalActivityBase._0024RIe().AddHours(value3.StartHours);
+			DateTime dateTime2 = iLBOperationalActivityBase._0024RIe().AddHours(value3.EndHours);
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 			if (dateTime <= currServerTime && currServerTime < dateTime2)
 			{
@@ -400,8 +400,8 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 	private void OnSMatchButtonClick(UIControllerBase _1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnSMatchButtonClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024FTD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024jCe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			OperateActivityUITask.StartTask(m_currIntent, iLBOperationalActivityBase);
 			Pause();

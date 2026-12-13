@@ -9,9 +9,9 @@ public class ActorBufBanCDByBuffLevel : ActorBufBase
 	{
 	}
 
-	protected override void _0024lFC()
+	protected override void _0024HkC()
 	{
-		base._0024lFC();
+		base._0024HkC();
 	}
 
 	protected SkillGroup _0024pK()
@@ -26,7 +26,7 @@ public class ActorBufBanCDByBuffLevel : ActorBufBase
 
 	public void _0024qK(ActorSkillBase _1, ref int _1)
 	{
-		if (_1 > 0 && _1._0024SCA(_0024pK()))
+		if (_1 > 0 && _1._0024qCA(_0024pK()))
 		{
 			if (_0024xK() > _1)
 			{
@@ -36,7 +36,7 @@ public class ActorBufBanCDByBuffLevel : ActorBufBase
 			else
 			{
 				_1 -= _0024xK();
-				m_owner._0024JcC(this);
+				m_owner._0024fGC(this);
 			}
 		}
 	}

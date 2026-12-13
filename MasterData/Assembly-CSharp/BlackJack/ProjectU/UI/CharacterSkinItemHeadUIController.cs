@@ -65,10 +65,10 @@ public class CharacterSkinItemHeadUIController : UIControllerBase
 	private void SetItemInternal(ConfigDataCharacterSkinInfo _1, bool _1, bool _1)
 	{
 		m_skinConf = _1;
-		m_nameText.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
 		int ownerCharId = _1.OwnCharShowInfo.OwnerCharId;
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(ownerCharId);
-		m_heroNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024kGb(configDataCharacterInfo.NameStrKey) : "");
+		m_heroNameText.text = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : "");
 		string text = _1.Icon;
 		if (CharacterUtil.IsSkinNotHX(_1.ID) && !string.IsNullOrEmpty(_1.IconNHX))
 		{
@@ -115,7 +115,7 @@ public class CharacterSkinItemHeadUIController : UIControllerBase
 		{
 			return;
 		}
-		if (string.IsNullOrEmpty(ConfigDataUtils._0024kGb(m_skinConf.HeadSignNameStrKey)))
+		if (string.IsNullOrEmpty(ConfigDataUtils._0024MGb(m_skinConf.HeadSignNameStrKey)))
 		{
 			Debug.Log("m_skinConf.HeadSignName  is null,skin Id is " + m_skinConf.ID);
 			return;
@@ -130,7 +130,7 @@ public class CharacterSkinItemHeadUIController : UIControllerBase
 		Text text = GameObjectUtility.FindChildComponent<Text>(m_signObj, "Text");
 		if (text != null)
 		{
-			text.text = ConfigDataUtils._0024kGb(m_skinConf.HeadSignNameStrKey);
+			text.text = ConfigDataUtils._0024MGb(m_skinConf.HeadSignNameStrKey);
 		}
 		CommonUIStateController component = m_signObj.GetComponent<CommonUIStateController>();
 		if (component != null)

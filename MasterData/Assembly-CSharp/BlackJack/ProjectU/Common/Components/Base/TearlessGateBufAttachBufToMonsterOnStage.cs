@@ -7,12 +7,12 @@ public class TearlessGateBufAttachBufToMonsterOnStage : TearlessGateBufTriggerab
 	{
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024rie(m_env._0024qHe())?._0024fKc(_0024zJc());
+		m_env._0024dOe(m_env._0024coe())?._0024Enc(_0024Ymc());
 	}
 
-	private int _0024zJc()
+	private int _0024Ymc()
 	{
 		return Config.P1;
 	}

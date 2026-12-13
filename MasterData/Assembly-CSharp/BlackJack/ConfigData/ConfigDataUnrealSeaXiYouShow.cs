@@ -143,7 +143,7 @@ public sealed class ConfigDataUnrealSeaXiYouShow : IMessage<ConfigDataUnrealSeaX
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaXiYouShow()

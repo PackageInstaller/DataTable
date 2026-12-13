@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class FightCtx
 {
 	[CompilerGenerated]
-	private BattleActionStage _0024qv;
+	private BattleActionStage _0024Tv;
 
 	[CompilerGenerated]
-	private AttackStage _0024Qv;
+	private AttackStage _0024uv;
 
 	[CompilerGenerated]
-	private CooperateAttackStage _0024rv;
+	private CooperateAttackStage _0024Uv;
 
 	[CompilerGenerated]
-	private ActorSkillBase _0024Rv;
+	private ActorSkillBase _0024vv;
 
 	[CompilerGenerated]
-	private ActorSkillBase _0024sv;
+	private ActorSkillBase _0024Vv;
 
 	[CompilerGenerated]
-	private ActorSkillBase _0024Sv;
+	private ActorSkillBase _0024wv;
 
 	[CompilerGenerated]
-	private BattleActorChar _0024tv;
+	private BattleActorChar _0024Wv;
 
 	[CompilerGenerated]
-	private AttackInfo _0024Tv;
+	private AttackInfo _0024xv;
 
 	[CompilerGenerated]
-	private bool _0024uv;
+	private bool _0024Xv;
 
 	public Dictionary<int, AttackInfo> MapPassiveSkillAttackInfos = new Dictionary<int, AttackInfo>();
 
@@ -51,10 +51,10 @@ public class FightCtx
 	public readonly Dictionary<int, int> SkillMoveDistanceByActor = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private bool _0024Uv;
+	private bool _0024yv;
 
 	[CompilerGenerated]
-	private int _0024vv;
+	private int _0024Yv;
 
 	public ActorPropSnapShotInfoBeforeCaskSkill ActorPropSnapShot = new ActorPropSnapShotInfoBeforeCaskSkill();
 
@@ -112,11 +112,11 @@ public class FightCtx
 				{
 					if (item.TriggerBuff != null && item.TriggerBuff is ActorBufTriggerable actorBufTriggerable)
 					{
-						return actorBufTriggerable._0024nFC();
+						return actorBufTriggerable._0024JkC();
 					}
 					if (item.TriggeredSkill != null)
 					{
-						return item.TriggeredSkill._0024ZeA();
+						return item.TriggeredSkill._0024XeA();
 					}
 				}
 			}
@@ -125,104 +125,6 @@ public class FightCtx
 	}
 
 	public BattleActionStage CurStage
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024qv;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024qv = value;
-		}
-	}
-
-	public AttackStage AttackStage
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Qv;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Qv = value;
-		}
-	}
-
-	public CooperateAttackStage CooperateAttackStage
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024rv;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024rv = value;
-		}
-	}
-
-	public ActorSkillBase ActiveSkill
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Rv;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Rv = value;
-		}
-	}
-
-	public ActorSkillBase ActionInitiatorActiveSkill
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024sv;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024sv = value;
-		}
-	}
-
-	public ActorSkillBase CurSkill
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024Sv;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024Sv = value;
-		}
-	}
-
-	public BattleActorChar ActionInitiator
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024tv;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024tv = value;
-		}
-	}
-
-	public AttackInfo ActiveSkillAttackInfo
 	{
 		[CompilerGenerated]
 		get
@@ -236,7 +138,7 @@ public class FightCtx
 		}
 	}
 
-	public bool IsMirrorSkillCasting
+	public AttackStage AttackStage
 	{
 		[CompilerGenerated]
 		get
@@ -250,7 +152,7 @@ public class FightCtx
 		}
 	}
 
-	public bool ActionInitiatorIsTurnBackTime
+	public CooperateAttackStage CooperateAttackStage
 	{
 		[CompilerGenerated]
 		get
@@ -264,7 +166,7 @@ public class FightCtx
 		}
 	}
 
-	public int ActionInitiatorBloodCost
+	public ActorSkillBase ActiveSkill
 	{
 		[CompilerGenerated]
 		get
@@ -278,7 +180,105 @@ public class FightCtx
 		}
 	}
 
-	public void _0024MyA()
+	public ActorSkillBase ActionInitiatorActiveSkill
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024Vv;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024Vv = value;
+		}
+	}
+
+	public ActorSkillBase CurSkill
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024wv;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024wv = value;
+		}
+	}
+
+	public BattleActorChar ActionInitiator
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024Wv;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024Wv = value;
+		}
+	}
+
+	public AttackInfo ActiveSkillAttackInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024xv;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024xv = value;
+		}
+	}
+
+	public bool IsMirrorSkillCasting
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024Xv;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024Xv = value;
+		}
+	}
+
+	public bool ActionInitiatorIsTurnBackTime
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024yv;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024yv = value;
+		}
+	}
+
+	public int ActionInitiatorBloodCost
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024Yv;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024Yv = value;
+		}
+	}
+
+	public void _0024oyA()
 	{
 		CurStage = BattleActionStage.None;
 		ActiveSkill = null;
@@ -295,7 +295,7 @@ public class FightCtx
 		ListDeadDamageInfo.Clear();
 		ActiveSkillAttackInfoList.Clear();
 		PassiveSkillAttackInfoList.Clear();
-		TeleportToFarPassThrough._0024KyA();
+		TeleportToFarPassThrough._0024myA();
 		SkillMoveDistanceByActor.Clear();
 		ActionInitiatorIsTurnBackTime = false;
 		ActionInitiatorBloodCost = 0;
@@ -308,23 +308,23 @@ public class FightCtx
 		IsMirrorSkillCasting = false;
 	}
 
-	public void _0024nyA(AttackInfo _1)
+	public void _0024OyA(AttackInfo _1)
 	{
 		if (_1.m_srcActor != null)
 		{
-			if (!MapPassiveSkillAttackInfos.TryGetValue(_1.m_srcActor._0024EbC(), out var value))
+			if (!MapPassiveSkillAttackInfos.TryGetValue(_1.m_srcActor._0024AFC(), out var value))
 			{
-				MapPassiveSkillAttackInfos.Add(_1.m_srcActor._0024EbC(), _1);
+				MapPassiveSkillAttackInfos.Add(_1.m_srcActor._0024AFC(), _1);
 				value = _1;
 			}
 			else
 			{
-				value._0024VyA(_1);
+				value._0024xyA(_1);
 			}
 		}
 	}
 
-	public void _0024NyA(ActorBufBase _1)
+	public void _0024pyA(ActorBufBase _1)
 	{
 		ContextState item = new ContextState
 		{
@@ -333,22 +333,22 @@ public class FightCtx
 		ContextStateStack.Push(item);
 	}
 
-	public bool _0024oyA(ActorBufBase _1)
+	public bool _0024PyA(ActorBufBase _1)
 	{
 		return ContextStateStack.Pop().TriggerBuff == _1;
 	}
 
-	public ContextState _0024OyA()
+	public ContextState _0024qyA()
 	{
 		return ContextStateStack.Peek();
 	}
 
-	public bool _0024pyA(int _1)
+	public bool _0024QyA(int _1)
 	{
 		foreach (ContextState item in ContextStateStack)
 		{
 			ActorSkillBase triggeredSkill = item.TriggeredSkill;
-			if (triggeredSkill != null && triggeredSkill._0024AoC() == _1)
+			if (triggeredSkill != null && triggeredSkill._0024XsC() == _1)
 			{
 				return true;
 			}
@@ -356,7 +356,7 @@ public class FightCtx
 		return false;
 	}
 
-	public void _0024PyA(BattleActorBase _1)
+	public void _0024ryA(BattleActorBase _1)
 	{
 		if (!ListActorPosChangeAfterActionExec.Contains(_1))
 		{
@@ -364,7 +364,7 @@ public class FightCtx
 		}
 	}
 
-	public void _0024qyA(DamageInfo _1)
+	public void _0024RyA(DamageInfo _1)
 	{
 		if (_1 != null && !ListDeadDamageInfo.Contains(_1) && (_1.m_damageFlag & 0x10) == 16)
 		{
@@ -372,7 +372,7 @@ public class FightCtx
 		}
 	}
 
-	public void _0024QyA(AttackInfo _1)
+	public void _0024syA(AttackInfo _1)
 	{
 		if (!ActiveSkillAttackInfoList.Contains(_1))
 		{
@@ -380,7 +380,7 @@ public class FightCtx
 		}
 	}
 
-	public void _0024ryA(AttackInfo _1)
+	public void _0024SyA(AttackInfo _1)
 	{
 		if (!PassiveSkillAttackInfoList.Contains(_1))
 		{
@@ -388,7 +388,7 @@ public class FightCtx
 		}
 	}
 
-	public void _0024RyA(BattleActorBase _1)
+	public void _0024tyA(BattleActorBase _1)
 	{
 		if (!ListActorRevived.Contains(_1))
 		{
@@ -396,7 +396,7 @@ public class FightCtx
 		}
 	}
 
-	public void _0024syA(BattleActorBase _1)
+	public void _0024TyA(BattleActorBase _1)
 	{
 		ListActorRevived.Remove(_1);
 	}

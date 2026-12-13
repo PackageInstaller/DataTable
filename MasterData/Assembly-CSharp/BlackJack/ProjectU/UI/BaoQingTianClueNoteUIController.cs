@@ -167,7 +167,7 @@ public class BaoQingTianClueNoteUIController : UIControllerBase
 		}
 		m_processText.text = $"{Mathf.Clamp(_1, 0, 100)}%";
 		bool flag = _1 >= 100;
-		bool flag2 = GameStaticVar.gamePlayer._0024RdD(m_caseId);
+		bool flag2 = GameStaticVar.gamePlayer._0024qiD(m_caseId);
 		CommonUIStateController judgeButtonStateCtrl = m_judgeButtonStateCtrl;
 		string text;
 		if (flag2)

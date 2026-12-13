@@ -55,12 +55,12 @@ public class LostRewardRetrievalUITask(string _1) : UITask(typeof(LostRewardRetr
 	public static bool HaveRedPoint()
 	{
 		int ;
-		return GameStaticVar.gamePlayer._0024bED(_1: false, out );
+		return GameStaticVar.gamePlayer._0024ZjD(_1: false, out );
 	}
 
 	public static bool CanRetrieval(out int _1)
 	{
-		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024BED();
+		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024aJD();
 		if (playerLostRewardRetrievalInfo == null || playerLostRewardRetrievalInfo.TriggerTime == DateTime.MinValue || (playerLostRewardRetrievalInfo.CommonRetrieval && playerLostRewardRetrievalInfo.PaidRetrieval))
 		{
 			_1 = 10563;
@@ -146,12 +146,12 @@ public class LostRewardRetrievalUITask(string _1) : UITask(typeof(LostRewardRetr
 
 	private void LostRewardRetrieval(bool _1)
 	{
-		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024BED();
+		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024aJD();
 		if (playerLostRewardRetrievalInfo == null || (_1 && playerLostRewardRetrievalInfo.PaidRetrieval) || (!_1 && playerLostRewardRetrievalInfo.CommonRetrieval))
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024bED(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024ZjD(_1, out var _2))
 		{
 			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
 			return;

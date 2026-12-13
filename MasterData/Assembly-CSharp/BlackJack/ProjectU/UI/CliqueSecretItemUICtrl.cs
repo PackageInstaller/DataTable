@@ -28,19 +28,19 @@ public sealed class CliqueSecretItemUICtrl : UIControllerBase
 
 	public void Show(ConfigDataCliqueSecret _1, bool _1 = false)
 	{
-		string text = ConfigDataUtils._0024kGb(_1.WordsStrKey);
+		string text = ConfigDataUtils._0024MGb(_1.WordsStrKey);
 		if (string.IsNullOrEmpty(text))
 		{
-			text = ConfigDataUtils._0024kGb(_1.WordsStrKey);
+			text = ConfigDataUtils._0024MGb(_1.WordsStrKey);
 		}
 		m_CliqueSecretTxt.text = text;
-		m_CliqueSecretNameTxt.text = ConfigDataUtils._0024kGb(_1.NameStrKey);
-		m_CliqueSecretLabelTxt.text = ConfigDataUtils._0024kGb(_1.TagStrKey);
+		m_CliqueSecretNameTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_CliqueSecretLabelTxt.text = ConfigDataUtils._0024MGb(_1.TagStrKey);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		bool flag = false;
 		for (int i = 0; i < _1.EventIDs.Count; i++)
 		{
-			CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024wqd(_1.EventIDs.get_Item(i));
+			CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024avd(_1.EventIDs.get_Item(i));
 			if (cliqueMissionInfo == null || cliqueMissionInfo.State != CliqueMissionState.GainReward)
 			{
 				flag = true;
@@ -74,11 +74,11 @@ public sealed class CliqueSecretItemUICtrl : UIControllerBase
 
 	private void ClearNew(int _1)
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024NUd(GameFunctionType.GameFunctionType_CliqueManual, _1);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CliqueManual, _1);
 	}
 
 	public static bool IsNew(int _1)
 	{
-		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lUd(GameFunctionType.GameFunctionType_CliqueManual, _1);
+		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CliqueManual, _1);
 	}
 }

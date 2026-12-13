@@ -27,7 +27,7 @@ public class TianDiZhanJiChallengeAffixDescItemUIController : UIControllerBase
 		ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(_1);
 		int num = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiAffixScoreInfo(_1).ScoreMulti / 100;
 		m_scoreText.text = $"+{num}%";
-		m_descText.text = ConfigDataUtils._0024kGb(configDataAffixInfo.DescStrKey);
-		m_nameText.text = ConfigDataUtils._0024kGb(configDataAffixInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataAffixInfo.DescStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(configDataAffixInfo.NameStrKey);
 	}
 }

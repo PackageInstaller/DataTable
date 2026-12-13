@@ -70,10 +70,10 @@ public class GuildBattleGradeRewardUIController : UIControllerBase
 
 	public void UpdatePanel()
 	{
-		IGuild guild = GameStaticVar.playerContext.GamePlayer._0024HSd();
-		GuildBattleEntityBasicInfo basicInfo = GameStaticVar.playerContext.GamePlayer._0024HSd().GetGuildBattleEntityStaticInfo().BasicInfo;
-		m_guildName.text = guild._0024AWc();
-		UIUtility.SetPlayerHeadIcon(guild._0024Hxc().Summary, m_charImage, m_rarityImage, m_frameImage);
+		IGuild guild = GameStaticVar.playerContext.GamePlayer._0024mxd();
+		GuildBattleEntityBasicInfo basicInfo = GameStaticVar.playerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().BasicInfo;
+		m_guildName.text = guild._0024WAC();
+		UIUtility.SetPlayerHeadIcon(guild._0024DBC().Summary, m_charImage, m_rarityImage, m_frameImage);
 		GuildBattleGrade  = GuildBattleGrade.GuildBattleGrade_Unknow;
 		int _2 = 0;
 		GuildBattleUtil.ParseGradeScore(basicInfo.GradeScore, out , out _2);
@@ -82,7 +82,7 @@ public class GuildBattleGradeRewardUIController : UIControllerBase
 			return;
 		}
 		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int));
-		m_gradeName.text = ConfigDataUtils._0024kGb(configDataGuildBattleGradeInfo.NameStrKey);
+		m_gradeName.text = ConfigDataUtils._0024MGb(configDataGuildBattleGradeInfo.NameStrKey);
 		m_gradeImage.sprite = AssetUtility.GetSprite(configDataGuildBattleGradeInfo.ResPath);
 		for (int i = 0; i < m_starBgList.Count; i++)
 		{

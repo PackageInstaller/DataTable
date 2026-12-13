@@ -10,7 +10,7 @@ public class ActorSkillCooperateAttackHitAndAttachBufBefore : ActorSkillCooperat
 	{
 	}
 
-	protected override void _0024IoC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
 	{
 		bool flag = false;
 		if (_1 != null && _1.Count > 0)
@@ -19,16 +19,16 @@ public class ActorSkillCooperateAttackHitAndAttachBufBefore : ActorSkillCooperat
 		}
 		if (flag)
 		{
-			_0024TDA();
-			_0024wEA(_1, _1, _1, _1: true, _0024xEA(), _0024XEA());
+			_0024RDA();
+			_0024uEA(_1, _1, _1, _1: true, _0024vEA(), _0024VEA());
 		}
 		else
 		{
-			_0024WEA(_1, _1, _1, _1: true, _1: true, _0024yEA());
+			_0024UEA(_1, _1, _1, _1: true, _1: true, _0024wEA());
 		}
 	}
 
-	protected bool _0024xEA()
+	protected bool _0024vEA()
 	{
 		if (m_conf.FuncParams.Count > 5)
 		{
@@ -37,7 +37,7 @@ public class ActorSkillCooperateAttackHitAndAttachBufBefore : ActorSkillCooperat
 		return true;
 	}
 
-	protected int _0024XEA()
+	protected int _0024VEA()
 	{
 		if (m_conf.FuncParams.Count > 6)
 		{
@@ -46,7 +46,7 @@ public class ActorSkillCooperateAttackHitAndAttachBufBefore : ActorSkillCooperat
 		return 0;
 	}
 
-	protected int _0024yEA()
+	protected int _0024wEA()
 	{
 		if (m_conf.FuncParams.Count > 7)
 		{

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class MinBattlePowerCharJewelryInfo
 {
 	[CompilerGenerated]
-	private int _0024PjA;
+	private int _0024SjA;
 
 	[CompilerGenerated]
-	private long _0024qjA;
+	private long _0024tjA;
 
 	public int MinBattlePowerChar
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024PjA;
+			return _0024SjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PjA = value;
+			_0024SjA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class MinBattlePowerCharJewelryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qjA;
+			return _0024tjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qjA = value;
+			_0024tjA = value;
 		}
 	}
 

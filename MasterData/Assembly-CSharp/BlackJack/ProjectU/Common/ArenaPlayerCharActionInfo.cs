@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaPlayerCharActionInfo
 {
 	[CompilerGenerated]
-	private int _0024cY;
+	private int _0024fY;
 
 	[CompilerGenerated]
-	private int _0024CY;
+	private int _0024FY;
 
 	[CompilerGenerated]
-	private int _0024dY;
+	private int _0024gY;
 
 	public List<int> SelectActiveSkills = new List<int>();
 
@@ -24,12 +24,12 @@ public class ArenaPlayerCharActionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cY;
+			return _0024fY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cY = value;
+			_0024fY = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class ArenaPlayerCharActionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CY;
+			return _0024FY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CY = value;
+			_0024FY = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class ArenaPlayerCharActionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dY;
+			return _0024gY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dY = value;
+			_0024gY = value;
 		}
 	}
 

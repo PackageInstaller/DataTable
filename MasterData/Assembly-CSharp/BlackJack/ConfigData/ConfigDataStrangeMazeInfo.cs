@@ -168,7 +168,7 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Name => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -183,7 +183,7 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024kGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStrangeMazeInfo()

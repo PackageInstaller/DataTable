@@ -49,10 +49,10 @@ public class CharFiltrateInfo
 		int num = 0;
 		foreach (Type key in m_filtrateTypeDic.Keys)
 		{
-			GameStaticVar.gamePlayer._0024rUd(_1, 9999 + num);
+			GameStaticVar.gamePlayer._0024bZd(_1, 9999 + num);
 			if (m_filtrateTypeDic.get_Item(key) != null && m_filtrateTypeDic.get_Item(key).Count > 0)
 			{
-				GameStaticVar.gamePlayer._0024QUd(_1, 9999 + num, m_filtrateTypeDic.get_Item(key));
+				GameStaticVar.gamePlayer._0024AZd(_1, 9999 + num, m_filtrateTypeDic.get_Item(key));
 			}
 			num++;
 		}
@@ -65,7 +65,7 @@ public class CharFiltrateInfo
 		foreach (Type key in m_keyList)
 		{
 			List<int> _2 = null;
-			GameStaticVar.gamePlayer._0024RUd(_1, 9999 + num, out _2);
+			GameStaticVar.gamePlayer._0024BZd(_1, 9999 + num, out _2);
 			if (_2 != null)
 			{
 				dictionary.set_Item(key, _2);
@@ -245,28 +245,28 @@ public class CharFiltrateInfo
 		}
 		if (_1 == typeof(CareerType))
 		{
-			return _1.m_info._0024ibC() == (CareerType)_1;
+			return _1.m_info._0024eFC() == (CareerType)_1;
 		}
 		if (_1 == typeof(ActorSign))
 		{
-			return _1.m_info._0024gbC() == (ActorSign)_1;
+			return _1.m_info._0024cFC() == (ActorSign)_1;
 		}
 		if (_1 == typeof(Rarity))
 		{
-			Rarity rarity = _1.m_info._0024IbC();
+			Rarity rarity = _1.m_info._0024EFC();
 			if (_1 >= 4)
 			{
 				if (_1 == 5)
 				{
 					if (rarity == Rarity.Rarity_SSR)
 					{
-						return CharacterUtil.IsURLCollectionChr(_1.m_info._0024QeC());
+						return CharacterUtil.IsURLCollectionChr(_1.m_info._0024MIC());
 					}
 					return false;
 				}
 				if (rarity == Rarity.Rarity_SSR)
 				{
-					return !CharacterUtil.IsURLCollectionChr(_1.m_info._0024QeC());
+					return !CharacterUtil.IsURLCollectionChr(_1.m_info._0024MIC());
 				}
 				return false;
 			}
@@ -278,29 +278,29 @@ public class CharFiltrateInfo
 			switch ((BasicCultivateCharFiltrateType)_1)
 			{
 			case BasicCultivateCharFiltrateType.CanEquipEnhance:
-				if (!_1.m_info._0024zGd(CharacterEquipType.CharacterEquipType_Cuirass, out _2) && !_1.m_info._0024zGd(CharacterEquipType.CharacterEquipType_Helmet, out _2) && !_1.m_info._0024zGd(CharacterEquipType.CharacterEquipType_Hangings, out _2))
+				if (!_1.m_info._0024BLd(CharacterEquipType.CharacterEquipType_Cuirass, out _2) && !_1.m_info._0024BLd(CharacterEquipType.CharacterEquipType_Helmet, out _2) && !_1.m_info._0024BLd(CharacterEquipType.CharacterEquipType_Hangings, out _2))
 				{
-					return _1.m_info._0024zGd(CharacterEquipType.CharacterEquipType_Utensil, out _2);
+					return _1.m_info._0024BLd(CharacterEquipType.CharacterEquipType_Utensil, out _2);
 				}
 				return true;
 			case BasicCultivateCharFiltrateType.CanInnerEnhance:
-				if (!_1.m_info._0024uhd(InnerPowerBranch.InnerPowerBranch_Main, out _2) && !_1.m_info._0024uhd(InnerPowerBranch.InnerPowerBranch_Support1, out _2))
+				if (!_1.m_info._0024WLd(InnerPowerBranch.InnerPowerBranch_Main, out _2) && !_1.m_info._0024WLd(InnerPowerBranch.InnerPowerBranch_Support1, out _2))
 				{
-					return _1.m_info._0024uhd(InnerPowerBranch.InnerPowerBranch_Support2, out _2);
+					return _1.m_info._0024WLd(InnerPowerBranch.InnerPowerBranch_Support2, out _2);
 				}
 				return true;
 			case BasicCultivateCharFiltrateType.CanWeaponEnhance:
 			{
-				WeaponInfo weaponInfo = _1.m_info._0024fid();
-				return _1.m_info._0024yHd(weaponInfo.EnhanceLevel + 1, out _2);
+				WeaponInfo weaponInfo = _1.m_info._0024HMd();
+				return _1.m_info._0024AMd(weaponInfo.EnhanceLevel + 1, out _2);
 			}
 			}
 		}
 		else if (_1 == typeof(DivineWeaponCharFiltrateType))
 		{
-			bool flag = _1.m_info._0024pGd();
-			bool flag2 = _1.m_info._0024RGd() != null;
-			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)_1.m_info._0024kAC())._0024pv();
+			bool flag = _1.m_info._0024Rld();
+			bool flag2 = _1.m_info._0024uld() != null;
+			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)_1.m_info._0024gfC())._0024Ov();
 			switch (_1)
 			{
 			case 1:
@@ -310,21 +310,21 @@ public class CharFiltrateInfo
 				}
 				return false;
 			case 2:
-				if ((flag2 & flag) && _1.m_info._0024fid().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1.m_info))
+				if ((flag2 & flag) && _1.m_info._0024HMd().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1.m_info))
 				{
-					return _1.m_info._0024FJC() == 0;
+					return _1.m_info._0024coC() == 0;
 				}
 				return false;
 			case 3:
-				if ((flag2 & flag) && _1.m_info._0024fid().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1.m_info) && _1.m_info._0024FJC() > 0 && configDataDivineWeaponEnhanceUnitInfo != null)
+				if ((flag2 & flag) && _1.m_info._0024HMd().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1.m_info) && _1.m_info._0024coC() > 0 && configDataDivineWeaponEnhanceUnitInfo != null)
 				{
-					return _1.m_info._0024FJC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
+					return _1.m_info._0024coC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
 				}
 				return false;
 			case 4:
-				if ((flag2 & flag) && _1.m_info._0024fid().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1.m_info) && configDataDivineWeaponEnhanceUnitInfo != null)
+				if ((flag2 & flag) && _1.m_info._0024HMd().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1.m_info) && configDataDivineWeaponEnhanceUnitInfo != null)
 				{
-					return _1.m_info._0024FJC() == configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
+					return _1.m_info._0024coC() == configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
 				}
 				return false;
 			}
@@ -339,9 +339,9 @@ public class CharFiltrateInfo
 			}
 			ConfigDataInnerPowerUnitInfo mainLastUnit = CharacterInnerUIUtil.GetMainLastUnit(iD);
 			InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(iD, mainLastUnit);
-			bool flag3 = CharacterInnerUIUtil.GetCurInnerLevel(iD, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(iD, mainLastUnit) && _1.m_info._0024fbC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
+			bool flag3 = CharacterInnerUIUtil.GetCurInnerLevel(iD, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(iD, mainLastUnit) && _1.m_info._0024bFC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
 			bool flag4 = true;
-			CharacterInnerForceInfo characterInnerForceInfo = _1.m_info._0024yhd();
+			CharacterInnerForceInfo characterInnerForceInfo = _1.m_info._0024Amd();
 			foreach (CommonPropertyInfo totalProperty in ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId).TotalProperties)
 			{
 				if (characterInnerForceInfo.TotalProperties.TryGetValue(totalProperty.Id, out var value))
@@ -376,8 +376,8 @@ public class CharFiltrateInfo
 		}
 		else if (_1 == typeof(ArcaneSkillCharFiltrateType))
 		{
-			bool flag5 = _1.m_info._0024cFC();
-			int num = _1.m_info._0024QeC();
+			bool flag5 = _1.m_info._0024YJC();
+			int num = _1.m_info._0024MIC();
 			ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(num);
 			bool flag6 = true;
 			if (configDataInnerForceCharacterInfo2 != null)
@@ -388,8 +388,8 @@ public class CharFiltrateInfo
 					ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(num, originalSkillId);
 					if (configDataInnerForceArcaneSkillInfo != null)
 					{
-						List<int> list = new List<int>(_1.m_info._0024rCC(_1: true));
-						List<int> list2 = new List<int>(_1.m_info._0024vCC(_1: true));
+						List<int> list = new List<int>(_1.m_info._0024MhC(_1: true));
+						List<int> list2 = new List<int>(_1.m_info._0024QhC(_1: true));
 						bool flag7 = list.Contains(originalSkillId) || list2.Contains(originalSkillId);
 						bool flag8 = list.Contains(configDataInnerForceArcaneSkillInfo.Skill1) || list2.Contains(configDataInnerForceArcaneSkillInfo.Skill1);
 						bool flag9 = list.Contains(configDataInnerForceArcaneSkillInfo.Skill2) || list2.Contains(configDataInnerForceArcaneSkillInfo.Skill2);
@@ -406,11 +406,11 @@ public class CharFiltrateInfo
 			case ArcaneSkillCharFiltrateType.CanLearn:
 				if (flag5 && _1.m_info.IsInnerForcePointReachMax())
 				{
-					return !_1.m_info._0024xCC();
+					return !_1.m_info._0024ShC();
 				}
 				return false;
 			case ArcaneSkillCharFiltrateType.CanLevelUp:
-				if (_1.m_info._0024xCC())
+				if (_1.m_info._0024ShC())
 				{
 					return !flag6;
 				}
@@ -421,8 +421,8 @@ public class CharFiltrateInfo
 		}
 		else if (_1 == typeof(ReinforceCharFiltrateType))
 		{
-			bool flag10 = _1.m_info._0024hCC();
-			bool flag11 = _1.m_info._0024ICC().Any();
+			bool flag10 = _1.m_info._0024ChC();
+			bool flag11 = _1.m_info._0024ehC().Any();
 			switch ((ReinforceCharFiltrateType)_1)
 			{
 			case ReinforceCharFiltrateType.NeedLearn:
@@ -440,7 +440,7 @@ public class CharFiltrateInfo
 			switch ((OtherCharFiltrateType)_1)
 			{
 			case OtherCharFiltrateType.LackEnchantment:
-				foreach (CharacterEquipInfo item in _1.m_info._0024Bhd())
+				foreach (CharacterEquipInfo item in _1.m_info._0024eLd())
 				{
 					if (item.ScrollId == 0)
 					{
@@ -450,7 +450,7 @@ public class CharFiltrateInfo
 				return false;
 			case OtherCharFiltrateType.LackSoul:
 			{
-				KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1.m_info._0024Did();
+				KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1.m_info._0024gMd();
 				for (int i = 0; i < array.Length; i++)
 				{
 					KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[i];
@@ -467,7 +467,7 @@ public class CharFiltrateInfo
 		{
 			if (_1 == typeof(OwnStateCharFiltrateType))
 			{
-				if (BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024ahD(_1.m_info._0024QeC()) != null)
+				if (BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024qmD(_1.m_info._0024MIC()) != null)
 				{
 					return _1 == 1;
 				}
@@ -475,7 +475,7 @@ public class CharFiltrateInfo
 			}
 			if (_1 == typeof(BattleAssistCharFiltrateType))
 			{
-				if (CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024QeC()) != 0)
+				if (CharacterUtil.GetBattleAssistByCharId(_1.m_info._0024MIC()) != 0)
 				{
 					return _1 == 1;
 				}
@@ -493,28 +493,28 @@ public class CharFiltrateInfo
 		}
 		if (_1 == typeof(CareerType))
 		{
-			return _1._0024ibC() == (CareerType)_1;
+			return _1._0024eFC() == (CareerType)_1;
 		}
 		if (_1 == typeof(ActorSign))
 		{
-			return _1._0024gbC() == (ActorSign)_1;
+			return _1._0024cFC() == (ActorSign)_1;
 		}
 		if (_1 == typeof(Rarity))
 		{
-			Rarity rarity = _1._0024IbC();
+			Rarity rarity = _1._0024EFC();
 			if (_1 >= 4)
 			{
 				if (_1 == 5)
 				{
 					if (rarity == Rarity.Rarity_SSR)
 					{
-						return CharacterUtil.IsURLCollectionChr(_1._0024QeC());
+						return CharacterUtil.IsURLCollectionChr(_1._0024MIC());
 					}
 					return false;
 				}
 				if (rarity == Rarity.Rarity_SSR)
 				{
-					return !CharacterUtil.IsURLCollectionChr(_1._0024QeC());
+					return !CharacterUtil.IsURLCollectionChr(_1._0024MIC());
 				}
 				return false;
 			}
@@ -526,29 +526,29 @@ public class CharFiltrateInfo
 			switch ((BasicCultivateCharFiltrateType)_1)
 			{
 			case BasicCultivateCharFiltrateType.CanEquipEnhance:
-				if (!_1._0024zGd(CharacterEquipType.CharacterEquipType_Cuirass, out _2) && !_1._0024zGd(CharacterEquipType.CharacterEquipType_Helmet, out _2) && !_1._0024zGd(CharacterEquipType.CharacterEquipType_Hangings, out _2))
+				if (!_1._0024BLd(CharacterEquipType.CharacterEquipType_Cuirass, out _2) && !_1._0024BLd(CharacterEquipType.CharacterEquipType_Helmet, out _2) && !_1._0024BLd(CharacterEquipType.CharacterEquipType_Hangings, out _2))
 				{
-					return _1._0024zGd(CharacterEquipType.CharacterEquipType_Utensil, out _2);
+					return _1._0024BLd(CharacterEquipType.CharacterEquipType_Utensil, out _2);
 				}
 				return true;
 			case BasicCultivateCharFiltrateType.CanInnerEnhance:
-				if (!_1._0024uhd(InnerPowerBranch.InnerPowerBranch_Main, out _2) && !_1._0024uhd(InnerPowerBranch.InnerPowerBranch_Support1, out _2))
+				if (!_1._0024WLd(InnerPowerBranch.InnerPowerBranch_Main, out _2) && !_1._0024WLd(InnerPowerBranch.InnerPowerBranch_Support1, out _2))
 				{
-					return _1._0024uhd(InnerPowerBranch.InnerPowerBranch_Support2, out _2);
+					return _1._0024WLd(InnerPowerBranch.InnerPowerBranch_Support2, out _2);
 				}
 				return true;
 			case BasicCultivateCharFiltrateType.CanWeaponEnhance:
 			{
-				WeaponInfo weaponInfo = _1._0024fid();
-				return _1._0024yHd(weaponInfo.EnhanceLevel + 1, out _2);
+				WeaponInfo weaponInfo = _1._0024HMd();
+				return _1._0024AMd(weaponInfo.EnhanceLevel + 1, out _2);
 			}
 			}
 		}
 		else if (_1 == typeof(DivineWeaponCharFiltrateType))
 		{
-			bool flag = _1._0024pGd();
-			bool flag2 = _1._0024RGd() != null;
-			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)_1._0024kAC())._0024pv();
+			bool flag = _1._0024Rld();
+			bool flag2 = _1._0024uld() != null;
+			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ((CommonActorCompDivineWeapon)_1._0024gfC())._0024Ov();
 			switch (_1)
 			{
 			case 1:
@@ -558,28 +558,28 @@ public class CharFiltrateInfo
 				}
 				return false;
 			case 2:
-				if ((flag2 & flag) && _1._0024fid().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1))
+				if ((flag2 & flag) && _1._0024HMd().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1))
 				{
-					return _1._0024FJC() == 0;
+					return _1._0024coC() == 0;
 				}
 				return false;
 			case 3:
-				if ((flag2 & flag) && _1._0024fid().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1) && _1._0024FJC() > 0 && configDataDivineWeaponEnhanceUnitInfo != null)
+				if ((flag2 & flag) && _1._0024HMd().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1) && _1._0024coC() > 0 && configDataDivineWeaponEnhanceUnitInfo != null)
 				{
-					return _1._0024FJC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
+					return _1._0024coC() < configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
 				}
 				return false;
 			case 4:
-				if ((flag2 & flag) && _1._0024fid().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1) && configDataDivineWeaponEnhanceUnitInfo != null)
+				if ((flag2 & flag) && _1._0024HMd().Grade >= 4 && ArtifactUtils.IsDivineQuestComplete(_1) && configDataDivineWeaponEnhanceUnitInfo != null)
 				{
-					return _1._0024FJC() == configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
+					return _1._0024coC() == configDataDivineWeaponEnhanceUnitInfo.UnitLevelInfos.Count;
 				}
 				return false;
 			}
 		}
 		else if (_1 == typeof(InnerForceCharFiltrateType))
 		{
-			int num = _1._0024QeC();
+			int num = _1._0024MIC();
 			ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(num);
 			if (configDataInnerForceCharacterInfo == null)
 			{
@@ -587,9 +587,9 @@ public class CharFiltrateInfo
 			}
 			ConfigDataInnerPowerUnitInfo mainLastUnit = CharacterInnerUIUtil.GetMainLastUnit(num);
 			InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(num, mainLastUnit);
-			bool flag3 = CharacterInnerUIUtil.GetCurInnerLevel(num, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(num, mainLastUnit) && _1._0024fbC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
+			bool flag3 = CharacterInnerUIUtil.GetCurInnerLevel(num, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(num, mainLastUnit) && _1._0024bFC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
 			bool flag4 = true;
-			CharacterInnerForceInfo characterInnerForceInfo = _1._0024yhd();
+			CharacterInnerForceInfo characterInnerForceInfo = _1._0024Amd();
 			foreach (CommonPropertyInfo totalProperty in ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId).TotalProperties)
 			{
 				if (characterInnerForceInfo.TotalProperties.TryGetValue(totalProperty.Id, out var value))
@@ -624,8 +624,8 @@ public class CharFiltrateInfo
 		}
 		else if (_1 == typeof(ArcaneSkillCharFiltrateType))
 		{
-			bool flag5 = _1._0024cFC();
-			int num2 = _1._0024QeC();
+			bool flag5 = _1._0024YJC();
+			int num2 = _1._0024MIC();
 			ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(num2);
 			bool flag6 = true;
 			if (configDataInnerForceCharacterInfo2 != null)
@@ -635,8 +635,8 @@ public class CharFiltrateInfo
 					ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(num2, arcaneSkill);
 					if (configDataInnerForceArcaneSkillInfo != null)
 					{
-						List<int> list = new List<int>(_1._0024rCC(_1: true));
-						List<int> list2 = new List<int>(_1._0024vCC(_1: true));
+						List<int> list = new List<int>(_1._0024MhC(_1: true));
+						List<int> list2 = new List<int>(_1._0024QhC(_1: true));
 						bool flag7 = list.Contains(arcaneSkill) || list2.Contains(arcaneSkill);
 						bool flag8 = list.Contains(configDataInnerForceArcaneSkillInfo.Skill1) || list2.Contains(configDataInnerForceArcaneSkillInfo.Skill1);
 						bool flag9 = list.Contains(configDataInnerForceArcaneSkillInfo.Skill2) || list2.Contains(configDataInnerForceArcaneSkillInfo.Skill2);
@@ -653,11 +653,11 @@ public class CharFiltrateInfo
 			case ArcaneSkillCharFiltrateType.CanLearn:
 				if (flag5 && _1.IsInnerForcePointReachMax())
 				{
-					return !_1._0024xCC();
+					return !_1._0024ShC();
 				}
 				return false;
 			case ArcaneSkillCharFiltrateType.CanLevelUp:
-				if (_1._0024xCC())
+				if (_1._0024ShC())
 				{
 					return !flag6;
 				}
@@ -671,7 +671,7 @@ public class CharFiltrateInfo
 			switch ((OtherCharFiltrateType)_1)
 			{
 			case OtherCharFiltrateType.LackEnchantment:
-				foreach (CharacterEquipInfo item in _1._0024Bhd())
+				foreach (CharacterEquipInfo item in _1._0024eLd())
 				{
 					if (item.ScrollId == 0)
 					{
@@ -681,7 +681,7 @@ public class CharFiltrateInfo
 				return false;
 			case OtherCharFiltrateType.LackSoul:
 			{
-				KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024Did();
+				KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = _1._0024gMd();
 				for (int i = 0; i < array.Length; i++)
 				{
 					KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = array[i];
@@ -698,7 +698,7 @@ public class CharFiltrateInfo
 		{
 			if (_1 == typeof(OwnStateCharFiltrateType))
 			{
-				if (BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024ahD(_1._0024QeC()) != null)
+				if (BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024qmD(_1._0024MIC()) != null)
 				{
 					return _1 == 1;
 				}
@@ -706,7 +706,7 @@ public class CharFiltrateInfo
 			}
 			if (_1 == typeof(BattleAssistCharFiltrateType))
 			{
-				if (CharacterUtil.GetBattleAssistByCharId(_1._0024QeC()) != 0)
+				if (CharacterUtil.GetBattleAssistByCharId(_1._0024MIC()) != 0)
 				{
 					return _1 == 1;
 				}
@@ -733,7 +733,7 @@ public class CharFiltrateInfo
 		}
 		if (_1 == typeof(Rarity))
 		{
-			Rarity rarity = BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024ahD(_1)?._0024IbC() ?? configDataCharacterInfo.Rarity;
+			Rarity rarity = BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024qmD(_1)?._0024EFC() ?? configDataCharacterInfo.Rarity;
 			if (_1 >= 4)
 			{
 				if (_1 == 5)
@@ -754,7 +754,7 @@ public class CharFiltrateInfo
 		}
 		if (_1 == typeof(OwnStateCharFiltrateType))
 		{
-			if (BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024ahD(_1) != null)
+			if (BlackJack.ProjectU.Utility.ControllerUtility.PlayerContext.GamePlayer._0024qmD(_1) != null)
 			{
 				return _1 == 1;
 			}
@@ -800,22 +800,22 @@ public class CharFiltrateInfo
 			switch ((BasicCultivateCharFiltrateType)_1)
 			{
 			case BasicCultivateCharFiltrateType.CanEquipEnhance:
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhance, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhance, out _2);
 			case BasicCultivateCharFiltrateType.CanInnerEnhance:
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _2);
 			case BasicCultivateCharFiltrateType.CanWeaponEnhance:
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2);
 			}
 		}
 		else
 		{
 			if (_1 == typeof(DivineWeaponCharFiltrateType))
 			{
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_DivineWeapon, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_DivineWeapon, out _2);
 			}
 			if (_1 == typeof(InnerForceCharFiltrateType) || _1 == typeof(ArcaneSkillCharFiltrateType))
 			{
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerForce, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerForce, out _2);
 			}
 			if (!(_1 == typeof(OtherCharFiltrateType)))
 			{
@@ -829,9 +829,9 @@ public class CharFiltrateInfo
 			switch ((OtherCharFiltrateType)_1)
 			{
 			case OtherCharFiltrateType.LackEnchantment:
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2);
 			case OtherCharFiltrateType.LackSoul:
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponInlaySoul, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponInlaySoul, out _2);
 			}
 		}
 		return true;
@@ -850,33 +850,33 @@ public class CharFiltrateInfo
 		int _2;
 		if (_1 == typeof(BasicCultivateCharFiltrateType))
 		{
-			if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2) && !GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
+			if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponEnhance, out _2) && !GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
 			{
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerPower, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerPower, out _2);
 			}
 			return true;
 		}
 		if (_1 == typeof(DivineWeaponCharFiltrateType))
 		{
-			return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_DivineWeapon, out _2);
+			return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_DivineWeapon, out _2);
 		}
 		if (_1 == typeof(InnerForceCharFiltrateType))
 		{
-			return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerForce, out _2);
+			return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerForce, out _2);
 		}
 		if (_1 == typeof(ArcaneSkillCharFiltrateType))
 		{
-			return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_InnerForce, out _2);
+			return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_InnerForce, out _2);
 		}
 		if (_1 == typeof(ReinforceCharFiltrateType))
 		{
-			return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_ReInforceSystem, out _2);
+			return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ReInforceSystem, out _2);
 		}
 		if (_1 == typeof(OtherCharFiltrateType))
 		{
-			if (!GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
+			if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_EquipEnhantment, out _2))
 			{
-				return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_WeaponInlaySoul, out _2);
+				return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_WeaponInlaySoul, out _2);
 			}
 			return true;
 		}

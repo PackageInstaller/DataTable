@@ -193,7 +193,7 @@ public class ULRCollectActorBase : PrefabControllerBase, IPointerClickHandler, I
 	public virtual void PointClick()
 	{
 		PlayClickAnimation();
-		Singleton<EventManager>.Instance._0024SNb(EventID.ULR_Type_Click, m_slotSetting.m_type, 0);
+		Singleton<EventManager>.Instance._0024wNb(EventID.ULR_Type_Click, m_slotSetting.m_type, 0);
 	}
 
 	public virtual void PlayClickAnimation()

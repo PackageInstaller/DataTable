@@ -117,12 +117,12 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 
 	private void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -146,7 +146,7 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 		Singleton<SDKProxy>.Instance.Event(61);
 		RandNameHelper randNameHelper = new RandNameHelper();
 		AudioPlayUtility.PlaySoundIndependently("Play_ui_Generic_chouqian_click");
-		(_1 as ChangePlayerNameUICtrl).m_inputName.text = randNameHelper._0024Rf();
+		(_1 as ChangePlayerNameUICtrl).m_inputName.text = randNameHelper._0024sf();
 	}
 
 	private void OnConfirmButtonCb(UIControllerBase _1)
@@ -163,7 +163,7 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 			{
 				CommonUtility.ShowErrorCodeStringInfo(-4);
 			}
-			else if (Singleton<SensitiveWordManager>.Instance._0024Jdb("", text))
+			else if (Singleton<SensitiveWordManager>.Instance._0024ldb("", text))
 			{
 				CommonUtility.ShowErrorCodeStringInfo(-7);
 			}
@@ -184,7 +184,7 @@ public sealed class ChangePlayerNameTask(string _1) : UITask(typeof(ChangePlayer
 				if (changePlayerNameNetTask2.Result != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(changePlayerNameNetTask2.Result);
-					if ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024UdD() == changePlayerNameNetTask2.m_playerNewName)
+					if ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024tiD() == changePlayerNameNetTask2.m_playerNewName)
 					{
 						Stop();
 						NotifyEnd();

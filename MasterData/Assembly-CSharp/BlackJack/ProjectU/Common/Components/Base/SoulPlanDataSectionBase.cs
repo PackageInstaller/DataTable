@@ -8,7 +8,7 @@ public class SoulPlanDataSectionBase : DataSection
 
 	public List<SoulFilterPlanInfo> m_filterPlanInfos = new List<SoulFilterPlanInfo>();
 
-	public override DataSectionId _0024GkD()
+	public override DataSectionId _0024WpD()
 	{
 		return DataSectionId.DataSectionId_SoulPlan;
 	}

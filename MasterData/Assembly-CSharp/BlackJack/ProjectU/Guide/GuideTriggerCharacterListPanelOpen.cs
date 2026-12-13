@@ -10,13 +10,13 @@ public class GuideTriggerCharacterListPanelOpen : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024nNb<CharacterListMode>(EventID.CharacterListPanelOpened, OnCharacterListPanelOpened);
+		Singleton<EventManager>.Instance._0024QNb<CharacterListMode>(EventID.CharacterListPanelOpened, OnCharacterListPanelOpened);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024PNb<CharacterListMode>(EventID.CharacterListPanelOpened, OnCharacterListPanelOpened);
+		Singleton<EventManager>.Instance._0024tNb<CharacterListMode>(EventID.CharacterListPanelOpened, OnCharacterListPanelOpened);
 	}
 
 	private void OnCharacterListPanelOpened(CharacterListMode _1)

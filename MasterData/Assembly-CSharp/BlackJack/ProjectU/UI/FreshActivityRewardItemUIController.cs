@@ -132,8 +132,8 @@ public sealed class FreshActivityRewardItemUIController : UIControllerBase
 		m_curStage = _1;
 		m_curGrp = _1;
 		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024Std(m_curGrp, m_curStage);
-		bool flag2 = GameStaticVar.gamePlayer._0024ZsD(m_curGrp, m_curStage, out _2);
+		bool flag = GameStaticVar.gamePlayer._0024Cyd(m_curGrp, m_curStage);
+		bool flag2 = GameStaticVar.gamePlayer._0024rXD(m_curGrp, m_curStage, out _2);
 		m_curState = NoviceStageStatus.Unreached;
 		m_uiStateCanGet.SetToUIStateExtra("Close");
 		Transform transform = base.transform.Find("RedMark");

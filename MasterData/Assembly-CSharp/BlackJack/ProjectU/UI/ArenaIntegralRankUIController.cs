@@ -157,11 +157,11 @@ public class ArenaIntegralRankUIController : UIControllerBase
 	public void UpdateRankItemList(ArenaPlayerInfo _1, List<ArenaTopRankUserSummary> _1)
 	{
 		m_mainUIState.SetToUIStateExtra("Show");
-		m_levelText.text = PlayerContext.GamePlayer._0024VdD().ToString();
+		m_levelText.text = PlayerContext.GamePlayer._0024uiD().ToString();
 		m_integralValue.text = _1.Points.ToString();
 		m_num.text = _1.MineRank.ToString();
-		m_runkNumState.SetToUIStateExtra(ArenaHelper._0024fDb(_1.MineRank), true);
-		UIUtility.SetSelfPlayerHeadIcon(PlayerContext.GamePlayer._0024XdD(), m_charImage, m_rarityImage, m_headFrameDummy);
+		m_runkNumState.SetToUIStateExtra(ArenaHelper._0024GDb(_1.MineRank), true);
+		UIUtility.SetSelfPlayerHeadIcon(PlayerContext.GamePlayer._0024wiD(), m_charImage, m_rarityImage, m_headFrameDummy);
 		m_arenaRankInfos = _1;
 		m_integralRank.totalCount = m_arenaRankInfos.Count;
 		m_integralRank.RefillCells();

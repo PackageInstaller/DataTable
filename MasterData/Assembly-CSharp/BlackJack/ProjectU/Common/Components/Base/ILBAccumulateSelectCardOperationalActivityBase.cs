@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBAccumulateSelectCardOperationalActivityBase : ILBOperationalActivityBase
 {
-	bool _0024Pce();
+	bool _0024BIe();
 
-	bool _0024qce(int _1, AccumulateSelectCardReceiveRewardType _1, out int _1);
+	bool _0024cIe(int _1, AccumulateSelectCardReceiveRewardType _1, out int _1);
 
-	List<AccumulateSelectCardPhaseInfo> _0024Qce();
+	List<AccumulateSelectCardPhaseInfo> _0024CIe();
 
-	AccumulateSelectCardPhaseInfo _0024rce(int _1);
+	AccumulateSelectCardPhaseInfo _0024dIe(int _1);
 
-	AccumulateSelectCardMilestoneInfo _0024Rce(int _1);
+	AccumulateSelectCardMilestoneInfo _0024DIe(int _1);
 
-	int _0024sce();
+	int _0024eIe();
 
-	DateTime _0024Sce(int _1);
+	DateTime _0024EIe(int _1);
 }

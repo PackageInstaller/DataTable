@@ -53,7 +53,7 @@ public abstract class ActivitySceneIFuncBaseItemController : ActivityEntrySceneI
 	{
 		if (m_redCmp != null)
 		{
-			m_redCmp._0024cpb();
+			m_redCmp._0024Fpb();
 		}
 	}
 

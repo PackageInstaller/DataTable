@@ -96,7 +96,7 @@ public sealed class UnRealSeaCatalogueUICtrl_V3 : UIControllerBase
 		int num3 = -1;
 		foreach (ConfigDataUnrealSeaInfo item in list)
 		{
-			if (PlayerContext.GamePlayer._0024yTD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item.ID, out _2))
+			if (PlayerContext.GamePlayer._0024PzD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item.ID, out _2))
 			{
 				num3 = item.ID;
 				continue;
@@ -116,12 +116,12 @@ public sealed class UnRealSeaCatalogueUICtrl_V3 : UIControllerBase
 			objectFromPool.transform.SetParent(m_Content.transform);
 			unRealSeaItemContainer_V.m_ItemCtrl.onSelect = OnSelectItem;
 			bool flag = item2.ID != _1;
-			bool flag2 = PlayerContext.GamePlayer._0024yTD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item2.ID, out _2);
+			bool flag2 = PlayerContext.GamePlayer._0024PzD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, item2.ID, out _2);
 			bool flag3 = false;
 			bool flag4 = false;
 			if (item2.DialogSectionId > 0)
 			{
-				flag3 = (flag4 = PlayerContext.GamePlayer._0024xTD(item2.ID));
+				flag3 = (flag4 = PlayerContext.GamePlayer._0024OzD(item2.ID));
 			}
 			else
 			{
@@ -137,7 +137,7 @@ public sealed class UnRealSeaCatalogueUICtrl_V3 : UIControllerBase
 						{
 							break;
 						}
-						flag5 = PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaLevelInfo.ID);
+						flag5 = PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
 						bool flag6 = Enumerable.Count(configDataBattleSceneInfo.BattleAchievementIds) == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
 						if (num4 == 0)
 						{
@@ -156,7 +156,7 @@ public sealed class UnRealSeaCatalogueUICtrl_V3 : UIControllerBase
 							{
 								if (flag5)
 								{
-									IEnumerable<int> source = PlayerContext.GamePlayer._0024ZTD(configDataUnrealSeaLevelInfo.ID);
+									IEnumerable<int> source = PlayerContext.GamePlayer._0024rzD(configDataUnrealSeaLevelInfo.ID);
 									int num5 = 0;
 									ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.ID);
 									if (configDataUnrealSeaLevelInfo2 != null)
@@ -220,13 +220,13 @@ public sealed class UnRealSeaCatalogueUICtrl_V3 : UIControllerBase
 	{
 		int _2 = 0;
 		int activityID = mRootCtrl.m_belongtask.m_Cfg.ActivityID;
-		if (!PlayerContext.GamePlayer._0024yTD(activityID, _1.ID, out _2))
+		if (!PlayerContext.GamePlayer._0024PzD(activityID, _1.ID, out _2))
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024eTD(activityID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(activityID);
 			if (iLBOperationalActivityBase != null && _2 == 7310)
 			{
 				DateTime currServerTime = PlayerContext.GetCurrServerTime();
-				DateTime dateTime = iLBOperationalActivityBase._0024FCe();
+				DateTime dateTime = iLBOperationalActivityBase._0024RIe();
 				if (_1.DaysSinceFuncOpen > 0)
 				{
 					DateTime dateTime2 = dateTime.AddDays(_1.DaysSinceFuncOpen);
@@ -235,7 +235,7 @@ public sealed class UnRealSeaCatalogueUICtrl_V3 : UIControllerBase
 						int days = (dateTime2.Date - currServerTime.Date).Days;
 						if (days > 0)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
 							return;
 						}
 					}
@@ -314,7 +314,7 @@ public sealed class UnRealSeaCatalogueUICtrl_V3 : UIControllerBase
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;

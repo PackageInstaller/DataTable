@@ -7,13 +7,13 @@ public class TearlessGateBufDropByBuyItemCountOnStage : TearlessGateBufTriggerab
 	{
 	}
 
-	public override bool _0024sIe()
+	public override bool _0024epe()
 	{
-		if (!base._0024sIe())
+		if (!base._0024epe())
 		{
 			return false;
 		}
-		int num = m_env._0024UHe(TearlessGateStatType.BuyActiveItem);
+		int num = m_env._0024Goe(TearlessGateStatType.BuyActiveItem);
 		if (num == 0)
 		{
 			return false;
@@ -21,8 +21,8 @@ public class TearlessGateBufDropByBuyItemCountOnStage : TearlessGateBufTriggerab
 		return num % Config.P2 == 0;
 	}
 
-	protected override void _0024qIe()
+	protected override void _0024cpe()
 	{
-		m_env._0024RHe(Config.ID, Config.P1);
+		m_env._0024Doe(Config.ID, Config.P1);
 	}
 }

@@ -12,7 +12,7 @@ public class CCustomizedArrayItemProperty<T> : CProperty<T>, ICustomizedProperty
 		_0024Ob = _1;
 	}
 
-	public override T _0024zTc(Agent _1, int _1)
+	public override T _0024vyc(Agent _1, int _1)
 	{
 		List<T> variable = _1.GetVariable<List<T>>(_0024Ob);
 		if (variable != null)
@@ -22,7 +22,7 @@ public class CCustomizedArrayItemProperty<T> : CProperty<T>, ICustomizedProperty
 		return default;
 	}
 
-	public override void _0024yTc(Agent _1, T _1, int _1)
+	public override void _0024uyc(Agent _1, T _1, int _1)
 	{
 		List<T> variable = _1.GetVariable<List<T>>(_0024Ob);
 		if (variable != null)
@@ -31,7 +31,7 @@ public class CCustomizedArrayItemProperty<T> : CProperty<T>, ICustomizedProperty
 		}
 	}
 
-	public IInstantiatedVariable _0024ZTc()
+	public IInstantiatedVariable _0024Vyc()
 	{
 		return new CArrayItemVariable<T>(_0024Ob, Name);
 	}

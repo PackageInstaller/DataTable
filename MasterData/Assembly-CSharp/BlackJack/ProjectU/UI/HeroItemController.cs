@@ -177,7 +177,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 		}
 	}
 
-	public int CharacterId => m_staticActor._0024QeC();
+	public int CharacterId => m_staticActor._0024MIC();
 
 	public event Action<int, string> EventOnDragBegin;
 
@@ -214,17 +214,17 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 			Debug.LogError("操作的角色为空");
 			return;
 		}
-		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, m_staticActor._0024QeC(), _1: true, _1, _1);
+		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroBgIcon, m_staticActor._0024MIC(), _1: true, _1, _1);
 		m_careerCtrl = ActorSignCareerCtrl.SetInfo(m_staticActor, m_propertyDummy);
-		m_levelText.text = m_staticActor._0024fbC().ToString();
+		m_levelText.text = m_staticActor._0024bFC().ToString();
 		if (BattleStaticVar.battleType == BattleType.BattleType_EightDiagram)
 		{
 			HandleBattleAssistForEightDiagram();
 		}
 		else
 		{
-			List<int> list = m_staticActor._0024ZfC();
-			if (m_formationType == FormationType.Normal && m_staticActor._0024aFC() && list.Count > 0)
+			List<int> list = m_staticActor._0024wJC();
+			if (m_formationType == FormationType.Normal && m_staticActor._0024WJC() && list.Count > 0)
 			{
 				ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 				m_battleAssistIcon.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
@@ -237,9 +237,9 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 		}
 		m_lock.SetActiveSafely(m_isLocked && m_formationType == FormationType.Normal);
 		bool flag = IsGDTribulationLeader();
-		if (BattleHelper._0024PUb())
+		if (BattleHelper._0024uUb())
 		{
-			int num = GameStaticVar.gamePlayer._0024fgD();
+			int num = GameStaticVar.gamePlayer._0024DlD();
 			m_specialGroup.SetActiveSafely(!flag && GDTribulationMainUtil.IsSPCharacter(num, m_staticActor));
 		}
 		else
@@ -247,7 +247,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 			m_specialGroup.SetActiveSafely(_1: false);
 		}
 		m_leaderGroup.SetActiveSafely(flag);
-		m_relicGroup.SetActiveSafely(BattleHelper._0024qUb(m_staticActor._0024QeC()));
+		m_relicGroup.SetActiveSafely(BattleHelper._0024UUb(m_staticActor._0024MIC()));
 		if (m_fetterBuff != null)
 		{
 			m_fetterBuff.SetActiveSafely(_1);
@@ -256,8 +256,8 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 		{
 			m_upObj.SetActiveSafely(m_formationActor != null && m_formationActor.CheckByState(FormationStaticActor.State.IsUpState));
 		}
-		SetFriendAidState(m_ownerUserId != GameStaticVar.gamePlayer._0024PeD());
-		StaticActorSourceFromType staticActorSourceFromType = m_staticActor._0024PGD();
+		SetFriendAidState(m_ownerUserId != GameStaticVar.gamePlayer._0024ojD());
+		StaticActorSourceFromType staticActorSourceFromType = m_staticActor._0024oLD();
 		m_chuanGongGo.SetActiveSafely(staticActorSourceFromType == StaticActorSourceFromType.ESKongFu);
 		bool flag2 = (staticActorSourceFromType == StaticActorSourceFromType.Mercenary || staticActorSourceFromType == StaticActorSourceFromType.PeakArenaPublicBox) && BattleStaticVar.battleType != BattleType.BattleType_SkillEffectPreview;
 		m_yongBingGroup.SetActiveSafely(flag2);
@@ -360,11 +360,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 
 	private Vector3 GetCurrentTouchPosition()
 	{
-		if (Input.touchCount == 1)
-		{
-			return Input.GetTouch(0).position;
-		}
-		return m_pointDownPos;
+		return Input.mousePosition;
 	}
 
 	private void OnDragBegin(Vector3 _1)
@@ -373,7 +369,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 		{
 			if (EventOnDragBegin != null)
 			{
-				EventOnDragBegin(m_staticActor._0024QeC(), m_ownerUserId);
+				EventOnDragBegin(m_staticActor._0024MIC(), m_ownerUserId);
 			}
 			AudioPlayUtility.PlaySoundIndependently("UI_Combat_SpiritItem_PickUp");
 			m_heroIcon.color = Color.gray;
@@ -438,7 +434,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 	{
 		if (!m_isDrag4Formation && EventOnClick != null)
 		{
-			EventOnClick(m_staticActor._0024QeC(), m_ownerUserId);
+			EventOnClick(m_staticActor._0024MIC(), m_ownerUserId);
 		}
 	}
 
@@ -446,7 +442,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_EightDiagram)
 		{
-			ConfigDataBattleAssistInfo battleAssistInfoForActorInEightDiagram = EightDiagramUtils.GetBattleAssistInfoForActorInEightDiagram(m_staticActor._0024QeC());
+			ConfigDataBattleAssistInfo battleAssistInfoForActorInEightDiagram = EightDiagramUtils.GetBattleAssistInfoForActorInEightDiagram(m_staticActor._0024MIC());
 			if (battleAssistInfoForActorInEightDiagram == null)
 			{
 				m_battleAssistIcon.SetActiveSafely(_1: false);
@@ -461,7 +457,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_CloudGallery)
 		{
-			int num = CloudGalleryHelper.ActorLeftUseCount(m_staticActor._0024QeC());
+			int num = CloudGalleryHelper.ActorLeftUseCount(m_staticActor._0024MIC());
 			if (num > 2 || num == 0)
 			{
 				m_leftTimeUIState.SetActiveSafely(_1: false);
@@ -477,7 +473,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 				m_leftTimeRedtext.text = 1.ToString();
 			}
 			m_greyUpObj.SetActiveSafely(_1: false);
-			bool flag = CloudGalleryHelper.IsBonusActor(m_staticActor._0024QeC());
+			bool flag = CloudGalleryHelper.IsBonusActor(m_staticActor._0024MIC());
 			m_upObj.SetActiveSafely(flag);
 		}
 	}
@@ -488,8 +484,8 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 		{
 			return;
 		}
-		CharacterDetailDataType characterDetailDataType = BattleHelper._0024QUb();
-		int charJoinedToGodDemonId = CustomizedCharacterUIUtility.GetCharJoinedToGodDemonId(characterDetailDataType, m_staticActor._0024QeC());
+		CharacterDetailDataType characterDetailDataType = BattleHelper._0024vUb();
+		int charJoinedToGodDemonId = CustomizedCharacterUIUtility.GetCharJoinedToGodDemonId(characterDetailDataType, m_staticActor._0024MIC());
 		IStaticActor staticActorPreview = CustomizedCharacterUIUtility.GetStaticActorPreview(characterDetailDataType, charJoinedToGodDemonId);
 		List<FormationStaticActor> list = ((GetFormationListFunc != null) ? GetFormationListFunc() : null);
 		bool flag = false;
@@ -497,7 +493,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 		{
 			foreach (FormationStaticActor item in list)
 			{
-				if (item.CharacterId == charJoinedToGodDemonId && item.m_staticActor._0024oGD().SourceFrom == m_staticActor._0024oGD().SourceFrom)
+				if (item.CharacterId == charJoinedToGodDemonId && item.m_staticActor._0024MLD().SourceFrom == m_staticActor._0024MLD().SourceFrom)
 				{
 					flag = true;
 					break;
@@ -507,9 +503,9 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 		m_hunLianParent.SetActiveSafely(flag);
 		if (flag)
 		{
-			int num = staticActorPreview._0024ReC();
-			m_slotToCharImage.sprite = AssetUtility.GetSprite(staticActorPreview._0024mGd().GetCharacterCircleHeadIconPath(num));
-			UIUtility.SetCircleRarityImgByCharId(staticActorPreview._0024QeC(), staticActorPreview._0024IbC(), m_slotToCharQuImg);
+			int num = staticActorPreview._0024NIC();
+			m_slotToCharImage.sprite = AssetUtility.GetSprite(staticActorPreview._0024Old().GetCharacterCircleHeadIconPath(num));
+			UIUtility.SetCircleRarityImgByCharId(staticActorPreview._0024MIC(), staticActorPreview._0024EFC(), m_slotToCharQuImg);
 		}
 	}
 
@@ -522,7 +518,7 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 			return;
 		}
 		m_reinforceIcon.transform.parent.SetActiveSafely(_1: false);
-		if (m_formationActor == null || !ReinforceHelper._0024gvb())
+		if (m_formationActor == null || !ReinforceHelper._0024Kvb())
 		{
 			return;
 		}
@@ -540,12 +536,12 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 			m_levelRoot.SetActiveSafely(_1: false);
 			m_reinforceIconGrey.SetActiveSafely(_1: false);
 			m_reinforceIcon.transform.parent.SetActiveSafely(_1: true);
-			if (m_staticActor._0024hCC())
+			if (m_staticActor._0024ChC())
 			{
 				m_canNotReinforceGroup.SetActiveSafely(m_isLocked);
 				m_canNotReinforceTxt.SetActiveSafely(_1: false);
 				m_reinforceIcon.SetActiveSafely(_1: true);
-				string text = SkillUIInfo._0024VSb(ReinforceHelper._0024ivb(m_staticActor), SkillTypeEnum.PositiveSkill);
+				string text = SkillUIInfo._0024atb(ReinforceHelper._0024Mvb(m_staticActor), SkillTypeEnum.PositiveSkill);
 				m_reinforceIcon.sprite = AssetUtility.GetSprite(text);
 				m_careerCtrl.SetDark(m_isLocked);
 			}
@@ -580,9 +576,9 @@ public class HeroItemController : UIControllerBase, IPointerDownHandler, IEventS
 
 	private bool IsGDTribulationLeader()
 	{
-		if (m_staticActor != null && BattleHelper._0024PUb())
+		if (m_staticActor != null && BattleHelper._0024uUb())
 		{
-			return GameStaticVar.gamePlayer._0024ysd(m_staticActor._0024QeC());
+			return GameStaticVar.gamePlayer._0024cxd(m_staticActor._0024MIC());
 		}
 		return false;
 	}

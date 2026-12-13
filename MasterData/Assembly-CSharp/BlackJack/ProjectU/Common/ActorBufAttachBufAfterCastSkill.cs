@@ -23,31 +23,31 @@ public class ActorBufAttachBufAfterCastSkill : ActorBufAttachBuf
 	{
 	}
 
-	public override void _0024mFC(BattleActorChar _1)
+	public override void _0024IkC(BattleActorChar _1)
 	{
-		base._0024mFC(_1);
-		_0024bH = ((m_confInfo.FuncParams.Count > 7 && m_confInfo.FuncParams.get_Item(7) > 0) ? _0024fk(_1._0024OBC()) : null);
+		base._0024IkC(_1);
+		_0024bH = ((m_confInfo.FuncParams.Count > 7 && m_confInfo.FuncParams.get_Item(7) > 0) ? _0024fk(_1._0024kgC()) : null);
 	}
 
-	protected override bool _0024MFC()
+	protected override bool _0024jkC()
 	{
 		if (!_0024Ek())
 		{
-			return base._0024MFC();
+			return base._0024jkC();
 		}
 		return false;
 	}
 
-	protected override bool _0024uFC()
+	protected override bool _0024QkC()
 	{
 		if (!_0024Ek())
 		{
-			return base._0024uFC();
+			return base._0024QkC();
 		}
 		return false;
 	}
 
-	protected override bool _0024sFC()
+	protected override bool _0024OkC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -60,7 +60,7 @@ public class ActorBufAttachBufAfterCastSkill : ActorBufAttachBuf
 	{
 		if (_0024bH != null)
 		{
-			return _0024bH == _0024fk(m_owner._0024OBC());
+			return _0024bH == _0024fk(m_owner._0024kgC());
 		}
 		return false;
 	}
@@ -69,7 +69,7 @@ public class ActorBufAttachBufAfterCastSkill : ActorBufAttachBuf
 	{
 		foreach (ContextState item in _1.ContextStateStack)
 		{
-			if (item.TriggeredSkill != null && item.TriggeredSkill._0024gCA())
+			if (item.TriggeredSkill != null && item.TriggeredSkill._0024DCA())
 			{
 				return item;
 			}

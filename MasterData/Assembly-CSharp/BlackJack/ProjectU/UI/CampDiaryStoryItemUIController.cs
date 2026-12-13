@@ -62,7 +62,7 @@ public class CampDiaryStoryItemUIController : UIControllerBase
 	public void UpdateGroupItem()
 	{
 		IsOpen = CampDiaryUtils.IsScenarioGroupOpen(m_scenarioGroupConf.ID);
-		m_nameText.text = ConfigDataUtils._0024kGb(m_scenarioGroupConf.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024MGb(m_scenarioGroupConf.NameStrKey);
 		m_infoTitleText.text = "";
 		bool flag = CampDiaryUtils.IsScenarioGroupComplete(m_scenarioGroupConf.ID);
 		if (!IsOpen)
@@ -99,8 +99,8 @@ public class CampDiaryStoryItemUIController : UIControllerBase
 		RedPointComponent component = m_story.GetComponent<RedPointComponent>();
 		if ((bool)component)
 		{
-			component._0024dpb(0, m_scenarioGroupConf.ID.ToString());
-			component._0024cpb();
+			component._0024Gpb(0, m_scenarioGroupConf.ID.ToString());
+			component._0024Fpb();
 		}
 	}
 

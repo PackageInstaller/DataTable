@@ -179,10 +179,10 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 			return;
 		}
 		m_btnShare.SetActiveSafely(_1: true);
-		m_btnShareStateCtrl.SetToUIStateExtra("fenxiang");
+		m_btnShareStateCtrl.SetToUIStateExtra("baocun");
 		bool flag = OperationalNoticeUtil.NeedShowNoticeReward(_1);
 		m_btnShareRemind.SetActiveSafely(flag);
-		RefreshShareReward(_1._0024ECe());
+		RefreshShareReward(_1._0024QIe());
 	}
 
 	public void RefreshShareReward(ConfigDataOperationalActivityInfo _1)

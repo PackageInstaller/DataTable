@@ -6,16 +6,16 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDefenceCharInfo
 {
 	[CompilerGenerated]
-	private CharInstanceInfo _0024NpA;
+	private CharInstanceInfo _0024yPA;
 
 	[CompilerGenerated]
-	private Grid2D _0024opA;
+	private Grid2D _0024YPA;
 
 	[CompilerGenerated]
-	private int _0024OpA;
+	private int _0024zPA;
 
 	[CompilerGenerated]
-	private int _0024ppA;
+	private int _0024ZPA;
 
 	public List<int> Bufs = new List<int>();
 
@@ -24,12 +24,12 @@ public class SBSectDefenceCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NpA;
+			return _0024yPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NpA = value;
+			_0024yPA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SBSectDefenceCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024opA;
+			return _0024YPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024opA = value;
+			_0024YPA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class SBSectDefenceCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OpA;
+			return _0024zPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OpA = value;
+			_0024zPA = value;
 		}
 	}
 
@@ -66,21 +66,21 @@ public class SBSectDefenceCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ppA;
+			return _0024ZPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ppA = value;
+			_0024ZPA = value;
 		}
 	}
 
-	public SBSectDefenceCharInfo _0024Llb()
+	public SBSectDefenceCharInfo _0024plb()
 	{
 		SBSectDefenceCharInfo sBSectDefenceCharInfo = new SBSectDefenceCharInfo();
 		if (InstanceInfo != null)
 		{
-			sBSectDefenceCharInfo.InstanceInfo = InstanceInfo._0024LFb();
+			sBSectDefenceCharInfo.InstanceInfo = InstanceInfo._0024nFb();
 		}
 		sBSectDefenceCharInfo.Position = Position;
 		sBSectDefenceCharInfo.ActionValue = ActionValue;

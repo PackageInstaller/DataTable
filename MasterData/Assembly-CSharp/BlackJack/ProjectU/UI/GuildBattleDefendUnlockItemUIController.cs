@@ -122,7 +122,7 @@ public class GuildBattleDefendUnlockItemUIController : UIControllerBase
 		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = GuildBattleUtil.GetGuildBattleAttackIndexInfo(_1);
 		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(_1);
 		m_guildId = _1;
-		m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
+		m_isHighScore = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
 		m_isBreak = _1 < guildBattleAttackIndexInfo.AttackIdx;
 		m_isSelected = _1 == guildBattleAttackIndexInfo.AttackIdx;
 		m_canCheckFormation = guildBattleAttackIndexInfo.AttackTimes > 0;
@@ -131,8 +131,8 @@ public class GuildBattleDefendUnlockItemUIController : UIControllerBase
 		UpdateItemState(_1);
 		m_scoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.Distance.ToString() : "0");
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ChallengeTip));
-		stringBuilder.AppendFormat(ConfigDataUtils._0024KGb(StringTableId.StringTableId_TimeTip), "<color=#B1532FFF>{0}</color>");
+		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeTip));
+		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), "<color=#B1532FFF>{0}</color>");
 		m_challengeTimeText.text = string.Format(stringBuilder.ToString(), m_isSelected ? m_challengeTime.ToString() : "0");
 		m_playBackButton.SetActiveSafely(GuildBattleUtil.GetLastBattleReportId(_1) != 0L && !m_isBreak && !m_isFighting);
 		if (_1 != null)

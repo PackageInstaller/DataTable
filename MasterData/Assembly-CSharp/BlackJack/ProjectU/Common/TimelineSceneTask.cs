@@ -17,41 +17,41 @@ namespace BlackJack.ProjectU.Common;
 
 public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 {
-	private LayerDesc[] _0024iWA = new LayerDesc[0];
+	private LayerDesc[] _0024zyA = new LayerDesc[0];
 
 	[CompilerGenerated]
-	private Action _0024IWA;
+	private Action _0024ZyA;
 
 	public Action actionOnEnd;
 
 	public Action<int> mActionOnTimelineStart;
 
-	private List<string> _0024jWA = new List<string>();
+	private List<string> _0024aYA = new List<string>();
 
-	private Camera[] _0024JWA;
+	private Camera[] _0024AYA;
 
-	private PlayableDirector[] _0024kWA;
+	private PlayableDirector[] _0024bYA;
 
-	private int _0024KWA;
+	private int _0024BYA;
 
-	private int _0024lWA = -1;
+	private int _0024cYA = -1;
 
 	[CompilerGenerated]
-	private int _0024LWA;
+	private int _0024CYA;
 
-	protected override LayerDesc[] LayerDescArray => _0024iWA;
+	protected override LayerDesc[] LayerDescArray => _0024zyA;
 
 	public int NextSceneId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LWA;
+			return _0024CYA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LWA = value;
+			_0024CYA = value;
 		}
 	}
 
@@ -60,26 +60,26 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 		[CompilerGenerated]
 		add
 		{
-			Action action = _0024IWA;
+			Action action = _0024ZyA;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024IWA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ZyA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action action = _0024IWA;
+			Action action = _0024ZyA;
 			Action action2;
 			do
 			{
 				action2 = action;
 				Action value2 = (Action)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024IWA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024ZyA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -87,14 +87,14 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 
 	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase _1)
 	{
-		_0024iWA = new LayerDesc[_0024jWA.Count];
-		for (int i = 0; i < _0024jWA.Count; i++)
+		_0024zyA = new LayerDesc[_0024aYA.Count];
+		for (int i = 0; i < _0024aYA.Count; i++)
 		{
-			_0024iWA[i].m_isUILayer = false;
-			_0024iWA[i].m_layerName = Path.GetFileName(_0024jWA.get_Item(i));
-			_0024iWA[i].m_layerResPath = _0024jWA.get_Item(i);
+			_0024zyA[i].m_isUILayer = false;
+			_0024zyA[i].m_layerName = Path.GetFileName(_0024aYA.get_Item(i));
+			_0024zyA[i].m_layerResPath = _0024aYA.get_Item(i);
 		}
-		if (_0024jWA.Count > 1)
+		if (_0024aYA.Count > 1)
 		{
 			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.IsSkipSceneLayerAutoManage = true;
 		}
@@ -103,19 +103,19 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 
 	protected override bool OnStart(object _1, Action<bool> _1)
 	{
-		_0024PPb();
-		_0024JWA = new Camera[_0024jWA.Count];
-		_0024kWA = new PlayableDirector[_0024jWA.Count];
+		_0024tPb();
+		_0024AYA = new Camera[_0024aYA.Count];
+		_0024bYA = new PlayableDirector[_0024aYA.Count];
 		return base.OnStart(_1, _1);
 	}
 
 	protected override void OnStop()
 	{
-		if (_0024jWA.Count > 1)
+		if (_0024aYA.Count > 1)
 		{
 			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.IsSkipSceneLayerAutoManage = false;
 		}
-		_0024qPb();
+		_0024TPb();
 		base.OnStop();
 	}
 
@@ -126,9 +126,9 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 			return;
 		}
 		int num = m_layerArray.Length;
-		while (_0024KWA < num)
+		while (_0024BYA < num)
 		{
-			UnitySceneLayer unitySceneLayer = m_layerArray[_0024KWA] as UnitySceneLayer;
+			UnitySceneLayer unitySceneLayer = m_layerArray[_0024BYA] as UnitySceneLayer;
 			if (unitySceneLayer != null)
 			{
 				foreach (GameObject unitySceneRootObj in unitySceneLayer.UnitySceneRootObjs)
@@ -140,7 +140,7 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 						if (component != null)
 						{
 							component.enabled = false;
-							_0024JWA[_0024KWA] = component;
+							_0024AYA[_0024BYA] = component;
 						}
 					}
 					else if (unitySceneRootObj.name.ToLower().Contains("timeline"))
@@ -148,7 +148,7 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 						PlayableDirector component2 = unitySceneRootObj.GetComponent<PlayableDirector>();
 						if (component2 != null)
 						{
-							_0024kWA[_0024KWA] = component2;
+							_0024bYA[_0024BYA] = component2;
 						}
 					}
 					else
@@ -156,23 +156,23 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 						PlayableDirector component3 = unitySceneRootObj.GetComponent<PlayableDirector>();
 						if (component3 != null)
 						{
-							_0024kWA[_0024KWA] = component3;
+							_0024bYA[_0024BYA] = component3;
 						}
 					}
 					unitySceneRootObj.SetActiveSafely(_1: false);
 				}
 			}
-			_0024KWA++;
+			_0024BYA++;
 		}
 		base.OnLoadStaticResCompleted(_1);
 	}
 
 	protected override void OnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
 	{
-		if (_0024IWA != null)
+		if (_0024ZyA != null)
 		{
-			Action action = _0024IWA;
-			_0024IWA = null;
+			Action action = _0024ZyA;
+			_0024ZyA = null;
 			action();
 		}
 		base.OnLoadAllResCompleted(_1);
@@ -181,19 +181,19 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
 	{
 		LoadingUITask.StopLoadingUITask();
-		_0024oPb(0);
+		_0024RPb(0);
 		base.UpdateView(_1);
 	}
 
-	public void _0024nPb(string _1)
+	public void _0024QPb(string _1)
 	{
-		if (!_0024jWA.Contains(_1))
+		if (!_0024aYA.Contains(_1))
 		{
-			_0024jWA.Add(_1);
+			_0024aYA.Add(_1);
 		}
 	}
 
-	public IEnumerator _0024NPb(int _1)
+	public IEnumerator _0024rPb(int _1)
 	{
 		int num = _1 - 1;
 		if (num >= 0)
@@ -203,7 +203,7 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 			{
 				foreach (GameObject unitySceneRootObj in unitySceneLayer.UnitySceneRootObjs)
 				{
-					if (unitySceneRootObj != _0024JWA[num].gameObject)
+					if (unitySceneRootObj != _0024AYA[num].gameObject)
 					{
 						unitySceneRootObj.SetActiveSafely(_1: false);
 					}
@@ -219,68 +219,68 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 			}
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(unitySceneLayer2.Scene);
 		}
-		if (_0024kWA[_1] != null)
+		if (_0024bYA[_1] != null)
 		{
-			_0024kWA[_1].Play();
+			_0024bYA[_1].Play();
 		}
-		_0024lWA = _1;
+		_0024cYA = _1;
 		yield return null;
 		if (num >= 0)
 		{
-			if (_0024kWA[num] != null)
+			if (_0024bYA[num] != null)
 			{
-				_0024kWA[num].Pause();
+				_0024bYA[num].Pause();
 			}
-			_0024JWA[num].gameObject.SetActiveSafely(_1: false);
+			_0024AYA[num].gameObject.SetActiveSafely(_1: false);
 		}
-		_0024JWA[_1].enabled = true;
+		_0024AYA[_1].enabled = true;
 	}
 
-	public void _0024oPb(int _1)
+	public void _0024RPb(int _1)
 	{
 		if (mActionOnTimelineStart != null)
 		{
 			mActionOnTimelineStart(_1);
 		}
-		m_corutineHelper.StartCorutine(_0024NPb(_1));
+		m_corutineHelper.StartCorutine(_0024rPb(_1));
 	}
 
-	public void _0024OPb()
+	public void _0024sPb()
 	{
 		if (actionOnEnd != null)
 		{
 			actionOnEnd();
 		}
-		_0024pPb(NextSceneId);
-		_0024lWA = -1;
+		_0024SPb(NextSceneId);
+		_0024cYA = -1;
 	}
 
 	protected override void OnUpdate()
 	{
-		if (_0024lWA == -1)
+		if (_0024cYA == -1)
 		{
 			return;
 		}
-		if (_0024lWA == _0024jWA.Count - 1)
+		if (_0024cYA == _0024aYA.Count - 1)
 		{
-			if (_0024kWA[_0024lWA] == null || _0024kWA[_0024lWA].state != PlayState.Playing)
+			if (_0024bYA[_0024cYA] == null || _0024bYA[_0024cYA].state != PlayState.Playing)
 			{
 				if (actionOnEnd != null)
 				{
 					actionOnEnd();
 				}
-				_0024pPb(NextSceneId);
-				_0024lWA = -1;
+				_0024SPb(NextSceneId);
+				_0024cYA = -1;
 			}
 		}
-		else if (_0024kWA[_0024lWA] == null || (_0024kWA[_0024lWA] != null && _0024kWA[_0024lWA].state != PlayState.Playing))
+		else if (_0024bYA[_0024cYA] == null || (_0024bYA[_0024cYA] != null && _0024bYA[_0024cYA].state != PlayState.Playing))
 		{
-			_0024oPb(_0024lWA + 1);
+			_0024RPb(_0024cYA + 1);
 		}
 		base.OnUpdate();
 	}
 
-	private void _0024pPb(int _1)
+	private void _0024SPb(int _1)
 	{
 		if (_1 == 0)
 		{
@@ -293,30 +293,30 @@ public class TimelineSceneTask(string _1) : MapSceneTaskBase(_1)
 		Stop();
 	}
 
-	private void _0024PPb()
+	private void _0024tPb()
 	{
-		Singleton<EventManager>.Instance._0024MNb(EventID.CommonSkipButtonClick, () =>
+		Singleton<EventManager>.Instance._0024qNb(EventID.CommonSkipButtonClick, () =>
 		{
 			if (actionOnEnd != null)
 			{
 				actionOnEnd();
 			}
-			_0024pPb(NextSceneId);
-			_0024lWA = -1;
+			_0024SPb(NextSceneId);
+			_0024cYA = -1;
 		});
 	}
 
-	private void _0024qPb()
+	private void _0024TPb()
 	{
-		Singleton<EventManager>.Instance._0024pNb(EventID.CommonSkipButtonClick, () =>
+		Singleton<EventManager>.Instance._0024SNb(EventID.CommonSkipButtonClick, () =>
 		{
 			if (actionOnEnd != null)
 			{
 				actionOnEnd();
 			}
-			_0024pPb(NextSceneId);
-			_0024lWA = -1;
+			_0024SPb(NextSceneId);
+			_0024cYA = -1;
 		});
-		_0024IWA = null;
+		_0024ZyA = null;
 	}
 }

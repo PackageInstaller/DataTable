@@ -221,7 +221,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleTagStrKey
@@ -236,7 +236,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string TitleTag => ConfigDataUtils._0024kGb(TitleTagStrKey);
+	public string TitleTag => ConfigDataUtils._0024MGb(TitleTagStrKey);
 
 	[DebuggerNonUserCode]
 	public string SubTitleStrKey
@@ -251,7 +251,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string SubTitle => ConfigDataUtils._0024kGb(SubTitleStrKey);
+	public string SubTitle => ConfigDataUtils._0024MGb(SubTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SubBottomTagStrKey
@@ -281,7 +281,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string SubBottomTag => ConfigDataUtils._0024kGb(SubBottomTagStrKey);
+	public string SubBottomTag => ConfigDataUtils._0024MGb(SubBottomTagStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStorySumItemInfo()

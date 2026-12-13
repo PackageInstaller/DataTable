@@ -104,7 +104,7 @@ public class EntrustTipUITask : UITask
 
 	protected override void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024Gfd(2);
+		int num = GameStaticVar.gamePlayer._0024IJd(2);
 		m_mainCtrl.UpdateView(num);
 	}
 

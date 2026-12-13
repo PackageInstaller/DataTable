@@ -273,7 +273,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -288,7 +288,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 	}
 
-	public string SectionDesc => ConfigDataUtils._0024kGb(DescStrKey);
+	public string SectionDesc => ConfigDataUtils._0024MGb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TipStrKey
@@ -303,7 +303,7 @@ public sealed class ConfigDataRiftReviewSectionInfo : IMessage<ConfigDataRiftRev
 		}
 	}
 
-	public string TipStr => ConfigDataUtils._0024kGb(TipStrKey);
+	public string TipStr => ConfigDataUtils._0024MGb(TipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRiftReviewSectionInfo()

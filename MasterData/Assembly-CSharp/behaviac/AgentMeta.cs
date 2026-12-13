@@ -148,7 +148,7 @@ public class AgentMeta
 		if (type != null)
 		{
 			_0024Ee = (BehaviorLoader)Activator.CreateInstance(type);
-			_0024Ee._0024KTc();
+			_0024Ee._0024Gyc();
 		}
 		_0024XB();
 	}
@@ -158,7 +158,7 @@ public class AgentMeta
 		_0024uB();
 		if (_0024Ee != null)
 		{
-			_0024Ee._0024lTc();
+			_0024Ee._0024hyc();
 		}
 		_0024ce.Clear();
 		_0024Ce.Clear();
@@ -190,7 +190,7 @@ public class AgentMeta
 		{
 			uint current = enumerator.Current;
 			ICustomizedProperty customizedProperty = _0024ae.get_Item(current);
-			dictionary.set_Item(current, customizedProperty._0024ZTc());
+			dictionary.set_Item(current, customizedProperty._0024Vyc());
 		}
 		if (_0024be == null)
 		{
@@ -200,7 +200,7 @@ public class AgentMeta
 			{
 				uint current2 = enumerator2.Current;
 				ICustomizedProperty customizedProperty2 = _0024Ae.get_Item(current2);
-				_0024be.set_Item(current2, customizedProperty2._0024ZTc());
+				_0024be.set_Item(current2, customizedProperty2._0024Vyc());
 			}
 		}
 		Dictionary<uint, IInstantiatedVariable>.KeyCollection.Enumerator enumerator3 = _0024be.Keys.GetEnumerator();
@@ -594,7 +594,7 @@ public class AgentMeta
 				IProperty property = agentMeta._0024jB(num2);
 				if (property != null)
 				{
-					return property._0024WTc(text6, instanceMember);
+					return property._0024Syc(text6, instanceMember);
 				}
 			}
 			return _0024MB(_2, text6, instanceMember, num2);
@@ -622,12 +622,12 @@ public class AgentMeta
 			IMethod method = agentMeta._0024KB(num2);
 			if (method != null)
 			{
-				method = method._0024LTc();
+				method = method._0024Hyc();
 				string text = _1.Substring(startIndex);
 				List<string> list = new List<string>();
 				int length = text.Length;
 				list = _0024xB(text.Substring(1, length - 2));
-				method._0024mTc(_2, list.ToArray());
+				method._0024iyc(_2, list.ToArray());
 			}
 			return method;
 		}
@@ -704,7 +704,7 @@ public class AgentMeta
 				string path = Path.Combine(text, Workspace.Instance.MetaFile);
 				path = Path.ChangeExtension(path, ".meta");
 				path = path.Replace('\\', '/');
-				byte[] array = FileManager.Instance._0024NTc(path, text2);
+				byte[] array = FileManager.Instance._0024Jyc(path, text2);
 				if (Workspace.Instance.FileFormat == Workspace.EFileFormat.EFF_bson)
 				{
 					_0024ZB(array);
@@ -715,7 +715,7 @@ public class AgentMeta
 				}
 				return;
 			}
-			list = FileManager.Instance._0024OTc(text, text2);
+			list = FileManager.Instance._0024Kyc(text, text2);
 			foreach (byte[] item in list)
 			{
 				if (Workspace.Instance.FileFormat == Workspace.EFileFormat.EFF_bson)
@@ -743,8 +743,8 @@ public class AgentMeta
 		ICustomizedProperty customizedProperty = _0024NB(_1, num, _1, _1);
 		if (property != null && customizedProperty != null)
 		{
-			object obj = customizedProperty._0024VTc(null);
-			object obj2 = property._0024VTc(null);
+			object obj = customizedProperty._0024Ryc(null);
+			object obj2 = property._0024Ryc(null);
 			if (obj != null && obj2 != null && obj.GetType() == obj2.GetType())
 			{
 				return;

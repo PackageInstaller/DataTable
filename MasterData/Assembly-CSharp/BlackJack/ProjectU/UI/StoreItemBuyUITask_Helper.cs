@@ -14,7 +14,7 @@ public static class StoreItemBuyUITask_Helper
 
 	public static void BuySoulStoneItem(int _1, UIIntent _1 = null, Action<bool> _1 = null)
 	{
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD(36);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(36);
 		if (fixedStore == null)
 		{
 			return;
@@ -24,7 +24,7 @@ public static class StoreItemBuyUITask_Helper
 		BagItem bagItem = null;
 		int num = 0;
 		int num2 = 0;
-		foreach (FixedStoreItem item in fixedStore._0024Hib())
+		foreach (FixedStoreItem item in fixedStore._0024kib())
 		{
 			if (!StoreGoldPanel.IsShouldShow(item))
 			{
@@ -52,7 +52,7 @@ public static class StoreItemBuyUITask_Helper
 			}
 			if (bagItem != null)
 			{
-				num = item._0024JHb();
+				num = item._0024mHb();
 				break;
 			}
 		}
@@ -69,7 +69,7 @@ public static class StoreItemBuyUITask_Helper
 	public static void BuyFixStoreItem(StoreId _1, int _1, BagItem _1, int _1)
 	{
 		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo((int)_1);
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD((int)_1);
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)_1);
 		if (configDataStoreInfo == null || fixedStore == null)
 		{
 			OnResult(_1: false);
@@ -78,27 +78,27 @@ public static class StoreItemBuyUITask_Helper
 		GoldWareItemData goldWareItemData = default;
 		bool flag = false;
 		int num = 0;
-		DateTime dateTime = GameStaticVar.gamePlayer._0024Jpd();
-		foreach (FixedStoreItem item in fixedStore._0024Hib())
+		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+		foreach (FixedStoreItem item in fixedStore._0024kib())
 		{
 			if (StoreGoldPanel.IsShouldShow(item) && item.Cfg.ID == _1)
 			{
-				goldWareItemData.currencyType = item._0024KHb();
-				goldWareItemData.info = item._0024kHb();
-				goldWareItemData.price = item._0024lHb(dateTime);
-				goldWareItemData.storeitemId = item._0024JHb();
+				goldWareItemData.currencyType = item._0024nHb();
+				goldWareItemData.info = item._0024MHb();
+				goldWareItemData.price = item._0024NHb(dateTime);
+				goldWareItemData.storeitemId = item._0024mHb();
 				goldWareItemData.storeitemIdx = num++;
-				goldWareItemData.showrefresh = item._0024vHb();
-				goldWareItemData.refreshTime = item._0024VHb();
-				goldWareItemData.limittimes = item._0024rHb();
-				goldWareItemData.maxtimes = item._0024RHb();
+				goldWareItemData.showrefresh = item._0024XHb();
+				goldWareItemData.refreshTime = item._0024yHb();
+				goldWareItemData.limittimes = item._0024THb();
+				goldWareItemData.maxtimes = item._0024uHb();
 				goldWareItemData.refreshType = item.RefreshType;
 				goldWareItemData.resetParam = item.ResetParam;
 				goldWareItemData.lockedType = item.LockType;
-				goldWareItemData.lockParam1 = item._0024Aib();
-				goldWareItemData.lockLevel = item._0024bib();
-				goldWareItemData.normalprice = item._0024QHb();
-				goldWareItemData.hasdiscount = item._0024nHb(dateTime);
+				goldWareItemData.lockParam1 = item._0024dib();
+				goldWareItemData.lockLevel = item._0024Dib();
+				goldWareItemData.normalprice = item._0024tHb();
+				goldWareItemData.hasdiscount = item._0024PHb(dateTime);
 				goldWareItemData.itemrandom = null;
 				goldWareItemData.itemfix = item;
 				flag = true;
@@ -130,18 +130,18 @@ public static class StoreItemBuyUITask_Helper
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = GameStaticVar.gamePlayer._0024nOD((int)_1);
+			FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD((int)_1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024Iib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
 			int _2 = int.MinValue;
-			if (GameStaticVar.gamePlayer._0024uRd(fixedStore, fixedStoreItem, _1, out _2))
+			if (GameStaticVar.gamePlayer._0024ywd(fixedStore, fixedStoreItem, _1, out _2))
 			{
 				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask((int)_1, _1, _1, _1);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;
@@ -151,7 +151,7 @@ public static class StoreItemBuyUITask_Helper
 			StoreUICtrl.OnStoreError(_2, fixedStoreItem);
 			if (_2 == 5002)
 			{
-				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024KHb(), m_callIntent, StoreUICtrl.CloseWndBuy);
+				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024nHb(), m_callIntent, StoreUICtrl.CloseWndBuy);
 			}
 		}
 		return false;

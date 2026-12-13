@@ -14,19 +14,19 @@ public interface ISectionTeam : ITeam
 
 	TeamSetting Setting { get; set; }
 
-	ISectionTeamMember _0024gDd(string _1);
+	ISectionTeamMember _0024iid(string _1);
 
-	new IEnumerable<ISectionTeamMember> _0024Zdd();
+	new IEnumerable<ISectionTeamMember> _0024Bid();
 
-	bool _0024GDd(string _1);
+	bool _0024Iid(string _1);
 
-	void _0024hDd(string _1, bool _1);
+	void _0024jid(string _1, bool _1);
 
-	ISectionTeamMember _0024HDd();
+	ISectionTeamMember _0024Jid();
 
-	bool _0024iDd();
+	bool _0024kid();
 
-	int _0024IDd();
+	int _0024Kid();
 
-	void _0024jDd(TeamAuthority _1);
+	void _0024lid(TeamAuthority _1);
 }

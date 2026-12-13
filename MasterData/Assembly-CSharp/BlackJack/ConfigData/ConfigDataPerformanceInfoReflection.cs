@@ -12,7 +12,7 @@ public static class ConfigDataPerformanceInfoReflection
 
 	static ConfigDataPerformanceInfoReflection()
 	{
-		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\n            Ch9Db25maWdEYXRhUGVyZm9ybWFuY2VJbmZvLnByb3RvEhRCbGFja0phY2su\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\n            ZmluZS5wcm90byJJChlDb25maWdEYXRhUGVyZm9ybWFuY2VJbmZvEgoKAklE\n            GAIgASgFEiAKGENoYXJhY3RlclBlcmZvcm1hbmNlc19JRBgDIAMoBWIGcHJv\n            dG8z"), new FileDescriptor[2]
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("\r\n            Ch9Db25maWdEYXRhUGVyZm9ybWFuY2VJbmZvLnByb3RvEhRCbGFja0phY2su\r\n            Q29uZmlnRGF0YRoWQ29uZmlnVHlwZURlZmluZS5wcm90bxoTU3ViRGF0YURl\r\n            ZmluZS5wcm90byJJChlDb25maWdEYXRhUGVyZm9ybWFuY2VJbmZvEgoKAklE\r\n            GAIgASgFEiAKGENoYXJhY3RlclBlcmZvcm1hbmNlc19JRBgDIAMoBWIGcHJv\r\n            dG8z"), new FileDescriptor[2]
 		{
 			ConfigTypeDefineReflection.Descriptor,
 			SubDataDefineReflection.Descriptor

@@ -112,7 +112,7 @@ public sealed class FlopGameHeroUIController : UIControllerBase
 		List<FlopGameHeroItemUIController> list = m_itemInsPool.GetList();
 		if (m_curHeroIndex < list.Count)
 		{
-			return list.get_Item(m_curHeroIndex).m_chr.m_info._0024QeC();
+			return list.get_Item(m_curHeroIndex).m_chr.m_info._0024MIC();
 		}
 		return 0;
 	}

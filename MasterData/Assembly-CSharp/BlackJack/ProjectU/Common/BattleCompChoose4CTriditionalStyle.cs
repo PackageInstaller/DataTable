@@ -7,7 +7,7 @@ public class BattleCompChoose4CTriditionalStyle : BattleCompChoose
 	{
 	}
 
-	public override bool _0024dbd(int _1, int _1, int _1)
+	public override bool _0024fFd(int _1, int _1, int _1)
 	{
 		if (m_chooseAction == null)
 		{
@@ -22,6 +22,6 @@ public class BattleCompChoose4CTriditionalStyle : BattleCompChoose
 			m_chooseAction = null;
 			return true;
 		}
-		return base._0024dbd(_1, _1, _1);
+		return base._0024fFd(_1, _1, _1);
 	}
 }

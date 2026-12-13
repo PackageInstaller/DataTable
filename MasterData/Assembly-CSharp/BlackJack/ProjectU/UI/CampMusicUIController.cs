@@ -95,7 +95,7 @@ public class CampMusicUIController : UIControllerBase
 		{
 			return;
 		}
-		if (m_selectedMusicId != GameStaticVar.gamePlayer._0024BGD() && CampMapTask.IsActive)
+		if (m_selectedMusicId != GameStaticVar.gamePlayer._0024aLD() && CampMapTask.IsActive)
 		{
 			CampMapTask.Instance.PlayCampMusic();
 		}

@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufTrigerByEvent
 {
-	bool _0024yiC(LogicEvent _1);
+	bool _0024UMC(LogicEvent _1);
 }

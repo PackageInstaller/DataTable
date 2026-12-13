@@ -10,7 +10,7 @@ public static class OldWorldClassicUtil
 		get
 		{
 			int ;
-			return GameStaticVar.gamePlayer._0024lpD(GameFunctionType.GameFunctionType_OldWorldClassicTruly, out );
+			return GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_OldWorldClassicTruly, out );
 		}
 	}
 }

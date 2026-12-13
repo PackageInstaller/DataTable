@@ -78,16 +78,16 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 		}
 		for (int k = 0; k < list.Count && k < mItems.Count; k++)
 		{
-			bool flag = PlayerContext.GamePlayer._0024yTD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, list.get_Item(k).ID, out var _);
+			bool flag = PlayerContext.GamePlayer._0024PzD(mRootCtrl.m_belongtask.m_Cfg.ActivityID, list.get_Item(k).ID, out var _);
 			int num = 0;
 			int num2 = 0;
 			if (!flag)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024eTD(mRootCtrl.m_belongtask.m_Cfg.ActivityID);
+				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(mRootCtrl.m_belongtask.m_Cfg.ActivityID);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = PlayerContext.GetCurrServerTime();
-					DateTime dateTime = iLBOperationalActivityBase._0024FCe();
+					DateTime dateTime = iLBOperationalActivityBase._0024RIe();
 					if (list.get_Item(k).DaysSinceFuncOpen > 0)
 					{
 						DateTime dateTime2 = dateTime.AddDays(list.get_Item(k).DaysSinceFuncOpen);
@@ -97,7 +97,7 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 						}
 						else
 						{
-							dateTime2 = PlayerContext.GamePlayer._0024fDD(dateTime2);
+							dateTime2 = PlayerContext.GamePlayer._0024DID(dateTime2);
 							num2 = (int)Mathf.Ceil((float)(dateTime2 - currServerTime).TotalHours);
 						}
 					}
@@ -106,7 +106,7 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 			bool flag2 = false;
 			if (list.get_Item(k).DialogSectionId > 0)
 			{
-				flag2 = PlayerContext.GamePlayer._0024xTD(list.get_Item(k).ID);
+				flag2 = PlayerContext.GamePlayer._0024OzD(list.get_Item(k).ID);
 			}
 			else
 			{
@@ -114,7 +114,7 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 				if (configDataUnrealSeaBattleSectionInfo != null)
 				{
 					ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-					if (PlayerContext.GamePlayer._0024WTD(configDataUnrealSeaBattleSectionInfo.StartLevel))
+					if (PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaBattleSectionInfo.StartLevel))
 					{
 						flag2 = true;
 					}
@@ -132,8 +132,8 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 				return;
 			}
 			m_txtTimePeriold.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtTimePeriold.text = activityInfo._0024FCe().ToString(text) + "-" + activityInfo._0024gCe().ToString(text);
+			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtTimePeriold.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
 		}
 		else
 		{
@@ -145,13 +145,13 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 	{
 		int _2 = 0;
 		int activityID = mRootCtrl.m_belongtask.m_Cfg.ActivityID;
-		if (!PlayerContext.GamePlayer._0024yTD(activityID, _1.m_Cfg.ID, out _2))
+		if (!PlayerContext.GamePlayer._0024PzD(activityID, _1.m_Cfg.ID, out _2))
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024eTD(activityID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(activityID);
 			if (iLBOperationalActivityBase != null && _2 == 7310)
 			{
 				DateTime currServerTime = PlayerContext.GetCurrServerTime();
-				DateTime dateTime = iLBOperationalActivityBase._0024FCe();
+				DateTime dateTime = iLBOperationalActivityBase._0024RIe();
 				if (_1.m_Cfg.DaysSinceFuncOpen > 0)
 				{
 					DateTime dateTime2 = dateTime.AddDays(_1.m_Cfg.DaysSinceFuncOpen);
@@ -160,7 +160,7 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 						int days = (dateTime2.Date - currServerTime.Date).Days;
 						if (days > 0)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
 							return;
 						}
 					}
@@ -178,7 +178,7 @@ public sealed class UnRealSeaCatalogueUICtrl_3CPreHeat : UIControllerBase
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
 		if (configDataUnrealSeaLevelInfo != null)
 		{
-			if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bDD(_1.m_energyCost))
+			if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.m_energyCost))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();

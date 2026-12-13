@@ -96,12 +96,12 @@ public class ArenaShiLunItemUIController : UIControllerBase
 		m_data = _1;
 		m_title.SetTextSafely(_1.Config.Title);
 		m_descText.SetTextSafely(_1.Config.Desc);
-		int num = _1.Config._0024Pjb(0);
-		int num2 = (_1.IsReceived ? num : _1.Mission._0024HBe());
+		int num = _1.Config._0024tjb(0);
+		int num2 = (_1.IsReceived ? num : _1.Mission._0024THe());
 		m_expProgressBar.fillAmount = ((num > 0) ? ((float)num2 * 1f / (float)num) : 0f);
 		m_textNum.SetTextSafely($"<size=40><color=#F19149FF>{num2}</color></size>/{num}");
-		bool flag = _1.Mission != null && _1.Mission._0024hBe();
-		bool flag2 = _1.IsRewardLocked(GameStaticVar.gamePlayer._0024Jpd());
+		bool flag = _1.Mission != null && _1.Mission._0024tHe();
+		bool flag2 = _1.IsRewardLocked(GameStaticVar.gamePlayer._0024NTd());
 		m_itemState.SetToUIStateExtra(flag2 ? "Lock" : "Normal");
 		m_detailState.SetToUIStateExtra(_1.IsReceived ? "Done" : "Get");
 		m_completed.SetActiveSafely(_1.IsReceived);
@@ -115,7 +115,7 @@ public class ArenaShiLunItemUIController : UIControllerBase
 			m_getRewardState.SetToUIStateExtra((flag && !flag2) ? "Normal" : "Grey");
 		}
 		UpdateRewards(_1.Config.DropReward);
-		UpdateCountdown(GameStaticVar.gamePlayer._0024Jpd());
+		UpdateCountdown(GameStaticVar.gamePlayer._0024NTd());
 	}
 
 	public void UpdateCountdown(DateTime _1)

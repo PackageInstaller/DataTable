@@ -9,9 +9,9 @@ public class TransferEvent : PointEventBase
 	{
 	}
 
-	public override bool _0024SfE(out int _1, int _1 = 0)
+	public override bool _0024jME(out int _1, int _1 = 0)
 	{
-		if (!base._0024SfE(out _1, _1))
+		if (!base._0024jME(out _1, _1))
 		{
 			return false;
 		}
@@ -36,7 +36,7 @@ public class TransferEvent : PointEventBase
 		}
 		foreach (IntPair item in configDataWorldGroupInfo.Progress)
 		{
-			if (!m_dc._0024xdE(item.Key, _1))
+			if (!m_dc._0024NKE(item.Key, _1))
 			{
 				return true;
 			}
@@ -45,12 +45,12 @@ public class TransferEvent : PointEventBase
 		return false;
 	}
 
-	public override bool _0024tfE()
+	public override bool _0024JME()
 	{
 		return true;
 	}
 
-	public override bool _0024TfE(byte _1 = 0)
+	public override bool _0024kME(byte _1 = 0)
 	{
 		return true;
 	}

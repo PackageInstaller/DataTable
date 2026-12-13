@@ -141,7 +141,7 @@ public class QuShuiEntryView : UIControllerBase
 
 	public void Refresh()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = ((ActivityType != OperationalActivityType.OperationalActivityType_Delegate) ? GameStaticVar.gamePlayer._0024FTD(ActivityType) : QuShuiLiuShangUIHelper.GetShanHeYiDongActivity());
+		ILBOperationalActivityBase iLBOperationalActivityBase = ((ActivityType != OperationalActivityType.OperationalActivityType_Delegate) ? GameStaticVar.gamePlayer._0024xYD(ActivityType) : QuShuiLiuShangUIHelper.GetShanHeYiDongActivity());
 		RefreshDays(iLBOperationalActivityBase);
 		RefreshCupRewardAndRedPoint(iLBOperationalActivityBase);
 		RefreshTitleRedPoint(iLBOperationalActivityBase);
@@ -157,7 +157,7 @@ public class QuShuiEntryView : UIControllerBase
 		else
 		{
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			DateTime dateTime = _1._0024FCe();
+			DateTime dateTime = _1._0024RIe();
 			SetTimeText(currServerTime, dateTime);
 		}
 	}
@@ -176,7 +176,7 @@ public class QuShuiEntryView : UIControllerBase
 			return;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (_1 == null || !_1._0024hCe(currServerTime))
+		if (_1 == null || !_1._0024tIe(currServerTime))
 		{
 			m_remindGroup.SetActiveSafely(_1: false);
 			return;
@@ -191,8 +191,8 @@ public class QuShuiEntryView : UIControllerBase
 			}
 		}
 		SetValueText(num.ToString());
-		bool flag = GameStaticVar.gamePlayer._0024URD(MissionId)?._0024hBe() ?? false;
-		bool flag2 = GameStaticVar.gamePlayer._0024ZRD(MissionId);
+		bool flag = GameStaticVar.gamePlayer._0024mxD(MissionId)?._0024tHe() ?? false;
+		bool flag2 = GameStaticVar.gamePlayer._0024rxD(MissionId);
 		m_remindGroup.SetActiveSafely(flag || !flag2);
 		m_redPointOfRemind.SetActiveSafely(flag);
 	}

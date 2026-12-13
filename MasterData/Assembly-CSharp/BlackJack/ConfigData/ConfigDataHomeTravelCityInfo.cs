@@ -87,7 +87,7 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024kGb(NameLoc);
+	public string Name => ConfigDataUtils._0024MGb(NameLoc);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescLoc
@@ -102,7 +102,7 @@ public sealed class ConfigDataHomeTravelCityInfo : IMessage<ConfigDataHomeTravel
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024kGb(UnlockDescLoc);
+	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelCityInfo()

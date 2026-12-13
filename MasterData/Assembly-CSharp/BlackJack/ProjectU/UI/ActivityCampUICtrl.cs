@@ -102,7 +102,7 @@ public class ActivityCampUICtrl : UIControllerBase
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6", m_btnStore.gameObject);
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Urd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;
@@ -138,7 +138,7 @@ public class ActivityCampUICtrl : UIControllerBase
 		}
 		UpdateStoreRedPoint();
 		XianJianChallengeUtils.UpdateChallengeRedPoint();
-		m_bossChallengeRed._0024cpb();
+		m_bossChallengeRed._0024Fpb();
 		m_selectCardRedMark.SetActiveSafely(CheckSelectCardRedPoint());
 		m_goWldRdMark.SetActiveSafely(UnRealSeaManualUITask.HasCanStartLevel(ActivityCampMapTask.CurrentActivityID()));
 	}
@@ -153,7 +153,7 @@ public class ActivityCampUICtrl : UIControllerBase
 		}
 		int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
 		int  = 0;
-		if (playerContext.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_QianNv, 1, out ))
+		if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_QianNv, 1, out ))
 		{
 			if ( == 0)
 			{
@@ -171,14 +171,14 @@ public class ActivityCampUICtrl : UIControllerBase
 		if (playerContext != null)
 		{
 			int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-			if (playerContext.GamePlayer._0024PUd(GameFunctionType.GameFunctionType_QianNv, 1, out ))
+			if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_QianNv, 1, out ))
 			{
-				playerContext.GamePlayer._0024pUd(GameFunctionType.GameFunctionType_QianNv, 1);
-				playerContext.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_QianNv, 1, dayOfYear);
+				playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_QianNv, 1);
+				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_QianNv, 1, dayOfYear);
 			}
 			else
 			{
-				playerContext.GamePlayer._0024OUd(GameFunctionType.GameFunctionType_QianNv, 1, dayOfYear);
+				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_QianNv, 1, dayOfYear);
 			}
 		}
 	}
@@ -248,11 +248,11 @@ public class ActivityCampUICtrl : UIControllerBase
 			{
 				Debug.LogError("cardPoolConf == null: " + p);
 			}
-			else if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024LRD(p, out ))
+			else if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out ))
 			{
 				m_btnSelectCardState.SetToUIStateExtra("Name1");
 			}
-			else if (GameStaticVar.gamePlayer._0024HRD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
+			else if (GameStaticVar.gamePlayer._0024zWD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
 			{
 				m_btnSelectCardState.SetActiveSafely(_1: false);
 			}

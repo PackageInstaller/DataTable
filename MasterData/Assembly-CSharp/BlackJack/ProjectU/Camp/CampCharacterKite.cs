@@ -36,7 +36,7 @@ public class CampCharacterKite : CampCharacter
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 			int  = 0;
-			if (!playerContext.GamePlayer._0024lpD(GameFunctionType.GameFunctionType_DelegateMission, out ))
+			if (!playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_DelegateMission, out ))
 			{
 				Hud.ShowDefRandomPopMsg();
 			}
@@ -75,12 +75,12 @@ public class CampCharacterKite : CampCharacter
 	public void RefreshState(bool _1)
 	{
 		eKiteState eKiteState2 = eKiteState.Idle;
-		if (PlayerContext.GamePlayer._0024gKD().Count() > 0)
+		if (PlayerContext.GamePlayer._0024wPD().Count() > 0)
 		{
 			eKiteState2 = eKiteState.HasDelegate;
-			foreach (ILBProcessingDelegateMissionBase item in PlayerContext.GamePlayer._0024gKD())
+			foreach (ILBProcessingDelegateMissionBase item in PlayerContext.GamePlayer._0024wPD())
 			{
-				if (item._0024HlD())
+				if (item._0024XqD())
 				{
 					eKiteState2 = eKiteState.HasBonus;
 				}

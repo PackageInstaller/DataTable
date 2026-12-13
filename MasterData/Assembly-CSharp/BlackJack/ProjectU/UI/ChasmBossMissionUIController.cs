@@ -78,10 +78,10 @@ public class ChasmBossMissionUIController : UIControllerBase
 			if (ChasmUIUtil.GetNodeInfo(_1.NodeParam.get_Item(i)) is ChasmNodeOfBossBase chasmNodeOfBossBase)
 			{
 				num4++;
-				if (!string.IsNullOrEmpty(chasmNodeOfBossBase._0024UCd()))
+				if (!string.IsNullOrEmpty(chasmNodeOfBossBase._0024Whd()))
 				{
 					num2++;
-					list.Add(chasmNodeOfBossBase._0024UCd());
+					list.Add(chasmNodeOfBossBase._0024Whd());
 				}
 				if (configDataChasmNodeInfo.DropId != 0)
 				{
@@ -112,7 +112,7 @@ public class ChasmBossMissionUIController : UIControllerBase
 			ChasmNodeOfBossBase bossInfo = ChasmUIUtil.GetNodeInfo(component.m_nodeConfig.ID) as ChasmNodeOfBossBase;
 			if (bossInfo != null)
 			{
-				UserSummary userSummary = _1.Find((UserSummary userSummary2) => userSummary2.UserId == bossInfo._0024UCd());
+				UserSummary userSummary = _1.Find((UserSummary userSummary2) => userSummary2.UserId == bossInfo._0024Whd());
 				if (userSummary != null)
 				{
 					component.UpdateNodeBossName(userSummary.Name);

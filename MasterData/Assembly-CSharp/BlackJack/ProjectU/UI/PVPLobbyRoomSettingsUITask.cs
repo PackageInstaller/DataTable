@@ -94,7 +94,7 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 			{
 				m_roomInfo = PVPLobbyRoomUtil.GetRoomInfo();
 				m_roomId = m_roomInfo.RoomId;
-				m_roomInitInfo = m_roomInfo.InitInfo._0024fkb();
+				m_roomInitInfo = m_roomInfo.InitInfo._0024Ikb();
 			}
 		}
 		m_isChange = false;
@@ -218,7 +218,7 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 
 	private void OnCreateOrModifyRoom()
 	{
-		if (Singleton<SensitiveWordManager>.Default._0024Jdb("", m_mainCtrl.RoomName))
+		if (Singleton<SensitiveWordManager>.Default._0024ldb("", m_mainCtrl.RoomName))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(-7);
 			return;
@@ -277,14 +277,14 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 			});
 			return;
 		}
-		Debug.Log("PVPLobby ModifyRoomSetting RoomId:" + m_roomInfo.RoomId + "  UserId:" + GameStaticVar.gamePlayer._0024PeD() + "  HostId:" + m_roomInfo.HostUserId);
+		Debug.Log("PVPLobby ModifyRoomSetting RoomId:" + m_roomInfo.RoomId + "  UserId:" + GameStaticVar.gamePlayer._0024ojD() + "  HostId:" + m_roomInfo.HostUserId);
 		if (!m_isChange)
 		{
 			Pause();
 			return;
 		}
 		PVPLobbyRoomPlayerBaseInfo guestPlayerInfo = PVPLobbyRoomUtil.GetGuestPlayerInfo();
-		if (guestPlayerInfo != null && m_roomInfo._0024kkb(guestPlayerInfo._0024Lkb()))
+		if (guestPlayerInfo != null && m_roomInfo._0024Nkb(guestPlayerInfo._0024pkb()))
 		{
 			MessageBox.Show(StringTableId.StringTableId_PVPLobbySettingModifyTip, SendRoomModifyReq, null);
 		}

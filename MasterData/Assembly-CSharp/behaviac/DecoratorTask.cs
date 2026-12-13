@@ -2,12 +2,12 @@ namespace behaviac;
 
 public abstract class DecoratorTask : SingeChildTask
 {
-	protected override EBTStatus _0024BUc(Agent _1, EBTStatus _1)
+	protected override EBTStatus _0024XYc(Agent _1, EBTStatus _1)
 	{
-		return base._0024BUc(_1, _1);
+		return base._0024XYc(_1, _1);
 	}
 
-	protected override EBTStatus _0024cUc(Agent _1, EBTStatus _1)
+	protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
 	{
 		DecoratorNode decoratorNode = (DecoratorNode)m_node;
 		EBTStatus eBTStatus = EBTStatus.BT_INVALID;
@@ -16,7 +16,7 @@ public abstract class DecoratorTask : SingeChildTask
 			eBTStatus = _1;
 			if (!decoratorNode.m_bDecorateWhenChildEnds || eBTStatus != EBTStatus.BT_RUNNING)
 			{
-				EBTStatus eBTStatus2 = _0024fUc(eBTStatus);
+				EBTStatus eBTStatus2 = _0024bzc(eBTStatus);
 				if (eBTStatus2 != EBTStatus.BT_RUNNING)
 				{
 					return eBTStatus2;
@@ -24,13 +24,13 @@ public abstract class DecoratorTask : SingeChildTask
 				return EBTStatus.BT_RUNNING;
 			}
 		}
-		eBTStatus = base._0024cUc(_1, _1);
+		eBTStatus = base._0024yYc(_1, _1);
 		if (!decoratorNode.m_bDecorateWhenChildEnds || eBTStatus != EBTStatus.BT_RUNNING)
 		{
-			return _0024fUc(eBTStatus);
+			return _0024bzc(eBTStatus);
 		}
 		return EBTStatus.BT_RUNNING;
 	}
 
-	protected abstract EBTStatus _0024fUc(EBTStatus _1);
+	protected abstract EBTStatus _0024bzc(EBTStatus _1);
 }

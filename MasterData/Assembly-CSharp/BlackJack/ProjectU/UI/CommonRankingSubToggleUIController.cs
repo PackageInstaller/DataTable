@@ -36,7 +36,7 @@ public class CommonRankingSubToggleUIController : UIControllerBase
 		m_type = _1;
 		m_param = _1;
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024kGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
 		m_toggleNameText.text = text;
 		m_toggleSelectedNameText.text = text;
 	}

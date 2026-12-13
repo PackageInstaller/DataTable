@@ -75,7 +75,7 @@ public class FlopGameLeftFaBaoItemUIController : UIControllerBase
 	public void Show(int _1, bool _1 = false)
 	{
 		m_faBaoConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(_1);
-		IsBan = GameStaticVar.gamePlayer._0024vyd();
+		IsBan = GameStaticVar.gamePlayer._0024fdD();
 		ShowFrame(_1: false);
 		if (m_faBaoConf == null)
 		{
@@ -90,7 +90,7 @@ public class FlopGameLeftFaBaoItemUIController : UIControllerBase
 			return;
 		}
 		m_panelCtrl.SetToUIStateExtra("Normal2.0", true);
-		int num = GameStaticVar.gamePlayer._0024SWD(m_faBaoConf.ID);
+		int num = GameStaticVar.gamePlayer._0024kce(m_faBaoConf.ID);
 		m_gateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
 		m_itemConf = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 		if (m_itemConf == null)
@@ -102,7 +102,7 @@ public class FlopGameLeftFaBaoItemUIController : UIControllerBase
 		m_skillCtrl.SetToUIStateExtra("MagicItem");
 		m_textNum.SetActiveSafely(_1: false);
 		m_imageFire.SetActiveSafely(_1: true);
-		int num2 = GameStaticVar.gamePlayer._0024uyd(_1);
+		int num2 = GameStaticVar.gamePlayer._0024edD(_1);
 		m_fireTextNum.text = num2.ToString();
 		if (num2 == m_faBaoConf.EnergyCost)
 		{

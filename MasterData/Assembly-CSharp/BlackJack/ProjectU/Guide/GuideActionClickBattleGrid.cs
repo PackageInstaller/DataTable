@@ -28,18 +28,18 @@ public class GuideActionClickBattleGrid : GuideActionClickBase
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024MNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024qNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	protected override void UnRegisterListener()
 	{
 		base.UnRegisterListener();
-		Singleton<EventManager>.Instance._0024pNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
+		Singleton<EventManager>.Instance._0024SNb(EventID.GuideCenterBtnClicked, OnBtnClicked);
 	}
 
 	private void OnBtnClicked()
 	{
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideTouchMaskHide);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideTouchMaskHide);
 		End();
 		Singleton<BattleModeHandler>.Instance.OnGridClick(m_clickGrid);
 	}
@@ -79,7 +79,7 @@ public class GuideActionClickBattleGrid : GuideActionClickBase
 		if (m_showMask)
 		{
 			HandleCommonParamsFrom(3);
-			Singleton<EventManager>.Instance._0024sNb(EventID.GuideTouchMaskShowByVertexList, m_vertexList);
+			Singleton<EventManager>.Instance._0024VNb(EventID.GuideTouchMaskShowByVertexList, m_vertexList);
 		}
 	}
 

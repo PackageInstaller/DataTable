@@ -12,22 +12,22 @@ public class XiyouBattleEventInfo : XiyouEventInfo
 	}
 
 	[CompilerGenerated]
-	private EventState _0024bvA;
+	private EventState _0024sWA;
 
 	[CompilerGenerated]
-	private int _0024BvA;
+	private int _0024SWA;
 
 	public EventState State
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024bvA;
+			return _0024sWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bvA = value;
+			_0024sWA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class XiyouBattleEventInfo : XiyouEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BvA;
+			return _0024SWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BvA = value;
+			_0024SWA = value;
 		}
 	}
 

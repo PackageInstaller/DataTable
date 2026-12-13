@@ -36,18 +36,18 @@ public class InnerReinforceItemUIController : MonoBehaviour, IInnerUpgradeItemUI
 
 	public void UpdateView(int _1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ahD(_1);
-		if (staticActor == null || !staticActor._0024hCC())
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		if (staticActor == null || !staticActor._0024ChC())
 		{
 			this.SetActiveSafely(_1: false);
 			return;
 		}
 		this.SetActiveSafely(_1: true);
-		List<int> reInforceIds = staticActor._0024mGd().ReInforceIds;
+		List<int> reInforceIds = staticActor._0024Old().ReInforceIds;
 		m_reinforceId = reInforceIds.get_Item(0);
-		int skillId = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(m_reinforceId).GetSkillId(staticActor._0024FbC(), _1: true);
-		m_icon.sprite = AssetUtility.GetSprite(SkillUIInfo._0024VSb(skillId, SkillTypeEnum.PositiveSkill));
-		string text = ((!staticActor._0024ICC().Any()) ? "Gray" : InnerAwakenItemUIController.PowerType2StateName(CharacterInnerUIUtil.GetInnerPowerType(_1, InnerPowerBranch.InnerPowerBranch_Main)));
+		int skillId = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(m_reinforceId).GetSkillId(staticActor._0024BFC(), _1: true);
+		m_icon.sprite = AssetUtility.GetSprite(SkillUIInfo._0024atb(skillId, SkillTypeEnum.PositiveSkill));
+		string text = ((!staticActor._0024ehC().Any()) ? "Gray" : InnerAwakenItemUIController.PowerType2StateName(CharacterInnerUIUtil.GetInnerPowerType(_1, InnerPowerBranch.InnerPowerBranch_Main)));
 		m_mainUIState.SetToUIStateExtra(text);
 	}
 

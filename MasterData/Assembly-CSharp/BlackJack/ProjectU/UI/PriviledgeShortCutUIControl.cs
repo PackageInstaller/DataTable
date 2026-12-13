@@ -118,10 +118,10 @@ public class PriviledgeShortCutUIControl : UIControllerBase
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
 		Refresh();
-		PlayerContext.GamePlayer._0024mUd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
-		PlayerContext.GamePlayer._0024qUd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024QUd(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
+		PlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
+		PlayerContext.GamePlayer._0024aZd(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
 		StoreUITask.UpdatePrivilegeRedPoint();
 	}
 
@@ -148,7 +148,7 @@ public class PriviledgeShortCutUIControl : UIControllerBase
 		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.ID);
 		if (configDataMonthCardInfo != null)
 		{
-			m_txtDes.text = ConfigDataUtils._0024kGb(configDataMonthCardInfo.DescStrKey);
+			m_txtDes.text = ConfigDataUtils._0024MGb(configDataMonthCardInfo.DescStrKey);
 		}
 	}
 

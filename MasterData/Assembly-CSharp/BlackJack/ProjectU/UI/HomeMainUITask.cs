@@ -285,7 +285,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 	{
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingInfo())
 		{
-			HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024iVD<HomeBuilding>(item.Key);
+			HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024ZAe<HomeBuilding>(item.Key);
 			if (homeBuilding == null)
 			{
 				continue;
@@ -311,8 +311,8 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 	{
 		CollectSprite(m_assets, "Assets/GameProject/RuntimeAssets/UI/UIImage/Home_ABS/Bubble_Travel1.png@Bubble_Travel1");
 		CollectSprite(m_assets, "Assets/GameProject/RuntimeAssets/UI/UIImage/Home_ABS/Bubble_Travel2.png@Bubble_Travel2");
-		CollectSprite(m_assets, ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
-		CollectSprite(m_assets, ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_HomeFlowerBubbleImg));
+		CollectSprite(m_assets, ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTipBubbleDefault));
+		CollectSprite(m_assets, ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeFlowerBubbleImg));
 		foreach (ConfigDataHomeSeedInfo value in ConfigDataLoader.Instance.GetAllConfigDataHomeSeedInfo().Values)
 		{
 			CollectSprite(m_assets, value.SeedIcon);
@@ -437,15 +437,15 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			m_charUICtrl = m_uiCtrlArray[5] as HomeCharHudUIController;
 			m_charLayerBase = m_layerArray[3];
 			m_charUICtrl.SetBelongTask(this);
-			Singleton<EventManager>.Instance._0024NNb<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
-			Singleton<EventManager>.Instance._0024nNb<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
-			Singleton<EventManager>.Instance._0024nNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
-			m_playerContext.GamePlayer._0024hkd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
-			Singleton<EventManager>.Instance._0024nNb<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
-			Singleton<EventManager>.Instance._0024nNb<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
-			Singleton<EventManager>.Instance._0024nNb<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
+			Singleton<EventManager>.Instance._0024rNb<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
+			Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
+			Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+			m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
+			Singleton<EventManager>.Instance._0024QNb<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
+			Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
+			Singleton<EventManager>.Instance._0024QNb<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
 			m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf += PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
-			Singleton<EventManager>.Instance._0024MNb(EventID.HomeBuilding_Refresh, OnRefresh);
+			Singleton<EventManager>.Instance._0024qNb(EventID.HomeBuilding_Refresh, OnRefresh);
 			RefreshBuildingSign();
 		}
 	}
@@ -471,15 +471,15 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		m_sceneCtrl.Clear();
 		m_bubbleCtrl.OnSceneActorClick -= BubbleCtrlOnOnSceneActorClick;
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024qNb<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
-		Singleton<EventManager>.Instance._0024PNb<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
-		Singleton<EventManager>.Instance._0024PNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
-		Singleton<EventManager>.Instance._0024PNb<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
-		m_playerContext.GamePlayer._0024Hkd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
-		Singleton<EventManager>.Instance._0024PNb<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
+		Singleton<EventManager>.Instance._0024TNb<ChatInfo, ChatChannelType>(EventID.ChatChannelMessage, OnChatMessage);
+		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Click, OnHomeBuildingClick);
+		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, HomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_BubbleTipClick, OnBubbleTipClick);
+		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_HomeMaterial, 0);
+		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HomeBuilding_CharClick, OnCharActorClick);
 		m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf -= PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
-		Singleton<EventManager>.Instance._0024PNb<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
-		Singleton<EventManager>.Instance._0024pNb(EventID.HomeBuilding_Refresh, OnRefresh);
+		Singleton<EventManager>.Instance._0024tNb<HomeCustomizeSlotSetting>(EventID.HomeBuilding_CustomizeSlotClick, OnHomeCustomizeSlotSetting);
+		Singleton<EventManager>.Instance._0024SNb(EventID.HomeBuilding_Refresh, OnRefresh);
 	}
 
 	private void OnChatMessage(ChatInfo _1, ChatChannelType _1)
@@ -527,7 +527,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 
 	public void OnPlayVideoEnd()
 	{
-		if (!PlayTimeLine(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_HomeTimeLine), () =>
+		if (!PlayTimeLine(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeTimeLine), () =>
 		{
 			UpdateWhenInit();
 		}))
@@ -542,7 +542,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		{
 			PlayUIProcess(m_mainCtrl.CreateUIProcess());
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.Home_Enter);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Home_Enter);
 		ShowOrHideLayer(_1: true, m_charLayerBase);
 		m_charUICtrl.Init();
 	}
@@ -562,9 +562,9 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_Home))
+		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Home))
 		{
-			projectUPlayerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_Home);
+			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Home);
 			return true;
 		}
 		return false;
@@ -737,8 +737,8 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 		if (IsDraging)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, _1: true);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, _1: true);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, _1: true);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, _1: true);
 		}
 	}
 
@@ -759,8 +759,8 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 		if (IsDraging)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, _1: false);
-			Singleton<EventManager>.Instance._0024SNb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, _1: false);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.HomeActor, _1: false);
+			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.HomeActor, _1: false);
 		}
 		if (!IsDraging)
 		{
@@ -812,7 +812,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 		}
 		if (!HomeUtility.IsEntryBuildingType(_1))
 		{
-			IHomeBuilding homeBuilding = m_playerContext.GamePlayer._0024HVD<IHomeBuilding>(_1);
+			IHomeBuilding homeBuilding = m_playerContext.GamePlayer._0024zAe<IHomeBuilding>(_1);
 			if (homeBuilding != null)
 			{
 				switch (homeBuilding.GetState(m_playerContext.GetCurrServerTime()))
@@ -823,7 +823,7 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 				case HomeBuildingState.Unlock:
 				case HomeBuildingState.Normal:
 				{
-					if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024IVD(homeBuilding.GetId(), out var _))
+					if (homeBuilding.GetLevel() == 0 && GameStaticVar.gamePlayer._0024abe(homeBuilding.GetId(), out var _))
 					{
 						BuildingUpgradeDescUITask.StartUITask(m_currIntent, homeBuilding.GetBuildingType());
 						return;
@@ -1015,19 +1015,19 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			}
 			else
 			{
-				HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024iVD<HomeBuilding>(_1);
+				HomeBuilding homeBuilding = m_playerContext.GamePlayer._0024ZAe<HomeBuilding>(_1);
 				m_sceneCtrl.RemoveBuilding(homeBuilding.BuildingType);
 				m_sceneCtrl.AddBuilding(homeBuilding.BuildingType);
 				HomeBuildingActorBase buildingByType = m_sceneCtrl.GetBuildingByType(homeBuilding.BuildingType);
-				int efxId = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeEffId);
-				Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+				int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeEffId);
+				Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 				{
 					EfxId = efxId,
 					Offset = new Vector3(0f, 0f, 0f),
 					Parent = buildingByType.transform,
 					AutoRelease = true
 				});
-				PlayTimeLine(ConfigDataUtils._0024LGb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeTime), () =>
+				PlayTimeLine(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_HomeBuildUpgradeTime), () =>
 				{
 					EnablePipelineStateMask(PipeLineStateMaskType.BuildingSignRefresh);
 					StartUpdatePipeLine();
@@ -1040,13 +1040,13 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 
 	private void StartPutOnSceneObjNetTask(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectType _1, long _1)
 	{
-		if (!m_playerContext.GamePlayer._0024mVD(_1, _1, _1, out var _2))
+		if (!m_playerContext.GamePlayer._0024Dbe(_1, _1, _1, out var _2))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(_2);
 			return;
 		}
 		HomeSceneCustsomizePosType? oldPosType = null;
-		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024LVD().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
+		foreach (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> item in GameStaticVar.gamePlayer._0024dbe().ToDictionary((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Key, (KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) => keyValuePair.Value))
 		{
 			if (item.Value.CustomizeObjectId == _1 && item.Value.CustomizeObjectType == _1)
 			{
@@ -1110,12 +1110,12 @@ public class HomeMainUITask(string _1) : UITask(typeof(HomeMainUITask).Name)
 			else
 			{
 				HomeSceneActorBase actorByPos = m_sceneCtrl.GetActorByPos(_1);
-				int num = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_HomeGiftEffId);
+				int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeGiftEffId);
 				ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(num);
 				float num2 = ((configDataCharacterEffectInfo.HoldTime > 0f) ? configDataCharacterEffectInfo.HoldTime : 1.3f);
 				if (actorByPos != null)
 				{
-					Singleton<ParticleManager>.Instance._0024yob(new EfxOptions
+					Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
 					{
 						EfxId = num,
 						Offset = new Vector3(0f, 0f, 0f),

@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class CTriditionalStyleDataContainer : CTriditionalStyleDataContainerBase, ICTriditionalStyleDataContainer, ICTriditionalStyleDataContainerBase
 {
-	private CTriditionalStyleDataSection _0024tDb;
+	private CTriditionalStyleDataSection _0024rFb;
 
-	public override void _0024CZd(CTriditionalStyleDataSectionBase _1)
+	public override void _0024aED(CTriditionalStyleDataSectionBase _1)
 	{
-		base._0024CZd(_1);
-		_0024tDb = _1 as CTriditionalStyleDataSection;
+		base._0024aED(_1);
+		_0024rFb = _1 as CTriditionalStyleDataSection;
 	}
 }

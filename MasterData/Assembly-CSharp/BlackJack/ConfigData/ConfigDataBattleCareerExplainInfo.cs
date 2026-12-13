@@ -77,7 +77,7 @@ public sealed class ConfigDataBattleCareerExplainInfo : IMessage<ConfigDataBattl
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescribleStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataBattleCareerExplainInfo : IMessage<ConfigDataBattl
 		}
 	}
 
-	public string Describle => ConfigDataUtils._0024kGb(DescribleStrKey);
+	public string Describle => ConfigDataUtils._0024MGb(DescribleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleCareerExplainInfo()

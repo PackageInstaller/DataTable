@@ -85,12 +85,12 @@ public class PeakArenaReportTeamUICtrl : UIControllerBase
 	public void UpdateView(PeakArenaBattleReport _1)
 	{
 		DateTime dateTime = new DateTime(_1.ReportInfo.CreateTime);
-		string arg = string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeText.SetTextSafely($"{arg} {dateTime.Hour:D2}:{dateTime.Minute:D2}");
 		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo = _1.ReportInfo.AttackerInfo;
 		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo2 = _1.ReportInfo.DefenderInfo;
 		string winUserId = _1.ReportInfo.WinUserId;
-		if (peakArenaPlayerSimpleInfo2.UserId == GameStaticVar.gamePlayer._0024PeD())
+		if (peakArenaPlayerSimpleInfo2.UserId == GameStaticVar.gamePlayer._0024ojD())
 		{
 			PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo3 = peakArenaPlayerSimpleInfo;
 			peakArenaPlayerSimpleInfo = peakArenaPlayerSimpleInfo2;

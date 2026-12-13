@@ -7,24 +7,24 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenTrainingEffectMultipleResultInfo
 {
 	[CompilerGenerated]
-	private float _0024YfA;
+	private float _0024BFA;
 
 	public Dictionary<FengShenTrainingPropertyType, int> FixedPropertyValue = new Dictionary<FengShenTrainingPropertyType, int>();
 
 	[CompilerGenerated]
-	private float _0024zfA;
+	private float _0024cFA;
 
 	public float PropertyMultiple
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YfA;
+			return _0024BFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YfA = value;
+			_0024BFA = value;
 		}
 	}
 
@@ -33,26 +33,26 @@ public class FengShenTrainingEffectMultipleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zfA;
+			return _0024cFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zfA = value;
+			_0024cFA = value;
 		}
 	}
 
-	public void _0024dHb(float _1)
+	public void _0024FHb(float _1)
 	{
 		PropertyMultiple += _1;
 	}
 
-	public void _0024DHb(float _1)
+	public void _0024gHb(float _1)
 	{
 		CostMoraleMultiple += _1;
 	}
 
-	public void _0024eHb(FengShenTrainingPropertyType _1, int _1)
+	public void _0024GHb(FengShenTrainingPropertyType _1, int _1)
 	{
 		if (!FixedPropertyValue.TryGetValue(_1, out var _))
 		{
@@ -64,7 +64,7 @@ public class FengShenTrainingEffectMultipleResultInfo
 		}
 	}
 
-	public void _0024EHb(IEnumerable<FengShenTrainingPropertyInfo> _1)
+	public void _0024hHb(IEnumerable<FengShenTrainingPropertyInfo> _1)
 	{
 		foreach (FengShenTrainingPropertyInfo item in _1)
 		{

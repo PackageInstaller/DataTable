@@ -160,7 +160,7 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024kGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBackFlowActivity()

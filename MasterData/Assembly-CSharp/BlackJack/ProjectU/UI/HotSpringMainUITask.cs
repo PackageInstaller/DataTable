@@ -164,7 +164,7 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 
 	private void OnGameStartButtonClick(UIControllerBase _1)
 	{
-		int gameInfoId = GameStaticVar.gamePlayer._0024BxD().ID;
+		int gameInfoId = GameStaticVar.gamePlayer._0024tce().ID;
 		int num = HotSpringGameUtil.HardestLevelIdCanPlay();
 		if (num == 0)
 		{
@@ -175,7 +175,7 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		{
 			if (hotSpringGameStartGameReqNetTask.Result == 0)
 			{
-				GameInstance gameInstance = GameInstance._0024csc(hotSpringGameStartGameReqNetTask.m_randomRoles, hotSpringGameStartGameReqNetTask.m_startRandomSeed, gameInfoId, hotSpringGameStartGameReqNetTask.m_levelId);
+				GameInstance gameInstance = GameInstance._0024ywc(hotSpringGameStartGameReqNetTask.m_randomRoles, hotSpringGameStartGameReqNetTask.m_startRandomSeed, gameInfoId, hotSpringGameStartGameReqNetTask.m_levelId);
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
 					UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(FestivalSpUITask).Name);
@@ -229,7 +229,7 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_HotSpringDaily, ref _2, ref _3);
 		foreach (ILBGamePlayerProcessingMissionBase item in _2)
 		{
-			list.Add(item._0024GBe());
+			list.Add(item._0024SHe());
 		}
 		foreach (ConfigDataMissionInfo item2 in _3)
 		{
@@ -238,7 +238,7 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_HotSpring, ref _2, ref _3);
 		foreach (ILBGamePlayerProcessingMissionBase item3 in _2)
 		{
-			list.Add(item3._0024GBe());
+			list.Add(item3._0024SHe());
 		}
 		foreach (ConfigDataMissionInfo item4 in _3)
 		{

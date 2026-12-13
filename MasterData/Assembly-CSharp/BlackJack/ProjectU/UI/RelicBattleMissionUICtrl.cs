@@ -50,7 +50,7 @@ public class RelicBattleMissionUICtrl : UIControllerBase
 			bool flag = false;
 			if (Singleton<BattleManager>.HasInstance)
 			{
-				foreach (int item2 in Singleton<BattleManager>.Instance.mainBattle._0024fXA())
+				foreach (int item2 in Singleton<BattleManager>.Instance.mainBattle._0024GXA())
 				{
 					if (item2 == item)
 					{

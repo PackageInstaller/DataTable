@@ -45,7 +45,7 @@ public class CampDiaryShowRewardUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Show");
 		m_rewardNext.Clear();
 		m_rewardHad.Clear();
-		int num = m_playerContext.GamePlayer._0024VgD();
+		int num = m_playerContext.GamePlayer._0024ulD();
 		Dictionary<int, ConfigDataPlayerCampLevelInfo> allConfigDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataPlayerCampLevelInfo();
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataPlayerCampLevelInfo> item in allConfigDataPlayerCampLevelInfo)

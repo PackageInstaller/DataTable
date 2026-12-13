@@ -84,7 +84,7 @@ public class FillColorMainUIController : UIControllerBase
 			string text = null;
 			if (_1 != num)
 			{
-				text = (GameStaticVar.gamePlayer._0024vlD(paintInfoByAreaIndex.ID, _1: false, out var _) ? "Normal" : "Grey");
+				text = (GameStaticVar.gamePlayer._0024lQD(paintInfoByAreaIndex.ID, _1: false, out var _) ? "Normal" : "Grey");
 			}
 			else
 			{

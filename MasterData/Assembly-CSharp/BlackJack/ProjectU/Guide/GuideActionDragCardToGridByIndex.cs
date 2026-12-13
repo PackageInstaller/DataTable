@@ -66,8 +66,8 @@ public class GuideActionDragCardToGridByIndex : GuideAction
 			m_vertexList.get_Item(i) += m_gridItem.BattleGridDecal.Position;
 		}
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(OnDragCardEnd);
-		Singleton<EventManager>.Instance._0024NNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
-		Singleton<EventManager>.Instance._0024SNb(EventID.GuideDragActorToGrid, m_cardItem, m_vertexList);
+		Singleton<EventManager>.Instance._0024rNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
+		Singleton<EventManager>.Instance._0024wNb(EventID.GuideDragActorToGrid, m_cardItem, m_vertexList);
 	}
 
 	private void OnPlayerPlayedCard(BattleSouShenHandItemRootUI _1, Vector2 _1)
@@ -93,8 +93,8 @@ public class GuideActionDragCardToGridByIndex : GuideAction
 	{
 		base.OnEnd();
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(null);
-		Singleton<EventManager>.Instance._0024RNb(EventID.GuideDragActorToGridEnd);
-		Singleton<EventManager>.Instance._0024qNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
+		Singleton<EventManager>.Instance._0024vNb(EventID.GuideDragActorToGridEnd);
+		Singleton<EventManager>.Instance._0024TNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
 	}
 
 	protected override void OnTick(float _1)
@@ -110,7 +110,7 @@ public class GuideActionDragCardToGridByIndex : GuideAction
 			{
 				m_vertexList.get_Item(i) += m_gridItem.BattleGridDecal.Position;
 			}
-			Singleton<EventManager>.Instance._0024SNb(EventID.GuideDragActorToGrid, m_cardItem, m_vertexList);
+			Singleton<EventManager>.Instance._0024wNb(EventID.GuideDragActorToGrid, m_cardItem, m_vertexList);
 		}
 	}
 }

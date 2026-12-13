@@ -18,25 +18,25 @@ public class ActorCompEnchantmentPropertiesProvider : ActorCompPropertiesProvide
 		}
 	}
 
-	public void _0024uV(int _1)
+	public void _0024TV(int _1)
 	{
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
 		if (configDataEnchantmentScrollInfo == null)
 		{
-			DebugUtility._0024Pdb("找不到附魔卷轴 id:" + _1);
+			DebugUtility._0024rdb("找不到附魔卷轴 id:" + _1);
 			return;
 		}
 		foreach (CharacterEquipEnchantmentPropertiesProvider item in _0024Yk)
 		{
 			if (item.EquipType == configDataEnchantmentScrollInfo.Equip)
 			{
-				item._0024OAb(_1);
+				item._0024qAb(_1);
 				break;
 			}
 		}
 	}
 
-	public IEnumerable<int> _0024UV()
+	public IEnumerable<int> _0024uV()
 	{
 		List<int> list = null;
 		foreach (CharacterEquipEnchantmentPropertiesProvider item in _0024Yk)

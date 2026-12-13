@@ -19,7 +19,7 @@ public class GetWayItem : UIControllerBase
 		ConfigDataNameForGetPathType configDataNameForGetPathType = ConfigDataLoader.Instance.GetConfigDataNameForGetPathType(_1.Name);
 		if (configDataNameForGetPathType != null)
 		{
-			m_txtDesc.text = ConfigDataUtils._0024kGb(configDataNameForGetPathType.NameStrKey);
+			m_txtDesc.text = ConfigDataUtils._0024MGb(configDataNameForGetPathType.NameStrKey);
 		}
 	}
 }

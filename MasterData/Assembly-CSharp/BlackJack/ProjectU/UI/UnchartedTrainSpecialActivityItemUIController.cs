@@ -24,7 +24,7 @@ public class UnchartedTrainSpecialActivityItemUIController : UnchartedTrainItemU
 		m_isUnlocked = false;
 		if (UnchartedBtnConfig != null)
 		{
-			m_isUnlocked = GameStaticVar.gamePlayer._0024lpD(UnchartedBtnConfig.gameFuncType, out m_errorCode);
+			m_isUnlocked = GameStaticVar.gamePlayer._0024bUD(UnchartedBtnConfig.gameFuncType, out m_errorCode);
 		}
 		m_newChapterTag.SetActiveSafely(SouShenUIUtility.ShowNewChapterTag());
 		m_highLightStateCtrl.SetToUIStateExtra("Hide");

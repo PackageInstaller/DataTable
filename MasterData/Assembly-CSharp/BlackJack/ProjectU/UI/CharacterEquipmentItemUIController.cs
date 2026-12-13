@@ -49,7 +49,7 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 		m_info = _1;
 		ShowFrame(_1: false);
 		CommonUIStateController component = m_qualityImage.GetComponent<CommonUIStateController>();
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<InstanceBagItem>(_1.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -106,7 +106,7 @@ public sealed class CharacterEquipmentItemUIController : UIControllerBase
 	{
 		ShowFrame(_1: false);
 		CommonUIStateController component = m_qualityImage.GetComponent<CommonUIStateController>();
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024lcD<InstanceBagItem>(_1);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{

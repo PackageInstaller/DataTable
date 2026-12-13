@@ -37,8 +37,8 @@ public sealed class CharacterBuffDescUIController : UIControllerBase
 	public void ShowInfo(GameObject _1, int _1)
 	{
 		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
-		m_descText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.BuffDescStrKey);
-		m_titleText.text = ConfigDataUtils._0024kGb(configDataActorBufInfo.NameDescStrKey);
+		m_descText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
+		m_titleText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
 		m_tipBg.SetActiveSafely(_1: false);
 		m_panelState.SetToUIStateExtra("Show");
 		StartCoroutine(WaitShow(_1));

@@ -265,7 +265,7 @@ public class HeroWayPointView : UIControllerBase
 		}
 		else
 		{
-			m_txtTimer.text = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HomeTravelLoc10);
+			m_txtTimer.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc10);
 		}
 	}
 }

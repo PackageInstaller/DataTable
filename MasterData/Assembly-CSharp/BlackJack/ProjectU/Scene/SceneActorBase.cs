@@ -105,7 +105,7 @@ public class SceneActorBase : ActorBase
 		}
 		BattleActorInfo = _1;
 		ActorId = BattleActorInfo.ActorId;
-		Initialize(_1.CharacterId, BattleActorInfo.BattleActor._0024wDC(), BattleActorInfo.BattleActor._0024ReC(), _1.CharacterShowId);
+		Initialize(_1.CharacterId, BattleActorInfo.BattleActor._0024RiC(), BattleActorInfo.BattleActor._0024NIC(), _1.CharacterShowId);
 		InitCharacterMotions();
 		InitDramaContainer();
 		SetActorPosition(BattleActorInfo.Location, _1: true);
@@ -141,7 +141,7 @@ public class SceneActorBase : ActorBase
 	{
 		if (DramaContainer != null)
 		{
-			DramaContainer._0024jub();
+			DramaContainer._0024Nub();
 			DramaContainer = null;
 		}
 	}
@@ -150,7 +150,7 @@ public class SceneActorBase : ActorBase
 	{
 		DramaContainer orAddComponent = _1.GetOrAddComponent<DramaContainer>();
 		DramaSequenceAnimationWrap[] componentsInChildren = _1.GetComponentsInChildren<DramaSequenceAnimationWrap>();
-		orAddComponent._0024Iub(componentsInChildren);
+		orAddComponent._0024nub(componentsInChildren);
 		return orAddComponent;
 	}
 
@@ -161,8 +161,8 @@ public class SceneActorBase : ActorBase
 		{
 			if (CharacterMotionsSetting.LowMemory)
 			{
-				CharacterMotionsSettingWithClipName characterMotionsSettingWithClipName = ResourceManager.Instance.LoadAssetSync<CharacterMotionsSettingWithClipName>(CharacterMotionsSettingWithClipName._0024XSb(motionSettingPath));
-				CharacterMotionsSetting characterMotionParams = characterMotionsSettingWithClipName._0024ySb();
+				CharacterMotionsSettingWithClipName characterMotionsSettingWithClipName = ResourceManager.Instance.LoadAssetSync<CharacterMotionsSettingWithClipName>(CharacterMotionsSettingWithClipName._0024ctb(motionSettingPath));
+				CharacterMotionsSetting characterMotionParams = characterMotionsSettingWithClipName._0024Ctb();
 				CharacterMotionParams = characterMotionParams;
 				ResourceManager.Instance.UnloadAsset(characterMotionsSettingWithClipName);
 			}
@@ -201,7 +201,7 @@ public class SceneActorBase : ActorBase
 
 	public float LookAtGrid2D(Grid2D _1, int _1 = 0, bool _1 = false)
 	{
-		if (Grid2D._0024ZEb(BattleActorInfo.RawLocation, _1))
+		if (Grid2D._0024bfb(BattleActorInfo.RawLocation, _1))
 		{
 			return 0f;
 		}
@@ -214,7 +214,7 @@ public class SceneActorBase : ActorBase
 		float num = 0f;
 		if (m_lockActorLookAtGrid.HasValue)
 		{
-			Grid2D grid2D = Grid2D._0024dfb(m_lockActorLookAtGrid.Value, BattleActorInfo.RawLocation);
+			Grid2D grid2D = Grid2D._0024Efb(m_lockActorLookAtGrid.Value, BattleActorInfo.RawLocation);
 			_1.x = grid2D.m_x;
 			_1.z = grid2D.m_y;
 		}
@@ -325,7 +325,7 @@ public class SceneActorBase : ActorBase
 	{
 		if (Singleton<BattleLineHandler>.HasInstance && BoneBinder != null)
 		{
-			Vector3 position = BoneBinder._0024fub(CharacterSocketType.CharacterSocketType_Head).position;
+			Vector3 position = BoneBinder._0024Jub(CharacterSocketType.CharacterSocketType_Head).position;
 			Singleton<BattleLineHandler>.Instance.UpdateLinePos(ActorId, position);
 		}
 	}

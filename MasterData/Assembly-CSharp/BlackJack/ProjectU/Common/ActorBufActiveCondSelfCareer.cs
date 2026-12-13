@@ -12,12 +12,12 @@ public class ActorBufActiveCondSelfCareer : ActorBufActiveCondBase
 		_0024Dh = (CareerType)_1.CondParam1;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
 		BattleActorChar battleActorChar = _1._0024al();
 		if (battleActorChar != null)
 		{
-			return battleActorChar._0024ibC() == _0024Dh;
+			return battleActorChar._0024eFC() == _0024Dh;
 		}
 		return false;
 	}

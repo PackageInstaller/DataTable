@@ -43,10 +43,10 @@ internal class SoulAbyssDamageAchievementController : UIControllerBase
 	public void FillItems(SoulAbyssGroupInfo _1)
 	{
 		m_achievementItems.ClearItem();
-		m_damagePanelState.SetToUIStateExtra((_1.AbyssChangeLevel._0024HEE() == AbysslChallengeType.AbysslChallengeType_Hard) ? "Boss" : "Normal");
-		long num = _1.AbyssChangeLevel._0024ZaD();
-		int num2 = _1.AbyssChangeLevel._0024OEE();
-		List<ConfigDataAbysslChallengeDamageInfo> list = _1.AbyssChangeLevel._0024QEE().ToList();
+		m_damagePanelState.SetToUIStateExtra((_1.AbyssChangeLevel._0024yLE() == AbysslChallengeType.AbysslChallengeType_Hard) ? "Boss" : "Normal");
+		long num = _1.AbyssChangeLevel._0024yfD();
+		int num2 = _1.AbyssChangeLevel._0024fmE();
+		List<ConfigDataAbysslChallengeDamageInfo> list = _1.AbyssChangeLevel._0024hmE().ToList();
 		list.Sort((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo3, ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2) => configDataAbysslChallengeDamageInfo2.StageIndex - configDataAbysslChallengeDamageInfo3.StageIndex);
 		foreach (ConfigDataAbysslChallengeDamageInfo item in list)
 		{
@@ -56,8 +56,8 @@ internal class SoulAbyssDamageAchievementController : UIControllerBase
 		}
 		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(num);
 		m_maxDamageNum.SetTextSafely(formatDamageNum);
-		m_lishiTag.SetActiveSafely(_1.AbyssChangeLevel._0024KEE() < num);
-		if (_1.AbyssChangeLevel._0024OEE() < 0)
+		m_lishiTag.SetActiveSafely(_1.AbyssChangeLevel._0024bmE() < num);
+		if (_1.AbyssChangeLevel._0024fmE() < 0)
 		{
 			m_maxDamageLevelState.SetActiveSafely(_1: false);
 			m_damageScroll.verticalNormalizedPosition = 0f;
@@ -65,7 +65,7 @@ internal class SoulAbyssDamageAchievementController : UIControllerBase
 		else
 		{
 			m_maxDamageLevelState.SetActiveSafely(_1: true);
-			ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo = _1.AbyssChangeLevel._0024PEE();
+			ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo = _1.AbyssChangeLevel._0024gmE();
 			m_maxDamageLevelState.SetToUIStateExtra(configDataAbysslChallengeDamageInfo.DamageEvaluate);
 		}
 		m_damageScroll.verticalNormalizedPosition = Mathf.Clamp01(1f * (float)num2 / (float)(list.Count - 1));

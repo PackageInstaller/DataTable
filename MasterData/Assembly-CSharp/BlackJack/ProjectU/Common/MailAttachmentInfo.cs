@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class MailAttachmentInfo
 {
 	[CompilerGenerated]
-	private ulong _0024oJA;
+	private ulong _0024rJA;
 
 	public List<BagItem> Attachment = new List<BagItem>();
 
@@ -17,12 +17,12 @@ public class MailAttachmentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oJA;
+			return _0024rJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oJA = value;
+			_0024rJA = value;
 		}
 	}
 }

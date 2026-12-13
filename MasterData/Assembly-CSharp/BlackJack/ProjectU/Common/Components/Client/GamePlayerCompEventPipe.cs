@@ -9,7 +9,7 @@ public class GamePlayerCompEventPipe : GamePlayerCompEventPipeBase
 	{
 	}
 
-	protected override GameEventPipe _0024Srd()
+	protected override GameEventPipe _0024WVd()
 	{
 		return new GameEventPipeLarge();
 	}

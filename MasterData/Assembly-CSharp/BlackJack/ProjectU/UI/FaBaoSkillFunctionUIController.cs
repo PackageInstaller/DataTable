@@ -89,7 +89,7 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		m_canvasCamera = transform.GetComponentInParent<Camera>();
 		ShowOrCloseUI(false, true);
 		ExpandOrShrinkUI(false, true);
-		int num = BattleStaticVar.hostTeam._0024xPC();
+		int num = BattleStaticVar.hostTeam._0024UuC();
 		string text = $"{10 - num}";
 		m_starGrayState.SetToUIStateExtra(text);
 	}
@@ -121,7 +121,7 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 
 	public void ShowAndUpdateInfoForFaBaoChallenge(bool _1)
 	{
-		BattleActorFaBao battleActorFaBao = BattleHelper._0024TUb();
+		BattleActorFaBao battleActorFaBao = BattleHelper._0024yUb();
 		ShowAndUpdateInfoForSingleFaBaoActor(_1, battleActorFaBao);
 	}
 
@@ -134,8 +134,8 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 	private void ShowAndUpdateInfoForSingleFaBaoActor(bool _1, BattleActorFaBao _1)
 	{
 		int num = 1;
-		int num2 = BattleStaticVar.hostTeam._0024wPC();
-		int num3 = BattleStaticVar.hostTeam._0024xPC();
+		int num2 = BattleStaticVar.hostTeam._0024TuC();
+		int num3 = BattleStaticVar.hostTeam._0024UuC();
 		m_powerValueText.text = $"{num2.ToString()}/{num3.ToString()}";
 		m_powerProgressBarImage.fillAmount = (float)num2 * 1f / (float)num3;
 		if (_1)
@@ -150,7 +150,7 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 	public void ShowAndUpdateInfo(bool _1)
 	{
 		BattleFaBaoHelper.DebugLogError("FaBaoSkillFunction ShowAndUpdateInfo isInit: " + _1);
-		if (BattleHelper._0024tUb())
+		if (BattleHelper._0024XUb())
 		{
 			ShowAndUpdateInfoForFaBaoChallenge(_1);
 			return;
@@ -161,8 +161,8 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 			return;
 		}
 		int unLockSlotCount = BattleFaBaoHelper.GetUnLockSlotCount();
-		int num = BattleStaticVar.hostTeam._0024wPC();
-		int num2 = BattleStaticVar.hostTeam._0024xPC();
+		int num = BattleStaticVar.hostTeam._0024TuC();
+		int num2 = BattleStaticVar.hostTeam._0024UuC();
 		m_powerValueText.text = $"{num.ToString()}/{num2.ToString()}";
 		m_starGroup.SetToUIStateExtra(num.ToString());
 		foreach (KeyValuePair<int, FaBaoSkillItemUIController> item in m_faBaoDic)
@@ -186,7 +186,7 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		BattleFaBaoHelper.DebugLogError($"FaBaoSkillFunction.ExpandOrShrinkUI isExpand：{_1} {_1} {_1}");
 		m_isExpand = _1;
 		m_root.SetToUIStateExtra(_1 ? "Expand" : "Shrink", _1, _1);
-		if (BattleHelper._0024tUb() || BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
+		if (BattleHelper._0024XUb() || BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
 		{
 			m_skillItem1.ExpandOrShrinkUI(_1, _1, _1);
 		}
@@ -219,14 +219,14 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		BattleUITask uITask = BattleUITask.GetUITask();
 		if (uITask != null && uITask.IsHaveForceActionActor)
 		{
-			string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_SelectForceMoveActorTip);
+			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
 			BattleActorInfo highestPriorityForceMoveActorInfo = Singleton<BattleModeHandler>.Instance.GetHighestPriorityForceMoveActorInfo();
 			TipWindowUITask.ShowTipWindow(string.Format(format, (highestPriorityForceMoveActorInfo != null) ? highestPriorityForceMoveActorInfo.Name : ""));
 			BattleFaBaoHelper.DebugLogError("BattleUITask.OnFaBaoSkillButtonClick 强制行动 锁定点击");
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024RNb(EventID.FaBaoSkillFunctionUIExpandButtonClick);
+			Singleton<EventManager>.Instance._0024vNb(EventID.FaBaoSkillFunctionUIExpandButtonClick);
 			ExpandOrShrinkUI(true, false, false);
 		}
 	}
@@ -235,7 +235,7 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 	{
 		if (_1 != null)
 		{
-			Singleton<EventManager>.Instance._0024SNb(EventID.FaBaoSkillFunctionUISkillButtonClick, _1, _1);
+			Singleton<EventManager>.Instance._0024wNb(EventID.FaBaoSkillFunctionUISkillButtonClick, _1, _1);
 		}
 	}
 
@@ -245,7 +245,7 @@ public class FaBaoSkillFunctionUIController : UIControllerBase
 		{
 			return;
 		}
-		Debug.Log("[fabao] FaBaoSkillFunctionUIController.OnSkillLongPressBeginCallBack SkillID: " + _1._0024AoC());
+		Debug.Log("[fabao] FaBaoSkillFunctionUIController.OnSkillLongPressBeginCallBack SkillID: " + _1._0024XsC());
 		if ((bool)m_faBaoSkillDescCtrl && RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, Input.mousePosition, m_canvasCamera, out var localPoint))
 		{
 			if (_1 != null)

@@ -11,25 +11,25 @@ public class GameEvent
 	public GameEventIdDefine m_eventId;
 
 	[CompilerGenerated]
-	private string _0024fEA;
+	private string _0024iEA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fEA;
+			return _0024iEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fEA = value;
+			_0024iEA = value;
 		}
 	}
 
 	protected GameEvent(GameEventIdDefine _1)
 	{
 		m_eventId = _1;
-		m_eventCategory = EventPipeHelper._0024chb()._0024ehb(_1);
+		m_eventCategory = EventPipeHelper._0024Ehb()._0024Ghb(_1);
 	}
 }

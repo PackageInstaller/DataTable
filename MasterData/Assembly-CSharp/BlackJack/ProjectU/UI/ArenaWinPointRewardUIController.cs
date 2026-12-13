@@ -159,7 +159,7 @@ public class ArenaWinPointRewardUIController : UIControllerBase
 				queue.Enqueue(num);
 			}
 		}
-		Singleton<EventManager>.Instance._0024RNb(EventID.Arena_PauseCurrencyChange);
+		Singleton<EventManager>.Instance._0024vNb(EventID.Arena_PauseCurrencyChange);
 		List<BagItem> list = new List<BagItem>();
 		DoReq(queue, list);
 	}
@@ -177,9 +177,9 @@ public class ArenaWinPointRewardUIController : UIControllerBase
 				}
 				if (_1.Count == 0)
 				{
-					ShowRewardUITask.StartUITask(BagItemHelper._0024NKB(_1));
-					Singleton<EventManager>.Instance._0024RNb(EventID.Arena_ResumeCurrencyChange);
-					m_arenaPlayerInfo = GameStaticVar.gamePlayer._0024KBD();
+					ShowRewardUITask.StartUITask(BagItemHelper._0024MLB(_1));
+					Singleton<EventManager>.Instance._0024vNb(EventID.Arena_ResumeCurrencyChange);
+					m_arenaPlayerInfo = GameStaticVar.gamePlayer._0024jGD();
 					UpdatePointRewardPanel(m_arenaPlayerInfo);
 				}
 				else

@@ -45,7 +45,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		get
 		{
 			FaBaoSoulType ;
-			return m_faBaoActor._0024ZjC(m_soulSlotId, out );
+			return m_faBaoActor._0024wNC(m_soulSlotId, out );
 		}
 	}
 
@@ -92,7 +92,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 			m_mainCtrl.SetButtonClickListener("m_buttonImage", OnUnderBtnCb);
 			m_mainCtrl.SetButtonClickListener("m_unLockBtn", OnUnderBtnCb);
 			m_mainCtrl.EventWeaponShowMat += MainCtrl_OnPathCb;
-			Singleton<EventManager>.Instance._0024MNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -102,7 +102,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.EventWeaponShowMat -= MainCtrl_OnPathCb;
-			Singleton<EventManager>.Instance._0024pNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -148,10 +148,10 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		switch (m_mainCtrl.CurUIState)
 		{
 		case FaBaoSlotTipUIController.UIState.UnLock:
-			StartUnlockNetTask(m_faBaoActor._0024vjC(), m_soulSlotId);
+			StartUnlockNetTask(m_faBaoActor._0024RNC(), m_soulSlotId);
 			break;
 		case FaBaoSlotTipUIController.UIState.LevelUp:
-			StartLevelUpNetTask(m_faBaoActor._0024vjC(), m_soulSlotId);
+			StartLevelUpNetTask(m_faBaoActor._0024RNC(), m_soulSlotId);
 			break;
 		case FaBaoSlotTipUIController.UIState.Add:
 		case FaBaoSlotTipUIController.UIState.Change:
@@ -195,7 +195,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 	private void StartUnlockNetTask(int _1, int _1)
 	{
 		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024InD(_1, _1, out _2);
+		bool flag = m_playerContext.GamePlayer._0024YsD(_1, _1, out _2);
 		if (_2 == 13013)
 		{
 			ShowLackItem();
@@ -213,7 +213,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 			if (faBaoSoulSlotUnlockNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024SNb(EventID.FaBao_SlotUnLock, _1, _1);
+				Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotUnLock, _1, _1);
 			}
 			else
 			{
@@ -233,7 +233,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 		}
 		foreach (ItemInfo unlockNeedItem in getUnlockSlotExtInfo.UnlockNeedItems)
 		{
-			if (m_playerContext.GamePlayer._0024nOd(unlockNeedItem.ItemType, unlockNeedItem.ItemId) < unlockNeedItem.Count)
+			if (m_playerContext.GamePlayer._0024rtd(unlockNeedItem.ItemType, unlockNeedItem.ItemId) < unlockNeedItem.Count)
 			{
 				MainCtrl_OnPathCb(unlockNeedItem.ItemType, unlockNeedItem.ItemId, unlockNeedItem.Count);
 				return true;
@@ -245,7 +245,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 	private void StartLevelUpNetTask(int _1, int _1)
 	{
 		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024jnD(_1, _1, out _2);
+		bool flag = m_playerContext.GamePlayer._0024zsD(_1, _1, out _2);
 		if (_2 == 13013)
 		{
 			ShowLackItem();
@@ -270,7 +270,7 @@ public class FaBaoSlotTipUITask(string _1) : UITask(typeof(FaBaoSlotTipUITask).N
 				{
 					Stop();
 				}
-				Singleton<EventManager>.Instance._0024SNb(EventID.FaBao_SlotUnLock, _1, _1);
+				Singleton<EventManager>.Instance._0024wNb(EventID.FaBao_SlotUnLock, _1, _1);
 			}
 			else
 			{

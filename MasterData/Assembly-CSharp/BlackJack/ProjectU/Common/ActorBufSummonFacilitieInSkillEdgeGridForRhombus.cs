@@ -11,21 +11,21 @@ public class ActorBufSummonFacilitieInSkillEdgeGridForRhombus : ActorBufSummonFa
 	{
 	}
 
-	protected override List<BattleGrid> _0024jiC(List<BattleGrid> _1, BattleGrid _1)
+	protected override List<BattleGrid> _0024FMC(List<BattleGrid> _1, BattleGrid _1)
 	{
 		int num = 0;
 		List<BattleGrid> list = new List<BattleGrid>();
 		if (_1 != null)
 		{
-			m_centerGrid = _1._0024dH();
+			m_centerGrid = _1._0024DH();
 		}
 		else
 		{
-			m_centerGrid = m_owner._0024pbC();
+			m_centerGrid = m_owner._0024lFC();
 		}
 		foreach (BattleGrid item in _1)
 		{
-			int num2 = item._0024dH()._0024Bf(m_centerGrid);
+			int num2 = item._0024DH()._0024cf(m_centerGrid);
 			if (num2 > num)
 			{
 				num = num2;

@@ -10,31 +10,31 @@ public interface IGamePlayerCompOperationalActivityBase : IGamePlayerComp, IGame
 
 	event Action<ILBOperationalActivityBase> EventOnOperationalActivityStarted;
 
-	bool _0024qde(int _1);
+	bool _0024cJe(int _1);
 
-	void _0024Qde(int _1);
+	void _0024CJe(int _1);
 
-	bool _0024rde(int _1, out int _1);
+	bool _0024dJe(int _1, out int _1);
 
-	ILBOperationalActivityBase _0024Pde(int _1);
+	ILBOperationalActivityBase _0024BJe(int _1);
 
-	void _0024GDe();
+	void _0024SJe();
 
-	void _0024gDe();
+	void _0024sJe();
 
-	void _0024FDe(int _1);
+	void _0024RJe(int _1);
 
-	void _0024hDe(int _1);
+	void _0024tJe(int _1);
 
-	void _0024DDe();
+	void _0024PJe();
 
-	void _0024eDe(int _1);
+	void _0024qJe(int _1);
 
-	bool _0024EDe(int _1, out int _1);
+	bool _0024QJe(int _1, out int _1);
 
-	void _0024CDe(DateTime _1);
+	void _0024OJe(DateTime _1);
 
-	void _0024dDe(int _1);
+	void _0024pJe(int _1);
 
-	void _0024Rde();
+	void _0024DJe();
 }

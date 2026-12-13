@@ -10,10 +10,10 @@ public sealed class GDTribulationDataSection : GDTribulationDataSectionBase, ICl
 	{
 		ClearInitedData();
 		GDTribulationDataSectionNtf gDTribulationDataSectionNtf = _1 as GDTribulationDataSectionNtf;
-		_0024jcb((ushort)gDTribulationDataSectionNtf.Version, (ushort)gDTribulationDataSectionNtf.Version);
+		_0024Kcb((ushort)gDTribulationDataSectionNtf.Version, (ushort)gDTribulationDataSectionNtf.Version);
 		foreach (ProGDTribulationEntryInfo entryInfo in gDTribulationDataSectionNtf.EntryInfos)
 		{
-			GDTribulationEntryInfo gDTribulationEntryInfo = PBTransformer._0024vZb(entryInfo);
+			GDTribulationEntryInfo gDTribulationEntryInfo = PBTransformer._0024AaB(entryInfo);
 			if (gDTribulationEntryInfo != null)
 			{
 				m_entryInfos.set_Item(gDTribulationEntryInfo.Id, gDTribulationEntryInfo);
@@ -21,7 +21,7 @@ public sealed class GDTribulationDataSection : GDTribulationDataSectionBase, ICl
 		}
 		foreach (ProGDTribulationChallengeActInfo actInfo in gDTribulationDataSectionNtf.ActInfos)
 		{
-			GDTribulationChallengeActInfo gDTribulationChallengeActInfo = PBTransformer._0024AaB(actInfo);
+			GDTribulationChallengeActInfo gDTribulationChallengeActInfo = PBTransformer._0024gaB(actInfo);
 			if (gDTribulationChallengeActInfo != null)
 			{
 				m_actInfos.set_Item(actInfo.ActivityId, gDTribulationChallengeActInfo);

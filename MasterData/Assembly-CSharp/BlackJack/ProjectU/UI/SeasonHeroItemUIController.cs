@@ -42,9 +42,9 @@ public class SeasonHeroItemUIController : UIControllerBase
 		m_heroItemCtrl.EventOnCheckBtnClick = OnHeroItemClick;
 		if (m_heroRedPoint != null)
 		{
-			m_heroRedPoint._0024Cpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM);
-			m_heroRedPoint._0024Dpb(0, _1.m_confInfo.ID, _1: false);
-			m_heroRedPoint._0024cpb();
+			m_heroRedPoint._0024gpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM);
+			m_heroRedPoint._0024hpb(0, _1.m_confInfo.ID, _1: false);
+			m_heroRedPoint._0024Fpb();
 		}
 	}
 

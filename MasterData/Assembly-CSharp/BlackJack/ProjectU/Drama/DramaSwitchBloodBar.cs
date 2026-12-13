@@ -36,7 +36,7 @@ public class DramaSwitchBloodBar : DramaBase
 
 	protected override void OnStart()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_ShowOrHideSceneBloodUI, m_isOn, BloodShowBit.Drama);
+		Singleton<EventManager>.Instance._0024wNb(EventID.Battle_ShowOrHideSceneBloodUI, m_isOn, BloodShowBit.Drama);
 		base.OnStart();
 		mbCheckEnd = true;
 	}

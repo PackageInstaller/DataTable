@@ -240,7 +240,7 @@ public abstract class GameManager : ITickable
 		m_resourceManager.Uninitlize();
 		m_taskManager.Uninitlize();
 		m_logManager.Uninitlize();
-		Singleton<Loader>.Instance._0024mg();
+		Singleton<Loader>.Instance._0024Mg();
 		Debug.m_mainThread = null;
 		m_state = GMState.None;
 	}

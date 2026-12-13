@@ -10,10 +10,10 @@ public sealed class CloudGalleryDataSection : CloudGalleryDataSectionBase, IClie
 	{
 		ClearInitedData();
 		CloudGalleryDataSectionNtf cloudGalleryDataSectionNtf = _1 as CloudGalleryDataSectionNtf;
-		_0024jcb((ushort)cloudGalleryDataSectionNtf.Version, (ushort)cloudGalleryDataSectionNtf.Version);
+		_0024Kcb((ushort)cloudGalleryDataSectionNtf.Version, (ushort)cloudGalleryDataSectionNtf.Version);
 		foreach (ProCloudGalleryEntryInfo entry in cloudGalleryDataSectionNtf.Entries)
 		{
-			CloudGalleryEntryInfo value = PBTransformer._0024HYb(entry);
+			CloudGalleryEntryInfo value = PBTransformer._0024nYb(entry);
 			m_entryInfoDict.set_Item(entry.EntryId, value);
 		}
 	}

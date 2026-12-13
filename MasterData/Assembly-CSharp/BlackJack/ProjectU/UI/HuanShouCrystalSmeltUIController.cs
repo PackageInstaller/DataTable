@@ -90,7 +90,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			if (m_crystal != null)
 			{
-				return m_crystal._0024yFe() != null;
+				return m_crystal._0024kme() != null;
 			}
 			return false;
 		}
@@ -170,7 +170,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 	{
 		if (hasPendingTerm)
 		{
-			if (m_crystal._0024yFe().SlotIdx == 4)
+			if (m_crystal._0024kme().SlotIdx == 4)
 			{
 				m_panelStateCtrl.SetToUIStateExtra("Group2", true);
 			}
@@ -192,9 +192,9 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 	{
 		if (hasPendingTerm)
 		{
-			SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo = m_crystal._0024yFe();
+			SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo = m_crystal._0024kme();
 			SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo2 = null;
-			List<SBSectHuanShouCrystalTermInfo> list = m_crystal._0024XFe();
+			List<SBSectHuanShouCrystalTermInfo> list = m_crystal._0024Jme();
 			if (list != null)
 			{
 				for (int i = 0; i < list.Count; i++)
@@ -284,7 +284,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			return;
 		}
-		new SBSectHuanShouCrystalSmeltReqNetTask(m_crystal._0024uFe(), m_selectIndex + 1).Send((SBSectHuanShouCrystalSmeltReqNetTask sBSectHuanShouCrystalSmeltReqNetTask) =>
+		new SBSectHuanShouCrystalSmeltReqNetTask(m_crystal._0024gme(), m_selectIndex + 1).Send((SBSectHuanShouCrystalSmeltReqNetTask sBSectHuanShouCrystalSmeltReqNetTask) =>
 		{
 			if (sBSectHuanShouCrystalSmeltReqNetTask.Result == 0)
 			{
@@ -311,8 +311,8 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			return;
 		}
-		long crystalInsId = m_crystal._0024uFe();
-		HuanShouMessageBoxUITask.Show(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg6), () =>
+		long crystalInsId = m_crystal._0024gme();
+		HuanShouMessageBoxUITask.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg6), () =>
 		{
 			new SBSectHuanShouCrystalConfirmSmeltReqNetTask(crystalInsId, _1: false).Send((SBSectHuanShouCrystalConfirmSmeltReqNetTask sBSectHuanShouCrystalConfirmSmeltReqNetTask) =>
 			{
@@ -334,7 +334,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			return;
 		}
-		new SBSectHuanShouCrystalConfirmSmeltReqNetTask(m_crystal._0024uFe(), _1: true).Send((SBSectHuanShouCrystalConfirmSmeltReqNetTask sBSectHuanShouCrystalConfirmSmeltReqNetTask) =>
+		new SBSectHuanShouCrystalConfirmSmeltReqNetTask(m_crystal._0024gme(), _1: true).Send((SBSectHuanShouCrystalConfirmSmeltReqNetTask sBSectHuanShouCrystalConfirmSmeltReqNetTask) =>
 		{
 			if (sBSectHuanShouCrystalConfirmSmeltReqNetTask.Result == 0)
 			{
@@ -387,7 +387,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			if (_1)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectMsg8));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg8));
 			}
 			return false;
 		}
@@ -416,13 +416,13 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			return false;
 		}
-		int num = m_crystal._0024vFe() + 1;
-		int num2 = ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalReforgeEvolveReq) + 1;
+		int num = m_crystal._0024hme() + 1;
+		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalReforgeEvolveReq) + 1;
 		if (num < num2)
 		{
 			if (_1)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_SBSectHuanShouCrystalReforgeNeedEvolveStage), UIUtility.GetComplexChineseNumber(num2)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectHuanShouCrystalReforgeNeedEvolveStage), UIUtility.GetComplexChineseNumber(num2)));
 			}
 			return false;
 		}
@@ -435,7 +435,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			return false;
 		}
-		if (!m_crystal._0024YFe(_1 + 1))
+		if (!m_crystal._0024Kme(_1 + 1))
 		{
 			if (_1)
 			{
@@ -453,7 +453,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			for (int i = 0; i < smeltCostMaterials.Count; i++)
 			{
-				if (GameStaticVar.gamePlayer._0024UcD(smeltCostMaterials.get_Item(i)))
+				if (GameStaticVar.gamePlayer._0024thD(smeltCostMaterials.get_Item(i)))
 				{
 					continue;
 				}

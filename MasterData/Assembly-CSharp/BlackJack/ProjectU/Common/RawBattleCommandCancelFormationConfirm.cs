@@ -9,6 +9,6 @@ public class RawBattleCommandCancelFormationConfirm : AbstractRawBattleCommand
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024ndd()} ControllerId:{_0024Mdd()}";
+		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()}";
 	}
 }

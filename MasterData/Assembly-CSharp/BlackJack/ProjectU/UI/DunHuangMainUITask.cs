@@ -164,9 +164,9 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 	public bool IsFirstEnter()
 	{
 		ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
-		if (activityInfo != null && !m_playerContext.GamePlayer._0024lUd(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024dCe()))
+		if (activityInfo != null && !m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024pIe()))
 		{
-			m_playerContext.GamePlayer._0024NUd(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024dCe());
+			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024pIe());
 			return true;
 		}
 		return false;
@@ -223,7 +223,7 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 	private void OnCatStoreBtnClick(UIControllerBase _1)
 	{
 		Debug.Log("OnCatStoreBtnClick");
-		int num = DunHuangHelper.GetActivityInfo()?._0024dCe() ?? 0;
+		int num = DunHuangHelper.GetActivityInfo()?._0024pIe() ?? 0;
 		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(num);
 		if (!storeId.HasValue)
 		{

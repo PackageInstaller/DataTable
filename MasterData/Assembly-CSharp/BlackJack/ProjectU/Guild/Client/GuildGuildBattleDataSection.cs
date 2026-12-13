@@ -23,9 +23,9 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 		ProGuildBattleDSInfo proGuildBattleDSInfo = _1 as ProGuildBattleDSInfo;
 		foreach (ProGuildBattleReportInfo battleReport in proGuildBattleDSInfo.BattleReports)
 		{
-			m_battleReports.Add(PBTransformer._0024QAB(battleReport));
+			m_battleReports.Add(PBTransformer._0024wAB(battleReport));
 		}
-		_0024jcb((ushort)proGuildBattleDSInfo.Version, (ushort)proGuildBattleDSInfo.Version);
+		_0024Kcb((ushort)proGuildBattleDSInfo.Version, (ushort)proGuildBattleDSInfo.Version);
 	}
 
 	public void UpdateGuildBattleInfoFromPB(ProGuildBattleEntityInfo _1)
@@ -38,27 +38,27 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 		{
 			if (_1.StaticInfo.BasicInfo != null)
 			{
-				m_staticInfo.BasicInfo = PBTransformer._0024IaB(_1.StaticInfo.BasicInfo);
+				m_staticInfo.BasicInfo = PBTransformer._0024oaB(_1.StaticInfo.BasicInfo);
 			}
 			if (_1.StaticInfo.ApplyInfo != null)
 			{
-				m_staticInfo.ApplyInfo = PBTransformer._0024JaB(_1.StaticInfo.ApplyInfo);
+				m_staticInfo.ApplyInfo = PBTransformer._0024paB(_1.StaticInfo.ApplyInfo);
 			}
 			if (_1.StaticInfo.BalanceInfo != null)
 			{
-				m_staticInfo.BalanceInfo = PBTransformer._0024KaB(_1.StaticInfo.BalanceInfo);
+				m_staticInfo.BalanceInfo = PBTransformer._0024qaB(_1.StaticInfo.BalanceInfo);
 			}
 		}
 		if (_1.DynamicInfo != null)
 		{
 			if (_1.DynamicInfo.SeasonInfo != null)
 			{
-				m_dynamicInfo.SeasonInfo = PBTransformer._0024MaB(_1.DynamicInfo.SeasonInfo);
+				m_dynamicInfo.SeasonInfo = PBTransformer._0024saB(_1.DynamicInfo.SeasonInfo);
 				InitConfig(m_dynamicInfo.SeasonInfo.ConfigId);
 			}
 			if (_1.DynamicInfo.ScoreInfo != null)
 			{
-				m_dynamicInfo.ScoreInfo = PBTransformer._0024NaB(_1.DynamicInfo.ScoreInfo);
+				m_dynamicInfo.ScoreInfo = PBTransformer._0024taB(_1.DynamicInfo.ScoreInfo);
 			}
 			if (_1.DynamicInfo.GroupInfo != null)
 			{
@@ -74,7 +74,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 			}
 			if (_1.DynamicInfo.AttackInstructionInfo != null)
 			{
-				m_dynamicInfo.AttackInstructionInfo = PBTransformer._0024paB(_1.DynamicInfo.AttackInstructionInfo);
+				m_dynamicInfo.AttackInstructionInfo = PBTransformer._0024UaB(_1.DynamicInfo.AttackInstructionInfo);
 			}
 		}
 	}
@@ -88,7 +88,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 		{
 			if (entity != null && entity.GuildInfo != null)
 			{
-				GuildBattleEntityGroupInfo.EntitySummary item = PBTransformer._0024OaB(entity);
+				GuildBattleEntityGroupInfo.EntitySummary item = PBTransformer._0024uaB(entity);
 				groupInfo.ClientEntityList.Add(item);
 			}
 		}
@@ -96,12 +96,12 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 
 	public void UpdateDefFormationInfoFromPB(ProGuildBattleEntityDefFormationInfo _1)
 	{
-		m_dynamicInfo.FormationInfo.ClientFormationList = PBTransformer._0024raB(_1.FormationList);
+		m_dynamicInfo.FormationInfo.ClientFormationList = PBTransformer._0024WaB(_1.FormationList);
 	}
 
 	public void UpdateAttackInfoFromPB(ProGuildBattleEntityAttackInfo _1)
 	{
-		m_dynamicInfo.AttackInfo.AttackIndexInfo = PBTransformer._0024vaB(_1.AttackIndexInfo);
+		m_dynamicInfo.AttackInfo.AttackIndexInfo = PBTransformer._0024AAB(_1.AttackIndexInfo);
 	}
 
 	public GuildBattleEntityInfoBase GetGuildBattlePartialInfo(GuildBattleEntityInfoType _1)
@@ -129,7 +129,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 	{
 		GuildBattleEntityApplyInfo applyInfo = m_staticInfo.ApplyInfo;
 		applyInfo.IsApply = _1;
-		applyInfo._0024LIb();
+		applyInfo._0024oIb();
 	}
 
 	public void SetIsAutoApply(bool _1, bool _1)
@@ -137,7 +137,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 		GuildBattleEntityApplyInfo applyInfo = m_staticInfo.ApplyInfo;
 		applyInfo.IsAutoApply = _1;
 		applyInfo.IsApply = _1;
-		applyInfo._0024LIb();
+		applyInfo._0024oIb();
 	}
 
 	public void SetSingleDefFormation(GuildBattleDefFormationSimpleInfo _1)
@@ -146,7 +146,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 		if (_1.Index >= 0 && _1.Index <= formationInfo.ClientFormationList.Count)
 		{
 			formationInfo.ClientFormationList.set_Item(_1.Index, _1);
-			formationInfo._0024LIb();
+			formationInfo._0024oIb();
 		}
 	}
 
@@ -154,7 +154,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 	{
 		GuildBattleEntityDefFormationInfo formationInfo = m_dynamicInfo.FormationInfo;
 		formationInfo.ClientFormationList = _1;
-		formationInfo._0024LIb();
+		formationInfo._0024oIb();
 	}
 
 	public void SetGroupMemberDefFormation(ulong _1, GuildBattleAttackIndexInfo _1, List<GuildBattleDefFormationSimpleInfo> _1)
@@ -171,7 +171,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 	{
 		GuildBattleEntityDefFormationInfo formationInfo = m_dynamicInfo.FormationInfo;
 		formationInfo.ClientFormationList.set_Item(_1, (GuildBattleDefFormationSimpleInfo)null);
-		formationInfo._0024LIb();
+		formationInfo._0024oIb();
 	}
 
 	public void SwapDefFormationIndex(int _1, int _1)
@@ -191,7 +191,7 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 			}
 			formationInfo.ClientFormationList.set_Item(_1, guildBattleDefFormationSimpleInfo2);
 			formationInfo.ClientFormationList.set_Item(_1, guildBattleDefFormationSimpleInfo);
-			formationInfo._0024LIb();
+			formationInfo._0024oIb();
 		}
 	}
 
@@ -247,13 +247,13 @@ public class GuildGuildBattleDataSection : GuildGuildBattleDataSectionBase, IGui
 		{
 			if (m_dynamicInfo.AttackInstructionInfo.Instructions.Remove(_1))
 			{
-				m_dynamicInfo.AttackInstructionInfo._0024LIb();
+				m_dynamicInfo.AttackInstructionInfo._0024oIb();
 			}
 		}
 		else
 		{
 			m_dynamicInfo.AttackInstructionInfo.Instructions.set_Item(_1, _1);
-			m_dynamicInfo.AttackInstructionInfo._0024LIb();
+			m_dynamicInfo.AttackInstructionInfo._0024oIb();
 		}
 	}
 }

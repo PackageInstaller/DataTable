@@ -17,12 +17,12 @@ public class CStaticMemberArrayItemProperty<T> : CProperty<T>
 		_0024lb = _1;
 	}
 
-	public override T _0024zTc(Agent _1, int _1)
+	public override T _0024vyc(Agent _1, int _1)
 	{
 		return _0024lb(_1);
 	}
 
-	public override void _0024yTc(Agent _1, T _1, int _1)
+	public override void _0024uyc(Agent _1, T _1, int _1)
 	{
 		_0024Kb(_1, _1);
 	}

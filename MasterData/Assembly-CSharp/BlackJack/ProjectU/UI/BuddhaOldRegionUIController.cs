@@ -207,7 +207,7 @@ public class BuddhaOldRegionUIController : UIControllerBase
 			m_enemyAssitDescTxt.text = string.Empty;
 			return;
 		}
-		string input = ConfigDataUtils._0024kGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2).AssistDescStrKey);
+		string input = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2).AssistDescStrKey);
 		string pattern = "[+-]?\\d+%?";
 		string text = Regex.Replace(input, pattern, "<color=#D24E4DFF>$0</color>");
 		m_enemyAssitDescTxt.text = text;
@@ -226,7 +226,7 @@ public class BuddhaOldRegionUIController : UIControllerBase
 		{
 			return false;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024SFD(_1, out var _2);
+		bool flag = GameStaticVar.gamePlayer._0024rKD(_1, out var _2);
 		Debug.Log($"[BuddhaOldRegionUIController] CanShowSweep {flag}, code {_2}");
 		return flag;
 	}

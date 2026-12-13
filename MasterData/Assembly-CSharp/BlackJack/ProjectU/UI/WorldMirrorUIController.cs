@@ -105,15 +105,15 @@ public sealed class WorldMirrorUIController : UIControllerBase
 			return;
 		}
 		_1.SetToUIStateExtra(_1 ? "Selected" : "Unselected");
-		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024vfE();
-		_ = _1._0024vfE().Config;
+		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024LME();
+		_ = _1._0024LME().Config;
 		if ((bool)text)
 		{
-			text.text = ConfigDataUtils._0024kGb(worldWayPointEventInfo.Config.NameStrKey);
+			text.text = ConfigDataUtils._0024MGb(worldWayPointEventInfo.Config.NameStrKey);
 		}
 		if ((bool)text2)
 		{
-			text2.text = ConfigDataUtils._0024kGb(worldWayPointEventInfo.Config.DescStrKey);
+			text2.text = ConfigDataUtils._0024MGb(worldWayPointEventInfo.Config.DescStrKey);
 		}
 		if ((bool)text3)
 		{
@@ -136,7 +136,7 @@ public sealed class WorldMirrorUIController : UIControllerBase
 
 	private void GetIndexStateCtrlAndEvent(int _1, ref CommonUIStateController _1, ref IPointEvent _1)
 	{
-		List<IPointEvent> list = m_pointNode._0024FFE().ToList();
+		List<IPointEvent> list = m_pointNode._0024wME().ToList();
 		_1 = null;
 		switch (_1)
 		{

@@ -22,14 +22,14 @@ public class ActorBufActiveCondAttackTargetContainsBufCategory : ActorBufActiveC
 		_0024Tg = _1.CondParam4 > 0;
 	}
 
-	public override bool _0024iFC(ActorBufBase _1)
+	public override bool _0024EkC(ActorBufBase _1)
 	{
-		if (!base._0024iFC(_1))
+		if (!base._0024EkC(_1))
 		{
 			return false;
 		}
 		BattleActorChar battleActorChar = _1._0024al();
-		ActorSkillBase actorSkillBase = ((battleActorChar._0024kBC() || battleActorChar._0024LBC()) ? battleActorChar._0024lBC() : null);
+		ActorSkillBase actorSkillBase = ((battleActorChar._0024FgC() || battleActorChar._0024hgC()) ? battleActorChar._0024GgC() : null);
 		if (actorSkillBase == null)
 		{
 			actorSkillBase = _1._0024el();
@@ -38,17 +38,17 @@ public class ActorBufActiveCondAttackTargetContainsBufCategory : ActorBufActiveC
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = actorSkillBase._0024aCA();
+		BattleActorBase battleActorBase = actorSkillBase._0024XcA();
 		BattleActorBase battleActorBase2;
 		if (battleActorBase == null)
 		{
-			if (battleActorChar != actorSkillBase._0024boC())
+			if (battleActorChar != actorSkillBase._0024ysC())
 			{
-				battleActorBase2 = actorSkillBase._0024boC();
+				battleActorBase2 = actorSkillBase._0024ysC();
 			}
 			else
 			{
-				List<BattleActorBase> list = actorSkillBase._0024ZeA();
+				List<BattleActorBase> list = actorSkillBase._0024XeA();
 				if (list.Count == 0)
 				{
 					return false;
@@ -56,7 +56,7 @@ public class ActorBufActiveCondAttackTargetContainsBufCategory : ActorBufActiveC
 				battleActorBase2 = list.get_Item(0);
 			}
 		}
-		else if (battleActorChar == actorSkillBase._0024boC())
+		else if (battleActorChar == actorSkillBase._0024ysC())
 		{
 			battleActorBase2 = battleActorBase;
 		}
@@ -66,8 +66,8 @@ public class ActorBufActiveCondAttackTargetContainsBufCategory : ActorBufActiveC
 			{
 				return false;
 			}
-			battleActorBase2 = actorSkillBase._0024boC();
+			battleActorBase2 = actorSkillBase._0024ysC();
 		}
-		return battleActorBase2?._0024HcC(_0024sg, _0024Sg, _0024tg, _0024Tg) ?? false;
+		return battleActorBase2?._0024dGC(_0024sg, _0024Sg, _0024tg, _0024Tg) ?? false;
 	}
 }

@@ -21,12 +21,12 @@ public class ActorBufTriggerSrcFacilitieImm : ActorBufTriggerable
 	{
 	}
 
-	protected override void _0024LFC()
+	protected override void _0024ikC()
 	{
 		BattleActorChar battleActorChar = _0024bl();
 		if (battleActorChar != null && battleActorChar is BattleActorFacilitie { CurrentState: not null } battleActorFacilitie)
 		{
-			battleActorFacilitie.CurrentState._0024ucA(_0024al(), !_0024a);
+			battleActorFacilitie.CurrentState._0024RcA(_0024al(), !_0024a);
 		}
 	}
 }

@@ -174,8 +174,8 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 	private void ShowBasicInfo()
 	{
 		m_itemCtrl.ShowItem(m_crystalIns);
-		m_nameText.text = ConfigDataUtils._0024kGb(m_crystalIns._0024TFe().NameStrKey);
-		bool isLocked = m_crystalIns._0024zFe().IsLocked;
+		m_nameText.text = ConfigDataUtils._0024MGb(m_crystalIns._0024Fme().NameStrKey);
+		bool isLocked = m_crystalIns._0024lme().IsLocked;
 		m_lockStateController.SetToUIStateExtra(isLocked ? "Lock" : "Unlock");
 	}
 
@@ -185,7 +185,7 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		{
 			if (m_signItemDic.ContainsKey(sign))
 			{
-				int num = m_crystalIns._0024Cge(sign);
+				int num = m_crystalIns._0024Ome(sign);
 				Text componentInChildren = m_signItemDic.get_Item(sign).GetComponentInChildren<Text>();
 				if (componentInChildren != null && num > 0)
 				{
@@ -202,12 +202,12 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 
 	private void ShowProp(bool _1 = false)
 	{
-		m_baseHpText.text = GetPropValue(m_crystalIns._0024ZFe(), _1).ToString();
-		m_atText.text = GetPropValue(m_crystalIns._0024age(), _1).ToString();
-		m_dfText.text = GetPropValue(m_crystalIns._0024Age(), _1).ToString();
-		m_maText.text = GetPropValue(m_crystalIns._0024bge(), _1).ToString();
-		m_mdText.text = GetPropValue(m_crystalIns._0024Bge(), _1).ToString();
-		string propertyValueById = CharacterUtil.GetPropertyValueById(143, GetPropValue(m_crystalIns._0024cge(), _1));
+		m_baseHpText.text = GetPropValue(m_crystalIns._0024Lme(), _1).ToString();
+		m_atText.text = GetPropValue(m_crystalIns._0024mme(), _1).ToString();
+		m_dfText.text = GetPropValue(m_crystalIns._0024Mme(), _1).ToString();
+		m_maText.text = GetPropValue(m_crystalIns._0024nme(), _1).ToString();
+		m_mdText.text = GetPropValue(m_crystalIns._0024Nme(), _1).ToString();
+		string propertyValueById = CharacterUtil.GetPropertyValueById(143, GetPropValue(m_crystalIns._0024ome(), _1));
 		m_crText.text = propertyValueById;
 	}
 
@@ -217,14 +217,14 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		{
 			return (int)(long)_1;
 		}
-		return (int)(long)(_1 + _1 * (Fix64)ConfigDataUtils._0024mGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000));
+		return (int)(long)(_1 + _1 * (Fix64)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000));
 	}
 
 	private void ShowTerm()
 	{
 		m_termPool.Deactive();
-		List<SBSectHuanShouCrystalTermInfo> list = new List<SBSectHuanShouCrystalTermInfo>(m_crystalIns._0024XFe());
-		m_crystalIns._0024XFe();
+		List<SBSectHuanShouCrystalTermInfo> list = new List<SBSectHuanShouCrystalTermInfo>(m_crystalIns._0024Jme());
+		m_crystalIns._0024Jme();
 		int num = ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalEvolutionCommonInfo().Count + 1;
 		for (int i = list.Count; i < num; i++)
 		{
@@ -289,6 +289,6 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 
 	public ConfigDataSBSectHuanShouCrystalInfo GetConfig()
 	{
-		return m_crystalIns._0024TFe();
+		return m_crystalIns._0024Fme();
 	}
 }

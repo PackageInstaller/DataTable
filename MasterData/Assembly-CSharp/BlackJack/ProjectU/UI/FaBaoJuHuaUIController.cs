@@ -97,7 +97,7 @@ public class FaBaoJuHuaUIController : UIControllerBase
 
 	public void PlayLingJiActiveAnim(int _1, int _1)
 	{
-		if (m_faBaoActor == null || _1 != m_faBaoActor._0024vjC())
+		if (m_faBaoActor == null || _1 != m_faBaoActor._0024RNC())
 		{
 			return;
 		}
@@ -125,8 +125,8 @@ public class FaBaoJuHuaUIController : UIControllerBase
 
 	private void RefreshJuHuaBtn()
 	{
-		bool flag = m_faBaoActor != null && m_faBaoActor._0024VjC() < m_fabaoMaxLevel;
-		bool flag2 = flag && m_faBaoActor._0024Xrb();
+		bool flag = m_faBaoActor != null && m_faBaoActor._0024sNC() < m_fabaoMaxLevel;
+		bool flag2 = flag && m_faBaoActor._0024ARb();
 		m_juHuaBtn.SetActiveSafely(flag);
 		m_lvCondGroup.SetActiveSafely(_1: false);
 		if (!flag)
@@ -134,7 +134,7 @@ public class FaBaoJuHuaUIController : UIControllerBase
 			return;
 		}
 		m_juHuaBtnStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Gray", false, false);
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024vjC(), m_faBaoActor._0024VjC());
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024RNC(), m_faBaoActor._0024sNC());
 		if (faBaoLevelConfig != null)
 		{
 			int  = 0;
@@ -143,7 +143,7 @@ public class FaBaoJuHuaUIController : UIControllerBase
 			{
 				m_juHuaBtnStateCtrl.SetToUIStateExtra("Lock", false, false);
 				m_lvCondGroup.SetActiveSafely(_1: true);
-				string format = ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanShouTip3);
+				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip3);
 				m_lvCondText.text = string.Format(format, _2.P1);
 			}
 		}
@@ -159,12 +159,12 @@ public class FaBaoJuHuaUIController : UIControllerBase
 
 	private void OnJuHuaBtnClick(UIControllerBase _1)
 	{
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024vjC(), m_faBaoActor._0024VjC());
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024RNC(), m_faBaoActor._0024sNC());
 		int _2 = 0;
 		FaBaoCondInfo _3 = null;
 		if (faBaoLevelConfig != null && !FaBaoUtility.IsFaBaoCondMatch(m_faBaoActor, faBaoLevelConfig.ForgeUnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out _2, out _3) && _3 != null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_HuanShouTip3), _3.P1));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip3), _3.P1));
 		}
 		else if (EventOnJuHuaBtnClick != null)
 		{
@@ -187,8 +187,8 @@ public class FaBaoJuHuaUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = m_faBaoActor._0024vjC();
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(num, m_faBaoActor._0024VjC());
+		int num = m_faBaoActor._0024RNC();
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(num, m_faBaoActor._0024sNC());
 		if (faBaoLevelConfig != null)
 		{
 			for (int i = 0; i < faBaoLevelConfig.SlotInfos.Count; i++)
@@ -236,9 +236,9 @@ public class FaBaoJuHuaUIController : UIControllerBase
 
 	private bool IsShowJuHuaBtn()
 	{
-		if (m_faBaoActor != null && m_faBaoActor._0024VjC() < m_fabaoMaxLevel)
+		if (m_faBaoActor != null && m_faBaoActor._0024sNC() < m_fabaoMaxLevel)
 		{
-			return m_faBaoActor._0024Xrb();
+			return m_faBaoActor._0024ARb();
 		}
 		return false;
 	}

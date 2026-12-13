@@ -132,7 +132,7 @@ public class MLMovePathSetting : MonoBehaviour
 			mMoveCharacter.AniPlayer.RandomAnimation.Add(mLMovePathNode.RandAnimation);
 		}
 		mMoveCharacter.AniPlayer.MaintainAnimation = maintainAnimation;
-		mMoveCharacter.AniPlayer._0024HNb();
+		mMoveCharacter.AniPlayer._0024lNb();
 		if (_1)
 		{
 			mTask.mSceneActionPlayer.PlayActionList(mLMovePathNode.Cfg.UnLockBeforeAction.ToList(), () =>
@@ -172,11 +172,11 @@ public class MLMovePathSetting : MonoBehaviour
 		{
 			if (_2 == 7310)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024eTD(mTask.mSetting.ActivityID);
+				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(mTask.mSetting.ActivityID);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = PlayerContext.GetCurrServerTime();
-					DateTime dateTime = iLBOperationalActivityBase._0024FCe();
+					DateTime dateTime = iLBOperationalActivityBase._0024RIe();
 					if (Nodes[_1].Cfg.DaysSinceFuncOpen > 0)
 					{
 						DateTime dateTime2 = dateTime.AddDays(Nodes[_1].Cfg.DaysSinceFuncOpen);
@@ -185,7 +185,7 @@ public class MLMovePathSetting : MonoBehaviour
 							int days = (dateTime2.Date - currServerTime.Date).Days;
 							if (days > 0)
 							{
-								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024KGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
+								TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
 								return false;
 							}
 						}
@@ -198,7 +198,7 @@ public class MLMovePathSetting : MonoBehaviour
 		DestNodeIdx = _1;
 		mMoveCharacter.AniPlayer.RandomAnimation.Clear();
 		mMoveCharacter.AniPlayer.MaintainAnimation = MoveAnimation;
-		mMoveCharacter.AniPlayer._0024HNb();
+		mMoveCharacter.AniPlayer._0024lNb();
 		return true;
 	}
 
